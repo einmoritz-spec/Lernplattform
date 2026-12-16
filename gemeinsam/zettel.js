@@ -14,8 +14,8 @@
   const TIP_PIN = ["Am Bildschirm anheften · bleibt beim Scrollen und Wechseln stehen", "Lösen · klebt dann wieder hier am Inhalt"];
   const IC_ZETTEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg>';
   const BLOCK = "p,li,h1,h2,h3,h4,h5,h6,figure,img,table,tr,dt,dd,blockquote,pre,label,button,a,input,select,.versuch,.karte,.vk,.lp-ref,.ab-f,.ab-bib-el,.eintrag,.ab-abschn,.ab-seg";
-  const DECKEL = ".overlay:not([hidden]), #abDatei:not([hidden]), #abPlaner, .pv-pop, .zt-ov";   // Vollbild-Planer (js/blatt/plan-vollbild.js) deckt den Editor ab
-  const OBEN = ".overlay, #gsMenue, .ab-pop, #abDatei, #abPlaner, .pv-pop";
+  const DECKEL = ".overlay:not([hidden]), #abDatei:not([hidden]), #abPlaner, .pv-pop, .zt-ov, .pl-pop";   // Vollbild-Planer (js/blatt/plan-vollbild.js) deckt den Editor ab
+  const OBEN = ".overlay, #gsMenue, .ab-pop, #abDatei, #abPlaner, .pv-pop, .pl-pop";
   const MENUES = [["#gsMenue", "#kMenue"], ["#werkzeugMenue", "#knopfMenue"], [".top-menu", ".tool-menu"]]; // [Menü, Knopf, der es öffnet]
 
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -114,6 +114,7 @@
     const bs = hit.closest("#abSeiten .ab-bs[data-typ]");
     const bib = !bs && hit.closest(".ab-bib-el[data-typ]");
     const seite = !bs && !bib && hit.closest("#abSeiten .ab-seite[data-seite]");
+    const pdfS = !bs && !bib && !seite && hit.closest(".pl-seite[id]");   // eingebauter PDF-Leser: klebt an der PDF-Seite, egal von wo geöffnet
     if (bs) {
       const typ = bs.dataset.typ, bid = bs.dataset.id;
       const gleiche = $$(`#abSeiten .ab-bs[data-typ=${qs(typ)}]:not(.fortsetzung)`), teile = $$(`#abSeiten .ab-bs[data-id=${qs(bid)}]`);
@@ -125,7 +126,8 @@
       ziel = base = bib;
       const sel = ".ab-bib-el" + ["typ", "vor", "preset", "samml", "satz", "eigen"].map(k => bib.dataset[k] != null ? `[data-${k}=${qs(bib.dataset[k])}]` : "").join("");
       a = { k: "bib", r: "ab", base: sel, p: [] };
-    } else if (seite) { ziel = base = seite; a = { k: "blatt", r: rk(), base: `#abSeiten .ab-seite[data-seite=${qs(seite.dataset.seite)}]`, p: [], s: +seite.dataset.seite }; }
+    } else if (pdfS) { ziel = base = pdfS; a = { k: "pdf", r: "*", base: "#" + CSS.escape(pdfS.id), p: [], s: +pdfS.dataset.n, pdf: { titel: pdfS.dataset.plTitel || "", url: pdfS.dataset.plUrl || "", sch: pdfS.closest(".pl-pop")?.dataset.sch || "" } }; }
+    else if (seite) { ziel = base = seite; a = { k: "blatt", r: rk(), base: `#abSeiten .ab-seite[data-seite=${qs(seite.dataset.seite)}]`, p: [], s: +seite.dataset.seite }; }
     else {
       const cont = idVorfahr(hit);
       ziel = boxVon(hit);
@@ -164,6 +166,7 @@
       const was = ziel.matches("input, textarea") ? (ziel.value || ziel.placeholder) : txt(f || ziel);
       return { g: "Arbeitsblatt · Vollbild-Planer", d: [z && ziel.closest("#pvTab, #pvKarten") ? "Zeile " + (+z.dataset.r + 1) : "", kurz(String(was || "").slice(0, 60))].filter(Boolean).join(" · ") || "Planer" };
     }
+    if (a.k === "pdf") return { g: "PDF · " + (a.pdf?.titel || "Dokument"), d: "S. " + (a.s || 1) };
     if (a.k === "blatt") return { g: "Arbeitsblatt · " + (blatt()?.name || "Arbeitsblatt"), d: "S. " + ((a.s || 0) + 1) };
     if (a.r === "ab") {
       const ort = ziel.closest("#abBib") ? "Bausteinliste" : ziel.closest("#abKopf") ? "Menüband" : ziel.closest("#abDatei") ? "Meine Blätter" : "";
@@ -673,6 +676,7 @@
     blink = n.id;
     ovZu();
     if (n.fest) { bald(1500); return; }
+    if (n.a?.k === "pdf" && window.PdfLeser && (n.a.pdf?.url || n.a.pdf?.sch)) { window.PdfLeser.oeffneZettel(n.a); bald(1500); return; }
     const h = n.h_ || "#/";
     if (location.hash === h || (h === "#/" && !location.hash)) bald(1500); else location.hash = h;
     /* klebt der Zettel in einem Menü, das Menü öffnen – sonst wäre er auf der Seite nicht zu sehen */

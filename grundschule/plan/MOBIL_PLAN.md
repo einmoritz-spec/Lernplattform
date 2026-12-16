@@ -135,4 +135,4 @@ Umgesetzt (js/mobil.js, css/mobil.css, Prüfung tools/test/mobil_pruefen.py – 
 - Etappe 2–8 (Layout): Startseite (Titelbild ohne Überschneidungen, Fach-Kacheln 2 bzw. 3+2), Themenkarten als Liste, Themenseite mit Inhaltsleiste, Lehrplan einspaltig, Zeitschriften, Pop-ups von unten/Vollbild, Arten-Browser mit Steckbrief im Vollbild, Raster nie breiter als der Bildschirm.
 - Touch: keine Hover-Hinweise, größere Tippflächen.
 
-Offen: eingebauter PDF-Leser („S.“-Links), Zettel als Ohr, Material-Druck auf iPhone/iPad, Prüfung mit WebKit/echtem Safari (WebKit ließ sich hier nicht installieren).
+Erledigt (16. Dez. 2026): eingebauter PDF-Leser für „S.“-Links (grundschule/js/pdfleser.js) – auch am PC, mit markierter Stelle, Suche, eigenen Markierungen und Zetteln. Offen: Zettel als Ohr, Material-Druck auf iPhone/iPad, Prüfung mit WebKit/echtem Safari (WebKit ließ sich hier nicht installieren).
