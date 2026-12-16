@@ -44,6 +44,7 @@ body.klt-offen{overflow:hidden}
 .klt .klf-a{stroke:var(--w);fill:none}
 .klt .klf-af{fill:var(--w);stroke:none}
 .klt .klf-h{stroke:var(--karte)}
+.klt .klf-hf{fill:var(--karte)}
 
 /* Folien mit Text */
 .klt-folie{width:100%;height:100%;display:flex;align-items:center;justify-content:center}

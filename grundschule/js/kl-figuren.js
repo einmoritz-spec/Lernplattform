@@ -38,11 +38,8 @@
     /* ---------- Klatsch-Yoga ---------- */
     /* zwei Hände von der Seite, die aufeinanderschlagen (wie das Klatsch-Emoji) */
     klatschen: svg(a("M14 30q-8 8-6 20", 4) + `<g class="klf-l">${profil(40, 58, -38)}</g><g class="klf-r">${profil(56, 66, -20)}</g>` + `<g class="klf-funke">${a("M66 18l4-10M78 27l9-6M83 41h11")}</g>`),
-    /* Faust von vorn: der Daumen drückt auf den Mittelfinger, darüber die Schnips-Striche */
-    schnipsen: svg(`<g transform="translate(6 3) scale(.84)">` + verein([[["M50 86V97"], 18], [["M37 57H60", "M39 69H59", "M45 78H56"], 24], [["M70 66L71 37"], 11.5], [["M30 46L39 32"], 12.5]])
-      + `<g class="klf-finger">${verein([[["M30 60L57 43"], 11.5]])}</g>`
-      + `<path d="M34 71L50 62a5.5 5.5 0 0 1 6 9M41 81L52 74.5a4.5 4.5 0 0 1 5 7" stroke="currentColor" stroke-width="4" ${G}/>`
-      + `<g class="klf-funke">${a("M52 22l-6-10M64 18l1-12M76 23l8-8", 5)}</g></g>`),
+    /* Faust von vorn: der Daumen steht hoch, der Mittelfinger liegt quer davor und berührt ihn – gleich schnippt es */
+    schnipsen: svg('<g transform="translate(7 6) scale(.86)"><path class="klf-hf" d="M28 47L25 39Q23 32 29 28L36 24Q42 21 45 26Q47 30 44 34" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path class="klf-hf" d="M25 45Q19 47 19 55V58Q19 66 24 72L34 84L37 97H64L62 86L69 80Q76 74 78 67L80 58L63 46L40 38Z" stroke="none"/><path fill="none" d="M25 45Q19 47 19 55V58Q19 66 24 72L34 84L37 97M64 97L62 86L69 80Q76 74 78 67L80 58" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><g class="klf-finger"><path class="klf-hf" d="M25 48L49 32Q56 28 60 34Q62 40 57 43L34 58" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></g><path class="klf-hf" d="M64 52L63 31Q63 22 70 22Q78 22 78 31L77 45Q80 51 80 58" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path fill="none" d="M35 68L53 57Q59 54 62 59Q64 64 59 67M42 79L54 72Q59 70 61 74Q62 78 58 80" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><g class="klf-funke"><path class="klf-a" fill="none" d="M53 16l-5-9M65 12l1-10M77 15l7-8" stroke-width="4.6" stroke-linecap="round"/></g></g>'),
     klatschenFigur: svg(seite(["M42 35L56 41L70 38", "M42 38L54 53L70 46"]) + punkt(71, 42, 5.5) + a("M80 30l5-5M84 42h8M80 54l5 5")),
     drehen: svg(drehFigur),
     sagen: n => svg(`<path d="M18 20h64a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H48L30 88V72H18a8 8 0 0 1-8-8V28a8 8 0 0 1 8-8z" stroke="currentColor" stroke-width="5.5" ${G}/>
