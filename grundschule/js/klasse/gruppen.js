@@ -198,7 +198,7 @@
       </div>
       <div class="kw-dock">
         <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
-        <button class="kw-g-misch ${e.misch === "zufall" ? "wuerfel" : ""}" id="kwGMisch" data-tip="Mischung">${e.misch === "zufall" ? ic(WUERFEL) : esc(MISCH.find(x => x[0] === e.misch)?.[1] || "")}${ic("M7 10l5 5 5-5", ' class="pf"')}</button>
+        <button class="kw-g-misch wuerfel" id="kwGMisch" data-tip="Mischung wählen" aria-label="Mischung wählen">${ic(WUERFEL)}${ic("M7 10l5 5 5-5", ' class="pf"')}</button>
         <button class="kw-knopf haupt gross" id="kwGLos">${ic("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}${n ? "Neu bilden" : "Gruppen bilden"}</button>
         <div class="kw-dock-gruppe">
           <button class="kw-rund" id="kwGTeams" data-tip="Feste Teams">${ic("M6 3h12v18l-6-4-6 4z")}</button>
@@ -235,7 +235,7 @@
       if (e.misch === "helfer" && !(e.art === "groesse" && e.groesse === 2)) e.misch = "gemischt";
       speichern(); zeichne();
     };
-    /* Mischung als kleines Auswahlmenü am Würfel; Helfer-Paare nur bei Paaren */
+    /* Mischung als kleines Auswahlmenü am Würfel – der Knopf zeigt immer nur den Würfel, damit an der Tafel nicht steht, wie gemischt wird; Helfer-Paare nur bei Paaren */
     $("#kwGMisch", el).onclick = ev => KL.pop(ev.currentTarget, MISCH.filter(([m]) => m !== "helfer" || (e.art === "groesse" && e.groesse === 2)).map(([m, t, tip]) =>
       `<button class="kw-pop-eintrag kw-g-mw ${e.misch === m ? "an" : ""}" data-m="${m}">${m === "zufall" ? ic(WUERFEL) : `<i class="kw-g-mw-leer"></i>`}<span><b>${t}</b><small>${tip}</small></span></button>`).join(""), p => {
       p.classList.add("kw-g-mpop");
