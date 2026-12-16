@@ -1141,15 +1141,3 @@ html.gs-dunkel .kw-t-reihe i.voll,html.gs-dunkel .kw-t-stange i{box-shadow:0 1px
 .kw-feld-menue .kw-pop-eintrag{text-decoration:none}
 .kw-fw-weg{margin-top:6px;border-top:1px solid var(--linie)!important;border-radius:0 0 9px 9px;color:var(--grau)}
 /* Gruppen: Mischung als Würfel mit kleinem Auswahlpfeil */
-.kw-g-misch{display:inline-flex;align-items:center;gap:3px;height:44px;padding:0 8px 0 13px;border:0;border-radius:13px;background:var(--flaeche);cursor:pointer;font:700 14.5px Nunito,sans-serif;color:var(--akzent);white-space:nowrap}
-.kw-g-misch.wuerfel{padding-left:10px}
-.kw-g-misch:hover{background:var(--akzent-hell)}
-.kw-g-misch svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round}
-.kw-g-misch svg.pf{width:14px;height:14px;stroke-width:2.4;color:var(--hell)}
-.kw-g-mpop{min-width:270px}
-.kw-g-mw{align-items:flex-start;padding:9px 10px}
-.kw-g-mw svg,.kw-g-mw-leer{width:20px;height:20px;flex:none;margin-top:1px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round}
-.kw-g-mw span{display:flex;flex-direction:column;gap:1px}
-.kw-g-mw small{margin:0!important;font-size:12px;font-weight:600;color:var(--grau)}
-.kw-g-mw.an{background:var(--akzent-hell)}
-.kw-g-mw.an b{color:var(--akzent)}

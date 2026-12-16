@@ -9,8 +9,6 @@
   const TIERE = ["Igel", "Füchse", "Eulen", "Bienen", "Frösche", "Hasen", "Dachse", "Spechte", "Rehe", "Mäuse", "Biber", "Otter"];
   const MISCH = [["zufall", "Zufällig", "ohne Niveaus"], ["gemischt", "Gemischt", "stärkere und schwächere Kinder in jeder Gruppe"],
     ["aehnlich", "Ähnlich stark", "Kinder mit ähnlichem Niveau zusammen"], ["helfer", "Helfer-Paare", "je ein stärkeres mit einem schwächeren Kind"]];
-  /* Würfel statt „Zufällig“: abgerundetes Quadrat mit fünf Augen */
-  const WUERFEL = '<rect x="3.5" y="3.5" width="17" height="17" rx="4.2"/>' + [[8.4, 8.4], [15.6, 8.4], [12, 12], [8.4, 15.6], [15.6, 15.6]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.55" fill="currentColor" stroke="none"/>`).join("");
   let el, warnungen = [], zieh = null;
   const E = () => einst("gruppen", { art: "groesse", groesse: 4, anzahl: 6, rest: "gross", misch: "zufall", spalte: "allg", namen: "nummer", nichtWieder: true });
 
@@ -198,7 +196,6 @@
       </div>
       <div class="kw-dock">
         <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
-        <button class="kw-g-misch wuerfel" id="kwGMisch" data-tip="Mischung wählen" aria-label="Mischung wählen">${ic(WUERFEL)}${ic("M7 10l5 5 5-5", ' class="pf"')}</button>
         <button class="kw-knopf haupt gross" id="kwGLos">${n ? "Neu bilden" : "Gruppen bilden"}</button>
         <div class="kw-dock-gruppe">
           <button class="kw-rund" id="kwGTeams" data-tip="Feste Teams">${ic("M6 3h12v18l-6-4-6 4z")}</button>
@@ -235,14 +232,9 @@
       if (e.misch === "helfer" && !(e.art === "groesse" && e.groesse === 2)) e.misch = "gemischt";
       speichern(); zeichne();
     };
-    /* Mischung als kleines Auswahlmenü am Würfel – der Knopf zeigt immer nur den Würfel, damit an der Tafel nicht steht, wie gemischt wird; Helfer-Paare nur bei Paaren */
-    $("#kwGMisch", el).onclick = ev => KL.pop(ev.currentTarget, MISCH.filter(([m]) => m !== "helfer" || (e.art === "groesse" && e.groesse === 2)).map(([m, t, tip]) =>
-      `<button class="kw-pop-eintrag kw-g-mw ${e.misch === m ? "an" : ""}" data-m="${m}">${m === "zufall" ? ic(WUERFEL) : `<i class="kw-g-mw-leer"></i>`}<span><b>${t}</b><small>${tip}</small></span></button>`).join(""), p => {
-      p.classList.add("kw-g-mpop");
-      p.onclick = ev2 => { const b = ev2.target.closest("[data-m]"); if (!b) return; e.misch = b.dataset.m; speichern(); p.remove(); zeichne(); };
-    });
     $("#kwGMehr", el).onclick = ev => KL.pop(ev.currentTarget, `
       <div class="kw-pop-titel">Gruppen</div>
+      <div class="kw-pop-zeile"><span>Mischung</span><div class="kw-seg klein" data-k="misch">${MISCH.filter(([m]) => m !== "helfer" || (e.art === "groesse" && e.groesse === 2)).map(([m, t, tip]) => `<button data-v="${m}" data-tip="${tip}" class="${e.misch === m ? "an" : ""}">${t}</button>`).join("")}</div></div>
       <div class="kw-pop-zeile"><span>Rest</span><div class="kw-seg klein" data-k="rest"><button data-v="gross" class="${e.rest === "gross" ? "an" : ""}">größere Gruppen</button><button data-v="klein" class="${e.rest === "klein" ? "an" : ""}">kleinere Gruppen</button></div></div>
       <div class="kw-pop-zeile"><span>Namen</span><div class="kw-seg klein" data-k="namen"><button data-v="nummer" class="${e.namen === "nummer" ? "an" : ""}">Nummern</button><button data-v="farbe" class="${e.namen === "farbe" ? "an" : ""}">Farben</button><button data-v="tier" class="${e.namen === "tier" ? "an" : ""}">Tiere</button></div></div>
       ${spalten.length > 1 ? `<div class="kw-pop-zeile"><span>Niveau nach</span><div class="kw-seg klein" data-k="spalte">${spalten.map(s => `<button data-v="${s.id}" class="${e.spalte === s.id ? "an" : ""}">${esc(s.name)}</button>`).join("")}</div></div>` : ""}
