@@ -8,7 +8,7 @@
   let el, hoerer, taste, ziehSkala = 0, ziehAbbruch = null;
   const E = () => { const e = einst("timer", { ton: true, dauer: 5, farbe: "blau", anzeige: "uhr", warnen: true, form: "rund", rand: false, perlen: true, richtung: "hoch" }); delete e.waehrend; delete e.danach; delete e.ziffern; return e; }; // Bilder werden nicht gespeichert
   /* Anzeige: nur die Uhr (Standard), Uhr und Ziffern, nur die Ziffern, nur am Rand der Tafel (die Mitte bleibt frei, solange die Zeit läuft).
-     Die Stoppuhr zeigt ihre Ziffern immer. */
+     Gilt auch für die Stoppuhr: bei „Uhr“ nur Zifferblatt (+ Minutenperlen), ohne Ziffern. */
   const ANZEIGEN = [["uhr", "Uhr", '<circle cx="12" cy="12" r="8.5"/><path d="M12 12V6.5"/>'], ["beides", "Uhr + Zeit", '<circle cx="12" cy="8.6" r="6"/><path d="M12 5.8v2.8l1.8 1.2"/><text x="12" y="22.4" text-anchor="middle" font-size="7.6" font-weight="800" font-family="Nunito,sans-serif" fill="currentColor" stroke="none">0:00</text>'], ["zeit", "Zeit", '<text x="12" y="15.6" text-anchor="middle" font-size="10.5" font-weight="800" font-family="Nunito,sans-serif" fill="currentColor" stroke="none">0:00</text>'], ["rand", "Rand", '<rect x="3.5" y="5.5" width="17" height="13" rx="3" opacity=".35"/><path d="M12 5.5h5.5a3 3 0 0 1 3 3V13"/>']];
   /* Richtung: „hoch“ (Standard) – die Fläche füllt sich, die Ziffern zählen hoch; „ab“ – die Restzeit wird weniger (wie ein Time Timer) */
   const hoch = () => E().richtung !== "ab";
@@ -188,10 +188,16 @@
      sind zehn voll, bündeln sie sich zu einer Zehnerstange (mit 10, 20, 30 …). Die Perle der laufenden Minute füllt sich mit dem Zeiger. */
   function perlen() {
     const p = $(".kw-t-perlen", el), w = el.querySelector(".kw-timer");
-    const an = T.modus === "auf" && E().perlen !== false;
+    const voll = Math.floor(T.gelaufen / 60e3), z = Math.floor(voll / 10), e = voll % 10;
+    const an = T.modus === "auf" && E().perlen !== false && voll > 0; // erst ab der ersten vollen Minute
     w.classList.toggle("mit-perlen", an);
     if (!an) { if (p.dataset.v) { p.innerHTML = ""; p.dataset.v = ""; } return; }
-    const voll = Math.floor(T.gelaufen / 60e3), z = Math.floor(voll / 10), e = voll % 10;
+    /* Nur Uhr und Bühne nebeneinander: die Perlen stehen hochkant neben der Uhr als Kette, die von unten wächst (etwa zwei Drittel so hoch wie die Uhr);
+       mit Ziffern oder untereinander liegen sie quer unter den Ziffern */
+    const u = $(".kw-t-uhr", el), senk = anzeige() === "uhr" && getComputedStyle($(".kw-buehne", el)).flexDirection === "row";
+    p.classList.toggle("senk", senk);
+    if (senk) { if (p.previousElementSibling !== u) u.after(p); p.style.setProperty("--pg", Math.max(12, Math.min(48, u.offsetHeight * .052)).toFixed(1) + "px"); }
+    else { const a = $(".kw-t-anzeige", el); if (p.parentNode !== a) a.insertBefore(p, $(".kw-t-info", el)); p.style.removeProperty("--pg"); }
     if (p.dataset.v !== String(voll)) {
       const alt = p.dataset.v === "" || p.dataset.v == null ? null : +p.dataset.v;
       const neuZ = alt != null && z > Math.floor(alt / 10), neuP = alt != null && voll === alt + 1 && !neuZ;
@@ -514,7 +520,8 @@
         <div class="kw-buehne">
           <div class="kw-t-jetzt"></div>
           <div class="kw-t-uhr"></div>
-          <div class="kw-t-anzeige"><div class="kw-t-zahl"></div><div class="kw-t-perlen" role="img"></div><div class="kw-t-info"></div></div>
+          <div class="kw-t-perlen" role="img"></div>
+          <div class="kw-t-anzeige"><div class="kw-t-zahl"></div><div class="kw-t-info"></div></div>
         </div>
         <div class="kw-dock">
           <div class="kw-seg kw-t-modus"><button data-modus="ab">Timer</button><button data-modus="auf">Stoppuhr</button></div>
