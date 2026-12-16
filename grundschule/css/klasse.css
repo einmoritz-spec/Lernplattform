@@ -52,6 +52,7 @@ body.kw-oben .kw-x{opacity:1;transform:none;pointer-events:auto}
 .kw-x-teilen svg{width:19px!important;height:19px!important}
 .kw-x-zu:hover{background:#e2513b!important;color:#fff!important;box-shadow:0 10px 28px rgba(226,81,59,.38),0 0 0 1px #e2513b!important}
 .kw-x-zu:active{transform:scale(.94)}
+.kw-x-zu[data-tip]::after{left:auto;right:0;transform:none}
 .kw-mini-timer{position:fixed;z-index:71;top:max(14px,env(safe-area-inset-top));left:max(16px,env(safe-area-inset-left));display:flex;align-items:center;gap:8px;background:var(--karte);border-radius:16px;padding:7px 14px 7px 10px;
   box-shadow:0 6px 22px rgba(30,38,51,.14);color:var(--tinte);text-decoration:none;font:800 clamp(20px,2cqw,30px) Nunito,sans-serif;font-variant-numeric:tabular-nums}
 .kw-mini-timer svg{width:1em;height:1em;fill:none;stroke:var(--akzent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
