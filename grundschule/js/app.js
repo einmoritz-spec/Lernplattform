@@ -1149,6 +1149,57 @@ document.addEventListener("change", e => {
   if (c) window.LernplattformOffline?.schalte(c.dataset.paket, c.checked).then(offlineZeichnen);
 });
 
+/* ---------- Sichern & Laden: alle Daten des Geräts als eine Datei (gemeinsam/sicherung.js) ---------- */
+const SI_AB = '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
+const SI_AUF = '<svg viewBox="0 0 24 24"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg>';
+let siDateien = true;
+const siGr = b => b < 1e6 ? Math.max(1, Math.round(b / 1e3)) + " KB" : mb(b);
+async function sichernZeichnen(meldung = "") {
+  const S = window.LernplattformSicherung, box = $("#sichernInhalt");
+  if (!S) { box.innerHTML = `<h2>Sichern &amp; Laden</h2><p class="off-leer">In dieser Fassung nicht verfügbar.</p>`; return; }
+  box.innerHTML = `<h2>Sichern &amp; Laden</h2>
+    <div class="off-zeile"><div class="off-text"><b>Alles sichern</b><small>Arbeitsblätter, Zettel, Notizen, Klassen, Einstellungen – alle Fächer</small></div>
+      <button class="knopf primaer" id="siSichern">${SI_AB}Sichern</button></div>
+    <div class="off-zeile si-pdf" hidden></div>
+    <div class="off-zeile"><div class="off-text"><b>Sicherung laden</b><small>Ersetzt die Daten auf diesem Gerät</small></div>
+      <label class="knopf">${SI_AUF}Datei wählen<input type="file" accept=".json,application/json" id="siDatei" hidden></label></div>
+    ${meldung ? `<p class="off-fuss si-meldung">${meldung}</p>` : ""}`;
+  $("#siSichern").onclick = async e => {
+    const k = e.currentTarget; k.disabled = true; k.lastChild.textContent = "Wird gesichert …";
+    try { const n = await S.herunterladen({ mitDateien: siDateien }); sichernZeichnen(`Gesichert · ${siGr(n)} · im Download-Ordner`); }
+    catch (f) { sichernZeichnen(esc("Sichern fehlgeschlagen: " + (f?.message || f))); }
+  };
+  $("#siDatei").onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try { sichernPruefen(await S.lesen(f)); } catch (x) { sichernZeichnen(esc(x.message)); }
+  };
+  const g = await S.dateiGroesse().catch(() => null), z = box.querySelector(".si-pdf");
+  if (g?.anzahl && z) {
+    z.hidden = false;
+    z.innerHTML = `<div class="off-text"><b>Hochgeladene PDFs mitsichern</b><small>${g.anzahl} ${g.anzahl === 1 ? "Datei" : "Dateien"} · ${siGr(g.bytes)}</small></div>
+      <label class="off-schalter"><input type="checkbox" id="siMitPdf"${siDateien ? " checked" : ""}><i></i></label>`;
+    $("#siMitPdf").onchange = e => { siDateien = e.target.checked; };
+  }
+}
+function sichernPruefen(d) {
+  const S = window.LernplattformSicherung, u = S.uebersicht(d), box = $("#sichernInhalt");
+  const zahl = (n, eins, viele) => n ? `${n} ${n === 1 ? eins : viele}` : "";
+  const teile = [zahl(u.blaetter, "Arbeitsblatt", "Arbeitsblätter"), zahl(u.bausteine, "eigener Baustein", "eigene Bausteine"), zahl(u.zettel, "Zettel", "Zettel"),
+    zahl(u.notizen, "Notiz", "Notizen"), zahl(u.pdfs, "PDF", "PDFs"), u.mathe ? "Mathe" : "", u.englisch ? "Englisch" : ""].filter(Boolean);
+  const wann = u.erstellt ? u.erstellt.toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" }) : "unbekannt";
+  box.innerHTML = `<h2>Sicherung laden</h2>
+    <div class="off-zeile"><div class="off-text"><b>Sicherung vom ${esc(wann)}</b><small>${esc(teile.join(" · ") || "Einstellungen")}${u.mitDateien ? "" : " · ohne hochgeladene PDFs"}</small></div></div>
+    <p class="si-warn">Alle jetzigen Daten auf diesem Gerät werden durch die Sicherung ersetzt.</p>
+    <div class="si-knoepfe"><button class="knopf" id="siZurueck">Abbrechen</button><button class="knopf primaer" id="siLaden">${SI_AUF}Laden</button></div>`;
+  $("#siZurueck").onclick = () => sichernZeichnen();
+  $("#siLaden").onclick = async e => {
+    const k = e.currentTarget; k.disabled = true; k.lastChild.textContent = "Wird geladen …";
+    try { await S.wiederherstellen(d); location.reload(); }
+    catch (x) { sichernZeichnen(esc("Laden fehlgeschlagen: " + (x?.message || x))); }
+  };
+}
+function sichernAuf() { $("#sichern").hidden = false; sichernZeichnen(); }
+
 /* ---------- Zeitschriften ---------- */
 const ZS_KURZ = { gm: "GM", gd: "GD", gs: "GS", fm: "FM" };
 const ZS_ART_REIHE = ["Unterrichtsidee", "Leistung & Beurteilung", "Grundlagen", "Knobelei", "Magazin", "Eltern"];
@@ -1489,6 +1540,7 @@ function binden() {
   $("#kInfo").onclick = infoAuf;
   $("#kFach").onclick = fachbAuf;
   $("#kOffline").onclick = offlineAuf;
+  $("#kSichern").onclick = sichernAuf;
   $("#kFaecher").onclick = () => { menueZu?.(); $("#faecher").hidden = false; faecherZeichnen(); };
   $("#suchEingabe").oninput = e => suchen(e.target.value);
   $("#suchEingabe").onkeydown = e => {

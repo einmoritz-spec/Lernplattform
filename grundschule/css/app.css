@@ -443,6 +443,10 @@ a.pr-ver{color:var(--akzent);font-weight:700;text-decoration:none}a.pr-ver:hover
 .off-balken i{display:block;height:100%;background:var(--akzent);transition:width .3s}
 .off-fuss{margin:8px 0 0;padding-top:12px;border-top:1px solid var(--linie);color:var(--hell);font-size:12.5px}
 .off-leer{color:var(--grau)}
+#sichern .off-zeile>.knopf{white-space:nowrap;cursor:pointer}
+#sichern .knopf:disabled{opacity:.6;cursor:default}
+.si-warn{margin:6px 0 14px;color:var(--grau);font-size:13.5px}
+.si-knoepfe{display:flex;justify-content:flex-end;gap:8px}
 .off-punkt{width:7px;height:7px;border-radius:50%;background:var(--akzent);margin-left:auto;animation:off-puls 1.2s ease-in-out infinite}
 @keyframes off-puls{50%{opacity:.3}}
 #lupe{align-items:center;padding:0;cursor:zoom-out}

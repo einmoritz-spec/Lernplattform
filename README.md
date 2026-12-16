@@ -16,6 +16,10 @@ Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kle
 
 **Starten:** GitHub Pages (Settings → Pages → Branch `main`, Ordner `/`).
 
+## Sichern & Laden
+
+`gemeinsam/sicherung.js` (Grundschule → Menü → Sichern & Laden) schreibt alle Daten des Geräts in eine JSON-Datei: komplettes `localStorage` (alle Fächer) und alle IndexedDB-Datenbanken (Arbeitsblätter, eigene Bausteine, hochgeladene PDFs als Base64). Läuft automatisch über alles – neue Speicher-Schlüssel oder Datenbanken müssen nicht eingetragen werden. Laden ersetzt die Daten des Geräts und lädt die Seite neu.
+
 ## Offline
 
 - `sw.js` beantwortet Anfragen erst aus dem Netz (nach 7 s oder ohne Netz aus dem Vorrat); Englisch wie bisher aus dem eigenen Vorrat.
