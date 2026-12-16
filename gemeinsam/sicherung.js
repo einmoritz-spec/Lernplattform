@@ -8,6 +8,7 @@
   'use strict';
   const FORMAT = 'lernplattform-sicherung';
   const VERSION = 1;
+  const SPERRE = 'lernplattform:nur';
   // Fallback, falls der Browser indexedDB.databases() nicht kennt
   const BEKANNTE_DBS = ['gsp-arbeitsblatt', 'grundschulportal'];
 
@@ -125,7 +126,7 @@
 
   async function erstellen({ mitDateien = true } = {}) {
     const ls = {};
-    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null) ls[k] = localStorage.getItem(k); }
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE) ls[k] = localStorage.getItem(k); }
     const dbs = [];
     for (const name of await dbNamen()) {
       const d = await dbLesen(name).catch(() => null);
@@ -182,7 +183,13 @@
   // Ohne mitgesicherte Dateien bleiben die PDFs, die schon auf dem Gerät liegen, erhalten.
   async function wiederherstellen(d) {
     for (const x of d.indexedDB || []) await dbSchreiben(x);
-    const lsSetzen = () => { localStorage.clear(); for (const [k, v] of Object.entries(d.localStorage)) { try { localStorage.setItem(k, v); } catch { /* voll */ } } };
+    // Freigabe „nur ein Fach“ gehört zum Gerät: bleibt, wie sie ist, und kommt nie aus einer Sicherung
+    const nur = localStorage.getItem(SPERRE);
+    const lsSetzen = () => {
+      localStorage.clear();
+      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
+      if (nur) localStorage.setItem(SPERRE, nur);
+    };
     lsSetzen();
     // Werkzeuge, die beim Verlassen der Seite noch speichern (Klassen, Planungen), dürfen die Sicherung nicht überschreiben
     addEventListener('pagehide', lsSetzen);

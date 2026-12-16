@@ -7,9 +7,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <script>
-  // Öffnet das zuletzt benutzte Fach (sonst Mathe)
+  // Öffnet das zuletzt benutzte Fach (sonst Mathe) – oder das einzige freigegebene (geteilter Link „nur ein Fach“)
   let f = 'mathe';
-  try { f = localStorage.getItem('lernplattform:fach') || f; } catch {}
+  try { f = localStorage.getItem('lernplattform:nur') || localStorage.getItem('lernplattform:fach') || f; } catch {}
   if (!['mathe', 'englisch', 'grundschule'].includes(f)) f = 'mathe';
   location.replace(f + '/' + location.hash);
 </script>

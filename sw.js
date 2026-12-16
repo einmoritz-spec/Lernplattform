@@ -6,7 +6,7 @@
 const CACHE = 'lernplattform-v1';
 const CACHE_EN = 'lernplattform-englisch';
 const BLEIBT = (x) => x === CACHE || x === CACHE_EN || x.startsWith('lp-off-');
-const GEMEINSAM = ['./', 'manifest.webmanifest', 'icon.svg', 'gemeinsam/fachwahl.js', 'gemeinsam/fachwahl.css'];
+const GEMEINSAM = ['./', 'manifest.webmanifest', 'icon.svg', 'gemeinsam/fachwahl.js', 'gemeinsam/fachwahl.css', 'gemeinsam/teilen.js', 'gemeinsam/teilen.css'];
 const EN = new URL('englisch/', self.registration.scope).pathname;
 
 self.addEventListener('install', () => self.skipWaiting());
