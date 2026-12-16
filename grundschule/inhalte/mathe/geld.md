@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Münzen und Scheine kennen, Beträge legen, bezahlen und Wechselgeld berechnen.
 lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/geld.svg
-buch: pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1
+buch: pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1 | pkepkgvm 1
 werkzeug: rechnen:geld
 schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibweise, einkaufen
 ---
@@ -105,7 +105,7 @@ Auf dem Preisschild steht **2,50 €**. Das sind 2 Euro und 50 Cent.
 - **Einkaufssituationen nachspielen:** Preise vergleichen, Geld wechseln, Gesamtpreise überschlagen. [[pkdwrechnen 1]]
 
 ### Aus primakom und PIKAS inklusiv [[pkepkgv 1]] [[pkemige2 1]]
-- **Klassenladen:** Die Einrichtung eines Klassenladens bietet für die Kinder eine motivierende Möglichkeit, eigene Geldbeträge zu verwalten, auszugeben, Geld zu wechseln und Rückgeld zu überprüfen. Hierbei kann der Unterschied zwischen Anzahl und Wert von Münzen erfahren und das Rechnen mit Geldbeträgen geübt werden.
+- **Klassenladen:** Die Einrichtung eines Klassenladens bietet für die Kinder eine motivierende Möglichkeit, eigene Geldbeträge zu verwalten, auszugeben, Geld zu wechseln und Rückgeld zu überprüfen. Hierbei kann der Unterschied zwischen Anzahl und Wert von Münzen erfahren und das Rechnen mit Geldbeträgen geübt werden. [[pkepkgvm 1]]
 - **Preise einschätzen:** Stützpunkte in Preisstufen sammeln, z. B. 10 ct bis 1 €: Kugel Eis, Bleistift, Brötchen; 5 € bis 10 €: Taschenbuch, Eintritt ins Schwimmbad; 100 € bis 500 €: Fahrrad. Die Kinder bei der Auswahl der Repräsentanten beteiligen; den sozialen und kulturellen Kontext der Kinder beachten. Anders als bei Längen oder Gewichten ist eine genaue Zuordnung nicht möglich, denn die Preise von Waren sind von unterschiedlichen Faktoren abhängig und unterliegen Schwankungen. Wichtig kann es sein, direkte Beziehungen zwischen den Preisen verschiedener Waren herzustellen: So kosten beispielsweise 10 Kugeln Eis ungefähr soviel wie ein Taschenbuch. [[pkemige2 1]]
 
 ### Weitere Ideen

@@ -25,8 +25,6 @@ schlagworte: Adjektiv, Wiewort, Eigenschaftswort, steigern, Grundstufe, Vergleic
 ### Steigerung
 Adjektive kann man **steigern**. Man kann damit Unterschiede ausdrücken und etwas miteinander vergleichen. Es gibt drei verschiedene Steigerungsstufen: den **Positiv (Grundstufe)**, den **Komparativ (1. Vergleichsstufe)** und den **Superlativ (2. Vergleichsstufe)**: *die schnelle Strecke – die schnellere Strecke – die schnellste Strecke; schnell rennen – schneller rennen – am schnellsten rennen*. [[gsg 30]]
 
-In vielen Lehrwerken heißen die Vergleichsstufen auch Höher- und Höchststufe. [[ohne Beleg]]
-
 Bezieht sich das Adjektiv beim Steigern auf ein **Nomen**, wird es in allen Steigerungsstufen **dekliniert (gebeugt)**: *Ich nehme die schnelle Strecke / den schnellen Bus. Tom nimmt die schnellere Strecke / den schnelleren Bus. Lea nimmt die schnellste Strecke / den schnellsten Bus.* Bezieht sich das Adjektiv beim Steigern auf ein **Verb**, dann wird es **nicht dekliniert**: *Ich renne schnell. Tom rennt schneller. Lea rennt am schnellsten.* [[gsg 31]]
 
 Die Vergleichsstufen werden unterschiedlich gebildet:
@@ -93,8 +91,8 @@ Du kannst sie **steigern**: schnell – schneller – am schnellsten.
 - Adjektiv: Wiewort, Eigenschaftswort
 - steigern: Vergleichsstufen bilden
 - Wortfeld: Wörter mit ähnlicher Bedeutung
-- Komparativ: Höherstufe (größer)
-- Superlativ: Höchststufe (am größten)
+- Komparativ: 1. Vergleichsstufe (größer)
+- Superlativ: 2. Vergleichsstufe (am größten)
 
 ## Bücher und Medien
 - ANTON-App: Adjektive

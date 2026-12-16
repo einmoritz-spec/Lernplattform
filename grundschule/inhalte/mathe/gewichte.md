@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Massen vergleichen, wiegen, schätzen und umrechnen.
 lehrplan: lsa-m34-groessen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/waage.svg
-buch: pkdwgm 1 | pkdwgroessen 1 | pkdwmessen 1 | pkddinohinw 1–3 | pkdstego 1 | pkddomgew 1–2 | pkdkdsup3 1 | pkepkgv 1 | pkepkmk 1 | pkepkgew 1 | pkemila5 1
+buch: pkdwgm 1 | pkdwgroessen 1 | pkdwmessen 1 | pkddinohinw 1–3 | pkdstego 1 | pkddomgew 1–2 | pkdkdsup3 1 | pkepkgv 1 | pkepkmk 1 | pkepkgew 1 | pkemila5 1 | pkepkschw 1
 werkzeug: rechnen:gewicht
 schlagworte: Gewicht, Masse, wiegen, Waage, Gramm, Kilogramm, Tonne, Balkenwaage, Küchenwaage, schätzen
 ---
@@ -91,7 +91,7 @@ Ein kleines Auto wiegt ungefähr **1 Tonne** – das sind 1 000 kg!
 ### Aus primakom [[pkepkgew 1]] [[pkepkgv 1]]
 - **Kleiderbügelwaage bauen:** Ein Kleiderbügel wird an einem Kartenhalter (oder Ähnlichem) befestigt. An die Enden des Bügels werden Plastiktüten gehängt. Nun können Gegenstände hineingelegt und ihre Gewichte miteinander verglichen werden.
 - **„Schätzaufgabe des Tages“:** Jeden Tag bringt ein anderes Kind der Klasse einen Gegenstand mit, dessen Gewicht geschätzt werden soll. Im Laufe des Tages werden die Vermutungen auf Zettel geschrieben. Kurz vor Schulschluss wird der Gegenstand gewogen. Schätzkönig/Schätzkönigin wird, wer mit seiner Schätzung dem tatsächlichen Gewicht am nächsten gekommen ist.
-- **Schwergewichte:** Sehr schwere Gewichte üben auf Kinder eine große Faszination aus; für solche Aufgaben sollten Stützpunktvorstellungen zur Einheit Tonne vorhanden sein.
+- **Schwergewichte:** Sehr schwere Gewichte üben auf Kinder eine große Faszination aus; für solche Aufgaben sollten Stützpunktvorstellungen zur Einheit Tonne vorhanden sein. [[pkepkschw 1]]
 
 ### Weitere Ideen
 - **Wiegestationen:** Schulsachen schätzen, wiegen und nach Gewicht ordnen. [[ohne Beleg]]

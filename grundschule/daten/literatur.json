@@ -7359,5 +7359,49 @@
       "zusatz": "Webseite, abgerufen am 15.12.2026"
     },
     "web": true
+  },
+  {
+    "id": "pkepkgvm",
+    "kurz": "primakom: Größenvorstellungen (Material)",
+    "titel": "Größenvorstellungen – Material (Webseite)",
+    "autoren": "",
+    "verlag": "primakom (DZLM)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://primakom.dzlm.de/inhalte/groessen-und-messen/groessenvorstellungen/material",
+    "lizenz": "CC BY-SA 4.0 · primakom (DZLM)",
+    "apa": {
+      "org": "primakom (DZLM)",
+      "url": "https://primakom.dzlm.de/inhalte/groessen-und-messen/groessenvorstellungen/material",
+      "ohneJahr": true
+    },
+    "web": true,
+    "reihe": "dzlm"
+  },
+  {
+    "id": "pkepkschw",
+    "kurz": "primakom: Schwergewichte",
+    "titel": "Schwergewichte (Unterrichtsmaterial, Word-Datei)",
+    "autoren": "",
+    "verlag": "primakom (DZLM)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://primakom.dzlm.de/sites/primakom/files/uploads/schwergewichte.docx",
+    "lizenz": "CC BY-SA 4.0 · primakom (DZLM)",
+    "apa": {
+      "org": "primakom (DZLM)",
+      "url": "https://primakom.dzlm.de/sites/primakom/files/uploads/schwergewichte.docx",
+      "ohneJahr": true
+    },
+    "web": true,
+    "reihe": "dzlm"
   }
 ]
