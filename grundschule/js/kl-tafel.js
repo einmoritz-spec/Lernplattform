@@ -170,7 +170,7 @@
         const x = l[i];
         b.innerHTML = `<div class="klt-abc">
           <div class="klt-abc-wort">${l.map((y, k) => `<span class="${k === i ? "an" : k < i ? "fertig" : ""}" style="--c:${farbe(y)}">${y}</span>`).join("")}</div>
-          <div class="klt-abc-gross"><b style="--c:${farbe(x)}">${x}</b><div class="klt-abc-bild">${KLFig.F.abc[x] || ""}</div><div class="klt-abc-text"><div class="klt-fit">${esc(abc[x])}</div></div></div></div>`;
+          <div class="klt-abc-gross"><b style="--c:${farbe(x)}">${x}</b>${KLFig.F.abc[x] ? `<div class="klt-abc-bild">${KLFig.F.abc[x]}</div>` : ""}<div class="klt-abc-text"><div class="klt-fit">${esc(abc[x])}</div></div></div></div>`;
         einpassen($(".klt-abc-text", b), 24, 110);
         sprich(abc[x]);
       },

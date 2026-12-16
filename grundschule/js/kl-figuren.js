@@ -85,12 +85,7 @@
       G: svg(vorn("M43 37L32 52L26 64", "M57 37L68 52L74 64") + a("M18 56l-6 4M18 66l-6-2M82 56l6 4M82 66l6-2M36 6q-4 6 0 10M64 6q4 6 0 10", 4)),
       H: svg(vorn("M43 37L36 30L44 22", "M57 37L74 32L88 30") + punkt(89, 30, 5.5) + punkt(45, 21, 5.5) + a("M80 18l4-5M80 42l5 4", 4)),
       I: svg(vorn("M43 37L26 30", "M57 37L74 30") + a("M8 30a18 18 0 1 0 18-18M92 30a18 18 0 1 1-18-18") + spitze(26, 12, 0) + spitze(74, 12, 180)),
-      /* gefaltete Hände von vorn, die beiden Daumen stehen hoch, ein Ring mit Pfeil kreist um sie */
-      J: svg(`<g transform="translate(-6 -17) scale(1.12)">` + form(["M30 86L20 99"], 15, 3.4) + form(["M70 86L80 99"], 15, 3.4) + a("M26 44A24 9 0 0 1 74 44")
-        + form(["M41 62L43 37"], 11.5, 3.4) + form(["M59 62L57 43"], 11.5, 3.4)
-        + form(["M31 79H69"], 18, 3.4) + form(["M30 86L20 99", "M70 86L80 99"], 15, 0) + form(["M31 79H69"], 18, 0)
-        + [32, 41, 50, 59, 68].map((x, i) => form([`M${x} 76V${i % 2 ? 65 : 62}`], 8.4, 3.4)).join("")
-        + a("M74 44A24 9 0 0 1 36 52") + spitz(27, 47.5, 225, 12) + `</g>`),
+      /* J (Däumchen drehen): bewusst ohne Bild – die Bewegung lässt sich nicht klar zeichnen */
       K: svg(glied("M26 84Q50 68 74 84", 10) + glied("M50 76L44 58") + kopf(38, 42, 14) + `<circle cx="64" cy="42" r="14" fill="currentColor" opacity=".16"/>` + a("M32 16Q50 6 68 16", 5) + spitz(73, 19, 35, 10) + spitz(27, 19, 145, 10)),
       L: svg(vorn("M43 37L34 50", "M57 37L66 50", "M46 64L44 84M54 64L62 74L70 70", 12, 26) + a("M36 92h16", 4)),
       M: svg(kopf(50, 40, 18) + glied("M28 60L20 76M72 60L80 76") + punkt(30, 40, 7) + punkt(70, 40, 7) + a("M16 28q-6 6 0 12M84 28q6 6 0 12M16 44q-6 6 0 12M84 44q6 6 0 12", 3.5)),
