@@ -410,21 +410,44 @@
   }, true);
 
   /* ---------- Rand-Timer und kleine Uhr (läuft bei jedem Takt über KL.timerExtra) ---------- */
-  let randMass = "";
-  function randPfad(w, h) {
-    const o = 5, r = 22, m = w / 2;
-    return `M${m} ${o}H${w - o - r}A${r} ${r} 0 0 1 ${w - o} ${o + r}V${h - o - r}A${r} ${r} 0 0 1 ${w - o - r} ${h - o}H${o + r}A${r} ${r} 0 0 1 ${o} ${h - o - r}V${o + r}A${r} ${r} 0 0 1 ${o + r} ${o}H${m}`;
+  /* Die Linie läuft ab der Mitte oben im Uhrzeigersinn um die Tafel. Damit sie auch bei kurzen Timern flüssig läuft,
+     ist sie in fünf Stücke auf vier schmalen Streifen (oben, rechts, unten, links) geteilt: je Bildschirmbild ändert sich
+     nur das gerade laufende Stück, und nur sein schmaler Streifen wird neu gezeichnet (nicht der ganze Bildschirm). */
+  const RB = 34; // Streifenbreite
+  let randMass = "", randTeile = [], randRaf = 0;
+  function randAufbauen(r, w, h) {
+    const o = 5, q = 22, m = w / 2, bogen = Math.PI * q / 2;
+    const streifen = { oben: [0, 0, w, RB], rechts: [w - RB, 0, RB, h], unten: [0, h - RB, w, RB], links: [0, 0, RB, h] };
+    const teile = [
+      ["oben", `M${m} ${o}H${w - o - q}A${q} ${q} 0 0 1 ${w - o} ${o + q}`, w - o - q - m + bogen],
+      ["rechts", `M${w - o} ${o + q}V${h - o - q}A${q} ${q} 0 0 1 ${w - o - q} ${h - o}`, h - 2 * (o + q) + bogen],
+      ["unten", `M${w - o - q} ${h - o}H${o + q}A${q} ${q} 0 0 1 ${o} ${h - o - q}`, w - 2 * (o + q) + bogen],
+      ["links", `M${o} ${h - o - q}V${o + q}A${q} ${q} 0 0 1 ${o + q} ${o}`, h - 2 * (o + q) + bogen],
+      ["oben", `M${o + q} ${o}H${m}`, m - o - q]];
+    r.innerHTML = Object.entries(streifen).map(([k, [x, y, sw, sh]]) =>
+      `<svg data-s="${k}" viewBox="${x} ${y} ${sw} ${sh}" style="left:${x}px;top:${y}px;width:${sw}px;height:${sh}px"></svg>`).join("");
+    let start = 0;
+    const L = teile.reduce((a, t) => a + t[2], 0);
+    randTeile = teile.map(([k, d, len]) => {
+      const svg = r.querySelector(`[data-s="${k}"]`);
+      svg.insertAdjacentHTML("beforeend", `<path class="spur" d="${d}"/><path class="rest" d="${d}" pathLength="1" visibility="hidden"/>`);
+      const t = { el: svg.lastElementChild, von: start / L, bis: (start + len) / L, wert: -1 };
+      start += len; return t;
+    });
   }
-  /* Die Linie füllt sich (vergangene Zeit), ab der Mitte oben im Uhrzeigersinn; solange die Zeit läuft, wird sie
-     bei jedem Bildschirmbild nachgezogen (flüssig statt in 200-ms-Schritten) */
-  let randRaf = 0;
   function randZeichnen() {
     randRaf = 0;
     const r = $("#kwRand"); if (!r || r.hidden) return;
     const rest = T.laeuft ? Math.max(0, T.ende - Date.now()) : restMs();
     const anteil = Math.max(0, Math.min(1, rest / T.dauer)), voll = hoch() ? (T.fertig ? 1 : 1 - anteil) : (T.fertig ? 0 : anteil);
     r.classList.toggle("ablauf", !hoch());
-    r.querySelector(".rest").setAttribute("stroke-dasharray", `${voll.toFixed(5)} 2`);
+    for (const t of randTeile) {
+      const a = Math.max(0, Math.min(1, (voll - t.von) / (t.bis - t.von))), w = Math.round(a * 1e5) / 1e5;
+      if (w === t.wert) continue; // unverändert: nichts neu zeichnen
+      if ((w > 0) !== (t.wert > 0)) t.el.setAttribute("visibility", w > 0 ? "visible" : "hidden");
+      if (w > 0) t.el.setAttribute("stroke-dasharray", `${w} 2`);
+      t.wert = w;
+    }
     if (T.laeuft) randRaf = requestAnimationFrame(randZeichnen);
   }
   KL.timerExtra = () => {
@@ -435,13 +458,12 @@
     const zeigen = KL.aktiv && T.modus === "ab" && (anzeige() === "rand" || (E().rand && angefangen));
     if (!zeigen) { if (r) r.hidden = true; cancelAnimationFrame(randRaf); randRaf = 0; return; }
     if (!r) {
-      r = document.createElementNS("http://www.w3.org/2000/svg", "svg"); r.id = "kwRand"; r.setAttribute("class", "kw-rand"); r.setAttribute("aria-hidden", "true");
-      r.innerHTML = `<path class="spur" pathLength="1"/><path class="rest" pathLength="1"/>`; document.body.append(r);
+      r = document.createElement("div"); r.id = "kwRand"; r.className = "kw-rand"; r.setAttribute("aria-hidden", "true"); document.body.append(r);
       addEventListener("resize", () => { randMass = ""; KL.timerExtra(); });
     }
     r.hidden = false;
     const w = innerWidth, h = innerHeight;
-    if (randMass !== w + "x" + h) { randMass = w + "x" + h; r.setAttribute("viewBox", `0 0 ${w} ${h}`); const d = randPfad(w, h); r.querySelectorAll("path").forEach(p => p.setAttribute("d", d)); }
+    if (randMass !== w + "x" + h) { randMass = w + "x" + h; randAufbauen(r, w, h); }
     if (!randRaf) randZeichnen();
     r.style.setProperty("--tf", farbeHex());
     const zn = zone(); r.classList.toggle("gelb", zn === "gelb"); r.classList.toggle("rot", zn === "rot"); r.classList.toggle("fertig", T.fertig);

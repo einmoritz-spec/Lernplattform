@@ -1016,7 +1016,8 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-tm-danach button.kein svg{width:45%;height:45%;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
 .kw-tm-danach button:hover{background:var(--flaeche)}
 .kw-tm-danach button.an{box-shadow:0 0 0 2.5px var(--akzent)}
-.kw-rand{position:fixed;inset:0;width:100%;height:100%;z-index:70;pointer-events:none;fill:none;--tf:#3d7be0}
+.kw-rand{position:fixed;inset:0;z-index:70;pointer-events:none;fill:none;--tf:#3d7be0;contain:strict}
+.kw-rand svg{position:absolute;will-change:transform}
 .kw-rand[hidden]{display:none}
 .kw-rand path{stroke-width:6;stroke-linecap:round}
 .kw-rand .spur{stroke:color-mix(in srgb,var(--tf) 14%,transparent)}
