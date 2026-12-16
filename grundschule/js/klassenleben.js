@@ -19,6 +19,7 @@
     zufall: SVG('<path d="M4 7h3.5c3.5 0 5.5 10 9 10H20M17.5 14.5L20 17l-2.5 2.5"/><path d="M4 17h3.5c1.3 0 2.4-1.4 3.4-3.2M13.1 10.2c1-1.8 2.1-3.2 3.4-3.2H20M17.5 4.5L20 7l-2.5 2.5"/>'),
     klasse: SVG('<path d="M4 19V8l8-4 8 4v11"/><path d="M9 19v-5h6v5"/>'),
     raum: SVG('<path d="M4 20V4h16v16z"/><path d="M4 14h5v6M15 4v6h5"/>'),
+    raster: SVG('<rect x="3" y="4" width="18" height="13" rx="1.6"/><path d="M12 4v13M8 21h8M12 17v4"/>'),
     extern: SVG('<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
   };
   const WIRKUNG = { aktivierend: "macht wach", konzentrierend: "fördert Konzentration", beruhigend: "beruhigt" };
@@ -145,6 +146,7 @@
         <div class="kl-box-titel"><small>${esc(e.unter)}</small><h2>${esc(e.titel)}</h2><p>${esc(e.kurz)}</p></div>
         <div class="kl-box-knoepfe">
           ${hatTafel(e) ? `<button class="knopf primaer" data-tafel data-tip="Tafelansicht (t)">${IC.tafel}Tafel</button>` : ""}
+          ${hatTafel(e) ? `<button class="kl-rund" data-tafeltool data-tip="Ins Tafeltool legen">${IC.raster}</button>` : ""}
           <button class="kl-rund${istGemerkt(e) ? " an" : ""}" data-merken data-tip="${istGemerkt(e) ? "Gemerkt" : "Merken"}">${IC.merk}</button>
           <button class="kl-rund" data-link data-tip="Link kopieren">${IC.link}</button>
           <button class="kl-rund" data-zu data-tip="Schließen (Esc)" aria-label="Schließen">${IC.zu}</button>
@@ -169,6 +171,7 @@
     el.addEventListener("click", ev => {
       if (ev.target === el || ev.target.closest("[data-zu]")) { zu(); return; }
       if (ev.target.closest("[data-tafel]")) { tafel(e); return; }
+      if (ev.target.closest("[data-tafeltool]")) { try { localStorage.setItem("gsp.kl.zurTafel", e.id); } catch { } zu(true); location.hash = "#/klasse/aktiv"; return; }
       const m = ev.target.closest("[data-merken]");
       if (m) { const an = window.Portal?.merkUmschalten?.(merkKey(e)); m.classList.toggle("an", !!an); m.dataset.tip = an ? "Gemerkt" : "Merken"; return; }
       const l = ev.target.closest("[data-link]");

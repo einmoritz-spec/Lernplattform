@@ -221,3 +221,29 @@ body.klt-offen{overflow:hidden}
 .klt-frage-box div{display:flex;justify-content:flex-end;gap:10px}
 .klt-frage-box .klt-chip{background:var(--flaeche);border-radius:10px;height:38px;padding:0 16px}
 .klt-frage-box .knopf{height:38px;padding:0 18px;background:var(--w);font-size:14.5px}
+
+/* ---------- im Tafeltool (js/klasse/aktiv.js): eingebettet und auf das Feld verkleinert ---------- */
+.kla{padding:0!important}
+.kw-seite.kla{position:relative}
+.kw-feld-inhalt.kla .kla-rahmen{top:40px}
+.kw-feld-inhalt.kla .kla-wahl{padding-top:48px}
+.kla-rahmen{position:absolute;inset:0;overflow:hidden}
+.kw-seite.kla{height:var(--kw-h)}
+.klt.eingebettet{position:absolute;inset:auto;left:50%;top:50%;width:100vw;height:100vh;z-index:auto;transform-origin:center;animation:none;background:none}
+.klt-wechsel{display:flex;align-items:center;gap:4px;border:0;background:none;cursor:pointer;padding:6px 8px;margin-left:-8px;border-radius:9px;max-width:46vw;overflow:hidden;white-space:nowrap}
+.klt-wechsel:hover{background:var(--flaeche);color:var(--tinte)}
+.klt-wechsel svg{width:16px;height:16px;flex:none}
+.kla-wahl{box-sizing:border-box;height:100%;width:100%;max-width:760px;margin:0 auto;padding:clamp(14px,4cqh,40px) clamp(14px,3cqw,30px);display:flex;flex-direction:column;gap:12px;color:var(--tinte)}
+.kla-wahl h2{margin:0;font:800 clamp(18px,3.4cqmin,26px) Nunito,sans-serif}
+.kla-such{height:40px;padding:0 14px;border:0;border-radius:11px;background:var(--karte);box-shadow:inset 0 0 0 1.5px var(--linie);font:600 15px Nunito,sans-serif;color:var(--tinte);outline:0}
+.kla-such:focus{box-shadow:inset 0 0 0 2px var(--akzent)}
+.kla-liste{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:8px}
+.kla-liste details{background:var(--karte);border-radius:13px;box-shadow:0 1px 2px rgba(30,38,51,.06)}
+.kla-liste summary{display:flex;align-items:center;gap:8px;padding:11px 14px;font:800 15.5px Nunito,sans-serif;color:var(--kl);cursor:pointer;list-style:none}
+.kla-liste summary::-webkit-details-marker{display:none}
+.kla-liste summary small{margin-left:auto;font-weight:700;color:var(--hell)}
+.kla-liste details>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2px 10px;padding:0 8px 10px}
+.kla-liste button{display:flex;align-items:center;gap:8px;padding:8px 8px;border:0;border-radius:9px;background:none;text-align:left;font:600 14.5px Nunito,sans-serif;color:var(--tinte);cursor:pointer}
+.kla-liste button:hover{background:var(--flaeche)}
+.kla-liste button b{font-weight:700;flex:1;min-width:0}
+.kla-liste button small{color:var(--hell);font-weight:700;white-space:nowrap}

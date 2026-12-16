@@ -70,7 +70,7 @@
     sgVorbeuge: svg(glied("M36 90V48") + glied("M36 48L62 62") + kopf(70, 70, 8) + glied("M60 62L58 88", 6.5) + boden()),
     sgAusfall: svg(glied("M64 90V72L50 66") + glied("M50 66L32 80L14 88") + glied("M50 66L58 42") + kopf(62, 30, 8) + glied("M57 46L68 90") + boden()),
     sgBrett: svg(glied("M14 86L70 62") + kopf(80, 56, 8) + glied("M68 64L68 90") + boden()),
-    sgKnie: svg(glied("M12 88L32 89L42 74L64 86") + kopf(76, 84, 7.5) + glied("M62 84L56 72L66 90", 7) + boden()),
+    sgKnie: svg(glied("M10 89H34L48 63L68 85") + kopf(80, 82, 7.5) + glied("M58 72L62 90", 6.5) + boden()),
     sgKobra: svg(glied("M10 88H46C56 88 62 78 64 64") + kopf(68, 50, 8) + glied("M64 64L62 90") + boden()),
     sgHund: svg(glied("M22 90L48 44L74 90") + kopf(66, 76, 7.5) + boden()),
 

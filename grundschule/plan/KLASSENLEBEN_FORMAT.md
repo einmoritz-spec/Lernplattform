@@ -72,3 +72,12 @@ Die Karte zeigt Titel, Satz und kleine Bilder (`bilder/_v/<fach>/exkursion/<id>.
 Piktogramme: `js/kl-figuren.js` (eine Figur im Stil von Sport-Piktogrammen, Hände als Umrisszeichnung, Akzent in der Wirkungsfarbe). Neue Bewegungen dort ergänzen und vor dem Push groß und klein per Screenshot prüfen. „Für die Kinder“: kurze Sätze in der Du-Form (Ihr-Form nur, wenn mehrere etwas zusammen tun), Signalwörter fett.
 
 Alle Rufer: automatisch im Takt (4–12 s) mit Restzeit-Ring, Vorlesen mit der Gerätestimme (Lautsprecher oben rechts). Neue Werkzeuge in `modi()` in `js/kl-tafel.js` ergänzen.
+
+## Immer auch im Tafeltool
+
+Jeder Eintrag mit Tafelansicht (eigenes Werkzeug über `tafel:` oder mindestens „Für die Kinder“-Regeln) erscheint automatisch im
+Tafeltool unter „Aktivierung“ (`js/klasse/aktiv.js`) – allein oder als Feld in der Anordnung neben Timer, Ampel usw. In der
+Detailkarte legt der Knopf „Ins Tafeltool legen“ den Eintrag direkt dorthin. Die Auswahl wird je Klasse gespeichert.
+Für neue Einträge heißt das: Kinderregeln und, wo es etwas zu zeigen gibt, ein eigenes Tafel-Werkzeug gehören von Anfang an dazu;
+Bilder und Symbole werden so lange nachgebessert, bis Kinder sie ohne Erklärung verstehen. Die Tafelansicht muss auch verkleinert
+im Feld funktionieren (keine festen Pixelmaße, Bedienung nur in `.klt-oben`/`.klt-unten`).
