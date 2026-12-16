@@ -306,3 +306,13 @@ Jahreszahlen „o. J.“ beim Anlegen am Impressum bzw. an den PDF-Metadaten pr�
 - **Kohl:** Märchenrätsel-Karten im Portal neu setzen (Titel korrigiert, Texte wörtlich) – ja.
 - **77 Einstiege:** kein Impressum, keine weiteren Seiten → nur das Vorhandene; APA ohne Jahr bis geklärt.
 - Ohne Antwort, daher nach Vorschlag: Bilderbuch als Abschnitt in `kinderbuch`; Mia-Lizenz CC BY-SA 4.0; Bewegte Mathematik als einzelne Karten (Auswahl); Taschengeldparagraph richtig nach § 110 BGB; Zebrafanclub-Überschrift beim Ordnen getrennt als Titel; Honigbiene weglassen; Lieder als Sammel-Eintrag „Liederbuch“.
+
+## 9. Stand der Umsetzung
+
+- [x] Etappe 1 (teilweise): 25 Quellen in `literatur.json` mit APA (neu: Beitrag in Sammelband, Körperschaft als Hrsg.), Lesefassungen unter `literatur/<fach>/`, Seitenkarte für Auszüge/Leseproben (`seitenkarte` in `literatur.json`, `buchSeite` in `app.js`); Druckvorlagen für pkhmk, mrkm, mrrt, zbt, zbfo, zbfs, rsl, flh, mia1/3/4/g. Mia-Hefte in Heftreihenfolge (A5) neu zusammengesetzt; Druckfehler berichtigt (Mal-Bus S. 10, Mal mit 2 und 4 S. 10, Geld S. 6/8).
+- [x] Etappe 2: Klassenleben „Kooperative Lernformen“ (Mathekonferenz, Think-Pair-Share, Lerntempoduett, Kugellager, Placemat) mit Druckvorlagen-Chips; Mathe-Themen verlinken. Klassenleben-Quellen jetzt mit „S.“-Links (`quelle: kürzel S; kürzel S`), `[[mat …]]` und `[[kürzel S]]` im Text.
+- [x] Etappe 3: Tipps für Bildergeschichten (Sachinfo + Für Kinder/Tafel), Bildfolgen „Tannenbaum“ und „Hebel“ im Baustein „Bildergeschichte“, Hebel-Thema.
+- [x] Etappe 4: Baustein „Mal-Bus“ (eigene Datei `js/blatt/bausteine-malbus.js` statt Modus der Rechentabelle – einfacher und mit eigenem Löser), Themen Einmaleins und Halbschriftlich, Mia im Baustein-Verzeichnis.
+- [x] Etappe 5: Stundeneinstieg (Mister X, Zahlendetektiv, Zahlen würfeln, Aufgabe des Tages, Rechentrickforscher, Schätzfrage, Sachaufgabe des Tages, Schnellgucken, Zählen mit Blubb, Fliegenklatschen, Richtig oder falsch, Angebotstisch, ABC-Methode, Vier Ecken, Kartenmemory); Spiele (Bewegte Mathematik: Hüpfschlange, Würfel-Aufgaben, Gruppen würfeln, Reise zu den Formen, Formen-Diktat, Körper-Suche, Ball-Zuwurf; Fußballquiz, Bingo, Wanderrechnen).
+- [ ] Etappe 6–12: Geld verstehen, Matherad-Sachinfo, Bilderbuch, Lesen (Blitzlesen-Modus), Lieder, Märchen/Fabeln (Märchenrätsel neu gesetzt), Deutschland-Thema, rsg/brs.
+- [ ] Offen: allgemeiner Baustein „Spielanleitung“ für Klassenleben-Spiele (ganz/halb/Viertel, wie „Spielanleitung Wald“), damit Bingo, Fußballquiz usw. druckbar sind.

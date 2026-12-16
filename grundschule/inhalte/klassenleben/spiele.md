@@ -360,3 +360,344 @@ kurz: Sechs Naturerfahrungsspiele für den Waldtag – Anleitungen, Bingo- und A
 - schatzkiste | Naturschatzkiste
 - alphabet | Waldalphabet
 - barfuss | Barfußpfad
+
+## Zählende Hüpfschlange {#huepfschlange}
+unter: Lernspiele Mathematik
+auch: spiele/Draußen und Natur
+kurz: Eine Zahlenschlange aus Kreide – die Kinder hüpfen von Feld zu Feld und zählen laut mit.
+dauer: 10
+klassen: 1
+sozialform: ganze Klasse, nacheinander
+bewegung: viel
+platz: viel
+material: Straßenkreide
+wirkung: aktivierend
+quelle: bwm 11
+
+### So geht's
+1. Mit Kreide wird eine Zahlenreihe auf den Boden gemalt – gerade, als Schlange oder als Schnecke.
+2. Die Kinder hüpfen nacheinander von Zahlenfeld zu Zahlenfeld und zählen laut mit.
+3. Sie hüpfen vorwärts und rückwärts.
+
+### Für die Kinder
+- Hüpf von Feld zu Feld.
+- **Zähl laut mit.**
+- Hüpf auch **rückwärts**.
+
+### Varianten
+- Jede zweite Zahl überhüpfen (1, 3, 5 … oder 2, 4, 6 …).
+- Auf eine genannte Zahl hüpfen; „Hüpf 3 Felder vor. Wo stehst du jetzt?“
+
+### Tipps
+- Felder groß genug malen und genug Abstand zwischen den Kindern lassen.
+
+### Wozu
+- Zahlwortreihe vorwärts und rückwärts festigen, mit dem ganzen Körper
+
+### Geändert
+Frage „Hüpf 3 Felder vor …“ aus „Zählen mit den Zahlenfeldern“ (bwm S. 12) übernommen.
+
+## Würfel-Aufgaben {#wuerfel-aufgaben}
+unter: Lernspiele Mathematik
+auch: bewegung/Bewegungspausen
+kurz: Ein Kind würfelt – und hüpft, klatscht oder zwinkert so oft, wie der Würfel zeigt.
+dauer: 5–10
+klassen: 1
+sozialform: Partner oder Kleingruppe
+bewegung: mittel
+platz: mittel
+material: Würfel (gern ein großer Schaumstoffwürfel)
+wirkung: aktivierend
+quelle: bwm 14
+
+### So geht's
+1. Ein Kind würfelt.
+2. Es bekommt eine Aufgabe, die mit der Augenzahl zusammenhängt, z. B. „Hüpfe so oft, wie es dir der Würfel anzeigt.“
+3. Haben die Kinder das Spiel verstanden, stellen sie sich die Aufgaben gegenseitig.
+
+### Für die Kinder
+- **Würfle.**
+- Hüpf, klatsch oder zwinker **so oft, wie der Würfel zeigt**.
+- Denk dir eine Aufgabe für dein Partnerkind aus.
+
+### Varianten
+- Mit so vielen Körperteilen den Boden berühren, wie der Würfel zeigt.
+- Die Würfelzahl mit einem Seil auf den Boden legen.
+- **Zwei Würfel:** Der erste zeigt, wie viele Kinder eine Gruppe bilden; der zweite, wie viele Körperteile der Gruppe noch den Boden berühren dürfen.
+
+### Wozu
+- Würfelbilder erkennen und Anzahlen in Bewegung umsetzen
+
+## Gruppen würfeln {#gruppen-wuerfeln}
+unter: Bewegungsspiele
+auch: gruppen/Gruppen losen
+kurz: Es wird gewürfelt – schnell finden sich so viele Kinder zusammen, wie der Würfel zeigt.
+dauer: 5
+klassen: 1–2
+sozialform: ganze Klasse
+bewegung: viel
+platz: viel
+material: großer Würfel
+wirkung: aktivierend
+quelle: bwm 15
+
+### So geht's
+1. Die Kinder bewegen sich frei im Raum (gern zu Musik).
+2. Die Lehrkraft würfelt und zeigt den Würfel.
+3. Schnell bilden so viele Kinder eine Gruppe, wie die Augenzahl zeigt.
+4. Kinder, die keine volle Gruppe finden, zählen laut nach, wie viele noch fehlen – dann geht es weiter.
+
+### Für die Kinder
+- Beweg dich im Raum.
+- Schau auf den Würfel: **So viele Kinder** gehen zusammen.
+- Wie viele fehlen noch?
+
+### Tipps
+- Gehen statt rennen; genug Platz lassen.
+
+### Wozu
+- Anzahlen schnell erfassen und herstellen
+- Nebenbei: schnell gemischte Gruppen bilden
+
+### Geändert
+Bei übrigen Kindern wird gezählt, wie viele fehlen – niemand scheidet aus.
+
+## Reise zu den Formen {#reise-zu-den-formen}
+unter: Bewegungsspiele
+kurz: Bei Musik laufen alle um Dreieck, Viereck und Kreis – stoppt die Musik, laufen alle in die gezeigte Form.
+dauer: 10
+klassen: 1–2
+sozialform: ganze Klasse
+bewegung: viel
+platz: viel
+material: Kreide oder Seile, Musik, Formkärtchen
+wirkung: aktivierend
+quelle: bwm 8
+
+### So geht's
+1. Auf den Boden werden ein großes Dreieck, ein großes Viereck und ein großer Kreis gezeichnet oder mit Seilen gelegt.
+2. Die Kinder bewegen sich zur Musik um die Formen herum.
+3. Endet die Musik, hält die Lehrkraft ein Kärtchen mit einer Form hoch (oder nennt sie).
+4. Schnell laufen alle in die Fläche dieser Form.
+
+### Für die Kinder
+- Beweg dich zur Musik.
+- Musik aus: **Lauf in die Form** auf der Karte.
+
+### Varianten
+- Bewegungsarten vorgeben: laufen, hüpfen, schreiten, schleichen.
+- Nur den Namen der Form sagen (ohne Bild).
+
+### Tipps
+- Die Formen groß genug machen, damit alle Platz haben.
+
+### Wozu
+- Ebene Figuren erkennen und benennen
+
+### Geändert
+In der Vorlage setzt das letzte Kind eine Runde aus – hier spielen alle weiter.
+
+## Formen-Diktat mit Kreide {#formen-diktat}
+unter: Lernspiele Mathematik
+auch: spiele/Draußen und Natur
+kurz: Die Lehrkraft beschreibt ein Bild aus Formen – die Kinder malen es mit Kreide auf den Boden.
+dauer: 10
+klassen: 1–2
+sozialform: ganze Klasse
+bewegung: mittel
+platz: viel
+material: Straßenkreide in mehreren Farben
+wirkung: konzentrierend
+quelle: bwm 7
+
+### So geht's
+1. Jedes Kind hat Kreide und einen Platz auf dem Hof.
+2. Die Lehrkraft sagt eine Form an: „Male ein grünes Dreieck!“
+3. Schwieriger: Es entsteht ein genau beschriebenes Bild. „Male ein grünes Dreieck. An einer Spitze vom Dreieck klebt ein roter Kreis. In dem roten Kreis ist ein lachendes Gesicht …“
+4. Zum Schluss vergleichen die Kinder ihre Bilder.
+
+### Für die Kinder
+- **Hör genau zu.**
+- Mal die Form in der richtigen Farbe.
+- Wo kommt die nächste Form hin?
+
+### Varianten
+- Formen auf Kärtchen zeigen statt ansagen.
+- Ein Kind beschreibt, die anderen malen.
+
+### Wozu
+- Formen benennen und Lagebeziehungen (an, in, neben, über) umsetzen
+- Genau zuhören
+
+## Körper-Suche {#koerper-suche}
+unter: Bewegungsspiele
+kurz: Geometrische Körper liegen verteilt – das erste Kind der Reihe läuft auf Ansage zum richtigen Körper.
+dauer: 10
+klassen: 1–2
+sozialform: ganze Klasse in einer Reihe
+bewegung: viel
+platz: viel
+material: geometrische Körper (Kugel, Würfel, Quader, Zylinder, Kegel …)
+wirkung: aktivierend
+quelle: bwm 8
+
+### So geht's
+1. Die Körper liegen weit verteilt auf einer Fläche.
+2. Die Kinder stehen in einer Reihe hintereinander.
+3. Das erste Kind bekommt eine Aufgabe: „Lauf zur Kugel!“ oder „Hüpf zum Würfel!“
+4. Es läuft hin, berührt den Körper und stellt sich hinten wieder an.
+
+### Für die Kinder
+- Hör auf die Aufgabe.
+- Lauf zum **richtigen Körper**.
+- Stell dich hinten wieder an.
+
+### Varianten
+- Leichter: Die Körper zusätzlich mit ihrer Farbe nennen.
+- Schwieriger: Eigenschaften nennen („Lauf zu einem Körper, der rollen kann!“).
+
+### Wozu
+- Geometrische Körper erkennen und benennen
+
+### Geändert
+„Rolle dich zur Walze!“ durch „Hüpf zum Würfel!“ ersetzt (Fachbegriff Zylinder statt Walze).
+
+## Ball-Zuwurf zählen {#ball-zuwurf}
+unter: Lernspiele Mathematik
+auch: spiele/Draußen und Natur
+kurz: Zu zweit werfen sich die Kinder einen Ball zu und zählen, wie oft er nicht herunterfällt.
+dauer: 5–10
+klassen: 1
+sozialform: Partner
+bewegung: mittel
+platz: viel
+material: je Paar ein Ball
+wirkung: aktivierend
+quelle: bwm 13
+
+### So geht's
+1. Zwei Kinder stehen sich gegenüber und werfen sich einen Ball zu.
+2. Sie zählen laut, wie oft sie werfen können, ohne dass der Ball auf dem Boden landet.
+3. Das Ergebnis kann auf einem Laufzettel notiert werden; dann versuchen sie, es zu übertreffen.
+
+### Für die Kinder
+- Werft euch den Ball zu.
+- **Zählt laut** mit.
+- Schreibt eure Zahl auf. Schafft ihr mehr?
+
+### Varianten
+- Allein: Ball hochwerfen und dabei zweimal klatschen oder dreimal auf einem Bein hüpfen.
+
+### Wozu
+- Zählen in Bewegung, eigene Ergebnisse vergleichen
+
+## Fußballquiz {#fussballquiz}
+unter: Kurzspiele
+auch: vertretung/5-Minuten-Füller
+kurz: Wer richtig antwortet, schießt den Ball an der Tafel ein Feld weiter Richtung Tor.
+dauer: 10–15
+klassen: 2–4
+sozialform: zwei Mannschaften
+bewegung: ruhig
+platz: wenig
+material: Tafel, Magnetball (oder Kreide)
+wirkung: aktivierend
+quelle: 77 motivierende Unterrichtseinstiege für die Grundschule (Verlag an der Ruhr), Idee „Fußballquiz“
+
+### So geht's
+1. Die Klasse wird in zwei Mannschaften geteilt (z. B. „1. FC Wand“ und „1. FC Fenster“).
+2. An die Tafel kommen ein Anstoßpunkt in der Mitte, zwei Tore an den Seiten und zwischen Anstoßpunkt und Tor je zwei weitere Punkte. Der Ball liegt auf dem Anstoßpunkt.
+3. Die Lehrkraft stellt eine Frage mit kurzer Antwort (höchstens zwei Wörter).
+4. Die Mannschaft, die richtig antwortet, schießt: Der Ball rückt ein Feld Richtung gegnerisches Tor.
+5. Das erste Tor kann frühestens nach drei Fragen fallen; meist geht der Ball oft hin und her.
+
+### Für die Kinder
+- Hör die Frage genau an.
+- Richtig geantwortet? **Der Ball rollt ein Feld weiter.**
+- Drei Felder – **Tor!**
+
+### Varianten
+- **Kind gegen Kind:** Immer ein Kind aus jeder Mannschaft bekommt die Frage; jedes Kind ist einmal pro Runde dran. So kommen auch stille Kinder zum Zug.
+- Auch zum Stundenabschluss oder in Vertretungsstunden.
+
+### Tipps
+- Mannschaften ausgeglichen zusammensetzen – dann bleibt das Spiel spannend.
+
+### Wozu
+- Vorwissen abfragen oder Gelerntes wiederholen, mit viel Spannung
+
+### Geändert
+Ablauf für die Kinder vereinfacht; Fragebeispiele bleiben dem Fach überlassen.
+
+## Bingo {#bingo}
+unter: Lernspiele Mathematik
+auch: spiele/Lernspiele Deutsch
+kurz: Jedes Kind trägt 16 Zahlen in ein 4 × 4-Feld ein – wer zuerst vier Ergebnisse in einer Reihe hat, ruft „Bingo!“.
+dauer: 10–15
+klassen: 1–4
+sozialform: einzeln, ganze Klasse
+bewegung: ruhig
+platz: wenig
+material: Blatt mit 4 × 4 Feldern (oder laminiert mit Folienstift)
+wirkung: konzentrierend
+quelle: 77 motivierende Unterrichtseinstiege für die Grundschule (Verlag an der Ruhr), Idee „Bingo“
+
+### So geht's
+1. Jedes Kind hat ein Feld mit 4 × 4 Kästchen.
+2. Die Lehrkraft diktiert 16 Zahlen (oder Wörter); die Kinder tragen sie in beliebiger Reihenfolge ein.
+3. Dann stellt die Lehrkraft Rechenaufgaben, deren Ergebnis eine der Zahlen ist. Die Kinder kreuzen das Ergebnis an.
+4. Wer zuerst vier Ergebnisse waagerecht, senkrecht oder diagonal angekreuzt hat, ruft „Bingo!“. Stimmen die Ergebnisse, hat das Kind die Runde gewonnen.
+
+### Für die Kinder
+- Schreib die Zahlen **irgendwo** in die Felder.
+- Rechne die Aufgabe. **Kreuz das Ergebnis an.**
+- Vier in einer Reihe? Ruf **„Bingo!“**
+
+### Varianten
+- **Deutsch:** Gegensatzpaare (Wort → Gegenteil ankreuzen).
+- **Sachunterricht:** Tierkinder und ihre Eltern.
+- Monatsnamen und Monatszahlen (Januar = 1), Uhrzeiten (15 Uhr = 3 Uhr nachmittags).
+
+### Tipps
+- Weil auch Glück dazugehört, haben alle Kinder eine Chance.
+- Laminierte Vorlagen lassen sich immer wieder benutzen.
+
+### Wozu
+- Rechnen oder Wortschatz üben mit Spannung
+
+### Geändert
+Uhrzeit-Beispiel genauer formuliert („15 Uhr = 3 Uhr nachmittags“).
+
+## Wanderrechnen {#wanderrechnen}
+unter: Lernspiele Mathematik
+auch: vertretung/Material ohne Vorbereitung
+kurz: Nach jedem Signal wandert das Arbeitsblatt zum nächsten Kind – und dort wird weitergerechnet.
+dauer: 10–15
+klassen: 1–4
+sozialform: einzeln, im Wechsel
+bewegung: ruhig
+platz: wenig
+material: vier oder fünf verschiedene Arbeitsblätter, Signal (Timer)
+wirkung: konzentrierend
+quelle: 77 motivierende Unterrichtseinstiege für die Grundschule (Verlag an der Ruhr), Idee „Wanderrechnen“
+
+### So geht's
+1. Vier oder fünf verschiedene Arbeitsblätter mit Aufgaben, die alle lösen können, werden verteilt. Gleiche Blätter liegen möglichst weit auseinander.
+2. Die Kinder rechnen in ihrem Tempo.
+3. Nach einer festen Zeit (z. B. zwei Minuten) ertönt ein Signal: Alle geben ihr Blatt an das nächste Kind weiter und rechnen sofort am neuen Blatt weiter.
+4. Das Spiel endet nach einer festen Zeit oder wenn das erste Blatt fertig ist.
+
+### Für die Kinder
+- Rechne, bis das **Signal** kommt.
+- Gib dein Blatt **weiter**.
+- Rechne am neuen Blatt weiter.
+
+### Varianten
+- In einer zweiten Runde werden die Aufgaben gegenseitig überprüft.
+
+### Tipps
+- Bei Gruppentischen oder U-Form die Weitergabe-Richtung vorher festlegen.
+- Den Timer im Tafeltool nutzen.
+
+### Wozu
+- Sich schnell auf neue Aufgaben einstellen, flexibel rechnen
