@@ -1,12 +1,10 @@
-/* Tafelansicht eines Themas: Kindertext, Bilder, Merksätze, Versuche und Wortschatz als große Folien für Smartboard/Beamer.
-   Liest die fertig gezeichnete Themenseite aus (keine eigene Datenquelle). Plan: plan/UNTERRICHT_GESTALTEN_PLAN.md, Etappe 2b.
-   Bedienung: ←/→ bzw. Tippen links/rechts, Esc schließt, Ziffern springen zu einer Folienart. */
+/* Tafelfolien eines Themas: Kindertext, Bilder, Merksätze, Versuche und Wortschatz als große Folien – gezeigt im Tafeltool
+   (Karte „Thema“, js/klasse/thema.js). Folien entstehen aus den Themendaten, die Inhalte bleiben auf der Themenseite.
+   Der Knopf „An die Tafel“ der Themenseite öffnet das Tafeltool mit diesem Thema (insTafeltool). Plan: plan/TAFELTOOL_PLAN.md. */
 (() => {
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const ic = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
   const ARTEN = { titel: "Thema", text: "Text", bild: "Bilder", merke: "Merksätze", versuch: "Versuche", wort: "Wörter" };
-  let folien = [], i = 0, el = null, ruheT = 0;
   let cssDa = false;
 
   /* reiner Inhalt ohne Seitenangaben, Belege, Knöpfe */
@@ -55,75 +53,8 @@
     }
     inhalt.style.fontSize = Math.floor(lo) + "px";
   }
-  function zeige(n) {
-    i = Math.max(0, Math.min(folien.length - 1, n));
-    const fo = folien[i];
-    $(".tf-folie", el).className = `tf-folie tf-f-${fo.art}`;
-    $(".tf-folie", el).innerHTML = `<div class="tf-inhalt">${fo.html}</div>`;
-    $(".tf-zahl", el).textContent = `${i + 1} / ${folien.length}`;
-    $$(".tf-arten button", el).forEach(b => b.classList.toggle("an", b.dataset.art === fo.art));
-    $(".tf-balken i", el).style.width = ((i + 1) / folien.length * 100) + "%";
-    const box = $(".tf-folie", el);
-    if (fo.art === "text" || fo.art === "merke" || fo.art === "versuch" || fo.art === "wort") requestAnimationFrame(() => einpassen(box));
-    $$("img", box).forEach(im => im.complete || im.addEventListener("load", () => einpassen(box), { once: true }));
-  }
-  function ruhig() { el?.classList.remove("ruhe"); clearTimeout(ruheT); ruheT = setTimeout(() => el?.classList.add("ruhe"), 2500); }
-  function taste(e) {
-    if (!el) return;
-    if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); zu(); return; }
-    if (["ArrowRight", "PageDown", " ", "Enter"].includes(e.key)) { e.preventDefault(); e.stopImmediatePropagation(); zeige(i + 1); }
-    else if (["ArrowLeft", "PageUp", "Backspace"].includes(e.key)) { e.preventDefault(); e.stopImmediatePropagation(); zeige(i - 1); }
-    else if (e.key === "Home") zeige(0);
-    else if (e.key === "End") zeige(folien.length - 1);
-    else if (/^[1-6]$/.test(e.key)) { const a = $$(".tf-arten button", el)[+e.key - 1]; a?.click(); }
-    ruhig();
-  }
-  function zu() {
-    document.removeEventListener("keydown", taste, true);
-    removeEventListener("resize", passen);
-    if (document.fullscreenElement) document.exitFullscreen?.();
-    el?.remove(); el = null; document.body.classList.remove("tf-offen");
-  }
-  const passen = () => el && einpassen($(".tf-folie", el));
-
-  function auf(t) {
-    cssLaden();
-    folien = sammeln(t);
-    const arten = [...new Set(folien.map(f => f.art))];
-    el = document.createElement("div"); el.className = "tf"; el.setAttribute("role", "dialog");
-    el.innerHTML = `<div class="tf-oben">
-        <b class="tf-titel">${esc(t.titel)}</b>
-        <div class="tf-arten">${arten.map(a => `<button data-art="${a}">${ARTEN[a]}</button>`).join("")}</div>
-        <span class="tf-zahl"></span>
-        ${t.id && t.fach ? `<button class="tf-k" data-tun="tafeltool" data-tip="Ins Tafeltool legen">${ic("M3 4h18v12H3zM8 20l4-4 4 4")}</button>` : ""}
-        <button class="tf-k" data-tun="voll" data-tip="Vollbild">${ic("M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5")}</button>
-        <button class="tf-k" data-tun="zu" data-tip="Schließen (Esc)">${ic("M6 6l12 12M18 6L6 18")}</button></div>
-      <div class="tf-folie"></div>
-      <button class="tf-pfeil links" data-tun="zurueck" aria-label="Zurück">${ic("M15 5l-7 7 7 7")}</button>
-      <button class="tf-pfeil rechts" data-tun="weiter" aria-label="Weiter">${ic("M9 5l7 7-7 7")}</button>
-      <div class="tf-balken"><i></i></div>`;
-    document.body.append(el); document.body.classList.add("tf-offen");
-    el.onclick = e => {
-      const b = e.target.closest("[data-tun], [data-art]");
-      if (b?.dataset.art) zeige(folien.findIndex(f => f.art === b.dataset.art));
-      else if (b?.dataset.tun === "zu") zu();
-      else if (b?.dataset.tun === "tafeltool") { const n = i; zu(); insTafeltool(t, folien[n]?.art, folien.slice(0, n + 1).filter(f => f.art === folien[n]?.art).length - 1); }
-      else if (b?.dataset.tun === "weiter") zeige(i + 1);
-      else if (b?.dataset.tun === "zurueck") zeige(i - 1);
-      else if (b?.dataset.tun === "voll") document.fullscreenElement ? document.exitFullscreen?.() : el.requestFullscreen?.().catch(() => { });
-      ruhig();
-    };
-    // Wischen auf Tablet/Handy
-    let x0 = null;
-    el.addEventListener("pointerdown", e => { x0 = e.clientX; });
-    el.addEventListener("pointerup", e => { if (x0 != null && Math.abs(e.clientX - x0) > 60 && !e.target.closest("button")) zeige(i + (e.clientX < x0 ? 1 : -1)); x0 = null; });
-    el.addEventListener("pointermove", ruhig);
-    document.addEventListener("keydown", taste, true);
-    addEventListener("resize", passen);
-    zeige(0); ruhig();
-  }
   /* Thema (mit aktueller Folie) im Tafeltool zeigen: Werkzeug „Thema“ der aktiven Klasse */
-  function insTafeltool(t, art, nr) {
+  function insTafeltool(t, art = "", nr = 0) {
     const neu = { fach: t.fach, id: t.id, art: art || "", nr: Math.max(0, nr || 0) };
     if (window.KL?.einst) { Object.assign(KL.einst("thema", {}), neu); KL.speichern(); }
     else try {
@@ -145,5 +76,5 @@
     return sammeln(t, h);
   }
   const cssLaden = () => { if (!cssDa && !document.querySelector('link[href="css/tafel.css"]')) { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "css/tafel.css"; document.head.append(l); } cssDa = true; };
-  window.Tafel = { auf, offen: () => !!el, folienAus, einpassen, cssLaden, ARTEN };
+  window.Tafel = { insTafeltool, folienAus, einpassen, cssLaden, ARTEN };
 })();

@@ -958,11 +958,6 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-werk.kw-thema{align-self:stretch;width:100%;flex:1}
 .kw-thema .kw-buehne{position:relative;align-self:stretch;width:100%;min-height:0}
 .kw-thema .tf-folie{margin:0;position:absolute;inset:0;padding:clamp(8px,2.5cqmin,40px) clamp(10px,4cqw,80px);box-sizing:border-box}
-.kw-thema .tf-folie.tf-f-titel .tf-inhalt{gap:3cqh}
-.kw-thema .tf-folie.tf-f-titel img{height:min(52cqh,520px);max-width:80cqw}
-.kw-thema .tf-folie.tf-f-titel h1{font-size:clamp(22px,6cqw,96px)}
-.kw-thema .tf-folie.tf-f-bild .tf-inhalt{gap:2cqh}
-.kw-thema .tf-folie.tf-f-bild p{font-size:clamp(13px,2.4cqw,32px)}
 .kw-th-arten{flex-wrap:wrap;justify-content:center}
 @container feld (max-width:520px){.kw-th-arten{display:none}}
 .kw-tb-box{margin-top:14px;padding-top:12px;border-top:1px solid var(--linie)}
@@ -979,8 +974,6 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-tb-neu svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
 .kw-tb-name{font:700 13px Nunito,sans-serif;border:1.5px solid var(--akzent);border-radius:10px;padding:6px 10px;width:170px;outline:none;background:var(--karte);color:var(--tinte)}
 .kw-fw-gruppe{font:800 11px Nunito,sans-serif;color:var(--hell);text-transform:uppercase;letter-spacing:.06em;padding:8px 10px 3px}.kw-fw-gruppe:first-child{padding-top:2px}
-.kw-thema .tf-folie.tf-f-bild img{flex:1 1 0;width:100%;height:0;min-height:0;object-fit:contain}
-.kw-thema .tf-folie{user-select:none}
 
 /* ---------- Timer: Formen, Danach-Bild, Rechtsklick-Menü, Rand-Timer (plan/TIMER_MENUE_PLAN.md) ---------- */
 .kw-t-danach-kreis{fill:var(--karte);filter:drop-shadow(0 2px 6px rgba(30,38,51,.18))}

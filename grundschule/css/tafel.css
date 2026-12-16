@@ -1,36 +1,17 @@
-/* Tafelansicht (js/tafel.js): Folien eines Themas groß an Smartboard/Beamer – ruhige, helle Fläche, große Kinderschrift */
-.tf{position:fixed;inset:0;z-index:200;background:var(--papier);display:flex;flex-direction:column;user-select:none;animation:tfAuf .2s ease-out}
-body.tf-offen{overflow:hidden}
-.tf-oben{display:flex;align-items:center;gap:14px;padding:12px 20px;transition:opacity .4s}
-.tf-titel{font-size:15px;font-weight:800;color:var(--grau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:28vw}
-.tf-arten{display:flex;gap:2px;margin:0 auto;background:var(--flaeche);border-radius:11px;padding:3px}
-.tf-arten button{border:0;background:none;font:700 13.5px Nunito,sans-serif;color:var(--grau);padding:6px 12px;border-radius:8px;cursor:pointer}
-.tf-arten button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(30,38,51,.12)}
-.tf-zahl{font:800 13px Nunito,sans-serif;color:var(--hell);font-variant-numeric:tabular-nums;min-width:56px;text-align:right}
-.tf-k{position:relative;width:36px;height:36px;border:0;border-radius:10px;background:none;color:var(--grau);display:grid;place-items:center;cursor:pointer}
-.tf-k:hover{background:var(--flaeche);color:var(--tinte)}
-.tf-k svg,.tf-pfeil svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.tf-folie{flex:1;min-height:0;margin:0 clamp(60px,7vw,120px) clamp(24px,4vh,48px);display:flex;align-items:center;justify-content:center;overflow:hidden}
+/* Tafelfolien eines Themas (js/tafel.js) – gezeigt im Tafeltool (js/klasse/thema.js); Größen in Container-Einheiten des Feldes */
+.tf-folie{display:flex;align-items:center;justify-content:center;overflow:hidden;user-select:none}
 .tf-inhalt{max-width:100%;max-height:100%;font-family:Andika,Nunito,sans-serif;line-height:1.5;animation:tfRein .3s ease-out}
-.tf-pfeil{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:96px;border:0;background:none;color:var(--hell);cursor:pointer;border-radius:14px;transition:opacity .4s}
-.tf-pfeil:hover{color:var(--tinte);background:var(--flaeche)}
-.tf-pfeil svg{width:30px;height:30px}
-.tf-pfeil.links{left:8px}.tf-pfeil.rechts{right:8px}
-.tf-balken{height:4px;background:var(--flaeche)}
-.tf-balken i{display:block;height:100%;background:var(--akzent);transition:width .3s}
-.tf.ruhe .tf-oben,.tf.ruhe .tf-pfeil{opacity:0}
-.tf.ruhe{cursor:none}
 
 /* Folienarten */
-.tf-folie.tf-f-titel .tf-inhalt{display:flex;flex-direction:column;align-items:center;gap:3vh;font-family:Nunito,sans-serif}
-.tf-folie.tf-f-titel img{height:min(48vh,420px);max-width:70vw;object-fit:contain}
-.tf-folie.tf-f-titel h1{margin:0;font-size:clamp(40px,6vw,96px);font-weight:800;text-align:center;line-height:1.1}
+.tf-folie.tf-f-titel .tf-inhalt{display:flex;flex-direction:column;align-items:center;gap:3cqh;font-family:Nunito,sans-serif}
+.tf-folie.tf-f-titel img{height:min(52cqh,520px);max-width:80cqw;object-fit:contain}
+.tf-folie.tf-f-titel h1{margin:0;font-size:clamp(22px,6cqw,96px);font-weight:800;text-align:center;line-height:1.1}
 .tf-folie.tf-f-text .tf-inhalt{max-width:min(1500px,100%)}
 .tf-folie.tf-f-text p{margin:0 0 .6em}
 .tf-folie.tf-f-text strong{color:var(--akzent)}
-.tf-folie.tf-f-bild .tf-inhalt{display:flex;flex-direction:column;align-items:center;gap:2vh;height:100%;width:100%}
-.tf-folie.tf-f-bild img{flex:1;min-height:0;max-width:100%;object-fit:contain;border-radius:12px}
-.tf-folie.tf-f-bild p{margin:0;font-size:clamp(18px,2vw,32px);font-weight:700;color:var(--grau);text-align:center}
+.tf-folie.tf-f-bild .tf-inhalt{display:flex;flex-direction:column;align-items:center;gap:2cqh;height:100%;width:100%}
+.tf-folie.tf-f-bild img{flex:1 1 0;width:100%;height:0;min-height:0;object-fit:contain;border-radius:12px}
+.tf-folie.tf-f-bild p{margin:0;font-size:clamp(13px,2.4cqw,32px);font-weight:700;color:var(--grau);text-align:center}
 .tf-merke{background:var(--akzent-hell);border-radius:.6em;padding:.8em 1.1em .8em 2.4em;position:relative;font-weight:700}
 .tf-merke::before{content:"!";position:absolute;left:.6em;top:.75em;width:1.2em;height:1.2em;border-radius:50%;background:var(--akzent);color:#fff;font:800 .8em/1.5 Nunito,sans-serif;text-align:center}
 .tf-merke p{margin:0 0 .4em}.tf-merke p:last-child{margin:0}
@@ -42,7 +23,5 @@ body.tf-offen{overflow:hidden}
 .tf-woerter>div{background:var(--karte);border-radius:.4em;padding:.4em .7em;box-shadow:0 2px 10px rgba(30,38,51,.07);display:flex;flex-direction:column}
 .tf-woerter b{color:var(--akzent);font-size:1.15em}
 .tf-woerter span{font-size:.62em;color:var(--grau);line-height:1.35;font-family:Nunito,sans-serif}
-@keyframes tfAuf{from{opacity:0}}
 @keyframes tfRein{from{opacity:0;transform:translateY(8px)}}
-@media (max-width:700px){.tf-folie{margin:0 14px 16px}.tf-pfeil{display:none}.tf-titel{display:none}.tf-arten{overflow-x:auto;max-width:70vw}}
 html.gs-dunkel .tf-folie.tf-f-bild img{background:#ece7dd}

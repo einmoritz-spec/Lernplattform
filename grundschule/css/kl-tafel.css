@@ -1,7 +1,6 @@
 /* Tafelansicht der Klassenleben-Einträge (js/kl-tafel.js) – ruhige helle Fläche, sehr große Schrift, wenige klare Farben.
    Kindertexte in Andika (gut lesbar), Rufe und Zahlen in Nunito. Akzent = Farbe der Wirkung (--w). */
 .klt{position:fixed;inset:0;z-index:220;display:flex;flex-direction:column;background:var(--papier);color:var(--tinte);user-select:none;animation:kltAuf .18s ease-out}
-body.klt-offen{overflow:hidden}
 @keyframes kltAuf{from{opacity:0}to{opacity:1}}
 .klt-oben{display:flex;align-items:center;gap:10px;padding:12px 18px;transition:opacity .4s}
 .klt-titel{font:800 15px Nunito,sans-serif;color:var(--grau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:26vw}
