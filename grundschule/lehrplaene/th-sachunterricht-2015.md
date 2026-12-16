@@ -634,7 +634,7 @@ notwendige Schutzmaßnahmen ableiten.
 
 ## Leistungseinschätzung
 ### Leistungseinschätzung
-#### th15-s-l0 | Leistungseinschätzung | 25
+#### th15-s-l0 | Leistungseinschätzung | 26
 Bis zur Veröffentlichung einer fachlichen Empfehlung des Thüringer Ministeriums für Bildung, Wissenschaft und Kultur gelten folgende Ausführungen.
 #### th15-s-l1 | Grundsätze | 26
 Im Fach Heimat- und Sachkunde stehen die Perspektiven einer komplexen Welt in ihren vielfältigen Relationen im Mittelpunkt, deshalb erfolgt die Einschätzung der Kompetenzentwicklung des Schülers ganzheitlich und bezieht alle Lernkompetenzen ein. Um die gesamte Lernentwicklung des Schülers zu erfassen und zu reflektieren wird vorausgesetzt, dass die individuelle Leistung mit Hilfe geeigneter Instrumente beobachtet, analysiert und eingeschätzt wird.
