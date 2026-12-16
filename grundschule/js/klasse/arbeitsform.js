@@ -15,7 +15,7 @@
       </div>
       <div class="kw-dock kw-a-leiste ${e.leiste ? "" : "zu"}">
         ${GRUPPEN.map(([g, n]) => `<div class="kw-a-gruppe"><span>${n}</span><div>${Object.entries(SYM).filter(([, s]) => s[1] === g).map(([k, s]) =>
-          `<button data-k="${k}" data-g="${g}" class="${e[g] === k ? "an" : ""}">${s[2]}<small>${s[0]}</small></button>`).join("")}</div></div>`).join("")}
+          `<button data-k="${k}" data-g="${g}" data-tip="${s[0].replace(/\u00ad|-\s/g, "")}" class="${e[g] === k ? "an" : ""}">${s[2]}<small>${s[0]}</small></button>`).join("")}</div></div>`).join("")}
         <button class="kw-rund leise kw-a-klapp" data-tip="${e.leiste ? "Auswahl einklappen" : "Auswahl zeigen"}">${ic(e.leiste ? "M6 9l6 6 6-6" : "M6 15l6-6 6 6")}</button>
       </div></div>`;
     $(".kw-a-leiste", el).onclick = ev => {

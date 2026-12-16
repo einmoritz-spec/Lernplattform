@@ -684,8 +684,8 @@ body.kw-modus .kw-seite.kw-raster{padding:0;height:var(--kw-h);min-height:0}
 .kw-feld.fokus:hover .kw-dock,.kw-feld.fokus:focus-within .kw-dock,.kw-feld.fokus.tipp .kw-dock{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 .kw-feld .kw-werk.bearbeiten .kw-dock{position:sticky;opacity:1;transform:none;pointer-events:auto;left:auto;margin:0 auto}
 /* Kopf des Feldes: Werkzeug wählen, groß zeigen – nur beim Überfahren */
-.kw-feld-kopf{position:absolute;z-index:4;top:8px;left:8px;right:8px;display:flex;justify-content:space-between;pointer-events:none;opacity:0;transform:translateY(-4px);transition:opacity .2s,transform .2s}
-.kw-feld:hover .kw-feld-kopf,.kw-feld.tipp .kw-feld-kopf,.kw-feld-kopf:focus-within{opacity:1;transform:none}
+.kw-feld-kopf{position:absolute;z-index:4;top:8px;left:50%;display:flex;gap:6px;pointer-events:none;opacity:0;transform:translate(-50%,-4px);transition:opacity .2s,transform .2s}
+.kw-feld:hover .kw-feld-kopf,.kw-feld.tipp .kw-feld-kopf,.kw-feld-kopf:focus-within{opacity:1;transform:translate(-50%,0)}
 .kw-feld-kopf>*{pointer-events:auto}
 .kw-feld-wahl,.kw-feld-gross{display:flex;align-items:center;gap:6px;height:32px;padding:0 10px 0 9px;border:0;border-radius:11px;cursor:pointer;text-decoration:none;
   background:color-mix(in srgb,var(--karte) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 4px 14px rgba(30,38,51,.1),0 0 0 1px var(--linie);
@@ -726,7 +726,6 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
   .kw-laut[data-stufe] .kw-buehne{background-position:50% 30%}
   .kw-l-rechts{width:min(600px,90cqw);max-width:none;min-width:0;text-align:center}
   .kw-tp-fokus{grid-template-columns:1fr}
-  .kw-tp-band{flex-wrap:wrap}
   .kw-tp-kachel{flex-basis:auto;min-height:110px;min-width:118px}
   .kw-tp-kachel b{font-size:clamp(13px,2cqw,18px)}
   .kw-tp-text b{font-size:clamp(38px,8cqw,96px)}
@@ -781,5 +780,52 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
   body.kw-modus .kw-seite.kw-raster{height:auto;min-height:var(--kw-h)}
   .kw-ra-raster{grid-template-columns:1fr!important;grid-template-rows:none!important;grid-template-areas:none!important;grid-auto-rows:min(78dvh,640px);height:auto}
   .kw-ra-raster>.kw-feld{grid-area:auto!important}
-  .kw-feld-kopf{opacity:1;transform:none}
+  .kw-feld-kopf{opacity:1;transform:translate(-50%,0)}
+}
+
+/* Arbeitsform im Feld: Auswahl nur als Symbole in einer Zeile (Name beim Überfahren) */
+.kw-a-gruppe button[data-tip]::after{display:none}
+.kw-feld .kw-a-leiste{align-items:center;gap:4px;padding:5px 6px}
+.kw-feld .kw-a-gruppe>span,.kw-feld .kw-a-gruppe button small{display:none}
+.kw-feld .kw-a-gruppe+.kw-a-gruppe{padding-left:6px;border-left:1px solid var(--linie)}
+.kw-feld .kw-a-gruppe button{width:auto;padding:3px;border-radius:11px;position:relative}
+.kw-feld .kw-a-gruppe button svg{width:clamp(28px,3.6cqw,38px);height:clamp(28px,3.6cqw,38px)}
+.kw-feld .kw-a-gruppe button[data-tip]::after{display:block;top:auto;bottom:calc(100% + 6px)}
+.kw-feld .kw-a-klapp{width:28px;height:28px}
+/* Tagesplan im Feld: Tagesband bleibt eine Zeile, Kacheln werden schmaler */
+.kw-feld-inhalt .kw-tp-band{flex-wrap:nowrap}
+.kw-feld-inhalt .kw-tp-kachel{min-width:0;padding-left:2px;padding-right:2px}
+.kw-feld-inhalt .kw-tp-kachel b{font-size:clamp(10px,min(1.6cqw,2.4cqh),17px);overflow-wrap:normal;hyphens:auto;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+@container feld (max-width:620px){
+  .kw-tp-kachel:not(.jetzt) b{display:none}
+  .kw-tp-kachel{border-radius:14px}
+}
+/* schmale Felder: Hauptknöpfe nur als Symbol, Auswahlleisten kompakter */
+@container feld (max-width:640px){
+  .kw-dock .kw-knopf.gross{font-size:0;gap:0;min-width:0;width:clamp(42px,9cqw,52px);padding:0;justify-content:center}
+  .kw-dock .kw-knopf.gross svg{margin:0}
+  .kw-dock .kw-seg button{padding:0 9px;font-size:12.5px}
+  .kw-dock{flex-wrap:wrap;row-gap:6px}
+}
+/* Tablet hochkant: quere Felder behalten ihr Querformat-Layout (die Hochformat-Regeln gelten nur für hohe Felder) */
+@media (max-aspect-ratio:1/1){
+  @container feld (min-aspect-ratio:1/1){
+    .kw-timer .kw-buehne,.kw-laut .kw-buehne{flex-direction:row;gap:clamp(24px,5cqw,96px)}
+    .kw-t-uhr,body.kw-voll .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 100px),48cqw);width:auto}
+    .kw-t-zahl{font-size:clamp(48px,12cqw,250px)}
+    .kw-l-ampel{flex-direction:column;--d:min(calc((var(--kw-h) - 2 * var(--kw-pad) - 170px) / 3.4),200px)}
+    .kw-l-rechts{width:fit-content;max-width:42cqw;min-width:min(420px,36cqw);text-align:left}
+    .kw-laut[data-stufe] .kw-buehne{background-position:50% 50%}
+    .kw-tp-fokus{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+    .kw-tp-fokus-karte{flex-direction:row;text-align:left;align-items:center}
+    .kw-tp-rest{align-items:flex-start}
+  }
+}
+/* mittelgroße Felder: Timer-Vorwahl nur bis 15 Min., Umschalter enger – Leisten bleiben einzeilig */
+@container feld (max-width:1100px){
+  .kw-t-vor button:nth-child(n+7){display:none}
+  .kw-t-vor button{min-width:0;padding:0 6px}
+  .kw-dock .kw-seg button{padding:0 9px;font-size:13px}
+  .kw-dock{gap:8px 10px}
+  .kw-gruppen .kw-dock .kw-rund{width:36px;height:36px}
 }
