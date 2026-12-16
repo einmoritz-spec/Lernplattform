@@ -36,6 +36,17 @@ link: https://… | Linktext         optional
 ### Geändert         was gegenüber der Vorlage geändert wurde (klein unten in der Detailkarte)
 ```
 
+## Sammel-Eintrag (Spiele, die in einem Thema stehen)
+Spiele, die fachlich in ein Thema gehören (z. B. die sechs Spiele der Waldexkursion im Thema Lebensraum Wald, Abschnitt „Exkursion“), stehen im Klassenleben nur **einmal gesammelt** als schlanker Verweis – nicht jedes einzeln:
+```
+## Spiele für die Waldexkursion {#waldexkursion}
+sammlung: sachunterricht/wald      Thema, in dem die Spiele stehen
+unter: Draußen und Natur
+kurz: Ein Satz.
+- naturentdecker | Wir werden Naturentdecker      id der Spielkarte (:::spiel) | Titel
+```
+Die Karte zeigt Titel, Satz und kleine Bilder (`bilder/_v/<fach>/exkursion/<id>.webp`); der Kopf springt zum Abschnitt, jedes Bild öffnet das Spiel (`#/thema/<fach>/<thema>?spiel=<id>`). Suche und Stundenplanung führen ebenfalls dorthin.
+
 ## Regeln für neue Einträge
 - Die Vorlage gründlich prüfen: Ist das Spiel sinnvoll, sicher und für die Grundschule geeignet? Abläufe vollständig und verständlich ausformulieren. Umschreiben und verbessern ist ausdrücklich erlaubt (Moritz, 16. Dez. 2026). Was sich gegenüber der Vorlage ändert, steht unter „Geändert“.
 - Nicht übernehmen: abwertende Bezeichnungen (z. B. „Indianer“), Gewalt-Rollen („Mörder“), Markennamen als Titel, Schweizer Ausdrücke (Glace, Rüebli …). Alles auf Deutsch, auch Titel (z. B. „Jukebox“ → „Musik-Stopp“).

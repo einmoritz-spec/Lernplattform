@@ -148,3 +148,16 @@ body.kl-pop-offen{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.kl-box,.kl-pop{transition:none}}
 html.gs-dunkel .kl-pop.da{background:rgba(0,0,0,.55)}
 html.gs-dunkel .kl-k{box-shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.2)}
+/* Sammel-Eintrag (z. B. Spiele für die Waldexkursion): schlanker Verweis aufs Thema */
+.kl-sammlung{grid-column:1/-1;display:flex;flex-direction:column;gap:6px;padding:12px 14px 13px;border:1px solid var(--linie);border-radius:14px;background:var(--karte)}
+.kl-s-kopf{display:flex;align-items:center;justify-content:space-between;gap:10px;color:inherit;text-decoration:none}
+.kl-s-kopf h4{margin:0;font-size:15.5px}
+.kl-s-kopf:hover h4{color:var(--akzent)}
+.kl-s-ziel{display:inline-flex;color:var(--grau,#8a939d)}.kl-s-ziel svg{width:16px;height:16px}
+.kl-sammlung>p{margin:0;font-size:13px;color:var(--grau,#6b7785);line-height:1.4}
+.kl-s-teile{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:4px}
+.kl-s-teile a{display:flex;flex-direction:column;gap:3px;color:inherit;text-decoration:none;font-size:11.5px;line-height:1.2}
+.kl-s-teile img{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:8px;background:#eef3e6;transition:transform .15s}
+.kl-s-teile a:hover img{transform:translateY(-2px)}
+.kl-s-teile span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:640px){.kl-s-teile{grid-template-columns:repeat(3,minmax(0,1fr))}}

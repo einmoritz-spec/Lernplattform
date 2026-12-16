@@ -349,3 +349,14 @@ quelle: f4f A21
 ### Wozu
 - Auge-Hand-Koordination
 - Zusammenarbeit
+
+## Spiele für die Waldexkursion {#waldexkursion}
+sammlung: sachunterricht/wald
+unter: Draußen und Natur
+kurz: Sechs Naturerfahrungsspiele für den Waldtag – Anleitungen, Bingo- und Aktionskarten zum Ausdrucken stehen im Thema Lebensraum Wald.
+- naturentdecker | Wir werden Naturentdecker
+- bingo | Wald-Bingo
+- memory | Wald-Memory
+- schatzkiste | Naturschatzkiste
+- alphabet | Waldalphabet
+- barfuss | Barfußpfad
