@@ -188,8 +188,42 @@
     });
   }
 
+  /* Timer neben einem anderen Werkzeug: Popover an der kleinen Uhr oben links.
+     Ein Tipp auf eine Dauer startet sofort; Pause, ±1 Min., zurück, zum großen Timer, ausblenden. */
+  const MINI_VOR = [1, 2, 3, 5, 10, 15, 20, 30];
+  KL.miniTimer = anker => {
+    const html = () => {
+      const laeuftAb = T.modus === "ab";
+      return `<div class="kw-mt-vor">${MINI_VOR.map(m => `<button data-m="${m}" class="${laeuftAb && T.dauer === m * 60e3 ? "an" : ""}">${m}<small>Min.</small></button>`).join("")}</div>
+      <div class="kw-mt-leiste">
+        ${laeuftAb ? `<button class="kw-rund" data-t="minus" data-tip="1 Minute weniger">${ic("M5 12h14")}</button>` : ""}
+        <button class="kw-knopf haupt" data-t="start">${T.laeuft ? ic('<rect x="6.5" y="5" width="3.6" height="14" rx="1" fill="currentColor" stroke="none"/><rect x="13.9" y="5" width="3.6" height="14" rx="1" fill="currentColor" stroke="none"/>') + "Pause" : ic('<path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/>') + (T.fertig ? "Neu" : T.rest !== T.dauer || T.gelaufen ? "Weiter" : "Start")}</button>
+        ${laeuftAb ? `<button class="kw-rund" data-t="plus" data-tip="1 Minute mehr">${ic("M12 5v14M5 12h14")}</button>` : ""}
+        <button class="kw-rund" data-t="zurueck" data-tip="Zurücksetzen">${ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4")}</button>
+      </div>
+      <div class="kw-mt-unten"><a href="#/klasse/timer">${ic('<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/>')}Großer Timer</a>
+        <button data-t="weg">${ic(KL.AUGE_ZU)}Ausblenden</button></div>`;
+    };
+    KL.pop(anker, html(), p => {
+      p.classList.add("kw-mt-pop");
+      const neu = () => { p.innerHTML = html(); KL.timerChip(); };
+      p.onclick = e => {
+        const m = e.target.closest("[data-m]");
+        if (m) { T.modus = "ab"; setzeDauer(+m.dataset.m * 60e3); startPause(); p.remove(); KL.timerChip(); return; }
+        const b = e.target.closest("[data-t]"); if (!b) { if (e.target.closest("a")) p.remove(); return; }
+        const t = b.dataset.t;
+        if (t === "start") { if (T.fertig) { zurueck(); } startPause(); }
+        else if (t === "plus") plus(1);
+        else if (t === "minus") plus(-1);
+        else if (t === "zurueck") zurueck();
+        else if (t === "weg") { zurueck(); T.mini = false; p.remove(); KL.timerChip(); return; }
+        neu();
+      };
+    });
+  };
+
   KL.werkzeug("timer", {
-    name: "Timer", ic: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/>',
+    name: "Timer", tasten: [["Leertaste", "Start / Pause"], ["r", "Zurücksetzen"], ["+ −", "1 Minute mehr / weniger"]], ic: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/>',
     zeige(seite) {
       el = seite;
       if (!T.laeuft && !T.fertig && T.rest === T.dauer && !T.gelaufen) { T.dauer = T.rest = E().dauer * 60e3; }

@@ -31,7 +31,7 @@
       if (!E().wiederholen) k.gezogen.push(...wahl.map(c => c.id));
       speichern(); rollt = false; zeichne(neueRunde);
     };
-    $(".kw-z-karten", el).classList.add("rollen");
+    $(".kw-z-karten", el).classList.add("rollen"); $(".kw-z-karten", el).classList.remove("wartet");
     rollen(0);
   }
 
@@ -42,10 +42,10 @@
     const n = Math.min(e.anzahl, da.length || 1), dran = da.filter(c => schon.has(c.id)).length;
     el.innerHTML = `<div class="kw-werk kw-ziehen">
       <div class="kw-buehne">
-        <div class="kw-z-karten n${n}">${Array.from({ length: n }, (_, i) => `<div class="kw-z-karte ${ergebnis[i] ? "voll" : ""}"><span class="kw-z-name ${ergebnis[i] ? "neu" : "leer"}">${ergebnis[i] ? esc(ergebnis[i].name) : "?"}</span></div>`).join("")}</div>
+        <div class="kw-z-karten n${n} ${ergebnis.length ? "" : "wartet"}">${Array.from({ length: n }, (_, i) => `<div class="kw-z-karte ${ergebnis[i] ? "voll" : ""}"><span class="kw-z-name ${ergebnis[i] ? "neu" : "leer"}">${ergebnis[i] ? esc(ergebnis[i].name) : "?"}</span></div>`).join("")}</div>
         ${neueRunde ? `<div class="kw-z-runde">Alle waren dran – neue Runde</div>` : ""}
-        ${e.wiederholen || !e.liste ? "" : `<div class="kw-z-liste"><div class="kw-z-stand">${dran} von ${da.length} waren dran</div>
-          <div class="kw-z-namen">${da.map(c => `<button data-id="${c.id}" class="${schon.has(c.id) ? "dran" : ""}" data-tip="${schon.has(c.id) ? "Wieder in den Topf" : "Als dran markieren"}">${esc(c.name)}</button>`).join("")}</div></div>`}
+        ${e.wiederholen || !e.liste ? "" : `<div class="kw-z-liste"><div class="kw-z-stand">${dran} von ${da.length} waren dran<button class="kw-z-da" data-tip="Wer fehlt heute? (a)">${k.kinder.length - da.length ? `${k.kinder.length - da.length} fehlen` : "alle da"}</button></div>
+          <div class="kw-z-namen">${da.map(c => `<button data-id="${c.id}" class="${schon.has(c.id) ? "dran" : ""} ${ergebnis.some(x => x.id === c.id) ? "jetzt" : ""}" data-tip="${schon.has(c.id) ? "Wieder in den Topf" : "Als dran markieren"}">${esc(c.name)}</button>`).join("")}</div></div>`}
       </div>
       <div class="kw-dock">
         <div class="kw-seg" id="kwZAnz">${[1, 2, 3].map(a => `<button data-a="${a}" class="${e.anzahl === a ? "an" : ""}">${a} ${a === 1 ? "Name" : "Namen"}</button>`).join("")}</div>
@@ -54,6 +54,7 @@
         <button class="kw-rund leise" id="kwZEinst" data-tip="Einstellungen">${ic(KL.ICON_EINST)}</button>
       </div></div>`;
     $("#kwZLos", el).onclick = ziehen;
+    $(".kw-z-da", el)?.addEventListener("click", () => KL.anwesenheit());
     $("#kwZAnz", el).onclick = ev => { const b = ev.target.closest("button"); if (!b) return; e.anzahl = +b.dataset.a; ergebnis = []; speichern(); zeichne(); };
     $("#kwZNeu", el)?.addEventListener("click", () => { k.gezogen = []; ergebnis = []; speichern(); zeichne(); });
     $(".kw-z-namen", el)?.addEventListener("click", ev => {
@@ -68,7 +69,7 @@
   }
 
   KL.werkzeug("ziehen", {
-    name: "Namen ziehen", ic: "M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5",
+    name: "Namen ziehen", tasten: [["Leertaste", "Ziehen"]], ic: "M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5",
     zeige(seite) {
       el = seite; ergebnis = []; zeichne();
       taste = ev => { if (ev.key === " " && !ev.target.matches("input, textarea, select, [contenteditable]")) { ev.preventDefault(); ziehen(); } };
