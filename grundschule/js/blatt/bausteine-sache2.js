@@ -1,6 +1,15 @@
 /* Arbeitsblatt – Sachunterricht (allgemeine Formate): Wissen, Gruppen, Kreislauf, Vergleich, Zeitleiste, Beobachtung, Karte, Stromkreis, Meinung, Beschriften */
 (() => {
 "use strict";
+/* Aufgabenstellung je Aufbau: Standardtexte werden beim Umschalten ersetzt, eigene bleiben (siehe AB.anwAbgleich) */
+const anwJe = (d, tab, k) => { if (!d.anw || Object.values(tab).includes(d.anw)) d.anw = tab[k] ?? Object.values(tab)[0]; };
+const GR_ANW = { karten: "Sortiere in die richtigen Gruppen.", tabelle: "Zu welcher Gruppe gehört es? Kreuze an." };
+const KL_ANW = { beschriften: "Schreibe die Stationen in die Kästchen.", nummern: "In welcher Reihenfolge passiert es? Nummeriere." };
+const KA_ANW = { lesen: "Schau auf den Plan und antworte.", einzeichnen: "Zeichne in den Plan ein.", himmel: "Schau auf den Plan und antworte." };
+const SK_ANW = { leuchtet: "Leuchtet die Lampe? Kreuze an.", zeichen: "Wie heißen die Schaltzeichen? Schreibe die Namen auf.", zeichnen: "Zeichne mit den Schaltzeichen einen Stromkreis, in dem die Lampe leuchtet." };
+const ME_ANW = { barometer: "Was meinst du? Kreuze an.", procontra: "Was spricht dafür, was spricht dagegen? Schreibe Gründe auf." };
+/* feste Texte auf dem Blatt – übersetzt in der Blattsprache (tools/sprachen_pruefen.py prüft sie) */
+AB.festeTexte = [...(AB.festeTexte || []), "Meine Meinung:", "Bauteile:", "Dafür spricht (Pro)", "Dagegen spricht (Contra)", "Das weiß ich schon", "Das möchte ich wissen", "Das habe ich gelernt"];
 const { satz, txt, txtBreite, S, FARBE, r2, baustein, lineatur, LINEATUR, mischen, zufall, umbrechen } = AB;
 const L = FARBE.loes, G = FARBE.grau;
 const K = c => c.size * AB.PT; // Schrifthöhe in mm
@@ -72,10 +81,18 @@ function spalten(y0, c, namen, items, d, art, optionen = {}) {
   let y = y0, svg = "", max = 0;
   const je = namen.map((_, i) => items.filter(it => it[1] === i));
   je.forEach(a => max = Math.max(max, a.length));
-  let hh = 0; const kopfZ = namen.map(n => umbrechen(n, cw - 4, { ...o, size: c.size * .85, b: true })); hh = Math.max(...kopfZ.map(z => z.length)) * K(c) * 1.15 + 4;
+  /* feste Spaltenköpfe (optionen.uebersetzen) in der Blattsprache: „Nur Übersetzung“ ersetzt sie, sonst klein darunter im Balken */
+  const SPR = optionen.uebersetzen ? AB.blattSprache?.(c) : null, ue = namen.map(n => SPR ? AB.zeilenUebersetzung?.(n, SPR.code) : null);
+  const kopfText = namen.map((n, i) => ue[i] && SPR.nur ? null : n);
+  let hh = 0; const kopfZ = kopfText.map(n => n == null ? [] : umbrechen(n, cw - 4, { ...o, size: c.size * .85, b: true }));
+  const ueSvg = (i, x, y0, nur) => ue[i] ? AB.uebersetzungSvg(ue[i], { x0: x + 2, y0, w: cw - 4, size: c.size * (nur ? .85 : .62), farbe: "#fff", code: SPR.code, mitte: true, fett: nur }) : { svg: "", h: 0 };
+  const ueH = namen.map((_, i) => ue[i] ? ueSvg(i, 0, 0, SPR.nur).h : 0);
+  hh = Math.max(...kopfZ.map((z, i) => z.length * K(c) * 1.15 + ueH[i])) + (SPR && !SPR.nur && ue.some(Boolean) ? 5.5 : 4);
   const block = (i, x, yy) => {
     let s = S.rect(x, yy, cw, hh, { fill: optionen.farben?.[i] || FARBEN[i % FARBEN.length], farbe: "none", rx: 1.5 });
-    kopfZ[i].forEach((z, j) => s += txt(x + cw / 2, yy + hh / 2 + K(c) * .36 - (kopfZ[i].length - 1) * K(c) * .575 + j * K(c) * 1.15, z, { ...o, size: c.size * .85, b: true, farbe: "#fff", anchor: "mitte" }));
+    const inhaltH = kopfZ[i].length * K(c) * 1.15 + ueH[i], oben = yy + (hh - inhaltH) / 2;
+    kopfZ[i].forEach((z, j) => s += txt(x + cw / 2, oben + K(c) * .93 + j * K(c) * 1.15, z, { ...o, size: c.size * .85, b: true, farbe: "#fff", anchor: "mitte" }));
+    if (ue[i]) s += ueSvg(i, x, oben + kopfZ[i].length * K(c) * 1.15 - (SPR.nur ? 0 : K(c) * .05), SPR.nur).svg;
     const n = Math.max(optionen.zeilen || 0, max, 1), Lz = lineatur(art, cw, n); s += g(x, yy + hh + 1, Lz.svg);
     if (c.loes) je[i].forEach((it, j) => { if (Lz.grund[j] != null) s += txt(x + (Lz.x0 || 0) + 1.5, yy + hh + 1 + Lz.grund[j], it[0], { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size), farbe: L }); });
     return { s, h: hh + 1 + Lz.h };
@@ -88,7 +105,8 @@ function spalten(y0, c, namen, items, d, art, optionen = {}) {
 /* =====================================================================
    Weiß ich – will ich wissen – habe gelernt
    ===================================================================== */
-baustein("wissen", {
+/* eigener Typ „kwl“ – „wissen“ ist die Wissen-Karte der Duden-Textaufgaben (vorher überdeckte sie diesen Baustein) */
+baustein("kwl", {
   name: "Weiß ich – will ich wissen", kat: "sache", such: "wissen vorwissen fragen gelernt kwl spalten thema einstieg abschluss",
   ic: "M4 4h16v16H4zM9.3 4v16M14.7 4v16M6 8h1.6M11 8h2M16.4 8h1.6",
   neu: () => ({ anw: "", thema: "", abschluss: true, zeilen: 6 }),
@@ -98,7 +116,7 @@ baustein("wissen", {
     const namen = ["Das weiß ich schon", "Das möchte ich wissen"].concat(d.abschluss !== false ? ["Das habe ich gelernt"] : []);
     let y = 0, svg = "";
     if (d.thema) { svg += txt(0, y + 6, d.thema, { ...o, size: c.size * 1.3, b: true }); y += 10; }
-    const s = spalten(y, c, namen, [], d, art, { zeilen: d.zeilen || 6, farben: ["#2d6cdf", "#8b5cf6", "#22a35a"] });
+    const s = spalten(y, c, namen, [], d, art, { zeilen: d.zeilen || 6, farben: ["#2d6cdf", "#8b5cf6", "#22a35a"], uebersetzen: true });
     return { h: y + s.h, svg: svg + s.svg, br: [] };
   },
 });
@@ -135,6 +153,7 @@ baustein("gruppen", {
     { t: "wahl", k: "modus", l: "Aufbau", o: [["karten", "Begriffe aufschreiben"], ["tabelle", "Ankreuzen"]] },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true }, { t: "wuerfel" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus !== "tabelle" }],
   gen(d) {
+    anwJe(d, GR_ANW, d.modus || "karten");
     const G0 = gruppeVon(d), k = G0.spalten.length, pool = mischen(G0.items), n = Math.max(2, Math.min(d.n || 8, pool.length || 2));
     const a = []; for (let i = 0; i < k; i++) { const e = pool.find(it => it[1] === i && !a.includes(it)); if (e) a.push(e); }
     for (const it of pool) { if (a.length >= n) break; if (!a.includes(it)) a.push(it); }
@@ -253,7 +272,7 @@ baustein("kreislauf", {
     { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "nummern" }, { t: "an", k: "mitte", l: "Titel in der Mitte", wenn: d => d.vorlage !== "eigen" },
     { t: "an", k: "farbig", l: "Farbig", standard: true }, { t: "wahl", k: "farbe", l: "Farben", o: Object.entries(FAMILIEN).map(([k, v]) => [k, v.name]), wenn: d => d.farbig !== false },
     { t: "wuerfel", l: "Anordnung mischen", wenn: d => d.modus === "nummern" }, { t: "lin", k: "lin", l: "Schreiblinien", wenn: d => d.modus !== "nummern" }],
-  gen(d) { const n = stationen(d).length; d.mix = mischen([...Array(n).keys()]); if (n > 2 && d.mix.every((v, i) => v === i)) d.mix.push(d.mix.shift()); },
+  gen(d) { anwJe(d, KL_ANW, d.modus || "beschriften"); const n = stationen(d).length; d.mix = mischen([...Array(n).keys()]); if (n > 2 && d.mix.every((v, i) => v === i)) d.mix.push(d.mix.shift()); },
   render(d, c) {
     kurzLin(d);
     const st = stationen(d).slice(0, 8), n = st.length, o = { fam: c.fam, size: c.size };
@@ -578,6 +597,7 @@ baustein("karte", {
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["lesen", "Was liegt wo? (ablesen)"], ["einzeichnen", "Einzeichnen"], ["himmel", "Himmelsrichtungen"]], gen: true },
     { t: "zahl", k: "sp", l: "Spalten (A–…)", min: 4, max: 8, gen: true }, { t: "zahl", k: "zl", l: "Zeilen", min: 4, max: 8, gen: true }, { t: "zahl", k: "n", l: "Anzahl Aufgaben", min: 2, max: 8, gen: true }, { t: "wuerfel" }],
   gen(d) {
+    anwJe(d, KA_ANW, d.modus || "lesen");
     const sp = d.sp || 5, zl = d.zl || 5, n = d.n || 4, zellen = mischen([...Array(sp * zl).keys()]).map(i => [i % sp, Math.floor(i / sp)]);
     d.map = KNAMEN.map((k, i) => [k, zellen[i][0], zellen[i][1]]);
     const at = (x, yy) => d.map.find(m => m[1] === x && m[2] === yy), F = [];
@@ -658,6 +678,7 @@ baustein("stromkreis", {
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 8, gen: true, wenn: d => d.modus === "leuchtet" }, { t: "zahl", k: "hoch", l: "Höhe des Zeichenfelds (mm)", min: 40, max: 120, wenn: d => d.modus === "zeichnen" },
     { t: "wuerfel", wenn: d => d.modus === "leuchtet" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "zeichen" }],
   gen(d) {
+    anwJe(d, SK_ANW, d.modus || "leuchtet");
     const n = d.n || 4, art = [{ }, { schalter: "zu" }, { schalter: "offen" }, { schalter: "zu", luecke: true }, { schalter: "zu", batterie: false }, { schalter: "keiner" }, { schalter: "offen", luecke: false }, { schalter: "keiner", luecke: true }];
     const gut = mischen(art.filter(leuchtet)), schlecht = mischen(art.filter(a => !leuchtet(a))), a = [];
     for (let i = 0; i < n; i++) a.push(i % 2 ? schlecht[Math.floor(i / 2) % schlecht.length] : gut[Math.floor(i / 2) % gut.length]);
@@ -675,7 +696,7 @@ baustein("stromkreis", {
     }
     if (d.modus === "zeichnen") {
       const hh = d.hoch || 60; let x = 0;
-      svg += txt(0, 4.5, "Bauteile:", { ...o, b: true, size: c.size * .85 }); x = txtBreite("Bauteile:", { ...o, b: true, size: c.size * .85 }) + 6;
+      const bt = AB.labelSprache(0, 4.5, "Bauteile:", { ...o, b: true, size: c.size * .85 }, c, c.w * .4); svg += bt.svg; x = bt.w + 6;
       [SCHALT[0], SCHALT[1], SCHALT[2], SCHALT[3]].forEach(([nm, fn]) => { svg += fn(x + 10, 4, FARBE.tinte); x += 25; if (x + 25 > c.w) x = c.w; });
       svg += S.rect(0, 11, c.w, hh, { d: .35, rx: 2, strich: "1.4 1" });
       if (c.loes) { const w = Math.min(c.w - 30, 90), h = Math.min(hh - 24, w * .55); svg += kreis((c.w - w) / 2, 11 + (hh - h) / 2, w, h, { schalter: "zu" }, L); }
@@ -712,14 +733,14 @@ baustein("meinung", {
     { t: "wahl", k: "thema", l: "Thema", o: Object.entries(MEINUNG).map(([k, v]) => [k, v.name]), gen: true, wenn: d => d.modus === "barometer" },
     { t: "zahl", k: "n", l: "Anzahl Aussagen", min: 1, max: 5, gen: true, wenn: d => d.modus === "barometer" }, { t: "wuerfel", wenn: d => d.modus === "barometer" },
     { t: "text", k: "frage", l: "Frage oder These", wenn: d => d.modus === "procontra" }, { t: "zahl", k: "zeilen", l: "Zeilen je Spalte", min: 2, max: 8, wenn: d => d.modus === "procontra" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "procontra" }],
-  gen(d) { d.items = mischen(MEINUNG[d.thema]?.s || MEINUNG.schule.s).slice(0, Math.max(1, d.n || 4)); },
+  gen(d) { anwJe(d, ME_ANW, d.modus || "barometer"); d.items = mischen(MEINUNG[d.thema]?.s || MEINUNG.schule.s).slice(0, Math.max(1, d.n || 4)); },
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, art = linArt(d, c);
     if (d.modus === "procontra") {
       let y = 0, svg = "";
       const q = satz([{ t: d.frage || "", b: true }], { w: c.w, size: c.size * 1.1, fam: c.fam, y0: 0 }); svg += q.svg; y += q.h + 3;
-      const s = spalten(y, c, ["Dafür spricht (Pro)", "Dagegen spricht (Contra)"], [], d, art, { zeilen: d.zeilen || 3, farben: ["#22a35a", "#e5484d"] }); svg += s.svg; y += s.h + 4;
-      svg += txt(0, y + 4, "Meine Meinung:", { ...o, b: true, farbe: "#2d6cdf" }); y += 5; const Lz = lineatur(art, c.w, 2); svg += g(0, y, Lz.svg); y += Lz.h;
+      const s = spalten(y, c, ["Dafür spricht (Pro)", "Dagegen spricht (Contra)"], [], d, art, { zeilen: d.zeilen || 3, farben: ["#22a35a", "#e5484d"], uebersetzen: true }); svg += s.svg; y += s.h + 4;
+      svg += AB.labelSprache(0, y + 4, "Meine Meinung:", { ...o, b: true, farbe: "#2d6cdf" }, c, c.w).svg; y += 5; const Lz = lineatur(art, c.w, 2); svg += g(0, y, Lz.svg); y += Lz.h;
       return { h: y, svg, br: [] };
     }
     const T = AB.kreuzTabelle(c, (d.items || []).map(t => [t, -1]), ["stimmt genau", "stimmt eher", "stimmt eher nicht", "stimmt gar nicht"], { zeile: 11 });

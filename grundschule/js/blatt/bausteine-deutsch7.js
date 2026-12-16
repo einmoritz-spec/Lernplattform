@@ -299,8 +299,9 @@ const MK_ANW = { haupt: "Unterstreiche den Hauptsatz blau und den Nebensatz rot.
     if (modus === "wort") return p.join("").replace(/\{([^}]*)\}/, "[$1]").replace(/\{([^}]*)\}/g, "$1");
     return p.map((t, i) => seg(t.replace(/[{}]/g, ""), i % 2 ? "r" : "b")).join("");
   };
+  const mkGen0 = B.markieren.gen;
   B.markieren.gen = function (d) {
-    if (d.buch || !AB.gsgIst(d.gsgm) || !MK[d.gsgm.slice(4)]) return;
+    if (d.buch || !AB.gsgIst(d.gsgm) || !MK[d.gsgm.slice(4)]) return mkGen0?.call(this, d);
     const [, wortArt, eintraege] = MK[d.gsgm.slice(4)], w = nimm(eintraege, d.mzahl || 4);
     d.text = w.map(e => mkSatz(e[1], d.mkmodus === "wort" ? "wort" : "haupt")).join("\n");
     d.art = d.mkmodus === "wort" ? "kreis" : "unter"; d.liste = false;

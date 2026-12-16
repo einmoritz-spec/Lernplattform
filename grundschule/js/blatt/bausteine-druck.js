@@ -64,16 +64,16 @@ baustein("merkplakat", {
     let inhalt = "", y = pad;
     const sym = d.symbol ? 18 : 0;
     if (d.symbol) inhalt += AB.symbol(d.symbol, pad, y, sym, rand);
-    const t = satz([{ t: d.titel || "", b: true, farbe: rand }], { fam: c.fam, size: tg, w: c.w - 2 * pad - sym - 4, x0: pad + sym + (sym ? 5 : 0), y0: y + (sym - tg * PT * 1.2) / 2 });
+    const t = AB.kopfSprache(d.titel || "", [{ t: d.titel || "", b: true, farbe: rand }], { fam: c.fam, size: tg, w: c.w - 2 * pad - sym - 4, x0: pad + sym + (sym ? 5 : 0), y0: y + (sym - tg * PT * 1.2) / 2, farbe: rand }, c, { fett: true });
     inhalt += t.svg; y += Math.max(sym, t.h) + 8;
     const bsp = String(d.beispiel || "").split("\n").map(s => s.trim()).filter(Boolean);
     const beispiele = gr => { let yy = 5, svg = ""; for (const b of bsp) { const s = satz(b, { fam: c.fam, size: gr, w: c.w - 2 * pad - 12, x0: pad + 6, y0: yy }); svg += s.svg; yy += s.h + 2; } return { svg, h: bsp.length ? yy + 3 : 0 }; };
-    let gm = mg, gb = bg, m = satz(d.text || "", { fam: c.fam, size: gm, w: c.w - 2 * pad, x0: pad, y0: y, lh: 1.4 }), B = beispiele(gb);
+    let gm = mg, gb = bg, m = AB.zeilenSprache(d.text || "", { fam: c.fam, size: gm, w: c.w - 2 * pad, x0: pad, y0: y, lh: 1.4 }, c), B = beispiele(gb);
     if (d.hoehe !== "inhalt") { // Plakat: Schrift so groß, dass Merksatz und Beispiele die Seite gut füllen
       const ziel = (nutzHoehe(c) - y - pad) * .78;
       for (let f = 2.2; f > 1; f -= .1) {
         gm = mg * f; gb = bg * Math.min(f, 1.8);
-        m = satz(d.text || "", { fam: c.fam, size: gm, w: c.w - 2 * pad, x0: pad, y0: y, lh: 1.35 }); B = beispiele(gb);
+        m = AB.zeilenSprache(d.text || "", { fam: c.fam, size: gm, w: c.w - 2 * pad, x0: pad, y0: y, lh: 1.35 }, c); B = beispiele(gb);
         if (m.h + (B.h ? B.h + 8 : 0) <= ziel) break;
       }
     }

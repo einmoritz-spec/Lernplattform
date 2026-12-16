@@ -952,7 +952,51 @@ function baustein(typ, def) {
      eine Einstellung, die neu erzeugt, gibt sie frei (AB.genFrei) */
   if (def.gen) { const g = def.gen; def = { ...def, gen(d, ...r) { if (d && d.buch) return; return g.call(this, d, ...r); } }; }
   B[typ] = { typ, ...def };
+  anwSchutz(B[typ]);
 }
+/* ---------- Aufgabenstellung und Forscherfrage folgen dem Aufgabentyp ----------
+   Wer den Aufgabentyp umschaltet (Geheimschrift: Selbstlaute vertauscht → Rückwärts, Nomen: Mehrzahl → Artikel …),
+   bekommt die passende Aufgabenstellung – auch wenn sie aus einem Buch oder einem Thema stammt (Duden-Wortlaut).
+   Selbst geschriebene Texte (d.anwEigen / d.frageEigen, gesetzt beim Bearbeiten) bleiben immer stehen, auch beim Neu-Erzeugen. */
+const ANW_TEXTE = [["anw", "anwEigen"], ["frageText", "frageEigen"]];
+function anwSchutz(def) {
+  const huelle = f => f && function (d, ...r) {
+    const halten = d && typeof d === "object" ? ANW_TEXTE.filter(([k, e]) => d[e] && String(d[k] ?? "").trim()).map(([k]) => [k, d[k]]) : [];
+    try { return f.call(this, d, ...r); } finally { for (const [k, v] of halten) d[k] = v; }
+  };
+  // als Eigenschaft: auch gen-Funktionen, die später ersetzt werden (bausteine-deutsch7.js …), sind geschützt
+  let h = huelle(def.gen);
+  Object.defineProperty(def, "gen", { configurable: true, enumerable: true, get: () => h || undefined, set: f => { h = huelle(f); } });
+}
+/* Standard-Aufgabenstellung und -Forscherfrage für den jetzigen Zustand: an einer Kopie neu erzeugt (ohne Buch-Inhalt) */
+function anwStandard(b) {
+  const def = B[b?.typ]; if (!def?.gen) return null;
+  let n0 = {}; try { n0 = def.neu?.() || {}; } catch { }
+  const k = JSON.parse(JSON.stringify(b)); delete k.buch;
+  for (const [x, e] of ANW_TEXTE) { delete k[e]; const st = n0[x] ?? (x === "anw" ? def.anw : undefined); if (st === undefined) delete k[x]; else k[x] = st; }
+  try { def.gen(k); } catch { return null; }
+  return Object.fromEntries(ANW_TEXTE.map(([x]) => [x, k[x]]));
+}
+/* nach dem Umschalten einer Einstellung: vor = Kopie des Bausteins davor */
+const anwAbgleich = (b, vor) => {
+  if (!vor || !B[b?.typ]?.gen) return false;
+  const sV = anwStandard(vor), sN = anwStandard(b); if (!sV || !sN) return false;
+  let geaendert = false;
+  for (const [k, e] of ANW_TEXTE) {
+    if (sN[k] === undefined || sV[k] === sN[k]) continue;   // diese Einstellung ändert die Aufgabenstellung nicht
+    if (b[e] && String(b[k] ?? "").trim()) continue;         // selbst geschrieben: bleibt
+    // eigener Wortlaut einer Vorlage (Buch, Thema) wird gemerkt und kommt beim Zurückschalten wieder
+    const alt = vor[k], merk = (b.anwVorlage ||= {}), m = (merk[k] ||= {});
+    if (alt && alt !== sV[k] && sV[k] != null) m[sV[k]] = alt;
+    b[k] = m[sN[k]] ?? sN[k];
+    if (!Object.keys(m).length) delete merk[k];
+    geaendert = true;
+  }
+  if (b.anwVorlage && !Object.keys(b.anwVorlage).length) delete b.anwVorlage;
+  return geaendert;
+};
+/* Aufgabenstellung oder Forscherfrage von Hand bearbeitet: ab jetzt fest (leer = wieder automatisch) */
+const anwEigenMerken = (b, k, v) => { const e = ANW_TEXTE.find(([x]) => x === k)?.[1]; if (!e || !b) return; if (String(v ?? "").trim()) b[e] = true; else delete b[e]; };
 /* Eigene Einträge: Jeder Baustein kann mit def.eigen die Option „Eigene Einträge“ bekommen.
    eigen: { felder: [{ k, l, z, modi?, beispiel, platzhalter? }], apply(d) → Liste nicht erkannter Zeilen, hinweis?, ohne?: ["n"], mischt?: bool, modusK?: "modus" }
    Die Eingabefelder erscheinen direkt unter der Aufgabe; Zufalls-Einstellungen (Anzahl …) verschwinden, solange eigene Einträge an sind. */
@@ -1245,5 +1289,5 @@ function rechne(a) {
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
 return { linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, leseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
-  S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, teilWert, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
+  anwAbgleich, anwEigenMerken, ANW_TEXTE, S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, teilWert, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();

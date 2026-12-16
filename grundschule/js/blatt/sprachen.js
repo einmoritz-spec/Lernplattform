@@ -42,7 +42,7 @@ AB.flagge = c => `<svg class="ab-flagge" viewBox="0 0 30 20" aria-hidden="true">
 /* Die Übersetzungsdaten (sprachen-*.js, zusammen 1,3 MB) werden erst geladen, wenn ein Blatt eine andere Sprache hat.
    AB.sprachenBereit(doc) vor dem Zeichnen abwarten; wird trotzdem früher übersetzt, startet AB.uebersetze das Laden selbst,
    verwirft die ungeübersetzt gezeichneten Zwischenergebnisse und zeichnet den Editor neu. */
-const DATEN = ["sprachen-1", "sprachen-2", "sprachen-ps", "sprachen-ckb", "sprachen-kmr", "sprachen-ur", "sprachen-neu", "sprachen-neu2", "sprachen-neu3", "sprachen-neu-bwgs", "sprachen-neu-duden", "sprachen-neu-dre", "sprachen-neu-gestalten", "sprachen-neu-wald"];
+const DATEN = ["sprachen-1", "sprachen-2", "sprachen-ps", "sprachen-ckb", "sprachen-kmr", "sprachen-ur", "sprachen-neu", "sprachen-neu2", "sprachen-neu3", "sprachen-neu-bwgs", "sprachen-neu-duden", "sprachen-neu-dre", "sprachen-neu-gestalten", "sprachen-neu-wald", "sprachen-neu-wissen"];
 let datenP = null, datenDa = false;
 AB.sprachDatenLaden = (neuZeichnen) => {
   datenP ||= (window.skripteLaden || (() => Promise.reject(new Error("skripteLaden fehlt"))))(DATEN)
@@ -66,7 +66,11 @@ function woerterbuch() {
 /* Text in Sätze teilen (Fragezeichen, Punkt, Ausrufezeichen; Zeilenumbrüche) */
 /* Sätze trennen – aber nicht nach Ordnungszahlen wie „3. Fall“, „1. Vergleichsstufe“ (Wortlaut aus den Büchern bleibt unverändert) */
 const ORDNUNG = /^(?:(?:Fall|Vergleichsstufe|Vergangenheitsform|Vergangenheit|Steigerungsstufe|Person|Stelle)\b|(?:und|oder|bis) \d+\.$)/;   // auch „die 1. und 2. Vergleichsstufe“
-const saetze = t => norm(t.replace(/\*\*|__|==|\\/g, "")).split(/(?<=[.?!])\s+/).reduce((l, x) => { if (l.length && /\d\.$/.test(l[l.length - 1]) && ORDNUNG.test(x)) l[l.length - 1] += " " + x; else l.push(x); return l; }, []).filter(Boolean);
+/* … und nicht nach Abkürzungen („d. h.“, „z. B.“, „u. a.“, „bzw.“, „ca.“) */
+const ABK = /(?:^|\s)(?:d\. h|z\. B|u\. a|o\. Ä|u\. U|bzw|ca|evtl|ggf|vgl)\.$/;
+const zusammen = (vorher, x) => (/\d\.$/.test(vorher) && ORDNUNG.test(x)) || ABK.test(vorher) || (/(?:^|\s)[dzuo]\.$/.test(vorher) && /^(?:h|B|a|Ä|U)\./.test(x));
+AB.satzZusammen = zusammen;
+const saetze = t => norm(t.replace(/\*\*|__|==|\\/g, "")).split(/(?<=[.?!])\s+/).reduce((l, x) => { if (l.length && zusammen(l[l.length - 1], x)) l[l.length - 1] += " " + x; else l.push(x); return l; }, []).filter(Boolean);
 /* liefert {t, fam, rtl, voll} oder null, wenn nichts davon übersetzt werden kann */
 AB.uebersetze = (text, code) => {
   const sp = SP[code]; if (!sp || !text) return null;
@@ -99,9 +103,68 @@ AB.satzSprache = (text, o, c, x = {}) => {
   const t = AB.satz(text, o), k = AB.uebersetzungSvg(u, { x0: o.x0 || 0, y0: (o.y0 || 0) + t.h + d * .02, w: o.w, size: o.size * .72, code: L.code, mitte: o.align === "mitte" });
   return { ...t, svg: t.svg + k.svg, h: t.h + k.h + d * .12 };
 };
+/* Wissens- und Merkkästen (Merkkasten, Merkplakat, Wissen-Karten …): Zeile für Zeile übersetzen.
+   Übersetzt wird nur eine Zeile, die vollständig im Wörterbuch steht – Geschichten, Wörterlisten, Beispiele und eigene Texte bleiben deutsch
+   (eine halb übersetzte Zeile würde bei „Nur Übersetzung“ Sätze verschlucken). Aufzählungszeichen („1.“, „**2.**“, „–“, „•“, „⁽¹⁾“) bleiben davor stehen. */
+const VORSATZ = /^\s*(?:\*\*)?(?:\d+[.)]|[a-z]\)|[-–•·]|⁽[\d⁰¹²³⁴⁵⁶⁷⁸⁹ ]+⁾|\(\d+\))(?:\*\*)?\s+/;
+AB.ohneVorsatz = z => String(z ?? "").replace(VORSATZ, "").trim();
+AB.zeilenUebersetzung = (zeile, code) => {
+  const z = String(zeile ?? ""), m = z.match(VORSATZ), vor = m ? m[0].replace(/\*\*/g, "").trim() : "", rest = (m ? z.slice(m[0].length) : z).trim();
+  if (!rest || !/[A-Za-zÄÖÜäöüß]/.test(rest)) return null;
+  const u = AB.uebersetze(rest, code);
+  return u?.voll ? { ...u, t: (vor ? vor + " " : "") + u.t } : null;
+};
+/* einzeilige Überschrift (auch als Lauf-Liste mit Farbe/Fett): übersetzt nur, wenn sie ganz im Wörterbuch steht */
+AB.kopfSprache = (text, runs, o, c, x = {}) => {
+  const L = AB.blattSprache(c); let u = L && text ? AB.zeilenUebersetzung(text, L.code) : null;
+  if (u && x.form) u = { ...u, t: x.form(u.t, L.code) };
+  if (!u) return AB.satz(runs || text, o);
+  const d = o.size * PT, mitte = o.align === "mitte";
+  if (L.nur) { const t = AB.uebersetzungSvg(u, { x0: o.x0 || 0, y0: o.y0 || 0, w: o.w, size: o.size, farbe: o.farbe || FARBE.tinte, code: L.code, mitte, fett: x.fett }); return { ...t, h: Math.max(t.h, d * 1.2) }; }
+  const t = AB.satz(runs || text, o), k = AB.uebersetzungSvg(u, { x0: o.x0 || 0, y0: (o.y0 || 0) + t.h + d * .02, w: o.w, size: o.size * .72, code: L.code, mitte });
+  return { ...t, svg: t.svg + k.svg, h: t.h + k.h + d * .12 };
+};
+/* einzeilige Beschriftung (txt) in der Blattsprache: „Nur Übersetzung“ ersetzt sie, sonst steht die Übersetzung klein und grau dahinter
+   (nur, wenn sie in wMax passt). Liefert { svg, w } – w ist die ganze Breite, damit dahinter Folgendes (Smileys, Linie …) richtig sitzt. */
+AB.labelSprache = (x, y, text, o, c, wMax = Infinity) => {
+  const L = AB.blattSprache(c), u = L ? AB.zeilenUebersetzung(text, L.code) : null, de = { svg: AB.txt(x, y, text, o), w: AB.txtBreite(text, o) };
+  if (!u) return de;
+  /* Übersetzung wie überall in der Noto-Schrift (AB.uebersetzungSvg), Grundlinie auf y */
+  const stueck = (x0, size, farbe, fett) => { const w = AB.mess(u.t, u.fam, size) + .5; return { svg: AB.uebersetzungSvg(u, { x0, y0: y - size * PT * .9, w, size, farbe, fett }).svg, w }; };
+  if (L.nur) { const t = stueck(x, o.size, o.farbe || FARBE.tinte, o.b); return { svg: t.svg, w: t.w }; }
+  const gap = o.size * PT * .45, sz = o.size * .72, wu = AB.mess(u.t, u.fam, sz);
+  if (de.w + gap + wu > wMax) return de;
+  const t = stueck(x + de.w + gap, sz, "#6b7785");
+  return { svg: de.svg + t.svg, w: de.w + gap + t.w };
+};
+/* steht in einem der Texte eine Zeile, die übersetzt wird? (Word-Ausgabe: dann als Bild mit Textfeldern statt als reiner Text) */
+AB.hatZeilenUebersetzung = (texte, c) => { const L = AB.blattSprache(c); return !!L && texte.some(t => String(t ?? "").split("\n").some(z => AB.zeilenUebersetzung(z, L.code))); };
+/* mehrzeiliger Text: übersetzbare Zeilen wie AB.kopfSprache, alle anderen Zeilen gemeinsam wie bisher mit AB.satz */
+AB.zeilenSprache = (text, o, c) => {
+  const L = AB.blattSprache(c), roh = String(text ?? "");
+  if (!L || !roh.trim()) return AB.satz(text, o);
+  const zl = roh.split("\n"), us = zl.map(z => AB.zeilenUebersetzung(z, L.code));
+  if (!us.some(Boolean)) return AB.satz(text, o);
+  const y0 = o.y0 || 0, d = o.size * PT; let y = y0, svg = "", block = [];
+  const leeren = () => {
+    if (!block.length) return;
+    const t = block.join("\n");
+    if (t.trim()) { const s = AB.satz(t, { ...o, y0: y }); svg += s.svg; y += s.h; } else y += block.length * d * (o.lh || 1.45);
+    block = [];
+  };
+  zl.forEach((z, i) => {
+    if (!us[i]) { block.push(z); return; }
+    leeren();
+    const t = AB.kopfSprache(z, null, { ...o, y0: y }, c); svg += t.svg; y += t.h;
+  });
+  leeren();
+  return { svg, h: y - y0, zeilen: [], breite: o.w };
+};
 /* Übersetzung zeichnen: umbrechen auf Breite w, links (bzw. bei Arabisch/Persisch rechts) bündig */
 AB.uebersetzungSvg = (u, o) => {
   const { x0 = 0, y0 = 0, w, size, farbe = "#6b7785" } = o, d = size * PT, lh = d * 1.32;
+  /* fett wie AB.txt bei Schriften ohne eigenen Fettschnitt: mit Kontur (geht so auch in die PDF) */
+  const fett = o.fett ? ` stroke="${farbe}" stroke-width="${r2(d * .045)}" stroke-linejoin="round"` : "";
   const zeilen = []; let z = "";
   for (const wort of u.t.split(" ")) { const probe = z ? z + " " + wort : wort; if (z && AB.mess(probe, u.fam, size) > w) { zeilen.push(z); z = wort; } else z = probe; }
   if (z) zeilen.push(z);
@@ -111,10 +174,10 @@ AB.uebersetzungSvg = (u, o) => {
     const y = y0 + d * .9 + i * lh;
     /* rechtsbündig über die gemessene Breite (ohne direction-Attribut, das die PDF-Ausgabe nicht kennt);
        das arabische Buchstabenzeichen U+061C an beiden Enden hält Satzzeichen auf der richtigen Seite */
-    if (o.mitte) { svg += `<text x="${r2(x0 + (w - AB.mess(t, u.fam, size)) / 2)}" y="${r2(y)}" font-family="${u.fam}" font-size="${r2(d)}" fill="${farbe}">${esc(u.rtl ? "\u061c" + t + "\u061c" : t)}</text>`; return; }
+    if (o.mitte) { svg += `<text x="${r2(x0 + (w - AB.mess(t, u.fam, size)) / 2)}" y="${r2(y)}" font-family="${u.fam}" font-size="${r2(d)}" fill="${farbe}"${fett}>${esc(u.rtl ? "\u061c" + t + "\u061c" : t)}</text>`; return; }
     svg += u.rtl
-      ? `<text x="${r2(x0 + w - AB.mess(t, u.fam, size))}" y="${r2(y)}" font-family="${u.fam}" font-size="${r2(d)}" fill="${farbe}">${esc("\u061c" + t + "\u061c")}</text>`
-      : `<text x="${r2(x0)}" y="${r2(y)}" font-family="${u.fam}" font-size="${r2(d)}" fill="${farbe}">${esc(t)}</text>`;
+      ? `<text x="${r2(x0 + w - AB.mess(t, u.fam, size))}" y="${r2(y)}" font-family="${u.fam}" font-size="${r2(d)}" fill="${farbe}"${fett}>${esc("\u061c" + t + "\u061c")}</text>`
+      : `<text x="${r2(x0)}" y="${r2(y)}" font-family="${u.fam}" font-size="${r2(d)}" fill="${farbe}"${fett}>${esc(t)}</text>`;
   });
   return { svg, h: zeilen.length * lh - (lh - d) + d * .25 };
 };

@@ -1,6 +1,8 @@
 /* Arbeitsblatt – Duden „Textaufgaben 4. Klasse“: Wissen-Karten und „Bist du fit?“-Tests */
 (() => {
 "use strict";
+/* feste Texte auf dem Blatt – übersetzt in der Blattsprache (tools/sprachen_pruefen.py prüft sie) */
+AB.festeTexte = [...(AB.festeTexte || []), "Wissen:", "Lies den Text und löse die Aufgaben.", "Frage:", "Antwort:"];
 const { satz, txt, S, FARBE, baustein } = AB;
 const WISSEN = () => AB.TA_WISSEN || [], FIT = () => AB.TA_FIT || [];
 const ohneS = t => AB.taOhneSeite ? AB.taOhneSeite(t) : t;
@@ -26,9 +28,11 @@ baustein("wissen", {
     const K = WISSEN().find(x => x[0] === d.karte) || WISSEN()[0]; if (!K) return { h: 10, svg: "" };
     const size = c.size, fam = c.fam, pad = 4, iw = c.w - 2 * pad;
     let y = pad, body = "";
-    const kopf = satz([{ t: "Wissen: ", b: true, farbe: "#3d6a99" }, { t: K[2], b: true }], { w: iw, size: size * 1.05, fam, align: "links", x0: pad, y0: y });
+    // Überschrift und Erklärung in der Blattsprache (Beispielaufgabe, Rechnung und Antwort bleiben deutsch – wie die Beispiele in den Merkkästen)
+    const kopf = AB.kopfSprache(K[2], [{ t: "Wissen: ", b: true, farbe: "#3d6a99" }, { t: K[2], b: true }], { w: iw, size: size * 1.05, fam, align: "links", x0: pad, y0: y }, c,
+      { fett: true, form: (t, code) => (AB.zeilenUebersetzung("Wissen:", code)?.t || "Wissen:") + " " + t });
     body += kopf.svg; y += kopf.h + 2;
-    if (d.regel !== false) { const r = satz(zeilen(K[3]), { w: iw, size, fam, align: "links", x0: pad, y0: y }); body += r.svg; y += r.h + 3; }
+    if (d.regel !== false) { const r = AB.zeilenSprache(K[3], { w: iw, size, fam, align: "links", x0: pad, y0: y }, c); body += r.svg; y += r.h + 3; }
     if (d.beispiel !== false) {
       const ix = pad, iw2 = iw - 2 * pad;
       const runs = [{ t: "Beispiel: ", b: true }, { t: K[4] }];
@@ -69,9 +73,9 @@ baustein("fit", {
     const T = FIT().find(x => x[0] === d.test) || FIT()[0]; if (!T) return { h: 10, svg: "" };
     const size = c.size, fam = c.fam, br = [];
     let y = 0, svg = "";
-    const kopf = satz([{ t: T[2], b: true }], { w: c.w, size: size * 1.15, fam, align: "links", x0: 0, y0: 0 });
+    const kopf = AB.kopfSprache(T[2], [{ t: T[2], b: true }], { w: c.w, size: size * 1.15, fam, align: "links", x0: 0, y0: 0 }, c, { fett: true });
     svg += kopf.svg; y += kopf.h + 1;
-    const hin = satz("Lies den Text und löse die Aufgaben.", { w: c.w, size: size * .9, fam, align: "links", x0: 0, y0: y, farbe: FARBE.grau }); svg += hin.svg; y += hin.h + 2;
+    const hin = AB.kopfSprache("Lies den Text und löse die Aufgaben.", null, { w: c.w, size: size * .9, fam, align: "links", x0: 0, y0: y, farbe: FARBE.grau }, c); svg += hin.svg; y += hin.h + 2;
     if (d.text !== false) {
       const t = satz(T[3], { w: c.w - 8, size, fam, align: "links", x0: 4, y0: y + 3 });
       svg += S.rect(0, y, c.w, t.h + 6, { d: .3, fill: FUELL, farbe: RAND, rx: 2 }) + t.svg; y += t.h + 9;
@@ -79,7 +83,7 @@ baustein("fit", {
     T[4].forEach(([anw, art, opt, ok, hoehe, loes], i) => {
       if (i) br.push(y);
       const x0 = 8, w = c.w - x0;
-      const a = satz(anw, { w, size, fam, align: "links", x0, y0: y });
+      const a = AB.kopfSprache(anw, null, { w, size, fam, align: "links", x0, y0: y }, c);   // Teilaufgabe in der Blattsprache
       svg += S.g(0, y, nummer(i + 1, size, fam)) + a.svg; y += a.h + 1.5;
       if (art === "kreuz") opt.forEach((o, k) => {
         const rich = c.loes && ok.includes(k);
@@ -118,16 +122,16 @@ baustein("fit", {
         y += kr.h + 2;
       }
       if (art === "frage") {
-        svg += txt(x0, y + size * .38 + 3, "Frage:", { fam, size: size * .9 });
-        const lx = x0 + size * 1.5 + 1;
+        const fl = AB.labelSprache(x0, y + size * .38 + 3, "Frage:", { fam, size: size * .9 }, c, c.w * .4); svg += fl.svg;
+        const lx = Math.max(x0 + size * 1.5 + 1, x0 + fl.w + 2);
         svg += S.linie(lx, y + 8, c.w, y + 8, { farbe: FARBE.grau, d: .3, strich: "1 1.2" });
         if (c.loes && loes) svg += satz(loes, { w: c.w - lx, size: size * .9, fam, align: "links", x0: lx, y0: y + 1.2, farbe: FARBE.loes }).svg;
         else svg += S.linie(x0, y + 16, c.w, y + 16, { farbe: FARBE.grau, d: .3, strich: "1 1.2" });
         y += 18;
       }
       if (art === "antwort") {
-        const lx = x0 + size * 1.5 + 1;
-        svg += txt(x0, y + size * .38 + 4, "Antwort:", { fam, size: size * .9 });
+        const al = AB.labelSprache(x0, y + size * .38 + 4, "Antwort:", { fam, size: size * .9 }, c, c.w * .4), lx = Math.max(x0 + size * 1.5 + 1, x0 + al.w + 2);
+        svg += al.svg;
         if (c.loes && loes) {
           const z = satz(loes, { w: c.w - lx, size: size * .9, fam, align: "links", x0: lx, y0: y + 1.2, farbe: FARBE.loes });
           svg += z.svg + S.linie(lx, y + Math.max(9, z.h + 3), c.w, y + Math.max(9, z.h + 3), { farbe: FARBE.hell, d: .3, strich: "1 1.2" }); y += Math.max(9, z.h + 3);
@@ -144,6 +148,7 @@ baustein("fit", {
 const hinweis = (W, t, o = {}) => W.p(t, o);
 AB.B.wissen.word = async (d, c, W) => {
   const K = WISSEN().find(x => x[0] === d.karte) || WISSEN()[0]; if (!K) return [];
+  if (AB.hatZeilenUebersetzung?.([K[2], K[3]], c)) return null;   // mit Übersetzung: wie auf dem Blatt (Bild mit Textfeldern)
   const inh = [W.p([{ t: "Wissen: " + K[2], b: true }])];
   if (d.regel !== false) inh.push(...W.text(K[3], { vor: 1 }));
   if (d.beispiel !== false) {
@@ -158,6 +163,7 @@ AB.B.wissen.word = async (d, c, W) => {
 };
 AB.B.fit.word = async (d, c, W) => {
   const T = FIT().find(x => x[0] === d.test) || FIT()[0]; if (!T) return [];
+  if (AB.hatZeilenUebersetzung?.(["Lies den Text und löse die Aufgaben.", ...T[4].map(a => a[0])], c)) return null;   // mit Übersetzung: wie auf dem Blatt
   const out = [W.p([{ t: T[2], b: true, size: c.size * 1.15 }], { nach: 1 }), W.p([{ t: "Lies den Text und löse die Aufgaben.", grau: true }])];
   if (d.text !== false) out.push(W.kasten([W.p(T[3])], { breite: c.w, fill: FUELL, farbe: RAND }));
   for (const [i, [anw, art, opt, ok, hoehe, loes]] of T[4].entries()) {

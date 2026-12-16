@@ -1,6 +1,8 @@
 /* Arbeitsblatt – Sachunterricht und Lernen: Forscherbogen, Steckbrief, Nachdenken */
 (() => {
 "use strict";
+/* feste Texte auf dem Blatt – übersetzt in der Blattsprache (tools/sprachen_pruefen.py prüft sie) */
+AB.festeTexte = [...(AB.festeTexte || []), "So sieht mein Versuch aus (Zeichnung):", "So hat es mir gefallen:", "So gut hat es geklappt:"];
 const { satz, txt, txtBreite, S, FARBE, PT, r2, baustein, lineatur, LINEATUR } = AB;
 const L = FARBE.loes;
 const g = (y, inner, x = 0) => `<g transform="translate(${r2(x)} ${r2(y)})">${inner}</g>`;
@@ -89,7 +91,7 @@ baustein("forscherbogen", {
           if (material.length) { const s = satz(material.map(m => "• " + m).join("    "), { w: c.w, size: c.size * .95, fam: c.fam, y0: y, lh: 1.5 }); svg += s.svg; y += s.h + 3; } else lin(2);
         } else if (id === "durchfuehrung") {
           if (v.schritte && d.versuch !== "eigen") { const s = satz(v.schritte, { w: c.w, size: c.size * .95, fam: c.fam, y0: y }); svg += s.svg; y += s.h + 2; }
-          svg += S.rect(0, y, c.w, 42, { d: .3, strich: "1.4 1", rx: 2 }) + txt(3, y + 4.5, "So sieht mein Versuch aus (Zeichnung):", { fam: AB.bs(), size: c.size * .62, farbe: FARBE.grau }); y += 45;
+          svg += S.rect(0, y, c.w, 42, { d: .3, strich: "1.4 1", rx: 2 }) + AB.labelSprache(3, y + 4.5, "So sieht mein Versuch aus (Zeichnung):", { fam: AB.bs(), size: c.size * .62, farbe: FARBE.grau }, c, c.w - 6).svg; y += 45;
         } else if (id === "beobachtung") lin(2, SATZ.beobachtung);
         else if (id === "ergebnis") lin(2, SATZ.ergebnis, v.ergebnis);
         br.push(y - 1);
@@ -131,7 +133,7 @@ baustein("steckbrief", {
       svg += g(y, Lz.svg + (i === 0 && d.name ? AB.txt(1.5 + (Lz.x0 || 0), Lz.grund[0], d.name, { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size) }) : ""), x0); y += Lz.h + 2;
     });
     if (bw) y = Math.max(y, y0 + bh + 2);
-    if (s.sterne) { svg += txt(0, y + 4, "So hat es mir gefallen:", { fam: c.fam, size: c.size * .78, b: true, farbe: "#2d6cdf" }); for (let i = 0; i < 5; i++) svg += AB.stern(48 + i * 7.5, y + 2.6, 3, "none", FARBE.linie); y += 8; }
+    if (s.sterne) { const gl = AB.labelSprache(0, y + 4, "So hat es mir gefallen:", { fam: c.fam, size: c.size * .78, b: true, farbe: "#2d6cdf" }, c, c.w - 42), sx = Math.max(48, gl.w + 6); svg += gl.svg; for (let i = 0; i < 5; i++) svg += AB.stern(sx + i * 7.5, y + 2.6, 3, "none", FARBE.linie); y += 8; }
     return { h: y, svg, br: [y] };
   },
 });
@@ -149,7 +151,7 @@ baustein("nachdenken", {
   render(d, c) {
     const art = linArt(d, c), o = { fam: c.fam, size: c.size };
     let y = 0, svg = ""; const br = [];
-    if (d.bewerten !== false) { svg += txt(0, y + 5.5, "So gut hat es geklappt:", { ...o, b: true }); const x0 = txtBreite("So gut hat es geklappt:", { ...o, b: true }) + 6; ["gut", "mittel", "schlecht"].forEach((a, i) => { svg += AB.smiley(x0 + 5 + i * 12, y + 4, 4.5, a); }); y += 12; }
+    if (d.bewerten !== false) { const kl = AB.labelSprache(0, y + 5.5, "So gut hat es geklappt:", { ...o, b: true }, c, c.w - 42); svg += kl.svg; const x0 = kl.w + 6; ["gut", "mittel", "schlecht"].forEach((a, i) => { svg += AB.smiley(x0 + 5 + i * 12, y + 4, 4.5, a); }); y += 12; }
     for (const [k, t] of IMPULSE) {
       if (!(d.impulse || []).includes(k)) continue;
       svg += txt(0, y + 4, t, { ...o, b: true }); y += 5;

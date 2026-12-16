@@ -2,6 +2,8 @@
    falsche Antworten führen in eine Sackgasse, die zur letzten richtigen Stelle zurückschickt. Die Nummern ergeben den Lesespur-Code. */
 (() => {
 "use strict";
+/* feste Texte auf dem Blatt – übersetzt in der Blattsprache (tools/sprachen_pruefen.py prüft sie) */
+AB.festeTexte = [...(AB.festeTexte || []), "Meine Lesespur:"];
 const { satz, txt, S, FARBE, PT, r2, mischen, baustein } = AB;
 const L = FARBE.loes;
 
@@ -186,7 +188,7 @@ baustein("lesespur", {
     reihen(abs.filter(a => a.art === "sack"), sn, (c.w - (sn - 1) * abst) / sn);
     // Lesespur-Code
     y += 2;
-    const lab = txt(0, y + 6, "Meine Lesespur:", { fam: c.fam, size: c.size, b: true }), lw = AB.txtBreite("Meine Lesespur:", { fam: c.fam, size: c.size, b: true }) + 4;
+    const ls = AB.labelSprache(0, y + 6, "Meine Lesespur:", { fam: c.fam, size: c.size, b: true }, c, c.w * .45), lab = ls.svg, lw = ls.w + 4;
     svg += lab;
     const code = d.ls.code, kb = Math.min(9, (c.w - lw) / (code.length * 1.8)), schr = kb * .8;
     code.forEach((n, i) => {
