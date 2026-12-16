@@ -188,21 +188,34 @@ body.kw-voll .kw-t-uhr{height:min(calc(100dvh - 2 * var(--kw-pad)),52vw)}
 
 /* ---------- Lautstärke ---------- */
 .kw-laut .kw-buehne{gap:clamp(30px,6vw,120px)}
-.kw-l-ampel{display:flex;flex-direction:column;gap:min(2.2vh,18px);padding:min(2.4vh,22px);background:linear-gradient(160deg,#3b414b,#22262c);border-radius:min(7vh,56px);box-shadow:0 18px 44px rgba(30,38,51,.26),inset 0 1px 0 rgba(255,255,255,.08)}
-.kw-l-lampe{width:min(calc((var(--kw-h) - 2 * var(--kw-pad) - 190px) / 3.3),190px);min-width:64px;aspect-ratio:1;border-radius:50%;border:0;cursor:pointer;transition:background .35s,box-shadow .35s,transform .35s;box-shadow:inset 0 4px 12px rgba(0,0,0,.45)}
-body.kw-voll .kw-l-lampe{width:min(calc((100dvh - 2 * var(--kw-pad) - 90px) / 3.3),230px)}
+/* Ampel als grafische Anzeige: drei runde Lichter auf einer hellen Karte, das aktive groß, farbig und mit Gesicht */
+.kw-laut{--lg:#2fb36b;--ly:#f2b52b;--lr:#ec5a48}
+.kw-laut .kw-buehne{border-radius:40px;transition:background .6s}
+.kw-laut[data-stufe=gruen] .kw-buehne{background:radial-gradient(ellipse 60% 75% at 50% 50%,color-mix(in srgb,var(--lg) 13%,transparent),transparent 70%)}
+.kw-laut[data-stufe=gelb] .kw-buehne{background:radial-gradient(ellipse 60% 75% at 50% 50%,color-mix(in srgb,var(--ly) 16%,transparent),transparent 70%)}
+.kw-laut[data-stufe=rot] .kw-buehne{background:radial-gradient(ellipse 60% 75% at 50% 50%,color-mix(in srgb,var(--lr) 14%,transparent),transparent 70%)}
+.kw-l-ampel{--d:min(calc((var(--kw-h) - 2 * var(--kw-pad) - 170px) / 3.4),200px);display:flex;flex-direction:column;align-items:center;gap:calc(var(--d) * .13);padding:calc(var(--d) * .16);
+  background:var(--karte);border-radius:999px;box-shadow:0 18px 50px rgba(30,38,51,.10),0 0 0 1px var(--linie)}
+.kw-l-lampe{width:var(--d);aspect-ratio:1;min-width:60px;border-radius:50%;border:0;padding:0;cursor:pointer;display:grid;place-items:center;
+  transition:background .4s,box-shadow .4s,transform .4s cubic-bezier(.3,1.4,.5,1),color .4s;transform:scale(.8)}
+.kw-l-lampe svg{width:62%;height:62%;opacity:0;transform:scale(.7);transition:opacity .35s,transform .4s cubic-bezier(.3,1.5,.5,1)}
 .mit-mic .kw-l-lampe{cursor:default}
-.kw-l-lampe.rot{background:radial-gradient(circle at 40% 36%,#6b2e28,#3d1b18 70%)}
-.kw-l-lampe.gelb{background:radial-gradient(circle at 40% 36%,#6a5524,#3a2f14 70%)}
-.kw-l-lampe.gruen{background:radial-gradient(circle at 40% 36%,#285a3b,#15301f 70%)}
-.kw-l-lampe.an{transform:scale(1.03)}
-.kw-l-lampe.rot.an{background:radial-gradient(circle at 38% 34%,#ffc1b6 0,#f4644f 36%,#c9382a 78%);box-shadow:0 0 0 5px rgba(244,100,79,.18),0 0 70px rgba(244,100,79,.7)}
-.kw-l-lampe.gelb.an{background:radial-gradient(circle at 38% 34%,#fff1bd 0,#f8c63f 38%,#d39a10 80%);box-shadow:0 0 0 5px rgba(248,198,63,.2),0 0 70px rgba(248,198,63,.7)}
-.kw-l-lampe.gruen.an{background:radial-gradient(circle at 38% 34%,#c4f5d3 0,#43c672 38%,#1f8f52 80%);box-shadow:0 0 0 5px rgba(67,198,114,.2),0 0 70px rgba(67,198,114,.65)}
-.kw-l-rechts{display:flex;flex-direction:column;gap:clamp(20px,3vh,36px);width:min(600px,42vw)}
+.kw-l-lampe.gruen{background:color-mix(in srgb,var(--lg) 16%,var(--karte))}
+.kw-l-lampe.gelb{background:color-mix(in srgb,var(--ly) 18%,var(--karte))}
+.kw-l-lampe.rot{background:color-mix(in srgb,var(--lr) 15%,var(--karte))}
+.kw-l-lampe:not(.an):hover{transform:scale(.84)}
+.kw-l-lampe.an{transform:scale(1);color:#fff}
+.kw-l-lampe.an svg{opacity:.95;transform:none}
+.kw-l-lampe.gruen.an{background:radial-gradient(circle at 36% 30%,color-mix(in srgb,var(--lg) 70%,#fff),var(--lg) 62%);box-shadow:0 14px 44px color-mix(in srgb,var(--lg) 50%,transparent),0 0 0 calc(var(--d) * .06) color-mix(in srgb,var(--lg) 16%,transparent)}
+.kw-l-lampe.gelb.an{background:radial-gradient(circle at 36% 30%,color-mix(in srgb,var(--ly) 65%,#fff),var(--ly) 62%);box-shadow:0 14px 44px color-mix(in srgb,var(--ly) 55%,transparent),0 0 0 calc(var(--d) * .06) color-mix(in srgb,var(--ly) 18%,transparent)}
+.kw-l-lampe.rot.an{background:radial-gradient(circle at 36% 30%,color-mix(in srgb,var(--lr) 65%,#fff),var(--lr) 62%);box-shadow:0 14px 44px color-mix(in srgb,var(--lr) 50%,transparent),0 0 0 calc(var(--d) * .06) color-mix(in srgb,var(--lr) 16%,transparent)}
+.kw-l-lampe.rot.an{animation:kwWackel .5s ease-in-out 2}
+@keyframes kwWackel{25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
+.kw-l-rechts{display:flex;flex-direction:column;gap:clamp(20px,3vh,36px);width:fit-content;max-width:42vw;min-width:min(420px,36vw)}
 .kw-l-status b{display:block;font:800 clamp(46px,6.6vw,130px)/1 Nunito,sans-serif;letter-spacing:-.02em;transition:color .35s}
 .kw-l-status span{display:block;margin-top:.4em;font:700 clamp(18px,1.9vw,32px)/1.2 Nunito,sans-serif;color:var(--grau)}
 [data-stufe=gruen] .kw-l-status b{color:#1f8f52}
+.kw-l-status b{font-size:clamp(46px,6.6vw,140px)}
 [data-stufe=gelb] .kw-l-status b{color:#c48a00}
 [data-stufe=rot] .kw-l-status b{color:#d0392a}
 .kw-l-hinweis{font-size:14px;color:var(--grau)}
@@ -215,7 +228,7 @@ body.kw-voll .kw-l-lampe{width:min(calc((100dvh - 2 * var(--kw-pad) - 90px) / 3.
 .kw-l-marke.rot{background:#b23a27}
 .kw-l-marke::before{content:"";position:absolute;inset:-6px -12px}
 .kw-l-punkt{width:12px;height:12px;border-radius:50%;display:inline-block}
-.kw-l-punkt.gruen{background:#3fbf6a}.kw-l-punkt.gelb{background:#f6c445}.kw-l-punkt.rot{background:#e2513b}
+.kw-l-punkt.gruen{background:#2fb36b}.kw-l-punkt.gelb{background:#f2b52b}.kw-l-punkt.rot{background:#ec5a48}
 
 /* ---------- Arbeitsform ---------- */
 .kw-arbeit .kw-buehne{flex-direction:column;gap:clamp(14px,3vh,34px)}
@@ -242,7 +255,7 @@ body.kw-voll .kw-a-auftrag:empty{visibility:hidden}
 .kw-a-gruppe>span{display:block;font-size:11px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.06em;margin:0 0 3px 6px}
 .kw-a-gruppe>div{display:flex;gap:3px}
 .kw-a-gruppe button{border:0;background:none;cursor:pointer;width:74px;padding:4px 2px 6px;border-radius:13px;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--grau)}
-.kw-a-gruppe button svg{width:44px;height:44px}
+.kw-a-gruppe button svg{width:46px;height:46px}
 .kw-a-gruppe button small{font:700 11px/1.2 Nunito,sans-serif;text-align:center;hyphens:manual;overflow-wrap:anywhere}
 .kw-a-gruppe button:hover{background:var(--flaeche)}
 .kw-a-gruppe button.an{background:var(--akzent-hell);color:var(--akzent)}
@@ -402,9 +415,9 @@ body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4vw,120px)}
   .kw-t-uhr{height:auto;width:min(84vw,calc(var(--kw-h) - 2 * var(--kw-pad) - 340px))}
   body.kw-voll .kw-t-uhr{width:min(88vw,calc(100dvh - 2 * var(--kw-pad) - 260px));height:auto}
   .kw-t-zahl{font-size:clamp(64px,17vw,180px)}
-  .kw-l-ampel{flex-direction:row}
-  .kw-l-lampe,body.kw-voll .kw-l-lampe{width:min(24vw,170px)}
-  .kw-l-rechts{width:min(600px,90vw);text-align:center}
+  .kw-l-ampel{flex-direction:row;--d:min(24vw,170px)}
+  .kw-laut[data-stufe] .kw-buehne{background-position:50% 30%}
+  .kw-l-rechts{width:min(600px,90vw);max-width:none;min-width:0;text-align:center}
 }
 @media (max-width:900px){
   .kw-a-karten{flex-wrap:wrap}
@@ -451,6 +464,3 @@ html.gs-dunkel .kw-li-regel.ja{background:#24402f}
 html.gs-dunkel .kw-g-warn{background:#4a4128;color:#f4d98a}
 html.gs-dunkel .kw-knopf.gefahr{background:#4a2b27;color:#f2a093}
 html.gs-dunkel .kw-a-karte,html.gs-dunkel .kw-z-karte{box-shadow:0 10px 34px rgba(0,0,0,.35)}
-/* Piktogramme haben dunkle Konturen: im dunklen Modus auf hellem Grund */
-html.gs-dunkel .kw-a-karte svg{background:#ece7dd;border-radius:24px}
-html.gs-dunkel .kw-a-gruppe button svg{background:#ece7dd;border-radius:10px}

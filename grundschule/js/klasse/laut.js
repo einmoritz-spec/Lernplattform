@@ -41,6 +41,13 @@
     }
     const f = $(".kw-l-fuell", el); if (f) f.style.width = pegel.toFixed(1) + "%";
   }
+  /* Gesichter in den Lichtern: lächelnd, neutral, unzufrieden – so verstehen auch Kinder, die noch nicht lesen */
+  const AUGEN = '<circle cx="35" cy="40" r="5.5"/><circle cx="65" cy="40" r="5.5"/>';
+  const GESICHT = [
+    `<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor">${AUGEN}</g><path d="M30 60 Q50 78 70 60" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>`,
+    `<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor">${AUGEN}</g><path d="M33 66 H67" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>`,
+    `<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor">${AUGEN}</g><path d="M31 72 Q50 56 69 72" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>`,
+  ];
   const STATUS = [["Leise", "So ist es gut."], ["Etwas leiser", "Es wird zu laut."], ["Zu laut!", "Bitte leise sein."]];
   function ampel() {
     if (!el) return;
@@ -55,7 +62,7 @@
     el.innerHTML = `<div class="kw-werk kw-laut ${mic ? "mit-mic" : "hand"}">
       <div class="kw-buehne">
         <div class="kw-l-ampel" role="group" aria-label="Ampel">
-          ${[2, 1, 0].map(s => `<button class="kw-l-lampe ${FARBE[s]}" data-s="${s}" ${mic ? "tabindex=-1" : ""} aria-label="${["Grün", "Gelb", "Rot"][s]}"></button>`).join("")}
+          ${[2, 1, 0].map(s => `<button class="kw-l-lampe ${FARBE[s]}" data-s="${s}" ${mic ? "tabindex=-1" : ""} aria-label="${["Grün", "Gelb", "Rot"][s]}">${GESICHT[s]}</button>`).join("")}
         </div>
         <div class="kw-l-rechts">
           <div class="kw-l-status" aria-live="polite"></div>
