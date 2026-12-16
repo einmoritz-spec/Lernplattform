@@ -196,7 +196,7 @@
       el.innerHTML = `<div class="kw-werk kw-timer">
         <div class="kw-buehne">
           <div class="kw-t-uhr"></div>
-          <div class="kw-t-anzeige"><div class="kw-t-zahl" data-tip="Zeit eintippen"></div><div class="kw-t-info"></div></div>
+          <div class="kw-t-anzeige"><div class="kw-t-zahl"></div><div class="kw-t-info"></div></div>
         </div>
         <div class="kw-dock">
           <div class="kw-seg kw-t-modus"><button data-modus="ab">Timer</button><button data-modus="auf">Stoppuhr</button></div>

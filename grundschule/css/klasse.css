@@ -22,8 +22,9 @@ body.kw-modus.kopf-weg{--kw-h:100dvh}
 /* ---------- Vollbild ---------- */
 body.kw-voll{--kw-h:100dvh;--kw-pad:clamp(16px,2.6vh,34px)}
 body.kw-voll #kopf{display:none}
-body.kw-voll .kw-dock{position:fixed;z-index:60;left:0;right:0;margin-inline:auto;width:fit-content;bottom:max(16px,env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}
-body.kw-voll.kw-ruhig .kw-dock{opacity:0;transform:translateY(18px);pointer-events:none}
+/* die Steuerleiste bleibt an ihrem Platz (verdeckt nichts) und blendet sich in Ruhe nur aus */
+body.kw-voll.kw-ruhig .kw-dock{opacity:0;transform:translateY(10px);pointer-events:none}
+body.kw-voll .kw-seite{padding-bottom:max(var(--kw-pad),env(safe-area-inset-bottom))}
 body.kw-voll.kw-ruhig{cursor:none}
 .kw-vl{position:fixed;z-index:70;top:max(14px,env(safe-area-inset-top));left:0;right:0;margin-inline:auto;width:fit-content;display:flex;align-items:center;gap:6px;
   background:color-mix(in srgb,var(--karte) 92%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:18px;padding:5px;
@@ -146,7 +147,7 @@ body.kw-oben .kw-x{opacity:1;transform:none;pointer-events:auto}
 .kw-timer{--tf:#3d7be0}
 .kw-timer .kw-buehne{gap:clamp(24px,5vw,96px)}
 .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 100px),48vw);aspect-ratio:1;flex:none;touch-action:none;cursor:grab;user-select:none}
-body.kw-voll .kw-t-uhr{height:min(calc(100dvh - 2 * var(--kw-pad)),52vw)}
+body.kw-voll .kw-t-uhr{height:min(calc(100dvh - 2 * var(--kw-pad) - 124px),52vw)}
 .laeuft .kw-t-uhr,.stoppuhr .kw-t-uhr{cursor:default}
 .kw-t-uhr svg{width:100%;height:100%;display:block;overflow:visible;stroke:none}
 .kw-t-rand{fill:url(#kwTRand);filter:drop-shadow(0 14px 30px rgba(30,38,51,.13)) drop-shadow(0 2px 4px rgba(30,38,51,.06))}
@@ -472,7 +473,7 @@ body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4vw,120px)}
 @media (max-aspect-ratio:1/1){
   .kw-timer .kw-buehne,.kw-laut .kw-buehne{flex-direction:column;gap:clamp(14px,3vh,34px)}
   .kw-t-uhr{height:auto;width:min(84vw,calc(var(--kw-h) - 2 * var(--kw-pad) - 340px))}
-  body.kw-voll .kw-t-uhr{width:min(88vw,calc(100dvh - 2 * var(--kw-pad) - 260px));height:auto}
+  body.kw-voll .kw-t-uhr{width:min(88vw,calc(100dvh - 2 * var(--kw-pad) - 330px));height:auto}
   .kw-t-zahl{font-size:clamp(64px,17vw,180px)}
   .kw-l-ampel{flex-direction:row;--d:min(24vw,170px)}
   .kw-laut[data-stufe] .kw-buehne{background-position:50% 30%}
