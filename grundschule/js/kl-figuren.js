@@ -27,6 +27,8 @@
   /* Hände als Umrisszeichnung: Form aus dicken Linien, erst dunkel (Rand), dann hell darüber – ergibt eine saubere Kontur */
   const form = (wege, w, rand = 4) => (rand ? wege.map(d => `<path d="${d}" stroke="currentColor" stroke-width="${w + 2 * rand}" ${G}/>`).join("") : "")
     + wege.map(d => `<path class="klf-h" d="${d}" stroke-width="${w}" ${G}/>`).join("");
+  /* mehrere Teile zu einer Form mit gemeinsamer Kontur */
+  const verein = teile => teile.map(([p, w]) => p.map(d => `<path d="${d}" stroke="currentColor" stroke-width="${w + 6.8}" ${G}/>`).join("")).join("") + teile.map(([p, w]) => form(p, w, 0)).join("");
   const TELLER = ["M-4 7H6", "M-3 15H4"];
   const hand = (x, y, rot, sp, kl) => `<g class="${kl}"><g transform="translate(${x} ${y}) rotate(${rot}) scale(${sp} 1)">${form(TELLER, 17)}${form(["M-10.5 -4V-24", "M-3.5 -7V-31", "M3.5 -7V-29", "M10.5 -4V-21", "M-12 10L-22 -3"], 5.4)}${form(TELLER, 17, 0)}</g></g>`;
 
@@ -36,10 +38,11 @@
     /* ---------- Klatsch-Yoga ---------- */
     /* zwei Hände von der Seite, die aufeinanderschlagen (wie das Klatsch-Emoji) */
     klatschen: svg(a("M14 30q-8 8-6 20", 4) + `<g class="klf-l">${profil(40, 58, -38)}</g><g class="klf-r">${profil(56, 66, -20)}</g>` + `<g class="klf-funke">${a("M66 18l4-10M78 27l9-6M83 41h11")}</g>`),
-    /* Hand von der Seite: Daumen und Mittelfinger pressen aufeinander, Zeigefinger locker nach oben */
-    schnipsen: svg(`<g transform="translate(-2 -6) scale(.9)">` + form(["M31 92L38 76"], 15, 3.5) + form(["M40 66L52 62"], 22, 3.5) + form(["M48 52L52 24"], 8.5, 3.5) + form(["M40 74L64 62L78 40"], 9, 3.5)
-      + `<g class="klf-finger">${form(["M56 50L74 52L80 44"], 9, 3.5)}</g>` + form(["M40 66L52 62"], 22, 0) + form(["M56 50L66 51"], 9, 0)
-      + `<g class="klf-funke">${a(strahlen(86, 38, 7, 18, [-70, -25, 20, 65]))}</g></g>`),
+    /* Faust von vorn: der Daumen drückt auf den Mittelfinger, darüber die Schnips-Striche */
+    schnipsen: svg(`<g transform="translate(6 3) scale(.84)">` + verein([[["M50 86V97"], 18], [["M37 57H60", "M39 69H59", "M45 78H56"], 24], [["M70 66L71 37"], 11.5], [["M30 46L39 32"], 12.5]])
+      + `<g class="klf-finger">${verein([[["M30 60L57 43"], 11.5]])}</g>`
+      + `<path d="M34 71L50 62a5.5 5.5 0 0 1 6 9M41 81L52 74.5a4.5 4.5 0 0 1 5 7" stroke="currentColor" stroke-width="4" ${G}/>`
+      + `<g class="klf-funke">${a("M52 22l-6-10M64 18l1-12M76 23l8-8", 5)}</g></g>`),
     klatschenFigur: svg(seite(["M42 35L56 41L70 38", "M42 38L54 53L70 46"]) + punkt(71, 42, 5.5) + a("M80 30l5-5M84 42h8M80 54l5 5")),
     drehen: svg(drehFigur),
     sagen: n => svg(`<path d="M18 20h64a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H48L30 88V72H18a8 8 0 0 1-8-8V28a8 8 0 0 1 8-8z" stroke="currentColor" stroke-width="5.5" ${G}/>
