@@ -1275,8 +1275,20 @@ function faecherZeichnen() {
     ${rahmen.length ? `<h3>Länderübergreifend</h3><div class="ew-raster">${rahmen.map(lpKarte).join("")}</div>` : ""}
     <h3>Meine Fächer</h3>${Object.keys(FAECHER).map(f => `<div class="off-zeile${aus.includes(f) ? "" : " an"}">
       <div class="off-text"><b>${esc(fachName(f))}</b>${FAECHER[f].nur ? `<small>nur ${esc(FAECHER[f].nur.map(l => lpName(l)[0]).join(", "))}</small>` : ""}</div>
-      <label class="off-schalter"><input type="checkbox" data-fachan="${f}"${aus.includes(f) ? "" : " checked"}${!aus.includes(f) && an.length === 1 ? " disabled" : ""}><i></i></label></div>`).join("")}`;
+      <label class="off-schalter"><input type="checkbox" data-fachan="${f}"${aus.includes(f) ? "" : " checked"}${!aus.includes(f) && an.length === 1 ? " disabled" : ""}><i></i></label></div>`).join("")}
+    <h3>Tafeltool</h3><div id="ewTafel">${tafelZeilen()}</div>`;
 }
+/* Werkzeuge der oberen Tafeltool-Leiste: per Rechtsklick dort ausgeblendet, hier wieder eingeblendet */
+function tafelZeilen() {
+  if (!window.KL) { klasseVorbereiten().then(() => { const el = $("#ewTafel"); if (el) el.innerHTML = tafelZeilen(); }).catch(() => { }); return ""; }
+  const sicht = KL.REIHE.filter(KL.zeigbar);
+  return `<div class="ew-tafel">${KL.REIHE.map(w => { const on = KL.zeigbar(w);
+    return `<button class="ew-tw${on ? " an" : ""}" data-kwan="${w}" aria-pressed="${on}"${on && sicht.length === 1 ? " disabled" : ""}>${KL.ic(KL.W[w].ic || "M4 4h16v16H4z")}<span>${esc(KL.W[w].name)}</span></button>`; }).join("")}</div>`;
+}
+document.addEventListener("click", e => {
+  const c = e.target.closest?.("[data-kwan]"); if (!c || c.disabled || !window.KL) return;
+  KL.ausblenden(c.dataset.kwan, KL.zeigbar(c.dataset.kwan)); $("#ewTafel").innerHTML = tafelZeilen();
+});
 function einstellungenAuf() { $("#landMenue").hidden = true; $("#faecher").hidden = false; faecherZeichnen(); }
 function wahlSetzen(fn) {
   const sy = $("#faecherInhalt").scrollTop;

@@ -727,6 +727,7 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
 .kw-fw-liste{display:flex;flex-direction:column;gap:2px}
 .kw-fw-liste button{display:flex;align-items:center;gap:10px;height:40px;padding:0 10px;border:0;border-radius:10px;background:none;cursor:pointer;color:var(--tinte);font:700 14.5px Nunito,sans-serif;text-align:left}
 .kw-fw-liste button:hover{background:var(--flaeche)}
+.kw-fw-liste button:disabled{opacity:.4;cursor:default;background:none}
 .kw-fw-liste button.an{background:var(--akzent-hell);color:var(--akzent)}
 .kw-fw-liste button small{margin-left:auto;font-size:11.5px;color:var(--hell)}
 .kw-fw-liste svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}

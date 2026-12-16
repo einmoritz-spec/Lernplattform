@@ -18,7 +18,7 @@
   const NICHT = new Set(["raster", "liste"]); // Klassenliste ist kein Tafel-Werkzeug
   const VORRANG = ["arbeit", "timer", "ablauf", "laut", "ziehen", "gruppen"];
   const E = () => einst("raster", { art: "zwei", felder: ["arbeit", "timer"] });
-  const waehlbar = () => KL.REIHE.filter(w => !NICHT.has(w));
+  const waehlbar = () => KL.REIHE.filter(w => !NICHT.has(w) && KL.zeigbar(w));
 
   let el = null, offen = [], fokus = null, fokusI = 0;
   const IC_GROSS = "M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5";
