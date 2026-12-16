@@ -227,8 +227,7 @@ function openSettings(){
       <div class="setting"><label>Teilen<small>Link zu Englisch oder zur ganzen Lernplattform</small></label>
         <button class="btn ghost small" data-teilen>${icon('share')} Teilen</button></div>
       <div class="setting"><label>Daten sichern<small>Fortschritt, Wortliste und Karteikarten als Datei</small></label>
-        <span><button class="btn ghost small" data-export>${icon('down')} Sichern</button>
-        <label class="btn ghost small" style="cursor:pointer">${icon('up')} Laden<input type="file" accept="application/json" hidden data-import></label></span></div>
+        <button class="btn ghost small" data-sichern>${icon('down')} Sichern &amp; Laden</button></div>
       <div class="setting"><label>Auf anderes Gerät<small>Stand per QR-Code oder Link übertragen</small></label>
         <button class="btn ghost small" data-transfer>${icon('up')} Übertragen</button></div>
       <div class="setting"><label>Fortschritt zurücksetzen<small>Wortliste und Karteikarten bleiben erhalten</small></label>
@@ -239,12 +238,7 @@ function openSettings(){
   box.addEventListener('click', e => {
     if(e.target.closest('[data-close]')) closeOverlay();
     if(e.target.closest('[data-test]')) tts.speak('Hello! This is how I sound. Do you like my voice?');
-    if(e.target.closest('[data-export]')){
-      const blob = new Blob([JSON.stringify(store.exportAll(), null, 2)], { type: 'application/json' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob); a.download = `englisch-fortschritt-${new Date().toISOString().slice(0, 10)}.json`;
-      a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-    }
+    if(e.target.closest('[data-sichern]')){ closeOverlay(); window.LernplattformSicherung?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec', nurFach: true }); }
     if(e.target.closest('[data-transfer]')) openTransfer();
     if(e.target.closest('[data-teilen]')){ closeOverlay(); window.LernplattformTeilen?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }); }
     if(e.target.closest('[data-reset]') && confirm('Wirklich den gesamten Fortschritt löschen?')){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); }
@@ -254,11 +248,6 @@ function openSettings(){
   box.querySelector('[data-voice]').addEventListener('change', e => { store.set('voice', e.target.value); tts.resetVoices(); });
   box.querySelector('[data-klasse]').addEventListener('change', e => { store.set('klasse', +e.target.value || null); showKlasse(); window.dispatchEvent(new HashChangeEvent('hashchange')); });
   box.querySelector('[data-rate]').addEventListener('change', e => store.set('rate', +e.target.value));
-  box.querySelector('[data-import]').addEventListener('change', e => {
-    const f = e.target.files[0]; if(!f) return;
-    f.text().then(t => { store.importAll(JSON.parse(t)); toast('Daten geladen'); closeOverlay(); window.dispatchEvent(new HashChangeEvent('hashchange')); })
-      .catch(() => toast('Die Datei konnte nicht gelesen werden.'));
-  });
 }
 
 // ------------------------------------------------------------------ Auf anderes Gerät übertragen
