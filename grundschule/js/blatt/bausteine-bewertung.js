@@ -10,7 +10,7 @@ const LINIE = "#2f3a46", FEIN = "#9aa5b1";
 /* Eigene Kriterien: je Zeile  Bereich | Kriterium | Punkte */
 function eigenModell(d) {
   const zeilen = [];
-  for (const z of String(d.text || "").split("\n").map(s => s.trim()).filter(Boolean)) {
+  for (const z of String(d.text || "").split("\n").map(s => s.trim()).filter(z => z.replace(/\|/g, "").trim())) {
     const [b, t, p] = z.split("|").map(s => s.trim());
     zeilen.push({ b: t === undefined ? "" : b, k: [[t === undefined ? b : t, p === undefined || p === "" ? 1 : (/^\d+(-\d+)?$/.test(p) ? p : 1)]] });
   }
@@ -131,7 +131,8 @@ baustein("bewertung", {
     { t: "an", k: "name", l: "Namenszeile", wenn: d => d.form === "kind" || d.form === "check" },
     { t: "zahl", k: "spalten", l: "Spalten für Kinder", min: 3, max: 30, wenn: d => d.form === "klasse" },
     { t: "an", k: "doppelt", l: "Zweimal auf dem Blatt (zum Ausschneiden)", wenn: d => d.form === "check" || d.form === "smiley" },
-    { t: "lang", k: "text", l: "Eigene Kriterien (je Zeile: Bereich | Kriterium | Punkte)", zeilen: 8, wenn: d => d.thema === "eigen" },
+    { t: "zeilen", k: "text", l: "Eigene Kriterien", n: 3, neu: "Kriterium", leerZeile: ["", "", "1"], wenn: d => d.thema === "eigen", sp: [
+      { i: 0, art: "text", l: "Bereich" }, { i: 2, art: "zahl", l: "Punkte", e: "P." }, { i: 1, art: "text", l: "Kriterium", haupt: true }] },
   ],
   render: bogen,
 });

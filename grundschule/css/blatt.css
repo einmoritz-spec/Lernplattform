@@ -1907,3 +1907,76 @@ body.ab-dunkel .ab-vq-hw{color:#e0a24a}
 .ab-qrplatz svg{width:46%;height:46%;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
 .ab-qrplatz:hover{border-color:var(--akzent);color:var(--akzent);background:color-mix(in srgb,var(--akzent) 7%,transparent)}
 body.ab-sym-setzen .ab-qrplatz{opacity:0}
+/* ---------- Zeilen-Editor (Wochenplan, Laufzettel …; js/blatt/zeilen-editor.js) ---------- */
+.ab-zl{display:flex;flex-direction:column;gap:6px}
+.ab-zl-titel{display:flex;align-items:baseline;gap:6px;font:700 13px/1.3 Nunito;color:var(--tinte)}
+.ab-zl-titel small{font:700 11px/1 Nunito;color:var(--hell)}
+.ab-zl-liste{display:flex;flex-direction:column;gap:4px}
+.ab-zl-z{border-radius:10px;background:var(--karte);border:1px solid var(--linie);transition:transform .16s ease,box-shadow .16s ease}
+.ab-zl-liste.zieht .ab-zl-z{transition:transform .16s ease}
+.ab-zl-z.zieht{transition:none;position:relative;z-index:5;box-shadow:0 6px 18px rgba(0,0,0,.14);border-color:color-mix(in srgb,var(--akzent) 45%,var(--linie))}
+.ab-zl-z:focus-within{border-color:color-mix(in srgb,var(--akzent) 55%,var(--linie))}
+.ab-zl-haupt{display:flex;align-items:flex-start;gap:4px;padding:3px 4px 3px 2px}
+.ab-zl-griff{flex:none;width:12px;height:30px;display:grid;place-items:center;cursor:grab;color:var(--hell);opacity:.55;touch-action:none}
+.ab-zl-griff svg{width:9px;height:15px;fill:currentColor}
+.ab-zl-z:hover .ab-zl-griff{opacity:1}
+.ab-zl-z.zieht .ab-zl-griff{cursor:grabbing}
+.ab-zl-nr{flex:none;width:20px;height:20px;margin:5px 1px 0;border-radius:50%;border:1.5px solid var(--hell);display:grid;place-items:center;font:800 10.5px/1 Nunito;color:var(--grau)}
+.ab-zl .ab-zl-in,.ab-zl input.ab-zl-in[type=text],.ab-zl textarea.ab-zl-in{border:0;border-radius:7px;background:transparent;padding:5px 7px;font:600 13.5px/1.4 Nunito;color:var(--tinte);outline:0;min-width:0;width:100%;min-height:0}
+.ab-zl-in:hover{background:var(--flaeche)}
+.ab-zl-in:focus{background:var(--flaeche);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--akzent) 40%,transparent)}
+.ab-zl-in::placeholder{color:var(--hell);font-weight:600}
+textarea.ab-zl-in{resize:none;overflow:hidden;display:block;min-height:30px}
+.ab-zl-haupt>.ab-zl-in,.ab-zl-haupt>textarea{flex:1}
+.ab-zl-fach{flex:0 1 auto;position:relative;display:block}
+.ab-zl .ab-zl-fach input.ab-zl-in[type=text]{font-weight:800;padding-left:20px}
+.ab-zl-fach::before{content:"";position:absolute;left:7px;top:11px;width:8px;height:8px;border-radius:50%;border:1.5px dashed var(--hell);pointer-events:none}
+.ab-zl-fach.ton::before{background:var(--ton);border:1px solid color-mix(in srgb,var(--ton) 70%,#000)}
+.ab-zl-pw,.ab-zl-auf{flex:none;width:26px;height:30px;border:0;border-radius:7px;background:transparent;display:grid;place-items:center;color:var(--tinte);cursor:pointer}
+.ab-zl-pw svg{width:15px;height:15px}
+.ab-zl-pw.w{color:var(--akzent)}
+.ab-zl-pw:hover,.ab-zl-auf:hover{background:var(--flaeche)}
+.ab-zl-auf{color:var(--hell);width:22px}
+.ab-zl-auf svg{width:15px;height:15px;transition:transform .15s}
+.ab-zl-z.offen .ab-zl-auf svg{transform:rotate(180deg)}
+.ab-zl-luecke{flex:0 0 2px}
+.ab-zl-z.zwei .ab-zl-fach{flex:1}
+.ab-zl-z.zwei .ab-zl-haupt{padding-bottom:0}
+.ab-zl-text{padding:0 6px 4px 14px}
+.ab-zl-z.zwei .ab-zl-pw,.ab-zl-z.zwei .ab-zl-auf{height:28px}
+.ab-zl-mehr{display:none;flex-wrap:wrap;gap:6px 10px;padding:2px 8px 8px 18px}
+.ab-zl-z.offen .ab-zl-mehr{display:flex}
+.ab-zl-feld{display:flex;flex-direction:column;gap:2px;flex:1 1 90px;min-width:0}
+.ab-zl-feld>span{font:700 10.5px/1.2 Nunito;color:var(--hell);letter-spacing:.02em;padding-left:6px}
+.ab-zl .ab-zl-feld input.ab-zl-in[type=text],.ab-zl .ab-zl-feld textarea.ab-zl-in{background:var(--flaeche)}
+.ab-zl-feld.vor,.ab-zl-feld.lang{flex-basis:100%}
+.ab-zl-feld.soz,.ab-zl-feld.zahl{flex:0 0 auto}
+.ab-zl .ab-zl-feld input.ab-zl-in.zahl{width:64px}
+.ab-zl-soz{display:flex;gap:2px;background:var(--flaeche);border-radius:8px;padding:2px;width:max-content}
+.ab-zl-soz button{width:30px;height:26px;border:0;border-radius:6px;background:transparent;color:var(--grau);display:grid;place-items:center;font:700 13px/1 Nunito;cursor:pointer}
+.ab-zl-soz button svg{width:17px;height:17px}
+.ab-zl-soz button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.ab-zl-loesch{margin-left:auto;align-self:flex-end;display:inline-flex;align-items:center;gap:4px;border:0;background:none;color:var(--hell);font:700 11.5px/1 Nunito;padding:6px 4px;cursor:pointer;border-radius:6px}
+.ab-zl-loesch svg{width:12px;height:12px}
+.ab-zl-loesch:hover{color:#c0392b}
+.ab-zl-neu{align-self:flex-start;border:1px dashed var(--linie);background:transparent;color:var(--grau);font:700 13px/1 Nunito;padding:8px 12px;border-radius:9px;cursor:pointer;width:100%;text-align:left}
+.ab-zl-neu:hover{color:var(--akzent);border-color:color-mix(in srgb,var(--akzent) 45%,var(--linie));background:color-mix(in srgb,var(--akzent) 4%,transparent)}
+.ab-zl-knoepfe{display:flex;gap:6px;flex-wrap:wrap}
+.ab-zl-knoepfe .knopf{flex:1;justify-content:center;white-space:nowrap;padding:0 8px}
+.ab-zl-vor{position:fixed;z-index:9999;display:flex;flex-direction:column;padding:4px;background:var(--karte);border:1px solid var(--linie);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.13);max-height:260px;overflow:auto}
+.ab-zl-vor button{display:flex;align-items:center;gap:8px;border:0;background:none;text-align:left;font:600 13px/1.2 Nunito;color:var(--tinte);padding:7px 9px;border-radius:7px;cursor:pointer;white-space:nowrap}
+.ab-zl-vor button i{width:9px;height:9px;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.12)}
+.ab-zl-vor button:hover,.ab-zl-vor button.an{background:var(--flaeche)}
+.ab-zl-vor button.an{color:var(--akzent)}
+.ab-zone.klick{cursor:pointer}
+.ab-bs:hover .ab-zone.klick:hover{background:color-mix(in srgb,var(--akzent) 9%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--akzent) 28%,transparent)}
+body.ab-dunkel .ab-rahmen .ab-zl .ab-zl-haupt .ab-zl-in:not(:focus):not(:hover),body.ab-dunkel .ab-rahmen .ab-zl .ab-zl-text .ab-zl-in:not(:focus):not(:hover){background:transparent!important}
+body.ab-dunkel .ab-rahmen .ab-zl .ab-zl-in{border-color:transparent!important}
+body.ab-dunkel .ab-rahmen .ab-zl .ab-zl-feld .ab-zl-in{background:var(--flaeche)!important}
+.ab-zl .ab-zl-haupt>input.ab-zl-in.zahl[type=text]{flex:0 0 58px;width:58px;text-align:center}
+.ab-zl-kopf{display:flex;gap:4px;padding:0 4px 0 3px;margin-bottom:-2px;font:700 10.5px/1.2 Nunito;color:var(--hell);letter-spacing:.02em}
+.ab-zl-kopf i{flex:0 0 12px}.ab-zl-kopf i.nr{flex-basis:22px}.ab-zl-kopf i.kn{flex-basis:22px}
+.ab-zl-kopf span{flex:1;padding-left:7px;font:inherit}.ab-zl-kopf span.k-zahl{flex:0 0 58px;text-align:center;padding:0}
+.ab-zl-einh{flex:0 0 auto;display:flex;align-items:center}
+.ab-zl .ab-zl-einh input.ab-zl-in.zahl[type=text]{width:40px;text-align:right;padding-right:2px}
+.ab-zl-einh em{font:700 11.5px/1 Nunito;color:var(--hell);font-style:normal;padding-right:4px}

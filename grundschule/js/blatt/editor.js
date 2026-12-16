@@ -2857,6 +2857,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
       case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}"><span>${esc(n)}</span>${IC.pfeil}</button></div>`; }
       case "suche": return `<div class="ab-f ab-suche-f"><label>${esc(f.l)}</label><input type="search" data-suche placeholder="Aufgaben im Portal suchen"><div class="ab-suchliste"></div></div>`;
       case "eigen": return `<div class="ab-f">${lab}${f.html(d)}</div>`;
+      case "zeilen": return `<div class="ab-f">${AB.zeilenHtml(d, f)}</div>`;
       case "fmtliste": return `<div class="ab-f">${lab}${AB.fmtListeHtml(d.fmt || {}, d.liste || [], { ohne: d.ohne || [] })}</div>`;
       case "info": { const lid = f.live ? (LIVE.set(++liveNr, f.html), liveNr) : 0; return `<div class="ab-f ab-info" ${lid ? `data-live="${lid}"` : ""}>${f.html ? f.html(d) : esc(f.l)}</div>`; }
     }
@@ -2937,6 +2938,7 @@ function zoneOeffnen(id, zi, pt) {
   else if (f.z.t === "text") textDirekt(b, f.z, zi);
   else if (f.z.t === "feld") feldFokus(f.z.k, true);   // nur zeigen, nicht hineinschreiben – Entf löscht dann den Baustein
   else if (f.z.t === "nr") nrPop(pt);
+  else if (f.z.t === "klick") { merken(); f.z.klick(b); geaendert(true); }
   else if (f.z.t === "umschalt") { merken(); const l = new Set(b[f.z.k] || []); l.has(f.z.v) ? l.delete(f.z.v) : l.add(f.z.v); b[f.z.k] = [...l]; geaendert(true); }
 }
 /* Klick auf eine Aufgabennummer: Darstellung der Nummern für das ganze Blatt wählen */
@@ -3016,6 +3018,14 @@ function textDirekt(b, z, zi) {
   ce.addEventListener("blur", () => setTimeout(() => { if (inline?.ce === ce && document.activeElement !== ce) inlineZu(); }));
   // Tabellen: Tab / Umschalt+Tab springt ins nächste bzw. vorige Feld
   if (z.tab) ce.addEventListener("keydown", e => {
+    // Listen-Tabellen (Wochenplan, Laufzettel): Enter geht in dieselbe Spalte der nächsten Zeile, in der letzten Zeile entsteht eine neue
+    if (z.nachUnten && e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault(); const id = b.id;
+      const finde = () => (L.seiten.flatMap(p => p.stuecke).find(st => st.b.id === id)?.r.zonen || []).findIndex(q => q.zeile === z.zeile + 1 && q.spalte === z.spalte);
+      letzterKlick = null; inlineZu();
+      if (finde() < 0 && z.neueZeile) { merken(); z.neueZeile(doc.bs.find(x => x.id === id)); geaendert(true); zeichne(); }
+      const ziel = finde(); if (ziel >= 0) zoneOeffnen(id, ziel); return;
+    }
     if (e.key !== "Tab") return; e.preventDefault();
     const n = (L.seiten.flatMap(p => p.stuecke).find(st => st.b.id === b.id)?.r.zonen || []).length;
     const ziel = zi + (e.shiftKey ? -1 : 1); if (ziel < 0 || ziel >= n) return;
@@ -3775,6 +3785,8 @@ function bindeFelder(box, d, istBaustein) {
     if (struktur && vorher != null && (+d.n || 0) >= vorher) d.n = Math.max(1, d.liste.length - d.ohne.length);
     delete d.buch; def?.gen?.(d); geaendert(struktur);
   }, { galerie: fertig => galerie(fertig, true), vorher: struktur => merken(!struktur) }));
+  /* Zeilen-Editor (Wochenplan, Laufzettel …): plan/WOCHENPLAN_PLAN.md */
+  $$("[data-zeilen]", box).forEach(el => { const f = (B[d.typ]?.f || []).find(x => x.t === "zeilen" && x.k === el.dataset.zeilen); if (f) AB.zeilenBinden(el, d, f, { vorher: z => merken(z), nachher: st => geaendert(st) }); });
   $$("[data-mehrliste]", box).forEach(seg => seg.onclick = e => {
     const bt = e.target.closest("button"); if (!bt) return; merken();
     const k = seg.dataset.mehrliste, set = new Set(d[k] || []); set.has(bt.dataset.v) ? set.delete(bt.dataset.v) : set.add(bt.dataset.v);
@@ -3852,6 +3864,8 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "hoch") verschiebe(d.id, -1);
     else if (a === "runter") verschiebe(d.id, 1);
     else if (a === "weg") entferne(d.id);
+    else if (a === "stationenDazu") { const sk = { id: uid(), typ: "stationskarte", br: "1", ...B.stationskarte.neu(), quelle: "laufzettel", lz: d.id }; einfuegen(sk, idx(d.id) + 1); meldung("Stationskarten eingefügt – sie zeigen alle Stationen dieses Laufzettels"); }
+    else if (a === "zumLaufzettel") { const lz = doc.bs.find(x => x.typ === "laufzettel" && x.id === d.lz) || doc.bs.find(x => x.typ === "laufzettel"); if (lz) { wahl = lz.id; wahlFrei = null; zeichne(); zeigeEig(); } else meldung("Auf diesem Blatt ist noch kein Laufzettel"); }
     else if (a === "wuerfel") { merken(); delete d.zugSig; delete d.tx; delete d.buch; delete d.perm; def.gen(d); geaendert(true); }
     else if (a === "suchselRi") { merken(); d.ri = [...bt.dataset.v]; def.gen(d); geaendert(true); }
     else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }

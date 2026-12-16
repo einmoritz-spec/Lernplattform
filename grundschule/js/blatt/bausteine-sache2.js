@@ -467,7 +467,7 @@ baustein("zeitleiste", {
   neu: () => ({ anw: "Trage die Ereignisse in die Zeitleiste ein.", vorlage: "erfindungen", modus: "ereignisse", alter: 10, von: 0, bis: 0, schritt: 10, eigenEv: "", wortspeicher: true }),
   f: [{ t: "wahl", k: "vorlage", l: "Zeitleiste", o: Object.entries(ZEIT).map(([k, v]) => [k, v.name]) },
     { t: "zahl", k: "alter", l: "Bis Alter", min: 3, max: 14, wenn: d => d.vorlage === "leben" },
-    { t: "lang", k: "eigenEv", l: "Ereignisse (Jahr | Text)", zeilen: 6, wenn: d => d.vorlage === "eigen" },
+    { t: "zeilen", k: "eigenEv", l: "Ereignisse", n: 2, neu: "Ereignis", wenn: d => d.vorlage === "eigen", sp: [{ i: 0, art: "zahl", l: "Jahr" }, { i: 1, art: "text", l: "Ereignis", haupt: true }] },
     { t: "zahl", k: "schritt", l: "Schrittweite (Jahre)", min: 1, max: 500, wenn: d => d.vorlage === "eigen" },
     { t: "wahl", k: "modus", l: "Aufbau", o: [["ereignisse", "Ereignisse eintragen"], ["jahre", "Jahre eintragen"]], wenn: d => d.vorlage !== "leben" },
     { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.vorlage !== "leben" }, { t: "lin", k: "lin", l: "Lineatur" }],
@@ -750,7 +750,7 @@ baustein("beschriften", {
   neu: () => ({ anw: "Beschrifte das Bild.", bildart: "pflanze", pkte: PKTE.pflanze, modus: "wort", ratio: .8 }),
   f: [{ t: "wahl", k: "bildart", l: "Bild", o: [["pflanze", "Pflanze (Teile)"], ["eigen", "Eigenes Bild"]] },
     { t: "bild", k: "src", wenn: d => d.bildart === "eigen" },
-    { t: "lang", k: "pkte", l: "Beschriftungen (Wort | Position von links in % | von oben in %)", zeilen: 5 },
+    { t: "zeilen", k: "pkte", l: "Beschriftungen", n: 3, neu: "Beschriftung", leerZeile: ["", "50", "50"], sp: [{ i: 0, art: "text", l: "Wort", haupt: true }, { i: 1, art: "zahl", l: "links %" }, { i: 2, art: "zahl", l: "oben %" }] },
     { t: "wahl", k: "modus", l: "Aufbau", o: [["leer", "Linien (leer)"], ["wort", "Mit Wortspeicher"], ["nummern", "Nummern zuordnen"]] }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "nummern" }],
   render(d, c) {
     kurzLin(d);
