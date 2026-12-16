@@ -185,7 +185,7 @@
       else if (d.lp) {
         const [id, j] = d.lp.split("|"); const grp = vor.find(v => v.r.k.id === id); const x = grp.items[+j];
         const zt = zerlegen("Die Kinder können " + x.t);
-        Object.assign(teile, { inhalt: zt.inhalt, op: zt.op }); Object.assign(meta, einordnen(zt.op, fach));
+        Object.assign(teile, { inhalt: zt.inhalt, op: zt.op, nach: zt.nach, bed: zt.bed || teile.bed, mass: zt.mass || teile.mass }); Object.assign(meta, einordnen(zt.op, fach));
         meta.quelle = { id, t: x.t };
       }
       else return;
