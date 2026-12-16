@@ -945,3 +945,17 @@ baustein("roemisch", {
   },
 });
 })();
+
+/* Schwierigkeitsstufen für „Fassungen“ (leicht / mittel / knifflig) – Begründung in plan/UNTERRICHT_GESTALTEN_PLAN.md, Etappe 5.
+   Es ändert sich nur, was fachlich die Schwierigkeit ausmacht (Zahlenraum, Genauigkeit, Hilfen); die Aufgabenart bleibt meist gleich. */
+Object.assign(AB.B.einmaleins, { stufen: { leicht: { modus: "tafel", reihen: ["2", "5", "10"], luecken: 30 }, mittel: { modus: "tafel", reihen: ["2", "3", "4", "5", "6", "7", "8", "9", "10"], luecken: 50 }, knifflig: { modus: "nachbar", reihen: ["3", "4", "6", "7", "8", "9"], n: 6 } } });
+Object.assign(AB.B.zerlegen, { stufen: { leicht: { zahl: 6 }, mittel: { zahl: 8 }, knifflig: { zahl: 10 } } });
+Object.assign(AB.B.messen, { stufen: { leicht: { genau: "cm" }, mittel: { genau: "halb" }, knifflig: { genau: "mm" } } });
+Object.assign(AB.B.rechenwege, { stufen: { leicht: { op: "plus", bis: "100" }, mittel: { op: "minus", bis: "100" }, knifflig: { op: "minus", bis: "1000" } } });
+Object.assign(AB.B.familie, { stufen: { leicht: { max: "10" }, mittel: { max: "20" }, knifflig: { max: "100" } } });
+Object.assign(AB.B.vergleichen, { stufen: { leicht: { bis: "20" }, mittel: { bis: "100" }, knifflig: { bis: "1000" } } });
+Object.assign(AB.B.ueberschlag, { stufen: { leicht: { op: "plus" }, mittel: { op: "minus" }, knifflig: { op: "mal" } } });
+Object.assign(AB.B.ornament, { stufen: { leicht: { modus: "fortsetzen", muster: "zickzack" }, mittel: { modus: "fortsetzen", muster: "mix" }, knifflig: { modus: "fehler", muster: "mix" } } });
+Object.assign(AB.B.vergroessern, { stufen: { leicht: { faktor: "1", start: true }, mittel: { faktor: "2", start: true }, knifflig: { faktor: "1/2", start: false } } });
+Object.assign(AB.B.roemisch, { stufen: { leicht: { modus: "zuArabisch", bis: "20" }, mittel: { modus: "zuRoemisch", bis: "100" }, knifflig: { modus: "gemischt", bis: "1000" } } });
+Object.assign(AB.B.kombinatorik, { stufen: { leicht: { k: 3, m: 2 }, mittel: { k: 4, m: 3 }, knifflig: { k: 5, m: 4 } } });

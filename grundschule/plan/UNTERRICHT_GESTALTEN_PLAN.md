@@ -78,11 +78,29 @@ Umgesetzt in `js/jahr.js`, `css/jahr.css` (Reiter „Jahresplan“). Ferien und 
 - Lehrplanpunkte und Themen in Wochen ziehen. Im Lehrplan-Werkzeug zeigt dann ein Haken bzw. Fortschritt, was schon geplant oder behandelt ist.
 - Verknüpfung: Eine Woche öffnet ihre Stundenplanungen (Etappe 3).
 
-## Etappe 5 – Differenzierung auf Knopfdruck (Arbeitsblatt-Editor)
+## Etappe 5 – Differenzierung auf Knopfdruck (Arbeitsblatt-Editor) – Mathe ✅
 - Ein Blatt-Schalter **Niveaus** erzeugt aus einem Blatt drei Fassungen ★ / ★★ / ★★★. Sie werden als eigene Seiten exportiert, die Kennzeichnung ist dezent (Sterne in der Kopfzeile, abschaltbar).
 - Jeder Baustein bekommt eine Regel `niveau(d, stufe)`, die nur fachlich Sinnvolles ändert: Zahlenraum, Anzahl, Hilfen (Beispiel ausgefüllt, Rechenstrich, Wortspeicher, Lesehilfe), offene statt geschlossene Formate. Begründung nach PIKAS (natürliche Differenzierung) gehört in den Plan je Baustein.
 - Reihenfolge: zuerst die Mathe-Rechenbausteine, dann Deutsch (Rechtschreiben, Lesetext hat schon Niveaus nach IGLU), dann Sachunterricht.
 - Prüfen: Übersetzung, Lösung, Word-Export und `sprachen_pruefen.py` für alle drei Fassungen.
+
+**Stand 16. Dez. 2026:** Die Fassungen-Funktion (★ / ★★ / ★★★ als eigene Blätter) gibt es schon im Editor; sie nutzt `stufen` je Baustein. Mathe hatte 32 Bausteine mit Stufen, jetzt 43. Neu (`bausteine-mathe6.js`, unten):
+
+| Baustein | ★ leicht | ★★ mittel | ★★★ knifflig | Begründung |
+|---|---|---|---|---|
+| Einmaleins | Tafel, Kernreihen 2/5/10, 30 % Lücken | Tafel, alle Reihen, 50 % | Nachbaraufgaben zu 3/4/6/7/8/9 | erst Kernaufgaben, dann Ableiten aus Nachbaraufgaben (PIKAS) |
+| Zerlegen | Zahl 6 | Zahl 8 | Zahl 10 | Zahlzerlegungen bis 10 als Kern; über 10 passt die Schüttelbox nicht |
+| Messen | ganze cm | halbe cm | cm und mm | Genauigkeit der Skala |
+| Rechenwege | Plus bis 100 | Minus bis 100 | Minus bis 1 000 | Minus mit Übergang ist schwerer, dann größerer Zahlenraum |
+| Aufgabenfamilien | bis 10 | bis 20 | bis 100 | Zahlenraum (bei Mal/Geteilt ohne Unterschied) |
+| Zahlen vergleichen | bis 20 | bis 100 | bis 1 000 | Zahlenraum, Aufgabenart bleibt |
+| Überschlag | Plus | Minus | Mal | Rechenart |
+| Ornamente | Zickzack fortsetzen | gemischt fortsetzen | Fehler finden | Fehler finden verlangt das Muster zu erkennen und zu prüfen |
+| Vergrößern | genau abzeichnen, mit Startpunkt | doppelt so groß, mit Startpunkt | halb so groß, ohne Startpunkt | Halbieren und eigener Start sind schwerer |
+| Römische Zahlen | lesen bis 20 | schreiben bis 100 | gemischt bis 1 000 | Lesen vor Schreiben |
+| Kombinatorik | 3 Sorten (Hosen) / 2 Shirts | 4 / 3 | 5 / 4 | Anzahl der Möglichkeiten |
+
+Bewusst ohne Stufen: Wissen-Karte, Merkkasten, Textaufgabe und „Bist du fit?“ (wörtlich aus dem Duden), Zucker (Sachkontext), Muster, Zufall, Lage, Körper, Kalender, Ablesen und Zuordnungen (die Auswahl wechselt den Inhalt, nicht die Schwierigkeit). Als Nächstes: Deutsch, dann Sachunterricht.
 
 ## Etappe 6 – Material-Assistenten ✅ Grundversion (16. Dez. 2026)
 Umgesetzt in `js/blatt/bausteine-planen.js`: „Wochenplan“, „Laufzettel“ und „Stationskarte“ (halbe oder ganze Seite, Schnittlinie) unter „Klasse und Schulalltag › Lernen planen“; „Punkte“ und „Auswertung und Notenschlüssel“ (Noten 1–6, Smileys oder nur Punkte; Schwellen in Prozent wie an der Schule festgelegt, Vorgabe 95/80/65/50/25; zählt die Punkte-Bausteine des Blatts zusammen) unter „Bewertung und Checklisten“. Feste Texte und Aufgabenstellungen übersetzt (`sprachen-neu-gestalten.js`). Offen: Stationskarten automatisch aus vorhandenen Blättern, Lehrkraft-Übersicht, Abgleich mit dem Escape-Assistenten.
