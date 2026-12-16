@@ -20,7 +20,7 @@ Dementsprechend soll der Schüler
 - Sprache, Schreibweise und Darstellungen, die in der Mathematik üblich sind, nutzen und
 - bei der Bearbeitung von Aufgaben inner- und außerhalb der Mathematik Problemlösefähigkeit erwerben.
 Sach-, Methoden-, Selbst- und Sozialkompetenz sind nicht nur für die Grundschule bedeutsam, sondern gelten im Sinne eines sich ständig erweiternden und vertiefenden Kompetenzerwerbs auch für den Mathematikunterricht der weiterführenden Schulen. Darüber hinaus bilden sie für die lebenslange Auseinandersetzung mit mathematischen Anforderungen im täglichen Leben eine wichtige Grundlage.
-#### th10-m-g1 | Lernkompetenzen | 5
+#### th10-m-g1 | Lernkompetenzen | 5 | 7
 Alle Unterrichtsfächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen, die zentrale Bedeutung für die erfolgreiche Bewältigung von Anforderungen in der Schule haben. Lernkompetenzen umfassen Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt werden. Sie werden, abgestimmt im Verbund mit anderen Unterrichtsfächern der Grundschule, langfristig entwickelt.
 Aus der Sicht des Mathematikunterrichts werden im Folgenden Lernkompetenzen herausgestellt, die in allen Lernbereichen dieses Unterrichtsfachs zu fördern sind:
 Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz, indem er
@@ -53,7 +53,7 @@ Für den Mathematikunterricht erfolgen die Zielformulierungen für alle Kompeten
 - Geometrie – in Raum und Ebene arbeiten.
 In diese Lernbereiche sind die fünf mathematischen Leitideen der Nationalen Bildungsstandards eingegangen. Die Leitidee „Daten, Häufigkeit und Wahrscheinlichkeit“ ist der Arithmetik zugeordnet, die Leitidee „Muster und Strukturen“ ist in allen Lernbereichen erfasst.
 In diesem Zusammenhang erfahren Methoden-, Selbst- und Sozialkompetenz ihre mathematikspezifische Ausprägung.
-#### th10-m-g2 | Allgemeine mathematische Kompetenzen | 7
+#### th10-m-g2 | Allgemeine mathematische Kompetenzen | 7 | 9
 Der Erwerb allgemeiner mathematischer Kompetenzen durch den Schüler als ein Ziel des Mathematikunterrichts ist bei jeglichem mathematischen Arbeiten von Bedeutung. Die allgemeinen mathematischen Kompetenzen gelten unter Beachtung der Altersspezifik in allen Doppelklassenstufen. Sie sind an den Bildungsstandards im Fach Mathematik für den Primarbereich orientiert.
 Der Schüler kann Probleme lösen.
 Dazu gehört:
@@ -108,12 +108,12 @@ Die Zuordnung der Zielbeschreibungen für das Ende der Schuleingangsphase stellt
 Die vom Schüler aktiv zu verwendenden Begriffe sind *kursiv* ausgewiesen. Der Lernstand des Schülers bestimmt den Zeitpunkt der aktiven Verwendung der Begriffe.
 ## Kompetenzen bis Klassenstufe 4
 ### Lernbereich Arithmetik – mit Zahlen und Symbolen umgehen
-#### th10-m-1 | Lernausgangslage und Ziel | 9
+#### th10-m-1 | Lernausgangslage und Ziel | 9 | 10
 Der Schüler kennt den Zahlaufbau bis 1 Million und versteht Grundprinzipien des dezimalen Stellenwertsystems. Er besitzt inhaltliche Vorstellungen zu den Rechenoperationen und kennt Beziehungen zwischen ihnen.
 Er beherrscht die Grundaufgaben und kann sicher im Kopf rechnen. Für das halbschriftliche Rechnen entwickelt und nutzt er individuelle Rechenstrategien. Der Schüler kann schriftlich rechnen. Beim Rechnen ist er in der Lage, für ihn geeignete Rechenwege auszuwählen und flexibel anzuwenden.
 Zur Bearbeitung sach- und anwendungsbezogener Aufgaben sowie einfacher Probleme kann er geeignete Lösungsstrategien und heuristische Verfahren auswählen und nutzen.
 Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen oder selbst gefundenen Regeln darzustellen, die Regeln zu beschreiben und beim Rechnen zu nutzen.
-#### th10-m-2 | Vorstellungen von Zahlen | 10
+#### th10-m-2 | Vorstellungen von Zahlen | 10 | 11
 [Sachkompetenz · Schuleingangsphase]
 - Zahlen bis 100
 [Sachkompetenz · Klassenstufe 4]
@@ -210,7 +210,7 @@ Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen ode
 - Rechenfehler finden, erklären und korrigieren,
 - Gleichungen und Ungleichungen durch Probieren und auf der Grundlage inhaltlicher Überlegungen lösen,
 - Ergebnisse durch Überschlagen abschätzen und kontrollieren.
-#### th10-m-6 | Schriftliches Rechnen | 12
+#### th10-m-6 | Schriftliches Rechnen | 12 | 13
 [Sachkompetenz · Klassenstufe 4]
 - die Rechenschritte der schriftlichen Addition, Subtraktion, Multiplikation und Division an Aufgabenbeispielen erklären,
 - die schriftlichen Verfahren von Addition, Subtraktion, Multiplikation und Division geläufig ausführen beim
@@ -219,7 +219,7 @@ Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen ode
     - Multiplizieren mehrstelliger Faktoren,
     - Dividieren durch einstellige und wichtige zweistellige Divisoren (wie 10, 12, 20, 25, 50).
 - zu Aufgaben des schriftlichen Rechnens eine Überschlags- und Kontrollrechnung ausführen, letztere auch mit Hilfe des Taschenrechners.
-#### th10-m-7 | In Kontexten rechnen | 13
+#### th10-m-7 | In Kontexten rechnen | 13 | 14
 [Sachkompetenz · Schuleingangsphase]
 - Sach- und Problemaufgaben lösen,
 - beim Lösen von Sach- und Problemaufgaben heuristische Verfahren anwenden,
@@ -308,7 +308,7 @@ Er bestimmt beim Messen Maßzahl und Maßeinheit einer Größe und kann dazu ein
   - Ergebnisse beschreiben,
   - darstellen,
 - Massen und Volumina mit Hilfe geeigneter Repräsentanten schätzen.
-#### th10-m-11 | Mit Größen umgehen | 15
+#### th10-m-11 | Mit Größen umgehen | 15 | 16
 [Sachkompetenz · Schuleingangsphase und Klassenstufe 4]
 - Uhrzeiten
   - ablesen,
@@ -380,7 +380,7 @@ Er untersucht geometrische Objekte hinsichtlich ihrer Symmetrieeigenschaften und
   - orientieren,
   - Wege beschreiben,
   - Wege nachvollziehen.
-#### th10-m-15 | Umgang mit Körpern | 17
+#### th10-m-15 | Umgang mit Körpern | 17 | 18
 [Sachkompetenz · Schuleingangsphase und Klassenstufe 4]
 - die Körper *Würfel, Quader, Kugel, Zylinder, Pyramide* und *Kegel* in der Umwelt, in Bildern und Skizzen
   - zeigen,
@@ -409,7 +409,7 @@ Er untersucht geometrische Objekte hinsichtlich ihrer Symmetrieeigenschaften und
 - Netze prüfen und vervollständigen,
 - Würfel und Quader gedanklich kippen,
 - den Vorgang des Kippens sowie Ausgangs- und Endlage des Körpers beschreiben.
-#### th10-m-16 | Umgang mit Flächen | 18
+#### th10-m-16 | Umgang mit Flächen | 18 | 19
 [Sachkompetenz · Schuleingangsphase]
 - die Flächen *Viereck* (*Rechteck* und *Quadrat*), *Dreieck* und *Kreis* in der Umwelt, in Bildern und in Skizzen
   - zeigen,

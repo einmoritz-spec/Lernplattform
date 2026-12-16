@@ -11,7 +11,7 @@ apa_url: https://www.schulportal-thueringen.de/lehrplaene
 
 ## Grundlagen
 ### Kompetenzentwicklung im Fach
-#### th26-m-g1 | Lernkompetenzen | 6
+#### th26-m-g1 | Lernkompetenzen | 6 | 7
 Alle Unterrichtsfächer der Grundschule fördern die Entwicklung von Lernkompetenzen, die zentrale Bedeutung für schulisches Lernen haben. Lernkompetenzen umfassen über die Sachkompetenz hinaus Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt sind. Sie werden, abgestimmt im Verbund mit anderen Unterrichtsfächern der Grundschule, langfristig entwickelt. In allen Leitideen (Sachkompetenzen) dieses Unterrichtsfachs sind die folgenden Lernkompetenzbereiche zu fördern:
 Methodenkompetenz – effizient lernen Die Schülerinnen und Schüler entwickeln Methodenkompetenz, indem sie
 - mathematische Aufgabenstellungen sachgerecht analysieren,
@@ -38,7 +38,7 @@ Für den Mathematikunterricht erfolgen die Zielformulierungen zur Sachkompetenz 
 - Größen und Messen,
 - Raum und Form sowie
 - Daten und Zufall.
-#### th26-m-g2 | Fachspezifische Kompetenzen | 7
+#### th26-m-g2 | Fachspezifische Kompetenzen | 7 | 9
 Bildungsauftrag des Faches Mathematik Im Mathematikunterricht der Grundschule werden die vorschulischen mathematischen Erfahrungen der Kinder aufgegriffen, vertieft, systematisiert und erweitert. Der Unterricht zielt darauf, grundlegende mathematische Kompetenzen als Basis für das Mathematiklernen in den weiterführenden Schulen sowie für die lebenslange Auseinandersetzung mit mathematischen Anforderungen des täglichen Lebens auf- und auszubauen.
 Entlang der Leitideen setzen sich die Schülerinnen und Schüler mit den mathematischen Inhalten auseinander (vgl. 2). Dabei werden inhalts- und prozessbezogene mathematische Kompetenzen im Verbund miteinander (weiter-)entwickelt.
 Aufbauend auf den Alltagserfahrungen und dem Vorwissen der Schülerinnen und Schüler sollen die mathematischen Inhalte im Zusammenspiel mit den prozessbezogenen mathematischen Kompetenzen verständig erarbeitet, gefestigt und vertieft werden. Ziel ist es, bei den Schülerinnen und Schülern mathematisches Wissen flexibel und mit Einsicht in vielfältige kontextbezogene Situationen anwendbar aufzubauen.
@@ -138,7 +138,7 @@ Mit dieser Leitidee können die Querschnittsaufgaben Durchgängige Sprachbildung
 - Vielfaches/Teiler von…
 - ein Drittel/ein Viertel/… von …
 - benachbarte Tausender/Zehntausender/… von …
-#### th26-m-3 | Rechenoperationen verstehen und beherrschen | 13
+#### th26-m-3 | Rechenoperationen verstehen und beherrschen | 13 | 14
 [Schuleingangsphase und Klassenstufe 4]
 - in dynamischen und statischen Situationen (z. B. Hinzufügen, Vereinigen, Vergleichen, Wegnehmen, Vervielfachen und Teilen) die Grundrechenoperationen erkennen und anwenden
 - die vier Grundrechenoperationen Addieren, Subtrahieren, Multiplizieren und Dividieren auf der Basis eines gesicherten Operationsverständnisses nutzen
@@ -229,7 +229,7 @@ Mit dieser Leitidee können die Querschnittsaufgaben Durchgängige Sprachbildung
 - erkannte Phänomene miteinander vergleichen und Gemeinsamkeiten bzw. Unterschiede benennen, beschreiben und erklären
 - eigene Bearbeitungswege und Ergebnisse bezogen auf ausgewählte Kriterien (z. B. Vollständigkeit, Richtigkeit, Übersichtlichkeit) einschätzen und begründen
 ### Leitidee Größen und Messen
-#### th26-m-10 | Lernausgangslage und Ziel | 17
+#### th26-m-10 | Lernausgangslage und Ziel | 17 | 18
 Die Lernausgangslage jeder Schülerin bzw. jedes Schülers ist entlang folgender Fragen zu prüfen:
 In welcher Qualität …
 - können Vorerfahrungen in den Größenbereichen Geld, Länge, Masse, Zeit und Hohlmaße genutzt werden?
@@ -261,7 +261,7 @@ Mit dieser Leitidee können die Querschnittsaufgaben Durchgängige Sprachbildung
 - ist genauso schwer wie
 - fasst mehr/weniger als
 - hat das gleiche Fassungsvermögen wie
-#### th26-m-12 | Größen messen und Maßangaben bestimmen | 18
+#### th26-m-12 | Größen messen und Maßangaben bestimmen | 18 | 19
 [Schuleingangsphase und Klassenstufe 4]
 - das Grundprinzip des Messens anwenden
 - Größen zur Länge, Zeitdauer, Masse und zum Hohlmaß mit verschiedenen Messgeräten messen
@@ -322,7 +322,7 @@ Mit dieser Leitidee können die Querschnittsaufgaben Durchgängige Sprachbildung
 [Fachwortschatz · Klassenstufe 4]
 - Draufsicht (Bauplan), Seitenansicht
 - Vorderansicht
-#### th26-m-17 | Geometrische Figuren erkennen, benennen und darstellen | 21
+#### th26-m-17 | Geometrische Figuren erkennen, benennen und darstellen | 21 | 22
 [Schuleingangsphase und Klassenstufe 4]
 - Körper und ebene Figuren in der Umwelt, in Bildern und Skizzen (in verschiedenen Lagen und aus unterschiedlichen Sichten) wiedererkennen und sie mit Fachbegriffen benennen
 - im handelnden Umgang die Eigenschaften der Körper und ebenen Figuren entdecken, mit dem Fachwortschatz benennen und die Eigenschaften bezogen auf Gemeinsamkeiten und Unterschiede vergleichen
@@ -448,7 +448,7 @@ Mit dieser Leitidee können die Querschnittsaufgaben Durchgängige Sprachbildung
 
 ## Leistungseinschätzung
 ### Leistungseinschätzung
-#### th26-m-l0 | Leistungseinschätzung | 25
+#### th26-m-l0 | Leistungseinschätzung | 25 | 27
 orientierten Unterricht Die Leistungseinschätzung richtet sich nach § 48 Abs. 1 und 2 Thüringer Schulgesetz (ThürSchulG) sowie § 58 Abs. 1 bis und § 59 Abs. 1 und 2 Thüringer Schulordnung für die Grundschule, die Regelschule, die Gemeinschaftsschule, das Gymnasium, die Gesamtschule und die Förderschule (ThürSchulO). Sie erfolgt auf der Basis der kriterialen und/oder individuellen Bezugsnorm. Die Kriterien der Leistungseinschätzung müssen transparent sein. Sie ergeben sich aus den Zielbeschreibungen für den Kompetenzerwerb in den Leitideen und werden hierbei gleichermaßen angewendet.
 Eine Leistung kann in mündlicher, schriftlicher oder praktischer Form erfolgen. Als praktische Leistungen können u. a. Arbeitstechniken wie die Auswahl und der sachgerechte Umgang mit Lern- und Arbeitsmitteln sowie das Anwenden von Verfahren und Strategien gewertet werden. Bei der Bewertung einer Leistung sind alle Kompetenzbereiche berücksichtigt werden. In den verschiedenen Leitideen werden die im Folgenden genannten Kompetenzen bewertet. Produktbezogene Kompetenzen
 - Beachtung der Aufgabenstellung

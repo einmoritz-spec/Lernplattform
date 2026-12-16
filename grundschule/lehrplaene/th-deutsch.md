@@ -40,7 +40,7 @@ Selbst- und Sozialkompetenz - selbstregulierend und miteinander lernen Die Schü
 - Emotionen sprachlich und nicht sprachlich situationsangemessen verstehen und äußern,
 - mit Konflikten angemessen umgehen,
 - sich selbst und die eigene Arbeit kontrollieren und einschätzen.
-#### th26-d-g2 | Fachspezifische Kompetenzen | 8
+#### th26-d-g2 | Fachspezifische Kompetenzen | 8 | 9
 Die fachlichen Lernbereiche im Deutschunterricht der Grundschule lassen sich gemäß der Bildungsstandards für das Fach Deutsch Primarbereich in prozessbezogene und domänenspezifische Bereiche unterteilen, die in einem wechselseitigen Verhältnis stehen. Sprache ist hierbei sowohl Medium allen Lernens als auch Gegenstand des Deutschunterrichts. Sie dient als Werkzeug, um Informationen zu verarbeiten, Zusammenhänge zu erkennen und Lernprozesse in allen Fächern zu gestalten. Gleichzeitig ist sie selbst Gegenstand der Kompetenzentwicklung.
 Die Verbindung prozessbezogener und domänenspezifischer Bereiche bildet die Grundlage für eine umfassende sprachliche Handlungskompetenz. So beinhaltet beispielsweise die Kompetenz im Schreiben nicht nur die Textproduktion als prozessbezogene Anforderung, sondern zugleich die Anwendung grammatischer und orthografischer Regeln sowie die Reflexion von Textsorten und Inhalten als domänenspezifische Dimensionen. Kompetenzmodell entsprechend der Bildungsstandards für das Fach Deutsch Primarbereich (KMK, i.d.F. 2022) 6 Die beschriebenen prozess- und domänenspezifischen Dimensionen stehen in enger Verbindung mit dem Thüringer Kompetenzmodell, das zwischen der Ausbildung von Sach-, Methoden-, Selbst- und Sozialkompetenzen unterscheidet, welche nicht isoliert voneinander zu betrachten sind, sondern im konkreten sprachlichen Handeln ineinandergreifen.
 Damit wird deutlich, dass die fachlichen Kompetenzbereiche des Deutschunterrichts und die Dimensionen des Thüringer Kompetenzmodells (siehe Abs. 1.1) nicht nebeneinanderstehen, sondern sich gegenseitig durchdringen. Sprachliche Handlungskompetenz entsteht demnach im Zusammenspiel von fachlichem Wissen (Sachkompetenz) und Können, der Anwendung geeigneter Methoden (Methodenkompetenz) sowie der Fähigkeit, selbstständig, reflektiert und gemeinsam mit anderen zu lernen und sprachlich zu handeln (Selbst- und Sozialkompetenz). vom 23.06.2022, 2022, https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-BistaPrimarbereich-Deutsch.pdf (28.07.2026).
@@ -52,7 +52,7 @@ Prozessbezogene Kompetenzen beschreiben das Wie des sprachlichen Handelns und be
 - Lesen (rezeptiv) – Erschließen, Verstehen und Interpretieren von Texten,
 - Schreiben (produktiv) - Produktion, Gestaltung von Texten in Ausdruck und Form.
 Damit bilden diese Kompetenzen die Basis, auf deren Grundlage sich inhaltliche und reflexive Fertigkeiten entwickeln lassen (siehe Abs. 1.4.1).
-#### th26-d-g4 | Domänenspezifische Kompetenzen | 9
+#### th26-d-g4 | Domänenspezifische Kompetenzen | 9 | 10
 Domänenspezifische Kompetenzen beschreiben die inhaltliche Dimension der Sprachkompetenz und sind eng mit reflexiven Kompetenzen verbunden, die die bewusste Auseinandersetzung mit Sprache betreffen. Sie bilden die inhaltliche Basis, auf der prozessbezogenes Handeln aufbaut, und ermöglichen eine ganzheitliche Entwicklung sprachlicher Handlungskompetenz.
 Domänenspezifische Kompetenzen beziehen sich auf zwei zentrale Bereiche:
 - Sprache und Sprachgebrauch untersuchen - Analyse und bewusste Nutzung grammatischer Strukturen, des Wortschatzes, der Textstrukturen, orthografischer Regelwerke sowie sprachlicher Ausdrucksmöglichkeiten
@@ -79,7 +79,7 @@ Die Beachtung von Datenschutz und Urheberrecht ist dabei selbstverständlich. Di
 Das Fach Deutsch trägt dazu bei, dass die Schülerinnen und Schüler Sprache als zentrales Mittel der Verständigung, Teilhabe und Mitgestaltung in einer demokratischen Gesellschaft erfahren. Sie üben, eigene Gedanken und Gefühle auszudrücken, zuzuhören, Argumente auszutauschen und unterschiedliche Meinungen respektvoll zu berücksichtigen.
 Besonders die Auseinandersetzung mit kinderliterarischen Texten fördert die Werteerziehung. In der Begegnung mit literarischen Figuren, Handlungen und Konflikten setzen sich die Schülerinnen und Schüler mit verschiedenen Wertevorstellungen, moralischen Fragen und Formen des Zusammenlebens auseinander und können diese Erfahrungen auf ihr eigenes Handeln übertragen. Durch das Lesen von sowie das Nachdenken und Sprechen über Literatur entwickeln sie Fähigkeiten zur Perspektivübernahme, Empathie und zum Fremdverstehen und erweitern so ihr Verständnis für die Vielgestaltigkeit menschlichen Zusammenlebens.
 Der Deutschunterricht unterstützt die Schülerinnen und Schüler darin, eine von Respekt und Toleranz geprägte Gesprächskultur zu gestalten und die Grundlagen demokratischer Prinzipien praktisch zu erfahren.
-#### th26-d-g10 | Kulturelle Bildung (KB) | 11
+#### th26-d-g10 | Kulturelle Bildung (KB) | 11 | 12
 Die kulturelle Bildung in der Grundschule zielt darauf ab, ästhetische Wahrnehmungs- und Ausdrucksfähigkeiten der Schülerinnen und Schüler zu entwickeln und ihnen durch Sprache, Literatur und Medien alters- und entwicklungsgerechte Zugänge zu kulturellen Ausdrucksformen zu eröffnen.
 Im Deutschunterricht der Grundschule erschließen die Schülerinnen und Schüler kulturelle Inhalte. Er ermöglicht ästhetische Erfahrungen, fördert sprachliche Kreativität und unterstützt die Entwicklung von Ausdrucks-, Urteils- und Reflexionsfähigkeit insbesondere durch den Umgang mit literarischen Texten, mündlichen und schriftlichen Ausdrucksformen sowie analogen und digitalen Medien.
 Ausgehend von der Lebenswelt der Schülerinnen und Schüler nimmt der Deutschunterricht lokale und regionale kulturelle Ausdrucksformen wahr, reflektiert und wertschätzt sie. Die Auseinandersetzung mit unterschiedlichen Texten, Medien sowie künstlerischen, kulturellen und historischen Ausdrucksformen fördert Offenheit gegenüber kultureller Vielfalt und unterstützt die Entwicklung interkultureller Perspektiven. Mit dem Ziel, eigene Perspektiven zu entwickeln und die eigene Lebensgestaltung zu bereichern, trägt kulturelle Bildung im Deutschunterricht zur Persönlichkeitsbildung bei und befähigt die Schülerinnen und Schüler zur aktiven, reflektierten und verantwortungsvollen Teilhabe an Kultur und Gesellschaft.
@@ -96,7 +96,7 @@ So unterstützt der Deutschunterricht die Schülerinnen und Schüler darin, vera
 
 ## Prozessbezogene Kompetenzen bis Klassenstufe 4
 ### Lernbereich Sprechen
-#### th26-d-1 | Lernausgangslage und Ziel | 13
+#### th26-d-1 | Lernausgangslage und Ziel | 13 | 14
 Grundlage für gelingendes Sprechenlernen ist eine vertrauensvolle Lernumgebung mit vielfältigen, der kindlichen Lebenswelt entsprechenden Sprechanlässen. Es gilt, die sprachlich-kommunikativen Fähigkeiten der Schülerinnen und Schüler differenziert aufzugreifen und gezielt mit entsprechenden Lernangeboten weiterzuentwickeln.
 Mit Beginn der Grundschulzeit stehen die Erweiterung der Ausdrucks- und Verständigungsfähigkeit sowie des individuellen aktiven Wortschatzes im Zentrum.
 Die Schülerinnen und Schüler erproben sich in unterschiedlichen Sprachhandlungssituationen als Sprecherinnen und Sprecher und lernen dabei, Sprache bewusst und zielgerichtet einzusetzen sowie sich rege, sicher und situationsangemessen mündlich mitzuteilen.
@@ -113,7 +113,7 @@ Impulse für die Lernausgangsdiagnostik:
 - In welcher Form beteiligt sich das Kind an Gesprächen?
 - Wie angemessen verhält sich das Kind in verschiedenen Gesprächssituationen entsprechend einfacher Gesprächsregeln?
 In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildung (DS), Medienbildung (MB), Bildung für nachhaltige Entwicklung (BNE) umgesetzt werden.
-#### th26-d-2 | Zu und vor anderen sprechen | 14
+#### th26-d-2 | Zu und vor anderen sprechen | 14 | 15
 [Schuleingangsphase]
 - eigene Anliegen verständlich vortragen
 - von eigenen Erfahrungen und Erlebnissen erzählen
@@ -132,7 +132,7 @@ In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildu
 - eigene Anliegen und Auffassungen argumentativ vertreten
 - Wirkungen der eigenen Redeweise (Lautstärke, Sprechtempo, Betonung, Körpersprache) auf andere wahrnehmen und reflektieren
 - gezielt Rückmeldungen zu Redebeiträgen geben
-#### th26-d-3 | Mit anderen sprechen | 14
+#### th26-d-3 | Mit anderen sprechen | 14 | 15
 [Schuleingangsphase]
 - sich aktiv an Gesprächen beteiligen
 - auf Gehörtes/Gesehenes reagieren und Verstehen bzw. Nichtverstehen zum Ausdruck bringen (verbal oder gestischmimisch)
@@ -144,7 +144,7 @@ In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildu
 - auf eine wertschätzende Gesprächsatmosphäre achten
 - gemeinsam entwickelte Gesprächsregeln beachten
 ### Lernbereich Zuhören
-#### th26-d-4 | Lernausgangslage und Ziel | 16
+#### th26-d-4 | Lernausgangslage und Ziel | 16 | 17
 Verstehendes Zuhören und audiovisuelles Verstehen sind zentrale Schlüsselkompetenzen für erfolgreiches Lernen und aktive Teilhabe im Alltag. Beide Fähigkeiten erfordern einen aktiven Verarbeitungsprozess und müssen als bewusste und verstehensorientierte Formen der Wahrnehmung gezielt gefördert werden. Dabei kommt der Reflexion über das eigene Zuhörverhalten sowie über die Bedingungen gelingenden Zuhörens und audiovisuellen Verstehens eine besondere Bedeutung zu. Gleichzeitig spielt die systematische Vermittlung von Zuhörstrategien eine wichtige Rolle.
 Die Schülerinnen und Schüler lernen, ihre Aufmerksamkeit gezielt zu lenken. In überschaubaren und vertrauten Unterrichtssituationen erweitern sie ihre Kompetenzen im aufmerksamen, präzisen und verstehenden auditiven und audiovisuellen Wahrnehmen.
 Durch einen aktiven, kreativen und produktionsorientierten Umgang setzen sich die Schülerinnen und Schüler bewusst mit dem Gehörten bzw. Gesehenen auseinander und verknüpfen neue Informationen in bestehende Wissensnetze.
@@ -196,7 +196,7 @@ Akzent) entdecken.
 [Schuleingangsphase]
 Gebärdensprache, Zeichensprache) bewusst wahrnehmen.
 - neben der eigenen auch andere Sprachen wahrnehmen
-#### th26-d-6 | Gehörtes/Gehörtes und Gesehenes verstehen und verarbeiten | 17
+#### th26-d-6 | Gehörtes/Gehörtes und Gesehenes verstehen und verarbeiten | 17 | 18
 [Schuleingangsphase und Klassenstufe 4]
 - jemanden verstehen, der etwas mündlich beschreibt oder erzählt
 - in verschiedenen, überschaubaren Hörsituationen aktiv und sinnverstehend zuhören
@@ -246,7 +246,7 @@ Lauschen und Hören
 [Selbst- und Sozialkompetenz · Schuleingangsphase und Klassenstufe 4]
 - neben der eigenen auch andere Sprachen wertschätzen
 ### Lernbereich Schreiben
-#### th26-d-8 | Lernausgangslage und Ziel | 19
+#### th26-d-8 | Lernausgangslage und Ziel | 19 | 20
 Schülerinnen und Schüler nutzen die Schrift, um Gedanken auszudrücken, Wissen weiterzugeben und zu kommunizieren. Aufbauend auf ihren Vorerfahrungen gewinnen sie grundlegende Einsichten in Struktur und Funktion von Schrift und Sprache. Der Unterricht vermittelt Schreiben als prozess- und handlungsorientierte Kompetenz. Sie entwickeln Schreibfreude, Sprachbewusstsein und Verantwortung für ihre Texte. Schreiben wird dabei zunehmend adressaten-, situations- und mediengerecht eingesetzt und auch durch digitale Werkzeuge unterstützt. Der Lernbereich gliedert sich in vier eng verbundene Teilbereiche: Schreibmotorik und Schrift, Texte planen, schreiben, überarbeiten, Digitales Schreiben und Normgerecht und regelgeleitet schreiben. Alle Bereiche ergänzen sich und fördern gemeinsam die Schreibentwicklung der Schülerinnen und Schüler.
 Schreibmotorik und Schrift:
 Schülerinnen und Schüler erlernen eine unverbundene oder teilverbundene Erstschrift. Davon ausgehend muss der Übergang von einer eher kontrollierten zu einer dynamischen Bewegung im Sinne der motorischen Verbundenheit ermöglicht werden. Zum Erwerb einer verbundenen, flüssigen, gut lesbaren individuellen Handschrift kann eine Übergangsschrift dienen, die bewegungsgünstig und formklar ist. Maßgeblicher als die gewählte Schriftform ist die Qualität des Handschreibunterrichts. Der Weg zum Ziel führt über Erproben, Üben und Reflektieren seitens der Schülerinnen und Schüler sowie Beobachten, Anleiten und Begleiten seitens der Lehrkräfte. Digitales Schreiben ergänzt den Handschreibunterricht zeitgemäß. 9 Besonderes Augenmerk ist auf linkshändige Schülerinnen und Schüler zu legen, da ihre Schreibbewegungen (Schub- statt Zugbewegung) spezifische Anforderungen an die Schreibmotorik stellen.
@@ -266,7 +266,7 @@ Impulse für die Lernausgangsdiagnostik:
 - Welche Hand verwendet das Kind bei feinmotorischen Tätigkeiten spontan und mit höherer Sicherheit?
 - Hat das Kind beim Schreiben eine ergonomisch vorteilhafte, entspannte Körper- und Stifthaltung?
 In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildung (DS), Medienbildung (MB), Demokratiebildung (DB) umgesetzt werden.
-#### th26-d-9 | Schreibmotorik und Schrift | 20
+#### th26-d-9 | Schreibmotorik und Schrift | 20 | 22
 [Schuleingangsphase]
 - Schrift als ein System visueller Zeichen und als Kommunikationsmittel verstehen
 - Buchstaben und Buchstabenverbindungen im korrekten Bewegungsablauf schreiben
@@ -281,7 +281,7 @@ In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildu
 [Selbst- und Sozialkompetenz · Schuleingangsphase und Klassenstufe 4]
 - das Schreiben von Anfang an als persönlich bedeutsam wahrnehmen
 - ihre individuelle Handschrift und graphomotorischen Fähigkeiten reflektieren (z. B. in Schriftgesprächen)
-#### th26-d-10 | Texte planen, schreiben und überarbeiten | 21
+#### th26-d-10 | Texte planen, schreiben und überarbeiten | 21 | 22
 [Schuleingangsphase und Klassenstufe 4]
 - offene und an Vorgaben gebundene Schreibanlässe aufgreifen (z. B. zu Bildern, Erlebnissen, Erdachtem, Gehörtem, etc. schreiben)
 [Schuleingangsphase]
@@ -331,7 +331,7 @@ Digitales Schreiben
 - Ausdauer und Geduld beim Schreiben und in Überarbeitungsphasen aufbauen
 - mit Schreibblockaden konstruktiv umgehen
 - eine störungsarme, effektive Schreibumgebung gestalten
-#### th26-d-11 | Normgerecht und regelgeleitet schreiben | 21
+#### th26-d-11 | Normgerecht und regelgeleitet schreiben | 21 | 22
 [Schuleingangsphase und Klassenstufe 4]
 - Wörter, Wortgruppen, Sätze und Texte richtig abschreiben
 - Arbeitstechniken zum Kontrollieren und Berichtigen verwenden
@@ -358,7 +358,7 @@ Digitales Schreiben
   - Chancen und Risiken digitalen Schreibens reflektieren
   - Ein verantwortungsbewusstes Kommunikationsverhalten entwickeln
 ### Lernbereich Lesen
-#### th26-d-13 | Lernausgangslage und Ziel | 23
+#### th26-d-13 | Lernausgangslage und Ziel | 23 | 24
 Lesen stellt eine zentrale Schlüsselkompetenz dar und gilt als grundlegende Voraussetzung für gesellschaftliche Teilhabe. Der Leseprozess beschränkt sich dabei nicht auf das reine technische Entziffern von Schrift, sondern vollzieht sich auf mehreren, miteinander verbundenen Ebenen. So beeinflussen auch Anschlusskommunikation und Reflexion, das Leseumfeld sowie Lesemotivation und -interesse maßgeblich die Entwicklung von Lesekompetenz.
 Lesen ist somit ein aktiver, zielgerichteter Problemlöseprozess, bei dem Schülerinnen und Schüler Schriftzeichen entschlüsseln und mit ihrem Vorwissen verknüpfen, um Bedeutung zu konstruieren und Informationen zu gewinnen. Dabei stehen sie vor der Aufgabe, sprachliche und inhaltliche Herausforderungen zu bewältigen, Hypothesen über den Text zu bilden und diese fortlaufend zu überprüfen und anzupassen. Im Rahmen dieses Problemlöseprozesses nutzen sie sowohl Bottom-Up-Prozesse (Dekodieren von Buchstaben und Wörtern) als auch Top-Down-Prozesse (Einbezug von Vorwissen, Erwartungen und Kontextwissen). Eine sichere Lesetechnik und eine ausgeprägte Leseflüssigkeit sind dabei zentrale Voraussetzungen, um kognitive Ressourcen für die eigentliche Problemlösung - das Verstehen und Interpretieren des Textes - freizusetzen. Durch den gezielten Einsatz von Lesestrategien planen, steuern und überprüfen die Schülerinnen und Schüler ihren Leseprozess. Sie erkennen Verständnisprobleme, entwickeln Lösungsstrategien und klären Unklarheiten eigenständig. Der Austausch über Texte unterstützt diesen Problemlöseprozess zusätzlich, indem er unterschiedliche Perspektiven eröffnet, zur Reflexion anregt und die Motivation sowie die Entwicklung der Lesekompetenz fördert.
 D.h. in diesem Prozess greifen personale, motivationale und soziale Kompetenzen ineinander, die im kompetenz- und fächerübergreifenden Deutschunterricht kontinuierlich gefördert werden.
@@ -372,7 +372,7 @@ Impulse für die Lernausgangsdiagnostik:
 - Inwieweit kann das Kind bereits Wörter (oder Sätze) vorlesen? Wenn ja: Wie geht es dabei vor?
 - Welche Auffälligkeiten zeigt das Kind in den Bereichen Sprechen, Hören, Sehen?
 In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildung (DS), Medienbildung (MB), Kulturelle Bildung (KB), Berufliche und Arbeitsweltliche Orientierung (BO), Bildung für nachhaltige Entwicklung (BNE) umgesetzt werden.
-#### th26-d-14 | Lesetechnik | 24
+#### th26-d-14 | Lesetechnik | 24 | 25
 [Schuleingangsphase]
 - Zeichen und Schrift in der eigenen Umgebung wiedererkennen und ein Symbolverständnis entwickeln
 - Laute den Buchstaben zuordnen (z. B. mit Hilfe der Anlauttabelle)
@@ -405,7 +405,7 @@ In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildu
   - ihre Leseabsichten sowie ihre Lesemotivation reflektieren
   - sich als erfolgreiche und freudige Leserinnen und Leser wahrnehmen
   - Ausdauer, Selbstvertrauen und Lesemotivation selbstständig einschätzen
-#### th26-d-15 | Texte erschließen | 24
+#### th26-d-15 | Texte erschließen | 24 | 25
 [Schuleingangsphase und Klassenstufe 4]
 - altersgemäße Texte unter Nutzung verschiedener Texterschließungsmethoden verstehen, d. h
 [Schuleingangsphase]
@@ -462,7 +462,7 @@ In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildu
 Die Zielsetzungen der domänenspezifischen Kompetenzbereiche sind – anders als bei den prozessbezogenen – nicht nach Schuleingangsphase und Klassenstufe gestaffelt. Beschrieben werden Kompetenzen, die im Verlauf der gesamten Grundschulzeit systematisch aufgebaut, vertieft und erweitert werden. Die Progression ergibt sich aus steigendem Anspruch, zunehmendem Umfang und wachsender inhaltlicher und sprachlicher Komplexität.
 Alle prozessbezogenen Lernbereiche durchziehen die domänenspezifischen Kompetenzbereiche und umgekehrt. Die Kompetenzdimensionen (Sach-, Methoden-, Selbst- und Sozialkompetenz) werden in den domänenspezifischen Lernbereichen nicht erneut differenziert dargestellt.
 ### Lernbereich Sich mit Texten und anderen Medien auseinandersetzen
-#### th26-d-t0 | Lernausgangslage und Ziel | 26
+#### th26-d-t0 | Lernausgangslage und Ziel | 26 | 27
 Eine Kernaufgabe des Deutschunterrichts ist, Freude, Interesse und Bereitschaft für die Beschäftigung mit Texten und Medien sowie Sinnverständnis zu entwickeln. Die Schülerinnen und Schüler erfahren, dass die Rezeption von Büchern und (Hör-)Texten die Auseinandersetzung mit der Welt ermöglicht und Vergnügen bereiten kann. Deshalb werden vielfältige, altersgerechte literarische Texte sowie Sach- und Gebrauchstexte in unterschiedlichen Leseanlässen und -kontexten in den Unterricht einbezogen.
 Beim Hören und Lesen literarischer Texte beschäftigen sich die Schülerinnen und Schüler mit bedeutsamen Fragen und setzen sich identifizierend oder abgrenzend mit literarischen Figuren auseinander. Sie erschließen Texte und Medien als Grundlage für die mündliche und schriftliche Anschlusskommunikation und üben das sinngestaltende Vortragen von Texten. Die Schülerinnen und Schüler können sich ihrem Alter entsprechend in der Medienwelt orientieren, das heißt in Druckmedien sowie in digitalen, auditiven und audiovisuellen Medien. Sie lernen aus Texten und Medien und sind in der Lage, zu diesen Stellung zu beziehen. Der Deutschunterricht legt in Kooperation mit anderen Fächern das Fundament für einen zunehmend eigenständigen Umgang mit dem vielfältigen Medienangebot und unterstützt die Schülerinnen und Schüler bei der kritischen Reflexion ihrer eigenen Mediennutzung und ihres Leseverhaltens.
 Wenn Kinder in die Schule kommen, verfügen sie bereits über vielfältige Vorerfahrungen mit Medien. Sie begegnen Literatur und anderen Medien vor allem im familiären und institutionellen Alltag, etwa durch Bilderbücher, Vorlesesituationen, Hörspiele, Kinderlieder, Fernsehsendungen sowie zunehmend durch digitale Medien wie Tablets oder Smartphones. Die Mediennutzung erfolgt überwiegend spielerisch, anschaulich und in der Regel begleitet durch Erwachsene. Medien dienen den Schülerinnen und Schülern dabei vor allem der Unterhaltung, dem gemeinsamen Erleben und der Orientierung in ihrer Umwelt und bilden eine wichtige Grundlage für weitere Lern- und Bildungsprozesse.
@@ -498,7 +498,7 @@ In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildu
 - altersgemäße Literatur und andere Medienangebote auswählen
 - mit Schlagwörtern recherchieren und relevante Metadaten (Autor/Autorin, Entstehungszeitraum) identifizieren
 - digitale Textstrukturen (Hyperlinks, Text-Bild-Kombinationen) gezielt für Recherche und Verständnis nutzen
-#### th26-d-mediennutzen | Texte und Medien nutzen | 28
+#### th26-d-mediennutzen | Texte und Medien nutzen | 28 | 29
 - mit Texten unterschiedlicher Textsorten handlungs- und produktionsorientiert arbeiten
 - sich über Gelesenes/Gesehenes/Gehörtes in Vorlese- oder literarischen Gesprächen austauschen, d. h.
   - eigene Gedanken und Meinungen zu Texten und Medien entwickeln und äußern
@@ -528,7 +528,7 @@ Impulse für die Lernausgangsdiagnostik:
 - Inwieweit zeigt das Kind Interesse an Schrift und Sprache?
 - In welchem Maße hat das Kind schon verstanden, dass Schrift ein Zeichensystem ist, welches die Sprache repräsentiert?
 In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildung (DS), Medienbildung (MB), Kulturelle Bildung (KB) umgesetzt werden.
-#### th26-d-experimentieren | Mit Sprache experimentieren | 30
+#### th26-d-experimentieren | Mit Sprache experimentieren | 30 | 31
 - mit Sprache spielerisch und experimentell umgehen, d. h.
   - Bedeutungsveränderungen von Wörtern durch das Ersetzen, Hinzufügen, Weglassen und Umstellen von Lauten, Buchstaben oder Wortbausteinen untersuchen
   - Möglichkeiten der Wortbildung entdecken (Wortzusammensetzungen, Vor- und Nachsilben, Substantivierungen, Ableitungen)
@@ -583,7 +583,7 @@ Die Schülerinnen und Schüler können folgende Fachtermini in Übungszusammenh�
 ### Leistungseinschätzung
 #### th26-d-l0 | Leistungseinschätzung | 33
 Die Leistungseinschätzung richtet sich nach §48, Abs.1 und des Thüringer Schulgesetzes sowie nach §58, Abs. 1 bis und §59, Abs. 1 und der Thüringer Schulordnung. 14
-#### th26-d-l1 | Grundsätze | 33
+#### th26-d-l1 | Grundsätze | 33 | 34
 Für die Leistungseinschätzung ergeben sich die Anforderungen aus den Lernzielen des Lehrplans. Diese werden entsprechend der Klassensituation und den im Unterrichtsprozess bearbeiteten Inhalten unter Berücksichtigung der drei Anforderungsbereiche konkretisiert. Anforderungsbereich I Anforderungsbereich II Anforderungsbereich III Wiedergeben von selbständiges Anordnen, Verarbeiten komplexer Sachverhalten, Textinhalten Verarbeiten, Erklären und Sachverhalte (auch auf der und Kenntnissen im Darstellen bekannter Basis von Texten gelernten Zusammenhang, Sachverhalte (auch auf der unterschiedlicher medialer die Verständnissicherung Basis von Texten Form) mit dem Ziel, zu sowie das Anwenden und unterschiedlicher medialer selbstständigen Lösungen, Beschreiben geübter Form) unter vorgegebenen Gestaltungen oder Arbeitstechniken und Ver- Gesichtspunkten in einem Deutungen, Folgerungen, fahren durch Übung bekannten Verallgemeinerungen, Zusammenhang und Begründungen und selbstständiges Übertragen Wertungen zu gelangen; und Anwenden des Selbstständige Wahl Gelernten auf vergleichbare geeigneter Arbeitstechniken, neue Zusammenhänge und Strategien und Verfahren Sachverhalte zur Bewältigung der Aufgabe; Anwendung auf neue Problemstellungen und Reflektieren des eigenen Vorgehens.
 Übersicht der Anforderungsbereiche entsprechend der Bildungsstandards für das Fach Deutsch im Primarbereich 15 Die der Bewertung zugrunde liegenden Kriterien müssen nachvollziehbar sein und den Schülerinnen und Schüler rechtzeitig bekannt gegeben werden. Diese werden aus der Zielbeschreibung für die Sach- und Methodenkompetenz sowie für die Selbst- und Sozialkompetenz hergeleitet und für die Lernbereiche konkretisiert.
 Die Leistungseinschätzung erfolgt auf der Basis der kriterialen und/oder individuellen Bezugsnorm. Die Verwendung eines individuellen Bezugsystems ermöglicht es, individuelle Lern- und Leistungsprofile zu entwickeln und bietet deshalb günstige Voraussetzungen für differenzierte Maßnahmen hinsichtlich der Entwicklung von Sprachkompetenzen.
@@ -592,7 +592,7 @@ Diktate können nur Bestandteil einer integrativen Lernzielkontrolle sein, da si
 Unterstützend zur Feststellung der individuellen Rechtschreibleistung dienen eigene in offenen Schreibsituationen verfasste Texte. Diese zeigen, welche Strategien die Schülerinnen und Schüler auf dem Weg zur normgerechten Schreibung nutzen. In die Bewertung sollten sie nicht einbezogen werden.
 Im Rahmen der Leistungseinschätzung können selbst verfasste und nach Kriterien überarbeitete Texte bewertet werden. Dabei stehen Inhalt und sprachliches Ausdrucksvermögen im Vordergrund. Zur Kontrolle ihrer eigenen schriftlichen Leistungen können die Schülerinnen und Schüler geeignete Hilfsmittel benutzen.
 Das Vorlesen unbekannter Texte wird nicht bewertet.
-#### th26-d-l2 | Kriterien | 34
+#### th26-d-l2 | Kriterien | 34 | 35
 Die Kriterien der Leistungseinschätzung ergeben sich aus den Zielbeschreibungen der Kompetenzbereiche im vorliegenden Lehrplan und können sich auf die Qualität des zu erwartenden Produktes, des Lernprozesses und auch auf die Präsentation des Arbeitsergebnisses beziehen.
 Nicht alle nachfolgenden Kriterien müssen zwingend in jede Form der Leistungsbewertung einfließen. Für Aussagen über die Angemessenheit, Qualität und Komplexität der Anforderungen stellen die Anforderungsbereiche einen Orientierungsrahmen dar, in dem sich die Leistungen der Schülerinnen und Schüler erfahrungsgemäß bewegen.
 Die nachfolgend aufgeführten möglichen Kriterien treffen auf alle Lernbereiche zu und sollten entsprechend der Aufgabenstellung in die Leistungseinschätzung einbezogen werden. Produktbezogene Kriterien
@@ -650,7 +650,7 @@ Sich mit Texten und anderen Medien auseinandersetzen:
 - Medien zur Recherche zu vorgegebenen Themen kritisch nutzen.
 - Beteiligung an Reflexionsgesprächen
 - Dokumentation von Lese- und Medienerfahrungen
-#### th26-d-l3 | Formen der Leistungseinschätzung im Fach Deutsch | 35
+#### th26-d-l3 | Formen der Leistungseinschätzung im Fach Deutsch | 35 | 37
 Leistungsnachweise sollten über das Schuljahr hinweg gut verteilt stattfinden. Dabei ist darauf zu achten, dass es ausreichend viele Gelegenheiten gibt und mündliche, schriftliche sowie praktische Formen in einem ausgewogenen Verhältnis berücksichtigt werden. Grundlegend sind dabei Bewertungskriterien, mit deren Hilfe die Niveaustufen bzw. die erworbenen Kompetenzen gezielt und objektiv eingeschätzt werden können. Das reine Abfragen von Wissen steht dabei nicht im Vordergrund.
 Das Anspruchsniveau von Aufgaben in Lern- und Bewertungssituationen ergibt sich insbesondere aus:
 - dem Grad der Vielschichtigkeit der Aufgabenstellung,

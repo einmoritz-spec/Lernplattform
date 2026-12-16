@@ -329,6 +329,7 @@ figure.bild figcaption{font-size:13px;color:var(--grau);margin-top:8px;text-alig
 .lp-kopf{display:flex;align-items:flex-end;gap:16px;margin:0 0 14px}
 .lp-ober{font-size:11.5px;font-weight:800;color:var(--hell);letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
 .lp-kopf h1{margin:0;font-size:25px;line-height:1.25;font-weight:800;letter-spacing:-.01em}
+.lp-sl{position:relative}
 .lp-kopf h1 .seite-link{font-size:12.5px;font-weight:700;margin-left:10px;vertical-align:3px}
 .lp-kopf .rechts{margin-left:auto;display:flex;gap:4px;align-items:center;flex:none}
 .lp-kopf .kk{width:34px;height:34px;display:grid;place-items:center;border-radius:9px;color:var(--grau);background:none;border:0;cursor:pointer}

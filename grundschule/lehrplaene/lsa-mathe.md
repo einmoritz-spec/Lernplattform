@@ -44,7 +44,7 @@ Aufgaben, die sich auf Nachhaltigkeitsthemen beziehen, sind Bestandteil des Math
 Im Mathematikunterricht der Grundschule erwerben die Lernenden erste Grundlagen für die Orientierung in der digitalen Welt. Hierzu erlangen sie unter anderem Einsichten in das Stellenwertsystem, wenden einfache Algorithmen an und gehen sachgerecht mit Informationen, Daten und deren Darstellung um. Auch die Förderung des logisch-analytischen Denkens, die handelnde Begegnung mit symbolischer und formaler Sprache sowie die Fähigkeit zum mathematischen Modellieren und Problemlösen sind wesentlich im Sinne einer informatischen Grundbildung. Die Kinder sammeln im Unterricht vielfältige handelnde Erfahrungen mit analogen und digitalen Medien. Sie nutzen diese zielgerecht, etwa zur Unterstützung ihres mathematischen Lernprozesses oder zur Präsentation von Arbeitsergebnissen.
 #### lsa-m-g10 | Eigenverantwortliches Lernen | 7
 Durch die Arbeit an mathematikhaltigen Aufgaben entwickeln die Schülerinnen und Schüler Genauigkeit in der Arbeitsweise, eine präzise Kommunikation und einen kritisch-prüfenden Blick auf Ergebnisse. Sie kultivieren eine Haltung der Offenheit, der Neugierde und des Forschergeistes als Grundlage für das lebenslange Lernen. Die Förderung des analytischen Denkens wirkt sich auf die Fähigkeit aus, Informationen strukturieren und für das Lernen aufbereiten zu können. Problemlösefähigkeiten und kreatives Denken unterstützen das zunehmend eigenverantwortliche Lernen.
-#### lsa-m-g11 | MINT-Bildung | 7
+#### lsa-m-g11 | MINT-Bildung | 7 | 8
 Die Beschäftigung mit Mathematik ermöglicht es Kindern zunehmend, Erscheinungen aus Naturwissenschaft, Technik und Informatik zu untersuchen, zu strukturieren und zu fassen. Dazu erschließen sie sich mathematische Begriffe, Hilfsmittel und Werkzeuge und bilden Denkweisen aus, die für alle MINT-Disziplinen bedeutsam sind. Durch forschendes und entdeckendes Lernen anhand für sie bedeutsamer Fragestellungen erfahren die Schülerinnen und Schüler, wie Mathematik auch in anderen Disziplinen Einsichten eröffnen kann. Sie übersetzen dazu Sachprobleme in die Sprache der Mathematik und lösen diese mit mathematischen Mitteln.
 #### lsa-m-g12 | Kulturelle Bildung | 8
 Gestaltung in Kunst und Kultur ist eng verbunden mit strukturierenden Prinzipien wie der Wiederholung, der Harmonie der Verhältnisse oder der Form. Indem sich Kinder aktiv mit der Wissenschaft der Muster und Strukturen befassen, schärfen sie ihre entsprechende Wahrnehmungs- und Analysefähigkeit. Die Lernenden setzen sich mit der innermathematischen Ästhetik handelnd auseinander, indem sie etwa arithmetische und geometrische Muster untersuchen und herstellen. Sie erforschen als ästhetisch empfundene Phänomene und Gestaltungsprinzipien in Natur und Kultur (z. B. Symmetrie, Parkettierungen).
@@ -53,7 +53,7 @@ Die Schülerinnen und Schüler eignen sich mit der Mathematik eine universelle S
 #### lsa-m-g14 | Gesundheitsbildung und Bewegungsförderung | 8
 Um ihren gesundheitsbewussten Alltag zunehmend eigenverantwortlich gestalten zu können, erwerben die Kinder in einem lebensweltbezogenen Mathematikunterricht Kompetenzen zum Umgang mit Größen. Diese betreffen beispielsweise die Rhythmisierung des Tagesablaufs, die Flüssigkeitszufuhr oder die Zubereitung von Mahlzeiten. Für ihr mathematisches Lernen machen sich die Schülerinnen und Schüler Formen des bewegten Lernens zunutze. Beispiele hierfür sind das Ablaufen von Wegen im Raum, das Hüpfen am Zahlenstrahl oder Handlungen an mathematischen Arbeitsmitteln.
 ### Prozessbezogene Kompetenzbereiche
-#### lsa-m-g15 | Mathematisch argumentieren | 10
+#### lsa-m-g15 | Mathematisch argumentieren | 10 | 11
 Beim mathematischen Argumentieren entwickeln Schülerinnen und Schüler ein Bewusstsein für strittige Fragen zu mathematischen Gegenständen und ein Bedürfnis, diese überzeugend aufzuklären. Sie hinterfragen und prüfen hierzu Aussagen. Zu mathematischen Zusammenhängen stellen sie Vermutungen auf und formulieren Begründungen. Das Spektrum reicht dabei vom beispielgebundenen Prüfen und Widerlegen von getroffenen Annahmen bis hin zum Nachvollziehen und Entwickeln von verallgemeinernden inhaltlichanschaulichen Überlegungen zu mathematischen Zusammenhängen.
 [Am Ende von Schuljahrgang 4]
 - mathematische Aussagen hinterfragen und diese auf Korrektheit prüfen
@@ -65,7 +65,7 @@ Probleme mathematisch lösen zielt darauf, dass Lernende mathematische Fragestel
 - Lösungsideen zu Aufgaben entwickeln, zu denen bislang keine Lösungsroutinen bekannt sind
 - Lösungsstrategien entwickeln sowie heuristische Hilfsmittel auswählen und diese nutzen
 - Vorgehensweisen überdenken und diese gegebenenfalls anpassen
-#### lsa-m-g17 | Mathematisch modellieren | 11
+#### lsa-m-g17 | Mathematisch modellieren | 11 | 12
 Beim mathematischen Modellieren lösen Schülerinnen und Schüler Sachprobleme mit Hilfe der Mathematik, die eine Auseinandersetzung mit dem Kontext erfordern und einen Bezug zur Lebenswirklichkeit aufweisen. Von besonderer Bedeutung sind die typischen Teilschritte des Modellierens: Das Strukturieren und Vereinfachen der gegebenen Realsituation, das Übersetzen des Sachproblems in mathematische Sprache und das Interpretieren sowie Prüfen der mathematischen Ergebnisse beziehungsweise des Modells im Hinblick auf Stimmigkeit und Angemessenheit bezogen auf die Realsituation. Die Anforderungen beim mathematischen Modellieren reichen dabei vom Erfassen mathematisch bedeutsamer Informationen im Sachkontext bis hin zum eigenständigen Entwickeln und Formulieren von Sachaufgaben zu Situationen und Sachverhalten der Lebenswelt.
 [Am Ende von Schuljahrgang 4]
 - die für die mathematische Bearbeitung einer Fragestellung relevanten Informationen u. a. aus Texten, Darstellungen und der Lebenswirklichkeit entnehmen
@@ -77,7 +77,7 @@ Mathematisch darstellen umfasst das Auswählen von sowie das verständige Umgehe
 - geeignete Darstellungsformen für das Bearbeiten mathematischer Fragestellungen auswählen, entwickeln und nutzen
 - eine Darstellungsform in eine andere übertragen
 - Darstellungsformen miteinander vergleichen und bewerten
-#### lsa-m-g19 | Mit mathematischen Begriffen, Objekten und Werkzeugen arbeiten | 12
+#### lsa-m-g19 | Mit mathematischen Begriffen, Objekten und Werkzeugen arbeiten | 12 | 13
 Der prozessbezogene Kompetenzbereich Mit mathematischen Begriffen, Objekten und Werkzeugen arbeiten zielt auf den fachlich sicheren Umgang mit den im Mathematikunterricht der Grundschule relevanten mathematischen Objekten (z. B. Gleichungen, Körper, Tabellen) und den adäquaten Einsatz mathematischer Werkzeuge (z. B. Zeichenwerkzeuge und digitale Werkzeuge: u. a. Lineal, Taschenrechner, App). Hierzu verknüpfen die Lernenden alltagsgebundene Sprechweisen mit symbolischen und formalen Ausdrucksweisen und nutzen diese fachlich angemessen. Das Spektrum reicht vom sicheren und adressatengerechten Verwenden mathematisch geeigneter Begriffe und Zeichen bis hin zum flexiblen und sachgerechten Umgang mit mathematischen Objekten und Werkzeugen. Die Schülerinnen und Schüler erwerben zudem Fakten- und Regelwissen für ein zielgerichtetes und effizientes Bearbeiten von mathematischen Aufgabenstellungen.
 [Am Ende von Schuljahrgang 4]
 - symbolische und formale Sprache in Alltagssprache übersetzen und umgekehrt
@@ -97,7 +97,7 @@ In der Auseinandersetzung mit dem inhaltsbezogenen Kompetenzbereich Zahl und Ope
 Raum und Form ist auf die Entwicklung des räumlichen Vorstellungsvermögens gerichtet und beinhaltet den Umgang mit Objekten in Ebene und Raum sowie darauf bezogene Prozesse wie das geometrische Abbilden. Konkrete Handlungserfahrungen der Kinder werden vertieft, systematisch geordnet, genutzt und spiralcurricular erweitert. Übergreifend spielen dabei das Begriffsverständnis und das geometrische Zeichnen eine Rolle. Die Schülerinnen und Schüler untersuchen Eigenschaften und Beziehungen und stellen geometrische Objekte mit geeigneten Medien (einschließlich digitaler Mathematikwerkzeuge) dar.
 #### lsa-m-g23 | Muster, Strukturen und funktionaler Zusammenhang | 14
 Der inhaltsbezogene Kompetenzbereich Muster, Strukturen und funktionaler Zusammenhang zielt in besonderer Weise auf die fachlich fundierte Erkundung von mathematischen Gesetzmäßigkeiten und Beziehungen zwischen Zahlen, Formen und Größen sowie deren Darstellungen und Eigenschaften. Bei der Auseinandersetzung mit mathematischen Mustern und Darstellungen erfassen und beschreiben die Lernenden mathematisch relevante Strukturen (z. B. funktionale Beziehungen, Sortierungen, Ordnungen) und können diese in verschiedenen mathematischen Kontexten nutzen.
-#### lsa-m-g24 | Größen und Messen | 14
+#### lsa-m-g24 | Größen und Messen | 14 | 15
 Im inhaltsbezogenen Kompetenzbereich Größen und Messen gehen die Schülerinnen und Schüler in sinnstiftender Weise mathematisch mit Größen um. Dazu bauen sie tragfähige Größenvorstellungen auf. Der Bereich umfasst das Verständnis des Grundprinzips des Messens, das Bestimmen und Vergleichen von Größen und die sachadäquate Anwendung der erworbenen Kompetenzen zu Größen in Kontexten. Dabei spielen neben den in der Grundschule bedeutsamen Größen Geldwerte, Längen, Zeitspannen und Massen weitere Größen wie Flächeninhalte und Volumina (Rauminhalte und Hohlmaße) eine Rolle.
 #### lsa-m-g25 | Daten und Zufall | 15
 Bei der Arbeit im Bereich Daten und Zufall bauen die Lernenden Kompetenzen zur Erfassung, Ermittlung, Darstellung, systematischen Betrachtung und Interpretation von Daten auf. Sie erkunden Zufallserscheinungen im Alltag und bei Experimenten datenbasiert. Dabei kommt dem quantitativen Bestimmen wie auch dem Vergleichen von Häufigkeiten eine zentrale Rolle zu. Die Schülerinnen und Schüler nutzen kombinatorische Überlegungen für Einschätzungen und Folgerungen in Zufallssituationen (z. B. Wie sind die Gewinnchancen? Welches Ereignis ist wahrscheinlicher?). Von Bedeutung im Hinblick auf das perspektivische Ziel der Mündigkeit ist auch die kritische Reflexion von Darstellungen.
@@ -304,7 +304,7 @@ Die Kompetenzerwartungen bestimmen das in der Regel zu erreichende Niveau am End
 [Grundlegende Wissensbestände]
 - Bauplan
 - Körpernetz
-#### lsa-m34-figuren | Geometrische Figuren erkennen, benennen und darstellen | 24
+#### lsa-m34-figuren | Geometrische Figuren erkennen, benennen und darstellen | 24 | 25
 - weitere ebene Figuren und Körper in der Umwelt wiedererkennen, nach Eigenschaften klassifizieren und Fachbegriffe zuordnen
 - ebene Figuren und Körper untersuchen und vergleichen (ebene Figuren auch hinsichtlich des Umfangs und Flächeninhalts, Körper auch hinsichtlich des Rauminhalts) sowie ihre Eigenschaften beschreiben
 - Beziehungen zwischen geometrischen Figuren beschreiben (u. a. Quadrat und Rechteck, Würfel und Quader)

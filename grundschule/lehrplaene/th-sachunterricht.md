@@ -15,7 +15,7 @@ apa_url: https://www.schulportal-thueringen.de/lehrplaene
 #### th26-s-g0 | Inkraftsetzung | 2
 - im Schuljahr 2026/2027 in der Schuleingangsphase für die Klassenstufe 1 und für die Klassenstufe 3
 - im Schuljahr 2027/2028 in der Schuleingangsphase für die Klassenstufe 2 und für die Klassenstufe 4
-#### th26-s-g1 | Zur Kompetenzentwicklung im Heimat- und Sachkundeunterricht | 6
+#### th26-s-g1 | Zur Kompetenzentwicklung im Heimat- und Sachkundeunterricht | 6 | 7
 Der Heimat- und Sachkundeunterricht ist ein zentrales Fach in der Grundschule und ein Kernfach grundlegender Bildung. Er fördert die verlässliche Orientierung in der Welt und deren Mitgestaltung auf der Basis eines stabilen Sach- und Weltwissens und entsprechender Werthaltungen. Das geschieht ansatzweise auch im außerschulischen Alltag der Schülerinnen und Schüler. Doch passiert das dort eher situationsbedingt, unsystematisch und zufallsabhängig, zudem individuell verschieden und beeinflusst von sozialen Ungleichheiten. Im und durch Heimat- und Sachkundeunterricht werden die Schülerinnen und Schüler angeregt, herauszutreten aus ihren lebendigen Beziehungen zur Welt, Distanz zu gewinnen, um so die Welt und ihre Phänomene und Probleme als „Sache“ zu verstehen und zu ordnen. Dabei sucht der Heimat- und Sachkundeunterricht als vielperspektivisches Fach, Begrenzungen fachlicher Perspektiven durch ihre Vernetzung zu überwinden, um auf diese Weise der pluralen Lebenswelt der Schülerinnen und Schüler mit ihren vielfältigen Beziehungen und Bezügen gerecht zu werden.
 [Unterstützung der Schülerinnen und Schüler bei der Erschließung ihrer Lebenswelt]
 Ein zentrales Prinzip des Heimat- und Sachkundeunterrichts ist das Prinzip der Lebensweltorientierung. Es bedeutet, von den Erfahrungen und Bedürfnissen, Fragen und Interessen der Schülerinnen und Schüler in ihrer Lebenswelt auszugehen, um von dort aus Anschlussfähigkeiten an das Deutungs- und Erklärungswissen der Wissenschaften, ihrer Modelle und Konzepte zu suchen. Ziel des Faches ist es, die Schülerinnen und Schüler dabei zu unterstützen, ihre Lebenswelt zu erschließen und fundiertes Wissen über natürliche, soziale, technische und kulturelle Zusammenhänge zu erwerben. Auf dieser Grundlage sollen sie ihre Lebenswelt besser verstehen, sich eigenständig orientieren sowie verantwortungsbewusst und sachgerecht in aktuellen und zukünftigen Lebenssituationen urteilen und handeln – verantwortungsbewusst im Umgang mit sich selbst, mit anderen Menschen und der Natur. Darüber hinaus werden sie befähigt, ihre Lebenswelt aktiv mitzugestalten.
@@ -40,7 +40,7 @@ Ziel schulischer Bildung ist es, Handlungskompetenz zu entwickeln: Menschen soll
 - methodisch-strategisches Vorgehen: Aufgaben analysieren, Informationen recherchieren und auswerten, Lösungen entwickeln,
 - kooperatives, kommunikationsfähiges Handeln.
 Als überfachliche Fähigkeit wird Lernkompetenz fächerübergreifend aufgebaut und durch fachspezifische Kompetenzen ergänzt. Sie ermöglicht den Transfer in neue oder veränderte Kontexte und die Bewältigung praktischer Lebenssituationen.
-#### th26-s-g3 | Fachspezifische Kompetenzen | 8
+#### th26-s-g3 | Fachspezifische Kompetenzen | 8 | 10
 Der Prozess der Kompetenzentwicklung im Heimat- und Sachkundeunterricht richtet sich auf verschiedene Kompetenzbereiche, die eng miteinander verbunden sind. Die nachfolgende Grafik verdeutlicht diese Kompetenzbereiche und ihre Vernetzung. Inspiriert wurde sie vom Modell vielperspektivischen Heimat- und Sachkundeunterrichts aus dem Perspektivrahmen der Gesellschaft für Didaktik des Heimat- und Sachkundeunterrichts. Die Kompetenzen sind so formuliert, dass sie die Schülerinnen und Schüler befähigen, Aufgaben und Anforderungen in ihrer Lebenswelt verantwortungsbewusst zu bewältigen. Für die Einschätzung und Beurteilung des Kompetenzerwerbs bieten sich vielfältige prozess- und produktorientierte Formate der Leistungsfeststellung und -bewertung an, wie sie im Kapitel 3.3 dargestellt sind.
 Im Mittelpunkt steht die intensive Auseinandersetzung der Schülerinnen und Schüler mit lebensweltlich und wissenschaftlich bedeutsamen Sachen. Das können unmittelbar zugängliche und beobachtbare Phänomene sein, aber auch Immaterielles und nicht direkt Beobachtbares.
 Im Prozess der Auseinandersetzung der Schülerinnen und Schüler mit Sachen unterstützen Lehrkräfte die Schülerinnen und Schüler dabei,
@@ -103,7 +103,7 @@ Der Heimat- und Sachkundeunterricht trägt wesentlich zur sprachlichen Bildung b
 Der Heimat- und Sachkundeunterricht leistet einen zentralen Beitrag zur Medienbildung in der Grundschule und unterstützt damit das Ziel, Schülerinnen und Schüler zu einer selbstbestimmten Teilhabe an einer digital vernetzten Gesellschaft zu befähigen. Er eröffnet einen Lernraum, in dem digitale Medien als selbstverständliche Werkzeuge des Erkundens, Gestaltens und Kommunizierens genutzt werden. Durch den Einsatz von Tablets, Lern-Apps oder digitalen Messgeräten erwerben die Schülerinnen und Schüler Kompetenzen im gezielten Suchen, Verarbeiten und Bewerten von Informationen. Zugleich fördert der Heimat- und Sachkundeunterricht das Produzieren und Präsentieren eigener medialer Produkte, etwa in Form digitaler Präsentationen, Fotoserien oder kurzer Filme. Dabei entwickeln die Schülerinnen und Schüler sowohl technische Fertigkeiten als auch kreative und kommunikative Kompetenzen und nutzen Medien aktiv zur Zusammenarbeit und Auseinandersetzung mit der Sache. Im Sinne einer umfassenden Medienbildung regt der Heimat- und Sachkundeunterricht darüber hinaus zur Analyse und Reflexion digitaler Medien an. Die Schülerinnen und Schüler setzen sich mit Chancen und Risiken auseinander, erkennen die Bedeutung digitaler Entwicklungen für Alltag, Umwelt und Gesellschaft und üben einen verantwortungsvollen sowie respektvollen Umgang. Damit trägt der Heimat- und Sachkundeunterricht wesentlich dazu bei, grundlegende medienbezogene Kompetenzen zu entwickeln und Schülerinnen und Schüler zu einem proaktiven, kritisch-reflexiven und eigenverantwortlichen Handeln in einer von Digitalität geprägten Welt zu befähigen.
 #### th26-s-db | Demokratiebildung (DB) | 11
 Der Heimat- und Sachkundeunterricht trägt zur Demokratiebildung bei, indem er zum einen die Demokratie selbst zum Lerngegenstand macht. Die Schülerinnen und Schüler erwerben auf diese Weise Kompetenzen, die sie befähigen, demokratische Strukturen, Prozesse und demokratische Werte in ihrer Bedeutung für gesellschaftliches Zusammenleben zu verstehen, zu beurteilen und zu handeln. Der Beutelsbacher Konsens mit den Prinzipien des Kontroversitätsgebots, des Überwältigungsverbots und der Schülerinnen- und Schülerorientierung stellt dabei eine wichtige Grundlage für die Thematisierung demokratischer Frage- und Problemstellungen im Heimat- und Sachkundeunterricht dar. Zudem erleben und reflektieren die Schülerinnen und Schüler Demokratie als Ausdruck einer gelebten Lehr-Lern-Kultur im Unterricht, die auf Menschenrechten und demokratischen Werten basiert. Sie erfahren Partizipation zum Beispiel durch offene Lernarrangements, kooperative Lernformen und gemeinsame Aushandlungs- und Entscheidungsprozesse, die das Klassen- und Schulleben betreffen. Sie lernen, sich selbst eine eigene Meinung zu bilden, unterschiedliche Positionen wahrzunehmen und miteinander zu vergleichen, Argumente auszutauschen, Konflikte konstruktiv zu bearbeiten sowie ihr soziales Miteinander anhand von Regeln und Werten demokratischen Zusammenlebens wie Gerechtigkeit, Toleranz, Respekt und Gewaltlosigkeit zu reflektieren
-#### th26-s-kb | Kulturelle Bildung (KB) | 11
+#### th26-s-kb | Kulturelle Bildung (KB) | 11 | 12
 Unsere Wahrnehmung und unser Verständnis von der Welt werden wesentlich durch Kultur geprägt. Sie ist sowohl Grundlage als auch Ergebnis menschlichen Handelns und Denkens und eröffnet vielfältige Zugänge zur Welt. Vor diesem Hintergrund ist kulturelle Bildung ein zentraler Bestandteil des Heimat- und Sachkundeunterrichts in Thüringer Grundschulen. Der Heimat- und Sachkundeunterricht greift kulturelle Themen lebensnah auf und verbindet sie mit sozialen, historischen, geografischen und gesellschaftlichen Fragestellungen. So eröffnen sich Schülerinnen und Schülern systematische Zugänge zu Kultur in ihrer engen Verschränkung zu Geschichte und Gesellschaft. Ausgehend von ihren Erfahrungen erkunden und reflektieren sie die Vielfalt kultureller Ausdrucksformen und kultureller Identitäten, setzen sich mit der Kultur und Geschichte Thüringens auseinander und setzen diese in Beziehung zu überregionalen und europäischen Zusammenhängen. Besuche an außerschulischen Lernorten – wie Museen, Bibliotheken oder Gedenkstätten – unterstützen das Verstehen kultureller Zusammenhänge in Geschichte und Gegenwart. Dabei ist kulturelle Bildung in hohem Maße ästhetische Bildung. Ästhetische und kreative Zugänge spielen in diesem Bildungsbereich eine zentrale Rolle. Schülerinnen und Schüler werden angeregt, zu gestalten, zu fantasieren und eigene kreative und performative Ausdrucksformen zu erproben und zu reflektieren.
 #### th26-s-bo | Berufliche und arbeitsweltliche Orientierung (BO) | 12
 Berufliche und arbeitsweltliche Orientierung ist ein wesentlicher Bestandteil individueller Identitätsentwicklung. Unsere zunehmend dynamischer werdende Arbeits- und Berufswelt stellt junge Menschen vor vielfältige Herausforderungen, wenn sie ihren Berufs- und Lebensweg selbstständig planen und gestalten. Dazu gehören berufliche, regionale und internationale Mobilität ebenso wie die Fähigkeit zum lebenslangen Lernen. Der Heimat- und Sachkundeunterricht der Grundschule legt hierfür eine wichtige Grundlage. Er eröffnet Schülerinnen und Schülern erste Einblicke in gesellschaftliche, technische und wirtschaftliche Zusammenhänge und führt sie so an die Vielfalt der Arbeitswelt heran. Im Heimat- und Sachkundeunterricht erkunden die Schülerinnen und Schüler unterschiedliche Tätigkeiten, Berufe, Werkzeuge und Arbeitsprozesse und erkennen, wie Arbeit das eigene Leben und das Zusammenleben in der Gesellschaft prägt. Zugleich fördert der Heimat- und Sachkundeunterricht grundlegende Kompetenzen wie Problemlösefähigkeit, Teamarbeit, Kreativität, Reflexionsvermögen sowie einen verantwortungsvollen Umgang mit Natur und Technik – Fähigkeiten, die für die spätere berufliche Orientierung bedeutsam sind. Durch Methoden wie Projekte, Exkursionen und Begegnungen mit Expertinnen und Experten ermöglicht der Heimat- und Sachkundeunterricht realitätsnahe Erfahrungen und unterstützt den Aufbau realistischer Vorstellungen über Berufe. Damit bildet er die erste Stufe der beruflichen Orientierung im Thüringer Bildungssystem und leistet einen wichtigen Beitrag zur Vorbereitung auf die Anforderungen einer sich stetig wandelnden Arbeits- und Berufswelt.
@@ -188,7 +188,7 @@ Die Schülerinnen und Schüler können
 [Selbst- und Sozialkompetenz · Klassenstufe 4]
 Die Schülerinnen und Schüler können
 - Verantwortungsbewusstsein für den Schutz des Waldes entwickeln (BNE).
-#### th26-s-4 | Gewässer | 15
+#### th26-s-4 | Gewässer | 15 | 16
 [Sach- und Methodenkompetenz · Schuleingangsphase]
 Die Schülerinnen und Schüler können
 - Gewässerarten unterscheiden.
@@ -299,7 +299,7 @@ Die Schülerinnen und Schüler können
 [Selbst- und Sozialkompetenz · Schuleingangsphase und Klassenstufe 4]
 Die Schülerinnen und Schüler können
 - mit Geräten und Materialien bei Versuchen und Experimenten sorgsam umgehen.
-#### th26-s-9 | Umgang mit Ressourcen (BNE) | 18
+#### th26-s-9 | Umgang mit Ressourcen (BNE) | 18 | 19
 [Leitfrage]
 Wie macht sich der Mensch Naturphänomene zu Nutze?
 [Sach- und Methodenkompetenz · Schuleingangsphase]
@@ -366,7 +366,7 @@ Die im Lernbereich „Zeit und Wandel“ beschriebenen Kompetenzen unterstützen
 - In welchem Maß kann das Kind zeitliche Abfolgen erkennen und beschreiben (z. B. „zuerst – dann – später – gestern – morgen“)?
 - Welche Hinweise gibt das Kind auf sein Verständnis von Zeitspannen (z. B. „lange her“, „vor kurzem“, „bald“)?
 - Welche Rolle spielen die individuellen sozialen und kulturellen Erfahrungen des Kindes (Familie, Traditionen, Erzählkultur) für seine Zeitvorstellungen?
-#### th26-s-12 | Zeitverständnis | 20
+#### th26-s-12 | Zeitverständnis | 20 | 21
 [Leitfrage]
 Was ist Zeit?
 [Sach- und Methodenkompetenz · Schuleingangsphase]
@@ -398,7 +398,7 @@ Die Schülerinnen und Schüler können
 - die Bedeutung von Regelmäßigkeit für sich und das Zusammenleben mit anderen erkennen und reflektieren,
 - Verantwortung für individuelle Lernphasen übernehmen,
 - die Zeit anderer respektieren (z.B. Pünktlichkeit, Terminabsprachen) (DB).
-#### th26-s-13 | Früher und heute | 21
+#### th26-s-13 | Früher und heute | 21 | 22
 [Leitfrage]
 Was war früher anders in unserer Lebenswelt, was war gleich?
 [Sach- und Methodenkompetenz · Schuleingangsphase]
@@ -621,7 +621,7 @@ Die Schülerinnen und Schüler können
 - eigene Fähigkeiten und Interessen ausdrücken,
 - Fremderwartungen mit eigenen Erwartungen vergleichen und reflektieren,
 - eigene Bedürfnisse im zwischenmenschlichen Umgang artikulieren und unerwünschtes Verhalten von anderen klar und angemessen benennen (DS).
-#### th26-s-22 | Demokratische Werte (DB) | 30
+#### th26-s-22 | Demokratische Werte (DB) | 30 | 31
 [Leitfrage]
 Wie wollen wir zusammenleben?
 [Sach- und Methodenkompetenz · Schuleingangsphase]
@@ -658,7 +658,7 @@ Die Schülerinnen und Schüler können
 [Selbst- und Sozialkompetenz · Klassenstufe 4]
 Die Schülerinnen und Schüler können
 - eigene Einflussmöglichkeiten auf politische Konflikte, die ihre Person und ihre Lebenswelt betreffen, erkennen, nutzen und reflektieren.
-#### th26-s-24 | Demokratische Strukturen (DB) | 31
+#### th26-s-24 | Demokratische Strukturen (DB) | 31 | 32
 [Sach- und Methodenkompetenz · Schuleingangsphase]
 Die Schülerinnen und Schüler können
 - am Beispiel ausgewählter Ämter und Funktionen der Klasse, der Schule und der Gemeinde deren Bedeutung für soziales Zusammenleben verstehen, (BO)
@@ -694,7 +694,7 @@ Die Schülerinnen und Schüler können
 [Selbst- und Sozialkompetenz · Klassenstufe 4]
 Die Schülerinnen und Schüler können
 - Konsumentscheidungen bewusst mit Blick auf ökologische, soziale und ökonomische Voraussetzungen und Folgen treffen.
-#### th26-s-26 | Nachhaltige Entwicklung (BNE) | 32
+#### th26-s-26 | Nachhaltige Entwicklung (BNE) | 32 | 33
 [Sach- und Methodenkompetenz · Schuleingangsphase]
 Die Schülerinnen und Schüler können
 - verstehen, was Nachhaltigkeit bedeutet und sich über ausgewählte Ziele nachhaltiger Entwicklung im eigenen Schulumfeld zielgerichtet informieren,
@@ -736,7 +736,7 @@ Die Schülerinnen und Schüler können
 - Formen der Diskriminierung in ihrem Nahraum erkennen und Möglichkeiten eines angemessenen Umgangs mit diesen entwickeln und anwenden, (DB)
 - respektvoll und wertschätzend mit anderen Menschen umgehen,
 - Vorstellungen über ein gelingendes Miteinander im eigenen Nahraum entwickeln.
-#### th26-s-28 | Arbeitsfelder und Lebensverhältnisse (BO) | 33
+#### th26-s-28 | Arbeitsfelder und Lebensverhältnisse (BO) | 33 | 34
 [Sach- und Methodenkompetenz · Schuleingangsphase]
 Die Schülerinnen und Schüler können
 - die Verteilung von Aufgaben in der Familie untersuchen und nach ausgewählten Kriterien (z. B. Fähigkeiten und Interessen, zeitlichen Ressourcen, Gerechtigkeit, Belastung) beurteilen (DB).

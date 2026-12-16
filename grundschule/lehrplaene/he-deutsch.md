@@ -10,7 +10,7 @@ apa_url: https://kultus.hessen.de/unterricht/kerncurricula-und-lehrplaene
 
 ## Grundlagen
 ### Beitrag des Faches zur Bildung
-#### he-d-g1 | Kompetenzorientierung und Beitrag des Faches | 11
+#### he-d-g1 | Kompetenzorientierung und Beitrag des Faches | 11 | 12
 Ein wesentlicher Bestandteil des Bildungsauftrags ist die Förderung sprachlicher, literarisch-ästhetischer und medialer Kompetenzen. Der Erwerb, die Erweiterung und die Vertiefung dieser Kompetenzen sind elementar in allen schulischen und außerschulischen Kontexten.
 Im Deutschunterricht wird der grundlegenden Bedeutung sprachlicher Kompetenzen Rechnung getragen, indem die Entwicklung und Förderung der Sprachkompetenz ins Zentrum der Kompetenzentwicklung gestellt wird. Denn sprachkompetente Kinder und Jugendliche sind in der Lage, sich in einer Welt zu orientieren, in der Wissensbestände stetig wachsen bzw. sich verändern und in der die Medienvielfalt eine besondere Rolle spielt. Darüber hinaus besitzen sprachkompetente Kinder und Jugendliche die Fähigkeit, sich die Welt zu erschließen, sich zu ihr in Beziehung zu setzen, sich selbst wahrzunehmen, Werthaltungen zu entwickeln und eigene Positionen begründet zu vertreten. Sprache ist damit ein unverzichtbares Mittel zwischenmenschlicher Kommunikation und zugleich der Schlüssel zur aktiven Teilnahme am gesellschaftlichen und kulturellen Leben.
 Unter entwicklungspsychologischen Gesichtspunkten unterstützen sprachliche Fähigkeiten nicht nur die Entwicklung von Verstehens- und Verständigungsprozessen der Kinder und Jugendlichen. Sie können auch über die Grenzen des Faches und der Schule hinaus das Selbstbewusstsein und die Persönlichkeitsentwicklung der Lernenden stärken. Ermöglicht wird dies zum Beispiel dadurch, dass sie sich selbsttätig oder kooperativ mit Themen und Sachverhalten literarischer und nichtliterarischer Texte bzw. Medien auseinandersetzen. Denn durch das Untersuchen, Hinterfragen und Beurteilen von Aussagen bzw. Meinungen, das phantasievolle und spielerische Umgehen mit Gestaltungselementen oder das Hineinversetzen in literarische Figuren und Rollen werden kognitive, kreative, emotionale und soziale Entwicklungsprozesse der Heranwachsenden unterstützt. Auf diese Weise kann durch die Ausrichtung und Gestaltung des Deutschunterrichts ein Beitrag zur Stärkung der Lern- und Kooperationsbereitschaft geleistet werden, der die Kinder und Jugendlichen in die Lage versetzt, in gegenwärtigen und zukünftigen Lern- und Lebenssituationen handlungsfähig zu sein. Letztendlich können sie damit auch Anforderungen von gewählten Bildungs- und Berufswegen erfolgreich begegnen.
@@ -24,7 +24,7 @@ Im Deutschunterricht erwerben die Lernenden grundlegende Fähigkeiten zum kompet
 Die Kompetenzbereiche des Faches Deutsch greifen dies auf, indem sie sich in ihrer Gliederung an Art und Weise der Sprachverarbeitung orientieren und die Aspekte „Mündlichkeit“ und „Schriftlichkeit“ einbinden. Außerdem berücksichtigen sie die fundamentale Bedeutung sprach- und kommunikationsanalytischer Fähigkeiten. Die daraus resultierenden vier Kompetenzbereiche stehen in einer wechselseitigen Abhängigkeit und sind im Sinne eines integrativen Deutschunterrichts aufeinander bezogen.
 #### he-d-g3 | Sprechen und Zuhören | 13
 Mündliches Sprachhandeln ist ein zentrales Mittel aller Kommunikation und immer auch soziales Handeln. Die Kinder entwickeln eine demokratische Gesprächskultur und erweitern ihre mündliche Sprachhandlungskompetenz. Sie führen Gespräche, erzählen, geben und verarbeiten Informationen, gestalten ihr Sprechen bewusst und leisten mündliche Beiträge zum Unterricht. Dabei orientieren sie sich an der Standardsprache. Darüber hinaus drücken sie ihre Gedanken und Gefühle aus und formulieren ihre Äußerungen im Hinblick auf Zuhörer und Situation angemessen, hören aufmerksam und genau zu, nehmen die Äußerungen anderer auf und setzen sich mit diesen konstruktiv auseinander.
-#### he-d-g4 | Schreiben | 13
+#### he-d-g4 | Schreiben | 13 | 14
 Anders als beim Sprechen entwickeln die Lernenden ihre Texte beim Schreiben langsamer und überlegter, sie denken mit anderen über Geschriebenes nach und überarbeiten ihre Produkte in kommunikativen Prozessen. Damit die schriftliche Kommunikation gelingt, entwickeln die Lernenden eine gut lesbare Handschrift und schreiben Texte normgerecht. Dazu wenden sie grundlegende Rechtschreibstrategien und grammatisches Wissen an. Nach und nach gewinnen sie Einsichten in die Prinzipien der Rechtschreibung und entwickeln ein entsprechendes Rechtschreibgespür. Sie erproben und vergleichen Schreibweisen und denken über sie nach.
 So gelangen die Lernenden durch das Vergleichen, Nachschlagen im Wörterbuch und Anwenden von Strategien zur richtigen Schreibweise. Sie nutzen ihre Schreibkompetenz, um zu kommunizieren, Informationen festzuhalten, sich gedanklich mit einem Thema auseinanderzusetzen sowie kreativ und gestalterisch mit Sprache umzugehen. Den Schreibprozess gestalten sie mithilfe unterschiedlicher Schreibmedien selbstständig und verfassen ihre Texte bewusst unter Berücksichtigung von Schreibabsicht, Inhaltsbezug und Verwendungszusammenhang. Dabei greifen die Teilprozesse des Schreibens ineinander: Texte planen, aufschreiben und überarbeiten.
 #### he-d-g5 | Lesen und Rezipieren - mit literarischen und nichtliterarischen Texten/Medien umgehen | 14
@@ -49,7 +49,7 @@ Die Abbildung 2 verdeutlicht das Verhältnis von Leitperspektiven, Inhaltsfelder
 ## Ende Jahrgangsstufe 4
 ### Sprechen und Zuhören
 Die Lernenden können Rede- und Gesprächssituationen dem Zweck und Thema entsprechend adressatengerecht mit gestalten und reflektieren.
-#### he-d-gespraeche | Gespräche führen | 17
+#### he-d-gespraeche | Gespräche führen | 17 | 18
 [Die Lernenden können]
 - Gesprächsregeln für Partner- und Gruppengespräche entwickeln und beachten
 - auf Gesprächsbeiträge unter Berücksichtigung der Meinungen und Gefühle anderer eingehen
@@ -76,7 +76,7 @@ Die Lernenden können Rede- und Gesprächssituationen dem Zweck und Thema entspr
 - kriterienorientiert das Rede- und Gesprächsverhalten anderer beobachten und besprechen
 ### Schreiben
 Die Lernenden können Texte im Rahmen einer kommunikativen Schreibkultur dem Zweck und Thema entsprechend adressatengerecht gestalten und reflektieren.
-#### he-d-schreiben-texte | Texte allein und mit anderen planen, schreiben und überarbeiten | 18
+#### he-d-schreiben-texte | Texte allein und mit anderen planen, schreiben und überarbeiten | 18 | 19
 [Die Lernenden können]
 - für andere in gut lesbarer Handschrift schreiben
 - flüssig schreiben
@@ -104,7 +104,7 @@ Die Lernenden können literarische, Sach- und Gebrauchstexte sowie Medien nutzen
 - Texte/Medien anlassbezogen und interessengeleitet auswählen
 - aus kontextuellen Gegebenheiten des Textes/Mediums Erwartungen ableiten
 - grundlegende Textsorten unterscheiden
-#### he-d-rezipieren | Texte/Medien rezipieren | 19
+#### he-d-rezipieren | Texte/Medien rezipieren | 19 | 20
 [Die Lernenden können]
 - Texte sinnverstehend lesen
 - Strategien zur Text-/Medienaufnahme für die Erschließung zentraler Inhalte, Aussagen und Gedanken anwenden
@@ -147,7 +147,7 @@ Das Erzählen über Erfahrungen, Erlebnisse, Probleme und Ideen steht im Zentrum
 Beim gemeinsamen Nachdenken über Sachverhalte in Planungs-, Schreib- und Konfliktgesprächen klären sich Zusammenhänge und Fragen. Diese Gespräche haben eine problemlösende, entdeckende und das Gedächtnis stützende Funktion.
 [Bezüge zu Kompetenzbereichen]
 - Sprechen und Zuhören
-#### he-d-gespraechsstrategien | Rede- und Gesprächsstrategien | 21
+#### he-d-gespraechsstrategien | Rede- und Gesprächsstrategien | 21 | 22
 Die Wahl der Gesprächsformen erfolgt unter strategischen Gesichtspunkten. Die Planung von Gesprächsbeiträgen bezieht sich auf die Auswahl der Inhalte, den gedanklichen Aufbau (Sammeln, Strukturieren, Aufbereiten) und die Wahl der sprachlichen Mittel.
 Mündliche Darstellungsformen konkretisieren sich in der körperlichen und stimmlichen Ausführung (Blickkontakt, Mimik, Gestik, Betonung) und unterstützen die Wirkung. Bei Vorträgen und Präsentationen vor einer Gruppe können zusätzlich auch technische Hilfsmittel zum Einsatz kommen.
 In Gesprächen nehmen die Gesprächspartner unterschiedliche Rollen ein und richten ihren Gesprächsbeitrag daran aus.
@@ -181,7 +181,7 @@ Durch den Zugang zu klassischer und zeitgenössischer Kinderliteratur (Werke, Au
 In der Auseinandersetzung mit lyrischen und epischen Texten (hier auch Märchen, Fabeln und Sagen) sowie szenischen Texten, Sach- und Gebrauchstexten lassen sich inhaltliche und erste formale Merkmale von Textsorten unterscheiden. Die Textsortenkenntnis erleichtert den Zugang zu Aussage und Wirkung des Textes. Eine mögliche Texteinteilung erschließt sich nach Wirklichkeitsbezug (fiktional, nichtfiktional), Handlungsbereich (privat, offiziell), Inhalt, Textfunktion (beschreibend, anleitend, erzählend, informierend), Gattung oder Absicht der Autorin bzw. des Autors.
 [Bezüge zu Kompetenzbereichen]
 - Lesen und Rezipieren – mit literarischen und nichtliterarischen Texten/Medien umgehen
-#### he-d-lesestrategien | Lese- und Rezeptionsstrategien | 23
+#### he-d-lesestrategien | Lese- und Rezeptionsstrategien | 23 | 24
 Lese- und Rezeptionsstrategien sind Handlungsfolgen, die in Verbindung mit dem Leseziel je nach Leseanlass und Textform flexibel ausgewählt werden und den Leseprozess in allen Phasen unterstützen. Wesentlich in der Auseinandersetzung mit Texten sind Techniken wie: Vorwissen aktivieren, Voraussagen zum Textinhalt formulieren, Textstellen genau lesen, gliedern, markieren, Sinneinheiten herausfinden, Fragen zum Textinhalt formulieren, gezielt einzelne Informationen suchen und Verstehenshilfen anwenden. Als Verstehenshilfen kommen unterschiedliche Medien zum Einsatz.
 Durch die Anwendung von Lese- und Rezeptionsstrategien lassen sich nicht nur Verständnisschwierigkeiten überwinden, sondern auch wesentliche Kerninformationen ermitteln und festhalten.
 [Bezüge zu Kompetenzbereichen]

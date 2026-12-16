@@ -20,7 +20,7 @@ In grauer Schrift ausgeführte Inhalte sind fakultativ zu betrachten und können
 Schon vor dem Schuleintritt lernen Kinder ihre Umwelt kennen, indem sie gestalten, bauen und ausprobieren. „Darüber hinaus eröffnen sich auch die Zugänge zu Materialien, die als Werkstoffe verwendet werden können. Es werden Versuche unternommen, technische Geräte und Einrichtungen zu bedienen. Bevorzugt handelt es sich um solche Geräte und Einrichtungen, bei denen die Wirkung der Handlung unmittelbar erlebbar ist.“
 Der Unterricht im Fach Werken in der Grundschule greift dieses natürliche Interesse auf und fördert technische Kompetenzen durch handlungsorientiertes Lernen, das an Alltagserfahrungen anknüpft. Ziel ist es, technisches Verständnis sowie Wertebewusstsein und Verantwortung zu entwickeln. Dabei wird das Interesse an Handwerk und Technik gefördert. Kinder lernen, Probleme kreativ, nachhaltig und ganzheitlich zu lösen. Ein zentrales Anliegen ist zudem die Achtung vor der Erfindungsgabe, Kunstfertigkeit und den Anstrengungen der Menschen – früher wie heute. Dies fördert die Wertschätzung für Technik, Handwerk und unterstreicht deren gesellschaftliche Bedeutung.
 Der Werkunterricht unterstützt die Entwicklung von Feinmotorik, Freude am handwerklich-technischen Schaffen und des Selbstwertgefühls durch sichtbare Ergebnisse. Er bietet vielfältige Gelegenheiten zu differenziertem, kooperativem und projektorientiertem Lernen. Der Werkraum schafft als strukturierter Lernort ideale Bedingungen für fachgerechtes, sicheres Arbeiten und eine emotionale Bindung zum Fach. Der Werkunterricht eröffnet Möglichkeiten zur aktiven Gestaltung des Schullebens.
-#### th26-we-g2 | Sach- und Methodenkompetenz | 6
+#### th26-we-g2 | Sach- und Methodenkompetenz | 6 | 7
 Alle Unterrichtsfächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen, die zentrale Bedeutung für die erfolgreiche Bewältigung von Anforderungen in der Schule haben. Lernkompetenzen umfassen Methoden-, Selbst- und Sozialkompetenzen, die in jedem Unterrichtsfach fachspezifisch ausgeprägt werden und daher von der Sachkompetenz nicht zu trennen sind.
 Die Schülerinnen und Schüler entwickeln Sach- und Methodenkompetenz, indem sie
 - in den Lernbereichen „Spiel- und Gebrauchsgegenstände aus verschiedenen Werkstoffen erleben“ technische Denk- und Arbeitsweisen anwenden beim
@@ -98,7 +98,7 @@ Diese Kompetenzen ermöglichen den Einstieg in das spätere systematische, techn
 - Ausdauer bei herausfordernden Aufgaben zeigen,
 - Verantwortungsbewusstsein beim Umgang mit Werkzeugen und Material entwickeln.
 Diese Kompetenzen sind wichtig, wenn später im Unterricht Gruppenarbeiten und Projekte durchgeführt werden.
-#### th26-we-g12 | Schuleingangsphase und Klassenstufen 3/4 | 9
+#### th26-we-g12 | Schuleingangsphase und Klassenstufen 3/4 | 9 | 10
 [Schuleingangsphase]
 Die Schülerinnen und Schüler erkennen Technik in ihrer Umgebung und sammeln erste Erfahrungen im Umgang mit verschiedenen Werkstoffen und Werkzeugen. Unter Anleitung entwickeln sie einfache Lösungen für Gestaltungsaufgaben und technische Probleme. Sie lernen, grundlegende Arbeitstechniken anzuwenden. Dabei folgen sie entweder vorgegebenen Arbeitsschritten oder setzen eigene Gestaltungsideen kreativ um. Ihren Arbeitsplatz richten sie zunehmend selbstständig ein, achten auf den sorgsamen Umgang mit Materialien und beachten Sicherheitsregeln. Sie beginnen, ihre Arbeit und ihr Verhalten zu reflektieren und zu bewerten.
 [Klassenstufen 3/4]
@@ -115,7 +115,7 @@ Das Ziel des Lernbereichs ist es, verschiedene Papierwerkstoffe und -sorten kenn
 - KB: kreative, individuelle Gestaltung von Werkobjekten; Anknüpfung an historische, handwerkliche, interkulturelle Aspekte (z. B. Papierherstellung früher und heute, Origami)
 - BO: Strukturierung eines Arbeitsprozesses (Planung, Ausführung, Bewertung), Verantwortungsübernahme (Ordnungssinn, Arbeitsschutz), sachgemäße Verwendung von Werkzeugen (Stahlmaßstab, Falzbein, Schere, Handhebelschere)
 - BNE: nachhaltiger, sparsamer Umgang mit Papierwerkstoffen und weiteren Materialien, Recycling (Papierschöpfen), Langlebigkeit von Produkten (Buchbinden)
-#### th26-we-2 | Sach- und Methodenkompetenz | 10
+#### th26-we-2 | Sach- und Methodenkompetenz | 10 | 11
 [Werkmaterialien erkunden und erproben · Schuleingangsphase und Klassenstufe 4]
 Die Schülerinnen und Schüler können
 - Gebrauch und Nutzen von Papier benennen,
@@ -164,7 +164,7 @@ Die Schülerinnen und Schüler können
 - ihre Werkergebnisse präsentieren und diese vergleichend betrachten (DB),
 - kreative Ausdrucksformen wertschätzen (KB),
 - auf der Grundlage produkt- und prozessbezogener Kriterien das gefertigte Werkprodukt und den Arbeitsprozess reflektieren.
-#### th26-we-3 | Selbst- und Sozialkompetenz | 11
+#### th26-we-3 | Selbst- und Sozialkompetenz | 11 | 12
 [Schuleingangsphase und Klassenstufe 4]
 Die Schülerinnen und Schüler können
 - aus ökonomischen und ökologischen Erkenntnissen heraus Papierwerkstoffe verantwortungsbewusst und sparsam verwenden (BNE),
@@ -180,7 +180,7 @@ Das Ziel des Lernbereichs ist es, verschiedene textile Materialien kennenzulerne
 - KB: kreative, individuelle Gestaltung von Werkobjekten; Anknüpfung an historische, handwerkliche, interkulturelle Aspekte (z. B. Kleidung früher und heute, Handwerk in anderen Ländern)
 - BO: Strukturierung eines Arbeitsprozesses (Planung, Ausführung, Bewertung), Verantwortungsübernahme (Ordnungssinn, Arbeitsschutz), Werkzeuge sachgemäß verwenden
 - BNE: nachhaltiger, sparsamer Umgang mit textilen Werkstoffen; Langlebigkeit von Produkten (Reparieren durch Nähen), Recycling (von Fäden und Stoffen)
-#### th26-we-5 | Sach- und Methodenkompetenz | 12
+#### th26-we-5 | Sach- und Methodenkompetenz | 12 | 13
 [Werkmaterialien erkunden und erproben · Schuleingangsphase]
 Die Schülerinnen und Schüler können
 - den Aufbau eines Fadens erforschen
@@ -252,7 +252,7 @@ Das Ziel des Lernbereichs ist es, den Werkstoff Holz in seiner Vielfalt kennenzu
 - KB: kreative, individuelle Gestaltung von Werkobjekten; Anknüpfung an historische und handwerkliche Aspekte
 - BO: Strukturierung eines Arbeitsprozesses (Planung, Ausführung, Bewertung), Verantwortungsübernahme (Ordnungssinn, Arbeitsschutz, Teamarbeit), Werkzeuge der Holzbearbeitung und Arbeitsmittel sachgemäß verwenden
 - BNE: nachhaltiger, sparsamer Umgang mit Holz und Holzwerkstoffen; Langlebigkeit von Produkten (Beschichten und Versiegeln), Nutzen von Naturmaterialien
-#### th26-we-8 | Sach- und Methodenkompetenz | 14
+#### th26-we-8 | Sach- und Methodenkompetenz | 14 | 15
 [Werkmaterialien erkunden und erproben · Klassenstufe 4]
 Die Schülerinnen und Schüler können
 - Holz in der Lebenswelt wahrnehmen und Verwendungsmöglichkeiten beispielhaft nennen,
@@ -310,7 +310,7 @@ Das Ziel des Lernbereichs ist es, ein Verständnis für technische Zusammenhäng
 - DB: Ideenfindung und -umsetzung (Abstimmungen treffen, Organisieren der Arbeitsteilung), Reflektieren (wertschätzendes und diskursives Betrachten und Vergleichen)
 - KB: kreative Gestaltung von Modellen, Anknüpfung an historische und interkulturelle Aspekte (z. B. Entwicklung des Rades, Seilzug, Brückenbau)
 - BO: Strukturierung eines Arbeitsprozesses (Planung, Ausführung, Bewertung), Verantwortungsübernahme (Ordnungssinn, Arbeitsschutz, Teamarbeit), Werkzeuge und Bauteile sachgemäß verwenden
-#### th26-we-11 | Sachkompetenz | 16
+#### th26-we-11 | Sachkompetenz | 16 | 17
 [Technische Objekte erkunden und erproben · Schuleingangsphase]
 Die Schülerinnen und Schüler können
 - hinsichtlich der Grundkonstruktionen:
@@ -361,7 +361,7 @@ Die Schülerinnen und Schüler können
 [Modelle präsentieren und beurteilen · Schuleingangsphase und Klassenstufe 4]
 - auf der Grundlage vereinbarter Kriterien das Modell nach Stabilität und Funktionssicherheit beurteilen sowie den Montageprozess einschätzen,
 - kreative Umsetzungsideen wertschätzen (DB).
-#### th26-we-12 | Selbst- und Sozialkompetenz | 17
+#### th26-we-12 | Selbst- und Sozialkompetenz | 17 | 18
 [Schuleingangsphase]
 Die Schülerinnen und Schüler können
 - bei Beobachtungen zur Funktionsweise eines Transport-/Fördermittels einfache Ursache-Wirkung-Zusammenhänge erfassen und unter Verwendung ausgewählter Fachbegriffe beschreiben (DS, BO),
@@ -385,7 +385,7 @@ Das Ziel des Lernbereichs ist es, ein Verständnis für den einfachen Stromkreis
 - KB: Anknüpfung an historische und interkulturelle Aspekte (z. B. Entwicklung Lichtquellen, elektrische Geräte)
 - BO: Strukturierung eines Arbeitsprozesses (Planung, Ausführung, Bewertung), Verantwortungsübernahme (Ordnungssinn, Arbeitsschutz, Teamarbeit), Werkzeuge und Bauteile sachgemäß verwenden
 - BNE: Kennenlernen von Energieträgern, Einfluss auf Umwelt und Klima, Energiesparmaßnahmen
-#### th26-we-14 | Sach- und Methodenkompetenz | 18
+#### th26-we-14 | Sach- und Methodenkompetenz | 18 | 19
 [Technische Objekte erkunden und erproben · Klassenstufe 4]
 Die Schülerinnen und Schüler können
 - zum Thema Elektrizität
@@ -492,7 +492,7 @@ Die Leistungseinschätzung und -bewertung
   - selbständige/arbeitsteilige Montage
   - Kontrollieren, Auffinden von Fehlern und Korrigieren bei der Montage
   - Einhalten von Ordnungsprinzipien am Arbeitsplatz
-#### th26-we-l3 | Produktbezogene Kriterien | 21
+#### th26-we-l3 | Produktbezogene Kriterien | 21 | 22
 [Lernbereich „Spiel- und Gebrauchsgegenstände aus verschiedenen Werkstoffen erleben“]
 - die Betrachtung des Werkobjektes:
   - Genauigkeit/Exaktheit in der Ausführung entsprechend den vorgegebenen Kriterien
