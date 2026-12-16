@@ -510,6 +510,7 @@ function groesse() {
 }
 function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben gültig
   d.frei ||= []; d.s.kopf ||= { name: true, datum: true };
+  if (AB.fuerUmziehen?.(d)) ABSpeicher.speichere(d);   // „Für wen“ vom Wochenplan aufs Blatt
   for (const b of d.bs) {
     if (!b.id) b.id = uid();
     if (b.typ === "paeckchen" && b.art === "eigene") { b.art = "plus20"; b.eigenAn = true; } // „Eigene Aufgaben“ ist jetzt ein Schalter
@@ -672,7 +673,7 @@ function baueBand() {
     <div class="ab-fmt">${fk("b", "Fett (Strg+B)", "<b>F</b>")}${fk("i", "Kursiv (Strg+I)", "<i>K</i>")}${fk("u", "Unterstrichen (Strg+U)", "<u>U</u>")}${fk("m", "Markieren", '<span class="mk">M</span>')}<button class="ab-farbknopf ${aus}" data-band="farbe" data-tip="Schriftfarbe"><span style="--f:${st.farbe || "#16202b"}">A</span></button>${beruehrung() ? `<button class="ab-fk ${mehrModus ? "an" : ""}" data-band="mehrfach" data-tip="Mehrere markieren">${IC.mehrfach}</button>` : ""}</div>
     <span class="ab-trenn"></span>
     ${kn("lineatur", `<span class="ab-k-lin">${linBild(lin)}</span>`, (/^\d$/.test(lin) ? "Lineatur " : "") + esc(LIN_KURZ[lin] || ""), "Lineatur des Blatts", false, "ab-k-linb")}
-    ${kn("klasse", IC.klasse, s.klasse ? `Klasse</span><span class="ab-k-n">${s.klasse}` : "Klasse", "Klassenstufe")}
+    ${(g => kn("klasse", IC.klasse, g?.kl ? `Klasse</span><span class="ab-k-n">${esc(g.kl)}` : s.klasse ? `Klasse</span><span class="ab-k-n">${s.klasse}` : "Klasse", g?.text ? "Für " + g.text : "Klassenstufe und für wen"))(AB.planGruppeDoc?.(doc))}
     ${kn("blatt", IC.blatt, "Blatt", "Format, Kopf, Rand, Seitenzahlen, Lochrand")}
     ${kn("lesehilfe", IC.lesehilfe, "Lesehilfe" + (s.sprache && AB.SP?.[s.sprache] ? `</span>${AB.flagge(s.sprache)}<span>` : ""), "Silbenbögen, Silben farbig, Vokale, Sprache", lhAktiv(s) || !!s.sprache)}
     <span class="ab-trenn"></span>
@@ -873,6 +874,12 @@ function bandPopup(knopf, key, render, binde, kl = "") {
   bandPop = { pop, key, neu: () => { neu(); $$(`[data-band="${key}"]`).forEach(b => b.classList.add("offen")); }, zu };
   knopf.classList.add("offen");
 }
+/* „Für wen“ (optional): Klasse 3a, differenziert oder ein Kind – nur für Ordnung und Dateinamen, steht nicht auf dem Blatt */
+const FUER_FELDER = [
+  { t: "text", k: "fuerKl", l: "Für Klasse (optional)", platzhalter: "z. B. 3a" },
+  { t: "wahl", k: "fuerArt", l: "Für", o: [["", "Alle"], ["diff", "Differenziert"], ["kind", "Ein Kind"]], std: "" },
+  { t: "text", k: "fuerZus", l: "Stufe", platzhalter: "z. B. leicht (frei lassen geht auch)", wenn: s => s.fuerArt === "diff" },
+  { t: "text", k: "fuerZus", l: "Name des Kindes", platzhalter: "Vorname", wenn: s => s.fuerArt === "kind" }];
 let sprOffen = null; /* null: offen, solange eine Sprache gewählt ist */
 function bandAktion(a, el) {
   const s = doc.s;
@@ -880,7 +887,7 @@ function bandAktion(a, el) {
   if (a === "groesse") return bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "zahl", k: "groesse", l: "Schriftgröße (pt)", min: 9, max: 28, step: .5 }], s, "s", "pg")}</div>`, pop => bindeFelder(pop, s, false), "ab-grpop");
   if (a === "klasse") return bandPopup(el, a, () => {
     const n = s.klasse && AB.klassenVorgabe ? doc.bs.filter(b => AB.klassenVorgabe(b.typ, s.klasse)).length : 0;
-    return `<div class="ab-felder">${felder([{ t: "wahl", k: "klasse", l: "Klassenstufe", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }], s, "s", "pk")}
+    return `<div class="ab-felder">${felder([{ t: "wahl", k: "klasse", l: "Klassenstufe", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }, ...FUER_FELDER], s, "s", "pk")}
       ${n ? `<div class="ab-frage"><p>${n === 1 ? "Ein Baustein" : n + " Bausteine"} auf dem Blatt ${n === 1 ? "hat" : "haben"} Vorgaben für Klasse ${s.klasse}. Sollen ${n === 1 ? "er" : "sie"} angepasst werden?</p><button class="knopf ab-fass-los" data-a="klasseAlle">Aufgaben anpassen</button></div>` : ""}</div>`;
   }, pop => bindeFelder(pop, s, false), "ab-klassepop");
   if (a === "blatt") return bandPopup(el, a, () => {
@@ -3983,8 +3990,8 @@ function planerOeffnen(id, ansicht) {
     /* Kopie des ganzen Blatts für eine andere Gruppe (Klasse, differenziert, ein Kind) – öffnet sie gleich im Planer */
     async kopieFuer(bid, g, mitAufgaben) {
       const n = JSON.parse(JSON.stringify(doc)), alt = AB.planGruppeDoc(doc)?.text;
+      ["fuerKl", "fuerArt", "fuerZus"].forEach(k => { if (g[k]) n.s[k] = g[k]; else delete n.s[k]; });
       for (const x of n.bs.filter(y => y.typ === "wochenplan")) {
-        ["fuerKl", "fuerArt", "fuerZus"].forEach(k => { if (g[k]) x[k] = g[k]; else delete x[k]; });
         if (!mitAufgaben) {
           const nur = z => AB.pipeText(AB.pipeZeilen(z, 6).filter(t => String(t[0] || "").trim()).map(t => [t[0], "", "", "P"]));
           x.zeilen = nur(x.zeilen); for (const p of Object.values(x.plaene || {})) p.zeilen = nur(p.zeilen);
@@ -4311,22 +4318,22 @@ const sauber = t => String(t || "").replace(/[\\/:*?"<>|#%&{}$!'@`=^~\[\];]+/g, 
 const kwText = mo => { const do_ = new Date(mo); do_.setDate(do_.getDate() + 3); return `${do_.getFullYear()}-KW${String(AB.planWoche.kw(mo)).padStart(2, "0")}`; };
 AB.kwDatei = kwText;
 function dateiname(d, art) {
-  const s = d.s || {}, wp = (d.bs || []).find(b => b.typ === "wochenplan"), g = wp ? AB.planGruppe(wp) : null;
+  const s = d.s || {}, wp = (d.bs || []).find(b => b.typ === "wochenplan"), g = AB.planGruppeDoc(d);
   const kl = AB.klasseCode(g?.kl || s.klasse || ""), extra = [];
   let name;
   if (wp && AB.planWoche) {
     name = [kl, "Wochenplan", kwText(AB.planWoche.montag(wp))].filter(Boolean).join(" ");
-    if (g?.art === "diff") extra.push("differenziert", g.zus); else if (g?.art === "kind") extra.push(g.zus || "ein Kind");
   } else {
     const titel = sauber(s.titel || basisName(d.name) || "Arbeitsblatt"), ordner = sauber(s.ordner);
     const kopf = [kl, FACH_DATEI[fachVon(d)]].filter(Boolean).join(" ");
     const mitOrdner = ordner && !titel.toLowerCase().includes(ordner.toLowerCase()) && !ordner.toLowerCase().includes(titel.toLowerCase());
     name = [kopf, mitOrdner ? ordner : "", titel].filter(Boolean).join(" – ");
-    if (s.fassung) extra.push(s.fassung);
   }
+  if (g?.art === "diff") extra.push("differenziert", g.zus); else if (g?.art === "kind") extra.push(g.zus || "ein Kind");
+  if (s.fassung) extra.push(s.fassung);
   if (s.sprache && AB.SP?.[s.sprache]) extra.push(AB.SP[s.sprache].n.replace(/\s*\(.*\)/, ""));
   if (lhAktiv(s)) extra.push("Silben");
-  const ex = extra.map(sauber).filter(Boolean);
+  const ex = [...new Map(extra.map(sauber).filter(Boolean).map(x => [x.toLowerCase(), x])).values()];
   name = sauber(name) + (ex.length ? ` (${ex.join(", ")})` : "") + (art === "loes" ? " – Lösungen" : art === "beide" ? " – mit Lösungen" : "");
   return name.slice(0, 150).trim() || "Arbeitsblatt";
 }
@@ -4391,6 +4398,7 @@ function vorlageDoc(i) {
   const v = AB.VORLAGEN?.[i];
   const n = ABSpeicher.leer(v ? v.name : "Arbeitsblatt " + (ABSpeicher.liste().length + 1));
   if (doc?.s?.klasse && !v) { n.s.klasse = doc.s.klasse; if (AB.KLASSE_BLATT?.[n.s.klasse]) Object.assign(n.s, AB.KLASSE_BLATT[n.s.klasse]); }
+  if (doc?.s?.fuerKl && !v) n.s.fuerKl = doc.s.fuerKl;
   if (v) { Object.assign(n.s, v.s || {}); n.s.titel = v.titel ?? v.name; n.bs = v.bs().map(x => { const bb = { ...neuerBaustein(x.typ), ...x }; if (B[x.typ].gen && !x.ohneGen) B[x.typ].gen(bb); return bb; }); }
   return n;
 }
@@ -4673,7 +4681,7 @@ function browserIn(h) {
   $("#abAlleSort").value = bAnsicht.sort;
   const liste = () => {
     const q = (bAnsicht.q || "").toLowerCase();
-    let ds = docs.filter(d => (!bAnsicht.klasse || String(d.s.klasse || "") === bAnsicht.klasse) && (!bAnsicht.fach || fachVon(d) === bAnsicht.fach)
+    let ds = docs.filter(d => (!bAnsicht.klasse || String(d.s.klasse || (AB.planGruppeDoc?.(d)?.kl || "").match(/^\d/)?.[0] || "") === bAnsicht.klasse) && (!bAnsicht.fach || fachVon(d) === bAnsicht.fach)
       && (!q || [d.name, d.s.titel, d.s.ordner, ...(d.bs || []).map(b => B[b.typ]?.name)].join(" ").toLowerCase().includes(q)));
     const sort = { geaendert: (a, b) => (b.geaendert || 0) - (a.geaendert || 0), erstellt: (a, b) => (b.erstellt || 0) - (a.erstellt || 0), name: (a, b) => (a.name || "").localeCompare(b.name || "", "de"), klasse: (a, b) => (+a.s.klasse || 9) - (+b.s.klasse || 9) || (a.name || "").localeCompare(b.name || "", "de") }[bAnsicht.sort] || (() => 0);
     ds.sort(sort);
@@ -4758,7 +4766,7 @@ function infoIn(h) {
     <div class="ab-info-rechts"><div class="ab-felder">${felder([
       { t: "text", k: "name", l: "Name", ziel: "doc" },
       { t: "text", k: "ordner", l: "Ordner", platzhalter: "z. B. Herbst, Einmaleins …" },
-      { t: "wahl", k: "klasse", l: "Klassenstufe", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }], doc.s, "s", "di")}</div>
+      { t: "wahl", k: "klasse", l: "Klassenstufe", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }, ...FUER_FELDER], doc.s, "s", "di")}</div>
     <dl class="ab-info-liste"><dt>Erstellt</dt><dd>${datum(doc.erstellt)}</dd><dt>Zuletzt bearbeitet</dt><dd>${datum(doc.geaendert)}</dd><dt>Seiten</dt><dd>${Lx.seiten.length}</dd><dt>Bausteine</dt><dd>${doc.bs.length}</dd></dl>
     <div class="ab-info-knoepfe"><button class="knopf" data-a="leeren">Alle Bausteine entfernen</button><button class="knopf gefahr" data-a="blattWeg">Blatt löschen</button></div></div></div>`;
   bindeFelder(h, doc.s, false);

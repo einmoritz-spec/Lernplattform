@@ -85,7 +85,7 @@ function kopfHtml(b) {
   const name = wp(b) ? "Wochenplan" : "Stationen", unter = wp(b) ? "" : `<small>Laufzettel + ${rows(b).length} Karten</small>`;
   return `<div class="pv-kopf" id="pvKopf"><button class="pv-zurueck" data-pv="zu">${ic("zurueck")}Blatt</button>
     <span class="pv-titel"><span class="pv-ic">${ic(wp(b) ? "wplan" : "karten", 17)}</span>${name}${unter}</span>
-    ${wp(b) ? (g => `<button class="pv-fuer${g.text ? "" : " leer"}" data-pv="fuer" id="pvFuer" data-tip="Für wen ist der Plan?">${ic("person", 14)}${fuerText(g)}</button>`)(AB.planGruppe(b)) : ""}
+    ${wp(b) ? (g => `<button class="pv-fuer${g.text ? "" : " leer"}" data-pv="fuer" id="pvFuer" data-tip="Für wen ist der Plan?">${ic("person", 14)}${fuerText(g)}</button>`)(AB.planGruppeDoc(doc()) || AB.planGruppe({})) : ""}
     <div class="pv-sp"></div>${wp(b) ? wocheHtml(b) : ""}<div class="pv-sp"></div>
     ${wp(b) ? "" : `<div class="pv-seg" data-pv-ansicht><button data-v="liste" class="${W.ansicht !== "karten" ? "an" : ""}">${ic("liste", 15)}Laufzettel</button><button data-v="karten" class="${W.ansicht === "karten" ? "an" : ""}">${ic("karten", 15)}Karten</button></div>`}
     <button class="pv-vtog" data-pv="vorschau" data-tip="Vorschau">${ic("blatt")}</button>
@@ -425,7 +425,7 @@ const fuerText = g => !g.text ? "<span>Für wen?</span>" : `<span><b>${esc(g.kl 
 /* ---------- Für wen? Klasse und Variante; Kopie für eine andere Gruppe ---------- */
 function fuerPop(knopf, kopie) {
   $(".pv-pop")?.remove();
-  const b = B(), g0 = AB.planGruppe(b), st = { kl: g0.kl, art: g0.art, zus: g0.zus, auf: true };
+  const S = doc().s, g0 = AB.planGruppeDoc(doc()) || AB.planGruppe({}), st = { kl: g0.kl, art: g0.art, zus: g0.zus, auf: true };
   if (kopie) { st.art = g0.art === "" ? "diff" : g0.art; st.zus = ""; }
   const pop = document.createElement("div"); pop.className = "pv-pop pv-wpop pv-fuerpop" + (kopie ? " kopie" : "");
   document.body.appendChild(pop);
@@ -446,10 +446,10 @@ function fuerPop(knopf, kopie) {
   };
   const speichern = () => {
     if (kopie) return;
-    W.ctx.merken(true); b.fuerKl = st.kl; b.fuerArt = st.art; b.fuerZus = st.art ? st.zus : "";
-    if (!b.fuerKl) delete b.fuerKl; if (!b.fuerArt) delete b.fuerArt; if (!b.fuerZus) delete b.fuerZus;
+    W.ctx.merken(true); S.fuerKl = st.kl; S.fuerArt = st.art; S.fuerZus = st.art ? st.zus : "";
+    if (!S.fuerKl) delete S.fuerKl; if (!S.fuerArt) delete S.fuerArt; if (!S.fuerZus) delete S.fuerZus;
     W.ctx.geaendert(false);
-    const k = $("#pvFuer", W.wurzel); if (k) { const g = AB.planGruppe(b); k.classList.toggle("leer", !g.text); k.innerHTML = ic("person", 14) + fuerText(g); }
+    const k = $("#pvFuer", W.wurzel); if (k) { const g = AB.planGruppe(S); k.classList.toggle("leer", !g.text); k.innerHTML = ic("person", 14) + fuerText(g); }
   };
   zeige();
   const zuP = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
