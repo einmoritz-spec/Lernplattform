@@ -1,4 +1,5 @@
-/* Klassenwerkzeug Klassenliste: Klassen, Vornamen, Niveaus 1–5 (je Spalte, standardmäßig verdeckt), heute abwesend, Regeln.
+/* Klassenwerkzeug Klassenliste: Klassen, Vornamen, Niveaus 1–5 (je Spalte, standardmäßig verdeckt), heute abwesend, Regeln,
+   feste Einteilung (Gruppe je Kind, ebenfalls verdeckt – „Zufällig“ im Werkzeug Gruppen ergibt dann genau diese Gruppen).
    Alles bleibt im Browser dieses Geräts. Sichern/Laden als Datei; Laden legt immer eine neue Klasse an. */
 (() => {
   const { D, $, $$, ic, esc, uid, speichern, klasse, klasseAnlegen, weg, wegSetzen, niveau } = KL;
@@ -6,6 +7,7 @@
 
   function aufraeumen(k, id) {
     k.regeln = k.regeln.filter(r => r.a !== id && r.b !== id);
+    if (k.fest?.g) delete k.fest.g[id];
     k.gezogen = k.gezogen.filter(x => x !== id);
     if (k.aktuell) k.aktuell.gruppen = k.aktuell.gruppen.map(g => g.filter(x => x !== id)).filter(g => g.length);
     (k.teams || []).forEach(t => t.gruppen = t.gruppen.map(g => g.filter(x => x !== id)).filter(g => g.length));
@@ -19,7 +21,7 @@
     speichern();
   }
   function sichern(k) {
-    const daten = { art: "klassenliste", version: 2, klasse: { name: k.name, kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [], einst: k.einst || {}, ablauf: { raster: k.ablauf?.raster, vorlagen: k.ablauf?.vorlagen || {} } } };
+    const daten = { art: "klassenliste", version: 2, klasse: { name: k.name, kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [], fest: k.fest || null, einst: k.einst || {}, ablauf: { raster: k.ablauf?.raster, vorlagen: k.ablauf?.vorlagen || {} } } };
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([JSON.stringify(daten, null, 1)], { type: "application/json" }));
     a.download = `Klasse ${k.name}.json`.replace(/[^\p{L}\d ._-]/gu, ""); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
@@ -32,7 +34,7 @@
         if (!Array.isArray(q.kinder)) throw 0;
         const k = klasseAnlegen(q.name ? `${q.name}` : "Geladene Klasse");
         if (D.klassen.some(x => x !== k && x.name === k.name)) k.name += " (geladen)";
-        Object.assign(k, { kinder: q.kinder, spalten: q.spalten?.length ? q.spalten : k.spalten, regeln: q.regeln || [], teams: q.teams || [] });
+        Object.assign(k, { kinder: q.kinder, spalten: q.spalten?.length ? q.spalten : k.spalten, regeln: q.regeln || [], teams: q.teams || [], fest: q.fest && typeof q.fest === "object" ? q.fest : undefined });
         // ab Version 2 reisen Einstellungen (Ampel, Timer …) und Tagesplan mit
         if (q.einst && typeof q.einst === "object") k.einst = q.einst;
         if (q.ablauf?.vorlagen) k.ablauf = { raster: q.ablauf.raster || k.ablauf.raster, vorlagen: q.ablauf.vorlagen, tage: {}, v2: true };
@@ -57,12 +59,16 @@
     }
     const w = weg(k), sp = k.spalten;
     const nameV = new Map(k.kinder.map(c => [c.id, c.name]));
+    /* feste Einteilung: Gruppennummer je Kind; zur Auswahl stehen die vergebenen Nummern und eine neue */
+    const fg = k.fest?.g || {}, fest = [...new Set(k.kinder.map(c => fg[c.id]).filter(Boolean))].sort((a, b) => a - b).map(g => [g, k.kinder.filter(c => fg[c.id] === g).map(c => c.id)]);
+    const grMax = Math.min(15, Math.max(1, ...fest.map(x => x[0])) + 1);
+    const grWahl = c => `<option value="">–</option>` + Array.from({ length: grMax }, (_, i) => `<option value="${i + 1}" ${fg[c.id] === i + 1 ? "selected" : ""}>${i + 1}</option>`).join("");
     el.innerHTML = `<div class="kw-liste">
       <div class="kw-li-kopf">
         <div class="kw-li-klassen">${D.klassen.map(x => `<button class="kw-li-klasse ${x === k ? "an" : ""}" data-k="${x.id}">${esc(x.name)}<small>${x.kinder.length}</small></button>`).join("")}
           <button class="kw-rund" id="kwLiNeuK" data-tip="Neue Klasse">${ic("M12 5v14M5 12h14")}</button></div>
         <div class="kw-li-werkz">
-          <button class="kw-knopf ${auge ? "an" : ""}" id="kwLiAuge">${ic(auge ? KL.AUGE : KL.AUGE_ZU)}${auge ? "Niveaus ausblenden" : "Niveaus zeigen"}</button>
+          <button class="kw-knopf ${auge ? "an" : ""}" id="kwLiAuge">${ic(auge ? KL.AUGE : KL.AUGE_ZU)}${auge ? "Niveaus und Gruppen ausblenden" : "Niveaus und Gruppen zeigen"}</button>
           <button class="kw-rund" id="kwLiUmb" data-tip="Klasse umbenennen">${ic("M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4")}</button>
           <button class="kw-rund" id="kwLiSichern" data-tip="Als Datei sichern">${ic("M12 4v12M7 11l5 5 5-5M5 21h14")}</button>
           <button class="kw-rund" id="kwLiLaden" data-tip="Datei laden (neue Klasse)">${ic("M12 20V8M7 13l5-5 5 5M5 3h14")}</button>
@@ -74,11 +80,11 @@
       <div class="kw-li-raster">
         <section class="kw-li-kinder">
           <table class="${auge ? "" : "gitter"}"><thead><tr><th class="name">${k.kinder.length} Kinder${w.size ? ` · ${w.size} heute nicht da` : ""} <button class="kw-mini" id="kwLiSort" data-tip="Nach Namen sortieren">A–Z</button></th>
-            ${auge ? sp.map(s => `<th class="niv"><button class="kw-li-spalte" data-sp="${s.id}" data-tip="Umbenennen oder entfernen">${esc(s.name)}</button></th>`).join("") + `<th class="niv-plus"><button class="kw-mini" id="kwLiSpNeu" data-tip="Niveau-Spalte hinzufügen, z. B. Mathe">${ic("M12 5v14M5 12h14")}</button></th>` : ""}
+            ${auge ? sp.map(s => `<th class="niv"><button class="kw-li-spalte" data-sp="${s.id}" data-tip="Umbenennen oder entfernen">${esc(s.name)}</button></th>`).join("") + `<th class="niv-plus"><button class="kw-mini" id="kwLiSpNeu" data-tip="Niveau-Spalte hinzufügen, z. B. Mathe">${ic("M12 5v14M5 12h14")}</button></th><th class="gr">Gruppe</th>` : ""}
             <th class="da">Heute da</th><th></th></tr></thead>
           <tbody>${k.kinder.map(c => `<tr data-id="${c.id}" class="${w.has(c.id) ? "fehlt" : ""}">
             <td class="name"><span contenteditable="plaintext-only" spellcheck="false" data-name>${esc(c.name)}</span></td>
-            ${auge ? sp.map(s => `<td class="niv"><div class="kw-punkte${c.n?.[s.id] == null ? " offen" : ""}" data-sp="${s.id}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" data-tip="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("") + "<td></td>" : ""}
+            ${auge ? sp.map(s => `<td class="niv"><div class="kw-punkte${c.n?.[s.id] == null ? " offen" : ""}" data-sp="${s.id}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" data-tip="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("") + `<td></td><td class="gr"><select data-gr aria-label="Feste Gruppe">${grWahl(c)}</select></td>` : ""}
             <td class="da"><label class="kw-schalter" data-tip="Heute da"><input type="checkbox" ${w.has(c.id) ? "" : "checked"} data-da><span></span></label></td>
             <td><button class="kw-mini" data-weg data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></td></tr>`).join("")}</tbody></table>
           <div class="kw-li-hinzu">
@@ -94,6 +100,10 @@
             <div class="kw-seg klein" id="kwRTyp"><button data-t="nein" class="${regelTyp === "nein" ? "an" : ""}">nicht mit</button><button data-t="ja" class="${regelTyp === "ja" ? "an" : ""}">mit</button></div>
             <select id="kwRB">${k.kinder.map((c, i) => `<option value="${c.id}" ${i === 1 ? "selected" : ""}>${esc(c.name)}</option>`).join("")}</select>
             <button class="kw-knopf haupt" id="kwRNeu">${ic("M12 5v14M5 12h14")}Regel</button></div>` : ""}
+          <h3 class="kw-li-fest-t">Feste Einteilung</h3>
+          <label class="kw-pop-schalter"><input type="checkbox" id="kwFestAn" ${k.fest?.an ? "checked" : ""}><span></span>„Zufällig“ ergibt immer diese Gruppen</label>
+          ${auge ? (fest.length ? `<div class="kw-li-fest">${fest.map(([g, ids]) => `<div><b>${g}</b>${ids.map(id => esc(nameV.get(id))).join(", ")}</div>`).join("")}</div>` : `<div class="kw-li-leer">In der Spalte „Gruppe“ festlegen.</div>`)
+            : `<div class="kw-li-leer">${fest.length ? `${fest.length} Gruppen festgelegt (verdeckt)` : "Noch keine – mit „Niveaus und Gruppen zeigen“ festlegen."}</div>`}
         </section>
       </div></div>`;
 
@@ -123,7 +133,16 @@
       if (p) { c.n = { ...(c.n || {}), [p.parentElement.dataset.sp]: +p.dataset.v }; speichern(); zeichne(); return; }
       if (e.target.closest("[data-weg]")) { k.kinder = k.kinder.filter(x => x !== c); aufraeumen(k, c.id); speichern(); zeichne(); }
     };
-    tb.onchange = e => { if (e.target.matches("[data-da]")) { const id = e.target.closest("tr").dataset.id; wegSetzen(id, !e.target.checked, k); zeichne(); } };
+    tb.onchange = e => {
+      if (e.target.matches("[data-da]")) { const id = e.target.closest("tr").dataset.id; wegSetzen(id, !e.target.checked, k); zeichne(); }
+      if (e.target.matches("[data-gr]")) {
+        const id = e.target.closest("tr").dataset.id, v = +e.target.value;
+        k.fest = { an: k.fest?.an ?? true, g: { ...(k.fest?.g || {}) } };
+        if (v) k.fest.g[id] = v; else delete k.fest.g[id];
+        speichern(); zeichne();
+      }
+    };
+    $("#kwFestAn", el).onchange = e => { k.fest = { g: {}, ...(k.fest || {}), an: e.target.checked }; speichern(); };
     $$("[data-name]", tb).forEach(s => {
       s.onblur = () => { const c = k.kinder.find(x => x.id === s.closest("tr").dataset.id); const v = s.innerText.trim(); if (v) { c.name = v; speichern(); } else s.textContent = c.name; };
       s.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); s.blur(); } if (e.key === "Escape") { e.stopPropagation(); s.blur(); } };

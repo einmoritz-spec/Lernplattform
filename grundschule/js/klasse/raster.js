@@ -97,7 +97,39 @@
       fokusI = +f.dataset.i; fokus = f.dataset.w; $$(".kw-feld", el).forEach(x => x.classList.toggle("fokus", x === f));
     }, true);
     $$(".kw-feld-wahl", el).forEach(b => b.onclick = () => wahl(b, +b.dataset.i));
+    /* Rechtsklick auf ein Feld: ausblenden oder Werkzeug wechseln (Werkzeuge mit eigenem Menü, z. B. die Uhr des Timers, behalten ihres) */
+    $(".kw-ra-raster", el).addEventListener("contextmenu", ev => {
+      const f = ev.target.closest(".kw-feld"); if (!f || ev.target.closest(".kw-t-uhr, input, textarea, [contenteditable]")) return;
+      ev.preventDefault(); feldMenue(ev.clientX, ev.clientY, +f.dataset.i);
+    });
     KL.timerChip(); KL.obenNeu?.();
+  }
+
+  /* Feld ausblenden: die Anordnung wird um ein Feld kleiner (4 → drei nebeneinander, 3 → nebeneinander);
+     bleibt nur ein Werkzeug übrig, wird es groß gezeigt */
+  const KLEINER = { 4: "drei", 3: "zwei" };
+  function ausblenden(i) {
+    const e = E(), rest = e.felder.filter((_, j) => j !== i);
+    $(".kw-pop")?.remove();
+    if (rest.length < 2) { location.hash = "#/klasse/" + (rest[0] || "timer"); return; }
+    e.art = KLEINER[rest.length + 1] || "zwei"; e.felder = rest; fokusI = 0; fokus = rest[0];
+    speichern(); zeichne(); dispatchEvent(new Event("resize"));
+  }
+  function feldMenue(x, y, i) {
+    $(".kw-pop")?.remove();
+    const anker = { id: "kwFeldMenue", getBoundingClientRect: () => ({ left: x, right: x, top: y, bottom: y, width: 0, height: 0 }), contains: () => false };
+    const w = E().felder[i];
+    KL.pop(anker, `<button class="kw-pop-eintrag" data-tun="weg">${ic(KL.AUGE_ZU)}${esc(W[w].name)} ausblenden</button>
+      <button class="kw-pop-eintrag" data-tun="wahl">${ic("M4 7h16M4 12h16M4 17h10")}Anderes Werkzeug</button>
+      <a class="kw-pop-eintrag" href="#/klasse/${w}">${ic(IC_GROSS)}Groß zeigen</a>`, p => {
+      p.classList.add("kw-feld-menue");
+      p.onclick = ev => {
+        const t = ev.target.closest("[data-tun]")?.dataset.tun;
+        if (t === "weg") ausblenden(i);
+        else if (t === "wahl") { p.remove(); const b = $(`#kwFeld${i}`, el); if (b) wahl(b, i); }
+        else if (ev.target.closest("a")) p.remove();
+      };
+    });
   }
 
   /* Werkzeug eines Feldes wechseln; ein schon gezeigtes Werkzeug tauscht den Platz */
@@ -105,9 +137,11 @@
     const e = E();
     const INHALT = new Set(["aktiv", "blatt", "thema", "bild"]), knopfHtml = w => `<button data-w="${w}" class="${e.felder[i] === w ? "an" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span>${e.felder.includes(w) && e.felder[i] !== w ? `<small>${W[w].mehrfach ? "noch eins" : "tauschen"}</small>` : ""}</button>`;
     const gruppe = (n, l) => l.length ? `<div class="kw-fw-gruppe">${n}</div>${l.map(knopfHtml).join("")}` : "";
-    KL.pop(knopf, `<div class="kw-fw-liste">${gruppe("Werkzeuge", waehlbar().filter(w => !INHALT.has(w)))}${gruppe("Inhalte", waehlbar().filter(w => INHALT.has(w)))}</div>`, p => {
+    KL.pop(knopf, `<div class="kw-fw-liste">${gruppe("Werkzeuge", waehlbar().filter(w => !INHALT.has(w)))}${gruppe("Inhalte", waehlbar().filter(w => INHALT.has(w)))}</div>
+      <button class="kw-pop-eintrag kw-fw-weg" data-ausblenden>${ic(KL.AUGE_ZU)}Feld ausblenden</button>`, p => {
       p.classList.add("kw-fw-pop");
       p.onclick = ev => {
+        if (ev.target.closest("[data-ausblenden]")) return ausblenden(i);
         const b = ev.target.closest("[data-w]"); if (!b) return;
         const neu = b.dataset.w, alt = e.felder[i], j = e.felder.indexOf(neu);
         if (j >= 0 && !W[neu].mehrfach) e.felder[j] = alt;
