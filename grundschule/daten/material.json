@@ -2366,5 +2366,25 @@
  "hdk:2": {
   "titel": "Plakat-Rückseite: Herzlich willkommen in mehreren Sprachen (zum Ausfüllen)",
   "bild": "bilder/material/hdk-2.webp"
+ },
+ "rsg:1": {
+  "titel": "Klecksbilder und Faltschnitte zuordnen (Kl. 1)",
+  "bild": "bilder/material/rsg-1.webp"
+ },
+ "rsg:2": {
+  "titel": "Symmetrisch ergänzen (Kl. 1)",
+  "bild": "bilder/material/rsg-2.webp"
+ },
+ "rsg:3": {
+  "titel": "Figuren spiegelgleich legen und anmalen (Kl. 1)",
+  "bild": "bilder/material/rsg-3.webp"
+ },
+ "rsg:4": {
+  "titel": "Ecken von Körpern markieren (Kl. 2)",
+  "bild": "bilder/material/rsg-4.webp"
+ },
+ "rsg:5": {
+  "titel": "Kanten von Körpern markieren (Kl. 2)",
+  "bild": "bilder/material/rsg-5.webp"
  }
 }

@@ -5,7 +5,7 @@ klassen: 1, 2, 3
 kurz: Würfel, Quader, Kugel, Zylinder, Kegel und Pyramide erkennen und beschreiben.
 lehrplan: lsa-m12-figuren, lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-15, kmk-m-rf2
 bild: mathe/koerper.svg
-buch: pkcwko 1 | pkcwgk 1 | pkcwg1 1–2 | pkcwgws 1–2
+buch: pkcwko 1 | pkcwgk 1 | pkcwg1 1–2 | pkcwgws 1–2 | rsg 26–27 | mat rsg:4, rsg:5
 schlagworte: Würfel, Quader, Kugel, Zylinder, Kegel, Pyramide, Prisma, Ecken, Kanten, Flächen, Kantenmodell, Körperrätsel, Einheitswürfel
 ---
 ## Sachinfo
@@ -81,6 +81,9 @@ Die **Kugel** rollt in alle Richtungen. Der **Zylinder** rollt nur geradeaus –
 - **Körperausstellung:** Verpackungen aus dem Alltag sammeln und sortieren. [[ohne Beleg]]
 - **Abdrücke:** Mit Farbe oder Knete Flächen von Körpern abdrucken und zuordnen. [[ohne Beleg]]
 - **Eigene Verpackung entwerfen:** Aus Karton eine Verpackung für ein Geschenk bauen. [[ohne Beleg]]
+
+### Aus „Rechnen mit Rico Schnabel“ (Mildenberger) [[rsg 26–27]]
+- **Ecken und Kanten markieren (Klasse 2):** An Körperbildern alle Ecken rot und alle Kanten blau markieren – auch bei Kugel, Zylinder und Kegel überlegen: Gibt es hier Ecken oder Kanten? [[mat rsg:4]] [[mat rsg:5]]
 
 ## Spiele und Methoden
 - **Rollt oder rutscht?** Körper auf einer schiefen Ebene prüfen. [[ohne Beleg]]

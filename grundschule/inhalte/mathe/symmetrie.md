@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Symmetrische Figuren erkennen, Spiegelachsen finden und spiegeln.
 lehrplan: lsa-m12-abb, lsa-m34-abb, he-m-raum, th26-m-18, th10-m-17, kmk-m-rf3
 bild: mathe/symmetrie.svg
-buch: pkcwsy 1 | pkcwfs 1 | pkcwsp 1 | pkcfsb 1–2 | pkcfsu 1–8 | pkcsy1 1–3 | pkcsy2 1–7
+buch: pkcwsy 1 | pkcwfs 1 | pkcwsp 1 | pkcfsb 1–2 | pkcfsu 1–8 | pkcsy1 1–3 | pkcsy2 1–7 | rsg 44–46 | mat rsg:1, rsg:2, rsg:3
 schlagworte: Achsensymmetrie, Spiegelachse, Symmetrieachse, spiegeln, Klecksbild, Faltschnitt, Faltkante, Spiegel, deckungsgleich, Drehsymmetrie, Punktspiegelung, Kongruenz
 ---
 ## Sachinfo
@@ -93,6 +93,9 @@ Die Faltlinie heißt **Spiegelachse** oder **Symmetrieachse**. Halte einen Spieg
 - **Buchstaben-Forschung:** Welche Buchstaben sind symmetrisch (waagerechte, senkrechte Achse)? [[ohne Beleg]]
 - **Mandalas:** Muster mit Dreh- und Spiegelsymmetrie zeichnen. [[ohne Beleg]]
 - **Wörter spiegeln:** Mit dem Spiegel „OTTO“ oder „TOT“ untersuchen. [[ohne Beleg]]
+
+### Aus „Rechnen mit Rico Schnabel“ (Mildenberger) [[rsg 44–46]]
+- **Klecksbilder und Faltschnitte (Klasse 1):** Figuren mit der passenden Schneidevorlage verbinden; Tiere symmetrisch ergänzen (passende Hälfte ankreuzen) und Figuren mit Legeplättchen spiegelgleich nachlegen und anmalen. [[mat rsg:1]] [[mat rsg:2]] [[mat rsg:3]]
 
 ## Spiele und Methoden
 - **Plakat als Wissensspeicher:** Zum Abschluss die Eigenschaften achsensymmetrischer Figuren auf dem Plakat mit den Kinderfiguren festhalten und Tipps formulieren, woran man erkennt, welche Figur achsensymmetrisch ist. [[pkcfsu 7–8]]

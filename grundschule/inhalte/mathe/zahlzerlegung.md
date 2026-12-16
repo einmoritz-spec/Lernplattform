@@ -5,7 +5,7 @@ klassen: 1
 kurz: Zahlen in Teile zerlegen, Zerlegungshäuser, Zahlbeziehungen nutzen.
 lehrplan: lsa-m12-zahl, lsa-m12-rechnen, he-m-zahl, th26-m-2, th26-m-3, th10-m-2, th10-m-4, kmk-m-zo1, kmk-m-zo2
 bild: mathe/zerlegung.svg
-buch: pkarsv 22–23, 37 | pkabk 6–7 | pkazz 1–13 | pkazzh 1–4 | pkaw20zz 1
+buch: pkarsv 22–23, 37 | pkabk 6–7 | pkazz 1–13 | pkazzh 1–4 | pkaw20zz 1 | brs 8, 17
 werkzeug: zwanzigerfeld, rechnen:verdoppeln
 schlagworte: Zahlenhaus, Zerlegungshaus, Teil-Ganzes, Teil-Teil-Ganzes, Zerlegung der 10, gegensinnige Veränderung, Wendeplättchen, Doppelte, Hälfte
 ---
@@ -110,6 +110,10 @@ Die Zerlegungen der **10** sind besonders wichtig: 1 und 9, 2 und 8, 3 und 7, 4 
 - **Doppelt sehen:** Mit Spiegel und Plättchen verdoppeln. [[ohne Beleg]]
 - **Handspiel:** Die Hände zeigen 10 Finger; die Hand hinter dem Rücken zeigt, wie viele fehlen. [[ohne Beleg]]
 - **Zahlenrätsel:** „Ich habe 9 Murmeln, 4 in der linken Hand. Wie viele in der rechten?“ [[ohne Beleg]]
+
+### Aus dem Schüler-Rechen-Set (Betzold) [[brs 8, 17]]
+- **Bonbons teilen:** 10 Wendeplättchen sind 10 Bonbons – „Wie kannst du die 10 Bonbons auf uns aufteilen?“ Die eine Menge wird umgedreht; dazu sprechen: „10 Bonbons sind das Ganze. 6 und 4 Bonbons sind die Teile.“ bzw. „Ich zerlege 10 Bonbons in 6 und 4 Bonbons.“ Danach andere Anzahlen. [[brs 8]]
+- **Schüttelbox:** 10 Kugeln in die Box, schütteln, beschreiben: „Es sind 10 Kugeln, 7 und 3.“ Steigerung: andere Anzahlen, mit Abdeckung (ein Teil ist verdeckt und wird erschlossen), mit zweitem Einleger in drei Teile zerlegen. [[brs 17]]
 
 ## Spiele und Methoden
 - **Fingerblitz:** Die Lehrkraft nennt eine Zahl (7), die Kinder zeigen blitzschnell mit beiden Händen eine Zerlegung (3 und 4). [[ohne Beleg]]
