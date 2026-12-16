@@ -1442,10 +1442,16 @@ function eltern() {
   return "#/";
 }
 /* Geteilte Arbeitsblätter: Empfänger bleiben im Arbeitsblatt-Tool (für diesen Tab), der Rest des Portals ist nicht erreichbar */
+const NUR_TAFEL = new URLSearchParams(location.search).has("tafel");
 const NUR_AB = "gsp.nurArbeitsblatt";
 const nurAB = () => { try { return sessionStorage.getItem(NUR_AB) === "1"; } catch { return false; } };
 async function route() {
   const p = location.hash.replace(/^#\/?/, "").split("?")[0].split("/").map(decodeURIComponent);
+  /* geteiltes Tafeltool (…/grundschule/?tafel): nur die Klassenwerkzeuge, kein Portal */
+  if (NUR_TAFEL) {
+    document.body.classList.add("nur-tafel"); document.title = "Tafeltool";
+    if (p[0] !== "klasse") { location.replace("#/klasse/" + ls.get("klasseZuletzt", "timer")); return; }
+  }
   if (p[0] === "arbeitsblatt" && p[1] === "teilen") { try { sessionStorage.setItem(NUR_AB, "1"); } catch { } }
   document.body.classList.toggle("nur-ab", nurAB());
   if (nurAB() && p[0] !== "arbeitsblatt") { let z = "#/arbeitsblatt"; try { z = sessionStorage.getItem(NUR_AB + ".ziel") || z; } catch { } location.replace(z); return; }
@@ -1556,6 +1562,7 @@ function binden() {
 
   document.addEventListener("keydown", e => {
     if (window.Tafel?.offen()) return;
+    if (NUR_TAFEL && !["ArrowLeft", "ArrowRight"].includes(e.key)) return; // geteiltes Tafeltool: keine Portal-Kürzel
     const offen = $$(".overlay").filter(o => !o.hidden).pop();
     if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } location.hash = eltern(); return; }
     if (offen?.id === "zsDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); zsBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
