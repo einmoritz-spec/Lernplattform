@@ -50,7 +50,9 @@ AB.sprachDatenLaden = (neuZeichnen) => {
   if (neuZeichnen) datenP.then(() => { AB.cacheLeeren?.(); window.ABEditor?.neuZeichnen?.(); }).catch(() => {});
   return datenP;
 };
-AB.sprachenBereit = doc => Promise.all([doc?.s?.sprache && !datenDa ? AB.sprachDatenLaden() : null, AB.schriftenLaden(doc)]);
+/* auch QR-Codes zum Vorlesen mit eigener Sprache brauchen die Übersetzungen */
+const brauchtDaten = doc => !!(doc?.s?.sprache || doc?.bs?.some(b => b.vq && b.vqSpr && b.vqSpr !== "de"));
+AB.sprachenBereit = doc => Promise.all([brauchtDaten(doc) && !datenDa ? AB.sprachDatenLaden() : null, AB.schriftenLaden(doc)]);
 let WB = null;
 const norm = s => s.replace(/\s+/g, " ").trim();
 function woerterbuch() {

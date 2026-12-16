@@ -1358,28 +1358,9 @@ async function zeigeKlasse(werkzeug) {
 }
 
 /* ---------- Vorlesen (Ziel der QR-Codes auf Arbeitsblättern): Text groß, Sprachausgabe des Geräts, Wort für Wort markiert ---------- */
+/* alte QR-Codes (#/vorlesen?l=…&t=…) lesen jetzt auf der schlanken Vorleseseite v/ */
 function zeigeVorlesen() {
-  const q = new URLSearchParams(location.hash.split("?")[1] || ""), text = (q.get("t") || "").slice(0, 2000), sprache = (q.get("l") || "de").slice(0, 5);
-  kopf(""); unterleiste(""); document.body.classList.add("vorlese-seite");
-  const rtl = ["ar", "fa", "he", "ur", "ps"].includes(sprache);
-  let wi = 0; const woerter = text.split(/(\s+)/).map(t => /^\s+$/.test(t) ? t : `<span data-i="${(wi += t.length + 1) - t.length - 1}">${esc(t)}</span>`).join("");
-  haupt().innerHTML = `<div class="vl" dir="${rtl ? "rtl" : "ltr"}" lang="${esc(sprache)}"><div class="vl-text">${woerter || "–"}</div>
-    <div class="vl-knoepfe" dir="ltr"><button class="vl-los" id="vlLos"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/></svg><span>Vorlesen</span></button>
-    <button class="vl-lang" id="vlLang" data-tip="Langsamer"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></button></div></div>`;
-  if (!("speechSynthesis" in window)) { $("#vlLos").disabled = true; return; }
-  let langsam = false, spricht = false;
-  const markiere = i => $$(".vl-text span").forEach(s => s.classList.toggle("an", +s.dataset.i <= i && i < +s.dataset.i + s.textContent.length + 1));
-  const los = () => {
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text); u.lang = sprache; u.rate = langsam ? .65 : .9;
-    const v = speechSynthesis.getVoices().find(v => v.lang.toLowerCase().startsWith(sprache)); if (v) u.voice = v;
-    u.onboundary = e => markiere(e.charIndex);
-    u.onend = u.onerror = () => { spricht = false; markiere(-1); $("#vlLos span").textContent = "Nochmal"; };
-    speechSynthesis.speak(u); spricht = true; $("#vlLos span").textContent = "Stopp";
-  };
-  $("#vlLos").onclick = () => { if (spricht) { speechSynthesis.cancel(); spricht = false; markiere(-1); $("#vlLos span").textContent = "Vorlesen"; } else los(); };
-  $("#vlLang").onclick = e => { langsam = !langsam; e.currentTarget.classList.toggle("an", langsam); if (spricht) los(); };
-  addEventListener("hashchange", () => { speechSynthesis.cancel(); document.body.classList.remove("vorlese-seite"); }, { once: true });
+  location.replace(location.pathname.replace(/grundschule\/[^/]*$/, "") + "v/#" + (location.hash.split("?")[1] || ""));
 }
 
 /* ---------- Router ---------- */

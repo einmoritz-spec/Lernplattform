@@ -40,6 +40,7 @@ const IC = {
   zu: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   ordner: '<svg viewBox="0 0 24 24"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg>',
   info: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>',
+  qr: '<svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.2"/><path d="M14 14h2.5v2.5M20.5 14v.01M14 20.5h.01M17.5 20.5h3v-3"/></svg>',
   hochf: '<svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="1.5"/></svg>',
   querf: '<svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="1.5"/></svg>',
   rand: '<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8.5 7h7M8.5 10.5h7M8.5 14h7M8.5 17.5h4" stroke-dasharray="1.5 1.6"/></svg>',
@@ -2282,7 +2283,7 @@ function zielBei(cx, cy) {
    Plätze: vorne an der Aufgabe (wo die Nummer steht bzw. dahinter) und an jedem Teil (wo a), b) … steht bzw. dahinter) */
 const symIc = k => { const s = AB.SYM[k]; if (s[4]) return `<svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="${s[1]}" fill-rule="evenodd"/></svg>`; return `<svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="fill:none;stroke:currentColor;stroke-width:${s[2] ? 1.65 : .7};stroke-linecap:round;stroke-linejoin:round"><path d="${s[1]}"/>${s[5] ? `<path d="${s[5]}" style="stroke-width:.75"/>` : ""}</svg>`; };
 /* Symbol-Raster: nach Art gruppiert; beim Überfahren steht unten, wofür das Symbol gedacht ist */
-const SYM_GRUPPEN = [["allein", "partner", "gruppe"], ["schreiben", "heft", "lesen", "hoeren", "sprechen", "fragen", "denken", "denkblase", "idee", "merken"], ["ankreuzen", "einkreisen", "unterstreichen", "markieren", "verbinden", "nummerieren", "rechnen", "zeichnen", "malen", "schneiden", "kleben"], ["beobachten", "forschen", "material", "spielen", "puzzle", "zeit", "pruefen", "digital"]];
+const SYM_GRUPPEN = [["allein", "partner", "gruppe"], ["schreiben", "heft", "lesen", "hoeren", "sprechen", "fragen", "denken", "denkblase", "idee", "merken"], ["ankreuzen", "einkreisen", "unterstreichen", "markieren", "verbinden", "nummerieren", "rechnen", "zeichnen", "malen", "schneiden", "kleben"], ["beobachten", "forschen", "material", "spielen", "puzzle", "zeit", "pruefen"], ["vorlesen", "video", "internet", "digital"]];
 const symRasterHtml = akt => `<div class="ab-symraster">${SYM_GRUPPEN.map(g => `<div class="ab-symgr">${g.filter(k => AB.SYM[k]).map(k => `<button data-sym="${k}" class="${k === akt ? "an" : ""}" aria-label="${esc(AB.SYM[k][0])}">${symIc(k)}</button>`).join("")}</div>`).join("")}<div class="ab-symhinweis"><b>${akt ? esc(AB.SYM[akt][0]) : "&nbsp;"}</b><span>${akt ? esc(AB.SYM[akt][3] || "") : ""}</span></div></div>`;
 const symHinweis = (box, akt) => {
   const h = box.querySelector(".ab-symhinweis"); if (!h) return;
@@ -2292,6 +2293,12 @@ const symHinweis = (box, akt) => {
 };
 const symMass = b => { const c = AB.ctxBaustein(AB.ctxBasis(doc), b, 100), d = c.size * AB.PT; return { d, g: d * 1.1, schritt: d * 1.1 + 1.6 }; };
 const freiSymW = () => { const d = AB.ctxBasis(doc).size * AB.PT; return d * 1.1; };
+/* Plätze neben QR-Codes (Marker data-qrslot im SVG), y relativ zum Baustein */
+function qrSlots(st) {
+  const r = st.r, out = [], lies = (sv, dy) => { for (const m of String(sv || "").matchAll(/data-qrslot="1" data-x="([\d.-]+)" data-y="([\d.-]+)" data-g="([\d.-]+)"/g)) out.push({ x: +m[1], y: +m[2] + dy, g: +m[3] }); };
+  if (r.kopfSvg != null) { lies(r.kopfSvg, 0); lies(r.bodySvg, r.kopfH || 0); } else lies(r.svg, 0);
+  return out.filter(q => q.y >= st.off - 1 && q.y + q.g <= st.off + st.h + 1);
+}
 /* alle Plätze auf allen Seiten, Koordinaten in mm auf der Seite */
 function symPlaetze() {
   const out = [];
@@ -2303,6 +2310,7 @@ function symPlaetze() {
       const n = (b.sym || []).length, x = n * m.schritt;
       out.push({ seite: p.nr, b, art: "nr", x: st.x + x, y: st.y + m.d * .07, g: m.g });
     }
+    for (const q of qrSlots(st)) out.push({ seite: p.nr, b, art: "qr", x: st.x + q.x, y: st.y - st.off + q.y, g: q.g });
     if (!(b.teile || AB.teilSymAn(b)) && !teileMoeglich(b)) return;
     // Inhalt ohne Aufgabenstellung (die steht oben drüber, kopfH)
     const sv = st.r.bodySvg ?? st.r.svg ?? "", ko = st.r.kopfH || 0, gef = [...sv.matchAll(/data-tslot="(\d+)" data-x="([\d.-]+)" data-y="([\d.-]+)"/g)];
@@ -2325,6 +2333,12 @@ function symGriffe(p, Lp) {
         b.sym.forEach((k, j) => h += `<div class="ab-symgriff" data-id="${b.id}" data-art="nr" data-j="${j}" style="left:${pct(st.x + x0 + j * m.schritt, Lp.W)};top:${pct(st.y + m.d * .07, Lp.H)};width:${pct(m.g, Lp.W)};height:${pct(m.g, Lp.H)}"></div>`);
       }
     }
+    // Platz neben dem QR-Code: Griff am Symbol bzw. leerer Platz zum Antippen
+    for (const q of qrSlots(st)) {
+      const st2 = `left:${pct(st.x + q.x, Lp.W)};top:${pct(st.y - st.off + q.y, Lp.H)};width:${pct(q.g, Lp.W)};height:${pct(q.g, Lp.H)}`;
+      h += b.qrSym ? `<div class="ab-symgriff" data-id="${b.id}" data-art="qr" data-j="0" style="${st2}"></div>`
+        : `<div class="ab-qrplatz" data-id="${b.id}" style="${st2}" data-tip="Symbol hierher ziehen oder antippen"><svg viewBox="0 0 24 24"><path d="M12 7v10M7 12h10"/></svg></div>`;
+    }
     if (AB.teilSymAn(b)) for (const mm of (st.r.bodySvg ?? st.r.svg ?? "").matchAll(/data-tslot="(\d+)" data-x="([\d.-]+)" data-y="([\d.-]+)"/g)) {
       const i = +mm[1], yy = +mm[3] + (st.r.kopfH || 0); if (!b.teilSym?.[i]) continue; const y = st.y - st.off + yy; if (yy < st.off - 1 || yy > st.off + st.h) continue;
       h += `<div class="ab-symgriff" data-id="${b.id}" data-art="teil" data-j="${i}" style="left:${pct(st.x + +mm[2], Lp.W)};top:${pct(y, Lp.H)};width:${pct(AB.SYM_W, Lp.W)};height:${pct(AB.SYM_W, Lp.H)}"></div>`;
@@ -2335,15 +2349,16 @@ function symGriffe(p, Lp) {
 /* Symbol an einem Platz befestigen bzw. lösen */
 function symAnhaengen(pl, key) {
   const b = pl.b;
-  if (pl.art === "nr") b.sym = [...(b.sym || []), key];
+  if (pl.art === "qr") b.qrSym = key;
+  else if (pl.art === "nr") b.sym = [...(b.sym || []), key];
   else b.teilSym = { ...(b.teilSym || {}), [pl.i]: key };
 }
 /* befestigen und prüfen, ob das Symbol danach wirklich gezeichnet wird – sonst bleibt es frei an der Stelle (verschwindet nie) */
 function symBefestigen(pl, key, frei) {
   symAnhaengen(pl, key); wahlFrei = null; wahl = pl.b.id; zeigeEig(); geaendert(true); zeichne();
-  const j = pl.art === "nr" ? (pl.b.sym.length - 1) : pl.i;
+  const j = pl.art === "qr" ? 0 : pl.art === "nr" ? (pl.b.sym.length - 1) : pl.i;
   if (document.querySelector(`.ab-symgriff[data-id="${pl.b.id}"][data-art="${pl.art}"][data-j="${j}"]`)) return;
-  if (pl.art === "nr") pl.b.sym = pl.b.sym.slice(0, -1); else { const t = { ...pl.b.teilSym }; delete t[pl.i]; pl.b.teilSym = t; }
+  if (pl.art === "qr") delete pl.b.qrSym; else if (pl.art === "nr") pl.b.sym = pl.b.sym.slice(0, -1); else { const t = { ...pl.b.teilSym }; delete t[pl.i]; pl.b.teilSym = t; }
   const f = { id: uid(), sym: key, ratio: 1, w: freiSymW(), ...frei };
   doc.frei.push(f); wahl = null; wahlFrei = f.id; zeigeEig(); geaendert(true);
 }
@@ -2356,8 +2371,8 @@ function symLoesen(ev, el) {
     if (los || Math.hypot(m.clientX - sx, m.clientY - sy) / mm < 1.2) return; los = true;
     document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up);
     merken();
-    const j = +el.dataset.j, key = el.dataset.art === "nr" ? b.sym[j] : b.teilSym[j];
-    if (el.dataset.art === "nr") b.sym = b.sym.filter((_, q) => q !== j); else { const t = { ...b.teilSym }; delete t[j]; b.teilSym = t; }
+    const j = +el.dataset.j, key = el.dataset.art === "qr" ? b.qrSym : el.dataset.art === "nr" ? b.sym[j] : b.teilSym[j];
+    if (el.dataset.art === "qr") delete b.qrSym; else if (el.dataset.art === "nr") b.sym = b.sym.filter((_, q) => q !== j); else { const t = { ...b.teilSym }; delete t[j]; b.teilSym = t; }
     const er = el.getBoundingClientRect(), g = freiSymW();
     const f = { id: uid(), sym: key, ratio: 1, w: g, seite: +seite.dataset.seite, x: (er.left - r.left) / mm, y: (er.top - r.top) / mm };
     doc.frei.push(f); wahl = null; wahlFrei = f.id;
@@ -2403,10 +2418,10 @@ function symZiehen(ev, f, seite, o = {}) {
   document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
 }
 /* Auswahl der Symbole (Knopf „Symbol“ links oben) */
-function symbolWahl(anker) {
+function symbolWahl(anker, platz) {
   $(".ab-sympop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-sympop";
-  pop.innerHTML = symRasterHtml(null);
+  pop.innerHTML = symRasterHtml(platz?.art === "qr" ? platz.b.qrSym || null : null);
   document.body.appendChild(pop); symHinweis(pop, null);
   const q = (anker || $$("[data-sympop]").find(x => x.offsetWidth))?.getBoundingClientRect();
   if (!q) { pop.style.left = Math.max(8, (innerWidth - pop.offsetWidth) / 2) + "px"; pop.style.top = "120px"; }
@@ -2421,7 +2436,8 @@ function symbolWahl(anker) {
     const zu = () => { pop.remove(); document.removeEventListener("pointerdown", weg, true); };
     const aufraeumen = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); };
     const mv = m => { if (Math.hypot(m.clientX - sx, m.clientY - sy) < 5) return; aufraeumen(); zu(); symSetzen(key, m, true); };
-    const up = () => { aufraeumen(); zu(); symSetzen(key, e, false); };
+    // vom leeren Platz am QR-Code aus geöffnet: Antippen setzt das Symbol gleich dort ein
+    const up = () => { aufraeumen(); zu(); if (platz) { merken(); symBefestigen(platz, key, { seite: platz.seite, x: platz.x, y: platz.y }); } else symSetzen(key, e, false); };
     document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
   };
 }
@@ -2774,6 +2790,27 @@ function selbstOeffnen(id, i, key = null, schritt = 0) {
   const r = el.getBoundingClientRect(), tr = textBei(id, r.left + r.width / 2, r.top + r.height / 2); if (!tr) return false;
   textZiel = { id, n: tr.n }; elementDirekt(id, tr); return true;
 }
+/* QR-Code zum Vorlesen an der Aufgabenstellung: an/aus, Sprache (wie das Blatt, Deutsch oder eine der Blattsprachen), Reihenfolge */
+const OHNE_STIMME = new Set(["ps", "ckb", "kmr"]);   // auf den meisten Geräten keine Sprachausgabe
+function vqFeld(d) {
+  if (!(d.anw || "").trim()) return "";
+  const an = !!d.vq, spr = d.vqSpr || "", sp = c => AB.SP?.[c]?.n.replace(/ \(.*\)/, "") || "Deutsch";
+  let h = `<label class="ab-f ab-schalter"><input type="checkbox" data-k="vq" ${an ? "checked" : ""}><span></span><em>QR-Code zum Vorlesen<small>Scannen und die Aufgabenstellung hören</small></em></label>`;
+  if (!an) return h;
+  const v = AB.vorleseTeile?.(d, doc.s) || { teile: [] }, L = AB.vorleseSprache?.(d, doc.s);
+  const blattN = doc.s.sprache && AB.SP?.[doc.s.sprache] ? sp(doc.s.sprache) : "Deutsch";
+  const wahl = [["", "Wie das Blatt", blattN], ["de", "Deutsch", "Deutsch"], ...(AB.SPRACHEN || []).map(([c, n, e]) => [c, n, e])];
+  const liest = v.teile.map(t => `<span class="ab-vq-t">${AB.flagge?.(t.l) || ""}${esc(sp(t.l))}</span>`).join(`<i class="ab-vq-pfeil">→</i>`);
+  h += `<div class="ab-f ab-vq">
+    <div class="ab-vq-spr" data-vqspr>${wahl.map(([c, n, e]) => `<button data-v="${c}" class="${spr === c ? "an" : ""}${c ? "" : " ab-vq-blatt"}" data-tip="${esc(c ? n + (e && e !== n ? " · " + e : "") : "Wie das Blatt: " + blattN)}">${c ? AB.flagge?.(c) || "" : `${IC.blatt || ""}<span>Blatt</span>`}</button>`).join("")}</div>
+    ${L && spr ? `<div class="ab-seg ab-vq-art" data-k="vqArt"><button data-v="zusatz" class="${d.vqArt !== "nur" ? "an" : ""}">Erst Deutsch</button><button data-v="nur" class="${d.vqArt === "nur" ? "an" : ""}">Nur ${esc(sp(L.code))}</button></div>` : ""}
+    <div class="ab-vq-liest"><span class="ab-vq-l">Liest</span>${liest || "–"}</div>
+    ${v.fehlt ? `<p class="ab-vq-hw">Diese Aufgabenstellung ist nicht auf ${esc(sp(v.fehlt))} übersetzt – der Code liest sie auf Deutsch.</p>` : v.teilweise ? `<p class="ab-vq-hw">Nur teilweise übersetzt – gelesen wird, was übersetzt ist.</p>` : ""}
+    ${L && OHNE_STIMME.has(L.code) ? `<p class="ab-vq-hw">Für ${esc(sp(L.code))} haben viele Handys und Tablets keine Stimme. Die Seite zeigt den Text dann nur an.</p>` : ""}
+    <button class="ab-link" data-a="vqAlle">Für alle Aufgaben übernehmen</button>
+  </div>`;
+  return h;
+}
 function felder(liste, d, ziel, pre = "abf", kompakt = false) {
   liste = artTrennen(liste, d);
   // selbst eingetragen: Einstellungen, die nur fürs Erzeugen gelten (Aufbau, Schwierigkeit …), ausblenden
@@ -2814,7 +2851,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
         return f < .999 ? `<div class="ab-f"><label>Position</label><div class="ab-seg" data-k="pos">${[["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(d.pos || "links") === v ? "an" : ""}">${n}</button>`).join("")}</div></div>` : "";
       }
       case "anw": // Text und Format der Anweisung werden direkt auf dem Blatt bearbeitet; Symbole kommen über die Leiste links
-        return `<div class="ab-f reihe"><label>Niveau</label><div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div>`;
+        return `<div class="ab-f reihe"><label>Niveau</label><div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div>` + vqFeld(d);
       case "raster": return rasterFeld(d, f);
       case "stufe": return `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg" data-stufe>${[["leicht", "Leicht", "★"], ["mittel", "Mittel", "★★"], ["knifflig", "Knifflig", "★★★"]].map(([v, n, st]) => `<button data-v="${v}" data-tip="${n}" class="${d.stufe === v ? "an" : ""}"><span class="n">${n}</span><small>${st}</small></button>`).join("")}</div></div>`;
       case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}"><span>${esc(n)}</span>${IC.pfeil}</button></div>`; }
@@ -2965,11 +3002,14 @@ function textDirekt(b, z, zi) {
   inlineZu();
   const el = document.createElement("div"); el.className = "ab-inline";
   const fam = AB.FAM[doc.s.schrift] || "GS";
-  el.innerHTML = (z.plain ? "" : `<div class="ab-rich ab-inline-leiste">${RICH.map(([c, n, t, ic]) => `<button data-rich="${c}" data-tip="${n} · ${t}" tabindex="-1">${ic}</button>`).join("")}</div>`)
+  const mitQr = z.k === "anw" && B[b.typ]?.anw !== undefined;
+  el.innerHTML = (z.plain ? "" : `<div class="ab-rich ab-inline-leiste">${RICH.map(([c, n, t, ic]) => `<button data-rich="${c}" data-tip="${n} · ${t}" tabindex="-1">${ic}</button>`).join("")}${mitQr ? `<i class="ab-il-trenn"></i><button class="ab-il-qr ${b.vq ? "an" : ""}" data-vq tabindex="-1" data-tip="${b.vq ? "QR-Code zum Vorlesen entfernen" : "QR-Code zum Vorlesen"}">${IC.qr}</button>` : ""}</div>`)
     + `<div class="ab-ce ab-inline-ce" contenteditable="true" spellcheck="true" style="font-family:${fam},Andika;color:${z.farbe || (String((z.lies ? z.lies(b) : b[z.k]) || "").trim() ? formatStatus()?.farbe : "") || "#16202b"};background:${z.bg || "#fff"};${z.b ? "font-weight:700;" : ""}">${z.plain ? esc((z.lies ? z.lies(b) : b[z.k]) || "") : zuRichHtml(z.lies ? z.lies(b) : b[z.k])}</div>`;
   $("#abMitte").appendChild(el);
   const ce = $(".ab-ce", el);
   inline = { id: b.id, zi, el, ce };
+  const qrK = $("[data-vq]", el);
+  if (qrK) { qrK.onpointerdown = e => e.preventDefault(); qrK.onclick = e => { e.preventDefault(); merken(); b.vq = !b.vq; inlineZu(); geaendert(true); meldung(b.vq ? "QR-Code zum Vorlesen hinzugefügt" : "QR-Code entfernt"); }; }
   inlinePos();
   bindeRich(ce, $(".ab-rich", el), () => { merken(true); const v = z.plain ? plainText(ce).replace(z.einzeilig ? /\n/g : /$^/, " ") : ausRich(ce); if (z.schreib) z.schreib(b, v); else b[z.k] = v; geaendert(false);
     $$(`#abEig [data-k="${z.k}"], #abBand [data-k="${z.k}"]`).forEach(pf => { if (pf !== document.activeElement) { if (pf.classList.contains("ab-ce")) pf.innerHTML = zuRichHtml(b[z.k]); else pf.value = b[z.k]; } }); }, { plain: z.plain, einzeilig: z.einzeilig, fertig: true });
@@ -3750,6 +3790,7 @@ function bindeFelder(box, d, istBaustein) {
   $$(".ab-symraster", box).forEach(w => { if (w.closest(".ab-sympop")) return; symHinweis(w, d.sym); $$("[data-sym]", w).forEach(bt => bt.onclick = () => { merken(); d.sym = bt.dataset.sym; geaendert(true); }); });
   $$(".ab-sym [data-sym]", box).forEach(bt => bt.onclick = () => { merken(); const s = new Set(d.sym || []); s.has(bt.dataset.sym) ? s.delete(bt.dataset.sym) : s.add(bt.dataset.sym); d.sym = [...s]; geaendert(true); });
   $$(".ab-sterne [data-niveau]", box).forEach(bt => bt.onclick = () => { merken(); const n = +bt.dataset.niveau; d.niveau = d.niveau === n ? n - 1 : n; geaendert(true); });
+  $$("[data-vqspr]", box).forEach(el => el.onclick = e => { const bt = e.target.closest("button[data-v]"); if (!bt) return; merken(); if (bt.dataset.v) d.vqSpr = bt.dataset.v; else delete d.vqSpr; Promise.resolve(AB.sprachenBereit(doc)).catch(() => {}).then(() => { AB.cacheLeeren?.(); geaendert(true); }); });
   $$(".ab-richbox", box).forEach(rb => { const ce = $(".ab-ce", rb); bindeRich(ce, $(".ab-rich", rb), () => setze(ce, ce.dataset.k, ausRich(ce), true, false)); });
   $$("[data-wahl]", box).forEach(bt => bt.onclick = () => {
     const f = WAHL.get(+bt.dataset.wahl); if (!f) return;
@@ -3828,6 +3869,7 @@ function bindeFelder(box, d, istBaustein) {
       doc.frei.push(f); doc.bs.splice(idx(d.id), 1); wahl = null; wahlFrei = f.id; geaendert(true);
     }
     else if (a === "ablauf") { merken(); delete d.frei; delete d.fw; geaendert(true); }
+    else if (a === "vqAlle") { merken(); let n = 0; for (const x of doc.bs) if (B[x.typ]?.anw !== undefined && (x.anw || "").trim()) { x.vq = true; if (d.vqSpr) x.vqSpr = d.vqSpr; else delete x.vqSpr; if (d.vqArt) x.vqArt = d.vqArt; else delete x.vqArt; n++; } AB.cacheLeeren?.(); geaendert(true); meldung(n === 1 ? "QR-Code an 1 Aufgabe" : `QR-Codes an ${n} Aufgaben`); }
     else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
     else if (a === "freiweg") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); wahlFrei = null; geaendert(true); }
     else if (a === "klasseAlle") { merken(); for (const b of doc.bs) { const kv = AB.klassenVorgabe?.(b.typ, doc.s.klasse); if (kv) { Object.assign(b, kv); B[b.typ].gen?.(b); } } geaendert(true); }
@@ -4106,6 +4148,8 @@ function binden() {
     const pl = e.target.closest(".ab-platz");
     if (pl) { e.preventDefault(); nachTipp(e, () => platzWaehlen(+pl.dataset.platz)); return; }
     if (platzZiel && !e.target.closest(".ab-bs")) nachTipp(e, () => { platzZiel = null; zeichne(); });
+    const qp = e.target.closest(".ab-qrplatz");
+    if (qp) { e.preventDefault(); e.stopPropagation(); const pl = symPlaetze().find(x => x.art === "qr" && x.b.id === qp.dataset.id); if (pl) symbolWahl(qp, pl); return; }
     const sg = e.target.closest(".ab-symgriff");
     if (sg) { symLoesen(e, sg); return; }
     const fr = e.target.closest(".ab-frei");
