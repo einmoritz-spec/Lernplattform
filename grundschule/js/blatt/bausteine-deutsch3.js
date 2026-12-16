@@ -34,8 +34,13 @@ function waTeile(text) {
   if (last < rest.length) out.push({ t: rest.slice(last) });
   return out;
 }
+/* Aufgabenstellung zum Markieren passt sich den gewählten Wortarten an (z. B. ★-Fassung nur Nomen) */
+const waMarkAnw = arten => { const n = ["N", "V", "A"].filter(a => (arten || ["N", "V", "A"]).includes(a)).map(a => WA[a][0]);
+  return n.length === 1 ? `Markiere die ${n[0]}.` : `Markiere die ${n.slice(0, -1).join(", ")} und ${n[n.length - 1]} in ihren Farben.`; };
+const WA_MARK_ALLE = [["N"], ["V"], ["A"], ["N", "V"], ["N", "A"], ["V", "A"], ["N", "V", "A"]].map(waMarkAnw);
 function waGen(d) {
-  standards(d, WA_ANW, d.modus || "markieren");
+  if ((d.modus || "markieren") === "markieren" && (!d.anw || WA_MARK_ALLE.includes(d.anw) || Object.values(WA_ANW).includes(d.anw))) d.anw = waMarkAnw(d.arten);
+  else standards(d, WA_ANW, d.modus || "markieren");
   const gsg = AB.gsgIst(d.textwahl) ? AB.gsgAlle("wa", d.textwahl) : null;   // Duden Grundschulgrammatik
   AB.gsgHerkunft(d, gsg);
   if (gsg) d.text = gsg.items.map(e => e[0]).join(" ");
