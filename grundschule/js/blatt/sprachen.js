@@ -51,7 +51,7 @@ AB.sprachDatenLaden = (neuZeichnen) => {
   return datenP;
 };
 /* auch QR-Codes zum Vorlesen mit eigener Sprache brauchen die Übersetzungen */
-const brauchtDaten = doc => !!(doc?.s?.sprache || doc?.bs?.some(b => b.vq && b.vqSpr && b.vqSpr !== "de"));
+const brauchtDaten = doc => !!(doc?.s?.sprache || doc?.bs?.some(b => (b.vq || b.typ === "qr" && b.ziel === "vorlesen") && AB.vorleseWahl?.(b, null)?.sprachen.length));
 AB.sprachenBereit = doc => Promise.all([brauchtDaten(doc) && !datenDa ? AB.sprachDatenLaden() : null, AB.schriftenLaden(doc)]);
 let WB = null;
 const norm = s => s.replace(/\s+/g, " ").trim();

@@ -12,6 +12,7 @@
      Adresse: v/#t=Text            Deutsch
               v/#l=tr&t=Text       ein Text in einer anderen Sprache
               v/#t=…&m=tr&u=…      erst Deutsch, dann die Übersetzung
+              v/#t=…&m=ar&u=…&m2=fa&u2=…&m3=…   mehrere Übersetzungen nacheinander
      Großbuchstaben (T=, U=) heißen: Text als base64url (UTF-8) – kürzer für arabische, kyrillische … Schrift.
      Gelesen wird mit der besten Stimme, die das Gerät hat (natürliche/erweiterte Stimmen zuerst), Satz für Satz. -->
 <style>
@@ -93,7 +94,9 @@ const b64 = s => { try { const bin = atob(s.replace(/-/g, "+").replace(/_/g, "/"
 const q = new URLSearchParams(location.hash.replace(/^#\/?/, "").replace(/^vorlesen\?/, ""));
 const wert = k => (q.has(k) ? q.get(k) : q.has(k.toUpperCase()) ? b64(q.get(k.toUpperCase())) : "").trim().slice(0, 3000);
 const sprache = c => (SPR[c] ? c : (c || "").split("-")[0] in SPR ? c.split("-")[0] : "de");
-const teile = [{ l: sprache(q.get("l") || "de"), t: wert("t") }, { l: sprache(q.get("m") || "en"), t: wert("u") }].filter(x => x.t);
+const teile = [{ l: sprache(q.get("l") || "de"), t: wert("t") }];
+for (let i = 1; i <= 13; i++) { const n = i > 1 ? i : ""; if (!q.has("m" + n) && !q.has("u" + n) && !q.has("U" + n)) continue; teile.push({ l: sprache(q.get("m" + n) || "en"), t: wert("u" + n) }); }
+for (let i = teile.length - 1; i >= 0; i--) if (!teile[i].t) teile.splice(i, 1);
 /* Sätze (Punkt, Frage-, Ausrufezeichen, Doppelpunkt, Zeilenumbruch) – Ordnungszahlen wie „1. Klasse“ bleiben zusammen */
 const saetze = t => t.split(/\n+/).flatMap(z => z.split(/(?<=[.!?…:;؟।])\s+(?=\S)/)).reduce((a, x) => { if (a.length && /(^|\s)\d{1,2}\.$/.test(a[a.length - 1])) a[a.length - 1] += " " + x; else a.push(x); return a; }, []).map(x => x.trim()).filter(Boolean);
 teile.forEach(T => T.s = saetze(T.t));
