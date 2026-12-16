@@ -20,13 +20,13 @@
   const E = () => einst("raster", { art: "zwei", felder: ["arbeit", "timer"] });
   const waehlbar = () => KL.REIHE.filter(w => !NICHT.has(w));
 
-  let el = null, offen = [], fokus = null;
+  let el = null, offen = [], fokus = null, fokusI = 0;
   const IC_GROSS = "M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5";
 
   /* Belegung passend zur Anordnung: vorhandene bleiben, fehlende nach Vorrang auffüllen */
   function belegung(e) {
     const n = ARTEN[e.art]?.n || 2;
-    const f = (e.felder || []).filter(w => W[w] && !NICHT.has(w)).filter((w, i, l) => l.indexOf(w) === i).slice(0, n);
+    const f = (e.felder || []).filter(w => W[w] && !NICHT.has(w)).filter((w, i, l) => W[w].mehrfach || l.indexOf(w) === i).slice(0, n); // „mehrfach“ (Arbeitsblatt) darf in mehreren Feldern stehen
     for (const w of [...VORRANG, ...waehlbar()]) { if (f.length >= n) break; if (!f.includes(w) && W[w]) f.push(w); }
     return f;
   }
@@ -69,9 +69,9 @@
     const e = E(); if (!ARTEN[e.art]) e.art = { "2": "zwei", "2u": "unter", "3": "drei", "4": "vier" }[e.art] || "zwei";
     const a = ARTEN[e.art], v = vorlage(e); e.felder = belegung(e);
     aufraeumen(e.felder);
-    if (!e.felder.includes(fokus)) fokus = e.felder[0];
+    if (e.felder[fokusI] !== fokus) { fokusI = Math.max(0, e.felder.indexOf(fokus)); fokus = e.felder[fokusI]; }
     el.innerHTML = `<div class="kw-ra-raster art-${e.art}" style="grid-template-columns:${v.cols};grid-template-rows:${v.rows};grid-template-areas:${a.areas.join(" ")}">
-      ${e.felder.map((w, i) => `<section class="kw-feld ${w === fokus ? "fokus" : ""}" data-w="${w}" style="grid-area:${FELD[i]}">
+      ${e.felder.map((w, i) => `<section class="kw-feld ${i === fokusI ? "fokus" : ""}" data-w="${w}" data-i="${i}" data-k="${i}" style="grid-area:${FELD[i]}">
         <div class="kw-feld-kopf">
           <button class="kw-feld-wahl" data-i="${i}" id="kwFeld${i}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span>${ic("M7 10l5 5 5-5", ' class="pf"')}</button>
           <a class="kw-feld-gross" href="#/klasse/${w}" data-tip="Groß zeigen">${ic(IC_GROSS)}</a>
@@ -85,16 +85,16 @@
     });
     beob?.disconnect(); beob = new ResizeObserver(teilerSetzen); beob.observe($(".kw-ra-raster", el)); requestAnimationFrame(teilerSetzen);
     e.felder.forEach((w, i) => {
-      const inhalt = $(`.kw-feld[data-w="${w}"] .kw-feld-inhalt`, el);
-      W[w].zeige(inhalt, { klasse: KL.klasse(), c: null, feld: true });
+      const inhalt = $(`.kw-feld[data-i="${i}"] .kw-feld-inhalt`, el);
+      W[w].zeige(inhalt, { klasse: KL.klasse(), c: null, feld: true, nr: e.felder.slice(0, i).filter(x => x === w).length });
       offen.push(w);
     });
     /* Fokus: das zuletzt angefasste Feld bekommt Tasten und zeigt seine Bedienung */
     $(".kw-ra-raster", el).addEventListener("pointerdown", ev => {
       const f = ev.target.closest(".kw-feld"); if (!f) return;
       if (ev.pointerType === "touch") { $$(".kw-feld.tipp", el).forEach(x => x !== f && x.classList.remove("tipp")); f.classList.add("tipp"); clearTimeout(f._t); f._t = setTimeout(() => f.classList.remove("tipp"), 5000); }
-      if (f.dataset.w === fokus) return;
-      fokus = f.dataset.w; $$(".kw-feld", el).forEach(x => x.classList.toggle("fokus", x === f));
+      if (+f.dataset.i === fokusI) return;
+      fokusI = +f.dataset.i; fokus = f.dataset.w; $$(".kw-feld", el).forEach(x => x.classList.toggle("fokus", x === f));
     }, true);
     $$(".kw-feld-wahl", el).forEach(b => b.onclick = () => wahl(b, +b.dataset.i));
     KL.timerChip(); KL.obenNeu?.();
@@ -103,13 +103,13 @@
   /* Werkzeug eines Feldes wechseln; ein schon gezeigtes Werkzeug tauscht den Platz */
   function wahl(knopf, i) {
     const e = E();
-    KL.pop(knopf, `<div class="kw-fw-liste">${waehlbar().map(w => `<button data-w="${w}" class="${e.felder[i] === w ? "an" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span>${e.felder.includes(w) && e.felder[i] !== w ? `<small>tauschen</small>` : ""}</button>`).join("")}</div>`, p => {
+    KL.pop(knopf, `<div class="kw-fw-liste">${waehlbar().map(w => `<button data-w="${w}" class="${e.felder[i] === w ? "an" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span>${e.felder.includes(w) && e.felder[i] !== w ? `<small>${W[w].mehrfach ? "noch eins" : "tauschen"}</small>` : ""}</button>`).join("")}</div>`, p => {
       p.classList.add("kw-fw-pop");
       p.onclick = ev => {
         const b = ev.target.closest("[data-w]"); if (!b) return;
         const neu = b.dataset.w, alt = e.felder[i], j = e.felder.indexOf(neu);
-        if (j >= 0) e.felder[j] = alt;
-        e.felder[i] = neu; fokus = neu; speichern(); p.remove(); zeichne();
+        if (j >= 0 && !W[neu].mehrfach) e.felder[j] = alt;
+        e.felder[i] = neu; fokus = neu; fokusI = i; speichern(); p.remove(); zeichne();
       };
     });
   }
