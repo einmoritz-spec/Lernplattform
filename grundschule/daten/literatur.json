@@ -8360,5 +8360,60 @@
       "verlag": "Bundeszentrale für politische Bildung",
       "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320325/freistaat/"
     }
+  },
+  {
+    "id": "tlgus",
+    "kurz": "Sachunterricht begründet planen",
+    "titel": "Sachunterricht begründet planen. Das Prozessmodell Generativer Unterrichtsplanung Sachunterricht (GUS) und seine Grundlagen",
+    "autoren": "Tänzer, S.; Lauterbach, R.; Blumberg, E.; Grittner, F.; Lange, J.; Schomaker, C.",
+    "verlag": "Klinkhardt, Bad Heilbrunn",
+    "jahr": "2020",
+    "isbn": "978-3-7815-2404-0",
+    "fach": "sachunterricht",
+    "seiten": 364,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "literatur/sachunterricht/tlgus.pdf",
+    "apa": {
+      "autoren": [
+        "Tänzer, S.",
+        "Lauterbach, R.",
+        "Blumberg, E.",
+        "Grittner, F.",
+        "Lange, J.",
+        "Schomaker, C."
+      ],
+      "verlag": "Klinkhardt",
+      "auflage": "2., vollständig überarbeitete Aufl."
+    }
+  },
+  {
+    "id": "kahlert",
+    "kurz": "Kahlert: Reflexionshilfen",
+    "titel": "Der Sachunterricht und seine Didaktik",
+    "autoren": "Kahlert, J.",
+    "verlag": "Klinkhardt (utb), Bad Heilbrunn",
+    "jahr": "2022",
+    "isbn": "978-3-8252-5858-0",
+    "fach": "sachunterricht",
+    "seiten": 6,
+    "versatz": -271,
+    "drive": "",
+    "pdf": "literatur/sachunterricht/kahlert-reflexion.pdf",
+    "seitenkarte": {
+      "272": 1,
+      "273": 2,
+      "274": 3,
+      "275": 4,
+      "276": 5,
+      "277": 6
+    },
+    "apa": {
+      "autoren": [
+        "Kahlert, J."
+      ],
+      "verlag": "Klinkhardt",
+      "auflage": "5., aktualisierte Aufl."
+    }
   }
 ]
