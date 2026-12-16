@@ -122,6 +122,7 @@ body.klt-offen{overflow:hidden}
 .klt-abc-gross{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;gap:3.5vw}
 .klt-abc-gross>b{flex:none;width:min(32vh,19vw);aspect-ratio:1;border-radius:22%;display:grid;place-items:center;background:var(--c);color:#fff;font:700 min(24vh,14vw)/1 Andika,Nunito,sans-serif;box-shadow:0 16px 44px color-mix(in srgb,var(--c) 35%,transparent);animation:kltRuf .3s cubic-bezier(.2,.9,.3,1.2)}
 .klt-abc-bild{flex:none}.klt-abc-bild svg{display:block;width:min(38vh,23vw);height:min(38vh,23vw)}
+.klt-abc-gross>b+.klt-abc-text{max-width:48vw}
 .klt-abc-text{flex:1;min-width:0;max-width:32vw;height:min(46vh,100%);display:flex;align-items:center;overflow:hidden}
 .klt-abc-text .klt-fit{font-family:Andika,Nunito,sans-serif;line-height:1.25}
 .klt-abc-alle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6vh 2vw;width:100%;max-height:100%}
