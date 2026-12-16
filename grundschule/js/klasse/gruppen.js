@@ -199,7 +199,7 @@
       <div class="kw-dock">
         <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
         <button class="kw-g-misch wuerfel" id="kwGMisch" data-tip="Mischung wählen" aria-label="Mischung wählen">${ic(WUERFEL)}${ic("M7 10l5 5 5-5", ' class="pf"')}</button>
-        <button class="kw-knopf haupt gross" id="kwGLos">${ic("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}${n ? "Neu bilden" : "Gruppen bilden"}</button>
+        <button class="kw-knopf haupt gross" id="kwGLos">${n ? "Neu bilden" : "Gruppen bilden"}</button>
         <div class="kw-dock-gruppe">
           <button class="kw-rund" id="kwGTeams" data-tip="Feste Teams">${ic("M6 3h12v18l-6-4-6 4z")}</button>
           <button class="kw-rund leise" id="kwGMehr" data-tip="Einstellungen">${ic(KL.ICON_EINST)}</button>
