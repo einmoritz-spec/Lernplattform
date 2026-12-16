@@ -7403,5 +7403,26 @@
     },
     "web": true,
     "reihe": "dzlm"
+  },
+  {
+    "id": "adfrz",
+    "kurz": "Ad fontes (UZH): Römische Ziffern",
+    "titel": "Ad fontes – Tutorium „Masse, Zahlen und Geld“: Zahlen (Römische Ziffern, indisch-arabische Ziffern, Null, Fingerzahlen, Abakus, Rechenmeister, Rechnen auf Linien)",
+    "autoren": "",
+    "verlag": "Universität Zürich, Ad fontes",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.adfontes.uzh.ch/fr/tutorium/masse-zahlen-und-geld/zahlen/roemische-ziffern",
+    "apa": {
+      "org": "Universität Zürich",
+      "url": "https://www.adfontes.uzh.ch/fr/tutorium/masse-zahlen-und-geld/zahlen/roemische-ziffern",
+      "ohneJahr": true,
+      "zusatz": "Ad fontes, Tutorium „Masse, Zahlen und Geld“; abgerufen am 16.12.2026"
+    },
+    "web": true
   }
 ]
