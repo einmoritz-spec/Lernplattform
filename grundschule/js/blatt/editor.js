@@ -1396,7 +1396,7 @@ const UNTER = {
   mathe: [
     ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "ziffernkarten", "werbinich", "zerlegen", "vergleichen", "roemisch"]],
     ["Rechnen", ["paeckchen", "einmaleins", "rechenstrich", "rechentabelle", "schriftlich", "rechenwege", "ueberschlag"]],
-    ["Rechenformate", ["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "malplushaus", "zauberdreieck", "zauberquadrat", "rechenschlange", "zahlengitter", "zahlenkette", "familie"]],
+    ["Rechenformate", ["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "malplushaus", "malbus", "zauberdreieck", "zauberquadrat", "rechenschlange", "zahlengitter", "zahlenkette", "familie"]],
     ["Sachrechnen", ["sachaufgabe", "textaufgabe"]],
     ["Muster und Strukturen", ["muster", "ornament", "zuordnung"]],
     ["Größen und Messen", ["uhr", "geld", "groessen", "messen", "ablesen", "kalender", "bruchteile"]],

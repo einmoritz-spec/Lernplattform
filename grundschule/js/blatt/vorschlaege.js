@@ -40,7 +40,7 @@ const SPEZIAL = {
   "mathe/rechnen-bis-100": [["paeckchen", { aufbau: "entdecker", op: "+", bis: "100", schritt: "10" }, "Entdecker-Päckchen"], ["rechenstrich", { bis: "100" }], ["zahlenmauer", { max: 100 }], ["rechendreieck", { max: 100 }]],
   "mathe/zahlenraum-1000": [["stellenwert", { stellen: "HZE" }], ["zahlenstrahl", { von: 0, bis: 1000, schritt: 10, beschr: 10, modus: "ablesen" }, "0 bis 1000"], ["paeckchen", { art: "pm1000" }, "Plus und Minus"]],
   "mathe/zahlenraum-million": [["stellenwert", { stellen: "HTZTTHZE" }], ["paeckchen", { art: "runden" }, "Runden"], ["zahlenstrahl", { von: 0, bis: 100000, schritt: 1000, beschr: 10, modus: "ablesen" }, "bis 100 000"]],
-  "mathe/einmaleins": [["paeckchen", { aufbau: "entdecker", op: "·", bis: "100" }, "Entdecker-Päckchen"], ["rechentabelle", { op: "·", max: 10, maxL: 10 }], ["hundertertafel", { modus: "reihe", reihe: 4 }, "Reihe anmalen"]],
+  "mathe/einmaleins": [["paeckchen", { aufbau: "entdecker", op: "·", bis: "100" }, "Entdecker-Päckchen"], ["rechentabelle", { op: "·", max: 10, maxL: 10 }], ["malbus", { modus: "rand" }, "Mal-Bus: Randzahlen finden"], ["hundertertafel", { modus: "reihe", reihe: 4 }, "Reihe anmalen"]],
   "mathe/division": [["paeckchen", { art: "geteilt" }, "Geteiltaufgaben"], ["paeckchen", { art: "rest" }, "Teilen mit Rest"]],
   "mathe/halbschriftlich": [["paeckchen", { art: "halbschr" }, "Halbschriftlich"], ["rechenstrich", { bis: "1000" }]],
   "mathe/schriftliche-addition": [["schriftlich", { op: "+", stellen: "3" }], ["schriftlich", { op: "+", aufbau: "umkehr", stellen: "3" }, "Umkehrzahlen"]],

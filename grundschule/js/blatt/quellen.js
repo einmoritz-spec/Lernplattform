@@ -81,6 +81,12 @@ AB.quelle({ id: "tpw", bild: "bilder/buecher/tpw.webp", cover: "Am Wasser", fach
   kapitel: { werlebtwo: "Artporträts · S. 56–301", aufbaubild: "Umschlagklappen · S. 321–322", pflanzenzonen: "Pflanzenzonen · S. 15–16", flusslauf: "Fließgewässer · S. 24–31", nager: "Säugetiere · S. 56–61",
     "gw-teich": "Artporträts", "gw-voegel-see": "S. 64–119", "gw-insekten": "S. 210–235", "gw-fische-bach": "S. 130–143", "gw-strand": "S. 156–209, 298–301", "gw-ufer": "S. 244–295", "gw-saeuger": "S. 56–63", "gw-amphibien": "S. 120–129" } });
 
+AB.quelle({ id: "mia", bild: "bilder/buecher/mia.webp", cover: "Mieze Mia", fach: "mathe", farbe: "#e07b24", kurz: "Mathe mit Mieze Mia (Mal-Bus)", titel: "Mathe mit Mieze Mia – Mia fährt den Mal-Bus 1 und weitere Hefte",
+  autoren: "Florian Emrich", verlag: "ZUM-Wiki", jahr: "", pdf: "literatur/mathe/mia4.pdf",
+  text: "Kleine Arbeitshefte (CC BY-SA 4.0) zum Einmaleins. Aus „Mia fährt den Mal-Bus 1“ und „Mia rechnet Mal mit großen Zahlen“ stammt der Baustein „Mal-Bus“: ausrechnen, Randzahlen finden, Kreuz und quer, Zahlen verloren, eine Zahl fehlt ganz – jede Aufgabe mit genau einer Lösung. Die Heftseiten selbst stehen als Druckvorlagen in den Themen Einmaleins und Halbschriftliches Rechnen.",
+  typen: ["malbus"],
+  kapitel: { malbus: "Mal-Bus 1 · S. 1–14; Große Zahlen · S. 2–6" } });
+
 AB.quelle({ id: "bmleh", bild: "bilder/buecher/bmleh.webp", stapel: true, cover: "Fibeln", fach: "sachunterricht", farbe: "#2e7d32", kurz: "Broschüren des Landwirtschaftsministeriums", titel: "Fibeln des Bundeslandwirtschaftsministeriums",
   autoren: "BMLEH / BMEL", verlag: "Berlin", jahr: "2019–2025", hefte: true,
   text: "Kostenlose Kinderfibeln zu Wald, Gewässern, Garten, Landwirtschaft, Lebensmitteln und Haustieren. Ihre Steckbriefe stehen im Baustein „Steckbrief“ und als Bildersätze; jedes Heft lässt sich einzeln ausblenden.",
