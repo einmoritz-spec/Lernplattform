@@ -224,6 +224,8 @@ function openSettings(){
       ${voices.length && !tts.isNatural(voices[0]) ? `<p class="instruction" style="margin:-6px 0 10px;font-size:13px">Auf diesem Gerät gibt es nur einfache Stimmen. Natürlicher klingt es in Microsoft Edge oder mit einer „Premium“-Stimme (Mac/iPhone: Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Englisch).</p>` : ''}
       <div class="setting"><label>Sprechtempo</label>
         <span><input type="range" min="0.6" max="1.2" step="0.05" value="${s.rate || 1}" data-rate> <button class="btn ghost small" data-test>${icon('speaker')} Test</button></span></div>
+      <div class="setting"><label>Teilen<small>Link zu Englisch oder zur ganzen Lernplattform</small></label>
+        <button class="btn ghost small" data-teilen>${icon('share')} Teilen</button></div>
       <div class="setting"><label>Daten sichern<small>Fortschritt, Wortliste und Karteikarten als Datei</small></label>
         <span><button class="btn ghost small" data-export>${icon('down')} Sichern</button>
         <label class="btn ghost small" style="cursor:pointer">${icon('up')} Laden<input type="file" accept="application/json" hidden data-import></label></span></div>
@@ -244,6 +246,7 @@ function openSettings(){
       a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
     }
     if(e.target.closest('[data-transfer]')) openTransfer();
+    if(e.target.closest('[data-teilen]')){ closeOverlay(); window.LernplattformTeilen?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }); }
     if(e.target.closest('[data-reset]') && confirm('Wirklich den gesamten Fortschritt löschen?')){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); }
   });
   // Sprache wechseln: neu laden, damit Inhalte und Oberfläche einheitlich in der neuen Sprache kommen

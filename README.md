@@ -20,6 +20,14 @@ Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kle
 
 `gemeinsam/sicherung.js` + `sicherung.css` (in allen Fächern im Menü: Sichern & Laden; gleicher Dialog, Teilen über das Teilen-Menü des Geräts) schreibt alle Daten des Geräts in eine JSON-Datei: komplettes `localStorage` (alle Fächer) und alle IndexedDB-Datenbanken (Arbeitsblätter, eigene Bausteine, hochgeladene PDFs als Base64). Läuft automatisch über alles – neue Speicher-Schlüssel oder Datenbanken müssen nicht eingetragen werden. Laden ersetzt die Daten des Geräts und lädt die Seite neu.
 
+## Teilen
+
+`gemeinsam/teilen.js` + `teilen.css` (Mathe und Grundschule: Menü → Teilen, Englisch: Einstellungen → Teilen; gleicher Dialog). Link mit QR-Code, wahlweise
+- **Nur dieses Fach:** `<fach>/?nur=<fach>` – das Empfänger-Gerät merkt sich `lernplattform:nur`; andere Fächer und die Startseite leiten auf dieses Fach um, der Pfeil zum Fachwechsel fehlt (`gemeinsam/fachwahl.js`). Ein neuer Nur-Link stellt auf ein anderes Fach um.
+- **Ganze Lernplattform:** `<fach>/` – hebt eine bestehende Sperre nicht auf.
+
+Auf einem gesperrten Gerät brauchen „Ganze Lernplattform“ und das Ausschalten von „Dieses Gerät nur für …“ den Code (steht nirgends in der App, `CODE` in `teilen.js`). Die Sperre wird nicht mitgesichert und beim Laden einer Sicherung nicht aufgehoben. In der Windows-App zeigt der Link auf GitHub Pages.
+
 ## Offline
 
 - `sw.js` beantwortet Anfragen erst aus dem Netz (nach 7 s oder ohne Netz aus dem Vorrat); Englisch wie bisher aus dem eigenen Vorrat.

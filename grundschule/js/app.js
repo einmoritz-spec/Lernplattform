@@ -1560,6 +1560,7 @@ function binden() {
   $("#kFach").onclick = fachbAuf;
   $("#kOffline").onclick = offlineAuf;
   $("#kSichern").onclick = sichernAuf;
+  $("#kTeilen").onclick = () => window.LernplattformTeilen?.oeffnen({ akzent: "var(--akzent)", flaeche: "var(--flaeche)" });
   $("#kFaecher").onclick = () => { menueZu?.(); $("#faecher").hidden = false; faecherZeichnen(); };
   $("#suchEingabe").oninput = e => suchen(e.target.value);
   $("#suchEingabe").onkeydown = e => {

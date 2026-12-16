@@ -1,0 +1,64 @@
+/* Teilen – gleicher Dialog in Mathe, Englisch und Grundschule (gemeinsam/teilen.js) */
+.lpt-ov{--lpt-a:#2563eb;--lpt-at:#fff;--lpt-f:#f2efe8;--lpt-karte:var(--karte,#fff);--lpt-ink:var(--tinte,var(--ink,var(--text,#1b1f27)));--lpt-grau:var(--grau,var(--muted,#6b7280));--lpt-linie:var(--linie,var(--line,#e6e2da));
+  position:fixed;inset:0;z-index:2000;background:rgba(30,38,51,.38);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);display:flex;justify-content:center;align-items:flex-start;padding-top:12vh;font-family:inherit}
+.lpt-box{width:520px;max-width:calc(100vw - 24px);max-height:80vh;overflow:auto;background:var(--lpt-karte);color:var(--lpt-ink);border-radius:18px;padding:22px 26px 18px;box-shadow:0 30px 80px rgba(0,0,0,.25);font-size:14.5px;line-height:1.45;box-sizing:border-box}
+.lpt-zu svg,.lpt-k svg,.lpt-schloss svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lpt-kopf{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.lpt-kopf h2{margin:0;font-size:20px;font-weight:800;color:inherit}
+.lpt-zu{display:grid;place-items:center;width:32px;height:32px;margin-right:-6px;border:0;border-radius:9px;background:none;color:var(--lpt-grau);cursor:pointer}
+.lpt-zu:hover{background:var(--lpt-f);color:var(--lpt-ink)}
+.lpt-zu svg{width:18px;height:18px}
+
+/* Wahl: nur dieses Fach / ganze Plattform */
+.lpt-wahl{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lpt-wahl button{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:13px 14px 12px;border:1.5px solid var(--lpt-linie);border-radius:13px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background-color .15s}
+.lpt-wahl button:hover{border-color:color-mix(in srgb,var(--lpt-a) 45%,var(--lpt-linie))}
+.lpt-wahl button.an{border-color:var(--lpt-a);background:color-mix(in srgb,var(--lpt-a) 7%,transparent)}
+.lpt-wahl b{font-size:15px;font-weight:800;letter-spacing:-.01em}
+.lpt-wahl small{font-size:12.5px;color:var(--lpt-grau)}
+.lpt-wahl button.zu b,.lpt-wahl button.zu .lpt-logos{opacity:.55}
+.lpt-logos{display:flex;gap:5px;margin-bottom:8px}
+.lpt-logos svg{width:26px;height:26px;display:block;flex:none;fill:#000;stroke:none;stroke-width:1}
+.lpt-schloss{position:absolute;top:11px;right:11px;color:var(--lpt-grau)}
+.lpt-schloss svg{width:15px;height:15px;display:block}
+
+/* Link: QR-Code + Knöpfe */
+.lpt-teilen{display:flex;align-items:center;gap:18px;margin-top:16px}
+.lpt-qr{width:112px;height:112px;flex:none;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--lpt-linie)}
+.lpt-qr svg{display:block;width:100%;height:100%;stroke:none}
+.lpt-rechts{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
+.lpt-url{font-size:12.5px;color:var(--lpt-grau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;user-select:all}
+.lpt-knoepfe{display:flex;gap:8px;flex-wrap:wrap}
+.lpt-k{font:inherit;border:0;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:9px;font-size:13.5px;font-weight:700;color:var(--lpt-grau);background:var(--lpt-f);cursor:pointer;white-space:nowrap}
+.lpt-k:hover{color:var(--lpt-ink);filter:brightness(.97)}
+.lpt-k svg{width:16px;height:16px}
+.lpt-k.lpt-p{background:var(--lpt-a);color:var(--lpt-at)}
+.lpt-k.lpt-p:hover{filter:brightness(1.06);color:var(--lpt-at)}
+
+/* Code */
+.lpt-code{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:16px;padding:22px 0 20px}
+.lpt-code input{width:150px;height:44px;box-sizing:border-box;border:1.5px solid var(--lpt-linie);border-radius:11px;background:none;color:inherit;font-family:inherit;font-size:22px;font-weight:800;line-height:1;letter-spacing:.5em;text-align:center;text-indent:.5em;outline:0}
+.lpt-code input::placeholder{font-size:14px;font-weight:700;letter-spacing:.02em;text-indent:0;color:var(--lpt-grau)}
+.lpt-code input:focus{border-color:var(--lpt-a)}
+.lpt-code input.falsch{border-color:#dc4c3e;animation:lpt-wackeln .35s}
+@keyframes lpt-wackeln{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+
+/* Dieses Gerät */
+.lpt-geraet{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:16px;padding-top:12px;border-top:1px solid var(--lpt-linie);font-size:13px;color:var(--lpt-grau)}
+.lpt-schalter{position:relative;width:36px;height:21px;flex:none;cursor:pointer}
+.lpt-schalter input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.lpt-schalter i{position:absolute;inset:0;border-radius:99px;background:#d9d5cc;transition:background .15s}
+.lpt-schalter i::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:transform .15s}
+.lpt-schalter input:checked+i{background:var(--lpt-a)}
+.lpt-schalter input:checked+i::after{transform:translateX(15px)}
+html.gs-dunkel .lpt-schalter i{background:#4a4f57}
+
+/* Handy: von unten als Blatt */
+@media (max-width:640px){
+  .lpt-ov{align-items:flex-end;padding-top:0}
+  .lpt-box{width:100%;max-width:none;max-height:90dvh;border-radius:20px 20px 0 0;padding:18px 18px calc(16px + env(safe-area-inset-bottom))}
+  .lpt-teilen{flex-direction:column;align-items:stretch;gap:12px}
+  .lpt-qr{align-self:center;width:150px;height:150px}
+  .lpt-url{text-align:center}
+  .lpt-knoepfe .lpt-k{flex:1;justify-content:center;height:42px}
+}

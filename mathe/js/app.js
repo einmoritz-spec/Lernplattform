@@ -860,6 +860,7 @@ async function init() {
     sichern(); start();
   }, true);
   $('#knopfSichern').onclick = () => { $('#werkzeugMenue').hidden = true; window.LernplattformSicherung?.oeffnen({ akzent: 'var(--blau)', flaeche: 'var(--hell)' }); };
+  $('#knopfTeilen').onclick = () => { $('#werkzeugMenue').hidden = true; window.LernplattformTeilen?.oeffnen({ akzent: 'var(--blau)', flaeche: 'var(--hell)' }); };
   $('#knopfReset').onclick = () => { $('#werkzeugMenue').hidden = true; zuruecksetzen(); };
   $('#knopfRechner').onclick = () => { if (document.body.dataset.rechnerSperre) { flash('Hier ohne Taschenrechner'); return; } rechner.umschalten(); };
   document.addEventListener('taschenrechner', (e) => $('#knopfRechner').classList.toggle('aktiv', e.detail));
