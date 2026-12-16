@@ -32,7 +32,10 @@ Kategorien und Unterbereiche:
 
 ---
 
-## Etappe 1 – Klassenleben befüllen (mit Moritz, Schritt für Schritt)
+## Etappe 1 – Klassenleben befüllen (mit Moritz, Schritt für Schritt) – läuft
+**Stand 16. Dez. 2026:** Grundlage gebaut (Format: `plan/KLASSENLEBEN_FORMAT.md`). 49 Aktivierungen aus Moritz' Material eingearbeitet (Seminar-Handouts Pinker Zeh, Frau/Herr … sagt, Pferderennen, Dobble, Klatsch-Yoga, Bewegungs-ABC, Mitmach-Video sowie alle 42 Karten des fit4future-Kartensets) – geprüft, überarbeitet und verteilt auf Bewegung und Entspannung (Aktivierung, Bewegungspausen, Atem- und Entspannungsübungen, Fantasiereisen), Ruhe und Aufmerksamkeit (Stilleübungen, neu: Konzentrationsspiele) und Spiele. Unterbereich „Energizer“ heißt jetzt „Aktivierung“.
+Kategorieseite mit Ideen-Karten (Bewegungspegel, Wirkung als Farbe), Filtern (Dauer, Wirkung, ohne Material), Zufallsknopf; Detailkarte mit Ablauf, „Für die Kinder“, Varianten, Tipps, Wozu, Quelle mit „S.“-Link aufs Original-Kartenset, „Gegenüber der Vorlage geändert“; Merken (Merkliste), Link kopieren, Direktlink `#/gestalten/klassenleben/<kategorie>/<id>`; Suche (f) findet Einträge; Stundenplanung: Einträge als Material wählbar. Tafelansicht je Eintrag mit eigenen Werkzeugen (siehe Format-Datei).
+
 Erst angehen, wenn er Material bringt oder eine Kategorie auswählt.
 - **Quellen** wie bei den Fachbüchern (`FACHBUCH_VORGEHEN.md`): nur Belegtes, Formulierungen wörtlich, „S.“-Verweise gebündelt, APA im Quellen-Knopf. Was im Repo schon da ist: Volltexte der Friedrich-Hefte (59 Beiträge erwähnen Rituale, `didaktik:spiele` 22 und `didaktik:bewegung` 11 Beiträge) sowie Praxis Grundschule 4/2025 (Kennenlernspiele, Symbolkarten für ruhige Sitzpositionen).
 - **Eintragsformat**: eine Datei pro Kategorie `inhalte/klassenleben/<id>.md`, die `build.py` nach `daten/klassenleben.json` → `eintraege` übernimmt. Ein Eintrag ist eine eigene Karte (zugeklappt, im Raster):

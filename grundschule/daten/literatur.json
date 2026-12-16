@@ -7424,5 +7424,25 @@
       "zusatz": "Ad fontes, Tutorium „Masse, Zahlen und Geld“; abgerufen am 16.12.2026"
     },
     "web": true
+  },
+  {
+    "id": "f4f",
+    "kurz": "fit4future Bewegungspausen",
+    "titel": "«fit4future» Bewegungspausen – Ideen aus dem Schulalltag von «fit4future» Lehrpersonen (Kartenset)",
+    "autoren": "",
+    "verlag": "Cleven-Stiftung (fit4future Schweiz) mit dem Departement für Sport, Bewegung und Gesundheit der Universität Basel",
+    "jahr": "",
+    "isbn": "",
+    "fach": "gestalten",
+    "seiten": 44,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/gestalten/f4f.pdf",
+    "apa": {
+      "org": "Cleven-Stiftung",
+      "verlag": "fit4future Schweiz",
+      "ohneJahr": true,
+      "zusatz": "Kartenset mit 42 Übungskarten; Grundlage u. a. Müller & Baumberger (2011)"
+    }
   }
 ]
