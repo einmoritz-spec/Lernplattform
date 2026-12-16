@@ -8316,5 +8316,55 @@
       "titel": "Bürgerliches Gesetzbuch (BGB): § 110 Bewirken der Leistung mit eigenen Mitteln",
       "url": "https://www.gesetze-im-internet.de/bgb/__110.html"
     }
+  },
+  {
+    "id": "bpbbl",
+    "kurz": "Das junge Politik-Lexikon: Bundesländer/Föderalismus",
+    "titel": "Bundesländer/Föderalismus – Das junge Politik-Lexikon (HanisauLand)",
+    "autoren": "Schneider, G.; Toyka-Seid, C.",
+    "verlag": "Bundeszentrale für politische Bildung, Bonn",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319981/bundeslaender-foederalismus",
+    "web": true,
+    "apa": {
+      "autoren": [
+        "Schneider, G.",
+        "Toyka-Seid, C."
+      ],
+      "titel": "Bundesländer/Föderalismus",
+      "zusatz": "Das junge Politik-Lexikon von www.hanisauland.de",
+      "verlag": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319981/bundeslaender-foederalismus"
+    }
+  },
+  {
+    "id": "bpbfs",
+    "kurz": "Das junge Politik-Lexikon: Freistaat",
+    "titel": "Freistaat – Das junge Politik-Lexikon (HanisauLand)",
+    "autoren": "Schneider, G.; Toyka-Seid, C.",
+    "verlag": "Bundeszentrale für politische Bildung, Bonn",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320325/freistaat/",
+    "web": true,
+    "apa": {
+      "autoren": [
+        "Schneider, G.",
+        "Toyka-Seid, C."
+      ],
+      "titel": "Freistaat",
+      "zusatz": "Das junge Politik-Lexikon von www.hanisauland.de",
+      "verlag": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320325/freistaat/"
+    }
   }
 ]

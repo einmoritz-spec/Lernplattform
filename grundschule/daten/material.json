@@ -2358,5 +2358,13 @@
  "gvs:8": {
   "titel": "Einkaufen: Gemüsegesichter und Preisvergleich",
   "bild": "bilder/material/gvs-8.webp"
+ },
+ "hdk:1": {
+  "titel": "Plakat: Deutschland mit Bundesländern, Landeshauptstädten und Flüssen",
+  "bild": "bilder/material/hdk-1.webp"
+ },
+ "hdk:2": {
+  "titel": "Plakat-Rückseite: Herzlich willkommen in mehreren Sprachen (zum Ausfüllen)",
+  "bild": "bilder/material/hdk-2.webp"
  }
 }
