@@ -244,6 +244,11 @@ h1, h2 { letter-spacing: -.02em; }
 .wz-menue .ic { width: 18px; height: 18px; color: #64748b; }
 .wz-menue .aktiv { background: var(--hell); color: var(--blau); }
 .wz-menue .aktiv .ic { color: var(--blau); }
+/* Eintrag mit kleinem Knopf rechts daneben (Notizen │ Notiz anheften) */
+.wz-zeile { display: flex; align-items: center; gap: 2px; }
+.wz-menue .wz-zeile > button:first-child { flex: 1; min-width: 0; }
+.wz-menue .wz-neben { flex: none; width: 42px; padding: 0; justify-content: center; }
+.wz-menue .wz-neben:hover .ic { color: var(--blau); }
 .wz-menue kbd { margin-left: auto; padding: 1px 6px; border: 1px solid var(--linie); border-radius: 5px; font: 600 11px Inter, sans-serif; color: #94a3b8; background: #f8fafc; }
 .kopf.reiter-kurz .reiter .lang { display: none; }
 .kopf.reiter-kurz .reiter .kurz { display: inline; }
