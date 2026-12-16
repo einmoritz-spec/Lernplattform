@@ -822,7 +822,7 @@ body.ab-zieht-ecke .ab-platz,body.ab-zieht-breite .ab-platz{display:none}
 /* Ziehgriff unter einer Lineatur-/Karo-Fläche: nur bei der Fläche unter dem Zeiger sichtbar; beim Darüberfahren wird die Fläche markiert */
 .ab-lgriff{position:absolute;width:40px;height:14px;z-index:5;cursor:ns-resize;touch-action:none;display:grid;place-items:center;opacity:0;transition:opacity .12s}
 .ab-lgriff::after{content:"";width:26px;height:4px;border-radius:4px;background:#9aa4b2;transition:background .12s,width .12s}
-.ab-lgriff.aktiv{opacity:1}
+.ab-lgriff.aktiv,.ab-lgriff.fest{opacity:1}
 .ab-lgriff:hover,.ab-lgriff:active{opacity:1}
 .ab-lgriff:hover::after,.ab-lgriff:active::after{background:var(--akzent);width:34px}
 .ab-lgriff::before{content:"Fläche verlängern: ziehen";position:absolute;top:16px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#1d2733;color:#fff;font:700 11.5px Nunito;padding:4px 9px;border-radius:7px;opacity:0;pointer-events:none;transition:opacity .12s;z-index:6}
