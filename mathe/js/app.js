@@ -859,6 +859,7 @@ async function init() {
     if (b) delete (speicher.wdh || {})[b.dataset.wdhWeg];
     sichern(); start();
   }, true);
+  $('#werkzeugMenue').addEventListener('click', (e) => { if (e.target.closest('[data-zettel-neu], [data-zettel-liste]')) { $('#werkzeugMenue').hidden = true; $('#knopfMenue').classList.remove('offen'); } }, true);
   $('#knopfSichern').onclick = () => { $('#werkzeugMenue').hidden = true; window.LernplattformSicherung?.oeffnen({ akzent: 'var(--blau)', flaeche: 'var(--hell)' }); };
   $('#knopfTeilen').onclick = () => { $('#werkzeugMenue').hidden = true; window.LernplattformTeilen?.oeffnen({ akzent: 'var(--blau)', flaeche: 'var(--hell)' }); };
   $('#knopfReset').onclick = () => { $('#werkzeugMenue').hidden = true; zuruecksetzen(); };
