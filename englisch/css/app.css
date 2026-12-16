@@ -752,6 +752,10 @@ body.no-sub{--sub:0px}
 .top-menu{position:fixed;z-index:60;width:290px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(15,27,51,.22);padding:8px;animation:tm-in .14s ease-out}
 @keyframes tm-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .tm-items{display:flex;flex-direction:column;gap:2px}
+/* Eintrag mit kleinem Knopf rechts daneben (Notizen │ Notiz anheften) */
+.tm-zeile{display:flex;align-items:center;gap:2px}.tm-zeile .tm-item{flex:1;min-width:0}
+.tm-neben{all:unset;box-sizing:border-box;position:relative;flex:none;display:grid;place-items:center;width:40px;height:48px;border-radius:9px;cursor:pointer;color:var(--muted)}
+.tm-neben:hover,.tm-neben:focus-visible{background:var(--surface-2);color:var(--navy-800)}.tm-neben svg{width:18px;height:18px}.tm-neben[data-tip]:hover::after{right:0;transform:none}
 .tm-item{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:12px;width:100%;padding:8px 10px;border-radius:9px;cursor:pointer;color:var(--ink);text-decoration:none}
 .tm-item:hover,.tm-item:focus-visible{background:var(--surface-2)}
 .tm-item.on{background:var(--surface-2)}

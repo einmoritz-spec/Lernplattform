@@ -1165,7 +1165,7 @@ function infoAuf() {
     <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Abschnitt in der Seitenleiste wechseln</td></tr>
     <tr><td><kbd>Strg</kbd>+<kbd>←</kbd> <kbd>→</kbd></td><td>Fach wechseln</td></tr>
     <tr><td><kbd>Esc</kbd></td><td>zurück</td></tr><tr><td><kbd>f</kbd></td><td>Suche</td></tr>
-    <tr><td><kbd>h</kbd></td><td>Kopfzeile aus/ein</td></tr><tr><td><kbd>m</kbd></td><td>Merkliste</td></tr><tr><td><kbd>n</kbd></td><td>Zettel ankleben</td></tr><tr><td><kbd>a</kbd></td><td>Arbeitsblatt</td></tr></table>
+    <tr><td><kbd>h</kbd></td><td>Kopfzeile aus/ein</td></tr><tr><td><kbd>m</kbd></td><td>Merkliste</td></tr><tr><td><kbd>n</kbd></td><td>Notiz anheften</td></tr><tr><td><kbd>a</kbd></td><td>Arbeitsblatt</td></tr></table>
     <h3>Arbeitsblatt</h3><table>
     <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Baustein wählen</td></tr><tr><td><kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>↓</kbd></td><td>Baustein verschieben</td></tr>
     <tr><td><kbd>Strg</kbd>+<kbd>D</kbd></td><td>Duplizieren</td></tr><tr><td><kbd>Entf</kbd></td><td>Löschen</td></tr>

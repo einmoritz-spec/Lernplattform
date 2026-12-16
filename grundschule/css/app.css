@@ -66,6 +66,11 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 .gs-menue-eintrag{display:flex;align-items:center;gap:11px;width:100%;height:42px;padding:0 12px;border-radius:10px;font-weight:700;font-size:15px;color:var(--tinte);text-align:left}
 .gs-menue-eintrag:hover{background:var(--flaeche)}
 .gs-menue-eintrag svg{width:19px;height:19px;color:var(--grau)}
+/* Eintrag mit kleinem Knopf rechts daneben (Notizen │ Notiz anheften) */
+.gs-menue-zeile{display:flex;align-items:center;gap:2px}.gs-menue-zeile .gs-menue-eintrag{flex:1;min-width:0}
+.gs-menue-neben{position:relative;flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:10px;color:var(--grau)}
+.gs-menue-neben svg{width:19px;height:19px}.gs-menue-neben[data-tip]::after{left:auto;right:0;transform:none}.gs-menue-neben:hover{background:var(--flaeche);color:var(--akzent)}
+.gs-menue [data-tip]::after,body.start .gs-menue [data-tip]::after{top:auto;bottom:calc(100% - 2px);background:var(--karte);color:var(--grau);box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .gs-menue-eintrag.nur-start{display:none}body.start .gs-menue-eintrag.nur-start{display:flex}body.start .knoepfe .gsd-akzent{display:none}
 .gsd-menue-punkt{display:grid;place-items:center;width:19px;height:19px}.gsd-menue-punkt .gsd-punkt{width:16px;height:16px}
 .gs-menue-eintrag .zaehler{position:static;margin-left:auto}

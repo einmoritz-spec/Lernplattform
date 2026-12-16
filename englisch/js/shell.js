@@ -356,8 +356,7 @@ const MENU = [
   { href: '#/karteikarten', icon: 'cards', title: 'Karteikarten' },
   { href: '#/schreibheft', icon: 'notebook', title: 'Schreibheft', count: () => { try { return JSON.parse(localStorage.getItem('lae.texts') || '[]').length; } catch { return 0; } } },
   { href: '#/statistik', icon: 'chart', title: 'Fortschritt' },
-  { act: 'zettel', svg: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg>', title: 'Zettel ankleben', key: 'N' },
-  { act: 'zettelListe', svg: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>', title: 'Alle Zettel', count: () => window.Zettel?.anzahl() || '' },
+  { act: 'zettelListe', svg: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>', title: 'Notizen', count: () => window.Zettel?.anzahl() || '', neben: { act: 'zettel', tip: 'Notiz anheften', svg: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg>' } },
   { act: 'settings', icon: 'gear', title: 'Einstellungen' },
   { act: 'sichern', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></svg>', title: 'Sichern & Laden' }
 ];
@@ -368,7 +367,8 @@ function openMenu(){
   const m = document.createElement('div');
   m.className = 'top-menu';
   m.innerHTML = `<div class="tm-items">${MENU.map(it => {
-      const inner = `<span class="tm-ic">${it.svg || icon(it.icon)}</span><span class="tm-t">${esc(it.title)}${it.sub ? `<small>${esc(it.sub)}</small>` : ''}</span>${it.key ? `<kbd>${it.key}</kbd>` : it.count ? `<em>${it.count()}</em>` : ''}`;
+      const inner = `<span class="tm-ic">${it.svg || icon(it.icon)}</span><span class="tm-t">${esc(it.title)}${it.sub ? `<small>${esc(it.sub)}</small>` : ''}</span>${it.key ? `<kbd>${it.key}</kbd>` : (it.count && it.count()) ? `<em>${it.count()}</em>` : ''}`;
+      if(it.neben) return `<div class="tm-zeile"><button class="tm-item" data-act="${it.act}">${inner}</button><button class="tm-neben" data-act="${it.neben.act}" data-tip="${esc(it.neben.tip)}" aria-label="${esc(it.neben.tip)}">${it.neben.svg}</button></div>`;
       return it.href ? `<a class="tm-item${location.hash.startsWith(it.href) ? ' on' : ''}" href="${it.href}">${inner}</a>` : `<button class="tm-item" data-act="${it.act}">${inner}</button>`;
     }).join('')}</div>
     <div class="tm-kl"><small>Meine Klasse</small><div>${[5, 6, 7, 8, 9, 10, 11, 12].map(n => `<button data-k="${n}" class="${n === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>`;
