@@ -1154,6 +1154,7 @@ function suchen(q) {
 function infoAuf() {
   const quellen = landListe().map(l => Object.entries(Z.lp[l] || {}).filter(([k]) => planAn(l, k)).map(([, p]) => `<li>${esc(p.titel)}${p.fassung ? " (" + esc(p.fassung) + ")" : ""}: ${esc(p.stand)}${p.url ? ` – <a href="${esc(p.url)}" target="_blank" rel="noopener">Quelle</a>` : ""}</li>`).join("")).join("");
   $("#infoInhalt").innerHTML = `<h2>Grundschulportal</h2>
+    <p style="margin:4px 0 14px"><button class="knopf" id="infoRg">Rundgang durch die App</button></p>
     <h3>Tastatur</h3><table>
     <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Bereich in der Unterleiste wechseln</td></tr>
     <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Abschnitt in der Seitenleiste wechseln</td></tr>
@@ -1171,8 +1172,43 @@ function infoAuf() {
     <p style="margin:6px 0 0">Grundschrift: © 2011 Grundschulverband e.V. und Wissenschaftliche Einrichtung der Laborschule Bielefeld – Nutzung nur für nicht kommerzielle Zwecke. Andika und Times (Liberation Serif): SIL Open Font License.</p>`;
   $("#info").hidden = false;
   literaturBinden();
+  $("#infoRg").onclick = () => { $("#info").hidden = true; rundgangAuf(); };
 }
 
+
+/* ---------- Rundgang (Burger-Menü): interaktive Übersicht aus rundgang/index.html im Vollbild-Rahmen.
+   „In der App zeigen“ schließt den Rahmen, springt an die Stelle und lässt unten einen Knopf zurück zur Station. ---------- */
+const RG_KEY = "gsp.rundgang";
+function rundgangAuf(station) {
+  const f = $("#rundgangRahmen"), ziel = "rundgang/index.html" + (station ? "#" + station : "");
+  if (!f.getAttribute("src")) f.src = ziel;
+  else if (station) try { f.contentWindow.location.hash = station; } catch { f.src = ziel; }
+  $("#rundgang").hidden = false; $("#rgZurueck").hidden = true;
+  setTimeout(() => { try { f.contentWindow.focus(); } catch { } }, 60);
+}
+function rundgangZu() { $("#rundgang").hidden = true; }
+function rgKnopf() {
+  let st = null; try { st = JSON.parse(sessionStorage.getItem(RG_KEY) || "null"); } catch { }
+  $("#rgZurueck").hidden = !st || !$("#rundgang").hidden;
+  $("#rgZurueck").classList.toggle("oben", /^#\/klasse/.test(location.hash));
+  if (st) $("#rgStation").textContent = st.titel || "";
+}
+window.addEventListener("message", e => {
+  if (e.origin !== location.origin || !e.data || !e.data.rundgang) return;
+  const d = e.data;
+  if (d.was === "zu") { rundgangZu(); try { sessionStorage.removeItem(RG_KEY); } catch { } rgKnopf(); return; }
+  if (d.was === "gehe") {
+    rundgangZu();
+    try { sessionStorage.setItem(RG_KEY, JSON.stringify({ station: d.station, titel: d.titel })); } catch { }
+    if (d.hash && location.hash !== d.hash) location.hash = d.hash;
+    rgKnopf();
+    if (d.tat) setTimeout(() => {
+      if (d.tat === "suche") sucheAuf();
+      else if (d.tat === "menue") $("#kMenue").click();
+      else if (d.tat === "tafel") $("#tafelKnopf")?.click();
+    }, d.hash ? 700 : 50);
+  }
+});
 
 /* ---------- Fachbegriffe (Burger-Menü): Nachschlagen der lateinischen Grammatikbegriffe ---------- */
 async function fachbAuf() {
@@ -1625,6 +1661,13 @@ function binden() {
   $("#kSuche").onclick = sucheAuf;
   $("#kKlasse").onclick = () => { location.hash = "#/klasse/" + ls.get("klasseZuletzt", "timer"); };
   $("#kInfo").onclick = infoAuf;
+  $("#kRundgang").onclick = () => rundgangAuf();
+  $("#rgZurueck").onclick = e => {
+    if (e.target.closest("#rgWeg")) { try { sessionStorage.removeItem(RG_KEY); } catch { } rgKnopf(); return; }
+    let st = null; try { st = JSON.parse(sessionStorage.getItem(RG_KEY) || "null"); } catch { }
+    rundgangAuf(st?.station);
+  };
+  rgKnopf(); window.addEventListener("hashchange", rgKnopf);
   $("#kFach").onclick = fachbAuf;
   $("#kOffline").onclick = offlineAuf;
   $("#kSichern").onclick = sichernAuf;
