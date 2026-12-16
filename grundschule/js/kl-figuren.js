@@ -17,7 +17,12 @@
   const seite = (arme, beine = "M42 62L37 92M42 62L48 92", k = [42, 17], rumpf = "M42 31V62") => kopf(...k) + glied(rumpf) + arme.map(d => glied(d)).join("") + glied(beine);
   /* sitzend von der Seite */
   const sitzt = arm => kopf(43, 18) + glied("M42 31L40 58H66V86") + glied(arm) + `<path d="M28 60V90M28 60h26" stroke="currentColor" stroke-width="3" opacity=".25" ${G}/>`;
-  const kreis = a("M28 66A25 8 0 0 0 72 66") + `<path class="klf-a" d="M72 66A25 8 0 0 0 28 66" stroke-width="3.5" stroke-dasharray="1 7" ${G}/>` + spitze(72, 65, -75);
+  /* Pfeilspitze als gefülltes Dreieck (Spitze bei x|y, Richtung in Grad) und Strahlen um einen Punkt */
+  const spitz = (x, y, grad, l = 13) => `<path class="klf-af" d="M0 0L${-l} ${-l * .62}L${-l} ${l * .62}z" transform="translate(${x} ${y}) rotate(${grad})"/>`;
+  const strahlen = (x, y, r1, r2, winkel) => winkel.map(w => { const c = Math.cos(w * Math.PI / 180), s = Math.sin(w * Math.PI / 180); return `M${(x + r1 * c).toFixed(1)} ${(y + r1 * s).toFixed(1)}L${(x + r2 * c).toFixed(1)} ${(y + r2 * s).toFixed(1)}`; }).join("");
+  /* Drehen: kleine Figur, zwei Bogenpfeile darum (wie das bekannte Dreh-Zeichen) */
+  const drehFigur = `<g transform="translate(50 54) scale(.74) translate(-50 -52)"><g class="klf-dreh">${vorn("M43 37L33 52", "M57 37L67 52", "M46 62L44 86M54 62L56 86")}</g></g>`
+    + a("M12 36A42 42 0 0 1 82 20", 5.5) + spitz(87, 25, 48) + a("M88 68A42 42 0 0 1 18 84", 5.5) + spitz(13, 79, 228);
 
   /* Hände als Umrisszeichnung: Form aus dicken Linien, erst dunkel (Rand), dann hell darüber – ergibt eine saubere Kontur */
   const form = (wege, w, rand = 4) => (rand ? wege.map(d => `<path d="${d}" stroke="currentColor" stroke-width="${w + 2 * rand}" ${G}/>`).join("") : "")
@@ -25,13 +30,18 @@
   const TELLER = ["M-4 7H6", "M-3 15H4"];
   const hand = (x, y, rot, sp, kl) => `<g class="${kl}"><g transform="translate(${x} ${y}) rotate(${rot}) scale(${sp} 1)">${form(TELLER, 17)}${form(["M-10.5 -4V-24", "M-3.5 -7V-31", "M3.5 -7V-29", "M10.5 -4V-21", "M-12 10L-22 -3"], 5.4)}${form(TELLER, 17, 0)}</g></g>`;
 
+  const profil = (x, y, rot) => `<g transform="translate(${x} ${y}) rotate(${rot})">${form(["M0 14V-18"], 22)}${form(["M10 14L20 -2"], 8.5)}${form(["M0 14V-18"], 22, 0)}<path d="M-4 -28V-15M3.5 -28V-15" stroke="currentColor" stroke-width="2.6" ${G}/></g>`;
+
   const F = {
     /* ---------- Klatsch-Yoga ---------- */
-    klatschen: svg(hand(31, 70, 16, 1, "klf-l") + hand(69, 70, -16, -1, "klf-r") + `<g class="klf-funke">${a("M50 28v-13M40 34l-7-9M60 34l7-9")}</g>`),
-    schnipsen: svg(form(["M40 54L37 16"], 10, 4.5) + form(["M35 66H52M36 76H53M40 84H51", "M27 62v6", "M30 56v2"], 12, 4.5)
-      + `<g class="klf-finger">${form(["M50 54L60 35L71 43"], 10, 4.5)}</g>` + form(["M52 78L71 52"], 10, 4.5) + `<g class="klf-funke">${a("M80 32l7-7M84 44h10M74 26l2-10")}</g>`),
+    /* zwei Hände von der Seite, die aufeinanderschlagen (wie das Klatsch-Emoji) */
+    klatschen: svg(a("M14 30q-8 8-6 20", 4) + `<g class="klf-l">${profil(40, 58, -38)}</g><g class="klf-r">${profil(56, 66, -20)}</g>` + `<g class="klf-funke">${a("M66 18l4-10M78 27l9-6M83 41h11")}</g>`),
+    /* Hand von der Seite: Daumen und Mittelfinger pressen aufeinander, Zeigefinger locker nach oben */
+    schnipsen: svg(`<g transform="translate(-2 -6) scale(.9)">` + form(["M31 92L38 76"], 15, 3.5) + form(["M40 66L52 62"], 22, 3.5) + form(["M48 52L52 24"], 8.5, 3.5) + form(["M40 74L64 62L78 40"], 9, 3.5)
+      + `<g class="klf-finger">${form(["M56 50L74 52L80 44"], 9, 3.5)}</g>` + form(["M40 66L52 62"], 22, 0) + form(["M56 50L66 51"], 9, 0)
+      + `<g class="klf-funke">${a(strahlen(86, 38, 7, 18, [-70, -25, 20, 65]))}</g></g>`),
     klatschenFigur: svg(seite(["M42 35L56 41L70 38", "M42 38L54 53L70 46"]) + punkt(71, 42, 5.5) + a("M80 30l5-5M84 42h8M80 54l5 5")),
-    drehen: svg(`<g class="klf-dreh">${vorn("M43 37L33 52", "M57 37L67 52")}</g>` + kreis),
+    drehen: svg(drehFigur),
     sagen: n => svg(`<path d="M18 20h64a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H48L30 88V72H18a8 8 0 0 1-8-8V28a8 8 0 0 1 8-8z" stroke="currentColor" stroke-width="5.5" ${G}/>
       <text x="50" y="60" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="40" fill="currentColor">${n}</text>`),
 
@@ -90,7 +100,7 @@
       V: svg(glied("M44 90V52") + glied("M44 52L64 70") + kopf(68, 80, 7.5) + glied("M60 66L50 90") + boden()),
       W: svg(vorn("M43 37L34 52L40 64", "M57 37L66 52L60 64", "M46 64L44 84M54 64L56 84", 14, 28) + a("M40 64C18 66 18 96 50 94C82 96 82 66 60 64", 3.5)),
       X: svg(vorn("M43 37L34 52", "M57 37L66 52", "M46 64L44 92M54 64L66 78L62 90") + a("M74 74l6-4M74 84h7M70 94l5 3", 4)),
-      Y: svg(vorn("M43 37L33 52", "M57 37L67 52") + kreis),
+      Y: svg(drehFigur),
       Z: svg(vorn("M43 34L40 16L40 2", "M57 34L60 16L60 2", "M47 64L46 96M53 64L54 96") + a("M20 30v-14M15 21l5-5 5 5M80 30v-14M75 21l5-5 5 5", 3.5)),
     },
 
