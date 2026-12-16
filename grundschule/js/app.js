@@ -1698,6 +1698,7 @@ function binden() {
     }
     if (e.ctrlKey) return;
     if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+      if (/^#\/klasse/.test(location.hash)) return; // Tafeltool: Pfeile gehören den Werkzeugen (Folien, Bilder …), nie zum Wechsel Aktivierung → Arbeitsblatt usw.
       const as = $$("#unterleiste .ul-l"); if (!as.length) return;
       const i = as.findIndex(a => a.classList.contains("aktiv")), n = i + (e.key === "ArrowRight" ? 1 : -1);
       if (as[n]) { e.preventDefault(); location.hash = as[n].getAttribute("href"); }
