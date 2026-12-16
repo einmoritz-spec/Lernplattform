@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Münzen und Scheine kennen, Beträge legen, bezahlen und Wechselgeld berechnen.
 lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/geld.svg
-buch: pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1 | pkepkgvm 1
+buch: pwb 174–175 | pwb 183 | pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1 | pkepkgvm 1
 werkzeug: rechnen:geld
 schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibweise, einkaufen
 ---
@@ -45,7 +45,11 @@ Unter der Problemstellung **„Immer … Euro. Lege und schreibe. Finde verschie
 | Ausgehend von den Zerlegungen des Vorgänger-Betrages werden die Zerlegungen ermittelt | aus 1111, 112, 22 (4 €) wird 11111, 1121, 221 – dazu 5 | Weniger wird mehr [[pkdgeldinfo 2]] |
 
 ### Schreibweisen
-Preise werden auf zwei Arten geschrieben: **2,50 €** (mit Komma) und **2 € 50 ct**; auch in Cent ist möglich: 3,45 € = 3 € 45 ct = 345 ct. Das Komma trennt Euro und Cent – das ist der erste Kontakt mit Dezimalzahlen. Kinder sollten die Schreibweisen lesen und ineinander umwandeln. [[ohne Beleg]]
+Preise werden auf zwei Arten geschrieben: **2,50 €** (mit Komma) und **2 € 50 ct**; auch in Cent ist möglich: 3,45 € = 3 € 45 ct = 345 ct. Kinder sollten die Schreibweisen lesen und ineinander umwandeln. [[ohne Beleg]]
+
+Merksätze wie „Komma trennt Euro und Cent“ sind sehr problematisch: Sie legen die **Komma-trennt-Fehlvorstellung** nahe, bei der 3,75 € als „3 Euro 75“ verstanden wird und das Komma nur Einheit und Untereinheit trennt. Richtiger wäre „Komma trennt Euro und 10 Cent“ – bei 3 Euro und 7 Cent führt die verkürzte Regel zu Fehlern (3,7 € statt 3,07 €). Gemeinsamkeiten und Unterschiede der Funktion des Kommas sollen gezielt thematisiert werden. [[pwb 175]] Die Sprechweise „zwei Euro dreiundvierzig“ für 2,43 € unterstützt diese Fehlvorstellung ebenfalls. [[pwb 183]]
+
+Geld hilft beim Rechnen mit Kommazahlen: „Ein Glas Marmelade kostet 1,35 €. Wie viel kosten vier Gläser?“ wird erfolgreicher bearbeitet als 1,35 · 4 ohne Kontext. Der Vorteil ist aber auf zwei Stellen nach dem Komma beschränkt. [[pwb 174]] Ausführlich: [Brüche und Kommazahlen bei Größen](#/thema/mathe/brueche-komma).
 
 ### Rechnen mit Geld
 - Münzen und Scheine erkennen und nach **Wert** ordnen (nicht nach Größe!); zwischen Anzahl und Wert der Münzen unterscheiden [[pkemige2 1]]
@@ -59,7 +63,7 @@ Bereits in der Grundschule sollen Kinder den verantwortungsvollen Umgang mit Gel
 
 Die Lösung verlangt neben Kenntnissen und Fertigkeiten beim Umgang mit Größen (Längen und Geldbeträge) vor allem die Fähigkeit, mehreren Darstellungen von Sachkontexten (Textform, Tabelle, Liste) die relevanten Informationen zu entnehmen und diese miteinander zu vergleichen. Den Preisangeboten liegen unterschiedliche mathematische Strukturen zugrunde (Körpergröße und Preis bzw. Alter und Preis); deshalb ist das Beispiel eher für ein 4. Schuljahr geeignet. [[pkdfrisach 1]] Ausführlich: [Zuordnungen](#/thema/mathe/zuordnungen).
 
-> Das Komma trennt Euro und Cent. Nach dem Komma stehen immer **zwei** Stellen: 3,05 € (nicht 3,5 € für 3 € 5 ct).
+> Bei Euro stehen nach dem Komma immer **zwei** Stellen: Die erste zählt die 10-Cent, die zweite die Cent – 3,05 € (nicht 3,5 € für 3 € 5 ct). [[pwb 175]]
 
 ## Typische Fehler
 ### Aus PIKAS

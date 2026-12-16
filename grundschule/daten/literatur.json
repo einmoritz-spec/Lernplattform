@@ -7426,6 +7426,29 @@
     "web": true
   },
   {
+    "id": "pwb",
+    "kurz": "Didaktik der Bruchrechnung",
+    "titel": "Didaktik der Bruchrechnung",
+    "autoren": "Padberg, F.; Wartha, S.",
+    "verlag": "Springer Spektrum, Berlin",
+    "jahr": "2017",
+    "isbn": "978-3-662-52968-3",
+    "fach": "mathe",
+    "seiten": 316,
+    "versatz": 16,
+    "drive": "",
+    "pdf": "literatur/mathe/pwb.pdf",
+    "apa": {
+      "autoren": [
+        "Padberg, F.",
+        "Wartha, S."
+      ],
+      "auflage": "5. Aufl.",
+      "verlag": "Springer Spektrum",
+      "url": "https://doi.org/10.1007/978-3-662-52969-0"
+    }
+  },
+  {
     "id": "f4f",
     "kurz": "fit4future Bewegungspausen",
     "titel": "«fit4future» Bewegungspausen – Ideen aus dem Schulalltag von «fit4future» Lehrpersonen (Kartenset)",
