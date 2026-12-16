@@ -710,6 +710,10 @@ const SYM = {
   pruefen: ["Kontrollieren", KR(12, 12, 9) + "M8 12.4l2.8 2.8L16.3 9.6", 24, "Kontrolliere dein Ergebnis."],
   puzzle: ["Puzzle", "M2.5 7.5h4.6a2.7 2.7 0 1 1 5.4 0h4.6v4.6a2.7 2.7 0 1 1 0 5.4v4.6h-4.6a2.7 2.7 0 1 0-5.4 0H2.5v-4.6a2.7 2.7 0 1 0 0-5.4z", 24, "Lege das Puzzle zusammen."],
   idee: ["Idee", "M9.4 18v-1c0-1.3-.6-2.3-1.5-3.2A5.4 5.4 0 0 1 12 4.8a5.4 5.4 0 0 1 4.1 9c-.9.9-1.5 1.9-1.5 3.2v1zM9.8 20.6h4.4M10.9 23h2.2M12 .8v1.6M4.4 4l1.1 1.1M19.6 4l-1.1 1.1M2.2 10.6h1.6M20.2 10.6h1.6", 24, "Hier ist eine Idee."],
+  // Medien (auch für den Platz neben QR-Codes)
+  vorlesen: ["Anhören", "M3.5 9.5h3.2l5.3-4.3v13.6l-5.3-4.3H3.5zM15.8 9.2a4 4 0 0 1 0 5.6M18.6 6.4a8 8 0 0 1 0 11.2", 24, "Scanne den Code und hör dir die Aufgabe an."],
+  video: ["Video", RR(2.5, 4.5, 19, 15, 3.5) + "M10.2 9.3v5.4a.6.6 0 0 0 .9.5l4.3-2.7a.6.6 0 0 0 0-1l-4.3-2.7a.6.6 0 0 0-.9.5z", 24, "Schau dir das Video an."],
+  internet: ["Internet", KR(12, 12, 9) + "M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3z", 24, "Schau im Internet nach."],
   digital: ["Tablet", RR(5, 2.5, 14, 19, 2) + "M10.5 18.5h3", 24, "Arbeite am Tablet oder Computer."],
 };
 function symbol(name, xx, y, g = 6, farbe = FARBE.linie) {

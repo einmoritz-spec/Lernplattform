@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vorlesen</title>
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16191d" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../icon.svg">
+<!-- Vorleseseite für die QR-Codes auf den Arbeitsblättern (Grundschulportal).
+     Adresse: v/#t=Text            Deutsch
+              v/#l=tr&t=Text       ein Text in einer anderen Sprache
+              v/#t=…&m=tr&u=…      erst Deutsch, dann die Übersetzung
+     Großbuchstaben (T=, U=) heißen: Text als base64url (UTF-8) – kürzer für arabische, kyrillische … Schrift.
+     Gelesen wird mit der besten Stimme, die das Gerät hat (natürliche/erweiterte Stimmen zuerst), Satz für Satz. -->
+<style>
+@font-face{font-family:GS;font-display:swap;src:url(../grundschule/fonts/grundschrift.ttf)}
+@font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(../grundschule/fonts/nunito-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#f6f3ec;--karte:#fff;--tinte:#1b2430;--grau:#7b8592;--linie:#ece7dc;--akzent:#2f6fdf;--akzent2:#dfe9fb;--mark:#ffe08a;--satz:rgba(47,111,223,.07);--warn:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#16191d;--karte:#1f2328;--tinte:#eef1f4;--grau:#8d96a1;--linie:#2b3036;--akzent:#5b8fef;--akzent2:#26354f;--mark:#6b5414;--satz:rgba(91,143,239,.12);--warn:#e0a24a}}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--tinte);font-family:Nunito,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+main{max-width:780px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 18px calc(150px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:14px}
+.teil{background:var(--karte);border-radius:22px;padding:16px 22px 22px;box-shadow:0 1px 2px rgba(20,30,45,.05),0 8px 28px rgba(20,30,45,.06)}
+.kopf{display:flex;align-items:center;gap:8px;font:700 13px/1 Nunito,system-ui,sans-serif;color:var(--grau);letter-spacing:.02em}
+.kopf svg{width:21px;height:14px;border-radius:3px;flex:none}
+.kopf .fl-rand{fill:none;stroke:rgba(0,0,0,.14);stroke-width:1}
+.text{font-family:GS,system-ui,sans-serif;font-size:clamp(25px,6.6vw,42px);line-height:1.55;margin-top:10px;overflow-wrap:anywhere}
+.teil:not(.gs) .text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;font-size:clamp(23px,6vw,38px)}
+.teil[dir=rtl] .text{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Geeza Pro","Segoe UI",system-ui,sans-serif;line-height:1.85}
+.s{border-radius:10px;transition:background-color .25s;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 2px}
+.s.jetzt{background:var(--satz)}
+.w{border-radius:7px;transition:background-color .12s,box-shadow .12s}
+.w.an{background:var(--mark);box-shadow:0 0 0 3px var(--mark)}
+.hinweis{margin-top:12px;font:700 14px/1.4 Nunito,system-ui,sans-serif;color:var(--warn)}
+.teil.ohne .text{opacity:.55}
+.leiste{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:center;gap:22px;padding:26px 16px calc(20px + env(safe-area-inset-bottom));background:linear-gradient(to bottom,transparent,var(--bg) 42%);pointer-events:none}
+.leiste button{pointer-events:auto;border:0;display:grid;place-items:center;transition:transform .15s,background-color .2s,box-shadow .2s}
+.leiste button:active{transform:scale(.94)}
+.los{width:86px;height:86px;border-radius:50%;background:var(--akzent);color:#fff;box-shadow:0 10px 26px rgba(47,111,223,.36),inset 0 -2px 0 rgba(0,0,0,.12)}
+.los svg{width:38px;height:38px}
+.los:disabled{background:var(--grau);box-shadow:none;opacity:.5}
+.neben{width:56px;height:56px;border-radius:50%;background:var(--karte);color:var(--tinte);box-shadow:0 2px 10px rgba(20,30,45,.1)}
+.neben svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.neben.an{background:var(--akzent2);color:var(--akzent)}
+.platz{width:56px;height:56px}
+.tip{position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);font:700 12px Nunito,system-ui,sans-serif;color:var(--grau);white-space:nowrap;opacity:0;transition:opacity .2s}
+.neben{position:relative}
+.neben:hover .tip,.neben:focus-visible .tip{opacity:1}
+.leer{margin:30vh auto 0;text-align:center;color:var(--grau);font:700 17px Nunito,system-ui,sans-serif}
+</style>
+</head>
+<body>
+<main id="inhalt"></main>
+<div class="leiste">
+  <button class="neben" id="langsam" aria-label="Langsamer" aria-pressed="false"><span class="tip">Langsamer</span><svg viewBox="0 0 24 24"><circle cx="10" cy="12.5" r="5.5"/><path d="M10 12.5a1.7 1.7 0 1 1 1.7 1.7"/><path d="M2.5 18h14a3 3 0 0 0 3-3V9.8"/><path d="M19.5 9.8 18.3 6.6M19.5 9.8l2-2.6"/></svg></button>
+  <button class="los" id="los" aria-label="Vorlesen"><svg viewBox="0 0 24 24" id="losIc"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z" fill="currentColor"/></svg></button>
+  <span class="platz"></span>
+</div>
+<script>
+"use strict";
+/* Sprachen: Eigenname, deutscher Name, bevorzugte Region der Stimme, Kürzel, unter denen Stimmen geführt werden */
+const SPR = {
+  de: ["Deutsch", "Deutsch", "de-DE"], en: ["English", "Englisch", "en-GB"], uk: ["Українська", "Ukrainisch", "uk-UA"],
+  ar: ["العربية", "Arabisch", "ar-SA"], tr: ["Türkçe", "Türkisch", "tr-TR"], ru: ["Русский", "Russisch", "ru-RU"],
+  fa: ["فارسی / دری", "Persisch (Dari/Farsi)", "fa-IR", ["fa", "prs"]], ps: ["پښتو", "Paschto", "ps-AF"],
+  ckb: ["کوردی", "Kurdisch (Sorani)", "ckb-IQ", ["ckb"]], kmr: ["Kurmancî", "Kurdisch (Kurmandschi)", "ku-TR", ["kmr", "ku"]],
+  ur: ["اردو", "Urdu", "ur-PK"], pl: ["Polski", "Polnisch", "pl-PL"], ro: ["Română", "Rumänisch", "ro-RO"],
+};
+const RTL = new Set(["ar", "fa", "ps", "ckb", "ur"]), GS = new Set(["de", "en", "tr", "pl", "ro", "kmr"]);
+const FLAGGE = {
+  de: '<rect width="30" height="20" fill="#ffce00"/><rect width="30" height="13.34" fill="#dd0000"/><rect width="30" height="6.67" fill="#000"/>',
+  en: '<rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.4"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#c8102e" stroke-width="3.4"/>',
+  uk: '<rect width="30" height="20" fill="#ffd700"/><rect width="30" height="10" fill="#0057b7"/>',
+  tr: '<rect width="30" height="20" fill="#e30a17"/><circle cx="11.5" cy="10" r="5" fill="#fff"/><circle cx="12.8" cy="10" r="4" fill="#e30a17"/><path d="M17.2 10l3.6-1.2-2.2 3.1V8.1l2.2 3.1z" fill="#fff"/>',
+  ru: '<rect width="30" height="20" fill="#d52b1e"/><rect width="30" height="13.34" fill="#0039a6"/><rect width="30" height="6.67" fill="#fff"/>',
+  pl: '<rect width="30" height="20" fill="#dc143c"/><rect width="30" height="10" fill="#fff"/>',
+  ro: '<rect width="30" height="20" fill="#ce1126"/><rect width="20" height="20" fill="#fcd116"/><rect width="10" height="20" fill="#002b7f"/>',
+  ar: '<rect width="30" height="20" rx="2" fill="#2f7d5b"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff">ع</text>',
+  fa: '<rect width="30" height="20" rx="2" fill="#7a5aa8"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff">ف</text>',
+  ps: '<rect width="30" height="20" rx="2" fill="#a8613a"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff">پ</text>',
+  ckb: '<rect width="30" height="20" rx="2" fill="#c0392b"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff">ک</text>',
+  kmr: '<rect width="30" height="20" rx="2" fill="#d4a017"/><text x="15" y="14.5" font-size="11" text-anchor="middle" fill="#fff" font-weight="700">Ku</text>',
+  ur: '<rect width="30" height="20" rx="2" fill="#2e6e9e"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff">ا</text>',
+};
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const b64 = s => { try { const bin = atob(s.replace(/-/g, "+").replace(/_/g, "/")); return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))); } catch { return ""; } };
+
+/* ---------- Adresse lesen ---------- */
+const q = new URLSearchParams(location.hash.replace(/^#\/?/, "").replace(/^vorlesen\?/, ""));
+const wert = k => (q.has(k) ? q.get(k) : q.has(k.toUpperCase()) ? b64(q.get(k.toUpperCase())) : "").trim().slice(0, 3000);
+const sprache = c => (SPR[c] ? c : (c || "").split("-")[0] in SPR ? c.split("-")[0] : "de");
+const teile = [{ l: sprache(q.get("l") || "de"), t: wert("t") }, { l: sprache(q.get("m") || "en"), t: wert("u") }].filter(x => x.t);
+/* Sätze (Punkt, Frage-, Ausrufezeichen, Doppelpunkt, Zeilenumbruch) – Ordnungszahlen wie „1. Klasse“ bleiben zusammen */
+const saetze = t => t.split(/\n+/).flatMap(z => z.split(/(?<=[.!?…:;؟।])\s+(?=\S)/)).reduce((a, x) => { if (a.length && /(^|\s)\d{1,2}\.$/.test(a[a.length - 1])) a[a.length - 1] += " " + x; else a.push(x); return a; }, []).map(x => x.trim()).filter(Boolean);
+teile.forEach(T => T.s = saetze(T.t));
+
+/* ---------- Anzeigen ---------- */
+const flagge = c => `<svg viewBox="0 0 30 20" aria-hidden="true">${FLAGGE[c] || FLAGGE.de}<rect class="fl-rand" x=".5" y=".5" width="29" height="19" rx="2.5"/></svg>`;
+if (!teile.length) $("#inhalt").innerHTML = `<p class="leer">Hier ist kein Text zum Vorlesen.</p>`;
+else {
+  document.title = teile[0].t.slice(0, 60);
+  $("#inhalt").innerHTML = teile.map((T, ti) => `<section class="teil ${GS.has(T.l) ? "gs" : ""}" dir="${RTL.has(T.l) ? "rtl" : "ltr"}" lang="${T.l}" data-t="${ti}">
+    ${teile.length > 1 || T.l !== "de" ? `<div class="kopf">${flagge(T.l)}<span>${esc(SPR[T.l][0])}</span></div>` : ""}
+    <div class="text">${T.s.map((s, si) => { let o = 0; return `<span class="s" data-t="${ti}" data-s="${si}">${s.split(/(\s+)/).map(w => { const h = /^\s+$/.test(w) ? w : `<span class="w" data-o="${o}">${esc(w)}</span>`; o += w.length; return h; }).join("")}</span>`; }).join(" ")}</div></section>`).join("");
+}
+
+/* ---------- Stimmen: die beste, die das Gerät für die Sprache hat ---------- */
+const kann = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+let stimmen = [];
+const stimmenLaden = () => new Promise(fertig => {
+  if (!kann) return fertig([]);
+  const v = speechSynthesis.getVoices(); if (v.length) return fertig(v);
+  let da = false; const ok = () => { if (da) return; da = true; fertig(speechSynthesis.getVoices()); };
+  speechSynthesis.addEventListener("voiceschanged", ok, { once: true }); setTimeout(ok, 1800);
+});
+function besteStimme(code) {
+  const [, , region, kuerzel = [code]] = SPR[code], reg = region.toLowerCase();
+  const passt = stimmen.filter(v => kuerzel.includes(v.lang.toLowerCase().replace("_", "-").split("-")[0]));
+  const punkte = v => {
+    const n = v.name.toLowerCase(), l = v.lang.toLowerCase().replace("_", "-"); let p = 0;
+    if (l === reg) p += 30;
+    if (/natural|neural|natürlich/.test(n)) p += 70;        // Edge/Windows: „… Online (Natural)“
+    if (/premium|enhanced|erweitert|verbessert|siri/.test(n)) p += 60; // Apple: erweiterte Stimmen
+    if (/google/.test(n)) p += 45;                         // Chrome: Google-Stimmen (Netz)
+    if (/online/.test(n)) p += 20;
+    if (!v.localService) p += 10;
+    if (/compact|kompakt|espeak|mbrola|robot/.test(n)) p -= 60;
+    if (/eloquence|grandma|grandpa|oma|opa|bad news|bells|boing|bubbles|cellos|jester|organ|superstar|trinoids|whisper|wobble|zarvox|albert|bahh|fred|junior|ralph|kathy/.test(n)) p -= 120; // Spaß-Stimmen von Apple
+    if (v.default) p += 3;
+    return p;
+  };
+  return passt.sort((a, b) => punkte(b) - punkte(a))[0] || null;
+}
+
+/* ---------- Vorlesen: Satz für Satz (lange Texte brechen sonst in Chrome ab), Wort für Wort markiert ---------- */
+let lauf = 0, spielt = false, langsam = false, jetzig = null;
+const knopf = () => {
+  $("#los").setAttribute("aria-label", spielt ? "Anhalten" : "Vorlesen");
+  $("#losIc").innerHTML = spielt ? '<rect x="7" y="7" width="10" height="10" rx="2" fill="currentColor"/>' : '<path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z" fill="currentColor"/>';
+};
+const satzEl = (t, s) => $(`.s[data-t="${t}"][data-s="${s}"]`);
+const markiere = (t, s, ci) => {
+  $$(".s.jetzt").forEach(x => x.classList.remove("jetzt")); $$(".w.an").forEach(x => x.classList.remove("an"));
+  if (t == null) return;
+  const el = satzEl(t, s); if (!el) return; el.classList.add("jetzt");
+  if (ci != null) { const w = [...el.querySelectorAll(".w")].filter(w => +w.dataset.o <= ci).pop(); w?.classList.add("an"); }
+  const r = el.getBoundingClientRect(); if (r.bottom > innerHeight - 150 || r.top < 10) el.scrollIntoView({ block: "center", behavior: "smooth" });
+};
+function stopp() { lauf++; spielt = false; try { speechSynthesis.cancel(); } catch { } markiere(null); knopf(); }
+function vorlesen(t0 = 0, s0 = 0) {
+  stopp(); const id = lauf; spielt = true; knopf();
+  let t = t0, s = s0;
+  const weiter = () => {
+    if (id !== lauf) return;
+    while (t < teile.length && (teile[t].ohne || s >= teile[t].s.length)) { t++; s = 0; if (t < teile.length && !teile[t].ohne) return setTimeout(weiter, 550); }
+    if (t >= teile.length) { spielt = false; markiere(null); knopf(); return; }
+    const T = teile[t], ti = t, si = s, u = new SpeechSynthesisUtterance(T.s[s]);
+    u.lang = T.stimme?.lang || SPR[T.l][2]; if (T.stimme) u.voice = T.stimme;
+    u.rate = langsam ? .68 : .92;
+    u.onstart = () => { if (id === lauf) markiere(ti, si, 0); };
+    u.onboundary = e => { if (id === lauf && e.name !== "sentence") markiere(ti, si, e.charIndex); };
+    u.onend = () => { if (id !== lauf) return; s++; weiter(); };
+    u.onerror = e => { if (id !== lauf || e.error === "interrupted" || e.error === "canceled") return; s++; weiter(); };
+    jetzig = u;   // Verweis halten: Chrome verliert sonst manchmal das Ende
+    markiere(ti, si);
+    speechSynthesis.speak(u);
+  };
+  setTimeout(weiter, 80);   // nach cancel() kurz warten, sonst verschluckt Chrome den Anfang
+}
+
+$("#los").onclick = () => spielt ? stopp() : vorlesen();
+$("#langsam").onclick = e => { langsam = !langsam; e.currentTarget.classList.toggle("an", langsam); e.currentTarget.setAttribute("aria-pressed", langsam); if (spielt) { const el = $(".s.jetzt"); vorlesen(+(el?.dataset.t || 0), +(el?.dataset.s || 0)); } };
+document.addEventListener("click", e => { const el = e.target.closest(".s"); if (el && !teile[+el.dataset.t].ohne) vorlesen(+el.dataset.t, +el.dataset.s); });
+document.addEventListener("keydown", e => { if (e.key === " " || e.key === "Enter") { if (e.target.closest("button")) return; e.preventDefault(); spielt ? stopp() : vorlesen(); } if (e.key === "Escape") stopp(); });
+addEventListener("pagehide", stopp);
+document.addEventListener("visibilitychange", () => { if (document.hidden) stopp(); });
+
+if (!teile.length) $("#los").disabled = true;
+else if (!kann) { $("#los").disabled = true; $("#inhalt").insertAdjacentHTML("beforeend", `<p class="hinweis">Dieses Gerät oder dieser Browser kann leider nicht vorlesen.</p>`); }
+else stimmenLaden().then(v => {
+  stimmen = v;
+  teile.forEach((T, ti) => {
+    T.stimme = besteStimme(T.l);
+    /* keine Stimme für die Sprache: nicht mit einer falschen Stimme lesen, sondern sagen, was fehlt */
+    if (!T.stimme && stimmen.length) {
+      T.ohne = true; const sec = $(`.teil[data-t="${ti}"]`); sec.classList.add("ohne");
+      sec.insertAdjacentHTML("beforeend", `<p class="hinweis" dir="ltr">Auf diesem Gerät gibt es keine Stimme für ${esc(SPR[T.l][1])}.</p>`);
+    }
+  });
+  if (teile.every(T => T.ohne)) $("#los").disabled = true;
+});
+</script>
+</body>
+</html>

@@ -77,8 +77,10 @@ function anweisung(b, c, nr) {
   for (const sy of b.sym || []) { svg += symbol(sy, xx, d * .62 - d * .55, d * 1.1); xx += d * 1.1 + 1.6; }
   if ((b.sym || []).length && !nr) xx += .6;
   if (nr) { const n = nummer(nr, c, d); svg += xx ? `<g transform="translate(${xx.toFixed(2)} 0)">${n.svg}</g>` : n.svg; nrZone = { t: "nr", x: xx - .5, y: 0, w: n.w - 1, h: d * 1.25 }; xx += n.w; }
+  // QR-Code zum Vorlesen ganz rechts, die Sterne davor
+  const vq = b.vq && text ? AB.vorleseQr?.(b, c) : null, vqM = AB.vorleseQrMass?.(vq, d), rechts = c.w - (vqM?.w || 0);
   const sternW = b.niveau ? b.niveau * d * .62 + 2 : 0;
-  const tw = c.w - xx - sternW, spr = c.doc?.s?.sprache, u = spr && text && AB.uebersetze ? AB.uebersetze(text, spr) : null;
+  const tw = rechts - xx - sternW, spr = c.doc?.s?.sprache, u = spr && text && AB.uebersetze ? AB.uebersetze(text, spr) : null;
   let t, hU = 0;
   if (u && AB.blattSprache(c)?.nur) {
     // nur die Übersetzung: in normaler Größe und Tintenfarbe statt des deutschen Texts
@@ -89,9 +91,10 @@ function anweisung(b, c, nr) {
     if (u) { const k = AB.uebersetzungSvg(u, { x0: xx, y0: t.h + d * .02, w: tw, size: c.size * .72, code: spr }); t = { ...t, svg: t.svg + k.svg }; hU = k.h + d * .12; }
   }
   svg += t.svg;
-  for (let i = 0; i < (b.niveau || 0); i++) svg += stern(c.w - (b.niveau - i) * d * .62 + d * .28, d * .55, d * .26, "#e0a400", "#c38b00");
-  const h = Math.max(t.h + hU, d * 1.3);
-  return { h, svg, nrZone, zone: { t: "text", k: "anw", x: xx, y: 0, w: c.w - xx - sternW, h, size: c.size, lh: 1.3 } };
+  for (let i = 0; i < (b.niveau || 0); i++) svg += stern(rechts - (b.niveau - i) * d * .62 + d * .28, d * .55, d * .26, "#e0a400", "#c38b00");
+  if (vq) svg += AB.vorleseQrSvg(vq, c.w - vq.g, 0, vqM.s, b.qrSym);
+  const h = Math.max(t.h + hU, d * 1.3, vq ? vq.g + 1 : 0);
+  return { h, svg, nrZone, zone: { t: "text", k: "anw", x: xx, y: 0, w: rechts - xx - sternW, h: Math.max(t.h + hU, d * 1.3), size: c.size, lh: 1.3 } };
 }
 
 /* einen Baustein rendern (mit Zwischenspeicher) */

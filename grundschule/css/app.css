@@ -1006,15 +1006,3 @@ h4 .quelle[data-tip]::after{left:0;transform:none}
 @media (max-width:700px){.gs-raster.did-raster{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:440px){.gs-raster.did-raster{grid-template-columns:1fr}}
 
-/* Vorlese-Seite (Ziel der QR-Codes): nur der Text und große Knöpfe, auch fürs Handy */
-body.vorlese-seite #kopf{display:none}
-.vl{min-height:100dvh;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:6vh;padding:6vh clamp(20px,6vw,80px);max-width:1100px;margin:0 auto}
-.vl-text{font:400 clamp(24px,4.2vw,46px)/1.6 Andika,Nunito,sans-serif;white-space:pre-wrap}
-.vl-text span{border-radius:6px;transition:background .15s}
-.vl-text span.an{background:var(--akzent-hell);box-shadow:0 0 0 3px var(--akzent-hell)}
-.vl-knoepfe{display:flex;gap:14px;justify-content:center}
-.vl-los{display:flex;align-items:center;gap:12px;border:0;border-radius:40px;background:var(--akzent);color:#fff;font:800 24px Nunito,sans-serif;padding:16px 34px;cursor:pointer}
-.vl-los svg{width:28px;height:28px}
-.vl-lang{width:64px;height:64px;border-radius:50%;border:0;background:var(--flaeche);color:var(--grau);display:grid;place-items:center;cursor:pointer;position:relative}
-.vl-lang.an{background:var(--akzent-hell);color:var(--akzent)}
-.vl-lang svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
