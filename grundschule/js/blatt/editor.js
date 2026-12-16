@@ -1260,10 +1260,9 @@ function presetBaustein(id) {
 const UNTER = {
   sache: [
     ["Untersuchen und Forschen", ["forscherbogen", "beobachtung", "stromkreis"]],
-    ["Ordnen und Darstellen", ["beschriften", "kreislauf", "zeitleiste", "gruppen", "venn", "wissen"]],
-    ["Raum und Orientierung", ["karte"]],
+    ["Ordnen und Darstellen", ["beschriften", "kreislauf", "gruppen", "venn", "wissen", "steckbrief"]],
+    ["Karten und Zeitleisten", ["karte", "zeitleiste"]],
     ["Zusammen leben", ["meinung"]],
-    ["Steckbriefe", ["steckbrief"]],
   ],
   mathe: [
     ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "ziffernkarten", "werbinich", "bruchteile", "zerlegen", "vergleichen", "roemisch"]],
@@ -1287,6 +1286,69 @@ const UNTER = {
     ["Lernen planen", ["wochenplan", "laufzettel", "stationskarte"]],
   ],
 };
+/* Bereiche zusammenlegen (Fach → neuer Bereich ← alte Bereiche) und darin Gruppen mit kleinen Zwischentiteln.
+   Gruppe: [Titel, Quell-Bereiche oder null, Muster auf den Namen oder null, Vorsilbe zum Weglassen]; Einträge, die keine Gruppe nimmt, bleiben unter ihrem alten Bereich als Titel. */
+const ZUSAMMEN = {
+  sache: [
+    ["Ernährung", ["Obst und Gemüse", "Saison und Region", "Getreide und Brot", "Trinken", "Milch"], [
+      ["Obst", null, /^Obst: /, /^Obst: /],
+      ["Gemüse", null, /^Gemüse: |Möhre/, /^Gemüse: /],
+      ["Getreide und Brot", ["Getreide und Brot"]],
+      ["Saison und Region", ["Saison und Region"]],
+      ["Trinken und Milch", ["Trinken", "Milch"]],
+      ["Hygiene", null, /Hände waschen/],
+    ]],
+    ["Müll trennen, vermeiden und recyceln", ["Müll trennen, vermeiden und recyceln", "Müll und Umwelt"]],
+  ],
+};
+/* Lernbereiche nach dem Thüringer Lehrplan als kleine graue Trenner über den Bereichen (SU: Heimat- und Sachkunde 2015, SG: Schulgarten 2026) */
+const LERNBEREICHE = {
+  sache: [
+    ["Arbeitsweisen", ["Untersuchen und Forschen", "Ordnen und Darstellen"]],
+    ["Lebewesen und Lebensräume", ["Ernährung", "Am und im Wasser", "Tiere und Pflanzen am und im Wasser"]],
+    ["Natur und Technik", ["Müll trennen, vermeiden und recyceln"]],
+    ["Raum und Zeit", ["Karten und Zeitleisten"]],
+    ["Individuum und Gesellschaft", ["Zusammen leben"]],
+  ],
+  "f:schulgarten": [
+    ["Garten als Kulturökosystem", ["Gärtnern ohne Garten"]],
+    ["Anbau, Pflege und Ernte", ["Gartengeräte", "Gemüse anbauen", "Saatgut und Vermehrung", "Kräuter und Wildpflanzen", "Obst und Beeren", "Blumen und Zierpflanzen", "Kletterpflanzen"]],
+    ["Ernteverwertung und Gartenprodukte", ["Ernten, Lagern und Verarbeiten", "Färbe-, Faser- und Ölpflanzen"]],
+    ["Gärtnerische Natur erfahren und schützen", ["Nützlinge und naturnaher Garten", "Lebensräume im Garten: Biotope", "Das Gartenjahr, Wetter und Wasser"]],
+  ],
+};
+const lbVon = (fach, name) => !["th", "alle"].includes(lsGet("land", "alle")) ? "" : (LERNBEREICHE[fach] || []).find(l => l[1].includes(name))?.[0] || "";
+const itName = it => it.r ? it.r.name : it.d?.name || "";
+function bereicheUmbauen(out) {
+  for (const f of out) {
+    const regeln = ZUSAMMEN[f.key]; if (!regeln) continue;
+    for (const [name, quellen, gruppen] of regeln) {
+      const qb = f.bereiche.filter(b => quellen.includes(b.name)); if (!qb.length) continue;
+      // Einträge mit Herkunft; Klassenstufe des alten Bereichs an die Einträge (der neue Bereich hat keine gemeinsame)
+      const alle = qb.flatMap(b => b.items.map(it => ({ it: it.r && b.kl && !it.r.kl ? { ...it, r: { ...it.r, kl: b.kl } } : it, von: b.name })));
+      const items = [];
+      if (gruppen) {
+        const frei = new Set(alle);
+        for (const [titel, aus, muster, weg] of gruppen) for (const x of alle) {
+          if (!frei.has(x) || (aus && !aus.includes(x.von)) || (muster && !muster.test(itName(x.it)))) continue;
+          frei.delete(x);
+          const it = weg && x.it.r ? { ...x.it, r: { ...x.it.r, name: x.it.r.name.replace(weg, "") } } : x.it;
+          items.push({ ...it, gr: titel });
+        }
+        for (const x of frei) items.push({ ...x.it, gr: x.von });
+      } else items.push(...alle.map(x => x.it));
+      const neu = { name, id: f.key + "/" + name, items };
+      f.bereiche.splice(f.bereiche.indexOf(qb[0]), 0, neu);
+      f.bereiche = f.bereiche.filter(b => !qb.includes(b));
+    }
+  }
+  // Bereiche in der Reihenfolge der Lernbereiche; was keinem zugeordnet ist, bleibt dahinter
+  for (const f of out) {
+    const L = LERNBEREICHE[f.key]; if (!L) continue;
+    const reihe = L.flatMap(l => l[1]), pos = b => { const i = reihe.indexOf(b.name); return i < 0 ? 999 : i; };
+    f.bereiche = f.bereiche.map((b, i) => [b, i]).sort((a, b) => pos(a[0]) - pos(b[0]) || a[1] - b[1]).map(x => x[0]);
+  }
+}
 function unterGruppen(k, ds) {
   const U = UNTER[k]; if (!U) return null;
   const rest = new Set(ds), gr = U.map(([n, ts]) => [n, ts.map(t => ds.find(d => d.typ === t)).filter(d => d && rest.delete(d))]).filter(g => g[1].length);
@@ -1409,7 +1471,7 @@ function bibExtraNeu() {
 }
 /* Daten aller Fächer: [{ key, name, bereiche: [{ name, html, recs }] }] */
 function bibDaten() {
-  const out = [], tf = themenFaecher();
+  let out = []; const tf = themenFaecher();
   const thBer = (fk, f) => f.themen.map(t => ({ name: t.themaName, id: `f:${fk}/${t.thema}`,
     recs: t.eintraege.map((e, i) => AB.themenEintragAus?.(e) ? null : ({ typ: e.typ, preset: `${fk}|${t.thema}|${i}`, name: e.name, ic: e.ic || B[e.typ]?.ic, such: (e.name + " " + f.name + " " + t.themaName).toLowerCase() })).filter(Boolean) })).filter(b => b.recs.length);
   const eg = ABSpeicher.eigene("baustein");
@@ -1435,13 +1497,17 @@ function bibDaten() {
   }
   // einheitliche Einträge mit festem Schlüssel (für die eigene Reihenfolge)
   for (const f of out) for (const b of f.bereiche) b.items = [...(b.ds ? b.ds.map(d => ({ k: "t:" + d.typ, d })) : b.recs.map(r => ({ k: "p:" + r.preset, r }))), ...(b.extra || []).map(r => ({ k: "r:" + recKey(r), r }))];
+  bereicheUmbauen(out);
+  // unter „Meine Fächer“ abgeschaltete Fächer auch hier ausblenden
+  const aus = lsGet("faecherAus", []), PORTAL = { mathe: "mathe", deutsch: "deutsch", sache: "sachunterricht", "f:schulgarten": "schulgarten", "f:werken": "werken" };
+  if (Array.isArray(aus) && aus.length) out = out.filter(f => !aus.includes(PORTAL[f.key]));
   const geordnet = ordnungAnwenden(out);
   geordnet.forEach(f => f.n = f.eigene ? f.eigene.length : f.bereiche.reduce((a, b) => a + berN(b), 0));
   return geordnet;
 }
 const berN = b => b.items.length;
 const mitOk = (html, k) => html.replace(/^(\s*<[a-z]+)/i, `$1 data-ok="${esc(k)}"`);
-const berEls = b => b.items.map(it => mitOk(it.d ? bibEl(it.d) : recKnopf(it.r), it.k)).join("");
+const berEls = b => { let gr = null; return b.items.map(it => { const zw = it.gr && it.gr !== gr ? `<div class="ab-zw">${esc(it.gr)}</div>` : ""; gr = it.gr || gr; return zw + mitOk(it.d ? bibEl(it.d) : recKnopf(it.r), it.k); }).join(""); };
 /* ---------- Eigene Reihenfolge: Fächer, Bereiche und Bausteine (Ordnen-Modus in der Bausteinliste) ----------
    gespeichert als { f: [Fächer], b: { Fach: [Bereiche] }, e: { Bereich: [Einträge] }, z: { Eintrag: Ziel-Bereich } };
    Neues, das in der Liste noch nicht vorkommt, bleibt an seiner gewohnten Stelle (hinter seinem Vorgänger). */
@@ -1499,9 +1565,9 @@ function bibVorschauAn(liste) {
 function fachHtml(f) {
   let inhalt;
   if (f.eigene) inhalt = `<div class="ab-ber-flat">${f.eigene.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}">${svgP(B[e.typ]?.ic)}<span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div>`;
-  else inhalt = f.bereiche.map(b => b.name
-    ? `<div class="ab-kat ab-unterkat ab-ber${bibOffen.has(b.id) ? " offen" : ""}" data-kat="${esc(b.id)}" data-ber="${esc(b.id)}"><button class="ab-kat-kopf">${IC.pfeil}<em>${klName(b.name, b.kl)}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
-    : `<div class="ab-ber-flat" data-ber="${esc(b.id)}">${berEls(b)}${f.key === "text" ? `<button class="ab-bib-el" data-sympop="1" data-such="symbol">${svgP("M4 4h7v7H4zM17.5 4a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7M7.5 13.5l4 7h-8zM14 14h7v7h-7z")}<span class="ab-bib-name">Symbol</span></button>` : ""}</div>`).join("");
+  else { let lb0 = null; inhalt = f.bereiche.map(b => { const lb = lbVon(f.key, b.name), tr = lb && lb !== lb0 ? `<div class="ab-lb">${esc(lb)}</div>` : ""; lb0 = lb || lb0; return tr + (b.name
+    ? `<div class="ab-kat ab-unterkat ab-ber${b.items.some(it => it.gr) ? " mit-gr" : ""}${bibOffen.has(b.id) ? " offen" : ""}" data-kat="${esc(b.id)}" data-ber="${esc(b.id)}"><button class="ab-kat-kopf">${IC.pfeil}<em>${klName(b.name, b.kl)}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
+    : `<div class="ab-ber-flat" data-ber="${esc(b.id)}">${berEls(b)}${f.key === "text" ? `<button class="ab-bib-el" data-sympop="1" data-such="symbol">${svgP("M4 4h7v7H4zM17.5 4a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7M7.5 13.5l4 7h-8zM14 14h7v7h-7z")}<span class="ab-bib-name">Symbol</span></button>` : ""}</div>`); }).join(""); }
   return `<div class="ab-kat ab-fach${f.key === bibFach ? " an" : ""}" data-kat="${esc(f.key)}" data-fach="${esc(f.key)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(f.name)}<span>${f.n}</span></button><div class="ab-kat-inhalt ab-fach-inhalt">${inhalt}</div></div>`;
 }
 function bibElAn(wurzel) {
@@ -1522,7 +1588,7 @@ function bibBreiten(wurzel = $("#abBib .ab-bib-liste")) {
   }
   /* zweizeiliger Name allein in seiner Reihe: daneben ist ohnehin frei → einzeilig über die volle Breite */
   for (const g of grids) {
-    const kinder = [...g.children].filter(k => k.offsetWidth && !k.classList.contains("ab-bib-lang") && !k.matches(".ab-var-zw"));
+    const kinder = [...g.children].filter(k => k.offsetWidth && !k.classList.contains("ab-bib-lang") && !k.matches(".ab-var-zw, .ab-zw"));
     for (const kind of kinder) {
       const el = kind.matches(".ab-bib-el") ? kind : kind.querySelector(":scope>.ab-var-zeile>.ab-bib-el"); if (!el) continue;
       const n = el.querySelector(".ab-bib-name") || el, lh = parseFloat(getComputedStyle(el).lineHeight) || 15;
@@ -1545,6 +1611,7 @@ function fachWaehlen(k) {
 function baueBib() {
   const bib = $("#abBib");
   const daten = bibDaten();
+  if (!["fav", "zul"].includes(bibFach) && !daten.some(f => f.key === bibFach) && daten[0]) bibFach = daten[0].key;
   if (!daten.some(f => f.key === bibFach) && !["fav", "zul"].includes(bibFach)) bibFach = daten.find(f => f.key === "mathe")?.key || daten[0]?.key;
   const railKn = (k, kurz, lang, ic) => `<button data-rail="${esc(k)}" class="${k === bibFach ? "an" : ""}" data-tip="${esc(lang)}">${svgP(ic)}<span>${esc(kurz)}</span></button>`;
   bib.innerHTML = `<nav class="ab-rail">${daten.map(f => { const r = RAIL[f.key] || [f.name, null, "M5 5h14v14H5z"]; return railKn(f.key, r[0], r[1] || f.name, r[2]); }).join("")}
@@ -1563,6 +1630,8 @@ function baueBib() {
     $$(".ab-bib-eigen", liste).forEach(w => w.hidden = w.firstElementChild.hidden);
     $$(".ab-kat", liste).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-bib-el:not([hidden])", k).length; });
     $$(".ab-ber-flat", liste).forEach(f => f.hidden = q && !$$(".ab-bib-el:not([hidden])", f).length);
+    $$(".ab-zw", liste).forEach(z => { let n = z.nextElementSibling, tr = false; while (n && !n.matches(".ab-zw")) { if (!n.hidden) tr = true; n = n.nextElementSibling; } z.hidden = q && !tr; });
+    $$(".ab-lb", liste).forEach(z => z.hidden = !!q);
     varSuche(liste, q);
     $(".ab-schnell", bib).hidden = !!q;
     requestAnimationFrame(() => bibBreiten(liste));
