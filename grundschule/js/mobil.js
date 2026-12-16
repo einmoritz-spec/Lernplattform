@@ -206,10 +206,10 @@
     });
   }
 
-  /* Handy: Dunkler Modus und Akzentfarbe aus der Kopfzeile ins Menü (sonst wird der Fachname abgeschnitten) */
+  /* Handy: Dunkler Modus aus der Kopfzeile ins Menü (sonst wird der Fachname abgeschnitten) */
   function darstellungEintraege() {
     const m = $("#gsMenue"); if (!m || $("#kMDunkel")) return;
-    const kD = $(".knoepfe [data-gs-dunkel]"), kA = $(".knoepfe [data-gs-akzent]");
+    const kD = $(".knoepfe [data-gs-dunkel]");
     const vor = $("#kDesktop") || $("#kInfo");
     if (kD) {
       const b = document.createElement("button");
@@ -219,17 +219,6 @@
       const malen = () => b.classList.toggle("an", document.documentElement.classList.contains("gs-dunkel"));
       malen(); new MutationObserver(malen).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
       b.addEventListener("click", () => kD.click());
-    }
-    if (kA) {
-      const b = document.createElement("button");
-      b.className = "gs-menue-eintrag m-nur-handy"; b.id = "kMAkzent";
-      b.innerHTML = `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.3"/><circle cx="12" cy="7.5" r="1.3"/><circle cx="15.5" cy="10" r="1.3"/></svg>Akzentfarbe`;
-      m.insertBefore(b, vor);
-      b.addEventListener("click", () => setTimeout(() => {
-        kA.click();
-        const p = $(".gsd-pop"), r = $("#kMenue")?.getBoundingClientRect();
-        if (p && r) { p.style.top = Math.round(r.bottom + 6) + "px"; p.style.left = Math.max(8, innerWidth - p.offsetWidth - 8) + "px"; }
-      }, 0));
     }
   }
 

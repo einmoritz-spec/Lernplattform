@@ -99,5 +99,5 @@ window.GSD = (() => {
   if (document.body) anwenden(); else document.addEventListener("DOMContentLoaded", anwenden);
   return { istDunkel, setzeDunkel, akzent, setzeAkzent, anwenden, FARBEN, IC, punkt, farbwahl: auf,
     /* fertige Knöpfe für andere Kopfleisten (Arbeitsblatt) */
-    knoepfe: (cls = "") => `<button class="${cls} gsd-akzent" data-gs-akzent data-tip="Akzentfarbe" aria-label="Akzentfarbe" aria-haspopup="true">${punkt(akzent())}</button><button class="${cls}" data-gs-dunkel data-tip="${istDunkel() ? "Heller Modus (d)" : "Dunkler Modus (d)"}">${istDunkel() ? IC.mond : IC.sonne}</button>` };
+    knoepfe: (cls = "") => `<button class="${cls}" data-gs-dunkel data-tip="${istDunkel() ? "Heller Modus (d)" : "Dunkler Modus (d)"}">${istDunkel() ? IC.mond : IC.sonne}</button>` };
 })();
