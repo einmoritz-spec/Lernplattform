@@ -280,7 +280,8 @@
   }
   /* Zifferblatt ziehen = Zeit einstellen (wie am echten Time Timer); die Skala bleibt beim Ziehen stehen */
   function ziehen(e) {
-    if (T.modus !== "ab" || T.laeuft) { if (!(e.button > 0)) schieben(e); return; } // läuft die Zeit, verschiebt Ziehen die Uhr
+    if (!(e.button > 0) && (e.ctrlKey || Date.now() < festBis)) { schieben(e); return; } // Strg + Ziehen (bzw. nach „Größe und Platz“ im Menü) verschiebt die Uhr
+    if (T.modus !== "ab" || T.laeuft) return;
     e.preventDefault();
     if (e.button > 0) return; // Rechtsklick öffnet das Menü
     const vorher = { dauer: T.dauer, rest: T.rest, fertig: T.fertig };
@@ -312,7 +313,7 @@
   /* ---------- Größe und Platz: die Uhr (mit Ziffern und Bild) lässt sich an den Ecken kleiner ziehen und am Griff verschieben,
      damit daneben Platz zum Schreiben bleibt. Gespeichert (pro Klasse) als Größe s und Platz px/py (0 = ganz links/oben,
      .5 = Mitte, 1 = ganz rechts/unten) – so passt es auf jedem Bildschirm und bleibt immer ganz im Feld. ---------- */
-  let lageBeob = null, greifT = 0;
+  let lageBeob = null, greifT = 0, ueber = false, festBis = 0;
   const lage = () => { const l = E().lage; return l && l.s > 0 ? l : { s: 1, px: .5, py: .5 }; };
   const zw01 = v => Math.max(0, Math.min(1, v));
   function lageMessen() {
@@ -345,7 +346,7 @@
     const w = el.querySelector(".kw-timer"), vorher = { ...lage() }, hatte = !!E().lage;
     w.classList.add("zieht", kl); clearTimeout(greifT); w.classList.add("greifbar");
     const zug = ev => bewege(ev.clientX - e.clientX, ev.clientY - e.clientY);
-    const ende = () => { removeEventListener("pointermove", zug); removeEventListener("pointerup", los); removeEventListener("pointercancel", los); w.classList.remove("zieht", kl); ziehAbbruch = null; greifAus(1400); };
+    const ende = () => { removeEventListener("pointermove", zug); removeEventListener("pointerup", los); removeEventListener("pointercancel", los); w.classList.remove("zieht", kl); ziehAbbruch = null; if (festBis) festBis = Date.now() + 4000; greifAus(e.ctrlKey ? 200 : 0); };
     const los = () => { ende(); const L = lage(); if (L.s === 1 && L.px === .5 && L.py === .5) delete E().lage; speichern(); };
     ziehAbbruch = () => { ende(); if (hatte) E().lage = vorher; else delete E().lage; lageAnwenden(); };
     addEventListener("pointermove", zug); addEventListener("pointerup", los); addEventListener("pointercancel", los);
@@ -372,12 +373,19 @@
       lageSetzen({ s, px: m.W - sw > 1 ? zw01((cx - sw / 2) / (m.W - sw)) : .5, py: m.H - sh > 1 ? zw01((cy - sh / 2) / (m.H - sh)) : .5 });
     }, "skaliert");
   }
-  /* Rahmen mit Griffen: erscheint, sobald Maus oder Finger auf der Uhr sind, und geht kurz danach wieder weg */
-  function greifAus(ms) { clearTimeout(greifT); greifT = setTimeout(() => el?.querySelector(".kw-timer")?.classList.remove("greifbar"), ms); }
+  /* Rahmen mit Griffen: erscheint nur, wenn Strg gedrückt ist und die Maus auf der Uhr steht.
+     Ohne Tastatur (Finger an der Tafel): Menü (lange drücken) › „Größe und Platz“ zeigt ihn für ein paar Sekunden. */
+  function greifAus(ms) { clearTimeout(greifT); greifT = setTimeout(() => { festBis = 0; el?.querySelector(".kw-timer")?.classList.remove("greifbar"); }, Math.max(ms, festBis - Date.now())); }
+  const greifAn = () => { clearTimeout(greifT); el?.querySelector(".kw-timer")?.classList.add("greifbar"); };
+  const zieht = () => !!el?.querySelector(".kw-timer.zieht");
+  function lageZeigen() { if (!el) return; festBis = Date.now() + 6000; greifAn(); greifAus(0); }
+  document.addEventListener("keydown", e => { if (e.key === "Control" && el && ueber) greifAn(); });
+  document.addEventListener("keyup", e => { if (e.key === "Control" && el && !zieht()) greifAus(0); });
   function lageBinden() {
     const b = $(".kw-buehne", el), ra = $(".kw-t-rahmen", el), w = el.querySelector(".kw-timer");
-    b.addEventListener("pointerover", e => { if (e.target === b) { if (!w.classList.contains("zieht")) greifAus(500); } else { clearTimeout(greifT); w.classList.add("greifbar"); } });
-    b.addEventListener("pointerleave", e => { if (!w.classList.contains("zieht")) greifAus(e.pointerType === "touch" ? 2600 : 500); });
+    ueber = false;
+    b.addEventListener("pointerover", e => { ueber = e.target !== b && e.pointerType !== "touch"; if (ueber && e.ctrlKey) greifAn(); else if (!zieht()) greifAus(0); });
+    b.addEventListener("pointerleave", () => { ueber = false; if (!zieht()) greifAus(0); });
     ra.onpointerdown = e => {
       if (e.button > 0) return;
       const ecke = e.target.closest("[data-e]"), greif = e.target.closest(".kw-t-greif");
@@ -453,7 +461,8 @@
   function menue(x, y) {
     $(".kw-pop")?.remove();
     const anker = { id: "kwTMenue", getBoundingClientRect: () => ({ left: x, right: x, top: y, bottom: y, width: 0, height: 0 }), contains: () => false };
-    KL.pop(anker, aussehenHtml(), p => { const unten = p.getBoundingClientRect().bottom; p.classList.add("kw-tm-pop"); imBild(p, unten); aussehenBinden(p); });
+    const lageKnopf = el && KL.sichtbar("timer") ? `<button class="kw-knopf kw-tm-lage">${ic('<path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/>')}Größe und Platz</button>` : "";
+    KL.pop(anker, aussehenHtml() + lageKnopf, p => { const unten = p.getBoundingClientRect().bottom; p.classList.add("kw-tm-pop"); imBild(p, unten); aussehenBinden(p); const k = $(".kw-tm-lage", p); if (k) k.onclick = () => { p.remove(); lageZeigen(); }; });
   }
   const ZIEL = ".kw-t-uhr, .kw-t-anzeige, #kwMini";
   document.addEventListener("contextmenu", ev => {
