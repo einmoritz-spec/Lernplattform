@@ -53,3 +53,10 @@ Wochenpläne und Stationen bequem mit viel Platz bauen: alle Spalten nebeneinand
 7. Leere Zeilen auf dem Blatt am unteren Rand ziehen.
 8. Drucken, PDF und Word direkt im Planer (auch Strg+P).
 9. Aufgaben aus dem Aufgabenspeicher an eine Stelle der Liste ziehen.
+
+## Nachtrag: offene Punkte erledigt
+- Platz-Hinweis schlägt in dieser Reihenfolge vor: Querformat, weniger leere Zeilen, kleinere Schrift nur im Plan (`b.fs`), erst danach kleinere Schrift fürs ganze Blatt.
+- Zeilen tragen eine feste Kennung auf Platz 30 (`AB.planIds`, wird nicht gedruckt). Die Planer-IDs (pvz-, pvc-, pvst-, pvKarte-, pvdm-) nutzen sie, damit Zettel beim Umsortieren an der Aufgabe bleiben. Eine kopierte Zeile bekommt eine neue Kennung. `pipeText` lässt leere Zellen am Zeilenende weg.
+- Drucken → „Mehrere Wochen …“: Wochen auswählen, dann drucken oder ein PDF erzeugen (`wochenSeiten`; `drucken`/`exportieren` nehmen fertige Seiten an).
+- Auf dem Handy bleiben Drucken und Rückgängig in der Kopfzeile.
+- Tests: `tools/test/test_wochenplan_planer.py` (12 Tests: Zeilentext, Seitenleiste, Blatt-Bearbeitung, Planer, eigene Spalte, Wochen, Vorschläge, Platz, Zettel, PDF/Word, mehrere Wochen, Stationskarten).

@@ -2176,7 +2176,9 @@ body.ab-dunkel .ab-rahmen .ab-zl .ab-zl-feld .ab-zl-in{background:var(--flaeche)
 .pv.schmal .pv-leiste .pv-lbl{display:none}
 .pv.schmal .pv-chip{padding:5px 9px 5px 7px;font-size:12px}
 .pv.schmal .pv-fuss{flex-wrap:wrap}
-.pv.schmal .pv-ikn{display:none}
+.pv.schmal .pv-ikn{margin:0;gap:0}
+.pv.schmal .pv-ikn [data-pv="redo"]{display:none}
+.pv.schmal .pv-ikn button,.pv.schmal .pv-vtog{width:32px}
 .pv.schmal .pv-fertig{padding:0 12px}
 .pv.schmal .pv-leiste .pv-knopf{display:none}
 .pv.schmal .pv-z.pv-kopfz{display:none}
@@ -2237,3 +2239,11 @@ button.pv-kz.eigen:hover{background:var(--flaeche);color:var(--akzent)}
 .pv-nur-schmal{display:none!important}
 .pv.schmal .pv-nur-schmal{display:inline-flex!important}
 .pv-wpop{width:300px}.pv-wpop button b{white-space:nowrap}
+@media (max-width:520px){.pv-ic{display:none}.pv-woche button{width:26px}.pv-woche span{padding:0 4px}}
+.pv-wk{display:flex;align-items:center;gap:9px;padding:6px 8px;border-radius:8px;font:700 13.5px Nunito;cursor:pointer}
+.pv-wk:hover{background:var(--flaeche)}
+.pv-wk input{width:16px;height:16px;accent-color:var(--akzent)}
+.pv-wk-knoepfe{display:flex;gap:6px;justify-content:flex-end;margin-top:6px}
+.pv-wpop .pv-wk-knoepfe button{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:32px;padding:0 13px;font:700 13px Nunito}
+.pv-wpop .pv-wk-knoepfe .pv-fertig{background:var(--akzent);color:#fff}
+.pv-wpop .pv-wk-knoepfe .pv-knopf{background:var(--flaeche);color:var(--grau)}

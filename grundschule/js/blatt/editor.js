@@ -4312,8 +4312,8 @@ function seitenFuer(art) {
   if (L2) L2.seiten.forEach(p => { dims.push([p.W, p.H]); out.push(seiteSvg(L2, p, doc, { id: "l" }).replace("</svg>", `${AB.txt(p.W - L2.m, L2.m - 4, "Lösung", { fam: AB.FAM[doc.s.schrift] || "GS", size: 9, b: true, farbe: AB.FARBE.loes, anchor: "rechts" })}</svg>`)); });
   return { svgs: out, dims, W: L1.W, H: L1.H };
 }
-function drucken(art) {
-  const { svgs, dims } = seitenFuer(art);
+function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. mehrere Wochen aus dem Planer)
+  const { svgs, dims } = seiten || seitenFuer(art);
   $("#abDruckbox")?.remove(); $("#abDruckStil")?.remove();
   const box = document.createElement("div"); box.id = "abDruckbox"; box.innerHTML = svgs.map((s, i) => `<div class="ab-druckseite ${dims[i][0] > dims[i][1] ? "quer" : "hoch"}">${s}</div>`).join("");
   document.body.appendChild(box);
@@ -4324,12 +4324,12 @@ function drucken(art) {
   window.addEventListener("afterprint", fertig);
   setTimeout(() => window.print(), 60);
 }
-async function exportieren(wie, art) {
+async function exportieren(wie, art, seiten) {
   const m = arbeitet(wie === "pdf" ? "PDF wird erstellt …" : "Word-Datei wird erstellt …");
   await new Promise(r => setTimeout(r, 30));
   try {
     await app.ladeSkript("js/blatt/export.js");
-    const blob = wie === "pdf" ? await AB.exportPdf(doc, seitenFuer(art)) : await AB.exportWord(doc, art);
+    const blob = wie === "pdf" ? await AB.exportPdf(doc, seiten || seitenFuer(art)) : await AB.exportWord(doc, art);
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
     a.download = dateiname(doc) + (art === "loes" ? " Lösungen" : "") + (wie === "pdf" ? ".pdf" : ".docx"); a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);

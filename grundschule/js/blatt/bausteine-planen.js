@@ -17,8 +17,17 @@ AB.festeTexte = [...(AB.festeTexte || []), ...FEST];
 const zeilenVon = (text, n) => String(text || "").split("\n").map(z => z.trim()).filter(Boolean).map(z => {
   const t = z.split("|").map(s => s.trim().replace(/\\n/g, "\n")); while (t.length < n) t.push(""); return t;
 });
-const zeilenText = rows => rows.map(r => r.map(v => String(v ?? "").replace(/\|/g, "/").replace(/\r?\n/g, "\\n").trim()).join(" | ")).join("\n");
+/* leere Zellen am Zeilenende fallen weg (mindestens zwei Zellen, damit eine leere Zeile erhalten bleibt) */
+const zeilenText = rows => rows.map(r => { const t = Array.from(r, v => String(v ?? "").replace(/\|/g, "/").replace(/\r?\n/g, "\\n").trim()); while (t.length > 2 && !t[t.length - 1]) t.pop(); return t.join(" | "); }).join("\n");
 AB.pipeZeilen = zeilenVon; AB.pipeText = zeilenText;
+/* feste Kennung je Zeile (Platz 30, wird nirgends gedruckt): Zettel im Planer bleiben an der Aufgabe, auch nach dem Umsortieren */
+const ID = 30; AB.PLAN_ID = ID;
+AB.planIds = b => {
+  const r = zeilenVon(b.zeilen, 6); let neu = false;
+  r.forEach(t => { if (!t[ID]) { t[ID] = "z" + Math.random().toString(36).slice(2, 8); neu = true; } });
+  if (neu) b.zeilen = zeilenText(r);
+  return neu;
+};
 const istWahl = s => /^(w|wahl|★|\*)$/i.test(String(s || "").trim());
 
 /* Fächer: Vorschläge für den Zeilen-Editor und zarte Pastelltöne (abschaltbar) */
