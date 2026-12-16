@@ -267,5 +267,6 @@
   window.Planung = {
     zeige(el, id, ctx) { C = ctx; const p = id && fuer(id); if (id && !p) { location.replace("#/gestalten/planung"); return; } p ? editor(el, p) : uebersicht(el); },
     anzahl: () => P.length,
+    liste: () => P,
   };
 })();

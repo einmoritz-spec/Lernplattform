@@ -1253,6 +1253,13 @@ async function zeigeZeitschriften(heftId) {
 }
 
 
+/* Stunden- und Jahresplanung werden erst beim ersten Öffnen geladen */
+let planungGeladen = null;
+function planungLaden() {
+  const css = h => { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = h; document.head.append(l); };
+  const js = src => new Promise((ok, fehl) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = fehl; document.head.append(s); });
+  return planungGeladen ||= (async () => { css("css/planung.css"); css("css/jahr.css"); await js("js/planung.js"); await js("js/jahr.js"); })();
+}
 /* ---------- Unterricht gestalten: Klassenleben (Rituale, Spiele …) und Didaktik (Zeitschriftenbeiträge nach Schlüsseln) ---------- */
 const ZS_DIDAKTIK_GRUPPEN = [
   ["Lernen gestalten", ["methoden", "kooperativ", "gespraech", "darstellungen", "lernstrategien", "sichern"]],
@@ -1265,19 +1272,14 @@ async function klassenleben() {
 }
 async function zeigeGestalten(teil, schluessel) {
   if (teil && ZS_DIDAKTIK[teil]) { location.replace("#/gestalten/didaktik/" + teil); return; }   // alte Links
-  const bereich = teil === "didaktik" || teil === "planung" ? teil : "klassenleben";
+  const bereich = ["didaktik", "planung", "jahr"].includes(teil) ? teil : "klassenleben";
   kopf("gestalten");
-  unterleiste([["klassenleben", "Klassenleben"], ["didaktik", "Didaktik"], ["planung", "Planung"]].map(([k, n]) =>
+  unterleiste([["klassenleben", "Klassenleben"], ["didaktik", "Didaktik"], ["planung", "Stundenplanung"], ["jahr", "Jahresplan"]].map(([k, n]) =>
     `<a href="#/gestalten/${k}" class="ul-l ${bereich === k ? "aktiv" : ""}">${n}</a>`).join(""));
   if (bereich === "didaktik") return zeigeDidaktik(schluessel);
-  if (bereich === "planung") {
-    if (!window.Planung) {
-      try {
-        const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "css/planung.css"; document.head.append(l);
-        await new Promise((ok, fehl) => { const s = document.createElement("script"); s.src = "js/planung.js"; s.onload = ok; s.onerror = fehl; document.head.append(s); });
-      } catch { haupt().innerHTML = `<div class="seite leer">Die Planung konnte nicht geladen werden.</div>`; return; }
-    }
-    return Planung.zeige(haupt(), schluessel, { Z, LAENDER, thema });
+  if (bereich === "planung" || bereich === "jahr") {
+    try { await planungLaden(); } catch { haupt().innerHTML = `<div class="seite leer">Die Planung konnte nicht geladen werden.</div>`; return; }
+    return bereich === "jahr" ? Jahresplan.zeige(haupt(), { Z, LAENDER, FAECHER }) : Planung.zeige(haupt(), schluessel, { Z, LAENDER, thema });
   }
   const kl = await klassenleben();
   const kat = kl.kategorien.find(k => k.id === schluessel);
