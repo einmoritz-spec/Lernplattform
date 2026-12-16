@@ -1,0 +1,86 @@
+/* Jahresplanung (js/jahr.js): Wochenraster mit Ferienbändern, Themen-Chips je Fach, Lehrplan-Abdeckung; Druck A4 quer */
+.jp{display:flex;flex-direction:column;gap:18px}
+.jp-kopf{display:flex;align-items:flex-end;gap:14px 22px;flex-wrap:wrap}
+.jp-feld{display:flex;flex-direction:column;gap:5px}
+.jp-feld>span{font-size:11.5px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.05em}
+.jp-feld select{font:700 15px Nunito,sans-serif;color:var(--tinte);background:var(--karte);border:1.5px solid var(--linie);border-radius:10px;padding:0 10px;height:40px}
+.jp-seg{display:inline-flex;background:var(--flaeche);border-radius:11px;padding:3px;gap:2px;height:40px;box-sizing:border-box}
+.jp-seg button{border:0;background:none;cursor:pointer;font:700 14px Nunito,sans-serif;color:var(--grau);padding:0 13px;border-radius:8px}
+.jp-seg button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(30,38,51,.12)}
+.jp-info{font-size:14px;color:var(--grau);margin-left:auto;padding-bottom:10px}
+.jp-info b{color:var(--tinte)}
+.jp-rund{position:relative;width:40px;height:40px;border-radius:50%;border:0;background:var(--flaeche);color:var(--grau);display:grid;place-items:center;cursor:pointer}
+.jp-rund:hover{color:var(--tinte)}
+.jp-rund svg,.jp-plus svg,.jp-dauer svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.jp-tabelle{background:var(--karte);border-radius:14px;box-shadow:var(--schatten);overflow:auto;max-height:calc(100vh - var(--kopf) - var(--unter) - 160px)}
+.jp table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;min-width:820px}
+.jp th{position:sticky;top:0;z-index:2;background:var(--karte);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--f,var(--hell));text-align:left;padding:10px 10px 8px;border-bottom:2px solid var(--linie)}
+.jp th.jp-w{width:118px;color:var(--hell)}
+.jp th.jp-t{width:16%;color:var(--hell)}
+.jp td{vertical-align:top;padding:6px 8px;border-bottom:1px solid var(--linie);border-left:1px solid var(--linie)}
+.jp td:first-child{border-left:0}
+.jp td.jp-w{font-size:13px;line-height:1.35}
+.jp td.jp-w b{display:block;font-size:13.5px}
+.jp td.jp-w span{color:var(--grau);font-weight:600}
+.jp-frei{display:block;font-style:normal;font-size:11.5px;font-weight:800;color:#b06d00;margin-top:2px;cursor:help}
+.jp-pl{display:inline-block;margin-top:3px;font-size:11.5px;font-weight:800;color:var(--akzent);text-decoration:none;background:var(--akzent-hell);border-radius:6px;padding:1px 6px}
+tr.jetzt td{background:color-mix(in srgb,var(--akzent) 5%,transparent)}
+tr.jetzt td.jp-w b{color:var(--akzent)}
+.jp-z{position:relative;padding-bottom:26px!important}
+.jp-chip{display:flex;align-items:baseline;gap:6px;width:100%;text-align:left;border:0;cursor:grab;font:700 13px/1.3 Nunito,sans-serif;color:var(--tinte);background:color-mix(in srgb,var(--f) 14%,var(--karte));border-left:3px solid var(--f);border-radius:7px;padding:5px 7px;margin-bottom:4px;touch-action:none;user-select:none}
+.jp-chip small{margin-left:auto;font-size:11px;color:var(--grau);white-space:nowrap}
+.jp-chip.weg{opacity:.3}
+.jp-weiter{display:block;font-size:11.5px;font-weight:700;color:color-mix(in srgb,var(--f) 70%,var(--grau));border-left:3px solid color-mix(in srgb,var(--f) 45%,transparent);padding:2px 7px;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.8}
+.jp-plus{position:absolute;left:8px;right:8px;bottom:4px;border:0;background:none;color:var(--hell);height:20px;border-radius:6px;display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity .15s}
+.jp tr:hover .jp-plus,.jp-z:focus-within .jp-plus{opacity:1}
+.jp-plus:hover{background:var(--flaeche);color:var(--akzent)}
+.jp-z.ziel{background:var(--akzent-hell)}
+.jp-geist{position:fixed;z-index:90;pointer-events:none;width:auto;max-width:240px;box-shadow:0 10px 30px rgba(30,38,51,.25)}
+.jp td.jp-t div{outline:none;font-size:13px;min-height:24px;padding:2px 4px;border-radius:6px;white-space:pre-wrap}
+.jp td.jp-t div:focus{background:var(--flaeche)}
+.jp td.jp-t div:hover{background:color-mix(in srgb,var(--flaeche) 60%,transparent)}
+.jp-band td{background:repeating-linear-gradient(135deg,color-mix(in srgb,#f6c445 14%,var(--karte)) 0 10px,color-mix(in srgb,#f6c445 8%,var(--karte)) 10px 20px);padding:7px 10px;font-size:13px}
+.jp-band b{color:#9a6a00;margin-right:10px}
+.jp-band span{color:var(--grau);font-weight:600}
+.jp-dauer{display:flex;align-items:center;gap:8px;padding:4px 6px;font-weight:700;font-size:14px}
+.jp-dauer span{color:var(--hell);font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin-right:auto}
+.jp-dauer button{border:0;background:var(--flaeche);border-radius:8px;width:30px;height:30px;display:grid;place-items:center;cursor:pointer;color:var(--tinte)}
+
+.jp-abdeckung h3{margin:4px 0 10px;font-size:12px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.06em}
+.jp-ab-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;align-items:start}
+.jp-ab{background:var(--karte);border-radius:12px;box-shadow:var(--schatten);padding:10px 14px}
+.jp-ab summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none}
+.jp-ab summary::-webkit-details-marker{display:none}
+.jp-ab summary b{color:var(--f);font-size:14.5px;min-width:110px}
+.jp-balken{flex:1;height:8px;border-radius:4px;background:var(--flaeche);overflow:hidden}
+.jp-balken i{display:block;height:100%;background:var(--f);border-radius:4px}
+.jp-ab summary small{font-weight:800;color:var(--grau);font-size:12.5px;white-space:nowrap}
+.jp-ab-liste{display:flex;flex-direction:column;gap:2px;margin-top:8px;max-height:300px;overflow:auto;scrollbar-width:thin}
+.jp-ab-liste a{display:flex;flex-direction:column;text-decoration:none;color:inherit;padding:5px 6px;border-radius:7px}
+.jp-ab-liste a:hover{background:var(--flaeche)}
+.jp-ab-liste b{font-size:13px;font-weight:700}
+.jp-ab-liste small{font-size:11.5px;color:var(--grau)}
+.jp-hinweis{color:var(--hell);font-size:13px}
+.jp-quelle{font-size:11.5px;color:var(--hell)}
+html.gs-dunkel .jp-band b{color:#f4d98a}
+html.gs-dunkel .jp-frei{color:#f4c46b}
+
+.jp-mfach{display:none}
+@media (max-width:760px){
+  .jp-info{margin-left:0;width:100%;padding:0}.jp-tabelle{max-height:none}.jp-plus{opacity:1}
+  .jp-mfach{display:flex;height:auto;flex-wrap:wrap;align-self:flex-start}
+  .jp-mfach button{padding:7px 10px;font-size:13px}
+  .jp-mfach button.an{color:var(--f)}
+  .jp table{min-width:0;table-layout:auto}
+  .jp th:not(.jp-w):not(.jp-t):not(.zeige),.jp td.jp-z:not(.zeige){display:none}
+  .jp th.jp-w{width:92px}.jp th.jp-t{width:30%}
+}
+@media print{
+  @page{size:A4 landscape;margin:10mm}
+  body.jp-drucken #kopf,body.jp-drucken .jp-kopf .jp-feld,body.jp-drucken .jp-rund,body.jp-drucken .jp-abdeckung,body.jp-drucken .jp-plus,body.jp-drucken .zt-ebene{display:none!important}
+  body.jp-drucken .jp-tabelle{max-height:none;overflow:visible;box-shadow:none}
+  body.jp-drucken .jp th{position:static}
+  body.jp-drucken .jp table{min-width:0;font-size:9pt}
+  body.jp-drucken .jp tr{break-inside:avoid}
+}

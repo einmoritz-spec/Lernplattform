@@ -71,7 +71,9 @@ Neuer Reiter **Planung** in „Unterricht gestalten“ (Unterleiste: Klassenlebe
 - **Export** als Word (bearbeitbar, Verlaufsplan quer) und als PDF.
 - **Unterrichtsentwurf** fürs Praxissemester: eine eigene Vorlage erst bauen, wenn Moritz die Vorgaben der Uni Erfurt bzw. des Seminars liefert (Gliederung nicht raten).
 
-## Etappe 4 – Jahres- und Stoffverteilungsplan
+## Etappe 4 – Jahres- und Stoffverteilungsplan ✅ Grundversion (16. Dez. 2026)
+Umgesetzt in `js/jahr.js`, `css/jahr.css` (Reiter „Jahresplan“). Ferien und Feiertage aller 16 Länder 2024–2031 in `daten/kalender.json`, erzeugt mit `tools/kalender.py` aus den offenen Rohdaten der OpenHolidays API (github.com/openpotato/openholidaysapi.data, ODbL 1.0; Stichprobe Thüringen 2026/27 gegen die Ministeriumsangaben stimmt). Vor jedem neuen Schuljahr neu erzeugen. Wochenraster mit Ferienbändern, freien Tagen je Woche (Feiertage), Themen-Chips je Fach (Suche, Bereiche, Klasse zuerst; eigene Einträge), Dauer in Wochen, Ziehen in andere Wochen, Termine je Woche, Stundenplanungen der Woche, Lehrplan-Abdeckung (HE, TH, LSA; ohne Grundlagen/Leistungseinschätzung, nur aktuelle Fassung, LSA je Doppeljahrgang), Druck A4 quer. Am Handy ein Fach zur Zeit.
+
 - Schuljahr als Wochenraster. Ferien je Bundesland nur aus offizieller Quelle (Kultusministerien) und jährlich zu prüfen; vorher mit Moritz klären, ob das gewünscht ist oder er die Ferien selbst einträgt.
 - Lehrplanpunkte und Themen in Wochen ziehen. Im Lehrplan-Werkzeug zeigt dann ein Haken bzw. Fortschritt, was schon geplant oder behandelt ist.
 - Verknüpfung: Eine Woche öffnet ihre Stundenplanungen (Etappe 3).
