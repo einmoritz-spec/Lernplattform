@@ -399,20 +399,30 @@
   }
 
   /* ---------- Öffnen, Zeichnen, Bedienen ---------- */
-  function oeffne(e) {
+  /* opts.in = Container: eingebettet ins Tafeltool (js/klasse/aktiv.js). Die Ansicht ist auf den ganzen Bildschirm ausgelegt
+     und wird dort passend verkleinert, damit sie auch in einem Feld der Anordnung stimmt. */
+  function oeffne(e, opts = {}) {
     schliesse();
-    S.e = e; S.modi = modi(e); if (!S.modi.length) return;
+    S.e = e; S.modi = modi(e); S.ein = opts.in || null; if (!S.modi.length) return;
     S.reiter = Math.min(lsGet("reiter." + e.id, 0), S.modi.length - 1);
     const el = S.el = document.createElement("div");
-    el.className = `klt w-${e.wirkung}`;
-    el.innerHTML = `<div class="klt-oben"><span class="klt-titel">${esc(e.titel)}</span>
+    el.className = `klt w-${e.wirkung}${S.ein ? " eingebettet" : ""}`;
+    el.innerHTML = `<div class="klt-oben">${S.ein ? `<button class="klt-titel klt-wechsel" data-wechseln data-tip="Andere Aktivierung wählen">${esc(e.titel)}${ic('<path d="M7 10l5 5 5-5"/>')}</button>` : `<span class="klt-titel">${esc(e.titel)}</span>`}
         <nav class="klt-reiter">${S.modi.length > 1 ? S.modi.map(([n], i) => `<button data-reiter="${i}">${n}</button>`).join("") : ""}</nav>
         <button class="klt-k${S.ton ? " an" : ""}" data-ton data-tip="Vorlesen">${I.ton}</button>
-        <button class="klt-k" data-voll data-tip="Vollbild">${I.voll}</button><button class="klt-k" data-schliessen data-tip="Schließen (Esc)">${I.zu}</button></div>
+        ${S.ein ? "" : `<button class="klt-k" data-voll data-tip="Vollbild">${I.voll}</button><button class="klt-k" data-schliessen data-tip="Schließen (Esc)">${I.zu}</button>`}</div>
       <div class="klt-buehne"></div>
       <button class="klt-pfeil links" data-zurueck aria-label="Zurück">${I.links}</button><button class="klt-pfeil rechts" data-vor aria-label="Weiter">${I.rechts}</button>
       <div class="klt-unten"></div>`;
-    document.body.append(el); document.body.classList.add("klt-offen");
+    if (S.ein) {
+      S.ein.append(el);
+      const passen = () => { if (!S.el || !S.ein) return; const w = S.ein.clientWidth, h = S.ein.clientHeight; if (!w || !h) return;
+        const k = Math.min(w / innerWidth, h / innerHeight); // Zeichenfläche = Feld im Maßstab des Bildschirms: füllt das Feld ganz, Leisten sitzen an seinem Rand
+        el.style.width = w / k + "px"; el.style.height = h / k + "px"; el.style.transform = `translate(-50%,-50%) scale(${k})`;
+        const z = Math.min(1 / k, 1.9); $$(".klt-oben,.klt-unten,.klt-pfeil", el).forEach(x => x.style.zoom = z); }; // Bedienung bleibt lesbar, auch im kleinen Feld
+      S.beob = new ResizeObserver(passen); S.beob.observe(S.ein); S.passen = passen; passen();
+      el.addEventListener("click", ev => { if (ev.target.closest("[data-wechseln]")) opts.wechseln?.(); });
+    } else { document.body.append(el); document.body.classList.add("klt-offen"); }
     el.addEventListener("click", klick);
     el.addEventListener("pointermove", wach); wach();
     reiter(S.reiter);
@@ -429,6 +439,7 @@
     const nm = $("#kltName"); if (nm) { nm.oninput = () => lsSet("name", nm.value); nm.onkeydown = ev => { if (ev.key === "Enter" || ev.key === "Escape") { ev.preventDefault(); nm.blur(); } ev.stopPropagation(); }; }
   }
   function klick(ev) {
+    if (!S.el) return;
     const b = $(".klt-buehne", S.el);
     const r = ev.target.closest("[data-reiter]"); if (r) { reiter(+r.dataset.reiter); return; }
     if (ev.target.closest("[data-schliessen]")) { schliesse(); return; }
@@ -446,13 +457,20 @@
   function schliesse() {
     if (!S.el) return;
     S.aktiv?.stopp?.(); speechSynthesis?.cancel?.(); clearTimeout(S.ruheT);
-    if (document.fullscreenElement) document.exitFullscreen().catch(() => { });
+    if (!S.ein && document.fullscreenElement) document.exitFullscreen().catch(() => { });
+    S.beob?.disconnect(); S.beob = null; S.ein = null;
     S.el.remove(); S.el = null; document.body.classList.remove("klt-offen");
   }
   addEventListener("keydown", ev => {
     if (!S.el) return;
     if (ev.target.matches?.("input")) return;
     const b = $(".klt-buehne", S.el);
+    if (S.ein) {   // im Tafeltool: nur Leertaste/Enter, und nur wenn dieses Feld die Tasten hat (Pfeile, Ziffern, Esc gehören dem Tafeltool)
+      const fr = $(".klt-frage", S.el);
+      if (fr && (ev.key === "Enter" || ev.key === "Escape")) { ev.preventDefault(); ev.stopImmediatePropagation(); ev.key === "Enter" ? fr.ja() : fr.remove(); return; }
+      if ((ev.key === " " || ev.key === "Enter") && (!window.KL?.tastenFuer || KL.tastenFuer("aktiv"))) { ev.preventDefault(); ev.stopImmediatePropagation(); wach(); if (!S.aktiv.taste?.(" ", b)) S.aktiv.weiter?.(b, 1); }
+      return;
+    }
     wach();
     const fr = $(".klt-frage", S.el);
     if (fr) { ev.preventDefault(); ev.stopImmediatePropagation(); if (ev.key === "Enter") fr.ja(); else if (ev.key === "Escape") fr.remove(); return; }
@@ -463,8 +481,8 @@
     if (ev.key === "ArrowLeft") { ev.preventDefault(); S.aktiv.weiter?.(b, -1); return; }
     if (ev.key === " " || ev.key === "Enter") { ev.preventDefault(); if (!S.aktiv.taste?.(ev.key === "Enter" ? " " : ev.key, b)) S.aktiv.weiter?.(b, 1); }
   }, true);
-  addEventListener("resize", () => { if (!S.el) return; const f = $(".klt-folie", S.el); if (f) einpassen(f); const a = $(".klt-abc-text", S.el); if (a) einpassen(a, 24, 110); });
+  addEventListener("resize", () => { if (!S.el) return; S.passen?.(); const f = $(".klt-folie", S.el); if (f) einpassen(f); const a = $(".klt-abc-text", S.el); if (a) einpassen(a, 24, 110); });
 
   /* Bildkarten (Pferderennen) und Symbole auch außerhalb der Tafel nutzbar */
-  window.KLTafel = { oeffne, schliesse, offen: () => !!S.el };
+  window.KLTafel = { oeffne, schliesse, offen: () => !!S.el && !S.ein };
 })();
