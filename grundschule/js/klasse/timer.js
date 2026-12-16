@@ -78,11 +78,13 @@
     const z = zonen(), r = restMs(); return r <= z.rot ? "rot" : r <= z.gelb ? "gelb" : "";
   }
   function restMs() { return T.laeuft || T.fertig || T.rest !== T.dauer ? T.rest : T.dauer; }
-  /* Zeiger an der Kante der gefüllten Fläche: schlank, mit Gegengewicht; zum Einstellen ein Griff am Ende der eingestellten Zeit */
+  /* Zeiger: schlanker Strich von der Mitte bis an die Kante der Fläche (ohne Gegengewicht), bleibt innerhalb der Fläche,
+     damit er nie über die Striche ragt. Zum Einstellen wird das Ende der eingestellten Zeit zu einem schmalen Griff
+     (der Zeiger wird dort dicker) – keine Kugel. Ziehen geht ohnehin auf dem ganzen Zifferblatt. */
   function zeiger(grad, griffGrad = null) {
-    const [x, y] = ptK(R_FL - 1, grad), [gx, gy] = pt(-12, grad);
-    let s = grad == null ? "" : `<line x1="${f1(gx)}" y1="${f1(gy)}" x2="${f1(x)}" y2="${f1(y)}" class="kw-t-zeiger"/>`;
-    if (griffGrad != null) { const [hx, hy] = ptK(R_FL, griffGrad); s += `<circle cx="${f1(hx)}" cy="${f1(hy)}" r="6.5" class="kw-t-griff"/>`; }
+    let s = "";
+    if (grad != null) { const [x, y] = ptK(R_FL - 1, grad); s += `<line x1="${C}" y1="${C}" x2="${f1(x)}" y2="${f1(y)}" class="kw-t-zeiger"/>`; }
+    if (griffGrad != null) { const [ax, ay] = ptK(R_FL - 19, griffGrad), [bx, by] = ptK(R_FL - 4.5, griffGrad); s += `<line x1="${f1(ax)}" y1="${f1(ay)}" x2="${f1(bx)}" y2="${f1(by)}" class="kw-t-griff"/>`; }
     return s;
   }
   /* Bild „Danach“ in einem Kreis (Mitte des Zifferblatts bzw. neben dem Balken) */
@@ -123,7 +125,9 @@
       x = (gestartet ? voll : ziel) * BW; gx = endeX = ziel * BW;
     }
     const griff = ab && !T.laeuft && !T.fertig;
-    const zeigerB = T.fertig ? "" : `<line x1="${f1(x)}" y1="-6" x2="${f1(x)}" y2="${BH + 6}" class="kw-t-zeiger" style="stroke-width:3"/>` + (griff ? `<circle cx="${f1(gx)}" cy="${BH / 2}" r="11" class="kw-t-griff" style="stroke-width:3"/>` : "");
+    /* Zeiger bleibt im Balken (abgeschnitten an den runden Enden); Griff als schmaler senkrechter Steg an der eingestellten Zeit */
+    const gxS = Math.max(14, Math.min(BW - 14, gx));
+    const zeigerB = T.fertig ? "" : `<line clip-path="url(#kwTBClip)" x1="${f1(x)}" y1="0" x2="${f1(x)}" y2="${BH}" class="kw-t-zeiger" style="stroke-width:3.5"/>` + (griff ? `<line x1="${f1(gxS)}" y1="${BH / 2 - 22}" x2="${f1(gxS)}" y2="${BH / 2 + 22}" class="kw-t-griff" style="stroke-width:10"/>` : "");
     /* Skala: wie am Zifferblatt Zahlen alle L Minuten, feine Striche */
     const n = ab ? max : 60, L = ab ? [1, 2, 5, 10, 15, 30].find(l => n % l === 0 && n / l <= 12) : 10;
     const fein = ab ? [15, 30, 60, 120, 300].find(m => max * 60 / m <= 60) : 5, gesamt = ab ? max * 60 : 60;
@@ -162,7 +166,7 @@
       const gestartet = T.laeuft || T.rest !== T.dauer, zn = zone();
       zielGrad = ziel * 360 % 360;
       innen = teil(0, ziel, "kw-t-ziel") + teil(0, voll, "kw-t-rest" + (zn ? " " + zn : ""));
-      if (ziel < .999) { const [zx, zy] = ptK(R_FL, ziel * 360); innen += `<line x1="${C}" y1="${C}" x2="${f1(zx)}" y2="${f1(zy)}" class="kw-t-zielstrich"/>`; }
+      if (ziel < .999) { const [zx, zy] = ptK(R_FL - 1, ziel * 360); innen += `<line x1="${C}" y1="${C}" x2="${f1(zx)}" y2="${f1(zy)}" class="kw-t-zielstrich"/>`; }
       if (!T.fertig) innen += zeiger(bild && T.laeuft ? null : (gestartet ? voll : ziel) * 360, T.laeuft ? null : ziel * 360);
     } else {
       const s = (T.gelaufen / 1000) % 60;
@@ -171,7 +175,7 @@
     const zn = zone();
     const rahmen = EK ? `<path d="${squircle(117)}" class="kw-t-rand"/><path d="${squircle(113)}" class="kw-t-gesicht"/><path d="${squircle(R_FL)}" class="kw-t-spur"/>`
       : `<circle cx="${C}" cy="${C}" r="117" class="kw-t-rand"/><circle cx="${C}" cy="${C}" r="113" class="kw-t-gesicht"/><circle cx="${C}" cy="${C}" r="${R_FL}" class="kw-t-spur"/>`;
-    const mitte = bild ? bildKreis(C, C, 38 * (EK ? S_EK : 1), bild, "waehrend") : `<circle cx="${C}" cy="${C}" r="7" class="kw-t-kappe"/><circle cx="${C}" cy="${C}" r="2.2" class="kw-t-kappe-punkt"/>`;
+    const mitte = bild ? bildKreis(C, C, 38 * (EK ? S_EK : 1), bild, "waehrend") : `<circle cx="${C}" cy="${C}" r="5.4" class="kw-t-kappe"/><circle cx="${C}" cy="${C}" r="3.6" class="kw-t-kappe-punkt"/>`;
     return `<svg viewBox="0 0 240 240" class="${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zifferblatt">
       <defs>${DEFS}${EK ? `<clipPath id="kwTClip"><path d="${squircle(R_FL)}"/></clipPath>` : ""}</defs>
       ${rahmen}${innen}

@@ -188,14 +188,14 @@ body.kw-voll .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 104px),
 .kw-t-v1{stop-color:color-mix(in srgb,var(--tf) 78%,#fff);transition:stop-color .6s}.kw-t-v2{stop-color:var(--tf);transition:stop-color .6s}
 .kw-t-rest.gelb{fill:url(#kwTGelb)}
 .kw-t-rest.rot{fill:url(#kwTRot)}
-.kw-t-zeiger{stroke:color-mix(in srgb,var(--tf) 55%,#14181f);stroke-width:2.2;stroke-linecap:round}
-.zone-gelb .kw-t-zeiger,.zone-gelb .kw-t-kappe-punkt{stroke:#8a5f00;fill:#8a5f00}
-.zone-rot .kw-t-zeiger,.zone-rot .kw-t-kappe-punkt{stroke:#9b2a1d;fill:#9b2a1d}
+.kw-t-zeiger{stroke:color-mix(in srgb,var(--tf) 55%,#14181f);stroke-width:1.8;stroke-linecap:round}
+.zone-gelb .kw-t-zeiger,.zone-gelb .kw-t-kappe-punkt,.zone-gelb .kw-t-griff{stroke:#8a5f00;fill:#8a5f00}
+.zone-rot .kw-t-zeiger,.zone-rot .kw-t-kappe-punkt,.zone-rot .kw-t-griff{stroke:#9b2a1d;fill:#9b2a1d}
 .kw-timer.zone-gelb .kw-t-zahl{color:#c48a00}
 .kw-timer.zone-rot .kw-t-zahl{color:#d0392a}
 .kw-t-zahl{transition:color .5s}
-.kw-t-griff{fill:var(--karte);stroke:color-mix(in srgb,var(--tf) 55%,#14181f);stroke-width:2.2;filter:drop-shadow(0 1px 2.5px rgba(30,38,51,.28));cursor:grab}
-.kw-t-kappe{fill:url(#kwTKappe);filter:drop-shadow(0 1px 2px rgba(30,38,51,.35))}
+.kw-t-griff{stroke:color-mix(in srgb,var(--tf) 55%,#14181f);stroke-width:5;stroke-linecap:round;cursor:grab}
+.kw-t-kappe{fill:var(--karte)}
 .kw-t-k1{stop-color:#ffffff}.kw-t-k2{stop-color:#d9dde3}
 .kw-t-kappe-punkt{fill:color-mix(in srgb,var(--tf) 55%,#14181f)}
 .kw-t-striche line{stroke:var(--tinte);stroke-linecap:round}
