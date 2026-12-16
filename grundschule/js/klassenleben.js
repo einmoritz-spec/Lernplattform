@@ -30,7 +30,17 @@
   const minuten = e => `${esc(e.dauer)} Min.`;
   const hatTafel = e => !!(e.tafel || e.kinder?.length);
 
+  /* Sammel-Eintrag (sammlung: fach/thema): verweist auf die Spiele eines Themas – Kopf führt zum Abschnitt, jedes Bild öffnet das Spiel */
+  const sammlungLink = (e, spiel) => `#/thema/${e.sammlung}?${spiel ? "spiel=" + encodeURIComponent(spiel) : "abschnitt=exkursion"}`;
+  function sammelKarte(e) {
+    return `<div class="kl-sammlung">
+      <a class="kl-s-kopf" href="${sammlungLink(e)}"><h4>${esc(e.titel)}</h4><span class="kl-s-ziel" data-tip="Im Thema Lebensraum Wald öffnen">${IC.extern}</span></a>
+      <p>${esc(e.kurz)}</p>
+      <div class="kl-s-teile">${e.teile.map(t => `<a href="${sammlungLink(e, t.id)}" data-tip="${esc(t.titel)}"><img src="bilder/_v/sachunterricht/exkursion/${esc(t.id)}.webp" alt="" loading="lazy"><span>${esc(t.titel)}</span></a>`).join("")}</div>
+    </div>`;
+  }
   function karte(e, katId) {
+    if (e.sammlung) return sammelKarte(e);
     return `<a class="kl-k w-${e.wirkung}" href="#/gestalten/klassenleben/${katId}/${e.id}" data-eintrag="${e.id}">
       <div class="kl-k-kopf"><h4>${esc(e.titel)}</h4>${pegel(e)}</div>
       <p>${esc(e.kurz)}</p>
@@ -66,7 +76,7 @@
   function seite(ziel, kl, kat, eintragId) {
     ctx = { kl, kat, ziel };
     zeichnen();
-    if (eintragId) { const e = kl.eintraege.find(x => x.id === eintragId); if (e) detail(e, false); }
+    if (eintragId) { const e = kl.eintraege.find(x => x.id === eintragId); if (e?.sammlung) { location.replace(sammlungLink(e)); return; } if (e) detail(e, false); }
   }
   function zeichnen() {
     const { kl, kat, ziel } = ctx;

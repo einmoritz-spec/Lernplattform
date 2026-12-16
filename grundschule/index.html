@@ -58,6 +58,7 @@
 (()=>{const d=document.documentElement,l=document.querySelector("#haupt .lader");if(/^#\/arbeitsblatt/.test(location.hash)&&l){l.classList.add("voll");try{if(localStorage.getItem("gsp.dunkel")==="1")l.classList.add("dunkel")}catch{}if(screen.width<1280||matchMedia("(hover: none)").matches)document.querySelector('meta[name="viewport"]').content="width=device-width, initial-scale=1, viewport-fit=cover"}
 const q=matchMedia("(orientation: landscape)").matches,w=q?Math.max(screen.width,screen.height):Math.min(screen.width,screen.height);d.style.setProperty("--lz",Math.min(3.5,Math.max(1,d.clientWidth/(w||1))).toFixed(3))})()</script>
 <div class="overlay" id="zsDetail" hidden><div class="zs-detail" id="zsInhalt"></div></div>
+<div class="overlay" id="spielDetail" hidden><div class="zs-detail sp-detail" id="spielInhalt"></div></div>
 <div class="overlay" id="suche" hidden>
   <div class="such-box">
     <div class="such-feld"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="suchEingabe" type="search" placeholder="Thema, Begriff, Aufgabe …" autocomplete="off"></div>

@@ -31,9 +31,9 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/^pr-ls-/.test(id)) return "Lernsituation";
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
-const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards"];
+const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards"];
 const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
-  aufgaben: "Aufgaben", versuche: "Versuche", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards" };
+  aufgaben: "Aufgaben", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards" };
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -325,6 +325,9 @@ async function zeigeThema(fach, id) {
   }
   aufgabenBinden(t, key);
   vorschlaegeZeigen(t, key);
+  { const q = new URLSearchParams(location.hash.split("?")[1] || ""), sp = q.get("spiel"), ab = q.get("abschnitt");
+    const k = sp && $(`.spiel-raster > .spiel[data-spiel="${CSS.escape(sp)}"]`), ziel = k || (ab && $(`#a-${CSS.escape(ab)}`));
+    if (ziel) setTimeout(() => { ziel.scrollIntoView({ block: k ? "center" : "start" }); if (k) spielAuf(k); }, 60); }
   const quellen = () => themaQuellen(t, id, abschnitte, aufgaben, [...lpRefs, ...kmkRefs, ...prRefs]);
   if (!quellen().length) $("#quellenKnopf").parentNode.remove();
   else $("#quellenKnopf").onclick = () => quellenAuf(t.titel, quellen());
@@ -384,7 +387,30 @@ async function zeigeThema(fach, id) {
 }
 
 /* Passende Arbeitsblatt-Bausteine zum Thema: Vorschau, neu würfeln, aufs Blatt legen */
-const BLATT_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "stufen", "bausteine-designer", "layout", "vorschlaege"];
+const BLATT_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "waldsymbole", "bausteine-wald", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "stufen", "bausteine-designer", "layout", "vorschlaege"];
+/* ---------- Exkursion: Spielkarten (Abschnitt „Exkursion“) öffnen als Pop-up; Knöpfe legen Bausteine aufs Arbeitsblatt ---------- */
+let spielAkt = null;
+function spielAuf(karte) {
+  const box = $("#spielInhalt"); spielAkt = karte;
+  box.innerHTML = karte.querySelector("template").innerHTML;
+  $("#spielDetail").hidden = false; box.scrollTop = 0;
+}
+function spielBlaettern(r) {
+  if (!spielAkt) return;
+  const alle = $$(".spiel", spielAkt.closest(".spiel-raster")), i = alle.indexOf(spielAkt);
+  const n = alle[(i + r + alle.length) % alle.length]; if (n) spielAuf(n);
+}
+document.addEventListener("click", async e => {
+  const k = e.target.closest?.(".spiel-raster > .spiel"); if (k) { spielAuf(k); return; }
+  const b = e.target.closest?.("#spielInhalt .sp-blatt"); if (!b) return;
+  if (b.classList.contains("an")) { location.hash = "#/arbeitsblatt"; return; }
+  try { await blattKern(); } catch (err) { console.error(err); return; }
+  const v = JSON.parse(b.dataset.baustein), doc = ABSpeicher.aktuell(), neu = AB.vorschlagBaustein(v);
+  if (!doc.bs.some(x => x.typ !== "umbruch")) { const bl = AB.B[neu.typ]?.blatt?.(neu); if (bl) Object.assign(doc.s, bl); }
+  doc.bs.push({ ...neu, id: AB.uid() }); ABSpeicher.speichere(doc); zaehler();
+  b.classList.add("an"); b.innerHTML = ICON.haken + "Auf dem Arbeitsblatt – öffnen";
+});
+
 async function blattKern() { await skripteLaden(BLATT_SKRIPTE); await ABSpeicher.init(); await AB.schriftenLaden(); }
 const WUERFEL_IC = '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.5"/><g style="fill:currentColor;stroke:none"><circle cx="9" cy="9" r="1.4"/><circle cx="15" cy="9" r="1.4"/><circle cx="9" cy="15" r="1.4"/><circle cx="15" cy="15" r="1.4"/></g></svg>';
 const blattTitel = t => { const d = ABSpeicher.aktuell(); if (d && t?.titel && d.name === "Arbeitsblatt" && (d.s?.titel || "Arbeitsblatt") === "Arbeitsblatt") { d.name = t.titel; d.s.titel = t.titel; } };
@@ -957,7 +983,7 @@ const blattApi = {
     return out;
   },
 };
-const EDITOR_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "woerter/gwb", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "stufen", "bausteine-designer", "layout", "vorschlaege", "sammlungen", "wuerfelbau-ed", "zeilen-editor", "plan-vollbild", "editor"];
+const EDITOR_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "waldsymbole", "bausteine-wald", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "woerter/gwb", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "stufen", "bausteine-designer", "layout", "vorschlaege", "sammlungen", "wuerfelbau-ed", "zeilen-editor", "plan-vollbild", "editor"];
 async function zeigeBlatt(teil) {
   if (!window.ABEditor) { kopf(""); unterleiste(""); if (blattMobil()) setzeViewport(VP_BLATT_MOBIL); }
   const lader = window.ABEditor ? null : zeigeLader("Arbeitsblatt wird geladen …", haupt(), { voll: true, dunkel: blattDunkel() });
@@ -1054,7 +1080,7 @@ function suchen(q) {
   if (w.length && Z.kl?.eintraege?.length) {   // Klassenleben: Spiele, Rituale, Bewegungspausen …
     const klErg = [];
     for (const e of Z.kl.eintraege) {
-      const ti = norm(e.titel), tx = norm(e.kurz + " " + e.unter + " " + (e.kinder || []).join(" "));
+      const ti = norm(e.titel), tx = norm(e.kurz + " " + e.unter + " " + (e.kinder || []).join(" ") + " " + (e.teile || []).map(t => t.titel).join(" "));
       let s = 0, ok = true;
       for (const x of w) { if (ti.includes(x)) s += 5; else if (tx.includes(x)) s += 1; else { ok = false; break; } }
       if (ok) klErg.push({ e, s });
@@ -1062,7 +1088,7 @@ function suchen(q) {
     klErg.sort((a, b) => b.s - a.s);
     if (klErg.length) box.insertAdjacentHTML(klErg[0].s >= 5 * w.length ? "afterbegin" : "beforeend", `<div class="such-tr">Klassenleben</div>` + klErg.slice(0, 8).map(({ e }) => {
       const k = Z.kl.kategorien.find(x => x.id === e.kategorie);
-      return `<a href="#/gestalten/klassenleben/${e.kategorie}/${e.id}" class="lp-tr"><span class="f" style="background:${k?.farbe || "var(--zs-fm)"}"></span><span><b>${esc(e.titel)}</b><small>${esc(k?.name || "")} · ${esc(e.unter)} · ${esc(e.kurz)}</small></span></a>`;
+      return `<a href="${e.sammlung ? `#/thema/${e.sammlung}?abschnitt=exkursion` : `#/gestalten/klassenleben/${e.kategorie}/${e.id}`}" class="lp-tr"><span class="f" style="background:${k?.farbe || "var(--zs-fm)"}"></span><span><b>${esc(e.titel)}</b><small>${esc(k?.name || "")} · ${esc(e.unter)} · ${esc(e.kurz)}</small></span></a>`;
     }).join(""));
     $$("a", box).forEach((a, i) => a.classList.toggle("sel", i === 0));
   }
@@ -1548,6 +1574,7 @@ function binden() {
     const offen = $$(".overlay").filter(o => !o.hidden).pop();
     if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } location.hash = eltern(); return; }
     if (offen?.id === "zsDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); zsBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
+    if (offen?.id === "spielDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); spielBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen || e.target.matches("input, textarea, select") || e.target.isContentEditable || e.altKey || e.metaKey) return;
     if (e.ctrlKey && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
       e.preventDefault(); const as = $$("#reiter a"), i = as.findIndex(a => a.classList.contains("aktiv"));

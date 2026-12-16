@@ -2292,3 +2292,21 @@ button.pv-kz.eigen:hover{background:var(--flaeche);color:var(--akzent)}
 .pv.schmal .pv-fuer i{display:none}
 .pv.schmal .pv-fuer.leer span{display:none}
 .pv.schmal .pv-fuer.leer{padding:0 6px}
+/* Wald-Bausteine: Auswahl mit Symbolen (Motive, Sinne) und Farben */
+.ab-wsym-gr{margin:2px 0 8px}.ab-wsym-gr>small{display:block;font-size:11px;color:var(--grau,#8a939d);margin:0 0 4px}
+.ab-wsym-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:5px}
+.ab-wsym{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 2px 4px;border:1px solid var(--linie);border-radius:9px;background:var(--karte);font-size:10.5px;line-height:1.15;color:inherit;opacity:.55;filter:grayscale(.85);transition:opacity .12s,filter .12s,border-color .12s}
+.ab-wsym svg{width:30px;height:30px}.ab-wsym span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ab-wsym.an{opacity:1;filter:none;border-color:var(--akzent);box-shadow:inset 0 0 0 1px var(--akzent)}
+.ab-wsym:hover{opacity:1}
+.ab-wsym-hw{display:block;font-size:11px;color:var(--grau,#8a939d);margin-top:2px}
+.ab-wfarben{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.ab-wfarben button{display:flex;align-items:center;gap:6px;padding:5px 7px;border:1px solid var(--linie);border-radius:9px;background:var(--karte);font-size:12px;color:inherit;opacity:.6}
+.ab-wfarben button.an{opacity:1;border-color:var(--akzent);box-shadow:inset 0 0 0 1px var(--akzent)}
+.ab-wfarben i{width:14px;height:14px;border-radius:50%;border:1px solid #2f3a46;flex:none}
+.ab-wspiele{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.ab-wspiele button{position:relative;display:flex;flex-direction:column;gap:3px;padding:4px;border:1px solid var(--linie);border-radius:10px;background:var(--karte);font-size:11.5px;line-height:1.2;color:inherit;opacity:.55;text-align:left}
+.ab-wspiele button.an{opacity:1;border-color:var(--akzent);box-shadow:inset 0 0 0 1px var(--akzent)}
+.ab-wspiele img{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:7px;display:block}
+.ab-wspiele span{padding:0 3px 2px}
+.ab-wspiele b{position:absolute;top:7px;left:7px;min-width:18px;height:18px;border-radius:9px;background:var(--akzent);color:#fff;font-size:11px;display:grid;place-items:center}

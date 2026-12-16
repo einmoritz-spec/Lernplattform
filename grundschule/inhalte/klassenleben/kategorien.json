@@ -5,7 +5,7 @@
     {"id": "tagesrituale", "name": "Tagesrituale", "farbe": "#7c4ee0", "unter": ["Morgenkreis", "Tagesplan", "Klassendienste", "Geburtstage", "Erzählkreis"]},
     {"id": "ruhe", "name": "Ruhe und Aufmerksamkeit", "farbe": "#2d6cdf", "unter": ["Ruhezeichen", "Stilleübungen", "Konzentrationsspiele", "Übergänge", "Lautstärke"]},
     {"id": "bewegung", "name": "Bewegung und Entspannung", "farbe": "#1f8fbf", "unter": ["Aktivierung", "Bewegungspausen", "Atem- und Entspannungsübungen", "Fantasiereisen", "Fingerspiele"]},
-    {"id": "spiele", "name": "Spiele", "farbe": "#d9533b", "unter": ["Kennenlernspiele", "Lernspiele Mathematik", "Lernspiele Deutsch", "Kooperationsspiele", "Bewegungsspiele", "Kurzspiele"]},
+    {"id": "spiele", "name": "Spiele", "farbe": "#d9533b", "unter": ["Kennenlernspiele", "Lernspiele Mathematik", "Lernspiele Deutsch", "Kooperationsspiele", "Bewegungsspiele", "Kurzspiele", "Draußen und Natur"]},
     {"id": "gruppen", "name": "Gruppen bilden", "farbe": "#a0742c", "unter": ["Partner finden", "Gruppen losen", "Feste Teams"]},
     {"id": "kooperativ", "name": "Kooperative Lernformen", "farbe": "#23935a", "unter": ["Think-Pair-Share", "Kugellager", "Gruppenpuzzle", "Lerntempoduett", "Galeriegang", "Placemat"]},
     {"id": "abschluss", "name": "Stundenabschluss und Feedback", "farbe": "#e0761a", "unter": ["Blitzlicht", "Daumenprobe", "Zielscheibe", "Exit-Ticket", "Lerntagebuch"]},

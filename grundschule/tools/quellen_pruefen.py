@@ -19,7 +19,7 @@ for b in lit.values():
     a = b.get("apa")
     if not a:
         fehler.append(f"literatur.json {b['id']}: Feld „apa“ fehlt"); continue
-    if not (a.get("org") or a.get("autoren")):
+    if not (a.get("org") or a.get("autoren") or a.get("ohneAutor")):   # ohneAutor: Titel rückt nach vorn (Seminar-Handouts)
         fehler.append(f"literatur.json {b['id']}: apa braucht „autoren“ (z. B. [\"Nachname, V.\"]) oder „org“")
     for n in a.get("autoren", []):
         if not re.match(r"^[^,]+, [A-ZÄÖÜ]", n):

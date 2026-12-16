@@ -77,10 +77,16 @@
     }
     const t = titel(a.titel || b.titel);
     const klammer = [a.auflage, a.zusatz, a.mithrsg ? `${a.mithrsg}, Hrsg.` : ""].filter(Boolean).join("; ");
+    const verlag = a.verlag && a.verlag !== a.org ? a.verlag : "";
+    /* ohne Urheber (z. B. Seminar-Handouts): Titel rückt an die Stelle des Autors */
+    if (a.ohneAutor) {
+      const kopf = zusammen([kursiv(t), klammer ? ` [${klammer}].` : "."]), r = [jahr(a.jahr ?? b.jahr)];
+      if (verlag) r.push(" " + punkt(verlag));
+      return eintrag(kopf, r, a.url || "");
+    }
     const rest = [jahr(a.jahr ?? b.jahr), " ", kursiv(t)];
     if (klammer) rest.push(` (${klammer})`);
     rest.push(".");
-    const verlag = a.verlag && a.verlag !== a.org ? a.verlag : "";
     if (verlag) rest.push(" " + punkt(verlag));
     return eintrag(wer, rest, a.url || "");
   }

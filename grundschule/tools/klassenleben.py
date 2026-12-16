@@ -29,7 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 QUELLE = ROOT / "inhalte" / "klassenleben"
 ZIEL = ROOT / "daten" / "klassenleben.json"
-FELDER = {"unter", "auch", "kurz", "dauer", "klassen", "sozialform", "bewegung", "platz", "material", "wirkung", "quelle", "tafel", "link"}
+FELDER = {"sammlung", "unter", "auch", "kurz", "dauer", "klassen", "sozialform", "bewegung", "platz", "material", "wirkung", "quelle", "tafel", "link"}
 WERTE = {"bewegung": {"ruhig", "mittel", "viel"}, "platz": {"wenig", "mittel", "viel"},
          "wirkung": {"aktivierend", "konzentrierend", "beruhigend"}}
 SONDER = {"Für die Kinder": "kinder", "ABC": "abc", "Geändert": "geaendert"}
@@ -82,6 +82,14 @@ def lies(datei, kat, kategorien, fehler):
 
     def schliessen():
         if not e: return
+        if e.get("sammlung"):   # Sammel-Eintrag: nur Verweis aufs Thema und die Liste der Spiele
+            e.pop("_abschnitte", None)
+            for f in ("unter", "kurz"):
+                if not e.get(f): fehler.append(f"{e['id']}: Feld „{f}“ fehlt")
+            if e.get("unter") and e["unter"] not in unter_ok[kat]: fehler.append(f"{e['id']}: Unterbereich „{e['unter']}“ fehlt in {kat}")
+            if not e.get("teile"): fehler.append(f"{e['id']}: Sammlung ohne Einträge")
+            e.update({"dmin": 0, "dmax": 0, "ohneMaterial": False, "auch": e.get("auch", [])})
+            eintraege.append(e); return
         for a in e.pop("_abschnitte"):
             name, zeilen = a
             while zeilen and not zeilen[-1].strip(): zeilen.pop()
@@ -130,6 +138,8 @@ def lies(datei, kat, kategorien, fehler):
                 elif k == "link":
                     url, _, txt = v.partition("|"); e[k] = {"url": url.strip(), "text": txt.strip() or url.strip()}
                 else: e[k] = v
+            elif e.get("sammlung") and re.match(r"-\s+[a-z0-9-]+\s*\|", z):
+                sid, _, titel = z[1:].strip().partition("|"); e.setdefault("teile", []).append({"id": sid.strip(), "titel": titel.strip()})
             elif z.strip(): fehler.append(f"{e['id']}: Zeile nicht erkannt: {z}")
         else:
             abschnitt[1].append(z)

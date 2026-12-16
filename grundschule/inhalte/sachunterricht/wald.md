@@ -469,9 +469,192 @@ Ein Stück Waldboden (mit Moos) und ein Stück festgetretene Erde in je einen Tr
 ### Waldboden untersuchen
 Eine Handvoll Laubstreu und Humus aus dem Wald auf einem weißen Tuch ausbreiten, mit Lupe Tiere (Asseln, Springschwänze, Regenwürmer) entdecken und danach zurückbringen.
 
+## Exkursion
+Spiele für den Waldtag, jedes für etwa 10 Minuten [[wts 1]]. Jede Karte öffnet die Anleitung für die Lehrkraft; die Kinder-Anleitungen (ganz-, halb- oder viertelseitig zum Ausschneiden), die Bingo-Karten und die Aktionskarten kommen über die Knöpfe direkt aufs Arbeitsblatt.
+
+:::spiel naturentdecker | Wir werden Naturentdecker [[hne 1–2]]
+bild: sachunterricht/exkursion/naturentdecker.webp
+kurz: Aus Sinnes-Tüten Aufträge ziehen und den Wald mit verschiedenen Sinnen entdecken.
+dauer: ca. 10 Min.
+gruppe: allein oder zu zweit
+material: Papiertüten, Aktionskarten
+blatt: Kinder-Anleitung | waldspiel | {"spiel": "naturentdecker", "groesse": "halb"}
+blatt: Aktionskarten | sinneskarten | {"art": "karten"}
+blatt: Schilder für die Tüten | sinneskarten | {"art": "schilder"}
+### Ziel
+Den Lebensraum Wald mit verschiedenen Sinnen spielerisch entdecken. [[hne 1]]
+### Vorbereitung
+- Papiertüten mit je einem Symbol: Auge (Sehen), Ohr (Hören), Nase (Riechen), Hand (Tasten), Stern (Zusatzaufgaben, aufwendigere Aufträge). [[hne 2]]
+- In jede Tüte die Aktionskarten des Sinns legen. Die Aufträge der Karten folgen dem Handout, sprachlich vereinheitlicht und um Sicherheitshinweise ergänzt (z. B. „Finde etwas Rotes. Pflücke es nicht und iss es nicht.“). [[hne 2]]
+- Den Kindern sagen, dass es mehr als die klassischen fünf Sinne gibt. [[hne 1]] Dafür gibt es die zusätzliche Tüte „Körper“ mit Aufträgen zum Gleichgewichts- und Temperatursinn. [[ohne Beleg]]
+### Ablauf
+1. Die Lehrkraft bringt die vorbereiteten Tüten mit.
+2. Jedes Kind zieht einen Zettel aus einer beliebigen Tüte.
+3. Je nach Tüte erfüllt es den Auftrag mit dem entsprechenden Sinn.
+4. Die Kinder bekommen eine Zeitangabe und bewegen sich in dieser Zeit aufmerksam im Wald. [[hne 1]]
+### Auswertung
+- Welchen Auftrag hattest du? Was ist dein Ergebnis?
+- Welche Erfahrungen hast du dabei gemacht? Wie hast du dich beim Entdecken gefühlt? [[hne 1]]
+### Varianten
+- Nur einzelne Tüten ausgeben (z. B. nur Hören und Riechen) oder die Tüte „Körper“ ergänzen. [[ohne Beleg]]
+### Achtung
+> Nichts probieren oder in den Mund nehmen; Tiere nur anschauen. Zum Riechen und Ertasten nur Dinge weitergeben, die die Lehrkraft freigegeben hat – keine Pilze, keine unbekannten Pflanzen, nichts Stacheliges. Den Geschmackssinn lässt das Spiel bewusst aus. [[ohne Beleg]]
+### Fördert
+Wahrnehmung mit verschiedenen Sinnen (Hören, Sehen, Tasten, Riechen), Aufmerksamkeit für Naturphänomene, Wertschätzung und respektvollen Umgang mit der Natur, Rücksichtnahme und Regeln, Kenntnis von Pflanzen, Tieren und Lebensräumen, Selbstständigkeit und Mut, Neues auszuprobieren, Motorik (Gleichgewicht auf unebenem Boden, Geschicklichkeit beim Sammeln), soziale, kognitive und sprachliche Fähigkeiten (Beobachtungen beschreiben, Erlebnisse erzählen). [[hne 1]]
+:::
+
+:::spiel bingo | Wald-Bingo [[hwb 1–2]]
+bild: sachunterricht/exkursion/bingo.webp
+kurz: Mit der Bingo-Karte durch den Wald: Wer zuerst eine Reihe gefunden hat, ruft „Bingo!“.
+dauer: ca. 10 Min.
+gruppe: allein oder im Team
+material: Bingo-Karte, Stift
+blatt: Kinder-Anleitung | waldspiel | {"spiel": "bingo", "groesse": "halb"}
+blatt: Bingo-Karten | waldbingo | {"karten": 2, "n": 4}
+### Ziel
+Die Kinder finden verschiedene Elemente des Waldes und kennzeichnen sie auf der Bingo-Karte. [[hwb 2]]
+### Vorbereitung
+- Bingo-Karten drucken und ausschneiden, Stifte mitnehmen. [[hwb 2]]
+- Im Arbeitsblatt-Baustein „Wald-Bingo“ zieht jede Karte ihre Motive in eigener Reihenfolge; mehr Motive als Felder wählen, damit die Karten verschieden sind. [[ohne Beleg]]
+### Ablauf
+1. Die Kinder gehen durch den Wald und suchen die Dinge auf ihrer Karte.
+2. Gefundenes wird auf der Karte angekreuzt.
+3. Ist eine Reihe voll – waagerecht, senkrecht oder diagonal –, rufen sie „Bingo!“. [[hwb 2]]
+### Auswertung
+- Über das Gefundene ins Gespräch kommen: Was hast du gefunden? Wie sieht das aus? [[hwb 2]]
+### Varianten
+- Allein oder im Team spielen.
+- Einen Zeitrahmen vorgeben.
+- Anzahl der Symbole verändern (3 × 3, 4 × 4, 5 × 5).
+- Symbole passend zur Thematik verändern. [[hwb 2]]
+### Achtung
+> Gefundene Tiere und Pflanzen werden nur angekreuzt, nicht gepflückt oder eingesammelt. Das Feld „Müll“ heißt: zeigen statt anfassen – Glasscherben oder Spritzen kann es auch im Wald geben. [[ohne Beleg]]
+:::
+
+:::spiel memory | Wald-Memory [[hmy 1–3]]
+bild: sachunterricht/exkursion/memory.webp
+kurz: Was lag unter dem Tuch? Kurz einprägen, dann dieselben Dinge im Wald wiederfinden.
+dauer: ca. 10 Min.
+gruppe: ganze Gruppe
+material: Tuch, ca. 10 Naturgegenstände
+blatt: Kinder-Anleitung | waldspiel | {"spiel": "memory", "groesse": "halb"}
+### Ziel
+Die Kinder schärfen ihre Wahrnehmung und lernen typische Naturmaterialien ihrer Umgebung kennen. Das Spiel zeigt, wie aufmerksam man seine Umgebung beobachten kann. [[hmy 1]]
+### Vorbereitung
+- Die Spielleitung sammelt etwa zehn verschiedene, ungefährliche Gegenstände aus der Umgebung und legt sie unter ein Tuch oder eine Decke, z. B. Fichten- oder Kiefernzapfen, Eichel, Buchecker, kleiner Ast, leeres Schneckenhaus, Moosstück, Stein, Rindenstück, Feder, Ahornsamen („Propeller“). [[hmy 1]]
+- Fachlich richtiggestellt: Das Handout nennt „Tannenzapfen“. Tannenzapfen stehen aufrecht am Zweig und zerfallen dort; am Boden liegen fast immer Fichten- oder Kiefernzapfen. [[wf 42–43]]
+### Ablauf
+1. Beobachtungsphase (ca. 15 Sekunden): Das Tuch wird entfernt, die Kinder betrachten die Gegenstände aufmerksam. Danach wird wieder abgedeckt.
+2. Suchphase (ca. 5 Minuten): „Findet möglichst viele der Gegenstände in der Umgebung wieder.“ Die Kinder suchen ähnliche Materialien und sammeln sie.
+3. Auswertung (ca. 3 Minuten): gemeinsam vergleichen. [[hmy 2]]
+### Auswertung
+- Welche Gegenstände wurden gefunden?
+- Was war leicht oder schwer zu erkennen?
+- Welche Details (Form, Farbe, Struktur) haben geholfen?
+- Was zeigt uns das über unsere Wahrnehmung der Natur? [[hmy 2]]
+### Achtung
+> Nur ungefährliche und erlaubte Fundstücke verwenden. [[hmy 1]] Federn und Schneckenhäuser nur zeigen und danach wieder hinlegen: Federn heimischer Wildvögel darf man nach dem Bundesnaturschutzgesetz grundsätzlich nicht mitnehmen, und die Weinbergschnecke ist besonders geschützt; leere Häuser vorher prüfen, ob nicht doch etwas darin wohnt. [[ohne Beleg]]
+### Fördert
+Genaues Beobachten, Konzentration und Merkfähigkeit, bewusste Wahrnehmung der Umwelt, Interesse am Lebensraum Wald. [[hmy 3]]
+:::
+
+:::spiel schatzkiste | Naturschatzkiste [[hns 1–2]]
+bild: sachunterricht/exkursion/schatzkiste.webp
+kurz: Im farbigen Eierkarton Wald-Schätze sammeln – jede Farbe bekommt ihr Fundstück.
+dauer: ca. 10 Min.
+gruppe: Kleingruppen
+material: Eierkarton mit 10 farbigen Feldern
+blatt: Kinder-Anleitung | waldspiel | {"spiel": "schatzkiste", "groesse": "halb", "inhalt": "eins"}
+### Ziel
+Die Kinder suchen in einem kleinen Radius kleine Wald-Schätze, die die Farben ihres Eierkartons haben, und legen sie in das passende Fach. [[hns 1]]
+### Vorbereitung
+- Eierkarton mit 10 Feldern; die einzelnen Felder in 10 verschiedenen Farben markieren. [[hns 2]]
+- Gut findbare Farben: Dunkelgrün, Hellgrün, Gelb, Orange, Rot, Hellbraun, Dunkelbraun, Grau, Schwarz, Weiß; Rosa und Lila eher im Frühling und Sommer. [[ohne Beleg]]
+### Ablauf
+1. In kleinen Gruppen bekommt jede Gruppe eine bunte Eierpackung.
+2. Die Kinder suchen im kleinen Radius nach kleinen Wald-Schätzen (keine Lebewesen) in diesen Farben und legen sie in ihre Packung.
+3. Die Gegenstände werden ausgewertet. [[hns 1–2]]
+### Auswertung
+- Bezug zum Thema Wald herstellen, z. B. auf Pflanzen der Strauchschicht eingehen, Früchte untersuchen oder verschiedene Blätter unterschiedlicher Baumarten vergleichen. [[hns 2]]
+### Achtung
+> Weil der Schutz der Natur oberste Priorität hat, wird nur unter den bereits am Boden liegenden Fundstücken gesucht; die Kinder bewegen sich achtsam und begegnen Pflanzen, Tieren und ihren Lebensräumen mit Respekt. [[hns 1]]
+:::
+
+:::spiel alphabet | Waldalphabet [[hwa 1]]
+bild: sachunterricht/exkursion/alphabet.webp
+kurz: Den Gruppennamen aus Fundstücken legen – R wie Rinde, E wie Eichel, H wie Holz.
+dauer: ca. 10 Min.
+gruppe: 2–5 Kinder
+material: kein Material
+blatt: Kinder-Anleitung | waldspiel | {"spiel": "alphabet", "groesse": "halb"}
+### Ziel
+Die Kinder nehmen den Wald und ihre Umgebung achtsam wahr. [[hwa 1]]
+### Vorbereitung
+- Kleingruppen (2–5 Personen) bilden; jede Gruppe wählt einen Gruppennamen (z. B. REH).
+- Gegebenenfalls einen Suchbereich festlegen. [[hwa 1]]
+### Ablauf
+1. Die Gruppen sammeln Gegenstände zu den Anfangsbuchstaben ihres Namens, z. B. **R**inde, **E**ichel, **H**olz.
+2. Sie legen den Namen mit den Fundstücken.
+3. Die anderen Gruppen erraten den Namen. [[hwa 1]]
+### Einsatz
+- Kennenlernspiel, Einstieg in das Thema „Wald“, Bewegungs- und Aktivierungsspiel oder Abschluss einer Waldexkursion; auch in einer anderen Umgebung möglich. [[hwa 1]]
+### Achtung
+> Nur sammeln, was am Boden liegt, und die Fundstücke nach dem Raten wieder zurücklegen. [[ohne Beleg]]
+### Fördert
+Naturbeobachtung (bewusst auf Pflanzen, Materialien und Besonderheiten des Waldes achten), Kooperation, Kreativität und Umweltbildung (bewusster, wertschätzender Umgang mit Naturmaterialien). [[hwa 1]]
+:::
+
+:::spiel barfuss | Barfußpfad [[hbp 1]]
+bild: sachunterricht/exkursion/barfuss.webp
+kurz: Gemeinsam einen Pfad aus Naturmaterial legen und barfuß erfühlen.
+dauer: ca. 10 Min.
+gruppe: ganze Gruppe
+material: Naturmaterial vom Boden
+blatt: Kinder-Anleitung | waldspiel | {"spiel": "barfuss", "groesse": "halb"}
+### Vorbereitung
+- Die Kinder sammeln in kurzer Zeit so viele unterschiedliche Materialien wie möglich, z. B. Rinde, Steine, Blätter oder Nadeln. Daraus wird ein Pfad gelegt. [[hbp 1]]
+### Ablauf
+1. Die Kinder laufen den Pfad barfuß ab. [[hbp 1]] Wer nicht barfuß gehen kann oder möchte (Kälte, Verletzung, Unsicherheit), geht in Socken oder Schuhen mit – barfuß bleibt das Ziel. [[ohne Beleg]]
+2. Wichtig: Sie lassen sich Zeit, damit sie die verschiedenen Materialien genau fühlen können. [[hbp 1]]
+### Auswertung
+- Welches Material hat sich am besten angefühlt?
+- Wie hast du dich gefühlt, während du über die Materialien gelaufen bist? [[hbp 1]]
+### Warum barfuß?
+Barfußgehen stärkt die Fußmuskulatur. [[hbp 1]] Eine Studie mit über 1000 Kindern und Jugendlichen aus Deutschland und Südafrika fand: Wer im Alltag oft barfuß läuft, schneidet bei Gleichgewicht und Weitsprung besser ab – am deutlichsten bei den 6- bis 10-Jährigen. [[zech 1]] Die Aussagen des Handouts, Barfußlaufen stärke über die Temperaturregulierung das Immunsystem und beuge Fuß- und Nagelpilz vor, sind nicht belegt und stehen deshalb nicht auf den Karten.
+### Achtung
+> Den Untergrund vorher auf Scherben, Dornen und spitze Äste absuchen; nach dem Waldtag den Körper auf Zecken absuchen. [[ohne Beleg]]
+:::
+
+### Exkursion planen [[exr 1–4]]
+Eine Exkursion ist das „Herauslaufen“ aus der Schule, um am Original in seiner unmittelbaren Realität zu lernen. Sie ermöglicht die Begegnung mit dem Original in seiner natürlichen Umgebung, ist motivierend und oft abenteuerlich und fordert Arbeitsweisen wie Betrachten, Beobachten, Vergleichen, Bestimmen, Sammeln und Ordnen – entdeckendes und forschendes Lernen. Der Gegenstand wird vor Ort nicht in seiner vollen Komplexität erschlossen: Dazu braucht es eine sorgfältige Vor- und Nachbereitung mit ergänzenden Medien.
+
+Bei der Planung bedenken:
+- **Zielort und Gegenstände:** ein oder mehrere Ziele, Reihenfolge, wer orts- und sachkundig ist.
+- **Standort und Wege:** Transfermittel, Dauer, Kosten; was zu Fuß zu bewältigen ist.
+- **Themen, Ziele, Aufgaben:** welche Aufgaben, wer sie durchführt, wie sie ausgewertet werden.
+- **Ablauf und Zeit:** Reihenfolge, Vorrang, tatsächlich verfügbare Zeit; Ersatztermin bei schlechtem Wetter.
+- **Teilnehmende und Betreuung:** Kinder, Lehrkräfte, Eltern; welche Betreuung nötig ist.
+- **Verantwortung:** wer veranstaltet, welche gesetzlichen Regelungen gelten, wie die Versicherung geregelt ist.
+- **Kosten:** Fahrt, Verpflegung, Eintritte; mögliche Zuschüsse.
+
+Literatur: Klein, M. (2010). *Exkursionsdidaktik. Eine Arbeitshilfe für Lehrer, Studenten und Dozenten* (2. Aufl.). Schneider Verlag Hohengehren.
+
+### Packliste [[wts 1]]
+- feste Schuhe und dem Wetter angemessene Kleidung
+- gegebenenfalls eine Sitzunterlage
+- Frühstück und Trinkflasche
+- Stifte und Material für die Spiele, Fahrkarte für Bus oder Bahn
+
+### Regeln für alle Spiele
+- Nur sammeln, was schon am Boden liegt – nichts Lebendiges. [[hns 1]]
+- Achtsam bewegen und Pflanzen, Tieren und ihren Lebensräumen mit Respekt begegnen. [[hns 1]]
+- Fundstücke nach dem Spiel wieder in den Wald zurücklegen; nichts probieren oder in den Mund nehmen. [[ohne Beleg]]
+- Vor dem Essen Hände waschen; nach dem Waldtag auf Zecken absuchen. [[ohne Beleg]]
+- Die Waldregeln im Abschnitt „Verhalten im Wald“ der Sachinfo gelten immer.
+
 ## Unterrichtsideen
 - **Waldtag mit Revierförster oder Waldpädagogen:** Wald erleben, Fragen stellen.
-- **Waldbingo und Fühlpfad:** Barfuß auf dem Waldboden, Gegenstände suchen.
+- **Waldtag mit Spielen:** Naturentdecker, Wald-Bingo, Wald-Memory, Naturschatzkiste, Waldalphabet und Barfußpfad – siehe Abschnitt „Exkursion“.
 - **Pflanzaktion im Rahmen einer Aufforstung:** Mit Forstverwaltung.
 - **Waldtagebuch:** Gleicher Ort, verschiedene Jahreszeiten.
 - **Waldsofa bauen:** Aus Ästen ein Lager bauen.
@@ -487,7 +670,6 @@ Eine Handvoll Laubstreu und Humus aus dem Wald auf einem weißen Tuch ausbreiten
 - **Zeigerpflanzen-Suche:** Waldmeister, Heidelbeere, Brennnessel finden und überlegen, was sie über den Boden verraten. [[wb 16]]
 
 ## Spiele und Methoden
-- **Waldmemory:** Naturmaterialien suchen und zuordnen.
 - **Nahrungsnetz-Spiel:** Mit Wollknäuel verbinden.
 - **Blindes Erkunden:** Baum mit verbundenen Augen ertasten.
 - **Rehe und Jäger (Rollenspiel):** Spiel zur Wildtierruhe.

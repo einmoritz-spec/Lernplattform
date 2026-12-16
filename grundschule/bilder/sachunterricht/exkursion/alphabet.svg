@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+<rect width="320" height="200" fill="#eef3e6"/>
+<path d="M0 150c60-14 120-18 170-12s100 2 150-10v72H0z" fill="#dfe9d2"/>
+<ellipse cx="68" cy="172" rx="42" ry="7" fill="#1e2633" opacity=".12"/><rect x="28" y="40" width="80" height="128" rx="14" fill="#fff" stroke="#26332d" stroke-width="3"/><text x="68" y="98" text-anchor="middle" font-family="Andika, Arial, sans-serif" font-weight="700" font-size="54" fill="#3f7a52" stroke="#26332d" stroke-width="2.4" paint-order="stroke">R</text><g transform="translate(42 104) scale(0.52)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 12h48c4 24 4 52 0 76H26c-4-24-4-52 0-76z" fill="#9c6c48" stroke="#26332d" stroke-width="3.4"/>
+<path d="M38 14c-3 12 3 20 0 32s4 18 1 30l1 10M52 14c3 10-2 18 1 28s-2 18 0 28l-1 16M64 14c-2 9 2 15 0 24s3 16 0 26 1 14 1 20" fill="none" stroke="#26332d" stroke-width="2.4"/>
+<path d="M45 22c-2 6 2 10 0 15" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity=".3" stroke-linecap="round"/></g><ellipse cx="162" cy="172" rx="42" ry="7" fill="#1e2633" opacity=".12"/><rect x="122" y="40" width="80" height="128" rx="14" fill="#fff" stroke="#26332d" stroke-width="3"/><text x="162" y="98" text-anchor="middle" font-family="Andika, Arial, sans-serif" font-weight="700" font-size="54" fill="#3f7a52" stroke="#26332d" stroke-width="2.4" paint-order="stroke">E</text><g transform="translate(136 104) scale(0.52)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 14c1 6-1 11-5 15" stroke="#26332d" stroke-width="3.4" fill="none"/>
+<path d="M33 47c0 22 8 37 17 40 9-3 17-18 17-40z" fill="#d6a464" stroke="#26332d" stroke-width="3.4"/>
+<path d="M41 56c0 9 2 17 6 23" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-opacity=".6" stroke-linecap="round"/>
+<path d="M26 50c0-14 11-22 24-22s24 8 24 22c-6 3-14 4-24 4s-18-1-24-4z" fill="#9c6c48" stroke="#26332d" stroke-width="3.4"/>
+<path d="M35 41l4 4 4-4M46 38l4 4 4-4M57 41l4 4 4-4" fill="none" stroke="#26332d" stroke-width="2.4"/></g><ellipse cx="256" cy="172" rx="42" ry="7" fill="#1e2633" opacity=".12"/><rect x="216" y="40" width="80" height="128" rx="14" fill="#fff" stroke="#26332d" stroke-width="3"/><text x="256" y="98" text-anchor="middle" font-family="Andika, Arial, sans-serif" font-weight="700" font-size="54" fill="#3f7a52" stroke="#26332d" stroke-width="2.4" paint-order="stroke">H</text><g transform="translate(230 104) scale(0.52)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 88C30 74 52 54 80 20" fill="none" stroke="#26332d" stroke-width="9" stroke-linecap="round"/>
+<path d="M12 88C30 74 52 54 80 20" fill="none" stroke="#9c6c48" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M44 60c2-12 8-20 16-26" fill="none" stroke="#26332d" stroke-width="7" stroke-linecap="round"/>
+<path d="M44 60c2-12 8-20 16-26" fill="none" stroke="#9c6c48" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M60 34c4-12 14-18 24-16-2 12-12 18-24 16z" fill="#c3dc96" stroke="#26332d" stroke-width="3.4"/>
+<path d="M60 34c8-4 14-8 18-12" fill="none" stroke="#26332d" stroke-width="2.4"/>
+<path d="M64 44c12-2 22 4 24 14-12 2-20-4-24-14z" fill="#c3dc96" stroke="#26332d" stroke-width="3.4"/>
+<path d="M64 44c8 2 14 6 18 10" fill="none" stroke="#26332d" stroke-width="2.4"/>
+<path d="M30 72c-12-2-20-10-20-20 12 0 18 8 20 20z" fill="#c3dc96" stroke="#26332d" stroke-width="3.4"/>
+<path d="M30 72c-4-6-10-12-16-16" fill="none" stroke="#26332d" stroke-width="2.4"/>
+<path d="M80 20l6-8" fill="none" stroke="#26332d" stroke-width="3.4"/><ellipse cx="88" cy="9" rx="3.4" ry="5" transform="rotate(38 88 9)" fill="#9c6c48" stroke="#26332d" stroke-width="2.4"/></g></svg>

@@ -18,6 +18,7 @@ ABSCHNITTE = {
     "werkzeug": "Werkzeug",
     "aufgaben": "Aufgaben",
     "versuche": "Versuche",
+    "exkursion": "Exkursion",
     "rezepte": "Rezepte",
     "ideen": "Unterrichtsideen",
     "spiele": "Spiele und Methoden",
@@ -290,6 +291,36 @@ def belege_oben(out):
 
 STECK_AKT = []
 STECK_ALLE = []
+SPIEL_FELDER = ("bild", "kurz", "dauer", "gruppe", "material", "blatt")
+
+
+def spiel_karte(kopf, zeilen):
+    """:::spiel id | Titel [[hne 1–2]] – Felder (bild, kurz, dauer, gruppe, material, blatt …), danach Markdown mit ### Ziel, ### Ablauf …
+    Raster-Karte mit Bild; der ganze Inhalt steckt in einem <template> und öffnet als Pop-up (js/app.js, spielAuf)."""
+    m = re.match(r"^([a-z0-9-]+)\s*\|\s*(.*?)\s*((?:\[\[.+?\]\]\s*)*)$", kopf)
+    if not m:
+        FEHLER.append(f"{AKTUELL.get('id', '?')}: Spiel-Kopf ungültig: {kopf[:40]}"); return ""
+    sid, titel, belege = m.group(1), m.group(2), m.group(3).strip()
+    f, blatt, rumpf, im_kopf = {}, [], [], True
+    for z in zeilen:
+        mz = re.match(r"^(\w+):\s*(.*)$", z.strip()) if im_kopf else None
+        if mz and mz.group(1) in SPIEL_FELDER:
+            if mz.group(1) == "blatt":
+                t = [x.strip() for x in mz.group(2).split("|")]
+                try: blatt.append({"name": t[0], "typ": t[1], "d": json.loads(t[2]) if len(t) > 2 and t[2] else {}})
+                except Exception: FEHLER.append(f"{AKTUELL.get('id', '?')}: Spiel {sid}: blatt-Zeile ungültig")
+            else: f[mz.group(1)] = mz.group(2).strip()
+            continue
+        im_kopf = False; rumpf.append(z)
+    chips = "".join(f'<span class="sp-chip sp-{k}">{html.escape(f[k])}</span>' for k in ("dauer", "gruppe", "material") if f.get(k))
+    bild = f'<img src="bilder/{html.escape(f["bild"])}" alt="" loading="lazy">' if f.get("bild") else ""
+    inhalt, _ = md("\n".join(rumpf))
+    knoepfe = "".join(f'<button class="knopf sp-blatt" data-baustein="{html.escape(json.dumps({"typ": b["typ"], "d": b["d"]}, ensure_ascii=False))}">{html.escape(b["name"])}</button>' for b in blatt)
+    detail = (f'<div class="sp-kopf">{bild}<div><h3>{html.escape(titel)}{inline(belege)}</h3><p class="sp-kurz">{inline(f.get("kurz", ""))}</p>'
+              f'<div class="sp-chips">{chips}</div>{f"<div class=sp-knoepfe>{knoepfe}</div>" if knoepfe else ""}</div></div><div class="sp-inhalt">{inhalt}</div>')
+    return (f'<button class="spiel" data-spiel="{sid}">{bild}<span class="sp-text"><b>{html.escape(titel)}</b>'
+            f'<small>{inline(f.get("kurz", ""))}</small><span class="sp-chips">{chips}</span></span>'
+            f'<template>{detail}</template></button>')
 
 
 def md(text):
@@ -316,6 +347,12 @@ def md(text):
     rezept_puffer = []  # [(gruppe, html)] aufeinanderfolgende Rezeptkarten
     nur_register = [False]
     rezept_zeilen = None
+    spiel_zeilen = None
+    spiel_puffer = []
+
+    def flush_spiel():
+        if spiel_puffer:
+            out.append('<div class="spiel-raster">' + "".join(spiel_puffer) + "</div>"); spiel_puffer.clear()
 
     def rezept(kopf, zeilen):
         r = rezept_daten(kopf, zeilen)
@@ -406,6 +443,17 @@ def md(text):
     for raw in text.split("\n"):
         line = raw.rstrip()
         s = line.strip()
+        if spiel_zeilen is not None:
+            if s == ":::":
+                spiel_puffer.append(spiel_karte(*spiel_zeilen)); spiel_zeilen = None
+            else:
+                spiel_zeilen[1].append(line)
+            continue
+        if s.startswith(":::spiel "):
+            flush_para(); flush_liste(); flush_tabelle()
+            spiel_zeilen = (s[len(":::spiel "):].strip(), []); continue
+        if s and spiel_puffer:
+            flush_spiel()
         if steck_zeilen is not None:
             if s == ":::":
                 steckbrief(*steck_zeilen); steck_zeilen = None
@@ -478,7 +526,9 @@ def md(text):
         if liste and raw.startswith("  "):
             liste[1][-1] += " " + s; continue
         flush_liste(); para.append(s)
-    flush_para(); flush_liste(); flush_tabelle(); flush_steck(); flush_rezept()
+    flush_para(); flush_liste(); flush_tabelle(); flush_steck(); flush_rezept(); flush_spiel()
+    if spiel_zeilen is not None:
+        FEHLER.append("Spiel ohne Abschluss „:::“: " + spiel_zeilen[0])
     if rezept_zeilen is not None:
         FEHLER.append("Rezept ohne Abschluss „:::“: " + rezept_zeilen[0])
     if steck_zeilen is not None:
@@ -597,6 +647,11 @@ def pruefe_doppelt(pfad, titel, inhalt):
     und gleiche Absätze innerhalb eines Abschnitts. Neue Inhalte immer einarbeiten, nie anhängen."""
     if titel.lower() == "aufgaben":
         return
+    # Spielkarten (:::spiel … :::) sind eigenständig: jede Karte für sich prüfen
+    if ":::spiel " in inhalt:
+        for i, block in enumerate(re.findall(r"^:::spiel .*?^:::$", inhalt, flags=re.M | re.S)):
+            pruefe_doppelt(pfad, f"{titel} (Spiel {i + 1})", block.split("\n", 1)[1].rsplit(":::", 1)[0])
+        inhalt = re.sub(r"^:::spiel .*?^:::$", "", inhalt, flags=re.M | re.S)
     gesehen = {}
     # Listenpunkte werden je Karte (### …) verglichen, Zwischenüberschriften im ganzen Abschnitt
     bloecke = re.split(r"^(?=### )", inhalt, flags=re.M)

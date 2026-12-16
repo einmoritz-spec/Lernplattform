@@ -7444,5 +7444,196 @@
       "ohneJahr": true,
       "zusatz": "Kartenset mit 42 Übungskarten; Grundlage u. a. Müller & Baumberger (2011)"
     }
+  },
+  {
+    "id": "exr",
+    "kurz": "Exkursionsrichtlinie PEB 230",
+    "titel": "Richtlinie für Exkursionen im Modul PEB 230",
+    "autoren": "",
+    "verlag": "Universität Erfurt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/sachunterricht/exkursion/exr.pdf",
+    "reihe": "seminar-wald",
+    "apa": {
+      "org": "Universität Erfurt, Arbeitsbereich Sachunterricht/Schulgarten",
+      "verlag": "Universität Erfurt",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "wts",
+    "kurz": "Seminarauftrag Waldtag",
+    "titel": "Waldtag am 17.06.2026 – Seminarauftrag",
+    "autoren": "",
+    "verlag": "Universität Erfurt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/sachunterricht/exkursion/wts.pdf",
+    "reihe": "seminar-wald",
+    "apa": {
+      "org": "Universität Erfurt, Arbeitsbereich Sachunterricht/Schulgarten",
+      "zusatz": "Seminar FDG SUNB #02",
+      "verlag": "Universität Erfurt"
+    }
+  },
+  {
+    "id": "hne",
+    "kurz": "Handout Naturentdecker",
+    "titel": "Naturerfahrungsspiel für die Grundschule – „Wir werden Naturentdecker“",
+    "autoren": "",
+    "verlag": "Universität Erfurt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "",
+    "reihe": "seminar-wald",
+    "apa": {
+      "ohneAutor": true,
+      "zusatz": "Handout, Seminar FDG SUNB #02",
+      "verlag": "Universität Erfurt"
+    }
+  },
+  {
+    "id": "hwb",
+    "kurz": "Handout Wald-Bingo",
+    "titel": "Wald-Bingo",
+    "autoren": "",
+    "verlag": "Universität Erfurt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "",
+    "reihe": "seminar-wald",
+    "apa": {
+      "ohneAutor": true,
+      "zusatz": "Handout, Seminar FDG SUNB #02",
+      "verlag": "Universität Erfurt"
+    }
+  },
+  {
+    "id": "hmy",
+    "kurz": "Handout Memory",
+    "titel": "Memory – Die Umgebung bewusst wahrnehmen und den Lebensraum Wald entdecken",
+    "autoren": "",
+    "verlag": "Universität Erfurt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "",
+    "reihe": "seminar-wald",
+    "apa": {
+      "ohneAutor": true,
+      "zusatz": "Handout, Seminar FDG SUNB #02",
+      "verlag": "Universität Erfurt"
+    }
+  },
+  {
+    "id": "hns",
+    "kurz": "Handout Naturschatzkiste",
+    "titel": "Naturschatzkiste",
+    "autoren": "Till Greiner, Pia Zweimann, Moritz Vogt",
+    "verlag": "Universität Erfurt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "",
+    "reihe": "seminar-wald",
+    "apa": {
+      "autoren": [
+        "Greiner, T.",
+        "Zweimann, P.",
+        "Vogt, M."
+      ],
+      "zusatz": "Handout, Seminar FDG SUNB #02",
+      "verlag": "Universität Erfurt"
+    }
+  },
+  {
+    "id": "hwa",
+    "kurz": "Handout Waldalphabet",
+    "titel": "Waldalphabet",
+    "autoren": "",
+    "verlag": "Universität Erfurt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "",
+    "reihe": "seminar-wald",
+    "apa": {
+      "ohneAutor": true,
+      "zusatz": "Handout, Seminar FDG SUNB #02",
+      "verlag": "Universität Erfurt"
+    }
+  },
+  {
+    "id": "hbp",
+    "kurz": "Handout Barfußpfad",
+    "titel": "Barfußpfad",
+    "autoren": "",
+    "verlag": "Universität Erfurt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "",
+    "reihe": "seminar-wald",
+    "apa": {
+      "ohneAutor": true,
+      "zusatz": "Handout, Seminar FDG SUNB #02",
+      "verlag": "Universität Erfurt"
+    }
+  },
+  {
+    "id": "zech",
+    "kurz": "Studie Barfußkinder (Zech u. a. 2018)",
+    "titel": "Motor skills of children and adolescents are influenced by growing up barefoot or shod",
+    "autoren": "Zech, Venter, de Villiers, Sehner, Wegscheider, Hollander",
+    "verlag": "Frontiers in Pediatrics",
+    "jahr": "2018",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.3389/fped.2018.00115",
+    "web": true,
+    "apa": {
+      "autoren": [
+        "Zech, A.",
+        "Venter, R.",
+        "de Villiers, J. E.",
+        "Sehner, S.",
+        "Wegscheider, K.",
+        "Hollander, K."
+      ],
+      "verlag": "Frontiers in Pediatrics, 6, 115",
+      "url": "https://doi.org/10.3389/fped.2018.00115"
+    }
   }
 ]
