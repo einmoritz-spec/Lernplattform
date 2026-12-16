@@ -78,7 +78,7 @@
             <th class="da">Heute da</th><th></th></tr></thead>
           <tbody>${k.kinder.map(c => `<tr data-id="${c.id}" class="${w.has(c.id) ? "fehlt" : ""}">
             <td class="name"><span contenteditable="plaintext-only" spellcheck="false" data-name>${esc(c.name)}</span></td>
-            ${auge ? sp.map(s => `<td class="niv"><div class="kw-punkte" data-sp="${s.id}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""} ${v === niveau(c, s.id) ? "wert" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" data-tip="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("") + "<td></td>" : ""}
+            ${auge ? sp.map(s => `<td class="niv"><div class="kw-punkte${c.n?.[s.id] == null ? " offen" : ""}" data-sp="${s.id}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" data-tip="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("") + "<td></td>" : ""}
             <td class="da"><label class="kw-schalter" data-tip="Heute da"><input type="checkbox" ${w.has(c.id) ? "" : "checked"} data-da><span></span></label></td>
             <td><button class="kw-mini" data-weg data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></td></tr>`).join("")}</tbody></table>
           <div class="kw-li-hinzu">

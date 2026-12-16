@@ -497,8 +497,10 @@ body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4cqw,120px)}
 .kw-punkte{display:inline-flex;align-items:center;gap:3px;position:relative}
 .kw-punkte button{width:18px;height:18px;border-radius:50%;border:2px solid #b9c7e6;background:none;padding:0;cursor:pointer}
 .kw-punkte button.an{background:#5f86d6;border-color:#5f86d6}
-.kw-punkte button.wert{box-shadow:0 0 0 2px var(--karte),0 0 0 4px #5f86d6}
-.kw-std{position:relative;font-style:normal;font-size:11px;font-weight:800;color:var(--hell);margin-left:2px}
+/* der gewählte Wert ist der letzte gefüllte Punkt – kein Ring, damit sich nichts überlagert; noch nicht eingestellt: blass, „?“ steht daneben, ohne die Punkte zu verschieben */
+.kw-punkte button:hover{border-color:#5f86d6}
+.kw-punkte.offen button.an{background:#c9d6f0;border-color:#c9d6f0}
+.kw-std{position:absolute;left:100%;top:50%;transform:translateY(-50%);font-style:normal;font-size:11px;font-weight:800;color:var(--hell);margin-left:5px}
 .kw-li-hinzu{display:flex;gap:8px;margin-top:12px}
 .kw-li-hinzu input{flex:1}
 .kw-li-regeln h3{margin:10px 0 10px;font-size:12px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.05em}
