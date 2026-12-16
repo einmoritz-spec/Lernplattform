@@ -6,11 +6,14 @@
   const VOR = [1, 2, 3, 5, 10, 15, 20, 30, 45, 60];
   const FARBEN = { blau: ["Blau", "#3d7be0"], rot: ["Rot", "#e2574a"], gruen: ["Grün", "#2f9e66"], lila: ["Lila", "#8a5fd6"], orange: ["Orange", "#e98a1f"] };
   let el, hoerer, taste, ziehSkala = 0, ziehAbbruch = null;
-  const E = () => einst("timer", { ton: true, dauer: 5, farbe: "blau", ziffern: true, warnen: true, form: "rund", danach: "", rand: false });
+  const E = () => einst("timer", { ton: true, dauer: 5, farbe: "blau", ziffern: true, warnen: true, form: "rund", waehrend: "", danach: "", rand: false });
   /* Farbe: einer der Töne oder eine eigene (#rrggbb) */
   const farbeHex = () => FARBEN[E().farbe]?.[1] || (/^#[0-9a-f]{6}$/i.test(E().farbe) ? E().farbe : FARBEN.blau[1]);
   const form = () => ["eckig", "balken"].includes(E().form) ? E().form : "rund";
-  const danachBild = () => window.KL_BILDER?.[E().danach] || null;
+  /* Bilder: „Währenddessen“ (wie sich die Kinder verhalten, solange die Zeit läuft) und „Danach“ (was nach Ablauf kommt).
+     Ist die Zeit um, steht „Danach“ groß als Karte neben dem Timer (0:00). */
+  const bildVon = k => window.KL_BILDER?.[E()[k]] || null;
+  const mitteBild = () => T.fertig ? null : bildVon("waehrend");
 
   const skala = () => ziehSkala || SKALEN.find(s => s * 60e3 >= T.dauer) || 120;
   /* Maße im 240er-Raster: Rand 116, Zahlenring 101, Striche 86–92, Spur/Fläche 80 */
@@ -33,7 +36,7 @@
   }
   const sektor = (anteil, r = R_FL) => teil(0, anteil, "kw-t-rest", r);
   /* Skala: Zahlen alle L Minuten (höchstens 15), Striche je Minute und feiner (höchstens 120) */
-  function skalaSvg(minuten, sekundenSkala) {
+  function skalaSvg(minuten, sekundenSkala, ohneNull = false) {
     const n = sekundenSkala ? 60 : minuten;
     const L = sekundenSkala ? 5 : [1, 2, 5, 10, 15, 30].find(l => n % l === 0 && n / l <= 15);
     const fein = sekundenSkala ? 1 : [10, 15, 30, 60, 120, 300].find(m => minuten * 60 / m <= 120); // Sekunden
@@ -45,7 +48,7 @@
       const [x1, y1] = ptK(R_ST, a), [x2, y2] = ptK(R_ST + (art === "gross" ? 8 : art === "mittel" ? 6 : 3.5), a);
       striche += `<line x1="${f1(x1)}" y1="${f1(y1)}" x2="${f1(x2)}" y2="${f1(y2)}" class="${art}"/>`;
     }
-    for (let v = 0; v < n; v += L) { const [x, y] = ptK(104.5, v / n * 360); zahlen += `<text x="${f1(x)}" y="${f1(y)}" dy=".35em">${v}</text>`; }
+    for (let v = ohneNull ? L : 0; v < n; v += L) { const [x, y] = ptK(104.5, v / n * 360); zahlen += `<text x="${f1(x)}" y="${f1(y)}" dy=".35em">${v}</text>`; }
     return `<g class="kw-t-striche">${striche}</g><g class="kw-t-zahlen">${zahlen}</g>`;
   }
   /* Warnzonen am Ende: gelb (letzte 25 %, 30 s bis 5 min), rot (letzte 10 %, 15 s bis 2 min) */
@@ -62,10 +65,10 @@
       + (griff ? `<circle cx="${f1(hx)}" cy="${f1(hy)}" r="6.5" class="kw-t-griff"/>` : "");
   }
   /* Bild „Danach“ in einem Kreis (Mitte des Zifferblatts bzw. neben dem Balken) */
-  function bildKreis(cx, cy, r) {
-    const b = danachBild(); if (!b) return "";
+  function bildKreis(cx, cy, r, b, kl = "") {
+    if (!b) return "";
     const g = r * .9;
-    return `<g class="kw-t-danach"><circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(r)}" class="kw-t-danach-kreis"/>${b[2].replace("<svg ", `<svg x="${f1(cx - g)}" y="${f1(cy - g)}" width="${f1(2 * g)}" height="${f1(2 * g)}" `)}</g>`;
+    return `<g class="kw-t-danach ${kl}"><circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(r)}" class="kw-t-danach-kreis"/>${b[2].replace("<svg ", `<svg x="${f1(cx - g)}" y="${f1(cy - g)}" width="${f1(2 * g)}" height="${f1(2 * g)}" `)}</g>`;
   }
   const DEFS = `<radialGradient id="kwTVerlauf" cx="50%" cy="50%" r="50%"><stop offset="0" class="kw-t-v1"/><stop offset="1" class="kw-t-v2"/></radialGradient>
         <radialGradient id="kwTSpur" cx="50%" cy="50%" r="50%"><stop offset=".86" class="kw-t-s1"/><stop offset="1" class="kw-t-s2"/></radialGradient>
@@ -80,7 +83,7 @@
   const BW = 900, BH = 120;
   function balken() {
     const ab = T.modus === "ab", max = ab ? skala() : 1;
-    const g = max * 60e3, zn = zone(), mitBild = !!danachBild();
+    const g = max * 60e3, zn = zone(), wb = mitteBild(), db = !T.fertig ? bildVon("danach") : null;
     let anteil = ab ? Math.min(1, restMs() / g) : ((T.gelaufen / 1000) % 60) / 60;
     let fl = "";
     const stueck = (a0, a1, fill) => a1 - a0 > 0.0005 ? `<rect clip-path="url(#kwTBClip)" x="${f1(a0 * BW)}" y="0" width="${f1((a1 - a0) * BW)}" height="${BH}" fill="url(#${fill})"/>` : "";
@@ -95,14 +98,14 @@
     for (let s = 0; s <= gesamt; s += fein) {
       const px = s / gesamt * BW, einheit = ab ? s / 60 : s, gross = einheit % L === 0;
       st += `<line x1="${f1(px)}" y1="${BH + 12}" x2="${f1(px)}" y2="${BH + (gross ? 26 : 18)}" class="${gross ? "gross" : "klein"}"/>`;
-      if (gross) zl += `<text x="${f1(px)}" y="${BH + 50}">${einheit}</text>`;
+      if (gross && !(db && s === 0)) zl += `<text x="${f1(px)}" y="${BH + 50}">${einheit}</text>`;
     }
-    const links = mitBild ? -150 : -20;
-    return `<svg viewBox="${links} -16 ${BW + 20 - links} ${BH + 76}" class="kw-t-balken ${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zeitbalken">
+    const links = db ? -44 : -20, oben = wb ? -170 : -16, unten = db ? BH + 92 : BH + 60;
+    return `<svg viewBox="${links} ${oben} ${BW + 20 - links} ${unten - oben}" class="kw-t-balken ${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zeitbalken">
       <defs>${DEFS}<clipPath id="kwTBClip"><rect x="0" y="0" width="${BW}" height="${BH}" rx="${BH / 2 - 6}"/></clipPath></defs>
       <rect x="-10" y="-10" width="${BW + 20}" height="${BH + 20}" rx="${BH / 2 + 4}" class="kw-t-rand"/>
       <rect x="0" y="0" width="${BW}" height="${BH}" rx="${BH / 2 - 6}" class="kw-t-spur kw-t-spur-b"/>${fl}${zeigerB}
-      <g class="kw-t-striche">${st}</g><g class="kw-t-zahlen kw-t-zahlen-b">${zl}</g>${mitBild ? bildKreis(-80, BH / 2, 58) : ""}</svg>`;
+      <g class="kw-t-striche">${st}</g><g class="kw-t-zahlen kw-t-zahlen-b">${zl}</g>${bildKreis(BW / 2, -92, 66, wb, "waehrend")}${bildKreis(0, BH + 50, 38, db, "ziel")}</svg>`;
   }
   function scheibe() {
     if (form() === "balken") return balken();
@@ -110,7 +113,7 @@
     try { return scheibeZeichnen(); } finally { EK = false; }
   }
   function scheibeZeichnen() {
-    const ab = T.modus === "ab", max = skala(), bild = danachBild();
+    const ab = T.modus === "ab", max = skala(), bild = mitteBild(), ziel = ab && !T.fertig ? bildVon("danach") : null;
     let innen = "";
     if (ab) {
       const anteil = Math.min(1, restMs() / (max * 60e3));
@@ -126,12 +129,12 @@
     const zn = zone();
     const rahmen = EK ? `<path d="${squircle(117)}" class="kw-t-rand"/><path d="${squircle(113)}" class="kw-t-gesicht"/><path d="${squircle(R_FL)}" class="kw-t-spur"/>`
       : `<circle cx="${C}" cy="${C}" r="117" class="kw-t-rand"/><circle cx="${C}" cy="${C}" r="113" class="kw-t-gesicht"/><circle cx="${C}" cy="${C}" r="${R_FL}" class="kw-t-spur"/>`;
-    const mitte = bild ? bildKreis(C, C, 38 * (EK ? S_EK : 1)) : `<circle cx="${C}" cy="${C}" r="7" class="kw-t-kappe"/><circle cx="${C}" cy="${C}" r="2.2" class="kw-t-kappe-punkt"/>`;
+    const mitte = bild ? bildKreis(C, C, 38 * (EK ? S_EK : 1), bild, "waehrend") : `<circle cx="${C}" cy="${C}" r="7" class="kw-t-kappe"/><circle cx="${C}" cy="${C}" r="2.2" class="kw-t-kappe-punkt"/>`;
     return `<svg viewBox="0 0 240 240" class="${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zifferblatt">
       <defs>${DEFS}${EK ? `<clipPath id="kwTClip"><path d="${squircle(R_FL)}"/></clipPath>` : ""}</defs>
       ${rahmen}${innen}
-      ${skalaSvg(max, !ab)}
-      ${mitte}</svg>`;
+      ${skalaSvg(max, !ab, !!ziel)}
+      ${mitte}${ziel ? bildKreis(...ptK(103, 0), 20, ziel, "ziel") : ""}</svg>`;
   }
   const ziffern = () => T.fertig ? "0:00" : zeit(T.modus === "ab" ? restMs() : T.gelaufen);
   function info() {
@@ -147,6 +150,11 @@
     const z = $(".kw-t-zahl", el); if (z && !z.querySelector("input")) z.textContent = ziffern();
     z?.classList.toggle("fertig", T.fertig);
     const i = $(".kw-t-info", el); i.textContent = info(); i.classList.toggle("fertig", T.fertig);
+    /* Zeit um und ein Danach-Bild gewählt: groß als Karte, der Timer mit 0:00 klein daneben */
+    const jetzt = T.fertig && T.modus === "ab" ? bildVon("danach") : null, jk = $(".kw-t-jetzt", el);
+    el.querySelector(".kw-timer").classList.toggle("danach-gross", !!jetzt);
+    if (jetzt && jk.dataset.k !== E().danach) { jk.dataset.k = E().danach; jk.innerHTML = `<div class="kw-a-karte k-${jetzt[1]}">${jetzt[2]}<b>${jetzt[0]}</b></div>`; }
+    if (!jetzt) { jk.innerHTML = ""; jk.dataset.k = ""; }
     const s = $("#kwTStart", el);
     s.innerHTML = T.fertig ? ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4") + "Neu"
       : T.laeuft ? ic('<rect x="6.5" y="5" width="3.6" height="14" rx="1" fill="currentColor" stroke="none"/><rect x="13.9" y="5" width="3.6" height="14" rx="1" fill="currentColor" stroke="none"/>') + "Pause"
@@ -246,12 +254,18 @@
 
   /* ---------- Aussehen: Form, Farbe, Danach, Rand (Rechtsklick-Menü und Zahnrad) ---------- */
   const FORMEN = [["rund", "Rund", '<circle cx="12" cy="12" r="8.5"/>'], ["eckig", "Eckig", '<rect x="3.5" y="3.5" width="17" height="17" rx="5.5"/>'], ["balken", "Balken", '<rect x="2.5" y="8" width="19" height="8" rx="4"/>']];
-  const DANACH = ["aufraeumen", "kreis", "partner", "gruppe", "einzel", "plenum", "stille", "zuhoeren", "schauen", "melden"];
+  const BILDWAHL = ["stille", "fluestern", "leise", "normal", "einzel", "partner", "gruppe", "kreis", "plenum", "melden", "zuhoeren", "schauen", "aufraeumen"];
+  let slot = "waehrend"; // welcher Platz im Menü gerade gewählt wird
+  function bildwahlHtml() {
+    const e = E(), B = window.KL_BILDER || {};
+    return `<button data-d="" class="kein ${!bildVon(slot) ? "an" : ""}" data-tip="Kein Bild">${ic("M6 6l12 12")}</button>${BILDWAHL.filter(k => B[k]).map(k => `<button data-d="${k}" class="${e[slot] === k ? "an" : ""}" data-tip="${B[k][0].replace(/\u00ad/g, "")}">${B[k][2]}</button>`).join("")}`;
+  }
+  const slotKnopf = (k, n) => { const b = bildVon(k); return `<button data-slot="${k}" class="${slot === k ? "an" : ""}">${n}${b ? `<i class="kw-tm-mini">${b[2]}</i>` : ""}</button>`; };
   function aussehenHtml() {
-    const e = E(), eigen = !FARBEN[e.farbe] && /^#/.test(e.farbe), B = window.KL_BILDER || {};
+    const e = E(), eigen = !FARBEN[e.farbe] && /^#/.test(e.farbe);
     return `<div class="kw-pop-zeile"><span>Form</span><div class="kw-seg kw-tm-form">${FORMEN.map(([k, n, i]) => `<button data-form="${k}" class="${form() === k ? "an" : ""}">${ic(i)}${n}</button>`).join("")}</div></div>
       <div class="kw-pop-zeile"><span>Farbe</span><div class="kw-farbwahl">${Object.entries(FARBEN).map(([k, [n, f]]) => `<button data-f="${k}" class="${e.farbe === k ? "an" : ""}" style="--f:${f}" aria-label="${n}" data-tip="${n}"></button>`).join("")}<label class="kw-tm-eigen ${eigen ? "an" : ""}" style="${eigen ? `--f:${e.farbe}` : ""}" data-tip="Eigene Farbe"><input type="color" value="${eigen ? e.farbe : farbeHex()}" aria-label="Eigene Farbe"></label></div></div>
-      <div class="kw-pop-zeile"><span>Danach</span><div class="kw-tm-danach"><button data-d="" class="kein ${!danachBild() ? "an" : ""}" data-tip="Kein Bild">${ic("M6 6l12 12")}</button>${DANACH.filter(k => B[k]).map(k => `<button data-d="${k}" class="${e.danach === k ? "an" : ""}" data-tip="${B[k][0].replace(/\u00ad/g, "")}">${B[k][2]}</button>`).join("")}</div></div>
+      <div class="kw-pop-zeile"><span>Bilder</span><div class="kw-seg kw-tm-slot">${slotKnopf("waehrend", "Währenddessen")}${slotKnopf("danach", "Danach")}</div><div class="kw-tm-danach">${bildwahlHtml()}</div></div>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="rand" ${e.rand ? "checked" : ""}><span></span>Am Rand der Tafel ablaufen</label>`;
   }
   function aussehenBinden(p) {
@@ -269,7 +283,8 @@
       const fo = ev.target.closest("[data-form]"), fa = ev.target.closest("[data-f]"), d = ev.target.closest("[data-d]");
       if (fo) { E().form = fo.dataset.form; $$("[data-form]", p).forEach(x => x.classList.toggle("an", x === fo)); }
       else if (fa) { E().farbe = fa.dataset.f; $$("[data-f]", p).forEach(x => x.classList.toggle("an", x === fa)); $(".kw-tm-eigen", p)?.classList.remove("an"); }
-      else if (d) { E().danach = d.dataset.d; $$("[data-d]", p).forEach(x => x.classList.toggle("an", x === d)); }
+      else if (d) { E()[slot] = d.dataset.d; $$("[data-d]", p).forEach(x => x.classList.toggle("an", x === d)); $(".kw-tm-slot", p).innerHTML = slotKnopf("waehrend", "Währenddessen") + slotKnopf("danach", "Danach"); }
+      else if (ev.target.closest("[data-slot]")) { slot = ev.target.closest("[data-slot]").dataset.slot; $(".kw-tm-slot", p).innerHTML = slotKnopf("waehrend", "Währenddessen") + slotKnopf("danach", "Danach"); $(".kw-tm-danach", p).innerHTML = bildwahlHtml(); return; }
       else return;
       neu();
     };
@@ -368,6 +383,7 @@
       if (!T.laeuft && !T.fertig && T.rest === T.dauer && !T.gelaufen) { T.dauer = T.rest = E().dauer * 60e3; }
       el.innerHTML = `<div class="kw-werk kw-timer">
         <div class="kw-buehne">
+          <div class="kw-t-jetzt"></div>
           <div class="kw-t-uhr"></div>
           <div class="kw-t-anzeige"><div class="kw-t-zahl"></div><div class="kw-t-info"></div></div>
         </div>

@@ -6,7 +6,7 @@ Freigegeben am 16. Dez. 2026 nach Mockups (Rechtsklick-Menü, Eckig, Balken, Dan
 - Rechtsklick auf das Zifferblatt (oder auf die kleine Uhr oben links) öffnet ein Menü an der Mausposition; auf Touch-Geräten langes Drücken (550 ms).
 - Menü: **Form** (Rund · Eckig · Balken), **Farbe** (fünf Töne + eigene Farbe über Farbwähler), **Danach** (kein Bild oder ein Arbeitsform-Bild), Schalter **Am Rand der Tafel ablaufen**.
 - Dieselben Zeilen stehen auch im Zahnrad-Menü (dort zusätzlich Gong, Ziffern, Warnfarben).
-- Alles pro Klasse gespeichert (`einst("timer")`: `form`, `farbe` = Schlüssel oder `#rrggbb`, `danach`, `rand`).
+- Alles pro Klasse gespeichert (`einst("timer")`: `form`, `farbe` = Schlüssel oder `#rrggbb`, `waehrend`, `danach`, `rand`).
 
 ## Formen
 - **Rund:** wie bisher.
@@ -14,9 +14,11 @@ Freigegeben am 16. Dez. 2026 nach Mockups (Rechtsklick-Menü, Eckig, Balken, Dan
 - **Balken:** breiter Balken mit runden Enden; Restzeit liegt links und schrumpft nach links, Skala 0 … Maximum von links nach rechts; Ziehen waagerecht.
 - Gelb/Rot-Warnung gilt für alle Formen.
 
-## Danach
-- Rund/Eckig: Bild in einem weißen Kreis in der Mitte; laufend ohne Zeiger, beim Einstellen Zeiger + Griff.
-- Balken: Bild links neben dem Balken (dorthin läuft die Zeit).
+## Bilder: Währenddessen und Danach (Nachtrag 16. Dez. 2026)
+- **Währenddessen** (wie sich die Kinder verhalten, solange die Zeit läuft): Mitte von Rund/Eckig, beim Balken darüber.
+- **Danach** („am Ziel“): bei Rund/Eckig an der 0 oben (statt der Zahl), beim Balken unten an der Leiste an der 0; gestrichelter Ring in der Timerfarbe.
+- **Zeit um:** das Danach-Bild groß als Karte (Stil der Arbeitsform-Karten), daneben der kleine Timer mit 0:00 und „Zeit ist um!“.
+- Menü: Umschalter „Währenddessen | Danach“ (mit Vorschaubild) über einer gemeinsamen Bildauswahl.
 
 ## Rand-Timer
 - Dünne Linie ringsum am Bildschirmrand, beginnt oben in der Mitte, Restzeit im Uhrzeigersinn; sichtbar, solange ein Countdown angefangen ist und das Tafeltool offen ist, auch neben anderen Werkzeugen. Farbe/Warnzonen wie der Timer, keine Klicks abfangen.
