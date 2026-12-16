@@ -66,7 +66,7 @@ GUS plant **Unterrichtseinheiten**, nicht Einzelstunden (Tänzer u. a. 2020, S. 
 ## Stand (16. Dez. 2026)
 
 Umgesetzt: GUS-Einheit für SU/SG (`js/planung-einheit.js`), Reflexion nach Kahlert und Kurzreflexion (`js/planung-reflexion.js`), Übersichts-PDF für Stunde und Einheit, Verlaufsplan einzeln als PDF und Word (Times New Roman, echte Tabelle), Beobachtungsbogen, Feld „Lernvoraussetzungen“, Rundgang-Stationen. Texte in `daten/planung-literatur.json` (142 Reflexionsfragen aus Kap. 9–17, Klafkis Grundfragen S. 138, Kahlert A–H, Leitfragen S. 271).
-Offen: Word-Datei für den ausformulierten Entwurf (wartet auf seine Gliederungsvorgaben).
+Entwurf als Word (`js/planung-entwurf.js`, 16. Dez. 2026, er hat keine Vorgaben – „erstmal selbst bauen, später anpassen“): Deckblatt (Unterrichtsentwurf, Titel, Thema, Name – wird gemerkt –, Klasse, Datum), Inhaltsverzeichnis als Word-Feld, 1 Bedingungsanalyse (Lernvoraussetzungen), 2 Sachanalyse (eigene > Sachklärung der Einheit > Sachinformation des Themas mit APA-Kurzbelegen je Absatz), 3 Didaktische Analyse (Einordnung in die Einheit, Lehrplanbezug Thüringen/KMK/Perspektivrahmen mit Belegen, Didaktische Begründung mit Anlass und Klafki, Didaktische Überlegungen aus den Notizen), 4 Lernziele, 5 Methodische Analyse (Entscheidungen der Einheit, Phasen der Stunde), 6 Reflexion (nur wenn ausgefüllt), Literaturverzeichnis (alle Quellen des Themas + TH-Lehrplan + Perspektivrahmen + Tänzer/Kahlert; nicht verwendete hellrot), Anhang Verlaufsplan (A4 quer). Times New Roman 12, Blocksatz, 1,5-zeilig. Kurzbelege mit „et al.“ ab drei Autor*innen (deutsche APA).
 
 ## Handouts Waldexkursion (kommen in neuem Chat)
 

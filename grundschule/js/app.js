@@ -1491,7 +1491,7 @@ async function zeigeZeitschriften(heftId) {
 /* Stunden- und Jahresplanung werden erst beim ersten Öffnen geladen */
 let planungGeladen = null;
 function planungLaden() {
-  return planungGeladen ||= Promise.all([cssLaden("css/planung.css"), cssLaden("css/planung-gus.css"), cssLaden("css/jahr.css"), ladeSkript("js/planung.js"), ladeSkript("js/planung-einheit.js"), ladeSkript("js/planung-reflexion.js"), ladeSkript("js/jahr.js")]).catch(e => { planungGeladen = null; throw e; });
+  return planungGeladen ||= Promise.all([cssLaden("css/planung.css"), cssLaden("css/planung-gus.css"), cssLaden("css/jahr.css"), ladeSkript("js/planung.js"), ladeSkript("js/planung-einheit.js"), ladeSkript("js/planung-reflexion.js"), ladeSkript("js/planung-entwurf.js"), ladeSkript("js/jahr.js")]).catch(e => { planungGeladen = null; throw e; });
 }
 /* ---------- Unterricht gestalten: Klassenleben (Rituale, Spiele …) und Didaktik (Zeitschriftenbeiträge nach Schlüsseln) ---------- */
 const ZS_DIDAKTIK_GRUPPEN = [
