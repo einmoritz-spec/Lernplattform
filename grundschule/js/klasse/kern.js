@@ -116,10 +116,12 @@
     l.hidden = x.hidden = false;
     const k = klasse();
     l.innerHTML = `<nav>${REIHE.map(w => `<a href="#/klasse/${w}" class="${w === aktivW ? "aktiv" : ""}" data-tip="${W[w].name}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
+      ${aktivW === "raster" && KL.rasterWahl ? `<button class="kw-ra-knopf" id="kwRaWahl" data-tip="Anordnung wählen">${KL.rasterBild()}${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}
       ${k ? `<button class="kw-klassenwahl" id="kwKlasse" data-tip="Klasse wechseln (k)">${ic(KIDS)}<b>${esc(k.name)}</b>${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}`;
-    x.innerHTML = `${aktivW !== "timer" && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
+    x.innerHTML = `${!sichtbar("timer") && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
       ${nurTafel() ? "" : `<button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
     $("#kwKlasse", l)?.addEventListener("click", e => klassenWahl(e.currentTarget));
+    $("#kwRaWahl", l)?.addEventListener("click", e => KL.rasterWahl(e.currentTarget));
     x.style.setProperty("--kw-xn", x.querySelectorAll("button").length); l.style.setProperty("--kw-xn", x.querySelectorAll("button").length);
     eng();
     $(".kw-x-zu", x)?.addEventListener("click", verlassen);
@@ -216,18 +218,21 @@
     const zeile = ([t, was]) => `<div>${kb(t)}<span>${esc(was)}</span></div>`;
     const alle = [["← →", "Werkzeug wechseln"], ["k", "Klasse wechseln"], ["a", "Wer fehlt heute?"], ["t", "Timer hier einblenden"], ["v", "Vollbild"], ["?", "Diese Übersicht"]];
     if (!nurTafel()) alle.push(["Esc", "Tafeltool schließen"]);
-    const eigen = W[aktivW]?.tasten || [];
+    const tw = aktivW === "raster" ? KL.rasterFokus?.() : aktivW, eigen = W[tw]?.tasten || [];
     const o = ov(`<div class="kw-ov-kopf"><b>Tastenkürzel</b><button class="kw-ov-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button></div>
-      <div class="kw-hi-spalten">${eigen.length ? `<section><h4>${esc(W[aktivW].name)}</h4>${eigen.map(zeile).join("")}</section>` : ""}<section><h4>Überall</h4>${alle.map(zeile).join("")}</section></div>`, "kw-hilfe");
+      <div class="kw-hi-spalten">${eigen.length ? `<section><h4>${esc(W[tw].name)}</h4>${eigen.map(zeile).join("")}</section>` : ""}<section><h4>Überall</h4>${alle.map(zeile).join("")}</section></div>`, "kw-hilfe");
     $(".kw-ov-zu", o).onclick = () => ovZu();
   }
 
   /* Timer neben jedem Werkzeug: kleine Uhr oben links, Bedienung im Popover (timer.js) */
   function miniAuf() {
-    if (aktivW === "timer") return;
+    if (sichtbar("timer")) return;
     T.mini = true; timerChip();
     const m = $("#kwMini"); if (m && KL.miniTimer) KL.miniTimer(m);
   }
+
+  /* ist ein Werkzeug gerade zu sehen (allein oder in der Anordnung)? */
+  const sichtbar = w => aktivW === w || (aktivW === "raster" && !!KL.inRaster?.(w));
 
   /* reicht der Platz nicht, zeigt die Leiste nur Symbole (Name beim Überfahren) */
   function eng() {
@@ -271,7 +276,7 @@
     if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if ($(".kw-pop")) $(".kw-pop").remove(); else if ($(".kw-ov")) ovZu(); else verlassen(); }
     else if (e.key === "v") { e.preventDefault(); e.stopPropagation(); echt(!fsEl()); }
     else if (e.key === "a" && klasse()?.kinder.length) { e.preventDefault(); e.stopPropagation(); anwesenheit(); }
-    else if (e.key === "t" && aktivW !== "timer") { e.preventDefault(); e.stopPropagation(); miniAuf(); }
+    else if (e.key === "t" && !sichtbar("timer")) { e.preventDefault(); e.stopPropagation(); miniAuf(); }
     else if (e.key === "?" || (e.key === "ß" && e.shiftKey)) { e.preventDefault(); e.stopPropagation(); hilfe(); }
     else if (e.key === "k" && D.klassen.length) {
       e.preventDefault(); e.stopPropagation(); const da = document.body.classList.contains("kw-oben"); obenZeigen(true);
@@ -313,7 +318,7 @@
       mini.onclick = () => KL.miniTimer?.(mini);
     }
     const angefangen = T.laeuft || T.fertig || (T.modus === "ab" ? T.rest < T.dauer : T.gelaufen > 0);
-    const miniZeigen = aktivW && aktivW !== "timer" && (angefangen || T.mini);
+    const miniZeigen = aktivW && !sichtbar("timer") && (angefangen || T.mini);
     if (mini.hidden !== !miniZeigen) { mini.hidden = !miniZeigen; if (aktivW) oben(); }
     if (miniZeigen) {
       const anteil = T.modus === "ab" ? (T.fertig ? 0 : T.rest / T.dauer) : 1;
@@ -372,6 +377,6 @@
 
   window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, einst,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
-    get aktiv() { return aktivW; }, nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, ICON_EINST, AUGE, AUGE_ZU };
+    get aktiv() { return aktivW; }, sichtbar, obenNeu: () => oben(), nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, ICON_EINST, AUGE, AUGE_ZU };
   timerTakt();
 })();
