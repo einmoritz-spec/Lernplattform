@@ -455,7 +455,8 @@
     if (m) { m.dataset.form = form(); m.style.setProperty("--tf", farbeHex()); }
     let r = $("#kwRand");
     const angefangen = T.laeuft || T.fertig || T.rest < T.dauer;
-    const zeigen = KL.aktiv && T.modus === "ab" && (anzeige() === "rand" || (E().rand && angefangen));
+    // Rand nur, solange ein Timer läuft, pausiert oder gerade abgelaufen ist – ohne Timer bleibt die Tafel frei
+    const zeigen = KL.aktiv && T.modus === "ab" && angefangen && (anzeige() === "rand" || E().rand);
     if (!zeigen) { if (r) r.hidden = true; cancelAnimationFrame(randRaf); randRaf = 0; return; }
     if (!r) {
       r = document.createElement("div"); r.id = "kwRand"; r.className = "kw-rand"; r.setAttribute("aria-hidden", "true"); document.body.append(r);
