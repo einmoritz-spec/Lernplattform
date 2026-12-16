@@ -1336,6 +1336,11 @@ function zeigeDidaktik(schluessel) {
 }
 
 /* ---------- Klassenwerkzeuge (js/klasse/, erst beim ersten Aufruf geladen) ---------- */
+/* Klassenwerkzeuge merken sich, woher man kam: Esc bzw. das Schließen-X führt dorthin zurück */
+addEventListener("hashchange", e => {
+  const alt = new URL(e.oldURL).hash, neu = location.hash;
+  if (/^#\/klasse/.test(neu) && !/^#\/klasse/.test(alt)) try { sessionStorage.setItem("gsp.kwZurueck", alt || "#/"); } catch { }
+});
 const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform", "ablauf", "ziehen", "gruppen", "liste"];
 let klasseLaden = null;
 function klasseVorbereiten() {

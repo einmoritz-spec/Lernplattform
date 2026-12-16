@@ -48,73 +48,103 @@
   function zeige(id, c) {
     ctx = c;
     if (!W[id]) id = REIHE[0];
+    const neuDa = !aktivW;
     if (aktivW && aktivW !== id) W[aktivW].weg?.();
     $(".kw-pop")?.remove();
     aktivW = id;
-    document.body.classList.add("kw-modus");
+    /* Klassenwerkzeuge sind immer Tafelansicht: ohne Portal-Kopf; beim Hereinkommen wenn möglich echtes Vollbild */
+    document.body.classList.add("kw-modus", "kw-voll");
+    if (neuDa) echt(true);
     c.kopf("");
-    const k = klasse();
-    c.unterleiste(REIHE.map(w => `<a href="#/klasse/${w}" class="ul-l ${w === id ? "aktiv" : ""}">${W[w].name}</a>`).join("")
-      + `<div class="rechts kw-rechts">${D.klassen.length > 1 ? `<label class="kw-klassenwahl">${ic("M4 20v-1a5 5 0 0 1 10 0v1M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M17 20v-1a4 4 0 0 0-3-3.9M15.5 4.2a3.5 3.5 0 0 1 0 6.6")}<select id="kwKlasse">${D.klassen.map(x => `<option value="${x.id}" ${x === k ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label>` : ""}
-        <button class="kw-ul-knopf" id="kwVoll" data-tip="Vollbild (v)">${IC.voll}</button></div>`);
-    $("#kwKlasse")?.addEventListener("change", e => { D.aktiv = e.target.value; speichern(); zeige(aktivW, ctx); });
-    $("#kwVoll").onclick = () => vollbild(true);
+    c.unterleiste(REIHE.map(w => `<a href="#/klasse/${w}" class="ul-l ${w === id ? "aktiv" : ""}">${W[w].name}</a>`).join(""));
     const h = c.haupt();
     h.innerHTML = `<div class="kw-seite kw-${id}" id="kwSeite"></div>`;
     W[id].zeige($("#kwSeite"), { klasse: klasse(), c });
-    vollLeiste(); timerChip(); wach();
+    oben(); timerChip(); wach();
   }
 
-  /* ---------- Vollbild: nur das Werkzeug, Bedienleisten blenden sich nach kurzer Ruhe aus ----------
-     Echtes Vollbild über die Fullscreen-API, wo es sie gibt; sonst (iPhone, eingebettete Ansichten) trotzdem ohne Portal-Kopf. */
+  /* ---------- Tafelansicht ----------
+     Nur das Werkzeug. Maus an den oberen Rand (oder Antippen): Werkzeugwahl und Schließen-Knopf erscheinen.
+     Esc schließt die Klassenwerkzeuge und führt zurück zur Seite davor. „v“ schaltet das echte Vollbild des Browsers. */
   const fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
-  const vollAn = () => document.body.classList.contains("kw-voll");
-  let echtesVoll = false;
-  function vollbild(an, vonBrowser) {
-    an = an ?? !vollAn();
-    document.body.classList.toggle("kw-voll", an);
+  const fsGeht = () => !!(document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen);
+  let echtesVoll = false, fsSelbst = false;
+  function echt(an) {
     const de = document.documentElement;
-    if (an && !fsEl()) { try { const r = (de.requestFullscreen || de.webkitRequestFullscreen)?.call(de, { navigationUI: "hide" }); r?.catch?.(() => { }); } catch { } }
-    if (!an && fsEl() && !vonBrowser) { try { const r = (document.exitFullscreen || document.webkitExitFullscreen)?.call(document); r?.catch?.(() => { }); } catch { } }
-    vollLeiste(); timerChip(); wach();
-    dispatchEvent(new Event("resize"));
+    try {
+      if (an && !fsEl()) { const r = (de.requestFullscreen || de.webkitRequestFullscreen)?.call(de, { navigationUI: "hide" }); r?.catch?.(() => { }); }
+      if (!an && fsEl()) { fsSelbst = true; const r = (document.exitFullscreen || document.webkitExitFullscreen)?.call(document); r?.catch?.(() => { }); }
+    } catch { }
   }
   ["fullscreenchange", "webkitfullscreenchange"].forEach(ev => document.addEventListener(ev, () => {
-    if (fsEl()) echtesVoll = true;
-    else if (echtesVoll) { echtesVoll = false; if (vollAn()) vollbild(false, true); }
+    if (fsEl()) { echtesVoll = true; }
+    else if (echtesVoll) {
+      echtesVoll = false;
+      // vom Browser beendet (Esc, Zurück-Geste): Klassenwerkzeuge ganz verlassen; selbst beendet: nur das Vollbild
+      if (!fsSelbst && aktivW) verlassen();
+    }
+    fsSelbst = false; oben(); dispatchEvent(new Event("resize"));
   }));
-  function vollLeiste() {
-    let l = $("#kwVL");
-    if (!l) { l = document.createElement("div"); l.id = "kwVL"; l.className = "kw-vl"; document.body.append(l); }
-    if (!vollAn() || !aktivW) { l.hidden = true; return; }
-    l.hidden = false;
-    l.innerHTML = `<nav>${REIHE.map(w => `<a href="#/klasse/${w}" class="${w === aktivW ? "aktiv" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
-      <button id="kwVLAus" data-tip="Vollbild beenden (Esc)">${IC.vollAus}</button>`;
-    $("#kwVLAus", l).onclick = () => vollbild(false);
+  function verlassen() {
+    let ziel = sessionStorage.getItem("gsp.kwZurueck") || "#/";
+    if (/^#\/klasse/.test(ziel)) ziel = "#/";
+    location.hash = ziel;
   }
-  /* Ruhe: nach 3,5 s ohne Bewegung Leisten und Mauszeiger ausblenden (nur im Vollbild) */
+  /* obere Leiste: Werkzeuge in der Mitte, rechts Vollbild-Schalter und Schließen */
+  function oben() {
+    let l = $("#kwVL"), x = $("#kwX");
+    if (!l) { l = document.createElement("div"); l.id = "kwVL"; l.className = "kw-vl"; document.body.append(l); }
+    if (!x) { x = document.createElement("div"); x.id = "kwX"; x.className = "kw-x"; document.body.append(x); }
+    if (!aktivW) { l.hidden = x.hidden = true; return; }
+    l.hidden = x.hidden = false;
+    const k = klasse();
+    l.innerHTML = `<nav>${REIHE.map(w => `<a href="#/klasse/${w}" class="${w === aktivW ? "aktiv" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
+      ${D.klassen.length > 1 ? `<label class="kw-klassenwahl">${ic("M4 20v-1a5 5 0 0 1 10 0v1M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M17 20v-1a4 4 0 0 0-3-3.9M15.5 4.2a3.5 3.5 0 0 1 0 6.6")}<select id="kwKlasse">${D.klassen.map(x => `<option value="${x.id}" ${x === k ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label>` : ""}`;
+    x.innerHTML = `${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
+      <button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`;
+    $("#kwKlasse", l)?.addEventListener("change", e => { D.aktiv = e.target.value; speichern(); zeige(aktivW, ctx); });
+    $(".kw-x-zu", x).onclick = verlassen;
+    $(".kw-x-voll", x)?.addEventListener("click", () => echt(!fsEl()));
+  }
+  /* oberen Rand beobachten */
+  let obenT = 0;
+  function obenZeigen(an, dauer) {
+    clearTimeout(obenT);
+    if (an) { document.body.classList.add("kw-oben"); if (dauer) obenT = setTimeout(() => obenZeigen(false), dauer); }
+    else obenT = setTimeout(() => { if (!$(".kw-vl:hover, .kw-x:hover") && !$("#kwKlasse:focus")) document.body.classList.remove("kw-oben"); else obenZeigen(true, 1500); }, 700);
+  }
+  addEventListener("pointermove", e => {
+    if (!aktivW || e.pointerType === "touch") return;
+    if (e.clientY < 70) obenZeigen(true); else if (e.clientY > 150 && document.body.classList.contains("kw-oben")) obenZeigen(false);
+  }, { passive: true });
+  document.addEventListener("pointerleave", e => { if (aktivW && e.clientY <= 4) obenZeigen(true); });
+  addEventListener("pointerdown", e => { if (aktivW && e.pointerType === "touch" && !e.target.closest?.(".kw-vl, .kw-x")) obenZeigen(true, 4000); }, { passive: true, capture: true });
+
+  /* Ruhe: nach 3,5 s ohne Bewegung Steuerleiste und Mauszeiger ausblenden */
   let ruheT = 0;
   function wach() {
     document.body.classList.remove("kw-ruhig"); clearTimeout(ruheT);
-    if (!vollAn()) return;
+    if (!aktivW) return;
     ruheT = setTimeout(function ruhe() {
-      if ($(".kw-pop") || $(".kw-dock:hover, .kw-vl:hover") || document.activeElement?.matches?.("input, textarea, select, [contenteditable]")) { ruheT = setTimeout(ruhe, 2000); return; }
+      if ($(".kw-pop") || $(".kw-dock:hover, .kw-vl:hover, .kw-x:hover") || document.activeElement?.matches?.("input, textarea, select, [contenteditable]")) { ruheT = setTimeout(ruhe, 2000); return; }
       document.body.classList.add("kw-ruhig");
     }, 3500);
   }
-  ["pointermove", "pointerdown", "keydown", "wheel"].forEach(ev => addEventListener(ev, () => { if (vollAn()) wach(); }, { passive: true, capture: true }));
-  /* Esc verlässt zuerst das Vollbild, „v“ schaltet es um */
+  ["pointermove", "pointerdown", "keydown", "wheel"].forEach(ev => addEventListener(ev, () => { if (aktivW) wach(); }, { passive: true, capture: true }));
+  /* Esc schließt (offenes Popover zuerst), „v“ schaltet das Vollbild des Browsers */
   document.addEventListener("keydown", e => {
     if (!aktivW || !/^#\/klasse/.test(location.hash)) return;
     if (e.target.matches?.("input, textarea, select") || e.target.isContentEditable || e.ctrlKey || e.altKey || e.metaKey) return;
-    if (e.key === "Escape" && vollAn()) { e.preventDefault(); e.stopImmediatePropagation(); vollbild(false); }
-    else if (e.key === "v") { e.preventDefault(); vollbild(); }
+    if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if ($(".kw-pop")) $(".kw-pop").remove(); else verlassen(); }
+    else if (e.key === "v") { e.preventDefault(); echt(!fsEl()); }
   }, true);
-  /* Seite verlassen: Werkzeug aufräumen (Mikrofon aus usw.), Vollbild beenden */
+  /* Seite verlassen: Werkzeug aufräumen (Mikrofon aus usw.), Tafelansicht und Vollbild beenden */
   addEventListener("hashchange", () => {
     if (!/^#\/klasse/.test(location.hash)) {
-      if (aktivW) W[aktivW].weg?.(); aktivW = null; document.body.classList.remove("kw-modus");
-      if (vollAn()) vollbild(false); $(".kw-pop")?.remove();
+      if (aktivW) W[aktivW].weg?.(); aktivW = null;
+      document.body.classList.remove("kw-modus", "kw-voll", "kw-ruhig", "kw-oben");
+      if (fsEl()) echt(false);
+      $(".kw-pop")?.remove(); oben();
     }
     timerChip();
   });
@@ -138,7 +168,7 @@
     /* im Vollbild fehlt die Kopfzeile: dort zeigt eine kleine Uhr oben rechts den laufenden Timer */
     let mini = $("#kwMini");
     if (!mini) { mini = document.createElement("a"); mini.id = "kwMini"; mini.className = "kw-mini-timer"; mini.href = "#/klasse/timer"; document.body.append(mini); }
-    const miniZeigen = vollAn() && aktivW && aktivW !== "timer" && (T.laeuft || T.fertig);
+    const miniZeigen = aktivW && aktivW !== "timer" && (T.laeuft || T.fertig);
     mini.hidden = !miniZeigen;
     if (miniZeigen) { mini.classList.toggle("fertig", T.fertig); mini.innerHTML = ic(UHR) + `<b>${T.fertig ? "0:00" : zeit(T.modus === "ab" ? T.rest : T.gelaufen)}</b>`; }
     let chip = $("#kwTimerChip");
@@ -193,6 +223,6 @@
 
   window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, weg, wegSetzen, anwesend, niveau, einst,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
-    get aktiv() { return aktivW; }, neu: () => zeige(aktivW, ctx), vollbild, get voll() { return vollAn(); }, ICON_EINST, AUGE, AUGE_ZU };
+    get aktiv() { return aktivW; }, neu: () => zeige(aktivW, ctx), verlassen, ICON_EINST, AUGE, AUGE_ZU };
   timerTakt();
 })();
