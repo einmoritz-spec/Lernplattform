@@ -5,12 +5,33 @@ klassen: 1, 2, 3, 4
 kurz: Wünsche und Bedürfnisse, Taschengeld, Werbung durchschauen und nachhaltig einkaufen.
 lehrplan: lsa-s12-arbeit, lsa-s34-konsum, he-s-gesellschaft, th26-s-25, th15-s-23, he-s-beurteilen, pr-sowi-tb4, pr-med, pr-ne, pr-sowi-dah4
 bild: sachunterricht/einkauf.svg
-buch: mle 2, 5–8 | mfj 32–33
+buch: mle 2, 5–8 | mfj 32–33 | gvs 7–28 | mat gvs:1, gvs:2, gvs:3, gvs:4, gvs:5, gvs:6, gvs:7
 schlagworte: Konsum, Bedürfnis, Wunsch, Taschengeld, sparen, Werbung, Influencer, Produktkette, Lieferkette, nachhaltig einkaufen, fairer Handel, ökologischer Fußabdruck, Siegel, Lebensmittel einkaufen, Kassenzone, Quengelzone, Platzierung, Fruchtjoghurt, Zutatenliste, Unverpackt, Hofladen, Wochenmarkt, Nudging
 ---
 ## Sachinfo
 ### Bedürfnisse und Wünsche
 **Grundbedürfnisse** (Essen, Trinken, Kleidung, Wohnen, Sicherheit, Gesundheit, Zuneigung) sind lebensnotwendig. **Wünsche** (Spielzeug, Handy, Marken) gehen darüber hinaus. Kinder unterscheiden **brauchen** und **wollen**. Mit **Taschengeld** lernen sie planen, sparen und abwägen.
+
+### Wünsche und Bedürfnisse im Heft „Geld verstehen“ [[gvs 7]]
+„Ein Wunsch ist etwas, das du gerne haben möchtest, aber nicht unbedingt brauchst, z. B. neues Spielzeug.“ – „Ein Bedürfnis ist etwas, das du wirklich zum Leben brauchst, z. B. Essen, Wasser, Schlaf, Kleidung, ein Zuhause.“
+
+### Taschengeld [[gvs 8–12, 33]]
+„Taschengeld ist das Geld, das du regelmäßig von deinen Eltern bekommst. Es ist dein eigenes Geld, mit dem du üben kannst, verantwortungsvoll umzugehen.“ Wie viel Taschengeld ein Kind bekommt, hängt vom Alter und den Regeln der Familie ab; feste Regeln gibt es nicht, aber Empfehlungen. Das Heft nennt pro Woche: **8 Jahre 3–3,50 €, 9 Jahre 3,50–4 €, 10 Jahre 5–5,60 €** (Stand Mai 2025). Ein **Budgetplaner** hilft, Ausgaben und Ziele im Blick zu behalten [[mat gvs:2]], ein **Taschengeldtagebuch**, Einnahmen und Ausgaben festzuhalten [[mat gvs:3]].
+
+### Der Taschengeldparagraph [[bgb 1]]
+Kinder unter 7 Jahren sind **geschäftsunfähig** (§ 104 BGB). Ab 7 Jahren sind sie **beschränkt geschäftsfähig**: Verträge brauchen grundsätzlich die Zustimmung der Eltern (§ 106 BGB). Der **Taschengeldparagraph** (§ 110 BGB) macht eine Ausnahme: Ein Kauf ist von Anfang an wirksam, wenn das Kind mit Geld bezahlt, das ihm **zu diesem Zweck oder zur freien Verfügung** überlassen wurde – also z. B. mit seinem Taschengeld. Eine feste Betragsgrenze nennt das Gesetz nicht; entscheidend ist, ob das Geld dafür überlassen wurde. Ratenkäufe oder Verträge mit laufenden Kosten (z. B. ein Handyvertrag) sind nicht gedeckt, weil das Kind die Leistung nicht sofort vollständig bezahlt.
+
+### Budget [[gvs 20–22]]
+Budget „wird ‚Büdschee‘ ausgesprochen und ist grundsätzlich das Geld, das einem zur Verfügung steht. Ein Budgetplan ist ein Plan, mit dem man sein Geld so einteilt, dass man genug für alle wichtigen Dinge hat und sich auch noch etwas für später aufheben kann.“ Kinder üben mit einem festen Budget (50 €) [[mat gvs:5]] und einem Monatsplan aus Taschengeld und Geldgeschenk [[mat gvs:6]].
+
+### Waren und Dienstleistungen [[gvs 14]]
+„Früher tauschten die Menschen Dinge, die sie hatten, gegen Dinge, die sie brauchten. Heute benutzen wir Geld, um Waren (Sachen, die wir kaufen) und Dienstleistungen (Arbeiten, die für uns gemacht werden) zu bezahlen.“ [[mat gvs:4]]
+
+### Bewusste Kaufentscheidung [[gvs 17]]
+„Bevor du dein Geld ausgibst, ist es wichtig, darüber nachzudenken, ob du etwas wirklich brauchst, und ob es seinen Preis wert ist. Das nennt man eine bewusste Kaufentscheidung treffen.“ Checkliste [[mat gvs:1]]: Brauche ich das wirklich? · Habe ich etwas Ähnliches zu Hause? · Werde ich den Artikel oft benutzen? · Kann ich mir das leisten? · Hat der Artikel eine gute Qualität? · Werde ich durch Werbung oder Trends beeinflusst? · Gibt es günstigere Alternativen? · Kann ich das später noch kaufen?
+
+### Wo kaufe ich ein? [[gvs 28]]
+Einkaufsorte im Vergleich [[mat gvs:7]]: **Supermarkt** – große Auswahl, meist günstige Preise; oft sehr voll, viele verarbeitete Produkte. **Wochenmarkt** – frische, regionale Produkte, unterstützt lokale Bauern; weniger Auswahl, höhere Preise. **Internet** – bequem von zu Hause, schnellerer Produkt- und Preisvergleich; keine persönliche Beratung, Versandkosten.
 
 ### Geld und Einkaufen
 **Preise vergleichen**, **sparen**, **Budget**, **Kassenzettel lesen**, **Garantie**, **Umtausch**. Bezahlen mit Bargeld, Karte, Handy. **Online einkaufen** hat Risiken (Datenschutz, Abzocke).
@@ -43,7 +64,9 @@ Gruppendruck („Alle haben das“). Kinder lernen, **Nein zu sagen**; **Wert** 
 - „Teuer ist immer besser.“
 
 ## Für Kinder
-Ein **Bedürfnis** brauchst du zum Leben, zum Beispiel Essen. Ein **Wunsch** wäre schön, aber nicht nötig, zum Beispiel ein neues Spiel.
+Ein **Wunsch** ist etwas, das du gerne haben möchtest, aber nicht unbedingt brauchst, z. B. neues Spielzeug. Ein **Bedürfnis** ist etwas, das du wirklich zum Leben brauchst, z. B. Essen, Wasser, Schlaf, Kleidung, ein Zuhause.
+
+**Bevor du Geld ausgibst:** Brauche ich das wirklich? Kann ich mir das leisten? Kann ich das später noch kaufen?
 
 **Werbung** will, dass du etwas kaufst. Frag dich: **Brauche** ich das wirklich?
 
@@ -68,6 +91,7 @@ gruppe: Süße Speisen
 :::
 
 ## Unterrichtsideen
+- **Heft „Geld verstehen“ (Kl. 3/4):** Wünsche und Bedürfnisse ordnen, Taschengeld vergleichen, Budget planen, Tauschen und Geld, Kaufentscheidung mit Checkliste, Rezept „Gemüsegesichter“ einkaufen und Preise vergleichen [[mat gvs:8]], Einkaufsorte vergleichen. Die Aufgaben zum Taschengeldparagraphen im Heft vereinfachen zu stark – Sachinfo oben nutzen. [[gvs 7–28]]
 - **Werbedetektive:** Werbespots, Anzeigen und andere Werbung sammeln und untersuchen.
 - **Tauschbörse** in der Klasse.
 - **Schoko-Weg** auf der Weltkarte.
@@ -98,7 +122,10 @@ gruppe: Süße Speisen
 - nachhaltig: so, dass es auch für später reicht
 - Siegel: Zeichen für bestimmte Eigenschaften eines Produkts
 - Fairtrade: Fairer Handel
-- Taschengeld: Geld für Kinder
+- Taschengeld: Geld, das du regelmäßig von deinen Eltern bekommst
+- Budget: das Geld, das einem zur Verfügung steht
+- Dienstleistung: Arbeit, die für uns gemacht wird
+- Taschengeldparagraph: Gesetz (§ 110 BGB), nach dem Kinder mit ihrem Taschengeld selbst einkaufen dürfen
 
 ## Bücher und Medien
 - Verbraucherzentralen: Materialien für die Grundschule

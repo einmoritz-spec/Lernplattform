@@ -116,7 +116,7 @@ Auf dem Preisschild steht **2,50 €**. Das sind 2 Euro und 50 Cent.
 - **Prospektrechnen:** Einkaufsliste mit 10 € Budget planen. [[ohne Beleg]]
 - **Münz-Fühlspiel:** Münzen ertasten (Rand, Größe, Dicke). [[ohne Beleg]]
 - **Flohmarkt:** Eigene Gegenstände mit Preisen anbieten, Einnahmen berechnen. [[ohne Beleg]]
-- **Taschengeld-Plan:** Ein Monat Taschengeld: Was kaufe ich, was spare ich? [[ohne Beleg]]
+- **Budgetplan:** Turnja bekommt 5 € Taschengeld pro Woche und 20 € von der Oma – wie viel Geld hat sie nach vier Wochen? Was ist wichtig, was unwichtig? Mit einem Budget von 50 € auswählen und die Summe berechnen. [[gvs 21–22]] [[mat gvs:5]] [[mat gvs:6]]
 - **Münzen-Forschung:** Bildseite, Wertseite, Land; Münzdurchreiben mit Bleistift. [[ohne Beleg]]
 - **Geld im Wandel:** Tauschhandel, Muscheln, Münzen, Papiergeld und Karten – eine Zeitleiste. [[ohne Beleg]]
 

@@ -8295,5 +8295,26 @@
       "zusatz": "Arbeitsheft",
       "verlag": "ZUM-Wiki"
     }
+  },
+  {
+    "id": "bgb",
+    "kurz": "Bürgerliches Gesetzbuch (§§ 104, 106, 110)",
+    "titel": "Bürgerliches Gesetzbuch (BGB) – §§ 104, 106, 110 (Geschäftsfähigkeit, Taschengeldparagraph)",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz / Bundesamt für Justiz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/bgb/__110.html",
+    "web": true,
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "ohneJahr": true,
+      "titel": "Bürgerliches Gesetzbuch (BGB): § 110 Bewirken der Leistung mit eigenen Mitteln",
+      "url": "https://www.gesetze-im-internet.de/bgb/__110.html"
+    }
   }
 ]

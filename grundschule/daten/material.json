@@ -2326,5 +2326,37 @@
    "bilder/material/miag-4-1.webp",
    "bilder/material/miag-4-2.webp"
   ]
+ },
+ "gvs:1": {
+  "titel": "Checkliste: Bewusste Kaufentscheidung",
+  "bild": "bilder/material/gvs-1.webp"
+ },
+ "gvs:2": {
+  "titel": "Budgetplaner für dein Taschengeld",
+  "bild": "bilder/material/gvs-2.webp"
+ },
+ "gvs:3": {
+  "titel": "Taschengeldtagebuch",
+  "bild": "bilder/material/gvs-3.webp"
+ },
+ "gvs:4": {
+  "titel": "Waren und Dienstleistungen haben einen Wert",
+  "bild": "bilder/material/gvs-4.webp"
+ },
+ "gvs:5": {
+  "titel": "Budget: Was kaufst du für 50 €?",
+  "bild": "bilder/material/gvs-5.webp"
+ },
+ "gvs:6": {
+  "titel": "Einen Budgetplan erstellen",
+  "bild": "bilder/material/gvs-6.webp"
+ },
+ "gvs:7": {
+  "titel": "Wo kaufe ich ein?",
+  "bild": "bilder/material/gvs-7.webp"
+ },
+ "gvs:8": {
+  "titel": "Einkaufen: Gemüsegesichter und Preisvergleich",
+  "bild": "bilder/material/gvs-8.webp"
  }
 }
