@@ -241,7 +241,7 @@ function rendereInnen(b, c, nr) {
     const feld = haupt && body.h ? { t: "feld", k: haupt, x: 0, y: 0, w: c.w, h: body.h } : null;
     if (a) {
       const off = a.h + (body.h ? 2 : 0);
-      r = { autoSk: body.autoSk, eng, kopfSvg: a.svg, bodySvg: body.svg, h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh, kante: body.kante,
+      r = { autoSk: body.autoSk, eng, platzEng: body.platzEng, kopfSvg: a.svg, bodySvg: body.svg, h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh, kante: body.kante,
         zonen: [a.zone, ...(a.nrZone ? [a.nrZone] : []), ...(feld ? [{ ...feld, y: off }] : []), ...(body.zonen || []).map(z => ({ ...z, y: z.y + off }))] };
     } else r = { ...body, eng, br: body.br || [], kopfH: 0, zonen: [...(feld ? [feld] : []), ...(body.zonen || [])] };
     r.tx = tx;

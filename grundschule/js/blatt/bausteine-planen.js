@@ -9,7 +9,7 @@ const FEIN = "#9aa5b1";
 const T = (text, o, c) => AB.satzSprache ? AB.satzSprache(text, o, c) : satz(text, o);
 const TAGE = ["Mo", "Di", "Mi", "Do", "Fr"];
 /* feste Texte für die Übersetzungsprüfung (tools/sprachen_pruefen.py) */
-const FEST = ["Fach", "Aufgabe", "Material", "erledigt", "geprüft", "Station", "Pflichtaufgabe", "Wahlaufgabe", "Woche", "Unterschrift der Eltern", "Punkte", "Note", "Erreichte Punkte", ...TAGE];
+const FEST = ["Fach", "Aufgabe", "Material", "erledigt", "geprüft", "Station", "Pflichtaufgabe", "Wahlaufgabe", "Woche", "Unterschrift der Eltern", "Punkte", "Note", "Erreichte Punkte", "Tag", ...TAGE];
 AB.festeTexte = [...(AB.festeTexte || []), ...FEST];
 
 /* Zeilen „A | B | C“ – gespeichert bleibt Text (alte Blätter, Word-Export, Übersetzung).
@@ -82,6 +82,7 @@ function tabZonen(tab, sp, y0, c, o) {
     const ry = y + y0;
     if (s.art === "art") zonen.push({ t: "klick", x, y: ry, w, h, klick: b => o.setze(b, zi, s.feld, v => istWahl(v) ? "P" : "W") });
     else if (s.art === "soz") zonen.push({ t: "klick", x, y: ry, w, h, klick: b => o.setze(b, zi, s.feld, sozWeiter) });
+    else if (s.wahl) zonen.push({ t: "klick", x, y: ry, w, h, klick: b => o.setze(b, zi, s.feld, wahlWeiter(s.wahl)) });
     else if (!s.art || s.art === "text") zonen.push({ t: "text", k: o.k, plain: true, einzeilig: !s.mehrzeilig, tab: true, x: x + .3, y: ry + .3, w: w - .6, h: h - .6, size: c.size, lh: 1.45,
       bg: s.fill?.(tab.zeile?.(zi) || [], zi) || undefined, zeile: zi, spalte: i, nachUnten: true,
       lies: b => o.lies(b)[zi]?.[s.feld] ?? "", schreib: (b, v) => o.setze(b, zi, s.feld, () => v), neueZeile: b => o.neueZeile(b, zi) });
@@ -98,7 +99,7 @@ function namenZeile(c, y, mitWoche, woche) {
     const w = AB.satzSprache ? AB.satzSprache("Woche", { fam: c.fam, size: fs, w: 30, x0: 0, y0: 0 }, c) : satz("Woche", { fam: c.fam, size: fs, w: 30 });
     const x0 = ende + 5; svg += S.g(x0, y + 5 - fs * PT * .9, w.svg); const lx = x0 + txtBreite("Woche", { fam: c.fam, size: fs }) + 3;
     svg += S.linie(lx, y + 5.4, c.w, y + 5.4, { farbe: FEIN, d: .3 });
-    if (woche) svg += satz(String(woche), { fam: c.fam, size: fs, w: c.w - lx - 1, x0: lx + 1, y0: y + 5 - fs * PT * .9 }).svg;
+    if (wocheDruck(woche)) svg += satz(wocheDruck(woche), { fam: c.fam, size: fs, w: c.w - lx - 1, x0: lx + 1, y0: y + 5 - fs * PT * .9 }).svg;
     zone = { t: "text", k: "woche", plain: true, einzeilig: true, x: lx, y: y - .5, w: c.w - lx, h: 6.6, size: fs, lh: 1.2 };
   }
   return { svg, h: 9, zone };
@@ -146,17 +147,61 @@ function wocheWeiter(text) {
 }
 AB.wocheWeiter = wocheWeiter;
 
+/* ---------- Eigene Spalten (plan/WOCHENPLAN_VOLLBILD_PLAN.md) ----------
+   d.spalten = [{ id, name, art: "text" | "box" | "wahl", o: "Mo, Di", i: Platz in der Zeile }]; Werte stehen im Zeilentext ab Platz 6 (Wochenplan: 7, Platz 6 = Tag) */
+const nVon = (b, basis) => Math.max(basis, ...(b.spalten || []).map(s => +s.i + 1), b.tag ? 7 : 0);
+const optionen = s => String(s.o || "").split(",").map(x => x.trim()).filter(Boolean);
+const wahlWeiter = opts => v => { const l = ["", ...opts], i = l.indexOf(String(v || "").trim()); return l[(i + 1) % l.length]; };
+function eigeneSpalten(d, roh, c) {
+  const kopfB = t => txtBreite(t, { fam: c.fam, size: c.size * .82 }) + 3.4, inhB = i => Math.max(0, ...roh.map(t => txtBreite(String(t[i] || ""), { fam: c.fam, size: c.size }))) + 3.4;
+  return (d.spalten || []).filter(s => s && String(s.name || "").trim() || s?.art === "box").map(s => {
+    const k = String(s.name || "").trim();
+    if (s.art === "box") return { k, w: Math.max(9, Math.min(26, kopfB(k))), art: "box" };
+    const opts = s.art === "wahl" ? optionen(s) : null;
+    const w = Math.max(10, Math.min(Math.max(26, c.w * .16), Math.max(kopfB(k), inhB(s.i), opts ? Math.max(0, ...opts.map(o => txtBreite(o, { fam: c.fam, size: c.size }) + 3.4)) : 0)));
+    return { k, w, feld: +s.i, wahl: opts, mitte: !!opts, eigen: true };
+  });
+}
+AB.planNeueSpalte = (d, basis) => { const i = Math.max(basis, ...(d.spalten || []).map(s => +s.i + 1)); return { id: Math.random().toString(36).slice(2, 8), name: "", art: "text", o: "", i }; };
+
+/* ---------- Wochen: jede Woche hat ihre eigene Liste (d.plaene, Schlüssel = Montag „JJJJ-MM-TT“); gezeigt und gedruckt wird d.zeilen ---------- */
+const isoVon = dt => `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, "0")}-${String(dt.getDate()).padStart(2, "0")}`;
+const ausIso = s => { const [j, m, t] = String(s).split("-").map(Number); return new Date(j, m - 1, t); };
+const montag = dt => plus(dt, 1 - (dt.getDay() || 7));
+function montagVon(d) {
+  if (d.mo) return ausIso(d.mo);
+  const m = String(d.woche || "").match(/(\d{1,2})\.\s*[–-]\s*(\d{1,2})\.(\d{1,2})\.|(\d{1,2})\.(\d{1,2})\./), heute = new Date();
+  if (m) { const tag = +(m[1] || m[4]), mon = +(m[3] || m[5]), j = heute.getFullYear() + (mon < heute.getMonth() + 1 - 6 ? 1 : mon > heute.getMonth() + 1 + 6 ? -1 : 0); return montag(new Date(j, (m[1] && +m[1] > +m[2] ? mon - 2 : mon - 1), tag)); }
+  return montag(heute.getDay() === 6 || heute.getDay() === 0 ? plus(heute, 2) : heute);
+}
+const PLAN_FELDER = ["zeilen", "leer"];
+AB.planWoche = {
+  montag: montagVon, kw, text: wocheAb, iso: isoVon,
+  /* um n Wochen weiter: aktuelle Liste ablegen, Zielwoche laden – oder (neu) die aktuelle Liste als Vorlage behalten */
+  wechsel(d, n) {
+    const mo = montagVon(d), ziel = plus(mo, 7 * n), k0 = isoVon(mo), k1 = isoVon(ziel);
+    d.plaene = { ...(d.plaene || {}) }; d.plaene[k0] = Object.fromEntries(PLAN_FELDER.map(f => [f, d[f]]));
+    const neu = d.plaene[k1]; if (neu) { PLAN_FELDER.forEach(f => { if (neu[f] !== undefined) d[f] = neu[f]; }); delete d.plaene[k1]; }
+    d.mo = k1; d.woche = wocheAb(ziel);
+  },
+  /* frühere/spätere Wochen dieses Plans (ohne die gezeigte) */
+  liste: d => Object.entries(d.plaene || {}).sort((a, b) => b[0].localeCompare(a[0])).map(([k, p]) => ({ k, text: wocheAb(ausIso(k)), n: zeilenVon(p.zeilen, 6).length, p })),
+  uebernehmen(d, k) { const p = d.plaene?.[k]; if (p) d.zeilen = p.zeilen; },
+};
+/* auf dem Kinderblatt keine KW, nur die Daten */
+const wocheDruck = s => String(s || "").replace(/^\s*KW\s*\d+\s*[·•,:–-]?\s*/i, "").trim();
+
 /* ---------- Wochenplan ---------- */
-const WP = 6; // Fach | Aufgabe | Material | P/W | Sozialform | Minuten
+const WP = 6; // Fach | Aufgabe | Material | P/W | Sozialform | Minuten (Platz 6 = Tag, ab 7 eigene Spalten)
 const wpLeer = () => ["", "", "", "P", "", ""];
 const wpSetze = (b, zi, feld, fn) => {
-  const r = zeilenVon(b.zeilen, WP); let neu = 0;
+  const r = zeilenVon(b.zeilen, nVon(b, WP)); let neu = 0;
   while (r.length <= zi) { r.push(wpLeer()); neu++; }
   r[zi][feld] = fn(r[zi][feld]); if (neu) b.leer = Math.max(0, (+b.leer || 0) - neu);
   b.zeilen = zeilenText(r);
 };
 const wpNeueZeile = (b, zi) => {
-  const r = zeilenVon(b.zeilen, WP), leer = +b.leer || 0;
+  const r = zeilenVon(b.zeilen, nVon(b, WP)), leer = +b.leer || 0;
   if (zi < r.length + leer - 1) return;                 // nicht die letzte Zeile: Enter geht nur nach unten
   if (leer) b.leer = leer + 1; else { r.push(wpLeer()); b.zeilen = zeilenText(r); }
 };
@@ -166,7 +211,7 @@ baustein("wochenplan", {
   neu: () => ({ anw: "Bearbeite die Aufgaben. Hake ab, was du geschafft hast.", kopf: true, woche: "",
     zeilen: "Mathematik | Buch S. 34, Nr. 1–3 | Buch | P\nDeutsch | Lies den Text „Der Igel“. | Arbeitsblatt | P\nSachunterricht | Steckbrief zum Igel | Sachbuch | W",
     material: true, kontrolle: true, gefuehl: false, legende: true, eltern: false, leer: 2, fachFarbe: true, abhaken: "erledigt" }),
-  f: [{ t: "zeilen", k: "zeilen", l: "Aufgaben", n: WP, neu: "Aufgabe", leerZeile: wpLeer(), sp: [
+  f: [{ t: "zeilen", k: "zeilen", l: "Aufgaben", n: WP, neu: "Aufgabe", leerZeile: wpLeer(), vollbild: true, sp: [
       { i: 0, art: "vor", l: "Fach", vor: "fach", w: 108, ton: true },
       { i: 1, art: "text", l: "Aufgabe", haupt: true },
       { i: 3, art: "pw" },
@@ -178,23 +223,25 @@ baustein("wochenplan", {
     { t: "zahl", k: "leer", l: "Leere Zeilen", min: 0, max: 10, step: 1 },
     { t: "wahl", k: "abhaken", l: "Abhaken", o: [["erledigt", "erledigt"], ["tage", "Mo – Fr"]] },
     { t: "an", k: "kopf", l: "Name und Woche" }, { t: "an", k: "fachFarbe", l: "Fächer farbig" }, { t: "an", k: "material", l: "Spalte Material" },
-    { t: "an", k: "sozial", l: "Spalte Sozialform" }, { t: "an", k: "zeit", l: "Spalte Zeit (Minuten)" },
+    { t: "an", k: "sozial", l: "Spalte Sozialform" }, { t: "an", k: "zeit", l: "Spalte Zeit (Minuten)" }, { t: "an", k: "tag", l: "Spalte Tag (Mo–Fr)" },
     { t: "an", k: "kontrolle", l: "Spalte „geprüft“ (Lehrkraft)" }, { t: "an", k: "gefuehl", l: "Smileys zur Selbsteinschätzung" },
     { t: "an", k: "legende", l: "Legende Pflicht/Wahl" }, { t: "an", k: "eltern", l: "Unterschrift der Eltern" }],
   aktion: {
-    naechsteWoche(d) { d.woche = wocheWeiter(d.woche); if (d.kopf === false) d.kopf = true; },
-    aufgabenLeeren(d) { d.zeilen = zeilenText(zeilenVon(d.zeilen, WP).map(t => [t[0], "", "", t[3] || "P", t[4], ""])); },
+    naechsteWoche(d) { AB.planWoche.wechsel(d, 1); if (d.kopf === false) d.kopf = true; },
+    aufgabenLeeren(d) { d.zeilen = zeilenText(zeilenVon(d.zeilen, nVon(d, WP)).map(t => [t[0], "", "", t[3] || "P", t[4], "", ...t.slice(6).map(() => "")])); },
   },
   render(d, c) {
     let svg = "", y = 0; const zonen = [];
     if (d.kopf !== false) { const k = namenZeile(c, y, true, d.woche); svg += k.svg; if (k.zone) zonen.push(k.zone); y += k.h + 2; }
-    const roh = zeilenVon(d.zeilen, WP), leer = Math.max(0, +d.leer || 0), mat = d.material !== false;
+    const roh = zeilenVon(d.zeilen, nVon(d, WP)), leer = Math.max(0, +d.leer || 0), mat = d.material !== false;
     const breit = (i, min, max) => Math.max(min, Math.min(max, Math.max(0, ...roh.map(t => txtBreite(t[i], { fam: c.fam, size: c.size }))) + 4));
     const ton = d.fachFarbe ? z => fachTon(z[0]) : null;
     const sp = [{ k: "Fach", w: breit(0, 22, Math.min(40, c.w * .24)), feld: 0, fill: ton }, { k: "Aufgabe", w: 0, feld: 1, mehrzeilig: true },
       ...(mat ? [{ k: "Material", w: breit(2, Math.min(20, c.w * .14), Math.min(32, c.w * .18)), feld: 2 }] : []),
       ...(d.sozial ? [{ k: "", w: 9, art: "soz", feld: 4 }] : []),
       ...(d.zeit ? [{ k: "", w: breit(5, 10, 16), kopfSym: "zeit", feld: 5, mitte: true }] : []),
+      ...(d.tag ? [{ k: "Tag", w: Math.max(9, TAG_W(c) + 1.5), feld: 6, wahl: TAGE, mitte: true }] : []),
+      ...eigeneSpalten(d, roh, c),
       { k: "", w: 8, art: "art", feld: 3 },
       ...(d.abhaken === "tage" ? TAGE.map(t => ({ k: t, w: TAG_W(c), art: "box" })) : [{ k: "erledigt", w: BOX(c), art: "box" }]),
       ...(d.kontrolle !== false ? [{ k: "geprüft", w: BOX(c), art: "box" }] : []), ...(d.gefuehl ? SMILEYS : [])];
@@ -204,31 +251,32 @@ baustein("wochenplan", {
     if (c.w - fest() < ziel) for (const s of sp.filter(s => s.feld === 0 || s.feld === 2)) { const zuviel = ziel - (c.w - fest()); if (zuviel <= 0) break; s.w = Math.max(wort(s.feld), s.w - zuviel); }
     // immer noch eng: „geprüft“ als Symbol statt Wort
     const gp = sp.find(s => s.k === "geprüft"); if (gp && c.w - fest() < ziel) Object.assign(gp, { k: "", kopfSym: "pruefen", w: 8.5 });
+    const eng = c.w - fest() < Math.min(ziel, 55) * .9;   // Aufgabe schmaler als ca. 5 cm   // für den Vollbild-Planer: Aufgabenspalte trotzdem zu schmal → Querformat oder kleinere Schrift vorschlagen
     // Spalten mit Feld: Inhalt aus der Zeile; leere Zeilen ohne Pflicht-Punkt (wird beim Eintragen gesetzt)
     const zeilen = [...roh.map(t => sp.map(s => s.feld == null ? "" : s.art === "art" ? t[3] || "P" : t[s.feld] ?? "")), ...Array.from({ length: leer }, () => sp.map(s => s.art === "art" ? "-" : ""))];
     const tab = tabelle(c, sp, zeilen, { smileyKopf: true });
     tab.zeile = zi => roh[zi];
     svg += S.g(0, y, tab.svg); const br = tab.br.map(b => b + y);
-    zonen.push(...tabZonen(tab, sp, y, c, { k: "zeilen", lies: b => zeilenVon(b.zeilen, WP), setze: wpSetze, neueZeile: wpNeueZeile }));
+    zonen.push(...tabZonen(tab, sp, y, c, { k: "zeilen", lies: b => zeilenVon(b.zeilen, nVon(b, WP)), setze: wpSetze, neueZeile: wpNeueZeile }));
     y += tab.h + 2.5;
     if (d.legende !== false) { const l = legende(c, y); svg += l.svg; y += l.h + 1; }
     if (d.eltern) { const u = unterschrift(c, y); svg += u.svg; y += u.h; }
-    return { h: y, svg, br, zonen };
+    return { h: y, svg, br, zonen, platzEng: eng };
   },
 });
 
 /* ---------- Laufzettel für Stationen (zugleich Inhalt der Stationskarten) ---------- */
 const LZ = 6; // Station | P/W | Auftrag | Material | Sozialform | Minuten
 const lzLeer = () => ["", "P", "", "", "", ""];
-const lzSetze = (b, zi, feld, fn) => { const r = zeilenVon(b.zeilen, LZ); while (r.length <= zi) r.push(lzLeer()); r[zi][feld] = fn(r[zi][feld]); b.zeilen = zeilenText(r); };
-const lzNeueZeile = (b, zi) => { const r = zeilenVon(b.zeilen, LZ); if (zi < r.length - 1) return; r.push(lzLeer()); b.zeilen = zeilenText(r); };
+const lzSetze = (b, zi, feld, fn) => { const r = zeilenVon(b.zeilen, nVon(b, LZ)); while (r.length <= zi) r.push(lzLeer()); r[zi][feld] = fn(r[zi][feld]); b.zeilen = zeilenText(r); };
+const lzNeueZeile = (b, zi) => { const r = zeilenVon(b.zeilen, nVon(b, LZ)); if (zi < r.length - 1) return; r.push(lzLeer()); b.zeilen = zeilenText(r); };
 baustein("laufzettel", {
   name: "Laufzettel", kat: "material", ic: "M6 3h12v18H6zM9 7h.01M12 7h4M9 11h.01M12 11h4M9 15h.01M12 15h4",
   such: "laufzettel stationen stationenlernen lernzirkel werkstatt abhaken stationskarten",
   neu: () => ({ anw: "Bearbeite die Stationen. Hake ab, was du geschafft hast.", kopf: true,
     zeilen: "Messen mit dem Lineal | P | Miss die Länge von fünf Gegenständen auf deinem Tisch.\\nSchreibe die Ergebnisse in dein Heft. | Lineal, Heft | allein | 10\nLängen schätzen | P | Schätze zuerst, dann miss nach. | Maßband | partner | 15\nMaßband-Rallye | W | Findet etwas, das genau 1 m lang ist. | Maßband | gruppe | 15",
     kontrolle: true, gefuehl: true, legende: true }),
-  f: [{ t: "zeilen", k: "zeilen", l: "Stationen", n: LZ, neu: "Station", leerZeile: lzLeer(), nr: true, sp: [
+  f: [{ t: "zeilen", k: "zeilen", l: "Stationen", n: LZ, neu: "Station", leerZeile: lzLeer(), nr: true, vollbild: true, sp: [
       { i: 0, art: "text", l: "Station", haupt: true },
       { i: 1, art: "pw" },
       { i: 2, art: "lang", l: "Auftrag (für die Stationskarte)", mehr: true },
@@ -241,15 +289,16 @@ baustein("laufzettel", {
   render(d, c) {
     let svg = "", y = 0;
     if (d.kopf !== false) { const k = namenZeile(c, y, false); svg += k.svg; y += k.h + 2; }
-    const sp = [{ k: "", w: 10, art: "nr" }, { k: "Station", w: 0, feld: 0 }, ...(d.sozial ? [{ k: "", w: 9, art: "soz", feld: 4 }] : []), { k: "", w: 8, art: "art", feld: 1 }, { k: "erledigt", w: BOX(c), art: "box" },
+    const roh = zeilenVon(d.zeilen, nVon(d, LZ));
+    const sp = [{ k: "", w: 10, art: "nr" }, { k: "Station", w: 0, feld: 0 }, ...(d.sozial ? [{ k: "", w: 9, art: "soz", feld: 4 }] : []), ...eigeneSpalten(d, roh, c), { k: "", w: 8, art: "art", feld: 1 }, { k: "erledigt", w: BOX(c), art: "box" },
       ...(d.kontrolle !== false ? [{ k: "geprüft", w: BOX(c), art: "box" }] : []), ...(d.gefuehl !== false ? SMILEYS : [])];
-    const zeilen = zeilenVon(d.zeilen, LZ).map((t, i) => sp.map(s => s.art === "nr" ? String(i + 1) : s.feld == null ? "" : s.art === "art" ? t[1] || "P" : t[s.feld]));
-    const tab = tabelle(c, sp, zeilen, { smileyKopf: true, minH: 10 });
+    const zeilen = roh.map((t, i) => sp.map(s => s.art === "nr" ? String(i + 1) : s.feld == null ? "" : s.art === "art" ? t[1] || "P" : t[s.feld]));
+    const tab = tabelle(c, sp, zeilen, { smileyKopf: true, minH: 10 }), eng = c.w - sp.reduce((x, q) => x + (q.w || 0), 0) < Math.min(c.w * .3, 50);
     svg += S.g(0, y, tab.svg); const br = tab.br.map(b => b + y);
-    const zonen = tabZonen(tab, sp, y, c, { k: "zeilen", lies: b => zeilenVon(b.zeilen, LZ), setze: lzSetze, neueZeile: lzNeueZeile });
+    const zonen = tabZonen(tab, sp, y, c, { k: "zeilen", lies: b => zeilenVon(b.zeilen, nVon(b, LZ)), setze: lzSetze, neueZeile: lzNeueZeile });
     y += tab.h + 2.5;
     if (d.legende !== false) { const l = legende(c, y); svg += l.svg; y += l.h + 1; }
-    return { h: y, svg, br, zonen };
+    return { h: y, svg, br, zonen, platzEng: eng };
   },
 });
 

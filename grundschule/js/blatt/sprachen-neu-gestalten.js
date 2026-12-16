@@ -13,6 +13,7 @@ Station|Station|Станція|المحطة|İstasyon|Станция|ایستگ�
 Pflichtaufgabe|Compulsory task|Обов’язкове завдання|مهمة إلزامية|Zorunlu görev|Обязательное задание|تکلیف اجباری|Zadanie obowiązkowe|Sarcină obligatorie|لازمي دنده|ئەرکی ناچاری|Peywira mecbûrî|لازمی کام
 Wahlaufgabe|Optional task|Завдання на вибір|مهمة اختيارية|Seçmeli görev|Задание на выбор|تکلیف اختیاری|Zadanie do wyboru|Sarcină opțională|اختیاري دنده|ئەرکی هەڵبژاردەیی|Peywira bijarte|اختیاری کام
 Woche|Week|Тиждень|الأسبوع|Hafta|Неделя|هفته|Tydzień|Săptămâna|اونۍ|هەفتە|Hefte|ہفتہ
+Tag|Day|День|اليوم|Gün|День|روز|Dzień|Ziua|ورځ|ڕۆژ|Roj|دن
 Mo|Mon|Пн|إثنين|Pzt|Пн|دوشنبه|Pn|Lu|دوشنبه|دووشەممە|Duşem|پیر
 Di|Tue|Вт|ثلاثاء|Sal|Вт|سه‌شنبه|Wt|Ma|سه‌شنبه|سێشەممە|Sêşem|منگل
 Mi|Wed|Ср|أربعاء|Çar|Ср|چهارشنبه|Śr|Mi|چهارشنبه|چوارشەممە|Çarşem|بدھ

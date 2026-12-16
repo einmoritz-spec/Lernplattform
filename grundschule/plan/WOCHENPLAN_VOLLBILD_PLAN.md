@@ -1,0 +1,44 @@
+# Vollbild-Planer für Wochenplan, Laufzettel und Stationskarten
+
+Stand: 16. Dez. 2026 – umgesetzt (Etappe 1–4). Nach Mockups freigegeben (Mockup A „Liste mit Live-Blatt“ und C „Stationen-Werkstatt“; Wochenbrett B entfällt, weil Aufgaben selten Tagen zugeteilt werden). „(Vorschlag)“ = von Claude festgelegt.
+
+## Wozu
+Wochenpläne und Stationen bequem mit viel Platz bauen: alle Spalten nebeneinander, das echte Blatt live daneben, alte Wochen und häufige Aufgaben wiederverwenden. Nutzer ist nur Moritz.
+
+## Seine Vorgaben
+- Aufbau wie Mockup A, Stationen wie Mockup C.
+- KW nur im Editor; auf dem Kinderblatt stehen nur die Daten (z. B. „14.–18.12.“).
+- Eigene Spalten hinzufügen können.
+- Tage selten → kein Wochenbrett; stattdessen fertige Spalte „Tag“ (Mo–Fr) zum Einschalten (Vorschlag).
+- Zettel (Post-its) müssen im Planer überall funktionieren (Taste „n“, an Feldern, Zeilen, Karte, Leisten).
+- Der Planer erkennt, wenn der Plan über eine Seite läuft oder die Aufgaben-Spalte zu schmal wird, und schlägt Querformat bzw. kleinere Schrift (ganzes Blatt) vor – vorher ausprobiert, Klick übernimmt.
+
+## Nicht-Ziele
+- Kein Wochenbrett, kein Bild auf Stationskarten (war nur eine Idee).
+- Kein neues Speicherformat für die Zeilen: weiter Text mit „|“ (alte Blätter, Word, Übersetzung).
+
+## Approaches
+- **Gewählt:** eigener Vollbild-Planer (neue Datei js/blatt/plan-vollbild.js) über dem Editor, wie Baustein-Designer; schreibt in denselben Baustein, Vorschau über AB.layout/AB.seiteSvg.
+- Verworfen: Seitenleiste nur breiter ziehen (kein Platz für Vorschau und Spalten); Wochenbrett (selten gebraucht).
+
+## So funktioniert es
+- Öffnen: Knopf ⤢ im Zeilen-Editor der Seitenleiste; „Fertig“, ‹ Blatt oder Esc schließt.
+- Kopf: ‹ Blatt · Symbol + Name · Wochenschalter ‹ KW 51 · 14.–18. Dez. › (nur Wochenplan) · bei Stationen Umschalter Liste | Karten · Rückgängig/Wiederholen · Fertig.
+- Wochen: jede Woche hat ihre eigene Aufgabenliste im Baustein (d.plaene, Schlüssel = Montag). Weiterschalten auf eine neue Woche übernimmt die Aufgaben der aktuellen Woche als Vorlage; zurückschalten zeigt die alte Woche wieder. Gedruckt wird die gezeigte Woche.
+- Leiste: Spalten als Chips (Material, Sozialform, Zeit, Tag, Mo–Fr abhaken, geprüft, Smileys, Fächer farbig) + eigene Spalten + „+ Spalte“; Knopf „Nach Fach sortieren“.
+- Eigene Spalten: Name, Art „Text“ (in jeder Zeile eintragbar oder leer zum Ausfüllen), „Ankreuzen“ (leeres Kästchen) oder „Auswahl“ (feste Werte, z. B. Mo,Di,Mi); stehen auf dem Blatt vor ●/★. Gespeichert in eigenen Spaltenplätzen der Zeile (ab Platz 6), Spaltenliste in d.spalten.
+- Tabelle: eine Zeile je Aufgabe, alle Felder direkt bearbeitbar, Vorschläge für Fach/Material, Sozialform als drei Symbole, Pflicht/Wahl per Klick, Duplizieren/Löschen; Enter neue Zeile, ↑/↓ Zeile wechseln, Alt+↑/↓ verschieben, Ziehen am Griff.
+- Vorschau rechts: die echte Blattseite mit dem Baustein, aktualisiert sich beim Tippen; „Leere Zeilen − n +“.
+- Fuß: „Aus Woche … übernehmen“ (frühere Wochen dieses Plans), „Aufgabenspeicher“ (Aufgaben aus allen gespeicherten Plänen, suchbar, nach Fach; Klick fügt ein), Zusammenfassung „n Aufgaben · Pflicht · Wahl · ca. Min.“.
+- Stationen (Laufzettel bzw. Stationskarten vom Laufzettel): links Stationsliste (ziehen = Nummern), Mitte große Karte wie gedruckt zum direkten Hineinschreiben (Titel, Auftrag, Material, Zeit, Sozialform), unten Daumen aller Karten + Laufzettel; Ansicht „Liste“ = Tabelle wie beim Wochenplan mit Laufzettel-Vorschau.
+- Handy/Tablet: unter 1000 px Breite Vorschau als Umschalter, Tabelle als Karten untereinander (Vorschlag).
+
+## Zettel im Planer
+- Planer-Wurzel #abPlaner und feste ids für Bereiche, Zeilen (pvz-n), Zellen (pvc-Zeile-Spalte), Chips, Karten und Daumen; die Zettel merken sich den Kasten über die nächste id.
+- Inhalt (Tabelle, Karten, Vorschau) gehört zum Blatt, Bedienung (Kopf, Leiste, Fuß) zum Editor; solange der Planer offen ist, werden Zettel des verdeckten Editors ausgeblendet (zettel.js: DECKEL/OBEN).
+
+## Umsetzung
+1. Wochen-Logik + eigene Spalten + Tag-Spalte + Datum ohne KW im Druck (bausteine-planen.js).
+2. Vollbild-Planer Liste (plan-vollbild.js, CSS, Einstieg aus der Seitenleiste).
+3. Stationen-Ansicht.
+4. Prüfen (Screenshots Desktop/Handy/dunkel, Übersetzung), Push.

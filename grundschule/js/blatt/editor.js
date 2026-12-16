@@ -3903,6 +3903,15 @@ function rasterFeld(d, f) {
     <div class="reihe ab-raster-knoepfe"><button class="knopf" data-raster="z+">+ Zeile</button><button class="knopf" data-raster="z-">− Zeile</button><button class="knopf" data-raster="s+">+ Spalte</button><button class="knopf" data-raster="s-">− Spalte</button></div></div>`;
 }
 
+/* Vollbild-Planer für Wochenplan und Laufzettel (js/blatt/plan-vollbild.js, plan/WOCHENPLAN_VOLLBILD_PLAN.md) */
+function planerOeffnen(id, ansicht) {
+  if (!AB.planVollbild) return;
+  AB.planVollbild(id, {
+    doc: () => doc, merken, geaendert, rueck, vor, meldung,
+    stationenDazu(lzId) { const sk = { id: uid(), typ: "stationskarte", br: "1", ...B.stationskarte.neu(), quelle: "laufzettel", lz: lzId }; einfuegen(sk, idx(lzId) + 1); return sk; },
+    zu() { zeichne(); zeigeEig(); },
+  }, ansicht);
+}
 function bindeFelder(box, d, istBaustein) {
   const def = istBaustein && !wahlFrei ? B[d.typ] : null;
   const ziel = el => el.dataset.ziel === "doc" ? doc : d;
@@ -3940,7 +3949,7 @@ function bindeFelder(box, d, istBaustein) {
     delete d.buch; def?.gen?.(d); geaendert(struktur);
   }, { galerie: fertig => galerie(fertig, true), vorher: struktur => merken(!struktur) }));
   /* Zeilen-Editor (Wochenplan, Laufzettel …): plan/WOCHENPLAN_PLAN.md */
-  $$("[data-zeilen]", box).forEach(el => { const f = (B[d.typ]?.f || []).find(x => x.t === "zeilen" && x.k === el.dataset.zeilen); if (f) AB.zeilenBinden(el, d, f, { vorher: z => merken(z), nachher: st => geaendert(st) }); });
+  $$("[data-zeilen]", box).forEach(el => { const f = (B[d.typ]?.f || []).find(x => x.t === "zeilen" && x.k === el.dataset.zeilen); if (f) AB.zeilenBinden(el, d, f, { vorher: z => merken(z), nachher: st => geaendert(st), vollbild: () => planerOeffnen(d.id) }); });
   $$("[data-mehrliste]", box).forEach(seg => seg.onclick = e => {
     const bt = e.target.closest("button"); if (!bt) return; merken();
     const k = seg.dataset.mehrliste, set = new Set(d[k] || []); set.has(bt.dataset.v) ? set.delete(bt.dataset.v) : set.add(bt.dataset.v);
@@ -4019,7 +4028,8 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "runter") verschiebe(d.id, 1);
     else if (a === "weg") entferne(d.id);
     else if (a === "stationenDazu") { const sk = { id: uid(), typ: "stationskarte", br: "1", ...B.stationskarte.neu(), quelle: "laufzettel", lz: d.id }; einfuegen(sk, idx(d.id) + 1); meldung("Stationskarten eingefügt – sie zeigen alle Stationen dieses Laufzettels"); }
-    else if (a === "zumLaufzettel") { const lz = doc.bs.find(x => x.typ === "laufzettel" && x.id === d.lz) || doc.bs.find(x => x.typ === "laufzettel"); if (lz) { wahl = lz.id; wahlFrei = null; zeichne(); zeigeEig(); } else meldung("Auf diesem Blatt ist noch kein Laufzettel"); }
+    else if (a === "zumLaufzettel") { const lz = doc.bs.find(x => x.typ === "laufzettel" && x.id === d.lz) || doc.bs.find(x => x.typ === "laufzettel"); if (lz) planerOeffnen(lz.id, "karten"); else meldung("Auf diesem Blatt ist noch kein Laufzettel"); }
+    else if (a === "planer") planerOeffnen(d.id);
     else if (a === "wuerfel") { merken(); delete d.zugSig; delete d.tx; delete d.buch; delete d.perm; def.gen(d); geaendert(true); }
     else if (a === "suchselRi") { merken(); d.ri = [...bt.dataset.v]; def.gen(d); geaendert(true); }
     else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }
@@ -4414,7 +4424,7 @@ let zwischen = [];
 function tasten(e) {
   if (!$("#abEditor")) return;
   if (e.key === "Escape" && $(".ab-pop")) return; // Aufklappfenster schließen sich selbst
-  if ($(".ab-bro-bg") || $(".ds")) return; // Baustein-Browser und Designer haben eigene Tasten
+  if ($(".ab-bro-bg") || $(".ds") || $(".pv")) return; // Baustein-Browser, Designer und Vollbild-Planer haben eigene Tasten
   if ($(".overlay:not([hidden])") && !e.target.closest?.(".ab-galerie")) return;
   const imFeld = e.target.matches?.("input, textarea, select, [contenteditable]");
   const strg = e.ctrlKey || e.metaKey;
