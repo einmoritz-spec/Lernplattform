@@ -889,3 +889,21 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
 .kw-pwf .kw-ov-karte{width:min(440px,100%)}
 .kw-pw-fehler{margin-top:10px;font-weight:700;font-size:14px;color:#c2412d}
 .kw-knopf:disabled{opacity:.45;cursor:default}
+
+/* Mittelleiste der Anordnung (js/klasse/raster.js): Grenze zwischen zwei Spalten bzw. Zeilen verschieben */
+.kw-ra-raster{position:relative}
+.kw-ra-teiler{position:absolute;z-index:6;display:flex;align-items:center;justify-content:center;touch-action:none}
+.kw-ra-teiler.senk{width:22px;margin-left:-11px;cursor:col-resize}
+.kw-ra-teiler.waag{height:22px;margin-top:-11px;cursor:row-resize}
+.kw-ra-teiler::before{content:"";position:absolute;border-radius:2px;background:var(--akzent);opacity:0;transition:opacity .2s}
+.kw-ra-teiler.senk::before{top:0;bottom:0;left:10px;width:2px}
+.kw-ra-teiler.waag::before{left:0;right:0;top:10px;height:2px}
+.kw-ra-teiler i{position:relative;border-radius:99px;background:var(--linie);box-shadow:0 0 0 3px var(--papier);transition:background .2s,transform .2s}
+.kw-ra-teiler.senk i{width:5px;height:44px}
+.kw-ra-teiler.waag i{width:44px;height:5px}
+.kw-ra-teiler:hover::before,.kw-ra-teiler.an::before{opacity:.35}
+.kw-ra-teiler:hover i,.kw-ra-teiler.an i{background:var(--akzent)}
+.kw-ra-teiler.an i{transform:scale(1.15)}
+.kw-ra-raster.zieht .kw-feld{pointer-events:none;user-select:none}
+.kw-ra-raster.zieht-c{cursor:col-resize}.kw-ra-raster.zieht-r{cursor:row-resize}
+@media (max-width:700px) and (max-aspect-ratio:1/1){.kw-ra-teiler{display:none}}

@@ -419,7 +419,17 @@
       const passen = () => { if (!S.el || !S.ein) return; const w = S.ein.clientWidth, h = S.ein.clientHeight; if (!w || !h) return;
         const k = Math.min(w / innerWidth, h / innerHeight); // Zeichenfläche = Feld im Maßstab des Bildschirms: füllt das Feld ganz, Leisten sitzen an seinem Rand
         el.style.width = w / k + "px"; el.style.height = h / k + "px"; el.style.transform = `translate(-50%,-50%) scale(${k})`;
-        const z = Math.min(1 / k, 1.9); $$(".klt-oben,.klt-unten,.klt-pfeil", el).forEach(x => x.style.zoom = z); }; // Bedienung bleibt lesbar, auch im kleinen Feld
+        const z = Math.min(1 / k, 1.9); $$(".klt-oben,.klt-unten,.klt-pfeil", el).forEach(x => x.style.zoom = z); // Bedienung bleibt lesbar, auch im kleinen Feld
+        uhrPlatz(); };
+      /* die kleine Uhr des Tafeltools (#kwMini) sitzt fest oben links: liegt sie über dem Titel, rückt die obere Leiste so weit wie nötig ein */
+      const uhrPlatz = () => {
+        const o = $(".klt-oben", el); if (!o) return; o.style.paddingLeft = "";
+        const m = document.getElementById("kwMini"); if (!m || m.hidden) return;
+        const a = m.getBoundingClientRect(), b = o.getBoundingClientRect(), s = b.width / o.offsetWidth || 1;
+        if (a.bottom + 4 > b.top && a.top < b.bottom && a.right + 8 > b.left && a.left < b.right) o.style.paddingLeft = (a.right - b.left + 14) / s + "px";
+      };
+      S.uhrBeob = new MutationObserver(uhrPlatz);
+      const mini = document.getElementById("kwMini"); if (mini) S.uhrBeob.observe(mini, { attributes: true, attributeFilter: ["hidden"], childList: true });
       S.beob = new ResizeObserver(passen); S.beob.observe(S.ein); S.passen = passen; passen();
       el.addEventListener("click", ev => { if (ev.target.closest("[data-wechseln]")) opts.wechseln?.(); });
     } else { document.body.append(el); document.body.classList.add("klt-offen"); }
@@ -458,7 +468,7 @@
     if (!S.el) return;
     S.aktiv?.stopp?.(); speechSynthesis?.cancel?.(); clearTimeout(S.ruheT);
     if (!S.ein && document.fullscreenElement) document.exitFullscreen().catch(() => { });
-    S.beob?.disconnect(); S.beob = null; S.ein = null;
+    S.beob?.disconnect(); S.beob = null; S.uhrBeob?.disconnect(); S.uhrBeob = null; S.ein = null;
     S.el.remove(); S.el = null; document.body.classList.remove("klt-offen");
   }
   addEventListener("keydown", ev => {
