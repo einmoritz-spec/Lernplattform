@@ -103,7 +103,7 @@
   /* Werkzeug eines Feldes wechseln; ein schon gezeigtes Werkzeug tauscht den Platz */
   function wahl(knopf, i) {
     const e = E();
-    const INHALT = new Set(["aktiv", "blatt", "thema"]), knopfHtml = w => `<button data-w="${w}" class="${e.felder[i] === w ? "an" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span>${e.felder.includes(w) && e.felder[i] !== w ? `<small>${W[w].mehrfach ? "noch eins" : "tauschen"}</small>` : ""}</button>`;
+    const INHALT = new Set(["aktiv", "blatt", "thema", "bild"]), knopfHtml = w => `<button data-w="${w}" class="${e.felder[i] === w ? "an" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span>${e.felder.includes(w) && e.felder[i] !== w ? `<small>${W[w].mehrfach ? "noch eins" : "tauschen"}</small>` : ""}</button>`;
     const gruppe = (n, l) => l.length ? `<div class="kw-fw-gruppe">${n}</div>${l.map(knopfHtml).join("")}` : "";
     KL.pop(knopf, `<div class="kw-fw-liste">${gruppe("Werkzeuge", waehlbar().filter(w => !INHALT.has(w)))}${gruppe("Inhalte", waehlbar().filter(w => INHALT.has(w)))}</div>`, p => {
       p.classList.add("kw-fw-pop");

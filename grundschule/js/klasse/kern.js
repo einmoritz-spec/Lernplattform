@@ -417,7 +417,7 @@
   ["pointermove", "pointerdown", "keydown", "wheel"].forEach(ev => addEventListener(ev, () => { if (aktivW) wach(); }, { passive: true, capture: true }));
   /* Esc schließt (offenes Popover zuerst), „v“ schaltet das Vollbild des Browsers */
   document.addEventListener("keydown", e => {
-    if (!aktivW || !/^#\/klasse/.test(location.hash)) return;
+    if (!aktivW || !/^#\/klasse/.test(location.hash) || document.querySelector(".bb-fenster")) return; // Bildbrowser-Fenster bedient sich selbst
     /* Schalter/Farbwähler in einem Popover: Esc schließt nur das Popover */
     if (e.key === "Escape" && e.target.closest?.(".kw-pop") && e.target.matches?.("input[type=checkbox], input[type=color]")) { e.preventDefault(); e.stopImmediatePropagation(); e.target.closest(".kw-pop").remove(); return; }
     if (e.target.matches?.("input, textarea, select") || e.target.isContentEditable || e.ctrlKey || e.altKey || e.metaKey) return;

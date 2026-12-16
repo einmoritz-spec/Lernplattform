@@ -1035,3 +1035,24 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 @keyframes kwZeitBlink{50%{opacity:.12}}
 @media (max-width:700px){.kw-timer.danach-gross .kw-buehne{flex-direction:column}.kw-t-jetzt-bild svg{width:min(70cqw,48cqh)}}
 @container feld (max-width:520px){.kw-timer.danach-gross .kw-buehne{flex-direction:column}.kw-t-jetzt-bild svg{width:min(60cqw,42cqh)}}
+
+/* ---------- Bild an der Tafel (js/klasse/bild.js) ---------- */
+.kw-werk.kw-bild{align-self:stretch;width:100%;flex:1}
+.kw-bild .kw-buehne{position:relative;align-self:stretch;width:100%;min-height:0;overflow:hidden}
+.kw-bi-rahmen{position:relative;flex:none;transform-origin:0 0;cursor:zoom-in;touch-action:none;border-radius:6px;overflow:visible}
+.kw-bi-rahmen.weich{transition:transform .35s cubic-bezier(.3,.7,.2,1)}
+.kw-bild.gezoomt .kw-bi-rahmen{cursor:grab}
+.kw-bi-rahmen>img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.kw-bi-titel{font:800 13.5px Nunito,sans-serif;color:var(--grau);max-width:min(46cqw,520px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 4px}
+.kw-bi-quellen{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.kw-bi-wahl h3{font:800 12px Nunito,sans-serif;color:var(--hell);text-transform:uppercase;letter-spacing:.06em;margin:6px 0 8px}
+.kw-bi-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;overflow:auto;min-height:0}
+.kw-bi-kachel{position:relative;background:var(--karte);border-radius:12px;box-shadow:0 0 0 1px var(--linie);cursor:pointer;display:flex;flex-direction:column;overflow:hidden}
+.kw-bi-kachel:hover{box-shadow:0 0 0 2px var(--akzent)}
+.kw-bi-kachel img{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--flaeche)}
+.kw-bi-kachel span{font:700 12px Nunito,sans-serif;color:var(--grau);padding:5px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.4em}
+.kw-bi-kachel button{position:absolute;top:5px;right:5px;width:24px;height:24px;border:0;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;cursor:pointer;opacity:0;color:var(--grau)}
+.kw-bi-kachel:hover button{opacity:1}
+.kw-bi-kachel button svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.kw-bi-inline{width:1.2em;height:1.2em;vertical-align:-.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (pointer:coarse){.kw-bi-kachel button{opacity:1}}
