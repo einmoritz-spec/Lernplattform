@@ -53,9 +53,11 @@ link: https://… | Linktext         optional
 | `fruchtsalat`, `tag-nacht`, `schattenboxen` | Zufallsrufer (Früchte; Rot/Blau/Zahlen mit Lösung Tag/Nacht; Orte) |
 | `abc` | Bewegungs-ABC: alle Buchstaben oder Wort eintippen, Buchstabe für Buchstabe |
 | `pferderennen` | Bildkarten (eigene Symbole) und Rennen mit Tempo |
-| `klatsch-yoga` | Stufen 1–4, sechs Takte A/B, Takt läuft mit |
+| `klatsch-yoga` | Stufen 1–4; Kind A oben, Kind B unten im Wechsel; Zahl = Sprechblase, Bewegung = Bild mit Wort; Takt läuft mit (Bild bewegt sich); Tauschkarten: Bewegung je Zahl wählbar |
 | `zehner` | Zähler fürs Zehner-Hüpfen |
 | `dobble` | Countdown 3–2–1 |
 | `sonnengruss`, `kopf-schultern` | Folgen zum Blättern (Sonnengruß mit Automatik) |
+
+Piktogramme: `js/kl-figuren.js` (eine Figur im Stil von Sport-Piktogrammen, Hände als Umrisszeichnung, Akzent in der Wirkungsfarbe). Neue Bewegungen dort ergänzen und vor dem Push groß und klein per Screenshot prüfen. „Für die Kinder“: kurze Sätze in der Du-Form (Ihr-Form nur, wenn mehrere etwas zusammen tun), Signalwörter fett.
 
 Alle Rufer: automatisch im Takt (4–12 s) mit Restzeit-Ring, Vorlesen mit der Gerätestimme (Lautsprecher oben rechts). Neue Werkzeuge in `modi()` in `js/kl-tafel.js` ergänzen.

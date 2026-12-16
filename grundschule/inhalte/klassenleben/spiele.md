@@ -21,9 +21,9 @@ tafel: fruchtsalat
 5. Bei „Fruchtsalat!“ wechseln alle ihren Platz.
 
 ### Für die Kinder
-- Merke dir deine Frucht.
-- Deine Frucht wird gerufen: Platz wechseln!
-- Fruchtsalat: Alle wechseln!
+- Merk dir deine Frucht.
+- Wird **deine Frucht** gerufen? Dann wechsle den Platz.
+- **Fruchtsalat:** Alle wechseln!
 
 ### Varianten
 - **Lernwörter:** Statt Früchten Wortarten, Zahlen (gerade/ungerade) oder Tiergruppen.
@@ -55,9 +55,9 @@ tafel: tag-nacht
 3. Fällt z. B. „Blau“, setzen sich die Nacht-Kinder sofort auf den Boden, bevor ihr Gegenüber sie berühren kann.
 
 ### Für die Kinder
-- Tag: Rot und gerade Zahlen.
-- Nacht: Blau und ungerade Zahlen.
-- Fällt dein Signal: schnell hinsetzen!
+- **Tag:** Rot und gerade Zahlen.
+- **Nacht:** Blau und ungerade Zahlen.
+- Kommt dein Zeichen? Setz dich schnell hin.
 
 ### Varianten
 - **Mathe:** Rechenaufgaben rufen. Ist das Ergebnis gerade, setzt sich der Tag.
@@ -89,8 +89,8 @@ quelle: f4f A10
 4. Passt es, ist das Paar gefunden. Passt es nicht, wird weiter gesucht.
 
 ### Für die Kinder
-- Merke dir deine Bewegung.
-- Wirst du angetippt: Zeige sie!
+- Merk dir eure Bewegung.
+- Wirst du angetippt? Dann zeig sie.
 
 ### Varianten
 - Statt Bewegungen: Geräusche oder Reimwörter (Haus – Maus).
@@ -119,8 +119,8 @@ quelle: f4f A11
 5. Der Detektiv muss herausfinden, wer der Zwinkerer ist. Er hat drei Versuche.
 
 ### Für die Kinder
-- Wirst du angezwinkert: hinsetzen.
-- Nicht verraten, wer zwinkert!
+- Wirst du angezwinkert? Dann setz dich hin.
+- Verrate nicht, wer zwinkert.
 
 ### Tipps
 - Kinder, die noch nicht zwinkern können, dürfen kurz die Zunge zeigen.
@@ -239,10 +239,10 @@ tafel: blind
 4. Nach einer Weile wird getauscht.
 
 ### Für die Kinder
-- Rechte Schulter: rechts.
-- Linke Schulter: links.
-- Rücken: geradeaus.
-- Beide Schultern: Stopp!
+- **Rechte Schulter:** nach rechts.
+- **Linke Schulter:** nach links.
+- **Rücken:** geradeaus.
+- **Beide Schultern:** Stopp!
 
 ### Tipps
 - Langsam gehen. Wer lenkt, ist für das andere Kind verantwortlich und hält es bei Hindernissen an.
@@ -273,8 +273,9 @@ quelle: f4f A13
 3. Die Kinder halten sich gut fest. Wer herausgezogen wird, hilft dem Gärtner.
 
 ### Für die Kinder
-- Halte dich gut fest.
-- Gärtner: nur an den Fußgelenken ziehen, langsam!
+- Halt dich gut fest.
+- **Gärtner:** Zieh nur an den Fußgelenken und ganz langsam.
+- **Stopp** heißt: sofort loslassen.
 
 ### Tipps
 - Vorher klare Regeln: nur an den Fußgelenken, nie ruckartig, bei „Stopp“ sofort loslassen.
@@ -306,9 +307,9 @@ quelle: f4f A15
 4. Während der ganzen Übung wird nicht gesprochen.
 
 ### Für die Kinder
-- Hände nicht loslassen!
+- Lasst die Hände nicht los.
 - Steig durch den Reifen.
-- Ohne Worte helfen.
+- Helft euch ohne Worte.
 
 ### Varianten
 - Erst in kleineren Gruppen üben.
