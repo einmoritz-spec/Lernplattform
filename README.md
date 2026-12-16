@@ -18,7 +18,7 @@ Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kle
 
 ## Sichern & Laden
 
-`gemeinsam/sicherung.js` (Grundschule → Menü → Sichern & Laden) schreibt alle Daten des Geräts in eine JSON-Datei: komplettes `localStorage` (alle Fächer) und alle IndexedDB-Datenbanken (Arbeitsblätter, eigene Bausteine, hochgeladene PDFs als Base64). Läuft automatisch über alles – neue Speicher-Schlüssel oder Datenbanken müssen nicht eingetragen werden. Laden ersetzt die Daten des Geräts und lädt die Seite neu.
+`gemeinsam/sicherung.js` + `sicherung.css` (in allen Fächern im Menü: Sichern & Laden; gleicher Dialog, Teilen über das Teilen-Menü des Geräts) schreibt alle Daten des Geräts in eine JSON-Datei: komplettes `localStorage` (alle Fächer) und alle IndexedDB-Datenbanken (Arbeitsblätter, eigene Bausteine, hochgeladene PDFs als Base64). Läuft automatisch über alles – neue Speicher-Schlüssel oder Datenbanken müssen nicht eingetragen werden. Laden ersetzt die Daten des Geräts und lädt die Seite neu.
 
 ## Offline
 

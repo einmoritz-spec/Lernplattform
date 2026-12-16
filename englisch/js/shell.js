@@ -364,7 +364,8 @@ const MENU = [
   { href: '#/karteikarten', icon: 'cards', title: 'Karteikarten' },
   { href: '#/schreibheft', icon: 'notebook', title: 'Schreibheft', count: () => { try { return JSON.parse(localStorage.getItem('lae.texts') || '[]').length; } catch { return 0; } } },
   { href: '#/statistik', icon: 'chart', title: 'Fortschritt' },
-  { act: 'settings', icon: 'gear', title: 'Einstellungen' }
+  { act: 'settings', icon: 'gear', title: 'Einstellungen' },
+  { act: 'sichern', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></svg>', title: 'Sichern & Laden' }
 ];
 function closeMenu(){ $('.top-menu')?.remove(); $('.tool-menu')?.setAttribute('aria-expanded', 'false'); }
 function openMenu(){
@@ -373,7 +374,7 @@ function openMenu(){
   const m = document.createElement('div');
   m.className = 'top-menu';
   m.innerHTML = `<div class="tm-items">${MENU.map(it => {
-      const inner = `<span class="tm-ic">${icon(it.icon)}</span><span class="tm-t">${esc(it.title)}${it.sub ? `<small>${esc(it.sub)}</small>` : ''}</span>${it.key ? `<kbd>${it.key}</kbd>` : it.count ? `<em>${it.count()}</em>` : ''}`;
+      const inner = `<span class="tm-ic">${it.svg || icon(it.icon)}</span><span class="tm-t">${esc(it.title)}${it.sub ? `<small>${esc(it.sub)}</small>` : ''}</span>${it.key ? `<kbd>${it.key}</kbd>` : it.count ? `<em>${it.count()}</em>` : ''}`;
       return it.href ? `<a class="tm-item${location.hash.startsWith(it.href) ? ' on' : ''}" href="${it.href}">${inner}</a>` : `<button class="tm-item" data-act="${it.act}">${inner}</button>`;
     }).join('')}</div>
     <div class="tm-kl"><small>Meine Klasse</small><div>${[5, 6, 7, 8, 9, 10, 11, 12].map(n => `<button data-k="${n}" class="${n === k ? 'on' : ''}">${n}</button>`).join('')}</div></div>`;
@@ -382,7 +383,7 @@ function openMenu(){
     const b = e.target.closest('[data-k]');
     if(b){ store.set('klasse', store.settings().klasse === +b.dataset.k ? null : +b.dataset.k); showKlasse(); closeMenu(); window.dispatchEvent(new HashChangeEvent('hashchange')); return; }
     const a = e.target.closest('[data-act]');
-    if(a){ closeMenu(); a.dataset.act === 'search' ? openSearch() : openSettings(); return; }
+    if(a){ closeMenu(); const w = a.dataset.act; w === 'search' ? openSearch() : w === 'sichern' ? window.LernplattformSicherung?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }) : openSettings(); return; }
     if(e.target.closest('a')) closeMenu();
   });
   document.body.append(m);

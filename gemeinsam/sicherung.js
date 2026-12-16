@@ -188,5 +188,106 @@
     addEventListener('pagehide', lsSetzen);
   }
 
-  window.LernplattformSicherung = { erstellen, herunterladen, lesen, uebersicht, wiederherstellen, dateiGroesse };
+  /* ---------- Oberfläche (gleich in allen Fächern) ---------- */
+  const CSS_URL = (document.currentScript?.src || '').replace(/[^/]*$/, 'sicherung.css');
+  const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const gr = (b) => b < 1e6 ? Math.max(1, Math.round(b / 1e3)) + ' KB' : b < 1e9 ? Math.max(1, Math.round(b / 1e6)) + ' MB' : (b / 1e9).toLocaleString('de-DE', { maximumFractionDigits: 1 }) + ' GB';
+  const IK = {
+    ab: '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
+    auf: '<svg viewBox="0 0 24 24"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg>',
+    teilen: '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>',
+  };
+  let ov = null, mitDateien = true, bereit = null; // bereit: fertige Datei, falls Teilen eine zweite Berührung braucht
+
+  function css() {
+    if (document.getElementById('lps-css') || !CSS_URL) return;
+    const l = document.createElement('link'); l.id = 'lps-css'; l.rel = 'stylesheet'; l.href = CSS_URL; document.head.append(l);
+  }
+  // Teilen mit Dateien (Android/iPhone/Windows: Teilen-Menü mit Blip, Quick Share, Nearby, AirDrop …)
+  function teilDatei(blob) {
+    const n = dateiname();
+    const kandidaten = [new File([blob], n, { type: 'application/json' }), new File([blob], n.replace(/\.json$/, '.txt'), { type: 'text/plain' })];
+    return kandidaten.find((f) => { try { return navigator.canShare?.({ files: [f] }); } catch { return false; } }) || null;
+  }
+  const kannTeilen = () => !!navigator.share && !!teilDatei(new Blob(['{}']));
+
+  function schliessen() { if (ov) { ov.remove(); ov = null; bereit = null; removeEventListener('keydown', taste, true); } }
+  function taste(e) { if (e.key === 'Escape') { e.stopImmediatePropagation(); e.preventDefault(); schliessen(); } }
+
+  async function oeffnen(opt = {}) {
+    css(); schliessen();
+    ov = document.createElement('div'); ov.className = 'lps-ov';
+    if (opt.akzent) ov.style.setProperty('--lps-a', opt.akzent);
+    if (opt.akzentText) ov.style.setProperty('--lps-at', opt.akzentText);
+    if (opt.flaeche) ov.style.setProperty('--lps-f', opt.flaeche);
+    ov.innerHTML = '<div class="lps-box" role="dialog" aria-label="Sichern und Laden"></div>';
+    ov.addEventListener('mousedown', (e) => { if (e.target === ov) schliessen(); });
+    addEventListener('keydown', taste, true);
+    document.body.append(ov);
+    zeichnen();
+  }
+
+  async function zeichnen(meldung = '') {
+    const box = ov?.querySelector('.lps-box'); if (!box) return;
+    const teilen = kannTeilen();
+    box.innerHTML = `<h2>Sichern &amp; Laden</h2>
+      <div class="lps-zeile"><div class="lps-text"><b>Alles sichern</b><small>Arbeitsblätter, Zettel, Notizen, Klassen, Fortschritt, Einstellungen – alle Fächer</small></div>
+        <div class="lps-knoepfe">${teilen ? `<button class="lps-k" data-lps="teilen">${IK.teilen}<span>${bereit ? 'Jetzt teilen' : 'Teilen'}</span></button>` : ''}<button class="lps-k lps-p" data-lps="sichern">${IK.ab}<span>Sichern</span></button></div></div>
+      <div class="lps-zeile lps-pdf" hidden></div>
+      <div class="lps-zeile"><div class="lps-text"><b>Sicherung laden</b><small>Ersetzt die Daten auf diesem Gerät</small></div>
+        <div class="lps-knoepfe"><label class="lps-k">${IK.auf}<span>Datei wählen</span><input type="file" accept=".json,.txt,application/json,text/plain" hidden></label></div></div>
+      ${meldung ? `<p class="lps-fuss">${meldung}</p>` : ''}`;
+    box.querySelector('[data-lps="sichern"]').onclick = async (e) => {
+      const k = e.currentTarget; k.disabled = true; k.querySelector('span').textContent = 'Wird gesichert …';
+      try { const n = await herunterladen({ mitDateien }); zeichnen(`Gesichert · ${gr(n)} · im Download-Ordner`); }
+      catch (f) { zeichnen(esc('Sichern fehlgeschlagen: ' + (f?.message || f))); }
+    };
+    const t = box.querySelector('[data-lps="teilen"]');
+    if (t) t.onclick = async () => {
+      const span = t.querySelector('span');
+      let f = bereit;
+      if (!f) {
+        t.disabled = true; span.textContent = 'Wird vorbereitet …';
+        try { f = teilDatei(await erstellen({ mitDateien })); } catch (x) { zeichnen(esc('Teilen fehlgeschlagen: ' + (x?.message || x))); return; }
+        if (!f) { zeichnen('Diese Datei kann auf diesem Gerät nicht geteilt werden – bitte „Sichern“ nutzen.'); return; }
+      }
+      try { await navigator.share({ files: [f], title: 'Lernplattform-Sicherung' }); bereit = null; zeichnen(`Geteilt · ${gr(f.size)}`); }
+      catch (x) {
+        if (x?.name === 'AbortError') { bereit = null; zeichnen(); return; }
+        // Vorbereiten hat zu lange gedauert – Browser verlangt eine neue Berührung
+        if (x?.name === 'NotAllowedError' && !bereit) { bereit = f; zeichnen(); return; }
+        bereit = null; zeichnen(esc('Teilen fehlgeschlagen: ' + (x?.message || x)));
+      }
+    };
+    box.querySelector('input[type=file]').onchange = async (e) => {
+      const f = e.target.files[0]; if (!f) return;
+      try { pruefen(await lesen(f)); } catch (x) { zeichnen(esc(x.message)); }
+    };
+    const g = await dateiGroesse().catch(() => null), z = box.querySelector('.lps-pdf');
+    if (g?.anzahl && z && ov) {
+      z.hidden = false;
+      z.innerHTML = `<div class="lps-text"><b>Hochgeladene PDFs mitsichern</b><small>${g.anzahl} ${g.anzahl === 1 ? 'Datei' : 'Dateien'} · ${gr(g.bytes)}</small></div>
+        <label class="lps-schalter"><input type="checkbox"${mitDateien ? ' checked' : ''}><i></i></label>`;
+      z.querySelector('input').onchange = (e) => { mitDateien = e.target.checked; bereit = null; };
+    }
+  }
+
+  function pruefen(d) {
+    const box = ov?.querySelector('.lps-box'); if (!box) return;
+    const u = uebersicht(d), zahl = (n, eins, viele) => (n ? `${n} ${n === 1 ? eins : viele}` : '');
+    const teile = [zahl(u.blaetter, 'Arbeitsblatt', 'Arbeitsblätter'), zahl(u.bausteine, 'eigener Baustein', 'eigene Bausteine'), zahl(u.zettel, 'Zettel', 'Zettel'),
+      zahl(u.notizen, 'Notiz', 'Notizen'), zahl(u.pdfs, 'PDF', 'PDFs'), u.mathe ? 'Mathe' : '', u.englisch ? 'Englisch' : ''].filter(Boolean);
+    const wann = u.erstellt ? u.erstellt.toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' }) : 'unbekannt';
+    box.innerHTML = `<h2>Sicherung laden</h2>
+      <div class="lps-zeile"><div class="lps-text"><b>Sicherung vom ${esc(wann)}</b><small>${esc(teile.join(' · ') || 'Einstellungen')}${u.mitDateien ? '' : ' · ohne hochgeladene PDFs'}</small></div></div>
+      <p class="lps-warn">Alle jetzigen Daten auf diesem Gerät werden durch die Sicherung ersetzt.</p>
+      <div class="lps-knoepfe lps-ende"><button class="lps-k" data-lps="zurueck"><span>Abbrechen</span></button><button class="lps-k lps-p" data-lps="laden">${IK.auf}<span>Laden</span></button></div>`;
+    box.querySelector('[data-lps="zurueck"]').onclick = () => zeichnen();
+    box.querySelector('[data-lps="laden"]').onclick = async (e) => {
+      const k = e.currentTarget; k.disabled = true; k.querySelector('span').textContent = 'Wird geladen …';
+      try { await wiederherstellen(d); location.reload(); } catch (x) { zeichnen(esc('Laden fehlgeschlagen: ' + (x?.message || x))); }
+    };
+  }
+
+  window.LernplattformSicherung = { erstellen, herunterladen, lesen, uebersicht, wiederherstellen, dateiGroesse, oeffnen, schliessen };
 })();
