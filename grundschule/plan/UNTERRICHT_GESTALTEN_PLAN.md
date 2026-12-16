@@ -84,12 +84,16 @@ Umgesetzt in `js/jahr.js`, `css/jahr.css` (Reiter „Jahresplan“). Ferien und 
 - Reihenfolge: zuerst die Mathe-Rechenbausteine, dann Deutsch (Rechtschreiben, Lesetext hat schon Niveaus nach IGLU), dann Sachunterricht.
 - Prüfen: Übersetzung, Lösung, Word-Export und `sprachen_pruefen.py` für alle drei Fassungen.
 
-## Etappe 6 – Material-Assistenten
+## Etappe 6 – Material-Assistenten ✅ Grundversion (16. Dez. 2026)
+Umgesetzt in `js/blatt/bausteine-planen.js`: „Wochenplan“, „Laufzettel“ und „Stationskarte“ (halbe oder ganze Seite, Schnittlinie) unter „Klasse und Schulalltag › Lernen planen“; „Punkte“ und „Auswertung und Notenschlüssel“ (Noten 1–6, Smileys oder nur Punkte; Schwellen in Prozent wie an der Schule festgelegt, Vorgabe 95/80/65/50/25; zählt die Punkte-Bausteine des Blatts zusammen) unter „Bewertung und Checklisten“. Feste Texte und Aufgabenstellungen übersetzt (`sprachen-neu-gestalten.js`). Offen: Stationskarten automatisch aus vorhandenen Blättern, Lehrkraft-Übersicht, Abgleich mit dem Escape-Assistenten.
+
 - **Wochenplan / Lernplan**: Pflicht- und Wahlaufgaben, Abhak- bzw. Stempelfelder (nutzt den geplanten Baustein „Erledigt-Leiste“ aus `BAUSTEINE_PLAN.md`), Selbsteinschätzung (Bewertungsbaustein), Lösungsblatt zur Selbstkontrolle.
 - **Stationen**: aus vorhandenen Blättern Stationskarten (A5, groß), Laufzettel und Lösungskarten erzeugen, dazu eine Lehrkraft-Übersicht. Eng abgestimmt mit dem Escape-Assistenten (`ESCAPE_PLAN`, Variante Stationen), damit es keine doppelten Werkzeuge gibt.
 - **Lernzielkontrolle**: Punkte je Aufgabe (automatisch aus der Aufgabenanzahl, änderbar), Summe, Notenschlüssel nach Prozent (Schwellen einstellbar, Vorlage je Bundesland nur mit Beleg), Feld für Bemerkung.
 
-## Etappe 7 – Druckmaterial außer Arbeitsblättern
+## Etappe 7 – Druckmaterial außer Arbeitsblättern ✅ Grundversion (16. Dez. 2026)
+Umgesetzt in `js/blatt/bausteine-druck.js`: „Wortkarten“ (Wortkarte oder Karteikarte mit Lineatur, Artikelfarben der/die/das abschaltbar, Schnittlinien) und „Merkplakat“ (ganze Seite mit großer Schrift oder nach Inhalt, Symbol, Farbfamilie oder ohne Farbe). Offen: A3/A5 als Blattformat (bis dahin A4 skaliert drucken), Merkplakate direkt aus den Themen-Merksätzen, Bildkarten, Anlauttabelle (nur mit eindeutigen eigenen Bildern).
+
 - Neue Formate im Editor: **A3** (Plakat), **A5** (Karten) und **Karten-Raster** mit Schnittlinien.
 - **Merkplakate** aus den Merksätzen der Themen, wörtlich übernommen, in Grundschrift und groß.
 - **Wortkarten** aus dem Wortschatz der Themen, mit Bild, Artikelfarbe abschaltbar.

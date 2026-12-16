@@ -1274,6 +1274,9 @@ const UNTER = {
     ["Sprache untersuchen", ["markieren", "wortbausteine", "wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
     ["Sprechen und Zuhören", []],
   ],
+  material: [
+    ["Lernen planen", ["wochenplan", "laufzettel", "stationskarte"]],
+  ],
 };
 function unterGruppen(k, ds) {
   const U = UNTER[k]; if (!U) return null;
