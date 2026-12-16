@@ -2005,3 +2005,6 @@ body.ab-dunkel .ab-rahmen .ab-zl .ab-zl-feld .ab-zl-in{background:var(--flaeche)
 .ab-bib-liste .ab-var-el{width:auto!important;flex:none;padding:3px 9px!important;background:var(--karte);border:1px solid var(--linie);border-radius:7px;font-weight:500;line-height:1.3}
 .ab-bib-liste .ab-var-el::before{display:none}
 .ab-bib-liste .ab-var-el:hover{background:var(--karte);border-color:var(--akzent);color:var(--akzent)}
+.ab-bib-liste .ab-klam{font-size:.86em;font-weight:400;color:var(--hell)}
+.ab-bib-liste .umbenennt .ab-bib-name{visibility:hidden}
+.ab-umb{position:fixed;z-index:400;transform:translateY(-50%);padding:2px 5px;border:0;border-radius:5px;outline:2px solid var(--akzent);background:var(--karte);color:var(--tinte);box-shadow:0 4px 14px rgba(0,0,0,.12)}
