@@ -201,7 +201,7 @@
   function uebersicht(d) {
     const ls = d.localStorage || {}, j = (k, def) => { try { return JSON.parse(ls[k]) ?? def; } catch { return def; } };
     const db = (n, s) => d.indexedDB?.find((x) => x.name === n)?.speicher.find((x) => x.name === s)?.eintraege.length || 0;
-    const zettel = j('gsp.zettel', []);
+    const zettel = ['gsp.zettel', 'mathe:zettel', 'lae.zettel', 'lernplattform:zettelFest'].flatMap((k) => { const v = j(k, []); return Array.isArray(v) ? v : []; });
     return {
       erstellt: d.erstellt ? new Date(d.erstellt) : null,
       blaetter: db('gsp-arbeitsblatt', 'blaetter'),

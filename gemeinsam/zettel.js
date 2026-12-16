@@ -1,14 +1,20 @@
-/* Zettel (Post-its): kleben am Ding, nicht am Bildschirm – Plan: plan/ZETTEL_PLAN.md
+/* Zettel (Post-its): kleben am Ding, nicht am Bildschirm – Plan: grundschule/plan/ZETTEL_PLAN.md
+   Für alle Fächer (Grundschule, Mathe, Englisch): jedes Fach hat seine eigene Zettel-Liste und Sammlung.
+   Angeheftete Zettel (Reißzwecke) kleben am Bildschirm statt am Inhalt und gelten in allen Fächern.
    Anker: Seite/Bereich (Route) + Grundelement (id, Baustein-Typ, Listeneintrag, Blattseite) + Pfad + Textabdruck,
    Lage als Bruchteil der Fläche des Zielelements. Zettel an einem Baustein gelten für das Format (jedes Blatt). */
 (() => {
-  const LS = "gsp.zettel", LS_AUS = "gsp.zettelAus";
+  const FAECHER = { grundschule: "gsp.", mathe: "mathe:", englisch: "lae." };
+  const FACH = location.pathname.split("/").filter(Boolean).reverse().find(x => FAECHER[x]) || "grundschule";
+  const LS = FAECHER[FACH] + "zettel", LS_AUS = FAECHER[FACH] + "zettelAus", LS_FEST = "lernplattform:zettelFest";
   const FARBEN = ["#fff3b0", "#ffe1bd", "#fbd9d3", "#f1ecc4"];
   const FARB_NAME = ["Gelb", "Apricot", "Rosé", "Sand"];
   const MIN_W = 64, MIN_H = 34, ENG = 110, EDIT_W = 170, EDIT_H = 96; // unter ENG: Leiste zeigt nur die gewählte Farbe
+  const IC_PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="zt-pin-kopf" d="M7.39 23.08C7.23 22.92 7.29 22.09 7.73 18.24C7.97 16.24 8.16 14.57 8.16 14.52C8.16 14.48 8.00 14.35 7.75 14.20C6.66 13.55 5.96 12.89 5.62 12.21L5.41 11.80L5.41 11.09C5.41 10.45 5.42 10.36 5.52 10.14C5.73 9.68 6.27 9.30 6.96 9.12C7.11 9.08 7.45 9.03 7.73 9.00C8.00 8.97 8.23 8.94 8.23 8.94C8.24 8.93 8.69 7.89 9.25 6.62L10.25 4.31L9.96 4.02C9.80 3.86 9.62 3.61 9.55 3.47C9.43 3.23 9.42 3.18 9.42 2.60C9.42 2.11 9.44 1.96 9.51 1.80C9.70 1.39 10.22 1.05 10.88 0.91C11.68 0.74 13.11 0.78 14.13 0.99C15.08 1.19 16.28 1.67 17.06 2.18C17.54 2.49 18.22 3.18 18.40 3.54C18.53 3.81 18.54 3.85 18.55 4.54C18.57 5.20 18.56 5.27 18.47 5.47C18.27 5.86 17.75 6.13 17.06 6.17L16.66 6.20L16.14 8.68L15.63 11.16L16.10 11.64C16.48 12.02 16.61 12.19 16.76 12.49L16.95 12.86L16.96 13.60C16.97 14.31 16.97 14.36 16.86 14.60C16.62 15.12 16.05 15.49 15.21 15.67C14.81 15.75 14.58 15.77 13.69 15.77L12.63 15.77L10.65 19.39C9.56 21.38 8.63 23.04 8.58 23.08C8.46 23.19 7.49 23.19 7.39 23.08Z"/><path class="zt-pin-linie" fill-rule="evenodd" d="M7.39 23.08C7.23 22.92 7.29 22.09 7.73 18.24C7.97 16.24 8.16 14.57 8.16 14.52C8.16 14.48 8.00 14.35 7.75 14.20C6.66 13.55 5.96 12.89 5.62 12.21L5.41 11.80L5.41 11.09C5.41 10.45 5.42 10.36 5.52 10.14C5.73 9.68 6.27 9.30 6.96 9.12C7.11 9.08 7.45 9.03 7.73 9.00C8.00 8.97 8.23 8.94 8.23 8.94C8.24 8.93 8.69 7.89 9.25 6.62L10.25 4.31L9.96 4.02C9.80 3.86 9.62 3.61 9.55 3.47C9.43 3.23 9.42 3.18 9.42 2.60C9.42 2.11 9.44 1.96 9.51 1.80C9.70 1.39 10.22 1.05 10.88 0.91C11.68 0.74 13.11 0.78 14.13 0.99C15.08 1.19 16.28 1.67 17.06 2.18C17.54 2.49 18.22 3.18 18.40 3.54C18.53 3.81 18.54 3.85 18.55 4.54C18.57 5.20 18.56 5.27 18.47 5.47C18.27 5.86 17.75 6.13 17.06 6.17L16.66 6.20L16.14 8.68L15.63 11.16L16.10 11.64C16.48 12.02 16.61 12.19 16.76 12.49L16.95 12.86L16.96 13.60C16.97 14.31 16.97 14.36 16.86 14.60C16.62 15.12 16.05 15.49 15.21 15.67C14.81 15.75 14.58 15.77 13.69 15.77L12.63 15.77L10.65 19.39C9.56 21.38 8.63 23.04 8.58 23.08C8.46 23.19 7.49 23.19 7.39 23.08ZM10.05 16.99C10.50 16.17 10.86 15.48 10.84 15.46C10.77 15.40 9.64 15.09 9.61 15.13C9.59 15.15 9.50 15.87 9.40 16.73C9.31 17.60 9.22 18.36 9.21 18.42C9.19 18.49 9.19 18.53 9.20 18.52C9.22 18.50 9.60 17.82 10.05 16.99ZM14.33 14.27C14.74 14.19 15.21 13.98 15.37 13.81C15.52 13.65 15.48 13.54 15.18 13.16L14.94 12.86L14.75 12.96C14.37 13.15 12.77 13.11 11.72 12.89C10.71 12.68 9.53 12.18 8.72 11.62C8.26 11.31 8.08 11.07 8.03 10.72C8.00 10.50 8.00 10.49 7.86 10.52C7.60 10.57 7.17 10.80 7.03 10.95L6.89 11.11L7.00 11.31C7.18 11.64 7.86 12.29 8.41 12.65C9.55 13.40 11.09 14.00 12.47 14.22C12.71 14.26 12.97 14.30 13.03 14.31C13.32 14.36 14.00 14.34 14.33 14.27ZM13.87 11.51C14.00 11.38 13.95 11.56 14.60 8.48C14.94 6.86 15.11 5.97 15.07 5.96C15.05 5.94 14.30 5.70 13.41 5.41L11.79 4.89L11.74 5.01C11.71 5.08 11.20 6.25 10.60 7.61C10.00 8.97 9.53 10.11 9.54 10.13C9.59 10.22 10.21 10.59 10.69 10.83C11.47 11.22 12.46 11.52 13.31 11.62C13.68 11.66 13.74 11.65 13.87 11.51ZM16.96 4.61L17.07 4.54L16.91 4.33C16.27 3.43 14.46 2.55 12.73 2.30C12.15 2.21 11.50 2.32 11.13 2.56L11.01 2.64L11.18 2.81C11.28 2.91 11.42 3.03 11.50 3.07C11.80 3.23 16.57 4.73 16.71 4.71C16.78 4.70 16.90 4.65 16.96 4.61Z"/></svg>'; // seine Vorlage, vektorisiert
+  const TIP_PIN = ["Am Bildschirm anheften · bleibt beim Scrollen und Wechseln stehen", "Lösen · klebt dann wieder hier am Inhalt"];
   const IC_ZETTEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg>';
   const BLOCK = "p,li,h1,h2,h3,h4,h5,h6,figure,img,table,tr,dt,dd,blockquote,pre,label,button,a,input,select,.versuch,.karte,.vk,.lp-ref,.ab-f,.ab-bib-el,.eintrag,.ab-abschn,.ab-seg";
-  const DECKEL = ".overlay:not([hidden]), #abDatei:not([hidden]), #abPlaner, .pv-pop";   // Vollbild-Planer (js/blatt/plan-vollbild.js) deckt den Editor ab
+  const DECKEL = ".overlay:not([hidden]), #abDatei:not([hidden]), #abPlaner, .pv-pop, .zt-ov";   // Vollbild-Planer (js/blatt/plan-vollbild.js) deckt den Editor ab
   const OBEN = ".overlay, #gsMenue, .ab-pop, #abDatei, #abPlaner, .pv-pop";
 
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -17,9 +23,14 @@
   const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { } };
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
-  let Z = lsGet(LS, []); if (!Array.isArray(Z)) Z = [];
+  const liste_ = k => { const v = lsGet(k, []); return Array.isArray(v) ? v : []; };
+  let Z = [...liste_(LS).filter(n => !n.fest), ...liste_(LS_FEST)];
   let speicherT = 0;
-  const speichern = (sofort) => { clearTimeout(speicherT); const f = () => { lsSet(LS, Z); zaehler(); }; sofort ? f() : (speicherT = setTimeout(f, 250)); };
+  const speichern = (sofort) => { clearTimeout(speicherT); const f = () => { lsSet(LS, Z.filter(n => !n.fest)); lsSet(LS_FEST, Z.filter(n => n.fest)); zaehler(); }; sofort ? f() : (speicherT = setTimeout(f, 250)); };
+  /* angeheftete Zettel aus anderen Tabs/Fächern übernehmen */
+  const festNeu = () => { Z = [...Z.filter(n => !n.fest), ...liste_(LS_FEST)]; zeichne(); zaehler(); seiteNeu(); };
+  window.addEventListener("storage", e => { if (e.key === LS_FEST) festNeu(); });
+  window.addEventListener("pageshow", e => { if (e.persisted) festNeu(); });
 
   /* ---------- Wo bin ich? ---------- */
   const imEditor = () => document.body.classList.contains("ab-modus");
@@ -123,7 +134,7 @@
       if (ziel.closest("#abEig")) { a.k = "eig"; a.ctx = gewaehltTyp(); a.r = "ab"; }
       else if (ziel.closest("#abPlaner")) a.r = ziel.closest("#pvTab, #pvKarten, #pvVor") ? rk() : "ab";   // Inhalt des Plans gehört zum Blatt, Bedienung zum Editor
       else if (ziel.closest("#abRahmen")) a.r = "ab";
-      else if (ziel.closest("#kopf, #gsMenue, .overlay")) a.r = ziel.closest("#zsDetail") ? rk() : "*";
+      else if (ziel.closest("#kopf, #topbar, #gsMenue, .top-menu, #werkzeugMenue, .overlay")) a.r = ziel.closest("#zsDetail") ? rk() : "*";
       else a.r = rk();
     }
     const r = ziel.getBoundingClientRect();
@@ -151,13 +162,15 @@
       return { g: "Arbeitsblatt" + (ort ? " · " + ort : ""), d: txt(ziel).slice(0, 50) || ort || "Editor" };
     }
     if (a.r === "*") return { g: "Menü", d: txt(ziel).slice(0, 50) };
-    const fach = txt($("#reiter a.aktiv")), titel = txt($("#haupt h1") || $("#haupt .bereich-titel h2"));
+    const fach = txt($("#reiter a.aktiv, #tabs .active")), titel = txt($("#haupt h1") || $("#haupt .bereich-titel h2") || $("main h1"));
     const abs = ziel.closest(".abschnitt");
     const absName = abs ? txt(abs.querySelector("h2")) : "";
     return { g: [fach, titel].filter(Boolean).join(" › ") || "Startseite", d: [absName, a.p.length ? "neben " + kurz(txt(ziel)) : ""].filter(Boolean).join(" · ") || "auf der Seite" };
   }
 
+  const vollbild = () => ({ left: 0, top: 0, width: document.documentElement.clientWidth, height: window.innerHeight });
   function finde(n) {
+    if (n.fest) return document.body.classList.contains("nur-tafel") ? [] : [{ el: document.documentElement, weg: false, fest: true, rect: vollbild }];
     const a = n.a; if (!passt(a.r)) return [];
     if (a.k === "eig" && gewaehltTyp() !== a.ctx) return [];
     if (a.k === "fmt") {
@@ -190,6 +203,54 @@
     return out;
   }
 
+  /* ---------- Stichpunkte, Nummerierung, Abhaken ---------- */
+  const LI_RE = /^(\s*)(?:(-)|(\d+)\.) (\[[xX ]\] )?(.*)$/;
+  /* Enter setzt die Liste fort (leerer Punkt beendet sie), Umschalt+Enter = neue Zeile ohne Punkt, Tab/Umschalt+Tab rückt ein/aus */
+  function listenTaste(e, ta, n) {
+    if (e.isComposing) return false;
+    const v = ta.value, a = ta.selectionStart, b = ta.selectionEnd;
+    const ls = v.lastIndexOf("\n", a - 1) + 1, le = (v.indexOf("\n", a) + 1 || v.length + 1) - 1, zeile = v.slice(ls, le), m = zeile.match(LI_RE);
+    const setze = (neu, pos) => { ta.value = neu; ta.setSelectionRange(pos, pos); n.t = neu; ta.dispatchEvent(new Event("input")); };
+    if (e.key === "Enter" && !e.shiftKey && m && a === b) {
+      if (!m[5].trim() && a >= le) { setze(v.slice(0, ls) + m[1] + v.slice(le), ls + m[1].length); return true; } // leerer Punkt: Liste beenden
+      const marke = m[2] ? "- " : (+m[3] + 1) + ". ", ein = "\n" + m[1] + marke;
+      let neu = v.slice(0, a) + ein + v.slice(a);
+      if (m[3]) neu = nummern(neu, ls);
+      setze(neu, a + ein.length + (neu.length - (v.length + ein.length)));
+      return true;
+    }
+    if (e.key === "Tab" && m) {
+      if (e.shiftKey) { const weg = Math.min(2, m[1].length); if (weg) setze(v.slice(0, ls) + v.slice(ls + weg), Math.max(ls, a - weg)); }
+      else setze(v.slice(0, ls) + "  " + v.slice(ls), a + 2);
+      return true;
+    }
+    return false;
+  }
+  /* zusammenhängende nummerierte Zeilen ab der Zeile bei „von“ fortlaufend zählen */
+  function nummern(v, von) {
+    const z = v.split("\n"); let i = v.slice(0, von).split("\n").length - 1;
+    while (i > 0 && LI_RE.exec(z[i - 1])?.[3]) i--;
+    const tiefe = LI_RE.exec(z[i])?.[1] ?? ""; let k = +(LI_RE.exec(z[i])?.[3] || 1);
+    for (; i < z.length; i++) { const m = LI_RE.exec(z[i]); if (!m || !m[3] || m[1] !== tiefe) break; z[i] = m[1] + k++ + ". " + (m[4] || "") + m[5]; }
+    return z.join("\n");
+  }
+  /* Ansicht: „- “ wird zum Kästchen, „- [x] “ abgehakt, „1. “ nummeriert */
+  function ansichtHtml(t, klickbar) {
+    return String(t || "").split("\n").map((z, i) => {
+      const m = z.match(LI_RE), ein = m ? m[1].replace(/\t/g, "  ").length * 7 : 0;
+      if (m && m[2]) { const an = /x/i.test(m[4] || ""); return `<div class="zt-z zt-li${an ? " erledigt" : ""}" style="padding-left:${ein}px"><${klickbar ? "button" : "span"} class="zt-cb${an ? " an" : ""}" data-l="${i}" aria-label="${an ? "Nicht erledigt" : "Erledigt"}"></${klickbar ? "button" : "span"}><span>${esc(m[5]) || "&nbsp;"}</span></div>`; }
+      if (m) return `<div class="zt-z zt-nr" style="padding-left:${ein}px"><span class="zt-zahl-li">${m[3]}.</span><span>${esc((m[4] || "") + m[5]) || "&nbsp;"}</span></div>`;
+      return `<div class="zt-z">${esc(z) || "&nbsp;"}</div>`;
+    }).join("");
+  }
+  function abhaken(n, i) {
+    const z = (n.t || "").split("\n"), m = z[i]?.match(LI_RE); if (!m || !m[2]) return;
+    z[i] = m[1] + "- " + (/x/i.test(m[4] || "") ? "" : "[x] ") + m[5];
+    n.t = z.join("\n"); speichern(true);
+    doms.forEach(o => { if (o.dataset.id === n.id) { $(".zt-text", o).value = n.t; delete o.dataset.ansicht; const nn = n; aussehen(nn, o); } });
+    seiteNeu();
+  }
+
   /* ---------- Darstellung ---------- */
   const ebene = document.createElement("div"), ebeneOben = document.createElement("div");
   ebene.className = "zt-ebene"; ebeneOben.className = "zt-ebene oben";
@@ -201,8 +262,8 @@
   function baueDom(n, key) {
     const d = document.createElement("div");
     d.className = "zt"; d.dataset.id = n.id; d.dataset.key = key;
-    d.innerHTML = `<div class="zt-leiste">${FARBEN.map((f, i) => `<button class="zt-farbe" data-f="${i}" style="background:${f}" aria-label="${FARB_NAME[i]}"></button>`).join("")}<span class="zt-griff"></span><button class="zt-k" data-a="zu" aria-label="Einklappen"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button><button class="zt-k" data-a="weg" aria-label="Löschen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
-      <div class="zt-blatt"><textarea class="zt-text" spellcheck="false" placeholder="Notiz …" aria-label="Zettel"></textarea><div class="zt-fuss"></div></div>
+    d.innerHTML = `<div class="zt-leiste">${FARBEN.map((f, i) => `<button class="zt-farbe" data-f="${i}" style="background:${f}" aria-label="${FARB_NAME[i]}"></button>`).join("")}<span class="zt-griff"></span><button class="zt-k zt-pin" data-a="pin" aria-label="Am Bildschirm anheften">${IC_PIN}</button><button class="zt-k" data-a="zu" aria-label="Einklappen" data-zt-tip="Einklappen"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button><button class="zt-k" data-a="weg" aria-label="Löschen" data-zt-tip="Löschen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
+      <div class="zt-blatt"><div class="zt-ansicht" aria-hidden="true"></div><textarea class="zt-text" spellcheck="false" placeholder="Notiz …" aria-label="Zettel"></textarea><div class="zt-fuss"></div></div>
       <button class="zt-ohr" data-a="auf" aria-label="Zettel aufklappen"></button>
       ${["n", "s", "e", "w", "ne", "nw", "se", "sw"].map(g => `<i class="zt-g ${g}" data-g="${g}"></i>`).join("")}`;
     const ta = $(".zt-text", d);
@@ -263,10 +324,12 @@
       const w = Math.max(ed ? EDIT_W : MIN_W, n.w), h = Math.max(ed ? EDIT_H : MIN_H, n.h);
       d.style.width = w + "px"; d.style.height = h + "px"; d.classList.toggle("klein", w < 150); d.classList.toggle("eng", w < ENG);
     }
-    d.classList.toggle("zu", !!n.zu);
+    d.classList.toggle("zu", !!n.zu); d.classList.toggle("fest", !!n.fest);
+    const pin = $(".zt-pin", d); pin.classList.toggle("an", !!n.fest); pin.dataset.ztTip = TIP_PIN[n.fest ? 1 : 0]; pin.setAttribute("aria-label", n.fest ? "Lösen" : "Am Bildschirm anheften");
     $$(".zt-farbe", d).forEach(b => b.classList.toggle("an", +b.dataset.f === (n.c || 0)));
     const fuss = $(".zt-fuss", d); fuss.textContent = n.a.k === "fmt" ? typName(n.a.typ) + " · alle Blätter" : "";
     const ta = $(".zt-text", d); if (document.activeElement !== ta && ta.value !== (n.t || "")) ta.value = n.t || "";
+    if (d.dataset.ansicht !== (n.t || "")) { $(".zt-ansicht", d).innerHTML = ansichtHtml(n.t, true); d.dataset.ansicht = n.t || ""; }
   }
 
   const clipCache = new WeakMap();
@@ -281,34 +344,35 @@
     if (document.body.classList.contains("zt-aus")) { doms.forEach(d => d.hidden = true); return; }
     const deckel = $$(DECKEL), gesehen = new Set();
     let zuBlinken = null;
+    const W = document.documentElement.clientWidth, H = window.innerHeight;
     for (const n of Z) {
-      const treffer = finde(n);
+      const treffer = finde(n), p = n.fest || n.a;
       if (treffer.length && n.weg !== treffer[0].weg) { n.weg = treffer[0].weg; speichern(); }
       treffer.forEach(({ el, rect }, i) => {
         const key = n.id + "#" + i; gesehen.add(key);
         let d = doms.get(key); if (!d) { d = baueDom(n, key); doms.set(key, d); }
-        const oben = !!el.closest(OBEN), ziel = oben ? ebeneOben : ebene;
+        const oben = !!n.fest || !!el.closest(OBEN), ziel = oben ? ebeneOben : ebene;
         if (d.parentElement !== ziel) { const f = d.contains(document.activeElement) ? document.activeElement : null; ziel.append(d); f?.focus({ preventScroll: true }); }
         aussehen(n, d);
         const r = rect ? rect() : el.getBoundingClientRect();
         let zeigen = r.width > 0 || r.height > 0;
-        const x = r.left + n.a.fx * r.width, y = r.top + n.a.fy * r.height;
-        if (zeigen && deckel.length && !deckel.some(o => o.contains(el))) zeigen = false;
-        if (zeigen) for (const c of clipVorfahren(el)) { const q = c.getBoundingClientRect(); if (x < q.left - 2 || x > q.right + 2 || y < q.top - 2 || y > q.bottom + 2) { zeigen = false; break; } }
+        const x = r.left + p.fx * r.width, y = r.top + p.fy * r.height;
+        if (zeigen && !n.fest && deckel.length && !deckel.some(o => o.contains(el))) zeigen = false;
+        if (zeigen && !n.fest) for (const c of clipVorfahren(el)) { const q = c.getBoundingClientRect(); if (x < q.left - 2 || x > q.right + 2 || y < q.top - 2 || y > q.bottom + 2) { zeigen = false; break; } }
         if (d.dataset.zieht) zeigen = true;
         d.hidden = !zeigen;
         if (zeigen && !d.dataset.zieht) {
-          const w = n.zu ? 18 : d.offsetWidth || n.w, W = document.documentElement.clientWidth;
-          const xx = Math.max(2, Math.min(x, W - w - 4)), yy = y;
+          const w = n.zu ? 18 : d.offsetWidth || n.w, h = n.zu ? 18 : d.offsetHeight || n.h;
+          const xx = Math.max(2, Math.min(x, W - w - 4)), yy = n.fest ? Math.max(n.zu ? 2 : 20, Math.min(y, H - h - 4)) : y;
           d.style.transform = `translate(${Math.round(xx)}px,${Math.round(yy)}px)`;
         }
-        if (zeigen && blink === n.id && !zuBlinken) zuBlinken = { d, el };
+        if (zeigen && blink === n.id && !zuBlinken) zuBlinken = { d, el, fest: !!n.fest };
       });
     }
     for (const [k, d] of doms) if (!gesehen.has(k)) { if (d === aktiv) aktiv = null; d.remove(); doms.delete(k); }
     if (zuBlinken) {
       blink = null;
-      zuBlinken.el.scrollIntoView({ block: "center", behavior: "smooth" });
+      if (!zuBlinken.fest) zuBlinken.el.scrollIntoView({ block: "center", behavior: "smooth" });
       zuBlinken.d.classList.remove("blink"); void zuBlinken.d.offsetWidth; zuBlinken.d.classList.add("blink");
       bald(900);
     }
@@ -332,7 +396,9 @@
   /* ---------- Anfassen: verschieben, Größe, Farbe ---------- */
   function druecken(e, n, d) {
     if (e.button !== 0) return;
-    const ziel = e.target, btn = ziel.closest("button:not(.zt-ohr)");
+    const ziel = e.target, cb = ziel.closest(".zt-cb");
+    if (cb) { e.preventDefault(); e.stopPropagation(); abhaken(n, +cb.dataset.l); return; }
+    const btn = ziel.closest("button:not(.zt-ohr)");
     if (btn) {
       e.preventDefault(); e.stopPropagation();
       if (btn.dataset.f != null) {
@@ -341,6 +407,7 @@
       }
       else if (btn.dataset.a === "zu") { n.zu = true; speichern(true); d.classList.add("zu"); document.activeElement?.blur(); setAktiv(null); }
       else if (btn.dataset.a === "weg") loeschen(n);
+      else if (btn.dataset.a === "pin") { tipAus(); anheften(n, d); }
       return;
     }
     const ta = $(".zt-text", d), g = ziel.dataset?.g;
@@ -394,16 +461,53 @@
       delete d.dataset.zieht; delete d.dataset.g; d.classList.remove("zieht");
       if (!bewegt) { klick?.(); return; }
       if (g) { n.w = Math.round(w); n.h = Math.round(h); d.dataset.handGross = "1"; if (/[ew]/.test(g)) n.wFest = true; }
-      if (!g) {
+      if (!g && n.fest) { const W = document.documentElement.clientWidth || 1, H = window.innerHeight || 1; n.fest.fx = l / W; n.fest.fy = t / H; }
+      else if (!g) {
         const neu = ankerBei(l + 2, t + 2);
         if (neu) { const r = neu.ziel.getBoundingClientRect(); neu.a.fx = (l - r.left) / (r.width || 1); neu.a.fy = (t - r.top) / (r.height || 1); n.a = neu.a; n.wo = woVon(neu.a, neu.ziel); n.h_ = sprung(neu.a); n.weg = false; }
       } else {
         const tr = finde(n)[+d.dataset.key.split("#")[1]];
-        if (tr) { const r = tr.rect ? tr.rect() : tr.el.getBoundingClientRect(); n.a.fx = (l - r.left) / (r.width || 1); n.a.fy = (t - r.top) / (r.height || 1); }
+        if (tr) { const r = tr.rect ? tr.rect() : tr.el.getBoundingClientRect(), p = n.fest || n.a; p.fx = (l - r.left) / (r.width || 1); p.fy = (t - r.top) / (r.height || 1); }
       }
       speichern(true); zeichne();
     };
     d.addEventListener("pointermove", mv); d.addEventListener("pointerup", up); d.addEventListener("pointercancel", up);
+  }
+
+  /* Reißzwecke: am Bildschirm anheften bzw. lösen (dann klebt er am Inhalt, der gerade darunter liegt) */
+  function anheften(n, d) {
+    const tm = d.style.transform.match(/translate\(([-\d.]+)px,\s*([-\d.]+)px/), r0 = d.getBoundingClientRect();
+    const l = tm ? +tm[1] : r0.left, t = tm ? +tm[2] : r0.top;
+    const W = document.documentElement.clientWidth || 1, H = window.innerHeight || 1;
+    if (!n.fest) n.fest = { fx: l / W, fy: t / H };
+    else {
+      delete n.fest;
+      const neu = ankerBei(l + 2, t + 2);
+      if (neu) { const r = neu.ziel.getBoundingClientRect(); neu.a.fx = (l - r.left) / (r.width || 1); neu.a.fy = (t - r.top) / (r.height || 1); n.a = neu.a; n.wo = woVon(neu.a, neu.ziel); n.h_ = sprung(neu.a); n.weg = false; }
+    }
+    speichern(true); zeichne(); seiteNeu();
+    const dd = [...doms.values()].find(x => x.dataset.id === n.id && !x.hidden);
+    if (dd) { dd.classList.remove("geheftet"); void dd.offsetWidth; if (n.fest) dd.classList.add("geheftet"); }
+  }
+
+  /* kleiner Hinweis über den Knöpfen der Leiste (die Leiste schneidet ::after ab) */
+  const tip = document.createElement("div"); tip.className = "zt-tip"; tip.hidden = true; ebeneOben.append(tip);
+  let tipT = 0;
+  const tipAus = () => { clearTimeout(tipT); tip.hidden = true; };
+  for (const eb of [ebene, ebeneOben]) {
+    eb.addEventListener("pointerover", e => {
+      const b = e.target.closest?.("[data-zt-tip]"); if (!b || e.pointerType !== "mouse") return;
+      clearTimeout(tipT);
+      tipT = setTimeout(() => {
+        if (!b.isConnected || !b.matches(":hover")) return;
+        tip.textContent = b.dataset.ztTip; tip.hidden = false;
+        const r = b.getBoundingClientRect(), w = tip.offsetWidth, W = document.documentElement.clientWidth;
+        const x = Math.max(4, Math.min(r.left + r.width / 2 - w / 2, W - w - 4)), y = r.top - tip.offsetHeight - 5;
+        tip.style.transform = `translate(${Math.round(x)}px,${Math.round(y < 4 ? r.bottom + 5 : y)}px)`;
+      }, 350);
+    });
+    eb.addEventListener("pointerout", e => { if (e.target.closest?.("[data-zt-tip]")) tipAus(); });
+    eb.addEventListener("pointerdown", tipAus, true);
   }
 
   const sprung = a => a.k === "fmt" || a.r === "ab" ? "#/arbeitsblatt" : a.r.startsWith("ab:") ? "#/arbeitsblatt/" + a.r.slice(3) : a.r === "*" ? "#/" : a.r;
@@ -466,6 +570,10 @@
     if (inEbene(e.target)) {
       e.stopImmediatePropagation(); // Editor-Kürzel (Entf, Strg+Z …) nicht auslösen
       if (e.key === "Escape") { e.preventDefault(); e.target.blur(); setAktiv(null); }
+      if ((e.key === "Enter" || e.key === "Tab") && e.target.matches?.(".zt-text")) {
+        const n = Z.find(x => x.id === e.target.closest(".zt")?.dataset.id);
+        if (n && listenTaste(e, e.target, n)) e.preventDefault();
+      }
       return;
     }
     if (setzenModus && e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); setzenAus(); return; }
@@ -529,22 +637,42 @@
     const q = filter.q.trim().toLowerCase();
     const ns = Z.filter(n => (filter.c == null || (n.c || 0) === filter.c) && (!q || [n.t, n.wo?.g, n.wo?.d].join(" ").toLowerCase().includes(q)));
     const gr = new Map();
-    [...ns].sort((a, b) => (b.at || 0) - (a.at || 0)).forEach(n => { const g = n.wo?.g || "Sonstiges"; if (!gr.has(g)) gr.set(g, []); gr.get(g).push(n); });
+    const FEST_G = "Am Bildschirm angeheftet";
+    if (ns.some(n => n.fest)) gr.set(FEST_G, []);
+    [...ns].sort((a, b) => (b.at || 0) - (a.at || 0)).forEach(n => { const g = n.fest ? FEST_G : n.wo?.g || "Sonstiges"; if (!gr.has(g)) gr.set(g, []); gr.get(g).push(n); });
     $(".zt-gruppen", el).innerHTML = !Z.length ? `<div class="leer">Noch keine Zettel. ${matchMedia("(hover: none)").matches ? "Über das Menü (Zettel ankleben)" : "Mit <kbd>n</kbd>"} klebst du überall einen an.</div>`
       : !ns.length ? `<div class="leer">Nichts gefunden.</div>`
         : [...gr].map(([g, l]) => `<section class="zt-gruppe ${zu.has(g) ? "zu" : ""}"><button class="zt-gk" data-g="${esc(g)}"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>${esc(g)}<span>${l.length}</span></button>
-          <div class="zt-raster">${l.map(n => `<div class="zt-karte" data-id="${n.id}" role="link" tabindex="0"><div class="zt-kb" style="--c:${FARBEN[n.c || 0]};--r:${n.rot || 0}deg">${esc(n.t || "") || "<i>leer</i>"}<button class="zt-kweg" data-weg="${n.id}" aria-label="Löschen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
-            <div class="zt-herk">${n.weg ? '<b>Stelle nicht mehr gefunden · </b>' : ""}${esc(n.wo?.d || "")}</div></div>`).join("")}</div></section>`).join("");
+          <div class="zt-raster">${l.map(n => `<div class="zt-karte" data-id="${n.id}" role="link" tabindex="0"><div class="zt-kb" style="--c:${FARBEN[n.c || 0]};--r:${n.rot || 0}deg">${(n.t || "").trim() ? ansichtHtml(n.t, false) : "<i>leer</i>"}<button class="zt-kweg" data-weg="${n.id}" aria-label="Löschen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
+            <div class="zt-herk">${n.fest ? "in allen Fächern sichtbar" : (n.weg ? '<b>Stelle nicht mehr gefunden · </b>' : "") + esc(n.wo?.d || "")}</div></div>`).join("")}</div></section>`).join("");
   }
   function springe(n) {
     if (!n) return;
     if (document.body.classList.contains("zt-aus")) ausblenden(false);
     blink = n.id;
+    ovZu();
+    if (n.fest) { bald(1500); return; }
     const h = n.h_ || "#/";
     if (location.hash === h) bald(1500); else location.hash = h;
     setTimeout(() => { if (blink === n.id) blink = null; }, 6000);
   }
 
-  window.Zettel = { seite, zaehler, neu, start: setzenAn, ICON: IC_ZETTEL };
+  /* Sammlung als Overlay (Mathe, Englisch – die Grundschule hat eine eigene Seite) */
+  let ov = null;
+  function ovZu() { if (!ov) return; ov.remove(); ov = null; seiteEl = null; bald(); }
+  function sammlung() {
+    if (ov) { ovZu(); return; }
+    ov = document.createElement("div"); ov.className = "zt-ov";
+    ov.innerHTML = `<div class="zt-ov-box"><button class="zt-ov-zu" aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="zt-ov-in"></div></div>`;
+    ov.addEventListener("mousedown", e => { if (e.target === ov) ovZu(); });
+    $(".zt-ov-zu", ov).onclick = ovZu;
+    document.body.append(ov);
+    seite($(".zt-ov-in", ov));
+  }
+  window.addEventListener("keydown", e => { if (ov && e.key === "Escape" && !inEbene(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); ovZu(); } }, true);
+  window.addEventListener("hashchange", ovZu);
+  document.addEventListener("click", e => { if (e.target.closest?.("[data-zettel-liste]")) { e.preventDefault(); setTimeout(sammlung); } });
+
+  window.Zettel = { seite, sammlung, zaehler, neu, start: setzenAn, anzahl: () => Z.length, ICON: IC_ZETTEL, LISTE: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>' };
   zaehler(); bald(600);
 })();
