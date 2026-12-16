@@ -68,6 +68,8 @@
   const schild = k => rund(41, 96, 38, 16, 8, "#ffffff") + [0, 1, 2].map(i => rund(51 + i * 7, 108 - (i + 1) * 3, 4.6, (i + 1) * 3, 1.4, i < k ? BEREICH.laut[1] : "#ead7aa")).join("");
   const arm = (x1, y1, x2, y2, f, b = 6) => `<path d="M${n(x1)} ${n(y1)} L${n(x2)} ${n(y2)}" stroke="${f}" stroke-width="${b}" stroke-linecap="round"/>`;
   const MUND_AUF = `<ellipse cx="0" cy="-3.2" rx="3" ry="2.5" fill="#8a3b2e"/>`, MUND_LACH = `<path d="M-3.6 -4.6 Q0 0 3.6 -4.6Z" fill="#8a3b2e"/>`;
+  /* Stimmstufe minimalistisch: vier Balken, gefüllt bis zur Stufe – der vierte bleibt immer leer (so laut soll es nie werden) */
+  const stimme = k => [0, 1, 2, 3].map(i => { const h = 16 + i * 12; return rund(27 + i * 17.5, 86 - h, 12, h, 6, i < k ? BEREICH.laut[1] : "#f0dcae"); }).join("");
   const welle = (x, y, r, f) => `<path d="M${x} ${y - r} A${r} ${r} 0 0 1 ${x} ${y + r}" fill="none" stroke="${f}" stroke-width="3.2" stroke-linecap="round"/>`;
 
   const BILDER = {
@@ -91,23 +93,10 @@
       + blase(60, 52, 24, 14, "links", "punkte", "#ffffff")
       + hinten(58, 104, .82, { haar: 0, hemd: 0 }) + arm(96, 92, 100, 66, F.hemd[1], 5.5) + kreis(100.5, 63, 4.2, F.haut[2]) + hinten(92, 102, .82, { haar: 3, hemd: 1, frisur: "zopf" }))],
     /* ---------- Lautstärke (Stimmstufen 0–3) ---------- */
-    stille: ["Stille", "laut", svg("laut",
-      kind(60, 70, 1.45, { haut: 0, haar: 2, hemd: 3, frisur: "kurz" })
-      + `<path d="M50 66 h20" stroke="${F.augen}" stroke-width="2.6" stroke-linecap="round"/>`
-      + rund(52.5, 74, 15, 17, 7, "#eebf99") + rund(57.2, 59.5, 5.6, 18, 2.8, "#eebf99") + rund(58.2, 60.5, 3.6, 3.4, 1.7, "#f8e2d0")
-      + `<path d="M80 44 q6 -3 7 -9 M82 53 q8 -1 12 -6" stroke="${BEREICH.laut[1]}" stroke-width="2.8" stroke-linecap="round" fill="none"/>` + schild(0))],
-    fluestern: ["Flüstern", "laut", svg("laut",
-      kind(40, 76, 1.25, { haut: 1, haar: 0, hemd: 1, frisur: "lang", blick: 1 }) + kind(86, 78, 1.25, { haut: 0, haar: 2, hemd: 5, frisur: "kurz", mund: MUND_LACH })
-      + arm(58, 86, 55, 74, F.hemd[1], 7) + `<ellipse cx="55.5" cy="67" rx="4.2" ry="7" fill="#e2ab80"/>`
-      + kreis(70.6, 64.5, 3, "#f0c39e")
-      + [[60.5, 63.5, 1.3], [63.6, 62.3, 1.6], [66.8, 61.6, 1.9]].map(([x, y, r]) => kreis(x, y, r, BEREICH.laut[1])).join("") + schild(1))],
-    leise: ["Leise sprechen", "laut", svg("laut",
-      kind(36, 72, 1.02, { haut: 2, haar: 3, hemd: 2, frisur: "kurz", blick: 1, mund: MUND_AUF }) + kind(84, 72, 1.02, { haut: 0, haar: 4, hemd: 4, frisur: "zopf", blick: -1, mund: MUND_LACH })
-      + tisch(12, 108, 90) + blase(20, 22, 30, 17, "rechts") + blase(70, 28, 30, 17, "links") + schild(2))],
-    vortrag: ["Laut und deutlich", "laut", svg("laut",
-      kind(36, 64, 1.18, { haut: 1, haar: 1, hemd: 0, frisur: "kurz", blick: 1, mund: MUND_AUF }) + rund(46, 66, 15, 19, 2, F.papier, ` transform="rotate(8 53 75)"`) + kreis(47, 76, 3.6, F.haut[1])
-      + blase(56, 16, 48, 26, "links", "linien") + welle(102, 60, 5, BEREICH.laut[1]) + welle(102, 60, 10, BEREICH.laut[1])
-      + hinten(70, 104, .74, { haar: 2, hemd: 3 }) + hinten(93, 100, .74, { haar: 0, hemd: 1, frisur: "zopf" }) + schild(3))],
+    stille: ["Stille", "laut", svg("laut", stimme(0))],
+    fluestern: ["Flüstern", "laut", svg("laut", stimme(1))],
+    leise: ["Leise sprechen", "laut", svg("laut", stimme(2))],
+    normal: ["Normal sprechen", "laut", svg("laut", stimme(3))],
     /* ---------- Weiteres ---------- */
     melden: ["Melden", "weiter", svg("weiter",
       kind(54, 70, 1.25, { haut: 0, haar: 4, hemd: 2, frisur: "zopf", blick: 1 })
@@ -116,16 +105,18 @@
       + `<path d="M77.8 14 v8 M82.2 14 v8" stroke="#e2b893" stroke-width="1.2" stroke-linecap="round"/>`
       + `<path d="M93 22 l6 -4 M95 33 l7 0 M90 12 l3 -6" stroke="${BEREICH.weiter[1]}" stroke-width="3" stroke-linecap="round"/>`)],
     zuhoeren: ["Zuhören", "weiter", svg("weiter",
-      kind(32, 64, 1.12, { gross: true, haut: 0, haar: 1, hemd: 4, frisur: "dutt", blick: 1, mund: MUND_AUF })
-      + `<path d="M52 50 q4 6 0 12 M58 46 q7 10 0 20 M64 42 q10 14 0 28" fill="none" stroke="${BEREICH.weiter[1]}" stroke-width="3" stroke-linecap="round"/>`
-      + kind(91, 78, 1.18, { haut: 2, haar: 3, hemd: 2, frisur: "kurz", blick: -1 })
-      + arm(80, 88, 75, 74, F.hemd[2], 6.5) + `<ellipse cx="74" cy="66" rx="4" ry="7.2" fill="#b07a4f" transform="rotate(-12 74 66)"/>`)],
+      `<path d="M58 22 C80 20 94 36 92 56 C91 68 84 74 80 80 C76 87 75 96 66 100 C58 103 50 99 50 91 C50 86 53 84 55 80 C58 74 52 70 52 62" fill="none" stroke="#e8b48e" stroke-width="0"/>`
+      + `<path d="M60 20 C82 18 96 34 94 55 C93 68 86 74 82 80 C78 87 77 97 67 101 C58 104 49 99 49 90 C49 85 52 82 54 78 C57 72 50 68 47 60 C40 42 44 22 60 20Z" fill="#f2c9a4"/>`
+      + `<path d="M60 31 C74 30 84 40 83 54 C82 63 76 66 73 71 C71 75 70 80 66 82" fill="none" stroke="#d99f74" stroke-width="5" stroke-linecap="round"/>`
+      + `<path d="M62 46 C69 44 74 49 73 55 C72 60 66 60 64 64" fill="none" stroke="#d99f74" stroke-width="4.5" stroke-linecap="round"/>`
+      + `<path d="M36 46 Q30 60 36 74 M26 40 Q17 60 26 80" fill="none" stroke="${BEREICH.weiter[1]}" stroke-width="4" stroke-linecap="round"/>`)],
     schauen: ["Nach vorn schauen", "weiter", svg("weiter",
-      rund(46, 14, 58, 34, 5, "#3f6f5c") + rund(49.5, 17.5, 51, 27, 3.5, "#4c8370") + `<path d="M57 26h20M57 35h32" stroke="#e9f3ee" stroke-width="2.4" stroke-linecap="round"/>`
-      + rund(14, 80, 96, 10, 4, F.tisch) + rund(14, 86, 96, 8, 3, F.tischKante)
-      + `<path d="M34 70 L54 70 L100 48 L50 48 Z" fill="${BEREICH.weiter[1]}" opacity=".16"/>`
-      + `<path d="M46 66 L72 52" stroke="${BEREICH.weiter[1]}" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 6.5"/><path d="M71 47.5 L78.5 49.5 L74.5 56" fill="none" stroke="${BEREICH.weiter[1]}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`
-      + hinten(44, 100, 1.2, { haar: 4, hemd: 0, frisur: "zopf" }) + hinten(88, 104, .9, { haar: 0, hemd: 2 }))],
+      `<defs><radialGradient id="klbIris" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#7cc4dc"/><stop offset=".7" stop-color="#3f93b6"/><stop offset="1" stop-color="#2f7193"/></radialGradient></defs>`
+      + `<path d="M16 62 Q60 22 104 62 Q60 98 16 62Z" fill="#ffffff"/>`
+      + `<path d="M16 62 Q60 98 104 62 Q60 88 16 62Z" fill="#e6ecef"/>`
+      + kreis(60, 60, 20, "url(#klbIris)") + kreis(60, 60, 9, "#1f2a33") + kreis(66.5, 53, 4.2, "#ffffff") + kreis(54.5, 66, 1.8, "#ffffff", ` opacity=".8"`)
+      + `<path d="M13 63 Q60 17 107 63 Q60 26 13 63Z" fill="${F.augen}"/>`
+      + `<path d="M22 70 Q60 100 98 70" fill="none" stroke="${F.augen}" stroke-width="2.2" stroke-linecap="round" opacity=".45"/>`)],
     aufraeumen: ["Auf\u00adräumen", "weiter", svg("weiter",
       rund(66, 24, 40, 76, 4, F.tischKante) + rund(69.5, 27.5, 33, 30, 2.5, "#f4e6d4") + rund(69.5, 61, 33, 35.5, 2.5, "#f4e6d4")
       + rund(72, 33, 6, 24.5, 1.5, F.hemd[0]) + rund(78.5, 36, 6, 21.5, 1.5, F.hemd[3]) + `<rect x="85" y="31" width="6" height="26" rx="1.5" fill="${F.hemd[4]}" opacity=".18" stroke="${F.hemd[4]}" stroke-width="1.2" stroke-dasharray="2 2"/>` + rund(92.5, 34, 6, 23.5, 1.5, F.hemd[2])

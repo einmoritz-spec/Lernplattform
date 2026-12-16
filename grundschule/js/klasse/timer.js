@@ -6,7 +6,7 @@
   const VOR = [1, 2, 3, 5, 10, 15, 20, 30, 45, 60];
   const FARBEN = { blau: ["Blau", "#3d7be0"], rot: ["Rot", "#e2574a"], gruen: ["Grün", "#2f9e66"], lila: ["Lila", "#8a5fd6"], orange: ["Orange", "#e98a1f"] };
   let el, hoerer, taste, ziehSkala = 0;
-  const E = () => einst("timer", { ton: true, dauer: 5, farbe: "blau", ziffern: true });
+  const E = () => einst("timer", { ton: true, dauer: 5, farbe: "blau", ziffern: true, warnen: true });
 
   const skala = () => ziehSkala || SKALEN.find(s => s * 60e3 >= T.dauer) || 120;
   /* Maße im 240er-Raster: Rand 116, Zahlenring 101, Striche 86–92, Spur/Fläche 80 */
@@ -35,6 +35,17 @@
     for (let v = 0; v < n; v += L) { const [x, y] = pt(104.5, v / n * 360); zahlen += `<text x="${f1(x)}" y="${f1(y)}" dy=".35em">${v}</text>`; }
     return `<g class="kw-t-striche">${striche}</g><g class="kw-t-zahlen">${zahlen}</g>`;
   }
+  /* Warnzonen am Ende: gelb (letzte 25 %, 30 s bis 5 min), rot (letzte 10 %, 15 s bis 2 min) */
+  const zonen = () => { const rot = Math.min(120e3, Math.max(15e3, T.dauer * .1)); return { rot, gelb: Math.max(rot + 10e3, Math.min(300e3, Math.max(30e3, T.dauer * .25))) }; };
+  function zone() {
+    if (T.modus !== "ab" || !E().warnen || T.fertig || (!T.laeuft && T.rest === T.dauer)) return "";
+    const z = zonen(), r = restMs(); return r <= z.rot ? "rot" : r <= z.gelb ? "gelb" : "";
+  }
+  function bogen(von, bis, r, kl) { // von/bis als Anteil am Zifferblatt (0 = oben, im Uhrzeigersinn)
+    if (bis - von <= 0.0005) return "";
+    const [x1, y1] = pt(r, von * 360), [x2, y2] = pt(r, Math.min(.9999, bis) * 360);
+    return `<path d="M${f1(x1)} ${f1(y1)}A${r} ${r} 0 ${bis - von > .5 ? 1 : 0} 1 ${f1(x2)} ${f1(y2)}" class="${kl}"/>`;
+  }
   function restMs() { return T.laeuft || T.fertig || T.rest !== T.dauer ? T.rest : T.dauer; }
   /* Zeiger an der Kante der Fläche: schlank, mit Gegengewicht; zum Einstellen ein kleiner Griff am Rand */
   function zeiger(grad, griff) {
@@ -48,12 +59,13 @@
     if (ab) {
       const anteil = Math.min(1, restMs() / (max * 60e3));
       innen = sektor(anteil) + (T.fertig ? "" : zeiger(anteil * 360, !T.laeuft));
+      if (E().warnen) { const z = zonen(), g = max * 60e3; innen = bogen(0, z.rot / g, R_FL + 3, "kw-t-zone rot") + bogen(z.rot / g, z.gelb / g, R_FL + 3, "kw-t-zone gelb") + innen; }
     } else {
       const s = (T.gelaufen / 1000) % 60;
       innen = sektor(s / 60) + zeiger(s * 6, false);
     }
-    const knapp = ab && T.laeuft && T.rest <= Math.max(10e3, T.dauer * .1);
-    return `<svg viewBox="0 0 240 240" class="${T.fertig ? "fertig" : ""} ${knapp ? "knapp" : ""}" role="img" aria-label="Zifferblatt">
+    const zn = zone();
+    return `<svg viewBox="0 0 240 240" class="${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zifferblatt">
       <defs>
         <radialGradient id="kwTVerlauf" cx="50%" cy="50%" r="50%"><stop offset="0" class="kw-t-v1"/><stop offset="1" class="kw-t-v2"/></radialGradient>
         <radialGradient id="kwTSpur" cx="50%" cy="50%" r="50%"><stop offset=".86" class="kw-t-s1"/><stop offset="1" class="kw-t-s2"/></radialGradient>
@@ -90,6 +102,7 @@
     w.classList.toggle("stoppuhr", T.modus === "auf"); w.classList.toggle("laeuft", T.laeuft);
     w.style.setProperty("--tf", (FARBEN[E().farbe] || FARBEN.blau)[1]);
     w.classList.toggle("ohne-ziffern", !E().ziffern);
+    const zn = zone(); w.classList.toggle("zone-gelb", zn === "gelb"); w.classList.toggle("zone-rot", zn === "rot");
   }
 
   /* Bedienung */
@@ -161,6 +174,7 @@
     KL.pop(knopf, `<div class="kw-pop-titel">Timer</div>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="ton" ${E().ton ? "checked" : ""}><span></span>Gong am Ende</label>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="ziffern" ${E().ziffern ? "checked" : ""}><span></span>Ziffern zeigen</label>
+      <label class="kw-pop-schalter"><input type="checkbox" data-k="warnen" ${E().warnen ? "checked" : ""}><span></span>Gegen Ende gelb, zum Schluss rot</label>
       <div class="kw-pop-zeile"><span>Farbe</span><div class="kw-farbwahl">${Object.entries(FARBEN).map(([k, [n, f]]) => `<button data-f="${k}" class="${E().farbe === k ? "an" : ""}" style="--f:${f}" aria-label="${n}" data-tip="${n}"></button>`).join("")}</div></div>`, p => {
       p.onchange = ev => { const k = ev.target.dataset.k; if (k) { E()[k] = ev.target.checked; speichern(); zeichne(); } };
       p.onclick = ev => { const b = ev.target.closest("[data-f]"); if (!b) return; E().farbe = b.dataset.f; speichern(); $$("[data-f]", p).forEach(x => x.classList.toggle("an", x === b)); zeichne(); };
