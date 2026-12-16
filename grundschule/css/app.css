@@ -1079,3 +1079,11 @@ html.gs-dunkel #rundgang.overlay{background:#15171c}
 @keyframes rgEin{from{opacity:0;transform:translateY(10px)}}
 .rg-zurueck.oben{top:16px;bottom:auto;right:auto;left:16px}
 @media print{.rg-zurueck{display:none!important}}
+/* Einstellungen › Tafeltool: Werkzeuge der oberen Leiste ein-/ausblenden */
+.ew-tafel{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+.ew-tw{display:flex;align-items:center;gap:8px;height:38px;padding:0 11px;border-radius:10px;border:1px solid var(--linie);background:none;cursor:pointer;color:var(--hell);font:700 13.5px inherit;font-family:inherit;text-align:left;transition:background .12s,color .12s,border-color .12s}
+.ew-tw svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ew-tw span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ew-tw:not(.an) span{text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--hell) 60%,transparent)}
+.ew-tw.an{background:color-mix(in srgb,var(--akzent) 10%,transparent);border-color:color-mix(in srgb,var(--akzent) 40%,transparent);color:var(--akzent)}
+.ew-tw:disabled{cursor:default}

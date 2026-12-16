@@ -50,6 +50,20 @@
   /* ---------- Werkzeuge ---------- */
   const W = {}, REIHE = [];
   function werkzeug(id, def) { W[id] = def; if (!REIHE.includes(id)) REIHE.push(id); }
+  /* Werkzeuge oben ausblenden (Rechtsklick in der Leiste), wieder einblenden in den Einstellungen des Portals.
+     Gilt fürs Gerät, nicht je Klasse; reist mit einer geteilten Einrichtung mit. */
+  const ausListe = () => (Array.isArray(D.aus) ? D.aus : (D.aus = []));
+  const zeigbar = w => !ausListe().includes(w);
+  const inLeisteZeigen = w => zeigbar(w) || w === aktivW;
+  function ausblenden(w, an = true) {
+    if (!W[w]) return;
+    if (an && REIHE.filter(x => x !== w && zeigbar(x)).length === 0) return; // eines bleibt immer
+    D.aus = ausListe().filter(x => x !== w && W[x]); if (an) D.aus.push(w);
+    speichern();
+    if (!aktivW) return;
+    if (an && w === aktivW) { location.hash = "#/klasse/" + REIHE.find(zeigbar); return; }
+    oben(); ctx?.unterleiste(REIHE.filter(inLeisteZeigen).map(x => `<a href="#/klasse/${x}" class="ul-l ${x === aktivW ? "aktiv" : ""}">${W[x].name}</a>`).join(""));
+  }
   let aktivW = null, ctx = null;
 
   const IC = {
@@ -76,7 +90,7 @@
     // echtes Vollbild nur automatisch an Geräten mit Maus (Tafel-PC, Laptop); am Handy/Tablet zeigt der Browser sonst dauernd einen Hinweis
     if (neuDa && !matchMedia("(pointer: coarse)").matches) echt(true);
     c.kopf("");
-    c.unterleiste(REIHE.map(w => `<a href="#/klasse/${w}" class="ul-l ${w === id ? "aktiv" : ""}">${W[w].name}</a>`).join(""));
+    c.unterleiste(REIHE.filter(inLeisteZeigen).map(w => `<a href="#/klasse/${w}" class="ul-l ${w === id ? "aktiv" : ""}">${W[w].name}</a>`).join(""));
     const h = c.haupt();
     h.innerHTML = `<div class="kw-seite kw-${id}" id="kwSeite"></div>`;
     W[id].zeige($("#kwSeite"), { klasse: klasse(), c });
@@ -118,7 +132,7 @@
     if (!aktivW) { l.hidden = x.hidden = true; return; }
     l.hidden = x.hidden = false;
     const k = klasse(), handy = istHandy(); warHandy = handy;
-    l.innerHTML = `<b class="kw-vl-name">${esc(W[aktivW].name)}</b><nav>${REIHE.map(w => `<a href="#/klasse/${w}" class="${w === aktivW ? "aktiv" : ""}" data-tip="${W[w].name}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
+    l.innerHTML = `<b class="kw-vl-name">${esc(W[aktivW].name)}</b><nav>${REIHE.filter(inLeisteZeigen).map(w => `<a href="#/klasse/${w}" id="kwVL-${w}" data-w="${w}" class="${w === aktivW ? "aktiv" : ""}" data-tip="${W[w].name}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
       ${aktivW === "raster" && KL.rasterWahl ? `<button class="kw-ra-knopf" id="kwRaWahl" data-tip="Anordnung wählen">${KL.rasterBild()}${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}
       ${k ? `<button class="kw-klassenwahl" id="kwKlasse" data-tip="Klasse wechseln (k)">${ic(KIDS)}<b>${esc(k.name)}</b>${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}`;
     const uhrDa = !sichtbar("timer") && $("#kwMini")?.hidden !== false;
@@ -127,6 +141,7 @@
     else x.innerHTML = `${!sichtbar("timer") && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}${KL.stift ? `<button class="kw-x-stift ${KL.stift.an ? "an" : ""}" data-tip="Stift (s)">${ic(KL.stift.ic)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
       ${nurTafel() ? "" : `<button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
     $("#kwKlasse", l)?.addEventListener("click", e => klassenWahl(e.currentTarget));
+    $("nav", l).oncontextmenu = e => { const a = e.target.closest("a[data-w]"); if (a) { e.preventDefault(); werkzeugMenue(a); } };
     $("#kwRaWahl", l)?.addEventListener("click", e => KL.rasterWahl(e.currentTarget));
     x.style.setProperty("--kw-xn", x.querySelectorAll("button").length); l.style.setProperty("--kw-xn", x.querySelectorAll("button").length);
     eng();
@@ -144,6 +159,21 @@
     }));
     $(".kw-x-uhr", x)?.addEventListener("click", () => miniAuf());
     $(".kw-x-voll", x)?.addEventListener("click", () => echt(!fsEl()));
+  }
+  /* Rechtsklick auf ein Werkzeug oben: ausblenden. Im geteilten Tafeltool gibt es keine Portal-Einstellungen –
+     dort stehen die ausgeblendeten Werkzeuge zum Wiedereinblenden mit im Menü. */
+  function werkzeugMenue(a) {
+    const w = a.dataset.w, letztes = REIHE.filter(x => x !== w && zeigbar(x)).length === 0;
+    const weg = nurTafel() ? ausListe().filter(x => W[x]) : [];
+    pop(a, `<div class="kw-fw-liste">
+        <button data-aus ${letztes ? "disabled" : ""}>${ic(AUGE_ZU)}<span>Ausblenden</span></button>
+        ${weg.map(x => `<button data-ein="${x}">${ic(W[x].ic || "M4 4h16v16H4z")}<span>${esc(W[x].name)} einblenden</span></button>`).join("")}</div>`, p => {
+      p.classList.add("kw-fw-pop");
+      p.onclick = ev => {
+        const b = ev.target.closest("button"); if (!b || b.disabled) return; p.remove();
+        if (b.hasAttribute("data-aus")) ausblenden(w); else ausblenden(b.dataset.ein, false);
+      };
+    });
   }
   /* ---------- Teilen ----------
      Link öffnet nur das Tafeltool (?tafel): ohne Portal, ohne Schließen; Empfänger legen eigene Klassen an –
@@ -201,6 +231,7 @@
   function paketVon(k, art) {
     const a = k.ablauf || {}, t = a.tage?.[heute()];
     const p = { v: 1, name: k.name, einst: k.einst || {}, ablauf: { raster: a.raster, vorlagen: a.vorlagen || {}, tage: t ? { [heute()]: t } : {}, v2: true } };
+    if (ausListe().length) p.aus = [...ausListe()];
     if (art === "klasse") Object.assign(p, { kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [], fest: k.fest || null, weg: k.weg });
     return p;
   }
@@ -215,6 +246,7 @@
       const k = neueKlasse(String(p.name || "Geteilte Klasse").slice(0, 40));
       if (D.klassen.some(x => x.name === k.name)) k.name += " (geteilt)";
       if (p.einst && typeof p.einst === "object") k.einst = p.einst;
+      if (Array.isArray(p.aus)) D.aus = p.aus.filter(x => typeof x === "string").slice(0, 40);
       if (p.ablauf && typeof p.ablauf === "object") k.ablauf = { raster: p.ablauf.raster, vorlagen: p.ablauf.vorlagen || {}, tage: p.ablauf.tage || {}, v2: true };
       if (Array.isArray(p.kinder)) {
         k.kinder = p.kinder.filter(c => c && c.id && c.name).map(c => ({ id: String(c.id), name: String(c.name).slice(0, 60), n: c.n && typeof c.n === "object" ? c.n : {} }));
@@ -564,6 +596,6 @@
 
   window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, einst,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
-    get aktiv() { return aktivW; }, sichtbar, obenNeu: () => oben(), nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, ICON_EINST, AUGE, AUGE_ZU };
+    get aktiv() { return aktivW; }, sichtbar, zeigbar, ausblenden, get ausgeblendet() { return [...ausListe()]; }, obenNeu: () => oben(), nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, ICON_EINST, AUGE, AUGE_ZU };
   timerTakt();
 })();
