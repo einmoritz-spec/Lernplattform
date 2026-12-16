@@ -13,6 +13,11 @@ Station|Station|Станція|المحطة|İstasyon|Станция|ایستگ�
 Pflichtaufgabe|Compulsory task|Обов’язкове завдання|مهمة إلزامية|Zorunlu görev|Обязательное задание|تکلیف اجباری|Zadanie obowiązkowe|Sarcină obligatorie|لازمي دنده|ئەرکی ناچاری|Peywira mecbûrî|لازمی کام
 Wahlaufgabe|Optional task|Завдання на вибір|مهمة اختيارية|Seçmeli görev|Задание на выбор|تکلیف اختیاری|Zadanie do wyboru|Sarcină opțională|اختیاري دنده|ئەرکی هەڵبژاردەیی|Peywira bijarte|اختیاری کام
 Woche|Week|Тиждень|الأسبوع|Hafta|Неделя|هفته|Tydzień|Săptămâna|اونۍ|هەفتە|Hefte|ہفتہ
+Mo|Mon|Пн|إثنين|Pzt|Пн|دوشنبه|Pn|Lu|دوشنبه|دووشەممە|Duşem|پیر
+Di|Tue|Вт|ثلاثاء|Sal|Вт|سه‌شنبه|Wt|Ma|سه‌شنبه|سێشەممە|Sêşem|منگل
+Mi|Wed|Ср|أربعاء|Çar|Ср|چهارشنبه|Śr|Mi|چهارشنبه|چوارشەممە|Çarşem|بدھ
+Do|Thu|Чт|خميس|Per|Чт|پنجشنبه|Cz|Jo|پنجشنبه|پێنجشەممە|Pêncşem|جمعرات
+Fr|Fri|Пт|جمعة|Cum|Пт|جمعه|Pt|Vi|جمعه|هەینی|În|جمعہ
 Unterschrift der Eltern|Parents' signature|Підпис батьків|توقيع الوالدين|Veli imzası|Подпись родителей|امضای والدین|Podpis rodziców|Semnătura părinților|د مور او پلار لاسلیک|واژۆی دایک و باوک|Îmzeya dêûbavan|والدین کے دستخط
 Punkte|Points|Бали|النقاط|Puan|Баллы|امتیاز|Punkty|Puncte|نمرې|خاڵ|Pûan|پوائنٹس
 Note|Grade|Оцінка|الدرجة|Not|Оценка|نمره|Ocena|Nota|درجه|نمرە|Not|گریڈ
