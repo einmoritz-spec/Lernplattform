@@ -2,7 +2,7 @@
 land: he
 fach: mathe
 stand: Kerncurriculum Hessen Primarstufe Mathematik (2011), Bildungsstandards am Ende von Klasse 4
-url: https://sts-ghrf-ruesselsheim.bildung.hessen.de/modul/mathe_einfue/material/KC_Mathematik_PrSt_2011.pdf
+url: https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kc_mathematik_prst_2011.pdf
 apa_hrsg: Hessisches Kultusministerium
 apa_jahr: 2011
 apa_titel: Bildungsstandards und Inhaltsfelder – Das neue Kerncurriculum für Hessen. Primarstufe: Mathematik
