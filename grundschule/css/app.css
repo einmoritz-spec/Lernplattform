@@ -443,6 +443,33 @@ a.pr-ver{color:var(--akzent);font-weight:700;text-decoration:none}a.pr-ver:hover
 .off-balken i{display:block;height:100%;background:var(--akzent);transition:width .3s}
 .off-fuss{margin:8px 0 0;padding-top:12px;border-top:1px solid var(--linie);color:var(--hell);font-size:12.5px}
 .off-leer{color:var(--grau)}
+/* Einstellungen: Länder und Lehrpläne */
+.ew-box{width:720px}
+.ew-box h3{margin:22px 0 10px}
+.ew-box h3:first-of-type{margin-top:6px}
+.ew-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;align-items:start}
+.ew-land{border:1px solid var(--linie);border-radius:14px;padding:10px 14px 8px;transition:opacity .15s}
+.ew-kopf{display:flex;align-items:center;gap:8px;min-height:30px}
+.ew-kopf b{font-size:15.5px}
+.ew-kopf small{color:var(--hell);font-size:12px;font-weight:700;letter-spacing:.04em}
+.ew-kopf .off-schalter{margin-left:auto}
+.ew-faecher{margin-top:4px}
+.ew-land.aus .ew-faecher{opacity:.38;pointer-events:none}
+.ew-fach{display:flex;align-items:center;gap:9px;padding:5px 0;border-top:1px solid var(--linie);font-size:14px}
+.ew-fach:first-child{border-top:0}
+.ew-fach>i{width:8px;height:8px;border-radius:50%;flex:none}
+.ew-chips{margin-left:auto;display:flex;gap:5px}
+.ew-chip{display:inline-flex;align-items:center;gap:3px;height:26px;padding:0 9px 0 7px;border-radius:7px;border:1px solid var(--linie);color:var(--hell);font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums;transition:background .12s,color .12s,border-color .12s}
+.ew-chip svg{width:13px;height:13px;stroke-width:2.6;opacity:0;transition:opacity .12s}
+.ew-chip.an{background:color-mix(in srgb,var(--akzent) 12%,transparent);border-color:color-mix(in srgb,var(--akzent) 45%,transparent);color:var(--akzent)}
+.ew-chip.an svg{opacity:1}
+.ew-chip:hover{border-color:var(--akzent)}
+.ew-leer{color:var(--hell);font-size:13px;padding:4px 0}
+.land-knopf:disabled{cursor:default;padding-right:8px}
+.land-knopf:disabled svg{display:none}
+.land-knopf:disabled:hover{background:none;color:var(--grau)}
+.land-menue .lm-wahl{margin-top:4px;border-top:1px solid var(--linie);border-radius:0 0 8px 8px;color:var(--grau);font-size:13px;padding-top:10px}
+.land-menue .lm-wahl svg{width:16px;height:16px}
 .off-punkt{width:7px;height:7px;border-radius:50%;background:var(--akzent);margin-left:auto;animation:off-puls 1.2s ease-in-out infinite}
 @keyframes off-puls{50%{opacity:.3}}
 #lupe{align-items:center;padding:0;cursor:zoom-out}

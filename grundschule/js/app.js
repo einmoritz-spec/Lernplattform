@@ -23,7 +23,7 @@ const LAND_REIHE = ["he", "th", "lsa"];
 // Perspektivrahmen Sachunterricht (GDSU) steht wie ein Lehrplan im Lehrplan-Werkzeug, ist aber kein Bundesland
 const RAHMEN = { pr: ["Perspektivrahmen", "PR"], kmk: ["KMK-Bildungsstandards", "KMK"] };
 const LP_REIHE = [...LAND_REIHE, "pr", "kmk"];
-const lpName = l => LAENDER[l] || RAHMEN[l];
+const lpName = l => LAENDER[l] || RAHMEN[l] || [String(l).toUpperCase(), String(l).toUpperCase()];
 const prRang = id => /-tb\d$/.test(id) ? 0 : /^pr-(mob|ne|ges|med)$/.test(id) ? 1 : /-dah\d$/.test(id) ? 2 : /^pr-ls-/.test(id) ? 3 : 4;
 const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/-(tb|dah)\d$/.test(id)) return m[0];
@@ -55,6 +55,7 @@ const ICON = {
   muell: '<svg viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>',
   auge: '<svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
   buch: '<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>',
+  zahnrad: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>',
   kopie: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
 };
 
@@ -76,6 +77,19 @@ const Z = {
   index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {}, voll: {},
 };
 const speichern = () => { ls.set("merk", Z.merk); zaehler(); };
+/* ---------- Bundesländer & Lehrpläne (Einstellungen): Abgeschaltetes verschwindet überall ----------
+   gsp.lpWahl = { laenderAus: ["he"], plaeneAus: ["th|mathe~2010"] }; neu hinzukommende Länder und Lehrpläne sind automatisch an.
+   Perspektivrahmen (pr) und KMK-Bildungsstandards (kmk) werden wie Länder geschaltet. */
+const wahlLesen = () => { const w = ls.get("lpWahl", {}) || {}; return { laenderAus: Array.isArray(w.laenderAus) ? w.laenderAus : [], plaeneAus: Array.isArray(w.plaeneAus) ? w.plaeneAus : [] }; };
+let WAHL = wahlLesen();
+const landAn = l => !WAHL.laenderAus.includes(l);
+const planAn = (l, key) => landAn(l) && !WAHL.plaeneAus.includes(l + "|" + key);
+const landListe = () => [...new Set([...LAND_REIHE, ...Object.keys(LAENDER).filter(l => l !== "alle"), ...Object.keys(Z.lp || {}).filter(l => !RAHMEN[l])])];
+const lpReihe = () => [...landListe(), ...Object.keys(RAHMEN)];
+const laenderAn = () => landListe().filter(landAn);
+// nur ein Land an: das gilt immer; gewähltes Land abgeschaltet: zurück auf „Alle“
+function landPruefen() { const an = laenderAn(); if (an.length === 1) Z.land = an[0]; else if (Z.land !== "alle" && !an.includes(Z.land)) Z.land = "alle"; }
+landPruefen();
 // Fächer mit „nur“ (z. B. Schulgarten = Thüringen) ignorieren den Länderfilter; abschalten lässt sich jedes Fach unter „Meine Fächer“ (gsp.faecherAus)
 const faecherAus = () => { const a = ls.get("faecherAus", []); return Array.isArray(a) ? a : []; };
 const fachAn = f => !faecherAus().includes(f);
@@ -83,7 +97,7 @@ const faecherSichtbar = () => Object.keys(FAECHER).filter(fachAn);
 const fachName = f => (f === "sachunterricht" && Z.land === "th") ? FAECHER[f].nameTh : FAECHER[f].name;
 const bereichName = (f, b) => (FAECHER[f].bereiche.find(x => x[0] === b) || [, b])[1];
 const themaKey = t => t.fach + "/" + t.id;
-const passtLand = t => fachAn(t.fach) && (Z.land === "alle" || !t.laender.length || t.laender.includes(Z.land) || !!FAECHER[t.fach]?.nur);
+const passtLand = t => fachAn(t.fach) && (!t.laender.length || !!FAECHER[t.fach]?.nur || (Z.land === "alle" ? t.laender.some(landAn) : t.laender.includes(Z.land)));
 const passtKlasse = t => !Z.klassen.size || t.klassen.some(k => Z.klassen.has(k));
 
 let blattVorher = -1;
@@ -130,9 +144,12 @@ function kopf(fach) {
   $("#reiter").innerHTML = faecherSichtbar().map(f =>
     `<a href="#/${f}" class="${f === fach ? "aktiv" : ""}" data-fach="${f}">${fachName(f)}</a>`).join("")
     + `<a href="#/gestalten" class="${fach === "gestalten" ? "aktiv" : ""}" data-fach="gestalten"><span class="lang-r">Unterricht gestalten</span><span class="kurz-r">Gestalten</span></a>`;
-  $("#landKurz").textContent = LAENDER[Z.land][1];
-  $("#landMenue").innerHTML = Object.entries(LAENDER).map(([k, v]) =>
-    `<button data-land="${k}" class="${k === Z.land ? "aktiv" : ""}">${v[0]}${k === "alle" ? "" : `<small>${v[1]}</small>`}</button>`).join("");
+  const lAn = laenderAn();
+  $("#landKurz").textContent = lpName(Z.land)[1];
+  $("#landKnopf").disabled = lAn.length < 2;
+  $("#landMenue").innerHTML = (lAn.length > 1 ? ["alle", ...lAn] : lAn).map(k => { const v = k === "alle" ? LAENDER.alle : lpName(k);
+    return `<button data-land="${k}" class="${k === Z.land ? "aktiv" : ""}">${esc(v[0])}${k === "alle" ? "" : `<small>${esc(v[1])}</small>`}</button>`; }).join("")
+    + `<button class="lm-wahl" data-einstellungen>${ICON.zahnrad}Länder und Lehrpläne</button>`;
 }
 function unterleiste(html, kl = "") { const u = $("#unterleiste"); u.innerHTML = html || ""; u.classList.toggle("eng", kl === "eng"); window.Mobil?.unterleiste(u); }
 function klassenWahl() {
@@ -265,13 +282,13 @@ async function zeigeThema(fach, id) {
   const key = fach + "/" + id;
   Z.zuletzt = [key, ...Z.zuletzt.filter(k => k !== key)].slice(0, 12); ls.set("zuletzt", Z.zuletzt);
 
-  const landOk = a => !a.land || Z.land === "alle" || a.land === Z.land;
+  const landOk = a => !a.land || (Z.land === "alle" ? landAn(a.land) : a.land === Z.land);
   const abschnitte = t.abschnitte.filter(landOk);
   const aufgaben = t.aufgaben.map((a, i) => ({ ...a, i })).filter(landOk);
-  const lpRefs = t.lehrplan.map(id => Z.knoten[id]).filter(Boolean).filter(r => !RAHMEN[r.land] && (Z.land === "alle" || r.land === Z.land))
+  const lpRefs = t.lehrplan.map(id => Z.knoten[id]).filter(Boolean).filter(r => !RAHMEN[r.land] && planAn(r.land, r.key) && (Z.land === "alle" || r.land === Z.land))
     .sort((a, b) => LAND_REIHE.indexOf(a.land) - LAND_REIHE.indexOf(b.land));
-  const kmkRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "kmk");
-  const prRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "pr").sort((a, b) => prRang(a.k.id) - prRang(b.k.id));
+  const kmkRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "kmk" && planAn(r.land, r.key));
+  const prRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "pr" && planAn(r.land, r.key)).sort((a, b) => prRang(a.k.id) - prRang(b.k.id));
 
   const teile = [];
   for (const key of ABSCHNITT_REIHE) {
@@ -281,7 +298,7 @@ async function zeigeThema(fach, id) {
       teile.push({ key, html: `<div class="wort-c"><dl class="wort">${t.wortschatz.map(w => `<div><dt>${esc(w.wort)}</dt><dd>${w.erkl}</dd></div>`).join("")}</dl></div>` });
     else if (key === "zeitschriften" && (Z.zsThema[id] || []).length) teile.push({ key, html: zsKarten(Z.zsThema[id], id) });
     else if (key === "lehrplan" && lpRefs.length) teile.push({ key, html: `<div class="lehrplan-bezug">${lpRefs.map(r => `
-        <a class="lp-ref" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"><span class="lk">${LAENDER[r.land][1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span>
+        <a class="lp-ref" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"><span class="lk">${lpName(r.land)[1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span>
         <span><b>${esc(r.k.titel)}</b><small>${esc(r.stufe)} · ${esc(r.bereich)}${r.k.seite ? ` · S. ${esc(r.k.seite)}` : ""}</small></span></a>`).join("")}</div>` });
     else if (key === "bildungsstandards" && kmkRefs.length) teile.push({ key, html: `<div class="lehrplan-bezug">${kmkRefs.map(r => `
         <a class="lp-ref" href="#/lehrplan/${r.key}/kmk/${r.k.id}"><span class="lk">KMK</span>
@@ -692,15 +709,18 @@ function bereichKompakt(b) {
 async function zeigeLehrplan(key, land, ziel) {
   key ||= "mathe";
   let fach = key.split("~")[0];
-  land ||= Z.land !== "alle" ? Z.land : "lsa";
-  if (FAECHER[fach]?.nur) land = FAECHER[fach].nur[0];
+  // nur eingeschaltete Länder und Fassungen (Einstellungen › Länder und Lehrpläne)
+  const laender = lpReihe().filter(l => Object.keys(Z.lp[l] || {}).some(k => k.split("~")[0] === fach && planAn(l, k)));
+  land ||= Z.land !== "alle" ? Z.land : laender.find(l => !RAHMEN[l]) || "lsa";
+  if (FAECHER[fach]?.nur) land = FAECHER[fach].nur.find(l => laender.includes(l)) || FAECHER[fach].nur[0];
+  if (!laender.includes(land)) land = laender.find(l => !RAHMEN[l]) || laender[0];
   kopf(fach);
-  const laender = LP_REIHE.filter(l => Object.keys(Z.lp[l] || {}).some(k => k.split("~")[0] === fach));
+  if (!land) { unterleiste(""); haupt().innerHTML = `<div class="seite leer">Für ${esc(fachName(fach))} ist kein Lehrplan eingeschaltet. <a href="#" data-einstellungen>Länder und Lehrpläne</a></div>`; return; }
   unterleiste(laender.map(l => `<a href="#/lehrplan/${fach}/${l}" class="ul-l ${l === land ? "aktiv" : ""} ${RAHMEN[l] ? "ul-pr" : ""}">${lpName(l)[0]}</a>`).join(""));
-  if (!Z.lp[land]?.[key]) key = fach;
+  const varianten = Object.keys(Z.lp[land]).filter(k => k.split("~")[0] === fach && planAn(land, k)).sort((a, b) => a.length - b.length);
+  if (!varianten.includes(key)) key = varianten[0];
   const plan = Z.lp[land]?.[key];
   if (!plan) { haupt().innerHTML = `<div class="seite leer">Kein Lehrplan hinterlegt.</div>`; return; }
-  const varianten = Object.keys(Z.lp[land]).filter(k => k.split("~")[0] === fach).sort((a, b) => a.length - b.length);
   const hatPdf = await pdfHat(land, key);
   const istPr = !!RAHMEN[land]; lpPr = land === "pr";
   // alle Bereiche flach, mit Stufe
@@ -1054,6 +1074,7 @@ function suchen(q) {
   if (w.length) for (const id in Z.knoten) {
     const r = Z.knoten[id];
     if (Z.land !== "alle" && r.land !== Z.land && !RAHMEN[r.land]) continue;
+    if (!planAn(r.land, r.key)) continue;
     if (r.fach && FAECHER[r.fach] && !fachAn(r.fach)) continue;
     const ti = norm(r.k.titel), tx = norm(r.text);
     let s = 0, ok = true;
@@ -1131,7 +1152,7 @@ function suchen(q) {
 
 /* ---------- Info ---------- */
 function infoAuf() {
-  const quellen = LAND_REIHE.map(l => Object.values(Z.lp[l] || {}).map(p => `<li>${esc(p.titel)}${p.fassung ? " (" + esc(p.fassung) + ")" : ""}: ${esc(p.stand)}${p.url ? ` – <a href="${esc(p.url)}" target="_blank" rel="noopener">Quelle</a>` : ""}</li>`).join("")).join("");
+  const quellen = landListe().map(l => Object.entries(Z.lp[l] || {}).filter(([k]) => planAn(l, k)).map(([, p]) => `<li>${esc(p.titel)}${p.fassung ? " (" + esc(p.fassung) + ")" : ""}: ${esc(p.stand)}${p.url ? ` – <a href="${esc(p.url)}" target="_blank" rel="noopener">Quelle</a>` : ""}</li>`).join("")).join("");
   $("#infoInhalt").innerHTML = `<h2>Grundschulportal</h2>
     <h3>Tastatur</h3><table>
     <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Bereich in der Unterleiste wechseln</td></tr>
@@ -1191,18 +1212,56 @@ async function offlineZeichnen() {
   box.innerHTML = `<h2>Offline</h2>${st.map(zeile).join("")}${sch?.usage ? `<p class="off-fuss">Belegt auf diesem Gerät: ${mb(sch.usage)}</p>` : ""}`;
   $("#offPunkt").hidden = !st.some(p => p.lauf);
 }
-/* ---------- Meine Fächer: Fächer ein- und ausblenden (Startseite, Reiter, Suche, Lehrplan, Bausteinliste) ---------- */
+/* ---------- Einstellungen: Länder und Lehrpläne (mit Fassungen) sowie Meine Fächer ---------- */
+const lpJahr = p => p.fassung || (String(p.stand || p.titel || "").match(/\b(?:19|20)\d\d\b/g) || []).pop() || "";
+function lpKarte(l) {
+  const plaene = Z.lp[l] || {}, nachFach = {};
+  for (const k of Object.keys(plaene)) (nachFach[k.split("~")[0]] ||= []).push(k);
+  const reihe = [...Object.keys(FAECHER).filter(f => nachFach[f]), ...Object.keys(nachFach).filter(f => !FAECHER[f])];
+  const an = landAn(l), rahmen = !!RAHMEN[l], letztes = !rahmen && an && laenderAn().length === 1;
+  const fName = f => FAECHER[f] ? (f === "sachunterricht" && l === "th" ? FAECHER[f].nameTh : FAECHER[f].name) : f;
+  const zeilen = reihe.map(f => {
+    const keys = nachFach[f].sort((a, b) => String(lpJahr(plaene[b])).localeCompare(String(lpJahr(plaene[a]))));
+    return `<div class="ew-fach"><i style="background:var(--${FAECHER[f] ? f : "grau"})"></i><span>${esc(fName(f))}</span>
+      <span class="ew-chips">${keys.map(k => { const on = !WAHL.plaeneAus.includes(l + "|" + k);
+        return `<button class="ew-chip${on ? " an" : ""}" data-lpplan="${l}|${k}" aria-pressed="${on}" data-tip="${esc(plaene[k].stand || plaene[k].titel || "")}">${ICON.haken}${esc(lpJahr(plaene[k]) || "an")}</button>`; }).join("")}</span></div>`;
+  }).join("");
+  return `<div class="ew-land${an ? "" : " aus"}">
+    <div class="ew-kopf"><b>${esc(lpName(l)[0])}</b>${rahmen ? "" : `<small>${esc(lpName(l)[1])}</small>`}
+      <label class="off-schalter"><input type="checkbox" data-lpland="${l}"${an ? " checked" : ""}${letztes ? " disabled" : ""}><i></i></label></div>
+    <div class="ew-faecher">${zeilen || `<div class="ew-leer">Noch kein Lehrplan hinterlegt</div>`}</div></div>`;
+}
 function faecherZeichnen() {
   const aus = faecherAus(), an = Object.keys(FAECHER).filter(f => !aus.includes(f));
-  $("#faecherInhalt").innerHTML = `<h2>Meine Fächer</h2>${Object.keys(FAECHER).map(f => `<div class="off-zeile${aus.includes(f) ? "" : " an"}">
-      <div class="off-text"><b>${esc(fachName(f))}</b>${FAECHER[f].nur ? `<small>nur ${esc(FAECHER[f].nur.map(l => LAENDER[l][0]).join(", "))}</small>` : ""}</div>
+  const rahmen = Object.keys(RAHMEN).filter(l => Z.lp[l]);
+  $("#faecherInhalt").innerHTML = `<h2>Einstellungen</h2>
+    <h3>Länder und Lehrpläne</h3><div class="ew-raster">${landListe().map(lpKarte).join("")}</div>
+    ${rahmen.length ? `<h3>Länderübergreifend</h3><div class="ew-raster">${rahmen.map(lpKarte).join("")}</div>` : ""}
+    <h3>Meine Fächer</h3>${Object.keys(FAECHER).map(f => `<div class="off-zeile${aus.includes(f) ? "" : " an"}">
+      <div class="off-text"><b>${esc(fachName(f))}</b>${FAECHER[f].nur ? `<small>nur ${esc(FAECHER[f].nur.map(l => lpName(l)[0]).join(", "))}</small>` : ""}</div>
       <label class="off-schalter"><input type="checkbox" data-fachan="${f}"${aus.includes(f) ? "" : " checked"}${!aus.includes(f) && an.length === 1 ? " disabled" : ""}><i></i></label></div>`).join("")}`;
 }
+function einstellungenAuf() { $("#landMenue").hidden = true; $("#faecher").hidden = false; faecherZeichnen(); }
+function wahlSetzen(fn) {
+  const sy = $("#faecherInhalt").scrollTop;
+  fn(WAHL); ls.set("lpWahl", WAHL); landPruefen(); ls.set("land", Z.land);
+  route(); $("#faecher").hidden = false; faecherZeichnen(); $("#faecherInhalt").scrollTop = sy;
+}
+document.addEventListener("change", e => {
+  const l = e.target.closest?.("[data-lpland]"); if (!l) return;
+  wahlSetzen(w => { w.laenderAus = w.laenderAus.filter(x => x !== l.dataset.lpland); if (!l.checked) w.laenderAus.push(l.dataset.lpland); });
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest?.("[data-lpplan]");
+  if (b) { const id = b.dataset.lpplan; wahlSetzen(w => { const aus = w.plaeneAus.includes(id); w.plaeneAus = w.plaeneAus.filter(x => x !== id); if (!aus) w.plaeneAus.push(id); }); return; }
+  const o = e.target.closest?.("[data-einstellungen]"); if (o) { e.preventDefault(); einstellungenAuf(); }
+});
 document.addEventListener("change", e => {
   const c = e.target.closest?.("[data-fachan]"); if (!c) return;
   const f = c.dataset.fachan, aus = faecherAus().filter(x => x !== f && FAECHER[x]);
   if (!c.checked) aus.push(f);
-  ls.set("faecherAus", aus); route(); $("#faecher").hidden = false; faecherZeichnen();
+  const sy = $("#faecherInhalt").scrollTop;
+  ls.set("faecherAus", aus); route(); $("#faecher").hidden = false; faecherZeichnen(); $("#faecherInhalt").scrollTop = sy;
 });
 function offlineAuf() {
   $("#offline").hidden = false;
@@ -1570,7 +1629,7 @@ function binden() {
   $("#kOffline").onclick = offlineAuf;
   $("#kSichern").onclick = sichernAuf;
   $("#kTeilen").onclick = () => window.LernplattformTeilen?.oeffnen({ akzent: "var(--akzent)", flaeche: "var(--flaeche)" });
-  $("#kFaecher").onclick = () => { menueZu?.(); $("#faecher").hidden = false; faecherZeichnen(); };
+  $("#kFaecher").onclick = einstellungenAuf;
   $("#suchEingabe").oninput = e => suchen(e.target.value);
   $("#suchEingabe").onkeydown = e => {
     const as = $$("#suchTreffer a");
@@ -1633,7 +1692,8 @@ window.Portal = { blattKern, zaehler, lupe,
   faecher: () => { const akt = document.body.dataset.fach || "";
     return [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), kurz: fachName(f).replace("Heimat- und Sachkunde", "Heimat- u. Sachkunde"), farbe: f, bild: `bilder/start-${f}.svg`, href: `#/${f}`, aktiv: f === akt, n: Z.index.filter(t => t.fach === f && passtLand(t)).length })),
       { id: "gestalten", name: "Unterricht gestalten", kurz: "Gestalten", farbe: "zs-fm", href: "#/gestalten", aktiv: akt === "gestalten", n: null }]; },
-  laender: () => ({ aktiv: Z.land, liste: Object.entries(LAENDER).map(([k, v]) => [k, v[1], v[0]]) }),
+  laender: () => { const an = laenderAn(); return { aktiv: Z.land, liste: (an.length > 1 ? ["alle", ...an] : an).map(k => { const v = k === "alle" ? LAENDER.alle : lpName(k); return [k, v[1], v[0]]; }) }; },
+  planAn, einstellungen: () => einstellungenAuf(),
   landSetzen: k => { Z.land = k; ls.set("land", Z.land); route(); },
 };
 /* ---------- Start ---------- */
