@@ -21,7 +21,7 @@ Lesen- und Schreibenlernen ist ein lebenslanger Prozess, der den Weg in die Schr
 Die Aneignung und Beherrschung der Standardsprache spielt eine wichtige Rolle, da sie eine wesentliche Grundlage für den Schulerfolg jedes Kindes bildet. Vor allem für Kinder, deren Erst- und Familiensprache nicht Deutsch ist, müssen durch entsprechende Fördermaßnahmen die Voraussetzungen für eine erfolgreiche Teilnahme am unterrichtlichen und außerunterrichtlichen Geschehen gesichert werden. Zugleich sind deren sprachliche Erfahrungen wertzuschätzen und in die Entwicklung von Sprachbewusstsein einzubeziehen. Die sprachliche Vielgestaltigkeit der Lebenswirklichkeit kann dadurch von jedem Schüler zunehmend bewusster wahrgenommen werden. Dies stärkt die Entwicklung von Aufgeschlossenheit, Verständnisbereitschaft und Toleranz.
 Diese Forderungen werden in der Unterrichtspraxis realisiert, wenn die Lernbereiche des Deutschunterrichts miteinander vernetzt und vom Schüler ganzheitlich erlebt werden. Dieses integrative Vorgehen sowie die Verbindung mit anderen Fächern rücken das sprachliche Handeln in den Mittelpunkt des Unterrichts und des Lernens.
 Eine der wichtigsten Aufgaben des Deutschunterrichts in der Grundschule ist es, die Freude am Umgang mit Sprache aufrechtzuerhalten und jeden Schüler zum Lesen und Schreiben zu motivieren. Der Schlüssel für eine lebenslange positive Lese- und Schreibhaltung sind Erfolgserlebnisse von Anfang an.
-#### th10-d-g1 | Lernkompetenzen | 5
+#### th10-d-g1 | Lernkompetenzen | 5 | 6
 Alle Unterrichtsfächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen, die zentrale Bedeutung für die erfolgreiche Bewältigung von Anforderungen in der Schule haben. Lernkompetenzen umfassen Methoden-, Selbst- und Sozialkompetenzen, die im jeweiligen Unterrichtsfach fachspezifisch ausgeprägt werden. Daher sind sie von der Sachkompetenz nicht zu lösen. Für den Deutschunterricht in der Grundschule erfolgt die Zielformulierung für Sach-, Methoden-, Selbst- und Sozialkompetenzen im Kontext der Lernbereiche Hör-/Hör-Sehverstehen, Sprechen, Leseverstehen, Schreiben und Über Sprache, Sprachverwendung und Sprachenlernen reflektieren.
 Lernkompetenzen befähigen den Schüler, in seiner durch sprachliche und kulturelle Vielfalt bestimmten Lebenswelt zu handeln. Sprachliches Handeln erfordert neben kognitiven Fähigkeiten vor allem Haltungen und Einstellungen sowie Strategien und Routinen. Damit wird nicht nur inhaltlich-fachliches, sondern gleichermaßen methodisch-strategisches, sozial-kommunikatives sowie selbstregulierendes und selbstbeobachtendes Lernen gefördert.
 Die nachfolgenden Lernkompetenzen sind zentrale Ziele des Deutschunterrichts und in allen Lernbereichen zu entwickeln.
@@ -51,7 +51,7 @@ Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen Der Sch
 - Emotionen sprachlich und nicht sprachlich situationsangemessen versteht und äußert,
 - mit Konflikten angemessen umgeht,
 - sich selbst und die eigene Arbeit kontrolliert und einschätzt.
-#### th10-d-g2 | Fachspezifische Kompetenzen | 6
+#### th10-d-g2 | Fachspezifische Kompetenzen | 6 | 7
 Der Deutschunterricht entwickelt Sprechen, Zuhören und Verstehen, Lesen, Schreiben, Einsichten in die kulturelle und interkulturelle Bedeutung der Sprache und Einsichten in Sprachstrukturen. Dabei werden das Lese- und Schreibinteresse der Kinder, der Erwerb grundlegender Lese- und Schreibfähigkeiten und die Anwendung der geschriebenen Sprache situationsangemessen, sachgemäß, partnerbezogen und zielgerichtet in lebensnahen Situationen gefördert.
 In Verbindung mit Fremdsprachen sowie Erst- und Familiensprachen der Kinder wird die Entwicklung von Sprachkompetenz als Schlüsselqualifikation verstanden, um Sprachen lebenslang zu lernen. Dabei sollen Synergien zwischen Muttersprache und Fremdsprache entdeckt und genutzt werden.
 Die fachspezifischen Kompetenzen (vgl. Kapitel 2) sind Ausdruck des Fachprofils des Deutschunterrichts. Sie orientieren sich am Thüringer Bildungsplan für Kinder bis 10 Jahre und an den Nationalen Bildungsstandards Deutsch für den Primarbereich. Zudem bilden sie den aktuellen fachdidaktischen Stand der Diskussion zu kompetenzorientierten Zielen des Deutschunterrichts in der Grundschule ab.
@@ -70,7 +70,7 @@ Die folgenden Zielbeschreibungen weisen Sach-, Methoden-, Selbst- und Sozialkomp
 #### th10-d-1 | Lernausgangslage und Ziel | 7
 Die erste Kontaktaufnahme mit der Umwelt erfolgt nach der Geburt vor allem über das Hören und Sehen. Das Kind erschließt besonders über diese beiden Sinne seine Umwelt und nimmt an ihr teil. In der Kontaktaufnahme mit Erwachsenen kann es Mimik, Gestik, Sprechbewegungen und stimmliche Gestaltung gut beobachten und lernt diese im Zuhören und Zusehen zu deuten.
 Mit Beginn der Grundschulzeit entwickelt der Schüler sein bis dahin erworbenes Hörverstehen weiter. Dabei trainiert er die Fähigkeit zur Konzentration und Steuerung seiner Aufmerksamkeit. Er nutzt verschiedene Hörsituationen, um sich im aufmerksamen, genauen und verstehenden Zuhören zu üben, indem er sich auf sein Gegenüber einstellt, gehörte Inhalte aufnimmt und sich mit diesen auseinandersetzt. Der Schüler lernt, sich beim Zuhören auf das Wesentliche zu konzentrieren und nutzt unterstützende Arbeitsmethoden, um auf Gehörtes zu reagieren.
-#### th10-d-2 | Kompetenzen | 8
+#### th10-d-2 | Kompetenzen | 8 | 9
 [Sachkompetenz · Schuleingangsphase]
 - akustisch und rhythmisch wahrnehmen, z. B.
   - Geräusche und Töne,
@@ -126,7 +126,7 @@ Mit Beginn der Grundschulzeit entwickelt der Schüler sein bis dahin erworbenes 
 Bereits vor dem Eintritt in die Schule lernt das Kind die Sprache als ein Instrument der Verständigung kennen. Es weiß, dass es mit Sprache andere Personen zum Handeln bewegen und damit Veränderungen in seiner Umwelt bewirken kann. In unterschiedlichen, für das Kind bedeutsamen Gesprächsanlässen des Alltags, nutzt es Sprache und entwickelt diese durch verschiedene Interaktionen individuell.
 Mit Beginn der Grundschulzeit steht die Weiterentwicklung der Kommunikationsfähigkeit des Schülers im Mittelpunkt. Hier gilt es, seine sprachlich-kommunikative Handlungsfähigkeit differenziert aufzugreifen und gezielt weiterzuentwickeln. Der Schüler erlebt Sprachhandlungssituationen, die thematisch und inhaltlich seiner kindlichen Erfahrungs- und Lebenswelt entsprechen und erweitert so seinen individuellen Wortschatz. Erzähl- und Gesprächssituationen plant und gestaltet er angemessen und kann sich in andere Personen und Situationen hineinversetzen und entsprechend (re-)agieren. Dabei berücksichtigt er sowohl Sender- und Empfängerbedingungen als auch Situationsbedingungen. Er ist in der Lage, sich funktionsangemessen zu verständigen, dabei Gesprächsregeln einzuhalten und zuzuhören. Sein Ausdrucksrepertoire kann der Schüler erweitern, indem er sprachliche und nicht sprachliche Mittel verwendet.
 Die Beschreibung der Kompetenzen erfolgt gesondert für dialogisches und monologisches Sprechen.
-#### th10-d-4 | Kompetenzen | 9
+#### th10-d-4 | Kompetenzen | 9 | 11
 [Sachkompetenz: Dialogisches Sprechen · Schuleingangsphase]
 - an der gesprochenen Standardsprache orientiert sprechen,
 - einfache Fragen stellen und darauf antworten,
@@ -209,7 +209,7 @@ Zu Beginn der Grundschulzeit verfügt der Schüler bereits über individuelle Zu
 Im Mittelpunkt dieses Lernbereiches steht das sinnverstehende Lesen literarischer und nicht literarischer Texte.
 Außerdem entwickelt der Schüler Fähigkeiten im Umgang mit nonverbalen Zeichensystemen. Er erweitert seine Vorstellungen und sein Wissen über die Welt und entwickelt dabei Leseinteresse, Lesefreude und Lesegewohnheiten. Dadurch erhält er auch Zugänge zu den Erfahrungen und Gefühlswelten anderer Menschen.
 Der Schüler lernt die bewusste Anwendung von Lesestrategien und Lesetechniken, die ihn befähigen, selbstständig Informationen aus unterschiedlichen Textsorten zu entnehmen, diese zu verarbeiten und zu nutzen. Um seine persönliche Lesekultur zu entwickeln, nutzt er unterschiedliche Medienangebote.
-#### th10-d-6 | Kompetenzen | 12
+#### th10-d-6 | Kompetenzen | 12 | 14
 [Sachkompetenz · Schuleingangsphase]
 - Zeichen und Schrift in der eigenen Umgebung wiedererkennen,
 - Wörter, Sätze und altersgemäße Texte sinnverstehend lesen,
@@ -324,7 +324,7 @@ Der Schüler lernt die bewusste Anwendung von Lesestrategien und Lesetechniken, 
 Bereits vor Schulbeginn hat das Kind ein ausgeprägtes Interesse an Zeichen, Symbolen und Schrift, schreibt Kritzelbriefe und hinterlässt auf unterschiedlichen Materialien selbst produzierte Spuren. Es entwickelt im Dialog mit erwachsenen Bezugspersonen und anderen Kindern seinen individuellen Wortschatz.
 Mit Beginn der Grundschulzeit gewinnt der Schüler aufbauend auf seinen Vorkenntnissen, in der Auseinandersetzung mit Geschriebenem Einsichten in den Aufbau und die Struktur der Sprache. Der Schüler eignet sich in einem Schreiblehrgang die Druckschrift an.
 Zu altersgemäßen Schreibanlässen kann er sich offen und gebunden äußern. Er entwickelt eigene Schreibideen und kann diese unter Verwendung verschiedener sprachlicher Mittel umsetzen. Darstellungsarten werden unter Beachtung von Absicht, Adressat und Verwendungszweck genutzt. Der Schüler nutzt den individuellen, den Klassen- und Schreibwortschatz. Diese festigt er in vielfältigen selbstständigen und angeleiteten Übungssituationen. Dabei erfährt er die Bedeutung des richtigen Schreibens im Sinne der Entwicklung von Rechtschreibbewusstsein und Fehlersensibilität. Er lernt Überarbeitungsmöglichkeiten kennen. Im handlungsorientierten Umgang entdeckt der Schüler, dass der Schriftsprache Regelmäßigkeiten zugrunde liegen. Er lernt Strategien und Arbeitstechniken kennen und nutzt individuelle Lernwege.
-#### th10-d-8 | Kompetenzen | 14
+#### th10-d-8 | Kompetenzen | 14 | 17
 [Sachkompetenz · Schuleingangsphase]
 - flüssig, formklar und leserlich in Druckschrift schreiben,
 - Wörter, Sätze und Texte schreiben,
@@ -454,7 +454,7 @@ Zu altersgemäßen Schreibanlässen kann er sich offen und gebunden äußern. Er
 #### th10-d-9 | Lernausgangslage und Ziel | 17
 Wenn das Kind in die Schule kommt, verfügt es bereits über individuelle Spracherfahrungen, ein Grundwissen an grammatischen Strukturen sowie einen unterschiedlich ausgeprägten Wortschatz. Es ist an Sprache als Gegenstand des Nachdenkens interessiert.
 Während der Grundschulzeit lernt der Schüler Arbeitsverfahren kennen, mit deren Hilfe Sprache untersucht werden kann. Auf dieser Basis kann er in geeigneten lebensnahen Sprachhandlungssituationen seine individuellen Vorstellungen von Sprache systematisch weiterentwickeln, Entdeckungen an Sprache machen und darüber reflektieren. Unterricht muss daher von Anfang an die Möglichkeit zum Entdecken, Experimentieren, Ermitteln und Erproben schaffen. Dabei gewinnt der Schüler Einsichten und Erkenntnisse über sprachliche Mittel und kann Fachbegriffe sicher verwenden. Der Schüler entwickelt Toleranz und Offenheit gegenüber Herkunfts- und Fremdsprachen.
-#### th10-d-10 | Kompetenzen | 17
+#### th10-d-10 | Kompetenzen | 17 | 19
 [Sachkompetenz · Schuleingangsphase]
 - Wörter nach Wortarten unterscheiden:
   - Substantiv,
@@ -575,7 +575,7 @@ Diktate, die nicht Bestandteil einer integrativen Lernzielkontrolle sind, erfass
 Neben eigenen Texten verfasst der Schüler Texte mit einem entsprechenden Schreibziel. Im Rahmen der Leistungseinschätzung können verfasste Texte mit einer Note bewertet werden. Dabei stehen Inhalt und sprachliches Ausdrucksvermögen im Vergleich zu Rechtschreibleistungen im Vordergrund. Zur Kontrolle seiner eigenen schriftlichen Leistungen kann der Schüler das Wörterbuch benutzen.
 Anders als bei der Bewertung schriftlicher Leistungen stellt die Bewertung mündlicher Sprachleistungen eine Besonderheit dar, denn die Lernergebnisse sind nur zum Zeitpunkt der Leistungsermittlung präsent, dennoch sollten sie bewertet werden.
 In vorgegebenen Sprachhandlungssituationen ist eine isolierte Kenntnisüberprüfung nicht Gegenstand der Leistungsbewertung. Ebenso sollte das Vorlesen unbekannter Texte nicht bewertet werden.
-#### th10-d-l2 | Kriterien | 20
+#### th10-d-l2 | Kriterien | 20 | 22
 Die Kriterien der Leistungseinschätzung ergeben sich aus den Zielbeschreibungen der Kompetenzbereiche im vorliegenden Lehrplan und können sich auf die Qualität des zu erwartenden Produktes, des Lernprozesses und auch auf die Präsentation des Arbeitsergebnisses beziehen. Nicht alle nachfolgenden Kriterien müssen zwingend in jede Form der Leistungsbewertung einfließen. Für Aussagen über die Angemessenheit, Qualität und Komplexität der Anforderungen stellen die Anforderungsbereiche einen Orientierungsrahmen dar, in dem sich die Leistungen von Schülern erfahrungsgemäß bewegen.
 Die nachfolgend aufgeführten möglichen Kriterien treffen auf alle Lernbereiche zu und sollten entsprechend der Aufgabenstellung in die Leistungseinschätzung einbezogen werden.
 Produktbezogene Kriterien

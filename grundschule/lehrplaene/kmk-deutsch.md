@@ -10,7 +10,7 @@ apa_url: https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2
 
 ## Grundlagen
 ### Beitrag des Faches | Abschnitt 1: Der Beitrag des Faches Deutsch zur Bildung
-#### kmk-d-1 | Der Beitrag des Faches Deutsch zur Bildung | 6
+#### kmk-d-1 | Der Beitrag des Faches Deutsch zur Bildung | 6 | 8
 Der Auftrag des Primarbereichs ist die Entfaltung grundlegender Bildung. Sie ist die Basis für weiterführendes Lernen sowie für die gesellschaftliche und kulturelle Teilhabe. Die Förderung der sprachlichen Kompetenzen ist ein wesentlicher Bestandteil dieses Bildungsauftrags.
 Sprache ist Träger von Sinn und Überlieferung, Schlüssel zum Welt- und Selbstverständnis und Mittel zwischenmenschlicher Verständigung. Sie hat zentrale Bedeutung für die kognitive, emotionale und soziale Entwicklung der Schülerinnen und Schüler. Aufgabe des Deutschunterrichts im Primarbereich ist es, bei den Schülerinnen und Schülern eine grundlegende sprachliche Bildung und Bewusstheit von sprachlichen Funktionen und Formen anzubahnen und auszubauen, damit sie in gegenwärtigen und zukünftigen Lebenssituationen handlungsfähig sind. Deshalb fördert der Deutschunterricht im Primarbereich die sprachlichen Fähigkeiten jeder einzelnen Schülerin und jedes einzelnen Schülers so umfassend wie möglich und führt zum selbständigen Lernen hin.
 Schülerinnen und Schüler bringen sehr unterschiedliche Erfahrungen und Voraussetzungen für das Lernen mit. Der Unterricht im Primarbereich und besonders der Deutschunterricht stehen auch im Sinne einer inklusiven Bildung vor der Aufgabe, an den jeweiligen Entwicklungsstand von einzelnen Schülerinnen und Schülern, an unterschiedliche Lernvoraussetzungen und auch an die Arbeit der Einrichtungen im Elementarbereich anzuknüpfen. Im Deutschunterricht werden daher sprachdiagnostische Erkenntnisse einschließlich entsprechender Beobachtungen genutzt. Alle Schülerinnen und Schüler bedürfen individueller Zuwendung, Schülerinnen und Schüler mit verzögerter Entwicklung oder mit besonderer Begabung auch spezifischer Förderung.
@@ -27,7 +27,7 @@ Die Bildungsstandards im Fach Deutsch für den Primarbereich sind fachdidaktisch
 Hinweis:
 Einige der in den Bildungsstandards beschriebenen Kompetenzen werden durch Angaben, die mit "z. B." eingeleitet sind, näher erläutert. Hierbei handelt es sich immer um fakultative, exemplarisch gemeinte Hinweise.
 ### Kompetenzbereiche | Abschnitt 2: Die Kompetenzbereiche des Faches Deutsch und ihre Struktur
-#### kmk-d-2 | Die Kompetenzbereiche und ihre Struktur | 8
+#### kmk-d-2 | Die Kompetenzbereiche und ihre Struktur | 8 | 9
 Die Bildungsstandards im Fach Deutsch sind in fünf Kompetenzbereiche gegliedert, die in komplexer Weise miteinander verzahnt sind. Damit knüpfen sie an die Tradition bisheriger Bildungsstandards im Fach Deutsch an, werden aber weiterentwickelt: In den Kompetenzbereichen „Sprechen und Zuhören“, „Schreiben“ und „Lesen“ werden sowohl produktive als auch rezeptive Kompetenzen ausgewiesen. Diese prozessbezogenen Kompetenzen sind fachbezogen wie überfachlich bedeutsam. Die Kompetenzbereiche „Sich mit Texten und anderen Medien auseinandersetzen“ und „Sprache und Sprachgebrauch untersuchen“ weisen die fachspezifischen Domänen aus, in denen die prozessbezogenen Kompetenzen verbindlich konkretisiert sind. Über die in den Standards beschriebenen Kompetenzen erweitern die Schülerinnen und Schüler ihre Sprachhandlungskompetenz, wodurch die Grundlagen für fachliches und überfachliches sprachliches Handeln geschaffen werden.
 ![Abbildung 1: Kompetenzmodell](kmk/d-abb1.webp)
 Die grafische Darstellung ist für alle Bildungsstandards des Faches Deutsch gleich. Die dort unterschiedenen Kompetenzbereiche finden sich in der oben abgebildeten Struktur wieder.
@@ -39,7 +39,7 @@ Die folgenden Kompetenzbereiche betreffen dann in besonderer Weise die fachliche
 - Sich mit Texten und anderen Medien auseinandersetzen (vgl. Abschnitt 3.4): sich literarische Texte sowie Sach- und Gebrauchstexte unterschiedlicher medialer Form erschließen und gezielt nutzen in den Kernbereichen Über Textwissen verfügen, Sich im Medienangebot orientieren, Texte und andere Medien erschließen und nutzen, Digitale Formate und Umgebungen
 - Sprache und Sprachgebrauch untersuchen (vgl. Abschnitt 3.5): sich mit sprachlicher Verständigung, sprachlicher Vielfalt und sprachlichen Strukturen auseinandersetzen und gezielt nutzen in den Kernbereichen Sprachliche Verständigung und sprachliche Vielfalt untersuchen sowie Sprachliche Strukturen untersuchen und nutzen
 ### Anforderungsbereiche | Abschnitt 3: Anforderungsbereiche
-#### kmk-d-3 | Anforderungsbereiche | 9
+#### kmk-d-3 | Anforderungsbereiche | 9 | 10
 Die Bildungsstandards sind so formuliert, dass sie in Aufgaben umgesetzt werden können. Die Aufgabenbeispiele sind zur Illustration online veröffentlicht und können dort eingesehen und heruntergeladen werden 3. Sie illustrieren die Bildungsstandards und zeigen die Bandbreite unterschiedlicher Anforderungen. Zur Einschätzung der in den Aufgabenbeispielen gestellten Anforderungen wird auf die drei bekannten Anforderungsbereiche zurückgegriffen. Diese erlauben in der Anwendung weitere Differenzierungen entsprechend den Kompetenzerwartungen des Primarbereichs, des Ersten Schulabschluss und des Mittleren Schulabschlusses.
 Hier sei noch auf Folgendes hingewiesen: Die Anforderungsbereiche bieten einen Orientierungsrahmen für die Aufgabenentwicklung. Die Übergänge zwischen den Anforderungsbereichen sind nicht immer trennscharf. Aufgaben können auch mehrere Anforderungsbereiche abdecken. Der Schwierigkeitsgrad der Aufgaben wird gesteuert durch
 - die Komplexität der Aufgabenstellung,
@@ -74,7 +74,7 @@ Die Schülerinnen und Schüler
 - berücksichtigen ausgewählte Wirkungen ihrer Redeweise situations- und adressatengerecht: Lautstärke, Betonung, Sprechtempo, Pausen, Körpersprache (Gestik/Mimik), Körperhaltung,
 - geben in vertrauten und überschaubaren Situationen gezielt Feedback zu Redebeiträgen,
 - nutzen technische Möglichkeiten beim digitalen Kommunizieren in vertrauten und überschaubaren Situationen: die eigene Stimme aufzeichnen, Gesprächsregeln beim digital vermittelten Sprechen (Audio- und Videokonferenzen) einhalten.
-#### kmk-d-sz2 | Verstehend zuhören | 11
+#### kmk-d-sz2 | Verstehend zuhören | 11 | 12
 Die Schülerinnen und Schüler können die Aufmerksamkeit auf die Beiträge anderer richten und ihr Verstehen in vertrauten und überschaubaren Situationen zum Ausdruck bringen.
 []
 Die Schülerinnen und Schüler
@@ -98,7 +98,7 @@ Die Schülerinnen und Schüler
 - praktizieren ausgewählte Gesprächs- und Lernformen, z. B. Lesetandems, Rechtschreibgespräche, literarische Gespräche, Diskussionen, videogestützte Gespräche, Interviews,
 - wenden erste Gesprächsstrategien an, z. B. Fragen stellen, etwas zusammenfassen, Rückmeldung geben,
 - sprechen über das sprachliche und literarische Lernen sowie über Lernerfahrungen: geben Beobachtungen wieder, beschreiben Sachverhalte, geben Erklärungen und Begründungen, reflektieren.
-#### kmk-d-sz4 | Vor anderen sprechen | 12
+#### kmk-d-sz4 | Vor anderen sprechen | 12 | 13
 Die Schülerinnen und Schüler können über einen kurzen, begrenzten Zeitraum (vorbereitet und durch Medien gestützt) sprechen und eigene kommunikative Ziele verfolgen (Ausdrucks-, Darstellungs- und Appellfunktion).
 []
 Die Schülerinnen und Schüler
@@ -137,7 +137,7 @@ Die Schülerinnen und Schüler
 - überprüfen und korrigieren Texte auf orthografische Richtigkeit.
 #### kmk-d-sc3 | Texte verfassen | 14
 Die Schülerinnen und Schüler planen und strukturieren, formulieren und überarbeiten Texte und beachten dabei allgemeine Textmerkmale, Adressaten, den Schreibanlass, Schreibfunktion und Textsorte sowie verschiedene Formen des Schreibens, den Einsatz digitaler Schreibwerkzeuge und die Anwendung von Schreibstrategien.
-#### kmk-d-sc4 | Texte planen und strukturieren | 14
+#### kmk-d-sc4 | Texte planen und strukturieren | 14 | 15
 Die Schülerinnen und Schüler können ihre Schreibumgebung (Arbeitsplatz mit Blatt oder Heft und Stift bzw. digitalen Schreibumgebungen) einrichten und einfache Planungsschritte durchführen.
 []
 Die Schülerinnen und Schüler
@@ -160,7 +160,7 @@ Die Schülerinnen und Schüler
 - nutzen unterschiedliche Schreibformen: kooperative (z. B. Schreibkonferenzen), produktive (z. B. Umschreiben, Weiterschreiben) und kreative (z. B. Schreiben zu Bildern),
 - kennen ausgewählte Möglichkeiten digitaler Textgestaltung und nutzen sie angeleitet,
 - kennen grundlegende Formulierungsstrategien und wenden sie an.
-#### kmk-d-sc6 | Texte überarbeiten | 15
+#### kmk-d-sc6 | Texte überarbeiten | 15 | 16
 Die Schülerinnen und Schüler können auf Textteile bezogene Hinweise (bspw. von der Lehrkraft oder von Mitschülerinnen und Mitschülern) einarbeiten und Überarbeitungsstrategien anwenden.
 []
 Die Schülerinnen und Schüler
@@ -228,7 +228,7 @@ Die Schülerinnen und Schüler
 - können sich in einer Bücherei orientieren,
 - nutzen unterschiedliche Informationsangebote und Recherchemöglichkeiten (u. a. Internet, Zeitschriften, Zeitungen, Hörfunk, Fernsehen, Bücherei),
 - schätzen ausgewählte Informationen in Hinblick auf ihre Aussagekraft angemessen und kritisch ein.
-#### kmk-d-tm3 | Texte in unterschiedlicher medialer Form erschließen und nutzen | 18
+#### kmk-d-tm3 | Texte in unterschiedlicher medialer Form erschließen und nutzen | 18 | 19
 Die Schülerinnen und Schüler erschließen sich Texte unterschiedlicher medialer Form – auch als Grundlage für die mündliche und schriftliche Anschlusskommunikation.
 []
 Die Schülerinnen und Schüler

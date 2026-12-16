@@ -782,6 +782,8 @@ def baue_lehrplan(pfad):
         elif s.startswith("#### "):
             teile = [t.strip() for t in s[5:].split("|")]
             knoten = {"id": teile[0], "titel": teile[1], "seite": teile[2] if len(teile) > 2 else "", "bloecke": []}
+            if len(teile) > 3 and teile[3]:
+                knoten["bis"] = teile[3]   # letzte Seite des Abschnitts (tools/lp_bis.py)
             block = None
             bereich["knoten"].append(knoten)
         elif s.startswith("### "):

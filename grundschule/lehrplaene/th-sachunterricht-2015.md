@@ -12,7 +12,7 @@ variante: 2015
 
 ## Grundlagen
 ### Kompetenzentwicklung im Fach
-#### th15-s-g1 | Lernkompetenzen | 6
+#### th15-s-g1 | Lernkompetenzen | 6 | 7
 Alle Unterrichtsfächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen , die zentrale Bedeutung für eine erfolgreiche Bewältigung von Anforderungen in Schule, Beruf und Gesellschaft haben. Im Mittelpunkt der Entwicklung von Lernkompetenzen stehen Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt, aber in ihrer grundsätzlichen Funktion fachunabhängig sind.
 Die Entwicklung von Lernkompetenzen ist daher auch zentrales Ziel im Fach Heimat- und Sachkunde. Sie sind nicht von der Sachkompetenz zu lösen. Dabei entwickeln sich auch Lernkompetenzen, die einer Leistungseinschätzung nicht mehr zugänglich sind, sondern als Elemente der Persönlichkeitsentwicklung beschrieben werden können.
 Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz, indem er
@@ -152,7 +152,7 @@ In diesem Lernbereich wird das Thema Wiese in der Schuleingangsphase ausgewiesen
 [Selbst- und Sozialkompetenz · Schuleingangsphase und Klassenstufe 4]
 - Gefahrensituationen einschätzen und vermeiden
 - sich im Rahmen des Naturschutzes verantwortungsbewusst verhalten
-#### th15-s-4 | Tiere | 10
+#### th15-s-4 | Tiere | 10 | 11
 [Schuleingangsphase]
 - ausgewählte Heimtiere erkennen und benennen
 - ausgewählte Heimtiere beschreiben in Bezug auf
@@ -187,7 +187,7 @@ In diesem Lernbereich wird das Thema Wiese in der Schuleingangsphase ausgewiesen
 - Ergebnisse auch mit Hilfe von Kurzvorträgen vor der Klasse präsentieren
 [Methodenkompetenz · Schuleingangsphase und Klassenstufe 4]
 - Erkundungen zu außerschulischen Lernorten vorbereiten, durchführen und auswerten
-#### th15-s-5 | Bäume und Sträucher | 11
+#### th15-s-5 | Bäume und Sträucher | 11 | 12
 [Schuleingangsphase]
 - ausgewählte Laub- und Nadelbäume sowie Sträucher der Schul- und Wohnumgebung erkennen und benennen
 - das Aussehen ausgewählter Bäume und Sträucher in den verschiedenen Jahreszeiten beschreiben
@@ -199,7 +199,7 @@ In diesem Lernbereich wird das Thema Wiese in der Schuleingangsphase ausgewiesen
 - Laub- und Nadelbäume vergleichen
 - Sammlungen von Laubblättern und Früchten anlegen
 - die Veränderungen von Bäumen und Sträuchern in den Jahreszeiten beobachten
-#### th15-s-6 | Lebensräume | 12
+#### th15-s-6 | Lebensräume | 12 | 13
 [Schuleingangsphase]
 - ausgewählte Pflanzen und Tiere im Lebensraum Wiese benennen und beschreiben
 - die Bedeutung des Lebensraumes Wiese für Pflanzen und Tiere beschreiben
@@ -246,7 +246,7 @@ Das Beobachten des Wetters wird durch Messungen mit Hilfe bekannter einfacher In
   - Windrichtung und Windstärke
 - extreme Wettererscheinungen beschreiben (z. B. Tornado, Hurrikan) und ihre möglichen Folgen (z. B. Hochwasser, anhaltende Dürreperioden), – jahreszeitliche Veränderungen der Temperaturen in Abhängigkeit vom Stand der Sonne (Tagbogen der Sonne in Mitteleuropa) beobachten und beschreiben
 - das Verhalten der Menschen in unterschiedlichen Wettersituationen beschreiben
-#### th15-s-9 | Wasser | 14
+#### th15-s-9 | Wasser | 14 | 15
 [Schuleingangsphase]
 - Zustandsformen von Wasser (fest und flüssig) beschreiben
 [Klassenstufe 4]
@@ -288,7 +288,7 @@ Das Beobachten des Wetters wird durch Messungen mit Hilfe bekannter einfacher In
 - den Hörvorgang beschreiben
 - Akustik in verschiedenartigen Räumen vergleichen (z. B. Schule, Keller, Theater, Kirche)
 - Maßnahmen zum Schutz vor Lärm nennen und beschreiben
-#### th15-s-12 | Stoffe | 15
+#### th15-s-12 | Stoffe | 15 | 16
 [Schuleingangsphase]
 - ausgewählte Eigenschaften von Stoffen mit Hilfe von Experimenten untersuchen und nennen in Bezug auf
 - Löslichkeit
@@ -324,7 +324,7 @@ ren (vgl.1.1),
 - über Beispiele privaten und öffentlichen Recyclings reflektieren (vgl.1.1)
 [Methodenkompetenz · Schuleingangsphase]
 ten, Fühlen und Riechen vergleichen.
-#### th15-s-13 | Methoden-, Selbst- und Sozialkompetenz | 16
+#### th15-s-13 | Methoden-, Selbst- und Sozialkompetenz | 16 | 17
 [Selbst- und Sozialkompetenz · Schuleingangsphase]
 - beim Experimentieren kooperativ arbeiten
 [Selbst- und Sozialkompetenz · Schuleingangsphase und Klassenstufe 4]
@@ -346,7 +346,7 @@ ten, Fühlen und Riechen vergleichen.
 Seit ihrer Geburt haben sich Kinder in ihrem Lebensraum und ihrer Zeit orientiert und ihrer Umwelt große Aufmerksamkeit entgegengebracht 7 .
 Der Lernbereich überwindet die künstliche Unterscheidung von Raum und Zeit, denn jeder Raum unterliegt Veränderungen, die eine gewisse Zeit beanspruchen. Durch die vom Menschen verursachten Veränderungen werden Naturräume zu Kulturräumen. Der Schüler wird den Verlauf von Zeit unterschiedlich erkennen: Kreisläufe in der Natur wird er an Jahreszeiten, Tag und Nacht, dem Lauf des Mondes, der Sonne und den Sternen ablesen können. Der Wandel der Natur im Lauf der Jahreszeiten weckt erste philosophische Fragen nach dem Lauf des Lebens, nach Werden und Vergehen. Die ihm bekannte, alltägliche Zeiteinteilung wird er als Konstruktion der modernen Gesellschaft bewerten, als geradlinigen Ablauf, der mittels Uhr und Kalender gemessen werden kann und in Minuten, Stunden sowie in Längenmaße oder historische Epochen eingeteilt wurde. Die unterschiedlichen Räume wird der Schüler - abstrakt und nach Möglichkeit praktisch – erkunden. Ausgehend von seinem Schulstandort wird er in unterschiedliche Räume aufbrechen. Als Hilfsmittel nutzt der Schüler Karten und Kompass, Globus, Internet und Navigationssysteme.
 „Schule“ wird er nicht nur als lokale Station, sondern als sozialen Lebensraum und als Basis für weiterführende Schulen betrachten. Diesem Verständnis folgend wird er die Kenntnis kultureller Besonderheiten seiner Region in ihrem Wandel und ihrer Vielfalt überführen zu einer emotionalen Bindung zu diesem sozial-regionalen Lebensraum, zu seiner Heimat. Dazu gehören kulturelle Güter und Werte, in denen sich das Wissen früherer Generationen spiegelt. Der Schüler wird seine eigene und fremde Kulturen, die vergangenen und die gegenwärtigen Kulturen als schützenswert achten und sie als Orientierungsrahmen menschlichen Handelns begreifen. In der Verwandlung ursprünglicher Naturräume in Kulturlandschaften oder in der Veränderung politischer Räume erkennt der Schüler die Wechselwirkung von Raum und Zeit.
-#### th15-s-15 | Individuum in Raum und Zeit | 17
+#### th15-s-15 | Individuum in Raum und Zeit | 17 | 19
 [Schuleingangsphase]
 - sich im Raum orientieren in Bezug auf
   - die Lage und das Verhältnis zu anderen Menschen und Dingen
@@ -435,7 +435,7 @@ unterschiedliche Lebensalter der Men• schen, Jahreszeiten als Resultat der Bew
 - Lebensleistungen von Menschen respektieren und Toleranz gegenüber ihren Kulturen entwickeln
 - einen Ort, eine Region, ein Land als seinen Ort, seine Region, sein Land als Heimat in seiner Besonderheit und Schönheit annehmen
 - in Kenntnis seines „Weltbildes“ analoge Aspekte in den Welten anderer Menschen erkunden und somit ein Bewusstsein von „Einer Welt“ entwickeln
-#### th15-s-17 | Schule als sozialer Lebensraum | 19
+#### th15-s-17 | Schule als sozialer Lebensraum | 19 | 20
 [Schuleingangsphase]
 - sich in der Klassen- und Schulgemeinschaft zurechtfinden
 - an der Gestaltung der Klassengemeinschaft mitwirken in Bezug auf
@@ -468,7 +468,7 @@ unterschiedliche Lebensalter der Men• schen, Jahreszeiten als Resultat der Bew
 - Formen der Gesprächsführung selbstständig anwenden
 - die Entwicklung von Schule mit Hilfe von Zeitleisten darstellen
 - Rituale des guten Benehmens einfordern
-#### th15-s-18 | Heimat als regionaler Lebensraum | 20
+#### th15-s-18 | Heimat als regionaler Lebensraum | 20 | 21
 [Schuleingangsphase]
 - seinen Heimatort vorstellen in Bezug auf
   - ausgewählte Geschichtsaspekte (Wappen, Flagge, Namen, Hymne, Lieder)
@@ -504,7 +504,7 @@ In der Öffentlichkeit außerhalb der Schule begegnen dem Schüler verschiedene 
 Durch eine kontinuierliche Verkehrs- und Mobilitätserziehung wird der Schüler befähigt, sich zunehmend selbstständig, eigenverantwortlich und sicher im Straßenverkehr zu bewegen und die Anforderungen des alltäglichen Mobilitätsgeschehens zu bewältigen.
 Polizei, Feuerwehr und Hilfsorganisationen wird er als gesellschaftliche Institutionen zu seinem Schutz erkennen. Medien sind dem Schüler selbstverständlich und allgegenwärtig. Er wird Form und Absicht von Medien untersuchen, seinen eigenen Medienkonsum und damit den Anteil der modernen Medien als Weg der Weltaneignung kritisch hinterfragen.
 In der Auseinandersetzung und Identifikation mit Werten, Regeln und Ritualen im Rahmen sozialer Beziehungen wird der Schüler das ausgewogene Verhältnis von Rechten und Pflichten als demokratisches Grundprinzip verstehen, an dem mitzuwirken er aufgerufen ist.
-#### th15-s-20 | Individuum in der öffentlichen Gemeinschaft | 22
+#### th15-s-20 | Individuum in der öffentlichen Gemeinschaft | 22 | 23
 [Schuleingangsphase]
 - seine Schule als Teil der öffentlichen Gemeinschaft nennen
 - berufliche Tätigkeiten nennen
@@ -558,7 +558,7 @@ notwendige Schutzmaßnahmen ableiten.
 - mit dem Fahrrad StVO
     - gerecht fahren
 - ökologische und ökonomische Kriterien der verschiedenen Verkehrsmittel vergleichen
-#### th15-s-21 | Methoden-, Selbst- und Sozialkompetenz | 23
+#### th15-s-21 | Methoden-, Selbst- und Sozialkompetenz | 23 | 25
 [Selbst- und Sozialkompetenz · Schuleingangsphase]
 - seine Rechte und Pflichten wahrnehmen und einhalten
 - Arbeit im Wechsel zur Freizeit achten
@@ -642,7 +642,7 @@ Die Anforderungen an die Leistungseinschätzung werden entsprechend der Klassens
 Zur Leistungseinschätzung können auch Beobachtungen bei Experimenten, bei Präsentationen, beim Umgang mit Materialien, Geräten und mit Lebewesen, beim Verhalten in Diskussionen einbezogen werden.
 Im Fach Heimat- und Sachkunde gibt es Lernkompetenzen, die sich einer Leistungseinschätzung entziehen, jedoch als Elemente der Persönlichkeitsentwicklung beschrieben werden können. So ist aus ethischen und weltanschaulichen Gründen bei den Themen zur Sexualerziehung von einer Bewertung abzusehen.
 Ebenso sollte auf Grund der unterschiedlichen Voraussetzungen bei der praktischen Radfahrausbildung keine Bewertung erfolgen.
-#### th15-s-l2 | Kriterien | 26
+#### th15-s-l2 | Kriterien | 26 | 27
 Die nachfolgend aufgeführten möglichen Kriterien treffen auf alle Lernbereiche zu und sollten entsprechend der Aufgabenstellung in die Leistungseinschätzung einfließen.
 Produktbezogene Kriterien
 - inhaltliche Korrektheit

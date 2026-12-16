@@ -10,7 +10,7 @@ apa_url: https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2
 
 ## Grundlagen
 ### Beitrag des Faches | Abschnitt 1: Der Beitrag des Faches Mathematik zur Bildung
-#### kmk-m-1 | Der Beitrag des Faches Mathematik zur Bildung | 6
+#### kmk-m-1 | Der Beitrag des Faches Mathematik zur Bildung | 6 | 8
 Auftrag des Primarbereichs ist die Entfaltung grundlegender Bildung. Sie ist Basis für weiterführendes Lernen und für die Fähigkeit zur selbstständigen Kulturaneignung. Dabei ist die Förderung der mathematischen Kompetenzen ein wesentlicher Bestandteil dieses Bildungsauftrags. Mathematikunterricht trägt zur Bildung der Schülerinnen und Schüler bei, indem er ihnen insbesondere folgende Grunderfahrungen ermöglicht, die miteinander in engem Zusammenhang stehen:
 - Mathematik als Werkzeug, um Erscheinungen der Welt aus Natur, Gesellschaft, Kultur, Beruf und Arbeit in einer spezifischen Weise wahrzunehmen und zu verstehen,
 - Mathematik als geistige Schöpfung und auch deduktiv geordnete Welt eigener Art,
@@ -34,7 +34,7 @@ Erkennen mathematischer Zusammenhänge und Verknüpfen von Kenntnissen, Fertigke
 Übertragen von Erkenntnissen auf unbekannte Fragestellungen sowie Entwickeln und Reflektieren von Strategien, Begründungen und Folgerungen
 ## Prozessbezogene Kompetenzen
 ### Prozessbezogene Kompetenzen | Abschnitt 3: Prozessbezogene Kompetenzen
-#### kmk-m-p0 | Überblick | 9
+#### kmk-m-p0 | Überblick | 9 | 10
 Prozessbezogene Kompetenzen zeigen sich in der lebendigen Auseinandersetzung mit Mathematik und auf die gleiche Weise – in der tätigen Auseinandersetzung – werden sie erworben. Die angestrebten Formen der Nutzung von Mathematik müssen daher auch regelmäßig genutzte Formen des Mathematiklernens sein. Von zentraler Bedeutung für eine erfolgreiche Nutzung und Aneignung von Mathematik sind vor allem die folgenden sechs prozessbezogenen Kompetenzen.
 ![Abbildung 2: Grafische Darstellung des Zusammenwirkens von prozessbezogenen und inhaltsbezogenen Kompetenzen mit Fokussierung auf die prozessbezogenen Kompetenzen](kmk/m-abb2.webp)
 Diese lassen sich für Schülerinnen und Schüler am Ende von Jahrgangsstufe 4 wie folgt konkretisieren (die Reihenfolge der Auflistung gibt keine Gewichtung vor):
@@ -52,7 +52,7 @@ Die Schülerinnen und Schüler
 - beschreiben und erklären (auch unter Nutzung geeigneter Medien) Überlegungen zu mathematischen Sachverhalten, Lösungswege und Ergebnisse adressatengerecht,
 - erläutern mathematische Zusammenhänge,
 - vollziehen Lösungen und Lösungswege anderer nach, hinterfragen und entwickeln diese gemeinsam weiter.
-#### kmk-m-p3 | Probleme mathematisch lösen | 10
+#### kmk-m-p3 | Probleme mathematisch lösen | 10 | 11
 Diese Kompetenz zielt darauf, dass Schülerinnen und Schüler mathematische Aufgabenstellungen bearbeiten, die mit vorhandenen Kenntnissen und Fähigkeiten nicht routiniert gelöst werden können. Das Spektrum an Kompetenzen reicht vom Erkennen mathematischer Probleme und dem kreativen Entwickeln neuartiger Lösungsideen über das Auswählen geeigneter heuristischer Strategien und Hilfsmittel bis hin zum kritischen Reflektieren und Adaptieren der Lösungszugänge. Geeignete Heurismen in der Primarstufe sind vor allem das systematische Probieren, das Nutzen von Analogien oder das Rückwärtsarbeiten, das Erstellen von Skizzen und das Nutzen von Tabellen.
 []
 Die Schülerinnen und Schüler
@@ -66,7 +66,7 @@ Die Schülerinnen und Schüler
 - entnehmen die für die mathematische Bearbeitung einer Fragestellung relevanten Informationen u. a. aus Texten, Darstellungen, der Lebenswirklichkeit,
 - übersetzen Sachprobleme in die Sprache der Mathematik und prüfen und interpretieren die mathematische Lösung in Bezug auf die Ausgangssituation,
 - formulieren zu Termen, Gleichungen und bildlichen Darstellungen Sachaufgaben.
-#### kmk-m-p5 | Mathematisch darstellen | 11
+#### kmk-m-p5 | Mathematisch darstellen | 11 | 12
 Diese Kompetenz umfasst das Auswählen von sowie das verständige Umgehen mit bildlichen, symbolischen, materiellen, verbal-sprachlichen sowie grafisch-visuellen und tabellarischen Darstellungen, die mathematische Objekte und Sachverhalte repräsentieren. Von besonderer Bedeutung ist das Vernetzen von mathematischen Darstellungen. Das Spektrum reicht von Anwenden, Interpretieren und Unterscheiden mathematisch bedeutsamer Darstellungen über das Erstellen von und Wechseln zwischen geeigneten mathematischen Darstellungen bis hin zu deren kritischen Reflexion.
 []
 Die Schülerinnen und Schüler
@@ -83,7 +83,7 @@ Die Schülerinnen und Schüler
 - setzen mathematische Werkzeuge (z. B. Zeichenwerkzeuge, digitale Werkzeuge) sachgerecht ein.
 ## Inhaltsbezogene Kompetenzen
 ### Überblick | Abschnitt 4: Inhaltsbezogene Kompetenzen
-#### kmk-m-i0 | Die fünf Leitideen | 12
+#### kmk-m-i0 | Die fünf Leitideen | 12 | 13
 Die inhaltsbezogenen Kompetenzen orientieren sich an fünf mathematischen Leitideen, die für den gesamten Mathematikunterricht – für den Primarbereich und für das weiterführende Lernen – bedeutsam sind und einen stringenten Aufbau der Inhalte über die Schulstufen hinweg ermöglichen.
 ![Abbildung 3: Grafische Darstellung des Zusammenwirkens von prozessbezogenen und inhaltsbezogenen Kompetenzen mit Fokussierung auf die Inhaltsbezogenen Kompetenzen](kmk/m-abb3.webp)
 Die Leitidee „Muster, Strukturen und funktionaler Zusammenhang“ nimmt eine besondere Rolle unter den Leitideen ein. Sie greift den Wesenskern der Mathematik auf, grundlegende Regel- und Gesetzmäßigkeiten inhaltlich zu erfassen, zu erklären und zur Problemlösung zu nutzen. Zugleich hat das Erkennen von Mustern, Strukturen und funktionalen Zusammenhängen eine übergeordnete Bedeutung für die Leitideen „Zahl und Operation“, „Raum und Form“, „Größen und Messen“ sowie „Daten und Zufall“, denn Mathematik wird in der aktiven Erkundung von vielschichtigen Beziehungen in unterschiedlichen inhaltsbezogenen Bereichen gelernt. Muster, Strukturen und funktionale Zusammenhänge stehen deshalb beim Erwerb aller inhaltsbezogenen Kompetenzen regelmäßig im Mittelpunkt der Auseinandersetzung mit den Inhalten. Innerhalb der Leitideen „Zahl und Operation“, „Raum und Form“, „Größen und Messen“ sowie „Daten und Zufall“ werden deshalb inhaltsbezogene Kompetenzen mit einem engen Bezug zur Leitidee „Muster, Strukturen und funktionaler Zusammenhang“ im Folgenden explizit ausgewiesen (gelbe Schattierung). Am Ende von Jahrgangsstufe 4 sollen die Schülerinnen und Schüler über folgende inhaltsbezogene mathematische Kompetenzen verfügen (die Reihenfolge der Auflistung gibt keine Gewichtung vor):

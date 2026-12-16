@@ -702,7 +702,7 @@ let lpResize; window.addEventListener("resize", () => { clearTimeout(lpResize); 
 function lpSeiten(knoten) {
   const ns = knoten.map(k => parseInt(k.seite, 10)).filter(n => n > 0);
   if (!ns.length) return null;
-  const a = Math.min(...ns), b = Math.max(...ns);
+  const a = Math.min(...ns), b = Math.max(...knoten.map(k => parseInt(k.bis || k.seite, 10)).filter(n => n > 0));
   return { a, txt: a === b ? String(a) : a + "–" + b };
 }
 function bereichKompakt(b) {
@@ -741,7 +741,8 @@ async function zeigeLehrplan(key, land, ziel) {
     const themen = ts.length ? `<div class="themen">${ts.map(t => `<a href="#/thema/${t.fach}/${t.id}">${esc(t.titel)}</a>`).join("")}</div>` : "";
     const titel = istPr ? prKopf(k.titel) : esc(k.titel);
     const gleich = b.knoten.length === 1 && (k.titel === akt.kurz || k.titel === akt.lang || akt.lang.endsWith(k.titel));
-    return `<section class="lp-k" id="k-${k.id}">${gleich ? "" : `<h3>${titel}</h3>`}${knotenInhalt(k)}${themen}</section>`;
+    const sl = gleich ? "" : lpSeitenLink(land, key, k);
+    return `<section class="lp-k" id="k-${k.id}">${gleich ? "" : `<h3>${titel}${sl}</h3>`}${knotenInhalt(k)}${themen}</section>`;
   }).join("");
   const unter = k => { const t = k.titel.includes(" · ") ? k.titel.split(" · ") : null; return t ? `<span class="uk">${esc(t[0].replace(/ (SOWI|NAWI|GEO|HIST|TE)/, ""))}</span> ${esc(t[1])}` : esc(k.titel.split(":")[0]); };
   let leiste = `<button class="einklapp aufklapp" data-tip="Seitenleiste">${ICON.rechts}</button>`, vorher = null;
@@ -757,7 +758,7 @@ async function zeigeLehrplan(key, land, ziel) {
       <div class="inhalt">
         <div class="lp-kopf">
           <div class="lp-titel"><div class="lp-ober">${esc(g.stufe)}</div>
-            <h1>${esc(akt.lang)}${seiten ? `<a class="seite-link" href="#" data-pdf="${land}|${key}|${seiten.a}">S. ${seiten.txt}</a>` : ""}</h1></div>
+            <h1>${esc(akt.lang)}${seiten ? `<a class="seite-link lp-sl" href="#" data-pdf="${land}|${key}|${seiten.txt}" data-tip="Im Lehrplan markieren">S. ${seiten.txt}</a>` : ""}</h1></div>
           <div class="rechts">
             ${varianten.length > 1 ? `<div class="lp-var">${varianten.map(v => `<a href="#/lehrplan/${v}/${land}" class="${v === key ? "aktiv" : ""}">${esc(Z.lp[land][v].fassung || v)}</a>`).join("")}</div>` : ""}
             ${plan.pdf ? `<a class="kk" href="#" data-pdf="${land}|${key}|${seiten?.a || 1}" data-tip="Lehrplan als PDF"><svg viewBox="0 0 24 24"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8zM14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg></a>`
@@ -791,6 +792,12 @@ async function zeigeLehrplan(key, land, ziel) {
   if (ziel && ziel !== akt.id) { const el = document.getElementById("k-" + ziel); if (el) { el.classList.add("blink"); const hin = () => el.scrollIntoView({ block: "start" }); setTimeout(hin, 60);
     // Bilder oberhalb laden nach: Position halten
     $$(".lp-blatt img").forEach(i => { if (!i.complete && (i.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING)) { i.loading = "eager"; i.addEventListener("load", hin, { once: true }); } }); document.fonts?.ready.then(() => setTimeout(() => { lpAusgleich(); hin(); }, 80)); } }
+}
+/* Seitenangabe eines Lehrplan-Abschnitts: „S. 13–14“, öffnet den Leser und markiert den Abschnitt */
+function lpSeitenLink(land, key, k) {
+  const a = parseInt(k.seite, 10); if (!(a > 0)) return "";
+  const b = parseInt(k.bis, 10), txt = b > a ? a + "–" + b : String(a);
+  return `<a class="seite-link lp-sl" href="#" data-pdf="${land}|${key}|${txt}" data-tip="Im Lehrplan markieren">S. ${txt}</a>`;
 }
 function seitenLink(land, fach, seite) { return `<a class="seite-link" href="#" data-pdf="${land}|${fach}|${esc(seite)}">S. ${esc(seite)}</a>`; }
 
@@ -829,6 +836,11 @@ function belegZiele(q) {
   if (q.dataset.ziele) {
     const box = q.closest(".karte, section, .abschnitt, main") || document;
     ziele = q.dataset.ziele.split(" ").map(id => box.querySelector(`[data-b="${id}"]`) || document.querySelector(`[data-b="${id}"]`)).filter(Boolean);
+  } else if (q.matches(".lp-sl")) {
+    // Lehrplan: Abschnittsüberschrift → Inhalt des Abschnitts; Bereichstitel → alle Abschnitte
+    const h = q.closest(".lp-k h3");
+    if (h) for (let n = h.nextElementSibling; n; n = n.nextElementSibling) { if (!n.matches(".themen")) ziele.push(n); }
+    else if (q.closest(".lp-kopf")) ziele = $$(".lp-blatt .lp-k");
   } else {
     const h = q.closest("h4");
     if (h) for (let n = h.nextElementSibling; n && !/^H[1-4]$/.test(n.tagName); n = n.nextElementSibling) ziele.push(n);
@@ -1700,8 +1712,8 @@ function binden() {
   };
   // Seitenangaben: beim Überfahren markieren, zu welchem Absatz/Listenpunkt sie gehören
   const belegHl = (q, an) => belegZiele(q).forEach(z => z.classList.toggle("beleg-hl", an));
-  document.addEventListener("mouseover", e => { const q = e.target.closest(".quelle"); if (q && !q.contains(e.relatedTarget)) belegHl(q, true); });
-  document.addEventListener("mouseout", e => { const q = e.target.closest(".quelle"); if (q && !q.contains(e.relatedTarget)) belegHl(q, false); });
+  document.addEventListener("mouseover", e => { const q = e.target.closest(".quelle, .lp-sl"); if (q && !q.contains(e.relatedTarget)) belegHl(q, true); });
+  document.addEventListener("mouseout", e => { const q = e.target.closest(".quelle, .lp-sl"); if (q && !q.contains(e.relatedTarget)) belegHl(q, false); });
   document.addEventListener("click", e => {
     if (!e.target.closest(".logo-wahl")) $("#landMenue").hidden = true;
     const kl = e.target.closest("[data-klasse]");

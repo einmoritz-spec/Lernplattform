@@ -12,7 +12,7 @@ apa_url: https://www.schulportal-thueringen.de/lehrplaene
 
 ## Grundlagen
 ### Kompetenzentwicklung im Fach
-#### th26-sg-g1 | Lernkompetenzen | 6
+#### th26-sg-g1 | Lernkompetenzen | 6 | 7
 Der Schulgartenunterricht leistet einen spezifischen Beitrag zur Entwicklung der im Thüringer Kompetenzmodell verankerten Sachkompetenz sowie der Methoden-, Selbst- und Sozialkompetenz. Die Verbindung von fachlichem Wissen mit praktischem, selbstständigem und kooperativem Handeln eröffnet vielfältige Möglichkeiten, diese Kompetenzen in authentischen Lern- und Handlungssituationen zu entwickeln. Diese tragen zur erfolgreichen Bewältigung von Anforderungen in der Schule selbst und im gegenwärtigen sowie zukünftigen Leben der Schülerinnen und Schüler bei. Der zu erreichende Entwicklungsstand bezüglich Schulgarten wird in Kapitel ausgewiesen.
 Bei der Formulierung von Lernzielen im Fach Schulgarten können folgende fachspezifische Operatoren genutzt werden, welche sowohl (meta-)kognitive, psychomotorische als auch affektive Komponenten tragen und kurz- oder langfristige Überprüfbarkeit ermöglichen (Faktenvermittlung oder Werteerziehung):
 - kognitiv: wissen, kennen, nennen, nachvollziehen, beschreiben, recherchieren, verstehen, erkennen, begreifen, analysieren, bewerten, argumentieren, begründen, reflektieren
@@ -51,7 +51,7 @@ Schließlich bietet der Schulgarten auch künstlerisch-ästhetische Zugänge zur
 Der Schulgartenunterricht trägt zur Förderung von Schlüsselkompetenzen für die Arbeitswelt bei. Dabei stehen besonders Teamarbeit, Selbstwirksamkeit, Problemlösefähigkeit, Resilienz sowie Durchhaltevermögen im Fokus.
 Gleichzeitig wird die Entwicklung einer langfristigen beruflichen Orientierung in gärtnerisch geprägten Berufsfeldern unterstützt. Dazu zählen unter anderem Gärtnereien, Garten- und Landschaftsbaubetriebe und landwirtschaftliche Institutionen.
 Auch bekommen Schülerinnen und Schüler durch Exkursionen Einblicke in Berufe des lebensmittelproduzierenden und kreativen Handwerks, insbesondere Bäckerei, Gastronomie und Floristik.
-#### th26-sg-g9 | Bildung für nachhaltige Entwicklung (BNE) | 8
+#### th26-sg-g9 | Bildung für nachhaltige Entwicklung (BNE) | 8 | 9
 Im Schulgartenunterricht werden ökologische, ökonomische, soziokulturelle und politische Aspekte der Nachhaltigkeit praxisnah vermittelt.
 Ökologisch steht die Einhaltung der Grundsätze des biologischen Gartenbaus im Vordergrund. Zugleich werden Möglichkeiten einer notwendigen Anpassung an die Folgen des Klimawandels aufgezeigt und im praktischen Gärtnern erprobt, beispielsweise durch einen angepassten Anbau, die Auswahl geeigneter Pflanzen sowie einen bewussten Umgang mit Wasser und anderen natürlichen Ressourcen. Ökonomisch wird das Bewusstsein für regionalen und saisonalen Konsum pflanzlicher Lebensmittel gestärkt. Zudem werden Kreislaufwirtschaft und Recycling durch Kompostierung betrieben. Im Fokus stehen die Entwicklung von Ernährungsautonomie durch Eigenanbau von Lebensmitteln und ressourcenschonendes Gärtnern. Soziokulturell unterstützt der Schulgarten die Gesundheitsförderung: körperlich durch Bewegung an der frischen Luft und gesunde Ernährung, psychisch durch Entschleunigung und die sinnstiftende Arbeit im Garten. In politischer Hinsicht unterstützt der Schulgarten demokratische Grundhaltungen, da er als Gemeinschaftsprojekt kooperative Aushandlungsprozesse und Entscheidungen erfordert. Darüber hinaus lassen sich im Schulgartenunterricht besonders folgende vier der zwölf Teilkompetenzen der Gestaltungskompetenz der Bildung für nachhaltige Entwicklung (BNE) gezielt fördern:
 - vorausschauend denken und handeln z. B. Gartensaison planen
@@ -61,7 +61,7 @@ Im Schulgartenunterricht werden ökologische, ökonomische, soziokulturelle und 
 
 ## Kompetenzen bis Klassenstufe 4
 ### Garten als Kulturökosystem begreifen und gestalten
-#### th26-sg-1 | Lernausgangslage und Ziel | 9
+#### th26-sg-1 | Lernausgangslage und Ziel | 9 | 10
 In diesem Lernbereich lernen die Schülerinnen und Schüler unterschiedliche Arten von Gärten kennen und reflektieren über deren Funktionen. Sie recherchieren zu historischen Entwicklungen und verstehen so die heutige Vielfalt und Bedeutung von Gärten. In die Gestaltung ihres Schulgartens bringen sich die Schülerinnen und Schüler persönlich ein und verstehen dadurch die Besonderheit des Gärtnerns als Form des aktiven Naturerlebens. Dabei sind die unterschiedlichen individuellen und lebensweltlichen Vorerfahrungen der Schülerinnen und Schüler zu berücksichtigen.
 Die Lernausgangslage jeder Schülerin bzw. jedes Schülers ist entlang folgender Fragen zu prüfen:
 - Was wissen die Schülerinnen und Schüler über die historische Entwicklung von Acker- und Gartenbau?
@@ -97,7 +97,7 @@ Die Lernausgangslage jeder Schülerin bzw. jedes Schülers ist entlang folgender
 - Welche sensomotorischen Erfahrungen und Fähigkeiten können sie für gärtnerische Tätigkeiten nutzen?
 - Welche Erfahrungen haben sie mit gemeinschaftlichem Gärtnern und dem diesbezüglichen Erleben eigener Wirksamkeit?
 In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildung (DS), Medienbildung (MB), Demokratiebildung (DB), Kulturelle Bildung (KB), Berufliche und arbeitsweltliche Orientierung (BO), Bildung für nachhaltige Entwicklung (BNE) umgesetzt werden.
-#### th26-sg-4 | Kompetenzen | 11
+#### th26-sg-4 | Kompetenzen | 11 | 13
 [Schuleingangsphase]
 - Gartengeräte und Werkzeuge benennen und sachgerecht mit ihnen umgehen
 - Beete anlegen und zur Bestellung vorbereiten (eben, stein- und unkrautfrei)
@@ -151,7 +151,7 @@ Die Lernausgangslage jeder Schülerin bzw. jedes Schülers ist entlang folgender
 - Welche Vorstellungen haben sie von Herkunft und nachhaltigem Einkauf pflanzlicher Produkte?
 - Welche Erfahrungen haben sie mit dem Aufbewahren von Samen und Pflanzgut?
 In diesem Lernbereich können die Querschnittsaufgaben Kulturelle Bildung (KB), Berufliche und arbeitsweltliche Orientierung (BO) und Bildung für nachhaltige Entwicklung (BNE) umgesetzt werden.
-#### th26-sg-6 | Kompetenzen | 13
+#### th26-sg-6 | Kompetenzen | 13 | 14
 [Schuleingangsphase]
 - Saatgut fachgerecht lagern und verpacken
 - frische und gesunde Speisen aus regionalem/saisonalem Obst, Gemüse, Kräutern und essbaren Blüten zubereiten (z. B. Salate, Dips, Fruchtjoghurts, Tees) und gemeinschaftlich verkosten
@@ -184,7 +184,7 @@ Die Lernausgangslage jeder Schülerin bzw. jedes Schülers ist entlang folgender
 - Welche Erfahrungen haben sie mit den Auswirkungen von Wetter und klimatischen Bedingungen auf Boden, Pflanzen und Tiere im Garten?
 - Welche Natur- und Umweltschutzmaßnahmen kennen die Schülerinnen und Schüler und welche davon haben sie bereits selbst umgesetzt?
 In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildung (DS), Medienbildung (MB), Kulturelle Bildung (KB) und Bildung für nachhaltige Entwicklung (BNE) umgesetzt werden.
-#### th26-sg-8 | Kompetenzen | 15
+#### th26-sg-8 | Kompetenzen | 15 | 16
 [Schuleingangsphase]
 - Naturvorgänge im Schulgarten beobachten und jahreszeitliche Veränderungen erkennen, benennen und dokumentieren (Gartentagebuch)
 - vielfältige Sinneserfahrungen im Garten (insbesondere riechen und schmecken) machen und unterschiedliche Wettererscheinungen beschreiben
@@ -225,7 +225,7 @@ Unterricht
 #### th26-sg-l1 | Grundsätze | 17
 Im Fach Schulgarten werden Leistungserhebungen und -bewertungen nach klar definierten Grundsätzen durchgeführt, um eine faire und lernförderliche Beurteilung zu gewährleisten. Sie beziehen sich ausgewogen auf die vier Lernbereiche des Faches. Die Feststellung von Leistungen erfolgt überwiegend in praktischer und mündlicher Form und wird nach einer Lehrerdemonstration sowie ausreichenden Übungsphasen vorgenommen, um den Schülerinnen und Schülern eine angemessene Vorbereitung zu ermöglichen.
 Die Bewertungen dienen in erster Linie der Rückmeldung zum individuellen Lernerfolg und der Förderung der persönlichen Kompetenzentwicklung. Sie sind nicht für Selektion, Motivation oder Disziplinierungszwecke vorgesehen. Dabei werden kriteriale und individuelle Bezugsnormen ausgewogen berücksichtigt, während die soziale Bezugsnorm eher in den Hintergrund rückt. Die Bewertungskriterien werden den Schülerinnen und Schülern vorab transparent vermittelt und stellen die Grundlage für ein kriterienbezogenes Feedback dar. Neben der Fremdeinschätzung durch die Lehrkraft und Mitschüler erhalten die Schülerinnen und Schüler auch regelmäßig die Möglichkeit zur Selbsteinschätzung, um die Reflexion über den eigenen Lernprozess zu unterstützen und die Selbstwirksamkeit zu stärken.
-#### th26-sg-l2 | Kriterien | 17
+#### th26-sg-l2 | Kriterien | 17 | 20
 Bezogen auf die Kriterien für die Leistungsbewertung ist im Fach Schulgarten folgendes zu berücksichtigen:
 - Prozess-, produkt-, und präsentationsbezogene Kriterien sollten einbezogen werden,
 - die Kriterien sollten altersangemessen formuliert sein,

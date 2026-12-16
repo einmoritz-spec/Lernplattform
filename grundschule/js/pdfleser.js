@@ -574,7 +574,7 @@
     }
     if (offen !== st || !funde.length) return;
     const bester = Math.max(...funde.map(f => f.b.punkte));
-    const nehmen = funde.filter(f => f.b.punkte >= bester * 0.6);
+    const nehmen = funde.filter(f => f.b.punkte >= bester * (seiten.length > 1 ? 0.25 : 0.6));
     for (const f of nehmen) {
       const s = st.seitenEl[f.n - 1];
       for (const r of f.rects) {
@@ -610,7 +610,7 @@
     z.forEach(e => teile.push(e.textContent));
     const h = a.closest("h4, h3"); if (h) teile.push(h.textContent);
     if (!teile.length) { const e = a.closest("tr, li, p, .lp-knoten, [id^='k-'], .karte"); if (e) teile.push(e.textContent); }
-    return teile.join(" ").replace(/\bS\.\s*[\d–-]+/g, " ").slice(0, 6000);
+    return teile.join(" ").replace(/\bS\.\s*[\d–-]+/g, " ").slice(0, 15000);
   }
 
   window.PdfLeser = { oeffne, oeffneZettel, schliessen, kontextVon, vorladen: () => { pdfjs().catch(() => { }); cssLaden(); }, _test: { zeilenAus, bewerte, flaechen, woerter } };
