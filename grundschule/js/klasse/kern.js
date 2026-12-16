@@ -470,6 +470,13 @@
       if (Math.abs(neu - alt) > 1) t.style.marginLeft = neu ? neu + "px" : "";
     });
   }
+  /* Timer-Zeit für kleine Uhr und Kopfzeile: hochzählend die vergangene Zeit (dazu klein die Dauer), ablaufend die Restzeit */
+  const anzeigeZeit = () => {
+    if (T.modus !== "ab") return zeit(T.gelaufen);
+    if (KL.timerHoch?.() ?? true) return zeit(Math.floor((T.fertig ? T.dauer : Math.max(0, T.dauer - T.rest)) / 1000) * 1000);
+    return T.fertig ? "0:00" : zeit(T.rest);
+  };
+  const zielZeit = () => T.modus === "ab" && !T.fertig && (KL.timerHoch?.() ?? true) ? `<small>/ ${zeit(T.dauer)}</small>` : "";
   function timerChip() {
     /* im Vollbild fehlt die Kopfzeile: dort zeigt eine kleine Uhr oben links den Timer – antippen öffnet die Bedienung */
     let mini = $("#kwMini");
@@ -482,9 +489,10 @@
     if (mini.hidden !== !miniZeigen) { mini.hidden = !miniZeigen; if (aktivW) oben(); }
     if (miniZeigen) {
       /* wie der große Timer: leer am Anfang, füllt sich bis zum Ende */
-      const anteil = T.modus === "ab" ? (T.fertig ? 1 : Math.max(0, Math.min(1, 1 - T.rest / T.dauer))) : (T.gelaufen / 1000 % 60) / 60;
+      const hoch = KL.timerHoch?.() ?? true, rest = Math.max(0, Math.min(1, T.rest / T.dauer));
+      const anteil = T.modus === "ab" ? (hoch ? (T.fertig ? 1 : 1 - rest) : (T.fertig ? 0 : rest)) : (T.gelaufen / 1000 % 60) / 60;
       mini.classList.toggle("fertig", T.fertig); mini.classList.toggle("pause", !T.laeuft && !T.fertig);
-      mini.innerHTML = `<i class="torte" style="--a:${anteil.toFixed(4)}" aria-hidden="true"></i><b>${T.fertig ? "0:00" : zeit(T.modus === "ab" ? T.rest : T.gelaufen)}</b>${T.fertig ? `<span class="um">Die Zeit ist um!</span>` : ""}`;
+      mini.innerHTML = `<i class="torte" style="--a:${anteil.toFixed(4)}" aria-hidden="true"></i><b>${anzeigeZeit()}</b>${zielZeit()}${T.fertig ? `<span class="um">Die Zeit ist um!</span>` : ""}`;
     }
     uhrFrei(mini, miniZeigen);
     KL.timerExtra?.(); // Rand-Timer, Form/Farbe der kleinen Uhr (timer.js)
@@ -496,7 +504,7 @@
     }
     if (!chip) return;
     chip.hidden = !zeigen;
-    if (zeigen) { chip.classList.toggle("fertig", T.fertig); chip.innerHTML = ic(UHR) + `<b>${T.fertig ? "0:00" : zeit(T.modus === "ab" ? T.rest : T.gelaufen)}</b>`; }
+    if (zeigen) { chip.classList.toggle("fertig", T.fertig); chip.innerHTML = ic(UHR) + `<b>${anzeigeZeit()}</b>${zielZeit()}`; }
   }
 
   /* ---------- Kleinteile für die Werkzeuge ---------- */

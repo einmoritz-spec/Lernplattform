@@ -6,9 +6,13 @@
   const VOR = [1, 2, 3, 5, 10, 15, 20, 30, 45, 60];
   const FARBEN = { blau: ["Blau", "#3d7be0"], rot: ["Rot", "#e2574a"], gruen: ["Grün", "#2f9e66"], lila: ["Lila", "#8a5fd6"], orange: ["Orange", "#e98a1f"] };
   let el, hoerer, taste, ziehSkala = 0, ziehAbbruch = null;
-  const E = () => { const e = einst("timer", { ton: true, dauer: 5, farbe: "blau", anzeige: "uhr", warnen: true, form: "rund", rand: false, perlen: true }); delete e.waehrend; delete e.danach; delete e.ziffern; return e; }; // Bilder werden nicht gespeichert
+  const E = () => { const e = einst("timer", { ton: true, dauer: 5, farbe: "blau", anzeige: "uhr", warnen: true, form: "rund", rand: false, perlen: true, richtung: "hoch" }); delete e.waehrend; delete e.danach; delete e.ziffern; return e; }; // Bilder werden nicht gespeichert
   /* Anzeige: nur die Uhr (Standard), Uhr und Ziffern, nur die Ziffern. Die Stoppuhr zeigt ihre Ziffern immer. */
   const ANZEIGEN = [["uhr", "Uhr", '<circle cx="12" cy="12" r="8.5"/><path d="M12 12V6.5"/>'], ["beides", "Uhr + Zeit", '<circle cx="7.5" cy="12" r="5"/><path d="M15 9.5h6M15 14.5h4"/>'], ["zeit", "Zeit", '<text x="12" y="15.6" text-anchor="middle" font-size="10.5" font-weight="800" font-family="Nunito,sans-serif" fill="currentColor" stroke="none">0:00</text>']];
+  /* Richtung: „hoch“ (Standard) – die Fläche füllt sich, die Ziffern zählen hoch; „ab“ – die Restzeit wird weniger (wie ein Time Timer) */
+  const hoch = () => E().richtung !== "ab";
+  KL.timerHoch = hoch;
+  const zeitAuf = ms => zeit(Math.floor(ms / 1000) * 1000);
   const anzeige = () => ANZEIGEN.some(([k]) => k === E().anzeige) ? E().anzeige : "uhr";
   /* Farbe: einer der Töne oder eine eigene (#rrggbb) */
   const farbeHex = () => FARBEN[E().farbe]?.[1] || (/^#[0-9a-f]{6}$/i.test(E().farbe) ? E().farbe : FARBEN.blau[1]);
@@ -105,11 +109,21 @@
     const voll = ab ? Math.max(0, Math.min(ziel, (T.dauer - restMs()) / g)) : ((T.gelaufen / 1000) % 60) / 60;
     const gestartet = !ab || T.laeuft || T.rest !== T.dauer;
     const stueck = (a0, a1, fill, kl = "") => a1 - a0 > 0.0005 ? `<rect clip-path="url(#kwTBClip)" x="${f1(a0 * BW)}" y="0" width="${f1((a1 - a0) * BW)}" height="${BH}"${fill ? ` fill="url(#${fill})"` : ""}${kl ? ` class="${kl}"` : ""}/>` : "";
-    let fl = ab ? stueck(0, ziel, "", "kw-t-ziel") : "";
-    if (ab && ziel < .999) fl += `<line x1="${f1(ziel * BW)}" y1="0" x2="${f1(ziel * BW)}" y2="${BH}" class="kw-t-zielstrich"/>`;
-    fl += stueck(0, voll, zn === "rot" ? "kwTBalkenRot" : zn === "gelb" ? "kwTBalkenGelb" : "kwTBalken");
-    const x = (gestartet ? voll : ziel) * BW, griff = ab && !T.laeuft && !T.fertig;
-    const zeigerB = T.fertig ? "" : `<line x1="${f1(x)}" y1="-6" x2="${f1(x)}" y2="${BH + 6}" class="kw-t-zeiger" style="stroke-width:3"/>` + (griff ? `<circle cx="${f1(ziel * BW)}" cy="${BH / 2}" r="11" class="kw-t-griff" style="stroke-width:3"/>` : "");
+    let fl, x, gx, endeX;
+    if (ab && !hoch()) {
+      /* Ablaufen: die Restzeit liegt links und schrumpft nach links (in den Warnzonen gelb, das letzte Stück rot) */
+      const rest = Math.min(1, restMs() / g);
+      if (zn) { const z = zonen(); fl = stueck(0, Math.min(rest, z.rot / g), "kwTBalkenRot") + stueck(z.rot / g, rest, "kwTBalkenGelb"); }
+      else fl = stueck(0, rest, "kwTBalken");
+      x = gx = rest * BW; endeX = 0;
+    } else {
+      fl = ab ? stueck(0, ziel, "", "kw-t-ziel") : "";
+      if (ab && ziel < .999) fl += `<line x1="${f1(ziel * BW)}" y1="0" x2="${f1(ziel * BW)}" y2="${BH}" class="kw-t-zielstrich"/>`;
+      fl += stueck(0, voll, zn === "rot" ? "kwTBalkenRot" : zn === "gelb" ? "kwTBalkenGelb" : "kwTBalken");
+      x = (gestartet ? voll : ziel) * BW; gx = endeX = ziel * BW;
+    }
+    const griff = ab && !T.laeuft && !T.fertig;
+    const zeigerB = T.fertig ? "" : `<line x1="${f1(x)}" y1="-6" x2="${f1(x)}" y2="${BH + 6}" class="kw-t-zeiger" style="stroke-width:3"/>` + (griff ? `<circle cx="${f1(gx)}" cy="${BH / 2}" r="11" class="kw-t-griff" style="stroke-width:3"/>` : "");
     /* Skala: wie am Zifferblatt Zahlen alle L Minuten, feine Striche */
     const n = ab ? max : 60, L = ab ? [1, 2, 5, 10, 15, 30].find(l => n % l === 0 && n / l <= 12) : 10;
     const fein = ab ? [15, 30, 60, 120, 300].find(m => max * 60 / m <= 60) : 5, gesamt = ab ? max * 60 : 60;
@@ -118,14 +132,14 @@
       const px = s / gesamt * BW, einheit = ab ? s / 60 : s, gross = einheit % L === 0;
       st += `<line x1="${f1(px)}" y1="${BH + 12}" x2="${f1(px)}" y2="${BH + (gross ? 26 : 18)}" class="${gross ? "gross" : "klein"}"/>`;
       const zw = !gross && ab && s % 60 === 0 && alleZahlen(n, L);
-      if ((gross || zw) && !(db && Math.abs(px - ziel * BW) < 46)) zl += `<text x="${f1(px)}" y="${BH + 50}"${zw ? ' class="zw"' : ""}>${einheit}</text>`;
+      if ((gross || zw) && !(db && Math.abs(px - endeX) < 46)) zl += `<text x="${f1(px)}" y="${BH + 50}"${zw ? ' class="zw"' : ""}>${einheit}</text>`;
     }
-    const links = db && ziel < .05 ? -44 : -20, rechts = db && ziel > .95 ? BW + 44 : BW + 20, oben = wb ? -170 : -16, unten = db ? BH + 92 : BH + 60;
+    const links = db && endeX < 45 ? -44 : -20, rechts = db && endeX > BW - 45 ? BW + 44 : BW + 20, oben = wb ? -170 : -16, unten = db ? BH + 92 : BH + 60;
     return `<svg viewBox="${links} ${oben} ${rechts - links} ${unten - oben}" class="kw-t-balken ${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zeitbalken">
       <defs>${DEFS}<clipPath id="kwTBClip"><rect x="0" y="0" width="${BW}" height="${BH}" rx="${BH / 2 - 6}"/></clipPath></defs>
       <rect x="-10" y="-10" width="${BW + 20}" height="${BH + 20}" rx="${BH / 2 + 4}" class="kw-t-rand"/>
       <rect x="0" y="0" width="${BW}" height="${BH}" rx="${BH / 2 - 6}" class="kw-t-spur kw-t-spur-b"/>${fl}${zeigerB}
-      <g class="kw-t-striche">${st}</g><g class="kw-t-zahlen kw-t-zahlen-b">${zl}</g>${bildKreis(BW / 2, -92, 66, wb, "waehrend")}${bildKreis(ziel * BW, BH + 50, 38, db, "ziel")}</svg>`;
+      <g class="kw-t-striche">${st}</g><g class="kw-t-zahlen kw-t-zahlen-b">${zl}</g>${bildKreis(BW / 2, -92, 66, wb, "waehrend")}${bildKreis(endeX, BH + 50, 38, db, "ziel")}</svg>`;
   }
   function scheibe() {
     if (form() === "balken") return balken();
@@ -135,7 +149,14 @@
   function scheibeZeichnen() {
     const ab = T.modus === "ab", max = skala(), bild = mitteBild(), zielBild = ab && !T.fertig ? bildVon("danach") : null;
     let innen = "", zielGrad = null;
-    if (ab) {
+    if (ab && !hoch()) {
+      /* Ablaufen: die Restzeit ist die Fläche und wird weniger; in den Warnzonen gelb, das letzte Stück rot */
+      const g = max * 60e3, rest = Math.min(1, restMs() / g), zn = zone();
+      zielGrad = 0;
+      if (zn) { const z = zonen(); innen = teil(0, Math.min(rest, z.rot / g), "kw-t-rest rot") + teil(z.rot / g, rest, "kw-t-rest gelb"); }
+      else innen = teil(0, rest, "kw-t-rest");
+      if (!T.fertig) innen += zeiger(bild && T.laeuft ? null : rest * 360, T.laeuft ? null : rest * 360);
+    } else if (ab) {
       /* leer am Anfang: getönt ist der Bereich der eingestellten Zeit, die Farbe füllt ihn nach und nach (im Uhrzeigersinn) */
       const g = max * 60e3, ziel = Math.min(1, T.dauer / g), voll = Math.max(0, Math.min(ziel, (T.dauer - restMs()) / g));
       const gestartet = T.laeuft || T.rest !== T.dauer, zn = zone();
@@ -154,7 +175,7 @@
     return `<svg viewBox="0 0 240 240" class="${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zifferblatt">
       <defs>${DEFS}${EK ? `<clipPath id="kwTClip"><path d="${squircle(R_FL)}"/></clipPath>` : ""}</defs>
       ${rahmen}${innen}
-      ${skalaSvg(max, !ab, zielBild ? zielGrad : null, ab && (T.laeuft || T.fertig || T.rest !== T.dauer))}
+      ${skalaSvg(max, !ab, zielBild ? zielGrad : null, ab && hoch() && (T.laeuft || T.fertig || T.rest !== T.dauer))}
       ${mitte}${zielBild ? bildKreis(...ptK(103, zielGrad), 20, zielBild, "ziel") : ""}</svg>`;
   }
   /* Stoppuhr: jede volle Minute (eine Runde des Zeigers) bleibt als Perle liegen – 5 + 5 wie an der Rechenkette;
@@ -179,12 +200,15 @@
     p.style.setProperty("--a", ((T.gelaufen % 60e3) / 60e3).toFixed(4));
     p.classList.toggle("halt", !T.laeuft);
   }
-  const ziffern = () => T.fertig ? "0:00" : zeit(T.modus === "ab" ? restMs() : T.gelaufen);
+  /* Hochzählen: vergangene Zeit (nach Ablauf die ganze Dauer); Ablaufen: Restzeit (nach Ablauf 0:00) */
+  const gelaufenAb = () => T.fertig ? T.dauer : Math.max(0, T.dauer - restMs());
+  const ziffern = () => T.modus !== "ab" ? zeit(T.gelaufen) : hoch() ? zeitAuf(gelaufenAb()) : T.fertig ? "0:00" : zeit(restMs());
   function info() {
     if (T.modus !== "ab") return T.laeuft || !T.gelaufen ? "" : "angehalten";
     if (T.fertig) return "Die Zeit ist um!";
-    if (T.laeuft) return "bis " + new Date(T.ende + 500).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }) + " Uhr";
-    return T.rest !== T.dauer ? "pausiert" : "";
+    const von = hoch() ? "von " + zeit(T.dauer) : "", mit = t => [von, t].filter(Boolean).join(" · ");
+    if (T.laeuft) return mit("bis " + new Date(T.ende + 500).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }) + " Uhr");
+    return mit(T.rest !== T.dauer ? "pausiert" : "");
   }
 
   function zeichne() {
@@ -237,7 +261,10 @@
     if (T.modus !== "ab") return;
     /* läuft: die schon gefüllte Fläche bleibt, nur das Ende rückt weiter bzw. näher */
     if (T.laeuft) { const jetzt = Date.now(), alt = T.ende; T.ende = Math.min(jetzt + 120 * 60e3, Math.max(jetzt + 1000, T.ende + min * 60e3)); T.dauer += T.ende - alt; T.rest = T.ende - jetzt; zeichne(); }
-    else if (T.fertig) { if (min < 0) return; T.fertig = false; T.dauer = T.rest = min * 60e3; T.ende = Date.now() + T.rest; T.laeuft = true; zeichne(); }
+    else if (T.fertig) { // nach Ablauf: eine Minute dazu und weiter (hochzählend geht es von der vollen Zeit aus weiter)
+      if (min < 0) return; T.fertig = false; T.rest = min * 60e3; T.dauer = hoch() ? T.dauer + T.rest : T.rest; T.ende = Date.now() + T.rest; T.laeuft = true; zeichne();
+    }
+    else if (T.rest < T.dauer) { const rest = Math.max(1000, T.rest + min * 60e3); T.dauer += rest - T.rest; T.rest = rest; zeichne(); } // pausiert: Vergangenes bleibt
     else setzeDauer(Math.max(60e3, T.rest + min * 60e3));
     KL.timerChip();
   }
@@ -296,11 +323,13 @@
     KL.pop(knopf, `<div class="kw-pop-titel">Timer</div>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="ton" ${E().ton ? "checked" : ""}><span></span>Gong am Ende</label>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="warnen" ${E().warnen ? "checked" : ""}><span></span>Gegen Ende gelb, zum Schluss rot</label>
-      ${aussehenHtml()}`, p => { p.classList.add("kw-tm-pop"); imBild(p); aussehenBinden(p); });
+      ${aussehenHtml()}`, p => { const unten = p.getBoundingClientRect().bottom; p.classList.add("kw-tm-pop"); imBild(p, unten); aussehenBinden(p); });
   }
 
   /* das Menü wird erst nach dem Platzieren breiter: wieder ganz in den Bildschirm rücken */
-  function imBild(p) {
+  function imBild(p, unten) {
+    /* über dem Knopf geöffnet: die (jetzt höhere) Liste wächst nach oben, damit sie den Knopf nicht verdeckt */
+    if (p.classList.contains("oben")) p.style.top = Math.max(8, unten - p.offsetHeight) + "px";
     const r = p.getBoundingClientRect();
     if (r.right > innerWidth - 8) p.style.left = Math.max(8, innerWidth - r.width - 8) + "px";
     if (r.bottom > innerHeight - 8) p.style.top = Math.max(8, innerHeight - r.height - 8) + "px";
@@ -314,13 +343,15 @@
     return `<button data-d="" class="kein ${!bildVon(slot) ? "an" : ""}" data-tip="Kein Bild">${ic("M6 6l12 12")}</button>${BILDWAHL.filter(k => B[k]).map(k => `<button data-d="${k}" class="${e[slot] === k ? "an" : ""}" data-tip="${B[k][0].replace(/\u00ad/g, "")}">${B[k][2]}</button>`).join("")}`;
   }
   const slotKnopf = (k, n) => { const b = bildVon(k); return `<button data-slot="${k}" class="${slot === k ? "an" : ""}">${n}${b ? `<i class="kw-tm-mini">${b[2]}</i>` : ""}</button>`; };
+  const RICHTUNGEN = [["hoch", "Hochzählen", '<path d="M4 18h16"/><path d="M6 14V12M10 14V9M14 14V7M18 14V5"/>'], ["ab", "Ablaufen", '<path d="M4 18h16"/><path d="M6 14V5M10 14V7M14 14V9M18 14V12"/>']];
   function aussehenHtml() {
     const e = E(), eigen = !FARBEN[e.farbe] && /^#/.test(e.farbe);
     return `<div class="kw-pop-zeile"><span>Anzeige</span><div class="kw-seg kw-tm-form kw-tm-anz">${ANZEIGEN.map(([k, n, i]) => `<button data-anz="${k}" class="${anzeige() === k ? "an" : ""}">${ic(i)}${n}</button>`).join("")}</div></div>
+      <div class="kw-pop-zeile"><span>Zeit</span><div class="kw-seg kw-tm-form kw-tm-richtung">${RICHTUNGEN.map(([k, n, i]) => `<button data-ri="${k}" class="${(hoch() ? "hoch" : "ab") === k ? "an" : ""}">${ic(i)}${n}</button>`).join("")}</div></div>
       <div class="kw-pop-zeile kw-tm-formzeile ${anzeige() === "zeit" ? "aus" : ""}"><span>Form</span><div class="kw-seg kw-tm-form">${FORMEN.map(([k, n, i]) => `<button data-form="${k}" class="${form() === k ? "an" : ""}">${ic(i)}${n}</button>`).join("")}</div></div>
       <div class="kw-pop-zeile"><span>Farbe</span><div class="kw-farbwahl">${Object.entries(FARBEN).map(([k, [n, f]]) => `<button data-f="${k}" class="${e.farbe === k ? "an" : ""}" style="--f:${f}" aria-label="${n}" data-tip="${n}"></button>`).join("")}<label class="kw-tm-eigen ${eigen ? "an" : ""}" style="${eigen ? `--f:${e.farbe}` : ""}" data-tip="Eigene Farbe"><input type="color" value="${eigen ? e.farbe : farbeHex()}" aria-label="Eigene Farbe"></label></div></div>
       <div class="kw-pop-zeile"><span>Bilder</span><div class="kw-seg kw-tm-slot">${slotKnopf("waehrend", "Währenddessen")}${slotKnopf("danach", "Danach")}</div><div class="kw-tm-danach">${bildwahlHtml()}</div></div>
-      <label class="kw-pop-schalter"><input type="checkbox" data-k="rand" ${e.rand ? "checked" : ""}><span></span>Am Rand der Tafel ablaufen</label>
+      <label class="kw-pop-schalter"><input type="checkbox" data-k="rand" ${e.rand ? "checked" : ""}><span></span>Zeit auch am Rand der Tafel zeigen</label>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="perlen" ${e.perlen !== false ? "checked" : ""}><span></span>Stoppuhr: volle Minuten als Perlen sammeln</label>`;
   }
   function aussehenBinden(p) {
@@ -336,7 +367,9 @@
     };
     p.onclick = ev => {
       const fo = ev.target.closest("[data-form]"), fa = ev.target.closest("[data-f]"), d = ev.target.closest("[data-d]"), an = ev.target.closest("[data-anz]");
-      if (an) { E().anzeige = an.dataset.anz; $$("[data-anz]", p).forEach(x => x.classList.toggle("an", x === an)); $(".kw-tm-formzeile", p)?.classList.toggle("aus", an.dataset.anz === "zeit"); }
+      const ri = ev.target.closest("[data-ri]");
+      if (ri) { E().richtung = ri.dataset.ri; $$("[data-ri]", p).forEach(x => x.classList.toggle("an", x === ri)); }
+      else if (an) { E().anzeige = an.dataset.anz; $$("[data-anz]", p).forEach(x => x.classList.toggle("an", x === an)); $(".kw-tm-formzeile", p)?.classList.toggle("aus", an.dataset.anz === "zeit"); }
       else if (fo) { E().form = fo.dataset.form; $$("[data-form]", p).forEach(x => x.classList.toggle("an", x === fo)); }
       else if (fa) { E().farbe = fa.dataset.f; $$("[data-f]", p).forEach(x => x.classList.toggle("an", x === fa)); $(".kw-tm-eigen", p)?.classList.remove("an"); }
       else if (d) { T.bilder[slot] = d.dataset.d; $$("[data-d]", p).forEach(x => x.classList.toggle("an", x === d)); $(".kw-tm-slot", p).innerHTML = slotKnopf("waehrend", "Währenddessen") + slotKnopf("danach", "Danach"); }
@@ -349,7 +382,7 @@
   function menue(x, y) {
     $(".kw-pop")?.remove();
     const anker = { id: "kwTMenue", getBoundingClientRect: () => ({ left: x, right: x, top: y, bottom: y, width: 0, height: 0 }), contains: () => false };
-    KL.pop(anker, aussehenHtml(), p => { p.classList.add("kw-tm-pop"); imBild(p); aussehenBinden(p); });
+    KL.pop(anker, aussehenHtml(), p => { const unten = p.getBoundingClientRect().bottom; p.classList.add("kw-tm-pop"); imBild(p, unten); aussehenBinden(p); });
   }
   const ZIEL = ".kw-t-uhr, .kw-t-anzeige, #kwMini";
   document.addEventListener("contextmenu", ev => {
@@ -384,7 +417,8 @@
     randRaf = 0;
     const r = $("#kwRand"); if (!r || r.hidden) return;
     const rest = T.laeuft ? Math.max(0, T.ende - Date.now()) : restMs();
-    const voll = T.fertig ? 1 : Math.max(0, Math.min(1, 1 - rest / T.dauer));
+    const anteil = Math.max(0, Math.min(1, rest / T.dauer)), voll = hoch() ? (T.fertig ? 1 : 1 - anteil) : (T.fertig ? 0 : anteil);
+    r.classList.toggle("ablauf", !hoch());
     r.querySelector(".rest").setAttribute("stroke-dasharray", `${voll.toFixed(5)} 2`);
     if (T.laeuft) randRaf = requestAnimationFrame(randZeichnen);
   }
