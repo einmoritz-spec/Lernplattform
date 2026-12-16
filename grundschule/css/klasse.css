@@ -1140,3 +1140,5 @@ html.gs-dunkel .kw-t-reihe i.voll,html.gs-dunkel .kw-t-stange i{box-shadow:0 1px
 .kw-feld-menue{min-width:220px}
 .kw-feld-menue .kw-pop-eintrag{text-decoration:none}
 .kw-fw-weg{margin-top:6px;border-top:1px solid var(--linie)!important;border-radius:0 0 9px 9px;color:var(--grau)}
+.kw-seg button.kw-g-wuerfel{padding:0 12px}
+.kw-g-wuerfel svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round}
