@@ -138,6 +138,41 @@
     return out;
   }
 
-  const API = { person, personen, liste, titel, buch, artikel, lehrplan, verzeichnis };
+  /* ---------- Kurzbeleg im Text: (Autor, Jahr, S. x) ---------- */
+  const nachname = n => String(n).split(",")[0].trim();
+  /* 1 Name; 2 „A & B“; ab 3 „A et al.“ */
+  function kurzNamen(ps) {
+    const n = ps.map(nachname).filter(Boolean);
+    return n.length > 2 ? n[0] + " et al." : n.join(" & ");
+  }
+  const jahrKurz = j => (j && String(j).trim()) ? String(j).trim() : "o. J.";
+  function kurzBuch(b) {
+    const a = b.apa || {};
+    let wer = a.org || (a.ohneAutor ? titel(a.titel || b.titel) : kurzNamen(personen(a.autoren || b.autoren || "")));
+    if (a.ohneAutor) wer = "„" + wer.split(":")[0] + "“";
+    return { wer, jahr: a.ohneJahr ? "o. J." : jahrKurz(a.jahr ?? b.jahr) };
+  }
+  function kurzArtikel(art, h) {
+    const ps = personen(art.autor);
+    return { wer: ps.length ? kurzNamen(ps) : "„" + titel(art.titel).split(":")[0] + "“", jahr: jahrKurz(h.jahr) };
+  }
+  function kurzLehrplan(p) { return { wer: String(p.apa_hrsg || "").replace(/\s*\(Hrsg\.\)\s*$/, ""), jahr: jahrKurz(p.apa_jahr) }; }
+
+  /* wörtliches Zitat: „Text“ (Autor, Jahr, S. x). – Silbentrennung aufgehoben, innere Anführungszeichen halb */
+  function zitat(text, k, seiten) {
+    let t = String(text).replace(/\u00ad/g, "")
+      .replace(/(\p{L})-\s*\n\s*(und|oder|bis|sowie|als|wie)\b/gu, "$1- $2")   // Ergänzungsstrich: „Wärme- oder Kältekeimer“
+      .replace(/(\p{L})-\s*\n\s*(\p{Lu})/gu, "$1-$2")                        // Bindestrich vor Großbuchstabe bleibt
+      .replace(/(\p{L})-\s*\n\s*(\p{Ll})/gu, "$1$2")                          // Silbentrennung
+      .replace(/\s+/g, " ").trim()
+      .replace(/[„"“”](.*?)[“”"]/g, "‚$1‘");
+    let ende = "";
+    if (/[.]$/.test(t)) { t = t.slice(0, -1); ende = "."; }
+    else if (/[?!]$/.test(t)) ende = ".";
+    const s = seiten && seiten.length ? (seiten.length > 1 && seiten[seiten.length - 1] !== seiten[0] ? `S. ${seiten[0]}–${seiten[seiten.length - 1]}` : `S. ${seiten[0]}`) : "";
+    return `„${t}“ (${[k.wer, k.jahr, s].filter(Boolean).join(", ")})${ende}`;
+  }
+
+  const API = { person, personen, liste, titel, buch, artikel, lehrplan, verzeichnis, kurzBuch, kurzArtikel, kurzLehrplan, zitat };
   if (typeof module !== "undefined") module.exports = API; else wurzel.APA = API;
 })(typeof window !== "undefined" ? window : globalThis);
