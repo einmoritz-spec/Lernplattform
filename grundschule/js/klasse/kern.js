@@ -168,7 +168,8 @@
     pop(a, `<div class="kw-fw-liste">
         <button data-aus ${letztes ? "disabled" : ""}>${ic(AUGE_ZU)}<span>Ausblenden</span></button>
         ${weg.map(x => `<button data-ein="${x}">${ic(W[x].ic || "M4 4h16v16H4z")}<span>${esc(W[x].name)} einblenden</span></button>`).join("")}</div>`, p => {
-      p.classList.add("kw-fw-pop");
+      p.classList.add("kw-fw-pop", "kw-wz-pop");
+      const r = a.getBoundingClientRect(); p.style.left = Math.max(8, Math.min(innerWidth - p.offsetWidth - 8, r.left + r.width / 2 - p.offsetWidth / 2)) + "px"; // schmaler als üblich: neu mittig unter das Symbol
       p.onclick = ev => {
         const b = ev.target.closest("button"); if (!b || b.disabled) return; p.remove();
         if (b.hasAttribute("data-aus")) ausblenden(w); else ausblenden(b.dataset.ein, false);

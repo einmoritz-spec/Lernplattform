@@ -1144,3 +1144,8 @@ html.gs-dunkel .kw-t-reihe i.voll,html.gs-dunkel .kw-t-stange i{box-shadow:0 1px
 .kw-feld-menue .kw-pop-eintrag{text-decoration:none}
 .kw-fw-weg{margin-top:6px;border-top:1px solid var(--linie)!important;border-radius:0 0 9px 9px;color:var(--grau)}
 /* Gruppen: Mischung als Würfel mit kleinem Auswahlpfeil */
+/* Rechtsklick-Menü der Werkzeugleiste: nur so breit wie der Inhalt, gleichmäßige Ränder */
+.kw-wz-pop{min-width:0!important;width:max-content;padding:5px!important;border-radius:13px!important}
+.kw-wz-pop .kw-fw-liste button{height:36px;padding:0 14px 0 11px;gap:9px;font-size:14px;border-radius:9px}
+.kw-wz-pop .kw-fw-liste svg{width:17px;height:17px;color:var(--grau)}
+.kw-wz-pop .kw-fw-liste button:hover svg{color:currentColor}
