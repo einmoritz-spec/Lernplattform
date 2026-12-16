@@ -19,7 +19,7 @@
     speichern();
   }
   function sichern(k) {
-    const daten = { art: "klassenliste", version: 1, klasse: { name: k.name, kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [] } };
+    const daten = { art: "klassenliste", version: 2, klasse: { name: k.name, kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [], einst: k.einst || {}, ablauf: { raster: k.ablauf?.raster, vorlagen: k.ablauf?.vorlagen || {} } } };
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([JSON.stringify(daten, null, 1)], { type: "application/json" }));
     a.download = `Klasse ${k.name}.json`.replace(/[^\p{L}\d ._-]/gu, ""); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
@@ -33,6 +33,9 @@
         const k = klasseAnlegen(q.name ? `${q.name}` : "Geladene Klasse");
         if (D.klassen.some(x => x !== k && x.name === k.name)) k.name += " (geladen)";
         Object.assign(k, { kinder: q.kinder, spalten: q.spalten?.length ? q.spalten : k.spalten, regeln: q.regeln || [], teams: q.teams || [] });
+        // ab Version 2 reisen Einstellungen (Ampel, Timer …) und Tagesplan mit
+        if (q.einst && typeof q.einst === "object") k.einst = q.einst;
+        if (q.ablauf?.vorlagen) k.ablauf = { raster: q.ablauf.raster || k.ablauf.raster, vorlagen: q.ablauf.vorlagen, tage: {}, v2: true };
         speichern(); KL.neu();
       } catch { alert("Die Datei ist keine Klassenliste."); }
     };
@@ -95,7 +98,7 @@
       </div></div>`;
 
     /* Klassen */
-    $(".kw-li-klassen", el).onclick = e => { const b = e.target.closest("[data-k]"); if (b) { D.aktiv = b.dataset.k; speichern(); KL.neu(); } };
+    $(".kw-li-klassen", el).onclick = e => { const b = e.target.closest("[data-k]"); if (b) KL.klasseWechseln(b.dataset.k); };
     $("#kwLiNeuK", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Neue Klasse</div><div class="kw-pop-neu"><input id="kwPName" placeholder="z. B. 3a"><button class="kw-knopf haupt" data-ok>Anlegen</button></div>`, p => {
       const ok = () => { klasseAnlegen($("#kwPName", p).value.trim() || "Neue Klasse"); p.remove(); KL.neu(); };
       $("[data-ok]", p).onclick = ok; $("#kwPName", p).onkeydown = e => { if (e.key === "Enter") ok(); }; $("#kwPName", p).focus();
@@ -104,7 +107,7 @@
       const ok = () => { k.name = $("#kwPName", p).value.trim() || k.name; speichern(); p.remove(); KL.neu(); };
       $("[data-ok]", p).onclick = ok; $("#kwPName", p).onkeydown = e => { if (e.key === "Enter") ok(); }; $("#kwPName", p).select();
     });
-    $("#kwLiLoesch", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Klasse „${esc(k.name)}“ löschen?</div><div class="kw-pop-text">Alle Namen, Niveaus, Regeln und Teams dieser Klasse werden auf diesem Gerät gelöscht.</div><button class="kw-knopf gefahr" data-ok>${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}Endgültig löschen</button>`, p => {
+    $("#kwLiLoesch", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Klasse „${esc(k.name)}“ löschen?</div><div class="kw-pop-text">Alle Namen, Niveaus, Regeln, Teams, Einstellungen und der Tagesplan dieser Klasse werden auf diesem Gerät gelöscht.</div><button class="kw-knopf gefahr" data-ok>${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}Endgültig löschen</button>`, p => {
       $("[data-ok]", p).onclick = () => { D.klassen = D.klassen.filter(x => x !== k); D.aktiv = D.klassen[0]?.id || null; speichern(); p.remove(); KL.neu(); };
     });
     $("#kwLiSichern", el).onclick = () => sichern(k);

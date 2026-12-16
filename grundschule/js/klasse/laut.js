@@ -108,7 +108,8 @@
 
   KL.werkzeug("laut", {
     name: "Lautstärke", ic: "M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11",
-    zeige(seite) { el = seite; zeichne(); if (mic) schleife(); },
+    bleibt: true, // Klassenwechsel: Mikrofon läuft weiter, es gelten sofort die Grenzen der neuen Klasse
+    zeige(seite) { el = seite; zeichne(); cancelAnimationFrame(raf); if (mic) schleife(); },
     weg() { micAus(); el = null; stufe = 0; pegel = 0; },
   });
 })();

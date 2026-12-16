@@ -16,21 +16,36 @@
   const speichern = sofort => { clearTimeout(speicherT); const f = () => { try { localStorage.setItem(LS, JSON.stringify(D)); } catch { } }; sofort ? f() : (speicherT = setTimeout(f, 200)); };
   addEventListener("pagehide", () => speichern(true));
 
+  /* Alles gilt je Klasse: Einstellungen der Werkzeuge (Ampel, Timer, Gruppen …) und der Tagesplan liegen in der Klasse.
+     D.einst / D.ablauf bleiben nur für „noch keine Klasse“ und als Vorlage. Ältere Daten: jede Klasse bekommt einmalig eine Kopie. */
+  const leerAblauf = () => ({ vorlagen: {}, tage: {} });
+  D.einst ||= {}; D.ablauf ||= leerAblauf();
+  D.klassen.forEach(k => { k.einst ||= structuredClone(D.einst); k.ablauf ||= structuredClone(D.ablauf); });
+
   const neueKlasse = name => ({ id: uid(), name: name || "Meine Klasse", kinder: [], spalten: [{ id: "allg", name: "Allgemein" }],
-    regeln: [], weg: { datum: "", ids: [] }, gezogen: [], verlauf: [], teams: [] });
+    regeln: [], weg: { datum: "", ids: [] }, gezogen: [], verlauf: [], teams: [], einst: {}, ablauf: leerAblauf() });
   function klasse() {
     let k = D.klassen.find(x => x.id === D.aktiv);
     if (!k && D.klassen.length) { k = D.klassen[0]; D.aktiv = k.id; }
+    if (k) { k.einst ||= structuredClone(D.einst); k.ablauf ||= structuredClone(D.ablauf); }
     return k || null;
   }
-  function klasseAnlegen(name) { const k = neueKlasse(name); D.klassen.push(k); D.aktiv = k.id; speichern(); return k; }
+  /* neue Klasse: Einstellungen und Klingelzeiten der bisherigen Klasse als Start, Tagesplan leer */
+  function klasseAnlegen(name) {
+    const vor = klasse(), k = neueKlasse(name);
+    k.einst = structuredClone(vor?.einst || D.einst);
+    const r = (vor?.ablauf || D.ablauf).raster; if (r) k.ablauf.raster = structuredClone(r);
+    k.ablauf.v2 = true;
+    D.klassen.push(k); D.aktiv = k.id; speichern(); return k;
+  }
+  const ablauf = () => klasse()?.ablauf || D.ablauf;
   /* „heute abwesend“ gilt nur für den Tag */
   function weg(k = klasse()) { if (!k) return new Set(); if (k.weg.datum !== heute()) k.weg = { datum: heute(), ids: [] }; return new Set(k.weg.ids); }
   function wegSetzen(id, an, k = klasse()) { const w = weg(k); an ? w.add(id) : w.delete(id); k.weg = { datum: heute(), ids: [...w] }; speichern(); }
   const anwesend = (k = klasse()) => { if (!k) return []; const w = weg(k); return k.kinder.filter(c => !w.has(c.id)); };
   const niveau = (kind, spalte = "allg") => kind.n?.[spalte] ?? kind.n?.allg ?? 3;
   // immer dasselbe gespeicherte Objekt zurückgeben (fehlende Werte nur ergänzen) – sonst geht z. B. „E().x = !E().x“ ins Leere
-  const einst = (werkzeug, std) => { const e = D.einst[werkzeug] ||= {}; for (const k in std) if (!(k in e)) e[k] = std[k]; return e; };
+  const einst = (werkzeug, std) => { const ort = klasse()?.einst || D.einst, e = ort[werkzeug] ||= {}; for (const k in std) if (!(k in e)) e[k] = std[k]; return e; };
 
   /* ---------- Werkzeuge ---------- */
   const W = {}, REIHE = [];
@@ -100,20 +115,60 @@
     l.hidden = x.hidden = false;
     const k = klasse();
     l.innerHTML = `<nav>${REIHE.map(w => `<a href="#/klasse/${w}" class="${w === aktivW ? "aktiv" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
-      ${D.klassen.length > 1 ? `<label class="kw-klassenwahl">${ic("M4 20v-1a5 5 0 0 1 10 0v1M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M17 20v-1a4 4 0 0 0-3-3.9M15.5 4.2a3.5 3.5 0 0 1 0 6.6")}<select id="kwKlasse">${D.klassen.map(x => `<option value="${x.id}" ${x === k ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label>` : ""}`;
+      ${k ? `<button class="kw-klassenwahl" id="kwKlasse" data-tip="Klasse wechseln (k)">${ic(KIDS)}<b>${esc(k.name)}</b>${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}`;
     x.innerHTML = `${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
       <button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`;
-    $("#kwKlasse", l)?.addEventListener("change", e => { D.aktiv = e.target.value; speichern(); zeige(aktivW, ctx); });
+    $("#kwKlasse", l)?.addEventListener("click", e => klassenWahl(e.currentTarget));
     x.style.setProperty("--kw-xn", x.querySelectorAll("button").length); l.style.setProperty("--kw-xn", x.querySelectorAll("button").length);
     $(".kw-x-zu", x).onclick = verlassen;
     $(".kw-x-voll", x)?.addEventListener("click", () => echt(!fsEl()));
   }
+  /* ---------- Klasse wechseln ----------
+     Knopf mit dem Klassennamen in der oberen Leiste (oder Taste „k“): Liste aller Klassen, neue Klasse, Klassenliste.
+     Nach dem Wechsel gilt alles für die gewählte Klasse – Kinder, Einstellungen, Tagesplan; kurz erscheint der Name groß. */
+  const KIDS = "M4 20v-1a5 5 0 0 1 10 0v1M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M17 20v-1a4 4 0 0 0-3-3.9M15.5 4.2a3.5 3.5 0 0 1 0 6.6";
+  function klasseWechseln(id) {
+    if (!D.klassen.some(x => x.id === id)) return;
+    const neu = id !== klasse()?.id;
+    if (aktivW && neu && !W[aktivW].bleibt) W[aktivW].weg?.(); // aufräumen, solange noch die alte Klasse gilt
+    D.aktiv = id; speichern();
+    if (aktivW) zeige(aktivW, ctx);
+    if (neu) hinweis(klasse().name);
+  }
+  let hinweisT = 0;
+  function hinweis(text) {
+    let h = $("#kwKlHinweis");
+    if (!h) { h = document.createElement("div"); h.id = "kwKlHinweis"; h.className = "kw-kl-hinweis"; document.body.append(h); }
+    h.innerHTML = `${ic(KIDS)}<b>${esc(text)}</b>`;
+    h.classList.remove("an"); void h.offsetWidth; h.classList.add("an");
+    clearTimeout(hinweisT); hinweisT = setTimeout(() => h.classList.remove("an"), 1400);
+  }
+  function klassenWahl(knopf) {
+    const k = klasse();
+    return pop(knopf, `<div class="kw-kw-liste">${D.klassen.map((x, i) => `<button class="kw-kw-eintrag ${x === k ? "an" : ""}" data-k="${x.id}">
+        <span class="nr">${i < 9 ? i + 1 : ""}</span><b>${esc(x.name)}</b><small>${x.kinder.length} ${x.kinder.length === 1 ? "Kind" : "Kinder"}</small>${x === k ? ic("M5 12l5 5 9-10", ' class="ok"') : ""}</button>`).join("")}</div>
+      <div class="kw-pop-neu"><input id="kwKwName" placeholder="Neue Klasse, z. B. 3a" autocomplete="off"><button class="kw-knopf haupt" data-neu>${ic("M12 5v14M5 12h14")}</button></div>
+      <a class="kw-kw-verwalten" href="#/klasse/liste">${ic("M8 6h12M8 12h12M8 18h12M4 6h.1M4 12h.1M4 18h.1")}Klassenliste bearbeiten</a>`, p => {
+      p.classList.add("kw-kw-pop");
+      p.onclick = e => {
+        const b = e.target.closest("[data-k]"); if (b) { p.remove(); klasseWechseln(b.dataset.k); return; }
+        if (e.target.closest("[data-neu]")) neu();
+        if (e.target.closest(".kw-kw-verwalten")) p.remove();
+      };
+      const neu = () => { const n = $("#kwKwName", p).value.trim(); if (!n) { $("#kwKwName", p).focus(); return; } p.remove(); klasseAnlegen(n); if (aktivW) zeige(aktivW === "liste" ? "liste" : aktivW, ctx); hinweis(n); };
+      $("#kwKwName", p).onkeydown = e => { if (e.key === "Enter") neu(); };
+      // Ziffern 1–9 wählen direkt, solange die Liste offen ist
+      p.addEventListener("keydown", e => { if (/^[1-9]$/.test(e.key) && e.target.id !== "kwKwName") { const x = D.klassen[+e.key - 1]; if (x) { p.remove(); klasseWechseln(x.id); } } });
+      $(".kw-kw-eintrag.an", p)?.focus();
+    });
+  }
+
   /* oberen Rand beobachten */
   let obenT = 0;
   function obenZeigen(an, dauer) {
     clearTimeout(obenT);
     if (an) { document.body.classList.add("kw-oben"); if (dauer) obenT = setTimeout(() => obenZeigen(false), dauer); }
-    else obenT = setTimeout(() => { if (!$(".kw-vl:hover, .kw-x:hover") && !$("#kwKlasse:focus")) document.body.classList.remove("kw-oben"); else obenZeigen(true, 1500); }, 700);
+    else obenT = setTimeout(() => { if (!$(".kw-vl:hover, .kw-x:hover, .kw-kw-pop")) document.body.classList.remove("kw-oben"); else obenZeigen(true, 1500); }, 700);
   }
   addEventListener("pointermove", e => {
     if (!aktivW || e.pointerType === "touch") return;
@@ -140,6 +195,10 @@
     if (e.target.matches?.("input, textarea, select") || e.target.isContentEditable || e.ctrlKey || e.altKey || e.metaKey) return;
     if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if ($(".kw-pop")) $(".kw-pop").remove(); else verlassen(); }
     else if (e.key === "v") { e.preventDefault(); echt(!fsEl()); }
+    else if (e.key === "k" && D.klassen.length) {
+      e.preventDefault(); const da = document.body.classList.contains("kw-oben"); obenZeigen(true);
+      setTimeout(() => { const b = $("#kwKlasse"); if (b) klassenWahl(b); else location.hash = "#/klasse/liste"; }, da ? 0 : 260);
+    }
   }, true);
   /* Seite verlassen: Werkzeug aufräumen (Mikrofon aus usw.), Tafelansicht und Vollbild beenden */
   addEventListener("hashchange", () => {
@@ -225,7 +284,7 @@
   const FARBEN = ["#dbe7fc", "#fde1d8", "#d7f0e0", "#fdf0c4", "#e9defb", "#d6eef6", "#fbe0ec", "#e8ecd2", "#f6e3cf", "#dfe4f2"];
   const FARB_RAND = ["#5b8fe6", "#e58466", "#4fae7a", "#d9a92c", "#9473db", "#4aa3c4", "#d9729c", "#8f9a4c", "#c98a4c", "#7182b3"];
 
-  window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, weg, wegSetzen, anwesend, niveau, einst,
+  window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, einst,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
     get aktiv() { return aktivW; }, neu: () => zeige(aktivW, ctx), verlassen, ICON_EINST, AUGE, AUGE_ZU };
   timerTakt();
