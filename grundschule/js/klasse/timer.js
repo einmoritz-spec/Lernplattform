@@ -325,13 +325,24 @@
     const o = 5, r = 22, m = w / 2;
     return `M${m} ${o}H${w - o - r}A${r} ${r} 0 0 1 ${w - o} ${o + r}V${h - o - r}A${r} ${r} 0 0 1 ${w - o - r} ${h - o}H${o + r}A${r} ${r} 0 0 1 ${o} ${h - o - r}V${o + r}A${r} ${r} 0 0 1 ${o + r} ${o}H${m}`;
   }
+  /* Die Linie füllt sich (vergangene Zeit), ab der Mitte oben im Uhrzeigersinn; solange die Zeit läuft, wird sie
+     bei jedem Bildschirmbild nachgezogen (flüssig statt in 200-ms-Schritten) */
+  let randRaf = 0;
+  function randZeichnen() {
+    randRaf = 0;
+    const r = $("#kwRand"); if (!r || r.hidden) return;
+    const rest = T.laeuft ? Math.max(0, T.ende - Date.now()) : restMs();
+    const voll = T.fertig ? 1 : Math.max(0, Math.min(1, 1 - rest / T.dauer));
+    r.querySelector(".rest").setAttribute("stroke-dasharray", `${voll.toFixed(5)} 2`);
+    if (T.laeuft) randRaf = requestAnimationFrame(randZeichnen);
+  }
   KL.timerExtra = () => {
     const m = $("#kwMini");
     if (m) { m.dataset.form = form(); m.style.setProperty("--tf", farbeHex()); }
     let r = $("#kwRand");
     const angefangen = T.laeuft || T.fertig || T.rest < T.dauer;
     const zeigen = KL.aktiv && E().rand && T.modus === "ab" && angefangen;
-    if (!zeigen) { if (r) r.hidden = true; return; }
+    if (!zeigen) { if (r) r.hidden = true; cancelAnimationFrame(randRaf); randRaf = 0; return; }
     if (!r) {
       r = document.createElementNS("http://www.w3.org/2000/svg", "svg"); r.id = "kwRand"; r.setAttribute("class", "kw-rand"); r.setAttribute("aria-hidden", "true");
       r.innerHTML = `<path class="spur" pathLength="1"/><path class="rest" pathLength="1"/>`; document.body.append(r);
@@ -340,8 +351,7 @@
     r.hidden = false;
     const w = innerWidth, h = innerHeight;
     if (randMass !== w + "x" + h) { randMass = w + "x" + h; r.setAttribute("viewBox", `0 0 ${w} ${h}`); const d = randPfad(w, h); r.querySelectorAll("path").forEach(p => p.setAttribute("d", d)); }
-    const a = T.fertig ? 0 : Math.max(0, Math.min(1, restMs() / T.dauer));
-    r.querySelector(".rest").setAttribute("stroke-dasharray", `${a.toFixed(4)} 2`);
+    if (!randRaf) randZeichnen();
     r.style.setProperty("--tf", farbeHex());
     const zn = zone(); r.classList.toggle("gelb", zn === "gelb"); r.classList.toggle("rot", zn === "rot"); r.classList.toggle("fertig", T.fertig);
   };

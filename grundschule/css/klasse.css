@@ -1006,7 +1006,7 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-rand .rest{stroke:var(--tf);transition:stroke .6s}
 .kw-rand.gelb .rest{stroke:#f2b52b}
 .kw-rand.rot .rest{stroke:#ec5a48}
-.kw-rand.fertig .spur{stroke:#ec5a48;animation:kwBlink 1.2s ease-in-out 4}
+.kw-rand.fertig .rest{stroke:#ec5a48;animation:kwBlink 1.2s ease-in-out 4}
 .kw-mini-timer .torte{background:conic-gradient(var(--tf,var(--akzent)) calc(var(--a) * 1turn),var(--flaeche) 0)}
 .kw-mini-timer[data-form=eckig] .torte{border-radius:30%}
 .kw-mini-timer[data-form=balken] .torte{width:1.7em;height:.55em;border-radius:99px;background:linear-gradient(90deg,var(--tf,var(--akzent)) calc(var(--a) * 100%),var(--flaeche) 0)}
