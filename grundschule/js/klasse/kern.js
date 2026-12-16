@@ -391,18 +391,26 @@
   addEventListener("resize", () => { if (!aktivW) return; if (istHandy() !== warHandy) oben(); else eng(); });
 
   /* oberen Rand beobachten */
-  let obenT = 0;
-  function obenZeigen(an, dauer) {
-    clearTimeout(obenT);
+  let obenT = 0, obenWeg = false;
+  function obenZeigen(an, dauer, warte = 700) {
+    if (!an && obenWeg) return; // Ausblenden läuft schon – jede weitere Mausbewegung soll es nicht immer wieder hinausschieben
+    clearTimeout(obenT); obenWeg = !an;
     if (an) { document.body.classList.add("kw-oben"); if (dauer) obenT = setTimeout(() => obenZeigen(false), dauer); }
-    else obenT = setTimeout(() => { if (!$(".kw-vl:hover, .kw-x:hover, .kw-kw-pop")) document.body.classList.remove("kw-oben"); else obenZeigen(true, 1500); }, 700);
+    else obenT = setTimeout(() => { obenWeg = false; if (!$(".kw-vl:hover, .kw-x:hover, .kw-kw-pop")) document.body.classList.remove("kw-oben"); else obenZeigen(true, 1500); }, warte);
   }
+  /* Die Leiste erscheint nur ganz am oberen Rand (Maus an den Bildschirmrand), nicht schon über den Bedienelementen der Werkzeuge
+     darunter (z. B. Reiter „Rufer | Regeln“ einer Aktivierung) – sonst schiebt sie sich genau über das, was man anklicken will.
+     Geht die Maus auf ein Bedienelement des Werkzeugs oder weiter nach unten, verschwindet sie wieder. */
+  const BEDIEN = "button, a, input, select, textarea, label, summary, [contenteditable], [role=button], [data-tip], [tabindex]";
+  const inLeiste = t => !!t?.closest?.(".kw-vl, .kw-x, .kw-pop, .kw-kw-pop");
   addEventListener("pointermove", e => {
     if (!aktivW || e.pointerType === "touch") return;
-    if (e.clientY < 70) obenZeigen(true); else if (e.clientY > 150 && document.body.classList.contains("kw-oben")) obenZeigen(false);
+    const da = document.body.classList.contains("kw-oben");
+    if (e.clientY <= 10 || inLeiste(e.target)) { if (e.clientY <= 10 || da) obenZeigen(true); return; }
+    if (da && e.target.closest?.(BEDIEN)) obenZeigen(false, 0, 150); else if (da && e.clientY > 90) obenZeigen(false, 0, 350);
   }, { passive: true });
-  document.addEventListener("pointerleave", e => { if (aktivW && e.clientY <= 4) obenZeigen(true); });
-  addEventListener("pointerdown", e => { if (aktivW && e.pointerType === "touch" && !e.target.closest?.(".kw-vl, .kw-x")) obenZeigen(true, 4000); }, { passive: true, capture: true });
+  document.addEventListener("pointerleave", e => { if (aktivW && e.clientY <= 10) obenZeigen(true); });
+  addEventListener("pointerdown", e => { if (aktivW && e.pointerType === "touch" && !inLeiste(e.target) && !e.target.closest?.(BEDIEN)) obenZeigen(true, 4000); }, { passive: true, capture: true });
 
   /* Ruhe: nach 3,5 s ohne Bewegung Steuerleiste und Mauszeiger ausblenden */
   let ruheT = 0;
