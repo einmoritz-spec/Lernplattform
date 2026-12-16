@@ -11,6 +11,9 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "
 const IC = {
   griff: `<svg viewBox="0 0 12 20"><circle cx="3.5" cy="5" r="1.4"/><circle cx="8.5" cy="5" r="1.4"/><circle cx="3.5" cy="10" r="1.4"/><circle cx="8.5" cy="10" r="1.4"/><circle cx="3.5" cy="15" r="1.4"/><circle cx="8.5" cy="15" r="1.4"/></svg>`,
   auf: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>`,
+  voll: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg>`,
+  kopie: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>`,
+  muell: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></svg>`,
   weg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>`,
   pflicht: `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor"/></svg>`,
   wahl: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z"/></svg>`,
@@ -69,7 +72,7 @@ function html(d, f) {
   // einzeilige Listen mit Zahlenfeldern: kleine Spaltenköpfe, damit klar ist, was die Zahlen bedeuten
   const haupt = f.sp.filter(s => !s.mehr), einz = !haupt.some(s => !s.haupt && (s.art === "vor" || s.art === "text"));
   const kopf = einz && haupt.some(s => s.art === "zahl" && !s.e) && rows.length ? `<div class="ab-zl-kopf"><i></i>${f.nr ? "<i class=\"nr\"></i>" : ""}${haupt.map(s => `<span class="k-${s.art}">${esc(s.l || "")}</span>`).join("")}<i class="kn"></i></div>` : "";
-  return `<div class="ab-zl" data-zeilen="${esc(f.k)}">${f.l ? `<div class="ab-zl-titel">${esc(f.l)}<small>${rows.length}</small></div>` : ""}${kopf}
+  return `<div class="ab-zl" data-zeilen="${esc(f.k)}">${f.l ? `<div class="ab-zl-titel">${esc(f.l)}<small>${rows.length}</small>${f.vollbild ? `<button class="ab-zl-voll" data-voll data-tip="Im Vollbild bearbeiten">${IC.voll}</button>` : ""}</div>` : ""}${kopf}
     <div class="ab-zl-liste">${rows.map((t, r) => zeileHtml(t, r, d, f, offen.has(r))).join("")}</div>
     <button class="ab-zl-neu" data-neu>+ ${esc(f.neu || "Zeile")}</button></div>`;
 }
@@ -102,20 +105,26 @@ function binden(el, d, f, o) {
   el.addEventListener("input", e => {
     const inp = e.target.closest("[data-sp]"); if (!inp) return;
     if (inp.tagName === "TEXTAREA") wachsen(inp);
+    if (inp.tagName === "SELECT") return;
     o.vorher(true); const r = rows(), z = zeileVon(inp); while (r.length <= z) r.push(leer());
     r[z][+inp.dataset.sp] = inp.value; schreib(r);
     if (spalteAn(+inp.dataset.sp, inp.value)) { fokus = { id: d.id, k: f.k, r: z, sp: +inp.dataset.sp, ende: true }; o.nachher(true); return; }
     if (inp.dataset.vor) { const t = inp.closest(".ab-zl-fach"), ton = AB.fachTon?.(inp.value); if (t) { t.classList.toggle("ton", !!ton); t.style.setProperty("--ton", ton || "transparent"); } vorZeigen(inp); }
     o.nachher(false);
   });
-  el.addEventListener("change", e => { const inp = e.target.closest("[data-vor]"); if (inp) vorMerken(inp.dataset.vor, inp.value); });
+  el.addEventListener("change", e => {
+    const inp = e.target.closest("[data-vor]"); if (inp) vorMerken(inp.dataset.vor, inp.value);
+    const sel = e.target.closest("select[data-sp]"); if (sel) struktur(r => { const z = zeileVon(sel); while (r.length <= z) r.push(leer()); r[z][+sel.dataset.sp] = sel.value; });
+  });
   requestAnimationFrame(() => $$("textarea.ab-zl-in", el).forEach(x => x.offsetParent && wachsen(x)));
 
   el.addEventListener("click", e => {
     const b = e.target.closest("button"); if (!b || !el.contains(b)) return;
     if (b.hasAttribute("data-neu")) return neueZeile(rows().length - 1);
+    if (b.hasAttribute("data-voll")) return o.vollbild?.();
     const zEl = b.closest(".ab-zl-z"); if (!zEl) return; const r0 = +zEl.dataset.r;
     if (b.hasAttribute("data-weg")) return loesche(r0);
+    if (b.hasAttribute("data-kopie")) return struktur(r => { r.splice(r0 + 1, 0, [...r[r0]]); remap(x => x > r0 ? x + 1 : x); }, { r: r0 + 1, sp: hauptSp, ende: true });
     if (b.hasAttribute("data-auf")) { offen.has(r0) ? offen.delete(r0) : offen.add(r0); zEl.classList.toggle("offen"); b.dataset.tip = offen.has(r0) ? "Zuklappen" : "Mehr"; zEl.querySelectorAll("textarea").forEach(wachsen); return; }
     if (b.dataset.pw != null) return struktur(r => { const i = +b.dataset.pw; r[r0][i] = istWahl(r[r0][i]) ? "P" : "W"; });
     const soz = b.closest("[data-soz]"); if (soz) return struktur(r => { r[r0][+soz.dataset.soz] = b.dataset.v; spalteAn(+soz.dataset.soz, b.dataset.v); });
@@ -209,12 +218,13 @@ function binden(el, d, f, o) {
   el.addEventListener("focusout", e => { if (vor && e.target === vor.inp) setTimeout(() => { if (vor && document.activeElement !== vor.inp) vorZu(); }, 0); });
 
   /* Fokus nach dem Neuzeichnen wiederherstellen */
-  if (fokus && fokus.id === d.id && fokus.k === f.k) {
+  // ist der Vollbild-Planer offen, gehört der Fokus dorthin – nicht in die verdeckte Seitenleiste
+  if (fokus && fokus.id === d.id && fokus.k === f.k && (!document.getElementById("abPlaner") || el.closest("#abPlaner"))) {
     const fk = fokus; fokus = null;
     const ziel = liste.querySelector(`.ab-zl-z[data-r="${fk.r}"] [data-sp="${fk.sp}"]`) || liste.querySelector(`.ab-zl-z[data-r="${fk.r}"] [data-sp]`);
     if (ziel) requestAnimationFrame(() => { ziel.focus({ preventScroll: true }); ziel.scrollIntoView?.({ block: "nearest" }); if (fk.ende) { const n = ziel.value.length; ziel.setSelectionRange?.(n, n); } });
   }
 }
 const $$ = (s, r) => [...r.querySelectorAll(s)];
-Object.assign(AB, { zeilenHtml: html, zeilenBinden: binden });
+Object.assign(AB, { zeilenHtml: html, zeilenBinden: binden, zeilenIC: IC, zeilenSym: symIc, zeilenWachsen: wachsen });
 })();

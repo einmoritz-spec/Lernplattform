@@ -8,8 +8,8 @@
   const MIN_W = 64, MIN_H = 34, ENG = 110, EDIT_W = 170, EDIT_H = 96; // unter ENG: Leiste zeigt nur die gewählte Farbe
   const IC_ZETTEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg>';
   const BLOCK = "p,li,h1,h2,h3,h4,h5,h6,figure,img,table,tr,dt,dd,blockquote,pre,label,button,a,input,select,.versuch,.karte,.vk,.lp-ref,.ab-f,.ab-bib-el,.eintrag,.ab-abschn,.ab-seg";
-  const DECKEL = ".overlay:not([hidden]), #abDatei:not([hidden])";
-  const OBEN = ".overlay, #gsMenue, .ab-pop, #abDatei";
+  const DECKEL = ".overlay:not([hidden]), #abDatei:not([hidden]), #abPlaner, .pv-pop";   // Vollbild-Planer (js/blatt/plan-vollbild.js) deckt den Editor ab
+  const OBEN = ".overlay, #gsMenue, .ab-pop, #abDatei, #abPlaner, .pv-pop";
 
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -121,6 +121,7 @@
       const p = pfad(base, ziel);
       a = { k: "el", r: "", base: "#" + CSS.escape(base.id), p, tx: p.length ? abdruck(ziel) : null, tag: ziel.tagName.toLowerCase() };
       if (ziel.closest("#abEig")) { a.k = "eig"; a.ctx = gewaehltTyp(); a.r = "ab"; }
+      else if (ziel.closest("#abPlaner")) a.r = ziel.closest("#pvTab, #pvKarten, #pvVor") ? rk() : "ab";   // Inhalt des Plans gehört zum Blatt, Bedienung zum Editor
       else if (ziel.closest("#abRahmen")) a.r = "ab";
       else if (ziel.closest("#kopf, #gsMenue, .overlay")) a.r = ziel.closest("#zsDetail") ? rk() : "*";
       else a.r = rk();
@@ -138,6 +139,11 @@
     if (a.k === "eig") {
       const f = ziel.closest(".ab-f"), t = f ? f.firstElementChild || f : ziel.closest(".ab-abschn")?.querySelector("h4") || ziel;
       return { g: "Arbeitsblatt · Bearbeiten", d: typName(a.ctx) + " › " + (txt(t).slice(0, 40) || "Einstellungen") };
+    }
+    if (ziel?.closest?.("#abPlaner")) {
+      const z = ziel.closest("[data-r]"), f = ziel.closest(".pv-c, label, .pv-chip");
+      const was = ziel.matches("input, textarea") ? (ziel.value || ziel.placeholder) : txt(f || ziel);
+      return { g: "Arbeitsblatt · Vollbild-Planer", d: [z && ziel.closest("#pvTab, #pvKarten") ? "Zeile " + (+z.dataset.r + 1) : "", kurz(String(was || "").slice(0, 60))].filter(Boolean).join(" · ") || "Planer" };
     }
     if (a.k === "blatt") return { g: "Arbeitsblatt · " + (blatt()?.name || "Arbeitsblatt"), d: "S. " + ((a.s || 0) + 1) };
     if (a.r === "ab") {
