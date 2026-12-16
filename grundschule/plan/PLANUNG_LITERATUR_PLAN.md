@@ -58,6 +58,10 @@ GUS plant **Unterrichtseinheiten**, nicht Einzelstunden (Tänzer u. a. 2020, S. 
   - Je Planungsschritt eine Überschrift mit dem, was im Tool schon geplant ist – vollständig bearbeitbar, keine Designelemente.
   - Times New Roman 12, Blocksatz, Zeilenabstand 1,5.
   - Literaturverzeichnis fertig in APA: Literatur des Themenkomplexes + Lehrplan Thüringen + Perspektivrahmen (nicht Sachsen-Anhalt/Hessen).
+  - Gliederung: klassischer Unterrichtsentwurf; genaue Vorgaben (Uni Erfurt) schickt er noch – vorher Gliederung nicht festlegen.
+  - APA-Kurzbelege im Fließtext automatisch, z. B. „(Tänzer u. a., 2020, S. 138)“, überall dort, wo Text aus Thema oder Buch übernommen wurde.
+  - Literaturverzeichnis: erst einmal alle Quellen des Themas (wie Quellen-Knopf) + Lehrplan Thüringen + Perspektivrahmen; in der Planung nicht verwendete Einträge in leicht rotem Text, damit er sie streichen kann.
+- **Übersichts-PDF** für beides: einzelne Stunde und ganze Einheit.
 
 ## Handouts Waldexkursion (kommen in neuem Chat)
 
