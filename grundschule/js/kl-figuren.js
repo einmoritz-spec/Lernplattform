@@ -85,7 +85,10 @@
       G: svg(vorn("M43 37L32 52L26 64", "M57 37L68 52L74 64") + a("M18 56l-6 4M18 66l-6-2M82 56l6 4M82 66l6-2M36 6q-4 6 0 10M64 6q4 6 0 10", 4)),
       H: svg(vorn("M43 37L36 30L44 22", "M57 37L74 32L88 30") + punkt(89, 30, 5.5) + punkt(45, 21, 5.5) + a("M80 18l4-5M80 42l5 4", 4)),
       I: svg(vorn("M43 37L26 30", "M57 37L74 30") + a("M8 30a18 18 0 1 0 18-18M92 30a18 18 0 1 1-18-18") + spitze(26, 12, 0) + spitze(74, 12, 180)),
-      /* J (Däumchen drehen): bewusst ohne Bild – die Bewegung lässt sich nicht klar zeichnen */
+      /* J (Däumchen drehen): Hände von der Seite ineinandergelegt, Daumen oben, zwei Bogenpfeile darum (von Moritz aus drei Entwürfen gewählt) */
+      J: svg(`<g transform="translate(0 6)">` + form(["M4 70H30"], 17, 3.4) + form(["M96 70H70"], 17, 3.4) + form(["M36 62H64", "M36 72H64"], 20, 3.4) + form(["M4 70H30", "M96 70H70"], 17, 0) + form(["M36 62H64", "M36 72H64"], 20, 0)
+        + `<path d="M40 60h20M40 67h20M40 74h20" stroke="currentColor" stroke-width="3.2" ${G}/>` + form(["M40 50L52 40"], 10.5, 3.4) + form(["M60 50L50 32"], 10.5, 3.4)
+        + a("M31 30A20 20 0 0 1 66 20.8") + spitz(69.4, 25.6, 55, 11) + a("M71 38A20 20 0 0 1 36 47.2") + spitz(32.6, 42.4, 235, 11) + `</g>`),
       K: svg(glied("M26 84Q50 68 74 84", 10) + glied("M50 76L44 58") + kopf(38, 42, 14) + `<circle cx="64" cy="42" r="14" fill="currentColor" opacity=".16"/>` + a("M32 16Q50 6 68 16", 5) + spitz(73, 19, 35, 10) + spitz(27, 19, 145, 10)),
       L: svg(vorn("M43 37L34 50", "M57 37L66 50", "M46 64L44 84M54 64L62 74L70 70", 12, 26) + a("M36 92h16", 4)),
       M: svg(kopf(50, 40, 18) + glied("M28 60L20 76M72 60L80 76") + punkt(30, 40, 7) + punkt(70, 40, 7) + a("M16 28q-6 6 0 12M84 28q6 6 0 12M16 44q-6 6 0 12M84 44q6 6 0 12", 3.5)),
