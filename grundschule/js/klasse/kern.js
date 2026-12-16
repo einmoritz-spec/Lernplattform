@@ -124,7 +124,7 @@
     const uhrDa = !sichtbar("timer") && $("#kwMini")?.hidden !== false;
     if (handy) x.innerHTML = `<button class="kw-x-mehr" id="kwMehr" aria-label="Mehr">${ic('<circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/>')}</button>
       ${nurTafel() ? "" : `<button class="kw-x-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
-    else x.innerHTML = `${!sichtbar("timer") && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
+    else x.innerHTML = `${!sichtbar("timer") && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}${KL.stift ? `<button class="kw-x-stift ${KL.stift.an ? "an" : ""}" data-tip="Stift (s)">${ic(KL.stift.ic)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
       ${nurTafel() ? "" : `<button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
     $("#kwKlasse", l)?.addEventListener("click", e => klassenWahl(e.currentTarget));
     $("#kwRaWahl", l)?.addEventListener("click", e => KL.rasterWahl(e.currentTarget));
@@ -132,13 +132,15 @@
     eng();
     $(".kw-x-zu", x)?.addEventListener("click", verlassen);
     $(".kw-x-teilen", x)?.addEventListener("click", teilen);
+    $(".kw-x-stift", x)?.addEventListener("click", () => KL.stift.schalten());
     /* Handy: Timer, Teilen und Vollbild stecken hinter den drei Punkten */
     $("#kwMehr", x)?.addEventListener("click", e => pop(e.currentTarget, `<div class="kw-fw-liste">
         ${uhrDa ? `<button data-m="uhr">${ic(UHR)}<span>Timer einblenden</span></button>` : ""}
+        ${KL.stift ? `<button data-m="stift">${ic(KL.stift.ic)}<span>${KL.stift.an ? "Stift aus" : "Stift"}</span></button>` : ""}
         <button data-m="teilen">${ic(TEILEN)}<span>Teilen</span></button>
         ${fsGeht() ? `<button data-m="voll">${fsEl() ? IC.vollAus : IC.voll}<span>${fsEl() ? "Vollbild verlassen" : "Vollbild"}</span></button>` : ""}</div>`, p => {
       p.classList.add("kw-fw-pop");
-      p.onclick = ev => { const b = ev.target.closest("[data-m]"); if (!b) return; p.remove(); ({ uhr: miniAuf, teilen, voll: () => echt(!fsEl()) })[b.dataset.m](); };
+      p.onclick = ev => { const b = ev.target.closest("[data-m]"); if (!b) return; p.remove(); ({ uhr: miniAuf, teilen, voll: () => echt(!fsEl()), stift: () => KL.stift.schalten() })[b.dataset.m](); };
     }));
     $(".kw-x-uhr", x)?.addEventListener("click", () => miniAuf());
     $(".kw-x-voll", x)?.addEventListener("click", () => echt(!fsEl()));
@@ -359,7 +361,7 @@
     if ($(".kw-ov.kw-hilfe")) { ovZu(); return; }
     const kb = t => t.split(" ").map(x => `<kbd>${esc(x)}</kbd>`).join("");
     const zeile = ([t, was]) => `<div>${kb(t)}<span>${esc(was)}</span></div>`;
-    const alle = [["← →", "Werkzeug wechseln"], ["k", "Klasse wechseln"], ["a", "Wer fehlt heute?"], ["t", "Timer hier einblenden"], ["v", "Vollbild"], ["?", "Diese Übersicht"]];
+    const alle = [["← →", "Werkzeug wechseln"], ["k", "Klasse wechseln"], ["a", "Wer fehlt heute?"], ["t", "Timer hier einblenden"], ["s", "Stift (z = rückgängig)"], ["v", "Vollbild"], ["?", "Diese Übersicht"]];
     if (!nurTafel()) alle.push(["Esc", "Tafeltool schließen"]);
     const tw = aktivW === "raster" ? KL.rasterFokus?.() : aktivW, eigen = W[tw]?.tasten || [];
     const o = ov(`<div class="kw-ov-kopf"><b>Tastenkürzel</b><button class="kw-ov-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button></div>
@@ -418,7 +420,7 @@
     if (!aktivW || !/^#\/klasse/.test(location.hash)) return;
     if (e.target.matches?.("input, textarea, select") || e.target.isContentEditable || e.ctrlKey || e.altKey || e.metaKey) return;
     if ($(".kw-ov") && e.key !== "Escape") { if ($(".kw-ov.kw-an") && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); ovZu(); } e.stopImmediatePropagation(); return; }
-    if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if ($(".kw-pop")) $(".kw-pop").remove(); else if ($(".kw-ov")) ovZu(); else verlassen(); }
+    if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if ($(".kw-pop")) $(".kw-pop").remove(); else if ($(".kw-ov")) ovZu(); else if (KL.stift?.an) KL.stift.schalten(false); else verlassen(); }
     else if (e.key === "v") { e.preventDefault(); e.stopPropagation(); echt(!fsEl()); }
     else if (e.key === "a" && klasse()?.kinder.length) { e.preventDefault(); e.stopPropagation(); anwesenheit(); }
     else if (e.key === "t" && !sichtbar("timer")) { e.preventDefault(); e.stopPropagation(); miniAuf(); }
