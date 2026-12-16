@@ -631,26 +631,78 @@ html:has(.overlay:not([hidden])){overflow:hidden}
 .vk.gewaehlt{outline:2px solid var(--akzent)}
 .vk.gewaehlt .vk-plus,.vk.gewaehlt .vk-plus:hover{background:var(--akzent);color:#fff}
 /* Ladeanzeige */
-.lader{zoom:var(--lz,1);min-height:calc((100vh - 170px) / var(--lz,1));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:40px 20px;text-align:center;animation:lader-ein .3s ease .15s both}
-@keyframes lader-ein{from{opacity:0}}
-/* Handy in Desktop-Ansicht: --lz gleicht die Verkleinerung aus (gesetzt in index.html/app.js). Arbeitsblatt: Vollbild über der Kopfzeile, auf Wunsch dunkel */
+/* ---------- Ladeanzeigen (Bilder je Bereich: index.html, GSLader) ---------- */
+.lader{zoom:var(--lz,1);min-height:calc((100vh - 170px) / var(--lz,1));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:40px 20px;text-align:center}
+.lader>*{animation:lader-ein .35s ease .18s both}
+@keyframes lader-ein{from{opacity:0;transform:translateY(4px)}}
+/* Vollbild (Arbeitsblatt, Tafel): Fläche sofort da, Kopfzeile verdeckt – das Werkzeug erscheint danach an derselben Stelle */
 .lader.voll{position:fixed;inset:0;z-index:200;min-height:0;zoom:1;background:var(--papier);padding:max(40px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
-.lader.dunkel{--papier:#1d1f22;--karte:#2e3237;--tinte:#e4e7eb;--grau:#a2a9b3;--hell:#7f8792;--flaeche:#373b41;color-scheme:dark;color:var(--tinte)}
-.lader-bild{width:64px;height:80px;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.lader-bild .b{stroke:var(--tinte);stroke-width:2.6;fill:var(--karte)}
-.lader-bild .z{stroke:var(--akzent);stroke-width:3.4;stroke-dasharray:30;stroke-dashoffset:30;animation:lader-schreiben 2.4s ease-in-out infinite}
-.lader-bild .z:nth-of-type(4){animation-delay:.3s}.lader-bild .z:nth-of-type(5){animation-delay:.6s}.lader-bild .z:nth-of-type(6){animation-delay:.9s}
-@keyframes lader-schreiben{0%{stroke-dashoffset:30}35%,75%{stroke-dashoffset:0;opacity:1}95%,100%{stroke-dashoffset:0;opacity:0}}
-.lader-text{font-weight:700;font-size:16px;color:var(--tinte);max-width:400px;line-height:1.45}
-.lader-balken i{transition:width .25s linear}
-.lader-balken{width:220px;max-width:70vw;height:5px;border-radius:5px;background:var(--flaeche);overflow:hidden;position:relative}
-.lader-balken i{display:block;height:100%;width:0;border-radius:5px;background:var(--akzent);transition:width .25s ease}
-.lader-balken.unbestimmt i{width:35%;position:absolute;animation:lader-lauf 1.3s ease-in-out infinite}
-@keyframes lader-lauf{from{left:-35%}to{left:100%}}
-.lader-hinweis{font-size:13px;color:var(--grau);max-width:340px;opacity:0;animation:lader-zeigen .5s ease 10s forwards}
-@keyframes lader-zeigen{to{opacity:1}}
-.lader.fehler .z{animation:none;stroke-dashoffset:0;stroke:var(--hell)}
-@media (prefers-reduced-motion:reduce){.lader-bild .z{animation:none;stroke-dashoffset:0}.lader-balken.unbestimmt i{animation-duration:3s}}
+.lader.voll>*{animation-delay:.28s}
+.lader.dunkel{--papier:#1d1f22;--karte:#2e3237;--tinte:#e4e7eb;--grau:#a2a9b3;--hell:#7f8792;--flaeche:#373b41;--linie:#454a51;color-scheme:dark;color:var(--tinte)}
+.lader-bild{flex:none;width:76px;height:76px;overflow:visible;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lader-bild .b{stroke:var(--tinte);stroke-width:2.4;fill:var(--karte)}
+.lader-bild .b0{stroke:var(--tinte);stroke-width:2.4;fill:none}
+.lader-bild .g{stroke:var(--linie);stroke-width:2.6}
+.lader-bild .g0{fill:var(--flaeche);stroke:none}
+.lader-bild .k{stroke:var(--hell);stroke-width:2;fill:var(--karte)}
+.lader-bild .a{stroke:var(--akzent);stroke-width:3.2}
+.lader-bild .f{fill:var(--akzent);stroke:none}
+.lader-bild .f2{fill:color-mix(in srgb,var(--akzent) 45%,var(--karte));stroke:var(--tinte);stroke-width:2.4}
+.lader-text{font-weight:700;font-size:15px;color:var(--grau);max-width:400px;line-height:1.45}
+.lader-balken{flex:none;width:180px;max-width:60vw;height:4px;border-radius:4px;background:var(--flaeche);overflow:hidden;position:relative;margin-top:2px}
+.lader-balken i{position:absolute;inset:0;border-radius:4px;background:var(--akzent);transform-origin:left;transform:scaleX(0);transition:transform .3s linear}
+.lader-balken.unbestimmt i{right:auto;width:35%;transform:translateX(-100%);transition:none;animation:lader-lauf 1.4s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes lader-lauf{to{transform:translateX(286%)}}
+.lader-hinweis{font-size:13px;color:var(--grau);max-width:340px;opacity:0;animation:lader-zeigen .5s ease 10s forwards!important}
+@keyframes lader-zeigen{from{opacity:0}to{opacity:1}}
+/* Zeilen, Haken, Linien: werden „geschrieben“ (pathLength 1) */
+.lader-bild [pathLength]{stroke-dasharray:1;stroke-dashoffset:1}
+@keyframes lader-schreib{0%{stroke-dashoffset:1;opacity:1}30%,78%{stroke-dashoffset:0;opacity:1}92%,100%{stroke-dashoffset:0;opacity:0}}
+.lader-bild .z{animation:lader-schreib 2.6s ease-in-out infinite}
+.lader-bild .z{animation-delay:calc(var(--i,0) * .18s)}
+/* Portal: Bleistift schreibt eine Welle */
+.lader-portal .w{animation:lader-welle 2.4s linear infinite}
+@keyframes lader-welle{0%{stroke-dashoffset:1;opacity:1}62%,84%{stroke-dashoffset:0;opacity:1}96%,100%{stroke-dashoffset:0;opacity:0}}
+.lader-portal .stift{animation:lader-stift 2.4s linear infinite}
+@keyframes lader-stift{
+  0%{transform:translate(4px,46px)}6.2%{transform:translate(8px,41.5px)}12.4%{transform:translate(12px,46px)}18.6%{transform:translate(16px,50.5px)}24.8%{transform:translate(20px,46px)}
+  31%{transform:translate(24px,41.5px)}37.2%{transform:translate(28px,46px)}43.4%{transform:translate(32px,50.5px)}49.6%{transform:translate(36px,46px)}55.8%{transform:translate(40px,41.5px)}
+  62%{transform:translate(44px,46px)}72%{transform:translate(45px,40px)}90%{transform:translate(8px,38px)}100%{transform:translate(4px,46px)}}
+/* Lehrplan: Haken nacheinander */
+.lader-lehrplan .h{animation:lader-schreib 2.7s ease-out infinite;animation-delay:calc(var(--i) * .35s)}
+/* Zeitschriften: Titel, dann Zeilen; das hintere Heft wippt leicht */
+.lader-heft .t{transform-box:fill-box;transform-origin:left;animation:lader-titel 2.6s ease-in-out infinite}
+@keyframes lader-titel{0%{transform:scaleX(0);opacity:1}22%,78%{transform:scaleX(1);opacity:1}92%,100%{opacity:0}}
+.lader-heft .z{animation-delay:calc(.3s + var(--i) * .15s)}
+.lader-heft .hinten{transform-box:fill-box;transform-origin:50% 100%;animation:lader-wipp 2.6s ease-in-out infinite}
+@keyframes lader-wipp{0%,100%{transform:rotate(0)}50%{transform:rotate(5deg)}}
+/* Klassenleben: drei Kinder hüpfen nacheinander */
+.lader-kinder .k1,.lader-kinder .k2,.lader-kinder .k3{animation:lader-huepf 1.5s cubic-bezier(.3,0,.4,1) infinite}
+.lader-kinder .k2{animation-delay:.15s}.lader-kinder .k3{animation-delay:.3s}
+.lader-kinder .k1 .f,.lader-kinder .k3 .f{fill:color-mix(in srgb,var(--akzent) 55%,var(--karte))}
+@keyframes lader-huepf{0%,45%,100%{transform:translateY(0)}20%{transform:translateY(-6px)}}
+/* Planung: Kalenderfelder füllen sich */
+.lader-kalender .z{opacity:.12;animation:lader-feld 2.6s ease infinite;animation-delay:calc(var(--i) * .09s)}
+@keyframes lader-feld{0%{opacity:.12}12%,70%{opacity:1}88%,100%{opacity:.12}}
+/* Didaktik: Glühbirne leuchtet auf */
+.lader-idee .s{animation:lader-strahl 1.8s ease-in-out infinite}
+.lader-idee .gl{animation:lader-gluehen 1.8s ease-in-out infinite}
+@keyframes lader-strahl{0%,100%{opacity:.15}50%{opacity:1}}
+@keyframes lader-gluehen{0%,100%{fill:var(--karte)}50%{fill:color-mix(in srgb,var(--akzent) 22%,var(--karte))}}
+/* Tafel: die Uhr füllt sich (wie der Timer im Tafeltool) */
+.lader-tafel .u{fill:none;stroke:var(--akzent);stroke-width:11;stroke-linecap:butt;animation:lader-fuellen 2.4s cubic-bezier(.4,0,.6,1) infinite}
+@keyframes lader-fuellen{0%{stroke-dashoffset:1;opacity:1}70%,84%{stroke-dashoffset:0;opacity:1}96%,100%{stroke-dashoffset:0;opacity:0}}
+.lader.fehler .lader-bild *{animation:none!important;stroke-dashoffset:0;opacity:1}
+.lader.fehler .lader-bild .a,.lader.fehler .lader-bild .f,.lader.fehler .lader-bild .u{stroke:var(--hell)}
+.lader.fehler .lader-text{color:var(--tinte)}
+@media (prefers-reduced-motion:reduce){.lader-bild *{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none}.lader-portal .stift{transform:translate(44px,46px)!important}.lader-balken.unbestimmt i{animation-duration:3s}}
+/* Seitenwechsel: dünne Linie ganz oben, alter Inhalt wird blasser – erst wenn es länger dauert, kommt die Ladeanzeige */
+#ladeLinie{position:fixed;top:0;left:0;right:0;height:3px;z-index:300;pointer-events:none;overflow:hidden;opacity:0;transition:opacity .2s}
+#ladeLinie i{position:absolute;top:0;bottom:0;left:0;width:30%;background:var(--akzent);border-radius:0 3px 3px 0;animation:lader-linie 1.1s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes lader-linie{from{transform:translateX(-100%)}to{transform:translateX(340%)}}
+body.laedt #ladeLinie{opacity:1}
+#haupt{transition:opacity .25s}
+body.laedt #haupt{opacity:.5}
 
 /* ---------- Startseite: Einstieg Arbeitsblätter (flache Leiste) ---------- */
 .ab-start{display:grid;grid-template-columns:200px max-content minmax(300px,1fr);align-items:stretch;max-width:calc(max(1500px,min(72vw,1680px)) - 80px);margin:26px auto 0;box-sizing:border-box;width:calc(100% - 80px);background:var(--karte);border-radius:18px;overflow:hidden;box-shadow:0 10px 32px rgba(30,38,51,.1)}

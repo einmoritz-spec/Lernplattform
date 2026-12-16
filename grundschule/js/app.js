@@ -943,8 +943,7 @@ async function zeigeMerkliste() {
   }
   haupt().innerHTML = `<div class="seite"><div class="bereich-titel"><h2>Merkliste</h2></div>${ts.length ? `<div class="raster">${ts.map(karte).join("")}</div>` : ""}${klHtml}${!ts.length && !klHtml ? `<div class="leer">Noch nichts gemerkt.</div>` : ""}</div>`;
 }
-/* Ladeanzeige: Blatt, dessen Zeilen sich schreiben; Balken mit Fortschritt; Hinweis, falls es lange dauert */
-const LADER_SVG = '<svg class="lader-bild" viewBox="0 0 64 80" aria-hidden="true"><path class="b" d="M9 4h33l13 13v59H9z"/><path class="b" d="M42 4v13h13"/><path class="z" d="M18 33h28"/><path class="z" d="M18 43h28"/><path class="z" d="M18 53h20"/><path class="z" d="M18 63h25"/></svg>';
+/* Ladeanzeigen: Bild je Bereich (GSLader in index.html); Balken mit Fortschritt; Hinweis, falls es lange dauert */
 /* Handy in Desktop-Ansicht (Viewport 1280): Ladeanzeige so groß wie am PC – Zoom = Layoutbreite / echte Bildschirmbreite */
 function laderZoom() {
   const quer = matchMedia("(orientation: landscape)").matches, sw = quer ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
@@ -956,23 +955,26 @@ const VP_PORTAL = window.Mobil ? Mobil.vpPortal() : "width=1280", VP_BLATT_MOBIL
 const blattMobil = () => screen.width < 1280 || matchMedia("(hover: none)").matches;
 const blattDunkel = () => { try { return localStorage.getItem("gsp.dunkel") === "1"; } catch { return false; } };
 function setzeViewport(v) { const m = document.querySelector('meta[name="viewport"]'); if (m && m.content !== v) m.content = v; laderZoom(); }
-function zeigeLader(text = "Wird geladen …", ort = haupt(), opt = {}) {
-  ort.innerHTML = `<div class="lader${opt.voll ? " voll" : ""}${opt.dunkel ? " dunkel" : ""}" role="status" aria-live="polite">${LADER_SVG}<div class="lader-text">${esc(text)}</div>
-    <div class="lader-balken unbestimmt"><i></i></div><div class="lader-hinweis">Das dauert länger als sonst – vermutlich ist die Verbindung langsam.</div></div>`;
-  const el = $(".lader", ort);
-  // Balken rückt auch zwischen zwei Schritten langsam weiter, damit nichts „hängt“
-  let ziel = 0, jetzt = 0, uhr = 0;
-  const male = () => { const i = $(".lader-balken i", el); if (!i || !el.isConnected) { clearInterval(uhr); return; } i.style.width = (jetzt * 100).toFixed(1) + "%"; };
+function zeigeLader(art = "portal", ort = haupt(), opt = {}) {
+  const voll = GSLader.voll(art);
+  /* steht dieselbe Anzeige schon da (z. B. vom Start), bleibt sie – die Animation läuft ruhig weiter */
+  let el = ort.firstElementChild;
+  if (!(el?.classList.contains("lader") && el.classList.contains("lader-" + art) && !el.classList.contains("fehler"))) {
+    ort.innerHTML = GSLader.html(art, { dunkel: opt.dunkel, text: opt.text && esc(opt.text) }); el = ort.firstElementChild;
+  }
+  // Balken rückt auch zwischen zwei Schritten langsam weiter, damit nichts „hängt“; Stand hängt am Element (mehrere Ladevorgänge teilen sich eine Anzeige, nichts springt zurück)
+  const male = () => { const i = $(".lader-balken i", el); if (!i || !el.isConnected) { clearInterval(el._uhr); return; } i.style.transform = `scaleX(${el._j.toFixed(3)})`; };
   return {
     setze(anteil) {
       const b = $(".lader-balken", el); if (!b) return;
-      b.classList.remove("unbestimmt"); ziel = Math.min(1, anteil); jetzt = Math.max(jetzt, ziel); male();
-      uhr ||= setInterval(() => { jetzt += (Math.min(.97, ziel + .2) - jetzt) * .06; male(); }, 250);
+      if (b.classList.contains("unbestimmt")) { b.classList.remove("unbestimmt"); const i = $("i", b); i.style.transition = "none"; i.style.transform = "scaleX(0)"; void i.offsetWidth; i.style.transition = ""; }
+      el._z = Math.max(el._z || 0, Math.min(1, anteil)); el._j = Math.max(el._j || 0, el._z); male();
+      el._uhr ||= setInterval(() => { el._j += (Math.min(.97, el._z + .2) - el._j) * .06; male(); }, 300);
     },
     fehler(t, nochmal) {
-      clearInterval(uhr); el.classList.add("fehler");
-      if (opt.voll) { el.classList.remove("voll", "dunkel"); setzeViewport(window.Mobil ? Mobil.vpPortal() : VP_PORTAL); } // Kopfzeile wieder erreichbar
-      el.innerHTML = `${LADER_SVG}<div class="lader-text">${esc(t)}</div><button class="knopf" id="laderNochmal">Erneut versuchen</button>`;
+      clearInterval(el._uhr); el.classList.add("fehler");
+      if (voll) { el.classList.remove("voll", "dunkel"); setzeViewport(window.Mobil ? Mobil.vpPortal() : VP_PORTAL); } // Kopfzeile wieder erreichbar
+      el.innerHTML = `${GSLader.bild(art)}<div class="lader-text">${esc(t)}</div><button class="knopf" id="laderNochmal">Erneut versuchen</button>`;
       $("#laderNochmal").onclick = nochmal || (() => location.reload());
     },
   };
@@ -1023,7 +1025,7 @@ const blattApi = {
 const EDITOR_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "waldsymbole", "bausteine-wald", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "woerter/gwb", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bausteine-malbus", "klassenleben-karten", "bausteine-klspiel", "bausteine-maerchen", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "stufen", "bausteine-designer", "layout", "vorschlaege", "sammlungen", "wuerfelbau-ed", "zeilen-editor", "plan-vollbild", "editor"];
 async function zeigeBlatt(teil) {
   if (!window.ABEditor) { kopf(""); unterleiste(""); if (blattMobil()) setzeViewport(VP_BLATT_MOBIL); }
-  const lader = window.ABEditor ? null : zeigeLader("Arbeitsblatt wird geladen …", haupt(), { voll: true, dunkel: blattDunkel() });
+  const lader = window.ABEditor ? null : zeigeLader("blatt", haupt(), { dunkel: blattDunkel() });
   try { await skripteLaden(EDITOR_SKRIPTE, lader, .85); }
   catch (e) { console.error(e); lader ? lader.fehler("Das Arbeitsblatt konnte nicht geladen werden. Bitte prüfe die Internetverbindung und versuche es noch einmal.", () => zeigeBlatt(teil)) : null; return; }
   await blattUebernehmen();
@@ -1451,9 +1453,7 @@ async function zeigeZeitschriften(heftId) {
 /* Stunden- und Jahresplanung werden erst beim ersten Öffnen geladen */
 let planungGeladen = null;
 function planungLaden() {
-  const css = h => { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = h; document.head.append(l); };
-  const js = src => new Promise((ok, fehl) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = fehl; document.head.append(s); });
-  return planungGeladen ||= (async () => { css("css/planung.css"); css("css/jahr.css"); await js("js/planung.js"); await js("js/jahr.js"); })();
+  return planungGeladen ||= Promise.all([cssLaden("css/planung.css"), cssLaden("css/jahr.css"), ladeSkript("js/planung.js"), ladeSkript("js/jahr.js")]).catch(e => { planungGeladen = null; throw e; });
 }
 /* ---------- Unterricht gestalten: Klassenleben (Rituale, Spiele …) und Didaktik (Zeitschriftenbeiträge nach Schlüsseln) ---------- */
 const ZS_DIDAKTIK_GRUPPEN = [
@@ -1463,10 +1463,7 @@ const ZS_DIDAKTIK_GRUPPEN = [
   ["Lernorte und Bewegung", ["ausserschulisch", "bewegung", "spiele", "bne"]]];
 let klLaden = null;
 function klassenlebenVorbereiten() {
-  return klLaden ||= new Promise((ok, fehl) => {
-    const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "css/klassenleben.css"; document.head.append(l);
-    const s = document.createElement("script"); s.src = "js/klassenleben.js"; s.onload = ok; s.onerror = fehl; document.head.append(s);
-  });
+  return klLaden ||= Promise.all([cssLaden("css/klassenleben.css"), ladeSkript("js/klassenleben.js")]).catch(e => { klLaden = null; throw e; });
 }
 async function klassenleben() {
   if (!Z.kl) { try { Z.kl = await fetch("daten/klassenleben.json").then(r => r.json()); } catch { Z.kl = { kategorien: [], eintraege: [] }; } }
@@ -1541,15 +1538,28 @@ addEventListener("hashchange", e => {
   if (/^#\/klasse/.test(neu) && !/^#\/klasse/.test(alt)) try { sessionStorage.setItem("gsp.kwZurueck", alt || "#/"); } catch { }
 });
 const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "aktiv", "blatt", "thema", "bild", "raster", "liste", "stift"];
-let klasseLaden = null;
-function klasseVorbereiten() {
+/* Stylesheet einhängen und warten, bis es da ist (sonst blitzt das Werkzeug kurz ohne Gestaltung auf) */
+function cssLaden(href) {
+  const da = document.querySelector(`link[href="${href}"]`);
+  if (da) return da._geladen || Promise.resolve();
+  const l = document.createElement("link"); l.rel = "stylesheet"; l.href = href;
+  l._geladen = new Promise(ok => { l.onload = l.onerror = ok; }); document.head.append(l); return l._geladen;
+}
+/* alle Dateien gleichzeitig holen, in fester Reihenfolge ausführen (ladeSkript) – statt eine nach der anderen */
+let klasseLaden = null, klasseFortschritt = null;
+function klasseVorbereiten(lader) {
+  if (lader) klasseFortschritt = lader;
   return klasseLaden ||= (async () => {
-    const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "css/klasse.css"; document.head.append(l);
-    for (const d of KLASSE_DATEIEN) await new Promise((ok, fehl) => { const s = document.createElement("script"); s.src = `js/klasse/${d}.js`; s.onload = ok; s.onerror = fehl; document.head.append(s); });
-  })();
+    let n = 0; klasseFortschritt?.setze(.05);
+    await Promise.all([cssLaden("css/klasse.css"), ...KLASSE_DATEIEN.map(d => ladeSkript(`js/klasse/${d}.js`).then(() => klasseFortschritt?.setze(.05 + ++n / KLASSE_DATEIEN.length * .9)))]);
+  })().catch(e => { klasseLaden = null; throw e; }).finally(() => { klasseFortschritt = null; });
 }
 async function zeigeKlasse(werkzeug) {
-  try { await klasseVorbereiten(); } catch { haupt().innerHTML = `<div class="seite leer">Die Klassenwerkzeuge konnten nicht geladen werden.</div>`; return; }
+  /* Tafel: sofort Vollbild ohne Kopfzeile – so wie gleich das Werkzeug selbst */
+  const lader = window.KL ? null : zeigeLader("tafel");
+  try { await klasseVorbereiten(lader); }
+  catch { if (lader) lader.fehler("Die Tafel konnte nicht geladen werden. Bitte prüfe die Internetverbindung und versuche es noch einmal.", () => zeigeKlasse(werkzeug)); else haupt().innerHTML = `<div class="seite leer">Die Klassenwerkzeuge konnten nicht geladen werden.</div>`; return; }
+  if (!/^#\/klasse/.test(location.hash)) return;   // inzwischen weggegangen
   KL.zeige(werkzeug, { kopf, unterleiste, haupt });
   ls.set("klasseZuletzt", KL.aktiv);
 }
@@ -1578,6 +1588,7 @@ const NUR_AB = "gsp.nurArbeitsblatt";
 /* …/grundschule/?arbeitsblatt: geteiltes Arbeitsblatt-Tool – bleibt so, auch nach Neuladen oder als Lesezeichen */
 const NUR_AB_LINK = new URLSearchParams(location.search).has("arbeitsblatt");
 const nurAB = () => { if (NUR_AB_LINK) return true; try { return sessionStorage.getItem(NUR_AB) === "1"; } catch { return false; } };
+let routeNr = 0;
 async function route() {
   if (window.KLeben?.ueberspringen()) return;   // nur die Klassenleben-Karte wurde geschlossen
   const p = location.hash.replace(/^#\/?/, "").split("?")[0].split("/").map(decodeURIComponent);
@@ -1597,8 +1608,17 @@ async function route() {
   beobachter?.disconnect(); sichtAbbrechen();
   window.ABEditor?.weg();
   if (p[0] !== "arbeitsblatt") setzeViewport(window.Mobil ? Mobil.vpPortal() : VP_PORTAL); // falls das Arbeitsblatt beim Laden verlassen wurde
-  const langsam = p[0] !== "arbeitsblatt" ? setTimeout(() => zeigeLader(), 250) : 0;
-  try { await routeZeigen(p); } finally { clearTimeout(langsam); }
+  /* Seitenwechsel: nach kurzer Zeit dünne Linie oben und alter Inhalt blasser; dauert es länger, kommt die Ladeanzeige des Bereichs.
+     Arbeitsblatt und Tafel zeigen ihre Vollbild-Anzeige selbst. Sobald neuer Inhalt erscheint, ist beides weg. */
+  const art = GSLader.art(location.hash), h = haupt(), nr = ++routeNr;
+  let linieT = 0, laderT = 0, wache = null;
+  const fertig = () => { clearTimeout(linieT); clearTimeout(laderT); wache?.disconnect(); if (nr === routeNr) document.body.classList.remove("laedt"); };
+  if (!GSLader.voll(art)) {
+    wache = new MutationObserver(fertig); wache.observe(h, { childList: true });
+    linieT = setTimeout(() => { if (!h.querySelector(".lader")) document.body.classList.add("laedt"); }, 120);
+    laderT = setTimeout(() => { wache.disconnect(); document.body.classList.remove("laedt"); zeigeLader(art, h); }, 700);
+  } else document.body.classList.remove("laedt");
+  try { await routeZeigen(p); } finally { fertig(); }
   zaehler();
   window.Mobil?.nachRoute();
 }
@@ -1621,6 +1641,8 @@ async function routeZeigen(p) {
 /* ---------- Ereignisse ---------- */
 function binden() {
   window.addEventListener("hashchange", route);
+  /* Tafel: beim Zeigen auf den Knopf schon laden – beim Klick ist sie dann meist sofort da */
+  document.addEventListener("pointerover", e => { if (!window.KL && e.target.closest?.('#kKlasse, a[href^="#/klasse"], #tafelKnopf, [data-tafel]')) klasseVorbereiten().catch(() => { }); }, { passive: true });
   window.addEventListener("scroll", () => {
     document.body.classList.toggle("gescrollt", scrollY > 360);
     $("#themaKopf")?.classList.toggle("klein", scrollY > 40);
@@ -1759,8 +1781,16 @@ window.Portal = { blattKern, zaehler, lupe,
 /* ---------- Start ---------- */
 (async () => {
   binden();
+  /* Ziel Tafel oder Arbeitsblatt: deren Dateien gleich mitladen (gleichzeitig mit den Portaldaten), die Startanzeige zeigt den Fortschritt */
+  let ziel = location.hash; try { const k = localStorage.getItem("gsp.kwOffen"); if (k && /^#\/klasse\//.test(k) && (!ziel || ziel === "#/" || ziel === "#")) ziel = k; } catch { }
+  const zielArt = GSLader.art(ziel);
+  let datenDa = () => { };
+  if (zielArt === "tafel" || zielArt === "blatt") skriptKette = new Promise(ok => datenDa = ok);   // Dateien kommen schon, ausgeführt werden sie erst nach den Portaldaten
+  if (zielArt === "tafel") klasseVorbereiten(zeigeLader("tafel")).catch(() => { });
+  else if (zielArt === "blatt") skripteLaden(EDITOR_SKRIPTE, zeigeLader("blatt", haupt(), { dunkel: blattDunkel() }), .85).catch(() => { });
   try { await ABSpeicher.init(); } catch {}
-  try { await laden(); } catch (e) { haupt().innerHTML = `<div class="seite leer">Daten konnten nicht geladen werden.</div>`; return; }
+  try { await laden(); } catch (e) { datenDa(); haupt().innerHTML = `<div class="seite leer">Daten konnten nicht geladen werden.</div>`; return; }
+  datenDa();
   /* war beim Schließen der App die Tafelansicht (Klassenwerkzeuge) offen, geht es dort weiter */
   try { const offen = localStorage.getItem("gsp.kwOffen"); if (offen && /^#\/klasse\//.test(offen) && (!location.hash || location.hash === "#/" || location.hash === "#")) history.replaceState(null, "", offen); } catch { }
   route();
