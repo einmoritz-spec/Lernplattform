@@ -1994,3 +1994,14 @@ body.ab-dunkel .ab-rahmen .ab-zl .ab-zl-feld .ab-zl-in{background:var(--flaeche)
 .ab-bib-liste .ab-kat-inhalt>.ab-zw:first-child{margin-top:0;padding-top:2px;border-top:0}
 .ab-bib-liste .ab-zw[hidden]{display:none}
 .ab-symraster .ab-symweg{align-self:flex-start;margin-left:-2px}
+
+/* Aufgeklappter Baustein (Auswahl direkt in der Liste): Auswahl als kleine Chips, auch bei Suchtreffern (16. Dez. 2026) */
+.ab-bib-liste .ab-var.offen>.ab-var-zeile .ab-bib-name,.ab-bib-liste .ab-var.treffer>.ab-var-zeile .ab-bib-name{font-weight:700}
+.ab-bib-liste .ab-var.offen>.ab-var-liste,.ab-bib-liste .ab-var.treffer>.ab-var-liste{display:flex;flex-wrap:wrap;align-items:flex-start;gap:5px;margin:2px 0 10px 8px;padding:0!important;background:none;border-radius:0;border-left:0}
+.ab-bib-liste .ab-var-grp{display:flex;flex-wrap:wrap;gap:5px;width:100%}
+.ab-bib-liste .ab-var-grp[hidden],.ab-bib-liste .ab-var-el[hidden]{display:none}
+.ab-bib-liste .ab-var-zw{width:100%;margin:6px 0 0 2px}
+.ab-bib-liste .ab-var-grp:first-child>.ab-var-zw{margin-top:0}
+.ab-bib-liste .ab-var-el{width:auto!important;flex:none;padding:3px 9px!important;background:var(--karte);border:1px solid var(--linie);border-radius:7px;font-weight:500;line-height:1.3}
+.ab-bib-liste .ab-var-el::before{display:none}
+.ab-bib-liste .ab-var-el:hover{background:var(--karte);border-color:var(--akzent);color:var(--akzent)}
