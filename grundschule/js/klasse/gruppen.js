@@ -102,11 +102,63 @@
     if (k.aktuell && Date.now() - k.aktuell.zeit > 60e3 && !k.aktuell.gemerkt) { k.verlauf = [...(k.verlauf || []), k.aktuell.gruppen].slice(-5); k.aktuell.gemerkt = true; }
   }
   let taste = () => { };
+  let laeuft = false;
+  const warte = ms => new Promise(ok => setTimeout(ok, ms));
+  const flugWeg = () => { document.querySelectorAll(".kw-g-flug").forEach(x => x.remove()); laeuft = false; };
   function bilden() {
-    const k = klasse(); merkenFuerVerlauf(k);
+    if (laeuft || !el) return;
+    const k = klasse(); if (!k) return; merkenFuerVerlauf(k);
+    /* wo stehen die Namen jetzt (Liste oder alte Gruppen)? Von dort fliegen sie los */
+    const quellen = new Map($$(".kw-g-raster [data-id]", el).map(x => [x.dataset.id, { r: x.getBoundingClientRect(), fs: parseFloat(getComputedStyle(x).fontSize), text: x.firstChild?.textContent || x.textContent }]));
     const r = einteilen(anwesend(k), k, E());
     k.aktuell = { gruppen: r.gruppen, zeit: Date.now(), misch: E().misch };
-    warnungen = r.verletzt; speichern(); zeichne(true);
+    warnungen = r.verletzt; speichern();
+    if (!quellen.size || matchMedia("(prefers-reduced-motion: reduce)").matches || !document.body.animate) { zeichne(true); return; }
+    austeilen(quellen);
+  }
+  /* Animation: Namen lösen sich, wirbeln in der Mitte durcheinander und werden reihum wie Karten an die Gruppen ausgeteilt */
+  async function austeilen(quellen) {
+    laeuft = true; const mein = el;
+    const B = $(".kw-buehne", el).getBoundingClientRect(), mx = B.left + B.width / 2, my = B.top + B.height / 2;
+    const pf = Math.max(15, Math.min(30, B.width / 26)), streu = Math.min(B.width * .3, 260), streuY = Math.min(B.height * .26, 170);
+    const flug = new Map();
+    [...quellen].forEach(([id, q], i) => {
+      const d = document.createElement("div"); d.className = "kw-g-flug"; d.textContent = q.text;
+      Object.assign(d.style, { left: q.r.left + "px", top: q.r.top + "px", width: q.r.width + "px", height: q.r.height + "px", fontSize: q.fs + "px" });
+      document.body.append(d);
+      const w = q.text.length * pf * .6 + 26, h = pf * 1.2 + 12;
+      const ort = () => ({ left: mx - w / 2 + (Math.random() * 2 - 1) * streu + "px", top: my - h / 2 + (Math.random() * 2 - 1) * streuY + "px", width: w + "px", height: h + "px", fontSize: pf + "px", transform: `rotate(${(Math.random() * 44 - 22).toFixed(1)}deg)` });
+      const start = { left: d.style.left, top: d.style.top, width: d.style.width, height: d.style.height, fontSize: d.style.fontSize, transform: "rotate(0deg)" };
+      const ende = { ...ort(), left: mx - w / 2 + (Math.random() * 2 - 1) * streu * .35 + "px", top: my - h / 2 + (Math.random() * 2 - 1) * streuY * .35 + "px" };
+      d.animate([start, ort(), ort(), ende], { duration: 1150, delay: i * 14, easing: "cubic-bezier(.45,.05,.3,1)", fill: "both" });
+      flug.set(id, { d, ende });
+    });
+    $(".kw-g-raster", el).classList.add("mischt");
+    await warte(1150 + quellen.size * 14 + 120);
+    if (el !== mein || !el) { flugWeg(); return; }
+    zeichne(false);
+    const raster = $(".kw-g-raster", el); raster.classList.add("verteilt");
+    const k = klasse(), gruppen = $$(".kw-g-karte", raster).map(karte => $$("li[data-id]", karte));
+    const ziele = new Map(gruppen.flat().map(li => [li.dataset.id, { li, r: li.getBoundingClientRect(), fs: parseFloat(getComputedStyle(li).fontSize) }]));
+    $$(".kw-g-karte", raster).forEach((karte, gi) => karte.animate([{ opacity: 0, transform: "scale(.88)" }, { opacity: 1, transform: "none" }], { duration: 320, delay: gi * 45, easing: "cubic-bezier(.2,1.3,.4,1)", fill: "backwards" }));
+    /* reihum: erst jede Gruppe ihr erstes Kind, dann das zweite … */
+    const reihe = []; const maxL = Math.max(0, ...gruppen.map(g => g.length));
+    for (let j = 0; j < maxL; j++) gruppen.forEach(g => g[j] && reihe.push(g[j].dataset.id));
+    const takt = Math.min(95, 2400 / Math.max(1, reihe.length)), vor = 260 + gruppen.length * 45;
+    let offen = reihe.length;
+    const fertig = () => { if (--offen <= 0) { raster.classList.remove("verteilt"); flugWeg(); } };
+    reihe.forEach((id, i) => {
+      const z = ziele.get(id), f = flug.get(id);
+      const an = () => { z.li.classList.add("da"); z.li.closest(".kw-g-karte")?.animate([{ transform: "scale(1.025)" }, { transform: "none" }], { duration: 260, easing: "ease-out" }); f?.d.remove(); fertig(); };
+      if (!f) { setTimeout(an, vor + i * takt); return; }
+      flug.delete(id);
+      const a = f.d.animate([f.ende, { left: z.r.left + "px", top: z.r.top + "px", width: z.r.width + "px", height: z.r.height + "px", fontSize: z.fs + "px", transform: "rotate(0deg)" }],
+        { duration: 520, delay: vor + i * takt, easing: "cubic-bezier(.3,1.25,.45,1)", fill: "both" });
+      f.d.style.zIndex = 96 + i;
+      a.onfinish = an; a.oncancel = fertig;
+    });
+    flug.forEach(f => f.d.remove()); // wer nicht mehr dabei ist
+    if (!reihe.length) { raster.classList.remove("verteilt"); flugWeg(); }
   }
   function zeichne(neu) {
     const k = klasse();
@@ -124,7 +176,8 @@
         return `<div class="kw-g-karte" data-g="${gi}" style="--gf:${FARBEN[gi % FARBEN.length]};--gr:${FARB_RAND[gi % FARB_RAND.length]};--d:${gi * 60}ms">
           <div class="kw-g-kopf"><b>${esc(gruppenName(gi, e))}</b>${auge ? `<span class="kw-g-schnitt" data-tip="Durchschnitt">${k.aktuell?.misch === "aehnlich" ? sterne(m) + " · " : ""}Ø ${m.toFixed(1).replace(".", ",")}</span>` : ""}</div>
           <ul>${g.map(id => `<li data-id="${id}">${esc(name.get(id).name)}${auge ? `<i class="kw-niv n${niveau(name.get(id), e.spalte)}">${niveau(name.get(id), e.spalte)}</i>` : ""}</li>`).join("")}</ul></div>`;
-      }).join("") || `<button class="kw-g-start" id="kwGStart">${ic("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}<b>Gruppen bilden</b><small>${anwesend(k).length} Kinder da</small></button>`}</div>
+      }).join("") || `<div class="kw-g-pool"><div class="kw-z-stand">${da.size} Kinder<button class="kw-z-da" id="kwGDa" data-tip="Wer fehlt heute? (a)">${k.kinder.length - da.size ? `${k.kinder.length - da.size} fehlen` : "alle da"}</button></div>
+          <div class="kw-g-namen">${anwesend(k).map(c => `<span data-id="${c.id}">${esc(c.name)}</span>`).join("")}</div></div>`}</div>
       ${auge && spalten.length > 1 ? `<div class="kw-g-spalte">Niveau nach <div class="kw-seg klein" id="kwGSpalte">${spalten.map(s => `<button data-s="${s.id}" class="${e.spalte === s.id ? "an" : ""}">${esc(s.name)}</button>`).join("")}</div></div>` : ""}
       </div>
       <div class="kw-dock">
@@ -151,6 +204,13 @@
       const fs = Math.max(16, Math.min(64, (hoehe - 20) / (maxG * 1.72 + 1.9), (breite - 44) / (laengster * .6)));
       raster.style.setProperty("--fs", fs.toFixed(1) + "px");
     }
+    /* Namensliste vor dem Bilden: Schrift so groß, wie der Platz es hergibt */
+    const pool = $(".kw-g-namen", el);
+    if (pool) {
+      const b = $(".kw-buehne", el), l = anwesend(k), zeichen = l.reduce((a, c) => a + c.name.length * .6 + 2.2, 0) || 1;
+      pool.style.setProperty("--pf", Math.max(17, Math.min(58, Math.sqrt(b.clientWidth * Math.max(120, b.clientHeight - 60) * .42 / (zeichen * 2.1)))).toFixed(1) + "px");
+    }
+    $("#kwGDa", el)?.addEventListener("click", () => KL.anwesenheit());
     $("#kwGLos", el).onclick = bilden;
     $("#kwGStart", el)?.addEventListener("click", bilden);
     $("#kwGArt", el).onclick = ev => {
@@ -223,12 +283,12 @@
     name: "Gruppen", ic: "M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z",
     tasten: [["Leertaste", "Gruppen bilden"]],
     zeige(seite) {
-      el = seite; auge = false; warnungen = []; zeichne(); addEventListener("resize", neuLayout);
+      flugWeg(); el = seite; auge = false; warnungen = []; zeichne(); addEventListener("resize", neuLayout);
       document.removeEventListener("keydown", taste);
       taste = ev => { if (ev.key === " " && KL.tastenFuer("gruppen") && !ev.target.matches("input, textarea, select, [contenteditable]") && klasse()?.kinder.length) { ev.preventDefault(); bilden(); } };
       document.addEventListener("keydown", taste);
     },
-    weg() { const k = klasse(); if (k) { merkenFuerVerlauf(k); speichern(); } el = null; removeEventListener("resize", neuLayout); document.removeEventListener("keydown", taste); },
+    weg() { const k = klasse(); if (k) { merkenFuerVerlauf(k); speichern(); } el = null; flugWeg(); removeEventListener("resize", neuLayout); document.removeEventListener("keydown", taste); },
   });
   KL.einteilen = einteilen; // für Tests
 })();
