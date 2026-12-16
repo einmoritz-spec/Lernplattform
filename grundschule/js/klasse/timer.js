@@ -153,7 +153,7 @@
     /* Zeit um und ein Danach-Bild gewählt: groß als Karte, der Timer mit 0:00 klein daneben */
     const jetzt = T.fertig && T.modus === "ab" ? bildVon("danach") : null, jk = $(".kw-t-jetzt", el);
     el.querySelector(".kw-timer").classList.toggle("danach-gross", !!jetzt);
-    if (jetzt && jk.dataset.k !== E().danach) { jk.dataset.k = E().danach; jk.innerHTML = `<div class="kw-a-karte k-${jetzt[1]}">${jetzt[2]}<b>${jetzt[0]}</b></div>`; }
+    if (jetzt && jk.dataset.k !== E().danach) { jk.dataset.k = E().danach; jk.innerHTML = `<div class="kw-t-jetzt-bild">${jetzt[2]}</div><b>${jetzt[0]}</b>`; }
     if (!jetzt) { jk.innerHTML = ""; jk.dataset.k = ""; }
     const s = $("#kwTStart", el);
     s.innerHTML = T.fertig ? ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4") + "Neu"
@@ -165,7 +165,7 @@
     w.classList.toggle("stoppuhr", T.modus === "auf"); w.classList.toggle("laeuft", T.laeuft);
     w.style.setProperty("--tf", farbeHex());
     w.classList.toggle("form-balken", form() === "balken"); w.classList.toggle("form-eckig", form() === "eckig");
-    w.classList.toggle("ohne-ziffern", !E().ziffern);
+    w.classList.toggle("ohne-ziffern", !E().ziffern); w.classList.toggle("ist-fertig", T.fertig);
     const zn = zone(); w.classList.toggle("zone-gelb", zn === "gelb"); w.classList.toggle("zone-rot", zn === "rot");
   }
 
@@ -247,7 +247,6 @@
   function einstellungen(knopf) {
     KL.pop(knopf, `<div class="kw-pop-titel">Timer</div>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="ton" ${E().ton ? "checked" : ""}><span></span>Gong am Ende</label>
-      <label class="kw-pop-schalter"><input type="checkbox" data-k="ziffern" ${E().ziffern ? "checked" : ""}><span></span>Ziffern zeigen</label>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="warnen" ${E().warnen ? "checked" : ""}><span></span>Gegen Ende gelb, zum Schluss rot</label>
       ${aussehenHtml()}`, p => { p.classList.add("kw-tm-pop"); aussehenBinden(p); });
   }
@@ -266,6 +265,7 @@
     return `<div class="kw-pop-zeile"><span>Form</span><div class="kw-seg kw-tm-form">${FORMEN.map(([k, n, i]) => `<button data-form="${k}" class="${form() === k ? "an" : ""}">${ic(i)}${n}</button>`).join("")}</div></div>
       <div class="kw-pop-zeile"><span>Farbe</span><div class="kw-farbwahl">${Object.entries(FARBEN).map(([k, [n, f]]) => `<button data-f="${k}" class="${e.farbe === k ? "an" : ""}" style="--f:${f}" aria-label="${n}" data-tip="${n}"></button>`).join("")}<label class="kw-tm-eigen ${eigen ? "an" : ""}" style="${eigen ? `--f:${e.farbe}` : ""}" data-tip="Eigene Farbe"><input type="color" value="${eigen ? e.farbe : farbeHex()}" aria-label="Eigene Farbe"></label></div></div>
       <div class="kw-pop-zeile"><span>Bilder</span><div class="kw-seg kw-tm-slot">${slotKnopf("waehrend", "Währenddessen")}${slotKnopf("danach", "Danach")}</div><div class="kw-tm-danach">${bildwahlHtml()}</div></div>
+      <label class="kw-pop-schalter"><input type="checkbox" data-k="ziffern" ${e.ziffern ? "checked" : ""}><span></span>Zeit in Ziffern zeigen, solange sie läuft</label>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="rand" ${e.rand ? "checked" : ""}><span></span>Am Rand der Tafel ablaufen</label>`;
   }
   function aussehenBinden(p) {
