@@ -42,11 +42,22 @@ GUS plant **Unterrichtseinheiten**, nicht Einzelstunden (Tänzer u. a. 2020, S. 
 - Ist im Lehrplan-Werkzeug schon eingebaut; „S.“-Links fragen bisher jedes Mal nach der Datei, die dann nur in diesem Browser bleibt.
 - Neu: Kompetenzauswahl in der Einheit (Phase 2) und im Verlaufsplan (Lehrplanbezug) mit Perspektiven/DAH.
 
-## Offene Entscheidungen
+## Entscheidungen (16. Dez. 2026)
 
-1. Geschützte PDFs (Perspektivrahmen, Tänzer/Lauterbach): nur lokal im Browser (einmal je Gerät laden, z. B. als „Privates Bücherfach“ mit mehreren PDFs auf einmal) **oder** trotz Vermerk ins öffentliche Repo.
-2. Wörtliche Reflexionsfragen/Satzanfänge (Tänzer ca. 9 Kästen, Kahlert 8 Module): öffentlich in der App oder mit im privaten Bücherfach.
-3. Einheit nur SU/SG (GUS) oder Einheiten-Ebene auch für Mathe/Deutsch (ohne GUS-Fragen).
+1. Perspektivrahmen, Tänzer/Lauterbach und Kahlert-Auszug als komprimierte Lesefassung ins Repo (erledigt: `lehrplaene/pdf/pr-sachunterricht.pdf`, `literatur/sachunterricht/tlgus.pdf`, `literatur/sachunterricht/kahlert-reflexion.pdf`, IDs `tlgus`, `kahlert`).
+2. Reflexionskästen (Tänzer) und Satzanfänge (Kahlert) wörtlich und öffentlich in der App.
+3. Einheiten-Ebene vorerst nur Sachunterricht und Schulgarten; Mathe/Deutsch entscheidet er später.
+
+## Export (seine Vorgaben, 16. Dez. 2026)
+
+- **Übersichts-PDF** der ganzen Planung: schön gestaltet, nicht überladen.
+- **Verlaufsplan-Tabelle** einzeln als PDF und als Word, in Word perfekt bearbeitbar.
+- **Word-Datei für die ausformulierte Planung (Fließtext):**
+  - Deckblatt ganz schlicht, mittig zentriert: Titel und Thema, sein Name, Klasse, Datum (nur was eingetragen ist).
+  - Automatisches Inhaltsverzeichnis (echte Word-Überschriften, damit es sich aktualisiert).
+  - Je Planungsschritt eine Überschrift mit dem, was im Tool schon geplant ist – vollständig bearbeitbar, keine Designelemente.
+  - Times New Roman 12, Blocksatz, Zeilenabstand 1,5.
+  - Literaturverzeichnis fertig in APA: Literatur des Themenkomplexes + Lehrplan Thüringen + Perspektivrahmen (nicht Sachsen-Anhalt/Hessen).
 
 ## Handouts Waldexkursion (kommen in neuem Chat)
 
