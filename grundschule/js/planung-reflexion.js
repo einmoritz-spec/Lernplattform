@@ -27,12 +27,12 @@
     };
     const wert = k => r.werte[k];
     const zeile = (key, nr, it) => {
-      const art = it.art, aus = it.aus === "lernvoraussetzungen" && wert(key) == null && p.lernvoraussetzungen;
+      const art = it.art, aus = it.aus === "lernvoraussetzungen" && wert(key) == null && (window.LernVoraussetzungen?.kurz(p) || p.lernvoraussetzungen);
       const eingabe = art === "skala"
         ? `<span class="pl-seg pl-r-skala" data-w="${key}">${[5, 4, 3, 2, 1].map(n => `<button data-n="${n}" class="${wert(key) === n ? "an" : ""}">${n}</button>`).join("")}</span><span class="pl-r-pol">trifft voll zu … trifft nicht zu</span>`
         : art === "janein"
           ? `<span class="pl-seg pl-r-skala" data-w="${key}">${["ja", "nein"].map(n => `<button data-n="${n}" class="${wert(key) === n ? "an" : ""}">${n}</button>`).join("")}</span>`
-          : `<div contenteditable="plaintext-only" class="pl-frei" data-t="${key}" data-leer="…">${esc(aus ? p.lernvoraussetzungen : (wert(key) || ""))}</div>`;
+          : `<div contenteditable="plaintext-only" class="pl-frei" data-t="${key}" data-leer="…">${esc(aus ? aus : (wert(key) || ""))}</div>`;
       return `<div class="pl-r-z"><span class="nr">${nr}</span><div><div class="pl-r-l">${esc(label(it))}${it.zusatz ? ` <small>${esc(it.zusatz)}</small>` : ""}${aus ? ` <em class="pl-r-aus">aus der Planung</em>` : ""}</div>${eingabe}</div></div>`;
     };
     const zieleKasten = () => ziele.length ? `<div class="pl-r-ziele"><span>Lernziele der Stunde</span><ul>${ziele.map(z => `<li>${esc(z)}</li>`).join("")}</ul></div>` : "";
@@ -69,7 +69,7 @@
     if (!LIT || !p.reflexion) return "";
     const { esc } = L(), w = p.reflexion.werte || {};
     const teil = (titel, items, pre) => {
-      const z = items.map((it, i) => [it, w[`${pre}.${i + 1}`] ?? (it.aus === "lernvoraussetzungen" ? p.lernvoraussetzungen : "")]).filter(([, v]) => v !== "" && v != null);
+      const z = items.map((it, i) => [it, w[`${pre}.${i + 1}`] ?? (it.aus === "lernvoraussetzungen" ? (window.LernVoraussetzungen?.kurz(p) || p.lernvoraussetzungen) : "")]).filter(([, v]) => v !== "" && v != null);
       return z.length ? `<div class="pl-u-ref"><h3>${esc(titel)}</h3><dl class="pl-u-dl">${z.map(([it, v]) => `<dt>${esc(label(it))}</dt><dd>${esc(it.art === "skala" ? v + " von 5" : v)}</dd>`).join("")}</dl></div>` : "";
     };
     const inhalt = (p.reflexion.module || []).map(id => id === "kurz" ? teil("Kurzreflexion", LIT.kurz.items, "kurz") : (m => m ? teil(m.titel, m.items, m.id) : "")(LIT.kahlert.module.find(x => x.id === id))).join("");

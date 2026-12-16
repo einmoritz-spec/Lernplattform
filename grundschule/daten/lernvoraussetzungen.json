@@ -1,0 +1,64 @@
+{
+  "quelle": "Schomaker (2020): Bedingungen und Voraussetzungen von Schüler*innen. In Tänzer et al., Kap. 6; Lehrplan Thüringen 2026 (Leitfragen zur Lernausgangslage je Lernbereich)",
+  "lerngruppe": [
+    { "id": "zus", "name": "Zusammensetzung und Erfahrungshintergrund", "ph": "Alter, Herkunft, Lebenswelt, Vorerfahrungen …", "seite": "85", "tip": "Erfahrungshintergrund nach sozialer, kultureller, nationaler Identität (Altrichter & Hauser 2007)" },
+    { "id": "sprache", "name": "Sprache", "ph": "Deutsch als Zweitsprache, Sprachstand, Fachwortschatz …", "seite": "85", "tip": "Sprache als Dimension der Lernvoraussetzungen" },
+    { "id": "foerder", "name": "Förderbedarf und Unterstützung", "ph": "Förderschwerpunkte, Begleitung, Nachteilsausgleich …", "seite": "87", "tip": "Seitz 2008: Das Geflecht von Lernvoraussetzungen ist in der konkreten Lerngruppe weit komplexer" },
+    { "id": "arbeit", "name": "Arbeitshaltung und Lerntempo", "ph": "Durchhaltevermögen, Ausdauer, Arbeits- und Lerntempo …", "seite": "85", "tip": "Arbeitshaltungen, Arbeits- und Lerntempo, Ausdauer (Altrichter & Hauser 2007)" },
+    { "id": "methode", "name": "Arbeitstechniken und Lernstrategien", "ph": "Vertraute Arbeitstechniken, Umgang mit Lernmaterial …", "seite": "86", "tip": "Kognitive und metakognitive Lernstrategien (Kunter & Trautwein 2018)" },
+    { "id": "sozial", "name": "Sozialverhalten und Klassenklima", "ph": "Gesprächsregeln, Zusammenarbeit, vertraute Sozialformen …", "seite": "81", "tip": "Klassenkontext: leistungsfreundliches oder -feindliches Klima, personelle Zusammensetzung (Helmke 2017)" },
+    { "id": "motiv", "name": "Motivation und Interessen", "ph": "Interessen, Einstellung zum Fach, Fähigkeitsüberzeugungen …", "seite": "86", "tip": "Bereichsspezifisches Interesse und individuelle Fähigkeitsüberzeugungen" }
+  ],
+  "rahmen": [
+    { "id": "raum", "name": "Raum und Sitzordnung", "ph": "Klassenraum, Sitzordnung, Kreis, Schulgarten …" },
+    { "id": "ausstattung", "name": "Ausstattung", "ph": "Tafel, Beamer, Tablets, Lupen …" },
+    { "id": "alltag", "name": "Schulalltag", "ph": "Rituale, Pausen, Doppelstunden …" }
+  ],
+  "fragen": {
+    "seite": "88",
+    "nach": "Hesse & Latzko 2011, 99f.",
+    "liste": [
+      "Wie genau sind die Vorstellungen über das Vorwissen der einzelnen Schüler in einem Fach, wenn eine neue Stoffeinheit begonnen wird?",
+      "Ist der zuvor vermittelte Stoff auch bei der Mehrzahl der Kinder im Langzeitgedächtnis angekommen und kann somit zum Verstehen der neuen Lerninhalte herangezogen werden?",
+      "Welches sind die bevorzugten Lernstrategien von Schülern, wenn im Zuge des Lernen Lernens neue Strategien angeboten und vermittelt werden sollen, um das Lernen der Schüler zu optimieren?",
+      "Wie ist die Lern- und Leistungsmotivation der Schüler, wenn deren Lernmotivation befördert werden soll bzw. wird registriert, was die Lernmotivation behindert?"
+    ],
+    "zugang": "Zugangsmöglichkeiten zum Thema, Interessen, individuelle Ressourcen und Vorerfahrungen (vgl. Rank & Scholz 2017)"
+  },
+  "einschaetzung": [
+    ["hoch", "ausgeprägt", "In der Klasse überwiegend ausgeprägt"],
+    ["gemischt", "unterschiedlich", "In der Klasse unterschiedlich ausgeprägt"],
+    ["gering", "gering", "In der Klasse bislang wenig ausgeprägt"]
+  ],
+  "stand": [
+    ["sicher", "sicher", "Darauf kann ich aufbauen"],
+    ["unsicher", "unsicher", "Bei einem Teil der Kinder noch unsicher"],
+    ["neu", "neu", "Wird in der Stunde erst angebahnt"]
+  ],
+  "vorstellung": [
+    ["erwartet", "erwartet", "Rechne ich in der Klasse"],
+    ["beobachtet", "beobachtet", "Habe ich in der Klasse schon gesehen oder gehört"]
+  ],
+  "vorstellungHinweis": { "seite": "89", "t": "Phasen einplanen, in denen die Kinder ihre Vorstellungen äußern: erklärungswürdige Phänomene, Konzeptdialoge, Aufgaben zum Ordnen und Sortieren" },
+  "erheben": {
+    "seite": "88",
+    "liste": [
+      { "id": "gespraech", "name": "Unterrichtsgespräch", "tip": "Anlass: Gegenstand, Bild, Skulptur, Dilemmageschichte, kontroverse These" },
+      { "id": "befragung", "name": "Schriftliche Befragung" },
+      { "id": "zeichnung", "name": "Zeichnung mit Erläuterung", "tip": "Zeichnungen, die von Kindern erläutert werden" },
+      { "id": "ereignis", "name": "Situatives Ereignis" },
+      { "id": "handlung", "name": "Konkrete Handlung" },
+      { "id": "rollenspiel", "name": "Rollenspiel" },
+      { "id": "gegenstand", "name": "Fragen zu einem Gegenstand" },
+      { "id": "beobachtung", "name": "Beobachtung", "tip": "Beobachtungen in unterschiedlichen Situationen" }
+    ]
+  },
+  "ich": { "seite": "95", "ph": "Eigene Erfahrungen mit dem Thema, Stärken, Unsicherheiten …" },
+  "sozialform": {
+    "Partnerarbeit": "mit einem Partner zusammenarbeiten",
+    "Gruppenarbeit": "in Gruppen zusammenarbeiten",
+    "Stationen": "selbstständig an Stationen arbeiten",
+    "Sitzkreis": "Gesprächsregeln im Sitzkreis einhalten",
+    "Unterrichtsgespräch": "Gesprächsregeln im Unterrichtsgespräch einhalten"
+  }
+}

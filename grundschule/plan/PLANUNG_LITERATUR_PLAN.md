@@ -77,3 +77,10 @@ hne, hwb, hmy, hns, hwa, hbp in `daten/literatur.json` haben „S.“-Links, abe
 - Code: `js/planung-ziele.js` (ZielWerkstatt). Stundenziel + Teilziele in der Stunde, Lernziele der Einheit (GUS Phase 2).
 - Prüfung ist heuristisch: Lernerperspektive, Inhalt, beobachtbares Verhalten, Lernergebnis; Bedingung/Maßstab optional.
 - Teilziele werden im Verlauf je Phase zugeordnet (TZ-Knöpfe); Entwurf Kap. 4 mit Einordnung, Basis/Erweitert und Lehrplanbeleg.
+
+## Lernvoraussetzungen-Werkstatt (Dez. 2026)
+- Daten: `daten/lernvoraussetzungen.json` (Schomaker in Tänzer et al. 2020, Kap. 6: Faktoren S. 81–87, Fragen nach Hesse & Latzko und Erhebungsformen S. 88, Vorstellungen S. 89; Lehrperson Kap. 7 S. 95).
+- Leitfragen zur Lernausgangslage kommen direkt aus `daten/lehrplaene.json` (Thüringen 2026, Knoten „Lernausgangslage …“ des Lernbereichs der TH-Bezüge des Themas).
+- Typische Fehler/Vorstellungen aus dem Abschnitt „Typische Fehler“ des Themas, mit Beleg.
+- Code: `js/planung-lv.js` (LernVoraussetzungen). Lerngruppen global in `gsp.lerngruppen`, Rest in `p.lv`.
+- Ausgaben: Kapitel 1 des Entwurfs (Lerngruppe, Lernausgangslage, Vorwissen, Vorstellungen, Erhebung, Rahmenbedingungen, Lehrvoraussetzungen), Übersichts-PDF, Erhebungsbogen (A4 quer, ohne Namen), Kahlert A5.
