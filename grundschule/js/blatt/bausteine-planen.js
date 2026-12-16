@@ -200,6 +200,16 @@ AB.planWoche = {
   hat(d, n) { const z = plus(montagVon(d), 7 * n); return !!d.plaene?.[isoVon(z)]; },
   zielText(d, n) { return wocheAb(plus(montagVon(d), 7 * n)); },
 };
+/* für wen ist der Plan? Klasse (3a), Variante (ganze Klasse, differenziert, ein Kind) – nur zum Ordnen und Drucken, nicht auf dem Blatt */
+AB.planGruppe = b => {
+  const kl = String(b?.fuerKl || "").trim(), art = b?.fuerArt || "", zus = String(b?.fuerZus || "").trim();
+  const extra = art === "diff" ? "differenziert" + (zus ? " · " + zus : "") : art === "kind" ? zus || "ein Kind" : "";
+  const text = kl ? kl + (extra ? ` (${extra})` : "") : extra ? extra[0].toUpperCase() + extra.slice(1) : "";
+  return { kl, art, zus, text, sort: [kl || "~", { "": 0, diff: 1, kind: 2 }[art] ?? 3, zus].join("|") };
+};
+AB.planGruppeDoc = d => { const b = (d?.bs || []).find(x => x.typ === "wochenplan" && (x.fuerKl || x.fuerArt)); return b ? AB.planGruppe(b) : null; };
+/* alle bisher benutzten Klassen (für die Schnellauswahl) */
+AB.planKlassen = () => [...new Set((window.ABSpeicher?.liste?.() || []).flatMap(d => (d.bs || []).filter(x => x.typ === "wochenplan").map(x => String(x.fuerKl || "").trim())).filter(Boolean))].sort((a, b) => a.localeCompare(b, "de", { numeric: true }));
 /* zuletzt bearbeiteter Wochenplan aus allen gespeicherten Blättern (Vorlage für einen neuen Plan) */
 function letzterPlan() {
   try {
@@ -235,7 +245,7 @@ baustein("wochenplan", {
     // kein Beispiel zum Löschen: der zuletzt bearbeitete Plan gibt Spalten und Einstellungen vor – keine Aufgaben (Moritz: „Aufgaben übernehmen ist doof“)
     const letzt = letzterPlan(); if (!letzt) return grund;
     const v = JSON.parse(JSON.stringify(letzt));
-    ["id", "plaene", "mo", "woche", "fest", "ref", "iv", "tx", "bf", "br", "pos", "sk", "typ"].forEach(k => delete v[k]);
+    ["id", "plaene", "mo", "woche", "fest", "ref", "iv", "tx", "bf", "br", "pos", "sk", "typ", "fuerArt", "fuerZus"].forEach(k => delete v[k]);
     return { ...grund, ...v, zeilen: "", mo: grund.mo, woche: grund.woche, leer: Math.max(5, +v.leer || 0) };
   },
   f: [{ t: "zeilen", k: "zeilen", l: "Aufgaben", n: WP, neu: "Aufgabe", leerZeile: wpLeer(), vollbild: true, sp: [
@@ -246,6 +256,10 @@ baustein("wochenplan", {
       { i: 4, art: "soz", l: "Sozialform", mehr: true, spalte: "sozial" },
       { i: 5, art: "zahl", l: "Minuten", mehr: true, spalte: "zeit" }] },
     { t: "text", k: "woche", l: "Woche", platzhalter: "z. B. KW 51 · 14.–18.12.", wenn: d => d.kopf !== false },
+    { t: "text", k: "fuerKl", l: "Für Klasse (steht nicht auf dem Blatt)", platzhalter: "z. B. 3a" },
+    { t: "wahl", k: "fuerArt", l: "Für", o: [["", "Alle"], ["diff", "Differenziert"], ["kind", "Ein Kind"]], std: "" },
+    { t: "text", k: "fuerZus", l: "Stufe", platzhalter: "z. B. leicht (frei lassen geht auch)", wenn: d => d.fuerArt === "diff" },
+    { t: "text", k: "fuerZus", l: "Name des Kindes", platzhalter: "Vorname", wenn: d => d.fuerArt === "kind" },
     { t: "eigen", k: "wpKnoepfe", l: "", html: () => `<div class="ab-zl-knoepfe"><button class="knopf" data-a="naechsteWoche">Nächste Woche</button><button class="knopf" data-a="aufgabenLeeren" data-tip="Fächer und Pflicht/Wahl bleiben stehen">Aufgaben leeren</button></div>` },
     { t: "zahl", k: "leer", l: "Leere Zeilen", min: 0, max: 10, step: 1 },
     { t: "wahl", k: "abhaken", l: "Abhaken", o: [["erledigt", "erledigt"], ["tage", "Mo – Fr"]] },

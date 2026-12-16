@@ -209,7 +209,25 @@ def test_wochenplaene_drucken_aus_allen_blaettern(pg):
         pop.locator('[data-w="pdf"]').click()
     seiten = [" ".join(p.extract_text().split()) for p in PdfReader(dl.value.path()).pages]
     assert len(seiten) == 5
-    assert "Nächste Woche" in seiten[2] and "Silben klatschen" in seiten[3] and "Schriftlich addieren" in seiten[4]
+    erste, zweite = " ".join(seiten[:2]), " ".join(seiten[2:])          # erst alle Pläne dieser Woche, dann die der nächsten
+    assert "Steckbrief" in erste and "Zahlen bis 20" in erste
+    assert all(x in zweite for x in ["Nächste Woche", "Silben klatschen", "Schriftlich addieren"])
+
+
+def test_fuer_wen_und_kopie_fuer_andere_gruppe(pg):
+    blatt(pg, zeilen=ZEILEN)
+    pg.evaluate("ABSpeicher.aktuell().name = 'Wochenplan'")
+    planer(pg)
+    pg.locator("#pvFuer").click(); pg.locator('.pv-fuerpop input[data-fu="kl"]').type("3a"); pg.keyboard.press("Escape")
+    assert pg.evaluate("ABSpeicher.aktuell().bs[0].fuerKl") == "3a"
+    pg.locator("#pvFuer").click(); pg.locator('[data-fu-w="neu"]').click(); pg.wait_for_timeout(200)
+    pg.locator('[data-fu="zus"]').type("leicht"); pg.locator('[data-fu="auf"]').uncheck()
+    pg.locator('[data-fu-w="kopie"]').click(); pg.wait_for_timeout(2500)
+    d = pg.evaluate("(() => { const d = ABSpeicher.aktuell(); return { name: d.name, g: AB.planGruppe(d.bs[0]).text, z: AB.pipeZeilen(d.bs[0].zeilen, 6).map(t => t.slice(0, 4)) }; })()")
+    assert d["name"] == "Wochenplan – 3a (differenziert · leicht)" and d["g"] == "3a (differenziert · leicht)"
+    assert [t[0] for t in d["z"]] == ["Mathematik", "Deutsch", "Sachunterricht"] and not any(t[1] for t in d["z"])
+    assert pg.locator(".pv").count() == 1                                  # die Kopie ist gleich im Planer offen
+    assert pg.evaluate("ABSpeicher.liste().find(x => x.name === 'Wochenplan').bs[0].fuerKl") == "3a"
 
 
 def test_laufzettel_stationskarten_schreiben_zurueck(pg):

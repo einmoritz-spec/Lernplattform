@@ -8,6 +8,7 @@
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const P = {
+  person: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5c.9-3.6 4-5.5 7.5-5.5s6.6 1.9 7.5 5.5",
   zurueck: "M15 6l-6 6 6 6", links: "M14 7l-5 5 5 5", rechts: "M10 7l5 5-5 5",
   undo: "M9 14L4 9l5-5M4 9h10.5a5.5 5.5 0 0 1 0 11H11", redo: "M15 14l5-5-5-5M20 9H9.5a5.5 5.5 0 0 0 0 11H13",
   verlauf: "M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2", speicher: "M7 4h10a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3zM8 9h8M8 13h8M8 17h5",
@@ -84,6 +85,7 @@ function kopfHtml(b) {
   const name = wp(b) ? "Wochenplan" : "Stationen", unter = wp(b) ? "" : `<small>Laufzettel + ${rows(b).length} Karten</small>`;
   return `<div class="pv-kopf" id="pvKopf"><button class="pv-zurueck" data-pv="zu">${ic("zurueck")}Blatt</button>
     <span class="pv-titel"><span class="pv-ic">${ic(wp(b) ? "wplan" : "karten", 17)}</span>${name}${unter}</span>
+    ${wp(b) ? (g => `<button class="pv-fuer${g.text ? "" : " leer"}" data-pv="fuer" id="pvFuer" data-tip="Für wen ist der Plan?">${ic("person", 14)}${fuerText(g)}</button>`)(AB.planGruppe(b)) : ""}
     <div class="pv-sp"></div>${wp(b) ? wocheHtml(b) : ""}<div class="pv-sp"></div>
     ${wp(b) ? "" : `<div class="pv-seg" data-pv-ansicht><button data-v="liste" class="${W.ansicht !== "karten" ? "an" : ""}">${ic("liste", 15)}Laufzettel</button><button data-v="karten" class="${W.ansicht === "karten" ? "an" : ""}">${ic("karten", 15)}Karten</button></div>`}
     <button class="pv-vtog" data-pv="vorschau" data-tip="Vorschau">${ic("blatt")}</button>
@@ -282,6 +284,7 @@ function klick(e) {
   }
   if (a === "spaltenPop") return spaltenPop(nah("[data-pv]"));
   if (a === "drucken") return druckPop(nah("[data-pv]"));
+  if (a === "fuer") return fuerPop(nah("[data-pv]"));
   if (a === "vorschau") { W.vorschauAn = !W.vorschauAn; return bauen(); }
   if (a === "speicher") { W.speicher = !W.speicher; return bauen(); }
   if (a === "leer-" || a === "leer+") { W.ctx.merken(); b.leer = Math.max(0, Math.min(10, (+b.leer || 0) + (a === "leer+" ? 1 : -1))); return geaendert(true); }
@@ -417,6 +420,53 @@ function druckPop(knopf) {
   });
 }
 
+/* Knopf-Text: Klasse fett, Variante daneben (auf dem Handy nur die Klasse) */
+const fuerText = g => !g.text ? "<span>Für wen?</span>" : `<span><b>${esc(g.kl || g.text)}</b>${g.kl && g.text !== g.kl ? `<i> ${esc(g.text.slice(g.kl.length).trim())}</i>` : ""}</span>`;
+/* ---------- Für wen? Klasse und Variante; Kopie für eine andere Gruppe ---------- */
+function fuerPop(knopf, kopie) {
+  $(".pv-pop")?.remove();
+  const b = B(), g0 = AB.planGruppe(b), st = { kl: g0.kl, art: g0.art, zus: g0.zus, auf: true };
+  if (kopie) { st.art = g0.art === "" ? "diff" : g0.art; st.zus = ""; }
+  const pop = document.createElement("div"); pop.className = "pv-pop pv-wpop pv-fuerpop" + (kopie ? " kopie" : "");
+  document.body.appendChild(pop);
+  const zeige = (fokus) => {
+    const kls = [...new Set([...AB.planKlassen(), ...(st.kl ? [st.kl] : [])])].sort((x, y) => x.localeCompare(y, "de", { numeric: true }));
+    const gleich = st.kl === g0.kl;
+    pop.innerHTML = `<span class="pv-lbl">${kopie ? "Kopie für …" : "Für wen ist der Plan?"}</span>
+      <div class="pv-fu-reihe"><span>Klasse</span><div class="pv-fu-kl">${kls.map(k => `<button data-kl="${esc(k)}" class="${k === st.kl ? "an" : ""}">${esc(k)}</button>`).join("")}<input data-fu="kl" placeholder="${kls.length ? "andere" : "z. B. 3a"}" value="${kls.includes(st.kl) ? "" : esc(st.kl)}" size="5"></div></div>
+      <div class="pv-fu-reihe"><span>Für</span><div class="pv-seg pv-fu-art">${[["", "Ganze Klasse"], ["diff", "Differenziert"], ["kind", "Ein Kind"]].map(([v, n]) => `<button data-art="${v}" class="${st.art === v ? "an" : ""}">${n}</button>`).join("")}</div></div>
+      ${st.art ? `<div class="pv-fu-reihe"><span>${st.art === "kind" ? "Name" : "Stufe"}</span><input data-fu="zus" placeholder="${st.art === "kind" ? "Vorname" : "z. B. leicht – oder frei lassen"}" value="${esc(st.zus)}"></div>` : ""}
+      ${kopie ? `<label class="pv-wk"><input type="checkbox" data-fu="auf" ${(st.auf ?? gleich) ? "checked" : ""}><span><b>Aufgaben übernehmen</b><small>sonst nur die Fächer</small></span></label>
+        <div class="pv-wk-knoepfe"><button class="pv-knopf" data-fu-w="zurueck">Abbrechen</button><button class="pv-fertig" data-fu-w="kopie" ${st.kl || st.art ? "" : "disabled"}>Kopie anlegen</button></div>`
+      : `<button class="pv-fu-kopie" data-fu-w="neu">${ic("plus", 14)} Kopie für andere Gruppe …</button>`}`;
+    const r = knopf.getBoundingClientRect();
+    pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.left)) + "px";
+    pop.style.top = Math.max(8, Math.min(r.bottom + 6, innerHeight - pop.offsetHeight - 8)) + "px";
+    if (fokus) { const el = $(`[data-fu="${fokus}"]`, pop); el?.focus(); el?.setSelectionRange?.(el.value.length, el.value.length); }
+  };
+  const speichern = () => {
+    if (kopie) return;
+    W.ctx.merken(true); b.fuerKl = st.kl; b.fuerArt = st.art; b.fuerZus = st.art ? st.zus : "";
+    if (!b.fuerKl) delete b.fuerKl; if (!b.fuerArt) delete b.fuerArt; if (!b.fuerZus) delete b.fuerZus;
+    W.ctx.geaendert(false);
+    const k = $("#pvFuer", W.wurzel); if (k) { const g = AB.planGruppe(b); k.classList.toggle("leer", !g.text); k.innerHTML = ic("person", 14) + fuerText(g); }
+  };
+  zeige();
+  const zuP = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
+  const aussen = e => { if (!pop.contains(e.target)) zuP(); };
+  const taste = e => { if (e.key === "Escape" || (e.key === "Enter" && !kopie)) { e.preventDefault(); e.stopPropagation(); zuP(); } };
+  pop.oninput = e => { const f = e.target.dataset.fu; if (f === "kl") { st.kl = e.target.value.trim(); $$("[data-kl]", pop).forEach(x => x.classList.remove("an")); } if (f === "zus") st.zus = e.target.value; if (f === "auf") st.auf = e.target.checked; speichern(); if (kopie && f !== "auf") { const k = $('[data-fu-w="kopie"]', pop); if (k) k.disabled = !(st.kl || st.art); } };
+  pop.onclick = e => {
+    const kl = e.target.closest("[data-kl]"); if (kl) { st.kl = kl.dataset.kl === st.kl && !kopie ? "" : kl.dataset.kl; speichern(); return zeige(); }
+    const art = e.target.closest("[data-art]"); if (art) { st.art = art.dataset.art; if (!st.art) st.zus = ""; speichern(); return zeige(st.art ? "zus" : null); }
+    const w = e.target.closest("[data-fu-w]")?.dataset.fuW; if (!w) return;
+    if (w === "neu") { zuP(); return fuerPop(knopf, true); }
+    if (w === "zurueck") { zuP(); return fuerPop(knopf); }
+    if (w === "kopie") { zuP(); const ctx = W.ctx, id = W.id; zu(); ctx.kopieFuer?.(id, { fuerKl: st.kl, fuerArt: st.art, fuerZus: st.art ? st.zus.trim() : "" }, st.auf !== false); }
+  };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
+}
+
 /* ---------- Wochenpläne drucken: laufende und kommende Wochen, aus allen Blättern mit Wochenplan ---------- */
 const hatInhalt = z => AB.pipeZeilen(z, 6).some(t => t.slice(0, AB.PLAN_ID).some(v => String(v || "").trim()));
 const wocheHeute = () => { const h = new Date(); h.setHours(12); const t = h.getDay(); h.setDate(h.getDate() + (t === 6 ? 2 : t === 0 ? 1 : 1 - t)); return AB.planWoche.iso(h); };
@@ -431,9 +481,10 @@ function wochenQuellen() {
       if (k >= ab && hatInhalt(x.zeilen)) wochen.add(k);
       for (const [k2, p] of Object.entries(x.plaene || {})) if (k2 >= ab && hatInhalt(p.zeilen)) wochen.add(k2);
     }
-    if (wochen.size) quellen.push({ d, wochen, dieses: d === d0 });
+    if (wochen.size) quellen.push({ d, wochen, dieses: d === d0, g: AB.planGruppeDoc(d) });
   }
-  quellen.sort((a, b) => b.dieses - a.dieses || (+a.d.s?.klasse || 9) - (+b.d.s?.klasse || 9) || String(a.d.name || "").localeCompare(String(b.d.name || ""), "de"));
+  const nameVon = q => String(q.d.name || q.d.s?.titel || "");
+  quellen.sort((a, b) => !!b.g?.text - !!a.g?.text || (a.g?.sort || "").localeCompare(b.g?.sort || "", "de", { numeric: true }) || (+a.d.s?.klasse || 9) - (+b.d.s?.klasse || 9) || nameVon(a).localeCompare(nameVon(b), "de"));
   const alle = [...new Set(quellen.flatMap(q => [...q.wochen]))].sort();
   return { ab, quellen, wochen: alle, anzahl: quellen.reduce((n, q) => n + q.wochen.size, 0) };
 }
@@ -453,7 +504,7 @@ function wochenDruckPop(knopf) {
       <div class="pv-wd-wochen">${Q.wochen.map(k => `<button data-wk="${k}" class="${wahlW.has(k) ? "an" : ""}"><b>${wText(k)}</b><small>${esc(daten(k))}</small></button>`).join("")}</div>
       <span class="pv-lbl">Pläne${sel.filter(x => x.n).length > 1 ? `<button class="pv-wd-alle" data-alle>${an.length === sel.filter(x => x.n).length ? "keine" : "alle"}</button>` : ""}</span>
       <div class="pv-wd-plaene">${sel.map(({ q, n }) => `<label class="pv-wk${n ? "" : " aus"}"><input type="checkbox" data-q="${q.d.id}" ${n && !aus.has(q.d.id) ? "checked" : ""} ${n ? "" : "disabled"}>
-        <span><b>${esc(q.d.name || q.d.s?.titel || "Arbeitsblatt")}</b><small>${[q.dieses ? "dieses Blatt" : "", q.d.s?.klasse ? "Klasse " + q.d.s.klasse : "", n ? (wahlW.size > 1 ? `${n} ${n === 1 ? "Woche" : "Wochen"}` : "") : "keine Liste für diese Woche"].filter(Boolean).map(esc).join(" · ")}</small></span></label>`).join("")}</div>
+        <span><b>${esc(q.g?.text || q.d.name || q.d.s?.titel || "Arbeitsblatt")}</b><small>${[q.g?.text && !String(q.d.name || "").includes(q.g.text) ? q.d.name || q.d.s?.titel || "" : "", q.dieses ? "dieses Blatt" : "", !q.g?.kl && q.d.s?.klasse ? "Klasse " + q.d.s.klasse : "", n ? (wahlW.size > 1 ? `${n} ${n === 1 ? "Woche" : "Wochen"}` : "") : "keine Liste für diese Woche"].filter(Boolean).map(esc).join(" · ")}</small></span></label>`).join("")}</div>
       <div class="pv-wk-knoepfe"><button class="pv-knopf" data-w="pdf" ${zahl ? "" : "disabled"}>${ic("pdf", 15)}PDF</button><button class="pv-fertig" data-w="drucken" ${zahl ? "" : "disabled"}>${ic("drucker", 15)} Drucken${zahl > 1 ? ` (${zahl})` : ""}</button></div>`;
     const r = knopf.getBoundingClientRect();
     pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.right - pop.offsetWidth)) + "px";
