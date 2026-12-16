@@ -2236,3 +2236,4 @@ button.pv-kz.eigen:hover{background:var(--flaeche);color:var(--akzent)}
 .pv-sp-it{cursor:grab}
 .pv-nur-schmal{display:none!important}
 .pv.schmal .pv-nur-schmal{display:inline-flex!important}
+.pv-wpop{width:300px}.pv-wpop button b{white-space:nowrap}

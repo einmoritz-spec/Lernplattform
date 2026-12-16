@@ -223,11 +223,11 @@ baustein("wochenplan", {
     const heute = new Date(), mo = montag(heute.getDay() === 6 || heute.getDay() === 0 ? plus(heute, 2) : heute);
     const grund = { anw: "Bearbeite die Aufgaben. Hake ab, was du geschafft hast.", kopf: true, mo: isoVon(mo), woche: wocheAb(mo), zeilen: "",
       material: true, kontrolle: true, gefuehl: false, legende: true, eltern: false, leer: 5, fachFarbe: true, abhaken: "erledigt" };
-    // kein Beispiel zum Löschen: der zuletzt bearbeitete Plan ist die Vorlage (Spalten, Einstellungen, Aufgaben), sonst ein leerer Plan
+    // kein Beispiel zum Löschen: der zuletzt bearbeitete Plan gibt Spalten und Einstellungen vor – keine Aufgaben (Moritz: „Aufgaben übernehmen ist doof“)
     const letzt = letzterPlan(); if (!letzt) return grund;
     const v = JSON.parse(JSON.stringify(letzt));
     ["id", "plaene", "mo", "woche", "fest", "ref", "iv", "tx", "bf", "br", "pos", "sk", "typ"].forEach(k => delete v[k]);
-    return { ...grund, ...v, mo: grund.mo, woche: grund.woche, leer: v.leer ?? 2 };
+    return { ...grund, ...v, zeilen: "", mo: grund.mo, woche: grund.woche, leer: Math.max(5, +v.leer || 0) };
   },
   f: [{ t: "zeilen", k: "zeilen", l: "Aufgaben", n: WP, neu: "Aufgabe", leerZeile: wpLeer(), vollbild: true, sp: [
       { i: 0, art: "vor", l: "Fach", vor: "fach", w: 108, ton: true },
@@ -245,7 +245,10 @@ baustein("wochenplan", {
     { t: "an", k: "kontrolle", l: "Spalte „geprüft“ (Lehrkraft)" }, { t: "an", k: "gefuehl", l: "Smileys zur Selbsteinschätzung" },
     { t: "an", k: "legende", l: "Legende Pflicht/Wahl" }, { t: "an", k: "eltern", l: "Unterschrift der Eltern" }],
   aktion: {
-    naechsteWoche(d) { AB.planWoche.wechsel(d, 1); if (d.kopf === false) d.kopf = true; },
+    naechsteWoche(d) {   // neue (leere) Woche: nur die Fächer bleiben stehen
+      const neu = !AB.planWoche.hat(d, 1); AB.planWoche.wechsel(d, 1); if (d.kopf === false) d.kopf = true;
+      if (neu) d.zeilen = zeilenText(zeilenVon(d.zeilen, nVon(d, WP)).map(t => t.map((v, i) => i === 0 ? v : i === 3 ? "P" : "")));
+    },
     aufgabenLeeren(d) { d.zeilen = zeilenText(zeilenVon(d.zeilen, nVon(d, WP)).map(t => [t[0], "", "", t[3] || "P", t[4], "", ...t.slice(6).map(() => "")])); },
   },
   render(d, c) {
