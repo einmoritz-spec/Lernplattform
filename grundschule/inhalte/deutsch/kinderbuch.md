@@ -5,7 +5,8 @@ klassen: 1, 2, 3, 4
 kurz: Kinderbücher auswählen, lesen, besprechen und vorstellen – literarisches Gespräch und Lesetagebuch.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, lsa-d34-medien, he-d-lese-erwartung, he-d-rezipieren, th26-d-mediennutzen, th26-d-praesentieren, th10-d-6, kmk-d-tm1, kmk-d-tm2, kmk-d-tm5
 bild: deutsch/kinderbuch.svg
-schlagworte: Kinderbuch, Ganzschrift, Klassenlektüre, Lesetagebuch, literarisches Gespräch, Figuren, Autor, Klappentext, Bücherei, Antolin
+buch: thi 217–228
+schlagworte: Bilderbuch, Bild-Text-Beziehung, Sachbilderbuch, Kinderbuch, Ganzschrift, Klassenlektüre, Lesetagebuch, literarisches Gespräch, Figuren, Autor, Klappentext, Bücherei, Antolin
 ---
 ## Sachinfo
 Die gemeinsame Lektüre eines Kinderbuchs (**Ganzschrift**) oder das Lesen selbst gewählter Bücher ist Kern literarischen Lernens. Ziel ist **Lesefreude** und der Aufbau einer eigenen **Lesebiografie**.
@@ -20,6 +21,16 @@ Kinder lernen, **Bücher zu wählen, zu verstehen und darüber zu sprechen**:
 - im **literarischen Gespräch** offene Fragen gemeinsam besprechen
 
 Dabei wächst auch der Wortschatz. Kinderliteratur umfasst **Bilderbücher, Erstlesebücher, Kinderromane, Sachbücher, Comics, Lyrik, Hörbücher**.
+
+### Das Bilderbuch [[thi 217, 222–226]]
+„Grundsätzlich lässt sich das Bilderbuch im Unterschied zum erzählenden Kinderbuch durch seine besondere Wechselbeziehung von Bild und Text charakterisieren.“ „In der Regel bestimmt der (meist kurze) Text die Handlung, während das (meist seitenfüllende) Bild Stimmungen setzt, Figuren charakterisiert, Handlungsräume konkretisiert und die Handlung vertieft oder erweitert.“ Neben dem Comic (und der Graphic Novel) ist das Bilderbuch das einzige literarische Medium, in dem die Bildwahrnehmung neben dem Lesen eine zentrale Rolle spielt. Heute ist es ein vielschichtiges, offenes Bild-Text-Medium mit vielen Bezügen zu Comic, Film, Fotografie und Theater – im Zentrum des Marktes stehen aber weiter traditionelle Bild- und Text-Konzepte.
+
+- **Arten:** **erzählendes Bilderbuch** (Fragen, Themen und Probleme der kindlichen Lebenswelt in fiktionaler Form; fantastisch oder realistisch, darunter **Problembilderbücher** zu Krieg, Tod, Armut, Sexualität) und **Sachbilderbuch** (veranschaulicht vor allem Themen aus Natur, Technik und Umwelt); dazu **textlose Bilderbücher** und **Spielbilderbücher** (Malbücher, Verwandlungs-, Bewegungs- und Pop-up-Bücher zum Aufklappen, Drehen, Ziehen). Die Grenzen sind unscharf.
+- **Bilder erzählen:** Der Text entfaltet den Ablauf der Erzählung, die Bilder zeigen einzelne Momente und Szenen – Bilder können aber auch selbst erzählen. **Monoszenisch** heißt: ein einzelnes Bild erzählt; **pluriszenisch**: ein Bild erzählt in mehreren Szenen.
+- **Bild und Text** können **parallel** erzählen (keine bloße Doppelung, sondern gegenseitige Erweiterung, z. B. *Wo die wilden Kerle wohnen*), wie ein **geflochtener Zopf** abwechselnd das Erzählen übernehmen (*Ein Buch für Bruno*) oder **kontrapunktisch** gegeneinander erzählen – die eigentliche Botschaft entsteht im Zusammenprall (*Als Mama noch ein braves Mädchen war*: der Text behauptet, die Bilder zeigen das Gegenteil). Neben dem chronologischen Erzählen gibt es Zeitsprünge, Rückblenden und Erinnerungsbilder.
+
+### Bilderbücher im Unterricht [[thi 227–228]]
+„Bilderbücher sind die ersten Bücher, zu denen Kinder eine intensive Beziehung entwickeln und durch die sie zur Literatur hingeführt werden“ (Spinner 1992, zit. nach Thiele). In der Grundschule sind sie Brücke zwischen vorschulischer literarischer Erfahrung und Leseunterricht – und eine „Grundschule der Künste“ (Mattenklott 2002, zit. nach Thiele): Bilder und Texte in Ruhe wahrnehmen, neugierig und kritisch betrachten, eigene Zugänge finden. Praktisch verbunden mit Malen und Zeichnen sowie mit **szenischem Spiel, Rollen-, Figuren- und Schattenspiel**. Stand 2013: Eine gesicherte Rezeptionsforschung zum Bilderbuch gibt es noch nicht.
 
 ### Buchwissen
 Titel, Autor/Autorin, Illustrator/Illustratorin, Verlag, **Klappentext**, Inhaltsverzeichnis, Kapitel, Umschlag. Kinder lernen, wie Bücher aufgebaut sind und wie man **Bücher findet** (Bibliothek, Signatur).
@@ -65,6 +76,8 @@ Stell dir vor, du wärst die **Hauptfigur**: Was würdest du tun?
 - **Büchertauschbörse:** Kinder tauschen Bücher.
 - **Klassenbibliothek:** Selbst eine Bibliothek aufbauen und verwalten.
 - **Figuren-Steckbrief:** Figuren beschreiben, Gedanken und Gefühle notieren.
+- **Bild und Text vergleichen:** Bei einem Bilderbuch erst nur die Bilder, dann nur den Text betrachten – was erzählt das Bild, was der Text? Erzählen sie dasselbe oder etwas anderes? [[thi 224–226]]
+- **Bilderbuch spielen:** Szenen als Standbild, Rollen-, Figuren- oder Schattenspiel umsetzen ([Szenisches Spiel](#/thema/deutsch/szenisches-spiel)). [[thi 228]]
 
 ## Spiele und Methoden
 - **Buchstabenjagd in der Bücherei:** Bücher nach Buchstaben finden.
@@ -85,6 +98,8 @@ Stell dir vor, du wärst die **Hauptfigur**: Was würdest du tun?
 - Klappentext: kurzer Text auf dem Buchrücken
 - Lesetagebuch: Heft mit Notizen zum Buch
 - Illustrator: Person, die Bilder zeichnet
+- Bilderbuch: Buch, in dem Bilder und Text zusammen erzählen
+- Sachbilderbuch: Bilderbuch, das Wissen zeigt, z. B. über Tiere oder Technik
 - Bibliothek: Sammlung von Büchern
 
 ## Bücher und Medien

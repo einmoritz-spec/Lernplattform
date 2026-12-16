@@ -49,6 +49,7 @@ Im **Register** hinten im Buch findest du schnell, auf welcher Seite etwas steht
 - ★★★ Prüfe: Woher stammt die Information auf einer Internetseite? => Impressum, Autor, Datum
 
 ## Unterrichtsideen
+- **Anleitungen und Rezepte lesen (Kl. 3, silbiert):** Rezept „Gesunder Karotten-Apfel-Salat“ [[mat rsl:1]], Faltanleitung „Eine Katze falten“ mit Textabschnitten zu den Bildern [[mat rsl:2]], Zaubertrick „Die verzauberten Münzen“ [[mat rsl:4]]; dazu Fragen wie „Welche Art von Text ist das? – eine Anleitung, eine Anzeige, ein Rezept“. [[rsl 18–21, 28–29]]
 - **Expertenkarten:** Gruppen lesen Sachtexte und informieren sich gegenseitig. Kinder werden Experten für ein Thema und stellen eine Karte her.
 - **Klassenlexikon zu einem Sachunterrichtsthema:** Jedes Kind schreibt einen Eintrag.
 - **Sachtext-Rallye in der Bücherei:** Fragen beantworten mit Sachbüchern.

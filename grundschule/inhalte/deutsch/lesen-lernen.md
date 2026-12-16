@@ -77,6 +77,7 @@ Lies das Wort dann noch einmal **ganz** – verstehst du es?
 - **Leseraupe:** Wörter lesen und aufkleben.
 - **Wortbahnhof:** Wörter auf Zugkarten lesen.
 - **Blitzlesen:** Wortkarten kurz zeigen, Kinder lesen.
+- **Blitzlesen mit Zeit (Kl. 3):** Wörterliste Zeile für Zeile von links nach rechts lesen – „Wie viele Wörter schaffst du in 1 min 30 s?“, drei Runden eintragen [[mat flh:1]]; Sätze mit einem überzähligen Wort möglichst schnell streichen („Wie viele Sätze schaffst du in 3 Minuten?“) [[mat flh:2]] – die 20 Sätze gibt es auch als Arbeitsblatt-Baustein unter Lesen lernen. [[flh 39, 63]]
 - **Leserennen:** Wer liest die meisten Wörter richtig?
 - **Lesedetektive:** Im Raum versteckte Wörter lesen.
 
