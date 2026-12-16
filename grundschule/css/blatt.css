@@ -2203,3 +2203,6 @@ body.ab-dunkel .pv-seite>svg image{filter:brightness(.66) contrast(1.282) hue-ro
 .pv-platz small{font:600 12px Nunito;color:var(--grau)}
 @media (max-width:520px){.pv-titel{font-size:0;gap:0}.pv-titel small{display:none}.pv-kopf{gap:4px;padding:0 8px 0 4px}}
 body.ab-dunkel .pv-vor,body.ab-dunkel .pv-haupt.karten{background:#1d1f22}
+.ab-bib-liste .umbenennt,.ab-bib .umbenennt{visibility:hidden}
+.ab-bib .ab-fach>.ab-kat-kopf>.ab-fach-name{display:inline}
+.ab-bib .ab-fach>.ab-kat-kopf>span.ab-fach-name{display:inline!important;font:inherit!important;color:inherit!important;margin:0!important;letter-spacing:inherit;text-transform:inherit;opacity:1;background:none;padding:0}
