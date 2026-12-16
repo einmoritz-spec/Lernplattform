@@ -47,6 +47,7 @@ def verweise(t):
         b = LIT.get(m.group(1))
         if not b: return m.group(0)
         return f'<a class="kl-s" href="#" data-buch="{b["id"]}|{m.group(2)}" data-tip="{html.escape(b["kurz"])}, S. {m.group(2)} öffnen">S. {m.group(2)}</a>'
+    t = re.sub(r"\[([^\]\[]+)\]\((#/[^)\s]+)\)", r'<a href="\2">\1</a>', t)  # interne Links [Text](#/…)
     t = re.sub(r"\[\[mat ([a-z0-9]+:[0-9.]+)\]\]", mat, t)
     return re.sub(r"\[\[([a-z0-9]+) ([0-9–-]+)\]\]", lit, t)
 
