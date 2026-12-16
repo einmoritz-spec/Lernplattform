@@ -1054,3 +1054,12 @@ h4 .quelle[data-tip]::after{left:0;transform:none}
 .sp-inhalt p,.sp-inhalt ul,.sp-inhalt ol,.sp-inhalt .merke{break-inside:avoid-column;margin-top:0}
 @media (max-width:640px){.sp-detail .sp-kopf{grid-template-columns:1fr}}
 @media (max-width:560px){.spiel-raster{grid-template-columns:repeat(2,1fr);gap:10px}.spiel .sp-text{padding:8px 10px 10px}.spiel .sp-text b{font-size:14px}.spiel .sp-text small{display:none}.spiel .sp-chip:not(.sp-dauer){display:none}}
+
+/* „An die Tafel“ über jedem Bild (js/tafelbild.js): kleiner runder Knopf oben rechts, Beschriftung klappt beim Überfahren auf */
+.tafelbild-knopf{position:fixed;z-index:400;display:flex;align-items:center;gap:0;height:32px;min-width:32px;padding:0 7px;border:0;border-radius:16px;background:rgba(255,255,255,.94);color:var(--tinte);box-shadow:0 2px 10px rgba(30,38,51,.18),0 0 0 1px rgba(30,38,51,.06);cursor:pointer;font:700 12.5px Nunito,sans-serif;opacity:0;pointer-events:none;transform:scale(.85);transition:opacity .15s,transform .15s,gap .15s}
+.tafelbild-knopf.da{opacity:1;pointer-events:auto;transform:none}
+.tafelbild-knopf svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tafelbild-knopf span{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .2s}
+.tafelbild-knopf:hover,.tafelbild-knopf.fest{gap:6px;color:var(--akzent)}
+.tafelbild-knopf:hover span,.tafelbild-knopf.fest span{max-width:110px}
+html.gs-dunkel .tafelbild-knopf{background:rgba(40,44,52,.94);color:#eee}

@@ -3,7 +3,8 @@
 Stand 16. Dez. 2026 (abends): gebaut sind Arbeitsblatt (`js/klasse/blatt.js`: Aufgabe, ganze Seite mit Heranzoomen, Lösungen per Tipp und →/←,
 mehrfach in der Anordnung, „An die Tafel“ im Editor), Thema (`js/klasse/thema.js`: Folien aus `tafel.js`, „Ins Tafeltool legen“ in der Tafelansicht),
 Aktivierung (`js/klasse/aktiv.js`, Klassenleben), Stift (`js/klasse/stift.js`, Striche je Klasse gespeichert), Tafelbilder (im Anordnungs-Menü)
-und das Prüfskript `tools/test/tafelkarten.py`. Die alten Vollbilder sind abgelöst: „An die Tafel“ (Themenseite, Taste t) und „Tafel“
+Bild (`js/klasse/bild.js`; jedes Bild der App per Knopf „An die Tafel“ beim Überfahren bzw. langem Drücken, `js/tafelbild.js`;
+Zuletzt-Liste, Bildbrowser, eigene Bilder in IndexedDB) und das Prüfskript `tools/test/tafelkarten.py`. Die alten Vollbilder sind abgelöst: „An die Tafel“ (Themenseite, Taste t) und „Tafel“
 (Klassenleben) öffnen das Tafeltool, Esc führt zurück. `tafel.js` liefert nur noch die Folien, `kl-tafel.js` zeichnet nur noch im Tafeltool.
 
 Ursprünglicher Auftrag: Auftrag von Moritz:
