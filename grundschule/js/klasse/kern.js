@@ -161,6 +161,41 @@
     const b = new Blob([vonB64u(t.slice(1))]);
     return JSON.parse(await (t[0] === "z" ? new Response(b.stream().pipeThrough(new DecompressionStream("deflate-raw"))) : new Response(b)).text());
   }
+  /* Links mit Namen sind immer verschlüsselt (AES-GCM, Schlüssel aus dem Passwort per PBKDF2) –
+     im Link steht dann nur Zufallssalat, auch der Klassenname ist nicht lesbar. Kennzeichen „v“. */
+  const kannKrypto = () => !!(window.crypto?.subtle);
+  const RUNDEN = 250000;
+  async function schluessel(pw, salz) {
+    const roh = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
+    return crypto.subtle.deriveKey({ name: "PBKDF2", salt: salz, iterations: RUNDEN, hash: "SHA-256" }, roh, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+  }
+  async function verschluesseln(obj, pw) {
+    const klar = new TextEncoder().encode(await packen(obj));
+    const salz = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+    const geheim = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, await schluessel(pw, salz), klar));
+    const alles = new Uint8Array(28 + geheim.length); alles.set(salz); alles.set(iv, 16); alles.set(geheim, 28);
+    return "v" + b64u(alles);
+  }
+  async function entschluesseln(text, pw) {
+    const alles = vonB64u(text.slice(1));
+    const klar = await crypto.subtle.decrypt({ name: "AES-GCM", iv: alles.slice(16, 28) }, await schluessel(pw, alles.slice(0, 16)), alles.slice(28));
+    return entpacken(new TextDecoder().decode(klar));
+  }
+  /* Empfang eines verschlüsselten Links: Passwort eintippen */
+  function passwortFragen(text) {
+    const o = ov(`<div class="kw-ov-kopf"><b>Passwort</b><button class="kw-ov-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button></div>
+      <div class="kw-pw"><input type="password" id="kwPw" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Passwort der geteilten Klasse">
+        <button class="kw-knopf haupt" data-ok>${ic("M5 12l5 5 9-10")}Öffnen</button></div><div class="kw-pw-fehler" hidden>Das Passwort stimmt nicht.</div>`, "kw-teilen kw-pwf");
+    const ein = $("#kwPw", o), ok = async () => {
+      if (!ein.value) return;
+      $("[data-ok]", o).disabled = true;
+      try { const p = await entschluesseln(text, ein.value); ovZu(true); einbauen(p); }
+      catch { $("[data-ok]", o).disabled = false; $(".kw-pw-fehler", o).hidden = false; ein.select(); }
+    };
+    $("[data-ok]", o).onclick = ok; $(".kw-ov-zu", o).onclick = () => ovZu(true);
+    ein.onkeydown = e => { if (e.key === "Enter") ok(); if (e.key === "Escape") { e.stopPropagation(); ovZu(true); } };
+    setTimeout(() => ein.focus(), 50);
+  }
   function paketVon(k, art) {
     const a = k.ablauf || {}, t = a.tage?.[heute()];
     const p = { v: 1, name: k.name, einst: k.einst || {}, ablauf: { raster: a.raster, vorlagen: a.vorlagen || {}, tage: t ? { [heute()]: t } : {}, v2: true } };
@@ -169,8 +204,12 @@
   }
   /* übernommen wird immer als neue Klasse – vorhandene werden nie überschrieben */
   async function uebernehmen(text) {
+    if (text[0] === "v") { if (kannKrypto()) passwortFragen(text); else hinweis("Hier nicht möglich", TEILEN); return; }
+    try { einbauen(await entpacken(text)); } catch { hinweis("Link unvollständig", TEILEN); }
+  }
+  function einbauen(p) {
     try {
-      const p = await entpacken(text); if (!p || typeof p !== "object") throw 0;
+      if (!p || typeof p !== "object") throw 0;
       const k = neueKlasse(String(p.name || "Geteilte Klasse").slice(0, 40));
       if (D.klassen.some(x => x.name === k.name)) k.name += " (geteilt)";
       if (p.einst && typeof p.einst === "object") k.einst = p.einst;
@@ -205,23 +244,37 @@
           <div class="kw-te-wahl">
             <button data-a="tool"><b>Nur das Tafeltool</b><small>leer</small></button>
             ${k ? `<button data-a="einr"><b>Mit Einrichtung</b><small>Einstellungen, Tagesplan, Anordnung · ohne Namen</small></button>
-            <button data-a="klasse"><b>Mit ${/^klasse\b/i.test(k.name) ? "" : "Klasse "}${esc(k.name)}</b><small>alles, auch die ${k.kinder.length} Namen</small></button>` : ""}
+            ${kannKrypto() ? `<button data-a="klasse"><b>Mit ${/^klasse\b/i.test(k.name) ? "" : "Klasse "}${esc(k.name)}</b><small>alles, auch die ${k.kinder.length} Namen · verschlüsselt</small></button>` : ""}` : ""}
           </div>
+          <div class="kw-pw" data-pwzeile hidden><input type="password" id="kwTePw" autocomplete="new-password" autocapitalize="off" spellcheck="false" placeholder="Passwort festlegen (mind. 6 Zeichen)">
+            <button class="kw-rund" data-auge data-tip="Passwort zeigen">${ic(AUGE)}</button></div>
           <label class="kw-pop-schalter"><input type="checkbox" checked data-nur><span></span>Öffnet nur das Tafeltool, ohne Portal</label>
           <div class="kw-te-knoepfe"><button class="kw-knopf haupt" data-kopieren>${ic("M9 9h10v11H9zM5 15V4h10")}Link kopieren</button>
             ${kannSenden ? `<button class="kw-knopf" data-senden>${ic(TEILEN)}Senden</button>` : ""}</div>
         </div>
         <div class="kw-te-qr"></div>
       </div>`, "kw-teilen");
+    const bereit = an => { $$("[data-kopieren], [data-senden]", o).forEach(b => b.disabled = !an); if (!an) { url = ""; $(".kw-te-qr", o).innerHTML = ""; } };
     async function neu() {
       const meins = ++lauf;
       $$("[data-a]", o).forEach(b => b.classList.toggle("an", b.dataset.a === art));
-      const u = location.origin + location.pathname + (nur ? "?tafel" : "") + "#/klasse/" + (aktivW || "timer") + (art !== "tool" && k ? "?k=" + await packen(paketVon(k, art)) : "");
+      $("[data-pwzeile]", o).hidden = art !== "klasse";
+      const pw = $("#kwTePw", o).value;
+      if (art === "klasse" && pw.length < 6) { bereit(false); return; } // ohne Passwort gibt es keinen Link mit Namen
+      bereit(false);
+      const daten = art === "tool" || !k ? "" : "?k=" + (art === "klasse" ? await verschluesseln(paketVon(k, art), pw) : await packen(paketVon(k, art)));
+      const u = location.origin + location.pathname + (nur ? "?tafel" : "") + "#/klasse/" + (aktivW || "timer") + daten;
       await qrLib(); if (meins !== lauf) return;
-      url = u; $(".kw-te-qr", o).innerHTML = typeof qrcode === "function" ? qrSvg(u) : "";
+      url = u; $$("[data-kopieren], [data-senden]", o).forEach(b => b.disabled = false);
+      $(".kw-te-qr", o).innerHTML = typeof qrcode === "function" ? qrSvg(u) : "";
     }
+    let pwT = 0;
+    $("#kwTePw", o).oninput = () => { clearTimeout(pwT); bereit(false); ++lauf; pwT = setTimeout(neu, 400); };
+    $("#kwTePw", o).onkeydown = e => { if (e.key === "Escape") { e.stopPropagation(); ovZu(); } };
     o.onclick = async e => {
-      const a = e.target.closest("[data-a]"); if (a) { art = a.dataset.a; neu(); return; }
+      const a = e.target.closest("[data-a]"); if (a) { art = a.dataset.a; neu(); if (art === "klasse") $("#kwTePw", o).focus(); return; }
+      if (e.target.closest("[data-auge]")) { const i = $("#kwTePw", o); i.type = i.type === "password" ? "text" : "password"; return; }
+      if (!url && e.target.closest("[data-kopieren], [data-senden]")) return;
       if (e.target.closest(".kw-ov-zu")) { ovZu(); return; }
       if (e.target.closest("[data-kopieren]")) { try { await navigator.clipboard.writeText(url); ovZu(); hinweis("Link kopiert", TEILEN); } catch { prompt("Link:", url); } }
       if (e.target.closest("[data-senden]")) { try { await navigator.share({ title: "Tafeltool", url }); ovZu(); } catch { } }
