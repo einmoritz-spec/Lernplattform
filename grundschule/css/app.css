@@ -1147,18 +1147,46 @@ html.gs-dunkel #rundgang.overlay{background:#15171c}
 .ew-tw.an{background:color-mix(in srgb,var(--akzent) 10%,transparent);border-color:color-mix(in srgb,var(--akzent) 40%,transparent);color:var(--akzent)}
 .ew-tw:disabled{cursor:default}
 
-/* Unterrichtsideen: Mauerwerk statt ungleich langer Karten nebeneinander */
-.ideen-bloecke{display:flex;flex-direction:column;gap:22px}
-.ideen-mauer{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));grid-auto-rows:2px;column-gap:12px;align-items:start}
-.ideen-mauer.versuch-karten{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
-.ideen-gruppe>h4{margin:0 0 10px;font-size:17px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px}
-.ideen-gruppe>h4 .quelle{font-weight:500}
-.ideen-gruppe>p{margin:-4px 0 10px;font-size:15px;color:var(--grau)}
-.ideen-gruppe>.mat-blatt{margin-top:2px}
-.idee{background:var(--karte);border-radius:12px;box-shadow:var(--schatten);padding:11px 15px 12px;font-size:14.5px;line-height:1.55;border-left:3px solid color-mix(in srgb,var(--akzent) 55%,transparent)}
-.idee-t{display:block;font-size:15px;margin-bottom:3px;line-height:1.35}
-.idee .idee-t strong{font-weight:inherit}
-.idee em{color:color-mix(in srgb,var(--tinte) 82%,transparent)}
-.idee .ohnebeleg{margin-left:4px}
-.idee.beleg-hl{box-shadow:0 0 0 2px color-mix(in srgb,var(--akzent) 40%,transparent),var(--schatten)}
-@media (max-width:700px){.ideen-mauer,.ideen-mauer.versuch-karten{grid-template-columns:1fr}}
+/* Unterrichtsideen: kompakte Zeilen (Titel + Anriss, aufklappbar), Gruppen-Chips, übrige Karten als Mauerwerk */
+.ideen-bloecke{display:flex;flex-direction:column;gap:30px}
+.ideen-mauer{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));grid-auto-rows:2px;column-gap:12px;align-items:start}
+.ideen-chips{display:flex;gap:6px;flex-wrap:wrap;margin:-8px 0 -10px}
+.ideen-chips button{font:inherit;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;background:var(--flaeche);color:var(--grau);cursor:pointer;transition:background .15s,color .15s}
+.ideen-chips button:hover{color:var(--tinte)}
+.ideen-chips button.an{background:var(--akzent-hell);color:var(--akzent)}
+.ideen-chips small{font-size:inherit;font-weight:600;opacity:.6;margin-left:5px}
+.ideen-gh{display:flex;align-items:baseline;gap:4px 8px;margin:0 0 6px;font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grau)}
+.ideen-gh .quelle{text-transform:none;letter-spacing:0;font-weight:500}
+.ideen-gh::after{content:"";flex:1;height:1px;background:var(--linie);align-self:center;margin-left:6px}
+.ideen-gruppe>p{margin:4px 0 8px;font-size:15px;color:var(--grau)}
+.ideen-gruppe>.mat-blatt{margin-top:12px}
+.ideen-zeilen{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));column-gap:28px;align-items:start}
+.iz{display:flex;align-items:baseline;gap:10px;min-width:0;padding:11px 4px;border-bottom:1px solid var(--linie);cursor:pointer;outline:none;border-radius:0;transition:background .15s}
+.iz:hover,.iz:focus-visible{background:color-mix(in srgb,var(--flaeche) 70%,transparent)}
+.iz-t{font-size:15px;white-space:nowrap;flex:none;max-width:60%;overflow:hidden;text-overflow:ellipsis}
+.iz-text{flex:1;min-width:0;font-size:14px;color:var(--grau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.iz-text em,.iz-text strong{color:inherit}
+.iz-pfeil{width:14px;height:14px;flex:none;align-self:center;fill:none;stroke:var(--hell);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.iz .ohnebeleg{flex:none;align-self:center;margin:0}
+.iz.offen{display:block;position:relative;background:var(--karte);border:0;border-radius:12px;box-shadow:var(--schatten);padding:12px 40px 14px 16px;margin:6px 0;cursor:default}
+.iz.offen .iz-t{display:block;max-width:none;white-space:normal;cursor:pointer}
+.iz.offen .iz-text{display:block;white-space:normal;color:var(--tinte);font-size:15px;line-height:1.6;margin-top:4px}
+.iz.offen .iz-text strong{color:var(--tinte)}
+.iz.offen .ohnebeleg{display:inline-block;margin-top:6px}
+.iz.offen .iz-pfeil{position:absolute;top:16px;right:16px;transform:rotate(90deg);cursor:pointer}
+.iz.beleg-hl{box-shadow:none;background:color-mix(in srgb,var(--akzent) 13%,transparent)}
+.iz.offen.beleg-hl{box-shadow:0 0 0 2px color-mix(in srgb,var(--akzent) 40%,transparent),var(--schatten)}
+@media (max-width:700px){.ideen-mauer{grid-template-columns:1fr}.iz-t{max-width:none}.iz-text{display:none}.iz.offen .iz-text{display:block}}
+.ideen-gruppe .mat-blatt{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:12.5px;font-weight:700;color:var(--akzent);background:var(--akzent-hell);border:0;border-radius:999px;padding:5px 12px;cursor:pointer}
+.ideen-gruppe .mat-blatt svg{width:14px;height:14px}
+.iz-karte h4.iz-t{margin:0;font-size:15px}
+.iz-q{display:none}.iz-voll{display:none}
+.iz.offen .iz-q{display:inline;margin-left:8px;font-weight:500}
+.iz.offen.iz-karte .iz-text{display:none}
+.iz.offen .iz-voll{display:block;margin-top:6px;font-size:15px;line-height:1.6}
+.iz-voll p{margin:0 0 8px}.iz-voll ul,.iz-voll ol{margin:0 0 8px;padding-left:20px}
+.iz-voll .mat-blatt{margin:4px 0 2px}
+.iz-karte>.ohnebeleg{align-self:center}
+.iz.offen{grid-column:1/-1}
+.iz.offen .iz-text,.iz.offen .iz-voll{max-width:900px}
+.iz.ohne-t .iz-t{display:none}.iz.ohne-t .iz-text{color:var(--tinte)}
