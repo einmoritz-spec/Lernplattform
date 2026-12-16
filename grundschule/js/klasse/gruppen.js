@@ -115,28 +115,41 @@
     const spalten = k.spalten || [{ id: "allg", name: "Allgemein" }];
     const regelText = r => `${esc(name.get(r.a)?.name)} ${r.typ === "nein" ? "nicht mit" : "mit"} ${esc(name.get(r.b)?.name)}`;
     const n = gruppen.length, maxG = Math.max(1, ...gruppen.map(g => g.length));
-    el.innerHTML = `<div class="kw-gruppen">
-      <div class="kw-g-leiste">
-        <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
-        <div class="kw-seg" id="kwGMisch">${MISCH.map(([m, t]) => `<button data-m="${m}" class="${e.misch === m ? "an" : ""}" ${m === "helfer" && !(e.art === "groesse" && e.groesse === 2) ? "hidden" : ""}>${t}</button>`).join("")}</div>
-        <button class="kw-knopf haupt gross" id="kwGLos">${ic("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}Gruppen bilden</button>
-        <span class="kw-g-platz"></span>
-        <button class="kw-rund ${auge ? "an" : ""}" id="kwGAuge" data-tip="${auge ? "Niveaus verbergen" : "Niveaus zeigen (nur Lehrkraft)"}">${auge ? ic('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>') : ic('<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.2 6.3C3.6 8 2 12 2 12s3.5 7 10 7a9.6 9.6 0 0 0 4.4-1M9.9 9.9a3 3 0 0 0 4.2 4.2"/>')}</button>
-        <button class="kw-rund" id="kwGTeams" data-tip="Feste Teams">${ic("M6 3h12v18l-6-4-6 4z")}</button>
-        <button class="kw-rund" id="kwGMehr" data-tip="Einstellungen">${ic('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>')}</button>
-      </div>
+    el.innerHTML = `<div class="kw-werk kw-gruppen">
+      <div class="kw-buehne">
       ${warnungen.length ? `<div class="kw-g-warn">${ic("M12 3l10 18H2zM12 10v5M12 18v.1")}Nicht einzuhalten: ${warnungen.map(regelText).join(" · ")}</div>` : ""}
-      <div class="kw-g-raster ${neu ? "neu" : ""}" style="--n:${n};--max:${maxG}">${gruppen.map((g, gi) => {
+      <div class="kw-g-raster ${neu ? "neu" : ""} ${n ? "" : "leer"}" style="--n:${n};--max:${maxG}">${gruppen.map((g, gi) => {
         const l = g.map(id => niveau(name.get(id), e.spalte)), m = l.reduce((a, b) => a + b, 0) / l.length;
         return `<div class="kw-g-karte" data-g="${gi}" style="--gf:${FARBEN[gi % FARBEN.length]};--gr:${FARB_RAND[gi % FARB_RAND.length]};--d:${gi * 60}ms">
           <div class="kw-g-kopf"><b>${esc(gruppenName(gi, e))}</b>${auge ? `<span class="kw-g-schnitt" data-tip="Durchschnitt">${k.aktuell?.misch === "aehnlich" ? sterne(m) + " · " : ""}Ø ${m.toFixed(1).replace(".", ",")}</span>` : ""}</div>
           <ul>${g.map(id => `<li data-id="${id}">${esc(name.get(id).name)}${auge ? `<i class="kw-niv n${niveau(name.get(id), e.spalte)}">${niveau(name.get(id), e.spalte)}</i>` : ""}</li>`).join("")}</ul></div>`;
       }).join("") || `<button class="kw-g-start" id="kwGStart">${ic("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}<b>Gruppen bilden</b><small>${anwesend(k).length} Kinder da</small></button>`}</div>
       ${auge && spalten.length > 1 ? `<div class="kw-g-spalte">Niveau nach <div class="kw-seg klein" id="kwGSpalte">${spalten.map(s => `<button data-s="${s.id}" class="${e.spalte === s.id ? "an" : ""}">${esc(s.name)}</button>`).join("")}</div></div>` : ""}
+      </div>
+      <div class="kw-dock">
+        <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
+        <div class="kw-seg" id="kwGMisch">${MISCH.map(([m, t]) => `<button data-m="${m}" class="${e.misch === m ? "an" : ""}" ${m === "helfer" && !(e.art === "groesse" && e.groesse === 2) ? "hidden" : ""}>${t}</button>`).join("")}</div>
+        <button class="kw-knopf haupt gross" id="kwGLos">${ic("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}${n ? "Neu bilden" : "Gruppen bilden"}</button>
+        <div class="kw-dock-gruppe">
+          <button class="kw-rund ${auge ? "an" : ""}" id="kwGAuge" data-tip="${auge ? "Niveaus ausblenden" : "Niveaus zeigen (nur für die Lehrkraft)"}">${ic(auge ? KL.AUGE : KL.AUGE_ZU)}</button>
+          <button class="kw-rund" id="kwGTeams" data-tip="Feste Teams">${ic("M6 3h12v18l-6-4-6 4z")}</button>
+          <button class="kw-rund leise" id="kwGMehr" data-tip="Einstellungen">${ic(KL.ICON_EINST)}</button>
+        </div>
+      </div>
     </div>`;
     /* Gruppen gleichmäßig auf Reihen verteilen (nie eine einzelne Gruppe allein in der letzten Reihe) */
     const raster = $(".kw-g-raster", el);
-    if (n) { const maxS = Math.max(1, Math.floor(raster.clientWidth / (innerWidth < 600 ? 150 : 210))), reihen = Math.ceil(n / Math.min(n, maxS)); raster.style.gridTemplateColumns = `repeat(${Math.ceil(n / reihen)}, minmax(0, 1fr))`; }
+    if (n) {
+      const maxS = Math.max(1, Math.floor(raster.clientWidth / (innerWidth < 600 ? 150 : 210))), reihen = Math.ceil(n / Math.min(n, maxS)), spalten = Math.ceil(n / reihen);
+      raster.style.gridTemplateColumns = `repeat(${spalten}, minmax(0, 1fr))`;
+      /* Schriftgröße so wählen, dass die Gruppen die Bühne gut füllen (Höhe und längster Name) */
+      const buehne = $(".kw-buehne", el), andere = [...buehne.children].filter(x => x !== raster).reduce((a, x) => a + x.offsetHeight + 12, 0);
+      const luecke = parseFloat(getComputedStyle(raster).rowGap) || 16;
+      const hoehe = (buehne.clientHeight - andere - luecke * (reihen - 1)) / reihen, breite = (raster.clientWidth - luecke * (spalten - 1)) / spalten;
+      const laengster = Math.max(4, ...gruppen.flat().map(id => (name.get(id)?.name || "").length + (auge ? 2.5 : 0)));
+      const fs = Math.max(16, Math.min(64, (hoehe - 20) / (maxG * 1.72 + 1.9), (breite - 44) / (laengster * .6)));
+      raster.style.setProperty("--fs", fs.toFixed(1) + "px");
+    }
     $("#kwGLos", el).onclick = bilden;
     $("#kwGStart", el)?.addEventListener("click", bilden);
     $("#kwGArt", el).onclick = ev => {
@@ -203,10 +216,12 @@
     });
   }
 
+  let layoutT = 0;
+  const neuLayout = () => { clearTimeout(layoutT); layoutT = setTimeout(() => { if (el && !zieh && !document.querySelector(".kw-pop")) zeichne(); }, 180); };
   KL.werkzeug("gruppen", {
-    name: "Gruppen",
-    zeige(seite) { el = seite; auge = false; warnungen = []; zeichne(); },
-    weg() { const k = klasse(); if (k) { merkenFuerVerlauf(k); speichern(); } el = null; },
+    name: "Gruppen", ic: "M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z",
+    zeige(seite) { el = seite; auge = false; warnungen = []; zeichne(); addEventListener("resize", neuLayout); },
+    weg() { const k = klasse(); if (k) { merkenFuerVerlauf(k); speichern(); } el = null; removeEventListener("resize", neuLayout); },
   });
   KL.einteilen = einteilen; // für Tests
 })();

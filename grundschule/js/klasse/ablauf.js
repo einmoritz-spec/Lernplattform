@@ -36,6 +36,15 @@
   let el, uhrT, bearbeiten = false;
 
   const tagNr = () => new Date().getDay();
+  /* Analoguhr: Stunden- und Minutenzeiger, feiner Sekundenzeiger */
+  function analog(d) {
+    const h = d.getHours() % 12, m = d.getMinutes(), s = d.getSeconds();
+    const zeiger = (grad, l, kl) => `<line x1="50" y1="50" x2="${(50 + l * Math.sin(grad * Math.PI / 180)).toFixed(1)}" y2="${(50 - l * Math.cos(grad * Math.PI / 180)).toFixed(1)}" class="${kl}"/>`;
+    let striche = ""; for (let i = 0; i < 60; i++) { const g = i * 6 * Math.PI / 180, l = i % 5 ? 3 : 7; striche += `<line x1="${(50 + 44 * Math.sin(g)).toFixed(1)}" y1="${(50 - 44 * Math.cos(g)).toFixed(1)}" x2="${(50 + (44 - l) * Math.sin(g)).toFixed(1)}" y2="${(50 - (44 - l) * Math.cos(g)).toFixed(1)}" class="${i % 5 ? "k" : "g"}"/>`; }
+    return `<svg viewBox="0 0 100 100" class="kw-ab-analog" aria-hidden="true"><circle cx="50" cy="50" r="48" class="blatt"/>${striche}
+      ${zeiger((h + m / 60) * 30, 25, "std")}${zeiger((m + s / 60) * 6, 36, "min")}${zeiger(s * 6, 38, "sek")}<circle cx="50" cy="50" r="3.2" class="mitte"/></svg>`;
+  }
+  function uhr() { const d = new Date(); return analog(d) + `<span>${d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}</span>`; }
   function plan() {
     const t = D.ablauf.tage[heute()];
     if (t) return t;
@@ -61,13 +70,21 @@
     return p.jetzt ?? -1;
   }
 
+  /* aktuelle Karte: wie viel ist schon vorbei, wie lange noch */
+  function rest(k) {
+    const von = min(k.von), bis = min(k.bis); if (von == null || bis == null || bis <= von) return "";
+    const n = new Date(), jetzt = n.getHours() * 60 + n.getMinutes() + n.getSeconds() / 60;
+    if (jetzt < von || jetzt >= bis) return "";
+    const noch = Math.ceil(bis - jetzt);
+    return `<div class="kw-ab-rest"><div class="kw-ab-fort"><i style="width:${((jetzt - von) / (bis - von) * 100).toFixed(1)}%"></i></div><span>noch ${noch} Min.</span></div>`;
+  }
   function zeichne() {
     if (!el) return;
     const p = plan(), j = jetztIndex(p), d = new Date();
-    el.innerHTML = `<div class="kw-ablauf ${bearbeiten ? "bearbeiten" : ""}">
+    el.innerHTML = `<div class="kw-werk kw-ablauf ${bearbeiten ? "bearbeiten" : ""}">
       <div class="kw-ab-kopf">
         <div><b>${WT[d.getDay()]}</b><span>${d.toLocaleDateString("de-DE", { day: "numeric", month: "long", year: "numeric" })}</span></div>
-        <div class="kw-ab-uhr" id="kwUhr">${d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}</div>
+        <div class="kw-ab-uhr" id="kwUhr">${uhr()}</div>
         <div class="kw-ab-werkz">
           ${bearbeiten ? `<button class="kw-knopf" id="kwAbVorlage" data-tip="Diesen Plan für jeden ${WT[d.getDay()]} merken">${ic("M6 3h12v18l-6-4-6 4z")}Als ${WT[d.getDay()]}-Vorlage</button>` : ""}
           ${p.eigen && D.ablauf.vorlagen[d.getDay()]?.length ? `<button class="kw-rund" id="kwAbZurueck" data-tip="Vorlage für ${WT[d.getDay()]} wieder laden">${ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4")}</button>` : ""}
@@ -80,7 +97,7 @@
           <b ${bearbeiten && k.s === "eigen" ? `contenteditable="plaintext-only" data-text="${i}"` : ""}>${esc(k.text || S[k.s]?.[0] || "")}</b>
           ${bearbeiten ? `<div class="kw-ab-zeit"><input type="time" value="${esc(k.von || "")}" data-von="${i}" aria-label="von"><span>–</span><input type="time" value="${esc(k.bis || "")}" data-bis="${i}" aria-label="bis"></div>
             <div class="kw-ab-bed"><button data-links="${i}" data-tip="Nach vorn">${ic("M15 6l-6 6 6 6")}</button><button data-weg="${i}" data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button><button data-rechts="${i}" data-tip="Nach hinten">${ic("M9 6l6 6-6 6")}</button></div>`
-            : (k.von ? `<small>${esc(k.von)}${k.bis ? "–" + esc(k.bis) : ""}</small>` : "")}
+            : (k.von ? `<small>${esc(k.von)}${k.bis ? "–" + esc(k.bis) : ""}</small>` : "") + (i === j ? rest(k) : "")}
           ${i < j && !bearbeiten ? `<i class="kw-ab-haken">${ic("M5 12l5 5 9-10")}</i>` : ""}
         </div>`).join("")}
         ${!p.karten.length && !bearbeiten ? `<button class="kw-ab-neu" id="kwAbErste">${ic("M12 5v14M5 12h14")}Tagesplan anlegen</button>` : ""}
@@ -120,13 +137,13 @@
   }
 
   KL.werkzeug("ablauf", {
-    name: "Ablauf",
+    name: "Ablauf", ic: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M7 14h4M7 17h7"/>',
     zeige(seite) {
       el = seite; bearbeiten = false; zeichne();
       clearInterval(uhrT);
       let letzteMin = new Date().getMinutes();
       uhrT = setInterval(() => {
-        const n = new Date(); const u = $("#kwUhr", el); if (u) u.textContent = n.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
+        const n = new Date(); const u = $("#kwUhr", el); if (u) u.innerHTML = uhr();
         if (n.getMinutes() !== letzteMin && !bearbeiten) { letzteMin = n.getMinutes(); zeichne(); }
       }, 1000);
     },

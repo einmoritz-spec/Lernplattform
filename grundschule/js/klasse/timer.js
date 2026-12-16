@@ -1,52 +1,95 @@
-/* Klassenwerkzeug Timer: Scheibe wie ein Time Timer (Restzeit als Sektor) + große Ziffern, Stoppuhr.
-   Zustand liegt in KL.T, damit der Timer beim Seitenwechsel weiterläuft (Chip in der Kopfzeile). */
+/* Klassenwerkzeug Timer: Zifferblatt wie ein Time Timer (Restzeit als Fläche, feine Skala, Ziehgriff) + große Ziffern, Stoppuhr.
+   Zustand liegt in KL.T, damit der Timer beim Seitenwechsel weiterläuft (Chip in der Kopfzeile, im Vollbild kleine Uhr oben rechts). */
 (() => {
   const { $, $$, ic, T, zeit, einst, speichern, gong } = KL;
-  const SKALEN = [5, 10, 15, 30, 60, 120];
-  const VOR = [1, 2, 3, 5, 10, 15, 20, 30, 45];
-  let el, hoerer, taste;
-  const E = () => einst("timer", { ton: true, dauer: 5 });
+  const SKALEN = [5, 10, 15, 20, 30, 45, 60, 90, 120];
+  const VOR = [1, 2, 3, 5, 10, 15, 20, 30, 45, 60];
+  const FARBEN = { blau: ["Blau", "#3d7be0"], rot: ["Rot", "#e2574a"], gruen: ["Grün", "#2f9e66"], lila: ["Lila", "#8a5fd6"], orange: ["Orange", "#e98a1f"] };
+  let el, hoerer, taste, ziehSkala = 0;
+  const E = () => einst("timer", { ton: true, dauer: 5, farbe: "blau", ziffern: true });
 
-  const skala = () => SKALEN.find(s => s * 60e3 >= T.dauer) || 120;
-  function pt(r, a) { a = (a - 90) * Math.PI / 180; return [100 + r * Math.cos(a), 100 + r * Math.sin(a)]; }
-  function sektor(anteil) {
-    if (anteil <= 0) return "";
-    if (anteil >= .9999) return `<circle cx="100" cy="100" r="84" class="kw-t-rest"/>`;
-    const [x, y] = pt(84, anteil * 360);
-    return `<path class="kw-t-rest" d="M100 100 L100 16 A84 84 0 ${anteil > .5 ? 1 : 0} 1 ${x.toFixed(2)} ${y.toFixed(2)} Z"/>`;
+  const skala = () => ziehSkala || SKALEN.find(s => s * 60e3 >= T.dauer) || 120;
+  /* Maße im 240er-Raster: Rand 116, Zahlenring 101, Striche 86–92, Spur/Fläche 80 */
+  const C = 120, R_FL = 80, R_ST = 86;
+  const pt = (r, a) => { a = (a - 90) * Math.PI / 180; return [C + r * Math.cos(a), C + r * Math.sin(a)]; };
+  const f1 = n => n.toFixed(2);
+  function sektor(anteil, r = R_FL) {
+    if (anteil <= 0.0005) return "";
+    if (anteil >= .9995) return `<circle cx="${C}" cy="${C}" r="${r}" class="kw-t-rest"/>`;
+    const [x, y] = pt(r, anteil * 360);
+    return `<path class="kw-t-rest" d="M${C} ${C}L${C} ${C - r}A${r} ${r} 0 ${anteil > .5 ? 1 : 0} 1 ${f1(x)} ${f1(y)}Z"/>`;
+  }
+  /* Skala: Zahlen alle L Minuten (höchstens 15), Striche je Minute und feiner (höchstens 120) */
+  function skalaSvg(minuten, sekundenSkala) {
+    const n = sekundenSkala ? 60 : minuten;
+    const L = sekundenSkala ? 5 : [1, 2, 5, 10, 15, 30].find(l => n % l === 0 && n / l <= 15);
+    const fein = sekundenSkala ? 1 : [10, 15, 30, 60, 120, 300].find(m => minuten * 60 / m <= 120); // Sekunden
+    const gesamt = sekundenSkala ? 60 : minuten * 60;
+    let striche = "", zahlen = "";
+    for (let s = 0; s < gesamt; s += fein) {
+      const a = s / gesamt * 360, einheit = sekundenSkala ? s : s / 60;
+      const art = einheit % L === 0 ? "gross" : (!sekundenSkala && s % 60 === 0) ? "mittel" : "klein";
+      const [x1, y1] = pt(R_ST, a), [x2, y2] = pt(R_ST + (art === "gross" ? 8 : art === "mittel" ? 6 : 3.5), a);
+      striche += `<line x1="${f1(x1)}" y1="${f1(y1)}" x2="${f1(x2)}" y2="${f1(y2)}" class="${art}"/>`;
+    }
+    for (let v = 0; v < n; v += L) { const [x, y] = pt(104.5, v / n * 360); zahlen += `<text x="${f1(x)}" y="${f1(y)}" dy=".35em">${v}</text>`; }
+    return `<g class="kw-t-striche">${striche}</g><g class="kw-t-zahlen">${zahlen}</g>`;
+  }
+  function restMs() { return T.laeuft || T.fertig || T.rest !== T.dauer ? T.rest : T.dauer; }
+  /* Zeiger an der Kante der Fläche: schlank, mit Gegengewicht; zum Einstellen ein kleiner Griff am Rand */
+  function zeiger(grad, griff) {
+    const [x, y] = pt(R_FL - 1, grad), [gx, gy] = pt(-12, grad);
+    return `<line x1="${f1(gx)}" y1="${f1(gy)}" x2="${f1(x)}" y2="${f1(y)}" class="kw-t-zeiger"/>`
+      + (griff ? `<circle cx="${f1(pt(R_FL, grad)[0])}" cy="${f1(pt(R_FL, grad)[1])}" r="6.5" class="kw-t-griff"/>` : "");
   }
   function scheibe() {
-    const max = skala(), ab = T.modus === "ab";
-    const anteil = ab ? (T.laeuft || T.fertig || T.rest !== T.dauer ? T.rest : T.dauer) / (max * 60e3) : ((T.gelaufen / 1000) % 60) / 60;
-    const schritt = ab ? (max <= 15 ? 1 : max <= 30 ? 5 : max <= 60 ? 5 : 10) : 5;
-    const beschr = ab ? (max <= 10 ? 1 : max <= 15 ? 5 : max <= 60 ? (max === 30 ? 5 : 10) : 20) : 15;
-    const n = ab ? max : 60;
-    let striche = "";
-    for (let i = 0; i < n; i += (ab && max > 60 ? 5 : 1)) {
-      const lang = i % schritt === 0, [x1, y1] = pt(lang ? 88 : 91, i / n * 360), [x2, y2] = pt(96, i / n * 360);
-      striche += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" class="${lang ? "lang" : ""}"/>`;
+    const ab = T.modus === "ab", max = skala();
+    let innen = "";
+    if (ab) {
+      const anteil = Math.min(1, restMs() / (max * 60e3));
+      innen = sektor(anteil) + (T.fertig ? "" : zeiger(anteil * 360, !T.laeuft));
+    } else {
+      const s = (T.gelaufen / 1000) % 60;
+      innen = sektor(s / 60) + zeiger(s * 6, false);
     }
-    let zahlen = "";
-    for (let i = 0; i < n; i += beschr) { const [x, y] = pt(108, i / n * 360); zahlen += `<text x="${x.toFixed(1)}" y="${(y + 4.5).toFixed(1)}">${i}</text>`; }
     const knapp = ab && T.laeuft && T.rest <= Math.max(10e3, T.dauer * .1);
-    return `<svg viewBox="-20 -20 240 240" class="${T.fertig ? "fertig" : ""} ${knapp ? "knapp" : ""}">
-      <circle cx="100" cy="100" r="98" class="kw-t-rand"/>${sektor(anteil)}
-      <g class="kw-t-striche">${striche}</g><g class="kw-t-zahlen">${zahlen}</g>
-      <circle cx="100" cy="100" r="9" class="kw-t-knauf"/></svg>`;
+    return `<svg viewBox="0 0 240 240" class="${T.fertig ? "fertig" : ""} ${knapp ? "knapp" : ""}" role="img" aria-label="Zifferblatt">
+      <defs>
+        <radialGradient id="kwTVerlauf" cx="50%" cy="50%" r="50%"><stop offset="0" class="kw-t-v1"/><stop offset="1" class="kw-t-v2"/></radialGradient>
+        <radialGradient id="kwTSpur" cx="50%" cy="50%" r="50%"><stop offset=".86" class="kw-t-s1"/><stop offset="1" class="kw-t-s2"/></radialGradient>
+        <linearGradient id="kwTRand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="kw-t-r1"/><stop offset="1" class="kw-t-r2"/></linearGradient>
+        <radialGradient id="kwTKappe" cx="40%" cy="35%" r="70%"><stop offset="0" class="kw-t-k1"/><stop offset="1" class="kw-t-k2"/></radialGradient>
+      </defs>
+      <circle cx="${C}" cy="${C}" r="117" class="kw-t-rand"/>
+      <circle cx="${C}" cy="${C}" r="113" class="kw-t-gesicht"/>
+      <circle cx="${C}" cy="${C}" r="${R_FL}" class="kw-t-spur"/>${innen}
+      ${skalaSvg(max, !ab)}
+      <circle cx="${C}" cy="${C}" r="7" class="kw-t-kappe"/><circle cx="${C}" cy="${C}" r="2.2" class="kw-t-kappe-punkt"/></svg>`;
   }
-  function ziffern() { return T.fertig ? "0:00" : zeit(T.modus === "ab" ? (T.laeuft || T.rest !== T.dauer ? T.rest : T.dauer) : T.gelaufen); }
+  const ziffern = () => T.fertig ? "0:00" : zeit(T.modus === "ab" ? restMs() : T.gelaufen);
+  function info() {
+    if (T.modus !== "ab") return T.laeuft || !T.gelaufen ? "" : "angehalten";
+    if (T.fertig) return "Zeit ist um!";
+    if (T.laeuft) return "bis " + new Date(T.ende + 500).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }) + " Uhr";
+    return T.rest !== T.dauer ? "pausiert" : "";
+  }
 
   function zeichne() {
     if (!el) return;
-    $(".kw-t-scheibe", el).innerHTML = scheibe();
+    $(".kw-t-uhr", el).innerHTML = scheibe();
     const z = $(".kw-t-zahl", el); if (z && !z.querySelector("input")) z.textContent = ziffern();
     z?.classList.toggle("fertig", T.fertig);
+    const i = $(".kw-t-info", el); i.textContent = info(); i.classList.toggle("fertig", T.fertig);
     const s = $("#kwTStart", el);
-    s.innerHTML = T.laeuft ? ic("M8 5v14M16 5v14") + "Pause" : ic('<path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/>') + (T.rest !== T.dauer || T.gelaufen ? "Weiter" : "Start");
-    if (T.fertig) s.innerHTML = ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4") + "Neu";
+    s.innerHTML = T.fertig ? ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4") + "Neu"
+      : T.laeuft ? ic('<rect x="6.5" y="5" width="3.6" height="14" rx="1" fill="currentColor" stroke="none"/><rect x="13.9" y="5" width="3.6" height="14" rx="1" fill="currentColor" stroke="none"/>') + "Pause"
+      : ic('<path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/>') + (T.rest !== T.dauer || T.gelaufen ? "Weiter" : "Start");
     $$(".kw-t-vor button", el).forEach(b => b.classList.toggle("an", T.modus === "ab" && +b.dataset.m * 60e3 === T.dauer));
     $$(".kw-t-modus button", el).forEach(b => b.classList.toggle("an", b.dataset.modus === T.modus));
-    el.classList.toggle("stoppuhr", T.modus === "auf");
+    const w = el.querySelector(".kw-timer");
+    w.classList.toggle("stoppuhr", T.modus === "auf"); w.classList.toggle("laeuft", T.laeuft);
+    w.style.setProperty("--tf", (FARBEN[E().farbe] || FARBEN.blau)[1]);
+    w.classList.toggle("ohne-ziffern", !E().ziffern);
   }
 
   /* Bedienung */
@@ -69,10 +112,11 @@
   function plus(min) {
     if (T.modus !== "ab") return;
     if (T.laeuft) { T.ende = Math.max(Date.now() + 1000, T.ende + min * 60e3); T.rest = T.ende - Date.now(); T.dauer = Math.max(T.dauer, T.rest); zeichne(); }
-    else if (T.fertig) { T.fertig = false; T.rest = min * 60e3; T.dauer = Math.max(T.dauer, T.rest); T.ende = Date.now() + T.rest; T.laeuft = true; zeichne(); }
+    else if (T.fertig) { if (min < 0) return; T.fertig = false; T.rest = min * 60e3; T.dauer = Math.max(T.dauer, T.rest); T.ende = Date.now() + T.rest; T.laeuft = true; zeichne(); }
     else setzeDauer(Math.max(60e3, T.rest + min * 60e3));
+    KL.timerChip();
   }
-  /* Ziffern anklicken → Zeit eintippen (5 = 5 Min., 2:30, 90s) */
+  /* Ziffern antippen → Zeit eintippen (5 = 5 Min., 2:30, 90s) */
   function eintippen() {
     if (T.modus !== "ab" || T.laeuft) return;
     const z = $(".kw-t-zahl", el);
@@ -92,41 +136,57 @@
     i.onkeydown = e => { if (e.key === "Enter") fertig(true); if (e.key === "Escape") { e.stopPropagation(); fertig(false); } };
     i.onblur = () => fertig(true);
   }
-  /* Scheibe ziehen = Zeit einstellen (wie am echten Time Timer) */
+  /* Zifferblatt ziehen = Zeit einstellen (wie am echten Time Timer); die Skala bleibt beim Ziehen stehen */
   function ziehen(e) {
     if (T.modus !== "ab" || T.laeuft) return;
-    const svg = $(".kw-t-scheibe svg", el); const r = svg.getBoundingClientRect();
-    const max = skala();
+    e.preventDefault();
+    if (T.fertig) { T.fertig = false; }
+    const r = $(".kw-t-uhr svg", el).getBoundingClientRect(), max = skala(); ziehSkala = max;
+    const schritt = max <= 15 ? 15e3 : max <= 60 ? 60e3 : 5 * 60e3;
+    let letzterWinkel = null;
     const setze = ev => {
       const x = ev.clientX - (r.left + r.width / 2), y = ev.clientY - (r.top + r.height / 2);
       let a = Math.atan2(x, -y) * 180 / Math.PI; if (a < 0) a += 360;
-      const schritt = max <= 15 ? 15e3 : max <= 60 ? 60e3 : 5 * 60e3;
-      let ms = Math.round(a / 360 * max * 60e3 / schritt) * schritt; if (ms < schritt) ms = a > 300 ? max * 60e3 : schritt;
-      T.dauer = ms; T.rest = ms; T.fertig = false; zeichne();
+      if (letzterWinkel != null && letzterWinkel > 300 && a < 60) a = 359.9; // über die 0 hinaus = voll
+      if (letzterWinkel != null && letzterWinkel < 60 && a > 300 && T.dauer <= schritt) a = 0.1;
+      letzterWinkel = a;
+      const ms = Math.max(schritt, Math.min(max * 60e3, Math.round(a / 360 * max * 60e3 / schritt) * schritt));
+      T.dauer = ms; T.rest = ms; zeichne();
     };
     setze(e);
-    const weiter = ev => setze(ev), los = () => { removeEventListener("pointermove", weiter); removeEventListener("pointerup", los); setzeDauer(T.dauer); };
-    addEventListener("pointermove", weiter); addEventListener("pointerup", los);
+    const los = () => { removeEventListener("pointermove", setze); removeEventListener("pointerup", los); removeEventListener("pointercancel", los); ziehSkala = 0; setzeDauer(T.dauer); };
+    addEventListener("pointermove", setze); addEventListener("pointerup", los); addEventListener("pointercancel", los);
+  }
+  function einstellungen(knopf) {
+    KL.pop(knopf, `<div class="kw-pop-titel">Timer</div>
+      <label class="kw-pop-schalter"><input type="checkbox" data-k="ton" ${E().ton ? "checked" : ""}><span></span>Gong am Ende</label>
+      <label class="kw-pop-schalter"><input type="checkbox" data-k="ziffern" ${E().ziffern ? "checked" : ""}><span></span>Ziffern zeigen</label>
+      <div class="kw-pop-zeile"><span>Farbe</span><div class="kw-farbwahl">${Object.entries(FARBEN).map(([k, [n, f]]) => `<button data-f="${k}" class="${E().farbe === k ? "an" : ""}" style="--f:${f}" aria-label="${n}" data-tip="${n}"></button>`).join("")}</div></div>`, p => {
+      p.onchange = ev => { const k = ev.target.dataset.k; if (k) { E()[k] = ev.target.checked; speichern(); zeichne(); } };
+      p.onclick = ev => { const b = ev.target.closest("[data-f]"); if (!b) return; E().farbe = b.dataset.f; speichern(); $$("[data-f]", p).forEach(x => x.classList.toggle("an", x === b)); zeichne(); };
+    });
   }
 
   KL.werkzeug("timer", {
-    name: "Timer",
+    name: "Timer", ic: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/>',
     zeige(seite) {
       el = seite;
       if (!T.laeuft && !T.fertig && T.rest === T.dauer && !T.gelaufen) { T.dauer = T.rest = E().dauer * 60e3; }
-      el.innerHTML = `<div class="kw-timer">
-        <div class="kw-t-scheibe" aria-hidden="true"></div>
-        <div class="kw-t-bedien">
+      el.innerHTML = `<div class="kw-werk kw-timer">
+        <div class="kw-buehne">
+          <div class="kw-t-uhr"></div>
+          <div class="kw-t-anzeige"><div class="kw-t-zahl" data-tip="Zeit eintippen"></div><div class="kw-t-info"></div></div>
+        </div>
+        <div class="kw-dock">
           <div class="kw-seg kw-t-modus"><button data-modus="ab">Timer</button><button data-modus="auf">Stoppuhr</button></div>
-          <div class="kw-t-zahl" data-tip="Zeit eintippen"></div>
           <div class="kw-t-vor">${VOR.map(m => `<button data-m="${m}">${m}<small>Min.</small></button>`).join("")}</div>
-          <div class="kw-t-knoepfe">
-            <button class="kw-rund" id="kwTMinus" data-tip="1 Minute weniger (−)">${ic("M5 12h14")}</button>
+          <div class="kw-dock-gruppe">
+            <button class="kw-rund kw-t-nur-ab" id="kwTMinus" data-tip="1 Minute weniger (−)">${ic("M5 12h14")}</button>
             <button class="kw-knopf haupt gross" id="kwTStart"></button>
-            <button class="kw-rund" id="kwTPlus" data-tip="1 Minute mehr (+)">${ic("M12 5v14M5 12h14")}</button>
+            <button class="kw-rund kw-t-nur-ab" id="kwTPlus" data-tip="1 Minute mehr (+)">${ic("M12 5v14M5 12h14")}</button>
             <button class="kw-rund" id="kwTZurueck" data-tip="Zurücksetzen (r)">${ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4")}</button>
-            <button class="kw-rund ${E().ton ? "an" : ""}" id="kwTTon" data-tip="Gong am Ende">${E().ton ? ic("M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11") : ic("M4 9v6h4l5 4V5L8 9zM17 9l5 6M22 9l-5 6")}</button>
           </div>
+          <button class="kw-rund leise" id="kwTEinst" data-tip="Einstellungen">${ic(KL.ICON_EINST)}</button>
         </div></div>`;
       $(".kw-t-modus", el).onclick = e => { const b = e.target.closest("button"); if (!b || b.dataset.modus === T.modus) return; T.modus = b.dataset.modus; T.laeuft = false; T.fertig = false; T.gelaufen = 0; T.rest = T.dauer; zeichne(); KL.timerChip(); };
       $(".kw-t-vor", el).onclick = e => { const b = e.target.closest("button"); if (b) { if (T.modus !== "ab") T.modus = "ab"; setzeDauer(+b.dataset.m * 60e3); } };
@@ -134,13 +194,13 @@
       $("#kwTZurueck", el).onclick = zurueck;
       $("#kwTPlus", el).onclick = () => plus(1);
       $("#kwTMinus", el).onclick = () => plus(-1);
-      $("#kwTTon", el).onclick = () => { E().ton = !E().ton; speichern(); KL.neu(); };
+      $("#kwTEinst", el).onclick = ev => einstellungen(ev.currentTarget);
       $(".kw-t-zahl", el).onclick = eintippen;
-      $(".kw-t-scheibe", el).onpointerdown = ziehen;
+      $(".kw-t-uhr", el).onpointerdown = ziehen;
       hoerer = was => { zeichne(); if (was === "ende" && E().ton) KL.gong(); };
       T.hoerer.add(hoerer);
       taste = e => {
-        if (e.target.matches("input, textarea, select") || e.ctrlKey || e.altKey || e.metaKey) return;
+        if (e.target.matches("input, textarea, select") || e.target.isContentEditable || e.ctrlKey || e.altKey || e.metaKey) return;
         if (e.key === " ") { e.preventDefault(); startPause(); }
         else if (e.key === "r") zurueck();
         else if (e.key === "+") plus(1);

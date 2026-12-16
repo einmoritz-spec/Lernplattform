@@ -1,6 +1,6 @@
 /* Klassenwerkzeug Arbeitsform: Symbolkarten für Sozialform, Lautstärke und Weiteres, groß an der Tafel, dazu der Auftrag. */
 (() => {
-  const { $, $$, ic, esc, einst, speichern, T, zeit } = KL;
+  const { $, ic, esc, einst, speichern } = KL;
   const INK = "#1e2633";
   const st = `stroke="${INK}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"`;
   const kopfK = (x, y, f = "#f6d2b0", h = "#6b4a32") => `<circle cx="${x}" cy="${y}" r="10.5" fill="${f}" ${st}/><path d="M${x - 10.5} ${y - 1} C${x - 11} ${y - 15} ${x + 11} ${y - 15} ${x + 10.5} ${y - 1} C${x + 4} ${y - 7} ${x - 4} ${y - 8} ${x - 10.5} ${y - 1}Z" fill="${h}" ${st}/>`;
@@ -19,22 +19,23 @@
     leise: ["Leise sprechen", "laut", svg(gesicht(`<path d="M48 74 Q60 88 72 74Z" fill="#b23a27" ${st} stroke-width="2.6"/>`) + `<path d="M100 48 q8 14 0 28 M108 42 q12 20 0 40" fill="none" stroke="#4f86e8" stroke-width="4" stroke-linecap="round"/>`)],
     melden: ["Melden", "weiter", svg(`<path d="M44 112 V60 a7 7 0 0 1 14 0 V48 a7 7 0 0 1 14 0 V52 a7 7 0 0 1 14 0 V60 a7 7 0 0 1 14 0 V84 a28 28 0 0 1 -28 28z" fill="#f6d2b0" ${st}/><path d="M44 78 L30 64 a7 7 0 0 0 -10 10 L44 100" fill="#f6d2b0" ${st}/><path d="M58 60 v20 M72 52 v28 M86 60 v20" ${st} stroke-width="2.2"/><path d="M14 24 l8 8 M28 14 l3 11 M42 12 l-1 11" stroke="#f0a01c" stroke-width="4" stroke-linecap="round"/>`)],
     zuhoeren: ["Zuhören", "weiter", svg(`<path d="M52 98 C66 104 72 92 70 84 C68 76 80 72 84 58 C90 36 72 18 54 22 C38 26 32 40 34 54" fill="#f6d2b0" ${st}/><path d="M46 54 C46 40 62 36 68 46 C72 54 62 58 62 66 C62 74 54 76 52 70" fill="none" ${st}/><path d="M24 70 q-8 10 0 20 M14 62 q-14 18 0 36" fill="none" stroke="#4f86e8" stroke-width="4" stroke-linecap="round"/>`)],
-    aufraeumen: ["Aufräumen", "weiter", svg(`<rect x="22" y="58" width="76" height="46" rx="6" fill="#d9a66e" ${st}/><path d="M22 70 h76" ${st}/><rect x="34" y="34" width="22" height="30" rx="3" fill="#7fa8ef" ${st} transform="rotate(-12 45 49)"/><circle cx="74" cy="48" r="13" fill="#f29a7f" ${st}/><path d="M61 48 h26 M74 35 v26" stroke="#fff" stroke-width="2.4"/><path d="M100 22 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#ffd45c" ${st} stroke-width="2"/>`)],
+    aufraeumen: ["Auf\u00adräumen", "weiter", svg(`<rect x="22" y="58" width="76" height="46" rx="6" fill="#d9a66e" ${st}/><path d="M22 70 h76" ${st}/><rect x="34" y="34" width="22" height="30" rx="3" fill="#7fa8ef" ${st} transform="rotate(-12 45 49)"/><circle cx="74" cy="48" r="13" fill="#f29a7f" ${st}/><path d="M61 48 h26 M74 35 v26" stroke="#fff" stroke-width="2.4"/><path d="M100 22 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#ffd45c" ${st} stroke-width="2"/>`)],
   };
   const GRUPPEN = [["sozial", "Sozialform"], ["laut", "Lautstärke"], ["weiter", "Weiteres"]];
-  let el, hoerer;
+  let el;
   const E = () => einst("arbeitsform", { sozial: "einzel", laut: "fluestern", weiter: "", auftrag: "", leiste: true });
 
   function zeichne() {
     const e = E(), gew = GRUPPEN.map(([g]) => e[g]).filter(Boolean);
-    el.innerHTML = `<div class="kw-arbeit">
-      <div class="kw-a-buehne n${gew.length}">${gew.map(k => `<div class="kw-a-karte k-${SYM[k][1]}">${SYM[k][2]}<b>${SYM[k][0]}</b></div>`).join("") || `<div class="kw-a-leer">Arbeitsform wählen</div>`}</div>
-      <div class="kw-a-auftrag" contenteditable="plaintext-only" spellcheck="false" data-leer="Auftrag …">${esc(e.auftrag)}</div>
-      <div class="kw-a-mini" hidden></div>
-      <div class="kw-a-leiste ${e.leiste ? "" : "zu"}">
-        <button class="kw-a-klapp" data-tip="${e.leiste ? "Auswahl ausblenden" : "Auswahl zeigen"}">${ic(e.leiste ? "M6 9l6 6 6-6" : "M6 15l6-6 6 6")}</button>
+    el.innerHTML = `<div class="kw-werk kw-arbeit">
+      <div class="kw-buehne">
+        <div class="kw-a-karten n${gew.length}">${gew.map(k => `<div class="kw-a-karte k-${SYM[k][1]}">${SYM[k][2]}<b>${SYM[k][0]}</b></div>`).join("") || `<div class="kw-a-leer">Unten eine Arbeitsform wählen</div>`}</div>
+        <div class="kw-a-auftrag" contenteditable="plaintext-only" spellcheck="false" data-leer="Auftrag eintippen …">${esc(e.auftrag)}</div>
+      </div>
+      <div class="kw-dock kw-a-leiste ${e.leiste ? "" : "zu"}">
         ${GRUPPEN.map(([g, n]) => `<div class="kw-a-gruppe"><span>${n}</span><div>${Object.entries(SYM).filter(([, s]) => s[1] === g).map(([k, s]) =>
           `<button data-k="${k}" data-g="${g}" class="${e[g] === k ? "an" : ""}">${s[2]}<small>${s[0]}</small></button>`).join("")}</div></div>`).join("")}
+        <button class="kw-rund leise kw-a-klapp" data-tip="${e.leiste ? "Auswahl einklappen" : "Auswahl zeigen"}">${ic(e.leiste ? "M6 9l6 6 6-6" : "M6 15l6-6 6 6")}</button>
       </div></div>`;
     $(".kw-a-leiste", el).onclick = ev => {
       if (ev.target.closest(".kw-a-klapp")) { E().leiste = !E().leiste; speichern(); zeichne(); return; }
@@ -43,20 +44,13 @@
     };
     const a = $(".kw-a-auftrag", el);
     a.oninput = () => { E().auftrag = a.innerText.trim(); speichern(); };
-    a.onkeydown = ev => { if (ev.key === "Escape") { ev.stopPropagation(); a.blur(); } };
-    mini();
-  }
-  function mini() {
-    const m = el && $(".kw-a-mini", el); if (!m) return;
-    const an = T.laeuft || T.fertig;
-    m.hidden = !an;
-    if (an) m.innerHTML = `<a href="#/klasse/timer">${ic('<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/>')}<b>${T.fertig ? "0:00" : zeit(T.modus === "ab" ? T.rest : T.gelaufen)}</b></a>`;
+    a.onkeydown = ev => { if (ev.key === "Escape") { ev.stopPropagation(); a.blur(); } if (ev.key === "Enter" && !ev.shiftKey) { ev.preventDefault(); a.blur(); } };
   }
 
   KL.werkzeug("arbeit", {
-    name: "Arbeitsform",
-    zeige(seite) { el = seite; zeichne(); hoerer = () => mini(); T.hoerer.add(hoerer); },
-    weg() { T.hoerer.delete(hoerer); el = null; },
+    name: "Arbeitsform", ic: '<circle cx="8" cy="7" r="3"/><circle cx="17" cy="8" r="2.5"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M13.5 15.5a4.5 4.5 0 0 1 8 3.5"/>',
+    zeige(seite) { el = seite; zeichne(); },
+    weg() { el = null; },
   });
   KL.SYM_ARBEIT = SYM;
 })();

@@ -41,38 +41,50 @@
     }
     const f = $(".kw-l-fuell", el); if (f) f.style.width = pegel.toFixed(1) + "%";
   }
+  const STATUS = [["Leise", "So ist es gut."], ["Etwas leiser", "Es wird zu laut."], ["Zu laut!", "Bitte leise sein."]];
   function ampel() {
+    if (!el) return;
     const s = mic ? stufe : E().hand;
-    $$(".kw-l-lampe", el).forEach((l, i) => l.classList.toggle("an", 2 - i === s));
-    el?.querySelector(".kw-laut")?.setAttribute("data-stufe", FARBE[s]);
+    $$(".kw-l-lampe", el).forEach(l => l.classList.toggle("an", +l.dataset.s === s));
+    const w = $(".kw-laut", el); w?.setAttribute("data-stufe", FARBE[s]);
+    const st = $(".kw-l-status", el); if (st) st.innerHTML = `<b>${STATUS[s][0]}</b><span>${STATUS[s][1]}</span>`;
   }
   function zeichne() {
     if (!el) return;
     const e = E();
-    el.innerHTML = `<div class="kw-laut ${mic ? "mit-mic" : "hand"}">
-      <div class="kw-l-ampel" role="group" aria-label="Ampel">
-        ${[2, 1, 0].map(s => `<button class="kw-l-lampe ${FARBE[s]}" data-s="${s}" ${mic ? "tabindex=-1" : ""} aria-label="${["Grün", "Gelb", "Rot"][s]}"></button>`).join("")}
+    el.innerHTML = `<div class="kw-werk kw-laut ${mic ? "mit-mic" : "hand"}">
+      <div class="kw-buehne">
+        <div class="kw-l-ampel" role="group" aria-label="Ampel">
+          ${[2, 1, 0].map(s => `<button class="kw-l-lampe ${FARBE[s]}" data-s="${s}" ${mic ? "tabindex=-1" : ""} aria-label="${["Grün", "Gelb", "Rot"][s]}"></button>`).join("")}
+        </div>
+        <div class="kw-l-rechts">
+          <div class="kw-l-status" aria-live="polite"></div>
+          ${mic ? `<div class="kw-l-skala">
+            <div class="kw-l-balken"><i class="kw-l-fuell"></i></div>
+            <span class="kw-l-marke gelb" data-k="gelb" style="left:${e.gelb}%" data-tip="Gelb ab hier – ziehen"></span>
+            <span class="kw-l-marke rot" data-k="rot" style="left:${e.rot}%" data-tip="Rot ab hier – ziehen"></span>
+          </div>` : ""}
+          <div class="kw-l-hinweis"></div>
+        </div>
       </div>
-      <div class="kw-l-rechts">
+      <div class="kw-dock">
         <button class="kw-knopf ${mic ? "" : "haupt"} gross" id="kwLMic" data-tip="Nur der Pegel wird gemessen, nichts wird aufgenommen">${mic ? ic("M9 4a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v3M4 4l16 16") + "Mikrofon aus" : ic("M9 4a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v3") + "Mikrofon an"}</button>
-        <div class="kw-l-hinweis"></div>
-        <div class="kw-l-skala ${mic ? "" : "aus"}">
-          <div class="kw-l-balken"><i class="kw-l-fuell"></i></div>
-          <span class="kw-l-marke gelb" data-k="gelb" style="left:${e.gelb}%" data-tip="Gelb ab hier – ziehen"></span>
-          <span class="kw-l-marke rot" data-k="rot" style="left:${e.rot}%" data-tip="Rot ab hier – ziehen"></span>
-        </div>
-        <div class="kw-l-einst">
-          <label>Empfindlichkeit<input type="range" min="-20" max="20" step="1" value="${e.empf}" id="kwLEmpf"></label>
-          <div><span>Glättung</span><div class="kw-seg klein" id="kwLGlatt">${Object.keys(TAU).map(k => `<button data-g="${k}" class="${e.glatt === k ? "an" : ""}">${k[0].toUpperCase() + k.slice(1)}</button>`).join("")}</div></div>
-          <button class="kw-rund ${e.ton ? "an" : ""}" id="kwLTon" data-tip="Gong bei Rot">${e.ton ? ic("M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6") : ic("M4 9v6h4l5 4V5L8 9zM17 9l5 6M22 9l-5 6")}</button>
-        </div>
+        ${mic ? `<label class="kw-dock-regler">${ic("M3 12h3l3-7 4 14 3-7h5")}<span>Empfindlichkeit</span><input type="range" min="-20" max="20" step="1" value="${e.empf}" id="kwLEmpf"></label>`
+          : `<div class="kw-seg" id="kwLHand">${[0, 1, 2].map(x => `<button data-s="${x}" class="${e.hand === x ? "an" : ""}"><i class="kw-l-punkt ${FARBE[x]}"></i>${["Grün", "Gelb", "Rot"][x]}</button>`).join("")}</div>`}
+        <button class="kw-rund leise" id="kwLEinst" data-tip="Einstellungen">${ic(KL.ICON_EINST)}</button>
       </div></div>`;
     ampel();
     $("#kwLMic", el).onclick = () => mic ? (micAus(), zeichne()) : micAn();
-    $(".kw-l-ampel", el).onclick = ev => { const b = ev.target.closest(".kw-l-lampe"); if (!b || mic) return; E().hand = +b.dataset.s; speichern(); ampel(); };
-    $("#kwLEmpf", el).oninput = ev => { E().empf = +ev.target.value; speichern(); };
-    $("#kwLGlatt", el).onclick = ev => { const b = ev.target.closest("button"); if (!b) return; E().glatt = b.dataset.g; speichern(); $$("#kwLGlatt button", el).forEach(x => x.classList.toggle("an", x === b)); };
-    $("#kwLTon", el).onclick = () => { E().ton = !E().ton; speichern(); zeichne(); };
+    const hand = x => { E().hand = x; speichern(); ampel(); $$("#kwLHand button", el).forEach(b => b.classList.toggle("an", +b.dataset.s === x)); };
+    $(".kw-l-ampel", el).onclick = ev => { const b = ev.target.closest(".kw-l-lampe"); if (!b || mic) return; hand(+b.dataset.s); };
+    $("#kwLHand", el)?.addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) hand(+b.dataset.s); });
+    $("#kwLEmpf", el)?.addEventListener("input", ev => { E().empf = +ev.target.value; speichern(); });
+    $("#kwLEinst", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Lautstärke</div>
+      <div class="kw-pop-zeile"><span>Reaktion</span><div class="kw-seg klein" id="kwLGlatt">${Object.keys(TAU).map(k => `<button data-g="${k}" class="${E().glatt === k ? "an" : ""}">${{ kurz: "Schnell", mittel: "Mittel", lang: "Ruhig" }[k]}</button>`).join("")}</div></div>
+      <label class="kw-pop-schalter"><input type="checkbox" data-k="ton" ${E().ton ? "checked" : ""}><span></span>Gong bei Rot</label>`, p => {
+      p.onclick = ev2 => { const b = ev2.target.closest("[data-g]"); if (!b) return; E().glatt = b.dataset.g; speichern(); $$("[data-g]", p).forEach(x => x.classList.toggle("an", x === b)); };
+      p.onchange = ev2 => { if (ev2.target.dataset.k) { E()[ev2.target.dataset.k] = ev2.target.checked; speichern(); } };
+    });
     /* Schwellen direkt am Balken verschieben */
     $$(".kw-l-marke", el).forEach(m => m.onpointerdown = ev => {
       ev.preventDefault();
@@ -88,7 +100,7 @@
   }
 
   KL.werkzeug("laut", {
-    name: "Lautstärke",
+    name: "Lautstärke", ic: "M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11",
     zeige(seite) { el = seite; zeichne(); if (mic) schleife(); },
     weg() { micAus(); el = null; stufe = 0; pegel = 0; },
   });

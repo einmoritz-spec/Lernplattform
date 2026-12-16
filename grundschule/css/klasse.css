@@ -1,11 +1,46 @@
 /* Klassenwerkzeuge (js/klasse/): Timer, Lautstärke, Arbeitsform, Ablauf, Namen ziehen, Gruppen, Klassenliste.
+   Aufbau jedes Werkzeugs: große Bühne (.kw-buehne) + eine Steuerleiste unten (.kw-dock).
+   Vollbild (body.kw-voll): nur das Werkzeug; Steuer- und Werkzeugleiste blenden sich nach kurzer Ruhe aus (body.kw-ruhig).
    Groß und gut lesbar an Smartboard und Beamer, ruhig in der Gestaltung; alles über die Portal-Variablen, damit der dunkle Modus passt. */
 
-body.kw-modus{--kw-h:calc(100dvh - var(--kopf) - var(--unter))}
+body.kw-modus{--kw-h:calc(100dvh - var(--kopf) - var(--unter));--kw-pad:clamp(14px,2.2vw,32px)}
 body.kw-modus.kopf-weg #kopf{position:fixed;left:0;right:0}
 body.kw-modus.kopf-weg{--kw-h:100dvh}
-.kw-seite{min-height:var(--kw-h);box-sizing:border-box;padding:clamp(14px,2.2vw,32px) clamp(14px,3vw,44px);display:flex;flex-direction:column}
+.kw-seite{min-height:var(--kw-h);box-sizing:border-box;padding:var(--kw-pad) clamp(14px,3vw,44px);display:flex;flex-direction:column}
 .kw-seite>*{flex:1}
+.kw-werk{display:flex;flex-direction:column;gap:clamp(12px,2vh,24px);min-height:0}
+.kw-buehne{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+
+/* ---------- Steuerleiste unten ---------- */
+.kw-dock{flex:none;align-self:center;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px 14px;max-width:100%;box-sizing:border-box;
+  background:var(--karte);border-radius:22px;padding:8px 10px;box-shadow:0 8px 30px rgba(30,38,51,.09),0 0 0 1px var(--linie);transition:opacity .45s,transform .45s}
+.kw-dock-gruppe{display:flex;align-items:center;gap:8px}
+.kw-dock-regler{display:flex;align-items:center;gap:8px;font:700 13.5px Nunito,sans-serif;color:var(--grau);padding:0 6px}
+.kw-dock-regler svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kw-dock-regler input{width:150px;accent-color:var(--akzent)}
+
+/* ---------- Vollbild ---------- */
+body.kw-voll{--kw-h:100dvh;--kw-pad:clamp(16px,2.6vh,34px)}
+body.kw-voll #kopf{display:none}
+body.kw-voll .kw-dock{position:fixed;z-index:60;left:0;right:0;margin-inline:auto;width:fit-content;bottom:max(16px,env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}
+body.kw-voll.kw-ruhig .kw-dock{opacity:0;transform:translateY(18px);pointer-events:none}
+body.kw-voll.kw-ruhig{cursor:none}
+.kw-vl{position:fixed;z-index:70;top:max(12px,env(safe-area-inset-top));left:0;right:0;margin-inline:auto;width:fit-content;display:flex;align-items:center;gap:4px;background:var(--karte);border-radius:18px;padding:5px;
+  box-shadow:0 8px 30px rgba(30,38,51,.13),0 0 0 1px var(--linie);transition:opacity .45s,transform .45s;max-width:calc(100vw - 24px)}
+.kw-vl[hidden]{display:none}
+.kw-vl nav{display:flex;gap:2px;overflow:hidden}
+.kw-vl a{display:flex;align-items:center;gap:7px;height:38px;padding:0 12px;border-radius:13px;color:var(--grau);font:700 14px Nunito,sans-serif;text-decoration:none;white-space:nowrap}
+.kw-vl a:hover{color:var(--tinte);background:var(--flaeche)}
+.kw-vl a.aktiv{background:var(--akzent-hell);color:var(--akzent)}
+.kw-vl svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kw-vl button{position:relative;width:38px;height:38px;border:0;border-radius:13px;background:none;color:var(--grau);display:grid;place-items:center;cursor:pointer;margin-left:2px}
+.kw-vl button:hover{background:var(--flaeche);color:var(--tinte)}
+body.kw-ruhig .kw-vl{opacity:0;transform:translateY(-14px);pointer-events:none}
+.kw-mini-timer{position:fixed;z-index:71;top:max(14px,env(safe-area-inset-top));right:18px;display:flex;align-items:center;gap:8px;background:var(--karte);border-radius:16px;padding:7px 14px 7px 10px;
+  box-shadow:0 6px 22px rgba(30,38,51,.14);color:var(--tinte);text-decoration:none;font:800 clamp(20px,2vw,30px) Nunito,sans-serif;font-variant-numeric:tabular-nums}
+.kw-mini-timer svg{width:1em;height:1em;fill:none;stroke:var(--akzent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kw-mini-timer.fertig{color:#b8650c;animation:kwPuls 1.6s ease-in-out 3}
+.kw-mini-timer[hidden]{display:none}
 
 /* Unterleiste rechts: Klassenwahl, Vollbild */
 .kw-rechts{gap:8px}
@@ -22,30 +57,33 @@ body.kw-modus.kopf-weg{--kw-h:100dvh}
 .kw-timer-chip.fertig{background:#fde7c6;color:#9a5a00;animation:kwPuls 1.6s ease-in-out 3}
 .kw-timer-chip[hidden]{display:none}
 
-/* gemeinsame Bedienelemente */
+/* ---------- gemeinsame Bedienelemente ---------- */
 .kw-seite svg{flex:none}
-.kw-knopf{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border-radius:11px;border:0;cursor:pointer;font:700 15px/1 Nunito,system-ui,sans-serif;color:var(--tinte);background:var(--flaeche);text-decoration:none;white-space:nowrap}
+.kw-knopf{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 16px;border-radius:12px;border:0;cursor:pointer;font:700 15px/1 Nunito,system-ui,sans-serif;color:var(--tinte);background:var(--flaeche);text-decoration:none;white-space:nowrap;transition:filter .15s,background .15s}
 .kw-knopf:hover{filter:brightness(.97)}
 .kw-knopf svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .kw-knopf.haupt{background:var(--akzent);color:#fff}
-.kw-knopf.gross{height:clamp(46px,5.2vh,58px);padding:0 clamp(18px,2vw,30px);font-size:clamp(16px,1.5vw,20px);border-radius:14px}
+.kw-knopf.an{background:var(--akzent-hell);color:var(--akzent)}
+.kw-knopf.gross{height:clamp(46px,5.4vh,58px);min-width:clamp(130px,11vw,170px);padding:0 clamp(18px,2vw,28px);font-size:clamp(16px,1.4vw,20px);border-radius:15px}
 .kw-knopf.gross svg{width:22px;height:22px}
 .kw-knopf.leise{background:none;color:var(--grau)}
 .kw-knopf.gefahr{background:#fbe3df;color:#b23a27}
-.kw-rund{position:relative;width:44px;height:44px;flex:none;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;background:var(--flaeche);color:var(--grau)}
-.kw-rund:hover{color:var(--tinte)}
+.kw-rund{position:relative;width:44px;height:44px;flex:none;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;background:var(--flaeche);color:var(--grau);transition:background .15s,color .15s}
+.kw-rund:hover{color:var(--tinte);background:color-mix(in srgb,var(--tinte) 8%,var(--flaeche))}
 .kw-rund.an{background:var(--akzent-hell);color:var(--akzent)}
+.kw-rund.leise{background:none}
+.kw-rund.leise:hover{background:var(--flaeche)}
 .kw-rund svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .kw-mini{position:relative;border:0;background:none;color:var(--hell);cursor:pointer;width:28px;height:28px;border-radius:8px;display:inline-grid;place-items:center;font:800 12px Nunito,sans-serif;vertical-align:middle}
 .kw-mini:hover{color:var(--tinte);background:var(--flaeche)}
 .kw-mini.an{color:var(--akzent)}
 .kw-mini svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.kw-seg{display:inline-flex;background:var(--flaeche);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap}
-.kw-seg button{border:0;background:none;cursor:pointer;font:700 14.5px Nunito,sans-serif;color:var(--grau);padding:8px 14px;border-radius:9px;white-space:nowrap}
+.kw-seg{display:inline-flex;background:var(--flaeche);border-radius:13px;padding:3px;gap:2px;flex-wrap:wrap}
+.kw-seg button{border:0;background:none;cursor:pointer;font:700 14.5px Nunito,sans-serif;color:var(--grau);padding:0 14px;height:38px;border-radius:10px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
 .kw-seg button:hover{color:var(--tinte)}
-.kw-seg button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(30,38,51,.12)}
+.kw-seg button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(30,38,51,.13)}
 .kw-seg button[hidden]{display:none}
-.kw-seg.klein button{font-size:13px;padding:5px 10px}
+.kw-seg.klein button{font-size:13px;height:30px;padding:0 10px}
 .kw-schalter{position:relative;display:inline-block;width:38px;height:22px;cursor:pointer}
 .kw-schalter input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
 .kw-schalter span{position:absolute;inset:0;border-radius:11px;background:var(--linie);transition:background .2s}
@@ -59,11 +97,12 @@ body.kw-modus.kopf-weg{--kw-h:100dvh}
 .kw-l-neu input,.kw-pop-neu input,.kw-pop textarea,.kw-li-hinzu input{font:600 15px Nunito,sans-serif;color:var(--tinte);background:var(--karte);border:1.5px solid var(--linie);border-radius:10px;padding:9px 12px;outline:none;min-width:0}
 .kw-l-neu input:focus,.kw-pop-neu input:focus,.kw-pop textarea:focus,.kw-li-hinzu input:focus{border-color:var(--akzent)}
 
-/* Popover */
-.kw-pop{position:fixed;z-index:80;min-width:240px;max-width:min(360px,calc(100vw - 16px));max-height:70vh;overflow:auto;background:var(--karte);border-radius:14px;box-shadow:0 12px 40px rgba(30,38,51,.18),0 0 0 1px var(--linie);padding:12px;display:flex;flex-direction:column;gap:10px;animation:kwPop .14s ease-out}
-.kw-pop-titel{font-weight:800;font-size:14px}
+/* Popover (öffnet unter oder über dem Knopf) */
+.kw-pop{position:fixed;z-index:80;min-width:250px;max-width:min(360px,calc(100vw - 16px));max-height:70vh;overflow:auto;background:var(--karte);border-radius:16px;box-shadow:0 14px 44px rgba(30,38,51,.2),0 0 0 1px var(--linie);padding:14px;display:flex;flex-direction:column;gap:12px;animation:kwPop .14s ease-out}
+.kw-pop.oben{animation-name:kwPopOben}
+.kw-pop-titel{font-weight:800;font-size:14.5px}
 .kw-pop-text{font-size:13.5px;color:var(--grau);line-height:1.45}
-.kw-pop-zeile{display:flex;flex-direction:column;gap:5px}
+.kw-pop-zeile{display:flex;flex-direction:column;gap:6px}
 .kw-pop-zeile>span{font-size:12px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.05em}
 .kw-pop-neu{display:flex;gap:6px}
 .kw-pop-neu input{flex:1}
@@ -75,124 +114,162 @@ body.kw-modus.kopf-weg{--kw-h:100dvh}
 .kw-pop-eintrag.gefahr{color:#b23a27}
 .kw-pop-team{display:flex;align-items:center}
 .kw-pop-leer{color:var(--hell);font-size:13.5px}
-.kw-pop-schalter{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;cursor:pointer}
+.kw-pop-schalter{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;cursor:pointer;line-height:1.3}
 .kw-pop-schalter input{position:absolute;opacity:0;width:0}
 .kw-pop-schalter span{position:relative;width:38px;height:22px;border-radius:11px;background:var(--linie);flex:none;transition:background .2s}
 .kw-pop-schalter span::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}
 .kw-pop-schalter input:checked+span{background:var(--akzent)}
 .kw-pop-schalter input:checked+span::after{transform:translateX(16px)}
+.kw-farbwahl{display:flex;gap:8px}
+.kw-farbwahl button{position:relative;width:32px;height:32px;border-radius:50%;border:0;background:var(--f);cursor:pointer;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.kw-farbwahl button.an{box-shadow:0 0 0 3px var(--karte),0 0 0 5px var(--f)}
 @keyframes kwPop{from{opacity:0;transform:translateY(-4px)}}
+@keyframes kwPopOben{from{opacity:0;transform:translateY(4px)}}
 @keyframes kwPuls{50%{transform:scale(1.06)}}
+@keyframes kwRein{from{opacity:0;transform:translateY(10px) scale(.97)}}
 
 /* ---------- Timer ---------- */
-.kw-timer{display:flex;align-items:center;justify-content:center;gap:clamp(24px,5vw,80px)}
-.kw-t-scheibe{width:min(62vh,46vw);aspect-ratio:1;flex:none;touch-action:none;cursor:grab}
-.kw-t-scheibe svg{width:100%;height:100%;display:block}
-.kw-t-rand{fill:var(--karte);stroke:var(--linie);stroke-width:2;filter:drop-shadow(0 6px 18px rgba(30,38,51,.12))}
-.kw-t-rest{fill:var(--akzent);opacity:.82;transition:fill .6s}
-.knapp .kw-t-rest{fill:#f0a01c}
-.fertig .kw-t-rest{fill:var(--hell)}
-.kw-t-striche line{stroke:var(--hell);stroke-width:1}
-.kw-t-striche line.lang{stroke:var(--grau);stroke-width:2}
-.kw-t-zahlen text{font:800 11px Nunito,sans-serif;fill:var(--grau);text-anchor:middle}
-.kw-t-knauf{fill:var(--karte);stroke:var(--linie);stroke-width:2}
-.stoppuhr .kw-t-scheibe{cursor:default}
-.kw-t-bedien{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(14px,2.4vh,26px)}
-.kw-t-zahl{font:800 clamp(64px,11vw,170px)/.95 Nunito,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em;cursor:text;min-width:3.2ch}
+.kw-timer{--tf:#3d7be0}
+.kw-timer .kw-buehne{gap:clamp(24px,5vw,96px)}
+.kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 100px),48vw);aspect-ratio:1;flex:none;touch-action:none;cursor:grab;user-select:none}
+body.kw-voll .kw-t-uhr{height:min(calc(100dvh - 2 * var(--kw-pad)),52vw)}
+.laeuft .kw-t-uhr,.stoppuhr .kw-t-uhr{cursor:default}
+.kw-t-uhr svg{width:100%;height:100%;display:block;overflow:visible;stroke:none}
+.kw-t-rand{fill:url(#kwTRand);filter:drop-shadow(0 14px 30px rgba(30,38,51,.13)) drop-shadow(0 2px 4px rgba(30,38,51,.06))}
+.kw-t-r1{stop-color:#ffffff}.kw-t-r2{stop-color:#e9e6df}
+.kw-t-gesicht{fill:var(--karte)}
+.kw-t-spur{fill:url(#kwTSpur)}
+.kw-t-s1{stop-color:color-mix(in srgb,var(--tf) 7%,var(--karte))}.kw-t-s2{stop-color:color-mix(in srgb,var(--tf) 13%,var(--karte))}
+.kw-t-rest{fill:url(#kwTVerlauf);transition:fill .6s}
+.kw-t-v1{stop-color:color-mix(in srgb,var(--tf) 78%,#fff);transition:stop-color .6s}.kw-t-v2{stop-color:var(--tf);transition:stop-color .6s}
+.knapp .kw-t-v1{stop-color:#f6c072}.knapp .kw-t-v2{stop-color:#e98a1f}
+.kw-t-zeiger{stroke:color-mix(in srgb,var(--tf) 55%,#14181f);stroke-width:2.2;stroke-linecap:round}
+.knapp .kw-t-zeiger{stroke:#9a5300}
+.kw-t-griff{fill:var(--karte);stroke:color-mix(in srgb,var(--tf) 55%,#14181f);stroke-width:2.2;filter:drop-shadow(0 1px 2.5px rgba(30,38,51,.28));cursor:grab}
+.kw-t-kappe{fill:url(#kwTKappe);filter:drop-shadow(0 1px 2px rgba(30,38,51,.35))}
+.kw-t-k1{stop-color:#ffffff}.kw-t-k2{stop-color:#d9dde3}
+.kw-t-kappe-punkt{fill:color-mix(in srgb,var(--tf) 55%,#14181f)}
+.kw-t-striche line{stroke:var(--tinte);stroke-linecap:round}
+.kw-t-striche .klein{stroke-width:.55;opacity:.28}
+.kw-t-striche .mittel{stroke-width:.9;opacity:.55}
+.kw-t-striche .gross{stroke-width:1.7;opacity:.9}
+.kw-t-zahlen text{font:600 11.5px Nunito,system-ui,sans-serif;fill:var(--tinte);opacity:.82;text-anchor:middle;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.fertig .kw-t-spur{animation:kwBlink 1.2s ease-in-out 4}
+@keyframes kwBlink{50%{opacity:.35}}
+.kw-t-anzeige{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+.kw-t-zahl{font:700 clamp(72px,12vw,250px)/.92 Nunito,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:var(--tinte);cursor:text;white-space:nowrap}
+.laeuft .kw-t-zahl,.stoppuhr .kw-t-zahl{cursor:default}
 .kw-t-zahl.fertig{color:#d9851a;animation:kwPuls 1.4s ease-in-out 3}
-.kw-t-zahl input{font:inherit;letter-spacing:inherit;width:4.4ch;border:0;border-bottom:3px solid var(--akzent);background:none;color:var(--tinte);outline:none;padding:0}
-.kw-t-vor{display:flex;flex-wrap:wrap;gap:6px;max-width:640px}
-.kw-t-vor button{border:0;cursor:pointer;min-width:52px;height:44px;padding:0 12px;border-radius:11px;background:var(--flaeche);color:var(--tinte);font:800 17px Nunito,sans-serif;display:flex;align-items:baseline;justify-content:center;gap:3px}
-.kw-t-vor button small{font-size:11px;color:var(--hell);font-weight:700}
+.kw-t-zahl input{font:inherit;letter-spacing:inherit;width:4.2ch;border:0;border-bottom:4px solid var(--akzent);background:none;color:var(--tinte);outline:none;padding:0;text-align:center}
+.kw-t-info{font:700 clamp(17px,1.7vw,30px)/1.2 Nunito,sans-serif;color:var(--grau);min-height:1.2em}
+.kw-t-info.fertig{color:#d9851a;font-weight:800}
+.ohne-ziffern .kw-t-anzeige{display:none}
+.kw-t-vor{display:flex;flex-wrap:wrap;justify-content:center;gap:3px}
+.kw-t-vor button{border:0;cursor:pointer;min-width:46px;height:40px;padding:0 9px;border-radius:11px;background:none;color:var(--tinte);font:800 16px Nunito,sans-serif;display:flex;align-items:baseline;justify-content:center;gap:2px;line-height:40px}
+.kw-t-vor button small{font-size:10.5px;color:var(--hell);font-weight:700}
+.kw-t-vor button:hover{background:var(--flaeche)}
 .kw-t-vor button.an{background:var(--akzent-hell);color:var(--akzent)}
 .kw-t-vor button.an small{color:var(--akzent)}
-.stoppuhr .kw-t-vor{visibility:hidden}
-.stoppuhr #kwTMinus,.stoppuhr #kwTPlus{display:none}
-.kw-t-knoepfe{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.stoppuhr .kw-t-vor,.stoppuhr .kw-t-nur-ab{display:none}
 
 /* ---------- Lautstärke ---------- */
-.kw-laut{display:flex;align-items:center;justify-content:center;gap:clamp(28px,6vw,96px)}
-.kw-l-ampel{display:flex;flex-direction:column;gap:min(2.4vh,20px);padding:min(3vh,26px);background:#2d323b;border-radius:min(6vh,48px);box-shadow:0 14px 40px rgba(30,38,51,.22),inset 0 0 0 3px #1e2633}
-.kw-l-lampe{width:min(19vh,170px);aspect-ratio:1;border-radius:50%;border:3px solid #1e2633;cursor:pointer;opacity:.22;transition:opacity .35s,box-shadow .35s,transform .35s}
+.kw-laut .kw-buehne{gap:clamp(30px,6vw,120px)}
+.kw-l-ampel{display:flex;flex-direction:column;gap:min(2.2vh,18px);padding:min(2.4vh,22px);background:linear-gradient(160deg,#3b414b,#22262c);border-radius:min(7vh,56px);box-shadow:0 18px 44px rgba(30,38,51,.26),inset 0 1px 0 rgba(255,255,255,.08)}
+.kw-l-lampe{width:min(calc((var(--kw-h) - 2 * var(--kw-pad) - 190px) / 3.3),190px);min-width:64px;aspect-ratio:1;border-radius:50%;border:0;cursor:pointer;transition:background .35s,box-shadow .35s,transform .35s;box-shadow:inset 0 4px 12px rgba(0,0,0,.45)}
+body.kw-voll .kw-l-lampe{width:min(calc((100dvh - 2 * var(--kw-pad) - 90px) / 3.3),230px)}
 .mit-mic .kw-l-lampe{cursor:default}
-.kw-l-lampe.rot{background:radial-gradient(circle at 35% 35%,#ff8f7d,#e2513b 60%,#b23a27)}
-.kw-l-lampe.gelb{background:radial-gradient(circle at 35% 35%,#ffe48a,#f6c445 60%,#d49c16)}
-.kw-l-lampe.gruen{background:radial-gradient(circle at 35% 35%,#8fe3a9,#3fbf6a 60%,#23935a)}
-.kw-l-lampe.an{opacity:1;transform:scale(1.02)}
-.kw-l-lampe.rot.an{box-shadow:0 0 44px #e2513b}
-.kw-l-lampe.gelb.an{box-shadow:0 0 44px #f6c445}
-.kw-l-lampe.gruen.an{box-shadow:0 0 44px #3fbf6a}
-.kw-l-rechts{display:flex;flex-direction:column;gap:22px;width:min(520px,42vw)}
-.kw-l-hinweis{font-size:14px;color:var(--grau);min-height:1em}
+.kw-l-lampe.rot{background:radial-gradient(circle at 40% 36%,#6b2e28,#3d1b18 70%)}
+.kw-l-lampe.gelb{background:radial-gradient(circle at 40% 36%,#6a5524,#3a2f14 70%)}
+.kw-l-lampe.gruen{background:radial-gradient(circle at 40% 36%,#285a3b,#15301f 70%)}
+.kw-l-lampe.an{transform:scale(1.03)}
+.kw-l-lampe.rot.an{background:radial-gradient(circle at 38% 34%,#ffc1b6 0,#f4644f 36%,#c9382a 78%);box-shadow:0 0 0 5px rgba(244,100,79,.18),0 0 70px rgba(244,100,79,.7)}
+.kw-l-lampe.gelb.an{background:radial-gradient(circle at 38% 34%,#fff1bd 0,#f8c63f 38%,#d39a10 80%);box-shadow:0 0 0 5px rgba(248,198,63,.2),0 0 70px rgba(248,198,63,.7)}
+.kw-l-lampe.gruen.an{background:radial-gradient(circle at 38% 34%,#c4f5d3 0,#43c672 38%,#1f8f52 80%);box-shadow:0 0 0 5px rgba(67,198,114,.2),0 0 70px rgba(67,198,114,.65)}
+.kw-l-rechts{display:flex;flex-direction:column;gap:clamp(20px,3vh,36px);width:min(600px,42vw)}
+.kw-l-status b{display:block;font:800 clamp(46px,6.6vw,130px)/1 Nunito,sans-serif;letter-spacing:-.02em;transition:color .35s}
+.kw-l-status span{display:block;margin-top:.4em;font:700 clamp(18px,1.9vw,32px)/1.2 Nunito,sans-serif;color:var(--grau)}
+[data-stufe=gruen] .kw-l-status b{color:#1f8f52}
+[data-stufe=gelb] .kw-l-status b{color:#c48a00}
+[data-stufe=rot] .kw-l-status b{color:#d0392a}
+.kw-l-hinweis{font-size:14px;color:var(--grau)}
 .kw-l-hinweis:empty{display:none}
-.kw-l-skala{position:relative;padding:14px 0 6px}
-.kw-l-skala.aus{opacity:.35;pointer-events:none}
-.kw-l-balken{height:26px;border-radius:13px;overflow:hidden;background:linear-gradient(90deg,#d7f0e0,#fdf0c4 50%,#fbd9d3)}
-.kw-l-fuell{display:block;height:100%;width:0;background:linear-gradient(90deg,#3fbf6a,#f6c445 55%,#e2513b);border-radius:13px;transition:width .08s linear}
-.kw-l-marke{position:absolute;top:4px;width:6px;height:46px;margin-left:-3px;border-radius:3px;cursor:ew-resize;touch-action:none;box-shadow:0 0 0 2px var(--karte)}
+.kw-l-skala{position:relative;padding:10px 0 4px}
+.kw-l-balken{height:22px;border-radius:11px;overflow:hidden;background:linear-gradient(90deg,#d7f0e0,#fdf0c4 50%,#fbd9d3)}
+.kw-l-fuell{display:block;height:100%;width:0;background:linear-gradient(90deg,#3fbf6a,#f6c445 55%,#e2513b);border-radius:11px;transition:width .08s linear}
+.kw-l-marke{position:absolute;top:2px;width:6px;height:38px;margin-left:-3px;border-radius:3px;cursor:ew-resize;touch-action:none;box-shadow:0 0 0 2px var(--karte)}
 .kw-l-marke.gelb{background:#d49c16}
 .kw-l-marke.rot{background:#b23a27}
-.kw-l-marke::before{content:"";position:absolute;inset:-6px -10px}
-.kw-l-einst{display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap}
-.kw-l-einst label,.kw-l-einst>div{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.05em}
-.kw-l-einst input[type=range]{width:180px;accent-color:var(--akzent)}
+.kw-l-marke::before{content:"";position:absolute;inset:-6px -12px}
+.kw-l-punkt{width:12px;height:12px;border-radius:50%;display:inline-block}
+.kw-l-punkt.gruen{background:#3fbf6a}.kw-l-punkt.gelb{background:#f6c445}.kw-l-punkt.rot{background:#e2513b}
 
 /* ---------- Arbeitsform ---------- */
-.kw-arbeit{display:flex;flex-direction:column;gap:clamp(10px,2vh,22px)}
-.kw-a-buehne{flex:1;display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,48px)}
-.kw-a-karte{display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--karte);border-radius:28px;padding:clamp(14px,2.4vh,28px) clamp(18px,2.4vw,36px) clamp(12px,2vh,22px);box-shadow:0 10px 34px rgba(30,38,51,.10);animation:kwRein .3s ease-out both}
-.kw-a-karte svg{width:min(36vh,24vw);height:auto}
-.n3 .kw-a-karte svg{width:min(30vh,19vw)}
-.kw-a-karte b{font-size:clamp(22px,2.6vw,40px);font-weight:800}
-.kw-a-karte.k-sozial{border-top:8px solid #7fa8ef}
-.kw-a-karte.k-laut{border-top:8px solid #f2c45a}
-.kw-a-karte.k-weiter{border-top:8px solid #8fd0a4}
+.kw-arbeit .kw-buehne{flex-direction:column;gap:clamp(14px,3vh,34px)}
+.kw-a-karten{display:flex;align-items:stretch;justify-content:center;gap:clamp(16px,3vw,48px);flex-wrap:wrap}
+.kw-a-karte{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:var(--karte);border-radius:30px;padding:clamp(14px,2.4vh,28px) clamp(18px,2.4vw,36px) clamp(12px,2vh,24px);box-shadow:0 10px 34px rgba(30,38,51,.10);animation:kwRein .3s ease-out both;border-top:9px solid transparent}
+.kw-a-karte svg{width:min(calc((var(--kw-h) - 2 * var(--kw-pad)) * .4),25vw);height:auto}
+.n3 .kw-a-karte svg{width:min(calc((var(--kw-h) - 2 * var(--kw-pad)) * .36),20vw)}
+body.kw-voll .kw-a-karte svg{width:min(52vh,28vw)}
+body.kw-voll .n3 .kw-a-karte svg{width:min(46vh,22vw)}
+.kw-a-karte b{font-size:clamp(22px,2.6vw,44px);font-weight:800;text-align:center}
+.kw-a-karte.k-sozial{border-top-color:#7fa8ef}
+.kw-a-karte.k-laut{border-top-color:#f2c45a}
+.kw-a-karte.k-weiter{border-top-color:#8fd0a4}
 .kw-a-leer{color:var(--hell);font-size:20px;font-weight:700}
-.kw-a-auftrag{flex:none;text-align:center;font:700 clamp(20px,2.4vw,38px)/1.3 Andika,Nunito,sans-serif;outline:none;padding:6px 12px;border-radius:12px;min-height:1.3em}
+.kw-a-auftrag{max-width:min(1100px,92%);text-align:center;font:700 clamp(22px,2.6vw,44px)/1.3 Andika,Nunito,sans-serif;outline:none;padding:6px 16px;border-radius:14px;min-height:1.3em;min-width:8em}
 .kw-a-auftrag:empty::before{content:attr(data-leer);color:var(--hell);font-weight:600}
+.kw-a-auftrag:hover{background:color-mix(in srgb,var(--karte) 60%,transparent)}
 .kw-a-auftrag:focus{background:var(--karte);box-shadow:0 0 0 2px var(--akzent-hell)}
-.kw-a-mini{position:fixed;right:20px;bottom:20px;flex:none}
-.kw-a-mini a{display:flex;align-items:center;gap:8px;background:var(--karte);border-radius:16px;padding:8px 14px;box-shadow:0 6px 20px rgba(30,38,51,.14);color:var(--tinte);text-decoration:none;font:800 24px Nunito,sans-serif;font-variant-numeric:tabular-nums}
-.kw-a-mini svg{width:24px;height:24px;fill:none;stroke:var(--akzent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.kw-a-leiste{flex:none;position:relative;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;background:var(--karte);border-radius:18px;padding:12px 16px 10px;box-shadow:0 1px 3px rgba(30,38,51,.08)}
-.kw-a-leiste.zu{padding:0;background:none;box-shadow:none;min-height:30px}
+body.kw-voll .kw-a-auftrag:empty{visibility:hidden}
+.kw-a-leiste{gap:6px 18px;padding:8px 12px 6px;align-items:flex-start}
+.kw-a-leiste.zu{padding:4px}
 .kw-a-leiste.zu .kw-a-gruppe{display:none}
-.kw-a-klapp{position:absolute;right:8px;top:6px;width:30px;height:30px;border:0;background:none;color:var(--hell);cursor:pointer;border-radius:8px;display:grid;place-items:center}
-.kw-a-klapp:hover{background:var(--flaeche);color:var(--tinte)}
-.kw-a-klapp svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
-.kw-a-gruppe>span{display:block;font-size:11px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.06em;margin:0 0 4px 4px}
-.kw-a-gruppe>div{display:flex;gap:4px}
-.kw-a-gruppe button{border:0;background:none;cursor:pointer;width:76px;padding:4px 2px 6px;border-radius:12px;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--grau)}
-.kw-a-gruppe button svg{width:46px;height:46px}
+.kw-a-klapp{width:34px;height:34px;align-self:center}
+.kw-a-gruppe>span{display:block;font-size:11px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.06em;margin:0 0 3px 6px}
+.kw-a-gruppe>div{display:flex;gap:3px}
+.kw-a-gruppe button{border:0;background:none;cursor:pointer;width:74px;padding:4px 2px 6px;border-radius:13px;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--grau)}
+.kw-a-gruppe button svg{width:44px;height:44px}
 .kw-a-gruppe button small{font:700 11px/1.2 Nunito,sans-serif;text-align:center;hyphens:manual;overflow-wrap:anywhere}
 .kw-a-gruppe button:hover{background:var(--flaeche)}
 .kw-a-gruppe button.an{background:var(--akzent-hell);color:var(--akzent)}
-@keyframes kwRein{from{opacity:0;transform:translateY(10px) scale(.97)}}
 
 /* ---------- Ablauf ---------- */
-.kw-ablauf{display:flex;flex-direction:column;gap:clamp(14px,2.6vh,30px)}
+.kw-ablauf{gap:clamp(14px,2.6vh,30px)}
 .kw-ab-kopf{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 .kw-ab-kopf>div:first-child{display:flex;flex-direction:column;line-height:1.1}
-.kw-ab-kopf>div:first-child b{font-size:clamp(28px,3.4vw,52px);font-weight:800}
-.kw-ab-kopf>div:first-child span{font-size:clamp(15px,1.5vw,22px);color:var(--grau);font-weight:700}
-.kw-ab-uhr{font:800 clamp(34px,4.4vw,68px) Nunito,sans-serif;font-variant-numeric:tabular-nums;color:var(--akzent);margin-left:auto}
+.kw-ab-kopf>div:first-child b{font-size:clamp(28px,3.4vw,56px);font-weight:800}
+.kw-ab-kopf>div:first-child span{font-size:clamp(15px,1.5vw,24px);color:var(--grau);font-weight:700}
+.kw-ab-uhr{display:flex;align-items:center;gap:clamp(10px,1.2vw,20px);margin-left:auto;font:800 clamp(34px,4.4vw,72px) Nunito,sans-serif;font-variant-numeric:tabular-nums;color:var(--tinte);letter-spacing:-.02em}
+.kw-ab-analog{width:clamp(64px,6.4vw,118px);height:auto;stroke:none;fill:none}
+.kw-ab-analog .blatt{fill:var(--karte);stroke:var(--linie);stroke-width:1.5;filter:drop-shadow(0 3px 8px rgba(30,38,51,.1))}
+.kw-ab-analog line{stroke-linecap:round}
+.kw-ab-analog .g{stroke:var(--tinte);stroke-width:2}
+.kw-ab-analog .k{stroke:var(--hell);stroke-width:.9}
+.kw-ab-analog .std{stroke:var(--tinte);stroke-width:5}
+.kw-ab-analog .min{stroke:var(--tinte);stroke-width:3.2}
+.kw-ab-analog .sek{stroke:#e2513b;stroke-width:1.3}
+.kw-ab-analog .mitte{fill:var(--tinte)}
 .kw-ab-werkz{display:flex;gap:8px;align-items:center}
 .kw-ab-werkz .gemerkt{background:#d7f0e0;color:#17693f}
-.kw-ab-karten{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(150px,13vw,210px),1fr));gap:clamp(10px,1.4vw,20px);align-content:start}
-.kw-ab-karte{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:clamp(14px,2vh,22px) 10px clamp(12px,1.6vh,18px);background:var(--karte);border-radius:20px;box-shadow:0 1px 3px rgba(30,38,51,.08);cursor:pointer;text-align:center;border:3px solid transparent;transition:transform .25s,opacity .25s,border-color .25s}
-.kw-ab-sym{width:clamp(64px,6.2vw,96px);aspect-ratio:1;border-radius:22px;display:grid;place-items:center;background:color-mix(in srgb,var(--f) 16%,var(--karte));color:var(--f)}
+.kw-ab-karten{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(150px,13vw,220px),1fr));gap:clamp(10px,1.4vw,22px);align-content:start}
+.kw-ab-karte{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:clamp(14px,2vh,22px) 10px clamp(12px,1.6vh,18px);background:var(--karte);border-radius:22px;box-shadow:0 1px 3px rgba(30,38,51,.08);cursor:pointer;text-align:center;border:3px solid transparent;transition:transform .25s,opacity .25s,border-color .25s}
+.kw-ab-sym{width:clamp(64px,6.2vw,100px);aspect-ratio:1;border-radius:24px;display:grid;place-items:center;background:color-mix(in srgb,var(--f) 15%,var(--karte));color:var(--f)}
 .kw-ab-sym svg{width:58%;height:58%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.kw-ab-karte b{font-size:clamp(15px,1.35vw,21px);font-weight:800;line-height:1.2;outline:none}
+.kw-ab-karte b{font-size:clamp(15px,1.35vw,22px);font-weight:800;line-height:1.2;outline:none}
 .kw-ab-karte small{font-weight:700;color:var(--grau);font-size:clamp(12px,1vw,15px);font-variant-numeric:tabular-nums}
-.kw-ab-karte.jetzt{border-color:var(--f);transform:scale(1.05);box-shadow:0 10px 30px color-mix(in srgb,var(--f) 30%,transparent)}
-.kw-ab-karte.vorbei{opacity:.45}
+.kw-ab-karte.jetzt{border-color:var(--f);transform:scale(1.05);box-shadow:0 12px 32px color-mix(in srgb,var(--f) 28%,transparent);z-index:1}
+.kw-ab-karte.vorbei{opacity:.42}
+.kw-ab-rest{width:88%;display:flex;flex-direction:column;align-items:center;gap:5px;margin-top:2px}
+.kw-ab-fort{width:100%;height:8px;border-radius:4px;background:color-mix(in srgb,var(--f) 15%,var(--flaeche));overflow:hidden}
+.kw-ab-fort i{display:block;height:100%;border-radius:4px;background:var(--f)}
+.kw-ab-rest span{font:800 clamp(12px,1vw,16px) Nunito,sans-serif;color:var(--f)}
 .kw-ab-haken{position:absolute;top:10px;right:10px;width:26px;height:26px;border-radius:50%;background:#3fbf6a;display:grid;place-items:center}
 .kw-ab-haken svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .bearbeiten .kw-ab-karte{cursor:default;transform:none;opacity:1}
 .kw-ab-zeit{display:flex;align-items:center;gap:3px;font-size:12px;color:var(--hell)}
 .kw-ab-zeit input{font:700 13px Nunito,sans-serif;color:var(--tinte);background:var(--flaeche);border:0;border-radius:7px;padding:4px 4px;width:76px}
 .kw-ab-bed{display:flex;gap:2px}
-.kw-ab-bed button{border:0;background:none;width:30px;height:28px;border-radius:8px;display:grid;place-items:center;color:var(--hell);cursor:pointer}
+.kw-ab-bed button{position:relative;border:0;background:none;width:30px;height:28px;border-radius:8px;display:grid;place-items:center;color:var(--hell);cursor:pointer}
 .kw-ab-bed button:hover{background:var(--flaeche);color:var(--tinte)}
 .kw-ab-bed svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .kw-ab-neu{grid-column:1/-1;justify-self:center;margin-top:8vh;display:flex;align-items:center;gap:10px;border:2px dashed var(--linie);background:none;border-radius:18px;padding:22px 30px;font:800 18px Nunito,sans-serif;color:var(--grau);cursor:pointer}
@@ -202,51 +279,63 @@ body.kw-modus.kopf-weg{--kw-h:100dvh}
 .kw-ab-palette button:hover{background:color-mix(in srgb,var(--f) 10%,transparent)}
 .kw-ab-palette svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .kw-ab-palette small{font:700 11.5px/1.2 Nunito,sans-serif;color:var(--tinte);text-align:center}
+body.kw-voll .kw-ablauf{padding-top:clamp(40px,6vh,60px)}
 
 /* ---------- Namen ziehen ---------- */
-.kw-ziehen{display:flex;flex-direction:column;align-items:center;gap:clamp(16px,3vh,32px)}
-.kw-z-buehne{flex:1;display:flex;align-items:center;justify-content:center;gap:clamp(14px,2.4vw,36px);width:100%;flex-wrap:wrap}
-.kw-z-karte{min-width:min(560px,80vw);min-height:min(34vh,300px);display:grid;place-items:center;padding:20px 40px;background:var(--karte);border-radius:32px;box-shadow:0 14px 44px rgba(30,38,51,.12)}
-.n2 .kw-z-karte,.n3 .kw-z-karte{min-width:min(380px,40vw)}
-.n3 .kw-z-karte{min-width:min(300px,28vw)}
-.kw-z-name{font:800 clamp(48px,8vw,128px)/1.05 Andika,Nunito,sans-serif;text-align:center}
-.n2 .kw-z-name{font-size:clamp(40px,5.6vw,96px)}
-.n3 .kw-z-name{font-size:clamp(34px,4.2vw,72px)}
+.kw-ziehen .kw-buehne{flex-direction:column;gap:clamp(18px,3.4vh,40px)}
+.kw-z-karten{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2.4vw,36px);width:100%;flex-wrap:wrap}
+.kw-z-karte{min-width:min(680px,82vw);min-height:min(40vh,360px);display:grid;place-items:center;padding:24px 48px;box-sizing:border-box;background:var(--karte);border-radius:36px;box-shadow:0 16px 48px rgba(30,38,51,.12);border:3px solid transparent;transition:border-color .3s}
+.kw-z-karte.voll{border-color:color-mix(in srgb,var(--akzent) 30%,transparent)}
+.n2 .kw-z-karte{min-width:min(440px,42vw)}
+.n3 .kw-z-karte{min-width:min(340px,29vw)}
+.kw-z-name{font:800 clamp(56px,9vw,180px)/1.05 Andika,Nunito,sans-serif;text-align:center;overflow-wrap:anywhere}
+.n2 .kw-z-name{font-size:clamp(42px,6vw,120px)}
+.n3 .kw-z-name{font-size:clamp(34px,4.4vw,90px)}
 .kw-z-name.leer{color:var(--linie)}
 .kw-z-name.rollt{color:var(--hell)}
-.kw-z-name.neu{color:var(--akzent);animation:kwZ .5s cubic-bezier(.2,1.4,.4,1)}
-@keyframes kwZ{from{transform:scale(.7);opacity:.3}}
-.kw-z-bedien{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center}
-.kw-z-runde{font-weight:800;color:var(--akzent);background:var(--akzent-hell);padding:4px 14px;border-radius:12px;animation:kwPop .3s}
-.kw-z-liste{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-width:1100px}
-.kw-z-liste span{font-weight:700;font-size:14px;padding:4px 11px;border-radius:10px;background:var(--karte);box-shadow:0 1px 2px rgba(30,38,51,.08)}
-.kw-z-liste span.dran{opacity:.35;text-decoration:line-through}
+.kw-z-name.tick{animation:kwTick .1s ease-out}
+.kw-z-name.neu{color:var(--akzent);animation:kwZ .55s cubic-bezier(.2,1.5,.4,1)}
+@keyframes kwZ{from{transform:scale(.65);opacity:.25}}
+@keyframes kwTick{from{transform:translateY(-18%);opacity:.35}}
+body.kw-voll .kw-z-karte{min-width:min(1100px,66vw);min-height:min(52vh,560px)}
+body.kw-voll .kw-z-name{font-size:clamp(64px,11vw,240px)}
+body.kw-voll .n2 .kw-z-karte{min-width:min(700px,44vw)}
+body.kw-voll .n2 .kw-z-name{font-size:clamp(48px,7.4vw,160px)}
+body.kw-voll .n3 .kw-z-karte{min-width:min(520px,30vw)}
+body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4vw,120px)}
+.kw-z-runde{font-weight:800;color:var(--akzent);background:var(--akzent-hell);padding:5px 16px;border-radius:12px;animation:kwPop .3s}
+.kw-z-liste{display:flex;flex-direction:column;align-items:center;gap:8px;max-width:1200px}
+.kw-z-stand{font-size:12px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.06em}
+.kw-z-namen{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.kw-z-namen button{position:relative;border:0;cursor:pointer;font:700 15px Nunito,sans-serif;color:var(--tinte);padding:5px 12px;border-radius:10px;background:var(--karte);box-shadow:0 1px 2px rgba(30,38,51,.08)}
+.kw-z-namen button.dran{opacity:.38;text-decoration:line-through}
+.kw-z-namen button:hover{box-shadow:0 0 0 2px var(--akzent-hell)}
 
 /* ---------- Gruppen ---------- */
-.kw-gruppen{display:flex;flex-direction:column;gap:clamp(12px,2vh,22px)}
-.kw-g-leiste{flex:none;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.kw-g-platz{flex:1}
+.kw-gruppen .kw-buehne{flex-direction:column;align-items:stretch;gap:12px}
 .kw-g-anz{display:inline-flex;align-items:center;gap:8px}
 .kw-g-anz i{font-style:normal;width:22px;height:22px;border-radius:6px;display:grid;place-items:center;background:var(--flaeche);color:var(--tinte)}
-.kw-g-warn{flex:none;display:flex;align-items:center;gap:8px;background:#fdf0c4;color:#7a5600;border-radius:12px;padding:8px 14px;font-weight:700;font-size:14.5px}
+.kw-g-warn{flex:none;align-self:center;display:flex;align-items:center;gap:8px;background:#fdf0c4;color:#7a5600;border-radius:12px;padding:8px 14px;font-weight:700;font-size:14.5px}
 .kw-g-warn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.kw-g-raster{display:grid;grid-template-columns:repeat(auto-fit,minmax(clamp(180px,15vw,260px),1fr));gap:clamp(10px,1.4vw,20px);align-content:start}
-.kw-g-karte{background:var(--gf);border-radius:20px;overflow:hidden;box-shadow:0 1px 3px rgba(30,38,51,.08);border:2px solid transparent;transition:border-color .15s,transform .15s}
+.kw-g-raster{display:grid;grid-template-columns:repeat(auto-fit,minmax(clamp(180px,15vw,260px),1fr));gap:clamp(10px,1.4vw,22px);align-content:center}
+.kw-g-raster.leer{display:flex;justify-content:center}
+.kw-g-karte{background:var(--gf);border-radius:22px;overflow:hidden;box-shadow:0 1px 3px rgba(30,38,51,.08);border:2px solid transparent;transition:border-color .15s,transform .15s}
 .kw-g-raster.neu .kw-g-karte{animation:kwRein .35s ease-out both;animation-delay:var(--d)}
 .kw-g-karte.ziel{border-color:var(--gr);transform:scale(1.02)}
-.kw-g-kopf{display:flex;align-items:baseline;gap:8px;padding:12px 16px 4px}
-.kw-g-kopf b{font-size:clamp(15px,1.3vw,19px);font-weight:800;color:color-mix(in srgb,var(--gr) 70%,#1e2633)}
+.kw-g-kopf{display:flex;align-items:baseline;gap:8px;padding:calc(var(--fs,24px) * .4) 16px 4px}
+.kw-g-kopf b{font-size:max(15px,calc(var(--fs,24px) * .62));font-weight:800;color:color-mix(in srgb,var(--gr) 70%,#1e2633)}
 .kw-g-schnitt{margin-left:auto;font-size:12.5px;font-weight:800;color:color-mix(in srgb,var(--gr) 70%,#1e2633);opacity:.85}
-.kw-g-karte ul{list-style:none;margin:0;padding:4px 10px 12px;display:flex;flex-direction:column;gap:4px}
-.kw-g-karte li{display:flex;align-items:center;gap:8px;font:700 clamp(18px,calc(1.2vw + 30px / var(--max)),30px)/1.2 Andika,Nunito,sans-serif;color:#1e2633;padding:5px 10px;border-radius:10px;background:rgba(255,255,255,.62);cursor:grab;touch-action:none;user-select:none}
+.kw-g-karte ul{list-style:none;margin:0;padding:4px 10px 12px;display:flex;flex-direction:column;gap:calc(var(--fs,24px) * .16)}
+.kw-g-karte li{display:flex;align-items:center;gap:8px;font:700 var(--fs,24px)/1.2 Andika,Nunito,sans-serif;color:#1e2633;padding:5px 10px;border-radius:11px;background:rgba(255,255,255,.62);cursor:grab;touch-action:none;user-select:none}
 .kw-g-karte li.weg{opacity:.3}
 .kw-g-geist{position:fixed;z-index:90;pointer-events:none;list-style:none;font:700 22px Andika,Nunito,sans-serif;padding:6px 12px;border-radius:10px;background:var(--karte);box-shadow:0 10px 30px rgba(30,38,51,.25);color:var(--tinte)}
 .kw-niv{margin-left:auto;font:800 12px Nunito,sans-serif;font-style:normal;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff}
 .kw-niv.n1{background:#9aa6bd}.kw-niv.n2{background:#7d97c9}.kw-niv.n3{background:#5f86d6}.kw-niv.n4{background:#4370cf}.kw-niv.n5{background:#2d55b8}
-.kw-g-start{grid-column:1/-1;justify-self:center;margin-top:8vh;display:flex;flex-direction:column;align-items:center;gap:8px;border:2px dashed var(--linie);background:none;border-radius:24px;padding:34px 60px;cursor:pointer;color:var(--grau)}
+.kw-g-start{display:flex;flex-direction:column;align-items:center;gap:8px;border:2px dashed var(--linie);background:none;border-radius:24px;padding:34px 60px;cursor:pointer;color:var(--grau)}
 .kw-g-start svg{width:48px;height:48px;fill:none;stroke:var(--akzent);stroke-width:1.8;stroke-linejoin:round}
 .kw-g-start b{font-size:20px;color:var(--tinte)}
-.kw-g-spalte{flex:none;display:flex;align-items:center;gap:10px;font-weight:700;color:var(--grau);font-size:14px}
+.kw-g-spalte{flex:none;align-self:center;display:flex;align-items:center;gap:10px;font-weight:700;color:var(--grau);font-size:14px}
+body.kw-voll .kw-gruppen .kw-buehne{padding-top:clamp(36px,5vh,56px)}
 
 /* ---------- Klassenliste ---------- */
 .kw-liste{display:flex;flex-direction:column;gap:18px;max-width:1400px;width:100%;margin:0 auto}
@@ -257,9 +346,10 @@ body.kw-modus.kopf-weg{--kw-h:100dvh}
 .kw-li-klasse.an{background:var(--akzent);color:#fff}
 .kw-li-klasse.an small{color:rgba(255,255,255,.75)}
 .kw-li-klassen .kw-rund{width:42px;height:42px}
-.kw-li-werkz{margin-left:auto;display:flex;align-items:center;gap:6px}
+.kw-li-werkz{margin-left:auto;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .kw-li-werkz .kw-rund{width:38px;height:38px;background:none}
 .kw-li-werkz .kw-rund:hover{background:var(--flaeche)}
+.kw-li-werkz .kw-knopf{height:38px;margin-right:6px}
 .kw-li-geraet{position:relative;color:var(--hell);display:grid;place-items:center;width:30px;height:30px}
 .kw-li-geraet svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .kw-li-raster{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,1fr);gap:22px;align-items:start}
@@ -267,19 +357,19 @@ body.kw-modus.kopf-weg{--kw-h:100dvh}
 .kw-li-kinder table{width:100%;border-collapse:collapse}
 .kw-li-kinder th{font-size:12px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.05em;text-align:left;padding:10px 6px 8px;white-space:nowrap}
 .kw-li-kinder th.niv,.kw-li-kinder th.da{text-align:center}
+.kw-li-kinder th.name{width:100%}
 .kw-li-spalte{border:0;background:none;font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit;cursor:pointer;position:relative;padding:2px 4px;border-radius:6px}
 .kw-li-spalte:hover{color:var(--tinte);background:var(--flaeche)}
 .kw-li-kinder td{padding:5px 6px;border-top:1px solid var(--linie)}
 .kw-li-kinder td.name span{display:inline-block;min-width:60px;font:700 17px Nunito,sans-serif;outline:none;border-radius:6px;padding:2px 6px;margin-left:-6px}
 .kw-li-kinder td.name span:focus{background:var(--flaeche)}
 .kw-li-kinder tr.fehlt td.name span{color:var(--hell);text-decoration:line-through}
-.kw-li-kinder td.niv,.kw-li-kinder td.da{text-align:center}
+.kw-li-kinder td.niv,.kw-li-kinder td.da{text-align:center;padding-left:14px;padding-right:14px}
 .kw-punkte{display:inline-flex;align-items:center;gap:3px;position:relative}
 .kw-punkte button{width:18px;height:18px;border-radius:50%;border:2px solid #b9c7e6;background:none;padding:0;cursor:pointer}
 .kw-punkte button.an{background:#5f86d6;border-color:#5f86d6}
 .kw-punkte button.wert{box-shadow:0 0 0 2px var(--karte),0 0 0 4px #5f86d6}
-.kw-std{font-style:normal;font-size:11px;font-weight:800;color:var(--hell);margin-left:2px}
-tbody.verdeckt .kw-punkte{filter:blur(5px);opacity:.5;pointer-events:none}
+.kw-std{position:relative;font-style:normal;font-size:11px;font-weight:800;color:var(--hell);margin-left:2px}
 .kw-li-hinzu{display:flex;gap:8px;margin-top:12px}
 .kw-li-hinzu input{flex:1}
 .kw-li-regeln h3{margin:10px 0 10px;font-size:12px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.05em}
@@ -293,36 +383,54 @@ tbody.verdeckt .kw-punkte{filter:blur(5px);opacity:.5;pointer-events:none}
 .kw-li-regelneu{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin-top:14px}
 .kw-li-regelneu select{font:700 14.5px Nunito,sans-serif;color:var(--tinte);background:var(--flaeche);border:0;border-radius:10px;padding:9px 8px;min-width:0}
 .kw-li-regelneu .kw-knopf{grid-column:1/-1;justify-self:end}
+body.kw-voll .kw-liste{padding-top:clamp(40px,6vh,60px)}
 
-/* ---------- schmale Bildschirme ---------- */
-@media (max-width:900px){
-  .kw-timer,.kw-laut{flex-direction:column;gap:22px}
-  .kw-t-scheibe{width:min(78vw,46vh)}
-  .kw-t-bedien{align-items:center}
-  .kw-t-zahl{font-size:clamp(56px,16vw,110px)}
-  .kw-t-vor{justify-content:center}
-  .kw-l-rechts{width:min(520px,92vw)}
+/* ---------- Hochformat (Tablet hochkant, Handy) ---------- */
+@media (max-aspect-ratio:1/1){
+  .kw-timer .kw-buehne,.kw-laut .kw-buehne{flex-direction:column;gap:clamp(14px,3vh,34px)}
+  .kw-t-uhr{height:auto;width:min(84vw,calc(var(--kw-h) - 2 * var(--kw-pad) - 340px))}
+  body.kw-voll .kw-t-uhr{width:min(88vw,calc(100dvh - 2 * var(--kw-pad) - 260px));height:auto}
+  .kw-t-zahl{font-size:clamp(64px,17vw,180px)}
   .kw-l-ampel{flex-direction:row}
-  .kw-l-ampel{padding:12px;gap:10px;border-radius:30px}
-  .kw-l-lampe{width:min(22vw,100px)}
-  .kw-a-buehne{flex-wrap:wrap}
+  .kw-l-lampe,body.kw-voll .kw-l-lampe{width:min(24vw,170px)}
+  .kw-l-rechts{width:min(600px,90vw);text-align:center}
+}
+@media (max-width:900px){
+  .kw-a-karten{flex-wrap:wrap}
   .kw-a-karte svg{width:min(34vw,28vh)}
   .kw-li-raster{grid-template-columns:1fr}
+  .kw-vl a span{display:none}
 }
-@media (max-width:560px){
+@media (max-width:600px){
   .kw-seite{padding:12px}
-  .kw-a-gruppe button{width:62px}
-  .kw-a-gruppe button svg{width:38px;height:38px}
-  .kw-g-leiste .kw-knopf.gross{order:-1;width:100%}
-  .kw-g-platz{display:none}
-  .kw-z-karte,.n2 .kw-z-karte,.n3 .kw-z-karte{min-width:0;width:100%;min-height:22vh}
+  .kw-dock{border-radius:18px;padding:8px;gap:8px}
+  .kw-dock .kw-seg{justify-content:center}
+  .kw-knopf.gross{min-width:0}
+  .kw-t-vor button{min-width:40px;padding:0 6px}
+  .kw-a-gruppe button{width:60px}
+  .kw-a-gruppe button svg{width:36px;height:36px}
+  .kw-a-leiste{gap:6px 10px}
+  .kw-z-karte,.n2 .kw-z-karte,.n3 .kw-z-karte{min-width:0;width:100%;min-height:24vh;padding:18px}
   .kw-li-kinder{overflow-x:auto}
   .kw-li-werkz{margin-left:0}
   .kw-ab-karten{grid-template-columns:repeat(2,1fr)}
+  .kw-ab-kopf{gap:12px}
+  .kw-ab-uhr{font-size:30px}
+  .kw-dock-regler input{width:110px}
 }
 
 /* ---------- dunkler Modus ---------- */
+html.gs-dunkel .kw-dock,html.gs-dunkel .kw-vl{box-shadow:0 10px 30px rgba(0,0,0,.4),0 0 0 1px var(--linie)}
+html.gs-dunkel .kw-t-rand{filter:drop-shadow(0 14px 30px rgba(0,0,0,.5))}
+html.gs-dunkel .kw-t-r1{stop-color:#3a3e45}html.gs-dunkel .kw-t-r2{stop-color:#202328}
+html.gs-dunkel .kw-t-k1{stop-color:#5a606a}html.gs-dunkel .kw-t-k2{stop-color:#30343b}
+html.gs-dunkel .kw-t-zeiger,html.gs-dunkel .kw-t-kappe-punkt{stroke:color-mix(in srgb,var(--tf) 45%,#fff)}
+html.gs-dunkel .kw-t-kappe-punkt{fill:color-mix(in srgb,var(--tf) 45%,#fff)}
+html.gs-dunkel .kw-t-griff{stroke:color-mix(in srgb,var(--tf) 45%,#fff)}
 html.gs-dunkel .kw-l-balken{background:linear-gradient(90deg,#24402f,#4a4128 50%,#4a2b27)}
+html.gs-dunkel [data-stufe=gruen] .kw-l-status b{color:#55cf85}
+html.gs-dunkel [data-stufe=gelb] .kw-l-status b{color:#f2c74e}
+html.gs-dunkel [data-stufe=rot] .kw-l-status b{color:#f27565}
 html.gs-dunkel .kw-g-karte{background:color-mix(in srgb,var(--gf) 22%,#25282c)}
 html.gs-dunkel .kw-g-karte li{background:rgba(255,255,255,.07);color:var(--tinte)}
 html.gs-dunkel .kw-g-kopf b,html.gs-dunkel .kw-g-schnitt{color:color-mix(in srgb,var(--gr) 75%,#fff)}
