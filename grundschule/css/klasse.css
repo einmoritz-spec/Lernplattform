@@ -829,3 +829,14 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
   .kw-dock{gap:8px 10px}
   .kw-gruppen .kw-dock .kw-rund{width:36px;height:36px}
 }
+
+/* Gruppen: Namensliste vor dem Bilden und die Austeil-Animation */
+.kw-g-pool{display:flex;flex-direction:column;align-items:center;gap:clamp(10px,2cqh,20px);width:100%}
+.kw-g-namen{display:flex;flex-wrap:wrap;justify-content:center;gap:calc(var(--pf,24px) * .34);max-width:min(1500px,96cqw)}
+.kw-g-namen span{font:700 var(--pf,24px)/1.2 Andika,Nunito,sans-serif;color:var(--tinte);padding:.22em .6em;border-radius:.5em;background:var(--karte);box-shadow:0 1px 3px rgba(30,38,51,.09)}
+.kw-g-flug{position:fixed;z-index:96;box-sizing:border-box;display:flex;align-items:center;padding:5px 10px;border-radius:11px;white-space:nowrap;overflow:hidden;pointer-events:none;
+  font:700 22px/1.2 Andika,Nunito,sans-serif;color:var(--tinte);background:var(--karte);box-shadow:0 8px 24px rgba(30,38,51,.18),0 0 0 1px var(--linie);will-change:left,top,transform}
+.kw-g-raster.mischt [data-id],.kw-g-raster.mischt .kw-z-stand{visibility:hidden}
+.kw-g-raster.mischt .kw-g-karte{opacity:0;transform:scale(.92);transition:opacity .35s,transform .35s}
+.kw-g-raster.verteilt li[data-id]{visibility:hidden}
+.kw-g-raster.verteilt li.da{visibility:visible}
