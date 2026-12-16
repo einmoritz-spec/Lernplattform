@@ -11,8 +11,6 @@ html[data-akzent] body[data-fach=werken] [style*="var(--werken)"]{--akzent:var(-
 /* Knopf in der Kopfzeile und Farbwahl (frei wählbar: Farbfläche + Farbton) */
 .gsd-punkt{display:block;width:16px;height:16px;border-radius:50%;background:var(--p,var(--akzent));box-shadow:inset 0 0 0 1.5px rgba(0,0,0,.12)}
 .gsd-punkt.fach{background:conic-gradient(#2d6cdf 0 20%,#e2513b 0 40%,#23935a 0 60%,#7c8f1c 0 80%,#b3652a 0)}
-.knoepfe .gsd-akzent .gsd-punkt,.ab-ik.gsd-akzent .gsd-punkt{width:17px;height:17px;box-shadow:0 0 0 2px var(--papier),0 0 0 3.2px var(--linie)}
-body.start:not(.gescrollt) .knoepfe .gsd-akzent .gsd-punkt{box-shadow:0 0 0 2px rgba(255,255,255,.85)}
 .gsd-pop{position:fixed;z-index:1200;width:232px;padding:8px;background:var(--karte,#fff);border:1px solid var(--linie,#e8e4dc);border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.16);font:13px/1.3 Nunito,system-ui,sans-serif;color:var(--tinte);user-select:none;-webkit-user-select:none}
 .gsd-fach{display:flex;align-items:center;gap:9px;width:100%;height:32px;padding:0 7px;border:0;border-radius:8px;background:none;font:inherit;font-size:13.5px;font-weight:700;color:inherit;cursor:pointer}
 .gsd-fach:hover{background:var(--flaeche,#f2efe8)}
