@@ -117,10 +117,10 @@ Im Werkraum gibt es echtes Werkzeug. Damit sich niemand verletzt, halten wir Reg
 
 ## Aufgaben
 - ★ Wie trägst du eine Schere? => geschlossen, mit der Spitze nach unten
-- ★ Was machst du mit langen Haaren, bevor du an der Bohrmaschine arbeitest? => zusammenbinden
+- ★ Was macht man mit langen Haaren vor der Arbeit an der Bohrmaschine? => zusammenbinden
 - ★ Wohin kommt das Werkzeug nach der Arbeit? => zurück an seinen Platz an der Werkzeugwand
 - ★★ Warum spannt man ein Werkstück ein? => Damit es nicht verrutscht und beide Hände sicher arbeiten können.
-- ★★ Nenne drei Dinge, die du vor der Arbeit an der Bohrmaschine ablegst. => z. B. Schal, Kette, Armband, Uhr, Handschuhe
+- ★★ Nenne drei Dinge, die man vor der Arbeit an der Bohrmaschine ablegt. => z. B. Schal, Kette, Armband, Uhr, Handschuhe
 - ★ Was tust du mit einem beschädigten Werkzeug? => sofort melden
 - ★★ Was machst du, wenn dir in der Arbeitsanleitung etwas unklar ist? => vor dem Arbeiten fragen
 - ★★ Was tust du, wenn du dich verletzt hast? => Werkzeug ablegen, sofort der Lehrkraft Bescheid sagen

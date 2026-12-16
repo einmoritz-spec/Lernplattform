@@ -61,7 +61,7 @@ Schraubverbindungen sind **lösbar** und halten fester als Nägel. Holz **vorboh
 - Zu viel Leim und keine Pressung. [[ohne Beleg]]
 
 ## Für Kinder
-Beim Bohren liegt immer ein **Abfallholz** unter dem Werkstück. An der Bohrmaschine trägst du eine **Schutzbrille** und **keine Handschuhe**. Den Nagel hältst du mit einer Wäscheklammer fest, den Hammer ganz hinten am Stiel. Schrauben drehst du **rechts rein, links raus**.
+Beim Bohren liegt immer ein **Abfallholz** unter dem Werkstück. An der **Bohrmaschine** arbeitet nur deine Lehrkraft – mit **Schutzbrille** und **ohne Handschuhe**. Den Nagel hältst du mit einer Wäscheklammer fest, den Hammer ganz hinten am Stiel. Schrauben drehst du **rechts rein, links raus**.
 
 ## Bilder
 ![Drillbohrer, Hammer und Nagel, Schraube, Leim mit Zwinge](werken/bohren.svg)
