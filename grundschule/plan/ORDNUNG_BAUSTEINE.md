@@ -24,6 +24,12 @@ In Themen-Fächern (SU, SG) ist der Bereich schon das Thema; dort stehen die Ein
 - Keine Schnellleiste (Titel, Text, Bild …) in der Seitenleiste – diese Bausteine stehen unter „Gestalten“ (dort auch „Symbol“); im „+“-Fenster auf dem Blatt bleibt sie.
 - Beim Überfahren mit der Maus zeigt sich neben der Leiste eine Vorschau des Bausteins (nicht am Touchgerät, nicht bei Sammlungen).
 
+## Lernbereiche, Zusammenlegen, getönte Fläche (Stand 16. Dez. 2026)
+- SU und SG: Bereiche in der Reihenfolge der Thüringer Lernbereiche (HSK 2015, Schulgarten 2026), darüber ein kleiner grauer Trenner (`LERNBEREICHE` in `js/blatt/editor.js`). Neue Themen dort einem Lernbereich zuordnen. Trenner nur bei Land „Thüringen“ oder „Alle“.
+- Thematisch Zusammengehöriges wird ein Bereich mit kleinen Zwischentiteln je Gruppe (`ZUSAMMEN`, z. B. Ernährung ← Obst und Gemüse, Saison und Region, Getreide und Brot, Trinken, Milch). Vorsilben wie „Obst: “ fallen unter dem passenden Zwischentitel weg.
+- Aufgeklappter Bereich: getönte Fläche, Gruppen durch feine Linien getrennt.
+- „Meine Fächer“ (Burger-Menü, `gsp.faecherAus`): abgeschaltete Fächer verschwinden auf Startseite, Reitern, Suche, Lehrplan-Suche und in der Bausteinliste.
+
 ## 3. Im Pop-up
 - Gruppen als Chips (Unterthemen), Suche über Namen und Aufgabentexte, Mehrfachauswahl, Doppelklick fügt eines ein.
 - Reihenfolge wie in der Quelle (bei den Duden-Textaufgaben: Wissen → Üben → Test je Kapitel). Wissen-Karten beginnen eine neue Zeile.

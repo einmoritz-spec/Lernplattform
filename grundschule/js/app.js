@@ -76,12 +76,14 @@ const Z = {
   index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {}, voll: {},
 };
 const speichern = () => { ls.set("merk", Z.merk); zaehler(); };
-// Alle Fächer bleiben immer sichtbar; Fächer mit „nur“ (z. B. Schulgarten = Thüringen) ignorieren den Länderfilter
-const faecherSichtbar = () => Object.keys(FAECHER);
+// Fächer mit „nur“ (z. B. Schulgarten = Thüringen) ignorieren den Länderfilter; abschalten lässt sich jedes Fach unter „Meine Fächer“ (gsp.faecherAus)
+const faecherAus = () => { const a = ls.get("faecherAus", []); return Array.isArray(a) ? a : []; };
+const fachAn = f => !faecherAus().includes(f);
+const faecherSichtbar = () => Object.keys(FAECHER).filter(fachAn);
 const fachName = f => (f === "sachunterricht" && Z.land === "th") ? FAECHER[f].nameTh : FAECHER[f].name;
 const bereichName = (f, b) => (FAECHER[f].bereiche.find(x => x[0] === b) || [, b])[1];
 const themaKey = t => t.fach + "/" + t.id;
-const passtLand = t => Z.land === "alle" || !t.laender.length || t.laender.includes(Z.land) || !!FAECHER[t.fach]?.nur;
+const passtLand = t => fachAn(t.fach) && (Z.land === "alle" || !t.laender.length || t.laender.includes(Z.land) || !!FAECHER[t.fach]?.nur);
 const passtKlasse = t => !Z.klassen.size || t.klassen.some(k => Z.klassen.has(k));
 
 let blattVorher = -1;
@@ -1003,6 +1005,7 @@ function suchen(q) {
   if (w.length) for (const id in Z.knoten) {
     const r = Z.knoten[id];
     if (Z.land !== "alle" && r.land !== Z.land && !RAHMEN[r.land]) continue;
+    if (r.fach && FAECHER[r.fach] && !fachAn(r.fach)) continue;
     const ti = norm(r.k.titel), tx = norm(r.text);
     let s = 0, ok = true;
     for (const x of w) { if (ti.includes(x)) s += 5; else if (tx.includes(x)) s += 1; else { ok = false; break; } }
@@ -1124,6 +1127,19 @@ async function offlineZeichnen() {
   box.innerHTML = `<h2>Offline</h2>${st.map(zeile).join("")}${sch?.usage ? `<p class="off-fuss">Belegt auf diesem Gerät: ${mb(sch.usage)}</p>` : ""}`;
   $("#offPunkt").hidden = !st.some(p => p.lauf);
 }
+/* ---------- Meine Fächer: Fächer ein- und ausblenden (Startseite, Reiter, Suche, Lehrplan, Bausteinliste) ---------- */
+function faecherZeichnen() {
+  const aus = faecherAus(), an = Object.keys(FAECHER).filter(f => !aus.includes(f));
+  $("#faecherInhalt").innerHTML = `<h2>Meine Fächer</h2>${Object.keys(FAECHER).map(f => `<div class="off-zeile${aus.includes(f) ? "" : " an"}">
+      <div class="off-text"><b>${esc(fachName(f))}</b>${FAECHER[f].nur ? `<small>nur ${esc(FAECHER[f].nur.map(l => LAENDER[l][0]).join(", "))}</small>` : ""}</div>
+      <label class="off-schalter"><input type="checkbox" data-fachan="${f}"${aus.includes(f) ? "" : " checked"}${!aus.includes(f) && an.length === 1 ? " disabled" : ""}><i></i></label></div>`).join("")}`;
+}
+document.addEventListener("change", e => {
+  const c = e.target.closest?.("[data-fachan]"); if (!c) return;
+  const f = c.dataset.fachan, aus = faecherAus().filter(x => x !== f && FAECHER[x]);
+  if (!c.checked) aus.push(f);
+  ls.set("faecherAus", aus); route(); $("#faecher").hidden = false; faecherZeichnen();
+});
 function offlineAuf() {
   $("#offline").hidden = false;
   offlineZeichnen();
@@ -1473,6 +1489,7 @@ function binden() {
   $("#kInfo").onclick = infoAuf;
   $("#kFach").onclick = fachbAuf;
   $("#kOffline").onclick = offlineAuf;
+  $("#kFaecher").onclick = () => { menueZu?.(); $("#faecher").hidden = false; faecherZeichnen(); };
   $("#suchEingabe").oninput = e => suchen(e.target.value);
   $("#suchEingabe").onkeydown = e => {
     const as = $$("#suchTreffer a");
