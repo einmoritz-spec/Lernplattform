@@ -127,7 +127,7 @@ Male ein **Bild** zu der Aufgabe und schreibe auf, wie du gerechnet hast. Kann d
 - **Aufgaben im Projekt:** Klassenfahrt, Schulfest, Schulgarten mit Rechnungen planen. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Mathe-Konferenzen / Rechenkonferenzen:** Lösungswege vergleichen und überprüfen. [[pkdkdsup2 2]]
+- **Mathe-Konferenzen / Rechenkonferenzen:** Lösungswege vergleichen und überprüfen. [[pkdkdsup2 2]] [Ablauf, Rollen und Druckvorlagen](#/gestalten/klassenleben/kooperativ/mathekonferenz).
 - **Rechengeschichten raten:** Rechnung wird genannt, Kinder erfinden die Geschichte. [[ohne Beleg]]
 - **Detektiv-Spiel:** Welche Angaben brauchen wir? Streiche Unwichtiges. [[ohne Beleg]]
 

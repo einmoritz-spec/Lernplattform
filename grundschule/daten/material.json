@@ -2021,5 +2021,154 @@
    "bilder/material/kirsd-2-3.webp",
    "bilder/material/kirsd-2-4.webp"
   ]
+ },
+ "pkhmk:1": {
+  "titel": "Plakat: Mathe-Aufgaben gemeinsam lösen (Ich – Du – Wir)",
+  "bild": "bilder/material/pkhmk-1.webp"
+ },
+ "pkhmk:2": {
+  "titel": "Anmeldelisten für Mathe-Konferenzen",
+  "bild": "bilder/material/pkhmk-2-1.webp",
+  "bilder": [
+   "bilder/material/pkhmk-2-1.webp",
+   "bilder/material/pkhmk-2-2.webp"
+  ]
+ },
+ "pkhmk:3": {
+  "titel": "Tischschild „Bitte nicht stören!“",
+  "bild": "bilder/material/pkhmk-3.webp"
+ },
+ "pkhmk:4": {
+  "titel": "Tipps für Mathe-Konferenzen (Kurzfassung)",
+  "bild": "bilder/material/pkhmk-4.webp"
+ },
+ "pkhmk:5": {
+  "titel": "Tipps für Mathe-Konferenzen (Normalfassung)",
+  "bild": "bilder/material/pkhmk-5.webp"
+ },
+ "pkhmk:6": {
+  "titel": "Rollenkarten und Schilder: Leiter, Zeitwächter, Schreiber",
+  "bild": "bilder/material/pkhmk-6-1.webp",
+  "bilder": [
+   "bilder/material/pkhmk-6-1.webp",
+   "bilder/material/pkhmk-6-2.webp",
+   "bilder/material/pkhmk-6-3.webp"
+  ]
+ },
+ "pkhmk:7": {
+  "titel": "Rollenkarten „Chefkind“, Konferenzregeln und Schilder",
+  "bild": "bilder/material/pkhmk-7-1.webp",
+  "bilder": [
+   "bilder/material/pkhmk-7-1.webp",
+   "bilder/material/pkhmk-7-2.webp",
+   "bilder/material/pkhmk-7-3.webp"
+  ]
+ },
+ "pkhmk:8": {
+  "titel": "Ablaufplan für die Gruppe",
+  "bild": "bilder/material/pkhmk-8.webp"
+ },
+ "pkhmk:9": {
+  "titel": "Protokoll der Mathe-Konferenz",
+  "bild": "bilder/material/pkhmk-9.webp"
+ },
+ "mrkm:1": {
+  "titel": "KV 1: Schritte einer Mathekonferenz",
+  "bild": "bilder/material/mrkm-1.webp"
+ },
+ "mrkm:2": {
+  "titel": "KV 2: Anmeldeliste",
+  "bild": "bilder/material/mrkm-2.webp"
+ },
+ "mrkm:3": {
+  "titel": "KV 3: Rollenkarten und Satzanfänge",
+  "bild": "bilder/material/mrkm-3.webp"
+ },
+ "mrkm:4": {
+  "titel": "KV 4: Protokoll",
+  "bild": "bilder/material/mrkm-4.webp"
+ },
+ "mrrt:1": {
+  "titel": "KV 43: Nah beim Hunderter",
+  "bild": "bilder/material/mrrt-1.webp"
+ },
+ "mrrt:2": {
+  "titel": "KV 44: 90er-Trick und Rechenketten",
+  "bild": "bilder/material/mrrt-2.webp"
+ },
+ "zbt:1": {
+  "titel": "Tafelkarten: Tipps für Bildergeschichten",
+  "bild": "bilder/material/zbt-1-1.webp",
+  "bilder": [
+   "bilder/material/zbt-1-1.webp",
+   "bilder/material/zbt-1-2.webp",
+   "bilder/material/zbt-1-3.webp",
+   "bilder/material/zbt-1-4.webp",
+   "bilder/material/zbt-1-5.webp",
+   "bilder/material/zbt-1-6.webp",
+   "bilder/material/zbt-1-7.webp",
+   "bilder/material/zbt-1-8.webp",
+   "bilder/material/zbt-1-9.webp",
+   "bilder/material/zbt-1-10.webp",
+   "bilder/material/zbt-1-11.webp",
+   "bilder/material/zbt-1-12.webp",
+   "bilder/material/zbt-1-13.webp",
+   "bilder/material/zbt-1-14.webp",
+   "bilder/material/zbt-1-15.webp",
+   "bilder/material/zbt-1-16.webp",
+   "bilder/material/zbt-1-17.webp"
+  ]
+ },
+ "zbfo:1": {
+  "titel": "Eine Bildergeschichte ordnen",
+  "bild": "bilder/material/zbfo-1.webp"
+ },
+ "zbfs:1": {
+  "titel": "Eine Bildergeschichte planen und schreiben",
+  "bild": "bilder/material/zbfs-1-1.webp",
+  "bilder": [
+   "bilder/material/zbfs-1-1.webp",
+   "bilder/material/zbfs-1-2.webp"
+  ]
+ },
+ "rsl:1": {
+  "titel": "Rezept lesen: Gesunder Karotten-Apfel-Salat",
+  "bild": "bilder/material/rsl-1-1.webp",
+  "bilder": [
+   "bilder/material/rsl-1-1.webp",
+   "bilder/material/rsl-1-2.webp"
+  ]
+ },
+ "rsl:2": {
+  "titel": "Anleitung lesen: Eine Katze falten",
+  "bild": "bilder/material/rsl-2-1.webp",
+  "bilder": [
+   "bilder/material/rsl-2-1.webp",
+   "bilder/material/rsl-2-2.webp"
+  ]
+ },
+ "rsl:3": {
+  "titel": "Bildergeschichte: Rico und Rita nutzen die Hebelwirkung",
+  "bild": "bilder/material/rsl-3-1.webp",
+  "bilder": [
+   "bilder/material/rsl-3-1.webp",
+   "bilder/material/rsl-3-2.webp"
+  ]
+ },
+ "rsl:4": {
+  "titel": "Anleitung lesen: Zaubertrick „Die verzauberten Münzen“",
+  "bild": "bilder/material/rsl-4-1.webp",
+  "bilder": [
+   "bilder/material/rsl-4-1.webp",
+   "bilder/material/rsl-4-2.webp"
+  ]
+ },
+ "flh:1": {
+  "titel": "Blitzlesen: Wörter",
+  "bild": "bilder/material/flh-1.webp"
+ },
+ "flh:2": {
+  "titel": "Blitzlesen: In jedem Satz ist ein Wort zu viel",
+  "bild": "bilder/material/flh-2.webp"
  }
 }

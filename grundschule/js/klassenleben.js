@@ -79,6 +79,15 @@
     zeichnen();
     if (eintragId) { const e = kl.eintraege.find(x => x.id === eintragId); if (e?.sammlung) { location.replace(sammlungLink(e)); return; } if (e) detail(e, false); }
   }
+  /* Unterbereiche mit nur einer Karte stehen nebeneinander (sonst je eine fast leere Zeile) */
+  function gruppenHtml(gr, kat) {
+    const g = ([u, l]) => `<section class="kl-gruppe${l.length === 1 ? " einzeln" : ""}" id="kl-${u.replace(/\W+/g, "-")}"><h3>${esc(u)}<span>${l.length}</span></h3>
+          <div class="kl-karten">${l.map(e => karte(e, kat.id)).join("")}</div></section>`;
+    let out = "", lauf = [];
+    const leeren = () => { if (lauf.length) out += lauf.length > 1 ? `<div class="kl-gruppen-reihe">${lauf.map(g).join("")}</div>` : g(lauf[0]); lauf = []; };
+    for (const x of gr) { if (x[1].length === 1) lauf.push(x); else { leeren(); out += g(x); } }
+    leeren(); return out;
+  }
   function zeichnen() {
     const { kl, kat, ziel } = ctx;
     const alle = eintraegeVon(kl, kat), sichtbar = alle.filter(passt);
@@ -87,9 +96,7 @@
     ziel.innerHTML = `
       <div class="kl-kopf"><img src="bilder/gestalten/${kat.id}.svg" alt=""><h1>${esc(kat.name)}</h1></div>
       ${alle.length ? filterLeiste(sichtbar.length) : ""}
-      ${mit.filter(([, l]) => l.length).map(([u, l]) => `
-        <section class="kl-gruppe" id="kl-${u.replace(/\W+/g, "-")}"><h3>${esc(u)}<span>${l.length}</span></h3>
-          <div class="kl-karten">${l.map(e => karte(e, kat.id)).join("")}</div></section>`).join("")}
+      ${gruppenHtml(mit.filter(([, l]) => l.length), kat)}
       ${alle.length && !sichtbar.length ? `<div class="kl-nichts">Keine Idee passt zu diesen Filtern. <button class="kl-chip" data-zuruecksetzen>Filter aus</button></div>` : ""}
       ${leer.length ? `<div class="kl-leer${alle.length ? "" : " nur"}">${alle.length ? "<span>Noch leer</span>" : ""}${leer.map(u => `<b>${esc(u)}</b>`).join("")}</div>` : ""}`;
     ziel.onclick = klick;
@@ -120,6 +127,7 @@
     const q = e.quelle || {};
     if (q.werk) return `<span>Quelle: fit4future Bewegungspausen, Karte ${q.karte.startsWith("A") ? "Aktivierung" : "Entspannung"} ${q.karte.slice(1)}</span>
       <a class="kl-s" href="#" data-buch="${q.werk}|${q.seite}" data-tip="Originalkarte öffnen (S. ${q.seite} im Kartenset)">S. ${q.seite}</a>`;
+    if (q.liste) return `<span>Quelle:</span> ${q.liste.map(w => `<span>${esc(w.text)}</span> <a class="kl-s" href="#" data-buch="${w.werk}|${w.seite.split(/[,–-]/)[0].trim()}" data-tip="${esc(w.text)}, S. ${esc(w.seite)} öffnen">S. ${esc(w.seite)}</a>`).join("<span> · </span>")}`;
     return `<span>Quelle: ${esc(q.text)}</span>`;
   }
   function abschnitt(a) {
@@ -133,11 +141,11 @@
     const ziel = `#/gestalten/klassenleben/${katId}/${e.id}`;
     if (neuerEintrag && location.hash !== ziel) history.pushState({ kl: 1 }, "", ziel);
     const ab = Object.fromEntries(e.abschnitte.map(a => [a.titel, a]));
-    const links = ["So geht's", "Varianten", "Tipps"].filter(t => ab[t]).map(t => abschnitt(ab[t])).join("");
+    const links = ["So geht's", "Varianten", "Tipps", "Druckvorlagen"].filter(t => ab[t]).map(t => abschnitt(ab[t])).join("");
     const rechts = (e.kinder?.length ? `<section class="kl-kinder"><h3>Für die Kinder</h3><ul>${e.kinder.map(k => `<li>${k}</li>`).join("")}</ul>
         <button class="kl-tafelknopf" data-tafel>${IC.tafel}An der Tafel zeigen</button></section>` : "")
       + ["Wozu", "Grenzen"].filter(t => ab[t]).map(t => abschnitt(ab[t])).join("")
-      + e.abschnitte.filter(a => !["So geht's", "Varianten", "Tipps", "Wozu", "Grenzen"].includes(a.titel)).map(abschnitt).join("");
+      + e.abschnitte.filter(a => !["So geht's", "Varianten", "Tipps", "Druckvorlagen", "Wozu", "Grenzen"].includes(a.titel)).map(abschnitt).join("");
     const abc = e.abc ? `<section class="kl-ab kl-abc-liste"><h3>Das ABC</h3><div>${e.abc.map(([b, t], i) => `<span class="c${i % 5}"><b>${b}</b>${esc(t)}</span>`).join("")}</div></section>` : "";
     const el = document.createElement("div");
     el.className = "kl-pop"; el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true"); el.setAttribute("aria-label", e.titel);

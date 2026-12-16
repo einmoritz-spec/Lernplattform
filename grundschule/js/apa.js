@@ -70,7 +70,7 @@
   function buch(b) {
     const a = b.apa || {};
     let wer;
-    if (a.org) wer = a.org.endsWith(")") ? a.org + "." : punkt(a.org);
+    if (a.org) wer = a.hrsg ? a.org + " (Hrsg.)." : a.org.endsWith(")") ? a.org + "." : punkt(a.org);
     else {
       const ps = personen(a.autoren || b.autoren || "");
       wer = a.hrsg ? liste(ps) + " (Hrsg.)." : punkt(liste(ps));
@@ -83,6 +83,13 @@
       const kopf = zusammen([kursiv(t), klammer ? ` [${klammer}].` : "."]), r = [jahr(a.jahr ?? b.jahr)];
       if (verlag) r.push(" " + punkt(verlag));
       return eintrag(kopf, r, a.url || "");
+    }
+    /* Beitrag in einem Sammelband: Autor (Jahr). Beitrag. In Hrsg. (Hrsg.), *Buch* (S. x–y). Verlag. */
+    if (a.in) {
+      const hg = (a.in.hrsg || []).map(n => { const [nn, vn] = n.split(/,\s*/); return vn ? vn + " " + nn : nn; }).join(", ");
+      const r = [jahr(a.jahr ?? b.jahr), " ", punkt(t), " In ", hg ? hg + " (Hrsg.), " : "", kursiv(titel(a.in.titel)), a.in.seiten ? ` (S. ${a.in.seiten})` : "", "."];
+      if (verlag) r.push(" " + punkt(verlag));
+      return eintrag(wer, r, a.url || "");
     }
     const rest = [jahr(a.jahr ?? b.jahr), " ", kursiv(t)];
     if (klammer) rest.push(` (${klammer})`);

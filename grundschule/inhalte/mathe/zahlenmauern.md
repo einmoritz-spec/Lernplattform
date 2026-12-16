@@ -78,7 +78,7 @@ Rechne die **Entdecker-Päckchen** und schau genau hin: Was verändert sich? War
 - **Zahlenmauern mit Zehnern/Hundertern:** Zahlenraum erweitern; vierstufige Mauern. [[pkbzm 1]]
 
 ## Spiele und Methoden
-- **Mathekonferenz:** Strategien zum Finden aller Zahlenmauern zur Deckzahl 7 austauschen und vergleichen. [[pkbzm 9]]
+- **Mathekonferenz:** Strategien zum Finden aller Zahlenmauern zur Deckzahl 7 austauschen und vergleichen. [[pkbzm 9]] [Ablauf, Rollen und Druckvorlagen](#/gestalten/klassenleben/kooperativ/mathekonferenz).
 - **Zahlenkarten legen:** Zahlenkarten in eine laminierte Zahlenmauer legen und mit Folienstift rechnen. [[pkbzm 7]]
 - **Ratespiel:** „Mein Deckstein ist 15, welche Grundzahlen?“ [[ohne Beleg]]
 

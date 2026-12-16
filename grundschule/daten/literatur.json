@@ -7658,5 +7658,546 @@
       "verlag": "Frontiers in Pediatrics, 6, 115",
       "url": "https://doi.org/10.3389/fped.2018.00115"
     }
+  },
+  {
+    "id": "pkhmk",
+    "kurz": "Mathe-Konferenzen (Info-Papier und Material)",
+    "titel": "Info-Papier „Mathe-Konferenzen“ – Eine strukturierte Kooperationsform zur Förderung der sachbezogenen Kommunikation unter Kindern (mit Material)",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "2017",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 20,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/pkhmk.pdf",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "zusatz": "Info-Papier und Material, Haus 8: Guter Unterricht",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/gesamtes_Material/Paketpiko_H8_Mathekonferenzen_0.pdf",
+      "titel": "„Mathe-Konferenzen“: Eine strukturierte Kooperationsform zur Förderung der sachbezogenen Kommunikation unter Kindern"
+    },
+    "reihe": "pikas",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)"
+  },
+  {
+    "id": "mrdk",
+    "kurz": "Matherad 3/4 – Didaktischer Kommentar",
+    "titel": "Matherad 3/4. Didaktischer Kommentar (Leseprobe)",
+    "autoren": "Brand, K.; Brassat, K.; Hitzel, T.",
+    "verlag": "Ernst Klett Verlag, Stuttgart",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 279,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/mrdk.pdf",
+    "apa": {
+      "autoren": [
+        "Brand, K.",
+        "Brassat, K.",
+        "Hitzel, T."
+      ],
+      "zusatz": "Leseprobe",
+      "verlag": "Ernst Klett Verlag",
+      "titel": "Matherad 3/4: Didaktischer Kommentar"
+    },
+    "seitenkarte": {
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 6,
+      "10": 7,
+      "11": 8,
+      "12": 9,
+      "13": 10,
+      "14": 11,
+      "15": 12,
+      "16": 13,
+      "17": 14,
+      "18": 15,
+      "19": 16,
+      "23": 17,
+      "24": 18,
+      "25": 19,
+      "26": 20,
+      "30": 21,
+      "31": 22,
+      "32": 23,
+      "33": 24,
+      "34": 25,
+      "35": 26,
+      "36": 27,
+      "37": 28,
+      "38": 29,
+      "39": 30,
+      "40": 31,
+      "41": 32,
+      "42": 33,
+      "43": 34,
+      "44": 35,
+      "45": 36,
+      "46": 37,
+      "47": 38,
+      "48": 39,
+      "49": 40,
+      "50": 41,
+      "51": 42,
+      "52": 43,
+      "53": 44,
+      "54": 45,
+      "55": 46,
+      "56": 47,
+      "57": 48,
+      "58": 49,
+      "59": 50,
+      "60": 51,
+      "61": 52,
+      "128": 53,
+      "129": 54,
+      "130": 55,
+      "131": 56,
+      "132": 57,
+      "133": 58,
+      "134": 59,
+      "135": 60,
+      "136": 61,
+      "137": 62,
+      "138": 63,
+      "139": 64,
+      "140": 65,
+      "141": 66,
+      "142": 67,
+      "143": 68,
+      "144": 69,
+      "145": 70,
+      "146": 71,
+      "147": 72,
+      "148": 73,
+      "149": 74,
+      "150": 75,
+      "151": 76,
+      "152": 77,
+      "153": 78,
+      "154": 79,
+      "155": 80,
+      "156": 81,
+      "157": 82,
+      "158": 83,
+      "159": 84,
+      "160": 85,
+      "161": 86,
+      "162": 87,
+      "231": 88,
+      "232": 89,
+      "233": 90,
+      "234": 91,
+      "235": 92,
+      "236": 93,
+      "237": 94,
+      "238": 95,
+      "239": 96,
+      "240": 97,
+      "241": 98,
+      "242": 99,
+      "243": 100,
+      "272": 101,
+      "273": 102,
+      "274": 103,
+      "275": 104,
+      "276": 105,
+      "277": 106,
+      "278": 107,
+      "279": 108
+    }
+  },
+  {
+    "id": "mrkm",
+    "kurz": "Matherad 3 – KV Mathekonferenz",
+    "titel": "Matherad 3. Kopiervorlagen 1–4: Mathekonferenz",
+    "autoren": "Brand, K.; Brassat, K.; Hitzel, T.",
+    "verlag": "Ernst Klett Verlag, Stuttgart",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/mrkm.pdf",
+    "apa": {
+      "autoren": [
+        "Brand, K.",
+        "Brassat, K.",
+        "Hitzel, T."
+      ],
+      "zusatz": "Kopiervorlagen",
+      "verlag": "Ernst Klett Verlag",
+      "titel": "Matherad 3: Kopiervorlagen 1–4 „Mathekonferenz“"
+    }
+  },
+  {
+    "id": "mrrt",
+    "kurz": "Matherad 3 – KV Rechentricks",
+    "titel": "Matherad 3. Kopiervorlagen 43–44: Rechentricks",
+    "autoren": "Brand, K.; Brassat, K.; Hitzel, T.",
+    "verlag": "Ernst Klett Verlag, Stuttgart",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/mrrt.pdf",
+    "apa": {
+      "autoren": [
+        "Brand, K.",
+        "Brassat, K.",
+        "Hitzel, T."
+      ],
+      "zusatz": "Kopiervorlagen",
+      "verlag": "Ernst Klett Verlag",
+      "titel": "Matherad 3: Kopiervorlagen 43–44 „Rechentricks“"
+    }
+  },
+  {
+    "id": "bwm",
+    "kurz": "Bewegte Mathematik (Betzold)",
+    "titel": "Bewegte Mathematik – Handreichung zur Bewegungskiste Mathematik (Best.-Nr. 52337)",
+    "autoren": "",
+    "verlag": "Arnulf Betzold GmbH",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 20,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/bwm.pdf",
+    "apa": {
+      "org": "Arnulf Betzold GmbH",
+      "ohneJahr": true,
+      "zusatz": "Handreichung, Best.-Nr. 52337",
+      "titel": "Bewegte Mathematik"
+    }
+  },
+  {
+    "id": "brs",
+    "kurz": "Schüler-Rechen-Set (Betzold)",
+    "titel": "Schüler-Rechen-Set im Mäppchen – Handreichung (Art.-Nr. 86466)",
+    "autoren": "",
+    "verlag": "Arnulf Betzold GmbH",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 18,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/brs.pdf",
+    "apa": {
+      "org": "Arnulf Betzold GmbH",
+      "ohneJahr": true,
+      "zusatz": "Handreichung, Art.-Nr. 86466",
+      "titel": "Schüler-Rechen-Set im Mäppchen"
+    }
+  },
+  {
+    "id": "rsg",
+    "kurz": "Rico Schnabel Geometrie (Leseprobe)",
+    "titel": "Rechnen mit Rico Schnabel – Geometrie Klasse 1 (Heft 4, S. 44–46) und Klasse 2 (Heft 4, S. 26–27), Leseprobe",
+    "autoren": "",
+    "verlag": "Mildenberger Verlag",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/rsg.pdf",
+    "apa": {
+      "org": "Mildenberger Verlag",
+      "ohneJahr": true,
+      "zusatz": "Leseprobe",
+      "titel": "Rechnen mit Rico Schnabel: Geometrie Klasse 1 und 2"
+    },
+    "seitenkarte": {
+      "44": 2,
+      "45": 3,
+      "46": 4,
+      "26": 5,
+      "27": 6
+    }
+  },
+  {
+    "id": "zbt",
+    "kurz": "Zebra – Tipps für Bildergeschichten",
+    "titel": "Zebra 2–4. Tipps für Bildergeschichten (Tafelkarten)",
+    "autoren": "Daub, C.; Senst, S.",
+    "verlag": "Ernst Klett Verlag, Stuttgart",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 18,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/zbt.pdf",
+    "apa": {
+      "autoren": [
+        "Daub, C.",
+        "Senst, S."
+      ],
+      "zusatz": "Tafelkarten",
+      "verlag": "Ernst Klett Verlag",
+      "titel": "Zebra 2–4: Tipps für Bildergeschichten"
+    }
+  },
+  {
+    "id": "zbfo",
+    "kurz": "Zebrafanclub – Bildergeschichte ordnen",
+    "titel": "Eine Bildergeschichte ordnen (Kopiervorlage, Zebrafanclub)",
+    "autoren": "Junklewitz, C.",
+    "verlag": "Ernst Klett Verlag, Stuttgart",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/zbfo.pdf",
+    "apa": {
+      "autoren": [
+        "Junklewitz, C."
+      ],
+      "zusatz": "Kopiervorlage, Zebrafanclub",
+      "verlag": "Ernst Klett Verlag",
+      "titel": "Eine Bildergeschichte ordnen"
+    }
+  },
+  {
+    "id": "zbfs",
+    "kurz": "Zebrafanclub – Bildergeschichte planen und schreiben",
+    "titel": "Eine Bildergeschichte planen und schreiben (Kopiervorlage, Zebrafanclub)",
+    "autoren": "Junklewitz, C.",
+    "verlag": "Ernst Klett Verlag, Stuttgart",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/zbfs.pdf",
+    "apa": {
+      "autoren": [
+        "Junklewitz, C."
+      ],
+      "zusatz": "Kopiervorlage, Zebrafanclub",
+      "verlag": "Ernst Klett Verlag",
+      "titel": "Eine Bildergeschichte planen und schreiben"
+    }
+  },
+  {
+    "id": "rsl",
+    "kurz": "Lesen mit Rico Schnabel 9–11 (Leseprobe)",
+    "titel": "Lesen mit Rico Schnabel, Heft 9, 10 und 11 – silbierte Ausgabe (Leseprobe)",
+    "autoren": "",
+    "verlag": "Mildenberger Verlag",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/rsl.pdf",
+    "apa": {
+      "org": "Mildenberger Verlag",
+      "ohneJahr": true,
+      "zusatz": "Leseprobe",
+      "titel": "Lesen mit Rico Schnabel, Heft 9, 10 und 11 – silbierte Ausgabe"
+    },
+    "seitenkarte": {
+      "18": 2,
+      "19": 3,
+      "28": 4,
+      "29": 5,
+      "20": 6,
+      "21": 7,
+      "22": 8,
+      "23": 9
+    }
+  },
+  {
+    "id": "flh",
+    "kurz": "Das Förderheft Lesen 3 (Leseprobe)",
+    "titel": "Das Förderheft Lesen 3 (Leseprobe, Best.-Nr. 3401-85)",
+    "autoren": "",
+    "verlag": "Mildenberger Verlag",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/flh.pdf",
+    "apa": {
+      "org": "Mildenberger Verlag",
+      "ohneJahr": true,
+      "zusatz": "Leseprobe, Best.-Nr. 3401-85",
+      "titel": "Das Förderheft Lesen 3"
+    },
+    "seitenkarte": {
+      "39": 2,
+      "63": 3
+    }
+  },
+  {
+    "id": "khm",
+    "kurz": "Lernwerkstatt Märchen, Fabeln & Sagen",
+    "titel": "Lernwerkstatt Märchen, Fabeln & Sagen",
+    "autoren": "Heitmann, F.",
+    "verlag": "Kohl-Verlag, Kerpen-Buir",
+    "jahr": "2008",
+    "isbn": "3-86632-857-5",
+    "fach": "deutsch",
+    "seiten": 68,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/khm.pdf",
+    "apa": {
+      "autoren": [
+        "Heitmann, F."
+      ],
+      "auflage": "1. Aufl.",
+      "verlag": "Kohl-Verlag"
+    }
+  },
+  {
+    "id": "thi",
+    "kurz": "Thiele: Das Bilderbuch",
+    "titel": "Das Bilderbuch",
+    "autoren": "Thiele, J.",
+    "verlag": "Schneider Verlag Hohengehren",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 230,
+    "versatz": -216,
+    "drive": "",
+    "pdf": "literatur/deutsch/thi.pdf",
+    "apa": {
+      "autoren": [
+        "Thiele, J."
+      ],
+      "verlag": "Schneider Verlag Hohengehren",
+      "in": {
+        "hrsg": [
+          "Lange, G."
+        ],
+        "titel": "Kinder- und Jugendliteratur der Gegenwart. Ein Handbuch",
+        "seiten": "217–230"
+      },
+      "titel": "Das Bilderbuch"
+    }
+  },
+  {
+    "id": "gvs",
+    "kurz": "Geld verstehen (Sparkassen)",
+    "titel": "Geld verstehen. Schülerheft Grundschule 3–4",
+    "autoren": "Dausch, K.",
+    "verlag": "Deutscher Sparkassen- und Giroverband (DSGV), Sparkassen-Schulservice",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 38,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "literatur/sachunterricht/gvs.pdf",
+    "apa": {
+      "org": "Deutscher Sparkassen- und Giroverband",
+      "hrsg": true,
+      "auflage": "1. Aufl.",
+      "titel": "Geld verstehen: Schülerheft Grundschule 3–4",
+      "zusatz": "Autorin: K. Dausch"
+    }
+  },
+  {
+    "id": "hdk",
+    "kurz": "Plakat „Herzlich willkommen in Deutschland!“ (bpb)",
+    "titel": "Herzlich willkommen in Deutschland! (Plakat, HanisauLand)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung, Bonn",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/sachunterricht/hdk.pdf",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "zusatz": "Plakat, HanisauLand, 4. Aufl.",
+      "titel": "Herzlich willkommen in Deutschland!"
+    }
+  },
+  {
+    "id": "kws",
+    "kurz": "Kinder wollen singen (Liederbuch)",
+    "titel": "Kinder wollen singen. Gemeinfreies Liedgut fürs ganze Jahr",
+    "autoren": "",
+    "verlag": "Musikpiraten e. V.",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "gestalten",
+    "seiten": 68,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/gestalten/kws.pdf",
+    "apa": {
+      "org": "Musikpiraten e. V.",
+      "hrsg": true,
+      "titel": "Kinder wollen singen: Gemeinfreies Liedgut fürs ganze Jahr"
+    },
+    "lizenz": "Gemeinfrei · „Keine Rechte vorbehalten“ (Musikpiraten e. V.)"
+  },
+  {
+    "id": "mue",
+    "kurz": "77 motivierende Unterrichtseinstiege",
+    "titel": "77 motivierende Unterrichtseinstiege für die Grundschule (Auszüge)",
+    "autoren": "Ferrary, A.",
+    "verlag": "Verlag an der Ruhr, Mülheim an der Ruhr",
+    "jahr": "",
+    "isbn": "978-3-8346-2428-4",
+    "fach": "gestalten",
+    "seiten": 159,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/gestalten/mue.pdf",
+    "apa": {
+      "autoren": [
+        "Ferrary, A."
+      ],
+      "ohneJahr": true,
+      "verlag": "Verlag an der Ruhr",
+      "titel": "77 motivierende Unterrichtseinstiege für die Grundschule"
+    },
+    "seitenkarte": {
+      "90": 9,
+      "91": 9,
+      "118": 10,
+      "119": 10,
+      "120": 11,
+      "121": 11,
+      "122": 12,
+      "123": 12,
+      "154": 15,
+      "155": 15,
+      "156": 16,
+      "157": 16,
+      "158": 17,
+      "159": 17,
+      "70": 6,
+      "71": 6,
+      "76": 8,
+      "77": 8
+    }
   }
 ]

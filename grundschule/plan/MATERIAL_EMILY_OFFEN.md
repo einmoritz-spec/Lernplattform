@@ -7,7 +7,7 @@
 
 ### Mathematik
 **PIKAS Mathekonferenzen (`pkhmk`)**
-- S. 6: Beispielsatz „Ich finde, euren Lösungsweg sehr schlau ist, weil …“ – grammatisch falsch (richtig: „Ich finde euren Lösungsweg sehr schlau, weil …“).
+- S. 6: Beispielsatz „Ich finde, euren Lösungsweg sehr schlau ist, weil …“ – grammatisch falsch. Im Portal nicht gebraucht; die Satzanfänge kommen aus den Tipps (S. 11–12) und KV 3 (Klett), dort fehlerfrei.
 
 **Matherad 3/4 Didaktischer Kommentar (`mrdk`)**
 - S. 17, Abbildung „Subtrahieren mit der Null“ (802 − 345): Zwischenschritt „7 – 3 = 8“ (richtig: 4; das Endergebnis 457 stimmt).

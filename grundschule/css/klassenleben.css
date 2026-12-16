@@ -161,3 +161,13 @@ html.gs-dunkel .kl-k{box-shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.
 .kl-s-teile a:hover img{transform:translateY(-2px)}
 .kl-s-teile span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:640px){.kl-s-teile{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Druckvorlagen (Originalseiten aus der Quelle): kleine Chips, Klick öffnet das Pop-up zum Drucken */
+.kl-mat{display:inline-flex;align-items:center;gap:6px;margin:2px 4px 4px 0;padding:3px 10px 3px 8px;border:1px solid var(--linie,#dcdfe5);border-radius:999px;color:inherit;text-decoration:none;font-size:.9em;line-height:1.35;background:var(--flaeche,#fff)}
+.kl-mat::before{content:"";width:12px;height:14px;flex:none;border:1.5px solid currentColor;border-radius:2px;opacity:.55;background:linear-gradient(currentColor,currentColor) 2px 4px/6px 1.5px no-repeat,linear-gradient(currentColor,currentColor) 2px 7px/6px 1.5px no-repeat}
+.kl-mat:hover{border-color:var(--kl);color:var(--kl)}
+.kl-ab ul:has(.kl-mat){list-style:none;padding-left:0}
+/* Unterbereiche mit je einer Karte nebeneinander, Raster wie die Karten */
+.kl-gruppen-reihe{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));column-gap:14px}
+.kl-gruppen-reihe .kl-gruppe .kl-karten{grid-template-columns:1fr}
+.kl-gruppen-reihe .kl-gruppe h3{font-size:16px}
+.kl-gruppen-reihe>.kl-gruppe,.kl-gruppen-reihe .kl-k{min-width:0}

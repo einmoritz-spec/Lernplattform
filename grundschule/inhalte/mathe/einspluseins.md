@@ -112,7 +112,7 @@ Kennst du schon **6 + 6 = 12**? Dann weißt du auch **6 + 7**. Das ist nur eins 
 - Üben mit dem Vierphasenmodell; Blitzrechnen-Material; Zahlenmauern und Zahlenketten. [[pkarsv 39]]
 
 ### Weitere Ideen
-- **Rechenkonferenz:** Drei Kinder erklären, wie sie 7 + 8 gerechnet haben – verdoppeln, über die 10, mit der 5. [[ohne Beleg]]
+- **Rechenkonferenz:** Drei Kinder erklären, wie sie 7 + 8 gerechnet haben – verdoppeln, über die 10, mit der 5. [[ohne Beleg]] [Ablauf, Rollen und Druckvorlagen](#/gestalten/klassenleben/kooperativ/mathekonferenz).
 - **Rechenschiffe:** Kinder malen Aufgaben als Rechenschiff, das Ergebnis steht auf der Fahne. [[ohne Beleg]]
 - **Tägliches Kopfrechnen:** Jeden Morgen 3 Blitzaufgaben, Fortschritte im Kopfrechenheft eintragen. [[ohne Beleg]]
 - **Rechentheater:** Kinder stellen eine Aufgabe mit Spielfiguren (Zugabe, Wegnahme, Vergleich) dar. [[ohne Beleg]]

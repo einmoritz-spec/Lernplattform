@@ -64,6 +64,7 @@ Stift als Drehpunkt, Lineal als Hebel; ein Buch mit dem Finger anheben, den Dreh
 - **Spielplatzbesuch:** Wippe, Rutsche (schiefe Ebene). Wippe, Schaukel, Karussell.
 - **Wippe selbst bauen.**
 - **Hebel-Detektive:** Zu Hause Hebel finden.
+- **Bildergeschichte „Rico und Rita“ (Kl. 3, Deutsch und Sachunterricht):** Rita will einen großen Stein bewegen; mit einem Hebel klappt es. Die Kinder ordnen acht Textabschnitte den Bildern zu – darin auch die Beispiele Wippe, Flaschenöffner und Zange. [[mat rsl:3]] [[rsl 22–23]] Die acht Bilder gibt es im Arbeitsblatt-Baustein „Bildergeschichte“ (Bildfolge wählen).
 - **Katapult bauen (sicher).**
 - **Flaschenzug:** Last anheben.
 - **Pyramidenbau:** Wie bauten die alten Ägypter?
