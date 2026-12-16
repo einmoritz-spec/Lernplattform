@@ -179,7 +179,7 @@ body.kw-oben .kw-x{opacity:1;transform:none;pointer-events:auto}
 .kw-timer .kw-buehne{gap:clamp(20px,3.5cqw,80px)}
 .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 78px),50cqw);aspect-ratio:1;flex:none;touch-action:none;cursor:grab;user-select:none}
 body.kw-voll .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 104px),54cqw)}
-.laeuft .kw-t-uhr,.stoppuhr .kw-t-uhr{cursor:default}
+.laeuft .kw-t-uhr,.stoppuhr .kw-t-uhr{cursor:move}
 .kw-t-uhr svg{width:100%;height:100%;display:block;overflow:visible;stroke:none}
 .kw-t-rand{fill:url(#kwTRand);filter:drop-shadow(0 14px 30px rgba(30,38,51,.13)) drop-shadow(0 2px 4px rgba(30,38,51,.06))}
 .kw-t-r1{stop-color:#ffffff}.kw-t-r2{stop-color:#e9e6df}
@@ -1112,3 +1112,27 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-wz-pop .kw-fw-liste button{height:36px;padding:0 14px 0 11px;gap:9px;font-size:14px;border-radius:9px}
 .kw-wz-pop .kw-fw-liste svg{width:17px;height:17px;color:var(--grau)}
 .kw-wz-pop .kw-fw-liste button:hover svg{color:currentColor}
+
+/* ---------- Timer: Größe und Platz (Uhr kleiner ziehen, zur Seite schieben) ---------- */
+.kw-timer .kw-buehne{position:relative;--ls:1;transform-origin:50% 50%}
+.kw-timer.zurueck .kw-buehne{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.kw-t-rahmen{position:absolute;box-sizing:border-box;pointer-events:none;border-radius:calc(14px / var(--ls));
+  border:calc(1.5px / var(--ls)) dashed color-mix(in srgb,var(--akzent) 45%,transparent);opacity:0;transition:opacity .25s}
+.kw-timer.greifbar .kw-t-rahmen{opacity:1}
+.kw-timer.zieht .kw-t-rahmen{border-style:solid}
+.kw-t-rahmen>*{position:absolute;pointer-events:none;touch-action:none;box-sizing:border-box}
+/* Ecken: kleiner Punkt, große Trefferfläche */
+.kw-t-rahmen i{width:calc(34px / var(--ls));height:calc(34px / var(--ls));margin:calc(-17px / var(--ls))}
+.kw-t-rahmen i::after{content:"";position:absolute;inset:calc(11px / var(--ls));border-radius:50%;background:var(--karte);
+  border:calc(2px / var(--ls)) solid var(--akzent);box-shadow:0 calc(1px / var(--ls)) calc(3px / var(--ls)) rgba(0,0,0,.18)}
+.kw-t-rahmen i[data-e=nw]{left:0;top:0;cursor:nwse-resize}.kw-t-rahmen i[data-e=so]{right:0;bottom:0;cursor:nwse-resize}
+.kw-t-rahmen i[data-e=no]{right:0;top:0;cursor:nesw-resize}.kw-t-rahmen i[data-e=sw]{left:0;bottom:0;cursor:nesw-resize}
+/* Griff zum Verschieben: oben in der Mitte auf dem Rahmen */
+.kw-t-greif{left:50%;top:0;width:calc(44px / var(--ls));height:calc(24px / var(--ls));margin:calc(-12px / var(--ls)) 0 0 calc(-22px / var(--ls));
+  border-radius:calc(12px / var(--ls));background:var(--karte);border:calc(1.5px / var(--ls)) solid color-mix(in srgb,var(--akzent) 55%,transparent);
+  color:var(--akzent);display:flex;align-items:center;justify-content:center;cursor:grab;box-shadow:0 calc(1px / var(--ls)) calc(3px / var(--ls)) rgba(0,0,0,.14)}
+.kw-t-greif svg{width:calc(18px / var(--ls));height:calc(18px / var(--ls));transform:rotate(90deg);fill:none;stroke:none}
+.kw-timer.schiebt .kw-t-greif,.kw-timer.schiebt .kw-t-uhr{cursor:grabbing}
+body.kw-stift-an .kw-t-rahmen{display:none}
+.kw-t-rahmen.greif-unten .kw-t-greif{top:auto;bottom:0;margin:0 0 calc(-12px / var(--ls)) calc(-22px / var(--ls))}
+.kw-timer.greifbar .kw-t-rahmen>*{pointer-events:auto}
