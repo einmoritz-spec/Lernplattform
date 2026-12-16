@@ -105,20 +105,20 @@
     cssLaden(); schliessen();
     const quelle = o.datei || o.url, url = o.datei ? URL.createObjectURL(o.datei) : o.url;
     const seiten = (o.seiten?.length ? o.seiten : [o.seite || 1]).map(n => Math.max(1, +n || 1));
-    const el = document.createElement("div"); el.className = "pl-pop"; el.id = "pdfLeser";
-    el.innerHTML = `<div class="pl-box" role="dialog" aria-label="${esc(o.titel || "PDF")}">
-      <div class="pl-kopf"><b>${esc(o.titel || "")}</b><span class="pl-s">${esc(o.angabe || "")}</span>
-        <span class="pl-nr"></span>
-        <label class="pl-such" hidden>${ICON.lupe}<input type="search" placeholder="In der PDF suchen" enterkeyhint="search" autocomplete="off"><span class="pl-sz"></span>
-          <button class="pl-k" data-a="vor" data-tip="Vorheriger (Umschalt+Enter)">${ICON.hoch}</button><button class="pl-k" data-a="nach" data-tip="Nächster (Enter)">${ICON.runter}</button></label>
-        <button class="pl-k" data-a="suche" data-tip="Suchen (f)">${ICON.lupe}</button>
-        <button class="pl-k" data-a="minus" data-tip="Verkleinern">${ICON.minus}</button><button class="pl-k" data-a="plus" data-tip="Vergrößern">${ICON.plus}</button>
-        <button class="pl-k" data-a="druck" data-tip="Drucken">${ICON.druck}</button><button class="pl-k" data-a="extern" data-tip="Im Browser öffnen">${ICON.extern}</button>
-        <button class="pl-k pl-zu" data-a="zu" data-tip="Schließen (Esc)">${ICON.zu}</button></div>
-      <div class="pl-fl" tabindex="-1"><div class="pl-laden"><i></i></div></div></div>`;
+    const el = document.createElement("div"); el.className = "pdl-pop"; el.id = "pdfLeser";
+    el.innerHTML = `<div class="pdl-box" role="dialog" aria-label="${esc(o.titel || "PDF")}">
+      <div class="pdl-kopf"><b>${esc(o.titel || "")}</b><span class="pdl-s">${esc(o.angabe || "")}</span>
+        <span class="pdl-nr"></span>
+        <label class="pdl-such" hidden>${ICON.lupe}<input type="search" placeholder="In der PDF suchen" enterkeyhint="search" autocomplete="off"><span class="pdl-sz"></span>
+          <button class="pdl-k" data-a="vor" data-tip="Vorheriger (Umschalt+Enter)">${ICON.hoch}</button><button class="pdl-k" data-a="nach" data-tip="Nächster (Enter)">${ICON.runter}</button></label>
+        <button class="pdl-k" data-a="suche" data-tip="Suchen (f)">${ICON.lupe}</button>
+        <button class="pdl-k" data-a="minus" data-tip="Verkleinern">${ICON.minus}</button><button class="pdl-k" data-a="plus" data-tip="Vergrößern">${ICON.plus}</button>
+        <button class="pdl-k" data-a="druck" data-tip="Drucken">${ICON.druck}</button><button class="pdl-k" data-a="extern" data-tip="Im Browser öffnen">${ICON.extern}</button>
+        <button class="pdl-k pdl-zu" data-a="zu" data-tip="Schließen (Esc)">${ICON.zu}</button></div>
+      <div class="pdl-fl" tabindex="-1"><div class="pdl-laden"><i></i></div></div></div>`;
     el.dataset.sch = st_sch(o);
-    document.body.appendChild(el); document.documentElement.classList.add("pl-auf");
-    const fl = el.querySelector(".pl-fl");
+    document.body.appendChild(el); document.documentElement.classList.add("pdl-auf");
+    const fl = el.querySelector(".pdl-fl");
     const sch = st_sch(o);
     const st = offen = { el, fl, url, sch, titel: o.titel || "", zitat: o.zitat, blob: !!o.datei, zoom: 1, seitenEl: [], doc: null, beobachter: null, markiert: false, texte: new Map(), treffer: [], ti: -1 };
 
@@ -132,7 +132,7 @@
       else if (a === "suche") sucheAuf(st);
       else if (a === "vor" || a === "nach") trefferWeiter(st, a === "nach" ? 1 : -1);
     });
-    const inp = el.querySelector(".pl-such input");
+    const inp = el.querySelector(".pdl-such input");
     inp.addEventListener("input", () => { clearTimeout(st.sT); st.sT = setTimeout(() => suche(st, inp.value), 180); });
     inp.addEventListener("keydown", e => {
       if (e.key === "Enter") { e.preventDefault(); if (st.sT) { clearTimeout(st.sT); st.sT = 0; suche(st, inp.value).then(() => trefferWeiter(st, 0)); } else trefferWeiter(st, e.shiftKey ? -1 : 1); }
@@ -140,7 +140,7 @@
     });
     markierLeiste(st);
     // Markierung bleibt, bis man in die PDF klickt
-    fl.addEventListener("pointerdown", () => { if (!st.markiert) return; st.markiert = false; fl.querySelectorAll(".pl-mark.auto").forEach(m => { m.classList.add("weg"); setTimeout(() => m.remove(), 450); }); });
+    fl.addEventListener("pointerdown", () => { if (!st.markiert) return; st.markiert = false; fl.querySelectorAll(".pdl-mark.auto").forEach(m => { m.classList.add("weg"); setTimeout(() => m.remove(), 450); }); });
     fl.addEventListener("wheel", e => { if (e.ctrlKey) { e.preventDefault(); zoome(st, e.deltaY < 0 ? 1.1 : 1 / 1.1, e); } }, { passive: false });
     zweiFinger(st);
     st.taste = e => {
@@ -150,7 +150,7 @@
       if (tippt) return;
       if ((e.ctrlKey || e.metaKey) && !e.altKey && /^[zy]$/i.test(e.key)) { e.preventDefault(); e.stopImmediatePropagation(); const vor = e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey); zurueckSetzen(st, vor ? "vor" : "zurueck", vor ? "zurueck" : "vor"); return; }
       if ((e.key === "Delete" || e.key === "Backspace") && st.wahl?.id) { e.preventDefault(); e.stopImmediatePropagation(); entfernen(st, st.wahl.id); wahlZu(st); return; }
-      if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if (!el.querySelector(".pl-wahl").hidden) return wahlZu(st); if (!el.querySelector(".pl-such").hidden) return sucheZu(st); schliessen(); }
+      if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if (!el.querySelector(".pdl-wahl").hidden) return wahlZu(st); if (!el.querySelector(".pdl-such").hidden) return sucheZu(st); schliessen(); }
       else if (e.key === "ArrowRight" || e.key === "ArrowLeft" || e.key === "PageDown" || e.key === "PageUp") { e.preventDefault(); e.stopImmediatePropagation(); springe(st, aktuelleSeite(st) + (/Right|Down/.test(e.key) ? 1 : -1) * (st.doppel ? 2 : 1)); }
       else if ((e.key === "+" || e.key === "-") && !e.ctrlKey) { e.preventDefault(); zoome(st, e.key === "+" ? 1.2 : 1 / 1.2); }
     };
@@ -186,9 +186,9 @@
     const erste = await doc.getPage(ziel), vp1 = erste.getViewport({ scale: 1 });
     st.basis = vp1.width;
     fl.innerHTML = "";
-    const lauf = document.createElement("div"); lauf.className = "pl-lauf"; fl.appendChild(lauf); st.lauf = lauf;
+    const lauf = document.createElement("div"); lauf.className = "pdl-lauf"; fl.appendChild(lauf); st.lauf = lauf;
     for (let n = 1; n <= doc.numPages; n++) {
-      const s = document.createElement("div"); s.className = "pl-seite"; s.dataset.n = n; s.id = "pl-" + slug(st.sch) + "-" + n;
+      const s = document.createElement("div"); s.className = "pdl-seite"; s.dataset.n = n; s.id = "pdl-" + slug(st.sch) + "-" + n;
       s.dataset.plTitel = st.titel; s.dataset.plUrl = st.blob ? "" : st.url;
       s.style.setProperty("--v", (vp1.height / vp1.width).toFixed(4));
       lauf.appendChild(s); st.seitenEl.push(s);
@@ -299,7 +299,7 @@
   /* ---------- Suche (f) ---------- */
   const norm = t => String(t).toLowerCase().replace(/ß/g, "ss").replace(/[\u00ad]/g, "");
   function sucheAuf(st) {
-    const l = st.el.querySelector(".pl-such"), i = l.querySelector("input");
+    const l = st.el.querySelector(".pdl-such"), i = l.querySelector("input");
     l.hidden = false; st.el.classList.add("sucht"); i.focus(); i.select();
     if (!st.vorgeladen) { st.vorgeladen = true; vorladenText(st); }
   }
@@ -309,8 +309,8 @@
     return sg.x + sg.w * Math.min(1, Math.max(0, (i - sg.a) / sg.L));
   }
   function sucheZu(st) {
-    const l = st.el.querySelector(".pl-such"); l.hidden = true; st.el.classList.remove("sucht");
-    st.treffer = []; st.ti = -1; st.fl.querySelectorAll(".pl-treffer").forEach(t => t.remove()); st.fl.focus({ preventScroll: true });
+    const l = st.el.querySelector(".pdl-such"); l.hidden = true; st.el.classList.remove("sucht");
+    st.treffer = []; st.ti = -1; st.fl.querySelectorAll(".pdl-treffer").forEach(t => t.remove()); st.fl.focus({ preventScroll: true });
   }
   /* Seitentext als eine Zeichenkette (Silbentrennung am Zeilenende aufgehoben) mit Zuordnung zu den Zeilen */
   async function seitenText(st, n) {
@@ -338,9 +338,9 @@
   }
   async function suche(st, q) {
     st.sT = 0; const such = norm(q.trim()).replace(/\s+/g, " "); st.frage = such;
-    st.fl.querySelectorAll(".pl-treffer").forEach(t => t.remove());
+    st.fl.querySelectorAll(".pdl-treffer").forEach(t => t.remove());
     st.treffer = []; st.ti = -1;
-    const anz = st.el.querySelector(".pl-sz");
+    const anz = st.el.querySelector(".pdl-sz");
     if (such.length < 2 || !st.doc) { anz.textContent = ""; return; }
     anz.textContent = "…";
     const ab = aktuelleSeite(st), N = st.doc.numPages;
@@ -373,17 +373,17 @@
   }
   function trefferZeichnen(st, n) {
     const s = st.seitenEl[n - 1]; if (!s) return;
-    s.querySelectorAll(".pl-treffer").forEach(t => t.remove());
-    st.treffer.forEach((t, i) => { if (t.n !== n) return; for (const r of [t.r, ...(t.extra || [])]) { const d = kasten("pl-treffer" + (i === st.ti ? " jetzt" : ""), r, t.w, t.h, 1.5); d.dataset.i = i; s.appendChild(d); } });
+    s.querySelectorAll(".pdl-treffer").forEach(t => t.remove());
+    st.treffer.forEach((t, i) => { if (t.n !== n) return; for (const r of [t.r, ...(t.extra || [])]) { const d = kasten("pdl-treffer" + (i === st.ti ? " jetzt" : ""), r, t.w, t.h, 1.5); d.dataset.i = i; s.appendChild(d); } });
   }
   function trefferWeiter(st, d) { if (!st.treffer.length) return; trefferZeige(st, (st.ti + d + st.treffer.length) % st.treffer.length); }
   function trefferZeige(st, i, vorlaeufig) {
     if (!st.treffer.length) return;
     st.ti = i; const t = st.treffer[i];
-    st.el.querySelector(".pl-sz").textContent = vorlaeufig ? "…" : `${i + 1} / ${st.treffer.length}`;
-    st.fl.querySelectorAll(".pl-treffer.jetzt").forEach(x => x.classList.remove("jetzt"));
+    st.el.querySelector(".pdl-sz").textContent = vorlaeufig ? "…" : `${i + 1} / ${st.treffer.length}`;
+    st.fl.querySelectorAll(".pdl-treffer.jetzt").forEach(x => x.classList.remove("jetzt"));
     const s = st.seitenEl[t.n - 1];
-    const ziel = () => { const ds = s.querySelectorAll(`.pl-treffer[data-i="${i}"]`); ds.forEach(d => d.classList.add("jetzt")); return ds[0]; };
+    const ziel = () => { const ds = s.querySelectorAll(`.pdl-treffer[data-i="${i}"]`); ds.forEach(d => d.classList.add("jetzt")); return ds[0]; };
     let d = ziel();
     if (!d) { s.scrollIntoView({ block: "start" }); zeichne(st, t.n).then(() => { d = ziel(); d?.scrollIntoView({ block: "center" }); }); return; }
     const fr = st.fl.getBoundingClientRect(), r = d.getBoundingClientRect();
@@ -398,21 +398,21 @@
   /* ---------- eigene Markierungen und Zettel ---------- */
   function eigeneZeichnen(st, n) {
     const s = st.seitenEl[n - 1]; if (!s) return;
-    s.querySelectorAll(".pl-um").forEach(t => t.remove());
+    s.querySelectorAll(".pdl-um").forEach(t => t.remove());
     for (const m of marken(st.sch)) {
       if (m.s !== n) continue;
       for (const [x, y, w, h] of m.r) {
-        const d = document.createElement("div"); d.className = "pl-um"; d.dataset.id = m.id;
+        const d = document.createElement("div"); d.className = "pdl-um"; d.dataset.id = m.id;
         d.style.cssText = `left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%;--f:${FARBEN[m.c] || FARBEN[0]}`;
         s.appendChild(d);
       }
     }
   }
   function markierLeiste(st) {
-    const w = document.createElement("div"); w.className = "pl-wahl"; w.hidden = true;
-    w.innerHTML = FARBEN.map((f, i) => `<button class="pl-f" data-c="${i}" style="--f:${f}" data-tip="${FARB_NAME[i]} markieren"></button>`).join("")
-      + `<button class="pl-k" data-w="zitat" data-tip="Als Zitat kopieren (APA)">${ICON.zitat}</button><button class="pl-k" data-w="zettel" data-tip="Zettel (n)">${ICON.zettel}</button><button class="pl-k" data-w="weg" data-tip="Entfernen (Entf)">${ICON.weg}</button>`;
-    st.el.querySelector(".pl-box").appendChild(w);
+    const w = document.createElement("div"); w.className = "pdl-wahl"; w.hidden = true;
+    w.innerHTML = FARBEN.map((f, i) => `<button class="pdl-f" data-c="${i}" style="--f:${f}" data-tip="${FARB_NAME[i]} markieren"></button>`).join("")
+      + `<button class="pdl-k" data-w="zitat" data-tip="Als Zitat kopieren (APA)">${ICON.zitat}</button><button class="pdl-k" data-w="zettel" data-tip="Zettel (n)">${ICON.zettel}</button><button class="pdl-k" data-w="weg" data-tip="Entfernen (Entf)">${ICON.weg}</button>`;
+    st.el.querySelector(".pdl-box").appendChild(w);
     w.addEventListener("pointerdown", e => e.preventDefault());   // Auswahl nicht verlieren
     w.addEventListener("click", e => {
       const b = e.target.closest("button"); if (!b) return;
@@ -440,8 +440,8 @@
     // Klick auf eine eigene Markierung: Farbe ändern oder entfernen
     st.fl.addEventListener("click", e => {
       const sel = window.getSelection(); if (sel && !sel.isCollapsed) return;
-      const s = e.target.closest(".pl-seite"); if (!s) return;
-      const um = [...s.querySelectorAll(".pl-um")].find(d => { const q = d.getBoundingClientRect(); return e.clientX >= q.left && e.clientX <= q.right && e.clientY >= q.top && e.clientY <= q.bottom; });
+      const s = e.target.closest(".pdl-seite"); if (!s) return;
+      const um = [...s.querySelectorAll(".pdl-um")].find(d => { const q = d.getBoundingClientRect(); return e.clientX >= q.left && e.clientX <= q.right && e.clientY >= q.top && e.clientY <= q.bottom; });
       if (!um) { wahlZu(st); return; }
       st.wahl = { id: um.dataset.id, punkt: { x: e.clientX, y: e.clientY + 14 } };
       leisteAn(st, um.getBoundingClientRect(), true);
@@ -484,7 +484,7 @@
     setTimeout(() => { window.getSelection()?.removeAllRanges(); wahlZu(st); knopf.innerHTML = ICON.zitat; knopf.classList.remove("ok"); knopf.dataset.tip = "Als Zitat kopieren (APA)"; }, 700);
   }
   function leisteAn(st, r, mitWeg) {
-    const w = st.el.querySelector(".pl-wahl"), box = st.el.querySelector(".pl-box").getBoundingClientRect();
+    const w = st.el.querySelector(".pdl-wahl"), box = st.el.querySelector(".pdl-box").getBoundingClientRect();
     w.classList.toggle("mit-weg", mitWeg); w.hidden = false;
     const ww = w.offsetWidth, wh = w.offsetHeight;
     let x = r.left + r.width / 2 - ww / 2, y = r.top - wh - 8;
@@ -493,7 +493,7 @@
     x = Math.max(box.left + 6, Math.min(x, box.right - ww - 6));
     w.style.left = (x - box.left) + "px"; w.style.top = (y - box.top) + "px";
   }
-  function wahlZu(st) { const w = st.el.querySelector(".pl-wahl"); if (w) w.hidden = true; st.wahl = null; }
+  function wahlZu(st) { const w = st.el.querySelector(".pdl-wahl"); if (w) w.hidden = true; st.wahl = null; }
   function neueMarke(st, c) {
     const r = st.wahl?.range; if (!r) return;
     const proSeite = new Map();
@@ -538,7 +538,7 @@
     let best = kand[0] ? +kand[0].dataset.n : 1, top = -Infinity; for (const s of kand) { const t = s.getBoundingClientRect().top; if (t <= mitte) { if (t > top + 1) { best = +s.dataset.n; top = t; } } else break; }
     return best;
   }
-  function nrZeigen(st) { const n = aktuelleSeite(st); if (n === st.letzteNr) return; st.letzteNr = n; const r = st.doppel && n > 1 && n < st.doc.numPages ? `${n}–${n + 1}` : n; st.el.querySelector(".pl-nr").textContent = `${r} / ${st.doc.numPages}`; }
+  function nrZeigen(st) { const n = aktuelleSeite(st); if (n === st.letzteNr) return; st.letzteNr = n; const r = st.doppel && n > 1 && n < st.doc.numPages ? `${n}–${n + 1}` : n; st.el.querySelector(".pdl-nr").textContent = `${r} / ${st.doc.numPages}`; }
   function springe(st, n) { n = Math.max(1, Math.min(st.doc?.numPages || 1, n)); st.seitenEl[n - 1]?.scrollIntoView({ block: "start", behavior: "smooth" }); }
 
   function zoome(st, f, ev) {
@@ -578,17 +578,17 @@
     for (const f of nehmen) {
       const s = st.seitenEl[f.n - 1];
       for (const r of f.rects) {
-        s.appendChild(kasten("pl-mark auto", r, f.w, f.h, 4));
+        s.appendChild(kasten("pdl-mark auto", r, f.w, f.h, 4));
       }
     }
     st.markiert = true;
     // erste Markierung gut in den Blick holen
-    const m = st.fl.querySelector(".pl-mark.auto");
+    const m = st.fl.querySelector(".pdl-mark.auto");
     if (m) { const fr = st.fl.getBoundingClientRect(), mr = m.getBoundingClientRect(); if (mr.top < fr.top + 20 || mr.bottom > fr.bottom - 20) st.fl.scrollBy({ top: mr.top - fr.top - Math.min(fr.height * 0.25, 160), behavior: "smooth" }); }
   }
 
   function drucken(url) {
-    const f = document.createElement("iframe"); f.className = "pl-druck"; f.src = url;
+    const f = document.createElement("iframe"); f.className = "pdl-druck"; f.src = url;
     f.onload = () => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch { window.open(url, "_blank"); } setTimeout(() => f.remove(), 60000); };
     document.body.appendChild(f);
   }
@@ -598,7 +598,7 @@
     window.removeEventListener("keydown", st.taste, true); st.aufraeumen?.();
     st.beobachter?.forEach(b => b.disconnect()); st.ro?.disconnect(); clearTimeout(st.planT);
     if (st.blob) { st.doc?.destroy?.(); setTimeout(() => URL.revokeObjectURL(st.url), 60000); }
-    st.el.classList.add("zu"); document.documentElement.classList.remove("pl-auf");
+    st.el.classList.add("zu"); document.documentElement.classList.remove("pdl-auf");
     setTimeout(() => st.el.remove(), 160);
   }
 

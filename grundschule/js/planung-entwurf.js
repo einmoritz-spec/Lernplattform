@@ -176,8 +176,22 @@
     if (p.notizen) { unter("Didaktische Überlegungen"); did.push(...absaetze(p.notizen)); }
     kapitel("Didaktische Analyse", did);
 
-    /* 4 Lernziele */
-    kapitel("Lernziele", p.ziele.filter(Boolean).map(z => punkt(z)));
+    /* 4 Lernziele: Stundenziel, Teilziele mit Einordnung, Differenzierung und Lehrplanbezug */
+    await window.ZielWerkstatt.laden();
+    const ZW = window.ZielWerkstatt, zm = L().zielMeta(p);
+    const vgl = m => { const r = m?.quelle && C.Z.knoten[m.quelle.id]; return r ? Q.lehrplan(r, r.k.seite).replace(/^\(/, "(vgl. ") : ""; };
+    const lz = [];
+    const zielAbs = (txt, m, nrTxt) => {
+      const et = ZW.etikett(m, t?.fach);
+      const k = [...(nrTxt ? [run(nrTxt + " ", { bold: true })] : []), run(mitBeleg(txt, vgl(m))), ...(et ? [run(` [${et}]`)] : [])];
+      const out = [abs(k)];
+      if (m?.diff?.an) { if (m.diff.basis) out.push(punkt([run("Basis: ", { italics: true }), run(m.diff.basis)])); if (m.diff.erw) out.push(punkt([run("Erweitert: ", { italics: true }), run(m.diff.erw)])); }
+      return out;
+    };
+    if (p.grobziel) { lz.push(h2(`${nr + 1}.1 Stundenziel`), ...zielAbs(p.grobziel, p.grobMeta)); }
+    const tz = p.ziele.map((z, i) => [z, zm[i], i]).filter(([z]) => z);
+    if (tz.length) { if (p.grobziel) lz.push(h2(`${nr + 1}.2 Teilziele`)); tz.forEach(([z, m, i]) => lz.push(...zielAbs(z, m, `TZ ${i + 1}:`))); }
+    kapitel("Lernziele", lz);
 
     /* 5 Methodische Analyse: Entscheidungen der Einheit, dann die Phasen der Stunde */
     const met = [];
@@ -185,7 +199,8 @@
     let zeit = 0;
     p.phasen.forEach(x => {
       const von = zeit; zeit += +x.min || 0;
-      met.push(h3(`${x.phase || "Phase"} (${uhr(p.beginn, von)} Uhr, ${x.min} Min.)`));
+      const tzx = L().tzText(p, x);
+      met.push(h3(`${x.phase || "Phase"} (${uhr(p.beginn, von)} Uhr, ${x.min} Min.${tzx ? "; " + tzx : ""})`));
       const teile = [x.lehrer && `Lehrkraft: ${x.lehrer}`, x.kinder && `Kinder: ${x.kinder}`, x.sozial && `Sozialform: ${x.sozial}`, x.medien.length && `Medien/Material: ${x.medien.map(m => m.name).join(", ")}`].filter(Boolean);
       met.push(...(teile.length ? teile.map(s => abs(s)) : [leer()]));
     });
@@ -241,7 +256,7 @@
     let z2 = 0;
     const tabelle = new D.Table({ columnWidths: breiten, width: { size: breiten.reduce((a, b) => a + b), type: D.WidthType.DXA }, layout: D.TableLayoutType.FIXED, rows: [
       new D.TableRow({ tableHeader: true, children: ["Zeit", "Phase", "Lehrkraft", "Kinder", "Sozialform", "Medien / Material"].map((s, i) => zelle(s, { kopf: true, w: breiten[i] })) }),
-      ...p.phasen.map(x => { const von = z2; z2 += +x.min || 0; return new D.TableRow({ cantSplit: true, children: [`${uhr(p.beginn, von)}\n${x.min} Min.`, x.phase, x.lehrer, x.kinder, x.sozial, x.medien.map(m => m.name).join("\n")].map((s, i) => zelle(s, { w: breiten[i] })) }); })] });
+      ...p.phasen.map(x => { const von = z2; z2 += +x.min || 0; return new D.TableRow({ cantSplit: true, children: [`${uhr(p.beginn, von)}\n${x.min} Min.`, [x.phase, L().tzText(p, x)].filter(Boolean).join("\n"), x.lehrer, x.kinder, x.sozial, x.medien.map(m => m.name).join("\n")].map((s, i) => zelle(s, { w: breiten[i] })) }); })] });
 
     const fuss = new D.Footer({ children: [new D.Paragraph({ alignment: D.AlignmentType.CENTER, children: [new D.TextRun({ children: [D.PageNumber.CURRENT] })] })] });
     const rand = { top: 1418, bottom: 1134, left: 1418, right: 1418 };

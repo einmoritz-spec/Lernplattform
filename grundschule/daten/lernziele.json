@@ -1,0 +1,509 @@
+{
+ "quellen": {
+  "blumberg": {
+   "buch": "tlgus",
+   "hinweis": "Blumberg, Kap. 11 in Tänzer et al. (2020)"
+  },
+  "hh": {
+   "buch": "lio",
+   "hinweis": "Operatoren für die Grundschule (LI Hamburg)"
+  },
+  "kmk": {
+   "hinweis": "KMK-Bildungsstandards Primarbereich"
+  }
+ },
+ "satzanfang": [
+  "Die Kinder können",
+  "Die Schülerinnen und Schüler können",
+  "Einige Kinder können"
+ ],
+ "mager": {
+  "seite": "176",
+  "fragen": [
+   "Was soll der Schüler tun?",
+   "Unter welchen Bedingungen wollen Sie, daß der Schüler es tun kann?",
+   "Wie gut muß es getan werden?"
+  ],
+  "teile": [
+   "Tätigkeit (Inhalt und Verhalten)",
+   "Bedingungen",
+   "Beurteilungsmaßstab"
+  ]
+ },
+ "ebenen": {
+  "seite": "170",
+  "liste": [
+   {
+    "id": "richt",
+    "name": "Richtziel",
+    "t": "äußert abstrakt und vieldeutig"
+   },
+   {
+    "id": "grob",
+    "name": "Grobziel",
+    "t": "konkreter formuliert als Richtziele, aber noch viele Interpretationen offen"
+   },
+   {
+    "id": "fein",
+    "name": "Feinziel",
+    "t": "so eindeutig zu halten, dass nur eine Interpretation möglich ist"
+   }
+  ]
+ },
+ "faktoren": {
+  "seite": "171",
+  "einleitung": "der angestrebten Entwicklung im Wissen, Verstehen, Können, Empfinden, Wollen, Urteilen und Handeln",
+  "liste": [
+   {
+    "id": "wissen",
+    "name": "Wissen",
+    "t": "zielt auf Information, Kenntnis, Gewissheit, Ordnung oder/und Vorstellung",
+    "bsp": "…kennen wesentliche physikalische und chemische Eigenschaften der Luft, d. h. wissen, dass Luft ein gasförmiges Stoffgemisch aus Gasen, flüssigen und festen Teilchen ist.",
+    "verbenIntern": [
+     "kennen",
+     "wissen",
+     "nennen",
+     "benennen",
+     "aufzählen",
+     "beschreiben",
+     "zuordnen"
+    ]
+   },
+   {
+    "id": "verstehen",
+    "name": "Verstehen",
+    "t": "zielt auf Einsicht oder/und Erkenntnis in Zusammenhänge",
+    "bsp": "…verstehen die lebensnotwendige Bedeutung der Luft und einer guten – möglichst Schadstoff freien – Luftqualität für die Menschen, Tiere und Pflanzen.",
+    "verbenIntern": [
+     "verstehen",
+     "erklären",
+     "begründen",
+     "vergleichen",
+     "ordnen",
+     "Zusammenhänge darstellen"
+    ]
+   },
+   {
+    "id": "koennen",
+    "name": "Können",
+    "t": "zielt auf Fähigkeit, Fertigkeit, Gestaltung oder/und Verfahren",
+    "bsp": "…können einfache Versuche zu Luftverschmutzungen, z. B. durch Staub, Rauch, Duftstoffe, Abgase oder andere Schadstoffe an verschiedenen Orten durchführen.",
+    "verbenIntern": [
+     "durchführen",
+     "beobachten",
+     "messen",
+     "untersuchen",
+     "dokumentieren",
+     "herstellen",
+     "bauen",
+     "zeichnen"
+    ]
+   },
+   {
+    "id": "empfinden",
+    "name": "Empfinden",
+    "t": "zielt auf Empathie oder/und Wertgefühl",
+    "bsp": "…äußern ihr Empfinden für Umweltschutz bzw. für die Bedeutung eines entsprechenden Verhaltens und die (Qualitäts-)Erhaltung der Ressourcen.",
+    "verbenIntern": [
+     "äußern",
+     "sich hineinversetzen",
+     "Achtung zeigen"
+    ]
+   },
+   {
+    "id": "wollen",
+    "name": "Wollen",
+    "t": "zielt auf Bereitschaft, Interesse oder/und Einstellung",
+    "bsp": "…wollen einen eigenen Beitrag zur Vermeidung von Luftverschmutzung und zum Umweltschutz leisten (z. B. Fahrgemeinschaften initiieren, ein Projekt an der Schule durchführen, über den Versuch in einer Lokalzeitung berichten).",
+    "verbenIntern": [
+     "wollen",
+     "sich beteiligen",
+     "Fragen stellen",
+     "sich einsetzen"
+    ]
+   },
+   {
+    "id": "urteilen",
+    "name": "Urteilen",
+    "t": "zielt auf Bewertung oder/und Entscheidung",
+    "bsp": "…beurteilen Verhalten hinsichtlich Luftverschmutzung, Umweltschutz anhand des erworbenen Wissens und eigener Einsichten.",
+    "verbenIntern": [
+     "beurteilen",
+     "bewerten",
+     "entscheiden",
+     "Stellung nehmen"
+    ]
+   },
+   {
+    "id": "handeln",
+    "name": "Handeln",
+    "t": "zielt auf erkenntnisgeleitetes, Folgen bedenkendes Verhalten",
+    "bsp": "…handeln im Alltag entsprechend ihrer gewonnen Erkenntnisse an (z. B. Nutzen von ÖPNV, Fahrrad, zu Fuß zur Schule gehen).",
+    "verbenIntern": [
+     "handeln",
+     "umsetzen",
+     "anwenden",
+     "pflegen",
+     "schützen"
+    ]
+   }
+  ]
+ },
+ "taxonomie": {
+  "seite": "171",
+  "bereiche": [
+   {
+    "id": "kognitiv",
+    "name": "kognitiv",
+    "kriterium": "Grad der Komplexität",
+    "stufen": [
+     "Wissen",
+     "Verstehen",
+     "Anwenden",
+     "Analyse",
+     "Synthese",
+     "Be-/Verwertung"
+    ]
+   },
+   {
+    "id": "affektiv",
+    "name": "affektiv",
+    "kriterium": "Internalisierung (Grad der Verinnerlichung)",
+    "stufen": [
+     "Aufnehmen/Aufmerksam werden/Beachten",
+     "Reagieren",
+     "Werten",
+     "Wertorganisation/Ordnen von Werten",
+     "Charakterisierung durch einen Wert oder eine Wertstruktur"
+    ]
+   },
+   {
+    "id": "psychomotorisch",
+    "name": "psychomotorisch",
+    "kriterium": "Grad der Koordination zwischen psychischer und muskulärer Aktivität",
+    "stufen": [
+     "Imitation",
+     "Manipulation",
+     "Präzision",
+     "Strukturierung/Handlungsgliederung",
+     "Naturalisierung"
+    ]
+   }
+  ]
+ },
+ "ab": {
+  "mathe": {
+   "lp": "kmk/mathe",
+   "seite": "10",
+   "liste": [
+    {
+     "id": "I",
+     "name": "Reproduzieren",
+     "t": "Wiedergabe von Grundwissen, Ausführen von Routinetätigkeiten und direkte Anwendung von grundlegenden Begriffen und Verfahren"
+    },
+    {
+     "id": "II",
+     "name": "Zusammenhänge herstellen",
+     "t": "Erkennen mathematischer Zusammenhänge und Verknüpfen von Kenntnissen, Fertigkeiten und Fähigkeiten bei der Bearbeitung mathematischer Aufgabenstellungen"
+    },
+    {
+     "id": "III",
+     "name": "Verallgemeinern und Reflektieren",
+     "t": "Übertragen von Erkenntnissen auf unbekannte Fragestellungen sowie Entwickeln und Reflektieren von Strategien, Begründungen und Folgerungen"
+    }
+   ]
+  },
+  "deutsch": {
+   "lp": "kmk/deutsch",
+   "seite": "11",
+   "liste": [
+    {
+     "id": "I",
+     "name": "Anforderungsbereich I",
+     "t": "umfasst das Wiedergeben von Sachverhalten, Textinhalten und Kenntnissen im gelernten Zusammenhang, die Verständnissicherung sowie das Anwenden und Beschreiben geübter Arbeitstechniken und Verfahren."
+    },
+    {
+     "id": "II",
+     "name": "Anforderungsbereich II",
+     "t": "umfasst das selbstständige Anordnen, Verarbeiten, Erklären und Darstellen bekannter Sachverhalte (auch auf der Basis von Texten unterschiedlicher medialer Form) unter vorgegebenen Gesichtspunkten in einem durch Übung bekannten Zusammenhang und das selbstständige Übertragen und Anwenden des Gelernten auf vergleichbare neue Zusammenhänge und Sachverhalte."
+    },
+    {
+     "id": "III",
+     "name": "Anforderungsbereich III",
+     "t": "umfasst das Verarbeiten komplexer Sachverhalte (auch auf der Basis von Texten unterschiedlicher medialer Form) mit dem Ziel, zu selbstständigen Lösungen, Gestaltungen oder Deutungen, Folgerungen, Verallgemeinerungen, Begründungen und Wertungen zu gelangen. Dabei wählen die Schülerinnen und Schüler selbstständig geeignete Arbeitstechniken, Strategien und Verfahren zur Bewältigung der Aufgabe, wenden sie auf eine neue Problemstellung an und reflektieren das eigene Vorgehen."
+    }
+   ]
+  }
+ },
+ "operatoren": {
+  "hinweis": "Operatoren der Gruppen 1 und 2 für die Grundschule (LI Hamburg, 2012, S. 6–7) und Verben aus den Beschreibungen der Anforderungsbereiche (KMK); Zuordnung zu I–III nach diesen Beschreibungen",
+  "I": [
+   [
+    "nennen",
+    "hh"
+   ],
+   [
+    "aufzählen",
+    "hh"
+   ],
+   [
+    "aufschreiben",
+    "hh"
+   ],
+   [
+    "ankreuzen",
+    "hh"
+   ],
+   [
+    "zuordnen",
+    "hh"
+   ],
+   [
+    "eintragen",
+    "hh"
+   ],
+   [
+    "ausfüllen",
+    "hh"
+   ],
+   [
+    "einsetzen",
+    "hh"
+   ],
+   [
+    "ergänzen",
+    "hh"
+   ],
+   [
+    "unterstreichen",
+    "hh"
+   ],
+   [
+    "heraussuchen",
+    "hh"
+   ],
+   [
+    "nachschlagen",
+    "hh"
+   ],
+   [
+    "abzeichnen",
+    "hh"
+   ],
+   [
+    "berechnen",
+    "hh"
+   ],
+   [
+    "wiedergeben",
+    "kmk"
+   ],
+   [
+    "beschreiben",
+    "hh"
+   ]
+  ],
+  "II": [
+   [
+    "erklären",
+    "hh"
+   ],
+   [
+    "zusammenfassen",
+    "hh"
+   ],
+   [
+    "umstellen",
+    "hh"
+   ],
+   [
+    "auswählen",
+    "hh"
+   ],
+   [
+    "anordnen",
+    "kmk"
+   ],
+   [
+    "darstellen",
+    "kmk"
+   ],
+   [
+    "übertragen",
+    "kmk"
+   ],
+   [
+    "anwenden",
+    "kmk"
+   ],
+   [
+    "verknüpfen",
+    "kmk"
+   ]
+  ],
+  "III": [
+   [
+    "begründen",
+    "hh"
+   ],
+   [
+    "verallgemeinern",
+    "kmk"
+   ],
+   [
+    "folgern",
+    "kmk"
+   ],
+   [
+    "werten",
+    "kmk"
+   ],
+   [
+    "Strategien entwickeln",
+    "kmk"
+   ],
+   [
+    "das eigene Vorgehen reflektieren",
+    "kmk"
+   ],
+   [
+    "eigene Lösungen gestalten",
+    "kmk"
+   ]
+  ]
+ },
+ "kompetenzbereiche": {
+  "mathe": {
+   "lp": "kmk/mathe",
+   "seite": "11",
+   "liste": [
+    "Mathematisch argumentieren",
+    "Probleme mathematisch lösen",
+    "Mathematisch kommunizieren",
+    "Mathematisch modellieren",
+    "Mathematisch darstellen",
+    "Mit mathematischen Objekten und Werkzeugen arbeiten"
+   ]
+  },
+  "deutsch": {
+   "lp": "kmk/deutsch",
+   "seite": "10",
+   "liste": [
+    "Sprechen und Zuhören",
+    "Schreiben",
+    "Lesen",
+    "Sich mit Texten und anderen Medien auseinandersetzen",
+    "Sprache und Sprachgebrauch untersuchen"
+   ]
+  },
+  "sachunterricht": {
+   "lp": "pr/sachunterricht",
+   "knoten": [
+    "pr-ue-1",
+    "pr-ue-2",
+    "pr-ue-3",
+    "pr-ue-4",
+    "pr-ue-5",
+    "pr-ue-6"
+   ]
+  }
+ },
+ "pruefung": {
+  "unbeobachtbar": [
+   "verstehen",
+   "wissen",
+   "kennen",
+   "kennenlernen",
+   "erfahren",
+   "erleben",
+   "einsehen",
+   "begreifen",
+   "erkennen",
+   "lernen",
+   "sich bewusst werden",
+   "Freude haben",
+   "Spaß haben",
+   "sich interessieren",
+   "wollen",
+   "empfinden"
+  ],
+  "taetigkeit": [
+   "bearbeiten",
+   "arbeiten",
+   "malen aus",
+   "schauen",
+   "sehen sich",
+   "hören zu",
+   "machen",
+   "spielen",
+   "basteln",
+   "lesen den Text",
+   "füllen das Arbeitsblatt",
+   "sitzen",
+   "singen"
+  ],
+  "bedingung": [
+   "mithilfe",
+   "mit Hilfe",
+   "anhand",
+   "unter Anleitung",
+   "nach Anleitung",
+   "nach Vorlage",
+   "mit dem",
+   "mit der",
+   "mit einem",
+   "mit einer",
+   "ohne Hilfe",
+   "ohne Vorlage",
+   "in Partnerarbeit",
+   "in Gruppen",
+   "im Sitzkreis",
+   "am Beispiel",
+   "mit Unterstützung",
+   "auf dem",
+   "an der",
+   "an einem",
+   "im Schulgarten",
+   "im Zahlenraum",
+   "anhand von"
+  ],
+  "massstab": [
+   "mindestens",
+   "höchstens",
+   "alle",
+   "fehlerfrei",
+   "richtig",
+   "korrekt",
+   "vollständig",
+   "selbstständig",
+   "sicher",
+   "zutreffend",
+   "in eigenen Worten",
+   "flüssig",
+   "innerhalb von",
+   "ohne Fehler",
+   "zwei",
+   "drei",
+   "vier",
+   "fünf"
+  ]
+ },
+ "beispiele": {
+  "seite": "178",
+  "t": [
+   "Die Schüler*innen kennen wesentliche physikalische und chemische Eigenschaften der Luft, indem sie diese anhand von einfachen Versuchen beschreiben und erklären können."
+  ]
+ },
+ "blumbergVerben": {
+  "seite": "173",
+  "liste": [
+   "kennen",
+   "verstehen",
+   "durchführen",
+   "äußern",
+   "wollen",
+   "beurteilen",
+   "handeln"
+  ]
+ }
+}

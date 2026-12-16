@@ -71,3 +71,9 @@ Entwurf als Word (`js/planung-entwurf.js`, 16. Dez. 2026, er hat keine Vorgaben 
 ## Handouts Waldexkursion (kommen in neuem Chat)
 
 hne, hwb, hmy, hns, hwa, hbp in `daten/literatur.json` haben „S.“-Links, aber kein PDF → PDFs komprimiert nach `literatur/sachunterricht/exkursion/` und `pdf`-Feld setzen. Naturschatzkiste nennt drei Studierende namentlich (öffentliches Repo).
+
+## Lernziel-Werkstatt (Dez. 2026)
+- Daten: `daten/lernziele.json` (Blumberg Kap. 11 in Tänzer et al. 2020: Mager S. 176, Ebenen S. 170, Taxonomie/Kompetenzfaktoren S. 171–173, zielgleich/zieldifferent S. 175; KMK-Bildungsstandards Primarbereich: Anforderungsbereiche und Kompetenzbereiche Mathe/Deutsch; Operatoren LI Hamburg 2012 + KMK).
+- Code: `js/planung-ziele.js` (ZielWerkstatt). Stundenziel + Teilziele in der Stunde, Lernziele der Einheit (GUS Phase 2).
+- Prüfung ist heuristisch: Lernerperspektive, Inhalt, beobachtbares Verhalten, Lernergebnis; Bedingung/Maßstab optional.
+- Teilziele werden im Verlauf je Phase zugeordnet (TZ-Knöpfe); Entwurf Kap. 4 mit Einordnung, Basis/Erweitert und Lehrplanbeleg.

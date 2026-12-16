@@ -8415,5 +8415,27 @@
       "verlag": "Klinkhardt",
       "auflage": "5., aktualisierte Aufl."
     }
+  },
+  {
+    "id": "lio",
+    "kurz": "Operatoren (LI Hamburg)",
+    "titel": "Durchgängige Sprachbildung am Beispiel der Operatoren. Methodensammlung mit 36 Aktivitäten – Grundschule bis Sekundarstufe II",
+    "autoren": "Dreke, M.; Mitterhuber, D.",
+    "verlag": "Landesinstitut für Lehrerbildung und Schulentwicklung, Hamburg",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 104,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/23189/pdf/pdf_durchgaengige_sprachbildung_am_beispiel_der_operatoren.pdf",
+    "apa": {
+      "autoren": [
+        "Dreke, M.",
+        "Mitterhuber, D."
+      ],
+      "verlag": "Landesinstitut für Lehrerbildung und Schulentwicklung",
+      "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/23189/pdf/pdf_durchgaengige_sprachbildung_am_beispiel_der_operatoren.pdf"
+    }
   }
 ]
