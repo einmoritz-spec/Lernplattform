@@ -125,5 +125,53 @@
     qrLib().then(() => { const q = box.querySelector('.lpt-qr'); if (q && link() === url) q.innerHTML = typeof qrcode === 'function' ? qrSvg(url) : ''; });
   }
 
-  window.LernplattformTeilen = { oeffnen, schliessen, sperre };
+  /* Ein einzelnes Werkzeug teilen (z. B. Arbeitsblatt-Tool): gleiche Optik, Wahl zwischen Varianten, QR-Code, Kopieren, Senden.
+     wahl: [{ id, titel, klein, icon }] · link(id) → Promise<URL> · Der Link öffnet nur dieses Werkzeug, auch auf gesperrten Geräten. */
+  const QR_MAX = 1800; // länger: Link geht, der QR-Code wäre zu dicht zum Scannen
+  function werkzeug(opt) {
+    css(); schliessen();
+    let id = opt.start || opt.wahl[0].id, url = '', lauf = 0;
+    ov = document.createElement('div'); ov.className = 'lpt-ov';
+    if (opt.akzent) ov.style.setProperty('--lpt-a', opt.akzent);
+    if (opt.akzentText) ov.style.setProperty('--lpt-at', opt.akzentText);
+    if (opt.flaeche) ov.style.setProperty('--lpt-f', opt.flaeche);
+    ov.innerHTML = `<div class="lpt-box" role="dialog" aria-label="Teilen"><div class="lpt-kopf"><h2>${esc(opt.titel || 'Teilen')}</h2><button class="lpt-zu" data-t="zu" aria-label="Schließen">${IK.zu}</button></div>
+      <div class="lpt-wahl">${opt.wahl.map((w) => `<button data-w="${esc(w.id)}">${w.icon ? `<span class="lpt-ik">${w.icon}</span>` : ''}<b>${esc(w.titel)}</b><small>${esc(w.klein || '')}</small></button>`).join('')}</div>
+      <div class="lpt-teilen"><div class="lpt-qr"></div><div class="lpt-rechts"><div class="lpt-url"></div>
+        <div class="lpt-knoepfe"><button class="lpt-k lpt-p" data-t="kopieren">${IK.kopie}<span>Link kopieren</span></button>${navigator.share ? `<button class="lpt-k" data-t="senden">${IK.senden}<span>Senden</span></button>` : ''}</div></div></div></div>`;
+    ov.addEventListener('mousedown', (e) => { if (e.target === ov) schliessen(); });
+    addEventListener('keydown', taste, true);
+    document.body.append(ov);
+    const box = ov.querySelector('.lpt-box'), qr = box.querySelector('.lpt-qr'), zeile = box.querySelector('.lpt-url');
+    const knoepfe = () => box.querySelectorAll('[data-t="kopieren"], [data-t="senden"]');
+    async function neu() {
+      const meins = ++lauf; url = '';
+      box.querySelectorAll('[data-w]').forEach((b) => b.classList.toggle('an', b.dataset.w === id));
+      knoepfe().forEach((b) => { b.disabled = true; }); qr.innerHTML = ''; qr.classList.remove('lang'); zeile.textContent = '';
+      let u; try { u = await opt.link(id); } catch { u = ''; }
+      if (meins !== lauf || !u) return;
+      await qrLib(); if (meins !== lauf) return;
+      url = u; knoepfe().forEach((b) => { b.disabled = false; });
+      zeile.textContent = u.replace(/^https?:\/\//, '').replace(/(#\/[^/]+\/teilen\/).{12,}$/, '$1…'); zeile.title = u;
+      if (u.length <= QR_MAX && typeof qrcode === 'function') qr.innerHTML = qrSvg(u);
+      else { qr.classList.add('lang'); qr.innerHTML = `<span>Zu groß für einen QR-Code – Link schicken</span>`; }
+    }
+    box.addEventListener('click', async (e) => {
+      const w = e.target.closest('[data-w]'); if (w) { if (w.dataset.w !== id) { id = w.dataset.w; neu(); } return; }
+      const t = e.target.closest('[data-t]')?.dataset.t;
+      if (t === 'zu') { schliessen(); return; }
+      if (!url) return;
+      if (t === 'kopieren') {
+        const kop = e.target.closest('[data-t]');
+        try { await navigator.clipboard.writeText(url); }
+        catch { const ta = document.createElement('textarea'); ta.value = url; ta.style.cssText = 'position:fixed;opacity:0'; document.body.append(ta); ta.select(); try { document.execCommand('copy'); } catch { /* egal */ } ta.remove(); }
+        kop.innerHTML = `${IK.ok}<span>Kopiert</span>`; kop.classList.add('fertig');
+        clearTimeout(kop.t); kop.t = setTimeout(() => { if (kop.isConnected) { kop.innerHTML = `${IK.kopie}<span>Link kopieren</span>`; kop.classList.remove('fertig'); } }, 1600);
+      }
+      if (t === 'senden') navigator.share({ title: opt.titelSenden || opt.titel || 'Teilen', url }).catch(() => {});
+    });
+    neu();
+  }
+
+  window.LernplattformTeilen = { oeffnen, werkzeug, schliessen, sperre };
 })();

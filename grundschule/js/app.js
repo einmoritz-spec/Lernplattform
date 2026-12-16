@@ -1560,7 +1560,9 @@ function eltern() {
 /* Geteilte Arbeitsblätter: Empfänger bleiben im Arbeitsblatt-Tool (für diesen Tab), der Rest des Portals ist nicht erreichbar */
 const NUR_TAFEL = new URLSearchParams(location.search).has("tafel");
 const NUR_AB = "gsp.nurArbeitsblatt";
-const nurAB = () => { try { return sessionStorage.getItem(NUR_AB) === "1"; } catch { return false; } };
+/* …/grundschule/?arbeitsblatt: geteiltes Arbeitsblatt-Tool – bleibt so, auch nach Neuladen oder als Lesezeichen */
+const NUR_AB_LINK = new URLSearchParams(location.search).has("arbeitsblatt");
+const nurAB = () => { if (NUR_AB_LINK) return true; try { return sessionStorage.getItem(NUR_AB) === "1"; } catch { return false; } };
 async function route() {
   if (window.KLeben?.ueberspringen()) return;   // nur die Klassenleben-Karte wurde geschlossen
   const p = location.hash.replace(/^#\/?/, "").split("?")[0].split("/").map(decodeURIComponent);

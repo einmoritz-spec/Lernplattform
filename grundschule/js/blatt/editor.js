@@ -4337,12 +4337,23 @@ async function kleinesBild(src) {
   if (!src.startsWith("data:")) return src;
   return new Promise(ok => { const i = new Image(); i.onload = () => { const s = Math.min(1, 520 / Math.max(i.width, i.height)); const c = document.createElement("canvas"); c.width = i.width * s; c.height = i.height * s; const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(i, 0, 0, c.width, c.height); ok(c.toDataURL("image/jpeg", .6)); }; i.onerror = () => ok(""); i.src = src; });
 }
-async function teilen() {
+/* Teilen: nur das Arbeitsblatt-Tool (leer) oder mit diesem Blatt. Der Link (…/grundschule/?arbeitsblatt) öffnet nur das Tool,
+   ohne Portal – auch auf Geräten, die für ein anderes Fach gesperrt sind (gemeinsam/fachwahl.js). */
+async function blattLink() {
   const kopie = JSON.parse(JSON.stringify(doc)); delete kopie.id;
   for (const b of kopie.bs) if (b.src) b.src = await kleinesBild(b.src);
   for (const f of kopie.frei) f.src = await kleinesBild(f.src);
-  const url = location.href.split("#")[0] + "#/arbeitsblatt/teilen/" + await packen(kopie);
-  try { await navigator.clipboard.writeText(url); meldung("Link kopiert"); } catch { prompt("Link zum Teilen:", url); }
+  return "#/arbeitsblatt/teilen/" + await packen(kopie);
+}
+function teilen() {
+  const basis = (window.LernplattformFachwahl?.adresse?.() || location.origin + location.pathname) + "?arbeitsblatt";
+  const leer = !doc.bs.length && !doc.frei?.length;
+  const opt = { titel: "Arbeitsblatt-Tool teilen", titelSenden: doc.name || "Arbeitsblatt", akzent: "var(--akzent, #2d6cdf)", start: leer ? "tool" : "blatt",
+    wahl: [{ id: "tool", titel: "Nur das Arbeitsblatt-Tool", klein: "leer, ohne dieses Blatt", icon: svgP("M6 3h9l4 4v14H6zM14 3v5h5") },
+      ...(leer ? [] : [{ id: "blatt", titel: "Mit diesem Blatt", klein: doc.name || "das aktuelle Blatt", icon: svgP("M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h5") }])],
+    link: async id => basis + (id === "blatt" ? await blattLink() : "#/arbeitsblatt") };
+  if (window.LernplattformTeilen?.werkzeug) { window.LernplattformTeilen.werkzeug(opt); return; }
+  opt.link(leer ? "tool" : "blatt").then(async url => { try { await navigator.clipboard.writeText(url); meldung("Link kopiert"); } catch { prompt("Link zum Teilen:", url); } });
 }
 async function teilenOeffnen(daten) {
   const schon = ABSpeicher.liste().find(d => d.quelle === daten.slice(0, 64) + daten.length);

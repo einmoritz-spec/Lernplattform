@@ -183,7 +183,7 @@ export async function lernstandSeite(host, { speicher, flash }) {
   const d = standDaten(speicher);
   host.innerHTML = lernstandHTML(d);
   host.querySelector('#lsTeilen').onclick = async () => {
-    const url = `${location.origin}${location.pathname}#/stand/${await kodiere(d)}`;
+    const url = `${(window.LernplattformFachwahl?.adresse?.() || location.origin + location.pathname)}#/stand/${await kodiere(d)}`;
     if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ title: 'Mathe-Lernstand', url }); return; } catch { /* abgebrochen */ } }
     try { await navigator.clipboard.writeText(url); flash('Link kopiert'); } catch { prompt('Link kopieren:', url); }
   };
