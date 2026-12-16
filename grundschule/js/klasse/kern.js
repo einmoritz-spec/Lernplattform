@@ -481,9 +481,10 @@
     const miniZeigen = aktivW && !sichtbar("timer") && (angefangen || T.mini);
     if (mini.hidden !== !miniZeigen) { mini.hidden = !miniZeigen; if (aktivW) oben(); }
     if (miniZeigen) {
-      const anteil = T.modus === "ab" ? (T.fertig ? 0 : T.rest / T.dauer) : 1;
+      /* wie der große Timer: leer am Anfang, füllt sich bis zum Ende */
+      const anteil = T.modus === "ab" ? (T.fertig ? 1 : Math.max(0, Math.min(1, 1 - T.rest / T.dauer))) : (T.gelaufen / 1000 % 60) / 60;
       mini.classList.toggle("fertig", T.fertig); mini.classList.toggle("pause", !T.laeuft && !T.fertig);
-      mini.innerHTML = `<i class="torte" style="--a:${anteil.toFixed(4)}" aria-hidden="true"></i><b>${T.fertig ? "0:00" : zeit(T.modus === "ab" ? T.rest : T.gelaufen)}</b>`;
+      mini.innerHTML = `<i class="torte" style="--a:${anteil.toFixed(4)}" aria-hidden="true"></i><b>${T.fertig ? "0:00" : zeit(T.modus === "ab" ? T.rest : T.gelaufen)}</b>${T.fertig ? `<span class="um">Die Zeit ist um!</span>` : ""}`;
     }
     uhrFrei(mini, miniZeigen);
     KL.timerExtra?.(); // Rand-Timer, Form/Farbe der kleinen Uhr (timer.js)
