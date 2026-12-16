@@ -24,13 +24,16 @@
     const rest = q.toString();
     history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
   }
-  // Geteilte Einzelwerkzeuge (Tafeltool …/grundschule/?tafel, geteiltes Arbeitsblatt) öffnen auch auf gesperrten Geräten –
-  // sie zeigen nur dieses eine Werkzeug, ohne Portal und ohne Fachwechsel, die Sperre bleibt sonst bestehen.
-  const einzeltool = () => {
-    if (fach !== 'grundschule') return false;
-    if (q.has('tafel') || /^#\/arbeitsblatt\/teilen\//.test(location.hash)) return true;
-    try { return sessionStorage.getItem('gsp.nurArbeitsblatt') === '1'; } catch { return false; }
+  // Einzelwerkzeuge: Links, die nur ein Werkzeug oder eine geteilte Ansicht öffnen (Tafeltool, Arbeitsblatt-Tool,
+  // geteiltes Blatt, Lernstand, Text zum Korrigieren …). Sie öffnen auch auf Geräten, die für ein anderes Fach gesperrt sind.
+  // Wer so hereinkommt, bleibt im Werkzeug: jeder andere Weg in dieses Fach führt wieder zum freigegebenen Fach.
+  // Neues einzeln teilbares Werkzeug → hier eintragen.
+  const EINZEL = {
+    grundschule: (h) => q.has('tafel') || q.has('arbeitsblatt') || /^#\/arbeitsblatt\/teilen\//.test(h) || (() => { try { return sessionStorage.getItem('gsp.nurArbeitsblatt') === '1'; } catch { return false; } })(),
+    mathe: (h) => /^#\/stand\//.test(h),
+    englisch: (h) => /^#\/(korrektur|rueckmeldung)\//.test(h),
   };
+  const einzeltool = () => !!EINZEL[fach]?.(location.hash);
   // Gesperrt auf ein anderes Fach: dorthin
   const nur = sperre();
   if (nur && fach && nur !== fach && !einzeltool()) {
@@ -38,8 +41,13 @@
     location.replace('../' + nur + '/');
     return;
   }
+  addEventListener('hashchange', () => { const n = sperre(); if (n && n !== fach && !einzeltool()) location.replace('../' + n + '/'); });
   if (!einzeltool()) try { localStorage.setItem('lernplattform:fach', fach); } catch { /* privat */ }
-  window.LernplattformFachwahl = { fach, faecher: FAECHER, sperre };
+  // Adresse dieses Fachs für geteilte Links: online die eigene, in der Windows-App (app://) und aus Dateien die Website –
+  // sonst zeigen Link und QR-Code auf eine Adresse, die nur auf diesem Rechner geht.
+  const PAGES = 'https://einmoritz-spec.github.io/Lernplattform/';
+  const adresse = () => /^https?:$/.test(location.protocol) ? location.origin + location.pathname.replace(/index\.html$/, '') : PAGES + fach + '/';
+  window.LernplattformFachwahl = { fach, faecher: FAECHER, sperre, einzeltool, adresse };
 
   const los = () => {
     const logo = document.querySelector('[data-fachwahl]');

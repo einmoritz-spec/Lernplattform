@@ -8,7 +8,7 @@ async function pipe(bytes, stream){ return new Uint8Array(await new Response(new
 
 export async function pack(o){ return b64url(await pipe(new TextEncoder().encode(JSON.stringify(o)), new CompressionStream('deflate-raw'))); }
 export async function unpack(code){ return JSON.parse(new TextDecoder().decode(await pipe(unb64(code), new DecompressionStream('deflate-raw')))); }
-const base = () => location.origin + location.pathname;
+const base = () => (window.LernplattformFachwahl?.adresse?.() || location.origin + location.pathname); // in der Windows-App die Website
 
 // Schüler → Korrektur:  { v, id, ti (Titel), ta (Aufgabe), tx (Text), d (Zeit) }
 export async function sendLink(entry){

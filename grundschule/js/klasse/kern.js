@@ -238,8 +238,8 @@
       return `<svg viewBox="-2 -2 ${n + 4} ${n + 4}" shape-rendering="crispEdges"><rect x="-2" y="-2" width="${n + 4}" height="${n + 4}" fill="#fff"/><path d="${d}" fill="#111"/></svg>`;
     } catch { return ""; }
   }
-  /* online die eigene Adresse; in der Windows-App (app://) die Website, sonst wäre der QR-Code am Handy nutzlos */
-  const tafelBasis = () => /^https?:$/.test(location.protocol) ? location.origin + location.pathname : "https://einmoritz-spec.github.io/Lernplattform/grundschule/";
+  /* online die eigene Adresse; in der Windows-App (app://) die Website, sonst wäre der QR-Code am Handy nutzlos (gemeinsam/fachwahl.js) */
+  const tafelBasis = () => window.LernplattformFachwahl?.adresse?.() || location.origin + location.pathname;
   function teilen() {
     const k = klasse(), kannSenden = !!navigator.share;
     let art = k ? "einr" : "tool", nur = true, url = "", lauf = 0;

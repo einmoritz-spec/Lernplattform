@@ -23,7 +23,7 @@ function payload(withMistakes){
 const QR_MAX = 1800;
 async function encode(withMistakes){
   const bytes = await pipe(new TextEncoder().encode(JSON.stringify(payload(withMistakes))), new CompressionStream('deflate-raw'));
-  return location.origin + location.pathname + '#/uebertragen/' + b64url(bytes);
+  return (window.LernplattformFachwahl?.adresse?.() || location.origin + location.pathname) + '#/uebertragen/' + b64url(bytes); // in der Windows-App die Website
 }
 export async function makeLink(){
   const link = await encode(true);

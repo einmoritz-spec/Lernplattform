@@ -14,6 +14,7 @@
 .lpt-wahl button{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:13px 14px 12px;border:1.5px solid var(--lpt-linie);border-radius:13px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background-color .15s}
 .lpt-wahl button:hover{border-color:color-mix(in srgb,var(--lpt-a) 45%,var(--lpt-linie))}
 .lpt-wahl button.an{border-color:var(--lpt-a);background:color-mix(in srgb,var(--lpt-a) 7%,transparent)}
+.lpt-wahl button:only-child{grid-column:1/-1}
 .lpt-wahl b{font-size:15px;font-weight:800;letter-spacing:-.01em}
 .lpt-wahl small{font-size:12.5px;color:var(--lpt-grau)}
 .lpt-wahl button.zu b,.lpt-wahl button.zu .lpt-logos{opacity:.55}
@@ -21,6 +22,13 @@
 .lpt-logos svg{width:26px;height:26px;display:block;flex:none;fill:#000;stroke:none;stroke-width:1}
 .lpt-schloss{position:absolute;top:11px;right:11px;color:var(--lpt-grau)}
 .lpt-schloss svg{width:15px;height:15px;display:block}
+
+/* Werkzeug teilen: Symbol statt Fach-Logos */
+.lpt-ik{display:grid;place-items:center;width:30px;height:30px;margin-bottom:7px;border-radius:9px;background:var(--lpt-f);color:var(--lpt-ink)}
+.lpt-wahl button.an .lpt-ik{background:color-mix(in srgb,var(--lpt-a) 14%,transparent);color:var(--lpt-a)}
+.lpt-ik svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.lpt-k:disabled{opacity:.5;cursor:default}
+.lpt-qr.lang{display:grid;place-items:center;padding:10px;box-sizing:border-box;text-align:center;font-size:11.5px;line-height:1.35;color:var(--lpt-grau);background:var(--lpt-f);box-shadow:none}
 
 /* Link: QR-Code + Knöpfe */
 .lpt-teilen{display:flex;align-items:center;gap:18px;margin-top:16px}
