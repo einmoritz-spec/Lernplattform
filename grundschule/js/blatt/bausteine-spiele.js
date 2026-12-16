@@ -4,7 +4,7 @@
 (() => {
 "use strict";
 const { txt, txtBreite, S, FARBE, PT, r2, mischen, baustein } = AB;
-const L = FARBE.loes, SCHNITT = { strich: "1.5 1", d: .3, farbe: FARBE.grau };
+const L = FARBE.loes;
 
 /* Bildersätze aus „Bild und Wort“ und den Steckbriefen (Fibeln); fürs Memory nur Sätze mit genug Bildern.
    Steckbriefe mit zweitem Bild (z. B. Baum und Blatt) bekommen es als f2 dazu. */
@@ -185,20 +185,12 @@ function seiten(d, p) {
 const nachMix = (arr, mix) => arr.map((x, i) => [x, mix?.[i] ?? Math.random()]).sort((a, b) => a[1] - b[1]).map(x => x[0]);
 const rotNr = (x, y, n, c) => txt(x, y, String(n), { fam: c.fam, size: Math.max(6, c.size * .55), anchor: "rechts", farbe: L });
 
-/* Raster aus Karten mit gestrichelten Schnittlinien (gemeinsame Kanten nur einmal) */
-function kartenRaster(n, sp, kw, kh, x0) {
-  const zeilen = Math.ceil(n / sp), voll = n % sp || sp; let svg = "";
-  for (let z = 0; z <= zeilen; z++) { const bis = z === zeilen ? voll : z === 0 ? Math.min(sp, n) : sp; svg += S.linie(x0, z * kh, x0 + bis * kw, z * kh, SCHNITT); }
-  for (let s = 0; s <= Math.min(sp, n); s++) { const tief = s <= voll ? zeilen : zeilen - 1; svg += S.linie(x0 + s * kw, 0, x0 + s * kw, tief * kh, SCHNITT); }
-  return { svg, zeilen };
-}
-
 /* ---------- Memory ---------- */
 baustein("memory", {
   name: "Memory", kat: "quiz", ohneBeispiel: true, such: "memory paare kärtchen karten ausschneiden spiel aufgabe ergebnis bild wort einmaleins",
   ic: "M3 4h8v8H3zM13 4h8v8h-8zM3 14h8v6H3zM13 14h8v6h-8zM6 7.5h2M16 8h2",
-  neu: () => ({ anw: "Schneide die Karten aus. Spielt Memory: Findet die Paare.", sym: ["schneiden"], paare: "bild", s1: "bild", s2: "bild2", w1: false, w2: false, satz: "sb-baeume-laubbaeume", gr: 32 }),
-  anw: "Schneide die Karten aus. Spielt Memory: Findet die Paare.",
+  neu: () => ({ anw: "", sym: ["schneiden"], paare: "bild", s1: "bild", s2: "bild2", w1: false, w2: false, satz: "sb-baeume-laubbaeume", gr: 32 }),
+  anw: "",
   f: [
     satzFeld,
     ...[1, 2].flatMap(n => {
@@ -208,26 +200,22 @@ baustein("memory", {
     }),
     bilderFeld,
     { t: "an", k: "artikel", l: "Mit Artikel (der, die, das)" },
-    { t: "zahl", k: "gr", l: "Kartengröße (mm)", min: 20, max: 60, step: 2 },
+    { t: "zahl", k: "gr", l: "Kartengröße (ca. mm)", min: 20, max: 60, step: 2 },
     { t: "wuerfel", l: "Neu mischen" },
   ],
   gen: erzeuge,
-  /* jedes Paar steht senkrecht zusammen: oben die Aufgabe bzw. das Bild, direkt darunter die Antwort */
+  blatt: () => AB.BOGEN_BLATT(6),
+  /* Ausschneidebogen auf dem Papierraster (nur innen schneiden); jedes Paar steht senkrecht zusammen:
+     oben die Aufgabe bzw. das Bild, direkt darunter die Antwort */
   render(d, c) {
     if (!d.p) erzeuge(d);
-    const g = Math.max(20, +d.gr || 30), sp = Math.max(1, Math.floor(c.w / g)), k = Math.min(g, c.w / sp), x0 = (c.w - sp * k) / 2;
-    const paare = d.p.map(p => seiten(d, p)), bloecke = Math.ceil(paare.length / sp);
-    einheitlich(paare.flat(), k - 2, k - 2, c);
-    let svg = "";
-    paare.forEach(([a, b], i) => {
-      const x = x0 + (i % sp) * k, y = Math.floor(i / sp) * 2 * k;
-      svg += inhalt(d, c, x + 1, y + 1, k - 2, k - 2, a) + inhalt(d, c, x + 1, y + k + 1, k - 2, k - 2, b);
-    });
-    for (let bl = 0; bl < bloecke; bl++) {
-      const m = Math.min(sp, paare.length - bl * sp), R = kartenRaster(2 * m, m, k, k, x0);
-      svg += `<g transform="translate(0 ${r2(bl * 2 * k)})">${R.svg}</g>`;
-    }
-    return { h: bloecke * 2 * k, svg, kante: true, br: Array.from({ length: bloecke }, (_, z) => (z + 1) * 2 * k) };
+    const g = Math.max(20, +d.gr || 30), B0 = AB.bogen(c, d), paare = d.p.map(p => seiten(d, p));
+    const sp = B0.ok ? Math.max(2, Math.round(B0.W / (g + 2 * B0.m))) : Math.max(1, Math.floor(c.w / g));
+    const zeilen = B0.ok ? Math.max(2, 2 * Math.round(B0.H / (g + 2 * B0.m) / 2)) : Math.max(2, 2 * Math.floor(B0.Hc / (2 * g)));
+    const K = AB.bogenKasten(c, d, sp, zeilen), proSeite = sp * zeilen, jeSeite = proSeite / 2, zelle = [];
+    einheitlich(paare.flat(), K.w - 2, K.h - 2, c);
+    paare.forEach((pa, i) => { const p = Math.floor(i / jeSeite), q = i % jeSeite, j = p * proSeite + 2 * Math.floor(q / sp) * sp + q % sp; zelle[j] = pa[0]; zelle[j + sp] = pa[1]; });
+    return AB.kartenBogen(c, d, sp, zeilen, zelle.length, (i, w, h) => zelle[i] ? inhalt(d, c, 1, 1, w - 2, h - 2, zelle[i]) : null);
   },
 });
 
@@ -235,9 +223,10 @@ baustein("memory", {
 baustein("domino", {
   name: "Domino", kat: "quiz", ohneBeispiel: true, such: "domino ringdomino kärtchen karten ausschneiden spiel aufgabe ergebnis bild wort legen",
   ic: "M2 8h20v8H2zM12 8v8M5.5 11h3M15 10.5l2 3M17 10.5l-2 3",
-  neu: () => ({ anw: "Schneide die Dominokarten aus. Lege sie so aneinander, dass immer zwei Seiten zusammenpassen.", sym: ["schneiden"], paare: "aufgabe", rechnen: "plus20", satz: "gartengeraete", n: 10, form: "ring", gr: 22, gemischt: true,
+  neu: () => ({ anw: "", sym: ["schneiden"], paare: "aufgabe", rechnen: "plus20", satz: "gartengeraete", n: 10, form: "ring", gr: 22, gemischt: true,
     text: "3 + 4 = 7\n8 + 5 = 13\n9 − 6 = 3\n2 · 6 = 12\n15 − 7 = 8\n4 · 5 = 20" }),
-  anw: "Schneide die Dominokarten aus. Lege sie so aneinander, dass immer zwei Seiten zusammenpassen.",
+  anw: "",
+  blatt: () => AB.BOGEN_BLATT(6),
   f: felder({ paareL: "Steine", nL: "Anzahl Steine", mehrPaare: [["muell", "Müll – Mülltonne"]], textL: "Steine (Aufgabe = Antwort) – die Antwort beginnt den nächsten Stein", extra: [{ t: "wahl", k: "form", l: "Form", o: [["ring", "Ring"], ["start", "Mit Start und Ziel"]], std: "ring" }, { t: "an", k: "gemischt", l: "Steine gemischt anordnen", standard: true }, { t: "zahl", k: "gr", l: "Kartenhöhe (mm)", min: 16, max: 40, step: 2 }] }),
   gen: erzeuge,
   render(d, c) {
@@ -252,20 +241,20 @@ baustein("domino", {
     reihe.forEach(ka => { ka.l = ka.l && { ...ka.l, wrap }; ka.r = ka.r && { ...ka.r, wrap }; });
     const texte = reihe.flatMap(ka => [ka.l, ka.r]).filter(t => t?.t);
     const breiteVon = t => { const voll = txtBreite(t.t, { fam: c.fam, size: c.size }), u = wrap && !t.bild && umbruch(t.t, c); return u ? Math.min(voll, u.m * c.size) : voll; };
-    const noetig = Math.max(0, ...texte.map(breiteVon)) + 6, kw0 = istMuell(d) ? Math.min(c.w, kh * 2) : Math.min(wrap && !texte.some(t => t.bild) ? c.w / 2 : c.w, Math.max(kh * 2, noetig * 2)), sp = Math.max(1, Math.floor(c.w / kw0)), kw = Math.min(kw0 * 1.25, c.w / sp), x0 = (c.w - sp * kw) / 2;
-    einheitlich(reihe.flatMap(ka => [ka.l, ka.r]), kw / 2 - 2, kh - 2, c);
+    const noetig = Math.max(0, ...texte.map(breiteVon)) + 6, kw0 = istMuell(d) ? Math.min(c.w, kh * 2) : Math.min(wrap && !texte.some(t => t.bild) ? c.w / 2 : c.w, Math.max(kh * 2, noetig * 2));
+    /* Ausschneidebogen auf dem Papierraster: so viele Steine je Zeile und Spalte, wie in Mindestgröße passen */
+    const B0 = AB.bogen(c, d), sp = B0.ok ? Math.max(1, Math.floor(B0.W / (kw0 + 2 * B0.m))) : Math.max(1, Math.floor(c.w / kw0));
+    const zeilen = B0.ok ? Math.max(1, Math.floor(B0.H / (kh + 2 * B0.m))) : Math.max(1, Math.floor(B0.Hc / (kh + 6)));
+    const K = AB.bogenKasten(c, d, sp, zeilen), kw = K.w;
+    einheitlich(reihe.flatMap(ka => [ka.l, ka.r]), kw / 2 - 2, K.h - 2, c);
     /* Müll-Domino: Beschriftungen gleich groß; nur sehr lange Wörter (mit Artikel) werden kleiner */
     if (istMuell(d)) { const ts = reihe.flatMap(ka => [ka.l, ka.r]).filter(t => t?.t), fit = t => (kw / 2 - 5) / Math.max(1, txtBreite(t.t, { fam: c.fam, size: 1 })),
         g = Math.max(Math.min(c.size, ...ts.map(fit)), c.size * .8); ts.forEach(t => { t.sz = Math.min(g, fit(t)); delete t.z; }); }
-    let svg = "";
-    reihe.forEach((ka, m) => {
-      const x = x0 + (m % sp) * kw, y = Math.floor(m / sp) * kh;
-      svg += S.linie(x + kw / 2, y + 2, x + kw / 2, y + kh - 2, { d: .3, farbe: FARBE.linie });
-      svg += inhalt(d, c, x + 1, y + 1, kw / 2 - 2, kh - 2, ka.l) + inhalt(d, c, x + kw / 2 + 1, y + 1, kw / 2 - 2, kh - 2, ka.r);
-      if (c.loes) svg += rotNr(x + kw - 1.5, y + 4, ka.i + 1, c);
+    return AB.kartenBogen(c, d, sp, zeilen, reihe.length, (m, w, h) => {
+      const ka = reihe[m];
+      return S.linie(w / 2, 2, w / 2, h - 2, { d: .3, farbe: FARBE.linie }) + inhalt(d, c, 1, 1, w / 2 - 2, h - 2, ka.l) + inhalt(d, c, w / 2 + 1, 1, w / 2 - 2, h - 2, ka.r)
+        + (c.loes ? rotNr(w - 1.5, 4, ka.i + 1, c) : "");
     });
-    const R = kartenRaster(reihe.length, sp, kw, kh, x0);
-    return { h: R.zeilen * kh, svg: svg + R.svg, kante: true, br: Array.from({ length: R.zeilen }, (_, z) => (z + 1) * kh) };
   },
 });
 /* Themenseite Müll: Domino direkt in der Bausteinliste */

@@ -363,11 +363,6 @@ baustein("laufzettel", {
 
 /* ---------- Stationskarte (halbe Seite = zwei Karten je Blatt, mit Schneidelinie) – eine eigene oder alle vom Laufzettel ---------- */
 const SOZ = [["allein", "Einzelarbeit"], ["partner", "Partnerarbeit"], ["gruppe", "Gruppenarbeit"], ["", "ohne"]];
-const nutzHoehe = c => {
-  const s = c.doc?.s || {}, M = AB.masse ? AB.masse(s) : { W: 210, H: 297 }, rand = (s.rand ?? 14) + (s.loch ? 6 : 0);
-  const kopfH = c.doc && AB.kopfRender ? AB.kopfRender(c.doc, c.w).h : 0;
-  return M.H - 2 * rand - kopfH - 14;
-};
 const laufzettelVon = (d, c) => { const bs = c.doc?.bs || []; return bs.find(x => x.typ === "laufzettel" && x.id === d.lz) || bs.find(x => x.typ === "laufzettel") || null; };
 /* eine Karte; k = { nr, titel, auftrag, material, sozial, zeit, wahl }; schreib(feld, v) für die Klickflächen */
 function karte(c, k, H, y0, schreib) {
@@ -392,7 +387,6 @@ function karte(c, k, H, y0, schreib) {
   if (+k.zeit) { const zt = `${k.zeit} Min.`, zw = txtBreite(zt, { fam: c.fam, size: fs * .95 }); svg += AB.symbol("zeit", c.w - pad - zw - 8, fy - 4.5, 6, FARBE.grau); svg += txt(c.w - pad, fy, zt, { fam: c.fam, size: fs * .95, anchor: "rechts" }); }
   return { svg, zonen };
 }
-const schnitt = (c, y) => AB.symbol("schneiden", 0, y + 1, 6) + S.linie(7, y + 4, c.w, y + 4, { strich: "1.5 1", d: .3 });
 baustein("stationskarte", {
   name: "Stationskarte", kat: "material", ic: "M4 5h16v14H4zM8.5 9.5a1.8 1.8 0 1 0 0-.01M12 9h5M7 14h10",
   such: "station stationskarte stationskarten lernzirkel werkstatt auftragskarte laufzettel",
@@ -402,26 +396,20 @@ baustein("stationskarte", {
     { t: "zahl", k: "nr", l: "Nummer", min: 1, max: 30, step: 1, wenn: d => d.quelle !== "laufzettel" }, { t: "text", k: "titel", l: "Titel", wenn: d => d.quelle !== "laufzettel" },
     { t: "lang", k: "auftrag", l: "Auftrag", zeilen: 5, wenn: d => d.quelle !== "laufzettel" }, { t: "text", k: "material", l: "Material", wenn: d => d.quelle !== "laufzettel" },
     { t: "wahl", k: "sozial", l: "Sozialform", o: SOZ, wenn: d => d.quelle !== "laufzettel" }, { t: "zahl", k: "zeit", l: "Zeit (Min., 0 = ohne)", min: 0, max: 90, step: 5, wenn: d => d.quelle !== "laufzettel" },
-    { t: "wahl", k: "hoehe", l: "Größe", o: [["halb", "Halbe Seite", "2 Karten je Blatt, mit Schneidelinie"], ["ganz", "Ganze Seite"]] }],
+    { t: "wahl", k: "hoehe", l: "Größe", o: [["halb", "Halbe Seite", "2 Karten je Blatt – nur einmal durchschneiden"], ["ganz", "Ganze Seite"]] }],
+  blatt: () => AB.BOGEN_BLATT(),
+  /* Ausschneidebogen auf dem Papierraster: halbe Seite = Blatt einmal halbieren, nicht rundherum schneiden */
   render(d, c) {
-    const halb = d.hoehe !== "ganz", H = halb ? (nutzHoehe(c) - 8) / 2 : nutzHoehe(c);
-    if (d.quelle !== "laufzettel") {
-      const k = karte(c, { nr: d.nr, titel: d.titel, auftrag: d.auftrag, material: d.material, sozial: d.sozial, zeit: d.zeit }, H, 0, (b, feld, v) => { b[feld] = v; });
-      return { h: halb ? H + 8 : H, svg: k.svg + (halb ? schnitt(c, H) : ""), zonen: k.zonen };
-    }
+    const zeilen = d.hoehe !== "ganz" ? 2 : 1;
+    if (d.quelle !== "laufzettel")
+      return AB.kartenBogen(c, d, 1, zeilen, 1, (i, w, h) => karte({ ...c, w }, { nr: d.nr, titel: d.titel, auftrag: d.auftrag, material: d.material, sozial: d.sozial, zeit: d.zeit }, h, 0, (b, feld, v) => { b[feld] = v; }));
     const lz = laufzettelVon(d, c), st = lz ? zeilenVon(lz.zeilen, LZ) : [];
     if (!st.length) return { h: 12, svg: satz("Noch kein Laufzettel mit Stationen auf diesem Blatt.", { fam: c.fam, size: c.size * .85, w: c.w, x0: 0, y0: 2, farbe: FARBE.grau }).svg };
-    let svg = "", y = 0; const zonen = [], br = [];
-    st.forEach((t, i) => {
-      const k = karte(c, { nr: i + 1, titel: t[0], auftrag: t[2], material: t[3], sozial: t[4], zeit: t[5], wahl: istWahl(t[1]) }, H, y, (b, feld, v) => {
+    return AB.kartenBogen(c, d, 1, zeilen, st.length, (i, w, h) => { const t = st[i];
+      return karte({ ...c, w }, { nr: i + 1, titel: t[0], auftrag: t[2], material: t[3], sozial: t[4], zeit: t[5], wahl: istWahl(t[1]) }, h, 0, (b, feld, v) => {
         const z = (c.doc?.bs || []).find(x => x.id === lz.id); if (!z) return;
         lzSetze(z, i, feld === "titel" ? 0 : 2, () => v);
-      });
-      svg += k.svg; zonen.push(...k.zonen); y += H;
-      if (halb && i % 2 === 0 && i < st.length - 1) { svg += schnitt(c, y); y += 8; }
-      else if (i < st.length - 1) br.push(y);   // Seitenumbruch zwischen den Kartenpaaren bzw. ganzen Karten
-    });
-    return { h: y, svg, zonen, br };
+      }); });
   },
 });
 
