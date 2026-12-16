@@ -1,6 +1,11 @@
 # Plan: Tafeltool als ein Ort für alles, was an die Tafel kommt (Dez. 2026)
 
-Stand: Konzept vom 16. Dez. 2026, noch nichts davon gebaut. Auftrag von Moritz:
+Stand 16. Dez. 2026 (abends): gebaut sind Arbeitsblatt (`js/klasse/blatt.js`: Aufgabe, ganze Seite mit Heranzoomen, Lösungen per Tipp und →/←,
+mehrfach in der Anordnung, „An die Tafel“ im Editor), Thema (`js/klasse/thema.js`: Folien aus `tafel.js`, „Ins Tafeltool legen“ in der Tafelansicht),
+Aktivierung (`js/klasse/aktiv.js`, Klassenleben), Stift (`js/klasse/stift.js`, Striche je Klasse gespeichert), Tafelbilder (im Anordnungs-Menü)
+und das Prüfskript `tools/test/tafelkarten.py`. Offen: altes Vollbild von `kl-tafel.js`/`tafel.js` ganz ablösen.
+
+Ursprünglicher Auftrag: Auftrag von Moritz:
 - Klassenleben (Aktivierungen, Bewegungspausen, Spiele, Rituale) soll **im Tafeltool aufgehen** – nicht zwei Tools.
   Umbau erst, wenn die laufende Arbeit am Klassenleben fertig ist.
 - Ganze oder Teile fertiger **Arbeitsblätter** sollen an die Tafel können, mit **einzeln zuschaltbaren Lösungen**
@@ -83,7 +88,7 @@ einzeln wählbar oder als blätterbare Folge in einem Feld. `tafel.js` als eigen
 
 ## 6. Damit es immer gut geht: Prüfung für jede Karte
 
-Ein Prüfskript `tools/test/test_tafelkarten.py` (Playwright) öffnet **jede** Tafelkarte in **jeder** Anordnung
+Ein Prüfskript `tools/test/tafelkarten.py` (Playwright) öffnet **jede** Tafelkarte in **jeder** Anordnung
 bei 1366×768, 1920×1080, Tablet hochkant und Handy und meldet:
 - Inhalt läuft über das Feld hinaus oder wird abgeschnitten,
 - Leiste bricht mehr als zweizeilig um oder verdeckt im Ruhezustand Inhalt,
@@ -123,7 +128,7 @@ Beim Teilen „Mit Einrichtung“ gehen die Tafelbilder mit.
 - Eingabe über Pointer-Events: Tablet-Stift, Finger und Maus; mit Stift zeichnet nur der Stift, der Finger bedient weiter (Handballen stört nicht).
   Striche werden geglättet und als Vektoren gehalten, damit sie beim Spiegeln und bei anderer Feldgröße scharf bleiben.
 - Striche gehören zum Feld und zur Karte darin: Sie wandern mit, wenn das Feld seine Größe ändert, und verschwinden, wenn die Karte gewechselt wird.
-  Sie werden nicht dauerhaft gespeichert (jede Stunde beginnt sauber); „Tafelbild als Bild sichern“ kann später dazukommen.
+  Geändert auf Wunsch: Striche bleiben je Klasse auf dem Gerät gespeichert (gsp.tafelstift); auf Blatt und Folie hängen sie am Inhalt.
 - Reihenfolge: nach den Blatt-Karten (Etappe 3), weil das Annotieren von Aufgaben der Hauptnutzen ist.
 
 ## Etappen (aktualisiert)

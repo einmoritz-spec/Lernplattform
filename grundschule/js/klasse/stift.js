@@ -37,8 +37,9 @@
     boxen.forEach(([box, k]) => {
       /* Arbeitsblatt: Ebene auf dem Blatt (zoomt mit), statt über dem Feld */
       const eigen = $$(".kw-stift-ziel", box);
-      if (eigen.length) { [...box.children].forEach(x => x.classList?.contains("kw-stift-ebene") && x.remove()); eigen.forEach(z => ziele.push([z, z.dataset.stiftK || k])); }
-      else ziele.push([box, k]);
+      /* Ebene über dem Feld (für den Rand daneben) – sie gehört zum gezeigten Inhalt; Striche auf dem Inhalt selbst landen in dessen Ebene */
+      ziele.push([box, eigen.length ? k + "|" + eigen.map(z => z.dataset.stiftK).join(",") : k]);
+      eigen.forEach(z => ziele.push([z, z.dataset.stiftK || k]));
     });
     return ziele.map(([box, k]) => {
       let e = [...box.children].find(x => x.classList?.contains("kw-stift-ebene"));
@@ -71,6 +72,11 @@
       if (ev.pointerType === "pen") stiftGesehen = Date.now();
       // Handballen: Berührungen mit großer Fläche und Finger kurz nach dem Stift ignorieren
       if (ev.pointerType === "touch" && (Date.now() - stiftGesehen < 4000 || ev.width > 40 || ev.height > 40)) return;
+      /* Feld-Ebene über einem Inhalt mit eigener Ebene (Blatt, Folie): dorthin weiterreichen */
+      if (!e.parentElement?.classList.contains("kw-stift-ziel") && !ev._weiter) {
+        const z = [...e.parentElement.querySelectorAll(".kw-stift-ziel > .kw-stift-ebene")].find(x => { const r = x.getBoundingClientRect(); return ev.clientX >= r.left && ev.clientX <= r.right && ev.clientY >= r.top && ev.clientY <= r.bottom; });
+        if (z) { ev.preventDefault(); ev.stopPropagation(); const n = new PointerEvent("pointerdown", ev); n._weiter = true; z.dispatchEvent(n); return; }
+      }
       ev.preventDefault(); ev.stopPropagation();
       e.setPointerCapture(ev.pointerId); id = ev.pointerId;
       if (S.werkzeug === "radierer") { aktiv = { radier: true }; radieren(e, ev); return; }

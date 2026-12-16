@@ -953,3 +953,31 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 @media (max-width:600px){.kw-stift-leiste{top:auto;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);flex-direction:row;max-width:calc(100vw - 16px);overflow-x:auto}.kw-stift-leiste button{width:36px;height:36px;flex:none}.kw-stift-leiste i{width:1px;height:22px;margin:0 2px}.kw-stift-leiste [data-tip]::after{display:none}}
 @media (max-width:440px){.kw-stift-leiste{gap:2px;padding:5px;overflow:visible}.kw-stift-leiste button{width:clamp(24px,calc((100vw - 64px) / 11),30px);height:32px;border-radius:10px}.kw-stift-leiste svg{width:18px;height:18px}.kw-stift-leiste .farbe span{width:17px;height:17px}.kw-stift-leiste i{margin:0 1px}}
 .kw-bl-flaeche svg{fill:#16202b;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter}
+
+/* ---------- Thema an der Tafel (Folien aus js/tafel.js im Feld) ---------- */
+.kw-werk.kw-thema{align-self:stretch;width:100%;flex:1}
+.kw-thema .kw-buehne{position:relative;align-self:stretch;width:100%;min-height:0}
+.kw-thema .tf-folie{margin:0;position:absolute;inset:0;padding:clamp(8px,2.5cqmin,40px) clamp(10px,4cqw,80px);box-sizing:border-box}
+.kw-thema .tf-folie.tf-f-titel .tf-inhalt{gap:3cqh}
+.kw-thema .tf-folie.tf-f-titel img{height:min(52cqh,520px);max-width:80cqw}
+.kw-thema .tf-folie.tf-f-titel h1{font-size:clamp(22px,6cqw,96px)}
+.kw-thema .tf-folie.tf-f-bild .tf-inhalt{gap:2cqh}
+.kw-thema .tf-folie.tf-f-bild p{font-size:clamp(13px,2.4cqw,32px)}
+.kw-th-arten{flex-wrap:wrap;justify-content:center}
+@container feld (max-width:520px){.kw-th-arten{display:none}}
+.kw-tb-box{margin-top:14px;padding-top:12px;border-top:1px solid var(--linie)}
+.kw-tb-titel{margin-bottom:8px}
+.kw-tb-liste{display:flex;flex-wrap:wrap;gap:6px}
+.kw-tb{display:inline-flex;align-items:center;background:var(--flaeche);border-radius:10px}
+.kw-tb button{border:0;background:none;cursor:pointer;font:700 13px Nunito,sans-serif;color:var(--tinte);padding:7px 4px 7px 11px;position:relative}
+.kw-tb button[data-tbx]{padding:7px 8px 7px 2px;color:var(--hell);display:grid;place-items:center}
+.kw-tb button[data-tbx]:hover{color:var(--tinte)}
+.kw-tb button[data-tbx] svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.kw-tb:hover{background:var(--akzent-hell)}
+.kw-tb-neu{display:inline-flex;align-items:center;gap:5px;border:1.5px dashed var(--linie);background:none;border-radius:10px;padding:6px 11px;cursor:pointer;font:700 13px Nunito,sans-serif;color:var(--grau)}
+.kw-tb-neu:hover{color:var(--akzent);border-color:var(--akzent)}
+.kw-tb-neu svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.kw-tb-name{font:700 13px Nunito,sans-serif;border:1.5px solid var(--akzent);border-radius:10px;padding:6px 10px;width:170px;outline:none;background:var(--karte);color:var(--tinte)}
+.kw-fw-gruppe{font:800 11px Nunito,sans-serif;color:var(--hell);text-transform:uppercase;letter-spacing:.06em;padding:8px 10px 3px}.kw-fw-gruppe:first-child{padding-top:2px}
+.kw-thema .tf-folie.tf-f-bild img{flex:1 1 0;width:100%;height:0;min-height:0;object-fit:contain}
+.kw-thema .tf-folie{user-select:none}

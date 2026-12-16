@@ -16,8 +16,8 @@
     [k, ...$$("[style]", k)].forEach(x => x.removeAttribute?.("style"));
     return (aussen ? k.outerHTML : k.innerHTML).trim();
   }
-  function sammeln(t) {
-    const h = $("#haupt"), f = [];
+  function sammeln(t, h = $("#haupt")) {
+    const f = [];
     f.push({ art: "titel", html: `${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}<h1>${esc(t.titel)}</h1>` });
     // Kindertext: Absätze zu Folien bündeln (höchstens ~650 Zeichen je Folie)
     const kinder = $("#a-kinder .text", h);
@@ -87,7 +87,7 @@
   const passen = () => el && einpassen($(".tf-folie", el));
 
   function auf(t) {
-    if (!cssDa) { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "css/tafel.css"; document.head.append(l); cssDa = true; }
+    cssLaden();
     folien = sammeln(t);
     const arten = [...new Set(folien.map(f => f.art))];
     el = document.createElement("div"); el.className = "tf"; el.setAttribute("role", "dialog");
@@ -95,6 +95,7 @@
         <b class="tf-titel">${esc(t.titel)}</b>
         <div class="tf-arten">${arten.map(a => `<button data-art="${a}">${ARTEN[a]}</button>`).join("")}</div>
         <span class="tf-zahl"></span>
+        ${t.id && t.fach ? `<button class="tf-k" data-tun="tafeltool" data-tip="Ins Tafeltool legen">${ic("M3 4h18v12H3zM8 20l4-4 4 4")}</button>` : ""}
         <button class="tf-k" data-tun="voll" data-tip="Vollbild">${ic("M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5")}</button>
         <button class="tf-k" data-tun="zu" data-tip="Schließen (Esc)">${ic("M6 6l12 12M18 6L6 18")}</button></div>
       <div class="tf-folie"></div>
@@ -106,6 +107,7 @@
       const b = e.target.closest("[data-tun], [data-art]");
       if (b?.dataset.art) zeige(folien.findIndex(f => f.art === b.dataset.art));
       else if (b?.dataset.tun === "zu") zu();
+      else if (b?.dataset.tun === "tafeltool") { const n = i; zu(); insTafeltool(t, folien[n]?.art, folien.slice(0, n + 1).filter(f => f.art === folien[n]?.art).length - 1); }
       else if (b?.dataset.tun === "weiter") zeige(i + 1);
       else if (b?.dataset.tun === "zurueck") zeige(i - 1);
       else if (b?.dataset.tun === "voll") document.fullscreenElement ? document.exitFullscreen?.() : el.requestFullscreen?.().catch(() => { });
@@ -120,5 +122,28 @@
     addEventListener("resize", passen);
     zeige(0); ruhig();
   }
-  window.Tafel = { auf, offen: () => !!el };
+  /* Thema (mit aktueller Folie) im Tafeltool zeigen: Werkzeug „Thema“ der aktiven Klasse */
+  function insTafeltool(t, art, nr) {
+    const neu = { fach: t.fach, id: t.id, art: art || "", nr: Math.max(0, nr || 0) };
+    if (window.KL?.einst) { Object.assign(KL.einst("thema", {}), neu); KL.speichern(); }
+    else try {
+      const D = JSON.parse(localStorage.getItem("gsp.klassenwerkzeuge") || "{}"), k = (D.klassen || []).find(x => x.id === D.aktiv), ort = k ? (k.einst ||= {}) : (D.einst ||= {});
+      ort.thema = { ...(ort.thema || {}), ...neu }; localStorage.setItem("gsp.klassenwerkzeuge", JSON.stringify(D));
+    } catch (e) { console.error(e); }
+    location.hash = "#/klasse/thema";
+  }
+  /* Folien ohne gezeichnete Themenseite, direkt aus den Themendaten (fürs Tafeltool, js/klasse/thema.js) */
+  function folienAus(t, land) {
+    const h = document.createElement("div"), ab = (t.abschnitte || []).filter(a => !a.land || a.land === land || !land);
+    const erst = new Map(); ab.forEach(a => { if (!erst.has(a.key) || (!a.land && erst.get(a.key).land)) erst.set(a.key, a); });
+    const nimm = k => (t.abschnitte || []).filter(a => a.key === k && (!a.land || a.land === (erst.get(k)?.land)));
+    h.innerHTML = ["kinder", "versuche"].map(k => nimm(k).map(a => `<section id="a-${k}"><div class="text">${a.html}</div></section>`).join("")).join("")
+      + nimm("bilder").map(a => `<section id="a-bilder"><div class="bilder">${a.html}</div></section>`).join("")
+      + ab.filter(a => !["kinder", "versuche", "bilder"].includes(a.key)).map(a => `<div hidden>${a.html}</div>`).join("")
+      + ((t.wortschatz || []).length ? `<section id="a-wortschatz"><dl class="wort">${t.wortschatz.map(w => `<div><dt>${esc(w.wort)}</dt><dd>${w.erkl}</dd></div>`).join("")}</dl></section>` : "");
+    $$("img[data-src]", h).forEach(i => { i.src = i.dataset.src; });
+    return sammeln(t, h);
+  }
+  const cssLaden = () => { if (!cssDa && !document.querySelector('link[href="css/tafel.css"]')) { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "css/tafel.css"; document.head.append(l); } cssDa = true; };
+  window.Tafel = { auf, offen: () => !!el, folienAus, einpassen, cssLaden, ARTEN };
 })();
