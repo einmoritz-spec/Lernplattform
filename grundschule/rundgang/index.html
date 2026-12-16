@@ -87,7 +87,7 @@ section{padding:56px 0}
 .pf button:hover{border-color:var(--ak);color:var(--ak)}
 .pf svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.4}
 .bild{position:relative;background:var(--bg);line-height:0}
-.bild img{width:100%;display:block}
+.bild img{width:100%;height:auto;display:block}
 .bild.handy{display:flex;justify-content:center;gap:24px;padding:20px;background:var(--ak-h)}
 .bild.handy .tel{position:relative;width:min(240px,42%);border-radius:24px;overflow:hidden;border:6px solid #1d2433;line-height:0}
 .pin{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;border:none;background:var(--f,var(--ak));color:#fff;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 0 0 4px rgba(255,255,255,.85),0 3px 10px rgba(0,0,0,.25);display:grid;place-items:center;line-height:1;padding:0;transition:transform .15s}
@@ -311,10 +311,13 @@ const ST=[
 {g:"Werkzeuge",id:"klasse",ziel:"#/klasse/timer",f:"var(--su)",t:"Klassenwerkzeuge",weg:"Taste k oder Tafelknopf oben",img:"kl_timer",p:[
  [724,36,"Werkzeugleiste","Timer, Lautstärke, Arbeitsform, Tagesplan, Namen ziehen, Gruppen, Aktivierung, Arbeitsblatt, Thema, Bild, Anordnung, Klassenliste."],
  [1317,36,"Stift, Teilen, Anordnen, Schließen","Auf der Tafel zeichnen, nur das Tafeltool teilen, mehrere Werkzeuge nebeneinander."],
+ [600,290,"Uhr füllt sich","Die helle Fläche ist die eingestellte Zeit, die Farbe füllt sie auf. Vor dem Start am Zeigerende ziehen; Rechtsklick ändert das Aussehen."],
+ [1316,514,"Zeit","Zählt hoch, darunter die Dauer und das Ende als Uhrzeit. Vor dem Start antippen und eine Zeit eintippen."],
+ [1110,8,"Rand","Die Zeit läuft auf Wunsch auch am Rand der Tafel mit – oder nur dort."],
  [615,844,"Schnellwahl","Timer oder Stoppuhr, feste Zeiten von 1 bis 60 Minuten."],
- [1054,844,"Start","Startet die Uhr – im Vollbild bleibt sie oben rechts sichtbar."],
- [1274,844,"Einstellungen","Ton, Anzeige und mehr."]],
- geht:["Klassen anlegen – alles Klassenspezifische wird je Klasse gespeichert","Klassendaten bleiben nur auf dem Gerät, geteilte Links mit Klasse nur mit Passwort","Gruppen mit kurzer Animation einteilen"],k:"v Vollbild, Esc zurück; Leisten verschwinden nach 3,5 s Ruhe"},
+ [1054,844,"Start und Pause","Bei anderen Werkzeugen bleibt die Zeit als kleine Uhr oben links sichtbar."],
+ [1274,844,"Einstellungen","Anzeige (Uhr, Uhr + Zeit, Zeit, Rand), Hochzählen oder Ablaufen, Form, Farbe, Bilder für währenddessen und danach, Gong."]],
+ geht:["Klassen anlegen – alles Klassenspezifische wird je Klasse gespeichert","Stoppuhr sammelt volle Minuten als Perlen (5 + 5 wie an der Rechenkette)","Klassendaten bleiben nur auf dem Gerät, geteilte Links mit Klasse nur mit Passwort","Gruppen mit kurzer Animation einteilen"],k:"v Vollbild, Esc zurück; Leisten verschwinden nach 3,5 s Ruhe"},
 {g:"Werkzeuge",id:"anordnung",ziel:"#/klasse/raster",f:"var(--su)",t:"Anordnung",weg:"Klassenwerkzeuge › Anordnung",img:"kl_raster",p:[
  [340,30,"Werkzeug je Feld","Jedes Feld zeigt ein eigenes Werkzeug, hier Arbeitsform und Timer."],
  [432,30,"Feld vergrößern","Ein Feld kurz auf ganze Größe holen."],
@@ -440,6 +443,8 @@ const W=[
  ["Ein Blatt weitergeben","Meine Blätter › Link teilen oder Als Datei sichern","blaetter"],
  ["Etwas an der Tafel zeigen","t auf der Themenseite oder „An der Tafel zeigen“ bei Ideen","tafel"],
  ["Timer stellen","k › Timer, Schnellwahl unten, Start","klasse"],
+ ["Timer hochzählen oder ablaufen lassen","k › Timer › Zahnrad › Zeit","klasse"],
+ ["Zeit nur am Rand der Tafel","k › Timer › Zahnrad › Anzeige › Rand","klasse"],
  ["Gruppen bilden","k › Gruppen; vorher Klassenliste anlegen","klasse"],
  ["Ein Kind zufällig drannehmen","k › Namen ziehen","klasse"],
  ["Lautstärke anzeigen","k › Lautstärke","klasse"],
