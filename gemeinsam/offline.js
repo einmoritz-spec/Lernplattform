@@ -25,7 +25,7 @@
       if (p.startsWith('gemeinsam/')) return !p.endsWith('.md');
       if (p.startsWith('mathe/')) return !/\/(tests|docs)\//.test(p) && !/\.md$|package\.json$/.test(p);
       if (p.startsWith('grundschule/bilder/')) return !GROSSE_BILDER.test(ORIGINAL(p));
-      if (p.startsWith('grundschule/')) return p === 'grundschule/index.html' || /^grundschule\/(css|js|fonts|daten)\//.test(p);
+      if (p.startsWith('grundschule/')) return p === 'grundschule/index.html' || /^grundschule\/(css|js|fonts|daten|rundgang)\//.test(p);
       return false;
     } },
     { id: 'bilder', name: 'Bilder', info: 'Fotos, Material und Heftbilder der Grundschule', passt: (p) => GROSSE_BILDER.test(ORIGINAL(p)) },

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rundgang · Grundschule</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("gsp.dunkel")==="1"?"dark":"light"}catch{}</script>
+<style>
+@font-face{font-family:Nunito;font-weight:400;font-display:swap;src:url(../fonts/nunito-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(../fonts/nunito-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(../fonts/nunito-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(../fonts/nunito-latin-800-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f2,#15171c);--fl:light-dark(#fff,#1f232b);--ink:light-dark(#1d2433,#e8ebf1);--grau:light-dark(#69707e,#9aa2b1);--linie:light-dark(#e6e3dc,#2e333d);--ak:#2d6cdf;--ak-h:light-dark(#e8f0fd,#1c2b47);
+--mathe:#2d6cdf;--deutsch:#e2513b;--su:#23935a;--sg:#7c8f1c;--werken:#b3652a;--gest:#8a5cc7;--gest-h:light-dark(#f0e8fa,#2a2238)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0}h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
+a{color:var(--ak)}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ak);outline-offset:2px}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.lead{color:var(--grau);max-width:62ch;margin:10px 0 0;font-size:17px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.held{position:relative;background:#3f74d6;color:#fff;overflow:hidden}
+.held img{display:block;width:100%;height:clamp(260px,34vw,420px);object-fit:cover;object-position:60% 50%}
+.held .t{position:absolute;inset:0;background:linear-gradient(90deg,rgba(38,84,180,.5),rgba(38,84,180,0) 62%);display:flex;flex-direction:column;justify-content:center}.held .t .w{width:100%}
+.held h1{font-size:clamp(34px,5.4vw,58px);font-weight:800;letter-spacing:-.01em;text-shadow:0 2px 14px rgba(20,40,90,.25)}
+.held p{font-size:clamp(16px,1.6vw,19px);max-width:34ch;margin:12px 0 0;font-weight:600;text-shadow:0 1px 8px rgba(20,40,90,.3)}
+.marke{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:17px;margin-bottom:14px}
+.marke i{width:30px;height:30px;border-radius:8px;background:#fff;display:grid;place-items:center}
+.marke svg{width:18px;height:18px;stroke:var(--ak);fill:none;stroke-width:2.2}
+.zahlen{background:var(--fl);border-bottom:1px solid var(--linie)}
+.zahlen .w{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;padding-block:18px}
+.zahlen div{padding:6px 4px}.zahlen b{display:block;font-size:clamp(24px,3vw,32px);font-weight:800;line-height:1}
+.zahlen span{font-size:14px;color:var(--grau)}
+@media(max-width:760px){.held img{object-position:0% 50%}.held .t{background:linear-gradient(180deg,rgba(38,84,180,.6),rgba(38,84,180,0) 75%)}.zahlen .w{grid-template-columns:repeat(3,minmax(0,1fr))}.held .t{justify-content:flex-start;padding-top:28px}}
+</style>
+<style>
+.zu{position:fixed;top:14px;right:16px;z-index:20;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#1d2433;cursor:pointer;display:grid;place-items:center;box-shadow:0 2px 10px rgba(20,40,90,.25);text-decoration:none}
+.zu svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.4}
+.zu:hover{background:#fff}
+.pf .app{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:10px;border:0;background:var(--f,var(--ak));color:#fff;font-weight:800;font-size:14px;cursor:pointer;text-decoration:none;white-space:nowrap;width:auto}
+.pf .app svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.4}
+.pf .app:hover{border-color:transparent;color:#fff;filter:brightness(1.08)}
+@media(max-width:600px){.pf .app span{display:none}.pf .app{width:40px;padding:0;justify-content:center}}
+</style>
+<a class="zu" id="zu" href="../index.html" aria-label="Rundgang schließen" title="Schließen (Esc)"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+<header class="held">
+  <img src="b/held.svg" alt="">
+  <div class="t"><div class="w">
+    <div class="marke"><i><svg viewBox="0 0 24 24"><path d="M15.5 4.5l4 4L9 19H5v-4z"/><path d="M13 7l4 4"/></svg></i>Grundschule</div>
+    <h1>Rundgang durch<br>die Grundschule</h1>
+    <p>Was wo liegt, was alles geht und wie man am schnellsten ans Ziel kommt.</p>
+  </div></div>
+</header>
+<div class="zahlen"><div class="w">
+  <div><b style="color:var(--mathe)">198</b><span>Themen in 5 Fächern</span></div>
+  <div><b style="color:var(--deutsch)">162</b><span>Arbeitsblatt-Bausteine</span></div>
+  <div><b style="color:var(--su)">79</b><span>Zeitschriftenhefte</span></div>
+  <div><b style="color:var(--gest)">50</b><span>Ideen im Klassenleben</span></div>
+  <div><b style="color:var(--werken)">12</b><span>Klassenwerkzeuge</span></div>
+  <div><b style="color:var(--sg)">5</b><span>Lehrplanquellen</span></div>
+</div></div>
+
+<style>
+.rg{display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;margin-top:28px;align-items:start}
+.stat{position:sticky;top:16px;display:flex;flex-direction:column;gap:2px}
+.stat h3{font-size:13px;font-weight:700;color:var(--grau);margin:14px 10px 4px}
+.stat h3:first-child{margin-top:0}
+.stat button{all:unset;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;font-size:15px;display:flex;gap:8px;align-items:center}
+.stat button i{width:8px;height:8px;border-radius:50%;background:var(--f,var(--ak));flex:none;opacity:.7}
+.stat button:hover{background:var(--ak-h)}
+.stat button[aria-current]{background:var(--ak-h);color:var(--ak);font-weight:800}
+.stat button:focus-visible{outline:3px solid var(--ak)}
+.bb{background:var(--fl);border-radius:16px;border:1px solid var(--linie);overflow:hidden}
+.bb-kopf{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--linie)}
+.bb-kopf h3{font-size:24px;font-weight:800;flex:1}
+.bb-kopf .pfad{font-size:14px;color:var(--grau);font-weight:600}
+.pf{display:flex;gap:6px}
+.pf button{width:40px;height:40px;border-radius:10px;border:1px solid var(--linie);background:var(--bg);cursor:pointer;display:grid;place-items:center}
+.pf button:hover{border-color:var(--ak);color:var(--ak)}
+.pf svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.4}
+.bild{position:relative;background:var(--bg);line-height:0}
+.bild img{width:100%;display:block}
+.bild.handy{display:flex;justify-content:center;gap:24px;padding:20px;background:var(--ak-h)}
+.bild.handy .tel{position:relative;width:min(240px,42%);border-radius:24px;overflow:hidden;border:6px solid #1d2433;line-height:0}
+.pin{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;border:none;background:var(--f,var(--ak));color:#fff;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 0 0 4px rgba(255,255,255,.85),0 3px 10px rgba(0,0,0,.25);display:grid;place-items:center;line-height:1;padding:0;transition:transform .15s}
+.pin:hover,.pin.an{transform:translate(-50%,-50%) scale(1.22)}
+.pin.an::after{content:"";position:absolute;inset:-9px;border-radius:50%;border:3px solid var(--f,var(--ak));animation:puls 1.4s ease-out infinite}
+@keyframes puls{from{opacity:1;transform:scale(.8)}to{opacity:0;transform:scale(1.5)}}
+.unten{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0;border-top:1px solid var(--linie)}
+.pkt{list-style:none;margin:0;padding:10px}
+.pkt li{display:flex;gap:12px;padding:10px;border-radius:10px;cursor:pointer}
+.pkt li:hover{background:var(--bg)}
+.pkt li.an{background:var(--ak-h)}
+.pkt li>b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--f,var(--ak));color:#fff;font-size:13px;display:grid;place-items:center}
+.pkt strong{display:block;font-weight:800}
+.pkt span{color:var(--grau);font-size:15px}
+.geht{padding:20px 22px;border-left:1px solid var(--linie)}
+.geht h4{margin:0 0 8px;font-size:16px;font-weight:800}
+.geht ul{margin:0;padding-left:18px}.geht li{margin:4px 0;font-size:15px}
+.geht .kbd{margin-top:14px;font-size:14px;color:var(--grau)}
+kbd{font:700 13px Nunito,sans-serif;border:1px solid var(--linie);border-bottom-width:2px;border-radius:6px;padding:1px 7px;background:var(--bg);color:var(--ink)}
+@media(max-width:900px){.rg{grid-template-columns:minmax(0,1fr)}.stat{position:static;flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:6px;scroll-snap-type:x mandatory}.stat h3{display:none}.stat button{flex:none;border:1px solid var(--linie);background:var(--fl);scroll-snap-align:start}.unten{grid-template-columns:minmax(0,1fr)}.geht{border-left:0;border-top:1px solid var(--linie)}.pin{width:22px;height:22px;font-size:12px}}
+</style>
+<section id="rundgang"><div class="w">
+  <h2>Der Rundgang</h2>
+  <p class="lead">Die Punkte auf dem Bild zeigen, was wo ist – anklicken oder in der Liste darunter wählen. Mit <kbd>←</kbd> <kbd>→</kbd> geht es zur nächsten Station, „In der App zeigen“ springt an die echte Stelle.</p>
+  <div class="rg">
+    <nav class="stat" id="stat" aria-label="Stationen"></nav>
+    <article class="bb" id="bb" aria-live="polite"></article>
+  </div>
+</div></section>
+
+<style>
+.ab{background:var(--fl);border-block:1px solid var(--linie)}
+.wege{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.weg{background:var(--bg);border-radius:14px;padding:18px;border-top:5px solid var(--f)}
+.weg h3{font-size:19px;font-weight:800;margin-bottom:12px}
+.weg ol{margin:0;padding:0;list-style:none;counter-reset:s}
+.weg li{counter-increment:s;position:relative;padding:0 0 12px 34px;font-size:15px}
+.weg li::before{content:counter(s);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--f);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
+.weg li:not(:last-child)::after{content:"";position:absolute;left:11px;top:26px;bottom:2px;width:2px;background:var(--linie)}
+.weg button{all:unset;cursor:pointer;color:var(--f);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1000px){.wege{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.wege{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ab" id="ablaeufe"><div class="w">
+  <h2>Vier typische Wege</h2>
+  <p class="lead">So kommt man von der Idee zum fertigen Ergebnis. Unterstrichene Stationen öffnen oben im Rundgang den passenden Bildschirm.</p>
+  <div class="wege" id="wege"></div>
+</div></section>
+
+<style>
+.tast{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px;align-items:start}
+.tasten{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.taste{all:unset;cursor:pointer;background:var(--fl);border:1px solid var(--linie);border-bottom-width:4px;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:transform .08s}
+.taste b{font-size:20px;font-weight:800}
+.taste span{font-size:14px;color:var(--grau)}
+.taste.an{border-color:var(--ak);background:var(--ak-h);transform:translateY(2px);border-bottom-width:2px}
+.taste:focus-visible{outline:3px solid var(--ak)}
+.erkl{background:var(--fl);border:1px solid var(--linie);border-radius:16px;padding:24px;position:sticky;top:16px;min-height:220px}
+.erkl .gross{font-size:44px;font-weight:800;line-height:1;margin-bottom:12px}
+.erkl h3{font-size:22px;font-weight:800;margin-bottom:6px}
+.erkl p{margin:0;color:var(--grau)}
+.erkl .wo{margin-top:14px;font-size:14px;font-weight:700;color:var(--ak)}
+@media(max-width:800px){.tast{grid-template-columns:minmax(0,1fr)}.erkl{position:static;order:-1}}
+</style>
+<section id="tasten"><div class="w">
+  <h2>Tastenkürzel zum Ausprobieren</h2>
+  <p class="lead">Einfach hier auf der Tastatur drücken oder eine Taste anklicken – rechts steht, was sie in der App tut.</p>
+  <div class="tast">
+    <div class="tasten" id="tastenListe"></div>
+    <div class="erkl" id="erkl" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<style>
+.finder{background:var(--gest-h)}
+.such{margin-top:24px;display:flex;align-items:center;gap:10px;background:var(--fl);border-radius:14px;padding:0 16px;border:2px solid transparent;max-width:640px}
+.such:focus-within{border-color:var(--gest)}
+.such svg{width:20px;height:20px;stroke:var(--grau);fill:none;stroke-width:2.2;flex:none}
+.such input{all:unset;flex:1;font-size:17px;padding:14px 0}
+.treffer{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;margin-top:20px}
+.tr{background:var(--fl);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.tr b{font-weight:800}
+.tr span{font-size:15px;color:var(--grau)}
+.tr button{all:unset;cursor:pointer;margin-top:4px;font-size:14px;font-weight:700;color:var(--gest);align-self:flex-start}
+.tr button:focus-visible{outline:2px solid var(--gest)}
+.leer{color:var(--grau);margin-top:16px}
+</style>
+<section class="finder" id="finder"><div class="w">
+  <h2>Ich will …</h2>
+  <p class="lead">Ein Stichwort eintippen – darunter steht, wo das in der App geht.</p>
+  <label class="such"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="ichWill" type="search" placeholder="z. B. Lösungen, Gruppen, Lehrplan, drucken …" autocomplete="off"></label>
+  <div class="treffer" id="treffer"></div>
+</div></section>
+
+<style>
+footer{padding:28px 0 40px;color:var(--grau);font-size:14px}
+</style>
+<footer><div class="w">Bildschirmfotos vom 16. Dez. 2026; das Beispielblatt „Einmaleins üben“ wurde nur für die Bilder angelegt.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+// Punkte: [x, y, Titel, Erklärung] in Pixeln eines 1440×900-Bildes (Handy: Prozent)
+const ST=[
+{g:"Orientierung",id:"start",ziel:"#/",f:"var(--mathe)",t:"Startseite",weg:"Logo antippen",img:"start",p:[
+ [96,28,"Logo und Fachwechsel","Ein Klick aufs Logo führt immer zur Startseite zurück, über den kleinen Pfeil daneben wechselt man zu Mathe oder Englisch der Lernplattform."],
+ [230,28,"Bundesland","Hessen, Thüringen, Sachsen-Anhalt oder alle. Das Land bestimmt, welche Themen, Lehrplanbezüge und Fächer (Schulgarten, Werken nur Thüringen) erscheinen."],
+ [290,203,"Themensuche","Sucht in allen Themen, Lehrplänen, Arten und Klassenleben-Ideen. Überall auch mit f erreichbar."],
+ [700,590,"Fächer","Mathematik, Deutsch, Sachunterricht, Schulgarten, Werken und Unterricht gestalten – mit der Zahl der Themen."],
+ [720,788,"Arbeitsblätter","Direkt ein neues Blatt beginnen oder „Meine Blätter“ öffnen."],
+ [1229,28,"Klassenwerkzeuge","Timer, Lautstärke, Gruppen, Tagesplan – die Tafel für den Unterricht (k)."],
+ [1271,28,"Suche","Die große Suche als Fenster über jeder Seite (f)."],
+ [1313,28,"Akzentfarbe und dunkler Modus","Farbe der Bedienelemente wählen; der Mond- bzw. Sonnenknopf schaltet hell und dunkel (d)."],
+ [1397,28,"Menü","Lehrplan, Merkliste, Zettel, Arbeitsblatt, Zeitschriften, Galerie, Offline, Sichern, Teilen, Fachbegriffe, Einstellungen und Info."]],
+ geht:["Fach wählen und loslegen","Bundesland einmal einstellen, es bleibt gespeichert","Arbeitsblatt direkt von hier starten","Am Handy: Fachwahl über „Fächer ▾“ am Logo"],k:"Strg + ← / → wechselt die Fächer"},
+{g:"Orientierung",id:"fach",ziel:"#/mathe",f:"var(--mathe)",t:"Fach und Themen",weg:"Startseite › Mathematik",img:"fach",p:[
+ [730,28,"Reiter der Fächer","Alle Fächer und „Unterricht gestalten“ stehen nebeneinander. Der aktive Reiter geht in die Unterleiste über."],
+ [400,76,"Bereiche","Die Bereiche des Fachs, z. B. Zahl und Operation oder Raum und Form. „Alle“ zeigt alles untereinander."],
+ [1320,76,"Klassenfilter","Klasse 1 bis 4 an- und abwählen – die Themen passen sich an."],
+ [168,320,"Themenkarte","Bild, Titel und Kurzbeschreibung. Ein Klick öffnet das Thema."],
+ [168,463,"Klassen und Aufgaben","Unten auf jeder Karte: für welche Klassen das Thema gedacht ist und wie viele Aufgaben es hat."]],
+ geht:["Bereich wählen statt lange zu scrollen","Mehrere Klassen gleichzeitig filtern","Mit ← / → durch die Bereiche blättern"],k:"← / → wechselt die Bereiche"},
+{g:"Inhalte",id:"thema",ziel:"#/thema/mathe/einmaleins",f:"var(--mathe)",t:"Themenseite",weg:"Fach › Thema",img:"thema",p:[
+ [740,140,"Titel und Kurzinfo","Darunter die Klassen und gebündelte Quellen, z. B. der aufklappbare Chip „PIKAS (8)“."],
+ [120,520,"Seitenleiste","Alle Abschnitte des Themas: Sachinfo, Typische Fehler, Für Kinder, Bilder, Ausprobieren, Aufgaben, Unterrichtsideen, Zeitschriften, Spiele, Differenzierung, Wortschatz, Medien, Lehrplan, Bildungsstandards. Mit ‹ einklappbar."],
+ [530,306,"Seitenangaben","Kleine „S.“-Verweise hinter Überschriften öffnen die Fachliteratur direkt an der richtigen Seite. Beim Überfahren steht, wozu sie gehören."],
+ [1297,141,"An die Tafel","Schickt das Thema ins Tafeltool – mit Bild, Text und Wörtern für die Kinder (t)."],
+ [1339,141,"Notiz","Einen Zettel genau an diese Stelle heften."],
+ [1381,141,"Merken","Thema auf die Merkliste setzen (m öffnet sie)."],
+ [900,600,"Sachinfo","Fachlich belegte Hintergründe, in Spalten über die volle Breite."]],
+ geht:["Sachanalyse mit Seitenverweis vorbereiten","Ganz unten „Quellen“: alle Quellen als APA-Literaturverzeichnis zum Kopieren","Bei Sachunterricht-Themen: Steckbriefe als Mini-Browser, Exkursionsaufträge, Versuche"],k:"↑ / ↓ springt durch die Abschnitte, < klappt die Seitenleiste ein"},
+{g:"Inhalte",id:"ausprobieren",ziel:"#/thema/mathe/einmaleins?abschnitt=werkzeug",f:"var(--mathe)",t:"Ausprobieren",weg:"Thema › Ausprobieren",img:"werkzeug",p:[
+ [553,405,"Interaktive Übung","Zu vielen Themen gibt es Werkzeuge zum Mitmachen – hier die Einmaleins-Reihen mit Reihenwahl und „Neu“."],
+ [1123,405,"Rechentrainer","Immer neue Aufgaben, direkt am Bildschirm lösbar – gut für die Tafel."],
+ [553,780,"Hundertertafel","Reihen einfärben lassen oder selbst markieren."]],
+ geht:["Zwanzigerfeld, Hundertertafel, Stellenwerttafel, Uhr, Zahlenmauer, Zahlenstrahl, Würfel","Rechentrainer für alle Grundrechenarten, Runden, Geld, Längen, Gewichte","In Werken: Arbeitsschritte ordnen, Maßstab, Stromkreis, Riemen, Roboter"]},
+{g:"Inhalte",id:"aufgaben",ziel:"#/thema/mathe/einmaleins?abschnitt=aufgaben",f:"var(--mathe)",t:"Aufgaben",weg:"Thema › Aufgaben",img:"aufgaben",p:[
+ [458,364,"Aufgabe als Vorschau","Jede Aufgabe ist schon ein fertiger Arbeitsblatt-Baustein mit Vorschau."],
+ [614,470,"Aufs Blatt","Das Plus legt die Aufgabe auf das gerade bearbeitete Arbeitsblatt – oben in der Kopfzeile erscheint es mit der Zahl der Aufgaben."],
+ [582,470,"Auswählen","Mehrere Aufgaben markieren und gemeinsam übernehmen."]],
+ geht:["Passende Aufgaben in einem Rutsch auf ein Blatt","Danach im Editor anpassen, Lösung kommt automatisch mit"],k:"a öffnet das Arbeitsblatt"},
+{g:"Inhalte",id:"tafel",ziel:"#/thema/mathe/einmaleins|tafel",f:"var(--mathe)",t:"Tafelansicht",weg:"Thema › An die Tafel",img:"tafel",p:[
+ [720,330,"Groß für die Klasse","Das Thema groß, klar und ohne Bedienelemente – für Beamer oder Smartboard."],
+ [720,846,"Thema · Text · Bilder · Wörter","Umschalten, was die Kinder sehen: Titelbild, Kindertext, Bilder oder Wortschatz."],
+ [474,846,"Blättern","Mit den Pfeilen oder ← / → durch die Folien."]],
+ geht:["Einstieg zeigen, Bilder besprechen, Wortschatz sichern","Liegt im Tafeltool und lässt sich dort mit Timer o. Ä. anordnen"],k:"t öffnet die Tafelansicht, Esc schließt"},
+{g:"Inhalte",id:"suche",ziel:"|suche",f:"var(--mathe)",t:"Suche",weg:"Taste f oder Lupe",img:"suche",p:[
+ [720,138,"Suchfeld","Sofort lostippen – gesucht wird im Volltext aller Themen."],
+ [740,250,"Treffer mit Fundstelle","Gruppiert nach Art (Themen, Klassenleben, Lehrplan, Arten) und mit hervorgehobenem Suchwort im Satz."]],
+ geht:["Mit ↑ / ↓ und Enter ganz ohne Maus","Findet auch Tier- und Pflanzenarten und Lehrplanstellen"],k:"f öffnet, Esc schließt"},
+{g:"Inhalte",id:"menue",ziel:"#/mathe|menue",f:"var(--mathe)",t:"Menü",weg:"☰ oben rechts",img:"menue",p:[
+ [1395,80,"Lehrplan","Lehrpläne von Hessen, Thüringen, Sachsen-Anhalt, dazu Perspektivrahmen und KMK-Bildungsstandards."],
+ [1395,143,"Merkliste und Zettel","Gemerkte Themen und Ideen; Zettel ankleben (n) und alle Zettel gesammelt mit Herkunft."],
+ [1395,248,"Arbeitsblatt","Der Editor mit allen Blättern."],
+ [1395,311,"Zeitschriften und Galerie","Alle Friedrich-Hefte und alle Bilder der App."],
+ [1395,416,"Offline, Sichern & Laden, Teilen","Inhalte fürs Arbeiten ohne Netz speichern, alles als Datei sichern, einen Link nur für die Grundschule oder die ganze Plattform teilen."],
+ [1395,521,"Fachbegriffe und Einstellungen","Fachbegriffe nachschlagen; „Meine Fächer“, Bundesländer, Desktop-Ansicht."]],
+ geht:["Ein Gerät auf ein Fach beschränken (Teilen)","Sichern auch nur für die Grundschule"],k:"m Merkliste · n Zettel · a Arbeitsblatt"},
+{g:"Inhalte",id:"lehrplan",ziel:"#/lehrplan/mathe",f:"var(--mathe)",t:"Lehrplan",weg:"Menü › Lehrplan",img:"lehrplan_th",p:[
+ [290,76,"Länder und Rahmen","Hessen, Thüringen, Sachsen-Anhalt, im Sachunterricht der Perspektivrahmen, in Mathe und Deutsch die KMK-Bildungsstandards."],
+ [1258,156,"Fassung 2026 / 2010","In Thüringen lassen sich alte und neue Lehrpläne umschalten."],
+ [1346,156,"PDF","Die komprimierte Lesefassung öffnet direkt an der Seite."],
+ [110,420,"Gliederung","Kompetenzen, Leitideen und Bereiche als Seitenleiste."],
+ [840,500,"Lehrplantext","Vollständig mit Seitenangabe; passende Themen der App stehen verlinkt darunter."]],
+ geht:["Vom Lehrplanpunkt direkt ins Thema springen","Auf jeder Themenseite unten: alle Lehrplanbezüge"]},
+{g:"Unterricht gestalten",id:"klassenleben",ziel:"#/gestalten/klassenleben",f:"var(--gest)",t:"Klassenleben",weg:"Unterricht gestalten › Klassenleben",img:"klassenleben",p:[
+ [130,330,"Kategorien","Begrüßung, Stundeneinstieg, Tagesrituale, Ruhe, Bewegung, Spiele, Gruppen bilden, Kooperative Lernformen, Abschluss, Klassenführung, Jahreskreis, Vertretung."],
+ [540,294,"Filter","Dauer (bis 5 oder 10 Min.), Wirkung (wach, konzentriert, ruhig) und ohne Material."],
+ [1382,294,"Zufall","Würfelt eine passende Idee aus."],
+ [411,452,"Ideenkarte","Kurz beschrieben, mit Dauer, Sozialform und Bewegungsstärke."]],
+ geht:["In der Minute vor der Stunde eine Bewegungspause finden","Spiele aus Themen (z. B. Waldexkursion) sind hier gesammelt verlinkt"]},
+{g:"Unterricht gestalten",id:"idee",ziel:"#/gestalten/klassenleben/bewegung",f:"var(--gest)",t:"Eine Idee im Detail",weg:"Klassenleben › Karte",img:"kl_detail",p:[
+ [480,240,"Steckbrief","Dauer, Klasse, Sozialform, Bewegung, Platz, Material auf einen Blick."],
+ [260,310,"So geht's","Ablauf in Schritten, darunter Varianten, Tipps und Wozu."],
+ [1000,370,"Für die Kinder","Was die Kinder wissen müssen – in Kindersprache."],
+ [1006,546,"An der Tafel zeigen","Öffnet die gut lesbare Tafelansicht für die Klasse."],
+ [1020,92,"Tafel, Merken, Link","Direkt ins Tafeltool legen, merken oder den Link kopieren."]],
+ geht:["Mit ← / → zur nächsten Idee blättern","Druckbare Spiele: Anleitung ganz-, halb- oder viertelseitig über das Arbeitsblatt"]},
+{g:"Unterricht gestalten",id:"didaktik",ziel:"#/gestalten/didaktik",f:"var(--gest)",t:"Didaktik",weg:"Unterricht gestalten › Didaktik",img:"didaktik",p:[
+ [120,162,"Gruppen","Lernen gestalten, Vielfalt und Förderung, Medien, Lernorte und Bewegung."],
+ [148,245,"Thema der Didaktik","Z. B. Methoden: alle passenden Zeitschriftenbeiträge mit ihren Unterrichtsideen."],
+ [112,272,"Herkunft","GM, GD, GS, FM – aus welchen Friedrich-Reihen die Beiträge stammen."]],
+ geht:["Fachübergreifende Beiträge (Diagnose, DaZ, Inklusion …) gesammelt lesen"]},
+{g:"Unterricht gestalten",id:"jahr",ziel:"#/gestalten/jahr",f:"var(--gest)",t:"Jahresplan",weg:"Unterricht gestalten › Jahresplan",img:"jahr",p:[
+ [155,170,"Bundesland, Schuljahr, Klasse","Ferien und Schulwochen werden passend eingetragen."],
+ [780,226,"Fächer als Spalten","Je Kalenderwoche und Fach ein Feld, Termine ganz rechts."],
+ [260,622,"Thema eintragen","Das Plus in einer Zelle wählt ein Thema der App."],
+ [50,654,"Ferien","Gestreift und beschriftet."],
+ [1380,170,"Drucken","Den Plan auf Papier bringen."],
+ [140,878,"Lehrplan abgedeckt","Unten wächst mit, welche Lehrplanpunkte schon verplant sind."]],
+ geht:["Stundenplanung im Reiter daneben: einzelne Stunden mit „Neue Stunde“ anlegen"]},
+{g:"Werkzeuge",id:"editor",ziel:"#/arbeitsblatt",f:"var(--deutsch)",t:"Arbeitsblatt-Editor",weg:"Taste a oder Startseite › Neues Blatt",img:"editor_wahl",p:[
+ [108,54,"Blatt","Name des Blatts; im Dropdown Meine Blätter, Neu, Baustein-Verzeichnis."],
+ [266,54,"Schrift und Größe","Grundschrift, Andika, Times u. a. – wirkt aufs ganze Blatt."],
+ [500,54,"Klasse","Stellt Zahlenräume und Lineaturen passend zur Klassenstufe ein."],
+ [690,54,"Lesehilfe und Sprachen","Silbenbögen, Vokale markieren, Aufgabenstellungen in anderen Sprachen."],
+ [790,54,"Fassungen","Differenzierte Fassungen desselben Blatts."],
+ [930,54,"Lösungen","Schaltet das Lösungsblatt ein – alles wird automatisch gelöst."],
+ [1320,54,"Exportieren","PDF oder bearbeitbare Word-Datei."],
+ [30,300,"Fächerleiste","Gestalten, Mathe, Deutsch, SU, SG, Rätsel, Bewerten, Klasse, Favoriten, Zuletzt."],
+ [210,260,"Bausteinliste","Nach Lehrplan geordnet, Kategorien klappen auf, Suche darüber."],
+ [745,320,"Gewählter Baustein","Texte und Zahlen direkt auf dem Blatt anklicken und ändern; Rechtsklick öffnet das Schriftmenü."],
+ [1300,345,"Bearbeiten-Leiste","Alles einstellbar: Schwierigkeit, Aufbau (Störung, Fortsetzen, Erfinden), Anzahl, Spalten, Antwortfeld, Forscherfrage."],
+ [1222,866,"Neu würfeln","Neue Zahlen mit denselben Einstellungen."],
+ [30,850,"Browser und Designer","Alle Bausteine mit Vorschau durchsehen oder eigene Bausteine bauen."]],
+ geht:["Strg + Z / Y, Kopieren und Einfügen bei Bausteinen","Auswahlrechteck wie in PowerPoint","Dunkler Modus nur am Bildschirm – gedruckt wird immer hell"],k:"Esc schließt Menüs, Entf löscht den gewählten Baustein"},
+{g:"Werkzeuge",id:"bausteine",ziel:"#/arbeitsblatt",f:"var(--deutsch)",t:"Bausteine finden",weg:"Editor › Bausteinliste",img:"ab_liste",p:[
+ [180,82,"Bausteinsuche","Durchsucht alle 162 Bausteine samt ihrer Formate."],
+ [30,130,"Fach wählen","Die schmale Leiste links wechselt das Fach."],
+ [200,300,"Aufgeklappte Kategorie","Formate als Chips, hier die Rechenformate von Zahlenmauer bis Rechenquadrat mit Ohren."]],
+ geht:["Rechtsklick benennt Bausteine, Formate und Kategorien um","„Meine Fächer“ blendet ganze Fächer aus","Klick auf einen Chip setzt den Baustein ans Ende des Blatts"]},
+{g:"Werkzeuge",id:"blaetter",ziel:"#/arbeitsblatt/alle",f:"var(--deutsch)",t:"Meine Blätter",weg:"Editor › Blatt ▾ › Meine Blätter",img:"ab_alle",p:[
+ [86,132,"Bereiche","Meine Blätter, Baustein-Verzeichnis, Neu (mit Vorlagen), Informationen."],
+ [900,106,"Filter","Nach Klasse und Fach filtern, darüber eine Suche."],
+ [1320,106,"Sortierung","Zuletzt bearbeitet, Name, Klasse."],
+ [380,330,"Blattkarte","Vorschau, Klasse, Fach und Datum – Klick öffnet."],
+ [110,345,"Datei und Link","Blatt als Datei sichern oder laden, als Link teilen, als Vorlage speichern."],
+ [92,494,"Exportieren und Drucken","Auch von hier aus."]],
+ geht:["Baustein-Verzeichnis: ausgeblendete Bausteine wieder einblenden, ganze Bücher an- und ausschalten"]},
+{g:"Werkzeuge",id:"klasse",ziel:"#/klasse/timer",f:"var(--su)",t:"Klassenwerkzeuge",weg:"Taste k oder Tafelknopf oben",img:"kl_timer",p:[
+ [724,36,"Werkzeugleiste","Timer, Lautstärke, Arbeitsform, Tagesplan, Namen ziehen, Gruppen, Aktivierung, Arbeitsblatt, Thema, Bild, Anordnung, Klassenliste."],
+ [1317,36,"Stift, Teilen, Anordnen, Schließen","Auf der Tafel zeichnen, nur das Tafeltool teilen, mehrere Werkzeuge nebeneinander."],
+ [615,844,"Schnellwahl","Timer oder Stoppuhr, feste Zeiten von 1 bis 60 Minuten."],
+ [1054,844,"Start","Startet die Uhr – im Vollbild bleibt sie oben rechts sichtbar."],
+ [1274,844,"Einstellungen","Ton, Anzeige und mehr."]],
+ geht:["Klassen anlegen – alles Klassenspezifische wird je Klasse gespeichert","Klassendaten bleiben nur auf dem Gerät, geteilte Links mit Klasse nur mit Passwort","Gruppen mit kurzer Animation einteilen"],k:"v Vollbild, Esc zurück; Leisten verschwinden nach 3,5 s Ruhe"},
+{g:"Werkzeuge",id:"anordnung",ziel:"#/klasse/raster",f:"var(--su)",t:"Anordnung",weg:"Klassenwerkzeuge › Anordnung",img:"kl_raster",p:[
+ [340,30,"Werkzeug je Feld","Jedes Feld zeigt ein eigenes Werkzeug, hier Arbeitsform und Timer."],
+ [432,30,"Feld vergrößern","Ein Feld kurz auf ganze Größe holen."],
+ [365,858,"Arbeitsform-Symbole","Einzelarbeit, Partner, Gruppe, Lautstärke – mit einem Tipp umgestellt."],
+ [1080,450,"Zweites Feld","Nebeneinander oder im Viererraster."]],
+ geht:["Tagesplan, Ampel und Timer gleichzeitig zeigen","Einrichtung am Handy machen und ans Tablet weitergeben"]},
+{g:"Werkzeuge",id:"zeitschriften",ziel:"#/zeitschriften",f:"var(--su)",t:"Zeitschriften",weg:"Menü › Zeitschriften",img:"zs",p:[
+ [450,76,"Reihen","Grundschule Mathematik, Deutsch, Sachunterricht, Fördermagazin – und Praxis Grundschule."],
+ [148,220,"Heft","Nummer, Titel, Jahr und Zahl der Unterrichtsideen. Ein Klick öffnet alle Beiträge."]],
+ geht:["Beiträge als Pop-up-Artikel mit Text und Bildern","Auf jeder passenden Themenseite unter „Aus Zeitschriften“","Heft-PDF lokal hinterlegen, „S.“-Links öffnen dann die Seite"]},
+{g:"Werkzeuge",id:"galerie",ziel:"#/galerie",f:"var(--su)",t:"Galerie",weg:"Menü › Galerie",img:"galerie",p:[
+ [120,150,"Ordner","Themen, Steckbriefe & Bildersätze, Mathe-Bilder, Zeitschriften, Materialseiten."],
+ [430,84,"Bildersuche","Sucht über alle Bilder."],
+ [404,255,"Sammlung","Über 6000 Bilder; ein Klick zeigt sie groß, mit Link zum Thema."],
+ [1392,84,"Ansicht","Kleine oder große Kacheln."]],
+ geht:["Bilder für Tafel und Arbeitsblatt finden"]},
+{g:"Unterwegs",id:"handy",f:"var(--sg)",t:"Am Handy",weg:"Gleiche Adresse, eigene Ansicht",handy:["mobil_start","mobil_thema"],p:[
+ [0,32,3,"Fächer ▾","Fachwahl sitzt direkt am Logo."],
+ [1,37,2.7,"Fach ▾","Zeigt das aktuelle Fach, Tippen wechselt."],
+ [1,24,8.6,"Bereich ▾ und Klassen","Bereiche als Auswahl, Klassen als Knöpfe daneben."],
+ [1,89,43.8,"Abschnitt 1/14 ▾","Die Seitenleiste wird zur Auswahl oben – wie in Apps."],
+ [1,82,15.6,"Tafel, Notiz, Merken","Dieselben Knöpfe wie am Rechner."]],
+ geht:["Zettel erscheinen eingeklappt als Ohr","„S.“-Links öffnen im eingebauten PDF-Leser","Menü › Desktop-Ansicht schaltet die große Ansicht ein"]}
+];
+const IMG={w:1440,h:900};
+let akt=0,pAkt=-1;
+// Stationen
+let gAlt="";
+$("#stat").innerHTML=ST.map((s,i)=>{const h=s.g!==gAlt?`<h3>${esc(s.g)}</h3>`:"";gAlt=s.g;return h+`<button data-i="${i}" style="--f:${s.f}"><i></i>${esc(s.t)}</button>`}).join("");
+function pins(s){
+  if(s.handy){
+    return `<div class="bild handy">${s.handy.map((b,k)=>`<div class="tel"><img src="b/${b}.webp" alt="${esc(s.t)}, Ansicht ${k+1}">${s.p.map((p,j)=>p[0]===k?`<button class="pin" data-p="${j}" style="left:${p[1]}%;top:${p[2]}%" aria-label="${esc(p[3])}">${j+1}</button>`:"").join("")}</div>`).join("")}</div>`;
+  }
+  return `<div class="bild"><img src="b/${s.img}.webp" width="1440" height="900" alt="Bildschirm ${esc(s.t)}">${s.p.map((p,j)=>`<button class="pin" data-p="${j}" style="left:${p[0]/IMG.w*100}%;top:${p[1]/IMG.h*100}%" aria-label="${esc(p[2])}">${j+1}</button>`).join("")}</div>`;
+}
+function zeige(i,scroll){
+  akt=(i+ST.length)%ST.length;pAkt=-1;const s=ST[akt];
+  document.querySelectorAll("#stat button").forEach(b=>b.toggleAttribute("aria-current",+b.dataset.i===akt));
+  const tx=p=>s.handy?[p[3],p[4]]:[p[2],p[3]];
+  $("#bb").style.setProperty("--f",s.f);
+  $("#bb").innerHTML=`<div class="bb-kopf"><div style="flex:1"><h3>${esc(s.t)}</h3><div class="pfad">${esc(s.weg)}</div></div>
+   <div class="pf">${s.ziel?`<button class="app" data-ziel="1"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span>In der App zeigen</span></button>`:""}<button data-n="-1" aria-label="Vorherige Station"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button data-n="1" aria-label="Nächste Station"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+   ${pins(s)}
+   <div class="unten"><ol class="pkt">${s.p.map((p,j)=>`<li data-p="${j}"><b>${j+1}</b><div><strong>${esc(tx(p)[0])}</strong><span>${esc(tx(p)[1])}</span></div></li>`).join("")}</ol>
+   <div class="geht"><h4>Das geht hier außerdem</h4><ul>${s.geht.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>${s.k?`<div class="kbd">${esc(s.k)}</div>`:""}</div></div>`;
+  try{history.replaceState(null,"","#"+s.id)}catch{}
+  const sb=document.querySelector(`#stat button[data-i="${akt}"]`);sb&&sb.scrollIntoView({block:"nearest",inline:"nearest"});
+  if(scroll)$("#rundgang").scrollIntoView({behavior:"smooth"});
+}
+function punkt(j){
+  pAkt=j;document.querySelectorAll("#bb [data-p]").forEach(e=>e.classList.toggle("an",+e.dataset.p===j));
+  const li=document.querySelector(`#bb li[data-p="${j}"]`);
+}
+$("#stat").addEventListener("click",e=>{const b=e.target.closest("button");if(b)zeige(+b.dataset.i)});
+$("#bb").addEventListener("click",e=>{
+  const n=e.target.closest("[data-n]");if(n)return zeige(akt+ +n.dataset.n);
+  if(e.target.closest("[data-ziel]"))return inApp(ST[akt]);
+  const p=e.target.closest("[data-p]");if(p){punkt(+p.dataset.p);if(p.tagName==="BUTTON"){const li=document.querySelector(`#bb li[data-p="${p.dataset.p}"]`);li&&li.scrollIntoView({block:"nearest",behavior:"smooth"})}}
+});
+$("#bb").addEventListener("mouseover",e=>{const li=e.target.closest("li[data-p]");if(li)punkt(+li.dataset.p)});
+
+// Wege
+const WEGE=[
+ {t:"Spontane Stunde",f:"var(--mathe)",s:[["Fach auf der Startseite wählen","start"],["Klasse oben rechts filtern","fach"],["Thema öffnen, Sachinfo und Unterrichtsideen lesen","thema"],["Aufgaben mit + aufs Blatt legen","aufgaben"],["Mit t an die Tafel","tafel"]]},
+ {t:"Arbeitsblatt bauen",f:"var(--deutsch)",s:[["a drücken, neues Blatt","editor"],["Klasse wählen – Zahlenräume passen sich an","editor"],["Baustein aus der Liste antippen","bausteine"],["Rechts einstellen: Aufbau, Anzahl, Hilfen","editor"],["Lösungen an, als PDF oder Word exportieren","editor"]]},
+ {t:"Stunde im Klassenraum",f:"var(--su)",s:[["k drücken, Klasse anlegen","klasse"],["Tagesplan mit Beispieltag beginnen","klasse"],["Anordnung: Arbeitsform und Timer nebeneinander","anordnung"],["v für Vollbild, Timer starten","klasse"]]},
+ {t:"Bewegungspause",f:"var(--gest)",s:[["Unterricht gestalten › Klassenleben","klassenleben"],["Filter „bis 5 Min.“ und „Wach“","klassenleben"],["Idee öffnen, Ablauf lesen","idee"],["„An der Tafel zeigen“","idee"]]}];
+$("#wege").innerHTML=WEGE.map(w=>`<div class="weg" style="--f:${w.f}"><h3>${esc(w.t)}</h3><ol>${w.s.map(([x,id])=>`<li><button data-st="${id}">${esc(x)}</button></li>`).join("")}</ol></div>`).join("");
+const geh=id=>{const i=ST.findIndex(s=>s.id===id);if(i>=0)zeige(i,true)};
+$("#wege").addEventListener("click",e=>{const b=e.target.closest("[data-st]");if(b)geh(b.dataset.st)});
+
+// Tasten
+const T=[
+ ["←  →","Bereiche wechseln","Blättert in der Unterleiste: Bereiche eines Fachs, Länder im Lehrplan, Unterpunkte bei Unterricht gestalten. In Ideen und Zeitschriften: nächster Eintrag.","Überall mit Unterleiste",["ArrowLeft","ArrowRight"]],
+ ["↑  ↓","Seitenleiste","Springt durch die Abschnitte der Seitenleiste, z. B. von Sachinfo zu Aufgaben.","Themen, Lehrplan, Klassenleben",["ArrowUp","ArrowDown"]],
+ ["Strg ←→","Fach wechseln","Wechselt die Reiter der Kopfzeile: Mathematik, Deutsch, Sachunterricht …","Überall",[]],
+ ["Esc","Zurück","Schließt offene Fenster, sonst eine Ebene zurück – vom Thema zum Bereich, vom Bereich zum Fach.","Überall",["Escape"]],
+ ["f","Suche","Öffnet die große Suche über allen Inhalten.","Überall",["f"]],
+ ["h","Kopfzeile","Blendet die Kopfzeile aus und wieder ein – mehr Platz zum Lesen oder Zeigen.","Überall",["h"]],
+ ["<","Seitenleiste ein/aus","Klappt die Seitenleiste ein, der Text nutzt dann die volle Breite.","Seiten mit Seitenleiste",["<",">"]],
+ ["m","Merkliste","Öffnet alle gemerkten Themen und Ideen.","Überall",["m"]],
+ ["n","Zettel","Klebt einen Zettel genau dorthin, wo man gerade ist.","Überall",["n"]],
+ ["a","Arbeitsblatt","Öffnet den Arbeitsblatt-Editor mit dem zuletzt bearbeiteten Blatt.","Überall",["a"]],
+ ["k","Klassenwerkzeuge","Öffnet das Tafeltool mit dem zuletzt genutzten Werkzeug.","Überall",["k"]],
+ ["t","Tafelansicht","Zeigt das geöffnete Thema groß für die Klasse.","Auf einer Themenseite",["t"]],
+ ["d","Dunkler Modus","Schaltet zwischen hell und dunkel.","Überall",["d"]],
+ ["v","Vollbild","Klassenwerkzeuge im Vollbild, Leisten blenden sich nach kurzer Ruhe aus.","Klassenwerkzeuge",["v"]]];
+$("#tastenListe").innerHTML=T.map((x,i)=>`<button class="taste" data-t="${i}"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></button>`).join("");
+function taste(i){const x=T[i];document.querySelectorAll(".taste").forEach(b=>b.classList.toggle("an",+b.dataset.t===i));
+ $("#erkl").innerHTML=`<div class="gross">${esc(x[0])}</div><h3>${esc(x[1])}</h3><p>${esc(x[2])}</p><div class="wo">${esc(x[3])}</div>`}
+taste(4);
+$("#tastenListe").addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(b)taste(+b.dataset.t)});
+const imBlick=el=>{const r=el.getBoundingClientRect();return r.top<innerHeight*.7&&r.bottom>innerHeight*.3};
+document.addEventListener("keydown",e=>{
+ if(e.target.matches("input,textarea")||e.metaKey||e.altKey)return;
+ if(imBlick($("#tasten"))){
+  let i=-1;
+  if(e.ctrlKey&&(e.key==="ArrowLeft"||e.key==="ArrowRight"))i=2;
+  else if(!e.ctrlKey)i=T.findIndex(x=>x[4].includes(e.key));
+  if(i>=0){e.preventDefault();taste(i)}return;
+ }
+ if(e.ctrlKey)return;
+ if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();zeige(akt+(e.key==="ArrowRight"?1:-1))}
+});
+
+// Ich will
+const W=[
+ ["Ein Thema für morgen vorbereiten","Startseite › Fach › Bereich › Thema; Sachinfo, Ideen, Differenzierung","thema"],
+ ["Nur Themen für Klasse 3 sehen","Klassenfilter oben rechts in der Unterleiste","fach"],
+ ["Mein Bundesland einstellen","Knopf neben dem Logo; Menü › Einstellungen für mehrere Länder","start"],
+ ["Den Lehrplan nachlesen","Menü › Lehrplan; Fassung 2026/2010 umschaltbar, PDF an der Seite","lehrplan"],
+ ["Quellen für die Sachanalyse","Themenseite ganz unten › Quellen: APA-Verzeichnis zum Kopieren","thema"],
+ ["Literatur an der Seite öffnen","Die kleinen „S.“-Links hinter Überschriften","thema"],
+ ["Aufgaben aufs Arbeitsblatt","Thema › Aufgaben › Plus an der Aufgabe","aufgaben"],
+ ["Ein Arbeitsblatt bauen","a drücken oder Startseite › Neues Blatt","editor"],
+ ["Lösungen ausdrucken","Editor › Schalter „Lösungen“, dann Exportieren","editor"],
+ ["Word-Datei statt PDF","Editor › Exportieren › Word (Texte bleiben bearbeitbar)","editor"],
+ ["Silbenbögen oder andere Sprachen","Editor › Lesehilfe","editor"],
+ ["Differenzierte Fassungen","Editor › Fassungen","editor"],
+ ["Eigenen Baustein entwerfen","Editor › Designer (unten in der Fächerleiste)","editor"],
+ ["Einen Baustein schnell finden","Editor › Baustein suchen über der Liste","bausteine"],
+ ["Alte Blätter wiederfinden","Editor › Blatt ▾ › Meine Blätter, filtern nach Klasse und Fach","blaetter"],
+ ["Ein Blatt weitergeben","Meine Blätter › Link teilen oder Als Datei sichern","blaetter"],
+ ["Etwas an der Tafel zeigen","t auf der Themenseite oder „An der Tafel zeigen“ bei Ideen","tafel"],
+ ["Timer stellen","k › Timer, Schnellwahl unten, Start","klasse"],
+ ["Gruppen bilden","k › Gruppen; vorher Klassenliste anlegen","klasse"],
+ ["Ein Kind zufällig drannehmen","k › Namen ziehen","klasse"],
+ ["Lautstärke anzeigen","k › Lautstärke","klasse"],
+ ["Tagesplan zeigen","k › Tagesplan, Plan je Wochentag","klasse"],
+ ["Mehrere Werkzeuge gleichzeitig","k › Anordnung","anordnung"],
+ ["Eine Bewegungspause","Unterricht gestalten › Klassenleben › Bewegung und Entspannung","klassenleben"],
+ ["Ein Ritual oder eine Begrüßung","Unterricht gestalten › Klassenleben","klassenleben"],
+ ["Didaktik nachlesen (DaZ, Diagnose …)","Unterricht gestalten › Didaktik","didaktik"],
+ ["Das Schuljahr planen","Unterricht gestalten › Jahresplan","jahr"],
+ ["Eine einzelne Stunde planen","Unterricht gestalten › Stundenplanung › Neue Stunde","jahr"],
+ ["Zeitschriftenbeitrag lesen","Menü › Zeitschriften oder auf der Themenseite","zeitschriften"],
+ ["Ein Bild suchen","Menü › Galerie","galerie"],
+ ["Mir etwas merken","Lesezeichen auf der Themenseite; m öffnet die Merkliste","thema"],
+ ["Eine Notiz hinterlassen","n oder Stift-Knopf – der Zettel bleibt genau dort","thema"],
+ ["Ohne Internet arbeiten","Menü › Offline","menue"],
+ ["Alles sichern","Menü › Sichern & Laden","menue"],
+ ["Nur die Grundschule teilen","Menü › Teilen › nur dieses Fach","menue"],
+ ["Fächer ausblenden","Menü › Einstellungen › Meine Fächer","menue"],
+ ["Fachbegriffe nachschlagen","Menü › Fachbegriffe","menue"],
+ ["Am Handy benutzen","Gleiche Adresse – eigene Handy-Ansicht","handy"]];
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+function finde(q){const n=norm(q.trim()),l=n?W.filter(w=>norm(w[0]+" "+w[1]).includes(n)):W;
+ $("#treffer").innerHTML=l.length?l.map(w=>`<div class="tr"><b>${esc(w[0])}</b><span>${esc(w[1])}</span><button data-st="${w[2]}">Im Rundgang zeigen</button></div>`).join(""):`<p class="leer">Dazu gibt es keinen Eintrag – andere Wörter probieren, z. B. „Tafel“ oder „Blatt“.</p>`}
+$("#ichWill").addEventListener("input",e=>finde(e.target.value));
+$("#treffer").addEventListener("click",e=>{const b=e.target.closest("[data-st]");if(b)geh(b.dataset.st)});
+finde("");
+
+const eingebettet=(()=>{try{return parent!==window&&parent.location.origin===location.origin}catch{return false}})();
+const melde=d=>parent.postMessage(Object.assign({rundgang:1},d),location.origin);
+function inApp(s){const [hash,tat]=s.ziel.split("|");
+ if(eingebettet)melde({was:"gehe",hash,tat,station:s.id,titel:s.t});
+ else location.href="../index.html"+(hash||"#/");}
+function schliessen(){eingebettet?melde({was:"zu"}):location.href="../index.html"}
+$("#zu").addEventListener("click",e=>{e.preventDefault();schliessen()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!e.target.matches("input"))schliessen();if(e.key==="Escape"&&e.target.matches("input")){e.target.value?(e.target.value="",finde("")):schliessen()}},true);
+addEventListener("storage",e=>{if(e.key==="gsp.dunkel")document.documentElement.dataset.theme=e.newValue==="1"?"dark":"light"});
+const start=ST.findIndex(s=>"#"+s.id===location.hash);zeige(start<0?0:start);
+addEventListener("hashchange",()=>{const i=ST.findIndex(s=>"#"+s.id===location.hash);if(i>=0&&i!==akt)zeige(i)});
+}
+</script>
+</body>
+</html>

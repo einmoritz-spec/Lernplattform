@@ -116,6 +116,10 @@ Schriften: Grundschrift (© Grundschulverband e. V. / Laborschule Bielefeld, nur
 Neue Bausteine zum Planen und Drucken: Wochenplan, Laufzettel, Stationskarte (`bausteine-planen.js`), Punkte und Auswertung mit Notenschlüssel, Wortkarten und Merkplakat (`bausteine-druck.js`), QR-Code (`bausteine-qr.js`). `tools/sprachen_pruefen.py` lädt die Übersetzungsdaten jetzt auch im Browser-Teil, sonst meldet es fälschlich fehlende Sätze.
 
 QR-Code zum Vorlesen an jeder Aufgabenstellung (`b.vq`, Knopf in der Formatleiste über der Aufgabenstellung bzw. „Darstellung“ im Panel): liest Deutsch, erst Deutsch und dann die Übersetzung oder nur die Übersetzung (`b.vqSpr`, `b.vqArt`; leer = wie das Blatt). In der Mitte jedes QR-Codes ist ein Einschnapp-Feld für ein Symbol (`b.qrSym`, z. B. Anhören, Video, Internet); mit Symbol nutzt der Code Fehlerkorrektur H und lässt die Mitte frei (geprüft mit ZXing und OpenCV). Gelesen wird auf der schlanken Seite `v/` (Wurzel der Lernplattform) mit der besten Stimme des Geräts; alte Codes (`#/vorlesen`) leiten dorthin weiter.
+## Rundgang
+
+Menü › Rundgang (auch über Info) öffnet `rundgang/index.html` als Vollbild-Rahmen über der App: echte Bildschirmfotos (`rundgang/b/*.webp`) mit anklickbaren Punkten je Station, vier typische Wege, Tastenkürzel zum Ausprobieren und „Ich will …“. Die Seite folgt dem dunklen Modus (`gsp.dunkel`). „In der App zeigen“ schickt per `postMessage` Ziel-Adresse und ggf. eine Aktion (Suche, Menü, Tafel) an `js/app.js`; danach steht unten rechts (in den Klassenwerkzeugen oben links) „Zurück zum Rundgang“ mit der zuletzt besuchten Station (sessionStorage `gsp.rundgang`). Stationen, Punkte (x/y in Pixeln des 1440×900-Bildes) und Ziele stehen im Array `ST` der Seite. Ändert sich ein Bildschirm deutlich, das Bild neu aufnehmen und die Punkte prüfen. Die Seite gehört zum Offline-Paket „Grundlagen“.
+
 ## Tastatur
 
 ←/→ Unterleiste · ↑/↓ Seitenleiste · Strg+←/→ Fach · Esc zurück · f Suche · h Kopfzeile · m Merkliste · a Arbeitsblatt · k Klassenwerkzeuge · t Tafelansicht (Thema)
