@@ -142,7 +142,7 @@ AB.quelle({ id: "dta", bild: "bilder/buecher/dta.webp", cover: "Text­aufgaben 4
   autoren: "", verlag: "Duden", jahr: "",
   text: "Wissen, Üben und Testen zu Textaufgaben mit Zahlen, Geld, Längen, Gewichten, Rauminhalten und Zeit. Steht in Mathe unter „Textaufgaben“ der Bereiche Rechnen, Größen und Messen und Sachrechnen.",
   textaufgaben: true, material: ["Duden – Textaufgaben 4. Klasse"],
-  samml: k => ({ "Zahlenrätsel und Anzahlen": "ta:rechnen", "Lösungshilfen": "ta:sachrechnen", "Abschlusstest": "ta:sachrechnen" })[k] || "ta:groessen" });
+  samml: k => ({ "Zahlenrätsel und Anzahlen": "ta:sachrechnen", "Lösungshilfen": "ta:sachrechnen", "Abschlusstest": "ta:sachrechnen" })[k] || "ta:groessen" });
 
 AB.quelle({ id: "dre", standardAus: true, bild: "bilder/buecher/dre.webp", cover: "150 Rechen­übungen", fach: "mathe", farbe: "#1b8fd0", kurz: "150 Rechenübungen 2. bis 4. Klasse", titel: "150 Rechenübungen – Regeln und Aufgaben zum Üben, 2. bis 4. Klasse",
   autoren: "", verlag: "Duden", jahr: "2011",

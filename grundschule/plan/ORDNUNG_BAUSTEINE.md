@@ -27,6 +27,8 @@ In Themen-Fächern (SU, SG) ist der Bereich schon das Thema; dort stehen die Ein
 ## Lernbereiche, Zusammenlegen, getönte Fläche (Stand 16. Dez. 2026)
 - SU und SG: Bereiche in der Reihenfolge der Thüringer Lernbereiche (HSK 2015, Schulgarten 2026), darüber ein kleiner grauer Trenner (`LERNBEREICHE` in `js/blatt/editor.js`). Neue Themen dort einem Lernbereich zuordnen. Trenner nur bei Land „Thüringen“ oder „Alle“.
 - Thematisch Zusammengehöriges wird ein Bereich mit kleinen Zwischentiteln je Gruppe (`ZUSAMMEN`, z. B. Ernährung ← Obst und Gemüse, Saison und Region, Getreide und Brot, Trinken, Milch). Vorsilben wie „Obst: “ fallen unter dem passenden Zwischentitel weg.
+- Mathe und Deutsch: Bereiche in der Reihenfolge des Thüringer Lehrplans 2026 (`UNTER`). Mathe: Zahlen, Rechnen, Rechenformate, Sachrechnen (= Zahl und Operation), Muster und Strukturen, Größen und Messen (mit Bruchteilen von Größen), Raum und Form, Daten und Zufall. Deutsch: Sprechen und Zuhören, Lesen und Schreiben lernen, Texte schreiben, Rechtschreiben, Lesen, Texte und Medien (Textsorten: Märchen, Sagen, Fabeln …), Sprache untersuchen.
+- Bausteine aus einem anderen Fach zusätzlich zeigen: `ZUSATZ` (z. B. Nachspuren unter Deutsch → Lesen und Schreiben lernen).
 - Aufgeklappter Bereich: getönte Fläche, Gruppen durch feine Linien getrennt.
 - „Meine Fächer“ (Burger-Menü, `gsp.faecherAus`): abgeschaltete Fächer verschwinden auf Startseite, Reitern, Suche, Lehrplan-Suche und in der Bausteinliste.
 

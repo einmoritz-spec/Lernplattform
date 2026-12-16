@@ -16,9 +16,8 @@ const matItem = (e, i) => { const s = e.seiten[i], einzeln = e.seiten.length ===
 
 /* ---------- Textaufgaben (Duden, Kl. 4): Kapitel → Bereich in Mathe ---------- */
 const TA = [
-  { id: "ta:rechnen", bereich: "Rechnen", kap: ["Zahlenrätsel und Anzahlen"] },
   { id: "ta:groessen", bereich: "Größen und Messen", kap: ["Geld", "Längen", "Gewichte", "Rauminhalte", "Zeit", "Vermischte Aufgaben"] },
-  { id: "ta:sachrechnen", bereich: "Sachrechnen", kap: ["Lösungshilfen", "Abschlusstest"] },
+  { id: "ta:sachrechnen", bereich: "Sachrechnen", kap: ["Zahlenrätsel und Anzahlen", "Lösungshilfen", "Abschlusstest"] },
 ];
 const KURZ = { "Vermischte Aufgaben": "Vermischtes", "Zahlenrätsel und Anzahlen": "Zahlenrätsel und Anzahlen" };
 function taSammlung(def) {
@@ -110,6 +109,7 @@ function mSammlung(id, bereich, bl, mrg) {
 const cache = new Map();
 AB.sammlungLeeren = () => cache.clear();
 AB.sammlung = id => {
+  if (id === "ta:rechnen") id = "ta:sachrechnen"; // alte Favoriten: „Zahlenrätsel und Anzahlen“ steht seit 16. Dez. 2026 unter Sachrechnen
   if (cache.has(id)) return cache.get(id);
   const c = id.startsWith("ta:") ? (TA.find(x => x.id === id) && !AB.quelleAus?.("dta") ? taSammlung(TA.find(x => x.id === id)) : null) : id.startsWith("kv:") ? kvSammlung(id) : id.startsWith("ab:") ? abSammlung(id) : null;
   if (c) c.such = (c.name + " " + c.themen + " " + c.ansichten.flatMap(a => a.gruppen.flatMap(g => g.items.map(x => x.name + " " + (x.sub || "") + " " + (x.tag || "")))).join(" ")).toLowerCase();

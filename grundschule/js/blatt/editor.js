@@ -1265,22 +1265,23 @@ const UNTER = {
     ["Zusammen leben", ["meinung"]],
   ],
   mathe: [
-    ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "ziffernkarten", "werbinich", "bruchteile", "zerlegen", "vergleichen", "roemisch"]],
+    ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "ziffernkarten", "werbinich", "zerlegen", "vergleichen", "roemisch"]],
     ["Rechnen", ["paeckchen", "einmaleins", "rechenstrich", "rechentabelle", "schriftlich", "rechenwege", "ueberschlag"]],
     ["Rechenformate", ["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "malplushaus", "zauberdreieck", "zauberquadrat", "rechenschlange", "zahlengitter", "zahlenkette", "familie"]],
-    ["Muster und Strukturen", ["muster", "ornament", "zuordnung"]],
-    ["Raum und Form", ["punktfeld", "geobrett", "wuerfelbau", "wuerfelnetz", "ansichten", "wege", "koerper", "lage", "vergroessern"]],
-    ["Größen und Messen", ["uhr", "geld", "groessen", "messen", "ablesen", "kalender"]],
-    ["Daten und Zufall", ["daten", "zufall", "kombinatorik"]],
     ["Sachrechnen", ["sachaufgabe", "textaufgabe"]],
+    ["Muster und Strukturen", ["muster", "ornament", "zuordnung"]],
+    ["Größen und Messen", ["uhr", "geld", "groessen", "messen", "ablesen", "kalender", "bruchteile"]],
+    ["Raum und Form", ["punktfeld", "geobrett", "wuerfelbau", "wuerfelnetz", "ansichten", "wege", "koerper", "lage", "vergroessern"]],
+    ["Daten und Zufall", ["daten", "zufall", "kombinatorik"]],
   ],
   deutsch: [
+    ["Sprechen und Zuhören", []],
     ["Lesen und Schreiben lernen", ["silbenraetsel", "anlaut", "silben", "reime", "buchstabensalat"]],
-    ["Lesen", ["geheimschrift", "lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
     ["Texte schreiben", ["umschreiben", "schreibplan", "bildergeschichte", "comic"]],
     ["Rechtschreiben", ["woerterschlange", "umrisse", "rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
+    ["Lesen", ["geheimschrift", "lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
+    ["Texte und Medien", []],
     ["Sprache untersuchen", ["markieren", "wortbausteine", "wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
-    ["Sprechen und Zuhören", []],
   ],
   material: [
     ["Lernen planen", ["wochenplan", "laufzettel", "stationskarte"]],
@@ -1317,9 +1318,17 @@ const LERNBEREICHE = {
     ["Gärtnerische Natur erfahren und schützen", ["Nützlinge und naturnaher Garten", "Lebensräume im Garten: Biotope", "Das Gartenjahr, Wetter und Wasser"]],
   ],
 };
+/* Bausteine, die zusätzlich in einem anderen Fach stehen (z. B. Nachspuren aus „Gestalten“ unter Deutsch, Schreibmotorik) */
+const ZUSATZ = {
+  deutsch: [["Lesen und Schreiben lernen", { typ: "linien", vor: JSON.stringify({ modus: "nachspuren", z: 6, text: "Ich lerne schreiben." }), name: "Nachspuren", such: "nachspuren schreibmotorik schreiben lernen schrift" }]],
+};
 const lbVon = (fach, name) => !["th", "alle"].includes(lsGet("land", "alle")) ? "" : (LERNBEREICHE[fach] || []).find(l => l[1].includes(name))?.[0] || "";
 const itName = it => it.r ? it.r.name : it.d?.name || "";
 function bereicheUmbauen(out) {
+  for (const f of out) for (const [ber, r] of ZUSATZ[f.key] || []) {
+    const b = f.bereiche.find(x => x.name === ber); if (!b || !B[r.typ] || bbAus(r.typ)) continue;
+    const rec = { ...r, ic: B[r.typ].ic }; b.items.push({ k: "r:" + recKey(rec), r: rec });
+  }
   for (const f of out) {
     const regeln = ZUSAMMEN[f.key]; if (!regeln) continue;
     for (const [name, quellen, gruppen] of regeln) {
