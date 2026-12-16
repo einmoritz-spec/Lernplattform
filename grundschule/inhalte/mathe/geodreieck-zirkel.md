@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Rechte Winkel, parallele und senkrechte Linien, Kreise und Vierecke genau zeichnen.
 lehrplan: lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-18, kmk-m-rf2, kmk-m-p6
 bild: mathe/zeichnen.svg
-buch: pkcwze 1 | pkcwzg 1 | pkcwfz 1 | pkcgag 28 | pkepkze 1 | mat pkepkzuhr:1
+buch: pkcwze 1 | pkcwzg 1 | pkcwfz 1 | pkcgag 28 | pkepkze 1 | mat pkepkzuhr:1 | mrdk 272–279
 schlagworte: Geodreieck, Zirkel, Lineal, rechter Winkel, parallel, senkrecht, Radius, Durchmesser, Mittelpunkt, Kreisbogen, Vierecke, Raute, Trapez, Parallelogramm, Gitterpapier, Punkteraster
 ---
 ## Sachinfo
@@ -43,6 +43,15 @@ Mit dem Geodreieck zeichnet man gerade Linien, parallele und senkrechte Linien u
 - **Senkrechte und rechte Winkel:** die Mittellinie (senkrecht zur langen Seite) auf die Gerade legen.
 - **Parallelen:** mit den Hilfslinien parallel zur langen Seite zeichnen.
 - **Winkel messen:** Scheitelpunkt auf den Nullpunkt, einen Schenkel an die lange Seite, auf die richtige Skala achten.
+
+### Parallelen und rechte Winkel zeichnen [[mrdk 273, 275]]
+Das Geodreieck braucht man, um **rechte Winkel** zu messen und zu zeichnen, **Parallelen** zu kontrollieren und zu zeichnen, aber auch, um **Längen** zu messen.
+- **Parallele:** Zuerst wird eine Gerade gezeichnet. Dann wird das Geodreieck mit einer der **Abstandslinien** genau auf die Gerade gelegt und eine weitere Gerade gezeichnet – sie ist parallel zur ersten. Soll die Parallele einen bestimmten Abstand haben, wird die Abstandslinie mit dem entsprechenden Maß angelegt.
+- **Rechter Winkel:** Zuerst wird eine Gerade gezeichnet. Dann wird das Geodreieck mit der **Nulllinie (Mittellinie)** genau auf die Gerade gelegt und eine weitere Gerade gezeichnet. Die beiden Geraden schneiden sich im rechten Winkel; einer der rechten Winkel wird markiert.
+- Wichtig: Das Geodreieck darf beim Zeichnen **nicht verrutschen**. Parallelen können senkrecht, waagerecht oder schräg liegen – die Ausrichtung ist egal.
+
+### Umgang mit dem Zirkel [[mrdk 277]]
+Regeln (ähnlich dem Umgang mit der Schere): Nutze immer eine Unterlage, wenn du mit dem Zirkel zeichnest; die Spitze des Zirkels zeigt immer nach unten. Beim Zeichnen: **Zirkel nur oben am Griff anfassen, leicht schräg halten, locker aus dem Handgelenk drehen – nicht mit Gewalt.** Der Durchmesser verläuft immer durch den Mittelpunkt und ist immer doppelt so lang wie der Radius. Ist der Durchmesser vorgegeben, wird zuerst der Radius berechnet (Durchmesser halbieren), denn am Zirkel wird der Radius eingestellt.
 
 ### Zirkel und Kreis
 Ein Kreis besteht aus allen Punkten, die vom **Mittelpunkt M** den gleichen Abstand haben. Dieser Abstand ist der **Radius r**. Der **Durchmesser d** ist doppelt so lang wie der Radius. So geht's: Radius einstellen, Spitze fest in den Mittelpunkt setzen, Zirkel am Griff gleichmäßig drehen. Zirkelmuster (Blumen, Rosetten) sind eine kreative Anwendung. [[ohne Beleg]]
@@ -99,6 +108,13 @@ Zwei Linien sind **parallel**, wenn sie überall gleich weit voneinander entfern
 - **Geodreieck-Führerschein:** Stationen mit Aufgaben (Messen, Parallelen, rechte Winkel). [[ohne Beleg]]
 - **Plan zeichnen:** Klassenzimmer oder Schulhof maßstabsgetreu zeichnen. [[ohne Beleg]]
 - **Winkel suchen:** Im Raum rechte Winkel finden und prüfen. [[ohne Beleg]]
+
+### Aus dem Matherad [[mrdk 273–279]]
+- **Stummer Impuls:** Ein Geodreieck (bzw. ein Zirkel mit Papier auf einer Unterlage) liegt im Kreis: „Weißt du, was das ist, wie es heißt und wofür man es benutzt?“ Dazu einen Wörterkoffer anlegen.
+- **Parallele oder nicht?** Im Kreis an zwei Beispielen kontrollieren, ob es Parallelen bzw. rechte Winkel sind (ein Beispiel ja, eines nein) – dabei auf richtiges Anlegen achten.
+- **Museumsrundgang:** Die Kinder betrachten die „Kunstwerke“ der anderen (oder tauschen Hefte) und prüfen Parallelen und rechte Winkel.
+- **Kreismuster:** Erst frei Kreise verschiedener Größe zeichnen; Zwischenreflexion: „Was musst du verändern, wenn du den Kreis vergrößern bzw. verkleinern möchtest?“ Bei Mustern zuerst die Mittelpunkte finden, dann Radius messen und weiterzeichnen. Eigene Muster in einer Ausstellung zeigen, Zeichenanleitungen schreiben oder eine Musterkartei anlegen.
+- **Spurensuche:** Wo findest du Senkrechte, Parallelen oder Kreise? Warum sind es Senkrechte, Parallelen oder Kreise?
 
 ## Spiele und Methoden
 - **Zeichenrätsel:** Ein Kind beschreibt eine Figur, das andere zeichnet. [[ohne Beleg]]

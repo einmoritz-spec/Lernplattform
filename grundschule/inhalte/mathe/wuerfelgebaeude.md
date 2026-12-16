@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Gebäude nach Plan bauen, Baupläne zeichnen und Ansichten zuordnen.
 lehrplan: lsa-m12-raum, lsa-m34-raum, he-m-raum, th26-m-16, th26-m-17, th10-m-14, th10-m-15, kmk-m-rf1
 bild: mathe/wuerfelgebaeude.svg
-buch: pkcwga 1 | pkcwg1 1–2 | pkcwg2 1–3 | pkcwg3 1–4 | pkcwg4 1 | pkckbau 2–12 | pkckbes 2–10 | pkcksei 2–12 | pkcgag 17, 36–37 | pkcso6 1–4 | pkcsom 2
+buch: pkcwga 1 | pkcwg1 1–2 | pkcwg2 1–3 | pkcwg3 1–4 | pkcwg4 1 | pkckbau 2–12 | pkckbes 2–10 | pkcksei 2–12 | pkcgag 17, 36–37 | pkcso6 1–4 | pkcsom 2 | mrdk 235–237
 schlagworte: Bauplan, Würfelgebäude, Bauregeln, Grundriss, Seitenansicht, Schrägbild, Draufsicht, Kopfgeometrie, Raumvorstellung, SOMA-Würfel, Würfelvierling, Architekt, Baumeister
 ---
 ## Sachinfo
@@ -47,8 +47,10 @@ Ein Bauplan beschreibt ein Würfelgebäude, das nach den Bauregeln gebaut ist, *
 ### Würfelgebäude mit 4 Würfeln [[pkckbau 6]] [[mat pkcw15:1]]
 Mit 4 Würfeln lassen sich in der Raumlage **15** verschiedene Würfelgebäude bauen: auf 1 Feld (1), auf 2 Feldern (2), auf 3 Feldern (5) und auf 4 Feldern (7). Eine Strategie von Kindern: „Ich habe erst ein Würfelgebäude auf einem Feld der Bauunterlage gebaut, dann auf zwei Feldern, dann auf drei Feldern und dann auf vier Feldern.“ Der Lösungsweg, die Anzahl der bebauten Felder schrittweise zu erhöhen, kann auch auf größere Würfelanzahlen übertragen werden.
 
-### Was heißt „verschieden“?
-Bei den 15 Gebäuden zählen Gebäude als gleich, wenn man sie auf der Bauunterlage nur dreht; Spiegelbilder (z. B. ein „L“ und ein umgekehrtes „L“ aus vier Würfeln) zählen als verschieden. Darf man Gebäude auch kippen oder umdrehen, werden es weniger. Deshalb vorher gemeinsam klären, was „gleich“ und „verschieden“ bedeuten soll. [[ohne Beleg]]
+### Was heißt „verschieden“? [[mrdk 236]]
+Auch das Matherad nennt für Gebäude aus 4 Würfeln **15 Lösungen**. In der Reflexion fällt auf: Manche Gebäude sind identisch – das Gebäude wurde nur gedreht oder der Bauplan wurde aus einer anderen Sicht geschrieben. Die gefundenen Gebäude werden geordnet und doppelte identifiziert; die Kinder begründen, dass es keine weiteren Möglichkeiten gibt.
+
+Bei den 15 Gebäuden zählen Gebäude als gleich, wenn man sie auf der Bauunterlage nur dreht; Spiegelbilder (z. B. ein „L“ und ein umgekehrtes „L“ aus vier Würfeln) zählen als verschieden – sonst sind es 12. Darf man Gebäude auch kippen oder umdrehen, werden es noch weniger. Deshalb vorher gemeinsam klären, was „gleich“ und „verschieden“ bedeuten soll. [[ohne Beleg]]
 
 ### Der SOMA-Würfel
 Es gehören **27 Würfel** zu einem SOMA-Würfel. Die Anzahl 27 setzt sich aus einem von den zwei möglichen **Würfeldrillingen** und **6 Würfelvierlingen** (alle möglichen Vierlinge mit Ausnahme der „Viererstange“ und des „Viererquadrats“) zusammen. Die Arbeit mit dem SOMA-Würfel gehört in den Bereich der kombinatorischen Geometrie. [[pkcso6 1]] Der SOMA-Würfel wurde 1936 von dem dänischen Mathematiker Piet Hein erfunden. Wenn zwei, drei und vier Würfel so miteinander verbunden werden, dass sich immer zwei Flächen berühren, entstehen mit zwei Würfeln ein Würfelzwilling, mit drei Würfeln zwei Würfeldrillinge, mit vier Würfeln acht Würfelvierlinge. Die sieben Teile lassen sich, Symmetrien ausgenommen, auf 240 Weisen zu einem 3 × 3 × 3-Würfel zusammensetzen. [[pkcsom 2]]
@@ -105,6 +107,11 @@ Baue **Fläche an Fläche** und **Kante an Kante**. Alle Würfel müssen sich be
 ### Weitere Ideen
 - **Würfelstadt:** Gemeinsam eine Stadt bauen, Pläne zeichnen. [[ohne Beleg]]
 - **Mindestens – höchstens:** Zu einer Ansicht das kleinste und das größte passende Gebäude bauen. [[ohne Beleg]]
+
+### Aus dem Matherad [[mrdk 235–236]]
+- **Bauregeln wiederholen (Klasse 3):** Frei mit 10 Würfeln auf dem Grundstück bauen; dann die Bauregeln gemeinsam im Wörterkoffer notieren: 1. Wir bauen Kante auf Kante und Fläche auf Fläche. 2. Wir bauen von unten nach oben. (Keine schwebenden Würfel!) 3. Wir bauen auf dem Grundstück.
+- **Rücken an Rücken:** Die Partner setzen sich Rücken an Rücken oder gegenüber mit Sichtschutz. Einer baut aus 6 Würfeln ein Gebäude und beschreibt es, der andere baut nach; danach wird getauscht. Gemeinsam besprechen, welche Beschreibungen hilfreich waren (Formulierungen wie „in der ersten Reihe“, „daneben“, „darauf“, Fachwortschatz, eine Beschreibung ähnlich einem Bauplan).
+- **Alle Gebäude aus 4 Würfeln:** Vermutungen äußern, dann Gebäude geschickt finden (zur Differenzierung mit Steckwürfeln). Reflexion: „Wie hast du weitere Gebäude gefunden?“ (einzelne oder mehrere Würfel umstecken, das Gebäude kippen) – „Sind das alle?“ Die Lösungen im Lerntempoduett besprechen.
 
 ## Spiele und Methoden
 - **PotzKlotz:** „Kannst du das eine Gebäude zum nächsten Gebäude umbauen? Wie muss man die Würfel umordnen, wenn möglichst wenig Würfel bewegt werden sollen?“ [[pkckbau 5]]

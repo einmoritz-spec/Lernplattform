@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Symmetrische Figuren erkennen, Spiegelachsen finden und spiegeln.
 lehrplan: lsa-m12-abb, lsa-m34-abb, he-m-raum, th26-m-18, th10-m-17, kmk-m-rf3
 bild: mathe/symmetrie.svg
-buch: pkcwsy 1 | pkcwfs 1 | pkcwsp 1 | pkcfsb 1–2 | pkcfsu 1–8 | pkcsy1 1–3 | pkcsy2 1–7 | rsg 44–46 | mat rsg:1, rsg:2, rsg:3
+buch: pkcwsy 1 | pkcwfs 1 | pkcwsp 1 | pkcfsb 1–2 | pkcfsu 1–8 | pkcsy1 1–3 | pkcsy2 1–7 | rsg 44–46 | mat rsg:1, rsg:2, rsg:3 | mrdk 238–240
 schlagworte: Achsensymmetrie, Spiegelachse, Symmetrieachse, spiegeln, Klecksbild, Faltschnitt, Faltkante, Spiegel, deckungsgleich, Drehsymmetrie, Punktspiegelung, Kongruenz
 ---
 ## Sachinfo
@@ -23,6 +23,9 @@ Der Begriff **Faltschnitt** bezeichnet eine Figur, die durch das Falten eines Bl
 Beim Vergleich der selbst hergestellten Faltschnitte sind die Tatsachen, dass jede Figur eine Faltkante besitzt und aus zwei Hälften bzw. Teilfiguren besteht, für jeden Schüler leicht ersichtlich. Des Weiteren kann die **Abstandstreue** gegenüberliegender Kanten zur Symmetrieachse, die **Längentreue** gegenüberliegender Kanten sowie die **Flächentreue** der beiden Teilfiguren von den Schülern erkannt und mit Hilfe der Herstellungsweise der Faltschnitte anschaulich begründet werden (schließlich liegen die beiden Teilfiguren beim Ausschneiden direkt übereinander). Auch die Entdeckung, dass die beiden Teilfiguren **spiegelverkehrt** sind, wäre auf Grund von Vorerfahrungen der Schüler zum Spiegeln denkbar. [[pkcfsb 1]]
 
 Ausgehend von diesen Entdeckungen werden die Begriffe **„Spiegelachse“** und **„Symmetrieachse“** sowie **„achsensymmetrisch“** eingeführt. Dazu bietet es sich an, die Symmetrieachse bei einer Faltfigur zu markieren und den Spiegel anschließend auf diese Achse zu stellen, damit die Kinder die so entstandene vollständige Figur sehen können. [[pkcfsu 4]]
+
+### Faltschnitte im Kopf [[mrdk 239]]
+Bei der Herstellung eines Faltschnitts entsteht nacheinander: 1. ein gefaltetes Blatt mit einem gezeichneten Motiv, 2. das ausgeschnittene Motiv, 3. das auseinandergefaltete Motiv. Für **kopfgeometrische Übungen** wird ein Faltschnitt rein gedanklich hergestellt. Dabei muss deutlich werden, dass **die Faltlinie die Symmetrieachse ist**; die Symmetrieachse (in verschiedenen Lagen: horizontal, vertikal, diagonal) kann rot eingezeichnet werden.
 
 ### Drehsymmetrie und Punktspiegelung
 Bei drehsymmetrischen Figuren ist der kleinstmögliche Drehwinkel ein ganzzahliger Teil des Vollwinkels: 360° : n mit einer natürlichen Zahl n ≥ 2 (typischer Fall: Rad mit n Speichen). Beispiel: Bei „fünfzähliger“ Drehsymmetrie beträgt der Winkel 72°. Ein Sonderfall ist die Drehung um 180°, genannt **Punktspiegelung**. In diesem Fall bilden die Punkte P, Z, P′ einen gestreckten Winkel, deshalb ist Z immer der Mittelpunkt der Strecke PP′. Z wird dann auch Spiegelpunkt oder Spiegelzentrum genannt. [[pkcsy2 2]]
@@ -96,6 +99,10 @@ Die Faltlinie heißt **Spiegelachse** oder **Symmetrieachse**. Halte einen Spieg
 
 ### Aus „Rechnen mit Rico Schnabel“ (Mildenberger) [[rsg 44–46]]
 - **Klecksbilder und Faltschnitte (Klasse 1):** Figuren mit der passenden Schneidevorlage verbinden; Tiere symmetrisch ergänzen (passende Hälfte ankreuzen) und Figuren mit Legeplättchen spiegelgleich nachlegen und anmalen. [[mat rsg:1]] [[mat rsg:2]] [[mat rsg:3]]
+
+### Aus dem Matherad [[mrdk 239–240]]
+- **Welches Faltblatt gehört zum Faltschnitt?** Zu drei oder mehr Motiven liegen die Herstellungsstufen ungeordnet bereit (oder nur gefaltetes Blatt und aufgefaltetes Motiv); die Kinder ordnen zu und begründen mit dem Wörterkoffer (Symmetrieachse, achsensymmetrische Figur, deckungsgleich, die Hälfte, falten). Alternativ stellen alle selbst Faltschnitte her (Herz, Blume, Haus, Schmetterling); Faltblätter und Faltschnitte werden gemischt und wieder zugeordnet.
+- **Ist die Figur symmetrisch?** Ein Kind zeichnet eine Figur oder ein Muster, ein anderes zeichnet die Symmetrieachse rot ein und begründet mit Satzanfängen: „Die Figur ist achsensymmetrisch, weil …“ / „Die Figur ist nicht achsensymmetrisch, weil …“. Alternativ gibt ein Kind ein halbes Muster mit Achse vor, das andere ergänzt es achsensymmetrisch.
 
 ## Spiele und Methoden
 - **Plakat als Wissensspeicher:** Zum Abschluss die Eigenschaften achsensymmetrischer Figuren auf dem Plakat mit den Kinderfiguren festhalten und Tipps formulieren, woran man erkennt, welche Figur achsensymmetrisch ist. [[pkcfsu 7–8]]

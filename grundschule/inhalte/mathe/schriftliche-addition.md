@@ -5,7 +5,7 @@ klassen: 3
 kurz: Untereinander addieren mit Übertrag – aus dem stellenweisen Rechnen herleiten, verstehen und produktiv üben.
 lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6, kmk-m-zo2
 bild: mathe/schriftlich-plus.svg
-buch: pkbsr 2–3 | pkbsasm 2–4, 7 | pkbbi2 1–2 | pkbpadd 1–9 | pkbzks 1–2 | pkbzkp 3–11 | pkbmsk7a 135–138
+buch: pkbsr 2–3 | pkbsasm 2–4, 7 | pkbbi2 1–2 | pkbpadd 1–9 | pkbzks 1–2 | pkbzkp 3–11 | pkbmsk7a 135–138 | mrdk 16
 werkzeug: rechnen:schriftlich-plus
 schlagworte: schriftlich addieren, Übertrag, stellengerecht, Bündeln, Stellenweise, Ziffernkarten, Summand, Summe
 ---
@@ -24,6 +24,12 @@ Ist das Teilergebnis zweistellig (z. B. 13 Zehner in der Zehnerspalte), wird nur
 
 ### Sprechweise [[pkbmsk7a 135]]
 Die Rechnung wird zu Beginn durch eine ausführliche Sprechweise begleitet, die mit der Zeit verkürzt werden kann: „4 (Einer) plus 2 (Einer) gleich 6 (Einer), ich schreibe 6 (Einer).“ Überschreitet die Summe der Ziffern in einer Spalte den Wert 9, so wird in der linken Spalte daneben der Übertrag notiert: „5 (Zehner) plus 7 (Zehner) gleich 12 (Zehner)“. Langversion: „Ich schreibe 12 (Zehner)“. Kurzversion: „Ich schreibe 2 (Zehner) und übertrage 1 (Hunderter)“.
+
+### Beispiel mit Stellenwert-Sprechweise [[mrdk 16]]
+Im Matherad wird das **Normalverfahren** genutzt: stellenweise beginnend mit den Einern von oben nach unten addieren; Überträge werden in einer Extrareihe unter dem zweiten Summanden notiert. Beispiel 548 + 234:
+- 8 E plus 4 E gleich 12 Einer (bzw. 1 Z und 2 Einer), schreibe 2, übertrage 1.
+- 4 Z plus 3 Z plus 1 Z gleich 8 Z, schreibe 8 Zehner.
+- 5 H plus 2 H gleich 7 H, schreibe 7.
 
 ### Vom stellenweisen Rechnen zum Verfahren [[pkbbi2 2]]
 Die schriftliche Addition knüpft an die halbschriftliche Strategie „**Stellenweise**“ an. Bei dieser werden die Stellenwerte ebenfalls separat miteinander verrechnet. Allerdings werden die Teilaufgaben und -ergebnisse jeweils als Zahlganzheit notiert. Beispielsweise wird bei den Zehnern im schriftlichen Verfahren 6 + 7 = 13 gerechnet. Die entsprechende Teilrechnung beim halbschriftlichen Verfahren ist 60 + 70 = 130. An dieser Stelle wird deutlich, warum beim schriftlichen Verfahren nur die 3 notiert wird: Das Ergebnis von 60 plus 70 besteht nämlich aus 3 Zehnern (30) und einem Hunderter (100). [[pkbsasm 4]]

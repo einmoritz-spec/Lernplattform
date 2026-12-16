@@ -5,7 +5,7 @@ klassen: 3
 kurz: Untereinander subtrahieren – Entbündeln, Auffüllen oder Erweitern; Verfahren aus dem halbschriftlichen Rechnen herleiten.
 lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6, kmk-m-zo2
 bild: mathe/schriftlich-minus.svg
-buch: pkbsr 2, 4 | pkbsasm 2, 5–7 | pkbbi2 1–6 | pkbpsub 1–16 | pkbeentb 1–2 | pkbeauff 1–2 | pkbmsk7b 144–152
+buch: pkbsr 2, 4 | pkbsasm 2, 5–7 | pkbbi2 1–6 | pkbpsub 1–16 | pkbeentb 1–2 | pkbeauff 1–2 | pkbmsk7b 144–152 | mrdk 16–17
 werkzeug: rechnen:schriftlich-minus
 schlagworte: schriftlich subtrahieren, Entbündeln, Auffüllen, Erweitern, Abziehen, Ergänzen, Minussprechweise, Plussprechweise, Wechsel-Trick, Übertrag, Minuend, Subtrahend
 ---
@@ -52,6 +52,11 @@ Der Erweiterungstechnik liegt das Gesetz der **Konstanz der Differenz** zugrunde
 Entbündeln, Minussprechweise (935 – 364): „... 3 (Zehner) minus 6 (Zehner) geht nicht. Ich entbündele einen Hunderter, das sind 10 Zehner. Damit bleibt der Minuend / die obere Zahl insgesamt unverändert. 13 (Zehner) minus 6 (Zehner) gleich 7 (Zehner). 8 (Hunderter) minus 3 (Hunderter) gleich 5 (Hunderter).“ [[pkbmsk7b 144]]
 
 Erweitern, Plussprechweise: „... 6 (Zehner) bis 3 (Zehner) geht nicht. Ich erweitere den Minuenden / die obere Zahl mit 10 (Zehnern) und den Subtrahenden / die untere Zahl mit 1 (Hunderter). Damit bleibt die Differenz insgesamt unverändert. 6 (Zehner) plus 7 (Zehner) gleich 13 (Zehner). 4 (Hunderter) plus 5 (Hunderter) gleich 9 (Hunderter).“ [[pkbmsk7b 145]]
+
+### Beide Verfahren an einem Beispiel [[mrdk 16–17]]
+Aufgabe 761 − 283:
+- **Abziehverfahren (Entbündeln):** Erst die Einer: 1 – 3 geht nicht, 1 Z in 10 E wechseln. Es bleiben 5 Z. 11 – 3 = 8. Dann die Zehner: 5 – 8 geht nicht, 1 H in 10 Z wechseln. Es bleiben 6 H. 15 – 8 = 7. Dann die Hunderter: 6 – 2 = 4.
+- **Auffüllverfahren:** Erst die Einer: 3 + __ = 1 geht nicht, also über 10 bis 11. Ich übertrage 1. 3 E + 8 = 11 E. Schreibe 8. Dann die Zehner: 9 + __ = 6 geht nicht, also über 10 bis 16. Ich übertrage 1. 9 Z + 7 Z = 16 Z. Schreibe 7. Dann die Hunderter: 3 H + 4 H = 7 H. Schreibe 4.
 
 ### Halbschriftlich und schriftlich vergleichen [[pkbsasm 6]] [[pkbbi2 6]]
 Die schriftliche Subtraktion knüpft an die halbschriftliche Strategie „**Stellenweise**“ an. Da bei der schriftlichen Subtraktion mit dem Entbündelungsverfahren jedoch keine „negativen“ Teilergebnisse entstehen, kann das Vorgehen nur einer angepassten halbschriftlichen Rechnung gegenübergestellt werden. Bei 328 – 175 sind die entsprechenden Teilrechnungen beim halbschriftlichen Verfahren 120 – 70 = 50 und 200 – 100 = 100. [[pkbsr 4]]

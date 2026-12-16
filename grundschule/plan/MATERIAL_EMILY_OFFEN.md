@@ -15,7 +15,7 @@
 - S. 242: Parkettierung aus „deckungsgleichen Figuren“ widerspricht dem folgenden Satz (Parkette aus mehreren Formen).
 - Inhaltsverzeichnis: Seitenzahlen passen nicht (Kap. 5 S. 25, aber 5.1 S. 23; Geodreieck S. 265 vs. gedruckt S. 272).
 - Platzhalter im Druck: „KV XX“, „(→ XX Aufkleber)“ (u. a. S. 23, 41); Zahlendetektiv einmal KV 11 (S. 25), einmal KV XX (S. 41), einmal KV 6 (S. 144).
-- Rechtschreibung: „das nicht alle Kinder“ (S. 12, → dass), „das Kind, dass die Sprechblase“ (S. 19, → das), „des Riesens“ (S. 34, 132, → des Riesen), „wir auch hier“ (S. 59, → wird), „Es wichtig“ (S. 273, 275), „ob es sich rechte Winkel handelt“, „zu ersten“, „Gerade zeichnet“.
+- Rechtschreibung: „das nicht alle Kinder“ (S. 12, → dass), „das Kind, dass die Sprechblase“ (S. 19, → das), „des Riesens“ (S. 34, 132, → des Riesen), „wir auch hier“ (S. 59, → wird), „Es wichtig“ (S. 273, 275), „ob es sich rechte Winkel handelt“, „zu ersten“, „Gerade zeichnet“, S. 16 „gleich 12 Einer gleich (bzw. …)“ (doppeltes „gleich“), S. 16 „Nahe beim Hundertertausender“ (→ Hunderttausender), S. 242 „werden … werden gemeinsam betrachtet“. Im Portal berichtigt übernommen.
 - Hinweis (kein Fehler): S. 235 „15 Lösungen“ für Gebäude aus 4 Würfeln stimmt nur, wenn spiegelbildliche Gebäude als verschieden zählen (sonst 12).
 
 **Mia-Hefte (Emrich)**

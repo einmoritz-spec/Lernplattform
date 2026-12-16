@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Stellenweise, Schrittweise, Hilfsaufgabe, Vereinfachen, Ergänzen – Rechenwege notieren und flexibel wählen.
 lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-5, kmk-m-zo2
 bild: mathe/rechenstrich.svg
-buch: pkbhr 2–12 | pkbhsadd 1–7 | pkbhssub 1–2 | pkbhsmul 1–2 | pkbhsdiv 1–2 | pkbhsplanadd 1–4 | pkbhsplansub 1–4
+buch: pkbhr 2–12 | pkbhsadd 1–7 | pkbhssub 1–2 | pkbhsmul 1–2 | pkbhsdiv 1–2 | pkbhsplanadd 1–4 | pkbhsplansub 1–4 | mrdk 16
 werkzeug: rechnen:halbschriftlich, rechnen:plusminus1000
 schlagworte: Rechenwege, Stellenweise, Schrittweise, Hilfsaufgabe, Vereinfachen, Ergänzen, Rechenstrich, Malkreuz, Konstanzgesetze, flexibles Rechnen
 ---
@@ -46,6 +46,9 @@ Wie bei der Hilfsaufgabe wird auch beim Vereinfachen die Aufgabe so abgewandelt,
 
 ### Ergänzen [[pkbhssub 1]]
 Bei der Subtraktion kommt das **Ergänzen** als eigene Strategie hinzu: Wenn Minuend und Subtrahend nah beieinander liegen, ist es einfacher, additiv zu rechnen.
+
+### Rechentricks: anbieten, nicht vorsetzen [[mrdk 16]]
+Im Matherad werden folgende Rechentricks thematisiert: **Zwerg- und Riesenaufgaben**, **9er-, 90er-Trick**, **900er-, 9 000er-Trick**, **Nahe beim Hunderter**, **Nahe beim Tausender, Nahe beim Hunderttausender**. Rechentricks werden dabei nicht als Vereinfachung ohne „Verstand“ verstanden (im Sinne von: „Häng einfach die Null dran“), vielmehr dienen sie zum **Durchschauen mathematischer Beziehungen, Muster und Strukturen** und werden als **Strategie** verstanden. Die Rechentricks sollen den Kindern **angeboten, aber nicht vorgesetzt** werden: Es geht immer erst darum, die individuellen Rechenwege der Kinder zu thematisieren und diese dann in Beziehung zu anderen Rechenmöglichkeiten zu setzen. Hat ein Kind bereits einen eigenen Weg entwickelt, mit dem es (nicht zählend) zum Ergebnis kommt, soll keinesfalls darauf beharrt werden, dass ein bestimmter Rechentrick verwendet werden muss.
 
 ### Material und Darstellung [[pkbhr 3]]
 Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strategien stets anschaulich mithilfe von passendem Material erarbeitet werden (Würfelmaterial, Rechenstrich, Punktefeld, Punktestreifen). Außerdem sollten auch die Vorzüge bzw. Nachteile der jeweiligen Strategie aktiv thematisiert werden, um den sinnvollen Einsatz in Abhängigkeit von den Merkmalen einzelner Aufgaben zu fördern. Im Falle von Verständnisschwierigkeiten bietet es sich an, die Förderung zunächst im kleineren Zahlraum anzusetzen. [[pkbhr 2]]

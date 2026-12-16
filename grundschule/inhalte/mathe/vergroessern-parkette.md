@@ -5,7 +5,7 @@ klassen: 4
 kurz: Figuren maßstäblich verändern, Muster aus Figuren legen und fortsetzen.
 lehrplan: lsa-m34-abb, he-m-raum, he-m-muster, th26-m-18, th10-m-17, kmk-m-rf3
 bild: mathe/parkett.svg
-buch: pkcwmu 1 | pkcsy1 2–3 | pkcsy2 1–3, 8–9
+buch: pkcwmu 1 | pkcsy1 2–3 | pkcsy2 1–3, 8–9 | mrdk 241–242
 schlagworte: vergrößern, verkleinern, Maßstab, Parkett, Parkettierung, Bandornament, Fries, Motiv, Muster, Verschiebung, Spiegelung, Schubspiegelung, Escher, Pentomino
 ---
 ## Sachinfo
@@ -32,6 +32,9 @@ Auch Kombinationen dieser Symmetrien können vorkommen. Es gibt aber nur **siebe
 
 ### Parkette [[pkcsy2 1]] [[pkcsy1 2–3]]
 Parkette und Bandornamente sind praktisch unbegrenzt (im Sinne von beliebig fortsetzbar), sie lassen auch **Verschiebungen** als Deckabbildungen zu. Symmetrie im Sinne von **Regelmäßigkeiten durch Wiederholung** lässt sich in Ornamenten und Parkettierungen erkennen. Im Mathematikunterricht können Symmetrien als **kreatives Mittel** (z. B. Erfinden von Mustern in Parkettierungen und Ornamenten) thematisiert werden.
+
+### Parkettieren [[mrdk 241–242]]
+„Parkettieren heißt, eine Fläche ohne Lücken mit Formen zu bedecken oder füllen.“ Die Figuren dürfen sich **nicht überlappen**, und es dürfen **keine Lücken** zwischen ihnen entstehen. Es gibt Parkettierungen mit einer oder mehreren geometrischen Formen wie Rechtecken, Quadraten und Sechsecken, aber es können auch andere Formen verwendet werden. Der niederländische Künstler **M. C. Escher** (1898–1972) malte Tiere so, dass sie genau ineinanderpassen: Das Tier wird zum **Parkettstein**, mit dem man eine Fläche nach allen Seiten unbegrenzt ohne Lücken füllen kann. Dazu benutzte er die sogenannte **Knabbertechnik**.
 
 ### Welche Figuren pflastern lückenlos?
 Ein **Parkett** bedeckt eine Fläche lückenlos und ohne Überlappung mit Figuren. Mit Quadraten, Rechtecken, gleichseitigen Dreiecken und regelmäßigen Sechsecken geht das, ebenso mit jedem beliebigen Dreieck und jedem Viereck; mit regelmäßigen Fünfecken nicht. Die Winkel, die an einem Punkt zusammenstoßen, müssen zusammen 360° ergeben. M. C. Escher hat Parkette mit Tieren gestaltet; Kinder können eigene Parkettfiguren erfinden, indem sie an einer Seite eines Quadrats etwas wegschneiden und es an der gegenüberliegenden Seite wieder ansetzen. [[ohne Beleg]]
@@ -78,6 +81,11 @@ Ein **Parkett** ist wie ein Fliesenboden: Keine Lücke, nichts liegt übereinand
 - **Vergrößern mit Gitter:** Ein Bild auf ein größeres Gitter übertragen. [[ohne Beleg]]
 - **Maßstab erleben:** Zimmer im Maßstab 1 : 20 zeichnen oder Modelle bauen. [[ohne Beleg]]
 - **Karten lesen:** Maßstab von Karten untersuchen und Entfernungen bestimmen. [[ohne Beleg]]
+
+### Aus dem Matherad [[mrdk 241–242]]
+- **Parkette legen und zeichnen:** Ein Parkett aus einem Viereck bzw. einem Dreieck durch Verschieben, Spiegeln oder Drehen legen oder zeichnen; angefangene Parkettierungen abzeichnen und fortsetzen; ein Parkett aus zwei verschiedenen Formen und Farben erfinden.
+- **Schmetterlinge wie Escher:** Jedes Kind schneidet einen Schmetterling (Kopiervorlage auf farbigem Papier) aus; im Kreis oder am Gruppentisch wird daraus ein Parkett – um jeden Schmetterling liegen andersfarbige. Danach mit Eschers Bild „Schmetterlinge“ vergleichen, den Infotext lesen und die Knabbertechnik erforschen (Dreieck, Quadrat, Sechseck und fertige Parkettsteine liegen bereit; die Schritte auf einem Plakat festhalten).
+- **Parkettjagd:** In der Schule (innen und außen) eine Parkettierung suchen und skizzieren. Reflexion: Wo hast du sie gefunden? Welche Formen wurden benutzt?
 
 ## Spiele und Methoden
 - **Parkett-Puzzle:** Formen so legen, dass keine Lücken entstehen. [[ohne Beleg]]
