@@ -376,9 +376,9 @@ function auswahlPop(knopf, html, waehle, oben) {
 function neueWochePop(knopf, n) {
   const b = B();
   auswahlPop(knopf, `<span class="pv-lbl">${esc(AB.planWoche.zielText(b, n))} ist noch leer</span>
-    <button data-w="alles"><b>Aufgaben übernehmen</b><small>wie diese Woche</small></button>
     <button data-w="faecher"><b>Nur die Fächer</b><small>Aufgaben neu eintragen</small></button>
-    <button data-w="leer"><b>Leer beginnen</b></button>`, w => {
+    <button data-w="leer"><b>Leer beginnen</b></button>
+    <button data-w="alles"><b>Alles übernehmen</b><small>wie diese Woche</small></button>`, w => {
     W.ctx.merken(); AB.planWoche.wechsel(b, n);
     if (w === "faecher") b.zeilen = AB.pipeText(rows(b).map(t => t.map((v, i) => i === 0 ? v : i === pwI(b) ? "P" : "")));
     if (w === "leer") b.zeilen = "";
