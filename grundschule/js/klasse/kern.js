@@ -238,6 +238,8 @@
       return `<svg viewBox="-2 -2 ${n + 4} ${n + 4}" shape-rendering="crispEdges"><rect x="-2" y="-2" width="${n + 4}" height="${n + 4}" fill="#fff"/><path d="${d}" fill="#111"/></svg>`;
     } catch { return ""; }
   }
+  /* online die eigene Adresse; in der Windows-App (app://) die Website, sonst wäre der QR-Code am Handy nutzlos */
+  const tafelBasis = () => /^https?:$/.test(location.protocol) ? location.origin + location.pathname : "https://einmoritz-spec.github.io/Lernplattform/grundschule/";
   function teilen() {
     const k = klasse(), kannSenden = !!navigator.share;
     let art = k ? "einr" : "tool", nur = true, url = "", lauf = 0;
@@ -266,7 +268,7 @@
       if (art === "klasse" && pw.length < 6) { bereit(false); return; } // ohne Passwort gibt es keinen Link mit Namen
       bereit(false);
       const daten = art === "tool" || !k ? "" : "?k=" + (art === "klasse" ? await verschluesseln(paketVon(k, art), pw) : await packen(paketVon(k, art)));
-      const u = location.origin + location.pathname + (nur ? "?tafel" : "") + "#/klasse/" + (aktivW || "timer") + daten;
+      const u = tafelBasis() + (nur ? "?tafel" : "") + "#/klasse/" + (aktivW || "timer") + daten;
       await qrLib(); if (meins !== lauf) return;
       url = u; $$("[data-kopieren], [data-senden]", o).forEach(b => b.disabled = false);
       $(".kw-te-qr", o).innerHTML = typeof qrcode === "function" ? qrSvg(u) : "";
