@@ -54,8 +54,11 @@ body.klt-offen{overflow:hidden}
 .klt-fit h1{margin:0 0 .45em;font:800 1.25em/1.1 Nunito,sans-serif;letter-spacing:-.01em}
 .klt-regeln{margin:0;padding:0;list-style:none;font-family:Andika,Nunito,sans-serif;max-width:24em}
 .klt-regeln li+li{margin-top:.25em}
-.klt-regeln li{position:relative;padding:.18em 0 .18em 1.25em}
-.klt-regeln li::before{content:"";position:absolute;left:.1em;top:.52em;width:.55em;height:.55em;border-radius:.16em;background:var(--w)}
+.klt-regeln li{position:relative;padding:.18em 0 .18em 1.9em}
+.klt-regeln li::before{content:"";position:absolute;left:.45em;top:.52em;width:.55em;height:.55em;border-radius:.16em;background:var(--w)}
+.klt-regeln li.bild::before{display:none}
+.klt-regeln li i{position:absolute;left:0;top:.1em;width:1.45em;height:1.45em}
+.klt-regeln li i svg{width:100%;height:100%}
 .klt-regeln b{font-weight:700;color:var(--w)}
 .klt-schritt{display:flex;align-items:center;gap:.7em;font-family:Andika,Nunito,sans-serif;max-width:18em}
 .klt-schritt b{flex:none;width:1.7em;height:1.7em;border-radius:50%;display:grid;place-items:center;background:var(--w);color:#fff;font:800 .9em Nunito,sans-serif}
@@ -121,9 +124,10 @@ body.klt-offen{overflow:hidden}
 .klt-abc-bild{flex:none}.klt-abc-bild svg{display:block;width:min(38vh,23vw);height:min(38vh,23vw)}
 .klt-abc-text{flex:1;min-width:0;max-width:32vw;height:min(46vh,100%);display:flex;align-items:center;overflow:hidden}
 .klt-abc-text .klt-fit{font-family:Andika,Nunito,sans-serif;line-height:1.25}
-.klt-abc-alle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1vh 2.4vw;width:100%;max-height:100%}
-.klt-abc-alle div{display:flex;align-items:center;gap:.6em;font:400 clamp(13px,1.35vw,24px)/1.2 Andika,Nunito,sans-serif}
-.klt-abc-alle i{flex:none;width:2.6em;height:2.6em}.klt-abc-alle i svg{width:100%;height:100%}
+.klt-abc-alle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6vh 2vw;width:100%;max-height:100%}
+.klt-abc-alle div{display:flex;align-items:center;gap:.5em;min-width:0;font:400 clamp(12px,min(1.32vw,2.4vh),24px)/1.2 Andika,Nunito,sans-serif}
+.klt-abc-alle span{min-width:0}
+.klt-abc-alle i{flex:none;width:3.3em;height:3.3em}.klt-abc-alle i svg{width:100%;height:100%}
 .klt-abc-alle b{flex:none;width:1.9em;height:1.9em;border-radius:.45em;display:grid;place-items:center;background:var(--c);color:#fff;font-weight:700;font-size:1.25em}
 
 /* Pferderennen: Bildkarten mit Figur */
@@ -201,7 +205,7 @@ body.klt-offen{overflow:hidden}
   .klt-abc-gross{flex-direction:column;gap:3vh}.klt-abc-gross>b{width:min(30vh,60vw);font-size:min(22vh,44vw)}.klt-abc-text{max-width:92vw;height:auto;flex:none}
   .klt-abc-alle{grid-template-columns:repeat(2,minmax(0,1fr))}
   .klt-pf-alle{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .klt-ky-feld{--z:min(21vw,20vh)}.klt-abc-bild svg{width:min(24vh,50vw);height:min(24vh,50vw)}.klt-sg{flex-direction:column;text-align:center}.klt-sg div{align-items:center}
+  .klt-ky-feld{--z:min(21vw,20vh)}.klt-abc-bild svg{width:min(24vh,50vw);height:min(24vh,50vw)}.klt-ksa div{flex-direction:column;white-space:normal}.klt-ksa div>i{transform:rotate(90deg)}.klt-ksa span{flex-direction:row;gap:.5em;min-width:9em}.klt-sg{flex-direction:column;text-align:center}.klt-sg div{align-items:center}
   .klt-wort input{width:130px}
 }
 @media (prefers-reduced-motion:reduce){.klt *,.klt{animation:none!important;transition:none!important}}

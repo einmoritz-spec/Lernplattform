@@ -260,7 +260,7 @@ tafel: abc
 - **K** Kopf langsam von Schulter zu Schulter rollen
 - **L** 5-mal auf einem Bein hüpfen (links und rechts)
 - **M** Ohren massieren
-- **N** 10 Schwimmbewegungen in der Luft
+- **N** 10-mal in der Luft schwimmen
 - **O** durch die Beine schauen
 - **P** Mund aufreißen wie ein Krokodil
 - **Q** stampfen wie ein Elefant
