@@ -219,15 +219,15 @@ def test_fuer_wen_und_kopie_fuer_andere_gruppe(pg):
     pg.evaluate("ABSpeicher.aktuell().name = 'Wochenplan'")
     planer(pg)
     pg.locator("#pvFuer").click(); pg.locator('.pv-fuerpop input[data-fu="kl"]').type("3a"); pg.keyboard.press("Escape")
-    assert pg.evaluate("ABSpeicher.aktuell().bs[0].fuerKl") == "3a"
+    assert pg.evaluate("ABSpeicher.aktuell().s.fuerKl") == "3a"
     pg.locator("#pvFuer").click(); pg.locator('[data-fu-w="neu"]').click(); pg.wait_for_timeout(200)
     pg.locator('[data-fu="zus"]').type("leicht"); pg.locator('[data-fu="auf"]').uncheck()
     pg.locator('[data-fu-w="kopie"]').click(); pg.wait_for_timeout(2500)
-    d = pg.evaluate("(() => { const d = ABSpeicher.aktuell(); return { name: d.name, g: AB.planGruppe(d.bs[0]).text, z: AB.pipeZeilen(d.bs[0].zeilen, 6).map(t => t.slice(0, 4)) }; })()")
+    d = pg.evaluate("(() => { const d = ABSpeicher.aktuell(); return { name: d.name, g: AB.planGruppeDoc(d).text, z: AB.pipeZeilen(d.bs[0].zeilen, 6).map(t => t.slice(0, 4)) }; })()")
     assert d["name"] == "Wochenplan – 3a (differenziert · leicht)" and d["g"] == "3a (differenziert · leicht)"
     assert [t[0] for t in d["z"]] == ["Mathematik", "Deutsch", "Sachunterricht"] and not any(t[1] for t in d["z"])
     assert pg.locator(".pv").count() == 1                                  # die Kopie ist gleich im Planer offen
-    assert pg.evaluate("ABSpeicher.liste().find(x => x.name === 'Wochenplan').bs[0].fuerKl") == "3a"
+    assert pg.evaluate("ABSpeicher.liste().find(x => x.name === 'Wochenplan').s.fuerKl") == "3a"
 
 
 def test_dateinamen(pg):
@@ -257,6 +257,20 @@ def test_dateinamen(pg):
     with pg.expect_download(timeout=60000) as dl:
         pop.locator('[data-w="pdf"]').click()
     assert dl.value.suggested_filename == f"Kl3a Wochenpläne {kw} bis {kw2[5:]} (2 Fassungen).pdf"
+
+
+def test_fuer_wen_am_arbeitsblatt_und_alte_wochenplaene(pg):
+    mathe = pg.evaluate("Object.keys(AB.B).find(k => AB.B[k].kat === 'mathe' && AB.B[k].neu)")
+    blatt(pg, typ=mathe)
+    pg.evaluate("ABSpeicher.aktuell().s.titel = 'Stellenwerttafel'; ABSpeicher.aktuell().s.klasse = '3'")
+    pg.locator('[data-band="klasse"]').first.click(); pg.wait_for_timeout(300)
+    pg.locator('.ab-klassepop input[data-k="fuerKl"]').type("3 A")
+    pg.locator('.ab-klassepop .ab-seg[data-k="fuerArt"] button[data-v="diff"]').click(); pg.wait_for_timeout(300)
+    pg.locator('.ab-klassepop input[data-k="fuerZus"]').type("leicht"); pg.keyboard.press("Escape")
+    assert pg.evaluate("AB.dateiname(ABSpeicher.aktuell(), 'loes')") == "Kl3a Mathe – Stellenwerttafel (differenziert, leicht) – Lösungen"
+    # ältere Wochenpläne hatten „Für wen“ am Baustein: beim Öffnen wandert es aufs Blatt
+    blatt(pg, zeilen=ZEILEN, fuerKl="4b", fuerArt="kind", fuerZus="Ben")
+    assert pg.evaluate("[ABSpeicher.aktuell().s.fuerKl, ABSpeicher.aktuell().s.fuerZus, ABSpeicher.aktuell().bs[0].fuerKl ?? null]") == ["4b", "Ben", None]
 
 
 def test_laufzettel_stationskarten_schreiben_zurueck(pg):

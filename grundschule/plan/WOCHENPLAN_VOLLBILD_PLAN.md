@@ -68,3 +68,9 @@ Wochenpläne und Stationen bequem mit viel Platz bauen: alle Spalten nebeneinand
 - Mehrere Wochen/Gruppen: `Kl3a Wochenpläne 2026-KW51 bis KW52 (2 Fassungen)` oder `Wochenpläne 2026-KW51 – Kl2, Kl3a, Kl4a`.
 - Klassennamen: `AB.klasseNorm` macht aus „Klasse 3 A“ den Wert „3a“ und aus „1-2b“ den Wert „1/2b“; Namen wie „Igelklasse“ bleiben. `AB.klasseCode` erzeugt das Datei-Kürzel (Kl3, Kl3a, Kl1-2b), damit die Suche nach „Kl3“ alles für die dritte Klasse findet. Die Klasse steht vorn, damit die Dateien nach Klasse zusammenstehen; das Jahr steht vor der KW, damit sie zeitlich richtig sortiert sind (ISO-Jahr, z. B. 2026-KW53).
 - Beim Drucken steht der Dateiname im Seitentitel, damit „Als PDF speichern“ ihn vorschlägt.
+
+## „Für wen“ am ganzen Blatt
+- Die Angabe liegt jetzt am Blatt (`doc.s.fuerKl`, `fuerArt`, `fuerZus`) und ist für jedes Arbeitsblatt optional. Eingestellt wird sie oben in der Leiste unter „Klasse“ (unter der Klassenstufe), auf der Seite „Informationen“ und für Wochenpläne über den Knopf im Planer.
+- Ältere Wochenpläne mit der Angabe am Baustein werden beim Öffnen übernommen (`AB.fuerUmziehen` in `migrieren`); `AB.planGruppeDoc` liest Blätter, die noch nicht geöffnet wurden, mit der alten Angabe weiter richtig.
+- Ein neues Blatt übernimmt die Klasse vom gerade offenen Blatt, aber nicht die Variante. In „Meine Blätter“ findet der Klassenfilter 3a auch unter Klasse 3.
+- Dateiname eines Arbeitsblatts mit Gruppe: `Kl3a Mathe – Stellenwerttafel (differenziert, leicht)`.
