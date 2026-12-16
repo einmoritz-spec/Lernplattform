@@ -43,6 +43,7 @@ body.klt-offen{overflow:hidden}
 .klf{color:var(--tinte);overflow:visible}
 .klt .klf-a{stroke:var(--w);fill:none}
 .klt .klf-af{fill:var(--w);stroke:none}
+.klt .klf-afs{stroke:var(--w)}
 .klt .klf-h{stroke:var(--karte)}
 .klt .klf-hf{fill:var(--karte)}
 
