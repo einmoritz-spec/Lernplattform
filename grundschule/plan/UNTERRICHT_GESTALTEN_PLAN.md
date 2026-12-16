@@ -96,7 +96,9 @@ Umgesetzt in `js/jahr.js`, `css/jahr.css` (Reiter „Jahresplan“). Ferien und 
 - **Lernwörter-Kartei** und **Bildkarten für die Tafel** (Steckbrief- und Fibelbilder).
 - **Anlauttabelle**: nur mit eindeutigen eigenen Bildern; vorher fachlich klären, welche Anlaute bzw. Wörter (Lautgetreue, keine Doppeldeutigkeit).
 
-## Etappe 8 – QR-Codes auf Blättern
+## Etappe 8 – QR-Codes auf Blättern ✅ Grundversion (16. Dez. 2026)
+Baustein „QR-Code“ (`js/blatt/bausteine-qr.js`, Bibliothek `js/blatt/qrcode-lib.js` = qrcode-generator 1.4.4, MIT) unter „Text und Gestaltung“: Ziel „Vorlesen“ (Text + Sprache der Stimme) oder „Link“, Größe 15–70 mm, Ausrichtung, Beschriftung; Code mit OpenCV gegengeprüft. Vorlese-Seite `#/vorlesen?l=<sprache>&t=<text>` (in `js/app.js`): großer Text, Sprachausgabe des Geräts, Wort für Wort markiert, langsamer Modus; RTL für Arabisch/Persisch. Offen: Ziel „Lösung dieses Blatts“ (geteilter Link ist für einen QR-Code zu lang).
+
 - Baustein **QR-Code** mit einer Bibliothek unter MIT-Lizenz in `gemeinsam/lib/`; die Codes werden offline erzeugt.
 - Ziele: Lösungsblatt (geteilter Link, nur die Lösung), **Vorlesen** (Seite im Portal liest den Aufgabentext per Sprachausgabe des Geräts in der gewählten Sprache vor, passt zur Mehrsprachigkeit des Editors) oder ein eigener Link.
 - Im Word- und PDF-Export als scharfes Vektorbild.
