@@ -840,3 +840,44 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
 .kw-g-raster.mischt .kw-g-karte{opacity:0;transform:scale(.92);transition:opacity .35s,transform .35s}
 .kw-g-raster.verteilt li[data-id]{visibility:hidden}
 .kw-g-raster.verteilt li.da{visibility:visible}
+
+/* ---------- Teilen-Fenster ---------- */
+.kw-vl-name{display:none}
+.kw-teilen .kw-ov-karte{width:min(720px,100%)}
+.kw-teilen .kw-ov-zu{background:var(--flaeche);color:var(--grau)}
+.kw-te{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center}
+.kw-te-links{display:flex;flex-direction:column;gap:14px;min-width:0}
+.kw-te-wahl{display:flex;flex-direction:column;gap:6px}
+.kw-te-wahl button{display:flex;flex-direction:column;gap:1px;text-align:left;padding:10px 14px;border:2px solid var(--linie);border-radius:14px;background:var(--karte);cursor:pointer;color:var(--tinte);font-family:Nunito,sans-serif}
+.kw-te-wahl button b{font-size:15.5px;font-weight:800}
+.kw-te-wahl button small{font-size:12.5px;color:var(--grau);font-weight:600}
+.kw-te-wahl button.an{border-color:var(--akzent);background:var(--akzent-hell)}
+.kw-te-wahl button.an b{color:var(--akzent)}
+.kw-te-knoepfe{display:flex;gap:8px;flex-wrap:wrap}
+.kw-te-qr{width:min(250px,34vw)}
+.kw-te-qr svg{display:block;width:100%;height:auto;border-radius:12px}
+.kw-te-qr:empty{display:none}
+.kw-x-mehr{color:var(--grau)!important}
+
+/* ---------- Handy: obere Leiste in zwei Zeilen – oben Werkzeugname, Klasse, ⋯ und Schließen; darunter die Werkzeuge ---------- */
+@media (max-width:600px){
+  .kw-vl{left:max(8px,env(safe-area-inset-left));right:max(8px,env(safe-area-inset-right));width:auto;max-width:none;margin-inline:0;height:auto;flex-wrap:wrap;gap:2px 4px;padding:4px;border-radius:20px}
+  .kw-vl-name{display:block;order:-3;flex:1 1 0;min-width:0;padding:0 4px 0 12px;font:800 16px/42px Nunito,sans-serif;color:var(--tinte);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .kw-vl .kw-ra-knopf{order:-2;height:36px;margin:0}
+  .kw-vl .kw-klassenwahl{order:-2;height:36px;margin:0;padding:0 8px 0 10px;gap:4px;font-size:14px;background:var(--flaeche)}
+  .kw-vl .kw-klassenwahl::before{display:none}
+  .kw-vl .kw-klassenwahl b{max-width:9ch}
+  .kw-vl::after{content:"";order:-1;flex:none;width:calc(var(--kw-xn,2) * 42px)}
+  .kw-vl nav{order:5;flex:1 0 100%;border-top:1px solid var(--linie);padding-top:3px;gap:0}
+  .kw-vl nav a{flex:1 1 0;min-width:0;height:44px;padding:0;justify-content:center;border-radius:14px}
+  .kw-vl nav a svg{width:21px;height:21px}
+  .kw-x{top:calc(max(14px,env(safe-area-inset-top)) + 5px);right:calc(max(8px,env(safe-area-inset-right)) + 5px);gap:2px}
+  .kw-x button{width:40px;height:40px;background:none!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+  body.kw-oben .kw-mini-timer{transform:translateY(104px)}
+  .kw-te{grid-template-columns:1fr}
+  .kw-te-qr{width:min(230px,62vw);justify-self:center}
+  .kw-leer b{font-size:19px;max-width:16em}
+  .kw-g-namen span{padding:.2em .5em}
+}
+.kw-te-qr svg rect{fill:#fff!important;stroke:none!important}.kw-te-qr svg path{fill:#111!important;stroke:none!important}
+@media (max-width:600px){.kw-dock .kw-seg{flex-wrap:nowrap;max-width:100%}.kw-dock .kw-seg button{padding:0 10px;font-size:13.5px;min-width:0}}

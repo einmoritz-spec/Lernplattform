@@ -64,6 +64,9 @@
   function zeige(id, c) {
     ctx = c;
     if (!W[id]) id = REIHE[0];
+    /* geteilte Einrichtung im Link (…?k=…): als neue Klasse übernehmen, dann den Link aufräumen */
+    const paket = location.hash.match(/[?&]k=([^&]+)/);
+    if (paket) { history.replaceState(null, "", location.pathname + location.search + "#/klasse/" + id); uebernehmen(paket[1]); }
     const neuDa = !aktivW;
     if (aktivW && aktivW !== id) W[aktivW].weg?.();
     $(".kw-pop")?.remove();
@@ -114,18 +117,29 @@
     if (!x) { x = document.createElement("div"); x.id = "kwX"; x.className = "kw-x"; document.body.append(x); }
     if (!aktivW) { l.hidden = x.hidden = true; return; }
     l.hidden = x.hidden = false;
-    const k = klasse();
-    l.innerHTML = `<nav>${REIHE.map(w => `<a href="#/klasse/${w}" class="${w === aktivW ? "aktiv" : ""}" data-tip="${W[w].name}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
+    const k = klasse(), handy = istHandy(); warHandy = handy;
+    l.innerHTML = `<b class="kw-vl-name">${esc(W[aktivW].name)}</b><nav>${REIHE.map(w => `<a href="#/klasse/${w}" class="${w === aktivW ? "aktiv" : ""}" data-tip="${W[w].name}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
       ${aktivW === "raster" && KL.rasterWahl ? `<button class="kw-ra-knopf" id="kwRaWahl" data-tip="Anordnung wählen">${KL.rasterBild()}${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}
       ${k ? `<button class="kw-klassenwahl" id="kwKlasse" data-tip="Klasse wechseln (k)">${ic(KIDS)}<b>${esc(k.name)}</b>${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}`;
-    x.innerHTML = `${!sichtbar("timer") && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
+    const uhrDa = !sichtbar("timer") && $("#kwMini")?.hidden !== false;
+    if (handy) x.innerHTML = `<button class="kw-x-mehr" id="kwMehr" aria-label="Mehr">${ic('<circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/>')}</button>
+      ${nurTafel() ? "" : `<button class="kw-x-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
+    else x.innerHTML = `${!sichtbar("timer") && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
       ${nurTafel() ? "" : `<button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
     $("#kwKlasse", l)?.addEventListener("click", e => klassenWahl(e.currentTarget));
     $("#kwRaWahl", l)?.addEventListener("click", e => KL.rasterWahl(e.currentTarget));
     x.style.setProperty("--kw-xn", x.querySelectorAll("button").length); l.style.setProperty("--kw-xn", x.querySelectorAll("button").length);
     eng();
     $(".kw-x-zu", x)?.addEventListener("click", verlassen);
-    $(".kw-x-teilen", x).onclick = teilen;
+    $(".kw-x-teilen", x)?.addEventListener("click", teilen);
+    /* Handy: Timer, Teilen und Vollbild stecken hinter den drei Punkten */
+    $("#kwMehr", x)?.addEventListener("click", e => pop(e.currentTarget, `<div class="kw-fw-liste">
+        ${uhrDa ? `<button data-m="uhr">${ic(UHR)}<span>Timer einblenden</span></button>` : ""}
+        <button data-m="teilen">${ic(TEILEN)}<span>Teilen</span></button>
+        ${fsGeht() ? `<button data-m="voll">${fsEl() ? IC.vollAus : IC.voll}<span>${fsEl() ? "Vollbild verlassen" : "Vollbild"}</span></button>` : ""}</div>`, p => {
+      p.classList.add("kw-fw-pop");
+      p.onclick = ev => { const b = ev.target.closest("[data-m]"); if (!b) return; p.remove(); ({ uhr: miniAuf, teilen, voll: () => echt(!fsEl()) })[b.dataset.m](); };
+    }));
     $(".kw-x-uhr", x)?.addEventListener("click", () => miniAuf());
     $(".kw-x-voll", x)?.addEventListener("click", () => echt(!fsEl()));
   }
@@ -134,10 +148,86 @@
      Namen der eigenen Kinder werden nie mitgeschickt. */
   const TEILEN = '<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/>';
   const nurTafel = () => new URLSearchParams(location.search).has("tafel");
-  async function teilen() {
-    const url = location.origin + location.pathname + "?tafel#/klasse/" + (aktivW || "timer");
-    if (matchMedia("(pointer: coarse)").matches && navigator.share) { try { await navigator.share({ title: "Tafeltool", url }); return; } catch (e) { if (e?.name === "AbortError") return; } }
-    try { await navigator.clipboard.writeText(url); hinweis("Link kopiert", TEILEN); } catch { prompt("Link zum Tafeltool:", url); }
+  /* Teilen-Fenster: nur das Werkzeug, mit Einrichtung (ohne Namen) oder mit der ganzen Klasse.
+     Die Daten stecken gepackt hinter dem # im Link – sie gehen an keinen Server, nur an den, der den Link bekommt. */
+  const b64u = buf => { let t = ""; new Uint8Array(buf).forEach(b => t += String.fromCharCode(b)); return btoa(t).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); };
+  const vonB64u = t => Uint8Array.from(atob(t.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+  async function packen(obj) {
+    const roh = new Blob([JSON.stringify(obj)]);
+    if (!window.CompressionStream) return "j" + b64u(await roh.arrayBuffer());
+    return "z" + b64u(await new Response(roh.stream().pipeThrough(new CompressionStream("deflate-raw"))).arrayBuffer());
+  }
+  async function entpacken(t) {
+    const b = new Blob([vonB64u(t.slice(1))]);
+    return JSON.parse(await (t[0] === "z" ? new Response(b.stream().pipeThrough(new DecompressionStream("deflate-raw"))) : new Response(b)).text());
+  }
+  function paketVon(k, art) {
+    const a = k.ablauf || {}, t = a.tage?.[heute()];
+    const p = { v: 1, name: k.name, einst: k.einst || {}, ablauf: { raster: a.raster, vorlagen: a.vorlagen || {}, tage: t ? { [heute()]: t } : {}, v2: true } };
+    if (art === "klasse") Object.assign(p, { kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [], weg: k.weg });
+    return p;
+  }
+  /* übernommen wird immer als neue Klasse – vorhandene werden nie überschrieben */
+  async function uebernehmen(text) {
+    try {
+      const p = await entpacken(text); if (!p || typeof p !== "object") throw 0;
+      const k = neueKlasse(String(p.name || "Geteilte Klasse").slice(0, 40));
+      if (D.klassen.some(x => x.name === k.name)) k.name += " (geteilt)";
+      if (p.einst && typeof p.einst === "object") k.einst = p.einst;
+      if (p.ablauf && typeof p.ablauf === "object") k.ablauf = { raster: p.ablauf.raster, vorlagen: p.ablauf.vorlagen || {}, tage: p.ablauf.tage || {}, v2: true };
+      if (Array.isArray(p.kinder)) {
+        k.kinder = p.kinder.filter(c => c && c.id && c.name).map(c => ({ id: String(c.id), name: String(c.name).slice(0, 60), n: c.n && typeof c.n === "object" ? c.n : {} }));
+        if (Array.isArray(p.spalten) && p.spalten.length) k.spalten = p.spalten;
+        k.regeln = Array.isArray(p.regeln) ? p.regeln : []; k.teams = Array.isArray(p.teams) ? p.teams : [];
+        if (p.weg?.datum === heute() && Array.isArray(p.weg.ids)) k.weg = p.weg;
+      }
+      D.klassen.push(k); D.aktiv = k.id; speichern(true);
+      if (aktivW) zeige(aktivW, ctx);
+      hinweis(k.name);
+    } catch { hinweis("Link unvollständig", TEILEN); }
+  }
+  let qrLaden = null;
+  const qrLib = () => typeof qrcode === "function" ? Promise.resolve() : (qrLaden ||= new Promise(ok => { const sk = document.createElement("script"); sk.src = "js/blatt/qrcode-lib.js"; sk.onload = sk.onerror = ok; document.head.append(sk); }));
+  function qrSvg(text) {
+    try {
+      const q = qrcode(0, "L"); q.addData(text, "Byte"); q.make();
+      const n = q.getModuleCount(); let d = "";
+      for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (q.isDark(y, x)) d += `M${x} ${y}h1v1h-1z`;
+      return `<svg viewBox="-2 -2 ${n + 4} ${n + 4}" shape-rendering="crispEdges"><rect x="-2" y="-2" width="${n + 4}" height="${n + 4}" fill="#fff"/><path d="${d}" fill="#111"/></svg>`;
+    } catch { return ""; }
+  }
+  function teilen() {
+    const k = klasse(), kannSenden = !!navigator.share;
+    let art = k ? "einr" : "tool", nur = true, url = "", lauf = 0;
+    const o = ov(`<div class="kw-ov-kopf"><b>Teilen</b><button class="kw-ov-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button></div>
+      <div class="kw-te">
+        <div class="kw-te-links">
+          <div class="kw-te-wahl">
+            <button data-a="tool"><b>Nur das Tafeltool</b><small>leer</small></button>
+            ${k ? `<button data-a="einr"><b>Mit Einrichtung</b><small>Einstellungen, Tagesplan, Anordnung · ohne Namen</small></button>
+            <button data-a="klasse"><b>Mit ${/^klasse\b/i.test(k.name) ? "" : "Klasse "}${esc(k.name)}</b><small>alles, auch die ${k.kinder.length} Namen</small></button>` : ""}
+          </div>
+          <label class="kw-pop-schalter"><input type="checkbox" checked data-nur><span></span>Öffnet nur das Tafeltool, ohne Portal</label>
+          <div class="kw-te-knoepfe"><button class="kw-knopf haupt" data-kopieren>${ic("M9 9h10v11H9zM5 15V4h10")}Link kopieren</button>
+            ${kannSenden ? `<button class="kw-knopf" data-senden>${ic(TEILEN)}Senden</button>` : ""}</div>
+        </div>
+        <div class="kw-te-qr"></div>
+      </div>`, "kw-teilen");
+    async function neu() {
+      const meins = ++lauf;
+      $$("[data-a]", o).forEach(b => b.classList.toggle("an", b.dataset.a === art));
+      const u = location.origin + location.pathname + (nur ? "?tafel" : "") + "#/klasse/" + (aktivW || "timer") + (art !== "tool" && k ? "?k=" + await packen(paketVon(k, art)) : "");
+      await qrLib(); if (meins !== lauf) return;
+      url = u; $(".kw-te-qr", o).innerHTML = typeof qrcode === "function" ? qrSvg(u) : "";
+    }
+    o.onclick = async e => {
+      const a = e.target.closest("[data-a]"); if (a) { art = a.dataset.a; neu(); return; }
+      if (e.target.closest(".kw-ov-zu")) { ovZu(); return; }
+      if (e.target.closest("[data-kopieren]")) { try { await navigator.clipboard.writeText(url); ovZu(); hinweis("Link kopiert", TEILEN); } catch { prompt("Link:", url); } }
+      if (e.target.closest("[data-senden]")) { try { await navigator.share({ title: "Tafeltool", url }); ovZu(); } catch { } }
+    };
+    o.onchange = e => { if (e.target.matches("[data-nur]")) { nur = e.target.checked; neu(); } };
+    neu();
   }
 
   /* ---------- Klasse wechseln ----------
@@ -240,7 +330,9 @@
     l.classList.remove("eng");
     if (nav.scrollWidth > nav.clientWidth + 1) l.classList.add("eng");
   }
-  addEventListener("resize", () => { if (aktivW) eng(); });
+  const istHandy = () => matchMedia("(max-width:600px)").matches;
+  let warHandy = false;
+  addEventListener("resize", () => { if (!aktivW) return; if (istHandy() !== warHandy) oben(); else eng(); });
 
   /* oberen Rand beobachten */
   let obenT = 0;
@@ -272,7 +364,7 @@
   document.addEventListener("keydown", e => {
     if (!aktivW || !/^#\/klasse/.test(location.hash)) return;
     if (e.target.matches?.("input, textarea, select") || e.target.isContentEditable || e.ctrlKey || e.altKey || e.metaKey) return;
-    if ($(".kw-ov") && e.key !== "Escape") { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ovZu(); } e.stopImmediatePropagation(); return; }
+    if ($(".kw-ov") && e.key !== "Escape") { if ($(".kw-ov.kw-an") && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); ovZu(); } e.stopImmediatePropagation(); return; }
     if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if ($(".kw-pop")) $(".kw-pop").remove(); else if ($(".kw-ov")) ovZu(); else verlassen(); }
     else if (e.key === "v") { e.preventDefault(); e.stopPropagation(); echt(!fsEl()); }
     else if (e.key === "a" && klasse()?.kinder.length) { e.preventDefault(); e.stopPropagation(); anwesenheit(); }
@@ -368,8 +460,13 @@
   }
   /* Hinweis, wenn noch keine Klasse da ist */
   function ohneKlasse(el, was) {
-    el.innerHTML = `<div class="kw-leer">${ic("M4 20v-1a5 5 0 0 1 10 0v1M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M17 20v-1a4 4 0 0 0-3-3.9M15.5 4.2a3.5 3.5 0 0 1 0 6.6")}
-      <b>${esc(was)}</b><a class="kw-knopf haupt" href="#/klasse/liste">${ic("M12 5v14M5 12h14")}Klassenliste anlegen</a></div>`;
+    const k = klasse();
+    el.innerHTML = `<div class="kw-leer">${ic(KIDS)}<b>${esc(was)}</b>
+      ${k ? `<a class="kw-knopf haupt" href="#/klasse/liste">${ic("M12 5v14M5 12h14")}Namen eintragen</a>`
+        : `<div class="kw-l-neu"><input id="kwOkName" placeholder="Name der Klasse, z. B. 4b" autocomplete="off"><button class="kw-knopf haupt" id="kwOkAn">${ic("M12 5v14M5 12h14")}Anlegen</button></div>`}</div>`;
+    const an = () => { klasseAnlegen($("#kwOkName", el).value.trim() || "Meine Klasse"); location.hash = "#/klasse/liste"; };
+    $("#kwOkAn", el)?.addEventListener("click", an);
+    $("#kwOkName", el)?.addEventListener("keydown", e => { if (e.key === "Enter") an(); });
   }
   /* Farben der Gruppen: eine ruhige Pastell-Familie */
   const FARBEN = ["#dbe7fc", "#fde1d8", "#d7f0e0", "#fdf0c4", "#e9defb", "#d6eef6", "#fbe0ec", "#e8ecd2", "#f6e3cf", "#dfe4f2"];
