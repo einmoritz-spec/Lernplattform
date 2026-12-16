@@ -255,7 +255,7 @@
       hoerer = was => { zeichne(); if (was === "ende" && E().ton) KL.gong(); };
       T.hoerer.add(hoerer);
       taste = e => {
-        if (e.target.matches("input, textarea, select") || e.target.isContentEditable || e.ctrlKey || e.altKey || e.metaKey) return;
+        if (e.target.matches("input, textarea, select") || e.target.isContentEditable || e.ctrlKey || e.altKey || e.metaKey || !KL.tastenFuer("timer")) return;
         if (e.key === " ") { e.preventDefault(); startPause(); }
         else if (e.key === "r") zurueck();
         else if (e.key === "+") plus(1);
@@ -267,5 +267,5 @@
     weg() { T.hoerer.delete(hoerer); document.removeEventListener("keydown", taste); el = null; },
   });
   /* Ende auch hören, wenn man gerade woanders ist */
-  T.hoerer.add(was => { if (was === "ende" && KL.aktiv !== "timer" && E().ton) gong(); });
+  T.hoerer.add(was => { if (was === "ende" && !KL.sichtbar("timer") && E().ton) gong(); });
 })();

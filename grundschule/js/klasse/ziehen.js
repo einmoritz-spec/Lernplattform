@@ -72,7 +72,7 @@
     name: "Namen ziehen", tasten: [["Leertaste", "Ziehen"]], ic: "M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5",
     zeige(seite) {
       el = seite; ergebnis = []; zeichne();
-      taste = ev => { if (ev.key === " " && !ev.target.matches("input, textarea, select, [contenteditable]")) { ev.preventDefault(); ziehen(); } };
+      taste = ev => { if (ev.key === " " && KL.tastenFuer("ziehen") && !ev.target.matches("input, textarea, select, [contenteditable]")) { ev.preventDefault(); ziehen(); } };
       document.addEventListener("keydown", taste);
     },
     weg() { document.removeEventListener("keydown", taste); el = null; },

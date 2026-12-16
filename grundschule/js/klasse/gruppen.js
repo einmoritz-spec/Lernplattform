@@ -225,7 +225,7 @@
     zeige(seite) {
       el = seite; auge = false; warnungen = []; zeichne(); addEventListener("resize", neuLayout);
       document.removeEventListener("keydown", taste);
-      taste = ev => { if (ev.key === " " && !ev.target.matches("input, textarea, select, [contenteditable]") && klasse()?.kinder.length) { ev.preventDefault(); bilden(); } };
+      taste = ev => { if (ev.key === " " && KL.tastenFuer("gruppen") && !ev.target.matches("input, textarea, select, [contenteditable]") && klasse()?.kinder.length) { ev.preventDefault(); bilden(); } };
       document.addEventListener("keydown", taste);
     },
     weg() { const k = klasse(); if (k) { merkenFuerVerlauf(k); speichern(); } el = null; removeEventListener("resize", neuLayout); document.removeEventListener("keydown", taste); },
