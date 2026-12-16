@@ -151,32 +151,53 @@
 
   /* ---------- Bewegungs-ABC ---------- */
   const ABC_FARBEN = ["#2b8fbf", "#3aa6a0", "#4a7fd0", "#2a9d8f", "#5c6fd6"];
+  /* weitere Übungen fürs Neu-Würfeln: [Text, Bild aus KLFig.F oder ""] */
+  const ABC_EXTRA = () => { const F = KLFig.F; return [["10-mal klatschen", F.klatschen], ["5-mal schnipsen", F.schnipsen], ["auf die Oberschenkel klopfen (zähle bis 10)", F.galopp],
+    ["auf die Brust trommeln wie ein Gorilla", F.bruecke], ["nach rechts und links lehnen", F.rechts], ["Arme zur Seite strecken (zähle bis 10)", F.armeSeite], ["Arme hoch und jubeln", F.ziel],
+    ["Hände auf den Kopf, dann auf die Schultern", F.kopfHaende], ["auf Zehenspitzen stehen (zähle bis 10)", ""], ["hüpfen wie ein Frosch", ""], ["auf der Stelle marschieren (zähle bis 20)", ""],
+    ["5-mal über dem Kopf klatschen", ""], ["gehen wie ein Roboter", ""], ["Luftgitarre spielen", ""], ["mit beiden Händen winken", ""], ["strecken wie eine Katze", ""], ["mit den Zehen wackeln", ""],
+    ["3-mal tief ein- und ausatmen", ""], ["schleichen wie ein Tiger", ""], ["flattern wie ein Schmetterling", ""], ["watscheln wie ein Pinguin", ""], ["5-mal mit den Fingern zur Decke und zum Boden", ""]]; };
   function abcModus() {
-    const abc = Object.fromEntries(S.e.abc.map(([b, t]) => [b, t]));
+    const BUCHST = S.e.abc.map(x => x[0]);
+    const original = S.e.abc.map(([b, t]) => [t, KLFig.F.abc[b] || ""]);
+    const pool = [...original, ...ABC_EXTRA()], nachText = Object.fromEntries(pool.map(p => [p[0], p]));
+    let mix = lsGet("abcMix", null); if (!Array.isArray(mix) || mix.length !== 26 || mix.some(x => !nachText[x])) mix = null;
+    const eintrag = b => { const i = BUCHST.indexOf(b); return mix ? nachText[mix[i]] : original[i]; };
     const farbe = b => ABC_FARBEN[(b.charCodeAt(0) - 65) % 5];
     let wort = lsGet("abcWort", ""), i = 0;
     const buchstaben = () => wort.toUpperCase().replace(/Ä/g, "A").replace(/Ö/g, "O").replace(/Ü/g, "U").replace(/ß/g, "S").replace(/[^A-Z]/g, "").split("");
+    const knoepfe = () => `<button class="klt-chip" data-wuerfeln>Neu würfeln</button>${mix ? `<button class="klt-chip" data-original>Original</button>` : ""}`;
     const M = {
       pfeile: true,
       steuer: () => `<label class="klt-wort"><span>Wort</span><input id="kltWort" value="${esc(wort)}" placeholder="z. B. dein Name" maxlength="14" autocomplete="off" spellcheck="false"></label>
-        <button class="klt-chip" data-alle>Alle Buchstaben</button>`,
+        <button class="klt-chip" data-alle>Alle Buchstaben</button><span class="klt-abc-mix">${knoepfe()}</span>`,
       zeige(b) {
         const l = buchstaben();
         if (!l.length) {
-          b.innerHTML = `<div class="klt-abc-alle">${S.e.abc.map(([x, t]) => `<div><b style="--c:${farbe(x)}">${x}</b><i>${KLFig.F.abc[x] || ""}</i><span>${esc(t)}</span></div>`).join("")}</div>`;
+          b.innerHTML = `<div class="klt-abc-alle">${BUCHST.map(x => { const [t, bild] = eintrag(x); return `<div><b style="--c:${farbe(x)}">${x}</b><i>${bild}</i><span>${esc(t)}</span></div>`; }).join("")}</div>`;
           const z = $(".klt-zahl", S.el); if (z) z.textContent = ""; return;
         }
         i = Math.max(0, Math.min(i, l.length - 1));
-        const x = l[i];
+        const x = l[i], [t, bild] = eintrag(x);
         b.innerHTML = `<div class="klt-abc">
           <div class="klt-abc-wort">${l.map((y, k) => `<span class="${k === i ? "an" : k < i ? "fertig" : ""}" style="--c:${farbe(y)}">${y}</span>`).join("")}</div>
-          <div class="klt-abc-gross"><b style="--c:${farbe(x)}">${x}</b>${KLFig.F.abc[x] ? `<div class="klt-abc-bild">${KLFig.F.abc[x]}</div>` : ""}<div class="klt-abc-text"><div class="klt-fit">${esc(abc[x])}</div></div></div></div>`;
+          <div class="klt-abc-gross"><b style="--c:${farbe(x)}">${x}</b>${bild ? `<div class="klt-abc-bild">${bild}</div>` : ""}<div class="klt-abc-text"><div class="klt-fit">${esc(t)}</div></div></div></div>`;
         einpassen($(".klt-abc-text", b), 24, 110);
-        sprich(abc[x]);
+        sprich(t);
       },
       weiter(b, d = 1) { const l = buchstaben(); if (!l.length) return; const n = i + d; if (n < 0 || n >= l.length) return; i = n; M.zeige(b); },
       taste(k, b) { if (k === " ") { M.weiter(b); return true; } },
-      klick(ev, b) { if (ev.target.closest("[data-alle]")) { wort = ""; lsSet("abcWort", ""); $("#kltWort").value = ""; M.zeige(b); return true; } },
+      klick(ev, b) {
+        if (ev.target.closest("[data-alle]")) { wort = ""; lsSet("abcWort", ""); $("#kltWort").value = ""; M.zeige(b); return true; }
+        const neu = () => { $(".klt-abc-mix", S.el).innerHTML = knoepfe(); i = 0; M.zeige(b); };
+        if (ev.target.closest("[data-wuerfeln]")) {
+          frage("ABC neu würfeln?", "Jeder Buchstabe bekommt eine andere Übung.", "Neu würfeln", () => {
+            const k = pool.map(p => p[0]); for (let n = k.length - 1; n > 0; n--) { const r = Math.floor(Math.random() * (n + 1)); [k[n], k[r]] = [k[r], k[n]]; }
+            mix = k.slice(0, 26); lsSet("abcMix", mix); neu();
+          }); return true;
+        }
+        if (ev.target.closest("[data-original]")) { frage("Zurück zum Original?", "Das gewürfelte ABC geht verloren.", "Original", () => { mix = null; lsSet("abcMix", null); neu(); }); return true; }
+      },
       binden(b) {
         const inp = $("#kltWort"); if (!inp) return;
         inp.oninput = () => { wort = inp.value; i = 0; lsSet("abcWort", wort); M.zeige(b); };
@@ -184,6 +205,15 @@
       },
     };
     return M;
+  }
+  /* Rückfrage vor Änderungen, die sich nicht zurücknehmen lassen (Enter = ja, Esc = nein) */
+  function frage(titel, text, ja, tun) {
+    $(".klt-frage", S.el)?.remove();
+    const f = document.createElement("div"); f.className = "klt-frage";
+    f.innerHTML = `<div class="klt-frage-box" role="alertdialog" aria-label="${esc(titel)}"><h3>${esc(titel)}</h3><p>${esc(text)}</p><div><button class="klt-chip" data-nein>Abbrechen</button><button class="knopf primaer" data-ja>${esc(ja)}</button></div></div>`;
+    f.onclick = ev => { ev.stopPropagation(); if (ev.target.closest("[data-ja]")) { f.remove(); tun(); } else if (ev.target === f || ev.target.closest("[data-nein]")) f.remove(); };
+    f.ja = () => { f.remove(); tun(); };
+    S.el.append(f);
   }
 
   /* ---------- Pferderennen: eigene Bildkarten ---------- */
@@ -424,6 +454,8 @@
     if (ev.target.matches?.("input")) return;
     const b = $(".klt-buehne", S.el);
     wach();
+    const fr = $(".klt-frage", S.el);
+    if (fr) { ev.preventDefault(); ev.stopImmediatePropagation(); if (ev.key === "Enter") fr.ja(); else if (ev.key === "Escape") fr.remove(); return; }
     if (ev.key === "Escape") { ev.preventDefault(); ev.stopImmediatePropagation(); schliesse(); return; }
     ev.stopImmediatePropagation();
     if (/^[1-9]$/.test(ev.key) && +ev.key <= S.modi.length) { reiter(+ev.key - 1); return; }

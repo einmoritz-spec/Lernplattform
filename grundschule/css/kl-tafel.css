@@ -210,3 +210,14 @@ body.klt-offen{overflow:hidden}
   .klt-wort input{width:130px}
 }
 @media (prefers-reduced-motion:reduce){.klt *,.klt{animation:none!important;transition:none!important}}
+
+/* Rückfrage (z. B. ABC neu würfeln) */
+.klt-abc-mix{display:flex;gap:10px}
+.klt-abc-mix .klt-chip{background:var(--flaeche);border-radius:10px}
+.klt-frage{position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:rgba(30,38,51,.32);animation:kltAuf .15s ease-out}
+.klt-frage-box{width:min(420px,calc(100% - 32px));padding:22px 24px 18px;border-radius:18px;background:var(--papier);box-shadow:0 24px 70px rgba(20,25,35,.3)}
+.klt-frage-box h3{margin:0 0 6px;font:800 21px Nunito,sans-serif}
+.klt-frage-box p{margin:0 0 18px;font:400 15.5px/1.5 Nunito,sans-serif;color:var(--grau)}
+.klt-frage-box div{display:flex;justify-content:flex-end;gap:10px}
+.klt-frage-box .klt-chip{background:var(--flaeche);border-radius:10px;height:38px;padding:0 16px}
+.klt-frage-box .knopf{height:38px;padding:0 18px;background:var(--w);font-size:14.5px}
