@@ -9,7 +9,7 @@
   const LS = FAECHER[FACH] + "zettel", LS_AUS = FAECHER[FACH] + "zettelAus", LS_FEST = "lernplattform:zettelFest";
   const FARBEN = ["#fff3b0", "#fbc6c0", "#c6ebac", "#c6def8"];
   const FARB_NAME = ["Gelb", "Rot", "Grün", "Blau"];
-  const MIN_W = 64, MIN_H = 34, ENG = 110, EDIT_W = 170, EDIT_H = 96; // unter ENG: Leiste zeigt nur die gewählte Farbe
+  const MIN_W = 132, MIN_H = 34, EDIT_W = 170, EDIT_H = 96; // MIN_W: die ganze Leiste (4 Farben, Reißzwecke, einklappen, löschen) passt immer
   const IC_PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="zt-pin-kopf" d="M7.39 23.08C7.23 22.92 7.29 22.09 7.73 18.24C7.97 16.24 8.16 14.57 8.16 14.52C8.16 14.48 8.00 14.35 7.75 14.20C6.66 13.55 5.96 12.89 5.62 12.21L5.41 11.80L5.41 11.09C5.41 10.45 5.42 10.36 5.52 10.14C5.73 9.68 6.27 9.30 6.96 9.12C7.11 9.08 7.45 9.03 7.73 9.00C8.00 8.97 8.23 8.94 8.23 8.94C8.24 8.93 8.69 7.89 9.25 6.62L10.25 4.31L9.96 4.02C9.80 3.86 9.62 3.61 9.55 3.47C9.43 3.23 9.42 3.18 9.42 2.60C9.42 2.11 9.44 1.96 9.51 1.80C9.70 1.39 10.22 1.05 10.88 0.91C11.68 0.74 13.11 0.78 14.13 0.99C15.08 1.19 16.28 1.67 17.06 2.18C17.54 2.49 18.22 3.18 18.40 3.54C18.53 3.81 18.54 3.85 18.55 4.54C18.57 5.20 18.56 5.27 18.47 5.47C18.27 5.86 17.75 6.13 17.06 6.17L16.66 6.20L16.14 8.68L15.63 11.16L16.10 11.64C16.48 12.02 16.61 12.19 16.76 12.49L16.95 12.86L16.96 13.60C16.97 14.31 16.97 14.36 16.86 14.60C16.62 15.12 16.05 15.49 15.21 15.67C14.81 15.75 14.58 15.77 13.69 15.77L12.63 15.77L10.65 19.39C9.56 21.38 8.63 23.04 8.58 23.08C8.46 23.19 7.49 23.19 7.39 23.08Z"/><path class="zt-pin-linie" fill-rule="evenodd" d="M7.39 23.08C7.23 22.92 7.29 22.09 7.73 18.24C7.97 16.24 8.16 14.57 8.16 14.52C8.16 14.48 8.00 14.35 7.75 14.20C6.66 13.55 5.96 12.89 5.62 12.21L5.41 11.80L5.41 11.09C5.41 10.45 5.42 10.36 5.52 10.14C5.73 9.68 6.27 9.30 6.96 9.12C7.11 9.08 7.45 9.03 7.73 9.00C8.00 8.97 8.23 8.94 8.23 8.94C8.24 8.93 8.69 7.89 9.25 6.62L10.25 4.31L9.96 4.02C9.80 3.86 9.62 3.61 9.55 3.47C9.43 3.23 9.42 3.18 9.42 2.60C9.42 2.11 9.44 1.96 9.51 1.80C9.70 1.39 10.22 1.05 10.88 0.91C11.68 0.74 13.11 0.78 14.13 0.99C15.08 1.19 16.28 1.67 17.06 2.18C17.54 2.49 18.22 3.18 18.40 3.54C18.53 3.81 18.54 3.85 18.55 4.54C18.57 5.20 18.56 5.27 18.47 5.47C18.27 5.86 17.75 6.13 17.06 6.17L16.66 6.20L16.14 8.68L15.63 11.16L16.10 11.64C16.48 12.02 16.61 12.19 16.76 12.49L16.95 12.86L16.96 13.60C16.97 14.31 16.97 14.36 16.86 14.60C16.62 15.12 16.05 15.49 15.21 15.67C14.81 15.75 14.58 15.77 13.69 15.77L12.63 15.77L10.65 19.39C9.56 21.38 8.63 23.04 8.58 23.08C8.46 23.19 7.49 23.19 7.39 23.08ZM10.05 16.99C10.50 16.17 10.86 15.48 10.84 15.46C10.77 15.40 9.64 15.09 9.61 15.13C9.59 15.15 9.50 15.87 9.40 16.73C9.31 17.60 9.22 18.36 9.21 18.42C9.19 18.49 9.19 18.53 9.20 18.52C9.22 18.50 9.60 17.82 10.05 16.99ZM14.33 14.27C14.74 14.19 15.21 13.98 15.37 13.81C15.52 13.65 15.48 13.54 15.18 13.16L14.94 12.86L14.75 12.96C14.37 13.15 12.77 13.11 11.72 12.89C10.71 12.68 9.53 12.18 8.72 11.62C8.26 11.31 8.08 11.07 8.03 10.72C8.00 10.50 8.00 10.49 7.86 10.52C7.60 10.57 7.17 10.80 7.03 10.95L6.89 11.11L7.00 11.31C7.18 11.64 7.86 12.29 8.41 12.65C9.55 13.40 11.09 14.00 12.47 14.22C12.71 14.26 12.97 14.30 13.03 14.31C13.32 14.36 14.00 14.34 14.33 14.27ZM13.87 11.51C14.00 11.38 13.95 11.56 14.60 8.48C14.94 6.86 15.11 5.97 15.07 5.96C15.05 5.94 14.30 5.70 13.41 5.41L11.79 4.89L11.74 5.01C11.71 5.08 11.20 6.25 10.60 7.61C10.00 8.97 9.53 10.11 9.54 10.13C9.59 10.22 10.21 10.59 10.69 10.83C11.47 11.22 12.46 11.52 13.31 11.62C13.68 11.66 13.74 11.65 13.87 11.51ZM16.96 4.61L17.07 4.54L16.91 4.33C16.27 3.43 14.46 2.55 12.73 2.30C12.15 2.21 11.50 2.32 11.13 2.56L11.01 2.64L11.18 2.81C11.28 2.91 11.42 3.03 11.50 3.07C11.80 3.23 16.57 4.73 16.71 4.71C16.78 4.70 16.90 4.65 16.96 4.61Z"/></svg>'; // seine Vorlage, vektorisiert
   const TIP_PIN = ["Am Bildschirm anheften · bleibt beim Scrollen und Wechseln stehen", "Lösen · klebt dann wieder hier am Inhalt"];
   const IC_ZETTEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg>';
@@ -252,7 +252,7 @@
     const z = (n.t || "").split("\n"), m = z[i]?.match(LI_RE); if (!m || !m[2]) return;
     z[i] = m[1] + "- " + (/x/i.test(m[4] || "") ? "" : "[x] ") + m[5];
     n.t = z.join("\n"); speichern(true);
-    doms.forEach(o => { if (o.dataset.id === n.id) { $(".zt-text", o).value = n.t; delete o.dataset.ansicht; const nn = n; aussehen(nn, o); } });
+    doms.forEach(o => { if (o.dataset.id === n.id) { $(".zt-text", o).value = n.t; delete o.dataset.ansicht; aussehen(n, o); $(`.zt-cb[data-l="${i}"]`, o)?.classList.add("neu"); } });
     seiteNeu();
   }
 
@@ -267,8 +267,8 @@
   function baueDom(n, key) {
     const d = document.createElement("div");
     d.className = "zt"; d.dataset.id = n.id; d.dataset.key = key;
-    d.innerHTML = `<div class="zt-leiste">${FARBEN.map((f, i) => `<button class="zt-farbe" data-f="${i}" style="background:${f}" aria-label="${FARB_NAME[i]}"></button>`).join("")}<span class="zt-griff"></span><button class="zt-k zt-pin" data-a="pin" aria-label="Am Bildschirm anheften">${IC_PIN}</button><button class="zt-k" data-a="zu" aria-label="Einklappen" data-zt-tip="Einklappen"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button><button class="zt-k" data-a="weg" aria-label="Löschen" data-zt-tip="Löschen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
-      <div class="zt-blatt"><div class="zt-ansicht" aria-hidden="true"></div><textarea class="zt-text" spellcheck="false" placeholder="Notiz …" aria-label="Zettel"></textarea><div class="zt-fuss"></div></div>
+    d.innerHTML = `<div class="zt-papier"><div class="zt-leiste">${FARBEN.map((f, i) => `<button class="zt-farbe" data-f="${i}" style="background:${f}" aria-label="${FARB_NAME[i]}"></button>`).join("")}<span class="zt-griff"></span><button class="zt-k zt-pin" data-a="pin" aria-label="Am Bildschirm anheften">${IC_PIN}</button><button class="zt-k" data-a="zu" aria-label="Einklappen" data-zt-tip="Einklappen"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button><button class="zt-k" data-a="weg" aria-label="Löschen" data-zt-tip="Löschen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
+      <div class="zt-blatt"><div class="zt-ansicht" aria-hidden="true"></div><textarea class="zt-text" spellcheck="false" placeholder="Notiz …" aria-label="Zettel"></textarea><div class="zt-fuss"></div></div></div>
       <button class="zt-ohr" data-a="auf" aria-label="Zettel aufklappen"></button>
       ${["n", "s", "e", "w", "ne", "nw", "se", "sw"].map(g => `<i class="zt-g ${g}" data-g="${g}"></i>`).join("")}`;
     const ta = $(".zt-text", d);
@@ -279,7 +279,7 @@
       if (d.contains(document.activeElement)) return;
       if (!(n.t || "").trim() && Z.includes(n)) { Z = Z.filter(x => x !== n); speichern(true); zeichne(); return; }
       if (aktiv === d) setAktiv(null);
-      d.classList.remove("farben"); delete d.dataset.handGross;
+      delete d.dataset.handGross;
       anpassen(n, d); aussehen(n, d);
     }, 120));
     d.addEventListener("pointerdown", e => druecken(e, n, d));
@@ -331,7 +331,7 @@
     if (!d.dataset.zieht) {
       const ed = d.classList.contains("aktiv") && !d.dataset.handGross; // beim Bearbeiten mindestens etwas größer
       const w = Math.max(ed ? EDIT_W : MIN_W, n.w), h = Math.max(ed ? EDIT_H : MIN_H, n.h);
-      d.style.width = w + "px"; d.style.height = h + "px"; d.classList.toggle("klein", w < 150); d.classList.toggle("eng", w < ENG);
+      d.style.width = w + "px"; d.style.height = h + "px"; d.classList.toggle("klein", w < 150);
     }
     d.classList.toggle("zu", !!n.zu); d.classList.toggle("fest", !!n.fest);
     const pin = $(".zt-pin", d); pin.classList.toggle("an", !!n.fest); pin.dataset.ztTip = TIP_PIN[n.fest ? 1 : 0]; pin.setAttribute("aria-label", n.fest ? "Lösen" : "Am Bildschirm anheften");
@@ -411,8 +411,7 @@
     if (btn) {
       e.preventDefault(); e.stopPropagation();
       if (btn.dataset.f != null) {
-        if (d.classList.contains("eng") && !d.classList.contains("farben")) { d.classList.add("farben"); return; }
-        d.classList.remove("farben"); n.c = +btn.dataset.f; speichern(true); zeichne(); $(".zt-text", d).focus();
+        n.c = +btn.dataset.f; speichern(true); zeichne(); $(".zt-text", d).focus();
       }
       else if (btn.dataset.a === "zu") { n.zu = true; speichern(true); d.classList.add("zu"); document.activeElement?.blur(); setAktiv(null); }
       else if (btn.dataset.a === "weg") loeschen(n);
@@ -455,7 +454,7 @@
         if (g.includes("s")) h = Math.max(MIN_H, start.h + dy);
         if (g.includes("w")) { w = Math.max(MIN_W, start.w - dx); l = start.l + start.w - w; }
         if (g.includes("n")) { h = Math.max(MIN_H, start.h - dy); t = start.t + start.h - h; }
-        d.style.width = w + "px"; d.style.height = h + "px"; d.classList.toggle("klein", w < 150); d.classList.toggle("eng", w < ENG);
+        d.style.width = w + "px"; d.style.height = h + "px"; d.classList.toggle("klein", w < 150);
       }
       d.style.transform = `translate(${l}px,${t}px)`;
     };
