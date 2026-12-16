@@ -7,8 +7,8 @@
   const { $, $$, ic, esc, uid, einst, speichern, anwesend, klasse, niveau, ohneKlasse, FARBEN, FARB_RAND } = KL;
   const FARB_NAME = ["Blau", "Rot", "Grün", "Gelb", "Lila", "Türkis", "Rosa", "Oliv", "Orange", "Grau"];
   const TIERE = ["Igel", "Füchse", "Eulen", "Bienen", "Frösche", "Hasen", "Dachse", "Spechte", "Rehe", "Mäuse", "Biber", "Otter"];
-  const MISCH = [["zufall", "Zufällig", "Ohne Niveaus"], ["gemischt", "Gemischt", "Stärkere und schwächere Kinder in jeder Gruppe – alle Gruppen etwa gleich stark"],
-    ["aehnlich", "Ähnlich stark", "Kinder mit ähnlichem Niveau zusammen"], ["helfer", "Helfer-Paare", "Je ein stärkeres mit einem schwächeren Kind"]];
+  const MISCH = [["zufall", "Zufällig", "ohne Niveaus"], ["gemischt", "Gemischt", "stärkere und schwächere Kinder in jeder Gruppe"],
+    ["aehnlich", "Ähnlich stark", "Kinder mit ähnlichem Niveau zusammen"], ["helfer", "Helfer-Paare", "je ein stärkeres mit einem schwächeren Kind"]];
   /* Würfel statt „Zufällig“: abgerundetes Quadrat mit fünf Augen */
   const WUERFEL = '<rect x="3.5" y="3.5" width="17" height="17" rx="4.2"/>' + [[8.4, 8.4], [15.6, 8.4], [12, 12], [8.4, 15.6], [15.6, 15.6]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.55" fill="currentColor" stroke="none"/>`).join("");
   let el, warnungen = [], zieh = null;
@@ -198,7 +198,7 @@
       </div>
       <div class="kw-dock">
         <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
-        <div class="kw-seg" id="kwGMisch">${MISCH.map(([m, t, tip]) => `<button data-m="${m}" class="${e.misch === m ? "an" : ""}${m === "zufall" ? " kw-g-wuerfel" : ""}" data-tip="${m === "zufall" ? "Zufällig – " + tip.toLowerCase() : tip}" aria-label="${t}" ${m === "helfer" && !(e.art === "groesse" && e.groesse === 2) ? "hidden" : ""}>${m === "zufall" ? ic(WUERFEL) : t}</button>`).join("")}</div>
+        <button class="kw-g-misch ${e.misch === "zufall" ? "wuerfel" : ""}" id="kwGMisch" data-tip="Mischung">${e.misch === "zufall" ? ic(WUERFEL) : esc(MISCH.find(x => x[0] === e.misch)?.[1] || "")}${ic("M7 10l5 5 5-5", ' class="pf"')}</button>
         <button class="kw-knopf haupt gross" id="kwGLos">${ic("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}${n ? "Neu bilden" : "Gruppen bilden"}</button>
         <div class="kw-dock-gruppe">
           <button class="kw-rund" id="kwGTeams" data-tip="Feste Teams">${ic("M6 3h12v18l-6-4-6 4z")}</button>
@@ -235,7 +235,12 @@
       if (e.misch === "helfer" && !(e.art === "groesse" && e.groesse === 2)) e.misch = "gemischt";
       speichern(); zeichne();
     };
-    $("#kwGMisch", el).onclick = ev => { const b = ev.target.closest("button"); if (!b) return; e.misch = b.dataset.m; speichern(); zeichne(); };
+    /* Mischung als kleines Auswahlmenü am Würfel; Helfer-Paare nur bei Paaren */
+    $("#kwGMisch", el).onclick = ev => KL.pop(ev.currentTarget, MISCH.filter(([m]) => m !== "helfer" || (e.art === "groesse" && e.groesse === 2)).map(([m, t, tip]) =>
+      `<button class="kw-pop-eintrag kw-g-mw ${e.misch === m ? "an" : ""}" data-m="${m}">${m === "zufall" ? ic(WUERFEL) : `<i class="kw-g-mw-leer"></i>`}<span><b>${t}</b><small>${tip}</small></span></button>`).join(""), p => {
+      p.classList.add("kw-g-mpop");
+      p.onclick = ev2 => { const b = ev2.target.closest("[data-m]"); if (!b) return; e.misch = b.dataset.m; speichern(); p.remove(); zeichne(); };
+    });
     $("#kwGMehr", el).onclick = ev => KL.pop(ev.currentTarget, `
       <div class="kw-pop-titel">Gruppen</div>
       <div class="kw-pop-zeile"><span>Rest</span><div class="kw-seg klein" data-k="rest"><button data-v="gross" class="${e.rest === "gross" ? "an" : ""}">größere Gruppen</button><button data-v="klein" class="${e.rest === "klein" ? "an" : ""}">kleinere Gruppen</button></div></div>
