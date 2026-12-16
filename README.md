@@ -20,6 +20,8 @@ Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kle
 
 `gemeinsam/sicherung.js` + `sicherung.css` (in allen Fächern im Menü: Sichern & Laden; gleicher Dialog, Teilen über das Teilen-Menü des Geräts) schreibt alle Daten des Geräts in eine JSON-Datei: komplettes `localStorage` (alle Fächer) und alle IndexedDB-Datenbanken (Arbeitsblätter, eigene Bausteine, hochgeladene PDFs als Base64). Läuft automatisch über alles – neue Speicher-Schlüssel oder Datenbanken müssen nicht eingetragen werden. Laden ersetzt die Daten des Geräts und lädt die Seite neu.
 
+**Nur dieses Fach:** Schalter im Dialog (aus den Englisch-Einstellungen heraus schon an). Sichern nimmt dann nur die Daten des Fachs (`FAECHER` in `sicherung.js`: Präfixe `mathe:`/`ableiten:`, `lae.`/`englishApp`, `gsp.` und bei Grundschule die Datenbanken `gsp-arbeitsblatt`, `grundschulportal`), Laden ersetzt nur dieses Fach – auch aus einer Gesamtsicherung. Ist das Gerät auf ein Fach gesperrt (`lernplattform:nur`), gilt das immer, der Schalter fehlt. Neue Speicher-Schlüssel eines Fachs brauchen eines dieser Präfixe. Alte Englisch-Sicherungen (`englisch-fortschritt-….json`) lassen sich weiter laden.
+
 ## Teilen
 
 `gemeinsam/teilen.js` + `teilen.css` (Mathe und Grundschule: Menü → Teilen, Englisch: Einstellungen → Teilen; gleicher Dialog). Link mit QR-Code, wahlweise

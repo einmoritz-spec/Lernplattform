@@ -3,6 +3,8 @@
 //   - localStorage komplett (Einstellungen, Notizen, Zettel, Merkliste, Klassen, Umbenennungen, Fächerwahl, Fortschritt …)
 //   - alle IndexedDB-Datenbanken mit allen Speichern (Arbeitsblätter, eigene Bausteine, hochgeladene PDFs …)
 // Nicht dabei: der Offline-Vorrat (Cache), der lädt sich von selbst neu.
+// „Nur dieses Fach“: Sichern und Laden betreffen nur die Daten eines Fachs, alles andere bleibt unangetastet.
+// Ist das Gerät auf ein Fach gesperrt (Freigabe-Link), gilt das immer – ohne Schalter.
 // Dateien (Blob/File), ArrayBuffer und Datum werden als markierte Objekte ({ __lp: "…" }) in Base64 abgelegt.
 (() => {
   'use strict';
@@ -11,6 +13,18 @@
   const SPERRE = 'lernplattform:nur';
   // Fallback, falls der Browser indexedDB.databases() nicht kennt
   const BEKANNTE_DBS = ['gsp-arbeitsblatt', 'grundschulportal'];
+  // Was zu welchem Fach gehört (localStorage-Präfixe, IndexedDB-Datenbanken). „lernplattform:…“ gehört dem Gerät.
+  const FAECHER = {
+    mathe: { name: 'Mathe', ls: ['mathe:', 'ableiten:'], dbs: [], inhalt: 'Fortschritt, Verlauf und Einstellungen' },
+    englisch: { name: 'Englisch', ls: ['lae.', 'englishApp'], dbs: [], inhalt: 'Fortschritt, Wortliste, Karteikarten, Texte, Einstellungen' },
+    grundschule: { name: 'Grundschule', ls: ['gsp.'], dbs: ['gsp-arbeitsblatt', 'grundschulportal'], inhalt: 'Arbeitsblätter, Zettel, Notizen, Klassen, Einstellungen' },
+  };
+  const gehoert = (fach, k) => FAECHER[fach]?.ls.some((p) => k.startsWith(p));
+  const aktuellesFach = () => {
+    const f = window.LernplattformFachwahl?.fach || location.pathname.split('/').filter(Boolean).find((x) => FAECHER[x]);
+    return FAECHER[f] ? f : '';
+  };
+  const gesperrt = () => { try { const f = localStorage.getItem(SPERRE) || ''; return FAECHER[f] ? f : ''; } catch { return ''; } };
 
   /* ---------- Kodieren ---------- */
   const blobZuB64 = (b) => new Promise((ok, fehl) => {
@@ -111,42 +125,43 @@
 
   /* ---------- Öffentlich ---------- */
   // Größe der Dateien (hochgeladene PDFs u. Ä.), damit man sie wahlweise weglassen kann
-  async function dateiGroesse() {
+  async function dateiGroesse(fach) {
     let n = 0, bytes = 0;
     const zaehle = (v) => {
       if (v == null || typeof v !== 'object') return;
       if (typeof Blob !== 'undefined' && v instanceof Blob) { n++; bytes += v.size; return; }
       if (Array.isArray(v)) v.forEach(zaehle); else if (!(v instanceof Date) && !ArrayBuffer.isView(v) && !(v instanceof ArrayBuffer)) Object.values(v).forEach(zaehle);
     };
-    for (const name of await dbNamen()) {
+    for (const name of (await dbNamen()).filter((n) => !fach || FAECHER[fach].dbs.includes(n))) {
       try { const d = await dbLesen(name); d?.speicher.forEach((s) => s.eintraege.forEach((e) => zaehle(e.w))); } catch { /* egal */ }
     }
     return { anzahl: n, bytes };
   }
 
-  async function erstellen({ mitDateien = true } = {}) {
+  async function erstellen({ mitDateien = true, fach = '' } = {}) {
+    if (fach && !FAECHER[fach]) fach = '';
     const ls = {};
-    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE) ls[k] = localStorage.getItem(k); }
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
     const dbs = [];
-    for (const name of await dbNamen()) {
+    for (const name of (await dbNamen()).filter((n) => !fach || FAECHER[fach].dbs.includes(n))) {
       const d = await dbLesen(name).catch(() => null);
       if (!d) continue;
       for (const s of d.speicher) for (const e of s.eintraege) { e.w = await kodiere(e.w, mitDateien); if ('k' in e) e.k = await kodiere(e.k, mitDateien); }
       dbs.push(d);
     }
-    const daten = { format: FORMAT, version: VERSION, erstellt: new Date().toISOString(), herkunft: location.origin + location.pathname.replace(/[^/]*\/[^/]*$/, ''), mitDateien, localStorage: ls, indexedDB: dbs };
+    const daten = { format: FORMAT, version: VERSION, erstellt: new Date().toISOString(), herkunft: location.origin + location.pathname.replace(/[^/]*\/[^/]*$/, ''), ...(fach ? { fach } : {}), mitDateien, localStorage: ls, indexedDB: dbs };
     return new Blob([JSON.stringify(daten)], { type: 'application/json' });
   }
 
-  function dateiname() {
+  function dateiname(fach) {
     const d = new Date(), z = (n) => String(n).padStart(2, '0');
-    return `Lernplattform-Sicherung ${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())} ${z(d.getHours())}-${z(d.getMinutes())}.json`;
+    return `Lernplattform-Sicherung${fach ? ' ' + FAECHER[fach].name : ''} ${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())} ${z(d.getHours())}-${z(d.getMinutes())}.json`;
   }
 
   async function herunterladen(opt) {
     const blob = await erstellen(opt);
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob); a.download = dateiname();
+    a.href = URL.createObjectURL(blob); a.download = dateiname(opt?.fach);
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 60000);
     return blob.size;
@@ -155,9 +170,31 @@
   async function lesen(datei) {
     let d;
     try { d = JSON.parse(await datei.text()); } catch { throw new Error('Die Datei ist keine gültige Sicherung.'); }
+    d = alteEnglischSicherung(d) || d;
     if (d?.format !== FORMAT || typeof d.localStorage !== 'object') throw new Error('Die Datei ist keine Sicherung der Lernplattform.');
     if (d.version > VERSION) throw new Error('Die Sicherung stammt aus einer neueren Fassung – bitte die App erst aktualisieren.');
+    if (d.fach && !FAECHER[d.fach]) throw new Error('Die Sicherung gehört zu einem unbekannten Fach.');
     return d;
+  }
+
+  // Frühere Einzel-Sicherung aus den Englisch-Einstellungen (englisch-fortschritt-….json) in eine Fach-Sicherung umwandeln
+  function alteEnglischSicherung(o) {
+    if (!o || typeof o !== 'object' || o.format === FORMAT || !(o.app === 'lernapp-englisch' || Array.isArray(o.wordList))) return null;
+    const ls = {}, setze = (k, v) => { if (v != null) ls['lae.' + k] = JSON.stringify(v); };
+    if (Array.isArray(o.wordList)) setze('words', o.wordList.map((w) => ({ en: w.en, de: w.de, source: w.source || '', date: '' })));
+    if (o.dictExtra) setze('dict', o.dictExtra);
+    for (const k of ['progress', 'totals', 'words', 'leitner', 'settings', 'last', 'speed', 'drafts', 'dict', 'mistakes', 'manual', 'texts', 'blitz']) setze(k, o[k]);
+    return { format: FORMAT, version: VERSION, erstellt: o.date || null, fach: 'englisch', mitDateien: true, localStorage: ls, indexedDB: [], alt: true };
+  }
+
+  // Aus einer Sicherung nur den Teil eines Fachs nehmen (auch aus einer Gesamtsicherung)
+  function nurFach(d, fach) {
+    if (!fach) return d;
+    if (d.fach && d.fach !== fach) throw new Error(`Diese Sicherung enthält nur ${FAECHER[d.fach].name}, nicht ${FAECHER[fach].name}.`);
+    const ls = {}; for (const [k, v] of Object.entries(d.localStorage || {})) if (gehoert(fach, k)) ls[k] = v;
+    const dbs = (d.indexedDB || []).filter((x) => FAECHER[fach].dbs.includes(x.name));
+    if (!Object.keys(ls).length && !dbs.length) throw new Error(`Diese Sicherung enthält keine Daten für ${FAECHER[fach].name}.`);
+    return { ...d, fach, localStorage: ls, indexedDB: dbs };
   }
 
   // Kurze Übersicht für die Rückfrage vor dem Einspielen
@@ -179,15 +216,19 @@
     };
   }
 
-  // Ersetzt alle Daten dieses Geräts durch die Sicherung. Danach neu laden.
+  // Ersetzt die Daten dieses Geräts durch die Sicherung. Danach neu laden.
+  // Fach-Sicherung (d.fach): nur die Daten dieses Fachs werden ersetzt, alle anderen bleiben.
   // Ohne mitgesicherte Dateien bleiben die PDFs, die schon auf dem Gerät liegen, erhalten.
   async function wiederherstellen(d) {
-    for (const x of d.indexedDB || []) await dbSchreiben(x);
+    const fach = FAECHER[d.fach] ? d.fach : '';
+    for (const x of d.indexedDB || []) if (!fach || FAECHER[fach].dbs.includes(x.name)) await dbSchreiben(x);
     // Freigabe „nur ein Fach“ gehört zum Gerät: bleibt, wie sie ist, und kommt nie aus einer Sicherung
     const nur = localStorage.getItem(SPERRE);
     const lsSetzen = () => {
-      localStorage.clear();
-      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
+      if (fach) {
+        for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k != null && gehoert(fach, k)) localStorage.removeItem(k); }
+      } else localStorage.clear();
+      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE || (fach && !gehoert(fach, k))) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
       if (nur) localStorage.setItem(SPERRE, nur);
     };
     lsSetzen();
@@ -205,14 +246,16 @@
     teilen: '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>',
   };
   let ov = null, mitDateien = true, bereit = null; // bereit: fertige Datei, falls Teilen eine zweite Berührung braucht
+  let nurFachAn = false; // Schalter „Nur dieses Fach“ (bei gesperrtem Gerät immer an, ohne Schalter)
+  const bereich = () => gesperrt() || (nurFachAn ? aktuellesFach() : '');
 
   function css() {
     if (document.getElementById('lps-css') || !CSS_URL) return;
     const l = document.createElement('link'); l.id = 'lps-css'; l.rel = 'stylesheet'; l.href = CSS_URL; document.head.append(l);
   }
   // Teilen mit Dateien (Android/iPhone/Windows: Teilen-Menü mit Blip, Quick Share, Nearby, AirDrop …)
-  function teilDatei(blob) {
-    const n = dateiname();
+  function teilDatei(blob, fach) {
+    const n = dateiname(fach);
     const kandidaten = [new File([blob], n, { type: 'application/json' }), new File([blob], n.replace(/\.json$/, '.txt'), { type: 'text/plain' })];
     return kandidaten.find((f) => { try { return navigator.canShare?.({ files: [f] }); } catch { return false; } }) || null;
   }
@@ -223,6 +266,7 @@
 
   async function oeffnen(opt = {}) {
     css(); schliessen();
+    nurFachAn = !!opt.nurFach;
     ov = document.createElement('div'); ov.className = 'lps-ov';
     if (opt.akzent) ov.style.setProperty('--lps-a', opt.akzent);
     if (opt.akzentText) ov.style.setProperty('--lps-at', opt.akzentText);
@@ -236,17 +280,20 @@
 
   async function zeichnen(meldung = '') {
     const box = ov?.querySelector('.lps-box'); if (!box) return;
-    const teilen = kannTeilen();
+    const teilen = kannTeilen(), fach = bereich(), F = FAECHER[fach], hier = aktuellesFach();
+    const schalter = !gesperrt() && hier ? `<div class="lps-zeile"><div class="lps-text"><b>Nur ${esc(FAECHER[hier].name)}</b><small>Andere Fächer bleiben beim Laden unverändert</small></div>
+        <label class="lps-schalter"><input type="checkbox" data-lps="nur"${nurFachAn ? ' checked' : ''}><i></i></label></div>` : '';
     box.innerHTML = `<h2>Sichern &amp; Laden</h2>
-      <div class="lps-zeile"><div class="lps-text"><b>Alles sichern</b><small>Arbeitsblätter, Zettel, Notizen, Klassen, Fortschritt, Einstellungen – alle Fächer</small></div>
+      ${schalter}
+      <div class="lps-zeile"><div class="lps-text"><b>${F ? esc(F.name) + ' sichern' : 'Alles sichern'}</b><small>${F ? esc(F.inhalt) : 'Arbeitsblätter, Zettel, Notizen, Klassen, Fortschritt, Einstellungen – alle Fächer'}</small></div>
         <div class="lps-knoepfe">${teilen ? `<button class="lps-k" data-lps="teilen">${IK.teilen}<span>${bereit ? 'Jetzt teilen' : 'Teilen'}</span></button>` : ''}<button class="lps-k lps-p" data-lps="sichern">${IK.ab}<span>Sichern</span></button></div></div>
       <div class="lps-zeile lps-pdf" hidden></div>
-      <div class="lps-zeile"><div class="lps-text"><b>Sicherung laden</b><small>Ersetzt die Daten auf diesem Gerät</small></div>
+      <div class="lps-zeile"><div class="lps-text"><b>Sicherung laden</b><small>${F ? `Ersetzt nur die ${esc(F.name)}-Daten auf diesem Gerät` : 'Ersetzt die Daten auf diesem Gerät'}</small></div>
         <div class="lps-knoepfe"><label class="lps-k">${IK.auf}<span>Datei wählen</span><input type="file" accept=".json,.txt,application/json,text/plain" hidden></label></div></div>
       ${meldung ? `<p class="lps-fuss">${meldung}</p>` : ''}`;
     box.querySelector('[data-lps="sichern"]').onclick = async (e) => {
       const k = e.currentTarget; k.disabled = true; k.querySelector('span').textContent = 'Wird gesichert …';
-      try { const n = await herunterladen({ mitDateien }); zeichnen(`Gesichert · ${gr(n)} · im Download-Ordner`); }
+      try { const n = await herunterladen({ mitDateien, fach }); zeichnen(`Gesichert · ${gr(n)} · im Download-Ordner`); }
       catch (f) { zeichnen(esc('Sichern fehlgeschlagen: ' + (f?.message || f))); }
     };
     const t = box.querySelector('[data-lps="teilen"]');
@@ -255,7 +302,7 @@
       let f = bereit;
       if (!f) {
         t.disabled = true; span.textContent = 'Wird vorbereitet …';
-        try { f = teilDatei(await erstellen({ mitDateien })); } catch (x) { zeichnen(esc('Teilen fehlgeschlagen: ' + (x?.message || x))); return; }
+        try { f = teilDatei(await erstellen({ mitDateien, fach }), fach); } catch (x) { zeichnen(esc('Teilen fehlgeschlagen: ' + (x?.message || x))); return; }
         if (!f) { zeichnen('Diese Datei kann auf diesem Gerät nicht geteilt werden – bitte „Sichern“ nutzen.'); return; }
       }
       try { await navigator.share({ files: [f], title: 'Lernplattform-Sicherung' }); bereit = null; zeichnen(`Geteilt · ${gr(f.size)}`); }
@@ -268,9 +315,12 @@
     };
     box.querySelector('input[type=file]').onchange = async (e) => {
       const f = e.target.files[0]; if (!f) return;
-      try { pruefen(await lesen(f)); } catch (x) { zeichnen(esc(x.message)); }
+      try { pruefen(nurFach(await lesen(f), bereich())); } catch (x) { zeichnen(esc(x.message)); }
     };
-    const g = await dateiGroesse().catch(() => null), z = box.querySelector('.lps-pdf');
+    const nur = box.querySelector('[data-lps="nur"]');
+    if (nur) nur.onchange = (e) => { nurFachAn = e.target.checked; bereit = null; zeichnen(); };
+    if (F && !F.dbs.length) return; // Fach ohne hochgeladene Dateien
+    const g = await dateiGroesse(fach).catch(() => null), z = box.querySelector('.lps-pdf');
     if (g?.anzahl && z && ov) {
       z.hidden = false;
       z.innerHTML = `<div class="lps-text"><b>Hochgeladene PDFs mitsichern</b><small>${g.anzahl} ${g.anzahl === 1 ? 'Datei' : 'Dateien'} · ${gr(g.bytes)}</small></div>
@@ -283,11 +333,12 @@
     const box = ov?.querySelector('.lps-box'); if (!box) return;
     const u = uebersicht(d), zahl = (n, eins, viele) => (n ? `${n} ${n === 1 ? eins : viele}` : '');
     const teile = [zahl(u.blaetter, 'Arbeitsblatt', 'Arbeitsblätter'), zahl(u.bausteine, 'eigener Baustein', 'eigene Bausteine'), zahl(u.zettel, 'Zettel', 'Zettel'),
-      zahl(u.notizen, 'Notiz', 'Notizen'), zahl(u.pdfs, 'PDF', 'PDFs'), u.mathe ? 'Mathe' : '', u.englisch ? 'Englisch' : ''].filter(Boolean);
-    const wann = u.erstellt ? u.erstellt.toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' }) : 'unbekannt';
+      zahl(u.notizen, 'Notiz', 'Notizen'), zahl(u.pdfs, 'PDF', 'PDFs'), u.mathe && !d.fach ? 'Mathe' : '', u.englisch && !d.fach ? 'Englisch' : ''].filter(Boolean);
+    if (d.fach && !teile.length) teile.push(FAECHER[d.fach].inhalt);
+    const wann = u.erstellt && !isNaN(u.erstellt) ? u.erstellt.toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' }) : 'unbekannt';
     box.innerHTML = `<h2>Sicherung laden</h2>
-      <div class="lps-zeile"><div class="lps-text"><b>Sicherung vom ${esc(wann)}</b><small>${esc(teile.join(' · ') || 'Einstellungen')}${u.mitDateien ? '' : ' · ohne hochgeladene PDFs'}</small></div></div>
-      <p class="lps-warn">Alle jetzigen Daten auf diesem Gerät werden durch die Sicherung ersetzt.</p>
+      <div class="lps-zeile"><div class="lps-text"><b>${d.fach ? esc(FAECHER[d.fach].name) + ' · ' : ''}Sicherung vom ${esc(wann)}</b><small>${esc(teile.join(' · ') || 'Einstellungen')}${u.mitDateien ? '' : ' · ohne hochgeladene PDFs'}</small></div></div>
+      <p class="lps-warn">${d.fach ? `Die jetzigen ${esc(FAECHER[d.fach].name)}-Daten auf diesem Gerät werden ersetzt, andere Fächer bleiben.` : 'Alle jetzigen Daten auf diesem Gerät werden durch die Sicherung ersetzt.'}</p>
       <div class="lps-knoepfe lps-ende"><button class="lps-k" data-lps="zurueck"><span>Abbrechen</span></button><button class="lps-k lps-p" data-lps="laden">${IK.auf}<span>Laden</span></button></div>`;
     box.querySelector('[data-lps="zurueck"]').onclick = () => zeichnen();
     box.querySelector('[data-lps="laden"]').onclick = async (e) => {
