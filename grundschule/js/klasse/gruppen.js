@@ -116,7 +116,7 @@
     if (!quellen.size || matchMedia("(prefers-reduced-motion: reduce)").matches || !document.body.animate) { zeichne(true); return; }
     austeilen(quellen);
   }
-  /* Animation (gut 1,5 s): Namen sammeln sich kurz als Stapel in der Mitte und fliegen dann fast gleichzeitig in ihre Gruppen */
+  /* Animation (gut 2 s): Namen sammeln sich kurz als Stapel in der Mitte und werden dann in Runden ausgeteilt (jede Gruppe bekommt gleichzeitig ein Kind) */
   async function austeilen(quellen) {
     laeuft = true; const mein = el;
     const B = $(".kw-buehne", el).getBoundingClientRect(), mx = B.left + B.width / 2, my = B.top + B.height / 2;
@@ -143,17 +143,19 @@
     $$(".kw-g-karte", raster).forEach((karte, gi) => karte.animate([{ opacity: 0, transform: "scale(.88)" }, { opacity: 1, transform: "none" }], { duration: 240, delay: gi * 20, easing: "cubic-bezier(.2,1.3,.4,1)", fill: "backwards" }));
     /* reihum: erst jede Gruppe ihr erstes Kind, dann das zweite … */
     const reihe = []; const maxL = Math.max(0, ...gruppen.map(g => g.length));
-    for (let j = 0; j < maxL; j++) gruppen.forEach(g => g[j] && reihe.push(g[j].dataset.id));
-    const takt = Math.min(22, 320 / Math.max(1, reihe.length)), vor = 120; // fast gleichzeitig – niemand soll auf „sein“ Kind warten
+    const runde = new Map();
+    for (let j = 0; j < maxL; j++) gruppen.forEach((g, gi) => { if (g[j]) { reihe.push(g[j].dataset.id); runde.set(g[j].dataset.id, j + gi * .12); } });
+    const takt = Math.min(190, 900 / Math.max(1, maxL)), vor = 120; // in Runden: alle Gruppen bekommen gleichzeitig ein Kind, Runde für Runde
     let offen = reihe.length;
     const fertig = () => { if (--offen <= 0) { raster.classList.remove("verteilt"); flugWeg(); } };
     reihe.forEach((id, i) => {
       const z = ziele.get(id), f = flug.get(id);
       const an = () => { z.li.classList.add("da"); f?.d.remove(); fertig(); };
-      if (!f) { setTimeout(an, vor + i * takt); return; }
+      const wann = vor + runde.get(id) * takt;
+      if (!f) { setTimeout(an, wann); return; }
       flug.delete(id);
       const a = f.d.animate([f.ende, { left: z.r.left + "px", top: z.r.top + "px", width: z.r.width + "px", height: z.r.height + "px", fontSize: z.fs + "px", transform: "rotate(0deg)" }],
-        { duration: 480, delay: vor + i * takt, easing: "cubic-bezier(.3,1.2,.45,1)", fill: "both" });
+        { duration: 400, delay: wann, easing: "cubic-bezier(.3,1.2,.45,1)", fill: "both" });
       f.d.style.zIndex = 96 + i;
       a.onfinish = an; a.oncancel = fertig;
     });
