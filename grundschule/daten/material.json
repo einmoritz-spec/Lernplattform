@@ -2386,5 +2386,221 @@
  "rsg:5": {
   "titel": "Kanten von Körpern markieren (Kl. 2)",
   "bild": "bilder/material/rsg-5.webp"
+ },
+ "kws:1": {
+  "titel": "Alle Vögel sind schon da",
+  "bild": "bilder/material/kws-1.webp"
+ },
+ "kws:2": {
+  "titel": "Der Kuckuck und der Esel",
+  "bild": "bilder/material/kws-2.webp"
+ },
+ "kws:3": {
+  "titel": "Kuckuck, Kuckuck, ruft’s aus dem Wald",
+  "bild": "bilder/material/kws-3.webp"
+ },
+ "kws:4": {
+  "titel": "Summ, summ, summ",
+  "bild": "bilder/material/kws-4.webp"
+ },
+ "kws:5": {
+  "titel": "Die Vogelhochzeit",
+  "bild": "bilder/material/kws-5-1.webp",
+  "bilder": [
+   "bilder/material/kws-5-1.webp",
+   "bilder/material/kws-5-2.webp"
+  ]
+ },
+ "kws:6": {
+  "titel": "Grün, grün, grün sind alle meine Kleider",
+  "bild": "bilder/material/kws-6-1.webp",
+  "bilder": [
+   "bilder/material/kws-6-1.webp",
+   "bilder/material/kws-6-2.webp"
+  ]
+ },
+ "kws:7": {
+  "titel": "Ein Männlein steht im Walde",
+  "bild": "bilder/material/kws-7.webp"
+ },
+ "kws:8": {
+  "titel": "Ich geh’ mit meiner Laterne",
+  "bild": "bilder/material/kws-8.webp"
+ },
+ "kws:9": {
+  "titel": "Laterne, Laterne",
+  "bild": "bilder/material/kws-9.webp"
+ },
+ "kws:10": {
+  "titel": "Sankt Martin, Sankt Martin",
+  "bild": "bilder/material/kws-10.webp"
+ },
+ "kws:11": {
+  "titel": "Lasst uns froh und munter sein",
+  "bild": "bilder/material/kws-11.webp"
+ },
+ "kws:12": {
+  "titel": "Leise rieselt der Schnee",
+  "bild": "bilder/material/kws-12.webp"
+ },
+ "kws:13": {
+  "titel": "Morgen, Kinder, wird’s was geben",
+  "bild": "bilder/material/kws-13.webp"
+ },
+ "kws:14": {
+  "titel": "O Tannenbaum",
+  "bild": "bilder/material/kws-14.webp"
+ },
+ "kws:15": {
+  "titel": "Schneeflöckchen, Weißröckchen",
+  "bild": "bilder/material/kws-15.webp"
+ },
+ "kws:16": {
+  "titel": "Still, still, still",
+  "bild": "bilder/material/kws-16.webp"
+ },
+ "kws:17": {
+  "titel": "Stille Nacht, Heilige Nacht",
+  "bild": "bilder/material/kws-17.webp"
+ },
+ "kws:18": {
+  "titel": "Ihr Kinderlein kommet",
+  "bild": "bilder/material/kws-18-1.webp",
+  "bilder": [
+   "bilder/material/kws-18-1.webp",
+   "bilder/material/kws-18-2.webp"
+  ]
+ },
+ "kws:19": {
+  "titel": "Es war eine Mutter",
+  "bild": "bilder/material/kws-19.webp"
+ },
+ "kws:20": {
+  "titel": "Alle meine Entchen",
+  "bild": "bilder/material/kws-20.webp"
+ },
+ "kws:21": {
+  "titel": "Auf uns’rer Wiese gehet was",
+  "bild": "bilder/material/kws-21.webp"
+ },
+ "kws:22": {
+  "titel": "Fuchs, du hast die Gans gestohlen",
+  "bild": "bilder/material/kws-22.webp"
+ },
+ "kws:23": {
+  "titel": "Kommt ein Vogel geflogen",
+  "bild": "bilder/material/kws-23.webp"
+ },
+ "kws:24": {
+  "titel": "Wer hat die schönsten Schäfchen",
+  "bild": "bilder/material/kws-24.webp"
+ },
+ "kws:25": {
+  "titel": "Häschen in der Grube",
+  "bild": "bilder/material/kws-25.webp"
+ },
+ "kws:26": {
+  "titel": "Die Affen rasen durch den Wald",
+  "bild": "bilder/material/kws-26.webp"
+ },
+ "kws:27": {
+  "titel": "Auf der Mauer, auf der Lauer",
+  "bild": "bilder/material/kws-27.webp"
+ },
+ "kws:28": {
+  "titel": "Bruder Jakob",
+  "bild": "bilder/material/kws-28.webp"
+ },
+ "kws:29": {
+  "titel": "Froh zu sein bedarf es wenig",
+  "bild": "bilder/material/kws-29.webp"
+ },
+ "kws:30": {
+  "titel": "Es tanzt ein Bi-Ba-Butzemann",
+  "bild": "bilder/material/kws-30-1.webp",
+  "bilder": [
+   "bilder/material/kws-30-1.webp",
+   "bilder/material/kws-30-2.webp"
+  ]
+ },
+ "kws:31": {
+  "titel": "Taler, Taler, du musst wandern",
+  "bild": "bilder/material/kws-31.webp"
+ },
+ "kws:32": {
+  "titel": "Jetzt fahr’n wir über’n See",
+  "bild": "bilder/material/kws-32.webp"
+ },
+ "kws:33": {
+  "titel": "Widele wedele",
+  "bild": "bilder/material/kws-33.webp"
+ },
+ "kws:34": {
+  "titel": "Hoppe, hoppe Reiter",
+  "bild": "bilder/material/kws-34.webp"
+ },
+ "kws:35": {
+  "titel": "Backe, backe Kuchen",
+  "bild": "bilder/material/kws-35.webp"
+ },
+ "kws:36": {
+  "titel": "Lirum Larum Löffelstiel",
+  "bild": "bilder/material/kws-36.webp"
+ },
+ "kws:37": {
+  "titel": "Die Handwerker",
+  "bild": "bilder/material/kws-37.webp"
+ },
+ "kws:38": {
+  "titel": "Jack saß in der Küche",
+  "bild": "bilder/material/kws-38.webp"
+ },
+ "kws:39": {
+  "titel": "Hänschen klein",
+  "bild": "bilder/material/kws-39.webp"
+ },
+ "kws:40": {
+  "titel": "Hänsel und Gretel",
+  "bild": "bilder/material/kws-40.webp"
+ },
+ "kws:41": {
+  "titel": "O du lieber Augustin",
+  "bild": "bilder/material/kws-41.webp"
+ },
+ "kws:42": {
+  "titel": "Das Wandern ist des Müllers Lust",
+  "bild": "bilder/material/kws-42-1.webp",
+  "bilder": [
+   "bilder/material/kws-42-1.webp",
+   "bilder/material/kws-42-2.webp"
+  ]
+ },
+ "kws:43": {
+  "titel": "Es klappert die Mühle am rauschenden Bach",
+  "bild": "bilder/material/kws-43-1.webp",
+  "bilder": [
+   "bilder/material/kws-43-1.webp",
+   "bilder/material/kws-43-2.webp"
+  ]
+ },
+ "kws:44": {
+  "titel": "Die Gedanken sind frei",
+  "bild": "bilder/material/kws-44.webp"
+ },
+ "kws:45": {
+  "titel": "Der Mond ist aufgegangen",
+  "bild": "bilder/material/kws-45-1.webp",
+  "bilder": [
+   "bilder/material/kws-45-1.webp",
+   "bilder/material/kws-45-2.webp"
+  ]
+ },
+ "kws:46": {
+  "titel": "Schlaf, Kindlein, schlaf",
+  "bild": "bilder/material/kws-46.webp"
+ },
+ "kws:47": {
+  "titel": "Weißt du, wie viel’ Sternlein stehen",
+  "bild": "bilder/material/kws-47.webp"
  }
 }

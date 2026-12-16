@@ -145,7 +145,8 @@
     const links = ["So geht's", "Varianten", "Tipps", "Druckvorlagen"].filter(t => ab[t]).map(t => abschnitt(ab[t])).join("");
     const rechts = (e.kinder?.length ? `<section class="kl-kinder"><h3>Für die Kinder</h3><ul>${e.kinder.map(k => `<li>${k}</li>`).join("")}</ul>
         <button class="kl-tafelknopf" data-tafel>${IC.tafel}An der Tafel zeigen</button>
-        ${e.kategorie === "spiele" || (e.auch || []).some(a => a[0] === "spiele") ? `<button class="kl-tafelknopf kl-blatt" data-baustein='${JSON.stringify({ typ: "klspiel", d: { spiele: [e.id] } })}'>${IC.blatt}Anleitung aufs Arbeitsblatt</button>` : ""}</section>` : "")
+        ${e.kategorie === "spiele" || (e.auch || []).some(a => a[0] === "spiele") ? `<button class="kl-tafelknopf kl-blatt" data-baustein='${JSON.stringify({ typ: "klspiel", d: { spiele: [e.id] } })}'>${IC.blatt}Anleitung aufs Arbeitsblatt</button>` : ""}
+        ${e.blatt ? `<button class="kl-tafelknopf kl-blatt" data-baustein='${JSON.stringify({ typ: e.blatt, d: {} })}'>${IC.blatt}Karten aufs Arbeitsblatt</button>` : ""}</section>` : "")
       + ["Wozu", "Grenzen"].filter(t => ab[t]).map(t => abschnitt(ab[t])).join("")
       + e.abschnitte.filter(a => !["So geht's", "Varianten", "Tipps", "Druckvorlagen", "Wozu", "Grenzen"].includes(a.titel)).map(abschnitt).join("");
     const abc = e.abc ? `<section class="kl-ab kl-abc-liste"><h3>Das ABC</h3><div>${e.abc.map(([b, t], i) => `<span class="c${i % 5}"><b>${b}</b>${esc(t)}</span>`).join("")}</div></section>` : "";

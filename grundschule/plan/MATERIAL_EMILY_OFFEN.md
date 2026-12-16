@@ -67,7 +67,8 @@
 - S. 9: Hoffmann von Fallersleben „(1789 – 1874)“ (→ 1798–1874).
 - S. 6: „Alle meine Entchen – Text: Ernst Anschütz“ (gilt als Volkslied – prüfen); S. 32: „Fuchs, du hast die Gans gestohlen – Melodie: Ernst Anschütz (1824)“ (Melodie ist eine Volksweise; Anschütz schrieb den Text – prüfen).
 - „Meldie“ (S. 35), „Volkweise“ (S. 58), Inhaltsverzeichnis „Hänschen Klein“, „Morgen, Kinder wird‘s“ (Komma fehlt: „Morgen, Kinder, wird's was geben“), doppelte Melodie-Angabe (S. 31, 55), Ebel „um 1900“ (S. 46; Lied 1895).
-- Nicht verwenden: „Drei Chinesen mit dem Kontrabass“ (Stereotyp).
+- Nicht verwenden: „Drei Chinesen mit dem Kontrabass“ (Stereotyp), „Mariechen saß auf einem Stein“ (S. 48, Ballade: Mariechen stirbt durch den Säbel des Ritters).
+- **Berichtigt in Lesefassung und Druckvorlagen** (gemeinfrei): S. 9 Lebensdaten 1798–1874, S. 35 „Melodie“, S. 58 „Volksweise“, Titel S. 34 „Hänschen klein“, S. 49 „Morgen, Kinder, wird‘s was geben“. Nicht geändert (nur Hinweis): Urheberangaben S. 6/32, Ebel „um 1900“, doppelte Melodie-Angaben.
 
 **forscher Herbst 2023 (aussortiert, KI)**
 - S. 2 und S. 12–15: KI-generierte Bilder/Texte (ausdrücklich angegeben).

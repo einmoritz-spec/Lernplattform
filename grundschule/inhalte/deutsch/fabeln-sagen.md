@@ -5,6 +5,7 @@ klassen: 3, 4
 kurz: Tiere mit menschlichen Eigenschaften, eine Lehre – und Sagen aus der Heimat.
 lehrplan: lsa-d34-textwissen, he-d-textformen, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/fabel.svg
+buch: khm 33
 schlagworte: Fabel, Äsop, Lehre, Moral, Fuchs und Rabe, Sage, Heimatsage, Rübezahl, Rattenfänger, Brocken, Kyffhäuser
 ---
 ## Sachinfo
@@ -67,6 +68,9 @@ Eine **Sage** erzählt von einem echten Ort – vielleicht sogar in deiner Nähe
 - **Sagenbuch der Region:** Kinder sammeln Sagen von Eltern und Großeltern.
 - **Sagen illustrieren:** Plakate und Bilder.
 - **Vergleich Fabel – Märchen – Sage:** Merkmale in einer Tabelle sammeln.
+
+### Aus der „Lernwerkstatt Märchen, Fabeln & Sagen“ (Kohl) [[khm 33]]
+- **Der Löwe und die Maus ordnen:** Die Fabel in zehn Sätzen in die richtige Reihenfolge bringen und danach mit eigenen Worten nacherzählen – als Vorlage im Arbeitsblatt-Baustein „Geschichte ordnen“.
 
 ## Spiele und Methoden
 - **Wer bin ich?** Tiere raten (aus Eigenschaften).

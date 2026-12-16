@@ -5,6 +5,7 @@ klassen: 1, 2, 3
 kurz: Merkmale von Märchen, Grimms Märchen, Märchen nacherzählen, verändern und spielen.
 lehrplan: lsa-d12-textwissen, lsa-d34-textwissen, he-d-textformen, he-d-lesarten, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/maerchen.svg
+buch: khm 5–6, 32
 schlagworte: Märchen, Brüder Grimm, Märchenmerkmale, Es war einmal, Gut und Böse, Zauber, magische Zahlen, Volksmärchen, Kunstmärchen
 ---
 ## Sachinfo
@@ -60,6 +61,10 @@ Am Ende siegt fast immer **das Gute**.
 - **Märchen umschreiben:** Aus anderer Perspektive (Wolf erzählt Rotkäppchen).
 - **Märchenwald-Raum:** Klassenzimmer verwandeln.
 - **Märchen und Brüder Grimm:** Biografie, Sammelarbeit, Hessen-Bezug (Kassel, Marburg, Steinau) im Kontext Heimat.
+
+### Aus der „Lernwerkstatt Märchen, Fabeln & Sagen“ (Kohl) [[khm 5–6, 32]]
+- **Wer wird Märchen(rätsel)könig?** 36 Inhaltskarten und die passenden Titelkarten: Inhaltskarte vorlesen, wer den passenden Titel hat, „sticht“. Varianten: Memory, Titel ohne Vokale raten, Schlagzeilen zu Märchen erfinden („Verwöhnter Prinz sucht adlige Ehefrau!“). [Spielregeln und Varianten](#/gestalten/klassenleben/spiele/maerchenraetsel) – die Karten gibt es als Arbeitsblatt-Baustein „Märchenrätsel“.
+- **Die Zettel-Methode:** Auf zehn Zetteln stichwortartig je eine Idee zur eigenen Geschichte notieren, ausschneiden, in eine sinnvolle Reihenfolge bringen und dann das Märchen in ganzen Sätzen aufschreiben. [[khm 32]]
 
 ## Spiele und Methoden
 - **Märchen-Memory:** Figuren und Gegenstände.

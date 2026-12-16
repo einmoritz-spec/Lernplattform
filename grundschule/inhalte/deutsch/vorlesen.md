@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Genau, schnell und betont lesen – Lautleseverfahren, Vorlesen mit Ausdruck.
 lehrplan: lsa-d12-lesen-basal, lsa-d34-lesen-basal, he-d-redebeitraege, th26-d-14, th26-d-praesentieren, th10-d-6, kmk-d-le1, kmk-d-sz4, kmk-d-tm5
 bild: deutsch/vorlesen.svg
-buch: lsb 4, 7–18, 21–41
+buch: lsb 4, 7–18, 21–41 | khm 18
 schlagworte: Leseflüssigkeit, Lautlesen, Lautleseverfahren, Lesetandem, Lesegeschwindigkeit, betont vorlesen, Intonation, Vorlesewettbewerb
 ---
 ## Sachinfo
@@ -98,6 +98,11 @@ Beim Vorlesen hebst du die Stimme bei einem **Fragezeichen**. Mach bei einem **P
 - **Lesepatenschaften:** Ältere Kinder lesen jüngeren vor. [[ohne Beleg]]
 - **Lesen im Kreis:** Reihum ein Satz. [[ohne Beleg]]
 - **Bilderbuchkino:** Bilderbuch mit Beamer, ein Kind liest vor. [[ohne Beleg]]
+### Vorlesespiele (Kohl) [[khm 18]]
+- **Wer wird Lesekönig?** Vorher sagen, wie viele Sätze man fehlerfrei vorliest; wer es schafft, bekommt so viele Punkte. [Spielregeln](#/gestalten/klassenleben/spiele/lesekoenig)
+- **Wörter raten:** Beim Vorlesen eine Pause machen – wer das nächste Wort zuerst nennt, bekommt einen Punkt. [Spielregeln](#/gestalten/klassenleben/spiele/woerter-raten)
+- **Das Fehler-Spiel:** Beim Vorlesen Fehler einbauen; wer „Stopp!“ ruft und den Fehler nennt, bekommt einen Punkt. [Spielregeln](#/gestalten/klassenleben/spiele/fehler-spiel)
+
 ## Spiele und Methoden
 - **Betonungsspiel:** Satz in verschiedenen Gefühlen lesen (froh, traurig, wütend). [[ohne Beleg]]
 - **Leseraten:** Ein Kind liest, die anderen raten die Figur. [[ohne Beleg]]
