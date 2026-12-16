@@ -183,6 +183,14 @@ def main():
         if e["id"] in gesehen: fehler.append(f"doppelte id {e['id']}")
         gesehen.add(e["id"])
     ZIEL.write_text(json.dumps({"kategorien": kategorien, "eintraege": eintraege}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # Spielkarten für den Arbeitsblatt-Baustein „Spielanleitung“: Spiele (auch über „auch“) mit „Für die Kinder“, Text ohne Auszeichnung
+    rein = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t)).strip()
+    karten = [{"id": e["id"], "titel": e["titel"], "unter": e["unter"] if e["kategorie"] == "spiele" else next(a[1] for a in e["auch"] if a[0] == "spiele"),
+               "kinder": [rein(k) for k in e["kinder"]]}
+              for e in eintraege if e.get("kinder") and (e["kategorie"] == "spiele" or any(a[0] == "spiele" for a in e.get("auch", [])))]
+    (ROOT / "js" / "blatt" / "klassenleben-karten.js").write_text(
+        "/* erzeugt von tools/klassenleben.py – Spielkarten (Für die Kinder) für den Baustein „Spielanleitung“ */\nwindow.AB = window.AB || {};\nAB.KL_KARTEN = "
+        + json.dumps(karten, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     print(f"Klassenleben: {len(eintraege)} Einträge")
     for f in fehler: print("FEHLER Klassenleben:", f)
     return fehler

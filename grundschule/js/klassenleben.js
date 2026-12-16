@@ -20,6 +20,7 @@
     klasse: SVG('<path d="M4 19V8l8-4 8 4v11"/><path d="M9 19v-5h6v5"/>'),
     raum: SVG('<path d="M4 20V4h16v16z"/><path d="M4 14h5v6M15 4v6h5"/>'),
     raster: SVG('<rect x="3" y="4" width="18" height="13" rx="1.6"/><path d="M12 4v13M8 21h8M12 17v4"/>'),
+    blatt: SVG('<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/>'),
     extern: SVG('<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
   };
   const WIRKUNG = { aktivierend: "macht wach", konzentrierend: "fördert Konzentration", beruhigend: "beruhigt" };
@@ -143,7 +144,8 @@
     const ab = Object.fromEntries(e.abschnitte.map(a => [a.titel, a]));
     const links = ["So geht's", "Varianten", "Tipps", "Druckvorlagen"].filter(t => ab[t]).map(t => abschnitt(ab[t])).join("");
     const rechts = (e.kinder?.length ? `<section class="kl-kinder"><h3>Für die Kinder</h3><ul>${e.kinder.map(k => `<li>${k}</li>`).join("")}</ul>
-        <button class="kl-tafelknopf" data-tafel>${IC.tafel}An der Tafel zeigen</button></section>` : "")
+        <button class="kl-tafelknopf" data-tafel>${IC.tafel}An der Tafel zeigen</button>
+        ${e.kategorie === "spiele" || (e.auch || []).some(a => a[0] === "spiele") ? `<button class="kl-tafelknopf kl-blatt" data-baustein='${JSON.stringify({ typ: "klspiel", d: { spiele: [e.id] } })}'>${IC.blatt}Anleitung aufs Arbeitsblatt</button>` : ""}</section>` : "")
       + ["Wozu", "Grenzen"].filter(t => ab[t]).map(t => abschnitt(ab[t])).join("")
       + e.abschnitte.filter(a => !["So geht's", "Varianten", "Tipps", "Druckvorlagen", "Wozu", "Grenzen"].includes(a.titel)).map(abschnitt).join("");
     const abc = e.abc ? `<section class="kl-ab kl-abc-liste"><h3>Das ABC</h3><div>${e.abc.map(([b, t], i) => `<span class="c${i % 5}"><b>${b}</b>${esc(t)}</span>`).join("")}</div></section>` : "";

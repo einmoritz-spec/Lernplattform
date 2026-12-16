@@ -2317,3 +2317,8 @@ button.pv-kz.eigen:hover{background:var(--flaeche);color:var(--akzent)}
 .ab-wspiele img{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:7px;display:block}
 .ab-wspiele span{padding:0 3px 2px}
 .ab-wspiele b{position:absolute;top:7px;left:7px;min-width:18px;height:18px;border-radius:9px;background:var(--akzent);color:#fff;font-size:11px;display:grid;place-items:center}
+/* Spielanleitung (Klassenleben): Spiele als Chips, gruppiert nach Unterbereich */
+.ab-klsp-gr small{display:block;margin:6px 0 3px;font-size:11px;color:var(--grau)}
+.ab-klsp{display:flex;flex-wrap:wrap;gap:5px}
+.ab-klsp button{padding:3px 9px;border:1px solid var(--linie);border-radius:999px;background:var(--karte);font-size:12px;color:inherit;opacity:.6}
+.ab-klsp button.an{opacity:1;border-color:var(--akzent);box-shadow:inset 0 0 0 1px var(--akzent)}
