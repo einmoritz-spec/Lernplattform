@@ -499,9 +499,21 @@ body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4vw,120px)}
   .kw-tp-zeile .kw-seg,.kw-tp-zeile .kw-tp-zeit{grid-column:2/-1}
   .kw-tp-zeile .kw-tp-bed{grid-row:1;grid-column:3}
   .kw-vl a span{display:none}
-  /* schmal: Leiste links verankern, damit sie nie unter Vollbild- und Schließen-Knopf rutscht */
-  .kw-vl{left:max(10px,env(safe-area-inset-left));right:auto;margin-inline:0;max-width:calc(100vw - 140px)}
-  .kw-vl a{padding:0 8px}
+  /* Tablet: Leiste mittig, auf beiden Seiten Platz für Vollbild- und Schließen-Knopf, damit sie nie darunter rutscht */
+  .kw-vl{max-width:calc(100vw - 2 * 130px)}
+  .kw-vl a{padding:0 10px}
+}
+@media (max-width:600px){
+  body{--kw-xb:44px}
+  .kw-x{right:max(10px,env(safe-area-inset-right));gap:6px}
+  .kw-x button{width:var(--kw-xb);height:var(--kw-xb)}
+  .kw-vl{left:max(10px,env(safe-area-inset-left));right:calc(max(10px,env(safe-area-inset-right)) + var(--kw-xn,2) * (var(--kw-xb) + 6px) + 2px);
+    width:auto;max-width:none;margin-inline:0;height:var(--kw-xb);box-sizing:border-box;padding:3px;border-radius:16px}
+  .kw-vl nav{flex:1;min-width:0}
+  .kw-vl a{flex:1 1 0;min-width:0;justify-content:center;padding:0;height:36px}
+  /* Klassenwahl nur als Symbol, das unsichtbare Auswahlfeld liegt darüber */
+  .kw-vl .kw-klassenwahl{flex:none;position:relative;width:34px;height:36px;justify-content:center;padding:0;margin-left:2px}
+  .kw-vl .kw-klassenwahl select{position:absolute;inset:0;opacity:0;width:100%}
 }
 @media (max-width:600px){
   .kw-seite{padding:12px}

@@ -104,6 +104,7 @@
     x.innerHTML = `${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
       <button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`;
     $("#kwKlasse", l)?.addEventListener("change", e => { D.aktiv = e.target.value; speichern(); zeige(aktivW, ctx); });
+    x.style.setProperty("--kw-xn", x.querySelectorAll("button").length); l.style.setProperty("--kw-xn", x.querySelectorAll("button").length);
     $(".kw-x-zu", x).onclick = verlassen;
     $(".kw-x-voll", x)?.addEventListener("click", () => echt(!fsEl()));
   }
