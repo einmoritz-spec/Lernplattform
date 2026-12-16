@@ -3881,11 +3881,21 @@ function linGriffe() {
   $$(".ab-lgriff, .ab-lfl").forEach(e => e.remove());
   if (!wahl || geteilt) return;
   const st = stueckVon(wahl); if (!st || st.r.zieh) return;
-  const ban = $(`.ab-bs[data-id="${CSS.escape(wahl)}"]`); if (!ban) return;
-  const br = ban.getBoundingClientRect();
-  $$(`#abSeiten rect[data-lin="${CSS.escape(wahl)}"][data-lk]`).forEach(r => {
+  const id = CSS.escape(wahl);
+  $$(`#abSeiten rect[data-lin="${id}"][data-lk]`).forEach(r => {
     const q = r.getBoundingClientRect(); if (q.width < 4) return;
-    const g = document.createElement("span"); g.className = "ab-lgriff" + (linAktiv === r.dataset.lk ? " aktiv" : ""); g.dataset.lk = r.dataset.lk; g.dataset.lr = r.dataset.lr;
+    /* geht der Baustein über mehrere Seiten, steckt jede Fläche in jedem Seitenstück (abgeschnitten):
+       Griff nur dort, wo das Ende der Fläche wirklich zu sehen ist */
+    const ban = [...(r.closest(".ab-seite")?.querySelectorAll(`.ab-bs[data-id="${id}"]`) || [])]
+      .find(e => { const a = e.getBoundingClientRect(); return q.bottom >= a.top + 2 && q.bottom <= a.bottom + 1; });
+    if (!ban) return;
+    const br = ban.getBoundingClientRect();
+    /* endet die Fläche am unteren Rand des Bausteins, lag der Rand-Griff (Anzahl) genau darunter –
+       zwei Griffe übereinander mit verschiedener Wirkung: unten gilt dann nur der Linien-Griff (Anzahl bleibt oben ziehbar) */
+    const u = ban.querySelector(".ab-unten");
+    let fest = false;
+    if (u) { const a = u.getBoundingClientRect(); if (Math.abs(a.top - q.bottom) < 16 && a.left < q.right && a.right > q.left) { u.remove(); fest = true; } }
+    const g = document.createElement("span"); g.className = "ab-lgriff" + (linAktiv === r.dataset.lk ? " aktiv" : "") + (fest ? " fest" : ""); g.dataset.lk = r.dataset.lk; g.dataset.lr = r.dataset.lr;
     g.dataset.zl = (doc.bs.find(x => x.id === wahl)?.zlm?.[r.dataset.lk]) || 0;
     Object.assign(g.style, { left: q.left - br.left + q.width / 2 - 20 + "px", top: q.bottom - br.top - 4 + "px" });
     const fl = document.createElement("span"); fl.className = "ab-lfl";
