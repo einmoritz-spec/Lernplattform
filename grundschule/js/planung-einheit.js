@@ -25,6 +25,7 @@
     const { esc, IC, $, $$, C, LIT, themaVon, sLink, FACHNAME, speichern } = L();
     const G = LIT.gus, t = themaVon(e), fach = t?.fach || e.fach;
     let td = null; if (t) { try { td = await C.thema(t.fach, t.id); } catch { } }
+    await window.ZielWerkstatt.laden();
     const ph = G.phasen.find(x => x.nr === e.phase) || G.phasen[0];
     const boxen = ph.boxen.map(k => G.boxen.find(b => b.kap === k)).filter(Boolean);
     const stunden = (e.stunden || []).map(L().fuer).filter(Boolean);
@@ -69,13 +70,14 @@
     felder.oninput = x => {
       const f = x.target.closest("[data-feld]"); if (f) { e.felder[f.dataset.feld] = f.innerText.trim(); aendern(); return; }
       const k = x.target.closest("[data-klafki]"); if (k) { (e.klafki[k.dataset.klafki] ||= {}).text = k.innerText.trim(); aendern(); return; }
-      const li = x.target.closest("[data-li]"); if (li) { const [id, i] = li.dataset.li.split("|"); liste(e, id)[+i] = li.innerText.trim(); aendern(); }
+      const li = x.target.closest("[data-li]"); if (li) { const [id, i] = li.dataset.li.split("|"); liste(e, id)[+i] = li.innerText.trim(); if (id === "lernziele") { const r = li.parentElement.querySelector(".pl-lz-r"); if (r) r.innerHTML = window.ZielWerkstatt.ring(li.innerText, fach); } aendern(); }
     };
     felder.onkeydown = x => {
       const li = x.target.closest("[data-li]"); if (!li) return;
       const [id, i] = li.dataset.li.split("|"), l = liste(e, id);
-      if (x.key === "Enter") { x.preventDefault(); l.splice(+i + 1, 0, ""); aendern(true); $$(`[data-li^="${id}|"]`, el)[+i + 1]?.focus(); }
-      if (x.key === "Backspace" && !li.innerText.trim() && l.length > 1) { x.preventDefault(); l.splice(+i, 1); aendern(true); $$(`[data-li^="${id}|"]`, el)[Math.max(0, +i - 1)]?.focus(); }
+      const lm = id === "lernziele" ? ((e.listenMeta ||= {}).lernziele ||= []) : null;
+      if (x.key === "Enter") { x.preventDefault(); l.splice(+i + 1, 0, ""); lm?.splice(+i + 1, 0, {}); aendern(true); $$(`[data-li^="${id}|"]`, el)[+i + 1]?.focus(); }
+      if (x.key === "Backspace" && !li.innerText.trim() && l.length > 1) { x.preventDefault(); l.splice(+i, 1); lm?.splice(+i, 1); aendern(true); $$(`[data-li^="${id}|"]`, el)[Math.max(0, +i - 1)]?.focus(); }
     };
     felder.onclick = x => {
       const nimm = a => x.target.closest(`[data-${a}]`);
@@ -88,6 +90,10 @@
       else if ((b = nimm("kompneu"))) kompetenzWaehlen(b, e, () => aendern(true));
       else if ((b = nimm("modul"))) { const m = b.dataset.modul; e.module = e.module.includes(m) ? e.module.filter(y => y !== m) : [...e.module, m].sort(); aendern(true); }
       else if ((b = nimm("stneu"))) { stundeAnlegen(e); aendern(true); }
+      else if ((b = nimm("zwl"))) {
+        const i = +b.dataset.zwl, l = liste(e, "lernziele"), lm = ((e.listenMeta ||= {}).lernziele ||= []);
+        window.ZielWerkstatt.oeffnen({ titel: `Lernziel ${i + 1}`, text: l[i], meta: lm[i], fach, td, speichern: (txt, m) => { l[i] = txt; lm[i] = m; aendern(true); } });
+      }
       else if ((b = nimm("sthoch")) && +b.dataset.sthoch > 0) { const i = +b.dataset.sthoch; [e.stunden[i - 1], e.stunden[i]] = [e.stunden[i], e.stunden[i - 1]]; aendern(true); }
       else if ((b = nimm("strunter")) && +b.dataset.strunter < e.stunden.length - 1) { const i = +b.dataset.strunter; [e.stunden[i + 1], e.stunden[i]] = [e.stunden[i], e.stunden[i + 1]]; aendern(true); }
       else if ((b = nimm("stlos"))) { x.preventDefault(); const id = b.dataset.stlos; e.stunden = e.stunden.filter(y => y !== id); const p = L().fuer(id); if (p) p.einheit = ""; aendern(true); }
@@ -136,7 +142,7 @@
           ${vor.map(id => `<button class="pl-e-chip vor" data-kompvor="${id}" data-tip="Aus dem Thema übernehmen">${IC.plus}${esc(C.Z.knoten[id].k.titel)}</button>`).join("")}
           <button class="pl-plus" data-kompneu data-tip="Kompetenz aus dem Perspektivrahmen">${IC.plus}</button></div>${frei("Kompetenzen …")}</section>`;
       }
-      case "liste": { const l = liste(e, f.id); return `<section class="pl-box">${kopf}<div class="pl-ziele">${l.map((z, i) => `<div class="pl-ziel"><span>•</span><div contenteditable="plaintext-only" data-li="${f.id}|${i}" data-leer="${f.id === "lernziele" ? "Die Kinder können …" : "…"}">${esc(z)}</div></div>`).join("")}</div><button class="pl-klein" data-linew="${f.id}">${IC.plus}${f.id === "lernziele" ? "Ziel" : "Aufgabe"}</button></section>`; }
+      case "liste": { const l = liste(e, f.id), lz = f.id === "lernziele", ZW = window.ZielWerkstatt, fach = L().themaVon(e)?.fach || e.fach; return `<section class="pl-box pl-lz">${kopf}<div class="pl-ziele">${l.map((z, i) => `<div class="pl-ziel"><span>${lz ? i + 1 : "•"}</span><div contenteditable="plaintext-only" data-li="${f.id}|${i}" data-leer="${lz ? "Die Kinder können …" : "…"}">${esc(z)}</div>${lz ? `<span class="pl-lz-r" data-r="${i}">${ZW.ring(z, fach)}</span><button class="pl-zw" data-zwl="${i}" data-tip="Lernziel-Werkstatt">${IC.zauber}</button>` : ""}</div>`).join("")}</div><button class="pl-klein" data-linew="${f.id}">${IC.plus}${f.id === "lernziele" ? "Ziel" : "Aufgabe"}</button></section>`; }
       case "stunden": return `<section class="pl-box">${kopf}${stunden.length ? `<div class="pl-e-st">${stunden.map((p, i) => {
           const tt = L().themaVon(p), ref = L().reflektiert(p);
           return `<div class="z"><span class="nr">${i + 1}</span><a href="#/gestalten/planung/${p.id}"><b>${esc(p.titel || tt?.titel || "Stunde " + (i + 1))}</b><small>${esc(p.ziele.find(Boolean) || "")}</small></a>
