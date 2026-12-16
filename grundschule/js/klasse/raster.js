@@ -33,18 +33,57 @@
   /* „bleibt“-Werkzeuge (Ampel mit Mikrofon) laufen weiter, wenn sie in der neuen Anordnung wieder vorkommen */
   function aufraeumen(bleiben = []) { offen.forEach(w => { if (!(W[w]?.bleibt && bleiben.includes(w))) W[w]?.weg?.(); }); offen = []; }
 
+  /* Mittelleiste: bei zwei Spalten (bzw. Zeilen) lässt sich die Grenze verschieben – je Anordnung gemerkt (einst „raster“.teil) */
+  const anteil = s => { const [x, y] = s.split(" ").map(parseFloat); return x / (x + y); };
+  const SPALTEN = new Set(["zwei", "gk", "g2", "vier"]), ZEILEN = new Set(["unter", "vier"]);
+  const teil = (e, r) => { const a = ARTEN[e.art], w = e.teil?.[e.art]?.[r]; return typeof w === "number" ? w : anteil(r === "c" ? a.cols : a.rows); };
+  const spur = p => `${p.toFixed(4)}fr ${(1 - p).toFixed(4)}fr`;
+  function vorlage(e) { const a = ARTEN[e.art]; return { cols: SPALTEN.has(e.art) ? spur(teil(e, "c")) : a.cols, rows: ZEILEN.has(e.art) ? spur(teil(e, "r")) : a.rows }; }
+
+  function teilerSetzen() {
+    const r = $(".kw-ra-raster", el); if (!r) return;
+    const f = $$(".kw-feld", r), a = f[0]?.getBoundingClientRect(), b0 = r.getBoundingClientRect(); if (!a) return;
+    $$(".kw-ra-teiler", r).forEach(t => {
+      if (t.dataset.r === "c") { const b = f.find(x => x.getBoundingClientRect().left > a.right)?.getBoundingClientRect(); if (!b) return;
+        t.style.left = ((a.right + b.left) / 2 - b0.left) + "px"; t.style.top = (a.top - b0.top) + "px"; t.style.height = (r.clientHeight - 2 * (a.top - b0.top)) + "px"; }
+      else { const b = f.find(x => x.getBoundingClientRect().top > a.bottom)?.getBoundingClientRect(); if (!b) return;
+        t.style.top = ((a.bottom + b.top) / 2 - b0.top) + "px"; t.style.left = (a.left - b0.left) + "px"; t.style.width = (r.clientWidth - 2 * (a.left - b0.left)) + "px"; }
+    });
+  }
+  function teilerZiehen(t, ev) {
+    const r = $(".kw-ra-raster", el), e = E(), quer = t.dataset.r === "c";
+    const cs = getComputedStyle(r), pad = parseFloat(quer ? cs.paddingLeft : cs.paddingTop), gap = parseFloat(quer ? cs.columnGap : cs.rowGap);
+    ev.preventDefault(); t.setPointerCapture(ev.pointerId); r.classList.add("zieht", quer ? "zieht-c" : "zieht-r"); t.classList.add("an");
+    const bewegen = m => {
+      const b = r.getBoundingClientRect(), ges = (quer ? b.width : b.height) - 2 * pad - gap;
+      const p = Math.min(.78, Math.max(.22, ((quer ? m.clientX - b.left : m.clientY - b.top) - pad - gap / 2) / ges));
+      ((e.teil ||= {})[e.art] ||= {})[t.dataset.r] = Math.round(p * 1000) / 1000;
+      const v = vorlage(e); r.style.gridTemplateColumns = v.cols; r.style.gridTemplateRows = v.rows; teilerSetzen();
+    };
+    const los = () => { t.removeEventListener("pointermove", bewegen); r.classList.remove("zieht", "zieht-c", "zieht-r"); t.classList.remove("an"); speichern(); dispatchEvent(new Event("resize")); };
+    t.addEventListener("pointermove", bewegen); t.addEventListener("pointerup", los, { once: true }); t.addEventListener("pointercancel", los, { once: true });
+  }
+  let beob = null;
+
   function zeichne() {
     const e = E(); if (!ARTEN[e.art]) e.art = { "2": "zwei", "2u": "unter", "3": "drei", "4": "vier" }[e.art] || "zwei";
-    const a = ARTEN[e.art]; e.felder = belegung(e);
+    const a = ARTEN[e.art], v = vorlage(e); e.felder = belegung(e);
     aufraeumen(e.felder);
     if (!e.felder.includes(fokus)) fokus = e.felder[0];
-    el.innerHTML = `<div class="kw-ra-raster art-${e.art}" style="grid-template-columns:${a.cols};grid-template-rows:${a.rows};grid-template-areas:${a.areas.join(" ")}">
+    el.innerHTML = `<div class="kw-ra-raster art-${e.art}" style="grid-template-columns:${v.cols};grid-template-rows:${v.rows};grid-template-areas:${a.areas.join(" ")}">
       ${e.felder.map((w, i) => `<section class="kw-feld ${w === fokus ? "fokus" : ""}" data-w="${w}" style="grid-area:${FELD[i]}">
         <div class="kw-feld-kopf">
           <button class="kw-feld-wahl" data-i="${i}" id="kwFeld${i}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span>${ic("M7 10l5 5 5-5", ' class="pf"')}</button>
           <a class="kw-feld-gross" href="#/klasse/${w}" data-tip="Groß zeigen">${ic(IC_GROSS)}</a>
         </div>
-        <div class="kw-feld-inhalt"></div></section>`).join("")}</div>`;
+        <div class="kw-feld-inhalt"></div></section>`).join("")}
+      ${SPALTEN.has(e.art) ? `<div class="kw-ra-teiler senk" data-r="c" data-tip="Ziehen: Breite ändern · Doppelklick: zurücksetzen"><i></i></div>` : ""}
+      ${ZEILEN.has(e.art) ? `<div class="kw-ra-teiler waag" data-r="r" data-tip="Ziehen: Höhe ändern · Doppelklick: zurücksetzen"><i></i></div>` : ""}</div>`;
+    $$(".kw-ra-teiler", el).forEach(t => {
+      t.addEventListener("pointerdown", ev => teilerZiehen(t, ev));
+      t.addEventListener("dblclick", () => { const x = E(); if (x.teil?.[x.art]) delete x.teil[x.art][t.dataset.r]; speichern(); zeichne(); dispatchEvent(new Event("resize")); });
+    });
+    beob?.disconnect(); beob = new ResizeObserver(teilerSetzen); beob.observe($(".kw-ra-raster", el)); requestAnimationFrame(teilerSetzen);
     e.felder.forEach((w, i) => {
       const inhalt = $(`.kw-feld[data-w="${w}"] .kw-feld-inhalt`, el);
       W[w].zeige(inhalt, { klasse: KL.klasse(), c: null, feld: true });
@@ -93,6 +132,6 @@
   KL.werkzeug("raster", {
     name: "Anordnung", ic: '<rect x="3.5" y="4" width="7.5" height="7" rx="1.5"/><rect x="13" y="4" width="7.5" height="7" rx="1.5"/><rect x="3.5" y="13" width="7.5" height="7" rx="1.5"/><rect x="13" y="13" width="7.5" height="7" rx="1.5"/>',
     zeige(seite) { el = seite; zeichne(); },
-    weg() { aufraeumen(); el = null; },
+    weg() { aufraeumen(); beob?.disconnect(); beob = null; el = null; },
   });
 })();
