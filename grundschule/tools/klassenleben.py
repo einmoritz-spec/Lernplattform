@@ -33,13 +33,29 @@ FELDER = {"sammlung", "unter", "auch", "kurz", "dauer", "klassen", "sozialform",
 WERTE = {"bewegung": {"ruhig", "mittel", "viel"}, "platz": {"wenig", "mittel", "viel"},
          "wirkung": {"aktivierend", "konzentrierend", "beruhigend"}}
 SONDER = {"Für die Kinder": "kinder", "ABC": "abc", "Geändert": "geaendert"}
+LIT = {b["id"]: b for b in json.loads((ROOT / "daten" / "literatur.json").read_text(encoding="utf-8"))}
+MAT = json.loads((ROOT / "daten" / "material.json").read_text(encoding="utf-8"))
+
+
+def verweise(t):
+    """[[mat kürzel:nr]] → Knopf zur Originalseite (Pop-up), [[kürzel S]] → „S.“-Link ins Werk."""
+    def mat(m):
+        k = m.group(1); w = MAT.get(k)
+        if not w: return m.group(0)
+        return f'<a class="kl-mat" href="#" data-buch="{k.split(":")[0]}|{k}" data-tip="Originalseite öffnen – drucken oder als PDF speichern">{html.escape(w["titel"])}</a>'
+    def lit(m):
+        b = LIT.get(m.group(1))
+        if not b: return m.group(0)
+        return f'<a class="kl-s" href="#" data-buch="{b["id"]}|{m.group(2)}" data-tip="{html.escape(b["kurz"])}, S. {m.group(2)} öffnen">S. {m.group(2)}</a>'
+    t = re.sub(r"\[\[mat ([a-z0-9]+:[0-9.]+)\]\]", mat, t)
+    return re.sub(r"\[\[([a-z0-9]+) ([0-9–-]+)\]\]", lit, t)
 
 
 def inline(t):
     t = html.escape(t, quote=False)
     t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<i>\1</i>", t)
-    return t
+    return verweise(t)
 
 
 def block(zeilen):
@@ -73,7 +89,14 @@ def quelle(text, fehler, eid):
         if not 1 <= n <= 21: fehler.append(f"{eid}: Karte {text} gibt es nicht")
         return {"werk": "f4f", "karte": m.group(1) + m.group(2), "seite": seite,
                 "text": "fit4future Bewegungspausen, Karte " + ("Aktivierung" if m.group(1) == "A" else "Entspannung") + f" {n}"}
-    return {"text": text.strip()}
+    # „pkhmk 1–6; mrdk 18–19“: Werke aus literatur.json mit „S.“-Link, sonst freier Text
+    teile = [x.strip() for x in text.split(";") if x.strip()]
+    liste = []
+    for t in teile:
+        m = re.fullmatch(r"([a-z0-9]+) ([0-9][0-9–, -]*)", t)
+        if not (m and m.group(1) in LIT): return {"text": text.strip()}
+        liste.append({"werk": m.group(1), "seite": m.group(2).strip(), "text": LIT[m.group(1)]["kurz"]})
+    return {"liste": liste}
 
 
 def lies(datei, kat, kategorien, fehler):

@@ -150,18 +150,34 @@ baustein("satzglieder", {
    zum Ordnen, für Stichwörter oder leere Felder zum Malen
    ===================================================================== */
 const BG_ANW = { schreiben: "Schau dir die Bilder genau an. Schreibe zu jedem Bild, was passiert.", ordnen: "Bringe die Bilder in die richtige Reihenfolge. Nummeriere.", stichwoerter: "Schreibe zu jedem Bild Stichwörter auf. Schreibe dann die Geschichte in dein Heft.", malen: "Male die Geschichte weiter und schreibe dazu." };
+/* Fertige Bildfolgen aus dem Material (Reihenfolge = richtige Geschichte); ratio = Höhe/Breite */
+const BG_VORLAGEN = {
+  tannenbaum: { name: "Ein Tannenbaum für das Weihnachtsfest", quelle: "Abbildungen: Christian Junklewitz, Zebrafanclub (Klett 2025)", ratio: .93, n: 4, ws: "Schlitten, Vater und Sohn, Schnee" },
+  hebel: { name: "Rico und Rita: Der große Stein (Hebel)", quelle: "Lesen mit Rico Schnabel, Heft 9–11 (Mildenberger), S. 22–23", ratio: 1.38, n: 8, ws: "" },
+};
+AB.BG_VORLAGEN = BG_VORLAGEN;
+function bgVorlage(d) {
+  if ((d.vorlage || "") === (d._vl || "")) return;
+  d._vl = d.vorlage || "";
+  const v = BG_VORLAGEN[d.vorlage]; if (!v) return;
+  d.anzahl = v.n; d.sp = v.n > 4 ? 4 : 2;
+  d.bilder = Array.from({ length: v.n }, (_, i) => ({ src: `bilder/deutsch/bildergeschichten/${d.vorlage}-${i + 1}.webp`, ratio: v.ratio }));
+  if (v.ws && !d.wortspeicher) d.wortspeicher = v.ws;
+}
 function bgGen(d) {
+  bgVorlage(d);
   if (!d.anw || Object.values(BG_ANW).includes(d.anw)) d.anw = BG_ANW[d.modus || "schreiben"];
   const n = d.anzahl || 4; let r;
   do r = mischen([...Array(n).keys()]); while (n > 2 && r.every((v, i) => v === i));
   d.reihe = r;
 }
 baustein("bildergeschichte", {
-  name: "Bildergeschichte", kat: "deutsch", such: "bildergeschichte bilder geschichte schreiben erzählen reihenfolge ordnen stichwörter aufsatz",
+  name: "Bildergeschichte", kat: "deutsch", such: "bildergeschichte bilder geschichte schreiben erzählen reihenfolge ordnen stichwörter aufsatz tannenbaum weihnachten hebel rico",
   ic: "M3 4h8v7H3zM13 4h8v7h-8zM3 15h8M13 15h8M3 19h8M13 19h8",
   neu: () => ({ anw: BG_ANW.schreiben, modus: "schreiben", anzahl: 4, sp: 2, zl: 3, ueber: true, bilder: [], wortspeicher: "" }),
   anw: BG_ANW.schreiben,
   f: [{ t: "eigen", k: "bilder", l: "Bilder", html: d => `<div class="ab-bg-bilder">${Array.from({ length: d.anzahl || 4 }, (_, i) => { const b = (d.bilder || [])[i]; return `<div class="ab-bg-slot ${b?.src ? "" : "leer"}">${b?.src ? `<img src="${esc(b.src)}" alt="">` : `<span>${i + 1}</span>`}<div class="ab-bg-wz"><button data-a="bgHoch" data-i="${i}" data-tip="Hochladen">${BG_IC.hoch}</button><button data-a="bgGalerie" data-i="${i}" data-tip="Aus der Galerie">${BG_IC.gal}</button>${b?.src ? `<button data-a="bgWeg" data-i="${i}" data-tip="Entfernen">${BG_IC.weg}</button>` : ""}</div></div>`; }).join("")}</div>` },
+    { t: "wahl", k: "vorlage", l: "Bildfolge", o: [["", "Eigene Bilder"], ...Object.entries(BG_VORLAGEN).map(([k, v]) => [k, v.name])], gen: true },
     { t: "wahl", k: "modus", l: "Aufgabe", o: [["schreiben", "Zu jedem Bild schreiben"], ["stichwoerter", "Stichwörter sammeln"], ["ordnen", "Bilder ordnen"], ["malen", "Felder zum Malen"]], gen: true },
     { t: "zahl", k: "anzahl", l: "Bilder", min: 2, max: 8, gen: true }, { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 4 },
     { t: "zahl", k: "zl", l: "Zeilen je Bild", min: 0, max: 8 },

@@ -1,6 +1,6 @@
 # Material Emily („0 Bedenkenlos nutzbar“) einarbeiten – Plan
 
-> Stand 16. Dez. 2026 · **wartet auf Freigabe durch Moritz – vorher wird nichts gebaut.**
+> Stand 16. Dez. 2026 · **freigegeben** (Entscheidungen unten in Abschnitt 8).
 > Gesichtet: alle 29 Dateien aus „Material Emily › 0 Bedenkenlos nutzbar“, Seite für Seite (Seiten gerendert, Scans per OCR gelesen, Rechnungen nachgerechnet, Mal-Busse und Würfelgebäude per Skript gelöst). Andere Ordner in „Material Emily“ wurden nicht geöffnet.
 > Fehlerliste der Quellen und die Literatur aus VL 5: `plan/MATERIAL_EMILY_OFFEN.md`.
 > Vorgehen bei der Umsetzung: `FACHBUCH_VORGEHEN.md`, `ORDNUNG_BAUSTEINE.md`, `KLASSENLEBEN_FORMAT.md`, `TAFELTOOL_PLAN.md`.
@@ -296,3 +296,13 @@ Jahreszahlen „o. J.“ beim Anlegen am Impressum bzw. an den PDF-Metadaten pr�
 11. **77 Unterrichtseinstiege:** Hast du die Titelseite/das Impressum (Autorin, Jahr, Auflage)? In den Scans fehlt es; außerdem fehlen einige Seiten (z. B. Blitzlicht, Stille Diskussion, Lebendes Memory) – wenn du sie hast, kann ich sie mit aufnehmen.
 12. **Matherad-Kommentar, Tippfehler in sonst richtigen Merksätzen** (z. B. „Es wichtig, …“ bei Geodreieck/Zirkel): Satz weglassen oder mit stillschweigend korrigiertem Tippfehler übernehmen?
 13. **Lieder:** Reicht ein Sammel-Eintrag „Liederbuch“ im Klassenleben, oder möchtest du ein eigenes kleines Fach/Bereich „Musik“?
+
+## 8. Entscheidungen von Moritz (16. Dez. 2026)
+
+- **Fehler beheben wie bei PIKAS:** Druck- und Tippfehler in übernommenen Texten verbessert übernehmen und in `MATERIAL_EMILY_OFFEN.md` vermerken („verbessert übernommen“). Sachliche Fehler werden im Portal richtig dargestellt (mit Beleg). Druckseiten freier Werke (Mia, CC) werden im Bild korrigiert und als „bearbeitet“ gekennzeichnet; Verlagsseiten bleiben unverändert – Seiten mit Sach- oder Rechenfehlern dort nicht als Druckseite.
+- **KI:** forscher und „Mit KI die Umwelt entdecken“ kommen nicht ins Portal.
+- **Deutschland:** neues SU-Thema „Deutschland und seine Bundesländer“.
+- **Klassenleben:** neue Unterbereiche „Mathekonferenz“ (Kooperative Lernformen) und „Neues Thema beginnen“ (Stundeneinstieg) – ja.
+- **Kohl:** Märchenrätsel-Karten im Portal neu setzen (Titel korrigiert, Texte wörtlich) – ja.
+- **77 Einstiege:** kein Impressum, keine weiteren Seiten → nur das Vorhandene; APA ohne Jahr bis geklärt.
+- Ohne Antwort, daher nach Vorschlag: Bilderbuch als Abschnitt in `kinderbuch`; Mia-Lizenz CC BY-SA 4.0; Bewegte Mathematik als einzelne Karten (Auswahl); Taschengeldparagraph richtig nach § 110 BGB; Zebrafanclub-Überschrift beim Ordnen getrennt als Titel; Honigbiene weglassen; Lieder als Sammel-Eintrag „Liederbuch“.

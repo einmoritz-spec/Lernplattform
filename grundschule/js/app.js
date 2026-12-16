@@ -820,7 +820,8 @@ async function oeffneSeite(land, fach, seite) {
 
 /* Fachliteratur: Bücher lokal hinterlegen, S.-Links öffnen die Stelle */
 const buchFinde = id => (Z.lit || []).find(b => b.id === id);
-function buchSeite(b, ref) { const n = b.material?.[ref] ?? ((parseInt(ref, 10) || 1) + (b.versatz || 0)); return Math.max(1, n); }
+/* Seitenkarte: Auszüge/Leseproben mit Lücken („S. 235“ → PDF-Seite 92); bei Bereichen zählt die erste Seite */
+function buchSeite(b, ref) { const z = parseInt(ref, 10) || 1; const n = b.material?.[ref] ?? b.seitenkarte?.[ref] ?? b.seitenkarte?.[z] ?? (z + (b.versatz || 0)); return Math.max(1, n); }
 async function buchOeffne(id, ref) {
   const b = buchFinde(id); if (!b) return;
   if ((id === "lkbm" || ref.includes(":")) && Z.mat?.[ref]) { matBlatt(ref); return; }
