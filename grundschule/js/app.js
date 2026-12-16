@@ -530,7 +530,7 @@ function aufgabenBinden(t, key) {
 let beobachter;
 function baueLeiste(eintraege) {
   const leiste = $("#leiste"), wrap = $("#mitLeiste");
-  const unterVon = id => $$(`#${id} h4`).map((h, i) => { h.id ||= id + "-u" + i; const t = [...h.childNodes].filter(n => !(n.classList && (n.classList.contains("seite-link") || n.classList.contains("quelle")))).map(n => n.textContent).join("").split(":")[0].trim(); return `<a href="#" data-ziel="${h.id}">${esc(t)}</a>`; }).join("");
+  const unterVon = id => $$(`#${id} h4`).map((h, i) => { h.id ||= id + "-u" + i; const t = [...h.childNodes].filter(n => !(n.classList && (n.classList.contains("seite-link") || n.classList.contains("quelle") || n.classList.contains("iz-q")))).map(n => n.textContent).join("").split(":")[0].trim(); return `<a href="#" data-ziel="${h.id}">${esc(t)}</a>`; }).join("");
   leiste.innerHTML = `<button class="einklapp aufklapp" data-tip="Seitenleiste">${ICON.rechts}</button>` + eintraege.map((e, i) => {
     const a = `<a href="#" class="eintrag" data-ziel="${e.id}">${esc(e.name)}</a>`;
     return (i === 0 ? `<div class="erste">${a}<button class="einklapp zuklapp" data-tip="Einklappen">${ICON.links}</button></div>` : a) +
@@ -1805,48 +1805,92 @@ window.Portal = { blattKern, zaehler, lupe,
 /* Steckbrief-Raster: feste Platzierung in Lesereihenfolge (kein „dense“, nichts springt).
    Zugeklappte Karten gehen in die kürzeste Spalte; ein offener Steckbrief belegt zwei Spalten
    ab der Stelle, an der er stand, die folgenden Karten laufen daneben weiter. */
-/* Unterrichtsideen/Versuche: lange Ideenlisten („Titel: Text“) werden zu einzelnen Kacheln,
-   alle Karten und Kacheln liegen als lückenloses Mauerwerk (Reihenfolge zeilenweise) */
+/* Unterrichtsideen: alles als kompakte Zeilen (Titel + grauer Anriss, Klick klappt auf), zwei Spalten
+   zeilenweise; Ideenlisten („Titel: Text“) werden zu Zeilen unter einer Gruppenüberschrift, Fließtext-Karten
+   zu je einer Zeile; mehrere Gruppen per Chips filterbar. Versuche: Listen ebenso, übrige Karten als Mauerwerk. */
 function ideenKacheln(root = document) {
+  const pfeil = '<svg class="iz-pfeil" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>';
+  const zeileFertig = z => {
+    z.tabIndex = 0; z.insertAdjacentHTML("beforeend", pfeil);
+    const um = e => { if (e.target.closest("a, button") || getSelection().toString()) return;
+      if (e.type === "click" && z.classList.contains("offen") && !e.target.closest(".iz-t, .iz-pfeil")) return;
+      z.classList.toggle("offen"); };
+    z.onclick = um; z.onkeydown = e => { if (e.target === z && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); um(e); } };
+    return z;
+  };
   root.querySelectorAll('.abschnitt[data-key="ideen"] .versuch-karten, .abschnitt[data-key="versuche"] .versuch-karten').forEach(box => {
+    const ideen = !!box.closest('.abschnitt[data-key="ideen"]');
     const istListe = k => {
       const ul = k.querySelectorAll(":scope > ul, :scope > ol");
       if (ul.length !== 1) return false;
       const li = [...ul[0].children];
-      return li.length >= 5 && li.filter(l => l.firstElementChild?.tagName === "STRONG" && (l.firstChild === l.firstElementChild || !l.firstChild.textContent.trim())).length >= li.length * .8;
+      return li.length >= 2 && li.filter(l => l.firstElementChild?.tagName === "STRONG" && (l.firstChild === l.firstElementChild || !l.firstChild.textContent.trim())).length >= li.length * .8;
     };
-    const karten = [...box.children];
     const neu = document.createElement("div"); neu.className = "ideen-bloecke";
-    let mauer = null;
-    karten.forEach(k => {
-      if (!k.classList.contains("versuch") || !istListe(k)) {
-        if (!mauer) { mauer = document.createElement("div"); mauer.className = "versuch-karten ideen-mauer"; neu.appendChild(mauer); }
-        mauer.appendChild(k); return;
-      }
-      mauer = null;
-      const g = document.createElement("div"); g.className = "ideen-gruppe";
-      const kacheln = document.createElement("div"); kacheln.className = "ideen-mauer kacheln";
-      [...k.childNodes].forEach(n => {
-        if (n.nodeName === "UL" || n.nodeName === "OL") {
+    let mauer = null, lose = null; const gruppen = [];
+    [...box.children].forEach(k => {
+      const karte = k.classList.contains("versuch");
+      if (karte && istListe(k)) {
+        mauer = lose = null;
+        const g = document.createElement("div"); g.className = "ideen-gruppe";
+        [...k.childNodes].forEach(n => {
+          if (n.nodeName !== "UL" && n.nodeName !== "OL") { g.appendChild(n); return; }
+          const liste = document.createElement("div"); liste.className = "ideen-zeilen";
           [...n.children].forEach(li => {
-            const d = document.createElement("div"); d.className = "idee";
-            if (li.dataset.b) d.dataset.b = li.dataset.b;
-            const t = li.firstElementChild, b = document.createElement("b"); b.className = "idee-t";
-            b.innerHTML = t.innerHTML.replace(/\s*:\s*$/, ""); t.remove();
+            const z = document.createElement("div"); z.className = "iz";
+            if (li.dataset.b) z.dataset.b = li.dataset.b;
+            const t = li.firstElementChild?.tagName === "STRONG" && (li.firstChild === li.firstElementChild || !li.firstChild.textContent.trim()) ? li.firstElementChild : null;
+            const b = document.createElement("b"); b.className = "iz-t";
+            if (t) { b.innerHTML = t.innerHTML.replace(/\s*:\s*$/, ""); t.remove(); } else z.classList.add("ohne-t");
             if (li.firstChild?.nodeType === 3) li.firstChild.textContent = li.firstChild.textContent.replace(/^\s*:?\s*/, "");
-            d.append(b, ...li.childNodes); kacheln.appendChild(d);
+            const ob = [...li.querySelectorAll(".ohnebeleg")]; ob.forEach(x => x.remove());
+            const text = document.createElement("span"); text.className = "iz-text"; text.append(...li.childNodes);
+            z.append(b, text, ...ob); liste.appendChild(zeileFertig(z));
           });
-          g.appendChild(kacheln);
-        } else g.appendChild(n);
-      });
-      neu.appendChild(g);
+          g.appendChild(liste);
+        });
+        g.querySelector("h4")?.classList.add("ideen-gh");
+        gruppen.push(g); neu.appendChild(g); return;
+      }
+      if (karte && ideen && k.firstElementChild?.tagName === "H4") {
+        /* Fließtext-Karte → eine Zeile: Titel, Anriss, aufgeklappt der ganze Inhalt */
+        mauer = null;
+        if (!lose) { const g = document.createElement("div"); g.className = "ideen-gruppe"; lose = document.createElement("div"); lose.className = "ideen-zeilen"; g.appendChild(lose); neu.appendChild(g); }
+        const h = k.firstElementChild, z = document.createElement("div"); z.className = "iz iz-karte";
+        const q = document.createElement("span"); q.className = "iz-q"; h.querySelectorAll(".quelle").forEach(a => q.appendChild(a));
+        h.classList.add("iz-t");
+        const voll = document.createElement("div"); voll.className = "iz-voll"; voll.append(...[...k.childNodes].filter(n => n !== h));
+        const ob = [...voll.querySelectorAll(":scope > .ohnebeleg")];
+        const anriss = document.createElement("span"); anriss.className = "iz-text";
+        anriss.textContent = voll.textContent.replace(/Original öffnen/g, "").replace(/\s+/g, " ").trim().slice(0, 240);
+        h.appendChild(q); z.append(h, anriss, voll); ob.forEach(x => z.insertBefore(x.cloneNode(true), voll));
+        lose.appendChild(zeileFertig(z)); return;
+      }
+      lose = null;
+      if (!mauer) { mauer = document.createElement("div"); mauer.className = "versuch-karten ideen-mauer"; neu.appendChild(mauer); }
+      mauer.appendChild(k);
     });
+    if (gruppen.length > 1) {
+      const name = g => [...(g.querySelector("h4")?.childNodes || [])].filter(n => !(n.classList && n.classList.contains("quelle"))).map(n => n.textContent).join("").trim();
+      const chips = document.createElement("div"); chips.className = "ideen-chips";
+      const alle = [...neu.querySelectorAll(".iz")].length;
+      chips.innerHTML = `<button class="an" data-i="-1">Alle<small>${alle}</small></button>` + gruppen.map((g, i) => `<button data-i="${i}">${name(g).replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";")}<small>${g.querySelectorAll(".iz").length}</small></button>`).join("");
+      chips.onclick = e => {
+        const b = e.target.closest("button"); if (!b) return;
+        const i = +b.dataset.i;
+        chips.querySelectorAll("button").forEach(x => x.classList.toggle("an", x === b));
+        [...neu.children].forEach(c => { if (c !== chips) c.hidden = i >= 0 && c !== gruppen[i]; });
+        neu.querySelectorAll(".ideen-mauer").forEach(m => m.hidden || mauerNeu(m));
+      };
+      neu.prepend(chips);
+    }
     box.replaceWith(neu);
   });
   root.querySelectorAll(".ideen-mauer").forEach(mauerAn);
 }
+function mauerNeu(el) { el._setzen?.(); }
 function mauerAn(el) {
-  const setzen = () => {
+  const setzen = el._setzen = () => {
     const gap = parseFloat(getComputedStyle(el).columnGap) || 12;
     [...el.children].forEach(c => { c.style.gridRowEnd = "span " + Math.ceil((c.getBoundingClientRect().height + gap) / 2); });
   };
