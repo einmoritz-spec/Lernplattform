@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f1fc"/><stop offset="1" stop-color="#ece2f8"/></linearGradient>
+<pattern id="pk" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="2.2" fill="#ddcdf0"/></pattern>
+</defs>
+<rect width="600" height="390" fill="url(#g1)"/>
+<rect width="600" height="250" fill="url(#pk)"/>
+<!-- Wimpelkette -->
+<path d="M20 30 Q300 78 580 30" fill="none" stroke="#1e2633" stroke-width="2"/>
+<g stroke="#1e2633" stroke-width="2">
+<path d="M58 38 L84 43 L67 66Z" fill="#8a5cc7"/>
+<path d="M118 48 L145 52 L128 76Z" fill="#f6c445"/>
+<path d="M180 55 L207 58 L191 83Z" fill="#23935a"/>
+<path d="M242 59 L270 60 L254 86Z" fill="#e2513b"/>
+<path d="M330 60 L358 59 L346 86Z" fill="#2d6cdf"/>
+<path d="M393 58 L420 55 L409 83Z" fill="#8a5cc7"/>
+<path d="M455 52 L482 48 L472 76Z" fill="#f6c445"/>
+<path d="M516 43 L542 38 L533 66Z" fill="#23935a"/>
+</g>
+<!-- Wochenplan -->
+<g transform="translate(44 96)">
+<rect width="250" height="148" rx="10" fill="#ffffff" stroke="#1e2633" stroke-width="2.4"/>
+<rect width="250" height="30" rx="10" fill="#8a5cc7" stroke="#1e2633" stroke-width="2.4"/>
+<rect x="1.2" y="18" width="247.6" height="12" fill="#8a5cc7"/>
+<line x1="0" y1="30" x2="250" y2="30" stroke="#1e2633" stroke-width="2.4"/>
+<g fill="#ffffff"><circle cx="34" cy="15" r="4"/><circle cx="80" cy="15" r="4"/><circle cx="126" cy="15" r="4"/><circle cx="172" cy="15" r="4"/><circle cx="218" cy="15" r="4"/></g>
+<g stroke="#e2dcea" stroke-width="1.4"><line x1="57" y1="30" x2="57" y2="148"/><line x1="103" y1="30" x2="103" y2="148"/><line x1="149" y1="30" x2="149" y2="148"/><line x1="195" y1="30" x2="195" y2="148"/><line x1="0" y1="59" x2="250" y2="59"/><line x1="0" y1="88" x2="250" y2="88"/><line x1="0" y1="117" x2="250" y2="117"/></g>
+<g stroke="none">
+<rect x="17" y="37" width="34" height="16" rx="4" fill="#cfdffa"/><rect x="63" y="37" width="34" height="16" rx="4" fill="#fbd7d1"/><rect x="109" y="37" width="34" height="16" rx="4" fill="#cfdffa"/><rect x="155" y="37" width="34" height="16" rx="4" fill="#cdebd9"/><rect x="201" y="37" width="34" height="16" rx="4" fill="#fbd7d1"/>
+<rect x="17" y="66" width="34" height="16" rx="4" fill="#fbd7d1"/><rect x="63" y="66" width="34" height="16" rx="4" fill="#cdebd9"/><rect x="109" y="66" width="34" height="16" rx="4" fill="#e3d6f4"/><rect x="155" y="66" width="34" height="16" rx="4" fill="#cfdffa"/><rect x="201" y="66" width="34" height="16" rx="4" fill="#cdebd9"/>
+<rect x="17" y="95" width="34" height="16" rx="4" fill="#cdebd9"/><rect x="63" y="95" width="34" height="16" rx="4" fill="#cfdffa"/><rect x="109" y="95" width="34" height="16" rx="4" fill="#fbd7d1"/><rect x="155" y="95" width="34" height="16" rx="4" fill="#f9e7b4"/><rect x="201" y="95" width="34" height="16" rx="4" fill="#cfdffa"/>
+<rect x="17" y="124" width="34" height="16" rx="4" fill="#f9e7b4"/><rect x="63" y="124" width="34" height="16" rx="4" fill="#e3d6f4"/><rect x="155" y="124" width="34" height="16" rx="4" fill="#cdebd9"/>
+</g>
+<g fill="none" stroke="#1e2633" stroke-width="1.2" opacity=".55"><line x1="8" y1="45" x2="12" y2="45"/><line x1="8" y1="74" x2="12" y2="74"/><line x1="8" y1="103" x2="12" y2="103"/><line x1="8" y1="132" x2="12" y2="132"/></g>
+</g>
+<!-- Notizzettel -->
+<g transform="translate(318 104) rotate(-4)">
+<rect width="74" height="70" rx="3" fill="#f9e7b4" stroke="#1e2633" stroke-width="2.2"/>
+<circle cx="37" cy="8" r="5" fill="#e2513b" stroke="#1e2633" stroke-width="1.6"/>
+<g stroke="#b8974a" stroke-width="2"><line x1="12" y1="26" x2="62" y2="26"/><line x1="12" y1="38" x2="56" y2="38"/><line x1="12" y1="50" x2="48" y2="50"/></g>
+</g>
+<g transform="translate(410 118) rotate(5)">
+<rect width="66" height="62" rx="3" fill="#e3d6f4" stroke="#1e2633" stroke-width="2.2"/>
+<circle cx="33" cy="8" r="5" fill="#23935a" stroke="#1e2633" stroke-width="1.6"/>
+<path d="M14 38 l8 8 l16 -18" fill="none" stroke="#8a5cc7" stroke-width="3.2"/>
+</g>
+<!-- Uhr -->
+<g transform="translate(528 140)">
+<circle r="36" fill="#ffffff" stroke="#1e2633" stroke-width="2.4"/>
+<circle r="30" fill="none" stroke="#e2dcea" stroke-width="1.6"/>
+<g stroke="#1e2633" stroke-width="2"><line x1="0" y1="-30" x2="0" y2="-24"/><line x1="30" y1="0" x2="24" y2="0"/><line x1="0" y1="30" x2="0" y2="24"/><line x1="-30" y1="0" x2="-24" y2="0"/></g>
+<line x1="0" y1="0" x2="0" y2="-20" stroke="#1e2633" stroke-width="2.6"/>
+<line x1="0" y1="0" x2="14" y2="8" stroke="#8a5cc7" stroke-width="2.6"/>
+<circle r="3" fill="#1e2633"/>
+</g>
+<!-- Tisch -->
+<rect x="0" y="250" width="600" height="140" fill="#c9a57e"/>
+<rect x="0" y="250" width="600" height="18" fill="#dcbb93" stroke="#1e2633" stroke-width="2.4"/>
+<g stroke="#b28c63" stroke-width="2"><line x1="150" y1="268" x2="150" y2="390"/><line x1="300" y1="268" x2="300" y2="390"/><line x1="450" y1="268" x2="450" y2="390"/></g>
+<!-- Klangschale -->
+<g transform="translate(110 250)">
+<ellipse cx="0" cy="2" rx="50" ry="6" fill="#00000018"/>
+<path d="M-46 -34 Q-44 0 0 0 Q44 0 46 -34Z" fill="#d9a21b" stroke="#1e2633" stroke-width="2.4"/>
+<ellipse cx="0" cy="-34" rx="46" ry="9" fill="#f6c445" stroke="#1e2633" stroke-width="2.4"/>
+<path d="M-30 -18 Q0 -10 30 -18" fill="none" stroke="#f6c445" stroke-width="2.4"/>
+<g fill="none" stroke="#8a5cc7" stroke-width="2.4"><path d="M-62 -58 Q-70 -48 -62 -38"/><path d="M-74 -66 Q-86 -48 -74 -30"/><path d="M62 -58 Q70 -48 62 -38"/><path d="M74 -66 Q86 -48 74 -30"/></g>
+<rect x="34" y="-8" width="52" height="9" rx="4.5" fill="#a8743f" stroke="#1e2633" stroke-width="2" transform="rotate(-12 60 -4)"/>
+</g>
+<!-- Sanduhr -->
+<g transform="translate(236 250)">
+<ellipse cx="0" cy="2" rx="28" ry="5" fill="#00000018"/>
+<rect x="-26" y="-8" width="52" height="8" rx="3" fill="#8a5cc7" stroke="#1e2633" stroke-width="2.2"/>
+<rect x="-26" y="-88" width="52" height="8" rx="3" fill="#8a5cc7" stroke="#1e2633" stroke-width="2.2"/>
+<path d="M-18 -80 Q-18 -56 0 -48 Q18 -56 18 -80Z" fill="#eaf3fb" stroke="none"/>
+<path d="M-12 -68 Q-6 -58 0 -54 Q6 -58 12 -68Z" fill="#f6c445" stroke="none"/>
+<path d="M-18 -8 Q-18 -26 0 -32 Q18 -26 18 -8Z" fill="#eaf3fb" stroke="none"/>
+<path d="M-17 -8 Q-12 -22 0 -24 Q12 -22 17 -8Z" fill="#f6c445" stroke="none"/>
+<line x1="0" y1="-48" x2="0" y2="-24" stroke="#f6c445" stroke-width="2"/>
+<path d="M-18 -80 Q-18 -56 0 -48 Q18 -56 18 -80 M-18 -8 Q-18 -32 0 -40 Q18 -32 18 -8" fill="none" stroke="#1e2633" stroke-width="2.2"/>
+<path d="M-18 -80 Q-18 -56 -2 -46 L-2 -42 Q-18 -32 -18 -8 M18 -80 Q18 -56 2 -46 L2 -42 Q18 -32 18 -8" fill="none" stroke="#1e2633" stroke-width="2.2"/>
+</g>
+<!-- Ideenkarten -->
+<g transform="translate(330 250)">
+<rect x="-6" y="-48" width="96" height="44" rx="5" fill="#cfdffa" stroke="#1e2633" stroke-width="2.2" transform="rotate(-8 42 -26)"/>
+<rect x="0" y="-40" width="96" height="40" rx="5" fill="#ffffff" stroke="#1e2633" stroke-width="2.2"/>
+<g transform="translate(22 -21)"><circle r="9" fill="#fff3b0" stroke="#1e2633" stroke-width="1.8"/><rect x="-4" y="8" width="8" height="5" rx="1.5" fill="#c4ccd4" stroke="#1e2633" stroke-width="1.4"/></g>
+<g stroke="#c9bcdc" stroke-width="2.4"><line x1="40" y1="-27" x2="82" y2="-27"/><line x1="40" y1="-15" x2="72" y2="-15"/></g>
+</g>
+<!-- Würfel -->
+<g transform="translate(484 232) rotate(10)">
+<rect x="-18" y="-18" width="36" height="36" rx="7" fill="#ffffff" stroke="#1e2633" stroke-width="2.4"/>
+<g fill="#1e2633"><circle cx="-8" cy="-8" r="3.2"/><circle cx="8" cy="8" r="3.2"/><circle cx="0" cy="0" r="3.2"/><circle cx="8" cy="-8" r="3.2"/><circle cx="-8" cy="8" r="3.2"/></g>
+</g>
+<!-- Stift -->
+<g transform="translate(540 262) rotate(-14)">
+<rect x="-34" y="-6" width="56" height="12" rx="2" fill="#8a5cc7" stroke="#1e2633" stroke-width="2"/>
+<path d="M22 -6 L38 0 L22 6Z" fill="#f3d7a8" stroke="#1e2633" stroke-width="2"/>
+<path d="M33 -2 L38 0 L33 2Z" fill="#1e2633"/>
+<rect x="-42" y="-6" width="9" height="12" rx="2" fill="#f2a7b6" stroke="#1e2633" stroke-width="2"/>
+</g>
+</svg>
