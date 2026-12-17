@@ -35,7 +35,7 @@ Das Kind ist in der Lage, ...
 - **Raute:** Viereck mit 4 gleich langen Seiten
 - **Kreis:** keine Ecken, eine gebogene Linie; jeder Punkt der Kreislinie ist gleich weit vom Mittelpunkt entfernt
 
-**Jedes Quadrat ist ein Rechteck** (und zugleich eine Raute) – nicht umgekehrt. Ein auf der Spitze stehendes Quadrat bleibt ein Quadrat; die Lage ändert den Namen nicht. [[ohne Beleg]]
+**Jedes Quadrat ist ein Rechteck** (und zugleich eine Raute) – nicht umgekehrt. Ein auf der Spitze stehendes Quadrat bleibt ein Quadrat; die Lage ändert den Namen nicht. [[gm-81 9]]
 
 ### Begriffe verstehen statt Prototypen erkennen
 Das Begriffswort zu kennen und es in Einzelfällen, wie bei prototypischen Rechtecksformen, richtig anzuwenden, heißt noch nicht, den Begriff auch verstanden zu haben. Begriffsverständnis heißt den Begriffsinhalt verstehen (Eigenschaften und Beziehungen zwischen Eigenschaften kennen, eine Beschreibung geben können), den Begriffsumfang verstehen (entscheiden können, ob ein Objekt den Begriff repräsentiert oder nicht), das Begriffsnetz durchdringen (Zusammenhänge zu anderen Begriffen kennen, z. B. Ober-, Unterbegriffe) und den Begriff anwenden können. [[gsm-2025-2 2]]
@@ -69,7 +69,6 @@ Eine Puzzlekompetenz steht nicht im Lehrplan! Ungerichtetes, wahlloses Handeln m
 - **Scheinbare Vierecke:** Das Karo-Zeichen auf Spielkarten hat zwar vier Ecken, aber gebogene Seiten – es ist kein Viereck. [[gm-81 2]]
 
 ### Weitere
-- Ein gedrehtes Quadrat wird nicht als Quadrat erkannt. [[ohne Beleg]]
 - Nur gleichseitige Dreiecke werden als Dreiecke anerkannt. [[ohne Beleg]]
 - Würfel und Quadrat werden verwechselt. [[ohne Beleg]]
 - Gedrehte oder gespiegelte Pentominos werden für verschiedene gehalten. [[ohne Beleg]]
