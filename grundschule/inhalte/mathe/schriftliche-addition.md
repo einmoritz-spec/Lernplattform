@@ -72,7 +72,7 @@ Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit dr
 - **Wie treffen wir die 1000?** Mit Forscherbericht, Mathe-Konferenz und Tippkarten. [[mat pkbzk1000:1]]
 - **Eigene Aufgaben erfinden:** andere Zielzahlen (z. B. 1010), weniger Ziffernkarten, die Null als zusätzliche Ziffer, drei Summanden. [[pkbzkp 5]]
 
-### Aus SINUS (Gallin) [[gallin12 14–16]]
+### Aus SINUS (Gallin)
 - **Zähler aus einer Papprolle** (Kl. 2–4): Jedes Kind bastelt aus einer leeren WC-Rolle und Papierstreifen als Rädchen einen eigenen Zähler. Dreht man das hinterste Rad über die 9 hinaus, muss das nächste mitgedreht werden – so wird der Übertrag beim Zählen erlebbar. Das hinterste Rad dreht am schnellsten, die weiter links liegenden träger. Mit ausgewechselten Streifen entstehen auch andere Stellenwertsysteme, etwa das Vierersystem. [[gallin12 14–15]]
 - **Von rechts oder von links?** Die Kinder addieren mit dem Zähler einmal bei den Einern und einmal bei den Zehnern beginnend und schreiben auf, welcher Weg ihnen besser gefällt und warum. [[gallin12 16]]
 

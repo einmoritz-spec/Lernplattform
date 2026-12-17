@@ -25,8 +25,10 @@ Im Unterricht ist es wichtig, genügend Gelegenheiten zu bieten, um am konkreten
 
 Es ist sinnvoll, das Prinzip der (fortgesetzten) Bündelung bereits in kleinen Zahlenräumen gemeinsam zu erarbeiten, es dann aber in größeren Zahlenräumen immer wieder aufzugreifen, zu vertiefen und anschaulich zu klären – zum Beispiel mit Streichhölzern, Kastanien oder dicken Bohnen. [[gsm-2024-4 3]]
 
-### Einstieg: schätzen und bündeln [[padbenz21 75–76]]
-Schulbücher für Klasse 2 beginnen oft mit dem Schätzen und Zählen einer großen, ungeordneten Menge. Beim Schätzen entwickeln Kinder ein Gefühl für größere Anzahlen und überlegen, wie man genau zählen kann: Auf einen Blick geht es nicht mehr, Einzeln-Abzählen ist mühsam – leichter ist es, gleich große Teilmengen zusammenzufassen, also zu **bündeln**, und die Bündel zu zählen. [[padbenz21 75]] Weil im Supermarkt vieles in Zweier-, Dreier-, Sechser- oder Zehnerpacks angeboten wird, raten Padberg und Benz, nicht sofort nur in Zehnern zu bündeln, sondern erst später den Schwerpunkt auf die Zehnerbündelung zu legen. [[padbenz21 75–76]] Für die knappe Notation werden Schreibweisen wie „6 Zehner 3 Einer“, „6Z 3E“, die Stellentafel und schließlich 63 genutzt; erst die letzte, abstrakteste Schreibweise verlangt das Wissen, dass von rechts gesehen an erster Stelle die Einer und an zweiter die Zehner stehen. [[padbenz21 77–78]]
+### Einstieg: schätzen und bündeln
+- **Typischer Einstieg Kl. 2:** große, ungeordnete Menge schätzen und zählen. Einsicht: auf einen Blick unmöglich, einzeln zählen mühsam → gleich große Teilmengen bilden (**bündeln**) und Bündel zählen. [[padbenz21 75]]
+- **Bündelungsgröße:** anfangs auch Zweier-, Dreier-, Sechserbündel (wie Packungen im Supermarkt), Zehnerbündelung erst später in den Mittelpunkt (Padberg & Benz). [[padbenz21 75–76]]
+- **Notation:** „6 Zehner 3 Einer“ → „6Z 3E“ → Stellentafel → 63. Nur 63 setzt die Stellenkonvention voraus (rechts Einer, links daneben Zehner). [[padbenz21 77–78]]
 
 ### Arbeitsmittel im Vergleich [[padbenz21 78–82]]
 | Arbeitsmittel | Stärken | Grenzen |
@@ -37,10 +39,15 @@ Schulbücher für Klasse 2 beginnen oft mit dem Schätzen und Zählen einer gro�
 | **Zahlenstrahl** | Zahlen linear nach der Größe geordnet; „liegt links von“ zeigt „ist kleiner als“; gut für Vorgänger und Nachfolger, Nachbarzehner, gleich lange Sprünge und Zahlenrätsel. Ohne Skala als **Rechenstrich**. | Schwerer als gedacht, weil sich mehrere Zahlaspekte überlagern; Zahlen, Punkte und Streckenlängen werden leicht verwechselt. |
 | **Stellentafel** | Über die ganze Schulzeit fortsetzbar; mit Plättchen legen, wegnehmen und verschieben; alle Zahlen finden, die man mit vier Plättchen legen kann. | |
 
-Gaidoschik betont, dass Übungen zur Anordnung der Zahlen auf der Hundertertafel etwas anderes sind als Übungen zur Struktur der Zahlen im Hunderterraum. [[padbenz21 81]]
+**Achtung (Gaidoschik):** Übungen zur Anordnung der Zahlen auf der Hundertertafel sind keine Übungen zur Struktur der Zahlen im Hunderterraum. [[padbenz21 81]]
 
-### Inversion: drei-und-vierzig, aber 43 [[padbenz21 82–84]]
-Zu Beginn vertauschen viele Kinder Zehner und Einer: Sie lesen 43 als „vierunddreißig“ und schreiben zu „dreiundfünfzig“ 35. Das liegt vor allem an der **Inversion** der deutschen Zahlwörter, die bei allen zweistelligen Zahlwörtern außer den reinen Zehnerzahlen, elf und zwölf auftritt. [[padbenz21 82]] Besonders betroffen sind Kinder, in deren Herkunftssprache – etwa Türkisch, Italienisch oder Spanisch – Sprech- und Schreibweise übereinstimmen. Der Unterschied muss deshalb ausdrücklich zum Thema werden. [[padbenz21 82–83]] Gaidoschik schlägt vor, Schreib- und Sprechweise nicht in einem Schritt einzuführen, sondern in drei Lernschritten und anfangs Schreibweisen wie 3Z4E zu bevorzugen. [[padbenz21 83]] Manche Kinder weichen aus, indem sie zuerst die Einer und dann links davon die Zehner schreiben. Das hilft kurzfristig, macht aber bei mehrstelligen Zahlen und an Tastaturen Probleme; dem sollte man früh bewusst entgegenwirken. [[padbenz21 83–84]] Norwegen hat die Inversion in den 1950er-Jahren per Parlamentsbeschluss abgeschafft („zwanzigfünf“); in Deutschland setzt sich der Verein „Zwanzigeins“ seit 2004 dafür ein. [[padbenz21 84]]
+### Inversion: drei-und-vierzig, aber 43
+- **Fehlerbild:** Zehner und Einer vertauscht – 43 als „vierunddreißig“ gelesen, zu „dreiundfünfzig“ 35 geschrieben. [[padbenz21 82]]
+- **Ursache:** **Inversion** der Zahlwörter, bei allen zweistelligen Zahlwörtern außer den reinen Zehnerzahlen, elf und zwölf. [[padbenz21 82]]
+- **Besonders betroffen:** Kinder mit Herkunftssprachen ohne Inversion (z. B. Türkisch, Italienisch, Spanisch) → Unterschied ausdrücklich thematisieren. [[padbenz21 82–83]]
+- **Vorschlag (Gaidoschik):** Schreib- und Sprechweise in drei Lernschritten statt in einem; anfangs Schreibweisen wie 3Z4E. [[padbenz21 83]]
+- **Ausweichstrategie:** erst Einer, dann links davon Zehner schreiben – kurzfristig hilfreich, bei mehrstelligen Zahlen und an Tastaturen problematisch; früh entgegenwirken. [[padbenz21 83–84]]
+- **Hintergrund:** Norwegen hat die Inversion in den 1950er-Jahren per Parlamentsbeschluss abgeschafft („zwanzigfünf“); in Deutschland Verein „Zwanzigeins“ (seit 2004). [[padbenz21 84]]
 
 ### Zahlwörter: die Sprechweise [[pkarsv 30]]
 Im Gegensatz zur Notation von Zahlen, die regelgeleitet unter Benutzung des Stellenwertsystems und der arabischen Ziffern erfolgt, ist die Zahlwortbildung im deutschen Sprachraum von Unregelmäßigkeiten betroffen. Bezogen auf zweistellige Zahlwörter ist das deutsche Zahlwortsystem beispielsweise durch Inkonsistenzen zwischen dem gesprochenen Zahlwort und der Abfolge der Ziffern in der geschriebenen Zahl (twenty-three – drei-und-zwanzig) gekennzeichnet. Lernhürden: elf statt zehn-eins oder eins-zehn; vier-und-dreißig und nicht dreißig-und-vier; siebzig statt siebenzig; drei-ßig statt drei-zig. [[pkarsv 32]]

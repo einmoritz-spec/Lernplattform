@@ -70,8 +70,11 @@ Das Kind ist in der Lage, …
 - „einfache“ Aufgaben des 1·1 zu identifizieren und zu beschreiben. [[pkaw100mm 1]]
 - verschiedene Ableitungsstrategien (z. B. Nutzung von Tauschaufgaben oder Nachbaraufgaben) abhängig von der Aufgabe sicher anzuwenden. [[pkaw100mm 1]]
 
-### Mal-Landschaft: Faktorisieren statt Reihen aufsagen [[gallin12 17–21]]
-Gallin lässt Kinder schon im ersten Schuljahr mit der **Malbrille** Malaufgaben in ihrer Umgebung „sehen“ – Dinge, die in gleich großen Paketen angeordnet sind –, lange bevor das Einmaleins systematisch geübt wird. [[gallin12 17]] Das Ziel bleibt das Auswendigwissen, aber nicht über das Aufsagen der Reihen, sondern über das Vertrautwerden mit der **Mal-Landschaft**. Kernidee ist, dass das **Faktorisieren** (Welche Malaufgaben ergeben 56?) mehr wert ist als das Ausrechnen. [[gallin12 18]] Anders als die Einmaleins-Tafel mit ihren unausgerechneten Aufgaben zeigt die **Mal-Tabelle** nur die Ergebnisse an ihrem Platz. Stellt man auf jedes Feld eine Säule mit der Höhe des Ergebnisses, entsteht die Mal-Landschaft. [[gallin12 18–19]] Auf ihr werden Beziehungen sichtbar, die beim Lernen der Reihen nicht in den Blick geraten, etwa dass 5 + 7 = 6 + 6, aber 5 · 7 = 6 · 6 – 1. [[gallin12 20]]
+### Mal-Landschaft (Gallin)
+- **Malbrille (ab Kl. 1):** Malaufgaben in der Umgebung „sehen“ – Dinge in gleich großen Paketen –, lange vor dem systematischen Einmaleins. [[gallin12 17]]
+- **Kernidee:** Faktorisieren (Welche Malaufgaben ergeben 56?) ist wertvoller als Ausrechnen; Auswendigwissen über Vertrautheit mit der Mal-Landschaft statt über Aufsagen der Reihen. [[gallin12 18]]
+- **Mal-Tabelle statt Einmaleins-Tafel:** zeigt nur die Ergebnisse an ihrem Platz; mit Säulen in Ergebnishöhe auf jedem Feld entsteht die Mal-Landschaft. [[gallin12 18–19]]
+- **Sichtbare Beziehungen:** z. B. 5 + 7 = 6 + 6, aber 5 · 7 = 6 · 6 – 1. [[gallin12 20]]
 
 ## Typische Fehler
 ### Aus PIKAS [[pkabk 4]]

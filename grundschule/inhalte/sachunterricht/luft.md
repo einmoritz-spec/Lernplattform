@@ -54,7 +54,7 @@ Zwei gleich große Luftballons an einem Stab (Balkenwaage), einen aufblasen: Er 
 Eine Kerze (Erwachsene) brennt unter einem Glas kurze Zeit; ohne Sauerstoff erlischt sie. (Sicherheit: Teelicht, Aufsicht.)
 
 ## Unterrichtsideen
-### Lernumgebung „Luft“ (SINUS) [[hart13 9–12]]
+### Lernumgebung „Luft“ (SINUS)
 - **Papierkügelchen in der Flasche:** Kinder pusten kräftig auf ein Papierkügelchen im Hals einer waagerecht gehaltenen leeren Flasche – entgegen ihrer Erwartung fliegt es meist ins Gesicht. Vereinfacht: In der Flasche ist schon Luft; zusätzlich hineingepustete Luft staut sich und muss wieder heraus. Die genauere Erklärung braucht noch den geringeren Druck an der Engstelle (Bernoulli). [[hart13 9]]
 - **Die Flasche wird warm:** Die Öffnung einer vorher gekühlten Flasche in Seifenlauge tauchen und die Flasche mit den Händen wärmen – über der Öffnung wächst eine Blase. Die Kinder stellen Vermutungen zur Ursache an; unterschiedlich gekühlte Flaschen helfen. [[hart13 10]]
 - **Phänomenkreis „Luft braucht Platz“:** einen Luftballon in einer Flasche aufblasen, Wasser über einen dicht schließenden Trichter in eine leere Flasche füllen, ein umgedrehtes Glas mit Taschentuch in Wasser tauchen. Danach die Gefäße so verändern, dass die Luft einen Ausweg hat. So wird gefestigt, dass Luft nicht nichts ist. [[hart13 12]]
