@@ -7,6 +7,8 @@
 .jp-land select{appearance:none;-webkit-appearance:none;border:0;background:none;font:700 13.5px Nunito,sans-serif;color:var(--hell);cursor:pointer;padding:4px 6px;border-radius:8px}
 .jp-land select:hover{color:var(--tinte);background:var(--flaeche)}
 .jp-info{font-size:13.5px;color:var(--grau);margin-left:auto}
+.jp-kopf .jp-s{margin-left:0;padding-left:0}
+@media print{.jp-kopf .jp-s{display:none}}
 .jp-info b{color:var(--tinte)}
 .jp-kopf .pl-knopf{height:38px}
 .jp-drucktitel{display:none}

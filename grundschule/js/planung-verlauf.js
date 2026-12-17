@@ -70,7 +70,7 @@
   const METHODE = new Map(METHODEN.flatMap(([, l]) => l.map(m => [m[0], m])));
 
   /* Art einer Phase (für Farbe in der Zeitleiste und Methoden-Vorschläge) */
-  const ART = [["bewegung", /bewegung|pause/i], ["einstieg", /einstieg|hinführ|motivation|ankommen|einstimm|vorwissen|anknüpf|problemstellung|fragestellung/i],
+  const ART = [["bewegung", /bewegung|pause/i], ["einstieg", /einstieg|hinführ|motivation|ankommen|einstimm|vorwissen|anknüpf|problemstellung|fragestellung|zielangabe|zielorientierung|transparenz/i],
     ["reflexion", /reflexion|abschluss|feedback|rückblick|rückmeld/i], ["sicherung", /sicherung|präsent|auswert|ergebnis|behalten|vorstell/i],
     ["uebung", /übung|üben|einüben|transfer|übertrag|anwend|vertief|bereitstell/i], ["erarbeitung", /erarbeit|schwierigkeit|lösung|informier|verarbeit|tun|ausführ|durchführ|untersuch|arbeitsphase|versuch/i]];
   const art = name => (ART.find(([, r]) => r.test(name || "")) || ["sonst"])[0];
@@ -88,6 +88,7 @@
     { id: "grund", name: "Einstieg – Erarbeitung – Sicherung", quelle: "Grundrhythmus nach Meyer, mit Reflexion", ph: [["Einstieg", 5], ["Erarbeitung", 20], ["Sicherung", 15], ["Reflexion", 5]] },
     { id: "roth", name: "Formalstufen nach Roth", quelle: "Roth (1957): sechs Lernstufen", ph: [["Motivation", 5], ["Schwierigkeiten", 5], ["Lösung", 10], ["Tun und Ausführen", 10], ["Behalten und Einüben", 10], ["Bereitstellen und Übertragen", 5]] },
     { id: "aviva", name: "AVIVA", quelle: "Städeli u. a. (2010)", ph: [["Ankommen und einstimmen", 3], ["Vorwissen aktivieren", 7], ["Informieren", 10], ["Verarbeiten", 20], ["Auswerten", 5]] },
+    { id: "seminar", name: "Studienseminar", quelle: "Studienseminar Erfurt: Phasen nach ihrer Funktion benennen, Reflexion ca. 8 Min.", ph: [["Einstieg", 5], ["Zielangabe", 3], ["Erarbeitung", 15], ["Übung", 8], ["Ergebnissicherung", 6], ["Reflexion", 8]] },
     { id: "bewegt", name: "Mit Bewegungspause", quelle: "Grundrhythmus, Erarbeitung geteilt", ph: [["Einstieg", 5], ["Erarbeitung", 12], ["Bewegungspause", 3], ["Erarbeitung", 10], ["Sicherung", 10], ["Reflexion", 5]] },
   ];
   const PHASEN = [...new Set(["Einstieg", "Hinführung", "Erarbeitung", "Sicherung", "Übung", "Transfer", "Präsentation", "Reflexion", "Abschluss", "Bewegungspause", ...VORLAGEN.flatMap(v => v.ph.map(x => x[0]))])];
