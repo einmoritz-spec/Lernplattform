@@ -58,12 +58,10 @@ In Rheinland-Pfalz gibt es seit dem Schuljahr 2024/25 das **Leseband**: eine tä
 „Vorlesen“ beginnt lange vor dem Vorlesen von Texten: mit Stoff-, Holz- und Pappbüchern, dem Benennen und Erzählen beim Betrachten von Bilderbüchern und dem Entdecken von Figuren in Wimmelbüchern. Immer geht es auch um sprachliche Anregung und den Austausch zwischen Erwachsenen und Kind. Kinder, denen zu Hause regelmäßig – am besten täglich – vorgelesen wurde, lernen in der Schule leichter lesen. Das ist bedeutsam, weil Lesekompetenz in Deutschland stark von der Herkunft abhängt: 2021 erreichte fast jedes fünfte Kind (19 %) beim Wechsel auf die weiterführende Schule die Mindeststandards im Lesen nicht. [[gd-78 7–8]]
 
 ### Vorlesen mit Ausdruck
-Gutes Vorlesen beachtet **Satzzeichen** (Stimme hebt sich bei Fragen), variiert die **Stimme** (laut – leise, schnell – langsam, Figurenstimmen), zeigt Gefühle, setzt **Pausen** und sucht **Blickkontakt**. Vorbereitung: **Probelesen**, Text markieren (Betonungen, Pausenstriche). [[ohne Beleg]]
 
 Kriterien für betontes Vorlesen lassen sich mit den Kindern aus Negativbeispielen erarbeiten (zu undeutlich, zu schnell, zu langsam, zu leise, zu monoton, ohne Punkt und Komma): die Satzzeichen beachten, die Lautstärke anpassen, Sprecher und Sprecherwechsel sowie Redeverben und Adjektive berücksichtigen und betonen, das Tempo anpassen und Pausen aktiv setzen. Grundlage ist ein Gespür für die Satzmelodie der Satzarten – und die Texterschließung, der Schlüssel für einen gelungenen Lesevortrag. [[gsm-2023-6 40]] Auch die Großschreibung hilft: Nach jeder Nominalgruppe kann eine Pause folgen, ihr Kern wird betont (siehe [Groß- und Kleinschreibung](#/thema/deutsch/grossschreibung)). [[gsm-2023-1 23–24]]
 
 ### Vorleser sein
-Auch Kinder sollen anderen vorlesen: kleineren Kindern, Eltern, Senioren. Das schafft **Anlass und Stolz**. [[ohne Beleg]]
 
 > Ein Text kann erst dann gut und ohne Hilfe verstanden werden, wenn 95 Prozent aller Wörter fehlerlos gelesen werden.
 
@@ -73,22 +71,12 @@ Auch Kinder sollen anderen vorlesen: kleineren Kindern, Eltern, Senioren. Das sc
 - Schwächere Leser bemerken falsch gelesene Wörter noch nicht und korrigieren sich nicht selbst. [[lsb 8]]
 - Zu schnelles Lesen schadet dem Verständnis ebenso wie zu langsames. [[lsb 8]]
 
-### Weitere
-- Raten von Wortendungen. [[ohne Beleg]]
-
 ## Bilder
 ![Vorlesen](deutsch/vorlesen.svg)
 
 ## Unterrichtsideen
 ### Weitere Ideen
 - **Lesetandems** mindestens dreimal pro Woche für 15 bis 20 Minuten. [[lsb 27]] [[mat lsb:4]]
-- **Vorlesestunde** mit Lesesessel. [[ohne Beleg]]
-- **Leseflüssigkeitskurven sichtbar machen:** Wörter pro Minute mit Diagramm. [[ohne Beleg]]
-- **Vorlese-Wettbewerb:** Mit Kriterienkarte (laut, deutlich, betont). [[ohne Beleg]]
-- **Hörbuch aufnehmen:** Kinder lesen Geschichten vor und nehmen sie auf. [[ohne Beleg]]
-- **Lesepatenschaften:** Ältere Kinder lesen jüngeren vor. [[ohne Beleg]]
-- **Lesen im Kreis:** Reihum ein Satz. [[ohne Beleg]]
-- **Bilderbuchkino:** Bilderbuch mit Beamer, ein Kind liest vor. [[ohne Beleg]]
 ### Vorlesespiele (Kohl) [[khm 18]]
 - **Wer wird Lesekönig?** Vorher sagen, wie viele Sätze man fehlerfrei vorliest; wer es schafft, bekommt so viele Punkte. [Spielregeln](#/gestalten/klassenleben/spiele/lesekoenig)
 - **Wörter raten:** Beim Vorlesen eine Pause machen – wer das nächste Wort zuerst nennt, bekommt einen Punkt. [Spielregeln](#/gestalten/klassenleben/spiele/woerter-raten)
@@ -112,11 +100,7 @@ Auch Kinder sollen anderen vorlesen: kleineren Kindern, Eltern, Senioren. Das sc
 - **Lesezeiten gestalten**: Beim Lesen in verteilten Rollen rücken Betonung, Lautstärke und Sprechtempo in den Fokus, sodass Kinder erfahren, wie Prosodie das Textverständnis unterstützt. [[gd-91 15–17]]
 
 ## Spiele und Methoden
-- **Betonungsspiel:** Satz in verschiedenen Gefühlen lesen (froh, traurig, wütend). [[ohne Beleg]]
-- **Leseraten:** Ein Kind liest, die anderen raten die Figur. [[ohne Beleg]]
 - **Echolesen:** Der Trainer liest vor, der Sportler liest zeitlich verzögert nach und ahmt Betonung und Tempo nach. [[lsb 30]]
-- **Laut-leise-Lesen:** Ein Text wird in verschiedenen Lautstärken gelesen. [[ohne Beleg]]
-- **Lesestafette:** Teams lesen Abschnitte nacheinander. [[ohne Beleg]]
 - **Lesen und Vorlesen:** Ein Kind, das viel liest, verbessert automatisch sein Sprachgefühl. Erkunden Sie gemeinsam die Schul- oder Stadtbücherei. Lesen Sie oft vor, bspw. kuriose Nachrichten aus der Zeitung. Unbekannte Wörter können Sie dann gleich erklären. Auch Hörbücher bringen Kindern Sprache näher. [[mmg 11]]
 
 ## Differenzierung

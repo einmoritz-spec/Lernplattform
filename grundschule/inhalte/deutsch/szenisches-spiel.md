@@ -9,8 +9,6 @@ buch: sks 14, 41, 57, 62–64, 73–74, 76, 78
 schlagworte: Theater, Rollenspiel, Standbild, Pantomime, szenisches Lesen, Requisite, Kulisse, Dialog, Improvisation, Fiktives Interview, Sprachförderung
 ---
 ## Sachinfo
-Szenisches Spiel verbindet **Sprache, Körper und Fantasie**. Kinder versetzen sich in **Figuren** hinein, erproben Rollen und Sprache mit Stimme, Mimik und Gestik und spüren Gefühle nach. Das fördert Textverstehen, Sprechausdruck und soziale Kompetenzen. Es ist eine Form des handelnden Lernens, die alle Kinder einbezieht – auch jene, die sonst wenig sprechen. [[ohne Beleg]]
-
 ### Szenisches Spiel in der Sprachförderung [[sks 14, 74, 78]]
 Als Kompetenz für Klasse 1/2 nennt die Handreichung (am sächsischen Lehrplan) **szenisch spielen – z. B. sich in eine Rolle hineinversetzen und sie gestalten**. Lese-, Theater-, Zirkus-, Chor-, Buchdruck-, das Videochat- und Briefprojekt mit einer anderen Grundschule, der Büchertausch und viele andere Projekte und Aktionen bieten Möglichkeiten, diese Vielfalt zu leben. Erzählungen können zum szenischen Spiel erweitert oder aus diesem abgeleitet werden (siehe [Erzählen](#/thema/deutsch/erzaehlen)). Auch im Kunstunterricht ergibt sich die Nutzung von Sprechanlässen im Aktionsbetonten Gestalten im szenischen Spiel. [[sks 41]]
 
@@ -26,7 +24,6 @@ Die **Pantomime** gehört zu den bekannten und meist stark motivierenden Spielfo
 - Blickkontakt aufbauen und halten
 
 ### Formen
-Szenisches Spiel hat viele Formen – von der Pantomime bis zum geprobten Theaterstück. [[ohne Beleg]]
 - **Standbild (Freeze):** Szene wird „eingefroren“, Zuschauer deuten sie
 - **Pantomime:** ohne Worte, mit Körper und Mimik
 - **Rollenspiel:** Alltagssituationen nachspielen (Einkaufen, Streit schlichten)
@@ -36,21 +33,8 @@ Szenisches Spiel hat viele Formen – von der Pantomime bis zum geprobten Theate
 - **Puppen- und Schattentheater:** auch für schüchterne Kinder gut
 - **Hörspiel und Sprechchor:** Stimme ohne Bühne
 
-### Bezug zu Texten
-Märchen, Gedichte, Bilderbücher und Fabeln lassen sich **szenisch erschließen**: Welche Gefühle hat die Figur? Wie spricht und bewegt sie sich? Was denkt sie in diesem Moment (Hilfs-Ich hinter der Figur)? So wird Textverständnis **erlebt** statt abgefragt. [[ohne Beleg]]
-
 ### Commedia dell’Arte
 Die Commedia dell’Arte entstand im 16. Jahrhundert in Italien; ihre Einflüsse finden sich bis heute z. B. im Kasperle des Puppentheaters. Die Handlung ist nur in einem knappen Szenario (Handlungsbogen) festgelegt, alles andere wird frei und spontan gespielt. Für die Grundschule eignet sie sich besonders: Das Spiel basiert viel auf Bewegung und wenig Text, nähert sich dem kindlichen Spiel und gibt auch sprachlich schwächeren Kindern die Möglichkeit, sicherer im Vortrag zu werden; die Bühne braucht nur ein bemaltes Tuch. [[gsm-2025-2 40]]
-
-### Sicherer Rahmen
-Wichtig: Regeln (niemand wird ausgelacht), Freiwilligkeit bei Auftritten, Aufwärmspiele, Rollenwechsel. Auch **Beobachtung** und **Feedback** (Was hat mir gefallen?) sind Teil des Lernens. [[ohne Beleg]]
-
-> Begriffe: **Kulisse** (Hintergrund), **Requisit** (Gegenstand im Spiel), **Regieanweisung** (steht in Klammern im Text). [[ohne Beleg]]
-
-## Typische Fehler
-- Mit dem Rücken zum Publikum spielen. [[ohne Beleg]]
-- Zu leise sprechen. [[ohne Beleg]]
-- Figuren werden überzogen, die Geschichte geht verloren. [[ohne Beleg]]
 
 ## Bilder
 ![Theatermasken](deutsch/theater.svg)
@@ -73,29 +57,6 @@ Wichtig: Regeln (niemand wird ausgelacht), Freiwilligkeit bei Auftritten, Aufwä
 - **Lesetheater** (ab Kl. 4): Beobachten Sie immer wieder gravierende Unterschiede hinsichtlich der Lesefähigkeiten Ihrer Schüler:innen? In diesem Beitrag lesen Sie, wie eine individuelle Leseförderung in heterogenen Gruppen durch den Einsatz sprachlich angepasster Texte gelingen kann. [[fm-2024-4 12–17]]
 - **Digitales Lesetheater**: Für unser alltägliches Leben ist es entscheidend, flüssig lesen zu können. Der hier vorgestellte webbasierte Prototyp bietet Schüler:innen die Möglichkeit, zeit- und ortsunabhängig, individuell und personalisiert ihre Leseflüssigkeit mit einer bzw. einem digitalen Lesepartner:in zu trainieren. [[fm-2024-3 22–28]]
 - **Mathe als Fremdsprache**: Die Förderung der mathematischen Ausdrucksfähigkeit im Anfangsunterricht ist nachhaltig gewinnbringend – nicht nur für den Erwerb inhaltsbezogener und prozessbezogener Kompetenzen der Mathematik, sondern auch für allgemeine Prozesse des Denkens und Verstehens. [[fm-2025-2 24–29]]
-
-### Weitere Ideen
-- **Aufwärmspiele:** Spiegelspiel, Gefühle-Würfel, Zauberstab, Raumlauf, Bewegungsgeschichten. [[ohne Beleg]]
-- **Märchen-Theater zum Schulfest:** Gemeinsam ein Märchen einstudieren, Kostüme und Kulissen bauen. [[ohne Beleg]]
-- **Hörspiel-Variante:** Statt Bühne ein Hörspiel mit Geräuschen. [[ohne Beleg]]
-- **Standbilder bauen:** Szenen aus Geschichten als Bilder darstellen und mit Gedanken versehen. [[ohne Beleg]]
-- **Handpuppen und Schattentheater:** Figuren bauen, kleine Szenen spielen. [[ohne Beleg]]
-- **Rollenkarten:** Alltagssituationen (Einkauf, Streit, Arztbesuch) spielen. [[ohne Beleg]]
-- **Theaterbesuch:** Kindertheater erleben und anschließend darüber sprechen. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Spiegelspiel:** Ein Kind führt, das andere folgt wie ein Spiegel. [[ohne Beleg]]
-- **Raumlauf:** Gehen in verschiedenen Stimmungen (müde, fröhlich, ängstlich). [[ohne Beleg]]
-- **Pantomime-Raten:** Tätigkeiten vorspielen. [[ohne Beleg]]
-- **Zip-Zap:** Konzentrations- und Reaktionsspiel. [[ohne Beleg]]
-- **Emotionsstatuen:** Gefühle als Standbild darstellen. [[ohne Beleg]]
-- **Gruppenbild:** In 10 Sekunden ein Bild aus Körpern bauen (Schiff, Haus, Baum). [[ohne Beleg]]
-
-## Differenzierung
-- **Hilfen:** Rollenkarten mit Text, Souffleur, Bildvorlagen, Rollen mit wenig Text. [[ohne Beleg]]
-- **Fördern:** Pantomime und Chorsprechen vor Einzelauftritten. [[ohne Beleg]]
-- **Fordern:** Eigene Szenen schreiben, Regie führen, Sprechweisen variieren, Stimmung durch Licht und Musik gestalten. [[ohne Beleg]]
-- **Hinweis:** Zurückhaltende Kinder nicht drängen; Aufgaben im Hintergrund (Kulissen, Technik) sind ebenso wichtig. [[ohne Beleg]]
 
 ## Wortschatz
 - Rolle: Figur, die man spielt

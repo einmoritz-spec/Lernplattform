@@ -138,6 +138,13 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | werken | saegen-feilen-schleifen.md | 15 | 0 | 4 | 11 |
 | werken | oberflaechen.md | 13 | 0 | 3 | 10 |
 | deutsch | sprachvielfalt.md | 21 | 0 | 5 | 16 |
+| deutsch | erzaehlen.md | 21 | 0 | 0 | 21 |
+| deutsch | gespraechsregeln.md | 25 | 0 | 1 | 24 |
+| deutsch | vortragen.md | 24 | 0 | 0 | 24 |
+| deutsch | szenisches-spiel.md | 25 | 0 | 0 | 25 |
+| deutsch | vorlesen.md | 14 | 0 | 0 | 14 |
+| deutsch | zuhoeren.md | 23 | 0 | 0 | 23 |
+| deutsch | lesestrategien.md | 11 | 0 | 0 | 11 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -1177,3 +1184,167 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Spiele und Methoden: - **Gebärden-Pantomime:** Wörter in Gebärden zeigen.
 - Spiele und Methoden: - **Dialekt-Quiz:** Dialektwörter raten.
 - Spiele und Methoden: - **Sprachenrätsel:** „Welche Sprache ist das?“ (Audio).
+
+### deutsch/erzaehlen.md
+
+- Sachinfo: Mündliches Erzählen ist die Grundlage und Brücke zum späteren Schreiben. Kinder erzählen von **Erlebnissen**, **Fantasiegeschichten**, **Bildern** oder **Märchen**. Sie lernen, **in einer sinnvollen Reihenfolge** zu erzählen, wichtige Informationen zu geben (Wer? Wo? Wann? Was?), Gefühle zu beschreiben, Spannung aufzubauen und ihre Zuhörer zu **fesseln**.
+- Sachinfo / Erzählanlässe: Erlebnisse aus Ferien, Wochenende oder Ausflug (Montagskreis), Bilder, Bildergeschichten und Bilderbücher ohne Text, Gegenstände im Beutel, Erzählsteine, Erzählwürfel (Figur, Ort, Problem), Fantasiereisen, Reizwörter. Wichtig ist eine **angstfreie Atmosphäre**, in der alle sprechen dürfen und niemand unterbrochen wird.
+- Sachinfo / Erzählmittel: Gute Erzählungen haben einen **Anfang** (Wer? Wo? Wann?), eine spannende **Mitte** (Was passiert?) und einen **Schluss** (Wie endet es?) und nutzen Wörter wie *zuerst, dann, plötzlich, zum Schluss*. Lebendig wird es durch wörtliche Rede („‚Hilfe!‘, rief Mia“), treffende Verben und Adjektive, Gestik und Mimik und die Stimme (laut – leise, schnell – langsam). Beim mündlichen Erzählen wirken auch **Pausen** und **Betonung**.
+- Sachinfo / Fördermöglichkeiten: Kinder mit wenig Wortschatz profitieren von Bildern, Gegenständen und Sprechanlässen mit Struktur (Erzählkarten, Satzanfänge). Mehrsprachige Kinder dürfen zunächst in ihrer Erstsprache erzählen und anschließend gemeinsam ins Deutsche übersetzen.
+- Sachinfo / Fördermöglichkeiten: > Viele Kinder kommen mit sehr unterschiedlichen Erzählerfahrungen in die Schule. Erzählen braucht feste Zeiten und eine wertschätzende Atmosphäre.
+- Typische Fehler / Weitere: - „Und dann … und dann …“ als einzige Verknüpfung.
+- Unterrichtsideen / Weitere Ideen: - **Montagskreis mit Erzählstein:** Wochenenderlebnisse reihum.
+- Unterrichtsideen / Weitere Ideen: - **Erzählwürfel selbst basteln:** Würfel mit Bildern (Tiere, Orte, Gegenstände); Geschichte aus gewürfelten Bildern.
+- Unterrichtsideen / Weitere Ideen: - **Fantasiereise:** Mit geschlossenen Augen eine Reise unternehmen und danach erzählen.
+- Unterrichtsideen / Weitere Ideen: - **Geschichtenkoffer:** Gegenstände in einem Koffer (Schlüssel, Muschel, Brief) als Erzählanlass.
+- Unterrichtsideen / Weitere Ideen: - **Tonaufnahme:** Kinder nehmen ihre Geschichten auf und hören sie an.
+- Unterrichtsideen / Weitere Ideen: - **Märchenerzähler einladen:** Erzählerinnen und Erzähler aus der Region oder Eltern, die in ihrer Erstsprache erzählen.
+- Spiele und Methoden: - **Geschichtenkette:** Jeder sagt nur einen Satz und reicht den Gegenstand weiter.
+- Spiele und Methoden: - **Wahrheit oder Lüge?** Ein Kind erzählt eine kurze Geschichte, die anderen raten, ob sie wahr ist.
+- Spiele und Methoden: - **Bildkarten-Erzählen:** Drei Bildkarten ziehen, Geschichte erfinden.
+- Spiele und Methoden: - **Pantomime-Geschichte:** Eine Geschichte ohne Worte vorspielen.
+- Spiele und Methoden: - **Erzählbühne:** Im Kreis eine Geschichte mit Geräuschen und Bewegungen begleiten.
+- Differenzierung: - **Hilfen:** Bilderfolge, Satzanfänge („Zuerst … Dann … Zum Schluss …“), Wortkarten zu Gefühlen und Orten.
+- Differenzierung: - **Fördern:** Kurze Erzählungen zu einem Bild, Nacherzählen mit Bildern, Erzählen in kleiner Runde.
+- Differenzierung: - **Fordern:** Eigenständige Spannungsbögen, wörtliche Rede, verschiedene Perspektiven, Geschichten weitererzählen.
+- Differenzierung (Satz gestrichen): Auch ruhige Kinder können sich über Tonaufnahmen oder kleine Gruppen sicher fühlen.
+
+### deutsch/gespraechsregeln.md
+
+- Sachinfo / Typische Regeln (ersetzt): Gesprächsregeln wirken am besten, wenn die Klasse sie **gemeinsam** erarbeitet (Was braucht ein gutes Gespräch?) und mit Symbolen sichtbar aufhängt. Besser als Verbote sind **positiv formulierte Regeln**: - Ich höre zu, wenn jemand spricht, und schaue ihn an. - Ich lasse andere ausreden. - Ich melde mich. - Ich bleibe beim Thema. - Ich gehe auf das ein, was mein Vorredner gesagt hat. - Ich spreche freundlich und sage, wenn ich etwas nicht verstehe. - Niemand wird ausgelacht oder abgewertet.
+- Sachinfo / Gesprächsformen (Satzteil gestrichen): in Klasse 3/4 übernehmen Kinder Rollen wie Moderator, Zeitwächter oder Protokollant.
+- Sachinfo: Gesprächskompetenz ist eine Grundlage für Lernen und Zusammenleben: Sprechen und Zuhören sind nicht nur Mittel, sondern **eigener Lernbereich**. Kinder lernen, einander zuzuhören, sich zu beteiligen, auf Beiträge anderer **einzugehen**, ihre **Meinung zu begründen** und Konflikte **lösungsorientiert** und sprachlich zu lösen.
+- Sachinfo / Ich-Botschaften und Feedback: Statt Vorwürfen („Du nervst!“, „Du nimmst immer meine Sachen!“) sagen Kinder, was sie **fühlen und brauchen**: „Ich ärgere mich, wenn du mein Lineal nimmst, ohne zu fragen.“ – „Ich bin verärgert, weil ich nicht ausreden durfte. Ich möchte, dass du mich ausreden lässt.“ Feedback folgt der Reihenfolge: **Positives – Verbesserungsvorschlag**.
+- Sachinfo / Ich-Botschaften und Feedback: > Feedback-Regel: erst etwas Gelungenes nennen, dann einen Tipp geben.
+- Typische Fehler / Weitere: - Beiträge werden aneinandergereiht, ohne aufeinander einzugehen.
+- Typische Fehler / Weitere: - Regeln werden genannt, aber nicht eingehalten – sie brauchen ständige Übung und Rückmeldung.
+- Typische Fehler / Weitere: - In Konflikten werden Du-Botschaften und Vorwürfe verwendet.
+- Unterrichtsideen / Weitere Ideen: - **Regeln-Plakat gemeinsam entwickeln:** Mit Symbolen (Ohr, Hand, Mund, Augen) und eigenen Zeichnungen gestalten.
+- Unterrichtsideen / Weitere Ideen: - **Klassenrat einführen:** Wöchentlich mit Wandzeitung (Ich lobe / Ich kritisiere / Ich wünsche); Rollen (Leitung, Protokoll, Zeitwächter) wechseln.
+- Unterrichtsideen / Weitere Ideen: - **Fishbowl-Diskussion:** Innenkreis diskutiert, Außenkreis beobachtet – zu Themen wie Handy in der Schule, Schulhofregeln oder Klassenfahrt.
+- Unterrichtsideen / Weitere Ideen: - **Streitschlichter:** Kinder ausbilden, die Konflikte in der Pause begleiten.
+- Unterrichtsideen / Weitere Ideen: - **Gefühlskarten:** Gefühle benennen und passende Ich-Botschaften formulieren.
+- Unterrichtsideen / Weitere Ideen: - **Rollenspiele:** Schwierige Gesprächssituationen (Entschuldigung, Nein-Sagen, Bitte) spielen.
+- Unterrichtsideen / Weitere Ideen: - **Meinungslinie:** Kinder stellen sich zu einer Aussage (stimme zu – stimme nicht zu) auf einer Linie auf und begründen.
+- Spiele und Methoden: - **Stille Post:** Wie verändert sich eine Nachricht beim Weitergeben? Was bedeutet das für gutes Zuhören?
+- Spiele und Methoden: - **Wer hat’s gesagt?** Kinder fassen den vorherigen Beitrag zusammen, bevor sie ihren sagen.
+- Spiele und Methoden: - **Ja-Nein-Spiel:** Ein Gespräch führen, ohne „ja“ oder „nein“ zu sagen.
+- Spiele und Methoden: - **Standpunkte wechseln:** Ein Kind vertritt in der Diskussion die Gegenmeinung.
+- Spiele und Methoden: - **Ampelkarten:** Rot = ich möchte unterbrechen, Gelb = ich habe eine Frage, Grün = ich stimme zu.
+- Spiele und Methoden: - **Sprechblasen-Würfel:** Ein Würfel mit Satzanfängen („Ich finde, …“, „Mir ist aufgefallen, …“).
+- Differenzierung: - **Hilfen:** Satzanfänge als Karten („Ich möchte …“, „Ich bin nicht einverstanden, weil …“), Bildkarten zu Regeln, kleine Gruppen statt großer Runde.
+- Differenzierung: - **Fördern:** Zuhören üben mit Partner (Wiederholen, was das Gegenüber gesagt hat), sprechen vor wenigen Kindern.
+- Differenzierung: - **Fordern:** Moderationsrolle, Diskussionsleitung, Protokoll führen, begründete Stellungnahmen.
+- Differenzierung: - **Mehrsprachigkeit:** Mehrsprachige Begrüßungen und Regelplakate wertschätzen; Gesprächsanlässe bieten, in denen Kinder sicher beitragen können.
+
+### deutsch/vortragen.md
+
+- Sachinfo / Aufbau (mit Liste): Ein Vortrag hat drei Teile: 1. **Einleitung:** Wer bin ich, was ist mein Thema? Neugier wecken 2. **Hauptteil:** 3–5 wichtige Informationen in sinnvoller Reihenfolge 3. **Schluss:** Zusammenfassung, eigene Meinung, Frage ans Publikum
+- Sachinfo / Vortrag und Präsentation: Ab Klasse 3 halten Kinder **kleine Vorträge**: Buchvorstellungen, Sachreferate, Gedichtvorträge. Sie lernen, **Wissen und Ideen** vor anderen vorzustellen. Das umfasst die **Vorbereitung** (Thema wählen, Informationen sammeln, Stichwörter notieren), die **Gestaltung** mit **Medien** (Plakat, Bilder, Modelle, digitale Folien) und den **Auftritt** (frei, laut und deutlich sprechen, mit Blickkontakt). Der Vortrag fördert Sprechen, Strukturieren und Selbstvertrauen.
+- Sachinfo / Stichwortzettel und Plakat (Satz gestrichen): Kein ganzer Text und keine vollständigen Sätze – sonst wird abgelesen.
+- Sachinfo / Rückmeldung (Satz gestrichen): Nach dem Vortrag: Was war gut? Was kann man verbessern? Kriterienkarte („Ich spreche laut“, „Ich schaue die Zuhörer an“) hilft bei **fairer Bewertung**. Videofeedback kann zusätzlich helfen.
+- Sachinfo / Kinder, denen das Sprechen vor der Klasse schwerfällt: > Kriterien vorher bekannt geben: Dann können Mitschüler gezieltes Feedback geben.
+- Typische Fehler: - Ablesen eines ganzen Textes.
+- Typische Fehler: - Zu schnell und zu leise sprechen.
+- Unterrichtsideen / Weitere Ideen: - **Expertenstunde:** Kinder stellen ihr Lieblingsthema (Tiere, Hobby, Land) vor.
+- Unterrichtsideen / Weitere Ideen: - **Buchkoffer:** Wöchentlich stellt ein Kind ein Buch vor – mit Gegenständen aus der Handlung.
+- Unterrichtsideen / Weitere Ideen: - **Videofeedback:** Vorträge filmen, selbst anschauen und gemeinsam auswerten.
+- Unterrichtsideen / Weitere Ideen: - **Plakat gestalten:** Informationen übersichtlich und ansprechend darstellen.
+- Unterrichtsideen / Weitere Ideen: - **Vortrag mit Modell:** Etwas vorführen (Experiment, Basteln, Rezept).
+- Unterrichtsideen / Weitere Ideen: - **Zeitschaltuhr:** Vorträge zwischen 2 und 5 Minuten üben.
+- Unterrichtsideen / Weitere Ideen: - **Kinderuni-Stunde:** Fragen von Kindern werden von Experten beantwortet (Eltern, Gäste).
+- Unterrichtsideen / Weitere Ideen: - **Interviews:** Kinder befragen Menschen und stellen ihre Ergebnisse vor.
+- Spiele und Methoden: - **Mini-Vortrag in 60 Sekunden:** Ein Thema aus der Wundertüte.
+- Spiele und Methoden: - **Zeig-und-Erzähl:** Ein Gegenstand wird erklärt.
+- Spiele und Methoden: - **Frage-Antwort-Spiel:** Das Publikum stellt Fragen, der Vortragende antwortet.
+- Spiele und Methoden: - **Wer hat zugehört?** Das Publikum erhält Fragen zu Informationen aus dem Vortrag.
+- Spiele und Methoden: - **Standbilder statt Worte:** Thema nur mit Bildern darstellen.
+- Differenzierung: - **Hilfen:** Satzanfänge, Vortragsvorlagen, Plakatrahmen, Üben mit kleinen Gruppen.
+- Differenzierung: - **Fördern:** Kurzer Vortrag mit Bildern, Partner unterstützt.
+- Differenzierung: - **Fordern:** Längere Vorträge, Medieneinsatz (Tablet, digitale Präsentation), Quellenangaben, Fragen vorbereiten.
+- Differenzierung: - **Hinweis:** Lampenfieber ernst nehmen und mit Üben und kleinen Schritten begegnen. Statt Vorlesen vor der ganzen Klasse kann in Klein- oder Zweiergruppen geübt oder ein Text in einer entspannten Situation aufgenommen und dann im Unterricht abgespielt werden. [[sks 82]]
+
+### deutsch/szenisches-spiel.md
+
+- Sachinfo / Formen: Szenisches Spiel hat viele Formen – von der Pantomime bis zum geprobten Theaterstück.
+- Sachinfo: Szenisches Spiel verbindet **Sprache, Körper und Fantasie**. Kinder versetzen sich in **Figuren** hinein, erproben Rollen und Sprache mit Stimme, Mimik und Gestik und spüren Gefühle nach. Das fördert Textverstehen, Sprechausdruck und soziale Kompetenzen. Es ist eine Form des handelnden Lernens, die alle Kinder einbezieht – auch jene, die sonst wenig sprechen.
+- Sachinfo / Bezug zu Texten: Märchen, Gedichte, Bilderbücher und Fabeln lassen sich **szenisch erschließen**: Welche Gefühle hat die Figur? Wie spricht und bewegt sie sich? Was denkt sie in diesem Moment (Hilfs-Ich hinter der Figur)? So wird Textverständnis **erlebt** statt abgefragt.
+- Sachinfo / Sicherer Rahmen: Wichtig: Regeln (niemand wird ausgelacht), Freiwilligkeit bei Auftritten, Aufwärmspiele, Rollenwechsel. Auch **Beobachtung** und **Feedback** (Was hat mir gefallen?) sind Teil des Lernens.
+- Sachinfo / Sicherer Rahmen: > Begriffe: **Kulisse** (Hintergrund), **Requisit** (Gegenstand im Spiel), **Regieanweisung** (steht in Klammern im Text).
+- Typische Fehler: - Mit dem Rücken zum Publikum spielen.
+- Typische Fehler: - Zu leise sprechen.
+- Typische Fehler: - Figuren werden überzogen, die Geschichte geht verloren.
+- Unterrichtsideen / Weitere Ideen: - **Aufwärmspiele:** Spiegelspiel, Gefühle-Würfel, Zauberstab, Raumlauf, Bewegungsgeschichten.
+- Unterrichtsideen / Weitere Ideen: - **Märchen-Theater zum Schulfest:** Gemeinsam ein Märchen einstudieren, Kostüme und Kulissen bauen.
+- Unterrichtsideen / Weitere Ideen: - **Hörspiel-Variante:** Statt Bühne ein Hörspiel mit Geräuschen.
+- Unterrichtsideen / Weitere Ideen: - **Standbilder bauen:** Szenen aus Geschichten als Bilder darstellen und mit Gedanken versehen.
+- Unterrichtsideen / Weitere Ideen: - **Handpuppen und Schattentheater:** Figuren bauen, kleine Szenen spielen.
+- Unterrichtsideen / Weitere Ideen: - **Rollenkarten:** Alltagssituationen (Einkauf, Streit, Arztbesuch) spielen.
+- Unterrichtsideen / Weitere Ideen: - **Theaterbesuch:** Kindertheater erleben und anschließend darüber sprechen.
+- Spiele und Methoden: - **Spiegelspiel:** Ein Kind führt, das andere folgt wie ein Spiegel.
+- Spiele und Methoden: - **Raumlauf:** Gehen in verschiedenen Stimmungen (müde, fröhlich, ängstlich).
+- Spiele und Methoden: - **Pantomime-Raten:** Tätigkeiten vorspielen.
+- Spiele und Methoden: - **Zip-Zap:** Konzentrations- und Reaktionsspiel.
+- Spiele und Methoden: - **Emotionsstatuen:** Gefühle als Standbild darstellen.
+- Spiele und Methoden: - **Gruppenbild:** In 10 Sekunden ein Bild aus Körpern bauen (Schiff, Haus, Baum).
+- Differenzierung: - **Hilfen:** Rollenkarten mit Text, Souffleur, Bildvorlagen, Rollen mit wenig Text.
+- Differenzierung: - **Fördern:** Pantomime und Chorsprechen vor Einzelauftritten.
+- Differenzierung: - **Fordern:** Eigene Szenen schreiben, Regie führen, Sprechweisen variieren, Stimmung durch Licht und Musik gestalten.
+- Differenzierung: - **Hinweis:** Zurückhaltende Kinder nicht drängen; Aufgaben im Hintergrund (Kulissen, Technik) sind ebenso wichtig.
+
+### deutsch/vorlesen.md
+
+- Sachinfo / Vorlesen mit Ausdruck: Gutes Vorlesen beachtet **Satzzeichen** (Stimme hebt sich bei Fragen), variiert die **Stimme** (laut – leise, schnell – langsam, Figurenstimmen), zeigt Gefühle, setzt **Pausen** und sucht **Blickkontakt**. Vorbereitung: **Probelesen**, Text markieren (Betonungen, Pausenstriche).
+- Sachinfo / Vorleser sein: Auch Kinder sollen anderen vorlesen: kleineren Kindern, Eltern, Senioren. Das schafft **Anlass und Stolz**.
+- Typische Fehler / Weitere: - Raten von Wortendungen.
+- Unterrichtsideen / Weitere Ideen: - **Vorlesestunde** mit Lesesessel.
+- Unterrichtsideen / Weitere Ideen: - **Leseflüssigkeitskurven sichtbar machen:** Wörter pro Minute mit Diagramm.
+- Unterrichtsideen / Weitere Ideen: - **Vorlese-Wettbewerb:** Mit Kriterienkarte (laut, deutlich, betont).
+- Unterrichtsideen / Weitere Ideen: - **Hörbuch aufnehmen:** Kinder lesen Geschichten vor und nehmen sie auf.
+- Unterrichtsideen / Weitere Ideen: - **Lesepatenschaften:** Ältere Kinder lesen jüngeren vor.
+- Unterrichtsideen / Weitere Ideen: - **Lesen im Kreis:** Reihum ein Satz.
+- Unterrichtsideen / Weitere Ideen: - **Bilderbuchkino:** Bilderbuch mit Beamer, ein Kind liest vor.
+- Spiele und Methoden: - **Betonungsspiel:** Satz in verschiedenen Gefühlen lesen (froh, traurig, wütend).
+- Spiele und Methoden: - **Leseraten:** Ein Kind liest, die anderen raten die Figur.
+- Spiele und Methoden: - **Laut-leise-Lesen:** Ein Text wird in verschiedenen Lautstärken gelesen.
+- Spiele und Methoden: - **Lesestafette:** Teams lesen Abschnitte nacheinander.
+
+### deutsch/zuhoeren.md
+
+- Sachinfo: Zuhören ist mehr als Hören – es ist eine **aktive** Tätigkeit: aufmerksam sein, Gehörtes aufnehmen, ordnen, Wichtiges merken, Verständnisfragen stellen, Gehörtes wiedergeben. Viele Kinder haben wenig Übung im konzentrierten Zuhören, gleichzeitig ist Unterricht stark auf Hören angewiesen. Zuhören lässt sich **systematisch üben** und ist Voraussetzung für Lesen, Schreiben und soziales Lernen.
+- Sachinfo / Hörstrategien (Satz gestrichen): **Hörauftragskarten** machen den Auftrag konkret („Wer kommt in der Geschichte vor?“).
+- Sachinfo / Hörmedien: Vorlesegeschichten, Hörspiele, Hörbücher, Kinderpodcasts und Radiosendungen bieten Anlässe für **konzentriertes Zuhören** und gezieltes Üben des Hörverstehens. Kinder untersuchen, wie **Geräusche, Musik und Stimmen** Stimmung erzeugen, und können eigene Hörspiele aufnehmen.
+- Sachinfo / Zuhören und Hörverstehen im Alltag: Hörverständnis ist Teil der **Lesekompetenz**: Wer Geschichten gut verstehen kann, wenn sie vorgelesen werden, versteht auch geschriebene Texte besser. Regelmäßiges Vorlesen ist deshalb zentral.
+- Sachinfo / Zuhören und Hörverstehen im Alltag: > Ein Hörauftrag vor dem Hören („Achte darauf, wer …“) verbessert das Verstehen deutlich.
+- Typische Fehler / Weitere: - Kinder hören „irgendwie“ zu, ohne Ziel.
+- Typische Fehler / Weitere: - Nach längeren Texten bleiben nur Anfang und Ende hängen.
+- Unterrichtsideen / Weitere Ideen: - **Geräusche-Memory und -Raten:** Geräusche aufnehmen und zuordnen.
+- Unterrichtsideen / Weitere Ideen: - **Hörspiel-Werkstatt:** Eine Geschichte vertonen mit Geräuschen, Musik und Sprechrollen, mit dem Tablet aufnehmen und vorspielen.
+- Unterrichtsideen / Weitere Ideen: - **Hörauftragskarten:** Zu Vorlesegeschichten Aufträge verteilen (Figuren, Orte, Gefühle).
+- Unterrichtsideen / Weitere Ideen: - **Vorlesestunde:** Regelmäßiges Vorlesen mit anschließendem Gespräch.
+- Unterrichtsideen / Weitere Ideen: - **Stilleübungen:** Lauschen im Schulgarten, Klangspaziergang durch die Schule.
+- Unterrichtsideen / Weitere Ideen: - **Hörbuch-Ecke:** Kopfhörer, Hörbücher und Hörspiele in der Leseecke.
+- Unterrichtsideen / Weitere Ideen: - **Diktatspiele:** Kinder zeichnen nach Anweisungen (Hörverständnis prüfen).
+- Unterrichtsideen / Weitere Ideen: - **Radiosendung gestalten:** Nachrichten, Interviews, Wetterbericht aufnehmen.
+- Spiele und Methoden: - **Stille Post:** Hörgenauigkeit üben.
+- Spiele und Methoden: - **Blinde Kuh der Stimmen:** Eine Stimme erkennen.
+- Spiele und Methoden: - **Geräusche raten:** Mit geschlossenen Augen Geräusche erkennen.
+- Spiele und Methoden: - **Simon sagt:** Anweisungen genau befolgen.
+- Spiele und Methoden: - **Wo ist der Wecker?** Ein tickender Wecker wird versteckt, Kinder suchen ihn mit den Ohren.
+- Differenzierung: - **Hilfen:** Bildkarten zu Hörtexten, kürzere Texte, Wiederholung, Pausen.
+- Differenzierung (Satz gestrichen): Zuhören üben in kurzen Einheiten mit konkreten Aufträgen.
+- Differenzierung: - **Fordern:** Längere Hörtexte, Notizen anfertigen, Hörspiele analysieren, Interviews führen.
+
+### deutsch/lesestrategien.md
+
+- Sachinfo / Lesetechniken (Klasse 3/4): **Überfliegendes** Lesen (Worum geht es? Schnell nach Stichwörtern suchen), **selektives** Lesen (gezielt Information suchen), **genaues** Lesen, **Zeilen- und Abschnittslesen**, **Markieren** mit Farben, **Randnotizen**. In Klasse 3/4 kommen **Schlüsselwörter und Stichwortzettel** dazu.
+- Sachinfo / Lautes Denken (Satz gestrichen): Beispiel: „Das Wort kenne ich nicht, ich lese weiter und schaue, ob ich es verstehe.“ So lernen Kinder, **Verstehen zu überwachen**.
+- Typische Fehler: - Alles markieren.
+- Typische Fehler: - Lesen ohne Ziel.
+- Typische Fehler: - Nur explizite Informationen werden gefunden, Schlussfolgerungen fehlen.
+- Unterrichtsideen / Weitere Ideen: - **Lesedetektive mit Strategiekarten:** Karten mit Aufgaben pro Phase.
+- Unterrichtsideen / Weitere Ideen: - **Textlupe:** Schlüsselwörter, Überschriften, Abschnitte markieren.
+- Unterrichtsideen / Weitere Ideen: - **Fragen an den Text:** Wer? Was? Wo? Wann? Warum?
+- Unterrichtsideen / Weitere Ideen: - **Lesetagebuch:** Fragen, Notizen und Gedanken festhalten.
+- Unterrichtsideen / Weitere Ideen: - **Textvergleich:** Zwei Texte zum gleichen Thema vergleichen.
+- Unterrichtsideen / Weitere Ideen: - **Quiz selbst erstellen:** Kinder schreiben Fragen zu einem Text für Mitschüler.

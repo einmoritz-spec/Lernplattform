@@ -9,8 +9,6 @@ buch: sks 9–14, 38, 41, 65, 74, 77, 81–83, 91
 schlagworte: Gesprächsregeln, Klassenrat, Sitzkreis, Morgenkreis, Feedback, Ich-Botschaft, Konflikt, diskutieren, moderieren, Redekette, Redestein, Sprecherwechsel
 ---
 ## Sachinfo
-Gesprächskompetenz ist eine Grundlage für Lernen und Zusammenleben: Sprechen und Zuhören sind nicht nur Mittel, sondern **eigener Lernbereich**. Kinder lernen, einander zuzuhören, sich zu beteiligen, auf Beiträge anderer **einzugehen**, ihre **Meinung zu begründen** und Konflikte **lösungsorientiert** und sprachlich zu lösen. [[ohne Beleg]]
-
 ### Gesprächsführung als Teil des sprachlichen Handelns [[sks 10]]
 Die Kompetenzbereiche des Faches Deutsch bilden die sprachlichen Herausforderungen, die an Schulanfängerinnen und Schulanfänger gestellt werden, entsprechend ab: Sie sollen ihre Fähigkeiten im **Sprechen und Zuhören** verfeinern, Lesen und Schreiben lernen und Sprache sowie deren Gebrauch analysieren und reflektieren lernen. [[sks 9]]
 
@@ -38,17 +36,10 @@ Als Kompetenz für Klasse 1/2 nennt die Handreichung z. B. **sich an Gesprächen
 Zu den pädagogisch beeinflussbaren Faktoren der Entwicklung der sprachlich-kommunikativen Fähigkeiten eines Kindes gehören die **Erarbeitung und Einhaltung von Gesprächsregeln** und die **Ermöglichung von Rückfragen an den Sitznachbarn**. [[sks 41]]
 
 ### Typische Regeln
-Gesprächsregeln wirken am besten, wenn die Klasse sie **gemeinsam** erarbeitet (Was braucht ein gutes Gespräch?) und mit Symbolen sichtbar aufhängt. Besser als Verbote sind **positiv formulierte Regeln**: [[ohne Beleg]]
-- Ich höre zu, wenn jemand spricht, und schaue ihn an.
-- Ich lasse andere ausreden.
-- Ich melde mich.
-- Ich bleibe beim Thema.
-- Ich gehe auf das ein, was mein Vorredner gesagt hat.
-- Ich spreche freundlich und sage, wenn ich etwas nicht verstehe.
-- Niemand wird ausgelacht oder abgewertet.
+Der Lehrplan (am Beispiel Sachsen) nennt als Gesprächsregeln: deutlich und zusammenhängend sprechen, den Gesprächspartner ansehen, Äußerungen folgen, ausreden lassen. Dazu gehören Blickkontakt und das Einhalten des Sprecherwechsels. [[sks 38]]
 
 ### Gesprächsformen
-Je nach Anlass eignen sich verschiedene Formen; in Klasse 3/4 übernehmen Kinder Rollen wie **Moderator**, Zeitwächter oder Protokollant. [[ohne Beleg]]
+Je nach Anlass eignen sich verschiedene Gesprächsformen:
 - **Erzählkreis:** freier Austausch, jeder kommt dran
 - **Klassenrat:** Anliegen, Lob, Konflikte, Beschlüsse mit Protokoll
 - **Partner- und Gruppengespräch:** Austausch zu Aufgaben (Think – Pair – Share)
@@ -64,11 +55,6 @@ Zu den pädagogisch beeinflussbaren Faktoren gehört **wertschätzende Kommunika
 - *Dein Werk gefällt mir, weil …*
 - *Ich gebe dir noch einen Tipp: …*
 - *Mir gefällt gut, dass …*
-
-### Ich-Botschaften und Feedback
-Statt Vorwürfen („Du nervst!“, „Du nimmst immer meine Sachen!“) sagen Kinder, was sie **fühlen und brauchen**: „Ich ärgere mich, wenn du mein Lineal nimmst, ohne zu fragen.“ – „Ich bin verärgert, weil ich nicht ausreden durfte. Ich möchte, dass du mich ausreden lässt.“ Feedback folgt der Reihenfolge: **Positives – Verbesserungsvorschlag**. [[ohne Beleg]]
-
-> Feedback-Regel: erst etwas Gelungenes nennen, dann einen Tipp geben. [[ohne Beleg]]
 
 ### Gesprächsverhalten beobachten
 Die Einschätzung pragmatisch-kommunikativer Fähigkeiten erfolgt i. d. R. über Beobachtungen, da erst hier der bedeutsame Kontextbezug gut beurteilt werden kann. Der Beobachtungsbogen „Sprachliches Handeln“ fragt unter **Kommunikationsverhalten/Gesprächsführung**: [[sks 13]]
@@ -95,11 +81,6 @@ Auffälligkeiten im Bereich des Sprachhandelns (Kommunikation/Pragmatik) ab dem 
 - Hintergrundwissen des Gesprächspartners wird nicht berücksichtigt bzw. falsch eingeschätzt (z. B. Vorwissen zum Thema)
 - deutliche Schwierigkeiten im Verstehen nicht explizit genannter Inhalte
 
-### Weitere
-- Beiträge werden aneinandergereiht, ohne aufeinander einzugehen. [[ohne Beleg]]
-- Regeln werden genannt, aber nicht eingehalten – sie brauchen ständige Übung und Rückmeldung. [[ohne Beleg]]
-- In Konflikten werden Du-Botschaften und Vorwürfe verwendet. [[ohne Beleg]]
-
 ## Bilder
 ![Gespräch](deutsch/sprechblasen.svg)
 
@@ -124,29 +105,6 @@ Auffälligkeiten im Bereich des Sprachhandelns (Kommunikation/Pragmatik) ab dem 
 
 ### Aus dem Fördermagazin
 - **Unsere Wohlfühlregeln** (Kl. 3–4): Kann es Regeln zum Wohlfühlen geben, die alle verstehen und nachvollziehen können? Wenn sich Lernende aktiv an der Ausgestaltung ihrer Klassenregeln beteiligen, kann dies tatsächlich gelingen. [[fm-2023-2 22–27]]
-
-### Weitere Ideen
-- **Regeln-Plakat gemeinsam entwickeln:** Mit Symbolen (Ohr, Hand, Mund, Augen) und eigenen Zeichnungen gestalten. [[ohne Beleg]]
-- **Klassenrat einführen:** Wöchentlich mit Wandzeitung (Ich lobe / Ich kritisiere / Ich wünsche); Rollen (Leitung, Protokoll, Zeitwächter) wechseln. [[ohne Beleg]]
-- **Fishbowl-Diskussion:** Innenkreis diskutiert, Außenkreis beobachtet – zu Themen wie Handy in der Schule, Schulhofregeln oder Klassenfahrt. [[ohne Beleg]]
-- **Streitschlichter:** Kinder ausbilden, die Konflikte in der Pause begleiten. [[ohne Beleg]]
-- **Gefühlskarten:** Gefühle benennen und passende Ich-Botschaften formulieren. [[ohne Beleg]]
-- **Rollenspiele:** Schwierige Gesprächssituationen (Entschuldigung, Nein-Sagen, Bitte) spielen. [[ohne Beleg]]
-- **Meinungslinie:** Kinder stellen sich zu einer Aussage (stimme zu – stimme nicht zu) auf einer Linie auf und begründen. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Stille Post:** Wie verändert sich eine Nachricht beim Weitergeben? Was bedeutet das für gutes Zuhören? [[ohne Beleg]]
-- **Wer hat’s gesagt?** Kinder fassen den vorherigen Beitrag zusammen, bevor sie ihren sagen. [[ohne Beleg]]
-- **Ja-Nein-Spiel:** Ein Gespräch führen, ohne „ja“ oder „nein“ zu sagen. [[ohne Beleg]]
-- **Standpunkte wechseln:** Ein Kind vertritt in der Diskussion die Gegenmeinung. [[ohne Beleg]]
-- **Ampelkarten:** Rot = ich möchte unterbrechen, Gelb = ich habe eine Frage, Grün = ich stimme zu. [[ohne Beleg]]
-- **Sprechblasen-Würfel:** Ein Würfel mit Satzanfängen („Ich finde, …“, „Mir ist aufgefallen, …“). [[ohne Beleg]]
-
-## Differenzierung
-- **Hilfen:** Satzanfänge als Karten („Ich möchte …“, „Ich bin nicht einverstanden, weil …“), Bildkarten zu Regeln, kleine Gruppen statt großer Runde. [[ohne Beleg]]
-- **Fördern:** Zuhören üben mit Partner (Wiederholen, was das Gegenüber gesagt hat), sprechen vor wenigen Kindern. [[ohne Beleg]]
-- **Fordern:** Moderationsrolle, Diskussionsleitung, Protokoll führen, begründete Stellungnahmen. [[ohne Beleg]]
-- **Mehrsprachigkeit:** Mehrsprachige Begrüßungen und Regelplakate wertschätzen; Gesprächsanlässe bieten, in denen Kinder sicher beitragen können. [[ohne Beleg]]
 
 ## Wortschatz
 - Gesprächsregel: Abmachung, wie wir miteinander sprechen

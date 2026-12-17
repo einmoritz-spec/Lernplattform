@@ -9,9 +9,6 @@ buch: sks 14, 38–39, 41, 53–55, 72, 74, 76–77, 82–83, 89
 schlagworte: Vortrag, Referat, Präsentation, Stichwortzettel, Plakat, Buchvorstellung, Gedichtvortrag, Feedback, Sprecherthron, Kalender-Dienst, Lautstärke, Blickkontakt
 ---
 ## Sachinfo
-### Vortrag und Präsentation
-Ab Klasse 3 halten Kinder **kleine Vorträge**: Buchvorstellungen, Sachreferate, Gedichtvorträge. Sie lernen, **Wissen und Ideen** vor anderen vorzustellen. Das umfasst die **Vorbereitung** (Thema wählen, Informationen sammeln, Stichwörter notieren), die **Gestaltung** mit **Medien** (Plakat, Bilder, Modelle, digitale Folien) und den **Auftritt** (frei, laut und deutlich sprechen, mit Blickkontakt). Der Vortrag fördert Sprechen, Strukturieren und Selbstvertrauen. [[ohne Beleg]]
-
 ### Präsentieren als Kompetenz
 Präsentieren ist eine Kompetenz, die aus vielen Teilfertigkeiten besteht, die einzeln geübt werden können und müssen: [[gsm-2025-4 2–3]]
 - **Inhalt:** ein Thema erschließen, recherchieren und die Ergebnisse in eine schlüssige Reihenfolge bringen (roter Faden); dazu Memorierfertigkeiten, weil ohne ausführliche Vorlage gesprochen wird.
@@ -45,29 +42,20 @@ Ritualisierte Anforderungen (z. B. herausfordernde Sprechsituationen wie „Kale
 ### Aufbau
 Das Thema sollte nicht zu allgemein gestellt sein: „Der Tiger“ gibt kaum Anhaltspunkte, „Lebensraum, Fressgewohnheiten und Besonderheiten des Tigers“ schon. Für die Recherche fragen sich die Kinder: Was weiß ich bereits? Wo finde ich weitere Informationen oder wen kann ich fragen? Habe ich alle wesentlichen Inhalte gefunden? [[gsm-2025-4 3]]
 
-Ein Vortrag hat drei Teile: [[ohne Beleg]]
-1. **Einleitung:** Wer bin ich, was ist mein Thema? Neugier wecken
-2. **Hauptteil:** 3–5 wichtige Informationen in sinnvoller Reihenfolge
-3. **Schluss:** Zusammenfassung, eigene Meinung, Frage ans Publikum
-
 ### Stichwortzettel und Plakat
-Informationen auf Stichpunkte zu kürzen ist für Kinder oft eine große Hürde und muss gesondert geübt werden: Was ist in einem Satz besonders wichtig? Welche Wörter sind sinntragend? Diese werden unterstrichen und auf das Medium übertragen – in einer Schriftgröße, die auch aus der Entfernung lesbar ist, und mit Bildern, die das Gesagte zeigen. Ein Spickzettel, auf den die Kinder während der Präsentation schauen dürfen, gibt Sicherheit; in Klasse 4 kann ein Handout mit den wichtigsten Informationen zugleich Spickzettel sein. [[gsm-2025-4 3–5]] Kein ganzer Text und keine vollständigen Sätze – sonst wird abgelesen. [[ohne Beleg]]
+Informationen auf Stichpunkte zu kürzen ist für Kinder oft eine große Hürde und muss gesondert geübt werden: Was ist in einem Satz besonders wichtig? Welche Wörter sind sinntragend? Diese werden unterstrichen und auf das Medium übertragen – in einer Schriftgröße, die auch aus der Entfernung lesbar ist, und mit Bildern, die das Gesagte zeigen. Ein Spickzettel, auf den die Kinder während der Präsentation schauen dürfen, gibt Sicherheit; in Klasse 4 kann ein Handout mit den wichtigsten Informationen zugleich Spickzettel sein. [[gsm-2025-4 3–5]]
 
 ### Vortragsweise
 **Gesprächsbausteine** erleichtern Überleitungen und helfen bei Unsicherheit („Ich beginne meine Präsentation mit …“, „Heute informiere ich euch über …“, „Als nächstes möchte ich sagen, dass …“, „Außerdem ist wichtig …“) – z. B. als laminierte Tischvorlage oder Wandzeitung. Während der Präsentation beobachten sich die Kinder selbst: Spreche ich laut genug, mache ich Pausen? Schauen Kinder weg, die vielleicht etwas nicht verstehen? Ein selbst ausgedachtes Zeichen auf der Hand oder dem Notizblatt erinnert daran („Jetzt atme ich mal tief durch“). Im Anschluss ist Zeit für Fragen der Zuhörenden. [[gsm-2025-4 3–4]]
 
 ### Rückmeldung
-Die Reflexion erfolgt als Selbsteinschätzung des Kindes und kann vom Feedback der Mitschüler:innen begleitet werden. Für das Selbstvertrauen ist es besonders wichtig, häufig präsentieren zu dürfen – gut vorbereitet und mit positiver Rückmeldung. [[gsm-2025-4 4]] Nach dem Vortrag: Was war gut? Was kann man verbessern? Kriterienkarte („Ich spreche laut“, „Ich schaue die Zuhörer an“) hilft bei **fairer Bewertung**. Videofeedback kann zusätzlich helfen. [[ohne Beleg]]
+Die Reflexion erfolgt als Selbsteinschätzung des Kindes und kann vom Feedback der Mitschüler:innen begleitet werden. Für das Selbstvertrauen ist es besonders wichtig, häufig präsentieren zu dürfen – gut vorbereitet und mit positiver Rückmeldung. [[gsm-2025-4 4]]
 
 ### Kinder, denen das Sprechen vor der Klasse schwerfällt
 - **Stottern:** Methoden, die einen hohen Erwartungsdruck beim Kind auslösen, wie das Vorlesen in alphabetischer Reihenfolge oder nach Sitzordnung, sollten hingegen vermieden werden. Stattdessen kann das Vorlesen in Klein- oder Zweiergruppen geübt oder ein Text in einer entspannten Situation aufgenommen und dann im Unterricht abgespielt werden. Für die Lernstandsüberprüfung sind Formen zu bevorzugen, die den kommunikativen Stress niedrig halten. [[sks 82]]
 - **Selektiver Mutismus:** Die betroffenen Schülerinnen und Schüler sollten nicht unter Druck gesetzt werden, sich im Unterricht zu äußern. Außerdem sollte vermieden werden, das Kind in den Aufmerksamkeitsfokus der Klasse zu stellen. [[sks 83]]
 
-> Kriterien vorher bekannt geben: Dann können Mitschüler gezieltes Feedback geben. [[ohne Beleg]]
-
 ## Typische Fehler
-- Ablesen eines ganzen Textes. [[ohne Beleg]]
-- Zu schnell und zu leise sprechen. [[ohne Beleg]]
 - Plakat mit zu viel Text – Informationen auf Stichpunkte zu kürzen ist für Kinder eine große Hürde. [[gsm-2025-4 3]]
 - „Lauter!“ aus der Klasse verunsichert ein ohnehin nervöses Kind zusätzlich; unsichere Kinder machen deutlich mehr Fehler. Nötig ist eine wertschätzende und unterstützende Förderung. [[gsm-2025-4 2–3]]
 
@@ -91,29 +79,6 @@ Die Reflexion erfolgt als Selbsteinschätzung des Kindes und kann vom Feedback d
 - **Lockern vor und nach Präsentationen:** Positive Affirmationen („Ich schaffe das!“), Atemübungen, Abklopfen oder Hüpfen bauen Stress ab – als Klassenritual steigt zugleich die Konzentration der Zuhörenden. [[gsm-2025-4 5]]
 - **Ideen und Textentwürfe präsentieren** (Kl. 2): Schreibgruppen reflektieren ihr Vorgehen bei Ideenfindung, Textplanung und erstem Entwurf und stellen es der Klasse vor. [[gsm-2025-4 27]]
 - **Erklären lernen mit dem Erklärfächer** (Kl. 2–4): Schritt für Schritt werden die Kinder mit einem Erklärfächer und Feedbackbögen ans gute Erklären herangeführt – fächerübergreifend. [[gsm-2026-1 7]]
-
-### Weitere Ideen
-- **Expertenstunde:** Kinder stellen ihr Lieblingsthema (Tiere, Hobby, Land) vor. [[ohne Beleg]]
-- **Buchkoffer:** Wöchentlich stellt ein Kind ein Buch vor – mit Gegenständen aus der Handlung. [[ohne Beleg]]
-- **Videofeedback:** Vorträge filmen, selbst anschauen und gemeinsam auswerten. [[ohne Beleg]]
-- **Plakat gestalten:** Informationen übersichtlich und ansprechend darstellen. [[ohne Beleg]]
-- **Vortrag mit Modell:** Etwas vorführen (Experiment, Basteln, Rezept). [[ohne Beleg]]
-- **Zeitschaltuhr:** Vorträge zwischen 2 und 5 Minuten üben. [[ohne Beleg]]
-- **Kinderuni-Stunde:** Fragen von Kindern werden von Experten beantwortet (Eltern, Gäste). [[ohne Beleg]]
-- **Interviews:** Kinder befragen Menschen und stellen ihre Ergebnisse vor. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Mini-Vortrag in 60 Sekunden:** Ein Thema aus der Wundertüte. [[ohne Beleg]]
-- **Zeig-und-Erzähl:** Ein Gegenstand wird erklärt. [[ohne Beleg]]
-- **Frage-Antwort-Spiel:** Das Publikum stellt Fragen, der Vortragende antwortet. [[ohne Beleg]]
-- **Wer hat zugehört?** Das Publikum erhält Fragen zu Informationen aus dem Vortrag. [[ohne Beleg]]
-- **Standbilder statt Worte:** Thema nur mit Bildern darstellen. [[ohne Beleg]]
-
-## Differenzierung
-- **Hilfen:** Satzanfänge, Vortragsvorlagen, Plakatrahmen, Üben mit kleinen Gruppen. [[ohne Beleg]]
-- **Fördern:** Kurzer Vortrag mit Bildern, Partner unterstützt. [[ohne Beleg]]
-- **Fordern:** Längere Vorträge, Medieneinsatz (Tablet, digitale Präsentation), Quellenangaben, Fragen vorbereiten. [[ohne Beleg]]
-- **Hinweis:** Lampenfieber ernst nehmen und mit Üben und kleinen Schritten begegnen. [[ohne Beleg]] Statt Vorlesen vor der ganzen Klasse kann in Klein- oder Zweiergruppen geübt oder ein Text in einer entspannten Situation aufgenommen und dann im Unterricht abgespielt werden. [[sks 82]]
 
 ## Wortschatz
 - Stichwortzettel: Zettel mit wichtigen Wörtern als Gedächtnisstütze

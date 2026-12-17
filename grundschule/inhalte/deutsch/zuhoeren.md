@@ -9,8 +9,6 @@ buch: sks 9, 14, 38, 42, 50, 54, 57–58, 65, 69, 76–77, 79, 83–84
 schlagworte: zuhören, Hörverstehen, Hörspiel, Hörstrategien, Hörauftrag, Geräusche, Hörbuch, Podcast, auditive Wahrnehmung, Hörumgebung, AVWS, Zuhörverhalten
 ---
 ## Sachinfo
-Zuhören ist mehr als Hören – es ist eine **aktive** Tätigkeit: aufmerksam sein, Gehörtes aufnehmen, ordnen, Wichtiges merken, Verständnisfragen stellen, Gehörtes wiedergeben. Viele Kinder haben wenig Übung im konzentrierten Zuhören, gleichzeitig ist Unterricht stark auf Hören angewiesen. Zuhören lässt sich **systematisch üben** und ist Voraussetzung für Lesen, Schreiben und soziales Lernen. [[ohne Beleg]]
-
 ### Zuhören im Lehrplan
 Die Kompetenzbereiche des Faches Deutsch bilden die sprachlichen Herausforderungen, die an Schulanfängerinnen und Schulanfänger gestellt werden, entsprechend ab: Sie sollen ihre Fähigkeiten im **Sprechen und Zuhören** verfeinern, Lesen und Schreiben lernen und Sprache sowie deren Gebrauch analysieren und reflektieren lernen. [[sks 9]]
 
@@ -56,28 +54,16 @@ Kinder mit einer **Auditiven Verarbeitungs- und Wahrnehmungsstörung (AVWS)** ha
 
 ### Hörstrategien
 Schüler:innen verbringen nicht nur im Deutschunterricht durchschnittlich 75 % der Unterrichtszeit mit Zuhören. Nach Margarete Imhofs Modell der auditiven Informationsverarbeitung beginnt jedes Zuhören mit einer **Zuhörabsicht**: Der Zuhörer aktiviert sein Vorwissen und richtet seine Aufmerksamkeit auf die relevanten Informationen. Bei mündlichen Texten entfällt zwar das mühsame Erlesen, aber das gesprochene Wort ist vergänglich: Wer eine Information verpasst hat, kann nicht zurückgehen und nachlesen. Deshalb braucht die Informationsentnahme aus mündlichen Texten eigene Strategien, die nach und nach eingeführt werden: [[gsm-2023-1 6–7]]
-- **Vor dem Hören – Vermutungen anstellen:** Anhand eines Bildes oder einer Überschrift Vorwissen aktivieren, sich mit dem Partner besprechen und Fragen an den Text stellen; nach dem Hören die Vermutung überprüfen. [[gsm-2023-1 7]] **Hörauftragskarten** machen den Auftrag konkret („Wer kommt in der Geschichte vor?“). [[ohne Beleg]]
+- **Vor dem Hören – Vermutungen anstellen:** Anhand eines Bildes oder einer Überschrift Vorwissen aktivieren, sich mit dem Partner besprechen und Fragen an den Text stellen; nach dem Hören die Vermutung überprüfen. [[gsm-2023-1 7]]
 - **Zuhörhaltung einnehmen:** zuhörfreundliche Atmosphäre (Fenster zu, Füße still, bequem sitzen); vielen Kindern hilft es, die Augen zu schließen und den Kopf in die Arme auf die Bank zu legen. [[gsm-2023-1 7]]
 - **Unbekannte Wörter sofort klären:** Sonst bleiben die Hörenden gedanklich an dieser Stelle hängen und nehmen den restlichen Text nicht mehr wahr. Die Kinder klopfen bei einem unbekannten Wort auf den Tisch, die Lehrperson stoppt und klärt den Begriff. [[gsm-2023-1 7]]
 - **Notizen machen:** eine anspruchsvolle Strategie, die erst später eingeführt und gut trainiert wird – frühestens beim zweiten Anhören. [[gsm-2023-1 8]]
 - **Nach dem Hören:** Nach dem zweiten oder dritten Anhören Fragen beantworten, dann den Text noch einmal abspielen und die Antworten überprüfen. [[gsm-2023-1 8]]
 
-### Hörmedien
-Vorlesegeschichten, Hörspiele, Hörbücher, Kinderpodcasts und Radiosendungen bieten Anlässe für **konzentriertes Zuhören** und gezieltes Üben des Hörverstehens. Kinder untersuchen, wie **Geräusche, Musik und Stimmen** Stimmung erzeugen, und können eigene Hörspiele aufnehmen. [[ohne Beleg]]
-
-### Zuhören und Hörverstehen im Alltag
-Hörverständnis ist Teil der **Lesekompetenz**: Wer Geschichten gut verstehen kann, wenn sie vorgelesen werden, versteht auch geschriebene Texte besser. Regelmäßiges Vorlesen ist deshalb zentral. [[ohne Beleg]]
-
-> Ein Hörauftrag vor dem Hören („Achte darauf, wer …“) verbessert das Verstehen deutlich. [[ohne Beleg]]
-
 ## Typische Fehler
 ### Aus der Handreichung
 - Kinder kommen mit Informationsbruchstücken aus und wenden unproduktive Kompensationsstrategien an, z. B. Fragen mit „ja“ zu beantworten. [[sks 50]]
 - Einem Kind mit AVWS könnte es schwerfallen, eine Aufgabenstellung der Lehrkraft zu verstehen, die während einer Gruppenarbeit (mit erhöhtem Geräuschpegel) geäußert wurde. [[sks 83]]
-
-### Weitere
-- Kinder hören „irgendwie“ zu, ohne Ziel. [[ohne Beleg]]
-- Nach längeren Texten bleiben nur Anfang und Ende hängen. [[ohne Beleg]]
 
 ## Bilder
 ![Zuhören](deutsch/ohr.svg)
@@ -107,30 +93,13 @@ Hörverständnis ist Teil der **Lesekompetenz**: Wer Geschichten gut verstehen k
 - **Zuhören beobachten, unterstützen, reflektieren**: Der Erfolg beim Zuhören hängt davon ab, wie bewusst Herausforderungen wahrgenommen und Kompetenzen unterstützt werden. Kompetente Zuhörer:innen entnehmen gezielt Informationen und überwachen ihr Verstehen. [[gd-80 14]]
 - **Scannen, lauschen, legen**: Ein Material zum Heft: Eine Suchgeschichte um Denis und seinen Hund Buddy, bei der die Kinder mit digitalen Medien scannen, lauschen und legen. [[gd-81 14]]
 
-### Weitere Ideen
-- **Geräusche-Memory und -Raten:** Geräusche aufnehmen und zuordnen. [[ohne Beleg]]
-- **Hörspiel-Werkstatt:** Eine Geschichte vertonen mit Geräuschen, Musik und Sprechrollen, mit dem Tablet aufnehmen und vorspielen. [[ohne Beleg]]
-- **Hörauftragskarten:** Zu Vorlesegeschichten Aufträge verteilen (Figuren, Orte, Gefühle). [[ohne Beleg]]
-- **Vorlesestunde:** Regelmäßiges Vorlesen mit anschließendem Gespräch. [[ohne Beleg]]
-- **Stilleübungen:** Lauschen im Schulgarten, Klangspaziergang durch die Schule. [[ohne Beleg]]
-- **Hörbuch-Ecke:** Kopfhörer, Hörbücher und Hörspiele in der Leseecke. [[ohne Beleg]]
-- **Diktatspiele:** Kinder zeichnen nach Anweisungen (Hörverständnis prüfen). [[ohne Beleg]]
-- **Radiosendung gestalten:** Nachrichten, Interviews, Wetterbericht aufnehmen. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Geräusche erkennen und lokalisieren** – eine Übung zur phonologischen Bewusstheit im weiteren Sinne. [[sks 57]]
 - **Kofferpacken:** Spiele wie Einkaufszettel, Koffer packen, Geschichten fortsetzen üben die Gedächtnisstrategie „Memorieren“. [[sks 54]]
-- **Stille Post:** Hörgenauigkeit üben. [[ohne Beleg]]
-- **Blinde Kuh der Stimmen:** Eine Stimme erkennen. [[ohne Beleg]]
-- **Geräusche raten:** Mit geschlossenen Augen Geräusche erkennen. [[ohne Beleg]]
-- **Simon sagt:** Anweisungen genau befolgen. [[ohne Beleg]]
-- **Wo ist der Wecker?** Ein tickender Wecker wird versteckt, Kinder suchen ihn mit den Ohren. [[ohne Beleg]]
 - **Interview:** Auf die Fragen des ersten Mitspielers darf der zweite weder mit Ja noch Nein antworten, sondern muss die Antwort zu umschreiben versuchen: „Magst du Pizza?“ – „Nicht jeden Tag.“ [[mmg 10]]
 
 ## Differenzierung
-- **Hilfen:** Bildkarten zu Hörtexten, kürzere Texte, Wiederholung, Pausen. [[ohne Beleg]]
-- **Fördern:** Kind sitzt so, dass es möglichst gut hört (Nähe zur Lehrkraft, besseres Ohr zur Lehrkraft, weg von Geräuschquellen). [[sks 84]] Zuhören üben in kurzen Einheiten mit konkreten Aufträgen. [[ohne Beleg]]
-- **Fordern:** Längere Hörtexte, Notizen anfertigen, Hörspiele analysieren, Interviews führen. [[ohne Beleg]]
+- **Fördern:** Kind sitzt so, dass es möglichst gut hört (Nähe zur Lehrkraft, besseres Ohr zur Lehrkraft, weg von Geräuschquellen). [[sks 84]]
 - **Hinweis:** Wenn einzelne Schülerinnen und Schüler überdurchschnittlich starke Schwierigkeiten in diesem Bereich zeigen, kann in einem Elterngespräch eine mögliche Abklärung durch den Kinderarzt angeraten werden. [[sks 57]]
 
 ## Wortschatz

@@ -9,7 +9,6 @@ buch: sks 9–10, 12–13, 15, 18–19, 26, 29, 40–41, 51, 53, 59, 61, 83, 86�
 schlagworte: Mehrsprachigkeit, Herkunftssprachen, Dialekt, Mundart, Standardsprache, Hochdeutsch, Gebärdensprache, DGS, Schriftsysteme, Sprachvergleich, Jugendsprache, simultan, sukzessiv, Deutsch als Zweitsprache, herkunftssprachlicher Unterricht, Bildungssprache, Sprachregister
 ---
 ## Sachinfo
-
 ### Mehrsprachig aufwachsen [[sks 9–10, 12, 26]]
 Je nachdem, wie lange ein Kind Kontakt zur deutschen Sprache hat, variieren die sprachlichen Fähigkeiten im Deutschen, die das Kind bis zur Schuleingangsphase entwickelt haben kann. Mehrsprachige Kinder, die beispielsweise im Kindergarten mit etwa drei Jahren mit dem Deutscherwerb begonnen haben, können daher nicht mit einsprachig deutsch aufwachsenden Kindern verglichen werden.
 - **simultan** = gleichzeitig (Geburt bis 2. Lebensjahr): Wächst ein Kind im Sinne eines doppelten Erstspracherwerbs von Geburt an mit Deutsch und einer weiteren Familiensprache auf, so gilt es als simultan mehrsprachig. Wenn das Deutsche seine stärkere Sprache ist oder es beide Sprachen etwa gleich gut beherrscht, können seine Leistungen im Deutschen vergleichbar zu jenen einsprachiger Kinder ausfallen.

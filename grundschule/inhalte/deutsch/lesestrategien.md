@@ -22,11 +22,8 @@ Hintergrund: Im Mehrebenenmodell der Lesekompetenz (Rosebrock/Nix) gehören das 
 ### Wortschatz und Textverstehen [[lsb 7]]
 Sind einer Leserin oder einem Leser zu viele Wörter unbekannt, kann ein Text nicht oder nur eingeschränkt verstanden werden. Wichtige **Schlüsselwörter** sollten vorher gemeinsam erarbeitet und in unterschiedlichen Kontexten immer wieder verwendet werden; Glossare helfen. Mehr als höchstens fünf Wörter sollten schriftlich nicht erklärt werden. [[lsb 6]]
 
-### Lesetechniken (Klasse 3/4)
-**Überfliegendes** Lesen (Worum geht es? Schnell nach Stichwörtern suchen), **selektives** Lesen (gezielt Information suchen), **genaues** Lesen, **Zeilen- und Abschnittslesen**, **Markieren** mit Farben, **Randnotizen**. In Klasse 3/4 kommen **Schlüsselwörter und Stichwortzettel** dazu. [[ohne Beleg]]
-
 ### Lautes Denken
-Besonders geeignet für die Einführung von Lesestrategien ist die Methode des **lauten Denkens**: Die Lehrperson führt die Strategien selbst wie ein Lesemeister vor und spricht alles aus, was sie beim Bearbeiten des Textes denkt – so bekommen die Kinder Einblick in ein Vorgehen, das ihnen sonst verborgen bliebe. [[gsm-2024-6 49]] Beispiel: „Das Wort kenne ich nicht, ich lese weiter und schaue, ob ich es verstehe.“ So lernen Kinder, **Verstehen zu überwachen**. [[ohne Beleg]]
+Besonders geeignet für die Einführung von Lesestrategien ist die Methode des **lauten Denkens**: Die Lehrperson führt die Strategien selbst wie ein Lesemeister vor und spricht alles aus, was sie beim Bearbeiten des Textes denkt – so bekommen die Kinder Einblick in ein Vorgehen, das ihnen sonst verborgen bliebe. [[gsm-2024-6 49]]
 
 ### Strategien gemeinsam etablieren
 Lehrpersonen einer Klasse sollten sich auf ein Paket von Lesestrategien einigen und es in allen Fächern konsequent vermitteln und festigen. Nicht jede Strategie eignet sich für jedes Kind: Nach der Einführung klärt ein Reflexionsgespräch, welche Strategien den Kindern am besten helfen; daraus kann ein gemeinsamer **Lesestrategien-Schatz** entstehen. Je mehr Zeit in eine genaue Einführung investiert wird, desto selbstständiger arbeiten die Kinder später. [[gsm-2024-6 49]]
@@ -43,11 +40,6 @@ Die Klasse erarbeitet die Strategien zuerst gemeinsam; dann arbeiten vier bis f�
 Expertenkärtchen zum Ausschneiden (Zusammenfassen, Fragen, Klären, Vorhersagen) mit Satzanfängen wie „Es geht um …“, „Ich vermute, im Text/nächsten Abschnitt geht es um …“: [[lsb 46]] [[mat lsb:8]]
 
 > Lesestrategien sind „mentale Werkzeuge“, mit denen Verstehensleistungen vor, während und nach dem Lesen unterstützt werden. [[lsb 11]]
-
-## Typische Fehler
-- Alles markieren. [[ohne Beleg]]
-- Lesen ohne Ziel. [[ohne Beleg]]
-- Nur explizite Informationen werden gefunden, Schlussfolgerungen fehlen. [[ohne Beleg]]
 
 ## Bilder
 ![Markieren](deutsch/lesestrategien.svg)
@@ -68,14 +60,8 @@ Expertenkärtchen zum Ausschneiden (Zusammenfassen, Fragen, Klären, Vorhersagen
 - **Texte lesen mithilfe von KI** (ab Kl. 3): Der Einsatz von Künstlicher Intelligenz (KI) in der Grundschule bietet spannende Möglichkeiten, den Unterricht individueller zu gestalten. KI fördert aber nicht nur personalisiertes Lernen, sondern kann Schüler: innen auch als Werkzeug dienen, selbstständig Texte anzupassen. [[fm-2025-3 30–33]]
 
 ### Weitere Ideen
-- **Lesedetektive mit Strategiekarten:** Karten mit Aufgaben pro Phase. [[ohne Beleg]]
 - **Lesepilot mit lautem Denken:** Die Lehrkraft zeigt am Papierfächer mit den Strategien, wie sie einen Text erschließt. [[lsb 12]]
 - **Reziprokes Lesen** in Gruppen mit vier bis sechs Kindern, Expertenkärtchen rotieren. [[mat lsb:8]]
-- **Textlupe:** Schlüsselwörter, Überschriften, Abschnitte markieren. [[ohne Beleg]]
-- **Fragen an den Text:** Wer? Was? Wo? Wann? Warum? [[ohne Beleg]]
-- **Lesetagebuch:** Fragen, Notizen und Gedanken festhalten. [[ohne Beleg]]
-- **Textvergleich:** Zwei Texte zum gleichen Thema vergleichen. [[ohne Beleg]]
-- **Quiz selbst erstellen:** Kinder schreiben Fragen zu einem Text für Mitschüler. [[ohne Beleg]]
 ## Spiele und Methoden
 - **Rate-Titel:** Überschrift nur aus Bildern raten.
 - **Schlüsselwörter-Jagd:** Wer findet die wichtigsten Wörter?
