@@ -66,7 +66,9 @@
     const Q = quellen(C);
 
     /* Bausteine */
-    const run = (text, o = {}) => new D.TextRun({ text, bold: o.bold, italics: o.italics, color: o.color });
+    /* Datenschutz: aller Text ohne Vornamen (Anfangsbuchstabe), nur Literaturtitel bleiben wörtlich (roh) */
+    const AN = s => window.LernVoraussetzungen?.anonym ? window.LernVoraussetzungen.anonym(s) : s;
+    const run = (text, o = {}) => new D.TextRun({ text: o.roh ? text : AN(text), bold: o.bold, italics: o.italics, color: o.color });
     const abs = (kinder, o = {}) => new D.Paragraph({ children: typeof kinder === "string" ? [run(kinder, o)] : kinder, alignment: o.links ? D.AlignmentType.LEFT : D.AlignmentType.JUSTIFIED,
       spacing: { line: 360, after: o.after ?? 120 }, indent: o.haengend ? { left: 567, hanging: 567 } : undefined, keepNext: o.keepNext });
     const absaetze = s => String(s || "").split(/\n{2,}|\n/).map(x => x.trim()).filter(Boolean).map(x => abs(x));
@@ -257,7 +259,7 @@
     const litAbs = lit.map(e => {
       const teile = e.html.replace(/<span class="apa-url">(.*?)<\/span>/g, "$1").split(/(<i>.*?<\/i>)/);
       const ent = s => s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
-      return abs(teile.filter(Boolean).map(s => run(ent(s.replace(/<\/?i>/g, "").replace(/<[^>]+>/g, "")), { italics: s.startsWith("<i>"), color: e.genutzt ? undefined : ROT })), { links: true, haengend: true });
+      return abs(teile.filter(Boolean).map(s => run(ent(s.replace(/<\/?i>/g, "").replace(/<[^>]+>/g, "")), { italics: s.startsWith("<i>"), color: e.genutzt ? undefined : ROT, roh: true })), { links: true, haengend: true });
     });
     kap.push(h1("Literaturverzeichnis"), ...(litAbs.length ? litAbs : [leer()]));
 
@@ -273,7 +275,7 @@
 
     /* Verlaufsplan im Anhang, A4 quer */
     const A = window.PlanungVerlauf.artikulation(p), breiten = L().twips(A.gewichte, 14850);
-    const zelle = (s, o = {}) => new D.TableCell({ children: String(s || "").split("\n").map(z => new D.Paragraph({ children: [new D.TextRun({ text: z, bold: o.kopf, size: 21 })] })),
+    const zelle = (s, o = {}) => new D.TableCell({ children: String(s || "").split("\n").map(z => new D.Paragraph({ children: [new D.TextRun({ text: AN(z), bold: o.kopf, size: 21 })] })),
       shading: o.kopf ? { fill: "EDEDED", type: D.ShadingType.CLEAR, color: "auto" } : undefined, width: { size: o.w, type: D.WidthType.DXA }, margins: { top: 60, bottom: 60, left: 90, right: 90 } });
     const tabelle = new D.Table({ columnWidths: breiten, width: { size: 14850, type: D.WidthType.DXA }, layout: D.TableLayoutType.FIXED, rows: [
       new D.TableRow({ tableHeader: true, children: A.kopf.map((s, i) => zelle(s, { kopf: true, w: breiten[i] })) }),

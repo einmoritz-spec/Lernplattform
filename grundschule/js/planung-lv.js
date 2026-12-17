@@ -49,6 +49,33 @@
   /* Datenschutz: in PDF und Entwurf nur der Anfangsbuchstabe des Vornamens („Moritz“ → „M.“) – nie der Name, ohne Ausnahme */
   const initial = name => gross((norm(name).split(/\s+/)[0].replace(/[^\p{L}]/gu, "") || "K")[0]) + ".";
   function kuerzel(g) { const m = new Map(); kinder(g).forEach(c => m.set(c.id, initial(c.name))); return m; }
+
+  /* Anonymisieren für alle Ausgaben (Entwurf, PDF, Word): Vornamen → Anfangsbuchstabe („die Fünftklässlerin Lisa“ → „die Fünftklässlerin L.“,
+     „Lisas“ → „L.s“). Erkannt werden die echten Namen aller Tafeltool-Klassen und Lerngruppen (nur auf diesem Gerät), eine Liste üblicher
+     Vornamen und jedes großgeschriebene Wort nach „…klässler/-in“. Feste Wendungen (Kalte Sophie, Sankt Martin, Max und Moritz …) bleiben. */
+  let AN = { key: null, re: null };
+  const reEsc = x => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  function anonym(text) {
+    let s = String(text ?? ""); if (!s || !LV) return s;
+    const echte = [...tafelKlassen().flatMap(k => (k.kinder || []).map(c => c.name)), ...gruppen().flatMap(g => (g.eigene || []).map(c => c.name))]
+      .flatMap(n => norm(n).split(/\s+/)).map(w => w.replace(/[^\p{L}-]/gu, "")).filter(w => w.length > 1).map(gross);
+    const key = echte.join("|");
+    if (AN.key !== key) {
+      const alle = [...new Set([...echte, ...LV.vornamen])].sort((a, b) => b.length - a.length);
+      AN = { key, re: new RegExp(`(?<![\\p{L}\\p{N}])(${alle.map(reEsc).join("|")})(s)?(?![\\p{L}\\p{N}])`, "gu"), echt: new Set(echte) };
+    }
+    const schutz = []; (LV.vornamenAusnahmen || []).forEach(a => { s = s.split(a).join(`\u0001${schutz.push(a) - 1}\u0002`); });
+    /* Kürzel; steht direkt danach schon ein Punkt (Satzende), entfällt der eigene */
+    const kurz = (n, rest, str, ende) => { const k = initial(n) + rest; return str[ende] === "." && k.endsWith(".") ? k.slice(0, -1) : k; };
+    s = s.replace(/(klässler(?:in|innen)?)\s+([A-ZÄÖÜ][\p{L}]+(?:-[A-ZÄÖÜ][\p{L}]+)*)(?![\p{L}-])/gu, (m, rolle, n, off, str) => `${rolle} ${kurz(n, "", str, off + m.length)}`);
+    s = s.replace(new RegExp(AN.re.source.replace("(s)?", "(s)?((?:-[A-ZÄÖÜ][\\p{L}]+)*)"), "gu"), (m, n, gen, bind, off, str) => kurz(n, gen ? "s" : "", str, off + m.length));
+    return s.replace(/\u0001(\d+)\u0002/g, (m, i) => schutz[+i]);
+  }
+  /* Alle Textknoten eines Elements anonymisieren (für den Druck) */
+  function anonymDom(el) {
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let n;
+    while ((n = w.nextNode())) { if (n.parentElement?.closest("[data-roh]")) continue; const t = anonym(n.nodeValue); if (t !== n.nodeValue) n.nodeValue = t; }
+  }
   const nameIm = (g, id, kz = kuerzel(g)) => kz.get(id) || "";
   const merkmalVon = id => LV.merkmale.find(m => m.id === id);
   const merkmalKurz = (g, id) => { const i = info(g, id); return (i.m || []).map(k => k === "spf" && i.fs ? `Förderbedarf ${i.fs}` : merkmalVon(k)?.kurz).filter(Boolean); };
@@ -147,7 +174,7 @@
     if (!ks.length || !sp.length) return null;
     const zeichen = w => RASTER.find(x => x[0] === w)?.[1] || "";
     return {
-      kopf: ["Nr.", "Kind", ...sp.map((x, i) => `${i + 1} ${norm(x.t)}`)],
+      kopf: ["Nr.", "Kind", ...sp.map((x, i) => `${i + 1} ${anonym(norm(x.t))}`)],
       zeilen: ks.map((c, n) => [String(n + 1), nameIm(g, c.id, kz), ...sp.map(x => zeichen(v.rast[x.id]?.[c.id]))]),
       summe: ["", "", ...sp.map(x => { const z = rasterZahl(p, g, x.id); return `✓ ${z.s} · ~ ${z.t} · – ${z.n}`; })],
       legende: "✓ sicher · ~ teilweise · – noch nicht",
@@ -321,6 +348,8 @@
       if (gruppiert.length === 1 || gruppiert.every(([a]) => !a)) S.kons.forEach(k => li(r(punkt(k.t))));
       else gruppiert.forEach(([a, l]) => { pa(r((artName(a) || "Weitere") + ":", { italics: true })); l.forEach(k => li(r(punkt(k.t)))); });
     }
+    /* Datenschutz: kein Vorname im Text – auch nicht aus Themen oder Beispielen */
+    M.forEach(b => (b.p || b.li || []).forEach(x => { x.s = anonym(x.s); }));
     return M;
   }
 
@@ -332,7 +361,7 @@
     const vs = Object.values(v.vst).filter(x => x.s === "erwartet" && norm(x.t));
     if (vs.length) t.push("Erwartete Vorstellungen: " + vs.map(x => norm(x.t).replace(/[.]$/, "")).join("; ") + ".");
     if (norm(p.lernvoraussetzungen)) t.push(p.lernvoraussetzungen.trim());
-    return t.join("\n");
+    return anonym(t.join("\n"));
   }
 
   /* Übersichts-PDF */
@@ -682,5 +711,5 @@
     }
   }
 
-  window.LernVoraussetzungen = { laden, oeffnen, box, struktur, modell, kurz, uebersicht, bogen, raster, gruppen, kinder, get LV() { return LV; } };
+  window.LernVoraussetzungen = { laden, oeffnen, box, struktur, modell, kurz, uebersicht, bogen, raster, gruppen, kinder, anonym, anonymDom, get LV() { return LV; } };
 })();
