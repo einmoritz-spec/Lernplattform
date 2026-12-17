@@ -31,52 +31,29 @@ Anwendungsbereich: Spiel / Gebrauchsgegenstände; Fächerbindung: Sachunterricht
 8. Die fertige Decke mit klarem Wasser ausspülen
 9. Gefilzte Fläche nach dem Trocknen individuell zu einem Gebrauchsgegenstand ausarbeiten: Tischlicht, Mobile …
 
-Die Seifenlauge so temperieren, dass die Kinder sie gut anfassen können (Verbrühungsgefahr). [[ohne Beleg]]
-
 ### Ausstattung für das Nadelfilzen [[oot 47]]
 Die Ausstattungsempfehlung der Handreichung (Basispaket für 4 Unterrichtsjahre) nennt 16 Holzgriffe für Filznadeln, 4 Packungen Filznadeln in 2 Stärken und 16 Filzunterlagen aus Schaumstoff. [[oot 48]]
 
 ### Warum verfilzt Wolle?
-Wollhaare tragen auf der Oberfläche winzige **Schuppen** und sind **gekräuselt**. Durch **Wärme**, **Feuchtigkeit**, **Seife** (öffnet die Schuppen) und **Reibung** schieben sich die Haare ineinander und **verhaken sich** – so fest, dass man sie nicht mehr lösen kann. Ein Wollpullover, der zu heiß gewaschen wird, verfilzt genauso und schrumpft. Filz ist eine der ältesten Textiltechniken der Menschheit; Nomadenvölker bauen bis heute Jurten aus Filz (KB). [[ohne Beleg]]
+Die Außenschicht des Wollhaars ist **schuppig**, und das Haar ist **gekräuselt**. Beim Filzen werden die Fasern gewalkt und unter **feuchter Wärme**, **Druck** und **Seife** dicht verschlungen. [[pwwolle 1]]
 
 ### Nassfilzen einer Fläche
-1. Auf Noppenfolie oder einer Bambusmatte dünne Wolllagen (Märchenwolle, Kammzug) auslegen, jede Lage **quer zur vorherigen**. [[ohne Beleg]]
+1. Wollflocken zupfen und auf die Noppenfolie fallen lassen. [[oot 34]]
 2. Motive aus farbiger Wolle obenauf legen.
 3. Mit Gaze oder Tüll abdecken, mit **warmem Seifenwasser** (Olivenseife) beträufeln, flach andrücken.
 4. Erst sanft mit flachen Händen **reiben**, später kräftiger; dann die Matte aufrollen und vor- und zurückrollen (**walken**) – aus allen Richtungen.
 5. **Fingerprobe:** Lassen sich keine Fasern mehr abzupfen, ist der Filz fertig.
 6. Mit kaltem und warmem Wasser abwechselnd ausspülen, Seife auswaschen, in Form ziehen, trocknen.
 
-### Nassfilzen einer Kugel
-Wolle fest zu einem Knäuel wickeln, in warmes Seifenwasser tauchen und zwischen den Händen erst ganz sanft, dann immer fester **rollen**. Es entstehen Ketten, Murmeln oder Figuren. [[ohne Beleg]]
-
 ### Trockenfilzen (Nadelfilzen)
-Eine **Filznadel** hat kleine **Widerhaken**. Sticht man sie immer wieder in Wolle auf einer Schaumstoffunterlage, verhaken sich die Fasern. So entstehen Figuren oder Motive auf Filzplatten. Die Nadeln sind **sehr spitz und brechen leicht** – nur unter Aufsicht, gerade auf und ab stechen, Finger weg von der Stichstelle, ggf. Fingerschutz. [[ohne Beleg]]
-
-## Typische Fehler
-- Zu viel Wasser – die Wolle schwimmt weg; zu wenig – sie filzt nicht. [[ohne Beleg]]
-- Gleich am Anfang zu kräftig reiben – die Fasern verschieben sich. [[ohne Beleg]]
-- Mit der Filznadel schräg stechen oder hebeln – die Nadel bricht. [[ohne Beleg]]
+Eine **Filznadel** hat abstehende **Widerhaken**. Die Kinder betrachten sie unter Leselupe oder Mikroskop, beschreiben ihr Aussehen und erschließen daraus mögliche Unfallgefahren; gearbeitet wird auf einer Schaumstoffunterlage. [[isbfilz 1, 3, 4]]
 
 ## Bilder
 ![Wollhaar mit Schuppen, Nassfilzen und Filzkugel](werken/filzen.svg)
 
-## Versuche
-### Schuppen sichtbar machen
-Ein Wollhaar zwischen Daumen und Zeigefinger hin- und herrollen: Es wandert in eine Richtung (wegen der Schuppen). Mit einem Baumwollfaden vergleichen. [[ohne Beleg]]
-
-### Was braucht der Filz?
-Vier Wollbüschel gleich lange reiben: nur trocken, nur mit kaltem Wasser, mit warmem Wasser, mit warmem Seifenwasser. Welches filzt? [[ohne Beleg]]
-
 ## Unterrichtsideen
 ### Aus der Handreichung [[oot 34]]
 - **Filzen einer kleinen Decke** zur Geschichte „Vom Schaf, das seine Wolle verlor“ (Ablauf in der Sachinfo); die gefilzte Fläche wird nach dem Trocknen individuell zu einem Gebrauchsgegenstand ausgearbeitet, z. B. Tischlicht oder Mobile.
-
-### Weitere Ideen
-- **Filzkugeln** für eine Kette oder ein Mobile. [[ohne Beleg]]
-- **Filzbild** als Gemeinschaftsarbeit zu einem Thema (Jahreszeiten, Unterwasserwelt). [[ohne Beleg]]
-- **Filzhülle** für einen Stein (Handschmeichler) oder eine Seife (Seifensäckchen). [[ohne Beleg]]
-- **Filz in anderen Kulturen:** Jurte, Filzhut (KB). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Filz-Rhythmus:** gemeinsam im Takt reiben und rollen (Ausdauer).

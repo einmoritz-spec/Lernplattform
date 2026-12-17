@@ -11700,5 +11700,69 @@
       "url": "https://www.bgrci.de/fileadmin/BGRCI/Downloads/DL_Praevention/Fachwissen/Gefahrstoffe/Staeube/nepSi/2_2_23_Plastische_Formgebung.pdf"
     },
     "web": true
+  },
+  {
+    "id": "pwwolle",
+    "kurz": "Planet Wissen: Wolle",
+    "titel": "Die Geschichte der Wolle",
+    "autoren": "Wagner, S.",
+    "verlag": "Planet Wissen (WDR/SWR)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.planet-wissen.de/technik/werkstoffe/wolle/index.html",
+    "apa": {
+      "autoren": [
+        "Wagner, S."
+      ],
+      "verlag": "Planet Wissen (WDR/SWR)",
+      "url": "https://www.planet-wissen.de/technik/werkstoffe/wolle/index.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "wdweb",
+    "kurz": "wissen.de-Lexikon: Weberei",
+    "titel": "Lexikon: Weberei",
+    "autoren": "",
+    "verlag": "wissen.de (Konradin Medien)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.wissen.de/lexikon/weberei",
+    "apa": {
+      "org": "wissen.de",
+      "zusatz": "Lexikon",
+      "url": "https://www.wissen.de/lexikon/weberei",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "isbfilz",
+    "kurz": "ISB Bayern: Aufgabe „Unterwasserwelt gefilzt“",
+    "titel": "Unterwasserwelt gefilzt (Lernaufgabe Werken und Gestalten, Jahrgangsstufen 1/2)",
+    "autoren": "",
+    "verlag": "Staatsinstitut für Schulqualität und Bildungsforschung München (LehrplanPLUS)",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.lehrplanplus.bayern.de/sixcms/media.php/71/WG34_Unterwasserwelt%20gefilzt_Aug22.21472.pdf",
+    "apa": {
+      "org": "Staatsinstitut für Schulqualität und Bildungsforschung München",
+      "zusatz": "LehrplanPLUS Grundschule, Werken und Gestalten 1/2",
+      "url": "https://www.lehrplanplus.bayern.de/sixcms/media.php/71/WG34_Unterwasserwelt%20gefilzt_Aug22.21472.pdf"
+    },
+    "web": true
   }
 ]
