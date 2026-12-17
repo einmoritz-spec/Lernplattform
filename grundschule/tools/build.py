@@ -56,7 +56,42 @@ def inline(t):
     t = re.sub(r"\[\[art ([^\]|]+)(?:\|([^\]]+))?\]\]", art_link, t)
     t = re.sub(r"\[\[ohne Beleg\]\]", '<span class="ohnebeleg" data-tip="Im Fachbuch nicht belegt">ohne Beleg</span>', t)
     t = re.sub(r"\[\[(" + "|".join(["lkb", "mat"] + [k for k in _werke() if k not in ("lkb", "lkbm")]) + r")\s+([^\]]+)\]\]", quelle, t)
+    t = re.sub(r"\[\[((?:" + "|".join(REIHEN) + r")-\d{4}-\d+)\s+([^\]]+)\]\]", heft_quelle, t)
     return t
+
+
+@functools.lru_cache(maxsize=1)
+def _hefte():
+    """Kopf und Beiträge aller Hefte (zeitschriften/*.md) für Heft-Belege [[gsm-2024-1 9]]."""
+    out = {}
+    for pfad in (ROOT / "zeitschriften").glob("*.md"):
+        kopf, rest = frontmatter(pfad.read_text(encoding="utf-8"), pfad.name)
+        art = []
+        for block in re.split(r"^## ", rest, flags=re.M)[1:]:
+            zeilen = block.strip().split("\n"); teile = [x.strip() for x in zeilen[0].split("|")]
+            them = next((liste(z[7:]) for z in zeilen if z.startswith("themen:")), [])
+            art.append({"titel": teile[0], "seite": int(teile[1]), "themen": them})
+        art.sort(key=lambda a: a["seite"])
+        out[pfad.stem] = {"kopf": kopf, "artikel": art}
+    return out
+
+
+def heft_quelle(m):
+    """[[gsm-2024-1 9]] / [[gsm-2024-1 9–10]] = gedruckte Seite eines Zeitschriftenhefts. Öffnet das Heft im Leser
+    (js/app.js buchOeffne → zsOeffne); der Beitrag muss dem Thema zugeordnet sein (themen:), damit er unter „Quellen“ steht."""
+    hid, ref = m.group(1), m.group(2).strip()
+    h = _hefte().get(hid)
+    s = int(re.match(r"\d+", ref).group(0)) if re.match(r"\d+", ref) else 0
+    if not h:
+        FEHLER.append(f"{AKTUELL.get('id', '?')}: [[{hid} {ref}]] – Heft unbekannt"); return ""
+    a = ([x for x in h["artikel"] if x["seite"] <= s] or [None])[-1]
+    if not a:
+        FEHLER.append(f"{AKTUELL.get('id', '?')}: [[{hid} {ref}]] – Seite vor dem ersten Beitrag"); return ""
+    if AKTUELL.get("id") and AKTUELL["id"] not in a["themen"]:
+        FEHLER.append(f"{AKTUELL['id']}: [[{hid} {ref}]] – Beitrag „{a['titel'][:40]}“ ist dem Thema nicht zugeordnet (themen:)")
+    k = h["kopf"]; reihe = REIHEN.get(k.get("reihe", ""), ("Heft",))[0]
+    tip = f"{reihe} {k.get('heftnr') or k.get('nr', '')} · S. {ref}\n„{a['titel']}“\nöffnet das Heft auf S. {s}"
+    return f'<a class="quelle" href="#" data-buch="{hid}|{s}" data-tip="{html.escape(tip)}">S. {ref}</a>'
 
 
 @functools.lru_cache(maxsize=1)
@@ -215,6 +250,7 @@ TEXT_TEILE = ("<p>", "<ul>", "<ol>", '<div class="merke">', '<table class="tab">
 
 
 BELEG_NR = [0]
+HEFT_ID = re.compile(r"^[a-z]+-\d{4}-\d+$")   # Zeitschriftenheft (gsm-2024-1) statt Buch-Kürzel
 LI_RE = re.compile(r"<li>(.*?)</li>", re.S)
 
 
@@ -265,7 +301,7 @@ def belege_oben(out):
         def schluessel(a):
             m = QUELLE_RE.search(a); w, r = m.group(1), m.group(2)
             z = re.match(r"\d+", r.split(":")[-1])
-            return (w, int(z.group(0)) if z else 0)
+            return (bool(HEFT_ID.match(w)), w, int(z.group(0)) if z else 0)   # Bücher vor Zeitschriftenheften
         refs = " ".join(a.replace('<a class="quelle', f'<a data-ziele="{" ".join(gesammelt[a])}" class="quelle', 1)
                         for a in sorted(gesammelt, key=schluessel))
         if kopf is None:
@@ -282,7 +318,7 @@ def belege_oben(out):
             continue
         def sk(m):
             z = re.match(r"\d+", m.group(2).split(":")[-1])
-            return (m.group(1), int(z.group(0)) if z else 0)
+            return (bool(HEFT_ID.match(m.group(1))), m.group(1), int(z.group(0)) if z else 0)
         rumpf = A_RE.sub("", h)[:-5]
         out[i] = rumpf + "".join(" " + m.group(0).strip() for m in sorted(anker, key=sk)) + "</h4>"
     if oben:
