@@ -39,7 +39,7 @@ export function vocabTest(words, opts = {}){
     card.body.querySelector('.vt-q').innerHTML = `${esc(q)}${dirEn ? '' : ` <button class="icon-btn plain" data-say title="Vorlesen">${icon('speaker')}</button>`}`;
     fitLine(card.body.querySelector('.vt-q'), 18);
     const inp = card.body.querySelector('.vt-in');
-    inp.value = ''; inp.className = 'blank vt-in'; inp.readOnly = false; inp.placeholder = dirEn ? 'auf Englisch' : 'auf Deutsch';
+    inp.value = ''; inp.className = 'blank vt-in'; inp.readOnly = false; inp.placeholder = dirEn ? 'auf Englisch' : 'auf Deutsch'; inp.dataset.tastatur = dirEn ? 'en' : 'de';
     inp.focus({ preventScroll: true });
     card.body.querySelector('.vt-fb').innerHTML = '';
     card.body.querySelector('[data-go]').textContent = 'Prüfen';

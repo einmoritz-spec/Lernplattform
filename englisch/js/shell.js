@@ -220,6 +220,25 @@ export async function openSearch(){
 }
 
 // ------------------------------------------------------------------ Einstellungen
+// Bildschirmtastatur (gemeinsam/tastatur.js): an/aus, Aussehen, Größe, Großbuchstabe am Satzanfang, Vibration
+function tastaturZeilen(){
+  const T = window.Bildschirmtastatur; if(!T) return '';
+  const e = T.einstellungen(), weg = e.an ? '' : ' hidden';
+  const anAus = (k, on) => `<select data-tk="${k}"><option value="1"${on ? ' selected' : ''}>An</option><option value="0"${on ? '' : ' selected'}>Aus</option></select>`;
+  const wahl = (k, liste) => `<select data-tk="${k}">${liste.map(([v, n]) => `<option value="${v}"${e[k] === v ? ' selected' : ''}>${n}</option>`).join('')}</select>`;
+  return `<div class="setting"><label>Bildschirmtastatur<small>Eigene Tastatur statt der Tastatur des Geräts</small></label>${anAus('an', e.an)}</div>
+      <div class="setting" data-tk-mehr${weg}><label>Aussehen der Tastatur</label>${wahl('aussehen', [['hell', 'Hell'], ['navy', 'Dunkelblau']])}</div>
+      <div class="setting" data-tk-mehr${weg}><label>Größe der Tastatur</label>${wahl('groesse', [['klein', 'Klein'], ['mittel', 'Mittel'], ['gross', 'Groß']])}</div>
+      <div class="setting" data-tk-mehr${weg}><label>Großbuchstabe am Satzanfang<small>beim freien Schreiben</small></label>${anAus('gross', e.gross)}</div>
+      ${T.kannVibrieren ? `<div class="setting" data-tk-mehr${weg}><label>Vibration beim Tippen</label>${anAus('vibration', e.vibration)}</div>` : ''}`;
+}
+function tastaturSchalter(box){
+  box.querySelectorAll('[data-tk]').forEach(sel => sel.addEventListener('change', () => {
+    const k = sel.dataset.tk, v = k === 'aussehen' || k === 'groesse' ? sel.value : sel.value === '1';
+    window.Bildschirmtastatur.setze(k, v);
+    if(k === 'an') box.querySelectorAll('[data-tk-mehr]').forEach(r => { r.hidden = !v; });
+  }));
+}
 function openSettings(){
   const s = store.settings();
   const voices = tts.voices();
@@ -235,6 +254,7 @@ function openSettings(){
       ${voices.length && !tts.isNatural(voices[0]) ? `<p class="instruction" style="margin:-6px 0 10px;font-size:13px">Auf diesem Gerät gibt es nur einfache Stimmen. Natürlicher klingt es in Microsoft Edge oder mit einer „Premium“-Stimme (Mac/iPhone: Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Englisch).</p>` : ''}
       <div class="setting"><label>Sprechtempo</label>
         <span><input type="range" min="0.6" max="1.2" step="0.05" value="${s.rate || 1}" data-rate> <button class="btn ghost small" data-test>${icon('speaker')} Test</button></span></div>
+      ${tastaturZeilen()}
       <div class="setting"><label>Teilen<small>Link zu Englisch oder zur ganzen Lernplattform</small></label>
         <button class="btn ghost small" data-teilen>${icon('share')} Teilen</button></div>
       <div class="setting"><label>Daten sichern<small>Fortschritt, Wortliste und Karteikarten als Datei</small></label>
@@ -259,6 +279,7 @@ function openSettings(){
   box.querySelector('[data-voice]').addEventListener('change', e => { store.set('voice', e.target.value); tts.resetVoices(); });
   box.querySelector('[data-klasse]').addEventListener('change', e => { store.set('klasse', +e.target.value || null); showKlasse(); window.dispatchEvent(new HashChangeEvent('hashchange')); });
   box.querySelector('[data-rate]').addEventListener('change', e => store.set('rate', +e.target.value));
+  tastaturSchalter(box);
 }
 
 // ------------------------------------------------------------------ Auf anderes Gerät übertragen
@@ -327,7 +348,7 @@ function showPopover(hit){
     };
   } else {
     pop.innerHTML = `<div class="en">${esc(word.toLowerCase())}</div><div style="font-size:13px;color:#c9ccd3">Noch keine Übersetzung – selbst eintragen:</div>
-      <input data-de placeholder="Deutsche Bedeutung"><div class="row"><button class="btn small" data-save>${icon('plus')} Speichern</button><button class="btn ghost small" data-say>${icon('speaker')}</button></div>`;
+      <input data-de data-tastatur="de" placeholder="Deutsche Bedeutung"><div class="row"><button class="btn small" data-save>${icon('plus')} Speichern</button><button class="btn ghost small" data-say>${icon('speaker')}</button></div>`;
     pop.onclick = e => {
       if(e.target.closest('[data-say]')) tts.speak(word);
       if(e.target.closest('[data-save]')){

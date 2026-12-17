@@ -66,7 +66,7 @@ export function deen(set, ctx){
       <p class="task">${i + 1}. ${esc(it.german)}</p>
       <p class="task"><span class="src">falsch</span><em>${words(it.wrong)}</em></p>
       <input class="blank wide" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Richtige Übersetzung">
-      <textarea class="field" style="min-height:70px;margin-top:8px" placeholder="Warum ist die wörtliche Übersetzung falsch?"></textarea>
+      <textarea class="field" data-tastatur="de" style="min-height:70px;margin-top:8px" placeholder="Warum ist die wörtliche Übersetzung falsch?"></textarea>
       <div class="sample" hidden><b>${esc(it.correctAnswers[0])}</b><br>${esc(it.explanation)}</div>
     </div>`).join('');
   return card.el;

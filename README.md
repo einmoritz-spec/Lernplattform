@@ -7,7 +7,7 @@ Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kle
 | `mathe/` | Mathe-Lernplattform Gymnasium (früher LernappMathe), Doku in `mathe/docs/`, Tests: `cd mathe && node tests/alle.js` |
 | `englisch/` | Englisch-Lernapp Klasse 5–12 (früher LernappEnglisch), Dateiliste/Suchindex neu bauen: `cd englisch && node tools/index.mjs` |
 | `grundschule/` | Themenportal Grundschule (früher Grundschulportal) |
-| `gemeinsam/` | Fach-Auswahl (`fachwahl.js`, `fachwahl.css`) für alle Fächer |
+| `gemeinsam/` | Fach-Auswahl (`fachwahl.js`, `fachwahl.css`), Sichern, Teilen, Zettel, Offline, Bildschirmtastatur – für alle Fächer |
 
 - Die Startseite `index.html` öffnet das zuletzt benutzte Fach (Standard: Mathe).
 - Jede geteilte Adresse enthält den Fach-Ordner, ein geteilter Link öffnet also immer das richtige Fach.
@@ -29,6 +29,23 @@ Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kle
 - **Ganze Lernplattform:** `<fach>/` – hebt eine bestehende Sperre nicht auf.
 
 Auf einem gesperrten Gerät brauchen „Ganze Lernplattform“ und das Ausschalten von „Dieses Gerät nur für …“ den Code (steht nirgends in der App, `CODE` in `teilen.js`). Die Sperre wird nicht mitgesichert und beim Laden einer Sicherung nicht aufgehoben. In der Windows-App zeigt der Link auf GitHub Pages.
+
+## Bildschirmtastatur
+
+`gemeinsam/tastatur.js` + `tastatur-belegung.js` + `tastatur.css` (bisher in Englisch eingebunden): eigene Tastatur für Handy und Tablet statt der Gerätetastatur – kleiner, ohne Wortvorschläge und Autokorrektur. Am PC (Maus als Hauptzeiger) standardmäßig aus.
+
+- **Einbinden:** CSS + beide Skripte mit `defer`, Einstellungen am Skript: `data-sprache="en"`, `data-akzent`, `data-akzent-text`, `data-haupt`, `data-kopf` (feste Kopfleisten), `data-dunkel` (Klasse des dunklen Modus, z. B. `.gs-dunkel`). Für Englisch siehe `englisch/index.html`, Seiten-CSS am Ende von `englisch/css/app.css` (Reiterleiste/Kopfzeile weichen, Dialoge enden über der Tastatur).
+- **Felder:** alle Text- und Suchfelder und `textarea`. `data-tastatur="de"` (QWERTZ mit ä ö ü), `"en"`, `"mix"` (mit EN/DE-Taste), `"ziffern"` (Zahlenblock, auch bei `inputmode="numeric|decimal"`), `"aus"` (Gerätetastatur). `data-tastatur-gruppe` am Container legt fest, zwischen welchen Feldern ‹ › springt (sonst die Karte/der Dialog).
+- **Verhalten:** Enter schickt ein echtes Enter-Ereignis (vorhandene Logik „nächste Lücke / Prüfen“ greift), Sprungleiste nur bei mehreren Feldern, langes Drücken für Varianten (é, ß, „ “ …), Löschen halten (erst Zeichen, dann Wörter), Leertaste wischen verschiebt die Schreibmarke, Zurück-Geste schließt zuerst die Tastatur, eine echte Tastatur blendet sie aus (Knopf unten rechts holt sie zurück).
+- **Einstellungen** (Englisch: Einstellungen): an/aus, Aussehen Hell/Dunkelblau, Größe, Großbuchstabe am Satzanfang, Vibration – gespeichert gerätebezogen unter `lernplattform:tastatur`.
+- **Neue Belegungen** (z. B. Mathe-Zeichen) in `tastatur-belegung.js`. Plan und Entscheidungen: `gemeinsam/plan/TASTATUR_PLAN.md`.
+- **Prüfen:** `python3 gemeinsam/tools/tastatur_pruefen.py` (Playwright mit Touch, Handy/Tablet hoch/quer, Bilder in `/tmp/tastatur`).
+
+## Als App installieren
+
+Jedes Fach hat ein eigenes Manifest (`englisch/manifest.webmanifest`, `mathe/…`, `grundschule/…`) mit eigenem Namen und Logo – wer Englisch installiert, bekommt das Englisch-Symbol. Der Bereich (`scope`) bleibt die ganze Lernplattform, damit der Fachwechsel in der App bleibt. Die Startseite behält das Lernplattform-Manifest. Symbole als PNG (192, 512, maskable 512, 180 für iPhone/iPad) erzeugt `python3 gemeinsam/tools/app_symbole.py`.
+
+Samsung Internet zeigt zum Installieren ein Symbol in der Adresszeile, sonst Menü → „Seite hinzufügen zu“ → „Startbildschirm“. Chrome: Menü → „App installieren“. iPhone/iPad: Teilen → „Zum Home-Bildschirm“.
 
 ## Offline
 

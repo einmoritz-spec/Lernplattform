@@ -159,7 +159,7 @@ export async function correctionView(main, code){
       <section class="card"><div class="ex-head"><h3>Text</h3><button class="btn ghost small" data-auto>${icon('spark')} Automatisch vormarkieren</button></div>
         <div class="kr-text"></div><div class="kr-edit" hidden></div></section></div>
     <div class="w-side"><section class="card"><div class="ex-head"><h3>Anmerkungen</h3><span class="score kr-count"></span></div><ol class="nb-marks kr-list"></ol>
-      <label class="kr-lbl">Gesamtrückmeldung</label><textarea class="field" style="min-height:110px" placeholder="Was ist schon gut? Woran soll sie als Nächstes arbeiten?">${esc(st.comment)}</textarea>
+      <label class="kr-lbl">Gesamtrückmeldung</label><textarea class="field" data-tastatur="de" style="min-height:110px" placeholder="Was ist schon gut? Woran soll sie als Nächstes arbeiten?">${esc(st.comment)}</textarea>
       <button class="btn" data-send style="margin-top:12px">${icon('send')} Korrektur senden</button></section></div></div>`);
   main.append(wrap);
   const tbox = wrap.querySelector('.kr-text'), edit = wrap.querySelector('.kr-edit'), listEl = wrap.querySelector('.kr-list');
@@ -189,7 +189,7 @@ export async function correctionView(main, code){
     edit.innerHTML = `<div class="kr-q">„${esc(text.slice(range.s, range.e))}“</div>
       <div class="kr-cats">${Object.entries(CAT_NAMES).filter(([k]) => k !== 'zeichen').map(([k, n]) => `<button type="button" class="wc-chip cat-${k}${m.c === k ? ' on' : ''}" data-c="${k}">${n}</button>`).join('')}</div>
       <input class="kr-in" data-fix placeholder="Besser so … (optional)" value="${esc(m.fix || '')}">
-      <input class="kr-in" data-note placeholder="Kommentar (optional)" value="${esc(m.note || '')}">
+      <input class="kr-in" data-note data-tastatur="de" placeholder="Kommentar (optional)" value="${esc(m.note || '')}">
       <div class="wd-acts"><button type="button" class="btn small" data-save>${editing >= 0 ? 'Speichern' : 'Hinzufügen'}</button>
         ${editing >= 0 ? '<button type="button" class="btn ghost small" data-rm>Entfernen</button>' : ''}<button type="button" class="btn ghost small" data-cancel>Abbrechen</button></div>`;
     edit.dataset.cat = m.c;

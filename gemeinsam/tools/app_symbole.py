@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""Erzeugt die App-Symbole (PNG) für die Installation als App – je Fach ein eigenes Logo.
+Aufruf (im Repo): python3 gemeinsam/tools/app_symbole.py   (braucht Python-Playwright und Chrome/Chromium)
+- „any“: Logo auf abgerundeter Fläche, Ecken durchsichtig (192 und 512 px)
+- „maskable“: Fläche bis zum Rand, Logo in der sicheren Mitte (Android schneidet Kreis/Tropfen aus), 512 px
+- apple-touch-icon: wie maskable, 180 px (iOS rundet selbst ab)
+Danach die Manifeste (*/manifest.webmanifest) nicht vergessen, falls Dateinamen geändert werden."""
+import os, asyncio
+from playwright.async_api import async_playwright
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+CHROME = next((p for p in ["/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser"] if os.path.exists(p)), None)
+
+# Logo-Inhalt ohne Hintergrund, jeweils im Feld 0 0 32 32
+EN_BLASE = ('<path d="M5 3h22a3 3 0 0 1 3 3v15a3 3 0 0 1-3 3H13l-6 5v-5H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z" fill="#e8493a"/>'
+            '<text x="16" y="18.2" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="11.5" fill="#fff" letter-spacing="-.2">EN</text>')
+MATHE_KURVE = ('<path d="M6.00 24.00C6.65 18.03 7.29 14.60 7.94 12.67C8.47 11.06 9.01 10.50 9.55 10.50C10.41 10.50 11.27 11.91 12.13 13.31C13.42 15.42 14.71 17.36 16.00 17.36'
+               'C17.29 17.36 18.58 15.42 19.87 13.31C20.73 11.91 21.59 10.50 22.45 10.50C22.99 10.50 23.53 11.06 24.06 12.67C24.71 14.60 25.35 18.03 26.00 24.00" fill="none" stroke="#fff" '
+               'stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="17.36" r="2.2" fill="#38bdf8"/>')
+GS_STIFT = ('<g transform="rotate(45 16 16)"><rect x="13" y="5" width="6" height="16" rx="1" fill="#fff"/><rect x="13" y="5" width="6" height="3.2" rx="1" fill="#f6c445"/>'
+            '<path d="M13 21h6l-3 5.5z" fill="#fff"/><path d="M15 24.2h2l-1 1.9z" fill="#0f172a"/></g>')
+LP_VIER = ('<rect x="6.5" y="6.5" width="8.5" height="8.5" rx="2.4" fill="#38bdf8"/><rect x="17" y="6.5" width="8.5" height="8.5" rx="2.4" fill="#e8493a"/>'
+           '<rect x="6.5" y="17" width="8.5" height="8.5" rx="2.4" fill="#f6c445"/><rect x="17" y="17" width="8.5" height="8.5" rx="2.4" fill="#2d6cdf"/>')
+
+# Fach: (Zielordner, Hintergrund, Logo, Größe des Logos auf der runden Fläche, in der sicheren Mitte)
+FAECHER = {
+    "englisch": ("englisch/assets", "#0f1b33", EN_BLASE, .78, .62),
+    "mathe": ("mathe/icons", "#0f172a", MATHE_KURVE, 1, .8),
+    "grundschule": ("grundschule/icons", "#2d6cdf", GS_STIFT, 1, .8),
+    "lernplattform": ("icons", "#0f172a", LP_VIER, 1, .84),
+}
+
+def svg(hg, logo, s, rund):
+    t = 16 - 16 * s
+    flaeche = f'<rect width="32" height="32" rx="7" fill="{hg}"/>' if rund else f'<rect width="32" height="32" fill="{hg}"/>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="100%" height="100%">{flaeche}<g transform="translate({t:.3f} {t:.3f}) scale({s})">{logo}</g></svg>'
+
+async def main():
+    async with async_playwright() as p:
+        b = await p.chromium.launch(**({"executable_path": CHROME} if CHROME else {}), args=["--no-sandbox"])
+        for name, (ordner, hg, logo, s_any, s_mask) in FAECHER.items():
+            os.makedirs(os.path.join(ROOT, ordner), exist_ok=True)
+            for datei, groesse, rund, s in [("app-192.png", 192, True, s_any), ("app-512.png", 512, True, s_any),
+                                            ("app-maskable-512.png", 512, False, s_mask), ("app-180.png", 180, False, (s_mask + s_any) / 2)]:
+                pg = await b.new_page(viewport={"width": groesse, "height": groesse}, device_scale_factor=1)
+                await pg.set_content(f'<html><body style="margin:0;background:transparent">{svg(hg, logo, s, rund)}</body></html>')
+                await pg.wait_for_timeout(150)
+                await pg.screenshot(path=os.path.join(ROOT, ordner, datei), omit_background=rund)
+                await pg.close()
+            print("✓", name)
+        await b.close()
+
+asyncio.run(main())
