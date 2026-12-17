@@ -33,7 +33,14 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
 const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "bilder", "werkzeug", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards"];
 const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
-  aufgaben: "Aufgaben", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards" };
+  aufgaben: "Aufgaben", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", quellen: "Quellen" };
+/* Themenseite: Reiter nach Planungsschritt – jeder Abschnitt gehört zu genau einem Reiter */
+const THEMA_REITER = [
+  ["sachanalyse", "Sachanalyse", ["sachinfo", "steckbriefe", "lexikon", "fehler", "wortschatz", "bilder"]],
+  ["unterricht", "Unterricht", ["werkzeug", "ideen", "versuche", "exkursion", "rezepte", "spiele", "differenzierung"]],
+  ["material", "Aufgaben & Material", ["aufgaben", "zeitschriften", "medien"]],
+  ["einordnung", "Einordnung", ["lehrplan", "perspektivrahmen", "bildungsstandards", "quellen"]]];
+const reiterVon = key => (THEMA_REITER.find(r => r[2].includes(key)) || THEMA_REITER[0])[0];
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -264,9 +271,10 @@ async function zeigeThema(fach, id) {
     else if (key === "wortschatz" && t.wortschatz.length)
       teile.push({ key, html: `<div class="wort-c"><dl class="wort">${t.wortschatz.map(w => `<div><dt>${esc(w.wort)}</dt><dd>${w.erkl}</dd></div>`).join("")}</dl></div>` });
     else if (key === "zeitschriften" && (Z.zsThema[id] || []).length) teile.push({ key, html: zsKarten(Z.zsThema[id], id) });
-    else if (key === "lehrplan" && lpRefs.length) teile.push({ key, html: `<div class="lehrplan-bezug">${lpRefs.map(r => `
-        <a class="lp-ref" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"><span class="lk">${lpName(r.land)[1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span>
-        <span><b>${esc(r.k.titel)}</b><small>${esc(r.stufe)} · ${esc(r.bereich)}${r.k.seite ? ` · S. ${esc(r.k.seite)}` : ""}</small></span></a>`).join("")}</div>` });
+    else if (key === "lehrplan" && lpRefs.length) teile.push({ key, html: `<div class="lp-laender">${LAND_REIHE.filter(l => lpRefs.some(r => r.land === l)).map(l => `
+        <div class="lp-land"><div class="lp-land-k"><b>${LAENDER[l][1]}</b>${LAENDER[l][0]}</div>${lpRefs.filter(r => r.land === l).map(r => `
+        <a class="lp-ref" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}">${r.plan.fassung ? `<span class="lk">${esc(r.plan.fassung)}</span>` : ""}
+        <span><b>${esc(r.k.titel)}</b><small>${esc(r.stufe)} · ${esc(r.bereich)}${r.k.seite ? ` · S. ${esc(r.k.seite)}` : ""}</small></span></a>`).join("")}</div>`).join("")}</div>` });
     else if (key === "bildungsstandards" && kmkRefs.length) teile.push({ key, html: `<div class="lehrplan-bezug">${kmkRefs.map(r => `
         <a class="lp-ref" href="#/lehrplan/${r.key}/kmk/${r.k.id}"><span class="lk">KMK</span>
         <span><b>${esc(r.k.titel)}</b><small>${esc(r.kurz)} · S. ${esc(r.k.seite)}</small></span></a>`).join("")}</div>` });
@@ -274,11 +282,13 @@ async function zeigeThema(fach, id) {
         <a class="lp-ref" href="#/lehrplan/${r.key}/pr/${r.k.id}"><span class="lk">${esc(prKurz(r))}</span>
         <span><b>${esc(prTitel(r))}</b><small>${esc(r.kurz)} · S. ${esc(r.k.seite)}</small></span></a>`).join("")}</div>` });
     else for (const a of abschnitte.filter(a => a.key === key)) {
-      const lang = a.html.length > 1600 && (key === "sachinfo" || key === "ideen" || key === "spiele");
-      const inner = key === "bilder" ? `<div class="bilder">${kleinBilder(a.html)}</div>` : `<div class="text ${lang ? "spalten" : ""}">${kleinBilder(a.html, "steck-klein")}</div>`;
+      const inner = key === "bilder" ? `<div class="bilder">${kleinBilder(a.html)}</div>` : `<div class="text">${kleinBilder(a.html, "steck-klein")}</div>`;
       teile.push({ key, land: a.land, html: inner });
     }
   }
+  const qListe = themaQuellen(t, id, abschnitte, aufgaben, [...lpRefs, ...kmkRefs, ...prRefs]);
+  if (qListe.length) teile.push({ key: "quellen", html: `<div class="apa-liste apa-inline">${qListe.map(q => `<p>${q.html}</p>`).join("")}</div>` });
+  const reiter = THEMA_REITER.filter(r => teile.some(s => r[2].includes(s.key)));
   const gemerkt = Z.merk.includes(key);
   const notiz = ls.get("notiz." + key, "");
   haupt().innerHTML = `
@@ -291,29 +301,23 @@ async function zeigeThema(fach, id) {
         <button data-tip="Notiz" id="notizKnopf" class="${notiz ? "an" : ""}">${ICON.stift}</button>
         <button data-tip="${gemerkt ? "Gemerkt" : "Merken"}" id="merkKnopf" class="${gemerkt ? "an" : ""}">${ICON.merk}</button>
       </div>
+      ${reiter.length > 1 ? `<nav class="th-reiter" id="themaReiter">${reiter.map(r => `<a href="#" data-g="${r[0]}">${esc(r[1]).replace(/^(.+ &amp; )/, '<span class="rl">$1</span>')}</a>`).join("")}</nav>` : ""}
     </div>
     <div class="notiz" id="notiz"><textarea placeholder="Eigene Notizen zu diesem Thema …">${esc(notiz)}</textarea></div>
-    <div class="mit-leiste ${Z.leisteZu ? "zu" : ""}" id="mitLeiste">
+    <div class="mit-leiste thema-seite ${Z.leisteZu ? "zu" : ""}" id="mitLeiste">
       <nav class="seitenleiste" id="leiste"></nav>
       <div class="inhalt">${teile.map((s, i) => `
-        <section class="abschnitt ${s.key === "kinder" ? "kinder" : ""}" id="a-${s.key}${s.land ? "-" + s.land : ""}" data-key="${s.key}">
-          <h2>${ABSCHNITT_NAME[s.key]}${s.land ? `<span class="land">${LAENDER[s.land][1]}</span>` : ""}</h2>${s.html}</section>`).join("")}
-        <div class="quellen-fuss"><button class="knopf leise" id="quellenKnopf">${ICON.buch}Quellen</button></div>
+        <section class="abschnitt" id="a-${s.key}${s.land ? "-" + s.land : ""}" data-key="${s.key}" data-name="${esc(ABSCHNITT_NAME[s.key] + (s.land ? " " + LAENDER[s.land][1] : ""))}">
+          <h2>${ABSCHNITT_NAME[s.key]}${s.land ? `<span class="land">${LAENDER[s.land][1]}</span>` : ""}${s.key === "quellen" ? `<span class="h2-zusatz">APA</span><button class="knopf leise" id="quKopie">${ICON.kopie}<span>Kopieren</span></button>` : ""}</h2>${s.html}</section>`).join("")}
       </div>
     </div>`;
-  baueLeiste(teile.map(s => ({ id: "a-" + s.key + (s.land ? "-" + s.land : ""), name: ABSCHNITT_NAME[s.key] + (s.land ? " " + LAENDER[s.land][1] : "") })));
 
   if (t.werkzeuge.length && window.Werkzeuge) {
     const box = $("#werkzeuge");
     for (const w of t.werkzeuge) Werkzeuge.zeige(w, box);
   }
   vorschlaegeZeigen(t, key);
-  { const q = new URLSearchParams(location.hash.split("?")[1] || ""), sp = q.get("spiel"), ab = q.get("abschnitt");
-    const k = sp && $(`.spiel-raster > .spiel[data-spiel="${CSS.escape(sp)}"]`), ziel = k || (ab && $(`#a-${CSS.escape(ab)}`));
-    if (ziel) setTimeout(() => { ziel.scrollIntoView({ block: k ? "center" : "start" }); if (k) spielAuf(k); }, 60); }
-  const quellen = () => themaQuellen(t, id, abschnitte, aufgaben, [...lpRefs, ...kmkRefs, ...prRefs]);
-  if (!quellen().length) $("#quellenKnopf").parentNode.remove();
-  else $("#quellenKnopf").onclick = () => quellenAuf(t.titel, quellen());
+  if ($("#quKopie")) $("#quKopie").onclick = () => apaKopieren(qListe, $("#quKopie"), $(".apa-inline"));
   $("#tafelKnopf").onclick = () => window.Tafel?.insTafeltool({ ...t, fach, id });
   $("#merkKnopf").onclick = e => {
     const i = Z.merk.indexOf(key);
@@ -364,11 +368,138 @@ async function zeigeThema(fach, id) {
     }
     const form = () => {
       const q = img.naturalWidth / img.naturalHeight;
+      if (f.closest(".bilder")) f.style.setProperty("--q", q.toFixed(3));
       f.classList.toggle("breit", q > 1.8 && q <= 2.6);
       f.classList.toggle("ganz", q > 2.6);
     };
     img.complete && img.naturalWidth ? form() : img.addEventListener("load", form, { once: true });
   });
+  themaListen();
+  sachinfoRaster();
+  { const q = new URLSearchParams(location.hash.split("?")[1] || ""), sp = q.get("spiel"), ab = q.get("abschnitt");
+    const k = sp && $(`.spiel-raster > .spiel[data-spiel="${CSS.escape(sp)}"]`), ziel = k || (ab && $(`#a-${CSS.escape(ab)}`));
+    const g = ziel ? reiterVon(ziel.closest(".abschnitt")?.dataset.key) : sessionStorage.getItem("gsp.reiter." + key);
+    themaReiter(reiter.some(r => r[0] === g) ? g : reiter[0]?.[0], false);
+    if (ziel) setTimeout(() => { ziel.scrollIntoView({ block: k ? "center" : "start" }); if (k) spielAuf(k); }, 60); }
+  { const kopfT = $("#themaKopf"), nav = $("#themaReiter");
+    const wurzel = document.documentElement.style;
+    const klein = () => { const war = kopfT.classList.contains("klein"); kopfT.classList.add("messen", "klein"); wurzel.setProperty("--thk-klein", kopfT.offsetHeight + "px"); kopfT.classList.toggle("klein", war); kopfT.offsetHeight; kopfT.classList.remove("messen"); };
+    if (nav) { klein(); new ResizeObserver(() => { wurzel.setProperty("--thk", (kopfT.offsetHeight - nav.offsetHeight - 1) + "px"); wurzel.setProperty("--thk-h", kopfT.offsetHeight + "px"); }).observe(kopfT); addEventListener("resize", klein, { passive: true }); } }
+  { let vor = false; $("#themaReiter")?.addEventListener("pointerover", e => { if (!vor && e.target.closest('[data-g="material"]')) { vor = true; blattKern().catch(() => { }); } }); }
+  $("#themaReiter")?.addEventListener("click", e => { const a = e.target.closest("a[data-g]"); if (!a) return; e.preventDefault(); themaReiter(a.dataset.g, true); });
+}
+
+/* Reiter der Themenseite zeigen: nur dessen Abschnitte, Seitenleiste neu, Raster nachmessen */
+function themaReiter(g, scrollen) {
+  const nav = $("#themaReiter"), r = THEMA_REITER.find(x => x[0] === g);
+  const alle = $$("#mitLeiste > .inhalt > .abschnitt");
+  const zeigen = s => !nav || !r || r[2].includes(s.dataset.key);
+  alle.forEach(s => s.hidden = !zeigen(s));
+  if (nav) $$("a", nav).forEach(a => a.classList.toggle("aktiv", a.dataset.g === g));
+  if (r) { const m = location.hash.match(/^#\/thema\/([^/?]+\/[^/?]+)/); if (m) sessionStorage.setItem("gsp.reiter." + decodeURIComponent(m[1]), g); }
+  baueLeiste(alle.filter(zeigen).map(s => ({ id: s.id, name: s.dataset.name })));
+  steckRaster(); $$(".ideen-mauer").forEach(mauerNeu); $$(".si-raster").forEach(siPacken);
+  window.Mobil?.inhaltsleiste?.();
+  if (scrollen) {
+    const kopfUnten = $("#themaKopf").getBoundingClientRect().bottom, y = scrollY + $("#mitLeiste").getBoundingClientRect().top - kopfUnten;
+    if (y < scrollY) scrollTo(0, Math.max(0, y));
+  }
+}
+
+/* Einheitliche Listen: Unterrichtsideen, Spiele, Medien als Zeilen; Differenzierung als Karten; typische Fehler als Karten */
+function themaListen() {
+  const istKarte = ul => { const li = [...ul.children]; return li.length > 1 && li.length <= 8 && li.every(l => l.firstElementChild?.tagName === "STRONG" && l.firstChild === l.firstElementChild && /:\s*$/.test(l.firstElementChild.textContent)); };
+  $$('.abschnitt[data-key="fehler"] .text > ul').forEach(u => u.classList.add("fehler-karten"));
+  $$('.abschnitt[data-key="differenzierung"] .text > ul').forEach(u => u.classList.add(istKarte(u) ? "diff-karten" : "zeilen"));
+  $$('.abschnitt:is([data-key="ideen"], [data-key="spiele"], [data-key="medien"]) .text > ul').forEach(u => u.classList.add("zeilen"));
+}
+
+/* Sachinfo: ein Block je Unterthema (h4), angeordnet als Raster – kurze Blöcke nebeneinander, lange über zwei Spalten.
+   Gelesen wird Block für Block, nie in Spalten hoch und runter. */
+function sachinfoRaster() {
+  $$('.abschnitt[data-key="sachinfo"] > .text').forEach(text => {
+    const r = document.createElement("div"); r.className = "si-raster";
+    let b = null;
+    [...text.childNodes].forEach(n => {
+      if (n.nodeType === 3 && !n.textContent.trim()) return;
+      if (n.nodeName === "H4" || !b) { b = document.createElement("div"); b.className = "si-b" + (n.nodeName === "H4" ? "" : " si-kopf"); r.appendChild(b); }
+      b.appendChild(n);
+    });
+    text.appendChild(r);
+    $$(".si-b", r).forEach(b => {
+      const tab = $("table.tab", b), sp = tab ? Math.max(...[...tab.rows].map(z => z.cells.length)) : 0;
+      if (b.textContent.length > 1400 || sp >= 4) b.classList.add("lang");
+      // Tabellen, Merkkästen und Bilder schweben rechts neben dem Text – nur, wenn genug Text daneben fließt
+      const rand = $$(":scope > table.tab, :scope > .merke, :scope > figure", b).filter(x => !(x.matches("table") && (x.rows[0]?.cells.length > 3 || x.rows.length > 14)));
+      const danach = x => { let t = 0; for (let e = x.nextElementSibling; e; e = e.nextElementSibling) t += e.textContent.length; return t; };
+      rand.filter(x => danach(x) > 350).forEach(x => x.classList.add("si-rand"));
+      $$(":scope > ul", b).forEach(u => { const li = [...u.children]; if (li.length >= 6 && li.every(l => l.textContent.length < 180)) u.classList.add("si-zweier"); });
+    });
+    if (r.children.length === 1) r.firstElementChild.classList.add("si-kopf");
+    siPacken(r);
+    const ro = new ResizeObserver(() => { cancelAnimationFrame(r._f); r._f = requestAnimationFrame(() => siPacken(r)); });
+    ro.observe(r); $$(".si-b", r).forEach(b => ro.observe(b));
+    document.fonts?.ready.then(() => siPacken(r));
+  });
+}
+function siPacken(r) {
+  if (!r.isConnected || !r.offsetParent) return;
+  const W = r.clientWidth, GAP = 44, n = innerWidth < 700 ? 1 : Math.max(1, Math.min(4, Math.floor((W + GAP) / (560 + GAP))));
+  const bs = [...r.children];
+  const sig = n + "|" + W + "|" + bs.map(b => b.scrollHeight).join(",");
+  if (r._sig === sig) return;
+  r.classList.toggle("ein", n === 1);
+  if (n === 1) { bs.forEach(b => { b.style.gridColumn = b.style.gridRow = ""; b.classList.remove("breit"); }); r.style.gridTemplateColumns = ""; r._sig = sig; return; }
+  r.style.gridTemplateColumns = `repeat(${n}, minmax(0, 1fr))`;
+  // Höhen messen: jeder Block einspaltig, lange Blöcke zusätzlich zweispaltig
+  const ABST = 30, einh = px => Math.ceil((px + ABST) / 2);
+  const kopf = b => b.classList.contains("si-kopf"), nutzt = b => !!b.querySelector(".si-rand, ul.si-zweier, table.tab tr > :nth-child(4)"),
+    lang = b => b.classList.contains("lang") && n > 1 && nutzt(b), kand = b => lang(b) || (n > 1 && b.textContent.length > 800 && nutzt(b));
+  const miss = (b, w) => { b.classList.toggle("breit", w > 1); b.style.gridRow = "auto"; b.style.gridColumn = `1 / span ${w}`; return einh(b.getBoundingClientRect().height); };
+  const u1 = bs.map(b => kopf(b) ? 0 : miss(b, 1)), u2 = bs.map(b => kopf(b) ? miss(b, n) : kand(b) ? miss(b, Math.min(n, 2)) : 0);
+  const tabBreit = i => lang(bs[i]) && !!bs[i].querySelector("table.tab tr > :nth-child(4)");
+  const u3 = bs.map((b, i) => n > 2 && tabBreit(i) ? miss(b, n) : 0);
+  // Anordnung planen: Blöcke der Reihe nach in die niedrigste Spalte; Löcher später mit kleinen Blöcken füllen
+  const planen = (breit, vorab = -1) => {
+    const h = Array(n).fill(0), loecher = [], pos = [], q = bs.map((b, i) => i);
+    if (vorab >= 0) { q.splice(q.indexOf(vorab), 1); q.splice(kopf(bs[0]) ? 1 : 0, 0, vorab); }
+    const W_ = i => { if (kopf(bs[i])) return n; const b = breit(i); return b === true ? Math.min(n, 2) : b > 1 ? b : 1; };
+    const U = i => kopf(bs[i]) ? u2[i] : W_(i) > 2 ? u3[i] : W_(i) > 1 ? u2[i] : u1[i];
+    const best = w => { let c = 0, z = Infinity; for (let s = 0; s <= n - w; s++) { const m = Math.max(...h.slice(s, s + w)); if (m < z) { z = m; c = s; } } return [c, z]; };
+    let loch = 0;
+    while (q.length) {
+      const i = q[0], w = W_(i), u = U(i);
+      if (w === 1) {
+        const l = loecher.findIndex(x => x.bis - x.von >= u);
+        if (l >= 0) { const x = loecher[l]; pos[i] = [x.c, x.von, 1, u]; x.von += u; if (x.bis - x.von < 30) loecher.splice(l, 1); q.shift(); continue; }
+      }
+      let [c, z] = i === vorab ? [n - w, Math.max(...h.slice(n - w))] : best(w);
+      if (q.length === 1 && w < n) {   // letzter Block: in die Spalte, die unten am wenigsten Leerraum lässt
+        let gut = Infinity;
+        for (let s = 0; s <= n - w; s++) { const zz = Math.max(...h.slice(s, s + w)), hh = h.map((x, k) => k >= s && k < s + w ? zz + u : x), m = Math.max(...hh), rest = hh.reduce((a, x) => a + m - x, 0); if (rest < gut) { gut = rest; c = s; z = zz; } }
+      }
+      if (w > 1 && h.slice(c, c + w).some(x => z - x > 30)) {
+        const j = q.slice(1, 5).find(k => W_(k) === 1);
+        if (j !== undefined) { let k = c; for (let m = c; m < c + w; m++) if (h[m] < h[k]) k = m; pos[j] = [k, h[k], 1, U(j)]; h[k] += U(j); q.splice(q.indexOf(j), 1); continue; }
+      }
+      for (let k = c; k < c + w; k++) { if (z - h[k] >= 30) loecher.push({ c: k, von: h[k], bis: z }); h[k] = z + u; }
+      pos[i] = [c, z, w, u]; q.shift();
+    }
+    loch = loecher.reduce((a, x) => a + x.bis - x.von, 0);
+    const H = Math.max(...h);
+    return { pos, H, verlust: loch * 2.5 + h.reduce((a, x) => a + H - x, 0) / n + (vorab >= 0 ? 150 : 0) };
+  };
+  // Varianten vergleichen: lange Blöcke breit, einspaltig oder breit nur ohne Lücke – die mit dem wenigsten Leerraum gewinnt
+  const ende = bs.length - 2;
+  const varianten = [planen(i => lang(bs[i])), planen(() => false), planen(tabBreit), planen(i => kand(bs[i])),
+    planen(i => tabBreit(i) || (i >= ende && kand(bs[i]))), planen(i => lang(bs[i]) || (i >= ende && kand(bs[i])))];
+  // ein sehr langer Unterthemen-Block steht sonst allein am Ende: dann oben rechts beginnen, die übrigen laufen links daneben
+  const sum = u1.reduce((a, x) => a + x, 0);
+  u1.forEach((x, i) => { if (i > 0 && x > 0.15 * sum) varianten.push(planen(() => false, i), planen(tabBreit, i)); });
+  if (n > 2 && bs.some((b, i) => tabBreit(i))) varianten.push(planen(i => tabBreit(i) ? n : lang(bs[i])), planen(i => tabBreit(i) ? n : false));
+  const v = varianten.reduce((a, b) => b.verlust < a.verlust - 4 ? b : a);
+  bs.forEach((b, i) => { const [c, z, w, u] = v.pos[i]; b.classList.toggle("breit", w > 1); b.style.gridColumn = `${c + 1} / span ${w}`; b.style.gridRow = `${z + 1} / span ${u}`; });
+  r._sig = n + "|" + W + "|" + bs.map(b => b.scrollHeight).join(",");
 }
 
 /* Passende Arbeitsblatt-Bausteine zum Thema: Vorschau, neu würfeln, aufs Blatt legen */
@@ -482,7 +613,7 @@ function baueLeiste(eintraege) {
     es.forEach(e => sichtbar.set(e.target.id, e.isIntersecting ? e.boundingClientRect.top : null));
     const kand = eintraege.map(e => e.id).filter(id => sichtbar.get(id) != null);
     if (kand.length) markiere(kand[0]);
-  }, { rootMargin: "-160px 0px -55% 0px" });
+  }, { rootMargin: `-${$("#themaReiter") ? 260 : 160}px 0px -55% 0px` });
   eintraege.forEach(e => { const el = document.getElementById(e.id); if (el) beobachter.observe(el); });
   if (eintraege[0]) markiere(eintraege[0].id);
 }
@@ -872,29 +1003,18 @@ function themaQuellen(t, id, abschnitte, aufgaben, lpRefs) {
   for (const r of lpRefs) if (!plaene.has(r.plan)) { plaene.add(r.plan); if (r.plan.apa_hrsg) e.push(APA.lehrplan(r.plan)); }
   return APA.verzeichnis(e);
 }
-function quellenAuf(titel, liste) {
-  $("#matPop")?.remove();
-  const el = document.createElement("div"); el.className = "mat-pop"; el.id = "matPop";
-  const zeilen = liste.map(q => `<p>${q.html}</p>`).join("");
-  el.innerHTML = `<div class="mat-box quellen-box"><div class="mat-kopf"><b>Quellen · ${esc(titel)}</b>
-    <button class="knopf" id="quKopie">${ICON.kopie}<span>Kopieren</span></button><button class="mat-zu" aria-label="Schließen">×</button></div>
-    <div class="apa-liste" tabindex="0">${zeilen}</div></div>`;
-  document.body.appendChild(el);
-  const zu = () => { el.remove(); document.removeEventListener("keydown", esc_, true); };
-  const esc_ = e => { if (e.key === "Escape") { e.stopPropagation(); zu(); } };
-  document.addEventListener("keydown", esc_, true);
-  el.onclick = e => { if (e.target === el || e.target.closest(".mat-zu")) zu(); };
-  // Kopieren: mit Kursivschrift und hängendem Einzug (Word, Docs) und als reiner Text
-  $("#quKopie", el).onclick = async () => {
+/* APA-Liste kopieren: mit Kursivschrift und hängendem Einzug (Word, Docs) und als reiner Text */
+async function apaKopieren(liste, knopf, box) {
+  {
     const html = `<div>${liste.map(q => `<p style="margin:0 0 6pt 1.27cm;text-indent:-1.27cm">${q.html.replace(/<span class="apa-[a-z]+">(.*?)<\/span>/g, "$1")}</p>`).join("")}</div>`;
     const text = liste.map(q => q.text).join("\n");
     let ok = false;
     try { await navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([html], { type: "text/html" }), "text/plain": new Blob([text], { type: "text/plain" }) })]); ok = true; } catch {}
     if (!ok) try { await navigator.clipboard.writeText(text); ok = true; } catch {}
-    if (!ok) { const r = document.createRange(); r.selectNodeContents($(".apa-liste", el)); const s = getSelection(); s.removeAllRanges(); s.addRange(r); ok = document.execCommand("copy"); }
-    const k = $("#quKopie span", el); k.textContent = ok ? "Kopiert" : "Markiert – Strg+C"; $("#quKopie", el).classList.toggle("an", ok);
-    setTimeout(() => { k.textContent = "Kopieren"; $("#quKopie", el)?.classList.remove("an"); }, 1800);
-  };
+    if (!ok) { const r = document.createRange(); r.selectNodeContents(box); const s = getSelection(); s.removeAllRanges(); s.addRange(r); ok = document.execCommand("copy"); }
+    const k = $("span", knopf); k.textContent = ok ? "Kopiert" : "Markiert – Strg+C"; knopf.classList.toggle("an", ok);
+    setTimeout(() => { k.textContent = "Kopieren"; knopf.classList.remove("an"); }, 1800);
+  }
 }
 function literaturHtml() {
   const l = (Z.lit || []);
@@ -1718,6 +1838,8 @@ function binden() {
     }
     if (e.ctrlKey) return;
     if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+      const tr = $$("#themaReiter a");
+      if (tr.length) { const i = tr.findIndex(a => a.classList.contains("aktiv")), n = tr[i + (e.key === "ArrowRight" ? 1 : -1)]; if (n) { e.preventDefault(); n.click(); } return; }
       if (/^#\/klasse/.test(location.hash)) return; // Tafeltool: Pfeile gehören den Werkzeugen (Folien, Bilder …), nie zum Wechsel Aktivierung → Arbeitsblatt usw.
       const as = $$("#unterleiste .ul-l"); if (!as.length) return;
       const i = as.findIndex(a => a.classList.contains("aktiv")), n = i + (e.key === "ArrowRight" ? 1 : -1);

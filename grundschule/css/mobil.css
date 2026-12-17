@@ -273,3 +273,26 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   .quellen-box .mat-kopf b{flex-basis:auto;font-size:14px}
   .apa-liste{padding:14px 16px 18px;font-size:15px}
 }
+
+/* Themenseite am Handy: Kopf scrollt weg, die Reiter bleiben oben stehen */
+@media (max-width:700px){
+  .thema-kopf:has(.th-reiter),.thema-kopf:has(.th-reiter).klein{position:sticky;top:calc(var(--kopf-h,96px) - var(--thk,200px));z-index:26;padding:14px 16px 0;row-gap:0;border-bottom:1px solid var(--linie)}
+  .th-reiter,.thema-kopf.klein .th-reiter{margin:12px -16px 0;padding:0 6px;gap:0;justify-content:space-between;flex-wrap:nowrap}
+  .th-reiter a,.thema-kopf.klein .th-reiter a{padding:11px 8px 11px;font-size:14px;white-space:nowrap}
+  .th-reiter a.aktiv::after{left:6px;right:6px}
+  .th-reiter .rl{display:none}
+  .thema-kopf:has(.th-reiter){display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:12px;align-items:center}
+  .thema-kopf:has(.th-reiter)>div:nth-child(2){display:contents}
+  .thema-kopf:has(.th-reiter) .tbild{grid-row:1;grid-column:1;width:52px;height:52px;border-radius:12px}
+  .thema-kopf:has(.th-reiter) h1{grid-row:1;grid-column:2;font-size:20px}
+  .thema-kopf:has(.th-reiter) .aktionen{grid-row:1;grid-column:3;align-self:start}
+  .thema-kopf:has(.th-reiter) .kurz{grid-row:2;grid-column:1/-1;margin-top:10px}
+  .thema-kopf:has(.th-reiter) .meta{grid-row:3;grid-column:1/-1}
+  .thema-kopf:has(.th-reiter) .th-reiter{grid-row:4;grid-column:1/-1}
+  .mit-leiste.thema-seite{padding-top:0}
+  html:has(.th-reiter){scroll-padding-top:calc(var(--kopf-h,96px) + 100px)}
+  body:has(.th-reiter) .m-inhalt{top:calc(var(--kopf-h,96px) + 44px)}
+  .text ul.zeilen{grid-template-columns:1fr}
+  .text ul.fehler-karten,.text ul.diff-karten,.lp-laender{grid-template-columns:1fr}
+}
+@media (max-width:380px){.th-reiter a,.thema-kopf.klein .th-reiter a{font-size:13px;padding:11px 5px}}
