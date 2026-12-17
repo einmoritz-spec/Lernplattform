@@ -132,7 +132,7 @@ function stepsView(entry, main, data, H){
     <section class="card ws-task"><div class="ex-head"><h3>Aufgabe</h3></div><p>${esc(data.task)}</p>${data.situation ? `<p class="wt-sub">${esc(data.situation)}</p>` : ''}</section>
     <section class="card ws-step" data-step="1"><div class="ex-head"><h3><i>1</i> Ideen sammeln</h3><span class="ws-note">auf Deutsch erlaubt</span></div>
       <ul class="ws-qs">${data.ideas.map(q => `<li>${esc(q)}</li>`).join('')}</ul>
-      <textarea class="field" data-k="ideen" style="min-height:110px" placeholder="Stichpunkte – Deutsch oder Englisch"></textarea></section>
+      <textarea class="field" data-k="ideen" data-tastatur="de" style="min-height:110px" placeholder="Stichpunkte – Deutsch oder Englisch"></textarea></section>
     <section class="card ws-step" data-step="2"><div class="ex-head"><h3><i>2</i> Gliedern</h3><span class="ws-note">Stichpunkte je Teil</span></div>
       <div class="ws-plan">${data.parts.map((p, i) => `<label class="ws-part"><b>${esc(p.name)}</b><small>${esc(p.hint)}</small><textarea class="field" data-k="plan${i}" rows="2"></textarea></label>`).join('')}</div></section>
     <section class="card ws-step" data-step="3"><div class="ex-head"><h3><i>3</i> Schreiben &amp; prüfen</h3>

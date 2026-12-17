@@ -17,7 +17,7 @@ export function wordListView(main){
   main.innerHTML = pageHead({ title: 'Meine Wortliste' });
   const card = el(`<section class="card wl">
     <div class="toolbar">
-      <input type="text" data-en placeholder="Englisch"><input type="text" data-de placeholder="Deutsch">
+      <input type="text" data-en placeholder="Englisch"><input type="text" data-de data-tastatur="de" placeholder="Deutsch">
       <button class="btn" data-add>${icon('plus')} Hinzufügen</button>
       <span style="flex:1"></span>
       <button class="btn ghost small" data-dir></button>

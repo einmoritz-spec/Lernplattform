@@ -1983,3 +1983,12 @@ html:has(.overlay:not([hidden])){overflow:hidden}
 @media (max-width:1180px){.player input[type=range]{width:86px}.player{gap:10px}}
 .player .play-btn{min-width:132px;justify-content:center}
 .w-words{margin-left:8px;font-size:13px;font-weight:600;color:var(--faint);font-family:var(--body,inherit)}
+
+/* ------------------------------------------------------------- Bildschirmtastatur (gemeinsam/tastatur.js)
+   Beim Tippen weicht am Handy die Reiterleiste; wenn die Höhe knapp ist (Querformat), auch Kopfzeile und Unterleiste.
+   Dialoge (Suche, Wortliste …) enden über der Tastatur. */
+@media (max-width:700px){ html.lpt-offen .tabs{transform:translateY(100%)} body .lpt-chip{bottom:calc(var(--nav) + 12px + env(safe-area-inset-bottom))} }
+html.lpt-eng .topbar{transform:translateY(-100%)}
+@media (min-width:701px){ html.lpt-eng .subbar{transform:translateY(calc(-1 * (var(--top) + var(--sub))))} }
+html.lpt-offen .overlay{bottom:var(--lpt-h,0px);padding-top:max(12px,3vh);padding-bottom:12px}
+html.lpt-offen .overlay .dialog{max-height:100%}

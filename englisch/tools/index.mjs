@@ -52,7 +52,7 @@ const list = (dir, filter = () => true) => {
   return out.sort();
 };
 const files = list('data', n => n !== 'dateien.json').map(f => f.slice(5));
-const app = ['index.html', ...list('css'), ...list('js'), ...list('assets', n => !/LICENSE|\.txt$/.test(n))];
+const app = ['index.html', 'manifest.webmanifest', ...list('css'), ...list('js'), ...list('assets', n => !/LICENSE|\.txt$/.test(n))];
 const hash = crypto.createHash('sha1');
 [...app, ...files.map(f => 'data/' + f)].forEach(f => hash.update(f).update(fs.readFileSync(path.join(ROOT, f))));
 write('dateien.json', { version: hash.digest('hex').slice(0, 10), app, files });

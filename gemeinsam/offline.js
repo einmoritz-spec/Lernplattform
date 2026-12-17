@@ -26,11 +26,11 @@
   const GROSSE_BILDER = /^grundschule\/bilder\/(material|zeitschriften|sachunterricht|schulgarten|praxis)\//;
   const PAKETE = [
     { id: 'kern', name: 'Grundlagen', info: 'App, Arbeitsblatt-Editor, Inhalte, Mathe', auto: true, passt: (p) => {
-      if (['index.html', 'manifest.webmanifest', 'icon.svg'].includes(p)) return true;
-      if (p.startsWith('gemeinsam/')) return !p.endsWith('.md');
+      if (['index.html', 'manifest.webmanifest', 'icon.svg'].includes(p) || p.startsWith('icons/')) return true;
+      if (p.startsWith('gemeinsam/')) return !p.endsWith('.md') && !p.startsWith('gemeinsam/tools/');
       if (p.startsWith('mathe/')) return !/\/(tests|docs)\//.test(p) && !/\.md$|package\.json$/.test(p);
       if (p.startsWith('grundschule/bilder/')) return !GROSSE_BILDER.test(ORIGINAL(p));
-      if (p.startsWith('grundschule/')) return p === 'grundschule/index.html' || /^grundschule\/(css|js|fonts|daten|rundgang)\//.test(p);
+      if (p.startsWith('grundschule/')) return p === 'grundschule/index.html' || p === 'grundschule/manifest.webmanifest' || /^grundschule\/(css|js|fonts|daten|rundgang|icons)\//.test(p);
       return false;
     } },
     { id: 'bilder', name: 'Bilder', info: 'Fotos, Material und Heftbilder der Grundschule', passt: (p) => GROSSE_BILDER.test(ORIGINAL(p)) },

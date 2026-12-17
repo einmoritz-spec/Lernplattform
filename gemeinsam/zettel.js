@@ -313,7 +313,7 @@
     const d = document.createElement("div");
     d.className = "zt"; d.dataset.id = n.id; d.dataset.key = key;
     d.innerHTML = `<div class="zt-papier"><div class="zt-leiste">${FARBEN.map((f, i) => `<button class="zt-farbe" data-f="${i}" style="background:${f}" aria-label="${FARB_NAME[i]}"></button>`).join("")}<span class="zt-griff"></span><button class="zt-k zt-pin" data-a="pin" aria-label="Am Bildschirm anheften">${IC_PIN}</button><button class="zt-k" data-a="zu" aria-label="Einklappen" data-zt-tip="Einklappen"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button><button class="zt-k" data-a="weg" aria-label="Löschen" data-zt-tip="Löschen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
-      <div class="zt-blatt"><div class="zt-ansicht" aria-hidden="true"></div><textarea class="zt-text" spellcheck="false" placeholder="Notiz …" aria-label="Zettel"></textarea><div class="zt-fuss"></div></div></div>
+      <div class="zt-blatt"><div class="zt-ansicht" aria-hidden="true"></div><textarea class="zt-text" data-tastatur="de" spellcheck="false" placeholder="Notiz …" aria-label="Zettel"></textarea><div class="zt-fuss"></div></div></div>
       <button class="zt-ohr" data-a="auf" aria-label="Zettel aufklappen"></button>
       ${["n", "s", "e", "w", "ne", "nw", "se", "sw"].map(g => `<i class="zt-g ${g}" data-g="${g}"></i>`).join("")}`;
     const ta = $(".zt-text", d);

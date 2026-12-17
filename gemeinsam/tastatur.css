@@ -1,0 +1,83 @@
+/* Bildschirmtastatur (gemeinsam/tastatur.js) – Farben als Variablen; das Fach setzt Akzent und Hauptfarbe über die Skript-Attribute. */
+#lpt-tastatur{
+  --lpt-kh:44px;--lpt-fs:20px;--lpt-gap:6px;--lpt-pad:6px;--lpt-max:1100px;
+  --lpt-flaeche:#e8e3d7;--lpt-rand:#d6cfbf;--lpt-taste:#fff;--lpt-tinte:#1b1f27;--lpt-druck:#ece7db;
+  --lpt-fn:#d6cfbf;--lpt-fn-tinte:#1b2b4f;--lpt-fn-druck:#c7bfad;--lpt-schatten:#c4bba8;--lpt-leise:#878d99;
+  --lpt-akzent:var(--lpt-fach-akzent,#ffc845);--lpt-akzent-tinte:var(--lpt-fach-akzent-tinte,#1b1f27);--lpt-haupt:var(--lpt-fach-haupt,#1b2b4f);--lpt-haupt-tinte:var(--lpt-fach-haupt-tinte,#fff);
+  position:fixed;left:0;right:0;bottom:0;z-index:2147483000;box-sizing:border-box;margin:0;
+  padding:var(--lpt-pad) var(--lpt-pad) calc(var(--lpt-pad) + env(safe-area-inset-bottom));
+  font-family:'Lexend',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-weight:400;font-size:16px;line-height:1;letter-spacing:0;
+  color:var(--lpt-tinte);background:var(--lpt-flaeche);border-top:1px solid var(--lpt-rand);box-shadow:0 -8px 26px -16px rgba(15,27,51,.3);
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:none;-webkit-tap-highlight-color:transparent;
+  transform:translateY(calc(100% + 30px));visibility:hidden;transition:transform .2s cubic-bezier(.2,.8,.2,1),visibility 0s linear .2s}
+#lpt-tastatur[data-offen="1"]{transform:none;visibility:visible;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+#lpt-tastatur *{box-sizing:border-box}
+#lpt-tastatur svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:block}
+.lpt-innen{max-width:var(--lpt-max);margin:0 auto}
+.lpt-reihe{display:flex;gap:var(--lpt-gap)}
+.lpt-reihe+.lpt-reihe{margin-top:var(--lpt-gap)}
+.lpt-halb{flex:.5 1 0;min-width:0}
+
+/* Tasten */
+.lpt-t{flex:1 1 0;min-width:0;height:var(--lpt-kh);display:flex;align-items:center;justify-content:center;position:relative;
+  border-radius:8px;background:var(--lpt-taste);color:var(--lpt-tinte);box-shadow:0 1px 0 var(--lpt-schatten);
+  font-size:var(--lpt-fs);cursor:pointer;transition:background-color .14s ease-out}
+.lpt-t span{pointer-events:none;white-space:nowrap}
+.lpt-t.lpt-druck{background:var(--lpt-druck);transition:none}
+.lpt-tief span{transform:translateY(-.2em)}
+.lpt-hoch span{transform:translateY(.12em)}
+#lpt-tastatur.lpt-gross .lpt-t[data-b] span{text-transform:uppercase}
+.lpt-fn{background:var(--lpt-fn);color:var(--lpt-fn-tinte);font-size:max(13px,calc(var(--lpt-fs) * .68));font-weight:700;letter-spacing:.02em}
+.lpt-fn.lpt-druck{background:var(--lpt-fn-druck)}
+.lpt-klein{font-size:max(11px,calc(var(--lpt-fs) * .56));letter-spacing:.06em}
+.lpt-space{color:var(--lpt-leise);font-size:max(11px,calc(var(--lpt-fs) * .6));letter-spacing:.03em}
+.lpt-enter{background:var(--lpt-haupt);color:var(--lpt-haupt-tinte);box-shadow:none}
+.lpt-enter.lpt-druck{background:var(--lpt-haupt);filter:brightness(1.18)}
+#lpt-tastatur [data-f="shift"] .lpt-i-an,#lpt-tastatur [data-f="shift"]:not([data-zustand="aus"]) .lpt-i-aus{display:none}
+#lpt-tastatur [data-f="shift"]:not([data-zustand="aus"]) .lpt-i-an{display:block}
+.lpt-t[data-f="shift"]:not([data-zustand="aus"]){background:var(--lpt-akzent);color:var(--lpt-akzent-tinte)}
+.lpt-t[data-f="shift"][data-zustand="fest"]::after{content:"";position:absolute;left:34%;right:34%;bottom:5px;height:2px;border-radius:2px;background:currentColor}
+
+/* Sprungleiste (nur bei mehreren Feldern) und Griff (schmale Fassung) */
+.lpt-leiste{display:flex;align-items:center;gap:2px;height:34px;margin:-1px 0 6px}
+.lpt-lk{height:34px;min-width:48px;display:flex;align-items:center;justify-content:center;border-radius:8px;color:var(--lpt-fn-tinte);cursor:pointer}
+.lpt-lk.lpt-druck{background:var(--lpt-fn)}
+.lpt-lk.lpt-aus{opacity:.3}
+.lpt-zahl{font-size:12.5px;color:var(--lpt-leise);padding:0 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lpt-frei{flex:1}
+#lpt-tastatur[data-schmal] .lpt-leiste{display:none}
+.lpt-griff{display:none;position:absolute;left:50%;bottom:100%;transform:translateX(-50%);width:60px;height:22px;align-items:center;justify-content:center;
+  background:var(--lpt-flaeche);border:1px solid var(--lpt-rand);border-bottom:0;border-radius:11px 11px 0 0;color:var(--lpt-leise);cursor:pointer}
+.lpt-griff::before{content:"";position:absolute;inset:-12px -16px 0}
+#lpt-tastatur .lpt-griff svg{width:18px;height:18px;stroke-width:2.2}
+#lpt-tastatur[data-schmal] .lpt-griff{display:flex}
+
+/* Vorschau über der gedrückten Taste (Handy) und Auswahl beim langen Drücken */
+.lpt-vorschau{position:absolute;z-index:3;display:grid;place-items:center;pointer-events:none;border-radius:10px 10px 8px 8px;
+  background:var(--lpt-taste);color:var(--lpt-tinte);font-size:calc(var(--lpt-fs) * 1.5);box-shadow:0 4px 18px -6px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.05)}
+.lpt-varianten{position:absolute;z-index:4;display:flex;gap:2px;padding:4px;border-radius:12px;background:var(--lpt-taste);pointer-events:none;
+  box-shadow:0 8px 26px -8px rgba(0,0,0,.42),0 0 0 1px rgba(0,0,0,.06)}
+.lpt-v{width:var(--lpt-vw,40px);height:calc(var(--lpt-kh) + 4px);display:grid;place-items:center;border-radius:8px;font-size:calc(var(--lpt-fs) * 1.08);color:var(--lpt-tinte)}
+.lpt-v.lpt-sel{background:var(--lpt-akzent);color:var(--lpt-akzent-tinte)}
+.lpt-vorschau[hidden],.lpt-varianten[hidden]{display:none}
+
+/* Aussehen Dunkelblau und dunkler Modus */
+#lpt-tastatur.lpt-navy{--lpt-flaeche:#0f1b33;--lpt-rand:#0f1b33;--lpt-taste:#22345a;--lpt-tinte:#fff;--lpt-druck:#2f4573;--lpt-fn:#1a2a4b;--lpt-fn-tinte:#c9d0de;
+  --lpt-fn-druck:#22345a;--lpt-schatten:#081022;--lpt-leise:#8b96ad;--lpt-haupt:var(--lpt-akzent);--lpt-haupt-tinte:var(--lpt-akzent-tinte)}
+#lpt-tastatur.lpt-dunkel{--lpt-flaeche:#1b1d20;--lpt-rand:#2a2d31;--lpt-taste:#33373d;--lpt-tinte:#e9ecef;--lpt-druck:#42474e;--lpt-fn:#272a2f;--lpt-fn-tinte:#b9c0c9;
+  --lpt-fn-druck:#33373d;--lpt-schatten:#111214;--lpt-leise:#8d949e;--lpt-haupt:var(--lpt-akzent);--lpt-haupt-tinte:#fff}
+
+/* Knopf zum Zurückholen, wenn eine echte Tastatur benutzt wurde */
+.lpt-chip{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:2147483000;width:48px;height:38px;padding:0;margin:0;
+  display:grid;place-items:center;border-radius:11px;border:1px solid #d6cfbf;background:#fff;color:#1b2b4f;cursor:pointer;
+  box-shadow:0 4px 16px -6px rgba(15,27,51,.32);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.lpt-chip[hidden]{display:none}
+.lpt-chip svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+html.gs-dunkel .lpt-chip{background:#2e3237;border-color:#454a51;color:#e4e7eb}
+
+/* unsichtbarer Spiegel zum Messen der Schreibmarke in mehrzeiligen Feldern */
+.lpt-spiegel{position:absolute;top:0;left:-9999px;visibility:hidden;white-space:pre-wrap;overflow-wrap:break-word;word-wrap:break-word;overflow:hidden;height:auto}
+
+/* Platz unter dem Inhalt, solange die Tastatur offen ist */
+html.lpt-offen body{padding-bottom:calc(var(--lpt-h, 0px) + 24px)!important}
+@media (prefers-reduced-motion:reduce){#lpt-tastatur,#lpt-tastatur[data-offen="1"]{transition:none}}
