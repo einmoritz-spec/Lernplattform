@@ -80,7 +80,7 @@ export function shuffleOptions(it){
 
 // {title, items:[{question, options, correctIndex}]}
 export function mc(set0, ctx){
-  const set = ctx.keepOrder ? set0 : { ...set0, items: set0.items.map(shuffleOptions) };
+  const set = ctx.keepOrder || ctx.fest ? set0 : { ...set0, items: set0.items.map(shuffleOptions) };
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
       let c = 0;
