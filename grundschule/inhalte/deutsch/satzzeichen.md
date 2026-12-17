@@ -3,7 +3,7 @@ titel: Satzzeichen und wörtliche Rede
 bereich: rechtschreibung
 klassen: 2, 3, 4
 kurz: Punkt, Frage- und Ausrufezeichen, Komma bei Aufzählungen, Redezeichen.
-buch: gsg 106–116, 119 | hgr 10–11 | ssf 61 | gwb 205
+buch: gsg 106–116, 119 | hgr 10–11 | ssf 61 | gwb 205 | rdrreg 115–116, 117, 136, 148–149
 lehrplan: lsa-d12-rs, lsa-d34-rs, lsa-d34-strukturen, he-d-schreibnormen, th26-d-experimentieren, th26-d-fachwortschatz, th10-d-8, kmk-d-sc2, kmk-d-su2, kmk-d-a1
 bild: deutsch/satzzeichen.svg
 schlagworte: Satzzeichen, Punkt, Fragezeichen, Ausrufezeichen, Komma, Aufzählung, wörtliche Rede, Redezeichen, Anführungszeichen, Begleitsatz, Doppelpunkt
@@ -38,28 +38,20 @@ Nach dem Satzschlusszeichen beginnt der nächste Satz mit einem **Großbuchstabe
 Mehr dazu: [Haupt- und Nebensatz](#/thema/deutsch/satzgefuege)
 
 ### Komma bei Aufzählungen
-Das Komma trennt die Glieder einer **Aufzählung**; vor *und* bzw. *oder* steht kein Komma: *Ich esse Äpfel, Birnen und Pflaumen.* Auch vor *aber* und *sondern* steht ein Komma. [[ohne Beleg]]
+Das Komma trennt gleichrangige Glieder einer **Aufzählung** (*Frühling, Sommer, Herbst, Winter*). Sind sie durch *und* oder *oder* verbunden, steht kein Komma: *Ich esse Äpfel, Birnen und Pflaumen.* [[rdrreg 115–116]] Vor *aber, doch, jedoch* und *sondern* steht ein Komma. [[rdrreg 117]]
 
 ### Wörtliche Rede
-Die **Redezeichen** („…“) schließen das Gesprochene ein. Der **Begleitsatz** sagt, wer spricht: [[ohne Beleg]]
+Die **Redezeichen** („…“) schließen das Gesprochene ein. Der **Begleitsatz** sagt, wer spricht: [[rdrreg 136, 148–149]]
 - Begleitsatz vorne: *Lea fragt: „Kommst du mit?“* (Doppelpunkt)
 - Begleitsatz hinten: *„Kommst du mit?“, fragt Lea.* (Komma nach dem Redezeichen; ein Punkt am Ende der Rede entfällt)
 - Begleitsatz in der Mitte: *„Morgen“, sagt Tim, „gehen wir schwimmen.“*
 
-Das Zeichensetzen bei wörtlicher Rede ist eine typische Hürde und wird mit **Comics** (Sprechblasen → Text) gut geübt. [[ohne Beleg]]
+Im Comic sieht man leicht, wer spricht. In einer geschriebenen Geschichte kennzeichnen die Anführungszeichen die wörtliche Rede; reden mehrere Figuren miteinander, hilft der Redebegleitsatz zu unterscheiden, wer spricht. [[gd-82 27]]
 
 > Im Deutschen beginnen die Redezeichen unten („) und enden oben (“).
 
 ### Kontrollieren [[ssf 61]]
 Lies deinen Text nach dem Schreiben noch einmal genau durch. Fehlt ein Buchstabe? Fehlt ein Wort? Fehlt ein Satzzeichen? – Ergänze fehlende Satzzeichen. [[gwb 205]]
-
-## Typische Fehler
-- Satzschlusszeichen fehlen, Texte werden zu „Bandwurmsätzen“.
-- Redezeichen beide oben.
-- Doppelpunkt beim vorangestellten Begleitsatz fehlt.
-- Komma vor *und* in Aufzählungen.
-
-Die Liste ist eigene Erfahrung. [[ohne Beleg]]
 
 ## Bilder
 ![Satzzeichen](deutsch/satzzeichen.svg)
@@ -72,25 +64,6 @@ Die Liste ist eigene Erfahrung. [[ohne Beleg]]
 ### Aus der Handreichung [[hgr 11]]
 - **Texte erforschen:** Geschriebene Texte (Bücher, Kindertexte) hinsichtlich der Zeichensetzung untersuchen: Wo stehen welche Zeichen, und warum?
 - **Wörtliche Rede hörbar machen:** Beim Vorlesen die wörtliche Rede immer durch Stimmgestaltung oder verteilte Rollen verdeutlichen.
-
-### Weitere Ideen
-- **Satzzeichen-Theater:** Kinder sind Satzzeichen und stellen sich in den Satz. Kinder sprechen Sätze und führen Satzzeichen als Gesten ein. [[ohne Beleg]]
-- **Comic → Text:** Sprechblasen in wörtliche Rede umschreiben. [[ohne Beleg]]
-- **Vorlesen mit Satzzeichen:** Stimme hebt sich beim Fragezeichen. Lesen mit Pausen und Betonung. [[ohne Beleg]]
-- **Satzzeichen-Detektive:** Texte ohne Zeichen ergänzen. [[ohne Beleg]]
-- **Satzzeichen-Plakat:** Zeichen, Namen, Beispiele. [[ohne Beleg]]
-- **Textlupe:** Satzzeichen in eigenen Texten prüfen. [[ohne Beleg]]
-- **Punkt-und-Komma-Spiel:** Die Bedeutung ändert sich („Komm, wir essen, Oma.“). [[ohne Beleg]]
-- **Wörtliche Rede im Märchen:** Märchen aus dem Buch als Dialog umschreiben. [[ohne Beleg]]
-
-## Spiele und Methoden
-Alle ohne Beleg. [[ohne Beleg]]
-
-- **Satzzeichen-Würfel:** Würfel mit Zeichen, Sätze bilden.
-- **Satzzeichen-Bingo:** Karten mit Sätzen und Zeichen.
-- **Rote Karten:** Falsche Zeichensetzung markieren.
-- **Wörtliche-Rede-Theater:** Dialoge aufschreiben und vorspielen.
-- **Satzzeichen-Puzzle:** Sätze und Zeichen ordnen.
 
 ## Differenzierung
 - **Hilfen:** Satzzeichenkarte, Beispielsätze mit Farben, Pfeile für Redezeichen.

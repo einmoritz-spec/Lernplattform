@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Satzanfänge, Namen, Nomen und Nominalisierungen großschreiben.
 lehrplan: lsa-d12-rs, lsa-d34-rs, he-d-schreibnormen, th26-d-11, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/gross.svg
-buch: ssf 18, 20–22, 63 | gsg 8–9, 20 | gwb 203 | hgr 10, 21, 65
+buch: ssf 18, 20–22, 63 | gsg 8–9, 20 | gwb 203 | hgr 10, 21, 65 | rdrreg 88–90, 101
 schlagworte: Großschreibung, Kleinschreibung, Nomen, Artikelprobe, Satzanfang, Namen, Nominalgruppe, Nominalisierung, Begleiter, Erweiterungsprobe
 ---
 ## Sachinfo
@@ -71,7 +71,7 @@ In der Übersicht über Strategien im Schriftspracherwerb gehört sie mit Wortzw
 Erst wenn die Lernenden durch Erkundungen bereits implizit eine erste Orientierung gewonnen haben, welche Wörter großgeschrieben werden, ist die satzinterne Großschreibung auch analytisch zu erschließen. Erst dann können grammatische Proben Hilfskonstrukte sein; der Unterricht sollte **verschiedene Proben** anbieten. Wichtig ist, unterschiedlichste Nomen anzubieten (Konkreta und Abstrakta, Satzanfänge und Namen), um von Anfang an eine sachangemessene Begriffsbildung anzuregen und Nomen eben nicht auf „Nomen kann man anfassen“ zu reduzieren.
 
 ### Nominalisierung (Klasse 3/4)
-Wenn ein Verb oder Adjektiv als Nomen gebraucht wird, schreibt man es groß: *das Laufen, beim Spielen, das Schöne, etwas Schönes, viel Gutes*. Erkennungszeichen: Artikel, Präposition mit Artikel (*beim* Laufen), Mengenwörter (*viel, etwas, nichts, alles*). Die Höflichkeitsanrede *Sie, Ihnen* wird ebenfalls großgeschrieben. [[ohne Beleg]]
+Wörter anderer Wortarten werden großgeschrieben, wenn sie als Nomen gebraucht werden: *Das Lesen fällt mir schwer. Wir wünschen alles Gute.* Erkennbar ist das an einem vorausgehenden Artikel, Pronomen oder Zahlwort (*das Laufen, beim Spielen, etwas Schönes, viel Gutes*) oder an einem Attribut. [[rdrreg 88–90]] Auch das Anredepronomen *Sie* und das Possessivpronomen *Ihr* werden mit ihren gebeugten Formen großgeschrieben. [[rdrreg 101]]
 
 > Die satzinterne Großschreibung ist das auffälligste Kennzeichen der deutschen Schrift im Vergleich zu anderen Alphabetschriften.
 
@@ -83,10 +83,6 @@ Wenn ein Verb oder Adjektiv als Nomen gebraucht wird, schreibt man es groß: *da
 ### Aus dem Grundschulmagazin
 - Dass „nur Nomen“ großgeschrieben werden, stimmt nicht: Wörter aller Wortarten werden großgeschrieben, wenn sie eine bestimmte grammatische Funktion im Satz übernehmen. Die Wortartenfixierung des Unterrichts führt dazu, dass die Großschreibung auch bei älteren Lernenden, teilweise noch bei Erwachsenen, die Fehlerquelle Nr. 1 ist. [[gsm-2023-1 22]]
 - Die Artikelprobe allein führt in die Irre: Vor fast jedes Wort lässt sich ein bestimmter Artikel setzen (*Wir pflanzen grüne Bohnen – die Pflanzen, das Grüne*), und versteckte Artikel wie *zum* oder *beim* erkennen viele Kinder nicht. [[gsm-2023-3 30]]
-
-### Weitere
-- Abstrakte Nomen klein (*die angst*). [[ohne Beleg]]
-- Nominalisierungen werden nicht erkannt (*beim schwimmen*). [[ohne Beleg]]
 
 ## Bilder
 ![Großes und kleines A](deutsch/gross.svg)
@@ -105,22 +101,11 @@ Wenn ein Verb oder Adjektiv als Nomen gebraucht wird, schreibt man es groß: *da
 - **Großschreibung als Lesehilfe entdecken** (Kl. 2–4): Die Lehrkraft liest Sätze mit Pausen nach jeder Nominalgruppe vor; die Kinder entdecken die Pausen, gliedern selbst und leiten Vorleseregeln ab: „Nach jedem großgeschriebenen Wort kann ich eine Pause machen. Die Wörter zwischen den Pausen lese ich zusammen wie ein Wort.“ – „Die großgeschriebenen Wörter vor den Pausen werden stärker betont als die anderen Wörter.“ Das Wissen wird danach fürs Schreiben genutzt. [[gsm-2023-1 24–25]]
 - **Die Malerinnen haben viel zu tun** (Kl. 3–4): Mit Wörtern aus dem Wortfeld „Arbeit“ (*Krankenschwestern verbringen viel Zeit mit Pflegen und Versorgen*) ordnen die Kinder Sätze ins Feldermodell: Die Wörter in den Verbfeldern werden immer kleingeschrieben, in allen anderen Feldern die Kerne der nominalen Gruppen groß – gefunden über die Linkserweiterung („Treppengedichte“). [[gsm-2023-3 30–31]]
 
-### Weitere Ideen
-- **Nomen-Detektive:** Im Text alle Nomen suchen und markieren. [[ohne Beleg]]
-- **Wortarten-Symbole:** Nomen = Dreieck, Verb = Kreis, Adjektiv = Quadrat. [[ohne Beleg]]
-- **Nominalisierung entdecken:** Satzpaare vergleichen („Wir laufen.“ – „Das Laufen macht Spaß.“). [[ohne Beleg]]
-- **Abstrakta sammeln:** Gefühle und Gedanken (Angst, Freude, Mut) und ihre Artikel. [[ohne Beleg]]
-- **Nomen-Plakat:** Nomen aus der Umgebung (Tiere, Pflanzen, Gegenstände) – zusammen mit Abstrakta, damit „Nomen sind Dinge“ nicht hängen bleibt. [[ohne Beleg]]
-
 ## Spiele und Methoden
-- **Stadt-Land-Fluss mit Nomen:** Nur Nomen zulässig. [[ohne Beleg]]
-- **Wortarten-Memory:** Wort und Wortart zuordnen. [[ohne Beleg]]
 - **Fehlerjagd:** Text mit falscher Großschreibung korrigieren (wie „Freude im Hasenkäfig“, [[mat ssf:1]]).
 
 ## Differenzierung
 - **Hilfen:** Fragenkarte „Diese Fragen stelle ich mir“ (ssf 22), Artikelkarten, Beispieltexte mit Markierungen.
-- **Fördern:** Erst Satzanfang und Namen, dann Nomen mit Bild und Artikel, früh auch Abstrakta. [[ohne Beleg]]
-- **Fordern:** Erweiterungsprobe, Nominalisierungen, Mengenwörter, Zeitangaben („am Abend“, „heute Morgen“). [[ohne Beleg]]
 - **Hinweis:** „Nomen kann man anfassen“ greift zu kurz – Abstrakta ausdrücklich behandeln (hgr 21).
 
 ## Wortschatz

@@ -5,8 +5,8 @@ klassen: 2, 3, 4
 kurz: Nach kurzem Vokal oft Doppelkonsonant, ck oder tz; langes i meist ie.
 lehrplan: lsa-d34-rs, he-d-schreibnormen, th26-d-11, th26-d-betrachten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/doppel.svg
-buch: ssf 19, 26–27, 39, 42 | gwb 204, 207 | hgr 8–9, 11, 20, 48–49, 56–57
-schlagworte: Doppelkonsonant, Schärfung, ck, tz, langer Vokal, kurzer Vokal, ie, Dehnungs-h, Doppelvokal, Silbe, silbentrennendes h, Merkwort, Silbenhäuschen
+buch: ssf 19, 26–27, 39, 42 | gwb 204, 207 | hgr 8–9, 11, 20, 48–49, 56–57 | rdrreg 38–39, 37, 34–35
+schlagworte: Doppelkonsonant, Schärfung, ck, tz, langer Vokal, kurzer Vokal, ie, Dehnungs-h, Doppelvokal, Silbe, silbentrennendes h, silbeninitiales h, Merkwort, Silbenhäuschen
 ---
 ## Sachinfo
 ### Ein oder zwei Konsonanten?
@@ -24,6 +24,8 @@ Das orthografische Prinzip dient in erster Linie dazu, für Leserinnen und Leser
 - Nach langem Vokal und nach Diphthong wird das scharfe /s/ als **ß** geschrieben: *Straße, reißen* (→ [s, ss oder ß](#/thema/deutsch/s-laute)). [[hgr 9]]
 
 Das sog. **Dehnungs-h** (*fährt, fah-ren*) wird in der Grundschule als Ausnahme bzw. **Merkwort** behandelt. Wichtig ist, von Anfang an zu thematisieren, dass wir nicht schreiben, wie wir sprechen; orthografische Markierungen sollten an geschriebenen Wörtern erforscht werden. [[hgr 9]]
+
+Das h „dehnt“ dabei nichts: Es wird nicht gesprochen. Steht nach einem betonten langen Vokal *l, m, n* oder *r*, wird in vielen, aber nicht in allen Wörtern ein h eingefügt (*Sohn, Uhr*, aber *Blume, Nadel*). [[rdrreg 38–39]] Davon zu unterscheiden ist das **silbeninitiale h** (*ge-hen, Kü-he*), das die Silbenfuge markiert. [[rdrreg 37]] [[gd-74 18]]
 
 ### „Lang“ und „kurz“ – genauer betrachtet [[hgr 56]]
 Sogenannte „lange“ und „kurze“ Vokale unterscheiden sich **nicht in der zeitlichen Länge** bei der Aussprache: Man kann auch sogenannte kurze Vokale langandauernd aussprechen (*Soooonne*). Dem Graphem *o* in *Sonne* und *Ofen* entsprechen vielmehr qualitativ ganz unterschiedliche Vokale. Kinder sollten deshalb nicht auf die zeitliche Länge der Vokale hingewiesen werden (z. B. mit Gummibändern), sondern auf die **Kiefer-/Mundöffnung**, die **Zungenlage** bzw. die **Anspannung der Lippen** (gespannt – ungespannt). Der Einfachheit halber werden die Begriffe „langer“ / „kurzer“ Vokal trotzdem benutzt. [[hgr 9]]
@@ -50,19 +52,16 @@ Wörter mit schwierigen Lauten musst du üben und auswendig lernen: [[gwb 207]]
 - **25 Wörter mit sog. Dehnungs-h am Ende der betonten Silbe (Merkwörter):** *befehlen, befiehlt, belohnen, erzählen, fährt, fahren, Fahrrad, fehlen, Feuerwehr, gefährlich, ihm, ihn, ihr, Jahr, Lehrer, mehr, mitnehmen, nehmen, ohne, sehr, Uhr, Vorfahrt, wahr, wohnen, Zahn*
 - **12 Wörter mit Doppelvokal (Merkwörter):** *Boot, doof, Erdbeere, Haar, Idee, leer, Meer, paar, Schnee, See, Waage, Zoo*
 
-### Weitere Merkhilfe
-> Nach l, n, r – das merke ja – steht nie tz und nie ck (*Wolke, Herz, Pilz*). [[ohne Beleg]]
+### ck und tz
+Verdoppelt wird nur, wenn im Wortstamm auf den betonten kurzen Vokal ein einzelner Konsonant folgt. Statt *kk* wird *ck* geschrieben, statt *zz* wird *tz* geschrieben (*Acker, Katze*). [[rdrreg 34–35]]
 
-Die Regel folgt aus dem Prinzip oben: Nach *l, n, r* stehen schon zwei Konsonanten.
+Deshalb steht nach *l, n, r* nie *tz* oder *ck* (*Wolke, Herz, Pilz*): Dort folgen schon zwei Konsonanten.
 
 ## Typische Fehler
 ### Aus der Handreichung [[hgr 57]]
 - *konte, betrift* – Verdopplung vergessen (Anschlussaufgabe zum Ableiten und zu Doppelkonsonanten möglich). [[hgr 19]]
 - *Tirweld, ferabschidet, zimlich* – ie vergessen (Information, dass das gespannte „lange“ /i:/ meist als ie geschrieben wird). [[hgr 19]]
 - *Sal-lat* – Übergeneralisierung durch Silbensprechen mit „Pilotsprache“.
-
-### Weitere
-- *Kaze, Zuker* – tz und ck nicht angewendet. [[ohne Beleg]]
 
 ## Bilder
 ![Ball und Biene](deutsch/doppel.svg)
@@ -78,31 +77,20 @@ Die Regel folgt aus dem Prinzip oben: Nach *l, n, r* stehen schon zwei Konsonant
 - **Forscherstunde „Doppelkonsonanten erforschen“:** Forschergruppen bekommen Wörter mit zwei gleichen oder zwei unterschiedlichen Konsonanten nach dem ersten, kurzen Vokal (z. B. *besser, halb, hallo, nett, Nest, Tasse, Taste, wird, Wolke, will, willst, wollen* und *wollte* aus dem Grundwortschatz plus Wörter aus dem individuellen Wortschatz). Auftrag: *Erforscht die Wörter! Was fällt euch auf und was denkt ihr darüber?* Mögliche Beobachtungen: Es gibt verschiedene Wortarten. Es gibt Wörter mit ein und mit zwei Silben. Alle Wörter haben einen kurzen Vokal. Alle haben nach dem kurzen Vokal mindestens zwei Konsonanten. Die Entdeckungen werden in der Klasse diskutiert; dabei sind nicht nur die erwarteten, sondern auch unterschiedliche Entdeckungen, Erklärungen und Eigenregeln der Kinder anzuerkennen. Die Lehrperson hat die Aufgabe, Erkenntnisse zu bündeln oder zu präzisieren, Irrwege aufzuzeigen und Anschlussaufgaben zur Sicherung und zum Transfer anzubieten. [[hgr 20]]
 - **Vokale über die Mundstellung unterscheiden** statt über die Dauer: Kieferöffnung, Zungenlage, gespannte oder ungespannte Lippen. [[hgr 9]]
 
-### Weitere Ideen
-- **Silbenbögen** malen und Doppelkonsonanten einfärben. [[ohne Beleg]]
-- **Reimwort-Ketten:** Wörter mit gleicher Schreibung sammeln (Mitte, Bitte, Kitte). [[ohne Beleg]]
-- **Wortfamilien:** Fall, fallen, Fälle, Fallobst. [[ohne Beleg]]
-- **Dehnungs-h-Detektive:** Wörter mit Dehnungs-h sammeln und aufs Merkplakat schreiben. [[ohne Beleg]]
-- **Regelplakat gestalten:** Beispiele mit Bildern. [[ohne Beleg]]
-
 ## Spiele und Methoden
-- **Memory:** Wort und Silbenbild. [[ohne Beleg]]
-- **Kurz-lang-Sortierspiel:** Wörter sortieren. [[ohne Beleg]]
-- **Wörterdomino:** Wörter mit gleicher Schreibung verbinden. [[ohne Beleg]]
 - **Merktechniken** für Dehnungs-h und Doppelvokal: Lernplakat mit Wortfamilien, Lernkartei, Merkheft, Reime und Eselsbrücken (ssf 34–35).
 
 ## Differenzierung
 - **Hilfen:** Wörterbuch, Silbenmarkierung, Silbenhäuschen, Wortlisten aus dem Grundwortschatz.
-- **Fördern:** Erst Doppelkonsonanten an zweisilbigen Wörtern (*Sonne, Mutter*), Dehnungs-h später als Merkwörter. [[ohne Beleg]]
-- **Fordern:** ck/tz, silbentrennendes h über die Grundform, Rechtschreibgespräch. [[ohne Beleg]]
+- **Fordern:** Das silbentrennende *h* mit Hilfe der Grundform erschließen (*geht* wegen *ge-hen*) – das Dehnungs-h wird dagegen als Merkwort behandelt [[hgr 9]]; Rechtschreibgespräche über eigene Tricks und Erfolge. [[hgr 21]]
 - **Hinweis:** Dialekte und Aussprache variieren regional; „kurz“ und „lang“ meinen die Vokalqualität, nicht die Dauer (hgr 9).
 
 ## Wortschatz
 - Vokal (Selbstlaut): a, e, i, o, u
 - Konsonant (Mitlaut): b, c, d, f …
 - Doppelkonsonant: zwei gleiche Konsonanten nach kurzem Vokal (*ll, mm, nn, pp, rr, ss, tt*; statt *kk* ck, statt *zz* tz)
-- Dehnungs-h: h nach langem Vokal, das man sich merken muss (*fahren, Zahl*)
-- silbentrennendes h: h zwischen zwei Vokalen in aufeinanderfolgenden Silben (*ge-hen*)
+- Dehnungs-h: stummes h nach langem Vokal vor *l, m, n, r*, das man sich merken muss (*fahren, Zahl*)
+- silbentrennendes h (silbeninitiales h): h zwischen zwei Vokalen in aufeinanderfolgenden Silben (*ge-hen*)
 - Doppelvokal: zwei gleiche Vokale (*Boot, Meer, Haar*)
 - Merkwort: Wort, dessen Schreibung man sich merken muss
 

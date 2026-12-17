@@ -112,6 +112,10 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | deutsch | verben.md | 2 | 0 | 1 | 1 |
 | deutsch | woerterbuch.md | 1 | 0 | 1 | 0 |
 | deutsch | wortfamilien.md | 1 | 0 | 1 | 0 |
+| deutsch | doppelkonsonant-dehnung.md | 12 | 0 | 2 | 10 |
+| deutsch | grossschreibung.md | 12 | 0 | 1 | 11 |
+| deutsch | s-laute.md | 20 | 0 | 4 | 16 |
+| deutsch | satzzeichen.md | 13 | 1 | 2 | 10 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -128,7 +132,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | brgg | Breidenstein, Fritzlar & Tyagunova (2025): Streichhölzer, Umfang und Inhalt von Flächen (peDOCS) | umfang-flaeche |
 | lisarf | LISA Sachsen-Anhalt (2026): Impulse für die Unterrichtsentwicklung – Raum und Form | umfang-flaeche |
 | phfzs | Deißler (2005), PH Freiburg: Vorlesungsfolien Geometrie Kap. 4 (Ähnlichkeit, k²) | vergroessern-parkette |
-| rdrreg | Rat für deutsche Rechtschreibung (2024): Amtliches Regelwerk | pronomen |
+| rdrreg | Rat für deutsche Rechtschreibung (2024): Amtliches Regelwerk | pronomen, doppelkonsonant-dehnung |
+| duddass | Duden Sprachratgeber: das oder dass | s-laute |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -137,6 +142,9 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - mathe/muster-folgen.md: Typischer Fehler „Bei wachsenden Figuren wird immer die gleiche Anzahl dazugelegt, obwohl sie wächst“ unklar – fachlich: bei figurierten Zahlen sind die Zuwächse nicht konstant (Steinweg, gm-76).
 - deutsch/rechtschreibstrategien.md: Merken: „Fahrrad“ als Merkwort ohne Regel – Fahrrad ist eine Zusammensetzung (fahr- + Rad) und lässt sich durch Zerlegen erschließen; Merkwörter jetzt mit Duden-Beispielen (Vogel, Vater, Haar).
 - deutsch/wortfamilien.md: Wortfamilie: „Der Stamm wird gleich geschrieben, auch wenn sich der Vokal ändert (fahren – Fähre)“ – widersprüchlich (der Vokal ändert sich ja); jetzt Duden-Definition. Abgrenzung zum Wortfeld ohne Beleg gestrichen.
+- deutsch/grossschreibung.md: Weitere Ideen (gestrichen): „Wortarten-Symbole: … Adjektiv = Quadrat“ – in der Montessori-Wortsymbolik ist das Adjektiv ein (dunkelblaues) Dreieck, kein Quadrat.
+- deutsch/s-laute.md: „Das stimmhafte s summt (Rose, Hase, lesen)“ ohne Einschränkung – im süddeutschen, österreichischen und schweizerischen Standard wird s am Silbenanfang meist stimmlos gesprochen; gestrichen.
+- deutsch/s-laute.md: das/dass-Ersatzprobe nur mit „dieses/welches“ – Duden nennt dies(es), jenes oder welches.
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -780,3 +788,71 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 ### deutsch/wortfamilien.md
 
 - Sachinfo / Wortfamilie [[gsg 73]] (ersetzt): Eine **Wortfamilie** besteht aus Wörtern **verschiedener Wortarten** mit dem **gleichen Wortstamm** – zusammengesetzte und abgeleitete: *spielen, der Spieler, die Spielerei, das Ballspiel, spielerisch, verspielt, das Spielzeug*. Der Stamm wird in der Regel gleich geschrieben, auch wenn sich der Vokal ändert (*fahren – Fähre*); das hilft beim **Ableiten** in der Rechtschreibung (*Bäume* von *Baum*). Abgrenzung: Ein **Wortfeld** sammelt Wörter **ähnlicher Bedeutung** (*gehen, laufen, rennen*), eine Wortfamilie Wörter **gleichen Stamms**.
+
+### deutsch/doppelkonsonant-dehnung.md
+
+- Sachinfo / Weitere Merkhilfe (ersetzt): > Nach l, n, r – das merke ja – steht nie tz und nie ck (*Wolke, Herz, Pilz*).
+- Typische Fehler / Weitere: - *Kaze, Zuker* – tz und ck nicht angewendet.
+- Unterrichtsideen / Weitere Ideen: - **Silbenbögen** malen und Doppelkonsonanten einfärben.
+- Unterrichtsideen / Weitere Ideen: - **Reimwort-Ketten:** Wörter mit gleicher Schreibung sammeln (Mitte, Bitte, Kitte).
+- Unterrichtsideen / Weitere Ideen: - **Wortfamilien:** Fall, fallen, Fälle, Fallobst.
+- Unterrichtsideen / Weitere Ideen: - **Dehnungs-h-Detektive:** Wörter mit Dehnungs-h sammeln und aufs Merkplakat schreiben.
+- Unterrichtsideen / Weitere Ideen: - **Regelplakat gestalten:** Beispiele mit Bildern.
+- Spiele und Methoden: - **Memory:** Wort und Silbenbild.
+- Spiele und Methoden: - **Kurz-lang-Sortierspiel:** Wörter sortieren.
+- Spiele und Methoden: - **Wörterdomino:** Wörter mit gleicher Schreibung verbinden.
+- Differenzierung: - **Fördern:** Erst Doppelkonsonanten an zweisilbigen Wörtern (*Sonne, Mutter*), Dehnungs-h später als Merkwörter.
+- Differenzierung (ersetzt): - **Fordern:** ck/tz, silbentrennendes h über die Grundform, Rechtschreibgespräch.
+
+### deutsch/grossschreibung.md
+
+- Sachinfo / Nominalisierung (Klasse 3/4) (ersetzt): Wenn ein Verb oder Adjektiv als Nomen gebraucht wird, schreibt man es groß: *das Laufen, beim Spielen, das Schöne, etwas Schönes, viel Gutes*. Erkennungszeichen: Artikel, Präposition mit Artikel (*beim* Laufen), Mengenwörter (*viel, etwas, nichts, alles*). Die Höflichkeitsanrede *Sie, Ihnen* wird ebenfalls großgeschrieben.
+- Typische Fehler / Weitere: - Abstrakte Nomen klein (*die angst*).
+- Typische Fehler / Weitere: - Nominalisierungen werden nicht erkannt (*beim schwimmen*).
+- Unterrichtsideen / Weitere Ideen: - **Nomen-Detektive:** Im Text alle Nomen suchen und markieren.
+- Unterrichtsideen / Weitere Ideen: - **Wortarten-Symbole:** Nomen = Dreieck, Verb = Kreis, Adjektiv = Quadrat.
+- Unterrichtsideen / Weitere Ideen: - **Nominalisierung entdecken:** Satzpaare vergleichen („Wir laufen.“ – „Das Laufen macht Spaß.“).
+- Unterrichtsideen / Weitere Ideen: - **Abstrakta sammeln:** Gefühle und Gedanken (Angst, Freude, Mut) und ihre Artikel.
+- Unterrichtsideen / Weitere Ideen: - **Nomen-Plakat:** Nomen aus der Umgebung (Tiere, Pflanzen, Gegenstände) – zusammen mit Abstrakta, damit „Nomen sind Dinge“ nicht hängen bleibt.
+- Spiele und Methoden: - **Stadt-Land-Fluss mit Nomen:** Nur Nomen zulässig.
+- Spiele und Methoden: - **Wortarten-Memory:** Wort und Wortart zuordnen.
+- Differenzierung: - **Fördern:** Erst Satzanfang und Namen, dann Nomen mit Bild und Artikel, früh auch Abstrakta.
+- Differenzierung: - **Fordern:** Erweiterungsprobe, Nominalisierungen, Mengenwörter, Zeitangaben („am Abend“, „heute Morgen“).
+
+### deutsch/s-laute.md
+
+- Sachinfo / Stimmhaft und stimmlos: Für Kinder heißt das: Das stimmhafte s „summt“ (*Rose, Hase, lesen*), das stimmlose s „zischt“ (*Wasser, Fuß, Haus*).
+- Sachinfo / Verlängern: s am Wortende (ersetzt): Das Verlängern zeigt auch, ob s, ss oder ß: *Haus – Häuser* (summt → s), *Fluss – Flüsse* (kurzer Vokal → ss), *Fuß – Füße* (langer Vokal → ß).
+- Sachinfo / Wechsel im Wortstamm (ersetzt): Der s-Laut kann im Wortstamm wechseln: *essen – aß*, *fließen – floss*, *wissen – wusste*. Die Schreibung richtet sich nach dem Vokal: lang (*aß* – ß), kurz (*floss* – ss).
+- Sachinfo / das oder dass? (ersetzt): Hilfreich ist die **Ersatzprobe**: Lässt sich *das* durch *dieses* oder *welches* ersetzen, schreibt man *das*, sonst *dass*.
+- Sachinfo / In der Schweiz (ersetzt): Das ß wird in der Schweiz und in Liechtenstein nicht verwendet; dort schreibt man immer ss. Das ist ein guter Anlass, über **Sprachunterschiede** zu sprechen.
+- Typische Fehler: - *Strasse, Fuss* – ß nach langem Vokal vergessen.
+- Typische Fehler: - *Waßer* – ß nach kurzem Vokal.
+- Typische Fehler: - *das/dass* verwechselt.
+- Unterrichtsideen / Weitere Ideen: - **s-Laut-Ampel:** Wörter in Gruppen s, ss, ß sortieren.
+- Unterrichtsideen / Weitere Ideen: - **das/dass-Ersatzprobe:** Detektivkarte mit „dieses/welches“.
+- Unterrichtsideen / Weitere Ideen: - **Verlängern und prüfen:** Wörter in die Mehrzahl setzen.
+- Unterrichtsideen / Weitere Ideen: - **Wortfamilien:** Wasser, wässern, Wässerchen; groß, größer, Größe.
+- Unterrichtsideen / Weitere Ideen: - **Schweizer Rechtschreibung:** Unterschiede kennenlernen.
+- Spiele und Methoden: - **s-Laut-Memory:** Wort und Laut.
+- Spiele und Methoden: - **Ersatzprobe-Duell:** Wer findet zuerst die richtige Schreibung?
+- Spiele und Methoden: - **Lautjagd:** Texte nach s-Lauten durchsuchen.
+- Spiele und Methoden: - **Bingo mit s-Wörtern.**
+- Differenzierung: - **Fördern:** Erst ss nach kurzem Vokal (wie andere Doppelkonsonanten), dann ß, später das/dass.
+- Differenzierung: - **Fordern:** Wechsel im Wortstamm, Texte mit das/dass schreiben.
+- Unterrichtsideen / Aus der Handreichung (Satz gestrichen): Übertragen auf die s-Laute: Wortkarten mit ss und ß aus dem Grundwortschatz sortieren lassen.
+
+### deutsch/satzzeichen.md
+
+- Sachinfo / Komma bei Aufzählungen (ersetzt): Das Komma trennt die Glieder einer **Aufzählung**; vor *und* bzw. *oder* steht kein Komma: *Ich esse Äpfel, Birnen und Pflaumen.* Auch vor *aber* und *sondern* steht ein Komma.
+- Sachinfo / Wörtliche Rede (ersetzt): Das Zeichensetzen bei wörtlicher Rede ist eine typische Hürde und wird mit **Comics** (Sprechblasen → Text) gut geübt.
+- Typische Fehler (ganze Liste, „eigene Erfahrung“): Satzschlusszeichen fehlen, Texte werden zu „Bandwurmsätzen“. – Redezeichen beide oben. – Doppelpunkt beim vorangestellten Begleitsatz fehlt. – Komma vor *und* in Aufzählungen.
+- Unterrichtsideen / Weitere Ideen: - **Satzzeichen-Theater:** Kinder sind Satzzeichen und stellen sich in den Satz. Kinder sprechen Sätze und führen Satzzeichen als Gesten ein.
+- Unterrichtsideen / Weitere Ideen: - **Comic → Text:** Sprechblasen in wörtliche Rede umschreiben.
+- Unterrichtsideen / Weitere Ideen: - **Vorlesen mit Satzzeichen:** Stimme hebt sich beim Fragezeichen. Lesen mit Pausen und Betonung.
+- Unterrichtsideen / Weitere Ideen: - **Satzzeichen-Detektive:** Texte ohne Zeichen ergänzen.
+- Unterrichtsideen / Weitere Ideen: - **Satzzeichen-Plakat:** Zeichen, Namen, Beispiele.
+- Unterrichtsideen / Weitere Ideen: - **Textlupe:** Satzzeichen in eigenen Texten prüfen.
+- Unterrichtsideen / Weitere Ideen: - **Punkt-und-Komma-Spiel:** Die Bedeutung ändert sich („Komm, wir essen, Oma.“).
+- Unterrichtsideen / Weitere Ideen: - **Wörtliche Rede im Märchen:** Märchen aus dem Buch als Dialog umschreiben.
+- Spiele und Methoden (ganze Liste): **Satzzeichen-Würfel:** Würfel mit Zeichen, Sätze bilden. – **Satzzeichen-Bingo:** Karten mit Sätzen und Zeichen. – **Rote Karten:** Falsche Zeichensetzung markieren. – **Wörtliche-Rede-Theater:** Dialoge aufschreiben und vorspielen. – **Satzzeichen-Puzzle:** Sätze und Zeichen ordnen.

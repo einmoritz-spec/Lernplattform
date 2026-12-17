@@ -10509,5 +10509,26 @@
       "url": "https://www.rechtschreibrat.com/media/dummy_files/rfdr_amtliches-regelwerk_2024.pdf"
     },
     "web": true
+  },
+  {
+    "id": "duddass",
+    "kurz": "Duden: das oder dass",
+    "titel": "das oder dass (Sprachratgeber)",
+    "autoren": "",
+    "verlag": "Duden",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.duden.de/sprachwissen/sprachratgeber/das-oder-dass",
+    "apa": {
+      "org": "Duden",
+      "zusatz": "Sprachwissen, Sprachratgeber; abgerufen am 17.12.2026",
+      "url": "https://www.duden.de/sprachwissen/sprachratgeber/das-oder-dass",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]
