@@ -582,7 +582,7 @@ function alleWuerfeln(nurIds, teile) {
   merken(); let n = 0, na = 0; for (const b of liste) if (wuerfeln(b)) n++;
   // einzelne Aufgaben: neu würfeln und nur diese übernehmen – bei Mustern (Entdecken o. Ä.) gehört alles zusammen, dann der ganze Baustein
   for (const [b, s] of tl) {
-    if (b.aufbau && b.aufbau !== "zufall") { wuerfeln(b); n++; continue; }
+    if (b.aufbau && b.aufbau !== "zufall" && teilKey(b) !== "packs") { wuerfeln(b); n++; continue; } // einzelne Päckchen dagegen gehen
     if (!teileNeu(b, s)) { wuerfeln(b); n++; continue; }
     na += s.size;
   }
@@ -3511,11 +3511,17 @@ function allesMarkieren() {
 }
 /* Einzelne Aufgaben eines Bausteins (data-item-Flächen der Bausteine mit items): je Aufgabe die sichtbaren
    Rechtecke auf dem Blatt (Bildschirmkoordinaten), je Seitenstück zusammengefasst. null = keine einzelnen Aufgaben. */
+/* Liste der einzeln wählbaren Aufgaben eines Bausteins: meist b.items, bei Päckchen mit Aufbau (Entdecker, Ja/Nein …) die Päckchen (def.teilListe) */
+const teilKey = b => B[b?.typ]?.teilListe?.(b) || "items";
+const teilArr = b => b?.[teilKey(b)];
 function aufgabenFlaechen(id) {
-  const b = doc.bs.find(x => x.id === id); if (!Array.isArray(b?.items) || b.items.length < 2) return null;
+  const b = doc.bs.find(x => x.id === id), arr = teilArr(b); if (!Array.isArray(arr) || arr.length < 2) return null;
   const ov = $$(`#abSeiten .ab-bs[data-id="${CSS.escape(id)}"]`).map(el => el.getBoundingClientRect()), m = new Map();
-  for (const el of $$(`#abSeiten g[data-b="${CSS.escape(id)}"] rect[data-item]`)) {
-    const i = +el.getAttribute("data-item"); if (!(i >= 0 && i < b.items.length)) continue;
+  // Trefferflächen je Element (data-item) – sonst die Teil-Flächen (data-teil, z. B. Rechenpäckchen: je Aufgabe bzw. je Päckchen)
+  let flEls = $$(`#abSeiten g[data-b="${CSS.escape(id)}"] rect[data-item]`), att = "data-item";
+  if (!flEls.length) { flEls = $$(`#abSeiten g[data-b="${CSS.escape(id)}"] rect[data-teil]`); att = "data-teil"; }
+  for (const el of flEls) {
+    const i = +el.getAttribute(att); if (!(i >= 0 && i < arr.length)) continue;
     const q = el.getBoundingClientRect();
     ov.forEach((o, k) => {
       const l = Math.max(q.left, o.left), t = Math.max(q.top, o.top), r = Math.min(q.right, o.right), u = Math.min(q.bottom, o.bottom);
@@ -3537,11 +3543,11 @@ function aufgabenTexte(id, fl = aufgabenFlaechen(id)) {
   }
   return m;
 }
-const anzahlAnpassen = b => { const f = (B[b.typ]?.f || []).find(f => f.t === "zahl" && ["n", "anzahl"].includes(f.k)); if (f) b[f.k] = b.items.length; };
+const anzahlAnpassen = b => { if (teilKey(b) === "packs") { b.pk = b.packs.length; return; } const f = (B[b.typ]?.f || []).find(f => f.t === "zahl" && ["n", "anzahl"].includes(f.k)); if (f) b[f.k] = b.items.length; };
 /* Aufgaben aus einem Baustein nehmen; eigene Textänderungen (tx) rücken mit (Nummern aus der Lage auf dem Blatt von quelle) */
 function aufgabenRaus(b, weg, quelle = b.id) {
-  const tiZuI = b.tx ? aufgabenTexte(quelle) : null, alt = b.items.length;
-  b.items = b.items.filter((_, i) => !weg.has(i));
+  const key = teilKey(b), tiZuI = b.tx ? aufgabenTexte(quelle) : null, alt = b[key].length;
+  b[key] = b[key].filter((_, i) => !weg.has(i));
   if (b.iv) { const neu = {}; for (let i = 0, j = 0; i < alt; i++) if (!weg.has(i)) { if (b.iv[i]) neu[j] = b.iv[i]; j++; } if (Object.keys(neu).length) b.iv = neu; else delete b.iv; }
   if (b.tx) {
     const raus = [...tiZuI].filter(([, i]) => weg.has(i)).map(([n]) => n), neu = {};
@@ -3552,13 +3558,13 @@ function aufgabenRaus(b, weg, quelle = b.id) {
 }
 /* Gewählte Aufgaben neu erzeugen: jede behält das Format ihrer Stelle (d.iv), keine wird gleich einer anderen im Baustein */
 function teileNeu(b, s) {
-  const def = B[b.typ]; if (!def?.gen || !Array.isArray(b.items)) return false;
-  const sig = x => JSON.stringify(x), da = new Set(b.items.filter((_, i) => !s.has(i)).map(sig)), fertig = new Set();
+  const def = B[b.typ], key = teilKey(b); if (!def?.gen || !Array.isArray(b[key])) return false;
+  const sig = x => JSON.stringify(x), da = new Set(b[key].filter((_, i) => !s.has(i)).map(sig)), fertig = new Set();
   for (let v = 0; v < 8 && fertig.size < s.size; v++) {
     const k = JSON.parse(JSON.stringify(b)); delete k.buch; delete k.zugSig;
     try { def.gen(k); } catch { return false; }
-    if (!Array.isArray(k.items) || k.items.length < b.items.length) return false;
-    for (const i of s) { if (fertig.has(i)) continue; const g = sig(k.items[i]); if (da.has(g) && v < 7) continue; b.items[i] = k.items[i]; da.add(g); fertig.add(i); }
+    if (!Array.isArray(k[key]) || k[key].length < b[key].length) return false;
+    for (const i of s) { if (fertig.has(i)) continue; const g = sig(k[key][i]); if (da.has(g) && v < 7) continue; b[key][i] = k[key][i]; da.add(g); fertig.add(i); }
   }
   delete b.tx; delete b.zugSig; delete b.buch; return true;
 }
@@ -3619,7 +3625,7 @@ function teilFelder(b) {
   return out;
 }
 /* Kopie eines Bausteins nur mit den gewählten Aufgaben (Strg+C/X) */
-function nurAufgaben(b, behalten) { const k = JSON.parse(JSON.stringify(b)); aufgabenRaus(k, new Set(b.items.map((_, i) => i).filter(i => !behalten.has(i))), b.id); return k; }
+function nurAufgaben(b, behalten) { const k = JSON.parse(JSON.stringify(b)); aufgabenRaus(k, new Set(teilArr(b).map((_, i) => i).filter(i => !behalten.has(i))), b.id); return k; }
 const mehrWas = () => !!(mehr && (mehr.bs.size || mehr.it?.size));
 const mehrTeile = () => [...(mehr?.it || [])].filter(([id]) => !mehr.bs.has(id));
 function mehrText() {
