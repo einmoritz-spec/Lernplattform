@@ -138,6 +138,16 @@
         "tip": "Anlass: Gegenstand, Bild, Skulptur, Dilemmageschichte, kontroverse These"
       },
       {
+        "id": "konzept",
+        "name": "Konzeptdialog",
+        "tip": "Verschiedene Kindervorstellungen zum Phänomen gegenüberstellen und Stellung nehmen lassen (S. 89 f.)"
+      },
+      {
+        "id": "ordnen",
+        "name": "Ordnen und Sortieren",
+        "tip": "Aufgaben zum Ordnen und Sortieren (Hartinger & Murmann, S. 90)"
+      },
+      {
         "id": "befragung",
         "name": "Schriftliche Befragung"
       },
@@ -170,8 +180,34 @@
     ]
   },
   "ich": {
-    "seite": "95",
-    "ph": "Eigene Erfahrungen mit dem Thema, Stärken, Unsicherheiten …"
+    "seite": "100",
+    "ph": "Was bringe ich mit – fachlich, fachdidaktisch, in der Klassenführung? Wo bin ich noch unsicher?",
+    "anfaenge": [
+      [
+        "Fachlich",
+        "Fachlich habe ich mich vorbereitet durch "
+      ],
+      [
+        "Fachdidaktisch",
+        "Fachdidaktisch orientiere ich mich an "
+      ],
+      [
+        "Diagnose",
+        "Den Lernstand der Kinder kenne ich aus "
+      ],
+      [
+        "Klassenführung",
+        "In der Klassenführung achte ich besonders auf "
+      ],
+      [
+        "Klasse",
+        "Ich unterrichte die Klasse seit "
+      ],
+      [
+        "Unsicher",
+        "Unsicher bin ich noch bei "
+      ]
+    ]
   },
   "sozialform": {
     "Partnerarbeit": "mit einem Partner zusammenarbeiten",
@@ -348,6 +384,10 @@
       [
         "Hilfekarten zu: {t}",
         "diff"
+      ],
+      [
+        "Gestufte Hilfen, die nach und nach zurückgenommen werden",
+        "diff"
       ]
     ],
     "neu": [
@@ -358,7 +398,15 @@
     ],
     "vst": [
       [
-        "Vorstellungen im Einstieg äußern lassen und im Gespräch aufgreifen",
+        "Erklärungswürdiges Phänomen als Anlass, Vorstellungen zu äußern",
+        "methode"
+      ],
+      [
+        "Verschiedene Vorstellungen gegenüberstellen und begründen lassen",
+        "methode"
+      ],
+      [
+        "Neue Erklärung so anbieten, dass sie einleuchtet und sich am Beispiel bewährt",
         "methode"
       ]
     ]

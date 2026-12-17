@@ -251,6 +251,24 @@
 .lvx-fuss{display:none}
 
 /* Mittel: Text ersetzt die Eingabe */
+.lvx-ls{display:flex;flex-direction:column;gap:14px}
+.lvx-anf{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.lvx-anf .lvx-chip svg{width:12px;height:12px;margin-right:2px}
+
+/* Große Monitore (32 Zoll, 2560 px) */
+@media (min-width:1800px){
+  .lvx-feld{inset:24px;max-width:2100px}
+  .lvx-koerper{grid-template-columns:264px minmax(0,1fr)}
+  .lvx.mit-text .lvx-koerper{grid-template-columns:264px minmax(0,1fr) minmax(540px,34%)}
+  .lvx-nav{padding:18px 14px}
+  .lvx-i{max-width:1280px;padding:26px 36px 70px}
+  .lvx-i:has(.lvx-kinder){max-width:1000px}
+  .lvx-raster2{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .lvx-ls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+  .lvx-text-i{font-size:16px;padding:10px 40px 60px}
+  .lvx-text-i h3{font-size:16px}
+}
+
 @media (max-width:1279px){
   .lvx.mit-text .lvx-koerper{grid-template-columns:232px minmax(0,1fr)}
   .lvx.mit-text .lvx-rumpf{display:none}

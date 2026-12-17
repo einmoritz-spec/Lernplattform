@@ -104,6 +104,7 @@
 /* Aktionen */
 .sv-ak{white-space:nowrap;text-align:right}
 .sv-ak button{position:relative;border:0;background:none;width:26px;height:26px;border-radius:7px;color:var(--grau);cursor:pointer;display:inline-grid;place-items:center;opacity:0;transition:opacity .15s}
+.sv-ak .sv-m-nur{display:none}
 .sv-t tr:hover .sv-ak button,.sv-ak button:focus-visible{opacity:1}
 .sv-ak button:hover{background:var(--flaeche);color:var(--tinte)}
 .sv-ak [data-tip]::after,.sv-ak [data-tip]::after{left:auto;right:0;transform:none}
