@@ -1213,3 +1213,7 @@ html:has(.th-reiter){scroll-padding-top:calc(var(--kopf) + var(--unter) + var(--
 .rb[open]{box-shadow:0 2px 10px rgba(0,0,0,.1)}
 .rb-notiz{padding:0 14px 11px 36px;font-size:13px;line-height:1.5;color:#3b4350}
 .rb-notiz .thema-link{display:inline-block;margin-left:2px;font-size:12px;font-weight:700}
+/* mehrere Seiten desselben Werks: „S. 154, 156–157“ (tools/build.py werk_folge); einzelne Aussage beim Überfahren markiert (beleg-s) */
+.quelle.q-f,h4 .quelle.q-f,.quellen-am .quelle.q-f,.quellen-oben .quelle.q-f,h4 .quelle+.quelle.q-f{margin-left:0}
+.quelle.q-f::before{content:"\00a0·\00a0";color:var(--hell);display:inline-block;text-decoration:none}
+.beleg-s.beleg-hl{border-radius:3px;box-shadow:0 0 0 2px color-mix(in srgb,var(--akzent) 13%,transparent);-webkit-box-decoration-break:clone;box-decoration-break:clone}

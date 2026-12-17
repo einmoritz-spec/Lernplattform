@@ -278,11 +278,45 @@ def belege_oben(out):
         BELEG_NR[0] += 1
         return f"b{BELEG_NR[0]}"
 
-    def am_ende(inhalt):
-        refs = [re.sub(r'^(?:\s*[,;]|\s+und)?\s*', '', m.group(0)) for m in QUELLE_RE.finditer(inhalt)]
-        refs = list(dict.fromkeys(refs))
-        rumpf = QUELLE_RE.sub("", inhalt).rstrip()
-        return rumpf + ' <span class="quellen-am">' + " ".join(refs) + "</span>"
+    def anker(m):
+        return re.sub(r'^(?:\s*[,;]|\s+und)?\s*', '', m.group(0))
+
+    def zerlege(inhalt):
+        """Text eines Absatzes/Listenpunkts ohne Seitenangaben + Zuordnung Angabe → Satz-ID.
+        Stehen Angaben an mehreren Stellen, wird der Text vor jeder Angabe (seit der vorigen) als <span data-b> markiert,
+        damit beim Überfahren genau diese Aussage hervorgehoben wird. Sonst (nur am Ende) gilt der ganze Absatz (None)."""
+        ms = list(QUELLE_RE.finditer(inhalt))
+        gruppen = []
+        for m in ms:
+            if gruppen and not inhalt[gruppen[-1][-1].end():m.start()].strip():
+                gruppen[-1].append(m)
+            else:
+                gruppen.append([m])
+        if len(gruppen) < 2:
+            return QUELLE_RE.sub("", inhalt), [(anker(m), None) for m in ms]
+        teile, zuord, pos = [], [], 0
+        for g in gruppen:
+            seg = inhalt[pos:g[0].start()]
+            vor = len(seg) - len(seg.lstrip())
+            sid = None
+            if seg.strip() and ausgeglichen(seg):
+                sid = neue_id()
+                seg = seg[:vor] + f'<span class="beleg-s" data-b="{sid}">' + seg[vor:] + "</span>"
+            teile.append(seg)
+            zuord += [(anker(m), sid) for m in g]
+            pos = g[-1].end()
+        teile.append(inhalt[pos:])
+        return "".join(teile), zuord
+
+    def am_ende(inhalt, bid):
+        text, zuord = zerlege(inhalt)
+        ids = {}
+        for a, sid in zuord:
+            l = ids.setdefault(a, [])
+            if (sid or bid) not in l:
+                l.append(sid or bid)
+        refs = [a.replace('<a class="quelle', f'<a data-ziele="{" ".join(v)}" class="quelle', 1) for a, v in ids.items()]
+        return text.rstrip() + ' <span class="quellen-am">' + " ".join(refs) + "</span>"
 
     karten = ABSCHNITT_KEY[0] in KARTEN_ABSCHNITTE
     for kopf, idx in segs:
@@ -291,11 +325,13 @@ def belege_oben(out):
         einzeln = len(anzahl) > OBEN_MAX
 
         def merke(text, bid):
-            for m in QUELLE_RE.finditer(text):
-                a = re.sub(r'^(?:\s*[,;]|\s+und)?\s*', '', m.group(0))
+            """Angaben sammeln (für die Überschrift) und den Text mit Satz-Markierungen zurückgeben."""
+            neu, zuord = zerlege(text)
+            for a, sid in zuord:
                 gesammelt.setdefault(a, [])
-                if bid not in gesammelt[a]:
-                    gesammelt[a].append(bid)
+                if (sid or bid) not in gesammelt[a]:
+                    gesammelt[a].append(sid or bid)
+            return neu
 
         for i in idx:
             if not out[i].startswith(TEXT_TEILE) or not QUELLE_RE.search(out[i]):
@@ -305,16 +341,17 @@ def belege_oben(out):
                     inhalt = mm.group(1)
                     if not QUELLE_RE.search(inhalt):
                         return mm.group(0)
+                    bid = neue_id()
                     if karten or einzeln:
-                        return "<li>" + am_ende(inhalt) + "</li>"
-                    bid = neue_id(); merke(inhalt, bid)
-                    return f'<li data-b="{bid}">' + QUELLE_RE.sub("", inhalt) + "</li>"
+                        return f'<li data-b="{bid}">' + am_ende(inhalt, bid) + "</li>"
+                    return f'<li data-b="{bid}">' + merke(inhalt, bid) + "</li>"
                 out[i] = LI_RE.sub(li_ersatz, out[i])
-            elif einzeln and out[i].startswith("<p>"):
-                out[i] = am_ende(out[i][3:-4]).join(["<p>", "</p>"]) if out[i].endswith("</p>") else out[i]
+            elif einzeln and out[i].startswith("<p>") and out[i].endswith("</p>"):
+                bid = neue_id()
+                out[i] = f'<p data-b="{bid}">' + am_ende(out[i][3:-4], bid) + "</p>"
             else:
-                bid = neue_id(); merke(out[i], bid)
-                out[i] = QUELLE_RE.sub("", out[i])
+                bid = neue_id()
+                out[i] = merke(out[i], bid)
                 out[i] = re.sub(r"^<(\w+)", lambda mm: f'<{mm.group(1)} data-b="{bid}"', out[i], count=1)
         if not gesammelt:
             continue
@@ -343,6 +380,48 @@ def belege_oben(out):
         out[i] = rumpf + "".join(" " + m.group(0).strip() for m in sorted(anker, key=sk)) + "</h4>"
     if oben:
         out.insert(0, oben)
+    # mehrere Seitenangaben desselben Werks hintereinander: „S. 154, 156–157, 160“ statt „S. 154 S. 156–157 S. 160“
+    for i, h in enumerate(out):
+        if 'class="quelle' in h:
+            out[i] = WERK_FOLGE_RE.sub(werk_folge, h)
+
+
+AUSGEGLICHEN_TAG = re.compile(r"<(/?)([a-zA-Z][a-zA-Z0-9]*)\b[^>]*?(/?)>")
+LEER_TAGS = {"br", "img", "wbr", "hr", "input"}
+
+
+def ausgeglichen(seg):
+    """True, wenn alle HTML-Tags im Textstück paarweise auf- und zugehen (dann darf es in ein <span>)."""
+    stapel = []
+    for zu, name, selbst in AUSGEGLICHEN_TAG.findall(seg):
+        name = name.lower()
+        if selbst or name in LEER_TAGS:
+            continue
+        if not zu:
+            stapel.append(name)
+        elif not stapel or stapel.pop() != name:
+            return False
+    return not stapel
+
+
+WERK_A = r'<a (?:data-ziele="[^"]*" )?class="quelle" href="#" data-buch="([^"|]+)\|[^"]*"[^>]*>S\. [^<]*</a>'
+WERK_FOLGE_RE = re.compile(r"(?:" + WERK_A.replace("([^\"|]+)", "[^\"|]+") + r")(?:\s*" + WERK_A.replace("([^\"|]+)", "[^\"|]+") + r")+")
+
+
+def werk_folge(m):
+    teile = re.findall(WERK_A.replace("([^\"|]+)", "(?:[^\"|]+)"), m.group(0))
+    anker = re.findall(r'<a [^>]*>[^<]*</a>', m.group(0))
+    werk = lambda a: re.search(r'data-buch="([^"|]+)\|', a).group(1)
+    neu, vorher = [], None
+    for a in anker:
+        if vorher is not None and werk(a) == vorher:
+            a = a.replace('class="quelle"', 'class="quelle q-f"', 1)
+            a = re.sub(r">S\. ", ">", a, count=1)
+            neu.append(a)
+        else:
+            neu.append((" " if neu else "") + a)
+        vorher = werk(a)
+    return "".join(neu)
 
 
 STECK_AKT = []
