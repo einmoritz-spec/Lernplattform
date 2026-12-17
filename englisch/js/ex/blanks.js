@@ -1,7 +1,7 @@
 // Lückensätze und Lückentexte
 import { esc, words, shuffle } from '../util.js';
 import { same, splitBlanks, blanksOf } from '../check.js';
-import { makeCard, inputWidth } from './card.js';
+import { makeCard, inputWidth, themaTag } from './card.js';
 import { note } from '../mistakes.js';
 
 function sentenceHtml(sentence, width, item){
@@ -56,7 +56,7 @@ export function sentences(set, ctx){
   // gleiche Breite für alle Lücken eines Sets – die Feldlänge verrät sonst die Lösung
   const width = inputWidth(items.flatMap(it => blanksOf(it).map(a => a[0])));
   card.body.innerHTML = `<div class="items ${ctx.single ? 'single' : ''}">${items.map((it, i) =>
-    `<div class="item"><div>${sentenceHtml(it.sentence, width, i)}</div></div>`).join('')}</div>`;
+    `<div class="item"><div>${sentenceHtml(it.sentence, width, i)}${themaTag(it, ctx)}</div></div>`).join('')}</div>`;
   Object.assign(handlers, checker(card, (i, b) => blanksOf(items[i])[b] || [], (i, ok) => { note(ctx, 's', items[i], ok); ctx.onItem?.(items[i], ok); }));
   return card.el;
 }

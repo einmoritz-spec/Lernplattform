@@ -386,14 +386,14 @@
      ]
     },
     {
-     "sentence": "She ___ (not / come) to school on Monday.",
+     "sentence": "She ___ (not / come) to school last Monday.",
      "answers": [
       "didn't come",
       "did not come"
      ]
     },
     {
-     "sentence": "___ you ___ (enjoy) the party?",
+     "sentence": "___ you ___ (enjoy) the party last night?",
      "blanks": [
       [
        "Did"
@@ -410,7 +410,7 @@
      ]
     },
     {
-     "sentence": "He ___ (write) me a long letter.",
+     "sentence": "Last month he ___ (write) me a long letter.",
      "answers": [
       "wrote"
      ]
@@ -700,10 +700,12 @@
      ]
     },
     {
-     "sentence": "They ___ (not / listen) when I explained it.",
+     "sentence": "They ___ (not / listen) while I was explaining it – they were chatting the whole time.",
      "answers": [
       "weren't listening",
-      "were not listening"
+      "were not listening",
+      "didn't listen",
+      "did not listen"
      ]
     },
     {
@@ -845,7 +847,8 @@
     {
      "sentence": "Before that we ___ (live) in Munich.",
      "answers": [
-      "lived"
+      "lived",
+      "had lived"
      ]
     },
     {

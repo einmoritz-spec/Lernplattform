@@ -176,13 +176,13 @@
      ]
     },
     {
-     "sentence": "Who ___ (win) the match?",
+     "sentence": "Who ___ (win) the match yesterday?",
      "answers": [
       "won"
      ]
     },
     {
-     "sentence": "What ___ you ___ (do) at 3 o'clock?",
+     "sentence": "What ___ you ___ (do) at 3 o'clock yesterday?",
      "blanks": [
       [
        "were"
@@ -195,17 +195,19 @@
    ],
    [
     {
-     "sentence": "I ___ (not / see) the film.",
+     "sentence": "I ___ (not / see) the film last night.",
      "answers": [
       "didn't see",
       "did not see"
      ]
     },
     {
-     "sentence": "I ___ (not / listen) when he explained it.",
+     "sentence": "I ___ (not / listen) while he was explaining it – I was looking out of the window.",
      "answers": [
       "wasn't listening",
-      "was not listening"
+      "was not listening",
+      "didn't listen",
+      "did not listen"
      ]
     },
     {
@@ -223,7 +225,7 @@
      ]
     },
     {
-     "sentence": "They ___ (not / hear) the bell.",
+     "sentence": "They ___ (not / hear) the bell yesterday.",
      "answers": [
       "didn't hear",
       "did not hear"
@@ -253,7 +255,7 @@
      ]
     },
     {
-     "sentence": "We ___ (arrive), ___ (unpack) and ___ (go) straight to bed.",
+     "sentence": "Last night we ___ (arrive), ___ (unpack) and ___ (go) straight to bed.",
      "blanks": [
       [
        "arrived"
@@ -302,7 +304,7 @@
      ]
     },
     {
-     "sentence": "We ___ (wake) up, ___ (get) dressed and ___ (leave).",
+     "sentence": "Yesterday we ___ (wake) up, ___ (get) dressed and ___ (leave).",
      "blanks": [
       [
        "woke"
@@ -347,7 +349,7 @@
      ]
     },
     {
-     "sentence": "We ___ (land), ___ (collect) our bags and ___ (take) a taxi.",
+     "sentence": "Last Friday we ___ (land), ___ (collect) our bags and ___ (take) a taxi.",
      "blanks": [
       [
        "landed"
@@ -448,7 +450,7 @@
    ],
    [
     {
-     "sentence": "He ___ (get) up, ___ (wash) and ___ (leave) the house.",
+     "sentence": "This morning he ___ (get) up, ___ (wash) and ___ (leave) the house.",
      "blanks": [
       [
        "got"
@@ -473,7 +475,7 @@
      ]
     },
     {
-     "sentence": "First we ___ (eat), then we ___ (play) cards.",
+     "sentence": "Yesterday we first ___ (eat), then we ___ (play) cards.",
      "blanks": [
       [
        "ate"
@@ -495,7 +497,7 @@
      ]
     },
     {
-     "sentence": "She ___ (pay) and ___ (walk) out of the shop.",
+     "sentence": "Yesterday she ___ (pay) and ___ (walk) out of the shop.",
      "blanks": [
       [
        "paid"
@@ -506,13 +508,15 @@
      ]
     },
     {
-     "sentence": "The dog ___ (bark) and the baby ___ (cry) all night.",
+     "sentence": "Nobody slept last night: the dog ___ (bark) and the baby ___ (cry) for hours.",
      "blanks": [
       [
-       "was barking"
+       "was barking",
+       "barked"
       ],
       [
-       "was crying"
+       "was crying",
+       "cried"
       ]
      ]
     }
@@ -698,7 +702,7 @@
    ],
    [
     {
-     "sentence": "It ___ (be) a lovely morning. The birds ___ (sing).",
+     "sentence": "Yesterday it ___ (be) a lovely morning. The birds ___ (sing).",
      "blanks": [
       [
        "was"
@@ -729,10 +733,12 @@
      "sentence": "He ___ (wear) a long black coat and he ___ (carry) a box.",
      "blanks": [
       [
-       "was wearing"
+       "was wearing",
+       "wore"
       ],
       [
-       "was carrying"
+       "was carrying",
+       "carried"
       ]
      ]
     },

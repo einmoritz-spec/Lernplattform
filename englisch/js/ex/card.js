@@ -2,6 +2,7 @@
 import { el, esc, icon } from '../util.js';
 import { store } from '../store.js';
 import { ruleHint } from '../mistakes.js';
+import { entryByKey } from '../data.js';
 
 export function makeCard({ id, title, check, solve, reset, anchor, rule }){
   const foot = check ? `
@@ -85,3 +86,11 @@ document.addEventListener('input', e => {
   if(!t.dataset.w) t.dataset.w = parseFloat(t.style.width) || 9;
   t.style.width = Math.max(+t.dataset.w, t.value.length + 2) + 'ch';
 });
+
+// In gemischten Übungen (Tagesmix, Meine Fehler) zeigt jede Aufgabe klein, aus welchem Thema sie stammt –
+// sonst ist z. B. bei „I ___ (not / listen).“ nicht klar, welche Zeitform gemeint ist.
+export function themaTag(it, ctx){
+  if(!ctx?.thema) return '';
+  const t = entryByKey(it._src || it.src || '')?.title;
+  return t ? ` <small class="ka-from">${esc(t)}</small>` : '';
+}

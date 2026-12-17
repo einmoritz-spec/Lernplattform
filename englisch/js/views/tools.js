@@ -291,16 +291,13 @@ export function mistakesView(entry, main){
     return;
   }
   const onItem = (it, ok) => { if(ok) store.removeMistake((it.sentence ? 's:' + it.sentence : 'm:' + it.question)); };
-  const sources = ms => [...new Set(ms.map(m => entryByKey(m.src)?.title).filter(Boolean))].slice(0, 6).join(', ');
   if(sents.length){
     const pick = shuffle(sents).slice(0, 10);
-    main.append(renderSet('sentences', { items: pick.map(m => m.it) }, { title: `Lückensätze (${Math.min(10, sents.length)} von ${sents.length})`, noMistakes: true, onItem }));
-    main.lastElementChild.querySelector('.ex-head').insertAdjacentHTML('beforeend', `<span class="from-tag">${esc(sources(pick))}</span>`);
+    main.append(renderSet('sentences', { items: pick.map(m => ({ ...m.it, _src: m.src })) }, { thema: true, title: `Lückensätze (${Math.min(10, sents.length)} von ${sents.length})`, noMistakes: true, onItem }));
   }
   if(mcs.length){
     const pick = shuffle(mcs).slice(0, 10);
-    main.append(renderSet('mc', { items: pick.map(m => m.it) }, { title: `Multiple Choice (${Math.min(10, mcs.length)} von ${mcs.length})`, noMistakes: true, onItem }));
-    main.lastElementChild.querySelector('.ex-head').insertAdjacentHTML('beforeend', `<span class="from-tag">${esc(sources(pick))}</span>`);
+    main.append(renderSet('mc', { items: pick.map(m => ({ ...m.it, _src: m.src })) }, { thema: true, title: `Multiple Choice (${Math.min(10, mcs.length)} von ${mcs.length})`, noMistakes: true, onItem }));
   }
   const bar = el(`<div style="display:flex;gap:10px"><button class="btn" data-next>${icon('reset')} Neue Runde</button><button class="btn ghost" data-clear>${icon('trash')} Liste leeren</button></div>`);
   bar.querySelector('[data-next]').onclick = () => { mistakesView(entry, main); window.scrollTo(0, 0); };
