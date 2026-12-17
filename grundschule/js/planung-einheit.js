@@ -12,6 +12,8 @@
     ["ich", "Ich", '<circle cx="9" cy="7" r="3"/><path d="M4 20c0-3.2 2.2-6 5-6s5 2.8 5 6M15 4h6v7h-6"/>', "Lehrperson"],
   ];
   const KURZ = { 9: "Sachen", 10: "Bildungsinhalte", 11: "Ziele", 12: "Themen", 13: "Methoden", 14: "Medien", 15: "Situationen", 16: "Lernaufgaben", 17: "Auswerten" };
+  /* Kurze Namen für die Seitenleiste; der Begriff aus Tänzer u. a. (2020, Abb. 8) steht klein darunter */
+  const KURZNAME = { 2: "Inhalte und Ziele", 3: "Methoden und Organisation", 4: "Struktur der Einheit", 5: "Evaluation" };
   let perspektive = "kinder", kapitel = {}; // Auswahl im Reflexionsfeld, je Phase gemerkt
 
   function neu() {
@@ -30,9 +32,11 @@
     const boxen = ph.boxen.map(k => G.boxen.find(b => b.kap === k)).filter(Boolean);
     const stunden = (e.stunden || []).map(L().fuer).filter(Boolean);
     const aendern = neuZeichnen => { e.geaendert = Date.now(); speichern(); if (neuZeichnen) editor(el, e); };
+    try { await window.Jahresplan?.kalLaden?.(); } catch { }
+    const zr = window.Jahresplan?.zeitraumVon?.(e.id) || "";
 
     const nav = G.phasen.map(x => {
-      const [vorne, ...rest] = x.name.split(" – ");
+      const [vorne, ...rest] = KURZNAME[x.nr] ? [KURZNAME[x.nr], x.name] : x.name.split(" – ");
       const erledigt = x.felder.some(f => gefuellt(e, f));
       return `<a href="#" data-ph="${x.nr}" class="${x.nr === ph.nr ? "an" : ""} ${erledigt ? "ok" : ""}"><b>${x.nr}</b><span>${esc(vorne)}${rest.length ? `<small>${esc(rest.join(" – "))}</small>` : ""}</span></a>`;
     }).join("");
@@ -45,8 +49,8 @@
         </div>
         <div class="pl-meta">
           <button class="pl-thema ${t ? "da" : ""}" id="peThema">${IC.buch}${t ? `<span><small>${esc(FACHNAME[t.fach])}</small>${esc(t.titel)}</span>` : "<span>Thema wählen</span>"}${IC.zu}</button>
-          <label class="pl-feld"><span>Klasse</span><div class="pl-seg" id="peKlasse">${[1, 2, 3, 4].map(k => `<button data-k="${k}" class="${+e.klasse === k ? "an" : ""}">${k}</button>`).join("")}</div></label>
-          <label class="pl-feld"><span>Zeitraum</span><input class="pl-text" id="peZeit" value="${esc(e.zeitraum)}" placeholder="z. B. Januar"></label>
+          <button class="pl-mchip" id="peKlasse" data-l="Klasse"><span>${esc((e.kl && window.PlanKlassen?.fuer(e.kl)?.name) || (e.klasse ? "Klasse " + e.klasse : "Klasse wählen"))}</span>${IC.zu}</button>
+          ${zr ? `<a class="pl-mchip pe-zr" href="#/gestalten/jahr" data-tip="Aus dem Jahresplan">${IC.tabelle}<span>${esc(zr)}</span></a>` : `<label class="pl-mchip pe-zr-in" data-l="Zeitraum">${IC.tabelle}<input id="peZeit" value="${esc(e.zeitraum)}" placeholder="Zeitraum, z. B. Januar"></label>`}
         </div>
       </div>
       <div class="pl-e-rumpf ${boxen.length ? "" : "ohne"} ${e.nav === false ? "nav-zu" : ""}">
@@ -58,8 +62,8 @@
 
     /* Kopf */
     const t1 = $("#peTitel", el); t1.oninput = () => { e.titel = t1.innerText.trim(); aendern(); }; t1.onkeydown = x => { if (x.key === "Enter") { x.preventDefault(); t1.blur(); } };
-    $("#peKlasse", el).onclick = x => { const b = x.target.closest("button"); if (!b) return; e.klasse = e.klasse === b.dataset.k ? "" : b.dataset.k; aendern(true); };
-    $("#peZeit", el).oninput = x => { e.zeitraum = x.target.value; aendern(); };
+    $("#peKlasse", el).onclick = x => L().klasseWaehlen(x.currentTarget, e, () => aendern(true));
+    $("#peZeit", el)?.addEventListener("input", x => { e.zeitraum = x.target.value; aendern(); });
     $("#peThema", el).onclick = x => L().themaWaehlen(x.currentTarget, e, () => { const tt = themaVon(e); if (tt) e.fach = tt.fach; aendern(true); }, FAECHER);
     $("#peUeber", el).onclick = () => uebersichtDrucken(e);
     $("#peNavZu", el).onclick = () => { e.nav = e.nav === false; aendern(true); };
@@ -190,7 +194,11 @@
 
   /* Neue Stunde der Einheit: bringt Thema, Klasse und Einheit mit */
   function stundeAnlegen(e) {
-    const p = L().neu(); p.einheit = e.id; p.thema = e.thema; p.klasse = e.klasse;
+    const KL = window.PlanKlassen, k = e.kl && KL?.fuer(e.kl), fach = L().themaVon(e)?.fach || e.fach;
+    const letzte = (e.stunden || []).map(L().fuer).filter(x => x?.datum).sort((a, b) => b.datum.localeCompare(a.datum) || (b.std || 0) - (a.std || 0))[0];
+    const platz = k ? KL.naechsteFrei(k, fach, letzte ? letzte.datum : KL.heute(), letzte ? KL.nrVon(letzte, k) || 0 : 0) : null;
+    if (platz) { const p = KL.stundeNeu(k, platz, { thema: e.thema, einheit: e.id }); p.titel = ""; return p; }
+    const p = L().neu(); p.einheit = e.id; p.thema = e.thema; p.klasse = e.klasse; if (k) p.kl = k.id;
     p.titel = ""; L().P.push(p); e.stunden.push(p.id); return p;
   }
 
