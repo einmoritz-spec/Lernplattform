@@ -280,6 +280,22 @@
       ...A.zeilen.map(r => new D.TableRow({ cantSplit: true, children: r.map((s, i) => zelle(s, { w: breiten[i] })) }))] });
     const legende = A.legende ? [new D.Paragraph({ children: [new D.TextRun({ text: A.legende, size: 18, color: "666666" })], spacing: { before: 120 } })] : [];
 
+    /* Kompetenzraster der Lernvoraussetzungen im Anhang (Kürzel bzw. Vornamen je nach Einstellung) */
+    function rasterAnhang() {
+      const R = window.LernVoraussetzungen?.raster(p); if (!R) return [];
+      const n = R.kopf.length, vorn = [700, 1100], rest = Math.floor((14570 - 1800) / (n - 2)), br = [...vorn, ...Array(n - 2).fill(rest)];
+      const z = (s, o = {}) => new D.TableCell({ children: [new D.Paragraph({ alignment: o.mitte ? D.AlignmentType.CENTER : D.AlignmentType.LEFT, children: [new D.TextRun({ text: s || "", bold: o.kopf, size: o.klein ? 18 : 21 })] })],
+        shading: o.kopf ? { fill: "EDEDED", type: D.ShadingType.CLEAR, color: "auto" } : undefined, width: { size: o.w, type: D.WidthType.DXA }, margins: { top: 50, bottom: 50, left: 80, right: 80 } });
+      return [
+        new D.Paragraph({ text: "Anhang: Kompetenzraster", heading: D.HeadingLevel.HEADING_1, pageBreakBefore: true }),
+        new D.Table({ columnWidths: br, width: { size: 14570, type: D.WidthType.DXA }, layout: D.TableLayoutType.FIXED, rows: [
+          new D.TableRow({ tableHeader: true, children: R.kopf.map((s, i) => z(s, { kopf: true, w: br[i], klein: i > 1 })) }),
+          ...R.zeilen.map(r => new D.TableRow({ cantSplit: true, children: r.map((s, i) => z(s, { w: br[i], mitte: i !== 1 })) })),
+          new D.TableRow({ children: R.summe.map((s, i) => z(i === 0 ? "Summe" : s, { w: br[i], mitte: i > 1, klein: true, kopf: i === 0 })) })] }),
+        new D.Paragraph({ children: [new D.TextRun({ text: R.legende, size: 18, color: "666666" })], spacing: { before: 120 } }),
+      ];
+    }
+
     const fuss = new D.Footer({ children: [new D.Paragraph({ alignment: D.AlignmentType.CENTER, children: [new D.TextRun({ children: [D.PageNumber.CURRENT] })] })] });
     const rand = { top: 1418, bottom: 1134, left: 1418, right: 1418 };
     const doc = new D.Document({
@@ -304,6 +320,7 @@
           new D.Paragraph({ text: "Anhang: Verlaufsplan", heading: D.HeadingLevel.HEADING_1 }),
           new D.Paragraph({ children: [new D.TextRun({ text: [t ? (FACHNAME[t.fach] || "") + ": " + t.titel : "", p.klasse ? "Klasse " + p.klasse : "", datumDe(p.datum), `${p.beginn}–${uhr(p.beginn, p.dauer)} (${p.dauer} Min.)`].filter(Boolean).join(" · "), size: 22 })], spacing: { after: 160 } }),
           tabelle, ...legende,
+          ...rasterAnhang(),
         ] },
       ],
     });
