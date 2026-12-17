@@ -8866,7 +8866,12 @@
     "drive": "",
     "pdf": "referendariat/rasch-offene-aufgaben-1-2.pdf",
     "reihe": "ref",
-    "apa": {}
+    "apa": {
+      "autoren": [
+        "Rasch, R."
+      ],
+      "verlag": "Kallmeyer"
+    }
   },
   {
     "id": "ref-rasch-offene-aufgaben-3-4",
@@ -8882,7 +8887,12 @@
     "drive": "",
     "pdf": "referendariat/rasch-offene-aufgaben-3-4.pdf",
     "reihe": "ref",
-    "apa": {}
+    "apa": {
+      "autoren": [
+        "Rasch, R."
+      ],
+      "verlag": "Kallmeyer"
+    }
   },
   {
     "id": "ref-forschendes-lernen-modelle",
@@ -8997,7 +9007,7 @@
     "kurz": "Rathmann: Integrativer Deutschunterricht",
     "titel": "Rathmann: Integrativer Deutschunterricht",
     "autoren": "Rathmann, C.",
-    "verlag": "",
+    "verlag": "Grundschule Deutsch 82, Friedrich Verlag",
     "jahr": "2024",
     "isbn": "",
     "fach": "referendariat",
@@ -9006,7 +9016,12 @@
     "drive": "",
     "pdf": "referendariat/rathmann-integrativer-deutschunterricht.pdf",
     "reihe": "ref",
-    "apa": {}
+    "apa": {
+      "autoren": [
+        "Rathmann, C."
+      ],
+      "verlag": "Friedrich"
+    }
   },
   {
     "id": "ref-hsk-checkliste-planung",
