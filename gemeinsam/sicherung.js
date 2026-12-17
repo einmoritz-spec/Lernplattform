@@ -141,7 +141,7 @@
   async function erstellen({ mitDateien = true, fach = '' } = {}) {
     if (fach && !FAECHER[fach]) fach = '';
     const ls = {};
-    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
     const dbs = [];
     for (const name of (await dbNamen()).filter((n) => !fach || FAECHER[fach].dbs.includes(n))) {
       const d = await dbLesen(name).catch(() => null);
