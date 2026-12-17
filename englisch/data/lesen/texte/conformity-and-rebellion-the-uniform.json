@@ -6,7 +6,7 @@
   {
    "question": "Why does Ellie wear the yellow coat?",
    "options": [
-    "Her navy coat is really at the cleaner's",
+    "Her navy coat is really at the cleaner's this week",
     "She wants to break out of the grey sameness",
     "Her mother told her to",
     "It is part of the new uniform"
@@ -16,10 +16,10 @@
   {
    "question": "How does Ellie feel when Mr Bradshaw confronts her?",
    "options": [
-    "Completely calm",
-    "Nervous, but she stays determined",
-    "Bored",
-    "Angry and aggressive"
+    "Completely calm and relaxed",
+    "Nervous, but determined",
+    "Bored and not interested",
+    "Angry and very aggressive"
    ],
    "correctIndex": 1
   },
@@ -27,29 +27,29 @@
    "question": "What reason for uniforms does Mr Bradshaw give?",
    "options": [
     "To make students look smart for visitors",
-    "To hide differences between rich and poor students",
-    "To make the school famous",
-    "To save money for the school"
+    "To hide differences between rich and poor",
+    "To make the school famous in the town",
+    "To save money for the school's budget"
    ],
    "correctIndex": 1
   },
   {
    "question": "How does Mr Bradshaw react to Ellie?",
    "options": [
-    "He shouts at her",
-    "He sends her home",
+    "He shouts at her in front of everyone",
+    "He sends her home to change her clothes",
     "He explains his view calmly",
-    "He laughs at her"
+    "He laughs at her and her coat"
    ],
    "correctIndex": 2
   },
   {
    "question": "What does the note at the end suggest?",
    "options": [
-    "Ellie is in trouble",
-    "Someone secretly supports her rebellion",
-    "Mr Bradshaw wrote it",
-    "The coat was stolen"
+    "Ellie is in serious trouble with the head",
+    "Someone secretly supports her",
+    "Mr Bradshaw wrote it to warn her",
+    "The yellow coat was stolen"
    ],
    "correctIndex": 1
   }

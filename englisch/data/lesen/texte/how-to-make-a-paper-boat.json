@@ -7,20 +7,20 @@
   {
    "question": "What do you do first?",
    "options": [
-    "Fold the paper in half",
-    "Take a piece of paper and put it on the table",
-    "Fold the top corners",
-    "Press the boat flat"
+    "Fold the paper in half from top to bottom",
+    "Put a piece of paper on the table",
+    "Fold the top corners down to the middle",
+    "Press the boat flat with your hands"
    ],
    "correctIndex": 1
   },
   {
    "question": "What do you do after you fold the top corners down?",
    "options": [
-    "Open the hat",
-    "Fold the paper in half",
+    "Open the hat and look inside it",
+    "Fold the paper in half again",
     "Fold the bottom edge up on both sides",
-    "Pull the sides apart"
+    "Pull the sides apart very slowly"
    ],
    "correctIndex": 2
   },
@@ -37,10 +37,10 @@
   {
    "question": "What is the last step?",
    "options": [
-    "Fold the corners up",
-    "Press the boat flat and pull the top corners",
-    "Open the hat",
-    "Colour the boat"
+    "Fold the corners up on both sides",
+    "Press it flat and pull the top corners",
+    "Open the hat at the bottom",
+    "Colour the boat with felt pens"
    ],
    "correctIndex": 1
   },

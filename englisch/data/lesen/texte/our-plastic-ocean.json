@@ -6,17 +6,17 @@
   {
    "question": "How much plastic enters the ocean, according to the comparison?",
    "options": [
-    "One bottle a day",
+    "About one plastic bottle every day",
     "A rubbish truck full every minute",
-    "One truck a year",
-    "Nobody knows"
+    "About one truck full every year",
+    "Nobody knows, not even scientists"
    ],
    "correctIndex": 1
   },
   {
    "question": "Why is plastic so dangerous for sea animals?",
    "options": [
-    "It is too heavy",
+    "It is too heavy and pulls them down",
     "They eat it and cannot digest it",
     "It is hot",
     "It makes the water warmer"
@@ -26,19 +26,19 @@
   {
    "question": "What is the Great Pacific Garbage Patch?",
    "options": [
-    "A solid island of plastic",
+    "A solid island made of plastic and rubbish",
     "A huge area where plastic pieces collect",
-    "A recycling factory",
-    "A beach in Hawaii"
+    "A recycling factory in the Pacific",
+    "A beach in Hawaii full of rubbish"
    ],
    "correctIndex": 1
   },
   {
    "question": "Who is Boyan Slat?",
    "options": [
-    "A fisherman",
+    "A fisherman from a small village in the Netherlands",
     "A Dutch student who founded The Ocean Cleanup",
-    "A politician",
+    "A politician in the European Parliament",
     "A marine biologist from Hawaii"
    ],
    "correctIndex": 1
@@ -46,10 +46,10 @@
   {
    "question": "What does the scientist's quotation mean?",
    "options": [
-    "We need more mops",
-    "We must stop plastic from getting into the sea first",
-    "Cleaning is useless",
-    "Tap water is dirty"
+    "We need more mops to clean the ocean",
+    "First stop plastic getting into the sea",
+    "Cleaning the ocean is completely useless",
+    "Tap water is dirty and full of plastic"
    ],
    "correctIndex": 1
   }

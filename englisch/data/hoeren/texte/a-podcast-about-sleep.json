@@ -6,22 +6,42 @@
   "questions": [
     {
       "question": "How many hours of sleep do experts recommend for teenagers?",
-      "options": ["Four to six hours", "Six to seven hours", "Eight to ten hours", "Twelve hours"],
+      "options": [
+        "Four to six hours",
+        "Six to seven hours",
+        "Eight to ten hours",
+        "Twelve hours"
+      ],
       "correctIndex": 2
     },
     {
       "question": "What can a lack of sleep affect, according to the podcast?",
-      "options": ["Only eyesight", "Memory, mood and the immune system", "Only school grades", "Nothing important"],
+      "options": [
+        "Only your eyesight and your hearing",
+        "Memory, mood and the immune system",
+        "Only your grades at school",
+        "Nothing important at all"
+      ],
       "correctIndex": 1
     },
     {
       "question": "Why does screen time before bed make it harder to fall asleep?",
-      "options": ["It makes you hungry", "The blue light tricks your brain into thinking it's daytime", "It's too quiet", "It causes headaches"],
+      "options": [
+        "It makes you very hungry late at night",
+        "The blue light makes your brain think it's day",
+        "It's too quiet without the phone",
+        "It causes headaches and sore eyes"
+      ],
       "correctIndex": 1
     },
     {
       "question": "What tip is given about caffeine?",
-      "options": ["Drink more in the evening", "Avoid it in the afternoon and evening", "It doesn't matter when you drink it", "Only drink it before bed"],
+      "options": [
+        "Drink more in the evening",
+        "Avoid it in the afternoon and evening",
+        "It doesn't matter when you drink it",
+        "Only drink it before bed"
+      ],
       "correctIndex": 1
     },
     {
@@ -36,11 +56,51 @@
     }
   ],
   "trueFalse": [
-    {"question": "Experts recommend eight to ten hours of sleep for teenagers.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "Blue light helps you fall asleep.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "You should switch off screens 30 minutes before bed.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "Cola contains caffeine.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "The host of the podcast is a doctor.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+    {
+      "question": "Experts recommend eight to ten hours of sleep for teenagers.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Blue light helps you fall asleep.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "You should switch off screens 30 minutes before bed.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Cola contains caffeine.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "The host of the podcast is a doctor.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 2
+    }
   ],
   "openQuestions": [
     {

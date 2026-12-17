@@ -37,20 +37,20 @@
   {
    "question": "What do studies say about results?",
    "options": [
-    "Results are much better",
+    "Results are much better in all subjects",
     "Results are clearly worse in all subjects",
-    "The findings are mixed, with slightly lower maths results over time",
-    "There are no studies yet"
+    "Mixed, with slightly lower maths results",
+    "There are no studies about it yet"
    ],
    "correctIndex": 2
   },
   {
    "question": "What is the experts' main point?",
    "options": [
-    "A four-day week is always a bad idea",
-    "Germany should introduce it immediately",
-    "It depends on how the time is used and on offers for the free day",
-    "Only rural schools should try it"
+    "A four-day week is always a bad idea for pupils",
+    "Germany should introduce it immediately everywhere",
+    "It depends on how the time is used",
+    "Only rural schools should try it out"
    ],
    "correctIndex": 2
   }

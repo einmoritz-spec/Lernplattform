@@ -26,7 +26,7 @@
   {
    "question": "How did the narrator feel before visiting the neighbours?",
    "options": [
-    "Angry",
+    "Angry with his parents",
     "Bored",
     "A bit nervous",
     "Very tired"
@@ -37,9 +37,9 @@
    "question": "What did the narrator show Amira?",
    "options": [
     "The town hall and the museum",
-    "The way to school, the park and an ice-cream shop",
-    "The sports club",
-    "The train station"
+    "The way to school, the park and a shop",
+    "The sports club and the swimming pool",
+    "The train station in the town centre"
    ],
    "correctIndex": 1
   },

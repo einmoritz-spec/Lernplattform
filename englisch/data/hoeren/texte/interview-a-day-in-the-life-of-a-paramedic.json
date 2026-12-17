@@ -7,10 +7,10 @@
   {
    "question": "What is the main job of a paramedic?",
    "options": [
-    "To work in an office",
-    "To treat patients at the scene of an emergency",
-    "To drive taxis",
-    "To teach first aid"
+    "To work in an office at the hospital",
+    "To treat patients at an emergency",
+    "To drive taxis for sick people",
+    "To teach first aid at schools"
    ],
    "correctIndex": 1
   },
@@ -28,9 +28,9 @@
    "question": "What helps Amara deal with difficult experiences?",
    "options": [
     "Talking about them as a team",
-    "Going on holiday",
-    "Ignoring them",
-    "Changing jobs"
+    "Going on a long holiday after a hard week",
+    "Ignoring them and not thinking about them",
+    "Changing jobs every few years"
    ],
    "correctIndex": 0
   },

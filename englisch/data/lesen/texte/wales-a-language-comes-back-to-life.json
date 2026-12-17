@@ -16,17 +16,17 @@
   {
    "question": "What was the \"Welsh Not\"?",
    "options": [
-    "A Welsh newspaper",
-    "A punishment for children who spoke Welsh at school",
+    "A Welsh newspaper for children",
+    "A punishment for speaking Welsh at school",
     "A Welsh political party",
-    "A sign on the border"
+    "A sign on the border between Wales and England"
    ],
    "correctIndex": 1
   },
   {
    "question": "What started the revival of the Welsh language?",
    "options": [
-    "The decision of the English government alone",
+    "A decision of the English government alone",
     "Protest and political action from the 1960s on",
     "A new law in 1850",
     "Tourism"
@@ -36,9 +36,9 @@
   {
    "question": "Why are Welsh-medium schools so important?",
    "options": [
-    "They teach only Welsh history",
-    "Children learn Welsh even if their families do not speak it",
-    "They are only for adults",
+    "They teach only Welsh history and nothing else",
+    "Children learn Welsh even if parents don't",
+    "They are only for adults who want to learn",
     "They are cheaper than other schools"
    ],
    "correctIndex": 1
@@ -46,9 +46,9 @@
   {
    "question": "What problem do Welsh-speaking villages face?",
    "options": [
-    "There are too many children",
-    "Young people move away and houses become holiday homes",
-    "Nobody visits them",
+    "There are too many children in the village schools",
+    "Young people leave; houses become holiday homes",
+    "Nobody ever visits them",
     "Welsh is forbidden there"
    ],
    "correctIndex": 1

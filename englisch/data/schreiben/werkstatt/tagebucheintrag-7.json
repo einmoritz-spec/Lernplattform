@@ -1,7 +1,7 @@
 {
  "title": "Diary entry – einen Tagebucheintrag schreiben",
  "grade": 7,
- "wordCount": "je 120–150 Wörter",
+ "wordCount": "je 60–150 Wörter",
  "timeLimit": "ca. 20 Minuten",
  "checklist": [
   "Datum und Anrede?",
@@ -14,15 +14,18 @@
  "tasks": [
   {
    "prompt": "Today was your first day at a new school in Brighton, England. Write a diary entry about your day and your feelings.",
-   "sample": "Monday, 5th September<br><br>Dear Diary,<br><br>today was my first day at Brighton Academy, and I'm completely exhausted! The school is huge – I got lost twice on my way to the science lab. Everybody wears the same blue uniform, and I felt really strange in mine.<br><br>In the morning I was so nervous that I couldn't eat breakfast. But my class teacher, Mr Patel, was really friendly. He asked a girl called Grace to show me around, and she was so nice. At lunch she introduced me to her friends. They asked me lots of questions about Germany – and they couldn't believe that we don't wear uniforms!<br><br>I still miss my old friends at home, but maybe it won't be so bad here. Tomorrow I'm going to sit next to Grace in maths. I hope I can understand everything!<br><br>Lena"
+   "sample": "Monday, 5th September<br><br>Dear Diary,<br><br>today was my first day at Brighton Academy, and I'm completely exhausted! The school is huge – I got lost twice on my way to the science lab. Everybody wears the same blue uniform, and I felt really strange in mine.<br><br>In the morning I was so nervous that I couldn't eat breakfast. But my class teacher, Mr Patel, was really friendly. He asked a girl called Grace to show me around, and she was so nice. At lunch she introduced me to her friends. They asked me lots of questions about Germany – and they couldn't believe that we don't wear uniforms!<br><br>I still miss my old friends at home, but maybe it won't be so bad here. Tomorrow I'm going to sit next to Grace in maths. I hope I can understand everything!<br><br>Lena",
+   "words": "120–150 Wörter"
   },
   {
    "prompt": "Imagine you are on an exchange trip in Scotland. Write a diary entry about your first evening with the host family. Describe what you did, what you ate and how you felt.",
-   "sample": "Monday, 12 June<br><br>Dear diary, I'm finally in Scotland! My host family met me at the airport, and Fiona, my exchange partner, gave me a big hug. For dinner, we had fish and chips, and then Fiona's little brother showed me his rabbits.<br><br>I was nervous in the beginning, because I didn't understand everything they said. However, everybody was very patient. Tomorrow we are going to visit Fiona's school. I can't wait!"
+   "sample": "Monday, 12 June<br><br>Dear diary, I'm finally in Scotland! My host family met me at the airport, and Fiona, my exchange partner, gave me a big hug. For dinner, we had fish and chips, and then Fiona's little brother showed me his rabbits.<br><br>I was nervous in the beginning, because I didn't understand everything they said. However, everybody was very patient. Tomorrow we are going to visit Fiona's school. I can't wait!",
+   "words": "60–90 Wörter"
   },
   {
    "prompt": "Write a diary entry about a day you were very proud of yourself. Say what you did and why you were proud.",
-   "sample": "Saturday, 3 May<br><br>Today I finished my first 5 km run! I had been training for six weeks, and this morning I was so nervous that I could hardly eat breakfast. At the start, there were hundreds of people, which was exciting.<br><br>The last kilometre was really hard, but my friend Anna shouted, \"You can do it!\" When I crossed the finish line, I was tired but happy. I'm proud because I didn't give up."
+   "sample": "Saturday, 3 May<br><br>Today I finished my first 5 km run! I had been training for six weeks, and this morning I was so nervous that I could hardly eat breakfast. At the start, there were hundreds of people, which was exciting.<br><br>The last kilometre was really hard, but my friend Anna shouted, \"You can do it!\" When I crossed the finish line, I was tired but happy. I'm proud because I didn't give up.",
+   "words": "60–90 Wörter"
   }
  ]
 }

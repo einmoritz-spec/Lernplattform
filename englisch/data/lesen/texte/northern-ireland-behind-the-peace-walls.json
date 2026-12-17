@@ -6,9 +6,9 @@
   {
    "question": "What are the \"peace lines\" in Belfast?",
    "options": [
-    "Lines on the road for cyclists",
-    "Walls that separate Catholic and Protestant areas",
-    "Bus routes",
+    "Lines on the road for cyclists in Belfast",
+    "Walls between Catholic and Protestant areas",
+    "Bus routes that go through the city centre",
     "Borders between Ireland and Scotland"
    ],
    "correctIndex": 1
@@ -16,29 +16,29 @@
   {
    "question": "Why did many Catholics feel like second-class citizens?",
    "options": [
-    "They were not allowed to go to church",
-    "They were discriminated against in jobs, housing and voting",
-    "They had to pay higher taxes",
-    "They could not speak English"
+    "They were not allowed to go to church on Sundays",
+    "Discrimination in jobs, housing and voting",
+    "They had to pay higher taxes than Protestants",
+    "They could not speak English very well"
    ],
    "correctIndex": 1
   },
   {
    "question": "What happened on \"Bloody Sunday\"?",
    "options": [
-    "A peace agreement was signed",
-    "British soldiers shot thirteen unarmed marchers",
-    "The IRA gave up its weapons",
-    "A wall was built in Belfast"
+    "A peace agreement was signed in Belfast",
+    "Soldiers shot thirteen unarmed marchers",
+    "The IRA gave up all its weapons",
+    "A new wall was built in Belfast"
    ],
    "correctIndex": 1
   },
   {
    "question": "What did the Good Friday Agreement achieve?",
    "options": [
-    "A united Ireland",
-    "The end of all walls",
-    "Power-sharing and the right to feel British, Irish or both",
+    "A united Ireland without any borders or walls",
+    "The end of all walls in Belfast",
+    "Power-sharing; feeling British, Irish or both",
     "Northern Ireland's exit from the UK"
    ],
    "correctIndex": 2
@@ -49,7 +49,7 @@
     "The peace lines have been painted",
     "Divisions in people's minds still exist",
     "Young people never meet",
-    "There are new secret walls"
+    "There are new secret walls in Belfast"
    ],
    "correctIndex": 1
   }

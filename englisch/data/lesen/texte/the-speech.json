@@ -26,7 +26,7 @@
   {
    "question": "What did Mrs Lewis offer him?",
    "options": [
-    "To speak only to her",
+    "To speak only to her after the lesson",
     "A written task instead",
     "More time",
     "A different topic"
@@ -36,20 +36,20 @@
   {
    "question": "How did Daniel prepare?",
    "options": [
-    "He didn't prepare",
-    "He practised every evening and learned breathing exercises",
-    "He wrote the speech on cards only",
-    "He asked a friend to speak for him"
+    "He didn't prepare at all",
+    "He practised every evening",
+    "He wrote the whole speech on small cards",
+    "He asked a friend to give the speech for him"
    ],
    "correctIndex": 1
   },
   {
    "question": "How does Daniel feel at the end?",
    "options": [
-    "Ashamed and angry",
+    "Ashamed and angry with himself",
     "Proud and no longer wanting to hide",
-    "Bored",
-    "Disappointed"
+    "Bored and tired after the speech",
+    "Disappointed with his teacher"
    ],
    "correctIndex": 1
   }

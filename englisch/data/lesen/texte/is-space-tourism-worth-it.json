@@ -6,9 +6,9 @@
   {
    "question": "What is the \"overview effect\"?",
    "options": [
-    "A special camera used in space",
-    "A change in attitude after seeing Earth from space",
-    "The cost of a ticket",
+    "A special camera that is used in space",
+    "A change in attitude after seeing Earth",
+    "The cost of a ticket for a flight to space",
     "A new type of rocket fuel"
    ],
    "correctIndex": 1
@@ -16,40 +16,40 @@
   {
    "question": "According to supporters, what is one benefit of space tourism?",
    "options": [
-    "It is good for the climate",
-    "It has helped make satellite launches cheaper",
-    "It creates millions of jobs",
-    "It is cheap for everyone"
+    "It is good for the climate and the planet",
+    "It has made satellite launches cheaper",
+    "It creates millions of jobs around the world",
+    "It is cheap enough for everyone"
    ],
    "correctIndex": 1
   },
   {
    "question": "What environmental problem is mentioned?",
    "options": [
-    "Noise pollution",
+    "Noise pollution near the launch sites",
     "Soot released high in the atmosphere",
-    "Plastic waste in the sea",
-    "Water shortages"
+    "Plastic waste in the sea from rockets",
+    "Water shortages in desert regions"
    ],
    "correctIndex": 1
   },
   {
    "question": "Which argument about fairness do critics use?",
    "options": [
-    "Tickets are too cheap",
-    "Rich people spend fortunes while problems on Earth remain",
-    "Only scientists should fly",
-    "Astronauts earn too much"
+    "Tickets are far too cheap for rich people",
+    "The rich spend fortunes while Earth suffers",
+    "Only scientists should be allowed to fly",
+    "Astronauts earn too much money"
    ],
    "correctIndex": 1
   },
   {
    "question": "What is the author's conclusion?",
    "options": [
-    "Space tourism must be banned",
-    "There is no problem at all",
-    "The important question is under which conditions it should happen",
-    "Everybody should fly into space"
+    "Space tourism must be banned immediately",
+    "There is no problem with it at all",
+    "It depends on the conditions",
+    "Everybody should be able to fly into space"
    ],
    "correctIndex": 2
   }

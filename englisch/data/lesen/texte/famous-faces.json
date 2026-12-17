@@ -17,9 +17,9 @@
    "question": "What was Britain like during Queen Victoria's time?",
    "options": [
     "It was the most powerful country in the world",
-    "It was a very poor country",
-    "It had no railways yet",
-    "It lost all its colonies"
+    "It was a very poor country with no industry",
+    "It had no railways or factories yet",
+    "It lost all of its colonies"
    ],
    "correctIndex": 0
   },
@@ -36,9 +36,9 @@
   {
    "question": "What happened after Rosa Parks was arrested?",
    "options": [
-    "She left Alabama",
-    "Black people stopped using the buses for over a year",
-    "She became President",
+    "She left Alabama and moved to the North",
+    "Black people boycotted the buses for a year",
+    "She became President of the United States",
     "The buses were closed for ever"
    ],
    "correctIndex": 1
@@ -46,9 +46,9 @@
   {
    "question": "Why is Alan Turing important for computers?",
    "options": [
-    "He built the first smartphone",
-    "He broke American codes",
-    "He is seen as the father of modern computer science",
+    "He built the very first smartphone in 1950",
+    "He broke American codes during the war",
+    "He is seen as the father of computer science",
     "He invented the fifty-pound note"
    ],
    "correctIndex": 2

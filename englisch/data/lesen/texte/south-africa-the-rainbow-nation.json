@@ -6,9 +6,9 @@
   {
    "question": "What did Desmond Tutu express with the term \"Rainbow Nation\"?",
    "options": [
-    "That South Africa has a lot of rain",
-    "The hope for a country for people of all colours and cultures",
-    "That apartheid was a success",
+    "That South Africa has a lot of rain and rainbows",
+    "Hope for a country for all colours and cultures",
+    "That apartheid had been a great success",
     "The beauty of South African landscapes"
    ],
    "correctIndex": 1
@@ -16,10 +16,10 @@
   {
    "question": "Which role does English play in South Africa?",
    "options": [
-    "It is the only official language",
+    "It is the only official language of the country",
     "Nobody speaks it any more",
-    "It is spoken only by white people",
-    "It is the language of business, politics and the media"
+    "It is spoken only by white South Africans",
+    "It is the language of business and politics"
    ],
    "correctIndex": 3
   },
@@ -27,9 +27,9 @@
    "question": "What was apartheid?",
    "options": [
     "A system of strict racial separation",
-    "A political party",
-    "A peace treaty",
-    "A South African language"
+    "A political party that fought for equal rights",
+    "A peace treaty between two countries",
+    "A South African language spoken in the cities"
    ],
    "correctIndex": 0
   },
@@ -46,10 +46,10 @@
   {
    "question": "Which problem still exists in South Africa today?",
    "options": [
-    "There are no free elections",
-    "Great inequality and high youth unemployment",
-    "English is forbidden",
-    "There is no constitution"
+    "There are no free elections in the country",
+    "Great inequality and youth unemployment",
+    "English is forbidden in schools",
+    "There is no constitution at all"
    ],
    "correctIndex": 1
   }

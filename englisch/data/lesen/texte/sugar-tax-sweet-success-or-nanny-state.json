@@ -16,37 +16,37 @@
   {
    "question": "What was the main idea behind the tax?",
    "options": [
-    "To earn as much money as possible",
-    "To make companies reduce sugar in their drinks",
-    "To ban soft drinks",
-    "To make drinks more popular"
+    "To earn as much money as possible for the state",
+    "To make companies put less sugar in drinks",
+    "To ban all soft drinks in the UK",
+    "To make sugary drinks more popular"
    ],
    "correctIndex": 1
   },
   {
    "question": "What happened after the tax was introduced?",
    "options": [
-    "People stopped buying drinks",
-    "The sugar sold in soft drinks fell by more than a third",
-    "Prices doubled",
-    "Nothing changed"
+    "People stopped buying soft drinks completely after that",
+    "Sugar sold in soft drinks fell by over a third",
+    "The prices of all drinks doubled",
+    "Nothing changed at all"
    ],
    "correctIndex": 1
   },
   {
    "question": "What does \"nanny state\" mean in the text?",
    "options": [
-    "A government that pays for childcare",
-    "A government that tells adults what to eat and drink",
-    "A state with many nurses",
-    "A rich country"
+    "A government that pays for all childcare",
+    "A government telling adults what to eat",
+    "A state that employs a lot of nurses",
+    "A very rich country with low taxes"
    ],
    "correctIndex": 1
   },
   {
    "question": "Which argument against the tax is mentioned?",
    "options": [
-    "It helps poor families",
+    "It helps poor families with young children",
     "It hits poorer families hardest",
     "It is too low",
     "It only affects adults"

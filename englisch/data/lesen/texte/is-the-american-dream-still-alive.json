@@ -17,9 +17,9 @@
    "question": "Why are many Americans less sure about the dream today?",
    "options": [
     "Wages have risen faster than costs",
-    "Wages have stagnated while costs have exploded",
+    "Wages stagnated while costs exploded",
     "There are no immigrants any more",
-    "Education is free"
+    "University education is free for everyone"
    ],
    "correctIndex": 1
   },
@@ -27,9 +27,9 @@
    "question": "What does Raj Chetty's research suggest?",
    "options": [
     "Most young Americans earn more than their parents",
-    "Fewer Americans earn more than their parents than in the past",
-    "Everyone born in 1940 was rich",
-    "Student debt has disappeared"
+    "Fewer people earn more than their parents now",
+    "Everyone born in 1940 became rich",
+    "Student debt has completely disappeared"
    ],
    "correctIndex": 1
   },
@@ -38,7 +38,7 @@
    "options": [
     "The weather",
     "The quality of local schools",
-    "Their favourite sport",
+    "Their favourite sport and their hobbies",
     "The size of their house"
    ],
    "correctIndex": 1
@@ -46,9 +46,9 @@
   {
    "question": "How has the American Dream changed according to the text?",
    "options": [
-    "It is now only about becoming rich",
-    "It has completely disappeared",
-    "For many it means security and a better life for their children",
+    "It is now only about becoming very rich",
+    "It has completely disappeared for everyone",
+    "For many it means security for their children",
     "It is only for people born in the USA"
    ],
    "correctIndex": 2

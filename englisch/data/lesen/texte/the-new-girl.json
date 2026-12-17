@@ -26,10 +26,10 @@
   {
    "question": "How does Ellie feel when she is paired with Zara?",
    "options": [
-    "Angry",
+    "Angry and annoyed",
     "Embarrassed at first",
-    "Bored",
-    "Excited"
+    "Bored and tired",
+    "Excited and happy"
    ],
    "correctIndex": 1
   },
@@ -38,7 +38,7 @@
    "options": [
     "She hates science",
     "Her dad is a geologist and she plays the drums",
-    "She wants to go back to Glasgow tomorrow",
+    "She wants to go back to Glasgow tomorrow morning",
     "She has many friends"
    ],
    "correctIndex": 1
@@ -46,9 +46,9 @@
   {
    "question": "What does the ending suggest?",
    "options": [
-    "Ellie loses all her friends",
-    "Ellie's courage encourages others to include Zara",
-    "Zara leaves the school",
+    "Ellie loses all her friends because of Zara",
+    "Ellie's courage makes others include Zara",
+    "Zara leaves the school after a week",
     "Hannah becomes Zara's best friend"
    ],
    "correctIndex": 1

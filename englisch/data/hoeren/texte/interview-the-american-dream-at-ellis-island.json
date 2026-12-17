@@ -17,10 +17,10 @@
   {
    "question": "Why did doctors watch immigrants climb the stairs?",
    "options": [
-    "To see who was strong enough to work",
-    "To find out who was out of breath and might be ill",
-    "To count them",
-    "To take photographs"
+    "To see who was strong enough to work hard",
+    "To see who was out of breath and maybe ill",
+    "To count how many people had arrived",
+    "To take photographs for the newspapers"
    ],
    "correctIndex": 1
   },
@@ -30,24 +30,24 @@
     "Because it rained a lot",
     "Because some families were sent back",
     "Because the food was bad",
-    "Because nobody spoke English"
+    "Because nobody there spoke any English"
    ],
    "correctIndex": 1
   },
   {
    "question": "What does Dr Lopez say about the first generation of immigrants?",
    "options": [
-    "They all became rich quickly",
-    "Most worked very hard for little money and faced prejudice",
-    "They did not want to work",
-    "They returned home after a year"
+    "They all became rich very quickly",
+    "Most worked hard for little money",
+    "They did not want to work in factories",
+    "They returned home after a year or two"
    ],
    "correctIndex": 1
   },
   {
    "question": "What is Dr Lopez's point about today's debate on immigration?",
    "options": [
-    "It has nothing to do with history",
+    "It has nothing at all to do with American history",
     "The questions are similar to those of the past",
     "Nobody in America is interested in it",
     "All Americans agree"

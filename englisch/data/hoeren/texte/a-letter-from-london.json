@@ -10,17 +10,17 @@
     "Today",
     "Yesterday",
     "Two days ago",
-    "Last month"
+    "Last month, before the holidays"
    ],
    "correctIndex": 2
   },
   {
    "question": "What is the London Eye?",
    "options": [
-    "A castle",
+    "An old castle next to the river",
     "A big wheel with cabins",
-    "A museum",
-    "A bridge"
+    "A museum about London's history",
+    "A bridge over the Thames"
    ],
    "correctIndex": 1
   },
@@ -37,20 +37,20 @@
   {
    "question": "What are they going to do tomorrow?",
    "options": [
-    "Fly home",
+    "Fly home in the morning",
     "Visit the Tower of London",
-    "Go shopping",
-    "Go to school"
+    "Go shopping on Oxford Street",
+    "Go to a school in London"
    ],
    "correctIndex": 1
   },
   {
    "question": "What can you infer about the writer's overall feelings about the trip so far?",
    "options": [
-    "They are having a great time and are excited",
-    "They are disappointed with London",
-    "They want to go home early",
-    "They find the city boring"
+    "They are having a great time",
+    "They are disappointed with London so far",
+    "They want to go home earlier than planned",
+    "They find the city boring and too busy"
    ],
    "correctIndex": 0
   }

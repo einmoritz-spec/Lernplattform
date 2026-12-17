@@ -6,7 +6,12 @@
   "questions": [
     {
       "question": "According to the moderator, in which elections can sixteen-year-olds NOT vote in Germany?",
-      "options": ["Local elections", "European elections", "Federal elections", "All elections"],
+      "options": [
+        "Local elections",
+        "European elections",
+        "Federal elections",
+        "All elections"
+      ],
       "correctIndex": 2
     },
     {
@@ -15,43 +20,96 @@
         "Young people pay no taxes",
         "Today's decisions affect young people the longest",
         "Sixteen-year-olds are not interested in politics",
-        "Voting should be compulsory"
+        "Voting should be compulsory for everyone over sixteen"
       ],
       "correctIndex": 1
     },
     {
       "question": "What is Daniel's main argument?",
       "options": [
-        "Young people don't understand politics",
-        "The voting age should match the age of other adult rights",
-        "Elections are too expensive",
-        "Only parents should vote"
+        "Young people don't understand politics well enough",
+        "Voting should start when other adult rights start",
+        "Elections are too expensive for the state",
+        "Only parents should vote for their children"
       ],
       "correctIndex": 1
     },
     {
       "question": "How does Sophie respond to Daniel's worry about social media?",
       "options": [
-        "She agrees completely",
-        "She says adults are influenced too, so we need better education",
-        "She changes the topic",
-        "She says social media should be banned"
+        "She agrees with him completely",
+        "She says adults are influenced too",
+        "She changes the topic to climate change",
+        "She says social media should be banned for teens"
       ],
       "correctIndex": 1
     },
     {
       "question": "What do Sophie and Daniel agree on at the end?",
-      "options": ["The voting age should be sixteen", "The voting age should be eighteen", "Schools should do more political education", "Debates are a waste of time"],
+      "options": [
+        "The voting age should be sixteen",
+        "The voting age should stay at eighteen for ever",
+        "Schools should do more political education",
+        "Debates are a waste of time"
+      ],
       "correctIndex": 2
     }
   ],
   "trueFalse": [
-    {"question": "Sophie is against votes at sixteen.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "Daniel thinks sixteen-year-olds are not interested in politics.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "Sophie mentions studies about people who vote early.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "Daniel says sixteen-year-olds can sign most contracts.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "The audience votes by raising their hands.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "Sophie and Daniel are in the same class.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+    {
+      "question": "Sophie is against votes at sixteen.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Daniel thinks sixteen-year-olds are not interested in politics.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Sophie mentions studies about people who vote early.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Daniel says sixteen-year-olds can sign most contracts.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "The audience votes by raising their hands.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Sophie and Daniel are in the same class.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 2
+    }
   ],
   "openQuestions": [
     {

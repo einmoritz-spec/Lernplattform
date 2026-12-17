@@ -8,7 +8,7 @@
    "options": [
     "Her friend gave her one",
     "Mia Brooks said it was great",
-    "She saw it in a shop window",
+    "She saw it in a shop window in town",
     "It was cheap"
    ],
    "correctIndex": 1
@@ -26,10 +26,10 @@
   {
    "question": "What is hidden advertising?",
    "options": [
-    "Adverts that are shown at night",
-    "Posts that look normal but are really adverts",
-    "Adverts without any pictures",
-    "Adverts that nobody sees"
+    "Adverts that are only shown late at night",
+    "Posts that look normal but are adverts",
+    "Adverts without any pictures or videos",
+    "Adverts that nobody ever sees"
    ],
    "correctIndex": 1
   },
@@ -38,7 +38,7 @@
    "options": [
     "A company shows its product in a film or video",
     "A shop puts products on a high shelf",
-    "A company sells products online only",
+    "A company sells its products online only, not in shops",
     "An influencer reviews a product honestly"
    ],
    "correctIndex": 0
@@ -46,7 +46,7 @@
   {
    "question": "Where should a label like #ad be?",
    "options": [
-    "At the end of twenty hashtags",
+    "At the end of a list of twenty hashtags",
     "In a different video",
     "Where everybody can see it easily",
     "Only in the comments"
@@ -56,7 +56,7 @@
   {
    "question": "What did Zoe do in the end?",
    "options": [
-    "She bought the bottle at once",
+    "She bought the bottle at once online",
     "She compared the bottle with others",
     "She stopped watching videos",
     "She wrote to AquaGo"

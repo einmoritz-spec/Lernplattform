@@ -7,7 +7,7 @@
    "question": "What was \"segregation\"?",
    "options": [
     "A peaceful form of protest",
-    "A law that protected the right to vote",
+    "A law that protected the right to vote for all citizens",
     "A system that kept black and white people apart",
     "A famous speech"
    ],
@@ -17,9 +17,9 @@
    "question": "How did the civil rights movement protest?",
    "options": [
     "Peacefully, with marches and boycotts",
-    "With weapons",
-    "Only by writing letters",
-    "By leaving the USA"
+    "With weapons and violent attacks",
+    "Only by writing letters to the president",
+    "By leaving the USA and going to Canada"
    ],
    "correctIndex": 0
   },
@@ -36,20 +36,20 @@
   {
    "question": "What did the Voting Rights Act of 1965 do?",
    "options": [
-    "It ended the Civil War",
+    "It ended the American Civil War",
     "It protected black Americans' right to vote",
-    "It made Obama president",
-    "It closed all segregated schools"
+    "It made Barack Obama president",
+    "It closed all segregated schools in the South"
    ],
    "correctIndex": 1
   },
   {
    "question": "Why do many people say the fight for civil rights is not over?",
    "options": [
-    "Because segregation is still legal",
-    "Because King's dream was forgotten",
+    "Because segregation is still legal in some states",
+    "Because King's dream has been forgotten",
     "Because black Americans still face inequality",
-    "Because nobody votes any more"
+    "Because nobody votes in elections any more"
    ],
    "correctIndex": 2
   }

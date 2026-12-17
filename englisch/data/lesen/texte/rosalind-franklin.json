@@ -27,27 +27,27 @@
   {
    "question": "Why did Franklin not receive the Nobel Prize in 1962?",
    "options": [
-    "She refused it",
-    "Her work was wrong",
-    "She had died and the prize is not given after death",
-    "She was not a scientist"
+    "She refused to accept it",
+    "Her work on DNA turned out to be wrong",
+    "She had died; it isn't given after death",
+    "She was not a real scientist"
    ],
    "correctIndex": 2
   },
   {
    "question": "How did Watson and Crick use Franklin's work?",
    "options": [
-    "They asked her for help",
-    "They used her data, including Photo 51, without her knowledge",
+    "They asked her for help with their model",
+    "They used her data without her knowledge",
     "They worked with her at King's College",
-    "They copied her book"
+    "They copied a book that she had written"
    ],
    "correctIndex": 1
   },
   {
    "question": "What does the text say about women in science in the 20th century?",
    "options": [
-    "They had the same chances as men",
+    "They had exactly the same chances as men",
     "They often had less money and recognition",
     "They were not interested",
     "They won most prizes"
@@ -57,7 +57,7 @@
   {
    "question": "What did Franklin work on after King's College?",
    "options": [
-    "Chemistry in Paris",
+    "Chemistry at a university in Paris",
     "The structure of viruses",
     "Photography",
     "Medicine"

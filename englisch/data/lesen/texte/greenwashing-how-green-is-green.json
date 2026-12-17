@@ -6,7 +6,7 @@
   {
    "question": "Why do companies use leaves and brown colours on their packaging?",
    "options": [
-    "Because these colours are cheaper",
+    "Because these colours are cheaper to print on boxes",
     "Because the law requires it",
     "Because being green helps to sell products",
     "Because the products contain plants"
@@ -16,8 +16,8 @@
   {
    "question": "What did the European Commission find out in 2020?",
    "options": [
-    "More than half of the green claims were vague, misleading or uncheckable",
-    "Most green claims were true",
+    "Over half of green claims were vague or misleading",
+    "Most green claims were true and easy to check",
     "Only fashion companies use greenwashing",
     "Consumers do not care about the environment"
    ],
@@ -26,20 +26,20 @@
   {
    "question": "What is the problem with highlighting \"one small green detail\"?",
    "options": [
-    "It is illegal everywhere",
-    "It makes products more expensive",
-    "It is always a lie",
-    "It hides much bigger environmental problems"
+    "It is illegal in every country in Europe",
+    "It makes the products much more expensive",
+    "It is always a lie told by the company",
+    "It hides much bigger problems"
    ],
    "correctIndex": 3
   },
   {
    "question": "Why do critics doubt \"carbon neutral\" claims based on planting trees?",
    "options": [
-    "Because trees do not absorb CO₂",
-    "Because projects are badly controlled and trees need decades to absorb CO₂",
+    "Because trees do not absorb any CO₂ at all",
+    "Poor control, and trees need decades",
     "Because no trees are planted at all",
-    "Because planting trees is too expensive"
+    "Because planting trees is far too expensive"
    ],
    "correctIndex": 1
   },
@@ -47,9 +47,9 @@
    "question": "What is the \"simplest rule of sustainability\" according to the text?",
    "options": [
     "Always buy products with a green label",
-    "Only buy second-hand clothes",
-    "The greenest product is often the one you don't buy",
-    "Pay more for eco products"
+    "Only buy second-hand clothes and shoes",
+    "The greenest product is the one you don't buy",
+    "Pay more for eco products in special shops"
    ],
    "correctIndex": 2
   }

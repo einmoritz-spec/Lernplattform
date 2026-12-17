@@ -6,9 +6,9 @@
   {
    "question": "Why did few people expect Elizabeth to be successful at first?",
    "options": [
-    "She was too old",
-    "She was young, unmarried and England was weak and divided",
-    "She was a Catholic",
+    "She was too old to rule a country",
+    "She was young and unmarried in a weak country",
+    "She was a Catholic in a Protestant country",
     "She had no claim to the throne at all"
    ],
    "correctIndex": 1
@@ -16,7 +16,7 @@
   {
    "question": "What was Elizabeth's attitude to religion at the beginning of her reign?",
    "options": [
-    "She forced everyone to become Protestant in their hearts",
+    "She forced everyone to become Protestant in their hearts and minds",
     "She chose a middle way and did not ask about private beliefs",
     "She made England Catholic again",
     "She did not care about the Church"
@@ -26,10 +26,10 @@
   {
    "question": "What helped England to defeat the Armada?",
    "options": [
-    "A larger fleet",
-    "Help from France",
+    "A larger fleet with more soldiers",
+    "Help from France and the French navy",
     "Faster ships and bad weather",
-    "A peace treaty"
+    "A peace treaty with Spain"
    ],
    "correctIndex": 2
   },
@@ -46,10 +46,10 @@
   {
    "question": "What does Elizabeth's quotation at the end show?",
    "options": [
-    "She felt weak and wanted to give up",
-    "She presented herself as strong despite the expectations placed on women",
+    "She felt weak and wanted to give up the throne soon",
+    "She presented herself as strong despite expectations",
     "She wanted a king to rule beside her",
-    "She did not trust her soldiers"
+    "She did not trust her own soldiers"
    ],
    "correctIndex": 1
   }

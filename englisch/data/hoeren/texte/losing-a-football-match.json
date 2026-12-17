@@ -30,7 +30,7 @@
     "It means you should quit",
     "It's part of learning to play better",
     "It's always the referee's fault",
-    "It doesn't matter at all"
+    "It doesn't matter at all if you lose"
    ],
    "correctIndex": 1
   },
@@ -40,7 +40,7 @@
     "Stopped playing football",
     "Watched a video of the match together",
     "Changed coach",
-    "Played another match immediately"
+    "Played another match immediately after that"
    ],
    "correctIndex": 1
   },

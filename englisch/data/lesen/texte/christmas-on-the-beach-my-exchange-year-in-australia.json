@@ -26,20 +26,20 @@
   {
    "question": "What was different about school?",
    "options": [
-    "There were no uniforms",
-    "Subjects were more practical and teachers used first names",
-    "Lessons started at 7 am",
-    "Students ate inside"
+    "There were no school uniforms at all at her school",
+    "More practical subjects; teachers' first names",
+    "Lessons started at 7 am every day",
+    "Students had to eat their lunch inside"
    ],
    "correctIndex": 1
   },
   {
    "question": "What helped her to feel less homesick?",
    "options": [
-    "Going home for a visit",
-    "Joining the surf club and getting used to life there",
-    "Calling her friends every day",
-    "Changing host families"
+    "Going home for a short visit at Easter",
+    "Joining the surf club and settling in",
+    "Calling her friends in Germany every day",
+    "Changing to a different host family"
    ],
    "correctIndex": 1
   },
@@ -48,7 +48,7 @@
    "options": [
     "Don't go abroad",
     "Go for it, even if it is hard",
-    "Only go for two weeks",
+    "Only go for two weeks in the summer",
     "Go to Europe instead"
    ],
    "correctIndex": 1

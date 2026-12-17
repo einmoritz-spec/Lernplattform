@@ -10,7 +10,7 @@
     "Pizza",
     "A pasta dish",
     "Soup",
-    "A cake"
+    "A chocolate cake"
    ],
    "correctIndex": 1
   },
@@ -20,27 +20,27 @@
     "Grandpa",
     "Grandpa's mother",
     "The narrator",
-    "A famous chef"
+    "A famous chef from Italy"
    ],
    "correctIndex": 1
   },
   {
    "question": "What did grandpa talk about while cooking?",
    "options": [
-    "The news",
+    "The news from the newspaper",
     "Funny stories from his youth",
-    "School",
-    "Sports"
+    "His old school and his teachers",
+    "Football and other sports"
    ],
    "correctIndex": 1
   },
   {
    "question": "What does grandpa say cooking helps us do?",
    "options": [
-    "Save money",
+    "Save money on food",
     "Remember people we love",
-    "Stay healthy",
-    "Learn maths"
+    "Stay healthy and fit",
+    "Learn maths in a fun way"
    ],
    "correctIndex": 1
   },
@@ -48,9 +48,9 @@
    "question": "What does grandpa most likely mean when he says cooking helps us 'remember people we love'?",
    "options": [
     "Cooking is only about following instructions exactly",
-    "Family recipes can connect generations and keep memories alive",
+    "Family recipes keep memories alive",
     "He doesn't actually enjoy cooking very much",
-    "Cooking is simply faster than other hobbies"
+    "Cooking is simply faster than most other hobbies"
    ],
    "correctIndex": 1
   }

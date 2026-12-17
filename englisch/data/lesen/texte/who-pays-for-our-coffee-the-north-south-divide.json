@@ -6,50 +6,50 @@
   {
    "question": "Why is coffee used as an example in the text?",
    "options": [
-    "Because it is cheap everywhere",
-    "Because the farmer receives only a tiny part of the price",
+    "Because it is cheap everywhere in the world",
+    "The farmer gets only a tiny part of the price",
     "Because it is only grown in Europe",
-    "Because nobody drinks it"
+    "Because nobody drinks it any more"
    ],
    "correctIndex": 1
   },
   {
    "question": "Why are the terms \"Global North\" and \"Global South\" not purely geographical?",
    "options": [
-    "They describe the weather",
-    "Some rich countries lie in the south and some poorer ones in the north",
-    "They were invented by tourists",
-    "They only describe Europe"
+    "They describe the weather in different regions",
+    "Some rich countries lie in the south",
+    "They were invented by tourists in the 1990s",
+    "They only describe the countries of Europe"
    ],
    "correctIndex": 1
   },
   {
    "question": "What \"trap\" are many countries of the South caught in?",
    "options": [
-    "They export cheap raw materials while others make the profits",
-    "They produce too many cars",
-    "They have no farmers",
-    "They import too much coffee"
+    "They export cheap raw materials; others profit",
+    "They produce too many cars for the world market",
+    "They have no farmers left in the countryside",
+    "They import too much coffee from the North"
    ],
    "correctIndex": 0
   },
   {
    "question": "Why is the picture \"not as simple as rich North, poor South\"?",
    "options": [
-    "Poverty has increased everywhere",
-    "Many people in Asia have escaped extreme poverty and some countries have become rich",
+    "Poverty has increased in every part of the world",
+    "Many in Asia escaped extreme poverty",
     "All countries are equally rich now",
-    "The North has become poor"
+    "The North has become very poor"
    ],
    "correctIndex": 1
   },
   {
    "question": "What criticism of fair trade is mentioned?",
    "options": [
-    "It pays farmers too much",
+    "It pays farmers much too much money",
     "It reaches only a small share of farmers",
-    "It is illegal",
-    "It only sells tea"
+    "It is illegal in most countries",
+    "It only sells tea and chocolate"
    ],
    "correctIndex": 1
   }

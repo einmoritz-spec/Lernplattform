@@ -26,30 +26,30 @@
   {
    "question": "What happened in 2008?",
    "options": [
-    "Uluru got its English name",
+    "Uluru got its English name, Ayers Rock, in that year",
     "The government apologised to Indigenous families",
-    "The first bushfires happened",
-    "The Opera House was built"
+    "The first big bushfires happened",
+    "The Sydney Opera House was built"
    ],
    "correctIndex": 1
   },
   {
    "question": "Which statement about wildlife is correct?",
    "options": [
-    "Most animals were brought from Europe",
-    "About 80 % of the mammals and plants are only found in Australia",
-    "Kangaroos are endangered",
-    "There are no dangerous animals"
+    "Most animals were brought there from Europe",
+    "About 80 % of mammals and plants live only there",
+    "Kangaroos are an endangered species",
+    "There are no dangerous animals in Australia"
    ],
    "correctIndex": 1
   },
   {
    "question": "What is the main purpose of the text?",
    "options": [
-    "To advertise holidays in Australia",
-    "To show that Australia is more than its famous symbols",
-    "To criticise British history only",
-    "To explain how kangaroos live"
+    "To advertise holidays in Australia to tourists",
+    "To show Australia is more than its symbols",
+    "To criticise British history and nothing else",
+    "To explain how kangaroos live and what they eat"
    ],
    "correctIndex": 1
   }

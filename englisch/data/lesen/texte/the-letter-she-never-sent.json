@@ -18,7 +18,7 @@
    "options": [
     "She didn't love Thomas",
     "Her family needed her at home",
-    "She was afraid of flying",
+    "She was afraid of the long journey by ship",
     "George forbade it"
    ],
    "correctIndex": 1
@@ -26,9 +26,9 @@
   {
    "question": "What does the grandmother mean by \"Sometimes love is not about what you want\"?",
    "options": [
-    "Love is always selfish",
-    "Duty and other people's needs can be more important than your own wishes",
-    "She never loved anyone",
+    "Love is always selfish in the end",
+    "Duty can matter more than your wishes",
+    "She never really loved anyone in her life",
     "Money is more important than love"
    ],
    "correctIndex": 1
@@ -36,20 +36,20 @@
   {
    "question": "What does Nora find out about Thomas Hale?",
    "options": [
-    "He married her grandmother's sister",
-    "He never married and spent every summer in a small English town",
-    "He is still alive",
-    "He moved back to England"
+    "He married her grandmother's younger sister",
+    "He never married; summers in a small town",
+    "He is still alive and lives in Ireland",
+    "He moved back to England after the war"
    ],
    "correctIndex": 1
   },
   {
    "question": "Why does Nora put the letter back at the end?",
    "options": [
-    "She wants to send it",
-    "She decides to keep her grandmother's secret",
+    "She wants to send it to Thomas Hale",
+    "She keeps her grandmother's secret",
     "She is angry with her grandmother",
-    "She wants to throw the book away"
+    "She wants to throw the old book away"
    ],
    "correctIndex": 1
   }

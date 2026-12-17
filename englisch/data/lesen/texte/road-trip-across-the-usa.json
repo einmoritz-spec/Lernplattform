@@ -6,10 +6,10 @@
   {
    "question": "What did Emily do while they were driving into New York?",
    "options": [
-    "She was sleeping.",
+    "She was sleeping in the back of the car.",
     "She was staring out of the window.",
-    "She was reading a book.",
-    "She was taking photos."
+    "She was reading a book about New York.",
+    "She was taking photos of the skyscrapers."
    ],
    "correctIndex": 1
   },
@@ -36,17 +36,17 @@
   {
    "question": "What did the ranger say about the Grand Canyon?",
    "options": [
-    "The Colorado River carved it over millions of years.",
-    "It was built by people.",
-    "It is only a hundred years old.",
-    "It is in Nevada."
+    "The river carved it over millions of years.",
+    "It was built by people a long time ago.",
+    "It is only about a hundred years old.",
+    "It is in Nevada, next to Las Vegas."
    ],
    "correctIndex": 0
   },
   {
    "question": "Why couldn't the family see the Golden Gate Bridge at first?",
    "options": [
-    "It was closed.",
+    "It was closed for repairs.",
     "It was night.",
     "It was hidden in fog.",
     "It was raining."

@@ -48,8 +48,8 @@
    "question": "What can you conclude about Ben's character from this story?",
    "options": [
     "He is careless and never learns from his mistakes",
-    "He was momentarily forgetful but responsible enough to learn from it",
-    "He never returns library books on time",
+    "He was forgetful but learned from it",
+    "He never returns his library books on time",
     "He doesn't care about his belongings at all"
    ],
    "correctIndex": 1

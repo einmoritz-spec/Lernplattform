@@ -7,10 +7,10 @@
   {
    "question": "When do the friends sing the song?",
    "options": [
-    "At Christmas",
+    "At Christmas with their families",
     "In the last week before the holidays",
-    "On the first day of school",
-    "At a birthday party"
+    "On the first day of the new school year",
+    "At a birthday party in the park"
    ],
    "correctIndex": 1
   },
@@ -19,7 +19,7 @@
    "options": [
     "The sun",
     "The books and tests",
-    "The friends",
+    "The friends from school",
     "The sea"
    ],
    "correctIndex": 1

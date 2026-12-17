@@ -1,7 +1,7 @@
 {
  "title": "Formal Letter – Anfrage schreiben",
  "grade": 9,
- "wordCount": "je 120–150 Wörter",
+ "wordCount": "je 70–150 Wörter",
  "timeLimit": "ca. 25 Minuten",
  "checklist": [
   "Passende Anrede und passender Gruß (Dear Sir or Madam → Yours faithfully)?",
@@ -14,15 +14,18 @@
  "tasks": [
   {
    "prompt": "You would like to attend a two-week English course in Brighton next summer. Write an email to the language school \"Sea View English\" asking about the course dates, the price, accommodation with a host family and leisure activities.",
-   "sample": "Dear Sir or Madam,<br><br>I am writing to enquire about your two-week summer courses for teenagers, which I saw advertised on your website.<br><br>I am 15 years old and have been learning English for six years. Could you please tell me on which dates the courses take place in July and August? I would also like to know how much a two-week course costs and whether the price includes course materials.<br><br>Furthermore, I would be grateful if you could give me some information about accommodation with a host family. Is it possible to stay with a family that has children of my age?<br><br>Finally, I would like to know which leisure activities you offer in the afternoons and at weekends.<br><br>Thank you in advance for your help. I look forward to hearing from you.<br><br>Yours faithfully,<br>Jonas Becker"
+   "sample": "Dear Sir or Madam,<br><br>I am writing to enquire about your two-week summer courses for teenagers, which I saw advertised on your website.<br><br>I am 15 years old and have been learning English for six years. Could you please tell me on which dates the courses take place in July and August? I would also like to know how much a two-week course costs and whether the price includes course materials.<br><br>Furthermore, I would be grateful if you could give me some information about accommodation with a host family. Is it possible to stay with a family that has children of my age?<br><br>Finally, I would like to know which leisure activities you offer in the afternoons and at weekends.<br><br>Thank you in advance for your help. I look forward to hearing from you.<br><br>Yours faithfully,<br>Jonas Becker",
+   "words": "120–150 Wörter"
   },
   {
    "prompt": "You are planning a class trip to Edinburgh. Write an email to a youth hostel asking about beds for 25 pupils and three teachers, meals, prices and a possible group discount.",
-   "sample": "Subject: Enquiry about group accommodation<br><br>Dear Sir or Madam,<br><br>I am a teacher at a grammar school in Germany, and I am planning a class trip to Edinburgh from 15 to 19 May. We would be 25 pupils and three teachers. Could you please tell me whether you have enough beds for this period? I would also like to know the price per person, whether breakfast and dinner are included, and whether you offer a group discount.<br><br>I would be grateful for a reply by the end of the month.<br><br>Yours faithfully,<br>Mr Hartmann"
+   "sample": "Subject: Enquiry about group accommodation<br><br>Dear Sir or Madam,<br><br>I am a teacher at a grammar school in Germany, and I am planning a class trip to Edinburgh from 15 to 19 May. We would be 25 pupils and three teachers. Could you please tell me whether you have enough beds for this period? I would also like to know the price per person, whether breakfast and dinner are included, and whether you offer a group discount.<br><br>I would be grateful for a reply by the end of the month.<br><br>Yours faithfully,<br>Mr Hartmann",
+   "words": "70–110 Wörter"
   },
   {
    "prompt": "You have found an advert for an English-language theatre workshop for teenagers in Dublin. Write an email asking for more information about dates, costs, requirements and whether accommodation is available.",
-   "sample": "Dear Sir or Madam,<br><br>I have seen your advert for the summer theatre workshop on your website, and I am very interested in taking part. I am 16 and have been acting in my school's drama club for three years. Could you tell me the exact dates and how much the workshop costs? I would also like to know if there are any requirements, for example an audition, and whether you can help with finding accommodation.<br><br>Thank you very much in advance.<br><br>Kind regards,<br>Lara Neumann"
+   "sample": "Dear Sir or Madam,<br><br>I have seen your advert for the summer theatre workshop on your website, and I am very interested in taking part. I am 16 and have been acting in my school's drama club for three years. Could you tell me the exact dates and how much the workshop costs? I would also like to know if there are any requirements, for example an audition, and whether you can help with finding accommodation.<br><br>Thank you very much in advance.<br><br>Kind regards,<br>Lara Neumann",
+   "words": "70–100 Wörter"
   }
  ]
 }

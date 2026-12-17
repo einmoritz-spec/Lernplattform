@@ -222,7 +222,7 @@ export async function openView(entry, main){
       ${data.germanText ? `<section class="card" id="vorlage"><div class="ex-head"><h3>Ausgangstext</h3></div><div class="source">${esc(data.germanText).replace(/\n\n/g, '<br><br>')}</div></section>` : ''}
       ${data.sourceText || data.sourceHtml || data.sourceLines ? `<section class="card" id="vorlage"><div class="ex-head"><h3>${esc(data.sourceTitle || 'Text')}</h3></div><div class="source reading">${data.sourceLines ? numbered(data.sourceLines) : data.sourceHtml || paragraphs(data.sourceText)}</div></section>` : ''}
       <section class="card" id="aufgabe">${tasks.map((t, i) => `<div class="w-task">
-        <div class="ex-head"><h3>${tasks.length > 1 ? `Aufgabe ${i + 1}` : 'Aufgabe'}</h3></div><p style="margin:0 0 12px">${en(tasks.length > 1 ? t.prompt.replace(/^\d+\.\s*/, '') : t.prompt)}</p>
+        <div class="ex-head"><h3>${tasks.length > 1 ? `Aufgabe ${i + 1}` : 'Aufgabe'}${t.words ? ` <small class="w-words">${esc(t.words)}</small>` : ''}</h3></div><p style="margin:0 0 12px">${en(tasks.length > 1 ? t.prompt.replace(/^\d+\.\s*/, '') : t.prompt)}</p>
         <textarea class="field" style="min-height:${tasks.length > 1 ? 200 : 300}px" placeholder="Dein Text …" data-k="${i}">${esc(store.draft(i ? `${entry.key}/${i}` : entry.key))}</textarea>
         <div class="counter"></div>
         ${t.sample ? `<button class="btn ghost small" data-sample style="margin-top:8px">Musterlösung zeigen</button><div class="sample" hidden style="margin-top:10px">${t.sample}</div>` : ''}</div>`).join('<hr class="w-sep">')}</section>

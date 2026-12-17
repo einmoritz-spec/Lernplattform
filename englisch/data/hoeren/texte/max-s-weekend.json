@@ -29,7 +29,7 @@
    "options": [
     "One hour",
     "Almost two hours",
-    "All day",
+    "All day from morning until evening",
     "Thirty minutes"
    ],
    "correctIndex": 1
@@ -39,7 +39,7 @@
    "options": [
     "To the cinema",
     "To Max's grandparents",
-    "To London",
+    "To London to see the sights",
     "To school"
    ],
    "correctIndex": 1
@@ -48,9 +48,9 @@
    "question": "What does the text suggest about Max's relationship with his family?",
    "options": [
     "He spends very little time with them",
-    "He has a close, active relationship with his family",
-    "He prefers being completely alone",
-    "He often argues with his parents"
+    "He has a close, active relationship with them",
+    "He prefers being completely alone at weekends",
+    "He often argues with his parents about rules"
    ],
    "correctIndex": 1
   }

@@ -6,9 +6,9 @@
   {
    "question": "What does the bus timetable tell us about Ballymore?",
    "options": [
-    "It is a busy town",
-    "It is a small, isolated village with poor transport",
-    "It has a train station",
+    "It is a busy town with lots of traffic",
+    "It is a small, isolated village",
+    "It has its own train station",
     "Nobody lives there any more"
    ],
    "correctIndex": 1
@@ -16,7 +16,7 @@
   {
    "question": "Which details show that the village is declining?",
    "options": [
-    "A new school and a new shop",
+    "A new school and a new shop in the village",
     "The closed creamery, shop and school",
     "More and more tourists",
     "A growing population"
@@ -26,17 +26,17 @@
   {
    "question": "Why does the father keep saying \"You'll be back\"?",
    "options": [
-    "He is sure she will fail",
-    "He hopes she will return but fears she won't, like her brother",
-    "He wants her to stay in Galway",
-    "He is angry with her"
+    "He is sure that she will fail in the city",
+    "He hopes she'll return, but fears she won't",
+    "He wants her to stay in Galway for ever",
+    "He is angry with her for leaving the farm"
    ],
    "correctIndex": 1
   },
   {
    "question": "What do the scones symbolise?",
    "options": [
-    "Her mother's criticism of the city",
+    "Her mother's criticism of the city and its people",
     "Home, care and love that she takes with her",
     "Her mother's job as a baker",
     "Hunger in the village"
@@ -46,10 +46,10 @@
   {
    "question": "What does the final image of the hill suggest?",
    "options": [
-    "The village will disappear",
-    "Home stays the same while Ciara's life changes",
-    "Ciara will never come back",
-    "The weather will change"
+    "The village will disappear one day",
+    "Home stays the same while Ciara changes",
+    "Ciara will never come back to the village",
+    "The weather will change soon"
    ],
    "correctIndex": 1
   }

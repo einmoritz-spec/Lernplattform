@@ -7,10 +7,10 @@
   {
    "question": "What did Laura do during her gap year?",
    "options": [
-    "She stayed at home",
-    "She volunteered in Ghana and travelled in South America",
-    "She studied in the USA",
-    "She worked in a bank"
+    "She stayed at home and worked in a café",
+    "She volunteered in Ghana and travelled",
+    "She studied at a university in the USA",
+    "She worked in a bank to save money"
    ],
    "correctIndex": 1
   },
@@ -37,10 +37,10 @@
   {
    "question": "Which risk does Mrs Patel mention?",
    "options": [
-    "Students forget their language",
-    "A gap year abroad can be a privilege for richer students",
-    "Students become too mature",
-    "Universities refuse gap-year students"
+    "Students forget their language skills abroad",
+    "Gap years abroad can favour richer students",
+    "Students become too mature for university",
+    "Universities refuse to accept gap-year students"
    ],
    "correctIndex": 1
   },
@@ -49,7 +49,7 @@
    "options": [
     "Lots of money",
     "Openness to new experiences",
-    "A good camera",
+    "A good camera and a lot of luggage",
     "Staying with friends"
    ],
    "correctIndex": 1

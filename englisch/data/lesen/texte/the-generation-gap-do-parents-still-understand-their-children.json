@@ -6,7 +6,7 @@
   {
    "question": "How does Jess's father react to her plan?",
    "options": [
-    "He is enthusiastic",
+    "He is enthusiastic and wants to help",
     "He is shocked and against it",
     "He wants to come with her",
     "He does not care"
@@ -16,10 +16,10 @@
   {
    "question": "What does the text say about the history of the generation gap?",
    "options": [
-    "It began with the Internet",
-    "Complaints about young people are very old",
+    "It began with the Internet in the 1990s",
+    "Complaints about the young are very old",
     "It only existed in the 1960s",
-    "It never existed before 2000"
+    "It never existed before the year 2000"
    ],
    "correctIndex": 1
   },
@@ -36,7 +36,7 @@
   {
    "question": "According to the text, where has the gap \"moved\" to?",
    "options": [
-    "From music to clothes",
+    "From music and fashion to clothes",
     "From lifestyle to life chances",
     "From politics to sport",
     "From cities to villages"

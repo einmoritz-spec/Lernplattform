@@ -16,9 +16,9 @@
   {
    "question": "What is Ellie's main argument?",
    "options": [
-    "Young people pay more taxes",
-    "Young people will live longest with the consequences",
-    "Politics is boring",
+    "Young people pay more taxes than adults",
+    "They will live longest with the results",
+    "Politics is boring for most adults",
     "Adults are not interested in voting"
    ],
    "correctIndex": 1
@@ -27,16 +27,16 @@
    "question": "What does research suggest about voting at sixteen?",
    "options": [
     "People who start early tend to keep voting",
-    "Young voters never vote again",
-    "It has no effect",
-    "Only boys vote"
+    "Young voters never vote again after that",
+    "It has no effect on later elections",
+    "Only boys vote at sixteen"
    ],
    "correctIndex": 0
   },
   {
    "question": "Which argument do critics use?",
    "options": [
-    "Sixteen-year-olds pay too many taxes",
+    "Sixteen-year-olds already pay too many taxes",
     "Sixteen-year-olds are easily influenced",
     "Elections are too expensive",
     "Schools are against it"
@@ -47,9 +47,9 @@
    "question": "What happened in the 2014 Scottish referendum?",
    "options": [
     "Sixteen-year-olds were not allowed to vote",
-    "Turnout of 16- and 17-year-olds was higher than of 18–24-year-olds",
-    "Nobody under 18 voted",
-    "The referendum was cancelled"
+    "16- and 17-year-olds voted more than 18–24s",
+    "Nobody under 18 voted in the referendum",
+    "The referendum was cancelled at the last minute"
    ],
    "correctIndex": 1
   }

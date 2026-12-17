@@ -47,10 +47,10 @@
   {
    "question": "What must they do to go to the Sea Life Centre?",
    "options": [
-    "Walk from the pier",
-    "Take a taxi",
-    "Change to bus 7 at Brighton Station",
-    "Take bus 28 again"
+    "Walk along the beach from the pier",
+    "Take a taxi from the station",
+    "Change to bus 7 at the station",
+    "Take bus 28 again from Brighton"
    ],
    "correctIndex": 2
   },

@@ -27,7 +27,7 @@
   {
    "question": "What happened to Rusty last Saturday?",
    "options": [
-    "He ran away",
+    "He ran away from the shelter",
     "He got sick",
     "He was finally adopted",
     "He had puppies"
@@ -47,10 +47,10 @@
   {
    "question": "Why does the text specifically mention that the sisters cried 'because they were happy, not sad'?",
    "options": [
-    "To show that Rusty's adoption was an emotional, joyful moment",
+    "To show that the adoption was a joyful moment",
     "To show that they actually disliked Rusty",
     "To show that volunteering usually makes them upset",
-    "To show that the shelter was closing down"
+    "To show that the shelter was going to close down"
    ],
    "correctIndex": 0
   }

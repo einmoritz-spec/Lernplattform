@@ -7,7 +7,7 @@
    "question": "What does the text say about school and university today?",
    "options": [
     "Boys are far ahead of girls in both countries.",
-    "Girls often do better at school and more women go to higher education.",
+    "Girls do better; more women go to university.",
     "Women are not allowed to study some subjects.",
     "There is no difference between girls and boys."
    ],
@@ -17,39 +17,39 @@
    "question": "How do researchers explain most of the gender pay gap?",
    "options": [
     "Women are paid less for exactly the same job.",
-    "Women never ask for a pay rise.",
-    "Women more often work part-time and in lower-paid sectors.",
-    "Women work fewer years than men."
+    "Women never ask their bosses for a pay rise.",
+    "More part-time work and lower-paid sectors.",
+    "Women work fewer years than men in total."
    ],
    "correctIndex": 2
   },
   {
    "question": "What is the main argument of critics of quotas?",
    "options": [
-    "Quotas are too expensive.",
-    "People should be chosen for their skills, not their gender.",
-    "Quotas only help men.",
-    "Women do not want to be managers."
+    "Quotas are too expensive for companies.",
+    "People should be chosen for their skills.",
+    "Quotas only help men to get better jobs.",
+    "Women do not want to be managers anyway."
    ],
    "correctIndex": 1
   },
   {
    "question": "According to the text, how do children learn stereotypes?",
    "options": [
-    "Only at school",
-    "Only from their parents",
-    "From toys, advertising, films and social media",
-    "They do not learn them"
+    "Only at school from their teachers",
+    "Only from their parents at home",
+    "From toys, ads, films and social media",
+    "They do not learn them at all"
    ],
    "correctIndex": 2
   },
   {
    "question": "What does the text say about fathers and shared parental leave?",
    "options": [
-    "It is illegal in the UK and the USA.",
-    "Only a small number of fathers use it in practice.",
+    "It is illegal in both the UK and the USA.",
+    "Only a small number of fathers use it.",
     "Fathers are not allowed to stay at home.",
-    "It lasts only one day."
+    "It lasts only one day after the birth."
    ],
    "correctIndex": 1
   },

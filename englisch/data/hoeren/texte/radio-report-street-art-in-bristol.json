@@ -17,9 +17,9 @@
   {
    "question": "What do we know about Banksy?",
    "options": [
-    "His real name is famous",
-    "He is anonymous and probably grew up in Bristol",
-    "He only paints in galleries",
+    "His real name is famous all over the world",
+    "He is anonymous and probably from Bristol",
+    "He only paints in galleries and museums",
     "He is a woman from London"
    ],
    "correctIndex": 1
@@ -27,20 +27,20 @@
   {
    "question": "Why is Banksy so popular, according to Kofi?",
    "options": [
-    "His work is expensive",
-    "His work makes people think, with humour, and is free to see",
-    "He is on TV every day",
-    "He paints only animals"
+    "His work is very expensive and hard to buy",
+    "His work makes people think and is free",
+    "He is on TV almost every day",
+    "He paints only animals on walls"
    ],
    "correctIndex": 1
   },
   {
    "question": "What is the shop owner's problem?",
    "options": [
-    "He doesn't like colours",
-    "People spray on his shutters without permission",
-    "Tourists don't visit his shop",
-    "He can't find artists"
+    "He doesn't like bright colours on walls",
+    "People spray on his shutters without asking",
+    "Tourists don't visit his shop any more",
+    "He can't find artists to paint his shop"
    ],
    "correctIndex": 1
   },

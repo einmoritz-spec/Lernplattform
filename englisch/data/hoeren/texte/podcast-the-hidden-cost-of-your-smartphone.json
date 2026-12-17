@@ -17,20 +17,20 @@
   {
    "question": "Where does around seventy per cent of the world's cobalt come from?",
    "options": [
-    "China",
+    "China and other Asian countries",
     "The Democratic Republic of Congo",
-    "Germany",
-    "Brazil"
+    "Germany and other EU countries",
+    "Brazil and Argentina"
    ],
    "correctIndex": 1
   },
   {
    "question": "Why is it hard to trace cobalt?",
    "options": [
-    "It is invisible",
-    "It passes through many hands before it reaches the battery",
+    "It is invisible to the human eye",
+    "It passes through many hands first",
     "It is only mined at night",
-    "It is recycled immediately"
+    "It is recycled immediately after mining"
    ],
    "correctIndex": 1
   },
@@ -38,7 +38,7 @@
    "question": "How do critics in business see the supply chain law?",
    "options": [
     "As too much bureaucracy",
-    "As too weak",
+    "As too weak to change anything",
     "As perfect",
     "They do not know it"
    ],

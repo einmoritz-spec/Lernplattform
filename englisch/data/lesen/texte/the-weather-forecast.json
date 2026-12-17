@@ -39,7 +39,7 @@
    "options": [
     "It snows",
     "The sun comes out",
-    "It is foggy",
+    "It is foggy until the evening",
     "It is windy"
    ],
    "correctIndex": 1
@@ -47,10 +47,10 @@
   {
    "question": "What should you take in the north or in the west?",
    "options": [
-    "Sunglasses",
-    "A swimsuit",
+    "Sunglasses and sun cream",
+    "A swimsuit and a towel",
     "An umbrella and a warm jacket",
-    "A bike"
+    "A bike for a ride in the sun"
    ],
    "correctIndex": 2
   }

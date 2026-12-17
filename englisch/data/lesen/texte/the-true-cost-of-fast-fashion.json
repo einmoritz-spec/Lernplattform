@@ -5,20 +5,30 @@
   "questions": [
     {
       "question": "What is “fast fashion”?",
-      "options": ["Expensive designer clothes", "Cheap clothes produced in quickly changing collections", "Sportswear for runners", "Clothes made from recycled materials"],
+      "options": [
+        "Expensive clothes from famous designers",
+        "Cheap clothes in quickly changing collections",
+        "Sportswear for runners and cyclists",
+        "Clothes made from recycled materials only"
+      ],
       "correctIndex": 1
     },
     {
       "question": "According to the text, what is a problem with polyester?",
-      "options": ["It is too expensive", "It releases plastic fibres when washed", "It needs more water than cotton", "It can't be dyed"],
+      "options": [
+        "It is too expensive",
+        "It releases plastic fibres when washed",
+        "It needs much more water than cotton",
+        "It can't be dyed"
+      ],
       "correctIndex": 1
     },
     {
       "question": "Why does the text mention Rana Plaza?",
       "options": [
-        "As an example of a successful company",
-        "To show the dangerous working conditions in some factories",
-        "Because it was a famous shop",
+        "As an example of a very successful company",
+        "To show dangerous conditions in factories",
+        "Because it was a famous shop in London",
         "To explain how cotton is grown"
       ],
       "correctIndex": 1
@@ -27,25 +37,78 @@
       "question": "What argument do supporters of the industry use?",
       "options": [
         "Fast fashion is better for the environment",
-        "Cheap clothes help people with little money and create jobs",
-        "Factory workers are paid well",
-        "Clothes last longer than before"
+        "Cheap clothes help poor people and create jobs",
+        "Factory workers are paid very well",
+        "Clothes last much longer than before"
       ],
       "correctIndex": 1
     },
     {
       "question": "How would you describe the ending of the text?",
-      "options": ["Completely optimistic", "Cautious, but with a positive message", "Angry and critical", "Neutral and without any opinion"],
+      "options": [
+        "Completely optimistic",
+        "Cautious, but with a positive message",
+        "Angry and critical",
+        "Neutral and without any opinion at all"
+      ],
       "correctIndex": 1
     }
   ],
   "trueFalse": [
-    {"question": "Europeans buy about 26 kilograms of textiles per person each year.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "Producing one T-shirt can use thousands of litres of water.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "Polyester is made from cotton.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "The Rana Plaza disaster happened in India.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "Repair cafés are free of charge everywhere.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2},
-    {"question": "All fashion brands now use recycled materials.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1}
+    {
+      "question": "Europeans buy about 26 kilograms of textiles per person each year.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Producing one T-shirt can use thousands of litres of water.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Polyester is made from cotton.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "The Rana Plaza disaster happened in India.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Repair cafés are free of charge everywhere.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "All fashion brands now use recycled materials.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    }
   ],
   "openQuestions": [
     {

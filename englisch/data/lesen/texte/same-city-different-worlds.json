@@ -6,19 +6,19 @@
   {
    "question": "What is the point of the journey described at the beginning?",
    "options": [
-    "To show how fast the Elizabeth line is",
-    "To show how close rich and poor areas are to each other",
-    "To advertise Canary Wharf",
-    "To describe London's history"
+    "To show how fast the new Elizabeth line is",
+    "To show how close rich and poor areas are",
+    "To advertise Canary Wharf to tourists",
+    "To describe the long history of London"
    ],
    "correctIndex": 1
   },
   {
    "question": "What does the text say about life expectancy in England?",
    "options": [
-    "It is the same everywhere",
-    "Men in the poorest areas live almost ten years less than in the richest",
-    "Poor people live longer",
+    "It is the same everywhere in England",
+    "Poorest men live almost ten years less",
+    "People in poor areas live longer",
     "Only women live longer in rich areas"
    ],
    "correctIndex": 1
@@ -27,8 +27,8 @@
    "question": "Which example shows inequality in education?",
    "options": [
     "All children start school at the same level",
-    "Poorer children often cannot afford tutoring or school trips",
-    "Private schools are free",
+    "Poorer children can't pay for tutoring or trips",
+    "Private schools are free for everyone",
     "Rich children have smaller vocabularies"
    ],
    "correctIndex": 1
@@ -36,10 +36,10 @@
   {
    "question": "What do supporters of the free market argue?",
    "options": [
-    "All inequality must be abolished",
-    "Some inequality motivates people and is acceptable if everyone has a fair chance",
-    "Taxes should be 100 %",
-    "Schools are not important"
+    "All inequality must be abolished as soon as possible",
+    "Some inequality motivates people if chances are fair",
+    "Taxes on high incomes should be 100 %",
+    "Schools are not important for success"
    ],
    "correctIndex": 1
   },

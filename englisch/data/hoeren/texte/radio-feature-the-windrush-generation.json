@@ -17,17 +17,17 @@
   {
    "question": "Why did Mrs Clarke's father think he was \"coming home\"?",
    "options": [
-    "He was born in London",
-    "He had been taught that Britain was the \"mother country\"",
-    "His wife lived in Britain",
-    "He had visited Britain before"
+    "He was born in London and grew up there",
+    "He had learned that Britain was the 'mother country'",
+    "His wife and his children already lived in Britain",
+    "He had visited Britain several times before"
    ],
    "correctIndex": 1
   },
   {
    "question": "Where did many Caribbean women work?",
    "options": [
-    "In the army",
+    "In the army as soldiers and drivers",
     "In the NHS as nurses",
     "In banks",
     "On farms"
@@ -37,10 +37,10 @@
   {
    "question": "What was the Windrush scandal?",
    "options": [
-    "A ship accident",
-    "Long-time residents were treated as illegal immigrants",
-    "A strike of bus drivers",
-    "A carnival that was cancelled"
+    "A ship accident in the Caribbean Sea",
+    "Long-time residents treated as illegal",
+    "A strike of London bus drivers",
+    "A carnival that was cancelled by the police"
    ],
    "correctIndex": 1
   },

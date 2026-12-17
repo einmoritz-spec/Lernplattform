@@ -17,20 +17,20 @@
   {
    "question": "What does Jake have to do for his money?",
    "options": [
-    "Nothing",
-    "Jobs like walking the dog and mowing the lawn",
-    "Get good marks",
-    "Babysit"
+    "Nothing, he gets it every week anyway",
+    "Jobs like walking the dog",
+    "He has to get good marks at school",
+    "He has to babysit his little sister"
    ],
    "correctIndex": 1
   },
   {
    "question": "What does Sophie's mum think?",
    "options": [
-    "Children should be paid for housework",
-    "Helping at home is normal and should not be paid",
-    "Children should not get pocket money",
-    "Sophie should get a job"
+    "Children should be paid for all housework",
+    "Helping at home is normal, not paid work",
+    "Children should not get any pocket money",
+    "Sophie should get a job at the weekend"
    ],
    "correctIndex": 1
   },
@@ -39,7 +39,7 @@
    "options": [
     "Teenagers need more money",
     "Learning to manage money is most important",
-    "Pocket money is a bad idea",
+    "Pocket money is a bad idea for all children",
     "Children should have credit cards"
    ],
    "correctIndex": 1

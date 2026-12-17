@@ -5,22 +5,42 @@
   "questions": [
     {
       "question": "How did most teenagers stay in touch with friends twenty years ago, according to the text?",
-      "options": ["Only through social media", "In person, by phone, or by writing letters", "Through video calls", "They didn't stay in touch"],
+      "options": [
+        "Only through social media and chat apps",
+        "In person, by phone or by letter",
+        "Through video calls on their computers",
+        "They didn't stay in touch at all"
+      ],
       "correctIndex": 1
     },
     {
       "question": "Which of these is mentioned as a possible downside of social media?",
-      "options": ["Better sleep", "Improved concentration", "Poor sleep and anxiety", "More free time"],
+      "options": [
+        "Better sleep",
+        "Improved concentration",
+        "Poor sleep and anxiety",
+        "More free time"
+      ],
       "correctIndex": 2
     },
     {
       "question": "What have some schools done in reaction to these problems?",
-      "options": ["Banned homework", "Introduced rules limiting phone use", "Given every student a new phone", "Cancelled all lessons"],
+      "options": [
+        "Banned homework for all students",
+        "Introduced rules limiting phone use",
+        "Given every student a new phone",
+        "Cancelled all lessons"
+      ],
       "correctIndex": 1
     },
     {
       "question": "What is a 'digital detox', according to the text?",
-      "options": ["A new social media app", "A type of cyberbullying", "A short break from social media", "A school subject"],
+      "options": [
+        "A new social media app",
+        "A type of cyberbullying on social media",
+        "A short break from social media",
+        "A school subject"
+      ],
       "correctIndex": 2
     },
     {
@@ -35,11 +55,51 @@
     }
   ],
   "trueFalse": [
-    {"question": "Twenty years ago, teenagers met friends online most of the time.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "Photos on social media are often edited.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "All countries have banned social media for young users.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "A digital detox means taking a break from social media.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "Most teenagers spend more than five hours a day online.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+    {
+      "question": "Twenty years ago, teenagers met friends online most of the time.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Photos on social media are often edited.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "All countries have banned social media for young users.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "A digital detox means taking a break from social media.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Most teenagers spend more than five hours a day online.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 2
+    }
   ],
   "openQuestions": [
     {

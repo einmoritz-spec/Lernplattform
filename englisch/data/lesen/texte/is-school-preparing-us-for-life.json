@@ -6,30 +6,30 @@
   {
    "question": "What do many school leavers feel unprepared for?",
    "options": [
-    "Exams",
-    "Everyday questions such as money, stress and jobs",
-    "Analysing poems",
-    "Solving equations"
+    "Exams at the end of their school years",
+    "Everyday things like money, stress and jobs",
+    "Analysing poems in English lessons",
+    "Solving equations in maths lessons"
    ],
    "correctIndex": 1
   },
   {
    "question": "According to critics, what were schools in the 19th century designed for?",
    "options": [
-    "To train artists",
+    "To train artists and musicians",
     "To train obedient workers and civil servants",
-    "To teach life skills",
-    "To prepare students for university"
+    "To teach useful life skills to everyone",
+    "To prepare all students for university"
    ],
    "correctIndex": 1
   },
   {
    "question": "What is \"phenomenon-based learning\"?",
    "options": [
-    "Learning only through exams",
-    "Studying topics across several subjects at once",
-    "Learning without teachers",
-    "Studying science only"
+    "Learning only through regular exams",
+    "Studying a topic across several subjects",
+    "Learning without any teachers at all",
+    "Studying science and nothing else"
    ],
    "correctIndex": 1
   },
@@ -47,7 +47,7 @@
    "question": "What is the author's conclusion?",
    "options": [
     "Schools should only teach skills",
-    "Traditional education is perfect",
+    "Traditional education is perfect as it is",
     "Knowledge and skills should be combined",
     "More subjects should be added"
    ],
