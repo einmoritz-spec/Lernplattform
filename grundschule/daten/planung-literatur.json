@@ -686,5 +686,62 @@
       }
     ],
     "ziele": true
+  },
+  "meyer": {
+    "quelle": "meyer04",
+    "seite": "17–18",
+    "titel": "Zehn Merkmale guten Unterrichts",
+    "items": [
+      {
+        "t": "Klare Strukturierung des Unterrichts",
+        "zusatz": "(Prozess-, Ziel- und Inhaltsklarheit; Rollenklarheit, Absprache von Regeln, Ritualen und Freiräumen)",
+        "art": "skala"
+      },
+      {
+        "t": "Hoher Anteil echter Lernzeit",
+        "zusatz": "(durch gutes Zeitmanagement, Pünktlichkeit; Auslagerung von Organisationskram; Rhythmisierung des Tagesablaufs)",
+        "art": "skala"
+      },
+      {
+        "t": "Lernförderliches Klima",
+        "zusatz": "(durch gegenseitigen Respekt, verlässlich eingehaltene Regeln, Verantwortungsübernahme, Gerechtigkeit und Fürsorge)",
+        "art": "skala"
+      },
+      {
+        "t": "Inhaltliche Klarheit",
+        "zusatz": "(durch Verständlichkeit der Aufgabenstellung, Plausibilität des thematischen Gangs, Klarheit und Verbindlichkeit der Ergebnissicherung)",
+        "art": "skala"
+      },
+      {
+        "t": "Sinnstiftendes Kommunizieren",
+        "zusatz": "(durch Planungsbeteiligung, Gesprächskultur, Sinnkonferenzen, Lerntagebücher und Schülerfeedback)",
+        "art": "skala"
+      },
+      {
+        "t": "Methodenvielfalt",
+        "zusatz": "(Reichtum an Inszenierungstechniken; Vielfalt der Handlungsmuster; Variabilität der Verlaufsformen und Ausbalancierung der methodischen Großformen)",
+        "art": "skala"
+      },
+      {
+        "t": "Individuelles Fördern",
+        "zusatz": "(durch Freiräume, Geduld und Zeit; durch innere Differenzierung und Integration; durch individuelle Lernstandsanalysen und abgestimmte Förderpläne; besondere Förderung von Schülern aus Risikogruppen)",
+        "art": "skala"
+      },
+      {
+        "t": "Intelligentes Üben",
+        "zusatz": "(durch Bewusstmachen von Lernstrategien, passgenaue Übungsaufträge, gezielte Hilfestellungen und „übefreundliche“ Rahmenbedingungen)",
+        "art": "skala"
+      },
+      {
+        "t": "Transparente Leistungserwartungen",
+        "zusatz": "(durch ein an den Richtlinien oder Bildungsstandards orientiertes, dem Leistungsvermögen der Schülerinnen und Schüler entsprechendes Lernangebot und zügige förderorientierte Rückmeldungen zum Lernfortschritt)",
+        "art": "skala"
+      },
+      {
+        "t": "Vorbereitete Umgebung",
+        "zusatz": "(durch gute Ordnung, funktionale Einrichtung und brauchbares Lernwerkzeug)",
+        "art": "skala"
+      }
+    ]
   }
 }

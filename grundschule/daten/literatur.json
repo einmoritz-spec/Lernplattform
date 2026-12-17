@@ -13555,5 +13555,146 @@
       "verlag": "KinderundJugendmedien.de",
       "url": "https://www.kinderundjugendmedien.de/fachdidaktik/7214-ziele-im-literaturunterricht"
     }
+  },
+  {
+    "id": "meyer04",
+    "kurz": "Meyer 2004: Was ist guter Unterricht?",
+    "titel": "Was ist guter Unterricht?",
+    "autoren": "Meyer, H.",
+    "verlag": "Cornelsen Scriptor",
+    "jahr": "2004",
+    "isbn": "",
+    "fach": "gestalten",
+    "seiten": 15,
+    "versatz": 0,
+    "seitenkarte": {
+      "10": 2,
+      "11": 2,
+      "12": 3,
+      "13": 3,
+      "14": 4,
+      "15": 4,
+      "16": 5,
+      "17": 5,
+      "18": 6,
+      "19": 6,
+      "20": 7,
+      "21": 7,
+      "174": 8,
+      "175": 8,
+      "176": 9,
+      "177": 9,
+      "178": 10,
+      "179": 10,
+      "180": 11,
+      "181": 11,
+      "182": 12,
+      "183": 12,
+      "184": 13,
+      "185": 13,
+      "186": 14,
+      "187": 14,
+      "188": 15,
+      "189": 15
+    },
+    "drive": "",
+    "pdf": "literatur/gestalten/meyer04.pdf",
+    "apa": {
+      "autoren": [
+        "Meyer, H."
+      ],
+      "titel": "Was ist guter Unterricht?",
+      "verlag": "Cornelsen Scriptor"
+    }
+  },
+  {
+    "id": "padbenz21",
+    "kurz": "Padberg & Benz 2021: Didaktik der Arithmetik (Auszug Zahlenräume)",
+    "titel": "Didaktik der Arithmetik – fundiert, vielseitig, praxisnah (Auszug: Kap. II, Zahlenräume bis 100 und 1000)",
+    "autoren": "Padberg, F.; Benz, C.",
+    "verlag": "Springer Spektrum, Berlin",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 16,
+    "versatz": -72,
+    "drive": "",
+    "pdf": "literatur/mathe/padbenz21.pdf",
+    "apa": {
+      "autoren": [
+        "Padberg, F.",
+        "Benz, C."
+      ],
+      "titel": "Didaktik der Arithmetik: Fundiert, vielseitig, praxisnah",
+      "zusatz": "5. Aufl.; Auszug S. 73–88",
+      "verlag": "Springer Spektrum"
+    }
+  },
+  {
+    "id": "padbue15",
+    "kurz": "Padberg & Büchter 2015: Arithmetik/Zahlentheorie",
+    "titel": "Vertiefung Mathematik Primarstufe – Arithmetik/Zahlentheorie",
+    "autoren": "Padberg, F.; Büchter, A.",
+    "verlag": "Springer Spektrum, Berlin",
+    "jahr": "2015",
+    "isbn": "978-3-662-45986-7",
+    "fach": "mathe",
+    "seiten": 264,
+    "versatz": 13,
+    "drive": "",
+    "pdf": "literatur/mathe/padbue15.pdf",
+    "apa": {
+      "autoren": [
+        "Padberg, F.",
+        "Büchter, A."
+      ],
+      "titel": "Vertiefung Mathematik Primarstufe – Arithmetik/Zahlentheorie",
+      "zusatz": "2. Aufl.",
+      "verlag": "Springer Spektrum"
+    }
+  },
+  {
+    "id": "selter04",
+    "kurz": "Selter 2004: SINUS-Transfer Grundschule, Modul G2",
+    "titel": "Erforschen, entdecken und erklären im Mathematikunterricht der Grundschule (SINUS-Transfer Grundschule, Modul G2)",
+    "autoren": "Selter, C.",
+    "verlag": "IPN – Leibniz-Institut für die Pädagogik der Naturwissenschaften, Kiel",
+    "jahr": "2004",
+    "isbn": "978-3-89088-181-2",
+    "fach": "mathe",
+    "seiten": 49,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "https://www.schule-bw.de/faecher-und-schularten/mathematisch-naturwissenschaftliche-faecher/mathematik/unterrichtsmaterialien/grundschule/sinus-grundschule/grundlagen/m2.pdf",
+    "apa": {
+      "autoren": [
+        "Selter, C."
+      ],
+      "titel": "Erforschen, entdecken und erklären im Mathematikunterricht der Grundschule",
+      "zusatz": "SINUS-Transfer Grundschule, Modul G2",
+      "verlag": "IPN",
+      "url": "https://www.schule-bw.de/faecher-und-schularten/mathematisch-naturwissenschaftliche-faecher/mathematik/unterrichtsmaterialien/grundschule/sinus-grundschule/grundlagen/m2.pdf"
+    }
+  },
+  {
+    "id": "huhmann10",
+    "kurz": "PIK AS 2010: Rechenquadrate mit Ohren",
+    "titel": "Rechenquadrate mit Ohren – Ein substanzielles Übungsformat für den Mathematikunterricht ab der ersten Jahrgangsstufe (Sachinfo)",
+    "autoren": "",
+    "verlag": "PIK AS, TU Dortmund",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/gesamtes_Material/Rechenquadrate_mit_Ohren.pdf",
+    "apa": {
+      "org": "PIK AS",
+      "titel": "Rechenquadrate mit Ohren: Ein substanzielles Übungsformat für den Mathematikunterricht ab der ersten Jahrgangsstufe",
+      "zusatz": "Sachinfo",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/gesamtes_Material/Rechenquadrate_mit_Ohren.pdf"
+    },
+    "reihe": "pikas"
   }
 ]

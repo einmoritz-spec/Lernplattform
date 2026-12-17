@@ -5,7 +5,7 @@ klassen: 2
 kurz: Zehner und Einer, Hundertertafel, Zahlenstrahl und Stellenwerte bis 100.
 lehrplan: lsa-m12-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-zo1
 bild: mathe/hundertertafel.svg
-buch: pkarsv 3, 30–35 | pkabk 9–10 | pka100o 1–4 | pkaw100zd 1 | pkaw100sw 1 | pkaw100zv 1
+buch: pkarsv 3, 30–35 | pkabk 9–10 | pka100o 1–4 | pkaw100zd 1 | pkaw100sw 1 | pkaw100zv 1 | padbenz21 73–84
 werkzeug: hundertertafel, zahlenstrahl:100
 schlagworte: Zehner, Einer, Stellenwert, Bündeln, Entbündeln, Hundertertafel, Hunderterfeld, Hunderterkette, Rechenstrich, Nachbarzehner, Zahlwort, schnelles Sehen
 ---
@@ -24,6 +24,23 @@ Die beiden letzten Prinzipien heißen auch **Positions-Prinzip** und **Nennwert-
 Im Unterricht ist es wichtig, genügend Gelegenheiten zu bieten, um am konkreten Anschauungsmaterial das Bündelungsprinzip (bündeln und entbündeln) handelnd zu erarbeiten. Dies kann z. B. durch Ordnung einer unübersichtlichen Menge passieren, im Hunderterraum beispielsweise durch das Eintauschen von zehn Einerwürfeln in eine Zehnerstange oder von zehn Plättchen in einen Zehnerstreifen. Solches Handeln allein reicht jedoch nicht aus. Wichtig ist, dass darüber gemeinsam nachgedacht und gesprochen wird.
 
 Es ist sinnvoll, das Prinzip der (fortgesetzten) Bündelung bereits in kleinen Zahlenräumen gemeinsam zu erarbeiten, es dann aber in größeren Zahlenräumen immer wieder aufzugreifen, zu vertiefen und anschaulich zu klären – zum Beispiel mit Streichhölzern, Kastanien oder dicken Bohnen. [[gsm-2024-4 3]]
+
+### Einstieg: schätzen und bündeln [[padbenz21 75–76]]
+Schulbücher für Klasse 2 beginnen oft mit dem Schätzen und Zählen einer großen, ungeordneten Menge. Beim Schätzen entwickeln Kinder ein Gefühl für größere Anzahlen und überlegen, wie man genau zählen kann: Auf einen Blick geht es nicht mehr, Einzeln-Abzählen ist mühsam – leichter ist es, gleich große Teilmengen zusammenzufassen, also zu **bündeln**, und die Bündel zu zählen. [[padbenz21 75]] Weil im Supermarkt vieles in Zweier-, Dreier-, Sechser- oder Zehnerpacks angeboten wird, raten Padberg und Benz, nicht sofort nur in Zehnern zu bündeln, sondern erst später den Schwerpunkt auf die Zehnerbündelung zu legen. [[padbenz21 75–76]] Für die knappe Notation werden Schreibweisen wie „6 Zehner 3 Einer“, „6Z 3E“, die Stellentafel und schließlich 63 genutzt; erst die letzte, abstrakteste Schreibweise verlangt das Wissen, dass von rechts gesehen an erster Stelle die Einer und an zweiter die Zehner stehen. [[padbenz21 77–78]]
+
+### Arbeitsmittel im Vergleich [[padbenz21 78–82]]
+| Arbeitsmittel | Stärken | Grenzen |
+|---|---|---|
+| **Zehnerblöcke** (Würfel, Zehnerstangen, Hunderterplatten) | Die Einkerbungen zeigen die zehn Würfel einer Stange; Bündeln und der Zehner als neue Einheit werden gut sichtbar; konkrete Handlungen sind möglich. | Ohne Fünferstruktur droht innerhalb der Einheiten rein zählendes Vorgehen. |
+| **Hunderterfeld** (vier 5·5-Felder) | Führt das Zwanzigerfeld fort; Zahlen lassen sich mit dem Abdeckwinkel darstellen; Zehnerbündelung und Anzahlaspekt werden besonders gut deutlich; über Strich-Punkt-Notation geht es zur Stellentafel. | |
+| **Hundertertafel** | Viele Übungen zur Anordnung der Zahlen auf der Tafel. | Abstrakter als das Hunderterfeld; unterstützt keine Vorstellung vom linearen Fortschreiten; wird leicht zur reinen Zähl- und Rechenhilfe (rechts +1, unten +10) – zum „Taschenrechnerersatz“. |
+| **Zahlenstrahl** | Zahlen linear nach der Größe geordnet; „liegt links von“ zeigt „ist kleiner als“; gut für Vorgänger und Nachfolger, Nachbarzehner, gleich lange Sprünge und Zahlenrätsel. Ohne Skala als **Rechenstrich**. | Schwerer als gedacht, weil sich mehrere Zahlaspekte überlagern; Zahlen, Punkte und Streckenlängen werden leicht verwechselt. |
+| **Stellentafel** | Über die ganze Schulzeit fortsetzbar; mit Plättchen legen, wegnehmen und verschieben; alle Zahlen finden, die man mit vier Plättchen legen kann. | |
+
+Gaidoschik betont, dass Übungen zur Anordnung der Zahlen auf der Hundertertafel etwas anderes sind als Übungen zur Struktur der Zahlen im Hunderterraum. [[padbenz21 81]]
+
+### Inversion: drei-und-vierzig, aber 43 [[padbenz21 82–84]]
+Zu Beginn vertauschen viele Kinder Zehner und Einer: Sie lesen 43 als „vierunddreißig“ und schreiben zu „dreiundfünfzig“ 35. Das liegt vor allem an der **Inversion** der deutschen Zahlwörter, die bei allen zweistelligen Zahlwörtern außer den reinen Zehnerzahlen, elf und zwölf auftritt. [[padbenz21 82]] Besonders betroffen sind Kinder, in deren Herkunftssprache – etwa Türkisch, Italienisch oder Spanisch – Sprech- und Schreibweise übereinstimmen. Der Unterschied muss deshalb ausdrücklich zum Thema werden. [[padbenz21 82–83]] Gaidoschik schlägt vor, Schreib- und Sprechweise nicht in einem Schritt einzuführen, sondern in drei Lernschritten und anfangs Schreibweisen wie 3Z4E zu bevorzugen. [[padbenz21 83]] Manche Kinder weichen aus, indem sie zuerst die Einer und dann links davon die Zehner schreiben. Das hilft kurzfristig, macht aber bei mehrstelligen Zahlen und an Tastaturen Probleme; dem sollte man früh bewusst entgegenwirken. [[padbenz21 83–84]] Norwegen hat die Inversion in den 1950er-Jahren per Parlamentsbeschluss abgeschafft („zwanzigfünf“); in Deutschland setzt sich der Verein „Zwanzigeins“ seit 2004 dafür ein. [[padbenz21 84]]
 
 ### Zahlwörter: die Sprechweise [[pkarsv 30]]
 Im Gegensatz zur Notation von Zahlen, die regelgeleitet unter Benutzung des Stellenwertsystems und der arabischen Ziffern erfolgt, ist die Zahlwortbildung im deutschen Sprachraum von Unregelmäßigkeiten betroffen. Bezogen auf zweistellige Zahlwörter ist das deutsche Zahlwortsystem beispielsweise durch Inkonsistenzen zwischen dem gesprochenen Zahlwort und der Abfolge der Ziffern in der geschriebenen Zahl (twenty-three – drei-und-zwanzig) gekennzeichnet. Lernhürden: elf statt zehn-eins oder eins-zehn; vier-und-dreißig und nicht dreißig-und-vier; siebzig statt siebenzig; drei-ßig statt drei-zig. [[pkarsv 32]]

@@ -5,13 +5,15 @@ klassen: 1, 2, 3, 4
 kurz: Gesetzmäßigkeiten in Zahlenfolgen und Figurenmustern erkennen, beschreiben und fortsetzen.
 lehrplan: lsa-m12-muster, lsa-m34-muster, he-m-muster, th26-m-7, th10-m-2, th10-m-5, kmk-m-ms1, kmk-m-p3
 bild: mathe/muster.svg
-buch: pkbmw 1–3 | pkbkzl 12 | pkedform 3–8 | pkemhzf 1–5 | mat pkemhzf:1, pkedformkv:1
+buch: pkbmw 1–3 | pkbkzl 12 | pkedform 3–8 | pkemhzf 1–5 | mat pkemhzf:1, pkedformkv:1 | selter04 10–14
 werkzeug: hundertertafel
 schlagworte: Muster, Zahlenfolge, Figurenfolge, Regel, fortsetzen, Plättchenmuster, Quadratzahlen, Dreieckszahlen
 ---
 ## Sachinfo
 ### Muster als Grundidee der Mathematik
 Mathematisches Denken lässt sich dadurch charakterisieren, Regelmäßigkeiten (Muster) zu **entdecken**, zu **beschreiben** und systematisch zu **analysieren** sowie durch strukturelle Zusammenhänge zu **begründen**. Mathematische Muster haben gegenüber Alltagsphänomenen den Vorteil, dass sie sich immer strukturell begründen lassen. [[gm-76 8]]
+
+Viele Erwachsene erinnern Mathematik als „Geheimwissenschaft“ aus undurchschaubaren Regeln, die man für die nächste Arbeit lernt und wieder vergisst. [[selter04 10–11]] Dem stellt Selter – mit Wittmann – ein anderes Bild gegenüber: Mathematik als **Tätigkeit**, bei der Intuition, Fantasie und schöpferisches Denken beteiligt sind und Kinder selbst Entdeckungen machen, und als **Wissenschaft von den Mustern**. „Muster“ meint dabei nicht nur sichtbare Muster wie Zahlenfolgen oder Parkette, sondern Ordnungen, Strukturen, Beziehungen und Regelmäßigkeiten überhaupt. [[selter04 12–13]] Das Rechnen verliert dadurch nicht an Bedeutung; aber es soll auch darum gehen, Muster zu sehen, zu beschreiben, zu erfinden, zu untersuchen, fortzusetzen und abzuwandeln. [[selter04 14]]
 
 ### Folgen mit Farben und Formen
 Die PIKAS-Reihe „Wir erfinden Folgen mit Farben und Formen“ (Beginn der Klasse 1) führt über das Finden von Mustern in der Lebenswirklichkeit (Klassenraum, Schulhof, Schulweg, zu Hause …) sowie das Beschreiben und Entwickeln verschiedener Folgen zur Einsicht in den Aufbau und die Struktur von Folgen. In einer **Muster-Werkstatt** arbeiten die Kinder an Angeboten wie: [[pkbmw 1]]
