@@ -3,11 +3,11 @@ titel: Literarisches Lernen
 bereich: literatur
 literatur: lernen
 klassen: 1, 2, 3, 4
-kurz: Was Kinder an Literatur lernen – die elf Aspekte nach Spinner, literarische Kompetenz und ästhetische Erfahrung.
+kurz: Was Kinder an Literatur lernen – Ziele, die elf Aspekte nach Spinner, neun Bezugspunkte, literarische Kompetenz und ästhetische Erfahrung.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, he-d-rezipieren, he-d-lesarten, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/literarisches-lernen.svg
-buch: spin06ll 6–16 | abraham08 13–24 | duncker99 9–17
-schlagworte: literarisches Lernen, elf Aspekte, Spinner, literarische Kompetenz, Lesekompetenz, poetische Kompetenz, Vorstellungsbildung, Perspektivenübernahme, Fiktionalität, Symbol, Metapher, Gattung, Intertextualität, implizites Lernen, ästhetische Erfahrung, Alterität, Anschlusskommunikation
+buch: spin06ll 6–16 | abraham08 13–24 | duncker99 9–17 | zabka24 1–6 | zabka22 38–41, 65–70 | spin10 236–237
+schlagworte: literarisches Lernen, elf Aspekte, Spinner, literarische Kompetenz, Lesekompetenz, poetische Kompetenz, Vorstellungsbildung, Perspektivenübernahme, Fiktionalität, Symbol, Metapher, Gattung, Intertextualität, implizites Lernen, ästhetische Erfahrung, Alterität, Anschlusskommunikation, Erziehung zur Literatur, Erziehung durch Literatur, Bezugspunkte, Zabka, Textauswahl, Klafki, Phasenmodell, Kreft, Fritzsche, Waldmann, Lernziel
 ---
 ## Sachinfo
 ### Literatur und Lernen [[spin06ll 6–7]]
@@ -16,6 +16,17 @@ Mit **literarischem Lernen** sind Lernprozesse gemeint, die sich speziell auf fi
 - **Kompetenzorientiert:** Es geht weniger darum, ein Werk „richtig“ zu deuten, als um Fähigkeiten, die beim nächsten Text wieder helfen. Dazu gehört kumulatives Lernen – und die Einsicht, dass Gelerntes nicht von selbst auf andere Texte übertragen wird. [[spin06ll 7]]
 - **Mehr als Lesefreude, aber kein Gegensatz dazu:** Ein genaueres Verstehen literarischer Ausdrucksweisen kann die Einstellung zum Lesen gerade verbessern. Analyse von Stilmitteln, Versmaß und Erzähltechnik allein greift zu kurz, weil Vorstellungsbildung und Perspektivenübernahme dabei fehlen. [[spin06ll 7]]
 - **Von Anfang an:** Literarisches Lernen ist nicht erst Sache höherer Klassen, sondern beginnt in der Grundschule und wird durch Vorlesen vor der Schule vorbereitet. [[spin06ll 7]]
+
+### Ziele: Erziehung zur und durch Literatur [[zabka24 1–4]]
+Ziele im Literaturunterricht sind Lernergebnisse, die gerade durch das Hören, Lesen, Verarbeiten und Gestalten literarischer Texte und Medien erreicht werden sollen. [[zabka24 1]] Zabka ordnet sie zwei großen Bereichen zu, die beide **Wissen, Fähigkeiten und Einstellungen** umfassen: [[zabka24 1–3]]
+
+| | Erziehung **zur** Literatur | Erziehung **durch** Literatur |
+|---|---|---|
+| **Wissen** | Werke, Formen, Gattungen, Epochen, Entstehungszusammenhänge [[zabka24 1]] | Wissen über fremde Zeiten, Kulturen und Innenwelten; Sprachwissen (Wortschatz, Satzbau, Stil) [[zabka24 3]] |
+| **Fähigkeiten** | Vorstellungen bilden, Vermutungen aufstellen und revidieren, Mehrdeutigkeit aushalten; über Literatur sprechen und schreiben, vortragen, szenisch, bildnerisch oder musikalisch gestalten, weiterschreiben [[zabka24 2]] | Gesprächsfähigkeit, Kreativität und Fantasie, Perspektivenübernahme und Einfühlung, moralisches Urteilen [[zabka24 3]] |
+| **Einstellungen** | Lesemotivation – nicht pauschal, sondern differenziert; erweiterte Maßstäbe, um Literatur zu werten [[zabka24 2]] | Wertschätzung genauer Sprache, Ambiguitätstoleranz, Anerkennung anderer Deutungen und Meinungen [[zabka24 3]] |
+
+Beide Bereiche hängen zusammen: Nur wer zum Beispiel erkennt, wie vielschichtig ein Text Perspektiven und Konflikte gestaltet, kann daraus etwas für sich gewinnen – und nur wer einem Text Bedeutung für sich zuschreibt, lässt sich auf schwierige Verstehensarbeit ein. [[zabka24 4]] Literatur gilt heute nicht mehr als Medium der Werteerziehung mit Vorbildfunktion, sondern als Anlass zur Selbst- und Fremdreflexion. [[zabka24 3–4]] Spinner hatte 1999 sechs Zielfelder zusammengefasst: Lesefreude, Texterschließung, literarische Bildung, Imagination und Kreativität, Identität und Fremdverstehen sowie die Auseinandersetzung mit Grundfragen des Menschseins. [[zabka24 4]]
 
 ### Die elf Aspekte literarischen Lernens [[spin06ll 8–13]]
 Die Aspekte reichen vom imaginativen Eintauchen bis zum distanzierten literaturgeschichtlichen Bewusstsein – alle sind aber auf allen Klassenstufen bedeutsam. Grundschulkinder begegnen etwa der Geschichtlichkeit von Literatur an altertümlichen Wörtern im Märchen. [[spin06ll 8]]
@@ -32,6 +43,23 @@ Die Aspekte reichen vom imaginativen Eintauchen bis zum distanzierten literaturg
 10. **Prototypische Vorstellungen von Gattungen gewinnen.** Statt Merkmalslisten auswendig zu lernen, lernen Kinder typische Beispiele von Märchen oder Fabeln kennen und verbinden den Begriff mit diesen Ankerbeispielen – ohne die Illusion, dass sich jeder Text eindeutig einordnen lässt. [[spin06ll 13]]
 11. **Literaturhistorisches Bewusstsein entwickeln.** Vor allem ein Ziel höherer Klassen; in der Grundschule lässt sich Intertextualität anbahnen, weil viele Kinderbücher auf frühere Texte wie Märchen anspielen. [[spin06ll 13]]
 
+### Von elf Aspekten zu neun Bezugspunkten [[zabka22 38–41]]
+Spinner hat seine Liste später überarbeitet: Seit 2010 behandelt er das literarische Gespräch als Methode, in der Fassung von 2019 nennt er zehn Aspekte. [[zabka22 39]] Zabka, Winkler, Wieser und Pieper denken die Aspekte weiter und gehen dabei von typischen Eigenschaften literarischer Texte aus – sie sprechen von **neun Bezugspunkten literarischen Lernens**: [[zabka22 38, 40]]
+
+| Lernen in Bezug auf … | entspricht bei Spinner (2019) etwa … |
+|---|---|
+| 1. innere und äußere Textwelt | beim Lesen und Hören Vorstellungen entwickeln |
+| 2. Zusammenhänge im Dargestellten | narrative Handlungslogik verstehen |
+| 3. die Textoberfläche | sprachliche Gestaltung aufmerksam wahrnehmen |
+| 4. Mehrdeutigkeit | sich auf die Unabschließbarkeit des Sinnbildungsprozesses einlassen |
+| 5. Indirektheit und Sinnbildlichkeit | symbolische Ausdrucksweise verstehen |
+| 6. perspektivische Darstellung | Perspektiven literarischer Figuren nachvollziehen |
+| 7. Fiktionalität | mit Fiktionalität bewusst umgehen |
+| 8. Gattungseigenschaften | prototypische Vorstellungen von Gattungen gewinnen |
+| 9. Kontexte | literaturhistorisches Bewusstsein entwickeln |
+
+Der Aspekt, subjektive Beteiligung und genaue Textwahrnehmung zu verbinden, gilt dabei für alle neun Punkte. [[zabka22 40]] Neu ist, dass jeder Bezugspunkt im allgemeinen sprachlichen Lernen und Textverstehen verankert wird und dass jeweils Wissen und Können unterschieden werden. [[zabka22 38, 40]] Wie bei Spinner überschneiden sich die Punkte, und ihre Reihenfolge ist **keine Abfolge von Lernschritten**, sondern eine Auswahl, aus der man Ziele zusammenstellt. [[zabka22 41]]
+
 ### Lesen, Hören, Schreiben und andere Medien [[spin06ll 13–15]]
 - **Medienästhetisches Lernen:** Viele Teilkompetenzen gelten für Film wie für Literatur – symbolisches Verstehen, Umgang mit Fiktion, dramaturgische Logik. Der Weg muss nicht immer vom Buch zum Film führen: Am Film lässt sich üben, aus Mimik, Gestik und Kleidung auf Inneres zu schließen, und das dann auf einen literarischen Text übertragen. [[spin06ll 13–14]]
 - **Sachtexte:** Wer ein Sachbuch liest, weil eine fremde Welt fasziniert, liest ebenfalls „literarisch“ – gerade Jungen befriedigen mit Sachbüchern auch imaginative Bedürfnisse. [[spin06ll 14–15]]
@@ -42,6 +70,21 @@ Kinder schreiben Fantasiegeschichten nach narrativen Mustern, die sie aus Geschi
 
 ### Methoden: Vielfalt, aber keine Beliebigkeit [[spin06ll 15–16]]
 Gespräch und Analyse, offenes literarisches Gespräch, Vorlesesituationen und produktives Arbeiten kommen infrage. Methoden dürfen sich aber nicht verselbstständigen – weder die Analyse rhetorischer Figuren als Selbstzweck noch geschäftiges Tun im handlungs- und produktionsorientierten Unterricht ohne klares Kompetenzziel. Meist ist eine gut überlegte Verbindung mehrerer Zugänge sinnvoll. → [Handelnd und produktiv mit Literatur](#/thema/deutsch/handlungs-produktionsorientiert)
+
+### Texte auswählen [[zabka22 65–70]]
+Die Textauswahl hängt an vielen Faktoren – Rahmenvorgaben, Ziele, Verfügbarkeit, nicht zuletzt an Gewohnheiten und eigenen Vorlieben. Deshalb lohnt es sich, die eigenen Gründe zu prüfen: Worauf stützt sich die Annahme, dass ein Text zu dieser Klasse passt? Welche Alternativen gibt es? [[zabka22 65–66]] Ein Text sollte Potenzial in **beiden** Zieldimensionen bieten; sonst droht eine Schieflage – entweder wird er nur als Problemgeschichte („Lebenshilfe“) oder nur als Beispiel für Form und Gattung behandelt. [[zabka22 67–68]] Auch der vielzitierte **Lebensweltbezug** trägt allein nicht: Literatur öffnet gerade auch fremde Erfahrungsräume – sonst ließe sich der Reiz von Fantasy oder historischen Romanen nicht erklären. Wichtiger als Ähnlichkeiten zum Alltag der Kinder ist, ob der Text ihnen Fragen eröffnet, die für sie bedeutsam sind. [[zabka22 70]] → [Realistische Kinderliteratur](#/thema/deutsch/realistische-kinderliteratur)
+
+### Ziele formulieren [[zabka24 5–6]]
+Ziele reichen von langfristigen Bildungsstandards über Ziele für Reihen und Stunden bis zu **Feinzielen** einzelner Phasen; letztere bleiben im Alltag oft unausgesprochen, und zur Planung gehört, sie bewusst zu machen. [[zabka24 5]] Aus übergeordneten Zielen lassen sich Stundenziele nicht einfach ableiten, denn jede Planung verbindet Entscheidungen über Wissen, Inhalt, Fähigkeiten und Verfahren. [[zabka24 5–6]] Nach der älteren Lernzieltheorie dürfte ein Ziel nur ein überprüfbares Ergebnis nennen. Weil literarisches Verstehen sich aber an vielen, auch unvorhersehbaren Anzeichen zeigt, hält Zabka auch prozessbezogene Ziele wie „Die Kinder deuten, warum die Figur so handelt“ für zulässig – ergänzt um Hinweise, woran man das Lernen erkennen könnte. [[zabka24 6]]
+
+### Phasenmodelle für Literaturstunden [[spin10 236–237]]
+Viel diskutiert werden Phasenmodelle, die den Ablauf einer Stunde oder Reihe ordnen. Am einflussreichsten war Jürgen Krefts Modell mit vier Phasen; Joachim Fritzsche hat es in vier Leitfragen übersetzt: [[spin10 236–237]]
+1. **Verhakung im Text:** Was löst der Text in mir aus?
+2. **Rückfrage an den Text:** Was steht da?
+3. **Aneignung:** Was folgt aus dem verstandenen Text für mich?
+4. **Applikation:** Was folgt daraus für uns?
+
+Günter Waldmann ergänzt eine spielerische Einstimmung vorab und eine Phase konkretisierender, vorstellender Aneignung vor dem textnahen Erarbeiten. [[spin10 237]] Spinner betont, dass gelungenes literarisches Lernen vor allem aus einer durchdachten Kombination von Methoden entsteht. [[spin10 190]]
 
 ### Lesekompetenz, literarische und poetische Kompetenz [[abraham08 17–22]]
 Abraham ordnet die Kompetenzen zwei verschiedenen kulturellen Praxen zu – nicht als Stufenfolge von „einfach“ zu „höher“. [[abraham08 18–19]]
@@ -62,6 +105,8 @@ Alle drei Felder werden angelegt, bevor das Lesenlernen beginnt; am meisten gilt
 - Gattungsmerkmale werden als Liste auswendig gelernt, ohne typische Beispiele zu kennen. [[spin06ll 13]]
 - Produktive Methoden werden eingesetzt, ohne zu klären, welche Kompetenz sich entwickeln soll. [[spin06ll 15–16]]
 - Literaturunterricht hat nur explizites Analysieren im Blick und übersieht das implizite Wissen der Kinder. [[spin06ll 16]]
+- Ein Text wird nur wegen seines Problemthemas oder nur als Gattungsbeispiel ausgewählt. [[zabka22 68]]
+- Eine Methode wird gewählt, weil sie „immer klappt“ oder Spaß gemacht hat – das allein rechtfertigt sie nicht. [[spin10 191]]
 
 ## Bilder
 ![Literarisches Lernen](deutsch/literarisches-lernen.svg)
@@ -71,3 +116,6 @@ Alle drei Felder werden angelegt, bevor das Lesenlernen beginnt; am meisten gilt
 - Alterität: Erfahrung des Anderen, Fremden an Figuren und Texten [[spin06ll 9]]
 - Intertextualität: Bezüge eines Textes auf andere Texte, z. B. Anspielungen auf Märchen [[spin06ll 13]]
 - Anschlusskommunikation: Austausch mit anderen über das Gelesene [[spin06ll 12]]
+- Erziehung zur Literatur: Ziele, die Wissen, Fähigkeiten und Einstellungen im Umgang mit Literatur betreffen [[zabka24 1]]
+- Erziehung durch Literatur: Ziele der Persönlichkeitsbildung, für die Literatur das Medium ist [[zabka24 3]]
+- Feinziel: sehr konkretes Ziel für eine einzelne Unterrichtsphase [[zabka24 5]]

@@ -6,7 +6,7 @@ klassen: 1, 2
 kurz: Erlebnisse und ausgedachte Geschichten verständlich und lebendig erzählen.
 lehrplan: lsa-d12-sprechen-zu, lsa-d12-sprechen-vor, lsa-d34-sprechen-zu, he-d-gespraeche, he-d-gespraechsformen, th26-d-2, th10-d-4, kmk-d-sz1
 bild: deutsch/erzaehlen.svg
-buch: sks 11, 13, 38, 76–79, 81, 91 | dehn15 12–21 | wardetzky09 317–328
+buch: sks 11, 13, 38, 76–79, 81, 91 | dehn15 12–21 | wardetzky09 317–328 | spin10 199–200
 schlagworte: mündlich erzählen, Erzählkreis, Morgenkreis, Bildergeschichte, Erzählstein, Reihenfolge, Erzählfaden, roter Faden, Geschichtenmaus, Kamishibai, Erlebnisse
 ---
 ## Sachinfo
@@ -66,6 +66,9 @@ Mechthild Dehn nennt drei Aspekte aus der Erzählforschung, die lernförderliche
 - **Fiktional vor faktual:** Fantasiegeschichten entwickeln sich deutlich schneller als Erlebniserzählungen. Am Ende von Klasse 1 schreiben viele Kinder zu einem Erlebnis nur ein einziges Ereignis auf, zum Bilderbuch aber ganze Geschichten mit „Es war einmal“, „Eines Tages“ und einem Wendepunkt. [[dehn15 17–18]]
 - **Bildergeschichten sind am schwersten:** Sie wirken zugleich erfunden und wirklich, sind eine reine Schulform und werden an einer Musterlösung gemessen; wenn alle dieselbe Vorlage haben, fehlt der Grund zum Erzählen. [[dehn15 20]]
 - **Schriftlich differenzierter:** Schriftliche Erzählungen sind oft differenzierter als mündliche Beiträge im Klassengespräch – vermutlich weil der Gesprächsdruck wegfällt und mehr Zeit zum Planen bleibt. [[dehn15 20–21]]
+
+### Nacherzählen [[spin10 199–200]]
+Das mündliche Nacherzählen dient in unteren Klassen oft als Einstieg in die Textbesprechung und zur Sicherung des Inhalts. Die Didaktik hat es scharf kritisiert, wenn es nur Wiedergabe sein soll und Fantasie und Ich-Beteiligung ausschließt. Sinnvoll wird es, wenn Kinder eine Geschichte **auf ihre eigene Weise** nacherzählen und Akzente setzen dürfen – wenn sie von einer Geschichte berührt sind, ist ihnen das oft ein Bedürfnis. Dabei eignen sie sich Muster und Stilmerkmale literarischer Texte an, etwa rhythmische Elemente; Kindern mit Deutsch als Zweitsprache hilft es, neue Wörter im Zusammenhang zu lernen. [[spin10 199]] Anspruchsvoller ist das **Erzählen aus der Sicht einer Figur**, die das Kind als selbst gebastelte Pappfigur in der Hand hält. [[spin10 199]] Nacherzählen kann auch als eigene Form geübt werden: eine Geschichte für Zuhörende spannend erzählen, mit Stimme, Blick und Pausen – eine lustige Geschichte anders als eine unheimliche; Verkleidung hilft, in die Erzählrolle zu finden. [[spin10 200]]
 
 ### Erwachsene erzählen [[wardetzky09 318–326]]
 - **Brücke zum Buch:** Erzählen knüpft an die Mündlichkeit an, in der Schulanfänger lernen, und macht neugierig auf das, was in Büchern steckt. Deshalb sollte es in der Grundschule tägliche Erfahrung sein – Lehrkräfte sollten gute Erzähler sein. [[wardetzky09 320–321]]

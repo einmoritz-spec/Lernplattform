@@ -6,7 +6,8 @@ klassen: 1, 2, 3, 4
 kurz: Kinderbücher auswählen, lesen, besprechen und vorstellen – literarisches Gespräch und Lesetagebuch.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, lsa-d34-medien, he-d-lese-erwartung, he-d-rezipieren, th26-d-mediennutzen, th26-d-praesentieren, th10-d-6, kmk-d-tm1, kmk-d-tm2, kmk-d-tm5
 bild: deutsch/kinderbuch.svg
-schlagworte: Bilderbuch, Bild-Text-Beziehung, Sachbilderbuch, Kinderbuch, Ganzschrift, Klassenlektüre, Lesetagebuch, literarisches Gespräch, Figuren, Autor, Klappentext, Bücherei, Antolin
+buch: spin10 191–201, 229
+schlagworte: Lesemappe, Lesebegleitheft, Leseanimation, Lesestunde, Lesepass, Buchpräsentation, Bilderbuch, Bild-Text-Beziehung, Sachbilderbuch, Kinderbuch, Ganzschrift, Klassenlektüre, Lesetagebuch, literarisches Gespräch, Figuren, Autor, Klappentext, Bücherei, Antolin
 ---
 ## Sachinfo
 Die gemeinsame Lektüre eines Kinderbuchs (**Ganzschrift**) oder das Lesen selbst gewählter Bücher ist Kern literarischen Lernens. Ziel ist **Lesefreude** und der Aufbau einer eigenen **Lesebiografie**.
@@ -44,7 +45,36 @@ Kinder lesen mehr, wenn sie **frei wählen** dürfen, **Zeit zum Lesen** bekomme
 
 > Klassiker für die Grundschule: *Das Sams*, *Pippi Langstrumpf*, *Die kleine Hexe*, *Rico, Oskar und die Tieferschatten* (eher Klasse 4).
 
+### Lesekultur in der Schule [[spin10 191–192]]
+Leseanimation will Lust aufs Lesen machen und eine Lesekultur in der Schule aufbauen, die über den Unterricht hinausreicht; sie ist vor allem in der Grundschule verbreitet. [[spin10 191]] Spinner nennt als Möglichkeiten: [[spin10 192]]
+- eine **Klassenbücherei** mit Leseecke und die Schulbibliothek nutzen,
+- **Lesekisten**, die eine Zeit lang im Klassenzimmer stehen und aus denen ausgeliehen wird,
+- **Lesestunden**, in denen alle still in einem selbst gewählten Buch lesen,
+- **extensives Lesen** mit einem Lesepass, in den gelesene Bücher eingetragen werden – mit Urkunde ab einer bestimmten Zahl,
+- **Lesenacht**, Buchwoche und andere Projekte,
+- **Lesungen** und Schreibwerkstätten mit Autorinnen und Autoren,
+- Besuche in **Buchhandlung und Bibliothek**,
+- **Buchempfehlungen** schreiben und austauschen.
+
+Leseanimation wirkt nur, wenn Kinder mit echten Büchern umgehen, nicht nur mit Lesebuch und Kopien. Hör- und andere Medien verdrängen das Lesen nicht – für manche Nichtleser sind sie gerade eine Brücke dorthin. [[spin10 192]]
+
+### Lesetagebuch, Lesemappe, Lesebegleitheft [[spin10 193–195]]
+Im **Lesetagebuch** halten Kinder fest, was sie wann gelesen haben, und notieren Eindrücke, Gedanken, Fragen und Meinungen; sie sollen dabei ihr eigenes Lesen reflektieren und selbstständig mit Texten umgehen. Für die Grundschule hat vor allem Andrea Bertschi-Kaufmann dazu geforscht. [[spin10 193]] Die Hinweise sollten offen bleiben – keine vorgedruckten Arbeitsblätter zum Ausfüllen. Ein Handzettel kann wenige feste Regeln enthalten (Titel, Autorin oder Autor, Datum und einige Sätze nach jedem Lesen) und viele Wahlmöglichkeiten anbieten: [[spin10 193–194]]
+- eine spannende, lustige oder traurige Stelle abschreiben,
+- Figuren beschreiben, zeichnen, einen Steckbrief oder ein Interview mit ihnen anlegen,
+- eine Karte der Schauplätze zeichnen oder einen Comic malen,
+- begründen, was gefallen hat und was nicht, und wem man das Buch empfehlen würde,
+- einen anderen Schluss erfinden oder einen Brief an eine Figur schreiben,
+- sich selbst in die Geschichte hineindenken: Was würde ich zu den Figuren sagen?
+- Erinnerungen, Fragen und Wünsche notieren, die beim Lesen kommen.
+
+Kinder, die sich mit der Selbstständigkeit überfordert fühlen, brauchen ermutigende Begleitung. Einträge können ins Gespräch kommen – etwa wenn an einem festen Wochentag drei Kinder etwas vorlesen. [[spin10 195]] Die **Lesemappe** sammelt Arbeiten zu einem Buch. Das **Lesebegleitheft** dagegen besteht aus vorgegebenen Arbeitsblättern, oft mit Verständnisfragen und Rätseln; es eignet sich zur Einzelarbeit, birgt aber die Gefahr, dass Lesen zum Abarbeiten von Blättern wird. [[spin10 195]]
+
+### Bücher vorstellen [[spin10 201]]
+Die **Buchpräsentation** ist vor allem in unteren Klassen verbreitet. Sie zielt doppelt: sich intensiver auf ein Buch einzulassen und vor anderen anschaulich zu sprechen und vorzulesen. Meist wählen die Kinder selbst, auch Sachbücher sind möglich. Wird nicht ein gemeinsames Buch gelesen, wählen alle aus einer Bücherliste; wer dasselbe Buch gewählt hat, bildet eine Gruppe und stellt es nach einigen Stunden Gruppenarbeit der Klasse vor – etwa mit szenischem Vorlesen oder kleinen Spielszenen, ohne dass der Medienaufwand ausufert. [[spin10 201]]
+
 ## Typische Fehler
+- Das Lesetagebuch wird zum vorgedruckten Arbeitsheft; Lesen wird zum Abarbeiten von Blättern. [[spin10 193, 195]]
 - Lesetagebücher als reine Abfrage von Inhalten.
 - Lehrkraft gibt die „richtige“ Deutung vor.
 
@@ -75,6 +105,11 @@ Kinder lesen mehr, wenn sie **frei wählen** dürfen, **Zeit zum Lesen** bekomme
 ### Aus dem Fördermagazin
 - **Early Literacy – für alle!** (Kl. 1–4): Förderung durch Unterstützte Kommunikation am Beispiel des dialogischen Bilderbuchlesens mit der SPEAKall! App. [[fm-2025-4 12–15]]
 - **Silent Books wirken Wunder** (ab Kl. 2): Anhand des Bilderbuches „Der rote Regenschirm“ wird aufgezeigt, wie die sprachlichen Kompetenzen von Kindern sowohl in der Schule als auch zu Hause gefördert und erweitert werden können. [[fm-2025-2 18–23]]
+
+### Aus Spinner: Methoden des Literaturunterrichts
+- **Lesekiste:** In einer Kiste oder einem Schuhkarton ordnen Kinder Gegenstände und Figuren an, die in der Geschichte eine Rolle spielen – gesammelt, gebastelt oder gemalt, auch symbolisch (ein Herz für Verliebtsein). Wichtiger als das fertige Produkt ist das Auswählen, weil es zum Nachdenken über den Text anregt. [[spin10 229]]
+- **Lexikon zum Buch:** Figuren, wichtige Gegenstände und Orte auf Karteikarten knapp erklären und aufeinander verweisen. [[spin10 227]]
+- **Figurenplakate:** Zu jeder wichtigen Figur ein Plakat, auf dem während des Lesens alles gesammelt wird, was man über sie erfährt – ergänzt durch Zeichnungen, Requisiten und Ortspläne. [[spin10 227]]
 
 ### Weitere Ideen
 - **Lesekiste** und **Leserolle** als Buchvorstellung.

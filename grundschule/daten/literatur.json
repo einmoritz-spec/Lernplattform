@@ -13479,5 +13479,81 @@
       "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
       "url": "https://www.gew.de/ajum"
     }
+  },
+  {
+    "id": "spin10",
+    "kurz": "Spinner 2010: Methoden des Literaturunterrichts",
+    "titel": "Methoden des Literaturunterrichts",
+    "autoren": "Spinner, K. H.",
+    "verlag": "Schneider Verlag Hohengehren",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 55,
+    "versatz": -187,
+    "drive": "",
+    "pdf": "literatur/deutsch/spin10.pdf",
+    "apa": {
+      "autoren": [
+        "Spinner, K. H."
+      ],
+      "titel": "Methoden des Literaturunterrichts",
+      "in": {
+        "hrsg": [
+          "Kämper-van den Boogaart, M.",
+          "Spinner, K. H."
+        ],
+        "titel": "Lese- und Literaturunterricht: Teil 2. Kompetenzen und Unterrichtsziele, Methoden und Unterrichtsmaterialien, gegenwärtiger Stand der empirischen Unterrichtsforschung (Deutschunterricht in Theorie und Praxis, Bd. 11/2)",
+        "seiten": "190–242"
+      },
+      "verlag": "Schneider Verlag Hohengehren"
+    }
+  },
+  {
+    "id": "zabka22",
+    "kurz": "Zabka u. a. 2022: Studienbuch Literaturunterricht",
+    "titel": "Studienbuch Literaturunterricht. Unterrichtspraxis analysieren, reflektieren und gestalten",
+    "autoren": "Zabka, T.; Winkler, I.; Wieser, D.; Pieper, I.",
+    "verlag": "Kallmeyer in Verbindung mit Klett",
+    "jahr": "2022",
+    "isbn": "978-3-7727-1633-1",
+    "fach": "deutsch",
+    "seiten": 282,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "literatur/deutsch/zabka22.pdf",
+    "apa": {
+      "autoren": [
+        "Zabka, T.",
+        "Winkler, I.",
+        "Wieser, D.",
+        "Pieper, I."
+      ],
+      "titel": "Studienbuch Literaturunterricht: Unterrichtspraxis analysieren, reflektieren und gestalten",
+      "verlag": "Kallmeyer in Verbindung mit Klett"
+    }
+  },
+  {
+    "id": "zabka24",
+    "kurz": "Zabka 2024: Ziele im Literaturunterricht",
+    "titel": "Ziele im Literaturunterricht",
+    "autoren": "Zabka, T.",
+    "verlag": "KinderundJugendmedien.de",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/zabka24.pdf",
+    "apa": {
+      "autoren": [
+        "Zabka, T."
+      ],
+      "titel": "Ziele im Literaturunterricht",
+      "zusatz": "Fachlexikon Fachdidaktik",
+      "verlag": "KinderundJugendmedien.de",
+      "url": "https://www.kinderundjugendmedien.de/fachdidaktik/7214-ziele-im-literaturunterricht"
+    }
   }
 ]

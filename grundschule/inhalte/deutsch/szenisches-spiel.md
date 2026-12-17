@@ -6,8 +6,8 @@ klassen: 1, 2, 3, 4
 kurz: Rollen spielen, Standbilder bauen, kleine Szenen und Theaterstücke aufführen.
 lehrplan: lsa-d12-sprechen-vor, lsa-d34-sprechen-vor, lsa-d34-verstaendigung, he-d-produktiv, th26-d-2, th26-d-praesentieren, th10-d-4, kmk-d-sz4, kmk-d-tm5
 bild: deutsch/theater.svg
-buch: sks 14, 41, 57, 62–64, 73–74, 76, 78
-schlagworte: Theater, Rollenspiel, Standbild, Pantomime, szenisches Lesen, Requisite, Kulisse, Dialog, Improvisation, Fiktives Interview, Sprachförderung
+buch: sks 14, 41, 57, 62–64, 73–74, 76, 78 | spin10 200–201, 230–236
+schlagworte: Theater, Rollenspiel, Standbild, Pantomime, szenisches Lesen, Requisite, Kulisse, Dialog, Improvisation, Fiktives Interview, Sprachförderung, szenische Interpretation, Scheller, Statue, Schattenspiel, Stabpuppe, Lesetheater, heißer Stuhl, Hilfs-Ich, Stimmenskulptur
 ---
 ## Sachinfo
 ### Szenisches Spiel in der Sprachförderung [[sks 14, 74, 78]]
@@ -33,6 +33,19 @@ Die **Pantomime** gehört zu den bekannten und meist stark motivierenden Spielfo
 - **Theaterstück:** geprobtes Spiel mit Text, Kulisse und Requisiten
 - **Puppen- und Schattentheater:** auch für schüchterne Kinder gut
 - **Hörspiel und Sprechchor:** Stimme ohne Bühne
+
+### Darstellendes Spiel und szenische Interpretation [[spin10 230–236]]
+Im Umgang mit Literatur unterscheidet Spinner zwei Richtungen: das **darstellende Spiel**, das auf eine Aufführung zielt, und die **szenische Interpretation**, die prozessorientiert ist und dem tieferen Verstehen eines Textes dient; die Grenze ist fließend. [[spin10 230]] Zum darstellenden Spiel gehören Rollen lernen und spielen, Stegreifspiel, Puppenspiel, Hörszenen und das **Schattenspiel** – in unteren Klassen oft mit ausgeschnittenen Figuren an Schaschlikspießen auf dem Overheadprojektor. Ein Kind bewegt die Figur, ein anderes spricht; das entlastet, verlangt aber Abstimmung, und es zwingt dazu, sich auf das Wesentliche einer Figur zu konzentrieren. [[spin10 230–231]] Auch **Stabpuppen** aus Karton vor einem gespannten Tuch nehmen Kindern die Scheu, sich selbst zu zeigen. [[spin10 231]]
+
+Die szenische Interpretation geht vor allem auf Ingo Scheller zurück; für die Grundschule hat Dagmar Grenz seinen Ansatz umgesetzt. [[spin10 231]] Verfahren sind unter anderem: [[spin10 231–235]]
+- **Standbild:** Ein unsichtbarer Fotograf hat an einer Textstelle ein Foto gemacht, das stumm nachgestellt wird. Vier Wege dorthin: Die Gruppe plant gemeinsam; die Kinder stellen sich ohne Absprache nacheinander dazu; ein Kind formt als Regisseur die anderen wortlos wie Schaufensterpuppen; die Klasse gibt Anweisungen. Danach sagen die Figuren in einem Satz, was sie gerade denken. Standbilder eignen sich auch als Ratespiel zu Szenen, als Bildfolge der wichtigsten Stationen oder verändert („Hätte sie doch …“).
+- **Statue:** abstrakter als das Standbild – sie zeigt zum Beispiel die Beziehungen der Figuren oder mehrere Seiten einer Figur.
+- **Haltungen, Gänge und Sprechweisen erproben:** Alle gehen zum Beispiel im Flur so, wie sich die Figur am Anfang fühlt, dann wie an einer späteren Stelle. Sprechweisen können auch im Chor ausprobiert werden – gerade in unteren Klassen baut das Hemmungen ab.
+- **Pantomime:** langsam und genau; ein Kind liest vor, ein anderes spielt.
+- **Rolleninterview:** Eine Figur wird befragt, etwa auf dem „heißen Stuhl“ in der Mitte des Sitzkreises.
+- **Innerer Monolog** und **Hilfs-Ich:** Nach einem Stopp-Ruf spricht die Figur aus, was sie denkt – oder andere treten hinter sie und sprechen ihre Gedanken, etwa Argumente für und gegen eine Entscheidung.
+
+Die Lehrkraft leitet dabei stark an, aber nicht als Regisseurin mit fertiger Idee: Sie organisiert, stellt Aufgaben, unterstützt die Suche und sorgt für das Nachdenken danach. Ziel ist, dass die Kinder mit der Zeit selbst szenische Zugänge zu einem Text finden. [[spin10 236]]
 
 ### Commedia dell’Arte
 Die Commedia dell’Arte entstand im 16. Jahrhundert in Italien; ihre Einflüsse finden sich bis heute z. B. im Kasperle des Puppentheaters. Die Handlung ist nur in einem knappen Szenario (Handlungsbogen) festgelegt, alles andere wird frei und spontan gespielt. Für die Grundschule eignet sie sich besonders: Das Spiel basiert viel auf Bewegung und wenig Text, nähert sich dem kindlichen Spiel und gibt auch sprachlich schwächeren Kindern die Möglichkeit, sicherer im Vortrag zu werden; die Bühne braucht nur ein bemaltes Tuch. [[gsm-2025-2 40]]

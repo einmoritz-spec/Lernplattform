@@ -6,7 +6,7 @@ klassen: 1, 2, 3, 4
 kurz: Genau, schnell und betont lesen – Lautleseverfahren, Vorlesen mit Ausdruck.
 lehrplan: lsa-d12-lesen-basal, lsa-d34-lesen-basal, he-d-redebeitraege, th26-d-14, th26-d-praesentieren, th10-d-6, kmk-d-le1, kmk-d-sz4, kmk-d-tm5
 bild: deutsch/vorlesen.svg
-buch: lsb 4, 7–18, 21–41 | khm 18 | stlesen18 1 | spin06ll 16
+buch: lsb 4, 7–18, 21–41 | khm 18 | stlesen18 1 | spin06ll 16 | spin10 195–201
 schlagworte: Leseflüssigkeit, Lautlesen, Lautleseverfahren, Lesetandem, Lesegeschwindigkeit, betont vorlesen, Intonation, Vorlesewettbewerb
 ---
 ## Sachinfo
@@ -63,9 +63,27 @@ Laut Vorlesestudie 2018 fällt rund 78 % der Kinder, denen mehrmals in der Woche
 ### Vorlesen und literarisches Lernen [[spin06ll 16]]
 Vorlesen ist mehr als Erholung oder Belohnung: Es ist wichtig für das **implizite literarische Lernen**. Wer das im Blick hat, liest so vor, dass bei den Zuhörenden Vorstellungen entstehen können – Tempo und Pausen spielen dabei eine Rolle – und macht anspruchsvollere Mittel wie die Innensicht einer Figur durch die Stimme zugänglich. [[spin06ll 16]] Vorlesegespräche verlangen ein Wechselspiel von Eintauchen in die Geschichte und Nachdenken über die erzählte Welt. [[dehn15 21]] Familiäre Vorlesegespräche, in denen Erwachsene ein Kind über seine Verstehensgrenzen hinausführen, gelten als Grundlage literarischer Kompetenz; an sie knüpft das [literarische Gespräch](#/thema/deutsch/literarisches-gespraech) an. [[steinb10 2]]
 
+### Wenn die Lehrkraft vorliest [[spin10 195–197]]
+Beim Vorlesen kann eine Atmosphäre konzentrierter Aufmerksamkeit entstehen. Kinder, denen das eigene Lesen schwerfällt, erleben Literatur dabei ohne die Hürde des Entzifferns; alle erfahren, dass Texte in der Schule nicht nur Stoff für Aufgaben sind, sondern auch zum Genießen einladen – mit Klang, Rhythmus und Vorstellungsbildern. [[spin10 195]] Spinner unterscheidet drei Orte im Unterricht: [[spin10 195–196]]
+1. **Für sich:** eigene Vorlesestunden oder eine Viertelstunde Vorlesen zu Beginn jedes Schultags – in der Grundschule verbreitet. Bei langen Büchern darf gekürzt und das Ausgelassene kurz zusammengefasst werden.
+2. **Als Einstieg:** Das Vorlesen entlastet Kinder, die mit dem Erlesen Mühe haben, und gibt durch die Betonung schon eine Deutung vor. Gerade deshalb kann es manchmal sinnvoll sein, einen Text zuerst still lesen zu lassen – oder ihn in zwei Lesarten vorzulesen und darüber zu sprechen.
+3. **Zum Abschluss:** Nach einem besprochenen Text weitere Beispiele derselben Gattung vorlesen, ohne sie zu besprechen – damit die Kinder die Gattung kennenlernen und Genuss erfahren.
+
+Wer vorliest, muss sich selbst auf den Text einlassen und zugleich den Kontakt zu den Zuhörenden halten; Tempo, Lautstärke und Tonhöhe machen den Text lebendig, zurückhaltendes wie schauspielerisches Vorlesen hat seine Berechtigung. [[spin10 196]] **Vorlesegespräche** unterbrechen die Geschichte kurz und regen Mit- und Nachdenken an, etwa mit Impulsen zu: [[spin10 196–197]]
+- **Vorausdeuten:** Wie könnte es weitergehen?
+- **Eigenen Erfahrungen:** „Kennt ihr so eine Wut?“
+- **Perspektivenübernahme:** Wie hat sich die Figur wohl gefühlt?
+- **Bewerten:** Findest du richtig, was sie getan hat? Was würdest du tun?
+- **Deuten:** Lässt sich ihr Verhalten aus früheren Stellen erklären?
+
+In unteren Klassen genügt oft schon ein Innehalten und Aufblicken. Professionelle Hörfassungen sind eine Alternative mit eigenem Deutungsangebot, ersetzen aber nicht die besondere Beziehung in der Vorlesesituation. [[spin10 197]]
+
 ### Vorlesen mit Ausdruck
 
 Kriterien für betontes Vorlesen lassen sich mit den Kindern aus Negativbeispielen erarbeiten (zu undeutlich, zu schnell, zu langsam, zu leise, zu monoton, ohne Punkt und Komma): die Satzzeichen beachten, die Lautstärke anpassen, Sprecher und Sprecherwechsel sowie Redeverben und Adjektive berücksichtigen und betonen, das Tempo anpassen und Pausen aktiv setzen. Grundlage ist ein Gespür für die Satzmelodie der Satzarten – und die Texterschließung, der Schlüssel für einen gelungenen Lesevortrag. [[gsm-2023-6 40]] Auch die Großschreibung hilft: Nach jeder Nominalgruppe kann eine Pause folgen, ihr Kern wird betont (siehe [Groß- und Kleinschreibung](#/thema/deutsch/grossschreibung)). [[gsm-2023-1 23–24]]
+
+### Kinder lesen vor [[spin10 197–201]]
+Unvorbereitetes **Reihum-Lesen** bringt wenig, weil immer nur ein Kind liest; besser ist **vorbereitetes Vorlesen**, zum Beispiel mit einfachen Markierungen für Betonung und Pausen. [[spin10 197–198]] Beim **szenischen Lesen** teilen mehrere Kinder einen Text auf, verteilen sich im Raum und setzen Stimme, Haltung, Mimik und Gestik ein; es wird in Gruppen vorbereitet und ist für viele weniger belastend als der Einzelvortrag. [[spin10 200]] Das **Lesetheater** macht aus einem Prosatext ein Skript für mehrere Stimmen – sinnvollerweise mit mehr als einer Erzählstimme, weil die Erzählerrede viel Raum einnimmt. [[spin10 201]] → [Szenisches Spiel](#/thema/deutsch/szenisches-spiel)
 
 ### Vorleser sein
 

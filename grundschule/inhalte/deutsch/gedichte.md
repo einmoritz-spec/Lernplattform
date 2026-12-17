@@ -6,7 +6,7 @@ klassen: 1, 2, 3, 4
 kurz: Reim, Strophe, Vers, Rhythmus – Gedichte hören, lesen, vortragen und verstehen.
 lehrplan: lsa-d12-textwissen, lsa-d34-textwissen, lsa-d34-sprechen-vor, he-d-textformen, he-d-redebeitraege, th26-d-textwissen, th26-d-praesentieren, th10-d-6, kmk-d-tm1, kmk-d-tm3, kmk-d-tm5
 bild: deutsch/gedicht.svg
-buch: reger00 80–112 | ajum21 4–7 | karst21 25–31 | zoehrer21 19–22
+buch: reger00 80–112 | ajum21 4–7 | karst21 25–31 | zoehrer21 19–22 | spin10 198–200, 216–222
 schlagworte: Sprachspiel, Nonsens, Lautgedicht, Zungenbrecher, Schüttelreim, Limerick, Lügengedicht, Verkehrte Welt, Rätsel, Figurengedicht, Lyrik-Bilderbuch, Lyrikgespräch, Gedicht, Lyrik, Reim, Strophe, Vers, Rhythmus, Paarreim, Kreuzreim, lyrisches Ich, Ballade, auswendig lernen, Vortrag
 ---
 ## Sachinfo
@@ -68,6 +68,8 @@ Gedichte werden auswendig gelernt und vorgetragen – mit **Betonung, Pausen, La
 
 Auswendiglernen geht leichter in **kleinen Schritten** (strophenweise) und mit Hilfen: Bilder malen, Gesten, mit Bewegung sprechen.
 
+Das **Auswendiglernen** von Gedichten war lange eine zentrale Lernform und ist seit den 1960er- und 1970er-Jahren umstritten. Abwehr entsteht vor allem aus Angst, stecken zu bleiben – besonders, wenn der Vortrag benotet wird. Ein Kind als **Souffleur** nimmt diese Angst. Erfahrungen gerade aus der Grundschule zeigen, dass Kinder viel Freude am Vortragen haben können; günstig ist, sie aus Vorschlägen wählen zu lassen, und Lösener plädiert sogar für völlige Freiwilligkeit. [[spin10 199]] Der Vortrag muss nicht am Ende stehen: Wird ein Gedicht zuerst laut gelesen, kann die gewählte Sprechweise zum Anlass werden, über seine Deutung nachzudenken – besonders, wenn verschiedene Sprechweisen ausprobiert werden. [[spin10 198]] Beim **szenischen Lesen** teilen Kinder in Gruppen Strophen, Verse oder Wörter untereinander auf, sprechen auch im Chor, wiederholen Teile, verabreden Lautstärke und Tempo und überlegen, wo sie im Raum stehen. [[spin10 200]]
+
 > Nicht jedes Gedicht reimt sich!
 
 ## Typische Fehler
@@ -112,6 +114,15 @@ Auswendiglernen geht leichter in **kleinen Schritten** (strophenweise) und mit H
 - **Reimwort weglassen:** Beim Vorlesen das Reimwort am Zeilenende auslassen und die Kinder raten lassen. [[wildeisen21 32–33]]
 - **Gedichte in Bibliothek und Schulhaus:** ein Treppengedicht auf den Stufen, das Gedicht der Woche groß im Fenster, beim Lesefest abgeschriebene Gedichte an Luftballons fliegen lassen. [[wildeisen21 33]]
 - **Gedicht-Wurstmaschine:** Fünf gemeinfreie Gedichte, jedes in einer anderen Schriftart, in einzelne Wörter zerschneiden und durchmischen; die Kinder legen eigene Gedichte daraus oder suchen die Ursprungsgedichte wieder zusammen. [[wildeisen21 35]]
+
+### Aus Spinner: Methoden des Literaturunterrichts
+- **Lieblingsgedicht wählen:** Aus einer Auswahl das Gedicht aussuchen, das am besten gefällt, und die Wahl vor der Klasse begründen – ohne dass sich alle einigen müssen. [[spin10 216]]
+- **Gedichte zu einer Jahreszeit vergleichen:** Herausfinden, wie verschieden etwa der Herbst erscheint – als Zeit reifer Früchte, bunten Laubs oder des Vergehens. [[spin10 216–217]]
+- **Wörter einsetzen:** Einzelne Wörter weglassen und Vorschläge sammeln; bei Gedichten auch auf Reim und Rhythmus achten. Lieber wenige Lücken, damit Zeit bleibt, über die Vorschläge und das Original zu sprechen. [[spin10 221]]
+- **Zwischen Fassungen wählen:** Zwei oder mehr Formulierungen oder Titel anbieten, eine davon das Original; abstimmen und Gründe nennen. [[spin10 221]]
+- **Gedichte entflechten:** Zwei Gedichte sind Zeile für Zeile ineinandergeschoben und werden wieder getrennt – danach erzählen die Kinder, woran sie die Teile erkannt haben. [[spin10 221–222]]
+- **Reihenfolge herstellen:** Vertauschte Verse oder Strophen ordnen; sind mehrere Ordnungen möglich, über die unterschiedliche Wirkung sprechen. [[spin10 222]]
+- **In Verse umbrechen:** Ein Gedicht wie Prosa fortlaufend vorgeben und selbst Verse bilden lassen. [[spin10 222]]
 
 ### Weitere Ideen
 - **Gedichte-Ausstellung mit Bildern:** Gedichte schön schreiben und illustrieren.

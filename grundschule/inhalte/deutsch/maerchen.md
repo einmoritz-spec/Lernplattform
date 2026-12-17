@@ -6,7 +6,7 @@ klassen: 1, 2, 3
 kurz: Merkmale von Märchen, Grimms Märchen, Märchen nacherzählen, verändern und spielen.
 lehrplan: lsa-d12-textwissen, lsa-d34-textwissen, he-d-textformen, he-d-lesarten, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/maerchen.svg
-buch: khm 5–6, 32 | richter05 112–130 | wardetzky09 317–329
+buch: khm 5–6, 32 | richter05 112–130 | wardetzky09 317–329 | spin10 217, 220
 schlagworte: Märchen, Brüder Grimm, Märchenmerkmale, Es war einmal, Gut und Böse, Zauber, magische Zahlen, Volksmärchen, Kunstmärchen
 ---
 ## Sachinfo
@@ -55,6 +55,10 @@ Kinder können Symbole noch kaum erklären, verstehen aber intuitiv den Wald im 
 ![Märchenschloss](deutsch/maerchen.svg)
 
 ## Unterrichtsideen
+### Aus Spinner: Methoden des Literaturunterrichts
+- **Märchenbilderbücher vergleichen:** Mehrere Bilderbücher zum selben Märchen nebeneinanderlegen; moderne Ausgaben arbeiten oft mit Verfremdung und Symbolen und regen zum Deuten an. [[spin10 220]]
+- **Märchen und Sage vergleichen:** Am Vergleich treten Stil und typischer Aufbau der beiden Gattungen hervor. [[spin10 217]] → [Fabeln und Sagen](#/thema/deutsch/fabeln-sagen)
+
 ### Weitere Ideen
 - **Märchenkoffer mit Requisiten zum Raten:** Gegenstände (Spindel, Apfel, Glasschuh) erkennen.
 - **Märchenwerkstatt:** Bausteine (Held, Gegner, Zauberding, Aufgabe) würfeln. Stationen zu Figuren, Orten, Formeln, Handlung.

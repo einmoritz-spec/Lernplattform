@@ -6,7 +6,7 @@ klassen: 1, 2, 3, 4
 kurz: Weiterschreiben, umschreiben, malen, vertonen, spielen – handlungs- und produktionsorientierter Literaturunterricht mit Zielen und Grenzen.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, he-d-rezipieren, he-d-lesarten, th26-d-praesentieren, th10-d-6, kmk-d-tm3, kmk-d-tm5
 bild: deutsch/handlungs-produktionsorientiert.svg
-buch: spin06hpo 247–257 | richter05 116–123 | karst21 28–29
+buch: spin06hpo 247–257 | spin10 220–232 | richter05 116–123 | karst21 28–29
 schlagworte: handlungsorientiert, produktionsorientiert, handelnder Umgang mit Texten, kreatives Schreiben, Leerstelle, Perspektivwechsel, Rollenübernahme, Parallelgeschichte, Vorgeschichte, Fortsetzung, szenische Interpretation, Klangcollage, Rezeptionsästhetik, Haas, Waldmann
 ---
 ## Sachinfo
@@ -46,11 +46,31 @@ Im handlungs- und produktionsorientierten Literaturunterricht lesen und analysie
 
 Auch Spinner warnt davor, dass die Freude über geschäftiges Tun von der Frage ablenkt, welche Kompetenz sich entwickeln soll. [[spin06ll 15–16]] Richter und Plath sehen handlungs- und produktionsorientierte Wege dann als sinnvoll, wenn sie über Motivation zu tieferem Verstehen führen und nicht bloß Spielhandlungen bleiben. [[richter05 123]]
 
+### Operative Verfahren [[spin10 220–222]]
+Der Begriff lehnt sich an die Proben im Grammatikunterricht an: Durch einfache Eingriffe ins sprachliche Material gewinnen Kinder Einsichten. Operative Verfahren passen zum entdeckenden Lernen, lassen sich unterschiedlich schwer gestalten und eignen sich für alle Klassenstufen. [[spin10 220]] Dazu gehören Wörter einsetzen, aus Formulierungsangeboten wählen, ineinandergeschobene Texte entflechten, eine Reihenfolge herstellen und – bei Gedichten – Fließtext in Verse umbrechen. [[spin10 221–222]] Ihr Kern: Die Kinder vollziehen ein Stück des Schreibprozesses selbst nach und wählen oder suchen Wörter wie eine Autorin. Das schärft den Blick für den Originaltext – aber nur, wenn über die Lösungen gesprochen wird. Ein bloßes Abarbeiten von Arbeitsblättern mit Lösungsbogen wird dem nicht gerecht; spielerisch dürfen die Verfahren sein, ein reines Quiz sollen sie nicht werden. [[spin10 221–222]]
+
+### Textproduktive Verfahren [[spin10 222–228]]
+Beim textproduktiven Arbeiten schreiben Kinder selbst in literarischer Form zu Texten. Das fordert mehr Kreativität als operative Verfahren, erlaubt individuelles Arbeiten und fördert die Vorstellungsbildung; es eignet sich für alle Klassenstufen. [[spin10 222]] Die heutige Form geht vor allem auf zwei Bücher von 1984 zurück – von Günter Waldmann und Gerhard Haas –, die den Ansatz rezeptionsästhetisch begründen. [[spin10 223]] Für die Grundschule eignen sich unter anderem: [[spin10 224–227]]
+- eine **Fortsetzung** an einer Wendestelle schreiben oder einen anderen Schluss erfinden,
+- nach dem **Muster** eines Textes einen eigenen schreiben – auch ohne vorherige Analyse, weil Kinder oft mehr übernehmen, als sie benennen können,
+- sich selbst in die Handlung **hineinschreiben** – was würde ich tun? (schon ab der Grundschule geeignet),
+- zu einem **Stichwort** aus dem Text schreiben, bevor das Original gelesen wird,
+- eine Figur in Ich-Form vorstellen (**Rollenbiografie**) und von der Klasse befragen lassen,
+- **Interviews**, **Briefe** und **Tagebucheinträge** von oder an Figuren,
+- einen **inneren Monolog** – für jüngere Kinder einfach „Stell dir vor, du bist …: Was denkst und fühlst du gerade?“ – oder Denkblasen wie im Comic,
+- **Träume** von Figuren erfinden,
+- aus der **Sicht einer anderen Figur**, eines Tieres oder Gegenstands erzählen; in der Grundschule bei illustrierten Büchern aus der Sicht eines abgebildeten Gegenstands.
+
+Die Schülertexte können zum Gespräch hinführen oder ihm folgen; der Vergleich untereinander und mit dem Original kann das Verstehen vertiefen. Damit jeder Text eine Leserin findet: mit dem Sitznachbarn tauschen, in Gruppen lesen, an die Pinnwand hängen oder in der Folgestunde drei Texte vorlesen. [[spin10 228]]
+
+### Bildnerisch und musikalisch gestalten [[spin10 228–230]]
+Literatur weckt innere Bilder und Klänge – „Kino im Kopf“. Bildnerische und akustische Verfahren unterstützen das und verbinden den Literaturunterricht mit ästhetischer Bildung. [[spin10 228]] Möglich sind Skizzen und Karten der Schauplätze, Bilder zu Figuren oder Landschaften, abstrakte Farbkompositionen zu einem Gedicht, Collagen oder ein Comic zum Text. [[spin10 228–229]] Beim **Strukturlegen** stellen Gruppen mit Spielfiguren, Gegenständen oder Knetfiguren eine Szene abbildhaft oder symbolisch auf einem Tisch dar und besprechen sie. [[spin10 229]] In der Grundschule werden vor allem **Orff-Instrumente** zu literarischen Texten eingesetzt. [[spin10 229]]
+
 ### Verfahren im Überblick
 | Zugang | Beispiele |
 |---|---|
 | **Schreiben** | Leerstellen füllen, inneren Monolog einfügen, Überschrift erfinden, aus anderer Perspektive umschreiben, Parallelgeschichte erfinden, Vor- und Nachgeschichten schreiben [[spin06hpo 250–253]] [[richter05 121–123]] |
-| **Operativ** | weggelassene Wörter einsetzen, vertauschte Versfolge wiederherstellen [[spin06hpo 247, 252]] |
+| **Operativ** | weggelassene Wörter einsetzen, vertauschte Versfolge wiederherstellen, Texte entflechten, aus Formulierungen wählen [[spin06hpo 247, 252]] [[spin10 221–222]] |
 | **Bildnerisch** | Skizze zum Text; in jeder Gedichtzeile ein Lieblingswort einkreisen und ein Bild darum malen [[spin06hpo 253]] [[karst21 28–29]] |
 | **Musisch** | Klangcollage zur Stimmung eines Gedichts [[karst21 29]] |
 | **Körperlich** | Pantomime; im Anfangsunterricht ein Gedicht mit Gesten vortragen und täglich gemeinsam mitsprechen [[spin06hpo 253]] [[karst21 29]] |
@@ -69,6 +89,7 @@ Auch Spinner warnt davor, dass die Freude über geschäftiges Tun von der Frage 
 - Weitere Ideen unter [Gedichte](#/thema/deutsch/gedichte).
 
 ## Typische Fehler
+- Operative Aufgaben werden mit Lösungsbogen abgearbeitet, ohne über die Vorschläge und das Original zu sprechen. [[spin10 222]]
 - Die Kinder sind beschäftigt, aber niemand hat geklärt, was sie dabei über den Text lernen. [[spin06ll 15–16]] [[spin06hpo 255–256]]
 - Eigene Ideen der Kinder überdecken den Text, statt ihn genauer wahrnehmen zu lassen. [[spin06hpo 256]]
 
