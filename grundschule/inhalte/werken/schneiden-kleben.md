@@ -59,21 +59,8 @@ Regeln: **Unterlage** nehmen, Klebstoff **sparsam** und von der Mitte zum Rand v
 - Zu viel Klebstoff – das Papier wellt sich und klebt an den Fingern. [[ohne Beleg]]
 - Klebestift ohne Kappe austrocknen lassen. [[ohne Beleg]]
 
-## Für Kinder
-Die Schere zeigt **von dir weg**. Bei einer Kurve drehst du das **Papier**, nicht die Schere. Nimm **wenig Kleber** und streiche ihn bis an den Rand – so wird alles glatt.
-
 ## Bilder
 ![Schere, Handhebelschere, Lochzange und Klebstoffe](werken/schneiden.svg)
-
-## Aufgaben
-- ★ Was drehst du, wenn du eine Kurve schneidest? => das Papier
-- ★ Welcher Klebstoff passt für Papier auf Papier? => der Klebestift
-- ★ Wie gibst du eine Schere weiter? => geschlossen, mit dem Griff voran
-- ★★ Was musst du beim Cutter nach dem Gebrauch unbedingt tun? => die Klinge einziehen
-- ★★ Wie schneidest du Zacken? => an jeder Ecke absetzen und von der anderen Seite neu ansetzen
-- ★★ Warum nimmt man für Pappe Weißleim statt Klebestift? => Der Klebestift hält bei dicker Pappe nicht fest genug.
-- ★★★ Nenne zwei Sicherheitsregeln für die Handhebelschere. => z. B. nur nach Einweisung und einzeln, Finger hinter dem Anschlag, Hebel danach sichern
-- ★★★ Warum wellt sich Papier, wenn man zu viel flüssigen Kleber nimmt? => Die Fasern saugen das Wasser auf und quellen.
 
 ## Versuche
 ### Welcher Kleber hält?

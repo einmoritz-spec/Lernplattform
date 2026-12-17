@@ -63,47 +63,8 @@ Vor dem Rechnen sollte **überschlagen** werden, wie viele Stellen das Ergebnis 
 - Der Rest wird größer als der Divisor. [[ohne Beleg]]
 - Marvins Fehler gehört zu dem bei Mahiko beschriebenen Typ „nicht das maximale Vielfache nutzen“: In 23 nimmt er nur 6 · 3 = 18, der Rest 5 ist größer als der Divisor; danach schreibt er das Teilergebnis 18 zweistellig ins Ergebnis. Richtig: 786. [[ohne Beleg]]
 
-## Für Kinder
-Teile **Stelle für Stelle**, von links nach rechts. Was übrig bleibt, tauschst du in die nächste Stelle um und nimmst es mit zur nächsten Ziffer.
-
-Passt der Divisor gar nicht hinein, schreibst du eine **0** ins Ergebnis.
-
 ## Bilder
 ![846 : 3 schriftlich](mathe/schriftlich-geteilt.svg)
-
-## Aufgaben
-- ★ 684 : 2 => 342
-- ★ 936 : 3 => 312
-- ★★ 624 : 4 => 156
-- ★★ 845 : 5 => 169
-- ★★ 1 476 : 6 => 246
-- ★★ 624 : 6 => 104
-- ★★ 917 : 4 => 229 Rest 1
-- ★★ Rechne 624 : 4 auch schrittweise: 400 : 4, 200 : 4, 24 : 4. => 100 + 50 + 6 = 156
-- ★★ 864 192 : 7 => 123 456
-- ★★ 2 257 : 7 => 322 Rest 3
-- ★★ 2 002 : 7 => 286
-- ★★★ 4 560 : 30 => 152
-- ★★★ 375 Kinder fahren in Bussen mit 50 Plätzen. Wie viele Busse? => 8 Busse (7 Busse für 350, 25 Kinder bleiben übrig)
-- ★★★ Welche Ziffer fehlt? 7☐2 : 4 = 188 => 752
-- ★★★ 12 246 : 6 => 2 041
-- ★★★ Finde den Fehler: 6 412 : 4 = 163 => Die Null fehlt: 6 412 : 4 = 1 603
-- ★★ 936 : 4 => 234
-- ★★ 25 396 : 7 => 3 628
-- ★★ 21 612 : 6 => 3 602
-- ★★ 22 545 : 5 => 4 509
-- ★★★ 5 472 : 12 => 456
-- ★★★ 13 780 : 20 => 689
-- ★★ 3 120 : 6 => 520
-- ★★ 4 860 : 9 => 540
-- ★★ 1249 Euro sollen gerecht auf 4 Kinder aufgeteilt werden. Wie viel Geld bekommt jedes Kind? => 1 249 : 4 = 312 Rest 1. Jedes Kind bekommt 312 €; teilt man auch den übrigen Euro, sind es 312,25 €.
-- ★★ 5 218 : 8 => 652 Rest 2
-- ★★ 5 301 : 9 => 589
-- ★★ 2 808 : 8 => 351
-- ★★★ Lara hat diese Aufgabe gerechnet: 2 356 : 4 = 589. Erkläre in deinen eigenen Worten, wie Lara gerechnet hat. (Die Wörter in der Sprechblase können dir helfen: wie oft, multiplizieren, dann, herunter holen, subtrahieren, dividieren, danach, schreiben, zuerst) => z. B.: Zuerst schaut sie, wie oft die 4 in die 23 passt: 5-mal. Sie schreibt 5, multipliziert 5 · 4 = 20 und subtrahiert: 23 − 20 = 3. Dann holt sie die 5 herunter: 35. Die 4 passt 8-mal in die 35, 8 · 4 = 32, Rest 3. Danach holt sie die 6 herunter: 36. Die 4 passt 9-mal, 9 · 4 = 36, Rest 0.
-- ★★★ Welchen Fehler hat Marvin gemacht? 2 358 : 3 = 6 186. Kannst du ihm einen Tipp geben, wie er den Fehler in Zukunft vermeiden kann? => In die 23 passt die 3 7-mal, nicht nur 6-mal (Rest 5 ist größer als 3); außerdem darf in jedem Schritt nur eine Ziffer ins Ergebnis. Richtig: 786. Tipp: Prüfe nach jedem Schritt, ob der Rest kleiner als der Divisor ist.
-- ★★★ Entscheide, ob du im Kopf, halbschriftlich oder schriftlich rechnest: 2 424 : 6. Wie hast du die Aufgabe gelöst? Warum hast du dich so entschieden? => 404; z. B. im Kopf: 2 400 : 6 = 400 und 24 : 6 = 4
-- ★★★ Entscheide, ob du im Kopf, halbschriftlich oder schriftlich rechnest: 1 211 : 7. Wie hast du die Aufgabe gelöst? Warum hast du dich so entschieden? => 173; z. B. halbschriftlich: 700 : 7 = 100, 490 : 7 = 70, 21 : 7 = 3
 
 ## Unterrichtsideen
 ### Aus Mahiko [[pkemhdiv1 1–6]] [[pkemhdiv4 1]]

@@ -42,21 +42,9 @@ Bevor es Räder gab, wurden Lasten getragen, auf **Schlitten** geschleift oder �
 - Räder nicht gesichert – sie fallen beim Test ab.
 - Lenkachse mit zwei Schrauben befestigt – sie lässt sich nicht drehen.
 
-## Für Kinder
-Ein Fahrzeug braucht einen **Rahmen**, **Achsen** und **Räder**. Die Räder dürfen nicht am Rahmen schleifen und müssen gut festgemacht sein. Mit einer **Lenkung** kannst du um die Kurve fahren: Die vordere Achse dreht sich dann um eine Schraube in der Mitte.
-
 ## Bilder
 ![Fahrzeugmodell mit Drehschemellenkung](werken/fahrzeug.svg)
 ![Vom Rundholz zum Speichenrad](werken/rad-geschichte.svg)
-
-## Aufgaben
-- ★ Nenne drei Fahrzeuge, die Menschen transportieren. => z. B. Fahrrad, Bus, Auto
-- ★ Welche Teile braucht jedes Fahrzeugmodell? => Rahmen, Achsen, Räder
-- ★★ Warum rollt ein Fahrzeug schlecht, wenn die Räder am Rahmen anliegen? => Es entsteht Reibung, die Räder bremsen.
-- ★★ Wozu braucht ein Fahrzeug eine Lenkung? => um die Fahrtrichtung zu ändern
-- ★★ Wie wird die Vorderachse bei der Drehschemellenkung befestigt? => mit einer Schraube in der Mitte (drehbar, gekontert)
-- ★★★ Dein Modell fährt an der Rampe immer nach links. Was kannst du prüfen? => ob die Achsen gerade und parallel sind, ob ein Rad schleift oder wackelt
-- ★★★ Wie hat man Lasten transportiert, bevor es das Rad gab? => getragen, auf Schlitten gezogen, über Rundhölzer gerollt
 
 ## Versuche
 ### Rollwettbewerb an der schiefen Ebene

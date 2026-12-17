@@ -32,22 +32,8 @@ Wie hat sich der Ort verändert? Wachsende Stadt, schrumpfendes Dorf, Strukturwa
 - Jahreszahlen werden nicht eingeordnet (Wie lange ist 1350 her?).
 - Sagen werden für historische Tatsachen gehalten.
 
-## Für Kinder
-In deinem Ort gibt es viele **Spuren der Vergangenheit**: eine alte Kirche, eine Burg, ein Denkmal oder alte Straßennamen.
-
-Such nach **Jahreszahlen** an Häusern. Wie alt ist das Gebäude?
-
 ## Bilder
 ![Burg](sachunterricht/burg.svg)
-
-## Aufgaben
-- ★ Welches ist das älteste Gebäude in deinem Ort? => individuell
-- ★ Fotografiere drei Spuren der Vergangenheit. => individuell
-- ★★ Nach wem ist eure Schule oder Straße benannt? Finde etwas über die Person heraus. => individuell
-- ★★ Wie sieht das Wappen deines Ortes aus? Was bedeutet es? => individuell
-- ★★ Ein Haus wurde 1650 gebaut. Wie alt ist es heute? => etwa 375 Jahre (je nach Jahr)
-- ★★★ Was sind Stolpersteine? => Gedenksteine im Gehweg für Menschen, die in der NS-Zeit verfolgt wurden
-- ★★★ Plant einen Stadtrundgang mit fünf Stationen. => Projekt
 
 ## Unterrichtsideen
 - **Heimatmuseum** oder Archiv besuchen.

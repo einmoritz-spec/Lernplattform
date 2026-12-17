@@ -49,22 +49,8 @@ Wichtig: Regeln (niemand wird ausgelacht), Freiwilligkeit bei Auftritten, Aufwä
 - Zu leise sprechen. [[ohne Beleg]]
 - Figuren werden überzogen, die Geschichte geht verloren. [[ohne Beleg]]
 
-## Für Kinder
-Im Theater spielst du eine **Rolle**. Überleg dir: Wie geht die Figur? Wie spricht sie? Ist sie froh oder wütend?
-
-Beim **Standbild** frierst du ein – wie auf einem Foto!
-
 ## Bilder
 ![Theatermasken](deutsch/theater.svg)
-
-## Aufgaben
-- ★ Zeige pantomimisch: Zähne putzen, einen schweren Koffer tragen. => Spiel
-- ★ Sprich „Guten Morgen“ fröhlich, müde, wütend. => Spiel
-- ★★ Baut ein Standbild zu einer Szene aus einem Märchen. Die anderen raten. => Spiel
-- ★★ Lest einen Dialog mit verteilten Rollen. => Übung
-- ★★ Spielt eine Streitsituation und findet eine Lösung. => Rollenspiel
-- ★★★ Schreibt eine Fabel in ein kleines Theaterstück um (mit Regieanweisungen). => individuell
-- ★★★ Plant eine Aufführung: Rollen, Kulisse, Requisiten. => Projekt
 
 ## Unterrichtsideen
 ### Aus der Handreichung [[sks 76]]

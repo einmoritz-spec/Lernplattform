@@ -111,26 +111,11 @@ Für den Unterricht ist der Schulgarten Inspirationsquelle ästhetischer Forschu
 - Im Duftbeet dürfe man alles probieren. Geschmackstests nur mit Pflanzen, die sicher essbar sind. [[lkb 154]]
 - Minze könne man einfach ins Beet setzen. Sie breitet sich stark aus und gehört in einen Kübel. [[lkb 153]]
 
-## Für Kinder
-Im Garten kannst du **sehen**, **hören**, **riechen**, **schmecken** und **fühlen**. Reibe ein Minzblatt zwischen den Fingern: Es duftet. Schließe die Augen und höre den Vögeln und Bienen zu. Gehe barfuß über einen Fühlpfad. **Probiere nur, was ein Erwachsener dir als essbar zeigt.**
-
 ## Bilder
 ![NaturGalerie: eine Blüte im bunten Rahmen](schulgarten/sinne/naturgalerie.webp)
 ![Radieschen-Geschmackstest](schulgarten/sinne/radieschen-geschmackstest.webp)
 ![Tastkästen aus Schubladen](schulgarten/sinne/tastkaesten.webp)
 ![Schild auf Englisch an der Kräuterspirale](schulgarten/sinne/schieferschild-rosemary.webp)
-
-## Aufgaben
-- ★ Nenne die fünf Sinne, die du im Garten brauchst. => Sehen, Hören, Riechen, Schmecken, Tasten
-- ★ Was kannst du im Garten hören? => z. B. Vögel, Bienen, Wasser, Regen, Wind
-- ★ Wie bringst du ein Minzblatt zum Duften? => zwischen den Fingern reiben
-- ★★ Warum eignet sich ein Hochbeet gut als Duftbeet? => Die Pflanzen stehen in Nasenhöhe.
-- ★★ Warum pflanzt man Minze in einen Kübel? => Sie breitet sich mit unterirdischen Sprossen stark aus.
-- ★★ Woran erkennst du, dass ein Tier da war, obwohl du es nicht siehst? => z. B. angefressener Zapfen, Loch in einer Haselnuss, Fährten, Kot, Larvenhülle
-- ★★ Wie fühlt sich ein Blatt vom Woll-Ziest an? => samtweich
-- ★★★ Beschreibe den Duft von drei Kräutern mit passenden Adjektiven. => individuell, z. B. frisch, zitronig, würzig
-- ★★★ Schreibe ein Elfchen über eine Pflanze aus dem Schulgarten. => individuell
-- ★★★ Warum heißt der Löwenzahn auf Englisch „dandelion“? => vom französischen „dent-de-lion“, Löwenzahn
 
 ## Versuche
 ### Schatzsuche im Garten [[mat 4.2]]

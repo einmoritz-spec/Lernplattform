@@ -31,22 +31,8 @@ Schiffe, Schwimmwesten, U-Boote, Heißluftballons, Schwimmhilfen, Fische (Schwim
 - „Schwere Dinge sinken, leichte schwimmen.“
 - „Große Dinge schwimmen“ – Größe allein entscheidet nicht.
 
-## Für Kinder
-Ein **Knetklumpen** sinkt. Formst du daraus ein **Boot**, schwimmt es! Es kommt also auch auf die **Form** an.
-
-Schreib zuerst deine **Vermutung** auf, dann probierst du es aus.
-
 ## Bilder
 ![Was schwimmt, was sinkt?](sachunterricht/schwimmen.svg)
-
-## Aufgaben
-- ★ Schwimmt oder sinkt es? Korken, Murmel, Holzklotz, Schlüssel => schwimmt, sinkt, schwimmt, sinkt
-- ★ Schreibe zuerst deine Vermutung auf, dann teste. => Forscherbogen
-- ★★ Forme Knete so, dass sie schwimmt. => Boot- oder Schalenform
-- ★★ Wie viele Murmeln trägt dein Knetboot? => individuell
-- ★★ Warum schwimmt ein großes Schiff aus Stahl? => Seine Form verdrängt viel Wasser; innen ist viel Luft.
-- ★★★ Lege ein Ei in Leitungswasser und in sehr salziges Wasser. Was passiert? => Im Salzwasser schwimmt es (mehr Auftrieb).
-- ★★★ Ein Apfel und eine Weintraube: Welches schwimmt? => Der Apfel schwimmt (Luft im Fruchtfleisch), die Weintraube sinkt meist.
 
 ## Versuche
 ### Knetboot-Wettbewerb

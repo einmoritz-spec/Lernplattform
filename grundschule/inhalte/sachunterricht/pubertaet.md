@@ -34,22 +34,8 @@ Bilder in Medien sind oft bearbeitet und zeigen **unrealistische Körper**. Kind
 - Kinder vergleichen sich und glauben, mit ihnen stimme etwas nicht.
 - Unsicherheit wird mit Albernheit überspielt – das ist normal; klare Gesprächsregeln helfen.
 
-## Für Kinder
-Wenn du größer wirst, verändert sich dein Körper. Diese Zeit heißt **Pubertät**. Bei jedem fängt sie zu einer anderen Zeit an.
-
-Auch deine **Gefühle** können sich ändern. Mal bist du fröhlich, mal genervt. Das ist ganz normal. Du kannst mit Erwachsenen, denen du vertraust, darüber sprechen.
-
 ## Bilder
 ![Vom Kind zum Erwachsenen](sachunterricht/entwicklung.svg)
-
-## Aufgaben
-- ★ Ordne die Lebensabschnitte: Erwachsener, Baby, Jugendlicher, Kind => Baby, Kind, Jugendlicher, Erwachsener
-- ★ Was konntest du als Baby, was kannst du heute? => individuell
-- ★★ Welche Veränderungen passieren in der Pubertät? => Wachstum, Haare, Schweiß, Gefühle; Brust und Periode bzw. Stimmbruch und Bart
-- ★★ Warum ist Körperpflege in der Pubertät besonders wichtig? => Mehr Schweiß und Hautfett
-- ★★ Schreibe Fragen zum Thema anonym auf einen Zettel für den Fragenkasten. => individuell
-- ★★★ Vergleiche ein Werbefoto mit einem echten Foto. Was wurde verändert? => z. B. Haut geglättet, Figur verändert
-- ★★★ Sammelt: Was gilt als „typisch Junge“, „typisch Mädchen“? Stimmt das immer? => Diskussion
 
 ## Unterrichtsideen
 - **Fragenkasten für anonyme Fragen:** Kinder stellen Fragen schriftlich.

@@ -44,22 +44,8 @@ Quellen vergleichen, **Absender** ansehen, **Datum**, **Beweisbild**. Künstlich
 - Fotos von anderen ohne Erlaubnis verschicken.
 - Fremden im Chat persönliche Daten verraten.
 
-## Für Kinder
-Im Internet gilt: **Gib keine persönlichen Daten** preis – nicht deinen Namen, deine Adresse oder Fotos.
-
-Ein gutes **Passwort** ist lang und geheim. Wenn dir im Internet etwas komisch vorkommt, **zeig es einem Erwachsenen**.
-
 ## Bilder
 ![Internet und Sicherheit](sachunterricht/internet.svg)
-
-## Aufgaben
-- ★ Hardware oder Software? Maus, Lernapp, Bildschirm, Browser => Hardware, Software, Hardware, Software
-- ★ Welche Daten darfst du im Internet nicht verraten? => Adresse, Telefonnummer, Passwort, voller Name, Fotos
-- ★★ Suche mit einer Kindersuchmaschine nach „Igel“. Welche Seite ist für Kinder gut? => individuell
-- ★★ Bilde ein sicheres Passwort mit der Merksatz-Methode. => individuell (nicht aufschreiben!)
-- ★★ Speichere eine Datei in einem eigenen Ordner und öffne sie wieder. => Übung
-- ★★★ Was tust du, wenn dir jemand im Chat gemeine Nachrichten schickt? => nicht antworten, Screenshot, Erwachsenen informieren, blockieren, melden
-- ★★★ Warum darfst du ein Foto deiner Freundin nicht einfach posten? => Recht am eigenen Bild – sie muss zustimmen.
 
 ## Unterrichtsideen
 - **Internet-Führerschein** (z. B. Internet-ABC).

@@ -47,26 +47,9 @@ Verpackungen (Quader, Zylinder), Bälle (Kugel), Dächer (Prisma), Eistüten (Ke
 - Die gekrümmte Fläche bei Zylinder und Kegel wird nicht als Fläche erkannt. [[ohne Beleg]]
 - Ein Würfel wird nicht als Quader anerkannt. [[ohne Beleg]]
 
-## Für Kinder
-Ein **Würfel** hat 8 Ecken, 12 Kanten und 6 Flächen. Alle Flächen sind gleich große Quadrate.
-
-Die **Kugel** rollt in alle Richtungen. Der **Zylinder** rollt nur geradeaus – und man kann ihn auch hinstellen.
-
 ## Bilder
 ![Würfel, Kugel, Zylinder](mathe/koerper.svg)
 ![Körper im Überblick](mathe/koerper-uebersicht.svg)
-
-## Aufgaben
-- ★ Finde im Klassenzimmer einen Würfel, einen Quader und einen Zylinder. => z. B. Spielwürfel, Schachtel, Dose
-- ★ Welche Körper können rollen? => Kugel, Zylinder, Kegel
-- ★ Wie viele Flächen hat ein Würfel? => 6
-- ★★ Baue einen Würfel aus Knete und Zahnstochern. Wie viele Zahnstocher brauchst du? => 12 (Kanten), dazu 8 Kugeln (Ecken)
-- ★★ Vergleiche Würfel und Quader. Was ist gleich, was anders? => beide 8 Ecken, 12 Kanten, 6 Flächen; beim Würfel alle Flächen gleich große Quadrate
-- ★★ Welcher Körper hat genau eine Spitze und eine Kreisfläche? => Kegel
-- ★★ Ist jeder Würfel ein Quader? Ist jeder Quader ein Würfel? => ja; nein
-- ★★★ Wie viele Kanten hat eine Pyramide mit dreieckiger Grundfläche? => 6
-- ★★★ Ein Körper hat 6 Flächen, davon sind 2 Quadrate und 4 Rechtecke. Wie heißt er? => Quader
-- ★★★ Lege einen Zylinder so, dass er von oben wie ein Rechteck aussieht. => Er liegt auf der gekrümmten Fläche.
 
 ## Unterrichtsideen
 ### Aus PIKAS

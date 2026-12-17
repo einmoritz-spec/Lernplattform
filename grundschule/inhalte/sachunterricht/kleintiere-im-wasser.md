@@ -192,21 +192,6 @@ Beim Keschern keine Tiere mit bloßen Fingern anfassen, die stechen können; mit
 - „Aus dem Bach darf man alle Krebse und Libellen mitnehmen.“ Libellen stehen unter Naturschutz; Edelkrebs und Steinkrebs sind stark gefährdet. Tiere nach dem Beobachten am Fangort freilassen.
 - „Ein Krebs im Gewässer ist immer ein heimischer Edelkrebs.“ Der Kamberkrebs aus Nordamerika wurde in vielen europäischen Gewässern ausgesetzt; der Edelkrebs ist heute selten.
 
-## Für Kinder
-Im Teich und im Bach lebt ein ganzes Heer an kleinen Tieren. Du findest sie mit Kescher, Sieb und Becherlupe.
-
-**Auf dem Wasser:** Der Wasserläufer läuft über das Wasser. Das Wasser hat an der Oberfläche eine Art dünne Haut. Sie trägt ihn. Seine Beine haben außerdem feine Härchen, die Wasser abstoßen.
-
-**Unter Wasser atmen:** Manche Tiere holen sich Luft an der Wasseroberfläche. Der Gelbrandkäfer streckt dazu sein Hinterende aus dem Wasser. Die Stabwanze und der Wasserskorpion haben ein Atemrohr wie einen Schnorchel. Die Wasserspinne baut sich eine Taucherglocke aus Luft. Andere Tiere haben Kiemen. Die Flussnapfschnecke atmet über die Haut.
-
-**Aus der Larve wird ein Tier mit Flügeln:** Libellen legen ihre Eier ins Wasser. Die Larven wachsen ein bis mehrere Jahre im Wasser und jagen dort Kleintiere. Später fliegt eine fertige Libelle. Die Gebänderte Prachtlibelle lebt als fertiges Tier nur drei bis vier Wochen.
-
-**Im Bach:** Das Wasser strömt schnell. Darum halten sich viele Tiere unter Steinen versteckt oder halten sich fest. Wenn du Steine umdrehst, siehst du Larven von Eintagsfliegen, Steinfliegen und Köcherfliegen. Die Köcherfliegenlarve baut sich eine kleine Röhre aus Sandkörnern.
-
-**Muscheln:** Eine Teichmuschel saugt Wasser ein und frisst die winzigen Teilchen darin. So macht sie das Wasser sauberer.
-
-**Wichtig:** Alle Libellen sind geschützt. Du darfst sie anschauen, aber nicht fangen. Tiere, die du keschern darfst, setzt du danach wieder dort aus, wo du sie gefunden hast. Am Wasser sind immer Erwachsene dabei.
-
 ## Bilder
 ![Wasserläufer auf der Wasserhaut](sachunterricht/gewaesser-tpw/kleintiere-im-wasser/wasserlaeufer.webp)
 ![Torf-Mosaikjungfer, eine Libelle der Moore](sachunterricht/gewaesser-tpw/kleintiere-im-wasser/torf-mosaikjungfer.webp)
@@ -224,22 +209,6 @@ Im Teich und im Bach lebt ein ganzes Heer an kleinen Tieren. Du findest sie mit 
 ![Kamberkrebs](sachunterricht/tpw/wirbellose/kamberkrebs.webp)
 ![Dreikantmuschel](sachunterricht/tpw/wirbellose/dreikantmuschel.webp)
 ![Medizinischer Blutegel](sachunterricht/tpw/wirbellose/medizinischer-blutegel.webp)
-
-## Aufgaben
-- ★ Wo leben Libellenlarven: im Wasser oder in der Luft? => im Wasser; erst die erwachsene Libelle fliegt
-- ★ Richtig oder falsch: Der Wasserläufer ist ein Käfer. => falsch, er ist eine Wanze (mit Stechrüssel)
-- ★ Richtig oder falsch: Nur die Mückenweibchen stechen. => richtig, die Männchen trinken Pflanzensäfte
-- ★ Welche Tiere haben ein Gehäuse aus einem Stück, welche zwei Schalen? Posthornschnecke, Teichmuschel, Spitzschlammschnecke, Dreikantmuschel => Schnecken (ein Gehäuse): Posthornschnecke, Spitzschlammschnecke; Muscheln (zwei Schalen): Teichmuschel, Dreikantmuschel
-- ★★ Wie holt sich der Gelbrandkäfer Luft? => er hängt sich mit dem Hinterende an die Wasseroberfläche
-- ★★ Wie atmen Stabwanze und Wasserskorpion? => mit einem Atemrohr wie mit einem Schnorchel
-- ★★ Richtig oder falsch: Eine Wasserspinne atmet mit Kiemen. => falsch, sie holt Luft von der Oberfläche und baut eine luftgefüllte „Taucherglocke“
-- ★★ Warum sinkt der Wasserläufer nicht ein? => Die Wasserhaut (Oberflächenspannung) trägt ihn, seine Härchen stoßen Wasser ab
-- ★★ Wo findest du im Bach viele Larven? => auf der Unterseite von Steinen, zwischen Pflanzenpolstern und im Geröll, dort ist die Strömung schwächer
-- ★★ Wie hält sich die Flussnapfschnecke im schnellen Wasser? => sie saugt sich mit ihrem Fuß an Steinen fest
-- ★★ Was macht eine Teichmuschel mit dem Wasser? => sie saugt es ein und filtert Plankton und Abfallteilchen heraus; so reinigt sie das Wasser
-- ★★★ Richtig oder falsch: Libellen leben nur wenige Wochen. => halb richtig: erwachsene Tiere ja (z. B. Gebänderte Prachtlibelle 3–4 Wochen), die Larven aber 1–5 Jahre je nach Art
-- ★★★ Der Kamberkrebs stammt aus Nordamerika. Warum wurde er in Europa in vielen Gewässern ausgesetzt? => er sollte den Edelkrebs ersetzen, der durch die Krebspest fast ausgestorben war; der Kamberkrebs ist gegen diese Krankheit immun
-- ★★★ Woran erkennst du im Bach eine Steinfliegenlarve und eine Eintagsfliegenlarve? => Steinfliegenlarve: 2 Schwanzfäden; Eintagsfliegenlarve: meist 3
 
 ## Versuche
 ### Wasserläufer und Wasserhaut

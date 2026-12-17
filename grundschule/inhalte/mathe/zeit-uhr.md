@@ -64,28 +64,8 @@ Zeitspannen werden durch **Ergänzen** berechnet, am besten in Schritten am **Ze
 - Zeitpunkte und Zeitspannen werden nicht unterschieden – für Zeitpunkte braucht man andere Messgeräte als für Zeitspannen (Analoguhr vs. Stopp- oder Sanduhr). [[pkepkmku 1]]
 - Zeitspannen werden wie Dezimalzahlen berechnet (9:10 − 7:45 = 1:65). [[ohne Beleg]]
 
-## Für Kinder
-Der **kleine Zeiger** zeigt die Stunde. Der **große Zeiger** zeigt die Minuten. Steht der große Zeiger oben auf der 12, ist es eine **volle Stunde**.
-
-**Halb vier** heißt: Die halbe Stunde **bis vier** ist schon vorbei. Es ist also **3:30 Uhr**.
-
 ## Bilder
 ![Analoge Uhr](mathe/uhr.svg)
-
-## Aufgaben
-- ★ Wie spät ist es, wenn der kleine Zeiger auf 8 und der große auf 12 steht? => 8 Uhr (oder 20 Uhr)
-- ★ Wie viele Tage hat eine Woche? Nenne sie. => 7: Montag bis Sonntag
-- ★ Zeichne möglichst genau ein Bild von einer Uhr! => individuell (12 Zahlen, Stunden- und Minutenzeiger, Minutenstriche)
-- ★ Wie viele Minuten hat eine halbe Stunde? => 30 min
-- ★★ Der Film beginnt um 15:30 Uhr und dauert 90 Minuten. Wann endet er? => 17:00 Uhr
-- ★★ Wie lange dauert es von 7:45 Uhr bis 9:10 Uhr? => 1 h 25 min
-- ★★ Wie viele Stunden haben zwei Tage? => 48 h
-- ★★ Welcher Wochentag ist in 10 Tagen, wenn heute Dienstag ist? => Freitag
-- ★★ Kann das stimmen? Ein Monat hat mehr als 1000 Stunden. => Nein: 31 · 24 h = 744 h
-- ★★ Kann das stimmen? 36 000 Sekunden sind mehr als 6 Stunden. => Ja: 36 000 s = 600 min = 10 h
-- ★★★ Heute wird zum 1000. Mal eine Kindersendung ausgestrahlt. Sie läuft seit knapp 10 Jahren einmal pro Woche. Kann das stimmen? => Nein: 52 · 10 = 520 Sendungen
-- ★★★ Eine Fahrt beginnt um 22:40 Uhr und dauert 2 h 35 min. Ankunft? => 1:15 Uhr am nächsten Tag
-- ★★★ Wie viele Stunden hat eine Woche? => 168 h
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkdwbrief 1]] [[pkdkdszeit 1–3]]

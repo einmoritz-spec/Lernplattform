@@ -34,25 +34,8 @@ Kinder sollten **korrekte Begriffe** für Körperteile kennen und benutzen könn
 - Gespräche werden mit Angst statt mit Stärkung geführt.
 - „Geheimnisse muss man immer für sich behalten.“
 
-## Für Kinder
-**Dein Körper gehört dir.** Wenn sich etwas komisch oder schlecht anfühlt, darfst du **Nein** sagen.
-
-**Gute Geheimnisse** machen Freude, zum Beispiel ein Geschenk. **Schlechte Geheimnisse** machen Bauchweh. Die darfst du immer einem Erwachsenen erzählen, dem du vertraust.
-
-Du kannst auch die **Nummer gegen Kummer** anrufen: **116 111**.
-
 ## Bilder
 ![Stopp-Hand](sachunterricht/stopp.svg)
-
-## Aufgaben
-- ★ Zeige mit deinem Gesicht: fröhlich, traurig, wütend, ängstlich. => Spiel
-- ★ Wie kannst du deutlich Nein sagen? => laut, klar, mit Stopp-Hand, Blick
-- ★ Wem kannst du erzählen, wenn es dir nicht gut geht? => z. B. Eltern, Lehrerin, Großeltern, Freunde
-- ★★ Gutes oder schlechtes Geheimnis? Überraschungsparty – jemand sagt „Erzähl keinem, was ich gemacht habe, sonst …“ => gut; schlecht
-- ★★ Wo spürst du Angst oder Freude im Körper? => individuell
-- ★★ Spielt eine Situation, in der jemand Nein sagt. => Rollenspiel
-- ★★★ Warum ist Hilfe holen kein Petzen? => Petzen will jemandem schaden, Hilfe holen schützt jemanden.
-- ★★★ Gestalte ein Plakat mit Telefonnummern und Personen, die helfen. => individuell
 
 ## Unterrichtsideen
 - **Gefühlsbarometer im Klassenraum:** Täglich Stimmung anzeigen.

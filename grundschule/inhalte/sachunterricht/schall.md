@@ -33,23 +33,8 @@ Dauerhafte Lautstärke über **85 dB** kann das Gehör schädigen. Kinder lernen
 - Laut und hoch werden verwechselt.
 - Schall „fliegt“ durch den leeren Raum.
 
-## Für Kinder
-**Töne entstehen, wenn etwas schwingt.** Leg die Hand an deinen Hals und summe – spürst du es?
-
-Pass auf deine Ohren auf: Stell die **Kopfhörer leise**!
-
 ## Bilder
 ![Trommel und Schallwellen](sachunterricht/schall.svg)
-
-## Aufgaben
-- ★ Was macht laute, was leise Geräusche? => individuell
-- ★ Spanne ein Gummiband über eine Dose und zupfe. Was siehst und hörst du? => Das Band schwingt und brummt.
-- ★ Wie kannst du deine Ohren schützen? => leise Musik, Gehörschutz
-- ★★ Baue ein Dosentelefon. Funktioniert es auch, wenn die Schnur durchhängt? => Nein, die Schnur muss gespannt sein.
-- ★★ Wie wird ein Ton höher? => kürzere oder straffere Saite, weniger Wasser in der Flasche (beim Anpusten)
-- ★★ Halte dein Ohr an die Tischplatte, während jemand leise klopft. Was merkst du? => Durch das Holz hört man es lauter.
-- ★★★ Nenne die Teile des Ohrs in der richtigen Reihenfolge. => Ohrmuschel, Gehörgang, Trommelfell, Gehörknöchelchen, Schnecke, Hörnerv
-- ★★★ Warum gibt es im Weltall keinen Schall? => Dort fehlt die Luft, die schwingen könnte.
 
 ## Versuche
 ### Flaschenorgel

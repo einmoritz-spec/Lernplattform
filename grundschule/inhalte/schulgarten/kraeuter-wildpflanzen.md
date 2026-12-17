@@ -336,9 +336,6 @@ Symptome: u. a. Herzrhythmusstörungen, Übelkeit, Sehstörungen, Halluzinatione
 - Giftpflanzen müsse man aus dem Garten entfernen. Das Buch hält das für wenig sinnvoll. [[lkb 115]]
 - Pfefferminze sei eine ursprünglich wild vorkommende Art. [[mat 4.9]]
 
-## Für Kinder
-Kräuter riechen gut und machen das Essen lecker. **Schnittlauch** schmeckt auf dem Brot, aus **Minze** und **Zitronenmelisse** kann man Tee kochen. Der Duft kommt aus winzigen **Öldrüsen** auf der Blattunterseite. Auch Pflanzen, die von selbst wachsen, sind wichtig: Sie zeigen uns, wie der Boden ist, und viele Insekten fressen sie. **Wir essen nur, was ein Erwachsener sicher kennt. Nur schauen, nicht kauen!**
-
 ## Bilder
 ![Kräuterspirale: Ausrichtung zur Sonne](schulgarten/kraeuter/kraeuterspirale-plan.webp)
 ![Kräuterspirale: Querschnitt](schulgarten/kraeuter/kraeuterspirale-schnitt.webp)
@@ -350,34 +347,6 @@ Kräuter riechen gut und machen das Essen lecker. **Schnittlauch** schmeckt auf 
 ![Thymian](schulgarten/kraeuter/thymian.webp)
 ![Bohnenkraut](schulgarten/kraeuter/bohnenkraut.webp)
 ![Blattunterseite des Rosmarins mit Haaren und Öldrüsen](schulgarten/kraeuter/oeldruesen-rosmarin.webp)
-
-## Aufgaben
-- ★ Nenne drei Küchenkräuter. => z. B. Schnittlauch, Petersilie, Basilikum
-- ★ Aus welchem Kraut kocht man Tee? => z. B. Pfefferminze, Zitronenmelisse, Kamille
-- ★ Wo sitzt der Duft der Kräuter? => in den Öldrüsen auf der Blattunterseite
-- ★ Welche Kräuter stehen im Teich der Kräuterspirale? => Brunnenkresse und Wasserminze
-- ★ Nenne drei Mittelmeerkräuter. => z. B. Rosmarin, Lavendel, Salbei, Ysop, Thymian, Bohnenkraut
-- ★ Was macht eine Rettungsrampe im Teich? => Sie verhindert, dass Insekten und andere Tiere ertrinken.
-- ★★ Wie groß muss eine Kräuterspirale mindestens sein? => 2,50 m Durchmesser und 70 cm Höhe
-- ★★ Wohin pflanzt man die Mittelmeerkräuter in der Spirale? => auf die sonnige, warme Südseite
-- ★★ Warum soll die Spirale mindestens 70 cm hoch sein? => So entstehen verschiedene Grade der Bodenfeuchte, von trocken bis feucht.
-- ★★ Warum baut man den Kräuterturm mit mindestens 8 cm breitem Pflanzstreifen? => Die Kräuter brauchen Platz und genug Boden für ihre Wurzeln.
-- ★★ Welche Kräuter sät man direkt ins Beet? => Arten gemäßigter Klimate wie Gartenkresse und Dill
-- ★★ Was ist ein Zwergstrauch unter den Kräutern? => z. B. Rosmarin, Thymian, Salbei, Lavendel
-- ★★ Aus welchen drei Arten ist die Pfefferminze wohl entstanden? => Wasserminze, Rossminze und Rundblättrige Minze
-- ★★ Wie prüft man, wer die Düfte am besten erkennt? => Kräuter in verschlossenen Dosen mit verbundenen Augen riechen und benennen
-- ★★ Warum jätet man Wildpflanzen im Beet? => Sie konkurrieren mit den Nutzpflanzen um Wasser, Mineralstoffe und Licht.
-- ★★ Was zeigt eine Zeigerpflanze an? => etwas über den Boden und die Wachstumsbedingungen, z. B. viel Stickstoff
-- ★★ Nenne zwei essbare Wildpflanzen aus dem Beet. => z. B. Vogelmiere, Giersch, Gänseblümchen
-- ★★ Nenne zwei stark giftige Wildpflanzen aus dem Beet. => Garten-Wolfsmilch, Gewöhnliches Greiskraut
-- ★★ Wie unterscheidet man Kulturpflanzen von aufkeimenden Wildpflanzen? => Saatreihen beschildern und die Anordnung beachten
-- ★★★ Warum gelten Kräuter als gute Pflanzen für Schulgartenanfänger? => billig, wenig Platz, leicht zu vermehren, Nutzung im Unterricht, in der Küche und auf dem Basar
-- ★★★ Wofür eignet sich die Kräuterspirale als Lernort? => Standortbedingungen erforschen, von Feucht bis Trocken, auf kleiner Fläche
-- ★★★ Warum ist die Nordhälfte der Spirale kühler und feuchter? => Sie liegt im Schatten der südlichen Teile und trocknet weniger aus.
-- ★★★ Rechne: Das Pesto-Rezept gilt für 20 Personen mit 200 g Basilikum. Wie viel für 5 Personen? => 50 g
-- ★★★ Warum werden tödliche Vergiftungen eher durch Verwechslungen ausgelöst? => Man hält giftige Pflanzen für essbare, z. B. Herbstzeitlose oder Maiglöckchen für Bärlauch, und isst viel davon.
-- ★★★ Was sollte man bei einer Vergiftung nicht tun? => kein Erbrechen mit Salzwasser herbeiführen und keine Milch geben
-- ★★★ Warum sind einheimische Wildpflanzen im Garten wertvoll? => Sie sind oft gefährdet, vertragen den Standort gut und bieten Insekten Nahrung.
 
 ## Versuche
 ### Duftwelt des Mittelmeers [[mat 4.8]]

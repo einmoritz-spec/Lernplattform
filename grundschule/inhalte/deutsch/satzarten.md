@@ -44,25 +44,10 @@ Satzgrenzen erkennen ist Voraussetzung für das Lesen und das Setzen der Satzsch
 - Fragezeichen fehlt bei W-Fragen.
 - Aufforderungen werden als Aussagen formuliert.
 
-## Für Kinder
-**Aussage:** Ich lache. **Frage:** Lachst du? **Aufforderung:** Lach mal!
-
-Fragen mit **W** am Anfang: **W**er? **W**as? **W**o? **W**ann? **W**arum?
-
 ## Bilder
 ![Das Haus der Sätze (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-saetze.webp)
 ![Satzarten erklärt (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-saetze-erklaert.webp)
 ![Satzarten](deutsch/satzarten.svg)
-
-## Aufgaben
-- ★ Welche Satzart? Der Hund schläft. Schläft der Hund? Weck den Hund nicht! => Aussage, Frage, Aufforderung
-- ★ Finde W-Fragewörter. => wer, was, wo, wann, warum, wie, wohin, woher, welche
-- ★ Setze das Zeichen: Wo wohnst du☐ Mach die Tür zu☐ Ich bin müde☐ => ? ! .
-- ★★ Forme den Aussagesatz in eine Entscheidungsfrage um: Du hast einen Hund. => Hast du einen Hund?
-- ★★ Stelle drei W-Fragen zu: Lea fährt morgen mit dem Zug nach Berlin. => Wer fährt …? Wann …? Wohin …? Womit …?
-- ★★ Forme in eine Aufforderung um: Du sollst leise sein. => Sei leise!
-- ★★★ Wo steht das Verb in Aussage-, Frage- und Aufforderungssatz? => 2. Stelle; 1. oder 2. Stelle; 1. Stelle
-- ★★★ Schreibe ein Interview mit 5 Fragen an ein Tier. => individuell
 
 ## Unterrichtsideen
 - **Satzarten-Kärtchen mit Zeichen hochhalten:** Kinder zeigen Punkt, Fragezeichen, Ausrufezeichen.

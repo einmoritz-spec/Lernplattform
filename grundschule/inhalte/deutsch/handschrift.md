@@ -37,23 +37,8 @@ Auch im digitalen Zeitalter bleibt die Handschrift wichtig: Sie fördert **Gedä
 - Buchstaben werden „gemalt“ statt in einem Bewegungsfluss geschrieben.
 - Ober- und Unterlängen werden nicht beachtet.
 
-## Für Kinder
-Halte deinen Stift **locker** mit drei Fingern. Setz dich gerade hin.
-
-Achte auf die **Linien**: Manche Buchstaben sind klein (a, e, o), manche haben einen Bauch nach oben (b, d, h) oder nach unten (g, j, p).
-
 ## Bilder
 ![Schreiben auf Lineatur](deutsch/schrift.svg)
-
-## Aufgaben
-- ★ Fahre Schwungübungen nach: Wellen, Schlaufen, Girlanden. => Übung
-- ★ Schreibe deinen Namen schön in die Lineatur. => individuell
-- ★ Ordne: Welche Buchstaben haben eine Oberlänge? a, b, d, e, h, k, o => b, d, h, k
-- ★★ Welche Buchstaben haben eine Unterlänge? g, h, j, m, p, q, y => g, j, p, q, y
-- ★★ Schreibe einen Satz in deiner Schönschrift ab. => individuell
-- ★★ Wie lange brauchst du für einen Satz? Wie leserlich ist er? => Selbsteinschätzung
-- ★★★ Schreibe einen Text in einer Minute so schnell und leserlich wie möglich. => individuell
-- ★★★ Gestalte eine Glückwunschkarte in deiner schönsten Schrift. => individuell
 
 ## Unterrichtsideen
 - **Schwungübungen mit Musik:** Wellen, Girlanden, Kreise mit Fingern oder Stiften zu Musik.

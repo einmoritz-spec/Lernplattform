@@ -283,9 +283,6 @@ Ernte: Juli bis September
 - Jäten, bevor man die Kulturpflanzen sicher erkennt.
 - Die Kartoffel sei eine Wurzel (sie ist eine Sprossknolle). [[ohne Beleg]]
 
-## Für Kinder
-Von der **Möhre** essen wir die Wurzel, vom **Salat** die Blätter, von der **Tomate** die Frucht. Jedes Kind hat ein eigenes Beet. Wir **hacken** (das spart Gießen), **jäten**, **gießen früh morgens** und sammeln Schnecken ein. Manche Pflanzen sind **gute Nachbarn** und wachsen am liebsten zusammen.
-
 ## Bilder
 ![Frühbeet](schulgarten/fibel/fruehbeet.webp)
 ![Hochbeet](schulgarten/fibel/hochbeet.webp)
@@ -294,27 +291,6 @@ Von der **Möhre** essen wir die Wurzel, vom **Salat** die Blätter, von der **T
 ![Beetplan mit Vor-, Haupt- und Nachkultur](schulgarten/buch/beetplan-mischkultur-lkb41.webp)
 ![Schnecke](schulgarten/buch/schnecke-lkb45.webp)
 ![Wassertankstelle](schulgarten/buch/wassertankstelle-lkb68.webp)
-
-## Aufgaben
-- ★ Welchen Teil der Möhre essen wir? => die Wurzel
-- ★ Welchen Teil des Salats essen wir? => die Blätter
-- ★ Nenne drei Gemüse aus dem Schulgarten. => z. B. Radieschen, Salat, Erbsen
-- ★ Wann gießt man am besten? => früh morgens
-- ★ Wie breit sollte ein Beet höchstens sein? => so breit wie die doppelte Armlänge
-- ★★ Wie groß ist ein Beet für ein Grundschulkind? => etwa 1 m²
-- ★★ Warum gießt man abends lieber nicht? => Boden und Pflanzen bleiben nass, und die nachtaktiven Schnecken finden beste Bedingungen.
-- ★★ Wie breit macht man Wege zwischen den Beeten? => etwa 40 cm; der Hauptweg 70–100 cm
-- ★★ Ordne zu: Erbse, Kürbis, Kartoffel – Samen, Frucht, Sprossknolle. => Erbse – Samen, Kürbis – Frucht, Kartoffel – Sprossknolle
-- ★★ Radieschen brauchen 45–60 Tage. Gesät am 2. April – wann erntest du ungefähr? => zwischen Mitte Mai und Anfang Juni
-- ★★ Welche Pflanzen gehören zu den Starkzehrern? Nenne drei. => z. B. Tomaten, Kürbis, Kartoffeln, Gurken, Kohl
-- ★★ Nenne zwei Schwachzehrer. => z. B. Bohnen, Erbsen, Kresse, Feldsalat, Kräuter
-- ★★★ Was bedeutet „Einmal Hacken ist so wichtig wie dreimal Gießen“? => Gehackter Boden verkrustet nicht, es verdunstet weniger Wasser, man muss seltener gießen.
-- ★★★ Warum brauchen Bohnen und Erbsen keinen Stickstoffdünger? => Mit Knöllchenbakterien binden sie Stickstoff aus der Luft.
-- ★★★ Warum sät man nicht jedes Jahr dasselbe auf dasselbe Beet? => Dieselbe Pflanze entzieht dem Boden immer dieselben Stoffe (Bodenmüdigkeit); Schädlinge finden immer neue Nahrung.
-- ★★★ Was ist Mischkultur? Nenne ein Beispiel für gute Nachbarn. => Verschiedene Pflanzen wachsen nebeneinander und nutzen den Boden besser, z. B. Möhren und Zwiebeln oder Tomaten und Tagetes
-- ★★★ Auf einem Beet wachsen Radieschen, dann Tomaten, dann Feldsalat. Wie heißen die drei Kulturen? => Vorkultur, Hauptkultur, Nachkultur
-- ★★★ Wie viel Liter Wasser braucht ein 2 m² großes Beet mindestens zum Durchfeuchten? => mindestens 20 Liter (10–12 Liter pro m²)
-- ★★★ Wie viel Regenwasser kommt im Sommerhalbjahr von 10 m² Dachfläche zusammen? => etwa 3000 Liter (300 Liter pro m²)
 
 ## Versuche
 ### Wie tief kommt das Wasser? [[lkb 46]]

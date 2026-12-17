@@ -49,21 +49,9 @@ Bauteile **auswählen** und übersichtlich ablegen – nach Vorlage (Modell der 
 - Gelenke zu fest anziehen – sie bewegen sich nicht mehr; oder gar nicht kontern – sie lösen sich. [[ohne Beleg]]
 - Schraubendreher in falscher Größe – der Schlitz wird beschädigt. [[ohne Beleg]]
 
-## Für Kinder
-Ein **Dreieck** bleibt immer stabil, ein **Viereck** wackelt. Mit einer schrägen **Strebe** machst du aus dem Viereck zwei Dreiecke – dann wird es fest. Verbindest du zwei Teile mit **einer** Schraube, können sie sich drehen. Mit **zwei** Schrauben sind sie fest.
-
 ## Bilder
 ![Viereck, Viereck mit Strebe und Dreieck](werken/konstruktion.svg)
 ![Kontern: Schraube mit zwei Muttern](werken/kontern.svg)
-
-## Aufgaben
-- ★ Welche Form bleibt stabil: Dreieck oder Viereck? => das Dreieck
-- ★ Womit machst du ein Viereck stabil? => mit einer schrägen Strebe
-- ★★ Wie viele Schrauben braucht eine starre Verbindung zweier Lochstreifen? => zwei (Zweilochverschraubung)
-- ★★ Wo siehst du Streben an Gebäuden oder Brücken? => z. B. Fachwerkhaus, Strommast, Kran, Brückengeländer, Gerüst
-- ★★ Wozu braucht man den Schraubenschlüssel? => um die Mutter festzuhalten oder festzudrehen
-- ★★★ Erkläre das Kontern. => Erste Mutter so weit drehen, dass das Gelenk beweglich bleibt; zweite Mutter dagegen festziehen, während man die erste festhält.
-- ★★★ Warum wird ein Viereck durch eine Strebe stabil? => Es entstehen zwei Dreiecke, und Dreiecke können ihre Form nicht verändern.
 
 ## Versuche
 ### Belastungsprobe

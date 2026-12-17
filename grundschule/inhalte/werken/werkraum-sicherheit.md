@@ -108,24 +108,9 @@ Viele Schulen arbeiten mit einem **Werkzeugführerschein**: Erst nach Einweisung
 - Handschuhe an der Bohrmaschine tragen („weil es sicherer aussieht“) – genau das ist gefährlich. [[ohne Beleg]]
 - Späne mit dem Mund wegpusten (Splitter fliegen in die Augen). [[ohne Beleg]]
 
-## Für Kinder
-Im Werkraum gibt es echtes Werkzeug. Damit sich niemand verletzt, halten wir Regeln ein: Haare zusammenbinden, Schmuck ab, Werkzeug mit der Spitze nach unten tragen und immer **vom Körper weg** arbeiten. Jedes Werkzeug hat seinen Platz an der Wand – nach der Arbeit räumen wir alles zurück.
-
 ## Bilder
 ![Werkraum mit Werkzeugwand](werken/werkraum.svg)
 ![Sicher arbeiten: Regeln als Piktogramme](werken/regeln.svg)
-
-## Aufgaben
-- ★ Wie trägst du eine Schere? => geschlossen, mit der Spitze nach unten
-- ★ Was macht man mit langen Haaren vor der Arbeit an der Bohrmaschine? => zusammenbinden
-- ★ Wohin kommt das Werkzeug nach der Arbeit? => zurück an seinen Platz an der Werkzeugwand
-- ★★ Warum spannt man ein Werkstück ein? => Damit es nicht verrutscht und beide Hände sicher arbeiten können.
-- ★★ Nenne drei Dinge, die man vor der Arbeit an der Bohrmaschine ablegt. => z. B. Schal, Kette, Armband, Uhr, Handschuhe
-- ★ Was tust du mit einem beschädigten Werkzeug? => sofort melden
-- ★★ Was machst du, wenn dir in der Arbeitsanleitung etwas unklar ist? => vor dem Arbeiten fragen
-- ★★ Was tust du, wenn du dich verletzt hast? => Werkzeug ablegen, sofort der Lehrkraft Bescheid sagen
-- ★★★ Begründe, warum man an der Tischbohrmaschine keine Handschuhe trägt. => Der drehende Bohrer kann den Handschuh erfassen und die Hand mitreißen.
-- ★★★ Schreibe drei Regeln für die Werkraumordnung deiner Klasse. => z. B. nicht rennen, Werkzeug mit Spitze nach unten tragen, Arbeitsplatz aufräumen
 
 ## Unterrichtsideen
 ### Weitere Ideen

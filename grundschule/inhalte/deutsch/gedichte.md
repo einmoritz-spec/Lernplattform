@@ -36,24 +36,8 @@ Auswendiglernen geht leichter in **kleinen Schritten** (strophenweise) und mit H
 - Vers und Strophe werden verwechselt.
 - Monotones Aufsagen beim Vortrag.
 
-## Für Kinder
-Eine Zeile im Gedicht heißt **Vers**. Mehrere Verse bilden eine **Strophe**.
-
-**Haus** und **Maus** reimen sich – sie klingen am Ende gleich.
-
 ## Bilder
 ![Reime](deutsch/gedicht.svg)
-
-## Aufgaben
-- ★ Finde Reimwörter zu: Hund, Kind, Baum => Mund, Wind, Traum
-- ★ Wie viele Strophen hat das Gedicht? Wie viele Verse? => abhängig vom Gedicht
-- ★ Lerne ein kurzes Gedicht auswendig. => individuell
-- ★★ Bestimme das Reimschema: Sonne – Wind – Wonne – Kind => abab, Kreuzreim
-- ★★ Male ein Bild zu einem Gedicht. => individuell
-- ★★ Trage ein Gedicht einmal fröhlich, einmal traurig vor. => Übung
-- ★★★ Schreibe eine eigene Strophe zu einem bekannten Gedicht im gleichen Reimschema. => individuell
-- ★★★ Wer spricht in diesem Gedicht? Woran erkennst du es? => lyrisches Ich
-- ★★★ Lies eine Ballade. Was wird erzählt? Was macht sie spannend? => individuell
 
 ## Unterrichtsideen
 - **Gedichte-Ausstellung mit Bildern:** Gedichte schön schreiben und illustrieren.

@@ -70,26 +70,8 @@ Beim Suchen der Vierlinge machen die Kinder die Erfahrung, dass man nur dann ein
 ### Weitere
 - Vorder- und Seitenansicht werden verwechselt. [[ohne Beleg]]
 
-## Für Kinder
-Ein **Bauplan** zeigt das Gebäude **von oben**. Die Zahl im Kästchen sagt dir, wie viele Würfel du **übereinander** stellen musst.
-
-Baue **Fläche an Fläche** und **Kante an Kante**. Alle Würfel müssen sich berühren.
-
 ## Bilder
 ![Würfelgebäude mit Bauplan](mathe/wuerfelgebaeude.svg)
-
-## Aufgaben
-- ★ Baue nach Plan: 2 | 1 | 3. Wie viele Würfel brauchst du? => 6
-- ★ Zeichne den Bauplan eines Turms aus 4 Würfeln. => ein Feld mit 4
-- ★ Baue ein Würfelgebäude mit drei Würfeln und schreibe dazu einen passenden Bauplan. => z. B. Turm „3“, Reihe „2 | 1“ oder „1 | 1 | 1“
-- ★★ Bauplan: 3 1 / 2 1 1. Wie viele Würfel? => 8
-- ★★ Zeichne die Vorderansicht zum Plan 1 2 3 (die Reihe läuft von links nach rechts). => drei Säulen der Höhen 1, 2, 3
-- ★★ Baue möglichst geschickt verschiedene Würfelgebäude mit 4 Würfeln und schreibe zu jedem Gebäude den passenden Bauplan. => 15 Gebäude (1 auf einem Feld, 2 auf zwei, 5 auf drei, 7 auf vier Feldern)
-- ★★ Vier Kinder sitzen um ein Würfelgebäude herum. Welches Kind sieht welche Seitenansicht? => gegenüberliegende Ansichten sind spiegelverkehrt
-- ★★★ Ich möchte mit 12 Würfeln ein Gebäude in Form eines Quaders bauen. Wie viele verschiedene Möglichkeiten gibt es? => 4 Quaderformen: 1 × 1 × 12, 1 × 2 × 6, 1 × 3 × 4, 2 × 2 × 3 (je nach Lage auf dem Tisch verschiedene Baupläne)
-- ★★★ Baue Würfelgebäude, die wie ein Würfel aussehen. Wie viele Würfel brauchst du? Wie viele für einen Würfel mit der Kantenlänge 10 Würfel? => 8, 27, 64 …; 1000
-- ★★★ Baue Würfelgebäude, die wie eine auf- und absteigende Treppe aussehen. Wie viele Würfel brauchst du? => mit höchster Stufe 2: 4, mit 3: 9, mit 4: 16 (Quadratzahlen); bei zwei Würfeln Breite doppelt so viele
-- ★★★ Ein Gebäude sieht von vorne und von der Seite gleich aus: ein Quadrat aus 2 × 2 Würfeln. Wie viele Würfel braucht man mindestens? => 5 nach den Bauregeln (z. B. Turm 2 | 1 / – | 2 diagonal mit einem Verbindungswürfel); ohne die Regel „Alle Würfel berühren sich“ 4
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkcwg1 1–2]] [[pkcwg3 1–4]] [[pkckbau 5–12]] [[pkckbes 2–5]] [[pkcksei 3–12]] [[pkcso6 2–4]]

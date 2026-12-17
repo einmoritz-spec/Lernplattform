@@ -74,26 +74,8 @@ Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 
 - Der Rest ist größer als der Divisor (17 : 5 = 2 R 7). [[ohne Beleg]]
 - In Sachaufgaben wird der Rest ignoriert (25 Kinder, Autos mit 4 Plätzen → 6 Autos statt 7). [[ohne Beleg]]
 
-## Für Kinder
-**Teilen** heißt: gerecht verteilen oder in gleich große Gruppen aufteilen. Wenn 3 Kinder 12 Gummibärchen bekommen, kriegt jedes **4**.
-
-Manchmal bleibt etwas übrig. Das ist der **Rest**: 14 Bonbons für 3 Kinder → jedes bekommt 4, und **2 bleiben übrig**.
-
 ## Bilder
 ![12 : 3 = 4](mathe/teilen.svg)
-
-## Aufgaben
-- ★ Verteile 15 Murmeln an 5 Kinder. => 3 für jedes Kind
-- ★ 20 : 4, 18 : 2, 30 : 10, 35 : 5 => 5, 9, 3, 7
-- ★ Finde die Umkehraufgabe zu 6 · 4 = 24. => 24 : 4 = 6 oder 24 : 6 = 4
-- ★★ 42 : 6, 56 : 7, 72 : 8, 63 : 9 => 7, 8, 9, 7
-- ★★ 24 Kinder sind in der Sporthalle. Die Kinder sollen sich in 3er-Gruppen aufstellen. Wie viele Gruppen entstehen? => 8 (aufteilen)
-- ★★ Vier Kinder spielen ein Kartenspiel mit 36 Karten. Alle Karten sollen verteilt werden. Wie viele Karten bekommt jeder? => 9 (verteilen)
-- ★★ 17 : 5, 26 : 4, 38 : 6, 50 : 7 => 3 R 2, 6 R 2, 6 R 2, 7 R 1
-- ★★ 30 Kinder, Autos mit 4 Plätzen. Wie viele Autos? => 8 (7 Autos reichen nicht, 2 Kinder bleiben übrig)
-- ★★★ Löse geschickt: 72 : 8 mit 80 : 8, 48 : 8 mit 40 : 8 => 72 : 8 = 9; 48 : 8 = 5 + 1 = 6
-- ★★★ Ich denke mir eine Zahl. Teile ich sie durch 6, bleibt Rest 5. Teile ich sie durch 7, bleibt kein Rest. Sie ist kleiner als 50. => 35
-- ★★★ Warum kann bei : 5 nie der Rest 5 oder größer sein? => Dann könnte man noch einmal 5 wegnehmen.
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pka1d1 1, 4–5]]

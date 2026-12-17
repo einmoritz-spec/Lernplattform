@@ -45,22 +45,8 @@ Müllexporte, Müll in Entwicklungsländern, Wegwerfkultur. Kinder lernen, dass 
 - Joghurtbecher landen im Papiermüll, weil der Deckel aus Pappe ist.
 - „Bioplastik“ in die Biotonne.
 
-## Für Kinder
-In die **gelbe Tonne** kommen Verpackungen, in die **blaue** Papier, in die **Biotonne** Obstreste.
-
-Noch besser als trennen: **weniger Müll machen** – mit Brotdose und Trinkflasche!
-
 ## Bilder
 ![Mülltonnen](sachunterricht/muell.svg)
-
-## Aufgaben
-- ★ Wohin gehört: Bananenschale, Zeitung, Joghurtbecher, Glasflasche? => Bio, Papier, Gelb, Glascontainer
-- ★ Wie kannst du in der Pause Müll vermeiden? => Brotdose, Trinkflasche
-- ★★ Wohin gehören Batterien? => Sammelbox im Supermarkt oder Wertstoffhof
-- ★★ Wiege eine Woche lang den Klassenmüll. Wie viel ist es? => individuell
-- ★★ Was bedeutet das Pfandzeichen? => Für die Flasche gibt es Geld zurück; sie wird wiederverwendet oder recycelt.
-- ★★★ Was wird aus Altpapier? => Recyclingpapier, Pappe, Toilettenpapier
-- ★★★ Plane eine müllfreie Klassenfeier. => z. B. Geschirr mitbringen, Getränke in Mehrwegflaschen, Reste aufteilen
 
 ## Versuche
 ### Papier schöpfen

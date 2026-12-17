@@ -175,11 +175,6 @@ Text: Die meisten Spechte sind in den Baumkronen unterwegs. Der Grünspecht hing
 - Fledermäuse werden zu den Vögeln gezählt (sie sind Säugetiere).
 - Alle Vögel ziehen im Winter fort.
 
-## Für Kinder
-Vögel haben **Federn**, einen **Schnabel** und legen **Eier**. Am Schnabel erkennst du, was ein Vogel frisst.
-
-Manche Vögel fliegen im Herbst in den Süden. Das sind **Zugvögel**, zum Beispiel der **Storch**.
-
 ## Bilder
 ![Schnabelformen und Nahrung](sachunterricht/vogel-schnaebel.svg)
 ![Körperbau eines Vogels](sachunterricht/vogel-koerperbau.svg)
@@ -195,18 +190,6 @@ Manche Vögel fliegen im Herbst in den Süden. Das sind **Zugvögel**, zum Beisp
 ![Star](sachunterricht/vogel-star.svg)
 ![Weißstorch – Zugvogel](sachunterricht/vogel-storch.svg)
 ![Rauchschwalbe – Zugvogel](sachunterricht/vogel-schwalbe.svg)
-
-## Aufgaben
-- ★ Nenne vier Vögel aus deiner Umgebung. => z. B. Amsel, Meise, Spatz, Taube
-- ★ Woran erkennt man einen Vogel? => Federn, Schnabel, Flügel, Eier
-- ★ Welche Vögel fliegen im Winter in den Süden? => z. B. Storch, Schwalbe, Kuckuck
-- ★★ Ordne den Schnabel der Nahrung zu: Specht, Spatz, Meise => Specht: Insekten im Holz (Meißel), Spatz: Körner, Meise: Insekten (spitz)
-- ★★ Warum können Vögel fliegen? => leichte Knochen, Federn, Flügel, starke Brustmuskeln
-- ★★ Beobachte 15 Minuten eine Futterstelle und führe eine Strichliste. => individuell
-- ★★ Wofür brauchen Vögel ihren Schnabel? => Nahrung finden und fressen, Nester bauen, Gefieder pflegen, sich verteidigen
-- ★★ Warum heißt der Neuntöter auch Dorndreher? => Er spießt erbeutete Tiere auf Dornen auf.
-- ★★★ Warum ziehen Störche, Meisen aber nicht? => Störche finden im Winter keine Frösche und Insekten, Meisen fressen auch Samen.
-- ★★★ Plane einen vogelfreundlichen Schulhof. => z. B. Hecken, Nistkästen, Wasserstelle, Wildblumen
 
 ## Versuche
 ### Federn untersuchen

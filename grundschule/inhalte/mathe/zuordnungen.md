@@ -49,27 +49,8 @@ Ware und Preis verhalten sich nur selten proportional zueinander (Mengenrabatt);
 - Jede Zuordnung wird für proportional gehalten. [[ohne Beleg]]
 - Es wird ohne Prüfen angenommen, dass größere Verpackungen verhältnismäßig günstiger sind. [[pkepkmog 1]]
 
-## Für Kinder
-Ein Heft kostet 2 €. Kaufst du **doppelt so viele** Hefte, bezahlst du **doppelt so viel**.
-
-Eine **Tabelle** hilft dir, den Überblick zu behalten.
-
 ## Bilder
 ![Zuordnung in der Tabelle](mathe/zuordnung.svg)
-
-## Aufgaben
-- ★ 1 Brötchen kostet 40 ct. Was kosten 2, 5 und 10 Brötchen? => 80 ct, 2 €, 4 €
-- ★ Ein Fahrrad hat 2 Räder. Wie viele Räder haben 7 Fahrräder? => 14
-- ★★ 4 Eis kosten 6 €. Was kosten 6 Eis? => 9 €
-- ★★ Ein Rezept für 4 Personen braucht 200 g Mehl. Wie viel für 10 Personen? => 500 g
-- ★★ Murat ist 1,48 m groß. Wie viel muss er bei Schnipp-Schnapp (0,08 € je cm) für einen Trockenhaarschnitt bezahlen? => 11,84 €
-- ★★ Paula hat bei Schnipp-Schnapp genau 12 Euro bezahlt. Wie viel cm ist sie größer als Murat? => 2 cm (150 cm)
-- ★★★ Wie groß darf ein 9 Jahre altes Kind höchstens sein, so dass ein Trockenhaarschnitt bei Schnipp-Schnapp (0,08 € je cm) günstiger ist als bei RatzFatz (ab 6 Jahre 10 €)? => 1,24 m (bei 1,25 m kostet es genau 10 €)
-- ★★★ 5 Kinder brauchen 4 Stunden, um ein Beet umzugraben. Wie lange brauchen 10 Kinder? => etwa 2 Stunden (je mehr Kinder, desto weniger Zeit – nicht proportional, sondern umgekehrt)
-- ★★★ Lea ist 9 Jahre alt und 1,35 m groß. Wie groß ist sie mit 18? => Kann man nicht berechnen – Wachstum ist nicht proportional.
-- ★★★ Eine Kerze ist 20 cm lang und brennt pro Stunde 2 cm ab. Wann ist sie nur noch 6 cm lang? => nach 7 Stunden
-- ★★★ Gummibärchen: 200 g kosten 0,89 €, 1000 g kosten 3,99 €. Was ist günstiger? => 1000 g: 5 · 0,89 € = 4,45 € wäre teurer als 3,99 €
-- ★★★ Pralinen: 400 g kosten 4,80 €, 250 g kosten 2,30 €. Was ist günstiger? => 250 g: 100 g kosten 0,92 € statt 1,20 €
 
 ## Unterrichtsideen
 ### Aus primakom [[pkepkmog 1]]

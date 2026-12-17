@@ -73,27 +73,10 @@ Präpositionen lassen sich gut handelnd einführen (Gegenstand *auf, unter, nebe
 - Adjektiv und Adverb verwechselt.
 - Komma vor *weil, dass, wenn* vergessen.
 
-## Für Kinder
-**Präpositionen** sagen, wo etwas ist oder wohin es geht: **auf** dem Tisch, **unter** das Bett.
-
-**Adverbien** sagen, wann, wo oder wie etwas passiert: **heute**, **draußen**, **gern**.
-
-**Bindewörter** verbinden Sätze: **und**, **weil**, **dass**.
-
 ## Bilder
 ![Das Haus der Wortarten (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-wortarten.webp)
 ![Präpositionen: mit, auf, über, zwischen … (Duden Grundschulgrammatik)](deutsch/duden/gsg/praepositionen-zirkus.webp)
 ![Adverbien: hinauf, hinunter, links, rechts, rückwärts (Duden Grundschulgrammatik)](deutsch/duden/gsg/adverbien-zimmer.webp)
-
-## Aufgaben
-- ★ Wo liegt der Ball? Setze ein: auf, unter, neben, in – Der Ball liegt ___ dem Tisch. => z. B. auf/unter/neben dem Tisch
-- ★ Finde die Präpositionen: Die Katze sitzt auf dem Dach. Der Hund schläft vor der Tür. => auf, vor
-- ★★ Wo oder wohin? Ergänze: Ich hänge das Bild an ___ Wand. Das Bild hängt an ___ Wand. => die (wohin, 4. Fall); der (wo, 3. Fall)
-- ★★ Unterstreiche die Adverbien: Morgens spielen wir draußen. Ich lese sehr gern. => morgens, draußen, sehr, gern
-- ★★ Verbinde mit weil: Ich bleibe drinnen. Es regnet. => Ich bleibe drinnen, weil es regnet.
-- ★★ Bestimmte oder unbestimmte Zahlwörter? dreimal, viele, der Zweite, einige => bestimmt: dreimal, der Zweite; unbestimmt: viele, einige
-- ★★★ Setze den richtigen Fall ein: trotz (der Regen), mit (die Freunde), für (meine Schwester) => trotz des Regens, mit den Freunden, für meine Schwester
-- ★★★ Adjektiv oder Adverb? Der schnelle Hund. Der Hund läuft schnell. => schnelle: Adjektiv (beim Nomen); schnell: hier Adverb – beschreibt das Verb
 
 ## Unterrichtsideen
 - **Präpositionen mit Gegenständen:** Kuscheltier wird auf, unter, neben, hinter die Kiste gesetzt; Kinder beschreiben.

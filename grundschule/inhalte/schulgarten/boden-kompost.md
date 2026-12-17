@@ -107,27 +107,8 @@ Steckbriefe dieser Tiere stehen unter [Nützlinge und naturnaher Garten](#/thema
 - Alles Verrottbare dürfe auf den Kompost: Fleisch und gekochte Essensreste locken Ratten an.
 - Regenwürmer werden beim Teilen zu zwei Würmern (nein, meist stirbt ein Teil) [[ohne Beleg]].
 
-## Für Kinder
-Im Boden leben ganz viele kleine Tiere. Der **Regenwurm** frisst Pflanzenreste und macht die Erde locker. Auf dem **Kompost** werden Pflanzenreste wieder zu Erde.
-
 ## Bilder
 ![Kompost mit Regenwurm](schulgarten/kompost.svg)
-
-## Aufgaben
-- ★ Was verarbeitet der Regenwurm? => Pflanzliche Abfälle (abgestorbene Pflanzenteile).
-- ★ Darf eine Bananenschale auf den Kompost? => Ja, rohe Obst- und Gemüsereste dürfen drauf.
-- ★ Darf Fleisch auf den Kompost? => Nein, es lockt Ratten an.
-- ★ Nenne drei Dinge, die auf den Kompost dürfen. => z. B. Obst- und Gemüsereste, Eierschalen, Teebeutel, Laub, Pflanzen vom Jäten.
-- ★★ Wie hilft der Regenwurm dem Garten? => Er verarbeitet pflanzliche Abfälle und lockert den Boden; er trägt zur Humusbildung und zu stabilen Bodenkrümeln bei.
-- ★★ Woraus besteht Gartenboden? => Gesteinsteilchen (Sand, Schluff, Ton), Humus, Wasser, Luft und Bodenlebewesen.
-- ★★ Welcher Boden bindet mehr Wasser: Sand oder Ton? => Ton, denn je feiner die Körner, desto mehr Wasser bindet der Boden.
-- ★★ Wie erkennst du bei der Fingerprobe Sand und Ton? => Sand: Körner deutlich fühlbar. Ton: extrem fein, feucht glatt und butterartig.
-- ★★ Was zeigt die Schlämmprobe? => Die Bodenteilchen setzen sich in Schichten ab: unten Sand, darüber Schluff und Ton; oben schwimmen Humus- und Pflanzenteile.
-- ★★★ Erkläre den Kreislauf im Garten mit dem Kompost. => Pflanzen wachsen, Reste kommen auf den Kompost, werden zu Erde, die neue Pflanzen düngt.
-- ★★★ Warum gehören Fleisch und gekochte Speisen nicht auf den Kompost? => Sie locken Ratten an.
-- ★★★ Wie lange dauert es, bis aus Abfällen Reifkompost wird? => Vorrotte etwa drei bis sechs Wochen, Nachrotte etwa ein halbes bis ein Jahr.
-- ★★★ Warum muss man Kompost zerkleinern, mischen und umsetzen? => Die Lebewesen brauchen Luft und gute Mischung aus weichem und holzigem Material, damit der Abbau gut gelingt.
-- ★★★ Warum soll man keine Erde mit Torf kaufen? => Torf stammt aus Hochmooren, die als Lebensräume bedroht sind.
 
 ## Versuche
 ### Fingerprobe [[mat 1.1]]

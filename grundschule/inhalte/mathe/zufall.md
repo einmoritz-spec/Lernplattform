@@ -52,25 +52,8 @@ Kinder stellen fest, dass der „Ausgang eines so genannten Glücksspiels nicht 
 - Der Zufall würde „unregelmäßige“ Ereignisse produzieren (beim Lotto: 1-2-3-4-5-6 ist unwahrscheinlicher als 2-6-12-15-26-39). [[pkdzzbasis 2]]
 - Geringe Wahrscheinlichkeit wird mit Unmöglichkeit sowie hohe Wahrscheinlichkeit mit Sicherheit verwechselt. [[pkdzzbasis 2]]
 
-## Für Kinder
-Würfelst du, ist jede Zahl **möglich**. Eine **7** ist mit einem Würfel **unmöglich**. Dass eine Zahl zwischen 1 und 6 kommt, ist **sicher**.
-
-Mit **zwei** Würfeln kommt die Summe **7** am häufigsten. Probier es aus! Aber: Was beim **nächsten** Wurf kommt, weiß niemand.
-
 ## Bilder
 ![Zwei Würfel](mathe/wuerfel.svg)
-
-## Aufgaben
-- ★ Sicher, möglich oder unmöglich? Sonntags haben wir schulfrei. Ich würfle mit einem Würfel eine 8. Es regnet morgen. => sicher, unmöglich, möglich
-- ★ Würfle 30-mal und führe eine Strichliste. Was fällt dir auf? => individuell; jede Augenzahl kommt ungefähr gleich oft, aber selten genau gleich oft
-- ★ In einem Säckchen sind 5 rote und 1 blaue Kugel. Welche Farbe ziehst du eher? => rot
-- ★★ Welche Augensummen sind mit zwei Würfeln möglich? => 2 bis 12
-- ★★ Wie viele Möglichkeiten gibt es für die Summe 7 mit zwei Würfeln? => 6 (1+6, 2+5, 3+4, 4+3, 5+2, 6+1)
-- ★★ Wäre es beim „Mensch ärgere Dich nicht“ besser, statt mit einer Sechs mit einer Eins „raus zu dürfen“? => Nein, jede Augenzahl ist gleich wahrscheinlich (1/6).
-- ★★ Ordne die Gewinnkarten nach Gewinnchancen: Du gewinnst bei 1, 2 oder 3 – bei rot – bei weiß oder blau – bei 2, 4, 6 oder 8 (Glücksrad: 8 gleiche Felder, 1 weiß, 2 blau, 2 rot, 3 grün). => 2, 4, 6 oder 8 (4/8) am wahrscheinlichsten; 1, 2, 3 und weiß oder blau gleich wahrscheinlich (3/8); rot (2/8) am unwahrscheinlichsten
-- ★★★ Spiel: Bei Summe 2, 3, 4, 10, 11, 12 gewinnt A, sonst B. Ist das fair? => Nein, B gewinnt mit 24 von 36 Möglichkeiten viel öfter.
-- ★★★ Ziffernkarten 1, 2, 3, 4: Zwei Karten werden gezogen und malgenommen. Ist das Spiel „gerade gewinnt – ungerade gewinnt“ fair? => Nein: 10 von 12 Aufgaben haben ein gerades Ergebnis.
-- ★★★ Ist es wahrscheinlicher, mit einem Würfel eine gerade Zahl oder eine Zahl größer als 4 zu würfeln? => gerade (3 von 6) ist wahrscheinlicher als größer als 4 (2 von 6)
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkdgsup2 1–3]] [[pkdgsup3 1–3]] [[pkdzzbasis 2–4]]

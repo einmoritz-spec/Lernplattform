@@ -52,24 +52,8 @@ Mögliche Kennwerte: häufigster Wert (Modalwert), größter Wert (Maximalwert),
 ### Weitere
 - Strichlisten ohne Fünferbündel sind schwer zu zählen. [[ohne Beleg]]
 
-## Für Kinder
-Bei einer **Strichliste** machst du für jede Antwort einen Strich. Den fünften Strich ziehst du quer – dann kannst du schnell zählen.
-
-Im **Säulendiagramm** zeigt die höchste Säule, was am häufigsten vorkommt. Alle Säulen beginnen an der **Grundlinie**.
-
 ## Bilder
 ![Säulendiagramm](mathe/diagramm.svg)
-
-## Aufgaben
-- ★ Welches Obst isst du am liebsten? Mache eine Umfrage in deiner Klasse und halte die Ergebnisse übersichtlich fest. => individuell
-- ★ Wie viele sind das: zwei Fünferbündel und drei einzelne Striche? => 13
-- ★ Zeichne zur Strichliste ein Säulendiagramm. => individuell
-- ★★ Im Diagramm haben Hunde 8, Katzen 5, Hasen 3 Stimmen. Wie viele Kinder wurden befragt? => 16
-- ★★ Wie viele mehr mögen Hunde als Hasen? => 5
-- ★★ Es wurden 26 Kinder befragt: Apfel 10, Banane 5, Birne 0, Weintraube 5, anderes Obst 4, kein Obst 2. Welche Aussagen stimmen? „Kein Kind mag Birnen am liebsten.“ „Gleich viele Kinder mögen Bananen und Weintrauben.“ „Die meisten Kinder mögen Äpfel.“ => alle drei stimmen
-- ★★ Welche Informationen kannst du dem Diagramm nicht entnehmen? (z. B. Wie oft essen die Kinder ihr Lieblingsobst?) => Was nicht gefragt wurde, steht nicht im Diagramm.
-- ★★★ Wir sind 22 Kinder in der Klasse. 3 Kinder haben einen Hund und dreimal so viele Kinder haben gar kein Haustier. 4 Kinder haben eine Katze und halb so viele Kinder haben Fische. 1 Kind hat einen Vogel und 2 Kinder mehr haben ein Kaninchen. Zeichne ein passendes Säulendiagramm. => Hund 3, kein Haustier 9, Katze 4, Fische 2, Vogel 1, Kaninchen 3
-- ★★★ Ein Diagramm beginnt bei 50 statt bei 0. Warum ist das irreführend? => Unterschiede wirken viel größer, als sie sind.
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkdkosammeln 4–10]] [[pkdkolesen 3–15]] [[pkdschulzahl 1–3]] [[pkdwsammeln 1]]

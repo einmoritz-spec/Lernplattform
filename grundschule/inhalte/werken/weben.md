@@ -43,19 +43,8 @@ Streifen (Farbwechsel nach einigen Reihen), Karos (Kette und Schuss in Farben), 
 - Zwei Reihen hintereinander gleich weben – das Gewebe hält nicht. [[ohne Beleg]]
 - Kette zu locker gespannt. [[ohne Beleg]]
 
-## Für Kinder
-Beim Weben sind die **Kettfäden** von oben nach unten gespannt. Mit der Webnadel führst du den **Schussfaden** quer: einmal **drüber**, einmal **drunter**. In der nächsten Reihe machst du es genau umgekehrt. Mit der Gabel schiebst du die Reihen dicht zusammen.
-
 ## Bilder
 ![Webrahmen mit Kette und Schuss](werken/weben.svg)
-
-## Aufgaben
-- ★ Wie heißen die gespannten Längsfäden? => Kettfäden (Kette)
-- ★ Wie heißt der Faden, der quer eingewebt wird? => Schussfaden (Schuss)
-- ★★ Der Schuss geht in Reihe 1 über den 1. Kettfaden. Was macht er in Reihe 2 am 1. Kettfaden? => er geht darunter
-- ★★ Warum schlägt man die Reihen mit der Gabel an? => damit das Gewebe dicht und fest wird
-- ★★★ Warum darf der Schussfaden nicht zu straff gezogen werden? => sonst zieht sich das Gewebe an den Rändern zusammen
-- ★★★ Wie viele Kettfäden braucht ein Rahmen mit 12 Kerben oben, wenn jede Kerbe einen Faden hält? => 12 Kettfäden
 
 ## Versuche
 ### Papierweben [[oot 31]]

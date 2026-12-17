@@ -49,21 +49,9 @@ Der Lernbereich „Technik verstehen – einfache Programmierumgebungen nutzen�
 - Aus Sicht der Programmiererin statt aus Sicht des Roboters denken.
 - Bei Wiederholungen die Anzahl falsch zählen.
 
-## Für Kinder
-Ein Roboter macht **genau** das, was du ihm sagst – nicht mehr und nicht weniger. Darum musst du jeden Schritt aufschreiben. Wenn du einen Schritt oft wiederholst, kannst du eine **Schleife** benutzen: „Wiederhole 4-mal …“. Und wenn etwas nicht klappt, suchst du den **Fehler** und verbesserst ihn.
-
 ## Bilder
 ![Roboterspiel auf dem Raster mit Pfeilbefehlen](werken/roboterspiel.svg)
 ![EVA-Prinzip und Flussdiagramm](werken/eva.svg)
-
-## Aufgaben
-- ★ Was macht der Befehl ↻? => Der Roboter dreht sich eine Vierteldrehung nach rechts.
-- ★ Was ist ein Algorithmus? => eine genaue Schritt-für-Schritt-Anleitung
-- ★★ Schreibe kürzer mit einer Schleife: ↑ ↑ ↑ ↑ ↑. => Wiederhole 5-mal: ↑
-- ★★ Welcher Weg entsteht bei „Wiederhole 4-mal: ↑ ↑ ↻“? => ein Quadrat
-- ★★ Nenne Eingabe, Verarbeitung und Ausgabe bei einer Türklingel. => Knopf drücken – Strom wird geschaltet – Klingel ertönt
-- ★★★ Schreibe eine wenn-dann-Regel für den Roboter an einer Wand. => z. B. Wenn vor dir eine Wand ist, dann drehe dich nach rechts.
-- ★★★ Ein Roboter soll 2 Felder vor, dann rechts, dann 1 Feld vor. Das Programm lautet ↑ ↑ ↺ ↑. Finde den Fehler. => Statt ↺ (links) muss ↻ (rechts) stehen.
 
 ## Versuche
 ### Butterbrot-Algorithmus

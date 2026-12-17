@@ -48,23 +48,8 @@ Eine bewusstlose Person, die atmet, kommt in die **stabile Seitenlage** (Atemweg
 - Bei Nasenbluten den Kopf nach hinten legen (Blut läuft in den Hals).
 - Beim Notruf sofort auflegen.
 
-## Für Kinder
-Im Notfall rufst du **112**. Sag ruhig: **Wo** ist es passiert? **Was** ist passiert? **Wie viele** sind verletzt? Dann **wartest** du auf Fragen.
-
-Bei **Nasenbluten** beugst du den Kopf nach **vorn**.
-
 ## Bilder
 ![Erste Hilfe und Notruf 112](sachunterricht/erste-hilfe.svg)
-
-## Aufgaben
-- ★ Welche Nummer rufst du bei einem Unfall an? => 112
-- ★ Welche Nummer hat die Polizei? => 110
-- ★ Was machst du bei einer Schürfwunde? => sauber machen, Pflaster
-- ★★ Übe einen Notruf mit den W-Fragen im Rollenspiel. => Rollenspiel
-- ★★ Wie hilfst du bei Nasenbluten? => Kopf nach vorn, Nacken kühlen, Taschentuch
-- ★★ Was gehört in einen Erste-Hilfe-Kasten? => Pflaster, Verbände, Schere, Handschuhe, Rettungsdecke, Dreieckstuch
-- ★★★ Übe die stabile Seitenlage mit einem Partner. => Übung (mit Anleitung)
-- ★★★ Warum sollst du beim Notruf nicht selbst auflegen? => Die Leitstelle braucht vielleicht noch Informationen.
 
 ## Versuche
 ### Notruf üben

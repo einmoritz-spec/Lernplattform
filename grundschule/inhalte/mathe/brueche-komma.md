@@ -119,31 +119,8 @@ Die **Komma-trennt-Strategie** ist sehr intuitiv: Vor der Behandlung der Dezimal
 - 3,48 m + 4,3 m = 7,51 m (Komma-trennt-Strategie; richtig: 7,78 m). [[pwb 226]]
 - 2,5 h werden als 2 h 50 min gedeutet (richtig: 2 h 30 min). [[ohne Beleg]]
 
-## Für Kinder
-Teilst du eine Pizza in **4 gleich große Stücke**, ist jedes Stück **ein Viertel (¼)**.
-
-**Eine Viertelstunde** sind **15 Minuten**, eine halbe Stunde 30 Minuten.
-
 ## Bilder
 ![Ein Viertel](mathe/brueche.svg)
-
-## Aufgaben
-- ★ Wie viele Minuten sind ½ h und ¾ h? => 30 min, 45 min
-- ★ Teile ein Rechteck in 4 gleich große Teile und färbe ¼. => Zeichnung
-- ★ Wie viele g sind ½ kg? => 500 g
-- ★★ Finde die passenden Paare: 500 ml, ¼ l, 750 ml, 1¼ l – ½ l, 250 ml, ¾ l, 1250 ml => 500 ml = ½ l, ¼ l = 250 ml, 750 ml = ¾ l, 1¼ l = 1250 ml
-- ★★ Schreibe mit Komma: 4 € 5 ct, 2 m 30 cm, 3 kg 75 g => 4,05 €; 2,30 m; 3,075 kg
-- ★★ Markiere ¼ von 12 Kästchen. => 3 Kästchen
-- ★★ Was ist mehr: ⅓ oder ⅕ derselben Pizza? => ⅓
-- ★★ Wie viele Viertel ergeben ein Ganzes? Wie viele drei Ganze? => 4; 12
-- ★★ Was ist mehr: ¾ l oder 700 ml? => ¾ l = 750 ml
-- ★★ Sind 3 m 7 cm und 3,7 m gleich lang? => Nein: 3 m 7 cm = 3,07 m, 3,7 m = 3 m 70 cm
-- ★★ Vier Freunde teilen sich gerecht drei gleich große Stücke Kuchen. Wie viel bekommt jeder? => drei Viertel Stück
-- ★★★ Um wie viel ist ¾ m länger als ½ m? => 25 cm
-- ★★★ Murat ist 1,48 m groß. Er bezahlt 0,08 € je cm Körpergröße. Wie viel kostet sein Haarschnitt? => 148 · 8 ct = 1 184 ct = 11,84 €
-- ★★★ Lina läuft 1,5 km, Ben 1 km 450 m. Wer läuft weiter? => Lina (1 500 m > 1 450 m)
-- ★★★ Ein Rezept braucht ¼ l Milch für 4 Personen. Wie viel für 12 Personen? => ¾ l = 750 ml
-- ★★★ Rechne in der kleinsten Einheit: 7,07 kg − 2,079 kg => 7070 g − 2079 g = 4991 g = 4,991 kg
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkdfrihinw 1–2]]

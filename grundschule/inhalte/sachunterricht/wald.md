@@ -444,23 +444,8 @@ Vorkommen: lichte Wälder, häufig Kiefernwälder
 - Pilze werden für Pflanzen gehalten (sie sind eigene Lebewesen).
 - Totholz wird als „Unordnung“ gesehen – es ist Lebensraum.
 
-## Für Kinder
-Der Wald hat **Stockwerke** wie ein Haus: oben die Baumkronen, unten Moos und Pilze, ganz unten die Wurzeln.
-
-Im Wald leben **Reh, Fuchs, Wildschwein, Specht** und viele kleine Tiere. Sei leise, dann siehst du mehr!
-
 ## Bilder
 ![Mischwald](sachunterricht/wald.svg)
-
-## Aufgaben
-- ★ Nenne die Stockwerke des Waldes. => Wurzel-, Moos-, Kraut-, Strauch-, Kronenschicht
-- ★ Nenne fünf Waldtiere. => z. B. Reh, Fuchs, Wildschwein, Eichhörnchen, Specht
-- ★ Welche Regeln gelten im Wald? Nenne vier. => z. B. Wege, Ruhe, kein Müll, kein Feuer, Hund anleinen
-- ★★ Ordne Tiere den Stockwerken zu: Specht, Reh, Ameise, Regenwurm => Specht: Krone (Stämme); Reh: Strauchschicht; Ameise: Moosschicht; Regenwurm: Wurzelschicht
-- ★★ Warum ist der Wald für uns Menschen wichtig? => Sauerstoff, Holz, Wasser- und Klimaschutz, Erholung
-- ★★ Was ist ein Mischwald? Warum ist er widerstandsfähiger? => Laub- und Nadelbäume gemischt; Schädlinge und Trockenheit treffen nicht alle Bäume
-- ★★★ Warum sind im Harz so viele Fichten abgestorben? => Trockenheit schwächte sie, Borkenkäfer konnten sich stark vermehren
-- ★★★ Lege ein Waldtagebuch mit Fundstücken und Beobachtungen an. => Projekt
 
 ## Versuche
 ### Waldboden als Schwamm

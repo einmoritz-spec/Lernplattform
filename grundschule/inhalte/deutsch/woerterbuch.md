@@ -56,26 +56,6 @@ Voraussetzung fürs Nachschlagen ist ein sicheres **Alphabet** (vorwärts und r�
 - Zusammengesetzte Wörter werden als Ganzes gesucht und nicht gefunden (*Türschloss*).
 - Bei schwierigem Anfang wird aufgegeben (*Vogel* unter F gesucht).
 
-## Für Kinder
-Achte zuerst auf den **Anfangsbuchstaben** deines Wortes. Sieh dir dann den **zweiten** und den **dritten** Buchstaben an. *Kino* steht nach *Kilo* und vor *Kiosk*.
-
-Suche Verben in der **Grundform**: *er sagte* steht bei *sagen*. **Gib nicht auf**, wenn du ein Wort nicht gleich findest! [[gwb 5–7]]
-
-
-## Aufgaben
-- ★ Sage das Abc auf. Welcher Buchstabe kommt nach K? => L
-- ★ Ordne: Tiger, Affe, Maus, Esel => Affe, Esel, Maus, Tiger
-- ★ Welche Buchstaben stehen zwischen F und K? => G, H, I, J
-- ★ Bei welchem Buchstaben findest du „Advent“ und „Karussell“? => Advent bei A, Karussell bei K
-- ★★ Ordne nach dem 2. Buchstaben: Brot, Baum, Blume, Bett => Baum, Bett, Blume, Brot
-- ★★ Suche die Grundform: sang, Häuser, größer => singen, Haus, groß
-- ★★ Wo musst du „er aß“, „sie ist geritten“ und „du siehst“ suchen? => bei essen, reiten, sehen
-- ★★ Unter welchem Haupteintrag findest du „gefährlich“ und „Schlagsahne“? => Gefahr, schlagen
-- ★★★ Ordne: Schatten, Schal, Schaf, Schale => Schaf, Schal, Schale, Schatten
-- ★★★ „Türschloss“ steht nicht im Wörterbuch. Was suchst du? => Tür und Schloss
-- ★★★ Bei welchem Buchstaben musst du „Vogel“, „Clown“ und „Pharao“ suchen? => V (nicht F), C (nicht K), Ph (nicht F)
-- ★★★ Schlage nach: Wie trennt man „Fenster“? => Fens-ter
-
 ## Unterrichtsideen
 - **Abc-Lied und Abc-Aufstellung:** Die Klasse stellt sich nach Vornamen auf.
 - **Wörterbuch-Wettlauf in Teams:** Wörter finden, Seitenzahl nennen.

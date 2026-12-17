@@ -42,22 +42,8 @@ Kinder vergleichen: Wo dürfen Menschen ihre Meinung sagen, wo nicht? Hinweis au
 - „Mehrheit hat immer recht.“
 - Beliebtheit statt Eignung bei der Klassensprecherwahl.
 
-## Für Kinder
-In einer **Demokratie** dürfen alle mitbestimmen. In der Klasse **stimmen** wir ab, und die **Mehrheit** entscheidet.
-
-Bei der **Klassensprecherwahl** ist die Wahl **geheim**: Niemand sieht, wen du wählst.
-
 ## Bilder
 ![Wahlurne](sachunterricht/wahl.svg)
-
-## Aufgaben
-- ★ Was bedeutet „Mehrheit“? => mehr als die Hälfte der Stimmen
-- ★ Welche Aufgaben hat ein Klassensprecher? => Klasse vertreten, Anliegen weitergeben, bei Streit helfen
-- ★★ Warum ist die Wahl geheim? => damit niemand unter Druck gesetzt wird
-- ★★ Plant eine Abstimmung über das Ziel des Wandertags. => Projekt
-- ★★ Wer entscheidet in deiner Gemeinde über einen neuen Spielplatz? => Gemeinderat/Stadtrat
-- ★★★ Wo tagt der Landtag deines Bundeslands? => Wiesbaden, Erfurt oder Magdeburg
-- ★★★ Was passiert mit der Meinung der Minderheit? => Sie wird gehört; Kompromisse sind möglich; sie darf weiter für ihre Meinung werben.
 
 ## Unterrichtsideen
 - **Klassensprecherwahl** mit Wahlkabine und Urne.

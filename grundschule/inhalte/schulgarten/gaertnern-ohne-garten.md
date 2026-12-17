@@ -109,9 +109,6 @@ Ab März lassen sich Radieschen in einer Kiste oder einem Blumenkasten ziehen. S
 - Grüne Kartoffeln seien besonders gesund. Sie sind giftig. [[lkb 74]]
 - Ein Hochbeet halte ewig. Holz hält etwa 5 bis 10 Jahre. [[lkb 71]]
 
-## Für Kinder
-Auch ohne Garten kann man **gärtnern**: in Kisten, Eimern, Säcken, alten Autoreifen und im **Hochbeet**. Wichtig ist, dass im Boden des Gefäßes **Löcher** sind, damit das Wasser abfließen kann. Pflanzen in Töpfen müssen **oft gegossen werden**, auch nach Regen. **Kartoffeln** wachsen sogar im Eimer: Wir füllen Erde nach, wenn der Trieb gewachsen ist. Grüne Kartoffeln essen wir nicht, denn sie sind **giftig**.
-
 ## Bilder
 ![Kistengärten in den Prinzessinnengärten Berlin](schulgarten/ohnegarten/kistengaerten.webp)
 ![Bepflanztes Hochbeet](schulgarten/ohnegarten/hochbeet.webp)
@@ -119,24 +116,6 @@ Auch ohne Garten kann man **gärtnern**: in Kisten, Eimern, Säcken, alten Autor
 ![Pflanzen in Getränkeverpackungen](schulgarten/ohnegarten/getraenkepackungen.webp)
 ![Die Kartoffel im Eimer beim Pflanzen und nach dem ersten und zweiten Auffüllen](schulgarten/ohnegarten/kartoffel-eimer.webp)
 ![Kartoffeln im Autoreifen](schulgarten/ohnegarten/kartoffel-autoreifen.webp)
-
-## Aufgaben
-- ★ Wozu braucht ein Pflanzgefäß Löcher im Boden? => Das Wasser soll abfließen, sonst entsteht Staunässe.
-- ★ Nenne drei Dinge, in denen man Pflanzen ziehen kann. => z. B. Milchtüte, Eimer, Obstkiste, Reissack, Autoreifen
-- ★ Warum soll man Kartoffeln im Eimer anhäufeln? => Es bilden sich mehr Knollen, und die Knollen bekommen kein Licht.
-- ★★ Warum werden Kartoffeln im Licht grün? Was bedeuten grüne Knollen? => Sie werden giftig.
-- ★★ Welche Vorteile hat ein Hochbeet? => auch auf versiegelten Flächen, gut erreichbar auch im Rollstuhl, Pflanzen in Arbeitshöhe, Pflanzen wachsen besser
-- ★★ Wie hoch sollte ein Hochbeet für Grundschulkinder sein? => etwa 0,6 m
-- ★★ Wie viel Wasser braucht eine Feige im 70-Liter-Kübel an einem heißen Tag? => etwa zehn Liter
-- ★★ Wie gießt man eine Topfpflanze richtig? => gießen, bis unten Wasser herausläuft, nach 10 Minuten wiederholen, eventuell ein drittes Mal
-- ★★ Was macht man mit einem ganz ausgetrockneten Wurzelballen? => 1–2 Stunden (nicht länger) in Wasser stellen
-- ★★ Wie viele Felder hat ein Beet mit 1 m Kantenlänge, wenn jedes Feld 25 cm breit ist? => 16 Felder
-- ★★ Wie viele Radieschen passen in ein Pflanzquadrat? => 16
-- ★★★ Warum schadet es den meisten Pflanzen, wenn der Topf im Wasser steht? => Sauerstoffmangel im Wurzelbereich, Wurzelschaden, die Pflanze welkt
-- ★★★ Warum muss man Topfpflanzen auch nach Regen gießen? => Die kleine Oberfläche des Gefäßes bekommt nicht viel Regen ab.
-- ★★★ Wie sorgt man dafür, dass Container auch in den Ferien Wasser bekommen? => Gießdienst organisieren oder ein getestetes Bewässerungssystem installieren
-- ★★★ Aus welchen Schichten besteht ein Hochbeet von unten nach oben? => grober Gehölzschnitt, grobe Gartenabfälle mit Rohkompost, Mischung aus Gartenerde und Reifkompost
-- ★★★ Warum erwärmt sich ein Hochbeet und wachsen die Pflanzen gut? => Im Kompost entstehen Nährstoffe, Kohlenstoffdioxid und Wärme.
 
 ## Versuche
 ### Eine Gurke im Klassenzimmer ziehen [[mat 2.1]]

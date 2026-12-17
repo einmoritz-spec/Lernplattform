@@ -66,27 +66,8 @@ Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strate
 - Bei der Subtraktion: Vermischung von stellenweisem und schrittweisem Rechnen; fehlende oder fehlerhafte Korrektur bei der Hilfsaufgabe; Probleme bei Teilaufgaben mit negativem Ergebnis (sogenannter „Größer-minus-kleiner-Fehler“). [[pkbhssub 4–6]]
 - Eine Aufgabe kann nur mit einer Strategie gelöst werden; einseitige Nutzung einer bestimmten Strategie über alle Aufgaben hinweg. [[pkbhsadd 6]]
 
-## Für Kinder
-Beim halbschriftlichen Rechnen zerlegst du eine schwere Aufgabe in **leichte Teilaufgaben**. Schreib dir die Zwischenergebnisse auf.
-
-Schau dir die Zahlen genau an: Liegt eine Zahl nah an einem glatten Hunderter, hilft dir eine **Hilfsaufgabe**.
-
 ## Bilder
 ![Rechenstrich mit Zwischenschritten](mathe/rechenstrich.svg)
-
-## Aufgaben
-- ★ 523 + 245, 637 + 241 => 768, 878
-- ★ 768 − 162, 699 − 249 => 606, 450
-- ★ 6 · 14, 5 · 264 => 84, 1 320
-- ★★ 469 + 498 (Hilfsaufgabe) => 469 + 500 − 2 = 967
-- ★★ 423 − 417 (Ergänzen) => 6
-- ★★ 815 + 185 und 815 − 185 => 1000 und 630
-- ★★ 3 920 : 40 => 98
-- ★★ Tom rechnet 339 + 597 = 339 + 600 − 3. Erkläre und rechne aus. => Hilfsaufgabe: 939 − 3 = 936
-- ★★★ Stephan rechnet 899 − 449 = 900 − 450. Warum darf er das? => Beide Zahlen werden um 1 größer, der Unterschied bleibt gleich: 450
-- ★★★ Mila rechnet 5 · 88 = 10 · 44. Rechne genauso: 5 · 222 und 16 · 25. => 10 · 111 = 1 110; 4 · 100 = 400 (bzw. 8 · 50)
-- ★★★ Rike rechnet 29 400 : 600 = 30 000 : 600 − 600 : 600. Rechne aus. => 50 − 1 = 49
-- ★★★ Warum ist 84 : 12 nicht 84 : 10 + 84 : 2? => Der Divisor darf nicht zerlegt werden; 84 : 12 = 7
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkbhsplanadd 1–4]] [[pkbhsplansub 1–4]]

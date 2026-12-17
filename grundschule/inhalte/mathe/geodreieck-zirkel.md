@@ -68,26 +68,9 @@ Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck lassen sich 
 - Der Zirkel wird an den Schenkeln statt oben an der Halterung gedreht. [[pkepkze 1]]
 - Das Zeichengerät wird mit der Nichtschreibhand nicht festgehalten und verrutscht. [[pkepkze 1]]
 
-## Für Kinder
-Mit dem **Zirkel** zeichnest du runde Kreise. Stelle den Zirkel auf den **Radius** ein – das ist der Abstand vom Mittelpunkt zum Rand.
-
-Zwei Linien sind **parallel**, wenn sie überall gleich weit voneinander entfernt sind – wie Eisenbahnschienen.
-
 ## Bilder
 ![Geodreieck und Zirkel](mathe/zeichnen.svg)
 ![Vierecke](mathe/vierecke.svg)
-
-## Aufgaben
-- ★ Zeichne eine Strecke von 7 cm und eine von 4,5 cm. => Zeichnung
-- ★ Zeichne einen Kreis mit r = 3 cm. Wie groß ist der Durchmesser? => 6 cm
-- ★ Finde im Klassenzimmer parallele und senkrechte Kanten. => z. B. Tischkanten, Fensterrahmen
-- ★★ Zeichne ein Rechteck mit 6 cm und 4 cm. => Zeichnung mit 4 rechten Winkeln
-- ★★ Zeichne ein Quadrat mit 5 cm Seitenlänge und seine Diagonalen. => Die Diagonalen schneiden sich senkrecht in der Mitte.
-- ★★ Zeichne drei Kreise mit gleichem Mittelpunkt (r = 1, 2, 3 cm). => Zielscheibe
-- ★★ Zeichne die Figuren ab und ergänze die 4. und 5. Figur. Wie verändern sich die Figuren? Wie sieht die 10. Figur aus? => je nach Folge; Regel beschreiben und fortsetzen
-- ★★★ Zeichne eine Blume aus sechs Kreisbögen (Rosette). => Zirkel mit gleichem Radius auf der Kreislinie umsetzen
-- ★★★ Welche Vierecke haben zwei Paare paralleler Seiten? => Quadrat, Rechteck, Raute, Parallelogramm
-- ★★★ Ein Kreis hat einen Durchmesser von 9 cm. Welchen Radius stellst du ein? => 4,5 cm
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkcwze 1]] [[pkcwzg 1]] [[pkcwfz 1]] [[pkcgag 28]]

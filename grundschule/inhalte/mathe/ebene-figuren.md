@@ -55,25 +55,9 @@ Eine Puzzlekompetenz steht nicht im Lehrplan! Ungerichtetes, wahlloses Handeln m
 - Würfel und Quadrat werden verwechselt. [[ohne Beleg]]
 - Gedrehte oder gespiegelte Pentominos werden für verschiedene gehalten. [[ohne Beleg]]
 
-## Für Kinder
-Ein **Dreieck** hat 3 Ecken. Ein **Viereck** hat 4 Ecken. Der **Kreis** hat gar keine Ecken!
-
-Ein **Quadrat** hat 4 gleich lange Seiten – auch wenn es auf der Spitze steht.
-
 ## Bilder
 ![Grundformen](mathe/figuren.svg)
 ![Ebene Figuren im Überblick](mathe/figuren-uebersicht.svg)
-
-## Aufgaben
-- ★ Suche im Klassenzimmer drei Rechtecke und einen Kreis. => z. B. Tafel, Fenster, Heft; Uhr
-- ★ Wie viele Ecken haben ein Dreieck, ein Quadrat und ein Kreis? => 3, 4, 0
-- ★ Male ein Haus nur aus Dreiecken und Vierecken. => Zeichnung
-- ★★ Falte ein Quadrat so, dass zwei Dreiecke entstehen. => entlang einer Diagonale
-- ★★ Wie viele Dreiecke findest du in einem Quadrat mit beiden Diagonalen? => 8 (4 kleine, 4 große)
-- ★★ Welche Pentominos sind gleich? Male sie in der gleichen Farbe an. => siehe Lösungsblatt
-- ★★★ Ist jedes Quadrat ein Rechteck? Ist jedes Rechteck ein Quadrat? => ja; nein
-- ★★★ Finde möglichst geschickt viele verschiedene Quadratfünflinge. Wie kannst du alle finden? => 12 Pentominos, z. B. geordnet nach der längsten Reihe
-- ★★★ Lege mit 12 Streichhölzern ein Viereck, dann ein Dreieck, dann ein Sechseck. => z. B. 4 Seiten aus je 3, 3 Seiten aus je 4, 6 Seiten aus je 2 Hölzern
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkcmus 3]] [[pkcpeb 1–2]]

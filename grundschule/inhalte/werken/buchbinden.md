@@ -118,23 +118,8 @@ Stahlmaßstab, Bleistift, Schere oder Handhebelschere, Falzbein, Pinsel, Kleiste
 - Gelenk zu schmal – die Mappe lässt sich nicht schließen. [[ohne Beleg]]
 - Laufrichtungen kreuzen – der Einband wölbt sich. [[ohne Beleg]]
 
-## Für Kinder
-Beim Buchbinden überziehen wir **Pappe** mit schönem Papier. Das Papier ist etwas größer, damit wir die Ränder umklappen können. Zwei Pappen verbinden wir mit einem Streifen **Leinen** – so entsteht eine Mappe, die man auf- und zuklappen kann.
-
 ## Bilder
 ![Mappe mit Leinengelenk und Leinenecken](werken/buchbinden.svg)
-
-## Aufgaben
-- ★ Womit verbindet man zwei Pappen zu einer Mappe? => mit Buchbinderleinen
-- ★ Warum ist das Bezugspapier größer als die Pappe? => damit man den Rand nach hinten einschlagen kann
-- ★★ Welches Teil wird eingekleistert: Papier oder Pappe? => das Papier
-- ★★ Wozu dienen Leinenecken? => Sie schützen die Ecken des Einbands.
-- ★★★ Eine Pappe ist 15 × 21 cm. Wie groß schneidest du das Bezugspapier mit 2 cm Einschlag? => 19 × 25 cm
-- ★★★ Warum muss zwischen zwei Pappen ein Abstand bleiben? => damit das Gelenk beweglich ist und die Mappe schließt
-- ★ Wie viele Seiten hat ein Heft aus vier A5-Blättern, die zusammen in der Mitte gefaltet werden? => 16 Seiten
-- ★★ Womit werden die Hefte vor dem Nähen gelocht? => mit einer Stopfnadel auf einer Filzunterlage
-- ★★ In welchem Verhältnis wird der Leim aus Holzleim und Wasser angemischt? => 3:2 (3 Teile Holzleim, 2 Teile Wasser)
-- ★★★ Ein Buch hat 10 weiße Hefte mit je 16 Seiten. Wie viele weiße Seiten hat es? => 160 Seiten
 
 ## Versuche
 ### Laufrichtung beim Beziehen

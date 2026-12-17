@@ -61,26 +61,10 @@ Zur Wortbildung gehören auch **Wortkürzungen**. Bei Wortkürzungen können ste
 - Wörter mit ähnlichem Klang werden fälschlich zur Familie gezählt (*Fahne* gehört nicht zu *fahren*).
 - Vor- und Nachsilben werden falsch geschrieben (*fer-* statt *ver-*).
 
-## Für Kinder
-Wörter mit dem gleichen **Stamm** gehören zu einer **Familie**: fahren, Fahrer, Fahrrad, Abfahrt.
-
-Vorsilben wie **ver-** oder **ab-** und Nachsilben wie **-ung** oder **-lich** bauen neue Wörter.
-
 ## Bilder
 ![Das Haus der Wörter: Wortbildung (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-woerter.webp)
 ![Wörter aus Wortbausteinen (Duden Grundschulgrammatik)](deutsch/duden/gsg/wortbildung.webp)
 ![Wortfamilie fahren](deutsch/wortfamilie.svg)
-
-## Aufgaben
-- ★ Finde Wörter zur Familie „spielen“. => Spieler, Spielplatz, Spielzeug, verspielt (Beispiel gehört nicht dazu)
-- ★ Setze zusammen: Schnee + Mann, Sonne + Blume => Schneemann, Sonnenblume
-- ★ Unterstreiche den Stamm: Fahrer, gefahren, Fahrrad => fahr
-- ★★ Bilde Nomen mit -heit, -keit oder -ung: frei, freundlich, wohnen => Freiheit, Freundlichkeit, Wohnung
-- ★★ Bilde Adjektive mit -ig oder -lich: Sonne, Freund, Ende => sonnig, freundlich, endlich
-- ★★ Bilde Verben mit Vorsilben: kommen + an, ver, be => ankommen, verkommen, bekommen
-- ★★★ Gehört das Wort zur Familie „fahren“? Fahne, Fährte, Erfahrung, Gefährt => Fährte, Erfahrung, Gefährt ja; Fahne nein
-- ★★★ Schreibe ä oder e mit Hilfe der Wortfamilie: F☐hre, F☐nster => Fähre (fahren), Fenster
-- ★★★ Erfinde ein neues zusammengesetztes Wort und erkläre es. => individuell
 
 ## Unterrichtsideen
 - **Wortfamilien-Bäume an der Wand:** Stamm als Baumstamm, Wörter als Blätter.

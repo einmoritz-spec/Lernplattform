@@ -20,7 +20,7 @@ SETUP = """async () => {
   const index = await fetch("daten/index.json").then(r => r.json()), th = index.find(x => x.fach === "sachunterricht");
   const kl = await fetch("daten/klassenleben.json").then(r => r.json()).catch(() => null), ak = kl?.eintraege.find(e => e.tafel || e.kinder?.length);
   const k = { id: "a", name: "3a", kinder, spalten: [], regeln: [], weg: { datum: "", ids: [] }, gezogen: [], verlauf: [], teams: [],
-    einst: { blatt: { doc: d.id, b: "", seite: 0 }, blatt2: { doc: d.id, b: d.bs[0].id, seite: 0 }, thema: { fach: th.fach, id: th.id, i: 2 }, bild: { src: "bilder/sachunterricht/wasserkreislauf.svg", titel: "Wasserkreislauf" }, aktiv: { eintrag: ak?.id || "" } } };
+    einst: { blatt: { doc: d.id, b: "", seite: 0 }, blatt2: { doc: d.id, b: d.bs[0].id, seite: 0 }, thema: { fach: "sachunterricht", id: "wald", reiter: "bilder", i: 5 }, thema2: { fach: "sachunterricht", id: "wald", reiter: "bilder", i: -1 }, bild: { src: "bilder/sachunterricht/wasserkreislauf.svg", titel: "Wasserkreislauf" }, aktiv: { eintrag: ak?.id || "" } } };
   localStorage.setItem("gsp.klassenwerkzeuge", JSON.stringify({ aktiv: "a", klassen: [k] }));
 }"""
 

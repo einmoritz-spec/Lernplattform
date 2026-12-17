@@ -68,26 +68,10 @@ Kinder lernen Nomen **immer mit Artikel**. Für Kinder mit anderer Herkunftsspra
 - Falscher Artikel bei Zusammensetzungen (*das Haustür*).
 - Pluralbildung übergeneralisiert (*die Mausen*).
 
-## Für Kinder
-**Nomen** sind Namen für Menschen, Tiere, Pflanzen und Dinge – und auch für Gefühle wie **Freude**.
-
-Vor einem Nomen kann **der, die** oder **das** stehen. Nomen schreibst du **groß**.
-
 ## Bilder
 ![Jedes Nomen hat ein Geschlecht – im Wartezimmer (Duden Grundschulgrammatik)](deutsch/duden/gsg/genus-wartezimmer.webp)
 ![Die vier Fälle – der traurige Affe (Duden Grundschulgrammatik)](deutsch/duden/gsg/faelle-affen.webp)
 ![Nomen mit Artikel](deutsch/nomen.svg)
-
-## Aufgaben
-- ★ Finde 5 Nomen im Klassenzimmer mit Artikel. => z. B. der Tisch, die Tafel, das Fenster
-- ★ Bilde die Mehrzahl: Hund, Ball, Buch, Maus => Hunde, Bälle, Bücher, Mäuse
-- ★ der, die oder das? Sonne, Mond, Auto => die, der, das
-- ★★ Setze zusammen: Haus + Tür, Schule + Hof, Apfel + Baum => die Haustür, der Schulhof, der Apfelbaum
-- ★★ Finde die Nomen: Die Freude war groß, als der Hund kam. => Freude, Hund
-- ★★ Welche Nomen haben keine Mehrzahl? Milch, Glück, Zucker => alle drei (im Alltag)
-- ★★★ Bestimme den Fall: Ich gebe dem Hund einen Knochen. => dem Hund: Wem? (3. Fall), einen Knochen: Wen? (4. Fall)
-- ★★★ Bilde ein langes zusammengesetztes Nomen und erkläre seine Bedeutung. => z. B. Fußballvereinsmitglied
-- ★★★ Warum heißt es *das Mädchen*, obwohl es ein Mädchen ist? => Wörter auf -chen sind immer sächlich (Verkleinerung).
 
 ## Unterrichtsideen
 - **Nomen-Sammeltüten für der/die/das:** Gegenstände nach Artikel ordnen.

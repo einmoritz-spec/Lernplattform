@@ -39,23 +39,8 @@ Früher: **Sonnenuhr, Wasseruhr, Kerzenuhr**; heute Quarz- und Atomuhren. **Zeit
 - Monate und Wochentage werden verwechselt.
 - „Gestern“ wird für jede Vergangenheit verwendet.
 
-## Für Kinder
-Eine **Woche** hat **7 Tage**. Ein **Jahr** hat **12 Monate** und **4 Jahreszeiten**: Frühling, Sommer, Herbst und Winter.
-
-Zähl die Monatstage an deinen **Fingerknöcheln**: Auf dem Knöchel hat der Monat 31 Tage.
-
 ## Bilder
 ![Kalender](sachunterricht/kalender.svg)
-
-## Aufgaben
-- ★ Nenne die Wochentage in der richtigen Reihenfolge. => Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag
-- ★ Welcher Tag ist heute, welcher war gestern? => individuell
-- ★ Nenne die vier Jahreszeiten. => Frühling, Sommer, Herbst, Winter
-- ★★ Nenne die zwölf Monate. => Januar bis Dezember
-- ★★ In welchem Monat hast du Geburtstag? Welche Jahreszeit ist dann? => individuell
-- ★★ Male deinen Tagesablauf mit Uhrzeiten. => individuell
-- ★★★ Welche Monate haben 31 Tage? => Januar, März, Mai, Juli, August, Oktober, Dezember
-- ★★★ Welche Feste feiern die Kinder in deiner Klasse? Ordne sie in den Jahreskreis. => individuell
 
 ## Unterrichtsideen
 - **Geburtstagskalender** der Klasse.

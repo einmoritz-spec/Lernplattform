@@ -78,27 +78,8 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 - Bei Minusaufgaben wird die größere Zahl von der kleineren abgezogen. [[ohne Beleg]]
 - Das Gleichheitszeichen wird als „ergibt“ verstanden, nicht als „ist gleich viel wie“ (3 + 4 = ☐ + 5 wird mit 7 gelöst). [[ohne Beleg]]
 
-## Für Kinder
-Bei **8 + 5** springst du erst bis zur **10**. Das sind 2. Dann bleiben noch 3 übrig: **10 + 3 = 13**.
-
-Kennst du schon **6 + 6 = 12**? Dann weißt du auch **6 + 7**. Das ist nur eins mehr: **13**!
-
 ## Bilder
 ![8 + 5 am Zwanzigerfeld](mathe/zwanzigerfeld.svg)
-
-## Aufgaben
-- ★ 4 + 3, 6 + 2, 5 + 5, 7 + 1 => 7, 8, 10, 8
-- ★ 9 − 4, 8 − 8, 10 − 3, 6 − 5 => 5, 0, 7, 1
-- ★ Schreibe zu 3 + 5 die Tauschaufgabe. => 5 + 3 = 8
-- ★★ 8 + 5, 7 + 6, 9 + 4, 6 + 8 => 13, 13, 13, 14
-- ★★ 14 − 6, 12 − 5, 15 − 7, 11 − 3 => 8, 7, 8, 8
-- ★★ Finde die Umkehraufgabe zu 7 + 6 = 13. => 13 − 6 = 7 (oder 13 − 7 = 6)
-- ★★ Wie kann dir 14 – 10 helfen, wenn du 14 – 9 ausrechnen willst? => 14 − 10 = 4; 9 ist einer weniger, also 1 mehr: 14 − 9 = 5
-- ★★ Rechengeschichte: Auf dem Ast sitzen 9 Vögel. 4 fliegen weg. => 9 − 4 = 5
-- ★★★ Ergänze: 7 + ☐ = 15, ☐ − 6 = 9, 18 − ☐ = 11 => 8, 15, 7
-- ★★★ 4 + 5 = ☐ + 6. Welche Zahl passt? => 3
-- ★★★ Finde alle Plusaufgaben mit zwei einstelligen Zahlen, die 13 ergeben. => 4+9, 5+8, 6+7, 7+6, 8+5, 9+4
-- ★★★ Rechne 6 + 1, 5 + 2, 4 + 3. Was fällt dir auf? Erkläre mit Plättchen. => Immer 7: Die erste Zahl wird um 1 kleiner, die zweite um 1 größer – ein Plättchen wird nur umgedreht.
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkarsv 29]] [[pka11t 3–5]] [[pka11b 2]] [[pkaw20pp 1]]

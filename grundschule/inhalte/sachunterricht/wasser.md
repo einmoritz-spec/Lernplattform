@@ -87,17 +87,6 @@ Wie Wasser als Lebensraum genutzt wird, zeigt das Thema [Lebensraum Gewässer](#
 - Das kälteste Wasser sinke immer ganz nach unten: Am dichtesten ist Wasser bei 4 °C, deshalb liegt es im Winter am Seegrund, das noch kältere Wasser und das Eis oben.
 - Wasser sei überall gleich: Temperatur, Sauerstoff, Nährstoffe und Salz unterscheiden sich von Gewässer zu Gewässer.
 
-## Für Kinder
-Wasser kann **fest** (Eis), **flüssig** (Wasser) oder **gasförmig** (Wasserdampf) sein.
-
-Die Sonne lässt Wasser **verdunsten**. Es steigt auf, bildet **Wolken** und fällt als **Regen** wieder herunter. Das ist der **Wasserkreislauf**.
-
-Auf der Erde gibt es viel Wasser, aber fast alles ist **Salzwasser** im Meer. Nur ganz wenig ist Süßwasser – das müssen wir schützen.
-
-Wenn es kalt wird, bildet sich oben auf dem See **Eis**. Das Eis schwimmt, und unter dem Eis bleibt es flüssig. So überleben die Fische im Winter.
-
-Kaltes Wasser hat mehr Luft zum Atmen für Fische als warmes. Der Wasserläufer läuft auf der „Haut“ des Wassers.
-
 ## Bilder
 ![Wasserkreislauf](sachunterricht/wasserkreislauf.svg)
 ![Wasserkreislauf mit Fachbegriffen](sachunterricht/wasserkreislauf-gross.svg)
@@ -105,21 +94,6 @@ Kaltes Wasser hat mehr Luft zum Atmen für Fische als warmes. Der Wasserläufer 
 ![Wasserläufer auf der Wasseroberfläche](sachunterricht/gewaesser-tpw/wasser/wasserlaeufer.webp)
 ![Winterliche Eisdecke auf einem Gewässer](sachunterricht/gewaesser-tpw/wasser/eisdecke.webp)
 ![Bachforelle im Bach](sachunterricht/gewaesser-tpw/wasser/bachforelle.webp)
-
-## Aufgaben
-- ★ Nenne die drei Zustandsformen von Wasser. => fest, flüssig, gasförmig
-- ★ Was passiert mit einem Eiswürfel in der warmen Hand? => Er schmilzt.
-- ★ Wo verdunstet Wasser im Alltag? => Wäsche trocknet, Pfützen verschwinden
-- ★★ Erkläre den Wasserkreislauf mit vier Begriffen. => verdunsten, kondensieren, Niederschlag, abfließen
-- ★★ Warum beschlägt ein kaltes Glas? => Wasserdampf aus der Luft kondensiert an der kalten Fläche.
-- ★★ Wie kannst du Wasser sparen? => Duschen statt Baden, Wasserhahn beim Zähneputzen zu, Regenwasser zum Gießen
-- ★★★ Warum schwimmt Eis? => Eis nimmt bei gleicher Menge mehr Platz ein als Wasser (geringere Dichte), also ist es leichter und schwimmt.
-- ★ Richtig oder falsch: Fast alles Wasser auf der Erde ist Salzwasser. => richtig (Süßwasser nur etwa 2,5 %)
-- ★★ Richtig oder falsch: Im Winter friert ein tiefer See bis zum Grund durch. => falsch; Eis schwimmt oben und schützt, am Grund bleibt Wasser flüssig
-- ★★ Warum können Fische im Winter unter dem Eis leben? => Das Eis schwimmt oben und hält die Kälte ab; darunter bleibt flüssiges Wasser.
-- ★★ Warum können Wasserläufer über das Wasser laufen? => Die Oberflächenspannung („Haut“ des Wassers) trägt sie.
-- ★★★ Welcher Fisch braucht kaltes Wasser, Forelle oder Karpfen? Warum? => Die Forelle: Sie braucht viel Sauerstoff, und kaltes Wasser enthält mehr davon.
-- ★★★ Woher kommt das Trinkwasser in deinem Ort? => individuell (Wasserwerk erfragen)
 
 ## Versuche
 ### Wasserkreislauf im Glas

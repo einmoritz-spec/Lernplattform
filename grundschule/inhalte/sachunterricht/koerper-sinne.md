@@ -59,27 +59,8 @@ Blinde und sehbehinderte Menschen lesen mit der **Blindenschrift** (Braille) und
 - „Mit der Zunge schmeckt man nur süß.“ (Die Zunge schmeckt mehrere Geschmacksrichtungen überall.)
 - Hören und Zuhören werden gleichgesetzt.
 
-## Für Kinder
-Mit den **Augen** siehst du, mit den **Ohren** hörst du, mit der **Nase** riechst du, mit der **Zunge** schmeckst du und mit der **Haut** fühlst du. Das sind die **fünf bekannten Sinne**.
-
-Du hast aber noch **mehr Sinne**: Du spürst, ob etwas **warm oder kalt** ist und ob etwas **weh tut**. Du hältst das **Gleichgewicht**. Du weißt auch mit geschlossenen Augen, wo deine Arme und Beine sind. Und du merkst, wenn du **Hunger** oder **Durst** hast.
-
-Pass gut auf deine Sinne auf! Schau nie direkt in die Sonne.
-
 ## Bilder
 ![Die Sinne des Menschen](sachunterricht/sinne.svg)
-
-## Aufgaben
-- ★ Nenne die fünf klassischen Sinne und die Sinnesorgane. => sehen–Augen, hören–Ohren, riechen–Nase, schmecken–Zunge, tasten–Haut
-- ★★ Der Mensch hat mehr als fünf Sinne. Nenne drei weitere. => z. B. Temperatursinn, Schmerzsinn, Gleichgewichtssinn, Körpersinn, Hunger und Durst spüren
-- ★★ Schließe die Augen und tippe dir auf die Nase. Welcher Sinn hilft dir? => der Körpersinn (Tiefensensibilität)
-- ★ Benenne 10 Körperteile. => z. B. Kopf, Hals, Schulter, Arm, Ellenbogen, Hand, Bauch, Knie, Bein, Fuß
-- ★ Fühlkiste: Errate Gegenstände nur mit den Händen. => Spiel
-- ★★ Halte die Nase zu und probiere Apfel und Zwiebel. Was merkst du? => Ohne Riechen schmeckt man kaum Unterschiede.
-- ★★ Wie kannst du deine Ohren schützen? => leise Musik, Gehörschutz bei Lärm, nichts ins Ohr stecken
-- ★★ Welche Geschmacksrichtungen kennst du? Nenne je ein Lebensmittel. => süß (Honig), sauer (Zitrone), salzig (Brezel), bitter (Chicorée), umami (Tomate, Käse)
-- ★★★ Wie orientiert sich ein blinder Mensch? => Blindenstock, Führhund, Tasten, Hören, Blindenschrift
-- ★★★ Plane einen Sinnesparcours für die Klasse. => Projekt
 
 ## Versuche
 ### Riech-Memory

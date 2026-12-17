@@ -74,26 +74,8 @@ Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überp
 - Bei Hilfsaufgaben wird in die falsche Richtung korrigiert (45 + 29 = 45 + 30 + 1). [[ohne Beleg]]
 - Der Zehnerübergang wird vergessen (38 + 5 = 33). [[ohne Beleg]]
 
-## Für Kinder
-Bei **45 + 34** kannst du erst die Zehner dazurechnen und dann die Einer: 45 + 30 = 75, dann 75 + 4 = **79**.
-
-Bei **45 + 29** ist ein Trick praktisch: Rechne **+ 30** und nimm dann **1 weg**.
-
 ## Bilder
 ![Rechenstrich zu 45 + 34](mathe/rechenstrich.svg)
-
-## Aufgaben
-- ★ 34 + 20, 56 + 30, 78 − 40, 91 − 50 => 54, 86, 38, 41
-- ★ 43 + 25, 61 + 37, 87 − 24, 59 − 36 => 68, 98, 63, 23
-- ★ 38 + 5, 47 + 6, 52 − 4, 71 − 3 => 43, 53, 48, 68
-- ★★ 27 + 5, 37 + 5, 47 + 5. Was fällt dir auf? => 32, 42, 52 – immer 10 mehr
-- ★★ 47 + 36, 58 + 27, 73 − 28, 92 − 45 => 83, 85, 45, 47
-- ★★ Rechne mit Hilfsaufgabe: 36 + 19, 64 − 29 => 36 + 20 − 1 = 55; 64 − 30 + 1 = 35
-- ★★ Ergänze bis 100: 63, 48, 91, 27 => 37, 52, 9, 73
-- ★★ Im Bus sind 48 Plätze. 29 sind besetzt. Wie viele sind frei? => 19
-- ★★★ Finde den Fehler: 63 − 27 = 44. => Bei den Einern wurde 7 − 3 statt 3 − 7 gerechnet. Richtig: 36
-- ★★★ Setze die Ziffern 2, 4, 6, 8 so in ☐☐ + ☐☐ ein, dass das Ergebnis möglichst groß ist. => 84 + 62 = 146 (oder 82 + 64), größter Wert 146
-- ★★★ Welche Aufgaben rechnest du mit welchem Weg? 50 − 48, 67 + 19, 35 + 42 => Ergänzen; Hilfsaufgabe; stellenweise oder schrittweise
 
 ## Unterrichtsideen
 ### Aus PIKAS

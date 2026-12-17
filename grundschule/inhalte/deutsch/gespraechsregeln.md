@@ -97,24 +97,8 @@ Auffälligkeiten im Bereich des Sprachhandelns (Kommunikation/Pragmatik) ab dem 
 - Regeln werden genannt, aber nicht eingehalten – sie brauchen ständige Übung und Rückmeldung. [[ohne Beleg]]
 - In Konflikten werden Du-Botschaften und Vorwürfe verwendet. [[ohne Beleg]]
 
-## Für Kinder
-Wenn alle gleichzeitig reden, versteht keiner etwas. Darum gibt es **Gesprächsregeln**: Wir hören zu, lassen andere ausreden und melden uns.
-
-Sag, was **du** fühlst: „**Ich** bin traurig, weil …“ Das hilft beim Streiten.
-
 ## Bilder
 ![Gespräch](deutsch/sprechblasen.svg)
-
-## Aufgaben
-- ★ Male ein Bild zu einer Gesprächsregel. => individuell
-- ★ Erzähle deinem Partner von deinem Wochenende. Er erzählt es dann der Klasse. => Übung: zuhören und wiedergeben
-- ★ Was machst du, wenn du etwas nicht verstanden hast? => nachfragen
-- ★★ Formuliere als Ich-Botschaft: „Du bist so laut!“ => z. B. „Ich kann mich nicht konzentrieren, wenn es so laut ist.“
-- ★★ Redekette: Beginne deinen Beitrag mit „Ich finde auch, dass …“ oder „Ich sehe das anders, weil …“ => Übung
-- ★★ Gib einem Mitschüler Feedback zu seinem Vortrag: ein Lob und ein Tipp. => individuell
-- ★★★ Leite eine Klassenratsrunde: Thema nennen, Wortmeldungen aufrufen, Ergebnis zusammenfassen. => Moderationsübung
-- ★★★ Diskutiert: Sollen Handys in der Pause erlaubt sein? Sammelt Gründe dafür und dagegen. => individuell
-- ★★★ Beobachte ein Gespräch und notiere, welche Regeln eingehalten wurden. => Beobachtungsbogen
 
 ## Unterrichtsideen
 ### Aus der Handreichung

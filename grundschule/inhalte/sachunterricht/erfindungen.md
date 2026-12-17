@@ -36,23 +36,8 @@ Kinder können auch selbst **erfinden**: Problem erkennen, Idee skizzieren, Mode
 - Das 20. Jahrhundert wird für die 2000er gehalten.
 - Erfindungen werden einer einzigen Person zugeschrieben, obwohl viele beteiligt waren.
 
-## Für Kinder
-Vor **Gutenberg** wurden Bücher mit der Hand abgeschrieben. Mit seiner **Druckmaschine** konnte man viele Bücher schnell herstellen.
-
-Ein **Jahrhundert** sind **100 Jahre**.
-
 ## Bilder
 ![Glühbirne](sachunterricht/gluehbirne.svg)
-
-## Aufgaben
-- ★ Nenne drei Erfindungen, die du jeden Tag benutzt. => z. B. Glühbirne, Telefon, Fahrrad
-- ★ Wie viele Jahre hat ein Jahrhundert? => 100
-- ★★ Ordne auf der Zeitleiste: Auto, Rad, Computer, Buchdruck => Rad, Buchdruck, Auto, Computer
-- ★★ Was hat sich durch den Buchdruck verändert? => Bücher wurden billiger, mehr Menschen konnten lesen und Wissen verbreiten.
-- ★★ Wie wurde Licht gemacht, bevor es elektrisches Licht gab? => Kerzen, Öl- und Gaslampen, Feuer
-- ★★★ In welchem Jahrhundert wurde das Auto erfunden? => im 19. Jahrhundert (1886)
-- ★★★ Nenne Vor- und Nachteile des Smartphones. => z. B. Kontakt, Information; Ablenkung, Bildschirmzeit
-- ★★★ Erfinde eine Maschine für die Zukunft und erkläre sie. => individuell
 
 ## Versuche
 ### Drucken mit Kartoffelstempeln

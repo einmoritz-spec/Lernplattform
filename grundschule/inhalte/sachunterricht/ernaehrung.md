@@ -289,11 +289,6 @@ Text: Vor 150 Jahren lag der Konsum noch bei acht Gramm pro Person und Tag. Heut
 - Fett wird grundsätzlich als schlecht angesehen – Öle, Fette und Nüsse haben in der Pyramide einen festen, gelben Platz. [[epp 1]]
 - Kindermilchprodukte und Fertigmüslis gelten als gesund – oft stecken viel Zucker darin. [[sas 22]] [[mfj 29]]
 
-## Für Kinder
-Die **Ernährungspyramide** hat die Farben einer Ampel: **Grün** heißt reichlich (Getränke, Obst und Gemüse, Brot und Getreide), **gelb** heißt mäßig, **rot** heißt sparsam (Süßes).
-
-Das beste Getränk ist **Wasser**!
-
 ## Bilder
 ![Haselnüsse](sachunterricht/ernaehrung/haselnuss.webp)
 ![Cashewkerne](sachunterricht/ernaehrung/cashewkerne.webp)
@@ -310,18 +305,6 @@ Das beste Getränk ist **Wasser**!
 ![Frühstück in der Türkei](sachunterricht/ernaehrung/fruehstueck-tuerkei.webp)
 ![Frühstück in Vietnam](sachunterricht/ernaehrung/fruehstueck-vietnam.webp)
 ![Gesunder Teller](sachunterricht/ernaehrung.svg)
-
-## Aufgaben
-- ★ Nenne drei Obst- und drei Gemüsesorten. => z. B. Apfel, Banane, Birne; Möhre, Gurke, Paprika
-- ★ Was ist das beste Getränk? => Wasser
-- ★ Male dein Lieblings-Pausenbrot. => individuell
-- ★★ Sortiere nach den Ampelfarben der Pyramide: Apfel, Schokolade, Vollkornbrot, Käse, Wasser => grün: Wasser, Apfel, Vollkornbrot; gelb: Käse; rot: Schokolade
-- ★★ Aus welchen vier Bausteinen besteht ein Pyramidenfrühstück? => Brot oder ungesüßte Flocken (Vollkorn), Milchprodukt, Gemüse oder Obst, Getränk
-- ★★ Wie viele Zuckerwürfel stecken in einer Flasche Limo (0,5 l) mit 10 g Zucker pro 100 ml? (1 Würfel = 3 g) => 50 g Zucker, also etwa 17 Würfel
-- ★★ Welches Obst gibt es im Sommer aus der Region? => z. B. Erdbeeren, Kirschen, Himbeeren
-- ★★★ Plane ein Pyramidenfrühstück für die Klasse. => individuell, mit allen vier Bausteinen
-- ★★★ Wie viele Portionen Obst und Gemüse zeigt die Pyramide am Tag? => fünf
-- ★★★ Was bedeutet das Mindesthaltbarkeitsdatum? => bis dahin garantiert gut; danach oft noch essbar (prüfen: sehen, riechen, schmecken)
 
 ## Versuche
 ### Fett-Test

@@ -38,24 +38,9 @@ Zucker schadet den Zähnen vor allem, weil Bakterien im Zahnbelag daraus Säuren
 - „Milchzähne muss man nicht pflegen, die fallen eh aus.“
 - Zu kurzes Putzen, Innenflächen werden vergessen.
 
-## Für Kinder
-Deine ersten Zähne heißen **Milchzähne**. Ab ungefähr 6 Jahren wackeln sie, und neue Zähne wachsen nach.
-
-Putz deine Zähne **zweimal am Tag** nach **KAI**: Kauflächen, Außenflächen, Innenflächen.
-
 ## Bilder
 ![Zahn und Zahnbürste](sachunterricht/zahn.svg)
 ![Milchgebiss und bleibendes Gebiss](sachunterricht/gebiss.svg)
-
-## Aufgaben
-- ★ Wie viele Milchzähne hat ein Kind? => 20
-- ★ Wie oft am Tag sollst du Zähne putzen? => zweimal
-- ★ Was bedeutet KAI? => Kauflächen, Außenflächen, Innenflächen
-- ★★ Welche Zahnarten gibt es und wozu dienen sie? => Schneidezähne (abbeißen), Eckzähne (festhalten), Backenzähne (zermahlen)
-- ★★ Warum ist Zucker schlecht für die Zähne? => Bakterien machen daraus Säure, die den Zahn angreift.
-- ★★ Zähle deine Zähne mit einem Spiegel. => individuell
-- ★★★ Wie viele Zähne hat ein Erwachsener? Wie viele mehr als ein Kind? => 32; 12 mehr
-- ★★★ Plane ein zahngesundes Frühstück. => z. B. Vollkornbrot, Käse, Gemüse, Wasser
 
 ## Versuche
 ### Zahnschmelz und Säure (Ei-Versuch) [[mat mes:16]]

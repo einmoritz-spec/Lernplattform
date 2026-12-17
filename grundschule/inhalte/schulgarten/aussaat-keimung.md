@@ -55,25 +55,8 @@ Samenschale, Keimling (Würzelchen, Sprossknospe) und Nährgewebe oder dicke Kei
 - Zu dicht säen – die Keimlinge behindern sich und lassen sich schlecht vereinzeln.
 - Stängel beim Pikieren anfassen – ein geknickter Stängel bedeutet den Tod der Pflanze.
 
-## Für Kinder
-Ein Samen braucht **Wasser**, **Wärme** und **Luft**, dann keimt er. Zuerst wächst die **Wurzel**, dann kommen der Stängel und die ersten Blätter. Beim Umsetzen fassen wir die kleinen Pflanzen nur am Blatt an, nie am Stängel.
-
 ## Bilder
 ![Keimende Bohne](schulgarten/keimung.svg)
-
-## Aufgaben
-- ★ Was braucht ein Samen zum Keimen? => Wasser, die richtige Temperatur und Luft (Sauerstoff)
-- ★ Was wächst beim Keimen zuerst? => die Wurzel
-- ★ Warum beschriften wir die Saatreihen? => damit wir wissen, was wo wächst, und die Aussaat nicht vergessen zu gießen
-- ★ Woran fasst du eine junge Pflanze beim Umsetzen an? => am Keimblatt, nie am Stängel
-- ★★ Ein Samen ist 1 cm dick. Wie tief säst du ihn? => ungefähr so tief, wie er dick ist (1 cm); kleinere Samen 1–2 cm
-- ★★ Was bedeutet „pikieren“? => junge Pflanzen im Vier-Blatt-Stadium einzeln in größere Töpfe setzen
-- ★★ Warum pflanzt man frostempfindliche Pflanzen erst ab 15. Mai aus? => Vorher kann es noch Frost geben (Eisheilige).
-- ★★ Was ist ein Lichtkeimer? Nenne ein Beispiel. => Samen, der nicht mit Erde bedeckt wird, z. B. Basilikum, Sellerie oder Männertreu
-- ★★★ Wie führst du eine Keimprobe durch? => 10 Samen auf feuchten Zellstoff, beschriften, warm stellen, nach 1–2 Wochen zählen (z. B. 9/10)
-- ★★★ Warum ist Aussaaterde mineralstoffarm? => Die Pflanzen bilden bei wenig Mineralstoffen mehr Wurzeln und werden kräftiger und standfester.
-- ★★★ Welche Aussaattechnik passt zu Bohnen? Warum? => Horstsaat: 3–4 Samen in ein Pflanzloch
-- ★★★ Warum sind Pflanzen im Klassenzimmer oft lang und instabil? => Es ist wärmer als draußen, und es fehlt das UV-Licht, das das Längenwachstum bremst.
 
 ## Versuche
 ### Keimungskarussell [[mat 1.10]]

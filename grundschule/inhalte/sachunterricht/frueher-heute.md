@@ -39,22 +39,8 @@ Früher war nicht „besser“ oder „schlechter“, sondern anders. Kinder dis
 - „Früher“ wird als eine einzige Zeit gesehen (Ritter, Oma und Dinosaurier gleich lang her).
 - Zeitzeugenaussagen werden als einzige Wahrheit genommen.
 
-## Für Kinder
-Als deine **Großeltern** Kinder waren, gab es noch keine Handys. Sie haben auf der Straße gespielt, mit Murmeln, Gummitwist und Hüpfspielen.
-
-Frag deine Großeltern: **Wie war es bei dir in der Schule?**
-
 ## Bilder
 ![Spielzeug früher und heute](sachunterricht/frueher.svg)
-
-## Aufgaben
-- ★ Womit haben deine Großeltern gespielt? Frage nach. => individuell
-- ★ Früher oder heute? Tablet, Schiefertafel, Spielekonsole, Kreisel => heute, früher, heute, früher (Kreisel gibt es noch)
-- ★★ Bereite fünf Interviewfragen an einen Zeitzeugen vor. => individuell
-- ★★ Vergleiche ein Klassenfoto von früher mit eurem. Was ist anders? => individuell
-- ★★ Wie wurde früher Wäsche gewaschen? => mit Waschbrett, Bottich, von Hand
-- ★★★ Was hat sich in der Schule verändert, was ist gleich geblieben? => individuell
-- ★★★ Gestalte eine Ausstellung „Kindheit früher“. => Projekt
 
 ## Unterrichtsideen
 - **Großelterntag** mit Spielen von früher.

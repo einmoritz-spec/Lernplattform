@@ -69,11 +69,6 @@ Neben **Umstell-** und **Frageprobe** helfen die **Ersatzprobe** (ein Satzglied 
 - Subjekt wird immer am Satzanfang vermutet.
 - Zweiteilige Prädikate werden nicht erkannt.
 
-## Für Kinder
-Stell die Wörter im Satz um! Was **zusammenbleibt**, ist ein **Satzglied**.
-
-Frag: **Wer** frisst? → *der Igel* (Subjekt). **Was tut** er? → *frisst* (Prädikat).
-
 ## Bilder
 ![Das Haus der Satzglieder (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-satzglieder.webp)
 ![Die Satzglieder erklärt (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-satzglieder-erklaert.webp)
@@ -81,17 +76,6 @@ Frag: **Wer** frisst? → *der Igel* (Subjekt). **Was tut** er? → *frisst* (Pr
 ![Adverbiale Bestimmungen: Wo? Wann? Wie? Warum? (Duden Grundschulgrammatik)](deutsch/duden/gsg/adverbiale-bestimmungen.webp)
 ![Satzglieder](deutsch/satzglieder.svg)
 ![Satzglieder erfragen](deutsch/satzglieder-gross.svg)
-
-## Aufgaben
-- ★ Stelle um: Die Katze schläft auf dem Sofa. => Auf dem Sofa schläft die Katze.
-- ★ Wer oder was? Die Kinder spielen Fußball. => Die Kinder
-- ★ Was tut …? Der Vogel singt. => singt
-- ★★ Trenne die Satzglieder mit Strichen: Mein Bruder liest heute ein Buch. => Mein Bruder | liest | heute | ein Buch
-- ★★ Bestimme Subjekt und Prädikat: Am Morgen bellt der Hund laut. => Subjekt: der Hund; Prädikat: bellt
-- ★★ Erweitere: Der Hund bellt. (Wo? Wann?) => z. B. Der Hund bellt nachts im Garten.
-- ★★★ Finde das zweiteilige Prädikat: Wir haben gestern Kuchen gebacken. => haben … gebacken
-- ★★★ Wen oder was? Wem? Lea schenkt ihrer Oma eine Blume. => Wem: ihrer Oma; Wen/Was: eine Blume
-- ★★★ Verbessere die Satzanfänge mit der Umstellprobe: Ich ging in den Park. Ich sah einen Hund. Ich streichelte ihn. => z. B. Im Park sah ich einen Hund. Vorsichtig streichelte ich ihn.
 
 ## Unterrichtsideen
 - **Satzglieder-Streifen zerschneiden und umlegen:** Satz auf Streifen schreiben, schneiden, neu legen.

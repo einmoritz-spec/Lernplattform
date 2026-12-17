@@ -80,27 +80,9 @@ Wenn man die Reihen in der Hundertertafel farbig markiert, entstehen **Muster**:
 - 0 · n wird als n gerechnet. [[ohne Beleg]]
 - Reihen werden nur „heruntergesagt“, einzelne Aufgaben können nicht gezielt abgerufen werden. [[ohne Beleg]]
 
-## Für Kinder
-**3 · 5** heißt: **3 Fünfer**. Du hast **3 Säckchen**, in jedem sind **5 Murmeln**. Zusammen sind es **15**.
-
-Eine schwierige Aufgabe? Nimm eine **leichte Aufgabe** zu Hilfe: 6 · 7 ist 5 · 7 (= 35) und noch einmal 7. Das ergibt **42**.
-
 ## Bilder
 ![3 · 5 als Punktefeld](mathe/einmaleins.svg)
 ![Fünferreihe in der Hundertertafel](mathe/hundertertafel.svg)
-
-## Aufgaben
-- ★ Schreibe als Malaufgabe: 4 + 4 + 4 => 3 · 4 = 12
-- ★ 2 · 6, 5 · 4, 10 · 7, 1 · 9 => 12, 20, 70, 9
-- ★ Male ein Punktefeld zu 4 · 3. => 4 Reihen mit je 3 Punkten, 12 Punkte
-- ★ Ein Auto hat 4 Räder. Wie viele Räder haben 5 Autos? => 5 · 4 = 20
-- ★★ 6 · 8, 7 · 4, 9 · 3, 8 · 7 => 48, 28, 27, 56
-- ★★ Leite ab: 9 · 7 aus 10 · 7. => 70 − 7 = 63
-- ★★ Zweierpäckchen: 10 · 8 und 9 · 8; 10 · 5 und 9 · 5 => 80 und 72; 50 und 45
-- ★★ Wie viele Beine haben 6 Spinnen? => 6 · 8 = 48
-- ★★★ Finde alle Mal-Aufgaben mit dem Ergebnis 12! Zeichne passende Punktefelder! => 1 · 12, 2 · 6, 3 · 4, 4 · 3, 6 · 2, 12 · 1
-- ★★★ Zu welchen Aufgaben hilft dir 5 · 6? Finde andere Aufgaben. => z. B. 6 · 6, 4 · 6, 6 · 5, 30 : 5, 30 : 6
-- ★★★ Erkläre mit einem Punktefeld, warum 7 · 6 = 5 · 6 + 2 · 6 ist. => Das Feld wird nach der 5. Reihe geteilt: 5 Sechser und 2 Sechser.
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkarsv 29]] [[pkamdt 1–3]] [[pkaw100mv 1]] [[pkaw100mm 1]]

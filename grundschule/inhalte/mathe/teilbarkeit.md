@@ -36,25 +36,8 @@ Teilbarkeit führt Kinder in **Entdeckerhaltung**: Muster finden, Vermutungen au
 - Die Quersummenregel wird auf die 4 übertragen (gilt nicht).
 - Die 1 wird für eine Primzahl gehalten.
 
-## Für Kinder
-**Teiler** von 12 sind alle Zahlen, durch die du 12 ohne Rest teilen kannst: 1, 2, 3, 4, 6, 12.
-
-Ein Trick für die 3: Zähle die Ziffern zusammen. Bei **471** ist das 4 + 7 + 1 = 12. Weil 12 durch 3 geht, geht auch 471 durch 3!
-
 ## Bilder
 ![Teiler von 24](mathe/teiler.svg)
-
-## Aufgaben
-- ★ Nenne alle Teiler von 18. => 1, 2, 3, 6, 9, 18
-- ★ Nenne die ersten fünf Vielfachen von 7. => 7, 14, 21, 28, 35
-- ★ Welche Zahlen sind durch 5 teilbar? 45, 72, 100, 213, 330 => 45, 100, 330
-- ★★ Ist 2 457 durch 3 teilbar? Begründe. => Ja, Quersumme 18 ist durch 3 teilbar.
-- ★★ Finde alle Primzahlen zwischen 20 und 40. => 23, 29, 31, 37
-- ★★ Welche Zahl zwischen 30 und 50 ist durch 2, 3 und 7 teilbar? => 42
-- ★★★ Welche Zahl unter 50 hat die meisten Teiler? => 48 mit 10 Teilern
-- ★★★ Gemeinsame Vielfache von 4 und 6 bis 50? => 12, 24, 36, 48
-- ★★★ Warum ist jede Zahl, die durch 10 teilbar ist, auch durch 2 und 5 teilbar? => weil 10 = 2 · 5
-- ★★★ Streiche in der Hundertertafel alle Vielfachen von 2, 3, 5 und 7 (außer den Zahlen selbst). Was bleibt übrig? => die Primzahlen bis 100 (und die 1)
 
 ## Unterrichtsideen
 - **Sieb des Eratosthenes:** Hundertertafel – Vielfache von 2, 3, 5, 7 streichen; übrig bleiben die Primzahlen.

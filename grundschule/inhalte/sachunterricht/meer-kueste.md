@@ -327,15 +327,6 @@ Text: Deutschlands größtes Raubtier. Die Jungen kommen im Winter mit weißem F
 - Der Schulp wird für einen Knochen oder eine Muschel gehalten – er ist die kalkige Rückenstütze des Tintenfischs.
 - Dünen werden als Spielplatz benutzt – Trampelpfade zerstören die schützende Pflanzendecke.
 
-## Für Kinder
-An der **Nordsee** geht das Meer zweimal am Tag weg und kommt wieder: **Ebbe** und **Flut**. Bei Ebbe kann man im **Watt** laufen und Wattwürmer, Muscheln und Krabben entdecken. Gehe nie allein und nie ohne Gezeitenplan ins Watt: Das Wasser kommt zurück!
-
-Die **Ostsee** hat kaum Ebbe und Flut. Ihr Wasser ist weniger salzig als das der Nordsee.
-
-Am **Strand** sammelt das Meer an der Spülsaum-Linie vieles an: Muschelschalen, Schneckenhäuser, Tang, manchmal einen **Schulp** (die Rückenschale vom Tintenfisch) oder eine **Nixentasche** (die leere Eihülle von einem Hai oder Rochen). Dahinter liegen die **Dünen**. Dort hält der **Strandhafer** den Sand fest. Lauf nicht auf den Dünen herum, sonst gehen die Pflanzen kaputt.
-
-Im Meer leben **Fische** wie der Hering, aber auch **Robben** und kleine **Wale**, die Schweinswale. Plastikmüll ist für sie gefährlich. Fasse tote Quallen nie an: Manche nesseln noch lange.
-
 ## Bilder
 ![Hafen von Cuxhaven an der Nordsee](sachunterricht/gewaesser-tpw/meer-kueste/hafen-cuxhaven.webp)
 ![Schärenküste in Schweden an der Ostsee](sachunterricht/gewaesser-tpw/meer-kueste/schaerenkueste.webp)
@@ -367,24 +358,6 @@ Im Meer leben **Fische** wie der Hering, aber auch **Robben** und kleine **Wale*
 ![Küstenseeschwalbe](sachunterricht/meer/kuestenseeschwalbe.webp)
 ![Basstölpel](sachunterricht/meer/basstoelpel.webp)
 ![Kanadagans](sachunterricht/meer/kanadagans.webp)
-
-## Aufgaben
-- ★ Wie heißen die beiden Meere an der deutschen Küste? => Nordsee und Ostsee
-- ★ Was ist Ebbe, was ist Flut? => Ebbe: Das Wasser geht zurück. Flut: Das Wasser kommt wieder.
-- ★ Nenne drei Tiere, die im oder am Meer leben. => z. B. Hering, Kegelrobbe, Miesmuschel, Silbermöwe
-- ★ Richtig oder falsch: An der Ostsee gibt es genauso starke Ebbe und Flut wie an der Nordsee. => Falsch. An der Ostsee sind die Gezeiten kaum zu bemerken.
-- ★★ Richtig oder falsch: Im Watt lebt kaum etwas, weil es so kahl aussieht. => Falsch. Im weichen Boden leben viele Würmer, Muscheln, Schnecken und Krebse; sie sind auch Nahrung für viele Watvögel.
-- ★★ Warum darf man ein allein liegendes Robbenbaby nicht anfassen? => Die Mutter ist jagen und kommt zum Säugen zurück; das Junge würde im Wasser auskühlen. Abstand halten (100 m).
-- ★★ Warum ist Plastikmüll im Meer gefährlich? => Tiere fressen ihn (Schildkröten halten Tüten für Quallen) oder verfangen sich in Netzen.
-- ★★ Wie schützt Strandhafer die Küste? => Seine Wurzeln halten den Sand der Düne fest.
-- ★★ Ist die Nordseegarnele eine Krabbe? => Nein, sie ist ein Krebstier, aber keine echte Krabbe.
-- ★★ Du findest am Strand eine „Nixentasche“. Was ist das? => Die leere Eihülle (Eikapsel) von einem Hai oder Rochen, z. B. vom Kleingefleckten Katzenhai.
-- ★★ Wann und wie gehst du am besten ins Watt? => Nicht allein, am besten mit Führer; etwa 2 Stunden vor Niedrigwasser starten (Gezeitenkalender), nie bei auflaufendem Wasser, bei guter Sicht und mit passendem Schuhwerk.
-- ★★★ Erkläre, warum es Ebbe und Flut gibt. => Der Mond zieht das Wasser an; es entsteht ein Flutberg (und einer auf der Gegenseite). Die Erde dreht sich darunter weg.
-- ★★★ Beschreibe, wie eine Düne wächst und was die Pflanzen dabei tun. => Wind weht Sand landeinwärts; im Windschatten der ersten Pflanzen bleibt er liegen. Der Strandhafer wächst durch den Sand nach oben und festigt ihn mit den Wurzeln; so wird die Düne höher. Später kommen weitere Pflanzen (Graudüne, Braundüne).
-- ★★★ Warum bleiben Miesmuscheln in der Ostsee kleiner als in der Nordsee? => Meerestiere sind an etwa 3,5 % Salz angepasst. In der Ostsee ist das Wasser weniger salzig, die Bedingungen sind für sie schwieriger.
-- ★★★ Was bedeutet das blaue MSC-Siegel auf Fischpackungen? => Der Fisch stammt aus überprüfter Fischerei, die die Bestände nicht überfischt.
-- ★★★ Warum ist Lärm im Meer für Schweinswale ein Problem? => Sie orientieren sich mit dem Gehör (Echo); laute Geräusche stören sie über weite Strecken.
 
 ## Versuche
 ### Schlick- und Sandwatt

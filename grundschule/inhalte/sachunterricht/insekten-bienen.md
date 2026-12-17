@@ -56,23 +56,8 @@ Blattläuse sind wohl die häufigsten und lästigsten Pflanzenschädlinge überh
 - Alle Bienen machen Honig (nur Honigbienen).
 - Spinnen werden zu den Insekten gezählt.
 
-## Für Kinder
-Insekten haben **6 Beine** und einen Körper aus **3 Teilen**: Kopf, Brust und Hinterleib.
-
-Bienen tragen **Blütenstaub** von Blume zu Blume. So können Äpfel und Kirschen wachsen.
-
 ## Bilder
 ![Biene an der Blüte](sachunterricht/biene.svg)
-
-## Aufgaben
-- ★ Wie viele Beine hat ein Insekt? => 6
-- ★ Nenne vier Insekten. => z. B. Biene, Ameise, Marienkäfer, Schmetterling
-- ★ Ist eine Spinne ein Insekt? => Nein, sie hat 8 Beine.
-- ★★ Wer lebt im Bienenvolk? => Königin, Arbeiterinnen, Drohnen
-- ★★ Warum sind Bienen für uns wichtig? => Bestäubung von Obst und Gemüse, Honig
-- ★★ Ordne die Entwicklung des Schmetterlings. => Ei, Raupe, Puppe, Schmetterling
-- ★★★ Plane eine insektenfreundliche Ecke auf dem Schulhof. => Wildblumen, Totholz, Steine, Wasserstelle, Insektenhotel
-- ★★★ Wie zeigen Bienen anderen den Weg zum Futter? => Schwänzeltanz (Richtung und Entfernung)
 
 ## Versuche
 ### Blüte unter der Lupe

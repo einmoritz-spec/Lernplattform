@@ -68,28 +68,8 @@ Beim Lesen hilft die Gliederung in Dreiergruppen: 407 253 → „vierhundertsieb
 - Überschlagsspezifische Fehler entstehen zum Beispiel durch fehlerhafte Anwendung der Rundungsregeln; überschlagsunabhängige Fehler, wenn sich das Kind verrechnet oder eine Zahl falsch notiert. [[pkemhuew 1]]
 - Bei „Reicht das Geld?“-Aufgaben schließen Kinder nicht selten direkt aus dem Überschlagsergebnis, dass das Geld nicht reiche, obwohl das genaue Ergebnis darunter liegt. Gezielt fragen: „Wann könnte das Geld reichen?“ [[pkepkueu 1]]
 
-## Für Kinder
-Beim Vergleichen schaust du zuerst auf die **Anzahl der Stellen**. Haben beide gleich viele, vergleichst du von **links** nach rechts.
-
-Beim **Runden** schaust du auf die Ziffer **rechts** neben der Stelle: Bei 0, 1, 2, 3, 4 rundest du **ab**, bei 5, 6, 7, 8, 9 rundest du **auf**.
-
 ## Bilder
 ![Stellenwerttafel bis zur Million](mathe/stellenwerttafel.svg)
-
-## Aufgaben
-- ★ Schreibe als Zahl: zweihunderttausendvierzig => 200 040
-- ★ Welche Zahl ist um 1 größer als 99 999? => 100 000
-- ★ Zerlege in Stellenwerte: 805 210 => 800 000 + 5 000 + 200 + 10
-- ★★ Ordne: 70 070, 70 700, 7 707, 77 000, 70 007 => 7 707, 70 007, 70 070, 70 700, 77 000
-- ★★ Bilde aus den Ziffernkarten 2, 5, 7 und 1 die größte und die kleinste Zahl. => 7 521 und 1 257
-- ★★ Welche Zahl liegt genau in der Mitte zwischen 600 000 und 800 000? => 700 000
-- ★★ Nenne Nachbartausender und Nachbarzehntausender von 111 799. => 111 000 und 112 000; 110 000 und 120 000
-- ★★ Runde 365 482 auf ZT, T und H. => 370 000, 365 000, 365 500
-- ★★ Überschlage: In einer Stadt leben 182 736 männliche und 187 410 weibliche Personen. Wie viele Menschen leben ungefähr insgesamt in der Stadt? => ungefähr 370 000 (180 000 + 190 000)
-- ★★★ Liegt 795 000 näher an 600 000 oder an 800 000? Begründe. => an 800 000: nur 5 000 entfernt, zu 600 000 sind es 195 000
-- ★★★ Welche Zahlen ergeben gerundet auf Hunderter 4 500? => 4 450 bis 4 549
-- ★★★ Tim hat 3 Euro und möchte sich ein Eishörnchen mit drei Kugeln kaufen. Jede Kugel kostet 99 Cent. Reicht sein Geld? => Ja: 3 · 1 € = 3 €, und jede Kugel kostet weniger als 1 €.
-- ★★★ Die kleinste sechsstellige Zahl mit lauter verschiedenen Ziffern? => 102 345
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkbkzs 2–4, 7, 9]] [[pkbzlmio 1–2]]

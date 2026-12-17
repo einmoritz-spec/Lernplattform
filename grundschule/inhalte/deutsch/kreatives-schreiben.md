@@ -38,24 +38,8 @@ Texte werden **nicht korrigiert**, sondern gewürdigt: Vorlesen, Ausstellen, Bü
 - Die Wortzahl beim Elfchen stimmt nicht.
 - Beim Akrostichon werden nur einzelne Wörter statt Sätze/Gedanken geschrieben – beides ist erlaubt, aber Gedanken sind reicher.
 
-## Für Kinder
-Ein **Elfchen** hat **11 Wörter** in **5 Zeilen**: 1 – 2 – 3 – 4 – 1. Zähl nach!
-
-Beim **Akrostichon** schreibst du ein Wort senkrecht und findest zu jedem Buchstaben eine Zeile.
-
 ## Bilder
 ![Elfchen zum Herbst](deutsch/elfchen.svg)
-
-## Aufgaben
-- ★ Schreibe ein Elfchen zu deiner Lieblingsfarbe. => individuell, 1-2-3-4-1
-- ★ Schreibe ein Akrostichon zu deinem Namen. => individuell
-- ★ Erfinde ein Fantasietier und gib ihm einen Namen. => individuell
-- ★★ Schreibe ein Rondell zum Thema Schnee. => individuell
-- ★★ Zähle: Hat dein Elfchen genau 11 Wörter? => Selbstkontrolle
-- ★★ Schreibe ein Wortbild: Das Wort „Regen“ fällt wie Tropfen. => individuell
-- ★★★ Schreibe ein Haiku über die Natur (5 – 7 – 5 Silben). => individuell
-- ★★★ Schreibe eine Geschichte, in der jedes Wort mit dem gleichen Buchstaben beginnt. => individuell
-- ★★★ Gestalte ein Gedichtheft mit fünf verschiedenen Formen. => Projekt
 
 ## Unterrichtsideen
 - **Gedichtewerkstatt** mit Stationen für jede Form.

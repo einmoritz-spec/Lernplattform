@@ -36,23 +36,8 @@ Alle können beitragen: **Ehrenamt**, **Spenden**, Rücksicht, Müll vermeiden, 
 - Notrufnummern werden verwechselt.
 - „Die Feuerwehr ist nur für Feuer da.“
 
-## Für Kinder
-Die **Feuerwehr** löscht Feuer und rettet Menschen. Die **Polizei** passt auf, dass alle sicher sind. Im Notfall rufst du **112** oder **110**.
-
-Viele Feuerwehrleute arbeiten **freiwillig** – neben ihrem Beruf!
-
 ## Bilder
 ![Feuerwehrauto](sachunterricht/feuerwehr.svg)
-
-## Aufgaben
-- ★ Welche Nummer hat die Feuerwehr, welche die Polizei? => 112; 110
-- ★ Was macht die Feuerwehr außer Feuer löschen? => Menschen und Tiere retten, bei Unfällen und Unwettern helfen
-- ★ Welche öffentlichen Einrichtungen gibt es in deinem Ort? => individuell
-- ★★ Was ist eine freiwillige Feuerwehr? => Feuerwehr mit Ehrenamtlichen, die im Notfall ausrücken
-- ★★ Welche Hilfsorganisationen kennst du? => z. B. DRK, Johanniter, THW, DLRG
-- ★★ Was kannst du in der Bücherei machen? => Bücher, Spiele, Filme ausleihen, lesen, Veranstaltungen
-- ★★★ Wer hilft bei einem Hochwasser? => Feuerwehr, THW, Polizei, Hilfsorganisationen
-- ★★★ Wer bezahlt Feuerwehr und Bücherei? => die Gemeinschaft über Steuern
 
 ## Unterrichtsideen
 - **Besuch der Feuerwache** oder Polizeistation.

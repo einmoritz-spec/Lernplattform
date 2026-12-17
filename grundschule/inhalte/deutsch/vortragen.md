@@ -60,23 +60,8 @@ Nach dem Vortrag: Was war gut? Was kann man verbessern? Kriterienkarte („Ich s
 - Zu schnell und zu leise sprechen. [[ohne Beleg]]
 - Plakat mit zu viel Text. [[ohne Beleg]]
 
-## Für Kinder
-Schreib auf deinen **Stichwortzettel** nur wichtige Wörter. Schau beim Sprechen deine Zuhörer an.
-
-Üb deinen Vortrag vorher zu Hause – vor dem Spiegel oder vor deiner Familie.
-
 ## Bilder
 ![Präsentieren](deutsch/praesentieren.svg)
-
-## Aufgaben
-- ★ Stelle dein Lieblingstier in drei Sätzen vor. => individuell
-- ★ Lerne ein kurzes Gedicht auswendig und trage es vor. => individuell
-- ★★ Schreibe einen Stichwortzettel zu einem Sachthema. => individuell
-- ★★ Bereite eine Buchvorstellung vor: Titel, Autor, Inhalt (ohne Ende), Lieblingsstelle, Empfehlung. => individuell
-- ★★ Gestalte ein Plakat mit Überschrift, Bildern und wenig Text. => individuell
-- ★★★ Halte ein Kurzreferat (3 Minuten) und beantworte Fragen. => individuell
-- ★★★ Erstelle eine digitale Präsentation mit höchstens 5 Folien. => individuell
-- ★★★ Gib Feedback mit dem Bewertungsbogen: Inhalt, Sprache, Plakat. => individuell
 
 ## Unterrichtsideen
 ### Aus der Handreichung

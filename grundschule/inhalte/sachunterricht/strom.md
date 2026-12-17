@@ -30,23 +30,9 @@ Versuche **nur mit Batterien** (höchstens 4,5 V). Strom aus der **Steckdose ist
 - „Der Strom wird im Lämpchen verbraucht.“ (Er fließt durch; Energie wird umgewandelt.)
 - Ein Kabel reicht – der Kreis wird nicht geschlossen.
 
-## Für Kinder
-Strom fließt im **Kreis**: von der Batterie durch das Kabel zum Lämpchen und wieder zurück. Ist der Kreis offen, bleibt es dunkel.
-
-Strom aus der **Steckdose** ist **gefährlich**! Experimentiere nur mit **Batterien**.
-
 ## Bilder
 ![Stromkreis](sachunterricht/stromkreis.svg)
 ![Stromkreis mit Schalter](sachunterricht/stromkreis-gross.svg)
-
-## Aufgaben
-- ★ Wo nutzt du Strom im Alltag? => Licht, Kühlschrank, Handy, Computer
-- ★ Warum darfst du nicht mit der Steckdose experimentieren? => Lebensgefahr
-- ★★ Baue einen Stromkreis mit Batterie, Kabeln und Lämpchen. => Handlung
-- ★★ Teste: Leitet Büroklammer, Radiergummi, Alufolie, Holzstift, Bleistiftmine? => leitet: Büroklammer, Alufolie, Bleistiftmine; nicht: Radiergummi, Holzstift
-- ★★ Baue einen Schalter aus Büroklammer und zwei Musterbeutelklammern. => Handlung
-- ★★★ Baue zwei Lämpchen in Reihe und parallel. Was ist der Unterschied? => In Reihe leuchten beide schwächer und gehen gemeinsam aus.
-- ★★★ Baue ein „heißer Draht“-Geschicklichkeitsspiel. => Projekt
 
 ## Versuche
 ### Leitertester

@@ -29,24 +29,8 @@ Schreiben im Netz (Chat, E-Mail, Blog) verlangt **Umgangsregeln** (Netiquette), 
 - Großschreibung mit der Feststelltaste.
 - Datei wird nicht oder unauffindbar gespeichert.
 
-## Für Kinder
-Für große Buchstaben drückst du die **Umschalttaste** (⇧) und gleichzeitig den Buchstaben.
-
-**Speichern** nicht vergessen – sonst ist dein Text weg!
-
 ## Bilder
 ![Tastatur](deutsch/tastatur.svg)
-
-## Aufgaben
-- ★ Tippe deinen Namen und dein Lieblingsessen. => individuell
-- ★ Finde auf der Tastatur: ä, ö, ü, ß, Fragezeichen. => Übung
-- ★ Schreibe einen Satz und lösche ein Wort wieder. => Übung
-- ★★ Kopiere einen Satz und füge ihn zweimal ein. => Strg+C, Strg+V oder Menü
-- ★★ Speichere deinen Text im Ordner deiner Klasse unter deinem Namen. => Übung
-- ★★ Gestalte eine Überschrift groß und fett. => Übung
-- ★★★ Schreibe eine Einladung am Computer mit Bild. => individuell
-- ★★★ Prüfe die Vorschläge der Rechtschreibprüfung: Welche stimmen nicht? => individuell
-- ★★★ Schreibe einen Text gemeinsam mit einem Partner in einem geteilten Dokument. => Projekt
 
 ## Unterrichtsideen
 - **Tipp-Training:** Mit kindgerechten Programmen üben.

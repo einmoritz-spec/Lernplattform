@@ -46,36 +46,8 @@ Roter Faden, Zusammenhang, Spannung, **Show, don’t tell** (Gefühle zeigen: �
 - Zeitform wechselt zwischen Präsens und Präteritum.
 - Satzanfänge wiederholen sich („Dann … Dann …“).
 
-## Für Kinder
-Eine gute Geschichte hat einen **Anfang**, eine **spannende Mitte** und ein **Ende**.
-
-Lass deine Figuren **sprechen**: „Hilfe!“, rief Lea. So wird deine Geschichte lebendig.
-
-**Tipps für Bildergeschichten**
-- Sieh dir alle Bilder genau an.
-- Wer ist zu sehen? Gib den Personen und Tieren Namen.
-- Wann spielt die Handlung? Wo spielt die Geschichte?
-- Was passiert genau? Wer macht was? Warum?
-- Erzähle der Reihe nach, was passiert. Beachte den roten Faden.
-- Schreibe in der 1. Vergangenheit (Präteritum) und in ganzen Sätzen.
-- Verwende verschiedene Satzanfänge: Zuerst, Dann, Danach, Nun, Später, Endlich, Schließlich, Zum Schluss, Jetzt, Plötzlich, …
-- Was sagen die Figuren? Wie fühlen sie sich? Achte auf treffende Verben.
-- Schreibe einen passenden Schluss.
-- Finde eine passende Überschrift. Sie soll neugierig machen.
-
 ## Bilder
 ![Geschichte schreiben](deutsch/geschichte.svg)
-
-## Aufgaben
-- ★ Schreibe drei Sätze über einen schönen Tag. => individuell
-- ★ Finde bessere Wörter für „sagen“. => rufen, flüstern, fragen, antworten, schreien, murmeln
-- ★ Schreibe zu einer Bildergeschichte zu jedem Bild einen Satz. => individuell
-- ★★ Setze ins Präteritum: Ich gehe in den Wald. Ich sehe einen Fuchs. => Ich ging in den Wald. Ich sah einen Fuchs.
-- ★★ Schreibe eine Reizwortgeschichte: Schlüssel – Gewitter – Hund. => individuell
-- ★★ Schreibe einen spannenden Höhepunkt mit kurzen Sätzen. => individuell
-- ★★★ Schreibe eine Fantasiegeschichte: „Als ich aufwachte, war ich so klein wie eine Maus.“ => individuell
-- ★★★ Erzähle ein Erlebnis aus der Sicht deines Haustiers. => individuell
-- ★★★ Überarbeite eine Geschichte: Füge wörtliche Rede und Gefühle ein. => individuell
 
 ## Unterrichtsideen
 - **Geschichtenwürfel und Reizwortkarten:** Drei Wörter, die in der Geschichte vorkommen müssen.

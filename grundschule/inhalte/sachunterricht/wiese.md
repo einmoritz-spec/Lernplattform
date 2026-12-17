@@ -42,23 +42,8 @@ Ein Rasen mit Krokussen, Gänseblümchen, Klee und Löwenzahn ernährt Bienen; n
 - Gräser werden nicht als Blütenpflanzen erkannt.
 - Spinnen werden zu den Insekten gezählt (sie haben 8 Beine).
 
-## Für Kinder
-Auf einer Wiese wachsen **Gräser** und **Blumen**. Dort leben **Bienen, Schmetterlinge, Heuschrecken** und unter der Erde **Regenwürmer**.
-
-Setz kleine Tiere nach dem Beobachten wieder vorsichtig zurück!
-
 ## Bilder
 ![Blumenwiese](sachunterricht/wiese.svg)
-
-## Aufgaben
-- ★ Nenne drei Wiesenblumen. => z. B. Löwenzahn, Gänseblümchen, Klee
-- ★ Nenne drei Tiere der Wiese. => z. B. Biene, Heuschrecke, Regenwurm
-- ★ Beobachte ein Tier mit der Becherlupe und male es. => individuell
-- ★★ Ordne die Tiere den Stockwerken zu: Regenwurm, Heuschrecke, Schmetterling => Boden, Krautschicht, Blütenschicht
-- ★★ Wie viele Beine hat ein Insekt, wie viele eine Spinne? => 6; 8
-- ★★ Warum sind Wiesen für Bienen wichtig? => Sie finden dort Nektar und Pollen.
-- ★★★ Lege einen „Quadratmeter Wiese“ ab: Zähle Pflanzenarten und Tiere. => individuell
-- ★★★ Was passiert mit einer Wiese, die nie gemäht wird? => Büsche und später Bäume wachsen.
 
 ## Versuche
 ### Löwenzahn untersuchen

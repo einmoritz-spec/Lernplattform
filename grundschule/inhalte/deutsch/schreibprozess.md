@@ -35,24 +35,9 @@ Schreiben macht Freude, wenn Texte **Leser** haben: Klassenbuch, Ausstellung, Br
 - Überarbeiten bedeutet nur Rechtschreibfehler verbessern.
 - Rückmeldungen sind zu allgemein („Gut“).
 
-## Für Kinder
-Bevor du schreibst, **sammle Ideen**. Dann schreibe deinen **Entwurf**. Danach liest du ihn mit anderen und **verbesserst** ihn.
-
-Echte Schriftsteller überarbeiten ihre Texte auch oft!
-
 ## Bilder
 ![Schreibprozess](deutsch/schreibprozess.svg)
 ![Vier Schritte zum fertigen Text](deutsch/schreibprozess-gross.svg)
-
-## Aufgaben
-- ★ Sammle in einem Cluster Wörter zum Thema „Herbst“. => individuell
-- ★ Ordne deine Ideen: Was kommt zuerst? => individuell
-- ★★ Schreibe einen Entwurf und lies ihn deinem Partner vor. => individuell
-- ★★ Finde in deinem Text drei Sätze, die mit „Dann“ beginnen, und ändere sie. => z. B. Danach, Plötzlich, Später
-- ★★ Gib in der Schreibkonferenz ein Lob und einen Tipp. => individuell
-- ★★★ Überarbeite deinen Text mit der Checkliste. => individuell
-- ★★★ Vergleiche Entwurf und Endfassung. Was hat sich verbessert? => individuell
-- ★★★ Schreibe einen Text für die Schülerzeitung. => individuell
 
 ## Unterrichtsideen
 - **Autorenstuhl:** Ein besonderer Stuhl, auf dem fertige Texte vorgelesen werden.

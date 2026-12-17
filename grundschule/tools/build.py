@@ -745,8 +745,6 @@ def baue_thema(pfad, fach):
         abschnitte.append({"key": key, "titel": ABSCHNITTE[key], "land": land, "html": h})
     if not kopf.get("titel"):
         FEHLER.append(f"{pfad.name}: titel fehlt")
-    if not aufgaben:
-        FEHLER.append(f"{pfad.name}: keine Aufgaben")
     thema = {
         "id": tid, "fach": fach, "titel": kopf.get("titel", tid),
         "bereich": kopf.get("bereich", ""), "klassen": [int(k) for k in liste(kopf.get("klassen", ""))],

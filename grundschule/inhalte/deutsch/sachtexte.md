@@ -30,23 +30,8 @@ Schritte: Vorwissen klären → Überschrift, Bilder und Bildunterschriften betr
 - Bilder und Diagramme werden übersprungen.
 - Fachwörter werden nicht geklärt.
 
-## Für Kinder
-Ein **Sachtext** erklärt, wie etwas wirklich ist. Schau dir zuerst die **Überschrift** und die **Bilder** an.
-
-Im **Register** hinten im Buch findest du schnell, auf welcher Seite etwas steht.
-
 ## Bilder
 ![Sachtext mit Bild](deutsch/sachtext.svg)
-
-## Aufgaben
-- ★ Ist das ein Sachtext oder eine Geschichte? „Igel fressen Käfer und Würmer.“ => Sachtext
-- ★ Finde im Kindersachbuch das Inhaltsverzeichnis. => Übung
-- ★★ Lies einen Sachtext über den Igel und fülle einen Steckbrief aus. => Name, Aussehen, Nahrung, Lebensraum, Besonderheit
-- ★★ Suche im Register das Stichwort „Winterschlaf“. => Übung
-- ★★ Was zeigt das Schaubild? Formuliere zwei Sätze. => individuell
-- ★★★ Vergleiche zwei Sachtexte zum gleichen Tier. Was steht nur in einem? => individuell
-- ★★★ Schreibe einen eigenen Lexikonartikel über ein Tier. => individuell
-- ★★★ Prüfe: Woher stammt die Information auf einer Internetseite? => Impressum, Autor, Datum
 
 ## Unterrichtsideen
 - **Anleitungen und Rezepte lesen (Kl. 3, silbiert):** Rezept „Gesunder Karotten-Apfel-Salat“ [[mat rsl:1]], Faltanleitung „Eine Katze falten“ mit Textabschnitten zu den Bildern [[mat rsl:2]], Zaubertrick „Die verzauberten Münzen“ [[mat rsl:4]]; dazu Fragen wie „Welche Art von Text ist das? – eine Anleitung, eine Anzeige, ein Rezept“. [[rsl 18–21, 28–29]]

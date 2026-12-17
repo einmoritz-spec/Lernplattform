@@ -63,25 +63,8 @@ Gruppendruck („Alle haben das“). Kinder lernen, **Nein zu sagen**; **Wert** 
 - Werbung wird als neutrale Information verstanden.
 - „Teuer ist immer besser.“
 
-## Für Kinder
-Ein **Wunsch** ist etwas, das du gerne haben möchtest, aber nicht unbedingt brauchst, z. B. neues Spielzeug. Ein **Bedürfnis** ist etwas, das du wirklich zum Leben brauchst, z. B. Essen, Wasser, Schlaf, Kleidung, ein Zuhause.
-
-**Bevor du Geld ausgibst:** Brauche ich das wirklich? Kann ich mir das leisten? Kann ich das später noch kaufen?
-
-**Werbung** will, dass du etwas kaufst. Frag dich: **Brauche** ich das wirklich?
-
 ## Bilder
 ![Einkaufswagen](sachunterricht/einkauf.svg)
-
-## Aufgaben
-- ★ Bedürfnis oder Wunsch? Wasser, Spielkonsole, Jacke, Süßigkeiten => Bedürfnis, Wunsch, Bedürfnis, Wunsch
-- ★ Woran erkennst du Werbung? => Produkt im Mittelpunkt, „Anzeige“, schöne Bilder, Preis
-- ★ Wofür würdest du dein Taschengeld sparen? => individuell
-- ★★ Welche Tricks nutzt eine Werbung für Süßigkeiten? => bunte Bilder, Figuren, Musik, Spaß, Gewinnspiel
-- ★★ Was bedeutet das Fairtrade-Siegel? => Die Erzeuger bekommen faire Preise und bessere Arbeitsbedingungen.
-- ★★ Verfolge den Weg einer Banane bis in deinen Einkaufskorb. => Plantage, Ernte, Schiff, Reifelager, Laden
-- ★★★ Erfinde eine Werbung für ein Pausenbrot und erkläre deine Tricks. => individuell
-- ★★★ Was kannst du tun, um weniger zu verbrauchen? => leihen, tauschen, reparieren, gebraucht kaufen
 
 ## Rezepte
 :::rezept Fruchtiger Milchreis [[mat mle:4]]

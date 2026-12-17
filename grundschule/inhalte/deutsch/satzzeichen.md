@@ -61,24 +61,8 @@ Lies deinen Text nach dem Schreiben noch einmal genau durch. Fehlt ein Buchstabe
 
 Die Liste ist eigene Erfahrung. [[ohne Beleg]]
 
-## Für Kinder
-Am Ende eines Satzes steht ein Zeichen: **.** bei Aussagesätzen, **?** bei Fragesätzen, **!** bei Ausrufesätzen; bei Aufforderungssätzen **.** oder, wenn man es sehr bestimmt sagen will, **!**.
-
-Wenn jemand spricht, setzt du die Worte in **Redezeichen**: Mia ruft: **„**Hallo!**“**
-
 ## Bilder
 ![Satzzeichen](deutsch/satzzeichen.svg)
-
-## Aufgaben
-- ★ Setze das richtige Zeichen: Wie heißt du☐ Ich heiße Max☐ Komm schnell☐ => ? . ! (Aufforderung: auch . möglich)
-- ★ Setze die Punkte: Heute regnet es wir bleiben drinnen wir spielen Memory => Heute regnet es. Wir bleiben drinnen. Wir spielen Memory.
-- ★ Setze Kommas: Im Korb sind Äpfel Birnen Pflaumen und Nüsse. => Äpfel, Birnen, Pflaumen und Nüsse
-- ★★ Setze Redezeichen: Paul sagt: Ich habe Hunger. => Paul sagt: „Ich habe Hunger.“
-- ★★ Stelle den Begleitsatz nach hinten: Mama fragt: „Hast du Hausaufgaben?“ => „Hast du Hausaufgaben?“, fragt Mama.
-- ★★ Finde passende Verben für den Begleitsatz. => fragen, rufen, flüstern, antworten, murmeln, schreien
-- ★★★ Setze alle Zeichen: Komm her ruft Oma ich habe Kuchen gebacken => „Komm her“, ruft Oma, „ich habe Kuchen gebacken.“
-- ★★★ Schreibe ein Gespräch zwischen zwei Tieren mit 4 Redebeiträgen. => individuell
-- ★★★ Komma vor dass: Ich weiß dass du recht hast. => Ich weiß, dass du recht hast.
 
 ## Unterrichtsideen
 ### Aus der Handreichung [[hgr 11]]

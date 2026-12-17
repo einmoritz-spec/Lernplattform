@@ -40,24 +40,8 @@ Fabeln szenisch spielen, Lehren formulieren, **Tiereigenschaften** sammeln, Sage
 - Die Lehre wird nacherzählt statt verallgemeinert.
 - Fabel, Märchen und Sage werden verwechselt.
 
-## Für Kinder
-In einer **Fabel** sprechen Tiere wie Menschen. Der **Fuchs** ist schlau, der **Rabe** eitel. Am Ende lernst du etwas: die **Lehre**.
-
-Eine **Sage** erzählt von einem echten Ort – vielleicht sogar in deiner Nähe!
-
 ## Bilder
 ![Fuchs und Rabe](deutsch/fabel.svg)
-
-## Aufgaben
-- ★ Welche Eigenschaft hat der Fuchs in Fabeln? => schlau, listig
-- ★ Lies „Der Fuchs und der Rabe“. Wer ist klug, wer eitel? => Fuchs klug, Rabe eitel
-- ★ Fabel, Märchen oder Sage? Ein Fuchs gibt einem Storch Suppe auf einem flachen Teller. => Fabel
-- ★★ Finde die Lehre von „Der Fuchs und der Rabe“. => z. B. Trau keinem Schmeichler.
-- ★★ Ordne Tieren Eigenschaften zu: Löwe, Ameise, Esel, Lamm => mächtig, fleißig, dumm, unschuldig
-- ★★ Erkundige dich nach einer Sage aus deiner Region. => individuell
-- ★★★ Schreibe eine eigene Fabel zur Lehre „Hochmut kommt vor dem Fall“. => individuell
-- ★★★ Spielt eine Fabel als kleines Theaterstück. => individuell
-- ★★★ Was ist in der Sage vom Kyffhäuser wahr, was erfunden? => wahr: Kaiser Barbarossa lebte; erfunden: Er schläft im Berg.
 
 ## Unterrichtsideen
 - **Fabel-Tierkartei mit Eigenschaften:** Welches Tier steht für welche Eigenschaft?

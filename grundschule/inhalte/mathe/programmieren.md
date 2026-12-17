@@ -64,25 +64,8 @@ Der Fachlehrplan Mathematik Sachsen-Anhalt (Stand 01.08.2026) verlangt, „erste
 - Schleifen werden nicht genutzt, Programme werden sehr lang. [[ohne Beleg]]
 - Das Programmieren von Mustern mit Blöcken setzt voraus, dass verstanden wurde, dass ein mathematisches Muster aus einer immer wiederkehrenden Sequenz besteht; die häufigen Darstellungswechsel (ikonisch – symbolisch – sprachlich) sind vor allem zu Beginn eine nicht zu vernachlässigende Herausforderung. [[pkedform 8]]
 
-## Für Kinder
-Ein Roboter macht **genau**, was du sagst – nicht, was du meinst! Darum müssen deine Befehle ganz klar sein.
-
-Wiederholt sich etwas, kannst du sagen: **„4-mal: vor, rechts drehen.“** Das ist eine **Schleife**.
-
 ## Bilder
 ![Pfeilbefehle im Raster](mathe/programmieren.svg)
-
-## Aufgaben
-- ★ Schreibe mit Pfeilen einen Weg von der Tür zu deinem Platz. => individuell
-- ★ Was macht der Roboter bei: vor, vor, rechts, vor? => zwei Felder vor, rechts drehen, ein Feld vor
-- ★ Schreibe ein Rezept für ein Marmeladenbrot als Algorithmus. => z. B. Brot nehmen, Messer nehmen, Butter streichen …
-- ★★ Ein Roboter soll ein Quadrat fahren. Schreibe das Programm mit einer Schleife. => 4-mal: vor, rechts drehen
-- ★★ Ein Roboter soll ein Rechteck fahren (2 Felder lang, 1 Feld breit). Schreibe das Programm. => 2-mal: (vor, vor, rechts, vor, rechts)
-- ★★ Finde den Fehler: Der Roboter soll 3 Felder nach rechts, das Programm lautet: vor, vor, vor. => Erst rechts drehen fehlt
-- ★★ Zeichne ein Muster auf Karopapier und übertrage es in einen Programmcode. => individuell
-- ★★ Welcher Teil des Musters wiederholt sich: Quadrat, Kreis, Dreieck, Quadrat, Kreis, Dreieck, Quadrat, …? Schreibe das Programm mit einer Schleife. => Sequenz Quadrat, Kreis, Dreieck; z. B. mache 3-mal { zeichne Quadrat, zeichne Kreis, zeichne Dreieck }
-- ★★★ Was macht: Wiederhole 3-mal (vor, vor, links)? => Er fährt drei Seiten eines Quadrats mit Kantenlänge 2.
-- ★★★ Schreibe eine Faltanleitung für einen Papierflieger so genau, dass ein anderes Kind ihn ohne Hilfe falten kann. => individuell
 
 ## Unterrichtsideen
 ### Aus PIKAS

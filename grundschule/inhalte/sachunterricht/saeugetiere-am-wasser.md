@@ -103,13 +103,6 @@ Das Buch nennt bei den Tieren: Schwimmhäute an den Hinterfüßen (Biber, Bisam,
 - „Fledermäuse sind blind.“ – Die Wasserfledermaus findet ihre Beute mit Ultraschallrufen.
 - „Robben und Wale sind dasselbe.“ – Seehund und Kegelrobbe sind Robben (Raubtiere mit Flossen-Gliedmaßen), der Schweinswal ist ein Wal mit Rückenflosse und waagrechter Schwanzflosse.
 
-## Für Kinder
-Viele **Säugetiere** leben am Wasser. Der **Biber** baut Dämme und eine Burg mit einem Eingang unter Wasser. Er nagt Bäume um und frisst Pflanzen. Sein Schwanz ist breit und flach wie eine Kelle.
-
-Beim Schwimmen kannst du ihn erkennen: Beim **Biber** schaut nur der Kopf heraus. Bei der **Nutria** siehst du Kopf, Rücken und Schwanz. Beim **Bisam** siehst du den ganzen Rücken.
-
-Der **Fischotter** taucht bis zu 8 Minuten und fängt Fische. Die **Wasserfledermaus** jagt nachts Insekten über dem Wasser. An der Nordsee leben **Seehunde** und **Kegelrobben**. Der **Schweinswal** ist ein kleiner Wal.
-
 ## Bilder
 ![Biber an Land](sachunterricht/tpw/saeugetiere/biber-b.webp)
 ![Gefällter Baum: Spuren des Bibers](sachunterricht/tpw/saeugetiere/biber-a.webp)
@@ -122,22 +115,6 @@ Der **Fischotter** taucht bis zu 8 Minuten und fängt Fische. Die **Wasserfleder
 ![Seehund](sachunterricht/tpw/saeugetiere/seehund.webp)
 ![Kegelrobbe](sachunterricht/tpw/saeugetiere/kegelrobbe.webp)
 ![Schweinswal](sachunterricht/tpw/saeugetiere/schweinswal.webp)
-
-## Aufgaben
-- ★ Wie heißt der breite, flache Schwanz des Bibers? => Kelle
-- ★ Richtig oder falsch: Der Biber frisst Fische. => Falsch. Er ist ein Pflanzenfresser.
-- ★ Wo liegt der Eingang der Biberburg? => Unter Wasser.
-- ★ Richtig oder falsch: Der Bisam ist eine Ratte. => Falsch. Er ist eine Wühlmaus.
-- ★ Welche Tiere sind Säugetiere: Fischotter, Schweinswal, Hecht, Seehund? => Fischotter, Schweinswal, Seehund (der Hecht ist ein Fisch)
-- ★★ Wozu baut der Biber Dämme? => Er staut das Wasser, so erreicht er seine Futterplätze schwimmend und der Eingang seiner Burg liegt immer unter Wasser.
-- ★★ Du siehst beim Schwimmen nur einen Kopf im Wasser. Welches Tier ist das, Biber oder Nutria? => Biber (bei der Nutria sind auch Rücken und Schwanz zu sehen).
-- ★★ Welche zwei Tiere kommen aus anderen Erdteilen? Woher? => Bisam (Nordamerika) und Nutria (Südamerika).
-- ★★ Wodurch erkennst du am Ufer die Wasserspitzmaus? => z. B. angefressene Schneckenschalen und Fischgräten; sie ist klein (7–10 cm) mit rüsselartiger Schnauze.
-- ★★ Wie findet die Wasserfledermaus nachts ihre Beute? => Mit Ortungsrufen im Ultraschall.
-- ★★ Wie unterscheidest du Seehund und Kegelrobbe? => Seehund: kleiner (bis 190 cm), V-förmige Nasenlöcher; Kegelrobbe: größer (bis 260 cm, bis 300 kg), kegelförmiger Kopf, parallele Nasenlöcher.
-- ★★★ Warum muss ein Schweinswal immer wieder auftauchen? => Er ist ein Wal, atmet Luft durch das Blasloch (bis zu 8 Minuten unter Wasser).
-- ★★★ Vergleiche Biber und Nutria: Nenne drei Unterschiede. => z. B. Schwanz (Kelle/rund), beim Schwimmen sichtbar (nur Kopf/Kopf, Rücken, Schwanz), Eingang der Wohnung (unter/über Wasser), Aktivität (Dämmerung/Tag).
-- ★★★ Warum ist der Fischotter auf sauberes Wasser mit vielen Fischen angewiesen? => Er frisst vor allem Fische; er lebt in fischreichen, sauberen, strukturreichen Gewässern.
 
 ## Versuche
 ### Tiere an der Wasseroberfläche erkennen

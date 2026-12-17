@@ -52,20 +52,8 @@ Mit **trocknenden Ölen** (z. B. Leinöl) getränkte Lappen können sich durch d
 - Quer zur Faser streichen. [[ohne Beleg]]
 - Öllappen zusammengeknüllt in den Papierkorb werfen. [[ohne Beleg]]
 
-## Für Kinder
-Holz bekommt zum Schluss einen **Schutz**: Öl, Wachs, Lasur oder Lack. Vorher wird es fein geschliffen und der Staub entfernt. Du streichst **dünn** und **in Richtung der Maserung**. Danach muss alles gut trocknen.
-
 ## Bilder
 ![Öl, Wachs, Lasur und Lack auf Holz](werken/oberflaechen.svg)
-
-## Aufgaben
-- ★ Warum streicht man Holz? => damit es geschützt ist und länger hält
-- ★ Was machst du, bevor du Holz streichst? => fein schleifen und den Staub entfernen
-- ★★ Womit entgratest du eine Kunststoffkante? => mit Feile, Ziehklinge (nur unter Aufsicht) oder Schleifpapier
-- ★★ Bei welchem Verfahren bleibt die Maserung sichtbar und das Holz bekommt Farbe? => beim Lasieren (oder Beizen)
-- ★★ Warum streicht man lieber zwei dünne Schichten als eine dicke? => Dünne Schichten trocknen gleichmäßig, es gibt keine Tropfen.
-- ★★★ Warum dürfen Öllappen nicht zusammengeknüllt liegen? => Sie können sich erhitzen und von selbst entzünden.
-- ★★★ Welche Oberfläche würdest du für ein Vogelhaus im Freien wählen? Begründe. => z. B. eine Lasur auf Wasserbasis für die Außenseite, weil sie vor Regen schützt und die Maserung sichtbar lässt; innen bleibt das Holz unbehandelt.
 
 ## Versuche
 ### Wassertropfen-Test

@@ -52,24 +52,8 @@ Schriftliche Rechenverfahren sind Konventionen, die von den Schülern in der Reg
 - Die Multiplikation mit Null wird nicht stellenwertgerecht interpretiert; das Teilergebnis wird um eine Stelle zu viel oder zu wenig verschoben. [[pkbmsk8a 156]]
 - Die Multiplikation mit der Null wird der Multiplikation mit der Eins gleichgesetzt. [[pkbmsk8a 156]]
 
-## Für Kinder
-Bei **14 · 13** rechnest du erst mit der **1** (das ist ein Zehner), dann mit der **3**. Jede Ziffer der zweiten Zahl wird mit jeder Ziffer der ersten Zahl malgenommen.
-
-Zum Schluss addierst du die Zeilen: 140 + 42 = 182.
-
 ## Bilder
 ![243 · 21 schriftlich](mathe/schriftlich-mal.svg)
-
-## Aufgaben
-- ★ 312 · 3 => 936
-- ★ 14 · 13 => 182
-- ★★ 368 · 7 => 2 576
-- ★★ 243 · 21 => 5 103
-- ★★ 456 · 38 => 17 328
-- ★★ 305 · 24 => 7 320
-- ★★ Rechne 14 · 13 auch im Malkreuz. Wo findest du 42 und 140? => 3 · 10 + 3 · 4 = 42; 10 · 10 + 10 · 4 = 140
-- ★★★ Finde den Fehler: 523 · 14 = 2 615. => Das Teilprodukt mit der Zehnerziffer wurde nicht versetzt; richtig: 7 322
-- ★★★ Ein Kino hat 28 Reihen mit je 36 Plätzen. Wie viele Plätze? => 1 008
 
 ## Unterrichtsideen
 ### Aus PIKAS

@@ -63,25 +63,8 @@ Regelmäßig kurze Übungen, **Wörterkarteien**, **Lernwörter** mit Strategie,
 - *Beume* statt *Bäume*.
 - Merkwörter werden lautgetreu geschrieben (*Fater*).
 
-## Für Kinder
-Hörst du am Ende **d oder t**? **Verlängere** das Wort: *Hund* → *Hunde*. Jetzt hörst du es: **d**!
-
-Hörst du **e** oder **ä**? Such ein verwandtes Wort mit **a**: *Bäume* kommt von *Baum*.
-
 ## Bilder
 ![Vier Strategien](deutsch/strategien.svg)
-
-## Aufgaben
-- ★ Schwinge in Silben: Tomate, Elefant, Schokolade. => To-ma-te, E-le-fant, Scho-ko-la-de
-- ★ d oder t? Hun☐, Bro☐, Pfer☐ => Hund, Brot, Pferd
-- ★ g oder k? Ber☐, Zwer☐, Wol☐e => Berg, Zwerg, Wolke
-- ★★ b oder p? er gi☐t, Lau☐, Kor☐ => gibt (geben), Laub (Laubes), Korb (Körbe)
-- ★★ e oder ä? H☐nde, B☐tt, F☐lder, W☐lder => Hände, Bett, Felder, Wälder
-- ★★ eu oder äu? H☐ser, F☐er, L☐fer, h☐te => Häuser, Feuer, Läufer, heute
-- ★★ Welche Strategie hilft? Kind, Mäuse, Vogel => Verlängern, Ableiten, Merken
-- ★★★ Begründe die Schreibung: Er fährt mit dem Rad. => fährt von fahren (Ableiten), Rad von Räder (Verlängern)
-- ★★★ Finde 5 Merkwörter mit V. => Vater, Vogel, viel, vier, voll, vor, von
-- ★★★ Diktiere deinem Partner 10 Wörter und lass ihn die Strategie nennen. => Partnerübung
 
 ## Unterrichtsideen
 - **Strategie-Detektive:** Wörter nach Strategien sortieren. Fehlerwörter suchen, Strategie benennen, korrigieren.

@@ -58,19 +58,8 @@ Eine **Filznadel** hat kleine **Widerhaken**. Sticht man sie immer wieder in Wol
 - Gleich am Anfang zu kräftig reiben – die Fasern verschieben sich. [[ohne Beleg]]
 - Mit der Filznadel schräg stechen oder hebeln – die Nadel bricht. [[ohne Beleg]]
 
-## Für Kinder
-Wollhaare haben ganz kleine **Schuppen**. Mit warmem Wasser, Seife und viel Reiben haken sie sich ineinander – die lose Wolle wird zu festem **Filz**. Kein Kleber, keine Nadel, nur deine Hände!
-
 ## Bilder
 ![Wollhaar mit Schuppen, Nassfilzen und Filzkugel](werken/filzen.svg)
-
-## Aufgaben
-- ★ Was brauchst du zum Nassfilzen? => Wolle, warmes Wasser, Seife und Reibung
-- ★ Woran merkst du, dass dein Filz fertig ist? => Man kann keine Fasern mehr abzupfen.
-- ★★ Warum legt man die Wolllagen kreuzweise? => damit der Filz in alle Richtungen fest wird
-- ★★ Warum verfilzt Wolle, aber Baumwolle nicht? => Nur Wollhaare haben Schuppen, die sich verhaken.
-- ★★★ Was passiert mit einem Wollpullover in der Kochwäsche? Erkläre. => Er verfilzt und schrumpft, weil sich die Haare durch Wärme, Wasser und Bewegung ineinanderschieben.
-- ★★★ Nenne zwei Sicherheitsregeln für das Nadelfilzen. => z. B. nur gerade stechen, Finger weg von der Stichstelle, Unterlage benutzen, Nadeln zählen und wegräumen
 
 ## Versuche
 ### Schuppen sichtbar machen

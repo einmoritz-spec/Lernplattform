@@ -46,23 +46,8 @@ Mehr: [Landwirtschaft und Bauernhof](#/thema/sachunterricht/landwirtschaft).
 - „Nur bezahlte Arbeit ist richtige Arbeit.“
 - Berufe werden Geschlechtern zugeordnet.
 
-## Für Kinder
-Es gibt ganz viele **Berufe**: Bäckerin, Tischler, Ärztin, Busfahrer, Programmiererin …
-
-Damit ein **Brot** auf deinem Tisch liegt, arbeiten viele Menschen zusammen.
-
 ## Bilder
 ![Bauhelm und Werkzeuge](sachunterricht/berufe.svg)
-
-## Aufgaben
-- ★ Nenne fünf Berufe. => z. B. Lehrerin, Bäcker, Polizistin, Arzt, Gärtnerin
-- ★ Welches Werkzeug gehört zu welchem Beruf? Schere, Stethoskop, Kelle => Friseur, Ärztin, Maurer
-- ★ Was ist dein Traumberuf? Warum? => individuell
-- ★★ Welche Berufe sind nötig, bis ein Brot im Laden liegt? => Landwirt, Müller, Bäcker, Fahrer, Verkäufer
-- ★★ Was ist ein Ehrenamt? Nenne ein Beispiel. => freiwillige, unbezahlte Arbeit, z. B. Trainer im Sportverein
-- ★★ Interviewe einen Erwachsenen zu seinem Beruf. => individuell
-- ★★★ Gibt es Jungen- und Mädchenberufe? Begründe deine Meinung. => Diskussion
-- ★★★ Plane eine Betriebserkundung: Welche Fragen stellt ihr? => individuell
 
 ## Unterrichtsideen
 - **Berufe-Raten** mit Pantomime.

@@ -163,21 +163,8 @@ Die Handreichung aus Oberösterreich ist für das österreichische Pflichtfach *
 - Sehr dicke oder ungleich dicke Wände – das Stück trocknet ungleichmäßig und reißt leichter. [[ohne Beleg]]
 - Mit zu nassen Händen arbeiten – der Ton wird schmierig und sackt zusammen. [[ohne Beleg]]
 
-## Für Kinder
-Ton kommt aus der Erde. Er besteht aus winzig kleinen Plättchen. Mit Wasser werden sie glitschig und rutschen aneinander vorbei – darum kannst du Ton kneten und formen. Beim Trocknen verdunstet das Wasser: Der Ton wird hart, aber leicht zerbrechlich, und ein bisschen kleiner. Erst im **Brennofen** bei sehr großer Hitze wird er richtig fest – dann ist er **Keramik**, wie ein Blumentopf oder eine Tasse. Nach der Arbeit wischst du den Tisch feucht ab und wäschst dir die Hände.
-
 ## Bilder
 ![Tonkugel, Daumenschale und Aufbau aus Würsten](werken/ton.svg)
-
-## Aufgaben
-- ★ Wie heißt die Schale, die du mit dem Daumen aus einem Tonklumpen formst? => Daumenschale
-- ★ Warum kommt der Ton nach der Stunde in eine luftdichte Kiste oder in feuchte Tücher? => Damit er feucht bleibt und nicht austrocknet.
-- ★ Wann rollt eine Tonkugel gut? => wenn sie schön kugelrund ist
-- ★★ Dein Tonstück ist getrocknet. Was hat sich verändert? => Es ist leichter, spröder (zerbrechlicher) und etwas kleiner geworden, weil das Wasser verdunstet ist.
-- ★★ Wie befestigst du einen Henkel an einer Tasse? => Die Stelle an der Tasse und das Henkelende mit einer Gabel anritzen, die Henkel-Wurst ansetzen und gut verstreichen.
-- ★★ Warum stellt man Tonarbeiten zum Trocknen nicht in den Durchzug? => Sie trocknen dann ungleichmäßig und bekommen Risse.
-- ★★★ Warum darf ein noch feuchtes Tonstück nicht in den Brennofen? => Es können Teile abplatzen und andere Stücke oder den Ofen beschädigen.
-- ★★★ Ein Topf ist einmal gebrannt, hat aber keine Glasur. Hält er Wasser? Erkläre. => Nein, er saugt Wasser auf und ist noch nicht wasserdicht; erst die Glasur schließt die Poren.
 
 ## Unterrichtsideen
 ### Aus der Handreichung [[oot 32]]

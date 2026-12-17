@@ -57,25 +57,8 @@ Die gefundenen Kombinationsmöglichkeiten für die Summe zweier Würfelzahlen we
 ### Weitere
 - Unsystematisches Probieren, einige Fälle fehlen. [[ohne Beleg]]
 
-## Für Kinder
-Du hast **3 T-Shirts** und **2 Hosen**. Zu jedem T-Shirt passen beide Hosen. Das sind **6** verschiedene Outfits!
-
-Ordne deine Lösungen – dann vergisst du keine. Hast du einen **Trick**?
-
 ## Bilder
 ![3 T-Shirts und 2 Hosen](mathe/kombinatorik.svg)
-
-## Aufgaben
-- ★ Wie viele zweistellige Zahlen kannst du aus den Karten 1 und 2 legen? => 2: 12 und 21
-- ★ 2 Hosen, 2 Pullis. Wie viele Kombinationen? => 4
-- ★ Pikos Freunde haben grünes, blaues und rotes Geschenkband und grüne, blaue und gelbe Schachteln. Jedes Geschenk soll anders aussehen. Wie viele Möglichkeiten gibt es? => 9
-- ★★ Piko backt eine Torte mit drei verschiedenen Etagen: Schokolade, Erdbeer und Zitrone. Wie viele Möglichkeiten gibt es? => 6
-- ★★ Piko möchte mit seinen zwei liebsten Freunden ein Foto machen. Jeder soll mal an jeder Stelle zu sehen sein. Wie viele Fotos gibt es? => 6
-- ★★ Peter hat drei Jeans und fünf T-Shirts. Auf wie viele Arten kann er sie kombinieren? => 15
-- ★★ 4 Kinder begrüßen sich mit Handschlag. Wie viele Handschläge? => 6
-- ★★★ Finde möglichst schlau alle Möglichkeiten für die Summe zweier Würfelzahlen! Warum sind das alle? => 36 (Tabelle 6 · 6); 11 verschiedene Summen von 2 bis 12
-- ★★★ Pikos Torte soll zusätzlich eine Kerze oder einen Piko aus Schokolade bekommen. Wie viele Möglichkeiten gibt es jetzt? => 12
-- ★★★ Zahlenschloss mit 3 Ringen (Ziffern 0–9). Wie viele Kombinationen? => 1 000
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkdpikogesch 1–4]] [[pkdpikotorte 1–5]] [[pkdpikofoto 1–4]] [[pkdgsup2 1–2]]

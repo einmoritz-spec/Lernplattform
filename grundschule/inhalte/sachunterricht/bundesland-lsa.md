@@ -34,23 +34,8 @@ Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser 
 
 > Der Lehrplan Sachsen-Anhalt nennt ausdrücklich Landkreise, Kreisstädte, Magdeburg, Harz, Nationalpark Harz und Biosphärenreservat Mittelelbe.
 
-## Für Kinder
-**Sachsen-Anhalt** hat als Landeshauptstadt **Magdeburg** an der **Elbe**. Der höchste Berg ist der **Brocken** im **Harz**.
-
-Bei **Nebra** wurde eine uralte **Himmelsscheibe** gefunden – sie zeigt Sonne, Mond und Sterne.
-
 ## Bilder
 ![Sachsen-Anhalt mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-lsa.svg)
-
-## Aufgaben
-- ★ Wie heißt die Landeshauptstadt von Sachsen-Anhalt? => Magdeburg
-- ★ In welchem Landkreis wohnst du? Wie heißt die Kreisstadt? => individuell
-- ★ Nenne zwei Flüsse in Sachsen-Anhalt. => z. B. Elbe, Saale
-- ★★ Wie heißt der höchste Berg? Wie hoch ist er? => Brocken, 1 141 m
-- ★★ Welche Bundesländer grenzen an Sachsen-Anhalt? => Niedersachsen, Brandenburg, Sachsen, Thüringen
-- ★★ Warum wachsen in der Börde so viel Weizen und Zuckerrüben? => sehr fruchtbarer Lössboden
-- ★★★ Was ist auf der Himmelsscheibe von Nebra zu sehen? => Sonne oder Vollmond, Mondsichel, Sterne (Plejaden), Horizontbögen
-- ★★★ Plane eine Route von deinem Wohnort zum Brocken mit Bus und Bahn. => individuell
 
 ## Unterrichtsideen
 - **Sachsen-Anhalt-Puzzle** der Landkreise.

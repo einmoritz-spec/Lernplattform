@@ -32,22 +32,8 @@ Kinder können selbst **produzieren**: Foto, Film, Hörspiel, Zeitung. So verste
 - Alles im Fernsehen oder Internet wird für wahr gehalten.
 - Medien werden nur als Gefahr oder nur als Spaß gesehen.
 
-## Für Kinder
-Mit **Medien** bekommst du Informationen und Unterhaltung: Bücher, Fernsehen, Radio, Tablet.
-
-Schreib eine Woche lang auf, wie lange du welche Medien nutzt. Was fällt dir auf?
-
 ## Bilder
 ![Tablet](sachunterricht/tablet.svg)
-
-## Aufgaben
-- ★ Welche Medien gibt es bei dir zu Hause? => individuell
-- ★ Was ist dein Lieblingsmedium? Warum? => individuell
-- ★★ Führe eine Woche lang ein Medientagebuch. => individuell
-- ★★ Information, Unterhaltung oder Werbung? Kindernachrichten, Zeichentrick, Spielzeugspot => Information, Unterhaltung, Werbung
-- ★★ Was bedeutet „USK 6“ auf einem Spiel? => freigegeben ab 6 Jahren
-- ★★★ Wie haben Menschen vor 100 Jahren Nachrichten erfahren? => Zeitung, Radio (ab 1923), Flugblätter, Erzählungen
-- ★★★ Was machst du statt Bildschirm in deiner Freizeit gern? => individuell
 
 ## Unterrichtsideen
 - **Medientagebuch mit Auswertung als Diagramm (Mathematik).**

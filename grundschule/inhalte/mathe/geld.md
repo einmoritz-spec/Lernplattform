@@ -75,27 +75,8 @@ Die Lösung verlangt neben Kenntnissen und Fertigkeiten beim Umgang mit Größen
 - 3,5 € wird als 3 € 5 ct gelesen. [[ohne Beleg]]
 - Beim Wechselgeld wird subtrahiert statt ergänzt und dabei verrechnet. [[ohne Beleg]]
 
-## Für Kinder
-**100 Cent** sind **1 Euro**. Die 2-€-Münze ist die wertvollste Münze.
-
-Auf dem Preisschild steht **2,50 €**. Das sind 2 Euro und 50 Cent.
-
 ## Bilder
 ![Münzen und Scheine](mathe/geld.svg)
-
-## Aufgaben
-- ★ Lege 8 ct mit möglichst wenigen Münzen. => 5 ct + 2 ct + 1 ct
-- ★ Wie viel Geld ist das: 2 € + 1 € + 50 ct + 20 ct? => 3,70 €
-- ★ Ordne nach dem Wert: 5 ct, 2 €, 50 ct, 10 €, 1 ct => 1 ct, 5 ct, 50 ct, 2 €, 10 €
-- ★ Immer 5 Euro. Lege und schreibe. Finde verschiedene Möglichkeiten. => 5; 2+2+1; 2+1+1+1; 1+1+1+1+1 (mit Schein und 1-€-/2-€-Münzen)
-- ★★ Ein Eis kostet 1,80 €. Du bezahlst mit 2 €. Wechselgeld? => 20 ct
-- ★★ Schreibe in Cent: 4,25 €, 0,90 €, 7,05 € => 425 ct, 90 ct, 705 ct
-- ★★ Lege 1 € auf drei verschiedene Arten. => z. B. 50+50; 50+20+20+10; 10 × 10 ct
-- ★★ Ein Heft 0,85 €, ein Stift 1,45 €. Zusammen? => 2,30 €
-- ★★★ Warum bist du dir sicher, dass du alle Möglichkeiten für 5 € gefunden hast? => z. B. von groß nach klein sortiert: 5; 2+2+1; 2+1+1+1; 1+1+1+1+1
-- ★★★ Du hast genau 1 € in 6 Münzen. Welche Münzen? => z. B. 50 + 20 + 10 + 10 + 5 + 5
-- ★★★ Tim bezahlt 3,65 € mit einem 5-€-Schein und bekommt 4 Münzen zurück. Welche? => 1,35 € = 1 € + 20 ct + 10 ct + 5 ct
-- ★★★ Wie viele verschiedene Beträge kannst du mit einer 1-ct-, einer 2-ct- und einer 5-ct-Münze legen? => 7 (1, 2, 3, 5, 6, 7, 8 ct)
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkdgeldinfo 1–3]] [[pkdwrechnen 1]]

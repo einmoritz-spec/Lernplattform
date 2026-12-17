@@ -85,27 +85,9 @@ Die Waldfibel nennt viele Nahrungsbeziehungen, aus denen sich ein Nahrungsnetz d
 - Pfeile werden in die falsche Richtung gezeichnet.
 - „Räuber sind böse“ – sie gehören zum Gleichgewicht.
 
-## Für Kinder
-In einer **Nahrungskette** frisst einer den anderen: Die **Raupe** frisst das **Blatt**, der **Vogel** frisst die **Raupe**.
-
-Am Anfang steht immer eine **Pflanze**.
-
 ## Bilder
 ![Blatt, Raupe, Vogel](sachunterricht/nahrungskette.svg)
 ![Nahrungskette](sachunterricht/nahrungskette-gross.svg)
-
-## Aufgaben
-- ★ Ordne zur Nahrungskette: Fuchs, Gras, Maus => Gras → Maus → Fuchs
-- ★ Pflanzenfresser oder Fleischfresser? Reh, Fuchs, Kaninchen, Eule => Pflanzenfresser: Reh, Kaninchen; Fleischfresser: Fuchs, Eule
-- ★★ Was steht am Anfang jeder Nahrungskette? => eine Pflanze
-- ★★ Was passiert, wenn es keine Mäuse mehr gäbe? => Eulen, Bussarde, Füchse hätten weniger Nahrung.
-- ★★ Bilde eine Nahrungskette im Teich. => z. B. Alge → Wasserfloh → Fisch → Graureiher
-- ★★★ Zeichne ein Nahrungsnetz mit mindestens 6 Lebewesen. => individuell
-- ★★★ Welche Aufgabe haben Regenwürmer im Kreislauf? => Sie zersetzen Laub zu Humus.
-- ★★ Was frisst der Waldkauz am liebsten? => Mäuse
-- ★★ Warum sind Ameisen für den Wald wichtig? => Sie verteilen Samen, vertilgen Schädlinge und sind Nahrung für viele Vögel und Insekten.
-- ★★★ Wie hilft das Eichhörnchen dem Wald? => Es vergräbt Samen und Nüsse; was es nicht wiederfindet, kann im Frühjahr keimen.
-- ★★★ Recherchiere: Welches Tier wurde in deinem Bundesland wieder angesiedelt? => z. B. der Luchs im Harz (seit 2000); der Wolf ist von selbst zurückgekehrt
 
 ## Unterrichtsideen
 ### Aus der Waldfibel

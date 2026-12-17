@@ -145,19 +145,6 @@ An der Küste kommen Vögel vor, die im Binnenland kaum zu sehen sind: Watvögel
 - „Alle Gänse und Schwäne bei uns sind schon immer hier.“ – Kanadagans, Nilgans und Rostgans sind erst durch den Menschen verbreitet worden.
 - „Männchen und Weibchen sehen immer gleich aus.“ – Bei Stockente und Löffelente unterscheiden sie sich stark; Haubentaucher dagegen sehen bei beiden Geschlechtern gleich aus.
 
-## Für Kinder
-**Vögel am Wasser** haben viele Tricks, um Futter zu finden.
-
-- Die **Stockente** steckt nur den Kopf unter Wasser. Hinten guckt der Schwanz heraus. Das nennt man **gründeln**.
-- Die **Reiherente** und der **Haubentaucher** tauchen ganz unter und fangen Muscheln oder kleine Fische.
-- Die **Löffelente** hat einen breiten Schnabel wie ein Sieb. Sie seiht kleine Tierchen aus dem Wasser.
-- Der **Austernfischer** stochert mit seinem langen Schnabel im Schlick nach Würmern.
-- Der **Eisvogel** stürzt sich ins Wasser und fängt kleine Fische. Sein Nest ist eine Röhre in einer Uferwand.
-
-Im **Schilf** bauen viele kleine Vögel ihre Nester an die Halme. Manche Vögel fliegen im Winter nach **Afrika**, andere kommen aus dem Norden zu uns und bleiben nur im Winter.
-
-Sieh dir Vögel mit einem Fernglas an – und geh leise: Am Nest darf man sie nie stören!
-
 ## Bilder
 ![Eisvogel am klaren Wasser](sachunterricht/tpw/voegel/eisvogel.webp)
 ![Höckerschwan](sachunterricht/tpw/voegel/hoeckerschwan.webp)
@@ -173,22 +160,6 @@ Sieh dir Vögel mit einem Fernglas an – und geh leise: Am Nest darf man sie ni
 ![Wasseramsel](sachunterricht/tpw/voegel/wasseramsel-a.webp)
 ![Uferschwalbe](sachunterricht/tpw/voegel/uferschwalbe.webp)
 ![Fischadler](sachunterricht/tpw/voegel/fischadler.webp)
-
-## Aufgaben
-- ★ Richtig oder falsch: Die Stockente taucht beim Fressen ganz unter Wasser. => Falsch. Sie gründelt: Kopf und Vorderkörper unter Wasser, der Schwanz ragt nach oben.
-- ★ Was macht die Löffelente mit ihrem breiten Schnabel? => Sie seiht kleine Tiere und Pflanzenteile aus dem Wasser.
-- ★ Richtig oder falsch: Der Eisvogel gräbt eine Röhre in ein Steilufer. => Richtig. Die Röhre ist 50–90 cm lang.
-- ★ Wie fängt der Eisvogel Fische? => Er jagt im Rüttelflug oder von einem Ansitz aus, stürzt ins Wasser (bis 1 m tief) und packt kleine Fische mit dem dolchartigen Schnabel.
-- ★ Richtig oder falsch: Das Teichhuhn hat Schwimmhäute zwischen den Zehen. => Falsch. Es hat lange Zehen ohne Schwimmhäute und kann damit über Seerosenblätter laufen.
-- ★★ Warum breitet der Kormoran nach dem Tauchen die Flügel aus? => Sein Gefieder ist nicht wasserabweisend; er muss es trocknen.
-- ★★ Nenne zwei Vögel, die gründeln, und zwei, die tauchen. => z. B. Stockente, Krickente (gründeln); Reiherente, Haubentaucher (tauchen).
-- ★★ Wie unterscheiden sich Zugvogel und Wintergast? Nenne je ein Beispiel. => Zugvögel ziehen im Herbst weg, z. B. Uferschwalbe nach Afrika. Wintergäste kommen aus dem Norden zu uns, z. B. Singschwan oder Eisente.
-- ★★ Richtig oder falsch: Haubentaucher und Zwergtaucher bauen schwimmende Nester. => Richtig. Das Nest des Haubentauchers schwimmt, das des Zwergtauchers schwimmt frei oder ist an Pflanzen verankert.
-- ★★ Ordne zu: Austernfischer, Löffler, Gänsesäger. Wer stochert, wer seiht, wer fängt Fische? => Austernfischer stochert (Schlick, Boden), Löffler seiht (Flachwasser), Gänsesäger fängt Fische (Hakenschnabel).
-- ★★★ Warum nennt man Kanadagans, Nilgans und Rostgans „Neubürger“? Woher stammen sie? => Menschen haben sie eingeführt: Kanadagans aus Nordamerika, Nilgans aus Afrika, Rostgans aus Zentralasien (Parktiere).
-- ★★★ Wie kommen die Küken der Schellente aus der Baumhöhle aufs Wasser? => Sie springen schon einen Tag nach dem Schlüpfen bis zu 15 m in die Tiefe; das Weibchen führt sie ans Wasser.
-- ★★★ Die Küstenseeschwalbe legt im Jahr rund 40 000 km zurück. Wohin fliegt sie? => Sie überwintert zwischen Afrika und der Antarktis und kehrt zum Brüten an die Küste zurück.
-- ★★★ Wo kann man im Schilf Vögel finden? Nenne drei Arten und ihre Nester. => z. B. Teichrohrsänger (Napfnest an Halmen), Bartmeise (Napfnest niedrig), Rohrdommel und Zwergdommel (versteckt, Pfahlstellung).
 
 ## Versuche
 ### Feder und Wasser

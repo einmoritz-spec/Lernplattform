@@ -74,24 +74,8 @@ Sprachen verändern sich: Neue Wörter (Handy, Selfie), Fremdwörter, alte Wört
 - Dialekte werden als „falsches Deutsch“ abgewertet. [[ohne Beleg]]
 - Mehrsprachigkeit wird als Defizit gesehen. [[ohne Beleg]]
 
-## Für Kinder
-In deiner Klasse spricht man vielleicht **Deutsch, Türkisch, Arabisch, Russisch, Polnisch** … Wie sagt man „Hallo“ in deiner Sprache?
-
-In manchen Gegenden spricht man **Dialekt**. Und manche Menschen sprechen mit den **Händen** – in **Gebärdensprache**.
-
 ## Bilder
 ![Hallo in vielen Sprachen](deutsch/sprachen.svg)
-
-## Aufgaben
-- ★ Wie sagt man „Danke“ in Sprachen deiner Klasse? => individuell
-- ★ Lerne deinen Namen im Fingeralphabet. => Übung
-- ★ Welche Sprachen sprechen deine Familie und Freunde? => individuell
-- ★★ Vergleiche: Wie heißt der Artikel in anderen Sprachen? (the, le/la, il/la) => Englisch hat einen bestimmten Artikel für alle Nomen; Französisch und Italienisch unterscheiden zwei Geschlechter (männlich, weiblich), Deutsch drei
-- ★★ Sammle Dialektwörter aus deiner Region und schreibe das hochdeutsche Wort dazu. => individuell
-- ★★ Wo sprichst du Alltagssprache, wo Bildungssprache? => z. B. Pause/Unterricht
-- ★★★ Interviewe Großeltern zu Dialektwörtern von früher. => Projekt
-- ★★★ Vergleiche Schriften: lateinisch, kyrillisch, arabisch, chinesisch. Was ist anders? => z. B. Schreibrichtung, Zeichen für Laute oder Wörter
-- ★★★ Schreibe eine Chatnachricht und dieselbe Nachricht als Brief. Was ändert sich? => individuell
 
 ## Unterrichtsideen
 ### Aus der Handreichung

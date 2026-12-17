@@ -49,22 +49,8 @@ Kinderrechte stehen bisher nicht ausdrücklich im **Grundgesetz** (Stand 2026); 
 ## Typische Fehler
 - Kinderrechte werden mit „Ich darf alles“ verwechselt. [[ohne Beleg]]
 - Rechte werden als selbstverständlich angesehen. [[ohne Beleg]]
-## Für Kinder
-Alle Kinder auf der Welt haben **Rechte**: zur Schule gehen, spielen, gesund sein, ihre Meinung sagen und **geschützt** werden.
-
-Am **20. November** ist der Tag der Kinderrechte.
-
 ## Bilder
 ![Kinderrechte](sachunterricht/kinderrechte.svg)
-
-## Aufgaben
-- ★ Nenne drei Kinderrechte. => z. B. Bildung, Spiel, Schutz vor Gewalt
-- ★ Male ein Bild zu deinem wichtigsten Kinderrecht. => individuell
-- ★★ Wann wurde die Kinderrechtskonvention beschlossen? => 1989
-- ★★ Wo in deinem Alltag erlebst du Kinderrechte? => z. B. Schule (Bildung), Klassenrat (Beteiligung)
-- ★★ Bis zu welchem Alter gelten die Kinderrechte? => für alle unter 18 Jahren
-- ★★★ Wo auf der Welt werden Kinderrechte nicht eingehalten? Nenne ein Beispiel. => z. B. Kinderarbeit, Kinder ohne Schule
-- ★★★ Was kann eure Klasse für Kinderrechte tun? => z. B. Spendenlauf, Plakataktion, Klassenrat
 
 ## Unterrichtsideen
 ### Aus der Handreichung

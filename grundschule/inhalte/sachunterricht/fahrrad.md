@@ -40,22 +40,8 @@ Radfahren **fördert** Gesundheit, **spart Energie**, schont Umwelt. Sichere Rad
 - Handzeichen zu kurz oder ohne sicheres Lenken.
 - Vorfahrtregeln verwechselt.
 
-## Für Kinder
-Ein **verkehrssicheres Fahrrad** braucht zwei Bremsen, eine Klingel, Licht und Reflektoren.
-
-Vor dem Abbiegen: **Schulterblick**, **Handzeichen**, dann abbiegen. Und immer mit **Helm**!
-
 ## Bilder
 ![Fahrrad](sachunterricht/fahrrad.svg)
-
-## Aufgaben
-- ★ Was gehört zu einem verkehrssicheren Fahrrad? => zwei Bremsen, Klingel, Licht vorne und hinten, Reflektoren
-- ★ Wie sitzt ein Helm richtig? => gerade, zwei Finger über den Augenbrauen, Riemen fest
-- ★★ Bis zu welchem Alter musst du auf dem Gehweg fahren? => bis 8 Jahre
-- ★★ Was bedeutet „rechts vor links“? => An Kreuzungen ohne Zeichen hat Vorfahrt, wer von rechts kommt.
-- ★★ Erkläre die Schritte beim Linksabbiegen. => Schulterblick, Handzeichen, einordnen, Gegenverkehr durchlassen, abbiegen
-- ★★★ Wer hat Vorfahrt? Du kommst von unten, ein Auto von rechts, kein Schild. => das Auto
-- ★★★ Prüfe dein Fahrrad mit einer Checkliste. => individuell
 
 ## Versuche
 ### Helm-Ei-Versuch (mit Lehrkraft)

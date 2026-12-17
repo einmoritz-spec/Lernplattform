@@ -178,17 +178,6 @@ Salzhaltige Gewässer gibt es nicht nur am Meer. Im Binnenland entstehen **Salzl
 - „Pflanzen machen Sauerstoff, also gibt es im Teich nie zu wenig Sauerstoff.“ – Nachts atmen Pflanzen und Tiere nur, dann kann der Sauerstoff knapp werden.
 - „Je grüner das Wasser, desto gesünder.“ – Sehr viel Grün (Algenblüte) kann ein Zeichen für zu viele Nährstoffe sein.
 
-## Für Kinder
-Ein **Tümpel** ist eine kleine Wasserstelle, die im Sommer austrocknet, zum Beispiel eine große Pfütze im Wald. Fische können dort nicht wohnen, aber Frösche, Kröten und Molche legen dort ihre Eier ab.
-
-Ein **Teich** hat ein Mensch gebaut, ein **Weiher** ist von allein entstanden. Beide sind flach und meist warm. Ein **See** ist größer und hat auch tiefe Stellen.
-
-Am Ufer eines Sees wachsen Pflanzen in Streifen: Zuerst kommen Erlen und Weiden, dann Seggen und das hohe **Schilf**. Weiter draußen schwimmen **Seerosen**, und ganz unter Wasser wachsen Tauchpflanzen.
-
-Der See verändert sich im Jahr: Im Sommer ist das Wasser oben warm und unten kalt. Im Herbst wird es durchgemischt. Im Winter liegt oben Eis, aber unten ist das Wasser etwa **4 Grad** warm. Dort bleiben viele Fische und ruhen sich aus.
-
-Oben auf dem Wasser leben kleine Tiere: Wasserläufer laufen darüber, und Rückenschwimmer hängen unter der Oberfläche.
-
 ## Bilder
 ![Teich mit Zu- und Ablauf](sachunterricht/gewaesser-tpw/teich-see/teich-zu-ablauf.webp)
 ![Zonen eines Sees (Schaubild)](sachunterricht/gewaesser-tpw/teich-see/zonen-see.webp)
@@ -205,22 +194,6 @@ Oben auf dem Wasser leben kleine Tiere: Wasserläufer laufen darüber, und Rück
 ![Torfstich in einem Hochmoor](sachunterricht/gewaesser-tpw/teich-see/torfstich-hochmoor.webp)
 ![Torf-Mosaikjungfer](sachunterricht/gewaesser-tpw/teich-see/torf-mosaikjungfer.webp)
 ![Salzlacke mit Graugänsen](sachunterricht/gewaesser-tpw/teich-see/salzlacke.webp)
-
-## Aufgaben
-- ★ Stehendes oder fließendes Gewässer: See, Bach, Tümpel, Teich, Fluss? => stehend: See, Tümpel, Teich; fließend: Bach, Fluss
-- ★ Richtig oder falsch: Einen Teich hat ein Mensch angelegt. => Richtig. Ein Weiher dagegen entsteht von allein.
-- ★ Richtig oder falsch: In einem Tümpel leben immer Fische. => Falsch. Ein Tümpel trocknet aus, dauerhaft können dort keine Fische leben.
-- ★ Nenne die drei Zonen eines Sees. => Uferzone, Freiwasserzone (freies Wasser), Tiefenzone
-- ★ Welche Pflanze wächst am Ufer im Wasser, welche schwimmt auf dem Wasser? => z. B. Schilf (am Ufer); Seerose (schwimmt)
-- ★★ Wie warm ist das Wasser am Grund eines tiefen Sees im Winter? => etwa 4 °C
-- ★★ Warum friert ein See zuerst oben zu? => Kühles Wasser ist leichter als das 4 °C warme Tiefenwasser und bleibt oben. An der Oberfläche wird es bis 0 °C kalt, dort bildet sich Eis.
-- ★★ Richtig oder falsch: Im Winter sind alle Fische im zugefrorenen See tot. => Falsch. Viele ziehen sich in tiefere Wasserschichten zurück, bewegen sich kaum und fressen wenig; manche (z. B. die Schleie) fallen in Winterstarre.
-- ★★ Im Herbst und im Frühjahr wird das Wasser im See durchmischt. Warum ist das wichtig? => Dabei kommt sauerstoffreiches Wasser in die Tiefe.
-- ★★ Nenne drei Tiere, die auf oder direkt unter der Wasseroberfläche leben. => z. B. Wasserläufer, Taumelkäfer, Rückenschwimmer, Stechmückenlarven
-- ★★ Wie überstehen manche Tümpeltiere die Trockenzeit? => z. B. mit Dauereiern (Wasserflöhe), Schutzhüllen (Strudelwürmer); außerdem entwickeln sie sich schnell.
-- ★★★ Warum kann in einem Weiher nachts zu wenig Sauerstoff da sein? => Nachts gibt es kein Licht, die Pflanzen machen keinen Sauerstoff mehr. Pflanzen und Tiere atmen aber weiter und verbrauchen ihn.
-- ★★★ Ordne die Pflanzenzonen vom Land bis zum freien Wasser: Seerosen, Schilf, Erlenwald, Unterwasserpflanzen, Seggen. => Erlenwald, Seggen, Schilf, Seerosen, Unterwasserpflanzen
-- ★★★ Was kann passieren, wenn zu viel Dünger in einen See gelangt? => Algen und Pflanzen wachsen sehr stark; sterben sie ab, verbrauchen Bakterien beim Abbau viel Sauerstoff, und Fische können sterben.
 
 ## Versuche
 ### Kaltes und warmes Wasser schichten

@@ -113,35 +113,10 @@ Die Ideen sind ein Fundus, aus dem man nach Zeit und Gruppe auswählt. Wichtig s
 - „Weggeworfen wird vor allem im Supermarkt.“ – Über die Hälfte entsteht in privaten Haushalten. [[mlr 2]]
 - Alles gehört in den Kühlschrank – Bananen, Ananas, Brot, Kartoffeln und Zwiebeln nicht.
 
-## Für Kinder
-Lebensmittel sind **wertvoll**. Damit ein Apfel oder ein Brot entsteht, braucht es Wasser, Felder, Energie und viel Arbeit.
-
-Bevor du etwas wegwirfst: **Schau es an, riech daran, probiere vorsichtig.** Das Mindesthaltbarkeitsdatum ist kein Wegwerfdatum. Eine krumme Möhre schmeckt genauso gut wie eine gerade – und aus Resten wird ein leckeres Gericht.
-
-**Mindestens haltbar bis** heißt: Schau, riech und probier – oft ist es noch gut. **Zu verbrauchen bis** heißt: Danach nicht mehr essen!
-
 ## Bilder
 ![Apfel](sachunterricht/ernaehrung/apfel.webp)
 ![Brot](sachunterricht/ernaehrung/brot.webp)
 ![Milch](sachunterricht/ernaehrung/milch.webp)
-
-## Aufgaben
-- ★ Welche Lebensmittel werden am meisten weggeworfen? => Obst und Gemüse, danach Brot und Backwaren
-- ★ Mit welchen Sinnen prüfst du, ob ein Joghurt noch gut ist? => sehen, riechen, schmecken
-- ★ Schmeckt eine krumme Möhre anders als eine gerade? => nein, das Aussehen sagt nichts über den Geschmack
-- ★ Was kannst du tun, damit dein Pausenbrot nicht im Müll landet? => z. B. kleinere Portion, anderen Belag wünschen, später essen, teilen
-- ★ Was macht einen Apfel wertvoll? => Wasser, Arbeit, Boden, Bienen; er ist lecker und gesund und macht satt
-- ★ Wohin gehören Milch, Bananen, Fisch und Brot? => Milch: Kühlschranktür unten; Bananen: hell bei Zimmertemperatur; Fisch: Kühlschrank unten; Brot: Brotkasten
-- ★★ Was bedeutet das Mindesthaltbarkeitsdatum? => Bis dahin ist das Lebensmittel sicher gut; danach ist es oft noch essbar – prüfen statt wegwerfen.
-- ★★ Warum sind Lebensmittel so wertvoll? => Für ihre Herstellung braucht man Wasser, Ackerfläche, Energie, Zeit und menschliche Arbeit.
-- ★★ Nenne zwei Ideen, wie man übrige Bananen retten kann. => z. B. Bananen-Eis, Frühstücksdrink
-- ★★ Auf welchen Lebensmitteln steht „zu verbrauchen bis“? => auf leicht Verderblichem wie Hackfleisch, frischem Fisch, Hähnchen
-- ★★ Bringe den Weg des Apfels in die richtige Reihenfolge: Packlager, Blüte, Supermarkt, Ernte, Pausenbox. => Blüte, Ernte, Packlager, Supermarkt, Pausenbox
-- ★★★ Was machen Foodsharing und die Tafel? => Foodsharing holt Lebensmittel bei Geschäften ab, bevor sie weggeworfen werden; die Tafel gibt Lebensmittel an Bedürftige weiter.
-- ★★★ Was könnte deine Schule tun, damit in der Mensa weniger übrig bleibt? => individuell, z. B. kleinere Portionen auf Wunsch, Wünsche zum Essen sammeln, Tischaufsteller mit Tipps
-- ★★★ Wiege dein Pausenbrot. Wie viele Pausenbrote ergeben 74,5 kg? Wie viele Monate mit 20 Schultagen wären das? => individuell, z. B. 150 g: knapp 500 Brote, also rund 25 Monate
-- ★★★ Welche Wegwerfgründe findest du gerechtfertigt, welche nicht? Markiere mit Ampelfarben und begründe. => individuell, z. B. verdorben: ja; schmeckt nicht: nein
-- ★★★ Warum steigen die Preise, wenn viel weggeworfen wird, und wen trifft das? => Es muss mehr erzeugt und gekauft werden; die Nachfrage steigt. Besonders Menschen in ärmeren Ländern.
 
 ## Versuche
 ### Ist das noch gut? [[mlr 5]] [[mat mlr:3]]

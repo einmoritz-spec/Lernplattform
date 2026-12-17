@@ -39,22 +39,8 @@ Warum sind Fenster aus Glas, Töpfe aus Metall (hitzebeständig), Regenjacken au
 - Lösen wird mit Schmelzen verwechselt (Zucker „schmilzt“ im Tee – er löst sich).
 - Alle Metalle seien magnetisch.
 
-## Für Kinder
-Dinge sind aus verschiedenen **Materialien**: Holz, Metall, Glas, Kunststoff, Papier.
-
-**Zucker löst sich** im Wasser auf – er ist noch da, du kannst ihn schmecken!
-
 ## Bilder
 ![Holz, Glas, Metall](sachunterricht/stoffe.svg)
-
-## Aufgaben
-- ★ Aus welchem Material ist: Löffel, Fenster, Schrank, Trinkflasche? => z. B. Metall, Glas, Holz, Kunststoff
-- ★ Sammle Gegenstände aus Holz im Klassenraum. => individuell
-- ★★ Was löst sich in Wasser? Zucker, Sand, Salz, Mehl => Zucker und Salz lösen sich; Sand nicht; Mehl verteilt sich, wird trüb
-- ★★ Warum sind Kochtöpfe aus Metall und die Griffe oft aus Kunststoff? => Metall leitet Wärme gut, Kunststoff schlecht – so verbrennt man sich nicht.
-- ★★ Teste: Was ist elastisch? Gummiband, Knete, Schwamm, Holzstab => Gummiband, Schwamm
-- ★★★ Vergrabe Papier, Apfelrest, Plastik und Alufolie. Was ist nach 4 Wochen passiert? => Apfel und Papier zersetzen sich, Plastik und Alu kaum
-- ★★★ Plane eine Regenjacke für eine Puppe: Welches Material teste ich wie? => Wasser darauf tropfen, Saugfähigkeit vergleichen
 
 ## Versuche
 ### Lösen oder nicht?

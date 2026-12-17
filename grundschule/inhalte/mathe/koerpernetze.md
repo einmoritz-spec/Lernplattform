@@ -75,26 +75,9 @@ Verpackungen werden als Netze gestanzt und zusammengeklebt. Wer Schachteln aufsc
 - Netze mit vier Quadraten im 2×2-Block werden für Würfelnetze gehalten. [[ohne Beleg]]
 - Gegenüberliegende Flächen werden falsch bestimmt. [[ohne Beleg]]
 
-## Für Kinder
-Schneide einen Würfel aus Papier an den Kanten auf und klappe ihn flach auseinander. Das ist ein **Würfelnetz**.
-
-Es gibt **11** verschiedene Würfelnetze. Findest du sie alle?
-
 ## Bilder
 ![Würfelnetz](mathe/wuerfelnetz.svg)
 ![Die 11 Würfelnetze](mathe/wuerfelnetze.svg)
-
-## Aufgaben
-- ★ Aus wie vielen Quadraten besteht ein Würfelnetz? => 6
-- ★ Schneide ein Kreuz-Netz aus und falte einen Würfel. => Handlung
-- ★ Finde möglichst viele verschiedene Würfelnetze. => bis zu 11; Kontrolle durch Falten
-- ★★ Welche Fläche liegt im Kreuz-Netz der Mitte gegenüber? => die Fläche zwei weiter in der langen Reihe
-- ★★ Zeichne drei verschiedene Würfelnetze auf Kästchenpapier. => individuell, Kontrolle durch Falten
-- ★★ Ist ein Netz mit 4 Quadraten in einer Reihe und je einem Quadrat oben und unten an verschiedenen Stellen ein Würfelnetz? => ja
-- ★★ Anna hat diese Würfelnetze gefunden. Sind alle Würfelnetze, die sie gefunden hat, richtig? Streiche falsche Würfelnetze durch. => siehe Arbeitsblatt „Anna“; Kontrolle durch Falten
-- ★★★ Zeichne die fehlenden Augenzahlen in die Flächen der Würfelnetze ein. => gegenüber jeweils Summe 7 (1–6, 2–5, 3–4)
-- ★★★ Woher weißt du, dass das alle möglichen Würfelnetze sind? => z. B. geordnet nach der längsten Reihe: 6 Netze mit Viererstange, 4 mit Dreierreihe, 1 „Treppe“ aus Zweierreihen
-- ★★★ Zeichne das Netz eines Quaders 4 cm × 2 cm × 1 cm. => 2 Rechtecke 4×2, 2 Rechtecke 4×1, 2 Rechtecke 2×1
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkcwkn 1]] [[pkcwnu1 4–6]] [[pkcwnu2 2–5]] [[pkcwnu3 2–3]] [[pkcwnu4 1–3]] [[pkcinz 256–262]]

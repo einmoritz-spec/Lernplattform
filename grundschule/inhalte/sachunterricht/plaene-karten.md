@@ -39,24 +39,8 @@ Online-Karten und Navigationsapps (z. B. Google Maps, OpenStreetMap) zeigen den 
 - Maßstab wird nicht beachtet, Größenverhältnisse stimmen nicht.
 - „Oben auf der Karte“ wird mit „hoch im Gebirge“ verwechselt.
 
-## Für Kinder
-Ein **Plan** zeigt alles **von oben**, wie ein Vogel es sieht. Ein Tisch ist dann ein Rechteck.
-
-Die **Legende** erklärt dir, was die Zeichen auf der Karte bedeuten.
-
 ## Bilder
 ![Karte mit Weg und Markierung](sachunterricht/karte.svg)
-
-## Aufgaben
-- ★ Zeichne deinen Schreibtisch von oben. => Skizze
-- ★ Zeichne einen Plan deines Klassenzimmers. => individuell
-- ★ Finde auf einem Stadtplan deine Schule. => individuell
-- ★★ Wozu braucht man eine Legende? => Sie erklärt die Kartenzeichen.
-- ★★ Erfinde Kartenzeichen für: Spielplatz, Bäckerei, Bushaltestelle. => individuell
-- ★★ Beschreibe mit dem Stadtplan den Weg von der Schule zum Bahnhof. => individuell
-- ★★★ Maßstab 1 : 10 000. Auf der Karte sind es 5 cm. Wie weit ist es in Wirklichkeit? => 50 000 cm = 500 m
-- ★★★ Was bedeuten die Farben auf einer physischen Karte? => Grün tief, Gelb/Braun hoch, Blau Wasser
-- ★★★ Vergleiche eine Papierkarte mit einer digitalen Karte. Vorteile und Nachteile? => individuell
 
 ## Versuche
 ### Vom Modell zum Plan

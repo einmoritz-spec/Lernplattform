@@ -618,25 +618,8 @@ Funktion: Der Mähdrescher wird für die Ernte von Körnerfrüchten wie Getreide
 - Mais hat Ähren – Mais bildet Kolben, keine Ähren. [[laf 12]]
 - „Artgerecht“ auf der Packung sei geschützt – im Gegensatz zu „bio“ und „ökologische Landwirtschaft“ ist der Begriff nicht geschützt. [[laf 39]]
 
-## Für Kinder
-Auf den Feldern wächst vor allem **Getreide**: Weizen, Gerste, Roggen, Hafer und Mais. Daraus werden Brot, Nudeln und Futter für die Tiere.
-
-Auf dem **Bauernhof** leben Kühe, Schweine und Hühner. Die Kuh gibt Milch, das Huhn legt Eier. Auch die **Honigbiene** ist ein Nutztier!
-
 ## Bilder
 ![Getreidefeld: Traktor](sachunterricht/landwirtschaft/traktor.webp)
-
-## Aufgaben
-- ★ Nenne drei Getreidearten. => z. B. Weizen, Gerste, Roggen, Hafer, Mais
-- ★ Ordne zu, was das Tier uns gibt: Kuh, Huhn, Schaf, Biene => Milch, Eier, Wolle, Honig
-- ★ Woraus wird bei uns Zucker gemacht? => aus der Zuckerrübe
-- ★★ Was bedeutet die erste Ziffer auf dem Ei? => Haltungsform: 0 Bio, 1 Freiland, 2 Boden, 3 Käfig bzw. Kleingruppe
-- ★★ Warum wird Wintergetreide schon im Herbst gesät? => Es braucht Frost, um im nächsten Jahr zu blühen; es wächst länger und bringt mehr Ertrag.
-- ★★ Woran erkennst du Hafer? => an den verzweigten, nickenden Rispen statt Ähren
-- ★★ Was macht ein Mähdrescher? => Er schneidet das Getreide, löst die Körner heraus und trennt sie von Stroh und Spreu.
-- ★★★ Vergleiche Boden- und Freilandhaltung bei Hühnern. => Freiland: Auslauf ins Freie (4 m² je Henne); Boden: nur im Stall
-- ★★★ Was unterscheidet den Ökolandbau? => kein synthetischer Dünger, keine chemisch-synthetischen Pflanzenschutzmittel, mehr Platz und Auslauf für Tiere, Kreislaufwirtschaft
-- ★★★ Wofür wird die meiste landwirtschaftliche Fläche genutzt? => für Tierfutter (60 %)
 
 ## Versuche
 ### Butter selbst herstellen [[lef 43]]

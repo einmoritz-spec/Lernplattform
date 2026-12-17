@@ -82,24 +82,8 @@ Wenn ein Verb oder Adjektiv als Nomen gebraucht wird, schreibt man es groß: *da
 - Abstrakte Nomen klein (*die angst*). [[ohne Beleg]]
 - Nominalisierungen werden nicht erkannt (*beim schwimmen*). [[ohne Beleg]]
 
-## Für Kinder
-Nomen werden großgeschrieben. Für ein Nomen gibt es Beweise: Kann ich es anfassen? Kann ich es sehen oder zählen? Kann ich es fühlen oder empfinden? Kann ich es mir vorstellen?
-
-Auch am **Satzanfang** und bei **Eigennamen** schreibst du groß: *Er singt.* – *Luisa, Heidelberg*.
-
 ## Bilder
 ![Großes und kleines A](deutsch/gross.svg)
-
-## Aufgaben
-- ★ Schreibe richtig: der hund bellt laut. => Der Hund bellt laut.
-- ★ Finde die Nomen: Katze, laufen, Tisch, rot, Blume => Katze, Tisch, Blume
-- ★ Schreibe deinen Namen und den Namen deiner Stadt. => individuell
-- ★★ Artikelprobe: Welche Wörter sind Nomen? Mut, mutig, Glück, glücklich => Mut, Glück
-- ★★ Schreibe richtig: im winter ist es kalt und die kinder haben spaß. => Im Winter ist es kalt und die Kinder haben Spaß.
-- ★★ Finde zu jedem Adjektiv das Nomen: frei, krank, schön => Freiheit, Krankheit, Schönheit
-- ★★★ Groß oder klein? Beim (s)chwimmen habe ich viel (n)eues gelernt. => Schwimmen, Neues
-- ★★★ Erweiterungsprobe: der ☐ Hund (groß), das ☐ Lachen (laut) => der große Hund, das laute Lachen
-- ★★★ Finde 5 Nominalisierungen in einem Lesetext. => individuell
 
 ## Unterrichtsideen
 ### Übungen aus dem Buch [[ssf 20–22]]

@@ -55,24 +55,9 @@ Das Demonstrativpronomen kann auch als **Stellvertreter** für ein Nomen verwend
 - *sie* (Einzahl) und *sie* (Mehrzahl) werden verwechselt.
 - Höflichkeitsform klein geschrieben.
 
-## Für Kinder
-**Pronomen** sind Stellvertreter. Statt *Lea, Lea, Lea* kannst du sagen: **sie**.
-
-*mein*, *dein*, *sein* zeigen, wem etwas gehört.
-
 ## Bilder
 ![Possessivpronomen: mein, dein, sein (Duden Grundschulgrammatik)](deutsch/duden/gsg/possessivpronomen.webp)
 ![Personalpronomen](deutsch/pronomen.svg)
-
-## Aufgaben
-- ★ Ersetze das Nomen: Der Hund bellt. ☐ hat Hunger. => Er
-- ★ Ersetze: Die Kinder spielen. ☐ lachen. => Sie
-- ★★ Vermeide Wiederholungen: Lea geht in den Zoo. Lea sieht einen Löwen. Lea staunt. => Lea geht in den Zoo. Sie sieht einen Löwen. Sie staunt.
-- ★★ Setze ein: Das ist ☐ Ball (ich). Ist das ☐ Mütze (du)? => mein, deine
-- ★★ Finde alle Pronomen: Wir besuchen euch morgen mit unserem Hund. => Wir, euch, unserem
-- ★★★ Der Bezug ist unklar. Verbessere: Max und Tim streiten. Er weint. => z. B. Max und Tim streiten. Tim weint.
-- ★★★ Ersatzprobe: Welche Wörter gehören zusammen? Die alte Frau füttert die hungrigen Tauben. => Die alte Frau → Sie; die hungrigen Tauben → sie
-- ★★★ Schreibe eine Nachricht an deine Lehrerin mit der Höflichkeitsform. => individuell
 
 ## Unterrichtsideen
 - **Stellvertreter-Spiel:** Kinder halten Pronomenkarten hoch. Nomen durch Pronomen ersetzen.

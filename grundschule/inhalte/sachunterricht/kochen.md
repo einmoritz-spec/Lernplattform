@@ -64,21 +64,6 @@ Rezepte gemeinsam lesen, sichere Schnitttechniken (z. B. Krallengriff) vorführe
 - „Ein stumpfes Messer ist ungefährlicher.“ – Sehr stumpfe Messer erschweren präzises Arbeiten und erhöhen auch die Verletzungsgefahr. [[sas 13]]
 - „Mit dem Rührlöffel abschmecken.“ – Immer die Chefkochprobe mit zwei Löffeln. [[mfj 13]]
 
-## Für Kinder
-Bevor du kochst: **Schmuck ab, Haare zusammen, Schürze an, Ärmel hoch, Hände waschen.**
-
-Beim Schneiden hält deine Hand das Gemüse wie eine **Kralle**. Am Ende räumen alle gemeinsam auf.
-
-## Aufgaben
-- ★ Was machst du, bevor du in der Küche anfängst? => Schmuck ab, Haare zusammenbinden, Schürze an, Ärmel hochkrempeln, Hände waschen
-- ★ Wo liegen Messer und Gabel beim Tischdecken? => Messer rechts, Gabel links
-- ★ Was bedeuten EL und TL? => Esslöffel und Teelöffel
-- ★★ Wie viele Milliliter sind ½ Liter? Und ¼ Liter? => 500 ml und 250 ml
-- ★★ Wie viel Gramm sind 3 Esslöffel Zucker ungefähr? => etwa 30 g
-- ★★ Wie probierst du hygienisch, ob der Quark gut schmeckt? => Mit einem Löffel aus der Schüssel nehmen, auf einen zweiten Löffel geben und davon probieren.
-- ★★★ Ein Rezept ist für 4 Portionen mit 250 g Quark. Wie viel Quark brauchst du für 8 Portionen? => 500 g
-- ★★★ Nenne drei Regeln für gute Stimmung beim Essen. => z. B. warten, bis alle bedient sind; nicht mit vollem Mund sprechen; nicht übers Essen meckern
-
 ## Versuche
 ### Erforsche die Küche [[mat fdk:15]]
 Vier Lebensmittel mit der Küchenwaage wiegen, mit dem Messbecher nachmessen, wie viel in Becher, Trinkflasche und Glas passt, und auf Packungen von Milch, Joghurt und Quark die Mengen ablesen. Daraus einen eigenen Küchen-Spickzettel machen. [[fdk 17]]

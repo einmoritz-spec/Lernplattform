@@ -66,27 +66,11 @@ Zeitformprobe: Ein Wort ist ein Verb, wenn man es in eine andere Zeitform setzen
 - Nominalisierte Verben werden als Verben behandelt (*das Laufen*).
 - Personalform passt nicht zur Person (*du spielt*).
 
-## Für Kinder
-**Verben** sagen, was jemand **tut**: laufen, lachen, lesen.
-
-Mit Verben kannst du sagen, **wann** etwas passiert: *Ich spiele* (jetzt), *ich spielte* (früher), *ich werde spielen* (später).
-
 ## Bilder
 ![Tätigkeiten, Vorgänge, Zustände (Duden Grundschulgrammatik)](deutsch/duden/gsg/verben-taetigkeit-vorgang-zustand.webp)
 ![Zeitstufen: früher, jetzt, später (Duden Grundschulgrammatik)](deutsch/duden/gsg/zeitstufen.webp)
 ![Das Präteritum ist die Erzählzeit (Duden Grundschulgrammatik)](deutsch/duden/gsg/praeteritum-maerchen.webp)
 ![Verben](deutsch/verben.svg)
-
-## Aufgaben
-- ★ Finde 5 Verben zum Thema Sport. => z. B. laufen, springen, werfen, schwimmen, turnen
-- ★ Bilde die Grundform: er singt, du liest, wir tanzen => singen, lesen, tanzen
-- ★ Setze ein: ich ☐, du ☐, er ☐ (malen) => male, malst, malt
-- ★★ Setze ins Präteritum: ich gehe, du siehst, sie läuft => ich ging, du sahst, sie lief
-- ★★ Bilde das Perfekt: wir spielen, ich schwimme => wir haben gespielt, ich bin geschwommen
-- ★★ Welche Zeitform? Morgen werden wir wandern. => Futur
-- ★★★ Schreibe eine Tabelle mit Grundform, Präsens, Präteritum, Perfekt für: essen, fahren, denken => essen – isst – aß – hat gegessen; fahren – fährt – fuhr – ist gefahren; denken – denkt – dachte – hat gedacht
-- ★★★ Finde die Verben mit der Zeitformprobe: Der Wind weht. Das Laufen macht Spaß. => weht (wehte); macht (machte); Laufen ist ein Nomen
-- ★★★ Erzähle einen Text vom Präsens ins Präteritum um. => individuell
 
 ## Unterrichtsideen
 - **Verben-Pantomime:** Tätigkeiten darstellen, andere raten.

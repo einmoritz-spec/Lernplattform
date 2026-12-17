@@ -43,22 +43,9 @@ Greifen zwei **Zahnräder** ineinander, drehen sie sich **gegenläufig**; auch h
 - Riemen zu locker – er rutscht durch.
 - Drehende Teile ohne Abdeckung – Haare und Finger können erfasst werden.
 
-## Für Kinder
-Ein **Motor** macht aus Strom eine Drehung. Mit einem **Riemen** kannst du die Drehung auf ein anderes Rad übertragen. Treibt ein **kleines** Rad ein **großes** an, dreht sich das große **langsamer**. Kreuzt du den Riemen, dreht sich das zweite Rad andersherum.
-
 ## Bilder
 ![Riemengetriebe: offen und gekreuzt](werken/riemengetriebe.svg)
 ![Direkter und indirekter Antrieb](werken/antrieb.svg)
-
-## Aufgaben
-- ★ Was macht ein Elektromotor? => Er wandelt Strom in eine Drehbewegung um.
-- ★ Nenne zwei Geräte mit Motor. => z. B. Mixer, Ventilator, Bohrmaschine
-- ★★ Wie änderst du die Drehrichtung eines Batteriemotors? => Anschlüsse an der Batterie vertauschen (umpolen)
-- ★★ Kleine Scheibe treibt große Scheibe an. Dreht die große schneller oder langsamer? => langsamer
-- ★★ Wie musst du den Riemen legen, damit sich die Scheiben gegenläufig drehen? => gekreuzt
-- ★★★ Die Antriebsscheibe hat 2 cm, die Abtriebsscheibe 6 cm Durchmesser. Der Motor dreht sich 6-mal. Wie oft dreht sich die Abtriebsscheibe? => 2-mal
-- ★★★ Was ist der Unterschied zwischen direktem und indirektem Antrieb? => Direkt: Arbeitsteil sitzt auf der Motorwelle. Indirekt: ein Getriebe liegt dazwischen.
-- ★★★ Warum braucht eine Arbeitsmaschine eine Schutzvorrichtung? => damit niemand mit Fingern, Haaren oder Kleidung in drehende Teile gerät
 
 ## Versuche
 ### Drehzahl und Riemenscheibe

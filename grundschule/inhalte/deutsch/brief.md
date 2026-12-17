@@ -35,24 +35,8 @@ Eine **Einladung** braucht: Wer lädt ein? Wozu (Anlass)? Wann? Wo? Was mitbring
 - Höflichkeitsform kleingeschrieben.
 - Wichtige Angaben bei Einladungen fehlen.
 
-## Für Kinder
-Ein Brief beginnt mit einer **Anrede**: *Liebe Oma,* – danach machst du ein **Komma**.
-
-Schreibst du einer Erwachsenen, die du nicht gut kennst, schreibst du **Sie** – mit großem S.
-
 ## Bilder
 ![Briefumschlag](deutsch/brief.svg)
-
-## Aufgaben
-- ★ Schreibe eine Postkarte aus den Ferien. => individuell
-- ★ Welche Anrede passt für deine Lehrerin, deinen Freund, den Bürgermeister? => Liebe Frau …, Lieber …, Sehr geehrter Herr Bürgermeister
-- ★ Schreibe die Adresse deiner Schule auf einen Umschlag. => individuell
-- ★★ Schreibe eine Einladung zu deinem Geburtstag mit allen wichtigen Angaben. => wer, was, wann, wo, Zusage
-- ★★ Verbessere: „liebe tante anna, Wie geht es dir?“ => „Liebe Tante Anna, wie geht es dir?“
-- ★★ Schreibe eine E-Mail mit Betreff an deine Partnerklasse. => individuell
-- ★★★ Schreibe einen Brief an deine Lieblingsautorin mit Fragen zu ihrem Buch. => individuell
-- ★★★ Schreibe einen höflichen Beschwerdebrief an den Hausmeister wegen des kaputten Klettergerüsts. => individuell
-- ★★★ Setze die richtigen Pronomen ein: Wir danken ☐ (Sie) für ☐ (Ihr) Besuch. => Ihnen, Ihren
 
 ## Unterrichtsideen
 - **Klassenbriefkasten:** Kinder schreiben sich Briefe, Post wird verteilt.

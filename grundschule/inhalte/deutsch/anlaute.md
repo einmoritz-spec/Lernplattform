@@ -31,25 +31,8 @@ Lesen- und Schreibenlernen gehören zusammen. Kinder, die sicher lautieren, vers
 - Verwechslung ähnlicher Laute (d/t, b/p, g/k).
 - Buchstabennamen statt Laute (*Elfnt*).
 
-## Für Kinder
-Hör genau hin: Wie klingt der **erste Laut** von *Apfel*? **A**!
-
-In der **Anlauttabelle** findest du zu jedem Laut ein Bild. So kannst du jedes Wort schreiben, das du sprechen kannst.
-
 ## Bilder
 ![A wie Apfel](deutsch/anlaute.svg)
-
-## Aufgaben
-- ★ Mit welchem Laut beginnen Maus, Mond, Mütze? => M
-- ★ Finde Wörter, die mit S anfangen. => z. B. Sonne, Sofa, Salat
-- ★ Klatsche die Silben: Ba-na-ne, Au-to, Schmet-ter-ling. => 3, 2, 3
-- ★ Reimt sich: Haus – Maus? Hund – Rad? => ja; nein
-- ★★ Welcher Laut ist in der Mitte von Hut? => u
-- ★★ Wie viele Laute hörst du in Sonne? => 4: S-o-nn-e
-- ★★ Schreibe mit der Anlauttabelle: Oma, Igel, Nase. => OMA, IGEL, NASE
-- ★★★ Welches Wort entsteht: M – a – u – s? Tausche den ersten Laut gegen H. => Maus; Haus
-- ★★★ Finde Wörter mit sch, ch und ei. => z. B. Schule, ich, Eis
-- ★★★ Schreibe einen Satz über dein Lieblingstier mit der Anlauttabelle. => individuell
 
 ## Unterrichtsideen
 - **Buchstabenhaus:** Jede Woche ein neuer Buchstabe mit Fühlbuchstaben, Kneten, Spuren. Jedes Kind „besitzt“ einen Buchstaben und sucht Gegenstände dazu.

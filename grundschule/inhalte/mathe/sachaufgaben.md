@@ -91,25 +91,8 @@ Weitere Aktivitäten: Rechengeschichten und Bildsachaufgaben zu vorgegebenen Rec
 ### Weitere
 - Schlüsselwörter werden mechanisch übersetzt („mehr“ heißt immer plus): „Anna hat 8 Murmeln, das sind 3 mehr als Ben. Wie viele hat Ben?“ – gerechnet wird trotz „mehr“ minus. [[ohne Beleg]]
 
-## Für Kinder
-Lies die Aufgabe **genau und mehrmals** durch. **Unterstreiche** wichtige Informationen.
-
-Male ein **Bild** zu der Aufgabe und schreibe auf, wie du gerechnet hast. Kann dein Ergebnis **stimmen**?
-
 ## Bilder
 ![Sachaufgaben lösen](mathe/sachaufgaben.svg)
-
-## Aufgaben
-- ★ Auf dem Spielplatz sind 8 Kinder. 5 kommen dazu. Wie viele sind es jetzt? => 13 Kinder
-- ★ Tom hat 15 €. Er kauft ein Buch für 9 €. Wie viel bleibt übrig? => 6 €
-- ★★ Ein Kapitän hat 26 Schafe und 10 Ziegen. Wie alt ist der Kapitän? => Das kann man nicht berechnen!
-- ★★ Ein Klassenausflug kostet 7 € pro Kind. 24 Kinder fahren mit. Wie viel kostet es zusammen? => 168 €
-- ★★ Ein Bus fährt um 7:45 Uhr ab und braucht 35 Minuten. Wann kommt er an? => 8:20 Uhr
-- ★★★ Die Schnecke Sabina fällt in einen 9 Meter tiefen Brunnen. In jeder Nacht klettert sie 3 Meter hoch, an jedem Tag rutscht sie 2 Meter hinunter. Wie lange dauert es, bis sie oben ist? => 7 Nächte (und 6 Tage, bzw. 7 Tage, wenn man den ersten Tag am Brunnenboden mitzählt)
-- ★★★ Annika und Karina wohnen 36 km voneinander entfernt. Beide Familien starten um 10.00 Uhr mit dem Rad. Nach einer Stunde sind sie noch 11 km voneinander entfernt. Annikas Familie ist 14 km geradelt. Wie viele km ist Karinas Familie gefahren? => 11 km
-- ★★★ Zwei Züge starten zur gleichen Zeit in Dortmund in entgegengesetzte Richtungen, einer fährt 130 km pro Stunde, der andere 110 km pro Stunde. Wie weit sind sie nach 1½ Stunden voneinander entfernt? => 360 km
-- ★★★ Auf einem Hof leben Hühner und Kaninchen, zusammen 10 Köpfe und 28 Beine. Wie viele Kaninchen? => 4 Kaninchen, 6 Hühner
-- ★★★ Wenn sich alle Kinder deiner Klasse aufeinanderstellten – die Füße auf den Schultern – wäret ihr immer noch kleiner als ein 20-stöckiges Hochhaus. Kann das stimmen? => Begründung mit Körpergröße und Stockwerkshöhe (meist: stimmt)
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkdsabhinw 1–3]] [[pkdsomhinw 1–3]] [[pkdausfhinw 1–3]] [[pkdschnhinw 1–4]] [[pkdkdsup1 1–3]] [[pkdkdsup3 1–3]] [[pkdrechg 1–6]]

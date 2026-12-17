@@ -95,21 +95,6 @@ Milch und Milchprodukte gibt es überall, aber verschieden: In einem Dorf in Nig
 - „Kindermilchsnacks sind eine Milchmahlzeit.“ – Sie enthalten wenig Milch und viel Zucker und Fett. [[mfj 29]]
 - „Nach dem MHD muss Milch weg.“ – Erst mit Nase und Zunge prüfen. [[mfj 7]]
 
-## Für Kinder
-Milch kommt von der **Kuh** – manche Milchprodukte auch von anderen Tieren, zum Beispiel von der Ziege. In der **Molkerei** wird sie erhitzt und abgefüllt. Aus Milch macht man **Joghurt, Quark, Käse und Butter**.
-
-Milch macht stark, aber sie löscht nicht den Durst – dafür gibt es Wasser.
-
-## Aufgaben
-- ★ Nenne fünf Lebensmittel aus Milch. => z. B. Joghurt, Quark, Käse, Butter, Sahne, Buttermilch
-- ★ Welche Milchprodukte gehören in den Kühlschrank? => z. B. Joghurt, Frischmilch, Käse, Frischkäse, geöffnete H-Milch
-- ★ Woher kommt Kakao? => von Kakaobäumen, vor allem in Westafrika
-- ★★ Bringe in die richtige Reihenfolge: Molkerei, Kühlwagen, Kuh melken, Geschäft, Milchtank. => Kuh melken – Milchtank – Molkerei – Kühlwagen – Geschäft
-- ★★ Was passiert, wenn man Zitronensaft in Milch gibt? => Das Milcheiweiß gerinnt, es bilden sich Flocken.
-- ★★ Ein Fruchtjoghurt enthält 18 g Zucker. Wie viele Würfel Zucker sind das (1 Würfel = 3 g)? => 6 Würfel
-- ★★★ Warum ist Milch kein Durstlöscher? => Sie liefert Eiweiß, Fett, Milchzucker, Vitamine und Mineralstoffe, also Nährstoffe und Energie.
-- ★★★ Wie viel Wasser braucht eine Kuh am Tag? Wie viele große Eimer sind das? => 80 bis 120 Liter, 8 bis 12 große Eimer
-
 ## Versuche
 ### Der Eiweißdetektiv [[mat mfj:10]]
 In zwei flache Schalen je 2 Esslöffel Milch geben. In Schale 1 zwei Tropfen Zitronensaft, in Schale 2 zwei Tropfen Wasser oder Tee. Beobachten: Nur in Schale 1 bilden sich weiße Flocken – das Milcheiweiß gerinnt. [[mfj 13, 47]]

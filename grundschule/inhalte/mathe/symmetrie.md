@@ -59,27 +59,8 @@ Es sollte keine Beschränkung der unterrichtlichen Untersuchungen auf „Achsens
 - Abstände zur Achse werden nicht eingehalten. [[ohne Beleg]]
 - Diagonalen im Rechteck werden für Symmetrieachsen gehalten. [[ohne Beleg]]
 
-## Für Kinder
-Falte das Papier in der Mitte. Liegen beide Hälften genau aufeinander, ist die Figur **symmetrisch**.
-
-Die Faltlinie heißt **Spiegelachse** oder **Symmetrieachse**. Halte einen Spiegel daran – du siehst wieder die ganze Figur!
-
 ## Bilder
 ![Symmetrischer Schmetterling](mathe/symmetrie.svg)
-
-## Aufgaben
-- ★ Welche Großbuchstaben sind symmetrisch? A, B, F, H, K, M, N, O, S => A, B, H, K, M, O (B und K mit waagerechter Achse; in Druckschrift ohne Serifen)
-- ★ Falte ein Papier, schneide etwas aus und öffne es. Was fällt dir auf? => Die Figur ist symmetrisch, die Faltlinie ist die Achse.
-- ★ Wie viele Symmetrieachsen hat ein Quadrat? => 4
-- ★★ Wie viele Symmetrieachsen hat ein Rechteck (kein Quadrat)? => 2
-- ★★ Welche dieser Figuren können mit einem Faltschnitt hergestellt werden? Zeichne die Symmetrieachse (die Faltkante) mit einem roten Stift ein. => alle achsensymmetrischen Figuren; Achse = Faltkante
-- ★★ Eine Figur kann nicht mit einem Faltschnitt hergestellt werden. Welche Figur ist es? Woran hast du das erkannt? => die nicht achsensymmetrische Figur: Ihre Hälften liegen beim Falten nicht aufeinander.
-- ★★ Spiegle ein Kästchenmuster an einer senkrechten Achse. => Zeichnung
-- ★★ Welche Verkehrszeichen sind (ohne Schrift) symmetrisch? => z. B. „Vorfahrt achten“ (Dreieck, 3 Achsen), „Vorfahrtstraße“ (auf der Spitze stehendes Quadrat, 4 Achsen); das Stoppschild nur ohne Schriftzug
-- ★★★ Welche Figur entsteht nach dem Ausschneiden und Aufklappen? Zeichne sie auf. => die an der Faltkante gespiegelte Gesamtfigur
-- ★★★ Zeichne eine Figur mit genau einer Symmetrieachse und eine mit genau drei. => z. B. Herz; gleichseitiges Dreieck
-- ★★★ Hat ein Kreis Symmetrieachsen? Wie viele? => unendlich viele, jede Gerade durch den Mittelpunkt
-- ★★★ Spiegle eine Figur an zwei Achsen hintereinander, die senkrecht aufeinander stehen. Was entsteht? => eine Drehung um 180° (Punktspiegelung am Schnittpunkt)
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkcwfs 1]] [[pkcfsu 2–7]]

@@ -188,23 +188,6 @@ Mehr im Thema [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden).
 - „Torfmoos ist nur ein Moos.“ Es speichert das 20-Fache seines Trockengewichts an Wasser und bildet im Hochmoor den Torf.
 - „Schwarz-Erle und Grau-Erle sind gleich.“ Schwarz-Erle: rundliche, vorne stumpfe Blätter, kalkmeidend; Grau-Erle: spitze Blätter, unten grauhaarig, kalkliebend.
 
-## Für Kinder
-Am Ufer eines Teiches wachsen Pflanzen in Streifen, von trocken nach nass:
-
-1. **Erlen und Weiden:** Bäume, denen nasse Füße nichts ausmachen.
-2. **Seggen:** hohe Gräser auf feuchtem Boden.
-3. **Schilf und Rohrkolben:** Das Schilf steht oft schon im Wasser. In ihm verstecken sich Vögel, Fische und Frösche.
-4. **Seerosen und Teichrosen:** Ihre Blätter schwimmen auf dem Wasser. Die Wurzeln stecken im Schlamm.
-5. **Unterwasserpflanzen:** Sie wachsen ganz unter Wasser. Nur ihre Blüten schauen heraus.
-
-**Gefährlich:** Der Wasserschierling ist tödlich giftig. Er riecht nach Sellerie. Fass am Wasser keine Pflanzen an und iss nichts davon!
-
-**Geschützt:** Seerose, Teichrose, Schwertlilie und viele andere Pflanzen am Wasser sind geschützt. Du darfst sie anschauen, aber nicht abpflücken.
-
-**Fremdlinge:** Das Drüsige Springkraut kommt aus dem Himalaya und die Kanadische Wasserpest aus Nordamerika. Sie breiten sich bei uns stark aus.
-
-**Mit der Lupe:** Betrachte Blüten und Blätter genau. Zähle, wie viele Blütenfarben du am Ufer findest!
-
 ## Bilder
 ![Pflanzenzonen an einem Teich: Röhricht und Gehölze](sachunterricht/gewaesser-tpw/wasserpflanzen/pflanzenzonen-teich.webp)
 ![Teich, fast ganz mit Wasserpflanzen bedeckt](sachunterricht/gewaesser-tpw/wasserpflanzen/teich-wasserpflanzen.webp)
@@ -222,22 +205,6 @@ Am Ufer eines Teiches wachsen Pflanzen in Streifen, von trocken nach nass:
 ![Echte Brunnenkresse](sachunterricht/tpw/pflanzen/echte-brunnenkresse.webp)
 ![Torfmoos](sachunterricht/tpw/pflanzen/torfmoos.webp)
 ![Drüsiges Springkraut](sachunterricht/tpw/pflanzen/druesiges-springkraut.webp)
-
-## Aufgaben
-- ★ Nenne drei Pflanzen, die am oder im Wasser wachsen. => z. B. Schilf, Seerose, Weide, Rohrkolben
-- ★ Richtig oder falsch: Seerosen schwimmen frei und haben keine Wurzeln. => falsch, sie wurzeln im Schlamm
-- ★ Welche Pflanze am Wasser ist tödlich giftig? => der Wasserschierling
-- ★ Richtig oder falsch: Man darf Seerosen und Schwertlilien am Teich pflücken. => falsch, viele Wasserpflanzen sind geschützt
-- ★★ Ordne die Pflanzenstreifen vom Land zum Wasser: Schilf, Erlen, Seerosen, Seggen, Unterwasserpflanzen. => Erlen/Weiden, Seggen, Schilf, Seerosen (Schwimmblätter), Unterwasserpflanzen
-- ★★ Was sind Schwimmblattpflanzen? Nenne zwei Beispiele. => Pflanzen mit Blättern auf der Wasseroberfläche, z. B. Weiße Seerose, Gelbe Teichrose
-- ★★ Richtig oder falsch: Die Kleine Wasserlinse ist eine Alge. => falsch, sie ist eine winzige Blütenpflanze
-- ★★ Wo wächst die Echte Brunnenkresse? => in kühlen, schnell fließenden Bächen und an Quellen
-- ★★ Welches Moos bildet im Hochmoor den Torf? => das Torfmoos
-- ★★ Warum haben Schwarz-Erlen und Weiden am Ufer keine Probleme mit Hochwasser? => sie vertragen Überflutung und Staunässe
-- ★★★ Das Drüsige Springkraut und die Kanadische Wasserpest sind „Fremdlinge“. Woher kommen sie? => Springkraut: westlicher Himalaya; Wasserpest: Nordamerika
-- ★★★ Warum sind Unterwasserpflanzen für Tiere im Teich wichtig? => sie sind Nahrung, erzeugen Sauerstoff (z. B. Laichkräuter), bieten Kinderstube für Fische (Schwimmendes Laichkraut)
-- ★★★ Wie unterscheidest du Schilf und Rohr-Glanzgras? => Schilf: Haarkranz am Blattgrund; Rohr-Glanzgras: Blatthäutchen, kein Haarkranz
-- ★★★ Ordne zu: weiß, gelb, rot, blau-violett – welche Farbe haben Wasserschierling, Sumpf-Dotterblume, Blut-Weiderich? => weiß; gelb; rot (purpurrot)
 
 ## Versuche
 ### Pflanzen mit der Lupe betrachten

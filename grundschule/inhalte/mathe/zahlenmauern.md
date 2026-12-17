@@ -43,26 +43,8 @@ Innen liegen Plättchen oder Zahlen in den drei Feldern, außen steht die Summe 
 - Beim Rückwärtsrechnen in der Mauer wird addiert statt subtrahiert. [[ohne Beleg]]
 - Entdeckerpäckchen werden gerechnet, aber das Muster wird nicht beschrieben. [[ohne Beleg]]
 
-## Für Kinder
-In einer **Zahlenmauer** ergeben zwei Steine, die nebeneinander liegen, zusammen die Zahl im Stein darüber.
-
-Rechne die **Entdecker-Päckchen** und schau genau hin: Was verändert sich? Warum ist das so?
-
 ## Bilder
 ![Zahlenmauer](mathe/zahlenmauer.svg)
-
-## Aufgaben
-- ★ Zahlenmauer mit den Grundzahlen 6, 4 und 3. Wie lautet die Deckzahl? => 17 (10 und 7)
-- ★ Rechne: 4 + 1, 5 + 2, 6 + 3, 7 + 4. Setze fort. => 5, 7, 9, 11; 8 + 5 = 13 (das Ergebnis wird immer um 2 größer)
-- ★ Ergänze die Mauer: oben 10, unten links 4. Was steht rechts? => 6
-- ★★ Rechne: 5 + 7, 4 + 8, 3 + 9, 2 + 10. Was fällt dir auf? => immer 12: die erste Zahl wird um 1 kleiner, die zweite um 1 größer
-- ★★ Grundzahlen 2, 3, 5: Wie musst du sie legen, damit die Deckzahl am größten wird? => 5 in die Mitte: 2, 5, 3 → 7 und 8 → 15
-- ★★ Finde alle zweistöckigen Zahlenmauern mit der Deckzahl 7. => 7+0, 6+1, 5+2, 4+3, 3+4, 2+5, 1+6, 0+7
-- ★★ Zahlenkette mit den Startzahlen 6 und 2. => 6, 2, 8, 10, 18
-- ★★ Rechendreieck: Außenzahlen 7, 9, 10. Innenzahlen? => 3, 4, 6
-- ★★★ Die linke Grundzahl wird um 1 größer. Was passiert mit der Deckzahl einer Dreiermauer? => Sie wird um 1 größer.
-- ★★★ Die mittlere Grundzahl wird um 1 größer. Was passiert mit der Deckzahl? => Sie wird um 2 größer, weil die mittlere Grundzahl zweimal in der Deckzahl steckt.
-- ★★★ Finde eine Zahlenkette mit der Zielzahl 50. => z. B. 10, 10, 20, 30, 50 (2a + 3b = 50)
 
 ## Unterrichtsideen
 ### Aus PIKAS

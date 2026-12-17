@@ -49,26 +49,9 @@ Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“)
 - Zahlwörter wie „dreihundertfünf“ werden als 3005 notiert. [[ohne Beleg]]
 - Beim Weiterzählen über Hunderter: Auf 299 folgt „2100“ statt 300. [[ohne Beleg]]
 
-## Für Kinder
-**10 Hunderter** sind **1 Tausender**. Die Zahl **463** hat 4 Hunderter, 6 Zehner und 3 Einer.
-
-Steht eine **0** in der Zahl, ist an dieser Stelle nichts. Bei **305** gibt es keine Zehner.
-
 ## Bilder
 ![Hunderter, Zehner, Einer als Material](mathe/tausenderbuch.svg)
 ![Stellenwerttafel](mathe/stellenwerttafel.svg)
-
-## Aufgaben
-- ★ Schreibe als Zahl: 5 H, 2 Z, 8 E. => 528
-- ★ Zerlege in Hunderter, Zehner und Einer: 527, 314, 692. => 500 + 20 + 7, 300 + 10 + 4, 600 + 90 + 2
-- ★ Nenne Nachbarzehner und Nachbarhunderter von 423. => 420 und 430; 400 und 500
-- ★★ 2 H, 13 Z, 5 E – welche Zahl ist das? => 335
-- ★★ Ordne: 504, 450, 405, 540, 454. => 405, 450, 454, 504, 540
-- ★★ Welche Zahl liegt genau in der Mitte zwischen 300 und 400? => 350
-- ★★ Bilde aus den Ziffern 3, 0, 7 die größte und die kleinste dreistellige Zahl. => 730 und 307
-- ★★★ Lege Zahlen mit genau 7 Teilen in eine dreistellige Stellenwerttafel. Wie viele findest du? => 36 (z. B. 700, 610, 601, …, 7)
-- ★★★ Lege 9, 18, 27, 36 mit Würfelmaterial. Wie viele Teile brauchst du? => immer 9 Teile
-- ★★★ Wie viele Zehner hat 1000? Wie viele Einer? => 100 Zehner, 1000 Einer
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkbzl1000 1–2]] [[pkbkzl 2–12]]

@@ -71,23 +71,8 @@ Auch Kinder sollen anderen vorlesen: kleineren Kindern, Eltern, Senioren. Das sc
 ### Weitere
 - Raten von Wortendungen. [[ohne Beleg]]
 
-## Für Kinder
-Lies einen Text **mehrmals** – jedes Mal wirst du schneller und besser.
-
-Beim Vorlesen hebst du die Stimme bei einem **Fragezeichen**. Mach bei einem **Punkt** eine kleine Pause.
-
 ## Bilder
 ![Vorlesen](deutsch/vorlesen.svg)
-
-## Aufgaben
-- ★ Lies einen kurzen Text dreimal. Wann klappt es am besten? => individuell
-- ★ Lies einen Satz als Frage und als Aussage: Du kommst morgen. => Betonungsübung
-- ★★ Lesetandem: Lest 10 Minuten gemeinsam. => Partnerverfahren
-- ★★ Markiere Pausen und Betonungen in einem Gedicht. => individuell
-- ★★ Wie viele Wörter schaffst du in einer Minute? Miss nach einer Woche erneut. => individuell
-- ★★★ Lies eine Stelle mit verschiedenen Figurenstimmen vor. => individuell
-- ★★★ Bereite einen Text für den Vorlesewettbewerb vor. => individuell
-- ★★★ Nimm dich beim Vorlesen auf und beurteile dich selbst. => individuell
 
 ## Unterrichtsideen
 - **Lesetandems** mindestens dreimal pro Woche für 15 bis 20 Minuten. [[lsb 27]] [[mat lsb:4]]

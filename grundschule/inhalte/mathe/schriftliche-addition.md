@@ -61,26 +61,8 @@ Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit dr
 ### Weitere
 - Fehler beim Einspluseins, z. B. durch zählendes Rechnen (Ergebnis um eins zu groß oder zu klein). [[pkbmsk7a 137]]
 
-## Für Kinder
-Schreibe die Zahlen genau **untereinander**: Einer unter Einer, Zehner unter Zehner.
-
-Fang **rechts** an. Sind es 10 oder mehr, schreibst du die **kleine 1** in die nächste Spalte – das ist der **Übertrag**.
-
 ## Bilder
 ![457 + 368 schriftlich](mathe/schriftlich-plus.svg)
-
-## Aufgaben
-- ★ 264 + 712 => 976
-- ★ 572 + 354 => 926
-- ★★ 347 + 125 => 472
-- ★★ 438 + 357 => 795
-- ★★ 689 + 234 => 923
-- ★★ 374 + 567 => 941
-- ★★ 1697 + 85 => 1782
-- ★★ Finde den Fehler: 241 + 582 = 723. => Der Übertrag fehlt; richtig: 823
-- ★★★ Lege mit den Ziffernkarten 1 bis 6 zwei dreistellige Zahlen. Wie wird die Summe möglichst klein? => z. B. 135 + 246 = 381 (kleine Ziffern vorne)
-- ★★★ Finde eine Aufgabe mit der Summe 1000 aus sechs verschiedenen Ziffernkarten 1 bis 9. => z. B. 321 + 679 (Einer ergeben 10, Zehner und Hunderter je 9)
-- ★★★ Warum kann man mit allen neun Ziffernkarten (drei dreistellige Zahlen) nie genau 1000 treffen? => 1000 ist kein Vielfaches von 9; am nächsten liegen 999 und 1008
 
 ## Unterrichtsideen
 ### Aus PIKAS

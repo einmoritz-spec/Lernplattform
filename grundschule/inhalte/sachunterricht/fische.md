@@ -154,17 +154,6 @@ Wer angeln will, braucht einen **Fischereischein** (meist nach einer Prüfung) u
 - „Plattfische sind von Anfang an flach.“ – Die Larven sind symmetrisch, erst später wird der Körper platt.
 - „Regenbogenforellen sind heimisch.“ – Sie stammen aus Nordamerika; die Bachforelle ist die heimische Forelle.
 
-## Für Kinder
-**Fische** atmen mit **Kiemen**. Damit holen sie den Sauerstoff aus dem Wasser, den sie zum Leben brauchen. Die **Forelle** braucht besonders viel davon. Sie lebt nur in kaltem, schnell fließendem Wasser. Der **Karpfen** kommt mit weniger Sauerstoff aus und lebt auch in warmem Wasser.
-
-Im **Winter** gehen viele Fische in die Tiefe des Sees. Dort ist es nie kälter als 4 Grad. Sie bewegen sich kaum und fressen nur wenig. Manche, wie die Schleie, werden ganz starr.
-
-Der **Hecht** ist ein Räuber. Er versteckt sich im Pflanzendickicht und schnappt zu. Der **Karpfen** wühlt im Schlamm nach Futter.
-
-Fische legen **Laich** (Eier). Manche Männchen bauen ein Nest, zum Beispiel der **Stichling**, und passen auf die Eier auf.
-
-Der **Lachs** schlüpft im Fluss, lebt im Meer und schwimmt zum Laichen zurück zum Fluss. Der **Aal** macht es umgekehrt. Staudämme sind für beide ein Hindernis. **Fischtreppen** helfen ihnen.
-
 ## Bilder
 ![Bachforelle](sachunterricht/tpw/fische/bachforelle.webp)
 ![Regenbogenforelle](sachunterricht/tpw/fische/regenbogenforelle.webp)
@@ -178,21 +167,6 @@ Der **Lachs** schlüpft im Fluss, lebt im Meer und schwimmt zum Laichen zurück 
 ![Groppe](sachunterricht/tpw/fische/groppe.webp)
 ![Scholle](sachunterricht/tpw/fische/scholle.webp)
 ![Hering](sachunterricht/tpw/fische/hering.webp)
-
-## Aufgaben
-- ★ Womit atmen Fische? => Mit Kiemen: Sie holen den Sauerstoff aus dem Wasser.
-- ★ Richtig oder falsch: Die Forelle braucht mehr Sauerstoff im Wasser als der Karpfen. => Richtig. Forellen brauchen kaltes, sauerstoffreiches Wasser.
-- ★ Wie heißt der heimische Fisch mit roten Punkten auf den Flanken? => Bachforelle.
-- ★ Richtig oder falsch: Im Winter schlafen alle Fische tief im Schlamm. => Falsch. Die meisten bleiben wach und bewegen sich nur wenig; einige (z. B. Schleie) verfallen in Winterstarre.
-- ★★ Wo halten sich viele Fische im Winter im See auf? Warum? => In tieferen Zonen; dort ist das Wasser etwa 4 °C warm und kältere Oberfläche kann gefrieren.
-- ★★ Nenne zwei Raubfische und einen Fisch, der im Schlamm nach Würmern sucht. => z. B. Hecht, Zander; Karpfen oder Schleie.
-- ★★ Wie unterscheidet sich der Weg von Lachs und Aal? => Lachs: Fluss → Meer → zurück zum Fluss zum Laichen. Aal: wächst im Fluss und wandert zum Laichen ins Meer (Sargassosee).
-- ★★ Richtig oder falsch: Stichlings-Männchen bauen ein Nest und bewachen die Eier. => Richtig.
-- ★★ Wozu dienen Fischtreppen? => Sie helfen Wanderfischen, Wehre und Staustufen zu überwinden.
-- ★★★ Ordne zu: Bachforelle, Barbe, Brachse. Welche Fischregion (Forellen-, Barben-, Brachsenregion) ist ihr Leitfisch? => Bachforelle: Forellenregion (kalt, sauerstoffreich); Barbe: Barbenregion; Brachse: Brachsenregion (langsam, warm, schlammig).
-- ★★★ Warum findet man Bachforellen nur in kalten Gewässern? => Sie brauchen viel Sauerstoff (7–8 mg/l); kaltes Wasser enthält mehr davon, und sie überleben nur in Wasser, das sich nie über 20 °C erwärmt.
-- ★★★ Was ist ein Plattfisch? Nenne zwei. => Ein Fisch, dessen beide Augen auf einer Körperseite liegen und der am Boden lebt, z. B. Scholle, Flunder, Seezunge, Steinbutt.
-- ★★★ Woran erkennt man die Regenbogenforelle, und was kann sie besser als die Bachforelle? => Violettes „Regenbogenband“ auf den Flanken; sie verträgt wärmeres Wasser und braucht weniger Verstecke. Sie stammt aus Nordamerika.
 
 ## Versuche
 ### Warmes Wasser enthält weniger Gas

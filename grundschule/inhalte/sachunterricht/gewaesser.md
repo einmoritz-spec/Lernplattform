@@ -248,15 +248,6 @@ Text: Im Sturzflug greift er Fische und taucht dabei bis zu einen Meter tief. Se
 - Wasserläufer werden für Spinnen gehalten (Insekt mit 6 Beinen).
 - Der Flussbarsch lebe nur in Flüssen – er lebt auch in Seen und Teichen.
 
-## Für Kinder
-Es gibt Wasser, das **steht**, und Wasser, das **fließt**. Ein **Teich** und ein **See** stehen, ein **Bach** und ein **Fluss** fließen.
-
-Am Teich wächst **Schilf**, auf dem Wasser schwimmt die **Seerose**, und Frösche quaken. Im Bach lebt die **Forelle**, im Meer schmeckt das Wasser salzig.
-
-Jedes Tier braucht das Wasser, das zu ihm passt: kalt oder warm, mit viel oder wenig Luft zum Atmen, süß oder salzig.
-
-Aus einem **Froschei** wird eine **Kaulquappe** – und daraus ein kleiner **Frosch**!
-
 ## Bilder
 ![Teich mit Zu- und Ablauf](sachunterricht/gewaesser-tpw/gewaesser/teich-zu-ablauf.webp)
 ![Kleiner Gebirgsbach: Fließgewässer transportieren Wasser](sachunterricht/gewaesser-tpw/gewaesser/bachkaskade.webp)
@@ -290,22 +281,6 @@ Aus einem **Froschei** wird eine **Kaulquappe** – und daraus ein kleiner **Fro
 ![Moorfrosch](sachunterricht/gewaesser/moorfrosch.webp)
 ![Kammmolch](sachunterricht/gewaesser/kammmolch.webp)
 ![Bach-Quellkraut](sachunterricht/gewaesser/bach-quellkraut.webp)
-
-## Aufgaben
-- ★ Nenne drei Tiere am Teich. => z. B. Frosch, Libelle, Ente
-- ★ Stehendes oder fließendes Gewässer: Bach, See, Fluss, Teich? => fließend, stehend, fließend, stehend
-- ★ Richtig oder falsch: Ein Bach fließt, ein Teich steht. => richtig
-- ★ Ordne die Entwicklung des Frosches. => Laich, Kaulquappe, Kaulquappe mit Beinen, Jungfrosch, Frosch
-- ★★ Richtig oder falsch: Ein Teich ist immer von allein entstanden. => falsch; Teiche hat der Mensch angelegt, Weiher sind natürlich entstanden
-- ★★ Wie atmet eine Kaulquappe, wie ein Frosch? => mit Kiemen; mit Lunge (und Haut)
-- ★★ Warum kann der Wasserläufer auf dem Wasser laufen? => Oberflächenspannung und wasserabweisende Härchen
-- ★★ Welcher Fluss fließt durch deine Region? => individuell
-- ★★ Nenne die drei Zonen eines Sees. => Uferregion, Freiwasserzone, Tiefenzone
-- ★★ Richtig oder falsch: Eine Meeresschnecke kann im Süßwassersee leben. => falsch; Meerestiere brauchen Salzwasser
-- ★★ Welches Wasser hat mehr Luft zum Atmen für Fische, warmes oder kaltes? => kaltes Wasser
-- ★★★ Lachs und Aal wandern. Was ist der Unterschied? => Der Lachs schlüpft im Fluss und wächst im Meer auf; der Aal wächst im Fluss auf und laicht im Meer (Sargassosee).
-- ★★★ Was passiert in einem See, wenn die Raubfische fehlen? => Kleinfische vermehren sich, fressen Wasserflöhe; Algen wuchern, Sauerstoffmangel.
-- ★★★ Warum werden an Straßen im Frühling Krötenzäune aufgestellt? => Kröten wandern zu ihren Laichgewässern und werden sonst überfahren.
 
 ## Versuche
 ### Oberflächenspannung

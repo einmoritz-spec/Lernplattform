@@ -85,20 +85,8 @@ Der Lehrplan 2026 unterscheidet zwei Arten von Kriterien: [[ohne Beleg]]
 - Nur das fertige Produkt bewerten und den Arbeitsprozess übersehen. [[ohne Beleg]]
 - Rückmeldungen wie „schön“ oder „doof“ ohne Begründung. [[ohne Beleg]]
 
-## Für Kinder
-Wenn du dein Werkstück zeigst, erzählst du: Was hast du gebaut, wie bist du vorgegangen, was war schwierig? Beim Bewerten schaust du auf vorher vereinbarte Punkte, zum Beispiel: „Sind die Kanten genau?“ oder „Habe ich ordentlich gearbeitet?“
-
 ## Bilder
 ![Einschätzbogen mit Kriterien](werken/bewerten.svg)
-
-## Aufgaben
-- ★ Nenne etwas, das dir an deinem Werkstück gut gelungen ist. => individuelle Antwort, z. B. gerade geschnitten
-- ★ Was bedeutet „vollständig“? => Alle Teile sind da und befestigt.
-- ★★ Nenne ein prozessbezogenes Kriterium. => z. B. Werkzeuge richtig benutzt, Reihenfolge eingehalten, Ordnung am Platz
-- ★★ Nenne zwei Kriterien für die Funktionalität einer Leiter. => Höhe und Stabilität
-- ★★ Nenne zwei Kriterien für ein Fahrzeugmodell. => z. B. stabil, rollt gut, Räder gekontert, vollständig
-- ★★★ Formuliere eine hilfreiche Rückmeldung für ein anderes Kind. => z. B. „Deine Kanten sind sehr gerade. Beim Kleben könntest du weniger Klebstoff nehmen.“
-- ★★★ Warum bewertet man auch den Arbeitsprozess? => Weil man daran sieht, wie sorgfältig, selbstständig und sicher gearbeitet wurde – auch wenn das Ergebnis nicht perfekt ist.
 
 ## Unterrichtsideen
 ### Aus der Handreichung

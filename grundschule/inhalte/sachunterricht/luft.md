@@ -33,22 +33,8 @@ Menschen atmen Sauerstoff ein und Kohlenstoffdioxid aus. **Verbrennung** braucht
 - „Das Glas ist leer“ – es ist voller Luft.
 - Warme Luft „ist leichter“ ohne Bezug auf Ausdehnung.
 
-## Für Kinder
-**Luft** kannst du nicht sehen, aber spüren – als **Wind**. Luft braucht **Platz**: Drück ein Glas umgedreht ins Wasser – innen bleibt es trocken!
-
-**Warme Luft steigt nach oben.** Deshalb fliegt ein Heißluftballon.
-
 ## Bilder
 ![Luftballon und Wind](sachunterricht/luft.svg)
-
-## Aufgaben
-- ★ Wo spürst du Luft? => Wind, Atem, Föhn, Fahrradfahren
-- ★ Drücke ein umgedrehtes Glas ins Wasser. Was beobachtest du? => Wasser dringt kaum ein, Luft braucht Platz.
-- ★★ Stülpe einen Luftballon über eine leere Flasche und stelle sie in warmes Wasser. Was passiert? => Der Ballon richtet sich auf, die warme Luft dehnt sich aus.
-- ★★ Wozu brauchen wir Luft? => zum Atmen (Sauerstoff), Wind, Feuer
-- ★★ Baue ein Windrad und teste es draußen. => Bastelarbeit
-- ★★★ Was misst ein Barometer? => den Luftdruck
-- ★★★ Wie kann man die Luft sauber halten? => weniger Autofahren, Bäume pflanzen, Energie sparen
 
 ## Versuche
 ### Taschentuch im Glas

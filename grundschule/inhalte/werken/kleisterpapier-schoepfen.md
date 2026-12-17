@@ -36,20 +36,9 @@ Gestaltung: Blüten, Blätter, Fäden oder Farbe in die Pulpe geben; Formen mit 
 - Beim Schöpfen das Sieb schräg herausziehen – das Blatt wird ungleich dick.
 - Geschöpftes Papier zu früh vom Tuch lösen.
 
-## Für Kinder
-Beim **Kleisterpapier** streichst du bunten Kleister auf Papier und ziehst mit Kamm oder Fingern Muster hinein. Beim **Papierschöpfen** machst du aus altem Papier neues: Du tauchst ein Sieb in Papierbrei, hebst es heraus, legst die nasse Schicht auf ein Tuch und lässt sie trocknen.
-
 ## Bilder
 ![Kleisterpapier mit Mustern und Werkzeugen](werken/kleisterpapier.svg)
 ![Papierschöpfen mit Schöpfrahmen](werken/schoepfen.svg)
-
-## Aufgaben
-- ★ Womit kannst du Muster in den Kleister ziehen? => z. B. Kamm, Gabel, Finger, Schwamm
-- ★ Woraus machen wir beim Papierschöpfen neues Papier? => aus Altpapier
-- ★★ Ordne: schöpfen, einweichen, trocknen, pressen, pürieren, gautschen. => einweichen, pürieren, schöpfen, gautschen, pressen, trocknen
-- ★★ Wozu verwendet man Kleisterpapier? => als Bezugspapier für Mappen, Bücher, Schachteln
-- ★★★ Warum muss das Sieb waagrecht aus dem Wasser kommen? => damit sich die Fasern gleichmäßig verteilen und das Blatt überall gleich dick wird
-- ★★★ Warum ist Papierschöpfen aus Altpapier gut für die Umwelt? => Altpapier wird wiederverwertet, es braucht kein neues Holz.
 
 ## Versuche
 ### Welches Altpapier eignet sich?

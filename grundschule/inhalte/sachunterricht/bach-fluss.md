@@ -159,21 +159,6 @@ Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Die
 - „Im Kurvenaußenrand ist es flach.“ – Außen (Prallhang) ist es tiefer und steiler, innen (Gleithang) flacher und sandig.
 - „Ein Fluss ist überall naturnah.“ – In Mitteleuropa gibt es keinen Fluss mehr, der von der Quelle bis zur Mündung naturnah ist.
 
-## Für Kinder
-Jeder Bach und Fluss fängt an einer **Quelle** an. Dort kommt Wasser aus dem Boden. Es ist das ganze Jahr über kühl, etwa 6 bis 10 Grad.
-
-Danach wird der Bach breiter und tiefer. Man sagt: **Oberlauf**, **Mittellauf** und **Unterlauf**. Am Ende fließt der Fluss in einen größeren Fluss, einen See oder ins Meer. Das ist die **Mündung**.
-
-Im kalten, schnellen Bach lebt die **Forelle**. Weiter unten wird das Wasser langsamer, wärmer und trüber. Dort leben andere Fische, zum Beispiel Barbe und Brachsen, und an der Mündung die Flunder.
-
-Im schnellen Wasser müssen sich die Tiere festhalten. Manche haben **Saugnäpfe** oder **Haken**, manche sind **ganz flach** und manche verstecken sich **unter Steinen**, wo das Wasser langsamer ist.
-
-In einer Kurve fließt das Wasser außen schneller. Dort nagt es am Ufer, und es wird tief. Innen fließt es langsamer, und es bleibt Sand liegen.
-
-Bei viel Regen kann ein Bach zum **Hochwasser** werden. Es ist braun, weil es viel Sand und Schlamm mitträgt. Zu viel Hochwasser kann gefährlich sein: Geh nie allein an einen Bach, wenn viel Wasser kommt. [[ohne Beleg]]
-
-Wenn man einen Fluss mit einer Staustufe aufstaut, kommen Fische wie der Lachs nicht mehr zu ihren Laichplätzen. Eine **Fischtreppe** kann helfen.
-
 ## Bilder
 ![Gebirgsfluss Bregenzerach](sachunterricht/gewaesser-tpw/bach-fluss/gebirgsfluss-bregenzerach.webp)
 ![Quellbach mit Sumpfdotterblume](sachunterricht/gewaesser-tpw/bach-fluss/quellbach-dotterblume.webp)
@@ -189,22 +174,6 @@ Wenn man einen Fluss mit einer Staustufe aufstaut, kommen Fische wie der Lachs n
 ![Hochwasser in einem Gebirgsfluss](sachunterricht/gewaesser-tpw/bach-fluss/hochwasser-gebirgsfluss.webp)
 ![Stauwehr an der Weißach](sachunterricht/gewaesser-tpw/bach-fluss/stauwehr-weissach.webp)
 ![Köcherlose Köcherfliegenlarve](sachunterricht/gewaesser-tpw/bach-fluss/koecherlose-koecherfliegenlarve.webp)
-
-## Aufgaben
-- ★ Wo beginnt jeder Bach und jeder Fluss? => An einer Quelle. Dort tritt Grundwasser aus dem Boden.
-- ★ Richtig oder falsch: Quellwasser ist im Sommer sehr warm. => Falsch. Es ist das ganze Jahr kühl, meist 6–10 °C.
-- ★ Bringe in die richtige Reihenfolge: Mündung, Unterlauf, Quelle, Mittellauf, Oberlauf. => Quelle, Oberlauf, Mittellauf, Unterlauf, Mündung
-- ★ Welcher Fisch ist der Leitfisch im kalten Gebirgsbach? => die Bachforelle
-- ★★ Wo fließt ein Bach schneller: in der Mitte oder am Rand? => In der Mitte. Am Rand und am Boden bremst die Reibung das Wasser.
-- ★★ Nenne zwei Tricks, mit denen Bachtiere nicht weggespült werden. => z. B. Haftscheiben, Saugnäpfe oder Haken; ein flacher Körper; Verstecke unter Steinen; Steinchen als Beschwerung im Köcher
-- ★★ Wo wird ein Fluss in einer Kurve tiefer, außen oder innen? => Außen (Prallhang): Dort wäscht das Wasser das Ufer aus und es entstehen Steilufer und tiefe Stellen. Innen (Gleithang) bleibt Sand liegen.
-- ★★ Richtig oder falsch: Wenn ein kleiner Bach austrocknet, sind alle Tiere darin tot. => Falsch. Viele Kleinlebewesen ziehen sich in die Lücken zwischen den Kieseln unter dem Bachbett zurück, wo noch Wasser ist. Fische müssen in Abschnitte mit Wasser fliehen.
-- ★★ Warum ist ein Fluss bei Hochwasser braun? => Das schnelle Wasser trägt viel feinen Sand, Ton und Schlamm mit.
-- ★★ Warum kommen Lachse manchmal nicht zu ihren Laichplätzen? => Wehre und Staustufen versperren den Weg. Fischtreppen können helfen.
-- ★★ Richtig oder falsch: Es gibt eine genaue Größe, ab der ein Bach ein Fluss heißt. => Falsch. Der Übergang ist fließend. Oft rechnet man grob ab etwa 5 m Breite.
-- ★★★ Wie können Überschwemmungsflächen am Fluss helfen? => Sie halten bei Hochwasser Wasser zurück und geben es langsam wieder ab. Das Hochwasser flussabwärts wird kleiner.
-- ★★★ Bringe die Fische in die Reihenfolge von der Quelle bis zur Mündung: Brachsen, Bachforelle, Flunder, Barbe, Äsche. => Bachforelle, Äsche, Barbe, Brachsen, Flunder
-- ★★★ Warum fliegen erwachsene Eintagsfliegen vor der Eiablage ein Stück flussaufwärts? => Als Larven werden sie flussabwärts getrieben. Beim Zurückfliegen gleichen sie das wieder aus.
 
 ## Versuche
 ### Fluss im Sandkasten: Prallhang und Gleithang

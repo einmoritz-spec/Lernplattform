@@ -39,25 +39,8 @@ Ein Würfel mit 1 cm Kantenlänge hat den Rauminhalt 1 cm³; ein Quader mit 4 cm
 - Es wird angenommen, größere Fläche bedeute immer größeren Umfang. [[ohne Beleg]]
 - Einheiten werden verwechselt (cm statt cm²). [[ohne Beleg]]
 
-## Für Kinder
-Der **Flächeninhalt** zeigt, wie viele Kästchen in eine Figur passen. Der **Umfang** ist der Weg einmal ganz außen herum.
-
-Wenn du um einen Garten einen **Zaun** baust, brauchst du den Umfang. Wenn du ihn mit Rasen belegst, brauchst du den Flächeninhalt.
-
 ## Bilder
 ![Fläche und Umfang am Kästchenrechteck](mathe/flaeche.svg)
-
-## Aufgaben
-- ★ Zähle die Kästchen in einem Rechteck mit 5 Reihen zu je 3 Kästchen. => 15
-- ★ Wie lang ist der Umfang eines Quadrats mit 4 cm Seitenlänge? => 16 cm
-- ★ Zeichne drei verschiedene Figuren aus je 6 Kästchen. => individuell; alle haben denselben Flächeninhalt
-- ★★ Ein Rechteck ist 7 cm lang und 3 cm breit. Fläche und Umfang? => 21 cm², 20 cm
-- ★★ Lege mit 12 Plättchen alle möglichen Rechtecke. Welches hat den kleinsten Umfang? => 1 × 12 (26), 2 × 6 (16), 3 × 4 (14) – 3 × 4
-- ★★ Ein Garten 8 m × 5 m soll eingezäunt werden. Wie viel Zaun? => 26 m
-- ★★ Lege zwei Figuren aufeinander. Welche ist größer? Wie kannst du es prüfen, wenn sie nicht genau übereinanderpassen? => zerschneiden und neu legen oder mit Einheitsquadraten auslegen und zählen
-- ★★★ Zeichne zwei Figuren mit gleichem Umfang, aber verschiedener Fläche. => z. B. 3 × 3 (Fläche 9, Umfang 12) und 5 × 1 (Fläche 5, Umfang 12)
-- ★★★ Ein Quadrat hat den Umfang 36 cm. Wie groß ist seine Fläche? => Seite 9 cm, Fläche 81 cm²
-- ★★★ Wie viele Würfel brauchst du für einen Quader 4 × 3 × 2? => 24
 
 ## Unterrichtsideen
 ### Aus PIKAS

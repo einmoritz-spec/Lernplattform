@@ -149,27 +149,9 @@ Zur Geschichte: Organisierte Löschmannschaften gab es schon früh (in Hamburg d
 - „Ich verstecke mich, da bin ich sicher.“ Feuer und Rauch finden einen; versteckte Kinder werden nicht gefunden.
 - Bei der Probe zum Sammelplatz rennen oder einen Wettlauf daraus machen.
 
-## Für Kinder
-Feuer braucht **brennbares Material**, **Sauerstoff** und die richtige **Zündtemperatur**. Fehlt eins, geht es aus.
-
-Wenn es brennt: **raus**, Tür zu, nicht verstecken, Spielsachen bleiben da. Erwachsene rufen oder **112** wählen. Bei Rauch **kriechen**, denn unten ist die Luft länger gut.
-
 ## Bilder
 ![Flamme](sachunterricht/feuer.svg)
 ![Verbrennungsdreieck](sachunterricht/feuer/verbrennungsdreieck.webp)
-
-## Aufgaben
-- ★ Was braucht ein Feuer zum Brennen? => brennbares Material, Sauerstoff, Zündtemperatur
-- ★ Welche Nummer hat die Feuerwehr? => 112
-- ★ Wo ist die Sammelstelle deiner Schule bei Feueralarm? => individuell
-- ★★ Warum geht eine Kerze unter einem Glas aus? => Die Flamme braucht Sauerstoff; ist er verbraucht, erlischt sie.
-- ★★ Unter welchem Glas brennt die Kerze am längsten: klein, mittel oder groß? => Unter dem großen Glas, dort ist am meisten Sauerstoff.
-- ★★ Wie verhältst du dich, wenn es in deinem Zimmer brennt? => Raus, Tür schließen, nicht verstecken, Spielsachen lassen, Erwachsene rufen oder 112
-- ★★ Wie lauten die fünf W beim Notruf? => Wer meldet? Wo ist es passiert? Was ist passiert? Wie viele sind betroffen? Warten!
-- ★★ Wie löscht man brennendes Fett in einem Topf? => Einen Deckel daraufgeben (nie Wasser).
-- ★★★ Warum darf man brennendes Fett nicht mit Wasser löschen? => Das Wasser verdampft schlagartig und reißt brennendes Fett mit; es entsteht eine Feuersäule (Fettexplosion).
-- ★★★ Warum gehört ein Rauchwarnmelder an die Decke und nicht ins Bad? => Rauch steigt nach oben; Wasserdampf im Bad würde ihn auslösen.
-- ★★★ Was kannst du tun, wenn Rauch deinen Fluchtweg versperrt? => Tür schließen, Türschlitz abdichten, am Fenster rufen und winken.
 
 ## Versuche
 ### Welche Kerze brennt am längsten? [[lfr 50–52]]

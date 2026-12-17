@@ -57,19 +57,8 @@ Auf festem Karton mit Bastelkleber arbeiten; Fäden nicht spannen, sondern aufle
 - Beim Zopf zweimal dieselbe Seite nehmen. [[ohne Beleg]]
 - Zu dünne Fäden für Anfänger. [[ohne Beleg]]
 
-## Für Kinder
-Beim **Kordeldrehen** drehst du einen langen Faden, bis er sich kringelt. Dann legst du ihn in der Mitte zusammen – und er dreht sich von selbst zu einer festen Schnur. Beim **Zopf** legst du immer abwechselnd rechts und links einen Strang über die Mitte.
-
 ## Bilder
 ![Überhandknoten, Kordel und Dreier-Zopf](werken/knoten.svg)
-
-## Aufgaben
-- ★ Was legst du beim Zopf immer in die Mitte? => abwechselnd den rechten und den linken Strang
-- ★ Wozu braucht man einen Endknoten? => damit der Faden beim Nähen nicht durch den Stoff rutscht
-- ★★ Wie lang muss der Faden für eine Kordel von 20 cm etwa sein? => etwa 60 cm (dreimal so lang)
-- ★★ Wie verlängerst du einen zu kurzen Faden? => die beiden Fäden mit einem Überhandknoten zusammenknoten
-- ★★★ Warum dreht sich die Kordel von selbst zusammen? => Der verdrehte Faden will sich zurückdrehen; die beiden Hälften verdrehen sich dabei umeinander.
-- ★★★ Beschreibe einem anderen Kind, wie man eine Schleife bindet. => individuelle Beschreibung mit Knoten, Schlaufe, herumführen, durchziehen
 
 ## Versuche
 ### Wie fest ist eine Kordel?

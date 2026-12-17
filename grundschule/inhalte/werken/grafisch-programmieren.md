@@ -45,20 +45,8 @@ Mit digitalen Geräten wird **verantwortungsvoll** umgegangen: Geräte schonen, 
 - Schleife vergessen – das Programm läuft nur einmal.
 - Bei einem Fehler alles löschen, statt Schritt für Schritt zu testen.
 
-## Für Kinder
-Beim grafischen Programmieren steckst du **Blöcke** wie Puzzleteile zusammen. Jeder Block ist ein Befehl. Mit einer **Schleife** wiederholt sich etwas immer wieder, mit **wenn-dann** reagiert dein Programm auf eine Taste oder auf Licht. Probiere aus, teste und verbessere!
-
 ## Bilder
 ![Minicomputer mit LED-Feld und Programmblöcken](werken/programmieren.svg)
-
-## Aufgaben
-- ★ Was ist ein Programmierblock? => ein Befehl, den man wie ein Puzzleteil anstecken kann
-- ★ Was macht eine Schleife? => Sie wiederholt Befehle.
-- ★★ Ein Herz soll immer blinken. Welche Blöcke brauchst du? => dauerhaft wiederholen, Herz zeigen, warten, löschen, warten
-- ★★ Nenne Eingabe und Ausgabe bei einem Nachtlicht-Programm. => Eingabe: Lichtsensor, Ausgabe: LED
-- ★★★ Schreibe eine wenn-dann-Regel für einen elektronischen Würfel. => Wenn das Gerät geschüttelt wird, dann zeige eine Zufallszahl von 1 bis 6.
-- ★★★ Dein Programm blinkt nur einmal. Woran liegt das? => Die Befehle stehen nicht in einer Schleife.
-- ★★★ Warum lädst du keine Fotos deiner Freunde in fremde Programme? => Datenschutz: Die Fotos gehören den Freunden und könnten weitergegeben werden.
 
 ## Versuche
 ### Programm-Detektive

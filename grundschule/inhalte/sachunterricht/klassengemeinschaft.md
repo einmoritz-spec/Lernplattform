@@ -32,23 +32,8 @@ Der **Klassenrat** ist ein regelmäßiges Gremium: Anliegen sammeln, besprechen,
 - Regeln werden von oben vorgegeben und nicht verstanden.
 - Zu viele Regeln auf einmal.
 
-## Für Kinder
-In unserer Klasse halten wir **Regeln** ein, damit sich alle wohlfühlen.
-
-Jeder hat einen **Dienst**: Tafel putzen, Blumen gießen, austeilen. So hilft jeder mit!
-
 ## Bilder
 ![Klassengemeinschaft](sachunterricht/klasse.svg)
-
-## Aufgaben
-- ★ Welche Regeln gelten in eurer Klasse? => individuell
-- ★ Welchen Klassendienst machst du gern? => individuell
-- ★ Male, was du an deiner Klasse magst. => individuell
-- ★★ Formuliere eine Regel positiv: „Nicht schreien!“ => z. B. „Wir sprechen in ruhiger Stimme.“
-- ★★ Was kannst du tun, wenn zwei Kinder streiten? => Stopp sagen, Lehrkraft holen, zuhören, Lösung suchen
-- ★★ Was macht einen guten Freund aus? => individuell
-- ★★★ Spielt eine Streitschlichtung in Schritten nach. => Rollenspiel
-- ★★★ Gestaltet ein Plakat: Was ist bei uns allen gleich, was ist verschieden? => Projekt
 
 ## Unterrichtsideen
 - **Klassenvertrag** mit Unterschriften.

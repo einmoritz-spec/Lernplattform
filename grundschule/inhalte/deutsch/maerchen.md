@@ -33,24 +33,8 @@ Märchen erzählen von **Mut, Angst, Neid, Freundschaft und Gerechtigkeit**. Sie
 - Märchen werden mit Fabeln und Sagen verwechselt.
 - Beim Nacherzählen wird die Dreierstruktur vergessen.
 
-## Für Kinder
-Märchen beginnen oft mit **„Es war einmal …“**. Darin gibt es **Zauberei**, sprechende Tiere, gute und böse Figuren.
-
-Am Ende siegt fast immer **das Gute**.
-
 ## Bilder
 ![Märchenschloss](deutsch/maerchen.svg)
-
-## Aufgaben
-- ★ Nenne fünf Märchen, die du kennst. => z. B. Rotkäppchen, Hänsel und Gretel, Aschenputtel, Schneewittchen, Frau Holle
-- ★ Wer ist gut, wer ist böse in Rotkäppchen? => gut: Rotkäppchen, Großmutter, Jäger; böse: Wolf
-- ★ Ordne Bildkarten eines Märchens und erzähle es nach. => individuell
-- ★★ Finde Märchenmerkmale in „Frau Holle“. => Es war einmal, gute und faule Tochter, Zauber, Belohnung und Strafe, gutes Ende
-- ★★ Welche Zahl kommt in vielen Märchen vor? Nenne Beispiele. => 3 (drei Wünsche, drei Aufgaben), 7 (sieben Zwerge, sieben Geißlein)
-- ★★ Schreibe einen Märchenanfang mit „Es war einmal …“ => individuell
-- ★★★ Erzähle „Rotkäppchen“ aus der Sicht des Wolfs. => individuell
-- ★★★ Schreibe ein modernes Märchen, das in deiner Stadt spielt. => individuell
-- ★★★ Vergleiche ein Grimm-Märchen mit seiner Verfilmung. Was ist anders? => individuell
 
 ## Unterrichtsideen
 - **Märchenkoffer mit Requisiten zum Raten:** Gegenstände (Spindel, Apfel, Glasschuh) erkennen.

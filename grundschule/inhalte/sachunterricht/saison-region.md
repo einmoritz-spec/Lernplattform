@@ -67,22 +67,6 @@ Der Einstieg ins Thema Saison ist ein Kresseversuch: Samen nehmen Wasser auf, di
 - „Regional heißt: irgendwo in Deutschland.“ – Regional heißt: in deiner Nähe geerntet. [[akl 16]]
 - „Gewächshaus ist immer genauso gut wie Freiland.“ – Nur, wenn es mit Sonne oder Windenergie beheizt wird. [[ods 8]]
 
-## Für Kinder
-Jedes Obst hat seine **Saison**: Erdbeeren gibt es bei uns im Frühsommer, Pflaumen im Herbst. Im Winter wachsen hier keine Früchte – dann gibt es **Lageräpfel** und **Lagerbirnen**.
-
-Obst und Gemüse aus deiner **Nähe** hat einen kurzen Weg. Das ist gut fürs Klima und für die Bauern hier.
-
-## Aufgaben
-- ★ Was bedeutet „Saison“? => Die Zeit, in der ein Obst oder Gemüse bei uns reif ist und geerntet wird.
-- ★ Welches Obst wächst bei uns: Mirabellen, Ananas, Birnen, Mangos? => Mirabellen und Birnen
-- ★ Wie trägst du Äpfel umweltfreundlich nach Hause? => in einem Stoffbeutel oder Gemüsenetz
-- ★★ Lies im Obstkalender: In welchen Monaten gibt es bei uns besonders viele Kirschen? => im Juli (süße und saure Kirschen), saure Kirschen auch im August
-- ★★ Was ist Lagerobst? => Äpfel und Birnen, die über Winter gelagert werden, damit wir sie bis ins Frühjahr essen können
-- ★★ Welches Verkehrsmittel ist am besten fürs Klima: Fahrrad, Auto oder Flugzeug? => das Fahrrad
-- ★★ Was ist besser fürs Klima: lose Möhren aus Deutschland oder Bio-Möhren im Plastikbeutel aus Frankreich? => lose Möhren aus Deutschland
-- ★★★ Warum werden Mangos oft mit dem Flugzeug transportiert, Bananen aber mit dem Schiff? => Mangos verderben schnell; Flugzeuge stoßen besonders viel CO₂ aus.
-- ★★★ Stelle einen Obstsalat für den Winter aus heimischem Obst und Südfrüchten zusammen und begründe. => z. B. Lageräpfel, Lagerbirnen, Nüsse, faire Bananen, Mandarinen
-
 ## Versuche
 ### Was brauchen Samen zum Wachsen? [[mat ods:1]]
 Kresse auf drei Tellern: am Fenster und jeden Tag gießen, im dunklen Karton und gießen, am Fenster ohne Gießen. Eine Woche beobachten, malen oder fotografieren. Auch arbeitsteilig: eine Klassenhälfte Versuch 1, die andere Versuch 2, die Lehrkraft Versuch 3. [[ods 7]]

@@ -287,6 +287,7 @@
   /* wer bekommt die Tasten: das einzelne Werkzeug oder in der Anordnung die Karte im angefassten Feld */
   function fokusInstanz() {
     if (KL.aktiv === "blatt") return [...alle.values()][0];
+    if (KL.aktiv === "thema") return [...alle.values()].find(i => i.el.isConnected && i.el.closest(".kw-th-einbett")); // im Werkzeug „Thema“ eingebettet
     if (KL.aktiv !== "raster") return null;
     return [...alle.values()].find(i => i.el.closest(".kw-feld")?.classList.contains("fokus"));
   }

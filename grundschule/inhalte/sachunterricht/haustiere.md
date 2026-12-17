@@ -482,11 +482,6 @@ Besonders: freundlich und recht anspruchslos
 - Katzen bekommen Milch – viele bekommen davon Durchfall.
 - Ein wedelnder Schwanz heißt immer „freundlich“ – auf den ganzen Körper achten: Ohren, Blick, Haltung. [[ohne Beleg]]
 
-## Für Kinder
-Ein **Haustier** braucht jeden Tag Futter, frisches Wasser, Pflege und Zeit mit dir. Kaninchen, Meerschweinchen und Wellensittiche wollen nie allein sein.
-
-Tiere sprechen mit ihrem **Körper**: Ein Hund, der sich klein macht und den Schwanz einklemmt, hat Angst. Eine Katze mit Buckel und gesträubtem Fell droht. Dann lass sie in Ruhe!
-
 ## Bilder
 ![Kaninchen](sachunterricht/haustiere/kaninchen.webp)
 ![Hauskatze](sachunterricht/haustiere/hauskatze.webp)
@@ -494,20 +489,6 @@ Tiere sprechen mit ihrem **Körper**: Ein Hund, der sich klein macht und den Sch
 ![Wellensittich](sachunterricht/haustiere/wellensittich.webp)
 ![Goldfisch](sachunterricht/haustiere/goldfisch.webp)
 ![Meerschweinchen](sachunterricht/haustiere/meerschweinchen.webp)
-
-## Aufgaben
-- ★ Was braucht ein Kaninchen? => Platz, Heu, Wasser, Grünfutter und Gemüse, einen Artgenossen, ein Versteck
-- ★ Ordne die Tiere zu: Kleintier, Hund, Katze, Fisch, Vogel. => z. B. Meerschweinchen – Kleintier, Pudel – Hund, Guppy – Fisch …
-- ★ Male dein Lieblingshaustier und schreibe drei Pflegetipps dazu. => individuell
-- ★ Wie hebst du ein Meerschweinchen richtig hoch? => erst von vorn eine Hand unter den Bauch, mit der zweiten Hand von hinten stützen, nicht von oben greifen
-- ★★ Was will der Hund dir sagen? Ordne Bild und Stimmung zu. => spielbereit, freundlich, ängstlich, unterwürfig, drohend (Steckbriefe Körpersprache)
-- ★★ Wie wurde aus dem Wolf der Hund? => Menschen zogen Wolfsjunge auf und ließen die zahmsten Tiere Junge bekommen; sie halfen bei der Jagd.
-- ★★ Warum gehört kein Spiegel in den Vogelkäfig? => Der Vogel erkennt sich nicht und ist von dem „anderen Vogel“ verwirrt oder greift ihn an.
-- ★★ Welche zwei Tiere sind nachtaktiv: Farbmaus, Hamster, Kaninchen, Chinchilla? => Hamster und Chinchilla
-- ★★ Warum gehst du mit Hund oder Katze zum Tierarzt, auch wenn sie nicht krank sind? => Impfungen, Zahnbelag entfernen, Krallen kürzen; Tiere verbergen Krankheiten
-- ★★★ Deine Tante will „süße Welpen, günstig und sofort“ aus dem Internet kaufen. Was rätst du ihr? => Nicht kaufen: oft kranke Welpen und Tierleid; lieber Tierheim oder gute Züchter mehrmals besuchen.
-- ★★★ Lies die Tabelle „Welches Tier passt zu mir?“: Welches Tier passt zu einer Familie, die tagsüber oft weg ist und 50 € im Monat hat? => gut: Maus oder Fische; mäßig: Katze, Meerschweinchen/Kaninchen, Ratte, Degu, Vogel
-- ★★★ Was ist Qualzucht? => Zucht, durch die Tiere leiden (z. B. zu kurze Schnauze); in Deutschland verboten.
 
 ## Unterrichtsideen
 - **Arbeitsheft zur Tierfibel:** Vier Arbeitsblätter zu Hund [[mat hta:1]], Katze [[mat hta:2]], Meerschweinchen, Ratte und Co. [[mat hta:3]] sowie Fische und Vögel [[mat hta:4]]. Die Seitenangaben im Heft beziehen sich auf eine ältere Fibel-Ausgabe; die passenden Seiten der aktuellen Fibel: Hund-Körpersprache S. 24–25, Wolf und Hund S. 18–19, Welpenkauf S. 23, Katzen-Körpersprache S. 50–51, Tierarzt S. 40–41, Ratte S. 8–9, nachtaktive Tiere S. 15 und 17, Aquarium S. 32–39, Spiegel S. 57, Tiergeschenke S. 31, Streicheln oder essen S. 59.

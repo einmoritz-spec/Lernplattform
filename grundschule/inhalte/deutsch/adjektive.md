@@ -44,25 +44,9 @@ Treffende Adjektive machen Beschreibungen genau und Geschichten lebendig – nic
 - *am besten* falsch gebildet (*am gutesten*).
 - Adjektive vor Nomen großgeschrieben.
 
-## Für Kinder
-**Adjektive** sagen, **wie** etwas ist: ein **roter** Ball, eine **kleine** Maus.
-
-Du kannst sie **steigern**: schnell – schneller – am schnellsten.
-
 ## Bilder
 ![Adjektive sagen, wie etwas ist (Duden Grundschulgrammatik)](deutsch/duden/gsg/adjektive-beispiele.webp)
 ![Steigerung](deutsch/adjektive.svg)
-
-## Aufgaben
-- ★ Finde Adjektive zu: Sonne, Eis, Elefant => warm, hell; kalt, süß; groß, grau
-- ★ Finde das Gegenteil: laut, hell, schnell => leise, dunkel, langsam
-- ★ Setze ein passendes Adjektiv ein: Der ☐ Hund bellt. => z. B. kleine, laute, braune
-- ★★ Steigere: klein, lang, warm => kleiner – am kleinsten; länger – am längsten; wärmer – am wärmsten
-- ★★ Steigere: gut, viel, hoch => besser – am besten; mehr – am meisten; höher – am höchsten
-- ★★ als oder wie? Tom ist so groß ☐ Lea. Lea ist größer ☐ Max. => wie, als
-- ★★★ Schreibe ein Rätsel nur mit Adjektiven: Ich bin gelb, krumm, süß … => Banane
-- ★★★ Sammle ein Wortfeld „Geschmack“. => süß, sauer, salzig, bitter, scharf, würzig, fruchtig
-- ★★★ Verbessere die Beschreibung mit treffenden Adjektiven: „Das Haus ist schön.“ => z. B. „Das alte Fachwerkhaus hat rote Fensterläden und einen verwilderten Garten.“
 
 ## Unterrichtsideen
 - **Adjektiv-Fühlkiste:** Gegenstände fühlen und beschreiben (rau, weich, spitz).

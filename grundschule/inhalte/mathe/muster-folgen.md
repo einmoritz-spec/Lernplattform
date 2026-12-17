@@ -62,28 +62,8 @@ Muster eignen sich für **natürliche Differenzierung**: Alle Kinder können ein
 - Nur das nächste Glied wird betrachtet, die Regel nicht verallgemeinert. [[ohne Beleg]]
 - Bei wachsenden Figuren wird immer die gleiche Anzahl dazugelegt, obwohl sie wächst. [[ohne Beleg]]
 
-## Für Kinder
-Schau genau: **2, 4, 6, 8 …** – es kommen immer **2** dazu. Die nächste Zahl ist **10**.
-
-Erfinde selbst ein Muster und lass deinen Partner die Regel raten!
-
 ## Bilder
 ![Muster fortsetzen](mathe/muster.svg)
-
-## Aufgaben
-- ★ Setze fort: 5, 10, 15, 20, … => 25, 30, 35
-- ★ Setze fort: ● ■ ▲ ● ■ ▲ … => ● ■ ▲
-- ★ Setze fort: 20, 18, 16, … => 14, 12, 10
-- ★★ Setze fort: 11 100, 12 100, 13 100, … => 14 100, 15 100, 16 100
-- ★★ Setze fort: 2 000, 4 000, 8 000, … => 16 000, 32 000, 64 000
-- ★★ Setze fort: 1, 2, 4, 8, … => 16, 32, 64
-- ★★ Setze fort: 3, 4, 6, 9, 13, … => 18, 24 (es kommt immer eins mehr dazu)
-- ★★ Finde die Regel: 1, 4, 9, 16, … => Quadratzahlen: 25, 36
-- ★★★ Welche Zahl passt nicht? 10 400, 10 500, 10 540, 10 640, 10 680, 10 780, 10 880, 10 920, 10 960 => 10 880 (Muster +100, +40: richtig wäre 10 820)
-- ★★★ Welche Zahl passt nicht? 1 280 000, 640 000, 320 000, 160 000, 80 000, 30 000, 20 000, 10 000, 5 000 => 30 000 (immer halbieren: richtig wäre 40 000)
-- ★★★ Plättchentreppe: 1, 3, 6, 10 Plättchen. Wie viele hat die 6. Treppe? => 21 (Dreieckszahlen)
-- ★★★ Wie viele Streichhölzer braucht man für 10 Quadrate in einer Reihe? => 31
-- ★★★ Setze fort: 1, 1, 2, 3, 5, 8, … => 13, 21 (die beiden vorigen addieren)
 
 ## Unterrichtsideen
 ### Aus PIKAS

@@ -58,24 +58,8 @@ Links und rechts sind für viele Kinder lange schwierig. Hilfen: Körperbezug (l
 - Links und rechts werden aus der Sicht des Gegenübers vertauscht. [[ohne Beleg]]
 - Wegbeschreibungen vergessen Richtungswechsel. [[ohne Beleg]]
 
-## Für Kinder
-Der Ball liegt **auf** dem Tisch. Das Klötzchen liegt **unter** dem Tisch. Der Würfel steht **neben** dem Tisch.
-
-Ein Trick für **links**: Halte beide Hände vor dich, die Handrücken zu dir. Daumen und Zeigefinger der **linken** Hand bilden ein **L**.
-
 ## Bilder
 ![Lagebeziehungen](mathe/lage.svg)
-
-## Aufgaben
-- ★ Was liegt links von dir, was rechts? Zähle je drei Dinge auf. => individuell
-- ★ Lege einen roten Stein auf das Heft und einen blauen unter das Heft. => Handlung
-- ★ Beschreibe, wo die Tafel in deinem Klassenzimmer hängt. => z. B. vorne, an der Wand
-- ★★ Beschreibe deinem Partner einen Weg durch das Schulhaus, ohne zu zeigen. => individuell
-- ★★ Baue nach Anweisung: Der grüne Würfel steht zwischen dem roten und dem blauen. Der gelbe liegt auf dem grünen. => Handlung
-- ★★ Dein Partner sitzt dir gegenüber und hebt die rechte Hand. Auf welcher Seite siehst du sie? => von dir aus links
-- ★★★ Stelle dir vor, dass du im Uhrzeigersinn um einen Tisch herumläufst. Auf dem Tisch steht ein Würfelgebäude. Bringe die Fotos in die richtige Reihenfolge. Wie bist du vorgegangen? => Von Foto zu Foto liegt eine Vierteldrehung; Kontrolle durch Nachbauen und Umrunden
-- ★★★ Zeichne einen Plan deines Zimmers von oben. => Skizze
-- ★★★ Drei Gegenstände stehen auf dem Tisch. Zeichne, was das Kind auf der anderen Seite sieht. => links und rechts sind vertauscht, vorne und hinten auch
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkcgag 17]]

@@ -137,13 +137,6 @@ Die Aussagen zu den Gruppen und Arten stehen in den Themen [Säugetiere am Wasse
 - „Im Watt kommt das Wasser langsam – ich habe Zeit.“ – Priele schneiden bei auflaufendem Wasser den Rückweg ab.
 - „Ein Bach ist harmlos.“ – Nach starkem Regen steigt auch ein kleiner Bach schnell an.
 
-## Für Kinder
-Am Wasser bist du ein **Naturforscher**. Das brauchst du: **Becherlupe, Kescher, weiße Schale, Notizblock, Stift, Fernglas**.
-
-So gehst du vor: Setz dich erst ruhig hin und schau zu. Dann kannst du mit dem Kescher kleine Tiere fangen und in die **weiße Schale** setzen. Schau sie dir genau an: Wie schwimmt das Tier? Wie viele Beine hat es? Dann bringst du es **dorthin zurück, wo du es gefunden hast**.
-
-Pflanzen und Tiere am Wasser sind oft **geschützt**. Du schaust nur, du pflückst nichts und störst keine Nester. Du gehst nie allein ans Wasser!
-
 ## Bilder
 ![Aufbau einer Pflanze](sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-aufbau.webp)
 ![Sprossaufbau, Blütenkrone, Blütenstände](sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-sprossaufbau-bluetenstaende.webp)
@@ -160,21 +153,6 @@ Pflanzen und Tiere am Wasser sind oft **geschützt**. Du schaust nur, du pflück
 ![Dorfteich mit Schwänen](sachunterricht/gewaesser-tpw/gewaesser-erkunden/dorfteich.webp)
 ![Strandfund: Hühnergott und bunte Steine](sachunterricht/gewaesser-tpw/gewaesser-erkunden/strandfunde-huehnergott.webp)
 ![Haubentaucher](sachunterricht/tpw/voegel/haubentaucher.webp)
-
-## Aufgaben
-- ★ Richtig oder falsch: Gefangene Wassertiere nimmst du mit nach Hause. => Falsch. Sie werden nur kurz beobachtet und dort wieder freigelassen, wo man sie gefangen hat.
-- ★ Nenne drei Dinge, die du zum Tümpeln mitnehmen solltest. => z. B. Kescher, Becherlupe, weiße Schale, Sieb, durchsichtiges Glas
-- ★ Warum nimmt man eine weiße Schale? => Die Tiere heben sich gut vom hellen Grund ab (guter Kontrast).
-- ★ Richtig oder falsch: Man darf Seerosen pflücken. => Falsch. Die Weiße Seerose ist streng geschützt.
-- ★ Richtig oder falsch: Kinder dürfen allein am Bach spielen. => Falsch. Kinder dürfen nie unbeaufsichtigt an Gewässern spielen.
-- ★★ Wo findest du viele Kleintiere im Bach? => Unter und zwischen Steinen, in Pflanzenpolstern, in den Lücken zwischen Geröll (dort sind sie vor der Strömung geschützt).
-- ★★ Wohin stellst du die Beobachtungsschale? Warum? => In den Schatten, damit sich das Wasser nicht zu sehr erwärmt.
-- ★★ Womit beobachtest du Frösche und Libellen am besten? Warum? => Mit dem Fernglas aus sicherer Entfernung; die Tiere sind geschützt und sollen nicht gestört werden.
-- ★★ Wie kann man Fische gut beobachten? => Von erhöhten Stellen wie Brücken, Molen, Uferböschungen oder Stegen aus.
-- ★★ Nenne drei Dinge, die du am Strand im Spülsaum finden kannst. => z. B. Muschelschalen, Schneckenhäuser, Blasentang, Bernstein, Krebspanzer
-- ★★ Wie viele Blütenfarben entdeckst du an einem Ufer? Wie hältst du sie fest? => individuell; z. B. Liste oder Zeichnung im Notizbuch
-- ★★★ Warum startet man eine Wattwanderung etwa 2 Stunden vor Niedrigwasser – und nie bei auflaufendem Wasser? => Dann bleibt genug Zeit für Hin- und Rückweg; bei auflaufendem Wasser können Priele den Rückweg abschneiden.
-- ★★★ Warum schreibt man bei Beobachtungen Datum und Ort auf? => Man kann Beobachtungen über die Jahre vergleichen, z. B. wann die Frösche laichen oder Libellen fliegen.
 
 ## Versuche
 ### Becherlupen-Station

@@ -43,24 +43,8 @@ Wenn Kinder nach mehreren Monaten **sehr langsam** lesen, Buchstaben verwechseln
 - Raten nach dem Anfangsbuchstaben.
 - Wörter werden erlesen, aber nicht verstanden.
 
-## Für Kinder
-Lies in **Silben**: *Ba – na – ne*. Jede Silbe hat einen **Königsbuchstaben** (a, e, i, o, u).
-
-Lies das Wort dann noch einmal **ganz** – verstehst du es?
-
 ## Bilder
 ![Silbenbögen](deutsch/silben.svg)
-
-## Aufgaben
-- ★ Lies: Mo-na, Ro-se, Ma-ma, Li-mo. => Wörter erlesen
-- ★ Male Silbenbögen unter: Tomate, Rakete, Auto. => To-ma-te, Ra-ke-te, Au-to
-- ★ Welches Wort passt zum Bild (Sonne)? Sonne – Tonne – Wonne => Sonne
-- ★★ Lies den Satz und male ein Bild: Der Hund ist rot. => Lese-Mal-Aufgabe
-- ★★ Silbenpuzzle: Setze die Silben zusammen: le – fant – E => Elefant
-- ★★ Lies 10 häufige Wörter so schnell du kannst: und, ist, ich, der, die, das, ein, mit, auf, im => Blitzlesen
-- ★★★ Lies den Satz und beantworte: Tim hat einen Ball. Der Ball ist blau. Welche Farbe hat der Ball? => blau
-- ★★★ Lies ein Wort und finde ein Reimwort: Maus, Tisch, Hand => Haus, Fisch, Sand
-- ★★★ Lies eine kurze Geschichte zweimal und dann einem Partner vor. => Lautleseverfahren
 
 ## Unterrichtsideen
 - **Silbenteppich:** Silben auf einem Teppich, Kinder hüpfen und lesen Wörter.

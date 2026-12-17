@@ -82,26 +82,8 @@ Diese Fähigkeit, aufgabenbezogen eine geeignete Rechenmethode (Kopfrechnen, hal
 ### Weitere
 - Kinder, die zu Hause ein anderes Verfahren gezeigt bekommen, mischen die Übertragstechniken. [[ohne Beleg]]
 
-## Für Kinder
-Rechne von **rechts** nach links: erst die Einer, dann die Zehner, dann die Hunderter.
-
-Reicht es oben nicht, **wechselst** du: Aus einem Hunderter werden 10 Zehner. Oder du **füllst auf**: Wie viel fehlt von unten bis oben?
-
 ## Bilder
 ![732 − 458 schriftlich](mathe/schriftlich-minus.svg)
-
-## Aufgaben
-- ★ 784 − 362 => 422
-- ★ 896 − 123 => 773
-- ★★ 526 − 283 => 243
-- ★★ 758 − 283 => 475
-- ★★ 782 − 134 => 648
-- ★★ 357 − 249 => 108
-- ★★ 932 − 478 => 454
-- ★★ 705 − 463 => 242
-- ★★ Prüfe: 631 − 579 = 148. Was wurde falsch gemacht? => Es wurde immer die kleinere von der größeren Ziffer abgezogen; richtig: 52
-- ★★★ 701 − 698: Rechnest du schriftlich oder anders? => geschickter ergänzen: von 698 bis 701 fehlen 3
-- ★★★ Lege mit Ziffernkarten 1 bis 6 zwei dreistellige Zahlen. Finde das größte Ergebnis. => z. B. 654 − 123 = 531
 
 ## Unterrichtsideen
 ### Aus PIKAS

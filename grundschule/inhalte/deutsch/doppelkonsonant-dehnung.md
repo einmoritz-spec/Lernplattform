@@ -64,25 +64,8 @@ Die Regel folgt aus dem Prinzip oben: Nach *l, n, r* stehen schon zwei Konsonant
 ### Weitere
 - *Kaze, Zuker* – tz und ck nicht angewendet. [[ohne Beleg]]
 
-## Für Kinder
-Höre ich einen langen oder einen kurzen Vokal?
-
-Nach einem kurzen Vokal folgen meistens zwei Konsonanten: *die Hütte, die Mitte, offen, der Kasten*.
-
-Manche Wörter muss ich mir merken – zum Beispiel Wörter mit **Dehnungs-h** (*fahren, die Uhr*) oder mit **doppeltem Vokal** (*das Boot, der Zoo*).
-
 ## Bilder
 ![Ball und Biene](deutsch/doppel.svg)
-
-## Aufgaben
-- ★ Kurz oder lang? Ofen, offen, Hüte, Hütte => lang, kurz, lang, kurz
-- ★ ll oder l? Ba☐, Wo☐e, A☐e => Ball, Wolle, Alle
-- ★ i oder ie? Br☐f, Kn☐, T☐ger => Brief, Knie, Tiger
-- ★★ ck oder k? Zu☐er, Ha☐e, Wol☐e, Ba☐ofen => Zucker, Hacke, Wolke, Backofen
-- ★★ tz oder z? Ka☐e, Her☐, Pla☐, Pil☐ => Katze, Herz, Platz, Pilz
-- ★★ h oder nicht? Finde die Grundform: er geht, sie sieht, es geschieht => gehen, sehen, geschehen
-- ★★★ Erkläre, warum *Wolke* ohne ck geschrieben wird. => Nach dem kurzen o stehen schon zwei Konsonanten (l und k).
-- ★★★ Finde ein Reimwort mit gleicher Schreibung: Katze, Ball, Biene => Tatze, Fall, Schiene
 
 ## Unterrichtsideen
 ### Übungen aus dem Buch [[ssf 26–27, 39, 42]]

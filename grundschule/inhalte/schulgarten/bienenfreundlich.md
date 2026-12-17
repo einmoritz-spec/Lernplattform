@@ -278,21 +278,6 @@ Etwa ein Drittel der knapp 600 heimischen Wildbienenarten sammelt Pollen nur von
 - Hummeln seien keine Bienen – sie gehören zu den Wildbienen.
 - Ein gefüllt blühender Garten sei bienenfreundlich – gefüllte Blüten bieten oft kaum Pollen und Nektar. [[ohne Beleg]]
 
-## Für Kinder
-Bienen fliegen von Blüte zu Blüte und sammeln **Pollen** und **Nektar**. Dabei bringen sie Blütenstaub von einer Blüte zur nächsten. So können Äpfel, Kirschen und Kürbisse wachsen.
-
-Es gibt nicht nur die Honigbiene: In Deutschland leben fast **600 Wildbienenarten** – auch die Hummeln gehören dazu!
-
-## Aufgaben
-- ★ Was sammeln Bienen in den Blüten? => Pollen und Nektar
-- ★ Nenne drei Pflanzen, die Bienen mögen. => z. B. Lavendel, Kornblume, Apfel, Thymian, Sonnenblume
-- ★ Sind Hummeln Bienen? => Ja, sie gehören zu den Wildbienen.
-- ★★ Warum brauchen wir Bienen? => Sie bestäuben Blüten; ohne sie gäbe es viel weniger Obst und Gemüse.
-- ★★ Wo nisten die meisten Wildbienen? => im Boden
-- ★★ Was ist der Unterschied zwischen Bienen und Wespen beim Fressen? => Bienen fressen nur Pollen und Nektar, Wespen jagen auch Insekten.
-- ★★★ Plane einen bienenfreundlichen Balkonkasten für einen halbschattigen Balkon. Nutze das Pflanzenlexikon. => z. B. Walderdbeere, Kapuzinerkresse, Besenheide
-- ★★★ Warum sind früh- und spätblühende Pflanzen wichtig? => Bienen brauchen vom Frühjahr bis zum Herbst Nahrung.
-
 ## Versuche
 ### Nisthilfe bauen
 In einen Klotz aus Hartholz Löcher von 2 bis 8 mm Durchmesser und 5 bis 10 cm Tiefe bohren (Lehrkraft). Sonnig und regengeschützt aufhängen und beobachten, welche Löcher verschlossen werden. [[bfp 17]]

@@ -250,9 +250,6 @@ Wissenswert: Rund 20 Kilo werden durchschnittlich pro Person und Jahr in Deutsch
 - Schadstellen faulten nur an der einen Frucht. Fäulnis greift auf andere Früchte über. [[lkb 100]]
 - Ein Apfel wird zum Pflücken abgerissen. [[ohne Beleg]]
 
-## Für Kinder
-Im Frühling blüht der Apfelbaum. **Bienen** tragen den Blütenstaub weiter. Dann wachsen aus den Blüten **Äpfel**. Ein Apfelbaum braucht dafür oft einen **zweiten Baum einer anderen Sorte** in der Nähe. **Erdbeeren, Himbeeren und Johannisbeeren** wachsen an kleinen Pflanzen und Sträuchern. In Beeren steckt viel **Vitamin C**: Die schwarze Johannisbeere hat sogar fast vierzigmal mehr als ein Apfel! Beeren schmecken am besten frisch vom Strauch.
-
 ## Bilder
 ![Hochstamm und Spindelbusch im Vergleich](schulgarten/obst/hochstamm-spindel.webp)
 ![Einen Hochstamm pflanzen](schulgarten/obst/obstbaum-pflanzen.webp)
@@ -271,33 +268,6 @@ Im Frühling blüht der Apfelbaum. **Bienen** tragen den Blütenstaub weiter. Da
 ![Blüten der Schwarzen Johannisbeere](schulgarten/obst/johannisbeerbluete-schwarz.webp)
 ![Stachelbeere](schulgarten/obst/stachelbeere.webp)
 ![Blüte der Stachelbeere](schulgarten/obst/stachelbeerbluete.webp)
-
-## Aufgaben
-- ★ Nenne zwei Beerenfrüchte, die im Schulgarten wachsen können. => z. B. Erdbeere, Himbeere, Brombeere, Johannisbeere, Stachelbeere
-- ★ Wann pflanzt man Obstbäume am besten? => im Herbst
-- ★ Wer hilft, dass aus der Apfelblüte ein Apfel wird? => Bienen und andere Insekten, die Pollen von einem anderen Baum bringen
-- ★ Welche Frucht hat am meisten Vitamin C: Apfel, Erdbeere oder Kirsche? => Erdbeere (58,8 mg pro 100 g)
-- ★ Wie viel Wasser gibt man einem frisch gepflanzten Obstbaum? => etwa 20 Liter
-- ★ Womit bindet man den Obstbaum am Pfahl an? => mit Kokosschnur in Form einer Acht
-- ★★ Wie weit steht der Baumpfahl vom Stamm entfernt und wohin? => etwa 15 cm, in Hauptwindrichtung (westlich)
-- ★★ Wie tief sitzt die Veredelungsstelle über dem Boden? => etwa eine Handbreit (10 bis 15 cm)
-- ★★ Wann trägt ein Spindelbusch zum ersten Mal, wann ein Hochstamm? => Spindel nach 2 bis 3 Jahren, Hochstamm nach frühestens 10 Jahren
-- ★★ Wie viel Platz braucht ein Spindelbusch, wie viel ein Hochstamm? => Spindel etwa 4 m², Hochstamm etwa 50 m²
-- ★★ Wie pflückt man Äpfel richtig? => Zur Seite oder nach oben drücken, die andere Hand hält den Zweig. Der Stiel bricht an der Sollbruchstelle.
-- ★★ Was legt man im Mai nach der Blüte um die Erdbeeren? => Stroh oder Holzwolle, nach einer Schneckenkontrolle
-- ★★ Welchen Abstand haben Erdbeerpflanzen im Beet? => 60 cm zwischen den Reihen, 30 cm zwischen den Pflanzen
-- ★★ Wie alt ist das Holz, an dem Brombeeren tragen? => zweijährig
-- ★★ Wohin gehören Himbeeren am Wegrand? => an ein Drahtspalier (Rankhilfe) mit Mulch, sonnig bis halbschattig
-- ★★ Warum pflanzt man im Schulgarten oft herbsttragende Himbeeren? => Sie reifen nach den Sommerferien, wachsen ohne Stütze und brauchen weniger Pflege.
-- ★★ Wie nennt man die Himbeere botanisch? => Sammelsteinfrucht
-- ★★ Wie nennt man die Erdbeere botanisch? => Sammelnussfrucht
-- ★★★ Warum braucht ein Apfelbaum oft einen zweiten Baum einer anderen Sorte? => Äpfel sind auf Fremdbestäubung angewiesen und brauchen Pollen einer anderen Sorte.
-- ★★★ Warum faulen ungespritzte Äpfel schneller? => Pilzfäden dringen in die Frucht ein. Spritzmittel verhindern das, aber ihre Reste bleiben an der Frucht.
-- ★★★ Warum sortiert man gelagerte Äpfel mit Faulstellen aus? => Die Fäulnis kann auf die anderen Früchte übergreifen.
-- ★★★ Wie viel mal mehr Vitamin C hat die schwarze Johannisbeere als der Apfel (ungefähr)? => 181 : 4,6 ≈ 39, also fast 40-mal so viel
-- ★★★ Rechne: Wie viel Vitamin C steckt in 250 g Erdbeeren? => 58,8 mg · 2,5 = 147 mg
-- ★★★ Warum werden Obstbäume geschnitten? Nenne zwei Schnittarten. => Pflanzschnitt, Erziehungsschnitt, Ertragsschnitt (Erhaltungsschnitt) für Form und Ertrag
-- ★★★ Welche Gemüse zählen für Biologen zu den Beeren? => Tomate, Gurke, Zucchini, Kürbis
 
 ## Versuche
 ### Mein Lieblingsapfel [[mat 4.15]]

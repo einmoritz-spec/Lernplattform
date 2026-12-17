@@ -47,25 +47,8 @@ Ein **Parkett** bedeckt eine Fläche lückenlos und ohne Überlappung mit Figure
 - Parkettfiguren werden mit Lücken oder überlappend gelegt. [[ohne Beleg]]
 - Beim Fortsetzen eines Bandornaments wird die Grundeinheit nicht erkannt. [[ohne Beleg]]
 
-## Für Kinder
-Wenn du eine Figur **doppelt so groß** zeichnest, musst du **alle** Seiten verdoppeln. Sonst sieht sie schief aus.
-
-Ein **Parkett** ist wie ein Fliesenboden: Keine Lücke, nichts liegt übereinander.
-
 ## Bilder
 ![Parkett aus Dreiecken](mathe/parkett.svg)
-
-## Aufgaben
-- ★ Vergrößere ein Kästchenhaus im Maßstab 2 : 1. => alle Strecken doppelt so lang
-- ★ Setze das Bandornament fort: ▲▼▲▼ … => ▲▼▲▼▲▼
-- ★ Mit welchen Figuren kannst du einen Boden lückenlos auslegen: Quadrat, Kreis, Dreieck? => Quadrat und Dreieck
-- ★★ Ein Rechteck 3 cm × 2 cm wird im Maßstab 3 : 1 vergrößert. Neue Maße? => 9 cm × 6 cm
-- ★★ Erfinde ein eigenes Bandornament mit Spiegelung. => individuell
-- ★★ Verkleinere eine Figur im Maßstab 1 : 2. => alle Strecken halbiert
-- ★★ Welche Grundeinheit wiederholt sich in diesem Muster? Kreise sie ein. => das kleinste Stück, das durch Verschieben das ganze Band ergibt
-- ★★★ Ein Quadrat mit 2 cm Seitenlänge wird 2 : 1 vergrößert. Wie oft passt das kleine in das große? => 4-mal
-- ★★★ Warum kann man mit regelmäßigen Fünfecken kein Parkett legen? => Ihre Winkel (je 108°) ergeben an einer Ecke keine 360°; es bleiben Lücken oder sie überlappen.
-- ★★★ Lege mit allen 12 Pentominos ein Rechteck 6 × 10. => Knobelaufgabe, viele Lösungen
 
 ## Unterrichtsideen
 ### Aus PIKAS

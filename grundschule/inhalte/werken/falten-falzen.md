@@ -35,20 +35,9 @@ Origami ist die japanische Kunst, aus einem quadratischen Blatt ohne Schneiden u
 - Mit dem Fingernagel falzen und das Papier dabei verschieben.
 - Karton ohne Rillen falten – die Oberfläche bricht.
 
-## Für Kinder
-Lege die **Kante genau auf die Kante**, halte fest und streiche von der Mitte nach außen. Dann ziehst du die Falte mit dem **Falzbein** scharf nach. Bei dickem Karton drückst du die Linie vorher am Lineal ein.
-
 ## Bilder
 ![Falzbein, Talfalte und Bergfalte](werken/falten.svg)
 ![Papierschiff Schritt für Schritt](werken/methodische-reihe.svg)
-
-## Aufgaben
-- ★ Was legst du beim Falten aufeinander? => Kante auf Kante oder Ecke auf Ecke
-- ★ Womit ziehst du eine Falte scharf nach? => mit dem Falzbein
-- ★★ Was ist der Unterschied zwischen Talfalte und Bergfalte? => Bei der Talfalte zeigt der Knick nach unten, bei der Bergfalte nach oben.
-- ★★ Warum rillt man Karton vor dem Falten? => Damit er genau an der Linie knickt und nicht bricht.
-- ★★★ Falte ein Quadrat so, dass vier gleiche Dreiecke entstehen. Wie? => beide Diagonalen falten
-- ★★★ Beschreibe die Schrankfaltung. => Ein Blatt halbieren, öffnen und beide Seiten zur Mittellinie falten.
 
 ## Versuche
 ### Rillen oder nicht?

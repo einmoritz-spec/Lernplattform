@@ -30,24 +30,9 @@ Sterne (**Polarstern** zeigt Norden), Moos am Baum (unzuverlässig!), Kirche (Al
 - „Norden ist oben“ wird wörtlich verstanden (Norden ist eine Richtung, nicht oben).
 - Kompass neben Metall oder Handy.
 
-## Für Kinder
-Merkspruch für die Himmelsrichtungen im Uhrzeigersinn: **N**ie **o**hne **S**eife **w**aschen – Norden, Osten, Süden, Westen.
-
-Die Sonne geht im **Osten** auf und im **Westen** unter.
-
 ## Bilder
 ![Kompass](sachunterricht/kompass.svg)
 ![Windrose](sachunterricht/kompassrose.svg)
-
-## Aufgaben
-- ★ Nenne die vier Himmelsrichtungen. => Norden, Osten, Süden, Westen
-- ★ In welcher Richtung geht die Sonne auf? => Osten
-- ★ Wo steht die Sonne mittags? => im Süden
-- ★★ Welche Richtung liegt zwischen Norden und Osten? => Nordosten
-- ★★ Finde mit dem Kompass: In welche Richtung zeigt das Fenster eures Klassenzimmers? => individuell
-- ★★ Wenn du nach Norden schaust, wo ist dann Osten? => rechts
-- ★★★ Baue einen Kompass aus Nadel, Magnet, Korken und Wasser. => Handlung
-- ★★★ Liegt die Landeshauptstadt deines Bundeslands nördlich oder südlich deines Wohnorts? => individuell
 
 ## Versuche
 ### Schattenstab

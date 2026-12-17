@@ -31,24 +31,8 @@ Comics lesen und ordnen, Sprechblasen ergänzen, Comics selbst zeichnen (Storybo
 - Panels werden in falscher Reihenfolge gelesen.
 - Nur der Text wird gelesen, Bildinformationen werden übersehen.
 
-## Für Kinder
-Ein **Comic** erzählt mit Bildern und Sprechblasen. Jedes Bild heißt **Panel**.
-
-Was eine Figur sagt, steht in der **Sprechblase**. Was sie denkt, steht in der **Denkblase** – die sieht aus wie eine Wolke.
-
 ## Bilder
 ![Comic-Elemente](deutsch/comic.svg)
-
-## Aufgaben
-- ★ Zeige: Wo ist eine Sprechblase, wo eine Denkblase? => Übung
-- ★ Was bedeutet „BOING“ oder „PLATSCH“? => Geräusche (Soundwords)
-- ★ Lege Comic-Panels in die richtige Reihenfolge. => individuell
-- ★★ Fülle leere Sprechblasen in einem Comic. => individuell
-- ★★ Was passiert zwischen zwei Panels? Erzähle es. => Lücke füllen
-- ★★ Schreibe einen Comic als Geschichte mit wörtlicher Rede. => individuell
-- ★★★ Zeichne einen eigenen Comic mit 4 Panels. => individuell
-- ★★★ Vergleiche Bild und Text in einem Bilderbuch: Erzählt das Bild etwas anderes? => individuell
-- ★★★ Wie werden Mädchen und Jungen in deinem Lieblingscomic dargestellt? Sammle Beispiele. => individuell
 
 ## Unterrichtsideen
 - **Comic-Werkstatt mit Vorlagen und Sprechblasen-Stempeln:** Eigene Comics zeichnen.

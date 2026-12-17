@@ -60,26 +60,8 @@ Schwer bedeutet nicht groß: Ein Wattebausch ist groß und leicht, ein Stein kle
 - Beim Umrechnen fehlen Nullen (2 kg 50 g wird als 250 g geschrieben statt 2 050 g). [[ohne Beleg]]
 - Aus dem Volumen wird auf das Gewicht geschlossen – das geht beim Gewicht nicht alleine. [[pkepkgv 1]]
 
-## Für Kinder
-Eine Packung **Mehl** wiegt **1 kg**. Das sind **1 000 g**. Eine Tafel Schokolade wiegt **100 g**.
-
-Ein kleines Auto wiegt ungefähr **1 Tonne** – das sind 1 000 kg!
-
 ## Bilder
 ![Balkenwaage](mathe/waage.svg)
-
-## Aufgaben
-- ★ Was ist schwerer: 1 kg Federn oder 1 kg Steine? => gleich schwer
-- ★ Ordne: Apfel, Fahrrad, Briefmarke, Schultasche => Briefmarke, Apfel, Schultasche, Fahrrad
-- ★ Welche Einheit passt? Hund 20 ☐, Brief 20 ☐, Lkw 20 ☐ => kg, g, t
-- ★★ Wandle um: 3 kg, 2 kg 400 g, 4 500 g => 3 000 g, 2 400 g, 4 kg 500 g
-- ★★ Ein Paket wiegt 1,250 kg. Wie viele Gramm? => 1 250 g
-- ★★ Eine Packung Butter wiegt 250 g. Wie viele Packungen sind 1 kg? => 4
-- ★★ Mama kauft 1 kg Äpfel, 500 g Trauben und 750 g Bananen. Gesamtgewicht? => 2 250 g = 2,250 kg
-- ★★ Wie viele Katzen (je 5 kg) wiegen so viel wie ein Schäferhund (25 kg)? => 5 Katzen
-- ★★★ Ein Elefant wiegt 6000 kg, ein Flusspferd 3000 kg. Wie viele Tonnen wiegen beide zusammen? => 9 t
-- ★★★ Ein Aufzug darf 630 kg tragen. Passen 8 Personen mit je 75 kg hinein? => 600 kg – ja
-- ★★★ 6 gleiche Murmeln und ein 20-g-Stück wiegen zusammen 50 g. Wie schwer ist eine Murmel? => 5 g
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkddinohinw 1–3]]

@@ -49,24 +49,8 @@ Auf die **Skala** achten: Wie viele Striche entsprechen wie vielen ml? Ablesen a
 - Umrechnungen mit Komma: 1,5 l wird als 150 ml statt 1 500 ml umgewandelt. [[ohne Beleg]]
 - Messbecher werden schräg abgelesen. [[ohne Beleg]]
 
-## Für Kinder
-In eine **Milchtüte** passt **1 Liter**. Das sind **1 000 Milliliter**.
-
-Ein Trinkpäckchen hat 200 ml. Wie viele Trinkpäckchen braucht man für einen Liter? **5**!
-
 ## Bilder
 ![Messbecher](mathe/messbecher.svg)
-
-## Aufgaben
-- ★ Was fasst mehr: Eimer oder Tasse? => Eimer
-- ★ Wie viele ml sind ½ l? => 500 ml
-- ★ Welche Einheit passt? Badewanne 150 ☐, Löffel Hustensaft 5 ☐ => l, ml
-- ★★ Wandle um: 3 l, 2 l 250 ml, 4 500 ml => 3 000 ml, 2 250 ml, 4 l 500 ml
-- ★★ Wie viele Gläser mit 250 ml kannst du aus 2 l füllen? => 8
-- ★★ Ordne zu: ¼ l, ¾ l, 1¼ l – 750 ml, 1250 ml, 250 ml => ¼ l = 250 ml, ¾ l = 750 ml, 1¼ l = 1250 ml
-- ★★ Für eine gefüllte Badewanne benötigst du 150 Liter Wasser. Es ist sparsamer, wenn du die Dusche benutzt. Dabei verbrauchst du weniger als 10 Eimer Wasser. Kann das stimmen? => Hängt von Eimergröße und Duschzeit ab; mit einem 10-l-Eimer sind 10 Eimer 100 l – weniger als die Badewanne.
-- ★★★ Ein Aquarium fasst 60 l. Du füllst mit einem 8-l-Eimer. Wie oft musst du gehen? => 8-mal (7,5 Eimer → 8 Gänge)
-- ★★★ Familie Meier trinkt täglich 3 l Wasser. Wie viel in einer Woche? => 21 l
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkdkdsup2 1, 3]] [[pkdkdsbasis 1]]

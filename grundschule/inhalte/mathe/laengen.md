@@ -86,28 +86,8 @@ Das Domino „Längen“ übt 1 mm, 1 cm, 1 m, 1 km und die Wörter **die Länge
 - Einheiten werden weggelassen („Der Tisch ist 80 lang“). [[ohne Beleg]]
 - Gemischte Angaben werden falsch umgewandelt (1 m 5 cm wird als 15 cm statt 105 cm geschrieben). [[ohne Beleg]]
 
-## Für Kinder
-Eine **Fingerbreite** ist ungefähr **1 cm**. Ein großer Schritt ist ungefähr **1 m**.
-
-Leg das Lineal genau an und fang bei der **0** an zu messen!
-
 ## Bilder
 ![Lineal](mathe/laengen.svg)
-
-## Aufgaben
-- ★ Miss die Länge deines Mäppchens. => individuell, in cm
-- ★ Was ist länger: 1 m oder 90 cm? => 1 m
-- ★ Zeichne möglichst genau ein Bild von einem Lineal! => individuell (Null, Zentimeter- und Millimeterstriche, Zahlen)
-- ★★ Wandle um: 3 m, 2 m 40 cm, 450 cm => 300 cm, 240 cm, 4 m 50 cm
-- ★★ Ordne: 1 km, 90 m, 1 200 m, 5 km, 999 m => 90 m, 999 m, 1 km, 1 200 m, 5 km
-- ★★ Tom springt 2 m 35 cm weit, Lea 2 m 8 cm. Wie viel weiter springt Tom? => 27 cm
-- ★★ Wie viele Amseln (Spannbreite 40 cm) brauchst du nebeneinander für die Spannbreite eines Steinadlers (1,90 m)? => knapp 5 (5 · 40 cm = 2 m)
-- ★★ Rechne: 1,24 m + 87 cm => 211 cm = 2,11 m
-- ★★ Rechne: 2,4 km – 620 m => 1 780 m = 1,78 km
-- ★★ Ergänze die Maßeinheit: Ein Lineal ist 30 ___ lang. Ein großer Schritt ist 10 ___ lang. => cm; dm
-- ★★★ Kleiner als ein Hochhaus: Kann das stimmen? Schätze die Höhe eines Stockwerks und miss deine Körpergröße. => z. B. 20 Stockwerke · 3 m = 60 m; 25 Kinder · ca. 1 m bis zur Schulter = 25 m – stimmt
-- ★★★ Eine Schnecke kriecht in einer Stunde 5 m. Wie lange braucht sie für 1 km? => 200 Stunden
-- ★★★ Schreibe in Kommaschreibweise: 3 m 5 cm, 12 km 300 m => 3,05 m; 12,300 km
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkddinohinw 2]] [[pkdkdsup1 1–2]]

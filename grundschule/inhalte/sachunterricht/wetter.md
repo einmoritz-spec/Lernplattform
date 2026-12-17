@@ -40,24 +40,8 @@ Wind ist **bewegte Luft**; sie strömt von Hochdruck zu Tiefdruck. **Windstärke
 - Wetter und Klima werden verwechselt.
 - Thermometer in der Sonne aufgehängt – misst zu hoch.
 
-## Für Kinder
-Mit dem **Thermometer** misst du, wie warm oder kalt es ist. Bei **0 °C** gefriert Wasser zu Eis.
-
-Wenn du einen **Blitz** siehst, zähle bis zum **Donner**. Teile durch 3 – so viele Kilometer ist das Gewitter entfernt.
-
 ## Bilder
 ![Wetter](sachunterricht/wetter.svg)
-
-## Aufgaben
-- ★ Wie ist das Wetter heute? Male ein Wettersymbol. => individuell
-- ★ Lies das Thermometer ab. => individuell
-- ★ Nenne Niederschlagsarten. => Regen, Schnee, Hagel, Graupel
-- ★★ Führe eine Woche lang ein Wetterprotokoll (Temperatur, Wolken, Niederschlag). => Protokoll
-- ★★ Bei welcher Temperatur fällt Schnee statt Regen? => etwa um 0 °C und darunter
-- ★★ Wie verhältst du dich bei Gewitter im Freien? => nicht unter Bäume, nicht auf freies Feld, Haus oder Auto aufsuchen, hinhocken
-- ★★★ Zwischen Blitz und Donner liegen 9 Sekunden. Wie weit ist das Gewitter entfernt? => etwa 3 km
-- ★★★ Baue einen Regenmesser und miss eine Woche lang. => Projekt
-- ★★★ Was ist der Unterschied zwischen Wetter und Klima? => Wetter: jetzt; Klima: Durchschnitt über viele Jahre
 
 ## Versuche
 ### Regenmesser bauen

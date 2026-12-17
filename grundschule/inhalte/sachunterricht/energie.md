@@ -33,22 +33,8 @@ Verbrennen fossiler Energie erhöht CO₂ in der Luft, das **Treibhauseffekt** v
 - „Energie wird verbraucht“ – sie wird umgewandelt (oft in nicht mehr nutzbare Wärme).
 - Strom „kommt aus der Steckdose“ – woher er erzeugt wird, bleibt unklar.
 
-## Für Kinder
-Ein **Windrad** macht aus Wind Strom, eine **Solaranlage** aus Sonnenlicht.
-
-Sonne und Wind gehen nie aus – das sind **erneuerbare** Energien. Kohle und Öl sind irgendwann aufgebraucht.
-
 ## Bilder
 ![Windräder](sachunterricht/windrad.svg)
-
-## Aufgaben
-- ★ Nenne drei erneuerbare Energiequellen. => Sonne, Wind, Wasser
-- ★ Wie kannst du in der Schule Energie sparen? => Licht aus, richtig lüften, Geräte ausschalten
-- ★★ Was wird im Windrad umgewandelt? => Bewegungsenergie in elektrische Energie
-- ★★ Welche Energie steckt in einem Pausenbrot? => chemische Energie für den Körper
-- ★★ Baue ein Windrad aus Papier und teste es. => Bastelarbeit
-- ★★★ Warum sind Kohle und Erdöl schlecht für das Klima? => Beim Verbrennen entsteht CO₂.
-- ★★★ Suche Solaranlagen und Windräder in deiner Umgebung und markiere sie auf einer Karte. => Projekt
 
 ## Versuche
 ### Solarpropeller

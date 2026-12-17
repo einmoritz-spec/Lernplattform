@@ -34,24 +34,9 @@ Weltraum erkunden: Sputnik (1957), Juri Gagarin (1961), Mondlandung (1969), Raum
 - „Der Mond leuchtet selbst.“
 - „Mondphasen entstehen durch den Erdschatten.“ (Das wäre eine Mondfinsternis.)
 
-## Für Kinder
-Die **Erde dreht sich**. Wo die Sonne hinscheint, ist **Tag**, auf der anderen Seite **Nacht**.
-
-Der **Mond** leuchtet nicht selbst – er wird von der Sonne angestrahlt. Deshalb sieht er mal rund, mal wie eine Sichel aus.
-
 ## Bilder
 ![Sonnensystem](sachunterricht/planeten.svg)
 ![Mondphasen](sachunterricht/mondphasen.svg)
-
-## Aufgaben
-- ★ Warum gibt es Tag und Nacht? => Die Erde dreht sich um sich selbst.
-- ★ In welcher Himmelsrichtung geht die Sonne auf? => im Osten
-- ★ Male den Mond, wie du ihn heute Abend siehst. => Beobachtung
-- ★★ Nenne die acht Planeten in der richtigen Reihenfolge. => Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun
-- ★★ Wie lange braucht die Erde für eine Runde um die Sonne? => etwa 365 Tage (ein Jahr)
-- ★★ Beobachte den Mond zwei Wochen lang und male ein Mondtagebuch. => Projekt
-- ★★★ Spiele mit Lampe (Sonne) und Ball (Erde) Tag und Nacht nach. => Modell
-- ★★★ Warum ist es im Sommer wärmer als im Winter? => Die geneigte Erdachse: Im Sommer steht die Sonne höher, die Strahlen treffen steiler.
 
 ## Versuche
 ### Tag und Nacht mit Taschenlampe

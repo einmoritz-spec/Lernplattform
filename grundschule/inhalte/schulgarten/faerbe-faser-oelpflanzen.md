@@ -74,27 +74,10 @@ Samen oder Früchte vieler Kulturpflanzen werden zur Ölproduktion verwendet, zu
 - Man könne Baumwolle im Schulgarten anbauen. Sie wächst bei uns nicht. [[lkb 106]]
 - Aus Sonnenblumenkernen gewinne man viel Öl. 5 kg Kerne ergeben höchstens einen Liter. [[lkb 107]]
 
-## Für Kinder
-Mit **Pflanzen kann man färben**: Blüten, Blätter, Wurzeln und Rinde enthalten Farben. Man kocht die Pflanzenteile aus und legt einen Stoff in die Farbbrühe. Aus der **Brennnessel** kann man Fasern gewinnen, und aus **Sonnenblumenkernen** wird Öl. Das ist viel Arbeit: Für einen Liter Öl braucht man mindestens 5 kg Kerne. **Beim Kochen hilft immer ein Erwachsener.**
-
 ## Bilder
 ![Saflor (Färberdistel)](schulgarten/faerbe/saflor.webp)
 ![Mit Naturfarben gefärbte Wolle](schulgarten/faerbe/gefaerbte-wolle.webp)
 ![Blüten vom Saat-Lein](schulgarten/faerbe/saat-lein-blueten.webp)
-
-## Aufgaben
-- ★ Woraus bekommt man Pflanzenfarben? => aus Blüten, Früchten, Wurzeln, Stängeln, Rinde und Blättern
-- ★ Nenne zwei Ölpflanzen. => z. B. Sonnenblume, Raps, Saat-Lein, Saflor, Olive
-- ★ Aus welcher Pflanze kann man im Schulgarten Fasern gewinnen? => aus der Großen Brennnessel
-- ★★ Wie heißt das Farbbad beim Färben? => Flotte
-- ★★ Warum werden Stoffe vor dem Färben gebeizt? => Die Färbung soll von Dauer sein.
-- ★★ Wie viel Pflanzenmaterial braucht man für 100 g Stoff? => etwa 400 g
-- ★★ Woraus bestehen Baumwolle und Leinen, woraus Wolle und Seide? => Baumwolle und Leinen aus Zellulosefasern, Wolle und Seide aus Eiweiß
-- ★★ Wie weist man Öl in Samen nach? => mit der Fettfleckprobe: Samen quetschen und auf Papier verreiben
-- ★★★ Warum ist der Anbau von Färbepflanzen anspruchsvoll? => unterschiedliche Bodenansprüche, große Mengen nötig, manche brauchen Jahre bis zur Ernte
-- ★★★ Wie lange dauert es bei der Färberröte bis zum Färben? => drei Jahre Wachstum und ein Jahr Lagerung der Wurzeln
-- ★★★ Warum lohnt sich der Anbau von Saat-Lein im Schulgarten vor allem als Blickfang? => Er ist schwierig zu verarbeiten.
-- ★★★ Welche Rolle spielen Färbergärten für die Bildung? => Sie vermitteln ökologische und wirtschaftliche Zusammenhänge und fördern Partizipation.
 
 ## Versuche
 ### Fettfleckprobe [[lkb 107]]

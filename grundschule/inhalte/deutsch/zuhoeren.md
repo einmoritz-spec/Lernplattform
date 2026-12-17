@@ -74,23 +74,8 @@ Hörverständnis ist Teil der **Lesekompetenz**: Wer Geschichten gut verstehen k
 - Kinder hören „irgendwie“ zu, ohne Ziel. [[ohne Beleg]]
 - Nach längeren Texten bleiben nur Anfang und Ende hängen. [[ohne Beleg]]
 
-## Für Kinder
-Gutes Zuhören heißt: **Augen** zum Sprecher, **Ohren** auf, **Mund** zu.
-
-Wenn du etwas nicht verstanden hast, darfst du **nachfragen**!
-
 ## Bilder
 ![Zuhören](deutsch/ohr.svg)
-
-## Aufgaben
-- ★ Schließe die Augen. Welche Geräusche hörst du in einer Minute? => individuell
-- ★ Höre eine kurze Geschichte. Wer kommt darin vor? => abhängig vom Text
-- ★ Stille Post: Gib einen Satz flüsternd weiter. Was kommt am Ende an? => Spiel
-- ★★ Höre eine Wegbeschreibung und zeichne den Weg. => Übung
-- ★★ Notiere beim Hören eines Hörspiels drei Stichwörter. => individuell
-- ★★ Fasse zusammen, was dein Partner dir erzählt hat. => individuell
-- ★★★ Höre einen Kinderpodcast. Was ist die wichtigste Information? => individuell
-- ★★★ Höre zwei Meinungen zu einem Thema. Welche Gründe werden genannt? => individuell
 
 ## Unterrichtsideen
 ### Aus der Handreichung

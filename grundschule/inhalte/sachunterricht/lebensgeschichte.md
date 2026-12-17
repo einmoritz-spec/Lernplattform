@@ -28,22 +28,8 @@ Was konnte ich mit einem Jahr, drei, sechs? Kinder erkennen: **Veränderung** ge
 - Ereignisse ohne gleiche Abstände auf dem Zeitstrahl.
 - „Früher“ ist für Kinder alles vor ihrer Geburt gleich lang her.
 
-## Für Kinder
-Als Baby konntest du noch nicht laufen. Heute gehst du zur Schule!
-
-Auf einem **Zeitstrahl** kannst du dein Leben zeigen: Geburt, erste Schritte, Kindergarten, Schule.
-
 ## Bilder
 ![Zeitstrahl mit Lebensjahren](sachunterricht/zeitstrahl.svg)
-
-## Aufgaben
-- ★ Was konntest du als Baby, was kannst du jetzt? => individuell
-- ★ Bringe einen Gegenstand aus deiner Babyzeit mit und erzähle davon. => individuell
-- ★★ Ordne: Schulanfang, Geburt, erste Schritte, Kindergarten => Geburt, erste Schritte, Kindergarten, Schulanfang
-- ★★ Gestalte einen Zeitstrahl deines Lebens. => individuell
-- ★★ Frage deine Familie nach einer Geschichte aus deiner Babyzeit. => individuell
-- ★★★ Was ist eine Quelle? Nenne drei Quellen über dich. => Zeugnis aus der Vergangenheit, z. B. Foto, Urkunde, Video
-- ★★★ Schreibe auf, was du dir für die Zukunft wünschst. => individuell
 
 ## Unterrichtsideen
 - **Ich-Buch** oder Ich-Kiste.

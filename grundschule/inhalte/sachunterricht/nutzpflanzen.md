@@ -374,11 +374,6 @@ Geschmack: süß mit feiner Säure
 - Kartoffeln werden für Wurzeln gehalten (es sind Sprossknollen). [[ohne Beleg]]
 - Mehl „wächst“ – der Weg vom Korn wird nicht gesehen. [[ohne Beleg]]
 
-## Für Kinder
-**Getreide** sind Gräser. Aus ihren **Körnern** macht man **Mehl** und daraus **Brot**.
-
-Die **Kartoffel** wächst unter der Erde. Aus einer Kartoffel werden viele neue!
-
 ## Bilder
 ![Salat](sachunterricht/ernaehrung/salat.webp)
 ![Champignon](sachunterricht/ernaehrung/champignon.webp)
@@ -390,16 +385,6 @@ Die **Kartoffel** wächst unter der Erde. Aus einer Kartoffel werden viele neue!
 ![Orange](sachunterricht/ernaehrung/orange.webp)
 ![Mango](sachunterricht/ernaehrung/mango.webp)
 ![Getreideähren und Kartoffel](sachunterricht/getreide.svg)
-
-## Aufgaben
-- ★ Nenne drei Getreidearten. => z. B. Weizen, Roggen, Hafer
-- ★ Ordne: mahlen, säen, backen, ernten, kneten => säen, ernten, mahlen, kneten, backen
-- ★ Was wird aus Hafer gemacht? => Haferflocken
-- ★★ Woran erkennst du Gerste? => sehr lange Grannen
-- ★★ Welcher Teil der Kartoffelpflanze ist giftig? => grüne Beeren, Blätter, grüne Stellen an der Knolle
-- ★★ Woher stammt die Kartoffel ursprünglich? => aus Südamerika
-- ★★★ Mahle Körner mit zwei Steinen oder einer Handmühle. Was entsteht? => Schrot und Mehl
-- ★★★ Vergleiche regionales und importiertes Gemüse: Transportwege und Jahreszeit. => individuell
 
 ## Versuche
 ### Kartoffel-Stärke

@@ -209,13 +209,13 @@ const ST=[
  [400,76,"Bereiche","Die Bereiche des Fachs, z. B. Zahl und Operation oder Raum und Form. „Alle“ zeigt alles untereinander."],
  [1320,76,"Klassenfilter","Klasse 1 bis 4 an- und abwählen – die Themen passen sich an."],
  [168,320,"Themenkarte","Bild, Titel und Kurzbeschreibung. Ein Klick öffnet das Thema."],
- [168,463,"Klassen und Aufgaben","Unten auf jeder Karte: für welche Klassen das Thema gedacht ist und wie viele Aufgaben es hat."]],
+ [168,463,"Klassen","Unten auf jeder Karte: für welche Klassen das Thema gedacht ist."]],
  geht:["Bereich wählen statt lange zu scrollen","Mehrere Klassen gleichzeitig filtern","Mit ← / → durch die Bereiche blättern"],k:"← / → wechselt die Bereiche"},
 {g:"Inhalte",id:"thema",ziel:"#/thema/mathe/einmaleins",f:"var(--mathe)",t:"Themenseite",weg:"Fach › Thema",img:"thema",p:[
  [740,140,"Titel und Kurzinfo","Darunter die Klassen und gebündelte Quellen, z. B. der aufklappbare Chip „PIKAS (8)“."],
- [120,520,"Seitenleiste","Alle Abschnitte des Themas: Sachinfo, Typische Fehler, Für Kinder, Bilder, Ausprobieren, Aufgaben, Unterrichtsideen, Zeitschriften, Spiele, Differenzierung, Wortschatz, Medien, Lehrplan, Bildungsstandards. Mit ‹ einklappbar."],
+ [120,520,"Seitenleiste","Alle Abschnitte des Themas: Sachinfo, Typische Fehler, Bilder, Ausprobieren, Aufgaben, Unterrichtsideen, Zeitschriften, Spiele, Differenzierung, Wortschatz, Medien, Lehrplan, Bildungsstandards. Mit ‹ einklappbar."],
  [530,306,"Seitenangaben","Kleine „S.“-Verweise hinter Überschriften öffnen die Fachliteratur im PDF-Leser – direkt an der richtigen Seite, die passende Stelle ist markiert. Beim Überfahren steht, wozu sie gehören."],
- [1297,141,"An die Tafel","Schickt das Thema ins Tafeltool – mit Bild, Text und Wörtern für die Kinder (t)."],
+ [1297,141,"An die Tafel","Öffnet das Thema im Tafeltool – dort Bilder aus den Quellen, Spiele und eigene Arbeitsblätter an die Tafel holen (t)."],
  [1339,141,"Notiz","Einen Zettel genau an diese Stelle heften."],
  [1381,141,"Merken","Thema auf die Merkliste setzen (m öffnet sie)."],
  [900,600,"Sachinfo","Fachlich belegte Hintergründe, in Spalten über die volle Breite."]],
@@ -238,11 +238,11 @@ const ST=[
  [614,470,"Aufs Blatt","Das Plus legt die Aufgabe auf das gerade bearbeitete Arbeitsblatt – oben in der Kopfzeile erscheint es mit der Zahl der Aufgaben."],
  [582,470,"Auswählen","Mehrere Aufgaben markieren und gemeinsam übernehmen."]],
  geht:["Passende Aufgaben in einem Rutsch auf ein Blatt","Danach im Editor anpassen, Lösung kommt automatisch mit"],k:"a öffnet das Arbeitsblatt"},
-{g:"Inhalte",id:"tafel",ziel:"#/thema/mathe/einmaleins|tafel",f:"var(--mathe)",t:"Tafelansicht",weg:"Thema › An die Tafel",img:"tafel",p:[
- [720,330,"Groß für die Klasse","Das Thema groß, klar und ohne Bedienelemente – für Beamer oder Smartboard."],
- [720,846,"Thema · Text · Bilder · Wörter","Umschalten, was die Kinder sehen: Titelbild, Kindertext, Bilder oder Wortschatz."],
- [474,846,"Blättern","Mit den Pfeilen oder ← / → durch die Folien."]],
- geht:["Einstieg zeigen, Bilder besprechen, Wortschatz sichern","Liegt im Tafeltool und lässt sich dort mit Timer o. Ä. anordnen"],k:"t öffnet die Tafelansicht, Esc schließt"},
+{g:"Inhalte",id:"tafel",ziel:"#/klasse/thema",f:"var(--mathe)",t:"Thema an der Tafel",weg:"Tafeltool › Thema",img:"tafel",p:[
+ [62,46,"Alle Themen","Zurück zur Übersicht: alle Themen mit Bildern aus Büchern und Fibeln, Spielen oder eigenen Blättern – mit Suche, Fach- und Klassenfilter (Esc)."],
+ [1294,46,"Bilder · Spiele · Arbeitsblätter","Wählen, was an die Tafel kommt. Unter „Arbeitsblätter“ lassen sich eigene gespeicherte Blätter dem Thema zuordnen und mit Lösungen zeigen."],
+ [805,180,"Bilder aus den Quellen","Nur Bilder aus Büchern, Fibeln und Duden. Ein Tipp zeigt das Bild groß mit Namen, Tippen ins Bild zoomt heran."]],
+ geht:["Bilder besprechen, mit ← / → blättern","Liegt im Tafeltool und lässt sich dort mit Timer o. Ä. anordnen"],k:"t öffnet das Thema im Tafeltool, Esc geht zurück"},
 {g:"Inhalte",id:"suche",ziel:"|suche",f:"var(--mathe)",t:"Suche",weg:"Taste f oder Lupe",img:"suche",p:[
  [720,138,"Suchfeld","Sofort lostippen – gesucht wird im Volltext aller Themen."],
  [740,250,"Treffer mit Fundstelle","Gruppiert nach Art (Themen, Klassenleben, Lehrplan, Arten) und mit hervorgehobenem Suchwort im Satz."]],
@@ -464,7 +464,7 @@ $("#bb").addEventListener("mouseover",e=>{const li=e.target.closest("li[data-p]"
 
 // Wege
 const WEGE=[
- {t:"Spontane Stunde",f:"var(--mathe)",s:[["Fach auf der Startseite wählen","start"],["Klasse oben rechts filtern","fach"],["Thema öffnen, Sachinfo und Unterrichtsideen lesen","thema"],["Aufgaben mit + aufs Blatt legen","aufgaben"],["Mit t an die Tafel","tafel"]]},
+ {t:"Spontane Stunde",f:"var(--mathe)",s:[["Fach auf der Startseite wählen","start"],["Klasse oben rechts filtern","fach"],["Thema öffnen, Sachinfo und Unterrichtsideen lesen","thema"],["Aufgaben-Bausteine mit + aufs Blatt legen","aufgaben"],["Mit t an die Tafel","tafel"]]},
  {t:"Arbeitsblatt bauen",f:"var(--deutsch)",s:[["a drücken, neues Blatt","editor"],["Klasse wählen – Zahlenräume passen sich an","editor"],["Baustein aus der Liste antippen","bausteine"],["Rechts einstellen: Aufbau, Anzahl, Hilfen","editor"],["Lösungen an, als PDF oder Word exportieren","editor"]]},
  {t:"Stunde im Klassenraum",f:"var(--su)",s:[["k drücken, Klasse anlegen","klasse"],["Tagesplan mit Beispieltag beginnen","klasse"],["Anordnung: Arbeitsform und Timer nebeneinander","anordnung"],["v für Vollbild, Timer starten","klasse"]]},
  {t:"Bewegungspause",f:"var(--gest)",s:[["Unterricht gestalten › Klassenleben","klassenleben"],["Filter „bis 5 Min.“ und „Wach“","klassenleben"],["Idee öffnen, Ablauf lesen","idee"],["„An der Tafel zeigen“","idee"]]}];

@@ -37,23 +37,8 @@ Viele Eltern fahren ihre Kinder mit dem Auto, das **erzeugt Chaos** vor Schule. 
 - „Der Autofahrer sieht mich bestimmt.“
 - Bei Rot gehen, weil kein Auto kommt (Vorbild für Jüngere!).
 
-## Für Kinder
-Bleib an der **Bordsteinkante** stehen. Schau **links – rechts – links**. Geh erst, wenn kein Auto kommt.
-
-Trag im Herbst und Winter **helle Kleidung** und **Reflektoren** – dann sehen dich die Autofahrer früher.
-
 ## Bilder
 ![Fußgängerampel](sachunterricht/ampel.svg)
-
-## Aufgaben
-- ★ Was bedeuten die Farben der Ampel für Fußgänger? => Rot: stehen, Grün: gehen
-- ★ Wie überquerst du sicher eine Straße ohne Ampel? => Bordsteinkante, links-rechts-links, gehen, nicht rennen
-- ★ Male deinen Schulweg. Wo sind gefährliche Stellen? => individuell
-- ★★ Warum solltest du nicht zwischen parkenden Autos auf die Straße gehen? => Man wird schlecht gesehen und sieht selbst schlecht.
-- ★★ Welche Kleidung ist im Dunkeln gut? => helle Farben, Reflektoren, Warnweste
-- ★★ Erkläre drei Verkehrszeichen für Fußgänger. => z. B. Fußgängerüberweg, Gehweg, Achtung Kinder
-- ★★★ Plane mit einem Stadtplan einen sicheren Schulweg. => individuell
-- ★★★ Warum sind Kopfhörer im Straßenverkehr gefährlich? => Man hört Autos und Klingeln nicht.
 
 ## Versuche
 ### Sichtbarkeit testen

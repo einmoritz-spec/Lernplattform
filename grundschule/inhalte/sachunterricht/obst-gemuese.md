@@ -73,11 +73,6 @@ Kinder und Familien aus anderen Herkunftsländern kennen vielleicht andere Gemü
 - „Möhren sind immer orange.“ – Es gibt auch weiße, gelbe und violette Sorten. [[mot 3]]
 - „Alles Obst wächst bei uns.“ – Zitrusfrüchte und Exoten wachsen hier nicht. [[oss 3]]
 
-## Für Kinder
-Obst und Gemüse gibt es in vielen Farben. Manches wächst **unter der Erde**, manches **am Strauch** oder **am Baum**.
-
-Eine krumme Möhre schmeckt genauso gut wie eine gerade. Probiere es aus – mit allen Sinnen: **sehen, riechen, hören, fühlen, schmecken**.
-
 ## Bilder
 ![Gelbe Möhren](sachunterricht/obst-gemuese/moehren-gelb.webp)
 ![Weiße Möhren](sachunterricht/obst-gemuese/moehren-weiss.webp)
@@ -91,17 +86,6 @@ Eine krumme Möhre schmeckt genauso gut wie eine gerade. Probiere es aus – mit
 ![5. Förderbänder transportieren die Möhren.](sachunterricht/obst-gemuese/moehre-weg-5.webp)
 ![6. Die Möhren werden nach Größe sortiert.](sachunterricht/obst-gemuese/moehre-weg-6.webp)
 ![7. Die Möhren werden verpackt.](sachunterricht/obst-gemuese/moehre-weg-7.webp)
-
-## Aufgaben
-- ★ Nenne fünf Obstarten und fünf Gemüsearten. => individuell, z. B. Apfel, Birne, Kirsche, Erdbeere, Pflaume; Möhre, Gurke, Tomate, Paprika, Kohlrabi
-- ★ Welche Farben können Möhren haben? => orange, weiß, gelb, violett
-- ★ Was wächst unter der Erde: Kirsche, Möhre, Radieschen, Apfel? => Möhre und Radieschen
-- ★★ Beschrifte einen Apfel: Schale, Fruchtfleisch, Kerngehäuse, Kerne, Stiel, Blütenansatz. => siehe Abbildung „Ein Apfel von innen“
-- ★★ Bringe den Weg der Möhre in die richtige Reihenfolge: waschen, ernten, sortieren, verpacken. => ernten, waschen, sortieren, verpacken
-- ★★ Wozu ist die Schale des Apfels da? => Sie schützt vor dem Austrocknen.
-- ★★ Was kann man aus Äpfeln mit Flecken oder Druckstellen machen? => z. B. Apfelmus, Smoothie, Obstkuchen, Obstsalat (keine Faulstellen)
-- ★★★ Warum werden Apfelstücke braun, und wie kann man das verhindern? => Stoffe im Fruchtfleisch reagieren mit dem Sauerstoff der Luft; Zitronensaft hält das auf.
-- ★★★ Warum gibt es im Geschäft fast keine krummen Möhren? => Verkauft wird fast nur Handelsklasse I; krumme Möhren werden meist zu Tierfutter oder Saft.
 
 ## Versuche
 ### Warum werden Apfelstücke braun? [[mat oss:3]]

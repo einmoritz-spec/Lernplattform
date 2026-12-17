@@ -48,23 +48,8 @@ Kinder lesen mehr, wenn sie **frei wählen** dürfen, **Zeit zum Lesen** bekomme
 - Lesetagebücher als reine Abfrage von Inhalten.
 - Lehrkraft gibt die „richtige“ Deutung vor.
 
-## Für Kinder
-Lies ein Buch, das dich interessiert! In deinem **Lesetagebuch** schreibst du auf, was du gelesen hast und wie es dir gefällt.
-
-Stell dir vor, du wärst die **Hauptfigur**: Was würdest du tun?
-
 ## Bilder
 ![Bücherstapel](deutsch/kinderbuch.svg)
-
-## Aufgaben
-- ★ Wie heißt dein Lieblingsbuch? Wer hat es geschrieben? => individuell
-- ★ Male die Hauptfigur deines Buchs. => individuell
-- ★★ Schreibe einen Steckbrief einer Figur. => individuell
-- ★★ Lies den Klappentext. Worum geht es vermutlich? => individuell
-- ★★ Schreibe einen Brief an eine Figur aus deinem Buch. => individuell
-- ★★★ Gestalte eine Lesekiste mit fünf Gegenständen aus dem Buch und erkläre sie. => individuell
-- ★★★ Schreibe ein anderes Ende für ein Kapitel. => individuell
-- ★★★ Diskutiert im literarischen Gespräch: Hat die Figur richtig gehandelt? => individuell
 
 ## Unterrichtsideen
 - **Lesekiste** und **Leserolle** als Buchvorstellung.

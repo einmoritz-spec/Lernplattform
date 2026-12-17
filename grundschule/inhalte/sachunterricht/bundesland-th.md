@@ -40,23 +40,8 @@ Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben 
 
 > In Thüringen heißt das Fach „Heimat- und Sachkunde“ – Heimat ist ausdrücklich Lehrplanthema.
 
-## Für Kinder
-**Thüringen** heißt das **grüne Herz Deutschlands**, weil es so viel Wald hat. Die Landeshauptstadt ist **Erfurt**.
-
-Auf dem **Rennsteig** kann man weit durch den Thüringer Wald wandern.
-
 ## Bilder
 ![Thüringen mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-th.svg)
-
-## Aufgaben
-- ★ Wie heißt die Landeshauptstadt von Thüringen? => Erfurt
-- ★ In welchem Landkreis wohnst du? => individuell
-- ★ Nenne zwei Flüsse in Thüringen. => z. B. Saale, Werra
-- ★★ Wie heißt der höchste Berg Thüringens? => Großer Beerberg (983 m)
-- ★★ Welche Bundesländer grenzen an Thüringen? => Niedersachsen, Sachsen-Anhalt, Sachsen, Bayern, Hessen
-- ★★ Was ist der Rennsteig? => ein bekannter Wanderweg auf dem Kamm des Thüringer Waldes
-- ★★★ Was geschah auf der Wartburg? => Martin Luther übersetzte dort das Neue Testament ins Deutsche.
-- ★★★ Erzähle die Sage vom Kyffhäuser nach. => Kaiser Barbarossa schläft im Berg; Raben fliegen um den Berg …
 
 ## Unterrichtsideen
 - **Thüringenpuzzle** der Landkreise.

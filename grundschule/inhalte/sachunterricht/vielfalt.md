@@ -32,22 +32,8 @@ Feste und Bräuche in unterschiedlichen Religionen (Weihnachten, Ramadan, Chanuk
 - „Das war doch nur Spaß.“ – Spaß ist es nur, wenn alle lachen.
 - Wegschauen aus Angst, selbst Ziel zu werden.
 
-## Für Kinder
-Jeder Mensch ist **anders** – und das ist gut so! Wir behandeln alle mit **Respekt**.
-
-Wenn jemand immer wieder geärgert oder ausgeschlossen wird, schau nicht weg. **Hol Hilfe** und steh dem Kind bei.
-
 ## Bilder
 ![Viele Hände](sachunterricht/vielfalt.svg)
-
-## Aufgaben
-- ★ Was ist an dir besonders? Was haben wir alle gemeinsam? => individuell
-- ★ Wie fühlt sich ein Kind, das nicht mitspielen darf? => z. B. traurig, einsam, wütend
-- ★★ Ist das ein Vorurteil? „Mädchen können nicht Fußball spielen.“ => Ja, es verallgemeinert ungerecht.
-- ★★ Was kannst du tun, wenn ein Kind gemobbt wird? => Lehrkraft holen, zum Kind halten, nicht mitmachen
-- ★★ Welche Familienformen kennst du? => z. B. Eltern mit Kindern, Alleinerziehende, Patchwork, Großeltern, Pflegefamilie
-- ★★★ Was ist der Unterschied zwischen Streit und Mobbing? => Streit ist zwischen Gleichstarken und einmalig; Mobbing ist wiederholt und gegen einen Schwächeren gerichtet.
-- ★★★ Wie könnte eure Schule für alle barrierefrei werden? => z. B. Rampen, Aufzug, große Schrift, Ruheecken
 
 ## Unterrichtsideen
 - **Ich-Du-Wir-Plakat.**

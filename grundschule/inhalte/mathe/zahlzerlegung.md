@@ -63,28 +63,8 @@ Verdoppeln und Halbieren sind besondere Zerlegungen in zwei gleiche Teile; nur g
 ### Weitere
 - Tauschaufgaben werden nicht als zusammengehörig erkannt. [[ohne Beleg]]
 
-## Für Kinder
-Die 7 kann man in zwei Teile zerlegen: **5 und 2**, oder **4 und 3**, oder **6 und 1**.
-
-Im **Zerlegungshaus** wohnen immer zwei Zahlen in einem Stockwerk. Zusammen ergeben sie die Dachzahl.
-
-Die Zerlegungen der **10** sind besonders wichtig: 1 und 9, 2 und 8, 3 und 7, 4 und 6, 5 und 5.
-
 ## Bilder
 ![Zahlenhaus zur 7](mathe/zerlegung.svg)
-
-## Aufgaben
-- ★ Fülle das Zerlegungshaus zur 6 vollständig aus. => 0+6, 1+5, 2+4, 3+3, 4+2, 5+1, 6+0
-- ★ Wie viele Plättchen fehlen bis 10? 7, 4, 9, 2 => 3, 6, 1, 8
-- ★ Verdopple: 3, 5, 4, 6. => 6, 10, 8, 12
-- ★ Halbiere: 8, 10, 4, 6. => 4, 5, 2, 3
-- ★★ 8 Holzwürfel liegen unter einem Tuch. 3 werden hervorgeholt. Wie viele sind noch unter dem Tuch? => 5
-- ★★ Finde alle Zerlegungen der 9 und schreibe sie geordnet auf. => 0+9, 1+8, 2+7, 3+6, 4+5, 5+4, 6+3, 7+2, 8+1, 9+0 – 10 Zerlegungen
-- ★★ Welche Zahl hat eine Zerlegung in zwei gleiche Teile: 7 oder 8? => 8 (4 + 4); 7 lässt sich nicht in zwei gleiche Teile zerlegen
-- ★★★ Vergleiche die Zerlegungen der Zahl 5 mit den Zerlegungen der Zahl 6. Was fällt dir auf? => 5 hat 6 Zerlegungen, 6 hat 7; bei der 6 gibt es 3 + 3 nur einmal (keine Tauschaufgabe).
-- ★★★ Vermute: Wie viele Möglichkeiten gibt es, die Zahl 10 (20) zu zerlegen? Begründe. => 11 und 21 – immer eins mehr als die Zahl
-- ★★★ Du bekommst beim Einkauf 10 Cent zurück. Finde verschiedene Möglichkeiten mit 5-, 2- und 1-Cent-Münzen. => z. B. 5+5, 5+2+2+1, 2+2+2+2+2, 10 × 1 Cent (insgesamt 10 Möglichkeiten)
-- ★★★ Paul legt 10 Wendeplättchen. Es sind 2 mehr rot als blau. Wie viele sind rot? => 6 rot, 4 blau
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkazz 3, 5, 10–13]] [[pkarsv 23, 37]] [[pkazzh 3–4]] [[pkaw20zz 1]]

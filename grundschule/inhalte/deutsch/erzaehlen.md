@@ -71,23 +71,8 @@ Kinder mit wenig Wortschatz profitieren von Bildern, Gegenständen und Sprechanl
 ### Weitere
 - „Und dann … und dann …“ als einzige Verknüpfung. [[ohne Beleg]]
 
-## Für Kinder
-Wenn du erzählst, sag am Anfang: **Wer** war dabei? **Wo** war es? **Wann** war es?
-
-Statt immer „und dann“ kannst du sagen: **zuerst**, **danach**, **plötzlich**, **zum Schluss**.
-
 ## Bilder
 ![Erzählen](deutsch/erzaehlen.svg)
-
-## Aufgaben
-- ★ Erzähle, was du heute Morgen gemacht hast – in der richtigen Reihenfolge. => individuell
-- ★ Lege eine Bildergeschichte in die richtige Reihenfolge und erzähle sie. => individuell
-- ★ Finde Wörter, die du statt „und dann“ sagen kannst. => zuerst, danach, später, plötzlich, schließlich, zum Schluss
-- ★★ Ziehe drei Erzählsteine und erfinde eine Geschichte. => individuell
-- ★★ Erzähle eine Geschichte so, dass sie spannend wird. Wo machst du eine Pause? => vor dem Höhepunkt
-- ★★ Dein Partner stellt nach deiner Erzählung drei W-Fragen. Konntest du sie beantworten? => individuell
-- ★★★ Erzähle dieselbe Geschichte einmal fröhlich, einmal gruselig. Was ändert sich? => Stimme, Tempo, Wortwahl
-- ★★★ Erzähle ein Märchen aus der Sicht des Wolfs. => individuell
 
 ## Unterrichtsideen
 ### Aus der Handreichung

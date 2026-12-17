@@ -73,26 +73,8 @@ Das Kind ist in der Lage, …
 - Zahlendreher: 74 statt 47. [[ohne Beleg]]
 - In der Hundertertafel wird nach unten mit +1 statt +10 gedacht. [[ohne Beleg]]
 
-## Für Kinder
-**10 Einer** sind **1 Zehner**. Bei der Zahl **47** hast du 4 Zehnerstangen und 7 einzelne Würfel.
-
-In der **Hundertertafel** ist jede Zahl unter einer anderen genau **10 größer**.
-
 ## Bilder
 ![Hundertertafel mit der Fünferreihe](mathe/hundertertafel.svg)
-
-## Aufgaben
-- ★ Wie viele Zehner und Einer hat 63? => 6 Zehner, 3 Einer
-- ★ Schreibe als Zahl: 8 Zehner und 2 Einer. => 82
-- ★ Nenne die Nachbarzehner von 46. => 40 und 50
-- ★ Welche Zahl steht in der Hundertertafel direkt unter 27? => 37
-- ★★ Ordne: 58, 85, 49, 94, 39. => 39, 49, 58, 85, 94
-- ★★ Zu der Zahl 65 kommen 6 Einer hinzu. Welche Zahl ist es jetzt? Warum? => 71; 5 E + 6 E = 11 E = 1 Z und 1 E
-- ★★ Was ändert sich, wenn du zur Zahl 65 drei Zehnerstangen oder 7 Einerwürfel dazulegst? => 95; 72
-- ★★ Wie viele Z, E sind 15 E? Schreibe die Zahl 3 Z 15 E. => 1 Z 5 E; 45
-- ★★★ Lege 36 mit möglichst wenig Material (Zehnerstangen und Einerwürfel). Lege 36 auch anders. => 3Z 6E; auch 2Z 16E, 1Z 26E, 36E
-- ★★★ Ich bin eine Zahl zwischen 30 und 40. Meine Einerziffer ist doppelt so groß wie meine Zehnerziffer. => 36
-- ★★★ Wie viele Zahlen bis 100 enthalten mindestens einmal die Ziffer 7? => 19
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkaw100sw 1]]

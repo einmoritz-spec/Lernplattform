@@ -73,26 +73,9 @@ Beete sind höchstens etwa 1,20 m breit, damit man von beiden Seiten bis zur Mit
 - Alle Pflanzen seien für Spielbereiche geeignet. Giftige Gehölze wie Goldregen gehören nicht dorthin. [[lkb 21–22]]
 - Ein Gestaltungsprojekt sei in einem Schuljahr fertig. Es dauert in der Regel mehrere Jahre. [[lkb 20]]
 
-## Für Kinder
-Bevor wir einen Garten anlegen, **planen** wir: Wo scheint die Sonne mindestens den halben Tag? Wo ist Wasser? Wo spielen wir, wo ruhen wir uns aus, wo gärtnern wir, wo wohnen Tiere? Im Garten tragen wir **feste Schuhe** und legen Werkzeug **sicher** ab. Giftige Pflanzen gehören nicht in den Spielbereich.
-
 ## Bilder
 ![Nutzungsräume-Konzept an der Heynlinschule in Königsbach-Stein](schulgarten/plan/nutzungsraeume.webp)
 ![Modell für einen Schulgarten: der Lerngarten in Karlsruhe](schulgarten/plan/lerngarten-karlsruhe.webp)
-
-## Aufgaben
-- ★ Nenne drei Dinge, die ein Garten zum Gärtnern braucht. => Licht (Sonne), Boden, Wasser
-- ★ Warum legt man den Gemüsegarten an einen sonnigen Platz? => Gemüse braucht mindestens den halben Tag Sonne, sonst gibt es weniger Ernte.
-- ★ Warum soll man Werkzeug nie mit den Zinken nach oben liegen lassen? => Man kann darauf treten, und der Stiel kann einen am Kopf treffen.
-- ★★ Wie tief soll der Boden für Nutzpflanzen mindestens sein? => mindestens spatentief, etwa 30 cm
-- ★★ Nenne die fünf Nutzungsräume eines Schulgeländes. => Spiel- und Bewegungsräume, Ruhe- und Kommunikationsräume, Naturräume, Handlungsräume, Sinnesräume
-- ★★ Wohin gehört ein Barfußpfad: Sinnesraum oder Spielraum? => Sinnesraum
-- ★★ Welche Pflanzen gehören nicht in Spielbereiche? => giftige wie Pfaffenhütchen, Stechpalme, Seidelbast, Goldregen
-- ★★ Wie wird ein Teich am Ufer gesichert? => Einfriedung, Geländer oder Flachwasserzone, die mindestens 1 m hineinreicht
-- ★★★ Nenne die fünf Schritte der Planung. => Bestandsaufnahme, Wünsche, Planung, Umsetzung, Nutzung und Pflege
-- ★★★ Wer sollte bei einem größeren Umbau des Schulgeländes mit einbezogen werden? => Schulträger und Gartenbauamt
-- ★★★ Warum braucht ein Gemüsegarten einen Wasseranschluss in der Nähe? => Bei ausbleibendem Regen muss regelmäßig gegossen werden.
-- ★★★ Ein Beet ist 3 m lang und 1 m breit. Wie groß ist seine Fläche? => 3 m²
 
 ## Unterrichtsideen
 - **Traumschulhof:** Wünsche sammeln und Modelle bauen. [[lkb 20]]

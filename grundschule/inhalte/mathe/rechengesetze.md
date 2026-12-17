@@ -56,26 +56,8 @@ Was in **Klammern** steht, wird zuerst gerechnet. **Punkt vor Strich** bedeutet:
 - Punkt vor Strich wird missachtet (3 + 4 · 5 = 35). [[ohne Beleg]]
 - Beim Verteilen wird ein Teil vergessen: 7 · 16 = 70 + 6. [[ohne Beleg]]
 
-## Für Kinder
-Bei **Plus** und **Mal** darfst du die Zahlen tauschen. Bei Minus und Geteilt geht das nicht!
-
-**Punkt vor Strich:** Erst die Malaufgabe, dann die Plusaufgabe. Bei **3 + 4 · 5** rechnest du zuerst 4 · 5 = 20, dann 3 + 20 = **23**.
-
 ## Bilder
 ![Tauschaufgabe am Punktefeld](mathe/rechengesetze.svg)
-
-## Aufgaben
-- ★ Rechne geschickt: 7 + 18 + 3 => 28
-- ★ Rechne geschickt: 25 + 39 + 75 => 139
-- ★ 2 · 17 · 5 => 170
-- ★★ 10 + 2, 9 + 3, 8 + 4, 7 + 5. Was fällt dir auf? => Immer 12: Die erste Zahl wird um 1 kleiner, die zweite um 1 größer.
-- ★★ 3 + 4 · 6 und (3 + 4) · 6 => 27 und 42
-- ★★ 48 − 12 : 4 => 45
-- ★★ Zerlege geschickt: 8 · 13 => 8 · 10 + 8 · 3 = 104
-- ★★ Rechne geschickt: 14 − 9 und 15 − 10. Was fällt dir auf? => Beide 5: Beide Zahlen wurden um 1 vergrößert.
-- ★★★ Setze Klammern so, dass das Ergebnis stimmt: 6 + 4 · 3 − 1 = 20 => (6 + 4) · (3 − 1) = 20
-- ★★★ Finde eine schnelle Lösung: 99 + 98 + 97 + 3 + 2 + 1 => 300
-- ★★★ Gilt das Tauschgesetz auch bei Geteiltaufgaben? Prüfe mit 12 : 4 und 4 : 12. => Nein, 12 : 4 = 3, aber 4 : 12 ist keine natürliche Zahl.
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkarsv 29]]

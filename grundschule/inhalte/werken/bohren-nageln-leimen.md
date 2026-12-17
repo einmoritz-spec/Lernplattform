@@ -60,22 +60,8 @@ Schraubverbindungen sind **lösbar** und halten fester als Nägel. Holz **vorboh
 - Zu dicke Schrauben ohne Vorbohren – das Holz spaltet. [[ohne Beleg]]
 - Zu viel Leim und keine Pressung. [[ohne Beleg]]
 
-## Für Kinder
-Beim Bohren liegt immer ein **Abfallholz** unter dem Werkstück. An der **Bohrmaschine** arbeitet nur deine Lehrkraft – mit **Schutzbrille** und **ohne Handschuhe**. Den Nagel hältst du mit einer Wäscheklammer fest, den Hammer ganz hinten am Stiel. Schrauben drehst du **rechts rein, links raus**.
-
 ## Bilder
 ![Drillbohrer, Hammer und Nagel, Schraube, Leim mit Zwinge](werken/bohren.svg)
-
-## Aufgaben
-- ★ Was legst du unter das Werkstück, wenn du bohrst? => ein Abfallholz
-- ★ Wie drehst du eine Schraube hinein? => im Uhrzeigersinn (rechts herum)
-- ★ Womit wird genagelt? => mit dem Hammer
-- ★★ Wozu dient eine Leimzwinge? => Sie hält kleine Werkstückteile fest, bis der Kleber abgebunden ist.
-- ★★ Ein Brett ist 10 mm dick. Wie lang sollte der Nagel ungefähr sein? => etwa 25 bis 30 mm
-- ★★ Womit hältst du einen kleinen Nagel, ohne dir auf die Finger zu schlagen? => mit einer Zange, Wäscheklammer oder einem Stück Karton
-- ★★ Warum bohrt man vor dem Schrauben vor? => damit das Holz nicht spaltet und die Schraube gerade hineingeht
-- ★★★ Nenne drei Sicherheitsregeln an der Tischbohrmaschine. => z. B. Schutzbrille, Haare zusammenbinden, keine Handschuhe, Werkstück einspannen
-- ★★★ Was ist der Unterschied zwischen einer Schraub- und einer Leimverbindung? => Schraubverbindungen sind lösbar, Leimverbindungen dauerhaft.
 
 ## Versuche
 ### Welche Verbindung hält am besten?
