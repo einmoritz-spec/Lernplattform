@@ -1,0 +1,48 @@
+---
+titel: Realistische Kinderliteratur
+bereich: literatur
+literatur: gattung
+klassen: 1, 2, 3, 4
+kurz: Geschichten, die so passieren könnten – Lebenswelt wiedererkennen, Fremdes verstehen und darüber ins Gespräch kommen.
+lehrplan: lsa-d34-erschliessen, lsa-d34-textwissen, he-d-rezipieren, he-d-lesarten, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
+bild: deutsch/realistische-kinderliteratur.svg
+buch: kruse12 4–7
+schlagworte: realistische Kinderliteratur, Kinderroman, problemorientierter Kinderroman, psychologischer Kinderroman, tragikomischer Kinderroman, Problembilderbuch, Lebensweltbezug, Perspektivenübernahme, Empathie, Alterität, fantastisch, Hirbel, Rico
+---
+## Sachinfo
+### Was heißt „realistisch“? [[kruse12 4]]
+Im Alltag nennen wir realistisch, was machbar oder zumindest wahrscheinlich ist. Bei literarischen Texten heißt das: Das Erzählte lässt sich mit unserem Verständnis von Wirklichkeit vereinbaren. Kommen Übersinnliches, Magisches oder Märchenhaftes ins Spiel, sprechen wir von **fantastischer** Literatur – dort tummeln sich Feen, Hexen und Monster in Welten, in denen das Unmögliche möglich wird. Realistische Literatur bezieht sich dagegen auf die empirische, reale Welt und versucht sie mit vielen Darstellungsmitteln zu erfassen – die äußere Wirklichkeit ebenso wie Gedanken, Gefühle, Sehnsüchte und Träume.
+
+Auch für das Bilderbuch gilt diese Unterscheidung: Eine Geschichte ist möglich (Realistik) oder nach unserem Wirklichkeitsmodell nicht möglich (Fantastik). [[staiger22 18]] Im erzählenden Bilderbuch mischen sich beide Ebenen auffallend häufig. [[thi 222]]
+
+### Spielarten des realistischen Kinderromans [[kruse12 4–5]]
+- **Problemorientiert:** Peter Härtlings *Das war der Hirbel* (1973) erzählt ungeschönt vom Leben eines kranken Jungen im Kinderheim – mit Mitteln von Reportage, Bericht und Kommentar. Eine so wertungsfreie Darstellung war damals neu.
+- **Psychologisch:** Ich-Erzählung, personales Erzählen und innerer Monolog zeigen die Innenwelt der Figuren, etwa in Kirsten Boies *Mit Kindern redet ja keiner* (ein Mädchen und die Stimmungsschwankungen ihrer Mutter).
+- **(Tragi-)komisch:** Probleme heutiger Lebensverhältnisse – vor allem in der Familie – werden ernst genommen, ohne die Lebenslust aus dem Blick zu verlieren, etwa in *Rico, Oskar und die Tieferschatten* von Andreas Steinhöfel, dessen Held sich selbst „tiefbegabt“ nennt.
+
+Auch im Bilderbuch sind seit den 1980er-Jahren Alltagsthemen wie Trennung der Eltern, Armut, Tod und Gewalt angekommen; Problembilderbücher greifen soziale Konflikte und Tabuthemen auf. [[thi 221–222]] Die zunehmende Psychologisierung der Kinderliteratur macht das Nachvollziehen von Figurenperspektiven immer wichtiger. [[spin06ll 10]]
+
+### Mehr als ein Themenlieferant [[kruse12 5]]
+Behinderung und Ausgrenzung, Krankheit und Tod, Armut, Familienkonflikte und Scheidung – realistische Kinderliteratur verhandelt gesellschaftlich wichtige Themen. Im Unterricht verleitet das dazu, nur das Thema in den Mittelpunkt zu stellen und den Roman als Träger von Sachinformation zu nutzen. In einer Befragung begründeten Grundschullehrkräfte ihre Vorliebe für realistische Kinderromane gerade damit, dass Thema, Problem und Figuren schnell erkennbar seien und ein „Sachgespräch“ möglich werde. Damit bleibt viel von der eigenen Poetik und Wirkung dieser Bücher ungenutzt.
+
+### Warum Kinder realistische Geschichten mögen [[kruse12 5–6]]
+Kinder mögen, was „wahr“ ist oder sein könnte: Ihr Weltwissen und ihre Erfahrungen kommen vor, werden gebraucht und erweitert.
+- **Wiedererkennen:** Handlung, Figuren, Raum und Zeit passen zur Welt der Kinder – irgendwo gibt es immer Vertrautes, das der Vorstellung auf die Sprünge hilft. Ein Vorschulkind kommentiert beim Vorlesen eines Bilderbuchs sofort, wie es in seinem eigenen Kindergarten ist.
+- **Sich im Fremden erkennen:** Auch im Anderen kann man Eigenes entdecken – eine Viertklässlerin wünscht sich den Hund aus *Winn-Dixie*, setzt ihm aber selbstbewusst ihre eigenen Kaninchen entgegen.
+- **Das Ich in der Mitte:** „Ich hätte auch …“, „Ich würde nie …“, „Ich will auch …“ – viele Äußerungen von Grundschulkindern zu realistischer Literatur stellen das eigene Ich in den Mittelpunkt.
+
+### Was Kinder dabei literarisch lernen [[kruse12 6–7]]
+- **Perspektiven übernehmen:** Ein Kind aus der realen Welt lässt sich leichter vorstellen als ein Gnom oder eine Hexe – ohne die Vorgaben starker Medienbilder. Die Motive der Figuren stammen aus der kindlichen Gefühls- und Erfahrungswelt, sodass sich Zusammenhänge zwischen Handeln und Empfinden gut entdecken lassen.
+- **Beteiligt sein und genau hinsehen:** Nicht nur Identifikation, auch Abgrenzung erzeugt persönliches Angesprochensein. Daraus entstehen die Fragen, die zum Weiterlesen treiben: Warum hat sie das getan? Wie kommt er da wieder heraus? Hätte ich das auch gemacht?
+- **Fremdes erfahren:** Auch bei viel Übereinstimmung bleibt jede Figur ein anderes Subjekt – Literatur führt so über sich selbst hinaus. Die Verankerung im Alltag hilft, diese Alterität zu verarbeiten.
+- **Darüber sprechen:** Grundschulkinder erzählen gern, wie es bei ihnen ist, und urteilen spontan. In einem Gespräch über *Mit Kindern redet ja keiner* hält ein Kind den Vater für gemein, weil er nichts erklärt – ein anderes entgegnet, der Vater habe selbst nichts verstanden. Solche Momente führen mitten in den Konflikt des Buches; die Lehrkraft hält mit passenden Impulsen den Ball im Spiel. → [Literarische Gespräche](#/thema/deutsch/literarisches-gespraech)
+
+## Typische Fehler
+- Das Buch wird nur als Anlass für ein Sachgespräch über Krankheit, Behinderung oder Scheidung gelesen. [[kruse12 5]]
+
+## Bilder
+![Realistische Kinderliteratur](deutsch/realistische-kinderliteratur.svg)
+
+## Wortschatz
+- realistisch: so, dass es nach unserem Wirklichkeitsverständnis passieren könnte [[kruse12 4]]
+- fantastisch: mit Übersinnlichem, Magischem oder Märchenhaftem [[kruse12 4]]

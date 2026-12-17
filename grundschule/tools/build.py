@@ -41,7 +41,7 @@ REIHE = {
     "werken": "werkraum-sicherheit planen-orientierungshilfen messen-anreissen praesentieren-bewerten papier-sorten falten-falzen schneiden-kleben kleisterpapier-schoepfen buchbinden fasern-faeden knoten-flechten filzen naehen-sticken weben holz-baum-brett saegen-feilen-schleifen bohren-nageln-leimen oberflaechen konstruktionen fahrzeugbau foerdertechnik ton stromkreis-modell energie-kraftwerk motor-getriebe roboterspiel-algorithmen grafisch-programmieren",
     "schulgarten": "gartenarten schulgarten-gestalten gartengeraete gaertnern-ohne-garten blumen-zierpflanzen kletterpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren faerbe-faser-oelpflanzen ernte-verwertung saatgut-vermehrung nuetzlinge bienenfreundlich lebensraeume-biotope garten-sinne forschen-im-garten gartenjahr-klima",
     "mathe": "zahlen-bis-20 zahlzerlegung einspluseins zahlenraum-100 rechnen-bis-100 einmaleins division rechengesetze zahlenraum-1000 halbschriftlich schriftliche-addition schriftliche-subtraktion roemische-zahlen zahlenraum-million schriftliche-multiplikation schriftliche-division teilbarkeit sachaufgaben orientierung-raum ebene-figuren koerper symmetrie wuerfelgebaeude koerpernetze geodreieck-zirkel umfang-flaeche vergroessern-parkette geld zeit-uhr laengen gewichte hohlmasse brueche-komma muster-folgen zahlenmauern zuordnungen programmieren daten-diagramme kombinatorik zufall",
-    "deutsch": "gespraechsregeln erzaehlen zuhoeren szenisches-spiel vortragen anlaute handschrift schreibprozess erzaehlung-schreiben beschreiben brief kreatives-schreiben digital-schreiben rechtschreibstrategien grossschreibung doppelkonsonant-dehnung woerterbuch satzzeichen s-laute lesen-lernen vorlesen lesestrategien maerchen gedichte kinderbuch comics sachtexte fabeln-sagen medien nomen satzarten verben adjektive wortfamilien pronomen kleine-wortarten satzglieder satzgefuege sprachvielfalt",
+    "deutsch": "gespraechsregeln erzaehlen zuhoeren szenisches-spiel vortragen anlaute handschrift schreibprozess erzaehlung-schreiben beschreiben brief kreatives-schreiben digital-schreiben rechtschreibstrategien grossschreibung doppelkonsonant-dehnung woerterbuch satzzeichen s-laute lesen-lernen vorlesen lesestrategien literarisches-lernen literarisches-gespraech handlungs-produktionsorientiert bilderbuch erstleseliteratur kinderbuch realistische-kinderliteratur maerchen fabeln-sagen gedichte comics sachtexte medien nomen satzarten verben adjektive wortfamilien pronomen kleine-wortarten satzglieder satzgefuege sprachvielfalt",
     "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haustiere wiese insekten-bienen wald gewaesser teich-see bach-fluss meer-kueste gewaesser-erkunden saeugetiere-am-wasser wasservoegel amphibien fische kleintiere-im-wasser wasserpflanzen nahrungskette landwirtschaft nutzpflanzen koerper-sinne zaehne ernaehrung trinken obst-gemuese saison-region getreide-brot milch kochen mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell lebensmittel-wertschaetzen sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass deutschland bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
 }
 
@@ -837,6 +837,8 @@ def baue_thema(pfad, fach):
     meta = {k: thema[k] for k in ("id", "fach", "titel", "bereich", "klassen", "kurz", "lehrplan", "bild", "laender")}
     if kopf.get("feld"):
         meta["feld"] = thema["feld"] = kopf["feld"]
+    if kopf.get("literatur"):
+        meta["lit"] = kopf["literatur"]
     meta["n"] = len(aufgaben)
     meta["text"] = text
     meta["bilder"] = bilder
@@ -969,6 +971,32 @@ def baue_zeitschriften(themen_ids):
     return hefte
 
 
+def baue_buecherregal(themen_ids):
+    """inhalte/buecherregal.md: ## Titel | Autor:in | Illustration | Jahr | Art | Altersangabe, dann „thema: id“ und eine Notiz mit [[Beleg]]."""
+    pfad = ROOT / "inhalte" / "buecherregal.md"
+    if not pfad.exists():
+        return []
+    AKTUELL.clear(); AKTUELL.update({"id": "buecherregal", "fach": "deutsch", "titel": "Bücherregal"})
+    regal = []
+    for block in re.split(r"^## ", pfad.read_text(encoding="utf-8"), flags=re.M)[1:]:
+        kopfz, *rest = block.strip().split("\n")
+        f = [x.strip() for x in kopfz.split("|")] + [""] * 6
+        thema = ""
+        notiz = []
+        for z in rest:
+            if z.startswith("thema:"):
+                thema = z[6:].strip()
+            elif z.strip():
+                notiz.append(z.strip())
+        if thema and thema not in themen_ids:
+            FEHLER.append(f"Bücherregal „{f[0]}“: Thema „{thema}“ unbekannt")
+        if "[[" not in " ".join(notiz):
+            FEHLER.append(f"Bücherregal „{f[0]}“: Notiz ohne Beleg")
+        regal.append({"titel": f[0], "autor": f[1], "ill": f[2], "jahr": f[3], "art": f[4], "ab": f[5],
+                      "thema": thema, "notiz": inline(" ".join(notiz))})
+    return regal
+
+
 def main():
     daten = ROOT / "daten"
     (daten / "themen").mkdir(parents=True, exist_ok=True)
@@ -1031,6 +1059,7 @@ def main():
     (ROOT / "js" / "blatt" / "steckbrief-daten.js").write_text(
         "/* erzeugt von tools/build.py – nicht von Hand ändern */\nAB.STECKBRIEFE = " + json.dumps(STECK_ALLE, ensure_ascii=False) + ";\n", encoding="utf-8")
     (daten / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
+    (daten / "buecherregal.json").write_text(json.dumps(baue_buecherregal({t["id"] for t in index}), ensure_ascii=False), encoding="utf-8")
     themen_ids = {t["id"] for t in index}
     hefte = baue_zeitschriften(themen_ids)
     sys.path.insert(0, str(ROOT / "tools" / "friedrich"))

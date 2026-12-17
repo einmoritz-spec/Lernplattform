@@ -1,0 +1,73 @@
+---
+titel: Literarisches Lernen
+bereich: literatur
+literatur: lernen
+klassen: 1, 2, 3, 4
+kurz: Was Kinder an Literatur lernen – die elf Aspekte nach Spinner, literarische Kompetenz und ästhetische Erfahrung.
+lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, he-d-rezipieren, he-d-lesarten, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
+bild: deutsch/literarisches-lernen.svg
+buch: spin06ll 6–16 | abraham08 13–24 | duncker99 9–17
+schlagworte: literarisches Lernen, elf Aspekte, Spinner, literarische Kompetenz, Lesekompetenz, poetische Kompetenz, Vorstellungsbildung, Perspektivenübernahme, Fiktionalität, Symbol, Metapher, Gattung, Intertextualität, implizites Lernen, ästhetische Erfahrung, Alterität, Anschlusskommunikation
+---
+## Sachinfo
+### Literatur und Lernen [[spin06ll 6–7]]
+Mit **literarischem Lernen** sind Lernprozesse gemeint, die sich speziell auf fiktionale, poetische Texte beziehen. Der Begriff grenzt sich von der **Lesekompetenz** ab, die seit PISA stark pragmatisch verstanden wird und literarische wie nichtliterarische Texte gleich behandelt. Auswertungen von PISA und IGLU zeigen, dass der kompetente Umgang mit literarischen Texten andere Anforderungen stellt als der mit Sachtexten. Literarisches Lernen schließt außerdem Hören und Sehen ein – Kinder begegnen Literatur schon vor dem Lesenlernen in Liedern, Hörgeschichten und im Theater.
+
+- **Kompetenzorientiert:** Es geht weniger darum, ein Werk „richtig“ zu deuten, als um Fähigkeiten, die beim nächsten Text wieder helfen. Dazu gehört kumulatives Lernen – und die Einsicht, dass Gelerntes nicht von selbst auf andere Texte übertragen wird. [[spin06ll 7]]
+- **Mehr als Lesefreude, aber kein Gegensatz dazu:** Ein genaueres Verstehen literarischer Ausdrucksweisen kann die Einstellung zum Lesen gerade verbessern. Analyse von Stilmitteln, Versmaß und Erzähltechnik allein greift zu kurz, weil Vorstellungsbildung und Perspektivenübernahme dabei fehlen. [[spin06ll 7]]
+- **Von Anfang an:** Literarisches Lernen ist nicht erst Sache höherer Klassen, sondern beginnt in der Grundschule und wird durch Vorlesen vor der Schule vorbereitet. [[spin06ll 7]]
+
+### Die elf Aspekte literarischen Lernens [[spin06ll 8–13]]
+Die Aspekte reichen vom imaginativen Eintauchen bis zum distanzierten literaturgeschichtlichen Bewusstsein – alle sind aber auf allen Klassenstufen bedeutsam. Grundschulkinder begegnen etwa der Geschichtlichkeit von Literatur an altertümlichen Wörtern im Märchen. [[spin06ll 8]]
+
+1. **Beim Lesen und Hören Vorstellungen entwickeln.** Literarische Texte regen an, sich Landschaften, Räume, Figuren, Geräusche und Stimmungen mit allen Sinnen vorzustellen – nicht beliebig, sondern als Entfalten dessen, was im Text angelegt ist. Kinder neigen dazu, den Text mit eigenen Alltagserfahrungen gleichzusetzen; Ziel ist es, ihre intensive Vorstellungsbildung zu erhalten und zunehmend genauer, flexibler und textnäher zu machen. Kreativ-produktive Verfahren unterstützen das besonders. [[spin06ll 8]]
+2. **Subjektive Beteiligung und genaue Wahrnehmung ins Spiel bringen.** Persönliches Angesprochensein und Aufmerksamkeit für den Text steigern sich gegenseitig. In der Grundschule lässt sich der eigene Bezug noch offen ansprechen, etwa indem Kinder ähnliche Erfahrungen erzählen und mit dem Text vergleichen; Fragen nach Intimem verbieten sich aber. [[spin06ll 8–9]]
+3. **Sprachliche Gestaltung aufmerksam wahrnehmen.** Schon Grundschulkinder sind offen für Parallelismus, Reihung, Wiederholung und Gegensätze in Kinderliedern, Bilderbüchern und Geschichten. Wichtig ist, die Wirkung zu erfahren – etwa beim Überlegen, wann eine Wortwiederholung sinnvoll ist. Produktiv: weggelassene Wörter einsetzen, in eine andere Erzählperspektive umschreiben, nach Mustern eigene Texte schreiben. [[spin06ll 9]]
+4. **Perspektiven literarischer Figuren nachvollziehen.** Identifikation und Abgrenzung wechseln sich ab: Man findet Eigenes wieder und nimmt zugleich die Fremdheit einer Figur wahr. Zentral ist der Zusammenhang von Innenwelt und äußerer Handlung. Kinder verstehen Texte anfangs meist aus der Sicht einer einzigen Figur; später erkennen sie Unterschiede zwischen Figuren und setzen sie zueinander in Beziehung. [[spin06ll 9–10]]
+5. **Narrative und dramaturgische Handlungslogik verstehen.** Vieles erschließt sich erst, wenn man Textstellen miteinander verbindet – was im Alltag zufällig wäre, bekommt im Text Bedeutung. In Kirsten Boies *Man darf mit dem Glück nicht drängelig sein* muss das Kind selbst herausfinden, was der Wunderstein bedeutet. [[spin06ll 10]]
+6. **Mit Fiktionalität bewusst umgehen.** Kindern fällt die Unterscheidung von Fiktion und Wirklichkeitsaussage noch schwer, doch im Rollenspiel kennen sie Fiktion selbst. Ein gutes Feld sind Tierfiguren: von deutlich vermenschlichten Tieren bis zu Geschichten wie *Winzling*, die erfunden sind und trotzdem echtes Wolfsverhalten zeigen. [[spin06ll 10–11]]
+7. **Metaphorische und symbolische Ausdrucksweise verstehen.** Kinder können Symbole kaum erklären, haben aber ein intuitives Verständnis – etwa für den Wald im Märchen als Ort von Gefahr und Bewährung. Ein Zugang: „Was fällt dir zu ‚Wald‘ ein? Was bedeutet der Wald für Rotkäppchen, für Hänsel und Gretel?“ So wird sichtbar, dass sich die Bedeutung aus dem Text heraus anreichert. [[spin06ll 11–12]]
+8. **Sich auf die Unabschließbarkeit des Sinnbildungsprozesses einlassen.** Literarische Texte kommen nicht zu einem endgültigen Ergebnis; Ziel ist nicht, ihnen jede Rätselhaftigkeit zu nehmen. Kinder sind dafür besonders offen, etwa bei Nonsenstexten. [[spin06ll 12]]
+9. **Mit dem literarischen Gespräch vertraut werden.** Sich mit anderen über Texterfahrungen austauschen ist eine eigene Teilkompetenz: eigene Deutungen einbringen, andere nachvollziehen, das Gespräch als gemeinsame Suche verstehen. → [Literarische Gespräche](#/thema/deutsch/literarisches-gespraech) [[spin06ll 12–13]]
+10. **Prototypische Vorstellungen von Gattungen gewinnen.** Statt Merkmalslisten auswendig zu lernen, lernen Kinder typische Beispiele von Märchen oder Fabeln kennen und verbinden den Begriff mit diesen Ankerbeispielen – ohne die Illusion, dass sich jeder Text eindeutig einordnen lässt. [[spin06ll 13]]
+11. **Literaturhistorisches Bewusstsein entwickeln.** Vor allem ein Ziel höherer Klassen; in der Grundschule lässt sich Intertextualität anbahnen, weil viele Kinderbücher auf frühere Texte wie Märchen anspielen. [[spin06ll 13]]
+
+### Lesen, Hören, Schreiben und andere Medien [[spin06ll 13–15]]
+- **Medienästhetisches Lernen:** Viele Teilkompetenzen gelten für Film wie für Literatur – symbolisches Verstehen, Umgang mit Fiktion, dramaturgische Logik. Der Weg muss nicht immer vom Buch zum Film führen: Am Film lässt sich üben, aus Mimik, Gestik und Kleidung auf Inneres zu schließen, und das dann auf einen literarischen Text übertragen. [[spin06ll 13–14]]
+- **Sachtexte:** Wer ein Sachbuch liest, weil eine fremde Welt fasziniert, liest ebenfalls „literarisch“ – gerade Jungen befriedigen mit Sachbüchern auch imaginative Bedürfnisse. [[spin06ll 14–15]]
+- **Schreiben:** Gerade in der Grundschule hängen Lesen und Schreiben beim literarischen Lernen eng zusammen; beim kreativen Schreiben spielen Handlungslogik und sprachliche Gestaltung eine zentrale Rolle. [[spin06ll 15]]
+
+### Implizit und explizit lernen [[spin06ll 16]]
+Kinder schreiben Fantasiegeschichten nach narrativen Mustern, die sie aus Geschichten kennen – Komplikation und Auflösung, Held und Gegenspieler –, ohne diese Muster benennen zu können. Unterricht, der nur bewusstes Analysieren im Blick hat, verschenkt deshalb Lernchancen: Kompetentes Lesen beruht immer auch auf implizitem Wissen, und Kinder können oft viel mehr, als sie erklären können. Lernförderlich ist es, ein eigenes Schreiben nach Muster mit anschließender Reflexion zu verbinden. Für das implizite Lernen ist das **Vorlesen** wichtig – mit Tempo und Pausen, die Vorstellungen entstehen lassen, und mit der Stimme für die Innensicht der Figuren.
+
+### Methoden: Vielfalt, aber keine Beliebigkeit [[spin06ll 15–16]]
+Gespräch und Analyse, offenes literarisches Gespräch, Vorlesesituationen und produktives Arbeiten kommen infrage. Methoden dürfen sich aber nicht verselbstständigen – weder die Analyse rhetorischer Figuren als Selbstzweck noch geschäftiges Tun im handlungs- und produktionsorientierten Unterricht ohne klares Kompetenzziel. Meist ist eine gut überlegte Verbindung mehrerer Zugänge sinnvoll. → [Handelnd und produktiv mit Literatur](#/thema/deutsch/handlungs-produktionsorientiert)
+
+### Lesekompetenz, literarische und poetische Kompetenz [[abraham08 17–22]]
+Abraham ordnet die Kompetenzen zwei verschiedenen kulturellen Praxen zu – nicht als Stufenfolge von „einfach“ zu „höher“. [[abraham08 18–19]]
+- **Lesekompetenz** erwirbt, wer erfährt, dass Texte beim Lösen von Problemen helfen. [[abraham08 17–18]]
+- **Literarische Kompetenz** erwirbt, wer erfährt, dass auch zweckfreie Texte mit den eigenen Problemen zu tun haben: Sie lösen sie kaum, schärfen aber den Blick für Alternativen, zeigen, dass man mit einer Erfahrung nicht allein ist, fördern Einfühlung und bieten Trost. [[abraham08 18]]
+- **Poetische Kompetenz** entsteht im Überschneidungsbereich von drei Feldern: **Rezeptionskompetenz** (Nähe zu Figuren und Schauplätzen, Distanz zur Machart), **literarisch-ästhetische Bildung** (Formen und Gestalten erkennen) und **literarische Handlungskompetenz** (sich austauschen in Gespräch, Inszenierung und eigenem Schreiben). [[abraham08 20–21]]
+
+Alle drei Felder werden angelegt, bevor das Lesenlernen beginnt; am meisten gilt das für die Rezeptionskompetenz, die sich durch Zuhören – Vorlesen und Hörbücher – schulen lässt. Märchen kommen dem entgegen: Formelhaftigkeit, Wiederholung und Dreischritt erleichtern das Verarbeiten ohne Schrift. [[abraham08 21–22]] Literarisch-ästhetische Sozialisation ist heute multimedial; viele Stoffe kennen Kinder zuerst aus Hörkassette, Film oder DVD. [[abraham08 13–14]] Abraham plädiert dafür, Medienprodukte zu vergleichen und zu bewerten, statt Medien pauschal abzuwerten. [[abraham08 23–24]]
+
+### Ästhetische Erfahrung [[duncker99 9–17]]
+Ästhetische Erfahrung ist eingebunden in den Alltag: im Staunen, in Faszination, im Aufsuchen des Schönen und im Ausprobieren von Neuem. [[duncker99 9]] Anders als in einem linear aufgebauten Lehrgang kennt Erfahrungslernen Umwege, Suchbewegungen und das Widerständige, an dem sich Lernen entzündet. [[duncker99 10]] Duncker beschreibt vier Strukturmomente:
+1. **Sinnliche Erfahrung:** Eine Erfahrung beginnt dort, wo etwas Unerwartetes die Sinne trifft und Erwartungen durchkreuzt – oder im Staunen. [[duncker99 11–12]]
+2. **Symbolische Verarbeitung:** Eindrücke werden nicht nur sprachlich verarbeitet, sondern auch in Bildern, Musik, Bewegung und Szene; dabei wird zerlegt und neu zusammengesetzt, und es entstehen neue Bedeutungen. [[duncker99 12–15]]
+3. **Genuss:** Nach Jauß spannt sich ästhetische Erfahrung vom Staunen über genussvolle Identifikation und spielerische Distanz bis zur Erkenntnis des Neuen. [[duncker99 15–16]]
+4. **Kultureller Ausdruck:** Erfahrungen werden in Gestik, Bild, Musik oder Szene mitgeteilt – oft im Austausch mit Gleichaltrigen. [[duncker99 16–17]]
+
+## Typische Fehler
+- Gattungsmerkmale werden als Liste auswendig gelernt, ohne typische Beispiele zu kennen. [[spin06ll 13]]
+- Produktive Methoden werden eingesetzt, ohne zu klären, welche Kompetenz sich entwickeln soll. [[spin06ll 15–16]]
+- Literaturunterricht hat nur explizites Analysieren im Blick und übersieht das implizite Wissen der Kinder. [[spin06ll 16]]
+
+## Bilder
+![Literarisches Lernen](deutsch/literarisches-lernen.svg)
+
+## Wortschatz
+- Fiktionalität: Literarische Texte verweisen nicht direkt auf die Wirklichkeit, sondern schaffen ein eigenes Bezugssystem [[spin06ll 10]]
+- Alterität: Erfahrung des Anderen, Fremden an Figuren und Texten [[spin06ll 9]]
+- Intertextualität: Bezüge eines Textes auf andere Texte, z. B. Anspielungen auf Märchen [[spin06ll 13]]
+- Anschlusskommunikation: Austausch mit anderen über das Gelesene [[spin06ll 12]]

@@ -27,7 +27,7 @@ FAECHER = [
     ("mathe", "Mathe", [("zahl", "Zahl und Operation"), ("raum", "Raum und Form"), ("groessen", "Größen und Messen"),
                         ("muster", "Muster und Strukturen"), ("daten", "Daten und Zufall")]),
     ("deutsch", "Deutsch", [("sprechen", "Sprechen und Zuhören"), ("schreiben", "Schreiben"), ("rechtschreibung", "Rechtschreibung"),
-                            ("lesen", "Lesen"), ("texte", "Texte und Medien"), ("sprache", "Sprache untersuchen")]),
+                            ("lesen", "Lesen"), ("literatur", "Literatur"), ("texte", "Sachtexte und Medien"), ("sprache", "Sprache untersuchen")]),
     ("sachunterricht", "Sachunterricht", [("natur", "Tiere und Pflanzen"), ("mensch", "Mensch und Gesundheit"), ("phaenomene", "Natur und Technik"),
                                           ("raum", "Raum und Mobilität"), ("zeit", "Zeit und Wandel"), ("gesellschaft", "Zusammenleben"), ("medien", "Medien")]),
     ("schulgarten", "Schulgarten", [("gestalten", "Garten gestalten"), ("anbau", "Anbau und Pflege"), ("ernte", "Ernte und Verwertung"), ("natur", "Natur erleben und schützen")]),
