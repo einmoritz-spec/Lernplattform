@@ -10894,5 +10894,172 @@
       "url": "https://www.spektrum.de/lexikon/biologie-kompakt/bluete/1707"
     },
     "web": true
+  },
+  {
+    "id": "kmbwte",
+    "kurz": "Kultusministerium BW: Unterweisungshilfe Technik",
+    "titel": "Unterweisungshilfe für das technische Arbeiten mit Schülerinnen und Schülern (Stand Januar 2025)",
+    "autoren": "",
+    "verlag": "Ministerium für Kultus, Jugend und Sport Baden-Württemberg, Gefahrstoffe Schule BW (AG Sicherheit)",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://gefahrstoffe-schule.kultus-bw.de/site/pbs-bw-km-root/get/documents_E-786263839/KULTUS.Dachmandant/KULTUS/Projekte/Gefahrstoffe-Schule-BW/Unterw_Fachrordnung_Technik_StandJan2025.pdf",
+    "apa": {
+      "org": "Ministerium für Kultus, Jugend und Sport Baden-Württemberg",
+      "zusatz": "Gefahrstoffe Schule BW, AG Sicherheit",
+      "url": "https://gefahrstoffe-schule.kultus-bw.de/site/pbs-bw-km-root/get/documents_E-786263839/KULTUS.Dachmandant/KULTUS/Projekte/Gefahrstoffe-Schule-BW/Unterw_Fachrordnung_Technik_StandJan2025.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "dguvbo",
+    "kurz": "DGUV: Sicheres Bohren (Plakat)",
+    "titel": "Sicheres Bohren (DGUV Information 202-068, Plakat)",
+    "autoren": "",
+    "verlag": "Deutsche Gesetzliche Unfallversicherung",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://publikationen.dguv.de/widgets/pdf/download/article/1431",
+    "apa": {
+      "org": "Deutsche Gesetzliche Unfallversicherung",
+      "zusatz": "DGUV Information 202-068",
+      "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1431"
+    },
+    "web": true
+  },
+  {
+    "id": "ukbdok",
+    "kurz": "Unfallkasse Berlin: Eine gute Dokumentation ist wichtig",
+    "titel": "Eine gute Dokumentation ist wichtig (Informationen für Lehrkräfte)",
+    "autoren": "",
+    "verlag": "Unfallkasse Berlin",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.unfallkasse-berlin.de/fileadmin/user_data/service/broschueren/informationen-fur-lehrkrafte/Schulsekretariat/Eine_gute_Dokumentation_ist_wichtig.pdf",
+    "apa": {
+      "org": "Unfallkasse Berlin",
+      "url": "https://www.unfallkasse-berlin.de/fileadmin/user_data/service/broschueren/informationen-fur-lehrkrafte/Schulsekretariat/Eine_gute_Dokumentation_ist_wichtig.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "lihhwz",
+    "kurz": "Kretzschmar & Schneider: Tippliste Holzwerkzeuge (LI Hamburg)",
+    "titel": "Sicheres und erfolgreiches Arbeiten mit Holz / Holzwerkzeugen (Tippliste)",
+    "autoren": "Kretzschmar, T., Schneider, N.",
+    "verlag": "Landesinstitut für Lehrerbildung und Schulentwicklung Hamburg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://li.hamburg.de/resource/blob/652662/b5de83e636170edaeb28f0f5d8a9f41d/pdf-tippliste-holzwerkzeuge-data.pdf",
+    "apa": {
+      "autoren": [
+        "Kretzschmar, T.",
+        "Schneider, N."
+      ],
+      "verlag": "Landesinstitut für Lehrerbildung und Schulentwicklung Hamburg",
+      "url": "https://li.hamburg.de/resource/blob/652662/b5de83e636170edaeb28f0f5d8a9f41d/pdf-tippliste-holzwerkzeuge-data.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "urwfha",
+    "kurz": "Universität Rostock: Werkzeugführerschein, Arbeiten mit dem Hammer",
+    "titel": "Der Werkzeugführerschein, Modul 6, Abschnitt 4: Arbeiten mit dem Hammer",
+    "autoren": "",
+    "verlag": "Universität Rostock, Institut für Grundschulpädagogik, Fachbereich Werken",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://hackmd.io/@Digilab/M6A4",
+    "apa": {
+      "org": "Universität Rostock, Institut für Grundschulpädagogik, Fachbereich Werken",
+      "zusatz": "Der Werkzeugführerschein (Online-Kurs)",
+      "url": "https://hackmd.io/@Digilab/M6A4",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "urwffs",
+    "kurz": "Universität Rostock: Werkzeugführerschein, Die Feinsäge",
+    "titel": "Der Werkzeugführerschein, Modul 2, Abschnitt 2: Die Feinsäge",
+    "autoren": "",
+    "verlag": "Universität Rostock, Institut für Grundschulpädagogik, Fachbereich Werken",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://hackmd.io/@Digilab/M2A2",
+    "apa": {
+      "org": "Universität Rostock, Institut für Grundschulpädagogik, Fachbereich Werken",
+      "zusatz": "Der Werkzeugführerschein (Online-Kurs)",
+      "url": "https://hackmd.io/@Digilab/M2A2",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "urwfls",
+    "kurz": "Universität Rostock: Werkzeugführerschein, Die Laubsäge",
+    "titel": "Der Werkzeugführerschein, Modul 3, Abschnitt 2: Die Laubsäge",
+    "autoren": "",
+    "verlag": "Universität Rostock, Institut für Grundschulpädagogik, Fachbereich Werken",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://hackmd.io/@Digilab/M3A2",
+    "apa": {
+      "org": "Universität Rostock, Institut für Grundschulpädagogik, Fachbereich Werken",
+      "zusatz": "Der Werkzeugführerschein (Online-Kurs)",
+      "url": "https://hackmd.io/@Digilab/M3A2",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "komnet",
+    "kurz": "KomNet NRW: Aufbewahrung ölgetränkter Lappen",
+    "titel": "KomNet-Dialog 11795: Aufbewahrung ölgetränkter Lappen (selbstlöschende Abfallbehälter)",
+    "autoren": "",
+    "verlag": "Landesamt für Gesundheit und Arbeitsschutz Nordrhein-Westfalen",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.komnet.nrw.de/_sitetools/dialog/11795",
+    "apa": {
+      "org": "Landesamt für Gesundheit und Arbeitsschutz Nordrhein-Westfalen",
+      "zusatz": "KomNet-Wissensdatenbank, Dialog 11795",
+      "url": "https://www.komnet.nrw.de/_sitetools/dialog/11795"
+    },
+    "web": true
   }
 ]

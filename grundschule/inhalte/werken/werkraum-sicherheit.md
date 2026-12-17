@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Werkraumordnung, Arbeitsplatz einrichten, Werkzeuge sicher tragen und benutzen, aufräumen.
 lehrplan: th26-we-g3, th26-we-3, th26-we-6, th26-we-9, th26-we-12, th26-we-15, th10-we-g1, th10-we-g3, pr-te-dah3, pr-te-tb2, pr-ls-te12
 bild: werken/werkraum.svg
-buch: swk 20, 23, 28, 30–31, 35–36, 40–43 | oot 6, 17, 19, 21, 23, 33, 47–50
+buch: swk 20, 23, 28, 30–31, 35–36, 40–43 | oot 6, 17, 19, 21, 23, 33, 47–50 | risu 1, 11, 14, 30, 46 | kmbwte 1, 2, 3 | dguvbo 1 | ukbdok 1
 laender: th
 schlagworte: Werkraum, Werkraumordnung, Sicherheit, Arbeitsschutz, Unfall, Schutzbrille, Haare, Schmuck, Arbeitsplatz, Aufräumen, Erste Hilfe, Werkzeugwand, Einweisung
 ---
@@ -15,7 +15,7 @@ Das Erkennen von Verantwortung für die eigene Gesundheit und Sicherheit ist ein
 
 Es sei darauf hingewiesen, dass die vorgegebenen Sicherheitsbestimmungen der Deutschen Gesetzlichen Unfallversicherung sowie der Kultusministerkonferenz auch bei der Umsetzung der dargestellten Beispiele in der Handreichung einzuhalten sind.
 
-Die Handreichung (2013) verweist auf die KMK-Richtlinien zur Sicherheit im Unterricht in der Fassung von 2003; maßgeblich ist heute die überarbeitete **RiSU** (Fassung 2023) in der Umsetzung des jeweiligen Landes. [[ohne Beleg]]
+Die Handreichung (2013) verweist auf die KMK-Richtlinien zur Sicherheit im Unterricht in der Fassung von 2003. Aktuell ist die **Richtlinie zur Sicherheit im Unterricht (RiSU)** in der Fassung vom 21.09.2023 [[risu 1]]; zu einzelnen ihrer Vorgaben sind unterschiedliche Positionierungen in den Ländern nicht auszuschließen, Ergänzungen der Länder dürfen die Empfehlungen aber nicht konterkarieren. [[risu 11]] Bis einschließlich Jahrgangsstufe 4 dürfen Schülerinnen und Schüler nur Tätigkeiten mit geringer Gefährdung verrichten. [[risu 30]]
 
 ### Die Werkraumordnung [[swk 36]]
 Die Werkraumordnung der Handreichung stammt vom Plakat „Die Werkraumordnung“ der Deutschen Gesetzlichen Unfallversicherung (DGUV).
@@ -81,44 +81,26 @@ Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach
 WICHTIG: Erziehungsberechtigte über die Werkraumordnung informieren.
 
 ### Weitere Regeln
-Ergänzend zur Werkraumordnung: lange **Haare zusammenbinden**, Schals, Ketten, Armbänder und Uhren ablegen. An Maschinen (z. B. Tischbohrmaschine) **Schutzbrille** tragen und **keine Handschuhe** – drehende Teile können Handschuhe, Haare und Schmuck erfassen. Späne nie mit der Hand oder durch Pusten entfernen, sondern mit Handfeger oder Pinsel bei stillstehender Maschine. [[ohne Beleg]]
+Lange Haare, Kordeln und lockerer Schmuck dürfen sich nicht in Maschinen verfangen: **Schmuck und Schals ablegen**, Kordeln sichern, **Haare zusammenbinden** oder mit Haarnetz sichern. Holzstaub wird aufgesaugt, nur Späne und grobe Stücke werden gekehrt. [[kmbwte 2, 3]] Staubablagerungen dürfen nicht abgeblasen oder aufgekehrt werden. [[risu 46]]
+
+An der Bohrmaschine gilt: **Schutzbrille** tragen, anliegende Kleidung tragen und lange Haare zusammenbinden, **keine Handschuhe** und keine Accessoires tragen, einen Bohrfutterschutz nutzen; Bohrspäne nur bei **stillstehender Bohrspindel mit einem Staubsauger** entfernen. [[dguvbo 1]]
 
 ### Der Werkraum als Lernort
-Der Werkunterricht ist an den **Werkraum** gebunden: Dort gibt es Werkbänke oder stabile Tische, Schraubstöcke, eine geordnete Werkzeugwand, Materiallager und einen Erste-Hilfe-Kasten. Feste Plätze für jedes Werkzeug (Umrisse an der Wand) machen sofort sichtbar, ob alles zurückgelegt wurde. Die Werkraumordnung wird zu Beginn des Schuljahres gemeinsam besprochen. [[ohne Beleg]]
+Die Geräte zur Brandbekämpfung und Ersten Hilfe (funktionstüchtiger Feuerlöscher, Löschsand, **Verbandkästen**) müssen griffbereit zur Verfügung stehen und regelmäßig überprüft werden. [[risu 14]] Die Kinder kennen die Löscheinrichtungen, die Fluchtwege und den Standort von Verbandkasten und Notfalltelefon; unterwiesen wird zu Beginn jedes Halbjahres. [[kmbwte 1, 2]]
 
 ### Sicher mit Werkzeugen umgehen
-- Werkzeuge **mit der Spitze bzw. Schneide nach unten** tragen, nicht damit laufen oder herumfuchteln. [[ohne Beleg]]
+- Spitze und scharfe Werkzeuge **mit der Spitze nach unten** tragen und **mit dem Griff voran** übergeben. [[kmbwte 3]]
 - Scheren geschlossen und mit dem Griff voran weitergeben.
 - **Werkstück einspannen** (Schraubstock, Schraubzwinge, Sägelade), damit die Hände frei und aus der Schnittrichtung sind.
 - Immer **vom Körper weg** schneiden, feilen und raspeln; die haltende Hand liegt hinter dem Werkzeug.
 - Werkzeuge nach Gebrauch zurück an ihren Platz, scharfe Werkzeuge nie im Werkstück stecken lassen.
 
-### Den Arbeitsplatz einrichten
-Rechtshänder legen das Werkzeug rechts, das Material links bereit (Linkshänder umgekehrt). Auf dem Tisch liegt nur, was gebraucht wird; eine **Unterlage** (Pappe, Schneidunterlage, Zeitung beim Kleistern) schützt den Tisch. Am Ende: Material sortieren, Reste aufheben (Restekiste), Tisch abwischen, kehren, Hände waschen. [[ohne Beleg]]
-
 ### Wenn doch etwas passiert
-Kleine Schnitt- und Schürfwunden versorgt die Lehrkraft aus dem Erste-Hilfe-Kasten; jede Verletzung wird gemeldet und im **Verbandbuch** eingetragen. Kinder lernen: sofort Bescheid sagen, Werkzeug ablegen, nicht weiterarbeiten. [[ohne Beleg]]
-
-### Werkzeugführerschein
-Viele Schulen arbeiten mit einem **Werkzeugführerschein**: Erst nach Einweisung und kleiner Prüfung (Werkzeug benennen, sicher halten, sachgerecht benutzen, aufräumen) darf ein Kind mit Säge, Bohrer oder Handhebelschere selbstständig arbeiten. [[ohne Beleg]]
-
-## Typische Fehler
-- Mit der Schere oder der Säge in der Hand durch den Raum gehen. [[ohne Beleg]]
-- Das Werkstück nur mit der Hand festhalten statt einspannen. [[ohne Beleg]]
-- Handschuhe an der Bohrmaschine tragen („weil es sicherer aussieht“) – genau das ist gefährlich. [[ohne Beleg]]
-- Späne mit dem Mund wegpusten (Splitter fliegen in die Augen). [[ohne Beleg]]
+Bei kleineren Unfällen reicht es aus, Grund, Hergang und Art der Verletzungen in einem **Verbandbuch** oder Verbandblock festzuhalten; diese Dokumentation kann später ein wichtiger Hinweis auf den Unfallzusammenhang sein. [[ukbdok 1]]
 
 ## Bilder
 ![Werkraum mit Werkzeugwand](werken/werkraum.svg)
 ![Sicher arbeiten: Regeln als Piktogramme](werken/regeln.svg)
-
-## Unterrichtsideen
-### Weitere Ideen
-- **Werkraum-Rallye** zu Schuljahresbeginn: Werkzeuge an der Wand finden, Feuerlöscher und Erste-Hilfe-Kasten zeigen, Fluchtweg ablaufen. [[ohne Beleg]]
-- **Werkraumordnung gemeinsam formulieren** und als Plakat mit Piktogrammen gestalten (DB). [[ohne Beleg]]
-- **Werkzeugführerschein** mit Stationen: Benennen, Halten, Einspannen, Aufräumen. [[ohne Beleg]]
-- **Umrisse der Werkzeuge** an der Werkzeugwand nachzeichnen. [[ohne Beleg]]
-- **Aufräum-Dienste** im Wechsel (Kehren, Werkzeugkontrolle, Restekiste). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Richtig oder falsch?** Fotos oder Bilder von sicheren und unsicheren Situationen sortieren.

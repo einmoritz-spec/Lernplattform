@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Ölen, Wachsen, Beizen, Lasieren und Lackieren – warum Holz geschützt wird und was beim Arbeiten wichtig ist.
 lehrplan: th26-we-7, th26-we-8, th10-we-9, th10-we-10, pr-nawi-tb1, pr-te-dah1
 bild: werken/oberflaechen.svg
-buch: swk 22, 28–31, 33, 39, 41
+buch: swk 22, 28–31, 33, 39, 41 | lihhwz 3, 9 | komnet 1
 laender: th
 schlagworte: Oberfläche, Holzschutz, Ölen, Leinöl, Wachsen, Bienenwachs, Beizen, Lasieren, Lasur, Lackieren, Lack, Wasserbasis, Pinsel, Maserung, Selbstentzündung, Lappen, Lüften, Schleifen
 ---
@@ -25,40 +25,19 @@ Die Handreichung fasst unter **Oberflächenbearbeitung** drei Arbeitsschritte zu
 - **Labyrinth:** Leisten mit Beize beschichten (Pinsel, Beize, Schleifpapier). Bei Beize: Gefahrstoffverordnung beachten! [[swk 30, 31]]
 - **Bildhalter aus Acrylglas:** durch Schleifen entgraten – Schleifpapier mit Körnung 480. [[swk 33]]
 
-### Warum Holz behandelt wird
-Unbehandeltes Holz nimmt Feuchtigkeit und Schmutz auf, wird fleckig, kann quellen, reißen oder grau werden. Eine **Oberflächenbehandlung** schützt das Holz und macht Werkstücke **langlebiger** (BNE). Sie hebt außerdem die **Maserung** hervor oder gibt dem Werkstück Farbe. [[ohne Beleg]]
-
 ### Vorbereitung
-Fläche zum Schluss fein **schleifen** (Körnung 180–240), Staub gründlich entfernen, Unterlage auslegen, Raum **lüften**. In der Grundschule nur **wasserbasierte** oder natürliche, kindgeeignete Mittel verwenden. [[ohne Beleg]]
-
-### Die Verfahren
-| Verfahren [[ohne Beleg]] | Was passiert? | Wirkung |
-|---|---|---|
-| **Ölen** | Öl (z. B. Leinöl, Hartöl) zieht ins Holz ein und härtet an der Luft aus | natürliche Optik, Maserung wird kräftiger („angefeuert“), wasserabweisend |
-| **Wachsen** | Wachs (z. B. Bienenwachs) wird aufgetragen und poliert | seidiger Glanz, angenehmer Griff, leichter Schutz |
-| **Beizen** | Beize färbt die obersten Holzfasern | Farbe, Maserung bleibt sichtbar; kein Schutz – danach versiegeln |
-| **Lasieren** | dünne, farbige, durchscheinende Schicht | Farbe und Schutz, Maserung sichtbar |
-| **Lackieren** | geschlossene, deckende oder klare Schicht auf dem Holz | starker Schutz, Glanz; Maserung bei Klarlack sichtbar |
+Vor dem Streichen das Holz leicht **anfeuchten**, trocknen lassen und nochmals **schleifen**, damit sich die Fasern nicht erst beim Streichen aufstellen. [[lihhwz 3]] Für den Holzcharakter eignen sich **Leinöl**, **Wachs** oder farbloser **Acryllack** bzw. Acrylspray **auf Wasserbasis**; lösungsmittelhaltige Farben in Innenräumen vermeiden. [[lihhwz 9]]
 
 ### Arbeitstechnik
-Mit Pinsel, Schwamm oder Lappen **dünn und in Faserrichtung** auftragen. Lieber zwei dünne Schichten als eine dicke; dazwischen trocknen lassen und eventuell leicht nachschleifen (Zwischenschliff). Öl nach etwa 15–20 Minuten mit einem Lappen abnehmen, was nicht eingezogen ist. [[ohne Beleg]]
+**Leinöl:** nur wenige Tropfen auf einen Lappen geben und kräftig reibend einarbeiten. Laubsägearbeiten lassen sich mit Tusche oder verdünnter Acrylfarbe bemalen; bei einfarbigen Flächen ist danach Wachs oder Leinöl möglich. [[lihhwz 9]]
 
 ### Achtung: Öllappen
-Mit **trocknenden Ölen** (z. B. Leinöl) getränkte Lappen können sich durch die Reaktion mit Luftsauerstoff erhitzen und **von selbst entzünden**, wenn sie zusammengeknüllt liegen bleiben. Lappen deshalb **ausgebreitet** an der Luft auf nicht brennbarem Untergrund trocknen lassen oder mit Wasser durchtränkt in einem **verschlossenen Metallbehälter** entsorgen. Das erledigt die Lehrkraft. [[ohne Beleg]]
-
-## Typische Fehler
-- Auf staubiges Holz streichen – Staubkörner kleben fest. [[ohne Beleg]]
-- Zu dick auftragen – es entstehen Nasen und Tropfen. [[ohne Beleg]]
-- Quer zur Faser streichen. [[ohne Beleg]]
-- Öllappen zusammengeknüllt in den Papierkorb werfen. [[ohne Beleg]]
+Lappen mit **Leinöl** können sich **selbst entzünden**; die Tippliste empfiehlt deshalb, den Lappen nach dem Ölen **luftdicht in einem Glas** zu lagern. [[lihhwz 9]] Nach DGUV Information 205-001 sind öl- oder lösemittelgetränkte Putzlappen wegen der Selbstentzündungsgefahr in **nicht brennbaren, verschlossenen Behältern** (Sicherheitsbehälter mit Deckel) aufzubewahren. [[komnet 1]]
 
 ## Bilder
 ![Öl, Wachs, Lasur und Lack auf Holz](werken/oberflaechen.svg)
 
 ## Versuche
-### Wassertropfen-Test
-Ein Brett in Felder teilen: unbehandelt, geölt, gewachst, lasiert, lackiert. Nach dem Trocknen auf jedes Feld einen Wassertropfen setzen: Wo perlt er ab, wo zieht er ein? [[ohne Beleg]]
-
 ### Stationenlernen: Oberflächenbearbeitung
 An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften von Holz und Kunststoffen. Prüfe, welche Arbeitsmittel besonders gut für welchen Werkstoff geeignet sind. Vervollständige die Tabelle. [[swk 29]]
 - **Station 4 – Oberflächenbearbeitung (schleifen, entgraten, beschichten):** Schleifpapier mit verschiedener Körnung; Feile, Raspel; Farbe, Wachs, Pinsel. [[swk 28]]
@@ -70,11 +49,6 @@ Die anderen Stationen: [Sägen, Raspeln, Feilen, Schleifen](#/thema/werken/saege
 ### Aus der Handreichung [[swk 30]]
 - **Labyrinth:** Die Lernenden entscheiden entsprechend ihrer Fertigkeiten und Fähigkeiten selbst über die Art und Weise der Beschichtung.
 
-### Weitere Ideen
-- **Musterbrett** mit allen Oberflächen für die Werkraumwand. [[ohne Beleg]]
-- **Eigenes Werkstück** (Schlüsselbrett, Untersetzer) passend behandeln und die Wahl begründen. [[ohne Beleg]]
-- **Möbel früher und heute:** Wie wurde Holz früher geschützt? (KB) [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Fühlparcours:** Oberflächen mit geschlossenen Augen erkennen.
 - **Begründungskarten:** Gegenstand – passende Oberfläche – warum?
@@ -82,7 +56,7 @@ Die anderen Stationen: [Sägen, Raspeln, Feilen, Schleifen](#/thema/werken/saege
 ## Differenzierung
 - **Hilfen:** nur Wachs oder Öl verwenden, vorbereitete Pinsel.
 - **Fördern:** Wachsen mit Tuch (einfach und geruchsarm).
-- **Fordern:** Versuchsprotokoll zum Wassertropfen-Test, Beizen mit Muster und anschließendem Versiegeln.
+- **Fordern:** Beizen mit Muster und anschließendem Versiegeln.
 
 ## Wortschatz
 - Oberflächenbehandlung: Schutz und Gestaltung der Holzoberfläche
