@@ -5,7 +5,7 @@ unter: Zahl und Wort des Tages
 kurz: Eine Zahl ist verdeckt notiert – mit wenigen Ja-Nein-Fragen findet die Klasse sie heraus.
 dauer: 5
 klassen: 2–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: –
@@ -42,7 +42,7 @@ unter: Zahl und Wort des Tages
 kurz: Eine Zahl wird gemeinsam untersucht und auf viele Arten dargestellt.
 dauer: 5–10
 klassen: 2–4
-sozialform: ganze Klasse oder einzeln
+sozialform: Plenum oder Einzelarbeit
 bewegung: ruhig
 platz: wenig
 material: Stellenwerttafel, Plättchen oder Zahlenkarten
@@ -79,7 +79,7 @@ unter: Zahl und Wort des Tages
 kurz: Mit drei Würfeln (oder Farbwürfeln für H, Z, E) wird eine Zahl gewürfelt und weiterverarbeitet.
 dauer: 5–10
 klassen: 3–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: drei (oder sechs) Würfel, am besten in drei Farben
@@ -117,7 +117,7 @@ unter: Rätsel des Tages
 kurz: Eine Rechenaufgabe liegt im Kreis – wie löst du sie? Die Kinder vergleichen ihre Wege.
 dauer: 5–10
 klassen: 2–4
-sozialform: Sitzkreis
+sozialform: Plenum (Sitzkreis)
 bewegung: ruhig
 platz: mittel
 material: Aufgabenkarte
@@ -146,7 +146,7 @@ unter: Rätsel des Tages
 kurz: Eine Aufgabenkarte wird gezogen – mit welchem Rechentrick lässt sie sich lösen?
 dauer: 5–10
 klassen: 3–4
-sozialform: Sitzkreis
+sozialform: Plenum (Sitzkreis)
 bewegung: ruhig
 platz: mittel
 material: Aufgabenkarten, Karten mit den Rechentricks
@@ -179,7 +179,7 @@ unter: Rätsel des Tages
 kurz: Eine Schätzfrage zum Stundenbeginn – erst schätzen, dann nachprüfen.
 dauer: 5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: je nach Frage (Glas mit Muscheln, Uhr …)
@@ -210,7 +210,7 @@ unter: Rätsel des Tages
 kurz: Jeden Tag eine kurze Sachaufgabe aus dem Schulalltag.
 dauer: 5
 klassen: 2–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: –
@@ -240,7 +240,7 @@ unter: Kopfrechen-Blitz
 kurz: Ein Kind stellt eine Zahl kurz dar – ein anderes nennt sie.
 dauer: 3–5
 klassen: 2–4
-sozialform: ganze Klasse oder Partner
+sozialform: Plenum oder Partnerarbeit
 bewegung: ruhig
 platz: wenig
 material: Perlenmaterial, Zahlenkarten oder Zahlenstrahl
@@ -264,7 +264,7 @@ auch: spiele/Kurzspiele
 kurz: Die Klasse zählt reihum – bestimmte Zahlen werden durch „Blubb“ ersetzt.
 dauer: 3–5
 klassen: 2–4
-sozialform: Kreis oder ganze Klasse
+sozialform: Plenum (im Kreis oder am Platz)
 bewegung: ruhig
 platz: wenig
 material: –
@@ -297,7 +297,7 @@ auch: spiele/Lernspiele Mathematik
 kurz: Zwei Kinder mit Fliegenklatschen – wer trifft zuerst die Ergebniszahl?
 dauer: 5–10
 klassen: 2–4
-sozialform: zwei Teams im Kreis
+sozialform: Plenum (zwei Teams im Kreis)
 bewegung: mittel
 platz: mittel
 material: Zahlenkarten 1–10 (Kl. 4 auch 10–100), zwei Fliegenklatschen
@@ -327,7 +327,7 @@ unter: Kopfrechen-Blitz
 kurz: Die Lehrkraft sagt Aussagen – alle zeigen Daumen hoch oder Daumen runter.
 dauer: 3–5
 klassen: 2–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: je Kind eine Daumenkarte (Daumen hoch/runter, doppelseitig)
@@ -358,7 +358,7 @@ unter: Neues Thema beginnen
 kurz: Ein Tisch oder eine Ecke mit Dingen zum neuen Thema weckt Neugier und Vorwissen.
 dauer: 10–15
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: mittel
 material: Gegenstände, Bücher, Bilder zum Thema
@@ -391,7 +391,7 @@ unter: Neues Thema beginnen
 kurz: Zu jedem Buchstaben des Alphabets ein Wort zum Thema – zeigt schnell das Vorwissen.
 dauer: 10–15
 klassen: 2–4
-sozialform: Einzel-, dann Partnerarbeit
+sozialform: Einzelarbeit → Partnerarbeit
 bewegung: ruhig
 platz: wenig
 material: Blatt mit dem Alphabet untereinander
@@ -426,7 +426,7 @@ unter: Neues Thema beginnen
 kurz: In jeder Ecke hängt ein Plakat – die Kinder schreiben auf, was sie wissen, was sie interessiert und mit wem sie arbeiten wollen.
 dauer: 15–20
 klassen: 3–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: viel
 material: fünf Plakate, Stifte
@@ -462,7 +462,7 @@ auch: vertretung/5-Minuten-Füller
 kurz: 30 Begriffe zeigen, aus dem Gedächtnis aufschreiben, dann in der Gruppe ergänzen – gemeinsam weiß man mehr.
 dauer: 15
 klassen: 3–4
-sozialform: Einzel-, dann Gruppenarbeit
+sozialform: Einzelarbeit → Gruppenarbeit
 bewegung: ruhig
 platz: wenig
 material: 30 Karteikarten mit Begriffen zu einem Thema

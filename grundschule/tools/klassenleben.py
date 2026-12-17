@@ -10,7 +10,7 @@ Format eines Eintrags (Beschreibung: plan/KLASSENLEBEN_FORMAT.md):
   kurz: Ein Satz für die Karte.
   dauer: 3–5                    (Minuten)
   klassen: 1–4
-  sozialform: ganze Klasse
+  sozialform: Plenum (Sitzkreis)   (Plenum, Einzel-, Partner- oder Gruppenarbeit; Aufstellung in Klammern)
   bewegung: ruhig | mittel | viel
   platz: wenig | mittel | viel
   material: – (oder Liste)

@@ -57,8 +57,11 @@
   "sozialform": {
     "Partnerarbeit": "mit einem Partner zusammenarbeiten",
     "Gruppenarbeit": "in Gruppen zusammenarbeiten",
-    "Stationen": "selbstständig an Stationen arbeiten",
+    "Stationenlernen": "selbstständig an Stationen arbeiten",
     "Sitzkreis": "Gesprächsregeln im Sitzkreis einhalten",
-    "Unterrichtsgespräch": "Gesprächsregeln im Unterrichtsgespräch einhalten"
+    "Unterrichtsgespräch": "Gesprächsregeln im Unterrichtsgespräch einhalten",
+    "Kreisgespräch": "Gesprächsregeln im Kreisgespräch einhalten",
+    "Think-Pair-Share": "erst allein nachdenken, dann mit einem Partner austauschen",
+    "Gruppenpuzzle": "als Experte etwas erarbeiten und anderen erklären"
   }
 }

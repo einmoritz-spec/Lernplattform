@@ -19,10 +19,11 @@
     einheit: ic('<path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/>'), links: ic("M15 6l-6 6 6 6"),
     bogen: ic('<path d="M6 2h12v20H6z"/><path d="M9 7h6M9 11h6M9 15h4"/>'),
     zauber: ic('<path d="M4 20l11-11M14 4v3M12.5 5.5h3M19 9v3M17.5 10.5h3M9 3v2M8 4h2"/><path d="M13 8l3 3"/>'),
+    griff: ic('<circle cx="9" cy="6" r="1.3"/><circle cx="15" cy="6" r="1.3"/><circle cx="9" cy="12" r="1.3"/><circle cx="15" cy="12" r="1.3"/><circle cx="9" cy="18" r="1.3"/><circle cx="15" cy="18" r="1.3"/>'),
+    vorlage: ic('<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11M14 9v11"/>'), spalten: ic('<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/>'),
+    haken: ic("M5 12.5l4.5 4.5L19 7"),
     entwurf: ic('<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 12h3M9 15.5h7M9 19h7"/><path d="M15.5 10.5l1.5 1.5"/>'),
   };
-  const PHASEN = ["Einstieg", "Erarbeitung", "Sicherung", "Reflexion", "Abschluss", "Übung", "Transfer", "Hinführung", "Präsentation", "Bewegungspause"];
-  const SOZIAL = ["", "Plenum", "Sitzkreis", "Unterrichtsgespräch", "Einzelarbeit", "Partnerarbeit", "Gruppenarbeit", "Stationen", "Lehrervortrag"];
   const WERKZEUGE = [["timer", "Timer"], ["laut", "Lautstärke-Ampel"], ["arbeit", "Arbeitsform"], ["ablauf", "Tagesablauf"], ["ziehen", "Namen ziehen"], ["gruppen", "Gruppen bilden"]];
   const FACHNAME = { mathe: "Mathematik", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
 
@@ -43,7 +44,7 @@
   const neu = () => {
     const d = new Date();
     return { id: uid(), titel: "", thema: "", klasse: "", datum: d.toISOString().slice(0, 10), beginn: "08:00", dauer: 45,
-      ziele: [""], bezug: null, phasen: [["Einstieg", 5], ["Erarbeitung", 20], ["Sicherung", 15], ["Reflexion", 5]].map(([p, m]) => ({ id: uid(), phase: p, min: m, lehrer: "", kinder: "", sozial: "", medien: [] })),
+      ziele: [""], bezug: null, phasen: [["Einstieg", 5], ["Erarbeitung", 20], ["Sicherung", 15], ["Reflexion", 5]].map(([p, m]) => window.PlanungVerlauf.neuePhase(p, m)),
       material: "", notizen: "", sachanalyse: "", lernvoraussetzungen: "", einheit: "", reflexion: { module: [], werte: {} }, geaendert: Date.now() };
   };
   const fuer = id => P.find(p => p.id === id);
@@ -91,7 +92,7 @@
     $("#plNeuE", el).onclick = () => { const e = window.PlanungEinheit.neu(); E.push(e); speichern(); location.hash = "#/gestalten/planung/" + e.id; };
     el.onclick = e => {
       const k = e.target.closest("[data-kopie]"), w = e.target.closest("[data-weg]");
-      if (k) { e.preventDefault(); const q = structuredClone(fuer(k.dataset.kopie)); q.id = uid(); q.titel = (q.titel || "Stunde") + " (Kopie)"; q.geaendert = Date.now(); q.reflexion = { module: [], werte: {} }; P.push(q); const ei = einheitVon(q); if (ei) ei.stunden.push(q.id); speichern(); uebersicht(el); }
+      if (k) { e.preventDefault(); const q = structuredClone(fuer(k.dataset.kopie)); q.id = uid(); q.titel = (q.titel || "Stunde") + " (Kopie)"; q.geaendert = Date.now(); q.reflexion = { module: [], werte: {} }; q.phasen.forEach(x => { x.id = uid(); }); P.push(q); const ei = einheitVon(q); if (ei) ei.stunden.push(q.id); speichern(); uebersicht(el); }
       if (w) {
         e.preventDefault();
         const kn = w.closest(".pl-karte-k"); if (kn.classList.contains("frage")) {
@@ -110,8 +111,6 @@
     const t = themaVon(p);
     let td = null; if (t) { try { td = await C.thema(t.fach, t.id); } catch { } }
     const bz = bezuege(td || t);
-    const summe = p.phasen.reduce((a, x) => a + (+x.min || 0), 0);
-    let zeit = 0;
     const sachHtml = td ? (td.abschnitte.find(a => a.key === "sachinfo" && (!a.land || C.Z.land === "alle" || a.land === C.Z.land))?.html || "") : "";
     const ei = einheitVon(p);
     const ZW = window.ZielWerkstatt, LVW = window.LernVoraussetzungen; await Promise.all([ZW.laden(), LVW.laden()]);
@@ -144,20 +143,7 @@
         <section class="pl-box"><h3>Material</h3><div class="pl-material">${[...new Map(p.phasen.flatMap(x => x.medien).map(m => [m.typ + m.ref + m.name, m])).values()].map(m => chip(m)).join("")}</div>
           <div contenteditable="plaintext-only" class="pl-frei" id="plMaterial" data-leer="Weiteres Material …">${esc(p.material)}</div></section>
       </div>
-      <section class="pl-verlauf">
-        <div class="pl-v-kopf"><h3>Verlauf</h3><span class="pl-summe ${summe === p.dauer ? "ok" : "ab"}">${summe} / ${p.dauer} Min.</span></div>
-        <table><thead><tr><th class="z">Zeit</th><th class="ph">Phase</th><th>Lehrkraft</th><th>Kinder</th><th class="so">Sozialform</th><th class="me">Medien / Material</th><th class="ak"></th></tr></thead>
-        <tbody>${p.phasen.map((x, i) => { const von = zeit; zeit += +x.min || 0; return `<tr data-i="${i}">
-          <td class="z"><input type="number" min="0" max="240" value="${x.min}" data-f="min" aria-label="Minuten"><small>${uhr(p.beginn, von)}</small></td>
-          <td class="ph"><input list="plPhasen" value="${esc(x.phase)}" data-f="phase" aria-label="Phase">${p.ziele.some(Boolean) ? `<div class="pl-tz">${p.ziele.map((z, j) => z ? `<button data-tz="${i}|${meta[j].id}" class="${(x.tz || []).includes(meta[j].id) ? "an" : ""}" data-tip="Teilziel ${j + 1}">${j + 1}</button>` : "").join("")}</div>` : ""}</td>
-          <td><div contenteditable="plaintext-only" data-f="lehrer" data-leer="…">${esc(x.lehrer)}</div></td>
-          <td><div contenteditable="plaintext-only" data-f="kinder" data-leer="…">${esc(x.kinder)}</div></td>
-          <td class="so"><select data-f="sozial" aria-label="Sozialform">${SOZIAL.map(s => `<option ${x.sozial === s ? "selected" : ""}>${s}</option>`).join("")}</select></td>
-          <td class="me"><div class="pl-chips">${x.medien.map((m, mi) => chip(m, mi)).join("")}<button class="pl-plus" data-medium="${i}" data-tip="Material hinzufügen">${IC.plus}</button></div></td>
-          <td class="ak"><button data-hoch="${i}" data-tip="Nach oben">${IC.hoch}</button><button data-runter="${i}" data-tip="Nach unten">${IC.runter}</button><button data-weg="${i}" data-tip="Entfernen">${IC.weg}</button></td></tr>`; }).join("")}</tbody></table>
-        <datalist id="plPhasen">${PHASEN.map(x => `<option value="${x}">`).join("")}</datalist>
-        <button class="pl-klein" id="plPhaseNeu">${IC.plus}Phase</button>
-      </section>
+      <section class="pl-verlauf sv" id="svVerlauf"></section>
       <div class="pl-zwei">
         <section class="pl-box"><h3>Sachanalyse</h3>
           ${sachHtml ? `<details class="pl-sach"><summary>Sachinformation aus dem Thema</summary><div class="text">${sachHtml}</div></details>` : ""}
@@ -204,28 +190,7 @@
     $("#plMaterial", el).oninput = e => { p.material = e.target.innerText.trim(); aendern(); };
     $("#plSach", el).oninput = e => { p.sachanalyse = e.target.innerText.trim(); aendern(); };
     $("#plNotizen", el).oninput = e => { p.notizen = e.target.innerText.trim(); aendern(); };
-    const tb = $("tbody", el);
-    tb.oninput = e => {
-      const f = e.target.dataset.f, x = p.phasen[+e.target.closest("tr").dataset.i]; if (!f) return;
-      x[f] = e.target.isContentEditable ? e.target.innerText.trim() : f === "min" ? Math.max(0, +e.target.value || 0) : e.target.value;
-      aendern();
-      if (f === "min") { // Uhrzeiten und Summe nachziehen, ohne neu zu zeichnen (Fokus bleibt)
-        let z = 0; $$("tr", tb).forEach((tr, i) => { $("small", tr).textContent = uhr(p.beginn, z); z += +p.phasen[i].min || 0; });
-        const s = $(".pl-summe", el); s.textContent = `${z} / ${p.dauer} Min.`; s.className = `pl-summe ${z === p.dauer ? "ok" : "ab"}`;
-      }
-    };
-    tb.onchange = e => { if (e.target.dataset.f === "sozial") { p.phasen[+e.target.closest("tr").dataset.i].sozial = e.target.value; aendern(); } };
-    tb.onclick = e => {
-      const nimm = a => e.target.closest(`[data-${a}]`)?.dataset[a];
-      let i;
-      if ((i = nimm("weg")) != null) { p.phasen.splice(+i, 1); aendern(true); }
-      else if ((i = nimm("hoch")) != null && +i > 0) { [p.phasen[+i - 1], p.phasen[+i]] = [p.phasen[+i], p.phasen[+i - 1]]; aendern(true); }
-      else if ((i = nimm("runter")) != null && +i < p.phasen.length - 1) { [p.phasen[+i + 1], p.phasen[+i]] = [p.phasen[+i], p.phasen[+i + 1]]; aendern(true); }
-      else if ((i = nimm("tz")) != null) { const [r, id] = i.split("|"), x = p.phasen[+r]; x.tz = (x.tz || []).includes(id) ? x.tz.filter(y => y !== id) : [...(x.tz || []), id]; aendern(true); }
-      else if ((i = nimm("medium")) != null) mediumWaehlen(e.target.closest("[data-medium]"), p, p.phasen[+i], () => aendern(true));
-      else if (e.target.closest(".pl-chip-weg")) { e.preventDefault(); const c = e.target.closest(".pl-chip"); p.phasen[+c.closest("tr").dataset.i].medien.splice(+c.dataset.mi, 1); aendern(true); }
-    };
-    $("#plPhaseNeu", el).onclick = () => { p.phasen.push({ id: uid(), phase: "", min: 5, lehrer: "", kinder: "", sozial: "", medien: [] }); aendern(true); };
+    window.PlanungVerlauf.zeigen($("#svVerlauf", el), p, { meta, aendern: () => aendern(), voll: () => { const y = scrollY; editor(el, p).then(() => scrollTo(0, y)); } });
   }
   function chip(m, mi) {
     const icon = m.typ === "blatt" ? IC.blatt : m.typ === "heft" ? IC.heft : m.typ === "werkz" ? IC.werkz : m.typ === "kl" ? IC.stern : "";
@@ -240,10 +205,15 @@
     const p = document.createElement("div"); p.className = "pl-pop"; p.innerHTML = html; document.body.append(p);
     const r = knopf.getBoundingClientRect(), w = p.offsetWidth;
     p.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left)) + "px";
-    p.style.top = Math.min(r.bottom + 6, innerHeight - p.offsetHeight - 8) + "px";
-    const zu = e => { if (!p.contains(e.target) && !knopf.contains(e.target)) { p.remove(); document.removeEventListener("pointerdown", zu, true); } };
+    /* unter dem Knopf; passt es dort nicht, darüber – nie über den Knopf selbst */
+    const h = p.offsetHeight, unten = innerHeight - r.bottom - 14, oben = r.top - 14;
+    p.style.top = (h <= unten || unten >= oben ? Math.min(r.bottom + 6, innerHeight - h - 8) : Math.max(8, r.top - 6 - h)) + "px";
+    const weg = () => { p.remove(); document.removeEventListener("pointerdown", zu, true); removeEventListener("keydown", esc, true); };
+    const zu = e => { if (!p.contains(e.target) && !knopf.contains(e.target)) weg(); };
+    /* Esc schließt nur das Fenster (nicht „zurück“ im Portal), egal wo der Fokus ist */
+    const esc = e => { if (e.key === "Escape" && p.isConnected) { e.stopPropagation(); e.preventDefault(); weg(); knopf.isConnected && knopf.focus?.(); } };
     setTimeout(() => document.addEventListener("pointerdown", zu, true));
-    p.addEventListener("keydown", e => { if (e.key === "Escape") { e.stopPropagation(); p.remove(); } });
+    addEventListener("keydown", esc, true);
     bind(p); return p;
   }
   /* Thema: Suche über alle Themen, Fächer als einklappbare Gruppen (zugeklappt, bei Suche offen) */
@@ -299,17 +269,19 @@
     const T = (s, o = {}) => new D.TextRun({ text: s, font: "Times New Roman", size: o.size || 22, bold: o.bold, color: o.color });
     const zelle = (s, o = {}) => new D.TableCell({ children: String(s || "").split("\n").map(z => new D.Paragraph({ children: [T(z, { bold: o.kopf, size: 21 })] })),
       shading: o.kopf ? { fill: "EDEDED", type: D.ShadingType.CLEAR, color: "auto" } : undefined, width: { size: o.w, type: D.WidthType.DXA }, margins: { top: 60, bottom: 60, left: 90, right: 90 } });
-    const breiten = [1250, 1750, 3950, 3950, 1650, 2300]; // Summe = 14850 Twips (A4 quer, 2 cm Ränder)
-    let z = 0;
-    const zeilen = [new D.TableRow({ tableHeader: true, children: ["Zeit", "Phase", "Lehrkraft", "Kinder", "Sozialform", "Medien / Material"].map((s, i) => zelle(s, { kopf: true, w: breiten[i] })) }),
-      ...p.phasen.map(x => { const von = z; z += +x.min || 0; return new D.TableRow({ cantSplit: true, children: [`${uhr(p.beginn, von)}\n${x.min} Min.`, [x.phase, tzText(p, x)].filter(Boolean).join("\n"), x.lehrer, x.kinder, x.sozial, x.medien.map(m => m.name).join("\n")].map((s, i) => zelle(s, { w: breiten[i] })) }); })];
+    const A = window.PlanungVerlauf.artikulation(p), breiten = twips(A.gewichte, 14850); // A4 quer, 2 cm Ränder
+    const zeilen = [new D.TableRow({ tableHeader: true, children: A.kopf.map((s, i) => zelle(s, { kopf: true, w: breiten[i] })) }),
+      ...A.zeilen.map(r => new D.TableRow({ cantSplit: true, children: r.map((s, i) => zelle(s, { w: breiten[i] })) }))];
     const doc = new D.Document({ styles: { default: { document: { run: { font: "Times New Roman", size: 22 } } } }, sections: [{ properties: { page: { size: { orientation: D.PageOrientation.LANDSCAPE, width: 11906, height: 16838 }, margin: { top: 1134, bottom: 1134, left: 1134, right: 1134 } } }, children: [
       new D.Paragraph({ children: [T("Verlaufsplan: " + (p.titel || t?.titel || "Unterrichtsstunde"), { bold: true, size: 28 })], spacing: { after: 60 } }),
       new D.Paragraph({ children: [T(kopfzeile(p, t))], spacing: { after: 200 } }),
       new D.Table({ rows: zeilen, columnWidths: breiten, width: { size: 14850, type: D.WidthType.DXA }, layout: D.TableLayoutType.FIXED }),
+      ...(A.legende ? [new D.Paragraph({ children: [T(A.legende, { size: 18, color: "666666" })], spacing: { before: 120 } })] : []),
     ] }] });
     herunterladen(await D.Packer.toBlob(doc), `Verlaufsplan ${dateiname(p.titel || t?.titel || "Stunde")}.docx`);
   }
+  /* Spaltenbreiten in Twips nach Gewichten, Summe genau */
+  const twips = (g, ges) => { const s = g.reduce((a, b) => a + b, 0), w = g.map(x => Math.round(x / s * ges)); w[w.length - 1] += ges - w.reduce((a, b) => a + b, 0); return w; };
   /* Druckhilfe: hoch = A4 hoch (Übersichten, Beobachtungsbogen), sonst A4 quer.
      Gedruckt wird aus einem eigenen, unsichtbaren Rahmen – nur mit dem Druckinhalt und den Planungs-Stilen –,
      damit nichts von der Seite dahinter (Scrollstand, Zettel, Ebenen, Zoom) den Druck leer machen kann. */
@@ -334,8 +306,9 @@
     };
     document.body.append(f);
   }
-  const verlaufTabelle = p => { let z = 0; return `<table class="pl-d-verlauf"><thead><tr><th>Zeit</th><th>Phase</th><th>Lehrkraft</th><th>Kinder</th><th>Sozialform</th><th>Medien / Material</th></tr></thead><tbody>
-      ${p.phasen.map(x => { const von = z; z += +x.min || 0; return `<tr><td>${uhr(p.beginn, von)}<br><small>${x.min} Min.</small></td><td><b>${esc(x.phase)}</b>${tzText(p, x) ? `<br><small>${tzText(p, x)}</small>` : ""}</td><td>${esc(x.lehrer).replace(/\n/g, "<br>")}</td><td>${esc(x.kinder).replace(/\n/g, "<br>")}</td><td>${esc(x.sozial)}</td><td>${x.medien.map(m => esc(m.name)).join("<br>")}</td></tr>`; }).join("")}</tbody></table>`; };
+  const verlaufTabelle = p => { const A = window.PlanungVerlauf.artikulation(p), br = s => esc(s).replace(/\n/g, "<br>"), ges = A.gewichte.reduce((a, b) => a + b, 0);
+    return `<table class="pl-d-verlauf"><colgroup>${A.gewichte.map(g => `<col style="width:${(g / ges * 100).toFixed(1)}%">`).join("")}</colgroup><thead><tr>${A.kopf.map(k => `<th>${esc(k)}</th>`).join("")}</tr></thead><tbody>
+      ${A.zeilen.map(r => `<tr>${r.map((v, i) => { const k = A.schluessel[i]; if (k === "zeit") { const [u, m] = v.split("\n"); return `<td>${esc(u)}<br><small>${esc(m)}</small></td>`; } if (k === "phase") { const [ph, ...tz] = v.split("\n"); return `<td><b>${esc(ph)}</b>${tz.length ? `<br><small>${esc(tz.join(" "))}</small>` : ""}</td>`; } return `<td>${br(v)}</td>`; }).join("")}</tr>`).join("")}</tbody></table>${A.legende ? `<div class="pl-d-legende">${esc(A.legende)}</div>` : ""}`; };
   /* Verlaufsplan als PDF: nur Kopf und Tabelle, A4 quer */
   function drucken(p, t) {
     druckeHtml(`<h1>Verlaufsplan: ${esc(p.titel || t?.titel || "Unterrichtsstunde")}</h1><div class="pl-d-meta">${esc(kopfzeile(p, t))}</div>${verlaufTabelle(p)}`);
@@ -366,12 +339,12 @@
   window.PL = {
     get C() { return C; }, get P() { return P; }, get E() { return E; }, get LIT() { return LIT; },
     esc, uid, ic, IC, $, $$, FACHNAME, speichern, fuer, neu, themaVon, einheitVon, reflektiert, themaWaehlen, bezuege, litLaden, sLink, datumDe, uhr,
-    druckeHtml, absaetze, docxLaden, herunterladen, dateiname, pop, zielMeta, tzText,
+    druckeHtml, absaetze, docxLaden, herunterladen, dateiname, pop, zielMeta, tzText, chip, mediumWaehlen, twips,
   };
 
   window.Planung = {
     zeige(el, id, ctx) {
-      C = ctx; if (!C.Z.kl) fetch("daten/klassenleben.json").then(r => r.json()).then(d => { C.Z.kl ||= d; }).catch(() => { });
+      C = ctx; P.forEach(window.PlanungVerlauf.migrieren); if (!C.Z.kl) fetch("daten/klassenleben.json").then(r => r.json()).then(d => { C.Z.kl ||= d; }).catch(() => { });
       const e = id && E.find(x => x.id === id); if (e) { litLaden().then(() => window.PlanungEinheit.editor(el, e)); return; }
       const p = id && fuer(id); if (id && !p) { location.replace("#/gestalten/planung"); return; } p ? editor(el, p) : uebersicht(el);
     },

@@ -7,7 +7,7 @@ unter: Aktivierung
 kurz: Die Lehrkraft ruft eine Farbe und ein Körperteil – alle suchen schnell etwas in dieser Farbe und berühren es damit.
 dauer: 3–5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: viel
 platz: mittel
 material: –
@@ -53,7 +53,7 @@ unter: Aktivierung
 kurz: Bewegungen nur ausführen, wenn vorher „Frau … sagt“ kommt – ein Klassiker zum genauen Hinhören.
 dauer: 3–5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: wenig
 material: –
@@ -95,7 +95,7 @@ unter: Aktivierung
 kurz: Die Lehrkraft erzählt ein Pferderennen wie im Radio, die Klasse macht die passenden Bewegungen dazu.
 dauer: 3–5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: wenig
 material: –
@@ -139,7 +139,7 @@ unter: Aktivierung
 kurz: Mit Dobble-Karten durch den Raum gehen, sich duellieren und das gemeinsame Symbol als Erstes finden.
 dauer: 5–10
 klassen: 1–4
-sozialform: Partner (wechselnd)
+sozialform: Partnerarbeit (wechselnde Partner)
 bewegung: mittel
 platz: mittel
 material: Dobble-Spielkarten (3–4 je Kind)
@@ -184,7 +184,7 @@ auch: ruhe/Konzentrationsspiele
 kurz: Zu zweit abwechselnd bis drei zählen – Stufe für Stufe werden die Zahlen durch Klatschen, Drehen und Schnipsen ersetzt.
 dauer: 5–10
 klassen: 1–4
-sozialform: Partner
+sozialform: Partnerarbeit
 bewegung: mittel
 platz: wenig
 material: –
@@ -229,7 +229,7 @@ unter: Bewegungspausen
 kurz: Zu jedem Buchstaben gehört eine Übung. Ein Wort wird buchstabiert und Buchstabe für Buchstabe mitgemacht.
 dauer: 3–5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: wenig
 material: –
@@ -295,7 +295,7 @@ unter: Bewegungspausen
 kurz: Ein interaktives Aufwärmvideo am Smartboard: Die Kinder laufen, springen und weichen aus, als wären sie im Video.
 dauer: 3–10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: viel
 platz: mittel
 material: Smartboard oder Beamer mit Ton, Video (z. B. auf YouTube unter „Immersive Interactive Warm Up“)
@@ -342,7 +342,7 @@ unter: Aktivierung
 kurz: Tanzen, bis die Musik stoppt – dann erstarren alle. Eine Pose wird ausgesucht und alle machen sie nach.
 dauer: 5–10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: viel
 platz: viel
 material: Musik (Lautsprecher)
@@ -381,7 +381,7 @@ unter: Aktivierung
 kurz: „Ich packe meinen Koffer“ mit Bewegungen: Jedes Kind wiederholt alle Bewegungen und packt eine neue dazu.
 dauer: 10
 klassen: 1–4
-sozialform: Sitzkreis
+sozialform: Plenum (Sitzkreis)
 bewegung: mittel
 platz: viel
 material: –
@@ -414,7 +414,7 @@ unter: Aktivierung
 kurz: Ein Fußballspiel wird kommentiert – die Klasse sitzt als Publikum im Stadion und spielt alles nach.
 dauer: 10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: mittel
 material: –
@@ -451,7 +451,7 @@ unter: Aktivierung
 kurz: Die Lehrkraft erzählt eine Geschichte. Fällt ein bestimmtes Wort, machen alle die vereinbarte Bewegung.
 dauer: 5–10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: mittel
 material: eine Geschichte oder ein Märchen
@@ -488,7 +488,7 @@ unter: Aktivierung
 kurz: Alle klatschen einen Rhythmus, jedes Kind ist ein Tier – und gibt den Anruf im Takt an ein anderes Tier weiter.
 dauer: 10
 klassen: 2–4
-sozialform: Sitzkreis
+sozialform: Plenum (Sitzkreis)
 bewegung: mittel
 platz: viel
 material: –
@@ -523,7 +523,7 @@ unter: Aktivierung
 kurz: Ein Kind ist das Toastbrot, seine Nachbarn drehen sich als Toaster – bis es „Pling!“ macht.
 dauer: 10
 klassen: 1–4
-sozialform: Kreis
+sozialform: Plenum (im Kreis)
 bewegung: viel
 platz: viel
 material: –
@@ -555,7 +555,7 @@ unter: Bewegungspausen
 kurz: Hüpfen und laut zählen, beim Zehnten ganz hoch springen – dann bis neun, bis acht … rückwärts bis null.
 dauer: 5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: viel
 platz: wenig
 material: –
@@ -593,7 +593,7 @@ unter: Bewegungspausen
 kurz: Mit einem Gegenstand auf dem Kopf vorwärts oder rückwärts über ein Seil am Boden balancieren.
 dauer: 5
 klassen: 1–4
-sozialform: einzeln nacheinander
+sozialform: Plenum (reihum)
 bewegung: mittel
 platz: wenig
 material: langes Seil, Gegenstände für den Kopf (z. B. Säckchen, Radiergummi, Buch)
@@ -626,7 +626,7 @@ unter: Bewegungspausen
 kurz: Mit Ellenbogen, Kinn oder Fuß den eigenen Namen in die Luft schreiben.
 dauer: 5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: mittel
 material: –
@@ -660,7 +660,7 @@ unter: Bewegungspausen
 kurz: Zu zweit gegeneinander boxen, ohne sich zu berühren – und das an Orten wie unter Wasser oder auf dem Mond.
 dauer: 5
 klassen: 1–4
-sozialform: Partner
+sozialform: Partnerarbeit
 bewegung: viel
 platz: wenig
 material: –
@@ -692,7 +692,7 @@ unter: Bewegungspausen
 kurz: Einen Stift auf dem Zeigefinger balancieren – erst allein, dann zu zweit zwischen zwei Fingern.
 dauer: 5
 klassen: 1–4
-sozialform: Partner
+sozialform: Partnerarbeit
 bewegung: mittel
 platz: mittel
 material: Stifte, ein Stab
@@ -723,7 +723,7 @@ unter: Bewegungspausen
 kurz: Eine einfache Bewegungsfolge in drei Stufen – mit versetzten Händen und im Takt gehen wird sie zur Knobelei.
 dauer: 5–10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: mittel
 material: –
@@ -760,7 +760,7 @@ unter: Bewegungspausen
 kurz: Über Matten und weiche, wackelige Unterlagen gehen – schnell, langsam, rückwärts, mit geschlossenen Augen.
 dauer: 10–15
 klassen: 1–4
-sozialform: einzeln nacheinander
+sozialform: Plenum (reihum)
 bewegung: mittel
 platz: viel
 material: Matten, Kissen oder andere weiche Unterlagen
@@ -791,7 +791,7 @@ unter: Atem- und Entspannungsübungen
 kurz: Eine fließende Yoga-Folge in zwölf Schritten, ruhig ausgeführt und mit tiefer Bauchatmung.
 dauer: 5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: mittel
 material: –
@@ -828,7 +828,7 @@ unter: Atem- und Entspannungsübungen
 kurz: Pantomime: Wassertropfen, einschäumen, waschen, abschütteln, abtrocknen, anziehen – und wieder hinsetzen.
 dauer: 5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: wenig
 material: –
@@ -855,7 +855,7 @@ unter: Atem- und Entspannungsübungen
 kurz: Zusammengerollt wie eine Eiskugel liegen – die Sonne scheint, man schmilzt ganz langsam, bis man flach am Boden liegt.
 dauer: 5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: mittel
 material: –
@@ -887,7 +887,7 @@ unter: Atem- und Entspannungsübungen
 kurz: Ein kleines Männchen wandert durch den Körper – die Kinder liegen ruhig und versuchen, es zu spüren.
 dauer: 10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: mittel
 material: Matten
@@ -919,7 +919,7 @@ unter: Atem- und Entspannungsübungen
 kurz: Zu zweit: Buchstaben auf den Rücken schreiben, Stifte erspüren oder das Wetter auf dem Rücken „vorhersagen“.
 dauer: 10
 klassen: 1–4
-sozialform: Partner
+sozialform: Partnerarbeit
 bewegung: ruhig
 platz: wenig
 material: Stifte
@@ -954,7 +954,7 @@ unter: Fantasiereisen
 kurz: Kopf auf die Arme, Augen zu – die Lehrkraft erzählt eine Fantasiereise in einem Flugzeug.
 dauer: 10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: eine Fantasiereise (vorlesen)

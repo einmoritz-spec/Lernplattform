@@ -5,7 +5,7 @@ unter: Begrüßungsrituale
 kurz: Ein Plakat heißt neue Kinder in mehreren Sprachen willkommen – mit Namen, Ort und Bundesland zum Eintragen.
 dauer: 10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: Plakat (bpb), Stifte
@@ -32,7 +32,7 @@ auch: jahreskreis/Frühling, jahreskreis/Herbst, jahreskreis/Winter
 kurz: 47 gemeinfreie Kinderlieder mit Noten und allen Strophen – fürs Singen im Morgenkreis und durchs Jahr.
 dauer: 5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: Notenblätter

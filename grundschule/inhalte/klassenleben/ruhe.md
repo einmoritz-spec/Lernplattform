@@ -5,7 +5,7 @@ unter: Stilleübungen
 kurz: Alle haben die Augen zu, ein Kind schleicht herum und macht ein Geräusch – wer zeigt am genauesten dorthin?
 dauer: 5–10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: mittel
 material: –
@@ -31,7 +31,7 @@ unter: Stilleübungen
 kurz: Ein paar Kinder schleichen und bleiben hinter Sitzenden stehen – wer spürt, dass jemand hinter ihm steht?
 dauer: 5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: –
@@ -57,7 +57,7 @@ unter: Stilleübungen
 kurz: Augen zu, ein Geräusch erklingt – was war das?
 dauer: 5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: Gegenstände für Geräusche oder Lautsprecher
@@ -86,7 +86,7 @@ unter: Stilleübungen
 kurz: Die Lehrkraft versteckt einen kleinen Gegenstand sichtbar im Raum – wer ihn entdeckt, setzt sich still hin.
 dauer: 5–10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: wenig
 material: Fingerhut oder ein anderer kleiner Gegenstand
@@ -115,7 +115,7 @@ unter: Stilleübungen
 kurz: Ohne ein Wort: Jedes Pony muss den Reiter finden, der es heimlich ausgesucht hat.
 dauer: 10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: mittel
 material: –
@@ -149,7 +149,7 @@ unter: Stilleübungen
 kurz: Alle haben die Augen zu, ein Kind schickt ein leises „Pst“ an jemanden – wer fühlt sich angesprochen?
 dauer: 10
 klassen: 1–4
-sozialform: Sitzkreis
+sozialform: Plenum (Sitzkreis)
 bewegung: ruhig
 platz: mittel
 material: –
@@ -178,7 +178,7 @@ unter: Konzentrationsspiele
 kurz: Die Lehrkraft würfelt, die Zahl wandert als Händedruck durch eine Reihe mit geschlossenen Augen – kommt sie richtig an?
 dauer: 10
 klassen: 1–4
-sozialform: zwei Reihen
+sozialform: Plenum (zwei Reihen)
 bewegung: ruhig
 platz: mittel
 material: Würfel
@@ -213,7 +213,7 @@ unter: Konzentrationsspiele
 kurz: Im Kreis mit überkreuzten Händen reihum auf den Boden klopfen – bei Doppelklopfen ändert sich die Richtung.
 dauer: 10
 klassen: 2–4
-sozialform: Sitzkreis
+sozialform: Plenum (Sitzkreis)
 bewegung: ruhig
 platz: mittel
 material: –
@@ -245,7 +245,7 @@ unter: Konzentrationsspiele
 kurz: Hände verknoten, dann einen bestimmten Finger heben – klingt leicht, ist es aber nicht.
 dauer: 5
 klassen: 2–4
-sozialform: Partner
+sozialform: Partnerarbeit
 bewegung: ruhig
 platz: wenig
 material: –
@@ -271,7 +271,7 @@ unter: Konzentrationsspiele
 kurz: Im Takt klatschen und sich gegenseitig aufrufen – wer aus dem Takt fällt, macht fünf Hampelmänner.
 dauer: 10
 klassen: 2–4
-sozialform: Sitzkreis
+sozialform: Plenum (Sitzkreis)
 bewegung: mittel
 platz: mittel
 material: –
@@ -306,7 +306,7 @@ unter: Konzentrationsspiele
 kurz: Radiergummis auf dem Zeigefinger im Kreis weitergeben – ohne dass einer herunterfällt.
 dauer: 5–10
 klassen: 1–4
-sozialform: Kreis
+sozialform: Plenum (im Kreis)
 bewegung: ruhig
 platz: mittel
 material: Radiergummis
@@ -337,7 +337,7 @@ unter: Konzentrationsspiele
 kurz: Ohne Absprache sollen genau vier Kinder gleichzeitig aufstehen.
 dauer: 5
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: –

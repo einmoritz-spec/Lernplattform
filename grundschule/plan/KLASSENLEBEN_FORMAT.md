@@ -16,7 +16,7 @@ auch: ruhe/Konzentrationsspiele    optional, erscheint dort zusätzlich
 kurz: Ein Satz für die Karte.
 dauer: 3–5                         Minuten
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum (Sitzkreis)   ← nur die vier Sozialformen (Plenum, Einzel-, Partner-, Gruppenarbeit), Aufstellung/Raum in Klammern (Meyer)
 bewegung: ruhig | mittel | viel    → Bewegungspegel (3 Balken)
 platz: wenig | mittel | viel
 material: –                        oder Liste

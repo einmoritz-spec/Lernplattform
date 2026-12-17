@@ -88,7 +88,9 @@
       const indem = norm(mt?.teile?.indem || (z && ZW ? ZW.zerlegen(z).indem : ""));
       if (indem) out.push({ t: indem.replace(/^(ihre|ihr|seine|sein)\s+/i, ""), von: "indem", tip: "Aus dem „indem“ des Lernziels", tz: id ? [id] : [] });
     });
-    [...new Set(p.phasen.map(x => x.sozial).filter(s => LV.sozialform[s]))].forEach(s => out.push({ t: LV.sozialform[s], von: s, tip: "Aus dem Verlauf" }));
+    /* Aus dem Verlauf: Sozialformen, Raum (Sitzkreis) und Methoden, für die es eingeübte Regeln braucht */
+    const SN = window.PlanungVerlauf?.SOZ_NAME || {};
+    [...new Set(p.phasen.flatMap(x => [...(x.soz || []).map(k => SN[k]), x.ort, ...(x.methoden || [])]).filter(s => s && LV.sozialform[s]))].forEach(s => out.push({ t: LV.sozialform[s], von: s, tip: "Aus dem Verlauf" }));
     const da = new Set(lv(p).vw.map(x => norm(x.t).toLowerCase()));
     const ein = new Set();
     return out.filter(x => { const k = x.t.toLowerCase(); if (da.has(k) || ein.has(k)) return false; ein.add(k); return true; });
