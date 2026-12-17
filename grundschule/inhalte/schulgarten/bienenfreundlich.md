@@ -4,7 +4,7 @@ bereich: natur
 klassen: 1, 2, 3, 4
 kurz: Honigbienen, Wildbienen und andere Bestäuber; Garten, Balkon und Schulgarten bienenfreundlich gestalten; Pflanzenlexikon mit Pollen und Nektar.
 lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
-bild: schulgarten/fibel/erdhummel.webp
+bild: sachunterricht/bienen/ackerhummel-lavendel.webp
 buch: bfp 4–45 | gaf 66–67 | lkb 149
 schlagworte: Bienen, Wildbienen, Honigbiene, Hummel, Bestäuber, Bestäubung, Pollen, Nektar, Bienenweide, Insektenhotel, Nisthilfe, Balkon, Blühstreifen, Pflanzenlexikon, Bienen füttern, Schwebfliege, Schmetterling
 ---
@@ -272,6 +272,21 @@ Etwa ein Drittel der knapp 600 heimischen Wildbienenarten sammelt Pollen nur von
 | **Wilde Möhre** *Daucus carota* | ●●○○ | ●●○○ | Juni bis August | Sonne | ja | Stammform der Speisemöhre. Wurzel essbar. Benötigt tiefgründige Böden. Nestförmig eingerollte Fruchts tände nach der Blüte. Besonders für Wildblumenwiesen geeignet. Spezialisten: Sommer-Kielsandbiene, Frühe Doldensandbiene. |
 | **Zaunrübe** *Bryonia spec.* | ●○○○ | ●●○○ | Juni bis September | Sonne, Halbschatten | ja | Bevorzugt humose, nährstoffreiche, feuchte Böden. Rankende winterharte Staude. Stark giftig bei Verzehr. Verbreitet sich stark. Spezialisten: Zaunrüben-Sandbiene. |
 | **Ziest** *Stachys spec.* | ●○○○ | ●●●○ | Juli bis September | Sonne | ja | Für Steingärten und Staudenrabatten. Für Haus- und Kleingarten sind der Wollige Ziest und der Heil-Ziest besonders empfehlenswert. Spezialisten: Frühe Ziest-Schlürfbiene, Rote Schneckenhausbiene. |
+
+## Bilder
+![Honigbiene (Apis mellifera) saugt mit dem Rüssel Nektar aus einer Lavendelblüte](sachunterricht/bienen/honigbiene-lavendel.webp)
+![Honigbiene (Apis mellifera) trinkt Nektar an einer Wolfsmilch-Blüte](sachunterricht/bienen/honigbiene-wolfsmilch.webp)
+![Honigbiene (Apis mellifera) auf einem Stein, den Rüssel nach unten geklappt](sachunterricht/bienen/honigbiene-stein.webp)
+![Ackerhummel (Bombus pascuorum) besucht weißen Lavendel](sachunterricht/bienen/ackerhummel-lavendel.webp)
+![Vermutlich Baumhummel (Bombus hypnorum) an weißem Lavendel – braune Brust, schwarzer Hinterleib](sachunterricht/bienen/baumhummel-lavendel.webp)
+![Hummel-Männchen (vermutlich Gartenhummel, Bombus hortorum) auf Katzenminze – erkennbar an den langen Fühlern, Männchen haben keine Pollenkörbchen](sachunterricht/bienen/hummel-maennchen-katzenminze.webp)
+![Erdhummel (Bombus terrestris oder lucorum) schläft abends an einer Flockenblumen-Knospe](sachunterricht/bienen/erdhummel-schlaf-flockenblume.webp)
+![Hummel (vermutlich Erdhummel) schläft abends an einem Grashalm](sachunterricht/bienen/hummel-schlaf-grasrispe.webp)
+![Blauschwarze Holzbiene (Xylocopa violacea) besucht Muskatellersalbei – der Pollen bleibt auf ihrem Rücken hängen](sachunterricht/bienen/blaue-holzbiene-muskatellersalbei-1.webp)
+![Blauschwarze Holzbiene (Xylocopa violacea) an Muskatellersalbei](sachunterricht/bienen/blaue-holzbiene-muskatellersalbei-2.webp)
+![Gehörnte Mauerbiene (Osmia cornuta), Paarung: oben das kleinere Männchen mit hellem Gesichtsflaum, unten das Weibchen mit den kleinen „Hörnern“ am Kopf](sachunterricht/bienen/gehoernte-mauerbiene-paarung.webp)
+![Kegelbiene (Coelioxys), Weibchen, auf Lavendel – eine Kuckucksbiene, die keinen Pollen sammelt](sachunterricht/bienen/kegelbiene-lavendel.webp)
+![Kleine schwarze Wildbiene sammelt Pollen an einer Steppenkerze (Art nicht bestimmt) – der Pollen klebt an der Bauchseite](sachunterricht/bienen/wildbiene-klein-steppenkerze.webp)
 
 ## Typische Fehler
 - Alle Bienen leben in Staaten und machen Honig – die meisten Wildbienen leben allein und machen keinen Honig.
