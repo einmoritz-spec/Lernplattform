@@ -204,6 +204,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | sachunterricht | wasservoegel.md | 4 | 0 | 0 | 4 |
 | sachunterricht | fische.md | 2 | 0 | 0 | 2 |
 | sachunterricht | kleintiere-im-wasser.md | 3 | 0 | 0 | 3 |
+| werken | konstruktionen.md | 15 | 0 | 6 | 9 |
+| werken | messen-anreissen.md | 14 | 0 | 4 | 10 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -332,6 +334,7 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - sachunterricht/wasservoegel.md / fische.md / kleintiere-im-wasser.md (Sachinfo): fische.md: „Ein Friedfisch ist deshalb kein Pflanzenfresser“ – nach Lexikon der Biologie sind Friedfische pflanzen- und kleintierfressende Fische.
 - sachunterricht/wasservoegel.md / fische.md / kleintiere-im-wasser.md (Sachinfo): fische.md, Versuch „Warmes Wasser enthält weniger Gas“: Schlusssatz „dass sich Gas im Wasser bei Wärme löst“ war verkehrt (bei Wärme löst sich weniger Gas); Versuch ohne Beleg gestrichen.
 - sachunterricht/wasservoegel.md / fische.md / kleintiere-im-wasser.md (Sachinfo): wasservoegel.md: „oder nur mit geeignetem Futter“ füttern – Behörden raten, Wasservögel gar nicht zu füttern.
+- werken/messen-anreissen.md: „In Klasse 1/2 wird in cm, ab Klasse 3/4 in mm gemessen“ – laut Lehrplan 2026 in der Schuleingangsphase cm-Einheiten, mm-Einheiten in Klassenstufe 4.
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -1991,3 +1994,37 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Sachinfo / Stechen und Beißen: Beim Keschern keine Tiere mit bloßen Fingern anfassen, die stechen können; mit Löffel oder Pinsel umsetzen.
 - Versuche / Wasserläufer und Wasserhaut: Beobachtet am Teich oder Bach einen Wasserläufer: Wie bewegt er sich? Wo sind die Wasserdellen unter den Füßen? In der Klasse: Eine Büroklammer vorsichtig auf ein kleines Stück Papier legen und auf Wasser setzen. Das Papier sinkt, die Klammer bleibt oben; ein Tropfen Spülmittel lässt sie untergehen. Die Wasseroberfläche als „Haut“ nennt das Buch auf S. 7; der Versuch selbst steht nicht im Buch. [[tpw 7]]
 - Spiele und Methoden: - **Strömungsspiel:** In einer Wanne eine Strömung erzeugen; wer sich festhalten kann, bleibt (Haken, Saugnapf, flacher Körper) – Rollenspiel zu den Anpassungen.
+
+### werken/konstruktionen.md
+
+- Sachinfo „Technische Objekte und Modelle“ (ersetzt): Viele Dinge in der Umgebung der Kinder müssen **stabil** sein: Gartenzaun, Leiter, Tisch, Stuhl, Klapphocker, Verkehrsschild, Brücke, Baugerüst, Hochstand, Kletterturm, Sägebock, Schaukel. Im Werkunterricht werden solche **Realobjekte** betrachtet und als **Modell** mit einem **Modellbaukasten** (Lochstreifen, Winkel, Platten, Schrauben, Muttern, Achsen, Räder) nachgebaut. Ein Modell ist kleiner und vereinfacht, zeigt aber die wichtigen Teile und ihre Funktion.
+- Sachinfo „Dreieck und Viereck“ (ersetzt): Verbindet man vier Lochstreifen zu einem **Viereck** mit je einer Schraube an den Ecken, lässt es sich leicht zur Seite **verschieben** (es wird zum Parallelogramm). Ein **Dreieck** aus drei Streifen bleibt dagegen **formstabil** – seine Form kann sich nicht ändern, solange die Seiten gleich lang bleiben. Baut man in das Viereck eine schräge **Strebe** (Diagonale) ein, entstehen zwei Dreiecke: Das Viereck wird stabil. Dieses Prinzip steckt in Fachwerkhäusern, Brücken, Strommasten, Kränen und Gerüsten.
+- Sachinfo „Ein- und Zweilochverschraubung“ (ersetzt): **Einlochverschraubung:** Zwei Bauteile sind mit **einer** Schraube verbunden – sie lassen sich gegeneinander **drehen** (bewegliche Verbindung, **Gelenk**).
+- Sachinfo „Kontern“ (ersetzt): Bewegliche Gelenke dürfen sich nicht von selbst lösen. Darum wird **gekontert**: Die erste Mutter wird nur so fest gedreht, dass das Gelenk **noch beweglich** ist. Dann wird eine zweite Mutter (**Kontermutter**) darauf gedreht und gegen die erste festgezogen, während man die erste mit dem **Schraubenschlüssel** festhält. Die beiden Muttern blockieren sich gegenseitig.
+- Sachinfo „Werkzeuge“ (ersetzt): **Schraubendreher:** muss genau in den Schlitz passen, wird mit Druck gedreht.
+- Sachinfo „Montagefolge“ (ersetzt): Bauteile **auswählen** und übersichtlich ablegen – nach Vorlage (Modell der Lehrkraft, Bild, Schemaskizze) oder eigener Idee **montieren** – Stabilität **testen** (belasten, wackeln) – **korrigieren** – präsentieren – demontieren und Teile sortiert zurücklegen.
+- Versuche „Belastungsprobe“: Dreieck, Viereck und Viereck mit Strebe aus Lochstreifen bauen, auf den Tisch stellen und von der Seite drücken. Was passiert? Ergebnis zeichnen.
+- Versuche „Ein Loch oder zwei?“: Zwei Lochstreifen einmal mit einer, einmal mit zwei Schrauben verbinden und vergleichen: beweglich oder starr?
+- Typische Fehler: - Ein Viereck ohne Strebe bauen und sich wundern, dass es umkippt.
+- Typische Fehler: - Gelenke zu fest anziehen – sie bewegen sich nicht mehr; oder gar nicht kontern – sie lösen sich.
+- Typische Fehler: - Schraubendreher in falscher Größe – der Schlitz wird beschädigt.
+- Unterrichtsideen / Weitere Ideen: - **Stabilitäts-Detektive:** Fotos von Brücken, Gerüsten, Stühlen sammeln und Dreiecke markieren.
+- Unterrichtsideen / Weitere Ideen: - **Modell nach Vorlage:** Leiter, Sägebock, Schaukel oder Verkehrsschild.
+- Unterrichtsideen / Weitere Ideen: - **Brückenbau-Wettbewerb:** Welche Brücke aus Baukastenteilen trägt die meisten Gewichte?
+- Unterrichtsideen / Weitere Ideen: - **Alternative Materialien:** Strebenprinzip mit Zahnstochern und Knete, Papierrollen oder Holzstäben (Selbst- und Sozialkompetenz 2010).
+
+### werken/messen-anreissen.md
+
+- Sachinfo „Anreißen“: **Anreißen** heißt: die Form oder Schnittlinie auf das Material zeichnen, bevor man schneidet oder sägt. Auf Papier, Karton und Holz nimmt man einen **gut gespitzten Bleistift** (hart, z. B. HB oder H), auf Stoff Schneiderkreide oder einen speziellen Markierstift. Je feiner die Linie, desto genauer wird das Werkstück.
+- Sachinfo „Mit Schablonen anreißen“ (ersetzt): Eine **Schablone** ist eine feste Vorlage aus Pappe oder dünnem Sperrholz. Man legt sie auf, hält sie gut fest und fährt mit dem Bleistift am Rand entlang. Schablonen werden **sparsam** gelegt – am Rand des Materials, Formen dicht nebeneinander. In der Schuleingangsphase ist das Anreißen mit Schablone die wichtigste Technik.
+- Sachinfo „Mit dem Stahlmaßstab messen“ (ersetzt): Der **Stahlmaßstab** ist ein Metalllineal, dessen Skala direkt bei **0 an der Kante** beginnt. Er ist gerade, verbiegt nicht und dient zugleich als Schneidlineal. In Klasse 1/2 wird in **cm**, ab Klasse 3/4 in **mm** gemessen (1 cm = 10 mm). Regeln:
+- Sachinfo „Rechte Winkel anreißen“ (ersetzt): Auf Papier und Karton hilft das **Geodreieck** oder der **Flachwinkel**, auf Holz der **Anschlagwinkel**: Sein dicker Schenkel wird an die Bezugskante gedrückt, am dünnen Schenkel zieht man die Linie – sie steht dann genau rechtwinklig zur Kante.
+- Versuche „Wer misst am genauesten?“: Alle messen dieselbe Leiste in mm. Ergebnisse an der Tafel sammeln: Warum gibt es Unterschiede? (Ablesen, Startpunkt, Bleistiftstrich)
+- Versuche „Lichtspalt sehen“: Mehrere Holzklötze mit dem Anschlagwinkel prüfen und nach „winklig“ und „nicht winklig“ sortieren.
+- Typische Fehler: - Ab der 1 statt ab der 0 messen.
+- Typische Fehler: - Schräg von der Seite ablesen.
+- Typische Fehler: - Mit stumpfem oder weichem Bleistift breite Linien ziehen.
+- Typische Fehler: - Schablone mitten auf das Material legen und viel Abfall erzeugen.
+- Unterrichtsideen / Weitere Ideen: - **Mess-Werkstatt:** Gegenstände im Raum in cm und mm messen und schätzen (Verbindung zu Mathe: Längen).
+- Unterrichtsideen / Weitere Ideen: - **Schablonen-Puzzle:** Wer legt die meisten Formen auf ein Blatt?
+- Unterrichtsideen / Weitere Ideen: - **Winkel-Detektive:** rechte Winkel im Werkraum suchen und prüfen.
