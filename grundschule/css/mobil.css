@@ -256,6 +256,9 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   .arb-suche{max-width:none}
   .arb-detail{position:fixed;inset:0;z-index:150;border-left:0;padding-bottom:env(safe-area-inset-bottom)}
   .arb-dname h3{font-size:24px}
+  .schlank .arb-raster{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .schlank .arb-zeich img{max-height:240px}
+  .schlank .arb-mitte{max-height:none}
   .arb-wahl{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom));max-width:calc(100vw - 20px);white-space:normal;flex-wrap:wrap;justify-content:center}
 
   .off-zeile{grid-template-columns:1fr auto}

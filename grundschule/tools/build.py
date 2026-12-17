@@ -545,26 +545,33 @@ def md(text):
         h = (f'<details class="steckbrief"><summary>{kl}<span class="steck-kopf">{kopf_h}</span>{inline(beleg)}</summary>'
              f'<div class="steck-inhalt"><div class="steck-schild">Steckbrief</div>{dl}<div class="steck-unten">{img}{p_}</div></div></details>')
         mq = re.search(r"\[\[(\w+) ([^\]]+)\]\]", beleg)
-        STECK_AKT.append({"name": name, "art": art, "latein": latein, "gruppe": gruppe,
+        # id schon hier (wie unten beim Thema), damit der Mini-Browser auf der Themenseite dieselben ids nutzt wie das Arbeitsblatt
+        _sl = lambda t_: re.sub(r"[^a-z0-9]+", "-", t_.lower().translate(str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}))).strip("-")
+        tid_ = AKTUELL.get("id", "")
+        sid = f"{tid_}-" + _sl(name)
+        if sid in {x["id"] for x in STECK_AKT}:
+            sid = f"{tid_}-" + _sl(art + " " + name)
+        masse = [list(webp_groesse(ROOT / "bilder" / x.strip())) for x in bild.split(",") if x.strip()]
+        STECK_AKT.append({"id": sid, "masse": masse, "name": name, "art": art, "latein": latein, "gruppe": gruppe,
                           "bilder": [x.strip() for x in bild.split(",") if x.strip()],
                           "felder": [[k, re.sub(r"\s*\[\[[^\]]*\]\]", "", v)] for k, v in daten], "text": re.sub(r"\s*\[\[[^\]]*\]\]", "", absatz),
                           "quelle": (_werke().get(mq.group(1), {}).get("kurz", mq.group(1)) + " S. " + mq.group(2)) if mq else ""})
-        steck_puffer.append((gruppe, h))
+        steck_puffer.append((gruppe, h, {"id": sid, "name": name, "art": art, "latein": latein, "gruppe": gruppe,
+            "bilder": [{"src": "bilder/" + x.strip(), "titel": (bildtitel if i == 0 and bildtitel else ""), "b": m_[0], "h": m_[1]}
+                       for i, (x, m_) in enumerate(zip([x for x in bild.split(",") if x.strip()], masse))],
+            "felder": [[k, inline(v)] for k, v in daten], "text": inline(absatz), "beleg": inline(beleg)}))
 
     def flush_steck():
+        """Freie Steckbriefe (aus Broschüren/Fibeln) als schlanker Mini-Browser statt als Kartenraster.
+        Mit Arten-Browser im Abschnitt landen sie dort (Fibel-Steckbriefe)."""
         if not steck_puffer:
             return
         if browser[0]:
             steck_puffer.clear(); return
-        reihenfolge = []
-        for g, h in steck_puffer:
-            if g not in [x[0] for x in reihenfolge]:
-                reihenfolge.append((g, []))
-            [x for x in reihenfolge if x[0] == g][0][1].append(h)
-        for g, hs in reihenfolge:
-            if g:
-                out.append(f'<h4 class="steck-gruppe">{html.escape(g)}</h4>')
-            out.append('<div class="steck-raster">' + "".join(hs) + "</div>")
+        daten_ = [x[2] for x in steck_puffer]
+        js_ = json.dumps(daten_, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        out.append(f'<div class="artenbrowser frei" data-werk="frei" data-thema="{html.escape(AKTUELL.get("id", ""))}">'
+                   f'<script type="application/json">{js_}</script></div>')
         steck_puffer.clear()
 
     def flush_tabelle():
@@ -872,10 +879,7 @@ def baue_thema(pfad, fach):
         _sl = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower().translate(str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}))).strip("-")
         _ids = set()
         for st in STECK_AKT:
-            sid = f"{tid}-" + _sl(st["name"])
-            if sid in _ids:
-                sid = f"{tid}-" + _sl(st["art"] + " " + st["name"])
-            _ids.add(sid)
+            sid = st.pop("id")
             STECK_ALLE.append({"id": sid, "thema": tid, "themaTitel": kopf.get("titel", tid), "fach": fach, **st})
             if ARTEN_BROWSER:
                 ARTEN_FIBEL.setdefault(ARTEN_BROWSER[-1], {}).setdefault(tid, []).append({"id": sid, "beleg": st["quelle"], **{k: st[k] for k in ("name", "art", "latein", "gruppe", "bilder", "felder", "text")}})

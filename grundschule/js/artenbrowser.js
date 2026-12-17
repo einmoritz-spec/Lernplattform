@@ -54,12 +54,25 @@ function laden(werk) {
   });
 }
 
+/* Freie Steckbriefe einer Themenseite (Fibeln, Broschüren): Daten stehen als JSON im Platzhalter (tools/build.py, flush_steck).
+   Felder und Text sind schon fertiges HTML (Links, Hervorhebungen). */
+function freiDaten(el) {
+  let roh = [];
+  try { roh = JSON.parse(el.querySelector('script[type="application/json"]')?.textContent || "[]"); } catch { }
+  const ohneTags = s => String(s || "").replace(/<[^>]*>/g, " ");
+  const arten = roh.map((s, i) => ({ id: s.id, name: s.name, art: s.art || "", alias: [], latein: s.latein || "", gruppe: s.gruppe || "", untergruppe: "",
+    lr: [], kern: false, seiten: "", bilder: s.bilder || [], felder: s.felder || [], erkennen: [], mehr: "", text: s.text || "", beleg: s.beleg || "",
+    frei: true, i, such: norm([s.name, s.art, s.latein, s.gruppe, ...(s.felder || []).map(f => ohneTags(f[1]))].join(" ")) }));
+  return { arten, gruppen: [...new Set(arten.map(a => a.gruppe).filter(Boolean))], kurz: "" };
+}
+
 /* ---------- Bild ohne unschönes Beschneiden ----------
    Rahmen 16:9. Passt das Foto bis auf wenige Prozent, füllt es den Rahmen; sonst wird es ganz gezeigt
    (ruhiger, unscharfer Hintergrund aus demselben Foto). Zwei Hochformat-Fotos (a/b) stehen als Paar nebeneinander. */
 const RAHMEN = 16 / 9;
 function bildHtml(a, gross) {
   const bl = a.bilder || [];
+  if (a.frei) return bl.length ? `<span class="arb-bild zeichnung">${bl.slice(0, 1).map(b => `<img src="${esc(kleinBild(b.src))}" alt="" loading="lazy">`).join("")}</span>` : `<span class="arb-bild leer"></span>`;
   if (!bl.length) { const f = a.fibel?.[0]?.bilder?.[0]; return f ? `<span class="arb-bild zeichnung"><img src="${esc(kleinBild("bilder/" + f))}" alt="" loading="lazy"></span>` : `<span class="arb-bild leer"></span>`; }
   const q = b => b.b && b.h ? b.b / b.h : RAHMEN;
   if (bl.length >= 2 && q(bl[0]) < 1.25 && q(bl[1]) < 1.25)
@@ -78,8 +91,9 @@ function init(el) {
   if (el.dataset.an) return; el.dataset.an = "1";
   const werk = el.dataset.werk, basis = JSON.parse(el.dataset.filter || "{}"), thema = el.dataset.thema;
   const Zs = { gruppe: "", unter: "", q: "", lr: new Set(), kern: false, farbe: new Set(), akt: null, wahl: new Set(), modus: "voll", ps: 2, bild: 0 };
-  el.innerHTML = `<div class="arb-rahmen lade"></div>`;
-  laden(werk).then(d => {
+  const frei = werk === "frei", freiD = frei ? freiDaten(el) : null;
+  el.innerHTML = `<div class="arb-rahmen lade${frei ? " schlank" : ""}"></div>`;
+  (frei ? Promise.resolve(freiD) : laden(werk)).then(d => {
     const basisListe = d.arten.filter(a => (!basis.gruppe || a.gruppe === basis.gruppe) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))));
     const gruppen = d.gruppen.filter(g => basisListe.some(a => a.gruppe === g));
     const eineGruppe = gruppen.length === 1;
@@ -91,10 +105,11 @@ function init(el) {
         && (!Zs.farbe.size || Zs.farbe.has(a.bluete)) && w.every(x => a.such.includes(x)))
         .sort((x, y) => (y.kern - x.kern) || x.i - y.i);
     };
-    el.innerHTML = `<div class="arb-rahmen">
-      <nav class="arb-nav"></nav>
+    const wort = n => frei ? (n === 1 ? "1 Steckbrief" : n + " Steckbriefe") : (n === 1 ? "1 Art" : n + " Arten");
+    el.innerHTML = `<div class="arb-rahmen${frei ? " schlank" : ""}">
+      ${frei ? "" : `<nav class="arb-nav"></nav>`}
       <div class="arb-mitte">
-        <div class="arb-leiste"><label class="arb-suche">${IC.suche}<input type="search" placeholder="Art suchen" aria-label="Art suchen"></label><div class="arb-chips"></div><span class="arb-zahl"></span></div>
+        <div class="arb-leiste"><label class="arb-suche"${frei ? ` data-tip="Suchen"` : ""}>${IC.suche}<input type="search" placeholder="${frei ? "Suchen" : "Art suchen"}" aria-label="Suchen"></label><div class="arb-chips"></div><span class="arb-zahl"></span></div>
         <div class="arb-raster" tabindex="-1"></div>
         <div class="arb-wahl" hidden></div>
       </div>
@@ -104,6 +119,7 @@ function init(el) {
     const nav = $(".arb-nav"), raster = $(".arb-raster"), detail = $(".arb-detail"), chips = $(".arb-chips"), wahl = $(".arb-wahl");
 
     function zeichneNav() {
+      if (frei) return;
       const eintrag = (key, name, n, an, klein) => `<button class="${klein ? "arb-u" : "arb-g"} ${an ? "an" : ""}" data-${klein ? "u" : "g"}="${esc(key)}"><span>${esc(name)}</span><small>${n}</small></button>`;
       let h = eintrag("", "Alle", basisListe.length, !Zs.gruppe && !Zs.unter);
       if (eineGruppe) h += unterVon("").map(u => eintrag(u, u, basisListe.filter(a => a.untergruppe === u).length, Zs.unter === u)).join("").replace(/arb-u/g, "arb-g").replace(/data-u=/g, "data-uu=");
@@ -115,11 +131,16 @@ function init(el) {
     }
     function zeichneChips() {
       let h = "";
+      if (frei) {   // schlank: Gruppen als Chips statt Seitenleiste
+        if (gruppen.length > 1) h = [["", "Alle", basisListe.length], ...gruppen.map(g => [g, g, basisListe.filter(a => a.gruppe === g).length])]
+          .map(([g, n, z]) => `<button class="arb-chip arb-gr ${Zs.gruppe === g ? "an" : ""}" data-g="${esc(g)}" data-tip="${z === 1 ? "1 Steckbrief" : z + " Steckbriefe"}">${esc(n)}</button>`).join("");
+        chips.innerHTML = h; return;
+      }
       /* Lebensraum-Filter: nur Lebensräume, die in dieser Liste vorkommen (bei vorgegebenem Lebensraum nur dessen Unterteilung) */
       const lrDa = Object.entries(LR).filter(([k]) => (!basis.lebensraum || basis.lebensraum.split(",").includes(k)) && basisListe.some(a => a.lr.includes(k)));
       if (lrDa.length > 1) h += lrDa
         .map(([k, [n, ic]]) => `<button class="arb-chip lr-${k} ${Zs.lr.has(k) ? "an" : ""}" data-lr="${k}">${IC[ic]}${n}</button>`).join("");
-      h += `<button class="arb-chip ${Zs.kern ? "an" : ""}" data-kern="1" data-tip="Arten, die Kinder bei uns gut beobachten können">${IC.stern}Häufig</button>`;
+      if (basisListe.some(a => a.kern)) h += `<button class="arb-chip ${Zs.kern ? "an" : ""}" data-kern="1" data-tip="Arten, die Kinder bei uns gut beobachten können">${IC.stern}Häufig</button>`;
       const l = basisListe.filter(a => (!Zs.gruppe || a.gruppe === Zs.gruppe));
       if ((Zs.gruppe === "Pflanzen" || l.every(a => a.gruppe === "Pflanzen")) && l.some(a => a.bluete)) h += `<span class="arb-trenn"></span>` + BLUETE.map(([k, n, f]) => `<button class="arb-chip farbe ${Zs.farbe.has(k) ? "an" : ""}" data-farbe="${k}" data-tip="Blütenfarbe ${n}"><i style="background:${f}"></i></button>`).join("");
       chips.innerHTML = h;
@@ -127,26 +148,44 @@ function init(el) {
     let liste = [];
     function zeichneRaster() {
       liste = sichtbar();
-      $(".arb-zahl").textContent = liste.length === 1 ? "1 Art" : liste.length + " Arten";
+      $(".arb-zahl").textContent = wort(liste.length);
       raster.innerHTML = liste.length ? liste.map(a => `<div class="arb-k ${Zs.akt === a ? "akt" : ""} ${Zs.wahl.has(a.id) ? "gew" : ""}" data-id="${esc(a.id)}" data-zk="art:${esc(a.id)}" data-zk-name="${esc(a.name)}" role="button" tabindex="0">
           ${bildHtml(a)}<button class="arb-haken" data-tip="Auswählen" aria-label="Auswählen">${IC.haken}</button>
-          <span class="arb-lr">${a.lr.map(x => `<i class="lr-${x}" data-tip="${LR[x][0]}">${IC[LR[x][1]]}</i>`).join("")}</span>
-          <b>${esc(a.name)}</b></div>`).join("") : `<div class="arb-nix">Keine Art gefunden.</div>`;
+          ${a.lr.length ? `<span class="arb-lr">${a.lr.map(x => `<i class="lr-${x}" data-tip="${LR[x][0]}">${IC[LR[x][1]]}</i>`).join("")}</span>` : ""}
+          <b>${frei && a.art && !/^(der|die|das)$/i.test(a.art) ? `<small>${esc(a.art)}</small> ` : ""}${esc(a.name)}</b></div>`).join("") : `<div class="arb-nix">${frei ? "Nichts gefunden." : "Keine Art gefunden."}</div>`;
     }
     function zeichneWahl() {
       wahl.hidden = !Zs.wahl.size;
       if (!Zs.wahl.size) return;
-      wahl.innerHTML = `<span>${Zs.wahl.size === 1 ? "1 Steckbrief" : Zs.wahl.size + " Steckbriefe"}</span>
+      wahl.innerHTML = `<span>${wort(Zs.wahl.size).replace(/Arten?$/, m => m === "Art" ? "Steckbrief" : "Steckbriefe")}</span>
         <span class="arb-seg"><button data-modus="voll" class="${Zs.modus === "voll" ? "an" : ""}">ausgefüllt</button><button data-modus="ausfuellen" class="${Zs.modus === "ausfuellen" ? "an" : ""}">zum Ausfüllen</button></span>
         <span class="arb-seg" data-tip="Karten pro Seite">${[1, 2, 4].map(n => `<button data-ps="${n}" class="${Zs.ps === n ? "an" : ""}">${n}</button>`).join("")}</span><span class="arb-pro">pro Seite</span>
         <button class="arb-los">${IC.blatt}Aufs Arbeitsblatt</button><button class="arb-weg" data-tip="Auswahl aufheben">${IC.zu}</button>`;
     }
-    function feld(k, v) { return `<div class="arb-f"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`; }
+    function feld(k, v, roh) { return `<div class="arb-f"><dt>${esc(k)}</dt><dd>${roh ? v : esc(v)}</dd></div>`; }
+    /* freier Steckbrief: Zeichnung(en) ganz auf Weiß, Text und Felder als fertiges HTML */
+    function freiDetail(a) {
+      const bl = a.bilder || [];
+      const fotos = bl.length ? `<div class="arb-zeich${bl.length > 1 ? " paar" : ""}">${bl.slice(0, 2).map((x, i) => `<figure data-lupe="${i}" style="--r:${x.b && x.h ? (x.b / x.h).toFixed(3) : 1}"><img src="${esc(x.src)}" alt="${esc(x.titel || a.name)}"></figure>`).join("")}</div>` : "";
+      return `<div class="arb-dkopf">
+          <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(a.name)}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}</div>
+          <div class="arb-dknopf">${a.beleg}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
+        <div class="arb-dinhalt">${fotos}
+          ${a.felder.length ? `<dl class="arb-felder">${a.felder.map(([k, v]) => feld(k, v, true)).join("")}</dl>` : ""}
+          ${a.text ? `<p class="arb-text">${a.text}</p>` : ""}
+        </div>`;
+    }
     function zeichneDetail() {
       const a = Zs.akt;
       detail.hidden = !a; el.querySelector(".arb-rahmen").classList.toggle("mit-detail", !!a);
       if (!a) return;
       detail.dataset.zk = "artd:" + a.id; detail.dataset.zkName = "Steckbrief " + a.name;   // Zettel hängen an dieser Art (gemeinsam/zettel.js)
+      if (a.frei) {
+        detail.innerHTML = freiDetail(a) + `<div class="arb-dfuss"><button class="arb-blatt ${Zs.wahl.has(a.id) ? "an" : ""}">${Zs.wahl.has(a.id) ? IC.haken + "Ausgewählt" : IC.blatt + "Auswählen"}</button>
+          <span class="arb-pos">${liste.indexOf(a) + 1} / ${liste.length}</span>
+          <button class="arb-vor" data-tip="Vorige (←)">${IC.links}</button><button class="arb-nach" data-tip="Nächste (→)">${IC.rechts}</button></div>`;
+        detail.querySelector(".arb-dinhalt").scrollTop = 0; return;
+      }
       const bl = a.bilder, paar = bl.length >= 2 && bl.every(b => b.b / b.h < 1.25);
       const b = bl[Math.min(Zs.bild, bl.length - 1)];
       const unter = x => [x.titel, x.foto && "Foto: " + x.foto].filter(Boolean).join(" · ");
@@ -191,7 +230,7 @@ function init(el) {
     }
     el._blaettern = blaettern; el._zu = () => zeige(null);
     el._oeffne = id => { const a = basisListe.find(x => x.id === id); if (!a) return false;
-      Zs.gruppe = eineGruppe ? "" : a.gruppe; Zs.unter = ""; Zs.q = ""; Zs.lr.clear(); Zs.kern = false; Zs.farbe.clear(); such.value = "";
+      Zs.gruppe = eineGruppe ? "" : a.gruppe; Zs.unter = ""; Zs.q = ""; Zs.lr.clear(); Zs.kern = false; Zs.farbe.clear(); such.value = ""; such.parentElement.classList.remove("voll");
       alles(); zeige(a); el.scrollIntoView({ block: "start", behavior: "smooth" }); return true; };
     function alles() { zeichneNav(); zeichneChips(); zeichneRaster(); zeichneWahl(); if (Zs.akt && !liste.includes(Zs.akt)) zeige(null); else zeichneDetail(); }
     alles();
@@ -223,7 +262,7 @@ function init(el) {
       if (t.closest(".arb-nach")) { blaettern(1); return; }
       const bb = t.closest("[data-bild]"); if (bb) { Zs.bild = +bb.dataset.bild; zeichneDetail(); return; }
       const lu = t.closest("[data-lupe]");
-      if (lu && Zs.akt && window.Portal) { const x = Zs.akt.bilder[+lu.dataset.lupe]; Portal.lupe(x.src, [Zs.akt.name, x.titel, x.foto && "Foto: " + x.foto].filter(Boolean).join(" · ")); return; }
+      if (lu && Zs.akt && window.Portal) { const x = Zs.akt.bilder[+lu.dataset.lupe]; Portal.lupe(x.src, (Zs.akt.frei ? [x.titel || Zs.akt.name] : [Zs.akt.name, x.titel, x.foto && "Foto: " + x.foto]).filter(Boolean).join(" · ")); return; }
       if (t.closest(".arb-blatt")) { const a = Zs.akt; Zs.wahl.has(a.id) ? Zs.wahl.delete(a.id) : Zs.wahl.add(a.id); zeichneRaster(); zeichneWahl(); zeichneDetail(); return; }
       const mo = t.closest("[data-modus]"); if (mo) { Zs.modus = mo.dataset.modus; zeichneWahl(); return; }
       const pe = t.closest("[data-ps]"); if (pe) { Zs.ps = +pe.dataset.ps; zeichneWahl(); return; }
@@ -235,8 +274,8 @@ function init(el) {
       if (k && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); k.click(); }
     });
     const such = $(".arb-suche input");
-    such.addEventListener("input", () => { Zs.q = such.value; zeichneRaster(); if (Zs.akt && !liste.includes(Zs.akt)) zeige(null); });
-    such.addEventListener("keydown", e => { if (e.key === "Escape") { e.stopPropagation(); such.value = ""; Zs.q = ""; zeichneRaster(); such.blur(); } });
+    such.addEventListener("input", () => { Zs.q = such.value; such.parentElement.classList.toggle("voll", !!such.value); zeichneRaster(); if (Zs.akt && !liste.includes(Zs.akt)) zeige(null); });
+    such.addEventListener("keydown", e => { if (e.key === "Escape") { e.stopPropagation(); such.value = ""; Zs.q = ""; such.parentElement.classList.remove("voll"); zeichneRaster(); such.blur(); } });
 
     /* ?art=… in der Adresse: Steckbrief öffnen */
     const art = new URLSearchParams(location.hash.split("?")[1] || "").get("art");
@@ -253,7 +292,7 @@ async function aufsBlatt(ids, modus, d, leiste, ps = 2) {
     await Portal.blattKern();
     const doc = ABSpeicher.aktuell();
     const erste = d.arten.find(a => a.id === ids[0]);
-    const b = AB.vorschlagBaustein({ typ: "steckbrief", d: { art: "fibel:" + erste.gruppe, items: ids, modus, darst: "karte", proSeite: String(ps) } });
+    const b = AB.vorschlagBaustein({ typ: "steckbrief", d: { art: "fibel:" + erste.gruppe, items: ids, modus, darst: "karte", proSeite: String(ps), _g: erste.gruppe } });
     const bl = AB.B.steckbrief?.blatt?.(b);
     if (bl && !doc.bs.some(x => x.typ !== "umbruch")) Object.assign(doc.s, bl);
     doc.bs.push(b); ABSpeicher.speichere(doc); Portal.zaehler();

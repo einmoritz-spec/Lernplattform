@@ -124,3 +124,5 @@ html.gs-dunkel .rb,html.gs-dunkel .rb-chips button,html.gs-dunkel #rbSuche{backg
 html.gs-dunkel .rb-chips button.an{background:var(--deutsch);color:#fff}
 html.gs-dunkel .rb-notiz{color:var(--tinte)}
 html.gs-dunkel .rb-ab{border-color:var(--linie)}
+html.gs-dunkel .schlank .arb-k,html.gs-dunkel .schlank .arb-bild.zeichnung,html.gs-dunkel .arb-zeich{background:#d9dde2}
+html.gs-dunkel .schlank .arb-k b{background:var(--karte)}

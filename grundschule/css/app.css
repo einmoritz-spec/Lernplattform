@@ -958,6 +958,40 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-hoch{display:block;position:relative;height:290px;overflow:hidden;background:#e9e6df}
 .arb-hoch .hg{position:absolute;inset:-15%;width:130%!important;height:130%;object-fit:cover;filter:blur(14px) saturate(.85) brightness(1.05);opacity:.85}
 .arb-hoch .vg{position:relative;height:100%!important;width:100%!important;object-fit:contain}
+/* Schlanker Mini-Browser für freie Steckbriefe (Fibeln): keine Seitenleiste, Gruppen als Chips, Zeichnungen auf Weiß */
+.arb-rahmen.schlank{--arb-h:clamp(420px,62vh,600px);grid-template-columns:minmax(0,1fr);height:auto}
+.schlank .arb-mitte,.schlank .arb-detail{max-height:var(--arb-h)}
+.arb-rahmen.schlank.mit-detail{grid-template-columns:minmax(0,1fr) 380px}
+.schlank .arb-leiste{padding:8px 10px;gap:4px 6px;flex-wrap:nowrap;align-items:flex-start}
+.schlank .arb-zahl{display:none}
+.schlank .arb-suche{order:0;flex:none;min-width:0;max-width:none;padding:4px 7px;border-color:transparent;cursor:pointer;color:var(--grau)}
+.schlank .arb-suche:hover{color:var(--tinte);background:var(--flaeche)}
+.schlank .arb-suche input{font-size:13.5px;width:0;padding:0;transition:width .15s}
+.schlank .arb-suche:focus-within,.schlank .arb-suche.voll{border-color:var(--akzent);background:none;cursor:text}
+.schlank .arb-suche:focus-within input,.schlank .arb-suche.voll input{width:150px}
+.schlank .arb-chips{gap:3px;flex:1 1 auto;min-width:0}
+.schlank .arb-chips:empty{display:none}
+.schlank .arb-chip.arb-gr{padding:3px 7px;font-size:12px;font-weight:700;gap:5px;border-color:transparent;background:var(--flaeche)}
+.schlank .arb-chip.arb-gr small{font-size:11px;font-weight:600;color:var(--hell)}
+.schlank .arb-chip.arb-gr.an{background:var(--akzent-hell);border-color:transparent;color:var(--arb-g)}
+.schlank .arb-chip.arb-gr.an small{color:var(--arb-g);opacity:.7}
+.schlank .arb-raster{grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:10px;padding:12px}
+.schlank:has(.arb-wahl:not([hidden])) .arb-raster{padding-bottom:64px}
+.schlank .arb-k{background:#fff;border-radius:9px}
+.schlank .arb-bild.zeichnung{aspect-ratio:4/3;background:#fff}
+.schlank .arb-bild.zeichnung img{padding:9px 9px 2px}
+.schlank .arb-k b{font-size:12.5px;font-weight:700;padding:4px 8px 7px;min-height:0;text-align:center}
+.schlank .arb-k b small{display:block;font-size:10.5px;font-weight:600;color:var(--hell)}
+.schlank .arb-dkopf{padding:12px 12px 11px 16px}
+.schlank .arb-dname h3{font-size:25px}
+.schlank .arb-dknopf{flex-wrap:wrap;justify-content:flex-end}
+.schlank .arb-dinhalt{padding:0 16px 14px}
+.arb-zeich{display:flex;gap:10px;justify-content:center;align-items:flex-end;margin:0 -16px 10px;padding:14px 16px 6px;background:#fff;border-bottom:1px solid var(--linie)}
+.arb-zeich figure{margin:0;cursor:zoom-in;flex:var(--r) 1 0;min-width:0;max-width:100%}
+.arb-zeich img{display:block;width:100%;max-height:210px;object-fit:contain;margin:0 auto}
+.arb-zeich.paar img{max-height:180px}
+.arb-text{margin:10px 0 0;font-size:13.5px;line-height:1.45;color:var(--grau)}
+.schlank .arb-f{grid-template-columns:96px 1fr}
 .arb-lr i.lr-T,.arb-chip.lr-T svg,.arb-marken .lr-T.an svg{color:#2f8a4e}
 .arb-lr i.lr-S,.arb-chip.lr-S svg,.arb-marken .lr-S.an svg{color:#16808a}
 .arb-lr i.lr-B,.arb-chip.lr-B svg,.arb-marken .lr-B.an svg{color:#3c9fd6}
