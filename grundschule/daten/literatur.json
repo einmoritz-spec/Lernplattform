@@ -10530,5 +10530,93 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "ubakf",
+    "kurz": "UBA: Kompostfibel",
+    "titel": "Kompostfibel. Richtig kompostieren – Tipps und Hinweise",
+    "autoren": "Menzel, R., Friedrich, B., Hermann, T., He, L., Scholz, K., Szewzyk, R.",
+    "verlag": "Umweltbundesamt, Dessau-Roßlau",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/publikationen/kompostfibel",
+    "apa": {
+      "autoren": [
+        "Menzel, R.",
+        "Friedrich, B.",
+        "Hermann, T.",
+        "He, L.",
+        "Scholz, K.",
+        "Szewzyk, R."
+      ],
+      "verlag": "Umweltbundesamt",
+      "zusatz": "Ratgeber",
+      "url": "https://www.umweltbundesamt.de/publikationen/kompostfibel"
+    },
+    "web": true
+  },
+  {
+    "id": "nabrw",
+    "kurz": "NABU: Der Regenwurm",
+    "titel": "Der Regenwurm im Porträt",
+    "autoren": "",
+    "verlag": "NABU – Naturschutzbund Deutschland",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/tiere-und-pflanzen/sonstige-arten/02265.html",
+    "apa": {
+      "org": "NABU – Naturschutzbund Deutschland",
+      "zusatz": "letztes Update Februar 2026",
+      "url": "https://www.nabu.de/tiere-und-pflanzen/sonstige-arten/02265.html"
+    },
+    "web": true
+  },
+  {
+    "id": "risu",
+    "kurz": "KMK: Richtlinie zur Sicherheit im Unterricht (RiSU)",
+    "titel": "Richtlinie zur Sicherheit im Unterricht (RiSU). Empfehlung der Kultusministerkonferenz",
+    "autoren": "",
+    "verlag": "Kultusministerkonferenz (KMK), Berlin",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/1994/1994_09_09-Sicherheit-im-Unterricht.pdf",
+    "apa": {
+      "org": "Kultusministerkonferenz",
+      "zusatz": "Beschluss vom 09.09.1994 i. d. F. vom 21.09.2023",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/1994/1994_09_09-Sicherheit-im-Unterricht.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "splbr",
+    "kurz": "Lexikon der Biologie: Ranken",
+    "titel": "Lexikon der Biologie: Ranken",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/ranken/55620",
+    "apa": {
+      "org": "Spektrum Akademischer Verlag",
+      "zusatz": "Lexikon der Biologie, online",
+      "url": "https://www.spektrum.de/lexikon/biologie/ranken/55620"
+    },
+    "web": true
   }
 ]

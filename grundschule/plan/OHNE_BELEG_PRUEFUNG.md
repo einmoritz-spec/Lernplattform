@@ -116,6 +116,17 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | deutsch | grossschreibung.md | 12 | 0 | 1 | 11 |
 | deutsch | s-laute.md | 20 | 0 | 4 | 16 |
 | deutsch | satzzeichen.md | 13 | 1 | 2 | 10 |
+| schulgarten | aussaat-keimung.md | 8 | 0 | 2 | 6 |
+| schulgarten | bienenfreundlich.md | 2 | 0 | 2 | 0 |
+| schulgarten | saatgut-vermehrung.md | 10 | 1 | 2 | 7 |
+| schulgarten | blumen-zierpflanzen.md | 9 | 1 | 1 | 7 |
+| schulgarten | boden-kompost.md | 10 | 1 | 3 | 6 |
+| schulgarten | ernte-verwertung.md | 11 | 2 | 2 | 7 |
+| schulgarten | faerbe-faser-oelpflanzen.md | 3 | 0 | 2 | 1 |
+| schulgarten | forschen-im-garten.md | 3 | 1 | 0 | 2 |
+| schulgarten | gaertnern-ohne-garten.md | 2 | 0 | 1 | 1 |
+| schulgarten | garten-sinne.md | 2 | 0 | 1 | 1 |
+| schulgarten | kletterpflanzen.md | 4 | 0 | 2 | 2 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -134,6 +145,11 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | phfzs | Deißler (2005), PH Freiburg: Vorlesungsfolien Geometrie Kap. 4 (Ähnlichkeit, k²) | vergroessern-parkette |
 | rdrreg | Rat für deutsche Rechtschreibung (2024): Amtliches Regelwerk | pronomen, doppelkonsonant-dehnung |
 | duddass | Duden Sprachratgeber: das oder dass | s-laute |
+| rdrreg | Rat für deutsche Rechtschreibung (2024): Amtliches Regelwerk | pronomen |
+| ubakf | UBA (2015): Kompostfibel | boden-kompost |
+| nabrw | NABU (2026): Der Regenwurm im Porträt | boden-kompost |
+| risu | KMK (2023): Richtlinie zur Sicherheit im Unterricht (RiSU) | faerbe-faser-oelpflanzen |
+| splbr | Lexikon der Biologie (Spektrum, 1999): Ranken | kletterpflanzen |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -145,6 +161,11 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - deutsch/grossschreibung.md: Weitere Ideen (gestrichen): „Wortarten-Symbole: … Adjektiv = Quadrat“ – in der Montessori-Wortsymbolik ist das Adjektiv ein (dunkelblaues) Dreieck, kein Quadrat.
 - deutsch/s-laute.md: „Das stimmhafte s summt (Rose, Hase, lesen)“ ohne Einschränkung – im süddeutschen, österreichischen und schweizerischen Standard wird s am Silbenanfang meist stimmlos gesprochen; gestrichen.
 - deutsch/s-laute.md: das/dass-Ersatzprobe nur mit „dieses/welches“ – Duden nennt dies(es), jenes oder welches.
+- schulgarten/boden-kompost.md: Kompostwurm als *Eisenia foetida* – gültige Schreibweise *Eisenia fetida* (NABU).
+- schulgarten/boden-kompost.md: „Regenwürmer werden beim Teilen zu zwei Würmern (nein, meist stirbt ein Teil)“ ungenau – nur das Vorderende kann weiterleben (NABU).
+- schulgarten/gaertnern-ohne-garten.md: Sicherheit: „Holz und Werkzeug gehören nicht in Kinderhände“ pauschal falsch – Grundschulkinder arbeiten im Werkunterricht mit Holz und Handwerkzeug; die RiSU beschränkt Elektrosägen und Akkubohrschrauber.
+- schulgarten/kletterpflanzen.md: „Gurke, Kürbis, Flaschenkürbis, Luffa … klettern mit Sprossranken“ – Kürbisgewächse haben nach dem Lexikon der Biologie Blattranken; Sprossranken hat die Weinrebe, die Passionsblume Seitensprossranken (lkb 108).
+- schulgarten/kletterpflanzen.md: Sicherheit: „Bohr-, Säge- und Hammerarbeiten … führen Erwachsene aus“ pauschal – nach RiSU sind Elektrosägen (außer Stich-/Dekupiersäge) für Schüler ausgeschlossen, Akkubohrschrauber erst ab Kl. 5/6 unter Aufsicht.
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -856,3 +877,94 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Punkt-und-Komma-Spiel:** Die Bedeutung ändert sich („Komm, wir essen, Oma.“).
 - Unterrichtsideen / Weitere Ideen: - **Wörtliche Rede im Märchen:** Märchen aus dem Buch als Dialog umschreiben.
 - Spiele und Methoden (ganze Liste): **Satzzeichen-Würfel:** Würfel mit Zeichen, Sätze bilden. – **Satzzeichen-Bingo:** Karten mit Sätzen und Zeichen. – **Rote Karten:** Falsche Zeichensetzung markieren. – **Wörtliche-Rede-Theater:** Dialoge aufschreiben und vorspielen. – **Satzzeichen-Puzzle:** Sätze und Zeichen ordnen.
+### schulgarten/aussaat-keimung.md
+
+- Sachinfo / Aufbau eines Samens (ersetzt durch Buchwortlaut): Samenschale, Keimling (Würzelchen, Sprossknospe) und Nährgewebe oder dicke Keimblätter mit Vorrat.
+- Versuche / Was braucht der Samen? (umgestellt): Vier Schalen mit Kresse: (1) feucht und warm, (2) trocken, (3) feucht im Kühlschrank, (4) unter Wasser. Täglich beobachten und notieren.
+- Versuche / Bohne im Glas: Löschpapier an die Innenwand eines Glases legen, eine Bohne dazwischen stecken, unten etwas Wasser. So sieht man Wurzel und Spross wachsen; ein Keimtagebuch führen.
+- Unterrichtsideen / Weitere Ideen: - **Samen sortieren:** Größe, Form, Farbe.
+- Unterrichtsideen / Weitere Ideen: - **Kressebild:** Kressesamen auf Watte in Form.
+- Unterrichtsideen / Weitere Ideen: - **Aussaatkalender** zeichnen.
+- Spiele und Methoden: - **Samen-Memory** und **Samen-Raten** (Fühlkiste).
+- Spiele und Methoden: - **Aussaat-Würfelspiel:** Welche Saat in welchem Monat?
+
+### schulgarten/bienenfreundlich.md
+
+- Typische Fehler (an die Quelle angepasst): Ein gefüllt blühender Garten sei bienenfreundlich – gefüllte Blüten bieten oft kaum Pollen und Nektar.
+- Versuche / Blütenbesuch zählen (an lkb 149 angepasst): Zehn Minuten lang an einer Pflanze zählen, wie viele Insekten kommen; verschiedene Pflanzen vergleichen und mit den Pollen- und Nektarwerten im Lexikon abgleichen.
+
+### schulgarten/saatgut-vermehrung.md
+
+- Typische Fehler (an lkb 50 angepasst): Jede Pflanze brauche Samen, um sich zu vermehren.
+- Versuche / Stecklinge im Wasserglas (an lkb 149 angepasst): Triebe von Minze oder Pelargonie in ein Glas Wasser stellen und beobachten, wann Wurzeln erscheinen. Im Buch wird Sand statt Wasser verwendet; vergleichen!
+- Versuche / Samen zählen: Wie viele Samen hat eine Sonnenblume oder eine Tomate? Schätzen, zählen, Mittelwert der Klasse bilden.
+- Unterrichtsideen: - **Samenbomben** nur mit heimischen Wildblumen.
+- Unterrichtsideen: - **Besuch einer Gärtnerei oder Baumschule** (Okulieren).
+- Spiele und Methoden: - **Samen-Memory** und **Samen-Rätsel (Fühlsack).**
+- Spiele und Methoden: - **Pflanzenkreislauf-Puzzle:** Stationen in die richtige Reihenfolge legen.
+- Spiele und Methoden: - **Vermehrungs-Zuordnung:** Pflanze und passende Vermehrungsart finden.
+- Spiele und Methoden: - **Tauschspiel:** Samen gegen Samen.
+
+### schulgarten/blumen-zierpflanzen.md
+
+- Versuche / Wettwachsen der Sonnenblumen (an lkb 149 angepasst): Jedes Kind sät eine Sonnenblume. Jede Woche messen und in einer Tabelle eintragen, am Ende ein Diagramm zeichnen.
+- Typische Fehler: - Alle Blumen seien gut für Bienen.
+- Versuche / Blumenzwiebel im Glas: Eine Hyazinthenzwiebel auf ein Glas mit Wasser setzen, dunkel stellen, bis Wurzeln wachsen, dann hell stellen und die Blüte beobachten.
+- Unterrichtsideen: - **Zwiebelblumen-Aktion:** Muster oder Schullogo aus Zwiebeln stecken.
+- Unterrichtsideen: - **Sonnenblumen-Wettbewerb.**
+- Spiele und Methoden: - **Blumen-Memory** mit Blüte und Namen.
+- Spiele und Methoden: - **Wer bin ich? (Blume).**
+- Spiele und Methoden: - **Blumen-Bingo im Garten.**
+
+### schulgarten/boden-kompost.md
+
+- Sachinfo / Was ist Boden? (doppelt zu lkb 24/27): Gute Gartenerde ist **krümelig**: Bakterien und Pilze verkitten Mineralteilchen und Humus zu stabilen Krümeln.
+- Sachinfo / Bodentiere (ersetzt): Regenwürmer lockern den Boden und verarbeiten pflanzliche Abfälle. Es gibt verschiedene Arten: der **Tauwurm** (*Lumbricus terrestris*) und der kleine, rötliche **Dungwurm** (*Eisenia foetida*) vom Kompost.
+- Sachinfo / Was auf den Kompost darf (ersetzt): Kranke Pflanzenteile gehören besser nicht auf den Kompost
+- Sachinfo / Was auf den Kompost darf (ersetzt): Wurst, Knochen, Käse, Katzenstreu, Glas und Glanzpapier gehören ebenfalls nicht auf den Kompost
+- Typische Fehler (ersetzt): Regenwürmer werden beim Teilen zu zwei Würmern (nein, meist stirbt ein Teil).
+- Versuche / Regenwurm-Glas: Ein großes Glas abwechselnd mit Sand und dunkler Erde schichten, Laub obenauf, 2–3 Regenwürmer hinein, dunkel und feucht halten. Nach einigen Tagen sind die Schichten vermischt; die Würmer danach in den Garten zurücksetzen.
+- Unterrichtsideen / Weitere Ideen: - **Kompost-Ampel:** Bildkarten sortieren (darf drauf / mit Vorsicht / darf nicht drauf).
+- Unterrichtsideen / Weitere Ideen: - **Bodenprofil graben (Spatenstich) und zeichnen.**
+- Unterrichtsideen / Weitere Ideen: - **Boden-Tasting:** Fühlen, riechen, Farbpalette.
+- Unterrichtsideen / Weitere Ideen: - **Humus-Kunst:** Malen mit Erdfarben.
+
+### schulgarten/ernte-verwertung.md
+
+- Sachinfo / Hygiene beim Verarbeiten (an mfj 16 angepasst): Hände und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern.
+- Unterrichtsideen (an lkb 189 angepasst): **Marktstand** auf dem Schulfest mit Preisschildern.
+- Versuche / Braune Äpfel: Drei Apfelscheiben: eine mit Zitronensaft beträufeln, eine in Wasser legen, eine so lassen. Nach einer Stunde vergleichen.
+- Versuche / Trocknen und wiegen: Apfelringe oder Kräuter vor und nach dem Trocknen wiegen: Das Wasser ist verdunstet.
+- Unterrichtsideen: - **Schulgarten-Kochbuch** mit Rezepten der Klasse.
+- Spiele und Methoden: - **Erntespiel:** Wurzel-, Blatt- und Fruchtgemüse sortieren und richtig „ernten“.
+- Spiele und Methoden: - **Memory: Saison.**
+- Spiele und Methoden: - **Wer bin ich?**
+- Spiele und Methoden: - **Marktstand-Rollenspiel.**
+
+### schulgarten/faerbe-faser-oelpflanzen.md
+
+- Unterrichtsideen (an lkb 106 angepasst): **Wolle in Naturfarben** färben und filzen.
+- Differenzierung (an RiSU angepasst): **Sicherheit:** Kochen, Lauge und Schnellkochtopf bei der Fasergewinnung sind Sache von Erwachsenen.
+- Spiele und Methoden: - **Farben-Memory** mit Pflanze und Farbe.
+
+### schulgarten/forschen-im-garten.md
+
+- Spiele und Methoden: - **Pflanzennamen-Quiz** mit Schildern abgedeckt.
+- Differenzierung: - **Hilfen:** Forscherbogen mit vorgegebenen Schritten.
+
+### schulgarten/gaertnern-ohne-garten.md
+
+- Differenzierung (ersetzt): **Sicherheit:** Beim Bau von Hochbeeten und Rankhilfen helfen Erwachsene, Holz und Werkzeug gehören nicht in Kinderhände.
+- Spiele und Methoden: - **Gießprotokoll** führen.
+
+### schulgarten/garten-sinne.md
+
+- Differenzierung (an BfR angepasst): **Sicherheit:** Nur sicher essbare Pflanzen probieren, Allergien beachten.
+- Differenzierung: - **Hilfen:** Wortspeicher mit Adjektiven für Gerüche und Oberflächen.
+
+### schulgarten/kletterpflanzen.md
+
+- Sachinfo / Strategien und Beispiele (ersetzt): Gurke, Kürbis, Flaschenkürbis, Luffa, Passionsblume und Weinrebe klettern genau genommen mit Sprossranken, nicht durch Winden.
+- Differenzierung (ersetzt): **Sicherheit:** Bohr-, Säge- und Hammerarbeiten beim Rosenbogen und beim Rankgerüst führen Erwachsene aus.
+- Spiele und Methoden: - **Wer klettert wie?** Fotos der Kletterorgane den Pflanzen zuordnen.
+- Spiele und Methoden: - **Wettbewerb:** Welche Bohne ist nach vier Wochen am höchsten?

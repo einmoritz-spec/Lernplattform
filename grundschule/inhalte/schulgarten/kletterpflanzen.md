@@ -6,7 +6,7 @@ kurz: Wie Pflanzen nach oben kommen: Kletterstrategien, Wandbegrünung, Bohnenti
 lehrplan: th26-sg-2, th26-sg-4, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/klettern.svg
 laender: th
-buch: lkb 107–110 | mat 4.23, 4.24, 4.25
+buch: lkb 107–110 | mat 4.23, 4.24, 4.25 | splbr 1 | risu 47–48
 schlagworte: Kletterpflanzen, Kletterstrategien, Winder, Schlinger, Ranke, Haftwurzel, Haftscheibe, Spreizklimmer, Spaltenkletterer, Efeu, Hopfen, Bohne, Wandbegrünung, Bohnentipi, Rosenbogen, Rankgerüst, Spalier, Thigmonastie, Kletterhilfe
 ---
 ## Sachinfo
@@ -59,7 +59,7 @@ Tab. 20 im Buch ordnet Arten nach ihrer Strategie. Kletterhilfe: G = Gerüst/Per
 | Spreizklimmer | Klettenlabkraut | 1 | Pf | W |
 | Spaltenkletterer | Zimbelkraut | 1 | – (Mauer) | Z |
 
-Gurke, Kürbis, Flaschenkürbis, Luffa, Passionsblume und Weinrebe klettern genau genommen mit Sprossranken, nicht durch Winden. [[ohne Beleg]]
+Gurke, Kürbis, Flaschenkürbis, Luffa, Passionsblume und Weinrebe klettern genau genommen mit Ranken, nicht durch Winden: die Weinrebe mit Sprossranken, die Kürbisgewächse mit Blattranken [[splbr 1]], die Passionsblume mit Seitensprossranken [[lkb 108]].
 
 ### Kletterorgane auf den Fotos
 Das Buch zeigt Beispiele für Kletterstrategien:
@@ -130,15 +130,11 @@ Stangen im Kreis aufstellen, Bohnen säen und beobachten, wie sie sich an den St
 - **Tiere an der begrünten Wand** beobachten. [[lkb 108]]
 - **Kletterpflanzen-Steckbriefe** mit Höhe, Kletterhilfe und Status. [[lkb 110]]
 
-## Spiele und Methoden
-- **Wer klettert wie?** Fotos der Kletterorgane den Pflanzen zuordnen. [[ohne Beleg]]
-- **Wettbewerb:** Welche Bohne ist nach vier Wochen am höchsten? [[ohne Beleg]]
-
 ## Differenzierung
 - **Hilfen:** Fotokarten der Kletterorgane, Wörterkasten, Bauanleitung als Bildfolge.
 - **Fördern:** Bohnentipi mit Hilfe aufstellen, Ranken beobachten.
 - **Fordern:** Kletterstrategien ordnen, Tab. 20 auswerten, Temperaturmessung planen.
-- **Sicherheit:** Bohr-, Säge- und Hammerarbeiten beim Rosenbogen und beim Rankgerüst führen Erwachsene aus. [[ohne Beleg]]
+- **Sicherheit:** Elektrische Sägen (außer Stich- und Dekupiersäge) dürfen Schülerinnen und Schüler nicht bedienen; Akkubohrschrauber sieht die Richtlinie erst ab Klasse 5/6 unter Aufsicht vor. [[risu 47–48]]
 
 ## Wortschatz
 - Kletterpflanze: Pflanze, die an anderen Dingen nach oben wächst

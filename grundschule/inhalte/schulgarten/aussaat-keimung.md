@@ -47,7 +47,7 @@ Loch in der Größe des Wurzelballens graben, Jungpflanze so einsetzen, dass der
 Ende Februar, Anfang März ist es an der Zeit, mit der Anzucht von Tomaten, Zucchini oder einjährigen Blumen wie Kosmeen oder Sonnenblumen zu beginnen. Meist werden dazu die Samen in kleinen Anzuchtgewächshäusern ausgebracht, die auf der heimischen Fensterbank einen guten Platz finden. Frühbeetkästen helfen, das Gartenjahr zu verlängern und frostige Nächte zu überbrücken. Mit ihnen kann die Kraft der ersten Sonnenstrahlen genutzt werden und bereits ab Februar oder März kann die Aussaat beginnen. Ist der letzte Frost vorüber, kann der Garten mit Tomate, Gurke, Kürbis und Salaten bestückt werden. [[gaf 18, 41]]
 
 ### Aufbau eines Samens
-Samenschale, Keimling (Würzelchen, Sprossknospe) und Nährgewebe oder dicke Keimblätter mit Vorrat. [[ohne Beleg]]
+Jeder Same enthält einen Embryo (ein Pflanzenkind), einen Nährstoffvorrat und eine Samenschale, die aus den Hüllen der Samenanlage gebildet wurde. [[lkb 50–51]]
 
 ## Typische Fehler
 - Samen zu tief säen – die Keimpflanze schafft es nicht bis zur Oberfläche; zu flach gesät trocknet sie leicht aus [[mat 5.2]].
@@ -75,10 +75,7 @@ Kinder erforschen, was das Vereinzeln von Radieschen bringt (ca. alle 4 cm ein P
 Kontrollexperiment und faire Versuche: Alle Bedingungen außer einer bleiben gleich.
 
 ### Was braucht der Samen?
-Vier Schalen mit Kresse: (1) feucht und warm, (2) trocken, (3) feucht im Kühlschrank, (4) unter Wasser. Täglich beobachten und notieren. [[ohne Beleg]]
-
-### Bohne im Glas
-Löschpapier an die Innenwand eines Glases legen, eine Bohne dazwischen stecken, unten etwas Wasser. So sieht man Wurzel und Spross wachsen; ein Keimtagebuch führen. [[ohne Beleg]]
+Zum Keimen brauchen die meisten Pflanzen Wasser, eine bestimmte Temperatur und Luftsauerstoff. [[lkb 32]] Vier Schalen mit Kresse vergleichen: feucht und warm, trocken, feucht im Kühlschrank, unter Wasser.
 
 ## Unterrichtsideen
 ### Anzucht im Klassenzimmer [[lkb 33–35]]
@@ -86,14 +83,6 @@ Löschpapier an die Innenwand eines Glases legen, eine Bohne dazwischen stecken,
 - **Keimprobe** und Keimtagebuch mit Datum, Höhe und Zeichnung.
 - **Eierkarton-Gärtnerei:** vorsichtig gießen; zum Auspflanzen die Mulden einzeln in größere Töpfe setzen.
 - **Wochenendbewässerung** mit Dochten bauen.
-### Weitere Ideen
-- **Samen sortieren:** Größe, Form, Farbe. [[ohne Beleg]]
-- **Kressebild:** Kressesamen auf Watte in Form. [[ohne Beleg]]
-- **Aussaatkalender** zeichnen. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Samen-Memory** und **Samen-Raten** (Fühlkiste). [[ohne Beleg]]
-- **Aussaat-Würfelspiel:** Welche Saat in welchem Monat? [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Saatkarten mit Bildern, Lineal, Schritt-für-Schritt-Anleitung.

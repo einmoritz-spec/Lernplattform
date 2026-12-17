@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Honigbienen, Wildbienen und andere Bestäuber; Garten, Balkon und Schulgarten bienenfreundlich gestalten; Pflanzenlexikon mit Pollen und Nektar.
 lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/fibel/erdhummel.webp
-buch: bfp 4–45 | gaf 66–67
+buch: bfp 4–45 | gaf 66–67 | lkb 149
 schlagworte: Bienen, Wildbienen, Honigbiene, Hummel, Bestäuber, Bestäubung, Pollen, Nektar, Bienenweide, Insektenhotel, Nisthilfe, Balkon, Blühstreifen, Pflanzenlexikon, Bienen füttern, Schwebfliege, Schmetterling
 ---
 ## Sachinfo
@@ -276,14 +276,14 @@ Etwa ein Drittel der knapp 600 heimischen Wildbienenarten sammelt Pollen nur von
 ## Typische Fehler
 - Alle Bienen leben in Staaten und machen Honig – die meisten Wildbienen leben allein und machen keinen Honig.
 - Hummeln seien keine Bienen – sie gehören zu den Wildbienen.
-- Ein gefüllt blühender Garten sei bienenfreundlich – gefüllte Blüten bieten oft kaum Pollen und Nektar. [[ohne Beleg]]
+- Gefüllt blühende Sorten seien bienenfreundlich – für Bienen eignen sich nur ungefüllte oder halbgefüllte Sorten, z. B. bei Rose, Dahlie und Ringelblume. [[bfp 25, 38, 39]]
 
 ## Versuche
 ### Nisthilfe bauen
 In einen Klotz aus Hartholz Löcher von 2 bis 8 mm Durchmesser und 5 bis 10 cm Tiefe bohren (Lehrkraft). Sonnig und regengeschützt aufhängen und beobachten, welche Löcher verschlossen werden. [[bfp 17]]
 
-### Blütenbesuch zählen
-Zehn Minuten lang an einer Pflanze zählen, wie viele Insekten kommen; verschiedene Pflanzen vergleichen und mit den Pollen- und Nektarwerten im Lexikon abgleichen. [[ohne Beleg]]
+### Blütenbesucher beobachten
+Welche Insekten besuchen welche Blüten? Ein Insekt beim Besuch mehrerer Blüten verfolgen. [[lkb 149]] Die beobachteten Pflanzen mit den Pollen- und Nektarwerten im Lexikon vergleichen.
 
 ## Unterrichtsideen
 ### Aus dem Grundschulmagazin

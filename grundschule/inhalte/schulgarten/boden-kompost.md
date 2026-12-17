@@ -6,14 +6,12 @@ kurz: Woraus Gartenerde besteht, warum Regenwürmer wichtig sind und wie Kompost
 lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, pr-nawi-tb5, pr-geo-tb1, pr-ne
 bild: schulgarten/kompost.svg
 laender: th
-buch: lkb 23–28, 58–62 | mat 1.1–1.8, 1.16–1.18 | gaf 44–47, 56–57
+buch: lkb 23–28, 58–62 | mat 1.1–1.8, 1.16–1.18 | gaf 44–47, 56–57 | nabrw 1 | ubakf 15–16
 schlagworte: Boden, Erde, Humus, Sand, Lehm, Ton, Regenwurm, Kompost, Bodenlebewesen, Zersetzung, Mulch, Nährstoffe, Kreislauf
 ---
 ## Sachinfo
 ### Was ist Boden?
 Der Boden ist in den meisten Lebensräumen nur wenige Dezimeter dick und doch die Grund-Lage des gesamten Lebens auf dem Land. Er bietet den Pflanzen **Wurzelraum** zur Verankerung, **Wasser**, **Mineralstoffe** und **Luft** für Wurzelatmung und Keimung. Der Boden ist Bestandteil komplexer Ökosysteme, z. B. eines Waldes, und selbst ein komplexes Ökosystem. Natürliche Böden entstehen durch Verwitterung der Gesteine (geologische Unterlage); sie enthalten neben den Verwitterungsprodukten in der Regel **Humus**, der aus Zwischenprodukten des biologischen Abbaus organischer Materialien entsteht, außerdem zahlreiche **Lebewesen**, Luft, Wasser und darin gelöste Mineralstoffe. [[lkb 23]]
-
-Gute Gartenerde ist **krümelig**: Bakterien und Pilze verkitten Mineralteilchen und Humus zu stabilen Krümeln. [[ohne Beleg]]
 
 ### Bodenarten
 Für den Wasserhaushalt eines Bodens ist vor allem seine Korngrößenstruktur wichtig. Die Körner entstehen durch Verwitterung und entwickeln unterschiedliche **Kapillarkräfte**: Je feiner die Bodenpartikel, desto höher steigt das Wasser und desto mehr Wasser kann der Boden binden (in einer Röhre von 3 mm Durchmesser 1 cm hoch, bei 3 Mikrometern 10 m). Nach den Anteilen von **Sand**, **Schluff** und **Ton** werden die Bodenarten benannt (Bodenartendreieck). [[lkb 23–24]]
@@ -40,7 +38,7 @@ Wichtige Bodentiere sind z. B. Rädertiere, beschalte Amöben, Fadenwürmer (Nem
 
 Pflanzen- und Detritusfresser (**Destruenten**) zerkleinern abgestorbenes Material und beschleunigen den Abbau stark; daneben gibt es räuberische Arten, Parasiten und Aasfresser. Viele sind an der „**Lebendverbauung**“ beteiligt, der Verbindung von Ton- und Humusbestandteilen (Ton-Humus-Komplexe). Andere graben und schichten um und durchmischen so den Boden (**Bioturbation**) – besonders **Regenwürmer** und **Asseln**. [[lkb 27]]
 
-Regenwürmer lockern den Boden und verarbeiten pflanzliche Abfälle. Es gibt verschiedene Arten: der **Tauwurm** (*Lumbricus terrestris*) und der kleine, rötliche **Dungwurm** (*Eisenia foetida*) vom Kompost. [[ohne Beleg]]
+Der **Tauwurm** (*Lumbricus terrestris*) lebt in Wiesen, Gärten und Obstanlagen und gräbt Gänge bis zu drei Meter tief; der kleinere, rote **Kompost- oder Mistwurm** (*Eisenia fetida*) kommt fast nur in Komposthaufen vor. [[nabrw 1]]
 
 ### Der Kompost
 Der Kompost ist die „Recyclingstation“ des Gartens und eine Schlüsselstelle im **Stoffkreislauf**: Ernte- und Schnittabfälle werden gesammelt und kontrolliert verrottet. Die Kompostierung nutzt die natürlichen Abbauvorgänge im Boden und lässt sie unter kontrollierten Bedingungen verstärkt ablaufen, und zwar unter Luftzutritt (**aerob**): erst eine Phase starker Erwärmung, dann die Ausreifung. Dazu braucht der Kompost die richtige Zusammensetzung der Ausgangsmaterialien (Struktur, Art der Abfälle), einen Wassergehalt von etwa 50–60 % und ausreichend Luft. [[lkb 58]]
@@ -57,8 +55,8 @@ Der Kompost ist die „Recyclingstation“ des Gartens und eine Schlüsselstelle
 - **Zerkleinern:** Kleinere krautige (grüne) Teile und Laub muss man nicht zerkleinern; größere und verholzte Teile, Zweige und Äste in etwa 5 cm große Stücke, Stroh in etwa 10 cm lange Stücke – mit Gartenscheren oder einem Häcksler, der von einer erwachsenen Person bedient werden muss [[lkb 59]]
 - **Nicht drauf:** Fleisch und gekochte Essensreste (sie locken Ratten an) [[lkb 59]]
 - **Kunststoffe:** bleiben sehr lange unverändert und gehören nicht auf den Kompost [[lkb 60]]
-- Kranke Pflanzenteile gehören besser nicht auf den Kompost [[ohne Beleg]]
-- Wurst, Knochen, Käse, Katzenstreu, Glas und Glanzpapier gehören ebenfalls nicht auf den Kompost [[ohne Beleg]]
+- **Kranke Pflanzenteile** nicht kompostieren [[lkb 65]]
+- **Ebenfalls ungeeignet:** Glas und Metall, Fleisch und Knochen sowie Streu und Kot von Hunden, Katzen und anderen Fleischfressern [[ubakf 15–16]]
 
 ### Kompost anlegen
 Am besten gelingt der Kompost, wenn alle Rohstoffe gut gemischt locker aufgesetzt oder in dünnen Schichten übereinandergelagert werden. Mit dem Gabelspaten setzt man eine **Miete** auf, die mindestens 1 m hoch, 1 m breit und 1 bis mehrere Meter lang sein sollte; das lohnt sich bei mindestens 3 m³ kompostierbarem Material im Schulgartenjahr. [[lkb 59]]
@@ -105,7 +103,7 @@ Steckbriefe dieser Tiere stehen unter [Nützlinge und naturnaher Garten](#/thema
 - Erde sei „nur Dreck“ – sie ist die Lebensgrundlage und voller Leben.
 - Der Kompost sei nur der „Abfallhaufen des Gartens“ – tatsächlich ist er die Recyclingstation, in der neuer Boden entsteht.
 - Alles Verrottbare dürfe auf den Kompost: Fleisch und gekochte Essensreste locken Ratten an.
-- Regenwürmer werden beim Teilen zu zwei Würmern (nein, meist stirbt ein Teil) [[ohne Beleg]].
+- Aus einem geteilten Regenwurm würden zwei: Weiterleben kann nur das Vorderende mit den lebenswichtigen Organen; das Hinterende kann nachwachsen, oft sterben die Tiere aber an Infektionen. [[nabrw 1]]
 
 ## Bilder
 ![Kompost mit Regenwurm](schulgarten/kompost.svg)
@@ -144,9 +142,6 @@ Zwei Petrischalen mit je fünf Asseln und zwei ohne (Kontrolle), jeweils mit ges
 ### Regenwurmküvette [[mat 1.18]]
 In einem flachen Rahmen mit zwei Plexiglasscheiben Kompost und Sand schichten und Regenwürmer darin beobachten (Tauwürmer und Dungwürmer im Vergleich). Der Bau erfordert Holzarbeit.
 
-### Regenwurm-Glas
-Ein großes Glas abwechselnd mit Sand und dunkler Erde schichten, Laub obenauf, 2–3 Regenwürmer hinein, dunkel und feucht halten. Nach einigen Tagen sind die Schichten vermischt; die Würmer danach in den Garten zurücksetzen. [[ohne Beleg]]
-
 ## Unterrichtsideen
 ### Mit dem Kompost arbeiten
 - **Komposthaufen gemeinsam anlegen:** Abfälle auswählen, zerkleinern, aufsetzen; den Verlauf auf Protokollbögen festhalten, mit Sinneserfahrungen und regelmäßigen Temperaturmessungen. Jüngere Kinder haben oft noch nicht genug Kraft. [[lkb 60]]
@@ -159,9 +154,3 @@ Ein großes Glas abwechselnd mit Sand und dunkler Erde schichten, Laub obenauf, 
 - **Vorstellungen der Kinder:** Sie wissen oft, dass Regenwürmer im Kompost leben und dass er so etwas wie der „Abfallhaufen des Gartens“ ist, können „Komposterde“ aber kaum auf das Ausgangsmaterial beziehen; das hängt mehr von häuslichen Erfahrungen als vom Alter ab. [[lkb 61]]
 ### Aus dem Grundschulmagazin
 - **Veränderungen im Kompost** (alle Klassen): Einstieg über Mülltrennung und Nachdenkfragen (Warum sortieren wir Müll? Was gehört auf den Kompost?), Plakat „Was gehört auf den Kompost?“, dann den Kompost im Schulgarten sichten, das 3-Kompost-System kennenlernen, einen neuen Kompost regelmäßig „füttern“ und mit Forscheraufgaben über längere Zeit beobachten; Abschluss als kleine Ausstellung. [[gsm-2022-6 7–8]]
-
-### Weitere Ideen
-- **Kompost-Ampel:** Bildkarten sortieren (darf drauf / mit Vorsicht / darf nicht drauf). [[ohne Beleg]]
-- **Bodenprofil graben (Spatenstich) und zeichnen.** [[ohne Beleg]]
-- **Boden-Tasting:** Fühlen, riechen, Farbpalette. [[ohne Beleg]]
-- **Humus-Kunst:** Malen mit Erdfarben. [[ohne Beleg]]

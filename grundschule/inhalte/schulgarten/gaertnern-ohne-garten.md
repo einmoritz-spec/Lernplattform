@@ -6,7 +6,7 @@ kurz: Pflanzgefäße von XS bis XL, Hochbeete, Kartoffeln im Eimer, Kübelpflanz
 lehrplan: th26-sg-2, th26-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/gemuesebeet.svg
 laender: th
-buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5 | gaf 29, 37, 42–43, 51
+buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5 | gaf 29, 37, 42–43, 51 | risu 47–48
 schlagworte: Urban Gardening, Pflanzgefäße, Hochbeet, Kistengarten, Kübelpflanzen, Kartoffel im Eimer, Autoreifen, Pflanzquadrate, Square Gardening, Container, Gießen, Bewässerung, Staunässe, Drainage, Fensterbank, Gurke, Radieschen, Mini-Hochbeet
 ---
 ## Sachinfo
@@ -145,13 +145,12 @@ Ein Beet in Felder teilen, einzeichnen, was in jedem Feld wächst, und ausrechne
 
 ## Spiele und Methoden
 - **Pflanzgefäße-Rallye:** Was lässt sich als Gefäß verwenden? Größe XS bis XL schätzen. [[lkb 70]]
-- **Gießprotokoll** führen. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten der Pflanzgefäße, Pflanzquadrat-Tabelle, Wörterkasten.
 - **Fördern:** Radieschen oder Gurke ziehen, Schild beschriften.
 - **Fordern:** Pflanzen pro Feld berechnen, Gießbedarf schätzen, Hochbeet-Schichten erklären.
-- **Sicherheit:** Beim Bau von Hochbeeten und Rankhilfen helfen Erwachsene, Holz und Werkzeug gehören nicht in Kinderhände. [[ohne Beleg]]
+- **Sicherheit:** Der Bau eines Hochbeets verlangt einen mehrstündigen Arbeitseinsatz mit mehreren erwachsenen Helferinnen und Helfern. [[lkb 70]] Elektrische Sägen (außer Stich- und Dekupiersäge) dürfen Schülerinnen und Schüler nicht bedienen; Akkubohrschrauber sieht die Richtlinie erst ab Klasse 5/6 unter Aufsicht vor. [[risu 47–48]]
 
 ## Wortschatz
 - Urban Gardening: Gärtnern in der Stadt, oft in Kisten und Behältern

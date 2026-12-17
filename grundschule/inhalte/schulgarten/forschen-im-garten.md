@@ -92,7 +92,7 @@ Das größte Problem im Garten ist die **Standardisierung**: **Nur ein Faktor da
 Zwei gleiche Sommerblumen, bei einer verwelkte Blüten entfernen, bei der anderen nicht. Wöchentlich fotografieren, Knospen und Blüten zählen, Ergebnis als Diagramm.
 
 ### Basilikum schneiden [[lkb 146–147]]
-Zwei gleiche Basilikumpflanzen, eine regelmäßig zurückschneiden, die andere nicht. Blätter und Blüten nach einigen Wochen vergleichen. [[ohne Beleg]]
+Zwei gleiche Basilikumpflanzen, eine regelmäßig zurückschneiden, die andere nicht, und nach einigen Wochen vergleichen. Schneidet man regelmäßig zurück, verzweigt sich die Pflanze und bildet dichtes Blattwerk; unterlässt man den Schnitt, blüht das Basilikum und bildet keine neuen Blätter mehr.
 
 ### Wachstum mit Fotos [[lkb 141]]
 Eine Sonnenblume regelmäßig fotografieren, das Kind steht daneben. Die Fotos auf eine Zeitleiste kleben.
@@ -112,11 +112,9 @@ Jeder Versuch braucht eine **Kontrolle**: Soll geprüft werden, ob Pflanzen Dün
 - **Phänologischer Kalender:** Wann blühen Hasel, Forsythie, Apfel und Holunder? [[lkb 147]]
 
 ## Spiele und Methoden
-- **Pflanzennamen-Quiz** mit Schildern abgedeckt. [[ohne Beleg]]
 - **Forscherkreislauf** als Plakat. [[lkb 148]]
 
 ## Differenzierung
-- **Hilfen:** Forscherbogen mit vorgegebenen Schritten. [[ohne Beleg]]
 - **Fördern:** Steckschilder schreiben, Pflanzen benennen. [[lkb 142–143]]
 - **Fordern:** eigenen Versuch mit Kontrolle planen und auswerten. [[lkb 148]]
 
