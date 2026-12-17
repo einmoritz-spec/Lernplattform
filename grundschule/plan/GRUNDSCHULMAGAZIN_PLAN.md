@@ -61,7 +61,9 @@ Zuordnung Stand 17. Dez.: 318 Beiträge, alle mit Rubrik und Themen/Zielen (Quel
 - [x] 10. Bausteine aus Kopiervorlagen: bewusst **keine**. Die KV liegen in der Lesefassung meist zu zweit gedreht auf einer Seite;
        die Themen verlinken die KV-Seiten direkt („S. 41–46“ öffnet das Heft dort, z. B. Aus Fehlern lernen 1–3). Nachbauen
        widerspräche der Regel „Material nie nachbauen“; ein Pop-up aus Halbseiten lohnt den Zuschnitt nicht.
-- [ ] 11. Prüfung der übrigen Friedrich-Reihen: Fach-Extrabereich, Klassenleben-/LV-Ziele nachtragen, Volltext-Rest (31 Beiträge)
+- [x] 11. Übrige Friedrich-Reihen: 154 Ziele (kl/lv/jk/fd) in /home/claude/gsm/ziele_andere.txt-Logik in die Hefte geschrieben; 32 GD-Beiträge mit falscher Startseite korrigiert (+ Volltext neu), Anzeige gd-77 S. 50 entfernt; Versatz GD 71, GS 92/94/96 korrigiert; Volltexte GM 75/79 und Grundschulmagazin 2021 (tools/friedrich/extrahieren.py --2021 + randspalte.py)
+- [x] 9b. Übrige Reihen (GM, GD, GS, FM): Ideen-Gruppen „Aus Grundschule Mathematik/Deutsch/Sachunterricht“, „Aus dem Fördermagazin“ (aus den geprüften Kurztexten) und Fachwissen/typische Fehler aus den ergiebigsten Grundlagenbeiträgen mit `[[gm-85 4]]`-Belegen; offen: weitere Grundlagenbeiträge (meist Heft-Einführungen)
+- [x] 10b. Übrige Reihen: KV sind dort Download-Material (nicht in den PDFs), „Im Heft“ nur Beilagen; FM-KV sind Diagnosebögen, Checklisten, Rollenkarten – ebenfalls keine Bausteine
 - [x] 12. Rundgang angepasst (Heft-Chip, Ideen-Gruppe, Klassenleben), Screenshots, Push
 
 

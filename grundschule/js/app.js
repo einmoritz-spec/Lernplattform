@@ -1465,7 +1465,7 @@ document.addEventListener("change", e => {
 function sichernAuf() { window.LernplattformSicherung?.oeffnen({ akzent: "var(--akzent)", flaeche: "var(--flaeche)" }); }
 
 /* ---------- Zeitschriften ---------- */
-const ZS_KURZ = { gm: "GM", gd: "GD", gs: "GS", fm: "FM", gsm: "GSM" };
+const ZS_KURZ = { gm: "GM", gd: "GD", gs: "GS", fm: "FM", gsm: "GSM", pg: "PG" };
 const ZS_ART_REIHE = ["Unterrichtsidee", "Leistung & Beurteilung", "Grundlagen", "Knobelei", "Magazin", "Eltern"];
 const ZS_DIDAKTIK = { sichern: "Sichern", lernstrategien: "Lernstrategien", digital: "Digitale Medien", sprache: "Sprache im Fach",
   kooperativ: "Kooperatives Lernen", darstellungen: "Darstellungen", methoden: "Methoden", bilderbuch: "Bilderbücher",
