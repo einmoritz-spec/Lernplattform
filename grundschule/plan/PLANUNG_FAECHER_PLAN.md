@@ -68,7 +68,8 @@ Für alle Fächer gleich (Studienseminar): Einstieg ≠ Begrüßungsritual/Stund
 
 ## Umsetzung in Etappen
 
-### Etappe 1 – Fach immer richtig (klein, sofort)
+### Etappe 1 – Fach immer richtig (klein, sofort) – erledigt 17. Dez. 2026
+- Umgesetzt: `PL.fachVon(p)` (Thema → p.fach → Einheit), Fach-Chip neben „Thema wählen“, Werkstatt fragt ohne Fach erst nach dem Fach; Entwurf und Lernvoraussetzungen nutzen `fachVon`. Einheit bleibt bis Etappe 4 SU/SG mit e.fach.
 - Ohne Thema: Fach-Auswahl in der Stunde (Chips Ma/De/SU/SG/Werken), gespeichert in `p.fach`; Werkstatt bekommt `p.fach`, nie mehr stilles „sachunterricht“.
 - Einheit: dasselbe.
 

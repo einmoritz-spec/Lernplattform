@@ -232,7 +232,7 @@
     };
     const lz = [];
     const zielAbs = (txt, m, nrTxt) => {
-      const et = ZW.etikett(m, t?.fach);
+      const et = ZW.etikett(m, L().fachVon(p));
       const k = [...(nrTxt ? [run(nrTxt + " ", { bold: true })] : []), run(mitBeleg(txt, vgl(m))), ...(et ? [run(` [${et}]`)] : [])];
       const out = [abs(k)];
       if (m?.diff?.an) { if (m.diff.basis) out.push(punkt([run("Basis: ", { italics: true }), run(m.diff.basis)])); if (m.diff.erw) out.push(punkt([run("Erweitert: ", { italics: true }), run(m.diff.erw)])); }
@@ -453,7 +453,7 @@
       const lb = [...new Map(refs.filter(r => r.land === "th").map(r => [r.bereich || r.k.titel, r])).values()];
       if (lb.length) { H2(lb.length > 1 ? "Lernbereiche" : "Lernbereich"); k.push(abs(lb.map(r => mitBeleg(String(r.bereich || r.k.titel), Q.lehrplan(r, r.k.seite).replace(/^\(/, "(vgl. ")).replace(/[.]$/, "")).join(" und ") + ".")); }
       const metas = [p.grobMeta, ...zm].filter(Boolean);
-      const pk = t?.fach === "mathe" ? [...new Set(metas.flatMap(m => m.pk || (m.kb ? [m.kb] : [])))] : [];
+      const pk = L().fachVon(p) === "mathe" ? [...new Set(metas.flatMap(m => m.pk || (m.kb ? [m.kb] : [])))] : [];
       if (pk.length) { H2("Allgemeine mathematische Kompetenzen"); k.push(abs(pk.join(", ") + ".")); }
       const KUERZEL = { sach: "SaKo", methode: "MeKo", selbst: "SeSoKo", sozial: "SeSoKo" };
       const kurzK = m => [...new Set((m?.th || []).map(x => KUERZEL[x]).filter(Boolean))].join(", ");

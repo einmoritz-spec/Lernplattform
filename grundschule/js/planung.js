@@ -53,6 +53,8 @@
   };
   const fuer = id => P.find(p => p.id === id);
   const einheitVon = p => p.einheit ? E.find(e => e.id === p.einheit) : null;
+  /* Fach der Stunde: vom Thema, sonst selbst gewählt (oder aus dem Stundenplan), sonst von der Einheit – nie stillschweigend Sachunterricht */
+  const fachVon = p => themaVon(p)?.fach || p.fach || (p.einheit ? (themaVon(einheitVon(p) || {})?.fach || einheitVon(p)?.fach) : "") || "";
   /* Lernziel-Metadaten (Werkstatt) parallel zu p.ziele; jede Teilziel-Zeile hat eine feste id für die Zuordnung im Verlauf */
   const zielMeta = p => { p.zieleMeta ||= []; while (p.zieleMeta.length < p.ziele.length) p.zieleMeta.push({}); p.zieleMeta.length = p.ziele.length; p.zieleMeta.forEach(m => { m.id ||= uid(); }); return p.zieleMeta; };
   const reflektiert = p => Object.values(p.reflexion?.werte || {}).some(v => v !== "" && v != null);
@@ -119,7 +121,7 @@
     const sachHtml = td ? (td.abschnitte.find(a => a.key === "sachinfo" && (!a.land || C.Z.land === "alle" || a.land === C.Z.land))?.html || "") : "";
     const ei = einheitVon(p);
     const ZW = window.ZielWerkstatt, LVW = window.LernVoraussetzungen; await Promise.all([ZW.laden(), LVW.laden()]);
-    const meta = zielMeta(p), fachP = t?.fach || "sachunterricht";
+    const meta = zielMeta(p), fachP = fachVon(p);
     const KL = window.PlanKlassen, kl = p.kl ? KL?.fuer(p.kl) : null;
     const slot = kl && p.datum ? KL.tagesStunden(kl, p.datum).find(x => x.nr === KL.nrVon(p, kl)) : null;
     const terminText = p.datum ? [new Date(p.datum + "T12:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "numeric" }).replace(",", ""), slot ? slot.nr + ". Std." : "", p.beginn].filter(Boolean).join(" · ") : "Termin wählen";
@@ -136,6 +138,7 @@
         </div>
         <div class="pl-meta">
           <button class="pl-thema ${t ? "da" : ""}" id="plThema">${IC.buch}${t ? `<span><small>${esc(FACHNAME[t.fach] || t.fach)}</small>${esc(t.titel)}</span>` : "<span>Thema wählen</span>"}${IC.zu}</button>
+          ${t ? "" : `<button class="pl-mchip ${fachP ? "" : "leer"}" id="plFach" data-l="Fach"><span>${esc(FACHNAME[fachP] || "Fach wählen")}</span>${IC.zu}</button>`}
           <button class="pl-mchip" id="plKlasse" data-l="Klasse"><span>${esc(kl ? kl.name : p.klasse ? "Klasse " + p.klasse : "Klasse wählen")}</span>${IC.zu}</button>
           <button class="pl-mchip ${p.datum ? "" : "leer"}" id="plTermin" data-l="Termin">${IC.kal}<span>${esc(terminText)}</span>${IC.zu}</button>
           <button class="pl-mchip" id="plDauer" data-l="Dauer"><span>${p.dauer} Min.</span>${IC.zu}</button>
@@ -184,7 +187,11 @@
     $("#plKlasse", el).onclick = e => klasseWaehlen(e.currentTarget, p, () => aendern(true));
     $("#plTermin", el).onclick = e => terminWaehlen(e.currentTarget, p, () => aendern(true));
     $("#plDauer", el).onclick = e => dauerWaehlen(e.currentTarget, p, () => aendern(true));
-    $("#plThema", el).onclick = e => themaWaehlen(e.currentTarget, p, () => aendern(true));
+    $("#plThema", el).onclick = e => themaWaehlen(e.currentTarget, p, () => { const tt = themaVon(p); if (tt) p.fach = tt.fach; aendern(true); });
+    const fachWaehlen = (knopf, fertig) => pop(knopf, `<div class="pl-pop-titel">Fach</div>${Object.entries(FACHNAME).map(([k, n]) => `<button class="pl-pop-eintrag ${p.fach === k ? "an" : ""}" data-fach="${k}" style="--f:var(--${k})">${esc(n)}</button>`).join("")}`, pp => {
+      pp.onclick = e => { const b = e.target.closest("[data-fach]"); if (!b) return; p.fach = b.dataset.fach; pp.remove(); aendern(true); fertig?.(); };
+    });
+    $("#plFach", el)?.addEventListener("click", e => fachWaehlen(e.currentTarget));
     if (ansicht === "reflexion") { await litLaden(); window.PlanungReflexion.zeige($("#plKoerper", el), p, { LIT, ei, aendern, sLink, esc, IC, $, $$ }); return; }
     $("#plLv", el).oninput = e => { p.lernvoraussetzungen = e.target.innerText.trim(); aendern(); };
     $(".pl-lv-box", el).addEventListener("click", e => { const b = e.target.closest("[data-lvtab]"); if (!b) return; LVW.oeffnen({ p, t, td, tab: b.dataset.lvtab, aendern: () => aendern(), zu: () => { const y = scrollY; editor(el, p).then(() => scrollTo(0, y)); } }); });
@@ -205,8 +212,9 @@
     $(".pl-lz", el).addEventListener("click", e => {
       const b = e.target.closest("[data-zw]"); if (!b) return;
       const grob = b.dataset.zw === "grob", i = +b.dataset.zw;
-      ZW.oeffnen({ titel: grob ? "Stundenziel" : `Teilziel ${i + 1}`, text: grob ? p.grobziel : p.ziele[i], meta: grob ? p.grobMeta : meta[i], fach: fachP, td, klasse: p.klasse,
+      const oeffnen = () => ZW.oeffnen({ titel: grob ? "Stundenziel" : `Teilziel ${i + 1}`, text: grob ? p.grobziel : p.ziele[i], meta: grob ? p.grobMeta : meta[i], fach: fachVon(p), td, klasse: p.klasse,
         speichern: (txt, m) => { if (grob) { p.grobziel = txt; p.grobMeta = m; } else { p.ziele[i] = txt; meta[i] = { ...m, id: meta[i].id }; } aendern(true); } });
+      if (fachVon(p)) oeffnen(); else fachWaehlen($("#plFach", el) || b, () => setTimeout(oeffnen, 60));
     });
     $("#plMaterial", el).oninput = e => { p.material = e.target.innerText.trim(); aendern(); };
     $("#plSach", el).oninput = e => { p.sachanalyse = e.target.innerText.trim(); aendern(); };
@@ -551,7 +559,7 @@
 
   window.PL = {
     get C() { return C; }, get P() { return P; }, get E() { return E; }, get LIT() { return LIT; },
-    esc, uid, ic, IC, $, $$, FACHNAME, speichern, fuer, neu, themaVon, einheitVon, reflektiert, themaWaehlen, bezuege, litLaden, sLink, datumDe, uhr,
+    esc, uid, ic, IC, $, $$, FACHNAME, speichern, fuer, neu, themaVon, einheitVon, fachVon, reflektiert, themaWaehlen, bezuege, litLaden, sLink, datumDe, uhr,
     druckeHtml, absaetze, docxLaden, herunterladen, dateiname, pop, zielMeta, tzText, chip, mediumWaehlen, twips, teilen, klasseWaehlen,
   };
 
