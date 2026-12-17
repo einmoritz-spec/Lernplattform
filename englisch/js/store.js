@@ -14,6 +14,7 @@ const emit = () => window.dispatchEvent(new CustomEvent('progress'));
 export const store = {
   // ---------- Fortschritt: id → {best, total, done}
   result: id => progress[id],
+  progressAll: () => progress,
   isDone: id => !!(progress[id] && progress[id].done) || covers(id),
   isManual: key => !!manual[key],
   covered: id => covers(id),

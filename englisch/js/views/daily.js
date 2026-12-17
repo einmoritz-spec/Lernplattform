@@ -25,7 +25,7 @@ function auftrag(card, text){
   return card;
 }
 
-const IDS = d => ['a', 'b', 'c'].map(x => `tagesmix/${d}/${x}`);
+export const IDS = d => ['a', 'b', 'c'].map(x => `tagesmix/${d}/${x}`);
 
 // Tag zählt, wenn alle drei Teile geprüft wurden und insgesamt ≥ 80 % richtig waren
 export function dayDone(d){
@@ -51,36 +51,37 @@ export async function dailyView(entry, main){
   const d = today(), rnd = seeded(d + klasse);
   const levels = g => g >= klasse ? ['leicht', 'mittel'] : g >= klasse - 2 ? ['mittel', 'schwer'] : ['schwer', 'profi'];
 
-  // Grammatik: bevorzugt Themen, die noch nicht fertig sind
-  const topics = entries.filter(e => e.type === 'topic' && (e.grade || 5) <= klasse);
-  const open = topics.filter(t => !store.prefixDone(t.key));
-  const chosen = pick(open.length >= 3 ? open : topics, 3, rnd);
-  const tdata = await Promise.all(chosen.map(t => load(t.file).then(x => ({ t, x }))));
-  const sentences = [], mcs = [];
-  tdata.forEach(({ t, x }) => {
-    const pool = levels(t.grade || 5).flatMap(lv => (x.exercises?.[lv] || []).flat());
-    pick(pool, 2, rnd).forEach(it => sentences.push({ ...it, _src: t.key }));
-    pick((x.multipleChoice || []).flatMap(s => s.items), 2, rnd).forEach(it => mcs.push({ ...it, _src: t.key }));
-  });
-  // offene Fehler nach vorn
-  const mist = store.mistakes();
-  pick(mist.filter(m => m.f === 's'), 3, rnd).forEach(m => sentences.unshift({ ...m.it, _src: m.src }));
-  pick(mist.filter(m => m.f === 'm'), 2, rnd).forEach(m => mcs.unshift({ ...m.it, _src: m.src }));
-
-  // Vokabeln: Wörter aus niedrigen Karteikarten-Fächern
-  const units = entries.filter(e => e.type === 'vocab' && (e.grade || 5) <= klasse);
-  const udata = await Promise.all(units.map(u => load(u.file)));
-  const words = udata.flatMap(u => u.words).filter(w => w.example);
-  const low = Math.min(...words.map(w => store.box(w.en)));
-  const vocab = pick(words.filter(w => store.box(w.en) <= low + 1), 6, rnd).map(w => ({
-    sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [w.example.match(/\[(.*?)\]/)[1]], _en: w.en, _de: w.de
-  }));
-
-  // Der Mix eines Tages bleibt fest – samt Eingaben, auch wenn man zwischendurch woanders nachliest
+  // Der Mix eines Tages bleibt fest – samt Eingaben, auch wenn man zwischendurch woanders nachliest.
+  // Steht er schon, wird nichts neu geladen (schneller, vor allem auf Tablets).
   const KEY = 'lae.tagesmix';
-  let mix = null;
+  let mix = null, tdata = [];
   try { mix = JSON.parse(localStorage.getItem(KEY)); } catch { /* leer */ }
   if(!mix || mix.d !== d || mix.klasse !== klasse){
+    // Grammatik: bevorzugt Themen, die noch nicht fertig sind
+    const topics = entries.filter(e => e.type === 'topic' && (e.grade || 5) <= klasse);
+    const open = topics.filter(t => !store.prefixDone(t.key));
+    const chosen = pick(open.length >= 3 ? open : topics, 3, rnd);
+    const tdata0 = await Promise.all(chosen.map(t => load(t.file).then(x => ({ t, x }))));
+    const sentences = [], mcs = [];
+    tdata0.forEach(({ t, x }) => {
+      const pool = levels(t.grade || 5).flatMap(lv => (x.exercises?.[lv] || []).flat());
+      pick(pool, 2, rnd).forEach(it => sentences.push({ ...it, _src: t.key }));
+      pick((x.multipleChoice || []).flatMap(s => s.items), 2, rnd).forEach(it => mcs.push({ ...it, _src: t.key }));
+    });
+    // offene Fehler nach vorn
+    const mist = store.mistakes();
+    pick(mist.filter(m => m.f === 's'), 3, rnd).forEach(m => sentences.unshift({ ...m.it, _src: m.src }));
+    pick(mist.filter(m => m.f === 'm'), 2, rnd).forEach(m => mcs.unshift({ ...m.it, _src: m.src }));
+
+    // Vokabeln: Wörter aus niedrigen Karteikarten-Fächern
+    const units = entries.filter(e => e.type === 'vocab' && (e.grade || 5) <= klasse);
+    const udata = await Promise.all(units.map(u => load(u.file)));
+    const words = udata.flatMap(u => u.words).filter(w => w.example);
+    const low = Math.min(...words.map(w => store.box(w.en)));
+    const vocab = pick(words.filter(w => store.box(w.en) <= low + 1), 6, rnd).map(w => ({
+      sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [w.example.match(/\[(.*?)\]/)[1]], _en: w.en, _de: w.de
+    }));
+    tdata = tdata0;
     mix = { d, klasse, gram: sentences.slice(0, 8), mc: mcs.slice(0, 6).map(it => ({ ...shuffleOptions(it), _src: it._src })), vocab, retry: [], antworten: [] };
   }
   const merke = () => { try { localStorage.setItem(KEY, JSON.stringify(mix)); } catch { /* voll */ } };
@@ -95,7 +96,7 @@ export async function dailyView(entry, main){
   const [ida, idb, idc] = IDS(d);
   const ctx = { noMistakes: false };
   // Falsch beantwortet? Dann gleich ein neuer Satz zur selben Regel
-  const poolOf = {}, shown = new Set(sentences.map(s => s.sentence));
+  const poolOf = {}, shown = new Set(mix.gram.map(s => s.sentence));
   tdata.forEach(({ t, x }) => poolOf[t.key] = levels(t.grade || 5).flatMap(lv => (x.exercises?.[lv] || []).flat()));
   let retry = [], timer = null, anchor = null;
   mix.gram.forEach(x => shown.add(x.sentence)); mix.retry.flat().forEach(x => shown.add(x.sentence));

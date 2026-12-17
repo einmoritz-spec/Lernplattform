@@ -22,11 +22,10 @@ const LIST = [
   { group: 'Täglich', find: e => e.type === 'daily', key: null, color: '#ffc845', ink: '#0f1b33', word: 'heute', text: 'Jeden Tag eine feste Mischung aus Grammatik, Vokabeln und deinen offenen Fehlern.', tags: ['passend zu deiner Klasse'] }
 ];
 
-export function trainerView(main){
-  renderSidebar(null);
-  main.innerHTML = pageHead({ title: 'Trainer', meta: 'Immer neue Aufgaben – mit eigener Auswahl' });
-  const groups = [...new Set(LIST.map(x => x.group))];
-  const card = x => {
+// Karte eines Trainers (auch für die Training-Übersicht)
+export const trainerList = () => LIST;
+export function trainerCard(x){
+  {
     const e = x.find ? entries.find(x.find) : null;
     if(x.find && !e) return '';
     const s = x.key ? store.settings()[x.key] : null;
@@ -36,6 +35,13 @@ export function trainerView(main){
       <span class="tr-body"><small>${esc(x.area || e.areaTitle || '')}</small><h3>${esc(x.title || e.title.split(' – ')[0])}</h3><p>${esc(x.text)}</p>
         <span class="tr-tags">${tags.map(t => `<i>${esc(t)}</i>`).join('')}</span>
         ${s && s.all ? `<span class="tr-last">Zuletzt: <b>${s.ok}</b> von ${s.all} richtig</span>` : ''}</span></a>`;
-  };
+  }
+}
+
+export function trainerView(main){
+  renderSidebar(null);
+  main.innerHTML = pageHead({ title: 'Trainer', meta: 'Immer neue Aufgaben – mit eigener Auswahl' });
+  const groups = [...new Set(LIST.map(x => x.group))];
+  const card = trainerCard;
   main.append(el(`<div class="tr">${groups.map(g => `<section class="tr-sec"><h2>${g}</h2><div class="tr-grid">${LIST.filter(x => x.group === g).map(card).join('')}</div></section>`).join('')}</div>`));
 }

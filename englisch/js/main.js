@@ -1,6 +1,7 @@
 // Start der App und Navigation über die Adresse (#/bereich/unterbereich/eintrag/…)
 import { trainerView } from './views/trainer.js';
 import { areaView } from './views/area.js';
+import { trainingHome } from './views/training.js';
 import { ffListView } from './views/ff.js';
 import { $ } from './util.js';
 import { init, manifest, entries, tabById, areaById, href } from './data.js';
@@ -98,7 +99,7 @@ async function render(){
     if(!tab){ location.replace('#/'); return; }
     const area = areaById(a, b);
     if(!area){ location.replace(`#/${a}/${tab.areas[0].id}`); return; }
-    if(!c){ setNav({ tab: a, area: b }); document.title = `${area.title} · Englisch`; return areaView(tab, area, main); }
+    if(!c){ setNav({ tab: a, area: b }); document.title = `${area.title} · Englisch`; return a === 'training' && b === 'wiederholen' ? trainingHome(tab, main) : areaView(tab, area, main); }
     const entry = entries.find(x => x.tab === a && x.area === b && x.id === c);
     if(!entry){ location.replace(href(entries.find(x => x.tab === a && x.area === b))); return; }
 
