@@ -15,6 +15,31 @@ Zählweise je Datei: **geprüft** = Anzahl der Stellen; **belegt** = Aussage unv
 
 Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohne_beleg.py inhalte/<fach>/<datei>.md` (Stellen mit Abschnitt), `python3 tools/ohne_beleg_protokoll.py eintrag.json` (Zeile hier eintragen).
 
+## Stand und Übergabe (17.12.2026)
+
+- **Mathe fertig** (39 Dateien, 442 Stellen: 5 belegt, 43 korrigiert/umformuliert und belegt, 394 gestrichen). Gestrichen wurden vor allem
+  allgemeine „Weitere Ideen“, Spiele, Differenzierungs-Stichpunkte und „Typische Fehler“ ohne Quelle; Sachinfo-Aussagen wurden,
+  wo möglich, mit Heften (Volltext), PIKAS/primakom/Mahiko, Matherad, Padberg & Wartha oder neuen Web-Quellen belegt.
+- **Offen:** Deutsch (23 Dateien), Sachunterricht (32 + `arten/…/pflanzen.md`), Schulgarten (20), Werken (20) – Stand jederzeit mit
+  `python3 tools/ohne_beleg.py`.
+- **Vorgehen je Datei** (so wurde Mathe gemacht):
+  1. `python3 tools/ohne_beleg.py inhalte/<fach>/<datei>.md` – Stellen mit Abschnitt.
+  2. Quellen der App durchsuchen: `python3 tools/ohne_beleg_hilfen/q.py <thema> "<Regex>"` durchsucht die dem Thema zugeordneten
+     Heftbeiträge (Volltext) und die Textfassungen der `buch:`-Quellen unter `/tmp/ob/txt/<kürzel>.txt` (vorher erzeugen:
+     Repo Lernplattform-Dateien mit `--filter=blob:none --no-checkout` klonen, `git sparse-checkout set grundschule/literatur/…`,
+     dann `pdftotext -layout` je PDF; PIKAS-PDFs mit curl von pikas.dzlm.de). mahiko/primakom/oar.ptb.de sind für curl gesperrt,
+     WebFetch geht.
+  3. Doppeltes (steht schon belegt im Thema) → streichen; belegbar → Beleg bzw. an die Quelle angepasst; sonst streichen.
+  4. Reine Listenpunkte/Absätze ohne Beleg: `python3 tools/ohne_beleg_hilfen/streich.py [--absatz] <fach> <datei ohne .md> …`
+     (protokolliert hier automatisch; Zeilen mit weiteren Belegen bricht es ab → von Hand kürzen).
+  5. Neue Web-Quelle: `python3 tools/ohne_beleg_hilfen/web.py <id> "<kurz>" "<titel>" "<verlag>" <jahr|""> <fach> <url> '<apa-json>'`,
+     danach `python3 tools/ohne_beleg_hilfen/buchzeile.py <id,id,…>` (trägt neue Quellen in die `buch:`-Zeilen ein, damit sie im Themenkopf erscheinen).
+  6. `python3 tools/build.py`; Screenshot mit Hover: `python3 tools/ohne_beleg_hilfen/shot.py <fach> <thema> <kürzel> out.png`.
+- `tools/quellen_pruefen.py` meldet 467 Probleme – alle schon vorher vorhanden (Heft-Kürzel wie gsm-2023-3 werden als fehlende
+  literatur.json-Einträge gemeldet), keine aus dieser Prüfung.
+- **Hinweis:** Bei der PTB-Broschüre (`ptbsi`) sind die Seiten die gedruckten Seiten der PTB-Mitteilungen (Tab. 7 S. 29, Tab. 8 S. 31,
+  Größenwerte S. 15, Einheitenzeichen S. 33); ob PDF-Seite und gedruckte Seite übereinstimmen, konnte nicht geprüft werden (Host gesperrt).
+
 ## Fortschritt
 
 | Fach | Datei | geprüft | belegt | korrigiert | gestrichen |
