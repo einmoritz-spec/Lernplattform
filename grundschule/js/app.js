@@ -666,7 +666,7 @@ async function vorschlaegeZeigen(t, key) {
 let beobachter;
 function baueLeiste(eintraege) {
   const leiste = $("#leiste"), wrap = $("#mitLeiste");
-  const unterVon = id => $$(`#${id} h4`).map((h, i) => { h.id ||= id + "-u" + i; const t = [...h.childNodes].filter(n => !(n.classList && (n.classList.contains("seite-link") || n.classList.contains("quelle") || n.classList.contains("iz-q")))).map(n => n.textContent).join("").split(":")[0].trim(); return `<a href="#" data-ziel="${h.id}">${esc(t)}</a>`; }).join("");
+  const unterVon = id => $$(`#${id} h4`).map((h, i) => { h.id ||= id + "-u" + i; const t = [...h.childNodes].filter(n => !(n.classList && (n.classList.contains("seite-link") || n.classList.contains("quelle") || n.classList.contains("h-q") || n.classList.contains("iz-q")))).map(n => n.textContent).join("").split(":")[0].trim(); return `<a href="#" data-ziel="${h.id}">${esc(t)}</a>`; }).join("");
   leiste.innerHTML = `<button class="einklapp aufklapp" data-tip="Seitenleiste">${ICON.rechts}</button>` + eintraege.map((e, i) => {
     const a = `<a href="#" class="eintrag" data-ziel="${e.id}">${esc(e.name)}</a>`;
     return (i === 0 ? `<div class="erste">${a}<button class="einklapp zuklapp" data-tip="Einklappen">${ICON.links}</button></div>` : a) +
@@ -2110,7 +2110,7 @@ function ideenKacheln(root = document) {
       mauer.appendChild(k);
     });
     if (gruppen.length > 1) {
-      const name = g => [...(g.querySelector("h4")?.childNodes || [])].filter(n => !(n.classList && n.classList.contains("quelle"))).map(n => n.textContent).join("").trim();
+      const name = g => [...(g.querySelector("h4")?.childNodes || [])].filter(n => !(n.classList && (n.classList.contains("quelle") || n.classList.contains("h-q")))).map(n => n.textContent).join("").trim();
       const chips = document.createElement("div"); chips.className = "ideen-chips";
       const alle = [...neu.querySelectorAll(".iz")].length;
       chips.innerHTML = `<button class="an" data-i="-1">Alle<small>${alle}</small></button>` + gruppen.map((g, i) => `<button data-i="${i}">${name(g).replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";")}<small>${g.querySelectorAll(".iz").length}</small></button>`).join("");

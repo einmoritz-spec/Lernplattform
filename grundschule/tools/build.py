@@ -377,7 +377,8 @@ def belege_oben(out):
             z = re.match(r"\d+", m.group(2).split(":")[-1])
             return (bool(HEFT_ID.match(m.group(1))), m.group(1), int(z.group(0)) if z else 0)
         rumpf = A_RE.sub("", h)[:-5]
-        out[i] = rumpf + "".join(" " + m.group(0).strip() for m in sorted(anker, key=sk)) + "</h4>"
+        # in einer Gruppe: passt sie nicht mehr hinter den Titel, rutscht sie geschlossen in die nächste Zeile
+        out[i] = rumpf.rstrip() + ' <span class="h-q">' + " ".join(m.group(0).strip() for m in sorted(anker, key=sk)) + "</span></h4>"
     if oben:
         out.insert(0, oben)
     # mehrere Seitenangaben desselben Werks hintereinander: „S. 154, 156–157, 160“ statt „S. 154 S. 156–157 S. 160“
