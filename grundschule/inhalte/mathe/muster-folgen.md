@@ -11,7 +11,7 @@ schlagworte: Muster, Zahlenfolge, Figurenfolge, Regel, fortsetzen, Plättchenmus
 ---
 ## Sachinfo
 ### Muster als Grundidee der Mathematik
-Mathematik wird oft als **„Wissenschaft von den Mustern“** bezeichnet. Kinder sollen Regelmäßigkeiten **erkennen, beschreiben, fortsetzen, begründen** und **selbst erfinden**. Das schult genaues Hinsehen und Begründen. In der Grundschule sind das **Farb- und Formenfolgen**, **Zahlenfolgen** und **Muster in Rechnungen**. [[ohne Beleg]]
+Mathematisches Denken lässt sich dadurch charakterisieren, Regelmäßigkeiten (Muster) zu **entdecken**, zu **beschreiben** und systematisch zu **analysieren** sowie durch strukturelle Zusammenhänge zu **begründen**. Mathematische Muster haben gegenüber Alltagsphänomenen den Vorteil, dass sie sich immer strukturell begründen lassen. [[gm-76 8]]
 
 ### Folgen mit Farben und Formen
 Die PIKAS-Reihe „Wir erfinden Folgen mit Farben und Formen“ (Beginn der Klasse 1) führt über das Finden von Mustern in der Lebenswirklichkeit (Klassenraum, Schulhof, Schulweg, zu Hause …) sowie das Beschreiben und Entwickeln verschiedener Folgen zur Einsicht in den Aufbau und die Struktur von Folgen. In einer **Muster-Werkstatt** arbeiten die Kinder an Angeboten wie: [[pkbmw 1]]
@@ -26,7 +26,7 @@ Die PIKAS-Reihe „Wir erfinden Folgen mit Farben und Formen“ (Beginn der Klas
 Zum Abschluss erfindet jedes Kind eine eigene Folge für die **Knobelleine**; die anderen Kinder setzen diese Folgen fort. [[mat pkbmwsm:1]]
 
 ### Arten von Mustern
-Wiederholungsmuster (ABAB, AABAAB), Zahlenfolgen (2, 4, 6, 8 …; 1, 2, 4, 8 …; 1, 4, 9, 16 … Quadratzahlen), wachsende Muster und Figurenfolgen (Plättchentreppen, Streichholzfiguren, Dreieckszahlen), Muster in Rechnungen (1 + 9, 2 + 8 …; 11 · 11, 111 · 111), Muster in der Hundertertafel sowie Bandornamente und Parkette. [[ohne Beleg]]
+Zahlenfolgen begegnen Kindern in verschiedenen Darstellungen: (1) als aufzählende Liste (4, 8, 12 …), (2) in operativ variierten Aufgabenreihen (Schöne Päckchen, Entdeckerpäckchen), (3) als Figurenfolgen aus Plättchen, Würfeln, Punkten oder Kästchen und (4) im Aufbau besonderer Zahlen wie Quadrat-, Dreiecks- oder Rechteckszahlen. [[gm-76 8]]
 
 ### Was ist ein Muster? [[pkedform 3, 5, 8]]
 Im PIKAS-digi-Material „Formenmuster“ werden als Merkmale eines (mathematischen) Musters genannt: **Fortsetzbarkeit durch Wiederholung einer eindeutigen Anordnung (Sequenz)** und das Erkennen von Gesetzmäßigkeiten in Mustern; ggf. wird es von der umgangssprachlichen Verwendung des Begriffs abgegrenzt. Kinder sollen Gesetzmäßigkeiten in geometrischen Mustern erkennen, beschreiben und fortsetzen. Hilfreiche Fragen zu den Lernvoraussetzungen: [[pkedform 4]]
@@ -49,10 +49,10 @@ In der Mahiko-Übung „Zahlenfolgen erkunden“ (Zahlraum bis 1 Million) sollen
 „Lege die Ergebnisse der Neunerreihe. Wie viele Teile des Legematerials brauchst du? Begründe.“ Für die Ergebnisse der Neunerreihe (bis 90) benötigt man mit Würfelmaterial immer 9 Teile, denn von Ergebnis zu Ergebnis kommt ein Zehner dazu und ein Einer weg (+10 − 1 = +9). Für die Ergebnisse der Dreierreihe benötigt man zuerst 3, dann 6, dann 9 und dann wieder 3 Teile – jedes dritte Ergebnis besteht also aus 3 Teilen. Weiterführend: „Gibt es weitere Einmaleins-Reihen, bei denen die Ergebnisse durch die Anzahl der Teile geteilt werden können? Begründe.“
 
 ### Beschreiben und Begründen
-Kinder lernen, Regeln in Worten auszudrücken („Es kommen immer 3 dazu“) und vorherzusagen („Das 10. Muster hat … Plättchen“). Gute Muster-Aufgaben fragen nicht nur nach dem nächsten Glied, sondern nach der **Regel** und nach der **Begründung** („Warum bleibt die Summe immer 10?“). Bei wachsenden Figuren hilft die Frage: **Was bleibt gleich, was kommt dazu?** So lernen Kinder, Vermutungen aufzustellen und zu prüfen. Sprache und Zeichnung unterstützen. [[ohne Beleg]]
+Wesentlich ist, den Mustern auf die strukturelle Spur zu kommen und nicht nur auf der Oberfläche Regelmäßigkeiten zu entdecken. Ziffernkarten, die die Folgenglieder nummerieren, helfen dabei: Kinder können so Beziehungen zwischen der Position und der Anzahl leichter beschreiben und verstehen, was z. B. mit dem 50. oder 100. Folgenglied gemeint ist. [[gm-76 8]]
 
 ### Muster fordern und fördern
-Muster eignen sich für **natürliche Differenzierung**: Alle Kinder können ein Muster entdecken, verschiedene Tiefen erreichen und ihre Entdeckungen mitteilen. [[ohne Beleg]]
+Muster-Lernaufgaben, bei denen die Kinder die Ausgangsfigur selbst wählen, sind ein **natürliches Differenzierungsangebot**. [[gm-79 16]]
 
 > Ein Muster ist erst verstanden, wenn man auch weit entfernte Glieder bestimmen kann.
 
@@ -62,8 +62,7 @@ Muster eignen sich für **natürliche Differenzierung**: Alle Kinder können ein
 - Um das Programmieren von Mustern mit Blöcken verstehen zu können, müssen die Lernenden verstanden haben, dass ein mathematisches Muster aus einer immer wiederkehrenden Sequenz besteht; die häufigen Darstellungswechsel (ikonisch – symbolisch – sprachlich) sind vor allem zu Beginn eine nicht zu vernachlässigende Herausforderung. [[pkedform 8]]
 
 ### Weitere
-- Nur das nächste Glied wird betrachtet, die Regel nicht verallgemeinert. [[ohne Beleg]]
-- Bei wachsenden Figuren wird immer die gleiche Anzahl dazugelegt, obwohl sie wächst. [[ohne Beleg]]
+- Bei figurierten Zahlen sind die Zuwächse zwischen benachbarten Folgengliedern **nicht konstant**, sondern bilden selbst wieder eine Zahlenfolge; erst die Unterschiede der Zuwächse sind wieder konstant (bei Quadratzahlen: immer 2 mehr). [[gm-76 8]]
 
 ## Bilder
 ![Muster fortsetzen](mathe/muster.svg)
@@ -96,23 +95,6 @@ Muster eignen sich für **natürliche Differenzierung**: Alle Kinder können ein
 - **Immer eine Dreieckszahl dazu!** (Kl. 3–4): Wachsende Musterfolgen (Tetraederzahlen aus Dreiecksschichten) fortsetzen, beschreiben und berechnen. [[gm-89 32–33]]
 - **Päckchen mit Pfiff** (Kl. 4): Entdeckerpäckchen in Klasse 4 wieder aufgreifen: Auffälligkeiten fachsprachlich beschreiben und auf einer digitalen Pinnwand sichern. [[gm-72 28–31]]
 - **„Die Zahlen explodieren plötzlich“** (Kl. 4): Mit dem Bilderbuch „Ein Weiser, ein Kaiser und viel Reis“ die Verdopplung auf dem Schachbrett entdecken – exponentielles Wachstum in einer inklusiven Klasse. [[gm-76 32–35]]
-
-### Weitere Ideen
-- **Musterketten:** Aus Perlen, Plättchen oder Steckwürfeln Muster legen und fortsetzen. [[ohne Beleg]]
-- **Mustertheater:** Kinder stellen sich als Muster auf (stehen – sitzen – hocken). Kinder stellen Muster mit Bewegungen dar (klatschen, stampfen, hüpfen). [[ohne Beleg]]
-- **Hundertertafel-Muster:** Reihen färben, Muster beschreiben (Diagonalen, Zickzack). [[ohne Beleg]]
-- **Streichholz-Muster:** Treppen und Zäune bauen, wie viele Hölzer für n Stufen? [[ohne Beleg]]
-- **Muster in der Natur:** Schneckenhäuser, Blätter, Sonnenblumen; Fibonacci als Ausblick. [[ohne Beleg]]
-- **Muster auf Stoffen:** Stoffmuster sammeln und beschreiben. [[ohne Beleg]]
-- **Zahlenfolgen erfinden:** Eine Regel ausdenken, Partner findet sie. [[ohne Beleg]]
-- **Rhythmus und Musik:** Rhythmusmuster klatschen und notieren. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Muster raten:** Ein Kind legt den Anfang, die anderen setzen fort. [[ohne Beleg]]
-- **Wer findet die Regel?** Zahlenfolge vorgeben, Regel erraten. [[ohne Beleg]]
-- **Muster-Memory:** Musterkarten und passende Regel. [[ohne Beleg]]
-- **Stempelmuster:** Mit Stempeln Muster legen. [[ohne Beleg]]
-- **Muster klatschen:** Rhythmen im Kreis weitergeben. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Material zum Legen, Farbkarten, vorgezeichnete Muster zum Weiterzeichnen.

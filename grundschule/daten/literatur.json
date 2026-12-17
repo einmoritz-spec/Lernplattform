@@ -10361,5 +10361,89 @@
       "url": "https://www.atlas-alltagssprache.de/runde-7/f11e/"
     },
     "web": true
+  },
+  {
+    "id": "giprim",
+    "kurz": "GI: Kompetenzen für informatische Bildung im Primarbereich",
+    "titel": "Kompetenzen für informatische Bildung im Primarbereich. Empfehlungen der Gesellschaft für Informatik e. V.",
+    "autoren": "",
+    "verlag": "Gesellschaft für Informatik",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://dl.gi.de/bitstream/handle/20.500.12116/20121/61-GI-Empfehlung_Kompetenzen_informatische_Bildung_Primarbereich.pdf",
+    "apa": {
+      "org": "Gesellschaft für Informatik",
+      "zusatz": "Beilage zu LOG IN, Heft 191/192",
+      "url": "https://dl.gi.de/bitstream/handle/20.500.12116/20121/61-GI-Empfehlung_Kompetenzen_informatische_Bildung_Primarbereich.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "flpmlsa",
+    "kurz": "Fachlehrplan Mathematik Sachsen-Anhalt",
+    "titel": "Fachlehrplan Grundschule – Mathematik",
+    "autoren": "",
+    "verlag": "Ministerium für Bildung des Landes Sachsen-Anhalt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bildung-lsa.de/files/7c5f6ff122fa27b7eb9822ab54ee6396/FLP_GS_Mathe_LT_01082026.pdf",
+    "apa": {
+      "org": "Ministerium für Bildung des Landes Sachsen-Anhalt",
+      "zusatz": "Stand: 01.08.2026",
+      "url": "https://www.bildung-lsa.de/files/7c5f6ff122fa27b7eb9822ab54ee6396/FLP_GS_Mathe_LT_01082026.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "brgg",
+    "kurz": "Breidenstein u. a.: Streichhölzer, Umfang und Inhalt von Flächen",
+    "titel": "‚Gute‘ Gründe für fachliche Probleme. Streichhölzer, Umfang und Inhalt von Flächen",
+    "autoren": "Breidenstein, G., Fritzlar, T., Tyagunova, T.",
+    "verlag": "Klinkhardt (peDOCS)",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2025/34372/pdf/Breidenstein_et_al_2025_Gute_Gruende.pdf",
+    "apa": {
+      "autoren": [
+        "Breidenstein, G.",
+        "Fritzlar, T.",
+        "Tyagunova, T."
+      ],
+      "verlag": "Klinkhardt",
+      "zusatz": "In J. Leicht, P. Schreyer, G. Breidenstein & F. Heinzel (Hrsg.); https://doi.org/10.35468/6192-05",
+      "url": "https://www.pedocs.de/volltexte/2025/34372/pdf/Breidenstein_et_al_2025_Gute_Gruende.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "lisarf",
+    "kurz": "LISA: Impulse für die Unterrichtsentwicklung – Raum und Form",
+    "titel": "Impulse für die Unterrichtsentwicklung, Schuljahr 2026/2027: Raum und Form",
+    "autoren": "",
+    "verlag": "Landesinstitut für Schulqualität und Lehrerbildung Sachsen-Anhalt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bildung-lsa.de/files/74b52d018c4021321c03b3d0e1a7e49a/SPZ_DID_Raum_und_Form.pdf",
+    "apa": {
+      "org": "Landesinstitut für Schulqualität und Lehrerbildung Sachsen-Anhalt",
+      "url": "https://www.bildung-lsa.de/files/74b52d018c4021321c03b3d0e1a7e49a/SPZ_DID_Raum_und_Form.pdf"
+    },
+    "web": true
   }
 ]

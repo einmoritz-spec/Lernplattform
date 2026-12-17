@@ -21,6 +21,9 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 |---|---|---|---|---|---|
 | mathe | roemische-zahlen.md | 25 | 0 | 7 | 18 |
 | mathe | zeit-uhr.md | 19 | 0 | 4 | 15 |
+| mathe | programmieren.md | 19 | 1 | 4 | 14 |
+| mathe | muster-folgen.md | 19 | 0 | 5 | 14 |
+| mathe | umfang-flaeche.md | 18 | 0 | 7 | 11 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -32,10 +35,16 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | csubin | CS Unplugged (University of Canterbury): Binärzahlen, CC BY-SA 4.0 | roemische-zahlen |
 | ptbsi | PTB (2025): Das Internationale Einheitensystem (SI), Tabelle 8 | zeit-uhr |
 | ada1015 | Elspaß & Möller (2012): Atlas zur deutschen Alltagssprache, Uhrzeit 10.15 | zeit-uhr |
+| giprim | GI (2019): Kompetenzen für informatische Bildung im Primarbereich | programmieren |
+| flpmlsa | Fachlehrplan Mathematik Sachsen-Anhalt (2026) als Beleg im Text | programmieren |
+| brgg | Breidenstein, Fritzlar & Tyagunova (2025): Streichhölzer, Umfang und Inhalt von Flächen (peDOCS) | umfang-flaeche |
+| lisarf | LISA Sachsen-Anhalt (2026): Impulse für die Unterrichtsentwicklung – Raum und Form | umfang-flaeche |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
 - mathe/zeit-uhr.md: „viertel 4“/„dreiviertel 4“ „besonders in Sachsen und Thüringen“ – laut Atlas zur deutschen Alltagssprache in einem breiten Streifen quer durch Deutschland und im Osten Österreichs (rückläufig).
+- mathe/programmieren.md: Algorithmus als „Schritt-für-Schritt-Anleitung“ – nach GI: ausführbare Handlungsvorschrift, eindeutig, endlich.
+- mathe/muster-folgen.md: Typischer Fehler „Bei wachsenden Figuren wird immer die gleiche Anzahl dazugelegt, obwohl sie wächst“ unklar – fachlich: bei figurierten Zahlen sind die Zuwächse nicht konstant (Steinweg, gm-76).
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -86,3 +95,62 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - **Uhr-Memory:** Analoge und digitale Uhren, Zeitwort und Uhr.
 - **Zeigerstellen mit dem Körper:** Arme als Zeiger – „Zeige 6:15 Uhr“.
 - **Zeitspannen-Duell:** Karten mit Start- und Endzeit, wer die Dauer zuerst nennt, gewinnt.
+
+### mathe/programmieren.md
+
+- Sachinfo „Informatisches Denken“ (ersetzt): Ein **Algorithmus** ist eine eindeutige Schritt-für-Schritt-Anleitung, die zu einem Ziel führt – wie ein Rezept, eine Spielregel oder eine Wegbeschreibung. **Programmieren** heißt, Algorithmen so aufzuschreiben, dass eine Maschine sie ausführen kann. In der Grundschule geht es um **Denkweisen**: Probleme zerlegen, Muster erkennen, Schritte planen, Fehler suchen.
+- Sachinfo „Stufen“: 1. **Unplugged (analog):** ohne Computer – Kinder steuern sich gegenseitig mit Pfeilkarten durch ein Raster, Roboter-Spiele, Tanz-Algorithmen. 2. **Programmierbare (Boden-)Roboter:** Bee-Bot, Blue-Bot, Ozobot – Befehle eingeben und ausprobieren. 3. **Visuelle Programmierung:** Blöcke zusammensetzen, z. B. Scratch Jr, Scratch, Open Roberta, Calliope mini.
+- Sachinfo „Grundbegriffe“ (durch GI-Grundbausteine ersetzt; „Schleife“ steht schon unter „Begriffe des Programmierens“): - **Befehl:** einzelne Anweisung (vor, links drehen) - **Sequenz:** Reihenfolge der Befehle - **Schleife:** Wiederholung („4-mal: vor, rechts“) [[pkedform 5]] - **Bedingung:** wenn – dann - **Debuggen:** Fehler finden, Programm prüfen und verbessern
+- Links/rechts-Drehungen aus Sicht des Roboters werden verwechselt.
+- Drehen und Bewegen werden zu einem Befehl zusammengezogen.
+- Schleifen werden nicht genutzt, Programme werden sehr lang.
+- **Roboter-Spiel auf dem Schulhof:** Ein Kind ist Roboter, das andere programmiert.
+- **Tanz-Algorithmus:** Eine Choreografie als Befehlsfolge mit Schleifen.
+- **Pixelbilder:** Bilder als Zahlencodes – Grundidee digitaler Bilder.
+- **Scratch Jr:** Einfache Geschichten und Animationen programmieren.
+- **Roboter-Befehl:** Partnerspiel mit Pfeilkarten.
+- **Schleifen-Tanz:** Bewegungen wiederholen („3-mal klatschen, 2-mal stampfen“).
+- **Fehler-Fahndung:** Ein Programm hat einen Fehler, wer findet ihn zuerst?
+
+### mathe/muster-folgen.md
+
+- Sachinfo „Muster als Grundidee“ (ersetzt): Mathematik wird oft als **„Wissenschaft von den Mustern“** bezeichnet. Kinder sollen Regelmäßigkeiten **erkennen, beschreiben, fortsetzen, begründen** und **selbst erfinden**. Das schult genaues Hinsehen und Begründen. In der Grundschule sind das **Farb- und Formenfolgen**, **Zahlenfolgen** und **Muster in Rechnungen**. [[ohne Beleg]]
+- Sachinfo „Arten von Mustern“ (ersetzt): Wiederholungsmuster (ABAB, AABAAB), Zahlenfolgen (2, 4, 6, 8 …; 1, 2, 4, 8 …; 1, 4, 9, 16 … Quadratzahlen), wachsende Muster und Figurenfolgen (Plättchentreppen, Streichholzfiguren, Dreieckszahlen), Muster in Rechnungen (1 + 9, 2 + 8 …; 11 · 11, 111 · 111), Muster in der Hundertertafel sowie Bandornamente und Parkette. [[ohne Beleg]]
+- Sachinfo „Beschreiben und Begründen“ (ersetzt): Kinder lernen, Regeln in Worten auszudrücken („Es kommen immer 3 dazu“) und vorherzusagen („Das 10. Muster hat … Plättchen“). Gute Muster-Aufgaben fragen nicht nur nach dem nächsten Glied, sondern nach der **Regel** und nach der **Begründung** („Warum bleibt die Summe immer 10?“). Bei wachsenden Figuren hilft die Frage: **Was bleibt gleich, was kommt dazu?** So lernen Kinder, Vermutungen aufzustellen und zu prüfen. Sprache und Zeichnung unterstützen. [[ohne Beleg]]
+- Sachinfo „Muster fordern und fördern“ (ersetzt): Muster eignen sich für **natürliche Differenzierung**: Alle Kinder können ein Muster entdecken, verschiedene Tiefen erreichen und ihre Entdeckungen mitteilen. [[ohne Beleg]]
+- Typische Fehler (ersetzt): - Bei wachsenden Figuren wird immer die gleiche Anzahl dazugelegt, obwohl sie wächst. [[ohne Beleg]]
+- Nur das nächste Glied wird betrachtet, die Regel nicht verallgemeinert.
+- **Musterketten:** Aus Perlen, Plättchen oder Steckwürfeln Muster legen und fortsetzen.
+- **Mustertheater:** Kinder stellen sich als Muster auf (stehen – sitzen – hocken). Kinder stellen Muster mit Bewegungen dar (klatschen, stampfen, hüpfen).
+- **Hundertertafel-Muster:** Reihen färben, Muster beschreiben (Diagonalen, Zickzack).
+- **Streichholz-Muster:** Treppen und Zäune bauen, wie viele Hölzer für n Stufen?
+- **Muster in der Natur:** Schneckenhäuser, Blätter, Sonnenblumen; Fibonacci als Ausblick.
+- **Muster auf Stoffen:** Stoffmuster sammeln und beschreiben.
+- **Zahlenfolgen erfinden:** Eine Regel ausdenken, Partner findet sie.
+- **Rhythmus und Musik:** Rhythmusmuster klatschen und notieren.
+- **Muster raten:** Ein Kind legt den Anfang, die anderen setzen fort.
+- **Wer findet die Regel?** Zahlenfolge vorgeben, Regel erraten.
+- **Muster-Memory:** Musterkarten und passende Regel.
+- **Stempelmuster:** Mit Stempeln Muster legen.
+- **Muster klatschen:** Rhythmen im Kreis weitergeben.
+
+### mathe/umfang-flaeche.md
+
+- Der **Umfang** ist die Länge der Randlinie (Zaun um einen Garten), der **Flächeninhalt** die Größe der Fläche (Rasen im Garten). Beide Größen können unabhängig voneinander verändert werden: Zwei Rechtecke mit gleichem Umfang können verschiedenen Flächeninhalt haben und umgekehrt.
+- Flächen werden mit Einheitsquadraten ausgelegt (Kästchen, Fliesen, Plättchen) und gezählt; beim Rechteck geht das schnell mit **Reihen mal Spalten** – ein Bezug zum Einmaleins-Punktefeld. Danach kommen Einheiten: **1 cm²** ist die Fläche eines Quadrats mit 1 cm Seitenlänge. Rechteck: Fläche = Länge · Breite; Umfang = 2 · (Länge + Breite). Die Formeln entstehen aus dem Auslegen; zusammengesetzte Figuren werden zerlegt.
+- Ein Würfel mit 1 cm Kantenlänge hat den Rauminhalt 1 cm³; ein Quader mit 4 cm, 3 cm und 2 cm Kantenlänge hat 24 cm³. Liter und Milliliter hängen damit zusammen: 1 l = 1 dm³.
+- Flächeninhalt und Umfang werden verwechselt.
+- Es wird angenommen, größere Fläche bedeute immer größeren Umfang.
+- **Zaun bauen:** Mit 20 Streichhölzern oder einem Faden (fester Umfang) möglichst große Weideflächen umzäunen.
+- **Geobrett:** Figuren mit gleichem Umfang, aber verschiedenem Flächeninhalt spannen.
+- Beim Umfang auf Kästchenpapier werden die Kästchen am Rand gezählt statt der Randstrecken.
+- Einheiten werden verwechselt (cm statt cm²).
+- Unterrichtsideen „Quader aus 12 Würfeln“ (nur letzter Satz gestrichen): … Ohne Berücksichtigung der Lage gibt es vier Quader: 1 × 1 × 12, 1 × 2 × 6, 1 × 3 × 4, 2 × 2 × 3.
+- **Fliesenleger:** Den Tisch oder Klassenraum mit Quadraten (z. B. Zeitungsquadraten, 1 m²) auslegen.
+- **Pentominos:** Alle 12 Pentominos haben denselben Flächeninhalt (5 Quadrate) – aber auch denselben Umfang? (Nein: einer hat 10, die anderen 12 Kästchenseiten.)
+- **Verpackungen:** Rauminhalt von Schachteln mit Würfeln bestimmen.
+- **Wer hat die größte Fläche?** Mit einem Faden mit festem Umfang Formen legen.
+- **Quadrat-Zauber:** Mit 12 Plättchen alle Rechtecke legen.
+- **Schätzduell:** Fläche eines Kartons schätzen, dann auslegen.
+- **Hilfen:** Karopapier, Auslegematerial, Einheitswürfel.
+- **Fordern:** zusammengesetzte Figuren, Aufgaben mit fehlender Seite, Optimierungsfragen (Welches Rechteck hat bei gegebenem Umfang die größte Fläche?).

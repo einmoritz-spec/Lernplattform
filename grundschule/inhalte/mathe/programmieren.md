@@ -10,7 +10,7 @@ schlagworte: Algorithmus, programmieren, Befehle, Schleife, Bedingung, Bee-Bot, 
 ---
 ## Sachinfo
 ### Informatisches Denken
-Ein **Algorithmus** ist eine eindeutige Schritt-für-Schritt-Anleitung, die zu einem Ziel führt – wie ein Rezept, eine Spielregel oder eine Wegbeschreibung. **Programmieren** heißt, Algorithmen so aufzuschreiben, dass eine Maschine sie ausführen kann. In der Grundschule geht es um **Denkweisen**: Probleme zerlegen, Muster erkennen, Schritte planen, Fehler suchen. [[ohne Beleg]]
+Ein **Algorithmus** ist eine ausführbare Handlungsvorschrift zur Lösung eines Problems: Seine Schritte sind eindeutig, und er liefert nach endlicher Zeit ein Ergebnis. [[giprim 19]] Algorithmen begegnen Kindern im Alltag etwa als Spielregeln oder Bauanleitungen. [[giprim 9]]
 
 ### Informatische Bildung im Mathematikunterricht [[pkdinfsteck 1]]
 Die PIKAS-Fortbildung „Informatische Bildung“ zeigt Schnittmengen von Zielen und Inhalten des Mathematikunterrichts sowie informatischen Aspekten auf, in drei Bereichen: **Informationen und Daten**, **Algorithmen** sowie **Sprache und Automaten**. Kernbotschaften:
@@ -33,11 +33,6 @@ Ein Computerprogramm arbeitet alle Anweisungen und Blöcke der Reihe nach ab und
 
 Um ein Muster mittels Schleifen in einen Programmcode zu übertragen, braucht es im Wesentlichen zweierlei: Die Kinder müssen innerhalb eines Musters erkennen, welcher Teil sich wiederholt (die Sequenz erkennen), und diese Sequenz präzise als Block aus Anweisungen übertragen; zudem gilt es, die Kontrollstruktur „Schleife“ zu verstehen und einsetzen zu können. [[mat pkedformkv:1]]
 
-### Stufen
-1. **Unplugged (analog):** ohne Computer – Kinder steuern sich gegenseitig mit Pfeilkarten durch ein Raster, Roboter-Spiele, Tanz-Algorithmen. [[ohne Beleg]]
-2. **Programmierbare (Boden-)Roboter:** Bee-Bot, Blue-Bot, Ozobot – Befehle eingeben und ausprobieren. [[ohne Beleg]]
-3. **Visuelle Programmierung:** Blöcke zusammensetzen, z. B. Scratch Jr, Scratch, Open Roberta, Calliope mini. [[ohne Beleg]]
-
 ### Stationen aus der PIKAS-Fortbildung [[pkdinfstat 41–54]]
 - **Bee-Bot:** Einen Bee-Bot programmieren, dessen Weg ein Rechteck beschreibt; einen Programmiercode nachvollziehen (Wo befindet sich der Bee-Bot am Ende?) und einen Fehler im Code finden.
 - **Muster erkunden:** Mathematische Strukturen mithilfe von Programmieranweisungen aufdecken und beschreiben: ein Muster auf Karopapier zeichnen und in einen Programmcode übertragen – und umgekehrt; zu einem vorgegebenen Muster zwei verschiedene Programmcodes erstellen.
@@ -47,21 +42,14 @@ Um ein Muster mittels Schleifen in einen Programmcode zu übertragen, braucht es
 - **Online-Programmierumgebungen:** z. B. Lightbot, Tynker, Scratch Junior, Bee-Bot (App), Ronjas Roboter.
 
 ### Grundbegriffe
-- **Befehl:** einzelne Anweisung (vor, links drehen) [[ohne Beleg]]
-- **Sequenz:** Reihenfolge der Befehle [[ohne Beleg]]
-- **Schleife:** Wiederholung („4-mal: vor, rechts“) [[pkedform 5]]
-- **Bedingung:** wenn – dann [[ohne Beleg]]
-- **Debuggen:** Fehler finden, Programm prüfen und verbessern [[ohne Beleg]]
+Grundbausteine von Algorithmen sind **Anweisung**, **Sequenz**, **Wiederholung** und **Verzweigung**. Bis Ende Klasse 4 sollen Kinder damit Algorithmen entwerfen, umsetzen und testen – wichtig ist gewissenhaftes Testen, nicht einfaches Ausprobieren. [[giprim 13]]
 
 ### Lehrplan
-Der Fachlehrplan Mathematik Sachsen-Anhalt (Stand 01.08.2026) verlangt, „erste altersgerechte Formen des Programmierens erkundend nutzen (z. B. analoges Programmieren, visuelles Programmieren, programmierbare Roboter)“; grundlegender Wissensbestand ist der Begriff „Algorithmus“. [[ohne Beleg]]
+Der Fachlehrplan Mathematik Sachsen-Anhalt (Stand 01.08.2026) verlangt, „erste altersgerechte Formen des Programmierens erkundend nutzen (z. B. analoges Programmieren, visuelles Programmieren, programmierbare Roboter)“; grundlegender Wissensbestand ist der Begriff „Algorithmus“. [[flpmlsa 25]]
 
 > Ein Roboter macht genau, was im Programm steht – nicht, was man meint.
 
 ## Typische Fehler
-- Links/rechts-Drehungen aus Sicht des Roboters werden verwechselt. [[ohne Beleg]]
-- Drehen und Bewegen werden zu einem Befehl zusammengezogen. [[ohne Beleg]]
-- Schleifen werden nicht genutzt, Programme werden sehr lang. [[ohne Beleg]]
 - Das Programmieren von Mustern mit Blöcken setzt voraus, dass verstanden wurde, dass ein mathematisches Muster aus einer immer wiederkehrenden Sequenz besteht; die häufigen Darstellungswechsel (ikonisch – symbolisch – sprachlich) sind vor allem zu Beginn eine nicht zu vernachlässigende Herausforderung. [[pkedform 8]]
 
 ## Bilder
@@ -91,17 +79,6 @@ Der Fachlehrplan Mathematik Sachsen-Anhalt (Stand 01.08.2026) verlangt, „erste
 ### Aus dem Fördermagazin
 - **Ozobots in der Grundschule** (Kl. 3): Wie kommt der Roboter sicher zur Schule? Programmieren in der Grundschule lässt sich praxisnah und motivierend mit der Verkehrserziehung verknüpfen. [[fm-2023-3 12–18]]
 - **Digitale Problemlösekompetenzen fördern** (Kl. 3–4): Lesen Sie in diesem Beitrag, wie Schüler:innen einen digitalen Würfel programmieren, algorithmisches Denken entwickeln und interaktiv Wahrscheinlichkeiten erforschen – ein fächerverbindender Zugang zu MINT, Coding und Teamarbeit. [[fm-2025-4 22–27]]
-
-### Weitere Ideen
-- **Roboter-Spiel auf dem Schulhof:** Ein Kind ist Roboter, das andere programmiert. [[ohne Beleg]]
-- **Tanz-Algorithmus:** Eine Choreografie als Befehlsfolge mit Schleifen. [[ohne Beleg]]
-- **Pixelbilder:** Bilder als Zahlencodes – Grundidee digitaler Bilder. [[ohne Beleg]]
-- **Scratch Jr:** Einfache Geschichten und Animationen programmieren. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Roboter-Befehl:** Partnerspiel mit Pfeilkarten. [[ohne Beleg]]
-- **Schleifen-Tanz:** Bewegungen wiederholen („3-mal klatschen, 2-mal stampfen“). [[ohne Beleg]]
-- **Fehler-Fahndung:** Ein Programm hat einen Fehler, wer findet ihn zuerst? [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Karten mit Pfeilen, größere Raster, Befehle in Bildern, Wortspeicher.
