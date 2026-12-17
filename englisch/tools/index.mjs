@@ -28,7 +28,11 @@ manifest.tabs.forEach(tab => tab.areas.forEach(area => area.entries.forEach(e =>
   }
   else if(e.type === 'exercise') e.n = e.format === 'speed' ? 1 : d.sets.length;
   else if(e.type === 'vocab') e.n = d.words.some(w => w.example) ? 2 : 1;
-  else if(e.type === 'text') e.n = 1 + (d.trueFalse ? 1 : 0) + 1 + 1; // Fragen, Richtig/falsch, (Hör-)Lückentext, Reihenfolge
+  else if(e.type === 'text'){
+    // Fragen, Richtig/falsch, Lückentext (Lesetexte) bzw. Mithören-Lückentext nur bei etwa jedem dritten Hörtext (wie pages.js)
+    let h = 0; for(const c of e.id) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+    e.n = 1 + (d.trueFalse ? 1 : 0) + (d.listening ? (h % 3 === 0 ? 1 : 0) : 1);
+  }
   else if(e.type === 'open') e.n = 1;
   else if(e.type === 'writing') e.n = d.kind === 'steps' || d.daily ? 1 : d.items.length;
   const texts = [];

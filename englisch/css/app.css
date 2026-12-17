@@ -1939,3 +1939,46 @@ html:has(.overlay:not([hidden])){overflow:hidden}
   .sub.active{flex:none}
   .sub-pick{display:none}
 }
+/* =========================================================================
+   Texte & Hörtexte: Aufgaben-Reiter immer alle sichtbar (kein Ausklappmenü),
+   im Hochformat Fragen direkt unter dem Text, Player kompakt
+   ========================================================================= */
+.rt-all .rt-tabs .fold-btn{display:none}
+.rt-all .rt-tabs{gap:0 4px;flex-wrap:wrap}
+.rt-all .rt{display:flex;flex:0 0 auto;padding:13px 10px 12px;color:var(--muted);overflow:visible}
+.rt-all .rt.on{color:var(--ink)}
+.rt-all .rt.on::after{display:block;content:"";position:absolute;left:8px;right:8px;bottom:-1px;height:3px;border-radius:3px 3px 0 0;background:var(--red)}
+.rt-all .rt:not(.on):hover{color:var(--ink)}
+.rt-all .rt-bar{align-items:flex-end}
+.rt-all .rt-side{align-self:center}
+@media (max-width:900px){
+  .text-wrap{display:flex;flex-direction:column;gap:18px}
+  .text-main,.text-side{display:contents}
+  .text-wrap > * > .card{margin:0}
+  .text-wrap #vertiefung,.text-wrap #schluesselwoerter{order:2}
+  .player{gap:10px;padding:12px 14px}
+  .player input[type=range]{width:84px}
+  .player [data-show]{padding-left:10px;padding-right:12px}
+}
+@media (max-width:700px){
+  .rt-all .rt-bar{padding:0 8px}
+  .rt-all .rt{padding:13px 9px 12px;font-size:15px}
+}
+
+/* Unterbereiche auf Handy/kleinem Tablet: passen sie in höchstens zwei Zeilen,
+   stehen alle sichtbar nebeneinander (umbrechend) statt hinter dem Pfeil */
+@media (max-width:700px){
+  .subbar.all{flex-wrap:wrap;padding:2px 8px 4px}
+  .subbar.all .sub,.subbar.all .sub:not(.active){display:flex;flex:0 0 auto;align-items:center;min-height:42px;padding:0 10px;margin:0;border-radius:0;background:none;animation:none;color:rgba(255,255,255,.72);font-size:15px}
+  .subbar.all .sub::before{display:none}
+  .subbar.all .sub.active{flex:0 0 auto;cursor:default;color:var(--accent)}
+  .subbar.all .sub.active::after{display:block;left:10px;right:10px;width:auto}
+  .subbar.all .sub-pick{display:none}
+}
+/* Hörtext: „Text zeigen“ mittig über dem verschwommenen Text, im Player nur das Auge */
+.reading-wrap{position:relative}
+.show-text{position:absolute;top:min(90px,40%);left:50%;transform:translateX(-50%);z-index:2;background:#fff;color:var(--ink);border-color:var(--line-strong);box-shadow:0 6px 20px rgba(15,23,42,.12)}
+.show-text[hidden]{display:none}
+.player [data-show].on{background:rgba(255,255,255,.16)}
+@media (max-width:1180px){.player input[type=range]{width:86px}.player{gap:10px}}
+.player .play-btn{min-width:132px;justify-content:center}

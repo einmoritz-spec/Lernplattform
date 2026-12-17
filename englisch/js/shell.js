@@ -28,10 +28,21 @@ export function renderSubbar(tab, activeArea){
   if(pick) pick.addEventListener('click', umschalten);
   // Handy: Klick auf die ganze aktive Zeile klappt die Auswahl auf/zu (statt nur auf den Pfeil)
   const aktiv = sb.querySelector('.sub.active');
-  if(aktiv && pick) aktiv.addEventListener('click', e => { if(mobil()){ e.preventDefault(); umschalten(); } });
+  if(aktiv && pick) aktiv.addEventListener('click', e => { if(mobil() && !sb.classList.contains('all')){ e.preventDefault(); umschalten(); } });
+  fitSubbar();
   // Auswahl eines anderen Bereichs schließt die Liste
   sb.querySelectorAll('.sub:not(.active)').forEach(a => a.addEventListener('click', () => sb.classList.remove('open')));
 }
+// Handy/kleines Tablet: alle Unterbereiche sichtbar, wenn sie in höchstens zwei Zeilen passen – sonst Pfeil-Auswahl
+function fitSubbar(){
+  const sb = $('#subbar');
+  sb.classList.remove('all');
+  if(!window.matchMedia('(max-width:700px)').matches || sb.querySelectorAll('.sub').length < 2) return;
+  sb.classList.add('all');
+  if(sb.offsetHeight > 96) sb.classList.remove('all');
+}
+let fitT = 0;
+window.addEventListener('resize', () => { clearTimeout(fitT); fitT = setTimeout(fitSubbar, 120); });
 // Unterleiste kann auf schmalen Bildschirmen umbrechen: echte Höhe als --sub übernehmen
 let subObs = null;
 function watchSubbar(){
