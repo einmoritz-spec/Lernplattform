@@ -20,7 +20,7 @@ geteilt von Emily. Moritz beginnt den Vorbereitungsdienst erst im Winter 2027 �
 
 ## Erkenntnisse für die Planung (Studienseminar Erfurt)
 - Entwurf (ref-entwurf-anforderungen): Deckblatt, Gliederung, Analyse relevanter Lernvoraussetzungen, Sachanalyse,
-  Didaktische Reduktion, Methodische Entscheidung, Zielformulierung, Unterrichtsverlauf, Literatur (DIN 1505),
+  Didaktische Reduktion, Methodische Entscheidung, Zielformulierung, Unterrichtsverlauf, Literatur (DIN 1505 – umgesetzt in js/din.js, im Export-Fenster wählbar, Standard bei „Studienseminar“),
   Eigenständigkeitserklärung (Wortlaut S. 4), Anlagen. Arial 12 pt, Blocksatz, 1,5-zeilig, 8–12 Seiten ohne Anlagen.
 - Lernvoraussetzungen: Situation der Klasse; fachliche und methodische Voraussetzungen je Sach-, Methoden-, Selbst- und
   Sozialkompetenz als „Anforderungen, die die Stunde stellt“ ↔ „Entwicklungsstand der Mehrheit“; Abweichungen nach oben und
