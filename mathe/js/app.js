@@ -730,6 +730,10 @@ function leseRoute() {
 const arbeitKtx = { speicher, sichern, inVerlauf, neueEid, alleThemen, BEREICHE, flash: (t) => flash(t), themaTitel: (id) => thema(id)?.titel || id, modulTitel: (id) => modulInfo(id)?.titel || id };
 let letzteSeite = null;
 async function zeige() {
+  window.Laden?.an();
+  try { await zeigeSeite(); } finally { window.Laden?.aus(); }
+}
+async function zeigeSeite() {
   aufraeumen?.(); aufraeumen = null;
   werkzeugMerken(letzteSeite);
   const r = leseRoute();
@@ -918,6 +922,6 @@ async function init() {
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('../sw.js', { scope: '../' }).catch(() => {});
 }
 
-init();
+init().finally(() => window.Laden?.aus());   // Ladebildschirm vom Start (gemeinsam/laden.js)
 
 export { tex, mitFormeln };
