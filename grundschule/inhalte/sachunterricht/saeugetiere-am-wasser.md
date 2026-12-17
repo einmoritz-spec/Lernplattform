@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Biber als Baumeister, Fischotter, Bisam und Nutria im Vergleich, Wasserspitzmaus, Wasserfledermaus, Robben und Schweinswal.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/saeugetiere/biber-b.webp
-buch: tpw 56–63 | gwf 60–61
+buch: tpw 56–63 | gwf 60–61 | rpbwbib 1 | shseeh 1
 schlagworte: Biber, Biberburg, Damm, Kelle, Fischotter, Bisam, Bisamratte, Nutria, Sumpfbiber, Wasserspitzmaus, Wasserfledermaus, Schermaus, Wanderratte, Iltis, Seehund, Kegelrobbe, Schweinswal, Nagetier, eingeschleppte Art, Fell
 feld: wasser
 ---
@@ -29,8 +29,6 @@ Der Biber und der Fischotter stehen oft für „Tiere am Wasser“. Die Nagetier
 - **Bäume fällen:** Im Herbst fällen sie mit ihren scharfen Nagezähnen Bäume, um Wintervorräte anzulegen.
 - **Baumeister:** Biber gestalten die Landschaft nach ihren Bedürfnissen um. Mit **Dämmen** regulieren sie den Wasserstand so, dass sie ihre Futterplätze schwimmend erreichen. Außerdem fällt der unter Wasser liegende Eingang ihrer **Burg** („Biberburg“) nie trocken. [[tpw 56–57]]
 
-Der Biber ist ein „Gestalter“, weil er Wasserstände verändert; was daraus für andere Tiere oder Menschen folgt, sagt das Buch nicht. [[ohne Beleg]]
-
 ### Biber, Bisam und Nutria im Vergleich
 Alle drei sind Nagetiere (der Bisam ist eine Wühlmaus), haben Schwimmhäute an den Hinterfüßen und leben an Gewässern. Unterschiede:
 
@@ -38,7 +36,7 @@ Alle drei sind Nagetiere (der Bisam ist eine Wühlmaus), haben Schwimmhäute an 
 |---|---|---|---|
 | Größe | 80–100 cm lang | 30–40 cm lang, dazu der Schwanz | 45–65 cm lang, dazu der Schwanz |
 | Schwanz | breit und flach („Kelle“) | 20–28 cm, seitlich zusammengedrückt | 30–45 cm, drehrund |
-| Herkunft | im Buch keine Angabe (heimische Art: [[ohne Beleg]]) | Nordamerika; 1905 erstmals bei Prag ausgesetzt, heute in ganz Mitteleuropa | Südamerika, bei uns eingebürgert |
+| Herkunft | im Buch keine Angabe; heimisch, im 19. Jh. fast ausgerottet, seit Ende der 1980er-Jahre z. B. in Baden-Württemberg zurückgekehrt [[rpbwbib 1]] | Nordamerika; 1905 erstmals bei Prag ausgesetzt, heute in ganz Mitteleuropa | Südamerika, bei uns eingebürgert |
 | Beim Schwimmen sichtbar | nur der Kopf | der ganze Rücken | Kopf, Rücken und Schwanz |
 | Aktiv | Dämmerung und Nacht | vorwiegend Dämmerung und Nacht | am Tag |
 | Wohnung | Burg und Bau, Eingang unter Wasser | Röhren in Steilufern mit Wohnkessel, an Flachufern kuppelförmige Wohnburgen; Eingänge unter Wasser | Uferhöhlen mit Wohnkessel oder Schilfnester im Flachwasser; Eingänge immer über der Wasserlinie |
@@ -82,10 +80,10 @@ Mehr zu Meer, Watt und Küste im Thema [Meer und Küste](#/thema/sachunterricht/
 - **Kegelrobbe:** 170–260 cm, bis zu 300 kg, kegelförmiger Kopf, Nasenlöcher **parallel**; das **größte Raubtier Deutschlands**. Junge mit langem, weißem Fell kommen im Winter zur Welt. Gute Beobachtung auf Helgoland. Taucht bis 300 m tief.
 - **Schweinswal:** 130–190 cm, der **kleinste heimische Wal**; braungrau, unten weiß, dreieckige Rückenflosse. Er muss regelmäßig zum Atmen an die Oberfläche (Blasloch), taucht bis 200 m tief und bis zu 8 Minuten. Junge sind bei der Geburt 70–90 cm lang und etwa 5 kg schwer. [[tpw 62–63]]
 
-Ein verlassen wirkendes Robbenjunges nicht anfassen und nicht anlocken; Erwachsene informieren. [[ohne Beleg]]
+Beim Fund eines jungen Seehundes am Strand: unbedingt großen Abstand halten, das Tier auf keinen Fall anfassen, Hunde fernhalten und Seehundjäger, Seehundstation oder Polizei benachrichtigen. [[shseeh 1]]
 
 ### Anpassungen ans Wasser
-Das Buch nennt bei den Tieren: Schwimmhäute an den Hinterfüßen (Biber, Bisam, Nutria), Schwimmhäute zwischen den Zehen (Fischotter), Schwimmborsten (Wasserspitzmaus), zu Flossen umgeformte Gliedmaßen (Seehund), stromlinienförmiger Körper (Schweinswal), Schwanz als Kelle (Biber). Eine zusammenfassende Erklärung („Anpassung“) gibt das Buch nicht. [[tpw 56–63]] [[ohne Beleg]]
+Das Buch nennt bei den Tieren: Schwimmhäute an den Hinterfüßen (Biber, Bisam, Nutria), Schwimmhäute zwischen den Zehen (Fischotter), Schwimmborsten (Wasserspitzmaus), zu Flossen umgeformte Gliedmaßen (Seehund), stromlinienförmiger Körper (Schweinswal), Schwanz als Kelle (Biber). [[tpw 56–63]]
 
 ### Hinweis: Widersprüche und Druckfehler
 - **Fischotter:** tpw nennt „vom Aussterben bedroht“, die Gewässerfibel „stark gefährdet“. Im Unterricht „sehr selten und gefährdet“ sagen. [[tpw 60–61]] [[gwf 60–61]]
@@ -120,9 +118,6 @@ Das Buch nennt bei den Tieren: Schwimmhäute an den Hinterfüßen (Biber, Bisam,
 ### Tiere an der Wasseroberfläche erkennen
 Mit Kärtchen (Kopf nur, Kopf mit Rücken, ganzer Rücken, Kopf mit Rücken und Schwanz) Tiere zuordnen. [[tpw 56–57]]
 
-### Biberzahn-Modell
-Ein Holzstück mit meißelförmigem Werkzeug (z. B. Schnitzeisen) bearbeiten und mit dem Nagen vergleichen; Nagespuren an gefällten Ästen ansehen (am Ufer oder Bild). [[ohne Beleg]]
-
 ### Spuren am Ufer suchen
 Am Gewässer nach angefressenen Schneckenschalen, Fischgräten (Wasserspitzmaus), Nagespuren und gefällten Bäumen (Biber) suchen; nur ansehen, nichts anfassen. [[tpw 56–59]]
 
@@ -130,15 +125,11 @@ Am Gewässer nach angefressenen Schneckenschalen, Fischgräten (Wasserspitzmaus)
 - **Biber-Baumeister:** Modell einer Burg mit Unterwasser-Eingang (Ästen, Lehm) und eines Damms in der Wanne. [[tpw 56–57]]
 - **Steckbriefvergleich:** Biber, Bisam, Nutria nebeneinander legen und Merkmalstabelle selbst ausfüllen. [[tpw 56–57]]
 - **Spurensuche am Bach** mit Fotos von Nagespuren und Fraßresten. [[tpw 56–59]]
-- **Fledermausabend** (mit Naturschutzverband): Ultraschall hörbar machen (Detektor). [[ohne Beleg]]
 - **Küstenfahrt/Zoo:** Robben beobachten (Nasenlöcher, Flossen). [[tpw 62–63]]
 - **Wer frisst wen?** Fischotter, Wasserspitzmaus, Wasserfledermaus in eine Nahrungskette einordnen (Verweis [Nahrungskette](#/thema/sachunterricht/nahrungskette)). [[tpw 58–61]]
 
 ## Spiele und Methoden
-- **Wer bin ich?** Tier beschreiben (Schwanz, Größe, Ort), die anderen raten. [[ohne Beleg]]
 - **Silhouetten-Raten:** Schwimmbilder (Kopf, Rücken, Schwanz) den drei Nagern zuordnen. [[tpw 56–57]]
-- **Ja-Nein-Quiz:** „Frisst es Fische?“ „Ist es ein Nagetier?“ [[ohne Beleg]]
-- **Memory:** Tier und Spur/Wohnung. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten mit Wortkarten; Vergleichstabelle mit Zeichnungen vorbereitet.

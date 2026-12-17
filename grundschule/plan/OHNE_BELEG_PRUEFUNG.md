@@ -180,6 +180,30 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | werken | weben.md | 13 | 1 | 1 | 11 |
 | werken | naehen-sticken.md | 17 | 0 | 2 | 15 |
 | werken | knoten-flechten.md | 12 | 0 | 4 | 8 |
+| sachunterricht | fruehblueher.md (Sachinfo) | 3 | 0 | 2 | 1 |
+| sachunterricht | fruehblueher.md | 10 | 0 | 0 | 10 |
+| sachunterricht | voegel.md (Steckbrief Amsel) | 1 | 0 | 1 | 0 |
+| sachunterricht | voegel.md | 11 | 0 | 0 | 11 |
+| sachunterricht | amphibien.md (Sachinfo, Idee Krötenzaun) | 2 | 0 | 1 | 1 |
+| sachunterricht | amphibien.md | 8 | 0 | 0 | 8 |
+| sachunterricht | gewaesser-erkunden.md (Satzteile) | 3 | 0 | 0 | 3 |
+| sachunterricht | gewaesser-erkunden.md | 7 | 0 | 0 | 7 |
+| sachunterricht | saeugetiere-am-wasser.md (Sachinfo) | 4 | 0 | 2 | 2 |
+| sachunterricht | saeugetiere-am-wasser.md | 5 | 0 | 0 | 5 |
+| sachunterricht | bach-fluss.md (Satzteile) | 1 | 0 | 0 | 1 |
+| sachunterricht | gewaesser.md (Satzteile) | 1 | 0 | 0 | 1 |
+| sachunterricht | teich-see.md (Satzteile) | 2 | 0 | 0 | 2 |
+| sachunterricht | wasserpflanzen.md (Satzteile) | 1 | 0 | 0 | 1 |
+| sachunterricht | bach-fluss.md | 4 | 0 | 0 | 4 |
+| sachunterricht | gewaesser.md | 4 | 0 | 0 | 4 |
+| sachunterricht | teich-see.md | 2 | 0 | 0 | 2 |
+| sachunterricht | wasserpflanzen.md | 3 | 0 | 0 | 3 |
+| sachunterricht | meer-kueste.md (Ebbe und Flut) | 2 | 1 | 1 | 0 |
+| sachunterricht | meer-kueste.md | 2 | 0 | 0 | 2 |
+| sachunterricht | wasservoegel.md / fische.md / kleintiere-im-wasser.md (Sachinfo) | 3 | 0 | 2 | 1 |
+| sachunterricht | wasservoegel.md | 4 | 0 | 0 | 4 |
+| sachunterricht | fische.md | 2 | 0 | 0 | 2 |
+| sachunterricht | kleintiere-im-wasser.md | 3 | 0 | 0 | 3 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -257,6 +281,15 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | pwwolle | Planet Wissen (WDR/SWR): Die Geschichte der Wolle | fasern-faeden, filzen |
 | wdweb | wissen.de-Lexikon: Weberei | fasern-faeden, weben |
 | isbfilz | ISB Bayern (2022): Lernaufgabe „Unterwasserwelt gefilzt“ | filzen |
+| nabuam | NABU: Vogelporträt Amsel | voegel |
+| nabukw | NABU: Aktion Krötenwanderung | amphibien |
+| nabuas | NABU: Amphibien schützen | amphibien |
+| rpbwbib | Regierungspräsidien Baden-Württemberg: Bibermanagement | saeugetiere-am-wasser |
+| shseeh | Land Schleswig-Holstein: Seehundmanagement (Fund eines Heulers) | saeugetiere-am-wasser |
+| nlpgez | Nationalparkverwaltung Niedersächsisches Wattenmeer: Faltblatt Gezeiten | meer-kueste |
+| dsagez | Sager & Hagen (2017), Deutsches Schiffahrtsarchiv 40: Gezeiten | meer-kueste |
+| berwvf | Bezirksamt Treptow-Köpenick (Berlin): Wasservögel nicht füttern | wasservoegel |
+| spfried | Lexikon der Biologie (Spektrum): Friedfische | fische |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -293,6 +326,12 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - sachunterricht/nahrungskette.md (Sachinfo): „Eine Nahrungskette beginnt immer mit einer Pflanze“ – Destruenten-Nahrungsketten beginnen beim abgestorbenen Bestandsabfall (Kompaktlexikon der Biologie); grüne Pflanzen sind die typischen Produzenten.
 - werken/stromkreis-modell.md: „In der Schule wird nur mit Batterien gearbeitet“ – die Handreichung erlaubt die Schülerstromversorgung (Flachbatterie oder zentrale Stromversorgung bis 24 Volt).
 - werken/fasern-faeden.md: „Das Schaf wird im Frühjahr geschoren“ – in Deutschland meist einmal im Jahr zwischen April und Mitte Juni (Planet Wissen).
+- sachunterricht/fruehblueher.md (Sachinfo): Schutz: „Viele sind giftig (… Winterling, Buschwindröschen)“ und Schneeglöckchen als Beispiel ohne Beleg – jetzt nur die nach BArtSchV besonders geschützten Märzenbecher und Leberblümchen (nur wild lebende Vorkommen).
+- sachunterricht/voegel.md (Steckbrief Amsel): Amsel „24 bis 29 cm“ → nach NABU 23–29 cm.
+- sachunterricht/voegel.md (Steckbrief Amsel): Weitere Idee „Federsammlung: Federn sammeln“ – Federn heimischer Wildvögel darf man nach dem BNatSchG nicht in Besitz nehmen; gestrichen.
+- sachunterricht/wasservoegel.md / fische.md / kleintiere-im-wasser.md (Sachinfo): fische.md: „Ein Friedfisch ist deshalb kein Pflanzenfresser“ – nach Lexikon der Biologie sind Friedfische pflanzen- und kleintierfressende Fische.
+- sachunterricht/wasservoegel.md / fische.md / kleintiere-im-wasser.md (Sachinfo): fische.md, Versuch „Warmes Wasser enthält weniger Gas“: Schlusssatz „dass sich Gas im Wasser bei Wärme löst“ war verkehrt (bei Wärme löst sich weniger Gas); Versuch ohne Beleg gestrichen.
+- sachunterricht/wasservoegel.md / fische.md / kleintiere-im-wasser.md (Sachinfo): wasservoegel.md: „oder nur mit geeignetem Futter“ füttern – Behörden raten, Wasservögel gar nicht zu füttern.
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -1798,3 +1837,157 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Kordel als Aufhänger** für Fensterschmuck oder Anhänger.
 - Unterrichtsideen / Weitere Ideen: - **Freundschaftsbänder** flechten und verschenken.
 - Unterrichtsideen / Weitere Ideen: - **Fadenbild** als Gemeinschaftswerk (Jahreszeitenbild).
+### sachunterricht/fruehblueher.md (Sachinfo)
+
+- Sachinfo „Zwiebel, Knolle, Erdspross“ (Satz): Die Blätter dürfen deshalb nicht zu früh abgeschnitten werden (z. B. im Garten oder Rasen).
+- Sachinfo „Erkennungsmerkmale einiger Frühblüher“ (ganzer Abschnitt): **Schneeglöckchen:** weiß, hängende Blüten, oft Februar. / **Märzenbecher:** ähnelt dem Schneeglöckchen, mit gleich langen Blütenblättern; **giftig**. / **Winterling:** gelb, oft im Februar. / **Buschwindröschen:** weißer Teppich im Wald; Blüten schließen sich bei Regen. / Diese Merkmale sind eigene Ergänzung.
+- Sachinfo „Schutz und Giftigkeit“ (ersetzt): Viele Frühblüher in der freien Natur stehen unter **Naturschutz** (z. B. Märzenbecher, Leberblümchen, Schneeglöckchen) und dürfen nicht gepflückt oder ausgegraben werden. Viele sind außerdem **giftig** (Schneeglöckchen, Märzenbecher, Winterling, Buschwindröschen). Kinder lernen: **Nicht pflücken, nicht essen, Hände waschen.** Auch Bienen und Hummeln brauchen Frühblüher als erste Nahrung.
+
+### sachunterricht/fruehblueher.md
+
+- Typische Fehler: - Zwiebel und Knolle werden gleichgesetzt.
+- Typische Fehler: - Frühblüher werden für „unbeständig“ gehalten, weil sie im Sommer verschwinden.
+- Unterrichtsideen / Weitere Ideen: - **Frühblüher-Spaziergang mit Bestimmungskarten:** Gruppen suchen und fotografieren, nicht pflücken.
+- Unterrichtsideen / Weitere Ideen: - **Zwiebeln pflanzen im Herbst im Schulgarten:** Krokus, Narzissen, Tulpen; im Frühling beobachten.
+- Unterrichtsideen / Weitere Ideen: - **Frühblüher-Kalender:** Wann blüht was? Beobachtungen eintragen.
+- Unterrichtsideen / Weitere Ideen: - **Frühblüher-Plakat:** Zeichnungen und Steckbriefe.
+- Unterrichtsideen / Weitere Ideen: - **Zwiebeln und Knollen sammeln:** Vergleichen (Zwiebel, Knolle, Rhizom).
+- Unterrichtsideen / Weitere Ideen: - **Insekten im Frühling beobachten:** Welche Tiere besuchen die ersten Blüten?
+- Unterrichtsideen / Weitere Ideen: - **Schneeglöckchenfest:** Kleine Gedichte, Bilder, Lieder.
+- Unterrichtsideen / Weitere Ideen: - **Naturtagebuch:** Wöchentliche Beobachtung an einem Ort.
+
+### sachunterricht/voegel.md (Steckbrief Amsel)
+
+- Steckbrief Amsel: Größe: 24 bis 29 cm
+
+### sachunterricht/voegel.md
+
+- Sachinfo / Weitere Schnabelformen: - **Kegelförmig, kurz und kräftig:** Körnerfresser (Spatz, Fink)
+- Sachinfo / Weitere Schnabelformen: - **Haken:** Greifvögel (Mäusebussard, Turmfalke)
+- Sachinfo / Weitere Schnabelformen: - **Seihschnabel:** Ente
+- Unterrichtsideen / Weitere Ideen: - **Nistkasten bauen mit Eltern oder Hausmeister:** Lochgröße je nach Vogelart.
+- Unterrichtsideen / Weitere Ideen: - **Stunde der Wintervögel (NABU) mitmachen:** Zählen, melden, auswerten.
+- Unterrichtsideen / Weitere Ideen: - **Vogelstimmen mit App erkennen:** Zum Beispiel mit Bestimmungs-Apps.
+- Unterrichtsideen / Weitere Ideen: - **Vogelbeobachtung mit Fernglas:** Spaziergang mit Beobachtungsbogen.
+- Unterrichtsideen / Weitere Ideen: - **Vogelfutter selber herstellen:** Fettfutter in Töpfen, Futtersäulen.
+- Unterrichtsideen / Weitere Ideen: - **Vogel-Steckbriefe:** Merkmale, Nahrung, Nest.
+- Unterrichtsideen / Weitere Ideen: - **Zugvogelweg:** Strecke auf der Karte nachzeichnen, Kilometer berechnen.
+- Unterrichtsideen / Weitere Ideen: - **Federsammlung:** Federn sammeln (nur Funde, keine Wildvögel stören).
+
+### sachunterricht/amphibien.md (Sachinfo, Idee Krötenzaun)
+
+- Sachinfo „Krötenwanderung“ (ersetzt): Dass Kröten im Frühjahr bei Dunkelheit und feuchtem Wetter wandern und beim Retten mit nassen Händen getragen werden sollten, nennt das Buch nicht.
+- Unterrichtsideen: **Amphibienschutz:** Besuch eines Krötenzauns mit Betreuern (nur mit Erwachsenen); Frage: Warum an der Straße? [[gwf 61]]
+
+### sachunterricht/amphibien.md
+
+- Sachinfo / Frosch, Kröte, Unke, Molch, Salamander unterscheiden: Ob Frosch und Kröte „glatte oder warzige Haut“ genau trennt, erklärt das Buch nicht; für Kinder gilt als Faustregel nur, was beim Tier steht.
+- Sachinfo / Laichschnüre und Laichballen: Für die ungefähre Regel „Kröten: Schnüre, Frösche: Ballen“ gibt das Buch bei Wechsel- und Erdkröte Beispiele, aber keine allgemeine Aussage.
+- Sachinfo / Hautgifte, Warntracht und Abwehr: Handlungsregel: Amphibien nicht anfassen. Hautsekrete reizen Schleimhäute; nach Kontakt Hände waschen.
+- Sachinfo / Ringelnatter und Sumpfschildkröte: Reptilien am Wasser: Das Buch stellt sie im Kapitel „Reptilien und Amphibien“ vor. Es sind **Reptilien**, keine Amphibien.
+- Unterrichtsideen: - **Froschentwicklung** mit Fotoreihe oder Film; kein Laich aus der Natur.
+- Spiele und Methoden: - **Rufe-Memory:** Tiere und Rufe zuordnen.
+- Spiele und Methoden: - **Wer bin ich?** Merkmale raten (gelber Bauch, Haftscheiben, Hochzeitskleid).
+- Spiele und Methoden: - **Weg der Kröte:** Spielfeld mit Straße, Zaun, Tunnel; Kinder als Kröten.
+
+### sachunterricht/gewaesser-erkunden.md (Satzteile)
+
+- Sachinfo „Verhaltensregeln am Wasser“ (Satzteil): Was das Buch nicht sagt und hier ergänzt wird: Vorher Erlaubnis und Regeln des Gewässers klären (Eigentümer, Schutzgebiet); genug Erwachsene für die Gruppengröße; Hände nach dem Wasserkontakt waschen, bevor gegessen wird; Wunden abdecken; Gewässer mit sichtbarem Müll oder Algenteppichen meiden; Rettungsregeln vorher besprechen.
+- Sachinfo „Wo und wie beobachtet man was?“ (Satzteil): Steine danach wieder zurücklegen.
+- Unterrichtsideen Müllsammelaktion (Satzteil): Handschuhe und Aufsicht ergänzen.
+
+### sachunterricht/gewaesser-erkunden.md
+
+- Sachinfo / Tiere schonend beobachten und zurücksetzen: Was das Buch nicht sagt: Laich von Fröschen und Kröten nicht anfassen oder mitnehmen; Amphibien nicht mit trockenen oder eincremten Händen anfassen, sondern gar nicht fangen; Kescher und Gefäße zwischen verschiedenen Gewässern abspülen.
+- Sachinfo / Tümpeln: Kleintiere im Bach, Tümpel, Teich und Weiher: Ablauf: Kescher oder Sieb durch Pflanzen und über den Grund führen, Fang vorsichtig in die weiße Schale kippen, mit Becherlupe betrachten, nach Bestimmungskarte oder Buch einordnen, danach zurücksetzen (siehe oben). Hinweis: Die Verwendung der Kleintiere als Anzeiger für Wassergüte gehört nicht zu den Aussagen dieses Buchabschnitts.
+- Sachinfo / Notizbuch, Zeichnen und Handy: Eine Beobachtungsseite könnte enthalten: Datum, Ort, Wetter, Skizze, Name (Bestimmungsbuch oder Steckbriefe), Besonderheiten.
+- Sachinfo / Spurensuche am Strand: Angespültes nicht anfassen, wenn man es nicht kennt; Funde nur in Maßen mitnehmen.
+- Spiele und Methoden: - **Packliste-Kim-Spiel:** Gegenstände ansehen, abdecken, aufschreiben, was fehlt.
+- Spiele und Methoden: - **Blinde Beschreibung:** Ein Kind beschreibt ein Tier aus der Schale, die anderen raten.
+- Spiele und Methoden: - **Regel-Ampel:** Verhaltensregeln als Richtig/Falsch-Karten.
+
+### sachunterricht/saeugetiere-am-wasser.md (Sachinfo)
+
+- Sachinfo „Der Biber“: Der Biber ist ein „Gestalter“, weil er Wasserstände verändert; was daraus für andere Tiere oder Menschen folgt, sagt das Buch nicht.
+- Tabelle Biber/Bisam/Nutria (ersetzt): im Buch keine Angabe (heimische Art)
+- Sachinfo „Robben und Schweinswal“ (ersetzt): Ein verlassen wirkendes Robbenjunges nicht anfassen und nicht anlocken; Erwachsene informieren.
+- Sachinfo „Anpassungen ans Wasser“ (Satz): Eine zusammenfassende Erklärung („Anpassung“) gibt das Buch nicht.
+
+### sachunterricht/saeugetiere-am-wasser.md
+
+- Versuche / Biberzahn-Modell: Ein Holzstück mit meißelförmigem Werkzeug (z. B. Schnitzeisen) bearbeiten und mit dem Nagen vergleichen; Nagespuren an gefällten Ästen ansehen (am Ufer oder Bild).
+- Unterrichtsideen: - **Fledermausabend** (mit Naturschutzverband): Ultraschall hörbar machen (Detektor).
+- Spiele und Methoden: - **Wer bin ich?** Tier beschreiben (Schwanz, Größe, Ort), die anderen raten.
+- Spiele und Methoden: - **Ja-Nein-Quiz:** „Frisst es Fische?“ „Ist es ein Nagetier?“
+- Spiele und Methoden: - **Memory:** Tier und Spur/Wohnung.
+
+### sachunterricht/bach-fluss.md (Satzteile)
+
+- Sachinfo „Gewässerschutz am Fließgewässer“ (Satz): Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen.
+
+### sachunterricht/gewaesser.md (Satzteile)
+
+- Sachinfo „Was Wasser für Lebewesen ausmacht“ (Satz): Seerose und Wasserpest bieten Tieren außerdem Verstecke.
+
+### sachunterricht/teich-see.md (Satzteile)
+
+- Sachinfo „Die Pflanzenzonen eines Sees“ (Satz): Seerose und Wasserpest bieten Tieren außerdem Verstecke.
+- Sachinfo „Nährstoffe und Überdüngung“ (Satz): Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen.
+
+### sachunterricht/wasserpflanzen.md (Satzteile)
+
+- Sachinfo „Ufergehölze und Erlenbruch“ (Sätze): Das sind Bäume, die mit zeitweise nassen Füßen zurechtkommen. Eine **Aue** ist das Land am Fluss, das bei Hochwasser überflutet wird.
+
+### sachunterricht/bach-fluss.md
+
+- Sachinfo / Von der Quelle bis zur Mündung: > In Hessen fließen z. B. Main, Lahn und Fulda, in Thüringen Saale und Werra, in Sachsen-Anhalt Elbe und Saale.
+- Versuche / Fluss im Sandkasten: Prallhang und Gleithang: Im Sandkasten eine Rinne mit einer Kurve graben und Wasser langsam durchlaufen lassen. Beobachten, an welcher Seite der Kurve der Sand ausgewaschen wird (außen) und wo er liegen bleibt (innen). Hintergrund: [[tpw 28]]
+- Versuche / Wo ist die Strömung am stärksten?: In einer Wasserrinne oder einem Bach kleine Blätter oder Korken in der Mitte und am Rand ins Wasser setzen und die Geschwindigkeit vergleichen. Nur mit Aufsicht und an flachen Stellen. Hintergrund: [[tpw 29]]
+- Versuche / Wo verstecken sich Bachtiere?: Am Bach (mit Aufsicht und Kescher oder weißer Schale) Steine vorsichtig umdrehen und die Tiere auf der Unterseite betrachten; danach alle Tiere und Steine an denselben Platz zurücksetzen. Hintergrund: [[tpw 29]]
+
+### sachunterricht/gewaesser.md
+
+- Sachinfo / Sicherheit am Wasser: > In Sachsen-Anhalt fließen Elbe und Saale, in Thüringen Saale und Werra, in Hessen Main, Lahn und Fulda.
+- Sachinfo / Gewässerschutz: Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen.
+- Versuche / Oberflächenspannung: Eine Büroklammer vorsichtig mit einem Stück Papier auf Wasser legen. Das Papier sinkt, die Klammer schwimmt. Ein Tropfen Spülmittel – und sie geht unter.
+- Versuche / Wasserproben: Wasserproben von Teich und Leitungswasser in Gläsern vergleichen: Farbe, Geruch, Trübung, Schwebeteilchen unter der Lupe. Teichwasser mit Mikroskop betrachten (wenn vorhanden).
+
+### sachunterricht/teich-see.md
+
+- Versuche / Kaltes und warmes Wasser schichten: Zwei gleiche Gläser: eines mit kaltem, eines mit warmem Wasser (mit Lebensmittelfarbe gefärbt). Das gefärbte warme Wasser vorsichtig über einen Löffel auf das kalte gießen: Es bleibt oben liegen. Beobachten, wie sich die Schichten erst nach längerer Zeit mischen. So lässt sich die Sommerschichtung im See veranschaulichen (warmes Wasser ist leichter und „schwimmt“ oben). Hintergrund: [[tpw 13–14]]
+- Versuche / Eine Pfütze trocknet aus: Zwei flache Schalen mit gleich viel Wasser, eine in der Sonne, eine im Schatten. Messen, wie lange das Wasser jeweils bleibt. Dazu passt die Frage: Welche Tiere müssten sich beeilen, um sich zu entwickeln? Hintergrund: [[tpw 17]]
+
+### sachunterricht/wasserpflanzen.md
+
+- Sachinfo / Giftpflanzen – Achtung: Nichts am Wasser pflücken oder essen. Der Wasserschierling gehört zu den Doldenblütlern; auch [[art Schmalblättriger Merk]] und [[art Großer Wasserfenchel]] sind Doldenblütler und sehen ihm ähnlich. Deshalb gilt: nur Pflanzen essen, die man sicher kennt – und im Unterricht gar nichts am Wasser pflücken.
+- Versuche / Wasser auf Blättern: Ein Schwimmblatt (z. B. von Seerose oder Schwimmfarn) oder ein Blatt im Garten mit Wassertropfen betrachten: Perlen die Tropfen ab? Beim Schwimmfarn nennt das Buch wasserabstoßende Härchen. Nur Blätter von Pflanzen nehmen, die nicht geschützt sind – oder Fotos verwenden. [[tpw 294–295]]
+- Versuche / Torfmoos als Wasserspeicher: Ein trockenes Moospolster (z. B. gekauftes Torfmoos aus dem Gartenbedarf) wiegen, in Wasser tauchen und wieder wiegen. Das Buch sagt, Torfmoos könne das 20-Fache seines Trockengewichts speichern; der Versuch selbst stammt nicht aus dem Buch. [[tpw 296–297]]
+
+### sachunterricht/meer-kueste.md
+
+- Versuche / Schlick- und Sandwatt: In ein hohes Glas mit Wasser eine Mischung aus Sand, feiner Erde und etwas Kies geben, umrühren und stehen lassen. Grobe Körner sinken schnell, feine Teilchen erst nach Stunden: So erklärt sich, warum es Sand- und Schlickwatt gibt.
+- Versuche / Salz- und Süßwasser: Ein Ei in Leitungswasser sinkt, in stark gesalzenem Wasser schwimmt es. So erfahren Kinder, dass Salzwasser andere Eigenschaften hat.
+
+### sachunterricht/wasservoegel.md / fische.md / kleintiere-im-wasser.md (Sachinfo)
+
+- wasservoegel.md, Sachinfo „Schutz und Beobachten“ (ersetzt): **Füttern:** Brot ist kein gutes Futter für Enten und Schwäne; besser nicht füttern oder nur mit geeignetem Futter.
+- fische.md, Sachinfo „Friedfisch und Raubfisch“ (ersetzt): Die Bezeichnung **Friedfisch** kommt im Buch nicht vor; üblich ist sie für Fische, die keine anderen Fische jagen. Ein Friedfisch ist deshalb kein Pflanzenfresser: Rotauge, Karpfen und Schleie fressen Würmer, Schnecken und Insektenlarven.
+- kleintiere-im-wasser.md, Tabelle Filtrierer (Teil): außerdem Dreikantmuschel und Wasserflöhe
+
+### sachunterricht/wasservoegel.md
+
+- Sachinfo / Schwimmen, Schwimmhäute und Verwandtes: Wozu Schwimmhäute dienen (Fläche vergrößern, besser abstoßen), erklärt das Buch nicht.
+- Sachinfo / Zugvögel, Wintergäste und Jahresvögel: Die Begriffe „Zugvogel“, „Wintergast“ und „Jahresvogel“ als Einteilung sind eine Ordnungshilfe; die Porträts ordnen viele Arten nur in einem Satz zu.
+- Versuche / Feder und Wasser: Eine Vogelfeder (z. B. Entenfeder) und ein Stück Stoff nacheinander mit Wasser beträufeln. Was passiert mit den Tropfen? Danach die Feder leicht mit Speiseöl einreiben und wiederholen.
+- Versuche / Schnabel-Werkstatt: Aus einem Becher mit Wasser, Erbsen und Reiskörnern „Futter“ besorgen: mit einem Löffel (Löffelente), einer Pinzette (Austernfischer), einem Sieb (Seihen) oder einer Zange (Haken). Welches Werkzeug eignet sich wofür?
+
+### sachunterricht/fische.md
+
+- Sachinfo / Körperbau und Atmung: **Flossen:** In den Porträts kommen Rücken-, Brust-, Bauch-, After- und Schwanzflosse sowie die Fettflosse vor, eine beschriftete Körperzeichnung gibt es im Buch nicht. Welche Flosse wofür dient (Steuern, Antrieb, Stabilität), ist im Buch nicht erklärt.
+- Versuche / Warmes Wasser enthält weniger Gas: Ein Glas mit kaltem Leitungswasser und ein Glas mit lauwarmem Wasser nebeneinander stellen; nach einiger Zeit zeigen sich im wärmeren Glas mehr kleine Gasbläschen an der Glaswand. So kann man sichtbar machen, dass sich Gas im Wasser bei Wärme löst.
+
+### sachunterricht/kleintiere-im-wasser.md
+
+- Sachinfo / Stechen und Beißen: Beim Keschern keine Tiere mit bloßen Fingern anfassen, die stechen können; mit Löffel oder Pinsel umsetzen.
+- Versuche / Wasserläufer und Wasserhaut: Beobachtet am Teich oder Bach einen Wasserläufer: Wie bewegt er sich? Wo sind die Wasserdellen unter den Füßen? In der Klasse: Eine Büroklammer vorsichtig auf ein kleines Stück Papier legen und auf Wasser setzen. Das Papier sinkt, die Klammer bleibt oben; ein Tropfen Spülmittel lässt sie untergehen. Die Wasseroberfläche als „Haut“ nennt das Buch auf S. 7; der Versuch selbst steht nicht im Buch. [[tpw 7]]
+- Spiele und Methoden: - **Strömungsspiel:** In einer Wanne eine Strömung erzeugen; wer sich festhalten kann, bleibt (Haken, Saugnapf, flacher Körper) – Rollenspiel zu den Anpassungen.

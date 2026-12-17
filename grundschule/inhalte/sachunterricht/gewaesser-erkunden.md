@@ -35,13 +35,13 @@ Ein großer Müllbeutel wiegt fast nichts, hält Sachen bei Regen trocken und ei
 - **Kinder nie unbeaufsichtigt** an Gewässern spielen lassen: Sie können die Gefahren oft noch nicht richtig einschätzen.
 - **Wasservögel niemals an ihren Nestern stören** – sonst kann die Brut misslingen. [[tpw 46–48]] [[tpw 48]]
 
-Was das Buch nicht sagt und hier ergänzt wird: Vorher Erlaubnis und Regeln des Gewässers klären (Eigentümer, Schutzgebiet); genug Erwachsene für die Gruppengröße; Hände nach dem Wasserkontakt waschen, bevor gegessen wird; Wunden abdecken; Gewässer mit sichtbarem Müll oder Algenteppichen meiden; Rettungsregeln vorher besprechen. [[ohne Beleg]] Gegen Mückenstiche helfen lange Kleidung und für Kinder geeignete Schutzmittel. [[gwf 77]]
+Gegen Mückenstiche helfen lange Kleidung und für Kinder geeignete Schutzmittel. [[gwf 77]]
 
 ### Wo und wie beobachtet man was?
 - **Wasservögel:** sich für einige Zeit an einen vielversprechenden Platz setzen und warten. An manchen Gewässern herrscht ständiges Kommen und Gehen.
 - **Fische:** lassen sich von erhöhten Standpunkten gut beobachten, etwa von Brücken, Molen und Uferböschungen. Eine Polarisationsbrille, die die Spiegelung auf dem Wasser verringert, kann helfen. An Seen und Teichen sind Stege gute Plätze.
 - **Libellen:** fliegen oft nahe am Gewässer und setzen sich immer wieder auf dieselben Sitzwarten (Schilfstängel, Binsen, Zweige).
-- **Kleintiere im Wasser:** einige Steine umdrehen – vor allem in Fließgewässern finden viele Wasserorganismen dort Schutz vor der Strömung. [[tpw 47]] Steine danach wieder zurücklegen. [[ohne Beleg]]
+- **Kleintiere im Wasser:** einige Steine umdrehen – vor allem in Fließgewässern finden viele Wasserorganismen dort Schutz vor der Strömung. [[tpw 47]]
 - **Gartenteich:** ein idealer Ort, um in Ruhe und ungestört kleine Wassertiere zu beobachten.
 - **Besondere Beobachtungsorte:** Beobachtungsstationen („Hides“) und Aussichtstürme in Schutzgebieten ermöglichen es, Wasservögel und andere Tiere zu fotografieren und zu beobachten, ohne sie im natürlichen Verhalten zu stören. An Dorfteichen und in Stadtparks sind Enten, Schwäne, Gänse, Bläss- und Teichhühner an die Nähe des Menschen gewöhnt; in Häfen an der Küste und an Binnengewässern gilt das meist für Möwen, Enten, Taucher und andere Wasservögel. [[tpw 47]] [[tpw 51–52]]
 
@@ -55,13 +55,9 @@ Wassertiere sind meist weich und verletzlich und verdienen Respekt. So geht es:
 
 Alle heimischen Amphibien (Frösche, Kröten, Salamander, Lurche) und alle Libellenarten stehen unter Naturschutz: aus sicherer Entfernung mit dem Fernglas beobachten. [[tpw 48]]
 
-Was das Buch nicht sagt: Laich von Fröschen und Kröten nicht anfassen oder mitnehmen; Amphibien nicht mit trockenen oder eincremten Händen anfassen, sondern gar nicht fangen; Kescher und Gefäße zwischen verschiedenen Gewässern abspülen. [[ohne Beleg]]
-
 ### Tümpeln: Kleintiere im Bach, Tümpel, Teich und Weiher
 - **Im Bach:** Wer Steine umdreht, merkt: Im Wasser wimmelt es von Leben. **Insektenlarven** (Köcherfliegen-, Eintagsfliegen-, Steinfliegenlarven), **Flohkrebse, Schnecken und Egel** werden ständig von der Strömung bedroht und leben deshalb meist auf der Unterseite von Steinen, zwischen Pflanzenpolstern oder in den Lücken zwischen den Geröllen.
 - **In Tümpel, Teich, Weiher und See:** Dort leben ebenfalls viele Kleintiere, etwa Larven von Käfern, Eintagsfliegen, Zuckmücken, Köcherfliegen und Libellen, außerdem Schnecken, Muscheln, Würmer und Egel. [[tpw 49]]
-
-Ablauf: Kescher oder Sieb durch Pflanzen und über den Grund führen, Fang vorsichtig in die weiße Schale kippen, mit Becherlupe betrachten, nach Bestimmungskarte oder Buch einordnen, danach zurücksetzen (siehe oben). Hinweis: Die Verwendung der Kleintiere als Anzeiger für Wassergüte gehört nicht zu den Aussagen dieses Buchabschnitts. [[ohne Beleg]]
 
 ### Pflanzen am Wasser beobachten
 - Pflanzen lassen sich meist gut bestimmen, **ohne etwas auszureißen**.
@@ -81,8 +77,6 @@ Ein Fernglas mit **8–10-facher Vergrößerung** ist das ideale Hilfsmittel, um
 
 ### Notizbuch, Zeichnen und Handy
 Wer regelmäßig ans Wasser geht, sollte Aufzeichnungen machen: mit Bleistift und Notizblock oder mit dem Smartphone. So entstehen Artenlisten, Skizzen und Belegfotos. Besonders wertvoll ist das bei Gewässern, die man zu verschiedenen Jahreszeiten oder über mehrere Jahre besucht: Neue Arten und Änderungen lassen sich so festhalten. Die Laichwanderungen der Amphibien und das Erscheinen der Zugvögel variieren oft von Jahr zu Jahr; das Gleiche gilt für die Flugzeit der Libellen und die Blütezeit vieler Pflanzen am Wasser. [[tpw 48]]
-
-Eine Beobachtungsseite könnte enthalten: Datum, Ort, Wetter, Skizze, Name (Bestimmungsbuch oder Steckbriefe), Besonderheiten. [[ohne Beleg]]
 
 ### Schnorchel und Taucherbrille
 Im Sommer lässt sich mit Schnorchel und Taucherbrille die Unterwasserwelt besuchen – nicht nur im Meer: Auch in klaren Binnengewässern kann man Fische, Krebse, Schnecken, Muscheln, Insektenlarven und Unterwasserpflanzen sehen. Ein Neoprenanzug kann die Zeit im Wasser mitunter deutlich verlängern, mit einer Unterwasserkamera gelingen Belegfotos. [[tpw 53]] Strömung nicht unterschätzen und nur an ausgewiesenen Badestellen ins Wasser (siehe Verhaltensregeln). [[tpw 46–47]]
@@ -107,8 +101,6 @@ Ein Strandspaziergang an Nord- oder Ostsee wird schnell zur Forschungsreise, vor
 - **Bohrlöcher:** von Bohrmuscheln in Holz, Kreide oder Ton; Löcher in Muscheln vom Bohrschwamm oder von Nabelschnecken.
 - **Pflanzen:** Braunalgen wie der Blasentang.
 - **Steine:** Donnerkeile (versteinerte Schalenreste ausgestorbener Tintenfische, Belemniten), Bernstein, Hühnergötter (Feuersteine mit Löchern). [[tpw 53]]
-
-Angespültes nicht anfassen, wenn man es nicht kennt; Funde nur in Maßen mitnehmen. [[ohne Beleg]]
 
 ### Bestimmen mit den Zeichnungen der Umschlagklappen
 Das Buch hat auf den Klappen beschriftete Zeichnungen mit den wichtigsten Fachausdrücken. Bei den Bildern lässt sich jede Zeichnung auf eine Fassung ohne Wörter zum Beschriften umschalten; beide stehen auch unter „Bild einfügen“ im Arbeitsblatt-Editor.
@@ -171,15 +163,12 @@ Mit einem kleinen Spaten ein Loch graben und die Schichten betrachten: helle Sch
 - **Naturforscherheft:** über Wochen oder ein Schuljahr Beobachtungsseiten am selben Gewässer führen. [[tpw 48]]
 - **Klappen-Bilder beschriften:** Aufbau einer Pflanze, Vogel, Insekt, Schnecke mit den Fachwörtern beschriften. [[tpw 320–323]]
 - **Blütenfarben-Jagd und Insektenbesuch** (Fernglas). [[tpw 49]]
-- **Müllsammelaktion** am Ufer mit Beutel (das Buch nennt den Müllbeutel zum Einsammeln von Müll am Gewässer). [[tpw 50]] Handschuhe und Aufsicht ergänzen. [[ohne Beleg]]
+- **Müllsammelaktion** am Ufer mit Beutel (das Buch nennt den Müllbeutel zum Einsammeln von Müll am Gewässer). [[tpw 50]]
 - **Strandfunde-Ausstellung** nach einer Küstenfahrt: sortieren, benennen, ausstellen. [[tpw 53]]
 
 ## Spiele und Methoden
-- **Packliste-Kim-Spiel:** Gegenstände ansehen, abdecken, aufschreiben, was fehlt. [[ohne Beleg]]
-- **Blinde Beschreibung:** Ein Kind beschreibt ein Tier aus der Schale, die anderen raten. [[ohne Beleg]]
 - **Beschriften-Spiel:** Begriffskarten den Teilen der Pflanzen-, Vogel-, Insekt- und Schneckenzeichnung zuordnen. [[tpw 320–323]]
 - **Wer sitzt wo?** Libellen-Sitzwarten finden und zählen. [[tpw 47]]
-- **Regel-Ampel:** Verhaltensregeln als Richtig/Falsch-Karten. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Packliste mit Bildern; Bestimmungskarte mit Fotos; Beschriftungsbilder mit vorgegebenen Wörtern.

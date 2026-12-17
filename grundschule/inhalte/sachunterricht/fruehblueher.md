@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Schneeglöckchen, Tulpe, Krokus – warum sie so früh blühen können.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/fruehblueher.svg
-buch: bgbm 1–2, 4–7
+buch: bgbm 1–2, 4–7 | bartschv 1 | bnatsg44 1
 schlagworte: Frühblüher, Zwiebel, Knolle, Speicherorgan, Schneeglöckchen, Krokus, Tulpe, Narzisse, Märzenbecher, Buschwindröschen, Leberblümchen, Frühling
 ---
 ## Sachinfo
@@ -27,7 +27,7 @@ Der unterschiedliche Aufbau ist gut bei einer Untersuchung nachvollziehbar (Län
 - **Knolle:** unterirdischer, verdickter Spross.
 - **Erdspross (Rhizom, Wurzelstock):** waagerecht in der Erde wachsende Sprossachse; kann knollig verdickt sein als Speicherorgan; bildet sprossbürtige Wurzeln.
 
-Bei allen drei gilt: Wächst die Pflanze im Frühjahr aus, so verbraucht sie die eingelagerten Nährstoffe; die Mutterzwiebel, -knolle bzw. der Muttererdspross **schrumpft**. Im Laufe des Wachstums (bis zum Sommer, bevor die Pflanze wieder **einzieht**) werden neue Vorratsspeicher für das nächste Jahr angelegt. Über die Überdauerungsorgane ist auch eine **vegetative Vermehrung** möglich. Die Blätter dürfen deshalb nicht zu früh abgeschnitten werden (z. B. im Garten oder Rasen). [[ohne Beleg]]
+Bei allen drei gilt: Wächst die Pflanze im Frühjahr aus, so verbraucht sie die eingelagerten Nährstoffe; die Mutterzwiebel, -knolle bzw. der Muttererdspross **schrumpft**. Im Laufe des Wachstums (bis zum Sommer, bevor die Pflanze wieder **einzieht**) werden neue Vorratsspeicher für das nächste Jahr angelegt. Über die Überdauerungsorgane ist auch eine **vegetative Vermehrung** möglich. [[bgbm 6]]
 
 ### Warum so früh?
 Frühblüher sind eine spezielle Anpassung an Regionen, die von den Jahreszeiten geprägt werden. Mit dem Speicherorgan können sie sehr schnell austreiben, blühen und fruchten. [[bgbm 6]]
@@ -47,22 +47,11 @@ Die Blütezeit hängt von Witterung, Temperatur und Sonneneinstrahlung ab; die M
 
 Darunter sind ursprünglich heimische und eingeführte Arten, die in Gärten kultiviert werden und heute verwildert vorkommen. Manche Einträge behandeln eine einzelne Art, andere eine Gattung. Es sind vorrangig krautige Pflanzen; Schneeheide und Winterjasmin wachsen strauchig. [[bgbm 2]]
 
-### Erkennungsmerkmale einiger Frühblüher
-- **Schneeglöckchen:** weiß, hängende Blüten, oft Februar.
-- **Märzenbecher:** ähnelt dem Schneeglöckchen, mit gleich langen Blütenblättern; **giftig**.
-- **Winterling:** gelb, oft im Februar.
-- **Buschwindröschen:** weißer Teppich im Wald; Blüten schließen sich bei Regen.
-
-Diese Merkmale sind eigene Ergänzung. [[ohne Beleg]]
-
 ### Schutz und Giftigkeit
-Viele Frühblüher in der freien Natur stehen unter **Naturschutz** (z. B. Märzenbecher, Leberblümchen, Schneeglöckchen) und dürfen nicht gepflückt oder ausgegraben werden. Viele sind außerdem **giftig** (Schneeglöckchen, Märzenbecher, Winterling, Buschwindröschen). Kinder lernen: **Nicht pflücken, nicht essen, Hände waschen.** Auch Bienen und Hummeln brauchen Frühblüher als erste Nahrung. [[ohne Beleg]]
+Märzenbecher und Leberblümchen sind nach der Bundesartenschutzverordnung **besonders geschützt** (nur wild lebende Vorkommen) [[bartschv 1]]; wild lebende Pflanzen besonders geschützter Arten darf man nicht aus der Natur entnehmen, also weder pflücken noch ausgraben. [[bnatsg44 1]]
 
 > Achtung: Manche Frühblüher sind giftig (z. B. Maiglöckchen, Narzisse). Nach dem Anfassen Hände waschen.
 
-## Typische Fehler
-- Zwiebel und Knolle werden gleichgesetzt. [[ohne Beleg]]
-- Frühblüher werden für „unbeständig“ gehalten, weil sie im Sommer verschwinden. [[ohne Beleg]]
 ## Bilder
 ![Tulpe, Schneeglöckchen, Krokus](sachunterricht/fruehblueher.svg)
 
@@ -79,16 +68,6 @@ Eine Tulpen- oder Narzissenzwiebel aufschneiden (Erwachsener): Man sieht die kle
 - **Drei Organisationsformen:** (1) Kleingruppen à 3–5 bearbeiten alle Pflanzen im eigenen Tempo, danach Besprechung im Plenum; (2) die ganze Klasse sucht gemeinsam eine Pflanze nach der anderen und bearbeitet sie unter Anleitung; (3) Expertengruppen zu je einer Pflanze stellen sie anschließend der Klasse vor (gallery walk). Dauer je nach Alter, Tempo, Pflanzenauswahl und Durchführung 1 bis 3 Zeitstunden. Die Aufsichtspflicht bleibt bei der Lehrkraft, auch wenn Kleingruppen selbstständig unterwegs sind. [[bgbm 4]]
 - **Verhaltensregeln vorher besprechen:** keine Pflanzen oder Pflanzenteile entnehmen, weder Pilze noch Früchte oder Samen sammeln, keine Giftpflanzen berühren, Beete, Wiesenflächen und gesperrte Wege nicht betreten, keine Schilder versetzen oder entfernen, Anlagen nicht beschädigen, Abfälle in die Behälter, Tiere nicht füttern (das macht sie oft krank und lockt Ratten, Mäuse und Wildkaninchen an). [[bgbm 4–5]]
 - **Speicherorgane untersuchen:** Zwiebel, Knolle und Erdspross im Längs- und Querschnitt vergleichen (Zwiebelschuppen, Zwiebelscheibe, Sprossknospe). [[bgbm 6]]
-
-### Weitere Ideen
-- **Frühblüher-Spaziergang mit Bestimmungskarten:** Gruppen suchen und fotografieren, nicht pflücken. [[ohne Beleg]]
-- **Zwiebeln pflanzen im Herbst im Schulgarten:** Krokus, Narzissen, Tulpen; im Frühling beobachten. [[ohne Beleg]]
-- **Frühblüher-Kalender:** Wann blüht was? Beobachtungen eintragen. [[ohne Beleg]]
-- **Frühblüher-Plakat:** Zeichnungen und Steckbriefe. [[ohne Beleg]]
-- **Zwiebeln und Knollen sammeln:** Vergleichen (Zwiebel, Knolle, Rhizom). [[ohne Beleg]]
-- **Insekten im Frühling beobachten:** Welche Tiere besuchen die ersten Blüten? [[ohne Beleg]]
-- **Schneeglöckchenfest:** Kleine Gedichte, Bilder, Lieder. [[ohne Beleg]]
-- **Naturtagebuch:** Wöchentliche Beobachtung an einem Ort. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Memory:** Blume und Name.

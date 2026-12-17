@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Frösche, Kröten, Unken, Molche und Salamander unterscheiden, vom Laich zum Frosch, Krötenwanderung, Hautgifte, Ringelnatter und Sumpfschildkröte, Schutz.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/amphibien/grasfrosch.webp
-buch: tpw 16–17, 120–129 | gwf 61, 89
+buch: tpw 16–17, 120–129 | gwf 61, 89 | nabukw 1 | nabuas 1
 schlagworte: Frosch, Kröte, Unke, Molch, Salamander, Lurch, Amphibien, Laich, Laichschnur, Laichballen, Kaulquappe, Metamorphose, Krötenwanderung, Krötenzaun, Hochzeitskleid, Schallblase, Hautgift, Warntracht, Ringelnatter, Sumpfschildkröte, Tümpel, Reptilien
 feld: wasser
 ---
@@ -29,8 +29,6 @@ Genauer laut Buch:
 - **Unke:** Gelbbauchunke 3–5 cm, herzförmige Pupillen, keine Ohrdrüsen.
 - **Molche und Salamander:** Männchen im Hochzeitskleid je nach Art mit himmelblauen Längsbändern und schwarzweißem Rückensaum (Bergmolch), Rückenkamm und Schwanzsaum (Kammmolch), gewelltem Rückenkamm (Teichmolch) oder bis zu 1 cm langem Schwanzfaden (Fadenmolch); Berg- und Teichmolch wickeln jedes Ei einzeln in Unterwasserpflanzen ein. Beim Feuersalamander setzt das Weibchen weit entwickelte Larven ab.
 - **Rekorde:** Erdkröte = größte europäische Kröte (goldene Augen); Kammmolch = größter heimischer Molch (10–18 cm); Fadenmolch = kleinster (7–9 cm); Moorfrosch = kleinster heimischer Braunfrosch (4–8 cm); Kleiner Wasserfrosch = kleinster heimischer Grünfrosch (4,5–7,5 cm). Der Teichfrosch gilt als Hybridart aus Kleinem Wasserfrosch und Seefrosch. [[tpw 120–129]]
-
-Ob Frosch und Kröte „glatte oder warzige Haut“ genau trennt, erklärt das Buch nicht; für Kinder gilt als Faustregel nur, was beim Tier steht. [[ohne Beleg]]
 
 ### Rufe
 Die Männchen rufen (zum Teil mit **Schallblasen**), um Weibchen anzulocken. Beschrieben sind:
@@ -65,8 +63,6 @@ Das Buch unterscheidet bei den Arten, wie der Laich aussieht:
 - **Klumpen:** [[art Europäischer Laubfrosch|Laubfrösche]] kleben 400–1400 Eier als Klumpen von je 10–50 Eiern an Wasserpflanzen. [[tpw 128–129]]
 - **Einzeln:** Molche wickeln jedes Ei einzeln in Unterwasserpflanzen ein (Bergmolch bis 300 Eier). [[tpw 122–123]]
 
-Für die ungefähre Regel „Kröten: Schnüre, Frösche: Ballen“ gibt das Buch bei Wechsel- und Erdkröte Beispiele, aber keine allgemeine Aussage. [[ohne Beleg]]
-
 ### Wo laichen sie? Tümpel, Teiche, Pfützen
 **Tümpel** trocknen zeitweise aus; Fische und echte Wasserpflanzen überleben dort nicht dauerhaft, aber sie sind wichtige **Laichplätze** für seltene Amphibien. Gelbbauchunken legen ihre Eier gern in wassergefüllte Fahrspuren, Bergmolche suchen häufig Tümpel auf. In **Weihern und Teichen** (Ufer) leben Amphibien neben Fischen, Vögeln und Säugetieren. Grasfrösche laichen gern in Tümpeln, Weihern und Teichen. [[tpw 16–18]]
 
@@ -84,7 +80,7 @@ Weitere Laichorte laut Porträts: Kreuzkröte in flachen, besonnten Kleingewäss
 Auf dem Weg zum Laichgewässer müssen viele Tiere Straßen überqueren. **Krötenzäune** und **Amphibientunnel** helfen: Bei 60 Autos pro Stunde können 90 % der wandernden Kröten überfahren werden. [[gwf 61]] [[gwf 89]]
 
 Weitere Gefährdung und Schutz laut Buch: Der **Kammmolch** gehört zu den am stärksten gefährdeten Molchen Europas. Alle Amphibien sind geschützt; nicht fangen, nur aus sicherer Entfernung mit dem Fernglas beobachten. [[tpw 48]] [[tpw 122–123]]
-Dass Kröten im Frühjahr bei Dunkelheit und feuchtem Wetter wandern und beim Retten mit nassen Händen getragen werden sollten, nennt das Buch nicht. [[ohne Beleg]]
+Wenn im Spätwinter und Frühjahr die Temperaturen steigen und die Nächte feucht werden, wandern Kröten, Frösche und Molche zu ihren Laichgewässern und müssen dabei oft Straßen überqueren. [[nabukw 1]] An Krötenzäunen fallen sie in eingegrabene Eimer, werden von Helferinnen und Helfern entnommen und sicher über die Straße getragen. [[nabuas 1]]
 
 ### Hautgifte, Warntracht und Abwehr
 - **Feuersalamander:** Seine Hautdrüsen bilden ein **giftiges Sekret**. Zusammen mit der schwarz-gelben **Warntracht** schützt es ihn vor Fressfeinden. [[tpw 120–121]]
@@ -94,10 +90,7 @@ Dass Kröten im Frühjahr bei Dunkelheit und feuchtem Wetter wandern und beim Re
 - **Ringelnatter:** bläht sich auf, stellt sich tot, „beißt“ zum Schein oder scheidet ein übel riechendes Sekret aus. [[tpw 120–121]]
 - **Europäische Sumpfschildkröte:** gibt bei Bedrohung ein nach Moschus riechendes Sekret ab. [[tpw 120–121]]
 
-Handlungsregel: Amphibien nicht anfassen. Hautsekrete reizen Schleimhäute; nach Kontakt Hände waschen. [[ohne Beleg]]
-
 ### Ringelnatter und Sumpfschildkröte: Reptilien am Wasser
-Das Buch stellt sie im Kapitel „Reptilien und Amphibien“ vor. Es sind **Reptilien**, keine Amphibien. [[ohne Beleg]]
 - **Ringelnatter:** 60–140 cm, graubraun oder grünlichgrau, **halbmondförmige schwarz-gelbe Nackenflecken**, runde Pupillen. Sie lebt bevorzugt in Gewässernähe, auch in Mooren, Auwäldern und Gärten, schwimmt und taucht sehr gut und frisst vor allem Frösche, Kröten, Molche und Fische. Sie ist scheu und harmlos, tagaktiv und wärmt sich am Vormittag in der Sonne. Im Winter hält sie in Mitteleuropa eine lange Winterruhe in frostgeschützten Verstecken.
 - **Europäische Sumpfschildkröte:** 10–25 cm, dunkel mit gelben Punkten und Tupfen, flacher Panzer. Sie lebt in pflanzenreichen Weihern, Seen, Auengewässern und Bewässerungsgräben und kommt nur zum Sonnen und zur Eiablage an Land. Sie frisst Wasserinsekten, Würmer, Krebse, Frösche und kleine Fische, kann **über 70 Jahre** alt werden und ist **vom Aussterben bedroht**. Die ähnliche **Rotwangenschmuckschildkröte** stammt aus Nordamerika und hat leuchtend rote Schläfenflecken. [[art Ringelnatter]] [[art Europäische Sumpfschildkröte]] [[tpw 120–121]]
 
@@ -149,18 +142,13 @@ Aufnahmen der Rufe (Laubfrosch, Kreuzkröte, Unke u. a.) vorspielen und den Tier
 Zur Laichzeit Gewässer besuchen und rufende Männchen mit sichtbaren Schallblasen beobachten (Abstand halten). [[tpw 51]]
 
 ## Unterrichtsideen
-- **Froschentwicklung** mit Fotoreihe oder Film; kein Laich aus der Natur. [[ohne Beleg]]
 - **Steckbriefe vergleichen:** Frosch, Kröte, Unke, Molch, Salamander (Arten-Browser), Merkmalstabelle selbst anlegen. [[tpw 120–129]]
-- **Amphibienschutz:** Besuch eines Krötenzauns mit Betreuern (nur mit Erwachsenen); Frage: Warum an der Straße? [[gwf 61]] [[ohne Beleg]]
 - **Gelbbauchunke in der Fahrspur:** Pfützenlaich und Tümpel als Lebensraum. [[tpw 16–17]]
 - **Naturtagebuch:** Wann sind die ersten Kröten am Teich? Mehrere Jahre vergleichen. [[tpw 48]]
 - **Reptilien-Ecke:** Ringelnatter und Sumpfschildkröte als Reptilien am Wasser. [[tpw 120–121]]
 
 ## Spiele und Methoden
 - **Froschhüpfen:** Entwicklung spielerisch darstellen (Laich – Kaulquappe – Frosch). [[gwf 89]]
-- **Rufe-Memory:** Tiere und Rufe zuordnen. [[ohne Beleg]]
-- **Wer bin ich?** Merkmale raten (gelber Bauch, Haftscheiben, Hochzeitskleid). [[ohne Beleg]]
-- **Weg der Kröte:** Spielfeld mit Straße, Zaun, Tunnel; Kinder als Kröten. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten der Entwicklung; Merkmalskarten mit Foto; Wortspeicher.

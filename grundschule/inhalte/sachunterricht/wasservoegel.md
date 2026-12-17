@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Schwimmen, Gründeln und Tauchen, Schnäbel und Nahrung, Zugvögel und Brüten im Schilf – Vögel an Teich, Fluss und Küste.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/voegel/eisvogel.webp
-buch: tpw 64–119 | gwf 56–57, 62–63, 66–67, 76–77, 86–91
+buch: tpw 64–119 | gwf 56–57, 62–63, 66–67, 76–77, 86–91 | berwvf 1
 schlagworte: Wasservögel, Ente, Gründeln, Tauchen, Schwan, Gans, Schnabel, Seihen, Zugvogel, Wintergast, Schilf, Nest, Brutröhre, Eisvogel, Reiher, Kormoran, Haubentaucher, Möwe, Watvogel, Vogelschutz, feld Wasser
 feld: wasser
 ---
@@ -37,8 +37,6 @@ Nicht jeder Wasservogel schwimmt gleich, und nicht jeder hat Schwimmhäute:
 - **Graureiher:** kann durchaus schwimmen, tut es aber nur selten. [[tpw 82–83]]
 - **Wasseramsel:** der einzige europäische Singvogel, der schwimmen und tauchen kann. [[tpw 112–113]]
 - **Stelzenläufer, Löffler und andere Watvögel:** Lange Beine erlauben ihnen, im Flachwasser zu stehen und zu waten; der Stelzenläufer kann so auch in tieferem Wasser Nahrung suchen. [[tpw 84–85]] [[tpw 90–91]]
-
-Wozu Schwimmhäute dienen (Fläche vergrößern, besser abstoßen), erklärt das Buch nicht. [[ohne Beleg]]
 
 ### Gründeln und Tauchen
 Auf dem Wasser Nahrung zu suchen, geht auf verschiedene Weisen:
@@ -90,8 +88,6 @@ Nicht alle Vögel am Wasser sind das ganze Jahr hier:
 - **Rastplätze:** Tausende Kraniche rasten während des Zugs im Havelland, auf dem Darß und auf Rügen; als Schlafplätze mögen sie seichte Wasserflächen und Sümpfe. [[tpw 84–85]]
 - **Strenge Winter:** Beim [[art Eisvogel]] führen strenge Winter und Hochwasser während der Brutzeit zu starken Verlusten. [[tpw 112–113]]
 
-Die Begriffe „Zugvogel“, „Wintergast“ und „Jahresvogel“ als Einteilung sind eine Ordnungshilfe; die Porträts ordnen viele Arten nur in einem Satz zu. [[ohne Beleg]]
-
 ### Brüten im Schilf, am Ufer und in Höhlen
 **Nester im Wasser und am Wasser**
 - **Schwimmende Nester:** [[art Haubentaucher]] (Eier in ein schwimmendes Nest), [[art Zwergtaucher]] (frei schwimmend oder an Pflanzen verankert). [[tpw 78–79]]
@@ -126,7 +122,7 @@ Einige Gänse haben sich bei uns erst durch den Menschen verbreitet: die [[art K
 - **Sehr seltene Brutvögel:** [[art Singschwan]] (selten im Osten), [[art Löffler]] (selten an der Nordseeküste). [[tpw 64–65]] [[tpw 84–85]]
 - **Auf dem Vormarsch:** Der [[art Silberreiher]] war lange Ausnahmegast; seit etwa 1990 nimmt sein Bestand sehr stark zu. [[tpw 82–83]]
 - **Dicht beieinander:** Kormorane scheiden scharfen Kot aus, der Brut- und Schlafbäume häufig absterben lässt [[tpw 80–81]]
-- **Füttern:** Brot ist kein gutes Futter für Enten und Schwäne; besser nicht füttern oder nur mit geeignetem Futter. [[ohne Beleg]]
+- **Nicht füttern:** Brot ist wegen fehlender Mineralien und Vitamine kein artgerechtes Futter für Enten und Schwäne; sie ernähren sich in der Natur von Schnecken, Würmern, Samen, Gras und Uferpflanzen. Gefütterte Tiere gewöhnen sich schnell an den Menschen und werden abhängig. [[berwvf 1]]
 
 ### Küsten- und Watvögel (kurz)
 An der Küste kommen Vögel vor, die im Binnenland kaum zu sehen sind: Watvögel wie [[art Austernfischer]], [[art Knutt]] und [[art Sanderling]] im Watt, Brandgänse, Eiderenten, Seeschwalben, Möwen und die Hochseevögel auf Helgoland. Im Sommer versammeln sich rund 200 000 Brandgänse im Wattenmeer zur Mauser, und im Frühjahr und Herbst rasten dort riesige Schwärme von Zugvögeln wie dem Knutt. Der [[art Eissturmvogel]] kann überschüssiges Salz über seine röhrenförmigen Nasenöffnungen ausscheiden. [[tpw 68–69]] [[tpw 80–81]] [[tpw 94–95]] Mehr dazu im Thema [Meer und Küste](#/thema/sachunterricht/meer-kueste). [[tpw 90–111]]
@@ -162,11 +158,6 @@ An der Küste kommen Vögel vor, die im Binnenland kaum zu sehen sind: Watvögel
 ![Fischadler](sachunterricht/tpw/voegel/fischadler.webp)
 
 ## Versuche
-### Feder und Wasser
-Eine Vogelfeder (z. B. Entenfeder) und ein Stück Stoff nacheinander mit Wasser beträufeln. Was passiert mit den Tropfen? Danach die Feder leicht mit Speiseöl einreiben und wiederholen. [[ohne Beleg]]
-
-### Schnabel-Werkstatt
-Aus einem Becher mit Wasser, Erbsen und Reiskörnern „Futter“ besorgen: mit einem Löffel (Löffelente), einer Pinzette (Austernfischer), einem Sieb (Seihen) oder einer Zange (Haken). Welches Werkzeug eignet sich wofür? [[ohne Beleg]]
 
 ### Fernglas-Beobachtung am Teich
 Mit dem Fernglas an einem Dorfteich oder Stadtpark Wasservögel beobachten: Wer gründelt, wer taucht, wer läuft am Ufer? Strichliste führen. Nester nie stören. [[tpw 48]] [[tpw 51]]

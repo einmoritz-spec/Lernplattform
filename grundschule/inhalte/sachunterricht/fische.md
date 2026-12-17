@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Kiemen und Sauerstoff, Fische im Winter, Räuber und Friedfische, Laichen und Wanderfische, Leitfische in Bach, Fluss und See.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/fische/bachforelle.webp
-buch: tpw 130–151, 9, 14, 19–21, 24–26 | gwf 50–59, 64–65, 74–75, 80–81
+buch: tpw 130–151, 9, 14, 19–21, 24–26 | gwf 50–59, 64–65, 74–75, 80–81 | spfried 1
 schlagworte: Fische, Kiemen, Sauerstoff, Forelle, Karpfen, Raubfisch, Friedfisch, Laichen, Winter, Winterstarre, Lachs, Aal, Wanderfische, Fischtreppe, Leitfisch, Fischregion, Hecht, Zander, Barsch, Stichling, Regenbogenforelle, Angeln, feld Wasser
 feld: wasser
 ---
@@ -29,8 +29,6 @@ Das Buch stellt **44 Fischarten** vor: Lachse und Forellen, Karpfenfische, Barsc
 | ohne Schuppen | [[art Dreistachliger Stichling]], [[art Zwergstichling]], [[art Wels]], [[art Groppe]] | S. 140–143 |
 | **Seitenlinie** | deutlich bei der Bachschmerle, sehr kurz beim [[art Moderlieschen]] und [[art Bitterling]], fehlt beim [[art Hering]] | S. 138–145 |
 | Maulstellung | oberständig: Moderlieschen, Rotfeder; endständig: Rotauge, Döbel; unterständig: Barbe, Dorsch; rüsselartig vorstülpbar: Karpfen, Schleie, Brachse | S. 134–145 |
-
-**Flossen:** In den Porträts kommen Rücken-, Brust-, Bauch-, After- und Schwanzflosse sowie die Fettflosse vor, eine beschriftete Körperzeichnung gibt es im Buch nicht. Welche Flosse wofür dient (Steuern, Antrieb, Stabilität), ist im Buch nicht erklärt. [[ohne Beleg]]
 
 **Schwimmblase:** Die Makrele hat keine Schwimmblase und muss deshalb unentwegt schwimmen. [[tpw 146–147]]
 
@@ -76,7 +74,7 @@ Das Buch bezeichnet als **Raubfische** [[art Aal]], [[art Hecht]], [[art Wels]],
 | **Planktonfresser** | [[art Hering]] filtert Plankton mit reusenartigen Kiemen; [[art Tobiasfisch]] filtert Plankton | S. 144, 148 |
 | **Überwiegend vegetarisch** | [[art Rotfeder]]: einzige einheimische Art, die sich überwiegend vegetarisch ernährt | S. 136–137 |
 
-Die Bezeichnung **Friedfisch** kommt im Buch nicht vor; üblich ist sie für Fische, die keine anderen Fische jagen. Ein Friedfisch ist deshalb kein Pflanzenfresser: Rotauge, Karpfen und Schleie fressen Würmer, Schnecken und Insektenlarven. [[ohne Beleg]]
+Die Bezeichnung **Friedfisch** kommt im Buch nicht vor. Friedfische sind pflanzen- und kleintierfressende Fische, zum Beispiel der Karpfen – im Gegensatz zu den Raubfischen. [[spfried 1]]
 
 Das Gleichgewicht im See beschreibt das Thema [Lebensraum Gewässer](#/thema/sachunterricht/gewaesser): Kleinfische wie Brachse und Rotauge sind Beute von Hecht, Zander, Wels und Fischadler. [[gwf 83]]
 
@@ -169,8 +167,6 @@ Wer angeln will, braucht einen **Fischereischein** (meist nach einer Prüfung) u
 ![Hering](sachunterricht/tpw/fische/hering.webp)
 
 ## Versuche
-### Warmes Wasser enthält weniger Gas
-Ein Glas mit kaltem Leitungswasser und ein Glas mit lauwarmem Wasser nebeneinander stellen; nach einiger Zeit zeigen sich im wärmeren Glas mehr kleine Gasbläschen an der Glaswand. So kann man sichtbar machen, dass sich Gas im Wasser bei Wärme löst. [[ohne Beleg]]
 
 ### Karpfen und Forelle vergleichen
 Beide Arten mit Steckbriefen (Arten-Browser) nebeneinanderlegen: Wie lebt jede, was braucht sie? Die Werte (Sauerstoff, Temperatur) in einer Tabelle sammeln. [[tpw 9]]
