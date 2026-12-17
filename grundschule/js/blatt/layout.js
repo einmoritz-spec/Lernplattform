@@ -178,14 +178,14 @@ function beispielOverlay(bodySvg, loesSvg) {
 const skFaktor = b => { const v = +b.sk; return v > 0 && Math.abs(v - 1) > .005 ? Math.round(Math.max(.3, Math.min(2, v)) * 1000) / 1000 : 1; };
 function skaliert(b, c, fn) {
   const sk = skFaktor(b); if (sk === 1) return fn(c);
-  const r = fn({ ...c, w: c.w / sk }), sc = z => ({ ...z, x: (z.x || 0) * sk, y: (z.y || 0) * sk, w: (z.w || 0) * sk, h: (z.h || 0) * sk });
+  const r = fn({ ...c, w: c.w / sk, ...(c.hoehe ? { hoehe: c.hoehe / sk } : {}) }), sc = z => ({ ...z, x: (z.x || 0) * sk, y: (z.y || 0) * sk, w: (z.w || 0) * sk, h: (z.h || 0) * sk });
   return { ...r, h: r.h * sk, svg: `<g transform="scale(${sk})">${r.svg}</g>`, br: (r.br || []).map(y => y * sk), zonen: (r.zonen || []).map(sc), zieh: r.zieh ? { ...r.zieh, schritt: r.zieh.schritt * sk } : r.zieh };
 }
 function rendere(b, c, nr) { return AB.mitBs(c.fam, () => rendereInnen(b, c, nr)); }
 function rendereInnen(b, c, nr) {
   if (b.bsp && B[b.typ]?.beispiel) c = { ...c, beispiel: true };
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
-  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") + (c.doc.s.spracheNur ? "n" : "") : "")
+  const key = JSON.stringify(b) + "|" + c.w + (c.hoehe ? "h" + c.hoehe : "") + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") + (c.doc.s.spracheNur ? "n" : "") : "")
     /* Seitengeometrie (Rand, Blattkopf, Format …): Bausteine, die die Seite füllen, hängen davon ab */
     + (c.doc?.s ? "|" + [c.doc.s.rand, c.doc.s.kopfAn, c.doc.s.format, c.doc.s.seitenzahl, c.doc.s.loch, c.doc.s.heft, !!c.doc.s.titel, c.doc.s.klasse, JSON.stringify(c.doc.s.kopf || {})].join(",") : "");
   if (cache.has(key)) return cache.get(key);
@@ -258,6 +258,49 @@ function rendereInnen(b, c, nr) {
   return r;
 }
 
+/* Nebeneinander stehende Bausteine aufeinander abstimmen: Rechenformate aus einzelnen Figuren (Zahlenmauern, Rechendreiecke …)
+   werden nie höher als ihr Nachbar. Sie ordnen sich dafür etwas kleiner neu an – oft passen dann zwei Figuren nebeneinander,
+   ohne dass sie deutlich schrumpfen. Von Hand gesetzte Größen (Ecke ziehen) bleiben unangetastet. */
+const ANGLEICHBAR = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "uhr", "geld", "zwanzigerfeld", "punktfeld", "malplushaus", "zauberdreieck", "zauberquadrat", "zahlengitter", "bruchteile", "wuerfelbau", "koerper"]);
+const SK_STUFEN = Array.from({ length: 16 }, (_, i) => Math.round((1 - i * .02) * 100) / 100); // 100 % … 70 %
+function angleichen(teile, c0) {
+  const koerper = r => r.h - (r.kopfH || 0);
+  // entschieden wird immer an der Aufgabenfassung, damit Aufgaben- und Lösungsblatt gleich aussehen
+  const cA = c0.loes ? { ...c0, loes: false } : c0;
+  const mess = (t, x = {}) => rendere(x.sk ? { ...t.b, sk: x.sk } : t.b, { ...ctxBaustein(cA, t.b, t.w), ...(x.hoehe ? { hoehe: x.hoehe } : {}) }, t.nr);
+  const hA = t => koerper(c0.loes ? mess(t) : t.r);
+  const frei = t => ANGLEICHBAR.has(t.b.typ) && !(+t.b.sk > 0) && !t.b.frei && hA(t) > 0;
+  const fest = teile.filter(t => !frei(t) && koerper(t.r) > 0), beweglich = teile.filter(frei);
+  if (!beweglich.length) return;
+  // Zielhöhe: der höchste feste Nachbar; stehen nur Rechenformate nebeneinander, der niedrigste von ihnen
+  const ziel = fest.length ? Math.max(...fest.map(hA)) : Math.min(...beweglich.map(hA));
+  for (const t of beweglich) {
+    const h0 = hA(t); let wahl = {}, h = h0;
+    if (h0 > ziel + 1) {
+      // erst die größte Stufe, bei der alles neben den Nachbarn passt; sonst die erste Stufe, ab der eine Figur mehr in eine Zeile passt
+      let best = null, sprung = null, vorher = h0;
+      for (const sk of SK_STUFEN.slice(1)) {
+        const r = mess(t, { sk }); if (r.eng) continue;
+        const hh = koerper(r);
+        if (hh <= ziel + 1) { best = { sk, h: hh }; break; }
+        if (!sprung && hh < vorher * .85) sprung = { sk, h: hh };
+        vorher = hh;
+      }
+      best = best || sprung;
+      if (best && best.h < h0 - 2) { wahl = { sk: best.sk }; h = best.h; }
+    }
+    // niedriger als der Nachbar: Zeilen über dessen Höhe verteilen, damit beide Seiten zusammen enden
+    if (fest.length && h < ziel - 3) {
+      const r = mess(t, { ...wahl, hoehe: ziel }), hh = koerper(r);
+      if (!r.eng && hh <= ziel + 1 && hh > h + .5) wahl = { ...wahl, hoehe: ziel };
+    }
+    if (wahl.sk || wahl.hoehe) {
+      const r = rendere(wahl.sk ? { ...t.b, sk: wahl.sk } : t.b, { ...ctxBaustein(c0, t.b, t.w), ...(wahl.hoehe ? { hoehe: wahl.hoehe } : {}) }, t.nr);
+      t.r = { ...r, angeglichen: wahl.sk || 1 };
+    }
+  }
+}
+
 /* Bausteine, die zwischen ihren Abschnitten über eine Seite umbrechen dürfen (Fließtext, Schreiblinien, Aufgabenlisten) */
 const TEILBAR = new Set(["umschreiben", "markieren", "text", "linien", "lesetext", "sachaufgabe", "aufgabe", "kasten", "tabelle", "fehlertext", "schreibplan", "lueckentext", "dosendiktat"]);
 /* ganzes Dokument auf Seiten verteilen */
@@ -308,6 +351,7 @@ function layoutEinfach(doc, o = {}) {
       }
       xx += w + ABSTAND;
     }
+    if (z.teile.length > 1) angleichen(z.teile, c0);
     // nebeneinander stehende Bausteine: Inhalte beginnen auf gleicher Höhe (unterschiedlich lange Anweisungen ausgleichen)
     if (z.teile.length > 1) {
       const mk = Math.max(...z.teile.map(t => t.r.kopfH || 0));

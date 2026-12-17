@@ -1056,6 +1056,12 @@ function raster0(n, w, zelleW, abstand = 6) {
   if (TX && !TX.rst && Array.isArray(TX.b?.items) && n === TX.b.items.length) TX.rst = { n, sp, zw, abstand, ax: ae, zeilen: Math.ceil(n / sp) };
   return { sp, zw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (zw + ae) + restVersatz(n, sp, i, zw + ae), z: Math.floor(i / sp) }) };
 }
+/* Zeilenabstand von Figuren-Rastern: steht der Baustein neben einem höheren Nachbarn (c.hoehe), verteilen sich die Zeilen
+   über dessen Höhe – höchstens bis zum dreifachen Abstand, damit nichts auseinanderfällt */
+function zeilenAbstand(c, d, zeilen, h, gap) {
+  if (!(c.hoehe > 0) || zeilen < 2 || d.frage) return gap;
+  return Math.max(gap, Math.min(gap * 3, (c.hoehe - zeilen * h) / (zeilen - 1)));
+}
 /* höchstens max je Zeile, aber gleichmäßig verteilt (5 bei max 4 → 3 je Zeile), ohne zusätzliche Zeile */
 const gleichVerteilt = (n, max) => Math.max(1, Math.ceil(n / Math.ceil(n / Math.max(1, max)))) || 1;
 /* Unvollständige letzte Zeile mittig setzen (5 bei 3 Spalten → die unteren 2 stehen in der Mitte) */
@@ -1289,5 +1295,5 @@ function rechne(a) {
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
 return { linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, leseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
-  anwAbgleich, anwEigenMerken, ANW_TEXTE, S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, teilWert, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
+  anwAbgleich, anwEigenMerken, ANW_TEXTE, S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, teilWert, raster, zeilenAbstand, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();
