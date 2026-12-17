@@ -93,12 +93,15 @@
     const { kl, kat, ziel } = ctx;
     const alle = eintraegeVon(kl, kat), sichtbar = alle.filter(passt);
     const mit = kat.unter.map(u => [u, sichtbar.filter(e => unterVon(e, kat) === u)]);
-    const leer = kat.unter.filter(u => !alle.some(e => unterVon(e, kat) === u));
+    const zs = window.Portal?.zsKlassenleben?.(kat.id) || [];
+    const leer = kat.unter.filter(u => !alle.some(e => unterVon(e, kat) === u) && !zs.some(([zu]) => zu === u));
+    const zsGr = kat.unter.map(u => [u, zs.filter(([zu]) => zu === u).map(x => x[1])]).filter(([, l]) => l.length);
     ziel.innerHTML = `
       <div class="kl-kopf"><img src="bilder/gestalten/${kat.id}.svg" alt=""><h1>${esc(kat.name)}</h1></div>
       ${alle.length ? filterLeiste(sichtbar.length) : ""}
       ${gruppenHtml(mit.filter(([, l]) => l.length), kat)}
       ${alle.length && !sichtbar.length ? `<div class="kl-nichts">Keine Idee passt zu diesen Filtern. <button class="kl-chip" data-zuruecksetzen>Filter aus</button></div>` : ""}
+      ${zsGr.length ? `<section class="kl-zs"><h2>Aus den Zeitschriften</h2>${zsGr.map(([u, l]) => `<h3 class="gs-gruppe">${esc(u)}</h3>${window.Portal.zsKarten(l)}`).join("")}</section>` : ""}
       ${leer.length ? `<div class="kl-leer${alle.length ? "" : " nur"}">${alle.length ? "<span>Noch leer</span>" : ""}${leer.map(u => `<b>${esc(u)}</b>`).join("")}</div>` : ""}`;
     ziel.onclick = klick;
   }

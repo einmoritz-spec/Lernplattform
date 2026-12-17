@@ -831,6 +831,7 @@ REIHEN = {
     "gs": ("Grundschule Sachunterricht", "sachunterricht"),
     "fm": ("Fördermagazin Grundschule", "foerder"),
     "pg": ("Praxis Grundschule", "fach"),
+    "gsm": ("Grundschulmagazin", "fach"),
 }
 ARTEN = {"Grundlagen", "Unterrichtsidee", "Leistung & Beurteilung", "Eltern", "Knobelei", "Magazin"}
 
@@ -846,6 +847,8 @@ def baue_zeitschriften(themen_ids):
         heft = {"id": pfad.stem, "reihe": reihe, "reihenname": REIHEN[reihe][0], "nr": kopf.get("nr", ""),
                 "heftnr": kopf.get("heftnr", ""), "jahr": kopf.get("jahr", ""), "titel": kopf.get("titel", ""),
                 "drive": kopf.get("drive", ""), "versatz": int(kopf.get("versatz", "0") or 0), "artikel": []}
+        if kopf.get("pdf"):      # mitgelieferte Lesefassung (Grundschulmagazin)
+            heft["pdf"] = kopf["pdf"]
         for block in re.split(r"^## ", rest, flags=re.M)[1:]:
             zeilen = block.strip().split("\n")
             teile = [t.strip() for t in zeilen[0].split("|")]
@@ -863,6 +866,14 @@ def baue_zeitschriften(themen_ids):
                     a["material"] = z[9:].strip()
                 elif z.startswith("autor:"):   # für das APA-Verzeichnis; „-“ = Beitrag ohne Autor:in
                     a["autor"] = z[6:].strip()
+                elif z.startswith("rubrik:"):   # Rubrik im Heft (Grundschulmagazin: Basisbeitrag, Kurzserie, DaZ …)
+                    a["rubrik"] = z[7:].strip()
+                elif z.startswith("ziele:"):    # weitere Orte: fd:<fach> Fach-Extrabereich, kl:<kategorie>/<unter>, lv:<merkmal>, jk:<jahreszeit>
+                    a["ziele"] = z[6:].split()
+                elif z.startswith("ki:"):       # Abbildungen laut Heft KI-generiert → nicht in Galerie/Bausteine
+                    a["ki"] = True
+                elif z.startswith("kv:"):       # gedruckte Seiten der Kopiervorlagen
+                    a["kv"] = [int(x) for x in re.findall(r"\d+", z[3:])]
                 elif z.startswith("druck:"):   # gedruckte Seiten, falls sie von „seite“/„bis“ abweichen (z. B. 25–27)
                     a["druck"] = z[6:].strip()
                 elif z.strip():

@@ -12,6 +12,10 @@
 .jp-info b{color:var(--tinte)}
 .jp-kopf .pl-knopf{height:38px}
 .jp-drucktitel{display:none}
+.jp-rund.an{background:var(--akzent-hell);color:var(--akzent)}
+.jp-vs{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-size:10.5px;font-weight:800;color:var(--hell);text-decoration:none;padding:2px 7px;border-radius:9px;background:color-mix(in srgb,var(--flaeche) 70%,transparent);pointer-events:auto}
+.jp-vs:hover{color:var(--akzent)}
+@media print{.jp-vs,#jpVorschlag{display:none!important}}
 .jp-rund{position:relative;width:38px;height:38px;border-radius:50%;border:0;background:var(--flaeche);color:var(--grau);display:grid;place-items:center;cursor:pointer}
 .jp-rund:hover{color:var(--tinte)}
 .jp-rund svg,.jp-dauer svg,.jp-ab-zu svg,.jp-ab-auf svg,.jp-ab-such svg,.jp-ab-t svg,.jp-hover svg,.jp-bp svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}

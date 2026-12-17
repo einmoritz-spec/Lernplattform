@@ -9,7 +9,7 @@
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   const ic = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.startsWith("<") ? d : `<path d="${d}"/>`}</svg>`;
-  const IC = { plus: ic("M12 5v14M5 12h14"), weg: ic("M6 6l12 12M18 6L6 18"), druck: ic("M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"),
+  const IC = { idee: ic("M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"), plus: ic("M12 5v14M5 12h14"), weg: ic("M6 6l12 12M18 6L6 18"), druck: ic("M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"),
     such: ic('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'), auf: ic("M7 17L17 7M9 7h8v8"), minus: ic("M5 12h14"), links: ic("M15 6l-6 6 6 6"),
     griff: ic('<circle cx="9" cy="6" r="1.2"/><circle cx="15" cy="6" r="1.2"/><circle cx="9" cy="12" r="1.2"/><circle cx="15" cy="12" r="1.2"/><circle cx="9" cy="18" r="1.2"/><circle cx="15" cy="18" r="1.2"/>'),
     haken: ic("M5 12.5l4.5 4.5L19 7"), einheit: ic('<path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/>'),
@@ -150,12 +150,23 @@
       const a = ab[f], pz = a ? Math.round(a.da.length / a.alle.length * 100) : 0;
       return `<button class="jp-kz ${f === mf ? "an" : ""}" data-f="${f}" style="--f:var(--${f})"><b>${FACH_KURZ[f]}</b>${a ? `<span class="jp-kz-b" data-tip="Lehrplan ${esc(a.land)}: ${a.da.length} von ${a.alle.length} Punkten abgedeckt"><i><i style="width:${pz}%"></i></i>${a.da.length}/${a.alle.length}</span>` : ""}</button>`;
     };
+    /* Vorschläge (nur eingeschaltet): in der ersten Schulwoche eines Monats ein kleiner Verweis auf Jahreskreis und Feste */
+    const JK = { 1: "Winter", 2: "Winter", 3: "Frühling", 4: "Frühling", 5: "Frühling", 6: "Sommer", 7: "Sommer", 8: "Sommer", 9: "Herbst", 10: "Herbst", 11: "Herbst", 12: "Winter" };
+    const zsJk = e.vorschlaege ? (window.Portal?.zsKlassenleben?.("jahreskreis") || []) : [];
+    const klJk = e.vorschlaege ? (C.Z.kl?.eintraege || []).filter(x => x.kategorie === "jahreskreis" || x.auch?.some(a => a[0] === "jahreskreis")) : [];
+    const ersteImMonat = new Set(); { let m = -1, erst = true; for (const z of sj.zeilen) { if (z.band) continue; const mm = +z.w.mo.slice(5, 7); if (mm !== m || erst) { m = mm; ersteImMonat.add(z.w.mo); if (erst) ersteImMonat.add("start:" + z.w.mo); erst = false; } } }
+    const vorschlag = w => {
+      if (!e.vorschlaege || !ersteImMonat.has(w.mo) || p.termine[w.mo]) return "";
+      const u = ersteImMonat.has("start:" + w.mo) ? "Schulfeste" : JK[+w.mo.slice(5, 7)];
+      const n = zsJk.filter(([x]) => x === u).length + klJk.filter(x => (x.kategorie === "jahreskreis" ? x.unter : x.auch.find(a => a[0] === "jahreskreis")[1]) === u).length;
+      return n ? `<a class="jp-vs" href="#/gestalten/klassenleben/jahreskreis" data-tip="${n} Ideen unter Jahreskreis und Feste">${esc(u === "Schulfeste" ? "Schulstart" : u)} · ${n}</a>` : "";
+    };
     const zeile = z => {
       if (z.band) return `<div class="jp-band" style="top:${z.y}px;height:${z.h}px"><b>${esc(z.name)}</b><span>${z.zeit ? (z.zeit[0] === z.zeit[1] ? kurz(z.zeit[0]) : `${kurz(z.zeit[0])} – ${kurz(z.zeit[1])}`) : `${kurz(z.von.mo)} – ${kurz(z.bis.tage[4].s)}`}</span></div>`;
       const w = z.w, frei = w.tage.filter(t => t.frei && (t.ferien || t.feiertag));
       return `<div class="jp-z ${w.mo === heuteMo ? "jetzt" : ""}" style="top:${z.y}px;height:${z.h}px" data-woche="${w.mo}">
         <button class="jp-w" data-wmenue="${w.mo}"><b>KW ${w.kw}</b><span>${w.mo === heuteMo ? "heute" : kurz(w.mo)}</span>${frei.length ? `<i class="jp-frei" data-tip="${esc(frei.map(t => `${t.n} ${kurz(t.s)}: ${t.feiertag || t.ferien}`).join(" · "))}">${frei.length === 1 ? frei[0].n : frei.length + " T."} frei</i>` : ""}</button>
-        <div class="jp-t" contenteditable="plaintext-only" data-termin="${w.mo}" spellcheck="true">${esc(p.termine[w.mo] || "")}</div></div>`;
+        <div class="jp-t" contenteditable="plaintext-only" data-termin="${w.mo}" spellcheck="true">${esc(p.termine[w.mo] || "")}</div>${vorschlag(w)}</div>`;
     };
     /* Ablage: noch nicht eingeplante Themen des gewählten Fachs, Lehrplan-Lücken */
     const geplant = new Set(p.eintraege.map(x => x.thema));
@@ -181,6 +192,7 @@
         <div class="jp-info"><b>${schulwochen}</b> Schulwochen · ${kurz(iso(sj.start))}${sj.start.getFullYear()} – ${kurz(iso(sj.ende))}${sj.ende.getFullYear()}</div>
         <a class="pl-s jp-s" href="#" data-buch="ref-hsk-planung-von-unterricht|20" data-tip="Langzeitplanung = Stoffverteilungsplan: Ferien, jahreszeitliche Abhängigkeiten, aufeinander aufbauende Themen, außerschulische Lernorte, Leistungsüberprüfung – ein Anstrich im Lehrplan ist nicht eine Stunde (Fachseminar HSK)">S. 20</a>
         ${hz ? `<button class="pl-knopf" id="jpHeute">Heute</button>` : ""}
+        <button class="jp-rund ${e.vorschlaege ? "an" : ""}" id="jpVorschlag" data-tip="${e.vorschlaege ? "Vorschläge zur Jahreszeit ausblenden" : "Vorschläge zur Jahreszeit einblenden"}">${IC.idee}</button>
         <button class="jp-rund" id="jpDruck" data-tip="Drucken / PDF">${IC.druck}</button>
       </div>
       <h2 class="jp-drucktitel">Jahresplan ${esc(k.name)} · ${e.jahr}/${String(e.jahr + 1).slice(2)}</h2>
@@ -210,6 +222,7 @@
     $("#jpLand", el).onchange = ev => { e.land = ev.target.value; speichern(); zeichne(); };
     $("#jpJahr", el).onchange = ev => { e.jahr = +ev.target.value; gescrollt = false; speichern(); zeichne(); };
     $("#jpHeute", el)?.addEventListener("click", () => { const hz = sj.zeilen.find(z => !z.band && z.w.mo === iso(montag(new Date()))); if (hz) tab.scrollTo({ top: Math.max(0, hz.y - WH * 2), behavior: "smooth" }); });
+    $("#jpVorschlag", el).onclick = async () => { e.vorschlaege = !e.vorschlaege; speichern(); if (e.vorschlaege && !C.Z.kl) { try { C.Z.kl = await fetch("daten/klassenleben.json").then(r => r.json()); } catch { } } const y = tab.scrollTop; zeichne(); $("#jpTab", el).scrollTop = y; };
     $("#jpDruck", el).onclick = () => { document.body.classList.add("jp-drucken"); const weg = () => { document.body.classList.remove("jp-drucken"); removeEventListener("afterprint", weg); }; addEventListener("afterprint", weg); setTimeout(() => print(), 50); };
     const fachWahl = f => { e.mFach = f; speichern(); const y = tab.scrollTop; zeichne(); $("#jpTab", el).scrollTop = y; };
     $("#jpMFach", el).onclick = ev => { const b = ev.target.closest("button"); if (b) fachWahl(b.dataset.f); };
