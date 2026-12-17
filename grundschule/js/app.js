@@ -337,8 +337,11 @@ async function zeigeThema(fach, id) {
   const kmkRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "kmk" && planAn(r.land, r.key));
   const prRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "pr" && planAn(r.land, r.key)).sort((a, b) => prRang(a.k.id) - prRang(b.k.id));
 
+  const bvListe = []; { const g = new Set(); for (const b of t.bilder || []) if (b.src && !g.has(b.src)) { g.add(b.src); bvListe.push({ gross: b.src, klein: kleinBild(b.src), t: (b.titel || "").trim() }); } }
+  const bvOben = bvListe.length >= 5;
   const teile = [];
   for (const key of ABSCHNITT_REIHE) {
+    if (key === "bilder" && bvOben) continue;
     if (key === "aufgaben") teile.push({ key, html: `<div class="vorschlaege" id="vorschlaege"><div class="vs-raster">${'<div class="vk leer"></div>'.repeat(4)}</div></div>` });
     else if (key === "werkzeug" && t.werkzeuge.length) teile.push({ key, html: `<div id="werkzeuge"></div>` });
     else if (key === "wortschatz" && t.wortschatz.length)
@@ -379,12 +382,13 @@ async function zeigeThema(fach, id) {
     <div class="notiz" id="notiz"><textarea placeholder="Eigene Notizen zu diesem Thema …">${esc(notiz)}</textarea></div>
     <div class="mit-leiste thema-seite ${Z.leisteZu ? "zu" : ""}" id="mitLeiste">
       <nav class="seitenleiste" id="leiste"></nav>
-      <div class="inhalt">${teile.map((s, i) => `
+      <div class="inhalt">${bvOben ? '<div class="bv-slot"></div>' : ""}${teile.map((s, i) => `
         <section class="abschnitt" id="a-${s.key}${s.land ? "-" + s.land : ""}" data-key="${s.key}" data-name="${esc(ABSCHNITT_NAME[s.key] + (s.land ? " " + LAENDER[s.land][1] : ""))}">
           <h2>${ABSCHNITT_NAME[s.key]}${s.land ? `<span class="land">${LAENDER[s.land][1]}</span>` : ""}${s.key === "quellen" ? `<span class="h2-zusatz">APA</span><button class="knopf leise" id="quKopie">${ICON.kopie}<span>Kopieren</span></button>` : ""}</h2>${s.html}</section>`).join("")}
       </div>
     </div>`;
 
+  if (bvOben) bildViewer($(".bv-slot"), bvListe);
   if (t.werkzeuge.length && window.Werkzeuge) {
     const box = $("#werkzeuge");
     for (const w of t.werkzeuge) Werkzeuge.zeige(w, box);
@@ -427,7 +431,6 @@ async function zeigeThema(fach, id) {
   });
   ideenKacheln();
 
-  bildViewer();
   $$(".bilder figure").forEach(f => {
     f.onclick = () => lupe(f.querySelector("img").dataset.gross || f.querySelector("img").src, f.querySelector("figcaption")?.firstChild?.textContent || f.querySelector("figcaption")?.textContent);
     const img = f.querySelector("img");
@@ -1218,15 +1221,9 @@ async function blattUebernehmen() {
   }
   try { localStorage.removeItem("gsp.blatt"); } catch {}
 }
-/* Bildbetrachter: ab 5 Bildern im Abschnitt „Bilder“ ein großes Bild mit Beschriftung, darunter Leiste mit allen Bildern (Raster-Knopf links) */
-function bildViewer() {
-  $$(".bilder").forEach(box => {
-    const figs = [...box.querySelectorAll(":scope > figure.bild")];
-    if (figs.length < 5 || figs.some(f => f.dataset.leer)) return;
-    const B = figs.map(f => {
-      const im = f.querySelector("img"), c = f.querySelector("figcaption");
-      return { gross: im.dataset.gross || im.getAttribute("src"), klein: im.getAttribute("src"), t: (c?.textContent || "").trim() };
-    });
+/* Bildbetrachter oben auf der Themenseite (ab 5 Bildern): großes Bild mit Beschriftung, darunter Leiste mit allen Bildern (Raster-Knopf links) */
+function bildViewer(box, B) {
+  {
     const v = document.createElement("div"); v.className = "bviewer"; v.tabIndex = 0;
     v.innerHTML = `<div class="bv-buehne"><button class="bv-pf l" aria-label="Zurück" data-tip="Zurück (←)">‹</button><img class="bv-bild" alt=""><button class="bv-pf r" aria-label="Weiter" data-tip="Weiter (→)">›</button></div>
       <div class="bv-raster" hidden>${B.map((b, i) => `<button data-i="${i}" title="${esc(b.t)}"><img src="${esc(b.klein)}" alt="" loading="lazy"></button>`).join("")}</div>
@@ -1258,7 +1255,7 @@ function bildViewer() {
       e.preventDefault(); e.stopImmediatePropagation(); zeig(i + (e.key === "ArrowRight" ? 1 : -1));
     }, true);
     zeig(0);
-  });
+  }
 }
 
 function zeigeGalerie() {
