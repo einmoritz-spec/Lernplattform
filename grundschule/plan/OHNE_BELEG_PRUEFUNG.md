@@ -20,7 +20,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - **Mathe fertig** (39 Dateien, 442 Stellen: 5 belegt, 43 korrigiert/umformuliert und belegt, 394 gestrichen). Gestrichen wurden vor allem
   allgemeine „Weitere Ideen“, Spiele, Differenzierungs-Stichpunkte und „Typische Fehler“ ohne Quelle; Sachinfo-Aussagen wurden,
   wo möglich, mit Heften (Volltext), PIKAS/primakom/Mahiko, Matherad, Padberg & Wartha oder neuen Web-Quellen belegt.
-- **Offen:** Deutsch (23 Dateien), Sachunterricht (32 + `arten/…/pflanzen.md`), Schulgarten (20), Werken (20) – Stand jederzeit mit
+- **Deutsch fertig** (23 Dateien, 235 Stellen: 2 belegt, 22 korrigiert/umformuliert und belegt, 211 gestrichen). Sachinfo-Absätze wurden mit Duden (gsg, gwb, ssf), Handreichungen (hgr, sks), Heften und neuen Web-Quellen belegt (Amtliches Regelwerk 2024 `rdrreg`, Duden das/dass, BGG § 6, OVGU Niederdeutsch); Listen ohne Quelle (Weitere Ideen, Spiele, Differenzierung, Typische Fehler) gestrichen. Zusätzlich (keine Ohne-Beleg-Stelle, auf Moritz' Hinweis): Dehnungs-h in `doppelkonsonant-dehnung` präzisiert – das h „dehnt“ nichts, steht nur vor l/m/n/r und dort nicht immer (Regelwerk § 8); silbeninitiales h als Fachbegriff ergänzt.
+- **Offen:** Sachunterricht (32 + `arten/…/pflanzen.md`), Schulgarten (20), Werken (20) – Stand jederzeit mit
   `python3 tools/ohne_beleg.py`.
 - **Vorgehen je Datei** (so wurde Mathe gemacht):
   1. `python3 tools/ohne_beleg.py inhalte/<fach>/<datei>.md` – Stellen mit Abschnitt.
