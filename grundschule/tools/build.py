@@ -430,6 +430,69 @@ STECK_ALLE = []
 SPIEL_FELDER = ("bild", "kurz", "dauer", "gruppe", "material", "blatt")
 
 
+MONATE = ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "dezember"]
+
+
+def pflanzenfinder(zeilen):
+    """:::pflanzenfinder … ::: – Pflanzentabellen (### Gruppe [[beleg]], Einleitung, Tabelle | Pflanze | Pollen | Nektar |
+    Blütezeit | Licht | Topf | Hinweis |, „Hinweis zu * (Name): …“) als Daten für js/pflanzenfinder.js.
+    Inhalt bleibt wörtlich; nur Blütezeit, Licht und Punkte werden zusätzlich maschinenlesbar abgelegt."""
+    gruppen, pflanzen, g, text = [], [], None, []
+    fuss = {}
+    for z in zeilen:
+        z = z.strip()
+        if z.startswith("### "):
+            m = re.match(r"^### (.*?)\s*((?:\[\[.+?\]\]\s*)*)$", z)
+            g = {"t": m.group(1).strip(), "beleg": inline(m.group(2).strip()), "intro": ""}
+            gruppen.append(g); text = []; continue
+        if z.startswith("|"):
+            if g is not None and text:
+                g["intro"] = inline(" ".join(text)); text = []
+            zellen = [x.strip() for x in z.strip("|").split("|")]
+            if zellen[0] in ("Pflanze",) or re.match(r"^[\s:-]+$", zellen[0]):
+                continue
+            if len(zellen) != 7:
+                FEHLER.append(f"Pflanzenfinder: Zeile mit {len(zellen)} Spalten: {z[:60]}"); continue
+            name_l, pol, nek, bl, licht, topf, hinw = zellen
+            mn = re.match(r"^\*\*(.+?)\*\*\s*(?:\*(.+?)\*)?\s*$", name_l)
+            if not mn:
+                FEHLER.append(f"Pflanzenfinder: Name nicht lesbar: {name_l}"); continue
+            mb = re.findall(r"(" + "|".join(MONATE) + r")", bl.lower())
+            if not mb:
+                FEHLER.append(f"Pflanzenfinder: Blütezeit nicht lesbar: {bl}"); continue
+            stern = hinw.rstrip().endswith("*")
+            basis = hinw.rstrip().rstrip("*").rstrip()
+            sp = ""
+            ms = re.search(r"\s*Spezialisten:\s*(.+?)\.?\s*$", basis)
+            if ms:
+                sp, basis = ms.group(1), basis[:ms.start()].rstrip()
+            pflanzen.append({"n": mn.group(1), "l": mn.group(2) or "", "g": len(gruppen) - 1,
+                             "p": pol.count("●"), "k": nek.count("●"),
+                             "b": [MONATE.index(mb[0]) + 1, MONATE.index(mb[-1]) + 1], "bt": bl,
+                             "li": [int(w in [x.strip() for x in licht.split(",")]) for w in ("Sonne", "Halbschatten", "Schatten")],
+                             "t": int(topf == "ja"),
+                             "h": inline(basis),
+                             "sp": [x.strip() for x in re.split(r",\s*", sp) if x.strip()], "stern": int(stern)})
+            continue
+        mf = re.match(r"^Hinweis zu \* \((.+?)\):\s*(.+)$", z)
+        if mf:
+            fuss[mf.group(1).strip()] = inline(mf.group(2)); continue
+        if z and g is not None:
+            text.append(z)
+    if g is not None and text and not g["intro"]:
+        g["intro"] = inline(" ".join(text))
+    for pf in pflanzen:
+        if pf["stern"]:
+            name_kurz = re.sub(r"^\(.*?\)\s*", "", pf["n"])
+            f = next((v for k, v in fuss.items() if re.sub(r"^\(.*?\)\s*", "", k) == name_kurz or k == pf["n"]), "")
+            if not f:
+                FEHLER.append(f"Pflanzenfinder: Hinweis zu * fehlt für {pf['n']}")
+            pf["fuss"] = f
+        del pf["stern"]
+    js_ = json.dumps({"gruppen": gruppen, "pflanzen": pflanzen}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return f'<div class="pflanzenfinder"><script type="application/json">{js_}</script></div>'
+
+
 def spiel_karte(kopf, zeilen):
     """:::spiel id | Titel [[hne 1–2]] – Felder (bild, kurz, dauer, gruppe, material, blatt …), danach Markdown mit ### Ziel, ### Ablauf …
     Raster-Karte mit Bild; der ganze Inhalt steckt in einem <template> und öffnet als Pop-up (js/app.js, spielAuf)."""
@@ -485,6 +548,7 @@ def md(text):
     rezept_zeilen = None
     spiel_zeilen = None
     spiel_puffer = []
+    pf_zeilen = None
 
     def flush_spiel():
         if spiel_puffer:
@@ -586,6 +650,15 @@ def md(text):
     for raw in text.split("\n"):
         line = raw.rstrip()
         s = line.strip()
+        if pf_zeilen is not None:
+            if s == ":::":
+                out.append(pflanzenfinder(pf_zeilen)); pf_zeilen = None
+            else:
+                pf_zeilen.append(line)
+            continue
+        if s == ":::pflanzenfinder":
+            flush_para(); flush_liste(); flush_tabelle(); flush_steck()
+            pf_zeilen = []; continue
         if spiel_zeilen is not None:
             if s == ":::":
                 spiel_puffer.append(spiel_karte(*spiel_zeilen)); spiel_zeilen = None
