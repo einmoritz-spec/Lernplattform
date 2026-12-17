@@ -84,6 +84,15 @@
       if (verlag) r.push(" " + punkt(verlag));
       return eintrag(kopf, r, a.url || "");
     }
+    /* Zeitschriftenbeitrag: Autor (Jahr). Beitrag. *Zeitschrift*, *Jg.*(Heft), x–y. URL */
+    if (a.zs) {
+      const z = a.zs, jg = z.jg ? kursiv(String(z.jg)) : "", heft = z.heft ? `(${z.heft})` : "";
+      const r = [jahr(a.jahr ?? b.jahr), " ", normal(punkt(t)), " ", kursiv(z.name)];
+      if (jg || heft) r.push(", ", jg || "", heft);
+      if (z.seiten) r.push(", " + seiten(z.seiten));
+      r.push(".");
+      return eintrag(wer, r, a.url || "");
+    }
     /* Beitrag in einem Sammelband: Autor (Jahr). Beitrag. In Hrsg. (Hrsg.), *Buch* (S. x–y). Verlag. */
     if (a.in) {
       const hg = (a.in.hrsg || []).map(n => { const [nn, vn] = n.split(/,\s*/); return vn ? vn + " " + nn : nn; }).join(", ");

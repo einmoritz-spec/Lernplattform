@@ -84,6 +84,10 @@
     else if (a.org) wer = [a.org + (a.hrsg ? " (Hrsg.)" : "")];
     else { const ps = APA.personen(a.autoren || b.autoren || ""); wer = ps.length ? [...personen(ps), a.hrsg ? " (Hrsg.)" : ""] : []; }
     const k = kurzBuch(b);
+    if (a.zs) {
+      const z = a.zs, nr = [z.jg ? z.jg + " " : "", jahrVon(jahr) ? `(${jahrVon(jahr)})` : "", z.heft ? `, Nr.${NB}${z.heft}` : ""].join("");
+      return eintrag([...wer, ": ", t, punkt(t), " In: ", kursiv(z.name), " ", nr, z.seiten ? `, S.${NB}${seiten(z.seiten)}` : ""], a.url || "", k);
+    }
     if (a.in) {
       const hg = personen((a.in.hrsg || []).map(String));
       return eintrag([...wer, ": ", t, punkt(t), " In: ", ...hg, hg.length ? " (Hrsg.): " : "", kursiv(titel(a.in.titel)), ". ", erschienen(verlag, ort, jahr), a.in.seiten ? `, S.${NB}${seiten(a.in.seiten)}` : ""], a.url || "", k);
