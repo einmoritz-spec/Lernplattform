@@ -6,7 +6,7 @@ kurz: Obstbäume pflanzen, schneiden und ernten, Beerenobst anbauen, Sorten verk
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-ges
 bild: schulgarten/apfelbaum.svg
 laender: th
-buch: lkb 97–105 | mat 4.15, 4.16, 4.17, 4.18, 4.25 | gaf 20–23, 34–37
+buch: lkb 97–105 | mat 4.15, 4.16, 4.17, 4.18, 4.25 | gaf 20–23, 34–37 | slkern 1
 schlagworte: Obst, Apfel, Birne, Kirsche, Obstbaum, Hochstamm, Spindel, Unterlage, Veredelungsstelle, Pflanzschnitt, Erziehungsschnitt, Befruchtersorte, Fremdbestäubung, Sortenverkostung, Erdbeere, Himbeere, Brombeere, Johannisbeere, Stachelbeere, Beerenobst, Vitamin C, Streuobst, Obstbaumschnitt
 ---
 ## Sachinfo
@@ -151,7 +151,7 @@ Art: Die Rote
 Latein: Ribes rubrum
 bild: schulgarten/fibel/rote-johannisbeere.webp
 gruppe: Beerenobst
-Erntezeit: ab etwa dem Johannistag (24. Juni) bis August, je nach Sorte [[ohne Beleg]]
+Erntezeit: ungefähr ab dem Johannistag am 24. Juni
 Standort: hell, verträgt aber auch Schatten
 Boden: locker, tiefgründig
 Text: Die Rote Johannisbeere ist wegen ihrer Früchte eine beliebte Gartenpflanze. Weiß, schwarz oder rot – die Johannisbeere gibt es in verschiedenen Varianten. Sie mag relativ trockene und humusreiche Böden. Und sie mag Sonne. Je mehr Sonne, desto mehr rote Beeren. Diese sind sehr gesund, da sie viel Vitamin C enthalten, aber auch reichlich Mineral- und Ballaststoffe. Doch woher haben die Beeren eigentlich ihren Namen? Ganz einfach: Sie erreichen ungefähr ab dem Johannistag am 24. Juni ihre optimale Reife. Die Früchte der Schwarzen Johannisbeere enthalten übrigens noch mehr Vitamin C.
@@ -248,7 +248,7 @@ Wissenswert: Rund 20 Kilo werden durchschnittlich pro Person und Jahr in Deutsch
 - Obstbäume pflanze man im Frühjahr nach dem Austrieb. Beste Zeit ist der Herbst. [[lkb 99]]
 - Ein Baumpfahl sei überflüssig. Spindeln brauchen immer einen Pfahl. [[lkb 99]]
 - Schadstellen faulten nur an der einen Frucht. Fäulnis greift auf andere Früchte über. [[lkb 100]]
-- Ein Apfel wird zum Pflücken abgerissen. [[ohne Beleg]]
+- Ein Apfel wird zum Pflücken abgerissen: Die Frucht anheben, den Stiel mit dem Finger andrücken und vorsichtig abdrehen; reißt der Fruchtstiel aus, können Schäden entstehen, die zu baldiger Fäulnis führen. [[slkern 1]]
 
 ## Bilder
 ![Hochstamm und Spindelbusch im Vergleich](schulgarten/obst/hochstamm-spindel.webp)
@@ -300,13 +300,10 @@ Vier Sorten mit je sechs Pflanzen anbauen und im nächsten Jahr nach Geschmack, 
 - **Beeren am Wegrand pflanzen** und direkt naschen. [[lkb 102]]
 - **Erdbeersorten testen** und das Beet nach drei Jahren umziehen. [[lkb 103]]
 - **Wie viel Vitamin C?** Die Werte aus der Tabelle vergleichen. [[lkb 102]]
-- **Baumpatenschaft:** einen Obstbaum ein Jahr beobachten und fotografieren. [[ohne Beleg]]
-- **Apfel aufschneiden:** Kerngehäuse, Kerne, Stern entdecken. [[ohne Beleg]]
+- **Baumpatenschaft:** einen Obstbaum von der Knospe über die Blüte bis zur Frucht beobachten; ausgewählte Knospen mit Wollfäden markieren, wiederholt beobachten, zeichnen oder fotografieren. [[lkb 149]]
 
 ## Spiele und Methoden
 - **Blindverkostung** der Apfelsorten mit Nummern und Zahnstochern. [[mat 4.15]]
-- **Beeren-Memory** mit Früchten und Blüten. [[ohne Beleg]]
-- **Vitamin-C-Wettlauf:** Früchte nach Vitamin-C-Gehalt ordnen. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten, beschriftete Zeichnung eines Obstbaums, Wörterkasten.

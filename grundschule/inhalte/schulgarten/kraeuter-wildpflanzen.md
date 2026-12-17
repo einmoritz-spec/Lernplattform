@@ -205,7 +205,6 @@ Art: Die
 Latein: Mentha x piperita
 bild: schulgarten/fibel/pfefferminze.webp
 gruppe: Küchenkräuter
-Ernte: laufend vom Frühjahr bis in den Herbst [[ohne Beleg]]
 Standort: hell, sonnig bis Halbschatten
 Boden: sandig
 Text: Wichtigster Inhaltsstoff der Pfefferminze ist das Menthol. Es ist vermehrt in den älteren Blättern zu finden. Es gibt unendlich viele Variationen: von der Ananasminze über Erdbeerminze bis hin zu Schokoladen- oder Orangenminze. Der Klassiker ist jedoch die Pfefferminze. Kleiner Tipp: Pfefferminze verbreitet sich ziemlich gerne im ganzen Garten. Daher ist eine Wurzelsperre oder das Auspflanzen im Topf empfehlenswert, sollte im Beet nicht genügend Platz für das Wachstumswunder vorhanden sein. In arabischen und nordafrikanischen Ländern ist Pfefferminztee ein Nationalgetränk.
@@ -331,7 +330,7 @@ Symptome: u. a. Herzrhythmusstörungen, Übelkeit, Sehstörungen, Halluzinatione
 :::
 
 ## Typische Fehler
-- Alle grünen Blätter mit gutem Duft seien essbar. [[ohne Beleg]]
+- Alle grünen Blätter mit gutem Duft seien essbar: Pflanzen nur essen, wenn man sie sicher kennt. [[bfrgp 1]]
 - Unkraut sei nutzlos. Das Buch sieht in Wildpflanzen Bioindikatoren und Nahrung für Insekten. [[lkb 118–119]]
 - Giftpflanzen müsse man aus dem Garten entfernen. Das Buch hält das für wenig sinnvoll. [[lkb 115]]
 - Pfefferminze sei eine ursprünglich wild vorkommende Art. [[mat 4.9]]
@@ -377,7 +376,7 @@ Nur den oberen Teil großer Brennnesseln an der Spitze anfassen, die Blätter zw
 Bodenproben aus dem Garten in Töpfe füllen, regelmäßig, aber nicht zu stark gießen und anfangs mit einer Plastiktüte abdecken. Beobachten, welche Wildpflanzen keimen.
 
 ### Standortmessung an der Kräuterspirale
-An heißen Sommertagen Temperatur und Feuchte an verschiedenen Stellen der Spirale messen und vergleichen. [[ohne Beleg]]
+An heißen Sommertagen Temperatur und Feuchte an verschiedenen Stellen der Spirale messen und vergleichen: Die kleinräumig variierenden Temperatur- und Feuchteverhältnisse lassen sich dann am besten erfassen und zeigen, wie eine Pflanze von ihrem Standort abhängt. [[lkb 93]]
 
 ## Rezepte
 :::rezept Süppchen gefällig? (Brennnessel-Giersch-Suppe) [[mat gaf:1]]
@@ -396,8 +395,7 @@ gruppe: Warme Gerichte
 - **Wildpflanzen als Zeigerpflanzen** deuten und Saatreihen beschildern. [[lkb 118]]
 - **Giftpflanzen kennenlernen,** ggf. ein klar begrenzter, gut beschilderter Giftpflanzengarten. [[lkb 116]]
 - **Wildpflanzenbeet** mit einheimischen Arten anlegen. [[lkb 119]]
-- **Kräuter-Duftkissen** füllen. [[ohne Beleg]]
-- **Wildkräuter-Steckbriefe.** [[ohne Beleg]]
+- **Wildkräuter-Steckbriefe** schreiben und den Garten damit beschildern. [[lkb 143]]
 
 ### Aus der Gartenfibel [[gaf 39]]
 - **Süppchen gefällig? (für vier Personen):** Eine Zwiebel und drei Knoblauchzehen abziehen, würfeln und in etwas Olivenöl andünsten. 400 Gramm gewaschene Brennnesseln und 100 Gramm Gierschblätter hinzugeben und dünsten. Ein Kilogramm geschälte und geschnittene Kartoffeln dazugeben, mit Wasser auffüllen, bis sie bedeckt sind. Etwas Salz nicht vergessen. Bei niedriger Hitze köcheln lassen, bis die Kartoffeln gar sind. Anschließend pürieren sowie mit Salz und Pfeffer abschmecken. Auf dem Teller noch mit einem Crème-fraîche-Tupfer dekorieren. Fertig!
@@ -405,8 +403,6 @@ gruppe: Warme Gerichte
 ## Spiele und Methoden
 - **Duft-Memory** mit Döschen. [[mat 4.8]]
 - **Kräuter-Raten mit verbundenen Augen.** [[mat 4.8]]
-- **Wildkräuter-Bingo.** [[ohne Beleg]]
-- **Wer bin ich? (Kräuterrätsel).** [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten der Kräuter, Wörterkasten, fertig beschriftete Kräuterspirale.

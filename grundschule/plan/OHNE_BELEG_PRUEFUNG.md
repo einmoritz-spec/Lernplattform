@@ -21,7 +21,12 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
   allgemeine „Weitere Ideen“, Spiele, Differenzierungs-Stichpunkte und „Typische Fehler“ ohne Quelle; Sachinfo-Aussagen wurden,
   wo möglich, mit Heften (Volltext), PIKAS/primakom/Mahiko, Matherad, Padberg & Wartha oder neuen Web-Quellen belegt.
 - **Deutsch fertig** (23 Dateien, 235 Stellen: 2 belegt, 22 korrigiert/umformuliert und belegt, 211 gestrichen). Sachinfo-Absätze wurden mit Duden (gsg, gwb, ssf), Handreichungen (hgr, sks), Heften und neuen Web-Quellen belegt (Amtliches Regelwerk 2024 `rdrreg`, Duden das/dass, BGG § 6, OVGU Niederdeutsch); Listen ohne Quelle (Weitere Ideen, Spiele, Differenzierung, Typische Fehler) gestrichen. Zusätzlich (keine Ohne-Beleg-Stelle, auf Moritz' Hinweis): Dehnungs-h in `doppelkonsonant-dehnung` präzisiert – das h „dehnt“ nichts, steht nur vor l/m/n/r und dort nicht immer (Regelwerk § 8); silbeninitiales h als Fachbegriff ergänzt.
-- **Offen:** Sachunterricht (32 + `arten/…/pflanzen.md`), Schulgarten (20), Werken (20) – Stand jederzeit mit
+- **Schulgarten fertig** (20 Dateien, 121 Stellen: 11 belegt, 36 korrigiert/angepasst und belegt, 74 gestrichen). Belegt vor allem mit
+  Lehnert/Köhler/Benkowitz (lkb, Seiten = gedruckte Seiten, PDF-Seite = Seite − 1), Gartenfibel, Bienenlexikon, BZfE-Milchforscher (Hygiene)
+  und neuen Web-Quellen (UBA-Kompostfibel, NABU, RiSU, Lexikon der Biologie, LANUV, LfL, BfN-Schriften 731, Sächs. Landesanstalt).
+  Der Materialband (mat) liegt nicht als PDF vor und ließ sich nicht durchsuchen. RiSU- und BfN-Seiten stammen aus WebFetch
+  (kmk.org und der BfN-PDF sind für curl gesperrt) und konnten nicht am PDF gegengeprüft werden.
+- **Offen:** Sachunterricht (32 + `arten/…/pflanzen.md`), Werken (20; teilweise begonnen) – Stand jederzeit mit
   `python3 tools/ohne_beleg.py`.
 - **Vorgehen je Datei** (so wurde Mathe gemacht):
   1. `python3 tools/ohne_beleg.py inhalte/<fach>/<datei>.md` – Stellen mit Abschnitt.
@@ -151,6 +156,15 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | werken | schneiden-kleben.md | 14 | 0 | 4 | 10 |
 | werken | buchbinden.md | 13 | 0 | 4 | 9 |
 | werken | energie-kraftwerk.md | 15 | 0 | 3 | 12 |
+| schulgarten | gartenarten.md | 6 | 0 | 1 | 5 |
+| schulgarten | gartengeraete.md | 5 | 0 | 1 | 4 |
+| schulgarten | gartenjahr-klima.md | 6 | 0 | 4 | 2 |
+| schulgarten | gemueseanbau.md | 10 | 2 | 3 | 5 |
+| schulgarten | kraeuter-wildpflanzen.md | 7 | 2 | 1 | 4 |
+| schulgarten | lebensraeume-biotope.md | 3 | 0 | 1 | 2 |
+| schulgarten | nuetzlinge.md | 9 | 1 | 3 | 5 |
+| schulgarten | obst-beeren.md | 6 | 0 | 3 | 3 |
+| schulgarten | schulgarten-gestalten.md | 5 | 0 | 1 | 4 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -207,6 +221,12 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | suvast | Suva: Stromschlag | energie-kraftwerk, stromkreis-modell |
 | dbstrom | Deutsche Bahn: Vorsicht Strom! | energie-kraftwerk |
 | dbsich | Deutsche Bahn: Sicher unterwegs | energie-kraftwerk |
+| lanuvns | LANUV NRW (2022): Methodik-Papier Niederschlagssumme (Klimaatlas) | gartenjahr-klima |
+| nabkg | NABU: Gärtnern unter neuen Klimabedingungen | gartenjahr-klima |
+| splsk | Lexikon der Biologie (Spektrum, 1999): Sproßknolle | gemueseanbau |
+| bfn731 | Nehring & Rabitsch (2025): Gebietsfremde Gefäßpflanzen in Deutschland (BfN-Schriften 731) | lebensraeume-biotope |
+| lflsf | LfL Bayern (2024): Schwebfliegen in der Agrarlandschaft | nuetzlinge |
+| slkern | Wilcke (2006), Sächs. Landesanstalt für Landwirtschaft: Lagerung von Kernobst | obst-beeren |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -236,6 +256,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - werken/saegen-feilen-schleifen.md: Schleifstaub „mit Handfeger“ entfernen – Tische und Boden mit einem Staubsauger (Klasse M) reinigen (LI Hamburg; RiSU: Staub nicht aufkehren).
 - werken/schneiden-kleben.md: Handhebelschere „Lehrplan 2026, Kl. 3/4“ – der Lehrplan nennt sie (fakultativ) nur für Klassenstufe 4.
 - werken/schneiden-kleben.md: „Lösemittelhaltige Kleber gehören nicht in die Grundschule“ – die Handreichung setzt Alleskleber ein (Gefahrstoffverordnung beachten); laut GUV-SI 8037 nur mit ausreichender Lüftung und sofort verschließen.
+- schulgarten/gemueseanbau.md: Tabelle „Gemüse nach Pflanzenteilen“: Radieschen und Rote Bete als „Wurzel“ – botanisch Hypokotylknollen (Lexikon der Biologie: Sproßknolle i. w. S.); jetzt die Einteilung des Buchs (Wurzel- und Sprossgemüse, Blatt-, Fruchtgemüse).
+- schulgarten/schulgarten-gestalten.md: Beetbreite „höchstens etwa 1,20 m“ – das Buch nennt für Schulbeete die doppelte Armlänge der Schüler (bei Grundschulkindern weniger); jetzt Buchwortlaut.
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -1453,3 +1475,81 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Energiespar-Plakat** für die Klasse (BNE).
 - Unterrichtsideen / Weitere Ideen: - **Recherche** zu Windrädern oder Solaranlagen in der Nähe (MB); Exkursion zu einem Windpark oder Wasserkraftwerk.
 - Unterrichtsideen / Weitere Ideen: - **Rollenspiel:** Die Reise eines Stromteilchens vom Kraftwerk zur Lampe.
+### schulgarten/gartenarten.md
+
+- Sachinfo / Gartenarten im Vergleich (Tabelle): Hausgarten: gehört zum Wohnhaus; Kleingarten (Schrebergarten): gepachtete Parzelle in einer Kleingartenanlage, mit Laube; Bauerngarten: Gemüse, Kräuter und Blumen gemischt; Gemeinschaftsgarten: viele Menschen gärtnern gemeinsam, oft in der Stadt; Park: öffentlicher Garten zur Erholung; Klostergarten: Heil- und Küchenkräuter
+- Differenzierung (an lkb 163 angepasst): **Hinweis:** Nicht alle Kinder haben einen Garten, Balkon, Park und Fensterbank einbeziehen.
+- Unterrichtsideen: - **Gartenspaziergang** im Ort: Gartenarten fotografieren und ordnen.
+- Unterrichtsideen: - **Mein Wunschgarten:** Plakat mit Begründung.
+- Differenzierung: - **Hilfen:** Bildkarten der Gartenarten, Wortspeicher.
+- Differenzierung: - **Fördern:** Zwei Funktionen des Schulgartens benennen.
+
+### schulgarten/gartengeraete.md
+
+- Unterrichtsideen / Weitere Ideen (an lkb 32 angepasst): **Gerätewand** mit Umrissen malen, damit jedes Gerät seinen Platz hat.
+- Unterrichtsideen / Weitere Ideen: - **Geräte-Steckbriefe:** Name, Aufgabe, Pflege.
+- Spiele und Methoden: - **Geräte-Memory:** Bild und Name (Bildvorlage: die Gerätetafel aus dem Buch).
+- Spiele und Methoden: - **Fühlsack:** Gerät ertasten.
+- Spiele und Methoden: - **Wer bin ich?** Ich habe Zinken …
+
+### schulgarten/gartenjahr-klima.md
+
+- Sachinfo / Wetter beobachten (ersetzt): Temperatur, Niederschlag, Wind und Sonne wirken auf Pflanzen. Eine Wetterstation mit Thermometer und Regenmesser misst das Gartenwetter. Ein Liter Wasser pro Quadratmeter entspricht 1 mm Niederschlag.
+- Sachinfo / Klimawandel im Garten (an NABU angepasst): Längere Hitze- und Trockenperioden, Starkregen, mildere Winter und Spätfröste nach früher Blüte werden häufiger. Der Wasserbedarf steigt. Mulch, Wasserspeicher, Schattenplätze, Hecken als Windschutz, angepasste Pflanzen und humusreicher Boden helfen.
+- Versuche / Regenmesser bauen (Satz ergänzt, belegt): Eine Plastikflasche mit geraden Wänden … Täglich ablesen und eine Tabelle führen.
+- Versuche / Mulch oder nicht? (Beleg-Satz ergänzt): Zwei Töpfe mit gleicher Erde gleich gießen, einen mit Rasenschnitt abdecken. Nach drei Tagen Feuchtigkeit vergleichen oder wiegen.
+- Unterrichtsideen: - **Regentonne aufstellen und Wasserverbrauch messen.**
+- Unterrichtsideen: - **Wetterstation** im Schulgarten mit Wetterprotokoll.
+
+### schulgarten/gemueseanbau.md
+
+- Sachinfo / Gemüse nach Pflanzenteilen (Tabelle, ersetzt durch lkb 47–48): Wurzel: Möhre, Radieschen, Rote Bete; Sprossknolle: Kartoffel, Kohlrabi; Stängel: Rhabarber; Blatt: Salat, Spinat, Mangold; Blüte: Blumenkohl, Brokkoli; Frucht: Tomate, Gurke, Kürbis, Zucchini, Paprika; Samen: Erbse, Bohnenkerne, Mais
+- Versuche / Gehackt oder nicht? (Beleg-Satz ergänzt): Zwei gleich große Beetstücke gleich gießen, eines hacken, eines nicht. Nach zwei Tagen mit dem Finger prüfen, wo die Erde feuchter ist.
+- Unterrichtsideen (an lkb 143 angepasst): **Gemüse-Steckbriefe** (Aussaat, Ernte, Pflanzenteil, Zehrer).
+- Unterrichtsideen: - **Kürbis-Wettbewerb** (Größe, Gewicht).
+- Spiele und Methoden: - **Beet-Rätsel:** Welche Pflanze passt neben welche? (mit der Nachbar-Tabelle)
+- Spiele und Methoden: - **Welcher Pflanzenteil?** Sortierspiel.
+- Spiele und Methoden: - **Gemüse-Memory** und **Gemüse-Quartett.**
+- Spiele und Methoden: - **Fühlkiste Gemüse.**
+
+### schulgarten/kraeuter-wildpflanzen.md
+
+- Unterrichtsideen (an lkb 143 angepasst): **Wildkräuter-Steckbriefe.**
+- Steckbriefe: Ernte: laufend vom Frühjahr bis in den Herbst
+- Unterrichtsideen: - **Kräuter-Duftkissen** füllen.
+- Spiele und Methoden: - **Wildkräuter-Bingo.**
+- Spiele und Methoden: - **Wer bin ich? (Kräuterrätsel).**
+
+### schulgarten/lebensraeume-biotope.md
+
+- Sachinfo / Pflanzen für den Gartenteich (gekürzt, belegt): … Beide sind nicht einheimisch (Nordamerika bzw. Asien) … Einheimische Alternative ist das Gewöhnliche Pfeilkraut (*Sagittaria sagittifolia*).
+- Unterrichtsideen: - **Biotop-Patenschaften** für Klassen.
+- Spiele und Methoden: - **Wer wohnt wo?** Tiere und Biotope zuordnen.
+
+### schulgarten/nuetzlinge.md
+
+- Steckbriefe / Schwebfliege (an LfL angepasst): Wissenswert: Die Larven vieler Schwebfliegenarten fressen Blattläuse; diese Arten legen ihre Eier in der Nähe von Blattlauskolonien ab.
+- Typische Fehler (Beleg ergänzt): Gift sei die einzige Hilfe gegen Blattläuse.
+- Unterrichtsideen (an lkb 143 angepasst): **Gartentiere-Steckbriefe.**
+- Typische Fehler: - Alle Insekten im Garten seien schädlich.
+- Spiele und Methoden: - **Nützling oder Schädling? (Sortierspiel),** dabei zeigen, dass die Einteilung einseitig ist.
+- Spiele und Methoden: - **Memory** mit Gartentieren.
+- Spiele und Methoden: - **Quiz: Wer frisst wen?**
+- Spiele und Methoden: - **Rollenspiel: Gartenbewohner.**
+
+### schulgarten/obst-beeren.md
+
+- Steckbriefe / Johannisbeere (auf gaf 21 gekürzt): Erntezeit: ab etwa dem Johannistag (24. Juni) bis August, je nach Sorte
+- Typische Fehler (Beleg ergänzt): Ein Apfel wird zum Pflücken abgerissen.
+- Unterrichtsideen (an lkb 149 angepasst): **Baumpatenschaft:** einen Obstbaum ein Jahr beobachten und fotografieren.
+- Unterrichtsideen: - **Apfel aufschneiden:** Kerngehäuse, Kerne, Stern entdecken.
+- Spiele und Methoden: - **Beeren-Memory** mit Früchten und Blüten.
+- Spiele und Methoden: - **Vitamin-C-Wettlauf:** Früchte nach Vitamin-C-Gehalt ordnen.
+
+### schulgarten/schulgarten-gestalten.md
+
+- Sachinfo / Beete anlegen (ersetzt durch Buchwortlaut): Beete sind höchstens etwa 1,20 m breit, damit man von beiden Seiten bis zur Mitte greifen kann. Auf den Wegen läuft man, die Beete betritt man nicht, sonst verdichtet sich der Boden.
+- Unterrichtsideen / Weitere Ideen: - **Beet abstecken** mit Schnur und Stöcken (Längen und Flächen in Mathematik).
+- Differenzierung: - **Hilfen:** Vorgezeichneter Plan, Symbole, Materialkarten.
+- Differenzierung: - **Fördern:** Elemente im Garten benennen und einem Nutzungsraum zuordnen.
+- Differenzierung: - **Fordern:** Maßstabsplan zeichnen, Standortanalyse.

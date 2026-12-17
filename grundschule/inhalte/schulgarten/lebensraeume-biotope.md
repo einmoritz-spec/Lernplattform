@@ -6,7 +6,7 @@ kurz: Totholz, Teich, Hecke, Trockenmauer und Kalkschotterbeet: Lebensräume anl
 lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/lebensraeume.svg
 laender: th
-buch: lkb 78–90 | mat 3.5, 3.6 | gaf 70–71
+buch: lkb 78–90 | mat 3.5, 3.6 | gaf 70–71 | bfn731 26, 547
 schlagworte: Biotop, Lebensraum, Totholz, Holzbiene, Gartenteich, Schulteich, Folienteich, Flachwasserzone, Sumpfzone, Teichtiere, Teichpflanzen, Libelle, Exuvie, Hecke, Wildobst, Trockenmauer, Zimbelkraut, Eidechse, Kalkschotterbeet, Blumenwiese, Extremstandort
 ---
 ## Sachinfo
@@ -69,7 +69,7 @@ Tab. 13 nennt einheimische Arten nach Wuchsform: (Unter-)Wasserpflanzen (W), Sch
 | Bachbungen-Ehrenpreis | F, Su | 5–10 | eher am Rand fließender Gewässer, eiförmige, glänzende Blätter, kleine blaue Blüten, bis 30 cm |
 | Fieberklee | F, Su | 5–6 | Ausläufer, dreizählige Blätter (Klee), weiße, gefranste Blüten, bis 30 cm |
 
-Das Buch nennt in der Tabelle außerdem das Veränderliche Pfeilkraut und den Kalmus. Beide sind nicht einheimisch (Nordamerika bzw. Asien) und passen nicht zur Forderung nach ausschließlich einheimischen Arten; sie sind hier weggelassen. Einheimische Alternative ist das Gewöhnliche Pfeilkraut (*Sagittaria sagittifolia*). [[ohne Beleg]]
+Das Buch nennt in der Tabelle außerdem das Veränderliche Pfeilkraut (*Sagittaria latifolia*) und den Kalmus (*Acorus calamus*). [[lkb 83]] Beide sind in Deutschland gebietsfremd, der Kalmus stammt aus Asien [[bfn731 26, 547]]; sie passen nicht zur Forderung nach ausschließlich einheimischen Arten [[lkb 82]] und sind hier weggelassen.
 
 ### Pflege des Teichs [[lkb 82]]
 - Solange die Pflanzen klein sind, wachsen im neuen Teich zuerst **Algen**: Das Wasser wird grün (einzellige Grünalgen), Steine überziehen sich braun (Kieselalgen), Algenwatten (fädige Grünalgen) treiben an der Oberfläche. Das ist **völlig normal**, denn bei Licht und viel Mineralstoffen vermehren sich Algen zunächst kräftig.
@@ -229,11 +229,9 @@ Blütenstiel und Fruchtstiel vergleichen: Wohin wachsen sie?
 - **Trockenmauer** bauen und bepflanzen (Bauprojekte im Schulgarten). [[lkb 88]]
 - **Kalkschotterbeet** anlegen. [[lkb 89]]
 - **Rasen zur Blumenwiese** entwickeln. [[lkb 78]]
-- **Biotop-Patenschaften** für Klassen. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Teichtiere-Memory** mit den Zeichnungen aus dem Übersichtsblatt. [[mat 3.5]]
-- **Wer wohnt wo?** Tiere und Biotope zuordnen. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Übersichtsblatt der Teichtiere, Wörterkasten, Lupe.

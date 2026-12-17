@@ -11322,5 +11322,134 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "lanuvns",
+    "kurz": "LANUV NRW: Niederschlagssumme (Klimaatlas)",
+    "titel": "Methodik-Papier zur Datenerhebung im Handlungsfeld Niederschlag: Niederschlagssumme",
+    "autoren": "",
+    "verlag": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW (LANUV), Recklinghausen",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.klimaatlas.nrw.de/sites/default/files/2022-11/Methodik_Klima_03_Niederschlagssumme.pdf",
+    "apa": {
+      "org": "Landesamt für Natur, Umwelt und Verbraucherschutz Nordrhein-Westfalen",
+      "zusatz": "Klimaatlas NRW, Stand 24.10.2022",
+      "url": "https://www.klimaatlas.nrw.de/sites/default/files/2022-11/Methodik_Klima_03_Niederschlagssumme.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "nabkg",
+    "kurz": "NABU: Gärtnern unter neuen Klimabedingungen",
+    "titel": "Gärtnern unter neuen Klimabedingungen. Praktische Tipps für einen robusten Garten",
+    "autoren": "",
+    "verlag": "NABU – Naturschutzbund Deutschland",
+    "jahr": "",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/umwelt-und-ressourcen/oekologisch-leben/balkon-und-garten/grundlagen/klimagarten/26024.html",
+    "apa": {
+      "org": "NABU – Naturschutzbund Deutschland",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.nabu.de/umwelt-und-ressourcen/oekologisch-leben/balkon-und-garten/grundlagen/klimagarten/26024.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "splsk",
+    "kurz": "Lexikon der Biologie: Sproßknolle",
+    "titel": "Lexikon der Biologie: Sproßknolle",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/sprossknolle/63073",
+    "apa": {
+      "org": "Spektrum Akademischer Verlag",
+      "zusatz": "Lexikon der Biologie, online",
+      "url": "https://www.spektrum.de/lexikon/biologie/sprossknolle/63073"
+    },
+    "web": true
+  },
+  {
+    "id": "bfn731",
+    "kurz": "BfN-Schriften 731: Gebietsfremde Gefäßpflanzen",
+    "titel": "Naturschutzfachliche Invasivitätsbewertungen und Gesamtartenliste der in Deutschland wild lebenden gebietsfremden Gefäßpflanzen (BfN-Schriften 731)",
+    "autoren": "Nehring, S., Rabitsch, W.",
+    "verlag": "Bundesamt für Naturschutz, Bonn",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.19217/skr731",
+    "apa": {
+      "autoren": [
+        "Nehring, S.",
+        "Rabitsch, W."
+      ],
+      "hrsg": true,
+      "verlag": "Bundesamt für Naturschutz",
+      "zusatz": "BfN-Schriften 731",
+      "url": "https://doi.org/10.19217/skr731"
+    },
+    "web": true
+  },
+  {
+    "id": "lflsf",
+    "kurz": "LfL: Schwebfliegen in der Agrarlandschaft",
+    "titel": "Schwebfliegen in der Agrarlandschaft: fressen – bestäuben – schweben (Merkblatt)",
+    "autoren": "",
+    "verlag": "Bayerische Landesanstalt für Landwirtschaft (LfL), Freising",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/schwebfliegen_lfl-merkblatt.pdf",
+    "apa": {
+      "org": "Bayerische Landesanstalt für Landwirtschaft",
+      "zusatz": "Merkblatt, 1. Auflage März 2024",
+      "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/schwebfliegen_lfl-merkblatt.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "slkern",
+    "kurz": "Sächs. Landesanstalt für Landwirtschaft: Lagerung von Kernobst",
+    "titel": "Lagerung von Kernobst (Informationsblatt der Gartenakademie)",
+    "autoren": "Wilcke, C.",
+    "verlag": "Sächsische Landesanstalt für Landwirtschaft, Dresden",
+    "jahr": "2006",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://publikationen.sachsen.de/bdb/artikel/13804/documents/16049",
+    "apa": {
+      "autoren": [
+        "Wilcke, C."
+      ],
+      "verlag": "Sächsische Landesanstalt für Landwirtschaft",
+      "zusatz": "Gartenakademie, Redaktionsschluss 01/2006",
+      "url": "https://publikationen.sachsen.de/bdb/artikel/13804/documents/16049"
+    },
+    "web": true
   }
 ]

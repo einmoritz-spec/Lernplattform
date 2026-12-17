@@ -85,14 +85,8 @@ Mit Wort und Bild beschilderte Aufhängevorrichtungen (Piktogramme) halten die O
 - **Geräte und Arbeiten zuordnen:** Karten mit Gerät und Arbeit, in der Klasse foliert und ausgeschnitten [[mat 1.9]].
 - **Kleingeräte zuerst:** Erfahrungen mit Handhacke und Handgrubber sammeln, später Stielgeräte.
 ### Weitere Ideen
-- **Gerätewand** mit Umrissen malen, damit jedes Gerät seinen Platz hat. [[ohne Beleg]]
-- **Geräte-Steckbriefe:** Name, Aufgabe, Pflege. [[ohne Beleg]]
+- **Ordnungssystem für die Geräte** mit Piktogrammen anlegen, damit jedes Gerät seinen Platz hat. [[lkb 32]]
 - **Giftpflanzengarten** klar begrenzt und beschildert anlegen (Giftpflanzen kennenlernen).
-
-## Spiele und Methoden
-- **Geräte-Memory:** Bild und Name (Bildvorlage: die Gerätetafel aus dem Buch). [[ohne Beleg]]
-- **Fühlsack:** Gerät ertasten. [[ohne Beleg]]
-- **Wer bin ich?** Ich habe Zinken … [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten mit den Gerätenamen, Umrisswand.

@@ -68,7 +68,7 @@ Hochbeete sind die größten Pflanzgefäße (Größe XL). Sie sind auch für Men
 Neben gemeinsam genutzten Bereichen (Beerensträucher, Wiese, Kompost, Insektenhotel) sollte jede Klasse ein eigenes Beet haben, das sie bepflanzt, pflegt und aberntet – so lassen sich Lehrplanthemen wie Kartoffel, Getreide oder Frühblüher direkt beobachten. Die Kinder werden früh in Planung und Gestaltung einbezogen, damit der Garten zu *ihrem* Schulgarten wird, und vereinbaren gemeinsam Regeln: Wir betreten den Garten immer mit einem Erwachsenen. Wir pflegen unser Klassenbeet. Wir übernehmen den Gartendienst gewissenhaft. Wir ernten gemeinsam. Wir gehen sorgsam mit den Geräten um. [[gsm-2022-6 7]]
 
 ### Beete anlegen
-Beete sind höchstens etwa 1,20 m breit, damit man von beiden Seiten bis zur Mitte greifen kann. Auf den Wegen läuft man, die Beete betritt man nicht, sonst verdichtet sich der Boden. [[ohne Beleg]]
+Damit die Flächen gut von allen Seiten bearbeitet werden können, sollten die Beete nicht breiter als die doppelte Armlänge der Schüler sein. Für Grundschulkinder reicht im Allgemeinen eine Nutzfläche von je 1 m². [[lkb 37]] Ungünstig sind Bodenverdichtungen, etwa durch Betreten der Beete. [[lkb 25]]
 
 ## Typische Fehler
 - Man könne den Schulgarten einfach an irgendeiner freien Stelle anlegen. Licht, Boden und Wasser müssen stimmen. [[lkb 20–21]]
@@ -90,14 +90,10 @@ Beete sind höchstens etwa 1,20 m breit, damit man von beiden Seiten bis zur Mit
 - **Standort prüfen:** Wo scheint wann die Sonne? Wo ist Wasser? [[lkb 20–21]]
 - **Schulgartenordnung** gemeinsam aufstellen, Werkzeuge sicher ablegen. [[lkb 22]]
 - **Kleine Pflanzaktion** als erster Schritt. [[lkb 18]]
-- **Beet abstecken** mit Schnur und Stöcken (Längen und Flächen in Mathematik). [[ohne Beleg]]
 - **Gartenpaten** für die Ferienpflege organisieren. [[lkb 189]]
 - **Basar** mit Jungpflanzen, Marmelade oder Pausenäpfeln. [[lkb 190]]
 
 ## Differenzierung
-- **Hilfen:** Vorgezeichneter Plan, Symbole, Materialkarten. [[ohne Beleg]]
-- **Fördern:** Elemente im Garten benennen und einem Nutzungsraum zuordnen. [[ohne Beleg]]
-- **Fordern:** Maßstabsplan zeichnen, Standortanalyse. [[ohne Beleg]]
 - **Sicherheit:** Werkzeuge nur unter Aufsicht, Teich kindersicher. [[lkb 21–22]]
 
 ## Wortschatz
