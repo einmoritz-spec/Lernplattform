@@ -194,7 +194,7 @@
     const b = document.createElement("button");
     b.className = "gs-menue-eintrag"; b.id = "kDesktop";
     b.innerHTML = `<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>Desktop-Ansicht<span class="m-schalter"><i></i></span>`;
-    m.insertBefore(b, $("#kInfo"));
+    (($("#kMDunkel") || $("#kFarbe"))).after(b); /* Darstellungs-Gruppe: Farbe, Dunkel, Desktop, Einstellungen */
     const malen = () => b.classList.toggle("an", desktop());
     malen();
     b.addEventListener("click", () => {
@@ -210,12 +210,11 @@
   function darstellungEintraege() {
     const m = $("#gsMenue"); if (!m || $("#kMDunkel")) return;
     const kD = $(".knoepfe [data-gs-dunkel]");
-    const vor = $("#kDesktop") || $("#kInfo");
     if (kD) {
       const b = document.createElement("button");
       b.className = "gs-menue-eintrag m-nur-handy"; b.id = "kMDunkel";
       b.innerHTML = `<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>Dunkler Modus<span class="m-schalter"><i></i></span>`;
-      m.insertBefore(b, vor);
+      $("#kFarbe").after(b);
       const malen = () => b.classList.toggle("an", document.documentElement.classList.contains("gs-dunkel"));
       malen(); new MutationObserver(malen).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
       b.addEventListener("click", () => kD.click());

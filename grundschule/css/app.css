@@ -63,6 +63,7 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 .menue-punkt{position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:var(--akzent)}
 .gs-menue{position:absolute;top:calc(100% - 4px);right:20px;z-index:70;min-width:220px;padding:6px;background:var(--karte);border:1px solid var(--linie);border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.14)}
 .gs-menue[hidden]{display:none}
+.gs-menue-trenner{border:0;border-top:1px solid var(--linie);margin:5px 10px}
 .gs-menue-eintrag{display:flex;align-items:center;gap:11px;width:100%;height:42px;padding:0 12px;border-radius:10px;font-weight:700;font-size:15px;color:var(--tinte);text-align:left}
 .gs-menue-eintrag:hover{background:var(--flaeche)}
 .gs-menue-eintrag svg{width:19px;height:19px;color:var(--grau)}
