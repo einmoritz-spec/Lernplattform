@@ -6,7 +6,7 @@ kurz: Mit Pflanzen färben, Fasern aus Brennnesseln gewinnen und Öl aus Samen: 
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb5, pr-ne
 bild: schulgarten/faerben.svg
 laender: th
-buch: lkb 105–107 | mat 4.27
+buch: lkb 105–107 | mat 4.27 | risu 30–31
 schlagworte: Färbepflanzen, Naturfarben, Färben, Beizen, Flotte, Färberröte, Krapp, Saflor, Färberwaid, Färbergarten, Faserpflanzen, Brennnessel, Fasernessel, Saat-Lein, Ölpflanzen, Sonnenblume, Raps, Olive, Fettfleckprobe, Wolle, Baumwolle
 ---
 ## Sachinfo
@@ -96,17 +96,16 @@ Stängel trocknen, in Sodalösung kochen, Rinde vom Holzteil trennen, mit Natron
 - **Beete mit Ölpflanzen** anlegen, Olive im Kübel ziehen. [[lkb 107]]
 - **Fasernessel und Nesselgewebe** erkunden. [[lkb 107]]
 - **Ernte-Vergleich:** Wie viel Öl steckt in 5 kg Sonnenblumenkernen? [[lkb 107]]
-- **Wolle in Naturfarben** färben und filzen. [[ohne Beleg]]
+- **Wolle, Seide und Baumwolle färben** und vergleichen: Sie eignen sich unterschiedlich gut zum Färben. [[lkb 106]]
 
 ## Spiele und Methoden
-- **Farben-Memory** mit Pflanze und Farbe. [[ohne Beleg]]
 - **Namen deuten:** Was verraten „Färber-“ und „tinctoria“ über die Pflanze? [[lkb 106]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten der Pflanzen, Wörterkasten, Färbeablauf als Bildfolge.
 - **Fördern:** Pflanzenteile sammeln, einen Stoffstreifen färben, Fettfleckprobe machen.
 - **Fordern:** Stoffarten vergleichen, Mengen berechnen, Anbaubedingungen der Färbepflanzen erkunden.
-- **Sicherheit:** Kochen, Lauge und Schnellkochtopf bei der Fasergewinnung sind Sache von Erwachsenen. [[ohne Beleg]]
+- **Sicherheit:** Bis einschließlich Jahrgangsstufe 4 dürfen Schülerinnen und Schüler nur Tätigkeiten mit geringer Gefährdung verrichten; ätzende Stoffe sind für sie ausgeschlossen. [[risu 30–31]] Das Kochen mit Natronlauge im Schnellkochtopf übernimmt deshalb die Lehrkraft.
 
 ## Wortschatz
 - Färbepflanze: Pflanze, aus der man Farbe gewinnt

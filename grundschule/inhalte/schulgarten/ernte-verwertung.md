@@ -6,7 +6,7 @@ kurz: Richtig ernten, lagern, trocknen und aus der Ernte Speisen zubereiten.
 lehrplan: th26-sg-6, th10-sg-2, pr-ges, pr-ne, pr-nawi-tb5
 bild: schulgarten/ernte.svg
 laender: th
-buch: lkb 47–50, 166–168 | mat 4.6, 4.10, 4.11, 4.13, 4.18, 4.19, 4.20, 4.21, 4.22, 4.28, 5.4
+buch: lkb 47–50, 166–168 | mat 4.6, 4.10, 4.11, 4.13, 4.18, 4.19, 4.20, 4.21, 4.22, 4.28, 5.4 | mfj 16
 schlagworte: Ernte, Erntezeit, Erntetermin, lagern, überwintern, trocknen, Apfelringe, Apfelkompott, einkochen, Flammkuchen, Holzbackofen, Brötchen, Vitamin C, Solanin, Saisonkalender, nachhaltig, Gemüse waschen
 ---
 ## Sachinfo
@@ -128,7 +128,7 @@ Mit einem Backofen lassen sich **Brot, Flammkuchen und Pizza** backen, auch mit 
 Die Köche sprechen mit dem Schulgarten-Team ab, **welche Nutzpflanzen in welcher Menge** für die Mahlzeiten gebraucht werden. Reicht die Ernte nicht, wird zugekauft. So gelangen die Produkte direkt vom Garten in die Küche und leisten einen Beitrag zur gesunden Ernährung. Die Schüler lernen dabei in authentischen Situationen unternehmerische Tätigkeiten kennen.
 
 ### Hygiene beim Verarbeiten
-Hände und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern. [[ohne Beleg]]
+Hände gründlich waschen, Arbeitsplatz mit Schneidebrett und Messer einrichten, Gemüse und Obst waschen, wenn nötig schälen und dann zerkleinern. Dabei liegt das Gemüse oder Obst immer auf dem Brett; den Krallengriff vorführen. [[mfj 16]]
 
 ## Typische Fehler
 - Ernten, „was das Zeug hält“, ohne Gefäße und Plan: Das Gemüse welkt und ist voller Erde.
@@ -138,7 +138,7 @@ Hände und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern
 - Faulige Stücke im Vorrat lassen: Sie stecken anderes Gemüse an.
 - Unreife Tomaten, Paprika oder Auberginen essen (viel Solanin, wenig Aroma).
 - Apfelringe nicht richtig durchtrocknen (weich und „labberig“): Pilze und Bakterien haben leichtes Spiel.
-- Gemüse ungewaschen essen. [[ohne Beleg]]
+- Gemüse ungewaschen essen: Obst und Gemüse gründlich waschen. [[mfj 16]]
 
 ## Bilder
 ![Frisch geerntete Radieschen](schulgarten/buch/radieschen-ernte-lkb48.webp)
@@ -158,12 +158,6 @@ Wodurch verändert sich der Vitamin-C-Gehalt von Gartenprodukten? Mit Vitamin-C-
 ### Temperaturen im Holzbackofen messen [[mat 4.20]]
 Holzmenge abwiegen, Temperaturen von Backfläche, Decke und Wand alle 15 Minuten mit dem Infrarot-Thermometer messen, in einer Tabelle notieren und im Diagramm darstellen.
 
-### Braune Äpfel
-Drei Apfelscheiben: eine mit Zitronensaft beträufeln, eine in Wasser legen, eine so lassen. Nach einer Stunde vergleichen. [[ohne Beleg]]
-
-### Trocknen und wiegen
-Apfelringe oder Kräuter vor und nach dem Trocknen wiegen: Das Wasser ist verdunstet. [[ohne Beleg]]
-
 ## Unterrichtsideen
 - **Ernte besprechen und planen:** Schritte, Gefäße, Werkzeuge, Menge. [[lkb 47]]
 - **Anbaukalender** als Orientierung für den Erntetermin. [[lkb 47]]
@@ -176,15 +170,8 @@ Apfelringe oder Kräuter vor und nach dem Trocknen wiegen: Das Wasser ist verdun
 - **Gemüsesuppe** kochen und Eltern oder Parallelklasse einladen. [[lkb 167]] [[mat 4.28]]
 - **Kräuterbrote verkaufen**, vom Erlös Saatgut kaufen. [[lkb 167]]
 - **Goethe-Rezepte** nachkochen (Radieschen-Schnee, Himbeer-Minze-Joghurt). [[lkb 166]] [[mat 4.13]]
-- **Erntefest** oder Erntedank in der Schule. [[ohne Beleg]]
-- **Schulgarten-Kochbuch** mit Rezepten der Klasse. [[ohne Beleg]]
-- **Marktstand** auf dem Schulfest mit Preisschildern. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Erntespiel:** Wurzel-, Blatt- und Fruchtgemüse sortieren und richtig „ernten“. [[ohne Beleg]]
-- **Memory: Saison.** [[ohne Beleg]]
-- **Wer bin ich?** [[ohne Beleg]]
-- **Marktstand-Rollenspiel.** [[ohne Beleg]]
+- **Erntefest** im Herbst, z. B. mit Apfelsaft aus dem Streuobstanbau. [[lkb 98]]
+- **Stand auf dem Schulfest oder Basar:** Essbares aus dem Garten anbieten; der Erlös kommt der Schule oder dem Schulgarten zugute. [[lkb 189]]
 
 ## Differenzierung
 - **Hilfen:** Rezeptkarten mit Bildern, Gefäße und Werkzeuge vorbereitet.

@@ -6,7 +6,7 @@ kurz: Sehen, Hören, Riechen, Schmecken und Tasten im Schulgarten, dazu Kunst un
 lehrplan: th26-sg-8, th26-sg-6, th10-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/blumen.svg
 laender: th
-buch: lkb 150–155, 176–183 | mat 4.2, 4.3, 4.4, 4.5, 4.6, 4.8, 4.9, 4.10, 4.12, 4.26
+buch: lkb 150–155, 176–183 | mat 4.2, 4.3, 4.4, 4.5, 4.6, 4.8, 4.9, 4.10, 4.12, 4.26 | bfrgp 1
 schlagworte: Sinne, Sehen, Hören, Riechen, Schmecken, Tasten, Duftbeet, Duftpflanzen, Duftsäckchen, Duftmemory, Fühlpfad, Barfußpfad, Tastkasten, Fühlsäckchen, Naturgeräusche, NaturGalerie, Schatzsuche, Natur-Memory, Tarnfarben, Warnfarben, Tierspuren, Herbarium, Kunst, Garten-Kunst, Elfchen, Märchenpflanzen, Englisch, Pflanzennamen
 ---
 ## Sachinfo
@@ -151,10 +151,9 @@ Mit geschlossenen Augen an einem Blatt oder einer Blüte riechen und die Pflanze
 - **Blind geführt** über den Fühlpfad [[lkb 154]]
 
 ## Differenzierung
-- **Hilfen:** Wortspeicher mit Adjektiven für Gerüche und Oberflächen. [[ohne Beleg]]
 - **Fördern:** Sinne einzeln erleben: hören, riechen, tasten. [[lkb 150]]
 - **Fordern:** Elfchen und Naturgedichte schreiben, Duftnoten beschreiben. [[lkb 151]]
-- **Sicherheit:** Nur sicher essbare Pflanzen probieren, Allergien beachten. [[ohne Beleg]]
+- **Sicherheit:** Pflanzen nur essen, wenn man sie sicher kennt; kleine Kinder in Natur und Garten stets beaufsichtigen und früh über Gefahren aufklären. [[bfrgp 1]]
 
 - **Weiter im Sachunterricht:** Feinschmeckerprinzip in [Unser Körper und die Sinne](#/thema/sachunterricht/koerper-sinne), Sinnesparcours mit Obst und Gemüse in [Obst und Gemüse entdecken](#/thema/sachunterricht/obst-gemuese).
 

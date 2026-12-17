@@ -118,12 +118,12 @@ okulieren
 ## Typische Fehler
 - Mehrere Sorten einer Art nebeneinander anbauen und dann Saatgut ernten: Es entstehen nicht definierte Kreuzungen.
 - Samen von F1-Sorten aussäen und dieselben Pflanzen erwarten.
-- Samen nicht ausgereift oder noch feucht verpacken. [[ohne Beleg]]
+- Samen nicht ausgereift oder noch feucht verpacken: Früchte ausreifen lassen, nur trockene Samen in Tüten verpacken. [[lkb 52]]
 - Die Samentüte nicht beschriften (mindestens Erntejahr und Sorte).
 - Beim Okulieren die Schnittflächen mit den Fingern berühren.
 - Die Kerne eines Apfels säen und denselben Apfel erwarten (es entsteht ein Zufallssämling).
 - Das Haltbarkeitsdatum auf der Tüte als sicheres Ende der Keimfähigkeit ansehen: Eine Keimprobe zeigt es.
-- Jede Pflanze brauche Samen, um sich zu vermehren. [[ohne Beleg]]
+- Pflanzen ließen sich nur über Samen vermehren: Viele vermehrt man vegetativ durch Ausläufer, Ableger, Stecklinge oder andere Verfahren, d. h. durch einfache Zellteilungs- und Wachstumsvorgänge entstehen genetisch identische Klone. [[lkb 50]]
 
 ## Bilder
 ![Knoblauch mit Zehen und Wurzeln](schulgarten/buch/knoblauch-lkb53.webp)
@@ -146,10 +146,7 @@ Ab Juni neben einer gut tragenden Mutterpflanze den Boden lockern, mit Kompost v
 Unverholzte, nicht blühende Triebspitzen (vier Blätter oder Blattpaare) von Lavendel, Thymian, Salbei oder Rosmarin schneiden, die unteren Blätter entfernen, in feuchten Sand stecken und im Kleingewächshaus hell halten. Nach etwa vier Wochen zeigen neue Blätter die Bewurzelung an.
 
 ### Stecklinge im Wasserglas
-Triebe von Minze oder Pelargonie in ein Glas Wasser stellen und beobachten, wann Wurzeln erscheinen. Im Buch wird Sand statt Wasser verwendet; vergleichen! [[ohne Beleg]]
-
-### Samen zählen
-Wie viele Samen hat eine Sonnenblume oder eine Tomate? Schätzen, zählen, Mittelwert der Klasse bilden. [[ohne Beleg]]
+Hängt die Bewurzelung von Stecklingen vom Substrat ab? [[lkb 149]] Gleiche Triebe in ein Glas Wasser und in feuchten Sand stecken und beobachten, wann Wurzeln bzw. neue Blätter erscheinen.
 
 ## Unterrichtsideen
 - **Samentüten falten und gestalten** mit Schnittmuster und selbst gesammelten Samen; tauschen, verschenken oder auf dem Schulfest verkaufen. [[mat 1.13]]
@@ -158,14 +155,6 @@ Wie viele Samen hat eine Sonnenblume oder eine Tomate? Schätzen, zählen, Mitte
 - **Kartoffeln im Eimer** ziehen und den Kreislauf beobachten. [[mat 2.2]]
 - **Bestäubungsversuch** am Apfelbaum planen lassen. [[mat 5.5]]
 - **Sortenvielfalt:** Initiativen wie VEN, VERN oder ProSpecieRara kennenlernen.
-- **Samenbomben** nur mit heimischen Wildblumen. [[ohne Beleg]]
-- **Besuch einer Gärtnerei oder Baumschule** (Okulieren). [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Samen-Memory** und **Samen-Rätsel (Fühlsack).** [[ohne Beleg]]
-- **Pflanzenkreislauf-Puzzle:** Stationen in die richtige Reihenfolge legen. [[ohne Beleg]]
-- **Vermehrungs-Zuordnung:** Pflanze und passende Vermehrungsart finden. [[ohne Beleg]]
-- **Tauschspiel:** Samen gegen Samen. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten der fünf Okulierschritte, Wörterkasten, Anleitung zum Samentüten-Falten.

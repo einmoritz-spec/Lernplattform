@@ -252,7 +252,6 @@ Wissenswert: Bienen lieben die Pflanze wegen der langen Blütezeit.
 - Tulpen im Frühling stecken. Frühblüher kommen im Herbst in die Erde. [[lkb 113]]
 - Dahlienknollen könnten im Beet überwintern. [[lkb 114]]
 - Verblühte Blumen sollten am besten dranbleiben. Abgeblühte Teile entfernen, damit neue Blüten kommen. [[lkb 112–113]]
-- Alle Blumen seien gut für Bienen. [[ohne Beleg]]
 
 ## Bilder
 ![Blumen-Rabatte im Frühling](schulgarten/blumen/rabatte.webp)
@@ -268,10 +267,7 @@ Den Entwicklungszyklus einer Sommerblume im Jahreslauf verfolgen: Vorkultur im M
 Die Blüte seitlich zusammendrücken und beobachten, wie sich das „Mäulchen“ öffnet.
 
 ### Wettwachsen der Sonnenblumen
-Jedes Kind sät eine Sonnenblume. Jede Woche messen und in einer Tabelle eintragen, am Ende ein Diagramm zeichnen. [[ohne Beleg]]
-
-### Blumenzwiebel im Glas
-Eine Hyazinthenzwiebel auf ein Glas mit Wasser setzen, dunkel stellen, bis Wurzeln wachsen, dann hell stellen und die Blüte beobachten. [[ohne Beleg]]
+Keimung und Wachstum ausgewählter Pflanzen über längere Zeit beobachten [[lkb 149]]: Jedes Kind sät eine Sonnenblume, misst jede Woche und trägt die Werte in eine Tabelle ein.
 
 ## Unterrichtsideen
 - **Blumenbeet oder Rabatte planen:** Farbe, Blütezeit, Wuchshöhe und Lebensdauer berücksichtigen. [[lkb 109]]
@@ -280,16 +276,11 @@ Eine Hyazinthenzwiebel auf ein Glas mit Wasser setzen, dunkel stellen, bis Wurze
 - **Frühblüher im Herbst stecken** und später vermehren. [[lkb 113]]
 - **Dahlien** für Schnittblumen anbauen und die Knollen aufbewahren. [[lkb 114]]
 - **Samentüten** herstellen und verkaufen oder verschenken. [[mat 1.13]]
-- **Zwiebelblumen-Aktion:** Muster oder Schullogo aus Zwiebeln stecken. [[ohne Beleg]]
 - **Duftgarten** mit Duft- und Tastpflanzen. [[lkb 111]]
-- **Blumen pressen und Herbarium.** [[ohne Beleg]]
-- **Sonnenblumen-Wettbewerb.** [[ohne Beleg]]
+- **Blumen pressen und Herbarium anlegen:** Durch Vergleichen und Ordnen werden Unterschiede und Gemeinsamkeiten entdeckt. [[lkb 150]]
 
 ## Spiele und Methoden
-- **Blumen-Memory** mit Blüte und Namen. [[ohne Beleg]]
 - **Fühl- und Riechspiel** mit Tast- und Duftpflanzen. [[lkb 111]]
-- **Wer bin ich? (Blume).** [[ohne Beleg]]
-- **Blumen-Bingo im Garten.** [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten, Pflanzenschilder, Wörterkasten.
