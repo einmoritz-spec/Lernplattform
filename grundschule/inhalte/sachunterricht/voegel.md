@@ -74,7 +74,10 @@ Wenn es um die Ausstattung ihrer Nester geht, können Vogeleltern erstaunlich kr
 Ihr Gespür für das Erdmagnetfeld hilft Vögeln, aus großen Entfernungen nach Hause zu finden. Bis heute ist nicht vollständig geklärt, wie dieser Magnetsinn funktioniert. Dass er existiert, konnten Experimente mit Rotkehlchen nachweisen. Dafür wurden die Vögel in einen Käfig gesetzt und beobachtet, in welche Richtung die Tiere zur Zugzeit hüpften. Im Herbst bevorzugten sie den Südwesten. Daraufhin wurde ein Magnetfeld um den Käfig gelegt. Das Ergebnis: Verändert sich die Ausrichtung des Magnetfelds, ändert sich auch die bevorzugte Richtung der Rotkehlchen.
 
 ### Vögel auf den neuen Euro-Scheinen [[ezbneu 1]]
-Die EZB hat am 14. Dezember 2026 den Entwurf „Flüsse und Vögel: Stark durch Vielfalt“ für die nächste Euro-Banknotenserie ausgewählt. Auf der Vorderseite jedes Scheins ist ein Vogel in seiner Flusslandschaft zu sehen, auf der Rückseite ein Gebäude einer EU-Institution. Die ersten neuen Scheine sollen Anfang der 2030er Jahre in Umlauf kommen. Alle sechs Vogelarten brüten auch in Deutschland. [[stzscheine 1]]
+- **Entwurf:** „Flüsse und Vögel: Stark durch Vielfalt“, am 14. Dezember 2026 von der EZB für die nächste Euro-Banknotenserie ausgewählt. [[ezbneu 1]]
+- **Vorderseite:** je ein Vogel in seiner Flusslandschaft. **Rückseite:** je ein Gebäude einer EU-Institution. [[ezbneu 1]]
+- **Umlauf:** erste neue Scheine Anfang der 2030er Jahre. [[ezbneu 1]]
+- **Heimat:** alle sechs Vogelarten brüten auch in Deutschland. [[stzscheine 1]]
 
 | Schein | Vogel | Landschaft auf dem Schein | In Wirklichkeit |
 |---|---|---|---|

@@ -56,7 +56,10 @@ Von 2013 bis 2019 wurde die zweite Banknotenserie eingeführt, die **Europa-Seri
 Je höher der Wert, desto größer der Schein.
 
 ### Die nächste Banknotenserie: Flüsse und Vögel [[ezbneu 1]]
-Am 14. Dezember 2026 hat der EZB-Rat den Gestaltungsvorschlag „Flüsse und Vögel: Stark durch Vielfalt“ des Ateliers Goppel-Toperngpong aus Regensburg ausgewählt. Die Scheine sind noch Gestaltungsentwürfe; die ersten sollen Anfang der 2030er Jahre in Umlauf kommen, die bisherigen Banknoten bleiben gültig. Anders als in der Europa-Serie mit erfundenen Fenstern, Toren und Brücken zeigt die Rückseite jetzt Gebäude europäischer Institutionen. Die vertraute Farbe der Scheine bleibt erhalten. [[stzscheine 1]]
+- **Entwurf:** „Flüsse und Vögel: Stark durch Vielfalt“ des Ateliers Goppel-Toperngpong (Regensburg), am 14. Dezember 2026 vom EZB-Rat ausgewählt; die Scheine sind noch Gestaltungsentwürfe. [[ezbneu 1]]
+- **Umlauf:** erste neue Scheine Anfang der 2030er Jahre; die bisherigen Banknoten bleiben gültig. [[ezbneu 1]]
+- **Rückseite neu:** Gebäude europäischer Institutionen statt erfundener Fenster, Tore und Brücken (Europa-Serie). [[ezbneu 1]]
+- **Farben:** die vertraute Farbe jedes Scheins bleibt erhalten. [[stzscheine 1]]
 
 | Schein | Farbe | Vorderseite | Rückseite |
 |---|---|---|---|
