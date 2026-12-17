@@ -27,6 +27,21 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | mathe | vergroessern-parkette.md | 17 | 0 | 1 | 16 |
 | mathe | gewichte.md | 16 | 0 | 5 | 11 |
 | mathe | geodreieck-zirkel.md | 16 | 0 | 2 | 14 |
+| mathe | schriftliche-multiplikation.md | 3 | 0 | 0 | 3 |
+| mathe | schriftliche-subtraktion.md | 4 | 0 | 0 | 4 |
+| mathe | zahlenraum-1000.md | 4 | 0 | 0 | 4 |
+| mathe | zufall.md | 4 | 0 | 0 | 4 |
+| mathe | halbschriftlich.md | 5 | 0 | 0 | 5 |
+| mathe | schriftliche-addition.md (Sachinfo) | 1 | 0 | 0 | 1 |
+| mathe | wuerfelgebaeude.md (Sachinfo) | 2 | 0 | 0 | 2 |
+| mathe | zahlenmauern.md (Sachinfo) | 1 | 0 | 0 | 1 |
+| mathe | sachaufgaben.md (Typische Fehler) | 1 | 0 | 1 | 0 |
+| mathe | kombinatorik.md | 5 | 0 | 0 | 5 |
+| mathe | schriftliche-addition.md | 4 | 0 | 0 | 4 |
+| mathe | daten-diagramme.md | 5 | 0 | 0 | 5 |
+| mathe | wuerfelgebaeude.md | 3 | 0 | 0 | 3 |
+| mathe | zahlenmauern.md | 4 | 0 | 0 | 4 |
+| mathe | sachaufgaben.md | 6 | 0 | 0 | 6 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -215,3 +230,100 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - **Linienrennen:** Mit Geodreieck Linien in Spuren zeichnen, ohne den Rand zu berühren.
 - **Hilfen:** Geodreieck mit farbigen Markierungen, Linienvorlagen; Geodreieck und Zirkel für Linkshänder bereithalten.
 - **Fordern:** Winkel messen und zeichnen, Figuren nach Beschreibung konstruieren.
+
+### mathe/schriftliche-multiplikation.md
+
+- Unterrichtsideen / Weitere Ideen: - **Anwendungen:** Preise, Wegstrecken, Verpackungseinheiten.
+- Spiele und Methoden: - **Ergebnis-Bingo:** Karten mit Produkten.
+- Spiele und Methoden: - **Multiplikations-Memory:** Aufgabe und Ergebnis mit Malkreuz.
+
+### mathe/schriftliche-subtraktion.md
+
+- Typische Fehler / Weitere: - Kinder, die zu Hause ein anderes Verfahren gezeigt bekommen, mischen die Übertragstechniken.
+- Unterrichtsideen / Weitere Ideen: - **Tauschbörse mit Spielgeld:** 1-€-Münzen in 10-ct-Münzen tauschen und so Minusaufgaben lösen.
+- Unterrichtsideen / Weitere Ideen: - **Nullen-Werkstatt:** Gezielt Aufgaben wie 600 − 248 oder 1000 − 374 untersuchen.
+- Spiele und Methoden: - **Subtraktions-Bingo:** Bingokarten mit Differenzen.
+
+### mathe/zahlenraum-1000.md
+
+- Typische Fehler / Weitere: - Beim Weiterzählen über Hunderter: Auf 299 folgt „2100“ statt 300.
+- Unterrichtsideen / Weitere Ideen: - **Tausend sammeln:** Die Klasse sammelt 1000 Dinge und bündelt sie in Zehnerbecher und Hunderterkisten.
+- Unterrichtsideen / Weitere Ideen: - **Zahlenstrahl im Flur:** Ein 10 m langer Strahl, jeder Meter ein Hunderter.
+- Spiele und Methoden: - **Zahlenjagd:** Zahlenkarten im Raum verstecken, Aufgaben wie „Finde die Zahl 758“.
+
+### mathe/zufall.md
+
+- Unterrichtsideen / Weitere Ideen: - **Würfelrennen:** 11 Pferde (2–12) laufen bei ihrer Würfelsumme einen Schritt – welches gewinnt am häufigsten?
+- Unterrichtsideen / Weitere Ideen: - **Münzwurf-Serien:** Kinder werfen 50-mal, Ergebnisse als Strichliste.
+- Unterrichtsideen / Weitere Ideen: - **Wetterbericht:** Was bedeutet „30 Prozent Regenwahrscheinlichkeit“?
+- Spiele und Methoden: - **Würfelduell:** Wer hat mehr Sechsen?
+
+### mathe/halbschriftlich.md
+
+- Unterrichtsideen / Weitere Ideen: - **Aufgabenpäckchen mit Mustern:** 27 · 4, 27 · 40, 27 · 400.
+- Unterrichtsideen / Weitere Ideen: - **Rechenweg-Kärtchen:** Kärtchen mit Teilschritten in die richtige Reihenfolge bringen.
+- Spiele und Methoden: - **Rechenwege raten:** Ein Kind rechnet, die anderen raten, welche Strategie benutzt wurde.
+- Spiele und Methoden: - **Fehlerjäger:** Rechenwege mit Fehlern finden und korrigieren.
+- Differenzierung: - **Hinweis:** Nicht alle Kinder müssen alle Strategien nutzen – wichtig ist, dass sie einen sicheren Weg haben und andere verstehen.
+
+### mathe/schriftliche-addition.md (Sachinfo)
+
+- Sachinfo „Produktives Üben mit Ziffernkarten“ (Satz gestrichen): Hintergrund: Drei dreistellige Summanden verbrauchen alle neun Ziffernkarten; ihre Ziffernsumme ist 45, deshalb ist jede so gebildete Summe durch 9 teilbar.
+
+### mathe/wuerfelgebaeude.md (Sachinfo)
+
+- Sachinfo „Bauplan und Ansichten im Vergleich“: Ein Bauplan beschreibt ein Würfelgebäude, das nach den Bauregeln gebaut ist, **vollständig**: Für jedes Feld steht fest, wie hoch der Turm dort ist. Seitenansichten und eine einfache Draufsicht (nur der Umriss von oben) reichen dagegen nicht immer: Würfel, die von allen Seiten verdeckt sind, zeigt keine Ansicht.
+- Sachinfo „Was heißt verschieden?“ (Absatz gestrichen, Matherad-Teil bleibt): Bei den 15 Gebäuden zählen Gebäude als gleich, wenn man sie auf der Bauunterlage nur dreht; Spiegelbilder (z. B. ein „L“ und ein umgekehrtes „L“ aus vier Würfeln) zählen als verschieden – sonst sind es 12. Darf man Gebäude auch kippen oder umdrehen, werden es noch weniger. Deshalb vorher gemeinsam klären, was „gleich“ und „verschieden“ bedeuten soll.
+
+### mathe/zahlenmauern.md (Sachinfo)
+
+- Sachinfo „Rechendreiecke“: Innen liegen Plättchen oder Zahlen in den drei Feldern, außen steht die Summe der beiden angrenzenden Felder. Rechendreiecke können vorwärts (innen → außen) und rückwärts (aus den Außenzahlen die Innenzahlen finden) gelöst werden. Rückwärts ist anspruchsvoller und lädt zum Probieren und systematischen Denken ein.
+
+### mathe/sachaufgaben.md (Typische Fehler)
+
+- Typische Fehler (ersetzt): - Schlüsselwörter werden mechanisch übersetzt („mehr“ heißt immer plus): „Anna hat 8 Murmeln, das sind 3 mehr als Ben. Wie viele hat Ben?“ – gerechnet wird trotz „mehr“ minus.
+
+### mathe/kombinatorik.md
+
+- Unterrichtsideen / Weitere Ideen: - **Anziehpuppen:** Papierpuppen mit Kleidung – alle Kombinationen legen.
+- Unterrichtsideen / Weitere Ideen: - **Eiscafé:** Becher mit zwei Kugeln aus Papier gestalten.
+- Unterrichtsideen / Weitere Ideen: - **Fahnen gestalten:** Mit drei Farben dreistreifige Fahnen – wie viele?
+- Spiele und Methoden: - **Möglichkeiten-Jagd:** Wer findet in einer Minute die meisten Möglichkeiten?
+- Spiele und Methoden: - **Rate die Reihenfolge:** Drei Kinder stellen sich auf, wer findet alle Aufstellungen?
+
+### mathe/schriftliche-addition.md
+
+- Unterrichtsideen / Weitere Ideen: - **Mit Geld rechnen:** Scheine und Münzen tauschen, um das Bündeln sichtbar zu machen.
+- Unterrichtsideen / Weitere Ideen: - **Plakat „So geht’s“:** Schritt für Schritt mit Beispiel gestalten.
+- Spiele und Methoden: - **Ziffernkarten-Duell:** Jedes Kind bildet aus sechs Karten zwei dreistellige Zahlen; wessen Summe liegt näher an der Zielzahl?
+- Spiele und Methoden: - **Summen-Bingo:** Karten mit Summen, Aufgaben werden genannt.
+
+### mathe/daten-diagramme.md
+
+- Typische Fehler / Weitere: - Strichlisten ohne Fünferbündel sind schwer zu zählen.
+- Unterrichtsideen / Weitere Ideen: - **Wetterbeobachtung:** Einen Monat Temperatur messen und als Liniendiagramm zeichnen.
+- Unterrichtsideen / Weitere Ideen: - **Schulweg-Verkehrszählung:** Autos, Fahrräder, Fußgänger zählen (mit Sicherheit).
+- Unterrichtsideen / Weitere Ideen: - **Daten im Schulgarten:** Pflanzenhöhen, Ernteerträge.
+- Spiele und Methoden: - **Schätzspiel:** Wie viele Kinder mögen Pizza? Schätzen, dann umfragen.
+
+### mathe/wuerfelgebaeude.md
+
+- Typische Fehler / Weitere: - Vorder- und Seitenansicht werden verwechselt.
+- Unterrichtsideen / Weitere Ideen: - **Würfelstadt:** Gemeinsam eine Stadt bauen, Pläne zeichnen.
+- Unterrichtsideen / Weitere Ideen: - **Mindestens – höchstens:** Zu einer Ansicht das kleinste und das größte passende Gebäude bauen.
+
+### mathe/zahlenmauern.md
+
+- Typische Fehler / Weitere: - Beim Rückwärtsrechnen in der Mauer wird addiert statt subtrahiert.
+- Typische Fehler / Weitere: - Entdeckerpäckchen werden gerechnet, aber das Muster wird nicht beschrieben.
+- Unterrichtsideen / Weitere Ideen: - **Pyramiden im Schulhof:** Mit Kreide große Zahlenmauern malen, Kinder besetzen Steine.
+- Spiele und Methoden: - **Ratespiel:** „Mein Deckstein ist 15, welche Grundzahlen?“
+
+### mathe/sachaufgaben.md
+
+- Unterrichtsideen / Weitere Ideen: - **Fermi-Fragen:** Wöchentliche Schätzfrage mit Lösungsplakat.
+- Unterrichtsideen / Weitere Ideen: - **Aufgaben-Doktor:** Aufgaben mit fehlenden oder zu vielen Angaben „heilen“.
+- Unterrichtsideen / Weitere Ideen: - **Tagesaufgabe:** Jeden Tag eine Aufgabe aus dem Schulalltag (Mittagessen, Pausenverkauf, Busfahrt).
+- Unterrichtsideen / Weitere Ideen: - **Aufgaben im Projekt:** Klassenfahrt, Schulfest, Schulgarten mit Rechnungen planen.
+- Spiele und Methoden: - **Rechengeschichten raten:** Rechnung wird genannt, Kinder erfinden die Geschichte.
+- Spiele und Methoden: - **Detektiv-Spiel:** Welche Angaben brauchen wir? Streiche Unwichtiges.
