@@ -149,6 +149,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | werken | holz-baum-brett.md | 16 | 2 | 3 | 11 |
 | werken | papier-sorten.md | 16 | 0 | 3 | 13 |
 | werken | schneiden-kleben.md | 14 | 0 | 4 | 10 |
+| werken | buchbinden.md | 13 | 0 | 4 | 9 |
+| werken | energie-kraftwerk.md | 15 | 0 | 3 | 12 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -200,6 +202,11 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | guvpap | Bundesverband der Unfallkassen (1996): Papier – Ein Handbuch für Lehrkräfte, GUV-SI 8037 (gedruckte Seiten) | papier-sorten u. a. |
 | lpwe26 | Thüringer Lehrplan Werken 2026 (Erprobungsfassung) als Beleg im Text | schneiden-kleben u. a. |
 | lpwe10 | Thüringer Lehrplan Werken 2010 als Beleg im Text | schneiden-kleben u. a. |
+| bmwenetz | BMWE: Das deutsche Stromnetz | energie-kraftwerk |
+| ubaee | UBA: Indikator Anteil Erneuerbare am Bruttostromverbrauch | energie-kraftwerk |
+| suvast | Suva: Stromschlag | energie-kraftwerk, stromkreis-modell |
+| dbstrom | Deutsche Bahn: Vorsicht Strom! | energie-kraftwerk |
+| dbsich | Deutsche Bahn: Sicher unterwegs | energie-kraftwerk |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -1412,3 +1419,37 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Collage** aus ausgeschnittenen Zeitschriftenformen (Formen und Farben, KB).
 - Unterrichtsideen / Weitere Ideen: - **Scherenschnitt** (gefaltetes Papier, symmetrische Muster – Verbindung Mathe).
 - Unterrichtsideen / Weitere Ideen: - **Tisch- oder Fensterschmuck** zu Jahreszeiten.
+
+### werken/buchbinden.md
+
+- Sachinfo „Pappe beziehen“ (ersetzt): Beim **Beziehen** wird eine Pappe mit Papier (z. B. Kleisterpapier) überzogen. Grundregeln:
+- Sachinfo „Gelenkverbindung mit Buchbinderleinen“ (ersetzt): Für eine **Mappe** oder einen Bucheinband werden zwei Pappen mit einem Streifen **Buchbinderleinen** verbunden.
+- Sachinfo „Leinenecken“ (ersetzt): **Leinenecken** schützen die Ecken eines Einbands.
+- Sachinfo „Werkzeuge“ (ersetzt): Stahlmaßstab, Bleistift, Schere oder Handhebelschere, Falzbein, Pinsel, Kleister/Weißleim, Makulatur (Altpapier als Unterlage), Gewichte zum Pressen.
+- Versuche „Laufrichtung beim Beziehen“: Zwei Pappstreifen beziehen: einmal mit gleicher, einmal mit gekreuzter Laufrichtung. Nach dem Trocknen vergleichen.
+- Typische Fehler: - Pappe statt Papier einkleistern – das Papier wirft Falten.
+- Typische Fehler: - Ecken nicht abschrägen – es entstehen dicke Klumpen.
+- Typische Fehler: - Gelenk zu schmal – die Mappe lässt sich nicht schließen.
+- Typische Fehler: - Laufrichtungen kreuzen – der Einband wölbt sich.
+- Unterrichtsideen / Weitere Ideen: - **Zeichenmappe** oder **Notizbuch** mit eigenem Kleisterpapier (Projekt über mehrere Wochen).
+- Unterrichtsideen / Weitere Ideen: - **Einfache Heftung** (Fadenheftung mit drei Löchern) für ein kleines Buch.
+- Unterrichtsideen / Weitere Ideen: - **Besuch in einer Buchbinderei** oder Video eines Handwerksbetriebs (BO).
+- Unterrichtsideen / Weitere Ideen: - **Lieblingsbuch-Schutzhülle** aus Packpapier.
+
+### werken/energie-kraftwerk.md
+
+- Sachinfo „Energieträger“ (ersetzt): Strom wird aus **Energieträgern** gewonnen:
+- Sachinfo „Wie ein Kraftwerk Strom erzeugt“: In den meisten Kraftwerken dreht sich ein **Generator** – ähnlich wie ein Fahrraddynamo:
+- Sachinfo „Der Weg des Stroms“ (ersetzt): 1. **Kraftwerk** – 2. **Umspannwerk:** Die Spannung wird stark erhöht (Hochspannung), damit unterwegs wenig Energie verloren geht. – 3. **Hochspannungsleitungen** an großen **Strommasten** über weite Strecken. – 4. **Umspannwerk** nahe der Stadt: Spannung wird verringert. – 5. **Trafostation** im Wohngebiet: Spannung wird auf **230 V** gesenkt. – 6. **Hausanschluss** mit **Stromzähler** und Sicherungskasten. – 7. **Steckdose** und Lampe.
+- Sachinfo „Gefahren“ (ersetzt): 230 V aus der Steckdose und Hochspannung sind **lebensgefährlich**: nie etwas in Steckdosen stecken, keine beschädigten Kabel berühren, nie auf Strommasten oder Bahnwagen klettern, Abstand zu Oberleitungen und heruntergefallenen Leitungen halten, Drachen nicht in der Nähe von Leitungen steigen lassen.
+- Sachinfo „Früher und heute“: Licht kam früher von Kerzen, Öl- und Gaslampen. Ab Ende des 19. Jahrhunderts setzte sich die elektrische **Glühlampe** durch, heute die **LED**. Viele Haushaltsgeräte (Waschmaschine, Staubsauger, Kühlschrank) haben die Arbeit im Haushalt stark verändert (KB).
+- Versuche „Dynamo“: Ein Fahrraddynamo an eine Lampe anschließen und das Rad drehen: Bewegung wird zu Strom.
+- Versuche „Solarzelle“: Eine kleine Solarzelle an einen Motor anschließen: Was passiert in der Sonne, im Schatten, unter einer Abdeckung?
+- Sachinfo / Strom sparen: - Licht ausschalten, wenn niemand im Raum ist.
+- Typische Fehler: - „Der Strom kommt aus der Steckdose.“ – Die Steckdose ist nur das Ende eines langen Weges.
+- Typische Fehler: - Glauben, ausgeschaltete Geräte im Stand-by verbrauchen nichts.
+- Typische Fehler: - Strom und Energie gleichsetzen: Strom ist eine Form, Energie zu transportieren.
+- Unterrichtsideen / Weitere Ideen: - **Stromdetektive:** Welche Geräte gibt es zu Hause und in der Schule? Welche laufen im Stand-by?
+- Unterrichtsideen / Weitere Ideen: - **Energiespar-Plakat** für die Klasse (BNE).
+- Unterrichtsideen / Weitere Ideen: - **Recherche** zu Windrädern oder Solaranlagen in der Nähe (MB); Exkursion zu einem Windpark oder Wasserkraftwerk.
+- Unterrichtsideen / Weitere Ideen: - **Rollenspiel:** Die Reise eines Stromteilchens vom Kraftwerk zur Lampe.

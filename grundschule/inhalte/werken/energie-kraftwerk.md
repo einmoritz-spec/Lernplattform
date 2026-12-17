@@ -24,47 +24,30 @@ Das Kennenlernen erneuerbarer Energiequellen wird vorangestellt, um ein Produkt 
 Die Lernenden erkennen, dass ein Wasserrad die Nutzung der Wasserkraft ermöglicht. Bauteile der Wasserkraftanlage der Handreichung: **Wasserrad – Welle – Reduzierhülse – Generator – Litze – LED**. Als Generator wird ein Motor verwendet; statt der LED (5 mm, Low-Current 2 mA) kann ein Messgerät angeschlossen werden. Die Holzkonstruktion der Handreichung ermöglicht, dass das durch die Lernenden gefertigte Wasserrad zu einer Wasserkraftanlage mit Anschluss an einen Stromkreis genutzt werden kann. [[swk 26]]
 
 ### Energieträger
-Strom wird aus **Energieträgern** gewonnen: [[ohne Beleg]]
+Der Anteil der **erneuerbaren Energien** am Bruttostromverbrauch in Deutschland stieg zwischen 2000 und 2025 von 6,3 % auf 55,1 %. [[ubaee 1]] Energieträger zur Stromerzeugung sind:
 - **fossile Energieträger:** Braunkohle, Steinkohle, Erdgas, Erdöl – sie sind vor Millionen Jahren entstanden, gehen zur Neige und setzen beim Verbrennen **Kohlendioxid** frei, das das Klima erwärmt.
 - **erneuerbare Energien:** **Sonne**, **Wind**, **Wasser**, Biomasse (Holz, Biogas) und Erdwärme – sie stehen immer wieder zur Verfügung und verursachen beim Betrieb kaum Kohlendioxid. In Deutschland stammt heute ein großer Teil des Stroms aus erneuerbaren Quellen, vor allem aus Wind und Sonne.
 
 ### Wie ein Kraftwerk Strom erzeugt
-In den meisten Kraftwerken dreht sich ein **Generator** – ähnlich wie ein Fahrraddynamo: [[ohne Beleg]]
 - Im **Kohle- oder Gaskraftwerk** wird Wasser zu Dampf erhitzt, der Dampf treibt eine **Turbine** an.
 - Im **Wasserkraftwerk** treibt fließendes Wasser die Turbine.
 - Im **Windrad** drehen die Rotorblätter den Generator.
 - **Solarzellen** (Photovoltaik) wandeln Sonnenlicht direkt in Strom um.
 
 ### Der Weg des Stroms
-1. **Kraftwerk** – 2. **Umspannwerk:** Die Spannung wird stark erhöht (Hochspannung), damit unterwegs wenig Energie verloren geht. – 3. **Hochspannungsleitungen** an großen **Strommasten** über weite Strecken. – 4. **Umspannwerk** nahe der Stadt: Spannung wird verringert. – 5. **Trafostation** im Wohngebiet: Spannung wird auf **230 V** gesenkt. – 6. **Hausanschluss** mit **Stromzähler** und Sicherungskasten. – 7. **Steckdose** und Lampe. [[ohne Beleg]]
+Das **Übertragungsnetz** transportiert den Strom mit **Höchstspannung** (220 oder 380 Kilovolt); über **Umspannwerke** gelangt er in die Verteilnetze (Hoch-, Mittel- und Niederspannung). Das **Niederspannungsnetz** (230 V oder 400 V) dient der Feinverteilung – an ihm sind die privaten Haushalte angeschlossen. [[bmwenetz 1]]
 
 ### Gefahren
-230 V aus der Steckdose und Hochspannung sind **lebensgefährlich**: nie etwas in Steckdosen stecken, keine beschädigten Kabel berühren, nie auf Strommasten oder Bahnwagen klettern, Abstand zu Oberleitungen und heruntergefallenen Leitungen halten, Drachen nicht in der Nähe von Leitungen steigen lassen. [[ohne Beleg]]
+Bereits **230 Volt** Wechselspannung (Netzspannung) können tödlich sein. [[suvast 1]] Durch Bahn-Oberleitungen fließen **15.000 Volt**, das 65-Fache der Steckdose; schon in einem Abstand von 1,5 Metern kann der Strom überspringen. Deshalb nie auf Wagen oder Oberleitungsmasten klettern; auch das Betreten von Bahnanlagen ist verboten. [[dbstrom 1]] Auf Hochspannungsmasten zu steigen ist ebenfalls lebensgefährlich, und Drachen oder Modellflugzeuge darf man nie in der Nähe von Ober- und Hochspannungsleitungen steigen lassen. [[dbsich 1]]
 
 ### Strom sparen
-- Licht ausschalten, wenn niemand im Raum ist. [[ohne Beleg]]
 - Geräte ganz ausschalten statt **Stand-by** (schaltbare Steckerleiste).
 - **LED-Lampen** statt Glühlampen (brauchen nur einen Bruchteil des Stroms).
 - Kühlschranktür schnell schließen, Wäsche an der Luft trocknen.
 - Ladegeräte nach dem Laden aus der Steckdose ziehen.
 
-### Früher und heute
-Licht kam früher von Kerzen, Öl- und Gaslampen. Ab Ende des 19. Jahrhunderts setzte sich die elektrische **Glühlampe** durch, heute die **LED**. Viele Haushaltsgeräte (Waschmaschine, Staubsauger, Kühlschrank) haben die Arbeit im Haushalt stark verändert (KB). [[ohne Beleg]]
-
-## Typische Fehler
-- „Der Strom kommt aus der Steckdose.“ – Die Steckdose ist nur das Ende eines langen Weges. [[ohne Beleg]]
-- Glauben, ausgeschaltete Geräte im Stand-by verbrauchen nichts. [[ohne Beleg]]
-- Strom und Energie gleichsetzen: Strom ist eine Form, Energie zu transportieren. [[ohne Beleg]]
-
 ## Bilder
 ![Der Weg des Stroms vom Kraftwerk bis zur Steckdose](werken/kraftwerk.svg)
-
-## Versuche
-### Dynamo
-Ein Fahrraddynamo an eine Lampe anschließen und das Rad drehen: Bewegung wird zu Strom. [[ohne Beleg]]
-
-### Solarzelle
-Eine kleine Solarzelle an einen Motor anschließen: Was passiert in der Sonne, im Schatten, unter einer Abdeckung? [[ohne Beleg]]
 
 ## Unterrichtsideen
 ### Aus der Handreichung – Wasserrad und Energiequellen
@@ -77,12 +60,6 @@ Die Handreichung verknüpft die Lernbereiche „Nutzen von elektrischem Strom“
 - **Sequenz 3 – Untersuchen von Materialien zur elektrischen Leitfähigkeit:** technisches Experiment zum einfachen Stromkreis, siehe [Stromkreis im Modell](#/thema/werken/stromkreis-modell). [[swk 23]]
 - **Sequenz 4 – Konstruieren einer Wasserkraftanlage:** Verdeutlichen der Verwendung des gefertigten Wasserrades zur Energiegewinnung – Besprechen der Schutzmaßnahmen und Verhaltensweisen im Umgang mit elektrischem Strom – Planen der Lösungsidee (Bauteile festlegen, Schaltplan anfertigen) – Durchführen der Konstruktion – Prüfen der Wasserkraftanlage auf Funktionsfähigkeit, ggf. Optimieren. [[swk 24]]
 - **Differenzierung:** Für wenig Kreative oder Lernende mit Unsicherheiten wird die Verwendung von Baukastenteilen ermöglicht. Als Hilfe bei Schwierigkeiten in der Feinmotorik dient eine vorgefertigte Holzkonstruktion. [[swk 24]]
-
-### Weitere Ideen
-- **Stromdetektive:** Welche Geräte gibt es zu Hause und in der Schule? Welche laufen im Stand-by? [[ohne Beleg]]
-- **Energiespar-Plakat** für die Klasse (BNE). [[ohne Beleg]]
-- **Recherche** zu Windrädern oder Solaranlagen in der Nähe (MB); Exkursion zu einem Windpark oder Wasserkraftwerk. [[ohne Beleg]]
-- **Rollenspiel:** Die Reise eines Stromteilchens vom Kraftwerk zur Lampe. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Weg-des-Stroms-Kette:** Bildkarten in die richtige Reihenfolge legen.

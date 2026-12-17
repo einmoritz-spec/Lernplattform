@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Schere sicher führen, gerade und kurvige Risse schneiden, Handhebelschere, Lochzange, passende Klebstoffe.
 lehrplan: th26-we-2, th26-we-3, th10-we-2, pr-te-tb2, pr-te-dah1
 bild: werken/schneiden.svg
-buch: swk 12–13, 28–29, 40–43 | guvpap 9–10, 7, 8–9, 12, 14 | lpwe26 13 | lpwe10 9–11
+buch: swk 12–13, 28–29, 40–43 | guvpap 9–10, 7, 8–9, 12, 14 | lpwe26 11 | lpwe10 10
 laender: th
 schlagworte: Schneiden, Schere, Linkshänderschere, Handhebelschere, Papierschneidemaschine, Lochzange, Locheisen, Kleben, Klebestift, Flüssigkleber, Weißleim, Kleister, Zacken, Kurve, Riss, Schneidlinie
 ---
@@ -37,7 +37,7 @@ Bei Scheren die **Vorspannung** regelmäßig kontrollieren; Scheren nicht als Sc
 - Grobe Teile erst **grob ausschneiden**, dann genau an der Linie.
 
 ### Handhebelschere und Papierschneidemaschine
-Der Lehrplan 2026 nennt fakultativ für Klassenstufe 4: „mit der **Handhebelschere** am geraden Riss schneiden“ [[lpwe26 13]]; im Lehrplan 2010 steht das Schneiden mit der Schere und der **Papierschneidemaschine**. [[lpwe10 9–11]] Bei der Papierschneidemaschine verhindert ein Gegengewicht am Schwenkarm, dass das Obermesser selbstständig herunterfällt; die Maschine wird vor unbefugtem Zugriff gesichert. [[guvpap 7]] Es arbeitet nur ein Kind gleichzeitig, es wird nur ein Blatt geschnitten und der Niederhalter benutzt. [[guvpap 8–9]]
+Der Lehrplan 2026 nennt fakultativ für Klassenstufe 4: „mit der **Handhebelschere** am geraden Riss schneiden“ [[lpwe26 11]]; im Lehrplan 2010 steht das Schneiden mit der Schere und der **Papierschneidemaschine**. [[lpwe10 10]] Bei der Papierschneidemaschine verhindert ein Gegengewicht am Schwenkarm, dass das Obermesser selbstständig herunterfällt; die Maschine wird vor unbefugtem Zugriff gesichert. [[guvpap 7]] Es arbeitet nur ein Kind gleichzeitig, es wird nur ein Blatt geschnitten und der Niederhalter benutzt. [[guvpap 8–9]]
 
 ### Lochen
 Das **Locheisen** eignet sich für Kreise bis etwa 30 mm Durchmesser; man schlägt es auf **Hartholz** als Unterlage mit einem Hammer bis 200 g durch. [[guvpap 12]]
