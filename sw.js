@@ -71,7 +71,10 @@ async function netzZuerst(e) {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   const url = new URL(req.url);
-  if (req.method !== 'GET' || url.origin !== location.origin) return;
+  if (req.method !== 'GET') return;
+  // große PDFs aus dem Repo „lernplattform-dateien“ (raw.githubusercontent.com): wie eigene Dateien behandeln, damit sie offline gehen
+  if (url.origin === 'https://raw.githubusercontent.com' && url.pathname.toLowerCase().startsWith('/einmoritz-spec/lernplattform-dateien/')) { e.respondWith(netzZuerst(e)); return; }
+  if (url.origin !== location.origin) return;
   if (url.pathname.startsWith(EN)) {
     e.respondWith((async () => {
       const cache = await caches.open(CACHE_EN);

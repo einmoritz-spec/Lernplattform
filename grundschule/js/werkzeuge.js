@@ -451,7 +451,7 @@ ${nachbarnTabelle(D, "", sp)}<div class="fuss">Nach Lehnert / Köhler / Benkowit
 }
 /* Pop-up zu einem Feld: belegte Gründe, darunter Drucken mit Hervorhebung */
 const nbQ = (id, s, n, t = s) => `<a class="nb-q" href="#" data-buch="${id}|${s}">${n} S. ${t}</a>`;
-const nbL = ([n, u]) => `<a class="nb-q" href="${u}" target="_blank" rel="noopener">${n}</a>`;
+const nbL = ([n, u]) => `<a class="nb-q" href="${window.dateiUrl ? window.dateiUrl(u) : u}" target="_blank" rel="noopener">${n}</a>`;
 function nbGruende(D, r, c) {
   const I = window.NACHBARN_INFO || {}, a = D.namen[r], b = D.namen[c], v = D.m[r][c], key = [a, b].sort().join("|");
   const fa = I.familie?.[a], fb = I.familie?.[b], za = I.zehrer?.[a], zb = I.zehrer?.[b], hf = n => I.familie?.[n] === "Hülsenfrüchte";

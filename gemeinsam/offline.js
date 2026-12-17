@@ -12,6 +12,11 @@
     return m && repo ? `${m[1]}/${repo}` : 'einmoritz-spec/Lernplattform';
   })();
   const BAUM_URL = `https://api.github.com/repos/${REPO}/git/trees/main?recursive=1`;
+  // große PDFs (Bücher, Zeitschriften) liegen im Repo „lernplattform-dateien“ und kommen über raw.githubusercontent.com
+  const DATEI_REPO = 'einmoritz-spec/lernplattform-dateien';
+  const DATEI_BAUM = `https://api.github.com/repos/${DATEI_REPO}/git/trees/main?recursive=1`;
+  const DATEI_ROH = `https://raw.githubusercontent.com/${DATEI_REPO}/main/`;
+  const DATEI_PFAD = /^grundschule\/(literatur|zeitschriften\/pdf)\//;
   const META = 'lp-off-meta';
   const PAUSE = 15 * 60 * 1000; // so oft wird höchstens beim Repo nachgefragt
 
@@ -30,9 +35,10 @@
     } },
     { id: 'bilder', name: 'Bilder', info: 'Fotos, Material und Heftbilder der Grundschule', passt: (p) => GROSSE_BILDER.test(ORIGINAL(p)) },
     { id: 'buecher', name: 'Bücher', info: 'Fachbücher als PDF', passt: (p) => p.startsWith('grundschule/literatur/') && p.endsWith('.pdf') },
+    { id: 'hefte', name: 'Zeitschriften', info: 'Friedrich-Hefte als PDF', passt: (p) => p.startsWith('grundschule/zeitschriften/pdf/') && p.endsWith('.pdf') },
   ];
   const cacheName = (id) => 'lp-off-' + id;
-  const url = (p) => new URL(p, BASIS).href;
+  const url = (p) => DATEI_PFAD.test(p) ? DATEI_ROH + p : new URL(p, BASIS).href;
 
   /* Zustand je Paket: { an, shas: {pfad: sha}, anzahl, bytes } – liegt im Cache-Speicher, nicht im localStorage */
   const metaKey = (id) => url('__offline/' + id + '.json');
@@ -63,7 +69,12 @@
     if (!r.ok) throw new Error('Repo nicht erreichbar');
     const d = await r.json();
     try { localStorage.setItem('lernplattform:offline-zeit', String(Date.now())); } catch { /* privat */ }
-    return baum = d.tree.filter((x) => x.type === 'blob');
+    let extra = [];
+    try {
+      const r2 = await fetch(DATEI_BAUM, { cache: 'no-store', headers: { Accept: 'application/vnd.github+json' } });
+      if (r2.ok) extra = (await r2.json()).tree.filter((x) => x.type === 'blob' && DATEI_PFAD.test(x.path));
+    } catch { /* Dateien-Repo gerade nicht erreichbar */ }
+    return baum = d.tree.filter((x) => x.type === 'blob' && !DATEI_PFAD.test(x.path)).concat(extra);
   }
 
   /* Fortschritt für die Anzeige */

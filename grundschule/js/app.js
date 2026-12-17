@@ -939,7 +939,13 @@ window.belegZiele = belegZiele;
 /* „S. 32–34“ → alle Seitenzahlen des Bereichs */
 const seitenBereich = ref => { const m = String(ref).match(/(\d+)\s*[–-]\s*(\d+)/); if (!m) return [parseInt(ref, 10) || 1]; const a = +m[1], b = Math.min(+m[2], a + 8); const l = []; for (let i = a; i <= b; i++) l.push(i); return l; };
 /* PDF im eingebauten Leser öffnen (fällt sonst auf den Browser zurück) */
+/* Große PDFs (Lesefassungen der Literatur und der Zeitschriften) liegen im Repo „lernplattform-dateien“, damit die Website
+   unter GitHubs 1-GB-Grenze bleibt. raw.githubusercontent.com erlaubt das Laden von hier (CORS). */
+const DATEIEN = "https://raw.githubusercontent.com/einmoritz-spec/lernplattform-dateien/main/grundschule/";
+function dateiUrl(p) { return typeof p === "string" && /^(literatur|zeitschriften\/pdf)\//.test(p) ? DATEIEN + p : p; }
+window.dateiUrl = dateiUrl;
 function pdfZeigen({ datei, url, seiten, titel, angabe, schluessel, el, zitat }) {
+  url = dateiUrl(url);
   if (window.PdfLeser) { PdfLeser.oeffne({ datei, url, seite: seiten[0], seiten, titel, angabe, schluessel, zitat, kontext: el ? PdfLeser.kontextVon(el) : "" }); return; }
   window.open((datei ? URL.createObjectURL(datei) : url) + "#page=" + seiten[0], "_blank");
 }
@@ -1046,7 +1052,7 @@ function literaturHtml() {
   const l = (Z.lit || []);
   if (!l.length) return "";
   const zeile = b => b.pdf
-    ? `<div class="lit"><div><b>${esc(b.titel)}</b><small>${b.autoren ? esc(b.autoren) + " · " : ""}${esc(b.verlag)}${b.jahr ? " " + esc(b.jahr) : ""}</small>${b.lizenz ? `<small class="lit-lizenz">${esc(b.lizenz)}</small>` : ""}</div><a class="knopf" href="${esc(b.pdf)}" target="_blank" rel="noopener">Öffnen</a></div>`
+    ? `<div class="lit"><div><b>${esc(b.titel)}</b><small>${b.autoren ? esc(b.autoren) + " · " : ""}${esc(b.verlag)}${b.jahr ? " " + esc(b.jahr) : ""}</small>${b.lizenz ? `<small class="lit-lizenz">${esc(b.lizenz)}</small>` : ""}</div><a class="knopf" href="#" data-buch="${esc(b.id)}|1">Öffnen</a></div>`
     : `<div class="lit"><div><b>${esc(b.titel)}</b><small>${b.autoren ? esc(b.autoren) + " · " : ""}${esc(b.verlag)} ${esc(b.jahr)}${b.isbn ? " · ISBN " + esc(b.isbn) : ""}</small></div>
     <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`;
   const REIHEN_LIT = { bmleh: "Broschüren des Bundeslandwirtschaftsministeriums", bzfe: "Bundeszentrum für Ernährung (BZfE)", pikas: "PIKAS (DZLM) – Handreichungen, Sachinfos und Unterrichtsseiten", dzlm: "DZLM – Mahiko und primakom" };
