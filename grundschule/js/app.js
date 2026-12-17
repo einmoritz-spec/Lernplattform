@@ -1528,12 +1528,12 @@ async function zeigeGestalten(teil, schluessel, eintrag) {
   if (teil && ZS_DIDAKTIK[teil]) { location.replace("#/gestalten/didaktik/" + teil); return; }   // alte Links
   const bereich = ["didaktik", "planung", "jahr"].includes(teil) ? teil : "klassenleben";
   kopf("gestalten");
-  unterleiste([["klassenleben", "Klassenleben"], ["didaktik", "Didaktik"], ["planung", "Stundenplanung"], ["jahr", "Jahresplan"]].map(([k, n]) =>
+  unterleiste((NUR_PLANUNG ? [["planung", "Stundenplanung"]] : [["klassenleben", "Klassenleben"], ["didaktik", "Didaktik"], ["planung", "Stundenplanung"], ["jahr", "Jahresplan"]]).map(([k, n]) =>
     `<a href="#/gestalten/${k}" class="ul-l ${bereich === k ? "aktiv" : ""}">${n}</a>`).join(""));
   if (bereich === "didaktik") return zeigeDidaktik(schluessel);
   if (bereich === "planung" || bereich === "jahr") {
     try { await planungLaden(); } catch { haupt().innerHTML = `<div class="seite leer">Die Planung konnte nicht geladen werden.</div>`; return; }
-    return bereich === "jahr" ? Jahresplan.zeige(haupt(), { Z, LAENDER, FAECHER }) : Planung.zeige(haupt(), schluessel, { Z, LAENDER, thema });
+    return bereich === "jahr" ? Jahresplan.zeige(haupt(), { Z, LAENDER, FAECHER }) : Planung.zeige(haupt(), schluessel, { Z, LAENDER, thema, daten: schluessel === "teilen" ? eintrag : "" });
   }
   const kl = await klassenleben();
   const kat = kl.kategorien.find(k => k.id === schluessel);
@@ -1640,6 +1640,8 @@ function eltern() {
 /* Geteilte Arbeitsblätter: Empfänger bleiben im Arbeitsblatt-Tool (für diesen Tab), der Rest des Portals ist nicht erreichbar */
 const NUR_TAFEL = new URLSearchParams(location.search).has("tafel");
 const NUR_AB = "gsp.nurArbeitsblatt";
+/* …/grundschule/?planung: geteilte Stundenplanung – nur Stunden und Einheiten, kein Portal */
+const NUR_PLANUNG = new URLSearchParams(location.search).has("planung");
 /* …/grundschule/?arbeitsblatt: geteiltes Arbeitsblatt-Tool – bleibt so, auch nach Neuladen oder als Lesezeichen */
 const NUR_AB_LINK = new URLSearchParams(location.search).has("arbeitsblatt");
 const nurAB = () => { if (NUR_AB_LINK) return true; try { return sessionStorage.getItem(NUR_AB) === "1"; } catch { return false; } };
@@ -1651,6 +1653,11 @@ async function route() {
   if (NUR_TAFEL) {
     document.body.classList.add("nur-tafel"); document.title = "Tafeltool";
     if (p[0] !== "klasse") { location.replace("#/klasse/" + ls.get("klasseZuletzt", "timer")); return; }
+  }
+  if (NUR_PLANUNG) {
+    document.body.classList.add("nur-planung"); document.title = "Stundenplanung";
+    const marke = document.querySelector(".logo > span"); if (marke) marke.textContent = "Stundenplanung";
+    if (p[0] !== "gestalten" || p[1] !== "planung") { location.replace("#/gestalten/planung"); return; }
   }
   if (p[0] === "arbeitsblatt" && p[1] === "teilen") { try { sessionStorage.setItem(NUR_AB, "1"); } catch { } }
   document.body.classList.toggle("nur-ab", nurAB());

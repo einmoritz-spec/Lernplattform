@@ -133,3 +133,50 @@ html.gs-dunkel .pl-summe.ab{background:#4a4128;color:#f4d98a}
   .pl-druck tr{break-inside:avoid}
   .pl-druck .seite-link,.pl-druck .quelle{display:none}
 }
+
+/* ---------- Handy (≤ 700 px): App-Aufbau ---------- */
+.pl-mehr,.pl-sprung{display:none}
+@media (max-width:700px){
+  .pl-ed{gap:14px}
+  .pl-titelzeile{flex-wrap:wrap;gap:12px}
+  .pl-titelzeile h1{flex:1 1 100%;font-size:25px;line-height:1.2}
+  .pl-export{display:none}
+  .pl-ansicht{flex:1;height:42px}
+  .pl-ansicht button{flex:1;font-size:14.5px}
+  .pl-mehr{display:grid;flex:none;width:42px;height:42px;background:var(--karte);box-shadow:var(--schatten);color:var(--tinte)}
+  /* Rahmendaten als ruhige Liste */
+  .pl-meta{display:flex;flex-direction:column;align-items:stretch;gap:0;margin-top:14px;background:var(--karte);border-radius:16px;box-shadow:var(--schatten);padding:2px 0}
+  .pl-meta>*{border-bottom:1px solid var(--linie)}
+  .pl-meta>:last-child{border-bottom:0}
+  .pl-thema,.pl-einheit-chip{width:100%;box-shadow:none;border-left:0;border-radius:0;min-height:58px;padding:8px 16px;background:none}
+  .pl-thema>svg:last-child{margin-left:auto;transform:rotate(-90deg);color:var(--hell)}
+  .pl-feld{flex-direction:row;align-items:center;justify-content:space-between;min-height:54px;padding:6px 12px 6px 16px;box-sizing:border-box}
+  .pl-feld>span{font-size:15px;font-weight:700;color:var(--tinte);text-transform:none;letter-spacing:0}
+  .pl-feld input[type=date],.pl-feld input[type=time]{border:0;background:var(--flaeche);height:38px;font-size:15px}
+  .pl-meta .pl-seg{height:38px}
+  .pl-meta .pl-seg button{padding:6px 10px}
+  #plDauer input{width:42px}
+  /* Sprungleiste */
+  .pl-sprung{display:flex;gap:6px;position:sticky;top:var(--kopf-h,96px);z-index:20;margin:0 -16px;padding:8px 16px;background:color-mix(in srgb,var(--papier,#f8f6f2) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:top .25s}
+  .pl-sprung a{flex:1;text-align:center;padding:8px 0;border-radius:10px;font-size:13.5px;font-weight:800;color:var(--grau);text-decoration:none;background:var(--karte);box-shadow:0 1px 2px rgba(30,38,51,.08)}
+  .pl-sprung a.an{background:var(--f);color:#fff;box-shadow:none}
+  .pl-koerper{display:flex;flex-direction:column;gap:14px}
+  .pl-box{border-radius:16px;padding:16px}
+  .pl-box h3{font-size:11.5px}
+  .pl-frei{font-size:16px}
+  .pl-ue-kopf{gap:8px}
+  .pl-ue-kopf .pl-knopf{flex:1;justify-content:center;height:46px}
+  .pl-ue-kopf .pl-rund{flex:none;width:46px;height:46px;background:var(--karte);box-shadow:var(--schatten)}
+}
+/* Auswahl als Blatt von unten (Handy) */
+.pl-blatt .pl-pop-blatt{position:static;width:auto!important;max-height:none;overflow:visible;box-shadow:none;border-radius:0;background:none;padding:0 14px 6px;gap:4px}
+.pl-blatt .pl-pop-eintrag{min-height:46px;font-size:15.5px}
+.pl-blatt .pl-pop-such input,.pl-blatt .pl-pop-neu input{font-size:16px}
+.pl-blatt .pl-pop details summary{min-height:44px;font-size:14.5px}
+.pl-blatt .sv-vl{padding:12px}
+.pl-blatt .sv-sch,.pl-blatt .sv-rad{min-height:44px;font-size:15px}
+.pl-m-zeile{border:0;background:none;width:100%;text-align:left;font:inherit;cursor:pointer}
+.pl-m-zeile svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--akzent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pl-m-zeile span{display:flex;flex-direction:column;gap:2px}
+.pl-m-zeile small{margin:0!important;font-size:12.5px;font-weight:600;color:var(--hell)}
+.pl-ue-kopf{gap:8px;align-items:center}

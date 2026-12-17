@@ -1191,3 +1191,10 @@ html.gs-dunkel #rundgang.overlay{background:#15171c}
 .iz.offen{grid-column:1/-1}
 .iz.offen .iz-text,.iz.offen .iz-voll{max-width:900px}
 .iz.ohne-t .iz-t{display:none}.iz.ohne-t .iz-text{color:var(--tinte)}
+
+/* Geteilte Stundenplanung (…/grundschule/?planung): nur Logo und Planung, kein Portal */
+body.nur-planung #reiter,body.nur-planung .land-knopf,body.nur-planung #kKlasse,body.nur-planung #kSuche,body.nur-planung #kMenue,body.nur-planung #blattChip,body.nur-planung .m-fach,body.nur-planung .fw-knopf,body.nur-planung .fw-menue{display:none!important}
+body.nur-planung .pl-bezug a,body.nur-planung .pl-chip a,body.nur-planung .pl-sach .seite-link{pointer-events:none}
+body.nur-planung .knoepfe{margin-left:auto}
+body.nur-planung #unterleiste{display:none}
+body.nur-planung .logo-wahl .logo span{display:inline!important;font-size:17px}

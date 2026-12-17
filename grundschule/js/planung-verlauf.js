@@ -139,6 +139,7 @@
 
   /* ---------- Editor ---------- */
   let S; // { sec, p, aendern, voll, meta }
+  let offen = null; // Handy: aufgeklappte Phase (id)
   const fmt = n => n + " Min.";
   function html(p, meta) {
     const { esc, IC, uhr } = L(), sp = spalten(p), [lk, ki] = BESCHRIFTUNG[sp.beschriftung] || BESCHRIFTUNG.kurz;
@@ -148,17 +149,21 @@
       const von = zeit; zeit += +x.min || 0;
       const tz = p.ziele.some(Boolean) ? `<div class="sv-tz">${p.ziele.map((z, j) => z ? `<button data-tz="${meta[j].id}" class="${(x.tz || []).includes(meta[j].id) ? "an" : ""}" data-tip="Teilziel ${j + 1}">${j + 1}</button>` : "").join("")}</div>` : "";
       const soz = SOZ.map(([k, n, s, t]) => { const pos = x.soz.indexOf(k); return `<button data-soz="${k}" class="${pos >= 0 ? "an" : ""}" data-tip="${esc(t || n)}">${s}${pos >= 0 && x.soz.length > 1 ? `<sup>${pos + 1}</sup>` : ""}</button>`; }).join("");
-      return `<tr data-i="${i}" data-art="${art(x.phase)}">
+      const vorschau = [x.lehrer, x.kinder].filter(Boolean).join(" → "), tags = [sozialText(x, true), ...x.methoden].filter(Boolean);
+      return `<tr data-i="${i}" data-art="${art(x.phase)}" class="${offen === x.id ? "offen" : ""}">
+        <td class="sv-kurz"><button class="sv-kurz-b" data-auf aria-expanded="false"><span class="sv-k-zeit"><b>${uhr(p.beginn, von)}</b><small>${x.min} Min.</small></span>
+          <span class="sv-k-mitte"><b>${esc(x.phase || "Phase")}</b>${vorschau ? `<span class="sv-k-text">${esc(vorschau)}</span>` : `<span class="sv-k-text leer">Antippen zum Planen</span>`}${tags.length ? `<span class="sv-k-tags">${tags.map(t => `<i>${esc(t)}</i>`).join("")}</span>` : ""}</span>
+          <span class="sv-k-pfeil">${IC.zu}</span></button></td>
         <td class="sv-g"><button class="sv-zieh" data-tip="Ziehen zum Verschieben" aria-label="Verschieben">${IC.griff}</button></td>
-        <td class="sv-z"><div class="sv-min"><input type="number" min="1" max="240" value="${x.min}" data-f="min" aria-label="Minuten"><span>Min.</span></div><small>${uhr(p.beginn, von)}–${uhr(p.beginn, von + (+x.min || 0))}</small></td>
+        <td class="sv-z"><div class="sv-min"><button class="sv-step" data-step="-1" aria-label="Eine Minute weniger">−</button><input type="number" inputmode="numeric" min="1" max="240" value="${x.min}" data-f="min" aria-label="Minuten"><span>Min.</span><button class="sv-step" data-step="1" aria-label="Eine Minute mehr">+</button></div><small>${uhr(p.beginn, von)}–${uhr(p.beginn, von + (+x.min || 0))}</small></td>
         <td class="sv-ph"><input list="svPhasen" value="${esc(x.phase)}" data-f="phase" placeholder="Phase" aria-label="Phase">${tz}</td>
-        <td><div contenteditable="plaintext-only" data-f="lehrer" data-leer="${esc(lk)} …">${esc(x.lehrer)}</div></td>
-        <td><div contenteditable="plaintext-only" data-f="kinder" data-leer="${esc(ki)} …">${esc(x.kinder)}</div></td>
-        <td class="sv-so"><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button></td>
+        <td class="sv-lk" data-l="${esc(lk)}"><div contenteditable="plaintext-only" data-f="lehrer" data-leer="${esc(lk)} …">${esc(x.lehrer)}</div></td>
+        <td class="sv-ki" data-l="${esc(ki)}"><div contenteditable="plaintext-only" data-f="kinder" data-leer="${esc(ki)} …">${esc(x.kinder)}</div></td>
+        <td class="sv-so" data-l="Sozialform"><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button></td>
         ${sp.methode ? `<td class="sv-mt" data-l="Methode"><div class="sv-chips">${x.methoden.map((m, mi) => `<span class="sv-m" data-mi="${mi}"><span>${esc(m)}</span><button class="sv-m-weg" aria-label="Entfernen">${IC.weg}</button></span>`).join("")}<button class="pl-plus" data-methode data-tip="Methode wählen">${IC.plus}</button></div></td>` : ""}
         ${sp.medien ? `<td class="sv-me" data-l="Material"><div class="pl-chips">${x.medien.map((m, mi) => L().chip(m, mi)).join("")}<button class="pl-plus" data-medium data-tip="Material hinzufügen">${IC.plus}</button></div></td>` : ""}
-        ${sp.kommentar ? `<td><div contenteditable="plaintext-only" data-f="kommentar" data-leer="Begründung …">${esc(x.kommentar)}</div></td>` : ""}
-        <td class="sv-ak"><button data-kopie data-tip="Duplizieren">${IC.kopie}</button><button data-weg data-tip="Entfernen">${IC.weg}</button></td></tr>
+        ${sp.kommentar ? `<td class="sv-ko" data-l="Kommentar"><div contenteditable="plaintext-only" data-f="kommentar" data-leer="Begründung …">${esc(x.kommentar)}</div></td>` : ""}
+        <td class="sv-ak"><button class="sv-m-nur" data-schieb="-1" aria-label="Nach oben">${IC.hoch}</button><button class="sv-m-nur" data-schieb="1" aria-label="Nach unten">${IC.runter}</button><button data-kopie data-tip="Duplizieren" aria-label="Duplizieren">${IC.kopie}</button><button data-weg data-tip="Entfernen" aria-label="Entfernen">${IC.muell}</button><button class="sv-m-nur sv-fertig" data-auf>Fertig</button></td></tr>
         <tr class="sv-zw" data-nach="${i}"><td colspan="${spaltenZahl}"><button data-einfuegen="${i}" aria-label="Phase einfügen">${IC.plus}</button></td></tr>`;
     };
     const kopf = [["sv-g", ""], ["sv-z", "Zeit"], ["sv-ph", "Phase"], ["", lk], ["", ki], ["sv-so", "Sozialform", "Plenum, Einzel-, Partner- oder Gruppenarbeit"],
@@ -190,7 +195,7 @@
   const geaendert = (neuZeichnen) => { S.aendern(); if (neuZeichnen) neu(); };
   const zeitNachziehen = () => {
     const { uhr } = L(), p = S.p; let z = 0;
-    L().$$("tbody tr[data-i]", S.sec).forEach((tr, i) => { const m = +p.phasen[i].min || 0; L().$(".sv-z small", tr).textContent = `${uhr(p.beginn, z)}–${uhr(p.beginn, z + m)}`; z += m; });
+    L().$$("tbody tr[data-i]", S.sec).forEach((tr, i) => { const m = +p.phasen[i].min || 0; L().$(".sv-z small", tr).textContent = `${uhr(p.beginn, z)}–${uhr(p.beginn, z + m)}`; const k = L().$(".sv-k-zeit", tr); if (k) k.innerHTML = `<b>${uhr(p.beginn, z)}</b><small>${m} Min.</small>`; z += m; });
     const s = L().$(".pl-summe", S.sec); s.textContent = `${z} / ${p.dauer} Min.`; s.className = `pl-summe ${z === p.dauer ? "ok" : "ab"}`;
     const alt = L().$(".sv-leiste-w", S.sec); const d = document.createElement("div"); d.innerHTML = leiste(p, z); alt.replaceWith(d.firstElementChild); leisteBinden();
   };
@@ -208,8 +213,11 @@
     tb.onclick = e => {
       const [i, x] = zeileVon(e), nimm = a => e.target.closest(`[data-${a}]`);
       let b;
-      if ((b = nimm("einfuegen"))) { const n = +b.dataset.einfuegen; p.phasen.splice(n + 1, 0, neuePhase("", 5)); geaendert(true); fokus(n + 1, "phase"); return; }
+      if ((b = nimm("einfuegen"))) { const n = +b.dataset.einfuegen, np = neuePhase("", 5); p.phasen.splice(n + 1, 0, np); offen = np.id; geaendert(true); fokus(n + 1, "phase"); return; }
       if (!x) return;
+      if (nimm("auf")) { offen = offen === x.id ? null : x.id; neu(); if (offen) { const tr = L().$$("tbody tr[data-i]", S.sec)[i]; tr?.scrollIntoView({ block: "start", behavior: "smooth" }); } return; }
+      if ((b = nimm("step"))) { x.min = Math.max(1, Math.min(240, (+x.min || 0) + +b.dataset.step)); L().$('[data-f="min"]', b.closest("tr")).value = x.min; S.aendern(); zeitNachziehen(); return; }
+      if ((b = nimm("schieb"))) { const j = i + +b.dataset.schieb; if (j < 0 || j >= p.phasen.length) return; p.phasen.splice(j, 0, p.phasen.splice(i, 1)[0]); geaendert(true); return; }
       if ((b = nimm("soz"))) { const k = b.dataset.soz; x.soz = x.soz.includes(k) ? x.soz.filter(y => y !== k) : [...x.soz, k]; geaendert(true); }
       else if (nimm("ort")) ortWaehlen(nimm("ort"), x);
       else if (nimm("methode")) methodeWaehlen(nimm("methode"), x);
@@ -229,7 +237,7 @@
       else if (e.key === "Enter" && f === "phase") { e.preventDefault(); fokus(i, "lehrer"); }
     };
     tb.addEventListener("pointerdown", ziehenStart);
-    $("#svNeu", sec).onclick = () => { const r = Math.max(5, p.dauer - p.phasen.reduce((a, x) => a + (+x.min || 0), 0)); p.phasen.push(neuePhase("", Math.min(r, 20))); geaendert(true); fokus(p.phasen.length - 1, "phase"); };
+    $("#svNeu", sec).onclick = () => { const r = Math.max(5, p.dauer - p.phasen.reduce((a, x) => a + (+x.min || 0), 0)), np = neuePhase("", Math.min(r, 20)); p.phasen.push(np); offen = np.id; geaendert(true); fokus(p.phasen.length - 1, "phase"); };
     $("#svVorlage", sec).onclick = e => vorlageWaehlen(e.currentTarget);
     $("#svSpalten", sec).onclick = e => spaltenWaehlen(e.currentTarget);
     leisteBinden();
@@ -239,7 +247,7 @@
   /* Zeitleiste: Grenze ziehen (verschiebt Minuten zwischen zwei Phasen; die letzte Grenze verlängert/verkürzt), Klick auf Abschnitt springt zur Zeile */
   function leisteBinden() {
     const { $, $$ } = L(), p = S.p, bar = $("#svLeiste", S.sec); if (!bar) return;
-    bar.onclick = e => { if (e.target.closest(".sv-grenze")) return; const s = e.target.closest(".sv-seg[data-i]"); if (!s) return; const tr = $$("tbody tr[data-i]", S.sec)[+s.dataset.i]; tr?.scrollIntoView({ block: "nearest", behavior: "smooth" }); tr?.classList.add("blink"); setTimeout(() => tr?.classList.remove("blink"), 900); };
+    bar.onclick = e => { if (e.target.closest(".sv-grenze")) return; const s = e.target.closest(".sv-seg[data-i]"); if (!s) return; if (window.Mobil?.handy?.()) { offen = p.phasen[+s.dataset.i]?.id; neu(); } const tr = $$("tbody tr[data-i]", S.sec)[+s.dataset.i]; tr?.scrollIntoView({ block: "nearest", behavior: "smooth" }); tr?.classList.add("blink"); setTimeout(() => tr?.classList.remove("blink"), 900); };
     bar.onpointerdown = e => {
       const g = e.target.closest(".sv-grenze"); if (!g) return;
       e.preventDefault(); g.setPointerCapture(e.pointerId);
