@@ -98,13 +98,15 @@ AB.vorleseTeile = (b, s, o = {}) => {
   for (const c of W.sprachen) {
     const eig = String(o.texte?.[c] || "").trim();
     if (eig) { ueb.push({ l: c, t: eig }); continue; }
-    const u = text ? AB.uebersetze?.(text, c) : null;
+    // Aufgabenstellung: eigene Übersetzung (b.anwUeb) vor dem Wörterbuch
+    const u = !text ? null : o.text == null ? AB.anwUebersetzung?.(b, c) : AB.uebersetze?.(text, c);
     if (!u) { if (text) fehlt.push(c); continue; }
     if (!u.voll) teilweise.push(c);
     ueb.push({ l: c, t: u.t });
   }
   const de = text ? [{ l: "de", t: text }] : [];
-  const teile = W.modus === "nur" ? (ueb.length ? ueb : de) : [...de, ...ueb];
+  // „Nur Übersetzung“ mit Lücken: erst Deutsch, damit kein Satz verloren geht
+  const teile = W.modus === "nur" && !teilweise.length ? (ueb.length ? ueb : de) : [...de, ...ueb];
   return { teile, fehlt, teilweise, W };
 };
 /* Größe: Punkte mindestens 0,36 mm (sicher mit jedem Handy), 13 bis 30 mm */

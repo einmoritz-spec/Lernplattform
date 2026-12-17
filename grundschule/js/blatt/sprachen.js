@@ -82,6 +82,25 @@ AB.uebersetze = (text, code) => {
   return { t: teile.filter(Boolean).join(" "), fam: sp.f, rtl: sp.rtl, voll: teile.every(Boolean) };
 };
 
+/* Übersetzung einer Aufgabenstellung: eigene Übersetzung vor dem Wörterbuch.
+   b.anwUeb = { Sprachcode: { de: deutscher Wortlaut beim Eintragen, t: Übersetzung } } – gilt nur, solange die
+   Aufgabenstellung genau so lautet (danach „veraltet“: wird nicht mehr gedruckt, bis sie bestätigt oder geändert ist). */
+AB.anwSchluessel = t => norm(AB.ohneAuszeichnung ? AB.ohneAuszeichnung(String(t || "")) : String(t || ""));
+AB.anwUebersetzung = (b, code) => {
+  const text = String(b?.anw || "").trim(), sp = SP[code]; if (!text || !sp) return null;
+  const e = b.anwUeb?.[code];
+  if (e && String(e.t || "").trim() && e.de === AB.anwSchluessel(text)) return { t: String(e.t).trim(), fam: sp.f, rtl: sp.rtl, voll: true, eigen: true };
+  return AB.uebersetze(text, code);
+};
+/* Zustand für den Bearbeiten-Bereich: "eigen" | "voll" | "teil" | "keine" (+ veraltet: eigene Übersetzung zu altem Wortlaut) */
+AB.anwUebStatus = (b, code) => {
+  const text = String(b?.anw || "").trim(); if (!text || !SP[code]) return null;
+  const e = b.anwUeb?.[code], hatEigen = !!String(e?.t || "").trim(), veraltet = hatEigen && e.de !== AB.anwSchluessel(text);
+  if (hatEigen && !veraltet) return { art: "eigen", veraltet: false };
+  const u = AB.uebersetze(text, code);
+  return { art: !u ? "keine" : u.voll ? "voll" : "teil", u, veraltet };
+};
+
 /* alle deutschen Sätze, für die es Übersetzungen gibt (Vorschläge für eigene Aufgabenstellungen); lädt die Daten bei Bedarf */
 let SAETZE = null;
 AB.bekannteSaetze = () => {
@@ -99,7 +118,8 @@ AB.satzSprache = (text, o, c, x = {}) => {
   if (u && x.form) u = { ...u, t: x.form(u.t) };
   if (!u) return AB.satz(text, o);
   const d = o.size * PT;
-  if (L.nur) { const t = AB.uebersetzungSvg(u, { x0: o.x0 || 0, y0: o.y0 || 0, w: o.w, size: o.size, farbe: o.farbe || FARBE.tinte, code: L.code, mitte: o.align === "mitte" }); return { ...t, h: Math.max(t.h, d * 1.3) }; }
+  // „Nur Übersetzung“ nur bei vollständiger Übersetzung – sonst gingen die nicht übersetzten Sätze verloren
+  if (L.nur && u.voll) { const t = AB.uebersetzungSvg(u, { x0: o.x0 || 0, y0: o.y0 || 0, w: o.w, size: o.size, farbe: o.farbe || FARBE.tinte, code: L.code, mitte: o.align === "mitte" }); return { ...t, h: Math.max(t.h, d * 1.3) }; }
   const t = AB.satz(text, o), k = AB.uebersetzungSvg(u, { x0: o.x0 || 0, y0: (o.y0 || 0) + t.h + d * .02, w: o.w, size: o.size * .72, code: L.code, mitte: o.align === "mitte" });
   return { ...t, svg: t.svg + k.svg, h: t.h + k.h + d * .12 };
 };

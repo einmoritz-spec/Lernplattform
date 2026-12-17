@@ -316,7 +316,7 @@ AB.exportWord = async (doc, art) => {
           const data = await svgPng(`<g transform="translate(.3 .3)">${a.svg}</g>`, breite + 1, d0 * 1.3 + .6);
           kids.push(new D.ImageRun({ type: data.typ || "png", data, transformation: { width: PX(breite + 1), height: PX(d0 * 1.3 + .6) } }), new D.TextRun({ text: " " }));
         }
-        const u = doc.s.sprache && AB.uebersetze ? AB.uebersetze(text, doc.s.sprache) : null, nur = u && !!(doc.s.spracheNur || doc.s.spracheArt === "nur");
+        const u = doc.s.sprache && AB.anwUebersetzung ? AB.anwUebersetzung(b, doc.s.sprache) : null, nur = u && u.voll && !!(doc.s.spracheNur || doc.s.spracheArt === "nur");
         const uRun = (gr, farbe) => new D.TextRun({ text: u.t, font: u.rtl ? "Noto Sans Arabic" : "Noto Sans", size: Math.round(gr * 2), color: farbe, rightToLeft: u.rtl });
         if (nur) kids.push(uRun(c.size, "16202B")); else kids.push(...W.runs(text));
         if (b.niveau) kids.push(new D.TextRun({ text: "  " + "★".repeat(b.niveau), color: "E0A400", size: Math.round(c.size * 1.4) }));
