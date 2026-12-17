@@ -5,9 +5,9 @@ klassen: 1, 2
 kurz: Münzen und Scheine kennen, Beträge legen, bezahlen und Wechselgeld berechnen.
 lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/geld.svg
-buch: pwb 174–175 | pwb 183 | pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1 | pkepkgvm 1 | ezbbm 1 | bbmuenz 3–6, 16, 19, 42–43 | bbnoten 3–17 | bbmehr 1–6 | mat bbmeposter:1, bbmeab:1, bbmeab:2, bbmeab:3, bbmeab:4, bbmeab:5, bbmeab:6, bbmeab:7, bbmeab:8, bbmeab:9, bbmeab:10, bbmeab:11, bbmeab:12, bbmeab:13 | ptbsi 15, 33
+buch: pwb 174–175 | pwb 183 | pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1 | pkepkgvm 1 | ezbbm 1 | ezbneu 1 | stzscheine 1 | strasbourgep 1 | visitbrussels 1 | dbeu 1 | ezbhaus 1 | curiageb 1 | rateuropa 1 | dezeeneuropa 1 | rechnungshof 1 | bbmuenz 3–6, 16, 19, 42–43 | bbnoten 3–17 | bbmehr 1–6 | mat bbmeposter:1, bbmeab:1, bbmeab:2, bbmeab:3, bbmeab:4, bbmeab:5, bbmeab:6, bbmeab:7, bbmeab:8, bbmeab:9, bbmeab:10, bbmeab:11, bbmeab:12, bbmeab:13 | ptbsi 15, 33
 werkzeug: rechnen:geld
-schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibweise, einkaufen
+schlagworte: Euro, Cent, Münzen, Scheine, neue Banknoten, Banknotenserie, bezahlen, Wechselgeld, Kommaschreibweise, einkaufen
 ---
 ## Sachinfo
 ### Geld als Lernfeld
@@ -54,6 +54,26 @@ Von 2013 bis 2019 wurde die zweite Banknotenserie eingeführt, die **Europa-Seri
 | 500 € | Architektur des 20. Jahrhunderts | 160 × 82 mm | nur erste Serie |
 
 Je höher der Wert, desto größer der Schein.
+
+### Die nächste Banknotenserie: Flüsse und Vögel [[ezbneu 1]]
+Am 14. Dezember 2026 hat der EZB-Rat den Gestaltungsvorschlag „Flüsse und Vögel: Stark durch Vielfalt“ des Ateliers Goppel-Toperngpong aus Regensburg ausgewählt. Die Scheine sind noch Gestaltungsentwürfe; die ersten sollen Anfang der 2030er Jahre in Umlauf kommen, die bisherigen Banknoten bleiben gültig. Anders als in der Europa-Serie mit erfundenen Fenstern, Toren und Brücken zeigt die Rückseite jetzt Gebäude europäischer Institutionen. Die vertraute Farbe der Scheine bleibt erhalten. [[stzscheine 1]]
+
+| Schein | Farbe | Vorderseite | Rückseite |
+|---|---|---|---|
+| 5 € | grau | Mauerläufer an einer Gebirgsquelle | Europäisches Parlament (Straßburg) |
+| 10 € | rot | Eisvogel vor einem Wasserfall | Europäische Kommission (Brüssel) |
+| 20 € | blau | Bienenfresser-Schwarm in einem Flusstal | Europäische Zentralbank (Frankfurt am Main) |
+| 50 € | orange | Weißstorch über einem gewundenen Fluss | Gerichtshof der Europäischen Union (Luxemburg) |
+| 100 € | grün | Säbelschnäbler an einer Flussmündung | Europäischer Rat und Rat der EU (Brüssel) |
+| 200 € | gelb | Basstölpel über dem Meer | Europäischer Rechnungshof (Luxemburg) |
+
+Die Gebäude auf den Rückseiten:
+- **Louise-Weiss-Gebäude, Straßburg (Europäisches Parlament):** Es besteht aus drei Teilen, einem elliptischen Parlamentsflügel, einem runden Turm (60 m) und der Agora; der Plenarsaal hat 750 Plätze. [[strasbourgep 1]]
+- **Berlaymont-Gebäude, Brüssel (Europäische Kommission):** kreuzförmig mit vier Flügeln, 14 Stockwerke, 1967 fertig; der Name stammt vom Kloster der „Dames du Berlaymont“. [[visitbrussels 1]] [[dbeu 1]]
+- **Hauptgebäude der EZB, Frankfurt am Main:** 185 m hoher Büroturm neben der 250 m langen früheren Großmarkthalle, Neubau im November 2014 fertiggestellt. [[ezbhaus 1]]
+- **Gerichtshof der EU, Luxemburg:** Das erste Gebäude (Palais) wurde 1973 auf dem Kirchberg-Plateau eingeweiht, später kamen weitere Gebäude hinzu; der Rocca-Turm (2019) ist mit 118 m das höchste Gebäude Luxemburgs. [[curiageb 1]]
+- **Europa-Gebäude, Brüssel (Europäischer Rat und Rat der EU):** Eine „Laterne“ aus Sitzungssälen steckt in einem Glaskubus, entworfen von Philippe Samyn; seit 2017 in Betrieb. Die Außenhaut besteht aus 3 750 recycelten Fensterrahmen. [[rateuropa 1]] [[dezeeneuropa 1]]
+- **Europäischer Rechnungshof, Luxemburg:** 1977 in Luxemburg eingerichtet, prüft die Einnahmen und Ausgaben der EU. [[rechnungshof 1]]
 
 ### Echtheit prüfen: Fühlen, Sehen, Kippen [[bbnoten 14–17]]
 - **Fühlen:** Das Papier aus Baumwollfasern fühlt sich griffig an; am linken und rechten Rand der Vorderseite lässt sich jeweils eine Reihe kurzer erhabener Linien ertasten, auch Hauptmotiv, Schrift und große Wertzahl sind als Relief spürbar. Die 5- und 10-Euro-Scheine der Europa-Serie sind lackiert und fühlen sich glatt an.

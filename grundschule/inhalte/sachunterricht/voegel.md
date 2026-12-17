@@ -5,8 +5,8 @@ klassen: 1, 2, 3, 4
 kurz: Körperbau, Federn, Nestbau, heimische Vögel, Zugvögel und Vogelschutz.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-4, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/vogel.svg
-buch: gaf 40–41, 51, 64–65, 70–73, 78–79 | wrb 24, 36–39, 47–50, 118–119, 122–123, 129–131, 136–142, 185, 199, 243, 260, 262 | nabuam 1
-schlagworte: Vögel, Federn, Schnabel, Nest, Ei, Amsel, Meise, Spatz, Rotkehlchen, Stieglitz, Distelfink, Neuntöter, Grünspecht, Buntspecht, Waldrand, Gesang, Zugvögel, Standvögel, Vogelschutz, Nistkasten, Vogelzug
+buch: gaf 40–41, 51, 64–65, 70–73, 78–79 | wrb 24, 36–39, 47–50, 118–119, 122–123, 129–131, 136–142, 185, 199, 243, 260, 262 | nabuam 1 | ezbneu 1 | stzscheine 1 | nabuscheine 1 | tpw 80–81, 84–85, 90–91, 112–113
+schlagworte: Vögel, Euro-Schein, Eisvogel, Weißstorch, Basstölpel, Säbelschnäbler, Bienenfresser, Mauerläufer, Federn, Schnabel, Nest, Ei, Amsel, Meise, Spatz, Rotkehlchen, Stieglitz, Distelfink, Neuntöter, Grünspecht, Buntspecht, Waldrand, Gesang, Zugvögel, Standvögel, Vogelschutz, Nistkasten, Vogelzug
 ---
 ## Sachinfo
 Vögel sind **gleichwarme Wirbeltiere** mit **Federn**, **Schnabel** und **Flügeln**. Sie legen **Eier** mit harter Schale. Ihr Körper ist leicht gebaut (hohle Knochen) und ideal zum Fliegen. Vögel leben fast überall: Wald, Garten, Stadt, Gewässer.
@@ -72,6 +72,18 @@ Wenn es um die Ausstattung ihrer Nester geht, können Vogeleltern erstaunlich kr
 
 ### Der sechste Sinn [[gaf 73]]
 Ihr Gespür für das Erdmagnetfeld hilft Vögeln, aus großen Entfernungen nach Hause zu finden. Bis heute ist nicht vollständig geklärt, wie dieser Magnetsinn funktioniert. Dass er existiert, konnten Experimente mit Rotkehlchen nachweisen. Dafür wurden die Vögel in einen Käfig gesetzt und beobachtet, in welche Richtung die Tiere zur Zugzeit hüpften. Im Herbst bevorzugten sie den Südwesten. Daraufhin wurde ein Magnetfeld um den Käfig gelegt. Das Ergebnis: Verändert sich die Ausrichtung des Magnetfelds, ändert sich auch die bevorzugte Richtung der Rotkehlchen.
+
+### Vögel auf den neuen Euro-Scheinen [[ezbneu 1]]
+Die EZB hat am 14. Dezember 2026 den Entwurf „Flüsse und Vögel: Stark durch Vielfalt“ für die nächste Euro-Banknotenserie ausgewählt. Auf der Vorderseite jedes Scheins ist ein Vogel in seiner Flusslandschaft zu sehen, auf der Rückseite ein Gebäude einer EU-Institution. Die ersten neuen Scheine sollen Anfang der 2030er Jahre in Umlauf kommen. Alle sechs Vogelarten brüten auch in Deutschland. [[stzscheine 1]]
+
+| Schein | Vogel | Landschaft auf dem Schein | In Wirklichkeit |
+|---|---|---|---|
+| 5 € | Mauerläufer | Gebirgsquelle | steile Felswände in den Alpen, im Winter auch tiefere Lagen; klettert sehr gut [[stzscheine 1]] [[nabuscheine 1]] |
+| 10 € | Eisvogel (17–20 cm) | Wasserfall | fischreiche Flüsse, Bäche, Seen und Teiche; frisst kleine Fische [[stzscheine 1]] [[tpw 112–113]] |
+| 20 € | Bienenfresser | Flusstal mit Bienenfresser-Schwarm | wärmebegünstigte Regionen, zum Beispiel am Kaiserstuhl; frisst fliegende Insekten; überwintert im südlichen Afrika [[stzscheine 1]] [[nabuscheine 1]] |
+| 50 € | Weißstorch (95–110 cm) | gewundener Fluss | offene Landschaften mit Feuchtwiesen, Weiden und Flussauen; Nester oft auf Hausdächern oder Schornsteinen [[stzscheine 1]] [[tpw 84–85]] |
+| 100 € | Säbelschnäbler (42–46 cm) | Flussmündung | Wattenmeer und Küstenregionen, vor allem an der Nordsee; kleine Krebstiere und Würmer aus flachem Wasser [[stzscheine 1]] [[tpw 90–91]] |
+| 200 € | Basstölpel (85–97 cm) | Meer mit hohen Wellen | über dem Meer; in Deutschland brütet er nur auf Helgoland; fängt Fische im Sturzflug [[stzscheine 1]] [[tpw 80–81]] |
 
 ## Steckbriefe
 :::steckbrief Amsel [[gaf 64–65]]

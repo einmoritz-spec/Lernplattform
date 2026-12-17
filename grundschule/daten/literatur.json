@@ -13941,5 +13941,231 @@
       "verlag": "Grundschulverband",
       "url": "https://doi.org/10.25656/01:17637"
     }
+  },
+  {
+    "id": "ezbneu",
+    "kurz": "EZB: Design der neuen Euro-Banknoten (14.12.2026)",
+    "titel": "EZB wählt Design der neuen Euro-Banknoten aus (Pressemitteilung)",
+    "autoren": "",
+    "verlag": "Europäische Zentralbank",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.de.html",
+    "apa": {
+      "org": "Europäische Zentralbank",
+      "zusatz": "Pressemitteilung vom 14. Dezember 2026, abgerufen am 17.12.2026",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.de.html"
+    },
+    "web": true
+  },
+  {
+    "id": "stzscheine",
+    "kurz": "Stuttgarter Zeitung: Vögel auf den neuen Euro-Scheinen",
+    "titel": "Neue Euro-Scheine: Welche Vögel kann man auch in Deutschland beobachten?",
+    "autoren": "",
+    "verlag": "Stuttgarter Zeitung",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.stuttgarter-zeitung.de/wissen/neue-euro-scheine-welche-voegel-kann-man-auch-in-deutschland-beobachten-79859392.html",
+    "apa": {
+      "org": "Stuttgarter Zeitung",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.stuttgarter-zeitung.de/wissen/neue-euro-scheine-welche-voegel-kann-man-auch-in-deutschland-beobachten-79859392.html"
+    },
+    "web": true
+  },
+  {
+    "id": "nabuscheine",
+    "kurz": "NABU: Vögel auf den neuen Euro-Scheinen",
+    "titel": "Diese Vögel sind auf den neuen Euro-Scheinen",
+    "autoren": "",
+    "verlag": "Naturschutzbund Deutschland (NABU)",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/wir-ueber-uns/news/diese-voegel-sind-auf-den-neuen-euro-scheinen",
+    "apa": {
+      "org": "Naturschutzbund Deutschland (NABU)",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.nabu.de/wir-ueber-uns/news/diese-voegel-sind-auf-den-neuen-euro-scheinen"
+    },
+    "web": true
+  },
+  {
+    "id": "strasbourgep",
+    "kurz": "Stadt Straßburg: Europäisches Parlament",
+    "titel": "Europäisches Parlament",
+    "autoren": "",
+    "verlag": "Stadt Straßburg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.strasbourg.eu/de/web/strasbourg-int/europaeisches-parlament",
+    "apa": {
+      "org": "Stadt Straßburg",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.strasbourg.eu/de/web/strasbourg-int/europaeisches-parlament",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "visitbrussels",
+    "kurz": "visit.brussels: Berlaymont",
+    "titel": "The Berlaymont building",
+    "autoren": "",
+    "verlag": "visit.brussels",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://visit.brussels/en/place/The-Berlaymont-building",
+    "apa": {
+      "org": "visit.brussels",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://visit.brussels/en/place/The-Berlaymont-building",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dbeu",
+    "kurz": "Designing Buildings: Buildings of the EU",
+    "titel": "Buildings of the EU",
+    "autoren": "",
+    "verlag": "Designing Buildings",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://designingbuildings.co.uk/wiki/Buildings_of_the_EU",
+    "apa": {
+      "org": "Designing Buildings",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://designingbuildings.co.uk/wiki/Buildings_of_the_EU",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ezbhaus",
+    "kurz": "EZB: Hauptgebäude",
+    "titel": "Hauptgebäude",
+    "autoren": "",
+    "verlag": "Europäische Zentralbank",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.ecb.europa.eu/ecb/visits/premises//html/index.de.html",
+    "apa": {
+      "org": "Europäische Zentralbank",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.ecb.europa.eu/ecb/visits/premises//html/index.de.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "curiageb",
+    "kurz": "Gerichtshof der EU: Gebäude",
+    "titel": "Gebäude",
+    "autoren": "",
+    "verlag": "Gerichtshof der Europäischen Union",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://curia.europa.eu/site/jcms/d2_5102/de/gebaude-des-gerichtshofs",
+    "apa": {
+      "org": "Gerichtshof der Europäischen Union",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://curia.europa.eu/site/jcms/d2_5102/de/gebaude-des-gerichtshofs",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "rateuropa",
+    "kurz": "Rat der EU: Europa-Gebäude",
+    "titel": "EUROPA: the beating heart of Europe",
+    "autoren": "",
+    "verlag": "Rat der Europäischen Union",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.consilium.europa.eu/it/europa-building-story/",
+    "apa": {
+      "org": "Rat der Europäischen Union",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.consilium.europa.eu/it/europa-building-story/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dezeeneuropa",
+    "kurz": "Dezeen: Europa-Gebäude",
+    "titel": "EU headquarters features glass box containing curvaceous glowing \"lantern\"",
+    "autoren": "",
+    "verlag": "Dezeen",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dezeen.com/2016/12/16/european-union-headquarters-offices-curvaceous-glowing-lantern-glass-box-brussels-belgium/",
+    "apa": {
+      "org": "Dezeen",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.dezeen.com/2016/12/16/european-union-headquarters-offices-curvaceous-glowing-lantern-glass-box-brussels-belgium/"
+    },
+    "web": true
+  },
+  {
+    "id": "rechnungshof",
+    "kurz": "Europäischer Rechnungshof (Broschüre 2008)",
+    "titel": "Apropos … Europäischer Rechnungshof",
+    "autoren": "",
+    "verlag": "Presse- und Informationsdienst der luxemburgischen Regierung",
+    "jahr": "2008",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/brochure/a-propos/A_propos_Cour_des_comptes_europeenne/A_propos_Cour_des_comptes_europeenne-DE.pdf",
+    "apa": {
+      "org": "Presse- und Informationsdienst der luxemburgischen Regierung",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/brochure/a-propos/A_propos_Cour_des_comptes_europeenne/A_propos_Cour_des_comptes_europeenne-DE.pdf"
+    },
+    "web": true
   }
 ]

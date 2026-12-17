@@ -1215,19 +1215,22 @@ function schein(g, xx, y) {
   return { w, h, svg };
 }
 /* Originalbilder (Münzen freigestellt, Scheine verkleinert – deutlich unter 75 % der Originalgröße) */
+let geldSerie = "euro";   // „euro“ = Europa-Serie (Fotos), „neu“ = Entwürfe der neuen Serie (EZB, 14.12.2026)
 function geldBild(g, xx, y) {
   const o = g[3];
+  if (g[2] === "s" && geldSerie === "neu") { const w = o.w * SK, h = w * 9 / 16; return { w, h, svg: S.bild(`bilder/geld/neu/${g[1]}-v.webp`, xx, y, w, h) + S.rect(xx, y, w, h, { farbe: "#00000033", d: .15, rx: .3 }) }; }
   if (g[2] === "s") { const w = o.w * SK, h = w * o.ratio; return { w, h, svg: S.bild(o.bild, xx, y, w, h) + S.rect(xx, y, w, h, { farbe: "#00000033", d: .15, rx: .3 }) }; }
   const w = o.d * MK; return { w, h: w, svg: S.bild(o.bild, xx, y, w, w) };
 }
 const geldStueck = (g, xx, y) => g[3].bild ? geldBild(g, xx, y) : g[2] === "s" ? schein(g, xx, y) : muenze(g, xx, y);
 baustein("geld", {
   name: "Geld", kat: "mathe", such: "euro cent münzen scheine", ic: "M9 8a5 5 0 1 0 .01 0M15 9a5 5 0 1 1-2 9.6",
-  neu: () => ({ anw: GELD_ANW.zaehlen, n: 4, max: 10, cent: true, modus: "zaehlen", arten: 3, frage: false, fz: 2 }),
+  neu: () => ({ anw: GELD_ANW.zaehlen, n: 4, max: 10, cent: true, modus: "zaehlen", serie: "euro", arten: 3, frage: false, fz: 2 }),
   anw: GELD_ANW.zaehlen,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["zaehlen", "Zählen"], ["legen", "Wenigste"], ["verschieden", "Verschieden"], ["wechsel", "Rückgeld"]], gen: true },
     { t: "zahl", k: "arten", l: "Möglichkeiten", min: 2, max: 4, wenn: d => d.modus === "verschieden" }, { t: "zahl", k: "max", l: "Bis … Euro", min: 1, max: 1000, gen: true },
-    { t: "an", k: "cent", l: "Mit Cent", gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 10, gen: true }, { t: "wuerfel" }],
+    { t: "an", k: "cent", l: "Mit Cent", gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 10, gen: true },
+    { t: "wahl", k: "serie", l: "Scheine", o: [["euro", "Europa-Serie"], ["neu", "Neue Serie (Entwurf)"]] }, { t: "wuerfel" }],
   gen: geldGen,
   eigen: {
     felder: [{ k: "eigGeld", l: "Beträge (je Zeile einer)", z: 5, modi: ["zaehlen", "legen", "verschieden"], beispiel: "3,45 €\n12 €\n80 ct\n7,90 €", platzhalter: "z. B. 3,45 € oder 80 ct" },
@@ -1243,6 +1246,15 @@ baustein("geld", {
     },
   },
   render(d, c) {
+    geldSerie = d.serie === "neu" ? "neu" : "euro";
+    const r = this.render0(d, c);
+    if (geldSerie === "neu" && r.h > 0) {
+      const q = satz("Neue Serie: Entwurf der EZB (Atelier Goppel-Toperngpong), 14.12.2026 – die Maße stehen noch nicht fest.", { w: c.w, fam: c.fam, size: c.size * .62, farbe: FARBE.grau, x0: 0, y0: r.h + 4, ohneHilfe: true });
+      return { ...r, h: r.h + 4 + q.h, svg: r.svg + q.svg };
+    }
+    return r;
+  },
+  render0(d, c) {
     if (!d.items) geldGen(d);
     const fs = Math.min(c.size, 5.4 / PT), zeilenH = [];
     let svg = "", y = 0;
