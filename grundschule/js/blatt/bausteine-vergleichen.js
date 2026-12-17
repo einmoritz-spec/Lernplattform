@@ -119,7 +119,7 @@ baustein("scheinwirklich", {
     svg += rahmen(x2, y + (hMax - ih) / 2, iw, ih, bildRechts, c, c.loes);
     y += hMax + 1.2;
     /* Quellen der Bilder, ganz klein */
-    const qL = m === "serie" ? "Europa-Serie: Bundesbank" : E.quelleSchein, f = bildRechts && bildRechts.von ? `Foto: ${bildRechts.von}, aus ${bildRechts.q}` : m === "serie" ? E.quelleSchein : "";
+    const qL = m === "serie" ? "Europa-Serie: Bundesbank" : E.quelleSchein, f = bildRechts && bildRechts.von ? `Foto: ${bildRechts.von}${bildRechts.q ? ", aus " + bildRechts.q : ""}` : m === "serie" ? E.quelleSchein : "";
     const a1 = klein(0, y, iw, qL, c), a2 = f ? klein(x2, y, iw, f, c) : { h: 0, svg: "" };
     svg += a1.svg + a2.svg; y += Math.max(a1.h, a2.h) + 4;
     const br = [y];
