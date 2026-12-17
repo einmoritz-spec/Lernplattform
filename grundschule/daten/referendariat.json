@@ -1,0 +1,712 @@
+{
+ "kategorien": [
+  {
+   "id": "planung",
+   "name": "Unterrichtsplanung und Hospitation"
+  },
+  {
+   "id": "blp",
+   "name": "Benotete Lehrprobe"
+  },
+  {
+   "id": "pruefung",
+   "name": "Prüfungen"
+  },
+  {
+   "id": "ma",
+   "name": "Fachseminar Mathematik"
+  },
+  {
+   "id": "de",
+   "name": "Fachseminar Deutsch"
+  },
+  {
+   "id": "hsk",
+   "name": "Fachseminar Heimat- und Sachkunde"
+  },
+  {
+   "id": "formate",
+   "name": "Ausbildungsformate"
+  },
+  {
+   "id": "vd",
+   "name": "Vorbereitungsdienst"
+  },
+  {
+   "id": "vorlagen",
+   "name": "Formulare"
+  },
+  {
+   "id": "recht",
+   "name": "Rechtliche Grundlagen"
+  },
+  {
+   "id": "bildung",
+   "name": "Bildungsplan und Bildungsstandards"
+  }
+ ],
+ "eintraege": [
+  {
+   "id": "planungsunterlagen-minimalanforderungen",
+   "titel": "Planungsunterlagen – Minimalanforderungen für die Unterrichtshospitation",
+   "kat": "planung",
+   "seiten": 1
+  },
+  {
+   "id": "hospitation-deckblatt",
+   "titel": "Unterrichtshospitation – Deckblatt",
+   "kat": "planung",
+   "seiten": 1
+  },
+  {
+   "id": "hospitation-deckblatt-word",
+   "titel": "Unterrichtshospitation – Deckblatt (Word)",
+   "kat": "planung",
+   "word": "referendariat/hospitation-deckblatt-word.docx"
+  },
+  {
+   "id": "unterrichtsbesuch-niederschrift",
+   "titel": "Niederschrift Unterrichtshospitation / benotete Lehrprobe",
+   "kat": "planung",
+   "seiten": 2,
+   "form": true
+  },
+  {
+   "id": "operatoren-zielformulierung",
+   "titel": "Mögliche Operatoren für Zielformulierungen",
+   "kat": "planung",
+   "seiten": 1
+  },
+  {
+   "id": "tabelle-offene-unterrichtsformen",
+   "titel": "Tabelle für offene Unterrichtsformen",
+   "kat": "planung",
+   "seiten": 1
+  },
+  {
+   "id": "reflexionsschwerpunkte",
+   "titel": "Reflexionsschwerpunkte – Unterricht",
+   "kat": "planung",
+   "seiten": 2
+  },
+  {
+   "id": "reflexion-auswertung",
+   "titel": "Reflexion – Empfehlung zur Auswertung von Unterrichtsstunden",
+   "kat": "planung",
+   "seiten": 1
+  },
+  {
+   "id": "entwurf-anforderungen",
+   "titel": "Unterrichtsentwurf zur Lehrprobe und praktischen Prüfung – Anforderungen",
+   "kat": "blp",
+   "seiten": 5
+  },
+  {
+   "id": "blp-deckblatt",
+   "titel": "Benotete Lehrprobe – Deckblatt",
+   "kat": "blp",
+   "seiten": 1
+  },
+  {
+   "id": "blp-anmeldung",
+   "titel": "Benotete Lehrprobe – Anmeldung",
+   "kat": "blp",
+   "seiten": 1
+  },
+  {
+   "id": "blp-zeitplan",
+   "titel": "Benotete Lehrprobe – Zeitplan",
+   "kat": "blp",
+   "seiten": 2
+  },
+  {
+   "id": "leistungsbilder-hinweise",
+   "titel": "Leistungsbilder – Nutzungshinweise",
+   "kat": "blp",
+   "seiten": 6
+  },
+  {
+   "id": "leistungsbilder-praktisch",
+   "titel": "Leistungsbilder – praktische Prüfung",
+   "kat": "blp",
+   "seiten": 4
+  },
+  {
+   "id": "pruefung-deckblatt",
+   "titel": "Deckblatt für die Prüfungslehrprobe (F 225)",
+   "kat": "pruefung",
+   "seiten": 1,
+   "form": true
+  },
+  {
+   "id": "pruefung-terminvorschlaege",
+   "titel": "Praktische Prüfung – Terminvorschläge Modus 1",
+   "kat": "pruefung",
+   "seiten": 1
+  },
+  {
+   "id": "leistungsbilder-muendlich",
+   "titel": "Leistungsbilder – mündliche Prüfung",
+   "kat": "pruefung",
+   "seiten": 3
+  },
+  {
+   "id": "ma-hinweise-unterrichtsplanung",
+   "titel": "Hinweise zur Unterrichtsplanung (Handout)",
+   "kat": "ma",
+   "seiten": 8
+  },
+  {
+   "id": "ma-lernvoraussetzungen-beispiel",
+   "titel": "Lernvoraussetzungen – Beispiel Mathematik (Mal-Plus-Haus)",
+   "kat": "ma",
+   "seiten": 4,
+   "start": 4
+  },
+  {
+   "id": "foerderschwerpunkte-fachbegriffe",
+   "titel": "Sonderpädagogische Förderschwerpunkte in Thüringen – Fachbegriffe",
+   "kat": "ma",
+   "seiten": 2
+  },
+  {
+   "id": "ma-fachseminar-1",
+   "titel": "1. Fachseminar Mathematik – kompetenzorientiert planen und gestalten",
+   "kat": "ma",
+   "seiten": 72
+  },
+  {
+   "id": "meyer-indikatoren",
+   "titel": "Indikatoren der 10 Merkmale guten Unterrichts nach Hilbert Meyer",
+   "kat": "ma",
+   "seiten": 3
+  },
+  {
+   "id": "merkmale-guter-mathematikunterricht",
+   "titel": "Merkmale guten Mathematik-Unterrichts (Plakat)",
+   "kat": "ma",
+   "seiten": 1
+  },
+  {
+   "id": "offene-aufgaben",
+   "titel": "Offene Aufgaben – Struktur und Beispiele",
+   "kat": "ma",
+   "seiten": 2
+  },
+  {
+   "id": "rasch-offene-aufgaben-1-2",
+   "titel": "Rasch: Offene Aufgaben 1/2 – Übersicht",
+   "kat": "ma",
+   "seiten": 4
+  },
+  {
+   "id": "rasch-offene-aufgaben-3-4",
+   "titel": "Rasch: Offene Aufgaben 3/4 – Übersicht",
+   "kat": "ma",
+   "seiten": 3
+  },
+  {
+   "id": "forschendes-lernen-modelle",
+   "titel": "Modelle für forschendes und aktiv-entdeckendes Lernen",
+   "kat": "ma",
+   "seiten": 1
+  },
+  {
+   "id": "ma-hospitationsauftrag",
+   "titel": "Hospitationsauftrag Mathematik",
+   "kat": "ma",
+   "seiten": 2
+  },
+  {
+   "id": "pikas-fuenf-prinzipien",
+   "titel": "PIKAS: Handreichung fünf Prinzipien",
+   "kat": "ma",
+   "seiten": 24
+  },
+  {
+   "id": "de-hinweise-unterrichtsplanung",
+   "titel": "Hinweise zur Unterrichtsplanung (Handout)",
+   "kat": "de",
+   "seiten": 6
+  },
+  {
+   "id": "de-startseminar",
+   "titel": "Startseminar – Grundlagen der Unterrichtsplanung im Deutschunterricht",
+   "kat": "de",
+   "seiten": 44
+  },
+  {
+   "id": "de-praktische-pruefung-beispiel",
+   "titel": "Praktische Prüfung Deutsch – Beispielentwurf",
+   "kat": "de",
+   "seiten": 43
+  },
+  {
+   "id": "rathmann-integrativer-deutschunterricht",
+   "titel": "Rathmann: Integrativer Deutschunterricht",
+   "kat": "de",
+   "seiten": 4
+  },
+  {
+   "id": "hsk-checkliste-planung",
+   "titel": "Handout zur Planung von Unterricht (bLP, Prüfung) – Checkliste",
+   "kat": "hsk",
+   "seiten": 3
+  },
+  {
+   "id": "hsk-teilzielformulierungen",
+   "titel": "Hinweise zu den Teilzielformulierungen",
+   "kat": "hsk",
+   "seiten": 4
+  },
+  {
+   "id": "hsk-zielformulierungen-beispiele",
+   "titel": "Zielformulierungen HSK – Beispiele",
+   "kat": "hsk",
+   "seiten": 2
+  },
+  {
+   "id": "hsk-medien",
+   "titel": "Medien im Sachunterricht",
+   "kat": "hsk",
+   "seiten": 1
+  },
+  {
+   "id": "hsk-planung-von-unterricht",
+   "titel": "Fachseminar HSK – Planung von Unterricht",
+   "kat": "hsk",
+   "seiten": 39
+  },
+  {
+   "id": "hsk-gestaltungsgrundsaetze",
+   "titel": "Gestaltungsgrundsätze eines zeitgemäßen HSK-Unterrichts",
+   "kat": "hsk",
+   "seiten": 2
+  },
+  {
+   "id": "hsk-methoden",
+   "titel": "Acht wichtige Methoden für den HSK-Unterricht",
+   "kat": "hsk",
+   "seiten": 3
+  },
+  {
+   "id": "hsk-perspektiven-wald",
+   "titel": "Planung anhand von Perspektiven – Wald",
+   "kat": "hsk",
+   "seiten": 40
+  },
+  {
+   "id": "hsk-perspektivenbezogen",
+   "titel": "Perspektivenbezogenes Lernen",
+   "kat": "hsk",
+   "seiten": 1
+  },
+  {
+   "id": "hsk-perspektivenvernetzend",
+   "titel": "Perspektivenvernetzendes und fächerübergreifendes Lernen",
+   "kat": "hsk",
+   "seiten": 1
+  },
+  {
+   "id": "gdsu-prozessmodell-gus",
+   "titel": "Prozessmodell Generativer Unterrichtsplanung Sachunterricht (GDSU-Journal 13)",
+   "kat": "hsk",
+   "seiten": 3
+  },
+  {
+   "id": "gdsu-kinderfragen",
+   "titel": "Kinderfragen (GDSU-Journal)",
+   "kat": "hsk",
+   "seiten": 14
+  },
+  {
+   "id": "handbuch-sachunterricht-hamburg",
+   "titel": "Handbuch Sachunterricht (Hamburg)",
+   "kat": "hsk",
+   "seiten": 53
+  },
+  {
+   "id": "hsk-seminar-einfuehrung",
+   "titel": "Fachseminar HSK – Einführung, Grundsätze und Planung (Seminarinfo)",
+   "kat": "hsk",
+   "seiten": 1
+  },
+  {
+   "id": "hsk-seminar-grundlagen",
+   "titel": "Fachseminar HSK – Grundlagen der Unterrichtsplanung (Seminarinfo)",
+   "kat": "hsk",
+   "seiten": 1
+  },
+  {
+   "id": "lernzirkel-ablauf",
+   "titel": "Lernzirkel – Ablauf",
+   "kat": "formate",
+   "seiten": 2
+  },
+  {
+   "id": "lernzirkel-entwicklungsaufgaben",
+   "titel": "Lernzirkel – Entwicklungsaufgaben",
+   "kat": "formate",
+   "seiten": 2
+  },
+  {
+   "id": "lernzirkel-entwicklungsaufgaben-schritte",
+   "titel": "Lernzirkel – Entwicklungsaufgaben (Schritte)",
+   "kat": "formate",
+   "seiten": 2
+  },
+  {
+   "id": "lernzirkel-peer-feedback",
+   "titel": "Lernzirkel – Peer-Feedback",
+   "kat": "formate",
+   "seiten": 2
+  },
+  {
+   "id": "lernzirkel-peer-feedback-schritte",
+   "titel": "Lernzirkel – Peer-Feedback (Schritte)",
+   "kat": "formate",
+   "seiten": 2
+  },
+  {
+   "id": "nachbesprechung",
+   "titel": "Unterricht nachbesprechen und beraten",
+   "kat": "formate",
+   "seiten": 2
+  },
+  {
+   "id": "fallberatung-handout",
+   "titel": "Kollegiale Fallberatung – Handout",
+   "kat": "formate",
+   "seiten": 6
+  },
+  {
+   "id": "fallberatung-protokoll",
+   "titel": "Kollegiale Fallberatung – Vorbereitung und Protokoll",
+   "kat": "formate",
+   "seiten": 2
+  },
+  {
+   "id": "portfolio-kriterien-ziele",
+   "titel": "Portfolio – Kriterien für gute Ziele",
+   "kat": "formate",
+   "seiten": 1
+  },
+  {
+   "id": "portfolio-ist-stand",
+   "titel": "Portfolio – Ist-Stand-Analyse",
+   "kat": "formate",
+   "seiten": 7
+  },
+  {
+   "id": "ausbildungsstand-niederschrift",
+   "titel": "Gespräch über den Ausbildungsstand – Niederschrift",
+   "kat": "formate",
+   "seiten": 1
+  },
+  {
+   "id": "ausbildungsstand-stichpunkte",
+   "titel": "Gespräch über den Ausbildungsstand – Stichpunkte",
+   "kat": "formate",
+   "seiten": 2
+  },
+  {
+   "id": "ausbildungsstand-tabelle",
+   "titel": "Gespräch über den Ausbildungsstand – Tabelle",
+   "kat": "formate",
+   "seiten": 3
+  },
+  {
+   "id": "ausbildungsleitfaden",
+   "titel": "Ausbildungsleitfaden",
+   "kat": "vd",
+   "seiten": 21
+  },
+  {
+   "id": "hinweise-zweite-staatspruefung",
+   "titel": "Hinweise zur Zweiten Staatsprüfung",
+   "kat": "vd",
+   "seiten": 12
+  },
+  {
+   "id": "ausbildungsdoku-schulisch",
+   "titel": "Schulische Ausbildungsdokumentation",
+   "kat": "vd",
+   "seiten": 1
+  },
+  {
+   "id": "ausbildungsdoku-individuell",
+   "titel": "Individuelle Ausbildungsdokumentation",
+   "kat": "vd",
+   "seiten": 13
+  },
+  {
+   "id": "ausbildungsplan-kalender",
+   "titel": "Ausbildungsplan – Kalender (Beispieljahrgang)",
+   "kat": "vd",
+   "seiten": 4
+  },
+  {
+   "id": "terminkette",
+   "titel": "Terminkette 12 Monate (Beispieljahrgang)",
+   "kat": "vd",
+   "seiten": 2
+  },
+  {
+   "id": "schulamt-mittelthueringen",
+   "titel": "Schulamt Mittelthüringen – Organigramm",
+   "kat": "vd",
+   "seiten": 2
+  },
+  {
+   "id": "regelung-zulassung",
+   "titel": "Regelung der Zulassung",
+   "kat": "vd",
+   "seiten": 5
+  },
+  {
+   "id": "infoveranstaltung-notizen",
+   "titel": "Notizen zur Infoveranstaltung (Bewerbung und Zulassung)",
+   "kat": "vd",
+   "seiten": 4
+  },
+  {
+   "id": "freistellung-seminar",
+   "titel": "Freistellung von Seminarveranstaltungen",
+   "kat": "vorlagen",
+   "seiten": 1
+  },
+  {
+   "id": "belehrung-mitwirkungspflicht",
+   "titel": "Belehrung zur Mitwirkungspflicht",
+   "kat": "vorlagen",
+   "seiten": 1
+  },
+  {
+   "id": "ausschluss-verwandtschaft",
+   "titel": "Ausschluss wegen Verwandtschaft",
+   "kat": "vorlagen",
+   "seiten": 1
+  },
+  {
+   "id": "stammdatenblatt",
+   "titel": "Stammdatenblatt (F 005)",
+   "kat": "vorlagen",
+   "seiten": 1
+  },
+  {
+   "id": "handeln-paragraf-13",
+   "titel": "Handeln nach § 13 ThürAZStPLVO",
+   "kat": "vorlagen",
+   "seiten": 2,
+   "form": true
+  },
+  {
+   "id": "einwilligung-foto-ton-video",
+   "titel": "Einwilligung Seminarteilnehmende – Foto, Ton, Video",
+   "kat": "vorlagen",
+   "seiten": 4,
+   "form": true
+  },
+  {
+   "id": "thuerazstplvo",
+   "titel": "Thüringer Verordnung über die Ausbildung und Zweite Staatsprüfung für die Lehrämter (ThürAZStPLVO)",
+   "kat": "recht",
+   "seiten": 27
+  },
+  {
+   "id": "ausbildung-zweite-staatspruefung",
+   "titel": "Ausbildung und Zweite Staatsprüfung der Lehramtsanwärter im Thüringer Vorbereitungsdienst",
+   "kat": "recht",
+   "seiten": 12
+  },
+  {
+   "id": "thuerlbg",
+   "titel": "Thüringer Lehrerbildungsgesetz (ThürLbG)",
+   "kat": "recht",
+   "seiten": 23
+  },
+  {
+   "id": "thueringer-schulgesetz",
+   "titel": "Thüringer Schulgesetz",
+   "kat": "recht",
+   "seiten": 60
+  },
+  {
+   "id": "thueringer-schulordnung",
+   "titel": "Thüringer Schulordnung",
+   "kat": "recht",
+   "seiten": 118
+  },
+  {
+   "id": "lehrerdienstordnung",
+   "titel": "Lehrerdienstordnung",
+   "kat": "recht",
+   "seiten": 30
+  },
+  {
+   "id": "thueringer-urlaubsverordnung",
+   "titel": "Thüringer Urlaubsverordnung",
+   "kat": "recht",
+   "seiten": 24
+  },
+  {
+   "id": "thueringer-bildungsplan-2019",
+   "titel": "Thüringer Bildungsplan bis 18 Jahre (2019)",
+   "kat": "bildung",
+   "seiten": 288
+  },
+  {
+   "id": "thueringer-bildungsplan-2015",
+   "titel": "Thüringer Bildungsplan bis 18 Jahre (2015)",
+   "kat": "bildung",
+   "seiten": 376
+  },
+  {
+   "id": "bildungsstandards-deutsch",
+   "titel": "Bildungsstandards Deutsch Primarbereich",
+   "kat": "bildung",
+   "seiten": 24
+  },
+  {
+   "id": "schwerpunkte-allgemein",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Allgemein",
+   "kat": "pruefung",
+   "seiten": 14,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Allgemein"
+  },
+  {
+   "id": "schwerpunkte-mathematik",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Mathematik",
+   "kat": "pruefung",
+   "seiten": 19,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Mathematik"
+  },
+  {
+   "id": "schwerpunkte-deutsch",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Deutsch",
+   "kat": "pruefung",
+   "seiten": 15,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Deutsch"
+  },
+  {
+   "id": "schwerpunkte-heimat-und-sachkunde",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Heimat- und Sachkunde",
+   "kat": "pruefung",
+   "seiten": 18,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Heimat- und Sachkunde"
+  },
+  {
+   "id": "schwerpunkte-schulgarten",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Schulgarten",
+   "kat": "pruefung",
+   "seiten": 19,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Schulgarten"
+  },
+  {
+   "id": "schwerpunkte-werken",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Werken",
+   "kat": "pruefung",
+   "seiten": 14,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Werken"
+  },
+  {
+   "id": "schwerpunkte-deutsch-als-zweitsprache",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Deutsch als Zweitsprache",
+   "kat": "pruefung",
+   "seiten": 10,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Deutsch als Zweitsprache"
+  },
+  {
+   "id": "schwerpunkte-kunst",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Kunst",
+   "kat": "pruefung",
+   "seiten": 19,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Kunst"
+  },
+  {
+   "id": "schwerpunkte-musik",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Musik",
+   "kat": "pruefung",
+   "seiten": 15,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Musik"
+  },
+  {
+   "id": "schwerpunkte-sport",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Sport",
+   "kat": "pruefung",
+   "seiten": 20,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Sport"
+  },
+  {
+   "id": "schwerpunkte-ethik",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Ethik",
+   "kat": "pruefung",
+   "seiten": 16,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Ethik"
+  },
+  {
+   "id": "schwerpunkte-evangelische-religionslehre",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Evangelische Religionslehre",
+   "kat": "pruefung",
+   "seiten": 17,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Evangelische Religionslehre"
+  },
+  {
+   "id": "schwerpunkte-katholische-religionslehre",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Katholische Religionslehre",
+   "kat": "pruefung",
+   "seiten": 16,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Katholische Religionslehre"
+  },
+  {
+   "id": "schwerpunkte-fremdsprachen",
+   "titel": "Inhaltliche Schwerpunkte der Ausbildung – Fremdsprachen",
+   "kat": "pruefung",
+   "seiten": 19,
+   "gruppe": "Inhaltliche Schwerpunkte der Ausbildung",
+   "kurz": "Fremdsprachen"
+  }
+ ],
+ "auch": [
+  {
+   "id": "entwurf-anforderungen",
+   "kat": "pruefung"
+  },
+  {
+   "id": "leistungsbilder-hinweise",
+   "kat": "pruefung"
+  },
+  {
+   "id": "leistungsbilder-praktisch",
+   "kat": "pruefung"
+  },
+  {
+   "id": "unterrichtsbesuch-niederschrift",
+   "kat": "blp"
+  }
+ ],
+ "hinweise": {
+  "pruefung": "Handlungsfelder für die mündliche Prüfung werden mit dem Formular F 240 festgelegt (Formulare VO 2016 beim Landesprüfungsamt)."
+ },
+ "links": {
+  "pruefung": [
+   {
+    "text": "Landesprüfungsamt – Formulare",
+    "url": "https://bildung.thueringen.de/lehrkraefte/lehrerbildung/landespruefungsamt"
+   }
+  ]
+ }
+}
