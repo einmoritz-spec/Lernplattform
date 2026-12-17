@@ -2240,7 +2240,8 @@ function griffe(b) {
   const pos = b.pos || "links", f = bruch(b);
   const l = pos === "rechts" || pos === "mitte" || f > .999, r = pos !== "rechts" || f > .999;
   const sk = AB.skFaktor(b), tip = `Ziehen: Baustein größer oder kleiner${sk !== 1 || f < .999 ? " · Doppelklick: volle Größe" : ""}`;
-  return (l ? `<span class="ab-rand links" data-rand="l"></span>` : "") + (r ? `<span class="ab-rand rechts" data-rand="r"></span>` : "")
+  const rt = f < .999 ? ` data-tip="Ziehen: Breite ändern · Doppelklick: Breiten der Reihe automatisch"` : "";
+  return (l ? `<span class="ab-rand links" data-rand="l"${rt}></span>` : "") + (r ? `<span class="ab-rand rechts" data-rand="r"${rt}></span>` : "")
     + `<span class="ab-ecke links" data-ecke="l" data-tip="${tip}"></span><span class="ab-ecke rechts" data-ecke="r" data-tip="${tip}"></span>${sk !== 1 ? `<span class="ab-sk-wert">${Math.round(sk * 100)} %</span>` : ""}`;
 }
 /* Ecke ziehen wie in Word: der ganze Baustein wird proportional kleiner oder größer – Breite des Rahmens und Inhalt zusammen,
@@ -2260,7 +2261,7 @@ function eckeZiehen(ev, id, seite) {
     let f = f0 * s;
     const schnapp = RASTER.find(v => Math.abs(v - f) < .02); if (schnapp) { f = schnapp; s = f / f0; }
     const sk = Math.round(sk0 * s * 100) / 100;
-    if (Math.abs(sk - 1) < .005) delete b.sk; else b.sk = sk;
+    if (Math.abs(sk - 1) < .005) delete b.sk; else b.sk = sk; delete b.bfAuto;
     if (f > .999 || (voll && b.items?.length > 1)) { delete b.bf; b.br = "1"; } else { b.bf = Math.round(f * 1000) / 1000; delete b.br; if (voll) b.pos = seite === "r" ? "links" : "rechts"; }
     label.textContent = (schnapp && schnapp < 1 ? ({ .75: "¾", .5: "½", .25: "¼" }[schnapp] || (schnapp > .6 ? "⅔" : "⅓")) + " · " : "") + Math.round(sk * 100) + " %";
     label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
@@ -2316,7 +2317,7 @@ function randZiehen(ev, id, seite) {
     if (schnapp) f = schnapp;
     f = Math.max(.15, Math.min(1, f));
     const zuSchmal = f < fMin; if (zuSchmal) f = fMin;
-    b.bf = Math.round(f * 1000) / 1000; delete b.br;
+    b.bf = Math.round(f * 1000) / 1000; delete b.br; delete b.bfAuto;
     label.textContent = zuSchmal ? "Schmaler geht nicht sinnvoll" : schnapp ? ({ 1: "ganz", .75: "¾", .5: "½", .25: "¼" }[schnapp] || (schnapp > .6 ? "⅔" : "⅓")) : Math.round(f * 100) + " %";
     label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
     planeRender();
@@ -2590,7 +2591,7 @@ function nebenAblegen(info, ziel) {
   const ids = new Set([...reihe, b.id]);
   doc.bs.filter(y => ids.has(y.id)).forEach((bb, i) => {
     const f = bb.id === b.id ? plan.neu : plan.breiten.get(bb.id) ?? bruch(bb);
-    bb.bf = f; delete bb.br; delete bb.pos; if (i === 0) bb.nz = true; else delete bb.nz;
+    bb.bf = f; bb.bfAuto = true; delete bb.br; delete bb.pos; if (i === 0) bb.nz = true; else delete bb.nz;
   });
   reiheAbschliessen([...ids]);
   zielMerk = null;
@@ -2600,14 +2601,15 @@ function platzAblegen(info, ziel) {
   // die freie Fläche ganz füllen (nicht auf ¼, ⅓ … runden)
   const belegt = reiheVon(ziel.q.nachbar).filter(id => id !== info.id).reduce((a, id) => a + bruch(doc.bs.find(b => b.id === id) || {}), 0);
   const q = { ...ziel.q, bf: Math.max(.12, Math.round((1 - belegt - .001) * 1000) / 1000) };
-  if (info.neu) { wahl = null; wahlFrei = null; platzZiel = { ...q, nr: PLAETZE.indexOf(ziel.q) }; einfuegen(ausInfo(info)); return; }
+  if (info.neu) { wahl = null; wahlFrei = null; platzZiel = { ...q, nr: PLAETZE.indexOf(ziel.q) }; einfuegen(ausInfo(info)); if (wahl) { reiheVonDoc(wahl).forEach(id => { const x = doc.bs.find(y => y.id === id); if (x && !x.sk) x.bfAuto = true; }); geaendert(true); } return; }
   const i = idx(info.id); if (i < 0) return;
   merken();
   ausReiheLoesen(info.id);
   const [b] = doc.bs.splice(i, 1);
   const n = idx(q.nachbar); doc.bs.splice(n < 0 ? doc.bs.length : n + 1, 0, b);
   b.bf = q.bf; delete b.br; delete b.pos; delete b.nz;
-  reiheAbschliessen(reiheVonDoc(b.id));
+  const reihe = reiheVonDoc(b.id); reihe.forEach(id => { const x = doc.bs.find(y => y.id === id); if (x && !x.sk) x.bfAuto = true; });
+  reiheAbschliessen(reihe);
   wahl = b.id; wahlFrei = null; geaendert(true); zeigeEig();
 }
 /* Reihe im Dokument (ohne Layout): vom letzten nz bzw. vollen Baustein bis zum Baustein */
@@ -4774,6 +4776,8 @@ function binden() {
     else if (a === "menue") { const r = bt.getBoundingClientRect(); menueFuer(id, r.left, r.bottom + 4); }
   });
   seiten.addEventListener("dblclick", e => {
+    const rand = e.target.closest(".ab-rand");
+    if (rand) { const id = rand.closest(".ab-bs")?.dataset.id, reihe = id ? reiheVon(id) : []; if (reihe.length > 1) { merken(); reihe.forEach(x => { const b = doc.bs.find(y => y.id === x); if (b) { b.bfAuto = true; delete b.sk; } }); geaendert(true); meldung("Breiten passen sich wieder automatisch an"); } return; }
     const ecke = e.target.closest(".ab-ecke");
     if (ecke) { const b = doc.bs.find(x => x.id === ecke.closest(".ab-bs").dataset.id); if (b && (b.sk || bruch(b) < .999)) { merken(); delete b.sk; delete b.bf; delete b.pos; b.br = "1"; geaendert(true); } return; } const bs = e.target.closest(".ab-bs"); if (!bs) return;
     { const bb = doc.bs.find(x => x.id === bs.dataset.id); if (planerZiel(bb)?.[0] && !e.target.closest(".ab-zone.text, .ab-inline")) { planerFuer(bb); return; } }   // Doppelklick auf Wochenplan/Laufzettel/Stationskarten: Planer

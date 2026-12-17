@@ -258,12 +258,50 @@ function rendereInnen(b, c, nr) {
   return r;
 }
 
+/* Automatische Breiten (Reihen, die durch Ziehen entstanden sind und deren Breite niemand von Hand gezogen hat):
+   Platz wandert schrittweise vom niedrigsten zum höchsten Baustein, solange die Reihe dadurch niedriger wird.
+   Kein Baustein wird dabei so schmal, dass er stark verkleinert oder „zu eng“ würde. Gemessen wird an der Aufgabenfassung. */
+const BREIT_MIN = .15;
+const breitCache = new Map();
+function breitenAusgleich(teile, cw, c0) {
+  const cA = c0.loes ? { ...c0, loes: false } : c0;
+  const key = teile.map(t => JSON.stringify(t.b)).join("§") + "|" + cw + "|" + c0.fam + c0.size + c0.lin;
+  if (breitCache.has(key)) { breitCache.get(key).forEach((f, i) => teile[i].f = f); return; }
+  const mess = (t, f) => {
+    const w = f * (cw + ABSTAND) - ABSTAND, r = rendere(t.b, ctxBaustein(cA, t.b, w), 1);
+    if (r.eng) return Infinity;
+    const sk = r.autoSk || 1, eigen = skFaktor(t.b);
+    return r.h + (sk / eigen < .97 ? (1 - sk / eigen) * 120 : 0);   // verkleinerte Inhalte zählen als höher, damit sie nicht gewinnen
+  };
+  const f = teile.map(t => t.f), h = teile.map((t, i) => mess(t, f[i]));
+  // immer von den gespeicherten Breiten aus rechnen, damit Bildschirm, PDF und Word dasselbe Ergebnis bekommen
+  const SCHRITTE = [.25, .15, .1, .05, .025];
+  const hoch = () => Math.max(...h);
+  // je Runde: alle Schrittweiten und Spender durchprobieren, der beste Tausch gewinnt (auch größere Sprünge, z. B. bis eine Figur mehr in die Zeile passt)
+  for (let runde = 0; runde < 10; runde++) {
+    const hi = h.indexOf(hoch()), vorher = hoch();
+    let best = null;
+    for (const schritt of SCHRITTE) for (let lo = 0; lo < f.length; lo++) {
+      if (lo === hi || f[lo] - schritt < BREIT_MIN) continue;
+      const fHi = f[hi] + schritt, fLo = f[lo] - schritt, hHi = mess(teile[hi], fHi), hLo = mess(teile[lo], fLo);
+      const nachher = Math.max(hHi, hLo, ...h.filter((_, i) => i !== hi && i !== lo));
+      if (nachher < vorher - 1 && (!best || nachher < best.nachher - 1 || (nachher <= best.nachher + 1 && schritt < best.schritt))) best = { nachher, schritt, lo, fHi, fLo, hHi, hLo };
+    }
+    if (!best) break;
+    f[hi] = best.fHi; f[best.lo] = best.fLo; h[hi] = best.hHi; h[best.lo] = best.hLo;
+  }
+  const rund = f.map(v => Math.round(v * 1000) / 1000);
+  if (breitCache.size > 300) breitCache.clear();
+  breitCache.set(key, rund);
+  rund.forEach((v, i) => teile[i].f = v);
+}
+
 /* Nebeneinander stehende Bausteine aufeinander abstimmen: Rechenformate aus einzelnen Figuren (Zahlenmauern, Rechendreiecke …)
    werden nie höher als ihr Nachbar. Sie ordnen sich dafür etwas kleiner neu an – oft passen dann zwei Figuren nebeneinander,
    ohne dass sie deutlich schrumpfen. Von Hand gesetzte Größen (Ecke ziehen) bleiben unangetastet. */
 const ANGLEICHBAR = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "uhr", "geld", "zwanzigerfeld", "punktfeld", "malplushaus", "zauberdreieck", "zauberquadrat", "zahlengitter", "bruchteile", "wuerfelbau", "koerper"]);
 /* dürfen ihre Zeilen über die Höhe des Nachbarn verteilen (Texte werden dabei nie verkleinert, nur die Abstände wachsen) */
-const DEHNBAR = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "uhr", "zwanzigerfeld", "paeckchen"]);
+const DEHNBAR = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "uhr", "zwanzigerfeld", "paeckchen", "richtigfalsch", "auswahl", "zuordnen"]);
 const SK_STUFEN = Array.from({ length: 16 }, (_, i) => Math.round((1 - i * .02) * 100) / 100); // 100 % … 70 %
 function angleichen(teile, c0) {
   const koerper = r => r.h - (r.kopfH || 0);
@@ -277,7 +315,9 @@ function angleichen(teile, c0) {
   const wahl = new Map(), hoehe = new Map(teile.map(t => [t, hA(t)]));
   // 1) Rechenformate nie höher als der höchste feste Nachbar (stehen nur Rechenformate nebeneinander: der niedrigste)
   if (beweglich.length) {
-    const ziel = fest.length ? Math.max(...fest.map(t => hoehe.get(t))) : Math.min(...beweglich.map(t => hoehe.get(t)));
+    // feste Nachbarn, die ihre Zeilen dehnen können, zählen mit ihrer gedehnten Höhe: beide treffen sich in der Mitte, statt dass Figuren winzig werden
+    const reichweite = t => DEHNBAR.has(t.b.typ) && !t.b.frei ? Math.max(hoehe.get(t), koerper(mess(t, { hoehe: 9999 }))) : hoehe.get(t);
+    const ziel = fest.length ? Math.max(...fest.map(reichweite)) : Math.min(...beweglich.map(t => hoehe.get(t)));
     for (const t of beweglich) {
       const h0 = hoehe.get(t); if (h0 <= ziel + 1) continue;
       // erst die größte Stufe, bei der alles neben den Nachbarn passt; sonst die erste Stufe, ab der eine Figur mehr in eine Zeile passt
@@ -344,6 +384,7 @@ function layoutEinfach(doc, o = {}) {
   for (const z of zeilen) {
     if (z.umbruch) continue;
     const cw = z.G.cw;
+    if (z.teile.length > 1 && z.teile.every(t => t.b.bfAuto && !(+t.b.sk > 0))) breitenAusgleich(z.teile, cw, c0);
     // Position der Zeile (links, mittig, rechts) nach dem ersten Baustein
     const belegt = z.teile.reduce((a, t) => a + t.f * (cw + ABSTAND), 0) - ABSTAND, frei = Math.max(0, cw - belegt), pos = z.teile[0].b.pos;
     let xx = pos === "mitte" ? frei / 2 : pos === "rechts" ? frei : 0;
