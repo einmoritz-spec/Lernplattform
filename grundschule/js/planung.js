@@ -136,9 +136,11 @@
         <section class="pl-box pl-lz"><h3>Lernziele</h3>
           <div class="pl-lz-k">Stundenziel</div>
           <div class="pl-ziel grob"><div contenteditable="plaintext-only" id="plGrob" data-leer="Die Kinder können …">${esc(p.grobziel || "")}</div><span class="pl-lz-r" data-r="grob">${ZW.ring(p.grobziel, fachP)}</span><button class="pl-zw" data-zw="grob" data-tip="Lernziel-Werkstatt">${IC.zauber}</button></div>
+          <div class="pl-lz-k pl-kz-k" data-tip="${esc(ZW.LZ.transparenz.tip)}">Für die Kinder</div>
+          <div class="pl-ziel pl-kz"><div contenteditable="plaintext-only" id="plKinderziel" data-leer="Ziel oder Frage der Stunde für die Kinder …">${esc(p.kinderziel || "")}</div></div>
           <div class="pl-lz-k">Teilziele</div>
           <div class="pl-ziele" id="plZiele">${p.ziele.map((z, i) => { const m = meta[i], drin = p.phasen.some(x => (x.tz || []).includes(m.id)); return `<div class="pl-ziel"><span>${i + 1}</span><div contenteditable="plaintext-only" data-z="${i}" data-leer="Die Kinder können …">${esc(z)}</div>${z && !drin ? `<i class="pl-lz-frei" data-tip="Kommt im Verlauf noch nicht vor"></i>` : ""}<span class="pl-lz-r" data-r="${i}">${ZW.ring(z, fachP)}</span><button class="pl-zw" data-zw="${i}" data-tip="Lernziel-Werkstatt">${IC.zauber}</button></div>`; }).join("")}</div>
-          <button class="pl-klein" id="plZielNeu">${IC.plus}Teilziel</button></section>
+          <div class="pl-lz-fuss"><button class="pl-klein" id="plZielNeu">${IC.plus}Teilziel</button>${ZW.abdeckung([{ text: p.grobziel, meta: p.grobMeta }, ...p.ziele.map((z, i) => ({ text: z, meta: meta[i] }))], fachP)}</div></section>
         <section class="pl-box"><h3>Lehrplanbezug</h3>${bz.length ? `<div class="pl-bezug">${bz.map(b => `<a href="${b.href}"><i>${esc(b.kurz)}</i><span><b>${esc(b.titel)}</b><small>${esc(b.info)}</small></span></a>`).join("")}</div>` : `<div class="pl-hinweis">${t ? "Zu diesem Thema sind keine Bezüge hinterlegt." : "Kommt mit dem Thema."}</div>`}</section>
         <section class="pl-box"><h3>Material</h3><div class="pl-material">${[...new Map(p.phasen.flatMap(x => x.medien).map(m => [m.typ + m.ref + m.name, m])).values()].map(m => chip(m)).join("")}</div>
           <div contenteditable="plaintext-only" class="pl-frei" id="plMaterial" data-leer="Weiteres Material …">${esc(p.material)}</div></section>
@@ -171,8 +173,12 @@
     if (ansicht === "reflexion") { await litLaden(); window.PlanungReflexion.zeige($("#plKoerper", el), p, { LIT, ei, aendern, sLink, esc, IC, $, $$ }); return; }
     $("#plLv", el).oninput = e => { p.lernvoraussetzungen = e.target.innerText.trim(); aendern(); };
     $(".pl-lv-box", el).addEventListener("click", e => { const b = e.target.closest("[data-lvtab]"); if (!b) return; LVW.oeffnen({ p, t, td, tab: b.dataset.lvtab, aendern: () => aendern(), zu: () => { const y = scrollY; editor(el, p).then(() => scrollTo(0, y)); } }); });
-    const ringNeu = (k, txt) => { const r = $(`[data-r="${k}"]`, el); if (r) r.innerHTML = ZW.ring(txt, fachP); };
+    const ringNeu = (k, txt) => {
+      const r = $(`[data-r="${k}"]`, el); if (r) r.innerHTML = ZW.ring(txt, fachP);
+      const fuss = $(".pl-lz-fuss", el); if (fuss) { $(".zw-abd", fuss)?.remove(); fuss.insertAdjacentHTML("beforeend", ZW.abdeckung([{ text: p.grobziel, meta: p.grobMeta }, ...p.ziele.map((z, i) => ({ text: z, meta: meta[i] }))], fachP)); }
+    };
     $("#plGrob", el).oninput = e => { p.grobziel = e.target.innerText.trim(); ringNeu("grob", p.grobziel); aendern(); };
+    $("#plKinderziel", el).oninput = e => { p.kinderziel = e.target.innerText.trim(); aendern(); };
     $("#plZiele", el).oninput = e => { const z = e.target.closest("[data-z]"); if (z) { p.ziele[+z.dataset.z] = z.innerText.trim(); ringNeu(z.dataset.z, p.ziele[+z.dataset.z]); aendern(); } };
     $("#plZiele", el).onkeydown = e => {
       const z = e.target.closest("[data-z]"); if (!z) return;
@@ -184,7 +190,7 @@
     $(".pl-lz", el).addEventListener("click", e => {
       const b = e.target.closest("[data-zw]"); if (!b) return;
       const grob = b.dataset.zw === "grob", i = +b.dataset.zw;
-      ZW.oeffnen({ titel: grob ? "Stundenziel" : `Teilziel ${i + 1}`, text: grob ? p.grobziel : p.ziele[i], meta: grob ? p.grobMeta : meta[i], fach: fachP, td,
+      ZW.oeffnen({ titel: grob ? "Stundenziel" : `Teilziel ${i + 1}`, text: grob ? p.grobziel : p.ziele[i], meta: grob ? p.grobMeta : meta[i], fach: fachP, td, klasse: p.klasse,
         speichern: (txt, m) => { if (grob) { p.grobziel = txt; p.grobMeta = m; } else { p.ziele[i] = txt; meta[i] = { ...m, id: meta[i].id }; } aendern(true); } });
     });
     $("#plMaterial", el).oninput = e => { p.material = e.target.innerText.trim(); aendern(); };
@@ -324,7 +330,7 @@
         <h1>${esc(p.titel || t?.titel || "Unterrichtsstunde")}</h1>
         <div class="pl-u-meta">${esc([t && p.titel ? t.titel : "", datumDe(p.datum), `${p.beginn}–${uhr(p.beginn, p.dauer)} Uhr`, p.dauer + " Min."].filter(Boolean).join(" · "))}</div></header>
       <div class="pl-u-zwei">
-        ${kasten("Lernziele", (p.grobziel ? `<p class="pl-u-grob">${esc(p.grobziel)}</p>` : "") + (ziele.length ? `<ol class="pl-u-tz">${p.ziele.map((s, i) => s ? `<li>${esc(s)}${(e => e ? ` <small>${esc(e)}</small>` : "")(window.ZielWerkstatt?.etikett(zielMeta(p)[i], t?.fach))}</li>` : "").join("")}</ol>` : ""))}
+        ${kasten("Lernziele", (p.grobziel ? `<p class="pl-u-grob">${esc(p.grobziel)}${(e => e ? ` <small>${esc(e)}</small>` : "")(window.ZielWerkstatt?.etikett(p.grobMeta, t?.fach))}</p>` : "") + (p.kinderziel ? `<p class="pl-u-kz"><small>Für die Kinder</small>${esc(p.kinderziel)}</p>` : "") + (ziele.length ? `<ol class="pl-u-tz">${p.ziele.map((s, i) => s ? `<li>${esc(s)}${(e => e ? ` <small>${esc(e)}</small>` : "")(window.ZielWerkstatt?.etikett(zielMeta(p)[i], t?.fach))}</li>` : "").join("")}</ol>` : ""))}
         ${kasten("Lehrplanbezug", bz.length ? `<ul class="pl-u-bezug">${bz.map(b => `<li><i>${esc(b.kurz)}</i> ${esc(b.titel)}</li>`).join("")}</ul>` : "")}
       </div>
       ${kasten("Lernvoraussetzungen", window.LernVoraussetzungen ? window.LernVoraussetzungen.uebersicht(p, esc) : p.lernvoraussetzungen ? absaetze(p.lernvoraussetzungen) : "")}

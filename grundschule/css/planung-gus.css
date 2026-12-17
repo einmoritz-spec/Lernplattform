@@ -245,7 +245,7 @@
 .zw-fuss{display:flex;justify-content:flex-end;gap:8px;padding:12px 18px;border-top:1px solid var(--linie);background:var(--papier)}
 .zw-satz{position:sticky;top:0;z-index:2;background:var(--karte);border-radius:14px;box-shadow:var(--schatten);padding:14px 16px;font-size:17px;line-height:1.55;font-weight:700}
 .zw-satz span{border-radius:5px;padding:0 3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.zw-satz .t-inhalt{background:#e7f0fd;color:#1f4f9e}.zw-satz .t-op{background:color-mix(in srgb,var(--f) 18%,var(--karte));color:var(--f)}
+.zw-satz .t-inhalt{background:#eceef3;color:#34405a}.zw-satz .t-op{background:color-mix(in srgb,var(--f) 18%,var(--karte));color:var(--f)}
 .zw-satz .t-indem{background:#f0e8fa;color:#6a3fa6}.zw-satz .t-bed{background:#fdf0dc;color:#8a5a12}.zw-satz .t-mass{background:#fde7e4;color:#a83b2c}
 .zw-satz .leer{background:none;color:var(--hell);border:1.5px dashed var(--linie);font-weight:600}
 .zw-pruef{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
@@ -290,7 +290,7 @@
 .zw-lp summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:8px;padding:7px 2px;font-weight:800;font-size:14px}
 .zw-lp summary::-webkit-details-marker{display:none}
 .zw-lp summary i{font-style:normal;font-size:10.5px;font-weight:800;color:var(--f);background:color-mix(in srgb,var(--f) 12%,var(--karte));border-radius:5px;padding:1px 5px}
-.zw-lp summary small{margin-left:auto;color:var(--hell);font-size:12px}
+.zw-lp summary small{margin-left:auto;color:var(--hell);font-size:12px;white-space:nowrap}
 .zw-lp-e{display:block;width:100%;text-align:left;border:0;background:none;border-radius:8px;padding:6px 8px 6px 28px;font:600 14px Nunito,sans-serif;color:var(--tinte);cursor:pointer;line-height:1.4}
 .zw-lp-e small{display:block;font-size:11px;color:var(--hell);font-weight:700}
 .zw-lp-e:hover{background:var(--flaeche)}
@@ -421,3 +421,48 @@
 .lv-bogen th.b,.lv-bogen td.b{width:42mm}
 
 .lv-f.frei .zw-ein{margin-top:4px}.lv-f.frei .lv-f-z p{font-size:14px}
+
+/* Lernziel-Werkstatt je Fach (Dez. 2026): Satzform, Fachwortschatz, Weitere Einordnung, Lehrplanblöcke, Abdeckung */
+.zw-wer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.zw-form{height:32px;flex:none}.zw-form button{font-size:12.5px;padding:4px 10px}
+.zw-opmodus{height:30px;margin-bottom:4px;align-self:flex-start}.zw-opmodus button{font-size:12px;padding:3px 9px}
+.zw-weitere-ops summary,.zw-weiter summary{cursor:pointer;list-style:none;font-size:12px;font-weight:800;color:var(--hell);padding:6px 0 2px;display:flex;align-items:center;gap:6px}
+.zw-weitere-ops summary::-webkit-details-marker,.zw-weiter summary::-webkit-details-marker{display:none}
+.zw-weitere-ops summary::before,.zw-weiter summary::before{content:"";width:6px;height:6px;border-right:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:rotate(-45deg);transition:transform .15s;margin-right:2px}
+.zw-weitere-ops[open] summary::before,.zw-weiter[open] summary::before{transform:rotate(45deg)}
+.zw-weitere-ops .zw-op-g{margin-top:4px}
+.zw-weiter{border-top:1px solid var(--linie);margin-top:2px}
+.zw-weiter summary i{font-style:normal;background:color-mix(in srgb,var(--f) 14%,var(--karte));color:var(--f);border-radius:999px;padding:0 6px;font-size:11px}
+.zw-weiter .zw-ein-z:first-of-type{border-top:0}
+.zw-ein-z>span[data-tip]{position:relative;cursor:help}
+.zw-ein-z>span[data-tip]::after{white-space:normal;width:300px;left:0;transform:none;z-index:6}
+.zw-chip-g{flex-basis:100%;font-size:10.5px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.05em;margin:2px 0 -2px}
+.zw-chip-g:first-child{margin-top:0}
+.zw-fw{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.zw-fw>span{position:relative;font-size:11px;font-weight:800;color:var(--hell);margin-right:2px;cursor:help}
+.zw-fw>span[data-tip]::after{white-space:normal;width:280px;left:0;transform:none;z-index:6}
+.zw-fw .zw-chip{padding:3px 9px;font-size:12px}
+.zw-lp-b{padding:2px 0 6px}
+.zw-lp-t{font-size:11px;font-weight:800;color:var(--hell);padding:4px 8px 2px 28px}
+.zw-lp-b.anders{opacity:.5}
+.zw-lp-b.anders:hover{opacity:1}
+.zw-lp-e.unter{padding-left:42px;font-size:13.5px}
+.zw-tag{font-style:normal;font-size:10px;font-weight:800;color:var(--f);background:color-mix(in srgb,var(--f) 11%,var(--karte));border-radius:4px;padding:0 4px;margin-left:2px;vertical-align:1px}
+.zw-lp details.lk summary i{background:var(--flaeche);color:var(--grau)}
+.zw-abd{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.zw-abd-g{position:relative;display:inline-flex;flex-wrap:wrap;gap:2px 3px}
+.zw-abd-g[data-tip]::after{white-space:normal;width:280px;left:0;transform:none;z-index:6}
+.zw-abd i{font-style:normal;font-size:10px;font-weight:800;color:var(--hell);border:1px solid var(--linie);border-radius:999px;padding:0 6px;line-height:1.6}
+.zw-abd i.an{color:var(--f);border-color:color-mix(in srgb,var(--f) 45%,var(--linie));background:color-mix(in srgb,var(--f) 9%,var(--karte))}
+.pl-lz-fuss{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin-top:4px}
+.pl-lz-fuss .pl-klein{margin-top:0}
+.pl-lz .pl-kz>div{font-weight:600;color:var(--grau);font-style:italic}
+.pl-kz-k{position:relative;cursor:help;align-self:flex-start;display:inline-block}
+.pl-kz-k[data-tip]::after{white-space:normal;width:300px;left:0;transform:none;text-transform:none;letter-spacing:0}
+.pl-zeb-z{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--linie);align-items:start}
+.pl-zeb-z:first-of-type{border-top:0}
+.pl-zeb-z>span{position:relative;font-size:13px;font-weight:800;color:var(--grau);padding-top:4px;display:flex;align-items:baseline;gap:6px;cursor:help}
+.pl-zeb-z>span[data-tip]::after{white-space:normal;width:320px;left:0;transform:none;z-index:6;font-weight:600}
+@media (max-width:700px){.pl-zeb-z{grid-template-columns:1fr;gap:4px}}
+.pl-u-kz{margin:0 0 6px;font-style:italic}.pl-u-kz small{display:block;font-style:normal;color:#777;font-size:8pt;font-weight:700}
+.zw-chip{text-align:left}

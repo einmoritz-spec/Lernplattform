@@ -84,3 +84,23 @@ hne, hwb, hmy, hns, hwa, hbp in `daten/literatur.json` haben „S.“-Links, abe
 - Typische Fehler/Vorstellungen aus dem Abschnitt „Typische Fehler“ des Themas, mit Beleg.
 - Code: `js/planung-lv.js` (LernVoraussetzungen). Lerngruppen global in `gsp.lerngruppen`, Rest in `p.lv`.
 - Ausgaben: Kapitel 1 des Entwurfs (Lerngruppe, Lernausgangslage, Vorwissen, Vorstellungen, Erhebung, Rahmenbedingungen, Lehrvoraussetzungen), Übersichts-PDF, Erhebungsbogen (A4 quer, ohne Namen), Kahlert A5.
+
+## Lernziele je Fach (17. Dez. 2026)
+
+Recherche: Tänzer et al. 2020, Kap. 11 (Blumberg) komplett; Glossar (Bildungs-, Unterrichts-, Lehr-, Lernziel); Thüringer Lehrpläne 2026 aller fünf Fächer; KMK 2022; Hinweisblatt Fachpraktikum Sachunterricht/Schulgarten der Uni Erfurt (GUS, „kompetenzorientierte Ziele“: wissen, verstehen, können, empfinden, wollen, (be-)urteilen, (mit-)gestalten).
+
+| Fach | Zielverben / Operatoren | Einordnung | Prüfung |
+|---|---|---|---|
+| Mathe | nach prozessbezogenen Kompetenzen (TH 2026, S. 8–9) oder AB I–III | Leitidee (aus dem Thema vorbelegt), prozessbezogen, AB, Kompetenzmodell; Fachwortschatz des Lehrplans als Chips | beobachtbar |
+| Deutsch | AB I–III | Lernbereich TH 2026 (Sprechen und Zuhören getrennt, S. 9), AB, Kompetenzmodell | beobachtbar |
+| HSK | Kompetenzfaktoren (Blumberg S. 173) + Operatoren | Kompetenzfaktor, Kompetenzmodell; weitere: lernbereichsübergreifend TH (S. 9–10), DAH, Dimension, Querschnitt | Zielverb; „Präzisiert“ (indem) optional |
+| Schulgarten | Operatoren des Lehrplans in vier Gruppen (S. 6–7), auch „Freude empfinden“ | Kompetenzfaktor, Kompetenzmodell | wie HSK |
+| Werken | Tätigkeiten (S. 7) + Operatoren | Denk- und Arbeitsweise (S. 6), Kompetenzmodell, Dimension | beobachtbar |
+
+- Satzform: „können …“ (Lehrplan) oder Indikativ (Blumberg); HSK/Schulgarten standardmäßig Indikativ, letzte Wahl je Fach gemerkt. Trennbare Verben werden richtig gebildet („ordnen … zu“); geht die Form nicht sicher, bleibt es bei „können“.
+- Lehrplan-Übernahme setzt Kompetenzmodell (aus dem Block: Sach- und Methoden-/Selbst- und Sozialkompetenz), Querschnittsaufgaben (Kürzel), Leitidee bzw. Lernbereich, Denk- und Arbeitsweise; Blöcke der anderen Stufe gedimmt; Fachwortschatz und „im Zahlenraum …“ nicht mehr als Ziel, sondern als Chips. Stimmt ein vorhandener Zieltext wörtlich mit dem Lehrplan überein, wird der Bezug beim Öffnen gesetzt.
+- Überfachliche Ziele: Lernkompetenzen aus den Lehrplänen (Mathe, Deutsch, Werken; Schulgarten: Gestaltungskompetenz BNE, S. 9) als eigene Gruppe.
+- Stunde: „Für die Kinder“ (Zieltransparenz, Blumberg S. 177; HSK S. 8), Abdeckung (Kompetenzfaktoren bzw. prozessbezogen/Lernbereiche/Denk- und Arbeitsweisen + Kompetenzmodell).
+- Einheit Phase 2: „Ziele festlegen“ mit Bildungs-, Unterrichts- und Lehrziel (Definitionen Glossar S. 328/329/332, Beispiele S. 173–174); im Entwurf Kap. 4.1.
+- Seitenkorrekturen: KMK Mathe Anforderungsbereiche S. 9 (vorher 10), KMK Deutsch S. 10 (vorher 11).
+- Daten: `daten/lernziele.json` (faecher, satzform, thModell, querschnitt, mathe, deutsch, sachunterricht, schulgarten, werken, lernkompetenzen, zielebenen, transparenz). Die Zuordnung der Schulgarten-Operatoren zu Kompetenzfaktoren ist eine eigene Hilfszuordnung (nicht aus der Quelle).
