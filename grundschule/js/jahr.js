@@ -179,6 +179,7 @@
         <label class="jp-sel"><select id="jpJahr" aria-label="Schuljahr">${[2024, 2025, 2026, 2027, 2028, 2029, 2030].map(j => `<option value="${j}" ${j === e.jahr ? "selected" : ""}>${j}/${String(j + 1).slice(2)}</option>`).join("")}</select>${IC.runter}</label>
         <label class="jp-land"><select id="jpLand" aria-label="Bundesland">${Object.entries(K.laender).sort((a, b) => a[1].name.localeCompare(b[1].name, "de")).map(([x, l]) => `<option value="${x}" ${x === e.land ? "selected" : ""}>${esc(l.name)}</option>`).join("")}</select></label>
         <div class="jp-info"><b>${schulwochen}</b> Schulwochen · ${kurz(iso(sj.start))}${sj.start.getFullYear()} – ${kurz(iso(sj.ende))}${sj.ende.getFullYear()}</div>
+        <a class="pl-s jp-s" href="#" data-buch="ref-hsk-planung-von-unterricht|20" data-tip="Langzeitplanung = Stoffverteilungsplan: Ferien, jahreszeitliche Abhängigkeiten, aufeinander aufbauende Themen, außerschulische Lernorte, Leistungsüberprüfung – ein Anstrich im Lehrplan ist nicht eine Stunde (Fachseminar HSK)">S. 20</a>
         ${hz ? `<button class="pl-knopf" id="jpHeute">Heute</button>` : ""}
         <button class="jp-rund" id="jpDruck" data-tip="Drucken / PDF">${IC.druck}</button>
       </div>

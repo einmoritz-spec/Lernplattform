@@ -456,6 +456,8 @@
 .zw-abd-g[data-tip]::after{white-space:normal;width:280px;left:0;transform:none;z-index:6}
 .zw-abd i{font-style:normal;font-size:10px;font-weight:800;color:var(--hell);border:1px solid var(--linie);border-radius:999px;padding:0 6px;line-height:1.6}
 .zw-abd i.an{color:var(--f);border-color:color-mix(in srgb,var(--f) 45%,var(--linie));background:color-mix(in srgb,var(--f) 9%,var(--karte))}
+.zw-abd i.fehlt{color:#b4532a;border-color:color-mix(in srgb,#d9822b 60%,var(--linie));border-style:dashed}
+.zw-abd .pl-s{margin-left:0;padding-left:0;font-size:11px}
 .pl-lz-fuss{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin-top:4px}
 .pl-lz-fuss .pl-klein{margin-top:0}
 .pl-lz .pl-kz>div{font-weight:600;color:var(--grau);font-style:italic}

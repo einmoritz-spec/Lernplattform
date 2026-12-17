@@ -482,7 +482,11 @@
     else { gruppe = LZ.werken.daw.gruppen[0].liste.map(([id, n]) => [n.split(" ")[0].replace(/,$/, ""), metas.some(m => m.daw === id || m.daw === id + "T")]); tip = "Technische Denk- und Arbeitsweisen (Thüringer Lehrplan Werken)"; }
     const th = LZ.thModell.liste.map(([id, n], i, l) => [i < l.length - 1 ? n.replace("kompetenz", "-") : n, metas.some(m => (m.th || []).includes(id))]);
     const pills = l => l.map(([n, an]) => `<i class="${an ? "an" : ""}">${esc(n)}</i>`).join("");
-    return `<div class="zw-abd"><span class="zw-abd-g" data-tip="${esc(tip)}">${pills(gruppe)}</span><span class="zw-abd-g" data-tip="${esc(LZ.thModell.tip)}">${pills(th)}</span></div>`;
+    /* Studienseminar Erfurt: „eine SaKo muss zwingend enthalten sein“ – nur bei dieser Gliederung als Hinweis */
+    let seminar = false; try { seminar = (JSON.parse(localStorage.getItem("gsp.planung.entwurf"))?.vorlage || "th") === "th"; } catch { seminar = true; }
+    const ohneSach = seminar && metas.some(m => (m.th || []).length) && !metas.some(m => (m.th || []).includes("sach"));
+    const thHtml = th.map(([n, an], i) => `<i class="${an ? "an" : ""}${i === 0 && ohneSach ? " fehlt" : ""}">${esc(n)}</i>`).join("");
+    return `<div class="zw-abd"><span class="zw-abd-g" data-tip="${esc(tip)}">${pills(gruppe)}</span><span class="zw-abd-g" data-tip="${esc(ohneSach ? "Studienseminar: Eine Sachkompetenz muss bei den Teilzielen enthalten sein" : LZ.thModell.tip)}">${thHtml}</span>${ohneSach ? L().sLink("ref-ma-hinweise-unterrichtsplanung", "4", "Hinweise zur Unterrichtsplanung: eine SaKo muss zwingend enthalten sein") : ""}</div>`;
   }
 
   window.ZielWerkstatt = { laden, oeffnen, pruefen, ring, kernOk, zerlegen, satz, etikett, abdeckung, thName, get LZ() { return LZ; } };

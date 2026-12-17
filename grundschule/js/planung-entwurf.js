@@ -252,11 +252,11 @@
     if (Object.values(w).some(v => v !== "" && v != null)) {
       const ref = [];
       for (const id of p.reflexion.module || []) {
-        const m = id === "kurz" ? { titel: "Kurzreflexion", items: LIT.kurz.items, quelle: ["tlgus", LIT.kurz.seite] } : (x => x && { ...x, quelle: ["kahlert", x.seite] })(LIT.kahlert.module.find(y => y.id === id));
+        const m = id === "kurz" ? { titel: "Kurzreflexion", items: LIT.kurz.items, quelle: ["tlgus", LIT.kurz.seite] } : id === "seminar" ? (LIT.seminar && { titel: LIT.seminar.titel, items: LIT.seminar.items, quelle: [LIT.seminar.quelle, LIT.seminar.seite] }) : (x => x && { ...x, quelle: ["kahlert", x.seite] })(LIT.kahlert.module.find(y => y.id === id));
         if (!m) continue;
         const z = m.items.map((it, i) => [it, w[`${id}.${i + 1}`] ?? (it.aus === "lernvoraussetzungen" ? (window.LernVoraussetzungen?.kurz(p) || p.lernvoraussetzungen) : "")]).filter(([, v]) => v !== "" && v != null);
         if (!z.length) continue;
-        ref.push(h3(m.titel)); ref.push(abs(mitBeleg(id === "kurz" ? "Grundlage: Leitfragen zur Rückbesinnung" : `Grundlage: Beobachtungs- und Reflexionshilfen, Modul ${id}`, Q.buch(...m.quelle))));
+        ref.push(h3(m.titel)); ref.push(abs(mitBeleg(id === "kurz" ? "Grundlage: Leitfragen zur Rückbesinnung" : id === "seminar" ? "Grundlage: Empfehlung zur Auswertung von Unterrichtsstunden" : `Grundlage: Beobachtungs- und Reflexionshilfen, Modul ${id}`, Q.buch(...m.quelle))));
         z.forEach(([it, v]) => ref.push(abs([run((typeof it === "string" ? it : it.t) + " ", { italics: true }), run(it.art === "skala" ? `${v} (5 = trifft voll zu, 1 = trifft nicht zu)` : String(v))])));
       }
       if (ref.length) kapitel("Reflexion", ref);
