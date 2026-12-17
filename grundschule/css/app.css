@@ -1125,3 +1125,64 @@ body.nur-planung .pl-bezug a,body.nur-planung .pl-chip a,body.nur-planung .pl-sa
 body.nur-planung .knoepfe{margin-left:auto}
 body.nur-planung #unterleiste{display:none}
 body.nur-planung .logo-wahl .logo span{display:inline!important;font-size:17px}
+
+/* ---------- Themenseite: Reiter nach Planungsschritt, Sachinfo als Raster, einheitliche Listen ---------- */
+.ideen-mauer{row-gap:0}
+.mit-leiste.thema-seite{max-width:none}
+.thema-kopf:has(.th-reiter){flex-wrap:wrap;row-gap:0;padding-bottom:0;border-bottom:1px solid var(--linie)}
+.thema-kopf:has(.th-reiter).klein{padding-bottom:0}
+.thema-kopf:has(.th-reiter)>div:nth-child(2){flex:1;min-width:0}
+.th-reiter{flex-basis:100%;display:flex;flex-wrap:wrap;gap:2px;margin:16px 0 -1px -12px}
+.th-reiter a{position:relative;padding:9px 14px 12px;font-weight:800;font-size:15.5px;color:var(--grau);text-decoration:none;border-radius:9px 9px 0 0;transition:color .15s}
+.th-reiter a:hover{color:var(--tinte)}
+.th-reiter a.aktiv{color:var(--akzent)}
+.th-reiter a.aktiv::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--akzent)}
+.thema-kopf.klein .th-reiter{margin-top:8px}
+.thema-kopf.klein .th-reiter a{padding:7px 14px 10px;font-size:15px}
+html:has(.th-reiter){scroll-padding-top:calc(var(--kopf) + var(--unter) + var(--thk-klein, 112px) + 18px)}
+.mit-leiste.thema-seite{padding-top:26px}
+.thema-seite .seitenleiste{--lt:calc(var(--thk-h, 112px) + 18px)}
+.abschnitt[hidden]{display:none}
+.abschnitt>h2 .h2-zusatz{font-size:12px;font-weight:800;color:var(--hell);letter-spacing:.06em}
+.abschnitt>h2 #quKopie{margin-left:auto;font-size:13.5px}
+.apa-inline{background:none;padding:0;max-height:none;font-size:15px;line-height:1.6}
+.apa-inline p{margin:0 0 9px;padding-left:2.2em;text-indent:-2.2em}
+
+/* Sachinfo: ein Block je Unterthema */
+.si-raster{display:grid;column-gap:44px;grid-auto-rows:2px;align-items:start}
+.si-raster.ein{display:block}
+.si-raster.ein .si-b+.si-b{margin-top:26px}
+.si-b{min-width:0;display:flow-root}
+.si-b>h4:first-child{margin:0 0 8px;padding-top:16px;border-top:1px solid var(--linie)}
+.si-b :is(p,ul,ol):last-child{margin-bottom:0}
+.si-b.breit .si-rand{float:right;clear:right;width:min(46%,560px);margin:4px 0 14px 34px}
+.si-b.breit table.si-rand{width:min(46%,560px)}
+.si-b.breit figure.si-rand img{max-width:100%;height:auto}
+.si-b.breit ul.si-zweier{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
+
+/* Typische Fehler als Karten */
+.text ul.fehler-karten{list-style:none;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(max(320px,calc(25% - 8px)),1fr));gap:10px}
+.text ul.fehler-karten>li{margin:0;background:var(--karte);border-radius:12px;box-shadow:var(--schatten);padding:12px 16px 12px 44px;position:relative;font-size:15px;line-height:1.55}
+.text ul.fehler-karten>li::before{content:"!";position:absolute;left:14px;top:14px;width:19px;height:19px;border-radius:50%;background:var(--akzent-hell);color:var(--akzent);font-weight:900;font-size:12px;line-height:19px;text-align:center}
+.text h4+ul.fehler-karten{margin-top:8px}
+
+/* Ideen, Spiele, Medien als Zeilen; Differenzierung als Karten */
+.text ul.zeilen{list-style:none;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));column-gap:44px}
+.text ul.zeilen>li{margin:0;padding:9px 2px;border-bottom:1px solid var(--linie);font-size:15.5px;line-height:1.55}
+.text ul.diff-karten{list-style:none;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.text ul.diff-karten>li{margin:0;background:var(--karte);border-radius:12px;box-shadow:var(--schatten);padding:12px 16px;font-size:15px;line-height:1.55}
+.text ul.diff-karten>li>strong:first-child{display:block;color:var(--akzent);font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:3px}
+
+/* Lehrplan nach Ländern nebeneinander */
+.lp-laender{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:start}
+.lp-land{display:flex;flex-direction:column;gap:8px;min-width:0}
+.lp-land-k{display:flex;gap:8px;align-items:baseline;font-size:13px;font-weight:700;color:var(--grau);padding:0 2px 6px;border-bottom:2px solid var(--akzent-hell)}
+.lp-land-k b{color:var(--akzent);letter-spacing:.04em}
+.thema-seite .versuch-karten:not(.ideen-mauer){grid-template-columns:repeat(auto-fit,minmax(max(360px,calc(20% - 12px)),1fr))}
+/* Bilder als bündige Reihen: jedes Bild bekommt Breite nach Seitenverhältnis, alle Bilder einer Reihe gleich hoch – keine weißen Ränder */
+@media (min-width:701px){
+  .thema-seite .bilder:has(figure[style*="--q"]){display:flex;flex-wrap:wrap;gap:14px}
+  .thema-seite .bilder figure.bild[style*="--q"]{flex:var(--q) 1 calc(var(--q) * 250px);max-width:calc(var(--q) * 330px);padding:10px}
+  .thema-seite .bilder figure.bild[style*="--q"] img{height:auto;max-height:none;aspect-ratio:var(--q);border-radius:6px}
+}
+.thema-kopf.messen,.thema-kopf.messen *{transition:none!important}

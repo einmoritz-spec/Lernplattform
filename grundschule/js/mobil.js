@@ -156,7 +156,7 @@
   function springe(el) {
     if (!el) return;
     if (handy()) { kopfSperre = Date.now(); document.body.classList.add("kopf-weg"); kopfHoehe(); }
-    const leiste = $(".m-inhalt"), rand = (leiste && getComputedStyle(leiste).display !== "none" ? leiste.offsetHeight : 0) + (handy() ? 10 : 0);
+    const leiste = $(".m-inhalt"), rand = (leiste && getComputedStyle(leiste).display !== "none" ? leiste.offsetHeight : 0) + (handy() ? 10 + ($("#themaReiter")?.offsetHeight || 0) : 0);
     const y = el.getBoundingClientRect().top + scrollY - rand - (handy() ? 0 : ($("#kopf")?.offsetHeight || 0) + 70);
     scrollTo({ top: Math.max(0, y), behavior: "smooth" });
   }
@@ -233,5 +233,5 @@
   new ResizeObserver(kopfHoehe).observe(document.documentElement);
   HANDY.addEventListener?.("change", () => { document.body.classList.remove("kopf-weg"); kopfHoehe(); });
 
-  window.Mobil = { vpPortal, desktop, unterleiste, nachRoute, blatt, blattZu, handy };
+  window.Mobil = { vpPortal, desktop, unterleiste, nachRoute, blatt, blattZu, handy, inhaltsleiste };
 })();
