@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Münzen und Scheine kennen, Beträge legen, bezahlen und Wechselgeld berechnen.
 lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/geld.svg
-buch: pwb 174–175 | pwb 183 | pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1 | pkepkgvm 1 | ezbbm 1 | bbmuenz 3–6, 16, 19, 42–43 | bbnoten 3–17 | ptbsi 15, 33
+buch: pwb 174–175 | pwb 183 | pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1 | pkepkgvm 1 | ezbbm 1 | bbmuenz 3–6, 16, 19, 42–43 | bbnoten 3–17 | bbmehr 1–6 | mat bbmeposter:1, bbmeab:1, bbmeab:2, bbmeab:3, bbmeab:4, bbmeab:5, bbmeab:6, bbmeab:7, bbmeab:8, bbmeab:9, bbmeab:10, bbmeab:11, bbmeab:12, bbmeab:13 | ptbsi 15, 33
 werkzeug: rechnen:geld
 schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibweise, einkaufen
 ---
@@ -146,6 +146,16 @@ Die Lösung verlangt neben Kenntnissen und Fertigkeiten beim Umgang mit Größen
 - **Klassenladen:** Die Einrichtung eines Klassenladens bietet für die Kinder eine motivierende Möglichkeit, eigene Geldbeträge zu verwalten, auszugeben, Geld zu wechseln und Rückgeld zu überprüfen. Hierbei kann der Unterschied zwischen Anzahl und Wert von Münzen erfahren und das Rechnen mit Geldbeträgen geübt werden. [[pkepkgvm 1]]
 - **Preise einschätzen:** Stützpunkte in Preisstufen sammeln, z. B. 10 ct bis 1 €: Kugel Eis, Bleistift, Brötchen; 5 € bis 10 €: Taschenbuch, Eintritt ins Schwimmbad; 100 € bis 500 €: Fahrrad. Die Kinder bei der Auswahl der Repräsentanten beteiligen; den sozialen und kulturellen Kontext der Kinder beachten. Anders als bei Längen oder Gewichten ist eine genaue Zuordnung nicht möglich, denn die Preise von Waren sind von unterschiedlichen Faktoren abhängig und unterliegen Schwankungen. Wichtig kann es sein, direkte Beziehungen zwischen den Preisen verschiedener Waren herzustellen: So kosten beispielsweise 10 Kugeln Eis ungefähr soviel wie ein Taschenbuch. [[pkemige2 1]]
 
+### Aus „Mein Euro – Spiel- und Rechengeld“ (Bundesbank) [[bbmehr 1–3]]
+Zum Material der Bundesbank für die Primarstufe gehören ein Heft mit ausstanzbarem Spielgeld, ein Poster und dazu passende Arbeitsblätter. Durch alles führt die Figur Eurobert. Im Heft sind von jedem Münzwert zwölf Münzen (Rückseiten mit den drei deutschen Motiven), dazu acht 5- und 10-Euro-Scheine, vier 20er, zwei 50er und je ein 100er und 200er – alle beidseitig bedruckt, zusammen 646,56 € Spielgeld. Die Arbeitsblätter bauen darauf auf: Die Kinder malen an, ordnen zu, legen ausgestanzte Münzen und Scheine auf oder kleben ausgeschnittene Teile ein; die Blätter zu den Euro-Ländern und zur Bundesbank setzen Lesen und Schreiben voraus, wenn die Kinder sie allein bearbeiten.
+
+**Spielgeld-Heft und Poster bestellen:** [Mein Euro – Spiel- und Rechengeld (bundesbank.de)](https://www.bundesbank.de/de/publikationen/schule-und-bildung/mein-euro-spiel-und-rechengeld-693534) – größere Mengen nur mit Adresse der Schule. Poster „Meine Euro-Geldscheine und -Münzen“: alle Scheine, die gemeinsame Münz-Vorderseite und die Rückseiten aller Euro-Länder [[mat bbmeposter:1]].
+
+- **Aussehen von Münzen und Scheinen:** „Welche Farbe hat der Euro?“ – in den echten Farben anmalen [[mat bbmeab:1]] · „Fenster, Tore, Brücken – findest du sie?“ – den passenden Schein zum Bauwerk legen [[mat bbmeab:2]] · „Euro, Zahl und Sterne“ – was auf allen Münzen und Scheinen steht, anmalen [[mat bbmeab:3]] · „Der 5-Euro-Schein“ – Puzzle zusammensetzen [[mat bbmeab:4]] · „Wohin gehören die Sicherheitsmerkmale?“ [[mat bbmeab:5]] · „Echt ist gut – die Falschen erkennen“ [[mat bbmeab:6]] · Bastelbogen dazu [[mat bbmeab:13]]
+- **Wert und Umgang:** „Wie viel Euro, wie viel Cent?“ – Wert in Euro bzw. Cent und mit Komma und €-Zeichen schreiben [[mat bbmeab:7]] · „Aus klein wird groß – Geld wechseln“ – Münzgruppen durch eine Münze oder einen Schein ersetzen [[mat bbmeab:8]] · „Einkaufen mit dem Euro“ – Preise mit möglichst wenigen Münzen legen [[mat bbmeab:9]]
+- **Euro-Länder und Bundesbank:** „Einer für alle – alle für einen: die Euro-Länder“ [[mat bbmeab:10]] · „Die obersten Banken der Euro-Länder“ [[mat bbmeab:11]] · „Die Bundesbank sorgt für unser Geld“ [[mat bbmeab:12]]
+- **Weitere Blätter nur online** (u. a. „Welche Münze ist das?“, „Besondere 2-Euro-Münzen“, „Wer unterschreibt die Euro-Scheine?“, „Wofür möchtest du dein Geld verwenden?“): [bundesbank.de/bildung-primarstufe](https://www.bundesbank.de/bildung-primarstufe) [[bbmehr 3–6]]
+
 ### Weitere Ideen
 - **Budgetplan:** Turnja bekommt 5 € Taschengeld pro Woche und 20 € von der Oma – wie viel Geld hat sie nach vier Wochen? Was ist wichtig, was unwichtig? Mit einem Budget von 50 € auswählen und die Summe berechnen. [[gvs 21–22]] [[mat gvs:5]] [[mat gvs:6]]
 
@@ -168,4 +178,4 @@ Die Lösung verlangt neben Kenntnissen und Fertigkeiten beim Umgang mit Größen
 
 ## Bücher und Medien
 - PIKAS: „Mit Größen umgehen/rechnen“ – Geldmemory (pikas.dzlm.de)
-- Deutsche Bundesbank: Bildungsmaterial für die Grundschule
+- Deutsche Bundesbank: [„Mein Euro – Spiel- und Rechengeld“](https://www.bundesbank.de/de/publikationen/schule-und-bildung/mein-euro-spiel-und-rechengeld-693534) (Spielgeld-Heft und Poster zum Bestellen, Arbeitsblätter) und [Unterrichtsmaterial Primarstufe](https://www.bundesbank.de/bildung-primarstufe)

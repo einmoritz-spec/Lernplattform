@@ -10506,7 +10506,8 @@
     "apa": {
       "org": "Deutsche Bundesbank",
       "url": "https://www.bundesbank.de/euro-muenzen"
-    }
+    },
+    "reihe": "bundesbank"
   },
   {
     "id": "bbnoten",
@@ -10524,6 +10525,64 @@
     "apa": {
       "org": "Deutsche Bundesbank",
       "url": "https://www.bundesbank.de/de/aufgaben/bargeld/euro-banknoten"
+    },
+    "reihe": "bundesbank"
+  },
+  {
+    "id": "bbmehr",
+    "kurz": "Bundesbank: Handreichung „Mein Euro“",
+    "titel": "Handreichung zu „Mein Euro Spiel- und Rechengeld“",
+    "autoren": "",
+    "verlag": "Deutsche Bundesbank, Frankfurt am Main",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/bbmehr.pdf",
+    "reihe": "bundesbank",
+    "apa": {
+      "org": "Deutsche Bundesbank",
+      "url": "https://www.bundesbank.de/de/publikationen/schule-und-bildung/mein-euro-spiel-und-rechengeld-693534"
+    }
+  },
+  {
+    "id": "bbmeab",
+    "kurz": "Bundesbank: Arbeitsblätter „Mein Euro“",
+    "titel": "Arbeitsblätter zu „Mein Euro Spiel- und Rechengeld“",
+    "autoren": "",
+    "verlag": "Deutsche Bundesbank, Frankfurt am Main",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 16,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "literatur/mathe/bbmeab.pdf",
+    "reihe": "bundesbank",
+    "apa": {
+      "org": "Deutsche Bundesbank",
+      "url": "https://www.bundesbank.de/bildung-primarstufe"
+    }
+  },
+  {
+    "id": "bbmeposter",
+    "kurz": "Bundesbank: Poster „Meine Euro-Geldscheine und -Münzen“",
+    "titel": "Meine Euro-Geldscheine und -Münzen (Poster zu „Mein Euro Spiel- und Rechengeld“)",
+    "autoren": "",
+    "verlag": "Deutsche Bundesbank, Frankfurt am Main",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/bbmeposter.pdf",
+    "reihe": "bundesbank",
+    "apa": {
+      "org": "Deutsche Bundesbank",
+      "url": "https://www.bundesbank.de/de/publikationen/schule-und-bildung/mein-euro-spiel-und-rechengeld-693534"
     }
   },
   {
