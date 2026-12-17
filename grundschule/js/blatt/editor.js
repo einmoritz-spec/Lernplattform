@@ -3057,6 +3057,7 @@ function vorleseWahlHtml(d, o = {}) {
 /* QR-Code zum Vorlesen an der Aufgabenstellung: an/aus, dann die Sprachen */
 /* Übersetzung der Aufgabenstellung: nur sichtbar, wenn das Wörterbuch sie nicht ganz übersetzt (oder eine eigene da ist).
    Sprachen: die des Blatts und die des QR-Codes. Eigene Übersetzung gilt für genau diesen Wortlaut (b.anwUeb). */
+const GT_CODE = { kmr: "ku" };   // Google: Kurmandschi = ku
 function anwUebFeld(d) {
   if (!(d.anw || "").trim() || !AB.anwUebStatus) return "";
   const codes = [...new Set([doc.s.sprache, ...(d.vq ? AB.vorleseWahl?.(d, doc.s)?.sprachen || [] : [])])].filter(c => c && AB.SP?.[c]);
@@ -3065,7 +3066,10 @@ function anwUebFeld(d) {
     const st = AB.anwUebStatus(d, c); if (!st || (st.art === "voll" && !st.veraltet)) continue;
     const sp = AB.SP[c], n = sp.n.replace(/ \(.*\)/, ""), e = d.anwUeb?.[c];
     const hw = st.veraltet ? `Aufgabenstellung geändert – Übersetzung prüfen` : st.art === "keine" ? `Nicht übersetzt` : st.art === "teil" ? `Nur teilweise übersetzt` : "";
-    h += `<div class="ab-vq-eigen" data-anwueb-z="${c}">${AB.flagge?.(c) || ""}<div class="ab-anwueb-sp">${hw ? `<p class="ab-vq-hw">${esc(hw)}${st.veraltet ? ` · <button class="ab-link" data-anwok="${c}">Passt so</button>` : ""}</p>` : ""}<textarea data-anwueb="${c}" rows="2" dir="${sp.rtl ? "rtl" : "ltr"}" lang="${c}" spellcheck="false" placeholder="${esc(st.u?.t || "Aufgabenstellung auf " + n)}">${esc(e?.t || "")}</textarea></div></div>`;
+    // Google Übersetzer zum Nachschlagen und Prüfen (neuer Tab, deutscher Text vorausgefüllt)
+    const gt = `https://translate.google.com/?sl=de&tl=${GT_CODE[c] || c}&text=${encodeURIComponent(AB.ohneAuszeichnung(d.anw).trim())}&op=translate`;
+    const link = `<a class="ab-gt" href="${esc(gt)}" target="_blank" rel="noopener" data-tip="Deutschen Text im Google Übersetzer öffnen">Google Übersetzer ↗</a>`;
+    h += `<div class="ab-vq-eigen" data-anwueb-z="${c}">${AB.flagge?.(c) || ""}<div class="ab-anwueb-sp"><p class="ab-vq-hw">${hw ? esc(hw) + (st.veraltet ? ` · <button class="ab-link" data-anwok="${c}">Passt so</button>` : "") + " " : ""}<span class="ab-gt-z">${hw ? "· " : ""}${link}</span></p><textarea data-anwueb="${c}" rows="2" dir="${sp.rtl ? "rtl" : "ltr"}" lang="${c}" spellcheck="false" placeholder="${esc(st.u?.t || "Aufgabenstellung auf " + n)}">${esc(e?.t || "")}</textarea></div></div>`;
   }
   return h ? `<div class="ab-f ab-anwueb"><label>Übersetzung</label>${h}</div>` : "";
 }

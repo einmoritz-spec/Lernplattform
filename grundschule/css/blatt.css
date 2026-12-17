@@ -2327,3 +2327,6 @@ button.pv-kz.eigen:hover{background:var(--flaeche);color:var(--akzent)}
 .ab-anwueb-sp{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
 .ab-anwueb-sp textarea{width:100%;font-family:Nunito,system-ui,"Segoe UI","Noto Sans","Noto Sans Arabic",sans-serif !important;font-size:13px !important;resize:vertical}
 .ab-anwueb .ab-vq-hw .ab-link{font-size:inherit;padding:0}
+.ab-anwueb .ab-gt{color:var(--akzent,#2f6fdf);text-decoration:none;white-space:nowrap}
+.ab-anwueb .ab-gt:hover{text-decoration:underline}
+.ab-anwueb .ab-gt-z{white-space:nowrap}
