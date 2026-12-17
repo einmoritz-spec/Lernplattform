@@ -93,6 +93,8 @@ def seite_analysieren(page):
         for l in b["lines"]:
             if abs(l["dir"][1]) > .1 or abs(l["dir"][0] - 1) > .1:
                 continue                      # gedrehter Text (Bildnachweise)
+            if not any(sp["text"].replace("\x07", "") for sp in l.get("spans", [])):
+                continue                      # nur Steuerzeichen
             z = Zeile(l)
             if not z.text.strip():
                 continue
@@ -872,6 +874,11 @@ def main():
                 seiten = seiten[:i]; break          # Autorenseite / Impressum
             if r and r0 and r != r0:
                 seiten = seiten[:i]; break
+        # Verlagsanzeigen zwischen den Beiträgen (Grundschulmagazin) auslassen
+        def anzeige(pi):
+            t = doc[pi].get_text()
+            return t.count("Bestell-Nr.") >= 2 or "friedrich-verlag.de/shop" in t or "Friedrich+" in t and "testen" in t
+        seiten = [s for s in seiten if not anzeige(s)] or seiten
         k, el = beitrag(doc, hid, a, seiten, bilder, log)
         (ziel / f"{a['seite']}.md").write_text(LEER.sub(lambda m: "\n**" + m.group(1).strip() + "**\n" if m.group(1).strip() else "\n", markdown(a, k, el)), encoding="utf-8")
         print(f"{a['seite']:>3} {a['titel'][:40]:40} {len(el):3} Elemente, Seiten {seiten[0]+1}–{seiten[-1]+1}")

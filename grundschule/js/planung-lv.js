@@ -652,6 +652,16 @@
         ${karte("Erhebungsbogen", `<p class="lvx-p">A4 quer mit den Voraussetzungen und erwarteten Vorstellungen als Spalten${ks.length ? ` und den ${ks.length} Kindern als Zeilen (nummeriert, nur Anfangsbuchstabe)` : ""}. Bereits im Raster Eingetragenes steht schon drin.</p><button class="pl-knopf" data-bogen>${IC.druck}Bogen drucken</button>`)}`;
     }
 
+    /* Zum Nachlesen: Zeitschriftenbeiträge zu den Merkmalen der Kinder (Ziel lv:<merkmal>, z. B. Kurzserie Basiswissen Inklusion) */
+    function nachlesenHtml(g) {
+      const da = new Set(); kinder(g).forEach(c => (info(g, c.id).m || []).forEach(m => da.add(m)));
+      const zeilen = [];
+      for (const m of da) {
+        const l = (C.Z.hefte || []).flatMap(h => h.artikel.filter(a => (a.ziele || []).includes("lv:" + m)).map(a => ({ a, h }))).sort((x, y) => String(y.h.jahr).localeCompare(String(x.h.jahr)) || y.h.nr.localeCompare(x.h.nr)).slice(0, 4);
+        if (l.length) zeilen.push(`<div class="lvx-nl"><small>${esc(merkmalVon(m)?.kurz || m)}</small><span>${l.map(({ a, h }) => `<button class="lvx-nl-a" data-zs="${h.id}|${a.seite}" data-tip="${esc(h.reihenname)} ${esc(h.heftnr || h.nr)} · S. ${a.seite}">${esc(a.titel)}</button>`).join("")}</span></div>`);
+      }
+      return zeilen.length ? `<div class="lvx-vor lvx-nachlesen"><span>Zum Nachlesen</span>${zeilen.join("")}</div>` : "";
+    }
     /* ---------- 6 Folgen ---------- */
     function folgenHtml() {
       const g = gruppeVon(p), V = folgeVorschlaege(p), kz = kuerzel(g);
@@ -660,7 +670,8 @@
         <div class="lvx-arten">${LV.arten.map(([a, n]) => `<button class="${k.art === a ? "an" : ""}" data-kart="${k.id}|${a}">${esc(n)}</button>`).join("")}</div><button class="lvx-x" data-kweg="${k.id}" data-tip="Entfernen">${IC.weg}</button></div>`;
       return `${karte("Konsequenzen für die Planung", `${v.kons.length ? v.kons.map(zeile).join("") : `<div class="pl-hinweis">Was folgt aus den Lernvoraussetzungen für deine Stunde? Folgen kannst du auch direkt bei jedem Punkt notieren.</div>`}
           <button class="pl-klein" data-kneu="">${IC.plus}Folge</button>
-          ${V.length ? `<div class="lvx-vor"><span>Vorschläge aus deinen Angaben</span>${V.map((x, i) => `<button class="lvx-chip vor" data-kvor="${i}"><small>${esc(x.grund)}</small>${esc(x.t)}</button>`).join("")}</div>` : ""}`)}
+          ${V.length ? `<div class="lvx-vor"><span>Vorschläge aus deinen Angaben</span>${V.map((x, i) => `<button class="lvx-chip vor" data-kvor="${i}"><small>${esc(x.grund)}</small>${esc(x.t)}</button>`).join("")}</div>` : ""}
+          ${nachlesenHtml(g)}`)}
         ${blick.length ? karte("Kinder im Blick", blick.map(([id, h]) => `<div class="lvx-blick"><b>${esc(nameIm(g, id, kz))}</b><span>${esc(norm(h)) || "<i>Noch keine Maßnahme</i>"}</span><button class="lvx-x" data-schritt="kinder" data-tip="Bei den Kindern bearbeiten">${I.pfeil}</button></div>`).join("")) : ""}`;
     }
 

@@ -169,7 +169,7 @@ def zeitschriften():
     reihen = {}
     for h in hefte:
         reihen.setdefault(h["reihe"], h.get("reihenname") or h["reihe"])
-    ordnung = ["gm", "gd", "gs", "fm"]
+    ordnung = ["gm", "gd", "gs", "fm", "gsm"]
     for r, n in reihen.items():
         gruppe(f"z/{r}", n, "zs", ordnung.index(r) if r in ordnung else 9)
     for h in hefte:
@@ -180,11 +180,14 @@ def zeitschriften():
         sort = -int(zahl or 0)
         g = gruppe(f"z/{h['reihe']}/{h['id']}", name, f"z/{h['reihe']}", sort, f"#/zeitschriften/{h['id']}")
         artikel = {a.get("seite"): a.get("titel", "") for a in h.get("artikel") or []}
+        ki = {a.get("seite") for a in h.get("artikel") or [] if a.get("ki")}   # KI-Abbildungen laut Heft: nicht in die Galerie
         ordner = DATEN / "volltext" / h["id"]
         if not ordner.is_dir():
             continue
         seiten = sorted(ordner.glob("*.json"), key=lambda p: int(p.stem) if p.stem.isdigit() else 999)
         for p in seiten:
+            if (int(p.stem) if p.stem.isdigit() else p.stem) in ki:
+                continue
             d = json.loads(p.read_text(encoding="utf-8"))
             at = artikel.get(int(p.stem) if p.stem.isdigit() else p.stem, "") or d.get("titel", "")
             for t in html_in(d):

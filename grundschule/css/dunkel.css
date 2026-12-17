@@ -35,7 +35,7 @@ html[data-akzent] body[data-fach=werken] [style*="var(--werken)"]{--akzent:var(-
 html.gs-dunkel{
   --papier:#1b1d20; --karte:#25282c; --tinte:#e4e7eb; --grau:#a2a9b3; --hell:#7f8792; --linie:#3a3f46; --flaeche:#30343a;
   --mathe:#5789e5; --deutsch:#e87462; --sachunterricht:#4fa97b; --schulgarten:#96a549; --werken:#c28455; --zs-fm:#a17dd2;
-  --zs-gm:#5789e5; --zs-gd:#e87462; --zs-gs:#4fa97b;
+  --zs-gsm:#d9a04a; --zs-gm:#5789e5; --zs-gd:#e87462; --zs-gs:#4fa97b;
   --mathe-hell:color-mix(in srgb,var(--mathe) 20%,#25282c); --deutsch-hell:color-mix(in srgb,var(--deutsch) 20%,#25282c);
   --sachunterricht-hell:color-mix(in srgb,var(--sachunterricht) 20%,#25282c); --schulgarten-hell:color-mix(in srgb,var(--schulgarten) 20%,#25282c);
   --werken-hell:color-mix(in srgb,var(--werken) 20%,#25282c);
