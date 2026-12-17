@@ -5,22 +5,42 @@
   "questions": [
     {
       "question": "How did schools first react to AI chatbots, according to the text?",
-      "options": ["They all welcomed them", "Some banned them, others integrated them", "They ignored them", "They replaced teachers with them"],
+      "options": [
+        "They all welcomed them from the first day",
+        "Some banned them, others integrated them",
+        "They ignored them",
+        "They replaced teachers with them"
+      ],
       "correctIndex": 1
     },
     {
       "question": "Why could AI make education fairer, according to supporters?",
-      "options": ["It is cheaper than books", "It can help students who can't pay for private lessons", "It gives everyone the same grades", "It makes homework unnecessary"],
+      "options": [
+        "It is cheaper than buying new school books",
+        "It helps those who can't pay for tutoring",
+        "It gives everyone the same grades in the end",
+        "It makes homework completely unnecessary"
+      ],
       "correctIndex": 1
     },
     {
       "question": "What does “hallucination” mean in this text?",
-      "options": ["A student's daydream", "A chatbot inventing facts that sound true", "A type of computer virus", "A creative writing exercise"],
+      "options": [
+        "A student's daydream during a lesson",
+        "A chatbot inventing facts that sound true",
+        "A type of computer virus that spreads online",
+        "A creative writing exercise for students"
+      ],
       "correctIndex": 1
     },
     {
       "question": "Why do some teachers ask students to hand in their chatbot conversation?",
-      "options": ["To check the spelling", "To make the learning process visible", "To punish students", "To train the chatbot"],
+      "options": [
+        "To check the spelling in the conversation",
+        "To make the learning process visible",
+        "To punish students who used a chatbot",
+        "To train the chatbot with better answers"
+      ],
       "correctIndex": 1
     },
     {
@@ -35,12 +55,60 @@
     }
   ],
   "trueFalse": [
-    {"question": "All schools have banned AI chatbots.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "Chatbots can give feedback on texts immediately.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "The writer believes writing is also a way of thinking.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "Chatbots never make mistakes.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "Most students use AI for their homework every day.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2},
-    {"question": "Experts suggest teaching students to use AI critically.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0}
+    {
+      "question": "All schools have banned AI chatbots.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Chatbots can give feedback on texts immediately.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "The writer believes writing is also a way of thinking.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Chatbots never make mistakes.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Most students use AI for their homework every day.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Experts suggest teaching students to use AI critically.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    }
   ],
   "openQuestions": [
     {

@@ -6,30 +6,30 @@
   {
    "question": "What happened in Virginia in 1619?",
    "options": [
-    "The first colony was founded",
-    "One of the first recorded groups of enslaved Africans arrived",
-    "Slavery was abolished",
-    "The Civil War began"
+    "The first English colony was founded there",
+    "Some of the first enslaved Africans arrived",
+    "Slavery was abolished in Virginia",
+    "The Civil War began in Virginia"
    ],
    "correctIndex": 1
   },
   {
    "question": "Why does the text mention Thomas Jefferson?",
    "options": [
-    "He fought against slavery",
-    "He wrote that all men are equal but owned enslaved people himself",
+    "He fought against slavery all his life in Virginia",
+    "He wrote 'all men are equal' but owned slaves",
     "He invented the cotton gin",
-    "He freed all enslaved people"
+    "He freed all enslaved people in the USA"
    ],
    "correctIndex": 1
   },
   {
    "question": "What was the Underground Railroad?",
    "options": [
-    "A train line under New York",
-    "A secret network that helped enslaved people escape",
-    "A Confederate army unit",
-    "A law of 1865"
+    "A train line under the streets of New York",
+    "A secret network that helped people escape",
+    "A Confederate army unit in the South",
+    "A law that was passed in 1865"
    ],
    "correctIndex": 1
   },
@@ -46,10 +46,10 @@
   {
    "question": "What were the \"Jim Crow\" laws?",
    "options": [
-    "Laws that gave Black Americans land",
-    "Laws that separated Black and white Americans",
-    "Laws that ended the Civil War",
-    "Laws about the railways"
+    "Laws that gave Black Americans free land",
+    "Laws that separated Black and white people",
+    "Laws that ended the Civil War in 1865",
+    "Laws about building the railways"
    ],
    "correctIndex": 1
   }

@@ -8,7 +8,7 @@
    "options": [
     "Less than an hour",
     "More than four hours a day",
-    "Ten hours a week",
+    "About ten hours a week in total",
     "Only at weekends"
    ],
    "correctIndex": 1
@@ -16,20 +16,20 @@
   {
    "question": "Why can screens make it hard to sleep?",
    "options": [
-    "They are too loud",
+    "They are too loud late in the evening",
     "Blue light tells the brain it is still day",
-    "They are too heavy",
-    "They are expensive"
+    "They are too heavy to hold in bed",
+    "They are expensive to charge at night"
    ],
    "correctIndex": 1
   },
   {
    "question": "What do other researchers say?",
    "options": [
-    "All screen time is bad",
-    "What you do on a screen matters more than how long",
-    "Teenagers should not have phones",
-    "Screens are always good"
+    "All screen time is bad for teenagers",
+    "What you do matters more than how long",
+    "Teenagers should not have phones at all",
+    "Screens are always good for learning"
    ],
    "correctIndex": 1
   },
@@ -46,10 +46,10 @@
   {
    "question": "What does the quotation at the end mean?",
    "options": [
-    "Phones are dangerous",
-    "The problem is using the phone without control",
-    "Phones should be banned",
-    "The teenager has lost her phone"
+    "Phones are dangerous for teenagers' health",
+    "Using the phone without control",
+    "Phones should be banned in all schools",
+    "The teenager has lost her phone at school"
    ],
    "correctIndex": 1
   }

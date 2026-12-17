@@ -16,30 +16,30 @@
   {
    "question": "Why do many Indians call the events of 1857 the \"First War of Independence\"?",
    "options": [
-    "Because they see it as a fight against foreign rule",
+    "They see it as a fight against foreign rule",
     "Because India became independent in 1857",
-    "Because it was the first war in India",
-    "Because the British won it"
+    "Because it was the very first war in India",
+    "Because the British won it in the end"
    ],
    "correctIndex": 0
   },
   {
    "question": "What did Gandhi want to achieve with the Salt March?",
    "options": [
-    "To open a salt factory",
-    "To reach the sea for a holiday",
-    "To support the British economy",
-    "To break the British salt monopoly through non-violent protest"
+    "To open a new salt factory near the sea",
+    "To reach the sea for a short holiday",
+    "To support the British economy in India",
+    "To break the salt monopoly non-violently"
    ],
    "correctIndex": 3
   },
   {
    "question": "What happened during partition?",
    "options": [
-    "India and Pakistan became one country",
-    "Millions fled and many were killed in religious violence",
-    "The British returned to India",
-    "Nehru resigned"
+    "India and Pakistan became one single country",
+    "Millions fled; many died in religious violence",
+    "The British came back to rule India",
+    "Nehru resigned as prime minister"
    ],
    "correctIndex": 1
   },

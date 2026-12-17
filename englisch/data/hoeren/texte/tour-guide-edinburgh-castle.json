@@ -7,7 +7,7 @@
   {
    "question": "What is Castle Rock?",
    "options": [
-    "An old mountain of sand",
+    "An old mountain made of sand and stones",
     "The remains of an old volcano",
     "An artificial hill",
     "A big stone wall"
@@ -17,7 +17,7 @@
   {
    "question": "Why was the rock a good place for a castle?",
    "options": [
-    "It had a river",
+    "It had a river all around it",
     "It was easy to defend",
     "It was near the sea",
     "It was flat"
@@ -27,27 +27,27 @@
   {
    "question": "What is St Margaret's Chapel?",
    "options": [
-    "A modern church",
+    "A modern church built for tourists",
     "The oldest building in Edinburgh",
-    "A museum",
-    "A restaurant"
+    "A museum about Scottish soldiers",
+    "A restaurant inside the castle"
    ],
    "correctIndex": 1
   },
   {
    "question": "What are the Honours of Scotland?",
    "options": [
-    "Medals for soldiers",
+    "Medals for brave Scottish soldiers",
     "The Scottish crown, sword and sceptre",
-    "Famous paintings",
-    "Old books"
+    "Famous paintings of Scottish kings",
+    "Old books in the castle library"
    ],
    "correctIndex": 1
   },
   {
    "question": "What was the One O'Clock Gun used for in the past?",
    "options": [
-    "To start battles",
+    "To start battles against the English army",
     "To help ships set their clocks",
     "To celebrate birthdays",
     "To frighten tourists"

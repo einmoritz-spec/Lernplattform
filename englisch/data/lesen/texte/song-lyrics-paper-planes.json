@@ -8,9 +8,9 @@
    "question": "What do the paper planes stand for?",
    "options": [
     "A hobby the singer had at school",
-    "The childhood dreams and the singer's future",
-    "A trip by plane",
-    "The singer's job"
+    "Childhood dreams and the future",
+    "A long trip by plane to another country",
+    "The singer's job at an airport"
    ],
    "correctIndex": 1
   },
@@ -28,7 +28,7 @@
    "question": "What is the situation in verse 2?",
    "options": [
     "The singer is moving out of home",
-    "The singer is on holiday",
+    "The singer is on holiday with friends",
     "The singer is lost",
     "The singer is at a party"
    ],
@@ -47,10 +47,10 @@
   {
    "question": "What is the message of the bridge?",
    "options": [
-    "Change and loss are necessary for growth",
-    "Trees are strong",
-    "The singer wants to go home",
-    "Nature is beautiful"
+    "Change and loss are needed for growth",
+    "Trees are strong and can survive storms",
+    "The singer wants to go back home",
+    "Nature is beautiful in every season"
    ],
    "correctIndex": 0
   },
@@ -58,9 +58,9 @@
    "question": "Which technique is used most in the chorus?",
    "options": [
     "Repetition of \"fly\"",
-    "Irony",
-    "Dialect",
-    "Questions"
+    "Irony and sarcasm",
+    "Dialect words",
+    "Lots of questions"
    ],
    "correctIndex": 0
   }

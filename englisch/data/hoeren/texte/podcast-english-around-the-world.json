@@ -27,10 +27,10 @@
   {
    "question": "What does \"prepone\" mean in Indian English?",
    "options": [
-    "To cancel",
+    "To cancel a meeting",
     "To move to an earlier time",
-    "To repeat",
-    "To postpone"
+    "To repeat something you said",
+    "To move to a later time"
    ],
    "correctIndex": 1
   },

@@ -9,7 +9,7 @@
    "options": [
     "He saw a big fire",
     "His dad is a volunteer firefighter",
-    "His teacher told him about it",
+    "His teacher told him about it at school",
     "He watched a TV series"
    ],
    "correctIndex": 1
@@ -17,17 +17,17 @@
   {
    "question": "When does the youth group meet?",
    "options": [
-    "Every Monday",
+    "Every Monday after school",
     "Every Wednesday evening",
-    "At weekends",
-    "Once a month"
+    "At weekends in the fire station",
+    "Once a month on a Saturday"
    ],
    "correctIndex": 1
   },
   {
    "question": "What are young members NOT allowed to do?",
    "options": [
-    "Learn first aid",
+    "Learn first aid in a course",
     "Use hoses",
     "Fight real fires",
     "Tie knots"
@@ -47,10 +47,10 @@
   {
    "question": "Why, according to Jonas, are there not enough volunteers?",
    "options": [
-    "It is too dangerous",
-    "People don't know about it or think it takes too much time",
-    "It costs too much money",
-    "You have to be very fit"
+    "It is too dangerous for young people",
+    "People don't know about it or lack time",
+    "It costs too much money to join",
+    "You have to be very fit and strong"
    ],
    "correctIndex": 1
   }

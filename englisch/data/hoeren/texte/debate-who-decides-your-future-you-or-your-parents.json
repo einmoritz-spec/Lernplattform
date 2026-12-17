@@ -7,20 +7,20 @@
   {
    "question": "What is the motion of the debate?",
    "options": [
-    "Teenagers should leave school at sixteen",
-    "Parents should have the final say about their teenagers' education and career",
-    "University should be free",
-    "Parents should not give advice"
+    "Teenagers should be allowed to leave school at sixteen",
+    "Parents should have the final say on education and career",
+    "University should be free for everybody",
+    "Parents should not give their children any advice"
    ],
    "correctIndex": 1
   },
   {
    "question": "Which argument does Daniel use?",
    "options": [
-    "Teenagers always know what they want",
-    "Parents have experience and carry responsibility",
-    "Parents never pay for education",
-    "Careers are not important"
+    "Teenagers always know exactly what they want",
+    "Parents have experience and responsibility",
+    "Parents never pay for their children's education",
+    "Careers are not important for happiness"
    ],
    "correctIndex": 1
   },
@@ -29,28 +29,28 @@
    "options": [
     "Her brother who became a doctor",
     "Her cousin who studied law against his wishes",
-    "Her mother who changed jobs",
-    "Her teacher"
+    "Her mother who changed jobs when she was forty",
+    "Her teacher who left the school"
    ],
    "correctIndex": 1
   },
   {
    "question": "What point does Hannah make?",
    "options": [
-    "Only rich teenagers would be able to choose",
-    "Parents should always decide",
-    "University is too easy",
-    "Teachers should decide"
+    "Only rich teenagers could really choose",
+    "Parents should always decide in the end",
+    "University is much too easy nowadays",
+    "Teachers should decide about careers"
    ],
    "correctIndex": 0
   },
   {
    "question": "What is the difference between the speakers' final sentences?",
    "options": [
-    "There is no difference",
-    "Daniel stresses listening to parents, Priya stresses making your own decision",
-    "Both want teenagers to ignore their parents",
-    "Priya agrees with Daniel completely"
+    "There is no difference between them",
+    "Daniel: listen to parents; Priya: decide yourself",
+    "Both want teenagers to ignore their parents completely",
+    "Priya agrees with Daniel's final sentence completely"
    ],
    "correctIndex": 1
   }

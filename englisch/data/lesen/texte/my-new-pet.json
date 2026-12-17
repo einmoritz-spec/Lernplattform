@@ -18,7 +18,7 @@
    "options": [
     "Because he is small",
     "Because his fur looks like a cookie",
-    "Because he likes biscuits",
+    "Because he likes to eat biscuits and cake",
     "Because her sister chose the name"
    ],
    "correctIndex": 1
@@ -26,7 +26,7 @@
   {
    "question": "What does Biscuit like to eat?",
    "options": [
-    "Bread and cheese",
+    "Bread and cheese from the table",
     "Carrots and apple",
     "Chocolate",
     "Only water"
@@ -37,7 +37,7 @@
    "question": "What do her parents say a pet teaches?",
    "options": [
     "Patience",
-    "Cooking",
+    "Cooking simple meals",
     "Responsibility",
     "Reading"
    ],
@@ -46,10 +46,10 @@
   {
    "question": "What does the last paragraph suggest about the family's views on pets?",
    "options": [
-    "They think pets are too much work",
-    "They believe pets can teach children important life skills",
-    "They regret buying the hamster",
-    "They think hamsters are boring"
+    "They think pets are far too much work for children",
+    "They think pets teach children life skills",
+    "They regret buying the hamster for Lena",
+    "They think hamsters are boring animals"
    ],
    "correctIndex": 1
   }

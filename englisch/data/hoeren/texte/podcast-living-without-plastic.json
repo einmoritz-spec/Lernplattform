@@ -7,10 +7,10 @@
   {
    "question": "What made Hannah start the experiment?",
    "options": [
-    "A school project",
+    "A project at school about the ocean",
     "A documentary and her bin at home",
-    "Her parents' idea",
-    "A competition"
+    "Her parents' idea for the summer",
+    "A competition in her town"
    ],
    "correctIndex": 1
   },
@@ -47,10 +47,10 @@
   {
    "question": "What is Hannah's most important lesson?",
    "options": [
-    "Plastic is not a problem",
-    "You have to be perfect",
-    "Small changes from everyone make a big difference",
-    "Markets are too expensive"
+    "Plastic is not really a problem",
+    "You have to be perfect all the time",
+    "Small changes from everyone help",
+    "Markets are too expensive for families"
    ],
    "correctIndex": 2
   }

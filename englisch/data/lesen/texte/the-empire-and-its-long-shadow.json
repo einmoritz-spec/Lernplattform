@@ -8,7 +8,7 @@
    "options": [
     "About a tenth of the world's land",
     "About a quarter of the world's land",
-    "Half of the world's land",
+    "About half of all the land in the world",
     "Only parts of Europe"
    ],
    "correctIndex": 1
@@ -16,8 +16,8 @@
   {
    "question": "What role did enslaved Africans play in the Empire?",
    "options": [
-    "They had no role",
-    "They worked on sugar plantations in the Caribbean",
+    "They had no role in the Empire at all",
+    "They worked on Caribbean sugar plantations",
     "They ran the East India Company",
     "They built the railways in India"
    ],
@@ -27,26 +27,26 @@
    "question": "Why did Britain give up most of its colonies after 1945?",
    "options": [
     "The colonies were no longer profitable at all",
-    "Britain was exhausted by war and could not hold on to them",
-    "The USA bought them",
-    "The Queen decided to free them"
+    "Britain, exhausted by war, couldn't keep them",
+    "The USA bought most of the colonies",
+    "The Queen decided to free them all"
    ],
    "correctIndex": 1
   },
   {
    "question": "What does the text say about the Windrush generation?",
    "options": [
-    "They stayed only for a few months",
-    "They helped to rebuild Britain and changed its culture",
-    "They were all soldiers",
-    "They came from India"
+    "They stayed only for a few months and went home",
+    "They helped rebuild Britain and changed it",
+    "They were all soldiers in the British army",
+    "They came from India and Pakistan"
    ],
    "correctIndex": 1
   },
   {
    "question": "What does the example of the Colston statue show?",
    "options": [
-    "Everybody in Britain agrees about the past",
+    "Everybody in Britain agrees about the country's past",
     "The imperial past still causes strong public debates",
     "Statues are no longer important",
     "Bristol has no connection to the slave trade"

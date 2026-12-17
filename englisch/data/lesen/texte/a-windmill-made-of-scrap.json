@@ -6,20 +6,20 @@
   {
    "question": "Why did William have to leave school?",
    "options": [
-    "He was ill",
+    "He was ill for a long time",
     "His parents could not pay the fees",
-    "The school closed",
-    "He wanted to work"
+    "The school closed down",
+    "He wanted to work on the farm"
    ],
    "correctIndex": 1
   },
   {
    "question": "Where did William learn how windmills work?",
    "options": [
-    "At university",
+    "At a university in the capital",
     "From a physics book in a library",
-    "From his father",
-    "On the internet"
+    "From his father and his uncle",
+    "On the internet at a café"
    ],
    "correctIndex": 1
   },
@@ -36,7 +36,7 @@
   {
    "question": "What did William use to build the windmill?",
    "options": [
-    "New parts from a shop",
+    "New parts that he bought from a shop",
     "Old parts from a rubbish dump",
     "Wood only",
     "A kit from America"
@@ -46,7 +46,7 @@
   {
    "question": "What is William's message?",
    "options": [
-    "Science is boring",
+    "Science is boring and too hard to learn",
     "Trust yourself and don't give up",
     "Move to America",
     "Only adults can invent things"

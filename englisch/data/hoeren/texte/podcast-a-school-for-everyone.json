@@ -28,9 +28,9 @@
    "question": "How does Maya get help in lessons?",
    "options": [
     "A sign language interpreter works with her.",
-    "She has private lessons at home.",
-    "She sits in a different room.",
-    "She listens to a podcast."
+    "She has private lessons at home every afternoon.",
+    "She sits in a different room with a teacher.",
+    "She listens to a podcast of the lesson later."
    ],
    "correctIndex": 0
   },
@@ -49,7 +49,7 @@
    "options": [
     "\"What is wrong with this student?\"",
     "\"What does this student need to learn?\"",
-    "\"Who can leave the class?\"",
+    "\"Who can leave the class early today?\"",
     "\"How much does this cost?\""
    ],
    "correctIndex": 1

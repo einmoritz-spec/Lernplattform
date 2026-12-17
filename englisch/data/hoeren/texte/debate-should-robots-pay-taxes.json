@@ -10,24 +10,24 @@
     "Robots should be banned",
     "Companies should pay a tax on robots",
     "Workers should pay more tax",
-    "Schools should teach robotics"
+    "Schools should teach robotics to every pupil"
    ],
    "correctIndex": 1
   },
   {
    "question": "According to Leah, what happens when a worker is replaced by a machine?",
    "options": [
-    "The state earns more money",
+    "The state earns more money from the company",
     "The state loses tax and pays benefits",
-    "The company pays more",
-    "Nothing changes"
+    "The company has to pay the worker's salary",
+    "Nothing changes for the state"
    ],
    "correctIndex": 1
   },
   {
    "question": "What would Leah use the money for?",
    "options": [
-    "Lower taxes for companies",
+    "Lower taxes for all big companies",
     "Retraining workers and education",
     "Building more robots",
     "Pensions"
@@ -47,7 +47,7 @@
   {
    "question": "What practical problem with a robot tax does Sam mention?",
    "options": [
-    "Robots are too expensive",
+    "Robots are far too expensive for most companies",
     "It is hard to define what a robot is",
     "There are no robots in Britain",
     "Taxes are always too high"

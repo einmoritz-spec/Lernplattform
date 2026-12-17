@@ -26,7 +26,7 @@
   {
    "question": "What did they do in the evening?",
    "options": [
-    "They went swimming",
+    "They went swimming in the lake",
     "They sat around a campfire",
     "They watched a film",
     "They did homework"
@@ -46,10 +46,10 @@
   {
    "question": "Why did the teacher's explanation about the owl probably help the students?",
    "options": [
-    "It gave a calm, logical reason for the noise instead of leaving it a mystery",
+    "It gave a calm, logical reason for the noise",
     "It proved there were no animals in the forest at all",
-    "It made the students more frightened",
-    "It was meant as a joke, not a real answer"
+    "It made the students even more frightened",
+    "It was meant as a joke, not as a real answer"
    ],
    "correctIndex": 0
   }

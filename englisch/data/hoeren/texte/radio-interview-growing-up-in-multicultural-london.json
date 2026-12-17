@@ -10,7 +10,7 @@
     "Nigeria",
     "Bangladesh",
     "Poland",
-    "Turkey"
+    "Turkey, but they grew up in Germany"
    ],
    "correctIndex": 1
   },
@@ -20,14 +20,14 @@
     "About ten",
     "More than forty",
     "Only two",
-    "Over a hundred"
+    "Over a hundred different languages"
    ],
    "correctIndex": 1
   },
   {
    "question": "What problem did Amara have when she was younger?",
    "options": [
-    "She couldn't speak English",
+    "She couldn't speak any English at all",
     "She felt torn between two worlds",
     "She had no friends",
     "She didn't like school food"
@@ -40,7 +40,7 @@
     "As one box",
     "As a playlist with different songs",
     "As a passport",
-    "As something you choose once"
+    "As something you choose once in your life"
    ],
    "correctIndex": 1
   },

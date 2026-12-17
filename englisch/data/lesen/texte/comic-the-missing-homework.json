@@ -37,10 +37,10 @@
   {
    "question": "What is wrong with the paper?",
    "options": [
-    "It is wet",
-    "It is torn",
-    "It is dirty with a footprint",
-    "It is empty"
+    "It is wet from the rain",
+    "It is torn into pieces",
+    "It has a dirty footprint on it",
+    "It is empty – nothing is written on it"
    ],
    "correctIndex": 2
   },
@@ -48,7 +48,7 @@
    "question": "How does Mr Green react?",
    "options": [
     "He is angry",
-    "He gives Ben extra homework",
+    "He gives Ben extra homework for the weekend",
     "He smiles and says he can read it",
     "He sends Ben home"
    ],
@@ -58,7 +58,7 @@
    "question": "What does Ben say about his bag in panel 5?",
    "options": [
     "He has looked in it three times",
-    "He has never looked in it",
+    "He has never looked inside it",
     "He has lost it",
     "He has given it to Lily"
    ],

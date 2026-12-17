@@ -9,7 +9,7 @@
     "Once",
     "Twice",
     "Three times",
-    "Four times"
+    "Four times last year"
    ],
    "correctIndex": 2
   },
@@ -36,18 +36,18 @@
   {
    "question": "What does the narrator like most about the book?",
    "options": [
-    "The pictures",
+    "The colourful pictures on every page",
     "The children solving problems alone",
     "The length of the book",
-    "The ending"
+    "The surprising ending"
    ],
    "correctIndex": 1
   },
   {
    "question": "Why does the narrator most likely enjoy that the children solve problems without adult help?",
    "options": [
-    "It makes the story less realistic",
-    "It lets her imagine what she would do in the same situation",
+    "It makes the story less realistic and boring",
+    "She can imagine what she would do herself",
     "It means there is no real conflict in the story",
     "It makes the book shorter and easier to read"
    ],

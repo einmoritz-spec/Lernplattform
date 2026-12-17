@@ -3,15 +3,34 @@
   "grade": 9,
   "text": "In recent years, climate change has become one of the most important topics for teenagers around the world. Many young people feel worried about the future of the planet, and some have even started to take action themselves.\n\nOne well-known example began in Sweden, where a teenage girl decided to skip school every Friday to protest outside her country's parliament. She wanted politicians to take the climate crisis more seriously. Within a few months, thousands of students in other countries had joined similar protests, organising strikes and marches in cities all over the world.\n\nCritics have argued that missing school is not the right way to solve such a serious problem, and that students should stay in class instead. Supporters, however, believe that these protests have successfully drawn attention to an issue that adults had been ignoring for far too long. According to several surveys, young people today are more likely than previous generations to change their daily habits – for example, by eating less meat, avoiding plastic packaging, or choosing to walk instead of taking the car.\n\nWhatever people think about school strikes, it seems clear that climate change will remain a central issue for this generation. Many experts agree that real change will only happen if governments, companies and individuals all work together – and that young people's voices are likely to keep growing louder in the years ahead.",
   "questions": [
-    {"question": "Where did the famous school strike movement begin?", "options": ["Germany", "Sweden", "the United States", "Australia"], "correctIndex": 1},
+    {
+      "question": "Where did the famous school strike movement begin?",
+      "options": [
+        "Germany",
+        "Sweden",
+        "the United States",
+        "Australia"
+      ],
+      "correctIndex": 1
+    },
     {
       "question": "What is one criticism of the school strikes mentioned in the text?",
-      "options": ["They are too expensive", "Students should stay in class", "Politicians ignore them completely", "They only happen once a year"],
+      "options": [
+        "They are too expensive",
+        "Students should stay in class",
+        "Politicians ignore them completely",
+        "They only happen once a year"
+      ],
       "correctIndex": 1
     },
     {
       "question": "According to the text, what have young people started doing differently?",
-      "options": ["Eating more meat", "Driving more often", "Eating less meat and avoiding plastic", "Ignoring environmental issues"],
+      "options": [
+        "Eating more meat",
+        "Driving more often and flying more",
+        "Eating less meat and avoiding plastic",
+        "Ignoring environmental issues"
+      ],
       "correctIndex": 2
     },
     {
@@ -26,20 +45,61 @@
     },
     {
       "question": "In the text, what does the phrase 'drawn attention to' most likely mean?",
-      "options": ["Ignored completely", "Made people notice and think about something", "Created a drawing or picture of something", "Avoided discussing a topic"],
+      "options": [
+        "Ignored completely",
+        "Made people notice and think about something",
+        "Created a drawing or a picture of something",
+        "Avoided discussing a topic"
+      ],
       "correctIndex": 1
     }
   ],
   "trueFalse": [
-    {"question": "The school strike movement started in Sweden.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "The protests took place only in Europe.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "All critics want students to join the strikes.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
     {
-      "question": "Young people are more likely to change their daily habits than earlier generations.",
-      "options": ["richtig", "falsch", "nicht im Text"],
+      "question": "The school strike movement started in Sweden.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
       "correctIndex": 0
     },
-    {"question": "The Swedish girl is now a politician.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+    {
+      "question": "The protests took place only in Europe.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "All critics want students to join the strikes.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Young people are more likely to change their daily habits than earlier generations.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "The Swedish girl is now a politician.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 2
+    }
   ],
   "openQuestions": [
     {

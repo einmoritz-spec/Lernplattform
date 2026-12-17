@@ -17,7 +17,7 @@
   {
    "question": "What should students bring?",
    "options": [
-    "Their own lunch",
+    "Their own lunch and a football",
     "Sun cream, a hat and water",
     "An umbrella",
     "Money for the bus"
@@ -28,7 +28,7 @@
    "question": "Which event is new this year?",
    "options": [
     "The long jump",
-    "The egg-and-spoon race",
+    "The egg-and-spoon race for younger pupils",
     "Tug-of-war between year groups",
     "The running races"
    ],
@@ -47,10 +47,10 @@
   {
    "question": "Where can students find out if Sports Day is moved?",
    "options": [
-    "On School Radio on Thursday",
-    "On the school website on Wednesday evening",
-    "From Mrs Green on Friday",
-    "In a letter to parents"
+    "On School Radio on Thursday morning",
+    "On the website on Wednesday evening",
+    "From Mrs Green in the PE lesson on Friday",
+    "In a letter that is sent to all parents"
    ],
    "correctIndex": 1
   }

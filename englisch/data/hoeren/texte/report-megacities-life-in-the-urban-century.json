@@ -7,10 +7,10 @@
   {
    "question": "What does the reporter say about the population of Lagos?",
    "options": [
-    "It is exactly ten million",
-    "Nobody knows exactly – estimates range from 15 to over 20 million",
-    "It is shrinking",
-    "It is the same as in 1950"
+    "It is exactly ten million people",
+    "Nobody knows exactly – maybe 15 to 20 million",
+    "It is shrinking because many people are leaving",
+    "It is the same as it was in 1950"
    ],
    "correctIndex": 1
   },
@@ -18,7 +18,7 @@
    "question": "What share of the world's population will live in cities by 2050?",
    "options": [
     "About one third",
-    "About half",
+    "About half of all the people in the world",
     "Almost seven out of ten",
     "Nearly everybody"
    ],
@@ -27,7 +27,7 @@
   {
    "question": "Why did Tunde move to Lagos?",
    "options": [
-    "To study medicine",
+    "To study medicine at the university",
     "Because of job opportunities and energy",
     "Because his family lives there",
     "Because it is quiet"
@@ -37,20 +37,20 @@
   {
    "question": "According to Dr Eze, what is the main problem?",
    "options": [
-    "Cities are inefficient",
-    "Growth is unplanned and infrastructure cannot keep up",
-    "There are too many schools",
-    "People use too much energy in cities"
+    "Cities are less efficient than villages",
+    "Unplanned growth that infrastructure can't follow",
+    "There are too many schools and universities in cities",
+    "People in cities use too much energy"
    ],
    "correctIndex": 1
   },
   {
    "question": "What does Dr Eze suggest for rural areas?",
    "options": [
-    "Close the villages",
+    "Close the villages and move people to towns",
     "Provide schools, electricity, internet and jobs",
-    "Build more farms only",
-    "Move everybody to the cities"
+    "Build more farms there and nothing else",
+    "Move everybody from there to the cities"
    ],
    "correctIndex": 1
   }

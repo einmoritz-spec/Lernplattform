@@ -6,30 +6,30 @@
   {
    "question": "Why was the Tet Offensive a turning point although the US won militarily?",
    "options": [
-    "It ended the war",
-    "It destroyed the belief that the war was almost won",
-    "It led to a peace treaty",
-    "It was never shown on TV"
+    "It ended the war in the same year",
+    "It destroyed the belief that victory was near",
+    "It led to a peace treaty with North Vietnam",
+    "It was never shown on American TV"
    ],
    "correctIndex": 1
   },
   {
    "question": "Who was more likely to be sent to fight in Vietnam?",
    "options": [
-    "College students",
+    "College students from rich families",
     "Black Americans and poor whites",
-    "Politicians' sons",
-    "Women"
+    "The sons of politicians",
+    "Women who had joined the army"
    ],
    "correctIndex": 1
   },
   {
    "question": "What had Martin Luther King helped to achieve?",
    "options": [
-    "The end of the Vietnam War",
-    "The Civil Rights Act and the Voting Rights Act",
-    "The election of Nixon",
-    "The Moon landing"
+    "The end of the war in Vietnam in 1968",
+    "The Civil Rights Act and Voting Rights Act",
+    "The election of Richard Nixon as president",
+    "The first landing on the Moon"
    ],
    "correctIndex": 1
   },
@@ -46,10 +46,10 @@
   {
    "question": "Why does the text end with the \"Earthrise\" photograph?",
    "options": [
-    "To show that America won the space race",
-    "To contrast the divisions of 1968 with the idea that all humans share one world",
-    "To criticise the astronauts",
-    "To show that 1968 was a boring year"
+    "To show that America had won the space race",
+    "To contrast division with one shared world",
+    "To criticise the astronauts and the space programme",
+    "To show that 1968 was actually a boring year"
    ],
    "correctIndex": 1
   }

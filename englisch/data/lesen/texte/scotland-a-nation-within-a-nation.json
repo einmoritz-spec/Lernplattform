@@ -6,30 +6,30 @@
   {
    "question": "Since when has Scotland been part of the United Kingdom?",
    "options": [
-    "Since 1999",
+    "Since the Scottish Parliament opened in 1999",
     "Since the Act of Union in 1707",
-    "Since 2014",
-    "Since Robert Burns"
+    "Since the referendum in 2014",
+    "Since the time of Robert Burns"
    ],
    "correctIndex": 1
   },
   {
    "question": "What did Scotland keep after 1707?",
    "options": [
-    "Its own army",
-    "Its own currency",
-    "Its own legal, church and education systems",
-    "Its own king"
+    "Its own army and navy",
+    "Its own currency and bank",
+    "Its own law, church and schools",
+    "Its own king and royal family"
    ],
    "correctIndex": 2
   },
   {
    "question": "What is \"devolution\"?",
    "options": [
-    "Leaving the UK",
-    "Giving a Scottish parliament power over certain areas",
-    "A Scottish tax",
-    "Joining the EU"
+    "Leaving the United Kingdom and becoming independent",
+    "A Scottish parliament with powers in some areas",
+    "A special tax only paid in Scotland",
+    "Joining the EU without the rest of the UK"
    ],
    "correctIndex": 1
   },
@@ -46,7 +46,7 @@
   {
    "question": "Which argument do opponents of independence use?",
    "options": [
-    "Scotland is too small",
+    "Scotland is too small to be a country",
     "A border with England could harm trade",
     "Scotland has no culture",
     "Scotland would lose its parliament"

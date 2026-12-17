@@ -1,7 +1,7 @@
 {
  "title": "Erlebnisbericht – über ein Erlebnis berichten",
  "grade": 6,
- "wordCount": "je 120–150 Wörter",
+ "wordCount": "je 70–150 Wörter",
  "timeLimit": "ca. 25 Minuten",
  "checklist": [
   "Einleitung: wann, wo, mit wem?",
@@ -14,15 +14,18 @@
  "tasks": [
   {
    "prompt": "Write about an exciting or funny day you will never forget (e.g. a trip, a competition, a surprise).",
-   "sample": "<b>My First Concert</b><br><br>I will never forget the day when I saw my first real concert. Last March, my older sister took me to a concert of our favourite band in Berlin.<br><br>We went there by train. At first I was a bit nervous because there were thousands of people in the hall. But when the lights went out and the band came on stage, everybody started screaming – and so did I!<br><br>The best moment came at the end. The singer threw her guitar pick into the crowd, and it landed right in front of my feet. I couldn't believe it! I picked it up and held it in my hand during the whole last song.<br><br>We got home after midnight, tired but happy. Today, the guitar pick is on my desk, and every time I see it, I remember that amazing evening."
+   "sample": "<b>My First Concert</b><br><br>I will never forget the day when I saw my first real concert. Last March, my older sister took me to a concert of our favourite band in Berlin.<br><br>We went there by train. At first I was a bit nervous because there were thousands of people in the hall. But when the lights went out and the band came on stage, everybody started screaming – and so did I!<br><br>The best moment came at the end. The singer threw her guitar pick into the crowd, and it landed right in front of my feet. I couldn't believe it! I picked it up and held it in my hand during the whole last song.<br><br>We got home after midnight, tired but happy. Today, the guitar pick is on my desk, and every time I see it, I remember that amazing evening.",
+   "words": "120–150 Wörter"
   },
   {
    "prompt": "Write about a time when you tried something new for the first time (e.g. a sport, food or trip). Say how you felt before, during and after.",
-   "sample": "Last summer, I went climbing for the first time. Before the trip, I was nervous because I am afraid of heights. When we arrived at the climbing wall, the instructor checked my rope and said, \"Don't look down.\"<br><br>At first, my legs were shaking, but after a few metres I started to enjoy it. When I reached the top, I felt proud and a little dizzy. On the way down, I was already planning the next climb. Now I know that trying new things is scary, but it is often worth it."
+   "sample": "Last summer, I went climbing for the first time. Before the trip, I was nervous because I am afraid of heights. When we arrived at the climbing wall, the instructor checked my rope and said, \"Don't look down.\"<br><br>At first, my legs were shaking, but after a few metres I started to enjoy it. When I reached the top, I felt proud and a little dizzy. On the way down, I was already planning the next climb. Now I know that trying new things is scary, but it is often worth it.",
+   "words": "70–110 Wörter"
   },
   {
    "prompt": "Write about a day when something went wrong, but ended well. Use the simple past and the past progressive.",
-   "sample": "On the day of our school trip, it was pouring with rain. We were waiting for the bus when we realised that the driver had forgotten us! While our teacher was phoning the company, we played cards in the entrance hall.<br><br>After an hour, a different bus arrived, but the driver was lost. Finally, we reached the zoo in the afternoon. By then the sun was shining, and there were hardly any visitors. We saw every animal without waiting, and everybody agreed that it was the best trip ever."
+   "sample": "On the day of our school trip, it was pouring with rain. We were waiting for the bus when we realised that the driver had forgotten us! While our teacher was phoning the company, we played cards in the entrance hall.<br><br>After an hour, a different bus arrived, but the driver was lost. Finally, we reached the zoo in the afternoon. By then the sun was shining, and there were hardly any visitors. We saw every animal without waiting, and everybody agreed that it was the best trip ever.",
+   "words": "70–100 Wörter"
   }
  ]
 }

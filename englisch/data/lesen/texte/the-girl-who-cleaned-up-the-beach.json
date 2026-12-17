@@ -6,10 +6,10 @@
   {
    "question": "What made Chloe start the project?",
    "options": [
-    "A school project",
+    "A school project about the sea",
     "Seeing the rubbish on the beach",
-    "A TV documentary",
-    "Her parents' advice"
+    "A TV documentary about plastic",
+    "Her parents' advice to do something"
    ],
    "correctIndex": 1
   },
@@ -26,9 +26,9 @@
   {
    "question": "Which change is mentioned in the text?",
    "options": [
-    "The beach was closed",
+    "The beach was closed for the whole summer",
     "Two cafés stopped selling plastic bottles",
-    "Surfing was banned",
+    "Surfing was banned on the beach",
     "The school built a new canteen"
    ],
    "correctIndex": 1
@@ -46,10 +46,10 @@
   {
    "question": "What does Chloe think about her own project?",
    "options": [
-    "It has solved the problem",
-    "It is useless",
-    "It helps, but the real change must happen earlier",
-    "It should stop now"
+    "It has solved the whole problem",
+    "It is useless and changes nothing",
+    "It helps, but change must start earlier",
+    "It should stop now because nobody helps"
    ],
    "correctIndex": 2
   }

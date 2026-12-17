@@ -6,18 +6,42 @@
   "questions": [
     {
       "question": "Why did the student decide to get a part-time job?",
-      "options": ["To skip school", "For more independence and money", "Because her parents forced her", "To avoid homework"],
+      "options": [
+        "To skip school",
+        "For more independence and money",
+        "Because her parents forced her to do it",
+        "To avoid homework"
+      ],
       "correctIndex": 1
     },
-    {"question": "Where does the student work?", "options": ["In a supermarket", "At a small café", "At a bookshop", "At a cinema"], "correctIndex": 1},
+    {
+      "question": "Where does the student work?",
+      "options": [
+        "In a supermarket",
+        "At a small café",
+        "At a bookshop",
+        "At a cinema"
+      ],
+      "correctIndex": 1
+    },
     {
       "question": "What does she do during exam periods?",
-      "options": ["She quits her job", "She asks for fewer shifts", "She works more hours", "She stops doing homework"],
+      "options": [
+        "She quits her job",
+        "She asks for fewer shifts",
+        "She works more hours",
+        "She stops doing homework"
+      ],
       "correctIndex": 1
     },
     {
       "question": "What does the student say about recommending part-time jobs?",
-      "options": ["She wouldn't recommend it at all", "Only for adults", "Yes, if it doesn't take over too much time", "Only during the holidays"],
+      "options": [
+        "She wouldn't recommend it to anybody at all",
+        "Only for adults who have finished school",
+        "Yes, if it doesn't take too much time",
+        "Only during the summer holidays"
+      ],
       "correctIndex": 2
     },
     {
@@ -25,18 +49,58 @@
       "options": [
         "Jobs should always come before school",
         "A job is fine as long as it doesn't harm your studies",
-        "Students shouldn't work while at school at all",
+        "Students shouldn't work while they are at school at all",
         "Jobs are more important than free time"
       ],
       "correctIndex": 1
     }
   ],
   "trueFalse": [
-    {"question": "The student started working at sixteen.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "She works at the café every day.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "Her manager understands when she needs fewer shifts.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 0},
-    {"question": "She now does her homework late at night.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 1},
-    {"question": "She earns ten pounds an hour.", "options": ["richtig", "falsch", "nicht im Text"], "correctIndex": 2}
+    {
+      "question": "The student started working at sixteen.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "She works at the café every day.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Her manager understands when she needs fewer shifts.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "She now does her homework late at night.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "She earns ten pounds an hour.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "correctIndex": 2
+    }
   ],
   "openQuestions": [
     {

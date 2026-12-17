@@ -6,8 +6,8 @@
   {
    "question": "Why was He Jiankui sentenced to prison?",
    "options": [
-    "He stole the CRISPR technology",
-    "He carried out an unethical experiment on embryos",
+    "He stole the CRISPR technology from a lab",
+    "He did an unethical experiment on embryos",
     "He refused to publish his results",
     "He worked without a university degree"
    ],
@@ -16,40 +16,40 @@
   {
    "question": "What makes CRISPR both promising and worrying?",
    "options": [
-    "It is very expensive and slow",
-    "It is cheap, fast and relatively easy to use",
-    "It only works on plants",
-    "Nobody understands how it works"
+    "It is very expensive and slow to use",
+    "It is cheap, fast and fairly easy to use",
+    "It only works on plants, not on humans",
+    "Nobody really understands how it works"
    ],
    "correctIndex": 1
   },
   {
    "question": "What is special about the UK treatment approved in 2023?",
    "options": [
-    "It edits embryos",
-    "It edits a patient's blood cells and is not passed on to children",
-    "It changes eye colour",
-    "It is forbidden in Germany"
+    "It edits embryos before birth",
+    "It edits blood cells and isn't passed on",
+    "It changes the eye colour of babies",
+    "It is forbidden in Germany and the EU"
    ],
    "correctIndex": 1
   },
   {
    "question": "What do critics mean by a \"slippery slope\"?",
    "options": [
-    "A dangerous laboratory",
-    "The fear that preventing illness could lead to choosing other traits",
-    "A new type of disease",
-    "Falling prices for medicine"
+    "A dangerous laboratory with risky experiments",
+    "Preventing illness may lead to choosing traits",
+    "A new type of disease caused by gene editing",
+    "Falling prices for medicine in the future"
    ],
    "correctIndex": 1
   },
   {
    "question": "What is Doudna's point at the end?",
    "options": [
-    "Gene editing is impossible",
-    "The real question is how and whether we should use it",
-    "Germany should allow everything",
-    "Science should stop"
+    "Gene editing will never be possible",
+    "The real question is how and whether to use it",
+    "Germany should allow every kind of experiment",
+    "Science should stop all research on genes"
    ],
    "correctIndex": 1
   }

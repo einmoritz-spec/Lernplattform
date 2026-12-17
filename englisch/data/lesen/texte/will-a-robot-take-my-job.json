@@ -6,39 +6,39 @@
   {
    "question": "What makes artificial intelligence different from earlier technologies, according to the text?",
    "options": [
-    "It is cheaper than machines",
-    "It only replaces factory work",
-    "It can also do tasks involving language, analysis and creativity",
-    "It cannot be used in offices"
+    "It is cheaper than all earlier machines",
+    "It only replaces work in factories",
+    "It can also handle language and creativity",
+    "It cannot be used in offices at all"
    ],
    "correctIndex": 2
   },
   {
    "question": "What was the main criticism of the 2013 Oxford study?",
    "options": [
-    "Machines usually take over tasks rather than whole jobs",
-    "The researchers were not economists",
-    "It only looked at Europe",
-    "It said that no jobs were at risk"
+    "Machines usually take over tasks, not whole jobs",
+    "The researchers were not economists but engineers",
+    "It only looked at jobs in a few European countries",
+    "It said that no jobs at all were at risk"
    ],
    "correctIndex": 0
   },
   {
    "question": "Which jobs are described as hard to automate?",
    "options": [
-    "Translators and copywriters",
-    "Customer service agents",
-    "Junior programmers",
-    "Jobs that need manual skill in unpredictable environments"
+    "Translators and copywriters in offices",
+    "Customer service agents in call centres",
+    "Junior programmers in software companies",
+    "Manual jobs in unpredictable places"
    ],
    "correctIndex": 3
   },
   {
    "question": "What does the example of cash machines show?",
    "options": [
-    "Banks closed many branches",
-    "Technology can change jobs instead of destroying them",
-    "Bank clerks lost their jobs",
+    "Banks closed many of their branches in small towns",
+    "Technology can change jobs, not destroy them",
+    "Bank clerks lost their jobs everywhere",
     "Cash machines were a failure"
    ],
    "correctIndex": 1
@@ -46,10 +46,10 @@
   {
    "question": "What problem does the text mention about the new jobs created by technology?",
    "options": [
-    "They are badly paid",
-    "There are too few of them",
-    "They are often not in the same places or for the same people",
-    "They all require a university degree"
+    "They are badly paid and very boring",
+    "There are far too few of them",
+    "They're often elsewhere or for other people",
+    "They all require a university degree from the start"
    ],
    "correctIndex": 2
   }

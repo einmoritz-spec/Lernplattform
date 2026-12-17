@@ -16,10 +16,10 @@
   {
    "question": "What happened within an hour?",
    "options": [
-    "Mia deleted the photo",
-    "The teacher saw the photo",
-    "Chloe said sorry",
-    "The photo was shared more than 200 times"
+    "Mia deleted the photo from her phone",
+    "The teacher saw the photo in class",
+    "Chloe said sorry to Mia at school",
+    "It was shared over 200 times"
    ],
    "correctIndex": 3
   },
@@ -28,7 +28,7 @@
    "options": [
     "Other people had already saved it",
     "Her phone was broken",
-    "Mia had shared it, too",
+    "Mia had shared it with her friends, too",
     "The group chat was closed"
    ],
    "correctIndex": 0
@@ -46,10 +46,10 @@
   {
    "question": "What does the text say you should do if you see someone being bullied online?",
    "options": [
-    "Scroll on quickly",
+    "Scroll on quickly and forget about it",
     "Support the person and talk to an adult",
-    "Write something mean back",
-    "Delete your account"
+    "Write something mean back to the bully",
+    "Delete your account immediately"
    ],
    "correctIndex": 1
   }

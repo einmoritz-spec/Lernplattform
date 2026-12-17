@@ -1,7 +1,7 @@
 {
  "title": "Dialog schreiben – ein Gespräch gestalten",
  "grade": 7,
- "wordCount": "je 120–160 Wörter",
+ "wordCount": "je 60–160 Wörter",
  "timeLimit": "ca. 20 Minuten",
  "checklist": [
   "Sprechernamen vor jeder Zeile?",
@@ -14,15 +14,18 @@
  "tasks": [
   {
    "prompt": "You bought a T-shirt in a shop in London, but at home you noticed that it has a hole. Write the dialogue between you and the shop assistant when you take it back.",
-   "sample": "ASSISTANT: Good morning! Can I help you?<br>YOU: Yes, please. I bought this T-shirt here yesterday, but when I got home I noticed that it has a hole.<br>ASSISTANT: Oh, I'm sorry about that. Can I have a look? … Yes, you're right. Have you got the receipt?<br>YOU: Yes, here it is.<br>ASSISTANT: Thank you. Would you like a new one in the same size, or would you prefer your money back?<br>YOU: I'd like a new one, please. It's a medium.<br>ASSISTANT: Let me check … I'm afraid we haven't got this colour in medium any more. We've got it in blue or green.<br>YOU: Hmm, could I try on the green one?<br>ASSISTANT: Of course. The changing rooms are over there.<br>YOU: … It fits perfectly. I'll take it.<br>ASSISTANT: Great. Here you are. Sorry again for the trouble.<br>YOU: No problem. Thanks for your help. Goodbye!"
+   "sample": "ASSISTANT: Good morning! Can I help you?<br>YOU: Yes, please. I bought this T-shirt here yesterday, but when I got home I noticed that it has a hole.<br>ASSISTANT: Oh, I'm sorry about that. Can I have a look? … Yes, you're right. Have you got the receipt?<br>YOU: Yes, here it is.<br>ASSISTANT: Thank you. Would you like a new one in the same size, or would you prefer your money back?<br>YOU: I'd like a new one, please. It's a medium.<br>ASSISTANT: Let me check … I'm afraid we haven't got this colour in medium any more. We've got it in blue or green.<br>YOU: Hmm, could I try on the green one?<br>ASSISTANT: Of course. The changing rooms are over there.<br>YOU: … It fits perfectly. I'll take it.<br>ASSISTANT: Great. Here you are. Sorry again for the trouble.<br>YOU: No problem. Thanks for your help. Goodbye!",
+   "words": "120–160 Wörter"
   },
   {
    "prompt": "You are in a café with a friend, but the waiter has brought the wrong order. Write a dialogue between you and the waiter (at least eight lines).",
-   "sample": "<b>You:</b> Excuse me, I think there's a mistake. I ordered a hot chocolate, not a coffee.<br><b>Waiter:</b> Oh, I'm so sorry. Let me check.<br><b>You:</b> And my friend asked for a cheese sandwich, but this is ham.<br><b>Waiter:</b> That's my fault. I'll bring the right order immediately.<br><b>You:</b> Thank you. How long will it take?<br><b>Waiter:</b> About five minutes. I'll bring you a free cookie to say sorry.<br><b>You:</b> That's very kind of you.<br><b>Waiter:</b> No problem. Enjoy your meal!"
+   "sample": "<b>You:</b> Excuse me, I think there's a mistake. I ordered a hot chocolate, not a coffee.<br><b>Waiter:</b> Oh, I'm so sorry. Let me check.<br><b>You:</b> And my friend asked for a cheese sandwich, but this is ham.<br><b>Waiter:</b> That's my fault. I'll bring the right order immediately.<br><b>You:</b> Thank you. How long will it take?<br><b>Waiter:</b> About five minutes. I'll bring you a free cookie to say sorry.<br><b>You:</b> That's very kind of you.<br><b>Waiter:</b> No problem. Enjoy your meal!",
+   "words": "60–90 Wörter"
   },
   {
    "prompt": "You want to book a double room for two nights at a small hotel. Write a phone dialogue between you and the receptionist.",
-   "sample": "<b>Receptionist:</b> Good morning, Seaview Hotel. How can I help you?<br><b>You:</b> Hello. I'd like to book a double room for two nights, please.<br><b>Receptionist:</b> Of course. When would you like to arrive?<br><b>You:</b> On 14 August, and we would leave on the 16th.<br><b>Receptionist:</b> I'm afraid I only have a room with a view of the car park. Is that all right?<br><b>You:</b> Yes, that's fine. Is breakfast included?<br><b>Receptionist:</b> Yes, it is. Could I have your name, please?<br><b>You:</b> It's Anna Weber. Thank you very much."
+   "sample": "<b>Receptionist:</b> Good morning, Seaview Hotel. How can I help you?<br><b>You:</b> Hello. I'd like to book a double room for two nights, please.<br><b>Receptionist:</b> Of course. When would you like to arrive?<br><b>You:</b> On 14 August, and we would leave on the 16th.<br><b>Receptionist:</b> I'm afraid I only have a room with a view of the car park. Is that all right?<br><b>You:</b> Yes, that's fine. Is breakfast included?<br><b>Receptionist:</b> Yes, it is. Could I have your name, please?<br><b>You:</b> It's Anna Weber. Thank you very much.",
+   "words": "70–100 Wörter"
   }
  ]
 }

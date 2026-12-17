@@ -18,7 +18,7 @@
    "options": [
     "The teacher",
     "The best friend",
-    "The mother",
+    "The mother and the grandmother",
     "Nobody"
    ],
    "correctIndex": 1
@@ -36,10 +36,10 @@
   {
    "question": "What happened at the end of the story?",
    "options": [
-    "The narrator won first prize",
-    "The narrator felt proud despite not winning",
-    "The narrator forgot the song",
-    "The show was cancelled"
+    "The narrator won the first prize",
+    "The narrator felt proud without winning",
+    "The narrator forgot the words of the song",
+    "The whole show was cancelled"
    ],
    "correctIndex": 1
   },

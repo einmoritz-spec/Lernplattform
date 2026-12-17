@@ -9,7 +9,7 @@
    "options": [
     "Hundreds",
     "Between two and five",
-    "About twenty",
+    "About twenty, sometimes even more",
     "None"
    ],
    "correctIndex": 1
@@ -17,40 +17,40 @@
   {
    "question": "What positive effect of messaging apps does she mention?",
    "options": [
-    "They replace school",
-    "They make it easier to stay in touch with friends far away",
-    "They make people more popular",
-    "They stop bullying"
+    "They replace school lessons for many teenagers today",
+    "They help you keep in touch with friends far away",
+    "They make people more popular at school",
+    "They stop bullying completely"
    ],
    "correctIndex": 1
   },
   {
    "question": "Why can social media make teenagers feel lonely?",
    "options": [
-    "Because messages are too long",
+    "Because messages are often too long to read",
     "Because of constant comparison with others",
-    "Because apps are expensive",
-    "Because friends don't answer"
+    "Because apps are expensive for teenagers",
+    "Because friends don't answer their messages"
    ],
    "correctIndex": 1
   },
   {
    "question": "What does online communication lack?",
    "options": [
-    "Emojis",
+    "Emojis and stickers",
     "Eye contact and tone of voice",
-    "Speed",
-    "Photos"
+    "Speed and a really good connection",
+    "Photos and videos"
    ],
    "correctIndex": 1
   },
   {
    "question": "What is Dr Kim's main advice?",
    "options": [
-    "Delete all social media",
-    "Use technology to support friendships, not replace them",
+    "Delete all social media apps at once",
+    "Use technology to support friendships",
     "Make as many online friends as possible",
-    "Never meet friends in person"
+    "Never meet friends in person again"
    ],
    "correctIndex": 1
   }

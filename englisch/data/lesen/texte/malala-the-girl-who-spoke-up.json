@@ -6,17 +6,17 @@
   {
    "question": "What did the Taliban decide about girls?",
    "options": [
-    "They had to study more",
+    "They had to study more than the boys",
     "They were not allowed to go to school",
-    "They had to wear uniforms",
-    "They had to learn English"
+    "They had to wear school uniforms",
+    "They had to learn English at school"
    ],
    "correctIndex": 1
   },
   {
    "question": "How did Malala first tell people about her life?",
    "options": [
-    "In a newspaper article",
+    "In an article in a local newspaper",
     "In a blog under a false name",
     "In a book",
     "In a TV film"
@@ -26,10 +26,10 @@
   {
    "question": "What happened on 9 October 2012?",
    "options": [
-    "She won a prize",
-    "She was shot on her way home from school",
-    "She moved to England",
-    "She gave a speech"
+    "She won an important prize",
+    "She was shot on her way home",
+    "She moved to England with her family",
+    "She gave a speech at the United Nations"
    ],
    "correctIndex": 1
   },
@@ -38,7 +38,7 @@
    "options": [
     "Malala stopped speaking",
     "The world supported her cause even more",
-    "The Taliban became more popular",
+    "The Taliban became more popular in Pakistan",
     "Girls stopped going to school"
    ],
    "correctIndex": 1
@@ -46,10 +46,10 @@
   {
    "question": "What does her last quotation mean?",
    "options": [
-    "She wants to be famous",
-    "She speaks for people who cannot speak for themselves",
-    "She likes shouting",
-    "She wants to be a singer"
+    "She wants to become famous all over the world",
+    "She speaks for people who can't speak",
+    "She likes shouting at people",
+    "She wants to become a singer"
    ],
    "correctIndex": 1
   }

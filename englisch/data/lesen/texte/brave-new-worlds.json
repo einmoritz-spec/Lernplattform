@@ -6,7 +6,7 @@
   {
    "question": "What is the pun in the word \"Utopia\"?",
    "options": [
-    "It sounds like the name of a real island",
+    "It sounds like the name of a real island near England",
     "It can mean both \"good place\" and \"no place\"",
     "It is More's family name",
     "It means \"dark place\" in Greek"
@@ -16,7 +16,7 @@
   {
    "question": "How are people controlled in \"Brave New World\"?",
    "options": [
-    "Through fear and constant surveillance",
+    "Through fear, constant surveillance and harsh punishments",
     "Through war",
     "Through religion",
     "Through pleasure, consumer goods and a drug"
@@ -26,10 +26,10 @@
   {
    "question": "What do \"Nineteen Eighty-Four\" and \"Brave New World\" have in common?",
    "options": [
-    "Both are influential dystopias by English authors",
-    "Both were written after 1950",
-    "Both show a society without technology",
-    "Both end with a successful rebellion"
+    "Both are influential dystopias by English writers",
+    "Both were written after 1950 by American authors",
+    "Both show a future society without any technology",
+    "Both end with a successful rebellion against the state"
    ],
    "correctIndex": 0
   },
@@ -46,10 +46,10 @@
   {
    "question": "Why have genres like \"solarpunk\" emerged?",
    "options": [
-    "To make dystopias more frightening",
+    "To make dystopias even more frightening",
     "To tell stories of people solving problems together",
-    "To replace science fiction",
-    "Because dystopias are no longer popular"
+    "To replace science fiction completely",
+    "Because dystopias are no longer popular with readers"
    ],
    "correctIndex": 1
   }
