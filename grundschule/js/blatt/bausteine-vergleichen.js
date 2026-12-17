@@ -90,11 +90,12 @@ function quelleZeile(t, y, c) { const q = klein(0, y, c.w, t, c); return { svg: 
 baustein("scheinwirklich", {
   name: "Schein und Wirklichkeit", kat: "sache", such: "euro neue banknoten scheine geld vergleichen vogel vögel gebäude eu institutionen europa serie wirklichkeit eisvogel storch mauerläufer basstölpel säbelschnäbler bienenfresser",
   ic: "M3 7h8v10H3zM13 7h8v10h-8zM5.5 12h3M15.5 12h3M7 4.5h0M17 4.5h0",
-  neu: () => ({ anw: ANW.vogel, modus: "vogel", wert: "10", gleich: true, frage: false, fz: 2, frageText: FRAGE.vogel }),
+  neu: () => ({ anw: ANW.vogel, modus: "vogel", wert: "10", alter: "alt", gleich: true, frage: false, fz: 2, frageText: FRAGE.vogel }),
   anw: ANW.vogel,
   f: [
     { t: "wahl", k: "modus", l: "Vergleich", o: [["vogel", "Vogel"], ["gebaeude", "Gebäude"], ["serie", "Alte und neue Serie"]], gen: true },
     { t: "wahl", k: "wert", l: "Schein", o: WERTE.map(w => [String(w), euro(w)]), gen: true },
+    { t: "wahl", k: "alter", l: "Foto", o: [["alt", "Männchen"], ["jung", "Jungvogel"]], wenn: d => d.modus === "vogel" && String(d.wert) === "10" },
     { t: "an", k: "gleich", l: "Zeilen „gleich“ und „anders“", gen: true },
   ],
   gen(d) {
@@ -109,7 +110,7 @@ baustein("scheinwirklich", {
     let svg = "", y = 0;
     const vorne = E.ordner + n.wert + "-v.webp", hinten = E.ordner + n.wert + "-r.webp";
     const bildLinks = m === "gebaeude" ? hinten : m === "serie" ? `bilder/geld/${n.wert}euro.webp` : vorne;
-    const bildRechts = m === "gebaeude" ? n.gebaeude.foto : m === "serie" ? { src: vorne, w: 960, h: 540 } : n.vogel.foto;
+    const bildRechts = m === "gebaeude" ? n.gebaeude.foto : m === "serie" ? { src: vorne, w: 960, h: 540 } : (d.alter === "jung" && n.vogel.fotoJung) || n.vogel.foto;
     const t1 = m === "serie" ? E.serien.alt.name : "Auf dem Schein", t2 = m === "serie" ? E.serien.neu.name + " (Entwurf)" : "In Wirklichkeit";
     svg += kopf(0, y + 3.6, iw, t1, c) + kopf(x2, y + 3.6, iw, t2, c); y += 6;
     /* links immer 16:9 – die Europa-Serie hat andere Maße: eigenes Verhältnis nach Bundesbank-Größen */
