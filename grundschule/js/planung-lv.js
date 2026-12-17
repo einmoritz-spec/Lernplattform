@@ -126,6 +126,11 @@
   /* Vorschläge für vorausgesetztes Wissen und Können */
   function vorschlaege(p, t, C) {
     const { P, einheitVon, zielMeta } = L(), ZW = window.ZielWerkstatt, out = [];
+    /* Schon erfasster Lernstand derselben Lerngruppe aus früheren Stunden: samt Raster übernehmen */
+    const lg = lv(p).lg;
+    if (lg) P.filter(q => q !== p && q.lv?.lg === lg && (q.lv.vw || []).length && (!p.datum || !q.datum || q.datum <= p.datum))
+      .sort((x, y) => String(y.datum || "").localeCompare(String(x.datum || "")))
+      .forEach(q => q.lv.vw.forEach(x => { const r = q.lv.rast?.[x.id]; if (norm(x.t) && r && Object.keys(r).length) out.push({ t: norm(x.t), von: q.datum ? `Lernstand vom ${+q.datum.slice(8, 10)}.${+q.datum.slice(5, 7)}.` : "Lernstand", tip: `${q.titel || "Frühere Stunde"} · ${Object.keys(r).length} Kinder erfasst`, rast: r, s: x.s || "" }); }));
     const ei = einheitVon(p);
     if (ei) {
       const i = ei.stunden.indexOf(p.id);
@@ -486,7 +491,7 @@
         <h3 class="lvx-h">Rahmenbedingungen</h3>
         ${karte("", `<div class="lvx-rahmen">${LV.rahmen.map(f => `<div class="lvx-r"><span>${esc(f.name)}</span><div>${feld("gr", f.id, g.r?.[f.id], f.ph)}${folgen("feld:" + f.id)}</div></div>`).join("")}
           <div class="lvx-r"><span>Diese Stunde<small>${esc([datumDe(p.datum), p.beginn ? `${p.beginn}–${uhr(p.beginn, p.dauer)}` : ""].filter(Boolean).join(" · "))}</small></span><div>${feld("lvf", "heute", v.heute, "Besonderheiten heute, z. B. Vertretung, Ausflug am Vortag …")}</div></div></div>`)}
-        ${karte("Ich als Lehrperson", feld("lvf", "ich", v.ich, LV.ich.ph), sLink("tlgus", LV.ich.seite, "Bedingungen und Voraussetzungen in der Lehrperson (Kap. 7)"))}`}`;
+        ${karte("Ich als Lehrperson", feld("lvf", "ich", v.ich, LV.ich.ph) + ((LV.ich.anfaenge || []).some(([, a]) => !v.ich.includes(a.trim())) ? `<div class="lvx-anf">${LV.ich.anfaenge.map(([n, a], i) => v.ich.includes(a.trim()) ? "" : `<button class="lvx-chip klein" data-ichanf="${i}" data-tip="${esc(a.trim())} …">${IC.plus}${esc(n)}</button>`).join("")}</div>` : ""), sLink("tlgus", LV.ich.seite, "Lehrvoraussetzungen als Stellschrauben: Fachwissen, Fachdidaktik, Diagnose, Klassenführung, Haltung (Tänzer, Kap. 7)"))}`}`;
     }
 
     /* ---------- 2 Kinder ---------- */
@@ -541,9 +546,9 @@
           ${offen ? feld("agt", key, a.t, skala ? "Beobachtung, Beispiele …" : "Meine Einschätzung …") : ""}</div>`;
       };
       const nAg = Object.values(v.ag).filter(a => a.e || norm(a.t)).length, nAlle = AL.reduce((n, a) => n + a.fragen.length, 0);
-      return `${karte("Vorwissen für die Lernziele", `${vw}<button class="pl-klein" data-vwneu>${IC.plus}Voraussetzung</button>
+      return `<div class="lvx-ls">${karte("Vorwissen für die Lernziele", `${vw}<button class="pl-klein" data-vwneu>${IC.plus}Voraussetzung</button>
           ${V.length ? `<div class="lvx-vor"><span>Vorschläge</span>${V.map((x, i) => `<button class="lvx-chip vor" data-vor="${i}" data-tip="${esc(x.tip || "")}"><small>${esc(x.von)}</small>${esc(x.t)}</button>`).join("")}</div>` : ""}`)}
-        ${karte("Lernstand je Kind", rasterHtml, ks.length && sp.length ? `<span class="lvx-h-r">${ks.length} Kinder</span>` : "", "lvx-rastkarte")}
+        ${karte("Lernstand je Kind", rasterHtml, ks.length && sp.length ? `<span class="lvx-h-r">${ks.length} Kinder</span>` : "", "lvx-rastkarte")}</div>
         <details class="lvx-det" ${nAg ? "open" : ""}><summary>Leitfragen zur Lernausgangslage<small>${nAg ? `${nAg} beantwortet` : AL.length ? `${nAlle} im Lehrplan` : ""}</small></summary>
           ${AL.length ? AL.map(a => karte(`Lehrplan Thüringen <small>${esc(a.bereich)}</small>`, a.fragen.map((q, i) => frage(`${a.id}|${i}`, q)).join(""), pdfLink(a, "Leitfragen zur Lernausgangslage im Lehrplan"))).join("") : `<div class="pl-hinweis">${t ? "Für dieses Thema sind keine Leitfragen im Thüringer Lehrplan hinterlegt." : "Leitfragen aus dem Lehrplan kommen mit dem Thema."}</div>`}
           ${karte("Weitere Leitfragen <small>Hesse & Latzko</small>", LV.fragen.liste.map((q, i) => frage(`gus|${i}`, q, false)).join("") + frage("gus|z", LV.fragen.zugang, false), sLink("tlgus", LV.fragen.seite, "Fragen zur Einschätzung der Lernvoraussetzungen, zitiert bei Schomaker"))}</details>`;
@@ -680,7 +685,7 @@
       if (d.r) { const [vw, kid] = d.r.split("|"); const r = (v.rast[vw] ||= {}); const folge = { "": "s", s: "t", t: "n", n: "" }; const w = folge[r[kid] || ""]; if (w) r[kid] = w; else delete r[kid]; sichern(); z.className = `lvx-rz-z ${w}`; z.textContent = RASTER.find(y => y[0] === w)?.[1] || ""; rasterFuss(); return; }
       if (d.rall) { const g = gruppeVon(p), r = (v.rast[d.rall] ||= {}); kinder(g).forEach(c => { r[c.id] ||= "s"; }); sichern(); neu(); return; }
       if ("vwneu" in d) { v.vw.push({ id: uid(), t: "", s: "", tz: [] }); sichern(); neu(); setTimeout(() => $$("[data-vwt]", el).pop()?.focus(), 30); return; }
-      if (d.vor) { const x = vorschlaege(p, t, C)[+d.vor]; if (x) { v.vw.push({ id: uid(), t: x.t, s: "", tz: x.tz || [] }); sichern(); neu(); } return; }
+      if (d.vor) { const x = vorschlaege(p, t, C)[+d.vor]; if (x) { const id = uid(); v.vw.push({ id, t: x.t, s: x.s || "", tz: x.tz || [] }); if (x.rast) v.rast[id] = { ...x.rast }; sichern(); neu(); } return; }
       if (d.vwweg) { const x = v.vw.splice(+d.vwweg, 1)[0]; if (x) { delete v.rast[x.id]; v.kons = v.kons.filter(k => k.von !== "vw:" + x.id); } sichern(); neu(); return; }
       if (d.vwtz) { const [i, id] = d.vwtz.split("|"); const x = v.vw[+i]; x.tz ||= []; x.tz = x.tz.includes(id) ? x.tz.filter(y => y !== id) : [...x.tz, id]; sichern(); neu(); return; }
       if (d.stand) { const [i, w] = splitLetzt(d.stand); const x = v.vw[+i]; x.s = x.s === w ? "" : w; sichern(); neu(); return; }
@@ -701,6 +706,7 @@
       if ("kneu" in d) { const ART = { sprache: "sprache", foerder: "diff", arbeit: "diff", methode: "methode", sozial: "methode", raum: "orga", alltag: "orga", ausstattung: "material" }; const k = { id: uid(), t: "", art: ART[d.kneu.replace(/^feld:/, "")] || (d.kneu.startsWith("vw:") ? "diff" : d.kneu.startsWith("vst:") ? "methode" : ""), von: d.kneu }; v.kons.push(k); sichern(); neu(); fokus(`[data-kt="${k.id}"]`); return; }
       if (d.kweg) { v.kons = v.kons.filter(k => k.id !== d.kweg); sichern(); neu(); return; }
       if (d.kart) { const [id, a] = d.kart.split("|"); const k = v.kons.find(x => x.id === id); if (k) { k.art = k.art === a ? "" : a; sichern(); neu(); } return; }
+      if (d.ichanf) { const a = LV.ich.anfaenge[+d.ichanf]?.[1]; if (a) { v.ich = (norm(v.ich) ? norm(v.ich).replace(/([^.!?…])$/, "$1.") + " " : "") + a; sichern(); neu(); fokus('[data-lvf="ich"]'); } return; }
       if (d.kvor) { const x = folgeVorschlaege(p)[+d.kvor]; if (x) { v.kons.push({ id: uid(), t: x.t, art: x.art, von: x.von }); sichern(); neu(); } return; }
     });
     /* Summenzeile des Rasters ohne Neuzeichnen */
