@@ -5,6 +5,7 @@ klassen: 1, 2
 kurz: Was zieht ein Magnet an? Nord- und Südpol, Magnetkraft durch Stoffe, Kompass.
 lehrplan: lsa-s34-energie, he-s-natur, he-s-technik, th26-s-8, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3
 bild: sachunterricht/magnet.svg
+buch: hart13 9–12
 schlagworte: Magnet, magnetisch, Eisen, Nordpol, Südpol, anziehen, abstoßen, Magnetfeld, Kompass, Stabmagnet, Hufeisenmagnet
 ---
 ## Sachinfo
@@ -46,6 +47,12 @@ Gegenstände sortieren: magnetisch – nicht magnetisch. Kinder vermuten und pr�
 Magnet in verschiedener Entfernung zur Büroklammer: Wann zieht er an? Abstand messen und aufschreiben.
 
 ## Unterrichtsideen
+### Lernumgebung „Magnete“ (SINUS) [[hart13 9–12]]
+- **Die magnetische Schere:** Kleine Nägel bleiben an einer „ganz normalen“ Schere hängen. Sie wurde vorher magnetisiert, indem man mit einem Dauermagneten mehrmals in gleicher Richtung über sie strich – das widerspricht den Erfahrungen der Kinder und fordert Erklärungen heraus. [[hart13 9]]
+- **Welcher Stab ist der Magnet?** Ein Dauermagnet und ein Eisenstab, beide mit Alufolie umwickelt. Ohne andere Gegenstände herausfinden, welcher der Magnet ist: Man legt die Stäbe zu einem „T“. Ziehen sie sich an, ist der Stab, der in der Mitte berührt wird, der Eisenstab; wirkt nichts, ist er der Dauermagnet. [[hart13 10–11]]
+- **Wo ist der Magnet am stärksten?** Untersuchen oder mit verschiedenen Verfahren zeigen, dass die Wirkung an den Polen am größten ist und ob das bei Stab- und Hufeisenmagneten gleich ist – z. B. mit Büroklammerketten an verschiedenen Stellen oder mit Bildern aus Eisenspänen. [[hart13 11–12]]
+
+### Weitere Ideen
 - **Magnet-Forscherkiste:** Magnete und Gegenstände.
 - **Magnetisches Labyrinth:** Figur auf Pappe mit Magnet von unten steuern. Mit Pappteller, Magnet, Büroklammer.
 - **Magnetangeln:** Fische aus Papier mit Büroklammern.
