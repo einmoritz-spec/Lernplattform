@@ -427,6 +427,7 @@ async function zeigeThema(fach, id) {
   });
   ideenKacheln();
 
+  bildViewer();
   $$(".bilder figure").forEach(f => {
     f.onclick = () => lupe(f.querySelector("img").dataset.gross || f.querySelector("img").src, f.querySelector("figcaption")?.firstChild?.textContent || f.querySelector("figcaption")?.textContent);
     const img = f.querySelector("img");
@@ -1217,6 +1218,49 @@ async function blattUebernehmen() {
   }
   try { localStorage.removeItem("gsp.blatt"); } catch {}
 }
+/* Bildbetrachter: ab 5 Bildern im Abschnitt „Bilder“ ein großes Bild mit Beschriftung, darunter Leiste mit allen Bildern (Raster-Knopf links) */
+function bildViewer() {
+  $$(".bilder").forEach(box => {
+    const figs = [...box.querySelectorAll(":scope > figure.bild")];
+    if (figs.length < 5 || figs.some(f => f.dataset.leer)) return;
+    const B = figs.map(f => {
+      const im = f.querySelector("img"), c = f.querySelector("figcaption");
+      return { gross: im.dataset.gross || im.getAttribute("src"), klein: im.getAttribute("src"), t: (c?.textContent || "").trim() };
+    });
+    const v = document.createElement("div"); v.className = "bviewer"; v.tabIndex = 0;
+    v.innerHTML = `<div class="bv-buehne"><button class="bv-pf l" aria-label="Zurück" data-tip="Zurück (←)">‹</button><img class="bv-bild" alt=""><button class="bv-pf r" aria-label="Weiter" data-tip="Weiter (→)">›</button></div>
+      <div class="bv-raster" hidden>${B.map((b, i) => `<button data-i="${i}" title="${esc(b.t)}"><img src="${esc(b.klein)}" alt="" loading="lazy"></button>`).join("")}</div>
+      <div class="bv-unter"></div>
+      <div class="bv-leiste"><button class="bv-gitter" data-tip="Übersicht aller Bilder" aria-label="Übersicht"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></button>
+      <div class="bv-streifen">${B.map((b, i) => `<button data-i="${i}" title="${esc(b.t)}"><img src="${esc(b.klein)}" alt="" loading="lazy"></button>`).join("")}</div></div>`;
+    box.replaceWith(v);
+    let i = 0;
+    const bild = $(".bv-bild", v), unter = $(".bv-unter", v), streifen = $(".bv-streifen", v), raster = $(".bv-raster", v), buehne = $(".bv-buehne", v);
+    const zeig = n => {
+      i = (n + B.length) % B.length;
+      bild.src = B[i].gross; unter.textContent = B[i].t;
+      streifen.querySelectorAll("button").forEach((b, j) => b.classList.toggle("an", j === i));
+      const b = streifen.children[i]; streifen.scrollTo({ left: b.offsetLeft - streifen.clientWidth / 2 + b.offsetWidth / 2, behavior: "smooth" });
+    };
+    const gitter = an => { raster.hidden = !an; buehne.hidden = an; unter.hidden = an; $(".bv-gitter", v).classList.toggle("an", an); };
+    $(".bv-pf.l", v).onclick = () => zeig(i - 1);
+    $(".bv-pf.r", v).onclick = () => zeig(i + 1);
+    bild.onclick = () => lupe(B[i].gross, B[i].t);
+    streifen.onclick = e => { const b = e.target.closest("button"); if (b) { gitter(false); zeig(+b.dataset.i); } };
+    raster.onclick = e => { const b = e.target.closest("button"); if (b) { gitter(false); zeig(+b.dataset.i); } };
+    $(".bv-gitter", v).onclick = () => gitter(raster.hidden);
+    let x0 = null;
+    buehne.addEventListener("pointerdown", e => { x0 = e.clientX; });
+    buehne.addEventListener("pointerup", e => { if (x0 !== null && Math.abs(e.clientX - x0) > 50) zeig(i + (e.clientX < x0 ? 1 : -1)); x0 = null; });
+    v.addEventListener("keydown", e => { if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); e.stopPropagation(); zeig(i + (e.key === "ArrowRight" ? 1 : -1)); } });
+    document.addEventListener("keydown", e => {
+      if (!v.isConnected || (e.key !== "ArrowLeft" && e.key !== "ArrowRight") || !v.matches(":hover") || e.target.closest?.("input,textarea")) return;
+      e.preventDefault(); e.stopImmediatePropagation(); zeig(i + (e.key === "ArrowRight" ? 1 : -1));
+    }, true);
+    zeig(0);
+  });
+}
+
 function zeigeGalerie() {
   kopf(""); unterleiste("");
   haupt().innerHTML = `<div class="bb-seite"></div>`;

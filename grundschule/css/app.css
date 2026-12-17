@@ -1217,3 +1217,24 @@ html:has(.th-reiter){scroll-padding-top:calc(var(--kopf) + var(--unter) + var(--
 .quelle.q-f,h4 .quelle.q-f,.quellen-am .quelle.q-f,.quellen-oben .quelle.q-f,h4 .quelle+.quelle.q-f{margin-left:0}
 .quelle.q-f::before{content:"\00a0·\00a0";color:var(--hell);display:inline-block;text-decoration:none}
 .beleg-s.beleg-hl{border-radius:3px;box-shadow:0 0 0 2px color-mix(in srgb,var(--akzent) 13%,transparent);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* Bildbetrachter (ab 5 Bildern) */
+.bviewer{outline:none}
+.bv-buehne{position:relative;background:var(--karte);border-radius:14px;box-shadow:var(--schatten);height:min(56vh,500px);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.bv-bild{max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;display:block}
+.bv-pf{position:absolute;top:0;bottom:0;width:15%;border:0;background:none;color:var(--tinte);font-size:42px;line-height:1;opacity:0;transition:opacity .15s;cursor:pointer;display:flex;align-items:center}
+.bv-pf.l{left:0;justify-content:flex-start;padding-left:14px}.bv-pf.r{right:0;justify-content:flex-end;padding-right:14px}
+.bv-buehne:hover .bv-pf{opacity:.5}.bv-pf:hover{opacity:1!important}
+.bv-unter{text-align:center;font-size:14px;color:var(--grau);margin:10px auto 8px;max-width:820px;min-height:20px}
+.bv-leiste{display:flex;gap:8px;align-items:center}
+.bv-gitter{flex:none;width:40px;height:40px;border:0;border-radius:10px;background:var(--flaeche);color:var(--grau);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.bv-gitter:hover,.bv-gitter.an{color:var(--akzent);background:var(--akzent-hell)}
+.bv-streifen{display:flex;gap:6px;overflow-x:auto;padding:3px;scrollbar-width:thin;flex:1}
+.bv-streifen button,.bv-raster button{flex:none;padding:0;border:0;border-radius:8px;overflow:hidden;background:var(--flaeche);cursor:pointer;opacity:.65;outline:2px solid transparent;outline-offset:1px}
+.bv-streifen button{height:56px;width:76px}
+.bv-streifen img,.bv-raster img{width:100%;height:100%;object-fit:cover;display:block}
+.bv-streifen button:hover,.bv-raster button:hover{opacity:1}
+.bv-streifen button.an{opacity:1;outline-color:var(--akzent)}
+.bv-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.bv-raster button{height:110px;opacity:1}
+.bv-raster[hidden],.bv-buehne[hidden],.bv-unter[hidden]{display:none}
