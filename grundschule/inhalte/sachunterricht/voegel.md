@@ -189,6 +189,8 @@ Text: Die meisten Spechte sind in den Baumkronen unterwegs. Der Grünspecht hing
 ![Schnabelformen und Nahrung](sachunterricht/vogel-schnaebel.svg)
 ![Körperbau eines Vogels](sachunterricht/vogel-koerperbau.svg)
 ![Federarten](sachunterricht/vogel-federn.svg)
+![Eisvogel, Männchen – Erfurt, Gera](sachunterricht/voegel/eisvogel-maennchen-erfurt.webp)
+![Eisvogel, Jungvogel – Erfurt, Gera](sachunterricht/voegel/eisvogel-jungtier-erfurt.webp)
 ![Rotkehlchen](sachunterricht/vogel.svg)
 ![Amsel (Männchen)](sachunterricht/vogel-amsel.svg)
 ![Kohlmeise](sachunterricht/vogel-kohlmeise.svg)
