@@ -453,11 +453,56 @@ Hülsenfrüchte benennen [[mat mhf:2]]; Kurzfilme zum Anbau von Linse („Gibt e
 - **Hinweis:** Allergien beachten (Gluten, Nüsse) bei Koch- und Backaktionen.
 
 ## Wortschatz
-- Getreide: Gräser mit essbaren Körnern
-- Ähre: Blütenstand des Getreides
-- Granne: Borste an der Ähre
-- Knolle: Speicherorgan der Kartoffel
-- Mühle: Maschine zum Mahlen
+### Nutzpflanzen und Getreide
+- die Nutzpflanze: Pflanze vom Feld, aus der Lebensmittel, Futter oder Rohstoffe für die Industrie entstehen [[laf 16]]
+- das Futtermittel: Pflanze wie Raps oder Mais, die Tieren als Nahrung dient [[laf 21]]
+- das Getreide: Süßgräser, die Stärke in ihren Samen, den Körnern, speichern, z. B. Weizen, Roggen, Gerste, Hafer, Reis, Mais [[spstae 1]]
+- das Süßgras: Pflanzengruppe, zu der das Getreide gehört [[spstae 1]]
+- das Korn: Samen des Getreides, in dem Stärke gespeichert ist [[spstae 1]]
+- die Ähre: bildet z. B. der Hartweizen (kürzer und rundlicher als beim Weichweizen); Hafer bildet keine Ähren, sondern Rispen [[laf 15]] [[laf 14]]
+- die Granne: beim Roggen mittellang, bei der Gerste lang; Weichweizen meist ohne Grannen [[laf 14]] [[laf 10]] [[laf 8]]
+- die Rispe: verzweigter Blütenstand des Hafers, der sich nach unten neigt [[laf 14]]
+- der Kolben: Form, in der Mais statt Ähren seine Körner bildet, mit immer einer geraden Zahl an Kornreihen [[laf 12]]
+- die Spelze: umhüllende Schale, mit der beim Dinkel zwei bis drei Körner fest verwachsen sind [[laf 14]]
+- der Weichweizen: Weizenart für Brot, Gebäck und Grieß; Haupterntezeit Juli bis August [[laf 8]]
+- der Hartweizen: Weizenart mit gelblichen, glasigen Körnern; für Nudeln und Teigwaren [[laf 15]]
+- der Dinkel: Urgetreide, das als Grünkern, in Brot und Nudeln verwendet wird [[laf 14]]
+- das Einkorn: Urgetreide mit bauchigem, weichem Korn; es wächst nur ein Korn pro Spindel [[laf 14–15]]
+- der Roggen: Getreide mit blaugrüner Färbung; Hauptbrotgetreide neben dem Weizen [[laf 14]] [[laf 15]]
+- die Gerste: Getreide für Graupen, Müsli, Bier und Futter; zum Backen wenig geeignet, weil ihr das Kleber-Eiweiß fehlt [[laf 10]]
+- der Hafer: Getreide für Haferflocken, Gebäck und Hafergetränk [[laf 14]]
+- der Mais: Getreide, das Kolben bildet; Erntezeit September bis November [[laf 12]]
+- die Triticale: Kreuzung aus Weizen und Roggen [[laf 8]]
+- die Graupe: Verwendung der Gerste; eine heimische Alternative zu Reis [[laf 10]]
+- das Urgetreide: Dinkel und Einkorn, die ein Comeback erleben [[laf 14–15]]
+### Kartoffel
+- die Kartoffel: Knolle aus Amerika, voll von Stärke, Eiweiß und Vitaminen; wird nicht zum Gemüse gezählt [[lef 15]] [[laf 59]]
+- die Knolle: bei der Kartoffel der „Kraftspeicher“ der Pflanze, voll von Stärke, Eiweiß und Vitaminen [[lef 15]]
+- die Stärke: wird im Getreidekorn gespeichert; auch die Kartoffel ist voll davon [[spstae 1]] [[lef 15]]
+- die Setzkartoffel: Mutterknolle, die austreibt und grüne Blätter bildet [[lkb 53]]
+- die Tochterknolle: neue Knolle, in der die Pflanze Reserven speichert; einige dienen im nächsten Jahr als Setzkartoffeln [[lkb 53]]
+- häufeln: Erde an die Pflanzen anhäufen, damit sich mehr Knollen bilden und das Licht sie nicht grün und giftig macht [[lkb 73]]
+- das Glykoalkaloid: Giftstoff in grünen, keimenden oder beschädigten Kartoffeln [[bfrsol 1–2]]
+- mehlig: Kartoffelsorte, bei der die Schale beim Kochen stark aufplatzt [[laf 59]]
+- festkochend: Kartoffelsorte, die sich gut für Pellkartoffeln eignet [[laf 59]]
+### Gemüse und Obst
+- das Gemüse: wächst in Deutschland zumeist im Freiland; Vielfalt vom Spargel bis zum Kohl [[laf 50]]
+- das Gewächshaus: Anbau unter Glas, in dem Landwirtinnen und Landwirte das Klima regeln [[laf 50]]
+- der Blütenstand: essbarer Teil bei Brokkoli und Blumenkohl [[laf 62]]
+- die Sprossachse: beim Kohlrabi die verdickte, essbare Achse [[laf 62]]
+- die Zuckerrübe: liefert Zucker, Sirup und Futtermittel [[laf 18]]
+- der Raps: liefert Öl, Margarine und Futtermittel [[laf 20]]
+- die Hülsenfrucht: z. B. Bohnen, Linsen, Erbsen, Kichererbsen, Sojabohnen und Erdnüsse; sättigt und liefert viel Eiweiß [[mhf 2, 6, 9]]
+- die Streuobstwiese: traditioneller Obstbau mit hochstämmigen Bäumen unterschiedlichen Alters und Lebensraum für über 5.000 Arten [[laf 71]]
+- die Plantage: Fläche mit intensivem Niederstammanbau, auf der spindelförmige kleine Bäume dicht an dicht stehen [[laf 69–70]]
+- das Ethylen: Gas, das Tomaten verströmen und das andere Gemüse- und Obstsorten schneller reifen lässt [[lef 21]]
+- saisonal: nach Erntezeiten des Jahres, nach dem Saisonkalender [[laf 73]]
+- regional: aus der Umgebung gewachsen; kurze Transportwege schonen Umwelt und Klima [[laf 73]]
+### Anbau und Pflanzenschutz
+- der Pflanzenschutz: Schutz der Pflanzen vor Pilzen, Bakterien, Viren und Fraßinsekten; er sichert die Ernte [[laf 55]]
+- der Schaderreger: Pilz, Bakterie, Virus oder Insekt, das Pflanzen schädigt [[laf 55]]
+- der Nützling: Tier, das Schaderreger verdrängt, z. B. die Schlupfwespe [[laf 55]]
+- die Fruchtfolge: zeitliche Aufeinanderfolge verschiedener Kulturpflanzen auf einem Feld [[laf 57]]
 
 ## Bücher und Medien
 - Die Sendung mit der Maus: Wie kommt das Mehl ins Brot?

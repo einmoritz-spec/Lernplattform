@@ -56,9 +56,16 @@ Station „Papier verbinden/ weben“ der Papierwerkstatt: in ein Quadrat (10 ×
 - **Fordern:** Streifen und Karos planen, Muster auf Karopapier entwerfen, andere Bindungen (zwei über, zwei unter).
 
 ## Wortschatz
-- Kette: gespannte Längsfäden
-- Schuss: quer eingewebter Faden
-- Webrahmen: Gerät, auf dem die Kette gespannt ist
-- Leinwandbindung: abwechselnd über und unter
-- anschlagen: Reihen dicht zusammenschieben
-- Fach: Öffnung zwischen angehobenen und unteren Kettfäden
+- das Gewebe: textile Fläche aus zwei verkreuzten Fadensystemen, die rechtwinklig aufeinandertreffen [[wdweb 1]]
+- die Kette: die längs gespannten Fäden auf dem Webrahmen [[wdweb 1]]
+- der Schuss: der Faden, der quer über und unter den Kettfäden durchgeführt wird [[wdweb 1]]
+- der Webrahmen: Gerät, auf dem die Kette gespannt wird; z. B. Holzrahmen mit Nägeln oder Kerben oder Schulwebrahmen [[ohne Beleg]]
+- die Webnadel: damit wird der Schuss Faden für Faden über und unter die Kette „gestopft“ [[ohne Beleg]]
+- die Leinwandbindung: die einfachste Bindung; in einer Reihe geht der Schuss über den 1., unter den 2., über den 3. Kettfaden, in der nächsten Reihe genau umgekehrt [[ohne Beleg]]
+- die Fachbildung: Eine Hälfte der Kettfäden wird angehoben, sodass der Schuss in einem Zug durchgeschoben werden kann [[ohne Beleg]]
+- das Stopfweben: Weben ohne Fachbildung; der Schuss wird mit der Webnadel über und unter die Kette gestopft [[ohne Beleg]]
+- die Schrittfolge: Spannen der Kettfäden, Einweben der Schussfäden und Verknoten der Kettfäden (fakultativ) [[lpwe26 13]]
+- anschlagen: jede Reihe mit Gabel oder Webkamm nach unten schieben [[ohne Beleg]]
+- der Webkamm: damit wird jede Reihe nach unten geschoben [[ohne Beleg]]
+- im Bogen: Der Schussfaden wird nicht straff gezogen, sonst zieht sich das Gewebe an den Seiten zusammen [[ohne Beleg]]
+- verknoten: je zwei Kettfäden miteinander verknoten (Fransen) oder vernähen [[ohne Beleg]]

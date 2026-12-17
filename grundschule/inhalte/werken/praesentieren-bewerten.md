@@ -100,9 +100,22 @@ Der Lehrplan 2026 unterscheidet zwei Arten von Kriterien: [[lpwe26 21–22]]
 - **Fordern:** eigene Kriterienliste aufstellen, Partnerfeedback schriftlich geben.
 
 ## Wortschatz
-- präsentieren: etwas vorstellen
-- Kriterium: Prüfpunkt, nach dem man beurteilt
-- Selbsteinschätzung: die eigene Arbeit beurteilen
-- Fremdeinschätzung: Beurteilung durch andere
-- prozessbezogen: auf den Arbeitsablauf bezogen
-- produktbezogen: auf das Ergebnis bezogen
+- präsentieren: die Kinder stellen ihre Werkergebnisse vor, betrachten sie vergleichend und wertschätzen kreative Ausdrucksformen [[lpwe26 11]]
+- vergleichend betrachten: Werkergebnisse miteinander vergleichen [[lpwe26 11]]
+- die Bewertungskriterien: werden vor dem Fertigen festgelegt, meist schon im Einstieg, für den Arbeitsprozess und das Ergebnis [[swk 7, 11, 15, 20, 27]]
+- prozessbezogen: Kriterium, das sich auf die Frage „Wie wurde gearbeitet?“ bezieht [[lpwe26 21–22]]
+- produktbezogen: Kriterium, das sich auf die Frage „Wie ist das Ergebnis?“ bezieht [[lpwe26 21–22]]
+- die Auswertung: Erproben und Präsentieren des Produktes, Reflexion von Arbeitsprozess und Endprodukt [[swk 7, 11, 15, 20, 27]]
+- die Reflexion: Nachdenken über Arbeitsprozess und Endprodukt anhand der vereinbarten Kriterien [[swk 7, 11, 15, 20, 27]]
+- optimieren: das Produkt verbessern (Klasse 3) [[swk 7, 11, 15, 20, 27]]
+- die Selbsteinschätzung: Reflektieren und Beurteilen des eigenen Arbeitsprozesses und des Endproduktes auf Grundlage der vereinbarten Kriterien (Klasse 4) [[swk 7, 11, 15, 20, 27]]
+- die Fremdeinschätzung: Bewerten durch Selbst- und Fremdeinschätzung (Klasse 4) [[swk 7, 11, 15, 20, 27]]
+- die Leistungseinschätzung: fördernd und ermutigend; würdigt Anstrengung und individuellen Lernfortschritt [[lpwe26 21]]
+- der Bewertungsbogen: hat für jedes Kriterium drei Stufen (3, 2 oder 1 Smiley) [[swk 19]]
+- reflektieren: vorrangig das Überprüfen und Beschreiben von Ergebnissen, eigene Arbeiten präsentieren und dabei die Fachsprache richtig einsetzen [[oot 7]]
+- die Fachsprache: Fachausdrücke richtig einsetzen; Wort- und Bildkarten helfen beim Einüben [[oot 7]]
+- der Transfer: Erkenntnisse auf neue Aufgaben und den Alltag übertragen (4. Schulstufe) [[oot 23]]
+- die Präsentationsmöglichkeit: Schaukästen, Pinnwände, Regale und Smartboard [[oot 17, 19]]
+- die Diversität: Themen und Ziele bieten Raum für die Vielfalt an Ergebnissen und Erlebnissen [[oot 35]]
+- der Einschätzbogen: Bogen mit Smileys oder Sternen zu 3–4 Kriterien [[ohne Beleg]]
+- zwei Sterne und ein Wunsch: zwei Dinge loben, einen Verbesserungsvorschlag machen [[ohne Beleg]]

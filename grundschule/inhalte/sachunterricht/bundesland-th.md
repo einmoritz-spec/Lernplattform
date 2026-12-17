@@ -67,12 +67,26 @@ Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben 
 - **Hinweis:** Gedenkstättenbesuche altersangemessen vorbereiten.
 
 ## Wortschatz
-- Landeshauptstadt: Sitz der Landesregierung
-- Rennsteig: Kammweg im Thüringer Wald
-- Landkreis: Teil des Bundeslands
-- Wartburg: Burg bei Eisenach
-- kreisfreie Stadt: Stadt ohne Landkreis
-- Hainich: Nationalpark
+### Land und Verwaltung
+- das Bundesland: Teil Deutschlands mit eigener Landesregierung und eigenem Landtag; Thüringen wurde 1990 neu gegründet [[ohne Beleg]]
+- die Landeshauptstadt: Sitz der Landesregierung; in Thüringen ist es Erfurt [[ohne Beleg]]
+- der Landkreis: Verwaltungseinheit; Thüringen hat 17 Landkreise [[ohne Beleg]]
+- die kreisfreie Stadt: Stadt ohne Landkreis; in Thüringen Erfurt, Gera, Jena, Suhl und Weimar [[ohne Beleg]]
+- der Landtag: Parlament des Landes; er sitzt in Erfurt [[ohne Beleg]]
+- das Wappen: Zeichen des Landes; in Thüringen ein rot-weiß gestreifter Löwe auf blauem Grund mit acht silbernen Sternen [[ohne Beleg]]
+- die DDR: Staat, zu dem Thüringen bis 1990 gehörte [[ohne Beleg]]
+### Landschaft
+- der Thüringer Wald: Mittelgebirge mit dem Großen Beerberg (983 m, höchster Berg) [[ohne Beleg]]
+- der Rennsteig: berühmter Kammweg und Wanderweg im Thüringer Wald [[ohne Beleg]]
+- das Thüringer Becken: Landschaft mit fruchtbaren Böden [[ohne Beleg]]
+- die Saale: Fluss in Thüringen [[ohne Beleg]]
+- der Stausee: aufgestauter See, z. B. Bleiloch und Hohenwarte (Saalekaskade) [[ohne Beleg]]
+### Natur und Kultur
+- der Nationalpark Hainich: Schutzgebiet mit alten Buchenwäldern, UNESCO-Weltnaturerbe, mit Baumkronenpfad [[ohne Beleg]]
+- die Wartburg: Burg bei Eisenach (UNESCO), auf der Luther das Neue Testament übersetzte [[ohne Beleg]]
+- das Bauhaus: in Weimar gegründet [[ohne Beleg]]
+- die Gedenkstätte Buchenwald: erinnert bei Weimar an die NS-Zeit [[ohne Beleg]]
+- die Erinnerungskultur: Erinnern an die Vergangenheit; Kinder erleben sie altersgerecht, im Gespräch und mit Begleitung [[ohne Beleg]]
 
 ## Bücher und Medien
 - Thüringer Landtag: Angebote für Kinder

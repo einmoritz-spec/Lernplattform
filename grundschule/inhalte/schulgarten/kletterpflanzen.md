@@ -137,15 +137,28 @@ Stangen im Kreis aufstellen, Bohnen säen und beobachten, wie sie sich an den St
 - **Sicherheit:** Elektrische Sägen (außer Stich- und Dekupiersäge) dürfen Schülerinnen und Schüler nicht bedienen; Akkubohrschrauber sieht die Richtlinie erst ab Klasse 5/6 unter Aufsicht vor. [[risu 47–48]]
 
 ## Wortschatz
-- Kletterpflanze: Pflanze, die an anderen Dingen nach oben wächst
-- Lichtjäger: Pflanze, die schnell nach oben zum Licht wächst
-- Winder: Pflanze, die sich um eine Stütze windet
-- Ranke: Pflanzenteil, das sich um eine Stütze rollt
-- Haftwurzel: Wurzel, mit der sich eine Pflanze an der Wand festhält
-- Haftscheibe: Scheibe, mit der sich eine Pflanze festklebt
-- Spreizklimmer: Pflanze, die sich mit Stacheln festhakt
-- Spaltenkletterer: Pflanze, die in Mauerspalten wächst
-- Kletterhilfe: Stütze für eine Kletterpflanze
-- Spalier: Gerüst aus Pfosten und Draht
-- Festigungsgewebe: festes Gewebe, das die Pflanze aufrecht hält
-- Thigmonastie: Bewegung der Pflanze nach einer Berührung
+### Klettern und Kletterorgane
+- die Kletterpflanze: erobert mit ihrer Überlebensstrategie vertikale Strukturen und kann kahle Wände lebendig werden lassen [[lkb 107]]
+- der Lichtjäger: Ökologisch gesehen sind Kletterpflanzen sehr effektive „Lichtjäger“ [[lkb 107]]
+- die Kletterstrategie: Kletterpflanzen nutzen verschiedene Kletterstrategien und wachsen in der Regel sehr schnell [[lkb 107]]
+- das Festigungsgewebe: Kletterpflanzen müssen deutlich weniger davon bilden als zum Beispiel Gehölze [[lkb 107]]
+- die Kletterhilfe: G = Gerüst/Pergola, Se = Seil/Draht, St = Stange, Z = Zaun, Pf = andere Pflanzen [[lkb 110]]
+- der Winder und Schlinger: Strategie, z. B. bei Ackerwinde, Blauregen, Hopfen und Gurke (Tab. 20) [[lkb 110]]
+- die Ranke: Gurke, Kürbis, Flaschenkürbis, Luffa, Passionsblume und Weinrebe klettern genau genommen mit Ranken, nicht durch Winden [[splbr 1]]
+- die Sprossranke: krautig (Hopfen), verholzt (Blauregen); die Weinrebe klettert mit Sprossranken [[lkb 108]] {bild: schulgarten/klettern/hopfen.webp}
+- die Seitensprossranke: bei der Passionsblume frei oder fixiert mit Umkehrpunkt [[lkb 108]] {bild: schulgarten/klettern/passionsblume-ranke.webp}
+- die Blattranke: Die Kürbisgewächse klettern mit Blattranken [[splbr 1]]
+- die Blattstielranke: Kletterorgan der Waldrebe [[lkb 108]] {bild: schulgarten/klettern/waldrebe.webp}
+- die Haftwurzel: bei Efeu (krautiger und verholzter Spross) und Kletterhortensie [[lkb 109]] {bild: schulgarten/klettern/efeu-haftwurzel-verholzt.webp}
+- die Haftscheibe: Kletterorgan der Jungfernrebe [[lkb 109]] {bild: schulgarten/klettern/jungfernrebe-haftscheiben.webp}
+- das Spreizklimmorgan: Stachel der Kletterrose [[lkb 109]] {bild: schulgarten/klettern/kletterrose-stachel.webp}
+- der Spaltenkletterer: z. B. das Zimbelkraut [[lkb 109]] {bild: schulgarten/klettern/zimbelkraut.webp}
+- das Spalier: Wandbegrünung z. B. mit der Weinrebe; Himbeeren und Brombeeren werden gewöhnlich daran gezogen [[lkb 109]] {bild: schulgarten/klettern/weinrebe-spalier.webp}
+### Beobachten und Bauen
+- die Thigmonastie: pflanzliche Bewegungen; eine Kürbisranke rollt sich schon nach etwa 10 Minuten auf eine streichende Berührung mit dem Finger ein [[lkb 108]]
+- die Wandbegrünung: lässt sich mit Temperaturmessungen untersuchen; der Effekt ist klimaausgleichend; auch Lebensraum für Tiere [[lkb 108]]
+- das Bohnentipi: Stangenbohnen winden sich an Stangen empor; man braucht 5 bis 12 Stangen, jede mindestens 2,5 m lang [[mat 4.23]]
+- die Stangenbohne: Gartenbohne oder Feuerbohne; um jede Stange legt man etwa 6 Bohnensamen 2 cm tief [[mat 4.23]]
+- der Rosenbogen: Kletterrosen brauchen Stützen, an denen sie sich mit ihren Stacheln festhaken können oder festgebunden werden [[mat 4.24]]
+- die Bodenhülse: darf nicht zu tief eingeschlagen werden, damit die Hölzer keinen dauerhaften Kontakt mit der Erde bekommen [[mat 4.24]]
+- das Rankgerüst: Himbeeren und Brombeeren müssen angebunden werden, denn die schwachen Ruten können sich selbst kaum tragen [[mat 4.25]]

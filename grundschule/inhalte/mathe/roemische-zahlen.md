@@ -59,12 +59,18 @@ Computer stellen Daten im **Binärsystem** mit nur zwei Ziffern (0 und 1) dar. J
 - **Binäre Namenskette:** Den eigenen Namen in Binärcode als Kette auffädeln. [[csubin 1]]
 
 ## Wortschatz
-- Stellenwertsystem: Wert einer Ziffer hängt von ihrer Stelle ab
-- Zahlzeichen: Schriftzeichen für Zahlen
-- Binärsystem: Zahlsystem mit nur 0 und 1
-- Ziffer: Zeichen zur Darstellung von Zahlen
-- additiv: Werte werden zusammengezählt
-- Basis: Grundzahl eines Zahlensystems (zum Beispiel 10 oder 2)
+- das Stellenwertsystem: Zahlensystem, in dem der Wert einer Ziffer von ihrer Stelle abhängt; unser indisch-arabisches System ist ein dezimales Stellenwertsystem [[maaaeg 1]]
+- die Ziffer: Zeichen zur Darstellung von Zahlen; das Wort stammt von arabisch „sifr“ (Null) – „cifra – Chiffre – Ziffer“ [[adfrz 1]]
+- die Null: steht einerseits für „nichts“, kann andererseits den Wert einer Ziffer verzehnfachen [[adfrz 1]]
+- das Additionssystem: Zahlsystem ohne Stellenwert, in dem die Werte der Zeichen addiert werden (ägyptische Zahlen) [[maaaeg 1]]
+- additiv: die Werte der Zeichen werden zusammengezählt (III = 3, XVI = 16) [[hemmerz 1]]
+- voranstellen: I, X und C dürfen dem nächst- oder übernächstgrößeren Zeichen vorangestellt werden; dann wird ihr Wert abgezogen (IV = 4, IX = 9, XL = 40) [[hemmerz 1]]
+- das Binärsystem: Zahlsystem mit nur zwei Ziffern (0 und 1), mit dem Computer Daten darstellen; die Zahl 13 = 8 + 4 + 1 wird als 1101 geschrieben [[csubin 1]]
+- das Zweiersystem: Jede Stelle hat den Wert 1, 2, 4, 8, 16 … [[csubin 1]]
+- der Abakus: Rechenbrett; die Kugeln der untersten Reihe stellen die Einer dar, die nächste Reihe die Zehner [[adfrz 1]]
+- das Rechnen auf Linien: Rechnen mit Rechensteinen auf gezeichneten Linien (Einer-, Zehnerlinie …); die Zwischenräume bedeuten fünf Einheiten der unteren Linie [[adfrz 1]]
+- der Rechenstein: Stein, der auf einer Linie eine Einheit darstellt; 5 Steine der Einerlinie werden durch 1 Stein im Zwischenraum ersetzt [[adfrz 1]]
+- Adam Ries: Rechenmeister, der mit seinen Rechenbüchern durch anschauliche Darstellungen populär wird [[adfrz 1]]
 
 ## Bücher und Medien
 - *Was ist was – Die Römer* (Tessloff)

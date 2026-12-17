@@ -83,12 +83,33 @@ Station 3 (Fügbarkeit) steht bei [Bohren, Nageln, Schrauben, Leimen](#/thema/we
 - **Fordern:** Innenausschnitte, Puzzles, Gehrungsschnitte.
 
 ## Wortschatz
-- Feinsäge: Säge mit Rückenverstärkung, arbeitet auf Stoß
-- Laubsäge: Bügelsäge für Kurven, arbeitet auf Zug
-- Sägelade: Hilfe für gerade und schräge Schnitte
-- Laubsägetischchen: Auflage mit V-Ausschnitt
-- Raspel, Feile: Werkzeuge zum Abtragen und Glätten
-- Körnung: Feinheit des Schleifpapiers
-- Puksäge: kleine Säge für Holz und Kunststoff mit auswechselbarem Sägeblatt
-- Fuchsschwanz: Säge für dickere Holzteile
-- Schutzbacken: schützen das Werkstück im Schraubstock vor Druckstellen
+### Sägen
+- die Sägelade: führt die Säge zum Erreichen gerader und schräger Sägeschnitte [[swk 39–40, 42]]
+- die Gehrung: Sägen im 45°-Winkel in der Sägelade [[ohne Beleg]]
+- der Fuchsschwanz: Säge für dickere Holzteile [[swk 39–40, 42]]
+- die Feinsäge: Säge mit rechteckigem Blatt mit kleinen, eng stehenden Zähnen; in Kombination mit der Sägelade oder für freie Sägeschnitte [[urwffs 1]]
+- der Rücken: U-förmiges Profil, das das schmale Blatt der Feinsäge verstärkt; es begrenzt die Schnitttiefe [[urwffs 1]]
+- auf Stoß: Gesägt wird beim Wegdrücken, beim Zurückziehen werden nur die Späne herausbefördert [[urwffs 1]]
+- die Laubsäge: sägt dünne Vollholz- und Sperrholzplatten, geradlinig bis in enge Kurven; das Sägeblatt ist auswechselbar [[swk 39–40, 42]]
+- auf Zug: Die Sägezähne der Laubsäge zeigen zum Griff [[urwfls 1]]
+- das Laubsägetischchen: Brett mit V-Ausschnitt, das mit Zwinge am Tisch befestigt wird [[ohne Beleg]]
+- die Puksäge: geeignet für kleinere Sägeschnitte von Holz und Kunststoff; das Sägeblatt ist auswechselbar [[swk 39–40, 42]]
+- das Sperrholz: typisches Material für die Laubsäge; gut geeignet ist weiches Pappelsperrholz (4 mm) [[lihhwz 2]]
+- ansägen: mit kurzen Zügen ohne Druck beginnen, dann mit dem ganzen Blatt lang und gleichmäßig sägen [[ohne Beleg]]
+### Feilen und Raspeln
+- die Raspel: trägt größere Materialmengen effektiv ab und hinterlässt eine raue Oberfläche, die durch Feilen geglättet werden kann [[swk 39–40, 42]]
+- die Flachfeile: Hieb 2; zum Feilen von Rundungen oder Schrägen, Abtragen von überstehendem Material, Entgraten und Glätten [[swk 39–40, 42]]
+- die Dreikantfeile: zum Feilen innenliegender Kanten und zum Herstellen von Einkerbungen und Strukturen [[swk 39–40, 42]]
+- die Vierkantfeile: zum Feilen von Rillen und Nuten [[swk 39–40, 42]]
+- die Rundfeile: zum Ausfeilen von innenliegenden Rundungen oder Vertiefungen [[swk 39–40, 42]]
+- der Hieb: die durchgehenden Linien auf dem Feilenblatt [[swk 39–40, 42]]
+- die Feilenbürste: säubert Feilen in Richtung der durchgehenden Linien auf dem Feilenblatt [[swk 39–40, 42]]
+### Schleifen und Spannen
+- das Schleifpapier: dient zum Kantenbrechen und Glätten [[lihhwz 3]]
+- die Körnung: Feinheit des Schleifpapiers; erst grob (60er/80er), dann fein (z. B. 120er) schleifen [[lihhwz 3]]
+- der Schleifklotz: Hilfsmittel zum Schleifen, auch umwickelte Holzabschnitte [[lihhwz 3]]
+- die Faserrichtung: in dieser Richtung wird geschliffen [[lihhwz 3]]
+- der Schraubstock: befestigt die Sägelade oder (mit Schutzbacken) die Werkstücke [[swk 39–40, 42]]
+- die Schutzbacken: schützen vor Druckstellen an der Oberfläche des Werkstückes [[swk 39–40, 42]]
+- die Schraubzwinge: spannt einzelne Werkstückteile, die Sägelade oder Pressbretter fest [[swk 39–40, 42]]
+- einspannen: Beim Sägen, Raspeln und Feilen das Werkstück fest einspannen [[lihhwz 1, 2]]

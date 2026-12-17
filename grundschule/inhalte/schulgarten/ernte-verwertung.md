@@ -182,15 +182,42 @@ Holzmenge abwiegen, Temperaturen von Backfläche, Decke und Wand alle 15 Minuten
 - **Weiter im Sachunterricht:** Alle Rezepte des Portals mit Filter „ohne Herd“ im Thema [Kochen in der Schule](#/thema/sachunterricht/kochen).
 
 ## Wortschatz
-- ernten: reife Früchte und Gemüse einbringen
-- Wurzelgemüse: Gemüse, von dem man die Wurzel isst
-- Blattgemüse: Gemüse, von dem man die Blätter isst
-- Fruchtgemüse: Gemüse, von dem man die Frucht isst
-- schießen: Der Salat bildet einen Blütenstängel.
-- winterhart: Die Pflanze übersteht Frost im Beet.
-- Solanin: Giftstoff in grünen Kartoffeln und unreifen Tomaten
-- Vitamin C: lebenswichtiger Stoff in Obst und Gemüse
-- dörren: durch Wärme trocknen
-- einkochen: Lebensmittel heiß in Gläser füllen und so haltbar machen
-- saisonal: zur passenden Jahreszeit
-- Vorrat: gelagerte Ernte für den Winter
+### Ernten
+- ernten: Richtiges Ernten muss gelernt und geplant werden; Ziel sind frische, saubere und hochwertige Gartenprodukte in der richtigen Menge [[lkb 47]]
+- der Erntetermin: im Schulgarten, wo meist nur einmal pro Woche gearbeitet wird, für Anfänger nicht einfach zu treffen [[lkb 47]]
+- der Anbaukalender: mit der Dauer der Kulturen; hilft bei der Orientierung [[lkb 47]]
+- das Wurzelgemüse: z. B. Rettich, Radieschen, Sellerie, Karotten [[lkb 47]]
+- das Sprossgemüse: Blatt- und Sprossgemüse erntet man lieber etwas früher [[lkb 47]]
+- das Blattgemüse: Kopfsalat, Feldsalat, Spinat, Rucola, Kresse; möglichst wenig Erde soll anhaften, mit scharfem Messer oder Schere über der Erde abschneiden [[lkb 48]]
+- das Fruchtgemüse: Es kommt auf den richtigen Reifezustand an; die Früchte werden nacheinander reif, deshalb wird mehrfach geerntet [[lkb 48]]
+- die Grabegabel: hilft beim Lockern, danach lässt sich das Wurzelgemüse leicht aus der Erde ziehen [[lkb 47]]
+- der Garteneimer: darin sammelt man das Wurzelgemüse ein und wäscht es zum ersten Mal [[lkb 47]]
+- pflücken: Fruchtgemüse meist pflücken, mit der anderen Hand die Pflanze festhalten [[lkb 48]]
+- puhlen: Die unreifen, noch weichen Samen von Zuckermais, Feuerbohnen, Puffbohnen und Schal- oder Markerbsen werden mit sauberen Händen „gepuhlt“ [[lkb 48]]
+- samenfest: Reife Samen für die Aussaat im nächsten Jahr erntet man nur bei samenfesten Sorten [[lkb 49]]
+- nachreifen: Tomaten kann man im Spätsommer ernten und im Klassenzimmer nachreifen lassen; sie sind dann nicht mehr so aromatisch [[lkb 49]]
+- winterhart: Feldsalat, Pastinaken, Lauch und Rosenkohl sind winterhart und bleiben im Beet [[lkb 49]]
+- das Solanin: Tomaten, Paprika und Auberginen sollen richtig reif sein: viel Aroma, wenig Solanin; Kartoffeln werden bei hellem Lagern grün und durch Solanin giftig [[lkb 48]]
+- das Vitamin C: Der Vitamin-C-Gehalt von Kohlrabi sinkt im Licht und in warmer Umgebung recht schnell [[lkb 47]]
+### Lagern und Haltbarmachen
+- lagern: Gelagert wird nur unverletztes, einwandfreies Gemüse; Vorräte regelmäßig kontrollieren und faulige Stücke sofort aussortieren [[lkb 50]]
+- überwintern: Wurzelgemüse überwintert in Eimern in feuchtem Sand an einem kühlen, frostfreien Ort, ideal ist ein ungeheizter Keller [[lkb 49]]
+- die Fäulnis: Soll Gemüse gelagert werden, wäscht man es nicht: Oberflächliche Verletzungen führen leicht zu Fäulnis [[lkb 48]]
+- trocknen: Scharfe Paprika lassen sich zu Ketten auffädeln und luftig trocknen; Kräuter werden zu Sträußen gebunden kopfüber an einem luftigen Ort getrocknet [[lkb 49]]
+- dörren: Apfelringe im Backofen bei 80 °C Heißluft etwa 90 Minuten dörren, Tür einen Spalt offen lassen, damit die Feuchtigkeit abzieht [[mat 4.18]]
+- die Apfelringe: etwa 5 mm dick, in Zitronensaft getaucht; trocken gelagert mindestens ein Jahr haltbar [[mat 4.18]]
+- einkochen: Apfelkompott sehr heiß in ausgespülte Schraubgläser füllen, Deckel fest zuschrauben, 5–10 Minuten auf den Kopf stellen; so etwa ein Jahr haltbar [[mat 4.19]]
+- das Apfelkompott: für angeschlagene, nicht lagerfähige Äpfel [[mat 4.19]]
+- das Apfelmus: entsteht, wenn Apfelkompott durch ein Sieb passiert wird [[mat 4.19]]
+- saisonal: Im Sinne der Bildung für nachhaltige Entwicklung ist die Verwendung saisonaler Produkte ein wichtiges Thema [[lkb 49]]
+- die Regionalität: Wird die Schulküche beliefert, geht es auch um Regionalität, Saisonalität und Ökonomie [[lkb 166]]
+### Verarbeiten und Zubereiten
+- der Holzbackofen: ein Kuppelofen, der mit einem Holzfeuer aufgeheizt wird (nach ca. 2 Stunden etwa 400 °C); die gespeicherte Wärme reicht für Flammkuchen, Brot, Kuchen und das Dörren [[mat 4.20]]
+- der Flammkuchen: sehr dünn ausgerollter Teig, wird mit dem Brotschieber in den Ofen „eingeschossen“; bei 400 °C dauert das Backen nur wenige Minuten [[mat 4.21]]
+- der Brotschieber: damit „schießt“ man den Flammkuchen in den Ofen ein [[mat 4.21]]
+- das Vollkornbrötchen: Teig aus Weizenvollkornmehl und Weizenmehl, Hefe in ca. 40 °C warmem Wasser gelöst [[mat 4.22]]
+- die Konservierung: Schüler üben Techniken der Nahrungszubereitung und Konservierung [[lkb 166]]
+- aromatisieren: Pflanzenteile in einer Glasflasche mit Öl oder Essig vollständig bedecken und zwei bis drei Wochen auf der sonnigen Fensterbank stehen lassen [[lkb 167]]
+- das Pesto: aus Basilikum lässt es sich kochen [[lkb 167]]
+- keltern: Apfelsaft mit einer Saftpresse keltern [[lkb 168]]
+- der Krallengriff: beim Zerkleinern liegt das Gemüse immer auf dem Brett; der Krallengriff wird vorgeführt [[mfj 16]]

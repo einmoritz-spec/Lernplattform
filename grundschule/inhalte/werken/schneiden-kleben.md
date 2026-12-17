@@ -83,11 +83,24 @@ Alle vier Stationen: [Sägen, Raspeln, Feilen, Schleifen](#/thema/werken/saegen-
 - **Fordern:** Innenformen, Scherenschnitte, Zacken und enge Kurven.
 
 ## Wortschatz
-- Riss: aufgezeichnete Schnittlinie
-- Linkshänderschere: Schere für die linke Hand
-- Handhebelschere: große Schere mit Hebel für Karton und Pappe
-- Lochzange: Zange zum Stanzen von Löchern
-- Weißleim: weißer Leim, trocknet durchsichtig
-- Lernschere: Schere, bei der Lehrkraft und Kind gemeinsam in die Griffe fassen
-- Kreisschneider: Werkzeug für kreisförmige Teile aus Papierwerkstoffen
-- Kleister: Klebstoff aus Wasser und Stärke oder Zellulose
+### Schneiden und Lochen
+- die Lernschere: dient zum Erlernen des richtigen Schneidens; Lehrende und Lernende fassen gemeinsam in die Griffe [[swk 40, 41, 42, 43]]
+- die Linkshänderschere: Schere für Linkshänder mit anderer Anordnung der Klingen [[swk 40, 41, 42, 43]]
+- die Handhebelschere: schneidet bis Größe A2; Sicherung gegen unbefugtes Benutzen [[swk 40, 41, 42, 43]]
+- der Cutter: trennt Materialien wie Wellpappe; sehr scharfe Klinge, die nach Gebrauch unbedingt eingezogen werden muss [[swk 40, 41, 42, 43]]
+- der Kreisschneider: stellt Schablonen und kreisförmige Teile aus Papierwerkstoffen her [[swk 40, 41, 42, 43]]
+- die Revolverlochzange: locht textile Materialien und Papierwerkstoffe [[swk 40, 41, 42, 43]]
+- das Locheisen: locht textile Materialien und Papierwerkstoffe; geeignet für Kreise bis etwa 30 mm Durchmesser [[guvpap 12]]
+- der Gummihammer: überträgt beim Lochen mit dem Locheisen die Kraft [[swk 40, 41, 42, 43]]
+- die Vorspannung: wird bei Scheren regelmäßig kontrolliert [[guvpap 9–10]]
+- die Papierschneidemaschine: ein Gegengewicht am Schwenkarm verhindert, dass das Obermesser selbstständig herunterfällt [[guvpap 7]]
+- der Niederhalter: wird beim Schneiden mit der Papierschneidemaschine benutzt [[guvpap 8–9]]
+- der kurvenförmige Riss: Die Schere bleibt fast an derselben Stelle, das Papier wird gedreht [[ohne Beleg]]
+### Klebstoffe
+- der Klebestift: Papier auf Papier; wenig Feuchtigkeit [[ohne Beleg]]
+- der Bastelkleber: flüssig; für Papier, Karton, Stoff; sparsam auftragen [[ohne Beleg]]
+- der Weißleim: auch Holzleim; für Karton, Pappe, Holz; trocknet durchsichtig [[ohne Beleg]]
+- der Kleister: auch Tapetenkleister aus Methylcellulose; für Kleisterpapier, Pappmaché und große Flächen [[guvpap 14]]
+- der Alleskleber: lösemittelhaltig; nur bei ausreichender Lüftung verwenden und nach Gebrauch sofort verschließen [[guvpap 14]]
+- der Sekundenkleber: darf in der Schule nicht verwendet werden [[guvpap 14]]
+- die Klebepistole: dient zur Fixierung oder Verbindung einzelner Teile [[swk 40, 41, 42, 43]]

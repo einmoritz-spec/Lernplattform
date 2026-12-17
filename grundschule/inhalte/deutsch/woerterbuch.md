@@ -82,9 +82,20 @@ Im Wörterbuch sind die Wörter nach dem Alphabet geordnet. Wenn ich das Abc gut
 - **Hinweis:** Klassenwörterbuch als Gemeinschaftsprojekt für alle Niveaus.
 
 ## Wortschatz
-- Alphabet: Abc, Reihenfolge der Buchstaben
-- Leitwort: Wort oben auf der Wörterbuchseite
-- Grundform: Form, unter der ein Wort im Wörterbuch steht
-- Stichwort: Wort, das man nachschlägt
-- Haupteintrag: fett gedrucktes Wort im Wörterbuch
-- Nebeneintrag: Wort aus derselben Wortfamilie unter dem Haupteintrag
+### Im Wörterbuch finden
+- das Wörterbuch: Mit ihm kann man sich beim Schreiben immer selbst helfen [[gwb 4]]
+- das Alphabet: Im Wörterbuch sind die Wörter nach dem Alphabet geordnet [[ssf 46]]
+- nachschlagen: Bist du unsicher, wie ein Wort geschrieben wird, hilft dir das Nachschlagen im Wörterbuch [[gwb 204]]
+- der Haupteintrag: fett gedrucktes Wort im Wörterbuch [[gwb 5–7]]
+- der Nebeneintrag: steht unter dem Haupteintrag und gehört zur gleichen Wortfamilie [[gwb 5–7]]
+- die Wortfamilie: Haupt- und Nebeneinträge gehören zur gleichen Wortfamilie [[gwb 5–7]]
+- die Grundform: Verben werden in der Grundform gesucht (er sagte → sagen) [[gwb 5–7]]
+- die Grundstufe: Adjektive werden in der Grundstufe gesucht (älter → alt) [[gwb 5–7]]
+- der Umlaut: wird wie ein Vokal behandelt und entsprechend im Alphabet eingeordnet [[gwb 5–7]]
+- der Wortbaustein: Viele Wörter mit vorangestellten Wortbausteinen stehen im Wörterbuch, aber nicht alle; sonst sucht man nach dem Grundwort [[gwb 5–7]]
+- zerlegen: ein zusammengesetztes Nomen, Verb oder Adjektiv zerlegen und beide Wörter suchen [[gwb 5–7]]
+### Zeichen und Kontrolle
+- das Grundwort: Der Pfeil → führt bei einigen Zeitwörtern zum Grundwort, wo die verschiedenen Formen stehen [[gwb 3]]
+- die Trennung: Der Strich | zeigt, wie ein Wort getrennt werden kann, wo möglich nach Sprechsilben [[gwb 3]]
+- kontrollieren: Lies den Text genau durch, decke ihn ab und kontrolliere Wort für Wort, auch rückwärts; verbessere Fehler [[gwb 205]]
+- „Sag es besser“: Wortfelder im Wörterbuch [[gwb 3]]

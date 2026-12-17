@@ -59,11 +59,22 @@ Die anderen Stationen: [Sägen, Raspeln, Feilen, Schleifen](#/thema/werken/saege
 - **Fordern:** Beizen mit Muster und anschließendem Versiegeln.
 
 ## Wortschatz
-- Oberflächenbehandlung: Schutz und Gestaltung der Holzoberfläche
-- Maserung: natürliche Zeichnung im Holz
-- Lasur: durchscheinender Farbanstrich
-- Lack: geschlossene Schutzschicht
-- Beize: färbt die Holzfasern
-- entgraten: scharfe Kanten (Grate) entfernen
-- Ziehklinge: Werkzeug zum Entgraten von Kunststoffkanten
-- versiegeln: Oberfläche dicht machen
+### Oberflächenbearbeitung
+- die Oberflächenbearbeitung: fasst die Arbeitsschritte schleifen, entgraten und beschichten zusammen [[swk 28, 29]]
+- schleifen: mit Schleifpapier grob und fein; Flächen und Kanten glätten [[swk 28, 29]]
+- entgraten: Kanten glätten, mit Feile oder Ziehklinge [[swk 28, 29]]
+- beschichten: mit Pinsel für Farbe oder Lappen für Wachs [[swk 28, 29]]
+- die Ziehklinge: entgratet Kunststoffkanten und Rundungen; ständige Aufsicht und Extrabelehrung erforderlich [[swk 33, 41]]
+- die Raspel: trägt größere Materialmengen ab und hinterlässt eine raue Oberfläche, die durch Feilen geglättet werden kann [[swk 39]]
+- die Flachfeile: Hieb 2; zum Feilen von Rundungen oder Schrägen, Entgraten und Glätten [[swk 39]]
+- der Schleifklotz: Flächen und Kanten werden mit Schleifklotz und Schleifpapier geschliffen [[swk 22]]
+- die Körnung: Acrylglas wird mit Schleifpapier der Körnung 480 entgratet [[swk 33]]
+### Schützen und Gestalten
+- anfeuchten: das Holz vor dem Streichen leicht anfeuchten, trocknen lassen und nochmals schleifen, damit sich die Fasern nicht erst beim Streichen aufstellen [[lihhwz 3]]
+- das Leinöl: für den Holzcharakter; nur wenige Tropfen auf einen Lappen geben und kräftig reibend einarbeiten [[lihhwz 9]]
+- das Wachs: für den Holzcharakter; auch nach dem Bemalen einfarbiger Flächen möglich [[lihhwz 9]]
+- der Acryllack: farbloser Lack auf Wasserbasis für den Holzcharakter [[lihhwz 9]]
+- der wasserlösliche Lack: wird beim Wasserrad zur Oberflächenbehandlung mit Pinsel genutzt [[swk 22]]
+- die Beize: wird auf Leisten gestrichen; Gefahrstoffverordnung beachten [[swk 30, 31]]
+- der Lappen: mit Leinöl getränkt kann er sich selbst entzünden; luftdicht im Glas lagern [[lihhwz 9]]
+- die Selbstentzündung: Gefahr bei öl- oder lösemittelgetränkten Putzlappen; sie gehören in nicht brennbare, verschlossene Behälter [[komnet 1]]

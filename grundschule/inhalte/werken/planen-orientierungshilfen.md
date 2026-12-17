@@ -97,9 +97,21 @@ Eine einfache Stückliste nutzen nennt der Lehrplan 2026 fakultativ für Klassen
 - **Fordern:** eigenen Arbeitsablaufplan mit Werkzeugspalte schreiben, Stückliste für ein eigenes Werkstück.
 
 ## Wortschatz
-- Original: das fertige Musterstück
-- Methodische Reihe: Zwischenstände eines Werkstücks der Reihe nach
-- Piktogramm: Bildzeichen
-- Arbeitsablaufplan: Tabelle mit Arbeitsschritten und Werkzeugen
-- technische Skizze: Zeichnung mit Maßen
-- Stückliste: Tabelle aller Einzelteile
+### Planen
+- die Fertigung: präzises Herstellen oder Zusammenfügen bestimmter Teile mit Hilfe einer detaillierten Anleitung [[swk 5]]
+- der Arbeitsplan: Arbeitsschritte in Schriftform oder durch Bildsymbole ordnen [[lpwe26 11]]
+- der Arbeitsablaufplan: Planen der Arbeitsschritte zur Realisierung der Lösungsidee; Tabelle mit Nummer, Arbeitsschritt und Arbeitsmittel [[swk 22]]
+- der Arbeitsschritt: einzelner Schritt im Arbeitsablaufplan, z. B. Material prüfen oder Länge messen und anreißen [[swk 22]]
+- der Verwendungszweck: davon ausgehend wählen die Kinder geeignetes Material aus [[lpwe26 11]]
+- die Planungsunterlagen: Skizzen, Zeichnungen und Stücklisten, die gelesen und angefertigt werden [[swk 37]]
+### Orientierungshilfen
+- die Orientierungshilfe: Original, Methodische Reihe, Piktogramme oder technische Skizze bei der Arbeitsausführung [[lpwe26 11]]
+- das Original: Orientierungshilfe bei der Arbeitsausführung [[lpwe26 11]]
+- die Methodische Reihe: Orientierungshilfe, auch digital, bei der Arbeitsausführung [[lpwe26 11]]
+- das Piktogramm: Orientierungshilfe in der Schuleingangsphase bei der Arbeitsausführung [[lpwe26 11]]
+- die technische Skizze: Zeichnung des Produktes; sie wird gelesen oder selbst angefertigt [[lpwe26 11]]
+- die Stückliste: Tabelle mit Nummer, Anzahl, Material, Benennung und Maßen der Teile [[swk 22]]
+- die Selbstkontrolle: Kinder nutzen technische Skizzen, Stücklisten und Arbeitsablaufpläne auch dazu [[lpwe26 14]]
+- die Funktionsprobe: Endkontrolle beim Wasserrad [[swk 22]]
+- die Biegelinie: wird beim Bildhalter aus Acrylglas gemessen und angerissen; sie liegt beim Biegen auf der Außenseite [[swk 33]]
+- das Warmverformungsgerät: erhitzt Kunststoff bis 3 mm linear als Vorbereitung für das Biegen [[swk 33]]

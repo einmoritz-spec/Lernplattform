@@ -44,5 +44,18 @@ Kinder mögen, was „wahr“ ist oder sein könnte: Ihr Weltwissen und ihre Erf
 ![Realistische Kinderliteratur](deutsch/realistische-kinderliteratur.svg)
 
 ## Wortschatz
-- realistisch: so, dass es nach unserem Wirklichkeitsverständnis passieren könnte [[kruse12 4]]
+### Realistisch und fantastisch
+- realistisch: so, dass es nach unserem Wirklichkeitsverständnis passieren könnte; das Erzählte lässt sich mit unserem Verständnis von Wirklichkeit vereinbaren [[kruse12 4]]
 - fantastisch: mit Übersinnlichem, Magischem oder Märchenhaftem [[kruse12 4]]
+- die Realistik: Eine Geschichte ist nach unserem Wirklichkeitsmodell möglich [[staiger22 18]]
+- die Fantastik: Eine Geschichte ist nach unserem Wirklichkeitsmodell nicht möglich [[staiger22 18]]
+### Spielarten
+- der problemorientierte Kinderroman: erzählt ungeschönt von Problemen, z. B. mit Mitteln von Reportage, Bericht und Kommentar [[kruse12 4–5]]
+- der psychologische Kinderroman: Ich-Erzählung, personales Erzählen und innerer Monolog zeigen die Innenwelt der Figuren [[kruse12 4–5]]
+- der (tragi-)komische Kinderroman: nimmt Probleme heutiger Lebensverhältnisse ernst, ohne die Lebenslust aus dem Blick zu verlieren [[kruse12 4–5]]
+- das Problembilderbuch: greift soziale Konflikte und Tabuthemen auf [[thi 221–222]]
+### Literarisches Lernen
+- das Wiedererkennen: Handlung, Figuren, Raum und Zeit passen zur Welt der Kinder [[kruse12 5–6]]
+- die Perspektivenübernahme: sich eine Figur aus der realen Welt vorstellen und Zusammenhänge zwischen Handeln und Empfinden entdecken [[kruse12 6–7]]
+- die Identifikation: Nicht nur Identifikation, auch Abgrenzung erzeugt persönliches Angesprochensein [[kruse12 6–7]]
+- die Alterität: Auch bei viel Übereinstimmung bleibt jede Figur ein anderes Subjekt [[kruse12 6–7]]

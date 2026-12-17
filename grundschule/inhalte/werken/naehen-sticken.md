@@ -50,9 +50,23 @@ Fadenanfang und -ende werden sachgemäß **vernäht** bzw. verstochen. [[lpwe26 
 - **Fordern:** mehrere Stiche kombinieren, eigenes Applikationsmotiv entwerfen.
 
 ## Wortschatz
-- Öhr: Loch in der Nadel
-- einfädeln: Faden durch das Öhr ziehen
-- Vorstich, Steppstich, Überwendlichstich, Langettenstich, Kreuzstich: Namen von Handstichen
-- heften: Teile vorläufig zusammenhalten
-- vernähen: Fadenende sichern
-- Applikation: aufgenähtes Motiv
+- nähen: Stoffteile miteinander verbinden [[oot 20, 21]]
+- sticken: Stoffe durch Stiche verändern und gestalten [[oot 22]]
+- die Nähnadel: Nadel zum Nähen; in verschiedenen Stärken [[oot 48]]
+- die Sticknadel: Nadel zum Sticken; in verschiedenen Stärken [[oot 48]]
+- die Stopfnadel: Nadel in verschiedenen Stärken [[oot 48]]
+- die Stecknadel: Nadel mit Glaskopf [[oot 48]]
+- einfädeln: bei einem schräg abgeschnittenen Fadenende; ein Einfädler hilft [[ohne Beleg]]
+- der Endknoten: am langen Ende des Fadens, ein Überhandknoten; gehört zum Vorbereiten des Fadens [[lpwe26 13]]
+- der Vorstich: einfacher Handstich zum Verbinden durch Nähen [[lpwe26 13]]
+- der Steppstich: einfacher Handstich zum Verbinden durch Nähen [[lpwe26 13]]
+- der Überwendlichstich: einfacher Handstich zum Verbinden durch Nähen [[lpwe26 13]]
+- der Langettenstich: einfacher Handstich zum Verbinden durch Nähen [[lpwe26 13]]
+- der Stickstich: einfacher Stich zum Sticken; im Lehrplan 2026 fakultativ [[lpwe26 13]]
+- vernähen: Fadenanfang und -ende sachgemäß sichern, auch verstechen genannt [[lpwe26 13]]
+- das Annähen eines Knopfes: im Lehrplan 2026 fakultativ [[lpwe26 13]]
+- der Zierstich: Zierstiche und Nutzstiche werden in der 3. Schulstufe angewendet [[oot 20, 21]]
+- der Nutzstich: Zierstiche und Nutzstiche werden in der 3. Schulstufe angewendet, um Stoffteile miteinander zu verbinden [[oot 20, 21]]
+- applizieren: Verfahren der 4. Schulstufe, neben bügeln, nähen mit der Nähmaschine und sticken [[oot 22]]
+- die Nähmaschine: zum Nähen; Hand- und Nähmaschinennähte werden unterschieden [[oot 22]]
+- das Schnittmuster: individuelle Schnittform für Flächen und Hüllen [[oot 44]]

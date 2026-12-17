@@ -87,14 +87,37 @@ Um die Vorteile des Pikierens für das Pflanzenwachstum zu verdeutlichen, könne
 - **Sicherheit:** Hände waschen nach Erde, auf Allergien achten.
 
 ## Wortschatz
-- keimen: aus dem Samen wächst eine Pflanze
-- Wurzel: Pflanzenteil in der Erde
-- Stängel: trägt Blätter und Blüte
-- Samen: daraus wächst eine neue Pflanze
-- Keimling: Junge Pflanze aus dem Samen
-- Fotosynthese: Bildung von Zucker mit Licht
-- Nährstoffe: Stoffe, die Pflanzen aus dem Boden nehmen
-- Spross: Oberirdischer Teil der Pflanze
+### Aufbau der Pflanze
+- das Grundorgan: Wurzel, Sprossachse (Stängel) und Blatt sind die drei Grundorgane der Sprosspflanzen [[splgo 1]]
+- die Wurzel: verankert die Pflanze und nimmt Wasser und Nährstoffe auf [[splgo 1]]
+- die Sprossachse (der Stängel): trägt die Pflanze und leitet Wasser und Nährstoffe nach oben [[splgo 1]]
+- das Blatt: stellt mit Sonnenlicht die Nahrung her [[splgo 1]]
+- die Blüte: Kurzspross mit umgestalteten Blättern, die der geschlechtlichen Fortpflanzung dienen [[skblu 1]]
+- die Frucht: entsteht nach der Bestäubung und enthält Samen, die verbreitet werden [[splgo 1]]
+- die Bestäubung: nach ihr entstehen Früchte mit Samen [[splgo 1]]
+### Was Pflanzen brauchen
+- die Fotosynthese: Pflanzen bauen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf [[lkb 133]]
+- die Biomasse: wird von der Pflanze aus Wasser und Kohlenstoffdioxid aufgebaut [[lkb 133]]
+- der Mineralstoff: kommt aus dem Boden und wird von der Pflanze zum Wachsen gebraucht [[lkb 62]]
+- der Standort: Für Zimmerpflanzen sollte er so hell wie möglich sein [[lkb 34]]
+- die Aussaaterde: dient den Keimpflanzen zur Verankerung und Wasserversorgung [[lkb 33]]
+### Vom Samen zur Pflanze
+- der Samen: enthält den pflanzlichen Embryo im Zustand ruhenden Lebens [[lkb 32]]
+- der Embryo: Pflanzenanlage im trockenen Samen [[lkb 32]]
+- der Nährstoffvorrat: im Samen vorhanden; er ermöglicht nach der Keimung die Ausbildung der Grundorgane [[lkb 33]]
+- die Keimung: beginnt bei günstigen Bedingungen: Wasser, bestimmte Temperatur und Luftsauerstoff [[lkb 32]]
+- der Wärmekeimer: Angaben zur Temperatur (Wärme- oder Kältekeimer) stehen auf den Samentüten [[lkb 32]]
+- der Lichtkeimer: Pflanze, deren Samen unbedeckt bleiben, z. B. Basilikum und Sellerie [[lkb 32]] [[lkb 33, 35–36]]
+- der Dunkelkeimer: Angaben zur Bedeckung mit Erde (Licht- oder Dunkelkeimer) stehen auf den Samentüten [[lkb 32]]
+- die Keimprobe: Test, ob Saatgut noch keimt [[mat 1.10]]
+- das Keimungskarussell: macht das Keimen sichtbar [[mat 1.10]]
+- das Saatband: legt die Abstände der Samen fest [[mat 1.11]]
+- das Keimblatt: Die Pflanzen dürfen an einem Keimblatt angefasst werden, niemals am Stängel [[lkb 35]]
+- das Laubblatt: zeigt sich zusammen mit den Keimblättern im Vier-Blatt-Stadium [[lkb 35]]
+- das Vier-Blatt-Stadium: neben den Keimblättern sind bereits die ersten Laubblätter erkennbar [[lkb 35]]
+- pikieren: Pflanzen im Vier-Blatt-Stadium vereinzeln, weil sie mehr Platz und zusätzliche Mineralstoffe brauchen [[lkb 35]]
+- einjährig: Pflanze, die ihren Entwicklungszyklus innerhalb einer Gartensaison abschließt und jedes Jahr neu ausgesät werden muss [[lkb 32]]
+- aussäen: Samen in die Erde bringen, etwa fingerdick bedeckt [[lkb 33, 35–36]]
 
 ## Bücher und Medien
 - Löwenzahn (ZDF): Folgen zu Pflanzen

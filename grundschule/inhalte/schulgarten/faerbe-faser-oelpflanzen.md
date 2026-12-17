@@ -108,12 +108,24 @@ Stängel trocknen, in Sodalösung kochen, Rinde vom Holzteil trennen, mit Natron
 - **Sicherheit:** Bis einschließlich Jahrgangsstufe 4 dürfen Schülerinnen und Schüler nur Tätigkeiten mit geringer Gefährdung verrichten; ätzende Stoffe sind für sie ausgeschlossen. [[risu 30–31]] Das Kochen mit Natronlauge im Schnellkochtopf übernimmt deshalb die Lehrkraft.
 
 ## Wortschatz
-- Färbepflanze: Pflanze, aus der man Farbe gewinnt
-- Flotte: Farbbad zum Färben
-- Beizen: Stoff vorbehandeln, damit die Färbung hält
-- Zellulose: Stoff, aus dem pflanzliche Fasern bestehen
-- Faserpflanze: Pflanze, aus der man Fasern gewinnt
-- Fasernessel: besondere Zuchtform der Brennnessel für Nesselgewebe
-- Ölpflanze: Pflanze, aus deren Samen oder Früchten Öl gepresst wird
-- Fettfleckprobe: Test, der Fett in Samen zeigt
-- Färbergarten: Garten mit Pflanzen zum Färben
+### Färben
+- die Färbepflanze: Blüten und Früchte, aber auch Wurzeln, Stängel, Rinde und Blätter enthalten Farbstoffe und Pigmente; ihr Anbau ist eine anspruchsvolle Aufgabe [[lkb 105]]
+- der Farbstoff: in Blüten, Früchten, Wurzeln, Stängeln, Rinde und Blättern in unterschiedlicher Zusammensetzung enthalten [[lkb 105]]
+- das Pigment: Blüten, Früchte, Wurzeln, Stängel, Rinde und Blätter enthalten Farbstoffe und Pigmente [[lkb 105]]
+- die Flotte: das Farbbad; je nach Stoff und Flotte können ganz unterschiedliche Farbtöne gewonnen werden [[lkb 105]]
+- die Färberröte: auch Krapp; muss drei Jahre wachsen, bevor die Wurzeln geerntet werden, nach einem Jahr Lagerung kann man sie zum Färben verwenden [[lkb 106]]
+- die Zellulosefaser: Baumwolle, Leinen und Nessel bestehen aus pflanzlichen Zellulosefasern [[lkb 106]]
+- das Eiweiß: Wolle und Seide sind Fasern tierischen Ursprungs und aus Eiweiß aufgebaut [[lkb 106]]
+- beizen: Stoffe werden vor dem Färben vorbehandelt (gebeizt), damit die Färbung von Dauer ist [[lkb 106]]
+- die Beize: kann auch direkt mit dem Farbsud gemischt werden, dann entfällt das Vorbeizen [[lkb 106]]
+- der Auszug: Pflanzenteile über Nacht einweichen, am nächsten Tag etwa 1 Stunde kochen, abkühlen lassen und durchsieben [[lkb 106]]
+- der Färbergarten: Im Projekt „sevengardens“ werden Färbergärten angelegt und aus den Pflanzen Naturfarben hergestellt [[lkb 106]] {bild: schulgarten/faerbe/saflor.webp}
+- der Saflor: Färber-Distel (Carthamus tinctorius); auch Ölpflanze [[lkb 106–107]] {bild: schulgarten/faerbe/saflor.webp}
+### Fasern
+- die Faserpflanze: Die meisten heute genutzten Faserpflanzen wie Baumwolle können bei uns nicht angebaut werden [[lkb 106]]
+- der Saat-Lein: hat in letzter Zeit wieder an Bedeutung gewonnen; schwierig zu verarbeiten, im Schulgarten in erster Linie Blickfang [[lkb 106–107]] {bild: schulgarten/faerbe/saat-lein-blueten.webp}
+- die Fasernessel: besondere Zuchtform der Großen Brennnessel, aus der noch heute Nesselgewebe hergestellt wird [[mat 4.27]]
+### Öl
+- die Ölpflanze: Samen oder Früchte werden zur Ölproduktion verwendet, z. B. Saat-Lein, Sonnenblume, Raps, Saflor, Walnuss und Olive [[lkb 107]]
+- die Ölgewinnung: in der Regel sehr aufwändig, erfordert hochwertige Pressen; 5 kg Sonnenblumenkerne ergeben höchstens einen Liter Öl [[lkb 107]]
+- die Fettfleckprobe: damit lässt sich der Ölgehalt von Früchten oder Samen nachweisen [[lkb 107]]

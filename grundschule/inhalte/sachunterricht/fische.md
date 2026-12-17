@@ -194,22 +194,47 @@ Beide Arten mit Steckbriefen (Arten-Browser) nebeneinanderlegen: Wie lebt jede, 
 - **Sicherheit:** Kinder nie unbeaufsichtigt ans Wasser lassen; flache Ufer wählen. [[tpw 46–48]]
 
 ## Wortschatz
-- Kiemen: Atmungsorgane der Fische
-- Sauerstoff: Gas im Wasser, das Fische zum Atmen brauchen
-- Leitfisch: typischer Fisch einer Gewässerregion
-- Raubfisch: Fisch, der andere Fische jagt
-- Friedfisch: Fisch, der keine anderen Fische jagt
-- Laich: Eier der Fische
-- laichen: Eier ablegen
-- Wanderfisch: Fisch, der zum Laichen weit wandert
-- Fischtreppe: Aufstiegshilfe an Wehren
-- Winterstarre: Ruhezustand im Winter
-- wechselwarm: Körpertemperatur passt sich der Umgebung an
-- Fettflosse: kleine Flosse hinter der Rückenflosse
-- Barteln: Bartfäden am Maul
-- Plankton: winzige Lebewesen im Wasser
-- Brackwasser: leicht salziges Wasser an der Mündung
-- Aquakultur: Zucht von Fischen in Teichen
+### Körperbau und Atmung
+- die Kieme: Atmungsorgan, mit dem Fische den lebensnotwendigen Sauerstoff aus dem Wasser holen [[tpw 9]]
+- der Sauerstoff: Gas im Wasser; kaltes Wasser kann mehr davon binden als warmes [[tpw 8–9]]
+- wechselwarm: Die Körpertemperatur der Fische folgt der Wassertemperatur [[tpw 14]]
+- die Schwimmblase: fehlt der Makrele, deshalb muss sie unentwegt schwimmen [[tpw 146–147]]
+- die Fettflosse: kleine Flosse hinter der Rückenflosse (Lachs, Forellen, Äsche) [[tpw 130–133]]
+- die Barteln: Bartfäden am Maul, z. B. bei Barbe, Bachschmerle und Wels [[tpw 134, 140, 142]]
+- die Seitenlinie: Merkmal der Fische, z. B. deutlich bei der Bachschmerle, sehr kurz beim Moderlieschen [[tpw 138–145]]
+- der Plattfisch: Fisch, dessen beide Augen auf einer Körperseite liegen (Scholle, Seezunge, Steinbutt, Flunder) [[tpw 150–151]]
+- spindelförmig: schnell schwimmende Körperform, z. B. bei Lachs, Bachforelle, Makrele und Zander [[tpw 130–133, 142–147]]
+- hochrückig: seitlich abgeflachte Körperform, z. B. bei Karausche, Brachse und Bitterling [[tpw 134–139]]
+- die Maulstellung: oberständig, endständig, unterständig oder rüsselartig vorstülpbar [[tpw 134–145]]
+### Nahrung und Winter
+- der Raubfisch: Fisch, der andere Tiere jagt, z. B. Aal, Hecht, Wels, Flussbarsch und Zander [[tpw 130–151]]
+- der Friedfisch: pflanzen- und kleintierfressender Fisch, z. B. der Karpfen, im Gegensatz zu den Raubfischen [[spfried 1]]
+- der Lauerjäger: Raubfisch, der versteckt wartet und blitzschnell zustößt (Hecht) [[tpw 132–133]]
+- der Grundfisch: Fisch, der den Gewässerboden nach Nahrung absucht, z. B. Karpfen, Brachse, Schleie [[tpw 134–141]]
+- der Schwarmfisch: Fisch, der in Schwärmen lebt, z. B. Rotauge, Elritze, Moderlieschen [[tpw 136–139]]
+- das Plankton: winzige Lebewesen im Wasser, von denen sich der Hering ernährt [[tpw 144]]
+- die Winterstarre: Ruhezustand im Winter, in den z. B. Schleie und Karpfen verfallen [[tpw 14]] [[gwf 74–75]]
+### Fortpflanzung und Wanderung
+- der Laich: die Eier der Fische [[tpw 130–151]]
+- laichen: Eier ablegen, z. B. in Laichmulden im Kies oder an Pflanzen [[tpw 130–131]]
+- die Laichmulde: vom Weibchen mit dem Schwanz ins Kiesbett geschlagene Mulde der Bachforelle [[tpw 130–131]]
+- der Laichzug: Wanderung flussaufwärts zum Laichen, z. B. bei den Barben [[tpw 134–135]]
+- die Brutpflege: Männchen bewachen Eier und Junge, z. B. Stichling, Groppe, Moderlieschen [[tpw 138–147]]
+- die Larve: frisch geschlüpftes Jungtier; bei Plattfischen zunächst symmetrisch [[tpw 150–151]]
+- der Wanderfisch: Fisch, der zum Laichen weit wandert, z. B. Lachs, Meerforelle, Stint, Stör, Aal [[tpw 25–26]]
+- anadrom: Der Atlantische Lachs wächst im Meer heran und kehrt zum Ablaichen in sein Geburtsgewässer zurück [[tpw 130–131]]
+- die Sargassosee: Ort im Atlantik, an dem der Aal seine Eier ablegt [[tpw 132–133]]
+- die Fischtreppe: Hilfe, die an Staustufen die Lage der Wanderfische teilweise verbessert [[tpw 25–26]]
+### Lebensraum und Gewässer
+- der Leitfisch: typischer Fisch einer Region des Flusses, nach dem die Region benannt ist [[tpw 24]]
+- die Fischregion: Abschnitt eines Flusses; es gibt bis zu fünf (Forellen-, Äschen-, Barben-, Brachsen-, Kaulbarsch-/Flunderregion) [[tpw 24]]
+- das Brackwasser: Mischung aus Süß- und Salzwasser in Mündungen und in der Ostsee [[tpw 132–143]]
+- der Süßwasserfisch: Fisch, der im Süßwasser lebt, z. B. Lachse, Forellen, Karpfenfische, Barsche [[tpw 130–143]]
+- der Meeresfisch: Fisch des Meeres, z. B. Hering, Dorsch, Makrele und Plattfische [[tpw 144–151]]
+### Angeln und Zucht
+- der Fischereischein: braucht man zum Angeln, meist nach einer Prüfung [[gwf 59]]
+- der Erlaubnisschein: braucht man zum Angeln für das jeweilige Gewässer [[gwf 59]]
+- die Aquakultur: Zucht von Fischen in Teichen; die meisten Forellen und Karpfen aus Deutschland stammen daraus [[gwf 81]]
 
 ## Bücher und Medien
 - Das Buch (tpw) enthält Porträts aller Fischarten.

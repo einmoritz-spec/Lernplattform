@@ -110,13 +110,35 @@ Igel sollten nicht aus falsch verstandener Fürsorge aufgenommen werden. Nur ein
 - **Hinweis:** Gerade bei Igeln: Nicht ohne Not einsammeln; Hilfe der Igelstationen suchen.
 
 ## Wortschatz
-- Winterschlaf: Tiefschlaf mit stark sinkender Körpertemperatur
-- Winterruhe: viel schlafen, zwischendurch fressen
-- Winterstarre: Kältestarre bei wechselwarmen Tieren
-- Zugvogel: fliegt im Herbst in warme Länder
-- Vorrat: Gesammeltes Futter
-- Kobel: kugeliges Nest des Eichhörnchens (auch das Nest der Haselmaus heißt so)
-- winteraktiv: bleibt im Winter aktiv, z. B. Fuchs, Feldhase
+### Schutz vor Kälte
+- die Isolation: Federn und Fell verhindern, dass zu viel Wärme an die Umgebungsluft abgegeben wird; zwischen den feinen Haaren oder Federn ist viel Luft, die durch die Körperwärme aufgewärmt wird [[hdw 3]]
+- das Winterfell: dickes Fell vieler Säugetiere im Winter, das vor der Kälte schützt [[hdw 3]]
+- das Federkleid: Vögel bekommen im Winter ein dichteres Federkleid [[hdw 3]]
+- die Daunenfeder: feine Feder direkt am Körper der Vögel, die besonders gut isoliert [[hdw 4]]
+- die Deckfeder: festere Feder, die über den Daunenfedern liegt [[hdw 4]]
+- die Unterwolle: besonders feine Haare nah am Körper bei Tierfellen [[hdw 4]]
+- das Deckhaar: schützendes Haar über der Unterwolle [[hdw 4]]
+- die Fettschicht: Der Igel frisst im Herbst besonders viel und bekommt eine Fettschicht, die gut isoliert [[hdw 6]]
+### Überwinterungsstrategien
+- die Überwinterungsstrategie: Es gibt fünf: Winterschlaf, Winterruhe, aktiv im Winter, Winterstarre und Zugvögel [[hdw 5]]
+- der Winterschlaf: Tiere senken ihre Körpertemperatur und alle Körperfunktionen (Herz- und Atemfrequenz) ab und schlafen viele Monate tief und fest (z. B. Igel, Haselmaus) [[wrb 265]]
+- der Winterschläfer: Tier, das Winterschlaf hält, z. B. Igel, Fledermaus, Siebenschläfer, Murmeltier, Haselmaus [[hdw 6]]
+- die Winterruhe: Tiere schlafen viel, wachen aber häufiger auf und suchen nach Nahrung; ihr Energiestoffwechsel ist verlangsamt (z. B. Eichhörnchen, Dachs, Waschbär) [[wrb 265]]
+- die Winterstarre: Wechselwarme Tiere können sich nicht mehr bewegen, Atmung, Herzschlag und Stoffwechsel sind stark heruntergefahren (z. B. Frösche, Kröten, Eidechsen, Insekten) [[hdw 9]]
+- winteraktiv: Tiere bleiben im Winter wach, bekommen ein dichtes Winterfell und reduzieren ihre Aktivität (z. B. Fuchs, Reh, Feldhase) [[wrb 265]]
+- wechselwarm: Die Körpertemperatur passt sich an die Außentemperatur an [[hdw 9]]
+- der Zugvogel: Vogel, der zum Winter in wärmere Gebiete wie Südeuropa oder Afrika fliegt und zwischen März und Mai zurückkommt (z. B. Storch, Schwalbe, Kuckuck, Star, Kranich) [[hdw 10]]
+- der Standvogel: Vogel, der im Winter hierbleibt (z. B. Amseln, Meisen, Spatzen) [[hdw 8]]
+- der Dämmerschlaf: Der Igel fällt bei 12 °C bis 6 °C in einen Dämmerschlaf [[wrb 277]]
+### Vorbereitung und Quartier
+- der Vorrat: Eichhörnchen sammeln im Herbst Nüsse und Tannenzapfen und legen versteckte Vorräte an [[hdw 7]]
+- der Kobel: kugeliges Nest des Eichhörnchens in Astgabeln hoch in Bäumen, etwas größer als ein Fußball, mit mindestens zwei Zugängen [[wrb 220]]
+- das Winternest: gut isoliertes, kleines Nest der Haselmaus, etwa so groß wie eine Faust [[wrb 210–211]]
+- der Kalkdeckel: Die Weinbergschnecke verschließt damit ihr Haus [[wrb 279]]
+- der Laubhaufen: einfaches Winterquartier für Igel und Co. [[gaf 70]]
+- der Reisighaufen: Brutrevier für Insekten und Rückzugsort für Jungvögel [[gaf 70]]
+- die Igelstation: Ein auffallend unterernährter oder kranker Igel wird dorthin gebracht [[nabuigel 1]]
+- der Mäusesprung: Der Fuchs springt hoch in die Luft und landet mit den Vorderpfoten dort, wo die Maus ist [[wrb 286, 289]]
 
 ## Bücher und Medien
 - *Frederick* (Leo Lionni) – Vorrat sammeln

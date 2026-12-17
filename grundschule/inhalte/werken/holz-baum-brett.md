@@ -113,10 +113,43 @@ Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark,
 - **Fordern:** Darrdichte-Tabelle lesen, Holzwerkstoffe untersuchen, Recherche zur Holzindustrie in Thüringen (MB).
 
 ## Wortschatz
-- Vollholz: gewachsenes Holz aus einem Stück
-- Hartholz, Weichholz: Einteilung nach der Dichte
-- Furnier: sehr dünne Holzschicht
-- Sperrholz: über Kreuz verleimte Furnierlagen
-- Maserung: Zeichnung im Holz
-- quellen, schwinden: dicker werden, schrumpfen
-- Sägewerk: Betrieb, in dem Stämme zersägt werden
+### Wald und Holzernte
+- nachhaltig: dem Wald wird nur so viel Holz entnommen, wie auch wieder nachwächst [[wf 17]]
+- der Förster: kümmert sich um den Wald, seine Pflanzen und Tiere; wählt in seinem Revier die zu fällenden Bäume aus und muss Forstwirtschaft studieren [[wf 76]]
+- das Revier: Gebiet, in dem Forstleute ihre Aufgaben haben [[wf 76]]
+- der Forstwirt: zuständig für die Waldarbeit: pflanzt junge Bäume, pflegt den Wald und fällt Bäume; trägt immer Schutzbekleidung [[wf 77]]
+- der Zukunftsbaum: schöner, schützenswerter Baum, der mit Punkt oder „Z“ markiert ist und noch wachsen soll [[wf 23]]
+- die Rückegasse: Fahrstreifen für die schweren Forstfahrzeuge; im Wald mit „R“ markiert [[wf 23]]
+- markieren: Forstleute kennzeichnen die Bäume, die entnommen werden sollen [[wf 84]]
+- fällen: Bäume mit der Motorsäge umlegen, Äste entfernen und den Stamm in Abschnitte trennen [[wf 84]]
+- der Harvester: Holzerntemaschine mit einem langen Säge-Greifarm [[wf 84]]
+- der Rückezug: auch Forwarder; bringt das Holz an den Waldweg und stapelt es dort auf [[wf 84]]
+- der Holzpolter: Holzstapel am Waldweg; Klettern darauf ist lebensgefährlich [[wf 84]]
+- das Sägewerk: Lastwagen holen das Holz am Waldweg ab und fahren es dorthin [[wf 84]]
+### Baum und Holz
+- der Jahresring: entsteht durch den jahreszeitlichen Wachstumsrhythmus; an ihm lässt sich ablesen, wie alt der Baum wurde [[wf 31]]
+- das Frühholz: im Frühjahr gebildeter, meist hellerer, größerer Teil eines Jahresrings [[wf 31]]
+- das Spätholz: dunklere, schmale Schicht, die zum Herbst hin entsteht [[wf 31]]
+- die Zellulose: Holzfasern, aus denen Papier besteht [[wf 78]]
+- die Fotosynthese: Aus Sonne, Wasser und Kohlendioxid erzeugen Bäume Sauerstoff und Zucker [[wf 82]]
+- das Kohlendioxid: wird im Holz als Kohlenstoff gespeichert [[wf 82]]
+- das Hartholz: Holz mit einer Darrdichte über 0,55 g/cm³ [[bnwdarr 1]]
+- das Weichholz: Holz mit einer Darrdichte unter 0,55 g/cm³; in der Grundschule wird überwiegend Weichholz bearbeitet [[bnwdarr 1]]
+- die Darrdichte: Dichte des völlig trockenen Holzes [[bnwdarr 1]]
+- quellen: Unterhalb des Fasersättigungspunkts (bei den meisten Holzarten um 30 % Holzfeuchte) kann Holz quellen [[urwfho 1]]
+- schwinden: Unterhalb des Fasersättigungspunkts (bei den meisten Holzarten um 30 % Holzfeuchte) kann Holz schwinden [[urwfho 1]]
+- die Nagelprobe: Nägel mit gleich vielen Hammerschlägen in verschiedene Hölzer schlagen und die Eindringtiefe vergleichen [[ohne Beleg]]
+- die Sägeprobe: Sägezüge zählen [[ohne Beleg]]
+### Holzwerkstoffe und Handelsformen
+- das Vollholz: Schnittholz aus dem Stamm [[ohne Beleg]]
+- das Schnittholz: im Sägewerk gehobeltes Holz [[ohne Beleg]]
+- das Furniersperrholz: mehrere Lagen Schälfurnier, deren Faserrichtung lagenweise um 90° verdreht ist; für den Werkunterricht gut geeignet [[urwfho 1]]
+- die Spanplatte: Holzwerkstoff aus kleineren, nicht ausgerichteten Spänen [[ohne Beleg]]
+- die OSB-Platte: Holzwerkstoff aus langen, ausgerichteten Spänen; Schnittkanten rau, Splittergefahr hoch [[urwfho 1]]
+- die Holzfaserplatte: Holzwerkstoff aus einzelnen Fasern, z. B. MDF und HDF [[ohne Beleg]]
+- das Brett: Schnittholz, 8–40 mm stark und 80–300 mm breit [[urwfho 1]]
+- die Bohle: Schnittholz, mindestens 40 mm stark und breiter als doppelt so stark [[urwfho 1]]
+- das Kantholz: Schnittholz, mindestens 60 mm breit, Höhe mindestens so groß wie die Breite [[urwfho 1]]
+- die Latte: Schnittholz, höchstens 40 mm breit und 80 mm hoch [[urwfho 1]]
+- der Tischler: auch Schreiner; Holzberuf [[ohne Beleg]]
+- der Zimmerer: Holzberuf [[ohne Beleg]]

@@ -153,16 +153,29 @@ Ein Beet in Felder teilen, einzeichnen, was in jedem Feld wächst, und ausrechne
 - **Sicherheit:** Der Bau eines Hochbeets verlangt einen mehrstündigen Arbeitseinsatz mit mehreren erwachsenen Helferinnen und Helfern. [[lkb 70]] Elektrische Sägen (außer Stich- und Dekupiersäge) dürfen Schülerinnen und Schüler nicht bedienen; Akkubohrschrauber sieht die Richtlinie erst ab Klasse 5/6 unter Aufsicht vor. [[risu 47–48]]
 
 ## Wortschatz
-- Urban Gardening: Gärtnern in der Stadt, oft in Kisten und Behältern
-- Pflanzgefäß: Behälter, in dem eine Pflanze wächst
-- Hochbeet: erhöhtes Beet mit Holz- oder Steinwänden
-- Staunässe: Wasser, das nicht abfließen kann
-- Drainage: wasserdurchlässige Schicht am Topfboden
-- Substrat: Erde zum Pflanzen
-- Setzkartoffel: Kartoffel, die zum Pflanzen gedacht ist
-- Anhäufeln: Erde um die Pflanze aufhäufen
-- vortreiben: Triebe an einem warmen, hellen Ort wachsen lassen
-- Kübelpflanze: Pflanze aus warmen Ländern, die im Topf wächst und frostfrei überwintert
-- Pflanzquadrat: Feld in einem Beet mit festgelegter Zahl von Pflanzen
-- Untersetzer: Schale unter dem Topf
-- Gießdienst: Gruppe, die in den Ferien gießt
+### Gärtnern ohne Garten
+- das Urban Gardening: liegt im Trend; blühende Gärten entstehen an eher lebensfeindlichen Orten, Ausgedientes wird wiederverwendet [[lkb 69]] {bild: schulgarten/ohnegarten/kistengaerten.webp}
+- das Pflanzgefäß: Pflanzgefäße in jeder Form und Größe lassen sich bepflanzen, zum Beispiel eine Radieschenkiste [[mat 2.3]]
+- die Kübelpflanze: stammt aus wärmeren Regionen, in denen Frost die Ausnahme ist; muss bei uns frostfrei, aber hell überwintern [[lkb 73]]
+- das Hochbeet: das größte Element (XL) für das Gärtnern ohne Garten; kann auf versiegelten Flächen stehen und ist auch für Menschen im Rollstuhl gut zugänglich {bild: schulgarten/ohnegarten/hochbeet.webp} [[lkb 70–72]]
+- das Mini-Hochbeet: für den Fall, dass für einen richtigen Garten kein Platz ist; aus Brettern und Vierkanthölzern gebaut [[mat 2.4]]
+- das Pflanzquadrat: Beim Beet wie ein Schachbrett teilt man die Fläche mit Schnur in Felder von 25 cm Kantenlänge [[mat 2.5]]
+- das Palettenbeet: 6 Europaletten, ohne Abstände zwischen den Brettern der Oberseite, an den Ecken und mit Lochband zusammengeschraubt [[lkb 70–72]]
+- das Hügelbeet: wie ein Hochbeet eine Kombination aus Kompost und Beet [[lkb 70–72]]
+- die Schichtung: unten grober Gehölzschnitt, in der Mitte grobe Gartenabfälle mit Rohkompost, oben Gartenerde und Reifkompost [[lkb 70–72]] {bild: schulgarten/ohnegarten/hochbeet-schichten.webp}
+### Bepflanzen und Gießen
+- die Staunässe: Die meisten Pflanzen vertragen sie nicht, sondern brauchen gute Belüftung der Wurzeln [[lkb 74]]
+- die Drainage: unten in den Topf kommt zur Drainage und Durchlüftung eine Schicht wasserdurchlässiges Material, z. B. Holzhäcksel [[lkb 74]]
+- die Tonscherbe: damit deckt man einzelne Löcher ab, so fließt Wasser ab, aber keine Erde heraus [[lkb 74]]
+- das Pflanzsubstrat: kommt auf die Drainage, so viel, dass der Ballen oben mit dem Topfrand abschließt [[lkb 74]]
+- die Setzkartoffel: wird mittig in 15 cm hoch eingefüllte, gut gedüngte Erde gepflanzt [[lkb 74]]
+- anhäufeln: Erde wird über den Kartoffelpflanzen angehäuft, damit sich mehr Knollen bilden und kein Licht an sie kommt [[lkb 74]]
+- der Untersetzer: Bei langem Regen bekommen die meisten Pflanzen Sauerstoffmangel im Wurzelbereich und einen nicht umkehrbaren Wurzelschaden [[lkb 75]]
+- der Wurzelschaden: Pflanzen welken, obwohl sie im Wasser stehen [[lkb 75]]
+- der Gießdienst: wird organisiert, damit auch am Wochenende und in den Ferien gegossen wird [[lkb 75]]
+- das Bewässerungssystem: wird vorher gründlich getestet, z. B. Tröpfchenbewässerung [[lkb 75]]
+- der Wurzelballen: War er vollständig ausgetrocknet, stellt man den Topf 1–2 Stunden (nicht länger) ins Wasser [[lkb 76]]
+- überwintern: Kübelpflanzen frostfrei, aber hell, z. B. im hellen, wenig geheizten Treppenhaus [[lkb 73]]
+- das Kalthaus: Gärtnereien überwintern Kübelpflanzen dort frostfrei, aber hell [[lkb 73]]
+- die Orangerie: früher überwinterten klassische Kübelpflanzen frostfrei, aber hell in Orangerien [[lkb 73]]
+- das Säulenobst: Kennzeichnend ist eine schlanke und aufrechte Wuchsform [[gaf 37]]

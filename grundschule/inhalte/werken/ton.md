@@ -175,20 +175,45 @@ Die Handreichung aus Oberösterreich ist für das österreichische Pflichtfach *
 - vertiefend – Wie funktioniert ein Kugellager?
 
 ## Wortschatz
-- Ton: Erde aus winzigen Plättchen, die sich feucht formen lässt
-- Keramik: Dinge aus gebranntem Ton wie Blumentopf, Tasse, Ziegel
-- keramische Masse: fertig gemischter Ton für die Schule
-- Daumenschale: Schale, die mit dem Daumen aus einem Tonklumpen gedrückt wird
-- Wurst (Wulst): gerollter Tonstrang zum Aufbauen
-- anritzen, verstreichen: Teile so verbinden, dass sie halten
-- lederhart: halb getrocknet, noch etwas feucht
-- schrumpfen (schwinden): beim Trocknen kleiner werden
-- Brennofen: Ofen, in dem Ton sehr heiß gebrannt wird
-- Rohbrand (Schrühbrand): erster Brand
-- Glasur: glasartige Schicht, die die Poren schließt
-- Engobe: farbiger Tonbrei für die Oberfläche
-- Modellierholz: Holzwerkzeug zum Formen und Verzieren
-- Tonschneider: gespannter Draht zum Abschneiden
+### Werkstoff und Begriffe
+- der Ton: Die Plättchengestalt der kleinsten Teile ist entscheidend für das Verhalten; mit Hüllenwasser sind sie leicht gegeneinander verschieblich (plastischer Ton) [[dgk 7]]
+- der Lehm: Ton, der mit Sand oder Kies angereichert ist [[dgk 7]]
+- die Keramik: Begriff für Produkte aus Tonerde, die durch Feuer dauerhaft verfestigt werden [[dgk 5]]
+- das Hüllenwasser: Wasser, das die Tonplättchen wie eine Haut umgibt [[dgk 7]]
+- die Schamotte: gemahlenes Ziegelmehl; ein Magerungsmittel, das der Schrumpfung entgegenwirkt [[dgk 8]]
+- das Magerungsmittel: Sand oder Schamotte; es wirkt der Schrumpfung entgegen, mindert aber die Plastizität [[dgk 8]]
+- die keramische Masse: weitgehend homogenisiert und für den Fertigungsprozess optimiert; geliefert als Tonstränge oder Flüssigkeit [[dgk 9]]
+- das Terracotta: weiche und mit viel Magerungszusätzen stabilisierte Gegenstände, meist Gefäße [[dgk 8]]
+- das Steingut: weiche und poröse Gegenstände, z. B. Geschirre [[dgk 8]]
+- das Steinzeug: härtere und dichtere Gegenstände, z. B. Kanalisationsrohre [[dgk 8]]
+- das Porzellan: harte und dichte Gegenstände; wird erst ab 1250 °C gebrannt [[dgk 9]]
+### Formen und Verbinden
+- die Daumenschale: Ton wird als Klumpen in der Handfläche vom Daumen eingedrückt und in vielen kleinen Schritten schalenförmig aufgeweitet [[dgk 11]]
+- die Aufbaumethode: Ton wird zu etwa daumendicken Würsten gerollt, die mit einer Bodenscheibe und miteinander verstrichen werden [[dgk 11]]
+- die Wurst: etwa daumendicker Tonstrang bei der Aufbaumethode [[dgk 11]]
+- die Töpferscheibe: damit wird Ton frei geformt (gedreht); eine sehr anspruchsvolle Gestaltungsform [[dgk 11–12]]
+- garnieren: einen Henkel nach der Formgebung an den Körper applizieren [[dgk 14]]
+- anritzen: die Fläche, an der der Henkel angebracht wird, mit einer Gabel o. Ä. anritzen [[dgk 14]]
+- verstreichen: die Vorform des Henkels muss innig mit dem Grundkörper verstrichen werden [[dgk 14]]
+- das Gießen: Die flüssige Masse wird in eine Gipsform gegossen; der Gips entzieht ihr nach und nach das Wasser [[dgk 13]]
+### Werkzeuge
+- der Tonschneider: Draht mit ca. 1 mm Durchmesser und 50 cm Länge, an den Enden mit zwei Holzstückchen verdrillt, wird wie ein Messer durch den Tonklumpen geführt [[dgk 9]]
+- die Spanndrahtmethode: Abtrennen der Portionen von den Strängen mit dem gespannten Draht [[dgk 9]]
+- das Modellierholz: zum Modellieren erforderlich; in Schulen reicht ein Grundset [[dgk 20]]
+- das Modellierwerkzeug: Verwendungszweck: zur Bearbeitung von Ton [[swk 40]]
+- das Tonabscheidebecken: unter dem Wasserbecken; ohne es verstopft die Abflussleitung bald [[dgk 20]]
+### Trocknen und Brennen
+- der Grünling: noch lederharter, ausgeformter Rohling, der noch viel Wasser enthält [[dgk 16]]
+- lederhart: Die ausgeformten, noch lederharten Grünlinge enthalten viel Wasser [[dgk 16]]
+- trocknen: Das Wasser verflüchtigt sich; der Schwund kann bis zu 5 % der Masse betragen [[dgk 16]]
+- schrumpfen: Nach der Verdunstung des Wassers sind Formlinge leichter, spröder und in ihren Ausdehnungen geschrumpft [[dgk 8]]
+- die Engobe: Gemisch von Tonmehl und Farbkörpern, mit dem der lederharte Rohling bedeckt wird [[dgk 15]]
+- der Rohbrand: auch Schrühbrand; die trockenen Formlinge werden bei etwa 900 °C im Ofen verfestigt [[dgk 17]]
+- der Brennofen: muss in einem belüfteten Raum stehen; beim Brennen können gesundheitsschädliche Stoffe frei werden [[dgk 6]]
+- der Scherben: nach dem Rohbrand fest, stark Wasser saugend und noch nicht wasserdicht [[dgk 17]]
+- die Glasur: dient zum Abdichten und Verschönern des Scherbens und schließt die Poren [[dgk 18]]
+- der Glattbrand: Die Schmelztemperaturen müssen den Angaben auf der Glasurverpackung entnommen werden [[dgk 19]]
+- der Quarzfeinstaub: möglichst wenig entstehen lassen; nass reinigen, nicht trocken mit Besen oder Druckluft [[nepsi 3]]
 
 ## Bücher und Medien
 - DGUV Information 213-041 „Keramik – Ein Handbuch für Lehrkräfte“ ([PDF bei publikationen.dguv.de](https://publikationen.dguv.de/widgets/pdf/download/article/1398))

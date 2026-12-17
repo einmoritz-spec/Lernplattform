@@ -229,22 +229,52 @@ Blüten und Blätter einer Wasser- oder Uferpflanze mit der Handlupe (7–10-fac
 - **Sicherheit:** Nichts pflücken oder essen; Aufsicht am Wasser; giftige Pflanzen deutlich benennen. [[tpw 47]]
 
 ## Wortschatz
-- Röhricht: Streifen aus Schilf und ähnlichen Pflanzen am Ufer
-- Seggen: Gräser mit dreikantigem Stängel auf feuchtem Boden
-- Schwimmblattpflanze: Pflanze mit Blättern auf der Wasseroberfläche
-- Unterwasserpflanze: Pflanze, die ganz unter Wasser lebt
-- Bruchwald: nasser Wald am Ufer, vor allem aus Schwarz-Erlen
-- Aue: Land am Fluss, das bei Hochwasser überflutet wird
-- Pionierpflanze: Pflanze, die als Erste neue Flächen besiedelt
-- Ausläufer: Trieb, mit dem sich eine Pflanze ausbreitet
-- Winterknospe: Teil der Pflanze, der den Winter übersteht
-- amphibisch: im Wasser und an Land lebend
-- Moor: nasses Gebiet mit Torf
-- Torf: Boden aus abgestorbenen Moosen
-- Alge: einfache Wasserpflanze ohne echte Blüten
-- Wildgemüse: wild wachsende Pflanze, die man essen kann
-- eingeschleppt: vom Menschen aus anderen Ländern mitgebracht
-- geschützt: darf nicht gepflückt oder zerstört werden
+### Zonen und Lebensformen
+- der Pflanzengürtel: Am Rand nährstoffreicher Seen und Weiher folgen vom Land zum Wasser mehrere Pflanzengürtel [[tpw 15–16]] {bild: sachunterricht/gewaesser-tpw/wasserpflanzen/pflanzenzonen-teich.webp}
+- der Bruchwald: Schwarzerlen bilden den Wald am Rand, der sich zum Ufer hin zum Buschwald aus Faulbäumen und Weiden auflöst [[tpw 15–16]]
+- der Buschwald: Übergang zum Ufer mit Weiden und Faulbaum [[tpw 15–16]]
+- der Großseggengürtel: Seggen; Grundwasser hoch, der Boden kann aber monatelang trocken fallen [[tpw 15–16]]
+- der Röhrichtgürtel: Wechselwasserzone; Schilf bildet seewärts reine Bestände bis 1–2 m Wassertiefe [[tpw 15–16]]
+- die Schwimmblattzone: in ruhigen Buchten; in kleinen Weihern kann sie fast die ganze Wasserfläche bedecken [[tpw 15–16]]
+- der Unterwasserpflanzengürtel: Laichkräuter, Raues Hornblatt, Tausendblatt bis in 4–8 m Wassertiefe [[tpw 15–16]]
+- die Tiefenalgenzone: schließt sich in klaren, nährstoffarmen Seen mit großer Sichttiefe teilweise unter dem Unterwasserpflanzengürtel an [[tpw 15–16]]
+- die Schwimmblattpflanze: Pflanze, deren Blätter auf der Wasseroberfläche liegen [[tpw 256–297]]
+- die Unterwasserpflanze: Pflanze, die ganz unter Wasser lebt; die Blüten ragen oft aus dem Wasser [[tpw 256–297]]
+- die Wasserlinse: Entengrütze, Enten- und Gänsenahrung; die Wurzellose Zwerglinse gilt als kleinste Blütenpflanze der Welt [[tpw 258–259]] {bild: sachunterricht/tpw/pflanzen/kleine-wasserlinse.webp}
+- die Seerose: wurzelt im Schlamm, Blatt- und Blütenstiele bis 3 m – die längsten in der heimischen Pflanzenwelt [[tpw 270–271]] {bild: sachunterricht/tpw/pflanzen/weisse-seerose.webp}
+- der Schwimmfarn: frei treibender Farn mit wasserabstoßenden Härchen, auf denen sich Tropfen bilden [[tpw 294–295]]
+- die Krebsschere: im Sommer frei schwimmend, im Winter im Schlamm wurzelnd; steife, stachelige Blätter [[tpw 268–269]] {bild: sachunterricht/tpw/pflanzen/krebsschere.webp}
+- die Wasserpest: bildet Massenbestände; im 19. Jahrhundert aus Nordamerika eingeschleppt [[tpw 256–257]]
+- der Wasserschlauch: fleischfressend, mit Fangbläschen für Plankton [[tpw 280–281]]
+### Uferpflanzen
+- die Schwarz-Erle: bis 25 m, erträgt Überflutung und Staunässe, kalkmeidend; Kennart der Erlenbruchwälder [[tpw 244–245]] {bild: sachunterricht/tpw/pflanzen/schwarz-erle.webp}
+- die Silber-Weide: größte heimische Weide, Leitart der Weichholzaue [[tpw 244–245]]
+- die Weichholzaue: Auenwald, dessen Leitart die Silber-Weide ist [[tpw 244–245]]
+- die Aue: entsteht an Flussufern durch Überschwemmungen und nimmt bei Hochwasser die Fluten auf [[gwf 61]]
+- das Schilfrohr: 1–4 m, Haarkranz am Blattgrund, Rispe, kriechende Wurzelausläufer; Lebensraum für viele Vögel, Fische, Amphibien, Insekten [[tpw 248–255]] {bild: sachunterricht/tpw/pflanzen/schilfrohr.webp}
+- der Rohrkolben: braune Kolben; weiblicher Kolben unten, männlicher dünner darüber; Pionier an verlandenden Gewässern; Früchte mit Wollhaaren [[tpw 248–255]]
+- die Segge: Sauergras mit dreikantigem Stängel [[tpw 248–255]]
+- das Blatthäutchen: Das Rohr-Glanzgras hat Blatthäutchen statt Haarkranz [[tpw 248–255]]
+- der Haarkranz: Merkmal des Schilfs am Blattgrund [[tpw 248–255]]
+- das Wildgemüse: Brunnenkresse, Bachbunge und Bitteres Schaumkraut gelten im Buch als Wildgemüse [[tpw 270–271]]
+### Moor und Bach
+- das Torfmoos: dichte Polster; kann das 20-fache seines Trockengewichts an Wasser speichern und bildet im Hochmoor den Torf [[tpw 296–297]] {bild: sachunterricht/tpw/pflanzen/torfmoos.webp}
+- die Bulte: kleine Erhebung im Hochmoor, auf der Torfmoose wachsen [[tpw 22–23]]
+- die Schlenke: Vertiefung im Hochmoor, mit braunem Moorwasser gefüllt [[tpw 22–23]]
+- das Quellmoos: Unterwassermoos an Steinen in schnellen, kühlen Bächen; hält zeitweises Trockenfallen aus [[tpw 296–297]]
+- der Quelltuff: Moose, Algen und Bakterien entziehen an Kalkquellen dem Wasser Kohlendioxid und tragen zur Ablagerung bei [[tpw 27]]
+### Anpassungen
+- die Winterknospe: Überdauern des Winters, z. B. bei Vielwurzeliger Teichlinse und Tausendblatt [[tpw 244–297]]
+- die Überwinterungsknolle: Das Pfeilkraut hat walnussgroße Knollen zum Überdauern [[tpw 262–291]]
+- die Klettfrucht: Früchte mit Häkchen bleiben im Fell von Säugetieren hängen (Bach-Nelkenwurz) [[tpw 290–291]]
+### Algen, Gifte und Schutz
+- die Alge: Das Phytoplankton im See besteht aus ein- oder mehrzelligen Algen [[tpw 15]]
+- die Armleuchteralge: Grünalge mit quirlig abzweigenden Kurztrieben und wurzelähnlichen Fasern am Boden, von Flachwasser bis 20 m Tiefe [[tpw 296–297]]
+- die Algenblüte: Bei zu viel Nährstoffen kann es zu Algenblüten kommen [[tpw 10]]
+- der Wasserschierling: hochgiftig; schon wenige Gramm können tödlich sein; weiße Blüten in Dolden, riecht nach Sellerie [[tpw 276–277]] {bild: sachunterricht/tpw/pflanzen/wasserschierling.webp}
+- giftig: Weiße Seerose, Sumpf-Schwertlilie; schwach giftig: Gelbe Teichrose [[tpw 270–271]]
+- geschützt: Viele Pflanzen der Gewässer stehen unter Naturschutz; sie dürfen nicht gepflückt oder zerstört werden [[tpw 47]]
+- eingeschleppt: Drüsiges Springkraut, Kanadische Wasserpest und Kalmus stammen ursprünglich aus anderen Erdteilen [[tpw 286–287]]
 
 ## Bücher und Medien
 - NABU, BUND und Umweltzentren: Führungen zu Uferpflanzen und Gewässerlehrpfaden

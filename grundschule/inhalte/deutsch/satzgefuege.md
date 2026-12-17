@@ -84,8 +84,24 @@ Er wird mit denselben Fragewörtern eingeleitet wie die direkte Frage oder mit *
 - **Fordern:** Nebensatz voranstellen oder einschieben, Relativsätze, indirekte Fragen.
 
 ## Wortschatz
-- Hauptsatz: kann allein stehen
-- Nebensatz: braucht einen Hauptsatz, Verb am Ende
-- Satzgefüge: Hauptsatz + Nebensatz
-- Bindewort (Konjunktion): weil, dass, wenn, obwohl
-- Relativsatz: Nebensatz mit der, die, das
+### Satzformen
+- der einfache Satz: ist immer ein Hauptsatz [[gsg 114]]
+- der zusammengesetzte Satz: besteht aus zwei Hauptsätzen oder aus Hauptsatz und Nebensatz [[gsg 114]]
+- der Hauptsatz: kann allein stehen und hängt von keinem anderen Satz ab; die Verbform steht an zweiter Stelle [[gsg 115]]
+- der Nebensatz: kann nicht für sich allein stehen und ergibt nur mit einem Hauptsatz einen Sinn; die konjugierte Verbform steht am Ende [[gsg 116]]
+- das Satzgefüge: Verknüpfung eines Nebensatzes mit einem Hauptsatz durch ein Bindewort [[gsg 116]]
+- das Bindewort: Konjunktion; leitet einen Nebensatz ein, z. B. weil, obwohl, wenn, dass [[gsg 116]]
+- untergeordnet: Der Nebensatz ist dem Hauptsatz untergeordnet; er kann dahinter, davor oder eingeschoben stehen [[gsg 123]]
+### Bindewörter nach Inhalt
+- das Bindewort des Ortes: wo, woher, wohin; Ort, Richtung [[gsg 117–119]]
+- das Bindewort der Zeit: seit, als, nachdem, während, bevor [[gsg 117–119]]
+- das Bindewort des Grundes: weil, da; Grund oder Ursache [[gsg 117–119]]
+- das Bindewort der Art und Weise: wie, indem [[gsg 117–119]]
+- das Bindewort des Gegengrundes: obwohl, auch wenn; sagt, warum trotzdem etwas stattfindet [[gsg 117–119]]
+- das Bindewort des Zwecks: damit; Zweck oder Absicht [[gsg 117–119]]
+- das Bindewort der Folge: dass, sodass [[gsg 117–119]]
+- das Bindewort der Bedingung: falls, wenn, sofern [[gsg 117–119]]
+### Besondere Nebensätze
+- der Relativsatz: Nebensatz, der mit einem Relativpronomen (der, die, das) beginnt und sich auf ein Wort im Hauptsatz bezieht [[gsg 120]]
+- das Relativpronomen: bezügliches Fürwort; steht oft direkt hinter dem Wort, auf das es sich bezieht [[gsg 120]]
+- der indirekte Fragesatz: Nebensatz, der mit denselben Fragewörtern wie die direkte Frage oder mit ob eingeleitet wird und mit Punkt endet [[gsg 122]]

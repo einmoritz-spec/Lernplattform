@@ -177,21 +177,50 @@ Mit einem kleinen Spaten ein Loch graben und die Schichten betrachten: helle Sch
 - **Sicherheit:** Erwachsene begleiten; nur flache Uferstellen; passende Schuhe. [[tpw 46–48]]
 
 ## Wortschatz
-- Kescher: Fangnetz mit Stiel
-- Becherlupe: Becher mit Lupe im Deckel, um kleine Tiere genau anzusehen
-- Beobachtungsschale: flache Schale mit Wasser zum Ansehen von Wassertieren
-- Sitzwarte: Platz (Schilfhalm, Zweig), auf dem sich Libellen immer wieder niederlassen
-- Fernglas: Gerät, das Entferntes näher zeigt
-- Spektiv: Fernrohr mit sehr starker Vergrößerung
-- geschützt: darf nicht gepflückt, gefangen oder gestört werden
-- Schutzgebiet: Gebiet, in dem Tiere und Pflanzen besonders geschützt sind
-- Spülsaum: Streifen am Strand, in den das Meer Dinge anspült
-- Priel: Rinne im Watt, die bei Flut voll läuft
-- Tidenkalender (Gezeitenkalender): zeigt, wann Hoch- und Niedrigwasser ist
-- Schulp: innere Schale des Tintenfisches
-- Laichballen: Eipaket (z. B. der Wellhornschnecke)
-- Blattspreite, Blattrand, Blattstellung: Teile und Formen von Blättern
-- Blütenstand: Anordnung vieler Blüten an einem Stängel (z. B. Ähre, Traube, Rispe, Dolde)
+### Ausrüstung und Beobachten
+- der Kescher: Mit Sieb, Aquarienkescher oder kleinen Gefäßen fängt man die Tiere vorsichtig [[tpw 48]]
+- die Lupe: Hilfsmittel zum Entdecken, mit 7–10-facher Vergrößerung; die Handlupe zeigt Blüten und Blätter aus der Nähe [[tpw 46]]
+- die Becherlupe: Lupe, in die man Kleintiere aus dem Fang setzt, um sie zu betrachten [[tpw 48]]
+- die Beobachtungsschale: flache, mit Wasser gefüllte Schale für gefangene Tiere; weiße Schalen haben sich bewährt, weil sie guten Kontrast bieten [[tpw 48]]
+- das Fernglas: mit 8–10-facher Vergrößerung ideales Hilfsmittel, um scheue und geschützte Tiere aus großer Entfernung zu beobachten [[tpw 51]]
+- das Spektiv: Fernrohr mit 20–60-facher Vergrößerung; an Küsten und großen Seen sinnvoll, um sehr weit entfernte Wasservögel zu bestimmen [[tpw 51]]
+- die Polarisationsbrille: Brille, die die Spiegelung auf dem Wasser verringert und beim Beobachten von Fischen helfen kann [[tpw 47]]
+- die Sitzwarte: Schilfstängel, Binse oder Zweig, auf den sich Libellen immer wieder setzen [[tpw 47]]
+- die Beobachtungsstation: auch „Hide“ genannt; in Schutzgebieten kann man von dort Tiere beobachten, ohne sie im natürlichen Verhalten zu stören [[tpw 47]]
+- bestimmen: Pflanzen lassen sich meist gut bestimmen, ohne etwas auszureißen [[tpw 49]]
+- die Artenliste: entsteht aus Aufzeichnungen mit Notizblock oder Smartphone, zusammen mit Skizzen und Belegfotos [[tpw 48]]
+- tümpeln: Kleintiere im Bach, Tümpel, Teich und Weiher suchen und beobachten [[tpw 49]]
+- der Fangort: Stelle, an der man die Tiere gefangen hat; dort lässt man sie nach kurzer Beobachtung wieder frei [[tpw 48]]
+- die Insektenlarve: z. B. Köcherfliegen-, Eintagsfliegen- und Steinfliegenlarven; sie leben im Bach meist auf der Unterseite von Steinen [[tpw 49]]
+### Verhalten und Schutz
+- das Schutzgebiet: Dort dürfen die markierten Wege in der Regel nicht verlassen werden; Pflanzen pflücken und Tiere stören ist verboten [[tpw 46–48]]
+- streng geschützt: nicht pflücken, nicht zerstören, zum Beispiel Schwertlilien, Weiße Seerose, Teichrose und Seekanne [[tpw 49]]
+- der Naturschutz: Alle heimischen Amphibien und alle Libellenarten stehen darunter; man beobachtet sie aus sicherer Entfernung mit dem Fernglas [[tpw 48]]
+- die Strömung: darf man nie unterschätzen; selbst kleine Bäche können nach heftigem Regen sehr schnell ansteigen und reißend werden [[tpw 46–48]]
+- die Brut: Wasservögel niemals an ihren Nestern stören, sonst kann die Brut misslingen [[tpw 46–48]]
+- der Gezeitenkalender: wird nur an der Nordsee mitgenommen; die Zeiten stehen auf Tidenkalendern vor Ort [[tpw 46]]
+### Pflanzen am Wasser
+- das Schwimmblatt: Blatt mancher Wasserpflanzen, das sich deutlich von den Unterwasserblättern unterscheidet [[tpw 49]]
+- die Blütenkrone: kann glockig sein oder als Lippenblüte, Schmetterlingsblüte oder Rachenblüte vorkommen [[tpw 320–323]] {bild: sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-sprossaufbau-bluetenstaende.webp}
+- der Blütenstand: zum Beispiel Ähre, Traube, Rispe oder Dolde [[tpw 320–323]] {bild: sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-sprossaufbau-bluetenstaende.webp}
+- die Blattspreite: zum Beispiel unpaarig gefiedert, paarig gefiedert, doppelt gefiedert oder mit Ranken [[tpw 320–323]] {bild: sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-blattformen.webp}
+- der Blattrand: zum Beispiel ganzrandig, gesägt, doppelt gesägt, gezähnt, dornig gezähnt, gekerbt oder gebuchtet [[tpw 320–323]] {bild: sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-blattformen.webp}
+- die Blattstellung: gegenständig, gekreuzt gegenständig, wechselständig oder quirlständig [[tpw 320–323]] {bild: sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-blattformen.webp}
+### Vogel, Insekt und Schnecke
+- das Beinpaar: Ein Insekt hat 3 Beinpaare, also 6 Beine [[tpw 320–323]] {bild: sachunterricht/gewaesser-tpw/gewaesser-erkunden/insekt-aufbau.webp}
+- die Schallblase: bei rufenden Männchen von Fröschen im Fernglas zu sehen [[tpw 51]]
+### Watt und Strand
+- die Wattwanderung: wird an der ganzen Küste mit Führern angeboten; die günstigste Zeit ist etwa 2 Stunden vor Niedrigwasser, nie bei auflaufendem Wasser starten [[tpw 52–53]]
+- der Priel: Rinne im Watt; bei auflaufendem Wasser schneidet sie den Rückweg ab, bei ablaufendem kann man in die See hinausgerissen werden [[tpw 52–53]]
+- das Schlickwatt: zäh und klebrig; reiner Schlick hat keine Rippelmarken und ist bei Niedrigwasser an der glatten, glänzenden Oberfläche zu erkennen [[tpw 52–53]]
+- das Spatenloch: Mit einem kleinen Spaten sieht man die Schichtung des Bodens: oben eine helle, sauerstoffreichere Schicht, darunter ein weitgehend sauerstofffreier, schwarzer Untergrund [[tpw 52–53]]
+- die Lahnung: Hier sitzen, wie an Molen, Wellenbrechern und Pfählen, festgewachsene (sessile) Pflanzen und Tiere [[tpw 52–53]]
+- der Spülsaum: Streifen am Strand, in den das Meer Dinge anspült [[tpw 53]]
+- der Laichballen: auffälliger Ballen der Wellhornschnecke, den man am Strand findet [[tpw 53]]
+- die Nixentasche: angespülte Eihülle von Rochen und Haien [[tpw 53]]
+- der Schulp: innere Schale des Tintenfisches [[tpw 53]]
+- der Donnerkeil: versteinerter Schalenrest ausgestorbener Tintenfische (Belemnit) [[tpw 53]]
+- der Hühnergott: Feuerstein mit Loch [[tpw 53]]
 
 ## Bücher und Medien
 - BMLEH: *Entdecke das Wasser – Die kleine Gewässerfibel* (kostenlos)

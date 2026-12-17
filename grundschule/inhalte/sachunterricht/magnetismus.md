@@ -76,10 +76,27 @@ Magnet in verschiedener Entfernung zur Büroklammer: Wann zieht er an? Abstand m
 - **Sicherheit:** Magnete nie in Mund und Nase, Abstand zu Elektronik.
 
 ## Wortschatz
-- Magnet: Gegenstand, der Eisen anzieht
-- Pol: Ende eines Magneten, Nordpol oder Südpol
-- Kompass: zeigt die Himmelsrichtung Norden
-- magnetisieren: Zum Magneten machen
+### Magnete und ihre Kräfte
+- der Magnet: Körper, der Eisen, Stahl, Nickel und Kobalt anzieht [[ohne Beleg]]
+- der Dauermagnet: Magnet, der seine Wirkung behält; er kann auch Gegenstände wie eine Schere magnetisieren [[hart13 9]]
+- der Stabmagnet: Magnet in Stabform, bei dem die Wirkung an den Polen am größten ist [[hart13 11–12]]
+- der Hufeisenmagnet: Magnet in Hufeisenform, bei dem die Wirkung an den Polen am größten ist [[hart13 11–12]]
+- der Pol: Stelle am Magneten, an der die Kraft am stärksten ist [[hart13 11–12]]
+- der Nordpol: einer der zwei Pole eines Magneten [[ohne Beleg]]
+- der Südpol: einer der zwei Pole eines Magneten [[ohne Beleg]]
+- anziehen: ungleiche Pole ziehen sich an [[ohne Beleg]]
+- abstoßen: gleiche Pole stoßen sich ab [[ohne Beleg]]
+- magnetisch: von einem Magneten angezogen, z. B. Eisen, Stahl, Nickel und Kobalt; nicht jedes Metall ist magnetisch [[ohne Beleg]]
+- das Eisen: magnetischer Stoff; auch ein Eisenstab wird vom Magneten angezogen [[hart13 10–11]]
+- die Magnetkraft: Kraft des Magneten; sie wirkt durch Papier, Holz, Glas, Wasser und Kunststoff hindurch und nimmt mit dem Abstand ab [[ohne Beleg]]
+- der Eisenspan: kleines Eisenteilchen, mit dem die Wirkung des Magneten sichtbar gemacht werden kann [[hart13 11–12]]
+### Magnetisieren
+- magnetisieren: Eisenstücke zum Magneten machen, indem man mehrfach in eine Richtung mit einem Dauermagneten über sie streicht [[hart13 9]]
+- der Elektromagnet: Magnet, der mit Strom und Eisenkern entsteht [[ohne Beleg]]
+### Erde und Kompass
+- das Magnetfeld der Erde: die Erde ist wie ein riesiger Magnet [[ohne Beleg]]
+- der Kompass: Gerät mit Magnetnadel, die sich nach dem Magnetfeld der Erde ausrichtet und nach Norden zeigt [[ohne Beleg]]
+- die Kompassnadel: magnetisierte Nadel, die nach Norden zeigt [[ohne Beleg]]
 
 ## Bücher und Medien
 - Stiftung Kinder forschen: Forscherkarten Magnetismus

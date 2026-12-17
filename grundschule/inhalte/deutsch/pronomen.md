@@ -80,10 +80,21 @@ Das Anredepronomen **Sie** und das entsprechende Possessivpronomen **Ihr** werde
 - **Hinweis:** Deutsch als Zweitsprache: Pronomen erfordern viel Übung (er/sie/es).
 
 ## Wortschatz
-- Pronomen: Fürwort
-- Personalpronomen: ich, du, er, sie, es, wir, ihr, sie
-- Possessivpronomen: besitzanzeigend (mein, dein)
-- Höflichkeitsform: Sie
+### Pronomen
+- das Pronomen: Fürwort; mit ihm ersetzt man schon genannte Nomen [[gsg 50–53]]
+- das Personalpronomen: persönliches Fürwort (ich, du, er, sie, es, wir, ihr, sie); steht für eine Person, die von sich spricht, angesprochen wird oder über die gesprochen wird [[gsg 50–53]]
+- das Possessivpronomen: besitzanzeigendes Fürwort (mein, dein, sein, ihr, unser, euer, ihr); drückt aus, wem etwas oder zu wem jemand gehört [[gsg 54]]
+- das Demonstrativpronomen: hinweisendes Fürwort; man zeigt damit auf etwas oder weist auf etwas Gesagtes hin (dieser, der, jener) [[gsg 58]]
+- das Fragepronomen: wer (Person), was (Sache), welcher, welche, welches [[gsg 110]]
+- das Relativpronomen: bezügliches Fürwort (der, die, das); leitet einen Relativsatz ein und bezieht sich auf ein Wort im Hauptsatz [[gsg 120]]
+- das Anredepronomen: Sie (Höflichkeitsform); wird mit seinen gebeugten Formen großgeschrieben [[rdrreg 101]]
+### Verwendung und Form
+- die 1. Person: die Person, die von sich spricht [[gsg 50–53]]
+- die 2. Person: die Person, die angesprochen wird [[gsg 50–53]]
+- die 3. Person: die Person, über die gesprochen wird [[gsg 50–53]]
+- der Begleiter: Das Possessivpronomen (und das Demonstrativpronomen) steht meist vor einem Nomen [[gsg 56]]
+- der Stellvertreter: Das Possessivpronomen kann auch für ein Nomen stehen: Es ist meiner [[gsg 57]]
+- deklinieren: beugen; Possessiv- und Demonstrativpronomen richten sich im Singular und Plural, im Geschlecht und im Fall nach dem Nomen [[gsg 56]]
 
 ## Bücher und Medien
 - ANTON-App: Pronomen

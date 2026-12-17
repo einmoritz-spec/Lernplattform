@@ -68,12 +68,23 @@ Im abgedunkelten Raum mit Taschenlampe verschiedene Stoffe (dunkel, hell, Reflek
 - **Hinweis:** Übungen im echten Verkehr mit Begleitung; unterschiedliche Schulwege berücksichtigen.
 
 ## Wortschatz
-- Bordsteinkante: Rand des Gehwegs
-- Zebrastreifen: Fußgängerüberweg
-- Reflektor: wirft Licht zurück
-- toter Winkel: Bereich, den ein Fahrer nicht sieht
-- Gefahrenstelle: Ort mit hohem Unfallrisiko
-- Laufbus: Gruppe, die gemeinsam zur Schule geht
+### Der Schulweg
+- der Schulweg: wird vorher mehrfach geübt, am besten vor Ort mit den Eltern; gewählt wird der sicherste, nicht der kürzeste Weg [[ohne Beleg]]
+- der Schulwegplan: zeigt sichere Übergänge [[ohne Beleg]]
+- die Gefahrenstelle: Beim Schulwegplan werden Gefahrenstellen markiert [[ohne Beleg]]
+- der Laufbus: besser als das Elterntaxi, das Chaos vor der Schule erzeugt [[ohne Beleg]]
+- das Elterntaxi: Viele Eltern fahren ihre Kinder mit dem Auto, das erzeugt Chaos vor der Schule [[ohne Beleg]]
+### Regeln für Fußgänger
+- der Gehweg: Hier geht man möglichst weit von der Fahrbahn entfernt [[ohne Beleg]]
+- die Bordsteinkante: Hier bleibt man stehen und schaut links – rechts – links, bevor man die Straße überquert [[ohne Beleg]]
+- die Ampel: bei Grün gehen, auch dann nach links und rechts schauen [[ohne Beleg]]
+- der Zebrastreifen: warten, Blickkontakt zum Fahrer [[ohne Beleg]]
+- der Bahnübergang: bei Blinklicht und geschlossener Schranke warten [[ohne Beleg]]
+### Sichtbarkeit und Gefahren
+- der Reflektor: Mit Reflektoren sieht ein Autofahrer Kinder nachts aus über 100 m, in dunkler Kleidung erst aus ca. 25 m [[ohne Beleg]]
+- die Warnweste: macht Kinder sichtbar, ebenso helle Kleidung und Leuchtstreifen am Ranzen [[ohne Beleg]]
+- der tote Winkel: Lkw-Fahrer können Kinder neben und vor dem Fahrzeug nicht sehen; nie direkt neben einem abbiegenden Lkw stehen [[ohne Beleg]]
+- die Ablenkung: Handy, Kopfhörer, Spielen und Reden lenken im Straßenverkehr gefährlich ab [[ohne Beleg]]
 
 ## Bücher und Medien
 - Deutsche Verkehrswacht: Materialien für die Grundschule

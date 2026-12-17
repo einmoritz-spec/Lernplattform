@@ -82,13 +82,26 @@ Mit Kescher über die Wiese streifen (10 Züge), Tiere in Becherlupen betrachten
 - **Sicherheit:** Zecken, Stiche, Allergien, Handschuhe bei Brennnesseln.
 
 ## Wortschatz
-- Lebensgemeinschaft: Pflanzen und Tiere, die zusammen leben
-- Insekt: Tier mit 6 Beinen
-- mähen: Gras abschneiden
-- Fettwiese: Nährstoffreiche Wiese
-- Magerwiese: Nährstoffarme, artenreiche Wiese
-- Blüte: Teil der Pflanze zur Fortpflanzung
-- bestäuben: Pollen übertragen
+### Wiese und Stockwerke
+- die Wiese: artenreiche Wiesen entwickeln sich nur auf nährstoffarmen Böden; auf mineralstoffreichem Boden dominieren Löwenzahn und Gräser [[lkb 78]]
+- die Sukzession: natürliche Entwicklung, an deren Ende ohne Eingriffe des Menschen in Mitteleuropa ein Wald stünde [[lkb 133]]
+- die Lebensgemeinschaft: Pflanzen und Tiere, die zusammen leben; typische Lebensgemeinschaften brauchen passende Standortbedingungen [[lkb 12]]
+- die artenreiche Wiese: Wiese mit Pflanzen wie Flockenblume, Schafgarbe oder Wilde Möhre, auf der Insekten fast das ganze Jahr Nahrung finden [[bfp 15]]
+- die Kraut- und Grasschicht: Stockwerk der Wiese mit Heuschrecken, Käfern, Ameisen und Spinnen [[ohne Beleg]]
+- die Blütenschicht: Stockwerk der Wiese mit Bienen, Hummeln, Schmetterlingen und Schwebfliegen [[ohne Beleg]]
+- der Löwenzahn: Ein Löwenzahn ist eigentlich viele kleine Blüten in einem Körbchen [[ohne Beleg]]
+### Pflege und Wiesenarten
+- die Mahd: konsequentes, zweimal pro Jahr stattfindendes Mähen, bei dem das Heu entfernt wird [[lkb 78]]
+- ausmagern: Der Boden wird nährstoffärmer gemacht; es kann mehr als 10 Jahre dauern, bis sich die Artenvielfalt merklich erhöht [[lkb 78]]
+- die Blumenwiese: ein- bis zweischürige (ein- bis zweimal im Jahr gemähte) Wiese [[lkb 127]]
+- das Wiesenmähen: gehört im Bereich „Kulturlandschaft“ des Schulgartens zu den Pflegemaßnahmen [[lkb 127]]
+- die Streuobstwiese: Biotop im Schulgarten, das authentische Naturerfahrungen ermöglicht [[lkb 12]]
+- die Heuwiese: artenreiche Wiese, ein Biotop im Schulgarten [[lkb 12]]
+- das Biotop: gestaltete Fläche, die verantwortliche Pflege und Respekt für die dort lebenden Lebewesen erfordert [[lkb 12]]
+- der Rasen: Mit Krokussen, Gänseblümchen, Klee und Löwenzahn ernährt er Bienen [[bfp 15]]
+### Wiesenbewohner und Unterrichtsgang
+- die Zecke: beim Durchstreifen von Wiesen den ganzen Körper und die Kleidung gründlich danach absuchen [[nlgazk 1]]
+- der Unterrichtsgang: Lernen am originalen Objekt; gelenkt entdeckendes Lernen mit klaren Aufträgen [[kill09 98–99]]
 
 ## Bücher und Medien
 - *Was blüht denn da?* (Kosmos)

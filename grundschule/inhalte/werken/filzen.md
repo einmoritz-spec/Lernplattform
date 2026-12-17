@@ -65,8 +65,15 @@ Eine **Filznadel** hat abstehende **Widerhaken**. Die Kinder betrachten sie unte
 - **Fordern:** Flächen mit Motiven, Hohlformen über einer Schablone, Nadelfilzen (Kl. 3/4).
 
 ## Wortschatz
-- Filz: Stoff aus ineinander verhakten Wollhaaren
-- Märchenwolle / Kammzug: gekämmte, lockere Wolle zum Filzen
-- walken: kräftig reiben und rollen, damit der Filz fest wird
-- Filznadel: Nadel mit Widerhaken zum Trockenfilzen
-- schrumpfen: kleiner werden
+- filzen: aus Wolle eine Fläche herstellen; ein Verfahren der Lernaufgabe neben zupfen, drehen und rollen [[oot 34]]
+- schuppig: Die Außenschicht des Wollhaars ist schuppig [[pwwolle 1]]
+- gekräuselt: Das Wollhaar ist gekräuselt [[pwwolle 1]]
+- walken: die Fasern unter feuchter Wärme, Druck und Seife dicht verschlingen; beim Nassfilzen die Matte aufrollen und vor- und zurückrollen [[pwwolle 1]]
+- die Seifenlauge: heiße Seifenlösung, mit der die Wollfasern besprüht werden [[oot 34]]
+- die Noppenfolie: Unterlage für den Arbeitsplatz, auf die die Wollflocken fallen [[oot 34]]
+- das Nassfilzen: Wollflocken zupfen, mit warmem Seifenwasser beträufeln, reiben, walken und ausspülen [[ohne Beleg]]
+- die Fingerprobe: Lassen sich keine Fasern mehr abzupfen, ist der Filz fertig [[ohne Beleg]]
+- das Nadelfilzen: Trockenfilzen mit der Filznadel [[oot 47]]
+- die Filznadel: Nadel mit abstehenden Widerhaken [[isbfilz 1, 3, 4]]
+- der Widerhaken: abstehende Spitze der Filznadel; Unfallgefahr [[isbfilz 1, 3, 4]]
+- die Filzunterlage: Unterlage aus Schaumstoff beim Nadelfilzen [[oot 48]]

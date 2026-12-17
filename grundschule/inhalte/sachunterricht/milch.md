@@ -207,14 +207,65 @@ Blitzlicht mit Wort-Bildkarten [[mat mfj:wbk]] (jedes Kind wählt eine Karte und
 - **Fordern:** Zuckerwürfel aus der Nährwertangabe berechnen, Mengen im Rezept umrechnen, Milchlexikon aus allen Steckbriefen. [[mfj 18, 28, 34]]
 
 ## Wortschatz
-- Molkerei: Betrieb, in dem Milch verarbeitet wird
-- Molke: Flüssigkeit, die bei der Quarkherstellung übrig bleibt
-- pasteurisieren: kurz auf 72 bis 75 °C erhitzen
-- homogenisieren: Fetttröpfchen fein verteilen
-- H-Milch: ultrahocherhitzte, lange haltbare Milch
-- Laktose: Milchzucker
-- Kühlkette: Lebensmittel bleiben vom Erzeuger bis nach Hause gekühlt
-- Nudging: gewünschte Wahl leicht und verlockend machen
+### Milch und Ernährung
+- das Milchprodukt: Produkt aus Milch, z. B. Joghurt, Quark, Käse, Butter, Sahne [[mfj 23]] [[mfj 9]]
+- das Eiweiß: Nährstoff der Milch für Muskeln und Wachstum [[mfj 44]]
+- das Kalzium: Nährstoff der Milch für starke Knochen [[mfj 44]]
+- das Vitamin: Nährstoff der Milch, zum Denken und Sehen [[mfj 44]]
+- der Milchzucker (Laktose): Zucker, der von Natur aus in der Milch steckt (rund 4,8 g in 100 ml) [[mfj 29]]
+- der Milchbaustein: Portion in der Ernährungspyramide; die aktuelle Pyramide zeigt zwei Milchbausteine [[mfj 15]]
+- das Milchversteck: Speise, in der Milch steckt, z. B. Kräuterquark, Obstjoghurt, Ayran, Lassi [[mfj 19]]
+- die Milchportion: Menge Milchprodukt, die einem Milchbaustein entspricht [[mfj 19]]
+### Allergie und Unverträglichkeit
+- die Milcheiweißallergie: Reaktion des Körpers auf Eiweiße der Milch [[mfj 5]]
+- die Laktoseintoleranz: Unverträglichkeit, bei der das Enzym Laktase zur Spaltung des Milchzuckers ganz oder teilweise fehlt; keine Allergie [[mfj 5]]
+- die Laktase: Enzym, das den Milchzucker spaltet [[mfj 5]]
+- der Elternbrief: Brief, mit dem Allergien und Unverträglichkeiten vor Projektbeginn geklärt werden [[mfj 5]]
+### Von der Weide in den Kühlschrank
+- die Molkerei: Betrieb, in dem die Milch genau untersucht und weiterbehandelt wird; hier entstehen Butter, Sahne, Joghurt und Quark [[mfj 23]]
+- der Melkstand: Hier wird die Kuh gemolken [[mfj 23]]
+- der Milchtank: großer Behälter, in den die Milch automatisch fließt und dort gekühlt wird [[mfj 23]]
+- der Milchtankwagen: Fahrzeug, das die Milch vom Hof abholt [[mfj 23]]
+- der Kühlwagen: Fahrzeug, mit dem die Milch ins Geschäft kommt [[mfj 23]]
+- das Kraftfutter: Futter für Kühe, je nach Milchleistung 1 bis 8 kg am Tag [[mfj 23]]
+- die Silage: Futter für Kühe, 40 bis 60 kg pro Tag (bzw. Heu) [[mfj 23]]
+- der Laufstall: Stall, in dem sich die Rinder frei bewegen können [[laf 35]]
+- das Wiederkäuen: Rinder kauen das Futter ein zweites Mal, bevor es verdaut wird [[laf 35]]
+- der Pansen: Vormagen des Rindes mit vielen Mikroorganismen, die Pflanzenbestandteile abbauen [[laf 35]]
+- der Vormagen: Rinder haben drei Vormägen (Pansen, Netzmagen, Blättermagen) [[laf 35]]
+- der Drüsenmagen: der eigentliche Magen des Rindes [[laf 35]]
+### Milchsorten
+- die Rohmilch: unbehandelte Milch, nur ab Hof; vor dem Verzehr abkochen [[mfj 23]]
+- die Vorzugsmilch: abgepackte Rohmilch mit besonders strengen Hygienevorschriften [[mfj 23]]
+- die Frischmilch: pasteurisierte Milch, kurz auf 72 bis 75 °C erhitzt [[mfj 23]]
+- die ESL-Milch: länger frische Milch, kurz auf mindestens 85 bis 127 °C erhitzt [[mfj 23]]
+- die H-Milch: ultrahocherhitzte Milch, kurz auf mindestens 135 bis 150 °C erhitzt [[mfj 23]]
+- die Vollmilch: Milch mit mindestens 3,5 % Fett [[mfj 23]]
+- die fettarme Milch: teilentrahmte Milch mit 1,5 bis 1,8 % Fett [[mfj 23]]
+- die Magermilch: entrahmte Milch mit höchstens 0,5 % Fett [[mfj 23]]
+- die Bio-Milch: Milch nach den Regeln der ökologischen Milchviehhaltung [[mfj 23]]
+- pasteurisieren: Milch kurz auf 72 bis 75 °C erhitzen [[mfj 23]]
+- homogenisieren: große Fetttropfen durch eine Düse drücken, damit sie klein und fein verteilt sind und die Milch nicht mehr aufrahmt [[mfj 48]]
+- das Mindesthaltbarkeitsdatum: gilt nur für die original verschlossene Packung; danach mit Nase und Zunge prüfen [[mfj 7]]
+### Quark, Joghurt, Käse und Butter
+- gerinnen: Milcheiweiß bildet durch Zitronensäure weiße Flocken [[mfj 27]]
+- der Quark: entsteht, wenn das Milcheiweiß gerinnt [[mfj 27]]
+- die Molke: Flüssigkeit, die bei der Quarkherstellung übrig bleibt [[mfj 27]]
+- die Milchsäurebakterie: Bakterie, die in der Industrie für Joghurt verwendet wird [[mfj 47]]
+- das Lab: Enzymgemisch für die Käseherstellung, dickt Milch ein [[mfj 9]]
+- das Sauermilchprodukt: mit Milchsäurebakterien und/oder Lab dick gelegtes Produkt [[mfj 9]]
+- der Frischkäse: Sammelbegriff für Käsesorten ohne Reifung [[mfj 9]]
+- der gereifte Käse: Käse, der nach der Herstellung reift [[mfj 9]]
+- die Butter: entsteht, wenn beim Schütteln der Sahne die Hülle der Fettkügelchen platzt und sich das Fett zusammenlagert [[mfj 37]]
+- die Buttermilch: Flüssigkeit, die bei der Butterherstellung übrig bleibt [[mfj 37]]
+- die Emulsion: fein verteiltes Gemisch aus Fett und Wasser, z. B. Sahne (Öl-in-Wasser) und Butter (Wasser-in-Öl) [[mfj 37]]
+### Zucker, Kakao und Werbung
+- der Zucker: Süße Milchprodukte enthalten 9 bis 18 % Zucker, pro Becher etwa 5 bis 7 Zuckerwürfel [[mfj 29]]
+- der Kakao: wächst an Bäumen; die Bohnen werden fermentiert und getrocknet; von Natur aus nicht süß [[mfj 30]]
+- fermentieren: Kakaobohnen werden mit dem Fruchtfleisch mehrere Tage fermentiert und dann in der Sonne getrocknet [[mfj 30]]
+- der faire Handel: sorgt für mehr Gerechtigkeit für arme Kakaobauern [[mfj 31]]
+- die Werbung: Kindermilchprodukte locken mit bunten Verpackungen, lustigen Namen und Zugaben [[mfj 32]]
+- das Nudging: „Anstupsen“; erwünschte Produkte werden verführerisch gestaltet und leicht zugänglich platziert, ohne Zwang und Verbote [[mfj 33]]
 
 ## Bücher und Medien
 - BZfE: *Für Milchforscher und Joghurtdetektive* (15 Module, Klasse 1–4) – siehe Literatur (Heft lokal hinterlegen)

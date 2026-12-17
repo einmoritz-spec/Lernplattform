@@ -90,12 +90,44 @@ Zum Keimen brauchen die meisten Pflanzen Wasser, eine bestimmte Temperatur und L
 - **Fordern:** Keimprozente berechnen, Versuche planen und Kontrollen einbauen [[mat 5.1]].
 
 ## Wortschatz
-- keimen: aus dem Samen wächst eine neue Pflanze
-- Keimblätter: erste Blätter des Keimlings
-- pikieren: kleine Pflanzen einzeln umsetzen
-- Eisheilige: Tage Mitte Mai, danach kaum noch Frost
-- vereinzeln: Zu dichte Pflänzchen ausdünnen
-- Direktsaat: Säen ins Beet
-- Lichtkeimer: Samen, der Licht zum Keimen braucht
-- Keimrate: Anteil der gekeimten Samen
-
+### Samen und Keimung
+- der Same: enthält einen Embryo (ein Pflanzenkind), einen Nährstoffvorrat und eine Samenschale [[lkb 50–51]]
+- der Embryo: das Pflanzenkind im Samen; im trockenen Samen im Zustand ruhenden Lebens [[lkb 32–33]]
+- die Samenschale: Hülle des Samens, die aus den Hüllen der Samenanlage gebildet wurde [[lkb 50–51]]
+- der Nährstoffvorrat: Vorrat im Samen, aus dem sich zuerst die Grundorgane bilden [[lkb 32–33]]
+- keimen: dazu braucht der Samen Wasser, eine bestimmte Temperatur und Luftsauerstoff [[lkb 32–33]]
+- das Keimblatt: Anfassen darf man den Keimling nur am Keimblatt, nie am Stängel; ein abgerissenes Keimblatt kann die Pflanze ausgleichen [[lkb 34]]
+- die Wurzel: das Grundorgan, das sich beim Keimen zuerst bildet [[lkb 32–33]]
+- die Sprossachse: Grundorgan, das sich nach der Wurzel bildet [[lkb 32–33]]
+- die Autotrophie: Erst nach der Bildung von Wurzel, Sprossachse und Blättern ernährt sich die Pflanze selbst durch Fotosynthese [[lkb 32–33]]
+- der Lichtkeimer: Samen, der unbedeckt bleibt, z. B. Basilikum, Sellerie oder Männertreu [[lkb 32–33]]
+- der Dunkelkeimer: Samen, der mit Erde bedeckt wird; bei der Keimprobe kommt er ins Dunkle [[lkb 32–33]]
+- der Wärmekeimer: Es gibt Wärme- und Kältekeimer; Angaben dazu stehen auf den Samentüten [[lkb 32–33]]
+- der Kältekeimer: Es gibt Wärme- und Kältekeimer; Angaben dazu stehen auf den Samentüten [[lkb 32–33]]
+- die Keimprobe: 10 Samen auf feuchtem Zellstoff in einem Schälchen; nach ein bis zwei Wochen das Ergebnis notieren, z. B. 9/10 [[lkb 33]]
+- einjährig: durchläuft in einer Gartensaison den ganzen Weg vom Samen über Blüte und Frucht zum reifen Samen und wird jedes Jahr neu ausgesät [[lkb 32]]
+- die Samentüte: darauf steht die Kulturdauer, ebenso Aussaattechnik und Abstände [[lkb 32]]
+### Aussaat und Anzucht
+- die Aussaat: den Aussaatzeitpunkt wählt man nach dem gewünschten Blüh- oder Erntezeitpunkt [[lkb 32]]
+- säen: Samen in die Erde bringen, nicht zu dicht [[lkb 33]]
+- die Aussaaterde: dient den Keimpflanzen zur Verankerung und Wasserversorgung; mineralstoffarm, torffreie Erde bevorzugen [[lkb 33]]
+- die Vorkultur: Anzucht im Klassenzimmer, dort lassen sich Keimung und Wachstum direkt beobachten [[lkb 33]]
+- die Verfrühung: Im Klassenzimmer blühen und reifen die Pflanzen früher [[lkb 33]]
+- die Anzucht: Aussaat von Tomaten, Zucchini oder einjährigen Blumen ab Ende Februar, Anfang März [[gaf 43]]
+- das Kleinklima: Gefäße im Kleingewächshaus, unter Frischhaltefolie oder in einer Plastiktüte; das Substrat darf nicht austrocknen [[lkb 33]]
+- das Frühbeet: der Frühbeetkasten hilft, das Gartenjahr zu verlängern und frostige Nächte zu überbrücken [[gaf 18, 41]]
+- die Reihensaat: Rille entlang einer Pflanzschnur ziehen, große Samen einzeln hineinlegen, kleine aus der Tüte streuen [[lkb 36]]
+- die Lochsaat: große Samen einzeln in einer Reihe mit dem Daumen etwa doppelt so tief wie dick eindrücken, Loch schließen [[lkb 36]]
+- die Horstsaat: 3–4 Samen in ein Pflanzloch, z. B. Bohnen, Gurken [[lkb 36]]
+- die Breitsaat: breit ausstreuen und leicht unterharken; v. a. für Gründüngung und Grasmischungen [[lkb 36]]
+- das Saatband: ein Saatband aus Toilettenpapier legt die Abstände der Samen im Beet fest [[mat 1.11]]
+- das Schild: pro Topf mit Pflanze, Aussaatdatum und eigenem Namen; im Freiland ein wetterfestes Schild mit Datum [[lkb 33]]
+### Pikieren, Auspflanzen, Abhärten
+- pikieren: im Vier-Blatt-Stadium die Pflanzen einzeln in größere Gefäße setzen, weil sie mehr Platz und Mineralstoffe brauchen [[lkb 34]]
+- das Pikierholz: damit bereitet man das Pflanzloch vor und lockert die Pflanzen durch seitliches Einstechen [[lkb 34]]
+- vereinzeln: z. B. bei Radieschen ca. alle 4 cm ein Pflänzchen stehen lassen [[mat 5.3]]
+- angießen: Pflanze ins Pflanzloch senken, Erde andrücken und direkt am Stängel gießen, damit die Wurzeln sofort Wasser finden [[lkb 35]]
+- abhärten: vier bis acht Wochen vor dem Auspflanzen an einen frostfreien, vor direkter Sonne geschützten Ort stellen [[lkb 35]]
+- auspflanzen: Jungpflanze in ein Loch in der Größe des Wurzelballens setzen, Ballen bündig mit der Beetfläche, Erde andrücken [[lkb 36]]
+- der Wurzelballen: Loch in der Größe des Wurzelballens graben; der Ballen schließt bündig mit der Beetfläche ab [[lkb 36]]
+- die Eisheilige: ab 15. Mai dürfen frostempfindliche Pflanzen ins Freiland [[lkb 35]]

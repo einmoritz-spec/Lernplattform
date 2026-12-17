@@ -72,12 +72,34 @@ Mit Fingern am Kniegelenk Kniescheibe, Gelenkspalt und Bewegung spüren; Knie be
 - **Hinweis:** Kinder mit Einschränkungen (Rollstuhl, Prothese) einbeziehen und Vielfalt thematisieren.
 
 ## Wortschatz
-- Skelett: Gesamtheit der Knochen
-- Gelenk: bewegliche Verbindung von Knochen
-- Beuger, Strecker: Muskelpaar
-- Wirbelsäule: Rückgrat
-- Muskel: Gewebe, das Bewegungen auslöst
-- Gegenspieler: Muskeln, die gegensätzlich arbeiten
+### Skelett und Knochen
+- das Skelett: Gesamtheit der Knochen; es stützt den Körper, schützt Organe und ermöglicht zusammen mit den Muskeln Bewegung [[ohne Beleg]] {bild: sachunterricht/skelett.svg}
+- der Knochen: lebendig, wächst, heilt nach einem Bruch und bildet im Mark Blutzellen; ein Erwachsener hat rund 206 [[ohne Beleg]]
+- der Schädel: schützt das Gehirn [[ohne Beleg]]
+- die Wirbelsäule: besteht aus 33 Wirbeln, ist doppelt-S-förmig, schützt das Rückenmark und federt Stöße ab [[ohne Beleg]]
+- die Rippe: schützt Herz und Lunge [[ohne Beleg]]
+- der Oberschenkelknochen: der längste und stärkste Knochen [[ohne Beleg]]
+### Gelenke
+- das Gelenk: bewegliche Verbindung zwischen Knochen [[ohne Beleg]]
+- das Kugelgelenk: Gelenk, das Bewegung in viele Richtungen erlaubt (Schulter, Hüfte) [[ohne Beleg]]
+- das Scharniergelenk: Gelenk, das sich wie eine Tür bewegt (Ellenbogen, Knie, Finger) [[ohne Beleg]]
+- das Drehgelenk: Gelenk am Hals [[ohne Beleg]]
+- das Sattelgelenk: Gelenk am Daumen [[ohne Beleg]]
+- der Knorpel: schützt die Knochenenden [[ohne Beleg]]
+- die Gelenkschmiere: verringert die Reibung im Gelenk [[ohne Beleg]]
+- das Band: hält Gelenke stabil [[ohne Beleg]]
+### Muskeln und Bewegung
+- der Muskel: bewegt Knochen durch Zusammenziehen; Muskeln können nur ziehen, nicht drücken [[ohne Beleg]]
+- der Beuger: Muskel, der ein Gelenk beugt (Bizeps beugt den Arm) [[ohne Beleg]]
+- der Strecker: Muskel, der ein Gelenk streckt (Trizeps streckt den Arm) [[ohne Beleg]]
+- der Gegenspieler: Muskeln, die gegensätzlich arbeiten, wie Beuger und Strecker [[ohne Beleg]]
+- der Herzmuskel: Muskel, der ohne unseren Willen arbeitet [[ohne Beleg]]
+- die glatten Muskeln: Muskeln, die ohne unseren Willen arbeiten (Darm) [[ohne Beleg]]
+### Gesund bleiben
+- das Aufwärmen: beim Sport [[ohne Beleg]]
+- das Dehnen: beim Sport [[ohne Beleg]]
+- die Sitzhaltung: gute Haltung und Pausen vom Sitzen erhalten den Rücken gesund [[ohne Beleg]]
+- die Schutzkleidung: Helm und Knieschoner [[ohne Beleg]]
 
 ## Bücher und Medien
 - Checker Tobi: Der Knochen-Check

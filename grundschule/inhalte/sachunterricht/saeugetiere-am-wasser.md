@@ -137,20 +137,38 @@ Am Gewässer nach angefressenen Schneckenschalen, Fischgräten (Wasserspitzmaus)
 - **Fordern:** Tabelle Biber/Bisam/Nutria selbst aufstellen; Robben nach Nasenlöchern bestimmen; Meer- und Süßwassertiere gruppieren.
 
 ## Wortschatz
-- Nagetier: Tier mit meißelförmigen Schneidezähnen (Biber; auch Bisam und Nutria gehören dazu)
-- Kelle: der breite, flache Schwanz des Bibers
-- Biberburg: Wohnbau des Bibers, Eingang unter Wasser
-- Damm: Bauwerk des Bibers, das den Wasserstand reguliert
-- eingeschleppte Art: Tier, das ursprünglich nicht bei uns lebte und vom Menschen hierhergebracht wurde (Bisam, Nutria)
-- Schwimmhäute: Haut zwischen den Zehen, hilft beim Schwimmen
-- Marder: Raubtiergruppe mit kurzen Beinen (Fischotter, Iltis)
-- Spitzmaus: kleines Säugetier mit rüsselartiger Schnauze, das Kleintiere frisst
-- Winterschlaf: mehrmonatige Ruhezeit im Winter
-- Ultraschall: sehr hoher Ton, den wir nicht hören
-- Wochenstube: Gruppe von Fledermausweibchen mit Jungen
-- Robbe: Raubtier im Meer mit Flossen (Seehund, Kegelrobbe)
-- Heuler: junger Seehund, der nach der Mutter ruft
-- Blasloch: Atemöffnung der Wale
+### Nagetiere
+- das Nagetier: Biber, Bisam, Nutria; der Biber hat meißelförmige Schneidezähne [[tpw 56–57]]
+- der Biber: 80–100 cm langes Nagetier mit dunkelbraunem Fell, Schwimmhäuten an den Hinterfüßen und breitem, flachem Schwanz [[tpw 56–57]]
+- die Kelle: breiter, flacher Schwanz des Bibers [[tpw 56–57]]
+- der Damm: Mit Dämmen reguliert der Biber den Wasserstand, sodass er seine Futterplätze schwimmend erreicht [[tpw 56–57]]
+- die Biberburg: Der unter Wasser liegende Eingang fällt nie trocken [[tpw 56–57]]
+- der Flussbaumeister: Biber gestalten die Landschaft nach ihren Bedürfnissen um [[tpw 56–57]]
+- der Auwald: Lebensraum des Bibers an Bächen und Flüssen [[tpw 56–57]]
+- der Bisam (die Bisamratte): 30–40 cm lang, Schwanz seitlich zusammengedrückt; keine Ratte, sondern eine Wühlmaus [[tpw 56–57]]
+- die Nutria (der Sumpfbiber): 45–65 cm lang, Schwanz drehrund; lange Grannenhaare, orangerote Nagezähne [[tpw 56–57]]
+- die Wanderratte: frisst alles, lebt in Familienverbänden und stammt ursprünglich aus Ostasien [[tpw 58–59]]
+- die Schermaus: Wühlmaus, die weit verzweigte Gangsysteme baut und maulwurfähnliche Erdhaufen aufwirft [[tpw 58–59]]
+- die Wühlmaus: zu ihr gehört der Bisam [[tpw 56–57]]
+- die eingeführte Tierart: Bisam und Nutria stammen nicht aus Europa und leben erst seit einiger Zeit bei uns [[tpw 56–57]]
+### Marder, Spitzmaus und Fledermaus
+- der Marder: der Fischotter ist ein kurzbeiniges Marder-Tier [[tpw 60–61]]
+- der Fischotter: 60–95 cm langes Marder-Tier mit Schwimmhäuten zwischen den Zehen; geschickter Fischjäger [[tpw 60–61]]
+- der Waldiltis (Iltis): marderartiges Raubtier mit weißer Gesichtsmaske; markiert sein Revier mit Urin und Drüsensekret [[tpw 60–61]]
+- die Wasserspitzmaus: größte europäische Spitzmaus mit Schwimmborsten an Schwanzunterseite und Hinterfüßen [[tpw 58–59]]
+- die Schwimmborste: Borste an der Schwanzunterseite und den Hinterfüßen der Wasserspitzmaus [[tpw 58–59]]
+- die Wasserfledermaus: jagt dicht über dem Wasser in Dämmerung und Nacht [[tpw 60–61]]
+- der Ortungsruf: Mit Ortungsrufen im Ultraschallbereich findet die Wasserfledermaus ihre Beute [[tpw 60–61]]
+- die Wochenstube: Gruppe mit 20–50 Weibchen oder mehr, in der die Wasserfledermaus ihre Jungen zur Welt bringt [[tpw 60–61]]
+- der Winterschlaf: Die Wasserfledermaus hält mehrere Monate Winterschlaf in frostgeschützten Höhlen und Spalten [[tpw 60–61]]
+### Meer
+- der Seehund: Nasenlöcher V-förmig; ruht oft in Gruppen auf Sandbänken [[tpw 62–63]]
+- die Kegelrobbe: kegelförmiger Kopf, Nasenlöcher parallel; größtes Raubtier Deutschlands [[tpw 62–63]]
+- der Heuler: junger Seehund, der heulend ruft, wenn er seine Mutter sucht [[tpw 62–63]]
+- der Schweinswal: kleinster heimischer Wal mit dreieckiger Rückenflosse [[tpw 62–63]]
+- das Blasloch: Der Schweinswal muss regelmäßig zum Atmen an die Oberfläche [[tpw 62–63]]
+### Anpassungen
+- die Schwimmhaut: bei Biber, Bisam und Nutria an den Hinterfüßen, beim Fischotter zwischen den Zehen [[tpw 56–63]]
 
 ## Bücher und Medien
 - BMLEH: *Entdecke das Wasser – Die kleine Gewässerfibel* (kostenlos)

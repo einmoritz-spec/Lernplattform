@@ -119,12 +119,45 @@ Jeder Versuch braucht eine **Kontrolle**: Soll geprüft werden, ob Pflanzen Dün
 - **Fordern:** eigenen Versuch mit Kontrolle planen und auswerten. [[lkb 148]]
 
 ## Wortschatz
-- Vermutung: Was man glaubt, was passieren wird
-- Kontrolle: Vergleichspflanze, bei der nichts verändert wird
-- Langzeitbeobachtung: Beobachtung über Wochen oder Monate
-- Steckschild: kleines Schild im Beet
-- Steckbrief: kurze Beschreibung einer Pflanze oder eines Tieres
-- Grundorgane: Wurzel, Sprossachse und Blatt
-- Sprossspitze: oberstes Ende des Triebs
-- Staude: mehrjährige krautige Pflanze
-- phänologische Jahreszeit: Jahreszeit, die man an der Natur erkennt
+### Forschen
+- das Beobachten: Erkenntnisse gewinnt man durch Beobachten, Vergleichen und Experimentieren [[lkb 148]]
+- das Experimentieren: Erkenntnisse gewinnt man durch Beobachten, Vergleichen und Experimentieren [[lkb 148]]
+- die Vermutung: auch Hypothese; z. B. „Dann bilden sich mehr Knospen und neue Blüten.“ [[lkb 148]]
+- die Kontrolle: Bei einer Pflanze entfernt man die verwelkten Blüten, bei der anderen nicht; alles andere bleibt gleich [[lkb 148]]
+- die Standardisierung: Das größte Problem im Garten; nur ein Faktor darf verändert werden, alle anderen bleiben gleich [[lkb 149–150]]
+- die Auswertung: Dazu gehört auch eine Fehlerdiskussion [[lkb 148]]
+- der Steckling: durch Stecklinge vermehrte Pflanzen sind genetisch identisch und für Versuche besonders geeignet [[lkb 149–150]]
+- die Circumnutation: Windepflanzen (Bohne, Hopfen) lassen ihre Spitze kreisen und finden eine Stütze [[lkb 149]]
+### Pflanzen kennen und ordnen
+- die Biodiversität: biologische Vielfalt; zeigt sich in der Vielfalt der Ökosysteme, der Arten und der Gene [[lkb 144–146]]
+- die Systematik: befasst sich mit Einteilung, Benennung und Identifizierung der Lebewesen [[lkb 144–146]]
+- die Taxonomie: die Einteilung der Lebewesen [[lkb 144–146]]
+- die Nomenklatur: die Benennung der Lebewesen [[lkb 144–146]]
+- die Art: Gruppe von Organismen, die untereinander kreuzbar sind und fruchtbare Nachkommen erzeugen [[lkb 144–146]]
+- die Gattung: bei wissenschaftlichen Artnamen groß geschrieben, die Art klein, z. B. Rosa canina [[lkb 144–146]]
+- die Sorte: bezeichnet Züchtungen [[lkb 144–146]]
+- die Lebensform: Ordnung nach der Lage der Überwinterungsknospen, z. B. nach Raunkiaer [[lkb 144–146]]
+- die Lebensdauer: gärtnerisch wichtige Einteilung in Einjährige, Zweijährige, Stauden, Sträucher und Bäume [[lkb 144–146]]
+- der Strauch: ausdauerndes Gehölz ohne Stamm [[lkb 144–146]]
+- der Baum: ausdauerndes Gehölz mit Stamm, „Grundgerüst“ des Gartens [[lkb 144–146]]
+- die Staude: mehrjährige krautige Pflanze, im Frühjahr oder Herbst gesetzt, überdauert viele Jahre [[lkb 144–146]]
+- die Grundorgane: Pflanzen haben die Grundorgane Sprossachse, Wurzel und Blatt [[lkb 146]]
+- die Sprossachse: Grundorgan der Pflanze; Gurken bilden aus dem Spross Wurzeln [[lkb 146]]
+- die Rosette: beim Salat sitzt die Sprossspitze bodennah in der Mitte der Rosette; er darf nicht zu tief gesetzt werden, sonst fault er [[lkb 146]]
+- die Sprossspitze: dort entstehen die meisten Wuchsstoffe; sie unterdrücken die Seitentriebe [[lkb 146–147]]
+- das Phytohormon: Pflanzenhormone (Wuchs- und Hemmstoffe) steuern das Wachstum [[lkb 146–147]]
+- das Auxin: Wuchsstoff, der an der Sprossspitze entsteht [[lkb 146–147]]
+- die Apikaldominanz: Die Wuchsstoffe der Sprossspitze unterdrücken die Seitentriebe [[lkb 146–147]]
+- sich verzweigen: Schneidet man die Spitze ab, bilden die tieferen Seitenknospen vermehrt Auxin, und die Pflanze verzweigt sich [[lkb 146–147]]
+### Schilder
+- das Steckschild: Jede Aussaat bekommt ein Schild, damit man den Überblick behält und weiß, wo gegossen werden muss [[lkb 142–144]] {bild: schulgarten/sinne/steckschild-kapuzinerkresse.webp}
+- das Beetschild: Selbst gestaltete Schilder erleichtern die Identifikation mit dem Stück Erde, für das die Kinder Verantwortung übernommen haben [[lkb 142–144]] {bild: schulgarten/sinne/beetschild-kinder.webp}
+- der Steckbrief: Schilder mit Biologie und Verwendung als Nutz- oder Heilpflanze, so wird nach und nach der ganze Garten lesbar [[lkb 142–144]]
+- laminieren: Die Folie muss das Papier an allen Seiten 0,5–1 cm überragen, damit ein wasserdichter Rand entsteht [[lkb 142–144]]
+### Wetter und Klima
+- das Klima: die in einer Region in einem Zeitraum typischerweise auftretenden meteorologischen Erscheinungen; es bestimmt die Auswahl von Arten und Sorten [[lkb 147]]
+- das Wetter: die kurzfristigen Erscheinungen; sie bestimmen z. B. den Zeitpunkt von Aussaat und Pflanzung [[lkb 147]]
+- die Phänologie: jahreszeitliche Blühfolge und Entwicklung der Pflanzen [[lkb 147]]
+- die phänologische Leitphase: die Blüte bestimmter Wildpflanzen; dient als Zeitgeber für die Gartenarbeit [[lkb 147]]
+- die phänologische Jahreszeit: kann erheblich von den kalendarischen abweichen; tritt von Süden nach Norden und vom Flachland ins Gebirge immer später ein [[lkb 147]]
+- die Jahresuhr: des Deutschen Wetterdienstes, z. B. Vorfrühling – Haselblüte, Erstfrühling – Forsythienblüte [[lkb 147]] {bild: schulgarten/jahr/phaenologische-jahresuhr.webp}

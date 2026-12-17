@@ -194,12 +194,56 @@ Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselst
 - **Fordern:** maßstabsgetreue Zeichnung des Klassenzimmers auf Millimeterpapier mit Fluchtwegen; brennbare Flüssigkeiten (nur die Dämpfe brennen); Funktionsweise des Rauchwarnmelders.
 
 ## Wortschatz
-- Verbrennungsdreieck: brennbares Material, Sauerstoff, Zündtemperatur
-- Zündtemperatur: Temperatur, ab der ein Stoff zu brennen beginnt
-- Rauchwarnmelder: Gerät, das bei Rauch selbst Alarm gibt
-- Fluchtweg, Sammelstelle, Rettungszeichen
-- Notruf, fünf W, Leitstelle
-- Retten, Löschen, Bergen, Schützen
+### Feuer und Verbrennung
+- das Feuer: erkennbar an Licht, Wärme und stofflicher Umwandlung; es ist Freund und Feind zugleich [[lfr 17]]
+- die Verbrennung: Vorgang, bei dem ein Feuer brennt, wenn alle Voraussetzungen erfüllt sind [[lfr 16, 43–44]]
+- das Verbrennungsdreieck: brennbares Material, Sauerstoff und Zündtemperatur; in der Mitte steht das richtige Mengenverhältnis [[lfr 16, 43–44]]
+- das brennbare Material: Stoff, der brennen kann; wie leicht er brennt, hängt vom Stoff und seiner Form ab [[lfr 41–42]]
+- der Sauerstoff: Bestandteil der Luft, den die Flamme braucht; die Kerze erlischt, wenn der Anteil von 21 % auf ca. 16 % gesunken ist [[lfr 50–52]]
+- die Zündtemperatur: Temperatur, die ein Stoff zum Brennen braucht, auch Entzündungstemperatur [[lfr 16, 43–44]]
+- das Mengenverhältnis: richtiges Verhältnis von brennbarem Material und Sauerstoff, steht in der Mitte des Verbrennungsdreiecks [[lfr 16, 43–44]]
+- die stoffliche Umwandlung: Erscheinungsform des Feuers: Asche, Brandflecken, Rauch und giftige Gase [[lfr 17]]
+- die brennbare Flüssigkeit: bei ihr brennen nur die Dämpfe; kaltes Benzin brennt, kaltes Dieselöl erst erwärmt [[lfr 58–59]]
+### Löschen
+- löschen: eine der drei Grundvoraussetzungen wegnehmen, dann geht das Feuer aus [[lfr 44]]
+- das Ersticken: Löschen durch Wegnehmen der Luft, z. B. Glas über die Kerze oder Deckel auf den Topf [[lfr 44]]
+- das Entfernen: Löschen durch Wegnehmen des Stoffes [[lfr 44]]
+- das Kühlen: Löschen durch Senken der Temperatur [[lfr 44]]
+- das Kohlenstoffdioxid: löscht die Kerzenflamme, weil es die Luft verdrängt [[lfr 53–55]]
+- das Löschmittel: Wasser für Holz, Schaum oder Pulver für Benzin, Löschgas (Kohlendioxid) bei Elektroanlagen [[lfr 163]]
+- die Fettexplosion: tritt auf, wenn ein Fettbrand mit Wasser gelöscht wird; Richtig: einen Deckel auf den Topf geben [[lfr 45]]
+- die Feuersäule: steigt bei der Fettexplosion aus Fetttröpfchen und erhitzter Luft auf und formt sich zu einem Pilz [[lfr 45]]
+- das Lagerfeuer: sicher auf einem sicheren Platz, mit Steinen umrandet, trockenem Holz in der Mitte und einem Eimer Wasser [[lfr 46–47]]
+### Gefahren und Brandfall
+- der Brandrauch: gefährlicher als das Feuer; viele Brandopfer sterben an den giftigen Rauchgasen [[lfr 80]]
+- das Kohlenmonoxid: entsteht bei unvollständiger Verbrennung; farblos, geruchlos, geschmacklos und schon in geringsten Mengen lebensgefährlich [[lfr 66]]
+- der CO-Warnmelder: spezielles Gerät, das vor Kohlenmonoxid schützt [[lfr 66]]
+- die Waldbrandgefahr: bei langer Trockenheit und hohen Temperaturen; der Deutsche Wetterdienst gibt einen Waldbrand-Gefahrenindex mit fünf Stufen heraus [[lfr 67]]
+- der Fluchtweg: schneller und sicherer Weg ins Freie; vorher schauen, ob er rauchfrei ist [[lfr 102]]
+- kriechen: verrauchte Räume kriechend verlassen, weil unten am Boden die Luft länger gut bleibt [[lfr 81]]
+- die Sammelstelle: Ort, an dem sich alle nach dem Alarm treffen und jemand die Vollzähligkeit feststellt [[lfr 83]]
+- der Probealarm: vorgeschriebene Übung, damit alle das Gebäude im Ernstfall geordnet verlassen [[lfr 81]]
+- das Rettungszeichen: grünes Zeichen für Notausgang und Rettungsweg, Richtungspfeile, Notruftelefon und Sammelstelle [[lfr 82]]
+- das Brandschutzzeichen: rotes Zeichen für Feuerlöscher, Löschschlauch, Handfeuermelder [[lfr 86]]
+- der Handfeuermelder: roter Melder, der Räumungsalarm und Leitstelle alarmiert [[lfr 147]]
+- der Rauchwarnmelder: gibt bei Rauch selbst einen Alarmton ab; er funktioniert mit Licht und gehört an die Decke von Schlafräumen, Kinderzimmern und Fluren [[lfr 84]]
+- die Brandmeldeanlage: in Schulen und öffentlichen Gebäuden mit den Rauchmeldern verbunden [[lfr 84]]
+### Notruf und Warnung
+- der Notruf: Anruf bei der europaweit gültigen Nummer 112 für Feuerwehr und Rettungsdienst [[lfr 142–143]]
+- die fünf W: Wer meldet? Wo ist es passiert? Was ist passiert? Wie viele sind betroffen? Warten auf Rückfragen! [[lfr 142–143]]
+- die Leitstelle: nimmt den Notruf an, stellt Rückfragen und löst den Alarm aus [[lfr 146]]
+- die Alarmzeit: Zeit vom Notruf bis zur Ankunft der Feuerwehr am Ort des Geschehens [[lfr 147]]
+- die Sirene: dreimal an- und abschwellender Ton alarmiert die Feuerwehr; einminütiger Heulton warnt, einminütiger gleichbleibender Ton entwarnt [[lfr 148]]
+- der Warntag: bundesweit am zweiten Donnerstag im September; dabei wird die Warnung geprobt [[lfr 149]]
+- der Warnmix: Warnung über möglichst viele Wege, z. B. Sirenen, Cell Broadcast, Warn-Apps, Radio und Fernsehen [[lfr 149]]
+### Die Feuerwehr
+- die Feuerwehr: Pflichtaufgabe jeder Gemeinde für den vorbeugenden und abwehrenden Brandschutz [[lfr 162]]
+- retten: Menschen und Tiere in Not, z. B. Eingeschlossene oder Eingeklemmte [[lfr 163]]
+- schützen: Sachgüter, Gesundheit und Umwelt, z. B. bei Öl auf der Straße oder Hochwasser [[lfr 163]]
+- bergen: wenn keine Lebensgefahr besteht, z. B. ein umgestürzter Lkw [[lfr 163]]
+- die Freiwillige Feuerwehr: arbeitet ehrenamtlich, also unbezahlt [[lfr 162]]
+- die Berufsfeuerwehr: hauptamtlich, in 24-Stunden-Schichten, in Städten über 100.000 Einwohner [[lfr 164]]
+- die Werkfeuerwehr: in großen Betrieben mit erhöhtem Gefahrenpotenzial, z. B. Werften, Raffinerien, Flughäfen [[lfr 164]]
 
 ## Bücher und Medien
 - Landesfeuerwehrverband Bayern (Hrsg.): Alles über Feuer und Rauch – Brandschutzerziehung für Grund- und Förderschulen (Medienliste S. 193–195)

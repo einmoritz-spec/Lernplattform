@@ -240,20 +240,51 @@ Blütenstiel und Fruchtstiel vergleichen: Wohin wachsen sie?
 - **Sicherheit:** Am Teich nur mit Aufsicht arbeiten, Geländer und Flachwasserzone beachten. Elektrische Heckenschere und Sägearbeiten nur Erwachsene. Abgestorbene Bäume vom Gartenbauamt beurteilen lassen. [[lkb 79–84]]
 
 ## Wortschatz
-- Biotop: Lebensraum mit seinen Pflanzen und Tieren
-- Totholz: abgestorbenes Holz, in dem viele Lebewesen wohnen
-- Reisig: dünne Äste und Zweige
-- Folienteich: Teich mit einer Folie als Abdichtung
-- Kapillarsperre: Steinrand, der verhindert, dass Wasser aus dem Teich gesaugt wird
-- Flachwasserzone: flacher Bereich am Teichrand
-- Sumpfzone: feuchter Randbereich des Teichs
-- Tiefwasserzone: tiefster Bereich des Teichs
-- Verlandung: Teich füllt sich allmählich mit Pflanzenresten
-- Algenblüte: starke Vermehrung von Algen durch zu viele Mineralstoffe
-- Exuvie: leere Hülle einer Libellenlarve
-- Hecke: Reihe aus Sträuchern
-- auf den Stock setzen: Sträucher kniehoch abschneiden
-- Bienenweide: Pflanze, deren Blüten Bienen Nahrung geben
-- Trockenmauer: Mauer aus Steinen ohne Mörtel
-- Phototropismus: Wachstum zum Licht hin oder vom Licht weg
-- Magerart: Pflanze, die nährstoffarme Böden braucht
+### Biotope und Wiese
+- das Biotop: sekundärer, vom Menschen gestalteter Lebensraum; ökologisch gesehen ein kleines Ökosystem, das authentische Naturerfahrungen ermöglicht [[lkb 78]]
+- das Feuchtbiotop: z. B. Teiche und Bachläufe [[lkb 78]]
+- das Trockenbiotop: Trockenmauern sowie Kies- oder Sandstandorte [[lkb 78]]
+- die Streuobstwiese: eines der Beispiele für Biotope im Schulgarten [[lkb 78]]
+- die Sukzessionsfläche: Ruderal- oder Sukzessionsflächen dienen als Beobachtungs- und Experimentierräume [[lkb 78]]
+- die Blumenwiese: Artenreiche Wiesen entwickeln sich nur auf nährstoffarmen Böden [[lkb 78]]
+- abmagern: der Boden wird durch konsequente Mahd zweimal im Jahr abgemagert, bei der das Heu entfernt wird [[lkb 78]]
+- der Heudrusch: zusammengekehrtes Saatgut leer gewordener Heulager; eignet sich für die regionale Artenvielfalt [[lkb 78]]
+- der Erstbesiedler: einjährig, wie Klatschmohn, verschwindet später wieder [[lkb 78]]
+### Totholz
+- das Totholz: Abgestorbene Gehölze werden in kurzer Zeit von Pilzen und vielen Tieren besiedelt; über 1000 Käferarten sind davon abhängig [[lkb 79]] {bild: schulgarten/lebensraeume/totholz-mauerassel.webp}
+- das Reisig: Schnittgut, das in Gärten anfällt; wird im Randbereich von Hecken und Wiesen aufgestapelt [[lkb 79]]
+- der Reisighaufen: Perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel [[gaf 70]]
+- der Laubhaufen: Einfachstes und kostengünstigstes Winterquartier für Igel und Co. [[gaf 70]]
+### Teich
+- der Gartenteich: ein naturnah angelegter Teich bereichert die biologische Vielfalt und schafft Gelegenheit für erfahrungsbasiertes Lernen [[lkb 80]] {bild: schulgarten/lebensraeume/teichsteg.webp}
+- die Flachwasserzone: mindestens einen Meter ins Gewässer hineinreichend, zum Weg hin; dazu ein Geländer oder eine Absperrung [[lkb 80]]
+- die Sumpfzone: 0–30 cm [[lkb 81]]
+- die Tiefwasserzone: 80–100 cm [[lkb 81]]
+- das Teichprofil: Sumpfzone, Flachwasserzone und Tiefwasserzone [[lkb 81]] {bild: schulgarten/lebensraeume/teichprofil.webp}
+- die Mindesttiefe: 70 cm, damit auch in harten Wintern unter dem Eis ein Rückzugsraum bleibt [[lkb 80]]
+- die Teichfolie: mindestens 1 mm dick, aus Kautschuk oder PVC, auf Sand oder Teichvlies [[lkb 81]]
+- die Algenblüte: Überdüngung führt zu Algenblüte und Eutrophierung [[lkb 81]]
+- die Eutrophierung: entsteht durch Überdüngung, z. B. mit Gartenboden oder gedüngter Erde als Substrat [[lkb 81]]
+- der Sauerstoffmangel: entsteht am Grund, wenn totes Laub abgebaut wird; im schlimmsten Fall kippt das Gewässer um [[lkb 80]]
+- die Verlandung: Größere Teiche verlanden nicht gleich; Biomasse zu entfernen beugt der Verlandung vor [[lkb 80, 82]]
+- die Biomasse: Die Entfernung ist die wichtigste Pflegemaßnahme; Faustregel: jährlich die Hälfte entfernen [[lkb 82]]
+- die Alge: Im neuen Teich wachsen zuerst Algen: grüne Wasser, braune Überzüge auf Steinen, Algenwatten an der Oberfläche; das ist völlig normal [[lkb 82]]
+- der Kescher: mit Kescher oder Küchensieb vorsichtig zwischen den Wasserpflanzen und am Boden entlangstreifen [[mat 3.5]]
+- der Erfassungsbogen: darauf werden Name, Entwicklungsstadium und Anzahl sowie die Wassertemperatur notiert [[mat 3.5]]
+- die Exuvie: die Hülle einer schlüpfenden Libelle [[mat 3.6]]
+- der Laich: Der erste Laich im Frühjahr zeigt, dass sich die Geduld gelohnt hat [[lkb 84]]
+### Hecken und Gehölze
+- die Hecke: bietet Sichtschutz, dämpft etwas den Lärm, filtert Staub und hält Wind ab [[lkb 84]]
+- die Schnitthecke: z. B. Hainbuche, Liguster, Feldahorn; braucht regelmäßige Pflege; vom 1. März bis 30. September kein Schnitt [[lkb 84]]
+- die naturgewachsene Hecke: braucht weniger Pflege; etwa alle 10 Jahre werden die Sträucher „auf den Stock gesetzt“ [[lkb 84]]
+- auf den Stock setzen: Sträucher etwa kniehoch (60–90 cm) abschneiden; der Stock treibt aus schlafenden Knospen mehrfach aus [[lkb 84]]
+- das Wildobst: Wildformen von Obst wie Wildbirne, Wildapfel, Vogelkirsche; dazu Gehölze mit essbaren Früchten wie Kornelkirsche, Sanddorn und Holunder [[lkb 85]]
+- der Gehölzpfad: Markante Bäume und Sträucher werden beschildert; die Artenkenntnis verbessert sich [[lkb 85]]
+### Trockenbiotope
+- die ökologische Angepasstheit: Organismen an extremen Standorten brauchen besondere Merkmale, um dort zu (über)leben [[lkb 87]]
+- die Trockenmauer: Man verwendet heimische Gesteine (Bruchsteine); in die Fugen pflanzt man z. B. Thymian und Hauswurzarten [[lkb 87–89]] {bild: schulgarten/lebensraeume/trockenmauer-zimbelkraut.webp}
+- der Phototropismus: Beim Zimbelkraut richten sich die Blüten zum Licht (positiv), die Fruchtstiele wachsen vom Licht weg (negativ) [[lkb 87–89]] {bild: schulgarten/lebensraeume/zimbelkraut-fruchtstiel.webp}
+- das Piché-Evaporimeter: Das Wasser verdunstet von einer Pappscheibe, die Wassermenge im Glasröhrchen sinkt [[lkb 87–89]] {bild: schulgarten/lebensraeume/evaporimeter.webp}
+- das Kalkschotterbeet: Hier siedeln sich konkurrenzschwache, oft gefährdete Magerarten an [[lkb 89–90]] {bild: schulgarten/lebensraeume/kalkschotterbeet.webp}
+- die Magerart: konkurrenzschwach, oft gefährdet; siedelt sich im Kalkschotterbeet an [[lkb 89–90]]
+- das Anpassungsmerkmal: besondere Wuchsformen, starke Behaarung oder Wachsschichten [[lkb 89–90]]
