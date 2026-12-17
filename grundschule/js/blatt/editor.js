@@ -2279,7 +2279,10 @@ function minBruch(b) {
   const key = JSON.stringify({ ...b, bf: 0, br: 0, pos: 0, nz: 0 }) + "|" + cw + (doc.s.schrift || "") + (doc.s.groesse || "");
   if (minCache.has(key)) return minCache.get(key);
   const c0 = AB.ctxBasis(doc, false), eigen = AB.skFaktor(b);
-  const gut = f => { const w = (cw + ABSTAND) * f - ABSTAND, bb = { ...b, bf: f }; delete bb.br; const r = AB.rendere(bb, AB.ctxBaustein(c0, bb, w), 1); return !r.eng && (!r.autoSk || r.autoSk / eigen >= MIN_SK - .001); };
+  const rnd = f => { const w = (cw + ABSTAND) * f - ABSTAND, bb = { ...b, bf: f }; delete bb.br; return AB.rendere(bb, AB.ctxBaustein(c0, bb, w), 1); };
+  // Bausteine, die ihre Schrift selbst verkleinern (z. B. Tabellen): höchstens etwas kleiner als bei halber Breite, Aufgabenstellung höchstens zweizeilig
+  const ref = AB.lesbarRef(rnd(.5)), refKopf = { ...ref, sk: 0, schrift: ref.schrift ? ref.schrift * .9 / .93 : null };
+  const gut = f => { const r = rnd(f); return !r.eng && (!r.autoSk || r.autoSk / eigen >= MIN_SK - .001) && AB.lesbarWie(r, refKopf, 2); };
   let f = .15;
   if (!gut(.15)) { let lo = .15, hi = 1; if (!gut(1)) hi = 1; else { for (let i = 0; i < 7; i++) { const m = (lo + hi) / 2; if (gut(m)) hi = m; else lo = m; } } f = Math.ceil(hi * 100) / 100; }
   if (minCache.size > 300) minCache.clear();
@@ -2492,7 +2495,12 @@ function nebenPlan(reihe, neuB, pos, cw) {
   const A = ABSTAND, rund = f => Math.round(f * 1000) / 1000;
   const alte = reihe.map(id => doc.bs.find(b => b.id === id)).filter(Boolean);
   const c0 = AB.ctxBasis(doc, false);
-  const hoehe = (b, f) => { const w = f * (cw + A) - A, bb = { ...b, bf: f }; delete bb.br; const r = AB.rendere(bb, AB.ctxBaustein(c0, bb, w), 1); return r.eng ? Infinity : r.h + (r.autoSk && r.autoSk < .97 ? (1 - r.autoSk) * 80 : 0); };
+  const rnd = (b, f) => { const w = f * (cw + A) - A, bb = { ...b, bf: f }; delete bb.br; return AB.rendere(bb, AB.ctxBaustein(c0, bb, w), 1); };
+  // Bezug je Baustein: sein Aussehen bei gleichem Anteil an der Reihe (bzw. seiner jetzigen Breite) – kleiner werdende Schrift oder
+  // eine Aufgabenstellung, die Wort für Wort umbricht, kommt nicht in Frage
+  const gleich = 1 / (reihe.length + 1) - .002, refs = new Map();
+  const refVon = (b, f0) => { if (!refs.has(b)) refs.set(b, { ...AB.lesbarRef(rnd(b, f0)), f0 }); return refs.get(b); };
+  const hoehe = (b, f) => { const q = refVon(b, b === neuB ? gleich : Math.max(gleich, bruch(b))); if (f < q.f0 * .6 - .001) return Infinity; const r = rnd(b, f); return AB.lesbarWie(r, q) ? r.h : Infinity; };
   const minAlt = alte.map(b => Math.min(minBruch(b), bruch(b))), summeAlt = alte.reduce((a, b) => a + bruch(b), 0) || 1;
   const minNeu = neuB ? Math.max(.15, Math.min(.75, minBruch(neuB))) : .25;
   let best = null;
@@ -2500,6 +2508,7 @@ function nebenPlan(reihe, neuB, pos, cw) {
     const rest = 1 - f - .001, teile = alte.map(b => bruch(b) / summeAlt * rest);
     if (teile.some((t, i) => t < minAlt[i] - .005)) continue;
     const h = Math.max(neuB ? hoehe(neuB, f) : 0, ...alte.map((b, i) => hoehe(b, teile[i])));
+    if (!isFinite(h)) continue;
     if (!best || h < best.h - 1.5 || (Math.abs(h - best.h) <= 1.5 && h <= best.h + 1.5)) {
       if (!best || h < best.h - 1.5) best = { h, f, teile };
       else best = { h: Math.min(h, best.h), f, teile }; // gleich hoch: mehr Platz für den neuen
