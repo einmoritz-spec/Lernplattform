@@ -103,3 +103,17 @@ Für alle Fächer gleich (Studienseminar): Einstieg ≠ Begrüßungsritual/Stund
 - Rundgang (Burger-Menü) anpassen.
 
 Jede Etappe vor dem Push per Screenshot prüfen (Stunde ohne Thema, je Fach eine Stunde, Entwurf-Export).
+
+## Bausteine (Hilfswörter) – Prüfung am Original, 17. Dez. 2026
+
+Mockups 2 sind bei den Bausteinen noch nicht richtig. Befund (hsk-teilzielformulierungen S. 3–4 und operatoren-zielformulierung am Seitenbild geprüft, nicht am ausgelesenen Text):
+
+- Der ausgelesene Text vermischt die Spalten. Im Original stehen „Gemeinsamkeiten und Unterschiede“, „pro und contra“, „Vor- und Nachteile“, „gut betont“, „laut und deutlich unter Beachtung der Satzzeichen“, „im angemessenen Tempo“, „in unterschiedlicher Stimmlage“, „geordnet der Größe nach“ in der Spalte **Qualität**, nicht bei Inhalt. Bausteine nur nach dem Seitenbild erfassen.
+- Im Handout sind Einträge über zwei Anstriche gebrochen: „durch Linien miteinander / verbinden“, „nach Anweisung / ausführen“, „einordnen (in einen / Zusammenhang)“; „frei Hand“ und „mit Lineal / Dreieck“ stehen als eigene Anstriche unter „skizzieren“. Beim Erfassen zusammenführen und ihm zeigen (ist eine Deutung, kein Zitat).
+- Inhalts-Spalte = Beispiele aus verschiedenen Fächern (Laubbäume, Substantive, Grundaufgaben der Multiplikation mit 2, 4 und 8 …) – **nicht** als Chips anbieten; Inhalt kommt aus Thema/Lehrplan.
+- Die Liste ist fächergemischt (Vorlesen/Betonen = Deutsch, berechnen/abmessen = Mathe, experimentieren/protokollieren = HSK). Eine Zuordnung zu Fächern steht nicht im Handout → wäre eigene Sortierung; nur mit seiner Zustimmung, sonst ganze Liste je Komponente zum Aufklappen.
+- Erfurter Operatorenliste (16): Begriffsbestimmungen sind sprachbezogen („imitieren“, „mit- und nachsprechen“, „anwenden = schreibtechnische Besonderheiten beim Übertragen von Schriftsprache“). Nicht ungeprüft in Mathe/HSK als Erklärung zeigen; Begriffsbestimmung nur als Hover, wörtlich.
+- „alle 50 …“ im Mockup war nicht gezählt (Operatoren-Spalte hat rund 55 Einträge) – beim Bau zählen.
+- Erfundenes aus den Mockups raus: Platzhalter „z. B. sie die Wörter im Text markieren“, Hinweistext „besser z. B. markieren oder herausschreiben“, Kinderziel-Beispiele, Chip „SeKo“ (kommt in keiner Unterlage einzeln vor; belegt sind SaKo, MeKo, SeSoKo, SoKo). Platzhalter nur wörtlich aus den Seminar-Beispielen des jeweiligen Fachs.
+- Je Fach belegt: Mathe (Handout + Fachseminar), Deutsch (Handout + Startseminar), HSK (Folien, Beispiele, Leinefelde). **Nicht belegt: Schulgarten, Werken** – dort nur allgemeine Vorgaben + Lehrplan-Operatoren. Thillm-Heft Nr. 113 (vollständige Operatorenliste, in Ma- und De-Seminar genannt) fehlt im Repo.
+- Noch nicht als Mockup gezeigt: Teilziel-Dialog Deutsch (mit Lernbereich) und Mathe, Lernziel-Box HSK, Schulgarten, Werken.
