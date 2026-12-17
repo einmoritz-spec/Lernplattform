@@ -60,6 +60,10 @@ Was in **Klammern** steht, wird zuerst gerechnet. **Punkt vor Strich** bedeutet:
 ![Tauschaufgabe am Punktefeld](mathe/rechengesetze.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **„Das Ergebnis muss immer eine gerade Zahl sein.“** (Kl. 2): Ritualisierte „bunte Stunden“ mit „buntem Heft“: Kinder erfinden Aufgaben zu einer Zahl und sprechen über Strukturen. [[gm-87 12–15]]
+- **„Wir suchen nach den Partnern“** (Kl. 3–4): Ungleichungen mit Smileys als Variable mit der Methode Kärtchentisch lösen und passende Partner finden. [[gm-78 24–27]]
+
 ### Aus PIKAS [[pkarsv 29]]
 - **Entdeckerpäckchen:** Entdeckerpäckchen ermöglichen das Aufdecken von Mustern und Strukturen zwischen Aufgaben. Mit Hilfe von Forschermitteln können die Lernenden ihren Blick fokussiert auf Beziehungen zwischen Aufgaben richten, Entdeckungen hervorheben, die Veränderungen der Summanden beschreiben und die Auswirkung auf das Ergebnis begründen (6 + 1 = 7, 5 + 2 = 7, 4 + 3 = 7).
 - Gesetzmäßigkeiten aufdecken, z. B. das Konstanzgesetz in Aufgabenserien wie 10 + 2, 9 + 3, 8 + 4, …

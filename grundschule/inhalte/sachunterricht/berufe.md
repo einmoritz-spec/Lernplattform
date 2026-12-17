@@ -58,6 +58,9 @@ Mehr: [Landwirtschaft und Bauernhof](#/thema/sachunterricht/landwirtschaft).
 - **Berufe in unserem Viertel** (Kl. 3–4): Die Kinder besuchen Betriebe der Umgebung, führen Interviews, ordnen ihre Stichworte zu einem Schreibplan und verfassen informierende Texte über die Berufsbilder. [[gsm-2023-3 25–26]]
 - **Planspiel: Das Auto der Zukunft** (Kl. 3–4): Teams arbeiten wie in der „New Work“ eigenverantwortlich mit festen Rollen und regelmäßigen Absprachen an einem gemeinsamen Projekt und reflektieren danach ihre Teamarbeit. [[gsm-2023-3 13–15]]
 
+### Aus Grundschule Sachunterricht
+- **Was macht eigentlich eine Tierpflegerin?** (Kl. 3–4): Berufe im Zoo: Kinder lernen Berufe, Aufgaben und Tagesabläufe kennen, reflektieren artgerechte Haltung und erkennen den Wandel von Berufen durch Technik und KI. [[gs-106 12–21]]
+
 ### Weitere Ideen
 - **Berufe-Raten** mit Pantomime.
 - **Eltern-Berufe-Woche.**

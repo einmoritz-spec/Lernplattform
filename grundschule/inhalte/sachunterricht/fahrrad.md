@@ -51,6 +51,9 @@ Ein rohes Ei in einen „Helm“ aus Styropor- oder Schaumstoffschale packen und
 ### Aus dem Grundschulmagazin
 - **Werkstatt Mechanik am Fahrrad** (Kl. 3–4, begleitend zur Fahrradausbildung): In vier Einheiten erkunden die Kinder die eigene Kraft, Zahnrad und Getriebe, Drehrichtungen und das Kettengetriebe mit seiner Drehgeschwindigkeit – ausgehend vom Fahrradritzel. [[gsm-2023-6 26–27]]
 
+### Aus Grundschule Sachunterricht
+- **Unterwegs in die Zukunft** (Kl. 3–4): Mobilität: Kinder setzen sich kritisch mit der eigenen Mobilität und dem Straßenverkehr in der Schulumgebung auseinander, untersuchen Verkehrsmittel und historische Zukunftsvisionen und entwickeln eigene Ideen für den Verkehr der Zukunft. [[gs-96 8–14]]
+
 ### Weitere Ideen
 - **Fahrradparcours** auf dem Schulhof.
 - **Jugendverkehrsschule** mit der Polizei.

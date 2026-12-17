@@ -142,6 +142,9 @@ Die **Komma-trennt-Strategie** ist sehr intuitiv: Vor der Behandlung der Dezimal
 ### Aus dem Grundschulmagazin
 - **Downloadstreifen** (Kl. 4, im Anschluss an die Brüche): Wie viel einer App ist schon heruntergeladen? Der Downloadstreifen eignet sich besser als die Kreisdarstellung, die oft zur Hälfte für den Installationsprozess steht; Anteile lassen sich vergleichen. Zur Einführung der Größen B, KB und MB laden die Kinder unterschiedlich große Apps herunter und stoppen die Zeit – je kürzer die Downloadzeit, umso kleiner die Datenmenge. [[gsm-2024-2 35–36]]
 
+### Aus Grundschule Mathematik
+- **Wir teilen gerecht!** (Kl. 4–5): Grundvorstellung von Brüchen als Anteil eines Ganzen fördern. [[gm-82 28–31]]
+
 ### Weitere Ideen
 - **Pizza- und Kuchenbruchteile:** Papierkreise falten und Brüche zeigen. [[ohne Beleg]]
 - **Rezepte umrechnen:** Zutaten halbieren, Viertel nehmen, verdoppeln. [[ohne Beleg]]

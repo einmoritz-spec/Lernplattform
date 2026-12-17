@@ -52,6 +52,9 @@ Kinder vergleichen: Wo dürfen Menschen ihre Meinung sagen, wo nicht? Hinweis au
 - **Politisches in Erklärvideos ergründen** (Kl. 3–4): Erklärvideos lassen sich anhalten und wiederholen; die Kinder erschließen damit politische Begriffe im eigenen Tempo. [[gsm-2022-6 48]]
 - **Debattieren lernen:** siehe [Gespräche führen und Gesprächsregeln](#/thema/deutsch/gespraechsregeln). [[gsm-2024-1 7]]
 
+### Aus dem Fördermagazin
+- **Demokratie beginnt im Klassenraum**: Eigene Interessen wahrnehmen – andere Perspektiven berücksichtigen – gemeinsame Lösungen aushandeln. [[fm-2026-2 12–17]]
+
 ### Weitere Ideen
 - **Klassensprecherwahl** mit Wahlkabine und Urne.
 - **Besuch** im Rathaus oder Landtag.

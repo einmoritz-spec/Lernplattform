@@ -38,6 +38,21 @@ Schreiben im Netz (Chat, E-Mail, Blog) verlangt **Umgangsregeln** (Netiquette), 
 ### Aus dem Grundschulmagazin
 - **Zehn-Finger-Lehrgang mit Typewriter** (Kl. 2–4): Das Online-Lernprogramm typewriter.at führt ohne Installation in strukturierten Lektionen durch alle Tasten; das Basisprogramm umfasst ca. 6–8 Unterrichtsstunden, die Lehrkraft sieht die Lernstände. [[gsm-2024-5 16–17]]
 
+### Aus Grundschule Deutsch
+- **Am Tablet schreiben** (Kl. 1–6): Kinder gestalten ein digitales Beste-Texte-Buch: Sie nutzen digitale Werkzeuge für eigene Produkte, reflektieren das Tablet als Schreibwerkzeug und schreiben leserlich. Zeitbedarf: flexibel und wiederkehrend. [[gd-88 17–19]]
+- **„Mia hüpfte auf den Knöpfen“** (Kl. 2–4): Kinder schreiben mit der Schreibmaschine zu einem Schreibmaschinenbilderbuch; Haptik, Geräusche und Ästhetik der gedruckten Schrift laden zum Schreiben ein. [[gd-88 26–29]]
+- **Mehr als Tippen lernen** (Kl. 3–6): Tastaturschrift schafft Kapazitäten für höhere Schreibprozesse; der Beitrag zeigt, wie Tippen systematisch gelernt wird. [[gd-88 20–22]]
+- **Ich werde Autor:in** (Kl. 3–6): Ein Schreibportfolio als E-Book am Tablet macht Lernentwicklungen über Jahre sichtbar, fördert Motivation und gibt Lehrkräften am Übergang zur Sekundarstufe I Rückmeldung. [[gd-89 32–34]]
+- **Kurznachrichten im Deutschunterricht**: Apps und Kurznachrichten sind im Kinderzimmer angekommen und spielen auch im Deutschunterricht eine größere Rolle; das KMK-Strategiepapier „Bildung in der digitalen Welt“ fordert dies. [[gd-81 15–17]]
+
+### Aus dem Fördermagazin
+- **Fingerballett** (Kl. 1–4): Einfach auf einer Tastatur tippen? Gar nicht so einfach! [[fm-2025-1 7–11]]
+- **Orientierung im Tastaturdschungel** (ab Kl. 3): Eine wichtige Voraussetzung für das Erlernen des systematischen Zehn-Finger-Schreibens ist eine gute Orientierung auf der Tastatur. In der Unterrichtssequenz erforschen Schüler:innen verschiedene Tastaturen, reflektieren so ihren Aufbau und lernen dabei spielerisch etwas über die Struktur der deutschen Sprache. [[fm-2025-1 12–17]]
+- **Tastaturparkour** (ab Kl. 3): Tastaturen gibt es an Schreibmaschinen, Laptops, Tablets und Smartphones. Wie aber unterscheiden sie sich konkret beim Schreiben? [[fm-2025-1 18–23]]
+- **Texte überarbeiten – aber bitte digital!** (ab Kl. 3): Digital verfasste Texte lassen sich unkompliziert überarbeiten und bieten daher ein hohes Potenzial für den Schreibunterricht. Dies setzt jedoch spezifische technische Fähigkeiten und Fertigkeiten voraus, die im Unterricht gefördert werden sollten. [[fm-2025-1 24–29]]
+- **Tastaturschreiben beobachten** (Kl. 3–4): Der Beitrag zeigt auf, wie in der Vermittlung des Tastaturschreibens Peer-, Selbst- und Lehrkraftbeurteilungen mit Lerndaten aus Lernprogrammen verknüpft und aus diesen diagnostischen Settings Fördermaßnahmen abgeleitet werden können. [[fm-2025-1 30–33]]
+- **Digital lesen und erzählen**: Das <em>Digital Storytelling</em> bietet Schüler:innen im inklusiven Anfangsunterricht vielfältige Möglichkeiten der Teilhabe am Unterricht. Lesen Sie in diesem Beitrag, wie die Kinder eine digitale Geschichte auf unterschiedliche Art rezipieren und weitererzählen können. [[fm-2023-3 19–23]]
+
 ### Weitere Ideen
 - **Tipp-Training:** Mit kindgerechten Programmen üben.
 - **Klassenzeitung digital:** Artikel, Fotos, Layout am Computer gestalten.

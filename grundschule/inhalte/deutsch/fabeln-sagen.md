@@ -44,6 +44,12 @@ Fabeln szenisch spielen, Lehren formulieren, **Tiereigenschaften** sammeln, Sage
 ![Fuchs und Rabe](deutsch/fabel.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Deutsch
+- **„Sie brachte dem Löwen die Suppe und er trank und trank …“** (Kl. 2–3): Ausgehend vom Anfang einer Fabel schreiben Zweit- und Drittklässler in einer Aufgabenfolge einen eigenen Schluss – Schritt für Schritt hin zu bildungssprachlichem Erzählen. [[gd-71 26–29]]
+- **Heimat trifft Hightech** (Kl. 2–4): Schwankgeschichten eignen sich als literarische Kleinformen für die Leseförderung; ihre Kürze, ihr Humor und ihre klare Struktur machen sie in der Grundschule gut einsetzbar. [[gd-86 15–17]]
+- **Wenn ich der Löwe wäre …**: Integrativ eine Fabel erschließen: Tiere beschreiben, eine Wortart untersuchen, die Textsorte kennenlernen und Passagen szenisch interpretieren. [[gd-82 20–23]]
+
+### Weitere Ideen
 - **Fabel-Tierkartei mit Eigenschaften:** Welches Tier steht für welche Eigenschaft?
 - **Sagenwanderung zu einem Ort aus der Region:** Gemeinsam hingehen und die Sage erzählen.
 - **Lehren-Memory:** Fabel und Lehre zuordnen.

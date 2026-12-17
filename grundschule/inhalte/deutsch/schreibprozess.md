@@ -52,6 +52,16 @@ Schreiben macht Freude, wenn Texte **Leser** haben: Klassenbuch, Ausstellung, Br
 - **Ideen und Textentwürfe präsentieren** (Kl. 2): Schreibgruppen reflektieren und präsentieren, wie sie Ideen gefunden, ihren Text geplant und den ersten Entwurf geschrieben haben. [[gsm-2025-4 27]]
 - **Schreib-Warm-ups:** siehe [Kreatives Schreiben](#/thema/deutsch/kreatives-schreiben). [[gsm-2023-4 40–41]]
 
+### Aus Grundschule Deutsch
+- **Herausforderung Fehlerkorrektur** (Kl. 1–4): Aus selbstverfassten Texten werden Fehlerschwerpunkte ermittelt; die Kinder überarbeiten ihre Texte rechtschriftlich, unterstützt durch einen Fehlerschlüssel. [[gd-74 21–23]]
+- **Im Dialog** (Kl. 1–4): Dialogische Rückmeldungen zu freien Texten folgen dem Muster von Mechtild Dehn: Was kannst du schon? Was kannst du als Nächstes lernen? Sie beginnen stets mit einem Lob. [[gd-74 27–29]]
+- **Der „rote Faden“ in Texten** (Kl. 1–4): Den „roten Faden“ in Texten erkennen: Kinder beschreiben Strukturen und Muster und nutzen sie für zusammenhängende eigene Texte. [[gd-83 35–37]]
+- **Gemeinsam schreiben und darüber sprechen** (Kl. 2–4): Beim kollaborativen Schreiben müssen Kinder sich über Inhalt und Formulierung verständigen. Der Beitrag zeigt, wie Textgespräche in Planungs- und Formulierungsphase das Schreiben fördern, mit Tipps zum Sprechen über den Text. [[gd-72 18–21]]
+
+### Aus dem Fördermagazin
+- **„Die SMV informiert!“**: Schrifteinsatz zur Unterstützung von Prozessen des Schullebens. [[fm-2022-1 17–22]]
+- **Zwischen Bild und Sprache**: Schreiben und Schrift im Kunstunterricht. [[fm-2022-1 23–27]]
+
 ### Weitere Ideen
 - **Autorenstuhl:** Ein besonderer Stuhl, auf dem fertige Texte vorgelesen werden.
 - **Schreibkonferenz-Karten:** Mit Satzanfängen („Mir gefällt, dass …“, „Ich verstehe nicht, …“).

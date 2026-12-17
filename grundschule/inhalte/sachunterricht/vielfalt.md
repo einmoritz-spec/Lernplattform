@@ -44,6 +44,16 @@ Feste und Bräuche in unterschiedlichen Religionen (Weihnachten, Ramadan, Chanuk
 - **Ein Zuhause teilen – mit Amir und St. Martin** (Kl. 1–4): Der Flüchtlingsjunge Amir ermutigt die Kinder, wie St. Martin zu teilen, und lässt sie darüber nachdenken, was Fremdsein bedeutet. [[gsm-2022-5 40]]
 - **Bilderbücher über Diversität:** Der Beitrag stellt Bilderbücher vor, die Anderssein und die verschiedenen Dimensionen von Vielfalt zum Gesprächsanlass machen. [[gsm-2025-1 6]]
 
+### Aus Grundschule Sachunterricht
+- **Eine Stadt für alle?** (Kl. 3–4): Gentrifizierung: Die Kinder erschließen unterschiedliche Perspektiven auf die Entwicklung von Stadtteilen, besonders mit Blick auf soziale Verhältnisse, und diskutieren Lösungsoptionen unter dem Gesichtspunkt sozialer Gerechtigkeit. [[gs-96 23–29]]
+- **Ungeliebte Tiere in der Stadt** (Kl. 3–4): Ratten und Tauben: Am Beispiel dieser zwei Tiere erarbeiten Kinder, wie verschieden man auf Wildtiere in der Stadt blicken kann. Sie recherchieren, vergleichen, diskutieren und beziehen begründet Position. [[gs-98 28–34]]
+- **Geschlecht ist vielfältig!** (Kl. 3–4): Geschlechtsidentitäten: Die Kinder entwickeln ein erstes Verständnis für die Vielfalt von Geschlechtsidentitäten, hinterfragen geschlechtsbezogene Erwartungen und Zuschreibungen und entwickeln Achtung vor der Einzelpersönlichkeit jedes Menschen. [[gs-101 10–15]]
+- **„Die Taille ist viel zu dünn“** (Kl. 3–4): Körperdarstellungen: Die Kinder nehmen männliche und weibliche Körperbilder in einer Kinderserie differenziert wahr, reflektieren, warum mediale Körperbilder so sind, und denken über eigene Vorstellungen nach. [[gs-101 29–36]]
+- **Wie kommt ein Tier in den Zoo?** (Kl. 3–4): Herkunft von Zootieren: Kinder lernen die Geschichte der Zoos kennen, ordnen Informationen mit Concept Mapping, wägen Argumente in einer Dilemma-Diskussion ab und positionieren sich begründet. [[gs-106 32–39]]
+
+### Aus dem Fördermagazin
+- **Vielfalt als Superkraft** (Kl. 1–4): Schule heute zeigt sich oft als starres System, das Vielfalt zu selten als Chance begreift. Mit BNE und dem FreiDay (nach Margret Rasfeld) ergeben sich vielfältige Möglichkeiten, Schule zu öffnen und die Ressourcen aller in und an Schule Beteiligten aufzugreifen. [[fm-2026-1 6–10]]
+
 ### Weitere Ideen
 - **Ich-Du-Wir-Plakat.**
 - **Rollenspiele** zu Zivilcourage.

@@ -63,6 +63,16 @@ Eine Woche Klassenmüll wiegen und sortieren; Diagramm erstellen.
 - **„Ich mach mit“-Projektwoche Kunststoff** (Kl. 3–4): Nach einer Bilderserie zu Müllmengen und Meeresverschmutzung entwickeln die Kinder eigene Fragen; Expertenteams halten Vorträge (z. B. Was ist Mikroplastik? Wie gelangt Plastik ins Meer? Warum fressen Tiere Plastik?), es folgen Versuche wie „Wie viel Erdöl steckt in einer Plastiktüte?“, ein Kunststofftagebuch und eigene Handlungsalternativen. [[gsm-2022-6 26–27]]
 - **Dem Mikroplastik auf der Spur** (Kl. 3–4): Mit einem E-Book und der Leitfigur Ida verfolgen die Kinder den Weg des Mikroplastiks vom Fleecepullover durch die Reinigungsstufen der Kläranlage bis in den Wasserkreislauf und halten ihr Wissen auf einer Wissenslandkarte fest. [[gsm-2023-5 42–43]]
 
+### Aus Grundschule Deutsch
+- **Hopp, hopp, hopp – Müll im Meer, stopp!** (Kl. 3–4): Mit Fridays-for-Future-Parolen untersuchen Kinder der Klassen 3 und 4 die Beziehung zwischen Absicht und Wirkung sprachlicher Merkmale. [[gd-84 36–37]]
+
+### Aus Grundschule Sachunterricht
+- **Müll ist überall um uns herum** (Kl. 2–4): Müll als Herausforderung: Die Kinder verstehen Abfall als lebensweltnahes Phänomen, erforschen vielperspektivisch das Müllvorkommen und seine Folgen und erproben Möglichkeiten der Abfallvermeidung. [[gs-100 4–12]]
+- **Strom und Wärme aus Müll** (Kl. 2–4): Müllverbrennungsanlage: Kinder erfassen die Abläufe einer Müllverbrennungsanlage, erkennen sie als Teil der Strom- und Wärmeversorgung und verstehen das Prinzip der Kraft-Wärme-Kopplung. [[gs-100 13–16]]
+- **Von Unrat, Gossen und Haderern** (Kl. 2–4): Müll im Mittelalter: Kinder erschließen den Umgang mit Abfall, Abwasser und Ausscheidungen in der mittelalterlichen Stadt, bauen Modelle, spielen Szenen und lernen Recycling im Mittelalter am Beispiel der Papierherstellung kennen. [[gs-100 22–34]]
+- **Plastik im Meer – ein Problem in aller Munde** (Kl. 3–4): Plastik im Meer: Die Kinder erkennen die Problematik der (Mikro-)Plastikverschmutzung, reflektieren ihr eigenes Handeln, entwickeln Alternativen und planen einen Trickfilm. [[gs-95 24–31]]
+- **Von „wildem“ Müll, Littering und Mülldealern** (Kl. 3–4): Illegale Müllentsorgung: Die Kinder lernen erlaubte und nicht erlaubte Wege der Müllentsorgung kennen, erkunden Motive und Folgen und bauen eine eigene Werthaltung auf. [[gs-100 17–21]]
+
 ### Weitere Ideen
 - **Müllsammelaktion** rund um die Schule.
 - **Recyclinghof** besuchen.

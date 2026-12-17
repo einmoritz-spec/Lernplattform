@@ -47,6 +47,9 @@ Grundschulkinder übernehmen Beleidigungen aus dem sexuellen Bereich oft von äl
 - **Welche Farbe hat ein Kuss?** (Kl. 1–4): Mit dem Bilderbuch von Rocio Bonilla denken die Kinder über Vorlieben und Abneigungen nach, philosophieren und gestalten mit Farben. [[gsm-2025-3 12–13]]
 - **Schimpfwörter unter der Lupe** (Kl. 3–4): Ausgehend vom Gedicht „Der Sperling und die Schulhofkinder“ (James Krüss) sammeln die Kinder einige Tage lang Schimpfwörter vom Pausenhof, ordnen sie in Gruppen und legen sie auf einer Skala von „nicht so verletzend“ bis „sehr verletzend“ – so wird Sprache als Mittel der Kränkung bewusst. [[gsm-2025-3 5]]
 
+### Aus dem Fördermagazin
+- **Körper & Sprache**: Das Thema <em>Körper</em> taucht im Unterricht der Grundschule in verschiedenen Fächern auf. Besonders interessant wird es, wenn der Zugang über die Sprache erfolgt: der Körper als Sprachinstrument, Körpersprache als Verständigungsmittel! [[fm-2024-2 6–9]]
+
 ### Weitere Ideen
 - **Gefühlsbarometer im Klassenraum:** Täglich Stimmung anzeigen.
 - **Stopp-Spiel:** Ein Kind geht auf ein anderes zu, das Stopp sagt, wenn es reicht. Nein sagen üben, Stopp-Zeichen mit Hand.

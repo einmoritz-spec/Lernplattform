@@ -73,6 +73,9 @@ Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck lassen sich 
 ![Vierecke](mathe/vierecke.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **Der Geheimzahl auf der Spur** (Kl. 4): Kinder entdecken π auf dem Schulhof: Kreisumfänge mit Fäden abtragen und mit dem Durchmesser vergleichen. [[gm-88 34–35]]
+
 ### Aus PIKAS [[pkcwze 1]] [[pkcwzg 1]] [[pkcwfz 1]] [[pkcgag 28]]
 - **Zeichenwerkzeuge kennenlernen:** verschiedene Zeichenwerkzeuge (auch digitale) ausprobieren und die korrekte Verwendung üben.
 - **Formen zeichnen:** geometrische (Grund-)Formen mit Zeichenwerkzeugen zeichnen und beschreiben; Zeichnungen von ebenen Figuren anfertigen.

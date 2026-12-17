@@ -30,6 +30,16 @@ Das Kind ist in der Lage, …
 ### Masse und Gewicht
 Im Alltag sagen wir „Gewicht“, fachlich meint man die **Masse** (in g, kg, t). Das Gewicht ist die Kraft, mit der ein Körper zur Erde gezogen wird. Für die Grundschule genügt: Wir **wiegen** und sprechen vom Gewicht, die Einheiten sind g, kg und t. [[ohne Beleg]]
 
+Die **Masse** eines Körpers ist überall gleich, auf der Erde wie im Weltall; die **Gewichtskraft** hängt davon ab, wie stark die Schwerkraft wirkt – auf dem Mond beträgt sie nur etwa ein Sechstel. Die Bildungsstandards von 2004 sprachen durchgehend von „Gewicht“, die von 2022 sprechen von „Masse“. Grundschule Mathematik empfiehlt für die Grundschule trotzdem „Gewicht“, weil es der Sprache des Alltags entspricht (Körpergewicht, Nettogewicht, Gewichtsstücke); die Unterscheidung von Masse und Gewichtskraft ist Aufgabe des Physikunterrichts der Sekundarstufe. [[gm-85 4–5]]
+
+### Gewicht fühlen
+Gewicht kann man nicht sehen, nur fühlen – und auch das nur in einem kleinen Bereich. Unterschiede bemerken wir erst ab etwa 2 %: bei 1 kg ab etwa 20 g, bei 10 kg erst ab etwa 200 g; unter etwa 50 g ist das Fühlen nicht mehr verlässlich. Außerdem täuscht das Gefühl: Bei gleichem Gewicht wirkt der Gegenstand mit der kleineren Auflagefläche schwerer, in der geübteren Hand wirkt etwas leichter, und nach mehreren schweren Gegenständen wirkt ein leichter besonders leicht. Beim Vergleichen mit den Händen lohnt es sich deshalb, die Hände zu wechseln. [[gm-85 6]]
+
+Weil wir die Welt vor allem mit den Augen erfassen, schließen Kinder (und Erwachsene) gern vom sichtbaren Volumen auf das Gewicht. Gleich große, gleich hoch gefüllte Becher mit verschiedenen Materialien (Watte, Mehl, Steine …) und gleich schwere Päckchen verschiedener Materialien („Immer 100 g“) machen bewusst, dass das nicht stimmt – das Konzept der Dichte braucht es dafür noch nicht. [[gm-85 5–6]]
+
+### Gewichtsverständnis entwickelt sich
+Kinder verstehen zuerst, dass die **Substanz** gleich bleibt, wenn man etwas verformt, dann, dass das **Gewicht** gleich bleibt, und erst danach das **Volumen** (Piaget und Inhelder). Eine Hamburger Studie fand dieselbe Reihenfolge, aber im Schnitt etwa zwei Jahre früher und mit großen Unterschieden zwischen den Kindern – vom Alter allein lässt sich nicht auf ein einzelnes Kind schließen. Gewichtserhaltende und -verändernde Vorgänge sollten deshalb früh und immer wieder untersucht werden (Knete verformen und zerteilen, Taschentuch falten, Brotdose befüllen, Mais und Popcorn). [[gm-85 8–10]]
+
 ### Einheiten und Stützpunkte
 - 1 kg = 1 000 g (½ kg = 500 g, ¼ kg = 250 g) [[ohne Beleg]]
 - 1 t = 1 000 kg [[ohne Beleg]]
@@ -59,11 +69,20 @@ Schwer bedeutet nicht groß: Ein Wattebausch ist groß und leicht, ein Stein kle
 - Skalen werden falsch abgelesen (Zwischenstriche). [[ohne Beleg]]
 - Beim Umrechnen fehlen Nullen (2 kg 50 g wird als 250 g geschrieben statt 2 050 g). [[ohne Beleg]]
 - Aus dem Volumen wird auf das Gewicht geschlossen – das geht beim Gewicht nicht alleine. [[pkepkgv 1]]
+- **„Man reibt das Gewicht weg“:** Ein Kind meint, ein aufgefaltetes Taschentuch bleibe gleich schwer, geriebener Käse werde aber leichter, „weil man das Gewicht sozusagen wegreibt“. In einem Test mit fast 300 Dritt- und Viertklässler:innen lösten über 80 % die Aufgaben richtig, bei denen sich das Gewicht deutlich ändert (Eimer befüllen, Torte anschneiden), aber nur etwa die Hälfte die, bei denen es gleich bleibt (Knetkugel zerdrücken, Taschentuch falten). [[gm-85 9]]
 
 ## Bilder
 ![Balkenwaage](mathe/waage.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **„Das müssen mehr sein!“** (Kl. 1): Kinder packen 10-g- und 20-g-Päckchen aus Murmeln und Plättchen, schätzen, wiegen und sprechen über Waagen. [[gm-85 12–15]]
+- **„Murmeln sind schwerer als Papier!“** (Kl. 1–2): Sechs gleich große Becher mit unterschiedlichem Inhalt: Gleiches Volumen heißt nicht gleiches Gewicht. Vermuten und überprüfen. [[gm-85 16–19]]
+- **„Bei dir kaufe ich lieber nicht ein …“** (Kl. 2): Geschichte vom Kiosk der Waldschule: faire Preise bei unterschiedlichen Gewichten finden. Offene Aufgabe, inklusiv erprobt. [[gm-85 20–23]]
+- **Waagen: Welche, wann und wie?** (Kl. 3): Verschiedene Waagen (Tafel-, Feder-, Küchen-, Personenwaage) kennenlernen, untersuchen und ihre Einsatzbereiche vergleichen. [[gm-85 24–27]]
+- **Wie viele Teddys sind so schwer wie ein Tretauto?** (Kl. 3–4): Repräsentanten nach Gewicht ordnen und einen Gewichtestrahl entwickeln, um Stützpunktvorstellungen aufzubauen. [[gm-85 28–31]]
+- **Schwer ist nicht immer schwer** (Kl. 4): Zum Bilderbuch „Welche Größe hat dein Herz?“ Gewichtsangaben ins Verhältnis setzen – proportionale Zusammenhänge. [[gm-85 32–35]]
+
 ### Aus PIKAS [[pkddinohinw 1–3]]
 - **Dinosaurier-Steckbriefe:** Informationen über Gewicht, Größe etc. der unterschiedlichen Dinosaurier sammeln, in einer tabellarischen Übersicht festhalten und mit Größenangaben rechnen (z. B. schwerster Dinosaurier?, um wie viel schwerer?). [[mat pkdstego:1]] Empfohlen ist ein fächerübergreifendes Unterrichtsvorhaben (Sachunterricht/Mathematik/evtl. Deutsch); zu jedem Sachtext gibt es eine Texterschließungshilfe, Forscherideen mit Tippkarten (z. B. Wie viele Tonnen Fleisch braucht ein Tyrannosaurus rex im Jahr? – Vergleich mit anderen Tieren) und als Abschluss Steckbriefe oder Lernplakate. [[pkddinohinw 2–3]]
 - **Konkrete Messerfahrungen sammeln:** verschiedene Größen mit Messgeräten bestimmen und dokumentieren; zu einer vorgegebenen Maßeinheit passende Messgeräte auswählen und miteinander vergleichen; Skalierungen von Messgeräten korrekt deuten und beschreiben. [[pkdwmessen 1]]

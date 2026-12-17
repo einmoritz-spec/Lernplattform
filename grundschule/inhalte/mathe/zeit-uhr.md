@@ -68,6 +68,13 @@ Zeitspannen werden durch **Ergänzen** berechnet, am besten in Schritten am **Ze
 ![Analoge Uhr](mathe/uhr.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **Eine Zahl für eine Sekunde** (Kl. 2): Abläufe aus dem Schulalltag direkt und indirekt vergleichen, im Sekundentakt zählen und mit der Wanduhr messen. [[gm-80 16–19]]
+- **Dauert das genauso lange?** (Kl. 2–3): Gefühl für Zeitspannen entwickeln und dabei begründen und kommunizieren. [[gm-80 20–23]]
+- **Zuerst erfunden wurde …** (Kl. 3–4): Erfindungen auf einem Zeitstrahl ordnen – die Linearität der Zeit veranschaulichen. [[gm-80 24–25]]
+- **Das Krokodil geht zur Arbeit** (Kl. 3): Mit Zeitspannen rechnen anhand eines Bilderbuchs. [[gm-82 24–27]]
+- **Meine Uhr – vom Entwurf zur Preisfindung** (Kl. 4): Kinder entwerfen eine Uhr und kalkulieren ihren Preis – zwei abstrakte Größen werden verknüpft. [[gm-80 32–35]]
+
 ### Aus PIKAS [[pkdwbrief 1]] [[pkdkdszeit 1–3]]
 - **Mathebrief „Uhr zeichnen“:** Die Kinder notieren auf einer Karteikarte Datum und Namen und zeichnen eine Uhr; ergänzend: „Erkläre so, dass ich verstehen kann, wie du gedacht hast!“ [[mat pkdbriefuhr:1]]
 - **„Kann das stimmen?“ mit Zeitangaben:** z. B. die Sendung „Blinky“ – 1000 Sendungen in knapp 10 Jahren bei einer Sendung pro Woche; anschließend: „Ändere den Zeitungstext so ab, dass er stimmt!“ [[pkdkdszeit 4]]

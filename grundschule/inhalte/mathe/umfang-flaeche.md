@@ -43,6 +43,11 @@ Ein Würfel mit 1 cm Kantenlänge hat den Rauminhalt 1 cm³; ein Quader mit 4 cm
 ![Fläche und Umfang am Kästchenrechteck](mathe/flaeche.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **„Je kleiner die Plättchen, desto mehr brauche ich!“** (Kl. 1–2): Flächen mit unterschiedlich großen Plättchen auslegen – Grundlage für ein langfristiges Flächeninhaltskonzept. [[gm-89 18–21]]
+- **Ein Pausengarten für die Waldschule** (Kl. 3): Ausgehend von einem Bilderbuch planen Kinder einen Garten: Fragen zu Flächeninhalt und Umfang stellen und modellieren. [[gm-73 20–23]]
+- **Rechtecke im Quadrat** (Kl. 3–4): Quadrate in Rechtecke zerlegen, Flächeninhalte ermitteln und vergleichen. [[gm-81 20–23]]
+
 ### Aus PIKAS
 - **Aufeinanderlegen:** Flächen direkt durch Aufeinanderlegen vergleichen; Flächen in vergleichbare Teilfiguren zerlegen. Ziel: den Flächeninhalt ebener Figuren und deren Umfang bestimmen und vergleichen, auch unter Verwendung digitaler Mathematikwerkzeuge. [[pkcwfl 1]]
 - **Zerlegen und Zusammensetzen:** Rechtecke, Quadrate oder andere Vierecke falten oder zerschneiden und zu flächengleichen Figuren zusammensetzen. [[pkcwfl 1]]

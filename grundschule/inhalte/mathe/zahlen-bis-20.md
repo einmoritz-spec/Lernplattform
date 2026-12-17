@@ -124,6 +124,14 @@ Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt;
 - **Zahlen sind überall:** Zahlen im Alltag (Küche, Kinderzimmer, Hauswände) sammeln und ihre Funktion besprechen: Eine Eins an der Hauswand bedeutet etwas anderes als eine Eins bei einer Klassenarbeit. [[gsm-2021-5 9]]
 - **MahikoKids-Lernvideos:** Aktivierende Lernvideos der Seite Mahiko (Mathehilfe kompakt) erklären Kindern Inhalte und Übungsideen zur Arithmetik – im Präsenz- wie im Distanzunterricht. [[gsm-2022-5 51]]
 
+### Aus Grundschule Mathematik
+- **Gerade und ungerade Zahlen** (Kl. 1): Ein Entdeckerfilm für den Anfangsunterricht: Statt alles kleinschrittig zu erklären, macht das Video neugierig und regt eigenes Ausprobieren an. [[gm-75 12–15]]
+- **Wir werden Räuber** (Kl. 1): Das Spiel „Räuber und Goldschatz“ auf der Zahlenfolge 1–20: natürlich differenzierendes, produktives Üben für sehr unterschiedliche Lernstände. [[gm-76 12–15]]
+- **Die Mitte ist nicht die Hälfte** (Kl. 1): Den Ordinalzahlaspekt (der Dritte, der Mittlere) mit Kindern untersuchen. [[gm-82 32–35]]
+- **Das spuckende Krokodil mit schlechtem Gewissen** (Kl. 1–2): Stop-Motion-Filme zu Grundrechenarten erstellen und darüber ins Gespräch kommen – Grundvorstellungen zur Subtraktion. [[gm-86 16–19]]
+- **Vier Zahlen im Quadrat** (Kl. 1): Mit dem Würfelspiel „Colour Square“ Strategien entwickeln und Zahlbeziehungen nutzen; Spielregeln für die Klasse anpassen. [[gm-90 12–15]]
+- **Elfer raus!** (Kl. 1): Mit dem Kartenspielklassiker die Zahlen bis 20 erkunden und Gewinnchancen verbessern. [[gm-90 16–17]]
+
 ### Weitere Ideen
 - **Blitzblick-Rituale:** Punktebilder kurz zeigen (1–2 Sekunden), Kinder nennen die Anzahl und erklären, wie sie sie gesehen haben. [[ohne Beleg]]
 - **Zahlenstrahl auf dem Schulhof:** Mit Kreide bis 20 aufmalen und Sprünge machen. [[ohne Beleg]]

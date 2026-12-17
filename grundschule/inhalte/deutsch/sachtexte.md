@@ -43,6 +43,20 @@ Meist wählt die Lehrkraft den Sachtext aus, sodass die **Auswahlkompetenz** der
 - **Checker-Reportagen untersuchen** (Kl. 4): Die rund 25 Minuten langen Reportagen der ARD (kostenfrei in der Mediathek) nutzen die Kinder, um Informationen zu entnehmen und Gestaltungsmittel der Reportage zu untersuchen. [[gsm-2025-6 10]]
 - **Berufe in unserem Viertel** (Kl. 3–4): Bei Betriebsbesuchen führen die Kinder Interviews und schreiben daraus informierende Texte für ihre Mitschüler. [[gsm-2023-3 25–26]]
 
+### Aus Grundschule Deutsch
+- **Forscherkarten zum Eisbären** (Kl. 1–2): Sachtexte lesen und dazu schreiben: Die Kinder übernehmen und variieren beim Schreiben zu einem Sachthema sprachliche Muster des Materials. [[gd-83 16–17]]
+- **Meine und deine Welt gestalten** (Kl. 3–4): Das Sachbilderbuch „Das ist auch meine Welt“ von Gerda Raidt regt Kinder an, sich mit unterschiedlichen Positionen zum Umwelt- und Klimaschutz auseinanderzusetzen. [[gd-84 16–18]]
+- **Neugier wecken mit Konzept**: Was ein gutes Kindersachbuch ausmacht: Überblick über Markt, Buchtypen und Trends sowie ein 8-Punkte-Raster zur Auswahl für den Unterricht. [[gd-73 11–13]]
+- **Ein Buch, viele Möglichkeiten**: Ein Sachbuch über Vulkane als gemeinsame Klassenlektüre: Kinder nutzen es als Informationsquelle, erarbeiten Teilthemen und erleben trotzdem gemeinsames Lesen. [[gd-73 14–17]]
+- **„Über den Tellerrand“**: Interkulturelles Lernen mit einem Sachbilderbuch darüber, was Familien in aller Welt essen und trinken – Vergleich mit den eigenen Gewohnheiten. [[gd-73 18–20]]
+- **Spannende Leben**: Biografien für Kinder lesen, über die Personen recherchieren und erste eigene biografische Texte schreiben. [[gd-73 21–23]]
+- **Jetzt geht’s rund**: Am Sachbuch „Es geht rund“ werden Kreisläufe in einzelne Stationen zerlegt und wieder zusammengesetzt. Dabei wird sichtbar, welche Fachbegriffe für Kinder neu sind; für mehrsprachige Kinder bietet das viele Möglichkeiten, Begriffe differenziert zu erarbeiten. [[gd-73 24–27]]
+- **„Was ist die wichtigste Frage der Welt?“**: Philosophieren mit einem Sachbuch: Das kleine Wort „Warum“ lässt vermeintlich harte Fakten in neuem Licht erscheinen. Kinder verbinden Recherchieren und Nachdenken über Sinnfragen. [[gd-73 28–31]]
+- **Feuer und Flamme fürs Recherchieren**: Im Projekt zur Feuerwehr recherchieren Kinder der Klasse 4c in Sachbüchern, sammeln Fragen auf Notizzetteln und produzieren eine Videoreihe für die Parallelklasse. [[gd-73 32–34]]
+- **Unter unseren Füßen**: Ein Sachbilderbuch dient als Vorbild: Die Kinder verfassen ein eigenes Klappbuch mit erzählendem Schreibstil (Paralleltext) zu einem Lebensraum, der in Zonen gegliedert ist. [[gd-73 35–37]]
+- **Muster beim Schreiben von Sachtexten**: Das Projekt „Tiere in kalten Ländern“ für Klasse 1 oder 2 zeigt, wie Muster beim Schreiben von Sachtexten entstehen, besonders bei Wortwahl und Sprachformen für komplexe Denkstrukturen. [[gd-83 12–15]]
+- **Lernen beobachten**: Forscherkarten zur Amsel für das (Tandem-)Lesen von Sachtexten am Übergang zum Buchlesen; für ein mehrwöchiges Projekt in Klasse 2 entwickelt und vielfach erprobt. [[gd-85 16–17]]
+
 ### Weitere Ideen
 - **Anleitungen und Rezepte lesen (Kl. 3, silbiert):** Rezept „Gesunder Karotten-Apfel-Salat“ [[mat rsl:1]], Faltanleitung „Eine Katze falten“ mit Textabschnitten zu den Bildern [[mat rsl:2]], Zaubertrick „Die verzauberten Münzen“ [[mat rsl:4]]; dazu Fragen wie „Welche Art von Text ist das? – eine Anleitung, eine Anzeige, ein Rezept“. [[rsl 18–21, 28–29]]
 - **Expertenkarten:** Gruppen lesen Sachtexte und informieren sich gegenseitig. Kinder werden Experten für ein Thema und stellen eine Karte her.

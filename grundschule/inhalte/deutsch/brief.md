@@ -39,6 +39,14 @@ Eine **Einladung** braucht: Wer lädt ein? Wozu (Anlass)? Wann? Wo? Was mitbring
 ![Briefumschlag](deutsch/brief.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Deutsch
+- **Post für die Kinder!** (Kl. 3–4): Die Lehrerin antwortet im Briefbuch auf Texte der Kinder und regt so zum Nachdenken über das Schreiben und Überarbeiten an. [[gd-77 33–35]]
+- **Hat Spuki geantwortet?**: Beim Briefeschreiben sind Lesen und Schreiben untrennbar verbunden: Um zu antworten, muss ein Brief genau gelesen werden. [[gd-82 24–26]]
+
+### Aus dem Fördermagazin
+- **KI als Erzählhilfe** (Kl. 3–4): Chatbots eignen sich im Deutschunterricht als digitale Schreibassistenz, um den Schreibprozess in allen Phasen zu begleiten (Planung, Ideenfindung, Formulierung, Überarbeitung, Reflexion). [[fm-2026-3 18–23]]
+
+### Weitere Ideen
 - **Klassenbriefkasten:** Kinder schreiben sich Briefe, Post wird verteilt.
 - **Brieffreundschaft:** Mit einer anderen Schule oder Klasse Briefe tauschen.
 - **Briefmarken entwerfen:** Eigene Briefmarken mit Motiven gestalten.

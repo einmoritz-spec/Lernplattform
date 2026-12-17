@@ -66,6 +66,14 @@ Wichtig: Regeln (niemand wird ausgelacht), Freiwilligkeit bei Auftritten, Aufwä
 - **Mit Blicken fangen:** Übungen zu Blickkontakt und Lautstärke – siehe [Vortragen und Präsentieren](#/thema/deutsch/vortragen). [[gsm-2025-4 7]]
 - **Historische Rollenspiele verfilmen** (Kl. 3–4, mit Sachunterricht): Ergebnisse historischer Quellenarbeit werden als Stab- oder Rollenspiel mit dem Tablet gefilmt, ohne aufwendige Schnitte. Anders als bei der Aufführung lässt sich das Video beliebig oft anhalten und analysieren: Handeln die Figuren typisch für ihre Zeit? [[gsm-2025-6 28–29]]
 
+### Aus Grundschule Deutsch
+- **Verwandlungskunst im Unterricht?** (Kl. 4–6): Cosplay als szenisches Spiel in Verbindung mit Mangas im Deutschunterricht. [[gd-87 30–32]]
+
+### Aus dem Fördermagazin
+- **Lesetheater** (ab Kl. 4): Beobachten Sie immer wieder gravierende Unterschiede hinsichtlich der Lesefähigkeiten Ihrer Schüler:innen? In diesem Beitrag lesen Sie, wie eine individuelle Leseförderung in heterogenen Gruppen durch den Einsatz sprachlich angepasster Texte gelingen kann. [[fm-2024-4 12–17]]
+- **Digitales Lesetheater**: Für unser alltägliches Leben ist es entscheidend, flüssig lesen zu können. Der hier vorgestellte webbasierte Prototyp bietet Schüler:innen die Möglichkeit, zeit- und ortsunabhängig, individuell und personalisiert ihre Leseflüssigkeit mit einer bzw. einem digitalen Lesepartner:in zu trainieren. [[fm-2024-3 22–28]]
+- **Mathe als Fremdsprache**: Die Förderung der mathematischen Ausdrucksfähigkeit im Anfangsunterricht ist nachhaltig gewinnbringend – nicht nur für den Erwerb inhaltsbezogener und prozessbezogener Kompetenzen der Mathematik, sondern auch für allgemeine Prozesse des Denkens und Verstehens. [[fm-2025-2 24–29]]
+
 ### Weitere Ideen
 - **Aufwärmspiele:** Spiegelspiel, Gefühle-Würfel, Zauberstab, Raumlauf, Bewegungsgeschichten. [[ohne Beleg]]
 - **Märchen-Theater zum Schulfest:** Gemeinsam ein Märchen einstudieren, Kostüme und Kulissen bauen. [[ohne Beleg]]

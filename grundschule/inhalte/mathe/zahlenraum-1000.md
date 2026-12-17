@@ -54,6 +54,9 @@ Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“)
 ![Stellenwerttafel](mathe/stellenwerttafel.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **Operatorraten und Zielwerfen** (Kl. 3–4): Taschenrechnerspiele für das Zahlgefühl: Mit der Konstantenautomatik errät ein Kind den versteckten Operator des Partners, beim Zielwerfen nähert man sich einer Zielzahl. [[gm-71 22–23]]
+
 ### Aus PIKAS [[pkbzl1000 1–2]] [[pkbkzl 2–12]]
 - **Zahl unter der Lupe:** Die Kinder schlüpfen in die Rolle eines Zahlendetektivs und untersuchen eine Zahl (Einstieg mit 125): Zahlwort, Stellenwerttafel, 100 vor und zurück, Rechenstrich, Nachbarzahlen, bis 1000 ergänzen, Aufgaben, mit Geld legen. Möglichst wöchentlich. [[mat pkbzl1000ab:1]]
 - **Zahlendiktat zu zweit:** Ein Kind nennt eine Zahl, das andere legt sie mit Würfelmaterial und/oder zeichnet ein Zahlenbild.

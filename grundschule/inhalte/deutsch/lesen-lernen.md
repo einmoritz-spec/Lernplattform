@@ -65,6 +65,33 @@ Wenn Kinder nach mehreren Monaten **sehr langsam** lesen, Buchstaben verwechseln
 - **Der Buchstabendschungel** (Kl. 1): Ein Bilderbuch wird nicht nur inhaltlich, sondern für den Schriftspracherwerb auf der alphabetischen Stufe genutzt – zum Lauschen, Verschriften und Lesen. [[gsm-2025-1 30]]
 - **Schriftspracherwerb bei Lernschwierigkeiten:** Er unterscheidet sich nicht prinzipiell von dem anderer Kinder; der Beitrag zeigt am Entwicklungsmodell, wo Schwierigkeiten auftreten können und wie phonologische Bewusstheit gezielt gefördert wird. [[gsm-2025-5 46]]
 
+### Aus Grundschule Deutsch
+- **Spielend lesen lernen** (Kl. 1–3): Ein Legespiel aus 30 Karten, von denen zehn mit Abbildungen versehen sind: Die Kinder legen zu zweit Wörter und lesen sie gemeinsam. [[gd-77 17–19]]
+- **Auf Abenteuerreise mit Delfin Daniel** (Kl. 1–4): Kinder arbeiten mit einem Bilderbuch zu Delfin Daniel und einer Hörfassung am iPad, in Partnerarbeit. [[gd-77 23–26]]
+- **Freies Lesen mit Struktur** (Kl. 1–4): Freie Lesezeit in der Klasse 4c: Der Beitrag zeigt, wie sie mit Struktur begleitet werden kann. [[gd-77 36–38]]
+- **Ziele, Training und Erfolge beim Lesen** (Kl. 1–4): Mit der App eKidz.eu (über 80 Texte in verschiedenen Schwierigkeitsgraden und Sprachen) trainieren Kinder Leseflüssigkeit und halten ihre Leseziele und Erfolge fest. [[gd-81 25–27]]
+- **Lese-Apps für die Grundschule** (Kl. 1–4): Eine Checkliste mit lese- und mediendidaktischen Fragen prüft Lese-Apps, etwa auf Datenschutz, geförderte Dimensionen der Lesekompetenz und Differenzierungsmöglichkeiten. [[gd-86 21–24]]
+- **Drop everything and read** (Kl. 1–4): Drop everything and read: Für 30 Minuten lässt die ganze Schule alles liegen und liest – ein Leseevent für eine lesende Schulkultur. [[gd-86 29–31]]
+- **Frage-Freunde** (Kl. 1–2): Ein Lesespiel mit für Kinder interessanten Fragen, die sich sprachlich teilweise ähneln, zum flüssigen Lesen. Zeitbedarf: flexibel und wiederkehrend. [[gd-89 18–19]]
+- **„Wer liest, kann auch im Alltag reisen.“** (Kl. 2–4): Nach dem Motto der Autorin Dagmar C. Walter machen Drittklässler:innen einen Kurzurlaub im Klassenzimmer, um in fremde Welten einzutauchen. [[gd-77 30–32]]
+- **Leseförderung mit QR-Codes** (Kl. 2–6): QR-Codes stellen interaktive Aufgaben auf mehreren Endgeräten bereit, ohne dass Apps installiert werden müssen. [[gd-81 31–34]]
+- **Lautlesetandems beobachten** (Kl. 2–3): Leseflüssigkeit heißt, einen Text routiniert und mühelos zu lesen. Im Lautlesetandem lässt sie sich beobachten und fördern. [[gd-85 18–21]]
+- **„In your face!“** (Kl. 3–4): Bookfaces: Kinder stellen Buchcover mit dem eigenen Körper nach und fotografieren sich – ein Weg, alle Kinder fürs Lesen zu gewinnen. [[gd-86 32–35]]
+- **‚Sprechen über Schrift‘ als Lern- und Beobachtungsgelegenheit**: Im Anfangsunterricht formulieren Kinder Erklärungen über Schrift, etwa anhand von Bildimpulsen. Das Sprechen über Schrift ist zugleich Lern- und Beobachtungsgelegenheit. [[gd-77 12–15]]
+- **Strukturen der Schrift entdecken**: Das Material unterstützt Kinder dabei, silbische Regelmäßigkeiten der Schrift zu entdecken und Lesen- und Rechtschreiblernen sinnvoll zu verknüpfen. [[gd-77 16]]
+- **Lesediagnostik**: Diagnostik ist Grundbedingung für zielführende Leseförderung: Sie ermittelt Lernausgangslagen und Leseleistungen sowie Lern-, Denk- und Verstehensprozesse und Motivation der Kinder. [[gd-86 11–14]]
+- **Erstes Lesen beobachten und begleiten**: Am Leseprozess eines Kindes am Schulanfang zeigt der Beitrag die Bedeutung literarischer Kontexte für basale Lesefähigkeiten und wie Hypothesenbildung beobachtet und begleitet werden kann. [[gd-91 8–11]]
+- **Basiskompetenzen des Schriftspracherwerbs**: Manche Kinder können am Ende des ersten Schuljahrs ungeübte Texte noch nicht lesen. Der Beitrag zeigt, warum eine frühzeitige Diagnose der Basiskompetenzen wichtig ist. [[gd-89 11–14]]
+- **„Ich will das Buch lesen, weil es lustig ist“**: Ein Vorlesegespräch zum Bilderbuch „Jim hat keinen Bock“ und ein Schreibanlass öffnen die Tür zum selbstständigen Lesen in freien Lesezeiten. [[gd-91 18–21]]
+- **Wege ins frühe Lesen von Erstlesebüchern**: Wie Vorlesegespräche, handlungs- und produktionsorientierte Verfahren und Selbstlesephasen frühes Lesen von Erstlesebüchern ermöglichen, am Beispiel „Rico und die Tuchlaterne“. [[gd-91 28–30]]
+- **Wissen wollen – Lesen lernen**: Sacherstlesebücher eröffnen leseförderliches Potenzial für das Fach Deutsch und ermöglichen sinnstiftendes Lesen und Schreiben. [[gd-91 31–33]]
+- **Kindertexte als Lesetexte**: Selbst geschriebene Kindertexte werden als Leseübungstexte weiterverwendet; das verspricht Wertschätzung, Motivation, Selbstwirksamkeit und Gemeinschaftssinn. [[gd-91 37–39]]
+
+### Aus dem Fördermagazin
+- **Adaptive Leseförderung** (Kl. 1–4): Individuelle Leseförderung basiert auf Lösungen, die die vielfältigen Bedarfe und Lernausgangslagen von Kindern adaptiv berücksichtigen. Manches Material kommt hier schnell an Grenzen und ist häufig nicht auf diese Vielfältigkeit ausgerichtet. [[fm-2025-4 6–11]]
+- **Gut lesen können**: Lesefertigkeiten beobachten und fördern. [[fm-2022-3 25–36]]
+- **„DANI hat Geburtstag“**: Mit den Lesestufen die Leseentwicklung qualitativ erfassen und fördern. [[fm-2026-3 38–39]]
+
 ### Weitere Ideen
 - **Silbenteppich:** Silben auf einem Teppich, Kinder hüpfen und lesen Wörter.
 - **Lesehaus mit Lesekarten in Stufen:** Karten für verschiedene Niveaus.

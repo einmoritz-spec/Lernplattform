@@ -123,6 +123,14 @@ Schmutziges Wasser durch Kaffeefilter, Sand, Kies filtern; sauber aussehendes Wa
 - **Wasserknappheit in Chile** (E-Book, Kl. 3–4): Ein interaktives E-Book zeigt am Beispiel Chiles Relevanz und Verbrauch von Wasser und virtuelles Wasser – zum geografischen Lernen und für eine Bildung für nachhaltige Entwicklung. [[gsm-2022-6 51–52]]
 - **Wasser im Schullandheim:** Vom Wasserspielplatz planen über Versickerungsversuche bis zu selbst gebauten Booten – vielperspektivische Zugänge am außerschulischen Lernort. [[gsm-2026-3 7–8]]
 
+### Aus Grundschule Sachunterricht
+- **Heute ist Waschtag!** (Kl. 1–4): Waschen: Kinder erleben Waschvorgänge handelnd, probieren historische Hilfsmittel aus und verstehen die Funktionsweise heutiger Waschmaschinen. [[gs-95 4–12]]
+- **Schöpfen, gautschen, trocknen** (Kl. 2–4): Papierherstellung: Die Kinder schöpfen selbst Papier, lernen Papiersorten kennen, erfahren virtuelles Wasser an einem Beispiel und konstruieren eine Maschine, die eine Drehbewegung in eine Auf- und Abbewegung umsetzt. [[gs-95 13–17]]
+- **Jetzt geht’s rund** (Kl. 3–4): Wasserkraft: Kinder erkennen Maschinen als Erleichterung von Arbeit, ordnen Wasserkraft als regenerative Energieform ein, bauen wassergetriebene Maschinen und erkunden Originalstätten. [[gs-95 18–23]]
+
+### Aus dem Fördermagazin
+- **Modellieren im Sachunterricht** (ab Kl. 3): Wie kann ich zeigen, was ich weiß? Am Beispiel des Wasserkreislaufs lernen die Schüler:innen, Sachzusammenhänge in einem Modell darzustellen – und erhalten darüber hinaus eine Rückmeldung, welche Inhalte sie verstanden haben. [[fm-2023-4 18–21]]
+
 ### Weitere Ideen
 - **Wasserwerk oder Kläranlage** besuchen.
 - **Wasser-Tagebuch:** Verbrauch einer Familie schätzen. Wo benutze ich Wasser am Tag?

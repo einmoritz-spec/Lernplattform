@@ -89,6 +89,17 @@ Beim Suchen der Vierlinge machen die Kinder die Erfahrung, dass man nur dann ein
 ### Aus dem Grundschulmagazin
 - **Architekt und Baumeisterin** (Kl. 1–2, kooperativ): Ein Kind beschreibt ein Gebäude aus fünf bis sechs bunten Einheitswürfeln, das andere baut es ohne Sicht nach – so werden Lagebeziehungen spielerisch geübt; mit Differenzierung und Höherführung. [[gsm-2022-2 23–25]]
 
+### Aus Grundschule Mathematik
+- **Baudiktate in Klasse 1 und 2? Klar!** (Kl. 1–2): Kinder bauen Steckwürfelgebäude nach mündlichem Diktat („Stelle den Zweierturm vor den blauen Würfel“), gestützt durch Wort- und Bildkarten an der Tafel. Später nehmen sie eigene Baudiktate mit der App Book Creator auf. Schwerpunkt: Lagebegriffe und Beschreiben. [[gm-70 8–11]]
+- **Bauen mit Klötzchen und Köpfchen** (Kl. 1): Zweifarbige Mauern: Ein vorgegebenes Mauerstück wird zu einem 4×4×1-Quader ergänzt. Die Kinder suchen möglichst alle Lösungen aus zwei zusammenhängenden, komplementären Teilen und halten sie mit Bauwinkel und Bauplan fest. [[gm-70 12–15]]
+- **Quadermehrlinge? Ja! In Klasse 1? Ja!** (Kl. 1): Aus Topfschwämmen Quaderdrillinge und -vierlinge bauen und alle Möglichkeiten finden. [[gm-84 12–15]]
+- **Würfelgebäude zerlegen** (Kl. 1): Gebäude aus sechs Würfeln zerlegen und beschreiben; Lagebeziehungen und Begriffe nutzen, um Gleiches und Verschiedenes zu erkennen. [[gm-89 12–14]]
+- **„Ich sehe was, was du nicht siehst“** (Kl. 2–3): Gebäude aus zwei dreifarbigen Quadern auf einem Raster aus verschiedenen Blickwinkeln betrachten und Ansichten zuordnen. [[gm-84 20–23]]
+- **Würfelmauern planen** (Kl. 3–4): Mauern aus 2-cm-Würfeln mit sich wiederholender Mustereinheit: Kinder planen gedanklich, dokumentieren den Plan, setzen ihn um und überprüfen ihn. Partnerspiel: Ein Kind beschreibt seine Mauer, das andere baut sie ohne Sicht nach. [[gm-70 24–27]]
+- **Ansichten zeichnen wie ein Profi** (Kl. 3–6): Dreitafelansicht wie bei Ingenieuren: Quadergebäude werden von vorn, von der Seite und von oben gezeichnet und umgekehrt nach Dreitafelansicht gebaut. Mit Karteikarten zu Gebäuden aus 2 bis 5 Bausteinen und Hinweisen zur Bewertung. [[gm-70 28–31]]
+- **Wie viele Würfel sind es?** (Kl. 3): Würfelquader so darstellen, dass andere sie ohne Nachbauen verstehen: eigene Zeichnungen entwickeln, vergleichen und die Würfelanzahl bestimmen. [[gm-77 20–23]]
+- **Wie wurde das Würfelgebäude verändert?** (Kl. 3): Zusammenhänge zwischen Würfelgebäuden erkennen, nachbauen, sortieren und Veränderungen kenntlich machen. [[gm-89 28–31]]
+
 ### Weitere Ideen
 - **Würfelstadt:** Gemeinsam eine Stadt bauen, Pläne zeichnen. [[ohne Beleg]]
 - **Mindestens – höchstens:** Zu einer Ansicht das kleinste und das größte passende Gebäude bauen. [[ohne Beleg]]

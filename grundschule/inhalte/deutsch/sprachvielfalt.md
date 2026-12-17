@@ -94,6 +94,18 @@ Sprachen verändern sich: Neue Wörter (Handy, Selfie), Fremdwörter, alte Wört
 - **Was ist an dem Witz lustig?** Doppeldeutige Sprachwitze („Wo wohnen Katzen? Im Miezhaus.“) bringen Kinder dazu, über Sprache zu sprechen und Wortbedeutungen bewusst zu machen. [[gsm-2026-1 13]]
 - **Dialekte und Akzente im Animationsfilm** (Kl. 3–4): Die Kinder hören genau hin, wie Dialekte und Akzente Figuren charakterisieren und Schauplätze verorten – oft klischeehaft oder übertrieben – und sprechen über diese Wirkung. [[gsm-2026-1 35–36]]
 
+### Aus Grundschule Deutsch
+- **Wazn Teez?** (Kl. 1–5): Einladung zum Gespräch über Sprache mit allen Kindern der Klasse. [[gd-72 14–17]]
+- **Nachdenken über Sprache(n)** (Kl. 1–2): Schon Kinder im Vorschulalter denken über Sprache nach. Der Beitrag zeigt, wie dieses Nachdenken über Sprache(n) im Unterricht aufgegriffen wird. [[gd-75 24–27]]
+- **Ein ganz besonderes Geschenk** (Kl. 1–4): Mit dem Bilderbuch „Der kleine Drache“ (Niemann) chinesische Schriftzeichen entdecken und dabei über Schrift nachdenken. [[gd-85 26–29]]
+- **Sprache vernetzt lernen** (Kl. 2): Wortschatzarbeit unter Berücksichtigung bildungssprachlicher Merkmale an einem Unterrichtsbeispiel, besonders mit Blick auf Kinder mit Deutsch als Zweitsprache. [[gd-75 13–15]]
+- **Das crazy!** (Kl. 3–6): Jugendsprache untersuchen: Kinder vergleichen standard- und jugendsprachliche Texte und denken über ihren eigenen Sprachgebrauch nach. [[gd-90 35–37]]
+- **Sprachen sicht- und hörbar machen**: Mehrsprachige Kinder beherrschen meist Begrüßungsformeln und einfache Floskeln in ihren Sprachen. Das Materialpaket greift diese auf, um Sprachen in den Unterricht zu holen. [[gd-75 16]]
+- **Supermarket – Supermercato – Супермаркет**: Literacyförderung in sprachheterogenen Klassen; Literacy-Box „Supermarkt“ in acht Sprachen. [[gd-75 31–34]]
+
+### Aus dem Fördermagazin
+- **Spannende Sprachen** (ab Kl. 3): Ein großer Teil der Kinder und Jugendlichen bringt vielfältige mehrsprachige Fähigkeiten mit in die Schule, die im Unterricht aber oft nicht berücksichtigt werden. [[fm-2025-2 6–11]]
+
 ### Weitere Ideen
 - **Sprachenporträt:** Kinder malen ihre Sprachen in eine Körperumriss-Figur. [[ohne Beleg]]
 - **Willkommensplakat** in allen Klassensprachen. [[ohne Beleg]]

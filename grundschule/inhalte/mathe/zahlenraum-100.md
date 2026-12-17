@@ -118,6 +118,12 @@ Das Kind ist in der Lage, …
 - **Fit im Hunderterfeld?** (Kl. 2): Die Kinder orientieren sich im Hunderterfeld, erstellen eigene Rätsel dazu und schätzen ihr Können selbst ein – mit Fokus auf Kommunizieren und Problemlösen. [[gsm-2021-5 14]]
 - **Werkstatt zum Stellenwertverständnis** (Kl. 1–4): Zehner, Einer, Zahl zuordnen, Zahlen beschreiben, Dienes-Material, eine App und ein Mahiko-Lernvideo vernetzen die Darstellungen. [[gsm-2023-4 13–15]]
 
+### Aus Grundschule Mathematik
+- **Vierersummen in der Hundertertafel** (Kl. 2–3): Summen von vier Feldern in der Hundertertafel untersuchen und Muster geometrisch wie arithmetisch begründen. [[gm-87 16–19]]
+
+### Aus dem Fördermagazin
+- **Stellenwertverständnis aufbauen** (ab Kl. 2): Ein tragfähiges Verständnis des Stellenwertsystems ist ein wesentliches Lernziel der Grundschule, das für viele Lernende eine große Herausforderung darstellt. [[fm-2024-4 18–23]]
+
 ### Weitere Ideen
 - **Hundertertafel-Puzzle:** Zerschnittene Tafelausschnitte wieder zusammensetzen. [[ohne Beleg]]
 - **Zahlenstrahl-Kordel:** Eine lange Schnur durchs Klassenzimmer mit Wäscheklammern und Zahlenkarten – Zahlen einordnen. [[ohne Beleg]]

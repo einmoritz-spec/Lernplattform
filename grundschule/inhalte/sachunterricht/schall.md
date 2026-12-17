@@ -17,10 +17,14 @@ Was ist eine Schallwelle? Wenn wir etwas hören, wackelt irgendwo etwas – eine
 - **Lautstärke** hängt davon ab, wie **stark** etwas schwingt (Einheit Dezibel, dB).
 - **Tonhöhe** hängt davon ab, wie **schnell** etwas schwingt: schnell = hoch (kurze, straffe Saite, kurzes Gummi), langsam = tief (langes Gummi).
 
+Die Luftteilchen wandern dabei nicht mit, sie schwingen nur um ihre Ruhelage hin und her. Große Auslenkung (**Amplitude**) hören wir als laut, kleine als leise. Die Zahl der Schwingungen pro Sekunde heißt **Frequenz** und wird in **Hertz (Hz)** angegeben: 1 Hz = 1 Schwingung pro Sekunde. Gleichmäßige Schwingungen hören wir als **Ton** (Kammerton A: 440 Hz), zusammengesetzte Töne aus Grund- und Obertönen als **Klang**, unregelmäßige Schwingungen als **Geräusch** – in der Sprache sind die Vokale Klänge, die Konsonanten Geräusche. Junge, gesunde Menschen hören etwa **20 bis 20.000 Hz**; darunter liegt der **Infraschall** (Wale verständigen sich damit über Hunderte Kilometer), darüber der **Ultraschall** (Fledermäuse, junge Mäuse). Mit dem Alter gehen die hohen Töne verloren: Mit 60 hört man oft nur noch bis etwa 8000 Hz. [[gs-91 7]]
+
 Schall ist in Luft etwa **340 m/s** schnell. Bei Gewitter: Blitz sehen, **3 Sekunden zählen = 1 km** Entfernung.
 
 ### Das Ohr
 Äußeres Ohr (Ohrmuschel, Gehörgang), **Trommelfell**, Mittelohr (Gehörknöchelchen: Hammer, Amboss, Steigbügel), **Innenohr** (Hörschnecke, Gleichgewichtsorgan), **Hörnerv** zum Gehirn. Zwei Ohren helfen, die **Richtung** zu erkennen.
+
+Die Gehörknöchelchen wirken wie ein **Hebel**: Sie machen aus den großen Schwingungen des Trommelfells kleinere, aber kräftigere Schwingungen des Steigbügels. Das ist nötig, weil das Innenohr mit **Flüssigkeit** gefüllt ist und Luftschall dort sonst kaum ankäme. In der Hörschnecke sitzen auf einer schwingenden Membran rund 3.500 innere und etwa 12.000 äußere **Haarzellen**; werden sie gebogen, entsteht ein elektrischer Impuls. Schon hier wird der Schall nach Tonhöhen sortiert: **hohe Töne** am Anfang der Schnecke, **tiefe** an ihrer Spitze. Über den Hörnerv und mehrere Umschaltstationen gelangt die Information in die Hörrinde im **Schläfenlappen** des Gehirns. [[gs-91 7]]
 
 ### Echo und Dämmung
 Schall wird von harten Flächen **zurückgeworfen** (Echo) und von weichen Stoffen **geschluckt** (Vorhang, Teppich). Deshalb halten **Schalldämmung** und Teppiche Räume leiser.
@@ -34,6 +38,9 @@ Dauerhafte Lautstärke über **85 dB** kann das Gehör schädigen. Kinder lernen
 ## Typische Fehler
 - Laut und hoch werden verwechselt.
 - Schall „fliegt“ durch den leeren Raum.
+- **Schall sind Teilchen, die durch die Luft fliegen:** Kinder stellen sich Geräusche oft als Teilchen vor, die die Luft transportiert – beim Sprechen „pusten“ wir das Gesagte heraus. Durch Wände und Türen kommt Schall dann nur durch kleine Luftlöcher, und lauter heißt „mehr“ oder „größere“ Teilchen. Tatsächlich breitet sich Schall in festen Stoffen meist sogar besser aus als in Luft. [[gs-91 4–5]]
+- **Schall = Echo oder etwas Unhörbares:** Den Begriff kennen Kinder vom „Schallen“ und „Nachhallen“ oder von Fledermäusen und Delfinen. [[gs-91 4]]
+- **Schallwellen wie Wasserwellen:** Kinder denken bei „Welle“ an Wellen, die sich wie auf dem Wasser auf und ab bewegen; Klangschalen mit Wasser verstärken diesen Eindruck noch. Schall wird aber durch Druck- und Dichteschwankungen weitergegeben, die Teilchen schwingen in Ausbreitungsrichtung hin und her. [[gs-91 4]]
 - „Der Ton fliegt durch die Luft“: Viele Kinder denken sich Töne objektartig – wie Noten oder einen Ball, die von der Gitarre zum Ohr fliegen. Auch wer von „Schallwellen“ spricht und Kreisbögen zeichnet, verbindet das oft noch mit dieser Vorstellung. [[gsm-2023-6 13]]
 
 ## Bilder
@@ -54,6 +61,13 @@ Zwei Becher mit gespanntem Faden verbinden: Schall wandert durch den Faden.
 ## Unterrichtsideen
 ### Aus dem Grundschulmagazin
 - **Wie hören wir?** (Kl. 2–4): Die Kinder zeichnen zuerst, wie der Ton der Gitarre zum Ohr kommt, und nähern sich dann mit Versuchen und Modellen der Physik des Hörens – vom Wackeln der Saite bis zum Mittelohr. [[gsm-2023-6 13–14]]
+
+### Aus Grundschule Sachunterricht
+- **Wie kommt das Meer ins Schneckenhaus?** (Kl. 1–4): Rauschen in Hohlkörpern: Kinder erfahren akustische Phänomene, erzeugen Töne mit Hohlkörpern und bauen aus einem Weinbergschneckenhaus eine einfache Tröte. Sie experimentieren und konstruieren. [[gs-91 9–15]]
+- **Sehen mit den Ohren, Hören mit den Füßen** (Kl. 3–4): Hören bei Tieren: Die Kinder lernen das Hören bei Fledermaus, Fisch, Elefant und Schlange kennen, auch Richtungshören sowie Ultra- und Infraschall. Mit Hörbeispielen und einem Fledermausmodell erfassen sie die Echoortung. [[gs-91 28–35]]
+
+### Aus dem Fördermagazin
+- **Die Klangwerkstatt**: Sprachförderung ist ein essenzielles Ziel – auch im Musikunterricht. In der hier vorgestellten Unterrichtsstunde erkunden die Schüler:innen ausgewählte Instrumente und verschiedene Klangeigenschaften spielerisch und musikalisch. [[fm-2024-2 22–27]]
 
 ### Weitere Ideen
 - **Instrumente bauen** (Gummiband-Gitarre, Rasseln).

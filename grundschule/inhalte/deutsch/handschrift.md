@@ -50,6 +50,19 @@ Auch im digitalen Zeitalter bleibt die Handschrift wichtig: Sie fördert **Gedä
 - **Schreiben wie im Mittelalter** (Kl. 2–4): In der „klösterlichen Schreibstube“ erproben die Kinder alte Beschreibstoffe und die Karolingische Minuskel. [[gsm-2024-6 11–12]]
 - **Fingerfitness vor dem Schreiben** (Praxisblog): Ein- bis zweiminütiges Ritual mit Piano spielen auf dem Tisch, Fingergruß, Kneten, Perlen fädeln oder Schreiben in der Luft; dazu Wellen, Schleifen und Spiralen zur Musik. Schwierige Verbindungen („en“, „ch“, „sch“) werden spielerisch automatisiert: Wie viele „en“ schaffst du in 20 Sekunden? [[gsm-2026-2 55]]
 
+### Aus Grundschule Deutsch
+- **Von der Druckschrift direkt zur eigenen Handschrift** (Kl. 1–4): Im Modellprojekt „FlowBY“ entwickeln Klassen einphasig eine flüssige, persönliche Handschrift ohne klassische Schreibschrift. [[gd-88 23–25]]
+- **Schreibmotorik stärken!** (Kl. 1–4): Feinmotorik und Wahrnehmung mittels Neuroathletik fördern. [[gd-88 30–32]]
+- **Buchstaben „nachhaltig“ einführen** (Kl. 1–2): Schon bei der Buchstabeneinführung lassen sich die Weichen für eine flüssige, leserliche Handschrift stellen, ohne dass Kinder später umlernen müssen. [[gd-88 33–35]]
+- **Schriftgespräche** (Kl. 2–4): Kinder kommen mit sehr unterschiedlichen Erfahrungen zur Schrift in die Schule. Im Gespräch über Druckschrift und Handschrift entwickeln sie ihre eigene Handschrift. [[gd-77 27–29]]
+- **So schreibe ich! Und wie schreibst du?** (Kl. 3–4): Gespräche über Handschrift. [[gd-72 30–33]]
+- **Handschrift als Herausforderung?!**: Wie Handschreiben nicht zur Qual wird: Der Beitrag beleuchtet Schwierigkeiten mit der Handschrift. [[gd-88 12–14]]
+- **Mythen und Fakten rund ums Handschreiben**: Welche etablierten Praktiken beim Handschreibenlernen sind wirksam, welche eher schädlich? Mit wissenschaftlichem Blick werden Mythen geprüft. [[gd-88 15–16]]
+
+### Aus dem Fördermagazin
+- **Schriftgebrauch im Alltag**: Schreibanlässe für zu Hause integrieren. [[fm-2022-1 7–11]]
+- **Schriftgeschichte**: Mit der Entwicklung der Schrift das Schreiben reflektieren. [[fm-2022-1 12–16]]
+
 ### Weitere Ideen
 - **Schwungübungen mit Musik:** Wellen, Girlanden, Kreise mit Fingern oder Stiften zu Musik.
 - **Schreibmotorik-Stationen:** Knete, Fädeln, Sand schreiben. Rollen, Fädeln, Kneten, Scherenschnitte zur Stärkung der Handmuskulatur.

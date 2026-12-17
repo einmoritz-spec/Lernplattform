@@ -101,6 +101,18 @@ Mögliche Kennwerte: häufigster Wert (Modalwert), größter Wert (Maximalwert),
 - **Schlagzeile unter der Lupe** (Kl. 3–4): „Hausaufgaben leiden, weil Schulkinder zu viel fernsehen“ – die Kinder addieren die Hausaufgaben- und Fernsehzeiten dreier Kinder, tragen sie in gestapelte Punktdiagramme der Klasse ein, prüfen mit einer Kinderantwort, ob die Daten einen Zusammenhang belegen, und formulieren Schlagzeilen, die zu den Daten passen. [[gsm-2024-2 22–23]]
 - **Insekten in Zahlen** (fächerverbindend mit Sachunterricht): Insektenmenge eines Singvogels im Jahr berechnen, Nahrungszusammensetzung des Hausrotschwanzes betrachten, den Rückgang von Schmetterlingsarten im Diagramm deuten und ein insektenfreundliches Schulgelände entwerfen (Flächeninhalte). Siehe [Insekten und Bienen](#/thema/sachunterricht/insekten-bienen). [[gsm-2024-2 27–28]]
 
+### Aus Grundschule Mathematik
+- **Lange und kurze Haare** (Kl. 2): Auf dem Schulhof stellen sich Kinder als Merkmalsträger in eine Zweifeldertafel – Statistikbegriffe am eigenen Körper. [[gm-88 12–13]]
+- **„Wir brauchen zwei Angaben für den Graphen“** (Kl. 3–4): Diagramme und Graphen durch Bewegung verstehen: Eckendiskussion und Bewegungsgeschichten im Table Set. [[gm-88 28–29]]
+- **Wetterdaten aufbereiten** (Kl. 4–6): Historische Wetterdaten des Deutschen Wetterdienstes in einer Tabelle lesen, Begriffe klären und Diagramme erstellen – Bezug zum Klimawandel. [[gm-77 28–31]]
+
+### Aus dem Fördermagazin
+- **Daten! Analog und digital?**: Lernchancen und Grenzen analoger und digitaler Lernszenarien. [[fm-2021-4 8–12]]
+- **„Dieser Stein bin ich!“**: Umgang mit Daten von Anfang an. [[fm-2021-4 13–17]]
+- **Sind Gummibären fair?**: Darstellungen von Daten entwickeln und nutzen. [[fm-2021-4 18–23]]
+- **Daten inklusiv**: Hintergründe und Beispiele zum Darstellen und Deuten von Daten. [[fm-2021-4 24–29]]
+- **Daten für Kinder**: Anregungen für das Sammeln, Darstellen und Interpretieren. [[fm-2021-4 30–36]]
+
 ### Weitere Ideen
 - **Wetterbeobachtung:** Einen Monat Temperatur messen und als Liniendiagramm zeichnen. [[ohne Beleg]]
 - **Schulweg-Verkehrszählung:** Autos, Fahrräder, Fußgänger zählen (mit Sicherheit). [[ohne Beleg]]

@@ -67,6 +67,13 @@ Gegenstände auf dem Tisch fotografieren (von oben) und mit Zeichnung vergleiche
 - **Digitaler Reiseführer** (Kl. 4): Mit der App Book Creator gestalten die Kinder einen E-Book-Reiseführer, z. B. zu einem Bundesland, mit Karten, Bildern und Tonaufnahmen. [[gsm-2021-6 17]]
 - **Wir befragen Bilder!** (Kl. 3–4): In Gruppen stellen die Kinder geographische Fragen an ein Bild (z. B. eines Flusses) und entwickeln mit Informationskarten differenzierte Antworten. [[gsm-2021-6 32]]
 
+### Aus Grundschule Mathematik
+- **„Wir mussten von hier bis ganz dahinten messen“** (Kl. 3–4): Den eigenen Schulhof maßstäblich verkleinert kartieren. [[gm-88 24–27]]
+
+### Aus Grundschule Sachunterricht
+- **Hier wohne ich!** (Kl. 3–4): Lernort Stadt: Die Kinder lernen ihre Umgebung kennen, entdecken Funktionen einer Stadt oder eines Dorfs, erkunden Orte in ihrer Verschiedenheit und reflektieren, wie Räume zusammenhängen. [[gs-92 7–15]]
+- **Wo geht’s denn hier zu den Elefanten?** (Kl. 3–4): Zoo- und Gehegepläne: Die Kinder vergleichen Gehegepläne, finden mit ihnen Wege, entwerfen ein Gehegemodell und erstellen eigene Karten. Sie verstehen den Schritt von der Karte in den Realraum und zurück. [[gs-106 22–31]]
+
 ### Weitere Ideen
 - **Schatzkarte** für den Schulhof erstellen.
 - **Orientierungslauf** mit Plan.

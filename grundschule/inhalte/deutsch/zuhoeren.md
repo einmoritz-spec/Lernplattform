@@ -93,6 +93,17 @@ Hörverständnis ist Teil der **Lesekompetenz**: Wer Geschichten gut verstehen k
 - **Die Teufelskicker – Zuhörheft** (Kl. 3–4): Zur ersten Folge des Fußball-Hörspiels bearbeiten die Kinder ein Zuhörheft und verbinden Zuhören mit literarischem Lernen. [[gsm-2024-3 39]]
 - **Mündliche Sprachförderung von Anfang an:** Für Kinder mit geringer Sprachkompetenz zeigt der Beitrag Fördermöglichkeiten zu Hören, Sprechen und Zuhören – den Grundlagen, um sich auf Unterricht in allen Fächern einlassen zu können. [[gsm-2025-5 51]]
 
+### Aus Grundschule Deutsch
+- **„Ich Monster“, sagte Monster, „du Schmaus!“** (Kl. 1–2): Zum Bilderbuch „Ich Monster“, sagte Monster, „du Schmaus!“: Erstklässler hören genau zu und entdecken fantastische Erzählwelten. [[gd-80 25–27]]
+- **Da hör ich nochmal rein …** (Kl. 1–2): Ein Zuhörrätsel in Gruppen: Jedes Kind achtet auf andere Hinweise, gemeinsam lösen sie das Rätsel – selektives Zuhören und Kooperation. [[gd-80 28–30]]
+- **Hör mal wieder zu** (Kl. 1–4): Zuhören durchgängig fördern: Zuhörsituationen im Unterrichtsalltag bewusst gestalten und mit den Kindern reflektieren. [[gd-80 31–33]]
+- **Zuhörtrick macht fit** (Kl. 2–4): Zuhörstrategien werden im Unterricht ausdrücklich erarbeitet, damit Kinder ihre Aufmerksamkeit in Gesprächen gezielt lenken und Aufgaben planvoll bewältigen. [[gd-80 15–17]]
+- **„Gerissen wie eine Maus“** (Kl. 3–4): Anhand der Geschichte „Narinders Maus“ erleben Viertklässler:innen, wie sich Annahmen über Figuren beim Hören verändern. [[gd-80 18–21]]
+- **Jeder hört für sich allein** (Kl. 3–4): In der Klasse 3e wird die Geschichte vom grünen Fahrrad gehört; ein Kind merkt, dass es sich nicht alle Farben merken kann. Daran wird individuelles Zuhören erschlossen. [[gd-80 22–24]]
+- **Hört gut zu!**: Was heißt eigentlich „gutes“ Zuhören? Der Beitrag zeigt, wie sich Zuhörkompetenz situationsangemessen erfassen lässt. [[gd-80 8–10]]
+- **Zuhören beobachten, unterstützen, reflektieren**: Der Erfolg beim Zuhören hängt davon ab, wie bewusst Herausforderungen wahrgenommen und Kompetenzen unterstützt werden. Kompetente Zuhörer:innen entnehmen gezielt Informationen und überwachen ihr Verstehen. [[gd-80 14]]
+- **Scannen, lauschen, legen**: Ein Material zum Heft: Eine Suchgeschichte um Denis und seinen Hund Buddy, bei der die Kinder mit digitalen Medien scannen, lauschen und legen. [[gd-81 14]]
+
 ### Weitere Ideen
 - **Geräusche-Memory und -Raten:** Geräusche aufnehmen und zuordnen. [[ohne Beleg]]
 - **Hörspiel-Werkstatt:** Eine Geschichte vertonen mit Geräuschen, Musik und Sprechrollen, mit dem Tablet aufnehmen und vorspielen. [[ohne Beleg]]

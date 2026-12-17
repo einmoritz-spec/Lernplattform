@@ -45,6 +45,9 @@ Lesen- und Schreibenlernen gehören zusammen. Kinder, die sicher lautieren, vers
 - **Der Buchstabendschungel** (Kl. 1): Das Bilderbuch von Ursula Poznanski als Anlass für Sprachförderung auf der alphabetischen Stufe („Ziger, Miger oder Tiger?“). [[gsm-2025-1 30]]
 - **Zehn Grundsätze zur Anlauttabelle:** z. B. die zum Lehrgangswerk passende Tabelle nutzen, aber ihre Stärken und Schwächen kennen; den Umgang intensiv üben; ein Schreibheft für die individuellen Schreibversuche führen; geschriebene Texte immer wertschätzen (Autorenkonferenzen). [[gsm-2025-5 42]]
 
+### Aus dem Fördermagazin
+- **Sprachstandserfassung am Schulanfang**: Ein diagnostisches Gespräch mit der Anlauttabelle. [[fm-2022-3 15–19]]
+
 ### Weitere Ideen
 - **Buchstabenhaus:** Jede Woche ein neuer Buchstabe mit Fühlbuchstaben, Kneten, Spuren. Jedes Kind „besitzt“ einen Buchstaben und sucht Gegenstände dazu.
 - **Anlaut-Kiste:** Gegenstände, deren Anlaute geübt werden, in Kisten sortieren.

@@ -90,6 +90,10 @@ Die Waldfibel nennt viele Nahrungsbeziehungen, aus denen sich ein Nahrungsnetz d
 ![Nahrungskette](sachunterricht/nahrungskette-gross.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Sachunterricht
+- **Wie leben Tiere im Zoo?** (Kl. 2–4): Tiere im Zoo: Kinder fertigen Steckbriefe an, reflektieren die Bedürfnisse verschiedener Lebewesen und beobachten Zootiere systematisch, um ihr Verhalten zu deuten. [[gs-106 8–11]]
+- **Gibt es hier Füchse?** (Kl. 3–4): Stadtfüchse: Die Kinder erkunden ihr Schulumfeld und prüfen, ob es die Ansprüche von Füchsen an einen Lebensraum erfüllt. Sie dokumentieren ihre Funde und erfahren, dass Menschen und andere Arten gemeinsam Teil der Natur sind. [[gs-98 21–27]]
+
 ### Aus der Waldfibel
 - **Hände weg vom Ameisenhügel:** Wer einen Stock in dieses Gebilde bohrt, gefährdet das gesamte Ameisenvolk. Einen Ameisenhügel zu zerstören, ist nicht nur dumm. Es ist verboten. Denn Waldameisen und ihre Nester stehen unter Naturschutz. [[wf 69]]
 - **Totholz bedeutet Leben:** In modrigen Stämmen finden Salamander und Kröte Unterschlupf, Wildbienen ziehen hier ihre Brut groß, Spechte zimmern ihre Höhlen in alten Bäumen und schaffen damit Schlafgelegenheiten für Fledermäuse. Rund ein Fünftel aller Waldtiere und unzählige Pflanzen sind auf Totholz angewiesen. [[wf 53]]

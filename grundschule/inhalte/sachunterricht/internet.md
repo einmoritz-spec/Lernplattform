@@ -54,6 +54,12 @@ Quellen vergleichen, **Absender** ansehen, **Datum**, **Beweisbild**. Künstlich
 - **Stark gegen sexuellen Missbrauch im Netz** (Kl. 2–4): Mit altersgerechten Beispielgeschichten lernen die Kinder Warnsignale in Online-Chats zu erkennen, sich zu schützen und Hilfe zu holen. [[gsm-2025-3 24–25]]
 - **PrimarWebQuest** (Kl. 2–4): In einer projektorientierten Einheit verarbeiten die Kinder vorausgewählte Informationen aus verschiedenen Internetquellen und präsentieren ihre Ergebnisse. [[gsm-2023-1 32]]
 
+### Aus Grundschule Sachunterricht
+- **Programmieren erproben und kritisch reflektieren** (Kl. 1–4): Lernort FabLab: Kinder sammeln Informationen und Erfahrungen zum Programmieren, entwickeln Ideen für technische Produkte und werden mit technischen Mitteln kreativ tätig. [[gs-92 23–29]]
+
+### Aus dem Fördermagazin
+- **Klick, klick, … stopp!** (Kl. 2–3): Kinder haben ein Recht auf Sicherheit und Privatsphäre. Diese Unterrichtsidee soll Kinder bestärken, dass sie sichere Daten von unsicheren Daten unterscheiden können. [[fm-2025-3 14–19]]
+
 ### Weitere Ideen
 - **Internet-Führerschein** (z. B. Internet-ABC).
 - **Passwort-Wettbewerb:** Wer erfindet den besten Merksatz? Starke Passwörter.

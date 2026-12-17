@@ -58,6 +58,9 @@ Sand und Salz mischen, in Wasser lösen, filtern (Sand bleibt im Filter), Wasser
 - **Bleibt das Gewicht beim Schmelzen gleich?** siehe [Wasser – Zustandsformen und Wasserkreislauf](#/thema/sachunterricht/wasser). [[gsm-2023-6 21]]
 - **Dem Mikroplastik auf der Spur:** siehe [Müll trennen, vermeiden und recyceln](#/thema/sachunterricht/muell). [[gsm-2023-5 42]]
 
+### Aus Grundschule Sachunterricht
+- **Den Stein ins Rollen bringen** (Kl. 1–4): Baustoff Ziegel: Kinder erkennen Funktionen von Bauwerken, benennen Baustoffe, erforschen die Eigenschaften von Ton und seine Veränderbarkeit und verfolgen die Geschichte der Ziegelherstellung. [[gs-93 4–11]]
+
 ### Weitere Ideen
 - **Materialkiste** mit Proben zum Fühlen und Testen.
 - **Forscherprotokoll:** Vermutung – Versuch – Ergebnis. Eigenschaften testen und in Tabelle eintragen.

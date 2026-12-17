@@ -90,6 +90,11 @@ Das Domino „Längen“ übt 1 mm, 1 cm, 1 m, 1 km und die Wörter **die Länge
 ![Lineal](mathe/laengen.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **5-mal ein ganzer Stock** (Kl. 2–3): Mit dem Bilderbuch „Stück für Stück“ (Leo Lionni) stellen Kinder ihre Messvorstellungen dar: Was heißt messen mit verschiedenen Einheiten? Inklusiv erprobt. [[gm-77 16–19]]
+- **1-Meter-Detektive** (Kl. 2–3): Mit Meterstäben auf dem Schulhof Längen von 1 m suchen – Stützpunktvorstellung zum Meter. [[gm-88 16–17]]
+- **Mit Bewegung messen wir genauer** (Kl. 3–4): Ausgehend von einem Bilderbuch ein Konzept zum Messen durch Bewegung entwickeln – Einheiten, Lücken, Genauigkeit. [[gm-88 20–23]]
+
 ### Aus PIKAS [[pkddinohinw 2]] [[pkdkdsup1 1–2]]
 - **Konkrete Messerfahrungen sammeln:** verschiedene Größen mit Messgeräten bestimmen und dokumentieren; dieselbe Länge mit unterschiedlichen Maßeinheiten ausmessen. [[pkdwmessen 1]]
 - **Lineal zeichnen** als Mathebrief, um Vorstellungen über Einheiten und Untereinheiten sichtbar zu machen. [[mat pkdbrieflin:1]]

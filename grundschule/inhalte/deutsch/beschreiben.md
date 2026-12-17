@@ -37,6 +37,10 @@ Meinung statt Beschreibung („schön“, „toll“), Erzählen statt Beschreib
 ### Aus dem Grundschulmagazin
 - **Vom Video zum Rezept** (Kl. 2–4): Die Lehrkraft zeigt ein selbst gedrehtes Rezept-Tutorial (z. B. Waffeln, Pfannkuchen) – anders als Bildfolgen zeigt es jeden Arbeitsschritt eindeutig, und jedes Kind kann im eigenen Tempo zurückspulen. Die Kinder schreiben daraus eine Vorgangsbeschreibung (Kriterien per Placemat, Checkliste, Schreibkonferenz), drehen eigene Tutorials und kochen oder backen zum Schluss. [[gsm-2021-6 58]]
 
+### Aus Grundschule Deutsch
+- **Beschreibe genau! – Doch was bedeutet „genau“?** (Kl. 3–4): Was heißt eigentlich „genau“? Kinder zerlegen Arbeitsaufträge in ihre fachlichen und sprachlichen Teile und lernen so, was eine Aufgabe von ihnen verlangt. [[gd-71 30–31]]
+- **„Wer zuerst da ist, hat gewonnen!“** (Kl. 4): Spielanleitungen untersuchen und selbst schreiben: wiederkehrende Muster erkennen und die sprachlichen Mittel des Anleitens nutzen. [[gd-83 24–26]]
+
 ### Weitere Ideen
 - **Fundbüro-Spiel:** Verlorene Gegenstände beschreiben, andere finden den passenden.
 - **Bilddiktat:** Ein Kind beschreibt ein Bild, das andere zeichnet.

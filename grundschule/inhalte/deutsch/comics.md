@@ -55,6 +55,11 @@ Comics lesen und ordnen, Sprechblasen ergänzen, Comics selbst zeichnen (Storybo
 - **Comics als Lesemotivatoren:** Vorbereitende Übungen zu Bild und Text, dann die Arbeit mit zwei Comics zur Leseförderung und Schulung der Bildlesekompetenz. [[gsm-2023-5 31–33]]
 - **Lyrik-Comics:** Gedichte, Bildgeschichten und Lieder aus „Lyrik-Comics“ – siehe [Gedichte](#/thema/deutsch/gedichte). [[gsm-2021-4 15]]
 
+### Aus Grundschule Deutsch
+- **Was wäre die Welt ohne ein Abenteuer?** (Kl. 3–4): Mit der Comicreihe und Serie „Hilda“ das Muster der Heldenreise entdecken und eigene Abenteuergeschichten entwickeln. [[gd-83 27–30]]
+- **Lesekönnen und Leselust**: Eigene Comicproduktionen zum Bilderbuch „Schläfst du?“ verbinden Lesekönnen und Leselust. [[gd-91 24–27]]
+- **„… niemand weiß, wann es angefangen hat“**: Am Erstlesecomic „Timothy Top“ lernen Kinder den Umgang mit Bild, Text und Erzählen im Comic; sie füllen Leerstellen und erstellen eigene Produktionen. [[gd-91 34–36]]
+
 ### Weitere Ideen
 - **Comic-Werkstatt mit Vorlagen und Sprechblasen-Stempeln:** Eigene Comics zeichnen.
 - **Stumme Bilderbücher gemeinsam erzählen:** Bilder lesen, Geschichten erfinden.

@@ -39,6 +39,12 @@ Kinder können selbst **produzieren**: Foto, Film, Hörspiel, Zeitung. So verste
 ### Aus dem Grundschulmagazin
 - **Auf dem Weg zum Faktencheck** (Kl. 3–4): Ein irritierender Text („Papierfresserlein“) wird Schritt für Schritt auf seinen Wahrheitsgehalt geprüft – vom Unterschied zwischen Märchen und Fake News bis zur Gestaltung des Textes. [[gsm-2022-4 52]]
 
+### Aus Grundschule Sachunterricht
+- **Fake News im Sachunterricht** (Kl. 3–4): Fake News: Kinder verstehen, dass nicht alle digitalen Informationen seriös sind, lernen Manipulationstechniken bei Bildern und Memes kennen, überprüfen Falschinformationen und lernen journalistische Faktenchecks kennen. [[gs-96 30–36]]
+
+### Aus dem Fördermagazin
+- **Alles Fake, oder?** (Kl. 4): Die Ergebnisse sind eindeutig: Immer mehr Schüler:innen informieren sich mithilfe der sozialen Medien. Inwiefern kann in der Schule der Umgang damit geübt werden, und was sollte dabei berücksichtigt werden? [[fm-2024-3 12–15]]
+
 ### Weitere Ideen
 - **Medientagebuch mit Auswertung als Diagramm (Mathematik).**
 - **Medienwerkstatt:** eigene Zeitung oder Radiosendung. Hörspiel, Film, Fotogeschichte.

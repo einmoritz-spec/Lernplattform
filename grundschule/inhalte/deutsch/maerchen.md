@@ -37,6 +37,7 @@ Märchen erzählen von **Mut, Angst, Neid, Freundschaft und Gerechtigkeit**. Sie
 ![Märchenschloss](deutsch/maerchen.svg)
 
 ## Unterrichtsideen
+### Weitere Ideen
 - **Märchenkoffer mit Requisiten zum Raten:** Gegenstände (Spindel, Apfel, Glasschuh) erkennen.
 - **Märchenwerkstatt:** Bausteine (Held, Gegner, Zauberding, Aufgabe) würfeln. Stationen zu Figuren, Orten, Formeln, Handlung.
 - **Märchen aus aller Welt:** Kinder mit verschiedenen Herkunftssprachen bringen Märchen mit.
@@ -52,6 +53,10 @@ Märchen erzählen von **Mut, Angst, Neid, Freundschaft und Gerechtigkeit**. Sie
 
 ### Aus dem Grundschulmagazin
 - **Der Froschkönig ohne Worte** (Kl. 3–4): Das Märchen ist ganz ohne Schrift erzählt, nur mit stark vereinfachten Zeichnungen und Symbolen in Sprech- und Denkblasen. Mit den gesammelten Märchenmerkmalen (magische Wesen, Gegensätze wie gut – böse, Held, scheinbar unlösbare Aufgabe) gestalten die Kinder anschließend selbst ein Märchen als Comic. [[gsm-2023-5 6]]
+
+### Aus Grundschule Deutsch
+- **Es war einmal ...** (Kl. 3–5): Digitale Medien werden gezielt im Schreibunterricht eingesetzt, um Schreibkompetenz zu fördern; sie bleibt in der Informationsgesellschaft elementar. [[gd-81 22–24]]
+- **Drei auf einen Streich**: Märchen im integrativen Deutschunterricht lesen, hören und schreiben: Wer ein eigenes Märchen schreibt, braucht Wissen über typische Merkmale. [[gd-82 37–40]]
 
 ## Spiele und Methoden
 - **Märchen-Memory:** Figuren und Gegenstände.

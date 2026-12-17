@@ -298,6 +298,13 @@ Kleintiere im Bach mit Kescher fangen und als **Zeigerarten** einordnen: Wer leb
 ### Aus dem Grundschulmagazin
 - **Artenvielfalt im Süßwasser** (Kl. 4): Die Kinder erstellen Steckbriefe zu Süßwassertieren, erfahren, wie Forschende Daten für die Rote Liste sammeln (und dass als ausgestorben geltende Arten manchmal wiederentdeckt werden), und überlegen, was sie als Gemeinschaft tun können. [[gsm-2026-3 24–27]]
 
+### Aus Grundschule Sachunterricht
+- **Schiffe und ihre Wege** (Kl. 3–4): Schiffe und Wasserwege: Kinder lernen Schiffstypen, Seemannssprache, den Beruf Kapitän:in und die Funktion einer Schleuse kennen und setzen sich im Rollenspiel mit den Folgen der Elbvertiefung auseinander. [[gs-95 32–36]]
+- **Einführung in das Rollenspiel „Elbvertiefung“**: Rollenspiel mit Leseheft aus dem Materialpaket. [[gs-95 37–38]]
+
+### Aus dem Fördermagazin
+- **Wasserbewohner und Meeresschutz**: Eine Exkursion in ein zoologisches Aquarium. [[fm-2023-1 24–31]]
+
 ### Weitere Ideen
 - **Gewässerexkursion** mit Keschern und Becherlupen (Sicherheitsregeln!).
 - **Gewässer-Steckbrief:** Teich, Bach und Meer nach Temperatur, Strömung und Salz vergleichen.

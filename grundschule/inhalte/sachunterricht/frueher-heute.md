@@ -55,6 +55,21 @@ Früher war nicht „besser“ oder „schlechter“, sondern anders. Kinder dis
 - **Klösterliche Schreibstube** (Kl. 2–4): Wie entstand ein Buch im Mittelalter? Die Kinder erproben Beschreibstoffe und die Karolingische Minuskel und erleben, wie wertvoll ein Buch einst war. [[gsm-2024-6 11–12]]
 - **Schultüten im Wandel der Zeit** (Kl. 1–4): Woher kommt der Brauch? Schriftliche Belege gibt es aus Sachsen (1780), Jena (1817) und Dresden (1820); damals „ernteten“ Schulanfänger ihre Zuckertüte vom Zuckertütenbaum. Die Kinder vergleichen Aussehen und Inhalt früher und heute und in anderen Ländern. [[gsm-2024-6 29–30]]
 
+### Aus Grundschule Sachunterricht
+- **Auf ins Museum!** (Kl. 1–4): Lernort Museum: Kinder gehen mit historischen Quellen um, lernen Aufbau und Funktion von Museen kennen und erkunden ein Museum selbstständig, mit Vor- und Nachbereitung des Besuchs. [[gs-92 16–22]]
+- **Wie und mit dem wohnen wir?** (Kl. 2–4): Wohnformen: Die Kinder erfahren Wohnen als gestaltbar und führen Gespräche über Formen des Zusammenlebens, ausgehend von außergewöhnlichen Wohnformen wie Tiny House, Hausboot oder Earthship. [[gs-93 24–30]]
+- **„Und schon war er geheilt“** (Kl. 2–4): Gesundheit in Sagen: An Volkssagen als kulturhistorischen Quellen vergleichen Kinder frühere und heutige Erklärungen für Gesundwerden und Krankwerden und erfassen den Wandel des Wissens. [[gs-97 20–28]]
+- **Nichts für die Grundschule?** (Kl. 3–4): Lernort NS-Gedenkstätte: Kinder lernen einen Ort des Gedenkens an Opfer des Nationalsozialismus kennen, beschäftigen sich mit Praktiken des Erinnerns und nehmen Funktion und Wirkung des Ortes wahr. [[gs-92 30–36]]
+- **Kindheit im politischen Zugriff** (Kl. 3–4): Erziehung zur NS-Zeit: Die Kinder lernen Lebenssituationen Gleichaltriger im Nationalsozialismus kennen, vergleichen Lebenswelten früher und heute und analysieren historische Quellen zu Schule und Hitlerjugend. [[gs-99 10–15]]
+- **Ich wurde gerettet** (Kl. 3–4): Überlebens-Geschichten: Anhand von Kinderbüchern zu Biografien Überlebender denken Kinder über gesellschaftliche Rollen und Handlungsmöglichkeiten nach, üben Perspektivübernahme und erstellen eine Zeitleiste. [[gs-99 16–25]]
+- **Jugendliche im Widerstand** (Kl. 3–4): Widerstand: Anhand der Erinnerungen von Gertrud Koch lernen Kinder Formen des Widerstands Jugendlicher im Nationalsozialismus kennen und verstehen Zeitzeug:innenberichte als besondere historische Quelle. [[gs-99 26–31]]
+- **„Es war eine völlig andere Welt“** (Kl. 3–4): Wohnen nach dem Krieg: Kinder stellen Fragen an die Vergangenheit, erfahren, wie Kinder nach dem Krieg wohnten, und erkennen, dass Wissen über die Vergangenheit aus Quellen konstruiert wird. [[gs-99 32–37]]
+- **„Viel besser, viel höher, viel schöner …“** (Kl. 3–4): Kinderlieder in der DDR: Die Kinder erkunden eine Schallplatte samt Cover als historische Quelle, erfahren die Rolle der Musik und des Reisens in der DDR und vergleichen Erinnerungen von Zeitzeug:innen. [[gs-103 10–18]]
+- **Auf der Flucht** (Kl. 3–4): Flucht aus der DDR: Kinder lernen die innerdeutsche Grenze und die Berliner Mauer kennen, erfahren anhand von Bildquellen und Kurztexten von Fluchtversuchen und rekonstruieren Ereignisse mit Zeitzeug:innenberichten. [[gs-103 19–23]]
+- **„Wie war das bei den Jungpionieren?“** (Kl. 3–4): Zeitzeug:inneninterviews: Die Kinder bereiten Interviews vor und führen sie durch, erfahren etwas über Kindheit und Alltag in der DDR und lernen die Perspektivität von Erinnerungen kennen. [[gs-103 24–30]]
+- **„Ich war dreizehn, als die Mauer fiel“** (Kl. 3–4): Graphic Novel: Anhand der Bildgeschichten „ich“ und „Anja“ lernen Kinder den Alltag in der DDR aus West- und Ostperspektive kennen, übernehmen Perspektiven, befragen Zeitzeug:innen und gestalten einen eigenen Comic. [[gs-103 31–36]]
+- **„Was ist aus dem Mittelalter noch erhalten?“**: Kinder stellen Fragen zur Geschichte ihrer Stadt; der Beitrag zeigt, wie man von diesen Fragen ausgehend Sachunterricht plant. [[gs-104 18–26]]
+
 ### Weitere Ideen
 - **Großelterntag** mit Spielen von früher.
 - **Schulmuseum** besuchen (Schreiben mit Griffel).

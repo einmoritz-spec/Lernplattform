@@ -76,6 +76,9 @@ Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit dr
 - **Fehler diagnostizieren und fördern** (Kl. 3): Diagnoseaufgaben mit steigendem Schwierigkeitsgrad, nach Fehlerschwerpunkten kategorisiert (z. B. ein oder zwei Überträge, Null im 1. Summanden oder im Ergebnis), mit Lösungsblättern und analog aufgebauten Förderaufgaben. Aufgaben zu bestimmten Fehlertypen sollen nicht nur symbolisch ausgerechnet, sondern auch mit Materialhandlungen (Mehrsystemblöcke, besonders bei Überträgen) verknüpft werden; Fehler gemeinsam „unter die Lupe“ nehmen. [[gsm-2025-1 40–41]]
 - **Erklärvideos drehen** (Kl. 3–4): Kinder gestalten eigene Erklärvideos zum schriftlichen Rechenverfahren und verbalisieren ihr Vorgehen mit der an der Handlung orientierten Sprechweise („Ist mein Rechenweg für andere Kinder verständlich?“) – auch als alternative Leistungserhebung, die Fachkompetenz und Fachsprache berücksichtigt. [[gsm-2026-2 24]]
 
+### Aus Grundschule Mathematik
+- **„Lerntempoduett“ und „Haltestelle“** (Kl. 3): Schriftliche Addition mit Ziffernkarten üben; wer fertig ist, wartet an der Haltestelle auf ein Partnerkind. Daraus wird eine Mathekonferenz. [[gm-78 20–23]]
+
 ### Weitere Ideen
 - **Mit Geld rechnen:** Scheine und Münzen tauschen, um das Bündeln sichtbar zu machen. [[ohne Beleg]]
 - **Plakat „So geht’s“:** Schritt für Schritt mit Beispiel gestalten. [[ohne Beleg]]

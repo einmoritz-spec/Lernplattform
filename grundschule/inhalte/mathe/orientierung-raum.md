@@ -73,6 +73,15 @@ Links und rechts sind für viele Kinder lange schwierig. Hilfen: Körperbezug (l
 - **Wo steht der gelbe Würfel?** (kooperativ, Kl. 1–4): Mit bunten Einheitswürfeln Bauanweisungen geben und befolgen („Stelle den roten Würfel auf den gelben Würfel! Wo steht der gelbe Würfel?“) – so werden das Vorstellungsvermögen im dreidimensionalen Raum und der fachgerechte Einsatz von Lagebegriffen geschult. [[gsm-2022-2 23–24]]
 - **Orientierung im Tierpark:** Ein als Tierpark gestalteter Sandkasten (oder ein Bodenbild) lässt die Kinder die Vogelperspektive einnehmen; Himmelsrichtungen mit dem Kompass im Klassenzimmer markieren, nach Anweisungen gehen („Gehe vier Schritte nach Norden und dann zwei nach Osten.“) und schließlich einen eigenen Tierparkplan gestalten. Siehe [Pläne und Karten](#/thema/sachunterricht/plaene-karten). [[gsm-2021-6 11]]
 
+### Aus Grundschule Mathematik
+- **Bauen ohne Sicht** (Kl. 2–3): Bauen mit Holzplättchen (KAPLA): erst frei, dann nach Bild und nach Anleitung. Partner beschreiben Bauwerke, die der andere nicht sieht. Fördert Begriffswissen, Raumvorstellung und den Umgang mit Frust, wenn ein Turm einstürzt. Mit Fotokarten. [[gm-70 20–23]]
+- **„Dreh dich nach links!“** (Kl. 2–3): Wege beschreiben: erst mit dem eigenen Körper auf dem Schulhof, dann als Weg auf dem Geobrett und auf einem Stadtplan. Ein Satzspeicher hilft beim Formulieren. [[gm-74 12–15]]
+- **Quaderwanderungen – kipp dich schlau!** (Kl. 3–4): Kippfolgen eines dreifarbigen Quaders (mit Biene und Blume) erst handelnd, dann im Kopf durchführen – Kopfgeometrie. [[gm-84 24–27]]
+- **Kopfkino an, wir spielen „Drebo“!** (Kl. 3–4): Taktisches Würfelspiel: Einen Würfel gedanklich über den Plan kippen, Würfelwege und Gewinnstrategien finden. [[gm-90 25–28]]
+
+### Aus dem Fördermagazin
+- **Karten und Pläne**: Karten als kommunikative Hilfsmittel im Geometrieunterricht. [[fm-2022-4 25–29]]
+
 ### Weitere Ideen
 - **Schatzsuche im Schulhaus:** Kinder schreiben Wegbeschreibungen und folgen denen der Mitschüler. [[ohne Beleg]]
 - **Mein Schulweg als Plan:** Skizze des eigenen Schulwegs mit wichtigen Orten. [[ohne Beleg]]

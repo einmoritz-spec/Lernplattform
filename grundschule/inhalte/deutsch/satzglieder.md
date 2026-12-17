@@ -92,6 +92,14 @@ Neben **Umstell-** und **Frageprobe** helfen die **Ersatzprobe** (ein Satzglied 
 - **So spricht Yoda** (Kl. 3–4): Die Objekt-Subjekt-Verb-Stellung in Yodas Sätzen entdecken („Jede Menge zu lernen du noch hast“), Sätze umstellen und selbst mit diesem Stilmittel spielen. [[gsm-2022-1 6]]
 - **Satz unter der Lupe** (Ritual): Regelmäßig wird ein Satz untersucht – Satzglieder, Satzarten, Wortarten –, aufbauend auf das „Wort unter der Lupe“; siehe [Rechtschreibstrategien](#/thema/deutsch/rechtschreibstrategien). [[gsm-2025-3 39–40]]
 
+### Aus Grundschule Deutsch
+- **Erste Zugänge zum Satz** (Kl. 1–2): Kinder hören ab Schulanfang Aussagen wie „Wir sprechen in ganzen Sätzen“. Die Unterrichtsidee fragt, ob sie wissen, was Sätze sind und woran man vollständige Sätze erkennt. [[gd-90 15–17]]
+- **Satzstrukturen erforschen** (Kl. 1–6): Mit dem Feldermodell erkennen und verstehen Lernende die verschiedenen Satzstrukturen leichter; es lässt sich die gesamte Schulzeit nutzen. [[gd-90 26–28]]
+- **„In der Satzbäckerei …“** (Kl. 3–4): Grammatikunterricht macht implizites Sprachwissen explizit. Kinder, die Deutsch als Zweitsprache lernen, bekommen Unterstützung etwa bei der Verbstellung. [[gd-75 17–19]]
+- **Sprachliches Lernen mit KI** (Kl. 3–6): Nominalgruppen mit Attributen als Prompts: Kinder lassen KI-Bilder erzeugen und sehen, wie Attribute ein Bild verändern. [[gd-90 32–34]]
+- **Das Satzglieder-Universum**: Satzglieder sind abstrakt. Die Einheit baut die Satzgliedvorstellung der Kinder auf und aus, ohne sofort die Fachbezeichnungen zu verlangen. [[gd-79 29–32]]
+- **Anleitungen (um-)formulieren**: Beim Schreiben, Sprechen, Lesen und Hören von Anleitungen erleben sich Kinder als real Sprachhandelnde und können Sprachformen ausprobieren und reflektieren. [[gd-90 8–11]]
+
 ### Weitere Ideen
 - **Satzglieder-Streifen zerschneiden und umlegen:** Satz auf Streifen schreiben, schneiden, neu legen.
 - **Menschensätze:** Kinder stellen Satzglieder als Personen auf und tauschen Plätze.

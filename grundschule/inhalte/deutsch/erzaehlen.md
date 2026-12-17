@@ -94,6 +94,13 @@ Kinder mit wenig Wortschatz profitieren von Bildern, Gegenständen und Sprechanl
 - **Gruselgeschichten am roten Faden** (Kl. 2–4): Ausgehend vom Bild einer alten Burg entsteht eine Gedankenlandkarte zu den W-Fragen, daraus ein Spickzettel; entlang eines roten Fadens wächst die Geschichte. Die Kinder erzählen sich den Anfang mehrmals ohne Notizen und präsentieren im Erzähltheater (Tafel mit Theatervorhang, Kinositz). [[gsm-2024-1 22–23]]
 - **Kamishibai:** Geschichten erzählen, aufschreiben oder malen und Text, Erzählung und Bildkarten im Erzähltheater verbinden. [[gsm-2024-4 55]]
 
+### Aus Grundschule Deutsch
+- **Trickfilme produzieren mit der App „Fiete World“** (Kl. 1–2): Kinder erzählen Geschichten und produzieren Trickfilme mit der App „Fiete World“. [[gd-87 15–18]]
+- **Licht aus – Erzählung an** (Kl. 2–4): Am Bilderbuch „Licht aus, sagt der kleine Fuchs“ rückt Lichtverschmutzung ohne erhobenen Zeigefinger in den Blick; literarisches Lernen und Erzählkompetenz werden gefördert. [[gd-84 32–35]]
+- **Vom Finden der Erinnerungen** (Kl. 3–4): Das Spiel Dordogne zeigt, wie wichtig eigene Erinnerungen sind, und behandelt Fragen nach Identität, Freundschaft und Tod. Es wird als Anlass für literarisches Lernen im Deutschunterricht genutzt. [[gd-81 18–21]]
+- **Briefe aus fernen Welten** (Kl. 3–4): Mit dem Solo-Rollenspiel „Quill“ schreiben Kinder in fiktiven Rollen Briefe und vertiefen so ihre literarische Kompetenz. [[gd-87 19–21]]
+- **Die Reise nach TOEM** (Kl. 4): Am Videospiel TOEM lernen Kinder die Wirkung multimodaler Erzählweisen kennen und gestalten eigene Erlebnisse kreativ und perspektivisch. [[gd-87 33–36]]
+
 ### Weitere Ideen
 - **Montagskreis mit Erzählstein:** Wochenenderlebnisse reihum. [[ohne Beleg]]
 - **Erzählwürfel selbst basteln:** Würfel mit Bildern (Tiere, Orte, Gegenstände); Geschichte aus gewürfelten Bildern. [[ohne Beleg]]

@@ -491,6 +491,10 @@ Besonders: freundlich und recht anspruchslos
 ![Meerschweinchen](sachunterricht/haustiere/meerschweinchen.webp)
 
 ## Unterrichtsideen
+### Aus dem Fördermagazin
+- **Auf den Hund gekommen**: Ein Hund im Klassenzimmer? Was zunächst ungewöhnlich klingt, hat sich in der Praxis als wertvoll erwiesen: Als Seelentröster, Gute-Laune-Garant, Vorlesehund oder Ruhevermittler ist das Tier ebenso geeignet wie als Ausgangspunkt für die Kommunikation über den und mit dem Hund. [[fm-2024-2 16–21]]
+
+### Weitere Ideen
 - **Arbeitsheft zur Tierfibel:** Vier Arbeitsblätter zu Hund [[mat hta:1]], Katze [[mat hta:2]], Meerschweinchen, Ratte und Co. [[mat hta:3]] sowie Fische und Vögel [[mat hta:4]]. Die Seitenangaben im Heft beziehen sich auf eine ältere Fibel-Ausgabe; die passenden Seiten der aktuellen Fibel: Hund-Körpersprache S. 24–25, Wolf und Hund S. 18–19, Welpenkauf S. 23, Katzen-Körpersprache S. 50–51, Tierarzt S. 40–41, Ratte S. 8–9, nachtaktive Tiere S. 15 und 17, Aquarium S. 32–39, Spiegel S. 57, Tiergeschenke S. 31, Streicheln oder essen S. 59.
 - **Poster Hund und Katze** [[mat htp:1]] [[mat htp:2]]: Haltung, Wohnen, Futter, Erziehung, Vorlieben an einem großen Bild – als Einstieg oder Wandbild.
 - **Welches Tier passt zu uns?** Die Kinder füllen die Tabelle für ihre Familie aus und begründen ihre Wahl.

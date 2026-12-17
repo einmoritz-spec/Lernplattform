@@ -81,6 +81,12 @@ Zeitformprobe: Ein Wort ist ein Verb, wenn man es in eine andere Zeitform setzen
 ### Aus dem Grundschulmagazin
 - **Sammeln – Ordnen – Vergleichen** (Perfekt und Präteritum): Im Erzählkreis am Montagmorgen notiert die Lehrkraft die Perfektformen der Kinder auf Sprechblasen-Wortkarten („habe gemacht“, „bin geschwommen“); die Kinder ordnen sie, finden Regeln – und verwerfen sie wieder. Danach im Wechsel von Sprachhandeln und Sprachreflexion zur ersten Vergangenheit. [[gsm-2022-1 12–14]]
 
+### Aus Grundschule Deutsch
+- **„gehte“ oder „ging“?** (Kl. 2–4): Entdeckendes Lernen: Ausgehend von einem merkwürdigen Gedicht entdecken die Kinder selbst, dass es um Grammatik geht. [[gd-79 18–19]]
+- **Das Verb braucht Mitspieler!** (Kl. 3–4): Kinder haben ein Gespür dafür, welche Bausteine ein Satz braucht, und ergänzen fehlende Bausteine intuitiv, noch ohne Fachbegriffe für Prädikat und Satzglieder. [[gd-79 14–17]]
+- **„Das passt durch!“**: Kinder entdecken die Wortart Verb mithilfe des Sprachvergleichs. [[gd-75 28–30]]
+- **Verben in Szenen**: Verben rufen Szenen mit ein, zwei oder drei Mitspielern hervor („jemand schenkt jemandem etwas“). Daran wird die Verbvalenz erschlossen. [[gd-79 25–28]]
+
 ### Weitere Ideen
 - **Verben-Pantomime:** Tätigkeiten darstellen, andere raten.
 - **Zeitreise-Spiel:** Sätze auf Zeitstrahl legen. Dieselbe Geschichte in Präsens, Präteritum, Perfekt erzählen.

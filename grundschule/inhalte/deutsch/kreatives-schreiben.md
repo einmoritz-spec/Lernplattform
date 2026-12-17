@@ -48,6 +48,17 @@ Texte werden **nicht korrigiert**, sondern gewürdigt: Vorlesen, Ausstellen, Bü
 - **Spieltagebuch im Tandem** (Kl. 4): Zwei Kinder spielen das Videospiel „Omno“ und halten ihre Erlebnisse in einem Spieltagebuch fest; ein Padlet gibt Anregungen und Hilfen. [[gsm-2023-5 18]]
 - **Bildergeschichten mit Knietzsches Werkstatt** (auch DaZ): In der App von Planet Schule (SWR) gestalten und schreiben Kinder eigene Bildergeschichten – niederschwellig und differenziert. [[gsm-2026-1 50]]
 
+### Aus Grundschule Deutsch
+- **Oh, wie schön ist Schreiben!** (Kl. 1–2): Beim Lesen bauen die Kinder einen Musterfundus auf, den sie fürs Schreiben nutzen. Das Projekt lässt sich auf andere literarische Gegenstände übertragen. [[gd-83 18–20]]
+- **Von der Sprachreflexion zum eigenen Hörspiel** (Kl. 2): Mit „Räuber Hotzenplotz“ erkunden Zweitklässler:innen Sprache, entdecken die Wirkung von Namensverunglimpfung, schreiben Texte und entwickeln ein eigenes Hörspiel. [[gd-79 33–37]]
+- **Das wird bestimmt ganz toll!** (Kl. 3–4): Ein Bilderbuch zeigt eine positive, fantastische Herangehensweise an das Thema Zukunft; die Kinder fragen konkret: Wie möchtest du wohnen? Wie stellst du dir eine Zukunftsstadt vor? [[gd-84 25–28]]
+- **Bilder, die zum Leben erwachen** (Kl. 3–4): Kollaboratives Schreiben zum textlosen Bilderbuch „Die Reise“ (Becker): Beobachten, was im Schreibprozess über Lernstände sichtbar wird. [[gd-85 30–35]]
+- **Verstinkter Affenhintern in Pupssuppe!**: Integrativer Deutschunterricht mit dem Zauberer Kotzmotz. [[gd-82 29–31]]
+
+### Aus dem Fördermagazin
+- **KI im Sprachunterricht** (Kl. 3–4): Der Einsatz von KI im Sprachunterricht ermöglicht Schüler:innen, innovative Technologien kreativ zu nutzen. Sie lernen, wie KI arbeitet, entwickeln eigene Geschichten und visualisieren diese mithilfe von KI. [[fm-2025-3 8–13]]
+- **„Liebes Tagebuch …“**: Anregungen für Tagebuchschreiben mit Gebrauchsaspekt. [[fm-2022-1 28–36]]
+
 ### Weitere Ideen
 - **Gedichtewerkstatt** mit Stationen für jede Form.
 - **Schreibimpulse aus der Wundertüte:** Gegenstand, Bild, Wort, Frage.

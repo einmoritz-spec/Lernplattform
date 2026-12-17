@@ -47,6 +47,18 @@ Innen liegen Plättchen oder Zahlen in den drei Feldern, außen steht die Summe 
 ![Zahlenmauer](mathe/zahlenmauer.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **Der Zauberwinkel** (Kl. 1): Zauberwinkel als einfache Vorstufe des Zauberdreiecks. [[gm-83 12–15]]
+- **Zauberdreiecke erforschen** (Kl. 1): Zusammenhänge im Zauberdreieck erkennen – Beobachtung und Beurteilung in Klasse 1. [[gm-83 32–35]]
+- **Entdeckungen an Zahlenmauern nutzen** (Kl. 2–3): Kooperatives Sichern: Zahlenmauer-Mindmap und Kugellager, um Entdeckungen zu Zahlenmauern zu sammeln und zu vertiefen – in einer inklusiven Klasse erprobt. [[gm-72 16–19]]
+- **„Warum heißen die denn jetzt Zauberdreiecke?“** (Kl. 2): Kinder erforschen und beschreiben Muster und Strukturen in Zauberdreiecken. [[gm-83 16–19]]
+- **Ene, mene, Zauberdreieck** (Kl. 3–4): Die „Magie“ der Zauberdreiecke entdecken. [[gm-83 20–23]]
+- **Paare aus Zauberdreiecken** (Kl. 3–6): Wie wurde ein Zauberdreieck verändert – und ist es dann noch eines? [[gm-83 24–27]]
+- **Zusammenhänge finden** (Kl. 4): Vom Entdecken zum Begründen – Kinder sehen „den Beweis“. [[gm-83 28–31]]
+
+### Aus dem Fördermagazin
+- **Passgenaue Matheaufgaben – aber wie?**: Im Mathematikunterricht der Grundschule lernen Kinder auf ganz unterschiedlichen Kompetenzniveaus miteinander. Um eine adäquate Förderung bereitzustellen, müssen Aufgaben gewählt werden, die mit den jeweiligen Fähigkeiten bearbeitet werden können, ohne dabei das gemeinsame Mathematiklernen aus dem Blick zu verlieren. [[fm-2025-4 16–21]]
+
 ### Aus PIKAS
 - **Unterrichtsreihe Zahlenmauern (ca. 8 Einheiten):** Zahlenmauern verstehen – systematisch verändern (vertauschen, linke/rechte/mittlere Grundzahl erhöhen) – Zahlen geschickt in die Grundreihe eintragen – Zahlenmauern vervollständigen – Zahlenmauern geschickt finden. Voraussetzungen sind Operationsverständnis (Addition und Subtraktion) und Zahlverständnis (Teil-Ganzes-Beziehungen); zur Sicherung des Aufgabenverständnisses können die Mauern auf 2 Ebenen reduziert, für höhere Jahrgänge auf vier Stufen und größere Zahlenräume erweitert werden. [[mat pkbzmab:2]] [[mat pkbzmab:3]] [[pkbzm 1]]
 - **Zwei Blickweisen sprachlich begleiten:** Von unten nach oben ergeben die Zahlen in nebeneinanderliegenden Steinen jeweils die Zahl im Stein darüber („nebeneinander“, „darüber“, „ergeben zusammen“); von oben nach unten besteht die Zahl in einem Stein jeweils aus den Zahlen in den Steinen darunter („7 besteht aus 3 und 4“, „In 7 stecken 3 und 4“). [[pkbzm 2]]

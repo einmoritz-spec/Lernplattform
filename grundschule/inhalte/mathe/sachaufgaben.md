@@ -108,6 +108,19 @@ Weitere Aktivitäten: Rechengeschichten und Bildsachaufgaben zu vorgegebenen Rec
 - **Wie verbreitet sich ein Virus?** (Kl. 3–4): Eine problemhaltige Textaufgabe, deren mathematische Struktur nicht sofort offensichtlich ist: Vom probierend-suchenden Lösen gelangen die Kinder zu sprachlichen Darstellungen und Skizzen; mit Tippkarten und einer Differenzierung nach unten. [[gsm-2021-5 30]]
 - **Modellierungskompetenz erheben** (Kl. 3–4): Der Test TeMod 3–4 besteht aus vier Modellierungsaufgaben (zwei im geschlossenen, zwei im offenen Format), je 8 Minuten; jede Aufgabe wird vorher vollständig vorgelesen. [[gsm-2025-5 37]]
 
+### Aus Grundschule Mathematik
+- **Modellieren mit Smarties** (Kl. 1): Erstklässler entwickeln eigene Mathefragen zu einer Smarties-Packung und ordnen die Linsen passend zur Frage, z. B. nach Farben. [[gm-73 8–11]]
+- **War das die Frage?** (Kl. 1–2): Ergebnisse an Bildern interpretieren und prüfen: Passt die Frage zum Foto? Welche Antwort zeigt das Bild? Mit interaktivem Arbeitsblatt am iPad. [[gm-73 12–15]]
+- **Modellieren im Test** (Kl. 3–4): Modellierungsaufgaben in Lernzielkontrollen: Aufgabenauswahl, Voraussetzungen und Bewertung, wenn es nicht nur eine richtige Lösung gibt. [[gm-73 16–19]]
+- **Fermi digital** (Kl. 3): Fermi-Aufgabe „Sind alle Stifte der Klasse aneinandergelegt länger als der Klassenraum?“ mit Tippkarten und digitaler Unterstützung beim Lösen. [[gm-75 24–27]]
+- **Wege zu echten Sachaufgaben** (Kl. 3–4): Wege auf dem Schulgelände und auf dem Plan entdecken, Schritte schätzen und echte Sachaufgaben entwickeln. [[gm-88 30–33]]
+- **Modellieren mit Fermi-Bildkarten** (Kl. 4): Fotos mit Personen als Vergleichsgröße (z. B. Statue „Die Badende“): Kinder schätzen und prüfen Behauptungen über Größen. [[gm-73 28–29]]
+- **Fahrrad – Erde – Mond** (Kl. 4): Nach wie vielen Umdrehungen stehen zwei Fahrradventile wieder unten? Zahnräder, kgV und der Bezug zu Erde und Mond (Tellurium). [[gm-73 30–31]]
+
+### Aus dem Fördermagazin
+- **Mathematisches Modellieren von Anfang an** (ab Kl. 1): Der Erwerb der mathematischen Modellierungskompetenz ist entscheidend für die mathematische Problemlösekompetenz. Wie Sie sie bereits im Anfangsunterricht der Grundschule anbahnen bzw. differenzierend ausbauen können, lesen Sie in diesem Beitrag. [[fm-2023-4 22–27]]
+- **Mathematik: (k)ein sprachfreies Fach?** (ab Kl. 3): Textaufgaben = Schreck vieler Schüler:innen im Mathematikunterricht! Dabei gibt es eine Reihe guter Möglichkeiten, dieses bei vielen Kindern gefürchtete Aufgabenformat so zu gestalten, dass sie es erfolgreich meistern können. [[fm-2023-2 17–21]]
+
 ### Weitere Ideen
 - **Fermi-Fragen:** Wöchentliche Schätzfrage mit Lösungsplakat. [[ohne Beleg]]
 - **Aufgaben-Doktor:** Aufgaben mit fehlenden oder zu vielen Angaben „heilen“. [[ohne Beleg]]

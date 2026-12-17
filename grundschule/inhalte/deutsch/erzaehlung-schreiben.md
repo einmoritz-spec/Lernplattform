@@ -55,6 +55,9 @@ Roter Faden, Zusammenhang, Spannung, **Show, don’t tell** (Gefühle zeigen: �
 - **Kurzromane zu Bildern** (Kl. 2–4, heterogene Klassen): Ein Bild oder Bildausschnitt dient als Inspirationsquelle und visueller Ankerpunkt; Bilder sind unabhängig von Alter und Sprachstand zu verstehen. Völlige Offenheit wird vermieden, damit die Schreibaufgabe bewältigbar bleibt. [[gsm-2024-5 28]]
 - **Gruselgeschichten am roten Faden:** Die mündlich geplante Geschichte (Gedankenlandkarte, Spickzettel, Erzähltheater) kann anschließend aufgeschrieben werden – siehe [Erzählen](#/thema/deutsch/erzaehlen). [[gsm-2024-1 22]]
 
+### Aus Grundschule Deutsch
+- **Einfach fantastisch!** (Kl. 3–4): Individuelle Erzählideen mit eigenen Held:innen entwickeln. [[gd-87 26–29]]
+
 ### Weitere Ideen
 - **Geschichtenwürfel und Reizwortkarten:** Drei Wörter, die in der Geschichte vorkommen müssen.
 - **Wortschatzkisten** für Verben, Adjektive und Gefühlswörter.

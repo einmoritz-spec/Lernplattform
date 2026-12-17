@@ -47,6 +47,10 @@ Zwei Gläser Wasser, eines in schwarzes, eines in weißes Papier wickeln, in die
 Handkurbel-Lampe: Muskelkraft wird in Strom und Licht umgewandelt.
 
 ## Unterrichtsideen
+### Aus Grundschule Sachunterricht
+- **„Ich wusste gar nicht, dass die so schlecht für die Umwelt sind“** (Kl. 3–4): Windenergieanlagen: Mit einem Mystery wägen Kinder Vor- und Nachteile von Windenergieanlagen und Kohlekraftwerken ab und verstehen, dass jede Form der Stromerzeugung Nachteile hat und komplexe Fragen nicht einfach zu beantworten sind. [[gs-96 15–22]]
+
+### Weitere Ideen
 - **Energiedetektive an der Schule:** Heizung, Licht, Geräte untersuchen.
 - **Windkraft- oder Solarpark** besuchen.
 - **Solarkocher bauen.**

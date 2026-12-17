@@ -65,6 +65,9 @@ Ware und Preis verhalten sich nur selten proportional zueinander (Mengenrabatt);
 ### Aus dem Grundschulmagazin
 - **Wie viele Insekten frisst ein Singvogel?** (fächerverbindend): Mit Tabellen als heuristischem Hilfsmittel funktionale Zusammenhänge erkunden – die Insektenmenge eines mittelgroßen Singvogels im Jahr berechnen und die Nahrungszusammensetzung des Hausrotschwanzes betrachten. Siehe [Insekten und Bienen](#/thema/sachunterricht/insekten-bienen). [[gsm-2024-2 27–28]]
 
+### Aus Grundschule Mathematik
+- **Die Zahlen sind so schön gleichmäßig** (Kl. 4): Proportionale Beziehungen entdecken und darstellen (Tabelle, Bild, Rechnung) mit Ich-Du-Wir-Phasen und gemeinsamem Lernplakat; inklusive Klasse. [[gm-77 32–35]]
+
 ### Weitere Ideen
 - **Rezepte hochrechnen:** Für 4, 8, 12 Personen Rezepte berechnen. [[ohne Beleg]]
 - **Proportional oder nicht?** Kartensortierung mit Alltagssituationen. [[ohne Beleg]]

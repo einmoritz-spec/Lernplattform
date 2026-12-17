@@ -35,6 +35,9 @@ Was konnte ich mit einem Jahr, drei, sechs? Kinder erkennen: **Veränderung** ge
 ### Aus dem Grundschulmagazin
 - **Mirai – Das Mädchen aus der Zukunft** (Kl. 1–4): Mit dem Anime-Film von Mamoru Hosoda denken die Kinder über ihre Familie aus der eigenen Perspektive, ihre Gefühle und sich selbst im Lauf der Zeit nach. [[gsm-2024-6 35–37]]
 
+### Aus Grundschule Sachunterricht
+- **Impfen – eine Idee rettet Menschenleben** (Kl. 3–4): Impfen: Kinder verstehen die Funktionsweise einer Impfung, lernen Abläufe im Körper kennen, erarbeiten die Geschichte des Impfens und lernen befürwortende und kritische Positionen kennen. [[gs-97 29–35]]
+
 ### Weitere Ideen
 - **Ich-Buch** oder Ich-Kiste.
 - **Babyfoto-Raten** (freiwillig).

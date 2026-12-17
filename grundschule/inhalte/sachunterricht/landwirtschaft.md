@@ -638,6 +638,10 @@ Aus Gerste lässt sich auch Kaffee-Ersatz machen. Dazu werden die Körner zum Ke
 Weizen- oder Gerstenkörner auf feuchter Watte keimen lassen und täglich beobachten. [[ohne Beleg]]
 
 ## Unterrichtsideen
+### Aus dem Fördermagazin
+- **Lernen auf dem Bauernhof** (Kl. 1–6): Der Schulbauernhof mit seinen Beeten und Tieren ist mehr als ein Lernort: Er ist ein Erfahrungsraum, der mit den Kindern mitwächst. Woche für Woche übernehmen die Lernenden Verantwortung, entdecken Neues und erleben, wie ihr Zutun sichtbar wird – in der Natur, im Team und in sich selbst. [[fm-2026-1 24–27]]
+- **Alles Kühe – oder was?**: Bezeichnungen für das Rind und seine Charakteristika als Nutztier im wortschatzorientierten Sachunterricht. [[fm-2024-2 10–15]]
+
 ### Weitere Ideen
 - **Bauernhofbesuch (Lernort Bauernhof):** Tiere und Maschinen kennenlernen, Fragen an Landwirtinnen und Landwirte stellen. [[ohne Beleg]]
 - **Getreide-Ausstellung:** Ähren und Körner sammeln, mit den Steckbriefen bestimmen. [[ohne Beleg]]

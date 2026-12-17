@@ -67,6 +67,20 @@ Kinder lesen mehr, wenn sie **frei wählen** dürfen, **Zeit zum Lesen** bekomme
 - **Lieblingsbuch auf der digitalen Pinnwand:** Buchvorstellungen als mehrdimensionaler Leistungsnachweis mit einem Online-Pinnwandtool. [[gsm-2025-4 34]]
 - **Lapbook zum Bilderbuch:** Mit dialogischem Vorlesen und potenzialfokussierten Gesprächen erarbeiten die Kinder Einzelbeiträge zu einem thematischen Bilderbuch, stellen sie in Lapbooks zusammen und präsentieren schrittweise. [[gsm-2025-4 12]]
 
+### Aus Grundschule Deutsch
+- **Susie im Supermarkt – oder doch nicht?** (Kl. 1–2): Intermediale Begegnung mit einem Bilderbuch: Die Kinder sehen genau hin und verbinden Aussagen von Bild und Text. [[gd-86 18–20]]
+- **„Hast du Schmetterlinge im Bauch?“** (Kl. 1): Emotionskarten und Rollenspiel zum Übergang in die Grundschule. [[gd-89 24–27]]
+- **Vom Sprechen zum Schreiben** (Kl. 2–3): Ein textloses Bilderbuch regt Kinder zu eigenen Worten an: Sie betrachten Bilder, sprechen im Gespräch über Vorstellungen und Irritationen und schreiben anschließend dazu. Literarisches und sprachliches Lernen werden verknüpft. [[gd-71 20–22]]
+- **Plappern und Sprechen** (Kl. 2–4): Am Bilderbuch „Robinson“ von Peter Sís sprechen Kinder in einem „Plappergespräch“ über Leerstellen zwischen den Seiten und trainieren aufmerksames Bildlesen. [[gd-72 26–29]]
+- **Was WÜRDEst du tun?** (Kl. 2–4): Die Kinder gestalten Bilderbuchseiten; Einzelseiten werden zu einem Klassenbuch zusammengefügt. [[gd-83 21–23]]
+- **Ein Ausflug zum Mond** (Kl. 3–4): Aus einer spontanen Vertretungsstunde mit dem textlosen Bilderbuch „Ausflug zum Mond“ von John Hare: Die Kinder beschreiben die Bilder unter der Dokumentenkamera. [[gd-81 35–37]]
+- **Auf Tauchstation in der Zukunft** (Kl. 4): Ein Literaturprojekt zum Bilderbuch „Polymeer“ verbindet literarisches Lernen und BNE: Kinder begreifen Zukunft, beziehen Stellung und gestalten kreativ (Klimawandel, Müll in den Ozeanen). [[gd-84 19–21]]
+- **Achtung, böser Wolf!?**: Wie literarische Vorerfahrungen die Rezeption beeinflussen. [[gd-82 16–19]]
+
+### Aus dem Fördermagazin
+- **Early Literacy – für alle!** (Kl. 1–4): Förderung durch Unterstützte Kommunikation am Beispiel des dialogischen Bilderbuchlesens mit der SPEAKall! App. [[fm-2025-4 12–15]]
+- **Silent Books wirken Wunder** (ab Kl. 2): Anhand des Bilderbuches „Der rote Regenschirm“ wird aufgezeigt, wie die sprachlichen Kompetenzen von Kindern sowohl in der Schule als auch zu Hause gefördert und erweitert werden können. [[fm-2025-2 18–23]]
+
 ### Weitere Ideen
 - **Lesekiste** und **Leserolle** als Buchvorstellung.
 - **Büchereibesuch** und Leseausweis.

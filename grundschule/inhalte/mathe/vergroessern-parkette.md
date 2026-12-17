@@ -51,6 +51,9 @@ Ein **Parkett** bedeckt eine Fläche lückenlos und ohne Überlappung mit Figure
 ![Parkett aus Dreiecken](mathe/parkett.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **Vier Dreiecke und ein Quadrat** (Kl. 3–4): Parkettierungen analysieren und ihre Grundfiguren mit dem „Arithmetikblick“ beschreiben. [[gm-89 34–35]]
+
 ### Aus PIKAS
 - **Muster nachlegen, erkennen, fortsetzen:** Muster, Bandornamente und Parkette nachlegen, die sich wiederholende Grundeinheit identifizieren, angefangene oder lückenhafte Muster fortsetzen bzw. vervollständigen; Fehler in Musterfolgen identifizieren und beschreiben; eigene Muster auch mit digitalen Mathematikwerkzeugen herstellen. [[pkcwmu 1]]
 - **Muster beschreiben hinter der Trennwand:** Ein Kind beschreibt ein Muster, das andere legt nach und setzt fort. [[pkcwmu 1]]

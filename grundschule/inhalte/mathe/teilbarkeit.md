@@ -40,6 +40,11 @@ Teilbarkeit führt Kinder in **Entdeckerhaltung**: Muster finden, Vermutungen au
 ![Teiler von 24](mathe/teiler.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **Wann freut sich der Fuchs?** (Kl. 1): Zum Bilderbuch „Zwei für mich, einer für dich“: gerade und ungerade Zahlen entdecken, Rechengeschichten erfinden. [[gm-82 12–15]]
+- **Erklärvideos untersuchen: Teilbarkeit durch 9** (Kl. 4): Die Quersummenregel als „Trick“ aus einem Video – Kinder prüfen und begründen mit Zerlegungen, warum die Regel immer gilt. [[gm-75 32–35]]
+
+### Weitere Ideen
 - **Sieb des Eratosthenes:** Hundertertafel – Vielfache von 2, 3, 5, 7 streichen; übrig bleiben die Primzahlen.
 - **Teilerrechtecke:** Mit Plättchen alle Rechtecke legen, die eine Zahl darstellen (12 = 3 · 4 = 2 · 6 = 1 · 12).
 - **Teiler-Würfelspiel:** Zwei Würfel ergeben eine zweistellige Zahl – wer findet die meisten Teiler?

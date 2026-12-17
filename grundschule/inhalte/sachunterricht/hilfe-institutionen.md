@@ -40,6 +40,10 @@ Alle können beitragen: **Ehrenamt**, **Spenden**, Rücksicht, Müll vermeiden, 
 ![Feuerwehrauto](sachunterricht/feuerwehr.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Sachunterricht
+- **Was ist, wenn man obdachlos ist?** (Kl. 2–4): Obdachlosigkeit: Die Kinder teilen ihre Vorstellungen mit, lernen Biografien und Lebenssituationen obdachloser Menschen kennen und denken über Hilfe nach. [[gs-93 31–35]]
+
+### Weitere Ideen
 - **Besuch der Feuerwache** oder Polizeistation.
 - **Rettungswagen** auf dem Schulhof besichtigen.
 - **Bücherei-Führerschein.**

@@ -74,6 +74,12 @@ Kinder lernen Nomen **immer mit Artikel**. Für Kinder mit anderer Herkunftsspra
 ![Nomen mit Artikel](deutsch/nomen.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Deutsch
+- **Kam der Igel zu *die Katze** (Kl. 1–3): Ausgehend vom Katzentatzentanz von Fredrik Vahle erkunden Kinder Dativformen. [[gd-90 18–21]]
+- **Was kann man mit Nomen machen?** (Kl. 3–4): Wortarten werden meist getrennt betrachtet. Hier werden Artikel, Adjektiv und Nomen als häufig wiederkehrende Wortgruppe zusammen erarbeitet, weil das für den Bildungssprachausbau wichtig ist. [[gd-79 20–24]]
+- **Grammatik im Gespräch** (Kl. 3–6): Zum Bilderbuch „aschimpa – das geheimnisvolle Wort“: Welche Wortart könnte ein unbekanntes Wort haben? Kinder reflektieren Wortarten und sprechen über Grammatik. [[gd-90 29–31]]
+
+### Weitere Ideen
 - **Nomen-Sammeltüten für der/die/das:** Gegenstände nach Artikel ordnen.
 - **Wortarten-Ampel mit Farben (Nomen blau):** Wortarten farbig markieren.
 - **Längstes-Nomen-Wettbewerb:** Zusammengesetzte Nomen bilden.

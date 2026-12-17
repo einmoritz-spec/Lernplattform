@@ -73,6 +73,23 @@ Regelmäßig kurze Übungen, **Wörterkarteien**, **Lernwörter** mit Strategie,
 - **Stammmorpheme entdecken:** siehe [Wortfamilien](#/thema/deutsch/wortfamilien) – Imperativform als Stamm (*schließ!*), Stämme in flektierten Verben unterstreichen. [[gsm-2024-5 49–50]]
 - **Wochenwörter für Schreibflüssigkeit:** siehe [Texte planen, schreiben und überarbeiten](#/thema/deutsch/schreibprozess). [[gsm-2024-5 34–36]]
 
+### Aus Grundschule Deutsch
+- **Ein Brettspiel für Rechtschreibgespräche** (Kl. 1–4): Ein Brettspiel zum Heft: Rote Karten zeigen falsch geschriebene Wörter, auf grünen stehen schwierige Aufpassstellen. Die Kinder suchen Fehler und sprechen über Orthografie. Mit Spielanleitung und Differenzierungsmöglichkeiten. [[gd-72 25]]
+- **Schlüsselwörterkarten** (Kl. 1–4): Ein Tool, das Rechtschreiblernen und Textschreiben verbindet: Kinder entdecken an Wortmaterial implizit und explizit Strukturen der Schrift und erfahren die Bedeutung von Schrift. [[gd-74 18–20]]
+- **Kleine Wörter: in Texten ganz groß** (Kl. 1–4): Ein häufigkeitsbasierter Grund- und Orientierungswortschatz: Der Beitrag zeigt, dass Schreibanfänger zuerst die häufigen Wörter und Laut-Schrift-Beziehungen lernen sollten. [[gd-74 24–26]]
+- **Wortschreibungen als Gesprächsanlass** (Kl. 2–4): Rechtschreibdetektiv Pippo fordert Kinder spielerisch heraus, Wortschreibungen unter die Lupe zu nehmen und darüber zu sprechen. So erkennen Lehrkräfte die inneren Regeln der Kinder und verstehen ihre Fehler besser. [[gd-72 22–24]]
+- **Schreib es mal in die Burg!** (Kl. 2–3): Ausgehend von einem Sachtext über Rehe, den ein Kind in Klasse 2 schreibt, werden ausgewählte orthografische Phänomene vertieft; mit Wörterburgen wird auf Wortebene geübt. [[gd-74 30–32]]
+- **Rechtschreibstrategien „machen“!** (Kl. 2–3): Handelnder (enaktiver) Zugang zu Rechtschreibstrategien als Differenzierungsangebot: Kinder erleben Strategien mit Eigenaktivität. [[gd-74 33–35]]
+- **Lernleitern im Rechtschreibunterricht** (Kl. 2–3): Eine Lernleiter ermöglicht selbstreguliertes Lernen bei vorstrukturierten Lernprozessen, hier bei der Verschriftung des langen /i:/. [[gd-89 28–31]]
+- **Vom Wort zum Satz zum Text** (Kl. 3): Integriertes Üben in drei Schritten: Ein kleiner Übungswortschatz (höchstens 8 bis 9 Wörter) wird zuerst auf Wortebene geübt und dann gezielt auf Satz- und Textebene angewendet. So entsteht weniger träges Wissen. [[gd-74 14–16]]
+- **„Ich hab da einen kleinen Tipp für dich“** (Kl. 3–4): In Rechtschreibgesprächen vergleichen Kinder ihre Schreibung mit der richtigen und tauschen Erklärungen und Tipps aus, etwa bei „Wildschwein“. [[gd-77 20–22]]
+- **Rechtschreibung beim Textschreiben**: Kinder schreiben im Test gut, aber in freien Texten fehlt das Gelernte. Der Beitrag zeigt, wie man mit qualitativen Fehleranalysen den Lernstand erhebt und den Unterricht plant. [[gd-74 11–13]]
+- **Mach den Wort-, Satz- und Textcheck!**: Zwei Selbstlernkarteien: Die Kinder erschließen sich selbstständig einen Modellwortschatz auf Basis einer Rechtschreibstrategie und wenden ihn in Sätzen und Texten an. [[gd-74 17]]
+- **Der Rechtschreibkompass**: Der Rechtschreibkompass zeigt, wie die individuelle Rechtschreibkompetenz mit dem Kind strukturiert reflektiert und der Bedarf für passgenaues Weiterüben diagnostiziert werden kann. [[gd-82 11–14]]
+
+### Aus dem Fördermagazin
+- **Fällt dir an diesem Wort etwas auf?** (ab Kl. 3): Hannah schreibt gern Geschichten, plagt sich aber mit der Rechtschreibung. Es fällt ihr schwer, die im Unterricht gelernten Faustregeln und Strategien anzuwenden. [[fm-2023-4 12–17]]
+
 ### Weitere Ideen
 - **Strategie-Detektive:** Wörter nach Strategien sortieren. Fehlerwörter suchen, Strategie benennen, korrigieren.
 - **Wörterkartei mit Strategiesymbol:** Karten mit Farbe oder Symbol je Strategie.

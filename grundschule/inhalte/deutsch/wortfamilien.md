@@ -76,6 +76,9 @@ Zur Wortbildung gehören auch **Wortkürzungen**. Bei Wortkürzungen können ste
 - **Stamm im Befehl finden** (Kl. 2): Ein Kind zieht ein Verbkärtchen (*schließen*), richtet einen Befehlssatz an ein anderes Kind („Paul, schließ bitte deine Augen!“), schreibt das Verb an die Tafel und umrahmt die Imperativform *schließ* – damit ist das Stammmorphem markiert. Danach Stämme in flektierten Verben und Wörtern der Wortfamilie unterstreichen (*Die Fahrerin fährt*). [[gsm-2024-5 49–50]]
 - **Silben- und Morphemgrenzen markieren:** An Wörtern, bei denen Morphemgrenze und Silbengrenze nicht übereinstimmen, werden beide Grenzen mit unterschiedlichen Symbolen markiert; anschließend wird das schnelle Erkennen von Stammmorphemen beim Lesen trainiert. [[gsm-2022-4 13]]
 
+### Aus Grundschule Deutsch
+- **Wortbausteine entdecken und nutzen** (Kl. 1–4): Morpheme, die „Wortbausteine“, sind die kleinsten bedeutungstragenden Einheiten; die Arbeit mit ihnen wirkt besonders nachhaltig. [[gd-90 22–25]]
+
 ### Weitere Ideen
 - **Wortfamilien-Bäume an der Wand:** Stamm als Baumstamm, Wörter als Blätter.
 - **Wortbaukasten mit Vorsilben-, Stamm- und Nachsilbenkarten:** Neue Wörter bauen.

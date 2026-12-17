@@ -93,6 +93,14 @@ Es sollte keine Beschränkung der unterrichtlichen Untersuchungen auf „Achsens
 - **Schau mal, was mein Spiegelbild macht!** (Kl. 3–4): Sich selbst im Spiegel betrachten, Abstände und Winkel beobachten („Wie verändert sich der Abstand bei einem Schritt nach vorne?“), dann vom Spiegel an der Wand zum Spiegel in der Hand; für Leistungsstarke die Kombination von Achsenspiegelungen. [[gsm-2025-5 21–22]]
 - **Farbquadrate wie Gerhard Richter** (Kunst und Mathematik): Aus selbst gemischten Farbkarten Collagen aus 25 Quadraten legen – erst zufällig, dann geplant nach den Kriterien Tauschen, Verschieben, Drehen und Spiegeln. [[gsm-2025-2 18–19]]
 
+### Aus Grundschule Mathematik
+- **Symmetrische Gebäude sind voller Entdeckungen** (Kl. 2–4): Ebenensymmetrie als Bauvorgabe: Ausgehend vom Bilderbuch „Quadrat“ (Barnett/Klassen) bauen Kinder symmetrische Gebäude und präzisieren dabei geometrische Begriffe. Differenzierter Einstieg mit Vollkörpermodellen, Profi-Aufgaben für Schnelle. [[gm-70 16–19]]
+- **Symmetrische Muster legen und fortsetzen** (Kl. 2–3): Eine Spiegelstraße entsteht: Kinder legen fortlaufende achsensymmetrische Muster. [[gm-79 16–19]]
+- **„Der Blätterdieb“** (Kl. 2–3): Symmetrische und asymmetrische Figuren erstellen und mit Beschreibungen und Vorlagen vergleichen. [[gm-82 20–23]]
+- **Quadrato – lege klug im Quadrat** (Kl. 2–3): Spiel zum mentalen Operieren mit Plättchenmustern im 3×3-Raster; alle Muster mit sechs Plättchen finden. [[gm-90 18–21]]
+- **Spieglein, Spieglein …** (Kl. 2–3): Mit dem Spiegel verdoppeln: Verdopplungsaufgaben legen, ausstellen und besprechen. [[gm-89 26–27]]
+- **„Das vierte Bild ist wie das erste“** (Kl. 3–4): Mehrfaches Spiegeln und Drehen an vier transparenten 5×5-Geobrettern. Spannregeln und eine Notationsform werden gemeinsam vereinbart. [[gm-74 28–31]]
+
 ### Weitere Ideen
 - **Symmetrie-Fotojagd:** Symmetrische Dinge im Schulgelände fotografieren. [[ohne Beleg]]
 - **Buchstaben-Forschung:** Welche Buchstaben sind symmetrisch (waagerechte, senkrechte Achse)? [[ohne Beleg]]

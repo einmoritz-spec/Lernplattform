@@ -69,6 +69,9 @@ Schriftliche Rechenverfahren sind Konventionen, die von den Schülern in der Reg
 ### Aus dem Grundschulmagazin
 - **Fehler diagnostizieren und fördern** (Kl. 4): Diagnoseaufgaben nach Schwierigkeitsstufen und Fehlerschwerpunkten (ein- oder zweistelliger Multiplikator bzw. Zehnerzahlen, keine, eine oder mehrere Gemerktzahlen, Null an unterschiedlichen Stellenwerten im Multiplikanden), dazu analog strukturierte Förderaufgaben, die bewusst im Heft berechnet werden; die Kontrolle mit dem Taschenrechner ist für die Kinder motivierend. Die Kinder müssen verstehen, wie ihre Fehler zustande kommen. [[gsm-2025-5 33–34]]
 
+### Aus Grundschule Mathematik
+- **Wie finde ich große Produkte?** (Kl. 4): Mit Ziffernkarten dreistellig mal einstellig: das größte Produkt finden, Strategien mit Sprachspeicher erklären. [[gm-87 32–35]]
+
 ### Weitere Ideen
 - **Teilprodukte farbig markieren:** Malkreuz und Normalverfahren nebeneinander, gleiche Teilprodukte in derselben Farbe. [[pkbmsk8a 153]]
 - **Produktive Übungen mit Ziffernkarten:** Ziffern tauschen und die Auswirkungen auf die Produkte untersuchen; dabei ziehen die Lernenden Rückschlüsse auf die Bedeutung der Stellenwerte. Empfohlen wird, bei diesen Übungen nicht auf die Ziffernkarten zu verzichten, da sie – anders als die bloße Notation auf dem Papier – ermutigen, verschiedene Aufgaben zu bilden und zu verändern. [[pkbmsk8a 153]]

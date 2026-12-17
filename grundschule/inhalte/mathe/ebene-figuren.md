@@ -62,6 +62,12 @@ Eine Puzzlekompetenz steht nicht im Lehrplan! Ungerichtetes, wahlloses Handeln m
 - **Das Viereck ist ein Quadrat:** Der Anteil der Kinder, der bei der Beschreibung eines Vierecks die Definition des Quadrates angibt, ist in Jahrgangsstufe 3 deutlich höher als in den Jahrgangsstufen 1 und 2. [[gsm-2025-2 2]]
 - **Ungewohnte Vierecke:** Schmale Rechtecke oder ein Drachenviereck werden von Dritt- und Viertklasskindern nicht deutlich besser als Viereck erkannt als von Kindern vor Schuleintritt. [[gsm-2025-2 2]] Ein Quadrat auf der Spitze erkennen noch mehr als drei Viertel der Kinder als Viereck, ein Drachenviereck weniger als ein Drittel. [[gsm-2023-2 5]]
 
+### Aus Grundschule Mathematik
+- **„Entweder … oder“ – eine Figur hat nur einen Namen:** „Das ist ein Quadrat und kein Viereck“ – für Kinder im Vor- und Grundschulalter hat eine Figur zunächst nur eine Bezeichnung. Ober- und Unterbegriffe bilden sie (nach van Hiele) erst etwa gegen Ende der Grundschulzeit. Schulbuchdarstellungen, die Quadrat und Rechteck nebeneinander als verschiedene Figuren zeigen, oder Aufträge wie „Male alle Quadrate rot an, alle Rechtecke blau“ verstärken das ungewollt. [[gm-81 8–9]]
+- **„Nur, wenn man es dreht“ – prototypische Lage:** Ein auf der Spitze stehendes Quadrat wird zur „Raute“, die erst durch Drehen wieder ein Quadrat wird. Dass die Lage für den Namen keine Rolle spielt, ist eine Konvention, die Kinder nicht selbst entdecken können. [[gm-81 9–10]]
+- **„Zu schmal für ein Viereck“ – prototypische Form:** Sehr schmale Rechtecke gelten nicht als Viereck, „zu spitze“ oder „zu flache“ Dreiecke nicht als Dreieck, ein rechtwinkliges Dreieck heißt „halbes Dreieck“. Abhilfe: viele verschiedene Repräsentanten in ungewohnter Lage und Form zeigen. [[gm-81 10–11]]
+- **Scheinbare Vierecke:** Das Karo-Zeichen auf Spielkarten hat zwar vier Ecken, aber gebogene Seiten – es ist kein Viereck. [[gm-81 2]]
+
 ### Weitere
 - Ein gedrehtes Quadrat wird nicht als Quadrat erkannt. [[ohne Beleg]]
 - Nur gleichseitige Dreiecke werden als Dreiecke anerkannt. [[ohne Beleg]]
@@ -85,6 +91,23 @@ Eine Puzzlekompetenz steht nicht im Lehrplan! Ungerichtetes, wahlloses Handeln m
 - **Wie viele Dreiecke?** (Figur-Grund-Wahrnehmung): In einem gleichschenkligen Dreieck, das durch Linien in acht Felder unterteilt ist, alle Dreiecke entdecken – insgesamt 22, teilweise aus mehreren Flächen zusammengesetzt; weil die Figur achsensymmetrisch ist, treten einige Dreiecke paarweise auf. [[gsm-2025-2 5]]
 - **Tangram kooperativ** (Kl. 2–4): Figuren mit allen sieben Formen auslegen und nachlegen (alle Formen müssen sich berühren und dürfen sich nicht überschneiden) – im kooperativen Setting mit Aushandeln und Begründen; das Tangram fördert die oft vernachlässigte Kopfgeometrie. [[gsm-2022-2 17–18]]
 - **„Graf Tüpo, Lina Tschornaja und die anderen“:** Im Bilderbuch von Manfred Bofinger spielen zehn geometrische Formen „das Figurenbauspiel“ – zu geometrischen Formen, ihrer Lage und Anordnung werden Phänomene der Erfahrungswelt assoziiert. Die Kinder bauen selbst Figuren und beschreiben sie. [[gsm-2025-2 25–26]]
+
+### Aus Grundschule Mathematik
+- **Schau genau, spanne schlau!** (Kl. 1–2): Grundformen in zusammengesetzten Figuren erkennen und nachspannen: fördert visuelles Strukturieren und Begriffe zu Dreieck, Viereck, Quadrat. [[gm-74 8–11]]
+- **Tangramkatze** (Kl. 1): Figuren mit klassischem und reinem Dreiecks-Tangram legen und Umrisse auslegen. [[gm-82 16–19]]
+- **Es gibt ja so viele Vierecke** (Kl. 1): Vierecke durch Perspektivwechsel verwandeln – Beurteilung im Anfangsunterricht. [[gm-81 32–35]]
+- **Umspannen auf dem Geobrett** (Kl. 2–3): Ausgangsfiguren durch gezieltes Umspannen in Zielfiguren verwandeln, Merkmale und Gemeinsamkeiten entdecken. Mit dem Spiel „Umspannwerk“. [[gm-74 16–19]]
+- **Raumvorstellung fördern** (Kl. 2–3): Figuren auf dem Geobrett verändern und zerlegen (z. B. Dreieck verdoppeln zum Quadrat). In einer inklusiven Klasse erprobt, mit Hinweisen zur Beurteilung. [[gm-74 24–27]]
+- **Schlau gelegt – Problem gelöst** (Kl. 2–3): Tangram-Figuren legen und dabei Problemlösestrategien bewusst anwenden. [[gm-79 20–23]]
+- **Du musst im Kopf mehrere Teile umlegen, bis es passt** (Kl. 2–3): Legespiel für 2–4 Kinder: Eigenschaften und Beziehungen ebener Figuren spielerisch entdecken, mit Kopfgeometrie. [[gm-79 24–27]]
+- **Ein Band aus Vierecken** (Kl. 2): Bandornamente aus Vierecken legen. [[gm-81 12–15]]
+- **„Ein Quadrat ist auch ein Trapez“** (Kl. 3): Vierecke am Geobrett spannen, vergleichen und klassifizieren: Was ist eine Ecke? Wann sind zwei Vierecke verschieden? Hin zum Haus der Vierecke. [[gm-74 20–23]]
+- **Von geraden Ecken und schiefen Kanten** (Kl. 3): Kinder gruppieren Vierecke nach selbst gefundenen Merkmalen. [[gm-81 16–19]]
+- **Landkarten legen** (Kl. 4): Eine 4. Klasse entwirft, erprobt und differenziert eigene Lege-Knobelaufgaben („Landkarten“). [[gm-79 28–31]]
+- **Vierecke aus Tangramteilen** (Kl. 4): Durch systematisches Variieren möglichst viele verschiedene Vierecke aus Tangramteilen finden. [[gm-81 28–31]]
+
+### Aus dem Fördermagazin
+- **Formen sortieren**: Kommunizieren und Argumentieren im Geometrieunterricht. [[fm-2022-4 16–19]]
 
 ### Weitere Ideen
 - **Formen-Steckbriefe:** Jede Form bekommt einen Steckbrief mit Eigenschaften. [[ohne Beleg]]

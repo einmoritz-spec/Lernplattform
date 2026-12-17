@@ -94,6 +94,9 @@ Das Zehnersystem-Material lässt sich mental erweitern: Auf Einerwürfel, Zehner
 ### Aus dem Grundschulmagazin
 - **Triff die 10 000** (Kl. 3–4): Mit zwei Würfeln werden die Augenzahlen zusammenhängend in eine vierstellige Stellenwerttabelle eingetragen; wer der 10 000 am nächsten kommt, gewinnt (im Tausenderraum mit einem Würfel und dreistelligen Zahlen). [[gsm-2023-4 14]]
 
+### Aus Grundschule Mathematik
+- **Was passt – warum?** (Kl. 4): Zahlenstrahlausschnitte und Aufgaben zuordnen und Zusammenhänge begründen. [[gm-86 28–31]]
+
 ### Weitere Ideen
 - **Große Zahlen in der Zeitung:** Artikel nach großen Zahlen durchsuchen; sind sie gerundet? [[ohne Beleg]]
 - **Einwohnerzahlen:** Städte des eigenen Bundeslands ordnen, runden und am Zahlenstrahl einordnen. [[ohne Beleg]]

@@ -77,6 +77,7 @@ Auch Kinder sollen anderen vorlesen: kleineren Kindern, Eltern, Senioren. Das sc
 ![Vorlesen](deutsch/vorlesen.svg)
 
 ## Unterrichtsideen
+### Weitere Ideen
 - **Lesetandems** mindestens dreimal pro Woche für 15 bis 20 Minuten. [[lsb 27]] [[mat lsb:4]]
 - **Vorlesestunde** mit Lesesessel. [[ohne Beleg]]
 - **Leseflüssigkeitskurven sichtbar machen:** Wörter pro Minute mit Diagramm. [[ohne Beleg]]
@@ -93,6 +94,19 @@ Auch Kinder sollen anderen vorlesen: kleineren Kindern, Eltern, Senioren. Das sc
 ### Aus dem Grundschulmagazin
 - **Betonungskompass und Vorlesetheater** (Kl. 3–4): Satzarten mit Erklärung, Beispielsatz und Betonungszeichen untersuchen, Vorlesekriterien aus Negativbeispielen ableiten, den Text über das Ordnen von Abschnitten erschließen und schließlich als Vorlesetheater aufführen. [[gsm-2023-6 40]]
 - **Vorlesetheater mit Tablet** (Kl. 3–4): Die Kinder lesen Dialoge in Rollen, nehmen sich als Audio oder Video auf und analysieren im Team mit klaren Kriterien, wie ihre Sprache wirkt und was sie verbessern möchten. [[gsm-2026-1 22]]
+
+### Aus Grundschule Deutsch
+- **Lernen mit Mulingula** (Kl. 1–4): Wöchentliches Vorlesen in der Familiensprache würdigt die gesamten sprachlichen Fähigkeiten von Kindern mit internationaler Familiengeschichte und fördert sie literarisch. [[gd-75 20–23]]
+- **Vom Vorlesen, Zuhören und Nachdenken** (Kl. 1–4): Gespräch mit Heide Bambach: An der Bielefelder Laborschule öffnet die „Versammlung“ Raum für literarische Begegnungen und besondere Vorlesesituationen. [[gd-78 21–23]]
+- **Vorlesen – warum eigentlich?** (Kl. 1–6): Warum Vorlesen wirkt: Vom Vorlesen über gemeinsames Lesen zum eigenen, sinnentnehmenden Lesen – Erfahrungen aus vielen Vorlesestunden. [[gd-78 37–39]]
+- **„Es war einmal ein Igel ...“** (Kl. 2–3): Am Vorlesen von Gedichten erkunden Kinder ihre Sprechstimme; gestaltendes Vorlesen kann man lernen. [[gd-78 17–20]]
+- **Mehrsprachiges Vorlesen in der Grundschule** (Kl. 2–4): Ein Inhalt wird auf Deutsch und anschließend etwa auf Türkisch vorgelesen; so profitieren alle Kinder, auch nicht-türkischsprachige. [[gd-78 27–29]]
+- **Grundschulkinder lesen Kindergartenkindern vor** (Kl. 2–4): Grundschulkinder besuchen Kindergärten und lesen dort vor (Projekt „Mit dem Buch zum Kind“): Vorbereitung, Ablauf und Kooperation mit der Kita. [[gd-78 33–36]]
+- **Mehrsprachiges Lesetheater** (Kl. 3–4): Lesetheaterstücke binden die in der Klasse vertretenen Familiensprachen ein. Zeitbedarf: 3 bis 5 Unterrichtsstunden. [[gd-78 14–16]]
+- **Lesen – Hören – Vorlesen – Verstehen** (Kl. 3–4): Hörbuch-Vorlesetheater: Mit Hörbuchausschnitten als Vorbild verstehen Kinder Figurenperspektiven besser und üben gestaltendes Vorlesen. [[gd-78 30–32]]
+- **Vorleseleistungen bewerten – geht das überhaupt?**: Vorlesen ist eine komplexe Sprachtätigkeit: Körper, Stimme, Emotionen und Beziehung zum Publikum gehören dazu. Der Beitrag nennt Kriterien für die Entwicklung von Vorlesekompetenzen. [[gd-78 11–13]]
+- **Ausdrucksstark vorlesen**: Kinder brauchen neugierige Zuhörende, motivierende Vorleseaufgaben und klare innere Bilder, um beim Vorlesen Zunge, Stimme und Körper wirkungsvoll einzusetzen. [[gd-78 24–26]]
+- **Lesezeiten gestalten**: Beim Lesen in verteilten Rollen rücken Betonung, Lautstärke und Sprechtempo in den Fokus, sodass Kinder erfahren, wie Prosodie das Textverständnis unterstützt. [[gd-91 15–17]]
 
 ## Spiele und Methoden
 - **Betonungsspiel:** Satz in verschiedenen Gefühlen lesen (froh, traurig, wütend). [[ohne Beleg]]

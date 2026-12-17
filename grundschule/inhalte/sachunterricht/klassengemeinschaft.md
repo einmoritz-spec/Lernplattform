@@ -51,6 +51,11 @@ Der **Klassenrat** ist ein regelmäßiges Gremium: Anliegen sammeln, besprechen,
 - **Mein Zielpfeil:** Die Kinder überlegen, vor welcher herausfordernden Aufgabe sie stehen, und halten auf einem Zielpfeil fest, wie sie ihr Ziel erreichen – eine Übung aus dem Lerncoaching zur Stärkung des Selbstvertrauens. [[gsm-2022-3 7–9]]
 - **Karussell der Gefühle** (Kl. 1–4, mit Musik): Gefühle mit Rhythmusbausteinen sprechen (ta, ti-ti, ta-o), Gefühlslagen mit Instrumenten darstellen (Wut mit dunklen Paukenschlägen, Angst mit Rasseln, Glück mit Glockenspiel) und Bilderbücher wie „Das Farbenmonster“ (Anna Llenas) oder „Heute bin ich“ (Mies van Hout) gestalten. [[gsm-2022-3 40–41]]
 
+### Aus dem Fördermagazin
+- **Classroom Management** (Kl. 1–4): Wie kann ich digitale Helfer für mein Classroom Management nutzen? Und wie kann ich damit die Lernprozesse aller Schüler:innen unterstützen? [[fm-2023-3 24–29]]
+- **Wieso darf ich das nicht?**: Bevorzugungen im Sinne des Nachteilsausgleichs – so empfinden es oftmals Mitschüler:innen – können schnell zu Missstimmungen in der Klasse führen. [[fm-2024-1 29–33]]
+- **Erlebnispädagogik im Schulalltag**: Dieser Artikel thematisiert erlebnispädagogische Arbeit im schulischen Kontext mit Schüler:innen, die herausforderndes Verhalten zeigen. Der Fokus liegt auf Gruppenprozessen, dem Lernzonenmodell sowie erlebnispädagogischen Aktivitäten ohne Vorbereitungsaufwand für den Schulalltag. [[fm-2026-2 22–27]]
+
 ### Weitere Ideen
 - **Klassenvertrag** mit Unterschriften.
 - **Dienstplan** an der Pinnwand.

@@ -47,6 +47,18 @@ Buchstaben spiegelverkehrt in Kartoffeln schnitzen und drucken – wie Gutenberg
 ### Aus dem Grundschulmagazin
 - **Planspiel: Das Auto der Zukunft** (Kl. 3–4): In Teams mit festen Rollen und regelmäßigen Absprachen tüfteln die Kinder an ihrem gemeinsamen Auto der Zukunft – nach dem Vorbild moderner Teamarbeit („New Work“) – und reflektieren am Ende Ergebnis und Zusammenarbeit. [[gsm-2023-3 13–15]]
 
+### Aus Grundschule Sachunterricht
+- **Über die Dächer der Welt** (Kl. 3–4): Dächer: Durch Bauen und Konstruieren lernen Kinder Dachformen und Stabilitätsprinzipien handelnd kennen und vergleichen Bauweisen früher und heute auf der ganzen Welt. [[gs-93 12–16]]
+- **Tierische Technik** (Kl. 3–4): Bauen wie die Tiere: Anhand von Tierbauten lernen Kinder Konstruktions- und Klimatisierungsprinzipien kennen, wenden sie in eigenen Modellen an und erhalten erste Zugänge zur Bionik. [[gs-93 17–23]]
+
+### Aus dem Fördermagazin
+- **Alle Kinder sind Erfinder!** (Kl. 3–4): Entdecken Sie, wie Grundschüler:innen mit digitalen Werkzeugen kreativ und technisch kompetent werden und dadurch Kompetenzen erlernen, die ihnen die Teilhabe an einer digitalisierten Welt ermöglichen. [[fm-2024-3 16–21]]
+- **Brücken erforschen und bauen**: Kreatives technisches Lernen im Sachunterricht. [[fm-2022-2 6–11]]
+- **Stabilität einer Bogenbrücke**: Versuche von der Kinderfrage zur Hypothese. [[fm-2022-2 12–16]]
+- **Historischer Brückenbau**: Ein Unterrichtsvorschlag für ein Gruppenpuzzle. [[fm-2022-2 17–23]]
+- **Baustoffe für Brücken**: Mit unterschiedlichen Materialien bauen und prüfen. [[fm-2022-2 24–29]]
+- **„Lasst uns viele Brücken bauen!“**: Baumaterialien und -verfahren kennenlernen. [[fm-2022-2 30–36]]
+
 ### Weitere Ideen
 - **Erfinder-Zeitleiste** über die Klassenwand.
 - **Museumsbesuch (Technikmuseum, Gutenberg-Museum Mainz, Optisches Museum Jena, Deutsches Museum).**

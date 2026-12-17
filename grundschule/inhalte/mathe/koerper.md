@@ -36,6 +36,9 @@ Kinder erarbeiten diese Eigenschaften handelnd: Sie tasten mit geschlossenen Aug
 
 Kugel, Zylinder und Kegel haben **gekrümmte** Flächen und können rollen. [[ohne Beleg]]
 
+### Wo der Quader hingehört
+Umgangssprachlich heißen Quader oft „viereckige Kisten“ – genau genommen hat ein Quader aber **acht Ecken** und besteht aus sechs viereckigen Flächen. Fachlich ist er Teil eines Begriffsnetzes: Ein **Prisma** hat zwei deckungsgleiche Vielecke als Grund- und Deckfläche (wie ein Stapel gleicher Bierdeckel); sind die Seitenflächen Rechtecke, ist es ein **gerades Prisma** (beliebte Verpackungsform). Besteht ein Prisma ganz aus sechs Parallelogrammen, heißt es **Parallelepiped** (Spat): zwölf Kanten, je vier parallel und gleich lang. Sind alle Winkel rechte, ist es ein **Quader**, sind zusätzlich alle Kanten gleich lang, ein **Würfel**. Ein Kantenmodell aus Stäbchen und Knete, das in der Sonne „kippt“, zeigt den Unterschied: Aus den Rechtecken werden Parallelogramme, aus dem Quader ein schiefer Spat. [[gm-84 4–6]]
+
 ### Körper im Alltag
 Verpackungen (Quader, Zylinder), Bälle (Kugel), Dächer (Prisma), Eistüten (Kegel). Das Suchen im Alltag macht Geometrie sichtbar. Erst Handlung, dann Beschreibung, dann Begriff: bauen, abtasten, Kantenmodelle aus Knete und Stäbchen, Abdrücke von Flächen, Netze aufschneiden. [[ohne Beleg]]
 
@@ -46,12 +49,20 @@ Verpackungen (Quader, Zylinder), Bälle (Kugel), Dächer (Prisma), Eistüten (Ke
 - Beim Zählen der Kanten werden welche doppelt gezählt. [[ohne Beleg]]
 - Die gekrümmte Fläche bei Zylinder und Kegel wird nicht als Fläche erkannt. [[ohne Beleg]]
 - Ein Würfel wird nicht als Quader anerkannt. [[ohne Beleg]]
+- **Ein Quader ist „lang“:** Kinder der 3. bis 5. Klasse orientieren sich an einem prototypischen, „ausgewogen langen“ Quader. Einen Quader mit quadratischer Grundfläche halten sie eher für einen Würfel oder für eine neue Figur; nur wenige beachten, dass gegenüberliegende Flächen gleich sind – gerade das hilft, den Würfel als besonderen Quader zu erkennen. [[gm-84 9]]
+- **Quader als ebene Figur:** Legen Kinder einen Quader aus Klötzen in nur einer liegenden Schicht, begründen sie mit der Deckfläche („sieht aus wie ein Rechteck“, „4 Ecken und 4 Seiten“) – der Körper wird wie eine Fläche gedacht. [[gm-84 9]]
 
 ## Bilder
 ![Würfel, Kugel, Zylinder](mathe/koerper.svg)
 ![Körper im Überblick](mathe/koerper-uebersicht.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **Wir werden Quader-Baumeister** (Kl. Vorschule–1): Quader ertasten, beschreiben und damit bauen; die Bau- und Gesprächsphasen werden zur Diagnose der Raumvorstellung genutzt. [[gm-84 32–35]]
+- **Quader verstecken sich überall** (Kl. 2): Quader in der Umwelt entdecken und mit Würfeln vergleichen, angeregt durch das Bilderbuch „Kugel, Würfel, …“; Mindmap mit Partner. Inklusiv erprobt. [[gm-84 16–19]]
+- **Körper aus Vierecken** (Kl. 3–5): Mit Viereck-Karten und Gummiringen Körper bauen – fördert räumliches Vorstellungsvermögen. [[gm-81 24–27]]
+- **„Der Schlangen-Quader geht am meisten!“** (Kl. 3–4): Aus wie vielen Magnetquadraten besteht ein Würfel – und welche Quader lassen sich aus derselben Anzahl noch bauen? [[gm-84 28–31]]
+
 ### Aus PIKAS
 - **Körper im Klassenraum:** verschiedene Körper im Klassenraum finden und dokumentieren (z. B. „Formen und Körper“, Aktivität 48 der PIKAS-Mathekartei). [[pkcwgk 1]]
 - **Körperrätsel:** Körper in „Körperrätseln“ beschreiben und begründet einordnen. [[pkcwgk 1]]

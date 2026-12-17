@@ -95,6 +95,11 @@ Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überp
 ### Aus dem Grundschulmagazin
 - **Grundvorstellungen vernetzen:** Plus und Minus werden von Anfang an zwischen Handlung, Bild, Symbol und Sprache übersetzt – mit Rechentheater und Daumenkino für dynamische und Bildern für statische Situationen; mehr unter [Einspluseins](#/thema/mathe/einspluseins). [[gsm-2023-2 11–12]]
 
+### Aus Grundschule Mathematik
+- **Rechenstrategien bei der Subtraktion** (Kl. 1): Kinder nehmen ihre Rechenwege als Sprachaufnahme am Tablet auf. Die Lehrkraft erkennt so, ob ein Kind zählt oder Strategien nutzt; die Aufnahmen dienen danach zum Austausch. [[gm-72 8–11]]
+- **Erst sortieren, dann flexibel rechnen** (Kl. 2): Minusaufgaben werden nicht gerechnet, sondern nach passendem Rechenweg sortiert. In einer Sortierkonferenz stellen Paare ihre Tabellen vor und begründen. Schult den Blick dafür, welche Aufgabe welchen Weg nahelegt. [[gm-71 12–13]]
+- **Aufgaben in der Kiste: Schatzkistenaufgaben** (Kl. 2): Kinder sortieren Aufgaben in Kisten („weiß ich auswendig“, „rechne ich mit Trick“, „Taschenrechner hilft“). So lässt sich ihre Lernentwicklung im Kopfrechnen langfristig beobachten. [[gm-71 14–17]]
+
 ### Weitere Ideen
 - **Rechenwege-Galerie:** Eine Aufgabe, viele Lösungswege – Kinder hängen ihre Rechenstriche aus und vergleichen. [[ohne Beleg]]
 - **Einkaufen bis 1 €:** Mit Spielgeld und Preisschildern bis 100 ct rechnen. [[ohne Beleg]]

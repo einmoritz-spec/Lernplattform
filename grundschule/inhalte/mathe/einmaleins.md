@@ -110,6 +110,18 @@ Wenn man die Reihen in der Hundertertafel farbig markiert, entstehen **Muster**:
 ### Aus dem Grundschulmagazin
 - **Lernvideos zu halbschriftlichen Malaufgaben** (Kl. 3): Die Kinder halten ihre Rechenwege am Tablet als Lernvideo fest, erklären jeden Teilschritt und tauschen sich anschließend über die entstandenen Wege aus. [[gsm-2026-2 11–13]]
 
+### Aus Grundschule Mathematik
+- **„Hier macht er das Gleiche noch mal und noch mal“** (Kl. 1–3): Additions- und Multiplikationssituationen in Videos vergleichen und eigene Videosequenzen drehen. [[gm-88 14–15]]
+- **Mein Weg zum Einmaleins** (Kl. 2–3): Lerntagebuch zur Multiplikation: Kinder halten Aufgaben, Entdeckungen und Punktebilder fest und reflektieren ihren Lernstand. Mit Museumsrundgang. [[gm-72 12–15]]
+- **Von Erklärvideos zu Rechengeschichten** (Kl. 2–3): Kinder erklären Operationszusammenhänge der Multiplikation in Videos und Rechengeschichten; zugleich Grundlage der Leistungsbewertung. [[gm-75 20–23]]
+- **Kombigleichungen mit Multiplikationsaufgaben** (Kl. 2): Kinder entdecken Aufgabenbeziehungen wie 2 · 6 = 4 · 3 und bilden eigene Kombigleichungen. [[gm-78 16–19]]
+- **3 · 4? Das sind drei Vierer!** (Kl. 2): Einführung der Multiplikation mit Gruppensprechweise und Punktefeldern, bevor gerechnet wird. [[gm-86 20–23]]
+- **Ordnung für die Entenschar** (Kl. 2): Angeregt durch ein Bilderbuch ordnen Kinder Enten in Reihen und Felder – Operationsverständnis der Multiplikation durch Geometrie. [[gm-89 22–25]]
+- **„Die Planeten gehören irgendwie alle zusammen!“** (Kl. 3–4): Multiplikationsgitter („Zahlenplaneten“): Kinder entdecken Muster und Besonderheiten im Einmaleins-Gitter und tauschen sich darüber aus. [[gm-71 24–27]]
+- **„Die Null setzt alles auf null“: Symbolrätsel** (Kl. 3–4): Zahlenrätsel und Symbolrätsel (Gleichungen mit Symbolen statt Zahlen) lösen und selbst erfinden. Verknüpft Faktenwissen mit Strategiedenken und Zahleigenschaften. [[gm-71 28–31]]
+- **„Schöne Päckchen“ bei der Multiplikation** (Kl. 3–4): Päckchen, in denen sich nur ein Faktor ändert: beschreiben und begründen, warum das Ergebnis immer um denselben Wert wächst. [[gm-87 20–23]]
+- **Schau genau! Rechne schlau!** (Kl. 4): Multiplikationsaufgaben wie 5 · 399 oder 48 · 25 nach vorteilhaftem Rechenweg sortieren und strukturierte Lernplakate gestalten. Mit „Aufgabenmaschine“. [[gm-72 24–27]]
+
 ### Weitere Ideen
 - **Einmaleins-Plakat:** Jede Reihe in der Hundertertafel färben – welche Muster entstehen? [[ohne Beleg]]
 - **Malwinkel:** Mit einem Papierwinkel am Hunderterpunktefeld Aufgaben abdecken. [[ohne Beleg]]

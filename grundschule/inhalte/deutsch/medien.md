@@ -43,6 +43,17 @@ Hörspiel, Podcast, Erklärvideo, Fotostory, Klassenzeitung, Blog, Stop-Motion-F
 - **Tier-Podcast** (Kl. 3–4): Kinder erklären in eigenen Podcasts, wie Tiere an ihren Lebensraum angepasst sind – Sach- und Sprachlernen verbinden sich, auch bei heterogenen sprachlichen Voraussetzungen. [[gsm-2026-1 18]]
 - **Filme lernförderlich einsetzen** (Praxisblog): Statt als Lückenfüller gezielt eingesetzt, helfen Filme und Filmausschnitte bei Verständnisschwierigkeiten. [[gsm-2025-2 55]]
 
+### Aus Grundschule Deutsch
+- **Umgang mit Fake News** (Kl. 1–4): Falschnachrichten erreichen auch die Grundschule. Das Unterrichtsszenario zeigt, wie Kinder schrittweise einen Faktencheck bei Text- und Bildinformationen lernen. [[gd-81 28–30]]
+- **Schneeflöckchen war gestern** (Kl. 3–4): Das Musikvideo der Kindermusikgruppe „Deine Freunde“ malt Weihnachten 2040 mit Hitze und giftigem Müll aus; daran erforschen Kinder Klimawandel und Umweltverschmutzung. [[gd-84 29–31]]
+- **Übergänge im Animationsfilm** (Kl. 3–6): Mit der Filmfigur Riley aus „Alles steht Kopf“ werden Übergänge, etwa der Wechsel auf die weiterführende Schule, greifbar gemacht. [[gd-89 35–37]]
+- **Nur für Jungs, nur für Mädchen?** (Kl. 4–6): Eine Unterrichtseinheit zu Serien, die oft als „nur für Jungs“ oder „nur für Mädchen“ gelten, beginnt mit einem Titelrätsel in Vierer- oder Fünfergruppen. [[gd-87 22–25]]
+- **Digitale Angebote im Deutschunterricht**: Drittklässler:innen üben Doppelkonsonanten auf LearningApps.org. Der Beitrag stellt ein Bewertungsnetz vor, mit dem sich die Qualität digitaler Angebote im Deutschunterricht prüfen lässt. [[gd-81 11–13]]
+- **Deutschunterricht und Medienkulturkompetenz**: Kinder begegnen Geschichten medienübergreifend; im Wechsel aus Rezeption, Aneignung und Produktion erkennen sie narrative Muster und entwickeln eigene mediale Ausdrucksformen. [[gd-87 11–14]]
+
+### Aus dem Fördermagazin
+- **Kreative Filmproduktion** (Kl. 1–4): Aus Bilderbuch wird Film! Neben der Arbeit mit digitalen Medien steht bei diesem Projekt das aktive sprachliche Handeln der Kinder im Vordergrund. [[fm-2023-3 6–11]]
+
 ### Weitere Ideen
 - **Hörspielwerkstatt** mit Geräuschekiste.
 - **Fake-News-Detektive** mit Checkliste.

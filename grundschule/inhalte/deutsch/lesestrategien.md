@@ -60,6 +60,13 @@ Expertenkärtchen zum Ausschneiden (Zusammenfassen, Fragen, Klären, Vorhersagen
 - **Großschreibung als Lesehilfe:** siehe [Groß- und Kleinschreibung](#/thema/deutsch/grossschreibung). [[gsm-2023-1 24–25]]
 - **Morpheme schnell erkennen:** Silben- und Morphemgrenzen markieren und Stammmorpheme rasch erfassen beschleunigt das sinnerfassende Lesen – siehe [Wortbildung und Wortfamilien](#/thema/deutsch/wortfamilien). [[gsm-2022-4 12–13]]
 
+### Aus Grundschule Deutsch
+- **Texte evaluieren und für Sprache sensibilisieren** (Kl. 3–4): Doppelstunde zum kritischen Lesen: Kinder prüfen Informationen in Texten, vergleichen Quellen und bewerten, was glaubwürdig ist. [[gd-71 38–40]]
+- **Reziprokes Lesen**: Kinder verständigen sich in ihrer gemeinsamen Herkunftssprache Russisch über einen Lesetext und klären so Wortbedeutungen; die Methode des reziproken Lesens nutzt die Mehrsprachigkeit der Kinder. [[gd-75 35–37]]
+
+### Aus dem Fördermagazin
+- **Texte lesen mithilfe von KI** (ab Kl. 3): Der Einsatz von Künstlicher Intelligenz (KI) in der Grundschule bietet spannende Möglichkeiten, den Unterricht individueller zu gestalten. KI fördert aber nicht nur personalisiertes Lernen, sondern kann Schüler: innen auch als Werkzeug dienen, selbstständig Texte anzupassen. [[fm-2025-3 30–33]]
+
 ### Weitere Ideen
 - **Lesedetektive mit Strategiekarten:** Karten mit Aufgaben pro Phase. [[ohne Beleg]]
 - **Lesepilot mit lautem Denken:** Die Lehrkraft zeigt am Papierfächer mit den Strategien, wie sie einen Text erschließt. [[lsb 12]]

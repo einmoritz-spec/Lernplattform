@@ -78,6 +78,22 @@ Muster eignen sich für **natürliche Differenzierung**: Alle Kinder können ein
 ### Aus dem Grundschulmagazin
 - **ANNA-Zahlen** (ab Kl. 4): Vierstellige Zahlen, die vorwärts und rückwärts gelesen gleich sind (3443, 8118). Es gibt 90 ANNA-Zahlen; jede hat eine Partner-ANNA-Zahl (2112 und 1221). Zieht man die kleinere von der größeren Partnerzahl ab, entstehen 45 Aufgaben mit nur neun verschiedenen Ergebnissen – alles Vielfache von 891, die Quersumme ist immer 18. Eine Lernlandkarte führt durch offene Forscheraufträge. [[gsm-2021-5 19]]
 
+### Aus Grundschule Mathematik
+- **Entdeckerpäckchen** (Kl. 1–2): Schöne Päckchen ab Klasse 1: Zahlbeziehungen entdecken mit den Leitfragen „Was ist gleich, verschieden, neu, falsch?“ und Forschermitteln zum Markieren. [[gm-72 20–23]]
+- **„Fliesenmuster sind ganz schön kompliziert“** (Kl. 1): Muster aus geometrischen Grundformen legen, abzeichnen, fortsetzen und darüber sprechen. [[gm-79 12–15]]
+- **Gibt es eine Regel?** (Kl. 2): Arithmetische Zahlenfolgen fortsetzen, selbst erfinden und mischen; Rechenbögen zeigen die Regel. Einstieg im Kinositz mit 11, 15, 19, 23, … [[gm-76 16–19]]
+- **Zahlenrauten** (Kl. 2): Lernumgebung Zahlenraute (SINUS): Zahlenfelder unterschiedlicher Größe, in denen Kinder immer neue Zusammenhänge entdecken. [[gm-76 20–23]]
+- **Wie viele Plättchen?** (Kl. 2–3): Zahlentreppen (Summen aufeinanderfolgender Zahlen) mit Plättchen legen und Strategien zum Berechnen austauschen. [[gm-87 28–31]]
+- **Fibonacci in der Natur** (Kl. 2–3): Blüten, Blätter und Früchte sammeln, Blütenblätter zählen und dabei die Fibonacci-Folge entdecken. [[gm-88 18–19]]
+- **Spirolaterale** (Kl. 3–6): Zahlenfolgen als Wege auf Karopapier (z. B. 2-1-4-3) zeichnen und die Figuren untersuchen; Eigenschaften systematisch in einer Tabelle festhalten. [[gm-73 24–27]]
+- **Nullerfolgen und Multiplikationsfolgen** (Kl. 3–4): Folgen wie 0, 3, 8, 15, 24 … untersuchen, eigene Nullerfolgen finden, Abschlussquiz. [[gm-76 24–27]]
+- **Kartenhauszahlen** (Kl. 3–4): Figurierte Zahlen: Wie viele Karten braucht ein Kartenhaus mit n Stockwerken? Zusammenhang zu Dreieckszahlen und T-Zahlen. [[gm-76 28–31]]
+- **Meine, deine, unsere figurierten Zahlen** (Kl. 3–4): Punktmuster lassen sich unterschiedlich sehen (3 + 3 oder 1 + 2 + 3). Think-Pair-Share macht diese Mehrdeutigkeit erfahrbar. [[gm-78 28–31]]
+- **Immer mehr Muster entstehen** (Kl. 3–4): Lernpotenziale geometrischer Legeaufgaben nutzen und beurteilen. [[gm-79 32–35]]
+- **Immer eine Dreieckszahl dazu!** (Kl. 3–4): Wachsende Musterfolgen (Tetraederzahlen aus Dreiecksschichten) fortsetzen, beschreiben und berechnen. [[gm-89 32–33]]
+- **Päckchen mit Pfiff** (Kl. 4): Entdeckerpäckchen in Klasse 4 wieder aufgreifen: Auffälligkeiten fachsprachlich beschreiben und auf einer digitalen Pinnwand sichern. [[gm-72 28–31]]
+- **„Die Zahlen explodieren plötzlich“** (Kl. 4): Mit dem Bilderbuch „Ein Weiser, ein Kaiser und viel Reis“ die Verdopplung auf dem Schachbrett entdecken – exponentielles Wachstum in einer inklusiven Klasse. [[gm-76 32–35]]
+
 ### Weitere Ideen
 - **Musterketten:** Aus Perlen, Plättchen oder Steckwürfeln Muster legen und fortsetzen. [[ohne Beleg]]
 - **Mustertheater:** Kinder stellen sich als Muster auf (stehen – sitzen – hocken). Kinder stellen Muster mit Bewegungen dar (klatschen, stampfen, hüpfen). [[ohne Beleg]]

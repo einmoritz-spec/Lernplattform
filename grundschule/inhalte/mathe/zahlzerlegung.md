@@ -89,6 +89,11 @@ Verdoppeln und Halbieren sind besondere Zerlegungen in zwei gleiche Teile; nur g
 ### Aus dem Grundschulmagazin
 - **Zahlvorstellungen diagnostizieren und fördern** (Kl. 1, auch Förderbedarf): Tragfähiges Zahlverständnis heißt Grundvorstellungen aufbauen, Zahlen verschieden darstellen und die Darstellungen vernetzen sowie Zahlbeziehungen nutzen; der Beitrag zeigt Diagnose- und Förderideen, etwa mit Fingerbildern. [[gsm-2023-4 7–10]]
 
+### Aus Grundschule Mathematik
+- **Basiskompetenzen fördern: Blitzrechnen** (Kl. 1–3): Blitzrechnen nach Wittmann/Müller: erst verstehen, dann automatisieren. Übungen zum Zerlegen, Ergänzen, Verdoppeln und Halbieren mit Zwanziger- und Hunderterfeld. [[gm-71 8–11]]
+- **Eigentlich ist es das Gleiche** (Kl. 1): Zusammenhänge zwischen Zerlegungen und Minusaufgaben herausarbeiten; Zerlegungen auf Streifen festhalten. [[gm-86 12–15]]
+- **Zerlegungen in Musterbüchern** (Kl. 1): Gerasterte Quadrate zweifarbig färben: Muster und Symmetrien, dazu Zahlzerlegungen als Zahlenkolonnen – und umgekehrt. [[gm-89 15–17]]
+
 ### Weitere Ideen
 - **Schüttelbox:** Plättchen in einer Schachtel mit Trennwand schütteln; die Ergebnisse werden in einer Strichliste gesammelt. Welche Zerlegung kommt am häufigsten? [[ohne Beleg]]
 - **Zahlenhaus-Straße:** Für jede Zahl von 2 bis 10 ein Haus an die Wand; Kinder ergänzen fehlende Stockwerke. [[ohne Beleg]]

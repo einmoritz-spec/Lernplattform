@@ -119,6 +119,12 @@ Auffälligkeiten im Bereich des Sprachhandelns (Kommunikation/Pragmatik) ab dem 
 - **Die Kuscheltier-Reporter** (Kl. 2–4): In einer fiktiven Journalistenschule lernen die Kinder, Interviews zu führen – mit ihren liebsten Kuscheltieren als Interviewpartnern. [[gsm-2023-1 10]]
 - **Reflexion nach dem Gespräch:** Hast du dich in dem Gespräch wohl gefühlt? Hast du anderen Kindern gut zugehört? Hattest du das Gefühl, dass die anderen dir gut zugehört haben? [[gsm-2024-1 14]]
 
+### Aus Grundschule Deutsch
+- **Das war aber freundlich!**: Höfliche und unhöfliche Sprachformen gemeinsam untersuchen. [[gd-82 32–36]]
+
+### Aus dem Fördermagazin
+- **Unsere Wohlfühlregeln** (Kl. 3–4): Kann es Regeln zum Wohlfühlen geben, die alle verstehen und nachvollziehen können? Wenn sich Lernende aktiv an der Ausgestaltung ihrer Klassenregeln beteiligen, kann dies tatsächlich gelingen. [[fm-2023-2 22–27]]
+
 ### Weitere Ideen
 - **Regeln-Plakat gemeinsam entwickeln:** Mit Symbolen (Ohr, Hand, Mund, Augen) und eigenen Zeichnungen gestalten. [[ohne Beleg]]
 - **Klassenrat einführen:** Wöchentlich mit Wandzeitung (Ich lobe / Ich kritisiere / Ich wünsche); Rollen (Leitung, Protokoll, Zeitwächter) wechseln. [[ohne Beleg]]

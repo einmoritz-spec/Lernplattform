@@ -65,6 +65,10 @@ Die Liste ist eigene Erfahrung. [[ohne Beleg]]
 ![Satzzeichen](deutsch/satzzeichen.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Deutsch
+- **Dem Komma auf der Spur** (Kl. 4): Kinder entdecken an Satzstreifen, wann ein Komma gesetzt wird, und erarbeiten so Kommaregeln selbst. [[gd-74 36–38]]
+- **Wozu ein Redebegleitsatz?**: Mit dem Bilderbuch „So war das! Nein, so! Nein, so!“ von Kathrin Schärer entdecken Kinder den Gebrauch wörtlicher Rede. [[gd-82 27–28]]
+
 ### Aus der Handreichung [[hgr 11]]
 - **Texte erforschen:** Geschriebene Texte (Bücher, Kindertexte) hinsichtlich der Zeichensetzung untersuchen: Wo stehen welche Zeichen, und warum?
 - **Wörtliche Rede hörbar machen:** Beim Vorlesen die wörtliche Rede immer durch Stimmgestaltung oder verteilte Rollen verdeutlichen.

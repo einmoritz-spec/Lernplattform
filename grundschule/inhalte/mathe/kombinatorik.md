@@ -105,6 +105,11 @@ Die gefundenen Kombinationsmöglichkeiten für die Summe zweier Würfelzahlen we
 - **Knobelaufgaben für alle Kinder:** Knobelaufgaben in drei Komplexitätsstufen fördern prozessbezogene Kompetenzen – nicht nur für Leistungsstarke. [[gsm-2022-4 39]]
 - **Wie Gerhard Richter** (Kl. 3–4, mit Kunst): Farbkarten mischen und zu Rastern anordnen – erst dem Zufall überlassen, dann mit Absicht planen, Muster und Symmetrien entdecken. [[gsm-2025-2 18–19]]
 
+### Aus Grundschule Mathematik
+- **Das Sockenproblem der Quatrojaner** (Kl. 3): Knobelaufgabe mit animiertem Entdeckervideo (simpleshow): Wie viele Socken muss man greifen, um sicher ein Paar zu haben? Kinder präsentieren ihre Lösung ebenfalls als Video. [[gm-75 28–31]]
+- **Zwei rote Autos, ein gelbes Schiff und …?** (Kl. 3): Nach dem Vorbild von „SET“ entwickeln Kinder ein eigenes, einfacheres Kartenspiel und begründen, wann ein Set entsteht. [[gm-90 22–24]]
+- **Blitz, Herz, Stern** (Kl. 4–6): Die Mathematik hinter „Dobble“: Warum haben je zwei Karten genau ein gemeinsames Symbol? Eigene Karten entwickeln. [[gm-90 33–35]]
+
 ### Weitere Ideen
 - **Anziehpuppen:** Papierpuppen mit Kleidung – alle Kombinationen legen. [[ohne Beleg]]
 - **Eiscafé:** Becher mit zwei Kugeln aus Papier gestalten. [[ohne Beleg]]

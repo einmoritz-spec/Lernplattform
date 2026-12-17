@@ -80,6 +80,10 @@ Mit zugehaltener Nase Apfel, Kartoffel, Zwiebel probieren: Der Unterschied ist s
 - **Wie hören wir?** (Kl. 2–4): Kinder zeichnen, wie der Ton zum Ohr kommt, und erforschen mit Versuchen und Modellen, wie das Wackeln der Luftteilchen über Trommelfell und Gehörknöchelchen bis in die Hörschnecke gelangt – mehr unter [Schall und Hören](#/thema/sachunterricht/schall). [[gsm-2023-6 13–14]]
 - **Entspannung lernen:** Nach Übungen zur Körperwahrnehmung und einem Gespräch über das eigene Stressempfinden erproben die Kinder Kräftigungs- und Lockerungsübungen, progressive Muskelentspannung (abwechselnd vier oder acht Muskelgruppen anspannen und lösen, eingebettet in Geschichten) und autogenes Training – mit dem Ziel, sie zunehmend selbstständig im Alltag zu nutzen. [[gsm-2024-1 37–38]]
 
+### Aus Grundschule Sachunterricht
+- **Wie hören wir?** (Kl. 3–4): Menschliches Hören: Mit Versuchen zu Schall und zum Gehörvorgang untersuchen Kinder Phänomene des Hörens. Dabei erwerben sie Modellkompetenz und konstruieren eigene Modelle. [[gs-91 16–21]]
+- **Hörst du gut?** (Kl. 3–4): Hörstörungen: Die Kinder befassen sich mit der Entstehung von Lärm und Hörstörungen, vollziehen nach, wie Beeinträchtigungen sich auswirken, und lernen Hilfen und Lärmschutz kennen. [[gs-91 22–27]]
+
 ### Weitere Ideen
 - **Sinnesparcours mit Stationen:** Hören, Fühlen, Riechen, Schmecken, Sehen, dazu Balancieren (Gleichgewicht), Warm-kalt-Becher (Temperatur) und Augen-zu-Aufgaben (Körpersinn).
 - **Körperumriss auf Packpapier beschriften:** Sinnesorgane einzeichnen.

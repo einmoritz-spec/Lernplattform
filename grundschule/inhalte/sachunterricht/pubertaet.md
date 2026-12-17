@@ -42,6 +42,9 @@ Bilder in Medien sind oft bearbeitet und zeigen **unrealistische Körper**. Kind
 - **Sexuelle Aufklärung von Jungen – auch für Mädchen** (Kl. 3–4): Bausteine zur Benennung und Funktion der männlichen Geschlechtsorgane und zum Thema Beschneidung; Ausgangspunkt ist, dass Jungen sich oft noch weniger zu fragen trauen. [[gsm-2025-3 32–36]]
 - **Schimpfwörter unter der Lupe:** siehe [Mein Körper gehört mir – Gefühle und Grenzen](#/thema/sachunterricht/mein-koerper). [[gsm-2025-3 5]]
 
+### Aus Grundschule Sachunterricht
+- **Was passiert da mit meinem Körper?** (Kl. 3–4): Männliche Geschlechtsorgane: Kinder lernen Bezeichnungen und Funktionen kennen, erschließen Beschneidungsrituale und wägen den Umgang mit dem eigenen Körper ab. Sie erfahren das Bestimmungsrecht über den eigenen Körper. [[gs-101 16–21]]
+
 ### Weitere Ideen
 - **Fragenkasten für anonyme Fragen:** Kinder stellen Fragen schriftlich.
 - **Babyfotos** raten und Entwicklungsstufen besprechen.

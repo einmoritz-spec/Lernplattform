@@ -13,6 +13,8 @@ schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibwe
 ### Geld als Lernfeld
 Geld verbindet Zahlen, Größen und Alltag; für viele Kinder ist es die erste **Größe**, mit der sie rechnen. Es gibt **8 Münzen** (1, 2, 5, 10, 20, 50 Cent, 1 €, 2 €) und **7 Scheine** (5, 10, 20, 50, 100, 200, 500 €; der 500-€-Schein wird seit 2019 nicht mehr ausgegeben, bleibt aber gesetzliches Zahlungsmittel). Kinder lernen sie und ihre Wertigkeit kennen. Die Umrechnung **1 € = 100 ct** ist ein Anwendungsfall des Stellenwertsystems. [[ohne Beleg]]
 
+Am Schulanfang kennen Kinder Münzen und Scheine, können sie benennen und wissen, dass man im Laden bezahlt – bar, mit Karte oder mit dem Smartphone. Woher das Geld im Bankautomaten oder in der Ladenkasse kommt, verstehen die meisten im Grundschulalter nur ansatzweise; Zinsen oder Gewinn kennen sie in der Regel noch nicht. Den Wert von Münzen und Scheinen erfassen sie erst mit wachsenden Rechenfähigkeiten im Lauf der Grundschulzeit. [[gs-94 4–5]]
+
 ### Besonderheiten des Größenbereichs Geldwerte [[pkepkgv 1]]
 Die Größe Geld ist keine physikalische oder geometrische Größe, sondern gilt als sogenannte „Zählgröße“. Repräsentanten der Größe Geld sind zum einen Münzen und Scheine, aber auch Waren bzw. Preise von Waren. Die im Umlauf befindlichen Scheine und Münzen haben eine fest vorgegebene Stückelung; mit ihnen müssen alle anderen Geldwerte dargestellt werden (können). Geld ist – im Gegensatz zu anderen Größenbereichen – nicht beliebig in kleinere Einheiten unterteilbar. Im konkreten Zahlungsverkehr ist 1 Cent die kleinste Geldeinheit. Muss ein Geldbetrag aufgeteilt werden, dann kann es deshalb erforderlich sein, einen Rest zu lassen bzw. zu runden. [[pkemige1 1]]
 
@@ -79,6 +81,19 @@ Die Lösung verlangt neben Kenntnissen und Fertigkeiten beim Umgang mit Größen
 ![Münzen und Scheine](mathe/geld.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **So ein Geldchaos** (Kl. 1): Münzen erforschen: Unterschiede, Werte und Zusammenhänge entdecken und ordnen. [[gm-80 12–15]]
+- **„Was kostet …?“** (Kl. 4): Kartenspiel zum Schätzen von Preisen in Preisspannen, mit mehreren Spielvarianten. [[gm-80 26–27]]
+- **Günstig oder „Mir-Wert“?** (Kl. 4): Eine 4. Klasse vergleicht die Kosten verschiedener Varianten eines Klassenausflugs. [[gm-80 28–31]]
+
+### Aus Grundschule Sachunterricht
+- **Sichtbares und unsichtbares Geld** (Kl. 2–4): (Un-)Sichtbares Geld: Die Kinder erkunden Form, Struktur und Funktionen des Geldes, verbinden Wünsche und Bedürfnisse mit Kauf und Verkauf, simulieren eine Marktsituation und reflektieren ihr eigenes Verhältnis zu Geld. [[gs-94 7–16]]
+- **Bist du bereit, für deine Gesundheit Taschengeld auszugeben?** (Kl. 2–4): Gesundheitssystem: Die Kinder lernen die Funktionsweise der gesetzlichen Krankenversicherung mit Solidaritätsprinzip und Eigenverantwortung kennen, diskutieren Fragen zur Gesundheitsversorgung und hinterfragen Gesundheitsversprechen. [[gs-97 14–19]]
+- **Recht für Kinder oder Machtinstrument für Eltern?** (Kl. 3–4): Taschengeld: Kinder erkennen Vor- und Nachteile von Taschengeld, diskutieren das Konzept gemeinsam und verfassen einen Elternratgeber. [[gs-94 17–21]]
+- **Selbst verdientes Geld: Wie komme ich ran? Und dann?** (Kl. 3–4): Geld verdienen: Die Kinder lernen Verdienstmöglichkeiten kennen, diskutieren den Wert von Leistungen, vergleichen Taschengeld und selbst verdientes Geld und reflektieren den Umgang damit. [[gs-94 22–28]]
+- **Münzen: das Instagram der Römer** (Kl. 3–4): Münzen früher und heute: Anhand römischer Münzen als archäologischer Quellen konstruieren Kinder Geschichten, vergleichen Handeln in verschiedenen Epochen und stellen Bezüge zur Gegenwart her. [[gs-94 29–35]]
+- **„Warum möchten Menschen reich sein?“** (Kl. 3–4): Geld als Erfahrungsraum: Die Kinder lernen an eigenen Fragen, sammeln und ordnen sie, recherchieren dazu und setzen sich im philosophischen Gespräch mit verschiedenen Perspektiven auseinander. [[gs-104 27–34]]
+
 ### Aus PIKAS [[pkdgeldinfo 1–3]] [[pkdwrechnen 1]]
 - **Geldmemory (Klasse 1 oder 1/2):** 40 Karten, also 20 Paare mit den Geldwerten von 1 € bis 20 €; ein Paar besteht aus einer Zahl-Darstellung und einer Bargeld-Abbildung (größtmögliche Zerlegung). Die Kinder lernen dabei, dass sich Geldbeträge nicht immer durch Auszählen bestimmen lassen, sondern dass ein Rechnen in größeren Einheiten notwendig ist. Voraussetzung: Das Bargeld wurde bereits eingeführt (Aussehen und Wertigkeit, Eurozeichen). [[pkdgeldinfo 1]]
 - **Geldmemory selbst entwickeln:** Unter der Problemstellung „Immer … Euro“ wählen die Kinder mehrere Bargeld-Abbildungen für eine Zahl-Darstellung oder zwei Karten mit Bargeld-Abbildung, die ein Paar bilden (oder 3 Karten für ein Trio, 4 Karten für ein Quartett). [[mat pkdgeldab:1]]

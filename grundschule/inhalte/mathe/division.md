@@ -80,6 +80,10 @@ Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 
 ![12 : 3 = 4](mathe/teilen.svg)
 
 ## Unterrichtsideen
+### Aus Grundschule Mathematik
+- **Verständnisvolle Einführung des 1 : 1** (Kl. 2): Division einführen mit Darstellungswechseln: Aufteilen und Verteilen mit Figuren handelnd und zeichnerisch unterscheiden, anschließend Bezug zur Gruppensprechweise der Multiplikation. [[gm-77 12–15]]
+- **„Ich sehe den Rest schon“** (Kl. 4): Division mit Rest: Gespräche über Begründungsstrukturen anregen, Impulsfragen und Beurteilung. [[gm-87 24–27]]
+
 ### Aus PIKAS [[pka1d1 1, 4–5]]
 - **Aufteilen und Verteilen nachspielen:** Situationen zum Aufteilen und Verteilen nachspielen, zeichnen und in einer Rechnung notieren, z. B. 24 Kinder stellen sich in 3er-Gruppen auf (aufteilen) oder 36 Karten werden an Hanna, Noah, Isabel und Leon verteilt (verteilen); dabei (verschiedene) mögliche Vorgehensweisen besprechen. [[pkarsv 45]]
 - Verteil- und Aufteilsituationen mit Alltagsmaterialien (z. B. Erbsen, Legosteine, Bauklötze etc.) nachspielen. [[pkaw100dv 1]]

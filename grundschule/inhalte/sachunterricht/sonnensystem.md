@@ -14,6 +14,8 @@ Die **Sonne** ist ein Stern, 8 **Planeten** kreisen um sie: **Merkur, Venus, Erd
 ### Größenvergleich
 Die Sonne ist ca. 109-mal so breit wie die Erde. Maßstab-Beispiel: Sonne als Kugel von 1 m; Erde wäre ein Stecknadelkopf (ca. 1 cm) in ca. 107 m Abstand. Die Entfernungen sind riesig: Licht von der Sonne braucht ca. **8 Minuten** bis zur Erde.
 
+Wer die Erde aus dem All sieht, sieht vor allem **Wasser**: Zwei Drittel der Erdoberfläche sind Meer. Erst von dort wird auch sichtbar, wie dünn die schützende Lufthülle ist – bei einem Erddurchmesser von 12.750 km ist ihr dichter Teil nur etwa 20 km dick, wie eine Reifschicht auf einer Kugel. [[gs-102 4]]
+
 ### Erde und Mond
 - **Tag und Nacht:** Die Erde dreht sich in **24 Stunden** einmal um ihre **Achse**. Die Seite, die zur Sonne zeigt, hat Tag. Die Sonne scheint im **Osten** auf- und im **Westen** unterzugehen – eigentlich dreht sich die Erde.
 - **Jahr und Jahreszeiten:** In etwa **365 Tagen** umkreist die Erde die Sonne. Weil die **Erdachse geneigt** ist, fallen die Sonnenstrahlen im Sommer steiler auf uns – es ist wärmer, die Tage sind länger.
@@ -49,6 +51,17 @@ Eine Lampe in eine Ecke stellen, ein Kind hält einen hellen Ball (Mond) vor sic
 Globus mit schiefer Achse um die Lampe führen: Nord- und Südhalbkugel zeigen unterschiedlichen Lichteinfall.
 
 ## Unterrichtsideen
+### Aus Grundschule Sachunterricht
+- **Gibt es Leben in unserem Sonnensystem?** (Kl. 2–4): Außerirdisches Leben: Kinder lernen Lebensformen und ihre Lebensbedingungen sowie die Planeten des Sonnensystems kennen, entwickeln eigene Gedanken zu außerirdischem Leben und weisen mit Experimenten Wasser in Atmosphäre und Sediment nach. [[gs-102 6–14]]
+- **Außenposten der Erde: die ISS** (Kl. 2–4): Die ISS: Kinder erfahren, was eine Weltraumstation ist, erkunden das Rückstoßprinzip des Raketenantriebs, entdecken die Bedingungen im Weltall und lernen die Aufgaben der Astronaut:innen kennen. [[gs-102 15–23]]
+- **Aufbruch ins Weltall** (Kl. 3–4): Geschichte der Raumfahrt: Die Kinder lernen Motive und Rahmenbedingungen der Idee kennen, ins Weltall aufzubrechen, ordnen Meilensteine der Raumfahrt und skizzieren zukünftige Vorhaben. [[gs-102 24–26]]
+- **Traumberuf Astronaut:in** (Kl. 3–4): Astronautinnen: Anhand der Projekte „Apollo 11“ und „Die Astronautin“ und der Biografien von Wissenschaftlerinnen lernen Kinder die interdisziplinäre Arbeitsweise der Raumfahrtforschung kennen und reflektieren die Bedeutung von Technik. [[gs-102 27–33]]
+
+### Aus dem Fördermagazin
+- **„Komm, wir fliegen auf den Mond!“** (ab Kl. 1): Warum nicht im Musikunterricht eine Mondreise unternehmen? Neben der Förderung verschiedener Fachkompetenzen eröffnet das Projekt zahlreiche kreativ-schöpferische Impulse und lädt binnendifferenziert zu „bewegenden“ Abenteuern ein. [[fm-2024-4 6–11]]
+- **Roboter und Sternenstaub** (ab Kl. 2): Wieso nicht erste basale Programmiererfahrungen mit einer Reise durch das Sonnensystem kombinieren? Im Rahmen einer digital-inklusiven Lernumgebung und mit kleinen Bienenrobotern (Bee-Bots) gelingt Schüler:innen genau das – ein Praxisbericht. [[fm-2024-3 29–33]]
+
+### Weitere Ideen
 - **Planetenweg** auf dem Schulhof im Maßstab.
 - **Sternwarte oder Planetarium besuchen (z. B. Zeiss-Planetarium Jena, Sternwarte Sonneberg, Planetarium Halle, Frankfurt Zoo/Planetarium).**
 - **Mondtagebuch:** Mond über Wochen beobachten und zeichnen.

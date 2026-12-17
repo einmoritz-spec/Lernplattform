@@ -89,6 +89,12 @@ Wird ein als fair eingeschätztes Spiel mehrmals gespielt, wird deutlich, dass i
 - **Dreiertürme in der Kiste** (ab Kl. 1): „Du gewinnst, wenn du einen Dreierturm herausgreifst, der in der Mitte einen blauen Legostein hat / der drei blaue Legosteine hat / bei dem ein blauer Legostein einen gelben Stein berührt / der aus einem blauen, einem roten und einem gelben Legostein besteht.“ Die Kinder sortieren ihre Türme nach jeder Regel um und ordnen die Ereignisse auf der Wahrscheinlichkeitsskala ein. [[gsm-2022-5 4–5]]
 - **Die Lostöpfe von Herrn Müller** (Kl. 3–4): Drei Lostöpfe – ohne Zurücklegen, mit Nachfüllen eines gleichfarbigen Loses, jede Farbe nur einmal; es werden jeweils drei Lose gezogen, die Reihenfolge spielt keine Rolle. Die Kinder finden alle Farbkombinationen, kreisen günstige ein, streichen ungünstige durch und ordnen die Wünsche von Lukas, Jonas und Timo auf dem Wahrscheinlichkeitsstrahl; zum Schluss: Aus welchem Lostopf sollte jedes Kind ziehen? [[gsm-2022-5 28–31]]
 
+### Aus Grundschule Mathematik
+- **Der Weg zur 7 ist viel zu lang** (Kl. 3–4): Wie Sid Sackson „Can’t Stop“ erfand: Augensummen beim Doppelwurf untersuchen und einen eigenen Spielplan gestalten. [[gm-90 29–32]]
+
+### Aus dem Fördermagazin
+- **„Da hab‘ ich aber Glück gehabt“**: Über Zufälle im Spiel sprechen. [[fm-2022-4 7–10]]
+
 ### Weitere Ideen
 - **Würfelrennen:** 11 Pferde (2–12) laufen bei ihrer Würfelsumme einen Schritt – welches gewinnt am häufigsten? [[ohne Beleg]]
 - **Münzwurf-Serien:** Kinder werfen 50-mal, Ergebnisse als Strichliste. [[ohne Beleg]]

@@ -88,6 +88,10 @@ Der Fachlehrplan Mathematik Sachsen-Anhalt (Stand 01.08.2026) verlangt, „erste
 ### Aus dem Grundschulmagazin
 - **Blue-Bot als Lernbegleiter** (ab Kl. 3): Kooperative und spielerische Aufgaben mit dem Roboter Blue-Bot im Mathematikunterricht – der Roboter tritt als Vermittler auf, im Mittelpunkt steht weiterhin der mathematische Lerngegenstand. Die technische Ausstattung allein führt zu keinem Mehrwert; die Lernumgebung muss entsprechend gestaltet werden. [[gsm-2021-4 54]]
 
+### Aus dem Fördermagazin
+- **Ozobots in der Grundschule** (Kl. 3): Wie kommt der Roboter sicher zur Schule? Programmieren in der Grundschule lässt sich praxisnah und motivierend mit der Verkehrserziehung verknüpfen. [[fm-2023-3 12–18]]
+- **Digitale Problemlösekompetenzen fördern** (Kl. 3–4): Lesen Sie in diesem Beitrag, wie Schüler:innen einen digitalen Würfel programmieren, algorithmisches Denken entwickeln und interaktiv Wahrscheinlichkeiten erforschen – ein fächerverbindender Zugang zu MINT, Coding und Teamarbeit. [[fm-2025-4 22–27]]
+
 ### Weitere Ideen
 - **Roboter-Spiel auf dem Schulhof:** Ein Kind ist Roboter, das andere programmiert. [[ohne Beleg]]
 - **Tanz-Algorithmus:** Eine Choreografie als Befehlsfolge mit Schleifen. [[ohne Beleg]]

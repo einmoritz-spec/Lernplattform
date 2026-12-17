@@ -100,6 +100,11 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 - **Rechentheater** (Kl. 1): Die Lehrkraft spielt Additions- und Subtraktionshandlungen mit Alltagsgegenständen vor (5 Stifte aus einem Mäppchen und 3 aus einem anderen zusammenlegen; von 9 Heften 5 in die Tasche packen; Geburtstagskerzen auspusten), die Kinder erzählen nach und entscheiden: Plus oder Minus? Danach spielen sich die Kinder eigene „Theaterstücke“ vor und schreiben sie als Rechengeschichten auf. [[gsm-2023-2 12]]
 - **Zahlen sind überall!** (Kl. 1): Die Kinder entdecken Zahlen in ihrer Umwelt – in der Küche, an Autos, an Hauswänden – und nutzen sie, um das kleine Einspluseins zu vertiefen und Darstellungen zu verbinden. [[gsm-2021-5 9]]
 
+### Aus Grundschule Mathematik
+- **Kopfrechnen beim Kartenquiz: Stegreifspiele** (Kl. 1–4): Schnelle Quizspiele ohne Vorbereitung als Alternative zum Eckenrechnen: Spielkarten bilden Teams und „Zwillinge“, alle Kinder bleiben beteiligt. Hinweise zur Aufgabenauswahl. [[gm-71 20–21]]
+- **Gleich hohe Türme** (Kl. 1): Terme und Gleichungen mit gleich hohen Steckwürfeltürmen: Mit einer Kartenabfrage sammeln Kinder Terme mit gleichem Wert und ordnen sie. [[gm-78 12–15]]
+- **Das Kartenspiel „Mathetornado“** (Kl. 2): Kartenspiel für flexibles Kopfrechnen bis 20: Eine Gleichung wird durch Austauschen einzelner Karten immer wieder verändert. Mit Spielregeln, Sonderfällen und Differenzierung. [[gm-71 18–19]]
+
 ### Weitere Ideen
 - **Rechenkonferenz:** Drei Kinder erklären, wie sie 7 + 8 gerechnet haben – verdoppeln, über die 10, mit der 5. [[ohne Beleg]] [Ablauf, Rollen und Druckvorlagen](#/gestalten/klassenleben/kooperativ/mathekonferenz).
 - **Rechenschiffe:** Kinder malen Aufgaben als Rechenschiff, das Ergebnis steht auf der Fahne. [[ohne Beleg]]

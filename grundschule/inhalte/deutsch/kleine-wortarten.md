@@ -79,6 +79,10 @@ Präpositionen lassen sich gut handelnd einführen (Gegenstand *auf, unter, nebe
 ![Adverbien: hinauf, hinunter, links, rechts, rückwärts (Duden Grundschulgrammatik)](deutsch/duden/gsg/adverbien-zimmer.webp)
 
 ## Unterrichtsideen
+### Aus Grundschule Deutsch
+- **Vor, hinter, über, auf** (Kl. 3–4): Räumliche Präpositionen werden im Unterricht oft vernachlässigt, sind aber für Sätze, die räumliche Verhältnisse beschreiben, wichtig. Der Beitrag lädt zum Erkunden dieser Wortart ein. [[gd-79 10–13]]
+
+### Weitere Ideen
 - **Präpositionen mit Gegenständen:** Kuscheltier wird auf, unter, neben, hinter die Kiste gesetzt; Kinder beschreiben.
 - **Wo-Wohin-Plakat:** zwei Spalten mit Bild und Satz (Dativ/Akkusativ).
 - **Wimmelbild beschreiben:** Wo ist der Hund? Präpositionen sammeln.

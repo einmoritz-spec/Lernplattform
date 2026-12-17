@@ -641,6 +641,10 @@ Literatur: Klein, M. (2010). *Exkursionsdidaktik. Eine Arbeitshilfe für Lehrer,
 ### Aus dem Grundschulmagazin
 - **Natur analog erleben – digital vernetzen** (Kl. 1–4): Primärerfahrungen im Wald werden mit digitalen Medien dokumentiert und fachübergreifend in Sachunterricht, Deutsch, Kunst und Musik weitergeführt – ohne dass die Naturerfahrung zurückgedrängt wird. [[gsm-2022-2 51–52]]
 
+### Aus dem Fördermagazin
+- **Gemeinsam draußen lernen** (Kl. 1–4): Der Wald: ein Klassenzimmer ohne Wände, Gong oder Bildschirm – der ideale Lernort. In Erlangen-Tennenlohe hat ihn die Grundschule direkt vor der Haustür. [[fm-2026-1 16–23]]
+- **„Warum?“ – „Na, weil …“**: Warum Sprachförderung nicht mit Grammatikförderung verbinden? Ein Beispiel aus der Einzelförderung zeigt auf, wie dies erfolgreich gelingen kann. [[fm-2024-2 28–33]]
+
 ### Weitere Ideen
 - **Waldtag mit Revierförster oder Waldpädagogen:** Wald erleben, Fragen stellen.
 - **Waldtag mit Spielen:** Naturentdecker, Wald-Bingo, Wald-Memory, Naturschatzkiste, Waldalphabet und Barfußpfad – siehe Abschnitt „Exkursion“.

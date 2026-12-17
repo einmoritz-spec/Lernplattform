@@ -317,6 +317,12 @@ Zuckergehalt auf Verpackungen und Etiketten lesen (z. B. Cola, Saft, Tee, Joghur
 Tropfen Jod-Lösung (Erwachsene) auf Kartoffel, Brot, Apfel: Blauviolett zeigt Stärke. Ergebnis: Kartoffel und Brot enthalten Stärke.
 
 ## Unterrichtsideen
+### Aus Grundschule Sachunterricht
+- **Ich und meine Gesundheit** (Kl. 1–4): Gesund sein, krank sein: Kinder setzen sich mit dem eigenen Befinden auseinander, lernen Strategien zur Steigerung des Wohlbefindens kennen und entwickeln ein Verständnis von Gesundheit als Kontinuum. [[gs-97 7–13]]
+
+### Aus dem Fördermagazin
+- **Gesundes Schulfrühstück** (ab Kl. 4): Im Rahmen des FreiDay initiieren Schüler:innen ein kostenloses Schulfrühstück an ihrer Schule – Ausgangspunkt für ein langfristiges Projekt. [[fm-2026-1 28–33]]
+
 ### Feinschmeckerkurs „Schmecken mit allen Sinnen“ (Kita, Klasse 1–2) [[sas 3–8]]
 Sechs Feinschmeckerstunden von mindestens einer Stunde: Wasser, Gemüse, Obst, Getreide, Milchprodukte und ein Abschlussbüfett mit Eltern. In jeder Stunde Hände waschen, eine Lebensmittelgruppe mit allen Sinnen probieren, eine Strophe des Liedes „Die Hitpyramide“ und am Ende Sticker auf die eigene Pyramide kleben [[mat sas:1]]. Nur vegetarische Speisen – ein gemeinsamer Nenner der meisten Speisevorschriften. Die einzelnen Stunden stehen in den Themen [Trinken](#/thema/sachunterricht/trinken), [Obst und Gemüse](#/thema/sachunterricht/obst-gemuese), [Getreide und Brot](#/thema/sachunterricht/getreide-brot) und [Milch](#/thema/sachunterricht/milch). Optional: zwei Bewegungsgeschichten [[mat sas:4]] [[mat sas:5]] und Ausmalbilder „Vom Acker zum Teller“ [[mat sas:6]].
 

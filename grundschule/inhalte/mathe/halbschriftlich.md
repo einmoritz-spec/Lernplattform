@@ -96,6 +96,12 @@ Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strate
 - **Rechenkonferenz in der Bubble Tea Bar** (halbschriftliche Subtraktion): Rechenstrategien werden entdeckend entwickelt und in Rechenkonferenzen besprochen. [[gsm-2026-2 35–36]]
 - **Aufgaben sortieren:** „leicht“, „auf leichte Aufgaben zurückführbar“, „aufwendiger zu lösen“ – auch nach dem passenden Rechentyp (im Kopf, halbschriftlich, schriftlich). [[gsm-2026-2 4]]
 
+### Aus Grundschule Mathematik
+- **Erklärvideos zu Rechenstrategien** (Kl. 2): Zweitklässler drehen in Gruppen eigene Erklärvideos zu ihren Rechenwegen bei der halbschriftlichen Addition. [[gm-75 16–19]]
+- **Jetzt schauen wir wieder mit dem Aufgabenblick** (Kl. 2): Mit dem Bilderbuch „We are in a book“ (Mo Willems) über Rechenwege sprechen – von operativen Veränderungen zu Strategien der Subtraktion. [[gm-86 32–35]]
+- **Mein Rechenweg – ferngesteuert** (Kl. 3–4): Ein Kind stellt seinen halbschriftlichen Rechenweg mit Material dar, ein anderes führt ihn nach Anweisung aus („fernsteuern“). Strategien: schrittweise, stellenweise, vereinfachen, Hilfsaufgabe. [[gm-77 24–27]]
+- **„Wir nehmen halt von mehr auch mehr weg“** (Kl. 3): Das operative Prinzip für die halbschriftliche Subtraktion nutzen: Hypothesen bilden und überprüfen. [[gm-86 24–27]]
+
 ### Weitere Ideen
 - **Aufgabenpäckchen mit Mustern:** 27 · 4, 27 · 40, 27 · 400. [[ohne Beleg]]
 - **Rechenweg-Kärtchen:** Kärtchen mit Teilschritten in die richtige Reihenfolge bringen. [[ohne Beleg]]

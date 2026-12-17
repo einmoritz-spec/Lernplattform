@@ -14,6 +14,15 @@ Am **20. November 1989** wurde die Konvention über die Rechte des Kindes in der
 
 Die zentrale Botschaft: **Kinder sind eigenständige Persönlichkeiten, die von Geburt an eigene Rechte haben.** Die Erwachsenen sind dafür verantwortlich, dass die Kinder ihre Rechte kennenlernen und leben können. Vier **Grundprinzipien** prägen die Konvention: **Gleichheit, Schutz, Förderung und Partizipation**. [[mkr 2]]
 
+Die vier allgemeinen Prinzipien der Konvention heißen ausführlicher: **Diskriminierungsverbot** (kein Kind darf etwa wegen Geschlecht, Herkunft oder einer Behinderung benachteiligt werden), **Vorrang des Kindeswohls** bei allen Entscheidungen, die Kinder betreffen, **Recht auf Leben und bestmögliche Entwicklung** und **Berücksichtigung des Kindeswillens** entsprechend Alter und Reife. [[gs-105 4]]
+
+Inhaltlich lassen sich die Rechte in drei Gruppen ordnen [[gs-105 4–5]]:
+- **Schutzrechte** – Schutz vor Gewalt und Missbrauch (Art. 19) und vor wirtschaftlicher Ausbeutung (Art. 32).
+- **Förder- und Entwicklungsrechte** – Recht auf Bildung (Art. 28), bestmögliche Gesundheitsversorgung (Art. 24), Freizeit und Erholung (Art. 31).
+- **Beteiligungsrechte (Partizipation)** – gehört werden und die eigene Meinung einbringen (Art. 12), sich friedlich versammeln (Art. 15).
+
+Die Gruppen hängen zusammen: Schutz vor Gewalt gelingt nicht ohne Beteiligung. Kinderrechte müssen nicht verdient werden – Kinder sind von Anfang an Träger:innen eigener Rechte. [[gs-105 5]]
+
 Die Broschüre (2012) nennt noch Somalia und die USA als Staaten ohne Ratifizierung. Somalia und Südsudan haben 2015 ratifiziert; heute haben alle UN-Mitgliedstaaten außer den **USA** die Konvention ratifiziert (196 Vertragsstaaten). [[ohne Beleg]]
 
 In der Grundschule sind die Kinderrechte als ausdrückliches Unterrichtsthema dem **Sachunterricht** zugeordnet; sie passen aber auch zu Deutsch, Religion, Ethik und Kunst. Wirklich wirksam werden sie erst, wenn sie selbstverständlicher Teil des Alltags sind und Kinder von klein auf in eine kindergerechte, demokratische Lebensform hineinwachsen. [[mkr 4]]
@@ -68,6 +77,13 @@ Kinderrechte stehen bisher nicht ausdrücklich im **Grundgesetz** (Stand 2026); 
 - **Malala Yousafzai** (Kl. 3–4): An der Biografie der pakistanischen Schülerin, die sich für das Recht auf Bildung einsetzte und dafür angeschossen wurde, entdecken die Kinder die Kinderrechte und ihre Mitsprache – der biografische Zugang weckt Empathie und Gerechtigkeitsempfinden. [[gsm-2022-3 27]]
 - **Schokolade und Kinderarbeit** (Kl. 3–4): An vier aufeinander aufbauenden Stationen verfolgen die Kinder den Weg des Kakaos aus Westafrika in den Supermarkt und erfahren, wie Bildung, Arbeitsbedingungen und globaler Handel zusammenhängen. [[gsm-2023-3 34]]
 - **Das NEINhorn:** siehe [Mein Körper gehört mir – Gefühle und Grenzen](#/thema/sachunterricht/mein-koerper). [[gsm-2022-3 22]]
+
+### Aus Grundschule Sachunterricht
+- **„Ich bestimme!“** (Kl. 3–4): Sexualisierte Gewalt: Mit kindgerechten Methoden erwerben Kinder altersangemessenes Wissen, entwickeln eine Sprache über Körper und Sexualität und lernen Gefühle sowie gute und schlechte Geheimnisse zu unterscheiden. [[gs-101 22–28]]
+- **Wir haben das Recht mitzubestimmen!** (Kl. 3–4): Recht auf Beteiligung: Kinder kennen Artikel 12 der UN-Kinderrechtskonvention, identifizieren Veränderungswünsche im Schulumfeld, recherchieren Mitbestimmungsmöglichkeiten in der Kommune und entwerfen einen Projektplan. [[gs-105 12–19]]
+- **Das geht dich überhaupt nichts an!** (Kl. 3–4): Recht auf Privatsphäre: Die Kinder unterscheiden privat und öffentlich, lernen das Kinderrecht auf Schutz der Privatsphäre kennen, beurteilen Beispiele und bestimmen Kriterien für das Teilen von Fotos und Videos. [[gs-105 20–24]]
+- **Wie sinnvoll ist es, Kinderarbeit zu verbieten?** (Kl. 3–4): Kinderarbeit: Die Kinder übernehmen die Perspektive von Kindern, die stolz auf ihre Arbeit sind, unterscheiden ausbeuterische von würdevoller Arbeit und positionieren sich in der Diskussion; ein Podcast ist Teil der Einheit. [[gs-105 34–39]]
+- **Zugänge zu Informationen – mein Recht!** (Kl. 4): Recht auf Information: Kinder erschließen und analysieren Informationen, lernen Kriterien für kindergerechte Informationen kennen und bereiten Informationen eigener Wahl für einen Podcast auf. [[gs-105 25–33]]
 
 ### Weitere Ideen
 - **Kinderrechte-Ausstellung** zum 20. November. [[ohne Beleg]]
