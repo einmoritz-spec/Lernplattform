@@ -35,8 +35,6 @@ Auf Grund der Eigenart des Kristallbaus sind die Plättchen an ihrer Oberfläche
 
 Über die Wassereinlagerungsfähigkeit des Tons kann seine Plastizität sogar zur Gießbarkeit gesteigert werden. Nach der Verdunstung des Wassers, die als Trocknung des Formlings erkennbar wird, ist dieser entsprechend seiner Wasserabgabe leichter und spröder, aber auch in seinen Ausdehnungen nicht unerheblich geschrumpft. Um der Schrumpfung entgegenzuwirken, mischt man der Tongrundsubstanz Sand oder **Schamotte** (gemahlenes Ziegelmehl) bei. Dies sind sog. **Magerungsmittel**, die der Schrumpfung entgegenwirken, weil sie kaum Wasser anlagern, ihre Volumina kaum ändern, aber auch die Plastizität mindern, also ein Kompromiss! Die getrockneten, zusammen lagernden Teilchen bieten noch wenig Widerstand gegen äußere Kräfte und haben etwa die Festigkeit von Kreide. [[dgk 8]]
 
-Im Töpferbedarf heißt ein sehr bildsamer Ton mit wenig Magerung **fett**, ein Ton mit viel Sand oder Schamotte **mager**: Fetter Ton lässt sich gut formen, schwindet aber stärker; magerer Ton ist weniger geschmeidig, schwindet weniger und eignet sich für dickere Stücke. [[ohne Beleg]]
-
 Je nach Materialzusammensetzung des Formlings entstehen:
 - **Terracotta,** das sind weiche und mit viel Magerungszusätzen stabilisierte Gegenstände (meist Gefäße), die ggf. noch durch Glasuren abgedichtet werden müssen, wie z.B. Vasen, [[dgk 8]]
 - **Steingut,** das sind weiche und poröse Gegenstände, z.B. Geschirre, die durch Glasur abgedichtet und gefärbt werden können, [[dgk 8]]
@@ -88,7 +86,7 @@ Bei Keramikarbeiten im Unterricht sind aus Gründen des Arbeits- und Gesundheits
 - Sollte trotz aller Vorsicht ein Teil an einem Nachbarstück oder am Boden festgeschmolzen sein, so muss die Trennung mechanisch erfolgen, wobei zumeist die Stücke zu Bruch gehen. Die entstehenden Kanten können messerscharf sein und erfordern allergrößte Vorsicht. Das Tragen von schnittfesten Handschuhen ist dringend auch beim abschließenden Entschärfen der scharfen Kanten auf der Schleifscheibe zu empfehlen. [[dgk 20]]
 
 ### Tonstaub und Hygiene
-Getrockneter Ton enthält Quarz. Wird er trocken gekehrt, abgeschliffen oder zerbröselt, entsteht feiner Staub, der beim Einatmen auf Dauer die Lunge schädigen kann (Silikose). Deshalb Tische, Werkzeuge und Boden nach der Tonarbeit **feucht abwischen**, nicht trocken kehren oder abblasen; trockene Tonreste in Wasser einweichen statt zerbröseln; Schleifarbeiten an trockenen Rohlingen nur wenig und möglichst feucht, nicht in der ganzen Klasse gleichzeitig. Nach der Arbeit Hände waschen; am Tonplatz nicht essen und trinken. Den Brennofen nur die Lehrkraft bedienen lassen; während des Brandes und Abkühlens bleiben Kinder vom Ofen fern (heiße Oberflächen). [[ohne Beleg]]
+Ton ist mit verschiedenen Quarzen und Feldspaten vermischt. [[dgk 7]] Damit möglichst wenig **Quarzfeinstaub** entsteht: Arbeitsplatz und Arbeitsmittel regelmäßig reinigen, verschüttetes Material sofort beseitigen, mit einem Staubsauger oder **nass** reinigen und **nicht trocken** mit einem Besen oder mit Druckluft reinigen. [[nepsi 3]] In Fachräumen wird nicht gegessen und getrunken; nach der Arbeit bei Bedarf die Hände waschen. [[kmbwte 2, 3]]
 
 ### Formgebung von Hand
 **Freiformung (Daumenschale):** Am einfachsten kann Ton in Form von handlichen Klumpen in der Handfläche vom Daumen eingedrückt und nach und nach durch Wiederholung schalenförmig aufgeweitet werden. Dies sollte in vielen kleinen Schritten geschehen, da bei größeren Umformungsgraden und mit zunehmender Verformung der Werkstoff rissig wird. Es empfiehlt sich auch immer, die Hände etwas feucht zu halten. Nach Abschluss der Formung sollte das Produkt mit nassen Fingern oder Schwämmchen geglättet werden. Jetzt lassen sich Verzierungen freihändig mit Stäbchen oder Formstempeln anbringen. [[dgk 11]]
@@ -102,12 +100,6 @@ Auch dies ist ein industriell genutztes Verfahren, das vornehmlich für komplizi
 
 ### Teile verbinden: das Garnieren [[dgk 14]]
 Tassen, Vasen und Kannen werden in aller Regel nicht mit einem Henkel fertig gegossen. Dieser Henkel wird nach der Formgebung des eigentlichen Gefäßes später an den Körper appliziert; man nennt das **Garnieren**. Dies geschieht so, dass vorher die Fläche, an der der Henkel angebracht werden soll, mit einer Gabel o.Ä. **angeritzt** wird, ebenso die Vorform des Henkels, die dann als „Wurst“ aufgebracht wird und innig mit dem Grundkörper **verstrichen** werden muss. In gleicher Weise können natürlich auch Kordeln, Zöpfe u.ä. Bordüren an die Gefäße angarniert werden.
-
-### Weitere Hinweise zum Formen
-- **Tonkugel:** ein Stück Ton zwischen den flachen Händen kreisend rollen, bis die Kugel rund und glatt ist. [[ohne Beleg]]
-- **Plattentechnik:** Ton mit einem Rundholz zwischen zwei gleich dicken Leisten gleichmäßig dick ausrollen; aus der Platte Teile schneiden (z. B. nach Schablone), die Kanten anritzen und zusammenfügen. [[ohne Beleg]]
-- **Schlicker:** Viele Anleitungen streichen auf die angeritzten Flächen zusätzlich Schlicker (mit Wasser zu einem dicken Brei angerührter Ton, möglichst vom selben Ton), bevor die Teile zusammengedrückt und verstrichen werden. Das Handbuch nennt nur Anritzen und Verstreichen. [[ohne Beleg]]
-- **Wandstärke:** Figuren und Gefäße möglichst gleichmäßig dick arbeiten; dicke Stücke von unten aushöhlen. [[ohne Beleg]]
 
 ### Trocknen [[dgk 16]]
 Die ausgeformten, noch **lederharten** „Grünlinge“ enthalten noch viel Wasser, das sich beim Trocknen verflüchtigen soll. Es umgibt z.T. die Tonplättchen als Hüllenwasser, oder es befindet sich in den Kapillaren zwischen den Teilchen als Porenwasser. Die Grünlinge werden auf Gipsplatten gestellt, damit sie an der Standfläche nicht „schwitzen“, und dann in einen warmen Raum gebracht, dessen Luft viel Feuchtigkeit aufnehmen kann. Diese Luft muss deswegen durch ein zugfreies Lüften ständig ausgetauscht werden. Einseitige Zugluft würde die Erzeugnisse unterschiedlich schnell trocknen und Risse verursachen. Bei größeren Aufstandsflächen muss gelegentlich gewendet werden. Der Schwund am Ende dieses mehrtägigen Prozesses kann bis zu 5 % der Masse betragen. Eine Nachbearbeitung, z.B. das Putzen mit Schleifpapier, Gravieren mit Linolschnittfedern, Bohren o.Ä., ist nun immer noch möglich.
@@ -140,9 +132,6 @@ Die Schmelztemperaturen für den Glattbrand müssen den Angaben auf der Glasurve
 
 Nach dem Glattbrand können die fertig glasierten Teile dem Ofen entnommen werden und bedürfen normalerweise keiner weiteren Nacharbeit. Die Glasur kann jedoch Lücken enthalten, die durch Aufbringen neuer Glasurmasse und nochmaliges Brennen geschlossen werden können. Aufliegende „Tränen“ oder „Glasurtropfen“ können durch Schleifen auf einer langsam laufenden Schleifscheibe unter Zusatz von Wasser glattgeschliffen werden und müssen danach noch einmal gebrannt werden. Sollte ein Teil an einem Nachbarstück oder am Boden festgeschmolzen sein, muss die Trennung mechanisch erfolgen, wobei zumeist die Stücke zu Bruch gehen. Die entstehenden Kanten können **messerscharf** sein und erfordern allergrößte Vorsicht. Das Tragen von **schnittfesten Handschuhen** ist dringend auch beim abschließenden Entschärfen der scharfen Kanten auf der Schleifscheibe zu empfehlen. [[dgk 20]]
 
-### Ohne Brennofen
-Ungebrannter Ton bleibt nach dem Trocknen zerbrechlich und wird in Wasser wieder weich. Trockene, ungebrannte Stücke und Reste lassen sich deshalb einweichen und wieder verwenden. Wer keinen Brennofen hat, kann ungebrannte Arbeiten als Ausstellungsstücke nutzen oder einen Brennofen einer anderen Schule, einer Töpferei oder einer Volkshochschule anfragen. Lufttrocknende Modelliermassen sind kein Ton im Sinne der Keramik; sie werden nach Herstellerangabe verarbeitet. [[ohne Beleg]]
-
 ### Ton im Fach Technik und Design (Österreich) [[oot 18, 20, 40, 42]]
 Die Handreichung aus Oberösterreich ist für das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule) geschrieben; „Schulstufe“ entspricht der Klassenstufe.
 - **2. Schulstufe, Keramische Massen erkunden:** die Rohware Ton durch Betrachten und Fühlen erkunden, Plattentechnik und Daumenschalentechnik anwenden.
@@ -158,10 +147,7 @@ Die Handreichung aus Oberösterreich ist für das österreichische Pflichtfach *
 - Glasur an der Standfläche lassen: Ein Verschmelzen der Glasuren mit den Ofeneinsetzplatten wird wirksam verhindert durch Aufstellen der Teile auf sog. Dreifüße oder Dreikantleisten aus Keramik, nachdem man das Einsatzgut an seiner Bodenfläche sorgfältig von Glasurmasse mit dem Messer oder Schwamm befreit hat. [[dgk 19]]
 
 ### Weitere typische Fehler
-- Teile nur aneinanderdrücken, ohne anzuritzen und zu verstreichen – sie lösen sich beim Trocknen oder Brennen. [[ohne Beleg]]
-- Eingeschlossene Luft (z. B. in zusammengeklappten Teilen oder massiven Figuren) – das Stück kann beim Brennen reißen oder platzen. [[ohne Beleg]]
-- Sehr dicke oder ungleich dicke Wände – das Stück trocknet ungleichmäßig und reißt leichter. [[ohne Beleg]]
-- Mit zu nassen Händen arbeiten – der Ton wird schmierig und sackt zusammen. [[ohne Beleg]]
+- Teile (z. B. einen Henkel) nur andrücken, statt die Ansatzflächen mit einer Gabel o. Ä. anzuritzen und innig mit dem Grundkörper zu verstreichen. [[dgk 14]]
 
 ## Bilder
 ![Tonkugel, Daumenschale und Aufbau aus Würsten](werken/ton.svg)
@@ -187,16 +173,6 @@ Die Handreichung aus Oberösterreich ist für das österreichische Pflichtfach *
 - Kugeln als „Perlen“ – Schmuck
 - Kugelkalender
 - vertiefend – Wie funktioniert ein Kugellager?
-
-### Weitere Ideen
-- **Daumenschale als Schälchen** für Kleinigkeiten (Büroklammern, Schmuck), mit Stäbchen oder Naturmaterialien verziert. [[ohne Beleg]]
-- **Abdrücke:** Blätter, Muscheln oder Rinde in eine Tonplatte drücken (Fliese, Anhänger mit Loch). [[ohne Beleg]]
-- **Ton im Wandel der Zeit:** Tonscherben, Ziegel und Blumentopf mitbringen; was ist gebrannt, was nicht? Verbindung zu Sachunterricht (Geschichte, KB). [[ohne Beleg]]
-- **Trocknen beobachten:** gleich große Tonplättchen messen, nach einigen Tagen wieder messen und vergleichen (Schwund). [[ohne Beleg]]
-
-## Differenzierung
-- **Hilfen:** vorbereitete, gleich große Tonportionen; feuchtes Tuch am Platz; bei der Daumenschale die Hand führen. [[ohne Beleg]]
-- **Fordern:** Gefäß aus Würsten aufbauen, Henkel garnieren, Plattengefäß nach Schablone. [[ohne Beleg]]
 
 ## Wortschatz
 - Ton: Erde aus winzigen Plättchen, die sich feucht formen lässt

@@ -11660,5 +11660,45 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "bfstrom",
+    "kurz": "SenBJF Berlin: Fachbrief Sachunterricht Nr. 5, Unterrichtsreihe Strom",
+    "titel": "Fachbrief Grundschule Sachunterricht, Naturwissenschaften 5/6, Nr. 5, Anlage 2: Unterrichtsreihe B – Strom, Energie und Schaltungen",
+    "autoren": "",
+    "verlag": "Senatsverwaltung für Bildung, Jugend und Familie Berlin",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://schulportal.berlin.de/get-data/095f828c-a041-4f38-bfb8-f57731e21241/Anlagen%202_Unterrichtsreihe_B_Strom%20Energie%20und%20Schaltungen.pdf",
+    "apa": {
+      "org": "Senatsverwaltung für Bildung, Jugend und Familie Berlin",
+      "zusatz": "Fachbrief Grundschule Sachunterricht, Naturwissenschaften 5/6, Nr. 5 (Juni 2026), Anlage 2",
+      "url": "https://schulportal.berlin.de/get-data/095f828c-a041-4f38-bfb8-f57731e21241/Anlagen%202_Unterrichtsreihe_B_Strom%20Energie%20und%20Schaltungen.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "nepsi",
+    "kurz": "BG RCI/NEPSI: Plastische Formgebung – Keramik (Quarzfeinstaub)",
+    "titel": "Plastische Formgebung – Keramik. Anleitungsblatt 2.2.23 zur Begrenzung der Exposition gegenüber Quarzfeinstaub (NEPSI-Leitfaden, deutsche Fassung)",
+    "autoren": "",
+    "verlag": "Berufsgenossenschaft Rohstoffe und chemische Industrie",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bgrci.de/fileadmin/BGRCI/Downloads/DL_Praevention/Fachwissen/Gefahrstoffe/Staeube/nepSi/2_2_23_Plastische_Formgebung.pdf",
+    "apa": {
+      "org": "Berufsgenossenschaft Rohstoffe und chemische Industrie",
+      "zusatz": "NEPSI-Leitfaden, Blatt 2.2.23",
+      "url": "https://www.bgrci.de/fileadmin/BGRCI/Downloads/DL_Praevention/Fachwissen/Gefahrstoffe/Staeube/nepSi/2_2_23_Plastische_Formgebung.pdf"
+    },
+    "web": true
   }
 ]
