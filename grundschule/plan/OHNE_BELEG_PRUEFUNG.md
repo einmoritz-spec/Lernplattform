@@ -26,8 +26,16 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
   und neuen Web-Quellen (UBA-Kompostfibel, NABU, RiSU, Lexikon der Biologie, LANUV, LfL, BfN-Schriften 731, Sächs. Landesanstalt).
   Der Materialband (mat) liegt nicht als PDF vor und ließ sich nicht durchsuchen. RiSU- und BfN-Seiten stammen aus WebFetch
   (kmk.org und der BfN-PDF sind für curl gesperrt) und konnten nicht am PDF gegengeprüft werden.
-- **Offen:** Sachunterricht (32 + `arten/…/pflanzen.md`), Werken (20; teilweise begonnen) – Stand jederzeit mit
-  `python3 tools/ohne_beleg.py`.
+- **Werken fertig** (20 Dateien, 289 Stellen: 6 belegt, 66 korrigiert/angepasst und belegt, 217 gestrichen). Sicherheit belegt mit
+  DGUV 202-068 (Sicheres Bohren), RiSU 2023, Unterweisungshilfe Technik (Kultusministerium BW), GUV-SI 8037 Papier (`guvpap`),
+  DGUV Keramik (dgk), NEPSI/BG RCI (Quarzfeinstaub), KomNet NRW (Öllappen), Suva und Deutsche Bahn (Strom/Oberleitung);
+  Werkzeugtechnik mit der Tippliste Holzwerkzeuge des LI Hamburg (`lihhwz`) und dem Werkzeugführerschein der Uni Rostock;
+  Lehrplanaussagen mit `lpwe26`/`lpwe10` (verweisen auf die mitgelieferten PDFs unter `lehrplaene/pdf/`, Seiten = PDF-Seiten).
+  Hinweise: `guvpap`, `bwi22`, `risu` sind gedruckte Seitenzahlen aus WebFetch (Hosts für curl gesperrt, nicht am PDF gegengeprüft);
+  publikationen.dguv.de leitet WebFetch auf die Startseite um – `dguvbo` (Plakat, 1 Seite) ist nach dem Suchindex belegt.
+  Ohne verlässliche Quelle gestrichen und ggf. später neu zu belegen: Seifenlauge beim Nassfilzen handwarm temperieren,
+  Nadelregeln beim Nähen, „Kinder vom Brennofen fernhalten“, Steckdosen-/Kabelregeln im Energie-Thema, Linkshänderschere.
+- **Offen:** Sachunterricht (32 + `arten/…/pflanzen.md`) – Stand jederzeit mit `python3 tools/ohne_beleg.py`.
 - **Vorgehen je Datei** (so wurde Mathe gemacht):
   1. `python3 tools/ohne_beleg.py inhalte/<fach>/<datei>.md` – Stellen mit Abschnitt.
   2. Quellen der App durchsuchen: `python3 tools/ohne_beleg_hilfen/q.py <thema> "<Regex>"` durchsucht die dem Thema zugeordneten
@@ -206,6 +214,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | sachunterricht | kleintiere-im-wasser.md | 3 | 0 | 0 | 3 |
 | werken | konstruktionen.md | 15 | 0 | 6 | 9 |
 | werken | messen-anreissen.md | 14 | 0 | 4 | 10 |
+| werken | planen-orientierungshilfen.md | 12 | 0 | 4 | 8 |
+| werken | praesentieren-bewerten.md | 10 | 2 | 1 | 7 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -2028,3 +2038,29 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Mess-Werkstatt:** Gegenstände im Raum in cm und mm messen und schätzen (Verbindung zu Mathe: Längen).
 - Unterrichtsideen / Weitere Ideen: - **Schablonen-Puzzle:** Wer legt die meisten Formen auf ein Blatt?
 - Unterrichtsideen / Weitere Ideen: - **Winkel-Detektive:** rechte Winkel im Werkraum suchen und prüfen.
+
+### werken/planen-orientierungshilfen.md
+
+- Sachinfo „Warum planen?“ (ersetzt): Bevor ein Werkstück entsteht, klären die Kinder: **Was soll es können?** (Verwendungszweck) – **Welches Material passt?** – **Welche Schritte in welcher Reihenfolge?** – **Welche Werkzeuge und Hilfsmittel?** Wer plant, verschwendet weniger Material und kann seine Arbeit selbst kontrollieren. In der Schuleingangsphase ordnen die Kinder vorgegebene Schritte mit Hilfe, bis Klasse 4 planen sie den Ablauf weitgehend selbstständig.
+- Sachinfo „Die Orientierungshilfen“ (Tabelle Hilfe – Was zeigt sie? – Wann?, ersetzt): **Original** – das fertige Werkstück zum Anschauen und Anfassen – von Anfang an | **Methodische Reihe** – jedes Zwischenstadium als echtes Teil oder Foto nebeneinander, Schritt für Schritt – ab Klasse 1, auch digital | **Piktogramme** – kleine Bildzeichen für Tätigkeiten und Werkzeuge (schneiden, kleben, falzen) – ab Klasse 1 | **Arbeitsablaufplan** – Tabelle: Schritt – Tätigkeit – Werkzeug/Hilfsmittel – ab Klasse 2/3 | **technische Skizze** – Form und Maße eines Teils in einer Ansicht – lesen ab Klasse 1/2, selbst zeichnen in Klasse 3/4 | **Stückliste** – Tabelle aller Teile: Nummer, Anzahl, Benennung, Maße, Werkstoff – Klasse 3/4 (Holz)
+- Sachinfo „Methodische Reihe“: Die Methodische Reihe ist die wichtigste Hilfe im Werkunterricht der Grundschule: Kinder sehen, wie das Werkstück nach Schritt 1, 2, 3 … aussehen muss, und vergleichen ihr eigenes Teil damit (**Selbstkontrolle**). Sie kann an der Tafel hängen, auf einem Tisch liegen oder als Fotostrecke auf dem Tablet gezeigt werden.
+- Sachinfo „Technische Skizze“ (ersetzt): Eine einfache technische Skizze zeigt das Teil **in einer Ansicht** mit **Maßangaben** in mm (bei Holz) oder cm. Maßlinien enden mit Pfeilen, die Maßzahl steht über der Linie. Im Lehrplan 2026 ist das Lesen verbindlich, das eigene Erstellen in Klasse 3/4 fakultativ.
+- Sachinfo „Stückliste“ (Beispieltabelle, ersetzt): Pos. 1 – 1 – Grundbrett – 200 × 80 × 18 – Kiefer | Pos. 2 – 2 – Seitenleiste – 80 × 20 × 10 – Kiefer | Pos. 3 – 4 – Nagel – 30 – Stahl
+- Typische Fehler: - Sofort losarbeiten, ohne das Original genau anzusehen – dann fehlt später ein Teil.
+- Typische Fehler: - Arbeitsschritte vertauschen (z. B. erst kleben, dann ausschneiden).
+- Typische Fehler: - Maße aus der Skizze in der falschen Einheit übernehmen (cm statt mm).
+- Unterrichtsideen / Weitere Ideen: - **Methodische Reihe selbst erstellen:** Kinder fotografieren ihre Zwischenstände und legen eine digitale Reihe an (MB).
+- Unterrichtsideen / Weitere Ideen: - **Durcheinander-Reihe:** Zwischenstände vertauschen, Kinder bringen sie in die richtige Reihenfolge.
+- Unterrichtsideen / Weitere Ideen: - **Piktogramm-Werkstatt:** eigene Bildzeichen für Tätigkeiten erfinden und als Arbeitsplan verwenden.
+- Unterrichtsideen / Weitere Ideen: - **Vom Original zur Skizze:** ein einfaches Holzteil messen und skizzieren (Kl. 3/4).
+
+### werken/praesentieren-bewerten.md
+
+- Sachinfo „Präsentieren“ (ersetzt): Am Ende einer Werkaufgabe stellen die Kinder ihr Werkstück vor: **Was habe ich gebaut? Wie bin ich vorgegangen? Was war schwierig? Was würde ich anders machen?** Beim Präsentieren wird Fachsprache geübt (DS). Die Werkstücke werden **vergleichend betrachtet** – nicht um ein „bestes“ zu küren, sondern um verschiedene Lösungen zu entdecken und kreative Ideen wertzuschätzen.
+- Sachinfo / Formen: - **Werkstück-Galerie:** Alle Werkstücke liegen aus, Kinder gehen herum und kleben Punkte oder schreiben Rückmeldungen.
+- Typische Fehler: - Kriterien erst nach der Arbeit nennen.
+- Typische Fehler: - Nur das fertige Produkt bewerten und den Arbeitsprozess übersehen.
+- Typische Fehler: - Rückmeldungen wie „schön“ oder „doof“ ohne Begründung.
+- Unterrichtsideen / Weitere Ideen: - **Kriterien gemeinsam finden:** Am Original überlegen, woran man ein gelungenes Werkstück erkennt.
+- Unterrichtsideen / Weitere Ideen: - **Ausstellung** im Schulhaus oder beim Schulfest mit Werkstück-Kärtchen (Name, Werkstoff, Technik).
+- Unterrichtsideen / Weitere Ideen: - **Fotoreportage** über den Arbeitsprozess als digitale Präsentation (MB).

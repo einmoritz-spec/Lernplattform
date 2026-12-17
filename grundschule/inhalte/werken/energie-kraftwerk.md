@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Energieträger, erneuerbare Energien, der Weg des Stroms und Tipps zum Stromsparen.
 lehrplan: th26-we-13, th26-we-14, th26-we-15, th10-we-25, th10-we-26, th10-we-27, th10-we-28, pr-te-tb4, pr-ne
 bild: werken/kraftwerk.svg
-buch: swk 20–24, 26, 45
+buch: swk 20–24, 26, 45 | ubaee 1 | bmwenetz 1 | suvast 1 | dbstrom 1 | dbsich 1
 laender: th
 schlagworte: Energie, Energieträger, Kraftwerk, Generator, Turbine, Kohle, Braunkohle, Erdgas, Erdöl, Windkraft, Windrad, Solarzelle, Photovoltaik, Wasserkraft, Biogas, erneuerbar, Hochspannung, Umspannwerk, Strommast, Trafostation, Hausanschluss, Stromzähler, Steckdose, Stromsparen, Stand-by, LED, Klima
 ---

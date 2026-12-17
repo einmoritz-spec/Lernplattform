@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Faden vorbereiten, Vor-, Stepp-, Überwendlich-, Langetten- und Kreuzstich, Knopf annähen, Applikation.
 lehrplan: th26-we-4, th26-we-5, th26-we-6, th10-we-6, th10-we-7, th10-we-8, pr-te-dah1, pr-te-tb2
 bild: werken/stiche.svg
-buch: oot 12, 18–22, 28, 42, 44, 47–48
+buch: oot 12, 18–22, 28, 42, 44, 47–48 | lpwe26 13
 laender: th
 schlagworte: Nähen, Sticken, Nadel, Faden, einfädeln, Einfädler, Endknoten, Vorstich, Steppstich, Überwendlichstich, Langettenstich, Kreuzstich, Knopf, Applikation, Stecknadel, Heften, Schnittmuster, Schablone, Filz, Aida, Stramin, Vernähen
 ---

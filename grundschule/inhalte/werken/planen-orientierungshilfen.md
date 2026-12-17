@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Methodische Reihe, Arbeitsablaufplan, Piktogramme, technische Skizze und Stückliste lesen und nutzen.
 lehrplan: th26-we-2, th26-we-5, th26-we-8, th26-we-11, th10-we-2, th10-we-3, th10-we-6, th10-we-10, th10-we-11, th10-we-14, pr-te-dah1, pr-te-dah5
 bild: werken/methodische-reihe.svg
-buch: swk 5, 7, 11, 20, 22, 27, 30–33, 37, 41
+buch: swk 5, 7, 11, 20, 22, 27, 30–33, 37, 41 | lpwe26 11, 14
 werkzeug: reihe
 laender: th
 schlagworte: Planen, Arbeitsplan, Arbeitsablaufplan, Methodische Reihe, Piktogramm, technische Skizze, Stückliste, Original, Bauanleitung, Arbeitsschritte, Reihenfolge, Werkzeuge auswählen
@@ -66,35 +66,16 @@ Die Unterrichtssequenzen der Handreichung zeigen, wie das Planen wächst:
 Zum Biegen: Biegelinie auf den Heizdraht legen – ca. 5 min; bis zum Erkalten halten (Biegelinie/Anriss auf der Außenseite). Das Warmverformungsgerät dient der linearen Erhitzung von Kunststoff bis 3 mm als Vorbereitung für das Biegen. [[swk 33]]
 
 ### Warum planen?
-Bevor ein Werkstück entsteht, klären die Kinder: **Was soll es können?** (Verwendungszweck) – **Welches Material passt?** – **Welche Schritte in welcher Reihenfolge?** – **Welche Werkzeuge und Hilfsmittel?** Wer plant, verschwendet weniger Material und kann seine Arbeit selbst kontrollieren. In der Schuleingangsphase ordnen die Kinder vorgegebene Schritte mit Hilfe, bis Klasse 4 planen sie den Ablauf weitgehend selbstständig. [[ohne Beleg]]
+Vom **Verwendungszweck** ausgehend wählen die Kinder geeignetes Material aus und ordnen einen **Arbeitsplan** zunächst mit Hilfe, dann zunehmend selbstständig: Arbeitsschritte in Schriftform oder durch Bildsymbole ordnen, Werkzeuge und Hilfsmittel auswählen (Schuleingangsphase). [[lpwe26 11]] In Klassenstufe 4 planen sie einen Arbeitsablauf weitgehend selbstständig: Arbeitsschritte sachlogisch festlegen, Werkzeuge und Hilfsmittel auswählen und zuordnen. [[lpwe26 14]]
 
 ### Die Orientierungshilfen
-| Hilfe [[ohne Beleg]] | Was zeigt sie? | Wann? |
-|---|---|---|
-| **Original** | das fertige Werkstück zum Anschauen und Anfassen | von Anfang an |
-| **Methodische Reihe** | jedes Zwischenstadium als echtes Teil oder Foto nebeneinander, Schritt für Schritt | ab Klasse 1, auch digital |
-| **Piktogramme** | kleine Bildzeichen für Tätigkeiten und Werkzeuge (schneiden, kleben, falzen) | ab Klasse 1 |
-| **Arbeitsablaufplan** | Tabelle: Schritt – Tätigkeit – Werkzeug/Hilfsmittel | ab Klasse 2/3 |
-| **technische Skizze** | Form und Maße eines Teils in einer Ansicht | lesen ab Klasse 1/2, selbst zeichnen in Klasse 3/4 |
-| **Stückliste** | Tabelle aller Teile: Nummer, Anzahl, Benennung, Maße, Werkstoff | Klasse 3/4 (Holz) |
-
-### Methodische Reihe
-Die Methodische Reihe ist die wichtigste Hilfe im Werkunterricht der Grundschule: Kinder sehen, wie das Werkstück nach Schritt 1, 2, 3 … aussehen muss, und vergleichen ihr eigenes Teil damit (**Selbstkontrolle**). Sie kann an der Tafel hängen, auf einem Tisch liegen oder als Fotostrecke auf dem Tablet gezeigt werden. [[ohne Beleg]]
+In der Schuleingangsphase nutzen die Kinder Orientierungshilfen (**Original**, **Methodische Reihe** – auch digital, **Piktogramme**, **technische Skizze**) bei der Arbeitsausführung. [[lpwe26 11]] In Klassenstufe 4 nutzen sie technische Skizzen, **Stücklisten**, **Arbeitsablaufpläne** und Methodische Reihen bei der Ausführung des Arbeitsprozesses zur Information und **Selbstkontrolle**. [[lpwe26 14]]
 
 ### Technische Skizze
-Eine einfache technische Skizze zeigt das Teil **in einer Ansicht** mit **Maßangaben** in mm (bei Holz) oder cm. Maßlinien enden mit Pfeilen, die Maßzahl steht über der Linie. Im Lehrplan 2026 ist das Lesen verbindlich, das eigene Erstellen in Klasse 3/4 fakultativ. [[ohne Beleg]]
+Eine einfache technische Skizze lesen nennt der Lehrplan 2026 für die Schuleingangsphase [[lpwe26 11]] und für Klassenstufe 4. [[lpwe26 14]]
 
 ### Stückliste
-| Pos. [[ohne Beleg]] | Anzahl | Benennung | Maße (mm) | Werkstoff |
-|---|---|---|---|---|
-| 1 | 1 | Grundbrett | 200 × 80 × 18 | Kiefer |
-| 2 | 2 | Seitenleiste | 80 × 20 × 10 | Kiefer |
-| 3 | 4 | Nagel | 30 | Stahl |
-
-## Typische Fehler
-- Sofort losarbeiten, ohne das Original genau anzusehen – dann fehlt später ein Teil. [[ohne Beleg]]
-- Arbeitsschritte vertauschen (z. B. erst kleben, dann ausschneiden). [[ohne Beleg]]
-- Maße aus der Skizze in der falschen Einheit übernehmen (cm statt mm). [[ohne Beleg]]
+Eine einfache Stückliste nutzen nennt der Lehrplan 2026 fakultativ für Klassenstufe 4. [[lpwe26 14]]
 
 ## Bilder
 ![Methodische Reihe: ein Papierschiff in vier Schritten](werken/methodische-reihe.svg)
@@ -104,12 +85,6 @@ Eine einfache technische Skizze zeigt das Teil **in einer Ansicht** mit **Maßan
 ### Aus der Handreichung [[swk 31–32]]
 - **Planen mit Bildsymbolen** (Klasse 1/2): Planen der Arbeitsschritte mit passenden Bildsymbolen, Visualisieren der Handlungsschritte. [[swk 7]]
 - **Labyrinth** (Klasse 4): Stückliste mit Grundplatte, zwei Zwischenplatten und Deckplatte (je 100 x 100), 8 Holzleisten (Außenkanten), 10 Labyrinthwände aus Polystyrolschaumstoff und 2 Fangkörben aus textilem Werkstoff (20 x 20); Arbeitsablaufplan mit 19 Schritten von „Material prüfen“ bis „Fangkörbe an beide Ausgänge fügen“; technische Skizzen von Grund-, Zwischen- und Deckplatte. Die Lernenden entscheiden entsprechend ihrer Fertigkeiten und Fähigkeiten selbst über die Auswahl der Werkstoffe und den Umfang ihres Werkstücks in Bezug auf die Höhe des Labyrinths, die Anzahl der Ebenen, die Anzahl und Gestaltung der Labyrinthgänge und die Art und Weise der Beschichtung. [[swk 30]]
-
-### Weitere Ideen
-- **Methodische Reihe selbst erstellen:** Kinder fotografieren ihre Zwischenstände und legen eine digitale Reihe an (MB). [[ohne Beleg]]
-- **Durcheinander-Reihe:** Zwischenstände vertauschen, Kinder bringen sie in die richtige Reihenfolge. [[ohne Beleg]]
-- **Piktogramm-Werkstatt:** eigene Bildzeichen für Tätigkeiten erfinden und als Arbeitsplan verwenden. [[ohne Beleg]]
-- **Vom Original zur Skizze:** ein einfaches Holzteil messen und skizzieren (Kl. 3/4). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Reihen-Domino:** Karten mit Arbeitsschritten aneinanderlegen.

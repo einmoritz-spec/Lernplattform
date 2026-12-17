@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Überhandknoten und Schleife, Kordel drehen, Dreier-Zopf flechten, Bilder aus Fäden legen.
 lehrplan: th26-we-5, th10-we-6, pr-te-dah1
 bild: werken/knoten.svg
-buch: oot 11–12, 16, 18, 21, 28, 38, 40
+buch: oot 11–12, 16, 18, 21, 28, 38, 40 | lpwe10 14 | lpwe26 13
 laender: th
 schlagworte: Knoten, Überhandknoten, Schuhbindeknoten, Schleife, Kordel, drehen, Flechten, Dreier-Zopf, Fadenlegen, Freundschaftsband, Schlüsselanhänger, Wolle, Feinmotorik
 ---
