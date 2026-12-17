@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Holzgewinnung, Hart- und Weichholz, Sperrholz und andere Holzwerkstoffe, Handelsformen, Holzberufe.
 lehrplan: th26-we-7, th26-we-8, th26-we-9, th10-we-9, th10-we-10, th10-we-11, th10-we-12, pr-nawi-tb1, pr-te-tb2
 bild: werken/baum-brett.svg
-buch: wf 7, 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 76–79, 82–85, 88–89 | oot 16, 18, 22, 26
+buch: wf 7, 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 76–79, 82–85, 88–89 | oot 16, 18, 22, 26 | bwi22 6 | bnwdarr 1 | urwfho 1
 laender: th
 schlagworte: Holz, Baum, Wald, Förster, Forstwirt, Sägewerk, Brett, Leiste, Vierkantstab, Rundstab, Kantholz, Vollholz, Hartholz, Weichholz, Nadelholz, Laubholz, Sperrholz, Furnier, Spanplatte, Faserplatte, MDF, Jahresringe, Maserung, Ast, Quellen, Schwinden, Tischler, Zimmerer
 ---
@@ -36,7 +36,6 @@ Durch die Holzernte im Wald haben viele Menschen einen Arbeitsplatz. [[wf 84]]
 > Achtung, Lebensgefahr: Für die Holzernte gesperrte Waldflächen dürfen nicht betreten werden! Auch das Klettern und Laufen auf den Holzpoltern ist sehr gefährlich und deshalb verboten! [[wf 84]]
 
 ### Im Sägewerk
-- Im Sägewerk werden die Stämme **entrindet** und zu **Brettern, Bohlen, Kanthölzern und Leisten** gesägt. [[ohne Beleg]]
 - Das Holz wird luftgetrocknet oder in Trockenkammern **getrocknet**, sonst verzieht es sich und schimmelt.
 - Es wird gehobelt und als **Schnittholz** verkauft oder zu **Holzwerkstoffen** weiterverarbeitet.
 
@@ -68,48 +67,31 @@ Die Bäume sind kleine Fabriken mit Sonnenantrieb. Aus Sonne, Wasser und dem Koh
 ### Der deutsche Wald in Zahlen [[wf 88]]
 Nach der Waldfibel (Stand Juni 2025): 32 % der Landesfläche sind bewaldet. 117,4 Mio. Kubikmeter Holz wachsen pro Jahr nach, 62 Mio. Kubikmeter Holz werden pro Jahr geerntet. Die häufigsten Bäume im deutschen Wald: Fichte 25 %, Kiefer 23 %, Buche 16 %, Eiche 10 %, Birke 5,0 %. 76 Baumarten wachsen im deutschen Wald. Der Wald gehört zu 47,9 % Privatleuten, zu 30,1 % den Ländern, zu 18,5 % Städten und Kommunen und zu 3,3 % dem Bund. [[wf 89]]
 
-Nach der Bundeswaldinventur 2022 ist inzwischen die **Kiefer** (22 %) häufiger als die Fichte (21 %), danach folgen Buche (17 %) und Eiche (12 %). [[ohne Beleg]]
+Nach der Bundeswaldinventur 2022 sind die häufigsten Baumarten **Kiefer** (22 % des Holzbodens), Fichte (21 %), Buche (17 %) und Eiche (12 %). [[bwi22 6]]
 
 ### Hart- und Weichholz
-Holzarten werden nach ihrer Dichte eingeteilt: Liegt die Darrdichte (Dichte des völlig trockenen Holzes) **über 0,55 g/cm³**, spricht man von **Hartholz**, darunter von **Weichholz**. [[ohne Beleg]]
+Holzarten werden nach ihrer Dichte eingeteilt: Liegt die Darrdichte (Dichte des völlig trockenen Holzes) **über 0,55 g/cm³**, spricht man von **Hartholz**, darunter von **Weichholz**. [[bnwdarr 1]]
 - **Weichholz:** Fichte, Kiefer, Tanne, Lärche, aber auch die Laubhölzer Linde, Pappel, Weide.
 - **Hartholz:** Buche, Eiche, Esche, Ahorn, Birke, Nussbaum.
 Die Regel „Nadelholz = weich, Laubholz = hart“ stimmt meistens, aber nicht immer. In der Grundschule wird überwiegend **Weichholz** (Kiefer, Fichte, Linde) bearbeitet. **Nagelprobe:** Nägel mit gleich vielen Hammerschlägen in verschiedene Hölzer schlagen und die Eindringtiefe vergleichen; **Sägeprobe:** Sägezüge zählen.
 
 ### Holz „arbeitet“
-Holz nimmt Feuchtigkeit aus der Luft auf und **quillt**, beim Trocknen **schwindet** es. Dadurch können sich Bretter verziehen oder reißen. [[ohne Beleg]] Schutz: gut getrocknetes Holz verwenden, trocken lagern, Oberflächen behandeln (→ Oberflächen schützen).
+Unterhalb des Fasersättigungspunkts (bei den meisten Holzarten um 30 % Holzfeuchte) kann Holz **quellen** und **schwinden**; Klimaschwankungen führen im Außenbereich zu Rissen, Quell- und Schwindverformungen, Krümmungen und Verdrehungen. Holz soll trocken verbaut werden. [[urwfho 1]] Schutz: gut getrocknetes Holz verwenden, trocken lagern, Oberflächen behandeln (→ Oberflächen schützen).
 
 ### Holzwerkstoffe
-Die Übersicht ist eine eigene Zusammenstellung. [[ohne Beleg]]
+- **Vollholz:** Schnittholz aus dem Stamm.
+- **Furniersperrholz:** mehrere Lagen Schälfurnier (etwa 3 mm), deren Faserrichtung lagenweise um **90°** verdreht ist.
+- **Spanplatte** und **OSB:** aus Abfällen der Holzindustrie; OSB besteht aus langen, ausgerichteten Spänen, die Spanplatte aus kleineren, nicht ausgerichteten Spänen.
+- **Holzfaserplatten** (MDF, HDF): aus einzelnen Fasern.
 
-| Werkstoff | Aufbau | Eigenschaften |
-|---|---|---|
-| **Vollholz** | gewachsenes Holz aus einem Stück | Maserung, Äste, arbeitet stark |
-| **Sperrholz** | dünne **Furnierlagen**, deren Faserrichtung jeweils **um 90° versetzt** ist, verleimt; meist ungerade Anzahl (3, 5, 7 Lagen) | arbeitet kaum, verzieht sich wenig, stabil auch bei geringer Dicke – ideal für Laubsägearbeiten |
-| **Spanplatte** | Holzspäne mit Leim gepresst | günstig, Kanten bröseln |
-| **Faserplatte** (MDF, Hartfaser) | feine Holzfasern gepresst | glatte Oberfläche, gut fräsbar |
+Für den Werkunterricht sind vor allem Schnittholz und Furniersperrholz von Bedeutung; OSB-Platten eignen sich weniger, weil ihre Schnittkanten sehr rau sind und die Splittergefahr hoch ist. [[urwfho 1]]
 
 ### Handelsformen
-**Brett** (flach, breit), **Bohle** (dicker), **Latte** und **Leiste** (schmal), **Kantholz** und **Vierkantstab** (quadratischer Querschnitt), **Rundstab** (rund), **Platten** (Sperrholz, Spanplatte). [[ohne Beleg]]
-
-## Typische Fehler
-- „Holz ist Holz“ – dabei unterscheiden sich Härte, Farbe und Geruch deutlich. [[ohne Beleg]]
-- Sperrholz für ein gewachsenes Brett halten. [[ohne Beleg]]
-- Frisches, feuchtes Holz verbauen – es verzieht sich. [[ohne Beleg]]
+Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark, 80–300 mm breit), **Bohle** (mindestens 40 mm stark, breiter als doppelt so stark), **Kantholz** (mindestens 60 mm breit, Höhe mindestens so groß wie die Breite) und **Latte** (höchstens 40 mm breit und 80 mm hoch). [[urwfho 1]]
 
 ## Bilder
 ![Vom Baum zum Brett](werken/baum-brett.svg)
 ![Holzwerkstoffe im Querschnitt](werken/holzwerkstoffe.svg)
-
-## Versuche
-### Nagelprobe
-Gleich große Klötze aus Kiefer, Fichte, Linde, Buche und Eiche: Mit je drei gleichen Hammerschlägen einen Nagel einschlagen, Eindringtiefe messen und in einer Tabelle festhalten. [[ohne Beleg]]
-
-### Holz quillt
-Ein Stück Weichholz genau messen, über Nacht in Wasser legen, erneut messen. Dann trocknen lassen. Auch ein Sperrholzstück gleicher Größe testen. [[ohne Beleg]]
-
-### Jahresringe zählen
-Baumscheiben betrachten: Wie alt war der Baum? Wo ist die Rinde, wo das Kernholz? Breite und schmale Ringe vergleichen: Welche Jahre waren gut, welche mager (siehe „Was die Jahresringe erzählen“)? [[ohne Beleg]]
 
 ## Unterrichtsideen
 ### Aus der Waldfibel
@@ -120,12 +102,6 @@ Baumscheiben betrachten: Wie alt war der Baum? Wo ist die Rinde, wo das Kernholz
 ### Aus der Handreichung Technik und Design (Österreich) [[oot 18, 22]]
 - **Holz erkunden** (1. Schulstufe): Holz mit allen Sinnen erkunden, der Weg des Baumes vom Wald über das Sägewerk bis hin zur Verarbeitung. Literaturhinweis: Pro Holz – Forscherheft 2.0, Holz Experimente Forscherheft (www.holzmachtschule.at). In der 4. Schulstufe: Hölzer und verschiedene Holzarten verarbeiten. [[oot 16]]
 - **Lernaufgabe „Roboter aus Holzresten“** (Anwendungsbereich: Spiele, Robotik; Fächerbindung: Sachunterricht, Digitale Grundbildung). Materialien: Holzreste, Holzhalbzeuge (Klötze, Rundstäbe, ...), Holzleim, Nägel, Schrauben, Schleifpapier. Werkzeuge: Standbohrmaschine, Säge, Hammer, Schraubendreher, Feinsäge, Raspel, Feile, Zange. Verfahren: Fügen (bauen, leimen, nageln, schrauben), Oberflächen verändern (schleifen, bemalen), Trennen (bohren, sägen, raspeln, feilen). Ablauf: Holz erforschen – Skizze eines Roboters anfertigen – aus bereitgestellten Holzresten und Holzhalbzeugen Einzelteile auswählen – Einzelteile aussägen, mit Löchern versehen, raspeln, feilen, schleifen – Holzfigur mittels Techniken wie nageln, schrauben und leimen zusammensetzen – Ausgestaltung mit Farben. Reflektieren: eigene Arbeiten präsentieren; sind Konstruktionen stabil? [[oot 26]]
-
-### Weitere Ideen
-- **Waldexkursion mit Försterin** oder Besuch im Sägewerk (BO). [[ohne Beleg]]
-- **Holzmuster-Kiste:** Holzarten nach Farbe, Gewicht, Geruch, Härte vergleichen. [[ohne Beleg]]
-- **Holz-Steckbriefe** für heimische Bäume (Verbindung Sachunterricht Wald). [[ohne Beleg]]
-- **Ausstellung:** Gegenstände aus Holz früher und heute (KB). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Holz-Memory:** Baum und Holzprobe.
