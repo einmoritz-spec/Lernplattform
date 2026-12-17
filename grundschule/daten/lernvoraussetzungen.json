@@ -257,6 +257,15 @@
       ]
     },
     {
+      "id": "vse",
+      "name": "Verlängerte Schuleingangsphase",
+      "kurz": "verl. Schuleingangsphase",
+      "satz": [
+        "ist in der verlängerten Schuleingangsphase",
+        "sind in der verlängerten Schuleingangsphase"
+      ]
+    },
+    {
       "id": "konz",
       "name": "Aufmerksamkeit und Konzentration",
       "kurz": "Konzentration",
@@ -686,7 +695,38 @@
     "Yusuf",
     "Zeynep",
     "Zoe",
-    "Zoé"
+    "Zoé",
+    "Erdinc",
+    "Emre",
+    "Mehmet",
+    "Ayse",
+    "Fatima",
+    "Omar",
+    "Leyla",
+    "Amir",
+    "Berat",
+    "Burak",
+    "Defne",
+    "Eymen",
+    "Hira",
+    "Kerem",
+    "Mustafa",
+    "Nour",
+    "Yasin",
+    "Yusra",
+    "Malak",
+    "Aaliyah",
+    "Jakub",
+    "Oliwia",
+    "Zofia",
+    "Daria",
+    "Anastasia",
+    "Nikita",
+    "Artem",
+    "Sofiia",
+    "Bogdan",
+    "Taras",
+    "Dmytro"
   ],
   "vornamenAusnahmen": [
     "Kalte Sophie",
@@ -701,5 +741,32 @@
     "Josef und Maria",
     "heilige Maria",
     "Jungfrau Maria"
-  ]
+  ],
+  "kompetenz": {
+    "liste": [
+      [
+        "sach",
+        "Sach",
+        "Sachkompetenz"
+      ],
+      [
+        "methode",
+        "Methode",
+        "Methodenkompetenz"
+      ],
+      [
+        "selbst",
+        "Selbst/Sozial",
+        "Selbst- und Sozialkompetenz"
+      ]
+    ],
+    "ref": [
+      "ref-entwurf-anforderungen",
+      "1"
+    ],
+    "beispiel": [
+      "ref-ma-lernvoraussetzungen-beispiel",
+      "4"
+    ]
+  }
 }

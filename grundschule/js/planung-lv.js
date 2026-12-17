@@ -48,7 +48,11 @@
   /* Kürzel: Anfangsbuchstabe, bei Gleichheit mehr Buchstaben; eigenes Kürzel geht vor */
   /* Datenschutz: in PDF und Entwurf nur der Anfangsbuchstabe des Vornamens („Moritz“ → „M.“) – nie der Name, ohne Ausnahme */
   const initial = name => gross((norm(name).split(/\s+/)[0].replace(/[^\p{L}]/gu, "") || "K")[0]) + ".";
-  function kuerzel(g) { const m = new Map(); kinder(g).forEach(c => m.set(c.id, initial(c.name))); return m; }
+  /* Studienseminar: „Die Namen der Schülerinnen und Schüler müssen … verschlüsselt (Nr.) sein“ → S1, S2 … in Raster-Reihenfolge.
+     Nur während eines Exports mit dieser Wahl aktiv (mitKuerzel), sonst immer der Anfangsbuchstabe. */
+  let KM = { art: "initial", g: null };
+  function kuerzel(g) { const m = new Map(); kinder(g).forEach((c, n) => m.set(c.id, KM.art === "nr" ? "S" + (n + 1) : initial(c.name))); return m; }
+  async function mitKuerzel(art, p, fn) { const alt = KM; KM = { art: art === "nr" ? "nr" : "initial", g: art === "nr" ? gruppeVon(p) : null }; try { return await fn(); } finally { KM = alt; } }
 
   /* Anonymisieren für alle Ausgaben (Entwurf, PDF, Word): Vornamen → Anfangsbuchstabe („die Fünftklässlerin Lisa“ → „die Fünftklässlerin L.“,
      „Lisas“ → „L.s“). Erkannt werden die echten Namen aller Tafeltool-Klassen und Lerngruppen (nur auf diesem Gerät), eine Liste üblicher
@@ -70,6 +74,17 @@
     s = s.replace(/(klässler(?:in|innen)?)\s+([A-ZÄÖÜ][\p{L}]+(?:-[A-ZÄÖÜ][\p{L}]+)*)(?![\p{L}-])/gu, (m, rolle, n, off, str) => `${rolle} ${kurz(n, "", str, off + m.length)}`);
     s = s.replace(new RegExp(AN.re.source.replace("(s)?", "(s)?((?:-[A-ZÄÖÜ][\\p{L}]+)*)"), "gu"), (m, n, gen, bind, off, str) => kurz(n, gen ? "s" : "", str, off + m.length));
     return s.replace(/\u0001(\d+)\u0002/g, (m, i) => schutz[+i]);
+  }
+  /* Nummern-Modus: eindeutige Vornamen der Lerngruppe → S-Nummer, nur für Texte über die Kinder dieser Lerngruppe
+     (Lernvoraussetzungen) – nicht für Fachtexte, deren Beispielnamen zufällig wie ein Kind heißen können */
+  function anonymKind(text) {
+    let s = String(text ?? ""); if (!s || KM.art !== "nr" || !KM.g) return anonym(s);
+    const schutz = [], vn = c => norm(c.name).split(/\s+/)[0].replace(/[^\p{L}-]/gu, ""), ks = kinder(KM.g), kz = kuerzel(KM.g), zahl = new Map();
+    ks.forEach(c => zahl.set(vn(c), (zahl.get(vn(c)) || 0) + 1));
+    ks.filter(c => vn(c).length > 1 && zahl.get(vn(c)) === 1).sort((x, y) => vn(y).length - vn(x).length).forEach(c => {
+      s = s.replace(new RegExp(`(?<![\\p{L}\\p{N}])${reEsc(vn(c))}s?(?![\\p{L}\\p{N}])`, "gu"), () => `\u0003${schutz.push(kz.get(c.id)) - 1}\u0004`);
+    });
+    return anonym(s).replace(/\u0003(\d+)\u0004/g, (m, i) => schutz[+i]);
   }
   /* Alle Textknoten eines Elements anonymisieren (für den Druck) */
   function anonymDom(el) {
@@ -185,6 +200,18 @@
       legende: "✓ sicher · ~ teilweise · – noch nicht",
     };
   }
+
+  /* Abweichungen vom allgemeinen Lernstand (Studienseminar): Mehrheit = häufigster Stand im Raster; besser → nach oben,
+     schlechter → nach unten; ist die Mehrheit sicher, zählen leistungsstarke Kinder nach oben */
+  const ORD = { s: 0, t: 1, n: 2 };
+  function abweichung(p, g, x) {
+    const r = lv(p).rast[x.id] || {}, z = rasterZahl(p, g, x.id);
+    if (!z.da) return null;
+    const maj = ["t", "n"].reduce((a, b) => z[b] > z[a] ? b : a, "s"), u = [], o = [];
+    kinder(g).forEach(c => { const w = r[c.id]; if (!w) return; if (ORD[w] > ORD[maj]) u.push(c.id); else if (ORD[w] < ORD[maj] || (maj === "s" && (info(g, c.id).m || []).includes("stark"))) o.push(c.id); });
+    return { maj, u, o, z };
+  }
+  const KB = () => LV.kompetenz?.liste || [["sach", "Sach", "Sachkompetenz"], ["methode", "Methode", "Methodenkompetenz"], ["selbst", "Selbst/Sozial", "Selbst- und Sozialkompetenz"]];
 
   /* ---------- Folgen für die Planung ---------- */
   const artName = a => LV.arten.find(x => x[0] === a)?.[1] || "";
@@ -358,6 +385,42 @@
     return M;
   }
 
+  /* Kapitel 1 nach den Vorgaben des Studienseminars Erfurt (Unterrichtsentwurf zur Lehrprobe, S. 1–2; Beispiel Fachseminar
+     Mathematik): Situation der Klasse, besondere Hinweise, fachliche und methodische Voraussetzungen je Kompetenzbereich als
+     „Anforderungen, die die Stunde stellt“ ↔ „Entwicklungsstand der Mehrheit“, organisatorische Voraussetzungen; dazu die Tabelle
+     der Abweichungen nach oben und unten für die Anlagen. Alles Kinderbezogene nur als Kürzel (je nach Wahl Initial oder S1, S2 …). */
+  function seminar(p, C) {
+    const S = struktur(p, C), v = lv(p), g = gruppeVon(p), ks = kinder(g), kz = kuerzel(g), A = x => anonymKind(x);
+    const mit = id => ks.filter(c => (info(g, c.id).m || []).includes(id)), codes = l => l.map(c => kz.get(c.id)).join(", ");
+    const situation = [];
+    if (S.gruppe?.anzahl) situation.push({ t: `Anzahl der Schüler: ${S.gruppe.anzahl}` });
+    if (S.gruppe?.mae && S.gruppe.mae <= S.gruppe.anzahl) situation.push({ t: `Verhältnis Mädchen/Jungen: ${S.gruppe.mae}/${S.gruppe.anzahl - S.gruppe.mae}` });
+    const vse = mit("vse"); if (vse.length) situation.push({ t: `Schüler mit verlängerter Schuleingangsphase: ${vse.length} (${codes(vse)})` });
+    const PAED = ["lrs", "rech", "daz", "konz"], paed = ks.filter(c => (info(g, c.id).m || []).some(m => PAED.includes(m)));
+    if (paed.length) situation.push({ t: `Schüler mit pädagogischem Förderbedarf: ${paed.length} (${codes(paed)})`, sub: paed.map(c => `${kz.get(c.id)}: ${(info(g, c.id).m || []).filter(m => PAED.includes(m)).map(m => merkmalVon(m)?.name || m).join(", ")}`) });
+    const spf = mit("spf"); situation.push({ t: `Schüler mit sonderpädagogischem Förderbedarf: ${spf.length ? `${spf.length} (${codes(spf)})` : "keine"}`, sub: spf.map(c => `${kz.get(c.id)}: ${norm(info(g, c.id).fs) ? "Förderschwerpunkt " + norm(info(g, c.id).fs) : "Förderbedarf"}`) });
+    if (!S.gruppe?.anzahl && !ks.length) situation.length = 0;
+    const absaetze = (S.gruppe?.felder || []).map(([fd, t]) => ({ k: fd.name, t: A(punkt(t)) }));
+    const hinweise = S.blick.map(k => ({ k: `${k.name}${k.merk.length ? ` (${k.merk.join(", ")})` : ""}`, t: A([k.st && `Stärken: ${punkt(k.st)}`, k.hi && `Unterstützung: ${punkt(k.hi)}`, k.heute && `In dieser Stunde: ${punkt(k.heute)}`].filter(Boolean).join(" ")) }));
+    const STAND = { s: "bereits sicher", t: "teilweise", n: "noch nicht" }, SV = { sicher: "kann das bereits sicher", unsicher: "ist dabei noch unsicher", neu: "Der Inhalt ist neu" };
+    const kb = KB().map(([id, , name]) => ({ id, name, zeilen: [] })), abw = KB().map(([id, , name]) => ({ id, name, zeilen: [] }));
+    S.vorwissen.forEach(x => {
+      const i = kb.findIndex(k => k.id === (x.kb || "sach")), nr = String.fromCharCode(97 + kb[i].zeilen.length), a = abweichung(p, g, x);
+      const tz = x.tzN.length ? `TZ ${x.tzN.join(", ")}` : "";
+      const ist = norm(x.ist) ? A(punkt(x.ist)) : a ? `Die Mehrheit (${a.z[a.maj]} von ${a.z.da}) kann das ${STAND[a.maj]}.` : x.s ? punkt(SV[x.s] || "") : "[…]";
+      kb[i].zeilen.push({ nr, soll: A(norm(x.t)), tz, ist });
+      const folge = v.kons.filter(k => k.von === "vw:" + x.id && norm(k.t)).map(k => A(punkt(k.t))).join(" ");
+      for (const [r, ids, auto] of [["u", a?.u || [], a?.maj === "t" ? "kann das noch nicht" : "kann das noch nicht sicher"], ["o", a?.o || [], a?.maj === "s" ? "leistungsstark, kann das sicher" : "kann das bereits sicher"]]) {
+        const e = x.ab?.[r] || {}; if (!ids.length && !norm(e.t) && !norm(e.m)) continue;
+        abw[i].zeilen.push({ nr, soll: A(norm(x.t)), tz, r, gruppe: ids.map(id => kz.get(id)).join(", ") || "[…]", art: norm(e.t) ? A(punkt(e.t)) : auto, mass: norm(e.m) ? A(punkt(e.m)) : (r === "u" ? folge : "") || "[…]" });
+      }
+    });
+    const org = [...S.rahmen.map(([fd, t]) => ({ k: fd.name, t: A(punkt(t)) })), ...String(S.heute || "").split(/\n+/).map(norm).filter(Boolean).map(t => ({ t: A(punkt(t)) }))];
+    return { situation: situation.map(z => ({ t: A(z.t), sub: (z.sub || []).map(A) })), absaetze, hinweise, kb: kb.filter(k => k.zeilen.length), abw: abw.filter(k => k.zeilen.length),
+      vst: S.vorstellungen.map(x => ({ t: A(norm(x.t)), b: x.b })), erheben: S.erheben.filter(x => !x.sb).map(x => x.name), erT: A(norm(S.erT)), org,
+      kons: S.kons.map(k => ({ t: A(punkt(k.t)), art: artName(k.art) })), raster: S.raster };
+  }
+
   /* Kurzfassung für Kahlert A5 („Erwartet hatte ich …“) */
   function kurz(p) {
     const v = lv(p), g = gruppeVon(p), t = [];
@@ -412,6 +475,7 @@
     let schritt = ALT[o.tab] || o.tab || "gruppe";
     if (!SCHRITTE.some(s => s[0] === schritt)) schritt = "gruppe";
     let offenKind = null, filter = "alle";
+    const mehrAuf = new Set(); // Voraussetzungen mit offenem Bereich „Mehrheit und Abweichungen“
     const breit = () => matchMedia("(min-width:1280px)").matches;
     let textAn = breit() ? lies(TEXT, true) : false;
 
@@ -527,11 +591,26 @@
     /* ---------- 3 Lernstand ---------- */
     function lernstandHtml() {
       const g = gruppeVon(p), m = L().zielMeta(p), V = vorschlaege(p, t, C), ks = kinder(g), kz = kuerzel(g);
+      const offen = x => mehrAuf.has(x.id) || norm(x.ist) || norm(x.ab?.u?.t) || norm(x.ab?.u?.m) || norm(x.ab?.o?.t) || norm(x.ab?.o?.m);
+      const abwN = x => { const a = abweichung(p, g, x); return a ? a.u.length + a.o.length : 0; };
+      const STAND = { s: "sicher", t: "teilweise", n: "noch nicht" };
+      const [rid, rs] = LV.kompetenz?.ref || [], [bid, bs] = LV.kompetenz?.beispiel || [];
+      function mehrHtml(x, i, z) {
+        const a = abweichung(p, g, x), name = id => `<i>${esc(kz.get(id))} ${esc(ks.find(c => c.id === id)?.name || "")}</i>`;
+        const ph = a ? `Die Mehrheit (${a.z[a.maj]} von ${a.z.da}) kann das ${STAND[a.maj]} – beschreiben, was sie schon kann und wo Übungsbedarf besteht …` : "Was kann die Mehrheit schon, wo besteht Übungsbedarf? …";
+        const zeile = (r, n, ids) => `<div class="lvx-abw"><div class="lvx-abw-k"><b>${n}</b>${ids.length ? ids.map(name).join("") : `<small>${a ? "niemand im Raster" : "aus dem Raster"}</small>`}</div>
+          ${feld("vwabt", `${i}|${r}`, x.ab?.[r]?.t, "Art der Abweichung …")}${feld("vwabm", `${i}|${r}`, x.ab?.[r]?.m, r === "u" ? "Maßnahmen (fördern) …" : "Maßnahmen (fordern) …")}</div>`;
+        return `<div class="lvx-mehr"><div class="lvx-mehr-l">Entwicklungsstand der Mehrheit${rid ? sLink(rid, rs, "Anforderungen an den Entwurf: Lernvoraussetzungen") : ""}${bid ? sLink(bid, bs, "Beispiel aus dem Fachseminar Mathematik") : ""}</div>
+          ${feld("vwist", i, x.ist, ph)}${zeile("u", "Nach unten", a?.u || [])}${zeile("o", "Nach oben", a?.o || [])}</div>`;
+      }
       const vw = v.vw.map((x, i) => {
         const z = rasterZahl(p, g, x.id), auto = x.s ? "" : standAuto(z);
         return `<div class="lvx-vw"><div class="lvx-vw-z">${feld("vwt", i, x.t, "Die Kinder können bereits …")}<button class="lvx-x" data-vwweg="${i}" data-tip="Entfernen">${IC.weg}</button></div>
           <div class="lvx-vw-u">${p.ziele.some(Boolean) ? `<div class="pl-tz">${p.ziele.map((zz, j) => zz ? `<button data-vwtz="${i}|${m[j].id}" class="${(x.tz || []).includes(m[j].id) ? "an" : ""}" data-tip="Teilziel ${j + 1}: ${esc(zz)}">${j + 1}</button>` : "").join("")}</div>` : ""}
-            ${seg(LV.stand, x.s, "stand", String(i), auto)}${z.da ? `<span class="lvx-rz"><b>${z.s}</b>/${z.da} sicher</span>` : ""}</div>${folgen("vw:" + x.id)}</div>`;
+            ${seg(LV.stand, x.s, "stand", String(i), auto)}${z.da ? `<span class="lvx-rz"><b>${z.s}</b>/${z.da} sicher</span>` : ""}
+            <div class="lvx-kb" data-tip="Kompetenzbereich – so gliedert das Studienseminar die fachlichen und methodischen Voraussetzungen">${KB().map(([id, n]) => `<button class="${(x.kb || "sach") === id ? "an" : ""}" data-vwkb="${i}|${id}">${esc(n)}</button>`).join("")}</div>
+            <button class="lvx-mehr-k ${offen(x) ? "an" : ""}" data-vwmehr="${esc(x.id)}" data-tip="Entwicklungsstand der Mehrheit und Abweichungen nach oben und unten – für den Entwurf">${I.kinder}<span>Mehrheit${abwN(x) ? ` · ${abwN(x)} abweichend` : ""}</span></button></div>
+          ${offen(x) ? mehrHtml(x, i, z) : ""}${folgen("vw:" + x.id)}</div>`;
       }).join("");
       const sp = v.vw.filter(x => norm(x.t));
       const rasterHtml = !ks.length ? `<div class="pl-hinweis">Mit Kindern in der Lerngruppe hältst du hier den Lernstand je Kind fest – daraus werden „15 von 22 Kindern …“ und ein Kompetenzraster für den Anhang.</div>`
@@ -586,8 +665,37 @@
     }
 
     /* ---------- Text von Kapitel 1 (live) ---------- */
+    /* Vorschau in der Gliederung, die im Entwurf-Dialog gewählt ist (Studienseminar oder allgemein) */
+    const vorlage = () => { try { return JSON.parse(localStorage.getItem("gsp.planung.entwurf"))?.vorlage || "th"; } catch { return "th"; } };
+    function seminarHtml() {
+      const S = seminar(p, C), h = [], n = { a: 0 };
+      const H = (t, sek) => h.push(`<h3 data-sek="${sek}" class="${sek === schritt ? "hier" : ""}">1.${++n.a} ${esc(t)}</h3>`);
+      if (S.situation.length || S.absaetze.length) {
+        H("Situation der Klasse", "gruppe");
+        if (S.situation.length) h.push(`<ul>${S.situation.map(z => `<li>${esc(z.t)}${z.sub.length ? `<ul>${z.sub.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</li>`).join("")}</ul>`);
+        S.absaetze.forEach(x => h.push(`<p><em>${esc(x.k)}:</em> ${esc(x.t)}</p>`));
+      }
+      if (S.hinweise.length) { H("Besondere Hinweise", "kinder"); h.push(`<ul>${S.hinweise.map(x => `<li><em>${esc(x.k)}:</em> ${esc(x.t || "[…]")}</li>`).join("")}</ul>`); }
+      if (S.kb.length || S.erheben.length) {
+        H("Fachliche und methodische Voraussetzungen", "lernstand");
+        if (S.erheben.length) h.push(`<p>Die Lernvoraussetzungen habe ich erhoben durch: ${esc(S.erheben.join(", "))}.</p>`);
+        S.kb.forEach((k, i) => {
+          h.push(`<h4>1.${n.a}.${i + 1} ${esc(k.name)}</h4><table class="lvx-t-tab"><tr><th>Anforderungen, die die Stunde stellt</th><th>Die Mehrheit der Schüler …</th></tr>${k.zeilen.map(z => `<tr><td>${esc(z.nr)}) ${esc(z.soll)}${z.tz ? ` (${esc(z.tz)})` : ""}</td><td>${esc(z.ist)}</td></tr>`).join("")}</table>`);
+          if (k.id === "sach" && S.vst.length) h.push(`<p>Erwartete Vorstellungen und Schwierigkeiten:</p><ul>${S.vst.map(x => `<li>${esc(x.t)}</li>`).join("")}</ul>`);
+        });
+        if (S.abw.length) h.push(`<p class="lvx-t-anl">Anlage: Abweichungen vom allgemeinen Lernstand · ${S.abw.reduce((a, k) => a + k.zeilen.length, 0)} Zeilen</p>`);
+      }
+      if (S.org.length) { H("Organisatorische Voraussetzungen", "gruppe"); S.org.forEach(x => h.push(`<p>${x.k ? `<em>${esc(x.k)}:</em> ` : ""}${esc(x.t)}</p>`)); }
+      if (S.kons.length) h.push(`<h3 data-sek="folgen" class="${schritt === "folgen" ? "hier" : ""}">4 Methodische Entscheidungen</h3><ul>${S.kons.map(x => `<li>${esc(x.t)}</li>`).join("")}</ul>`);
+      return h.join("");
+    }
     function textZeichnen() {
       if (!aside.isConnected) return;
+      if (vorlage() === "th") {
+        const html = seminarHtml();
+        aside.innerHTML = `<div class="lvx-text-k"><b>Kapitel 1 · Lernvoraussetzungen</b><small>so im Entwurf · Studienseminar</small></div><div class="lvx-text-i">${html || `<p class="leer">Noch leer – was du links einträgst, erscheint hier als Text.</p>`}</div>`;
+        aside.querySelector(".hier")?.scrollIntoView({ block: "nearest" }); return;
+      }
       const Q = window.PlanungEntwurf?.quellen ? window.PlanungEntwurf.quellen(C) : { buch: () => "", lehrplan: () => "", lit: () => null };
       const M = modell(p, C, Q);
       let n = 0, offen = false; const h = [], runs = x => x.map(y => y.italics ? `<em>${esc(y.s)}</em>` : esc(y.s)).join("");
@@ -642,6 +750,8 @@
       if (d.kt) { const k = v.kons.find(x => x.id === d.kt); if (k) { k.t = txt(); sichern(); } return; }
       if (d.agt) { const k = d.agt, q = z.closest(".lv-f").querySelector("p").textContent; v.ag[k] = { ...(v.ag[k] || {}), ...quelleVon(k), q, t: txt() }; z.closest(".lv-f").classList.toggle("da", !!(v.ag[k].e || norm(v.ag[k].t))); sichern(); return; }
       if (d.vwt != null) { v.vw[+d.vwt].t = txt(); sichern(); return; }
+      if (d.vwist != null) { v.vw[+d.vwist].ist = txt(); sichern(); return; }
+      if (d.vwabt || d.vwabm) { const [i, r] = (d.vwabt || d.vwabm).split("|"), x = v.vw[+i]; x.ab ||= {}; x.ab[r] ||= {}; x.ab[r][d.vwabt ? "t" : "m"] = txt(); sichern(); return; }
       if (d.vste) { v.vst[d.vste].t = txt(); sichern(); return; }
     });
     el.addEventListener("change", e => {
@@ -682,11 +792,13 @@
       if ("kidneu" in d) { const inp = $("#lvxKindNeu", el), name = norm(inp?.value); if (!name) { inp?.focus(); return; } const id = uid(); gAendern(g => { (g.eigene ||= []).push({ id, name }); }); offenKind = id; neu(); setTimeout(() => $("#lvxKindNeu", el)?.focus(), 30); return; }
       if (d.kidweg) { if (!confirm("Kind aus der Lerngruppe entfernen?")) return; gAendern(g => { g.eigene = (g.eigene || []).filter(c => c.id !== d.kidweg); delete (g.kinder || {})[d.kidweg]; }); delete v.blick[d.kidweg]; offenKind = null; neu(); return; }
       /* Lernstand */
-      if (d.r) { const [vw, kid] = d.r.split("|"); const r = (v.rast[vw] ||= {}); const folge = { "": "s", s: "t", t: "n", n: "" }; const w = folge[r[kid] || ""]; if (w) r[kid] = w; else delete r[kid]; sichern(); z.className = `lvx-rz-z ${w}`; z.textContent = RASTER.find(y => y[0] === w)?.[1] || ""; rasterFuss(); return; }
+      if (d.r) { const [vw, kid] = d.r.split("|"); const r = (v.rast[vw] ||= {}); const folge = { "": "s", s: "t", t: "n", n: "" }; const w = folge[r[kid] || ""]; if (w) r[kid] = w; else delete r[kid]; sichern(); z.className = `lvx-rz-z ${w}`; z.textContent = RASTER.find(y => y[0] === w)?.[1] || ""; rasterFuss(); if ($(".lvx-mehr", el)) neu(); return; }
       if (d.rall) { const g = gruppeVon(p), r = (v.rast[d.rall] ||= {}); kinder(g).forEach(c => { r[c.id] ||= "s"; }); sichern(); neu(); return; }
       if ("vwneu" in d) { v.vw.push({ id: uid(), t: "", s: "", tz: [] }); sichern(); neu(); setTimeout(() => $$("[data-vwt]", el).pop()?.focus(), 30); return; }
       if (d.vor) { const x = vorschlaege(p, t, C)[+d.vor]; if (x) { const id = uid(); v.vw.push({ id, t: x.t, s: x.s || "", tz: x.tz || [] }); if (x.rast) v.rast[id] = { ...x.rast }; sichern(); neu(); } return; }
       if (d.vwweg) { const x = v.vw.splice(+d.vwweg, 1)[0]; if (x) { delete v.rast[x.id]; v.kons = v.kons.filter(k => k.von !== "vw:" + x.id); } sichern(); neu(); return; }
+      if (d.vwkb) { const [i, k] = d.vwkb.split("|"); v.vw[+i].kb = k === "sach" ? undefined : k; sichern(); neu(); return; }
+      if (d.vwmehr) { mehrAuf.has(d.vwmehr) ? mehrAuf.delete(d.vwmehr) : mehrAuf.add(d.vwmehr); neu(); if (mehrAuf.has(d.vwmehr)) fokus(`[data-vwist="${v.vw.findIndex(x => x.id === d.vwmehr)}"]`); return; }
       if (d.vwtz) { const [i, id] = d.vwtz.split("|"); const x = v.vw[+i]; x.tz ||= []; x.tz = x.tz.includes(id) ? x.tz.filter(y => y !== id) : [...x.tz, id]; sichern(); neu(); return; }
       if (d.stand) { const [i, w] = splitLetzt(d.stand); const x = v.vw[+i]; x.s = x.s === w ? "" : w; sichern(); neu(); return; }
       if (d.ein) { const [k, w] = splitLetzt(d.ein); const a = v.ag[k] || {}; const q = z.closest(".lv-f").querySelector("p").textContent; v.ag[k] = { ...a, ...quelleVon(k), q, e: a.e === w ? "" : w }; if (!v.ag[k].e && !norm(v.ag[k].t)) delete v.ag[k]; sichern(); neu(); return; }
@@ -717,5 +829,5 @@
     }
   }
 
-  window.LernVoraussetzungen = { laden, oeffnen, box, struktur, modell, kurz, uebersicht, bogen, raster, gruppen, kinder, anonym, anonymDom, get LV() { return LV; } };
+  window.LernVoraussetzungen = { seminar, mitKuerzel, abweichung, laden, oeffnen, box, struktur, modell, kurz, uebersicht, bogen, raster, gruppen, kinder, anonym, anonymDom, get LV() { return LV; } };
 })();

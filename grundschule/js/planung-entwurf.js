@@ -1,4 +1,10 @@
-/* Unterrichtsentwurf als Word-Datei zum Ausformulieren (klassische Gliederung, vorläufig – er hat keine Vorgaben):
+/* Unterrichtsentwurf als Word-Datei zum Ausformulieren – zwei Gliederungen:
+   „Studienseminar“ (Vorgaben des Staatlichen Studienseminars Erfurt, Lehramt Grundschule: referendariat/entwurf-anforderungen.pdf,
+   Beispielentwurf Fachseminar Deutsch, Lernvoraussetzungen-Beispiel Fachseminar Mathematik; Plan: plan/REFERENDARIAT_PLAN.md):
+   Deckblatt · Gliederung · 1 Analyse relevanter Lernvoraussetzungen · 2 Sachanalyse · 3 Didaktische Reduktion · 4 Methodische
+   Entscheidungen · 5 Zielformulierungen · 6 Unterrichtsverlauf · 7 Literaturverzeichnis · 8 Eigenständigkeitserklärung · 9 Anlagen;
+   Arial 12 pt, Blocksatz, 1,5-zeilig. Kinder wahlweise als Anfangsbuchstabe oder verschlüsselt (S1, S2 …).
+   „Allgemein“ (bisherige klassische Gliederung):
    Deckblatt (schlicht, mittig) · Inhaltsverzeichnis (Word-Feld) · 1 Bedingungsanalyse · 2 Sachanalyse · 3 Didaktische Analyse
    · 4 Lernziele · 5 Methodische Analyse · (6 Reflexion) · Literaturverzeichnis (APA 7, nicht verwendete Quellen hellrot) · Anhang: Verlaufsplan.
    Times New Roman 12 pt, Blocksatz, Zeilenabstand 1,5; keine Designelemente. Übernommene Inhalte bekommen APA-Kurzbelege. */
@@ -8,16 +14,26 @@
   const ROT = "E06666";
 
   /* Export-Fenster: Name (wird gemerkt), dann erstellen */
+  const WAHL = "gsp.planung.entwurf";
   function dialog(knopf, p) {
-    const { esc, IC, $, pop } = L();
+    const { esc, IC, $, $$, pop, sLink } = L();
     let name = ""; try { name = JSON.parse(localStorage.getItem(NAME)) || ""; } catch { }
+    let w = { vorlage: "th", kuerzel: "initial" }; try { w = { ...w, ...JSON.parse(localStorage.getItem(WAHL)) }; } catch { }
+    const seg = (key, l) => `<div class="pe-seg" data-key="${key}">${l.map(([id, n, tip]) => `<button class="${w[key] === id ? "an" : ""}" data-w="${id}" data-tip="${esc(tip)}">${esc(n)}</button>`).join("")}</div>`;
     pop(knopf, `<div class="pl-pop-titel">Entwurf als Word-Datei</div>
       <label class="pl-pop-feld"><span>Dein Name fürs Deckblatt</span><input id="peName" value="${esc(name)}" placeholder="Vorname Nachname"></label>
+      <div class="pl-pop-feld"><span>Gliederung ${sLink("ref-entwurf-anforderungen", "1", "Studienseminar Erfurt: Anforderungen an den Unterrichtsentwurf")}</span>${seg("vorlage", [["th", "Studienseminar", "Vorgaben des Studienseminars Erfurt (Lehrprobe, Prüfung, Unterrichtsbesuch)"], ["allg", "Allgemein", "Bedingungs-, Sach-, didaktische und methodische Analyse (Studium, Praktikum)"]])}</div>
+      <div class="pl-pop-feld"><span>Kinder im Entwurf ${sLink("ref-entwurf-anforderungen", "2", "Studienseminar: Namen verschlüsselt (Nr.)")}</span>${seg("kuerzel", [["initial", "Anfangsbuchstabe", "Moritz → M."], ["nr", "Nummer", "S1, S2 … wie im Raster"]])}</div>
       <button class="pl-knopf haupt" id="peLos">${IC.word}Erstellen</button>`, pp => {
+      $$(".pe-seg", pp).forEach(sg => sg.addEventListener("click", e => { const k = e.target.closest("[data-w]"); if (!k) return; w[sg.dataset.key] = k.dataset.w; $$("button", sg).forEach(x => x.classList.toggle("an", x === k)); try { localStorage.setItem(WAHL, JSON.stringify(w)); } catch { } }));
       const los = async () => {
         const n = $("#peName", pp).value.trim(); try { localStorage.setItem(NAME, JSON.stringify(n)); } catch { }
         const b = $("#peLos", pp); b.disabled = true; b.lastChild.textContent = "Wird erstellt …";
-        try { await erstellen(p, n); pp.remove(); } catch (e) { console.error(e); b.disabled = false; b.lastChild.textContent = "Erstellen"; }
+        try {
+          const LVW = window.LernVoraussetzungen; if (LVW) await LVW.laden();
+          const los2 = () => erstellen(p, n, w);
+          await (LVW?.mitKuerzel ? LVW.mitKuerzel(w.kuerzel, p, los2) : los2()); pp.remove();
+        } catch (e) { console.error(e); b.disabled = false; b.lastChild.textContent = "Erstellen"; }
       };
       $("#peLos", pp).onclick = los; $("#peName", pp).onkeydown = e => { if (e.key === "Enter") los(); };
       $("#peName", pp).focus();
@@ -58,7 +74,7 @@
   }
 
   /* ---------- Word ---------- */
-  async function erstellen(p, name) {
+  async function erstellen(p, name, wahl = {}) {
     const { C, LIT, themaVon, einheitVon, datumDe, uhr, FACHNAME, docxLaden, herunterladen, dateiname } = L();
     const D = await docxLaden();
     const t = themaVon(p), ei = einheitVon(p);
@@ -80,7 +96,7 @@
     const mitBeleg = (text, beleg) => beleg ? text.replace(/\s*([.!?…:])?\s*$/, (m, z) => ` ${beleg}${z || "."}`) : text;
 
     /* HTML aus dem Thema → Absätze mit Kurzbelegen (Zuordnung Absatz ↔ Seitenangabe über data-b/data-ziele) */
-    function ausHtml(html) {
+    function ausHtml(html, ueber = h3) {
       const doc = new DOMParser().parseFromString(`<div>${html}</div>`, "text/html"), wurzel = doc.body.firstChild;
       const beleg = new Map();
       wurzel.querySelectorAll("[data-ziele][data-buch]").forEach(a => { const [id, ref] = a.dataset.buch.split("|"); a.dataset.ziele.split(/\s+/).forEach(z => beleg.set(z, Q.buch(id, ref))); });
@@ -108,7 +124,7 @@
       const geh = el => {
         for (const n of el.children) {
           const tag = n.tagName.toLowerCase();
-          if (/^h[1-6]$/.test(tag)) { const s = n.textContent.replace(/\s+/g, " ").trim(); if (s) erg.push(h3(s)); }
+          if (/^h[1-6]$/.test(tag)) { const s = n.textContent.replace(/\s+/g, " ").trim(); if (s) erg.push(ueber(s)); }
           else if (tag === "p") { const k = mitLaeufen(n, beleg.get(n.dataset.b)); if (k) erg.push(abs(k)); }
           else if (tag === "ul" || tag === "ol") n.querySelectorAll(":scope > li").forEach(li => { const k = mitLaeufen(li, beleg.get(li.dataset.b)); if (k) erg.push(punkt(k)); });
           else if (tag === "table") {
@@ -326,7 +342,174 @@
         ] },
       ],
     });
+    if (wahl.vorlage === "th") { await seminarEntwurf(); return; }
     herunterladen(await D.Packer.toBlob(doc), `Unterrichtsentwurf ${dateiname(titel)}.docx`);
+
+    /* ---------- Gliederung des Studienseminars Erfurt ---------- */
+    async function seminarEntwurf() {
+      const SEM = window.LernVoraussetzungen?.seminar ? window.LernVoraussetzungen.seminar(p, C) : null;
+      const k = []; let n1 = 0, n2 = 0, n3 = 0;
+      const H1 = s => { n1++; n2 = 0; k.push(h1(`${n1} ${s}`)); };
+      const H2 = s => { n2++; n3 = 0; k.push(h2(`${n1}.${n2} ${s}`)); };
+      const H3 = s => { n3++; k.push(h3(`${n1}.${n2}.${n3} ${s}`)); };
+      const GRAU = { fill: "EDEDED", type: D.ShadingType.CLEAR, color: "auto" };
+      const zz = (s, o = {}) => new D.TableCell({ children: String(s ?? "").split("\n").map(x => new D.Paragraph({ children: [run(x, { bold: o.kopf || o.bold })], spacing: { line: 276, after: 0 } })),
+        shading: o.kopf ? GRAU : o.hell ? { fill: "F6F6F6", type: D.ShadingType.CLEAR, color: "auto" } : undefined, width: { size: o.w, type: D.WidthType.DXA }, margins: { top: 60, bottom: 60, left: 90, right: 90 } });
+      const tab = (kopf, zeilen, br, o = {}) => new D.Table({ columnWidths: br, width: { size: br.reduce((a, b) => a + b, 0), type: D.WidthType.DXA }, layout: D.TableLayoutType.FIXED, rows: [
+        new D.TableRow({ tableHeader: true, children: kopf.map((x, i) => zz(x, { kopf: true, w: br[i] })) }),
+        ...zeilen.map(r => new D.TableRow({ cantSplit: true, children: r.map((x, i) => zz(typeof x === "object" && x ? x.s : x, { w: br[i], bold: x?.bold, hell: x?.hell })) }))] });
+      const luft = () => abs("", { after: 60 });
+      const BREIT = 9070; // A4 hoch, Ränder 2,5 cm
+
+      /* 1 Analyse relevanter Lernvoraussetzungen */
+      H1("Analyse relevanter Lernvoraussetzungen");
+      if (SEM && (SEM.situation.length || SEM.absaetze.length || SEM.kb.length)) {
+        H2("Situation der Klasse");
+        SEM.situation.forEach(z => { k.push(punkt(z.t)); z.sub.forEach(x => k.push(new D.Paragraph({ children: [run(x)], bullet: { level: 1 }, spacing: { line: 360, after: 40 } }))); });
+        SEM.absaetze.forEach(x => k.push(abs([run(x.k + ": ", { italics: true }), run(x.t)])));
+        if (!SEM.situation.length && !SEM.absaetze.length) k.push(leer());
+        if (SEM.hinweise.length) { H2("Besondere Hinweise"); SEM.hinweise.forEach(x => k.push(punkt([run(x.k + ": ", { italics: true }), run(x.t || "[…]")]))); }
+        H2("Fachliche und methodische Voraussetzungen");
+        if (SEM.erheben.length) k.push(abs(mitBeleg(`Die Lernvoraussetzungen habe ich erhoben durch: ${SEM.erheben.join(", ")}.`, "")));
+        if (SEM.erT) k.push(...absaetze(SEM.erT));
+        SEM.kb.forEach(kb => {
+          H3(kb.name);
+          k.push(tab(["Anforderungen, die die Stunde stellt (Sollstand)", "Entwicklungsstand der Schüler (vor Stundenbeginn)\nDie Mehrheit der Schüler …"],
+            kb.zeilen.map(z => [`${z.nr}) ${z.soll}${z.tz ? ` (${z.tz})` : ""}`, z.ist]), [3600, BREIT - 3600]), luft());
+          if (kb.id === "sach" && SEM.vst.length) { k.push(abs("Erwartete Vorstellungen und Schwierigkeiten:", { keepNext: true, after: 60 })); SEM.vst.forEach(x => k.push(punkt(mitBeleg(x.t, x.b ? Q.buch(x.b.id, x.b.seite) : "")))); }
+        });
+        if (!SEM.kb.length) k.push(leer());
+        if (SEM.abw.length) k.push(abs("Die Abweichungen vom allgemeinen Lernstand nach oben und unten mit den Maßnahmen stehen in der Anlage."));
+        H2("Organisatorische Voraussetzungen");
+        if (SEM.org.length) SEM.org.forEach(x => k.push(abs(x.k ? [run(x.k + ": ", { italics: true }), run(x.t)] : x.t))); else k.push(leer());
+      } else k.push(...(p.lernvoraussetzungen ? absaetze(p.lernvoraussetzungen) : [leer()]));
+
+      /* 2 Sachanalyse */
+      /* Zwischenüberschriften aus dem Thema fett statt als Überschrift – die Gliederung bleibt die des Seminars */
+      const sachSem = p.sachanalyse || ei?.felder?.sachklaerung ? sach : sachThema ? ausHtml(sachThema, x => abs([run(x, { bold: true })], { keepNext: true, after: 60 })) : [];
+      H1("Sachanalyse"); k.push(...(sachSem.length ? sachSem : [leer()]));
+
+      /* 3 Didaktische Reduktion: Bezüge, Bedeutung (Klafki), Einordnung der Stunde in die Unterrichtseinheit */
+      H1("Didaktische Reduktion"); const vorDid = k.length;
+      if (refs.length || kompetenzen.length) {
+        H2("Bezug zu Lehrplan, Perspektivrahmen und Bildungsstandards");
+        for (const [land, nn] of [["th", "Thüringer Lehrplan"], ["pr", "Perspektivrahmen Sachunterricht"], ["kmk", "Bildungsstandards der KMK"]]) {
+          const l = [...refs.filter(r => r.land === land), ...(land === "pr" ? kompetenzen.filter(x => !refs.includes(x)) : [])]; if (!l.length) continue;
+          k.push(abs(nn + ":", { keepNext: true, after: 60 })); l.forEach(r => k.push(punkt(mitBeleg(`${[r.stufe, r.bereich].filter(Boolean).join(", ")}: ${r.k.titel}`, Q.lehrplan(r, r.k.seite)))));
+        }
+      }
+      const kl = ei ? LIT.gus.klafki.fragen.filter(q => ei.klafki?.[q.id]?.text) : [];
+      if (ei && (kl.length || ei.felder?.anlass || ei.felder?.bildungsinhalte || (ei.anlass || []).length)) {
+        H2("Bedeutung des Lerngegenstandes");
+        if ((ei.anlass || []).length) k.push(abs(mitBeleg(`Anlass der Auswahl: ${ei.anlass.join(", ")}.`, Q.buch("tlgus", "54"))));
+        if (ei.felder?.anlass) k.push(...absaetze(ei.felder.anlass));
+        if (ei.felder?.bildungsinhalte) k.push(...absaetze(ei.felder.bildungsinhalte));
+        if (kl.length) { k.push(abs(mitBeleg("Orientierung geben die Grundfragen der Didaktischen Analyse nach Klafki.", Q.buch("tlgus", LIT.gus.klafki.seite)))); kl.forEach(q => k.push(abs([run(q.name + ": ", { bold: true }), run(ei.klafki[q.id].text)]))); }
+      }
+      if (ei) {
+        const st = (ei.stunden || []).map(L().fuer).filter(Boolean);
+        H2("Einordnung der Stunde in die Unterrichtseinheit");
+        k.push(abs(`Thema der Unterrichtseinheit: ${ei.titel || themaVon(ei)?.titel || "[…]"}`, { keepNext: true }));
+        k.push(tab(["Stunde", "Thema und Funktion"], st.map((x, i) => { const hier = x === p; const c = s => ({ s, bold: hier, hell: hier }); return [c(`${i + 1}. Stunde${x.datum ? "\n" + datumDe(x.datum).replace(/^\w+\.,\s*/, "") : ""}`), c(`${x.titel || themaVon(x)?.titel || "[…]"}${hier ? " (diese Stunde)" : ""}`)]; }), [2200, BREIT - 2200]), luft());
+        if (ei.felder?.artikulation) k.push(...absaetze(ei.felder.artikulation));
+      }
+      if (p.notizen) k.push(...absaetze(p.notizen));
+      if (k.length === vorDid) k.push(leer());
+
+      /* 4 Methodische Entscheidungen: Konsequenzen aus den Lernvoraussetzungen, Entscheidungen der Einheit */
+      H1("Methodische Entscheidungen");
+      let me = 0;
+      if (SEM?.kons.length) {
+        k.push(abs("Aus den Lernvoraussetzungen ergeben sich für die Planung:", { keepNext: true, after: 60 }));
+        const arten = [...new Set(SEM.kons.map(x => x.art))];
+        arten.forEach(a => { if (arten.length > 1) k.push(abs((a || "Weitere") + ":", { italics: true, keepNext: true, after: 40 })); SEM.kons.filter(x => x.art === a).forEach(x => k.push(punkt(x.t))); });
+        me++;
+      }
+      if (ei) for (const [id, nn] of [["methoden", "Unterrichtsmethoden"], ["medien", "Medien"], ["situationen", "Unterrichtssituationen"]]) if (ei.felder?.[id]) { k.push(h3(nn)); k.push(...absaetze(ei.felder[id])); me++; }
+      if (!me) k.push(leer());
+
+      /* 5 Zielformulierungen */
+      H1("Zielformulierungen");
+      const lb = [...new Map(refs.filter(r => r.land === "th").map(r => [r.bereich || r.k.titel, r])).values()];
+      if (lb.length) { H2(lb.length > 1 ? "Lernbereiche" : "Lernbereich"); k.push(abs(lb.map(r => mitBeleg(String(r.bereich || r.k.titel), Q.lehrplan(r, r.k.seite).replace(/^\(/, "(vgl. ")).replace(/[.]$/, "")).join(" und ") + ".")); }
+      const metas = [p.grobMeta, ...zm].filter(Boolean);
+      const pk = t?.fach === "mathe" ? [...new Set(metas.flatMap(m => m.pk || (m.kb ? [m.kb] : [])))] : [];
+      if (pk.length) { H2("Allgemeine mathematische Kompetenzen"); k.push(abs(pk.join(", ") + ".")); }
+      const KUERZEL = { sach: "SaKo", methode: "MeKo", selbst: "SeSoKo", sozial: "SeSoKo" };
+      const kurzK = m => [...new Set((m?.th || []).map(x => KUERZEL[x]).filter(Boolean))].join(", ");
+      const mitK = (txt, m) => { const kk = kurzK(m); return mitBeleg(txt, vgl(m)).replace(/[.]$/, "") + (kk ? ` (${kk})` : "") + "."; };
+      H2("Hauptziel"); k.push(p.grobziel ? abs(mitK(p.grobziel, p.grobMeta)) : leer());
+      const tzl = p.ziele.map((z, i) => [z, zm[i], i]).filter(([z]) => z);
+      H2("Teilziele");
+      if (tzl.length) tzl.forEach(([z, m, i]) => { k.push(abs([run(`TZ ${i + 1}: `, { bold: true }), run(mitK(z, m))])); if (m?.diff?.an) { if (m.diff.basis) k.push(punkt([run("Basis: ", { italics: true }), run(m.diff.basis)])); if (m.diff.erw) k.push(punkt([run("Erweitert: ", { italics: true }), run(m.diff.erw)])); } });
+      else k.push(leer());
+
+      /* 6 Unterrichtsverlauf (Studienseminar: Zeit | Artikulation | Lehrerverhalten / Schülertätigkeit | organisatorisches, Bemerkungen, Medien) */
+      const QUER = 14570, brV = [1250, 2100, 6420, QUER - 9770];
+      let zeit = 0;
+      const verlauf = p.phasen.map(x => {
+        const von = zeit; zeit += +x.min || 0;
+        const tzx = L().tzText(p, x), soz = window.PlanungVerlauf.sozialText(x);
+        const ls = [...String(x.lehrer || "").split("\n").filter(Boolean).map(s => "• LAA: " + s), ...String(x.kinder || "").split("\n").filter(Boolean).map(s => "• SuS: " + s)].join("\n");
+        const bem = [x.kommentar, soz, (x.methoden || []).join(", "), (x.medien || []).length ? "Material: " + x.medien.map(m => m.name).join(", ") : ""].filter(Boolean).join("\n");
+        return [`${uhr(p.beginn, von)} Uhr\n(${x.min}′)`, [x.phase, tzx && `(${tzx})`].filter(Boolean).join("\n"), ls, bem];
+      });
+
+      /* 9 Anlagen: Abweichungen vom allgemeinen Lernstand je Kompetenzbereich */
+      const anl = [];
+      if (SEM?.abw.length) {
+        anl.push(h2("9.1 Abweichungen vom allgemeinen Lernstand"));
+        const brA = [3300, 1700, 4400, QUER - 9400];
+        SEM.abw.forEach((a, i) => {
+          anl.push(abs(`${String.fromCharCode(65 + i)}) ${a.name}`, { keepNext: true, after: 60 }));
+          anl.push(tab(["Sollstand", "Schülergruppe", "Art der Abweichung", "Maßnahmen"], a.zeilen.map(z => [`${z.nr}) ${z.soll}${z.tz ? ` (${z.tz})` : ""}`, `${z.r === "u" ? "↓ " : "↑ "}${z.gruppe}`, z.art, z.mass]), brA), luft());
+        });
+        anl.push(new D.Paragraph({ children: [new D.TextRun({ text: "↓ Abweichung nach unten (fördern) · ↑ Abweichung nach oben (fordern)", size: 18, color: "666666" })] }));
+      }
+      const R = rasterAnhang(); if (R.length) { R[0] = h2(`9.${SEM?.abw.length ? 2 : 1} Kompetenzraster`); anl.push(new D.Paragraph({ children: [new D.PageBreak()] }), ...R); }
+
+      /* Deckblatt nach dem Muster des Studienseminars */
+      const fz = (lab, wert) => new D.TableRow({ children: [
+        new D.TableCell({ children: [new D.Paragraph({ children: [new D.TextRun({ text: lab, bold: true })] })], width: { size: 3400, type: D.WidthType.DXA }, borders: OHNE, margins: { top: 80, bottom: 80 } }),
+        new D.TableCell({ children: [new D.Paragraph({ children: [new D.TextRun({ text: wert || "" })] })], width: { size: BREIT - 3400, type: D.WidthType.DXA }, borders: { ...OHNE, bottom: { style: D.BorderStyle.SINGLE, size: 4, color: "999999" } }, margins: { top: 80, bottom: 80 } })] });
+      const OHNE = { top: { style: D.BorderStyle.NONE, size: 0, color: "FFFFFF" }, bottom: { style: D.BorderStyle.NONE, size: 0, color: "FFFFFF" }, left: { style: D.BorderStyle.NONE, size: 0, color: "FFFFFF" }, right: { style: D.BorderStyle.NONE, size: 0, color: "FFFFFF" } };
+      const deckTh = [
+        new D.Paragraph({ alignment: D.AlignmentType.CENTER, children: [new D.TextRun({ text: "Unterrichtsentwurf", bold: true, size: 32 })], spacing: { after: 480 } }),
+        new D.Table({ columnWidths: [3400, BREIT - 3400], width: { size: BREIT, type: D.WidthType.DXA }, layout: D.TableLayoutType.FIXED, borders: { ...OHNE, insideHorizontal: OHNE.top, insideVertical: OHNE.top }, rows: [
+          fz("Seminarteilnehmer:", name), fz("Ausbildungsschule:", ""), fz("Fach:", t ? FACHNAME[t.fach] || "" : ""), fz("Klasse/Kurs:", p.klasse || ""),
+          fz("Datum:", p.datum ? datumDe(p.datum).replace(/^\w+\.,\s*/, "") : ""), fz("Raum:", ""), fz("Beginn/Ende:", p.beginn ? `${p.beginn}–${uhr(p.beginn, p.dauer)} Uhr` : ""),
+          fz("Zuständiger Fachleiter:", ""), fz("Fachbegleitender Lehrer:", ""), fz("Thema der Unterrichtsstunde:", p.titel || t?.titel || "")] }),
+      ];
+
+      const fussA = new D.Footer({ children: [new D.Paragraph({ alignment: D.AlignmentType.RIGHT, children: [new D.TextRun({ children: [D.PageNumber.CURRENT], font: "Arial", size: 20 })] })] });
+      const randA = { top: 1418, bottom: 1134, left: 1418, right: 1418 }, quer = { size: { orientation: D.PageOrientation.LANDSCAPE, width: 11906, height: 16838 }, margin: { top: 1134, bottom: 1134, left: 1134, right: 1134 } };
+      const docTh = new D.Document({
+        features: { updateFields: true },
+        styles: { default: {
+          document: { run: { font: "Arial", size: 24 }, paragraph: { spacing: { line: 360 } } },
+          heading1: { run: { font: "Arial", size: 26, bold: true, color: "000000" }, paragraph: { spacing: { before: 360, after: 120, line: 360 }, keepNext: true } },
+          heading2: { run: { font: "Arial", size: 24, bold: true, color: "000000" }, paragraph: { spacing: { before: 240, after: 120, line: 360 }, keepNext: true } },
+          heading3: { run: { font: "Arial", size: 24, bold: true, italics: false, color: "000000" }, paragraph: { spacing: { before: 200, after: 80, line: 360 }, keepNext: true } } } },
+        sections: [
+          { properties: { page: { margin: randA } }, children: deckTh },
+          { properties: { page: { margin: randA, pageNumbers: { start: 1 } } }, footers: { default: fussA }, children: [
+            new D.Paragraph({ children: [new D.TextRun({ text: "Inhaltsverzeichnis", bold: true, size: 26 })], spacing: { after: 240 } }),
+            new D.TableOfContents("Inhaltsverzeichnis", { hyperlink: true, headingStyleRange: "1-3" }),
+            new D.Paragraph({ children: [new D.PageBreak()] }), ...k] },
+          { properties: { page: quer }, footers: { default: fussA }, children: [
+            h1("6 Unterrichtsverlauf"),
+            new D.Paragraph({ children: [run([t ? (FACHNAME[t.fach] || "") + ": " + (p.titel || t.titel) : p.titel, p.klasse ? "Klasse " + p.klasse : "", datumDe(p.datum)].filter(Boolean).join(" · "), {})], spacing: { after: 120 } }),
+            tab(["Zeit", "Artikulation", "Lehrerverhalten / Schülertätigkeit", "Organisatorisches, Bemerkungen, Medien"], verlauf, brV)] },
+          { properties: { page: { margin: randA } }, footers: { default: fussA }, children: [
+            h1("7 Literaturverzeichnis"), ...(litAbs.length ? litAbs : [leer()]),
+            new D.Paragraph({ text: "8 Eigenständigkeitserklärung", heading: D.HeadingLevel.HEADING_1, pageBreakBefore: true }),
+            abs("Ich versichere, dass ich den Unterrichtsentwurf ohne fremde Hilfe verfasst und mich anderer als der von mir angegebenen Hilfsmittel nicht bedient habe. Diese Versicherung gilt auch für Zeichnungen, Skizzen und bildliche Darstellungen.", { after: 1200 }),
+            abs("______________________________", { links: true, after: 0 }), abs("Datum, Ort, Unterschrift", { links: true })] },
+          ...(anl.length ? [{ properties: { page: quer }, footers: { default: fussA }, children: [h1("9 Anlagen"), ...anl] }] : []),
+        ],
+      });
+      herunterladen(await D.Packer.toBlob(docTh), `Unterrichtsentwurf ${dateiname(titel)}.docx`);
+    }
   }
 
   window.PlanungEntwurf = { dialog, erstellen, quellen };

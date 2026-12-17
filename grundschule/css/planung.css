@@ -180,3 +180,10 @@ html.gs-dunkel .pl-summe.ab{background:#4a4128;color:#f4d98a}
 .pl-m-zeile span{display:flex;flex-direction:column;gap:2px}
 .pl-m-zeile small{margin:0!important;font-size:12.5px;font-weight:600;color:var(--hell)}
 .pl-ue-kopf{gap:8px;align-items:center}
+/* Entwurf-Dialog: Gliederung und Kürzel */
+.pe-seg{display:flex;border-radius:9px;box-shadow:inset 0 0 0 1px var(--linie);padding:2px;gap:2px;margin-top:4px}
+.pe-seg button{flex:1;border:0;background:none;font:700 13px Nunito,sans-serif;color:var(--grau);padding:6px 8px;border-radius:7px;cursor:pointer}
+.pe-seg button:hover{color:var(--tinte)}
+.pe-seg button.an{background:var(--flaeche);color:var(--tinte);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.pl-pop-feld > span{display:flex;align-items:center}
+.pl-pop-feld > span .pl-s{margin-left:auto;font-weight:700}

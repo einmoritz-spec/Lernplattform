@@ -167,6 +167,25 @@
 .lvx-vw-u .pl-tz button{min-width:24px;height:24px;border-radius:7px;border:1px solid var(--linie);background:none;color:var(--hell);font:800 11.5px Nunito,sans-serif;cursor:pointer;position:relative}
 .lvx-vw-u .pl-tz button.an{background:var(--f);border-color:var(--f);color:#fff}
 .lvx-rz{font-size:12.5px;color:var(--grau);font-weight:700}
+/* Kompetenzbereich und „Mehrheit und Abweichungen“ (Studienseminar) */
+.lvx-kb{display:inline-flex;border-radius:8px;box-shadow:inset 0 0 0 1px var(--linie);padding:2px;gap:1px}
+.lvx-kb button{border:0;background:none;font:700 11.5px Nunito,sans-serif;color:var(--hell);padding:3px 7px;border-radius:6px;cursor:pointer}
+.lvx-kb button:hover{color:var(--tinte)}
+.lvx-kb button.an{background:color-mix(in srgb,var(--f) 13%,var(--karte));color:color-mix(in srgb,var(--f) 80%,var(--tinte))}
+.lvx-mehr-k{margin-left:auto;display:inline-flex;align-items:center;gap:5px;border:0;background:none;font:700 12px Nunito,sans-serif;color:var(--hell);padding:4px 8px;border-radius:7px;cursor:pointer}
+.lvx-mehr-k svg{width:14px;height:14px}
+.lvx-mehr-k:hover,.lvx-mehr-k.an{color:var(--f);background:color-mix(in srgb,var(--f) 8%,var(--karte))}
+.lvx-mehr{margin:10px 0 4px;padding:10px 12px 12px;border-radius:10px;background:color-mix(in srgb,var(--f) 3%,var(--karte));box-shadow:inset 0 0 0 1px var(--linie);display:flex;flex-direction:column;gap:8px}
+.lvx-mehr-l{font-size:12px;font-weight:800;color:var(--grau);display:flex;align-items:center;gap:8px}
+.lvx-mehr-l .pl-s{margin-left:0!important;padding-left:0}
+.lvx-mehr-l .pl-s:first-of-type{margin-left:auto!important}
+.lvx-mehr-l .pl-s{font-weight:700}
+.lvx-abw{display:grid;grid-template-columns:minmax(150px,200px) 1fr 1fr;gap:8px;align-items:start}
+.lvx-abw-k{display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding-top:6px}
+.lvx-abw-k b{font-size:12px;color:var(--grau);width:100%}
+.lvx-abw-k i{font-style:normal;font-size:12px;font-weight:700;background:var(--karte);border-radius:6px;padding:2px 6px;color:var(--tinte)}
+.lvx-abw-k small{font-size:12px;color:var(--hell)}
+@media (max-width:900px){.lvx-abw{grid-template-columns:1fr}.lvx-mehr-k{margin-left:0}}
 .lvx-rz b{color:#2f8a5b}
 .lv-seg button.auto{color:var(--tinte);box-shadow:inset 0 0 0 1.5px var(--linie);background:none}
 
@@ -242,6 +261,11 @@
 .lvx-text-k small{font-size:12px;color:var(--hell);font-weight:700}
 .lvx-text-i{padding:6px 26px 40px;font-family:"Times New Roman",Times,serif;font-size:15px;line-height:1.55;color:var(--tinte)}
 .lvx-text-i h3{font-size:15px;margin:18px 0 6px;padding:2px 8px;margin-left:-8px;border-radius:6px;transition:background .3s}
+.lvx-text-i h4{font-size:14.5px;margin:12px 0 6px}
+.lvx-t-tab{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4;margin:4px 0 10px}
+.lvx-t-tab th,.lvx-t-tab td{border:1px solid var(--linie);padding:5px 7px;text-align:left;vertical-align:top}
+.lvx-t-tab th{background:var(--flaeche);font-weight:700}
+.lvx-t-anl{font-family:Nunito,sans-serif;font-size:12.5px;color:var(--hell)}
 .lvx-text-i h3.hier{background:color-mix(in srgb,var(--f) 12%,transparent)}
 .lvx-text-i p{margin:0 0 8px;text-align:justify;hyphens:auto}
 .lvx-text-i ul{margin:0 0 8px;padding-left:20px}
