@@ -24,7 +24,7 @@ for b in lit.values():
     for n in a.get("autoren", []):
         if not re.match(r"^[^,]+, [A-ZÄÖÜ]", n):
             fehler.append(f"literatur.json {b['id']}: Autor „{n}“ nicht im Format „Nachname, V.“")
-    if not (a.get("org") or a.get("verlag") or a.get("url")):
+    if not (a.get("org") or a.get("verlag") or a.get("url") or a.get("zs")):   # zs: Zeitschriftenbeitrag – APA ohne Verlag
         fehler.append(f"literatur.json {b['id']}: Verlag (apa.verlag) fehlt")
     if not (a.get("jahr") or b.get("jahr") or a.get("ohneJahr")):
         fehler.append(f"literatur.json {b['id']}: Jahr fehlt (wirklich ohne Jahr? dann apa.ohneJahr: true → „o. J.“)")
