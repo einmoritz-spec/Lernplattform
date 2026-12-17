@@ -6,8 +6,9 @@
    Arial 12 pt, Blocksatz, 1,5-zeilig. Kinder wahlweise als Anfangsbuchstabe oder verschlüsselt (S1, S2 …).
    „Allgemein“ (bisherige klassische Gliederung):
    Deckblatt (schlicht, mittig) · Inhaltsverzeichnis (Word-Feld) · 1 Bedingungsanalyse · 2 Sachanalyse · 3 Didaktische Analyse
-   · 4 Lernziele · 5 Methodische Analyse · (6 Reflexion) · Literaturverzeichnis (APA 7, nicht verwendete Quellen hellrot) · Anhang: Verlaufsplan.
-   Times New Roman 12 pt, Blocksatz, Zeilenabstand 1,5; keine Designelemente. Übernommene Inhalte bekommen APA-Kurzbelege. */
+   · 4 Lernziele · 5 Methodische Analyse · (6 Reflexion) · Literaturverzeichnis (nicht verwendete Quellen hellrot) · Anhang: Verlaufsplan.
+   Times New Roman 12 pt, Blocksatz, Zeilenabstand 1,5; keine Designelemente. Übernommene Inhalte bekommen Kurzbelege – Zitierweise wählbar: DIN 1505 (js/din.js, Vorgabe Studienseminar,
+   Standard bei „Studienseminar“) oder APA 7 (js/apa.js, Standard bei „Allgemein“). */
 (() => {
   const L = () => window.PL;
   const NAME = "gsp.planung.name";
@@ -19,11 +20,13 @@
     const { esc, IC, $, $$, pop, sLink } = L();
     let name = ""; try { name = JSON.parse(localStorage.getItem(NAME)) || ""; } catch { }
     let w = { vorlage: "th", kuerzel: "initial" }; try { w = { ...w, ...JSON.parse(localStorage.getItem(WAHL)) }; } catch { }
+    w.zitat = zitierStil(w);
     const seg = (key, l) => `<div class="pe-seg" data-key="${key}">${l.map(([id, n, tip]) => `<button class="${w[key] === id ? "an" : ""}" data-w="${id}" data-tip="${esc(tip)}">${esc(n)}</button>`).join("")}</div>`;
     pop(knopf, `<div class="pl-pop-titel">Entwurf als Word-Datei</div>
       <label class="pl-pop-feld"><span>Dein Name fürs Deckblatt</span><input id="peName" value="${esc(name)}" placeholder="Vorname Nachname"></label>
       <div class="pl-pop-feld"><span>Gliederung ${sLink("ref-entwurf-anforderungen", "1", "Studienseminar Erfurt: Anforderungen an den Unterrichtsentwurf")}</span>${seg("vorlage", [["th", "Studienseminar", "Vorgaben des Studienseminars Erfurt (Lehrprobe, Prüfung, Unterrichtsbesuch)"], ["allg", "Allgemein", "Bedingungs-, Sach-, didaktische und methodische Analyse (Studium, Praktikum)"]])}</div>
       <div class="pl-pop-feld"><span>Kinder im Entwurf ${sLink("ref-entwurf-anforderungen", "2", "Studienseminar: Namen verschlüsselt (Nr.)")}</span>${seg("kuerzel", [["initial", "Anfangsbuchstabe", "Moritz → M."], ["nr", "Nummer", "S1, S2 … wie im Raster"]])}</div>
+      <div class="pl-pop-feld"><span>Zitierweise ${sLink("ref-entwurf-anforderungen", "4", "Studienseminar: Zitiertechnik und Quellenangabe entsprechend DIN 1505")}</span>${seg("zitat", [["din", "DIN 1505", "Klafki, W.: Titel. Ort : Verlag, 1980 · im Text (Klafki 1980, S. 3)"], ["apa", "APA 7", "Klafki, W. (1980). Titel. Verlag. · im Text (Klafki, 1980, S. 3)"]])}</div>
       <button class="pl-knopf haupt" id="peLos">${IC.word}Erstellen</button>`, pp => {
       $$(".pe-seg", pp).forEach(sg => sg.addEventListener("click", e => { const k = e.target.closest("[data-w]"); if (!k) return; w[sg.dataset.key] = k.dataset.w; $$("button", sg).forEach(x => x.classList.toggle("an", x === k)); try { localStorage.setItem(WAHL, JSON.stringify(w)); } catch { } }));
       const los = async () => {
@@ -41,7 +44,13 @@
   }
 
   /* ---------- Quellen und Kurzbelege ---------- */
-  function quellen(C) {
+  /* Zitierweise: DIN 1505 (Vorgabe Studienseminar) oder APA 7; ohne eigene Wahl folgt sie der Gliederung */
+  function zitierStil(w) {
+    if (!w) { w = {}; try { w = JSON.parse(localStorage.getItem(WAHL)) || {}; } catch { } }
+    return w.zitat || ((w.vorlage || "th") === "th" ? "din" : "apa");
+  }
+  function quellen(C, stil = zitierStil()) {
+    const din = stil === "din" && window.DIN, S = din ? window.DIN : window.APA;
     const werke = new Map(), genutzt = new Set();
     const lit = id => (C.Z.lit || []).find(b => b.id === id);
     const nachnamen = (a, b) => {
@@ -53,24 +62,26 @@
     const buch = (id, seite) => {
       const b = lit(id); if (!b) return "";
       werke.set("b:" + id, { art: "buch", b }); genutzt.add("b:" + id);
+      if (din) return S.beleg(S.kurzBuch(b), seite);
       const a = b.apa || {}, wer = nachnamen(a, b) || `„${a.titel || b.kurz || b.titel}“`, jahr = a.jahr ?? b.jahr ?? "";
       return `(${wer}, ${String(jahr).trim() || "o. J."}${seite ? ", S. " + seite : ""})`;
     };
     const lehrplan = (r, seite) => {
       const p = r.plan; if (!p?.apa_hrsg) return "";
       const key = "l:" + r.land + "/" + r.key; werke.set(key, { art: "lp", p }); genutzt.add(key);
+      if (din) return S.beleg(S.kurzLehrplan(p), seite);
       return `(${p.apa_hrsg.replace(/\s*\(Hrsg\.\)$/, "")}, ${p.apa_jahr || "o. J."}${seite ? ", S. " + seite : ""})`;
     };
     const vormerken = (key, w) => { if (!werke.has(key)) werke.set(key, w); };
     const verzeichnis = () => {
       const e = [];
       for (const [k, w] of werke) {
-        const x = w.art === "buch" ? window.APA.buch(w.b) : w.art === "lp" ? window.APA.lehrplan(w.p) : window.APA.artikel(w.a, w.a.heft);
+        const x = w.art === "buch" ? S.buch(w.b) : w.art === "lp" ? S.lehrplan(w.p) : S.artikel(w.a, w.a.heft);
         e.push(Object.assign(x, { genutzt: genutzt.has(k) }));
       }
-      return window.APA.verzeichnis(e);
+      return S.verzeichnis(e);
     };
-    return { lit, buch, lehrplan, vormerken, verzeichnis };
+    return { lit, buch, lehrplan, vormerken, verzeichnis, stil: din ? "din" : "apa" };
   }
 
   /* ---------- Word ---------- */
@@ -79,12 +90,12 @@
     const D = await docxLaden();
     const t = themaVon(p), ei = einheitVon(p);
     let td = null; if (t) { try { td = await C.thema(t.fach, t.id); } catch { } }
-    const Q = quellen(C);
+    const Q = quellen(C, zitierStil(wahl));
 
     /* Bausteine */
     /* Datenschutz: aller Text ohne Vornamen (Anfangsbuchstabe), nur Literaturtitel bleiben wörtlich (roh) */
     const AN = s => window.LernVoraussetzungen?.anonym ? window.LernVoraussetzungen.anonym(s) : s;
-    const run = (text, o = {}) => new D.TextRun({ text: o.roh ? text : AN(text), bold: o.bold, italics: o.italics, color: o.color });
+    const run = (text, o = {}) => new D.TextRun({ text: o.roh ? text : AN(text), bold: o.bold, italics: o.italics, smallCaps: o.kap || undefined, color: o.color });
     const abs = (kinder, o = {}) => new D.Paragraph({ children: typeof kinder === "string" ? [run(kinder, o)] : kinder, alignment: o.links ? D.AlignmentType.LEFT : D.AlignmentType.JUSTIFIED,
       spacing: { line: 360, after: o.after ?? 120 }, indent: o.haengend ? { left: 567, hanging: 567 } : undefined, keepNext: o.keepNext });
     const absaetze = s => String(s || "").split(/\n{2,}|\n/).map(x => x.trim()).filter(Boolean).map(x => abs(x));
@@ -273,9 +284,9 @@
     }
     const lit = Q.verzeichnis();
     const litAbs = lit.map(e => {
-      const teile = e.html.replace(/<span class="apa-url">(.*?)<\/span>/g, "$1").split(/(<i>.*?<\/i>)/);
+      const teile = e.html.replace(/<span class="apa-url">(.*?)<\/span>/g, "$1").split(/(<i>.*?<\/i>|<span class="kap">.*?<\/span>)/);
       const ent = s => s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
-      return abs(teile.filter(Boolean).map(s => run(ent(s.replace(/<\/?i>/g, "").replace(/<[^>]+>/g, "")), { italics: s.startsWith("<i>"), color: e.genutzt ? undefined : ROT, roh: true })), { links: true, haengend: true });
+      return abs(teile.filter(Boolean).map(s => run(ent(s.replace(/<[^>]+>/g, "")), { italics: s.startsWith("<i>"), kap: s.startsWith('<span class="kap">'), color: e.genutzt ? undefined : ROT, roh: true })), { links: true, haengend: true });
     });
     kap.push(h1("Literaturverzeichnis"), ...(litAbs.length ? litAbs : [leer()]));
 
@@ -512,5 +523,5 @@
     }
   }
 
-  window.PlanungEntwurf = { dialog, erstellen, quellen };
+  window.PlanungEntwurf = { dialog, erstellen, quellen, zitierStil };
 })();

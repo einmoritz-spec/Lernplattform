@@ -986,6 +986,7 @@ h4 .quelle+.quelle{margin-left:5px}
 .apa-liste p{margin:0 0 9px;padding-left:2.2em;text-indent:-2.2em;overflow-wrap:anywhere}
 .apa-liste .apa-url{color:var(--grau)}
 .apa-nw{white-space:nowrap}
+.kap{font-variant:small-caps}
 #quKopie.an{color:var(--akzent)}
 
 .quelle[data-tip]{position:relative}
