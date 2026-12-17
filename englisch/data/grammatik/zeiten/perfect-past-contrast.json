@@ -286,7 +286,9 @@
     {
      "sentence": "They ___ (leave) early this morning.",
      "answers": [
-      "left"
+      "left",
+      "have left",
+      "'ve left"
      ]
     },
     {
@@ -1907,7 +1909,8 @@
      ],
      [
       "have left",
-      "'ve left"
+      "'ve left",
+      "left"
      ]
     ]
    },

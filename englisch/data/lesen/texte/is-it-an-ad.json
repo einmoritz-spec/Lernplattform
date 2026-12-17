@@ -131,10 +131,25 @@
   }
  ],
  "keywords": [
-  "advert",
-  "influencer",
-  "hidden advertising",
-  "product placement",
-  "sponsored"
+  {
+   "en": "advert",
+   "de": "Werbeanzeige, Werbespot"
+  },
+  {
+   "en": "influencer",
+   "de": "Influencer(in)"
+  },
+  {
+   "en": "hidden advertising",
+   "de": "Schleichwerbung"
+  },
+  {
+   "en": "product placement",
+   "de": "Produktplatzierung"
+  },
+  {
+   "en": "sponsored",
+   "de": "gesponsert"
+  }
  ]
 }

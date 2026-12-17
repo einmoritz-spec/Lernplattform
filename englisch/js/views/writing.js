@@ -17,7 +17,7 @@ const plain = s => String(s || '').replace(/<[^>]+>/g, ' ');
 function testCheck(c, text){
   const low = ' ' + text.toLowerCase().replace(/’/g, "'") + ' ';
   const has = w => new RegExp(`(^|[^a-z'])${w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s+')}([^a-z']|$)`).test(low);
-  if(c.any) return c.any.some(has);
+  if(c.any) return c.any.filter(has).length >= (c.count || 1);   // count: so viele verschiedene Treffer nötig
   if(c.min) return wc(text) >= c.min;
   if(c.none) return wc(text) > 3 && !c.none.some(has);
   if(c.max) return wc(text) > 3 && (low.match(new RegExp(`(^|[^a-z'])${c.max[0]}(?=[^a-z']|$)`, 'g')) || []).length <= c.max[1];

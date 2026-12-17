@@ -121,7 +121,9 @@
      "task": "Tom sitzt neben mir.",
      "answers": [
       "Tom sits next to me",
-      "Tom is sitting next to me"
+      "Tom is sitting next to me",
+      "Tom sits beside me.",
+      "Tom is sitting beside me."
      ]
     },
     {
@@ -131,7 +133,10 @@
       "We haven't got PE today",
       "We have no PE today",
       "We don't have sport today",
-      "We have no sport today"
+      "We have no sport today",
+      "We don't have any PE today.",
+      "We don't have any sport today.",
+      "We haven't got PE today."
      ]
     }
    ]

@@ -261,7 +261,7 @@
      "question": "'We spend every summer at the coast.' — Was bedeutet 'spend' hier?",
      "options": [
       "spenden",
-      "ausgeben (Geld)"
+      "verbringen (Zeit)"
      ],
      "correctIndex": 1
     },
@@ -605,8 +605,8 @@
     {
      "question": "'The film lasts two hours.' — Was bedeutet 'lasts' hier?",
      "options": [
-      "Last",
-      "letzte(r)"
+      "letzte(r)",
+      "dauern"
      ],
      "correctIndex": 1
     },
@@ -1224,9 +1224,9 @@
      "correctIndex": 0
     },
     {
-     "question": "'The storm caused massive damage.' — Was bedeutet 'massive' hier?",
+     "question": "'The elephant was massive.' — Was bedeutet 'massive' hier?",
      "options": [
-      "massiv",
+      "massiv (aus festem Material)",
       "riesig"
      ],
      "correctIndex": 1

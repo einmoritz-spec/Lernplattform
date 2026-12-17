@@ -156,13 +156,13 @@
      "correctIndex": 0
     },
     {
-     "question": "debt",
+     "question": "muscle",
      "options": [
-      "b",
-      "d",
-      "t"
+      "m",
+      "c",
+      "l"
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     },
     {
      "question": "foreign",

@@ -58,7 +58,9 @@
      "task": "Not do you like spinach.",
      "answers": [
       "You don't like spinach",
-      "you do not like spinach"
+      "you do not like spinach",
+      "Don't you like spinach?",
+      "Do you not like spinach?"
      ]
     }
    ]

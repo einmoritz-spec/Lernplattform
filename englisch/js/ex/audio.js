@@ -28,9 +28,12 @@ export function dictation(set, ctx){
       let c = 0;
       card.body.querySelectorAll('.free').forEach((row, i) => {
         const target = set.items[i].text, given = row.querySelector('input').value;
-        const ok = tidy(given) === tidy(target), empty = !given.trim();
+        // Kommas hört man beim Vorlesen nicht – sie zählen nicht als Fehler (die Lösung zeigt sie trotzdem)
+        const noComma = t => tidy(t).replace(/\s*,\s*/g, ' ').replace(/\s+/g, ' ');
+        const ok = noComma(given) === noComma(target), empty = !given.trim();
         row.querySelector('input').classList.toggle('ok', ok); row.querySelector('input').classList.toggle('bad', !ok && !empty);
         if(!ok && given.trim()){ row.querySelector('.diff').innerHTML = wordDiff(target, given); row.querySelector('.diff').hidden = false; }
+        else if(ok && tidy(given) !== tidy(target)){ row.querySelector('.diff').textContent = target; row.querySelector('.diff').hidden = false; }
         else row.querySelector('.diff').hidden = true;
         if(ok) c++;
       });
@@ -39,7 +42,7 @@ export function dictation(set, ctx){
     solve(){ card.body.querySelectorAll('.free').forEach((row, i) => { const d = row.querySelector('.diff'); d.textContent = set.items[i].text; d.hidden = false; }); },
     reset(){ card.body.querySelectorAll('.free').forEach(row => { row.querySelector('input').value = ''; row.querySelector('input').className = 'blank wide'; row.querySelector('.diff').hidden = true; }); }
   });
-  card.body.innerHTML = `<p class="instruction" style="margin:0 0 6px">Exakt mitschreiben – mit Großschreibung und Satzzeichen.</p>` + set.items.map((it, i) => `
+  card.body.innerHTML = `<p class="instruction" style="margin:0 0 6px">Exakt mitschreiben – mit Großschreibung und Satzzeichen (Kommas zählen nicht als Fehler).</p>` + set.items.map((it, i) => `
     <div class="free" style="display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center">
       <button class="icon-btn" data-say="${i}" title="Vorlesen">${icon('speaker')}</button>
       <input class="blank wide" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Satz ${i + 1}">

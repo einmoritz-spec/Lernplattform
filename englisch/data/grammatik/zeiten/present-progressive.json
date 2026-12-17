@@ -817,7 +817,7 @@
      ]
     },
     {
-     "sentence": "Prices ___ (go) up every month.",
+     "sentence": "Prices ___ (go) up at the moment.",
      "answers": [
       "are going"
      ]
@@ -1419,7 +1419,7 @@
      "correctIndex": 1
     },
     {
-     "question": "My brother ___ bigger every day.",
+     "question": "My little brother ___ bigger and bigger.",
      "options": [
       "gets",
       "is getting",

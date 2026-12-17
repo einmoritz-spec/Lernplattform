@@ -624,12 +624,10 @@
      ]
     },
     {
-     "sentence": "She ___ (learn) French for three years.",
+     "sentence": "He ___ (believe) in ghosts since he was a child.",
      "answers": [
-      "has been learning",
-      "'s been learning",
-      "has learned",
-      "has learnt"
+      "has believed",
+      "'s believed"
      ]
     },
     {
@@ -914,7 +912,7 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "I ___ for an hour.",
+     "question": "I ___ for an hour, and the bus still isn't here.",
      "options": [
       "have waited",
       "have been waiting"
@@ -954,7 +952,7 @@
      "correctIndex": 0
     },
     {
-     "question": "I ___ for two hours.",
+     "question": "I ___ for two hours, so I need a break now.",
      "options": [
       "have studied",
       "have been studying"
@@ -1128,7 +1126,7 @@
      "correctIndex": 1
     },
     {
-     "question": "We ___ here for years.",
+     "question": "We ___ this house for years.",
      "options": [
       "have been having",
       "have had",
@@ -1549,9 +1547,10 @@
    "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
    "items": [
     {
-     "task": "I have been reading three books this month.",
+     "task": "I have been finishing three books this month.",
      "answers": [
-      "I have read three books this month."
+      "I have finished three books this month.",
+      "I've finished three books this month."
      ]
     },
     {

@@ -280,8 +280,7 @@
     {
      "sentence": "My sister is ___ (happy) than me today.",
      "answers": [
-      "happier",
-      "more happy"
+      "happier"
      ]
     },
     {
@@ -435,8 +434,7 @@
     {
      "sentence": "That was the ___ (funny) joke I've ever heard.",
      "answers": [
-      "funniest",
-      "most funny"
+      "funniest"
      ]
     }
    ],
@@ -638,8 +636,7 @@
     {
      "sentence": "He is the ___ (funny) person in our class.",
      "answers": [
-      "funniest",
-      "most funny"
+      "funniest"
      ]
     },
     {

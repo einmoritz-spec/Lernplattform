@@ -697,23 +697,29 @@
     {
      "sentence": "Let's to go home now.",
      "wrong": [
-      0,
-      1
+      1,
+      2
      ],
      "answers": [
-      "Let's go"
+      "go"
      ]
     },
     {
      "sentence": "Be not late tomorrow!",
-     "wrong": 0,
+     "wrong": [
+      0,
+      1
+     ],
      "answers": [
       "Don't be"
      ]
     },
     {
      "sentence": "You open the window, please.",
-     "wrong": 0,
+     "wrong": [
+      0,
+      1
+     ],
      "answers": [
       "Open"
      ]

@@ -543,7 +543,7 @@
      "true": false
     },
     {
-     "statement": "'infusion' means 'Infusion'.",
+     "statement": "'infusion' always means 'Infusion' (im Krankenhaus).",
      "true": false
     },
     {
@@ -641,7 +641,7 @@
      "true": true
     },
     {
-     "statement": "'massive' means 'massiv'.",
+     "statement": "'massive' means 'massiv' (aus festem Material, z. B. massives Holz).",
      "true": false
     },
     {

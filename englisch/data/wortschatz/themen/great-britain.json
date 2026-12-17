@@ -103,11 +103,6 @@
    "example": "The country was deeply [divided] over Brexit."
   },
   {
-   "en": "House of Commons",
-   "de": "Unterhaus",
-   "example": "MPs sit in the [House of Commons]."
-  },
-  {
    "en": "House of Lords",
    "de": "Oberhaus",
    "example": "Members of the [House of Lords] are not elected."
@@ -126,11 +121,6 @@
    "en": "independence",
    "de": "Unabhängigkeit",
    "example": "Scotland voted against [independence] in 2014."
-  },
-  {
-   "en": "Commonwealth",
-   "de": "Commonwealth",
-   "example": "Canada and India are members of the [Commonwealth]."
   },
   {
    "en": "NHS",

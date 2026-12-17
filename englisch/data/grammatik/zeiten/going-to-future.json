@@ -711,7 +711,10 @@
     {
      "sentence": "I ___ (not / be) late again, I promise.",
      "answers": [
-      "am not going to be"
+      "am not going to be",
+      "'m not going to be",
+      "won't be",
+      "will not be"
      ]
     },
     {

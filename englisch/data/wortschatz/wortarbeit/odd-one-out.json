@@ -39,7 +39,7 @@
         {"question": "Bei welchem Verb sind Simple Past und Past Participle NICHT gleich?", "options": ["find", "have", "break", "make"], "correctIndex": 2},
         {"question": "Welches Verb ist NICHT unregelmäßig?", "options": ["go", "see", "play", "take"], "correctIndex": 2},
         {"question": "Welches Verb ist NICHT unregelmäßig?", "options": ["watch", "eat", "write", "speak"], "correctIndex": 0},
-        {"question": "Bei welchem Verb ändert sich der Vokal NICHT von i zu a zu u?", "options": ["sing", "begin", "swim", "walk"], "correctIndex": 3}
+        {"question": "Welches Verb folgt NICHT dem Muster sing – sang – sung?", "options": ["sing", "begin", "swim", "walk"], "correctIndex": 3}
       ]
     }
   ]

@@ -396,7 +396,8 @@
     {
      "sentence": "___ did you go with? — With my cousin.",
      "answers": [
-      "who"
+      "who",
+      "whom"
      ]
     },
     {
@@ -540,14 +541,20 @@
     },
     {
      "sentence": "Where you live?",
-     "wrong": 1,
+     "wrong": [
+      1,
+      2
+     ],
      "answers": [
       "do you live"
      ]
     },
     {
      "sentence": "What did happened yesterday?",
-     "wrong": 1,
+     "wrong": [
+      1,
+      2
+     ],
      "answers": [
       "happened"
      ]
@@ -561,14 +568,20 @@
     },
     {
      "sentence": "Who did broke the window?",
-     "wrong": 1,
+     "wrong": [
+      1,
+      2
+     ],
      "answers": [
       "broke"
      ]
     },
     {
      "sentence": "Why you are late?",
-     "wrong": 1,
+     "wrong": [
+      1,
+      2
+     ],
      "answers": [
       "are you"
      ]
