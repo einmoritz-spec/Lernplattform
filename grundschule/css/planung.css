@@ -87,7 +87,7 @@
 .pl-plus:hover{color:var(--akzent);border-color:var(--akzent)}
 
 /* Auswahl-Popover */
-.pl-pop{position:fixed;z-index:80;width:min(380px,calc(100vw - 16px));max-height:min(70vh,560px);overflow:auto;background:var(--karte);border-radius:14px;box-shadow:0 12px 40px rgba(30,38,51,.18),0 0 0 1px var(--linie);padding:10px;display:flex;flex-direction:column;gap:6px;scrollbar-width:thin}
+.pl-pop{position:fixed;z-index:97;width:min(380px,calc(100vw - 16px));max-height:min(70vh,560px);overflow:auto;background:var(--karte);border-radius:14px;box-shadow:0 12px 40px rgba(30,38,51,.18),0 0 0 1px var(--linie);padding:10px;display:flex;flex-direction:column;gap:6px;scrollbar-width:thin}
 .pl-pop-titel{font-weight:800;font-size:14px;padding:2px 4px}
 .pl-pop-such{display:flex;align-items:center;gap:8px;background:var(--flaeche);border-radius:10px;padding:0 10px;color:var(--hell)}
 .pl-pop-such input{flex:1;border:0;background:none;font:600 15px Nunito,sans-serif;color:var(--tinte);padding:9px 0;outline:none}
