@@ -421,7 +421,7 @@
      ]
     },
     {
-     "sentence": "I ___ (meet) Lisa at the café at four.",
+     "sentence": "I ___ (meet) Lisa at the café at four – we arranged it yesterday.",
      "answers": [
       "am meeting",
       "'m meeting"
@@ -434,10 +434,11 @@
      ]
     },
     {
-     "sentence": "We ___ (have) a party on Saturday.",
+     "sentence": "We ___ (have) a party on Saturday – the invitations are out.",
      "answers": [
       "are having",
-      "'re having"
+      "'re having",
+      "are going to have"
      ]
     },
     {
@@ -448,9 +449,11 @@
      ]
     },
     {
-     "sentence": "My cousins ___ (come) for dinner tonight.",
+     "sentence": "My cousins ___ (come) for dinner tonight – Mum has already invited them.",
      "answers": [
-      "are coming"
+      "are coming",
+      "'re coming",
+      "are going to come"
      ]
     }
    ]

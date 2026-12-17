@@ -465,7 +465,8 @@
     {
      "sentence": "Nowadays more people ___ (work) from home.",
      "answers": [
-      "are working"
+      "are working",
+      "work"
      ]
     },
     {
@@ -640,7 +641,7 @@
      ]
     },
     {
-     "sentence": "I ___ (meet) Paul at the concert.",
+     "sentence": "I ___ (meet) Paul at the concert tonight – we arranged it yesterday.",
      "answers": [
       "am meeting",
       "'m meeting"
@@ -876,7 +877,8 @@
       ],
       [
        "am smelling",
-       "'m smelling"
+       "'m smelling",
+       "can smell"
       ]
      ]
     },

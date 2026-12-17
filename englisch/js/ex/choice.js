@@ -1,6 +1,6 @@
 // Auswahl-Aufgaben: Multiple Choice, Richtig/Falsch, Form + Begründung
 import { esc, words, shuffle } from '../util.js';
-import { makeCard } from './card.js';
+import { makeCard, themaTag } from './card.js';
 import { note } from '../mistakes.js';
 
 // Betonte Silbe: „pho-TO-graph“ → betonte Silbe fett unterstrichen, alles klein
@@ -96,7 +96,7 @@ export function mc(set0, ctx){
   });
   const long = set.items.some(it => it.question.length > 90 || it.options.some(o => o.length > 40));
   card.body.innerHTML = `<div class="mc-list ${long || ctx.single ? 'single' : ''}">${set.items.map((it, i) => `
-    <div class="mc-q"><p><span class="qn">${i + 1}</span><span>${words(it.question)}</span></p>${optionGroup(it.options, '')}</div>`).join('')}</div>`;
+    <div class="mc-q"><p><span class="qn">${i + 1}</span><span>${words(it.question)}${themaTag(it, ctx)}</span></p>${optionGroup(it.options, '')}</div>`).join('')}</div>`;
   wireSelect(card.body);
   return card.el;
 }

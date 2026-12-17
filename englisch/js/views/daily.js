@@ -118,16 +118,16 @@ export async function dailyView(entry, main){
     sichern();
   }
   function retryCard(items){
-    const card = auftrag(renderSet('sentences', { items }, { title: 'Noch einmal – gleiche Regel, neuer Satz', onItem }), A_GRAM);
+    const card = auftrag(renderSet('sentences', { items }, { title: 'Noch einmal – gleiche Regel, neuer Satz', thema: true, onItem }), A_GRAM);
     card.classList.add('retry-card');
     anchor.after(card); anchor = card;
     return card;
   }
-  const gram = auftrag(renderSet('sentences', { items: mix.gram }, { ...ctx, id: ida, title: 'Grammatik', src: '', onItem }), A_GRAM);
+  const gram = auftrag(renderSet('sentences', { items: mix.gram }, { ...ctx, id: ida, title: 'Grammatik', src: '', thema: true, onItem }), A_GRAM);
   anchor = gram;
   main.append(gram);
   mix.retry.forEach(items => retryCard(items));
-  main.append(auftrag(renderSet('mc', { items: mix.mc }, { ...ctx, id: idb, title: 'Multiple Choice', fest: true }), 'Wähle die richtige Antwort.'));
+  main.append(auftrag(renderSet('mc', { items: mix.mc }, { ...ctx, id: idb, title: 'Multiple Choice', fest: true, thema: true }), 'Wähle die richtige Antwort.'));
   main.append(auftrag(renderSet('sentences', { items: mix.vocab }, { id: idc, title: 'Vokabeln', noMistakes: true,
     onItem: (it, ok) => { const b = store.box(it._en); store.setBox(it._en, ok ? Math.min(5, b + 1) : 1); } }), 'Setze das englische Wort für den Begriff in Klammern ein.'));
 

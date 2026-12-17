@@ -121,9 +121,8 @@
      ]
     },
     {
-     "sentence": "We ___ (be) to Italy in 2019.",
+     "sentence": "We ___ (go) to Italy in 2019.",
      "answers": [
-      "were",
       "went"
      ]
     },
@@ -783,7 +782,8 @@
      "sentence": "She ___ (live) in Paris before she ___ (move) here.",
      "blanks": [
       [
-       "lived"
+       "lived",
+       "had lived"
       ],
       [
        "moved"
@@ -855,7 +855,7 @@
      ]
     },
     {
-     "sentence": "My dad ___ (work) for this company in 2010 and he still ___ (work) there.",
+     "sentence": "My dad ___ (start) working for this company in 2010 and he still ___ (work) there.",
      "blanks": [
       [
        "started"
