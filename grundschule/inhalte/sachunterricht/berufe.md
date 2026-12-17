@@ -14,6 +14,8 @@ Kinder erleben Arbeit in Familie, Schule und Umgebung. Sie lernen **Berufe**, ih
 - **Haus- und Familienarbeit** (unbezahlt, aber notwendig)
 - **Ehrenamt** (freiwillig für andere, z. B. freiwillige Feuerwehr, Sportverein)
 
+Der Begriff „Arbeit“ wird in vielen Zusammenhängen mit ganz unterschiedlichen Bedeutungen genutzt: In der Physik wird mechanische Arbeit verrichtet, wenn ein Körper durch eine Kraft bewegt oder verformt wird (Arbeit = Kraft mal Weg); im Alltag meint Arbeit körperlich oder geistig anstrengende Tätigkeiten oder den Beruf, mit dem man Geld verdient. Kinder denken dabei vielleicht an die nächste Klassenarbeit, den Blumendienst oder das Tischdecken zu Hause. Das Thema lässt sich deshalb aus allen Perspektiven des Sachunterrichts betrachten. [[gsm-2023-3 2–3]]
+
 ### Arbeit und Beruf
 Menschen arbeiten, um Geld zu verdienen, anderen zu helfen und sich selbst zu verwirklichen. Es gibt **Berufe** in der **Landwirtschaft**, **Handwerk**, **Industrie**, **Dienstleistung**, **Verwaltung**, **Gesundheit**, **Bildung**, **Technik**, **Kunst**.
 
@@ -30,7 +32,7 @@ Berufe sind **für alle offen**: Es gibt Erzieher und Ingenieurinnen, Pilotinnen
 Manche Menschen haben **keine Arbeit** (Arbeitslosigkeit). Es gibt **soziale Sicherung** (Arbeitslosengeld, Bürgergeld). Sachsen-Anhalt nennt ausdrücklich, auch über die Folgen von Erwerbslosigkeit zu sprechen – sensibel, weil Familien in der Klasse betroffen sein können. Kinder sollen Familien nicht bewerten.
 
 ### Berufe im Wandel
-Früher: Bergmann, Köhler, Schmied. Heute: Informatiker, Windkrafttechniker. **Digitalisierung** und **Klimawandel** verändern Berufe.
+Früher: Bergmann, Köhler, Schmied. Heute: Informatiker, Windkrafttechniker. **Digitalisierung** und **Klimawandel** verändern Berufe. Unter **„New Work“** versteht man eine Arbeitswelt mit neuen Arbeitsmethoden, veränderten Teamstrukturen, flachen Hierarchien und einem klaren Akzent auf der Sinnhaftigkeit der Arbeit; viele Kinder werden später in Berufen arbeiten, die wir heute noch nicht kennen. [[gsm-2023-3 13]]
 
 ### Beispiel Landwirtschaft [[laf 18, 53, 65, 85]]
 Landwirtinnen und Landwirte von heute müssen vieles können: sich mit Betriebswirtschaft auskennen, rechtliche Vorschriften und Förderrichtlinien verstehen, über moderne Computertechniken für Anbau und Fütterung Bescheid wissen und ein Gespür für Marketing haben. Ein Drittel aller Landwirtinnen und Landwirte leben nicht mehr von Viehzucht und Pflanzenanbau allein. Sie vermarkten selbst erzeugte Waren wie Marmelade, Käse oder Wurst in eigenen Hofläden, betreiben eine Biogasanlage oder bieten Urlaub auf dem Bauernhof an.
@@ -50,6 +52,13 @@ Mehr: [Landwirtschaft und Bauernhof](#/thema/sachunterricht/landwirtschaft).
 ![Bauhelm und Werkzeuge](sachunterricht/berufe.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Alles Arbeit oder was?!** (Kl. 3–4): Mit dem Wimmelbuch von Mieke Scheier gehen die Kinder Fragen nach wie „Was ist eigentlich ein Büro?“, „Was ist gerecht?“ oder „Was bedeutet blaumachen?“ und untersuchen Redewendungen rund um Arbeit. [[gsm-2023-3 6–8]]
+- **Systemrelevante Berufe auf dem Prüfstand** (Kl. 3–4): Nach einem Interview mit einer Person zu ihrem Beruf klären die Kinder den Begriff „Gesellschaft“, führen Gedankenexperimente durch („Stelle dir vor, es gibt keine Polizei mehr. Was würde dann passieren?“), sammeln und gruppieren wichtige Berufe und begründen ihre Einschätzung. [[gsm-2023-3 20–21]]
+- **Berufe in unserem Viertel** (Kl. 3–4): Die Kinder besuchen Betriebe der Umgebung, führen Interviews, ordnen ihre Stichworte zu einem Schreibplan und verfassen informierende Texte über die Berufsbilder. [[gsm-2023-3 25–26]]
+- **Planspiel: Das Auto der Zukunft** (Kl. 3–4): Teams arbeiten wie in der „New Work“ eigenverantwortlich mit festen Rollen und regelmäßigen Absprachen an einem gemeinsamen Projekt und reflektieren danach ihre Teamarbeit. [[gsm-2023-3 13–15]]
+
+### Weitere Ideen
 - **Berufe-Raten** mit Pantomime.
 - **Eltern-Berufe-Woche.**
 - **Betriebserkundung** (Bäckerei, Feuerwehr, Werkstatt).

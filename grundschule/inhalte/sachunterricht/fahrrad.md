@@ -48,6 +48,10 @@ Radfahren **fördert** Gesundheit, **spart Energie**, schont Umwelt. Sichere Rad
 Ein rohes Ei in einen „Helm“ aus Styropor- oder Schaumstoffschale packen und aus 1 m Höhe fallen lassen. Ein zweites Ei ohne Schutz. Vergleiche.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Werkstatt Mechanik am Fahrrad** (Kl. 3–4, begleitend zur Fahrradausbildung): In vier Einheiten erkunden die Kinder die eigene Kraft, Zahnrad und Getriebe, Drehrichtungen und das Kettengetriebe mit seiner Drehgeschwindigkeit – ausgehend vom Fahrradritzel. [[gsm-2023-6 26–27]]
+
+### Weitere Ideen
 - **Fahrradparcours** auf dem Schulhof.
 - **Jugendverkehrsschule** mit der Polizei.
 - **Fahrrad-Check-Tag** mit Fahrradwerkstatt.

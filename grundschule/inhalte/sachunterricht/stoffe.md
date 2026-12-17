@@ -25,7 +25,7 @@ Formbarkeit (Knete), **Elastizität** (Gummiband springt zurück), **Festigkeit*
 **Natürlich:** Holz, Wolle, Baumwolle, Leder, Stein, Ton. **Künstlich hergestellt:** Kunststoff, Glas, Beton, Papier (aus Holz), Metalllegierungen. Kunststoffe werden aus **Erdöl** hergestellt; sie sind langlebig, aber belasten die Umwelt (Mikroplastik).
 
 ### Stoffe verändern sich
-Beim **Lösen** verschwinden Zucker oder Salz im Wasser (sie sind noch da: Verdunsten lässt Salz zurück). **Schmelzen/Erstarren** (Wachs, Schokolade, Eis), **Rosten** bei Eisen, **Verbrennen**, **Backen** (Teig wird Brot). Manche Veränderungen sind umkehrbar, andere nicht.
+Beim **Lösen** verschwinden Zucker oder Salz im Wasser (sie sind noch da: Verdunsten lässt Salz zurück). **Schmelzen/Erstarren** (Wachs, Schokolade, Eis), **Rosten** bei Eisen, **Verbrennen**, **Backen** (Teig wird Brot). Manche Veränderungen sind umkehrbar, andere nicht. Beim Verbrennen erfahren die Kinder, dass der Ausgangsstoff nicht erhalten bleibt und neue Stoffe entstehen. [[gsm-2023-6 3]] Dahinter steht eine Grundidee, die schon Erstklässler ansatzweise verstehen können: Alles – Festes, Flüssiges, Gasförmiges – besteht aus kleinsten Teilchen, die stets erhalten bleiben; auf der Welt geht nichts verloren. Der Perspektivrahmen Sachunterricht schlägt dafür ein einfaches Teilchenmodell vor. [[gsm-2023-6 7–8]]
 
 ### Gemische trennen
 Sieben, Filtern, Sortieren mit Magnet, Verdunsten und Absetzenlassen trennen Gemische (Sand-Salz-Wasser, Kies-Sand, Eisen-Sand).
@@ -53,6 +53,12 @@ Salzwasser in eine flache Schale geben und auf die Heizung stellen. Nach einigen
 Sand und Salz mischen, in Wasser lösen, filtern (Sand bleibt im Filter), Wasser verdunsten (Salz bleibt zurück).
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Unsichtbarem mit Teilchenmodellen begegnen** (Kl. 1–4): Steckblumen dienen als kindgerechtes Teilchenmodell; die Kinder bauen ein „Kerzenmodell“ und spielen nach, wie beim Verbrennen aus Wachs und Sauerstoff aus der Luft neue Stoffe werden – und sprechen über Möglichkeiten und Grenzen von Modellen. [[gsm-2023-6 7–9]]
+- **Bleibt das Gewicht beim Schmelzen gleich?** siehe [Wasser – Zustandsformen und Wasserkreislauf](#/thema/sachunterricht/wasser). [[gsm-2023-6 21]]
+- **Dem Mikroplastik auf der Spur:** siehe [Müll trennen, vermeiden und recyceln](#/thema/sachunterricht/muell). [[gsm-2023-5 42]]
+
+### Weitere Ideen
 - **Materialkiste** mit Proben zum Fühlen und Testen.
 - **Forscherprotokoll:** Vermutung – Versuch – Ergebnis. Eigenschaften testen und in Tabelle eintragen.
 - **Gegenstände-Detektive:** Aus welchem Material besteht das Klassenzimmer?

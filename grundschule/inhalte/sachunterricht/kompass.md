@@ -42,6 +42,10 @@ Einen Stab senkrecht in die Erde stecken und jede Stunde die Schattenspitze mark
 Kompass auf Tisch legen, Magnete und Eisen annähern: Die Nadel weicht ab. Kinder erkennen Störeinflüsse.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Himmelsrichtungen im Klassenzimmer** (Kl. 3–4): Mit dem Kompass die Himmelsrichtungen bestimmen und im Raum markieren, über mehrere Tage notieren, wo die Sonne zu verschiedenen Tageszeiten bei gleicher Blickrichtung aus dem Fenster steht, und sich dann nach Anweisungen bewegen („Gehe vier Schritte nach Norden und dann zwei nach Osten.“) – später mit Nebenhimmelsrichtungen. [[gsm-2021-6 11]]
+
+### Weitere Ideen
 - **Kompass-Rallye** auf dem Schulhof.
 - **Windrose** auf den Boden malen.
 - **Orientierungswanderung mit Karte und Kompass.**

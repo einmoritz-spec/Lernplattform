@@ -122,6 +122,7 @@ Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt;
 - **Sachensucher-Tour** (Schulbeginn): „Finde Sachen im Schulhaus, bei denen man schnell sieht, wie viele es sind“ – mit einer Mengenlupe oder der Tablet-Kamera; die gefundenen Mengen mit Klebezetteln markieren und im Museumsrundgang erklären, warum man sie schnell sieht. Variante: Sachen finden, bei denen man ganz sicher ist, dass es 10 (oder 5, 50, 100) Objekte sind. [[gsm-2024-4 11–12]]
 - **Welche Aufgaben siehst du?** Zu einem Punktemuster schreibt jedes Kind seine Aufgaben auf je einen Zettel (Ich-Phase); im Austausch werden die Zettel sortiert und die gefundenen Strukturen eingekreist oder farbig markiert („Ich sehe in der Mitte eine Würfel-Fünf, so schräg, und dann noch einen Punkt oben und einen unten.“). [[gsm-2023-2 6]]
 - **Zahlen sind überall:** Zahlen im Alltag (Küche, Kinderzimmer, Hauswände) sammeln und ihre Funktion besprechen: Eine Eins an der Hauswand bedeutet etwas anderes als eine Eins bei einer Klassenarbeit. [[gsm-2021-5 9]]
+- **MahikoKids-Lernvideos:** Aktivierende Lernvideos der Seite Mahiko (Mathehilfe kompakt) erklären Kindern Inhalte und Übungsideen zur Arithmetik – im Präsenz- wie im Distanzunterricht. [[gsm-2022-5 51]]
 
 ### Weitere Ideen
 - **Blitzblick-Rituale:** Punktebilder kurz zeigen (1–2 Sekunden), Kinder nennen die Anzahl und erklären, wie sie sie gesehen haben. [[ohne Beleg]]

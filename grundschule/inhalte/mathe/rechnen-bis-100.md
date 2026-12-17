@@ -92,6 +92,9 @@ Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überp
 - Rechenwege anderer nachvollziehen und auf weitere Aufgaben übertragen (z. B. „Rechne wie…“); Rechenwege auf verschiedene Weisen darstellen (z. B. am Rechenstrich, mit Würfelmaterial und der Punkt-Strich-Darstellung); passende bildliche Darstellungen oder Rechengeschichten entwickeln. [[pkaw100ha 1]]
 - **Standortbestimmung „Halbschriftliche Subtraktion“** vor Beginn der Unterrichtsreihe. [[mat pkahss:1]]
 
+### Aus dem Grundschulmagazin
+- **Grundvorstellungen vernetzen:** Plus und Minus werden von Anfang an zwischen Handlung, Bild, Symbol und Sprache übersetzt – mit Rechentheater und Daumenkino für dynamische und Bildern für statische Situationen; mehr unter [Einspluseins](#/thema/mathe/einspluseins). [[gsm-2023-2 11–12]]
+
 ### Weitere Ideen
 - **Rechenwege-Galerie:** Eine Aufgabe, viele Lösungswege – Kinder hängen ihre Rechenstriche aus und vergleichen. [[ohne Beleg]]
 - **Einkaufen bis 1 €:** Mit Spielgeld und Preisschildern bis 100 ct rechnen. [[ohne Beleg]]

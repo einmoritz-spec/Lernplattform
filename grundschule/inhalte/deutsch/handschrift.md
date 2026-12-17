@@ -47,6 +47,8 @@ Auch im digitalen Zeitalter bleibt die Handschrift wichtig: Sie fördert **Gedä
 - **Lupenblick auf die eigene Schrift:** Die Kinder untersuchen eine eigene Schriftprobe (z. B. einen Abschreibtext) mit einem Raster, erkennen Problemstellen und setzen sich eigene Ziele. [[gsm-2024-5 13]]
 - **Schreib-Atelier:** Stationen zu Schreibgeschwindigkeit, Schreibdruck, Sitzhaltung und passendem Stift machen den Kindern ihr eigenes Schriftverhalten bewusst. [[gsm-2024-5 13]]
 - **Yoga für Finger und Hände:** Hand- und Fingergesten (Mudras) aus der Yoga-Praxis unterstützen Feinmotorik und Konzentration. [[gsm-2024-5 7]]
+- **Schreiben wie im Mittelalter** (Kl. 2–4): In der „klösterlichen Schreibstube“ erproben die Kinder alte Beschreibstoffe und die Karolingische Minuskel. [[gsm-2024-6 11–12]]
+- **Fingerfitness vor dem Schreiben** (Praxisblog): Ein- bis zweiminütiges Ritual mit Piano spielen auf dem Tisch, Fingergruß, Kneten, Perlen fädeln oder Schreiben in der Luft; dazu Wellen, Schleifen und Spiralen zur Musik. Schwierige Verbindungen („en“, „ch“, „sch“) werden spielerisch automatisiert: Wie viele „en“ schaffst du in 20 Sekunden? [[gsm-2026-2 55]]
 
 ### Weitere Ideen
 - **Schwungübungen mit Musik:** Wellen, Girlanden, Kreise mit Fingern oder Stiften zu Musik.

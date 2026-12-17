@@ -89,6 +89,9 @@ Hörverständnis ist Teil der **Lesekompetenz**: Wer Geschichten gut verstehen k
 
 ### Aus dem Grundschulmagazin
 - **Ohrenmassage als Zuhör-Ritual:** Ohrläppchen massieren und Ohrmuschel ausstreichen – das Ritual zeigt an, dass jetzt ganz besonders gut zugehört wird; danach folgt ein Hörtext mit den eingeführten Zuhörstrategien. [[gsm-2023-1 7]]
+- **Hörspurgeschichten mit dem iPad** (Kl. 1–4): Eine Geschichte wird in „Häppchen“ gehört; die Kinder achten auf Signalwörter, entnehmen Hinweise und ziehen daraus Schlüsse – ideal, um verstehendes Zuhören anzubahnen. [[gsm-2022-3 51]]
+- **Die Teufelskicker – Zuhörheft** (Kl. 3–4): Zur ersten Folge des Fußball-Hörspiels bearbeiten die Kinder ein Zuhörheft und verbinden Zuhören mit literarischem Lernen. [[gsm-2024-3 39]]
+- **Mündliche Sprachförderung von Anfang an:** Für Kinder mit geringer Sprachkompetenz zeigt der Beitrag Fördermöglichkeiten zu Hören, Sprechen und Zuhören – den Grundlagen, um sich auf Unterricht in allen Fächern einlassen zu können. [[gsm-2025-5 51]]
 
 ### Weitere Ideen
 - **Geräusche-Memory und -Raten:** Geräusche aufnehmen und zuordnen. [[ohne Beleg]]

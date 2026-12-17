@@ -131,6 +131,9 @@ gruppe: Aufstriche und Dips
 - **Einheit 5:** Tischmanieren [[mat fdk:23]], Tisch decken und Serviette falten [[mat fdk:24]], Büfett.
 - **Abschluss:** Selbsteinschätzung wiederholen, Ernährungsführerschein überreichen [[mat efa:1]].
 
+### Aus dem Grundschulmagazin
+- **Vom Video zum Rezept** (Kl. 2–4): Die Lehrkraft zeigt ein selbst gedrehtes Rezept-Tutorial (z. B. Waffeln, Pfannkuchen) – anders als Bildfolgen zeigt es jeden Arbeitsschritt eindeutig, und jedes Kind kann im eigenen Tempo zurückspulen. Die Kinder schreiben daraus eine Vorgangsbeschreibung (Kriterien per Placemat, Checkliste, Schreibkonferenz), drehen eigene Tutorials und kochen oder backen zum Schluss. [[gsm-2021-6 58]]
+
 ## Spiele und Methoden
 - **Lügengeschichten:** Aussagen über Kater Cook prüfen – was stimmt, was nicht? [[mat fdk:23]]
 - **Wer ist der echte Kater Cook?** Unterschiede finden. [[mat fdk:6]]

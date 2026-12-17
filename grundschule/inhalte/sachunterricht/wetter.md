@@ -54,6 +54,11 @@ Strohhalm mit Pfeilspitze und Schwanzflosse aus Pappe auf eine Stecknadel in ein
 Warmes Wasser ins Glas, Eiswürfel auf Teller darauflegen, Wasserdampf kondensiert: kleine „Wolke“. Zeigt Verdunsten, Abkühlen, Kondensieren.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Virtuelles Klassenzimmer Klimawandel** (Kl. 3–4): Vier Einheiten – Wetter und Klima, Ursachen, Folgen (mit Versuch zum steigenden Meeresspiegel) und nachhaltiges Verhalten; Vorwissen per Fragebogen vorher und nachher, zum Abschluss ein Umweltschützer-Heft für zu Hause. [[gsm-2022-6 32–34]]
+- **Wetterfrösche vor dem Greenscreen** (Kl. 2–4): Die Kinder stellen sich mit der App Green Screen by Do Ink mitten ins Gewitter, in den Schneesturm oder Regenschauer und erklären als kleine Meteorologen Wetterphänomene und passendes Verhalten. [[gsm-2025-6 22–23]]
+
+### Weitere Ideen
 - **Schulwetterstation mit Thermometer, Regenmesser, Windfahne:** Täglich messen und protokollieren.
 - **Wetterbericht selbst moderieren:** Wetterkarte, Symbole, Vorhersage.
 - **Wetterkalender über einen Monat mit Diagramm (Mathematik).**

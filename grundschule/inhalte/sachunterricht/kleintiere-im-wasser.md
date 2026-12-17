@@ -70,6 +70,8 @@ Wasserbewohner holen sich Sauerstoff auf sehr verschiedene Weise. Das Buch nennt
 
 [[tpw 15]] [[tpw 170–173]] [[tpw 210–241]]
 
+Warum Tracheen? Sehr kleine Tiere brauchen keinen eigenen Blutkreislauf, um den Sauerstoff zu verteilen: Er gelangt über ein fein verästeltes Netz röhrenförmiger Kanäle (Tracheen) direkt in die Zellen. Luftlebende Insekten nehmen ihn über Öffnungen (Stigmen) auf; unter Wasser diffundiert der gelöste Sauerstoff über dünnwandige Tracheenkiemen in das System – durch Bewegen der Kiemen gelingt das auch in sauerstoffärmerem Wasser. [[gsm-2026-3 16]]
+
 Dass kaltes, schnell fließendes Wasser mehr Sauerstoff enthält als warmes, steht im Thema [Wasser](#/thema/sachunterricht/wasser). [[tpw 8–9]] Steinfliegenlarven der Gattung Isoperla kommen laut Buch nur in sauberen, sauerstoffreichen Fließgewässern vor. [[tpw 222–223]]
 
 ### Leben auf der Wasseroberfläche

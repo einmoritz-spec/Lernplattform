@@ -36,6 +36,11 @@ Wie hat sich der Ort verändert? Wachsende Stadt, schrumpfendes Dorf, Strukturwa
 ![Burg](sachunterricht/burg.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Historische Geheimnisse – Actionbound-Rallye** (Kl. 2–4): Mit der App Actionbound erkunden die Kinder ihren Ort, lösen digital angezeigte Aufgaben und erstellen Fotos, Audios und Videos; der Beitrag erklärt Schritt für Schritt, wie man eine Rallye anlegt. [[gsm-2024-6 24–25]]
+- **„Es stand einst eine Burg …“** (Kl. 3–4): Eine Burgruine in der Umgebung wird wie von Archäologen erforscht – vom ersten Eindruck über Funde bis zum Forschungskongress. [[gsm-2024-6 6–8]]
+
+### Weitere Ideen
 - **Heimatmuseum** oder Archiv besuchen.
 - **Ortsrallye** mit Fotos.
 - **Zeitleiste** der Ortsgeschichte im Flur.

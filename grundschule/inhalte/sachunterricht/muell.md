@@ -34,7 +34,7 @@ Die **5 R**: Refuse (ablehnen), Reduce (reduzieren), Reuse (wiederverwenden), Re
 - Mehr: [Trinken](#/thema/sachunterricht/trinken), [Saison, Region und Klima](#/thema/sachunterricht/saison-region).
 
 ### Müll und Umwelt
-Müll in der Natur (Plastik, Zigaretten) braucht **sehr lange**, bis er zerfällt (Plastikflasche Jahrhunderte). **Meeresplastik** gefährdet Tiere. **Mikroplastik** gelangt in die Nahrungskette.
+Müll in der Natur (Plastik, Zigaretten) braucht **sehr lange**, bis er zerfällt (Plastikflasche Jahrhunderte). **Meeresplastik** gefährdet Tiere. **Mikroplastik** gelangt in die Nahrungskette: Synthetische Kleidung (z. B. beim Waschen eines Fleecepullovers), Reifenabrieb, Feinstaub und Kosmetik spülen kleine Plastikteilchen in die Kanalisation; die Kläranlage filtert sie nicht, sodass sie über Flüsse und Seen ins Meer gelangen. Dort nehmen Meereslebewesen sie auf – und über die Nahrungskette wirken sie auch auf den Menschen. [[gsm-2023-5 42–43]] Kunststoffabfall lässt sich verringern, indem Kunststoff im Kreislauf geführt (Recycling, Wiederverwendung) oder durch andere Stoffe ersetzt wird. [[gsm-2022-6 26]]
 
 ### Müll weltweit
 Müllexporte, Müll in Entwicklungsländern, Wegwerfkultur. Kinder lernen, dass Konsumverhalten **globale Folgen** hat.
@@ -59,6 +59,11 @@ Verschiedene Stoffe (Apfelschale, Blätter, Papier, Plastik, Alu) in Gläsern mi
 Eine Woche Klassenmüll wiegen und sortieren; Diagramm erstellen.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **„Ich mach mit“-Projektwoche Kunststoff** (Kl. 3–4): Nach einer Bilderserie zu Müllmengen und Meeresverschmutzung entwickeln die Kinder eigene Fragen; Expertenteams halten Vorträge (z. B. Was ist Mikroplastik? Wie gelangt Plastik ins Meer? Warum fressen Tiere Plastik?), es folgen Versuche wie „Wie viel Erdöl steckt in einer Plastiktüte?“, ein Kunststofftagebuch und eigene Handlungsalternativen. [[gsm-2022-6 26–27]]
+- **Dem Mikroplastik auf der Spur** (Kl. 3–4): Mit einem E-Book und der Leitfigur Ida verfolgen die Kinder den Weg des Mikroplastiks vom Fleecepullover durch die Reinigungsstufen der Kläranlage bis in den Wasserkreislauf und halten ihr Wissen auf einer Wissenslandkarte fest. [[gsm-2023-5 42–43]]
+
+### Weitere Ideen
 - **Müllsammelaktion** rund um die Schule.
 - **Recyclinghof** besuchen.
 - **Upcycling-Werkstatt:** Neues aus Altem (Flaschen-Blumentöpfe, Dosen-Stiftehalter).

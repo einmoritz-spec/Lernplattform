@@ -36,6 +36,10 @@ Kinder können selbst **produzieren**: Foto, Film, Hörspiel, Zeitung. So verste
 ![Tablet](sachunterricht/tablet.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Auf dem Weg zum Faktencheck** (Kl. 3–4): Ein irritierender Text („Papierfresserlein“) wird Schritt für Schritt auf seinen Wahrheitsgehalt geprüft – vom Unterschied zwischen Märchen und Fake News bis zur Gestaltung des Textes. [[gsm-2022-4 52]]
+
+### Weitere Ideen
 - **Medientagebuch mit Auswertung als Diagramm (Mathematik).**
 - **Medienwerkstatt:** eigene Zeitung oder Radiosendung. Hörspiel, Film, Fotogeschichte.
 - **Klassenzeitung gestalten.**

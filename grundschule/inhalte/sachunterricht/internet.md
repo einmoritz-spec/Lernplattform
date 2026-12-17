@@ -28,6 +28,8 @@ Das Internet speichert Spuren; **nichts ist ganz privat**.
 - **Keine Fremden** aus dem Netz treffen
 - Bei unangenehmen Nachrichten oder Inhalten: nicht antworten, Screenshot, Erwachsenen zeigen
 
+**Cybergrooming** ist das gezielte Ansprechen von Kindern durch Erwachsene im Internet mit dem Ziel, sexuelle Kontakte anzubahnen. Täter nutzen für den ersten Kontakt Plattformen wie TikTok, Instagram oder Online-Spiele mit Chat, wechseln dann auf private Messenger und geben sich oft selbst als Kinder, Jugendliche oder verständnisvolle Erwachsene aus. Schon die Anbahnung ist strafbar. Anzeichen bei Kindern können Geheimnistuerei über ihre Online-Aktivitäten, Rückzug oder verstärkte Handynutzung und neue „Freunde“ sein, die sie nicht kennen. Prävention heißt offen über Gefahren sprechen – ohne medienpessimistische Haltung, auch die positiven Seiten der Medienwelt gehören dazu. [[gsm-2025-3 24–25]]
+
 ### Datenschutz
 Daten sind **wertvoll** (Werbung, Profile). **Einwilligung** bei Apps, Cookies. **Recht am eigenen Bild**: Fotos anderer nur mit Erlaubnis. Messenger-Regeln: Altersgrenzen (WhatsApp ab 13, TikTok ab 13) beachten.
 
@@ -48,6 +50,11 @@ Quellen vergleichen, **Absender** ansehen, **Datum**, **Beweisbild**. Künstlich
 ![Internet und Sicherheit](sachunterricht/internet.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Stark gegen sexuellen Missbrauch im Netz** (Kl. 2–4): Mit altersgerechten Beispielgeschichten lernen die Kinder Warnsignale in Online-Chats zu erkennen, sich zu schützen und Hilfe zu holen. [[gsm-2025-3 24–25]]
+- **PrimarWebQuest** (Kl. 2–4): In einer projektorientierten Einheit verarbeiten die Kinder vorausgewählte Informationen aus verschiedenen Internetquellen und präsentieren ihre Ergebnisse. [[gsm-2023-1 32]]
+
+### Weitere Ideen
 - **Internet-Führerschein** (z. B. Internet-ABC).
 - **Passwort-Wettbewerb:** Wer erfindet den besten Merksatz? Starke Passwörter.
 - **Chat-Regeln** als Klassenplakat.

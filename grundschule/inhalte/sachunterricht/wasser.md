@@ -9,6 +9,9 @@ buch: tpw 5–9
 schlagworte: Wasser, Eis, Wasserdampf, fest, flüssig, gasförmig, schmelzen, gefrieren, verdunsten, kondensieren, Wasserkreislauf, Trinkwasser, Kläranlage, Talsperre, Wasser sparen
 ---
 ## Sachinfo
+### Wasser ist Leben
+Leben entstand im Wasser: Im Ur-Ozean entwickelten sich die Cyanobakterien, die Sauerstoff produzieren konnten; danach fand Leben 3,5 Milliarden Jahre lang ausschließlich im Wasser statt. Sucht man im Universum nach Leben, sucht man zuerst nach Wasser. Der Mensch besteht zu etwa 60 % aus Wasser und kann ohne Wasser nur wenige Tage überleben. Sauberes Wasser ist klar, farb-, geruch- und geschmacklos. [[gsm-2026-3 2–3]]
+
 ### Wasser in drei Zuständen
 Wasser kommt in drei Zuständen vor:
 - **fest:** Eis
@@ -45,7 +48,7 @@ Sonne erwärmt Wasser: **Verdunsten** → Wasserdampf steigt auf → **Kondensie
 **Trinkwasser** kommt aus **Grundwasser, Quellwasser** oder **Talsperren** (z. B. Rappbodetalsperre im Harz, Ohratalsperre in Thüringen) und wird im **Wasserwerk** aufbereitet und **streng kontrolliert**. Abwasser fließt über die **Kanalisation** in die **Kläranlage** und wird dort gereinigt. Wasser ist kostbar: Ein Mensch in Deutschland verbraucht etwa 125 Liter pro Tag. **Wasser sparen**: Hahn zudrehen, Dusche statt Wanne, Regenwasser nutzen. Woher Trink- und Mineralwasser kommen und warum Wasser der beste Durstlöscher ist, zeigt das Thema [Trinken – clevere Durstlöscher](#/thema/sachunterricht/trinken).
 
 ### Wasser weltweit
-Nicht überall gibt es sauberes Wasser. Etwa **2 Milliarden Menschen** haben keinen sicheren Zugang zu Trinkwasser. Die UN hat den Zugang zu Wasser als Menschenrecht anerkannt. Thema: **Wasserverbrauch**, **virtuelles Wasser** (wie viel Wasser steckt in einem T-Shirt?).
+Nicht überall gibt es sauberes Wasser. Etwa **2 Milliarden Menschen** haben keinen sicheren Zugang zu Trinkwasser. Die UN hat den Zugang zu Wasser als Menschenrecht anerkannt. Thema: **Wasserverbrauch**, **virtuelles Wasser** (wie viel Wasser steckt in einem T-Shirt?). Virtuelles Wasser ist die Wassermenge, die insgesamt in allen Schritten der Herstellung eines Produkts verbraucht wurde (Konzept von John Anthony Allan). Besonders problematisch sind wasserintensive Produkte aus trockenen Regionen, in denen Wasser knapp ist – auch digitale Angebote wie Künstliche Intelligenz benötigen große Wassermengen. [[gsm-2026-3 11]]
 
 ### Eigenschaften von Wasser
 Wasser löst viele Stoffe (Salz, Zucker), hat **Oberflächenspannung** (Wasserläufer), steigt in **Kapillaren** (Pflanzenwurzel), passt sich der Form an.
@@ -81,7 +84,7 @@ Faustregel: Fische, die kaltes Wasser bevorzugen, brauchen mehr Sauerstoff als F
 Wie Wasser als Lebensraum genutzt wird, zeigt das Thema [Lebensraum Gewässer](#/thema/sachunterricht/gewaesser).
 
 ## Typische Fehler
-- Wasser „verschwindet“ beim Verdunsten.
+- Wasser „verschwindet“ beim Verdunsten. Kinder meinen oft, Wasser verschwinde beim Verdunsten und sei beim Kondensieren „plötzlich wieder da“ – der unsichtbare Wasserdampf in der Luft spielt in ihrer Erklärung keine Rolle. Ebenso glauben viele, Eis verändere beim Schmelzen sein Gewicht; tatsächlich bleibt die Masse beim Wechsel des Aggregatzustands gleich. [[gsm-2023-6 20–21]]
 - Die weiße Wolke über dem Kochtopf sei Wasserdampf (es sind Tröpfchen).
 - „Eis ist schwerer, weil es hart ist“ oder „Eis schwimmt, weil es Luft enthält“: Eis hat eine geringere Dichte als Wasser.
 - Das kälteste Wasser sinke immer ganz nach unten: Am dichtesten ist Wasser bei 4 °C, deshalb liegt es im Winter am Seegrund, das noch kältere Wasser und das Eis oben.
@@ -112,6 +115,15 @@ Eiswürfel in eine Schale, Wasser in eine Schale, Wasser in den Kühlschrank ste
 Schmutziges Wasser durch Kaffeefilter, Sand, Kies filtern; sauber aussehendes Wasser ist trotzdem nicht Trinkwasser (Keime). Nur zum Versuch, nie trinken!
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Bleibt das Gewicht beim Schmelzen gleich?** (Kl. 3–4): Jedes Kind notiert seine Vermutung zum Eisglas, die Gruppen diskutieren einen Concept Cartoon, planen selbst ein Experiment und prüfen es mit der Waage – so wird erfahrbar, dass „auf der Welt nichts verloren geht“. [[gsm-2023-6 21]]
+- **Kurzfilm zum Wasserkreislauf** (Kl. 3–4): In vier Phasen – Vorarbeiten, Planung, Dreh in Legetechnik, Überarbeitung – entsteht ein eigener Sachfilm. [[gsm-2025-6 16–17]]
+- **Wasser global** (Kl. 3–4): Bausteine zu sauberem Wasser für alle, Wasserverbrauch im Alltag, virtuellem Wasser, Wasser im Frühstück, Wasserknappheit und dem eigenen Wasser-Fußabdruck – mit Infografiken. [[gsm-2026-3 31–33]]
+- **Durstige Daten** (Kl. 3–4): Ein Mystery macht versteckte Umweltkosten sichtbar – vom virtuellen Wasser in Lebensmitteln und Kleidung bis zum Wasserverbrauch von Künstlicher Intelligenz. [[gsm-2026-3 11–12]]
+- **Wasserknappheit in Chile** (E-Book, Kl. 3–4): Ein interaktives E-Book zeigt am Beispiel Chiles Relevanz und Verbrauch von Wasser und virtuelles Wasser – zum geografischen Lernen und für eine Bildung für nachhaltige Entwicklung. [[gsm-2022-6 51–52]]
+- **Wasser im Schullandheim:** Vom Wasserspielplatz planen über Versickerungsversuche bis zu selbst gebauten Booten – vielperspektivische Zugänge am außerschulischen Lernort. [[gsm-2026-3 7–8]]
+
+### Weitere Ideen
 - **Wasserwerk oder Kläranlage** besuchen.
 - **Wasser-Tagebuch:** Verbrauch einer Familie schätzen. Wo benutze ich Wasser am Tag?
 - **Wasser sparen:** Wasseruhr ablesen, Verbrauch vergleichen.

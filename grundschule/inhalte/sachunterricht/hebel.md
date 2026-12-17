@@ -46,6 +46,10 @@ Mit der Hand, dann mit dem Nussknacker: Wo braucht man weniger Kraft?
 Stift als Drehpunkt, Lineal als Hebel; ein Buch mit dem Finger anheben, den Drehpunkt näher oder weiter zur Last stellen, Kraft spüren.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Werkstatt Mechanik am Fahrrad** (Kl. 3–4, begleitend zur Fahrradausbildung): In vier Einheiten erkunden die Kinder die eigene Kraft, Zahnrad und Getriebe, Drehrichtungen und das Kettengetriebe mit seiner Drehgeschwindigkeit – ausgehend vom Fahrradritzel. [[gsm-2023-6 26–27]]
+
+### Weitere Ideen
 - **Werkzeugkiste** untersuchen.
 - **Spielplatzbesuch:** Wippe, Rutsche (schiefe Ebene). Wippe, Schaukel, Karussell.
 - **Wippe selbst bauen.**

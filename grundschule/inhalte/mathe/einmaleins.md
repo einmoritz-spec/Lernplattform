@@ -107,6 +107,9 @@ Wenn man die Reihen in der Hundertertafel farbig markiert, entstehen **Muster**:
 - **Mal-Bus:** Auf dem Bus ist eine Tabelle aufgemalt. „Am äußeren Rand stehen Zahlen. Diese Zahlen musst du multiplizieren (malnehmen). Die Ergebnisse schreibst du in die mittleren Felder.“ Die Hefte steigern sich: Es startet einfach (innen ausrechnen) [[mat mia4:2]] – Nun anders herum! (Randzahlen finden) [[mat mia4:3]] – Kreuz und quer (Zahlen innen und außen fehlen, probieren) [[mat mia4:4]] [[mat mia4:5]] – Zahlen verloren (alle acht Zahlen einsetzen) [[mat mia4:6]] – Noch mehr Zahlen verloren (eine Zahl fehlt ganz) [[mat mia4:7]]. Alle Stufen gibt es auch im Arbeitsblatt-Baustein „Mal-Bus“, jede Aufgabe mit genau einer Lösung.
 - **Mia rechnet Mal mit 2 und 4:** Reihen, Plus- und Malaufgabe zum Bild, Punktebilder, Tausch- und Nachbaraufgaben, Geteilt rechnen, Umkehraufgaben und verwandte Aufgaben im Haus. [[mat mia1:1]] [[mat mia1:2]] [[mat mia1:3]] [[mat mia1:4]] [[mat mia1:5]]
 
+### Aus dem Grundschulmagazin
+- **Lernvideos zu halbschriftlichen Malaufgaben** (Kl. 3): Die Kinder halten ihre Rechenwege am Tablet als Lernvideo fest, erklären jeden Teilschritt und tauschen sich anschließend über die entstandenen Wege aus. [[gsm-2026-2 11–13]]
+
 ### Weitere Ideen
 - **Einmaleins-Plakat:** Jede Reihe in der Hundertertafel färben – welche Muster entstehen? [[ohne Beleg]]
 - **Malwinkel:** Mit einem Papierwinkel am Hunderterpunktefeld Aufgaben abdecken. [[ohne Beleg]]

@@ -26,7 +26,7 @@ Beim Blütenbesuch sammeln Bienen **Nektar und Pollen**. Dabei bleibt Pollen am 
 Schmetterlinge durchlaufen eine **vollständige Verwandlung**: Ei – Raupe – Puppe – Schmetterling. Heuschrecken und Libellen haben eine **unvollständige Verwandlung** (Ei – Larve – fertiges Tier).
 
 ### Insektenschutz
-Insektenbestände sind stark zurückgegangen. Gründe: weniger Lebensraum und Blühflächen, Monokulturen, **Pestizide**, Licht in der Nacht. Hilfen: **Blühwiesen** und **Wildblumen** säen, weniger mähen, **Totholz** und Laub liegen lassen, **Insektenhotels** (richtig gebaut!), kein Torf, auf Gifte verzichten.
+Insektenbestände sind stark zurückgegangen. Gründe: weniger Lebensraum und Blühflächen, Monokulturen, **Pestizide**, Licht in der Nacht. Laut einer Studie ging seit 1989 die Masse der Insekten an 63 Orten in Schutzgebieten um durchschnittlich 76 % zurück. Den Bienen fehlen Nahrung (Monokulturen, unterdrückte Wildkräuter) und Nistplätze („aufgeräumte“ Gärten und Wälder, Flächenversiegelung); Insektizide, v. a. Neonikotinoide, schaden ihnen – selbst „bienenfreundliche“ Insektizide sind für die kleineren Wildbienen besonders schädlich. [[gsm-2022-6 13–14]] Hilfen: **Blühwiesen** und **Wildblumen** säen, weniger mähen, **Totholz** und Laub liegen lassen, **Insektenhotels** (richtig gebaut!), kein Torf, auf Gifte verzichten.
 
 > Spinnen (8 Beine) und Asseln sind keine Insekten.
 
@@ -70,6 +70,12 @@ Honig verschiedener Sorten verkosten (Erwachsene beachten Allergien; Kinder unte
 Raupen des Distelfalters in einer Raupenbox (Fachhandel) beobachten, Puppe und Schlupf verfolgen, Falter freilassen.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Mehr als nur Honig** (Kl. 3–4): Vorwissen per Fragebogen und Bienenzeichnung erheben, Insekten und Bienen vergleichend recherchieren, mit dem Bilderbuch „Kleine Biene Hermine, wo bist du zu Haus?“ Wild- und Honigbienen unterscheiden, eine Bienenweide ansäen und beobachten, Referate zu Wildbienen (z. B. Rote Mauerbiene, Garten-Wollbiene) halten und Gründe für das Bienensterben erarbeiten. [[gsm-2022-6 12–14]]
+- **Insektensterben in Zahlen** (Kl. 3–4, mit Mathe): Die Kinder berechnen, wie viele Insekten ein mittelgroßer Singvogel im Jahr braucht, untersuchen die Nahrung des Hausrotschwanzes und den Rückgang von Schmetterlingsarten und entwerfen zum Schluss ein insektenfreundliches Schulgelände. [[gsm-2024-2 27]]
+- **Insekten aus Draht** (Kl. 3–4, mit Kunst): Mit Lupengläsern Insekten und Spinnen suchen, bestimmen und aus verschiedenen Perspektiven zeichnen, dann aus einem einzigen Drahtstück ein Insekt formen. Ekel ist oft kulturell bedingt – faszinierende Fähigkeiten der Tiere betonen hilft, ihn in Neugier zu verwandeln. [[gsm-2026-2 40]]
+
+### Weitere Ideen
 - **Imker besuchen oder einladen:** Bienenvolk erleben (Schutzkleidung!).
 - **Insektenhotel bauen (Hartholz bohren, keine Tannenzapfen):** Richtig bauen: Löcher 2 bis 9 mm, glatt, nicht durchbohren.
 - **Raupen beobachten in einer Raupenbox (Distelfalter):** Verwandlung erleben.

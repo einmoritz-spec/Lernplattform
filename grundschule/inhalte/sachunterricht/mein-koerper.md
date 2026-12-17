@@ -26,7 +26,9 @@ Vertrauenspersonen (Eltern, Lehrkräfte, Schulsozialarbeit), **Nummer gegen Kumm
 Prävention gehört zum Bildungsauftrag. Sie braucht ein **Schutzkonzept der Schule** und Zusammenarbeit mit den Eltern; **Eltern frühzeitig informieren**. Kinder sprechen nicht immer direkt, sondern über **Andeutungen**. Bei Verdacht auf Kindeswohlgefährdung gilt das Vorgehen der Schule: nicht selbst befragen, sondern an die zuständigen Stellen wenden (Schulleitung, Jugendamt, Fachberatungsstellen) und dokumentieren.
 
 ### Sprache und Begriffe
-Kinder sollten **korrekte Begriffe** für Körperteile kennen und benutzen können; das hilft ihnen, sich verständlich zu machen. **Altersgerecht** und **ohne Angst** auf Gefahren hinweisen.
+Kinder sollten **korrekte Begriffe** für Körperteile kennen und benutzen können; das hilft ihnen, sich verständlich zu machen. Für die eigenen Geschlechtsorgane Wörter zu haben und über sie sprechen zu können, ist ein wichtiger erster Schritt – Jungen sind dabei häufig noch weniger aufgeklärt als Mädchen und trauen sich noch weniger zu fragen. [[gsm-2025-3 32]]
+
+Grundschulkinder übernehmen Beleidigungen aus dem sexuellen Bereich oft von älteren Sprachvorbildern, ohne sie inhaltlich einordnen zu können; meist geht es um Tabubruch und den Versuch, jemanden zu kränken. Sprachliche Gewalt wirkt erst, wenn das Gegenüber die Worte deutet und sich betroffen fühlt. Die Bedeutung zu klären, nimmt den Wörtern einen Teil ihrer Wirkung, reicht aber allein nicht: Empfohlen wird ein Weg über Sprachwahrnehmung, Sprachreflexion und Sprachintegration. [[gsm-2025-3 2–5]] **Altersgerecht** und **ohne Angst** auf Gefahren hinweisen.
 
 > Prävention ist Stärkung, nicht Angstmachen.
 
@@ -38,6 +40,14 @@ Kinder sollten **korrekte Begriffe** für Körperteile kennen und benutzen könn
 ![Stopp-Hand](sachunterricht/stopp.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Was wir vom NEINhorn lernen können** (Kl. 1–2): Nach dem Bilderbuch von Marc-Uwe Kling und Astrid Henn sammeln die Kinder, wann sie Nein sagen, und üben ein sanftes Nein (Gründe nennen, Alternativen anbieten) und ein hartes Nein: Zu zweit geht ein Kind auf das andere zu, das laut und deutlich Nein sagt – erst langsam, dann schnell, mit Rollenwechsel und Gespräch über die Gefühle. [[gsm-2022-3 22–23]]
+- **Was ist schön?** (Kl. 4): Die Kinder bringen Bilder von Models und Stars mit, diskutieren in Gruppen ihr Schönheitsempfinden und relativieren es in der Reflexion („Hätte eine Klasse vor 50 Jahren ähnliche Plakate erstellt?“) – ein kritischer Blick auf medial vermittelte Schönheitsideale. [[gsm-2022-3 18–19]]
+- **Ich mag meinen Körper!** (Kl. 2–4): Mit den Bausteinen „Ich mag meinen Körper“, „Das macht mich aus“ und „Das will ich und das will ich nicht“ stärken die Kinder ihren Selbstwert und merken, wie körperbezogene Worte („Du bist hässlich!“) wirken. [[gsm-2025-3 6–7]]
+- **Welche Farbe hat ein Kuss?** (Kl. 1–4): Mit dem Bilderbuch von Rocio Bonilla denken die Kinder über Vorlieben und Abneigungen nach, philosophieren und gestalten mit Farben. [[gsm-2025-3 12–13]]
+- **Schimpfwörter unter der Lupe** (Kl. 3–4): Ausgehend vom Gedicht „Der Sperling und die Schulhofkinder“ (James Krüss) sammeln die Kinder einige Tage lang Schimpfwörter vom Pausenhof, ordnen sie in Gruppen und legen sie auf einer Skala von „nicht so verletzend“ bis „sehr verletzend“ – so wird Sprache als Mittel der Kränkung bewusst. [[gsm-2025-3 5]]
+
+### Weitere Ideen
 - **Gefühlsbarometer im Klassenraum:** Täglich Stimmung anzeigen.
 - **Stopp-Spiel:** Ein Kind geht auf ein anderes zu, das Stopp sagt, wenn es reicht. Nein sagen üben, Stopp-Zeichen mit Hand.
 - **Präventionstheater an der Schule:** Professionelle Theatergruppe.

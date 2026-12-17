@@ -86,6 +86,9 @@ Verdoppeln und Halbieren sind besondere Zerlegungen in zwei gleiche Teile; nur g
 - **Spiele zur Zahlzerlegung:** bspw. Halli Galli, I sea ten, Bärenschlau.
 - **Zahlen in drei Teile zerlegen (Mathestärken):** „Zerlege die Zahl 6 (8) in drei Teile. Finde alle Möglichkeiten. Begründe, warum du alle Möglichkeiten gefunden hast.“
 
+### Aus dem Grundschulmagazin
+- **Zahlvorstellungen diagnostizieren und fördern** (Kl. 1, auch Förderbedarf): Tragfähiges Zahlverständnis heißt Grundvorstellungen aufbauen, Zahlen verschieden darstellen und die Darstellungen vernetzen sowie Zahlbeziehungen nutzen; der Beitrag zeigt Diagnose- und Förderideen, etwa mit Fingerbildern. [[gsm-2023-4 7–10]]
+
 ### Weitere Ideen
 - **Schüttelbox:** Plättchen in einer Schachtel mit Trennwand schütteln; die Ergebnisse werden in einer Strichliste gesammelt. Welche Zerlegung kommt am häufigsten? [[ohne Beleg]]
 - **Zahlenhaus-Straße:** Für jede Zahl von 2 bis 10 ein Haus an die Wand; Kinder ergänzen fehlende Stockwerke. [[ohne Beleg]]

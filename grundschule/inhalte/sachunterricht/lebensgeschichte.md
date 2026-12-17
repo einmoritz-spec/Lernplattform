@@ -32,6 +32,10 @@ Was konnte ich mit einem Jahr, drei, sechs? Kinder erkennen: **Veränderung** ge
 ![Zeitstrahl mit Lebensjahren](sachunterricht/zeitstrahl.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Mirai – Das Mädchen aus der Zukunft** (Kl. 1–4): Mit dem Anime-Film von Mamoru Hosoda denken die Kinder über ihre Familie aus der eigenen Perspektive, ihre Gefühle und sich selbst im Lauf der Zeit nach. [[gsm-2024-6 35–37]]
+
+### Weitere Ideen
 - **Ich-Buch** oder Ich-Kiste.
 - **Babyfoto-Raten** (freiwillig).
 - **Klassen-Zeitstrahl** des Schuljahrs.

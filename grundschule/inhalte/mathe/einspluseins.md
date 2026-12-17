@@ -98,12 +98,12 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 
 ### Aus dem Grundschulmagazin
 - **Rechentheater** (Kl. 1): Die Lehrkraft spielt Additions- und Subtraktionshandlungen mit Alltagsgegenständen vor (5 Stifte aus einem Mäppchen und 3 aus einem anderen zusammenlegen; von 9 Heften 5 in die Tasche packen; Geburtstagskerzen auspusten), die Kinder erzählen nach und entscheiden: Plus oder Minus? Danach spielen sich die Kinder eigene „Theaterstücke“ vor und schreiben sie als Rechengeschichten auf. [[gsm-2023-2 12]]
+- **Zahlen sind überall!** (Kl. 1): Die Kinder entdecken Zahlen in ihrer Umwelt – in der Küche, an Autos, an Hauswänden – und nutzen sie, um das kleine Einspluseins zu vertiefen und Darstellungen zu verbinden. [[gsm-2021-5 9]]
 
 ### Weitere Ideen
 - **Rechenkonferenz:** Drei Kinder erklären, wie sie 7 + 8 gerechnet haben – verdoppeln, über die 10, mit der 5. [[ohne Beleg]] [Ablauf, Rollen und Druckvorlagen](#/gestalten/klassenleben/kooperativ/mathekonferenz).
 - **Rechenschiffe:** Kinder malen Aufgaben als Rechenschiff, das Ergebnis steht auf der Fahne. [[ohne Beleg]]
 - **Tägliches Kopfrechnen:** Jeden Morgen 3 Blitzaufgaben, Fortschritte im Kopfrechenheft eintragen. [[ohne Beleg]]
-- **Rechentheater:** Kinder stellen eine Aufgabe mit Spielfiguren (Zugabe, Wegnahme, Vergleich) dar. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Kombigleichungen an der Waage** (kooperativ, ab Kl. 1): An der Tafel hängen 5 + 4 und 5 + 5 an einer Balkenwaage im Gleichgewicht – „Das ist so aber nicht richtig“. Die Kinder verändern die Terme, bis beide Seiten gleich sind. Im Spiel legen zwei bis vier Kinder ihre Ziffernkarten (1–9) offen reihum auf eine der beiden Waagschalen und entscheiden, ob addiert oder subtrahiert wird – Ziel: die Waage im Gleichgewicht halten. Am Ende dürfen zwei Karten getauscht werden. Hilfe: kleine Waagen und Steckwürfel. [[gsm-2022-2 12–13]]

@@ -55,6 +55,8 @@ Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Beg
 
 Auch Bauwerke belasten Flüsse: Wehre, Schleusen und Kraftwerke unterbrechen das Gewässer, Wanderfische kommen nicht mehr zu ihren Laichplätzen, und in Mitteleuropa gibt es keinen Fluss mehr, der von der Quelle bis zur Mündung ganz naturnah ist. [[tpw 25–26]]
 
+Süßwasser bedeckt weniger als 1 % der Erdoberfläche, beherbergt aber über 10 % aller bekannten Arten und 30 % aller Wirbeltiere. Durch Staudämme, Wasserentnahme und Verschmutzung schrumpfen Süßwasserpopulationen schneller als die aller anderen Lebensräume – medial stehen dagegen meist Insekten wie Bienen im Blick. Welche Arten besonderen Schutz brauchen, zeigt die Rote Liste der IUCN, die seit 1966 den Gefährdungsstatus von Arten beurteilt. [[gsm-2026-3 24]]
+
 Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen. [[ohne Beleg]]
 
 ### Gewässergüte anzeigen
@@ -293,6 +295,10 @@ Wasserproben von Teich und Leitungswasser in Gläsern vergleichen: Farbe, Geruch
 Kleintiere im Bach mit Kescher fangen und als **Zeigerarten** einordnen: Wer lebt hier, wie sauber ist der Bach? Grundlage ist das Saprobiensystem mit seinen Indikatorarten (Tabelle in [Bach und Fluss](#/thema/sachunterricht/bach-fluss)). [[tpw 32–33]]
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Artenvielfalt im Süßwasser** (Kl. 4): Die Kinder erstellen Steckbriefe zu Süßwassertieren, erfahren, wie Forschende Daten für die Rote Liste sammeln (und dass als ausgestorben geltende Arten manchmal wiederentdeckt werden), und überlegen, was sie als Gemeinschaft tun können. [[gsm-2026-3 24–27]]
+
+### Weitere Ideen
 - **Gewässerexkursion** mit Keschern und Becherlupen (Sicherheitsregeln!).
 - **Gewässer-Steckbrief:** Teich, Bach und Meer nach Temperatur, Strömung und Salz vergleichen.
 - **Schulteich oder Mini-Teich in der Wanne:** Kleines Biotop im Schulgarten.

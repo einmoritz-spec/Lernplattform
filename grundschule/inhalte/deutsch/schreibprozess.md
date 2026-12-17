@@ -48,6 +48,9 @@ Schreiben macht Freude, wenn Texte **Leser** haben: Klassenbuch, Ausstellung, Br
 ### Aus dem Grundschulmagazin
 - **Schreibflüssigkeit mit Wochenwörtern** (Kl. 1–2): Ca. fünf Wochenwörter (Häufigkeitswörter und möglichst lautgetreue Wörter aus dem Grundwortschatz 1/2) werden mehrmals wöchentlich in kurzen, gleichbleibenden Trainingsschritten geschrieben; eingeleitet wird mit dem Wörter-Check zum flüssigen Lesen, dessen Wortreihe die Lehrkraft täglich umstellt. [[gsm-2024-5 34–36]]
 - **Zehn-Finger-Schreiben** (ab Kl. 2): Wer flüssig auf der Tastatur schreibt, hat mehr Kapazität für die höheren Schreibprozesse; das Lernprogramm Typewriter bietet einen systematischen Lehrgang. [[gsm-2024-5 16]]
+- **Schreibzeit** (Praxisblog): Kinder, die nur das Nötigste schreiben, brauchen einen Schreibanlass, dessen Sinn und Nutzen sie einsehen; im Konzept „Schreibzeit“ von Beate Leßmann entwickeln sie eigene Texte nach ihren Bedürfnissen und Ideen. [[gsm-2025-3 55]]
+- **Ideen und Textentwürfe präsentieren** (Kl. 2): Schreibgruppen reflektieren und präsentieren, wie sie Ideen gefunden, ihren Text geplant und den ersten Entwurf geschrieben haben. [[gsm-2025-4 27]]
+- **Schreib-Warm-ups:** siehe [Kreatives Schreiben](#/thema/deutsch/kreatives-schreiben). [[gsm-2023-4 40–41]]
 
 ### Weitere Ideen
 - **Autorenstuhl:** Ein besonderer Stuhl, auf dem fertige Texte vorgelesen werden.

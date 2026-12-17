@@ -90,6 +90,7 @@ Neben **Umstell-** und **Frageprobe** helfen die **Ersatzprobe** (ein Satzglied 
 - **Erste Sätze stecken** (ab Kl. 1, auch DaZ): Steckbausteine (z. B. Duplo) stehen als Platzhalter für Satzglieder; jedes Kind steckt mit Spielzeugfiguren oder Bildkarten einen Satz nach Muster und spricht bei jedem Stein mit („Der Esel | frisst | Gras.“). Zuerst wird nur ein Baustein verändert, dann Satzglieder verschoben (Umstellprobe); das finite Verb hat eine eigene Farbe. [[gsm-2022-1 19–20]]
 - **Die große Wörterfabrik** (Kl. 1–2): Ausgehend vom Bilderbuch ordnen die Kinder Wörter den Satzfeldern zu und entdecken die Verbzweitstellung im Aussagesatz. [[gsm-2022-1 26]]
 - **So spricht Yoda** (Kl. 3–4): Die Objekt-Subjekt-Verb-Stellung in Yodas Sätzen entdecken („Jede Menge zu lernen du noch hast“), Sätze umstellen und selbst mit diesem Stilmittel spielen. [[gsm-2022-1 6]]
+- **Satz unter der Lupe** (Ritual): Regelmäßig wird ein Satz untersucht – Satzglieder, Satzarten, Wortarten –, aufbauend auf das „Wort unter der Lupe“; siehe [Rechtschreibstrategien](#/thema/deutsch/rechtschreibstrategien). [[gsm-2025-3 39–40]]
 
 ### Weitere Ideen
 - **Satzglieder-Streifen zerschneiden und umlegen:** Satz auf Streifen schreiben, schneiden, neu legen.

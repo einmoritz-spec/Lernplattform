@@ -36,7 +36,7 @@ Der Kalender zeigt, wie groß das **Angebot an heimischem Obst und Gemüse** in 
 
 ### Regional ist die gute Wahl
 **Regional** heißt: Erzeugung, Verarbeitung und Verbrauch liegen nah beieinander. Weite, klimaschädliche Transporte entfallen, und die lokale Wirtschaft wird gestärkt. Wer sieht, wie Lebensmittel wachsen und was Trockenheit, Hitze, Hagel oder Sturm für Erzeugerinnen und Erzeuger bedeuten, schätzt auch kleine, unperfekte Äpfel. [[akl 2]]
-- Deutschland **importiert etwa 80 Prozent** seines Gemüses und Obstes; nur etwa 20 Prozent des Obstangebots stammt von hier. [[ods 1]] Selbst im Sommer kommen Erdbeeren, Tomaten und Bohnen oft von weit her, obwohl sie hier wachsen.
+- Deutschland **importiert etwa 80 Prozent** seines Gemüses und Obstes; nur etwa 20 Prozent des Obstangebots stammt von hier. [[ods 1]] Selbst im Sommer kommen Erdbeeren, Tomaten und Bohnen oft von weit her, obwohl sie hier wachsen: Viele Supermärkte bieten selbst während der heimischen Saison importiertes Obst und Gemüse an, und der Anbau auf der Südhalbkugel lässt zunehmend vergessen, was wann bei uns wächst. [[gsm-2022-6 20]]
 - Jeder Transportkilometer verbraucht Energie und erzeugt Abgase. **Flugzeuge** stoßen besonders viel CO₂ aus, aber auch **LKW** quer durch Deutschland – und die **Sonderfahrt mit dem Auto** für drei Äpfel. [[akl 4]]
 - Regionale Produkte sind nicht leicht zu erkennen. Hofladen, Wochenmarkt und Erzeugerbetrieb helfen; im Supermarkt liegen regionale und importierte Möhren oft nebeneinander – genau hinschauen oder nachfragen. [[akl 2]]
 - **Faustregel:** Esst, was in der Nähe wächst, und fragt nach regionalem Obst und Gemüse. [[akl 2]]
@@ -91,6 +91,9 @@ Blinde Kostproben mit verschiedenen Sorten, Größen oder unperfekten Früchten 
 
 ### Aus der Leckerfibel [[lef 35]]
 **Das Weltreise-Spiel:** Tagelang sind manche Gemüse- und Obstarten unterwegs, bis sie auf den Tellern landen. Sie fahren mit Lastwagen, Schiffen und Zügen oder fliegen mit dem Flugzeug durch die Lüfte. Wer die weiteste „Anreise“ hatte, lässt sich leicht herausfinden: Beim Einkaufen schaut man auf der Packung oder dem Schild nach, woher das Gemüse oder Obst kommt. Zu Hause braucht man nur noch Faden und Atlas: Mit der Schnur lässt sich auf einer Landkarte abmessen, wie weit das Lebensmittel gereist ist. Leider entstehen auch auf jeder Lebensmittelreise Abgase, die schlecht für Umwelt und Klima sind. Wer etwas dagegen tun will, kauft Gemüse und Obst aus der Umgebung zur Erntezeit. Es muss nicht so weit herumgefahren werden und man verbraucht keinen Strom, um es monatelang kühl zu lagern. Das geht natürlich nur bei Arten, die auch in der Nähe wachsen.
+
+### Aus dem Grundschulmagazin
+- **Wo kommt ihr denn her? Regional bitte sehr!** (Kl. 2–4): Mit dem Reifezeitenkalender Erntemonate erforschen und als Säulendiagramm darstellen (im Winter wird kaum geerntet), Herkunftsländer von Preisschildern auf der Weltkarte markieren, die Reise der Tomate aus Tunesien und aus Deutschland vergleichen (Kühlung, Verpackung, CO₂), das eigene Einkaufsverhalten per Umfrage prüfen und Empfehlungen formulieren („Ich achte beim Einkauf auf das Etikett und wähle regionale Produkte aus.“). [[gsm-2022-6 20–21]]
 
 ## Spiele und Methoden
 - **Bewegungsquiz 1, 2, 3:** Drei Ecken im Raum, Frage und Antworten vorlesen, Kinder laufen zur passenden Ecke und begründen. [[akl 16]]

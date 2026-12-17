@@ -102,6 +102,8 @@ Die gefundenen Kombinationsmöglichkeiten für die Summe zweier Würfelzahlen we
 - **Das Händeschüttelproblem** (ab Kl. 3): „Albert, Bettina und Charlie treffen sich vor dem Klassenraum. Wie viele Händedrücke sind nötig, damit sich alle Kinder gegenseitig begrüßen können?“ Drei Kinder spielen die Begrüßung mit Namenskarten nach; danach wird mit Legematerial und eigenen Darstellungen auf sechs Kinder erweitert, Tippkarten zeigen Baumdiagramm, Skizze, Tabelle und Zeichnung. Rahmenhandlung: „Der Zahlenteufel“ von H. M. Enzensberger. [[gsm-2021-5 25–26]]
 - **Knack den Code** (Kl. 3–4): Pirat Kombinus sucht den dreistelligen Zahlencode für die Schatztruhe seines Großvaters. Mit Ziffernkärtchen legen die Kinder alle Codes, halten sie auf einem Dokumentationsblatt fest und nutzen bei Bedarf Tippkarten zum Baumdiagramm; zum Abschluss eine Schatztruhe mit Zahlenschloss und Rätselhinweisen („In der Mitte des Codes steht eine 5“). Vorübung: Sudoku. [[gsm-2022-5 34–35]]
 - **Lose, Dreiertürme und Lostöpfe:** Kombinatorische Aufgaben, aus denen Wahrscheinlichkeiten werden – siehe [Zufall und Wahrscheinlichkeit](#/thema/mathe/zufall).
+- **Knobelaufgaben für alle Kinder:** Knobelaufgaben in drei Komplexitätsstufen fördern prozessbezogene Kompetenzen – nicht nur für Leistungsstarke. [[gsm-2022-4 39]]
+- **Wie Gerhard Richter** (Kl. 3–4, mit Kunst): Farbkarten mischen und zu Rastern anordnen – erst dem Zufall überlassen, dann mit Absicht planen, Muster und Symmetrien entdecken. [[gsm-2025-2 18–19]]
 
 ### Weitere Ideen
 - **Anziehpuppen:** Papierpuppen mit Kleidung – alle Kombinationen legen. [[ohne Beleg]]

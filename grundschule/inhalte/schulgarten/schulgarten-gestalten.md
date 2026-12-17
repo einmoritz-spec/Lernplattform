@@ -64,6 +64,9 @@ Die Einbindung in die örtliche Gemeinde – Kooperation mit Betrieben, Vereinen
 ### Hochbeete und Pflanzbehälter [[lkb 71–72]]
 Hochbeete sind die größten Pflanzgefäße (Größe XL). Sie sind auch für Menschen im Rollstuhl erreichbar, stehen auf versiegelten Flächen und bringen die Pflanzen in Arbeitshöhe (Grundschulkinder etwa 0,6 m). Mehr dazu im Thema „Gärtnern ohne Garten“. [[lkb 70]]
 
+### Klassenbeete und Gartenregeln
+Neben gemeinsam genutzten Bereichen (Beerensträucher, Wiese, Kompost, Insektenhotel) sollte jede Klasse ein eigenes Beet haben, das sie bepflanzt, pflegt und aberntet – so lassen sich Lehrplanthemen wie Kartoffel, Getreide oder Frühblüher direkt beobachten. Die Kinder werden früh in Planung und Gestaltung einbezogen, damit der Garten zu *ihrem* Schulgarten wird, und vereinbaren gemeinsam Regeln: Wir betreten den Garten immer mit einem Erwachsenen. Wir pflegen unser Klassenbeet. Wir übernehmen den Gartendienst gewissenhaft. Wir ernten gemeinsam. Wir gehen sorgsam mit den Geräten um. [[gsm-2022-6 7]]
+
 ### Beete anlegen
 Beete sind höchstens etwa 1,20 m breit, damit man von beiden Seiten bis zur Mitte greifen kann. Auf den Wegen läuft man, die Beete betritt man nicht, sonst verdichtet sich der Boden. [[ohne Beleg]]
 
@@ -78,6 +81,10 @@ Beete sind höchstens etwa 1,20 m breit, damit man von beiden Seiten bis zur Mit
 ![Modell für einen Schulgarten: der Lerngarten in Karlsruhe](schulgarten/plan/lerngarten-karlsruhe.webp)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Projektideen für den Schulgarten:** Kl. 1/2 – Regenwurm, Schnecke & Co., das Vogeljahr, Verwandlungskünstler (Insekten), Unterwegs mit der Kräuterhexe, Schmetterlingswiese; Kl. 3/4 – Unkraut oder Wunderpflanze (Brennnessel), ökologischer Gemüsebau, Biofolie aus Pflanzenstärke, vom Apfelkerngehäuse zur neuen Erde. [[gsm-2022-6 8]]
+
+### Weitere Ideen
 - **Traumschulhof:** Wünsche sammeln und Modelle bauen. [[lkb 20]]
 - **Schulgelände erkunden** und die Nutzungsräume einzeichnen. [[lkb 18–19]]
 - **Standort prüfen:** Wo scheint wann die Sonne? Wo ist Wasser? [[lkb 20–21]]

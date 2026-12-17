@@ -90,6 +90,7 @@ Die Reflexion erfolgt als Selbsteinschätzung des Kindes und kann vom Feedback d
 - **Räume das Poster auf!** (Kl. 3–4): Die Kinder analysieren eine ungeordnete Posterskizze („Das Leben eines Schmetterlings“), ordnen Überschrift, Bilder und Texte neu und halten Kriterien für eine gelungene Anordnung fest. [[gsm-2025-4 20–21]]
 - **Lockern vor und nach Präsentationen:** Positive Affirmationen („Ich schaffe das!“), Atemübungen, Abklopfen oder Hüpfen bauen Stress ab – als Klassenritual steigt zugleich die Konzentration der Zuhörenden. [[gsm-2025-4 5]]
 - **Ideen und Textentwürfe präsentieren** (Kl. 2): Schreibgruppen reflektieren ihr Vorgehen bei Ideenfindung, Textplanung und erstem Entwurf und stellen es der Klasse vor. [[gsm-2025-4 27]]
+- **Erklären lernen mit dem Erklärfächer** (Kl. 2–4): Schritt für Schritt werden die Kinder mit einem Erklärfächer und Feedbackbögen ans gute Erklären herangeführt – fächerübergreifend. [[gsm-2026-1 7]]
 
 ### Weitere Ideen
 - **Expertenstunde:** Kinder stellen ihr Lieblingsthema (Tiere, Hobby, Land) vor. [[ohne Beleg]]

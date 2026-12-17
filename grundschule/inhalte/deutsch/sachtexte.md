@@ -41,6 +41,7 @@ Meist wählt die Lehrkraft den Sachtext aus, sodass die **Auswahlkompetenz** der
 - **Welcher Text informiert am besten über den Hai?** (Kl. 3–4): Die Kinder wählen aus verschiedenen Überschriften und vergleichen zwei Zeitschriftenartikel nach Informationsgehalt, Wahrheitsgehalt und Nutzen (Welcher eignet sich für ein Referat über den weißen Hai?); dabei unterscheiden sie informative von reißerischen Texten. [[gsm-2023-1 16–17]]
 - **„Stimmt’s?“ – Informationen aus Hörtexten** (Kl. 3–4): Irrtümer und ihre Aufklärung als Hörtexte; die Kinder üben Zuhörstrategien zur gezielten Informationsentnahme. [[gsm-2023-1 6–8]]
 - **Checker-Reportagen untersuchen** (Kl. 4): Die rund 25 Minuten langen Reportagen der ARD (kostenfrei in der Mediathek) nutzen die Kinder, um Informationen zu entnehmen und Gestaltungsmittel der Reportage zu untersuchen. [[gsm-2025-6 10]]
+- **Berufe in unserem Viertel** (Kl. 3–4): Bei Betriebsbesuchen führen die Kinder Interviews und schreiben daraus informierende Texte für ihre Mitschüler. [[gsm-2023-3 25–26]]
 
 ### Weitere Ideen
 - **Anleitungen und Rezepte lesen (Kl. 3, silbiert):** Rezept „Gesunder Karotten-Apfel-Salat“ [[mat rsl:1]], Faltanleitung „Eine Katze falten“ mit Textabschnitten zu den Bildern [[mat rsl:2]], Zaubertrick „Die verzauberten Münzen“ [[mat rsl:4]]; dazu Fragen wie „Welche Art von Text ist das? – eine Anleitung, eine Anzeige, ein Rezept“. [[rsl 18–21, 28–29]]

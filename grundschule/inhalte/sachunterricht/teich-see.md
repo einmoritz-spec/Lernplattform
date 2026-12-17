@@ -203,6 +203,10 @@ Zwei gleiche Gläser: eines mit kaltem, eines mit warmem Wasser (mit Lebensmitte
 Zwei flache Schalen mit gleich viel Wasser, eine in der Sonne, eine im Schatten. Messen, wie lange das Wasser jeweils bleibt. Dazu passt die Frage: Welche Tiere müssten sich beeilen, um sich zu entwickeln? [[ohne Beleg]] Hintergrund: [[tpw 17]]
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Artenvielfalt im Süßwasser schützen** (Kl. 4): Steckbriefe zu Süßwassertieren, die Arbeit der Forschenden für die Rote Liste und eigene Schutzideen – siehe [Lebensraum Gewässer](#/thema/sachunterricht/gewaesser). [[gsm-2026-3 24–27]]
+
+### Weitere Ideen
 - **Zonen am Ufer ablaufen:** Am Schulteich oder See die Streifen der Pflanzen suchen (Ufergehölz, Seggen, Schilf, Seerosen) und in ein Schaubild eintragen; als Vorlage dient die Buchzeichnung (Pflanzenzonen eines Sees).
 - **Der See im Jahreslauf:** Vier Stationen (Sommer, Herbst, Winter, Frühjahr) mit Temperaturschichten als Wandbild; Kinder legen die Schichten mit farbigen Streifen.
 - **Tümpelbeobachtung:** Ein Tümpel im Frühjahr und im Hochsommer vergleichen (Foto, Wasserstand); Fragen: Wer legt hier Eier?

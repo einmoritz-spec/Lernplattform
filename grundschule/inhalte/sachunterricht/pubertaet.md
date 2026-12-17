@@ -38,6 +38,11 @@ Bilder in Medien sind oft bearbeitet und zeigen **unrealistische Körper**. Kind
 ![Vom Kind zum Erwachsenen](sachunterricht/entwicklung.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Sexuelle Aufklärung von Jungen – auch für Mädchen** (Kl. 3–4): Bausteine zur Benennung und Funktion der männlichen Geschlechtsorgane und zum Thema Beschneidung; Ausgangspunkt ist, dass Jungen sich oft noch weniger zu fragen trauen. [[gsm-2025-3 32–36]]
+- **Schimpfwörter unter der Lupe:** siehe [Mein Körper gehört mir – Gefühle und Grenzen](#/thema/sachunterricht/mein-koerper). [[gsm-2025-3 5]]
+
+### Weitere Ideen
 - **Fragenkasten für anonyme Fragen:** Kinder stellen Fragen schriftlich.
 - **Babyfotos** raten und Entwicklungsstufen besprechen.
 - **Externe Fachkräfte (z. B. Beratungsstellen) einladen:** Pro Familia, Gesundheitsamt, Schulärztin.

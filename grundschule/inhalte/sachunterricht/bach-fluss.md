@@ -153,6 +153,7 @@ Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Die
 - „Ein Bach fließt überall gleich schnell.“ – In der Mitte und oben fließt er schneller; am Rand und am Boden bremst die Reibung.
 - „Das Wasser kommt als Quelle aus dem Berg wie aus einem Wasserhahn.“ – Quellwasser ist Grundwasser, das an einer Stelle an die Oberfläche tritt.
 - „Die Tiere im schnellen Bach werden einfach weggespült.“ – Sie haben viele Anpassungen (Haftorgane, flacher Körper, ruhige Plätze unter Steinen).
+- „Die Strömung im Bach kann aufhören – deshalb müssen sich die Tiere nicht anpassen und können zum Atmen an Land kommen.“ Solche Vorstellungen äußerten Kinder vor dem Unterricht; sie sollten aufgegriffen werden, z. B. mit Strömungsvideos über und unter Wasser. [[gsm-2026-3 16–17]]
 - „Trocknet ein Bach aus, sind alle Tiere tot.“ – Viele Kleintiere überstehen die Trockenheit im Kies unter dem Bachbett, solange dort noch Wasser ist.
 - „Forellen leben im ganzen Fluss.“ – Die Fischregionen gehen ineinander über, Leitfische haben ihren Schwerpunkt, aber keine scharfe Grenze.
 - „Ab genau 5 m Breite ist ein Bach ein Fluss.“ – Der Übergang ist fließend; die 5 m sind nur ein grober Anhaltspunkt.
@@ -186,6 +187,10 @@ In einer Wasserrinne oder einem Bach kleine Blätter oder Korken in der Mitte un
 Am Bach (mit Aufsicht und Kescher oder weißer Schale) Steine vorsichtig umdrehen und die Tiere auf der Unterseite betrachten; danach alle Tiere und Steine an denselben Platz zurücksetzen. [[ohne Beleg]] Hintergrund: [[tpw 29]]
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Ökosystem Bach** (Kl. 3–4): Ausgehend von den Vorstellungen der Kinder untersuchen sie in der Klasse Strömung (Videos über und unter Wasser), Anpassungen und Atmung der Bachtiere und das Nahrungsnetz und erkunden anschließend auf einer Exkursion einen nahegelegenen Bach mit allen Sinnen. [[gsm-2026-3 16–17]]
+
+### Weitere Ideen
 - **Vom Bach zum Strom:** Eine große Fließgewässer-Landkarte (Quelle bis Mündung) mit den fünf Fischregionen und Fischkarten gestalten.
 - **Bachlauf nachbauen:** Sandkasten mit Wasser, Quelle, Kurven, Mündung.
 - **Bachbewohner-Steckbriefe:** Larven und Tiere mit ihren „Tricks“ gegen die Strömung (Haftscheibe, flacher Körper, Steinchen im Köcher).

@@ -174,6 +174,9 @@ gruppe: Süße Speisen
 
 Die Leckerfibel nennt hierzu keine Hygiene- oder Allergiehinweise. Für die Praxis: Hände waschen, Milchunverträglichkeiten vorher erfragen, den Mixer bedienen Erwachsene. [[ohne Beleg]]
 
+### Aus dem Grundschulmagazin
+- **Heimisch oder exotisch?** Die Kinder ordnen Sorten zu (Apfel, Birne, Radieschen – Banane, Ananas, Mango), besprechen, warum manche Pflanzen bei uns nicht wachsen, und entdecken im Reifezeitenkalender, wann heimisches Obst und Gemüse geerntet wird. Mehr unter [Saison, Region und Klima](#/thema/sachunterricht/saison-region). [[gsm-2022-6 20]]
+
 ## Spiele und Methoden
 - **Oben oder unten?** Decken im Raum verteilen, ein Obst oder Gemüse rufen: unter der Erde → unter die Decke, am Boden → hocken, an Strauch oder Baum → stehen und Arme strecken. Danach das Arbeitsblatt [[mat mog:4]]. [[mog 4]]
 - **Obstsalat-Spiel:** Stuhlkreis, vier Obstnamen verteilen; die Mitte ruft zwei Namen, diese tauschen die Plätze; bei „Obstsalat“ tauschen alle. [[sas 14]]

@@ -58,6 +58,7 @@ Expertenkärtchen zum Ausschneiden (Zusammenfassen, Fragen, Klären, Vorhersagen
 - **Lesespur** (Kl. 2–4): Die Kinder lösen Leseaufträge entlang einer Spur, z. B. im Abenteuer von Mephisto dem Kater (differenziert) oder auf Schatzsuche durch Paris mit vereinfachtem Stadtplan. [[gsm-2022-2 40]] [[gsm-2024-3 33]]
 - **POP-IT-Lesespiel:** Zu einem Text gibt es Aussagen; ist Aussage eins richtig, wird Reihe eins eingedrückt – am Ende entsteht ein Muster, das mit dem Lösungsbild verglichen wird. Lesestarke Kinder nutzen die „Lesespielzeuge“, wenn sie früher fertig sind. [[gsm-2025-4 51]]
 - **Großschreibung als Lesehilfe:** siehe [Groß- und Kleinschreibung](#/thema/deutsch/grossschreibung). [[gsm-2023-1 24–25]]
+- **Morpheme schnell erkennen:** Silben- und Morphemgrenzen markieren und Stammmorpheme rasch erfassen beschleunigt das sinnerfassende Lesen – siehe [Wortbildung und Wortfamilien](#/thema/deutsch/wortfamilien). [[gsm-2022-4 12–13]]
 
 ### Weitere Ideen
 - **Lesedetektive mit Strategiekarten:** Karten mit Aufgaben pro Phase. [[ohne Beleg]]

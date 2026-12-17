@@ -76,6 +76,11 @@ Gegenstände in einem Karton (mit Loch) ertasten und benennen. Auch Stoffe, Natu
 Mit zugehaltener Nase Apfel, Kartoffel, Zwiebel probieren: Der Unterschied ist schwer zu schmecken. Ergebnis: Geruch ist wichtig für den Geschmack. (Allergien vorher klären!)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Wie hören wir?** (Kl. 2–4): Kinder zeichnen, wie der Ton zum Ohr kommt, und erforschen mit Versuchen und Modellen, wie das Wackeln der Luftteilchen über Trommelfell und Gehörknöchelchen bis in die Hörschnecke gelangt – mehr unter [Schall und Hören](#/thema/sachunterricht/schall). [[gsm-2023-6 13–14]]
+- **Entspannung lernen:** Nach Übungen zur Körperwahrnehmung und einem Gespräch über das eigene Stressempfinden erproben die Kinder Kräftigungs- und Lockerungsübungen, progressive Muskelentspannung (abwechselnd vier oder acht Muskelgruppen anspannen und lösen, eingebettet in Geschichten) und autogenes Training – mit dem Ziel, sie zunehmend selbstständig im Alltag zu nutzen. [[gsm-2024-1 37–38]]
+
+### Weitere Ideen
 - **Sinnesparcours mit Stationen:** Hören, Fühlen, Riechen, Schmecken, Sehen, dazu Balancieren (Gleichgewicht), Warm-kalt-Becher (Temperatur) und Augen-zu-Aufgaben (Körpersinn).
 - **Körperumriss auf Packpapier beschriften:** Sinnesorgane einzeichnen.
 - **Besuch eines blinden Gastes oder eines Hörakustikers:** Fragen stellen.

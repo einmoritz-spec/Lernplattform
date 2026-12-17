@@ -44,6 +44,10 @@ Kinder können auch selbst **erfinden**: Problem erkennen, Idee skizzieren, Mode
 Buchstaben spiegelverkehrt in Kartoffeln schnitzen und drucken – wie Gutenberg mit beweglichen Lettern.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Planspiel: Das Auto der Zukunft** (Kl. 3–4): In Teams mit festen Rollen und regelmäßigen Absprachen tüfteln die Kinder an ihrem gemeinsamen Auto der Zukunft – nach dem Vorbild moderner Teamarbeit („New Work“) – und reflektieren am Ende Ergebnis und Zusammenarbeit. [[gsm-2023-3 13–15]]
+
+### Weitere Ideen
 - **Erfinder-Zeitleiste** über die Klassenwand.
 - **Museumsbesuch (Technikmuseum, Gutenberg-Museum Mainz, Optisches Museum Jena, Deutsches Museum).**
 - **Erfinderwerkstatt** mit Bastelmaterial.

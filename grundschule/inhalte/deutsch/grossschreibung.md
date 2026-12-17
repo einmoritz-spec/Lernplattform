@@ -82,6 +82,7 @@ Wenn ein Verb oder Adjektiv als Nomen gebraucht wird, schreibt man es groß: *da
 
 ### Aus dem Grundschulmagazin
 - Dass „nur Nomen“ großgeschrieben werden, stimmt nicht: Wörter aller Wortarten werden großgeschrieben, wenn sie eine bestimmte grammatische Funktion im Satz übernehmen. Die Wortartenfixierung des Unterrichts führt dazu, dass die Großschreibung auch bei älteren Lernenden, teilweise noch bei Erwachsenen, die Fehlerquelle Nr. 1 ist. [[gsm-2023-1 22]]
+- Die Artikelprobe allein führt in die Irre: Vor fast jedes Wort lässt sich ein bestimmter Artikel setzen (*Wir pflanzen grüne Bohnen – die Pflanzen, das Grüne*), und versteckte Artikel wie *zum* oder *beim* erkennen viele Kinder nicht. [[gsm-2023-3 30]]
 
 ### Weitere
 - Abstrakte Nomen klein (*die angst*). [[ohne Beleg]]
@@ -102,6 +103,7 @@ Wenn ein Verb oder Adjektiv als Nomen gebraucht wird, schreibt man es groß: *da
 
 ### Aus dem Grundschulmagazin
 - **Großschreibung als Lesehilfe entdecken** (Kl. 2–4): Die Lehrkraft liest Sätze mit Pausen nach jeder Nominalgruppe vor; die Kinder entdecken die Pausen, gliedern selbst und leiten Vorleseregeln ab: „Nach jedem großgeschriebenen Wort kann ich eine Pause machen. Die Wörter zwischen den Pausen lese ich zusammen wie ein Wort.“ – „Die großgeschriebenen Wörter vor den Pausen werden stärker betont als die anderen Wörter.“ Das Wissen wird danach fürs Schreiben genutzt. [[gsm-2023-1 24–25]]
+- **Die Malerinnen haben viel zu tun** (Kl. 3–4): Mit Wörtern aus dem Wortfeld „Arbeit“ (*Krankenschwestern verbringen viel Zeit mit Pflegen und Versorgen*) ordnen die Kinder Sätze ins Feldermodell: Die Wörter in den Verbfeldern werden immer kleingeschrieben, in allen anderen Feldern die Kerne der nominalen Gruppen groß – gefunden über die Linkserweiterung („Treppengedichte“). [[gsm-2023-3 30–31]]
 
 ### Weitere Ideen
 - **Nomen-Detektive:** Im Text alle Nomen suchen und markieren. [[ohne Beleg]]

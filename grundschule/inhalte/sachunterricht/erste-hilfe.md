@@ -59,6 +59,10 @@ Mit Spieltelefon oder ausgedienten Handys einen Notruf üben; Beobachter achten 
 Pflaster, Mullbinde, Dreiecktuch, Verbandschere, Handschuhe, Rettungsdecke ansehen und ausprobieren (Verbandsübungen an Puppen/Partnern, ohne zu fest zu binden).
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Erste Hilfe in Randzeiten trainieren:** Nach einer gemeinsamen Lernphase üben die Kinder, die früher fertig sind (beim Aufräumen, Umziehen, Warten auf den Bus), aufeinander aufbauende Stationen: Gefahrendetektiv (Unfallprävention), Schutzmauer (Unfallstelle absichern), Notruf absetzen, Pass auf mich auf (Trösten), Ein Dach für den Finger (Fingerkuppenverband), Gummipuppe (stabile Seitenlage). [[gsm-2024-4 39–41]]
+
+### Weitere Ideen
 - **Juniorhelfer-Kurs** mit dem DRK oder anderen Hilfsorganisationen.
 - **Besuch der Rettungswache oder Feuerwehr.**
 - **Notruf-Telefon** zum Üben.

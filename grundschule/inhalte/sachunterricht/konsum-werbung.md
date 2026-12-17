@@ -74,6 +74,10 @@ gruppe: Süße Speisen
 :::
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Woher kommt der Kakao?** (Kl. 3–4): Stationsarbeit zum Kakaohandel von Westafrika bis in den Supermarkt – mit Blick auf Kinderarbeit und die sozialen Folgen des eigenen Konsums. [[gsm-2023-3 34]]
+
+### Weitere Ideen
 - **Heft „Geld verstehen“ (Kl. 3/4):** Wünsche und Bedürfnisse ordnen, Taschengeld vergleichen, Budget planen, Tauschen und Geld, Kaufentscheidung mit Checkliste, Rezept „Gemüsegesichter“ einkaufen und Preise vergleichen [[mat gvs:8]], Einkaufsorte vergleichen. Die Aufgaben zum Taschengeldparagraphen im Heft vereinfachen zu stark – Sachinfo oben nutzen. [[gvs 7–28]]
 - **Werbedetektive:** Werbespots, Anzeigen und andere Werbung sammeln und untersuchen.
 - **Tauschbörse** in der Klasse.

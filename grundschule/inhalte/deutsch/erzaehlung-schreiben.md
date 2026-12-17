@@ -53,6 +53,7 @@ Roter Faden, Zusammenhang, Spannung, **Show, don’t tell** (Gefühle zeigen: �
 ### Aus dem Grundschulmagazin
 - **Sanis Suche – der geheime Bauplan** (Kl. 3–4): In der Geschichte vom Außerirdischen Sani ist jedes Kapitel gleich aufgebaut (Ort – Menschen mit Problem – Sani hilft – Weiterreise). Die Kinder erkennen diesen roten Faden und schreiben ein eigenes Kapitel mit inhaltlichen und sprachlichen Bausteinen. [[gsm-2024-5 21]]
 - **Kurzromane zu Bildern** (Kl. 2–4, heterogene Klassen): Ein Bild oder Bildausschnitt dient als Inspirationsquelle und visueller Ankerpunkt; Bilder sind unabhängig von Alter und Sprachstand zu verstehen. Völlige Offenheit wird vermieden, damit die Schreibaufgabe bewältigbar bleibt. [[gsm-2024-5 28]]
+- **Gruselgeschichten am roten Faden:** Die mündlich geplante Geschichte (Gedankenlandkarte, Spickzettel, Erzähltheater) kann anschließend aufgeschrieben werden – siehe [Erzählen](#/thema/deutsch/erzaehlen). [[gsm-2024-1 22]]
 
 ### Weitere Ideen
 - **Geschichtenwürfel und Reizwortkarten:** Drei Wörter, die in der Geschichte vorkommen müssen.

@@ -52,6 +52,10 @@ Eierschale besteht aus Kalk, ähnlich wie Zahnschmelz. Ein hartgekochtes Ei übe
 Mit Plaque-Färbetabletten (Apotheke, mit Zahnarztfreigabe) zeigen sich Beläge an den Zähnen. Anschließend gründlich putzen.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Zähne kooperativ erforschen** (Kl. 1–4): Sieben Einheiten von „Was wir wissen – was wir wissen wollen“ (Gruppen-Graffiti mit Rollen) über das eigene Gebiss, Zahnarten und ihre Aufgaben bis zum richtigen Zähneputzen und zahnfreundlichen Lebensmitteln – mit kooperativen Lernmethoden. [[gsm-2022-3 34–36]]
+
+### Weitere Ideen
 - **Zahnputztraining mit Zahnmodell:** KAI üben.
 - **Besuch der Zahnprophylaxe (Arbeitskreis Jugendzahnpflege):** Gruppenprophylaxe in Schule.
 - **Zahnlückenkalender der Klasse:** Gelöste Zähne, Zahnfee-Geschichten.

@@ -64,6 +64,11 @@ Kinderrechte stehen bisher nicht ausdrücklich im **Grundgesetz** (Stand 2026); 
 - **Mein Körper gehört mir (R7, 8):** „Der überwiegende Teil der von sexuellem Missbrauch Betroffenen ist unter 13 Jahre alt. Prävention während dieser Altersphase ist deshalb unabdingbar.“ Dazu gehört, dass Kinder sich ihres Körpers bewusst werden und eigene Gefühle wahrnehmen. Körperteile kennen und benennen; auf einem Körperumriss rot markieren, wo man nicht berührt werden will, grün, wo es in Ordnung ist (unangenehme Berührungen sind schwer in Worte zu fassen). Muss sich ein Kind von Erwachsenen anfassen lassen? Was kann ein Kind tun, wenn es sich bei einer Berührung unbehaglich fühlt? Hat ein Kind das Recht, Erwachsenen gegenüber „Nein“ zu sagen? [[mkr 8]]
 - **Kinderrechte im Jahreslauf (alle R):** Kärtchen mit Kinderrechten ziehen und zeichnerisch darstellen; daraus einen „Wochenkalender der Kinderrechte“ zusammenstellen (52 Blätter, bei üblicher Klassenstärke zwei je Kind; Rechte dürfen mehrfach vorkommen, eigene „Wunschrechte“ dazu). Eingetragen werden kinderrelevante Daten wie der Weltkindertag am 20. September und die Geburtstage, dazu Platz für aktuelle Ereignisse, bei denen Kinderrechte verletzt oder beachtet wurden. [[mkr 11]]
 
+### Aus dem Grundschulmagazin
+- **Malala Yousafzai** (Kl. 3–4): An der Biografie der pakistanischen Schülerin, die sich für das Recht auf Bildung einsetzte und dafür angeschossen wurde, entdecken die Kinder die Kinderrechte und ihre Mitsprache – der biografische Zugang weckt Empathie und Gerechtigkeitsempfinden. [[gsm-2022-3 27]]
+- **Schokolade und Kinderarbeit** (Kl. 3–4): An vier aufeinander aufbauenden Stationen verfolgen die Kinder den Weg des Kakaos aus Westafrika in den Supermarkt und erfahren, wie Bildung, Arbeitsbedingungen und globaler Handel zusammenhängen. [[gsm-2023-3 34]]
+- **Das NEINhorn:** siehe [Mein Körper gehört mir – Gefühle und Grenzen](#/thema/sachunterricht/mein-koerper). [[gsm-2022-3 22]]
+
 ### Weitere Ideen
 - **Kinderrechte-Ausstellung** zum 20. November. [[ohne Beleg]]
 - **Kinderrechte-Memory** mit Bildkarten. [[ohne Beleg]]

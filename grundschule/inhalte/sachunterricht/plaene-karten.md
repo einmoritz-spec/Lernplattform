@@ -23,6 +23,12 @@ Eine **Karte** zeigt die Welt **von oben** (Draufsicht, Vogelperspektive), **ver
 - **Farben** auf physischen Karten: Grün = Tiefland, Wiese, Wald; Gelb/Braun = Gebirge; Blau = Wasser
 - **Gitternetz** (A1, B2) zum Finden von Orten
 
+### Kartenkompetenz
+Die Kartenarbeit in der Grundschule umfasst zwei Bereiche: die **Arbeit an der Karte** (Kartenverständnis, Merkmale und Funktionen) und die **Arbeit mit der Karte** (Kartennutzung). Kompetenzen werden im Kartenzeichnen, Kartenauswerten und Kartenreflektieren erworben – häufig wird aber nur das Kartenlesen geübt. [[gsm-2021-6 27]]
+- **Karten zeichnen:** Karten oder Skizzen selbstständig erstellen.
+- **Karten auswerten:** *Dekodieren* (Legende, Symbole, Maßstab, Titel erfassen, den eigenen Standort bestimmen) und *Beschreiben* (Muster, Standorte, Verteilungen versprachlichen) bilden das **Kartenlesen**; *Erklären* (Beziehungen und Prozesse erfassen) und *Beurteilen* (kritisch Stellung nehmen) die **Karteninterpretation**.
+- **Karten reflektieren:** die Absicht des Kartenherstellers und die Darstellung infrage stellen – Karten lassen sich z. B. durch Perspektive und Farbwahl manipulieren. [[gsm-2021-6 27–28]]
+
 ### Kartenarten
 Stadtplan, Wanderkarte, Straßenkarte, Landkarte, physische Karte, politische Karte, **Globus**, Luftbild. **Globus** zeigt die Erde ohne Verzerrung; Karten sind **Abbildungen** und immer verzerrt.
 
@@ -30,7 +36,7 @@ Stadtplan, Wanderkarte, Straßenkarte, Landkarte, physische Karte, politische Ka
 Mit Karte und **Kompass** ein Ziel finden. **Standort** bestimmen, Weg beschreiben (links, rechts, geradeaus; Himmelsrichtungen).
 
 ### Digitale Karten
-Online-Karten und Navigationsapps (z. B. Google Maps, OpenStreetMap) zeigen den eigenen Standort, berechnen Routen, lassen sich zoomen und bieten verschiedene Ansichten (Karte, Satellit). **Standortdaten** sind sensibel (Datenschutz beachten). Kinder lernen, sich auch ohne Navi zu orientieren und kritisch mit Apps umzugehen.
+Online-Karten und Navigationsapps (z. B. Google Maps, OpenStreetMap) zeigen den eigenen Standort, berechnen Routen, lassen sich zoomen und bieten verschiedene Ansichten (Karte, Satellit). **Standortdaten** sind sensibel (Datenschutz beachten): Menschen teilen in sozialen Medien ihren Standort, getrackte Laufstrecken, und Handyfotos sind über ihre Koordinaten verortbar – das birgt Gefahren und Chancen. Ziel ist eine reflexive Geomedienkompetenz, die über bloßes Anwendungswissen und klassisches Kartenlesen hinausgeht. [[gsm-2021-6 38]] Kinder lernen, sich auch ohne Navi zu orientieren und kritisch mit Apps umzugehen.
 
 > Ein Modell des Klassenzimmers aus Schachteln hilft beim Übergang von 3D zur Draufsicht.
 
@@ -53,6 +59,15 @@ Strecke auf Schulhof (10 m) messen und auf Papier im Maßstab 1:100 (10 cm) einz
 Gegenstände auf dem Tisch fotografieren (von oben) und mit Zeichnung vergleichen.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Orientierung im Tierpark** (Kl. 3–4): Ein Sandkasten-Tierpark (oder Bodenbild) wird mit Himmelsrichtungen beschriftet; die Kinder bestimmen die Himmelsrichtungen im Klassenzimmer mit dem Kompass, beobachten den Sonnenstand über mehrere Tage, bewegen sich nach Anweisungen („Gehe vier Schritte nach Norden und dann zwei nach Osten.“) und gestalten am Ende einen eigenen Tierparkplan. [[gsm-2021-6 11]]
+- **Karte im Kopf** (Kl. 3–4): Gruppenmitglieder betrachten nacheinander kurz eine Atlaskarte zum Thema „Erde aufräumen“ und zeichnen sie am Gruppentisch aus dem Gedächtnis nach; der Ablauf lässt sich vorher im Sport als „Lauf-Bingo“ üben. [[gsm-2021-6 27–29]]
+- **Subjektives Kartographieren** (Kl. 4): Jedes Kind zeichnet nach eigenem Vorgehen eine Karte seiner wichtigen Orte und Wege; der Vergleich zeigt, wie unterschiedlich Räume wahrgenommen werden. Dazu passt die Frage: Wie groß ist Grönland wirklich? [[gsm-2021-6 38]]
+- **Klassenausflug mit dem Padlet planen:** Die Kinder recherchieren gemeinsam, beschreiben den Weg mit Himmelsrichtungen und vergleichen Nähe und Ferne im Realraum mit der Karte – am Ende steht der echte Ausflug. [[gsm-2021-6 21]]
+- **Digitaler Reiseführer** (Kl. 4): Mit der App Book Creator gestalten die Kinder einen E-Book-Reiseführer, z. B. zu einem Bundesland, mit Karten, Bildern und Tonaufnahmen. [[gsm-2021-6 17]]
+- **Wir befragen Bilder!** (Kl. 3–4): In Gruppen stellen die Kinder geographische Fragen an ein Bild (z. B. eines Flusses) und entwickeln mit Informationskarten differenzierte Antworten. [[gsm-2021-6 32]]
+
+### Weitere Ideen
 - **Schatzkarte** für den Schulhof erstellen.
 - **Orientierungslauf** mit Plan.
 - **Stadtrallye** mit Karte und Aufgaben.

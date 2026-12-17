@@ -54,6 +54,10 @@ Rampe aus einem Brett bauen, Startlinie markieren, Rollweite messen. Verbessern 
 Ein Modell mit starrer und eines mit drehbarer Vorderachse um eine Kurve aus Klebeband ziehen. Was fällt auf?
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Planspiel: Das Auto der Zukunft** (Kl. 3–4): In Teams mit festen Rollen und regelmäßigen Absprachen tüfteln die Kinder an ihrem gemeinsamen Auto der Zukunft – nach dem Vorbild moderner Teamarbeit („New Work“) – und reflektieren am Ende Ergebnis und Zusammenarbeit. [[gsm-2023-3 13–15]]
+
+### Weitere Ideen
 - **Fahrzeug-Steckbriefe:** Fahrzeuge aus der Umgebung fotografieren und Baugruppen benennen (MB).
 - **Modellbau:** Einkaufswagen, Sackkarre, Gepäckwagen oder Fantasie-Rennwagen; später Handwagen oder Seifenkiste mit Lenkung.
 - **Karosserie gestalten** mit Verpackungsmaterial, Karton und Stoff (kreativ, KB).

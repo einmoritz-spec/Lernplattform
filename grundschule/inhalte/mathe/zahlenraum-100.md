@@ -115,6 +115,8 @@ Das Kind ist in der Lage, …
 - **Zahlen eintippen:** Die Lehrkraft spricht zweistellige Zahlen als Tonspuren ein (z. B. mit der App Book Creator), die Kinder tippen daneben die Zahl in ein Textfeld. [[gsm-2024-4 17]]
 - **Zahlendiktat mit Sortiertafel** (Kl. 3–4): Eine genannte Zahl mit Dienes-Material in die Sortiertafel legen, in die Stellenwerttafel schreiben und verbalisieren: „Meine Zahl heißt 54. Sie besteht aus 50 und 4 und hat 5 Zehner und 4 Einer.“ Partner kontrollieren sich gegenseitig; ein Wortspeicher hilft. Vorher: „Zahlen sammeln“ – zu einer Zahl alle passenden Darstellungsformen im Klassenzimmer suchen (auch als Quartett spielbar). [[gsm-2024-4 30]]
 - **Sicherndes Üben:** Je nach Lerngruppe einmal in der Woche unabhängig von den übrigen Unterrichtsinhalten Zahlübersetzungen einfordern – Basiskompetenzen sollten kontinuierlich trainiert, aber auch mit zeitlichem Abstand wiederholt werden. [[gsm-2024-4 24]]
+- **Fit im Hunderterfeld?** (Kl. 2): Die Kinder orientieren sich im Hunderterfeld, erstellen eigene Rätsel dazu und schätzen ihr Können selbst ein – mit Fokus auf Kommunizieren und Problemlösen. [[gsm-2021-5 14]]
+- **Werkstatt zum Stellenwertverständnis** (Kl. 1–4): Zehner, Einer, Zahl zuordnen, Zahlen beschreiben, Dienes-Material, eine App und ein Mahiko-Lernvideo vernetzen die Darstellungen. [[gsm-2023-4 13–15]]
 
 ### Weitere Ideen
 - **Hundertertafel-Puzzle:** Zerschnittene Tafelausschnitte wieder zusammensetzen. [[ohne Beleg]]

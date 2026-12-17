@@ -34,6 +34,10 @@ Meinung statt Beschreibung („schön“, „toll“), Erzählen statt Beschreib
 ![Genau hinschauen](deutsch/beschreiben.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Vom Video zum Rezept** (Kl. 2–4): Die Lehrkraft zeigt ein selbst gedrehtes Rezept-Tutorial (z. B. Waffeln, Pfannkuchen) – anders als Bildfolgen zeigt es jeden Arbeitsschritt eindeutig, und jedes Kind kann im eigenen Tempo zurückspulen. Die Kinder schreiben daraus eine Vorgangsbeschreibung (Kriterien per Placemat, Checkliste, Schreibkonferenz), drehen eigene Tutorials und kochen oder backen zum Schluss. [[gsm-2021-6 58]]
+
+### Weitere Ideen
 - **Fundbüro-Spiel:** Verlorene Gegenstände beschreiben, andere finden den passenden.
 - **Bilddiktat:** Ein Kind beschreibt ein Bild, das andere zeichnet.
 - **Kochen nach Rezept:** Vorgangsbeschreibung im Unterricht umsetzen.

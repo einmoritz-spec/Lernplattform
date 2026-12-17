@@ -91,6 +91,9 @@ Das Zehnersystem-Material lässt sich mental erweitern: Auf Einerwürfel, Zehner
 - **Verschiedene Überschlagsfragen:** Sachaufgaben mit indirekten („Reicht ihr Geld?“, „Kann das stimmen?“) und direkten Überschlagsfragen („Wie viel musst du ungefähr bezahlen?“). Impuls: „Ist das Ergebnis der Überschlagsrechnung größer oder kleiner als das genaue Ergebnis? Woran siehst du das?“ [[mat pkemhue3:1]]
 - **Genau oder ungefähr?** Sachsituationen begründet auf zwei Stapel sortieren: Reicht ein Überschlag, oder ist eine genaue Rechnung notwendig? [[pkepkueu 1]]
 
+### Aus dem Grundschulmagazin
+- **Triff die 10 000** (Kl. 3–4): Mit zwei Würfeln werden die Augenzahlen zusammenhängend in eine vierstellige Stellenwerttabelle eingetragen; wer der 10 000 am nächsten kommt, gewinnt (im Tausenderraum mit einem Würfel und dreistelligen Zahlen). [[gsm-2023-4 14]]
+
 ### Weitere Ideen
 - **Große Zahlen in der Zeitung:** Artikel nach großen Zahlen durchsuchen; sind sie gerundet? [[ohne Beleg]]
 - **Einwohnerzahlen:** Städte des eigenen Bundeslands ordnen, runden und am Zahlenstrahl einordnen. [[ohne Beleg]]

@@ -46,6 +46,13 @@ Kinder vergleichen: Wo dürfen Menschen ihre Meinung sagen, wo nicht? Hinweis au
 ![Wahlurne](sachunterricht/wahl.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Politisches auf Wimmelbildern entdecken** (Kl. 1–4): Wimmelbilder regen Kinder an, politische Bezüge in ihrer Lebenswelt zu suchen und ihre Vorstellungen zu versprachlichen. [[gsm-2022-4 46]]
+- **Concept Cartoons** (Kl. 3–4): Kurze Bild-Text-Darstellungen zeigen verschiedene Meinungen zu einer gesellschaftlichen Frage; die Kinder diskutieren und erkennen, dass es nie nur eine einzige Lösung gibt. [[gsm-2022-5 47]]
+- **Politisches in Erklärvideos ergründen** (Kl. 3–4): Erklärvideos lassen sich anhalten und wiederholen; die Kinder erschließen damit politische Begriffe im eigenen Tempo. [[gsm-2022-6 48]]
+- **Debattieren lernen:** siehe [Gespräche führen und Gesprächsregeln](#/thema/deutsch/gespraechsregeln). [[gsm-2024-1 7]]
+
+### Weitere Ideen
 - **Klassensprecherwahl** mit Wahlkabine und Urne.
 - **Besuch** im Rathaus oder Landtag.
 - **Kinderparlament** oder Kinder-Bürgermeister-Sprechstunde.

@@ -20,7 +20,7 @@ Kinder üben, Fragen zu formulieren, **Kindersuchmaschinen** zu nutzen (fragFINN
 **Informationskompetenz** ist die Kompetenz, den Bedarf an Informationen zu erkennen, diese gezielt aufzuspüren, zu bewerten und anzuwenden – über alle Kanäle, vom Gespräch mit einer Fachperson über das Fachbuch bis zum Video. Für die Grundschule hat sich ein Vorgehen in **sechs Schritten** bewährt: (1) klären, welche Informationen mich interessieren, und das Ziel nicht aus den Augen verlieren, (2) Informationen suchen – die richtigen Fragen an den richtigen Orten stellen, (3) Informationen finden, im Internet mit eigens für Kinder gestalteten Angeboten, (4) Informationen auswählen, (5) Informationen bewerten nach Gütequalität (wissenschaftlich gestützt oder fake?), Reichhaltigkeit und Brauchbarkeit, (6) Informationen nutzen und mit dem eigenen Wissen zu einem stimmigen Bild verbinden. [[gsm-2023-1 2–4]]
 
 ### Falschmeldungen erkennen
-Merkmale von **Fake News**: übertriebene Überschriften, fehlende oder nur eine Quelle, Emotionen schüren, Bilder ohne Beleg. Kinder lernen, Informationen zu **prüfen**: **Wer sagt das? Gibt es andere Quellen? Wann wurde es veröffentlicht? Ist das Bild echt?** (z. B. Rückwärts-Bildersuche, Faktencheck-Seiten).
+Merkmale von **Fake News**: übertriebene Überschriften, fehlende oder nur eine Quelle, Emotionen schüren, Bilder ohne Beleg. Kinder lernen, Informationen zu **prüfen**: **Wer sagt das? Gibt es andere Quellen? Wann wurde es veröffentlicht? Ist das Bild echt?** (z. B. Rückwärts-Bildersuche, Faktencheck-Seiten). Für Grundschulkinder ist die Abgrenzung von Falschmeldungen zu fiktiven Geschichten und Märchen nicht immer einfach: Märchen und Sagen haben keinen Anspruch auf Wahrheit, Fake News dagegen täuschen etwas vermeintlich Authentisches vor, um Aufmerksamkeit, Klicks oder persönliche Daten zu gewinnen. Ein Faktencheck in fünf Schritten: fiktiv oder Fake News? – Wo wurde der Text gefunden? – Quellen prüfen – Informationen vergleichen – Gestaltung des Textes untersuchen. [[gsm-2022-4 51–52]]
 
 ### Selbst produzieren
 Hörspiel, Podcast, Erklärvideo, Fotostory, Klassenzeitung, Blog, Stop-Motion-Film. **Medienproduktion** macht erlebbar, wie Medien wirken (Perspektive, Schnitt, Ton). Dabei werden auch das **Recht am eigenen Bild** und das **Urheberrecht** thematisiert.
@@ -39,6 +39,9 @@ Hörspiel, Podcast, Erklärvideo, Fotostory, Klassenzeitung, Blog, Stop-Motion-F
 ### Aus dem Grundschulmagazin
 - **Gut informiert über den Hund** (Kl. 2–4): Der völlig unspezifische Auftrag „Suche Informationen zum Hund!“ führt zu einer unüberschaubaren Trefferflut – daran entdecken die Kinder, warum sie zuerst ihr Ziel klären und dann die sechs Schritte der Informationssuche gehen. [[gsm-2023-1 4]]
 - **Kamera ab! Vom Sachtext zum Erklärvideo** (Kl. 3–4): Die Kinder erarbeiten Informationen und produzieren daraus ein eigenes Erklärvideo. [[gsm-2023-1 27]]
+- **Wir machen aus unserem Buch einen Film** (Lesen im Medienverbund, ab Kl. 1): Die Kinder schreiben Kapitel der Klassenlektüre szenisch um, lernen schrittweise, wie eine Literaturverfilmung entsteht, und verfilmen schließlich ihre Lektüre. [[gsm-2021-6 43]]
+- **Tier-Podcast** (Kl. 3–4): Kinder erklären in eigenen Podcasts, wie Tiere an ihren Lebensraum angepasst sind – Sach- und Sprachlernen verbinden sich, auch bei heterogenen sprachlichen Voraussetzungen. [[gsm-2026-1 18]]
+- **Filme lernförderlich einsetzen** (Praxisblog): Statt als Lückenfüller gezielt eingesetzt, helfen Filme und Filmausschnitte bei Verständnisschwierigkeiten. [[gsm-2025-2 55]]
 
 ### Weitere Ideen
 - **Hörspielwerkstatt** mit Geräuschekiste.

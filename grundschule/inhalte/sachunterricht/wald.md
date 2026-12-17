@@ -638,6 +638,10 @@ Literatur: Klein, M. (2010). *Exkursionsdidaktik. Eine Arbeitshilfe für Lehrer,
 - Die Waldregeln im Abschnitt „Verhalten im Wald“ der Sachinfo gelten immer.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Natur analog erleben – digital vernetzen** (Kl. 1–4): Primärerfahrungen im Wald werden mit digitalen Medien dokumentiert und fachübergreifend in Sachunterricht, Deutsch, Kunst und Musik weitergeführt – ohne dass die Naturerfahrung zurückgedrängt wird. [[gsm-2022-2 51–52]]
+
+### Weitere Ideen
 - **Waldtag mit Revierförster oder Waldpädagogen:** Wald erleben, Fragen stellen.
 - **Waldtag mit Spielen:** Naturentdecker, Wald-Bingo, Wald-Memory, Naturschatzkiste, Waldalphabet und Barfußpfad – siehe Abschnitt „Exkursion“.
 - **Pflanzaktion im Rahmen einer Aufforstung:** Mit Forstverwaltung.

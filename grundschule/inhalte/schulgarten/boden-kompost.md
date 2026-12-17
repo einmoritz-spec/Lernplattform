@@ -157,6 +157,9 @@ Ein großes Glas abwechselnd mit Sand und dunkler Erde schichten, Laub obenauf, 
 - **Mit allen Sinnen:** Geruch – erst nach Rasenschnitt oder Bioabfall, dann typischer „Rottegeruch“, am Ende der heißen Phase „erdig“ wie Walderde (durch den Stoff **Geosmin** von Bodenmikroorganismen, den Aktinomyceten); Wärme eines frisch aufgesetzten Haufens; Tastsinn – von frisch und geformt über weich und zum Teil schmierig bis feinkrümelig-erdig. [[lkb 61]]
 - **Reifkompost einsetzen:** als Bodenverbesserungsmittel und Dünger macht er den Stoffkreislauf anschaulich; sieben und in den oberen Boden einarbeiten, günstig ist ein Eimer (etwa 10 Liter) je m² und Jahr. [[lkb 60]]
 - **Vorstellungen der Kinder:** Sie wissen oft, dass Regenwürmer im Kompost leben und dass er so etwas wie der „Abfallhaufen des Gartens“ ist, können „Komposterde“ aber kaum auf das Ausgangsmaterial beziehen; das hängt mehr von häuslichen Erfahrungen als vom Alter ab. [[lkb 61]]
+### Aus dem Grundschulmagazin
+- **Veränderungen im Kompost** (alle Klassen): Einstieg über Mülltrennung und Nachdenkfragen (Warum sortieren wir Müll? Was gehört auf den Kompost?), Plakat „Was gehört auf den Kompost?“, dann den Kompost im Schulgarten sichten, das 3-Kompost-System kennenlernen, einen neuen Kompost regelmäßig „füttern“ und mit Forscheraufgaben über längere Zeit beobachten; Abschluss als kleine Ausstellung. [[gsm-2022-6 7–8]]
+
 ### Weitere Ideen
 - **Kompost-Ampel:** Bildkarten sortieren (darf drauf / mit Vorsicht / darf nicht drauf). [[ohne Beleg]]
 - **Bodenprofil graben (Spatenstich) und zeichnen.** [[ohne Beleg]]

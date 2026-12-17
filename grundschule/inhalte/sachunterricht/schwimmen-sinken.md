@@ -45,6 +45,10 @@ Ein Ei in ein Glas Leitungswasser legen: Es sinkt. Dann viel Salz hinzufügen un
 Gegenstände (Holz, Stein, Radiergummi, Alu-Folie, Kork, Münze) vorher vermuten, dann prüfen und in Tabelle eintragen.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Können Enten aus Knete schwimmen?** (Forscher-AG, Kl. 2–4): Eine Kinderfrage wird zum Forschungsanlass. Forschendes Lernen in fünf Phasen: Lernumgebung vorbereiten, Vorstellungen zu einem Phänomen äußern, frei explorieren, gezielt experimentieren, präsentieren – entscheidend ist, dass die Kinder eigene Fragen stellen. [[gsm-2023-6 30–32]]
+
+### Weitere Ideen
 - **Forscherwerkstatt** mit Wanne und Alltagsgegenständen.
 - **Schiffe aus Alufolie bauen:** Wer trägt die meisten Muggelsteine?
 - **Tauchendes U-Boot (Experiment):** Mit Flasche, Pipette und Wasser.

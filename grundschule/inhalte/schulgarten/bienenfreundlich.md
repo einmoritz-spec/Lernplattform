@@ -286,6 +286,10 @@ In einen Klotz aus Hartholz Löcher von 2 bis 8 mm Durchmesser und 5 bis 10 cm T
 Zehn Minuten lang an einer Pflanze zählen, wie viele Insekten kommen; verschiedene Pflanzen vergleichen und mit den Pollen- und Nektarwerten im Lexikon abgleichen. [[ohne Beleg]]
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Eine Bienenweide ansäen und beobachten** (Kl. 3–4): Im Schulgarten, auf einer Gemeindefläche oder zu Hause auf dem Balkon eine Bienenweide nach Anleitung ansäen, das Wachstum wochenlang im Beobachtungsbogen dokumentieren und später die Insekten auf der Blühfläche beobachten und zeichnen. [[gsm-2022-6 13]]
+
+### Weitere Ideen
 - **Bienenweide im Schulgarten:** Mit dem Pflanzenlexikon eine Fläche planen, die von März bis Oktober blüht.
 - **Balkonkasten für die Fensterbank:** je nach Himmelsrichtung Pflanzen auswählen.
 - **Wildbienen-Steckbriefe** vergleichen: Größe, Nest, Lebensweise.

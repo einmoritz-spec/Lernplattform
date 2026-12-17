@@ -80,6 +80,9 @@ Zwei Lochstreifen einmal mit einer, einmal mit zwei Schrauben verbinden und verg
 - **Erkunden eines Spielplatzes:** Sehr nah an der Lebenswelt der Kinder sind Spielplätze. Die Spielgeräte bestehen aus verschiedensten technischen Elementen, die untersucht und in ihrer Funktionsweise entdeckt und nachvollzogen werden können. Anschließend können Spielplatzmodelle in Kleingruppen angefertigt werden. Der Einsatz unterschiedlicher Materialien oder der Einsatz von Baukästen ist möglich. [[swk 10]]
 - **Ideenbörse:** Arbeit mit Modellbogen, Jägerstand, Brücken, Türme.
 
+### Aus dem Grundschulmagazin
+- **Lerndorf „Brücken über Flüsse“** (Kl. 1–4): In einer offenen, natürlich differenzierenden Projektform wählen die Kinder Lernfelder – Brückenarten und ihre Teile, „Was macht eine Brücke stabil?“, Balken-, Kragbogen-, Keilstein-, Hänge- und Fachwerkbrücken planen, bauen und testen, berühmte Brücken, Berufe und Maschinen im Brückenbau, Brücken für Kröten und Wildwechsel. [[gsm-2026-3 36]]
+
 ### Weitere Ideen
 - **Stabilitäts-Detektive:** Fotos von Brücken, Gerüsten, Stühlen sammeln und Dreiecke markieren. [[ohne Beleg]]
 - **Modell nach Vorlage:** Leiter, Sägebock, Schaukel oder Verkehrsschild. [[ohne Beleg]]

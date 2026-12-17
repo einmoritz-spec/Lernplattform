@@ -36,6 +36,15 @@ Feste und Bräuche in unterschiedlichen Religionen (Weihnachten, Ramadan, Chanuk
 ![Viele Hände](sachunterricht/vielfalt.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Das Gedicht „pinguine“** (Kl. 3–4): Bette Westeras Gedicht über zwei männliche Pinguine, die gemeinsam ein Ei ausbrüten, regt zu Recherchen über Brutpflege im Tierreich und zu Gesprächen über Familienformen an; die Lehrkraft entscheidet je nach Klasse, ob sie beim Tierreich bleibt oder den Transfer zum Menschen anbietet. [[gsm-2025-3 17–18]]
+- **Prinz & Ritter** (Kl. 3–4): Das Bilderbuch-Märchen von Daniel Haack ist Ausgangspunkt für ein philosophisches Gespräch über Liebe und Vielfalt. [[gsm-2025-3 29–30]]
+- **Schaubild zu Geschlechtsidentitäten** (Kl. 4): Ein Schaubild (weiblich, männlich, trans, inter, nicht-binär) hilft, Vorwissen zu ermitteln und Reflexionsanlässe zu schaffen. [[gsm-2025-3 22]]
+- **Internationale Feste feiern** (Kl. 1–4): Vom Karneval in Rio über das chinesische Laternenfest bis zum Oktoberfest lernen die Kinder Feste aus aller Welt kennen und gestalten entlang des Jahres einen eigenen Festkalender. [[gsm-2023-1 38]]
+- **Ein Zuhause teilen – mit Amir und St. Martin** (Kl. 1–4): Der Flüchtlingsjunge Amir ermutigt die Kinder, wie St. Martin zu teilen, und lässt sie darüber nachdenken, was Fremdsein bedeutet. [[gsm-2022-5 40]]
+- **Bilderbücher über Diversität:** Der Beitrag stellt Bilderbücher vor, die Anderssein und die verschiedenen Dimensionen von Vielfalt zum Gesprächsanlass machen. [[gsm-2025-1 6]]
+
+### Weitere Ideen
 - **Ich-Du-Wir-Plakat.**
 - **Rollenspiele** zu Zivilcourage.
 - **Feste und Bräuche** aus den Familien der Klasse.

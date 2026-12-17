@@ -53,6 +53,10 @@ Zwei gleich große Luftballons an einem Stab (Balkenwaage), einen aufblasen: Er 
 Eine Kerze (Erwachsene) brennt unter einem Glas kurze Zeit; ohne Sauerstoff erlischt sie. (Sicherheit: Teelicht, Aufsicht.)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Was passiert mit der Kerze?** Im Teilchenmodell (Steckblumen) wird nachgespielt, wie Sauerstoff aus der Luft beim Verbrennen mit dem Wachs zu neuen Stoffen reagiert – Luft ist nicht „nichts“. [[gsm-2023-6 7–9]]
+
+### Weitere Ideen
 - **Luft-Forscherstationen:** Luft spüren, Wind, Luftballons, Strohhalm, Spritze.
 - **Fallschirme** aus Taschentüchern bauen und testen.
 - **Drachen bauen und steigen lassen.**

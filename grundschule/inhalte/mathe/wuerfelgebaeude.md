@@ -86,6 +86,9 @@ Beim Suchen der Vierlinge machen die Kinder die Erfahrung, dass man nur dann ein
 - **SOMA-Würfel (Klasse 3–4):** ausgehend vom Würfelzwilling die zwei Würfeldrillinge und dann „möglichst schlau alle möglichen Würfelvierlinge“ finden; Reflexion: „Woher weißt du, dass es alle sind?“ Danach den SOMA-Würfel zusammenbauen.
 - **App „Klötzchen“:** Während des Bauens werden synchron das Würfelgebäude und eine weitere Darstellung (Bauplan, Schrägbild oder Zweitafelbild) angezeigt.
 
+### Aus dem Grundschulmagazin
+- **Architekt und Baumeisterin** (Kl. 1–2, kooperativ): Ein Kind beschreibt ein Gebäude aus fünf bis sechs bunten Einheitswürfeln, das andere baut es ohne Sicht nach – so werden Lagebeziehungen spielerisch geübt; mit Differenzierung und Höherführung. [[gsm-2022-2 23–25]]
+
 ### Weitere Ideen
 - **Würfelstadt:** Gemeinsam eine Stadt bauen, Pläne zeichnen. [[ohne Beleg]]
 - **Mindestens – höchstens:** Zu einer Ansicht das kleinste und das größte passende Gebäude bauen. [[ohne Beleg]]

@@ -11,6 +11,8 @@ schlagworte: Schall, Schwingung, Ton, Geräusch, laut, leise, hoch, tief, Ohr, T
 ### Schall entsteht durch Schwingung
 **Schall entsteht durch Schwingungen.** Eine Gitarrensaite, ein Gummiband, ein Trommelfell oder unsere Stimmbänder schwingen hin und her und versetzen die **Luft** in Schwingung. Diese breitet sich als **Schallwelle** aus und erreicht unser Ohr. Schall braucht einen **Stoff** als Träger (Luft, Wasser, Holz, Metall) – im luftleeren Weltall (**Vakuum**) gibt es keinen Schall. In festen Stoffen und Wasser breitet er sich **schneller** aus als in Luft.
 
+Was ist eine Schallwelle? Wenn wir etwas hören, wackelt irgendwo etwas – eine Saite, ein Trommelfell. Es stößt die Luftteilchen in seiner Umgebung an, diese beginnen ebenfalls zu wackeln und stoßen die nächsten an: Eine Schallwelle ist die **Weitergabe eines Wackelns**, kein Ding, das durch die Luft fliegt. Weil es ein Prozess ist, betrachtet man sie mit Kindern am besten im Modell oder in einer Animation – ebenso die Weitergabe über die drei Gehörknöchelchen bis in die Hörschnecke. [[gsm-2023-6 14]]
+
 ### Laut und leise, hoch und tief
 - **Lautstärke** hängt davon ab, wie **stark** etwas schwingt (Einheit Dezibel, dB).
 - **Tonhöhe** hängt davon ab, wie **schnell** etwas schwingt: schnell = hoch (kurze, straffe Saite, kurzes Gummi), langsam = tief (langes Gummi).
@@ -32,6 +34,7 @@ Dauerhafte Lautstärke über **85 dB** kann das Gehör schädigen. Kinder lernen
 ## Typische Fehler
 - Laut und hoch werden verwechselt.
 - Schall „fliegt“ durch den leeren Raum.
+- „Der Ton fliegt durch die Luft“: Viele Kinder denken sich Töne objektartig – wie Noten oder einen Ball, die von der Gitarre zum Ohr fliegen. Auch wer von „Schallwellen“ spricht und Kreisbögen zeichnet, verbindet das oft noch mit dieser Vorstellung. [[gsm-2023-6 13]]
 
 ## Bilder
 ![Trommel und Schallwellen](sachunterricht/schall.svg)
@@ -49,6 +52,10 @@ Flaschen oder Gläser unterschiedlich hoch mit Wasser füllen und anschlagen ode
 Zwei Becher mit gespanntem Faden verbinden: Schall wandert durch den Faden.
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Wie hören wir?** (Kl. 2–4): Die Kinder zeichnen zuerst, wie der Ton der Gitarre zum Ohr kommt, und nähern sich dann mit Versuchen und Modellen der Physik des Hörens – vom Wackeln der Saite bis zum Mittelohr. [[gsm-2023-6 13–14]]
+
+### Weitere Ideen
 - **Instrumente bauen** (Gummiband-Gitarre, Rasseln).
 - **Lärmampel** im Klassenraum.
 - **Geräusche-Memory.**

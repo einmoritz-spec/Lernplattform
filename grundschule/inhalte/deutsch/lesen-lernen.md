@@ -62,6 +62,8 @@ Wenn Kinder nach mehreren Monaten **sehr langsam** lesen, Buchstaben verwechseln
 - **Untertitelte Bilderbücher** (Kl. 1): Nach der Idee des Same Language Subtitling wird ein Bilderbuch beim Vorlesen schriftlich „untertitelt“ – so wird der Zusammenhang zwischen gesprochener und geschriebener Sprache sichtbar; mit Impulsen zu Vorlesesituationen und zur Sprachanalyse. [[gsm-2022-4 18]]
 - **Lassolesen** (ab Kl. 1, auch in der Förderung): Betonungsmuster mit großen und kleinen Steinen unter Bildkarten legen („laute“ und „leise“ Silben); Bildkarten nach der Aussprache des Wortendes ordnen (Maler, Esel, Kuchen, Schere) und auf der Rückseite die Schreibung entdecken. [[gsm-2024-4 47–48]]
 - **Tiger- und Bärenkinder** (Jahrgangsmischung 1/2): Die Erstklässler lernen mit ihren Paten aus Klasse 2 die Schreibtabelle kennen („Ich sehe einen Apfel und höre ein A“) – in kleinen, wiederkehrenden Einheiten bis zu den Herbstferien. [[gsm-2022-4 33]]
+- **Der Buchstabendschungel** (Kl. 1): Ein Bilderbuch wird nicht nur inhaltlich, sondern für den Schriftspracherwerb auf der alphabetischen Stufe genutzt – zum Lauschen, Verschriften und Lesen. [[gsm-2025-1 30]]
+- **Schriftspracherwerb bei Lernschwierigkeiten:** Er unterscheidet sich nicht prinzipiell von dem anderer Kinder; der Beitrag zeigt am Entwicklungsmodell, wo Schwierigkeiten auftreten können und wie phonologische Bewusstheit gezielt gefördert wird. [[gsm-2025-5 46]]
 
 ### Weitere Ideen
 - **Silbenteppich:** Silben auf einem Teppich, Kinder hüpfen und lesen Wörter.
