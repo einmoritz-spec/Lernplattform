@@ -124,8 +124,8 @@
   function einstHtml() {
     let h = `<div class="pl-pop-titel gk-titel">Google Kalender</div>` + sch("data-gk-an", S.an, "Anzeigen");
     if (!S.an) return h;
-    if (!cid()) return h + `<div class="gk-cid"><input data-gk-cid placeholder="Client-ID einfügen" spellcheck="false"><button class="pl-knopf" data-gk-cidok>OK</button></div>`;
-    if (!S.kal.length) return h + `<button class="pl-knopf gk-verb" data-gk-verbinden>${G}Mit Google verbinden</button>`;
+    if (!S.kal.length) return h + (CLIENT_ID ? "" : `<div class="gk-cid"><input data-gk-cid placeholder="Client-ID einfügen" spellcheck="false" value="${esc(S.cid || "")}"></div>`)
+      + `<button class="pl-knopf gk-verb" data-gk-verbinden>${G}Mit Google verbinden</button><div class="gk-fehler" hidden></div>`;
     return h + `<div class="gk-liste">${S.kal.map(k => sch(`data-gk-kal="${esc(k.id)}"`, sichtbar(k.id), `<i class="gk-ton" style="--t:${k.ton}"></i><em>${esc(k.name)}</em>`)).join("")}</div>`
       + `<button class="gk-trennen" data-gk-trennen>Trennen</button>`;
   }
@@ -138,13 +138,24 @@
       else if (c.matches("[data-gk-kal]")) { const id = c.dataset.gkKal; S.aus = S.aus.filter(x => x !== id); if (!c.checked) S.aus.push(id); speichern(); neu(); }
     });
     pp.addEventListener("click", async e => {
-      if (e.target.closest("[data-gk-cidok]")) { const v = pp.querySelector("[data-gk-cid]").value.trim(); if (v) { S.cid = v; speichern(); auf(); } }
-      if (e.target.closest("[data-gk-verbinden]")) { const b = e.target.closest("button"); b.disabled = true;
-        try { await anmelden(false); await kalenderListe(); auf(); neu(); } catch (f) { b.disabled = false; console.warn(f); } }
+      if (e.target.closest("[data-gk-verbinden]")) {
+        const b = e.target.closest("button"), feld = pp.querySelector("[data-gk-cid]"), fehler = pp.querySelector(".gk-fehler");
+        const zeig = t => { fehler.textContent = t; fehler.hidden = !t; };
+        if (feld) {
+          /* nur die eigentliche ID übernehmen (Leerzeichen, Anführungszeichen, eingefügter Text drumherum) */
+          const v = (/[0-9]+-[a-z0-9]+\.apps\.googleusercontent\.com/i.exec(feld.value) || [])[0] || "";
+          feld.classList.toggle("falsch", !v);
+          if (!v) return zeig(/GOCSPX-/i.test(feld.value) ? "Das ist das Client-Secret – gebraucht wird die Client-ID (endet auf .apps.googleusercontent.com)" : "Client-ID endet auf .apps.googleusercontent.com");
+          feld.value = v; S.cid = v; speichern(); client = null;
+        }
+        zeig(""); b.disabled = true;
+        try { await anmelden(false); await kalenderListe(); auf(); neu(); }
+        catch (f) { b.disabled = false; console.warn(f); if (/403/.test(f.message)) zeig("Google Calendar API im Cloud-Projekt aktivieren"); }
+      }
       if (e.target.closest("[data-gk-trennen]")) {
         const t = token(); if (t && window.google?.accounts?.oauth2) try { google.accounts.oauth2.revoke(t, () => { }); } catch { }
         try { localStorage.removeItem(TK); } catch { }
-        S.kal = []; S.ev = {}; S.aus = []; S.an = false; speichern(); auf(); neu();
+        S.kal = []; S.ev = {}; S.aus = []; S.an = false; delete S.cid; client = null; speichern(); auf(); neu();
       }
     });
   }

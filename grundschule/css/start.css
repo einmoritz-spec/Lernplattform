@@ -311,5 +311,7 @@ body.st-bearb .st-links{display:none}
 .gk-verb svg.gk-g{width:16px;height:16px;fill:currentColor;stroke:none}
 .gk-cid{display:flex;gap:6px;padding:4px 6px}
 .gk-cid input{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 9px;border-radius:8px;border:1px solid var(--linie);background:var(--karte);color:var(--tinte)}
+.gk-cid input.falsch{border-color:#d9534f}
+.gk-fehler{margin:2px 6px 4px;font-size:11.5px;font-weight:600;color:#d9534f;line-height:1.35;max-width:260px}
 .gk-trennen{display:block;margin:2px 6px 0 auto;font-size:11.5px;font-weight:700;color:var(--hell);padding:3px 6px;border-radius:6px}
 .gk-trennen:hover{color:var(--tinte);background:var(--flaeche)}
