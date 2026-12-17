@@ -120,3 +120,7 @@ html.gs-dunkel body.ab-dunkel .ab-rail button.an,html.gs-dunkel body.ab-dunkel .
 html.gs-dunkel .kl-karte .bild img,html.gs-dunkel .kl-kopf img{filter:brightness(.82) saturate(.95)}
 html.gs-dunkel .kl-karte,html.gs-dunkel .kl-karte:hover{box-shadow:0 10px 32px rgba(0,0,0,.35)}
 html.gs-dunkel .kl-karte h2,html.gs-dunkel .kl-kopf h1{filter:brightness(1.35)}
+html.gs-dunkel .rb,html.gs-dunkel .rb-chips button,html.gs-dunkel #rbSuche{background:var(--karte);border-color:var(--linie);color:var(--tinte)}
+html.gs-dunkel .rb-chips button.an{background:var(--deutsch);color:#fff}
+html.gs-dunkel .rb-notiz{color:var(--tinte)}
+html.gs-dunkel .rb-ab{border-color:var(--linie)}

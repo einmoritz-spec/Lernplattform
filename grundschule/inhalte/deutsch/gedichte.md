@@ -1,11 +1,13 @@
 ---
 titel: Gedichte
-bereich: texte
+bereich: literatur
+literatur: gattung
 klassen: 1, 2, 3, 4
 kurz: Reim, Strophe, Vers, Rhythmus – Gedichte hören, lesen, vortragen und verstehen.
 lehrplan: lsa-d12-textwissen, lsa-d34-textwissen, lsa-d34-sprechen-vor, he-d-textformen, he-d-redebeitraege, th26-d-textwissen, th26-d-praesentieren, th10-d-6, kmk-d-tm1, kmk-d-tm3, kmk-d-tm5
 bild: deutsch/gedicht.svg
-schlagworte: Gedicht, Lyrik, Reim, Strophe, Vers, Rhythmus, Paarreim, Kreuzreim, lyrisches Ich, Ballade, auswendig lernen, Vortrag
+buch: reger00 80–112 | ajum21 4–7 | karst21 25–31 | zoehrer21 19–22
+schlagworte: Sprachspiel, Nonsens, Lautgedicht, Zungenbrecher, Schüttelreim, Limerick, Lügengedicht, Verkehrte Welt, Rätsel, Figurengedicht, Lyrik-Bilderbuch, Lyrikgespräch, Gedicht, Lyrik, Reim, Strophe, Vers, Rhythmus, Paarreim, Kreuzreim, lyrisches Ich, Ballade, auswendig lernen, Vortrag
 ---
 ## Sachinfo
 ### Gedichte hören, lesen, sprechen
@@ -21,6 +23,30 @@ Im Gegensatz zu vielen Erwachsenen haben Kinder ein völlig unverkrampftes Verh�
 Gleichzeitig kann man an Kinderlyrik sehr viel über Sprache lernen: vom Klang und der Melodie unserer Sprache über guten Ausdruck bis hin zu den „handfesten“ Merkmalen der Sprache wie Satz- oder Silbenstruktur. [[gsm-2021-4 9]]
 
 Die Nähe zur Lyrik beginnt vor der Geburt: Schon im letzten Viertel der Schwangerschaft nehmen Kinder Rhythmus und Klangmelodie (Prosodie) ihrer Sprache wahr – Föten, denen die Mutter einen Monat lang täglich einen Kinderreim aufsagte, unterschieden ihn danach von einem neuen. Neugeborene unterscheiden Sprachen mit verschiedenem Rhythmus. Kleinkinder spielen mit Lauten, im Vorschulalter werden daraus Lautspieldialoge. Gleichklang, Alliteration und Lautmalerei der Lyrik knüpfen an diese frühe Sensibilität für den Klang an. [[gd-76 8]]
+
+### Gedichte hören und erleben [[ajum21 4–5]]
+Menschen wachsen mit lyrischer Sprache auf: Schon in den ersten Lebensmonaten begegnen sie Fingerspielen und Liedern und lernen Melodie und Rhythmus der Sprache kennen. Je älter Kinder werden, desto weniger Freude haben viele an Gedichten – oft, weil Gedichtanalysen den Zugang versperren. [[ajum21 4]]
+- **Hören ist wichtig:** Das Spiel mit Klang und Melodie öffnet Zugänge zu sprachlichen Besonderheiten, schult die phonologische Bewusstheit – eine wichtige Voraussetzung für das Lesen- und Schreibenlernen – und erweitert den Wortschatz. Reime spielen dabei eine wichtige Rolle. Wie sehr Kinder Rhythmus und Reim schätzen, ist empirisch allerdings noch wenig erforscht. [[ajum21 4]]
+- **Mehrdeutig:** An Gedichten erleben Kinder, dass literarische Texte verschiedene Lesarten haben, die man entdecken und besprechen kann. [[ajum21 4]]
+- **Sprachspiel prägt die aktuelle Kinderlyrik:** Nonsens- und Tiergedichte bestimmen viele neuere Bände – ein Gegengewicht zu stark vereinfachter Sprache. [[ajum21 4–5]]
+- **Mehr als Elfchen und Haiku:** Gedichte sollen in der Grundschule gelesen, gehört und erlebt werden – nicht nur als Schreibmuster dienen. [[ajum21 5]]
+
+In der Primarstufe geht es zunächst vor allem um sinnliche Begegnungen mit Lyrik; erste Fachbegriffe wie Reim, Vers und Strophe kommen nach Lehrplan dazu. [[karst21 31]] Eine Befragung von Lehramtsstudierenden zeigt, woran viele sich erinnern: an Klassiker wie Mörikes „Er ist's“, Jahreszeitengedichte und Balladen – und an einen Unterricht nach dem Muster „Lernen – Aufsagen – Note“; nur etwa jede zehnte Person hatte sich aktiv-handelnd mit Lyrik auseinandergesetzt. [[karst21 25–26]]
+
+### Sprachspiele [[reger00 80–112]]
+„Sprachspiel“ ist ein Begriff der Didaktik; die Literaturwissenschaft spricht von Unsinnspoesie, komischer Versliteratur oder konkreter Lyrik. In Sprachspielen wird Sprache experimentell und abweichend vom normalen Gebrauch verwendet – aber nicht regellos: Wer die Spielregel durchschaut, wird zum Mitspieler. Kinder, die gerade in die Sprachnormen hineinwachsen, sind für solche Abweichungen besonders offen. Seit den 1970er-Jahren sind Sprachspiele unter dem Einfluss der konkreten Poesie eine eigene Untergattung der Kinderlyrik. [[reger00 80–81]] Reger ordnet sie vier Sprachebenen zu:
+
+| Ebene | Spielarten | Beispiele |
+|---|---|---|
+| **grafisch** – Buchstaben, Wörter, Texte als Schriftbild | Buchstabenbilder (Typogramme), verwürfelte Buchstaben, Anagramme und Palindrome (*Lied – Leid*, *Anna*), ABC-Gedichte, Wortbilder (Ideogramme), Ziffern und Buchstabennamen im Wort (*2felnd*, *Q* für Kuh), Kauderwelsch, Figurengedichte, Konstellationen (Gomringer) | Paul Maar, James Krüss, Fritz Schmidt: „Was heißt denn das?“, Timm Ulrichs: „ordnung – unordnung“ [[reger00 82–90]] |
+| **phonetisch** – Laute und Klang | Lautgedichte (selten), Abzählreime mit sinnfreien Klängen, Zungenbrecher, Konsonantengedichte, Versprecher, Kettenreim, Schüttelreim, Limerick, Lautmalerei | Christian Morgenstern: „Das große Lalula“, das Kinderlied „Drei Chinesen mit dem Kontrabass“, Hans Adolf Halbey: „Papas Pumpernickelpause“, Jürgen Spohn: „Das Geisterschiff“ [[reger00 90–98]] |
+| **semantisch** – Wortbedeutungen | Wörtlich genommene Metaphern und gleich klingende Wörter, Witze mit Pointe, Rätsel, Verkehrte-Welt- und Lügengedichte, Nonsens | Hans Manz: „Jahreszeiten“, Josef Guggenmos: „Die Nadel sagt zum Luftballon“, „Gut gelogen“ (Volksgut), Christian Morgenstern: „Die Trichter“ [[reger00 98–107]] |
+| **stilistisch** – Textsorten und Redensarten | Parodien (z. B. auf Werbung, ab Kl. 4), Spiel mit Redensarten und Sprichwörtern | Max Kruse: „Reklame“, Paul Maar: „Sprichwörter zurechtschütteln“ [[reger00 107–111]] |
+
+Buchstabenbilder und Lautspiele – die Lautmalerei vielleicht ausgenommen – regen Kinder zum eigenen Gestalten an; Typogramme beleben zum Beispiel den Erstschreibunterricht. [[reger00 83, 98]] Für alle Schuljahre haben nach Reger Erlebnislyrik und Sprachspiele Vorrang, in Klasse 3 und 4 zusätzlich Gedichte zum Nachdenken. [[reger00 112]]
+
+### Lyrik-Bilderbücher [[zoehrer21 19–22]]
+Gedichte für Kinder erscheinen fast immer mit Bildern – als illustrierte Anthologie oder als **Lyrik-Bilderbuch**, das einem einzigen Gedicht gewidmet ist. Dort wird das Bild zur Deutung: Es kann alte Wörter verständlich machen (in Schillers „Der Handschuh“ mit Bildern von Jacky Gleich wird das „Leu“ als Raubkatze sichtbar), offene Stellen eindeutig machen oder die Pointe vorwegnehmen – in Guggenmos' „Ein Riese warf einen Stein“ zeigen die Bilder von Sabine Kranz von Anfang an den getroffenen Ameisenhaufen. [[zoehrer21 20–21]] Auch die Verteilung der Verse auf die Doppelseiten wirkt: Bei Robert Gernhardts „Familie Erdmännchen“ bremst das Umblättern die knappen Paarreime aus, bei Ernst Jandls „fünfter sein“ und „Antipoden“ steigert die strenge Ordnung – links ein Vers, rechts ein Bild – die Spannung. [[zoehrer21 21]] Wichtig ist, dass im Zusammenspiel von Bild und Text die Offenheit des Gedichts erhalten bleibt. [[zoehrer21 21–22]] → [Bilderbücher](#/thema/deutsch/bilderbuch)
 
 ### Fachbegriffe
 - **Vers:** Zeile
@@ -76,6 +102,16 @@ Auswendiglernen geht leichter in **kleinen Schritten** (strophenweise) und mit H
 - **Am Abend aßen alle Aale …**: Abzählreime, Zungenbrecher und Sprachspiele: Kinder probieren aus, Abfolgen und Bedeutungen bewusst zu verändern. Ein erster Schritt arbeitet mit Alliterationen, ein zweiter mit Zungenbrechern. [[gd-76 21–23]]
 - **Die Mücke auf der Brücke**: Sprech- und Bewegungsreime im Anfangsunterricht: Die Wiederholung thematischer und formaler Elemente erleichtert das Mitsprechen und fordert zum Spielen mit Sprache heraus. [[gd-76 24–26]]
 - **Sprache neu erfahren**: Eine mehrsprachige Gedichtekartei mit 13 Gedichten, jeweils in der Originalsprache und in deutscher Übersetzung, samt Ideensammlung für den Unterricht. [[gd-91 22–23]]
+
+### Aus dem Materialheft „Lust auf Lyrik“
+- **Zugänge über die Sinne** (Kl. 1–4): pro Zeile ein Lieblingswort einkreisen und ein Bild darum malen; zu zweit eine Klangcollage zur Stimmung eines Gedichts erstellen; im Anfangsunterricht ein Gedicht mit Gesten vortragen und täglich gemeinsam mitsprechen. → [Handelnd und produktiv mit Literatur](#/thema/deutsch/handlungs-produktionsorientiert) [[karst21 28–29]]
+- **Lyrikgespräch** mit erster Runde, offener Runde und Schlussrunde. → [Literarische Gespräche](#/thema/deutsch/literarisches-gespraech) [[karst21 30]]
+- **Nonsens zum Mitmachen** zu Arne Rautenbergs und Nadia Buddes *kuddelmuddel remmidemmi schnickschnack* [[fschulz21 38–40]]: einen Zungenbrecher im Rhythmus klatschen und tanzen; bei „monatstiere samt einem fehler“ (nach Morgensterns Merkhilfe des Galgenkinds) herausfinden, welches Wort aus der Reihe fällt, und eigene Kategorien bilden; zu den Tier-Frisuren-Zweizeilern eigene Zweizeiler mit vorgegebenen Reimwortpaaren schreiben und als Collage gestalten; das Lautgedicht „gebet auf der arche noah“ im Chor oder als Kanon sprechen und um Tierlaute aus den Herkunftssprachen der Kinder erweitern.
+- **Tiergedichte aus „Ein Nilpferd steckt im Leuchtturm fest“** [[lisson21 41–46]]: einen Zweizeiler zum Lieblingstier dichten und als Druck gestalten; aus einem Lautgedicht die Tiere herausfinden, eine Arche bauen und einen kleinen Poesiefilm drehen; nach Mathias Jeschkes Buchstabenvertauschungen ein Märchen „verbuchsteln“ oder ein zerschnittenes Märchen-Gedicht als Versfragment-Puzzle legen; ein Schnecken-Gedicht in verschiedenen Sprechtempi aufnehmen.
+- **Lyrik-Comical** (Kl. 3–4) zu den „Lyrik-Comics“: Bilder zu Gedichten malen und szenisch nutzen, Gedichte vertonen oder die vorhandenen Lieder chorisch einüben und alles zusammen aufführen. Nicht beim Auswendiglernen und Aufsagen stehen bleiben – etwa mit der Frage „Wie fühlt sich das lyrische Ich im Gedicht?“ ins Gespräch kommen. [[njschmidt21 48–51]]
+- **Reimwort weglassen:** Beim Vorlesen das Reimwort am Zeilenende auslassen und die Kinder raten lassen. [[wildeisen21 32–33]]
+- **Gedichte in Bibliothek und Schulhaus:** ein Treppengedicht auf den Stufen, das Gedicht der Woche groß im Fenster, beim Lesefest abgeschriebene Gedichte an Luftballons fliegen lassen. [[wildeisen21 33]]
+- **Gedicht-Wurstmaschine:** Fünf gemeinfreie Gedichte, jedes in einer anderen Schriftart, in einzelne Wörter zerschneiden und durchmischen; die Kinder legen eigene Gedichte daraus oder suchen die Ursprungsgedichte wieder zusammen. [[wildeisen21 35]]
 
 ### Weitere Ideen
 - **Gedichte-Ausstellung mit Bildern:** Gedichte schön schreiben und illustrieren.

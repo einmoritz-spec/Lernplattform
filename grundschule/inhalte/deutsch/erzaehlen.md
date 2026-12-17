@@ -1,11 +1,12 @@
 ---
 titel: Erzählen
 bereich: sprechen
+literatur: lernen
 klassen: 1, 2
 kurz: Erlebnisse und ausgedachte Geschichten verständlich und lebendig erzählen.
 lehrplan: lsa-d12-sprechen-zu, lsa-d12-sprechen-vor, lsa-d34-sprechen-zu, he-d-gespraeche, he-d-gespraechsformen, th26-d-2, th10-d-4, kmk-d-sz1
 bild: deutsch/erzaehlen.svg
-buch: sks 11, 13, 38, 76–79, 81, 91
+buch: sks 11, 13, 38, 76–79, 81, 91 | dehn15 12–21 | wardetzky09 317–328
 schlagworte: mündlich erzählen, Erzählkreis, Morgenkreis, Bildergeschichte, Erzählstein, Reihenfolge, Erzählfaden, roter Faden, Geschichtenmaus, Kamishibai, Erlebnisse
 ---
 ## Sachinfo
@@ -53,11 +54,33 @@ Für die Einschätzung der Erzählfähigkeit liegen separate Überprüfungsverfa
 
 Damit der Erzählkreis am Montag nicht langweilig wird, planen die Kinder ihre Geschichte vorher: mit Fragewörtern (Wer? Wo? Was?), drei Stichwörtern, Satzmustern (*am schönsten …, am aufregendsten …*) oder Satzanfängen (*Am Wochenende … Dort haben wir …*); auch ein Thema für den Tag hilft. Abwechslung bringen neue Zuhörerkreise: Partner erzählen die Geschichte des anderen im Kreis weiter, Gruppen wählen eine Erzählung aus, Rätsel zu Details halten die Aufmerksamkeit, Placemat, Kugellager oder Haltestellen lösen den Kreis ganz auf. [[gsm-2024-4 55]]
 
+### Erfahrungshaftigkeit, Erzählwürdigkeit, Geschichtenfundus [[dehn15 12–17]]
+Mechthild Dehn nennt drei Aspekte aus der Erzählforschung, die lernförderliches Erzählen in der Schule begründen:
+- **Erfahrungshaftigkeit:** In eine erzählte Welt eintauchen, als wäre es die eigene. Für den Unterricht heißt das: Geschichten erzählen, die viele Anknüpfungspunkte für Erinnerungen, Vorstellungen und Wünsche bieten – Märchen, Sagen oder Alltagsgeschichten – und den Kindern Gelegenheit geben, ihre Erfahrungen damit in Wort und Bild auszudrücken. Es geht dabei nicht zuerst darum, den Handlungsablauf zu rekonstruieren. Weil in der Schule immer auch bewertet wird, muss das Eigene geschützt bleiben: Aufgaben sollten auch eine sachliche Beschreibung zulassen. [[dehn15 12–13]]
+- **Erzählwürdigkeit:** Was erzählt wird, muss für Erzählende oder Zuhörende bedeutsam sein. Im Montagserzählkreis gelingt das oft nicht – Kinder zählen nur Ereignisse vom Wochenende auf. Erwachsene können die Erzählwürdigkeit einer kindlichen Äußerung erschließen und bestätigen („Sind die neu? Die sind aber schön!“), ein „Na und?“ würde das Weitererzählen dagegen abwürgen. Voraussetzung ist die Haltung, dass das, was Kinder erzählen, grundsätzlich erzählwürdig ist, und eine echte Erzählsituation statt eines bloßen Rituals. [[dehn15 14]]
+- **Geschichtenfundus:** Erzählen orientiert sich an einem Vorrat gehörter, gelesener und gesehener Geschichten, Figurenkonstellationen und Handlungsmuster. Der Fundus ist riesig, in seinen Strukturen aber überschaubar – das hilft beim Lernen. Bewusst wird er durch Vergleichen: „Das ist wie … – das ist anders als …“. [[dehn15 14–17]]
+
+### Erzählerwerb: was die Forschung zeigt [[dehn15 15–21]]
+- **Höhepunkterzählung:** In der Schule dominiert das Strukturmodell nach Labov und Waletzky mit fünf Stufen: Orientierung, Komplikation, Evaluation, Auflösung, Coda. Kleinen Kindern fällt besonders die Orientierung schwer; sie brauchen das Nachfragen Erwachsener. [[dehn15 15–16]]
+- **Stufenmodelle mit Vorsicht:** Stufenmodelle beschreiben die Entwicklung als Annäherung an eine „beste“ Lösung; sie werden der Vielfalt des Erzählens nicht gerecht und sollten im Unterricht nicht normativ gesetzt werden. [[dehn15 16]]
+- **Fiktional vor faktual:** Fantasiegeschichten entwickeln sich deutlich schneller als Erlebniserzählungen. Am Ende von Klasse 1 schreiben viele Kinder zu einem Erlebnis nur ein einziges Ereignis auf, zum Bilderbuch aber ganze Geschichten mit „Es war einmal“, „Eines Tages“ und einem Wendepunkt. [[dehn15 17–18]]
+- **Bildergeschichten sind am schwersten:** Sie wirken zugleich erfunden und wirklich, sind eine reine Schulform und werden an einer Musterlösung gemessen; wenn alle dieselbe Vorlage haben, fehlt der Grund zum Erzählen. [[dehn15 20]]
+- **Schriftlich differenzierter:** Schriftliche Erzählungen sind oft differenzierter als mündliche Beiträge im Klassengespräch – vermutlich weil der Gesprächsdruck wegfällt und mehr Zeit zum Planen bleibt. [[dehn15 20–21]]
+
+### Erwachsene erzählen [[wardetzky09 318–326]]
+- **Brücke zum Buch:** Erzählen knüpft an die Mündlichkeit an, in der Schulanfänger lernen, und macht neugierig auf das, was in Büchern steckt. Deshalb sollte es in der Grundschule tägliche Erfahrung sein – Lehrkräfte sollten gute Erzähler sein. [[wardetzky09 320–321]]
+- **Bilder im Kopf:** In einem Schulprojekt dauerte es etwa acht Wochen, bis ein Junge erstaunt rief, er sehe jetzt alles in seinem Kopf. Die Fantasie ist „ein Muskel“, der Training braucht; die erzählende Person übersetzt ihre inneren Bilder in Worte, Gestik und Mimik und regt so die eigenen Bilder der Zuhörenden an. [[wardetzky09 322–323]]
+- **Sprache lernen ohne Druck:** Kinder mit anderen Herkunftssprachen erleben Sprache im Erzählen emotional und sinnlich und erwerben sie implizit, im eigenen Tempo – „Sog statt Druck“. [[wardetzky09 325–326]]
+- Die Lehrererzählung galt lange als Frontalunterricht; Dehn und Merklinger setzen bewusst einen Schwerpunkt auf das Erzählen Erwachsener, das den Kindern Raum für eigene Aneignung lässt. [[dehn15 21]]
+
 ## Typische Fehler
 ### Aus der Handreichung
 - Probleme im Erzählverhalten („Roter Faden“ beim Erzählen von Geschichten fehlt; für Zuhörer nicht nachvollziehbar) [[sks 11]]
 - Hintergrundwissen des Gesprächspartners wird nicht berücksichtigt bzw. falsch eingeschätzt (z. B. Vorwissen zum Thema) [[sks 11]]
 - Auslassung wesentlicher Aspekte; Wiedergabe der Ereignisse in der falschen Reihenfolge (bzw. logischer Zusammenhang wurde nicht erkannt) – typisch bei Sprachentwicklungsstörungen, jeweils zu einem nicht mehr altersgemäßen Zeitpunkt [[sks 81]]
+### Aus der Fachliteratur
+- Der Montagserzählkreis wird zum Ritual, in dem Kinder nur Ereignisse aufzählen. [[dehn15 14]]
+- Die Höhepunkterzählung wird als einzige Norm gesetzt. [[dehn15 16]]
 
 ## Bilder
 ![Erzählen](deutsch/erzaehlen.svg)

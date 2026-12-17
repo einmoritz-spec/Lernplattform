@@ -1,11 +1,12 @@
 ---
 titel: Märchen
-bereich: texte
+bereich: literatur
+literatur: gattung
 klassen: 1, 2, 3
 kurz: Merkmale von Märchen, Grimms Märchen, Märchen nacherzählen, verändern und spielen.
 lehrplan: lsa-d12-textwissen, lsa-d34-textwissen, he-d-textformen, he-d-lesarten, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/maerchen.svg
-buch: khm 5–6, 32
+buch: khm 5–6, 32 | richter05 112–130 | wardetzky09 317–329
 schlagworte: Märchen, Brüder Grimm, Märchenmerkmale, Es war einmal, Gut und Böse, Zauber, magische Zahlen, Volksmärchen, Kunstmärchen
 ---
 ## Sachinfo
@@ -27,6 +28,23 @@ Nacherzählen, mit Bildkarten ordnen, Bildergeschichten, Märchen spielen (szeni
 ### Märchen und Gefühle
 Märchen erzählen von **Mut, Angst, Neid, Freundschaft und Gerechtigkeit**. Sie können Kindern helfen, eigene Gefühle zu erkennen. Wichtig: Dunkle Motive vorsichtig besprechen und kindgerecht einordnen.
 
+### Märchen heute: Buch oder Film? [[richter05 112–113]]
+In Befragungen von Grundschulkindern zu ihren Lieblingsmärchen blieben die literarischen Märchen über Jahre stabil – *Hänsel und Gretel*, *Schneewittchen*, *Dornröschen*, *Rotkäppchen*, *Aschenputtel*, *Frau Holle*. Märchen, die Kinder nur aus Kinofilmen kannten, wechselten dagegen schnell: Erst stand *Arielle* an der Spitze, wenige Jahre später kaum noch, dafür *Aladdin*. Kristin Wardetzky schließt daraus, dass die Begeisterung für Zeichentrickfilme kurzlebiger ist als das Interesse am Originalmärchen: Beim selbst gehörten oder gelesenen Märchen baut das Kind in seinem eigenen Tempo innere Bilder auf, die stärker zu seinem eigenen Produkt werden. Immer mehr Kinder begegnen Märchen heute zuerst im Film und erinnern sich kaum an Vorlesesituationen zu Hause – der Unterricht sollte deshalb das literarische Märchen in den Mittelpunkt stellen. [[richter05 113]]
+
+### Was Kinder in ihren eigenen Märchen erzählen [[richter05 114–115]]
+In einer Studie mit über 1000 von Kindern erzählten Märchen waren zwei Urmuster deutlich erkennbar: das **Drachentötermärchen** und das Märchen vom **verlassenen, verstoßenen Kind**. Jungen wählten häufiger das erste, steigerten die Gefährlichkeit des Gegners und ließen ihn vernichten; Mädchen wählten häufiger das zweite, ließen den Gegner eher entzaubern statt töten und rückten die Liebesgeschichte und Hochzeit ins Zentrum. Richter und Plath empfehlen, solche Prägungen bewusst zu machen und darüber zu sprechen, ohne eine Sicht zu bevorzugen. Eine spätere westdeutsche Vergleichsstudie fiel anders aus: Nur ein kleiner Teil der Kinder wählte überhaupt das Genre Märchen. [[richter05 114–115]]
+
+Was das Originalmärchen ausmacht – existenzielle Grundsituationen, Wünsche, Ängste, das Vertrauen in die eigene Kraft und eine einfache, aber nicht triviale Sprache –, zeigt sich nur im ungekürzten Text, nicht im Trickfilm. [[richter05 115–116]]
+
+### Märchen erzählen [[wardetzky09 318–323]]
+Märchen, Sagen und Mythen wurden mündlich überliefert, bevor sie aufgeschrieben wurden; Erzählen und Vorlesen tragen zur emotionalen Sozialisation bei und bahnen Genrewissen, Fiktionsbewusstsein und Perspektivübernahme an – unabhängig von der eigenen Lesefähigkeit. [[richter05 116]] Wardetzky beschreibt ein Projekt, in dem professionelle Erzählerinnen zwei Jahre lang in einer Berliner Grundschule internationale Märchen erzählten: Nach neun Monaten hörte eine erste Klasse vierzig Minuten gebannt zu, und ein Junge wollte das Buch, um die Geschichte selbst zu lesen. [[wardetzky09 317–318]] Erzählen ist für sie die sicherste Brücke in die Welt der Bücher, weil es an die vertraute Mündlichkeit anknüpft; es gehört in den Unterricht wie Mathematik oder Sport – nicht als gelegentliches „Bonbon“. [[wardetzky09 320–321]] Formelhaftigkeit, Wiederholung und Dreischritt machen Märchen auch ohne Schrift gut verarbeitbar. [[abraham08 22]] → [Erzählen](#/thema/deutsch/erzaehlen)
+
+### Ein Märchen, viele Fassungen [[richter05 121–123]]
+*Dornröschen* eignet sich, um älteren Grundschulkindern die Herkunft der Märchen zu zeigen: das Leben der ländlichen Bevölkerung, in der die Märchen erzählt wurden, das Sammeln und Aufschreiben durch die Brüder Grimm und den Sinngehalt der Geschichte. Charles Perrault schrieb das Märchen schon 1697 auf – mit einer Fortsetzung, die gerade Jungen spannend fanden –, Giambattista Basile noch früher (1634) als „Sonne, Mond und Talia“. Ähnlichkeiten und Unterschiede führen zum Wandern der Märchen zwischen Kulturen und zur Lust, selbst weiterzuerzählen. Märchenparodien wie Christine Nöstlingers „Rumpelstilzchen. Eine Richtigstellung“ werfen die Frage auf, ob es im Märchen immer gerecht zugeht – solche Fragen erst in Klasse 4. [[richter05 122–123]]
+
+### Märchensymbole verstehen [[spin06ll 11–12]]
+Kinder können Symbole noch kaum erklären, verstehen aber intuitiv den Wald im Märchen als Ort von Gefahr und Bewährung. Ein Zugang: „Was fällt dir zu ‚Wald‘ ein? Was bedeutet der Wald für Rotkäppchen, für Hänsel und Gretel?“ So wird sichtbar, dass ein Wort im Text Bedeutung dazugewinnt, die sich aus dem Text erschließen lässt. Auch die Geschichtlichkeit von Literatur erleben Kinder an Märchen, etwa an altertümlichen Wörtern. [[spin06ll 8]]
+
 > Viele Kinder kennen Märchen vor allem aus Filmen. Der Vergleich von Buch und Film ist ein guter Unterrichtsanlass.
 
 ## Typische Fehler
@@ -46,6 +64,11 @@ Märchen erzählen von **Mut, Angst, Neid, Freundschaft und Gerechtigkeit**. Sie
 - **Märchen umschreiben:** Aus anderer Perspektive (Wolf erzählt Rotkäppchen).
 - **Märchenwald-Raum:** Klassenzimmer verwandeln.
 - **Märchen und Brüder Grimm:** Biografie, Sammelarbeit, Hessen-Bezug (Kassel, Marburg, Steinau) im Kontext Heimat.
+
+### Aus Richter/Plath: Märchen erzählen, gestalten, entdecken
+- **Schneewittchen in Klasse 2** [[richter05 116–119]]: Die ersten Sätze vortragen – die Kinder erkennen das Märchen und tragen gemeinsam die Handlung zusammen. Beim Vorlesen mit leiser Musik wird für jeden Handlungsort Krepppapier ausgerollt: gelb für das Schloss, grün für den Wald, braun für das Zwergenhaus. Danach malt jedes Kind eine Figur oder einen Gegenstand, legt das Bild auf den passenden Ort und erzählt aus dessen Sicht – die Lehrkraft beginnt („Ich bin die Wiege …“). In Gruppen je Ort entstehen anschließend Teilgeschichten, die zusammen vorgelesen werden. In Klasse 3/4 erzählen die Kinder die ganze Geschichte aus der Sicht ihrer Figur – nur so weit, wie diese Figur es wissen kann.
+- **Dornröschen weitererzählen** (ältere Grundschulkinder) [[richter05 120–123]]: Einstieg über drei sehr verschiedene Illustrationen (die Weissagung des Frosches, Dornröschen auf der Turmtreppe, die toten Freier in der Dornenhecke), dann Herkunft, Fassungen und Varianten besprechen und eigene Vor- und Fortsetzungsgeschichten erfinden.
+- **Die Bremer Stadtmusikanten mit Klaus Ensikat** (Kl. 3–4) [[richter05 124–130]]: Ensikats Illustrationen erzählen eine eigene, doppelbödige Geschichte – etwa von der Aussonderung der Alten, die gemeinsam einen Neuanfang suchen. Variante 1: einzelne Bilder ohne Titel an die Tafel, jedes Kind schreibt seine eigene Geschichte, wer das Märchen erkennt, verrät es nur leise; dann alle Bilder ordnen und lange über Entdeckungen sprechen, danach Bilderbuchkino. Variante 2: direkt mit dem Bilderbuchkino beginnen und anschließend zu einem Bild, zum Schlussbild oder zum Leben im Räuberhaus schreiben. Kinder nicht zu einer bestimmten Deutung drängen.
 
 ### Aus der „Lernwerkstatt Märchen, Fabeln & Sagen“ (Kohl) [[khm 5–6, 32]]
 - **Wer wird Märchen(rätsel)könig?** 36 Inhaltskarten und die passenden Titelkarten: Inhaltskarte vorlesen, wer den passenden Titel hat, „sticht“. Varianten: Memory, Titel ohne Vokale raten, Schlagzeilen zu Märchen erfinden („Verwöhnter Prinz sucht adlige Ehefrau!“). [Spielregeln und Varianten](#/gestalten/klassenleben/spiele/maerchenraetsel) – die Karten gibt es als Arbeitsblatt-Baustein „Märchenrätsel“.

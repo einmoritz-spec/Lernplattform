@@ -1,11 +1,12 @@
 ---
 titel: Fabeln und Sagen
-bereich: texte
+bereich: literatur
+literatur: gattung
 klassen: 3, 4
 kurz: Tiere mit menschlichen Eigenschaften, eine Lehre – und Sagen aus der Heimat.
 lehrplan: lsa-d34-textwissen, he-d-textformen, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/fabel.svg
-buch: khm 33
+buch: khm 33 | spin06hpo 248
 schlagworte: Fabel, Äsop, Lehre, Moral, Fuchs und Rabe, Sage, Heimatsage, Rübezahl, Rattenfänger, Brocken, Kyffhäuser
 ---
 ## Sachinfo
@@ -15,6 +16,9 @@ Fabeln sind **kurze Tiergeschichten**, in denen **Tiere wie Menschen handeln und
 **Aufbau:** Ausgangssituation – Rede und Gegenrede – überraschende Lösung – Lehre.
 
 Fabeln regen an, über **Gerechtigkeit und Verhalten** nachzudenken.
+
+### Fabeln selbst erfinden – schon bei Lessing [[spin06hpo 248]]
+Gotthold Ephraim Lessing wandte sich im 18. Jahrhundert gegen bloße Stilübungen: Schüler sollten in Anlehnung an überlieferte Fabeln selbst neue erfinden. Er machte es mit „Der Fuchs und der Rabe“ vor – bei ihm ist das Fleisch im Schnabel des Raben vergiftet, und die Fabel nimmt eine andere Wendung. Damit nahm er den handlungs- und produktionsorientierten Literaturunterricht in manchem vorweg. → [Handelnd und produktiv mit Literatur](#/thema/deutsch/handlungs-produktionsorientiert)
 
 ### Sagen
 Sagen sind **mündlich überlieferte Erzählungen** über **reale Orte, Personen, Burgen, Naturerscheinungen oder Ereignisse**. Sie haben einen **wahren Kern**, sind aber fantastisch ausgeschmückt. Beispiele aus Deutschland: *Die Loreley*, *Der Rattenfänger von Hameln*, *Dr. Faust*, *Die Heinzelmännchen von Köln*.

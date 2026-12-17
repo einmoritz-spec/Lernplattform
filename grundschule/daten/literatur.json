@@ -12715,5 +12715,710 @@
       "zusatz": "Pressemitteilung vom 29.10.2018",
       "url": "https://www.stiftunglesen.de/presseservice/pressemitteilungen/1024"
     }
+  },
+  {
+    "id": "spin06ll",
+    "kurz": "Spinner 2006: Literarisches Lernen",
+    "titel": "Literarisches Lernen",
+    "autoren": "Spinner, K. H.",
+    "verlag": "Friedrich",
+    "jahr": "2006",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 15,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/spin06ll.pdf",
+    "apa": {
+      "autoren": [
+        "Spinner, K. H."
+      ],
+      "titel": "Literarisches Lernen",
+      "zs": {
+        "name": "Praxis Deutsch",
+        "jg": "33",
+        "heft": "200",
+        "seiten": "6–16"
+      }
+    },
+    "seitenkarte": {
+      "6": 3,
+      "7": 4,
+      "8": 5,
+      "9": 6,
+      "10": 7,
+      "11": 8,
+      "12": 9,
+      "13": 10,
+      "14": 11,
+      "15": 12,
+      "16": 15
+    }
+  },
+  {
+    "id": "spin06hpo",
+    "kurz": "Spinner 2006: Handlungs- und produktionsorientierter Literaturunterricht",
+    "titel": "Handlungs- und produktionsorientierter Literaturunterricht",
+    "autoren": "Spinner, K. H.",
+    "verlag": "dtv",
+    "jahr": "2006",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/spin06hpo.pdf",
+    "apa": {
+      "autoren": [
+        "Spinner, K. H."
+      ],
+      "titel": "Handlungs- und produktionsorientierter Literaturunterricht",
+      "in": {
+        "hrsg": [
+          "Bogdal, K.-M.",
+          "Korte, H."
+        ],
+        "titel": "Grundzüge der Literaturdidaktik (4. Aufl.)",
+        "seiten": "247–257"
+      },
+      "verlag": "dtv"
+    },
+    "seitenkarte": {
+      "246": 4,
+      "247": 4,
+      "248": 5,
+      "249": 5,
+      "250": 6,
+      "251": 6,
+      "252": 7,
+      "253": 7,
+      "254": 8,
+      "255": 8,
+      "256": 9,
+      "257": 9
+    }
+  },
+  {
+    "id": "steinb10",
+    "kurz": "Steinbrenner/Wiprächtiger-Geppert 2010: Heidelberger Modell",
+    "titel": "Verstehen und Nicht-Verstehen im Gespräch. Das Heidelberger Modell des Literarischen Unterrichtsgesprächs",
+    "autoren": "Steinbrenner, M.; Wiprächtiger-Geppert, M.",
+    "verlag": "leseforum.ch",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 15,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/steinb10.pdf",
+    "apa": {
+      "autoren": [
+        "Steinbrenner, M.",
+        "Wiprächtiger-Geppert, M."
+      ],
+      "titel": "Verstehen und Nicht-Verstehen im Gespräch: Das Heidelberger Modell des Literarischen Unterrichtsgesprächs",
+      "zs": {
+        "name": "leseforum.ch",
+        "heft": "3"
+      },
+      "url": "https://www.leseforum.ch"
+    }
+  },
+  {
+    "id": "ohlsen17",
+    "kurz": "Ohlsen 2017: Literarische Gespräche über negative Wertungen",
+    "titel": "„Weil wir darüber gesprochen haben“. Kinder reflektieren in literarischen Gesprächen negative Wertungen",
+    "autoren": "Ohlsen, N.",
+    "verlag": "Friedrich",
+    "jahr": "2017",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 5,
+    "versatz": -24,
+    "drive": "",
+    "pdf": "literatur/deutsch/ohlsen17.pdf",
+    "apa": {
+      "autoren": [
+        "Ohlsen, N."
+      ],
+      "titel": "„Weil wir darüber gesprochen haben“: Kinder reflektieren in literarischen Gesprächen negative Wertungen",
+      "zs": {
+        "name": "Die Grundschulzeitschrift",
+        "jg": "31",
+        "heft": "301",
+        "seiten": "25–29"
+      }
+    }
+  },
+  {
+    "id": "nefzer15",
+    "kurz": "Nefzer 2015: Erstleseliteratur – Eine Gattung, viele Gesichter",
+    "titel": "Eine Gattung, viele Gesichter",
+    "autoren": "Nefzer, I.",
+    "verlag": "Arbeitskreis für Jugendliteratur",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/nefzer15.pdf",
+    "apa": {
+      "autoren": [
+        "Nefzer, I."
+      ],
+      "titel": "Eine Gattung, viele Gesichter",
+      "zs": {
+        "name": "Julit",
+        "jg": "41",
+        "heft": "2",
+        "seiten": "24–30"
+      }
+    },
+    "seitenkarte": {
+      "24": 2,
+      "25": 2,
+      "26": 3,
+      "27": 3,
+      "28": 4,
+      "29": 4,
+      "30": 5,
+      "31": 5
+    }
+  },
+  {
+    "id": "kruse12",
+    "kurz": "Kruse 2012: Realistische Kinderliteratur",
+    "titel": "Realistische Kinderliteratur und literarisches Verstehen",
+    "autoren": "Kruse, I.",
+    "verlag": "Oldenbourg",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 5,
+    "versatz": -2,
+    "drive": "",
+    "pdf": "literatur/deutsch/kruse12.pdf",
+    "apa": {
+      "autoren": [
+        "Kruse, I."
+      ],
+      "titel": "Realistische Kinderliteratur und literarisches Verstehen",
+      "zs": {
+        "name": "Grundschulunterricht Deutsch",
+        "jg": "59",
+        "heft": "1",
+        "seiten": "4–7"
+      }
+    }
+  },
+  {
+    "id": "staiger22",
+    "kurz": "Staiger 2022: Sechsdimensionales Modell der Bilderbuchanalyse",
+    "titel": "Kategorien der Bilderbuchanalyse – ein sechsdimensionales Modell",
+    "autoren": "Staiger, M.",
+    "verlag": "J.B. Metzler",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 27,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/staiger22.pdf",
+    "apa": {
+      "autoren": [
+        "Staiger, M."
+      ],
+      "titel": "Kategorien der Bilderbuchanalyse – ein sechsdimensionales Modell",
+      "in": {
+        "hrsg": [
+          "Dammers, B.",
+          "Krichel, A.",
+          "Staiger, M."
+        ],
+        "titel": "Das Bilderbuch: Theoretische Grundlagen und analytische Zugänge",
+        "seiten": "3–26"
+      },
+      "verlag": "J.B. Metzler",
+      "url": "https://doi.org/10.1007/978-3-476-05824-9_1"
+    }
+  },
+  {
+    "id": "dehn15",
+    "kurz": "Dehn 2015: Erzählen in der Schule",
+    "titel": "Erzählen in der Schule",
+    "autoren": "Dehn, M.",
+    "verlag": "Grundschulverband",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/dehn15.pdf",
+    "apa": {
+      "autoren": [
+        "Dehn, M."
+      ],
+      "titel": "Erzählen in der Schule",
+      "in": {
+        "hrsg": [
+          "Dehn, M.",
+          "Merklinger, D."
+        ],
+        "titel": "Erzählen – vorlesen – zum Schmökern anregen (Beiträge zur Reform der Grundschule, Bd. 139)",
+        "seiten": "12–22"
+      },
+      "verlag": "Grundschulverband"
+    },
+    "seitenkarte": {
+      "12": 3,
+      "13": 3,
+      "14": 4,
+      "15": 4,
+      "16": 5,
+      "17": 5,
+      "18": 6,
+      "19": 6,
+      "20": 7,
+      "21": 7,
+      "22": 8
+    }
+  },
+  {
+    "id": "richter05",
+    "kurz": "Richter/Plath 2005: Das Märchen im Literaturunterricht",
+    "titel": "Lesemotivation in der Grundschule. Empirische Befunde und Modelle für den Unterricht (Auszug: Das Märchen im Literaturunterricht)",
+    "autoren": "Richter, K.; Plath, M.",
+    "verlag": "Juventa",
+    "jahr": "2005",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 12,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/richter05.pdf",
+    "apa": {
+      "autoren": [
+        "Richter, K.",
+        "Plath, M."
+      ],
+      "titel": "Lesemotivation in der Grundschule: Empirische Befunde und Modelle für den Unterricht",
+      "zusatz": "Auszug S. 112–131: Erzählen – Vorlesen – Lesen – Gestalten: Das Märchen im Literaturunterricht",
+      "verlag": "Juventa"
+    },
+    "seitenkarte": {
+      "112": 3,
+      "113": 3,
+      "114": 4,
+      "115": 4,
+      "116": 5,
+      "117": 5,
+      "118": 6,
+      "119": 6,
+      "120": 7,
+      "121": 7,
+      "122": 8,
+      "123": 8,
+      "124": 9,
+      "125": 9,
+      "126": 10,
+      "127": 10,
+      "128": 11,
+      "129": 11,
+      "130": 12,
+      "131": 12
+    }
+  },
+  {
+    "id": "wardetzky09",
+    "kurz": "Wardetzky 2009: Erzählen als theatraler Akt in der Schule",
+    "titel": "Bilder der Brisanz. Erzählen als theatraler Akt in der Schule",
+    "autoren": "Wardetzky, K.",
+    "verlag": "transcript",
+    "jahr": "2009",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/wardetzky09.pdf",
+    "apa": {
+      "autoren": [
+        "Wardetzky, K."
+      ],
+      "titel": "Bilder der Brisanz: Erzählen als theatraler Akt in der Schule",
+      "in": {
+        "hrsg": [
+          "Schneider, W."
+        ],
+        "titel": "Theater und Schule",
+        "seiten": "317–329"
+      },
+      "verlag": "transcript"
+    },
+    "seitenkarte": {
+      "317": 1,
+      "318": 1,
+      "319": 2,
+      "320": 2,
+      "321": 3,
+      "322": 3,
+      "323": 4,
+      "324": 4,
+      "325": 5,
+      "326": 5,
+      "327": 6,
+      "328": 6,
+      "329": 7
+    }
+  },
+  {
+    "id": "reger00",
+    "kurz": "Reger 2000: Kinderlyrik – Sprachspiele",
+    "titel": "Kinderlyrik in der Grundschule (Auszug: Sprachspiele)",
+    "autoren": "Reger, H.",
+    "verlag": "Schneider Verlag Hohengehren",
+    "jahr": "2000",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 22,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/reger00.pdf",
+    "apa": {
+      "autoren": [
+        "Reger, H."
+      ],
+      "titel": "Kinderlyrik in der Grundschule: Literaturwissenschaftliche Grundlegung – schülerorientierte Didaktik",
+      "zusatz": "4. Aufl.; Auszug S. 80–113",
+      "verlag": "Schneider Verlag Hohengehren"
+    },
+    "seitenkarte": {
+      "80": 6,
+      "81": 6,
+      "82": 7,
+      "83": 7,
+      "84": 8,
+      "85": 8,
+      "86": 9,
+      "87": 9,
+      "88": 10,
+      "89": 10,
+      "90": 11,
+      "91": 11,
+      "92": 12,
+      "93": 12,
+      "94": 13,
+      "95": 13,
+      "96": 14,
+      "97": 14,
+      "98": 15,
+      "99": 15,
+      "100": 16,
+      "101": 16,
+      "102": 17,
+      "103": 17,
+      "104": 18,
+      "105": 18,
+      "106": 19,
+      "107": 19,
+      "108": 20,
+      "109": 20,
+      "110": 21,
+      "111": 21,
+      "112": 22,
+      "113": 22
+    }
+  },
+  {
+    "id": "abraham08",
+    "kurz": "Abraham 2008: Lese-, literarische und poetische Kompetenz",
+    "titel": "Lesekompetenz, literarische Kompetenz, poetische Kompetenz. Fachdidaktische Aufgaben in einer Medienkultur",
+    "autoren": "Abraham, U.",
+    "verlag": "Peter Lang",
+    "jahr": "2008",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/abraham08.pdf",
+    "apa": {
+      "autoren": [
+        "Abraham, U."
+      ],
+      "titel": "Lesekompetenz, literarische Kompetenz, poetische Kompetenz: Fachdidaktische Aufgaben in einer Medienkultur",
+      "in": {
+        "hrsg": [
+          "Rösch, H."
+        ],
+        "titel": "Kompetenzen im Deutschunterricht: Beiträge zur Literatur-, Sprach- und Mediendidaktik (2. Aufl.)",
+        "seiten": "13–26"
+      },
+      "verlag": "Peter Lang"
+    },
+    "seitenkarte": {
+      "12": 3,
+      "13": 3,
+      "14": 4,
+      "15": 4,
+      "16": 5,
+      "17": 5,
+      "18": 6,
+      "19": 6,
+      "20": 7,
+      "21": 7,
+      "22": 8,
+      "23": 8,
+      "24": 9,
+      "25": 9
+    }
+  },
+  {
+    "id": "duncker99",
+    "kurz": "Duncker 1999: Ästhetische Erfahrung",
+    "titel": "Begriff und Struktur ästhetischer Erfahrung",
+    "autoren": "Duncker, L.",
+    "verlag": "Gemeinschaftswerk der Evangelischen Publizistik",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/duncker99.pdf",
+    "apa": {
+      "autoren": [
+        "Duncker, L."
+      ],
+      "titel": "Begriff und Struktur ästhetischer Erfahrung: Zum Verständnis unterschiedlicher Formen ästhetischer Praxis",
+      "in": {
+        "hrsg": [
+          "Neuß, N."
+        ],
+        "titel": "Ästhetik der Kinder: Interdisziplinäre Beiträge zur ästhetischen Erfahrung von Kindern (Beiträge zur Medienpädagogik, Bd. 5)",
+        "seiten": "9–19"
+      },
+      "verlag": "Gemeinschaftswerk der Evangelischen Publizistik"
+    },
+    "seitenkarte": {
+      "8": 3,
+      "9": 3,
+      "10": 4,
+      "11": 4,
+      "12": 5,
+      "13": 5,
+      "14": 6,
+      "15": 6,
+      "16": 7,
+      "17": 7,
+      "18": 8,
+      "19": 8
+    }
+  },
+  {
+    "id": "ajum21",
+    "kurz": "AJuM 2021: Lust auf Lyrik",
+    "titel": "Lust auf Lyrik. Gedichte in und außerhalb der Schule (Materialheft Nr. 62)",
+    "autoren": "Mikota, J.; Zöhrer, M. (Hrsg.)",
+    "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 86,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/ajum21.pdf",
+    "apa": {
+      "autoren": [
+        "Mikota, J. (Hrsg.)",
+        "Zöhrer, M. (Hrsg.)"
+      ],
+      "titel": "Lust auf Lyrik: Gedichte in und außerhalb der Schule",
+      "zusatz": "Materialheft Nr. 62",
+      "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+      "url": "https://www.gew.de/ajum"
+    }
+  },
+  {
+    "id": "zoehrer21",
+    "kurz": "Zöhrer 2021: Ein Bild von einem Gedicht",
+    "titel": "Ein Bild von einem Gedicht. Illustrierte Gedichtbände und Lyrik-Bilderbücher",
+    "autoren": "Zöhrer, M.",
+    "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 86,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/ajum21.pdf",
+    "apa": {
+      "autoren": [
+        "Zöhrer, M."
+      ],
+      "titel": "Ein Bild von einem Gedicht. Illustrierte Gedichtbände und Lyrik-Bilderbücher",
+      "in": {
+        "hrsg": [
+          "Mikota, J.",
+          "Zöhrer, M."
+        ],
+        "titel": "Lust auf Lyrik: Gedichte in und außerhalb der Schule (Materialheft Nr. 62)",
+        "seiten": "19–23"
+      },
+      "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+      "url": "https://www.gew.de/ajum"
+    }
+  },
+  {
+    "id": "karst21",
+    "kurz": "Karst 2021: Formen lyrischen Lernens im Unterricht",
+    "titel": "1, 2, 3, 4, 5, 6, 7 – in der Schule wird geschrieben … Formen lyrischen Lernens im Unterricht",
+    "autoren": "Karst, R.",
+    "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 86,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/ajum21.pdf",
+    "apa": {
+      "autoren": [
+        "Karst, R."
+      ],
+      "titel": "1, 2, 3, 4, 5, 6, 7 – in der Schule wird geschrieben … Formen lyrischen Lernens im Unterricht",
+      "in": {
+        "hrsg": [
+          "Mikota, J.",
+          "Zöhrer, M."
+        ],
+        "titel": "Lust auf Lyrik: Gedichte in und außerhalb der Schule (Materialheft Nr. 62)",
+        "seiten": "25–31"
+      },
+      "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+      "url": "https://www.gew.de/ajum"
+    }
+  },
+  {
+    "id": "fschulz21",
+    "kurz": "F. Schulz 2021: Mit Nonsens-Dichtung schmunzeln",
+    "titel": "Mit Nonsens-Dichtung schmunzeln",
+    "autoren": "Schulz, F.",
+    "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 86,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/ajum21.pdf",
+    "apa": {
+      "autoren": [
+        "Schulz, F."
+      ],
+      "titel": "Mit Nonsens-Dichtung schmunzeln",
+      "in": {
+        "hrsg": [
+          "Mikota, J.",
+          "Zöhrer, M."
+        ],
+        "titel": "Lust auf Lyrik: Gedichte in und außerhalb der Schule (Materialheft Nr. 62)",
+        "seiten": "37–40"
+      },
+      "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+      "url": "https://www.gew.de/ajum"
+    }
+  },
+  {
+    "id": "lisson21",
+    "kurz": "Lisson 2021: Mehr Gewicht für das Kindergedicht",
+    "titel": "Mehr Gewicht für das Kindergedicht",
+    "autoren": "Lisson, I.",
+    "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 86,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/ajum21.pdf",
+    "apa": {
+      "autoren": [
+        "Lisson, I."
+      ],
+      "titel": "Mehr Gewicht für das Kindergedicht",
+      "in": {
+        "hrsg": [
+          "Mikota, J.",
+          "Zöhrer, M."
+        ],
+        "titel": "Lust auf Lyrik: Gedichte in und außerhalb der Schule (Materialheft Nr. 62)",
+        "seiten": "41–47"
+      },
+      "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+      "url": "https://www.gew.de/ajum"
+    }
+  },
+  {
+    "id": "njschmidt21",
+    "kurz": "N. J. Schmidt 2021: Mit Gedichten lässt sich spielen",
+    "titel": "„Mit Gedichten lässt sich spielen“. Lyrik lesen, sehen und hören",
+    "autoren": "Schmidt, N. J.",
+    "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 86,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/ajum21.pdf",
+    "apa": {
+      "autoren": [
+        "Schmidt, N. J."
+      ],
+      "titel": "„Mit Gedichten lässt sich spielen“. Lyrik lesen, sehen und hören",
+      "in": {
+        "hrsg": [
+          "Mikota, J.",
+          "Zöhrer, M."
+        ],
+        "titel": "Lust auf Lyrik: Gedichte in und außerhalb der Schule (Materialheft Nr. 62)",
+        "seiten": "48–53"
+      },
+      "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+      "url": "https://www.gew.de/ajum"
+    }
+  },
+  {
+    "id": "wildeisen21",
+    "kurz": "Wildeisen 2021: Lyrik im Brennpunkt",
+    "titel": "Lyrik im Brennpunkt",
+    "autoren": "Wildeisen, S.",
+    "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 86,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/ajum21.pdf",
+    "apa": {
+      "autoren": [
+        "Wildeisen, S."
+      ],
+      "titel": "Lyrik im Brennpunkt",
+      "in": {
+        "hrsg": [
+          "Mikota, J.",
+          "Zöhrer, M."
+        ],
+        "titel": "Lust auf Lyrik: Gedichte in und außerhalb der Schule (Materialheft Nr. 62)",
+        "seiten": "32–36"
+      },
+      "verlag": "Arbeitsgemeinschaft Jugendliteratur und Medien der GEW",
+      "url": "https://www.gew.de/ajum"
+    }
   }
 ]

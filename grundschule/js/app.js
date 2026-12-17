@@ -8,7 +8,7 @@ const FAECHER = {
     ["muster", "Muster und Strukturen"], ["daten", "Daten und Zufall"]] },
   deutsch: { name: "Deutsch", bereiche: [
     ["sprechen", "Sprechen und Zuhören"], ["schreiben", "Schreiben"], ["rechtschreibung", "Rechtschreibung"],
-    ["lesen", "Lesen"], ["texte", "Texte und Medien"], ["sprache", "Sprache untersuchen"]] },
+    ["lesen", "Lesen"], ["literatur", "Literatur"], ["texte", "Sachtexte und Medien"], ["sprache", "Sprache untersuchen"]] },
   sachunterricht: { name: "Sachunterricht", nameTh: "Heimat- und Sachkunde", bereiche: [
     ["natur", "Tiere und Pflanzen"], ["mensch", "Mensch und Gesundheit"], ["phaenomene", "Natur und Technik"],
     ["raum", "Raum und Mobilität"], ["zeit", "Zeit und Wandel"], ["gesellschaft", "Zusammenleben"], ["medien", "Medien"]] },
@@ -193,6 +193,45 @@ function zeigeFachdidaktik(fach) {
 }
 function zsKlassenListe(a) { const m = String(a.klassen).match(/(\d)\s*[–-]\s*(\d)/); return m ? Array.from({ length: m[2] - m[1] + 1 }, (_, i) => +m[1] + i) : (String(a.klassen).match(/\d/g) || []).map(Number); }
 
+/* ---------- Deutsch › Literatur: Gattungen, literarisches Lernen, Bücherregal, Grundlagenbeiträge ---------- */
+const REGAL_ARTEN = ["Bilderbuch", "Erstlesebuch", "Kinderroman", "Märchen", "Gedichte"];
+async function zeigeLiteratur() {
+  kopf("deutsch"); fachUnterleiste("deutsch", "literatur");
+  if (!Z.regal) { try { Z.regal = await fetch("daten/buecherregal.json").then(r => r.json()); } catch { Z.regal = []; } }
+  const sicht = Z.index.filter(t => t.fach === "deutsch" && passtLand(t) && passtKlasse(t));
+  const gatt = sicht.filter(t => t.lit === "gattung"), lern = sicht.filter(t => t.lit === "lernen");
+  const litIds = new Set(Z.index.filter(t => t.fach === "deutsch" && t.bereich === "literatur").map(t => t.id));
+  const hefte = (Z.zsFach.deutsch || []).concat(...[...litIds].map(id => Z.zsThema[id] || []))
+    .filter((a, i, l) => a.art === "Grundlagen" && l.indexOf(a) === i && a.themen.some(t => litIds.has(t) || t === "didaktik:literatur"))
+    .filter(a => !a.klassen || passtKlasse({ klassen: zsKlassenListe(a) }));
+  const arten = REGAL_ARTEN.filter(a => Z.regal.some(b => b.art === a));
+  const filt = Z.regalFilter || "alle";
+  const buch = (b, i) => `<details class="rb" data-art="${esc(b.art)}" data-such="${esc((b.titel + " " + b.autor + " " + b.ill).toLowerCase())}">
+      <summary><span class="rb-ruecken"></span><span class="rb-t"><b>${esc(b.titel)}</b><small>${esc(b.autor)}${b.ill ? " · Ill. " + esc(b.ill) : ""}${b.jahr ? " · " + esc(b.jahr) : ""}</small></span>${b.ab ? `<span class="rb-ab">${esc(b.ab)}</span>` : ""}</summary>
+      <div class="rb-notiz">${b.notiz}${b.thema && Z.index.some(t => t.id === b.thema) ? ` <a class="thema-link" href="#/thema/deutsch/${b.thema}">${esc(Z.index.find(t => t.id === b.thema).titel)}</a>` : ""}</div></details>`;
+  haupt().innerHTML = `<div class="seite lit-seite">
+    ${gatt.length ? `<div class="bereich-titel"><h2>Gattungen und Medien</h2><span class="n">${gatt.length} Themen</span></div><div class="raster">${gatt.map(karte).join("")}</div>` : ""}
+    ${lern.length ? `<div class="bereich-titel"><h2>Literarisches Lernen</h2><span class="n">${lern.length} Themen</span></div><div class="raster">${lern.map(karte).join("")}</div>` : ""}
+    ${Z.regal.length ? `<div class="bereich-titel"><h2>Bücherregal</h2><span class="n" id="rbZahl"></span></div>
+    <div class="rb-filter"><span class="rb-chips">${["alle", ...arten].map(a => `<button data-art="${esc(a)}" class="${a === filt ? "an" : ""}">${a === "alle" ? "Alle" : esc(a)}</button>`).join("")}</span>
+      <input type="search" id="rbSuche" placeholder="Titel, Autor:in …"></div>
+    <div class="rb-regal" id="rbRegal">${Z.regal.map(buch).join("")}</div>` : ""}
+    ${hefte.length ? `<div class="bereich-titel"><h2>Aus den Heften</h2><span class="n">${hefte.length} Beiträge</span></div>${zsKarten(hefte)}` : ""}
+  </div>`;
+  const regal = $("#rbRegal");
+  if (!regal) return;
+  const anwenden = () => {
+    const f = Z.regalFilter || "alle", q = ($("#rbSuche").value || "").trim().toLowerCase();
+    let n = 0;
+    regal.querySelectorAll(".rb").forEach(d => { const an = (f === "alle" || d.dataset.art === f) && (!q || d.dataset.such.includes(q)); d.hidden = !an; n += an; });
+    $("#rbZahl").textContent = `${n} Bücher`;
+  };
+  document.querySelectorAll(".rb-chips button").forEach(b => b.onclick = () => {
+    Z.regalFilter = b.dataset.art; document.querySelectorAll(".rb-chips button").forEach(x => x.classList.toggle("an", x === b)); anwenden(); });
+  $("#rbSuche").oninput = anwenden;
+  anwenden();
+}
+
 /* ---------- Karten ---------- */
 const BUCH_SVG = `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>`;
 const LINK_SVG = `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>`;
@@ -264,6 +303,7 @@ function zeigeStart() {
 
 function zeigeFach(fach, bereich) {
   if (bereich === "fachdidaktik") return zeigeFachdidaktik(fach);
+  if (fach === "deutsch" && bereich === "literatur") return zeigeLiteratur();
   kopf(fach); fachUnterleiste(fach, bereich);
   const liste = Z.index.filter(t => t.fach === fach && passtLand(t) && passtKlasse(t));
   const bereiche = bereich ? FAECHER[fach].bereiche.filter(b => b[0] === bereich) : FAECHER[fach].bereiche;

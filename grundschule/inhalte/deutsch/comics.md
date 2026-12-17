@@ -1,8 +1,9 @@
 ---
-titel: Comics und Bilderbücher
-bereich: texte
+titel: Comics
+bereich: literatur
+literatur: gattung
 klassen: 1, 2, 3, 4
-kurz: Wie Bild und Text zusammen erzählen: Panels, Sprechblasen, Soundwords – und Bilderbücher verstehen.
+kurz: Wie Bild und Text im Comic zusammen erzählen: Panels, Sprechblasen, Soundwords, Manga und Graphic Novel.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, lsa-d34-textwissen, he-d-textformen, th26-d-textwissen, th26-d-mediennutzen, th10-d-6, kmk-d-tm1, kmk-d-tm3, kmk-d-le3
 bild: deutsch/comic.svg
 schlagworte: Comic, Bilderbuch, Panel, Sprechblase, Denkblase, Soundword, Onomatopoesie, Graphic Novel, Manga, Bild-Text-Beziehung, multimodal
@@ -33,6 +34,8 @@ Comics sind, gemäß der Studie TaMoLi von 2019, nach wie vor die Lieblingsfreiz
 - **Schreiben und Gestalten:** Selbst gestaltete Comics helfen, sich Texte vorzustellen, das Wesentliche einer Geschichte herauszuarbeiten und Geschichten weiter- und umzudenken; ein kurzer Comic kann einen längeren Text planen, das Beschriften von Comicbildern und Sprechblasen schult Wortschatz und prägnanten Ausdruck. [[gsm-2023-5 5]]
 
 ### Bilderbücher
+→ Ausführlich im Thema [Bilderbücher](#/thema/deutsch/bilderbuch).
+
 Bilderbücher erzählen durch **Text und Bild**, manchmal auch **nur durch Bilder** (stumme Bilderbücher). Bild und Text können **dasselbe** erzählen, sich **ergänzen**, sich **widersprechen** (das Bild zeigt mehr, als der Text sagt) oder ironisch kommentieren. Darüber zu sprechen, schult **genaues Hinsehen, Fantasie und Deutung**.
 
 ### Im Unterricht
