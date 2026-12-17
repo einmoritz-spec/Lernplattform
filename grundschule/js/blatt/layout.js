@@ -263,15 +263,31 @@ function rendereInnen(b, c, nr) {
    Kein Baustein wird dabei so schmal, dass er stark verkleinert oder „zu eng“ würde. Gemessen wird an der Aufgabenfassung. */
 const BREIT_MIN = .15;
 const breitCache = new Map();
+/* Lesbarkeit eines gerenderten Bausteins: kleinste Schriftgröße im Inhalt und Höhe der Aufgabenstellung.
+   Beim automatischen Verteilen darf keins von beidem schlechter werden – nichts schrumpft, keine Aufgabenstellung bricht Wort für Wort um. */
+const kleinsteSchrift = r => { let m = Infinity; for (const x of r?.tx?.info || []) if (x && x.size > 0 && x.size < m) m = x.size; return m === Infinity ? null : m; };
+function lesbarWie(r, ref, kopfSpiel = 1) {
+  if (!r || r.eng) return false;
+  const s = kleinsteSchrift(r), s0 = ref.schrift;
+  if (s0 && s && s < s0 * .93) return false;
+  if ((r.autoSk || 1) < (ref.sk || 1) * .93) return false;
+  if ((r.kopfH || 0) > (ref.kopf || 0) * kopfSpiel + .8) return false;
+  return true;
+}
+const lesbarRef = r => ({ schrift: kleinsteSchrift(r), sk: r.autoSk || 1, kopf: r.kopfH || 0 });
 function breitenAusgleich(teile, cw, c0) {
   const cA = c0.loes ? { ...c0, loes: false } : c0;
   const key = teile.map(t => JSON.stringify(t.b)).join("§") + "|" + cw + "|" + c0.fam + c0.size + c0.lin;
   if (breitCache.has(key)) { breitCache.get(key).forEach((f, i) => teile[i].f = f); return; }
+  const rnd = (t, f) => rendere(t.b, ctxBaustein(cA, t.b, f * (cw + ABSTAND) - ABSTAND), 1);
+  // Bezug: so, wie der Baustein bei seiner gespeicherten Breite aussieht (mindestens bei gleichem Anteil an der Reihe) –
+  // schlechter darf es nicht werden, und schmaler als 60 % davon wird er nie. Ein schon zu schmaler Baustein holt sich so Platz zurück.
+  const gleich = 1 / teile.length - .002;
+  const ref = new Map(teile.map(t => { const f0 = Math.max(t.f, gleich); return [t, { ...lesbarRef(rnd(t, f0)), f0 }]; }));
   const mess = (t, f) => {
-    const w = f * (cw + ABSTAND) - ABSTAND, r = rendere(t.b, ctxBaustein(cA, t.b, w), 1);
-    if (r.eng) return Infinity;
-    const sk = r.autoSk || 1, eigen = skFaktor(t.b);
-    return r.h + (sk / eigen < .97 ? (1 - sk / eigen) * 120 : 0);   // verkleinerte Inhalte zählen als höher, damit sie nicht gewinnen
+    const q = ref.get(t); if (f < q.f0 * .6 - .001 || f < BREIT_MIN) return Infinity;
+    const r = rnd(t, f);
+    return lesbarWie(r, q) ? r.h : Infinity;
   };
   const f = teile.map(t => t.f), h = teile.map((t, i) => mess(t, f[i]));
   // immer von den gespeicherten Breiten aus rechnen, damit Bildschirm, PDF und Word dasselbe Ergebnis bekommen
@@ -559,5 +575,5 @@ function kartenBogen(c, d, sp, zeilen, anzahl, zeichne) {
   for (let r = 1; r < n; r++) br.push(r * zh);
   return { h: n * zh, svg, br, zonen, kante: true };
 }
-Object.assign(AB, { bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+Object.assign(AB, { lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();
