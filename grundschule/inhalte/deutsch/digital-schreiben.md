@@ -18,6 +18,8 @@ Digitales Schreiben ergänzt das Handschreiben: Kinder lernen, Texte **am Comput
 
 Das **Zehn-Finger-Schreiben** übertrifft alle anderen gängigen Schreibmethoden hinsichtlich Schnelligkeit und Genauigkeit: Geübte Schreiber:innen erreichen rasch 200 bis 400 Anschläge pro Minute, Lernende der 5. und 6. Klasse schaffen mit der Handschrift durchschnittlich weniger als 60 Zeichen pro Minute. Die Technik bietet zudem ergonomische Vorteile und schafft – wie flüssiges Handschreiben – Kapazität für die höheren Schreibprozesse (siehe [Schreibflüssigkeit](#/thema/deutsch/schreibprozess)). [[gsm-2024-5 16]]
 
+Seit den überarbeiteten Bildungsstandards von 2022 ist das Tastaturschreiben in Deutschland verankert – als letztes deutschsprachiges Land: Kinder sollen „flüssig, d. h. zügig, sicher und korrekt (automatisiert)“ schreiben können, in Handschrift und mithilfe digitaler Schreibwerkzeuge. Neben dem Zehn-Finger-Schreiben gehören dazu weitere Tastaturkompetenzen wie die Orientierung auf verschiedenen Tastaturen und das Zusammenspiel von Maus und Tastatur beim Überarbeiten (Löschen, Verschieben). Im Unterricht ist das Tastaturschreiben bisher erst wenig angekommen, auch weil didaktische Konzepte fehlen. [[fm-2025-1 2–3]]
+
 ### Digitale Korrekturhilfen
 Rechtschreibprüfung und Autokorrektur **markieren** oder **ändern** Wörter. Sie finden nicht alle Fehler (z. B. *das/dass*, Homophone, Groß-/Kleinschreibung im Kontext) und schlagen manchmal Falsches vor (z. B. bei Eigennamen). Kinder lernen: **Vorschläge prüfen, nicht blind vertrauen**.
 

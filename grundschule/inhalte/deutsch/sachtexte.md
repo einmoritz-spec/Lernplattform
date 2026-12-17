@@ -23,6 +23,10 @@ Schritte: Vorwissen klären → Überschrift, Bilder und Bildunterschriften betr
 ### Sachtexte auswählen und prüfen
 Meist wählt die Lehrkraft den Sachtext aus, sodass die **Auswahlkompetenz** der Kinder kaum eine Rolle spielt. Schon vor dem Lesen lässt sich aus Bildern, Überschrift und Fachbegriffen erahnen, ob ein Text informativ ist; während des Lesens geht der Blick auf Korrektheit, Informationsumfang und Intention des Textes. Bei Zeitungs- und Zeitschriftenartikeln fungieren die Schlagzeilen in erster Linie als Blickfang – hier rückt das Plakative gerne mal das Informative in den Hintergrund. Ein „guter“ informativer Text beleuchtet verschiedene Ebenen des Themas (z. B. Lebensraum, Nahrung, Fähigkeiten) und füllt sie mit konkreten Details. [[gsm-2023-1 16–17]]
 
+Ein gutes Kindersachbuch lässt sich nach acht Punkten begutachten: sachliche Richtigkeit, Thema (Inhalt und Umfang), Zielgruppe, Funktionsweise, Darstellung, Nutzwert, Ausstattung und Herstellung sowie Originalität. Kinder- und Jugendsachbücher sind nicht für den Unterricht gemacht und gerade deshalb wertvoll. [[gd-73 12]]
+
+Kennzeichnend für das Sachbuch sind drei Merkmale: Es vermittelt Wissen (von Sachwissen bis Orientierungswissen), es richtet sich an eine bestimmte Zielgruppe und nutzt dafür viele Handlungsmuster (erzählen, beschreiben, erklären, anleiten), und es will zugleich informieren und unterhalten – heute meist multimodal mit Bild, Text, Typografie, Klappen oder Hörangeboten, oft auch erzählend. Als erstes kindgemäßes Sachbuch gilt Comenius' „Orbis sensualium pictus“ (1658). [[gd-73 4–5]]
+
 ### Eigene Sachtexte
 **Steckbrief**, **Lexikoneintrag**, **Plakat**, **Vortrag**, **Wissensblatt**: Kinder fassen Informationen **in eigenen Worten** zusammen, ohne abzuschreiben, und geben Quellen an.
 

@@ -94,6 +94,10 @@ Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt;
 ### Aus dem Grundschulmagazin
 - **Synästhesie:** Bei etwa 4 % aller Menschen (statistisch etwa ein Kind pro Klasse) werden Zahlen zugleich als Farbe (Graphem-Farb-Synästhesie) oder mit Charaktereigenschaften (Ordinal Linguistic Personification) wahrgenommen. Problematisch wird das beim Mathematiklernen, wenn für das Rechnen bedeutsame Zahlaspekte von anderen Aspekten überlagert werden, etwa vom Farbmischkonzept („Die 1, die ist doch grün, und die 2, die ist rot …“). Die Kinder erzählen nur selten von sich aus davon. Einem Kind zu sagen, dass Zahlen keine Charaktereigenschaften besitzen, kann nicht zielführend sein, da es sich nicht um eine fantasievolle Idee des Kindes handelt, sondern um eine echte Sinneswahrnehmung. Hinweise: „Warum ist denn die 5 da rot? Eigentlich ist die ja blau.“ – dann bei Tafelanschrieben und Materialgestaltung darauf eingehen. [[gsm-2023-4 26–28]]
 
+### Aus Grundschule Mathematik
+- **Zahl nur als Ergebnis des Zählens:** Bleibt die Zahl vor allem Zählzahl, steht das kraftvolleren Strategien im Weg und erschwert später die Null und größere Zahlbereiche. Tragfähiger ist eine räumliche Vorstellung von Zahlen als Längen: Abstände werden sichtbar, eine Zahl ist „die Hälfte“ der anderen. [[gm-77 8]]
+- **Gewusst, aber nicht verbunden:** Ein über Zählen gewonnenes und auswendig gewusstes 5 + 3 = 8 bedeutet noch nicht, dass das Kind es bei 8 − 3 nutzt – der Zusammenhang von Addition und Subtraktion entsteht erst, wenn Handlungen umgekehrt und Vorstellungen erweitert werden (dazutun, verlängern, finden …). [[gm-77 8–9]]
+
 ### Weitere
 - Die Zahlen 13 bis 19 werden in der Sprechweise umgekehrt notiert (31 statt 13), weil wir „drei-zehn“ sagen. [[ohne Beleg]]
 - Das letzte Zahlwort wird nicht als Anzahl verstanden („Wie viele?“ – das Kind zählt erneut). [[ohne Beleg]]

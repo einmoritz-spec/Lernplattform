@@ -20,6 +20,8 @@ Im Gegensatz zu vielen Erwachsenen haben Kinder ein völlig unverkrampftes Verh�
 
 Gleichzeitig kann man an Kinderlyrik sehr viel über Sprache lernen: vom Klang und der Melodie unserer Sprache über guten Ausdruck bis hin zu den „handfesten“ Merkmalen der Sprache wie Satz- oder Silbenstruktur. [[gsm-2021-4 9]]
 
+Die Nähe zur Lyrik beginnt vor der Geburt: Schon im letzten Viertel der Schwangerschaft nehmen Kinder Rhythmus und Klangmelodie (Prosodie) ihrer Sprache wahr – Föten, denen die Mutter einen Monat lang täglich einen Kinderreim aufsagte, unterschieden ihn danach von einem neuen. Neugeborene unterscheiden Sprachen mit verschiedenem Rhythmus. Kleinkinder spielen mit Lauten, im Vorschulalter werden daraus Lautspieldialoge. Gleichklang, Alliteration und Lautmalerei der Lyrik knüpfen an diese frühe Sensibilität für den Klang an. [[gd-76 8]]
+
 ### Fachbegriffe
 - **Vers:** Zeile
 - **Strophe:** Gruppe von Versen (Abschnitt)

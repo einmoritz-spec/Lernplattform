@@ -31,6 +31,8 @@ Bezogen auf die prozessbezogene Kompetenzerwartung „Modellieren“ lassen sich
 
 Den Kindern sollen eigene Zugänge und Lösungsansätze ermöglicht werden, sie sollten diese in der Kommunikation mit anderen Kindern vergleichen und überprüfen und somit das Vertrauen in ihre sachrechnerischen Kompetenzen stärken können. [[pkdbearb 2]]
 
+Modellieren heißt wörtlich „sich ein Bild machen“: Ein mathematisches Modell beschreibt Beziehungen in der realen Welt mit mathematischen Mitteln. Der bekannte **Modellierungskreislauf** – reales Problem → mathematisches Modell → mathematisches Ergebnis → Deutung und Prüfung in der Wirklichkeit – ist ein idealisiertes didaktisches Schema, nicht der tatsächliche Denkweg der Kinder. Die Kreisläufe setzen unterschiedliche Schwerpunkte: Schupp betont nach dem Rechnen das Interpretieren und Validieren, Blum vor dem Mathematisieren das Vereinfachen und Strukturieren zu einem Realmodell, Blum und Leiß stellen noch das **Verstehen** der Situation (Situationsmodell) voran. Für das Lernen passt das Bild wechselseitiger Übersetzungen zwischen Wirklichkeit und Mathematik oft besser als ein Kreis. [[gm-73 32–33]]
+
 ### Texterschließung
 Lesestrategien sollen dem Leser helfen, sich Inhalte aus Texten zu erschließen und Informationen aus Texten zu entnehmen. Dabei kann eine Abfolge von Teilschritten hilfreich sein, bei der die Lesestrategien in drei Abschnitte kategorisiert sind: vor dem Lesen – während des Lesens – nach dem Lesen. [[pkdbearb 2]]
 - **Vor dem Lesen:** Vorwissen in Bezug auf die Sache klären, Interesse wecken, aktuelle, kind- und altersgemäße Themen auswählen. [[pkdbearb 3]]

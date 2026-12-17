@@ -26,6 +26,8 @@ Kinder sollten eine breite Auswahl an Herangehensweisen kennen und sie passend v
 
 Zur Förderung der Wahrnehmung von Zahl- und Aufgabeneigenschaften eignen sich Aufgabensortierungen (beispielsweise nach „leicht“, „auf leichte Aufgaben zurückführbar“ und „aufwendiger zu lösen“). So müssen die Kinder auf die Zahlen und ihre Eigenschaften reagieren, bevor sie rechnen. Studien zeigen eine Präferenz von Kindern für die schriftlichen Rechenverfahren bei Aufgaben, für die sie vor der Einführung der Algorithmen Strategien nutzten. [[gsm-2026-2 4]]
 
+Flexibel rechnen heißt, Aufgabenmerkmale zu erkennen und zu nutzen: Bei 202 − 197 liegen die Zahlen nah beieinander, also ergänzt man von 197 bis 202, statt mit fehleranfälligen Stellenübergängen zu rechnen. Ohne gezielte Förderung rechnen nur wenige Grundschulkinder so; kurze Trainings erreichen nicht alle, die Förderung sollte langfristig angelegt sein. Rechenwege werden mit Material verstehensorientiert entwickelt – mit kardinalen (Punktefelder, Mehrsystemblöcke) und ordinalen Darstellungen (Zahlenstrahl, Rechenstrich). Dabei gilt: lieber wenige gute, anschlussfähige Arbeitsmittel gründlich einführen und regelmäßig nutzen als viele verschiedene – Materialien sind Lernhilfe und zugleich Lernstoff, und gerade Kinder mit Schwierigkeiten überfordert die Vielfalt. [[gm-86 8–9]]
+
 ### Charakteristika
 Das zentrale Kennzeichen des halbschriftlichen Rechnens ist das Zerlegen von Aufgaben in leichtere Teilaufgaben. Einzelne Rechenschritte werden notiert, bis am Schluss das Ergebnis ermittelt ist. Bei den halbschriftlichen Rechenstrategien wird kein Rechenweg verbindlich vorgegeben, es gibt aber Hauptstrategien, an denen sich die einzelnen Vorgehensweisen orientieren. [[pkbhsadd 1]]
 

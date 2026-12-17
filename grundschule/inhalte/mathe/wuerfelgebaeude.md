@@ -28,6 +28,8 @@ Die Komplexität der Würfelgebäude lässt sich variieren durch [[pkckbau 3]]
 
 Zum Nachbauen können als Vorlage dienen: ein Würfelgebäude, eine Zeichnung oder ein Schrägbild (Foto/Zeichnung) oder ein Bauplan (bewerteter Grundriss). [[pkckbau 3]]
 
+Bauen entwickelt sich früh: Kleinkinder schlagen Bausteine aneinander und bauen „in der Luft“; ab etwa zwei Jahren legen Kinder ohne Anleitung Reihen und wackelige Türme, im Vorschulalter entstehen Bauwerke aus einer oder mehreren Schichten, oft in mehreren Schritten aus vorher zusammengeschobenen „Stangen“, „Platten“ oder „Wänden“. Beim Bauen geht es nicht nur ums Erkennen, sondern ums Vorstellen: Lagebeziehungen, verdeckte Teile und andere Blickwinkel müssen mitgedacht werden. Mit der Fähigkeit zur **räumlichen Strukturierung** zerlegen Kinder ein Bauwerk gedanklich in Schichten oder Stangen – eine Brücke zum geschickten Zählen und Rechnen. [[gm-70 4–5]]
+
 ### Bauregeln [[pkcwg2 1–2]] [[pkckbau 2, 8]]
 Damit alle über vergleichbare Würfelgebäude sprechen können, werden Bauregeln vereinbart: **„Fläche an Fläche“, „Kante an Kante“ und „Alle Würfel berühren sich“**. Die Würfel berühren sich nur mit der gesamten Fläche, es gibt keine Überlappungen. Es ist wichtig, auch Kante an Kante zu bauen, sonst können keine Baupläne erstellt werden. Eine **Bauunterlage** (z. B. eine CD-Hülle mit einem Gitternetz in der Größe der Bauwürfel) begrenzt die Baufläche, hilft, die Regeln einzuhalten, und das Würfelgebäude kann später besser transportiert werden.
 
