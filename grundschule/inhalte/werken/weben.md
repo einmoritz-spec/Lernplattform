@@ -17,31 +17,22 @@ Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach
 - **Ausstattung:** Das Basispaket für 4 Unterrichtsjahre nennt 16 Webrahmen und 16 Webnadeln (Werkraum – Reinbereich). [[oot 47]]
 
 ### Wie ein Gewebe entsteht
-Ein **Gewebe** besteht aus zwei Fadensystemen, die sich rechtwinklig kreuzen: [[ohne Beleg]]
+Ein **Gewebe** ist eine textile Fläche aus zwei verkreuzten Fadensystemen, die rechtwinklig aufeinandertreffen: [[wdweb 1]]
 - **Kette:** die längs gespannten Fäden auf dem Webrahmen,
 - **Schuss:** der Faden, der quer **über und unter** den Kettfäden durchgeführt wird.
 Die einfachste Bindung ist die **Leinwandbindung**: In einer Reihe geht der Schuss über den 1., unter den 2., über den 3. Kettfaden …, in der nächsten Reihe genau **umgekehrt**.
 
 ### Webgeräte
-- **Kartonwebrahmen:** ein Stück fester Karton mit eingeschnittenen Kerben oben und unten. [[ohne Beleg]]
 - **Holzrahmen** mit Nägeln oder Kerben.
 - **Schulwebrahmen** (z. B. mit Litzenstab zur **Fachbildung**: Eine Hälfte der Kettfäden wird angehoben, sodass der Schuss in einem Zug durchgeschoben werden kann).
 Beim **Stopfweben** wird ohne Fachbildung gearbeitet: Der Schuss wird mit der Webnadel Faden für Faden über und unter die Kette „gestopft“ – so wie es der Lehrplan für die Grundschule vorsieht.
 
 ### Arbeitsschritte
-1. **Kette spannen:** Kettfaden gleichmäßig straff um die Kerben oder Nägel führen, Anfang und Ende festknoten. [[ohne Beleg]]
+1. **Kette spannen** – der Lehrplan 2026 nennt (fakultativ) die sachgemäße Schrittfolge Spannen der Kettfäden, Einweben der Schussfäden und Verknoten der Kettfäden. [[lpwe26 13]]
 2. **Schuss einweben:** Webnadel abwechselnd über und unter die Kettfäden führen, den Faden **im Bogen** liegen lassen (nicht straff ziehen, sonst zieht sich das Gewebe an den Seiten zusammen – „Sanduhr“).
 3. **Anschlagen:** jede Reihe mit Gabel oder Webkamm nach unten schieben.
 4. **Farbwechsel:** Fadenenden 2–3 cm überlappen und mit einweben.
 5. **Kettfäden verknoten:** Gewebe abnehmen, je zwei Kettfäden miteinander verknoten (Fransen) oder vernähen.
-
-### Muster
-Streifen (Farbwechsel nach einigen Reihen), Karos (Kette und Schuss in Farben), Einweben anderer Materialien (Stoffstreifen, Federn, Zweige, Bast). Webstühle gibt es seit der Jungsteinzeit; die Erfindung mechanischer Webstühle veränderte im 18./19. Jahrhundert die Arbeitswelt (KB, BO). [[ohne Beleg]]
-
-## Typische Fehler
-- Schussfaden zu straff – das Gewebe wird in der Mitte schmal. [[ohne Beleg]]
-- Zwei Reihen hintereinander gleich weben – das Gewebe hält nicht. [[ohne Beleg]]
-- Kette zu locker gespannt. [[ohne Beleg]]
 
 ## Bilder
 ![Webrahmen mit Kette und Schuss](werken/weben.svg)
@@ -50,21 +41,10 @@ Streifen (Farbwechsel nach einigen Reihen), Karos (Kette und Schuss in Farben), 
 ### Papierweben [[oot 31]]
 Station „Papier verbinden/ weben“ der Papierwerkstatt: in ein Quadrat (10 × 10 cm) Streifen einschneiden (an der Oberkante einen Rand lassen) – Papierstreifen einweben – Webfläche mit Papier hinterkleben und ev. eine Form ausschneiden.
 
-Die eingeschnittenen Streifen entsprechen der Kette, die eingewebten Papierstreifen dem Schuss – so wird das Prinzip schnell sichtbar (Schuleingangsphase). [[ohne Beleg]]
-
-### Gewebe untersuchen
-Ein grobes Gewebe ausfransen: Welche Fäden sind Kette, welche Schuss? (Kette läuft parallel zur festen Webkante.) [[ohne Beleg]]
-
 ## Unterrichtsideen
 ### Aus der Handreichung
 - **Papier weben und falten – Tiere** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten, Anwendungsbereich Spiele): Kleinmotorik kontrollieren und steuern, Papier erkunden, mit Papier weben, falten. Material: Papierstreifen, Klebstoff, Klebeband; Werkzeug: Schere; Verfahren: weben, falten, kleben. [[oot 11]]
 - **Papierwerkstatt, Station 3 „Papier verbinden/ weben“:** in ein Quadrat (10 × 10 cm) Streifen einschneiden (an der Oberkante einen Rand lassen), Papierstreifen einweben, Webfläche mit Papier hinterkleben und ev. eine Form ausschneiden (siehe Versuch „Papierweben“); die Quadrate werden am Ende auf Fotokarton (50 × 70 cm) zu einer Collage aufgeklebt (Gemeinschaftsarbeit). [[oot 31]] Alle Stationen bei [Papier – Herstellung, Sorten, Eigenschaften](#/thema/werken/papier-sorten).
-
-### Weitere Ideen
-- **Kartonwebrahmen bauen** und ein kleines Webbild (Untersetzer, Puppenteppich) weben. [[ohne Beleg]]
-- **Naturweben** an einem Astrahmen mit Gräsern, Federn und Blättern (Verbindung Schulgarten). [[ohne Beleg]]
-- **Gemeinschaftsweben** an einem großen Rahmen (z. B. Schulzaun) mit Stoffresten (BNE). [[ohne Beleg]]
-- **Weben früher:** Webstuhl im Museum, Weberberufe (KB, BO). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Menschenweben:** Kinder stehen als Kette, ein „Schuss-Kind“ schlängelt sich drüber und drunter (Seil).

@@ -33,36 +33,27 @@ Anwendungsbereich: Spiele; Fächerbindung: Bewegung und Sport. Entwickeln: Faser
 Reflektieren: eigene Arbeiten präsentieren; Erprobung im Sportunterricht; darüber sprechen, welche anderen Textilien außer dem Ball im Sportunterricht eine Rolle spielen: Schwungtuch, Seile, Netze, Bänder, Tücher, Matten, Trampolin.
 
 ### Knoten
-- **Überhandknoten (einfacher Knoten):** Mit dem Fadenende eine Schlaufe legen und das Ende durch die Schlaufe ziehen. Er dient zum Anbinden, als **Endknoten** beim Nähen oder – mit zwei Fäden zusammen – zum **Verlängern** eines Fadens. [[ohne Beleg]]
+- **Überhandknoten (einfacher Knoten):** Der Lehrplan 2010 nennt ihn zum Anbinden oder Festknoten und – mit zwei Fäden – zur Fadenverlängerung [[lpwe10 14]]; im Lehrplan 2026 gehört der Endknoten zum Vorbereiten des Fadens beim Nähen. [[lpwe26 13]]
 - **Schuhbindeknoten:** erst ein einfacher Knoten, dann eine **Schlaufe** mit einem Ende legen, das andere Ende herumführen und als zweite Schlaufe durch die Öffnung ziehen; beide Schlaufen fest ziehen. Er hält und lässt sich am Ende leicht wieder lösen; als Schmuck heißt er **Schleife**.
 
 ### Kordel drehen
-Eine Kordel ist ein Faden, der durch Drehen **dicker und fester** wird: [[ohne Beleg]]
+Das **Drehen einer Kordel** gehört im Lehrplan 2026 zu den verbindlichen Fertigungsverfahren: [[lpwe26 13]]
 1. Einen Faden (oder mehrere) etwa dreimal so lang wie die gewünschte Kordel abschneiden und die Enden verknoten.
 2. Ein Kind hält ein Ende fest (oder es wird an einen Haken gehängt), das andere Kind steckt einen Bleistift in die Schlaufe und **dreht** in eine Richtung, bis der Faden sich zu kringeln beginnt.
 3. Faden gespannt halten, in der **Mitte** fassen und beide Enden zusammenführen.
 4. Mitte loslassen: Der Faden dreht sich **von selbst** zu einer Kordel. Enden verknoten.
 
 ### Dreier-Zopf flechten
-Drei Stränge (Wolle, Stoffstreifen, Bast) oben zusammenknoten und befestigen. Abwechselnd den **rechten Strang über den mittleren** und den **linken Strang über den mittleren** legen. Gleichmäßig ziehen, am Ende verknoten. Daraus werden Armbänder, Schlüsselanhänger, Henkel oder Haarbänder. [[ohne Beleg]]
+Das **Flechten eines Dreier-Zopfes** ist im Lehrplan 2026 fakultativ. [[lpwe26 13]]
 
 ### Fadenlegen
-Fäden werden geschnitten, gelegt und aufgeklebt: [[ohne Beleg]]
+Der Lehrplan 2026 nennt (fakultativ) das Schneiden, Legen und Kleben von Fäden beim freien oder flächenfüllenden Fadenlegen: [[lpwe26 13]]
 - **freies Fadenlegen:** Umrisse von Figuren oder grafischen Formen (Spirale, Welle) mit einem Faden nachlegen.
 - **flächenfüllendes (gebundenes) Fadenlegen:** eine Fläche Reihe an Reihe oder spiralförmig mit Fäden füllen – es entstehen Bilder.
 Auf festem Karton mit Bastelkleber arbeiten; Fäden nicht spannen, sondern auflegen.
 
-## Typische Fehler
-- Beim Kordeldrehen loslassen, bevor die Enden zusammen sind – alles verheddert sich. [[ohne Beleg]]
-- Beim Zopf zweimal dieselbe Seite nehmen. [[ohne Beleg]]
-- Zu dünne Fäden für Anfänger. [[ohne Beleg]]
-
 ## Bilder
 ![Überhandknoten, Kordel und Dreier-Zopf](werken/knoten.svg)
-
-## Versuche
-### Wie fest ist eine Kordel?
-Einen einfachen Faden und eine Kordel aus demselben Faden belasten (z. B. mit einem Eimerchen Sand): Was hält mehr? [[ohne Beleg]]
 
 ## Unterrichtsideen
 ### Aus der Handreichung
@@ -70,12 +61,6 @@ Einen einfachen Faden und eine Kordel aus demselben Faden belasten (z. B. mit ei
 - **Schnur drehen, fädeln – Fädelspiele** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten): Material Filz, Woll- und Garnreste, Holzperlen, Klettband; Werkzeug Schere, Nadel, Lochzange; Verfahren umformen (fädeln, drehen). Entwickeln: Motorik kontrollieren und steuern; Herstellen: Materialien verarbeiten und richtig entsorgen. [[oot 11]]
 - **Wickeln – Herz** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten): Fäden und Fasern erkunden, wickeln, Schnur drehen; Material Wolle, Karton, Holzleisten (Rahmen), Klebstoff; Werkzeug Schere; Verfahren wickeln, Schnur drehen. [[oot 12]]
 - **Fadenbild** (Jahresplanung 1. Klasse, 2 Unterrichtseinheiten): Material Filz, Wolle, Klebstoff; Werkzeug Schere; Verfahren trieseln (- aufdrehen von Schnüren, Garnen,…); dazu Werkraumordnung und Sicherheitsbestimmungen einhalten. [[oot 11]]
-
-### Weitere Ideen
-- **Schleifen-Führerschein:** Schuhe binden üben (Schuhattrappe aus Karton). [[ohne Beleg]]
-- **Kordel als Aufhänger** für Fensterschmuck oder Anhänger. [[ohne Beleg]]
-- **Freundschaftsbänder** flechten und verschenken. [[ohne Beleg]]
-- **Fadenbild** als Gemeinschaftswerk (Jahreszeitenbild). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Knoten-Staffel:** Wer knüpft am schnellsten fünf Überhandknoten?

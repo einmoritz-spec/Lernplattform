@@ -177,6 +177,9 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | werken | ton.md | 17 | 0 | 2 | 15 |
 | werken | fasern-faeden.md | 16 | 0 | 2 | 14 |
 | werken | filzen.md | 14 | 0 | 3 | 11 |
+| werken | weben.md | 13 | 1 | 1 | 11 |
+| werken | naehen-sticken.md | 17 | 0 | 2 | 15 |
+| werken | knoten-flechten.md | 12 | 0 | 4 | 8 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -1744,3 +1747,54 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Filzbild** als Gemeinschaftsarbeit zu einem Thema (Jahreszeiten, Unterwasserwelt).
 - Unterrichtsideen / Weitere Ideen: - **Filzhülle** für einen Stein (Handschmeichler) oder eine Seife (Seifensäckchen).
 - Unterrichtsideen / Weitere Ideen: - **Filz in anderen Kulturen:** Jurte, Filzhut (KB).
+
+### werken/weben.md
+
+- Sachinfo „Webgeräte“: **Kartonwebrahmen:** ein Stück fester Karton mit eingeschnittenen Kerben oben und unten.
+- Sachinfo „Arbeitsschritte“, Schritt 1 (ersetzt): **Kette spannen:** Kettfaden gleichmäßig straff um die Kerben oder Nägel führen, Anfang und Ende festknoten.
+- Sachinfo „Muster“: Streifen (Farbwechsel nach einigen Reihen), Karos (Kette und Schuss in Farben), Einweben anderer Materialien (Stoffstreifen, Federn, Zweige, Bast). Webstühle gibt es seit der Jungsteinzeit; die Erfindung mechanischer Webstühle veränderte im 18./19. Jahrhundert die Arbeitswelt (KB, BO).
+- Versuche „Papierweben“ (Satz): Die eingeschnittenen Streifen entsprechen der Kette, die eingewebten Papierstreifen dem Schuss – so wird das Prinzip schnell sichtbar (Schuleingangsphase).
+- Versuche „Gewebe untersuchen“: Ein grobes Gewebe ausfransen: Welche Fäden sind Kette, welche Schuss? (Kette läuft parallel zur festen Webkante.)
+- Sachinfo / Webgeräte: - **Kartonwebrahmen:** ein Stück fester Karton mit eingeschnittenen Kerben oben und unten.
+- Typische Fehler: - Schussfaden zu straff – das Gewebe wird in der Mitte schmal.
+- Typische Fehler: - Zwei Reihen hintereinander gleich weben – das Gewebe hält nicht.
+- Typische Fehler: - Kette zu locker gespannt.
+- Unterrichtsideen / Weitere Ideen: - **Kartonwebrahmen bauen** und ein kleines Webbild (Untersetzer, Puppenteppich) weben.
+- Unterrichtsideen / Weitere Ideen: - **Naturweben** an einem Astrahmen mit Gräsern, Federn und Blättern (Verbindung Schulgarten).
+- Unterrichtsideen / Weitere Ideen: - **Gemeinschaftsweben** an einem großen Rahmen (z. B. Schulzaun) mit Stoffresten (BNE).
+- Unterrichtsideen / Weitere Ideen: - **Weben früher:** Webstuhl im Museum, Weberberufe (KB, BO).
+
+### werken/naehen-sticken.md
+
+- Sachinfo „Arbeitsmittel“: **Sticknadeln** haben ein großes Öhr und eine stumpfe Spitze (für Zählstoffe wie Aida oder Stramin), **Nähnadeln** eine scharfe Spitze. Dazu: Stick- oder Nähgarn, **Stoffschere** (nur für Stoff!), Stecknadeln mit Kopf, Nadelkissen, **Einfädler**, Schneiderkreide, Schablonen. Nadeln werden nach der Stunde **gezählt** und ins Nadelkissen gesteckt.
+- Sachinfo „Faden vorbereiten“, Schritt 1: Faden etwa **so lang wie der Arm** abschneiden (längere Fäden verknoten sich).
+- Sachinfo „Die Stiche“ (ersetzt; Tabelle Stich – So geht er – Verwendung): Die Stiche sind eine eigene Zusammenstellung. | **Vorstich** – gleich lange Stiche auf und ab, wie eine gestrichelte Linie – Heften, einfache Naht, Zierlinie | **Steppstich** – einen Stich vor, einen halben zurück: Oben entsteht eine durchgehende Linie – feste Naht | **Überwendlichstich** – Faden wird immer von derselben Seite über die Stoffkante geführt – Kanten zusammennähen (z. B. Filztasche) | **Langettenstich** – Schlaufenstich an der Kante: Nadel von vorn einstechen, Faden unter der Nadel durchführen – Kanten einfassen, Zierrand | **Kreuzstich** – zwei schräge Stiche über ein Kästchen, die sich kreuzen; alle Oberstiche in dieselbe Richtung – Sticken auf Zählstoff
+- Sachinfo „Fadenende sichern“ (ersetzt): Am Ende den Faden auf der Rückseite **vernähen**: mehrmals unter vorhandenen Stichen durchziehen oder einen kleinen Knoten in einer Schlaufe bilden. Faden erst dann abschneiden.
+- Sachinfo „Stoff verarbeiten“: Teile mit **Schablone oder Schnittmuster** auf den Stoff übertragen, mit der Stoffschere **zuschneiden**, mit Stecknadeln oder Vorstich **heften**, dann nähen. Für Anfänger eignet sich **Filz**: Er franst nicht aus.
+- Sachinfo „Applikation und Knopf“: Eine **Applikation** ist ein Stoff- oder Filzmotiv, das mit Überwendlich- oder Langettenstichen auf einen Grundstoff genäht (oder bei kleinen Teilen geklebt) wird. **Knopf annähen:** Position markieren, von hinten durch ein Loch nach oben, durch das gegenüberliegende Loch nach unten, mehrmals wiederholen (bei vier Löchern parallel oder über Kreuz), Faden einige Male um die Stiche unter dem Knopf wickeln (**Stiel**), hinten vernähen.
+- Sachinfo „Sicherheit“: Nadeln nie in den Mund nehmen, immer ins Nadelkissen stecken, vom Körper weg stechen, Abstand zum Nachbarn.
+- Versuche „Welche Naht hält?“: Zwei Stoffstreifen einmal mit Vorstich, einmal mit Steppstich verbinden und vorsichtig auseinanderziehen.
+- Typische Fehler: - Viel zu langer Faden – er verknotet sich ständig.
+- Typische Fehler: - Endknoten vergessen – der Faden rutscht durch.
+- Typische Fehler: - Stiche ungleich lang oder zu weit vom Rand.
+- Typische Fehler: - Mit der Papierschere Stoff schneiden (und umgekehrt).
+- Unterrichtsideen / Weitere Ideen: - **Nähführerschein:** Einfädeln, Knoten, Vorstich, Vernähen, Knopf.
+- Unterrichtsideen / Weitere Ideen: - **Stickkarten:** Löcher in Karton vorstechen, mit Wolle besticken (Schuleingangsphase als Vorübung).
+- Unterrichtsideen / Weitere Ideen: - **Filztäschchen** oder **Handyhülle** mit Überwendlichstich und Applikation.
+- Unterrichtsideen / Weitere Ideen: - **Kreuzstich-Lesezeichen** auf Aida.
+- Unterrichtsideen / Weitere Ideen: - **Reparatur-Werkstatt:** Knöpfe annähen, kleine Löcher stopfen (BNE).
+
+### werken/knoten-flechten.md
+
+- Sachinfo „Knoten“ (ersetzt): **Überhandknoten (einfacher Knoten):** Mit dem Fadenende eine Schlaufe legen und das Ende durch die Schlaufe ziehen. Er dient zum Anbinden, als **Endknoten** beim Nähen oder – mit zwei Fäden zusammen – zum **Verlängern** eines Fadens.
+- Sachinfo „Kordel drehen“ (ersetzt): Eine Kordel ist ein Faden, der durch Drehen **dicker und fester** wird:
+- Sachinfo „Dreier-Zopf flechten“ (ersetzt): Drei Stränge (Wolle, Stoffstreifen, Bast) oben zusammenknoten und befestigen. Abwechselnd den **rechten Strang über den mittleren** und den **linken Strang über den mittleren** legen. Gleichmäßig ziehen, am Ende verknoten. Daraus werden Armbänder, Schlüsselanhänger, Henkel oder Haarbänder.
+- Sachinfo „Fadenlegen“ (ersetzt): Fäden werden geschnitten, gelegt und aufgeklebt:
+- Versuche „Wie fest ist eine Kordel?“: Einen einfachen Faden und eine Kordel aus demselben Faden belasten (z. B. mit einem Eimerchen Sand): Was hält mehr?
+- Typische Fehler: - Beim Kordeldrehen loslassen, bevor die Enden zusammen sind – alles verheddert sich.
+- Typische Fehler: - Beim Zopf zweimal dieselbe Seite nehmen.
+- Typische Fehler: - Zu dünne Fäden für Anfänger.
+- Unterrichtsideen / Weitere Ideen: - **Schleifen-Führerschein:** Schuhe binden üben (Schuhattrappe aus Karton).
+- Unterrichtsideen / Weitere Ideen: - **Kordel als Aufhänger** für Fensterschmuck oder Anhänger.
+- Unterrichtsideen / Weitere Ideen: - **Freundschaftsbänder** flechten und verschenken.
+- Unterrichtsideen / Weitere Ideen: - **Fadenbild** als Gemeinschaftswerk (Jahreszeitenbild).
