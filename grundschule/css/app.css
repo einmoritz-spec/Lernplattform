@@ -891,7 +891,7 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-lr i{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.88);color:var(--arb-g)}
 .arb-lr svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .arb-nix{grid-column:1/-1;color:var(--hell);padding:30px 0;text-align:center}
-.arb-wahl{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;background:var(--tinte);color:#fff;border-radius:12px;padding:7px 8px 7px 15px;font-size:13.5px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25);white-space:nowrap;z-index:2}
+.arb-wahl{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;background:#1e2633;color:#fff;border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:7px 8px 7px 15px;font-size:13.5px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25);white-space:nowrap;z-index:2}
 .arb-wahl button,.arb-wahl a{font:inherit;color:#fff;background:none;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:5px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
 .arb-wahl svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
 .arb-seg{display:inline-flex;border:1px solid rgba(255,255,255,.25);border-radius:8px;overflow:hidden}
