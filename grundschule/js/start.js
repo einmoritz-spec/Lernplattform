@@ -1,0 +1,332 @@
+/* Startseite: Fächer als Liste links, rechts „Mein Überblick“ mit Widgets, die man selbst hinzufügt (anfangs leer).
+   Widgets: Kalender (Woche, Monat, Agenda), Als Nächstes, Weiterarbeiten, Gerade dran, Zu erledigen, Idee für zwischendurch,
+   Bis zu den Ferien, Arbeitsblätter, Merkliste. Größe S/M/L (4/8/12 Spalten), Reihenfolge per Ziehen, Einstellungen je Widget
+   (z. B. Kalender-Ansicht) werden gemerkt: localStorage „gsp.start“. Daten aus Stunden- und Jahresplanung (js/planung*.js, jahr.js). */
+(() => {
+  const LS = "gsp.start";
+  const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const ic = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.startsWith("<") ? d : `<path d="${d}"/>`}</svg>`;
+  const IC = {
+    such: ic('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'), plus: ic("M12 5v14M5 12h14"), links: ic("M15 6l-6 6 6 6"), rechts: ic("M9 6l6 6-6 6"),
+    haken: ic("M5 12.5l4.5 4.5L19 7"), play: ic("M8 5.5v13l10.5-6.5z"), regler: ic('<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M18 18h2"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="16" cy="18" r="2"/>'),
+    kal: ic('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'), blatt: ic("M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6"),
+    wuerfel: ic('<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1"/><circle cx="15" cy="15" r="1"/><circle cx="15" cy="9" r="1"/><circle cx="9" cy="15" r="1"/>'),
+    sonne: ic('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/>'),
+    griff: ic('<circle cx="9" cy="6" r="1.2"/><circle cx="15" cy="6" r="1.2"/><circle cx="9" cy="12" r="1.2"/><circle cx="15" cy="12" r="1.2"/><circle cx="9" cy="18" r="1.2"/><circle cx="15" cy="18" r="1.2"/>'),
+    weg: ic("M6 6l12 12M18 6L6 18"), mehr: ic('<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>'),
+    merk: ic("M6 3h12v18l-6-4-6 4z"), ordner: ic("M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"),
+    liste: ic("M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"), stern: ic("M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"),
+  };
+  const FN = { mathe: "Mathe", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
+  const WT = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"], WT_L = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+  const MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const datum = s => new Date(s + "T12:00");
+  const plus = (s, n) => iso(new Date(datum(s).getTime() + n * 864e5));
+  const montag = s => { const d = datum(s); return plus(s, -((d.getDay() + 6) % 7)); };
+  const kurz = s => { const d = datum(s); return `${d.getDate()}.${d.getMonth() + 1}.`; };
+  const min = s => { const m = /^(\d{1,2}):(\d{2})$/.exec(s || ""); return m ? +m[1] * 60 + +m[2] : null; };
+  const jetztMin = () => { const n = new Date(); return n.getHours() * 60 + n.getMinutes(); };
+  const heute = () => iso(new Date());
+
+  let S = { w: [] };
+  const laden = () => { try { S = { w: [], ...JSON.parse(localStorage.getItem(LS)) }; } catch { S = { w: [] }; } };
+  const speichern = () => { try { localStorage.setItem(LS, JSON.stringify(S)); } catch { } };
+  let C, el, bearbeiten = false, plan = null;
+  const sitzung = {}; // Blättern im Kalender (nicht gespeichert)
+
+  /* ---------- Planung im Hintergrund laden (nur wenn ein Widget sie braucht) ---------- */
+  async function planungBereit() {
+    if (!plan) plan = (async () => { await C.planungLaden(); window.Planung.init({ Z: C.Z, LAENDER: C.LAENDER, thema: C.thema }); await window.PlanKlassen.kalender(); await window.Jahresplan.kalLaden();
+      const k = window.PlanKlassen.aktiv(); if (k) await window.Jahresplan.laufend(k, montag(heute())); /* ordnet ältere Jahrespläne der Klasse zu (Termine) */ })();
+    return plan;
+  }
+  const PK = () => window.PlanKlassen, PL = () => window.PL;
+
+  /* ---------- Widgets ---------- */
+  const W = {
+    kalender: { name: "Kalender", klein: "Woche, Monat oder Agenda", icon: IC.kal, std: "M", planung: true, zeichne: kalender },
+    naechstes: { name: "Als Nächstes", klein: "die nächste Stunde", icon: IC.play, std: "S", planung: true, zeichne: naechstes },
+    weiter: { name: "Weiterarbeiten", klein: "zuletzt Stunden, Blätter, Themen", icon: IC.blatt, std: "S", planung: true, zeichne: weiter },
+    dran: { name: "Gerade dran", klein: "Themen aus dem Jahresplan", icon: IC.liste, std: "S", planung: true, zeichne: dran },
+    todo: { name: "Zu erledigen", klein: "Reflexionen, ungeplante Stunden", icon: IC.haken, std: "S", planung: true, zeichne: todo },
+    idee: { name: "Idee für zwischendurch", klein: "aus dem Klassenleben", icon: IC.wuerfel, std: "S", zeichne: idee },
+    ferien: { name: "Bis zu den Ferien", klein: "Schultage bis zu den nächsten Ferien", icon: IC.sonne, std: "S", planung: true, zeichne: ferien },
+    blaetter: { name: "Arbeitsblätter", klein: "neues Blatt, zuletzt bearbeitet", icon: IC.ordner, std: "S", zeichne: blaetter },
+    merk: { name: "Merkliste", klein: "gemerkte Themen", icon: IC.merk, std: "S", zeichne: merk },
+  };
+  const kopfW = (titel, rechts = "") => `<div class="stw-k"><h3>${titel}</h3>${rechts ? `<div class="stw-r">${rechts}</div>` : ""}</div>`;
+  const ohneKlasse = () => `<a class="stw-leer" href="#/gestalten/planung">${IC.kal}<span>Klasse und Stundenplan in der Stundenplanung anlegen</span></a>`;
+  const fachVon = p => PL().themaVon(p)?.fach || p.fach || "";
+  const seg = (wahl, an, data) => `<div class="stw-seg">${wahl.map(([k, n]) => `<button data-${data}="${k}" class="${k === an ? "an" : ""}">${n}</button>`).join("")}</div>`;
+
+  /* Kalender */
+  async function kalender(box, w) {
+    const k = PK().aktiv(), ansicht = w.ansicht || "woche";
+    const anzeige = w.g === "S" && ansicht === "woche" ? "agenda" : ansicht;
+    const rechts = seg([["woche", "Woche"], ["monat", "Monat"], ["agenda", "Agenda"]], ansicht, "ansicht") + (anzeige !== "agenda" ? `<button class="stw-p" data-blaettern="-1" aria-label="Zurück">${IC.links}</button><button class="stw-p" data-blaettern="1" aria-label="Weiter">${IC.rechts}</button>` : "") + `<button class="stw-p" data-kaleinst aria-label="Einstellungen">${IC.mehr}</button>`;
+    if (!k) { box.innerHTML = kopfW("Kalender", rechts) + ohneKlasse(); return; }
+    const alle = PK().stundenVon(k), hh = heute(), jm = jetztMin();
+    const morgen = (() => { let s = plus(hh, 1); for (let i = 0; i < 30 && PK().frei(s); i++) s = plus(s, 1); return s; })();
+    const zeigen = x => x.fach && (PK().istPortal(x.fach) || w.andere);
+    const pill = (s, x, kurzform) => {
+      const p = alle.find(q => q.datum === s && PK().nrVon(q, k) === x.nr), f = (p && fachVon(p)) || x.fach, portal = PK().istPortal(f);
+      const stil = `--f:${portal ? `var(--${f})` : "#b5aea2"}`;
+      if (p) {
+        const vorbei = s < hh || (s === hh && min(x.bis) <= jm), jetzt = s === hh && min(x.von) <= jm && jm < min(x.bis), ref = PL().reflektiert(p);
+        const t = PL().themaVon(p);
+        return `<a class="stw-st ${jetzt ? "jetzt" : ""} ${portal ? "" : "andere"}" href="#/gestalten/planung/${p.id}" style="${stil}">${kurzform ? "" : `<small>${esc(x.von)}</small>`}<b>${esc(p.titel || t?.titel || PK().fachName(f))}</b>${ref ? `<i class="ok">${IC.haken}</i>` : vorbei ? `<i class="of"></i>` : ""}</a>`;
+      }
+      if (!portal) return `<span class="stw-st andere leer" style="${stil}">${kurzform ? "" : `<small>${esc(x.von)}</small>`}<b>${esc(PK().fachName(f))}</b></span>`;
+      return `<button class="stw-st leer" data-slot="${s}|${x.nr}" style="${stil}">${kurzform ? "" : `<small>${esc(x.von)}</small>`}<b>+ ${esc(PK().fachName(f))}</b></button>`;
+    };
+    let inhalt = "", titel = "";
+    if (anzeige === "woche") {
+      const mo = plus(montag(hh), 7 * (sitzung.kal || 0)), tage = [0, 1, 2, 3, 4].map(i => plus(mo, i));
+      const termin = window.Jahresplan?.termin?.(k, mo) || "";
+      titel = `KW ${PK().kw(mo)}`;
+      inhalt = `${termin ? `<span class="stw-termin">${esc(termin)}</span>` : ""}<div class="stw-woche">${tage.map(s => {
+        const fr = PK().frei(s), d = datum(s);
+        return `<div class="stw-tag ${s === hh ? "heute" : s < hh ? "vorbei" : ""}" ><button class="stw-tk" data-tag="${s}"><b>${WT[d.getDay()]}</b><span>${d.getDate()}.</span>${s === hh ? "<em>heute</em>" : s === morgen ? "<em class=m>morgen</em>" : ""}</button>
+          ${fr ? `<div class="stw-frei">${esc(fr)}</div>` : PK().tagesStunden(k, s).filter(zeigen).map(x => pill(s, x)).join("")}</div>`;
+      }).join("")}</div>`;
+    } else if (anzeige === "monat") {
+      const b = new Date(); b.setDate(1); b.setMonth(b.getMonth() + (sitzung.kal || 0));
+      const erster = iso(b), start = montag(erster), monat = b.getMonth();
+      titel = `${MON[monat]} ${b.getFullYear()}`;
+      const zellen = [];
+      for (let i = 0; i < 42; i++) {
+        const s = plus(start, i), d = datum(s); if (i >= 35 && d.getMonth() !== monat) break;
+        const we = d.getDay() === 0 || d.getDay() === 6, fr = !we && PK().frei(s);
+        const f = [...new Set(alle.filter(p => p.datum === s).map(fachVon).filter(Boolean))].slice(0, 4);
+        zellen.push(`<button class="stw-d ${d.getMonth() !== monat ? "aus" : ""} ${we ? "we" : ""} ${fr ? "fer" : ""} ${s === hh ? "heute" : ""} ${s === morgen ? "morgen" : ""}" data-tag="${s}" ${fr ? `data-tip="${esc(fr)}"` : ""}><b>${d.getDate()}</b><span class="stw-pk">${f.map(x => `<i style="--f:var(--${x})"></i>`).join("")}</span></button>`);
+      }
+      inhalt = `<div class="stw-mon">${["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map(x => `<div class="stw-wd">${x}</div>`).join("")}${zellen.join("")}</div>`;
+    } else {
+      const tag = (s, name) => { const fr = PK().frei(s), l = fr ? [] : PK().tagesStunden(k, s).filter(zeigen);
+        return `<div class="stw-ag-h">${name}${fr ? " · " + esc(fr) : ""}</div>${l.map(x => { const p = alle.find(q => q.datum === s && PK().nrVon(q, k) === x.nr), f = (p && fachVon(p)) || x.fach, portal = PK().istPortal(f);
+          const vorbei = s === hh && min(x.bis) <= jm, jetzt = s === hh && min(x.von) <= jm && jm < min(x.bis), bald = s === hh && !jetzt && min(x.von) > jm && min(x.von) - jm <= 60;
+          const t = p && PL().themaVon(p);
+          return `<${p ? `a href="#/gestalten/planung/${p.id}"` : portal ? `button data-slot="${s}|${x.nr}"` : "div"} class="stw-ag ${vorbei ? "vorbei" : ""} ${jetzt || bald ? "jetzt" : ""}" style="--f:${portal ? `var(--${f})` : "#b5aea2"}"><time>${esc(x.von)}</time><span><b>${esc(p ? p.titel || t?.titel || PK().fachName(f) : PK().fachName(f))}</b><small>${esc([PK().fachName(f) !== (p?.titel || t?.titel) && p ? PK().fachName(f) : "", x.nr + ". Std."].filter(Boolean).join(" · "))}</small></span>${jetzt ? `<em>läuft</em>` : bald ? `<em>in ${min(x.von) - jm} Min.</em>` : !p && portal ? `<i class="pl">+ planen</i>` : p && PL().reflektiert(p) ? `<i class="ok">${IC.haken}</i>` : ""}</${p ? "a" : portal ? "button" : "div"}>`; }).join("") || `<div class="stw-ag-leer">${fr ? "" : "Keine Stunden"}</div>`}`; };
+      const erster = PK().frei(hh) ? morgen : hh;
+      titel = "Agenda";
+      inhalt = tag(erster, erster === hh ? `Heute · ${WT[datum(hh).getDay()]} ${kurz(hh)}` : `${WT_L[datum(erster).getDay()]} · ${kurz(erster)}`) + (erster === hh ? tag(morgen, `${morgen === plus(hh, 1) ? "Morgen" : WT_L[datum(morgen).getDay()]} · ${kurz(morgen)}`) : "");
+    }
+    box.innerHTML = kopfW(titel, rechts) + `<div class="stw-kal ${anzeige}">${inhalt}</div>`;
+    box.onclick = async e => {
+      const a = e.target.closest("[data-ansicht]"); if (a) { w.ansicht = a.dataset.ansicht; sitzung.kal = 0; speichern(); return kalender(box, w); }
+      const b = e.target.closest("[data-blaettern]"); if (b) { sitzung.kal = (sitzung.kal || 0) + +b.dataset.blaettern; return kalender(box, w); }
+      if (e.target.closest("[data-kaleinst]")) return kalEinst(e.target.closest("[data-kaleinst]"), box, w);
+      const sl = e.target.closest("[data-slot]"); if (sl) { const [s, nr] = sl.dataset.slot.split("|"), x = PK().tagesStunden(k, s).find(y => y.nr === +nr); const lauf = (await window.Jahresplan.laufend(k, montag(s))).filter(y => y.fach === x.fach); return PK().neueStunde(sl, k, { datum: s, ...x }, lauf); }
+      const t = e.target.closest("[data-tag]"); if (t) return tagPop(t, k, t.dataset.tag, w);
+    };
+  }
+  function kalEinst(knopf, box, w) {
+    const sch = (k, n) => `<label class="sv-sch"><input type="checkbox" data-e="${k}" ${w[k] ? "checked" : ""}><span></span>${n}</label>`;
+    PL().pop(knopf, `<div class="pl-pop-titel">Kalender</div>${sch("andere", "Englisch, Sport, Musik …")}`, pp => {
+      pp.onchange = e => { const c = e.target.closest("[data-e]"); if (!c) return; w[c.dataset.e] = c.checked; speichern(); kalender(box, w); };
+    });
+  }
+  /* Tag antippen: seine Stunden, freie Stunden planen, Woche öffnen */
+  async function tagPop(knopf, k, s, w) {
+    const alle = PK().stundenVon(k), fr = PK().frei(s), d = datum(s);
+    const l = fr ? [] : PK().tagesStunden(k, s).filter(x => x.fach && (PK().istPortal(x.fach) || w.andere));
+    const lauf = await window.Jahresplan.laufend(k, montag(s));
+    PL().pop(knopf, `<div class="stw-tp-k"><b>${WT_L[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}</b><small>${[s === heute() ? "heute" : "", fr].filter(Boolean).join(" · ")}</small></div>
+      ${l.map(x => { const p = alle.find(q => q.datum === s && PK().nrVon(q, k) === x.nr), f = (p && fachVon(p)) || x.fach, t = p && PL().themaVon(p), th = lauf.find(y => y.fach === x.fach);
+        return p ? `<a class="stw-tp-z" href="#/gestalten/planung/${p.id}" style="--f:var(--${f})"><small>${x.nr}.</small><b>${esc(p.titel || t?.titel || PK().fachName(f))}</b>${PL().reflektiert(p) ? `<i class="ok">${IC.haken}</i>` : ""}</a>`
+          : PK().istPortal(f) ? `<button class="stw-tp-z leer" data-slot="${x.nr}" style="--f:var(--${f})"><small>${x.nr}.</small><b>${esc(PK().fachName(f))}${th ? ` · <span>${esc(th.titel)}</span>` : ""}</b><i class="pl">+ planen</i></button>`
+          : `<div class="stw-tp-z andere"><small>${x.nr}.</small><b>${esc(PK().fachName(f))}</b></div>`; }).join("") || (fr ? "" : `<div class="pl-hinweis">Keine Stunden laut Stundenplan</div>`)}
+      <button class="pl-knopf stw-tp-w" data-woche>${IC.kal}Woche öffnen</button>`, pp => {
+      pp.classList.add("stw-tp");
+      pp.onclick = e => {
+        const sl = e.target.closest("[data-slot]");
+        if (sl) { const x = PK().tagesStunden(k, s).find(y => y.nr === +sl.dataset.slot); pp.remove(); PK().neueStunde(knopf, k, { datum: s, ...x }, lauf.filter(y => y.fach === x.fach)); }
+        if (e.target.closest("[data-woche]")) { pp.remove(); window.PlanWoche.setzeWoche(montag(s)); location.hash = "#/gestalten/planung"; }
+      };
+    });
+  }
+
+  /* Als Nächstes: nächste geplante Stunde (heute läuft oder kommt, sonst die nächste an einem späteren Tag) */
+  async function naechstes(box, w) {
+    const k = PK().aktiv(); if (!k) { box.innerHTML = kopfW("Als Nächstes") + ohneKlasse(); return; }
+    const hh = heute(), jm = jetztMin();
+    const ende = p => (min(p.beginn) ?? 0) + (+p.dauer || 45);
+    const l = PK().stundenVon(k).filter(p => p.datum && (p.datum > hh || (p.datum === hh && ende(p) > jm))).sort((a, b) => a.datum.localeCompare(b.datum) || (min(a.beginn) ?? 0) - (min(b.beginn) ?? 0));
+    const p = l[0];
+    if (!p) {
+      const z = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken"].map(f => PK().naechsteFrei(k, f, hh, PK().tagesStunden(k, hh).filter(x => min(x.von) <= jm).length, 14)).filter(Boolean).sort((a, b) => a.datum.localeCompare(b.datum) || a.nr - b.nr)[0];
+      box.innerHTML = kopfW("Als Nächstes") + `<div class="stw-nx-leer">Keine Stunde geplant${z ? `<div class="stw-kn"><button class="stw-b h" data-plan>${IC.plus}${esc(PK().fachName(z.fach))} ${z.datum === plus(hh, 1) ? "morgen" : "am " + WT[datum(z.datum).getDay()] + " " + kurz(z.datum)} planen</button></div>` : ""}</div>`;
+      box.onclick = e => { if (e.target.closest("[data-plan]") && z) PK().neueStunde(e.target.closest("[data-plan]"), k, z); };
+      return;
+    }
+    const t = PL().themaVon(p), f = fachVon(p) || "akzent", nr = PK().nrVon(p, k), b = min(p.beginn) ?? 0;
+    const wann = p.datum === hh ? (b <= jm ? `<em class="laeuft">läuft</em>` : `<em>in ${b - jm < 60 ? (b - jm) + " Min." : Math.round((b - jm) / 6) / 10 + " Std."}</em>`) : `<span>${p.datum === plus(hh, 1) ? "morgen" : WT_L[datum(p.datum).getDay()] + ", " + kurz(p.datum)}</span>`;
+    const ges = p.phasen.reduce((a, x) => a + (+x.min || 0), 0) || 1;
+    box.innerHTML = kopfW("Als Nächstes") + `<div class="stw-nx" style="--f:var(--${f})"><div class="stw-nx-z">${nr ? nr + ". Stunde · " : ""}${esc(p.beginn)} ${wann}</div>
+      <a class="stw-nx-t" href="#/gestalten/planung/${p.id}">${esc(p.titel || t?.titel || "Stunde")}</a><div class="stw-nx-m"><i></i>${esc([FN[f] || "", t && p.titel ? t.titel : "", k.name].filter(Boolean).join(" · "))}</div>
+      <div class="stw-nx-ph">${p.phasen.filter(x => +x.min).map(x => `<i style="flex:${x.min}" data-tip="${esc(x.phase)} · ${x.min} Min."></i>`).join("")}</div>
+      <div class="stw-kn"><button class="stw-b h" data-halten>${IC.play}An der Tafel halten</button><a class="stw-b" href="#/gestalten/planung/${p.id}">Öffnen</a></div></div>`;
+    box.onclick = async e => { if (!e.target.closest("[data-halten]")) return; if (!window.PlanungHalten) await C.ladeSkript("js/planung-halten.js"); window.PlanungHalten.start(p, t); };
+  }
+
+  /* Weiterarbeiten: zuletzt bearbeitete Stunden und Blätter, zuletzt angesehene Themen */
+  async function weiter(box, w) {
+    const n = w.g === "S" ? 4 : 6;
+    const st = [...PL().P].sort((a, b) => (b.geaendert || 0) - (a.geaendert || 0)).slice(0, 2).map(p => { const t = PL().themaVon(p); return { t: p.geaendert || 0, html: `<a href="#/gestalten/planung/${p.id}" style="--f:var(--${fachVon(p) || "akzent"})"><span class="stw-ic">${IC.kal}</span><span><b>${esc(p.titel || t?.titel || "Stunde")}</b><small>Stunde${p.datum ? " · " + kurz(p.datum) : ""}</small></span></a>` }; });
+    const bl = (window.ABSpeicher?.liste() || []).filter(d => d.bs?.length).sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, 2).map(d => ({ t: d.geoeffnet || d.geaendert || 0, html: `<a href="#/arbeitsblatt/${d.id}" style="--f:var(--akzent)"><span class="stw-ic">${IC.blatt}</span><span><b>${esc(d.name || "Arbeitsblatt")}</b><small>Arbeitsblatt${d.s?.klasse ? " · Kl. " + d.s.klasse : ""}</small></span></a>` }));
+    const th = C.Z.zuletzt.map(key => C.Z.index.find(t => t.fach + "/" + t.id === key)).filter(Boolean).slice(0, n).map(t => ({ t: 0, html: `<a href="#/thema/${t.fach}/${t.id}" style="--f:var(--${t.fach})"><span class="stw-ic bild"><img src="${esc(t.bild)}" alt=""></span><span><b>${esc(t.titel)}</b><small>Thema · ${FN[t.fach] || ""}</small></span></a>` }));
+    const l = [...[...st, ...bl].sort((a, b) => b.t - a.t), ...th].slice(0, n);
+    box.innerHTML = kopfW("Weiterarbeiten") + (l.length ? `<div class="stw-li">${l.map(x => x.html).join("")}</div>` : `<div class="stw-hin">Noch nichts geöffnet</div>`);
+  }
+
+  /* Gerade dran: Themen des Jahresplans in dieser Woche */
+  async function dran(box) {
+    const k = PK().aktiv(); if (!k) { box.innerHTML = kopfW("Gerade dran") + ohneKlasse(); return; }
+    const l = await window.Jahresplan.laufend(k, montag(heute()));
+    box.innerHTML = kopfW("Gerade dran", `<a class="stw-mehr" href="#/gestalten/jahr">Jahresplan${IC.rechts}</a>`) + (l.length ? `<div class="stw-dran">${l.map(x => `<button class="stw-dz" data-lauf="${esc(x.id)}" style="--f:var(--${x.fach});--p:${x.gesamt ? Math.min(100, Math.round(x.stunden.length / x.gesamt * 100)) : 0}%"><span class="f">${FN[x.fach]}${x.einheit ? " · Einheit" : ""}</span><b>${esc(x.titel)}</b>${x.gesamt ? `<small>${x.stunden.length}/${x.gesamt} Std.</small>` : ""}<i></i></button>`).join("")}</div>` : `<a class="stw-leer" href="#/gestalten/jahr">${IC.liste}<span>In dieser Woche ist im Jahresplan nichts eingetragen</span></a>`);
+    box.onclick = e => { const b = e.target.closest("[data-lauf]"); if (b) window.Jahresplan.balkenPop(b, k, b.dataset.lauf, () => dran(box)); };
+  }
+
+  /* Zu erledigen: offene Reflexionen (14 Tage), ungeplante Stunden der nächsten Schultage */
+  async function todo(box) {
+    const k = PK().aktiv(); if (!k) { box.innerHTML = kopfW("Zu erledigen") + ohneKlasse(); return; }
+    const hh = heute(), jm = jetztMin(), alle = PK().stundenVon(k);
+    const offen = alle.filter(p => p.datum && p.datum >= plus(hh, -14) && (p.datum < hh || (p.datum === hh && (min(p.beginn) ?? 0) + (+p.dauer || 45) <= jm)) && !PL().reflektiert(p)).sort((a, b) => a.datum.localeCompare(b.datum));
+    const z = [];
+    if (offen.length) z.push(`<a href="#/gestalten/planung/${offen[0].id}"><i class="o"></i><span>${offen.length === 1 ? "1 Stunde reflektieren" : offen.length + " Stunden reflektieren"}<small>${esc([...new Set(offen.map(p => WT[datum(p.datum).getDay()]))].join(", "))}</small></span>${IC.rechts}</a>`);
+    let s = hh, tage = 0;
+    while (tage < 5) {
+      if (!PK().frei(s)) {
+        const frei = PK().tagesStunden(k, s).filter(x => PK().istPortal(x.fach) && !alle.some(p => p.datum === s && PK().nrVon(p, k) === x.nr) && !(s === hh && min(x.von) <= jm));
+        if (frei.length) z.push(`<button data-tag="${s}"><i></i><span>${s === hh ? "Heute" : s === plus(hh, 1) ? "Morgen" : WT_L[datum(s).getDay()] + ", " + kurz(s)}: ${frei.length === 1 ? "1 Stunde" : frei.length + " Stunden"} ungeplant<small>${esc([...new Set(frei.map(x => PK().fachName(x.fach)))].join(", "))}</small></span>${IC.rechts}</button>`);
+        tage++;
+      }
+      s = plus(s, 1);
+    }
+    box.innerHTML = kopfW("Zu erledigen") + (z.length ? `<div class="stw-todo">${z.slice(0, 6).join("")}</div>` : `<div class="stw-hin ok">${IC.haken}Alles erledigt</div>`);
+    box.onclick = e => { const t = e.target.closest("[data-tag]"); if (t) tagPop(t, k, t.dataset.tag, {}); };
+  }
+
+  /* Idee für zwischendurch (Klassenleben) */
+  async function idee(box, w) {
+    const kl = await C.klassenleben(); const l = kl.eintraege.filter(e => !e.sammlung && (!w.kat || e.kategorie === w.kat));
+    if (!l.length) { box.innerHTML = kopfW("Idee für zwischendurch") + `<div class="stw-hin">Keine Ideen</div>`; return; }
+    const e = l.find(x => x.id === sitzung.idee) || l[Math.floor(Math.random() * l.length)]; sitzung.idee = e.id;
+    const kat = kl.kategorien.find(x => x.id === e.kategorie);
+    box.innerHTML = kopfW("Idee für zwischendurch", `<button class="stw-p" data-neu data-tip="Andere Idee">${IC.wuerfel}</button>`) + `<a class="stw-idee" href="#/gestalten/klassenleben/${e.kategorie}/${e.id}"><img src="bilder/gestalten/${e.kategorie}.svg" alt="" style="background:color-mix(in srgb,${kat?.farbe || "#e0901a"} 14%,#fff)"><span><small style="color:${kat?.farbe || "var(--grau)"}">${esc(kat?.name || "")}${e.dauer ? " · " + esc(e.dauer) + " Min." : ""}</small><b>${esc(e.titel)}</b><span>${esc(e.kurz || "")}</span></span></a>`;
+    box.onclick = x => { if (x.target.closest("[data-neu]")) { x.preventDefault(); sitzung.idee = null; idee(box, w); } };
+  }
+
+  /* Bis zu den Ferien */
+  async function ferien(box) {
+    const K = await window.Jahresplan.kalLaden(), land = PK().land(), hh = heute();
+    const f = (K.laender[land]?.ferien || []).filter(x => x[1] >= hh && !/Schulfreier Tag|beweglich/i.test(x[2])).sort((a, b) => a[0].localeCompare(b[0]))[0];
+    if (!f) { box.innerHTML = kopfW("Bis zu den Ferien") + `<div class="stw-hin">Keine Ferien eingetragen</div>`; return; }
+    if (f[0] <= hh) { box.innerHTML = kopfW("Ferien") + `<div class="stw-fer"><span class="n">${IC.sonne}</span><span><b>${esc(f[2])}</b><small>bis ${kurz(f[1])}</small></span></div>`; return; }
+    let n = 0; for (let s = hh; s < f[0]; s = plus(s, 1)) if (!PK().frei(s)) n++;
+    box.innerHTML = kopfW("Bis zu den Ferien") + `<div class="stw-fer"><span class="n">${n}</span><span><b>${n === 1 ? "Schultag" : "Schultage"}</b><small>${esc(f[2])} ab ${WT[datum(f[0]).getDay()]} ${kurz(f[0])}</small></span></div>`;
+  }
+
+  /* Arbeitsblätter */
+  async function blaetter(box, w) {
+    const docs = (window.ABSpeicher?.liste() || []).filter(d => d.bs?.length).sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, w.g === "S" ? 2 : 4);
+    box.innerHTML = kopfW("Arbeitsblätter") + `<div class="stw-ab"><a href="#/arbeitsblatt/neu/leer" class="stw-ab-bild"><img src="bilder/start-arbeitsblatt.svg" alt=""></a>
+      <div class="stw-kn"><a class="stw-b h" href="#/arbeitsblatt/neu/leer">${IC.plus}Neues Blatt</a><a class="stw-b" href="#/arbeitsblatt/alle">Meine Blätter</a></div></div>
+      ${docs.length ? `<div class="stw-li">${docs.map(d => `<a href="#/arbeitsblatt/${d.id}" style="--f:var(--akzent)"><span class="stw-ic">${IC.blatt}</span><span><b>${esc(d.name || "Arbeitsblatt")}</b><small>${d.bs.length} ${d.bs.length === 1 ? "Aufgabe" : "Aufgaben"}</small></span></a>`).join("")}</div>` : ""}`;
+  }
+
+  /* Merkliste */
+  async function merk(box, w) {
+    const l = C.Z.merk.map(key => C.Z.index.find(t => t.fach + "/" + t.id === key)).filter(Boolean);
+    box.innerHTML = kopfW("Merkliste", l.length ? `<a class="stw-mehr" href="#/merkliste">Alle${IC.rechts}</a>` : "") + (l.length ? `<div class="stw-li">${l.slice(0, w.g === "S" ? 4 : 8).map(t => `<a href="#/thema/${t.fach}/${t.id}" style="--f:var(--${t.fach})"><span class="stw-ic bild"><img src="${esc(t.bild)}" alt=""></span><span><b>${esc(t.titel)}</b><small>${FN[t.fach] || ""}</small></span></a>`).join("")}</div>` : `<div class="stw-hin">Im Thema mit dem Lesezeichen merken</div>`);
+  }
+
+  /* ---------- Seite ---------- */
+  function gruss() {
+    const h = new Date().getHours(); let name = ""; try { name = (JSON.parse(localStorage.getItem("gsp.planung.name")) || "").trim().split(/\s+/)[0]; } catch { }
+    return (h < 11 ? "Guten Morgen" : h < 18 ? "Hallo" : "Guten Abend") + (name ? ", " + name : "");
+  }
+  function zeige(ziel, ctx) {
+    C = ctx; el = ziel; bearbeiten = false; laden();
+    const d = new Date(), kwN = (() => { const x = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); const n = x.getUTCDay() || 7; x.setUTCDate(x.getUTCDate() + 4 - n); return Math.ceil(((x - new Date(Date.UTC(x.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7); })();
+    el.innerHTML = `<div class="st">
+      <aside class="st-links">
+        <button class="st-such" id="suchStart">${IC.such}<span>Suchen …</span><kbd>f</kbd></button>
+        <nav class="st-faecher">${ctx.faecher.map(f => `${f.trenn ? `<div class="st-trenn"></div>` : ""}<a href="#/${f.ziel || f.id}" class="st-fach" style="--f:var(--${f.farbe})"><img src="bilder/start-${f.id}.svg" alt=""><b>${esc(f.name)}</b>${f.zahl != null ? `<small>${f.zahl}</small>` : ""}</a>`).join("")}</nav>
+      </aside>
+      <main class="st-haupt">
+        <div class="st-kopf"><div><h1>${esc(gruss())}</h1><p>${WT_L[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]} · KW ${kwN}</p></div>
+          <button class="st-anpassen" id="stAnpassen" data-tip="Widgets hinzufügen, anordnen, Größe">${IC.regler}<span>Anpassen</span></button></div>
+        <div class="st-raster" id="stRaster"></div>
+      </main></div>`;
+    $("#suchStart", el).onclick = ctx.sucheAuf;
+    $("#stAnpassen", el).onclick = () => modus(!bearbeiten);
+    raster();
+  }
+  function raster() {
+    const r = $("#stRaster", el); if (!r) return;
+    const aktiv = S.w.filter(w => W[w.id]);
+    if (!aktiv.length && !bearbeiten) {
+      r.innerHTML = `<div class="st-leer"><div class="st-leer-t">${IC.plus}<b>Widget hinzufügen</b></div><div class="st-leer-chips">${Object.entries(W).map(([id, x]) => `<button data-add="${id}">${x.icon}${esc(x.name)}</button>`).join("")}</div></div>`;
+      r.onclick = e => { const b = e.target.closest("[data-add]"); if (b) { hinzu(b.dataset.add); raster(); } };
+      return;
+    }
+    r.onclick = null;
+    if (!aktiv.length) { r.innerHTML = `<div class="st-leer"><div class="st-leer-t">Rechts Widgets einschalten</div></div>`; return; }
+    r.innerHTML = aktiv.map((w, i) => `<section class="stw g${w.g || W[w.id].std}" data-i="${i}" data-id="${w.id}">
+      ${bearbeiten ? `<div class="stw-bearb"><button class="stw-griff" data-griff aria-label="Verschieben">${IC.griff}</button><span class="stw-gr">${["S", "M", "L"].map(g => `<button data-g="${g}" class="${(w.g || W[w.id].std) === g ? "an" : ""}">${g}</button>`).join("")}</span><button class="stw-x" data-weg data-tip="Entfernen">${IC.weg}</button></div>` : ""}
+      <div class="stw-in"><div class="stw-lade"></div></div></section>`).join("");
+    const braucht = aktiv.some(w => W[w.id].planung);
+    const fuellen = () => $$(".stw", r).forEach(s => { const w = aktiv[+s.dataset.i]; W[w.id].zeichne($(".stw-in", s), w).catch(e => { $(".stw-in", s).innerHTML = kopfW(W[w.id].name) + `<div class="stw-hin">Konnte nicht geladen werden</div>`; console.error(e); }); });
+    (braucht ? planungBereit() : Promise.resolve()).then(fuellen).catch(() => $$(".stw-in", r).forEach(x => { x.innerHTML = `<div class="stw-hin">Die Planung konnte nicht geladen werden</div>`; }));
+    if (bearbeiten) bearbBinden(r, aktiv);
+  }
+  const hinzu = id => { if (!S.w.some(w => w.id === id)) S.w.push({ id, g: W[id].std }); speichern(); };
+  function bearbBinden(r, aktiv) {
+    r.onclick = e => {
+      const s = e.target.closest(".stw"); if (!s) return; const w = aktiv[+s.dataset.i];
+      const g = e.target.closest("[data-g]"); if (g) { w.g = g.dataset.g; speichern(); raster(); return; }
+      if (e.target.closest("[data-weg]")) { S.w = S.w.filter(x => x !== w); speichern(); raster(); schubNeu(); }
+    };
+    r.onpointerdown = e => {
+      const h = e.target.closest("[data-griff]"); if (!h) return; e.preventDefault();
+      const s = h.closest(".stw"); s.classList.add("zieht"); r.classList.add("ordnen");
+      const bewegen = ev => {
+        const ziel = document.elementsFromPoint(ev.clientX, ev.clientY).map(x => x.closest?.(".stw")).find(x => x && x !== s); if (!ziel) return;
+        const b = ziel.getBoundingClientRect(), nach = ev.clientY > b.top + b.height / 2 || (ev.clientX > b.left + b.width / 2 && ev.clientY > b.top + b.height * .25);
+        ziel[nach ? "after" : "before"](s);
+      };
+      const los = () => { removeEventListener("pointermove", bewegen); removeEventListener("pointerup", los); s.classList.remove("zieht"); r.classList.remove("ordnen");
+        const ids = $$(".stw", r).map(x => x.dataset.id); S.w.sort((a, b) => ids.indexOf(a.id) - ids.indexOf(b.id)); speichern(); raster(); };
+      addEventListener("pointermove", bewegen); addEventListener("pointerup", los);
+    };
+  }
+  /* Anpassen: Rahmen um die Widgets, rechts die Liste zum Ein- und Ausschalten */
+  function modus(an) {
+    bearbeiten = an; document.body.classList.toggle("st-bearb", an);
+    $("#stAnpassen", el).innerHTML = an ? `${IC.haken}<span>Fertig</span>` : `${IC.regler}<span>Anpassen</span>`;
+    $("#stAnpassen", el).classList.toggle("an", an);
+    $(".st-schub")?.remove();
+    if (an) {
+      const sb = document.createElement("aside"); sb.className = "st-schub"; document.body.append(sb); schubNeu();
+      sb.onchange = e => { const c = e.target.closest("[data-w]"); if (!c) return; if (c.checked) hinzu(c.dataset.w); else { S.w = S.w.filter(w => w.id !== c.dataset.w); speichern(); } raster(); };
+      sb.onclick = e => { if (e.target.closest("[data-zu]")) modus(false); };
+      const esc2 = e => { if (e.key === "Escape" && bearbeiten && !document.querySelector(".pl-pop")) { e.stopPropagation(); modus(false); } if (!bearbeiten) removeEventListener("keydown", esc2, true); };
+      addEventListener("keydown", esc2, true);
+    }
+    raster();
+  }
+  function schubNeu() {
+    const sb = $(".st-schub"); if (!sb) return;
+    sb.innerHTML = `<div class="st-schub-k"><b>Widgets</b><button class="stw-x" data-zu aria-label="Fertig">${IC.weg}</button></div>
+      ${Object.entries(W).map(([id, x]) => `<label class="st-wi"><span class="st-wi-ic">${x.icon}</span><span><b>${esc(x.name)}</b><small>${esc(x.klein)}</small></span><input type="checkbox" data-w="${id}" ${S.w.some(w => w.id === id) ? "checked" : ""}><i></i></label>`).join("")}`;
+  }
+  /* Beim Verlassen der Startseite aufräumen */
+  addEventListener("hashchange", () => { if (bearbeiten && location.hash && location.hash !== "#/") { bearbeiten = false; document.body.classList.remove("st-bearb"); $(".st-schub")?.remove(); } });
+  /* Minütlich auffrischen (Uhrzeit, „läuft“), wenn die Startseite offen ist */
+  setInterval(() => { if (el?.isConnected && $(".st", el) && !bearbeiten && !document.querySelector(".pl-pop") && document.visibilityState === "visible") $$(".stw", el).forEach(s => { const w = S.w.filter(x => W[x.id])[+s.dataset.i]; if (w && ["kalender", "naechstes", "todo"].includes(w.id) && plan) W[w.id].zeichne($(".stw-in", s), w).catch(() => { }); }); }, 60000);
+
+  window.Start = { zeige };
+})();
