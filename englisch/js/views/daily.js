@@ -5,6 +5,7 @@ import { load, entries, entryByKey, href } from '../data.js';
 import { renderRail } from '../shell.js';
 import { store } from '../store.js';
 import { renderSet } from '../ex/index.js';
+import { shuffleOptions } from '../ex/choice.js';
 import { pageHead, sidebarFor } from './common.js';
 
 export const today = () => new Date().toLocaleDateString('sv');   // JJJJ-MM-TT in Ortszeit
@@ -16,6 +17,13 @@ function seeded(seed){
   return () => { h = Math.imul(h ^ h >>> 16, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); return ((h ^= h >>> 16) >>> 0) / 4294967296; };
 }
 const pick = (arr, n, rnd) => { const a = [...arr]; for(let i = a.length - 1; i > 0; i--){ const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a.slice(0, n); };
+
+const A_GRAM = 'Setze die fehlenden Wörter ein – Verben in Klammern in der richtigen Form.';
+// Aufgabenstellung über die Übung setzen
+function auftrag(card, text){
+  card.querySelector('.ex-body')?.insertAdjacentHTML('beforebegin', `<p class="instruction round-instr">${esc(text)}</p>`);
+  return card;
+}
 
 const IDS = d => ['a', 'b', 'c'].map(x => `tagesmix/${d}/${x}`);
 
@@ -68,6 +76,16 @@ export async function dailyView(entry, main){
     sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [w.example.match(/\[(.*?)\]/)[1]], _en: w.en
   }));
 
+  // Der Mix eines Tages bleibt fest – samt Eingaben, auch wenn man zwischendurch woanders nachliest
+  const KEY = 'lae.tagesmix';
+  let mix = null;
+  try { mix = JSON.parse(localStorage.getItem(KEY)); } catch { /* leer */ }
+  if(!mix || mix.d !== d || mix.klasse !== klasse){
+    mix = { d, klasse, gram: sentences.slice(0, 8), mc: mcs.slice(0, 6).map(it => ({ ...shuffleOptions(it), _src: it._src })), vocab, retry: [], antworten: [] };
+  }
+  const merke = () => { try { localStorage.setItem(KEY, JSON.stringify(mix)); } catch { /* voll */ } };
+  merke();
+
   const s = streak();
   main.innerHTML = pageHead({ title: 'Tagesmix', meta: `Klasse ${klasse} · ${new Date().toLocaleDateString(dateLocale(), { weekday: 'long', day: 'numeric', month: 'long' })}` });
   const head = el(`<section class="card daily-head">
@@ -80,6 +98,7 @@ export async function dailyView(entry, main){
   const poolOf = {}, shown = new Set(sentences.map(s => s.sentence));
   tdata.forEach(({ t, x }) => poolOf[t.key] = levels(t.grade || 5).flatMap(lv => (x.exercises?.[lv] || []).flat()));
   let retry = [], timer = null, anchor = null;
+  mix.gram.forEach(x => shown.add(x.sentence)); mix.retry.flat().forEach(x => shown.add(x.sentence));
   const onItem = (it, ok) => { if(ok || !it._src) return; retry.push(it._src); clearTimeout(timer); timer = setTimeout(showRetry, 0); };
   async function showRetry(){
     const items = [];
@@ -93,17 +112,51 @@ export async function dailyView(entry, main){
     }
     retry = [];
     if(!items.length) return;
-    const card = renderSet('sentences', { items }, { title: 'Noch einmal – gleiche Regel, neuer Satz', onItem });
+    mix.retry.push(items); merke();
+    const card = retryCard(items);
+    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    sichern();
+  }
+  function retryCard(items){
+    const card = auftrag(renderSet('sentences', { items }, { title: 'Noch einmal – gleiche Regel, neuer Satz', onItem }), A_GRAM);
     card.classList.add('retry-card');
     anchor.after(card); anchor = card;
-    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    return card;
   }
-  const gram = renderSet('sentences', { items: sentences.slice(0, 8) }, { ...ctx, id: ida, title: 'Grammatik', src: '', onItem });
+  const gram = auftrag(renderSet('sentences', { items: mix.gram }, { ...ctx, id: ida, title: 'Grammatik', src: '', onItem }), A_GRAM);
   anchor = gram;
   main.append(gram);
-  main.append(renderSet('mc', { items: mcs.slice(0, 6) }, { ...ctx, id: idb, title: 'Multiple Choice' }));
-  main.append(renderSet('sentences', { items: vocab }, { id: idc, title: 'Vokabeln', noMistakes: true,
-    onItem: (it, ok) => { const b = store.box(it._en); store.setBox(it._en, ok ? Math.min(5, b + 1) : 1); } }));
+  mix.retry.forEach(items => retryCard(items));
+  main.append(auftrag(renderSet('mc', { items: mix.mc }, { ...ctx, id: idb, title: 'Multiple Choice', fest: true }), 'Wähle die richtige Antwort.'));
+  main.append(auftrag(renderSet('sentences', { items: mix.vocab }, { id: idc, title: 'Vokabeln', noMistakes: true,
+    onItem: (it, ok) => { const b = store.box(it._en); store.setBox(it._en, ok ? Math.min(5, b + 1) : 1); } }), 'Setze das englische Wort für den Begriff in Klammern ein.'));
+
+  // Eingaben, Auswahl, Lösungen und Ergebnisse der Karten festhalten und wiederherstellen
+  const karten = () => [...main.querySelectorAll('section.card.ex')];
+  function sichern(){
+    mix.antworten = karten().map(c => ({
+      i: [...c.querySelectorAll('input.blank')].map(x => [x.value, x.className, x.nextElementSibling?.classList.contains('solution') ? x.nextElementSibling.textContent : '']),
+      o: [...c.querySelectorAll('.opt')].map(x => x.className),
+      q: [...c.querySelectorAll('.mc-q')].map(x => x.className),
+      r: (r => r ? [r.textContent, r.className] : null)(c.querySelector('.result'))
+    }));
+    merke();
+  }
+  karten().forEach((c, k) => {
+    const a = mix.antworten[k]; if(!a) return;
+    c.querySelectorAll('input.blank').forEach((x, j) => { const v = a.i?.[j]; if(!v) return;
+      x.value = v[0]; x.className = v[1];
+      if(v[2]){ const sp = document.createElement('span'); sp.className = 'solution'; sp.textContent = v[2]; x.after(sp); } });
+    c.querySelectorAll('.opt').forEach((x, j) => { if(a.o?.[j]) x.className = a.o[j]; });
+    c.querySelectorAll('.mc-q').forEach((x, j) => { if(a.q?.[j]) x.className = a.q[j].replace(/\bcur\b/, ''); });
+    const r = c.querySelector('.result'); if(r && a.r){ r.textContent = a.r[0]; r.className = a.r[1]; }
+  });
+  let st = null;
+  const spaeter = () => { clearTimeout(st); st = setTimeout(sichern, 150); };
+  main.addEventListener('input', spaeter);
+  main.addEventListener('click', spaeter);
+  document.addEventListener('keydown', function k(){ if(!main.isConnected) return document.removeEventListener('keydown', k); spaeter(); });
+
   const state = head.querySelector('.daily-state');
   const upd = () => { if(!state.isConnected) return window.removeEventListener('progress', upd);
     state.innerHTML = dayDone(d) ? `${icon('check')} heute geschafft` : ''; };
