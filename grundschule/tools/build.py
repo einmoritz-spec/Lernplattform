@@ -792,6 +792,24 @@ def baue_thema(pfad, fach):
     }
     if kopf.get("buch"):
         thema["buch"] = buchRefs(kopf["buch"])
+    # Zeitschriftenhefte, aus denen das Thema belegt ist ([[gsm-2022-5 7]]), als Chips neben den Büchern
+    hb = {}
+    for hid, seiten in re.findall(r"\[\[((?:" + "|".join(REIHEN) + r")-\d{4}-\d+)\s+([^\]]+)\]\]", rumpf):
+        for s in re.split(r"\s*,\s*", seiten.strip()):
+            z = [int(x) for x in re.findall(r"\d+", s)]
+            if z: hb.setdefault(hid, set()).update(range(z[0], (z[1] if len(z) > 1 else z[0]) + 1))
+    if hb:
+        def bereiche(zahlen):   # {2,3,4,5,7,20,21} -> "2–5, 7, 20–21"
+            out, z = [], sorted(zahlen)
+            a = b = z[0]
+            for n in z[1:] + [None]:
+                if n is not None and n == b + 1: b = n; continue
+                out.append(str(a) if a == b else f"{a}–{b}")
+                if n is not None: a = b = n
+            return ", ".join(out)
+        thema.setdefault("buch", [])
+        for hid in sorted(hb, key=lambda h: [int(x) for x in h.split("-")[1:]]):
+            thema["buch"].append({"id": hid, "text": bereiche(hb[hid]), "ref": str(min(hb[hid])), "mat": False, "heft": True})
     text = " ".join([thema["titel"], thema["kurz"], kopf.get("schlagworte", "")] + volltext
                     + [w["wort"] for w in wortschatz])
     meta = {k: thema[k] for k in ("id", "fach", "titel", "bereich", "klassen", "kurz", "lehrplan", "bild", "laender")}

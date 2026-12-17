@@ -332,13 +332,13 @@ bewegung: ruhig
 platz: wenig
 material: je Kind eine Daumenkarte (Daumen hoch/runter, doppelseitig)
 wirkung: konzentrierend
-quelle: mrdk 130
+quelle: mrdk 130; gsm-2024-5 41
 
 ### So geht's
 1. Jedes Kind hat eine Karte mit Daumen hoch und Daumen runter (am besten doppelseitig kopiert).
 2. Die Lehrkraft sagt eine Aussage.
 3. Die Kinder stimmen zu (Daumen hoch) oder verneinen (Daumen runter).
-4. Bei Uneinigkeit begründen einzelne Kinder.
+4. Bei Uneinigkeit begründen einzelne Kinder. Begründungen auch zu richtigen Entscheidungen einfordern – nicht nur zu falschen.
 
 ### Für die Kinder
 - **Daumen hoch:** Das stimmt.
@@ -349,6 +349,8 @@ quelle: mrdk 130
 - 424 + 5 kann mit dem Trick „Zwerg- und Riesenaufgaben“ gelöst werden.
 - 320 ist das Doppelte von 180.
 - 765 – 298 kann mit dem Trick „Zwerg- und Riesenaufgaben“ gelöst werden.
+- Geometrie: „Der Würfel hat 6 Ecken.“ – „Die Kanten eines Würfels sind alle gleich lang.“
+- Statt Daumenkarte: je ein Kärtchen mit grünem Haken und rotem Kreuz.
 
 ### Wozu
 - Alle Kinder antworten gleichzeitig – die Lehrkraft sieht sofort, wer sicher ist
@@ -492,3 +494,97 @@ quelle: mue 118–119
 
 ### Geändert
 Begriffe für die Grundschule angepasst; die Aussage zur Merkfähigkeit (ohne Beleg) weggelassen.
+
+## Klammerkarten {#klammerkarten}
+unter: Kopfrechen-Blitz
+kurz: Jedes Kind hat einen Streifen mit fünf Feldern und steckt zu jeder Frage seine Wäscheklammer auf die gewählte Antwort.
+dauer: 3–5
+klassen: 1–4
+sozialform: Plenum
+bewegung: ruhig
+platz: wenig
+material: je Kind ein Streifen mit fünf farbigen, nummerierten Feldern (1–5) und eine Wäscheklammer
+wirkung: konzentrierend
+quelle: gsm-2024-5 41
+
+### So geht's
+1. Jedes Kind hat einen Streifen mit fünf farbigen Feldern (1 bis 5) und eine Wäscheklammer.
+2. An der Tafel steht, welche Nummer für welche Antwort steht (z. B. fünf mögliche Ergebnisse oder fünf Begriffe).
+3. Die Lehrkraft stellt eine Frage oder liest eine Aussage zum Thema vor.
+4. Alle stecken ihre Klammer auf ihre Antwort und halten die Karte hoch.
+5. Einzelne Kinder begründen ihre Wahl.
+
+### Für die Kinder
+- Hör die Frage genau an.
+- Steck die Klammer auf deine Antwort.
+- Halte die Karte hoch.
+
+### Wozu
+- Alle Kinder entscheiden sich gleichzeitig – niemand kann sich hinter den Schnellsten verstecken.
+
+## Tauschkarten {#tauschkarten}
+unter: Kopfrechen-Blitz
+kurz: Jedes Kind hat eine Aufgabenkarte mit Lösung auf der Rückseite, sucht sich Partner, stellt seine Aufgabe – und tauscht die Karte.
+dauer: 5
+klassen: 1–4
+sozialform: Partnerarbeit (im Raum unterwegs)
+bewegung: mittel
+platz: mittel
+material: Aufgabenkarten mit Lösung auf der Rückseite (beidseitig auf dickeres Papier kopiert, am besten laminiert)
+wirkung: aktivierend
+quelle: gsm-2024-5 41
+
+### So geht's
+1. Jedes Kind bekommt eine Karte: vorne eine Aufgabe, hinten die Lösung.
+2. Alle gehen durch den Raum und finden sich zu zweit.
+3. Die beiden stellen sich gegenseitig ihre Aufgabe; wer fragt, kontrolliert mit der Rückseite.
+4. Danach tauschen sie die Karten und suchen sich einen neuen Partner – jedes Paar in seinem eigenen Tempo, ohne Signal.
+
+### Für die Kinder
+- Such dir einen Partner.
+- Stell deine Aufgabe. Hör die Lösung an.
+- Tauscht die Karten.
+- Such dir einen neuen Partner.
+
+### Tipps
+- Auf dickeres Papier kopieren, damit die Lösung nicht durchscheint.
+- Die Kinder können eigene Karten gestalten – das differenziert aus der Sache heraus.
+
+### Wozu
+- Viele Aufgaben in kurzer Zeit, jedes Kind ist aktiv; Bewegung im Raum.
+
+### Geändert
+- Im Heft „Swap Cards“.
+
+## Zahlen mit dem Körper {#zahlen-mit-dem-koerper}
+unter: Kopfrechen-Blitz
+auch: bewegung/Aktivierung
+kurz: Tausender hüpfen, Hunderter klatschen, Zehner stampfen, Einer schnipsen – wer erkennt die Zahl?
+dauer: 3–5
+klassen: 2–4
+sozialform: Plenum
+bewegung: viel
+platz: wenig
+material: Zettel und Stift
+wirkung: aktivierend
+quelle: gsm-2024-5 45
+
+### So geht's
+1. Die Lehrkraft legt fest, welche Bewegung zu welchem Stellenwert gehört (z. B. Tausender hüpfen, Hunderter klatschen, Zehner stampfen, Einer schnipsen).
+2. Jedes Kind denkt sich eine Zahl aus dem aktuellen Zahlenraum aus und schreibt sie auf.
+3. Die Lehrkraft beginnt und „zeigt“ ihre Zahl mit Bewegungen: 2913 – 2-mal hüpfen, 9-mal klatschen, 1-mal stampfen, 3-mal schnipsen.
+4. Alle schreiben die Zahl auf; einzelne Kinder sagen das Ergebnis.
+5. Danach zeigen Kinder ihre Zahlen.
+
+### Für die Kinder
+- **Tausender:** hüpfen
+- **Hunderter:** klatschen
+- **Zehner:** stampfen
+- **Einer:** schnipsen
+
+### Varianten
+- **Größer, kleiner, gleich:** Die Lehrkraft zeigt zwei Zahlen. Ist die erste größer, stehen alle auf und strecken die Hände nach oben; ist sie kleiner, gehen alle in die Hocke; sind beide gleich, bleiben alle sitzen und verschränken die Arme.
+- Im Hunderterraum nur Hunderter, Zehner und Einer.
+
+### Wozu
+- Die Kinder erleben, dass jede Ziffer je nach Stelle eine andere Bedeutung hat – Grundlage des Stellenwertverständnisses.

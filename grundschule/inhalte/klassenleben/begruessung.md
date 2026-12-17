@@ -61,3 +61,72 @@ tafel: liederbuch
 
 ### Wozu
 - Gemeinsam singen verbindet und strukturiert den Tag und das Jahr.
+
+## Ich wünsche dir … {#ich-wuensche-dir}
+unter: Begrüßungsrituale
+auch: tagesrituale/Morgenkreis
+kurz: Im Kreis wandert eine Kerze von Kind zu Kind – jedes wird beim Namen begrüßt und bekommt einen guten Wunsch für den Tag.
+dauer: 5–10
+klassen: 1–4
+sozialform: Plenum (Stehkreis)
+bewegung: ruhig
+platz: mittel
+material: Kerze (gern eine LED-Kerze, z. B. mit den Initialen der Kinder gestaltet)
+wirkung: beruhigend
+quelle: gsm-2024-6 41
+
+### So geht's
+1. Die Kinder stellen sich im Kreis auf.
+2. Ein Kind hält die Kerze, wendet sich seinem Nachbarkind zu, begrüßt es mit Namen und gibt ihm einen guten Wunsch für den Tag mit („Guten Morgen, Ella! Ich wünsche dir, dass du in der Pause jemanden zum Spielen findest.“).
+3. Dann reicht es die Kerze weiter; das Nachbarkind begrüßt nun sein nächstes Nachbarkind.
+4. Die Runde endet, wenn die Kerze wieder beim ersten Kind ist.
+
+### Für die Kinder
+- Schau dein Nachbarkind an.
+- Sag seinen Namen.
+- Wünsch ihm etwas Gutes für heute.
+
+### Varianten
+- Vor der Runde schaut jedes Kind reihum alle im Kreis an – mit den Augen „erwandert“ es die Gruppe.
+
+### Tipps
+- Eine selbst gestaltete Kerze macht das Ritual zu etwas Besonderem.
+- Wünsche, die schwerfallen: an der Tafel ein paar Satzanfänge bereithalten („Ich wünsche dir, dass …“).
+
+### Wozu
+- Jedes Kind wird wahrgenommen und namentlich begrüßt – es hat einen sicheren Platz in der Gemeinschaft.
+
+### Geändert
+- Im Heft eine echte Kerze; hier zusätzlich der Hinweis auf eine LED-Kerze. Das Beispiel und die Satzanfänge sind ergänzt.
+
+## Bereit für den Tag {#bereit-check}
+unter: Begrüßungsrituale
+auch: bewegung/Aktivierung
+kurz: Nach dem Morgenlied prüfen alle mit kleinen Bewegungen, ob Kopf, Ohren und Augen bereit sind: „Gedankencheck – bereit!“
+dauer: 2–3
+klassen: 1–2
+sozialform: Plenum (am Platz)
+bewegung: mittel
+platz: wenig
+material: –
+wirkung: aktivierend
+quelle: gsm-2024-6 42
+
+### So geht's
+1. Die Klasse singt ein kurzes Morgenlied.
+2. Danach prüfen alle gemeinsam, ob sie für den Schultag bereit sind:
+3. Mit beiden Händen über die Stirn streichen: „Gedankencheck – bereit!“
+4. Die Ohren kneten: „Ohrencheck – bereit!“
+5. Vorsichtig über die Augen streichen: „Augencheck – bereit!“
+6. Weitere Körperteile und zum Schluss der „Sitzplatzcheck“ (alles liegt bereit) können folgen.
+
+### Für die Kinder
+- Stirn streichen: Gedankencheck – bereit!
+- Ohren kneten: Ohrencheck – bereit!
+- Augen streichen: Augencheck – bereit!
+
+### Wozu
+- Ein gemeinsamer, fröhlicher Start; die Kinder richten ihre Aufmerksamkeit auf den Unterricht.
+
+### Geändert
+- Das Morgenlied aus dem Heft ist hier nicht abgedruckt – jedes vertraute Morgenlied passt.

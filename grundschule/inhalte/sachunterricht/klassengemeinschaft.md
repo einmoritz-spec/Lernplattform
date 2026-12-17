@@ -49,6 +49,7 @@ Der **Klassenrat** ist ein regelmäßiges Gremium: Anliegen sammeln, besprechen,
 - **Abschied mit „Hänschen klein“** (Kl. 1–4): Die Kinder erinnern sich an Abschiede und Abschiedsrituale, deuten das Lied und erfahren, dass Abschiede schmerzen, aber auch Platz für Neues machen. [[gsm-2023-3 47]]
 - **Hedwig will hoch hinaus** (Kl. 3–4): Mit dem Bilderbuch von Kim Hillyard über eine kleine Fliege mit großen Plänen sprechen die Kinder dialogisch über Werte, gestalten ein Lapbook und präsentieren selbstbewusst. [[gsm-2025-4 12–14]]
 - **Mein Zielpfeil:** Die Kinder überlegen, vor welcher herausfordernden Aufgabe sie stehen, und halten auf einem Zielpfeil fest, wie sie ihr Ziel erreichen – eine Übung aus dem Lerncoaching zur Stärkung des Selbstvertrauens. [[gsm-2022-3 7–9]]
+- **Karussell der Gefühle** (Kl. 1–4, mit Musik): Gefühle mit Rhythmusbausteinen sprechen (ta, ti-ti, ta-o), Gefühlslagen mit Instrumenten darstellen (Wut mit dunklen Paukenschlägen, Angst mit Rasseln, Glück mit Glockenspiel) und Bilderbücher wie „Das Farbenmonster“ (Anna Llenas) oder „Heute bin ich“ (Mies van Hout) gestalten. [[gsm-2022-3 40–41]]
 
 ### Weitere Ideen
 - **Klassenvertrag** mit Unterschriften.

@@ -363,3 +363,32 @@ quelle: f4f E14
 
 ### Geändert
 - Titel geändert (Vorlage: „Maschinenstifte“), Ablauf verständlicher beschrieben.
+
+## Hörst du die Stille? {#gloeckchenband}
+unter: Stilleübungen
+kurz: Ein Glöckchenband wandert im Kreis – so leise, dass kein Glöckchen klingelt.
+dauer: 5
+klassen: 1–4
+sozialform: Plenum (Sitzkreis)
+bewegung: ruhig
+platz: mittel
+material: Glöckchenband (oder ein anderes klingendes Instrument)
+wirkung: beruhigend
+quelle: gsm-2024-6 42
+
+### So geht's
+1. Die Kinder sitzen im Kreis.
+2. Ein Kind bekommt das Glöckchenband und gibt es so leise wie möglich an ein anderes Kind weiter – ohne dass ein Glöckchen klingelt.
+3. Das nächste Kind gibt es wieder geräuschlos weiter.
+4. Mehrmals wiederholen; wenn es gelungen ist, freuen sich alle gemeinsam.
+
+### Für die Kinder
+- Ganz still sein.
+- Das Glöckchen darf nicht klingeln.
+- Gib es langsam und vorsichtig weiter.
+
+### Varianten
+- Zum Start singt die Klasse gemeinsam ein Lied; danach beginnt die stille Runde.
+
+### Wozu
+- Ein stiller, musikalischer Start in den Tag – die Kinder sammeln sich und werden aufmerksam.

@@ -196,12 +196,19 @@ function zsKlassenListe(a) { const m = String(a.klassen).match(/(\d)\s*[–-]\s*
 /* ---------- Karten ---------- */
 const BUCH_SVG = `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>`;
 const LINK_SVG = `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>`;
-const CHIP_GRUPPEN = { pikas: "PIKAS", dzlm: "DZLM" };
+const CHIP_GRUPPEN = { pikas: "PIKAS", dzlm: "DZLM", gsm: "Grundschulmagazin", gm: "Grundschule Mathematik", gd: "Grundschule Deutsch", gs: "Grundschule Sachunterricht", fm: "Fördermagazin Grundschule", pg: "Praxis Grundschule" };
+/* Zeitschriftenheft als „Buch“ für die Chips im Themenkopf (r.heft): öffnet das Heft im Leser */
+function heftAlsBuch(id) {
+  const h = Z.hefte?.find(x => x.id === id);
+  if (!h) return null;
+  const name = h.reihenname || CHIP_GRUPPEN[h.reihe] || "Heft", nr = h.heftnr || h.nr;
+  return { id, reihe: h.reihe, kurz: `${name} ${nr}`, titel: `${name} ${nr}${h.titel ? " – " + h.titel : ""}` };
+}
 function buchChip(r, b, kurz) {
   return `<a class="im-buch" href="#" data-buch="${r.id}|${r.ref}" data-tip="${esc(b.titel)}">${b.web ? LINK_SVG : BUCH_SVG}${esc(kurz)}${b.web ? "" : (r.mat ? " " : " S. ") + esc(r.text)}</a>`;
 }
 function buchChips(t) {
-  const rs = (t.buch || []).map(r => [r, buchFinde(r.id)]).filter(([, b]) => b);
+  const rs = (t.buch || []).map(r => [r, r.heft ? heftAlsBuch(r.id) : buchFinde(r.id)]).filter(([, b]) => b);
   const gruppen = {};
   rs.forEach(([r, b]) => { if (CHIP_GRUPPEN[b.reihe]) (gruppen[b.reihe] ||= []).push([r, b]); });
   const fertig = new Set();

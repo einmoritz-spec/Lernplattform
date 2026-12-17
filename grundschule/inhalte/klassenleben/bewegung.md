@@ -959,7 +959,7 @@ bewegung: ruhig
 platz: wenig
 material: eine Fantasiereise (vorlesen)
 wirkung: beruhigend
-quelle: f4f E18
+quelle: f4f E18; gsm-2025-6 40–41
 
 ### So geht's
 1. Die Kinder legen den Kopf auf die verschränkten Arme auf dem Tisch und schließen die Augen.
@@ -975,8 +975,9 @@ quelle: f4f E18
 - Danach malen oder erzählen, was man gesehen hat.
 
 ### Tipps
+- **Aufbau jeder Fantasiereise:** Hinführung (zuerst Anspannung aus dem Körper lösen) – Reise oder Meditation – Rückführung, damit alle wieder gut „ankommen“. Die Fantasiereise unterscheidet sich von der geführten Meditation durch die „Reiseumrahmung“ (Rakete, Zug, Wolke); eine Meditation ganz ohne Anleitung ist für Kinder noch schwer.
+- Für eine ruhige Umgebung ohne plötzliche Unterbrechungen sorgen; selbst ruhig sein – Nervosität überträgt sich leicht. Langsam lesen, Pausen lassen, möglichst häufig wiederholen und danach mit der Klasse weiterarbeiten.
 - Leise Musik im Hintergrund hilft beim Abschalten.
-- Ein klarer Rückweg am Ende ist wichtig, damit alle gut „ankommen“.
 
 ### Wozu
 - Entspannung und Ruhe
@@ -984,3 +985,117 @@ quelle: f4f E18
 
 ### Geändert
 - Titel übersetzt (Vorlage: „Fly away“).
+
+## Luftballon-Atmung {#luftballon-atmung}
+unter: Atem- und Entspannungsübungen
+kurz: Wie durch einen Strohhalm einatmen und groß werden wie ein Luftballon – dann entwischt der Ballon mit einem langen „Sch“.
+dauer: 2
+klassen: 1–4
+sozialform: Plenum (am Platz)
+bewegung: mittel
+platz: wenig
+material: –
+wirkung: aktivierend
+quelle: gsm-2022-1 40
+
+### So geht's
+1. Alle stehen am Platz. Die Lehrkraft macht mit.
+2. Langsam einatmen, als würde man durch einen Strohhalm saugen – dabei größer werden, die Arme nach oben strecken, sich ausdehnen wie ein Luftballon.
+3. Kurz die Luft anhalten und „schweben“.
+4. Der Ballon entwischt: Die Luft entweicht mit einem langen „Sch“, die Kinder „fliegen“ am Platz herum und werden dabei kleiner und kleiner.
+5. Ein zweites Mal wiederholen.
+
+### Für die Kinder
+- Atme ganz langsam ein – du wirst ein großer Luftballon.
+- Halte die Luft kurz an.
+- Lass sie mit „Sch“ entweichen und werde klein.
+
+### Wozu
+- Bewusstes Atmen; danach geht es wach weiter.
+
+## Holzhacker {#holzhacker}
+unter: Atem- und Entspannungsübungen
+auch: klassenfuehrung/Streitschlichtung
+kurz: Ärger „rauslassen“: groß machen, Fäuste ballen – und mit Schwung und Gebrüll nach vorne sausen wie ein Holzhacker.
+dauer: 2
+klassen: 1–4
+sozialform: Plenum (am Platz)
+bewegung: viel
+platz: mittel
+material: –
+wirkung: aktivierend
+quelle: gsm-2022-1 41
+
+### So geht's
+1. Jedes Kind braucht etwas Platz vor sich, damit es sich mit Schwung nach vorne beugen kann.
+2. Tief einatmen und ganz groß und breit werden: Arme nach oben, auf die Zehenspitzen, Fäuste ballen, nach oben schauen, Mund und Augen weit aufreißen – das ist die „Ärger-Haltung“.
+3. Hände öffnen und den Oberkörper mit Schwung nach vorne fallen lassen, dabei den Ärger laut herausbrüllen.
+4. Unten still werden, die Finger berühren den Boden. Den Kopf ausschütteln, die Augen schließen und mit lockeren Lippen ausatmen wie ein Pferd: „Brrrr“.
+5. Wer noch Ärger spürt, wiederholt die Übung mindestens dreimal.
+
+### Für die Kinder
+- Mach dich groß und stark. Balle die Fäuste.
+- Lass dich nach vorn fallen und lass den Ärger raus.
+- Unten: Kopf schütteln, ausatmen wie ein Pferd.
+
+### Tipps
+- Vorher ankündigen, dass es laut wird – und auf genug Abstand zu Tischen und Nachbarn achten.
+
+### Wozu
+- Ärger und Anspannung körperlich abbauen; danach kehrt Ruhe ein.
+
+## Atmende Hände {#atmende-haende}
+unter: Atem- und Entspannungsübungen
+auch: ruhe/Übergänge
+kurz: Die Hände begleiten den Atem: Beim Einatmen zeigen die Handflächen nach oben, beim Ausatmen drehen sie sich um.
+dauer: 3
+klassen: 1–4
+sozialform: Plenum (am Platz)
+bewegung: ruhig
+platz: wenig
+material: –
+wirkung: beruhigend
+quelle: gsm-2022-1 42
+
+### So geht's
+1. Bequem hinsetzen, die Augen schließen, die Unterarme auf den Tisch legen.
+2. Beim Einatmen zeigen die Handflächen nach oben zur Decke.
+3. Beim Ausatmen drehen die Kinder die Hände um, die Handflächen liegen auf dem Tisch.
+4. Einige Atemzüge lang ruhig weiter so atmen.
+
+### Für die Kinder
+- Augen zu, Arme auf den Tisch.
+- Einatmen: Hände nach oben.
+- Ausatmen: Hände umdrehen.
+
+### Wozu
+- Zur Ruhe kommen, z. B. vor einer Arbeit oder nach der Pause.
+
+## Schüttelparty {#schuettelparty}
+unter: Aktivierung
+kurz: Musik an – Knie, Hände, Arme, Schultern und am Ende der ganze Körper werden kräftig ausgeschüttelt.
+dauer: 5
+klassen: 1–4
+sozialform: Plenum (am Platz)
+bewegung: viel
+platz: mittel
+material: Musik
+wirkung: aktivierend
+quelle: gsm-2022-1 44
+
+### So geht's
+1. Die Musik startet. Alle wippen in den Knien und kommen in ein sanftes Wackeln.
+2. Die Lehrkraft nennt nacheinander Körperteile – Hände, Arme, Schultern, Beine, Kopf –, und die Kinder schütteln sie in alle Richtungen: schneller, langsamer, nach oben, unten, rechts, links.
+3. Zum Schluss wird der ganze Körper geschüttelt.
+4. Musik aus: Alle stehen still und spüren nach.
+
+### Für die Kinder
+- Schüttle das Körperteil, das genannt wird.
+- Probier aus: schnell, langsam, oben, unten.
+- Musik aus – ganz still stehen.
+
+### Wozu
+- Anspannung abschütteln und Bewegungsdrang ausleben.
+
+### Geändert
+- Im Heft mit geschlossenen Augen bzw. Augenbinden; hier mit offenen Augen, damit niemand aneinanderstößt.
