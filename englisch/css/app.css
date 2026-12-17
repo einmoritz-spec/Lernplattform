@@ -1992,3 +1992,17 @@ html.lpt-eng .topbar{transform:translateY(-100%)}
 @media (min-width:701px){ html.lpt-eng .subbar{transform:translateY(calc(-1 * (var(--top) + var(--sub))))} }
 html.lpt-offen .overlay{bottom:var(--lpt-h,0px);padding-top:max(12px,3vh);padding-bottom:12px}
 html.lpt-offen .overlay .dialog{max-height:100%}
+
+/* Übersetzung nach Rechtsklick/langem Drücken: klein, grau, in Klammern hinter dem Wort */
+.gloss{display:inline;font-size:.78em;font-weight:400;font-style:normal;color:var(--muted);opacity:.85;margin-left:.25em;white-space:nowrap;letter-spacing:0}
+.gloss::before{content:"(" attr(data-de)}
+.gloss::after{content:")"}
+.gloss-x{all:unset;display:inline-block;width:1.05em;height:1.05em;margin:0 0 0 .3em;vertical-align:-.15em;cursor:pointer;border-radius:50%;color:inherit;opacity:.7;
+  background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 14L4 9l5-5'/%3E%3Cpath d='M4 9h10.5a5.5 5.5 0 0 1 0 11H11'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 14L4 9l5-5'/%3E%3Cpath d='M4 9h10.5a5.5 5.5 0 0 1 0 11H11'/%3E%3C/svg%3E") center/contain no-repeat}
+.gloss-x:hover{opacity:1;color:var(--bad)}
+.gloss-x::after{content:"";position:absolute;inset:-8px}
+.gloss-x{position:relative}
+@media (pointer:coarse){.gloss-x{width:1.2em;height:1.2em}}
+.gloss.ohne-klammer::before{content:"· " attr(data-de)}
+.gloss.ohne-klammer::after{content:none}
