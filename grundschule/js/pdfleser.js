@@ -102,7 +102,8 @@
     if (p.url) oeffne({ url: p.url, seite: a.s, titel: p.titel, schluessel: p.sch || p.url });
   }
   async function oeffne(o) {
-    cssLaden(); schliessen();
+    cssLaden();
+    const hatEintrag = !!offen?.verlauf; schliessen(true);   // Leser-Wechsel: Verlaufseintrag weiterverwenden
     const quelle = o.datei || o.url, url = o.datei ? URL.createObjectURL(o.datei) : o.url;
     const seiten = (o.seiten?.length ? o.seiten : [o.seite || 1]).map(n => Math.max(1, +n || 1));
     const el = document.createElement("div"); el.className = "pdl-pop"; el.id = "pdfLeser";
@@ -156,6 +157,9 @@
     };
     window.addEventListener("keydown", st.taste, true);
     fl.focus({ preventScroll: true });
+    // Zurück-Geste / Zurück-Taste schließt den Leser statt die Seite zu verlassen
+    if (!hatEintrag) try { history.pushState({ ...(history.state || {}), pdl: 1 }, ""); } catch { }
+    st.verlauf = true;
 
     try {
       const lib = await pdfjs();
@@ -593,14 +597,23 @@
     document.body.appendChild(f);
   }
 
-  function schliessen() {
+  function schliessen(behalten) {
     const st = offen; if (!st) return; offen = null;
+    if (st.verlauf && !behalten && history.state?.pdl) { zurueckIgnorieren++; history.back(); }
     window.removeEventListener("keydown", st.taste, true); st.aufraeumen?.();
     st.beobachter?.forEach(b => b.disconnect()); st.ro?.disconnect(); clearTimeout(st.planT);
     if (st.blob) { st.doc?.destroy?.(); setTimeout(() => URL.revokeObjectURL(st.url), 60000); }
     st.el.classList.add("zu"); document.documentElement.classList.remove("pdl-auf");
     setTimeout(() => st.el.remove(), 160);
   }
+
+  let zurueckIgnorieren = 0;
+  addEventListener("popstate", () => {
+    if (zurueckIgnorieren) { zurueckIgnorieren--; return; }
+    if (offen?.verlauf) { offen.verlauf = false; schliessen(); }
+  });
+  // Esc immer zuerst beim Leser (vor später angemeldeten Seiten-Tasten)
+  window.addEventListener("keydown", e => { if (offen && e.key === "Escape") offen.taste(e); }, true);
 
   /* Kontext eines angeklickten Links: der Text, zu dem die Seitenangabe gehört */
   function kontextVon(a) {
