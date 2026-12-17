@@ -67,7 +67,8 @@ async function route(){
   else { navIdx++; history.replaceState({ idx: navIdx }, ''); delete scrollPos[navIdx]; }
   routing = true;
   document.body.classList.remove('nav-away');
-  try { await render(); } finally { routing = false; }
+  window.Laden?.an();
+  try { await render(); } finally { routing = false; window.Laden?.aus(); }
   const y = back ? scrollPos[navIdx] : 0;
   if(y > 0){
     // Inhalte laden teils nach – mehrmals versuchen, bis die Seite lang genug ist
@@ -206,11 +207,13 @@ window.addEventListener('progress', () => {
     initShell();
     await initDictionary().catch(() => {});
     window.addEventListener('hashchange', () => { tts.stop(); route(); });
-    route();
+    await route();
     // offline nutzbar (nur über https bzw. localhost)
     if('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js', { scope: '../' })
       .then(() => navigator.serviceWorker.ready).then(r => r.active && r.active.postMessage('englisch-vorladen')).catch(() => {});
   } catch(err){
     main.innerHTML = errorBox('Die Inhalte konnten nicht geladen werden. Die App muss über einen Webserver geöffnet werden (z. B. GitHub Pages), nicht direkt als Datei. ' + err.message);
+  } finally {
+    window.Laden?.aus();   // Ladebildschirm vom Start (gemeinsam/laden.js)
   }
 })();
