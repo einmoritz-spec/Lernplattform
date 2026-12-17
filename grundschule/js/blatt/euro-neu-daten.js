@@ -24,6 +24,7 @@ AB.EURO_NEU = {
     { wert: 10, farbe: "Rot", landschaft: "Wasserfall",
       vogel: { name: "Eisvogel", artikel: "der", latein: "Alcedo atthis", groesse: "17–20 cm", gq: "Gretler 2023, S. 112–113",
         foto: { src: "bilder/sachunterricht/voegel/eisvogel-maennchen-erfurt-bild.webp", w: 1280, h: 720, von: "Erfurt an der Gera, Männchen (eigenes Foto)" },
+        fotoJung: { src: "bilder/sachunterricht/voegel/eisvogel-jungtier-erfurt-bild.webp", w: 1280, h: 720, von: "Erfurt an der Gera, Jungvogel (eigenes Foto)" },
         lebensraum: "fischreiche Flüsse, Bäche, Seen und Teiche, auch Gewässer in Stadtparks", lq: "Stuttgarter Zeitung 2026",
         extra: ["Er frisst kleine Fische.", "Er war Vogel des Jahres 2009."], eq: "Stuttgarter Zeitung 2026; NABU 2026" },
       gebaeude: { name: "Berlaymont-Gebäude", inst: "Europäische Kommission", ort: "Brüssel (Belgien)",
