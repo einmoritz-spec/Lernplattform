@@ -417,7 +417,9 @@
 .lv-bogen th,.lv-bogen td{border:.6pt solid #888;padding:3px 4px}
 .lv-bogen th{font-size:8pt;font-weight:700;text-align:left;vertical-align:bottom;line-height:1.2;hyphens:auto}
 .lv-bogen th small{display:block;font-size:6.5pt;font-weight:800;color:#888;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
-.lv-bogen th.n,.lv-bogen td.n{width:38mm}
+.lv-bogen th.n,.lv-bogen td.n{width:22mm}
+.lv-bogen th.nr,.lv-bogen td.nr{width:10mm;text-align:center}
+.lv-bogen td.r{text-align:center;font-size:12pt}
 .lv-bogen th.b,.lv-bogen td.b{width:42mm}
 
 .lv-f.frei .zw-ein{margin-top:4px}.lv-f.frei .lv-f-z p{font-size:14px}
