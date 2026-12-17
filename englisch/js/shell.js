@@ -310,7 +310,7 @@ function wordAt(x, y){
   else if(document.caretRangeFromPoint){ const r = document.caretRangeFromPoint(x, y); if(!r) return null; node = r.startContainer; off = r.startOffset; }
   if(!node || node.nodeType !== 3) return null;
   const el = node.parentElement;
-  if(!el || el.closest('input, textarea, select, #popover, .dialog-head')) return null;
+  if(!el || el.closest('input, textarea, select, #popover, .dialog-head, #lpt-tastatur, .lpt-chip')) return null;
   const t = node.textContent;
   let i = off, j = off;
   while(i > 0 && WORD.test(t[i - 1])) i--;

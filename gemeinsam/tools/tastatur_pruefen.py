@@ -44,7 +44,7 @@ class Seite:
     async def tipp_el(self, sel, nth=0, warte=250):
         x, y = await self.punkt(sel, nth); await self.tipp(x, y); await self.p.wait_for_timeout(warte)
     async def taste(self, f):  # Funktionstaste oder Zeichen (data-k)
-        sel = f"#lpt-tastatur [data-f='{f}']" if len(f) > 1 else f"#lpt-tastatur [data-k=\"{f}\"]"
+        sel = (f"#lpt-tastatur [data-f='{f}']" if f in ("vor", "nach", "weg") else f"#lpt-tastatur .lpt-an [data-f='{f}']") if len(f) > 1 else f"#lpt-tastatur .lpt-an [data-k=\"{f}\"]"
         x, y = await self.punkt(sel); await self.tipp(x, y)
     async def halte(self, sel, ms, wege=()):
         x, y = await self.punkt(sel); await self.touch("touchStart", x, y)
@@ -62,12 +62,12 @@ class Seite:
             if ch.isalpha() and ch.isascii() or ch in "äöüß":
                 if ebene != "buchstaben": await self.taste("buchstaben")
                 if ch.isupper():
-                    z = await self.js("() => document.querySelector('#lpt-tastatur [data-f=shift]').dataset.zustand")
+                    z = await self.js("() => document.querySelector('#lpt-tastatur .lpt-an [data-f=shift]').dataset.zustand")
                     if z == "aus": await self.taste("shift")
-                elif await self.js("() => document.querySelector('#lpt-tastatur [data-f=shift]')?.dataset.zustand") == "einmal":
+                elif await self.js("() => document.querySelector('#lpt-tastatur .lpt-an [data-f=shift]')?.dataset.zustand") == "einmal":
                     await self.taste("shift")
                 await self.taste(ch.lower()); continue
-            if await self.js("(c) => !!document.querySelector(`#lpt-tastatur [data-k=\"${CSS.escape(c)}\"]`)", ch):
+            if await self.js("(c) => !!document.querySelector(`#lpt-tastatur .lpt-an [data-k=\"${CSS.escape(c)}\"]`)", ch):
                 await self.taste(ch); continue
             await self.taste("zahlen"); await self.taste(ch)
     async def offen(self): return await self.js("() => document.querySelector('#lpt-tastatur')?.dataset.offen === '1'")
@@ -96,7 +96,7 @@ async def t_luecken(b):
     pruefe("öffnet beim Antippen", await s.offen())
     pruefe("Sprungleiste bei mehreren Lücken", await s.js("() => !document.querySelector('#lpt-tastatur').hasAttribute('data-schmal')"))
     pruefe("Zähler 1 / 5", await s.js("() => document.querySelector('#lpt-tastatur .lpt-zahl').textContent.replace(/\\s/g,'') === '1/5'"))
-    pruefe("Enter zeigt weiter", await s.js("() => document.querySelector('#lpt-tastatur [data-f=enter]').dataset.art === 'weiter'"))
+    pruefe("Enter zeigt weiter", await s.js("() => document.querySelector('#lpt-tastatur .lpt-an [data-f=enter]').dataset.art === 'weiter'"))
     await s.tippe("get up")
     pruefe("Text getippt", await s.wert() == "get up", await s.wert())
     t, bo = await s.feld_rect(); pruefe("Feld über der Tastatur", bo <= await s.kb_oben() - 4, f"{bo} / {await s.kb_oben()}")
@@ -110,7 +110,7 @@ async def t_luecken(b):
     pruefe("‹ zurück zur 1. Lücke", await s.js("() => document.activeElement === document.querySelectorAll('input.blank')[0]"))
     await s.js("() => { const b = [...document.querySelectorAll('input.blank')]; b.slice(1).forEach((i, n) => i.value = ['have','walk','starts','do'][n]); }")
     await s.js("() => document.querySelectorAll('input.blank')[4].focus()")
-    pruefe("Enter in letzter Lücke zeigt ✓", await s.js("() => document.querySelector('#lpt-tastatur [data-f=enter]').dataset.art === 'fertig'"))
+    pruefe("Enter in letzter Lücke zeigt ✓", await s.js("() => document.querySelector('#lpt-tastatur .lpt-an [data-f=enter]').dataset.art === 'fertig'"))
     await s.taste("enter"); await s.p.wait_for_timeout(200)
     pruefe("letzte Lücke prüft", await s.js("() => document.querySelectorAll('input.blank.ok').length >= 4"))
     await s.foto("handy-geprueft")
@@ -131,17 +131,17 @@ async def t_luecken(b):
 async def t_tippen(b):
     s = await neue_seite(b, "handy"); await s.geh(SAETZE); await s.tipp_el("input.blank", 0)
     await s.taste("shift")
-    pruefe("Shift einmal", await s.js("() => document.querySelector('#lpt-tastatur [data-f=shift]').dataset.zustand === 'einmal'"))
+    pruefe("Shift einmal", await s.js("() => document.querySelector('#lpt-tastatur .lpt-an [data-f=shift]').dataset.zustand === 'einmal'"))
     await s.taste("h"); await s.taste("e")
     pruefe("nur ein Großbuchstabe", await s.wert() == "He", await s.wert())
-    x, y = await s.punkt("#lpt-tastatur [data-f=shift]"); await s.tipp(x, y); await s.p.wait_for_timeout(60); await s.tipp(x, y)
-    pruefe("Doppeltipp = Feststelltaste", await s.js("() => document.querySelector('#lpt-tastatur [data-f=shift]').dataset.zustand === 'fest'"))
+    x, y = await s.punkt("#lpt-tastatur .lpt-an [data-f=shift]"); await s.tipp(x, y); await s.p.wait_for_timeout(60); await s.tipp(x, y)
+    pruefe("Doppeltipp = Feststelltaste", await s.js("() => document.querySelector('#lpt-tastatur .lpt-an [data-f=shift]').dataset.zustand === 'fest'"))
     await s.taste("l"); await s.taste("l")
     pruefe("Feststelltaste hält", await s.wert() == "HeLL", await s.wert())
     await s.taste("shift"); await s.taste("del"); await s.taste("del")
     pruefe("Löschen einzeln", await s.wert() == "He", await s.wert())
     # Langdruck é
-    await s.halte("#lpt-tastatur [data-k=e]", 520, [(4, -40)])
+    await s.halte("#lpt-tastatur .lpt-an [data-k=e]", 520, [(4, -40)])
     pruefe("Langdruck e → é", await s.wert() == "Heé", await s.wert())
     await s.foto("handy-tippen")
     # Tippen mitten im Wort: Schreibmarke per Browser setzen und dann tippen
@@ -153,15 +153,15 @@ async def t_tippen(b):
     pruefe("Markierung wird ersetzt", await s.wert() == "wo", await s.wert())
     # Leertaste wischen verschiebt die Schreibmarke
     await s.js("() => { const i = document.activeElement; i.value = 'works'; i.setSelectionRange(5, 5); }")
-    await s.halte("#lpt-tastatur [data-f=space]", 60, [(-12, 0), (-24, 0), (-36, 0), (-48, 0)])
+    await s.halte("#lpt-tastatur .lpt-an [data-f=space]", 60, [(-12, 0), (-24, 0), (-36, 0), (-48, 0)])
     pos = await s.js("() => document.activeElement.selectionStart")
     pruefe("Leertaste wischen bewegt Marke", pos is not None and pos < 5, str(pos))
     pruefe("Wischen fügt kein Leerzeichen ein", await s.wert() == "works", await s.wert())
     # Löschen gedrückt halten: erst Zeichen, dann Wörter
     await s.js("() => { const i = document.activeElement; i.value = 'one two three four five six'; i.setSelectionRange(i.value.length, i.value.length); i.dispatchEvent(new Event('input', {bubbles:true})); }")
-    await s.halte("#lpt-tastatur [data-f=del]", 900)
+    await s.halte("#lpt-tastatur .lpt-an [data-f=del]", 900)
     v1 = await s.wert(); pruefe("Halten löscht mehrere Zeichen", len(v1) < 23 and len(v1) > 5, v1)
-    await s.halte("#lpt-tastatur [data-f=del]", 2600)
+    await s.halte("#lpt-tastatur .lpt-an [data-f=del]", 2600)
     v2 = await s.wert(); pruefe("langes Halten löscht wortweise bis leer", v2 == "" or len(v2) <= 4, v2)
     # Zahlen und Zeichen
     await s.taste("zahlen"); pruefe("Zahlenebene", await s.js("() => document.querySelector('#lpt-tastatur').dataset.ebene === 'zahlen'"))
@@ -176,8 +176,8 @@ async def t_tippen(b):
 async def t_frei(b):
     s = await neue_seite(b, "tablet"); await s.geh(FREI); await s.tipp_el("textarea", 0)
     pruefe("Freitext: schmale Fassung ohne Sprungleiste", await s.js("() => document.querySelector('#lpt-tastatur').hasAttribute('data-schmal')"))
-    pruefe("Freitext: Enter = neue Zeile", await s.js("() => document.querySelector('#lpt-tastatur [data-f=enter]').dataset.art === 'zeile'"))
-    pruefe("Großbuchstabe am Anfang", await s.js("() => document.querySelector('#lpt-tastatur [data-f=shift]').dataset.zustand === 'einmal'"))
+    pruefe("Freitext: Enter = neue Zeile", await s.js("() => document.querySelector('#lpt-tastatur .lpt-an [data-f=enter]').dataset.art === 'zeile'"))
+    pruefe("Großbuchstabe am Anfang", await s.js("() => document.querySelector('#lpt-tastatur .lpt-an [data-f=shift]').dataset.zustand === 'einmal'"))
     await s.tippe("mia is twelve. she", roh=True)
     pruefe("Satzanfang groß", await s.wert() == "Mia is twelve. She", await s.wert())
     await s.taste("enter"); await s.tippe("ok", roh=True)
@@ -196,7 +196,7 @@ async def t_frei(b):
     await s.ctx.close()
     # Gliedern: mehrere Felder in einer Karte → Sprungleiste, Ideen: deutsche Belegung
     s = await neue_seite(b, "handy"); await s.geh(SCHRITTE); await s.tipp_el("textarea[data-k=ideen]")
-    pruefe("Ideen: deutsche Belegung", await s.js("() => document.querySelector('#lpt-tastatur').dataset.sprache === 'de' && !!document.querySelector('#lpt-tastatur [data-k=ü]')"))
+    pruefe("Ideen: deutsche Belegung", await s.js("() => document.querySelector('#lpt-tastatur').dataset.sprache === 'de' && !!document.querySelector('#lpt-tastatur .lpt-an [data-k=ü]')"))
     await s.tippe("Hobbys: Gitarre")
     pruefe("Ideen getippt", await s.wert() == "Hobbys: Gitarre", await s.wert())
     await s.taste("sprache")
@@ -229,7 +229,7 @@ async def t_suche_wortliste(b):
     await s.p.wait_for_timeout(500)
     if ok:
         await s.tipp_el(".dialog-head input")
-        pruefe("Suche: offen, Lupe", await s.offen() and await s.js("() => document.querySelector('#lpt-tastatur [data-f=enter]').dataset.art === 'suche'"))
+        pruefe("Suche: offen, Lupe", await s.offen() and await s.js("() => document.querySelector('#lpt-tastatur .lpt-an [data-f=enter]').dataset.art === 'suche'"))
         await s.tippe("simple past"); await s.p.wait_for_timeout(300)
         pruefe("Suche findet Treffer", await s.js("() => document.querySelectorAll('.result-item').length > 0"))
         await s.foto("handy-suche")
@@ -306,7 +306,7 @@ async def t_extra(b):
     pruefe("Ziffernblock", await s.js("() => document.querySelector('#lpt-tastatur').dataset.ebene === 'ziffern'"))
     await s.tippe("12,5")
     pruefe("Ziffern tippen", await s.js("() => document.querySelector('#zf').value") == "12,5", await s.js("() => document.querySelector('#zf').value"))
-    w = await s.js("() => document.querySelector('#lpt-tastatur .lpt-reihe').getBoundingClientRect().width")
+    w = await s.js("() => document.querySelector('#lpt-tastatur .lpt-an .lpt-reihe').getBoundingClientRect().width")
     pruefe("Ziffernblock schmal genug", w <= 460, str(w))
     await s.foto("handy-ziffern")
     await s.ctx.close()
@@ -353,7 +353,23 @@ async def t_installierbar(b):
         except Exception as e: pruefe(f"{name} installierbar (Abfrage)", False, repr(e)[:120])
         await s.ctx.close()
 
-TESTS = [t_luecken, t_tippen, t_frei, t_vokabel, t_suche_wortliste, t_hardware, t_quer, t_einstellungen, t_extra, t_installierbar]
+async def t_ebenenwechsel(b):
+    # Fehler vom 17.12.: 123 tippen → Tasten werden neu gebaut → Langdruck-Übersetzung der Seite öffnete „abc“
+    s = await neue_seite(b, "handy"); await s.geh(SAETZE); await s.tipp_el("input.blank", 0)
+    for f in ["zahlen", "buchstaben", "zahlen", "zeichen", "zahlen", "buchstaben"]:
+        await s.taste(f); await s.p.wait_for_timeout(700)
+        pruefe(f"Ebenenwechsel ({f}): keine Wort-Übersetzung", await s.js("() => document.querySelector('#popover').hidden"))
+    pruefe("Ebenenwechsel: Feld bleibt aktiv", await s.js("() => document.activeElement.matches('input.blank')"))
+    await s.taste("shift"); await s.p.wait_for_timeout(700)
+    await s.halte("#lpt-tastatur .lpt-an [data-k=e]", 700)
+    pruefe("Langdruck auf Taste: keine Wort-Übersetzung", await s.js("() => document.querySelector('#popover').hidden"))
+    # Popup der Wort-Übersetzung: eigenes Feld ohne Sprungleiste über die ganze Seite
+    await s.js("() => { const p = document.querySelector('#popover'); const i = document.createElement('input'); i.id = 'pz'; i.dataset.tastatur = 'de'; p.replaceChildren(i); p.style.left = '20px'; p.style.top = (scrollY + 200) + 'px'; p.hidden = false; }")
+    await s.tipp_el("#pz")
+    pruefe("Popover-Feld: keine Sprungleiste über die Seite", await s.js("() => document.querySelector('#lpt-tastatur').hasAttribute('data-schmal')"))
+    await s.ctx.close()
+
+TESTS = [t_ebenenwechsel, t_luecken, t_tippen, t_frei, t_vokabel, t_suche_wortliste, t_hardware, t_quer, t_einstellungen, t_extra, t_installierbar]
 
 async def main():
     srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORT), "--bind", "127.0.0.1"], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
