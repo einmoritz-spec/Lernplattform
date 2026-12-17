@@ -105,7 +105,6 @@ Neben **Umstell-** und **Frageprobe** helfen die **Ersatzprobe** (ein Satzglied 
 
 ### Weitere Ideen
 - **Satzglieder-Streifen zerschneiden und umlegen:** Satz auf Streifen schreiben, schneiden, neu legen.
-- **Menschensätze:** Kinder stellen Satzglieder als Personen auf und tauschen Plätze.
 - **Farbcode:** Subjekt blau, Prädikat rot, Objekte grün. Satzglieder farbig markieren.
 - **Satzbaukasten:** Satzglieder-Karten mischen, Sätze bauen.
 - **Satzglieder-Zug:** Ein Zug zeigt Satzglieder in Waggons.
