@@ -33,9 +33,9 @@ Warum es funktioniert, kann man an Beispielen (Stellenwerttafel) erklären.
 
 ### Primzahlen
 
-- **Definition:** Primzahlen haben **genau zwei Teiler** (2, 3, 5, 7, 11, 13 …). „Nur durch 1 und sich selbst teilbar“ ist ungünstig, weil danach auch die 1 Primzahl wäre. Die 1 zählt aus Zweckmäßigkeit nicht dazu – sonst hätte jede Zahl viele verschiedene Primfaktorzerlegungen. [[padbue15 44]]
+- **Definition:** Primzahlen haben **genau zwei Teiler** (2, 3, 5, 7, 11, 13 …). Die in Schulbüchern verbreitete Formulierung „Zahlen, die nur 1 und sich selbst als Teiler haben“ halten Padberg und Büchter für ungünstig, weil danach auch die 1 Primzahl wäre. Die 1 zählt aus Zweckmäßigkeit nicht dazu – sonst hätte jede Zahl viele verschiedene Primfaktorzerlegungen. [[padbue15 44]]
 - **Drei „Gesichter“:** unzerlegbar · Bausteine der natürlichen Zahlen · genau zwei Teiler. [[padbue15 44]]
-- **Sieb des Eratosthenes** (z. B. an der Hundertertafel): 1 streichen; von jeder Primzahl alle Vielfachen außer ihr selbst streichen; die nächste nicht gestrichene Zahl ist Primzahl. Bis 100 genügen die Vielfachen von 2, 3, 5 und 7. [[padbue15 51–53]]
+- **Sieb des Eratosthenes** (z. B. an der Hundertertafel): 1 streichen; von jeder Primzahl alle Vielfachen außer ihr selbst streichen; die nächste nicht gestrichene Zahl ist Primzahl. Bis 100 genügt es, die Vielfachen von 2, 3, 5 und 7 zu streichen; die Vielfachen von 11 und größeren Primzahlen sind dann schon alle gestrichen. [[padbue15 51–53]]
 
 **Einführungswege** (fünf, davon vier schon für die Grundschule; welche vier, nennen die Autoren nicht): [[padbue15 39–43]]
 - **Rechtecke aus Plättchen:** aus 8 oder 12 Quadraten mehrere Rechtecke, aus 7 oder 13 nur eines (eine Reihe).

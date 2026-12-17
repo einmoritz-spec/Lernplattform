@@ -14,7 +14,7 @@ schlagworte: Muster, Zahlenfolge, Figurenfolge, Regel, fortsetzen, Plättchenmus
 Mathematisches Denken lässt sich dadurch charakterisieren, Regelmäßigkeiten (Muster) zu **entdecken**, zu **beschreiben** und systematisch zu **analysieren** sowie durch strukturelle Zusammenhänge zu **begründen**. Mathematische Muster haben gegenüber Alltagsphänomenen den Vorteil, dass sie sich immer strukturell begründen lassen. [[gm-76 8]]
 
 - **Mathematik als „Geheimwissenschaft“:** verbreitete Erinnerung Erwachsener – undurchschaubare Regeln, für die nächste Arbeit gelernt und wieder vergessen. [[selter04 10–11]]
-- **Gegenbild (Selter mit Wittmann):** Mathematik als **Tätigkeit** (Intuition, Fantasie, eigene Entdeckungen) und als **Wissenschaft von den Mustern**; Muster = Ordnungen, Strukturen, Beziehungen, Regelmäßigkeiten, nicht nur sichtbare Muster. [[selter04 12–13]]
+- **Gegenbild (Selter mit Wittmann):** Mathematik als **Tätigkeit**, an der Intuition, Fantasie und schöpferisches Denken beteiligt sind und bei der Kinder selbst Entdeckungen machen, und als **Wissenschaft von den Mustern**; Muster = Ordnungen, Strukturen, Beziehungen, Regelmäßigkeiten, nicht nur sichtbare Muster. [[selter04 12–13]]
 - **Folge für den Unterricht:** Rechnen bleibt wichtig; dazu Muster sehen, beschreiben, erfinden, untersuchen, fortsetzen, abwandeln. [[selter04 14]]
 
 ### Folgen mit Farben und Formen

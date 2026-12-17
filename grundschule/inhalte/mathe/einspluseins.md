@@ -73,12 +73,12 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 ### Produktiv üben statt „graue Päckchen“
 - **Kleinschrittiges Üben („graue Päckchen“):** Stoff in isolierte „Lernatome“ zerlegt; Serien beziehungsloser Aufgaben eines festen Formats; Kontrolle muss von außen kommen. [[wittm90 154]]
 - **„Bunte Hunde“:** Aufgabenserie mit Ausmalbild; jede Aufgabe beliebig durch eine gleichen Typs ersetzbar. [[wittm90 156]]
-- **Bewertung (Wittmann):** vereinzelt als Ergänzung vertretbar; beherrscht es das Üben, bleibt Wissen kurzfristig und kaum übertragbar, Denken und Rechnen werden entkoppelt, die Verantwortung fürs Lernen geht an die Lehrkraft. [[wittm90 156–157]]
-- **Produktives Üben (aktiv-entdeckend):** in Sinnzusammenhängen; Aufgaben unterschiedlicher Schwierigkeit → natürliche Differenzierung; Rückmeldung oft aus der Sache selbst. [[wittm90 157, 159, 161]]
-- **Lernschwache Kinder:** brauchen größere Zusammenhänge als Orientierung; Zersplitterung des Stoffes behindert sie. [[wittm90 160]]
+- **Bewertung (Wittmann):** vereinzelt als Ergänzung vertretbar. Beherrscht kleinschrittiges Üben aber die Übungspraxis, bleibt das Wissen kurzfristig und kaum übertragbar, Denken und Rechnen werden entkoppelt, und die Kinder überlassen die Verantwortung für ihr Lernen der Lehrkraft. [[wittm90 156–157]]
+- **Produktives Üben (aktiv-entdeckend):** Gelernt und geübt wird in größeren Sinnzusammenhängen. Dabei fallen Aufgaben unterschiedlicher Schwierigkeit an, an denen alle Kinder nach ihren Möglichkeiten arbeiten (natürliche Differenzierung); die Rückmeldung kommt oft aus der Sache selbst. [[wittm90 157, 159, 161]]
+- **Lernschwache Kinder:** brauchen gerade größere Zusammenhänge, weil sie sich die nötige Orientierung nicht selbst schaffen können; eine Zersplitterung des Stoffes behindert sie eher. [[wittm90 160]]
 
 ### Lieblingsrechnungen
-- **Prinzip (Gallin, Dialogisches Lernen):** Kinder machen sich ihre sicher gewussten Lieblingsrechnungen bewusst und leiten schwierigere Aufgaben davon ab (8 + 8 = 16 → 7 + 8 = 15). Den Zehnerübergang hält Gallin für überbewertet – ein Rechenweg unter vielen. [[gallin12 17]]
+- **Prinzip (Gallin, Dialogisches Lernen):** Am Anfang stehen die eigenen Versuche der Kinder. Jedes Kind macht sich seine sicher gewussten Lieblingsrechnungen bewusst und leitet die unangenehmeren Aufgaben davon ab (wer 8 + 8 = 16 sicher weiß, löst 7 + 8 mit „eins weniger“). Den Zehnerübergang hält Gallin deshalb für überbewertet – er wird zu einem Rechenweg unter vielen. [[gallin12 17]]
 
 ## Typische Fehler
 ### Aus PIKAS

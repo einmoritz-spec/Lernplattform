@@ -5,6 +5,7 @@ klassen: 1, 2
 kurz: Was schwimmt, was sinkt? Material, Form und Auftrieb erforschen.
 lehrplan: lsa-s12-stoffe, he-s-natur, th26-s-8, th15-s-9, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3, pr-nawi-dah2
 bild: sachunterricht/schwimmen.svg
+buch: leuch17 50–51 | sodkoe11 22
 schlagworte: schwimmen, sinken, schweben, Auftrieb, Knetboot, Material, Form, Verdrängung, Schiff, Holz, Metall, Vermutung, Experiment
 ---
 ## Sachinfo
@@ -22,13 +23,22 @@ Stoffe unterscheiden sich in **Schwere bei gleicher Größe**: Kork ist leichter
 ### Forschen lernen
 Das Thema eignet sich ideal für erstes naturwissenschaftliches Arbeiten im **Forscherkreislauf**: **Frage** → **Vermutung** → **Versuch planen** → **durchführen** → **beobachten** → **Ergebnis formulieren und erklären** → **neue Fragen**. Wichtig: Vermutungen vorher festhalten – sie dürfen auch **falsch** sein.
 
+### Vorstellungen der Kinder
+Kinder zwischen drei und sechs Jahren wissen schon, dass etwas aus etwas gemacht ist. Welche weiteren Eigenschaften ein Material hat, beurteilen sie aber abhängig von Form, Beschaffenheit und Verwendung, in der es ihnen begegnet: Bei einer weißen Wachskerze und einem kleinen roten Wachsstück sagt nur knapp die Hälfte, beides sei aus demselben Material; ähnlich bei zwei verschiedenen Gegenständen aus Kork oder Ton. [[leuch17 50–51]]
+
+Bis etwa neun Jahre begründen Kinder, ob ein Vollkörper schwimmt oder sinkt, vor allem mit Gewicht, Form oder Größe statt mit dem Material: Ein Holzbrett mit Löchern sinke wegen der Löcher (Form), ein Zahnstocher aus Holz nicht, weil er so leicht sei (Gewicht). Bis etwa sieben Jahre meinen Kinder, Popcorn werde schwerer als die Maiskörner, aus denen es entstand, weil es mehr Platz einnimmt (Größe). 75 % der Vier- bis Sechsjährigen sagen, eine Styroporkugel wiege nichts; 75 % der Acht- bis Zwölfjährigen dagegen, sie wiege ganz wenig, weil alles ein Gewicht habe. Vermutet wird, dass jüngere Kinder Gewicht als „gefühltes“ Gewicht verstehen. [[leuch17 51]]
+
+Bemerken Kinder beim Experimentieren Ergebnisse, die ihrer Vorstellung widersprechen, führt das nicht direkt zu einer neuen Erklärung: Häufig bringen sie die Befunde mit ihrer Theorie in Einklang oder passen diese an – meist „schwere Dinge sinken“ (Penner & Klahr). Ohne Anleitung finden sie oft keine angemessene Alternative. [[sodkoe11 22]]
+
 ### Anwendungen
 Schiffe, Schwimmwesten, U-Boote, Heißluftballons, Schwimmhilfen, Fische (Schwimmblase). **Schwimmen** lernen und **Baderegeln** sind ebenfalls ein Thema.
 
 > Schwere Dinge sinken nicht immer: Ein großer Baumstamm schwimmt, eine kleine Münze sinkt.
 
 ## Typische Fehler
-- „Schwere Dinge sinken, leichte schwimmen.“
+- „Schwere Dinge sinken, leichte schwimmen.“ Widersprechende Ergebnisse werden passend gemacht, statt die Vorstellung aufzugeben. [[sodkoe11 22]]
+- Schwimmen und Sinken wird mit Gewicht, Form oder Größe statt mit dem Material begründet („Das Brett sinkt, weil es Löcher hat“, „Der Zahnstocher schwimmt, weil er leicht ist“). [[leuch17 51]]
+- „Leichte Dinge wie Styropor wiegen gar nichts.“ [[leuch17 51]]
 - „Große Dinge schwimmen“ – Größe allein entscheidet nicht.
 
 ## Bilder

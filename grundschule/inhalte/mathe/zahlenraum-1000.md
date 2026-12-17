@@ -25,7 +25,7 @@ Die farbliche Unterscheidung der Stellenwerte kann zunächst eine Hilfe sein; sp
 
 ### Den Tausenderraum erschließen
 - **Einstieg:** große Würfelmenge schätzen, durch Ordnen genau zählen; 10 Würfel → Zehnerstange, 10 Stangen → Hunderterplatte, 10 Platten → Tausenderwürfel. [[padbenz21 84–85]]
-- **Notationsformen verbinden:** Wortform (zweihundertfünfundsechzig); 2H 6Z 5E; 2 · 100 + 6 · 10 + 5 · 1; 200 + 60 + 5; Stellentafel; 265 – nur hier ist die Stellenkonvention nötig. Schwierig: lange Zahlwörter, Inversion. [[padbenz21 86]]
+- **Notationsformen verbinden** (für ein gründliches Verständnis): Wortform (zweihundertfünfundsechzig); 2H 6Z 5E; 2 · 100 + 6 · 10 + 5 · 1; 200 + 60 + 5; Stellentafel; 265 – nur hier ist die Stellenkonvention nötig. Schwierig: lange Zahlwörter, Inversion. [[padbenz21 86]]
 - **Skizzen:** nach den Zehnerblöcken Quadrat-, Strich- und Punktschreibweise (schnell selbst zu zeichnen). [[padbenz21 86]]
 - **Tausenderfeld, Tausendertafel:** problematisch (Padberg & Benz mit Lorenz) – im Kopf rechnet niemand mit einem „Tausenderbuch“. [[padbenz21 86]]
 - **Zahlenstrahl, Rechenstrich:** Nachbarzehner und -hunderter (Runden), Sprünge in 7er-, 10er-, 50er-Schritten. [[padbenz21 87–88]]

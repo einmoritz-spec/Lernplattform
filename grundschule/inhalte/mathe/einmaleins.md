@@ -72,9 +72,9 @@ Das Kind ist in der Lage, …
 
 ### Mal-Landschaft (Gallin)
 - **Malbrille (ab Kl. 1):** Malaufgaben in der Umgebung „sehen“ – Dinge in gleich großen Paketen –, lange vor dem systematischen Einmaleins. [[gallin12 17]]
-- **Kernidee:** Faktorisieren (Welche Malaufgaben ergeben 56?) ist wertvoller als Ausrechnen; Auswendigwissen über Vertrautheit mit der Mal-Landschaft statt über Aufsagen der Reihen. [[gallin12 18]]
-- **Mal-Tabelle statt Einmaleins-Tafel:** zeigt nur die Ergebnisse an ihrem Platz; mit Säulen in Ergebnishöhe auf jedem Feld entsteht die Mal-Landschaft. [[gallin12 18–19]]
-- **Sichtbare Beziehungen:** z. B. 5 + 7 = 6 + 6, aber 5 · 7 = 6 · 6 – 1. [[gallin12 20]]
+- **Kernidee:** Faktorisieren (Welche Malaufgaben ergeben 56?) ist wertvoller als Ausrechnen. Ziel bleibt das Auswendigwissen – erreicht aber über Vertrautheit mit der Mal-Landschaft statt über Aufsagen der Reihen. [[gallin12 18]]
+- **Mal-Tabelle statt Einmaleins-Tafel:** Die Einmaleins-Tafel zeigt die unausgerechneten Aufgaben, die Mal-Tabelle nur die Ergebnisse an ihrem Platz. Stellt man auf jedes Feld eine Säule in Ergebnishöhe, entsteht die Mal-Landschaft. [[gallin12 18–19]]
+- **Sichtbare Beziehungen:** Auf der Mal-Landschaft werden Beziehungen sichtbar, die beim Lernen der Reihen nicht in den Blick geraten, z. B. 5 + 7 = 6 + 6, aber 5 · 7 = 6 · 6 – 1. [[gallin12 20]]
 
 ## Typische Fehler
 ### Aus PIKAS [[pkabk 4]]

@@ -26,7 +26,7 @@ Im Unterricht ist es wichtig, genügend Gelegenheiten zu bieten, um am konkreten
 Es ist sinnvoll, das Prinzip der (fortgesetzten) Bündelung bereits in kleinen Zahlenräumen gemeinsam zu erarbeiten, es dann aber in größeren Zahlenräumen immer wieder aufzugreifen, zu vertiefen und anschaulich zu klären – zum Beispiel mit Streichhölzern, Kastanien oder dicken Bohnen. [[gsm-2024-4 3]]
 
 ### Einstieg: schätzen und bündeln
-- **Typischer Einstieg Kl. 2:** große, ungeordnete Menge schätzen und zählen. Einsicht: auf einen Blick unmöglich, einzeln zählen mühsam → gleich große Teilmengen bilden (**bündeln**) und Bündel zählen. [[padbenz21 75]]
+- **Typischer Einstieg Kl. 2:** Schulbücher beginnen oft mit dem Schätzen und Zählen einer großen, ungeordneten Menge. Beim Schätzen entwickeln Kinder ein Gefühl für größere Anzahlen und überlegen, wie man genau zählen kann: auf einen Blick unmöglich, einzeln zählen mühsam → gleich große Teilmengen bilden (**bündeln**) und Bündel zählen. [[padbenz21 75]]
 - **Bündelungsgröße:** anfangs auch Zweier-, Dreier-, Sechserbündel (wie Packungen im Supermarkt), Zehnerbündelung erst später in den Mittelpunkt (Padberg & Benz). [[padbenz21 75–76]]
 - **Notation:** „6 Zehner 3 Einer“ → „6Z 3E“ → Stellentafel → 63. Nur 63 setzt die Stellenkonvention voraus (rechts Einer, links daneben Zehner). [[padbenz21 77–78]]
 

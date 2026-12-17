@@ -21,9 +21,9 @@ Lernende erfassen Zahlen sowohl kardinal (als Anzahlen bzw. Mengen) als auch ord
 Als lineare Darstellungen können im 20er-Raum Plättchenreihen oder 20er-Ketten eingesetzt werden, die eine klar erkennbare Fünfer- bzw. Zehnerstruktur aufweisen müssen. Als flächige Darstellungen können im 20er-Raum das 10er- oder das 20er-Feld verwendet werden, in die Einzelplättchen, Fünfer- oder Zehnerstreifen hineingelegt werden. Da es um die kardinale Gesamtmenge geht (Wie viele Plättchen sind es?), sollten das 10er- oder das 20er-Feld nicht durchnummeriert sein. [[pkabk 5]]
 
 **Zählzahl und Anzahl (Gallin):**
-- **Zählenlernen** verbindet Ziffern als Formen, die gesprochene Zahlwortreihe und die Zuordnung Wort–Zeichen; synchrones Zeigen beim Aufsagen muss eigens gelernt werden. Am Anfang steht **rhythmisches Zählen**. [[gallin12 10–11]]
+- **Zählenlernen** verbindet Ziffern als Formen, die gesprochene Zahlwortreihe und die Zuordnung Wort–Zeichen; synchrones Zeigen beim Aufsagen muss eigens gelernt werden. Am Anfang steht **rhythmisches Zählen** – das Wiederkehrende und Rituelle. [[gallin12 10–11]]
 - **Übergang zur Kardinalzahl:** ganzheitliches Erfassen der Anzahl („zehn Stücke“). [[gallin12 12]]
-- **Material:** Einheiten sichtbar lassen; Stäbe ohne Unterteilung (Cuisenaire) anfangs ungünstig, weil Zahlen sonst leicht nur über die Farbe erkannt werden. [[gallin12 13]]
+- **Material:** Beim Aufbau von Anzahl- und Längenvorstellungen die einzelnen Einheiten sichtbar lassen; Stäbe ohne Unterteilung (Cuisenaire) anfangs ungünstig, weil Zahlen sonst leicht nur über die Farbe erkannt werden. [[gallin12 13]]
 
 ### Weitere Zahlaspekte [[pkarsv 18]]
 Weitere Grundvorstellungen von Zahlen (Übersicht nach Selter & Zannetin, 2018):

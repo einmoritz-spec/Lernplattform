@@ -31,10 +31,10 @@ Unter Entdecker-Päckchen (oder schönen Päckchen) werden operative Aufgabenser
 Die Schulung der Addition steht bei diesem Aufgabenformat jedoch nicht im Mittelpunkt. Vielmehr ist es notwendig, dass die Kinder bereits sicher im entsprechenden Zahlenraum rechnen können, um Entdeckungen machen und insbesondere auch begründen zu können. Grundsätzlich können Entdecker-Päckchen zu allen Operationen und in allen Zahlräumen eingesetzt werden. Zwei Blickweisen: **Von oben nach unten** verändern sich die einzelnen Zahlen immer in konstanter Weise oder bleiben gleich; **von links nach rechts** können die Auswirkungen der ersten und zweiten Zahl auf das Ergebnis in den Blick genommen werden. [[pkbep 2]]
 
 ### Schöne Päckchen variieren
-- **Einführung:** in fast jedem Schulbuch Kl. 1; erst einige Päckchen ausrechnen, dann die Aufbauprinzipien besprechen. [[selter04 14–15]]
-- **Wie geht es weiter?** Serienanfang fortsetzen; der Zahlenraum wird dabei auch verlassen. [[selter04 15]]
-- **Erfinde selbst!** frei oder mit Vorgabe (erste Zahl immer 3; erste Aufgabe 2 + 2; Ergebnis immer gleich). Abweichende Erfindungen nicht aussortieren, ihre „Regel“ verstehen. [[selter04 16]]
-- **Was passt nicht?** Störaufgabe(n) finden und ersetzen. [[selter04 16–17]]
+- **Einführung:** in fast jedem Schulbuch Kl. 1. Kennen die Kinder das Format noch nicht, rechnen sie zuerst einige Päckchen aus; danach werden die Aufbauprinzipien besprochen. Dann eignen sich Aufgaben, die zum Nachdenken über die Zusammenhänge anregen: [[selter04 14–15]]
+- **Wie geht es weiter?** Den Anfang einer Serie ausrechnen und fortsetzen; dabei wird der Zahlenraum auf natürliche Weise auch einmal verlassen. [[selter04 15]]
+- **Erfinde selbst!** frei oder mit Vorgabe (erste Zahl immer 3; erste Aufgabe 2 + 2; Ergebnis immer gleich). Erfindungen, die vom erwarteten Muster abweichen, nicht aussondern, sondern ihre „Regeln“ verstehen wollen. [[selter04 16]]
+- **Was passt nicht?** Eine Aufgabe stört das Muster und wird ersetzt; auch mehrere Störungen sind möglich. [[selter04 16–17]]
 - **Ordne!** ungeordnete Aufgaben ordnen; schwerer: aus acht Aufgaben zwei schöne Päckchen bilden. [[selter04 17]]
 - **Was fällt dir auf?** frei oder gelenkt (erste Zahl, Ergebnisse, Nachbaraufgaben). [[selter04 18]]
 
@@ -42,14 +42,14 @@ Die Schulung der Addition steht bei diesem Aufgabenformat jedoch nicht im Mittel
 - **Aufbau (3·3):** links oben die **Startzahl**; nach rechts wird die obere, nach unten die linke **Pluszahl** addiert. Rechts unten **Zielzahl**, Mitte **Mittelzahl**, übrige Felder **Randzahlen**. Gleiche Pluszahlen und 0 erlaubt. [[selter04 3]]
 - **Forscherauftrag (Kl. 3/4, abgewandelt früher):** möglichst viele Pluszahl-Paare zur Zielzahl 20; Vorgehen und Auffälliges im **Forscherbericht** festhalten. [[selter04 4–5]]
 - **Vorgehensweisen der Kinder:** unsystematisches Probieren, Tauschpaare, Zerlegen der Mittelzahl 10, operatives Verändern (eine Pluszahl +1, die andere −1). [[selter04 4–5]]
-- **Entdeckungen:** Mittelzahl immer 10; rechts oben, links unten und rechts unten immer gerade Zahlen; jede Diagonale ergibt 30. [[selter04 6]]
+- **Entdeckungen** (beim geordneten Aufhängen aller Gitter): Mittelzahl immer 10; rechts oben, links unten und rechts unten immer gerade Zahlen; jede Diagonale ergibt 30. [[selter04 6]]
 - **Begründung (allgemein, Pluszahlen a und b):** Diagonale = 3a + 3b; Eckzahlen 2a, 2b, 2a + 2b. [[selter04 7]]
 - **Weiterführen:** Zielzahl 22 oder 100, andere Startzahl, 4·4-Gitter. [[selter04 4, 8]]
 
 ### Rechenquadrate mit Ohren
-- **Aufbau (ab Kl. 1):** vier **Basiszahlen** im Quadrat; beide Zeilensummen gleich; jede Spaltensumme steht außen im **„Ohr“**. [[huhmann10 2]]
+- **Aufbau:** substanzielles Übungsformat ab Kl. 1; vier **Basiszahlen** im Quadrat; beide Zeilensummen gleich; jede Spaltensumme steht außen im **„Ohr“**. [[huhmann10 2]]
 - **Anforderungen:** je nach Vorgabe addieren, subtrahieren, ergänzen oder zerlegen. [[huhmann10 2]]
-- **Gleichheitszeichen:** gleiche Zeilensummen bahnen das relationale Verständnis an („gleich viel wert“, nicht nur „ergibt“). [[huhmann10 2]]
+- **Gleichheitszeichen:** Weil beide Zeilen gleich viel ergeben müssen, bahnt das Format nebenbei das relationale Verständnis an („gleich viel wert“, nicht nur „ergibt“). [[huhmann10 2]]
 - **Variation:** Gegeben-Gesucht-Situationen (alle Basiszahlen; einige Basiszahlen und ein Ohr; nur Ohren; keine Vorgaben), Zusatzbedingungen, operative Veränderungen, Forscheraufträge; jeweils die Anzahl möglicher Lösungen reflektieren. [[huhmann10 3–4]]
 - **Strukturdiagramm:** fünf Stufen, vom Prüfen und Ausrechnen bis zu voneinander abhängigen Zerlegungen. [[huhmann10 3]]
 

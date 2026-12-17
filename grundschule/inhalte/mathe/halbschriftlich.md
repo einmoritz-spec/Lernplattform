@@ -65,7 +65,7 @@ Im Matherad werden folgende Rechentricks thematisiert: **Zwerg- und Riesenaufgab
 
 ### Rechenwege als Termumformung (Gallin)
 - **Vorschlag:** eigene Rechenwege als Kette von Termumformungen notieren statt halbschriftlich: 347 + 256 = 347 + 200 + 56 = 547 + 56 = 547 + 50 + 6 = 597 + 6 = 603. [[gallin12 26]]
-- **Begründung:** halbschriftliche Notizen sind für andere oft schwer lesbar; Termumformungen lassen jeden Weg zu und bleiben lesbar. Drittklässler konnten so notieren und die Umformungen anderer lesen und beurteilen. [[gallin12 26, 28–29]]
+- **Begründung:** Halbschriftliche Notizen hält Gallin für didaktisch gut gemeint, aber für Leser oft schwer zu entschlüsseln; Termumformungen lassen jeden Weg frei und bleiben für Mitschüler und Lehrkraft lesbar. Drittklässler konnten so notieren und die Umformungen anderer lesen und beurteilen. [[gallin12 26, 28–29]]
 - **Voraussetzung:** Gleichheitszeichen in beide Richtungen lesen (6 ist auch 2 · 3). [[gallin12 22]]
 
 ### Material und Darstellung [[pkbhr 3]]
