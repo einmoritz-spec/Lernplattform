@@ -44,7 +44,7 @@ Mithilfe der operativ-strukturierten Additionsübungen mit Ziffernkarten soll de
 
 **Wie treffen wir die 1000?** Aus dem Ziffernsatz von 1 bis 9 werden jeweils sechs Karten ausgewählt, aus ihnen zwei dreistellige Zahlen gebildet und diese schriftlich addiert. Jede Ziffernkarte darf nur einmal benutzt werden. Die Ziffern an der Einerstelle der beiden Summanden müssen die Summe 10 ergeben (1/9, 2/8, 3/7, 4/6 und deren Vertauschungen). Wegen des so entstehenden Zehnerübertrags müssen die Ziffern an der Zehner- und an der Hunderterstelle jeweils die Summe 9 ergeben (1/8, 2/7, 3/6, 4/5), z. B. 321 + 679 = 1000. Da keine Ziffer doppelt verwendet werden darf, reduziert sich die Zahl der Lösungen: Wird an der Einerstelle 1/9 gewählt, entfällt 1/8 für die Zehnerstelle. Durch operative Veränderungen lassen sich mittels einer gefundenen Lösung weitere Lösungen finden: Ziffern innerhalb eines Stellenwerts oder jeweils zwei Ziffern an der Zehner- und Hunderterstelle können vertauscht werden. [[pkbzks 1–2]]Insgesamt gibt es 96 mögliche Aufgaben, wenn man Tauschaufgaben mitzählt, also 48 ohne Tauschaufgaben. [[mat pkbzk1000:1]]
 
-Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit drei Summanden darstellbar ist – und ggf. begründet werden, warum dies nicht möglich ist (1000 ist kein Vielfaches von 9). Es kann gezielt nach den beiden Zahlen gesucht werden, die am nächsten an der 1000 liegen (999 und 1008). [[pkbzkp 10–11]] Hintergrund: Drei dreistellige Summanden verbrauchen alle neun Ziffernkarten; ihre Ziffernsumme ist 45, deshalb ist jede so gebildete Summe durch 9 teilbar. [[ohne Beleg]]
+Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit drei Summanden darstellbar ist – und ggf. begründet werden, warum dies nicht möglich ist (1000 ist kein Vielfaches von 9). Es kann gezielt nach den beiden Zahlen gesucht werden, die am nächsten an der 1000 liegen (999 und 1008). [[pkbzkp 10–11]]
 
 > Das schriftliche Rechnen stellt keinesfalls die „beste“ Methode dar.
 
@@ -78,14 +78,6 @@ Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit dr
 
 ### Aus Grundschule Mathematik
 - **„Lerntempoduett“ und „Haltestelle“** (Kl. 3): Schriftliche Addition mit Ziffernkarten üben; wer fertig ist, wartet an der Haltestelle auf ein Partnerkind. Daraus wird eine Mathekonferenz. [[gm-78 20–23]]
-
-### Weitere Ideen
-- **Mit Geld rechnen:** Scheine und Münzen tauschen, um das Bündeln sichtbar zu machen. [[ohne Beleg]]
-- **Plakat „So geht’s“:** Schritt für Schritt mit Beispiel gestalten. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Ziffernkarten-Duell:** Jedes Kind bildet aus sechs Karten zwei dreistellige Zahlen; wessen Summe liegt näher an der Zielzahl? [[ohne Beleg]]
-- **Summen-Bingo:** Karten mit Summen, Aufgaben werden genannt. [[ohne Beleg]]
 
 ## Differenzierung
 - **Mit Zwischenschritt:** Für leistungsschwächere Kinder gibt es das Arbeitsblatt mit Zwischenschritt, in dem das Bündeln zunächst deutlich gemacht wird. [[pkbpadd 2–3]]

@@ -95,7 +95,7 @@ Weitere Aktivitäten: Rechengeschichten und Bildsachaufgaben zu vorgegebenen Rec
 - **Alle Zahlen verrechnen:** Kinder nehmen alle Zahlen aus dem Text und verknüpfen sie mit der Operation, die ihnen liegt oder die zuletzt dran war, oder orientieren sich an Signalwörtern („und“, „mehrmals“, „weniger“). Bei nur vier Grundrechenarten führt das oft genug zum Erfolg – und lehrt, dass die Sache egal ist. Im Extremfall rechnen sie aus Schafen und Ziegen das Alter des Kapitäns aus („Kapitänssyndrom“). [[gm-73 4–5]]
 
 ### Weitere
-- Schlüsselwörter werden mechanisch übersetzt („mehr“ heißt immer plus): „Anna hat 8 Murmeln, das sind 3 mehr als Ben. Wie viele hat Ben?“ – gerechnet wird trotz „mehr“ minus. [[ohne Beleg]]
+- Statt sich in die Sache hineinzudenken, nutzen Kinder versteckte Hinweise: die kurz zuvor behandelte Rechenoperation, Signalwörter wie „und“, „mehrmals“ oder „weniger“ oder die vorliegenden Zahlen. [[gm-73 4]]
 
 ## Bilder
 ![Sachaufgaben lösen](mathe/sachaufgaben.svg)
@@ -127,16 +127,8 @@ Weitere Aktivitäten: Rechengeschichten und Bildsachaufgaben zu vorgegebenen Rec
 - **Mathematisches Modellieren von Anfang an** (ab Kl. 1): Der Erwerb der mathematischen Modellierungskompetenz ist entscheidend für die mathematische Problemlösekompetenz. Wie Sie sie bereits im Anfangsunterricht der Grundschule anbahnen bzw. differenzierend ausbauen können, lesen Sie in diesem Beitrag. [[fm-2023-4 22–27]]
 - **Mathematik: (k)ein sprachfreies Fach?** (ab Kl. 3): Textaufgaben = Schreck vieler Schüler:innen im Mathematikunterricht! Dabei gibt es eine Reihe guter Möglichkeiten, dieses bei vielen Kindern gefürchtete Aufgabenformat so zu gestalten, dass sie es erfolgreich meistern können. [[fm-2023-2 17–21]]
 
-### Weitere Ideen
-- **Fermi-Fragen:** Wöchentliche Schätzfrage mit Lösungsplakat. [[ohne Beleg]]
-- **Aufgaben-Doktor:** Aufgaben mit fehlenden oder zu vielen Angaben „heilen“. [[ohne Beleg]]
-- **Tagesaufgabe:** Jeden Tag eine Aufgabe aus dem Schulalltag (Mittagessen, Pausenverkauf, Busfahrt). [[ohne Beleg]]
-- **Aufgaben im Projekt:** Klassenfahrt, Schulfest, Schulgarten mit Rechnungen planen. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Mathe-Konferenzen / Rechenkonferenzen:** Lösungswege vergleichen und überprüfen. [[pkdkdsup2 2]] [Ablauf, Rollen und Druckvorlagen](#/gestalten/klassenleben/kooperativ/mathekonferenz).
-- **Rechengeschichten raten:** Rechnung wird genannt, Kinder erfinden die Geschichte. [[ohne Beleg]]
-- **Detektiv-Spiel:** Welche Angaben brauchen wir? Streiche Unwichtiges. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Pikos Hilfen zur Texterschließung (Fragen beantworten und im Text markieren, Lückentext), begonnene Skizzen und Pfeilbilder, Tipp-Karten. Die Hilfen sind als Angebot zu verstehen: Jedes Kind soll zunächst selbst oder mit einem Partner überlegen, wie die Lösung des Problems angegangen werden kann. [[pkdsabhinw 3]]

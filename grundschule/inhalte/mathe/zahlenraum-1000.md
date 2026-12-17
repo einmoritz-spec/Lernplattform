@@ -47,7 +47,6 @@ Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“)
 
 ### Weitere
 - Zahlwörter werden so notiert, wie man sie hört: Valentin schreibt für „dreihundertfünfzehn“ 30015 und begründet es damit, dass man die „Dreihundert“ in dieser Schreibweise gut erkennen kann. Stünde ein Pluszeichen zwischen der 300 und der 15, hätte er die Zahl korrekt notiert; ohne diesen Kontext hat er die Zahl dreißigtausendfünfzehn geschrieben. Das ist zu Beginn des dritten Schuljahres kein Einzelfall: Die Rolle der Null im Zahlzeichen ist lange unklar – der Null und ihrer Rolle als Zahlzeichen sollten viel Zeit und Raum für Diskussionen im Unterricht gegeben werden. [[gsm-2024-4 4]]
-- Beim Weiterzählen über Hunderter: Auf 299 folgt „2100“ statt 300. [[ohne Beleg]]
 
 ## Bilder
 ![Hunderter, Zehner, Einer als Material](mathe/tausenderbuch.svg)
@@ -65,14 +64,9 @@ Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“)
 - **Zahlen verändern:** „Die Zahl heißt … . Lege 8 Zehner/8 Einer dazu. Wie verändert sich die Zahl?“; Plättchen in der Stellenwerttafel verschieben.
 - **Standortbestimmung:** Orientierung im Zahlraum bis 1000. [[mat pkbsobor1000:1]]
 
-### Weitere Ideen
-- **Tausend sammeln:** Die Klasse sammelt 1000 Dinge und bündelt sie in Zehnerbecher und Hunderterkisten. [[ohne Beleg]]
-- **Zahlenstrahl im Flur:** Ein 10 m langer Strahl, jeder Meter ein Hunderter. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Hausnummern würfeln:** Mit dem Würfel Ziffern erzeugen und in H, Z, E eintragen (Mathekartei Nr. 37). [[pkbkzl 4]]
 - **Größte Zahl:** Mit … Teilen die größtmögliche Zahl legen und erklären, warum es die größte ist. [[pkbkzl 4]]
-- **Zahlenjagd:** Zahlenkarten im Raum verstecken, Aufgaben wie „Finde die Zahl 758“. [[ohne Beleg]]
 - **Summen anpeilen** (kooperativ): Mit sechs Ziffernkarten eine Additionsaufgabe zweier dreistelliger Zahlen legen, deren Summe möglichst nahe an einer Zielsumme liegt. Entscheidend ist, welche Ziffern als Hunderter, Zehner und Einer gesetzt werden. Die möglichen Summen unterscheiden sich um 9 oder um Vielfache von 9 (321 + 456 = 777, 154 + 632 = 786); bei geschickter Wahl kommt man meist bis auf 4 an die Zielzahl heran. [[gsm-2025-5 16]]
 
 ## Differenzierung

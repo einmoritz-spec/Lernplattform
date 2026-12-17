@@ -75,11 +75,6 @@ Schriftliche Rechenverfahren sind Konventionen, die von den Schülern in der Reg
 ### Weitere Ideen
 - **Teilprodukte farbig markieren:** Malkreuz und Normalverfahren nebeneinander, gleiche Teilprodukte in derselben Farbe. [[pkbmsk8a 153]]
 - **Produktive Übungen mit Ziffernkarten:** Ziffern tauschen und die Auswirkungen auf die Produkte untersuchen; dabei ziehen die Lernenden Rückschlüsse auf die Bedeutung der Stellenwerte. Empfohlen wird, bei diesen Übungen nicht auf die Ziffernkarten zu verzichten, da sie – anders als die bloße Notation auf dem Papier – ermutigen, verschiedene Aufgaben zu bilden und zu verändern. [[pkbmsk8a 153]]
-- **Anwendungen:** Preise, Wegstrecken, Verpackungseinheiten. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Ergebnis-Bingo:** Karten mit Produkten. [[ohne Beleg]]
-- **Multiplikations-Memory:** Aufgabe und Ergebnis mit Malkreuz. [[ohne Beleg]]
 
 ## Differenzierung
 - **Aufbau:** erst ohne Übertrag, dann mit Übertrag, dann mit Null im Faktor. [[pkbmsk8a 154]]

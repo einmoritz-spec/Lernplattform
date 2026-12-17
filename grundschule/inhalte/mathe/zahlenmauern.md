@@ -33,9 +33,6 @@ Die Schulung der Addition steht bei diesem Aufgabenformat jedoch nicht im Mittel
 ### Zahlenketten [[pkbzket 2]]
 Unter dem Aufgabenformat „Zahlenketten“ wird eine Kette von Zahlen verstanden, deren Zahlen sich durch wiederholte Addition einzelner Kettenglieder ergeben. Zunächst werden zwei beliebige Startzahlen ausgewählt; die Summe der beiden Startzahlen ergibt die dritte Zahl, die vierte ist die Summe der zweiten Startzahl und der dritten Zahl. Die letzte Zahl wird **Zielzahl** genannt. Allgemein gilt in einer Fünferkette: a, b, a+b, a+2b, 2a+3b (z. B. 6, 2, 8, 10, 18).
 
-### Rechendreiecke
-Innen liegen Plättchen oder Zahlen in den drei Feldern, außen steht die Summe der beiden angrenzenden Felder. Rechendreiecke können vorwärts (innen → außen) und rückwärts (aus den Außenzahlen die Innenzahlen finden) gelöst werden. Rückwärts ist anspruchsvoller und lädt zum Probieren und systematischen Denken ein. [[ohne Beleg]]
-
 ### Zauberdreiecke
 Im Zauberdreieck stehen Zahlen in den drei Ecken und in den drei Seitenmitten; auf jeder Seite ergibt sich dieselbe Summe, die **Zauberzahl**. Daraus folgen Entdeckungen, die Kinder beschreiben und begründen können [[gm-83 8–9]]:
 - **Teilschenkel:** Zwei gegenüberliegende Teilschenkel an einer Ecke haben dieselbe Summe – beide sind „Zauberzahl minus Eckzahl“.
@@ -44,11 +41,6 @@ Im Zauberdreieck stehen Zahlen in den drei Ecken und in den drei Seitenmitten; a
 - **Verändern:** Erhöht man eine Eckzahl um k, ändern sich zwei Seiten; erhöht man auch die gegenüberliegende Mittenzahl um k, ist es wieder ein Zauberdreieck.
 
 > Um das Aufgabenformat ergiebig einzusetzen, ist es wichtig, die Lernenden nicht das gesamte Übungsformat durchrechnen zu lassen, sondern sie zum Entdecken, Beschreiben und Begründen anzuregen.
-
-## Typische Fehler
-### Weitere
-- Beim Rückwärtsrechnen in der Mauer wird addiert statt subtrahiert. [[ohne Beleg]]
-- Entdeckerpäckchen werden gerechnet, aber das Muster wird nicht beschrieben. [[ohne Beleg]]
 
 ## Bilder
 ![Zahlenmauer](mathe/zahlenmauer.svg)
@@ -75,13 +67,11 @@ Im Zauberdreieck stehen Zahlen in den drei Ecken und in den drei Seitenmitten; a
 - **Unterrichtsreihe Entdecker-Päckchen:** kennenlernen – Plättchen als Mittel zum Forschen – fortsetzen – „ja oder nein?“ prüfen – eigene Päckchen und passende Beschreibungen erfinden; mit variiertem Zahlenmaterial auch in Klasse 3 und 4 einsetzbar. [[mat pkbepab:1]] [[pkbep 1]]
 
 ### Weitere Ideen
-- **Pyramiden im Schulhof:** Mit Kreide große Zahlenmauern malen, Kinder besetzen Steine. [[ohne Beleg]]
 - **Zahlenmauern mit Zehnern/Hundertern:** Zahlenraum erweitern; vierstufige Mauern. [[pkbzm 1]]
 
 ## Spiele und Methoden
 - **Mathekonferenz:** Strategien zum Finden aller Zahlenmauern zur Deckzahl 7 austauschen und vergleichen. [[pkbzm 9]] [Ablauf, Rollen und Druckvorlagen](#/gestalten/klassenleben/kooperativ/mathekonferenz).
 - **Zahlenkarten legen:** Zahlenkarten in eine laminierte Zahlenmauer legen und mit Folienstift rechnen. [[pkbzm 7]]
-- **Ratespiel:** „Mein Deckstein ist 15, welche Grundzahlen?“ [[ohne Beleg]]
 
 ## Differenzierung
 - **Reduktion** der Zahlenmauern auf 2 Ebenen zur Sicherung des Aufgabenverständnisses. [[pkbzm 1]]

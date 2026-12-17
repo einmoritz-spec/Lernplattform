@@ -110,15 +110,6 @@ Die gefundenen Kombinationsmöglichkeiten für die Summe zweier Würfelzahlen we
 - **Zwei rote Autos, ein gelbes Schiff und …?** (Kl. 3): Nach dem Vorbild von „SET“ entwickeln Kinder ein eigenes, einfacheres Kartenspiel und begründen, wann ein Set entsteht. [[gm-90 22–24]]
 - **Blitz, Herz, Stern** (Kl. 4–6): Die Mathematik hinter „Dobble“: Warum haben je zwei Karten genau ein gemeinsames Symbol? Eigene Karten entwickeln. [[gm-90 33–35]]
 
-### Weitere Ideen
-- **Anziehpuppen:** Papierpuppen mit Kleidung – alle Kombinationen legen. [[ohne Beleg]]
-- **Eiscafé:** Becher mit zwei Kugeln aus Papier gestalten. [[ohne Beleg]]
-- **Fahnen gestalten:** Mit drei Farben dreistreifige Fahnen – wie viele? [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Möglichkeiten-Jagd:** Wer findet in einer Minute die meisten Möglichkeiten? [[ohne Beleg]]
-- **Rate die Reihenfolge:** Drei Kinder stellen sich auf, wer findet alle Aufstellungen? [[ohne Beleg]]
-
 ## Differenzierung
 - **Hilfen:** Legematerial, Würfelkarten in zwei Farben, Tippkarten mit vorgegebener Strukturierung (z. B. Tabelle für die Augensumme 4). Wird die Anzahl des Materials so reduziert, dass nur einzelne, aber nicht alle Möglichkeiten gelegt werden können, unterstützt das das Festhalten der Lösungen in einem Lösungsprotokoll. [[gsm-2022-5 14]]
 - **Fördern:** Mit 2 mal 2 Möglichkeiten beginnen, dann 3 mal 2; erst ausprobieren, dann ordnen.

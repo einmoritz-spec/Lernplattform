@@ -43,16 +43,11 @@ Beim Bauen nach drei vorgegebenen Seitenansichten müssen diese zunächst passen
 
 Je nach Würfelgebäude geben die Seitenansichten nicht eindeutig Aufschluss über den Aufbau; dann können sich die Würfelgebäude unterscheiden („versteckte Würfel“). Eine eindeutige Lösung für ein Würfelgebäude entsteht nur dann, wenn dieses lediglich in einer Reihe der Bauunterlage gebaut wird, d. h. wenn zwei gegenüberliegende Seitenansichten lediglich eine Spalte füllen. Dadurch können keine „versteckten“ Würfel entstehen. [[pkcksei 6]]
 
-### Bauplan und Ansichten im Vergleich
-Ein Bauplan beschreibt ein Würfelgebäude, das nach den Bauregeln gebaut ist, **vollständig**: Für jedes Feld steht fest, wie hoch der Turm dort ist. Seitenansichten und eine einfache Draufsicht (nur der Umriss von oben) reichen dagegen nicht immer: Würfel, die von allen Seiten verdeckt sind, zeigt keine Ansicht. [[ohne Beleg]]
-
 ### Würfelgebäude mit 4 Würfeln [[pkckbau 6]] [[mat pkcw15:1]]
 Mit 4 Würfeln lassen sich in der Raumlage **15** verschiedene Würfelgebäude bauen: auf 1 Feld (1), auf 2 Feldern (2), auf 3 Feldern (5) und auf 4 Feldern (7). Eine Strategie von Kindern: „Ich habe erst ein Würfelgebäude auf einem Feld der Bauunterlage gebaut, dann auf zwei Feldern, dann auf drei Feldern und dann auf vier Feldern.“ Der Lösungsweg, die Anzahl der bebauten Felder schrittweise zu erhöhen, kann auch auf größere Würfelanzahlen übertragen werden.
 
 ### Was heißt „verschieden“? [[mrdk 236]]
 Auch das Matherad nennt für Gebäude aus 4 Würfeln **15 Lösungen**. In der Reflexion fällt auf: Manche Gebäude sind identisch – das Gebäude wurde nur gedreht oder der Bauplan wurde aus einer anderen Sicht geschrieben. Die gefundenen Gebäude werden geordnet und doppelte identifiziert; die Kinder begründen, dass es keine weiteren Möglichkeiten gibt.
-
-Bei den 15 Gebäuden zählen Gebäude als gleich, wenn man sie auf der Bauunterlage nur dreht; Spiegelbilder (z. B. ein „L“ und ein umgekehrtes „L“ aus vier Würfeln) zählen als verschieden – sonst sind es 12. Darf man Gebäude auch kippen oder umdrehen, werden es noch weniger. Deshalb vorher gemeinsam klären, was „gleich“ und „verschieden“ bedeuten soll. [[ohne Beleg]]
 
 ### Der SOMA-Würfel
 Es gehören **27 Würfel** zu einem SOMA-Würfel. Die Anzahl 27 setzt sich aus einem von den zwei möglichen **Würfeldrillingen** und **6 Würfelvierlingen** (alle möglichen Vierlinge mit Ausnahme der „Viererstange“ und des „Viererquadrats“) zusammen. Die Arbeit mit dem SOMA-Würfel gehört in den Bereich der kombinatorischen Geometrie. [[pkcso6 1]] Der SOMA-Würfel wurde 1936 von dem dänischen Mathematiker Piet Hein erfunden. Wenn zwei, drei und vier Würfel so miteinander verbunden werden, dass sich immer zwei Flächen berühren, entstehen mit zwei Würfeln ein Würfelzwilling, mit drei Würfeln zwei Würfeldrillinge, mit vier Würfeln acht Würfelvierlinge. Die sieben Teile lassen sich, Symmetrien ausgenommen, auf 240 Weisen zu einem 3 × 3 × 3-Würfel zusammensetzen. [[pkcsom 2]]
@@ -68,9 +63,6 @@ Beim Suchen der Vierlinge machen die Kinder die Erfahrung, dass man nur dann ein
 - In Bauanleitungen ist „daneben“ zu ungenau: „Das Wort ‚daneben‘ hat oft nicht geholfen, weil ich nicht genau wusste, wo neben. Das muss man genau erklären, z. B. links neben den zweiten Würfel.“ [[pkckbes 4]]
 - Liegt die Karte mit der Seitenansicht flach auf dem Tisch vor dem Gebäude, muss sie erst gedanklich aufgerichtet werden – Karten deshalb aufrecht hinstellen. [[pkcksei 3]]
 - Bei „Wie viele Würfel sind es?“ zu einem Bild gibt es oft mehr als eine Antwort, weil Würfel verdeckt sein können: „Piko behauptet, dass das zweite Gebäude aus 5 Würfeln besteht. Kira meint, dass es nur 4 Würfel sind. Können beide Recht haben?“ [[pkcgag 37]]
-
-### Weitere
-- Vorder- und Seitenansicht werden verwechselt. [[ohne Beleg]]
 
 ## Bilder
 ![Würfelgebäude mit Bauplan](mathe/wuerfelgebaeude.svg)
@@ -101,10 +93,6 @@ Beim Suchen der Vierlinge machen die Kinder die Erfahrung, dass man nur dann ein
 - **Ansichten zeichnen wie ein Profi** (Kl. 3–6): Dreitafelansicht wie bei Ingenieuren: Quadergebäude werden von vorn, von der Seite und von oben gezeichnet und umgekehrt nach Dreitafelansicht gebaut. Mit Karteikarten zu Gebäuden aus 2 bis 5 Bausteinen und Hinweisen zur Bewertung. [[gm-70 28–31]]
 - **Wie viele Würfel sind es?** (Kl. 3): Würfelquader so darstellen, dass andere sie ohne Nachbauen verstehen: eigene Zeichnungen entwickeln, vergleichen und die Würfelanzahl bestimmen. [[gm-77 20–23]]
 - **Wie wurde das Würfelgebäude verändert?** (Kl. 3): Zusammenhänge zwischen Würfelgebäuden erkennen, nachbauen, sortieren und Veränderungen kenntlich machen. [[gm-89 28–31]]
-
-### Weitere Ideen
-- **Würfelstadt:** Gemeinsam eine Stadt bauen, Pläne zeichnen. [[ohne Beleg]]
-- **Mindestens – höchstens:** Zu einer Ansicht das kleinste und das größte passende Gebäude bauen. [[ohne Beleg]]
 
 ### Aus dem Matherad [[mrdk 235–236]]
 - **Bauregeln wiederholen (Klasse 3):** Frei mit 10 Würfeln auf dem Grundstück bauen; dann die Bauregeln gemeinsam im Wörterkoffer notieren: 1. Wir bauen Kante auf Kante und Fläche auf Fläche. 2. Wir bauen von unten nach oben. (Keine schwebenden Würfel!) 3. Wir bauen auf dem Grundstück.

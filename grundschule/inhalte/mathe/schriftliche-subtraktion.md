@@ -79,9 +79,6 @@ Diese Fähigkeit, aufgabenbezogen eine geeignete Rechenmethode (Kopfrechnen, hal
 - Bei unterschiedlicher Stellenzahl wird eine Null hinter die kürzere Zahl geschrieben, damit die Zahlen gleich lang sind (847 – 63 als 847 – 630 = 217). [[pkbmsk7b 147]]
 - Die höchste Stelle im Minuenden wird nicht mehr berücksichtigt, da im Subtrahenden keine Ziffer gegeben ist (1850 – 141 = 709). [[pkbmsk7b 147]]
 
-### Weitere
-- Kinder, die zu Hause ein anderes Verfahren gezeigt bekommen, mischen die Übertragstechniken. [[ohne Beleg]]
-
 ## Bilder
 ![732 − 458 schriftlich](mathe/schriftlich-minus.svg)
 
@@ -98,14 +95,9 @@ Diese Fähigkeit, aufgabenbezogen eine geeignete Rechenmethode (Kopfrechnen, hal
 - **Detektiv Minus** (Kl. 3): Zum Einstieg wählt jedes Kind eine Ziffer mit persönlicher Bedeutung und schreibt sie in einer Stellenwertfarbe (z. B. E grün, Z blau, H rot) auf ein Kärtchen – so wird der Unterschied zwischen Ziffer und Zahl besprochen. Nach der Einführung ohne Übertrag legen die Kinder mit Ziffernkarten fehlerfreie Aufgaben; die Lehrkraft markiert „Aufpassstellen“ mit einer Lupe. Detektiv Minus fordert zum genauen Kontrollieren auf: Subtrahiert werden kann nur, wenn die abzuziehende Menge kleiner oder gleich der vorhandenen ist. [[gsm-2026-2 18–20]]
 - **Fehler diagnostizieren und fördern:** Diagnose- und Förderaufgaben mit „Stolpersteinen“ (Überträge, Nullen im Minuenden oder im Ergebnis), siehe [Schriftliche Addition](#/thema/mathe/schriftliche-addition). [[gsm-2025-1 40]]
 
-### Weitere Ideen
-- **Tauschbörse mit Spielgeld:** 1-€-Münzen in 10-ct-Münzen tauschen und so Minusaufgaben lösen. [[ohne Beleg]]
-- **Nullen-Werkstatt:** Gezielt Aufgaben wie 600 − 248 oder 1000 − 374 untersuchen. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Ziffernkarten-Aufgaben:** Mit Ziffernkarten Subtraktionsaufgaben legen und möglichst kleine oder große Ergebnisse finden. [[pkbmsk7b 148–152]]
 - **Fehlerdetektive:** Falsch gerechnete Aufgaben untersuchen und den Fehler mit Würfelmaterial erklären. [[pkbmsk7b 149–151]]
-- **Subtraktions-Bingo:** Bingokarten mit Differenzen. [[ohne Beleg]]
 
 ## Differenzierung
 - **Flexibler Beginn:** Kinder, die sich mit dem neuen Verfahren noch nicht sicher fühlen, bearbeiten die nächste Aufgabe gemeinsam mit der Lehrperson an der Tafel. [[pkbpsub 14]]

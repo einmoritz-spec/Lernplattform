@@ -104,20 +104,13 @@ Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strate
 - **Mein Rechenweg – ferngesteuert** (Kl. 3–4): Ein Kind stellt seinen halbschriftlichen Rechenweg mit Material dar, ein anderes führt ihn nach Anweisung aus („fernsteuern“). Strategien: schrittweise, stellenweise, vereinfachen, Hilfsaufgabe. [[gm-77 24–27]]
 - **„Wir nehmen halt von mehr auch mehr weg“** (Kl. 3): Das operative Prinzip für die halbschriftliche Subtraktion nutzen: Hypothesen bilden und überprüfen. [[gm-86 24–27]]
 
-### Weitere Ideen
-- **Aufgabenpäckchen mit Mustern:** 27 · 4, 27 · 40, 27 · 400. [[ohne Beleg]]
-- **Rechenweg-Kärtchen:** Kärtchen mit Teilschritten in die richtige Reihenfolge bringen. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Rechne wie …:** Rechenwege anderer nachvollziehen und auf weitere Aufgaben übertragen. [[pkbhsadd 2]]
-- **Rechenwege raten:** Ein Kind rechnet, die anderen raten, welche Strategie benutzt wurde. [[ohne Beleg]]
-- **Fehlerjäger:** Rechenwege mit Fehlern finden und korrigieren. [[ohne Beleg]]
 
 ## Differenzierung
 - **Zahlraum anpassen:** Im Falle von Verständnisschwierigkeiten die Förderung zunächst im kleineren Zahlraum ansetzen. [[pkbhr 2]]
 - **Material:** Würfelmaterial, Rechenstrich, Punktefeld; Teilschritte visualisieren. [[pkbhsadd 4]]
 - **Fordern:** dieselbe Aufgabe auf zwei verschiedenen Wegen lösen. [[pkbhsadd 2]]
-- **Hinweis:** Nicht alle Kinder müssen alle Strategien nutzen – wichtig ist, dass sie einen sicheren Weg haben und andere verstehen. [[ohne Beleg]]
 
 ## Wortschatz
 - halbschriftlich: Rechenweg mit notierten Teilschritten

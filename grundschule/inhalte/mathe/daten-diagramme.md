@@ -74,9 +74,6 @@ Mögliche Kennwerte: häufigster Wert (Modalwert), größter Wert (Maximalwert),
 - Einige Kinder assoziieren mit „mehr“ die höchste Säule – die Bedeutung von „Wie viel mehr?“ muss geklärt werden: Der Unterschied zwischen zwei Säulen wird rechnerisch bestimmt. [[pkdkolesen 3]]
 - Die Skala wird nicht verstanden, insbesondere wenn sie nicht in Einerschritten eingeteilt ist oder eine Säule zwischen zwei Hilfslinien endet. [[pkdkolesen 2]]
 
-### Weitere
-- Strichlisten ohne Fünferbündel sind schwer zu zählen. [[ohne Beleg]]
-
 ## Bilder
 ![Säulendiagramm](mathe/diagramm.svg)
 
@@ -113,14 +110,8 @@ Mögliche Kennwerte: häufigster Wert (Modalwert), größter Wert (Maximalwert),
 - **Daten inklusiv**: Hintergründe und Beispiele zum Darstellen und Deuten von Daten. [[fm-2021-4 24–29]]
 - **Daten für Kinder**: Anregungen für das Sammeln, Darstellen und Interpretieren. [[fm-2021-4 30–36]]
 
-### Weitere Ideen
-- **Wetterbeobachtung:** Einen Monat Temperatur messen und als Liniendiagramm zeichnen. [[ohne Beleg]]
-- **Schulweg-Verkehrszählung:** Autos, Fahrräder, Fußgänger zählen (mit Sicherheit). [[ohne Beleg]]
-- **Daten im Schulgarten:** Pflanzenhöhen, Ernteerträge. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Diagramm-Paare:** Säulendiagramm und passende Strichliste oder Tabelle zuordnen. [[pkdkolesen 6]]
-- **Schätzspiel:** Wie viele Kinder mögen Pizza? Schätzen, dann umfragen. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Vorstrukturierte Arbeitsblätter mit Kästchenstreifen, vorgezeichnete Achsen mit Hilfslinien bei 5 und 10, Folie mit Linie zum Ablesen, Werte in die Säulen schreiben, zunächst wenige Merkmale und kleine Zahlen. [[pkdkosammeln 3]] [[pkdkolesen 3]] Bei Punktdiagrammen Kästchen hinter die Diagramme legen: Sie geben die Größe der Punkte vor und erleichtern das Ablesen, wenn die Skala daran angepasst wird; sprachlastige Einführungen ins Klassengespräch verlegen. [[gsm-2024-2 23]]

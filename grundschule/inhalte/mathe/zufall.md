@@ -95,15 +95,9 @@ Wird ein als fair eingeschätztes Spiel mehrmals gespielt, wird deutlich, dass i
 ### Aus dem Fördermagazin
 - **„Da hab‘ ich aber Glück gehabt“**: Über Zufälle im Spiel sprechen. [[fm-2022-4 7–10]]
 
-### Weitere Ideen
-- **Würfelrennen:** 11 Pferde (2–12) laufen bei ihrer Würfelsumme einen Schritt – welches gewinnt am häufigsten? [[ohne Beleg]]
-- **Münzwurf-Serien:** Kinder werfen 50-mal, Ergebnisse als Strichliste. [[ohne Beleg]]
-- **Wetterbericht:** Was bedeutet „30 Prozent Regenwahrscheinlichkeit“? [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Ziffernkarten ziehen:** Spielregeln und Spielfeld von PIKAS. [[pkdzzbasis 2]]
 - **Fair oder unfair?** Gewinnregeln verändern und prüfen. [[pkdwzufall 1]] Auch mit eigenen Spielregeln: Wie kann man zu zweit (oder zu dritt) gegeneinander würfeln, sodass die Gewinnchancen (möglichst) gerecht sind? [[gsm-2022-5 20]]
-- **Würfelduell:** Wer hat mehr Sechsen? [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Tippkarte: nochmals 30-mal würfeln und eine Strichliste über die Augensummen führen; Tippkarten mit Würfelbildern oder Tabelle für die Augensumme 4. [[pkdgsup1 3]] [[pkdgsup2 3]]
