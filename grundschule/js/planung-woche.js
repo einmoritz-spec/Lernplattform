@@ -70,8 +70,19 @@
     const k = { id: "k" + L().uid(), name: name || (stufe ? "Klasse " + stufe : "Meine Klasse"), stufe: stufe || stufeAus(name), plan: { 1: [], 2: [], 3: [], 4: [], 5: [] }, zeiten: structuredClone(vor?.zeiten || ZEITEN) };
     D.liste.push(k); D.aktiv = k.id; sichern(); return k;
   }
-  const zeitenVon = k => k.zeiten?.length ? k.zeiten : ZEITEN;
-  const stundenProTag = k => Math.max(4, ...Object.values(k.plan || {}).map(l => l.length));
+  /* Stundenplan-Zeiträume: k.plan/k.zeiten gilt von Anfang an, k.wechsel = [{ab, plan, zeiten}] (aufsteigend) jeweils ab diesem Tag */
+  const versionen = k => [k, ...(k.wechsel || [])];
+  const versionAm = (k, s = heute()) => { let v = k; for (const w of k.wechsel || []) if (w.ab <= s) v = w; return v; };
+  const zv = v => v.zeiten?.length ? v.zeiten : ZEITEN;
+  const zeilen = v => Math.max(4, ...Object.values(v.plan || {}).map(l => l.length));
+  const zeitenVon = (k, s) => zv(versionAm(k, s));
+  const stundenProTag = k => Math.max(...versionen(k).map(zeilen));
+  /* Erster Schultag nach den Sommerferien vor dem Tag s (für die Beschriftung des ersten Zeitraums) */
+  function sjBeginn(s) {
+    const f = (K?.laender[land()]?.ferien || []).filter(x => /sommer/i.test(x[2]) && x[1] < s).sort((a, b) => a[1].localeCompare(b[1])).pop();
+    if (!f) return ""; let d = plusTage(f[1], 1); for (let i = 0; i < 14 && frei(d); i++) d = plusTage(d, 1); return d;
+  }
+  const lang = s => { const d = datum(s); return `${d.getDate()}.${d.getMonth() + 1}.${d.getFullYear()}`; };
 
   /* ---------- Kalender ---------- */
   let K = null, kLaden = null;
@@ -93,7 +104,7 @@
   /* Platz im Stundenplan: gespeicherte Stundennummer, sonst nach Beginn */
   function nrVon(p, k) {
     if (p.std) return +p.std;
-    const z = zeitenVon(k), b = minuten(p.beginn); const i = z.findIndex(x => minuten(x[0]) === b);
+    const z = zeitenVon(k, p.datum), b = minuten(p.beginn); const i = z.findIndex(x => minuten(x[0]) === b);
     return i >= 0 ? i + 1 : null;
   }
   const gehoert = (p, k) => p.kl ? p.kl === k.id : !!p.klasse && p.klasse === k.stufe && D.liste.filter(x => x.stufe === k.stufe).length <= 1;
@@ -101,8 +112,8 @@
   /* Unterrichtsstunden eines Tages laut Plan: [{nr, fach, von, bis}] */
   function tagesStunden(k, s) {
     const wd = datum(s).getDay(); if (wd < 1 || wd > 5) return [];
-    const z = zeitenVon(k);
-    return (k.plan?.[wd] || []).map((f, i) => ({ nr: i + 1, fach: f, von: z[i]?.[0] || "", bis: z[i]?.[1] || "" }));
+    const v = versionAm(k, s), z = zv(v);
+    return (v.plan?.[wd] || []).map((f, i) => ({ nr: i + 1, fach: f, von: z[i]?.[0] || "", bis: z[i]?.[1] || "" }));
   }
   /* Alle Stunden eines Fachs im Plan zwischen zwei Tagen (Schultage), in Reihenfolge */
   function fachStunden(k, fach, von, bis, ld = land()) {
@@ -110,7 +121,7 @@
     for (let s = von; s <= bis; s = plusTage(s, 1)) { if (frei(s, ld)) continue; for (const x of tagesStunden(k, s)) if (x.fach === fach) out.push({ datum: s, ...x }); }
     return out;
   }
-  const proWoche = (k, fach) => k ? Object.values(k.plan || {}).flat().filter(f => f === fach).length : 0;
+  const proWoche = (k, fach, s) => k ? Object.values(versionAm(k, s).plan || {}).flat().filter(f => f === fach).length : 0;
   const belegt = (k, s, nr, alle = stundenVon(k)) => alle.find(p => p.datum === s && nrVon(p, k) === nr);
   /* nächste freie Stunde eines Fachs ab Tag (und Stunde) */
   function naechsteFrei(k, fach, ab = heute(), abNr = 0, grenze = 200) {
@@ -193,8 +204,9 @@
   }
 
   /* ---------- Stundenplan bearbeiten (Seitenfenster) ---------- */
-  function editor(k, nachher) {
+  function editor(k, nachher, am) {
     const { esc, IC, $, $$, pop } = L();
+    let v = versionAm(k, am || heute());
     document.querySelector(".zw")?.remove();
     const el = document.createElement("div"); el.className = "zw pw-sp";
     el.innerHTML = `<div class="zw-grund"></div><aside class="zw-feld" role="dialog" aria-label="Stundenplan"><div class="zw-kopf"><b>Stundenplan</b><button class="zw-x" data-tip="Schließen">${IC.weg}</button></div><div class="zw-rumpf"></div>
@@ -202,13 +214,16 @@
     document.body.append(el); requestAnimationFrame(() => el.classList.add("auf"));
     const rumpf = $(".zw-rumpf", el);
     const zeichne = () => {
-      const n = stundenProTag(k), z = zeitenVon(k), tk = k.tafel && tafelKlassen().find(t => t.id === k.tafel);
+      const n = zeilen(v), z = zv(v), tk = k.tafel && tafelKlassen().find(t => t.id === k.tafel), vs = versionen(k), jetzt = versionAm(k);
+      const chipV = (x, i) => { const nx = vs[i + 1], haupt = i ? "ab " + lang(x.ab) : (nx && sjBeginn(nx.ab) ? lang(sjBeginn(nx.ab)) : "Bisher");
+        return `<button data-v="${i}" class="${x === v ? "an" : ""}"><span>${haupt}</span><small>${x === jetzt ? "aktuell" : nx ? "bis " + lang(plusTage(nx.ab, -1)) : "geplant"}</small></button>`; };
       rumpf.innerHTML = `<div class="pw-sp-kopf"><label><span>Name</span><input id="pwName" value="${esc(k.name)}" maxlength="30"></label>
           <label><span>Klassenstufe</span><div class="pl-seg" id="pwStufe">${[1, 2, 3, 4].map(s => `<button data-s="${s}" class="${k.stufe === String(s) ? "an" : ""}">${s}</button>`).join("")}</div></label></div>
+        <div class="pw-gv">${vs.length > 1 ? `<span class="pw-gv-l">Gültig</span><div class="pl-seg pw-gv-seg">${vs.map(chipV).join("")}</div>` : ""}<button class="pl-klein" data-vneu>${IC.plus}Neuer Plan ab …</button></div>
         <div class="pw-sp-raster" style="--n:${n}">
           <div></div>${WT.map(w => `<b>${w}</b>`).join("")}
           ${Array.from({ length: n }, (_, i) => `<div class="pw-sp-zeit"><b>${i + 1}.</b><input type="time" data-z="${i}|0" value="${esc(z[i]?.[0] || "")}"><input type="time" data-z="${i}|1" value="${esc(z[i]?.[1] || "")}"></div>
-            ${[1, 2, 3, 4, 5].map(d => { const f = k.plan?.[d]?.[i] || ""; return `<button class="pw-sp-f ${f ? "da" : ""} ${istPortal(f) ? "portal" : ""}" data-zelle="${d}|${i}" style="--f:${istPortal(f) ? `var(--${f})` : "#a7a196"}">${f ? esc(KURZ[f] || fachName(f)) : IC.plus}</button>`; }).join("")}`).join("")}
+            ${[1, 2, 3, 4, 5].map(d => { const f = v.plan?.[d]?.[i] || ""; return `<button class="pw-sp-f ${f ? "da" : ""} ${istPortal(f) ? "portal" : ""}" data-zelle="${d}|${i}" style="--f:${istPortal(f) ? `var(--${f})` : "#a7a196"}">${f ? esc(KURZ[f] || fachName(f)) : IC.plus}</button>`; }).join("")}`).join("")}
         </div>
         <div class="pw-sp-unten"><button class="pl-klein" data-zeile>${IC.plus}Stunde</button>${n > 4 ? `<button class="pl-klein" data-zeileweg>${IC.weg}Letzte Stunde entfernen</button>` : ""}
           ${tk ? `<button class="pl-klein" data-tafelneu data-tip="Tagesplan und Klingelzeiten aus dem Tafeltool">${IC.werkz}Aus dem Tafeltool aktualisieren</button>` : ""}</div>`;
@@ -222,24 +237,57 @@
       const w = e.target.closest("[data-weg]");
       if (w) { if (!w.classList.contains("frage")) { w.classList.add("frage"); w.lastChild.textContent = "Wirklich löschen? Planungen bleiben"; return; } D.liste = D.liste.filter(x => x !== k); if (D.aktiv === k.id) D.aktiv = D.liste[0]?.id || null; sichern(); return zu(); }
       const s = e.target.closest("[data-s]"); if (s) { k.stufe = k.stufe === s.dataset.s ? "" : s.dataset.s; sichern(); zeichne(); return; }
-      if (e.target.closest("[data-zeile]")) { const n = stundenProTag(k); k.zeiten = structuredClone(zeitenVon(k)); while (k.zeiten.length <= n) { const l = k.zeiten[k.zeiten.length - 1]; const b = minuten(l?.[1]) ?? 480; const f = x => `${String(Math.floor(x / 60)).padStart(2, "0")}:${String(x % 60).padStart(2, "0")}`; k.zeiten.push([f(b + 5), f(b + 50)]); } for (let d = 1; d <= 5; d++) { (k.plan[d] ||= []); while (k.plan[d].length < n + 1) k.plan[d].push(""); } sichern(); zeichne(); return; }
-      if (e.target.closest("[data-zeileweg]")) { const n = stundenProTag(k); for (let d = 1; d <= 5; d++) k.plan[d] = (k.plan[d] || []).slice(0, n - 1); sichern(); zeichne(); return; }
-      if (e.target.closest("[data-tafelneu]")) { const tk = tafelKlassen().find(t => t.id === k.tafel); if (tk) { Object.assign(k, ausTafel(tk)); sichern(); zeichne(); hinweis("Aus dem Tafeltool übernommen"); } return; }
+      const vb = e.target.closest("[data-v]");
+      if (vb) { const x = versionen(k)[+vb.dataset.v]; if (x !== v) { v = x; zeichne(); return; } if (x !== k) zeitraum(vb, x); return; }
+      if (e.target.closest("[data-vneu]")) return neuerPlan(e.target.closest("[data-vneu]"));
+      if (e.target.closest("[data-zeile]")) { const n = zeilen(v); v.zeiten = structuredClone(zv(v)); while (v.zeiten.length <= n) { const l = v.zeiten[v.zeiten.length - 1]; const b = minuten(l?.[1]) ?? 480; const f = x => `${String(Math.floor(x / 60)).padStart(2, "0")}:${String(x % 60).padStart(2, "0")}`; v.zeiten.push([f(b + 5), f(b + 50)]); } for (let d = 1; d <= 5; d++) { (v.plan[d] ||= []); while (v.plan[d].length < n + 1) v.plan[d].push(""); } sichern(); zeichne(); return; }
+      if (e.target.closest("[data-zeileweg]")) { const n = zeilen(v); v.plan ||= {}; for (let d = 1; d <= 5; d++) v.plan[d] = (v.plan[d] || []).slice(0, n - 1); sichern(); zeichne(); return; }
+      if (e.target.closest("[data-tafelneu]")) { const tk = tafelKlassen().find(t => t.id === k.tafel); if (tk) { Object.assign(v, ausTafel(tk)); sichern(); zeichne(); hinweis("Aus dem Tafeltool übernommen"); } return; }
       const z = e.target.closest("[data-zelle]"); if (!z) return;
       const [d, i] = z.dataset.zelle.split("|").map(Number);
       const opt = f => `<button class="pw-f-opt ${istPortal(f) ? "portal" : ""}" data-f="${f}" style="--f:${istPortal(f) ? `var(--${f})` : "#a7a196"}">${esc(fachName(f))}</button>`;
       pop(z, `<div class="pl-pop-titel">${WT_LANG[d - 1]}, ${i + 1}. Stunde</div><div class="pw-f-opts">${PORTAL.map(opt).join("")}</div><div class="pw-f-opts">${ANDERE.map(opt).join("")}</div>
         <div class="pl-pop-neu"><input id="pwFrei" placeholder="Anderes Fach"><button class="pl-knopf haupt" data-fx>${IC.haken}</button></div>
-        ${k.plan?.[d]?.[i] ? `<button class="pl-pop-eintrag leise" data-f="">${IC.weg}Frei</button>` : ""}`, pp => {
+        ${v.plan?.[d]?.[i] ? `<button class="pl-pop-eintrag leise" data-f="">${IC.weg}Frei</button>` : ""}`, pp => {
         pp.classList.add("pw-f-pop");
-        const setze = f => { const l = (k.plan[d] ||= []); while (l.length <= i) l.push(""); l[i] = f; while (l.length && !l[l.length - 1]) l.pop(); sichern(); pp.remove(); zeichne(); };
+        const setze = f => { const l = ((v.plan ||= {})[d] ||= []); while (l.length <= i) l.push(""); l[i] = f; while (l.length && !l[l.length - 1]) l.pop(); sichern(); pp.remove(); zeichne(); };
         pp.onclick = x => { const b = x.target.closest("[data-f]"); if (b) setze(b.dataset.f); if (x.target.closest("[data-fx]")) { const v = pp.querySelector("#pwFrei").value.trim(); if (v) setze(v); } };
         pp.querySelector("#pwFrei").onkeydown = x => { if (x.key === "Enter" && x.target.value.trim()) setze(x.target.value.trim()); };
       });
     };
+    const sortieren = () => k.wechsel.sort((a, b) => a.ab.localeCompare(b.ab));
+    /* Neuer Zeitraum: ab Datum, auf Wunsch mit dem gezeigten Plan als Vorlage */
+    const neuerPlan = knopf => {
+      const vor = plusTage(montag(heute()), 7);
+      pop(knopf, `<div class="pl-pop-titel">Neuer Stundenplan</div><div class="pl-pop-neu"><input type="date" id="pwVAb" value="${vor}"><button class="pl-knopf haupt" data-an>Anlegen</button></div>
+        <label class="pw-gv-vorl"><input type="checkbox" id="pwVVorl" checked>Aktuellen Plan als Vorlage übernehmen</label>`, pp => {
+        pp.classList.add("pw-gv-pop");
+        const an = () => { const ab = pp.querySelector("#pwVAb").value; if (!ab) return;
+          const da = (k.wechsel || []).find(w => w.ab === ab); if (da) { v = da; pp.remove(); return zeichne(); }
+          const w = { ab, plan: pp.querySelector("#pwVVorl").checked ? structuredClone(v.plan || {}) : { 1: [], 2: [], 3: [], 4: [], 5: [] }, zeiten: structuredClone(zv(v)) };
+          (k.wechsel ||= []).push(w); sortieren(); v = w; sichern(); pp.remove(); zeichne(); };
+        pp.onclick = x => { if (x.target.closest("[data-an]")) an(); };
+        pp.querySelector("#pwVAb").onkeydown = x => { if (x.key === "Enter") an(); };
+      });
+    };
+    /* Gewählten Zeitraum verschieben oder entfernen (erneuter Klick auf den Chip) */
+    const zeitraum = (knopf, w) => {
+      pop(knopf, `<div class="pl-pop-titel">Gilt ab</div><div class="pl-pop-neu"><input type="date" id="pwVAb" value="${w.ab}"><button class="pl-knopf haupt" data-ok>${IC.haken}</button></div>
+        <button class="pl-pop-eintrag leise" data-raus>${IC.muell}<span>Diesen Plan entfernen</span></button>`, pp => {
+        pp.classList.add("pw-gv-pop");
+        const ok = () => { const ab = pp.querySelector("#pwVAb").value; if (!ab || (k.wechsel.some(x => x !== w && x.ab === ab))) return; w.ab = ab; sortieren(); sichern(); pp.remove(); zeichne(); };
+        pp.onclick = x => {
+          if (x.target.closest("[data-ok]")) ok();
+          const r = x.target.closest("[data-raus]"); if (!r) return;
+          if (!r.classList.contains("frage")) { r.classList.add("frage"); r.querySelector("span").textContent = "Wirklich entfernen?"; return; }
+          k.wechsel = k.wechsel.filter(x => x !== w); if (!k.wechsel.length) delete k.wechsel; v = versionAm(k); sichern(); pp.remove(); zeichne();
+        };
+        pp.querySelector("#pwVAb").onkeydown = x => { if (x.key === "Enter") ok(); };
+      });
+    };
     el.oninput = e => {
       if (e.target.id === "pwName") { k.name = e.target.value.trim() || k.name; if (!k.stufe) { const s = stufeAus(k.name); if (s) { k.stufe = s; $$("#pwStufe button", el).forEach(b => b.classList.toggle("an", b.dataset.s === s)); } } sichern(); return; }
-      const z = e.target.closest("[data-z]"); if (z) { const [i, j] = z.dataset.z.split("|").map(Number); k.zeiten = structuredClone(zeitenVon(k)); while (k.zeiten.length <= i) k.zeiten.push(["", ""]); k.zeiten[i][j] = e.target.value; sichern(); }
+      const z = e.target.closest("[data-z]"); if (z) { const [i, j] = z.dataset.z.split("|").map(Number); v.zeiten = structuredClone(zv(v)); while (v.zeiten.length <= i) v.zeiten.push(["", ""]); v.zeiten[i][j] = e.target.value; sichern(); }
     };
   }
 
@@ -275,7 +323,8 @@
     const lauf = (await window.Jahresplan?.laufend?.(k, mo)) || [];
     const termine = (window.Jahresplan?.termin?.(k, mo) || "").trim();
     const ohnePlatz = alle.filter(p => p.datum >= mo && p.datum <= so && !tage.some((s, d) => s === p.datum && plan[d].some(x => x.nr === nrVon(p, k))));
-    const leerPlan = !Object.values(k.plan || {}).some(l => l.some(Boolean));
+    const leerPlan = !versionen(k).some(x => Object.values(x.plan || {}).some(l => l.some(Boolean)));
+    const wechsel = s => k.wechsel?.length && versionAm(k, s) !== versionAm(k, plusTage(s, -1)) ? ` wechsel" data-tip="Neuer Stundenplan ab hier` : "";
     if (!handyTag || !tage.includes(handyTag)) handyTag = tage.includes(hHeute) ? hHeute : tage[0];
 
     const zelle = (s, d, x) => {
@@ -304,7 +353,7 @@
           return zelle(s, d, x);
         }).join("")}</div>`;
     };
-    const z = zeitenVon(k);
+    const z = zeitenVon(k, tage[2]);
     el.innerHTML = `<div class="seite pw">
       <div class="pw-kopf">
         ${chip(k)}
@@ -312,9 +361,9 @@
         <div class="pw-rechts"><a class="pl-knopf pw-alle" href="#/gestalten/planung/alle">${IC.tabelle}<span>Alle Planungen</span></a><button class="pl-knopf" id="pwNeuE">${IC.einheit}<span>Neue Einheit</span></button><button class="pl-knopf haupt" id="pwNeu">${IC.plus}<span>Neue Stunde</span></button><button class="pl-rund" id="pwTeilen" data-tip="Teilen und Kalender">${IC.teilen}</button></div>
       </div>
       ${leerPlan ? `<button class="pw-leerplan" data-plan>${IC.tabelle}<span><b>Stundenplan von ${esc(k.name)} eintragen</b></span></button>` : ""}
-      <div class="pw-hk">${tage.map((s, d) => `<button class="${s === handyTag ? "an" : ""} ${s === hHeute ? "heute" : ""}" data-htag="${s}">${WT[d]}<small>${kurz(s)}</small></button>`).join("")}</div>
+      <div class="pw-hk">${tage.map((s, d) => `<button class="${s === handyTag ? "an" : ""} ${s === hHeute ? "heute" : ""}${wechsel(s)}" data-htag="${s}">${WT[d]}<small>${kurz(s)}</small></button>`).join("")}</div>
       <div class="karte pw-woche ${termine ? "mit-termin" : ""}" style="--n:${n}">
-        <div class="pw-ecke"></div>${tage.map((s, d) => `<div class="pw-th ${s === hHeute ? "heute" : ""} ${s === handyTag ? "h-an" : ""}" data-tag="${s}"><b>${WT[d]}</b><span>${kurz(s)}</span></div>`).join("")}
+        <div class="pw-ecke"></div>${tage.map((s, d) => `<div class="pw-th ${s === hHeute ? "heute" : ""} ${s === handyTag ? "h-an" : ""}${wechsel(s)}" data-tag="${s}"><b>${WT[d]}</b><span>${kurz(s)}</span></div>`).join("")}
         ${termine ? `<div class="pw-termine"><span>${esc(termine)}</span></div>` : ""}
         <div class="pw-zeiten" style="grid-template-rows:repeat(${n},var(--zh))">${Array.from({ length: n }, (_, i) => `<div><b>${i + 1}. Std.</b><span>${esc(z[i]?.[0] || "")}</span></div>`).join("")}</div>
         ${tage.map(spalte).join("")}
@@ -335,7 +384,7 @@
       const w = e.target.closest("[data-w]"); if (w) { wocheMo = plusTage(mo, +w.dataset.w); try { sessionStorage.setItem(LS_WOCHE, wocheMo); } catch { } return neu(); }
       if (e.target.closest("[data-heute]")) { wocheMo = null; try { sessionStorage.removeItem(LS_WOCHE); } catch { } return neu(); }
     };
-    $$("[data-plan]", el).forEach(b => b.onclick = () => editor(k, neu));
+    $$("[data-plan]", el).forEach(b => b.onclick = () => editor(k, neu, mo < heute() && heute() <= so ? heute() : tage[2]));
     $("#pwNeu", el).onclick = e => neueStunde(e.currentTarget, k, null);
     $("#pwNeuE", el).onclick = () => { const e = window.PlanungEinheit.neu(); e.kl = k.id; e.klasse = k.stufe || ""; E.push(e); L().speichern(); location.hash = "#/gestalten/planung/" + e.id; };
     $("#pwTeilen", el).onclick = e => teilenMenue(e.currentTarget, k, mo);
@@ -466,7 +515,7 @@
   }
 
   window.PlanKlassen = { googleLink, kalenderMenue, liste, aktiv, fuer, setze, anlegen, menue, chip, editor, einrichten, importieren, kalender, land, frei, tagesStunden, fachStunden, proWoche,
-    naechsteFrei, stundenVon, nrVon, gehoert, fachName, istPortal, stundeNeu, kopieIn, verschieben, hinweis, neueStunde, stundenMenue, zeitenVon,
+    naechsteFrei, stundenVon, nrVon, gehoert, fachName, istPortal, stundeNeu, kopieIn, verschieben, hinweis, neueStunde, stundenMenue, zeitenVon, versionAm,
     iso, datum, plusTage, montag, kw, kurz, heute, WT, WT_LANG };
   window.PlanWoche = { zeige, setzeWoche: mo => { wocheMo = mo; try { sessionStorage.setItem(LS_WOCHE, mo); } catch { } } };
 })();

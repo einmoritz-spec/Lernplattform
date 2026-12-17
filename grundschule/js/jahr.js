@@ -105,7 +105,7 @@
     const plaetze = PK().fachStunden(k, x.fach, von, bis), ei = x.einheit && PL().E.find(y => y.id === x.einheit);
     const stunden = PK().stundenVon(k).filter(p => (ei && ei.stunden.includes(p.id)) || (x.thema && p.thema === x.thema && p.datum >= von && p.datum <= bis))
       .sort((p, q) => (p.datum || "9").localeCompare(q.datum || "9") || (p.std || 0) - (q.std || 0));
-    return { von, bis, a, b, plaetze, stunden, ei, proWoche: PK().proWoche(k, x.fach) };
+    return { von, bis, a, b, plaetze, stunden, ei, proWoche: PK().proWoche(k, x.fach, von) };
   }
 
   /* Lehrplan-Abdeckung je Fach: { alle, da, fehlt } */
