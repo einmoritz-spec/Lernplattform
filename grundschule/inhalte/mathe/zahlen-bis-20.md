@@ -5,7 +5,7 @@ klassen: 1
 kurz: Zählen, Anzahlen erfassen und Zahlen bis 20 darstellen.
 lehrplan: lsa-m12-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-zo1
 bild: mathe/zahlen-20.svg
-buch: pkarsv 18–23, 48–51 | pkabk 5–7 | pkazlh 1–2 | pkazdh 1 | pkazvh 1 | pkazoh 1 | pkazsh 1 | pkaw20zl 1 | pkaw20zd 1 | pkaw20ss 1 | pkaw20zv 1
+buch: pkarsv 18–23, 48–51 | pkabk 5–7 | pkazlh 1–2 | pkazdh 1 | pkazvh 1 | pkazoh 1 | pkazsh 1 | pkaw20zl 1 | pkaw20zd 1 | pkaw20ss 1 | pkaw20zv 1 | gallin12 9–13
 werkzeug: zwanzigerfeld, zahlenstrahl:20
 schlagworte: zählen, Ziffern, Menge, Anzahl, Simultanerfassung, quasi-simultan, Fünferstruktur, Ordnungszahl, kardinal, ordinal, Zahlaspekte
 ---
@@ -19,6 +19,8 @@ Lernende erfassen Zahlen sowohl kardinal (als Anzahlen bzw. Mengen) als auch ord
 - **Kardinaler Zahlaspekt:** Der kardinale Zahlaspekt als zweiter zentraler Zahlaspekt bedeutet, dass Zahlen als Anzahlen erfasst und anfänglich in gruppenweisen, später häufig in flächigen Darstellungen repräsentiert werden (wie Punktefelder, Rechtecksdarstellungen, …). [[pkarsv 18]]
 
 Als lineare Darstellungen können im 20er-Raum Plättchenreihen oder 20er-Ketten eingesetzt werden, die eine klar erkennbare Fünfer- bzw. Zehnerstruktur aufweisen müssen. Als flächige Darstellungen können im 20er-Raum das 10er- oder das 20er-Feld verwendet werden, in die Einzelplättchen, Fünfer- oder Zehnerstreifen hineingelegt werden. Da es um die kardinale Gesamtmenge geht (Wie viele Plättchen sind es?), sollten das 10er- oder das 20er-Feld nicht durchnummeriert sein. [[pkabk 5]]
+
+Gallin betont die Rolle der **Zählzahl** für den Anfang. Beim Zählenlernen müssen Kinder drei Dinge zusammenbringen: die Ziffern als Formen, die gesprochene Zahlwortreihe und die Zuordnung von Wort und Zeichen; das synchrone Zeigen beim Aufsagen muss eigens gelernt werden. Am Anfang steht das **rhythmische Zählen**, das Wiederkehrende und Rituelle. Der Schritt zur Kardinalzahl ist das ganzheitliche Erfassen der Anzahl („zehn Stücke“). [[gallin12 10–12]] Beim Aufbau von Anzahl- und Längenvorstellungen sollen die einzelnen Einheiten deshalb sichtbar bleiben. Stäbe ohne Unterteilung wie die Cuisenaire-Stäbe hält er für den Anfang für ungünstig, weil Zahlen dann leicht nur noch über die Farbe erkannt werden. [[gallin12 13]]
 
 ### Weitere Zahlaspekte [[pkarsv 18]]
 Weitere Grundvorstellungen von Zahlen (Übersicht nach Selter & Zannetin, 2018):

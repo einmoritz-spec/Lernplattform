@@ -5,6 +5,7 @@ klassen: 3, 4
 kurz: Einfacher Stromkreis mit Batterie und Lämpchen, Leiter und Nichtleiter, Schalter, Sicherheit.
 lehrplan: lsa-s34-energie, he-s-technik, th26-s-11, th15-s-12, he-s-planen, pr-te-tb4, pr-nawi-tb1, pr-nawi-tb3, pr-te-dah1
 bild: sachunterricht/stromkreis.svg
+buch: hart13 6–7, 13
 schlagworte: Strom, Stromkreis, Batterie, Lämpchen, Kabel, Schalter, Leiter, Nichtleiter, Isolator, Reihenschaltung, Parallelschaltung, Steckdose, Gefahr, Energie sparen
 ---
 ## Sachinfo
@@ -42,6 +43,11 @@ Stromkreis mit einer Lücke bauen. Gegenstände in die Lücke halten oder einbau
 Batterie, Lampe und zwei Kabel: Wie muss man sie verbinden, damit sie leuchtet? Mehrere Versuche, dann Schalter einbauen.
 
 ## Unterrichtsideen
+### Aus SINUS (Hartinger u. a.)
+- **Stromkreis verändern** (Kl. 3–4): Die Kinder verändern einen einfachen Stromkreis und prüfen, ob sich das Leuchten des Lämpchens ändert – längerer Draht, ein zweites Lämpchen hinter dem ersten, ein zweites Lämpchen mit zwei weiteren Drähten, eine zweite Batterie. Dabei wird deutlich, dass man immer nur eine Sache verändert. [[hart13 13]]
+- **Strom macht Magnetismus** (Laborieren): Die magnetische Wirkung des Stroms finden Kinder kaum allein, weil normale Batterien keine Gegenstände sichtbar anziehen. Hilfe: mit einem Kompass testen – der Draht liegt dabei, solange kein Strom fließt, parallel zur Kompassnadel. [[hart13 6–7]]
+
+### Weitere Ideen
 - **Elektro-Werkstatt** mit Experimentierkästen.
 - **Leuchtende Weihnachtskarte** mit LED und Knopfzelle.
 - **Strom-Detektive:** Stand-by-Geräte in der Schule finden. Geräte im Haushalt, Stromverbrauch.

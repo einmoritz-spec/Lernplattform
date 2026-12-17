@@ -13696,5 +13696,250 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/gesamtes_Material/Rechenquadrate_mit_Ohren.pdf"
     },
     "reihe": "pikas"
+  },
+  {
+    "id": "wittm90",
+    "kurz": "Wittmann 1990: Wider die Flut der „bunten Hunde“ und der „grauen Päckchen“",
+    "titel": "Wider die Flut der „bunten Hunde“ und der „grauen Päckchen“: Die Konzeption des aktiv-entdeckenden Lernens und des produktiven Übens",
+    "autoren": "Wittmann, E. Ch.",
+    "verlag": "Klett, Stuttgart",
+    "jahr": "1990",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 15,
+    "versatz": -151,
+    "drive": "",
+    "pdf": "literatur/mathe/wittm90.pdf",
+    "apa": {
+      "autoren": [
+        "Wittmann, E. Ch."
+      ],
+      "titel": "Wider die Flut der „bunten Hunde“ und der „grauen Päckchen“: Die Konzeption des aktiv-entdeckenden Lernens und des produktiven Übens",
+      "in": {
+        "hrsg": [
+          "Wittmann, E. Ch.",
+          "Müller, G. N."
+        ],
+        "titel": "Handbuch produktiver Rechenübungen. Band 1: Vom Einspluseins zum Einmaleins",
+        "seiten": "152–166"
+      },
+      "verlag": "Klett"
+    }
+  },
+  {
+    "id": "gallin12",
+    "kurz": "Gallin 2012: Dialogischer Mathematikunterricht (SINUS)",
+    "titel": "Die Praxis des Dialogischen Mathematikunterrichts in der Grundschule (Handreichungen des Programms SINUS an Grundschulen)",
+    "autoren": "Gallin, P.",
+    "verlag": "IPN – Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik, Kiel",
+    "jahr": "2012",
+    "isbn": "978-3-89088-225-3",
+    "fach": "mathe",
+    "seiten": 34,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "http://www.sinus-an-grundschulen.de/fileadmin/uploads/Material_aus_SGS/Handreichung_Gallin_final.pdf",
+    "apa": {
+      "autoren": [
+        "Gallin, P."
+      ],
+      "titel": "Die Praxis des Dialogischen Mathematikunterrichts in der Grundschule",
+      "zusatz": "Handreichungen des Programms SINUS an Grundschulen",
+      "verlag": "IPN",
+      "url": "http://www.sinus-an-grundschulen.de/fileadmin/uploads/Material_aus_SGS/Handreichung_Gallin_final.pdf"
+    }
+  },
+  {
+    "id": "hart13",
+    "kurz": "Hartinger u. a. 2013: Lernumgebungen zum naturwissenschaftlichen Experimentieren (SINUS)",
+    "titel": "Lernumgebungen zum naturwissenschaftlichen Experimentieren (Handreichungen des Programms SINUS an Grundschulen)",
+    "autoren": "Hartinger, A.; Grygier, P.; Tretter, T.; Ziegler, F.",
+    "verlag": "IPN – Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik, Kiel",
+    "jahr": "2013",
+    "isbn": "978-3-89088-229-1",
+    "fach": "sachunterricht",
+    "seiten": 17,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "http://www.sinus-an-grundschulen.de/fileadmin/uploads/Material_aus_SGS/Handreichung_Hartinger_et_al_fuer_web.pdf",
+    "apa": {
+      "autoren": [
+        "Hartinger, A.",
+        "Grygier, P.",
+        "Tretter, T.",
+        "Ziegler, F."
+      ],
+      "titel": "Lernumgebungen zum naturwissenschaftlichen Experimentieren",
+      "zusatz": "Handreichungen des Programms SINUS an Grundschulen",
+      "verlag": "IPN",
+      "url": "http://www.sinus-an-grundschulen.de/fileadmin/uploads/Material_aus_SGS/Handreichung_Hartinger_et_al_fuer_web.pdf"
+    }
+  },
+  {
+    "id": "gryg08",
+    "kurz": "Grygier 2008: Wissenschaftsverständnis von Grundschülern (Auszug)",
+    "titel": "Wissenschaftsverständnis von Grundschülern im Sachunterricht (Auszug: Kap. 3.1–3.2.1, S. 31–35)",
+    "autoren": "Grygier, P.",
+    "verlag": "Klinkhardt, Bad Heilbrunn",
+    "jahr": "2008",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 5,
+    "versatz": -30,
+    "drive": "",
+    "pdf": "literatur/sachunterricht/gryg08.pdf",
+    "apa": {
+      "autoren": [
+        "Grygier, P."
+      ],
+      "titel": "Wissenschaftsverständnis von Grundschülern im Sachunterricht",
+      "zusatz": "Auszug S. 31–35",
+      "verlag": "Klinkhardt"
+    }
+  },
+  {
+    "id": "sodkoe11",
+    "kurz": "Sodian & Koerber 2011: Hypothesenprüfung und Evidenzevaluation",
+    "titel": "Hypothesenprüfung und Evidenzevaluation im Grundschulalter",
+    "autoren": "Sodian, B.; Koerber, S.",
+    "verlag": "Unterrichtswissenschaft, 39(1), 21–34",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 16,
+    "versatz": -18,
+    "drive": "",
+    "pdf": "literatur/sachunterricht/sodkoe11.pdf",
+    "apa": {
+      "autoren": [
+        "Sodian, B.",
+        "Koerber, S."
+      ],
+      "titel": "Hypothesenprüfung und Evidenzevaluation im Grundschulalter",
+      "zs": {
+        "name": "Unterrichtswissenschaft",
+        "jg": "39",
+        "heft": "1",
+        "seiten": "21–34"
+      }
+    }
+  },
+  {
+    "id": "leuch17",
+    "kurz": "Leuchter 2017: Kinder erkunden die Welt (Auszug Kap. 4)",
+    "titel": "Kinder erkunden die Welt. Frühe naturwissenschaftliche Bildung und Förderung (Auszug: Kap. 4, S. 42–51)",
+    "autoren": "Leuchter, M.",
+    "verlag": "Kohlhammer, Stuttgart",
+    "jahr": "2017",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 5,
+    "versatz": 0,
+    "seitenkarte": {
+      "42": 1,
+      "43": 1,
+      "44": 2,
+      "45": 2,
+      "46": 3,
+      "47": 3,
+      "48": 4,
+      "49": 4,
+      "50": 5,
+      "51": 5
+    },
+    "drive": "",
+    "pdf": "literatur/sachunterricht/leuch17.pdf",
+    "apa": {
+      "autoren": [
+        "Leuchter, M."
+      ],
+      "titel": "Kinder erkunden die Welt: Frühe naturwissenschaftliche Bildung und Förderung",
+      "zusatz": "Auszug S. 42–51",
+      "verlag": "Kohlhammer"
+    }
+  },
+  {
+    "id": "kill09",
+    "kurz": "Killermann u. a. 2009: Biologieunterricht heute (Auszug Lernorte)",
+    "titel": "Biologieunterricht heute – eine moderne Fachdidaktik (Auszug: 5.3 Lernorte außerhalb des Schulgebäudes, S. 98–103)",
+    "autoren": "Killermann, W.; Hiering, P.; Starosta, B.",
+    "verlag": "Auer, Donauwörth",
+    "jahr": "2009",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/sachunterricht/kill09.pdf",
+    "apa": {
+      "autoren": [
+        "Killermann, W.",
+        "Hiering, P.",
+        "Starosta, B."
+      ],
+      "titel": "Biologieunterricht heute: Eine moderne Fachdidaktik",
+      "zusatz": "Auszug S. 98–103",
+      "verlag": "Auer"
+    },
+    "seitenkarte": {
+      "98": 1,
+      "99": 1,
+      "100": 2,
+      "101": 2,
+      "102": 3,
+      "103": 3
+    }
+  },
+  {
+    "id": "helmke07",
+    "kurz": "Helmke 2007: Was wissen wir über guten Unterricht?",
+    "titel": "Was wissen wir über guten Unterricht? Wissenschaftliche Erkenntnisse zur Unterrichtsforschung und Konsequenzen für die Unterrichtsentwicklung",
+    "autoren": "Helmke, A.",
+    "verlag": "Online-Manuskript (Vortrag „Lehren und Lernen für die Zukunft“, Essen 2006)",
+    "jahr": "2007",
+    "isbn": "",
+    "fach": "gestalten",
+    "seiten": 17,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/gestalten/helmke07.pdf",
+    "apa": {
+      "autoren": [
+        "Helmke, A."
+      ],
+      "titel": "Was wissen wir über guten Unterricht? Wissenschaftliche Erkenntnisse zur Unterrichtsforschung und Konsequenzen für die Unterrichtsentwicklung",
+      "zusatz": "Online-Manuskript",
+      "url": "http://www.bildung.koeln.de/imperia/md/content/selbst_schule/downloads/andreas_helmke_.pdf"
+    }
+  },
+  {
+    "id": "peschel02",
+    "kurz": "Peschel 2002: Qualitätsmaßstäbe – Offenheit von Unterricht",
+    "titel": "Qualitätsmaßstäbe – Hilfen zur Beurteilung der Offenheit von Unterricht und Vorschläge zur Leistungsmessung",
+    "autoren": "Peschel, F.",
+    "verlag": "Grundschulverband, Frankfurt am Main",
+    "jahr": "2002",
+    "isbn": "",
+    "fach": "gestalten",
+    "seiten": 19,
+    "versatz": -158,
+    "drive": "",
+    "pdf": "https://doi.org/10.25656/01:17637",
+    "apa": {
+      "autoren": [
+        "Peschel, F."
+      ],
+      "titel": "Qualitätsmaßstäbe – Hilfen zur Beurteilung der Offenheit von Unterricht",
+      "in": {
+        "hrsg": [
+          "Drews, U.",
+          "Wallrabenstein, W."
+        ],
+        "titel": "Freiarbeit in der Grundschule. Offener Unterricht in Theorie, Forschung und Praxis",
+        "seiten": "160–171"
+      },
+      "verlag": "Grundschulverband",
+      "url": "https://doi.org/10.25656/01:17637"
+    }
   }
 ]

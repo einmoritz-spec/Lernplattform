@@ -5,6 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Luft ist nicht nichts – sie braucht Platz, hat Gewicht, dehnt sich aus und erzeugt Druck.
 lehrplan: lsa-s34-energie, he-s-natur, th26-s-8, th15-s-10, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3
 bild: sachunterricht/luft.svg
+buch: hart13 5, 9–12
 schlagworte: Luft, Luft braucht Platz, Luftdruck, Wind, warme Luft steigt, Ausdehnung, Barometer, Atmung, Sauerstoff, Luftverschmutzung
 ---
 ## Sachinfo
@@ -53,6 +54,13 @@ Zwei gleich große Luftballons an einem Stab (Balkenwaage), einen aufblasen: Er 
 Eine Kerze (Erwachsene) brennt unter einem Glas kurze Zeit; ohne Sauerstoff erlischt sie. (Sicherheit: Teelicht, Aufsicht.)
 
 ## Unterrichtsideen
+### Lernumgebung „Luft“ (SINUS) [[hart13 9–12]]
+- **Papierkügelchen in der Flasche:** Kinder pusten kräftig auf ein Papierkügelchen im Hals einer waagerecht gehaltenen leeren Flasche – entgegen ihrer Erwartung fliegt es meist ins Gesicht. Vereinfacht: In der Flasche ist schon Luft; zusätzlich hineingepustete Luft staut sich und muss wieder heraus. Die genauere Erklärung braucht noch den geringeren Druck an der Engstelle (Bernoulli). [[hart13 9]]
+- **Die Flasche wird warm:** Die Öffnung einer vorher gekühlten Flasche in Seifenlauge tauchen und die Flasche mit den Händen wärmen – über der Öffnung wächst eine Blase. Die Kinder stellen Vermutungen zur Ursache an; unterschiedlich gekühlte Flaschen helfen. [[hart13 10]]
+- **Phänomenkreis „Luft braucht Platz“:** einen Luftballon in einer Flasche aufblasen, Wasser über einen dicht schließenden Trichter in eine leere Flasche füllen, ein umgedrehtes Glas mit Taschentuch in Wasser tauchen. Danach die Gefäße so verändern, dass die Luft einen Ausweg hat. So wird gefestigt, dass Luft nicht nichts ist. [[hart13 12]]
+- **Bilder ordnen:** Fallschirm, Federball, Segelboot und Windmühle ordnen lassen – neben der Ordnung „Luft bremst / Luft treibt an“ entstehen oft eigene Kategorien der Kinder, die gute Gesprächsanlässe sind. [[hart13 11]]
+- **Ei in der Flasche** (Versuch): Ein hartgekochtes Ei auf eine Milchflasche mit breiter Öffnung setzen, deren Luft vorher erwärmt wurde. Das Ei wird nicht eingesaugt, sondern vom höheren Luftdruck außen hineingedrückt, nachdem die Luft in der Flasche abgekühlt ist. Herausholen: Flasche im Kühlschrank kühlen, umdrehen und z. B. mit dem Fön erwärmen. [[hart13 5–6]]
+
 ### Aus dem Grundschulmagazin
 - **Was passiert mit der Kerze?** Im Teilchenmodell (Steckblumen) wird nachgespielt, wie Sauerstoff aus der Luft beim Verbrennen mit dem Wachs zu neuen Stoffen reagiert – Luft ist nicht „nichts“. [[gsm-2023-6 7–9]]
 

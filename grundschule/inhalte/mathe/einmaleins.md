@@ -5,7 +5,7 @@ klassen: 2
 kurz: Malaufgaben verstehen, Kernaufgaben nutzen und das kleine Einmaleins sichern.
 lehrplan: lsa-m12-rechnen, lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-3, th10-m-4, kmk-m-zo2
 bild: mathe/einmaleins.svg
-buch: pkarsv 24–29, 44–47, 53–55 | pkabk 3–4, 11 | pka1x1 1–2 | pkamdt 1–3 | pkamkh 1–2 | pkagmh 1–2 | pkaw100mv 1 | pkaw100mm 1 | mia4 1–14 | mia1 1–13
+buch: pkarsv 24–29, 44–47, 53–55 | pkabk 3–4, 11 | pka1x1 1–2 | pkamdt 1–3 | pkamkh 1–2 | pkagmh 1–2 | pkaw100mv 1 | pkaw100mm 1 | mia4 1–14 | mia1 1–13 | gallin12 17–21
 werkzeug: einmaleins, rechnen:mal, hundertertafel
 schlagworte: malnehmen, multiplizieren, Punktefeld, Kernaufgaben, Königsaufgaben, Quadratzahlaufgaben, Gruppensprache, Einmaleinsreihen, Tauschaufgabe, Nachbaraufgabe, Faktor, Produkt
 ---
@@ -70,6 +70,9 @@ Das Kind ist in der Lage, …
 - „einfache“ Aufgaben des 1·1 zu identifizieren und zu beschreiben. [[pkaw100mm 1]]
 - verschiedene Ableitungsstrategien (z. B. Nutzung von Tauschaufgaben oder Nachbaraufgaben) abhängig von der Aufgabe sicher anzuwenden. [[pkaw100mm 1]]
 
+### Mal-Landschaft: Faktorisieren statt Reihen aufsagen [[gallin12 17–21]]
+Gallin lässt Kinder schon im ersten Schuljahr mit der **Malbrille** Malaufgaben in ihrer Umgebung „sehen“ – Dinge, die in gleich großen Paketen angeordnet sind –, lange bevor das Einmaleins systematisch geübt wird. [[gallin12 17]] Das Ziel bleibt das Auswendigwissen, aber nicht über das Aufsagen der Reihen, sondern über das Vertrautwerden mit der **Mal-Landschaft**. Kernidee ist, dass das **Faktorisieren** (Welche Malaufgaben ergeben 56?) mehr wert ist als das Ausrechnen. [[gallin12 18]] Anders als die Einmaleins-Tafel mit ihren unausgerechneten Aufgaben zeigt die **Mal-Tabelle** nur die Ergebnisse an ihrem Platz. Stellt man auf jedes Feld eine Säule mit der Höhe des Ergebnisses, entsteht die Mal-Landschaft. [[gallin12 18–19]] Auf ihr werden Beziehungen sichtbar, die beim Lernen der Reihen nicht in den Blick geraten, etwa dass 5 + 7 = 6 + 6, aber 5 · 7 = 6 · 6 – 1. [[gallin12 20]]
+
 ## Typische Fehler
 ### Aus PIKAS [[pkabk 4]]
 - Die Fünftklässlerin Lisa ermittelte für die Aufgabe 14 · 23 das Ergebnis 212: Sie multiplizierte Zehner mit Zehnern (10 · 20 = 200) und Einer mit Einern (4 · 3 = 12) – ohne zu verstehen, dass auch Zehner mit Einern und Einer mit Zehnern multipliziert werden müssen. [[pkabk 3]]
@@ -101,6 +104,10 @@ Das Kind ist in der Lage, …
 ### Mal-Bus (Mathe mit Mieze Mia) [[mia4 1–14]] [[mia1 1–13]]
 - **Mal-Bus:** Auf dem Bus ist eine Tabelle aufgemalt. „Am äußeren Rand stehen Zahlen. Diese Zahlen musst du multiplizieren (malnehmen). Die Ergebnisse schreibst du in die mittleren Felder.“ Die Hefte steigern sich: Es startet einfach (innen ausrechnen) [[mat mia4:2]] – Nun anders herum! (Randzahlen finden) [[mat mia4:3]] – Kreuz und quer (Zahlen innen und außen fehlen, probieren) [[mat mia4:4]] [[mat mia4:5]] – Zahlen verloren (alle acht Zahlen einsetzen) [[mat mia4:6]] – Noch mehr Zahlen verloren (eine Zahl fehlt ganz) [[mat mia4:7]]. Alle Stufen gibt es auch im Arbeitsblatt-Baustein „Mal-Bus“, jede Aufgabe mit genau einer Lösung.
 - **Mia rechnet Mal mit 2 und 4:** Reihen, Plus- und Malaufgabe zum Bild, Punktebilder, Tausch- und Nachbaraufgaben, Geteilt rechnen, Umkehraufgaben und verwandte Aufgaben im Haus. [[mat mia1:1]] [[mat mia1:2]] [[mat mia1:3]] [[mat mia1:4]] [[mat mia1:5]]
+
+### Aus SINUS (Gallin)
+- **Malbrille** (ab Kl. 1): Die Kinder setzen in Gedanken eine Malbrille auf, suchen in ihrer Umgebung Dinge in 2er-, 3er-, 4er- oder 5er-Paketen, zeichnen sie ins Reisetagebuch und schreiben eine passende Malaufgabe dazu; später an Orten mit sehr vielen Dingen (Fenster eines Hochhauses, Dachziegel). [[gallin12 17]]
+- **Wanderungen in der Mal-Landschaft** (Kl. 2–3): In der Mal-Tabelle Wege farbig markieren – über den „Grat“ (1, 4, 9, 16, 25 …), an der Flanke (2, 8, 18, 32 …) oder quer über den Bergrücken (7, 12, 15, 16, 15, 12, 7) –, die Wege verlängern, die Malaufgaben der Reihe nach untereinanderschreiben und eine Regel suchen. [[gallin12 20]]
 
 ### Aus dem Grundschulmagazin
 - **Lernvideos zu halbschriftlichen Malaufgaben** (Kl. 3): Die Kinder halten ihre Rechenwege am Tablet als Lernvideo fest, erklären jeden Teilschritt und tauschen sich anschließend über die entstandenen Wege aus. [[gsm-2026-2 11–13]]

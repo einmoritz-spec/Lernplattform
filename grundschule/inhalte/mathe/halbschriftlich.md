@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Stellenweise, Schrittweise, Hilfsaufgabe, Vereinfachen, Ergänzen – Rechenwege notieren und flexibel wählen.
 lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-5, kmk-m-zo2
 bild: mathe/rechenstrich.svg
-buch: pkbhr 2–12 | pkbhsadd 1–7 | pkbhssub 1–2 | pkbhsmul 1–2 | pkbhsdiv 1–2 | pkbhsplanadd 1–4 | pkbhsplansub 1–4 | mrdk 16
+buch: pkbhr 2–12 | pkbhsadd 1–7 | pkbhssub 1–2 | pkbhsmul 1–2 | pkbhsdiv 1–2 | pkbhsplanadd 1–4 | pkbhsplansub 1–4 | mrdk 16 | gallin12 22–29
 werkzeug: rechnen:halbschriftlich, rechnen:plusminus1000
 schlagworte: Rechenwege, Stellenweise, Schrittweise, Hilfsaufgabe, Vereinfachen, Ergänzen, Rechenstrich, Malkreuz, Konstanzgesetze, flexibles Rechnen
 ---
@@ -63,6 +63,9 @@ Bei der Subtraktion kommt das **Ergänzen** als eigene Strategie hinzu: Wenn Min
 ### Rechentricks: anbieten, nicht vorsetzen [[mrdk 16]]
 Im Matherad werden folgende Rechentricks thematisiert: **Zwerg- und Riesenaufgaben**, **9er-, 90er-Trick**, **900er-, 9 000er-Trick**, **Nahe beim Hunderter**, **Nahe beim Tausender, Nahe beim Hunderttausender**. Rechentricks werden dabei nicht als Vereinfachung ohne „Verstand“ verstanden (im Sinne von: „Häng einfach die Null dran“), vielmehr dienen sie zum **Durchschauen mathematischer Beziehungen, Muster und Strukturen** und werden als **Strategie** verstanden. Die Rechentricks sollen den Kindern **angeboten, aber nicht vorgesetzt** werden: Es geht immer erst darum, die individuellen Rechenwege der Kinder zu thematisieren und diese dann in Beziehung zu anderen Rechenmöglichkeiten zu setzen. Hat ein Kind bereits einen eigenen Weg entwickelt, mit dem es (nicht zählend) zum Ergebnis kommt, soll keinesfalls darauf beharrt werden, dass ein bestimmter Rechentrick verwendet werden muss.
 
+### Rechenwege als Termumformung aufschreiben [[gallin12 22–29]]
+Gallin schlägt vor, eigene Rechenwege nicht als halbschriftliche Notizen, sondern als Kette von **Termumformungen** aufzuschreiben, z. B. 347 + 256 = 347 + 200 + 56 = 547 + 56 = 547 + 50 + 6 = 597 + 6 = 603. [[gallin12 26]] Halbschriftliche Notizen hält er für didaktisch gut gemeint, aber für Leser oft schwer zu entschlüsseln. Termumformungen lassen dagegen jeden Weg frei und bleiben für Mitschüler und Lehrkraft lesbar. Kinder einer dritten Klasse konnten ihre Wege so notieren und die Umformungen anderer lesen und beurteilen. [[gallin12 26, 28–29]] Voraussetzung ist ein Gleichheitszeichen, das in beide Richtungen gelesen wird: 6 ist auch 2 · 3. [[gallin12 22]]
+
 ### Material und Darstellung [[pkbhr 3]]
 Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strategien stets anschaulich mithilfe von passendem Material erarbeitet werden (Würfelmaterial, Rechenstrich, Punktefeld, Punktestreifen). Außerdem sollten auch die Vorzüge bzw. Nachteile der jeweiligen Strategie aktiv thematisiert werden, um den sinnvollen Einsatz in Abhängigkeit von den Merkmalen einzelner Aufgaben zu fördern. Im Falle von Verständnisschwierigkeiten bietet es sich an, die Förderung zunächst im kleineren Zahlraum anzusetzen. [[pkbhr 2]]
 
@@ -89,6 +92,9 @@ Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strate
 - **Rechenstrategien flexibel einsetzen:** Die Namen der Strategien stehen als Überschriften an der Tafel; darunter werden Aufgaben begründet zugeordnet – zunächst ohne sie auszurechnen; die Kinder versprachlichen die Aufgabenmerkmale und zeigen sie ggf. am Material. [[pkbhsplanadd 4]]
 - **Strategie eines fiktiven Kindes prüfen:** Die Kinder überprüfen Zuordnung und Begründung und schlagen ggf. eine besser geeignete Strategie vor; in der Reflexion werden vor allem die Aufgaben aufgegriffen, bei denen die Kinder mit der Wahl nicht einverstanden waren. [[pkbhsplanadd 4]]
 - **Standortbestimmung vor der Reihe:** [[mat pkbsobadd:1]] [[mat pkbsobsub:1]] [[mat pkbsobmul:1]] [[mat pkbsobdiv:1]]
+
+### Aus SINUS (Gallin)
+- **Den weitesten Weg finden** (Kl. 3): Eine Aufgabe wie 567 + 45 in vielen kleinen Umformungsschritten ausrechnen; danach beschreiben, was von Term zu Term passiert, und zu 477 + 56 einen möglichst langen Weg suchen. [[gallin12 28]]
 
 ### Mia rechnet Mal mit großen Zahlen (Kl. 3) [[mia3 1–9]]
 - **Einmaleins mit Zehnerzahlen:** Plus- und Malaufgabe zu Zehnerstangen [[mat mia3:1]], Maltabellen und Mal-Busse mit 20 und 40 bis 80 und 90 [[mat mia3:2]] [[mat mia3:3]] („Prüfe am Ende mit den Einmaleins-Tabellen!“), „Erst klein, dann groß“ in der Stellenwerttafel (4 · 5, dann 40 · 5: „Die kleinen Aufgaben helfen dir bei den großen Aufgaben!“) [[mat mia3:4]], Aufgabenreihen fortsetzen [[mat mia3:5]]. Im Baustein „Mal-Bus“ die Zahlen „Mit Zehnerzahlen“ wählen.

@@ -5,7 +5,7 @@ klassen: 3
 kurz: Untereinander addieren mit Übertrag – aus dem stellenweisen Rechnen herleiten, verstehen und produktiv üben.
 lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6, kmk-m-zo2
 bild: mathe/schriftlich-plus.svg
-buch: pkbsr 2–3 | pkbsasm 2–4, 7 | pkbbi2 1–2 | pkbpadd 1–9 | pkbzks 1–2 | pkbzkp 3–11 | pkbmsk7a 135–138 | mrdk 16
+buch: pkbsr 2–3 | pkbsasm 2–4, 7 | pkbbi2 1–2 | pkbpadd 1–9 | pkbzks 1–2 | pkbzkp 3–11 | pkbmsk7a 135–138 | mrdk 16 | gallin12 14–16
 werkzeug: rechnen:schriftlich-plus
 schlagworte: schriftlich addieren, Übertrag, stellengerecht, Bündeln, Stellenweise, Ziffernkarten, Summand, Summe
 ---
@@ -71,6 +71,10 @@ Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit dr
 - **Kleine und große Summen:** Aus sechs Ziffernkarten zwei dreistellige Zahlen mit möglichst kleiner bzw. großer Summe bilden. [[pkbzkp 3]]
 - **Wie treffen wir die 1000?** Mit Forscherbericht, Mathe-Konferenz und Tippkarten. [[mat pkbzk1000:1]]
 - **Eigene Aufgaben erfinden:** andere Zielzahlen (z. B. 1010), weniger Ziffernkarten, die Null als zusätzliche Ziffer, drei Summanden. [[pkbzkp 5]]
+
+### Aus SINUS (Gallin) [[gallin12 14–16]]
+- **Zähler aus einer Papprolle** (Kl. 2–4): Jedes Kind bastelt aus einer leeren WC-Rolle und Papierstreifen als Rädchen einen eigenen Zähler. Dreht man das hinterste Rad über die 9 hinaus, muss das nächste mitgedreht werden – so wird der Übertrag beim Zählen erlebbar. Das hinterste Rad dreht am schnellsten, die weiter links liegenden träger. Mit ausgewechselten Streifen entstehen auch andere Stellenwertsysteme, etwa das Vierersystem. [[gallin12 14–15]]
+- **Von rechts oder von links?** Die Kinder addieren mit dem Zähler einmal bei den Einern und einmal bei den Zehnern beginnend und schreiben auf, welcher Weg ihnen besser gefällt und warum. [[gallin12 16]]
 
 ### Aus dem Grundschulmagazin
 - **Fehler diagnostizieren und fördern** (Kl. 3): Diagnoseaufgaben mit steigendem Schwierigkeitsgrad, nach Fehlerschwerpunkten kategorisiert (z. B. ein oder zwei Überträge, Null im 1. Summanden oder im Ergebnis), mit Lösungsblättern und analog aufgebauten Förderaufgaben. Aufgaben zu bestimmten Fehlertypen sollen nicht nur symbolisch ausgerechnet, sondern auch mit Materialhandlungen (Mehrsystemblöcke, besonders bei Überträgen) verknüpft werden; Fehler gemeinsam „unter die Lupe“ nehmen. [[gsm-2025-1 40–41]]

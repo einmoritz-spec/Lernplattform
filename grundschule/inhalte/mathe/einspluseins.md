@@ -5,7 +5,7 @@ klassen: 1
 kurz: Additions- und Subtraktionsaufgaben bis 20 verstehen, ableiten und automatisieren.
 lehrplan: lsa-m12-rechnen, he-m-zahl, th26-m-3, th10-m-3, th10-m-4, kmk-m-zo2
 bild: mathe/zwanzigerfeld.svg
-buch: pkarsv 24, 28, 36–39, 52–55 | pkabk 7–8, 11–12 | pka11b 1–2 | pka11t 1–6 | pkagah 1–2 | pkaakh 1–2 | pkagsh 1 | pkaskh 1 | pkaavh 3 | pkasvh 3 | pkaw20av 1 | pkaw20sv 1 | pkaw20pp 1 | pkaw20mm 1
+buch: pkarsv 24, 28, 36–39, 52–55 | pkabk 7–8, 11–12 | pka11b 1–2 | pka11t 1–6 | pkagah 1–2 | pkaakh 1–2 | pkagsh 1 | pkaskh 1 | pkaavh 3 | pkasvh 3 | pkaw20av 1 | pkaw20sv 1 | pkaw20pp 1 | pkaw20mm 1 | wittm90 152–166 | gallin12 17, 23
 werkzeug: rechnen:plus20, rechnen:minus20, zwanzigerfeld
 schlagworte: Addition, Subtraktion, Zehnerübergang, Tauschaufgabe, Umkehraufgabe, Nachbaraufgabe, Kernaufgaben, Verdopplungsaufgaben, Hilfsaufgaben, nicht zählendes Rechnen
 ---
@@ -70,6 +70,13 @@ Die zählende Lösung von einfachen Additions- und Subtraktionsaufgaben ist zu B
 ### Üben [[pkarsv 52–55]] [[pka11b 2]]
 Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzendes, entdeckendes und sicherndes Üben. Im Anschluss an die Phasen des grundlegenden, vernetzenden und des entdeckenden Übens schließt sich die sogenannte Automatisierungsphase an, die also am Ende des Lernprozesses anzusiedeln ist. Für das selbstständige Üben sollte jedem Kind eine kleine Übungskartei zur Verfügung gestellt werden. Auf der Vorderseite steht die Plusaufgabe, auf der Rückseite der Karten stehen immer die Ergebnisse. [[mat pka11v:1]] [[mat pka11u:1]]
 
+### Produktiv üben statt „graue Päckchen“ [[wittm90 154–161]]
+Wittmann stellt zwei Grundhaltungen gegenüber. Beim Lernen in **kleinen und kleinsten Schritten** wird der Stoff in isolierte „Lernatome“ zerlegt und an Serien beziehungsloser Aufgaben eines festen Formats eingeübt; die Kontrolle muss von außen kommen („graue Päckchen“). [[wittm90 154]] Die „bunten Hunde“ verbinden solche Serien mit dem Ausmalen eines Bildes – jede Aufgabe ließe sich durch eine beliebige andere gleichen Typs ersetzen. [[wittm90 156]] Vereinzelt eingesetzt hält er solche Materialien für vertretbar. Beherrschen sie das Üben, bleibt das Wissen jedoch kurzfristig und kaum übertragbar, Denken und Rechnen werden entkoppelt, und die Kinder überlassen die Verantwortung für ihr Lernen der Lehrkraft. [[wittm90 156–157]]
+Beim **aktiv-entdeckenden Lernen** wird dagegen in größeren Sinnzusammenhängen gelernt und geübt. Dabei fallen Aufgaben unterschiedlicher Schwierigkeit an, an denen alle Kinder nach ihren Möglichkeiten arbeiten (natürliche Differenzierung), und die Rückmeldung kommt oft aus der Sache selbst. [[wittm90 157, 159, 161]] Gerade lernschwache Kinder brauchen nach Wittmann größere Zusammenhänge, weil sie sich die nötige Orientierung nicht selbst schaffen können; eine Zersplitterung des Stoffes behindert sie eher. [[wittm90 160]]
+
+### Lieblingsrechnungen
+Im Dialogischen Mathematikunterricht nach Gallin stehen am Anfang die eigenen Versuche der Kinder. Jedes Kind macht sich seine **Lieblingsrechnungen** bewusst und leitet von ihnen die unangenehmeren Aufgaben ab: Wer 8 + 8 = 16 sicher weiß, löst 7 + 8 mit „eins weniger“. Den Zehnerübergang hält Gallin deshalb für überbewertet – er wird zu einem Rechenweg unter vielen. [[gallin12 17]]
+
 ## Typische Fehler
 ### Aus PIKAS
 - **Plus- oder Minus-1-Fehler:** 8 + 4 wird z. B. zählend gelöst, wobei der Zählvorgang bei 8 beginnt: 8, 9, 10, 11. Zählendes Rechnen ist außerdem zeitaufwändig und konzentrationsaufwändig, weil Aufgabe und Zählprozesse gleichzeitig im Kurzzeitgedächtnis behalten werden müssen; verfestigtes zählendes Rechnen deutlich über den Anfang des 2. Schuljahres hinaus gilt als deutliches Anzeichen für besondere Schwierigkeiten beim Rechnenlernen. [[pkarsv 38]]
@@ -80,6 +87,7 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 
 ### Weitere
 - Das Gleichheitszeichen wird als Handlungszeichen („ergibt“) verstanden, nicht als Beziehungszeichen: Bei „25 + 4 = __ + 25“ trugen die meisten Zweit- und Drittklässler 29 ein. [[gm-78 8]]
+- **Gleichheitszeichen als Pfeil:** Kettenrechnungen werden als 5 + 5 = 10 + 10 = 20 + 20 = 40 notiert – das Gleichheitszeichen wird als gerichtetes Signal von der Aufgabe zum Ergebnis gelesen. Richtig ist: 5 + 5 = 10; 10 + 10 = 20; 20 + 20 = 40. Den Fehler beobachtet Gallin sogar noch bei Gymnasiasten. [[gallin12 23]]
 - Bei der Arbeit mit Kombigleichungen an der Balkenwaage nehmen Kinder das Gleichheitszeichen dagegen nicht als Algorithmus – als bloße Aufforderung zum Rechnen – wahr, sondern richten ihren Blick auf die Zahl- und Aufgabenbeziehungen. [[gsm-2022-2 12]]
 
 ## Bilder
@@ -106,6 +114,7 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 - **Das Kartenspiel „Mathetornado“** (Kl. 2): Kartenspiel für flexibles Kopfrechnen bis 20: Eine Gleichung wird durch Austauschen einzelner Karten immer wieder verändert. Mit Spielregeln, Sonderfällen und Differenzierung. [[gm-71 18–19]]
 
 ## Spiele und Methoden
+- **Würfelraten** (Kl. 1): In drei Phasen. Zuerst addieren die Kinder die Augenzahlen dreier Würfel geschickt (5 + 4 + 2 = 11). Dann würfelt die Lehrkraft verdeckt mit drei Würfeln und nennt nur die Augensumme; die Kinder finden durch geschicktes Fragen („Ist eine 6 dabei?“) und Rechnen die einzelnen Augenzahlen. Zuletzt suchen sie alle Möglichkeiten, wie sich eine Augensumme aus drei Würfeln ergibt (8 = 6 + 1 + 1 = 5 + 2 + 1 = 4 + 3 + 1 = …). Weil kleine und große Summen weniger Zerlegungen haben als mittlere, differenziert die Aufgabe von selbst. [[wittm90 157, 159]]
 - **Kombigleichungen an der Waage** (kooperativ, ab Kl. 1): An der Tafel hängen 5 + 4 und 5 + 5 an einer Balkenwaage im Gleichgewicht – „Das ist so aber nicht richtig“. Die Kinder verändern die Terme, bis beide Seiten gleich sind. Im Spiel legen zwei bis vier Kinder ihre Ziffernkarten (1–9) offen reihum auf eine der beiden Waagschalen und entscheiden, ob addiert oder subtrahiert wird – Ziel: die Waage im Gleichgewicht halten. Am Ende dürfen zwei Karten getauscht werden. Hilfe: kleine Waagen und Steckwürfel. [[gsm-2022-2 12–13]]
 - **Mit Ziffernkarten zocken** (kooperativ, Zahlenraum bis 30): Ein Kind schlägt eine Zielzahl zwischen 10 und 30 vor und wettet, dass die Summe seiner verdeckt gezogenen Ziffernkarten am nächsten daran liegt, ohne sie zu überschreiten; die anderen halten mit eigenen Karten dagegen. Lerntandems diskutieren, ob 2, 3, 4 oder 5 Karten am besten sind; Rechnen auch gestützt am 30er-Streifen oder 100er-Feld. [[gsm-2025-5 12]]
 

@@ -742,6 +742,124 @@
         "zusatz": "(durch gute Ordnung, funktionale Einrichtung und brauchbares Lernwerkzeug)",
         "art": "skala"
       }
+    ],
+    "kurzname": "Meyer",
+    "tip": "Zehn Merkmale guten Unterrichts (Meyer)",
+    "linkTitel": "Meyer: Was ist guter Unterricht? – Zehn Merkmale (Kriterienmix)",
+    "beleg": "Meyer (2004)",
+    "grundlage": "Zehn Merkmale guten Unterrichts"
+  },
+  "helmke": {
+    "quelle": "helmke07",
+    "seite": "8–10",
+    "titel": "Zehn Merkmale der Unterrichtsqualität",
+    "kurzname": "Helmke",
+    "tip": "Fachübergreifende Merkmale der Unterrichtsqualität (Helmke)",
+    "linkTitel": "Helmke: Was wissen wir über guten Unterricht? – fachübergreifende Merkmale der Unterrichtsqualität",
+    "beleg": "Helmke (2007)",
+    "grundlage": "Fachübergreifende Merkmale der Unterrichtsqualität",
+    "items": [
+      {
+        "t": "Klassenführung",
+        "zusatz": "(Regeln früh festlegen und konsequent umsetzen, Lernzeit nicht vergeuden, wirksam mit Störungen umgehen)",
+        "art": "skala"
+      },
+      {
+        "t": "Lernförderliches Klima",
+        "zusatz": "(Fehler als Lernchance, gegenseitige Unterstützung, entspannte Atmosphäre, Kinder ausreden lassen und ernst nehmen)",
+        "art": "skala"
+      },
+      {
+        "t": "Motivierung",
+        "zusatz": "(hohe Leistungserwartungen, Interesse weckende Inhalte, Nutzen des Stoffs zeigen, Begeisterung der Lehrkraft)",
+        "art": "skala"
+      },
+      {
+        "t": "Klarheit und Strukturiertheit",
+        "zusatz": "(Ziele und Überblick voranstellen, zusammenfassen, verständliche Aufgabenstellungen und Beispiele, Vorwissen aktivieren)",
+        "art": "skala"
+      },
+      {
+        "t": "Schülerorientierung",
+        "zusatz": "(Kinder fühlen sich persönlich ernst genommen; Lehrkraft ist ansprechbar und interessiert sich für Stärken und Schwächen)",
+        "art": "skala"
+      },
+      {
+        "t": "Aktivierung",
+        "zusatz": "(eigene Lösungswege und Meinungen, zum Nachdenken anregende Fragen, Begründungen einfordern, möglichst alle beteiligen)",
+        "art": "skala"
+      },
+      {
+        "t": "Sicherung",
+        "zusatz": "(ausreichend und intelligent üben, wiederholen, vertiefen – mit Transfer, nicht mechanisch)",
+        "art": "skala"
+      },
+      {
+        "t": "Wirkungsorientierung",
+        "zusatz": "(Rückmeldungen der Kinder einholen, Lernergebnisse zur Standortbestimmung nutzen, Neues ausprobieren)",
+        "art": "skala"
+      },
+      {
+        "t": "Passung / Umgang mit Heterogenität",
+        "zusatz": "(Aufgaben und Themen an unterschiedliche Kinder anpassen; Tempo zwischen Unter- und Überforderung)",
+        "art": "skala"
+      },
+      {
+        "t": "Methodenvielfalt",
+        "zusatz": "(weder Methodeneinfalt noch zu viel Wechsel; gute Umsetzung der gewählten Lehr-Lern-Formen)",
+        "art": "skala"
+      }
+    ]
+  },
+  "peschel": {
+    "quelle": "peschel02",
+    "seite": "165–166",
+    "titel": "Grade der Öffnung",
+    "kurzname": "Offenheit",
+    "tip": "Grade der Öffnung einer Unterrichtssequenz (Peschel)",
+    "linkTitel": "Peschel: Raster zur Beurteilung des Grades der Öffnung einzelner Unterrichtssequenzen",
+    "beleg": "Peschel (2002)",
+    "grundlage": "Raster zur Beurteilung der Offenheit von Unterrichtssequenzen",
+    "items": [
+      {
+        "t": "Organisatorische Offenheit",
+        "zusatz": "(Wie weit können die Kinder die Rahmenbedingungen ihrer Arbeit selbst bestimmen?)",
+        "art": "stufe",
+        "stufen": [
+          "feste, ganz konkrete Aufgabenvorgabe",
+          "Öffnung nur in kleinen Bereichen: z. B. Reihenfolge innerhalb einer Aufgabe, Nachbarn fragen, Flur als Arbeitsort",
+          "Reihenfolge vorgegebener Aufgaben selbst festlegen; Sozialform und Ort eingeschränkt wählbar",
+          "Arbeitsvorhaben stunden- oder phasenweise planen; Mitbestimmung bei Sozialform und Ort",
+          "Arbeitsvorhaben längerfristig planen; Sozialform und Ort selbst bestimmen",
+          "Zeit, Ort und Partner dauerhaft ganz frei – langfristige eigene Arbeitsvorhaben"
+        ]
+      },
+      {
+        "t": "Methodische Offenheit",
+        "zusatz": "(Wie weit können die Kinder ihrem eigenen Lernweg folgen?)",
+        "art": "stufe",
+        "stufen": [
+          "feste Aufgaben, Lösung wie vorher an der Tafel geübt",
+          "eigener Zugang nur minimal: zwischen vorgegebenen Verfahren üben",
+          "eigener Zugang in Teilbereichen mit engen Vorgaben: eines der geübten Verfahren wählen",
+          "eigener Zugang in bestimmten Teilbereichen: z. B. ein beliebiges Anschauungsmittel nutzen",
+          "eigener Zugang in größeren Teilbereichen: Aufgabe auf eigene Art lösen, danach Wege vergleichen",
+          "eigene Zugangsweisen auf ganz unterschiedlichen Niveaus nebeneinander; freier Ausdruck ist grundlegend"
+        ]
+      },
+      {
+        "t": "Inhaltliche Offenheit",
+        "zusatz": "(Wie weit können die Kinder ihre Lerninhalte selbst bestimmen?)",
+        "art": "stufe",
+        "stufen": [
+          "feste Aufgabenvorgabe",
+          "festes Thema mit Überangebot: aus vorbereiteten Aufgaben wählen oder das Thema leicht verändern",
+          "Teilthemen eines vorgegebenen Oberthemas wählen und selbst umsetzen",
+          "Rahmenthema vorgegeben, Unterthemen und Umsetzung frei",
+          "innerhalb eines Fachs frei: alle forschen, das Thema bestimmt jedes Kind selbst",
+          "überfachliche eigene Arbeitsvorhaben"
+        ]
+      }
     ]
   }
 }
