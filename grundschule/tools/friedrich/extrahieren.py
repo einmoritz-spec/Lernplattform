@@ -23,9 +23,11 @@ def farbe(c):
         return ((c >> 16) & 255) / 255, ((c >> 8) & 255) / 255, (c & 255) / 255
     return tuple(c[:3]) if c else (0, 0, 0)
 
+LAYOUT_2021 = False   # --2021: Grundschulmagazin 2021 (Rubrik-Ecke links oben, Pastell-Kästen)
+
 def ist_hell(c):  # helle Kastenfläche
     r, g, b = farbe(c)
-    return min(r, g, b) > 0.78 and not (r > .985 and g > .985 and b > .985)
+    return min(r, g, b) > (0.62 if LAYOUT_2021 and max(r, g, b) > .95 else 0.78) and not (r > .985 and g > .985 and b > .985)
 
 def ist_bunt(c):
     r, g, b = farbe(c)
@@ -128,8 +130,28 @@ def seite_analysieren(page):
 
     # Zeichnungen
     zeichn = []
+    ecke = []
+    if LAYOUT_2021:
+        # Rubrik-Ecke links oben (farbiges Quadrat mit Rubrik + Kasten mit Autor:in) → weder Bild noch Text
+        alle = [list(dr["rect"]) for dr in page.get_drawings() if dr.get("fill") and min(farbe(dr["fill"])) < .95]
+        for r in alle:
+            links, rechts = r[0] < 3 and r[2] < 170, r[2] > W - 3 and r[0] > W - 170
+            if (links or rechts) and r[1] < 320 and flaeche(r) > 3000:
+                ecke.append(r)
+        zeilen = [z for z in zeilen if not any(innen(z.bbox, r, 2) for r in ecke)]
+        # farbige Titel-/Rubrikflächen nur mit (weißem) Text → Text bleibt, Fläche ist kein Bild
+        for r in alle:
+            if any(innen(r, e, 2) for e in ecke) or flaeche(r) > .3 * W * H or flaeche(r) < 3000:
+                continue
+            drin = [z for z in zeilen if innen(z.bbox, r, 2)]
+            fremd = [r2 for r2 in alle if r2 is not r and innen(r2, r, 1) and flaeche(r2) > 200]
+            bild = any(ueberlapp(i["bbox"], r) for i in page.get_image_info())
+            if drin and not fremd and not bild and all(farbe(z.color) > (.85, .85, .85) for z in drin):
+                ecke.append(r)
     for dr in page.get_drawings():
         r = list(dr["rect"])
+        if any(innen(r, e, 2) for e in ecke):
+            continue
         if r[0] < -2 or r[1] < -2 or r[2] > W + 2 or r[3] > H + 2:
             if not (dr.get("fill") and flaeche(r) > 2000):
                 continue                      # Deko-Schraffur
@@ -827,8 +849,11 @@ LEER = re.compile(r"\n:::kasten([^\n]*)\n:::\n")
 
 
 def main():
-    hid, pdf = sys.argv[1], sys.argv[2]
-    nur = sys.argv[3:]
+    global LAYOUT_2021
+    args = [a for a in sys.argv[1:] if a != "--2021"]
+    LAYOUT_2021 = "--2021" in sys.argv
+    hid, pdf = args[0], args[1]
+    nur = args[2:]
     kopf, artikel = heft_lesen(hid)
     vers = int(kopf.get("versatz", 2))
     doc = fitz.open(pdf)
