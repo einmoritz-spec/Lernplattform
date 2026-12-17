@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Satzanfänge, Namen, Nomen und Nominalisierungen großschreiben.
 lehrplan: lsa-d12-rs, lsa-d34-rs, he-d-schreibnormen, th26-d-11, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/gross.svg
-buch: ssf 18, 20–22, 63 | gsg 8–9, 20 | gwb 203 | hgr 10, 21, 65 | rdrreg 88–90, 101
+buch: ssf 18, 20–22, 63 | gsg 8–9, 20 | gwb 203 | hgr 10, 21, 65 | rdrreg 88–90, 101 | mann10 17
 schlagworte: Großschreibung, Kleinschreibung, Nomen, Artikelprobe, Satzanfang, Namen, Nominalgruppe, Nominalisierung, Begleiter, Erweiterungsprobe
 ---
 ## Sachinfo

@@ -12256,7 +12256,8 @@
         "Bulut, N."
       ],
       "zusatz": "Faktencheck",
-      "verlag": "Mercator-Institut für Sprachförderung und Deutsch als Zweitsprache"
+      "verlag": "Mercator-Institut für Sprachförderung und Deutsch als Zweitsprache",
+      "url": "https://mercator-institut.uni-koeln.de/sites/mercator/user_upload/PDF/05_Publikationen_und_Material/Faktencheck_Handschrift_in_der_digitalisierten_Welt.pdf"
     }
   },
   {
@@ -12279,7 +12280,8 @@
         "Oehme, V.",
         "Schulze Brüning, M.-A."
       ],
-      "zusatz": "Positionspapier der Arbeitsgruppe „Schrift in der Schule“"
+      "zusatz": "Positionspapier der Arbeitsgruppe „Schrift in der Schule“",
+      "url": "https://www.uni-siegen.de/files/default/media/documents/2025-12/steinig_schrift_in_der_schule.pdf"
     }
   },
   {
@@ -12585,5 +12587,97 @@
       "url": "https://www.bildung-lsa.de/files/7c5f6ff122fa27b7eb9822ab54ee6396/FLP_GS_Deutsch_LT_01082026.pdf"
     },
     "web": false
+  },
+  {
+    "id": "scheer06",
+    "kurz": "Scheerer-Neumann: Entwicklung der basalen Lesefähigkeit",
+    "titel": "Entwicklung der basalen Lesefähigkeit",
+    "autoren": "Scheerer-Neumann, G.",
+    "verlag": "Schöningh (UTB), Paderborn",
+    "jahr": "2006",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/scheer06.pdf",
+    "seitenkarte": {
+      "512": 1,
+      "513": 1,
+      "514": 2,
+      "515": 2,
+      "516": 3,
+      "517": 3,
+      "518": 4,
+      "519": 4,
+      "520": 5,
+      "521": 5,
+      "522": 6,
+      "523": 6,
+      "524": 7,
+      "525": 7
+    },
+    "apa": {
+      "autoren": [
+        "Scheerer-Neumann, G."
+      ],
+      "in": {
+        "hrsg": [
+          "Bredel, U.",
+          "Günther, H.",
+          "Klotz, P.",
+          "Ossner, J.",
+          "Siebert-Ott, G."
+        ],
+        "titel": "Didaktik der deutschen Sprache – Ein Handbuch (Bd. 1, 2. Aufl.)",
+        "seiten": "513–524"
+      },
+      "verlag": "Schöningh"
+    }
+  },
+  {
+    "id": "hellm12",
+    "kurz": "Hellmich u. a. 2012: Lesetexte besser verstehen",
+    "titel": "Lesetexte besser verstehen – Lesestrategien erlernen und den Wortschatz erweitern",
+    "autoren": "Hellmich, F.; Hoya, F.; Förster, S.",
+    "verlag": "Westermann",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 4,
+    "versatz": -27,
+    "drive": "",
+    "pdf": "literatur/deutsch/hellm12.pdf",
+    "apa": {
+      "autoren": [
+        "Hellmich, F.",
+        "Hoya, F.",
+        "Förster, S."
+      ],
+      "zs": {
+        "name": "Deutsch differenziert",
+        "heft": "4",
+        "seiten": "28–31"
+      }
+    }
+  },
+  {
+    "id": "stlesen18",
+    "kurz": "Vorlesestudie 2018 (Stiftung Lesen)",
+    "titel": "Vorlesestudie 2018: Regelmäßiges Vorlesen erleichtert Grundschülern das Lesenlernen",
+    "autoren": "",
+    "verlag": "Stiftung Lesen, Mainz",
+    "jahr": "2018",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/stlesen18.pdf",
+    "apa": {
+      "org": "Stiftung Lesen",
+      "zusatz": "Pressemitteilung vom 29.10.2018",
+      "url": "https://www.stiftunglesen.de/presseservice/pressemitteilungen/1024"
+    }
   }
 ]

@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Genau, schnell und betont lesen – Lautleseverfahren, Vorlesen mit Ausdruck.
 lehrplan: lsa-d12-lesen-basal, lsa-d34-lesen-basal, he-d-redebeitraege, th26-d-14, th26-d-praesentieren, th10-d-6, kmk-d-le1, kmk-d-sz4, kmk-d-tm5
 bild: deutsch/vorlesen.svg
-buch: lsb 4, 7–18, 21–41 | khm 18
+buch: lsb 4, 7–18, 21–41 | khm 18 | stlesen18 1
 schlagworte: Leseflüssigkeit, Lautlesen, Lautleseverfahren, Lesetandem, Lesegeschwindigkeit, betont vorlesen, Intonation, Vorlesewettbewerb
 ---
 ## Sachinfo
@@ -56,6 +56,8 @@ In Rheinland-Pfalz gibt es seit dem Schuljahr 2024/25 das **Leseband**: eine tä
 
 ### Vorlesen in der Familie
 „Vorlesen“ beginnt lange vor dem Vorlesen von Texten: mit Stoff-, Holz- und Pappbüchern, dem Benennen und Erzählen beim Betrachten von Bilderbüchern und dem Entdecken von Figuren in Wimmelbüchern. Immer geht es auch um sprachliche Anregung und den Austausch zwischen Erwachsenen und Kind. Kinder, denen zu Hause regelmäßig – am besten täglich – vorgelesen wurde, lernen in der Schule leichter lesen. Das ist bedeutsam, weil Lesekompetenz in Deutschland stark von der Herkunft abhängt: 2021 erreichte fast jedes fünfte Kind (19 %) beim Wechsel auf die weiterführende Schule die Mindeststandards im Lesen nicht. [[gd-78 7–8]]
+
+Laut Vorlesestudie 2018 fällt rund 78 % der Kinder, denen mehrmals in der Woche oder täglich vorgelesen wurde, das Lesenlernen leicht, den anderen nach Angabe der Eltern deutlich seltener (50 %). Fast jedes vierte Grundschulkind (23 %) kannte an seiner Schule kein Leseangebot außerhalb des Unterrichts wie Bücherei, Leseecke oder Buch-AG. [[stlesen18 1]]
 
 ### Vorlesen mit Ausdruck
 

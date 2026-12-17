@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Vor, während und nach dem Lesen – Texte gezielt erschließen.
 lehrplan: lsa-d12-lesen-verstehen, lsa-d34-lesen-verstehen, he-d-lesestrategien, he-d-rezipieren, th26-d-15, th10-d-6, kmk-d-le3, kmk-d-le4
 bild: deutsch/lesestrategien.svg
-buch: lsb 5–7, 11–12, 44–46
+buch: lsb 5–7, 11–12, 44–46 | hellm12 28–29
 schlagworte: Lesestrategien, Leseverstehen, markieren, Schlüsselwörter, Überschriften, Vorwissen, Fragen an den Text, überfliegen, Lesedetektive
 ---
 ## Sachinfo
@@ -21,6 +21,8 @@ Hintergrund: Im Mehrebenenmodell der Lesekompetenz (Rosebrock/Nix) gehören das 
 
 ### Wortschatz und Textverstehen [[lsb 7]]
 Sind einer Leserin oder einem Leser zu viele Wörter unbekannt, kann ein Text nicht oder nur eingeschränkt verstanden werden. Wichtige **Schlüsselwörter** sollten vorher gemeinsam erarbeitet und in unterschiedlichen Kontexten immer wieder verwendet werden; Glossare helfen. Mehr als höchstens fünf Wörter sollten schriftlich nicht erklärt werden. [[lsb 6]]
+
+Gerade für Kinder mit Deutsch als Zweitsprache sind die ausdrückliche Vermittlung von Lesestrategien und gezielte Wortschatzarbeit zentral: Ein geringer Wortschatz beeinträchtigt die Worterkennung und damit Leseflüssigkeit und Textverständnis. Wortschatzbasierte Strategien setzen vor, beim und nach dem Lesen an (*Kennst du das Wort oder Wortteile davon? Was könnte das Wort bedeuten?*); Wort-Bild-Karten helfen bei der Erarbeitung neuer Wörter. [[hellm12 28–29]]
 
 ### Lautes Denken
 Besonders geeignet für die Einführung von Lesestrategien ist die Methode des **lauten Denkens**: Die Lehrperson führt die Strategien selbst wie ein Lesemeister vor und spricht alles aus, was sie beim Bearbeiten des Textes denkt – so bekommen die Kinder Einblick in ein Vorgehen, das ihnen sonst verborgen bliebe. [[gsm-2024-6 49]]

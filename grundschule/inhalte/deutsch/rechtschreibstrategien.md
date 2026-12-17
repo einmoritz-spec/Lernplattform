@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Mitsprechen, Verlängern, Ableiten und Merken – Wörter sicher schreiben.
 lehrplan: lsa-d12-rs, lsa-d34-rs, he-d-schreibnormen, he-d-schreiben-texte, th26-d-11, th26-d-einsichten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/strategien.svg
-buch: ssf 4, 33, 34–38, 42 | gwb 202–205
+buch: ssf 4, 33, 34–38, 42 | gwb 202–205 | mueller10 38 | mann10 16 | neub21 40 | siekm21 41, 43 | fix04 8–10 | brose19 2, 4–5
 schlagworte: Rechtschreibstrategien, Mitsprechen, Verlängern, Ableiten, Merkwörter, Auslautverhärtung, ä/äu, Wortstamm, FRESCH
 ---
 ## Sachinfo

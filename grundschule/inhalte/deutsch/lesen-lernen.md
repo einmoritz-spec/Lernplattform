@@ -6,6 +6,7 @@ kurz: Buchstaben zusammenschleifen, Silben lesen, erste Wörter und Sätze verst
 lehrplan: lsa-d12-lesen-basal, lsa-d12-strukturen, he-d-rezipieren, he-d-12-1, th26-d-14, th10-d-6, kmk-d-le1, kmk-d-le2
 bild: deutsch/silben.svg
 schlagworte: Lesen lernen, Silben, zusammenschleifen, Erlesen, Silbenbögen, Silbenmethode, Fibel, Sichtwortschatz, Leseanfänger
+buch: scheer06 517, 514, 515
 ---
 ## Sachinfo
 ### Vom Buchstaben zum Text
@@ -21,9 +22,11 @@ Silben sind die natürlichen Sprecheinheiten und die wichtigsten **Leseeinheiten
 4. **Satzlesen** mit Satzgrenzen
 
 Entwicklungsmodelle beschreiben die Zugänge so:
-- **Logografisches Lesen:** Wörter als Bild (Logos).
+- **Logografisches Lesen:** Wörter werden direkt an einzelnen Buchstaben oder Buchstabengruppen erkannt.
 - **Alphabetisches Lesen:** Laut für Laut.
 - **Orthografisches Lesen:** Silben, Morpheme, Wortbausteine.
+
+Diese drei Strategien unterscheidet das Modell von Frith. [[scheer06 517]] Solche Stufenmodelle sind als „weiche“ Modelle zu verstehen: Sie beschreiben die jeweils vorherrschenden Prozesse, denn Kinder verhalten sich je nach Kontext unterschiedlichen Stufen entsprechend. [[scheer06 514]] Geübte Leser erkennen häufige Wörter wie Artikel, häufige Verben und häufige Morpheme direkt; andere Wörter werden über die alphabetische Strategie erlesen (Zwei-Wege-Modell). [[scheer06 515]]
 
 Kinder durchlaufen die Phasen unterschiedlich schnell. Entscheidend sind **Übung, Zeit und Freude**.
 

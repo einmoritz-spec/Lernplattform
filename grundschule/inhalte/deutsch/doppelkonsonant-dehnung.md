@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Nach kurzem Vokal oft Doppelkonsonant, ck oder tz; langes i meist ie.
 lehrplan: lsa-d34-rs, he-d-schreibnormen, th26-d-11, th26-d-betrachten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/doppel.svg
-buch: ssf 19, 26–27, 39, 42 | gwb 204, 207 | hgr 8–9, 11, 20, 48–49, 56–57 | rdrreg 38–39, 37, 34–35
+buch: ssf 19, 26–27, 39, 42 | gwb 204, 207 | hgr 8–9, 11, 20, 48–49, 56–57 | rdrreg 38–39, 37, 34–35 | mueller10 46, 43 | bredel11 231 | riegler19 3–4, 4 | mann10 17
 schlagworte: Silbengelenk, Schärfungsschreibung, Doppelkonsonant, Schärfung, ck, tz, langer Vokal, kurzer Vokal, ie, Dehnungs-h, Doppelvokal, Silbe, silbentrennendes h, silbeninitiales h, Merkwort, Silbenhäuschen
 ---
 ## Sachinfo

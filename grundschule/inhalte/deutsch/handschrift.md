@@ -6,6 +6,7 @@ kurz: Grundschrift, verbundene Schrift, Stifthaltung, Lineatur und flüssiges, l
 lehrplan: lsa-d12-schrift, lsa-d34-schrift, he-d-schreiben-texte, th26-d-9, th10-d-8, kmk-d-sc1
 bild: deutsch/schrift.svg
 schlagworte: Wendebogen, Gemischt-Antiqua, Siegener Erklärung, teilverbunden, Grundschrift, Schulausgangsschrift, Lateinische Ausgangsschrift, vereinfachte Ausgangsschrift, Stifthaltung, Lineatur, Schreibmotorik, Handschrift
+buch: gsv13 13, 3, 4–5 | barkow15 12, 13, 13–14, 12–13 | siegen19 3, 3–4, 4–5, 2–3, 5, 4 | lpdlsa26 17 | lpdth26 19 | odersky18 20, 21, 19–20 | ossner15 17 | bulut19 4, 5, 13
 ---
 ## Sachinfo
 Ziel ist eine **individuelle, leserliche und flüssige Handschrift**.
