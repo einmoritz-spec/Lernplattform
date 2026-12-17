@@ -58,6 +58,19 @@ Blattläuse sind wohl die häufigsten und lästigsten Pflanzenschädlinge überh
 
 ## Bilder
 ![Biene an der Blüte](sachunterricht/biene.svg)
+![Honigbiene (Apis mellifera) saugt mit dem Rüssel Nektar aus einer Lavendelblüte](sachunterricht/bienen/honigbiene-lavendel.webp)
+![Honigbiene (Apis mellifera) trinkt Nektar an einer Wolfsmilch-Blüte](sachunterricht/bienen/honigbiene-wolfsmilch.webp)
+![Honigbiene (Apis mellifera) auf einem Stein, den Rüssel nach unten geklappt](sachunterricht/bienen/honigbiene-stein.webp)
+![Ackerhummel (Bombus pascuorum) besucht weißen Lavendel](sachunterricht/bienen/ackerhummel-lavendel.webp)
+![Vermutlich Baumhummel (Bombus hypnorum) an weißem Lavendel – braune Brust, schwarzer Hinterleib](sachunterricht/bienen/baumhummel-lavendel.webp)
+![Hummel-Männchen (vermutlich Gartenhummel, Bombus hortorum) auf Katzenminze – erkennbar an den langen Fühlern, Männchen haben keine Pollenkörbchen](sachunterricht/bienen/hummel-maennchen-katzenminze.webp)
+![Erdhummel (Bombus terrestris oder lucorum) schläft abends an einer Flockenblumen-Knospe](sachunterricht/bienen/erdhummel-schlaf-flockenblume.webp)
+![Hummel (vermutlich Erdhummel) schläft abends an einem Grashalm](sachunterricht/bienen/hummel-schlaf-grasrispe.webp)
+![Blauschwarze Holzbiene (Xylocopa violacea) besucht Muskatellersalbei – der Pollen bleibt auf ihrem Rücken hängen](sachunterricht/bienen/blaue-holzbiene-muskatellersalbei-1.webp)
+![Blauschwarze Holzbiene (Xylocopa violacea) an Muskatellersalbei](sachunterricht/bienen/blaue-holzbiene-muskatellersalbei-2.webp)
+![Gehörnte Mauerbiene (Osmia cornuta), Paarung: oben das kleinere Männchen mit hellem Gesichtsflaum, unten das Weibchen mit den kleinen „Hörnern“ am Kopf](sachunterricht/bienen/gehoernte-mauerbiene-paarung.webp)
+![Kegelbiene (Coelioxys), Weibchen, auf Lavendel – eine Kuckucksbiene, die keinen Pollen sammelt](sachunterricht/bienen/kegelbiene-lavendel.webp)
+![Kleine schwarze Wildbiene sammelt Pollen an einer Steppenkerze (Art nicht bestimmt) – der Pollen klebt an der Bauchseite](sachunterricht/bienen/wildbiene-klein-steppenkerze.webp)
 
 ## Versuche
 ### Blüte unter der Lupe
