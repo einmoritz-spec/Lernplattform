@@ -70,6 +70,7 @@
     felder.oninput = x => {
       const f = x.target.closest("[data-feld]"); if (f) { e.felder[f.dataset.feld] = f.innerText.trim(); aendern(); return; }
       const k = x.target.closest("[data-klafki]"); if (k) { (e.klafki[k.dataset.klafki] ||= {}).text = k.innerText.trim(); aendern(); return; }
+      const zb = x.target.closest("[data-zeb]"); if (zb) { (e.zielebenen ||= {})[zb.dataset.zeb] = zb.innerText.trim(); aendern(); return; }
       const li = x.target.closest("[data-li]"); if (li) { const [id, i] = li.dataset.li.split("|"); liste(e, id)[+i] = li.innerText.trim(); if (id === "lernziele") { const r = li.parentElement.querySelector(".pl-lz-r"); if (r) r.innerHTML = window.ZielWerkstatt.ring(li.innerText, fach); } aendern(); }
     };
     felder.onkeydown = x => {
@@ -92,7 +93,7 @@
       else if ((b = nimm("stneu"))) { stundeAnlegen(e); aendern(true); }
       else if ((b = nimm("zwl"))) {
         const i = +b.dataset.zwl, l = liste(e, "lernziele"), lm = ((e.listenMeta ||= {}).lernziele ||= []);
-        window.ZielWerkstatt.oeffnen({ titel: `Lernziel ${i + 1}`, text: l[i], meta: lm[i], fach, td, speichern: (txt, m) => { l[i] = txt; lm[i] = m; aendern(true); } });
+        window.ZielWerkstatt.oeffnen({ titel: `Lernziel ${i + 1}`, text: l[i], meta: lm[i], fach, td, klasse: e.klasse, speichern: (txt, m) => { l[i] = txt; lm[i] = m; aendern(true); } });
       }
       else if ((b = nimm("sthoch")) && +b.dataset.sthoch > 0) { const i = +b.dataset.sthoch; [e.stunden[i - 1], e.stunden[i]] = [e.stunden[i], e.stunden[i - 1]]; aendern(true); }
       else if ((b = nimm("strunter")) && +b.dataset.strunter < e.stunden.length - 1) { const i = +b.dataset.strunter; [e.stunden[i + 1], e.stunden[i]] = [e.stunden[i], e.stunden[i + 1]]; aendern(true); }
@@ -115,6 +116,7 @@
     if (f.art === "klafki") return Object.values(e.klafki).some(k => k.ok || k.text);
     if (f.art === "kompetenzen") return e.kompetenzen.length > 0 || !!e.felder[f.id];
     if (f.art === "liste") return (e.listen?.[f.id] || []).some(Boolean);
+    if (f.art === "zielebenen") return Object.values(e.zielebenen || {}).some(Boolean);
     if (f.art === "stunden") return e.stunden.length > 0;
     if (f.art === "module") return e.module.length > 0;
     return !!e.felder[f.id];
@@ -142,7 +144,9 @@
           ${vor.map(id => `<button class="pl-e-chip vor" data-kompvor="${id}" data-tip="Aus dem Thema übernehmen">${IC.plus}${esc(C.Z.knoten[id].k.titel)}</button>`).join("")}
           <button class="pl-plus" data-kompneu data-tip="Kompetenz aus dem Perspektivrahmen">${IC.plus}</button></div>${frei("Kompetenzen …")}</section>`;
       }
-      case "liste": { const l = liste(e, f.id), lz = f.id === "lernziele", ZW = window.ZielWerkstatt, fach = L().themaVon(e)?.fach || e.fach; return `<section class="pl-box pl-lz">${kopf}<div class="pl-ziele">${l.map((z, i) => `<div class="pl-ziel"><span>${lz ? i + 1 : "•"}</span><div contenteditable="plaintext-only" data-li="${f.id}|${i}" data-leer="${lz ? "Die Kinder können …" : "…"}">${esc(z)}</div>${lz ? `<span class="pl-lz-r" data-r="${i}">${ZW.ring(z, fach)}</span><button class="pl-zw" data-zwl="${i}" data-tip="Lernziel-Werkstatt">${IC.zauber}</button>` : ""}</div>`).join("")}</div><button class="pl-klein" data-linew="${f.id}">${IC.plus}${f.id === "lernziele" ? "Ziel" : "Aufgabe"}</button></section>`; }
+      case "zielebenen": { const ZL = window.ZielWerkstatt.LZ.zielebenen; return `<section class="pl-box pl-zeb">${kopf}${ZL.liste.map(z => `<div class="pl-zeb-z"><span data-tip="${esc(z.name + ": " + z.def + " (Glossar, S. " + z.defSeite + ")")}">${esc(z.name)}</span>
+          <div contenteditable="plaintext-only" class="pl-frei" data-zeb="${z.id}" data-leer="${esc("z. B. " + z.bsp)}">${esc(e.zielebenen?.[z.id] || "")}</div></div>`).join("")}</section>`; }
+      case "liste": { const l = liste(e, f.id), lz = f.id === "lernziele", ZW = window.ZielWerkstatt, fach = L().themaVon(e)?.fach || e.fach, lm = e.listenMeta?.lernziele || []; return `<section class="pl-box pl-lz">${kopf}<div class="pl-ziele">${l.map((z, i) => `<div class="pl-ziel"><span>${lz ? i + 1 : "•"}</span><div contenteditable="plaintext-only" data-li="${f.id}|${i}" data-leer="${lz ? (fach === "sachunterricht" || fach === "schulgarten" ? "Die Kinder kennen/verstehen/können …" : "Die Kinder können …") : "…"}">${esc(z)}</div>${lz ? `<span class="pl-lz-r" data-r="${i}">${ZW.ring(z, fach)}</span><button class="pl-zw" data-zwl="${i}" data-tip="Lernziel-Werkstatt">${IC.zauber}</button>` : ""}</div>`).join("")}</div><div class="pl-lz-fuss"><button class="pl-klein" data-linew="${f.id}">${IC.plus}${f.id === "lernziele" ? "Ziel" : "Aufgabe"}</button>${lz ? ZW.abdeckung(l.map((z, i) => ({ text: z, meta: lm[i] })), fach) : ""}</div></section>`; }
       case "stunden": return `<section class="pl-box">${kopf}${stunden.length ? `<div class="pl-e-st">${stunden.map((p, i) => {
           const tt = L().themaVon(p), ref = L().reflektiert(p);
           return `<div class="z"><span class="nr">${i + 1}</span><a href="#/gestalten/planung/${p.id}"><b>${esc(p.titel || tt?.titel || "Stunde " + (i + 1))}</b><small>${esc(p.ziele.find(Boolean) || "")}</small></a>
@@ -202,6 +206,7 @@
         case "klafki": { const z = G.klafki.fragen.filter(q => e.klafki[q.id]?.text); return z.length ? `<dl class="pl-u-dl">${z.map(q => `<dt>${esc(q.name)}</dt><dd>${esc(e.klafki[q.id].text)}</dd>`).join("")}</dl>` : ""; }
         case "kompetenzen": return (e.kompetenzen.length ? `<ul class="pl-u-bezug">${e.kompetenzen.map(id => C.Z.knoten[id]).filter(Boolean).map(r => `<li><i>PR</i> ${esc(r.k.titel)}</li>`).join("")}</ul>` : "") + (e.felder.kompetenzen ? absaetze(e.felder.kompetenzen) : "");
         case "liste": { const l = (e.listen?.[f.id] || []).filter(Boolean); return l.length ? `<ul>${l.map(s => `<li>${esc(s)}</li>`).join("")}</ul>` : ""; }
+        case "zielebenen": { const z = (window.ZielWerkstatt.LZ?.zielebenen?.liste || []).filter(x => e.zielebenen?.[x.id]); return z.length ? `<dl class="pl-u-dl">${z.map(x => `<dt>${esc(x.name)}</dt><dd>${esc(e.zielebenen[x.id])}</dd>`).join("")}</dl>` : ""; }
         case "stunden": return (stunden.length ? `<table class="pl-d-verlauf pl-u-st"><thead><tr><th>Nr.</th><th>Datum</th><th>Stunde</th><th>Lernziele</th></tr></thead><tbody>${stunden.map((p, i) => { const tt = themaVon(p); return `<tr><td>${i + 1}</td><td>${esc(datumDe(p.datum))}</td><td><b>${esc(p.titel || tt?.titel || "")}</b></td><td>${p.ziele.filter(Boolean).map(esc).join("<br>")}</td></tr>`; }).join("")}</tbody></table>` : "") + (e.felder.artikulation ? absaetze(e.felder.artikulation) : "");
         case "module": return e.module.length ? `<p>${LIT.kahlert.module.filter(m => e.module.includes(m.id)).map(m => esc(m.id + " · " + m.name)).join(" · ")}</p>` : "";
         default: return e.felder[f.id] ? absaetze(e.felder[f.id]) : "";

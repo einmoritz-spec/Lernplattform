@@ -185,7 +185,13 @@
     /* 4 Lernziele: Stundenziel, Teilziele mit Einordnung, Differenzierung und Lehrplanbezug */
     await window.ZielWerkstatt.laden();
     const ZW = window.ZielWerkstatt, zm = L().zielMeta(p);
-    const vgl = m => { const r = m?.quelle && C.Z.knoten[m.quelle.id]; return r ? Q.lehrplan(r, r.k.seite).replace(/^\(/, "(vgl. ") : ""; };
+    const vgl = m => {
+      if (!m?.quelle) return "";
+      const r = C.Z.knoten[m.quelle.id]; if (r) return Q.lehrplan(r, r.k.seite).replace(/^\(/, "(vgl. ");
+      const lk = String(m.quelle.id).startsWith("lk-") && ZW.LZ.lernkompetenzen[m.quelle.id.slice(3)]; if (!lk) return "";
+      const [land, key] = lk.lp.split("/"), plan = C.Z.lp?.[land]?.[key];
+      return plan ? Q.lehrplan({ land, key, plan }, lk.seite).replace(/^\(/, "(vgl. ") : "";
+    };
     const lz = [];
     const zielAbs = (txt, m, nrTxt) => {
       const et = ZW.etikett(m, t?.fach);
@@ -194,9 +200,18 @@
       if (m?.diff?.an) { if (m.diff.basis) out.push(punkt([run("Basis: ", { italics: true }), run(m.diff.basis)])); if (m.diff.erw) out.push(punkt([run("Erweitert: ", { italics: true }), run(m.diff.erw)])); }
       return out;
     };
-    if (p.grobziel) { lz.push(h2(`${nr + 1}.1 Stundenziel`), ...zielAbs(p.grobziel, p.grobMeta)); }
+    /* Zielebenen der Einheit (Blumberg in Tänzer et al., 2020, S. 172–174): Bildungs-, Unterrichts-, Lehrziel */
+    let u4 = 0; const h4 = s => lz.push(h2(`${nr + 1}.${++u4} ${s}`));
+    const zeb = (ZW.LZ.zielebenen?.liste || []).filter(z => ei?.zielebenen?.[z.id]);
+    if (zeb.length) {
+      h4("Ziele der Unterrichtseinheit");
+      lz.push(abs(`Die Stunde ist in die Ziele der Unterrichtseinheit eingebettet, die nach Bildungs-, Unterrichts- und Lehrziel unterschieden werden ${Q.buch("tlgus", "172–174").replace(/^\(/, "(vgl. ")}.`));
+      zeb.forEach(z => lz.push(abs([run(z.name + ": ", { bold: true }), run(ei.zielebenen[z.id])])));
+    }
+    if (p.grobziel) { h4("Stundenziel"); lz.push(...zielAbs(p.grobziel, p.grobMeta)); }
     const tz = p.ziele.map((z, i) => [z, zm[i], i]).filter(([z]) => z);
-    if (tz.length) { if (p.grobziel) lz.push(h2(`${nr + 1}.2 Teilziele`)); tz.forEach(([z, m, i]) => lz.push(...zielAbs(z, m, `TZ ${i + 1}:`))); }
+    if (tz.length) { if (p.grobziel || zeb.length) h4("Teilziele"); tz.forEach(([z, m, i]) => lz.push(...zielAbs(z, m, `TZ ${i + 1}:`))); }
+    if (p.kinderziel) { h4("Zieltransparenz für die Kinder"); lz.push(abs(`Um das Ziel für die Kinder transparent zu machen ${Q.buch("tlgus", ZW.LZ.transparenz.tlgus).replace(/^\(/, "(vgl. ")}, wird es ihnen so vorgestellt: „${p.kinderziel.replace(/[„“"]/g, "")}“`)); }
     kapitel("Lernziele", lz);
 
     /* 5 Methodische Analyse: Entscheidungen der Einheit, dann die Phasen der Stunde */

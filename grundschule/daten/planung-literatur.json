@@ -99,6 +99,13 @@
       "art": "kompetenzen"
      },
      {
+      "id": "zielebenen",
+      "name": "Ziele festlegen",
+      "art": "zielebenen",
+      "seite": "172",
+      "kap": 11
+     },
+     {
       "id": "lernziele",
       "name": "Lernziele formulieren",
       "seite": "161",

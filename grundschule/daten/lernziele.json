@@ -15,6 +15,7 @@
  "satzanfang": [
   "Die Kinder können",
   "Die Schülerinnen und Schüler können",
+  "Die Schüler*innen können",
   "Einige Kinder können"
  ],
  "mager": {
@@ -66,7 +67,8 @@
      "benennen",
      "aufzählen",
      "beschreiben",
-     "zuordnen"
+     "zuordnen",
+     "wiedergeben"
     ]
    },
    {
@@ -80,7 +82,11 @@
      "begründen",
      "vergleichen",
      "ordnen",
-     "Zusammenhänge darstellen"
+     "Zusammenhänge darstellen",
+     "erläutern",
+     "unterscheiden",
+     "Zusammenhänge erkennen",
+     "erkennen"
     ]
    },
    {
@@ -96,7 +102,18 @@
      "dokumentieren",
      "herstellen",
      "bauen",
-     "zeichnen"
+     "zeichnen",
+     "anwenden",
+     "nutzen",
+     "erstellen",
+     "gestalten",
+     "umgehen",
+     "sammeln",
+     "bestimmen",
+     "experimentieren",
+     "erkunden",
+     "darstellen",
+     "präsentieren"
     ]
    },
    {
@@ -107,7 +124,11 @@
     "verbenIntern": [
      "äußern",
      "sich hineinversetzen",
-     "Achtung zeigen"
+     "Achtung zeigen",
+     "empfinden",
+     "wertschätzen",
+     "genießen",
+     "Freude empfinden"
     ]
    },
    {
@@ -119,7 +140,10 @@
      "wollen",
      "sich beteiligen",
      "Fragen stellen",
-     "sich einsetzen"
+     "sich einsetzen",
+     "Interesse zeigen",
+     "bereit sein",
+     "sich engagieren"
     ]
    },
    {
@@ -131,7 +155,11 @@
      "beurteilen",
      "bewerten",
      "entscheiden",
-     "Stellung nehmen"
+     "Stellung nehmen",
+     "abwägen",
+     "prüfen",
+     "reflektieren",
+     "Position beziehen"
     ]
    },
    {
@@ -144,7 +172,11 @@
      "umsetzen",
      "anwenden",
      "pflegen",
-     "schützen"
+     "schützen",
+     "Verantwortung übernehmen",
+     "sich verhalten",
+     "einhalten",
+     "mitgestalten"
     ]
    }
   ]
@@ -194,7 +226,7 @@
  "ab": {
   "mathe": {
    "lp": "kmk/mathe",
-   "seite": "10",
+   "seite": "9",
    "liste": [
     {
      "id": "I",
@@ -215,7 +247,7 @@
   },
   "deutsch": {
    "lp": "kmk/deutsch",
-   "seite": "11",
+   "seite": "10",
    "liste": [
     {
      "id": "I",
@@ -375,7 +407,7 @@
  "kompetenzbereiche": {
   "mathe": {
    "lp": "kmk/mathe",
-   "seite": "11",
+   "seite": "9",
    "liste": [
     "Mathematisch argumentieren",
     "Probleme mathematisch lösen",
@@ -387,7 +419,7 @@
   },
   "deutsch": {
    "lp": "kmk/deutsch",
-   "seite": "10",
+   "seite": "9",
    "liste": [
     "Sprechen und Zuhören",
     "Schreiben",
@@ -505,5 +537,642 @@
    "beurteilen",
    "handeln"
   ]
+ },
+ "faecher": {
+  "mathe": {
+   "form": "k",
+   "pruef": "op"
+  },
+  "deutsch": {
+   "form": "k",
+   "pruef": "op"
+  },
+  "sachunterricht": {
+   "form": "i",
+   "pruef": "faktor"
+  },
+  "schulgarten": {
+   "form": "i",
+   "pruef": "faktor"
+  },
+  "werken": {
+   "form": "k",
+   "pruef": "op"
+  }
+ },
+ "satzform": {
+  "k": {
+   "name": "können …",
+   "tip": "Wie in den Thüringer Lehrplänen: „Die Schülerinnen und Schüler können … + Infinitiv“"
+  },
+  "i": {
+   "name": "Indikativ",
+   "tip": "Wie bei Blumberg (Tänzer et al., 2020, S. 173): „Die Schüler*innen kennen …, verstehen …, wollen …“",
+   "seite": "173"
+  }
+ },
+ "thModell": {
+  "liste": [
+   [
+    "sach",
+    "Sachkompetenz"
+   ],
+   [
+    "methode",
+    "Methodenkompetenz"
+   ],
+   [
+    "selbst",
+    "Selbstkompetenz"
+   ],
+   [
+    "sozial",
+    "Sozialkompetenz"
+   ]
+  ],
+  "tip": "Thüringer Kompetenzmodell: Lernkompetenz verzahnt Sach-, Methoden-, Selbst- und Sozialkompetenz",
+  "lp": {
+   "mathe": [
+    "th/mathe",
+    "6"
+   ],
+   "deutsch": [
+    "th/deutsch",
+    "7"
+   ],
+   "sachunterricht": [
+    "th/sachunterricht",
+    "7"
+   ],
+   "schulgarten": [
+    "th/schulgarten",
+    "6"
+   ],
+   "werken": [
+    "th/werken",
+    "6"
+   ]
+  }
+ },
+ "querschnitt": {
+  "liste": [
+   [
+    "DS",
+    "Durchgängige Sprachbildung"
+   ],
+   [
+    "MB",
+    "Medienbildung"
+   ],
+   [
+    "DB",
+    "Demokratiebildung"
+   ],
+   [
+    "KB",
+    "Kulturelle Bildung"
+   ],
+   [
+    "BO",
+    "Berufliche und arbeitsweltliche Orientierung"
+   ],
+   [
+    "BNE",
+    "Bildung für nachhaltige Entwicklung"
+   ]
+  ],
+  "lp": {
+   "mathe": [
+    "th/mathe",
+    "10"
+   ],
+   "deutsch": [
+    "th/deutsch",
+    "10"
+   ],
+   "sachunterricht": [
+    "th/sachunterricht",
+    "10"
+   ],
+   "schulgarten": [
+    "th/schulgarten",
+    "7"
+   ],
+   "werken": [
+    "th/werken",
+    "8"
+   ]
+  }
+ },
+ "mathe": {
+  "leitideen": {
+   "lp": "th/mathe",
+   "seite": "7",
+   "liste": [
+    "Zahl und Operation",
+    "Muster, Strukturen und funktionaler Zusammenhang",
+    "Größen und Messen",
+    "Raum und Form",
+    "Daten und Zufall"
+   ]
+  },
+  "pk": {
+   "lp": "th/mathe",
+   "hinweis": "Prozessbezogene mathematische Kompetenzen, Verben aus den Kompetenzbeschreibungen des Thüringer Lehrplans",
+   "liste": [
+    {
+     "name": "Mathematisch argumentieren",
+     "kurz": "Argumentieren",
+     "seite": "8",
+     "verben": [
+      "hinterfragen",
+      "prüfen",
+      "Vermutungen aufstellen",
+      "Begründungen formulieren",
+      "Begründungen nachvollziehen"
+     ]
+    },
+    {
+     "name": "Mathematisch kommunizieren",
+     "kurz": "Kommunizieren",
+     "seite": "8",
+     "verben": [
+      "beschreiben",
+      "erklären",
+      "erläutern",
+      "nachvollziehen",
+      "weiterentwickeln"
+     ]
+    },
+    {
+     "name": "Probleme mathematisch lösen",
+     "kurz": "Problemlösen",
+     "seite": "8",
+     "verben": [
+      "Lösungsideen entwickeln",
+      "Lösungsstrategien entwickeln",
+      "heuristische Hilfsmittel nutzen",
+      "Vorgehensweisen überdenken",
+      "anpassen"
+     ]
+    },
+    {
+     "name": "Mathematisch modellieren",
+     "kurz": "Modellieren",
+     "seite": "9",
+     "verben": [
+      "Informationen entnehmen",
+      "übersetzen",
+      "interpretieren",
+      "Sachaufgaben formulieren"
+     ]
+    },
+    {
+     "name": "Mathematisch darstellen",
+     "kurz": "Darstellen",
+     "seite": "9",
+     "verben": [
+      "Darstellungsformen auswählen",
+      "Darstellungsformen nutzen",
+      "übertragen",
+      "vergleichen",
+      "bewerten"
+     ]
+    },
+    {
+     "name": "Mit mathematischen Objekten und Werkzeugen arbeiten",
+     "kurz": "Objekte und Werkzeuge",
+     "seite": "9",
+     "verben": [
+      "Fachbegriffe verwenden",
+      "Zeichen verwenden",
+      "verwenden"
+     ]
+    }
+   ]
+  },
+  "fachwortschatz": {
+   "lp": "th/mathe",
+   "seite": "10",
+   "tip": "Der aktiv zu gebrauchende Fachwortschatz ist im Lehrplan zu jedem Inhalt ausgewiesen"
+  }
+ },
+ "deutsch": {
+  "kb": {
+   "lp": "th/deutsch",
+   "seite": "9",
+   "gruppen": [
+    {
+     "name": "prozessbezogen",
+     "liste": [
+      "Sprechen",
+      "Zuhören",
+      "Schreiben",
+      "Lesen"
+     ]
+    },
+    {
+     "name": "domänenspezifisch",
+     "liste": [
+      "Sich mit Texten und anderen Medien auseinandersetzen",
+      "Sprache und Sprachgebrauch untersuchen"
+     ]
+    }
+   ]
+  }
+ },
+ "sachunterricht": {
+  "lbue": {
+   "lp": "th/sachunterricht",
+   "seite": "9",
+   "tip": "Lernbereichsübergreifende Kompetenzen (orientiert an den Denk-, Arbeits- und Handlungsweisen des Perspektivrahmens)",
+   "liste": [
+    "Sachen wahrnehmen und ihnen interessiert begegnen",
+    "Aufgaben- und Problemstellungen eigenständig und gemeinsam erarbeiten",
+    "Zusammenhänge erkennen und verstehen",
+    "Wahrnehmungen, Erfahrungen und Erkenntnisse prüfen, bewerten und reflektieren",
+    "Prozesse und Ergebnisse darstellen, präsentieren und austauschen",
+    "Positionen einnehmen und sachbezogen argumentieren",
+    "Erkenntnisse umsetzen und in der Welt handeln"
+   ]
+  }
+ },
+ "schulgarten": {
+  "operatoren": {
+   "lp": "th/schulgarten",
+   "seite": "6",
+   "tip": "Fachspezifische Operatoren für Lernziele im Fach Schulgarten – mit (meta-)kognitiven, psychomotorischen und affektiven Komponenten, kurz- oder langfristig überprüfbar",
+   "gruppen": [
+    {
+     "name": "kognitiv",
+     "verben": [
+      [
+       "wissen",
+       "wissen"
+      ],
+      [
+       "kennen",
+       "wissen"
+      ],
+      [
+       "nennen",
+       "wissen"
+      ],
+      [
+       "nachvollziehen",
+       "verstehen"
+      ],
+      [
+       "beschreiben",
+       "wissen"
+      ],
+      [
+       "recherchieren",
+       "koennen"
+      ],
+      [
+       "verstehen",
+       "verstehen"
+      ],
+      [
+       "erkennen",
+       "verstehen"
+      ],
+      [
+       "begreifen",
+       "verstehen"
+      ],
+      [
+       "analysieren",
+       "verstehen"
+      ],
+      [
+       "bewerten",
+       "urteilen"
+      ],
+      [
+       "argumentieren",
+       "urteilen"
+      ],
+      [
+       "begründen",
+       "urteilen"
+      ],
+      [
+       "reflektieren",
+       "urteilen"
+      ]
+     ]
+    },
+    {
+     "name": "handlungsorientiert",
+     "verben": [
+      [
+       "fähig sein",
+       "koennen"
+      ],
+      [
+       "handeln",
+       "handeln"
+      ],
+      [
+       "tun",
+       "handeln"
+      ],
+      [
+       "gestalten",
+       "koennen"
+      ],
+      [
+       "umsetzen",
+       "handeln"
+      ],
+      [
+       "anwenden",
+       "koennen"
+      ]
+     ]
+    },
+    {
+     "name": "motivational-volitional",
+     "verben": [
+      [
+       "wollen",
+       "wollen"
+      ],
+      [
+       "Interesse zeigen",
+       "wollen"
+      ],
+      [
+       "bereit sein",
+       "wollen"
+      ],
+      [
+       "sich engagieren",
+       "wollen"
+      ],
+      [
+       "entscheiden",
+       "urteilen"
+      ]
+     ]
+    },
+    {
+     "name": "affektiv",
+     "verben": [
+      [
+       "Freude empfinden",
+       "empfinden"
+      ],
+      [
+       "Stolz zeigen",
+       "empfinden"
+      ],
+      [
+       "Verantwortung übernehmen",
+       "handeln"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "werken": {
+  "daw": {
+   "lp": "th/werken",
+   "seite": "6",
+   "tip": "Technische Denk- und Arbeitsweisen",
+   "gruppen": [
+    {
+     "name": "Werkstoffe",
+     "liste": [
+      [
+       "erkunden",
+       "Erkunden und Erproben von Werkmaterialien"
+      ],
+      [
+       "planen",
+       "Planen von Werkaufgaben"
+      ],
+      [
+       "ausfuehren",
+       "Ausführen von Werkaufgaben"
+      ],
+      [
+       "praesentieren",
+       "Präsentieren, Beurteilen und Bewerten von Werkergebnissen"
+      ]
+     ]
+    },
+    {
+     "name": "Technik",
+     "liste": [
+      [
+       "erkundenT",
+       "Erkunden und Erproben technischer Objekte"
+      ],
+      [
+       "konstruieren",
+       "Konstruieren und Montieren von Modellen"
+      ],
+      [
+       "praesentierenT",
+       "Präsentieren, Beurteilen und Bewerten von Modellen"
+      ]
+     ]
+    }
+   ]
+  },
+  "taetigkeiten": {
+   "lp": "th/werken",
+   "seite": "7",
+   "liste": [
+    "beobachten",
+    "experimentieren",
+    "skizzieren",
+    "Orientierungshilfen nutzen",
+    "Werkzeuge sachgemäß gebrauchen",
+    "Fachbegriffe anwenden",
+    "prüfen und korrigieren",
+    "kriteriengeleitet reflektieren",
+    "auf Nachhaltigkeit bewerten",
+    "präsentieren"
+   ]
+  }
+ },
+ "lernkompetenzen": {
+  "mathe": {
+   "lp": "th/mathe",
+   "seite": "6",
+   "gruppen": [
+    {
+     "t": "Methodenkompetenz – effizient lernen",
+     "th": [
+      "methode"
+     ],
+     "l": [
+      "mathematische Aufgabenstellungen sachgerecht analysieren",
+      "Arbeitsschritte und Lösungsstrategien planen und umsetzen",
+      "Ergebnisse und Lösungswege beim Bearbeiten mathematischer Aufgaben angemessen darstellen",
+      "lösungsunterstützend die handelnde, bildhafte und symbolische Darstellungsebene auswählen und nutzen sowie Darstellungswechsel vornehmen",
+      "Lern-, Veranschaulichungs- und Arbeitsmittel sachgerecht auswählen und gebrauchen (z. B. Mess- und Zeichengeräte, Apps)",
+      "Informationen aus Bildern, Darstellungen und Texten von Print- und digitalen Medien zielgerichtet beschaffen, entnehmen und nutzen sowie Informationen und Daten selbst erheben und aufbereiten",
+      "Arbeitsergebnisse und Lösungswege nach vereinbarten Regeln und Kriterien (z. B. Verständlichkeit, Anschaulichkeit) präsentieren"
+     ]
+    },
+    {
+     "t": "Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen",
+     "th": [
+      "selbst",
+      "sozial"
+     ],
+     "l": [
+      "sich zielstrebig Lern- und Verhaltensziele setzen und diese ausdauernd erfüllen",
+      "eigene Lernfortschritte bezogen auf das Lernergebnis und den Lernprozess sowie das eigene Verhalten einschätzen (wie Richtigkeit, Effektivität des Vorgehens, Selbstständigkeit, Sorgfalt, Zielstrebigkeit, Anstrengungsbereitschaft, Fleiß, Disziplin, Mitarbeit, Kooperation)",
+      "das Lernergebnis und den Lernprozess ggf. korrigieren, dabei die Notwendigkeit des Fragens einschätzen und Fragen angemessen formulieren",
+      "eigene Vorgehensweisen vorausschauend zu einer Aufgabenbearbeitung beschreiben und auf andere Vorschläge eingehen",
+      "sachgerecht, sorgfältig und unter Beachtung der vorgesehenen Lernzeit arbeiten",
+      "mit Konflikten und Kritik umgehen (wie Lösungswege und Vorgehensweisen von anderen akzeptieren oder konstruktiv hinterfragen, eigene Lösungen begründen, Kritik annehmen sowie einen Konsens finden)",
+      "mathematische Aufgaben in kooperativen Arbeitsformen lösen, dabei Regeln und Vereinbarungen einhalten (wie zuhören, andere aussprechen lassen, eine eigene Meinung äußern) und Verantwortung für den gemeinsamen Arbeitsprozess übernehmen",
+      "Lösungsimpulse geben und annehmen",
+      "die erreichten Ergebnisse und Wege gemeinsamer Arbeitsprozesse sowie die eigene Leistung bzw. die Leistung des Einzelnen in der Gruppe ein- und wertschätzen"
+     ]
+    }
+   ]
+  },
+  "deutsch": {
+   "lp": "th/deutsch",
+   "seite": "7",
+   "gruppen": [
+    {
+     "t": "Methodenkompetenz – effizient lernen",
+     "th": [
+      "methode"
+     ],
+     "l": [
+      "Lerntechniken und -strategien anwenden",
+      "Arbeitsschritte planen und umsetzen",
+      "Techniken der Informationsbeschaffung, -bearbeitung und -auswertung analog und digital nutzen",
+      "Gedächtnis stützende Techniken anwenden",
+      "Fragen stellen",
+      "Verfahren erproben",
+      "Entscheidungen begründen",
+      "Lernergebnisse verständlich, aufgaben- und adressatenadäquat präsentieren (mündlich, schriftlich und medial unterstützt)",
+      "Kommunikationstechniken und -strategien situationsadäquat anwenden",
+      "sprachliches Vorwissen und ihr Weltwissen einbeziehen und nutzen"
+     ]
+    },
+    {
+     "t": "Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen",
+     "th": [
+      "selbst",
+      "sozial"
+     ],
+     "l": [
+      "sich selbst Arbeits- und Verhaltensziele setzen",
+      "zielstrebig sowie ausdauernd lernen und arbeiten",
+      "sorgfältig arbeiten",
+      "eigene Fortschritte und Potentiale erkennen",
+      "Hinweise aufgreifen und umsetzen",
+      "mit anderen gemeinsam arbeiten",
+      "Regeln und Vereinbarungen einhalten",
+      "Verantwortung für den gemeinsamen Lernprozess übernehmen",
+      "partner- und situationsgerecht arbeiten",
+      "Emotionen sprachlich und nicht sprachlich situationsangemessen verstehen und äußern",
+      "mit Konflikten angemessen umgehen",
+      "sich selbst und die eigene Arbeit kontrollieren und einschätzen"
+     ]
+    }
+   ]
+  },
+  "werken": {
+   "lp": "th/werken",
+   "seite": "7",
+   "gruppen": [
+    {
+     "t": "Selbst- und Sozialkompetenz",
+     "th": [
+      "selbst",
+      "sozial"
+     ],
+     "l": [
+      "sich interessiert und nachhaltig mit technischen Sachverhalten auseinandersetzen",
+      "eigene Ideen und Meinungen entwickeln und vertreten",
+      "die Arbeitsaufgaben sorgfältig ausführen und die vorgegebene Zeit einhalten",
+      "sparsam und verantwortungsbewusst mit Material umgehen",
+      "die Werkraumordnung und Regeln zur Arbeitssicherheit anerkennen und bewusst auf ihre Einhaltung achten",
+      "sicherheitsrelevant mit den Werkzeugen und Maschinen umgehen",
+      "auf Ordnung und Sauberkeit am Arbeitsplatz achten",
+      "in kooperativen Arbeitsformen Verantwortung für den gemeinsamen Lern- und Arbeitsprozess übernehmen",
+      "sich mit den eigenen Ideen und den Ideen anderer Schülerinnen und Schüler kritisch auseinandersetzen und Lösungsansätze wertschätzend anerkennen",
+      "den eigenen Lernweg und Lernfortschritt produktbezogen (Werkobjekt, Modell) und prozessbezogen (Ausführen von Arbeitsgängen, Montagetechniken) reflektieren und bewerten",
+      "ihr Arbeits- und Sozialverhalten reflektieren und bewerten"
+     ]
+    }
+   ]
+  },
+  "schulgarten": {
+   "lp": "th/schulgarten",
+   "seite": "9",
+   "gruppen": [
+    {
+     "t": "Gestaltungskompetenz (BNE)",
+     "th": [
+      "selbst",
+      "sozial"
+     ],
+     "qa": [
+      "BNE"
+     ],
+     "l": [
+      "vorausschauend denken und handeln",
+      "gemeinsam mit anderen planen und handeln",
+      "Zielkonflikte bei der Reflexion über Handlungsstrategien berücksichtigen",
+      "sich und andere motivieren, aktiv zu werden"
+     ]
+    }
+   ]
+  }
+ },
+ "zielebenen": {
+  "seite": "172",
+  "liste": [
+   {
+    "id": "bildung",
+    "name": "Bildungsziel",
+    "defSeite": "328",
+    "def": "legt im Verständnis des didaktischen Planungsmodells einen sachunterrichtsdidaktisch bestimmten Bildungsinhalt für die Entwicklung eines eigenverantwortlichen Selbst- und Weltverhältnisses der Schüler*innen aus. Damit ist es Leitlinie und Kriterium für die Planung und Durchführung einer Unterrichtseinheit.",
+    "bspSeite": "173",
+    "bsp": "Die Schüler*innen erkennen und verstehen die Bedeutung der Luft und der Luftqualität für ihr eigenes Leben sowie für die Existenz aller Lebewesen und setzen sich (deshalb) für die Reinhaltung der Luft ein."
+   },
+   {
+    "id": "unterricht",
+    "name": "Unterrichtsziel",
+    "defSeite": "332",
+    "def": "schließt als Lehr-Lernziel sowohl die Lehrenden- als auch Lernendenperspektive mit ein. Hauptverantwortlich für seine Festlegung ist die unterrichtende Lehrperson, wobei die Schüler*innenperspektive miteinbezogen werden sollte.",
+    "bspSeite": "173",
+    "bsp": "Die Schüler*innen erarbeiten sich gemeinsam eine Grundlage zum Verstehen der Bedeutung und der Eigenschaften der Luft sowie Maßnahmen zu ihrer Reinhaltung im Alltag und in der Umgebung."
+   },
+   {
+    "id": "lehr",
+    "name": "Lehrziel",
+    "defSeite": "329",
+    "def": "von der Lehrperson gesetztes und formuliertes Ziel, mit dem die Lehrperson ihre Lehrabsicht, ihren qualitativen und quantitativen Zielanspruch ihrer Lehrtätigkeit ausdrückt.",
+    "bspSeite": "174",
+    "bsp": "Die Lehrperson lenkt stets den Blick der Schüler*innen auf verantwortungsbewusstes Verhalten, Schadstoffe in der Luft zu vermeiden oder zu reduzieren."
+   }
+  ]
+ },
+ "transparenz": {
+  "lp": "th/sachunterricht",
+  "seite": "8",
+  "lpText": "Ziele transparent machen",
+  "tlgus": "177",
+  "tip": "Zieltransparenz: Beteiligung der Schüler*innen an der Zielfestlegung erhöht die Transparenz und fördert die Aufgabenorientierung (Blumberg, S. 177); Thüringer Lehrplan HSK: „Ziele transparent machen“"
+ },
+ "abdeckung": {
+  "faktorSeite": "173",
+  "faktorTip": "Nicht immer sind alle Faktoren mit einem sinnvollen Lernziel für jeden Bildungsinhalt verbunden"
  }
 }
