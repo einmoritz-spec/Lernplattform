@@ -64,6 +64,18 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | mathe | rechnen-bis-100.md | 12 | 0 | 0 | 12 |
 | mathe | division.md | 11 | 0 | 0 | 11 |
 | mathe | ebene-figuren.md | 12 | 0 | 0 | 12 |
+| mathe | geld.md (Sachinfo) | 1 | 0 | 1 | 0 |
+| mathe | hohlmasse.md (Sachinfo) | 1 | 0 | 1 | 0 |
+| mathe | einmaleins.md | 13 | 0 | 0 | 13 |
+| mathe | geld.md / zuordnungen.md (Fachlich genauer) | 2 | 2 | 0 | 0 |
+| mathe | zuordnungen.md (Sachinfo, Satzteil) | 1 | 0 | 0 | 1 |
+| mathe | einmaleins.md | 0 | 0 | 0 | 0 |
+| mathe | geld.md | 13 | 0 | 0 | 13 |
+| mathe | hohlmasse.md | 12 | 0 | 0 | 12 |
+| mathe | koerper.md | 15 | 0 | 0 | 15 |
+| mathe | orientierung-raum.md | 14 | 0 | 0 | 14 |
+| mathe | zahlen-bis-20.md | 15 | 0 | 0 | 15 |
+| mathe | zuordnungen.md | 11 | 0 | 0 | 11 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -557,3 +569,129 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Spiele und Methoden: - **Wer bin ich?** Formen anhand ihrer Eigenschaften erraten.
 - Differenzierung: - **Fordern:** Vierecke systematisch ordnen, Eigenschaften begründen („Ist jedes Quadrat ein Rechteck?“).
 - Differenzierung: - **Hinweis:** Drehung und Lage variieren (Quadrat auf der Ecke), damit die Formen unabhängig von der Position erkannt werden.
+
+### mathe/geld.md (Sachinfo)
+
+- Sachinfo „Geld als Lernfeld“ (ersetzt; gestrichen: „erste Größe“, „seit 2019 … gesetzliches Zahlungsmittel“, „1 € = 100 ct als Anwendungsfall des Stellenwertsystems“): Geld verbindet Zahlen, Größen und Alltag; für viele Kinder ist es die erste **Größe**, mit der sie rechnen. Es gibt **8 Münzen** (1, 2, 5, 10, 20, 50 Cent, 1 €, 2 €) und **7 Scheine** (5, 10, 20, 50, 100, 200, 500 €; der 500-€-Schein wird seit 2019 nicht mehr ausgegeben, bleibt aber gesetzliches Zahlungsmittel). Kinder lernen sie und ihre Wertigkeit kennen. Die Umrechnung **1 € = 100 ct** ist ein Anwendungsfall des Stellenwertsystems.
+
+### mathe/hohlmasse.md (Sachinfo)
+
+- Sachinfo (ersetzt; gestrichen: „Fassungsvermögen, Rauminhalt von Flüssigkeiten und Gefäßen“, „ein Würfel mit 10 cm Kantenlänge“): Hohlmaße beschreiben, **wie viel in ein Gefäß hineinpasst** (Fassungsvermögen, Rauminhalt von Flüssigkeiten und Gefäßen). Die Einheiten sind **Liter (l)** und **Milliliter (ml)**: 1 l = 1 000 ml. Außerdem gilt 1 l = 1 dm³ (ein Würfel mit 10 cm Kantenlänge).
+
+### mathe/einmaleins.md
+
+- Sachinfo / Muster an der Hundertertafel: Wenn man die Reihen in der Hundertertafel farbig markiert, entstehen **Muster**: Die 5er-Reihe bildet zwei Spalten, die 10er-Reihe eine Spalte, die 9er-Reihe (bis 81) eine Schrägreihe. Die Quersummen der Zahlen der 9er-Reihe bis 90 ergeben immer 9.
+- Typische Fehler / Weitere: - Malaufgaben werden mit Plusaufgaben verwechselt (3 · 5 = 8).
+- Typische Fehler / Weitere: - 0 · n wird als n gerechnet.
+- Typische Fehler / Weitere: - Reihen werden nur „heruntergesagt“, einzelne Aufgaben können nicht gezielt abgerufen werden.
+- Unterrichtsideen / Weitere Ideen: - **Einmaleins-Plakat:** Jede Reihe in der Hundertertafel färben – welche Muster entstehen?
+- Unterrichtsideen / Weitere Ideen: - **Malwinkel:** Mit einem Papierwinkel am Hunderterpunktefeld Aufgaben abdecken.
+- Unterrichtsideen / Weitere Ideen: - **Eigenes Einmaleinsbuch:** Zu jeder Reihe eine Seite mit Bildern, Kernaufgaben und Ableitungen.
+- Unterrichtsideen / Weitere Ideen: - **Kopfrechen-Rituale:** Täglich fünf Aufgaben, Lieblingsreihe der Woche.
+- Spiele und Methoden: - **Würfel-Einmaleins:** Zwei Würfel, Produkt berechnen; mit zwei Zehnerwürfeln bis 100.
+- Spiele und Methoden: - **Kartenduell:** Zwei Kinder decken je eine Karte auf, wer zuerst das Produkt nennt, gewinnt beide Karten.
+- Spiele und Methoden: - **Einmaleins-Bingo:** Karte mit Ergebnissen, Aufgaben werden genannt.
+- Spiele und Methoden: - **Wer bin ich?** „Ich bin 24, ich stehe in der 3er- und in der 4er-Reihe.“ Zahlen erraten.
+- Differenzierung: - **Hilfen:** Einmaleins-Tafel und Punktefeld als Nachschlagehilfe; Malaufgaben mit Material legen.
+
+### mathe/zuordnungen.md (Sachinfo, Satzteil)
+
+- Sachinfo „Nicht alles ist proportional“ (erster Teil gestrichen, Friseurbeispiel bleibt): Ein Kind ist mit 5 Jahren 1,10 m groß – mit 10 Jahren aber nicht 2,20 m: Doppelt so alt heißt nicht doppelt so groß. Auch bei Fahrpreisen mit Grundgebühr gilt keine Proportionalität.
+
+### mathe/geld.md
+
+- Sachinfo / Schreibweisen: Preise werden auf zwei Arten geschrieben: **2,50 €** (mit Komma) und **2 € 50 ct**; auch in Cent ist möglich: 3,45 € = 3 € 45 ct = 345 ct. Kinder sollten die Schreibweisen lesen und ineinander umwandeln.
+- Sachinfo / Rechnen mit Geld: - **Wechselgeld** bestimmen: Beim Herausgeben wird oft **ergänzt** – bei 3,70 € Preis und 5 € Zahlung legt man zum Preis dazu, bis 5 € erreicht sind.
+- Typische Fehler / Weitere: - Größere Münzen werden für wertvoller gehalten (die 10-Cent-Münze ist kleiner als die 5-Cent-Münze).
+- Typische Fehler / Weitere: - 3,5 € wird als 3 € 5 ct gelesen.
+- Typische Fehler / Weitere: - Beim Wechselgeld wird subtrahiert statt ergänzt und dabei verrechnet.
+- Unterrichtsideen / Weitere Ideen: - **Prospektrechnen:** Einkaufsliste mit 10 € Budget planen.
+- Unterrichtsideen / Weitere Ideen: - **Münz-Fühlspiel:** Münzen ertasten (Rand, Größe, Dicke).
+- Unterrichtsideen / Weitere Ideen: - **Flohmarkt:** Eigene Gegenstände mit Preisen anbieten, Einnahmen berechnen.
+- Unterrichtsideen / Weitere Ideen: - **Münzen-Forschung:** Bildseite, Wertseite, Land; Münzdurchreiben mit Bleistift.
+- Unterrichtsideen / Weitere Ideen: - **Geld im Wandel:** Tauschhandel, Muscheln, Münzen, Papiergeld und Karten – eine Zeitleiste.
+- Spiele und Methoden: - **Wer zuerst 5 Euro hat?** Würfeln und Münzen sammeln; immer sofort gegen die nächstgrößere Münze eintauschen.
+- Spiele und Methoden: - **Wechselgeld-Duell:** Kassenkinder geben Wechselgeld, Prüfer kontrolliert.
+- Spiele und Methoden: - **Preisraten:** Gegenstände schätzen und mit realen Preisen vergleichen.
+
+### mathe/hohlmasse.md
+
+- Sachinfo / Weitere Stützpunkte: - 1 ml ≈ 20 Tropfen (ein Tropfen ≈ 0,05 ml)
+- Sachinfo / Weitere Stützpunkte: - 5 ml ≈ Teelöffel
+- Sachinfo / Weitere Stützpunkte: - 200 ml: Trinkpäckchen; 250 ml ≈ Tasse
+- Sachinfo / Weitere Stützpunkte: - ½ l = 500 ml: kleine Wasserflasche; 1 l: Milchtüte; 10 l: Putzeimer
+- Sachinfo / Messen [[pkepkmk 1]]: Auf die **Skala** achten: Wie viele Striche entsprechen wie vielen ml? Ablesen auf Augenhöhe.
+- Typische Fehler: - Umrechnungen mit Komma: 1,5 l wird als 150 ml statt 1 500 ml umgewandelt.
+- Typische Fehler: - Messbecher werden schräg abgelesen.
+- Unterrichtsideen / Weitere Ideen: - **Litersammlung:** Verpackungen mit Mengenangaben ordnen.
+- Unterrichtsideen / Weitere Ideen: - **Rezepte:** Kochen mit Messbechern, Flüssigkeiten abmessen.
+- Unterrichtsideen / Weitere Ideen: - **Regenmesser bauen** und Regenmengen sammeln.
+- Spiele und Methoden: - **Schätzen und Messen:** Wie viel passt in den Becher? Zuerst schätzen, dann messen.
+- Spiele und Methoden: - **Zielgießen:** Eine bestimmte Menge einschenken, Abweichung messen.
+
+### mathe/koerper.md
+
+- Sachinfo / Körper und ihre Flächen, Kanten und Ecken: Kugel, Zylinder und Kegel haben **gekrümmte** Flächen und können rollen.
+- Sachinfo / Körper im Alltag: Verpackungen (Quader, Zylinder), Bälle (Kugel), Dächer (Prisma), Eistüten (Kegel). Das Suchen im Alltag macht Geometrie sichtbar. Erst Handlung, dann Beschreibung, dann Begriff: bauen, abtasten, Kantenmodelle aus Knete und Stäbchen, Abdrücke von Flächen, Netze aufschneiden.
+- Typische Fehler: - Ein Würfel wird „Quadrat“ genannt – Körper und Fläche werden verwechselt.
+- Typische Fehler: - Beim Zählen der Kanten werden welche doppelt gezählt.
+- Typische Fehler: - Die gekrümmte Fläche bei Zylinder und Kegel wird nicht als Fläche erkannt.
+- Typische Fehler: - Ein Würfel wird nicht als Quader anerkannt.
+- Unterrichtsideen / Weitere Ideen: - **Körperausstellung:** Verpackungen aus dem Alltag sammeln und sortieren.
+- Unterrichtsideen / Weitere Ideen: - **Abdrücke:** Mit Farbe oder Knete Flächen von Körpern abdrucken und zuordnen.
+- Unterrichtsideen / Weitere Ideen: - **Eigene Verpackung entwerfen:** Aus Karton eine Verpackung für ein Geschenk bauen.
+- Spiele und Methoden: - **Rollt oder rutscht?** Körper auf einer schiefen Ebene prüfen.
+- Spiele und Methoden: - **Fühlsack:** Ein Körper im Fühlsack, Kinder raten nach Fragen („Hat er Ecken?“).
+- Spiele und Methoden: - **Körper-Memory:** Körper und Name oder Abdruck.
+- Spiele und Methoden: - **Bauen nach Anweisung:** Ein Kind baut ein Bauwerk, das andere beschreibt es.
+- Differenzierung: - **Fördern:** Erst Würfel, Quader, Kugel; dann Zylinder, Pyramide, Kegel, Prisma.
+- Differenzierung: - **Fordern:** Zahl der Flächen, Kanten und Ecken systematisch vergleichen, Beziehungen entdecken (Eulerscher Polyedersatz als Ausblick), Körper aus Netzen bauen, Körper mit Einheitswürfeln ausmessen.
+
+### mathe/orientierung-raum.md
+
+- Sachinfo / Links und rechts, Pläne und Wege: Links und rechts sind für viele Kinder lange schwierig. Hilfen: Körperbezug (linke Hand), ein Armband an einem Handgelenk, Spiele mit Bewegung. Verwechslungen kommen auch dann vor, wenn das Gegenüber eine andere Sicht hat (rechts von mir ist links von dir). Der Weg führt von der Handlung (Weg gehen) über das Modell (Wege mit Spielfiguren) und das Bild (Skizze) zum Plan (Draufsicht, Symbole, Legende). Wegbeschreibungen sind zugleich Befehlsfolgen – das verbindet Raumorientierung mit informatischem Denken.
+- Typische Fehler / Weitere: - Links und rechts werden aus der Sicht des Gegenübers vertauscht.
+- Typische Fehler / Weitere: - Wegbeschreibungen vergessen Richtungswechsel.
+- Unterrichtsideen / Weitere Ideen: - **Schatzsuche im Schulhaus:** Kinder schreiben Wegbeschreibungen und folgen denen der Mitschüler.
+- Unterrichtsideen / Weitere Ideen: - **Mein Schulweg als Plan:** Skizze des eigenen Schulwegs mit wichtigen Orten.
+- Unterrichtsideen / Weitere Ideen: - **Klassenzimmer-Modell:** Klassenzimmer im Schuhkarton nachbauen; Draufsicht zeichnen.
+- Unterrichtsideen / Weitere Ideen: - **Roboter-Spiel:** Ein Kind ist der „Roboter“, das andere steuert mit Befehlen („Zwei Schritte vor, nach links drehen“).
+- Unterrichtsideen / Weitere Ideen: - **Fotos aus verschiedenen Perspektiven:** Einen Gegenstand von vorn, hinten, oben fotografieren und zuordnen.
+- Spiele und Methoden: - **Simon sagt:** „Simon sagt, tippe mit der rechten Hand an das linke Ohr.“
+- Spiele und Methoden: - **Blinde Karawane:** Ein Kind führt ein anderes mit geschlossenen Augen durch den Raum.
+- Spiele und Methoden: - **Schiffe versenken (einfach):** Koordinaten in einem Quadratgitter.
+- Spiele und Methoden: - **Pfeilkarten-Spiel:** Mit Karten (vor, rechts, links) einen Weg legen.
+- Differenzierung: - **Fördern:** Gleiche Blickrichtung zwischen Kind und Partner, später Perspektivwechsel.
+- Differenzierung: - **Fordern:** Pläne mit Koordinaten, Wegbeschreibungen für Fremde.
+
+### mathe/zahlen-bis-20.md
+
+- Sachinfo / Zahlen schreiben: Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt; bei Zahlen wie 12 oder 21 kommt es zu Zahlendrehern. Spiegelschreibung ist in Klasse 1 häufig und kein Grund zur Sorge, sollte aber beobachtet werden.
+- Typische Fehler / Weitere: - Die Zahlen 13 bis 19 werden in der Sprechweise umgekehrt notiert (31 statt 13), weil wir „drei-zehn“ sagen.
+- Typische Fehler / Weitere: - Das letzte Zahlwort wird nicht als Anzahl verstanden („Wie viele?“ – das Kind zählt erneut).
+- Unterrichtsideen / Weitere Ideen: - **Blitzblick-Rituale:** Punktebilder kurz zeigen (1–2 Sekunden), Kinder nennen die Anzahl und erklären, wie sie sie gesehen haben.
+- Unterrichtsideen / Weitere Ideen: - **Zahlenstrahl auf dem Schulhof:** Mit Kreide bis 20 aufmalen und Sprünge machen.
+- Unterrichtsideen / Weitere Ideen: - **Zahlenkarten an der Wäscheleine:** Karten von 0 bis 20 aufhängen; Kinder ordnen und finden fehlende Karten.
+- Unterrichtsideen / Weitere Ideen: - **Zahlenjagd:** Zahlen im Schulgebäude suchen und fotografieren (Raumnummer, Uhr, Kalender).
+- Unterrichtsideen / Weitere Ideen: - **Mengen schätzen:** Ein Glas mit Muggelsteinen (bis 20) – erst schätzen, dann gemeinsam strukturiert legen und bestimmen.
+- Unterrichtsideen / Weitere Ideen: - **Ziffern formen:** Ziffern aus Knete, Seil, Sand oder mit dem Finger auf den Rücken des Partners schreiben.
+- Spiele und Methoden: - **Wer hat mehr?** Zwei Kinder würfeln gleichzeitig, wer mehr hat, bekommt einen Punkt (auch mit zwei Würfeln und Zahlvergleich).
+- Spiele und Methoden: - **Zahlenfangen:** Eine Zahlenkarte wird verdeckt aufgehängt; die Klasse fragt „Ist sie größer als 10?“ – Ja/Nein, bis die Zahl erraten ist.
+- Spiele und Methoden: - **Das Zwanzigerfeld-Spiel:** Zwei Kinder legen abwechselnd 1 bis 3 Plättchen ins Feld; wer das 20. legt, gewinnt.
+- Spiele und Methoden: - **Stuhlkreis-Zählen:** Reihum zählen, bei Zahlen mit 5 oder 10 aufstehen; Variante rückwärts.
+- Differenzierung: - **Hilfen:** Zwanzigerfeld und Fünferstreifen bereitlegen; Mengen bis 5 sicher simultan erfassen lassen, bevor weitere dazukommen.
+- Differenzierung: - **Fordern:** Zahlen über 20 erkunden, Zahlenreihen mit Lücken ergänzen, „Zahl-Rätsel“ erfinden (Ich bin größer als 12 und kleiner als 15 …).
+
+### mathe/zuordnungen.md
+
+- Sachinfo / Was ist eine Zuordnung?: Viele Alltagssituationen enthalten **Zuordnungen**: Eine Zuordnung verbindet zwei Größen – jeder Anzahl Hefte ist ein Preis zugeordnet, jeder Fahrzeit eine Strecke. Sie wird als **Tabelle**, **Pfeildiagramm**, **Text** oder **Graph** dargestellt. Zuordnungen sind Vorbereitung auf die Funktionen der Sekundarstufe.
+- Sachinfo / Proportionale Zuordnungen: Bei **proportionalen Zuordnungen** gilt: Verdoppelt sich die eine Größe, verdoppelt sich auch die andere – die doppelte Menge kostet den doppelten Preis. Das Friseurangebot ist (bis 1,50 m) proportional: 1 cm mehr kostet immer 8 ct mehr.
+- Sachinfo / Proportionale Zuordnungen: In der Tabelle wird vervielfacht und geteilt. Hilfreich ist der Preis für 1 (**Einheitspreis**): Wenn 3 Hefte 6 € kosten, kostet 1 Heft 2 €, also kosten 7 Hefte 14 €. Das ist eine Vorstufe des **Dreisatzes**.
+- Typische Fehler / Weitere: - Es wird addiert statt vervielfacht (3 Hefte 6 €, 6 Hefte 9 €).
+- Typische Fehler / Weitere: - Jede Zuordnung wird für proportional gehalten.
+- Unterrichtsideen / Weitere Ideen: - **Rezepte hochrechnen:** Für 4, 8, 12 Personen Rezepte berechnen.
+- Unterrichtsideen / Weitere Ideen: - **Proportional oder nicht?** Kartensortierung mit Alltagssituationen.
+- Unterrichtsideen / Weitere Ideen: - **Graphen zeichnen:** Wachstum einer Pflanze, Wassermenge pro Zeit.
+- Unterrichtsideen / Weitere Ideen: - **Geschwindigkeit erfahren:** Mit Schritten messen: Wie weit in 10 Sekunden?
+- Spiele und Methoden: - **Zuordnungs-Memory:** Tabelle, Graph und Situation zuordnen.
+- Spiele und Methoden: - **Tabellen-Detektive:** Fehler in Tabellen finden.
