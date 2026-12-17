@@ -95,7 +95,7 @@ Für das Lesezeichen wird die Wolle, je nach Stärke, mehrlagig übereinandergel
 Das selbst gebundene Buch ist nun fertig und kann für den jeweiligen Zweck genutzt werden. Die Fotos aller Arbeitsschritte (Abb. 1–69) stehen in der Anleitung.
 
 ### Pappe beziehen
-Beim **Beziehen** wird eine Pappe mit Papier (z. B. Kleisterpapier) überzogen. Grundregeln: [[ohne Beleg]]
+Beim **Beziehen** wird eine Pappe mit Papier (z. B. Kleisterpapier) überzogen; der Lehrplan 2026 nennt fakultativ für Klassenstufe 4, die Arbeitsschritte zum Beziehen von Pappe sachgerecht auszuführen. [[lpwe26 11]] In der Buchbinde-Anleitung wird das Dekorpapier mit einem Rand von ca. 2 cm für den Umschlag zugeschnitten, die Eckenlinien etwa im 45°-Winkel mit ca. 3 mm Abstand zur Ecke; das Papier wird eingeleimt, von innen nach außen glattgestrichen, und die Randstreifen werden umgeschlagen. [[upb 8]] Die Laufrichtung muss bei Büchern parallel zum Buchrücken liegen, sonst wird der Buchblock durch die Leimfeuchte wellig. [[guvpap 5]] Weitere Grundregeln:
 - Das Bezugspapier ist an allen Seiten etwa **1,5–2 cm größer** als die Pappe (**Einschlag**).
 - **Laufrichtung** von Pappe und Papier gleich (parallel zum späteren Rücken), sonst wölbt sich die Pappe.
 - Das **Papier** (nicht die Pappe) wird gleichmäßig mit Kleister oder verdünntem Weißleim eingestrichen.
@@ -104,26 +104,16 @@ Beim **Beziehen** wird eine Pappe mit Papier (z. B. Kleisterpapier) überzogen. 
 - Innenseite mit einem **Spiegelpapier** gegenkaschieren, damit sich die Pappe nicht verzieht; unter Gewicht trocknen.
 
 ### Gelenkverbindung mit Buchbinderleinen
-Für eine **Mappe** oder einen Bucheinband werden zwei Pappen mit einem Streifen **Buchbinderleinen** verbunden. [[ohne Beleg]] Zwischen den Pappen bleibt ein Abstand (**Gelenk**, mindestens zwei- bis dreimal die Pappenstärke bzw. die Rückenbreite), damit sich die Mappe schließen lässt. Das Leinen wird mit Weißleim eingestrichen, die Pappen werden aufgelegt, das Leinen wird umgeschlagen und innen mit einem zweiten Streifen abgedeckt.
+Der Lehrplan 2026 nennt fakultativ für Klassenstufe 4, eine **Gelenkverbindung mittels Buchbinderleinen** sachgerecht herzustellen. [[lpwe26 11]] In der Buchbinde-Anleitung werden Buchrücken und beide Buchdeckel mit etwa 3–5 mm Abstand zueinander auf das Leinen gelegt. [[upb 6]] Zwischen den Pappen bleibt ein Abstand (**Gelenk**, mindestens zwei- bis dreimal die Pappenstärke bzw. die Rückenbreite), damit sich die Mappe schließen lässt. Das Leinen wird mit Weißleim eingestrichen, die Pappen werden aufgelegt, das Leinen wird umgeschlagen und innen mit einem zweiten Streifen abgedeckt.
 
 ### Leinenecken
-**Leinenecken** schützen die Ecken eines Einbands. [[ohne Beleg]] Ein Leinenquadrat wird diagonal aufgeklebt, die Spitze abgeschnitten und die Seiten werden wie beim Beziehen eingeschlagen. Danach wird das Bezugspapier so zugeschnitten, dass es die Ecken etwas überlappt.
+**Leinenecken** sachgerecht kleben nennt der Lehrplan 2026 fakultativ für Klassenstufe 4. [[lpwe26 11]] Ein Leinenquadrat wird diagonal aufgeklebt, die Spitze abgeschnitten und die Seiten werden wie beim Beziehen eingeschlagen. Danach wird das Bezugspapier so zugeschnitten, dass es die Ecken etwas überlappt.
 
 ### Werkzeuge
-Stahlmaßstab, Bleistift, Schere oder Handhebelschere, Falzbein, Pinsel, Kleister/Weißleim, Makulatur (Altpapier als Unterlage), Gewichte zum Pressen. [[ohne Beleg]]
-
-## Typische Fehler
-- Pappe statt Papier einkleistern – das Papier wirft Falten. [[ohne Beleg]]
-- Ecken nicht abschrägen – es entstehen dicke Klumpen. [[ohne Beleg]]
-- Gelenk zu schmal – die Mappe lässt sich nicht schließen. [[ohne Beleg]]
-- Laufrichtungen kreuzen – der Einband wölbt sich. [[ohne Beleg]]
+Der Lehrplan 2026 nennt als Werkzeuge Stahlmaßstab, Falzbein, Schere und Handhebelschere [[lpwe26 10]]; die Werkzeuge der Buchbinde-Anleitung stehen oben in der Tabelle.
 
 ## Bilder
 ![Mappe mit Leinengelenk und Leinenecken](werken/buchbinden.svg)
-
-## Versuche
-### Laufrichtung beim Beziehen
-Zwei Pappstreifen beziehen: einmal mit gleicher, einmal mit gekreuzter Laufrichtung. Nach dem Trocknen vergleichen. [[ohne Beleg]]
 
 ## Unterrichtsideen
 ### Aus der Anleitung
@@ -131,12 +121,6 @@ Zwei Pappstreifen beziehen: einmal mit gleicher, einmal mit gekreuzter Laufricht
 - **Sicherheit:** Vorab müssen die Sicherheitshinweise vermittelt werden, um einen sicheren Umgang mit den Werkzeugen, insbesondere mit einer Nähnadel, zu gewährleisten und das Verletzungsrisiko so gering wie möglich zu halten. Die Kinder werden aktiv in die Vorbereitung des Arbeitsbereichs einbezogen. [[upb 1, 2]]
 - **Technik erkunden und analysieren, Technik bewerten:** verschiedene Buchbindetechniken kennenlernen und traditionelle mit modernen Fertigungsmethoden vergleichen (Bezug zur historischen Perspektive); Vor- und Nachteile handgefertigter Bücher im Vergleich zu digitalen Medien wie z.B. eBook-Readern reflektieren und sich mit den Auswirkungen technischer Innovationen auf den Alltag auseinandersetzen. [[upb 1]]
 - **Vereinfachungen (Differenzierung):** Die Seiten können bereits im Voraus mit einer Schneidemaschine von der Lehrkraft zugeschnitten werden. Das spart Zeit und sorgt für exakte Kanten, besonders wenn der Umgang mit der Schere noch nicht sicher beherrscht wird. Außerdem lässt sich die Anzahl der weißen Hefte reduzieren, sodass das Buch nur halb so viele Seiten hat. Dies würde den Nähprozess deutlich verkürzen. Eine weitere Vereinfachung ist, das Dekorpapier wegzulassen und stattdessen den Buchdeckel aus Pappe direkt zu gestalten. Die Kinder könnten ihn bemalen, bekleben oder bestempeln, sodass jedes Buch eine ganz persönliche Note bekommt. [[upb 10]]
-
-### Weitere Ideen
-- **Zeichenmappe** oder **Notizbuch** mit eigenem Kleisterpapier (Projekt über mehrere Wochen). [[ohne Beleg]]
-- **Einfache Heftung** (Fadenheftung mit drei Löchern) für ein kleines Buch. [[ohne Beleg]]
-- **Besuch in einer Buchbinderei** oder Video eines Handwerksbetriebs (BO). [[ohne Beleg]]
-- **Lieblingsbuch-Schutzhülle** aus Packpapier. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Methodische Reihe legen:** Zwischenstände einer Mappe ordnen.

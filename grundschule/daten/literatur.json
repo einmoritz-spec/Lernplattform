@@ -11194,16 +11194,16 @@
     "jahr": "2026",
     "isbn": "",
     "fach": "werken",
-    "seiten": 1,
+    "seiten": 22,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://www.schulportal-thueringen.de/lehrplaene",
+    "pdf": "lehrplaene/pdf/th-werken.pdf",
     "apa": {
       "org": "Thüringer Ministerium für Bildung, Wissenschaft und Kultur",
       "zusatz": "Erprobungsfassung, Stand 13.08.2026",
       "url": "https://www.schulportal-thueringen.de/lehrplaene"
     },
-    "web": true
+    "web": false
   },
   {
     "id": "lpwe10",
@@ -11214,13 +11214,112 @@
     "jahr": "2010",
     "isbn": "",
     "fach": "werken",
-    "seiten": 1,
+    "seiten": 29,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://www.schulportal-thueringen.de/lehrplaene",
+    "pdf": "lehrplaene/pdf/th-werken-2010.pdf",
     "apa": {
       "org": "Thüringer Ministerium für Bildung, Wissenschaft und Kultur",
       "url": "https://www.schulportal-thueringen.de/lehrplaene"
+    },
+    "web": false
+  },
+  {
+    "id": "bmwenetz",
+    "kurz": "BMWE: Das deutsche Stromnetz",
+    "titel": "Das deutsche Stromnetz (Dossier Netze und Netzausbau)",
+    "autoren": "",
+    "verlag": "Bundesministerium für Wirtschaft und Energie",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/NetzeUndNetzausbau/das-deutsche-stromnetz.html",
+    "apa": {
+      "org": "Bundesministerium für Wirtschaft und Energie",
+      "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/NetzeUndNetzausbau/das-deutsche-stromnetz.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ubaee",
+    "kurz": "UBA: Indikator Anteil Erneuerbare am Bruttostromverbrauch",
+    "titel": "Indikator: Anteil Erneuerbare am Bruttostromverbrauch",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/indikator-anteil-erneuerbare-am",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "url": "https://www.umweltbundesamt.de/indikator-anteil-erneuerbare-am"
+    },
+    "web": true
+  },
+  {
+    "id": "suvast",
+    "kurz": "Suva: Stromschlag",
+    "titel": "Stromschlag: Was passiert im Körper?",
+    "autoren": "",
+    "verlag": "Suva (Schweizerische Unfallversicherungsanstalt)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.suva.ch/de-ch/ueber-uns/news-und-medien/news/arbeitssicherheit/stromschlag",
+    "apa": {
+      "org": "Suva",
+      "url": "https://www.suva.ch/de-ch/ueber-uns/news-und-medien/news/arbeitssicherheit/stromschlag",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dbstrom",
+    "kurz": "Deutsche Bahn: Vorsicht Strom!",
+    "titel": "Vorsicht Strom! (Unfallprävention an Bahnanlagen)",
+    "autoren": "",
+    "verlag": "Deutsche Bahn AG",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.deutschebahn.com/de/nachhaltigkeit/verantwortung_gesellschaft/unfallpraevention/Vorsicht-Strom--8763908",
+    "apa": {
+      "org": "Deutsche Bahn AG",
+      "url": "https://www.deutschebahn.com/de/nachhaltigkeit/verantwortung_gesellschaft/unfallpraevention/Vorsicht-Strom--8763908",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dbsich",
+    "kurz": "Deutsche Bahn: Sicher unterwegs",
+    "titel": "Sicher unterwegs (Gecheckt: Verhalten an Bahnanlagen)",
+    "autoren": "",
+    "verlag": "Deutsche Bahn AG",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.deutschebahn.com/de/gecheckt-sicher-unterwegs-1187314",
+    "apa": {
+      "org": "Deutsche Bahn AG",
+      "url": "https://www.deutschebahn.com/de/gecheckt-sicher-unterwegs-1187314",
+      "ohneJahr": true
     },
     "web": true
   }
