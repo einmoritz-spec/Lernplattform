@@ -46,7 +46,7 @@ Starke Verben sind Verben mit innerer Flexion und bilden die Vergangenheitsforme
 Da den Kindern das Perfekt als gesprochene Vergangenheit aus dem Alltag vertraut ist, sollte mit dieser Zeitstufe begonnen werden. [[gsm-2022-1 12]] Lückentextaufgaben sind ungeeignet, um das Wissen der Kinder über Präteritalformen (starker Verben) abzufragen: Im Lückentext wird bewusstes Wissen über Sprache abgefragt, Grundschulkinder können die Verbformen aber noch nicht auf dieser Ebene abrufen – es kommt häufig zu Übergeneralisierungen. Besser ist es, die Verbformen in einem sinnvollen Kontext einzusetzen und den Satz dazu selbst zu konstruieren, z. B. beim Schreiben zu Bildern oder beim freien Schreiben. [[gsm-2022-1 14]]
 
 ### Aktiv und Passiv [[gsg 48–49]]
-Im **Aktiv** sagt man, was jemand tut (*Sam repariert das Fahrrad*), im **Passiv**, was mit jemandem oder etwas gemacht wird (*Das Fahrrad wird von Sam repariert*). Das Passiv wird mit *werden* gebildet und gibt es in allen Zeitformen. In den Grundschul-Lehrplänen spielt es kaum eine Rolle. [[ohne Beleg]]
+Mit Verbformen im **Aktiv** sagt man, was eine Person oder Sache macht (*Sam repariert das Fahrrad*). Mit Verbformen im **Passiv** wird gesagt, was mit einer Person oder einer Sache gemacht wird (*Das Fahrrad wird von Sam repariert*). Das Passiv ist eine zusammengesetzte Verbform; beschreibt sie eine Handlung oder einen Vorgang, wird sie mit dem Hilfsverb *werden* gebildet. Das Passiv gibt es in allen Zeitformen.
 
 ### Auf einen Blick: Wörter, die sich verändern [[gsg 125]]
 | Wortart | Beispiele |
@@ -64,7 +64,7 @@ Im **Aktiv** sagt man, was jemand tut (*Sam repariert das Fahrrad*), im **Passiv
 | Zahladjektiv | fünf, dreifach, wenig, zahllos, viel [[gsg 124]] |
 
 ### Verben im Unterricht
-Zeitformprobe: Ein Wort ist ein Verb, wenn man es in eine andere Zeitform setzen kann (*er läuft → er lief*). Treffende Verben machen Texte lebendig (*schleichen* statt *gehen*); Wortfelder wie *sagen – flüstern, rufen, brüllen* erweitern den Ausdruck. Im Arbeitsblatt-Editor sind Verben **rot** markiert. [[ohne Beleg]]
+Wer ein Verb sucht, das treffender sagt, was man eigentlich meint, findet es im Wörterbuch unter **Sag es besser!**, z. B. *gehen* oder *bummeln, eilen, humpeln, huschen, schleichen, schlendern* und *sagen* oder *antworten, berichten, brüllen, erklären, erzählen, flehen*. [[gwb 208, 210, 213]]
 
 ## Typische Fehler
 - Falsche Präteritumformen starker Verben (*er gehte*). Kleinkinder flektieren starke Verben häufig schwach („ich bin runter gefallt“, „ich habe ausgetrinkt“); bei älteren Schulkindern und Erwachsenen herrscht zum Teil Unsicherheit über den korrekten Stammvokal („er schwomm“). Übergeneralisierungen wie beißen – bieß (Muster: bleiben – blieb) lassen darauf schließen, dass die Vergangenheitsformen assoziativ im Gedächtnis gespeichert werden. [[gsm-2022-1 12]]

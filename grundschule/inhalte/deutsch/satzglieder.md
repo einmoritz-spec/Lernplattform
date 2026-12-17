@@ -72,8 +72,6 @@ Bereits Schulanfänger können mit geeigneten Visualisierungshilfen – auch vor
 ### Proben im Unterricht
 Handlungsorientiert wird die Umstellprobe, wenn Kinder mit Wortkarten vor der Klasse selbst den Satz bilden: Das Verb bleibt stehen, die anderen probieren aus, was sich nur gemeinsam verschieben lässt („Jens und Tina“, „in den Ferien“) – wer zusammengehört, hakt sich unter. So wird ohne vorgegebene Regeln sichtbar, was ein Satzglied ist, und der Satz kann umgestellt und erweitert werden. [[gd-90 4–5]]
 
-Neben **Umstell-** und **Frageprobe** helfen die **Ersatzprobe** (ein Satzglied durch ein anderes ersetzen, Wiederholungen vermeiden), die **Weglassprobe** (Was ist unverzichtbar?) und die **Erweiterungsprobe** (Texte anschaulicher machen). Satzglieder helfen beim Schreiben (Satzanfänge variieren) und beim Setzen von Kommas. [[ohne Beleg]]
-
 ## Typische Fehler
 - **Fragen ohne Funktion:** Im traditionellen Unterricht werden Satzglieder mit vorgegebenen Fragen („Wer oder was?“, „Wen oder was?“) bestimmt und unterstrichen. Kinder verwechseln dabei leicht Wortart- und Satzgliedbestimmung (der „Tun-Wort-Test“ für Verben vs. das Prädikat) und verstehen nicht, warum eine naheliegende Frage wie „Wohin?“ nicht gelten soll; der Sinn für den eigenen Sprachgebrauch bleibt unklar. [[gd-90 4]]
 - Satzglieder werden auseinandergerissen (*Der | Igel*).

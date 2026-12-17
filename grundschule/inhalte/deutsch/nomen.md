@@ -61,7 +61,7 @@ Mit der **Frageprobe** kann man den Fall eines Nomens herausfinden. Dazu fragt m
 Der **bestimmte Artikel** (*der, die, das*) steht, wenn man eine bestimmte Person oder Sache meint, der **unbestimmte** (*ein, eine, ein*), wenn man noch nichts Genaueres sagen kann: *Zu unserem Haus gehört ein Garten. Der Garten ist klein.* Die Verneinung ist *kein, keine, kein*. Der unbestimmte Artikel hat keinen Plural – stattdessen *manche, einige, viele, alle*. Zwischen Artikel und Nomen können andere Wörter stehen, oft Adjektive (*der erste Kuss*). Bei Eigennamen, Stoffnamen und Sammelnamen fällt der Artikel oft weg. [[gsg 21]]
 
 ### Im Unterricht
-Kinder lernen Nomen **immer mit Artikel**. Für Kinder mit anderer Herkunftssprache ist der Artikel besonders schwer, weil es ihn in vielen Sprachen nicht oder anders gibt – Fehler sind hier Entwicklungsschritte. Farbige Artikelkarten und Sammelplakate helfen beim Merken. Im Arbeitsblatt-Editor sind Nomen **blau**, Artikel **hellblau** markiert. [[ohne Beleg]]
+Gerade Kinder mit Deutsch als Zweitsprache sollten zu einem Nomen immer auch den **Artikel** lernen, denn er zeigt (im Nominativ) das grammatische Geschlecht an. Ist das Genus noch unsicher, entstehen leicht auch Kasusfehler (*die Stift* statt *der Stift*). [[gd-90 18–19]]
 
 ## Typische Fehler
 - Abstrakte Nomen werden nicht erkannt.

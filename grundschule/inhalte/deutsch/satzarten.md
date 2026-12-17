@@ -37,9 +37,6 @@ Er drückt **Verwunderung und Bewunderung** aus und endet **immer mit Ausrufezei
 | **Aufforderungssatz** | . ! | Schau mal in den Briefkasten. Hol jetzt sofort die Zeitung! | Mit dem Aufforderungssatz kann man Befehle, Aufforderungen oder Wünsche ausdrücken. Er endet mit einem Punkt. Mit einem Ausrufezeichen endet er, wenn man etwas sehr bestimmt will. |
 | **Ausrufesatz** | ! | Was heute wieder alles in der Zeitung steht! | Mit einem Ausrufesatz drückt man Verwunderung und Bewunderung aus. Er endet immer mit einem Ausrufezeichen. [[gsg 134]] |
 
-### Satzgrenzen und Wirkung
-Satzgrenzen erkennen ist Voraussetzung für das Lesen und das Setzen der Satzschlusszeichen; Hilfen sind Vorlesen mit Pausen, Umstellproben und die Großschreibung am Satzanfang. Typisch sind Endlossätze mit „und dann“. Satzarten verändern die Wirkung: „Gib mir das Buch!“ klingt anders als „Kannst du mir bitte das Buch geben?“ [[ohne Beleg]]
-
 ## Typische Fehler
 - Fragezeichen fehlt bei W-Fragen.
 - Aufforderungen werden als Aussagen formuliert.

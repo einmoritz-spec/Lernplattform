@@ -16,7 +16,7 @@ Rechtschreibung ist nicht nur Auswendiglernen: Die deutsche Rechtschreibung folg
 1. **Mitsprechen (Silben):** Wörter deutlich in Silben sprechen und jeden Laut schreiben (*Ta-fel, Kin-der-gar-ten*). Hilft bei lautgetreuen Wörtern. Das Schwingen in Sprechsilben macht z. B. die geschlossene erste Silbe hörbar (*schwim-men*). [[gsm-2023-3 39]]
 2. **Verlängern:** Am Wortende hört man oft nicht, ob *d* oder *t*, *g* oder *k*, *b* oder *p* geschrieben wird (**Auslautverhärtung**). Verlängern macht es hörbar: Nomen in die Mehrzahl (*Hund – Hunde, Wald – Wälder*), Verben in die Grundform (*er lebt – leben* → b), Adjektive steigern (*klug – klüger* → g). Wer *Berg* schreiben will, schreibt erst *Berge* – so wird der g-Auslaut hörbar. [[gsm-2023-3 39]]
 3. **Ableiten:** Verwandte Wörter mit *a* oder *au* suchen: *Bälle – Ball* → ä, *Häuser – Haus* → äu, *Bäume – Baum*. Der Wortstamm bleibt erhalten (Stammprinzip, siehe [Wortfamilien](#/thema/deutsch/wortfamilien)); so wird das morphologische Prinzip sichtbar (*stärker – stark*). [[gsm-2023-3 39]]
-4. **Merken:** Merkwörter folgen keiner Regel (*Vater, Vogel, Hexe, Saal, Fahrrad*). Sie werden mit Wörterlisten, Karteien und häufigem Schreiben gelernt; schwierige Stellen farbig markieren. [[ohne Beleg]]
+4. **Merken:** Manche Wörter musst du dir merken (*Vogel, Vater, Haar*). Geübt wird mit Merkhilfen, mit Merkzetteln, mit der Lernkartei, mit dem Merkheft, mit Reimen und Eselsbrücken und mit dem Lernplakat. [[gwb 204]] [[ssf 34–38]]
 
 ### Mit einfachen Strategien richtig schreiben [[ssf 4]]
 Die fünf Rechtschreibstrategien heißen:
@@ -39,7 +39,7 @@ Die folgenden Strategien helfen dir dabei, richtig zu schreiben. Schau sie dir g
 Beim Nachdenken fragt das Wörterbuch: Groß oder klein? – b oder p, d oder t, g oder k? – Ein oder zwei Konsonanten? – ä oder e, äu oder eu? – Verschiedene Wortbausteine? [[gwb 203]]
 
 ### FRESCH und Duden nebeneinander
-Zuordnung für den Unterricht [[ohne Beleg]]
+Zuordnung für den Unterricht [[gsm-2023-3 39]] [[gwb 202–205]]
 
 | FRESCH | Duden (So schreibe ich fehlerfrei, Wörterbuch) |
 |---|---|

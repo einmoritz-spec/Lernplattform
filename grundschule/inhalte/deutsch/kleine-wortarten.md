@@ -65,7 +65,7 @@ Der Nebensatz wird durch ein Bindewort mit einem Hauptsatz verknüpft. Es gibt v
 | **Zahladverb** | zehnmal, erstens, alle |
 
 ### Im Unterricht
-Präpositionen lassen sich gut handelnd einführen (Gegenstand *auf, unter, neben* den Tisch legen) und mit Bildern üben; Wo-/Wohin-Fragen helfen besonders Kindern, die Deutsch als Zweitsprache lernen. Im Arbeitsblatt-Editor sind Präpositionen **braun**, Adverbien **orange**, Zahlwörter **hellgrün** und Konjunktionen **rosa** markiert. [[ohne Beleg]]
+Räumliche Präpositionen lassen sich an einem Foto oder an Dingen im Klassenraum erarbeiten: Die Kinder beschreiben, wo etwas ist; die „Wo“-Wortgruppe besteht aus Präposition und Nominalgruppe (*auf dem Stuhl, neben der Wand*). Kinder mit Deutsch als Zweitsprache brauchen dabei teilweise Unterstützung, besonders wenn ihre Erstsprache keine Präpositionen hat oder Wo-Angaben anders bildet. [[gd-79 10–11]]
 
 ## Typische Fehler
 - Falscher Fall nach Präpositionen (*mit den Fahrrad*, *wegen dem Regen* – umgangssprachlich verbreitet, in der Schriftsprache: *wegen des Regens*).

@@ -10489,5 +10489,25 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "rdrreg",
+    "kurz": "Rat für deutsche Rechtschreibung: Amtliches Regelwerk 2024",
+    "titel": "Deutsche Rechtschreibung. Regeln und Wörterverzeichnis. Amtliche Regelung gemäß den Empfehlungen des Rats für deutsche Rechtschreibung, überarbeitete Fassung 2024",
+    "autoren": "",
+    "verlag": "Rat für deutsche Rechtschreibung",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.rechtschreibrat.com/media/dummy_files/rfdr_amtliches-regelwerk_2024.pdf",
+    "apa": {
+      "org": "Rat für deutsche Rechtschreibung",
+      "zusatz": "verbindlich seit 1. Juli 2024",
+      "url": "https://www.rechtschreibrat.com/media/dummy_files/rfdr_amtliches-regelwerk_2024.pdf"
+    },
+    "web": true
   }
 ]

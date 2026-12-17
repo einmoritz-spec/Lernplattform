@@ -37,7 +37,7 @@ Die Vergleichsstufen werden unterschiedlich gebildet:
 *gern – lieber – am liebsten* sieht aus wie eine Steigerung, *gern* ist aber ein **Adverb** (Umstandswort). Einige wenige Adverbien kann man steigern, obwohl sie eigentlich unveränderbar sind. [[gsg 69, 125]]
 
 ### Adjektive beim Schreiben
-Treffende Adjektive machen Beschreibungen genau und Geschichten lebendig – nicht möglichst viele, sondern passende. **Wortfelder** (*kalt – eisig, kühl, frostig*) erweitern den Wortschatz; Vergleiche wie „schnell wie der Blitz“ regen zum kreativen Schreiben an. Im Arbeitsblatt-Editor sind Adjektive **grün** markiert. [[ohne Beleg]]
+Wer ein Wort sucht, das treffender sagt, was man eigentlich meint, findet es im Wörterbuch unter **Sag es besser!**, z. B. *kalt* oder *bitterkalt, eisig, eiskalt, frisch, frostig, kühl, nasskalt, winterlich*. [[gwb 208, 211]]
 
 ## Typische Fehler
 - *größer wie* statt *größer als*.
