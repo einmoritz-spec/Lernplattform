@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Werkstücke vorstellen, vergleichen und nach produkt- und prozessbezogenen Kriterien einschätzen.
 lehrplan: th26-we-2, th26-we-5, th26-we-11, th26-we-l1, th26-we-l2, th26-we-l3, th10-we-2, th10-we-14, th10-we-l1, th10-we-l2, pr-te-dah4, pr-te-dah5
 bild: werken/bewerten.svg
-buch: swk 7, 11, 15, 19–20, 27 | oot 7, 17, 19, 21, 23, 33, 35, 38–45
+buch: swk 7, 11, 15, 19–20, 27 | oot 7, 17, 19, 21, 23, 33, 35, 38–45 | lpwe26 11, 21–22, 21
 laender: th
 schlagworte: Präsentieren, Bewerten, Beurteilen, Kriterien, Selbsteinschätzung, Fremdeinschätzung, Leistungseinschätzung, Ausstellung, Galerie, produktbezogen, prozessbezogen, Note, Feedback
 ---
@@ -53,10 +53,10 @@ Die Handreichung bietet je Schulstufe eine Klassenliste („Name der Schülerin/
 - **4. Schulstufe:** Materialien werkstoffgerecht nach Anleitung be- und verarbeiten; Fäden verarbeiten, Textile Flächen be- bzw. verarbeiten; Applizieren, sticken, nähen (auch) mit der Nähmaschine; Färben, bedrucken, „Körper“ entwickeln (Schnittmuster), …; Metallarbeit; Hölzer und Holzarten verarbeiten; Bohren mit der Standbohrmaschine; Microcomputer ver- bzw. einarbeiten; Einfache Programmierung; Ordnung am Arbeitsplatz/Sicherheit; eigene Werkstücke planen und umsetzen (Materialpool); Materialien und Werkzeuge nachhaltig und richtig einsetzen; Eigene Arbeiten präsentieren, Fachsprache einsetzen/reflektieren; bauen; Maschen bilden – Lernaufgaben: Kräfteübertragung, Stromkreis, Gebrauchsgegenstände, Kleidung, Raummodelle. [[oot 44, 45]]
 
 ### Präsentieren
-Am Ende einer Werkaufgabe stellen die Kinder ihr Werkstück vor: **Was habe ich gebaut? Wie bin ich vorgegangen? Was war schwierig? Was würde ich anders machen?** Beim Präsentieren wird Fachsprache geübt (DS). Die Werkstücke werden **vergleichend betrachtet** – nicht um ein „bestes“ zu küren, sondern um verschiedene Lösungen zu entdecken und kreative Ideen wertzuschätzen. [[ohne Beleg]]
+Die Kinder **präsentieren** ihre Werkergebnisse, betrachten sie **vergleichend** und wertschätzen kreative Ausdrucksformen. [[lpwe26 11]]
 
 ### Kriterien
-Der Lehrplan 2026 unterscheidet zwei Arten von Kriterien: [[ohne Beleg]]
+Der Lehrplan 2026 unterscheidet zwei Arten von Kriterien: [[lpwe26 21–22]]
 
 | Prozessbezogen (Wie wurde gearbeitet?) | Produktbezogen (Wie ist das Ergebnis?) |
 |---|---|
@@ -67,7 +67,7 @@ Der Lehrplan 2026 unterscheidet zwei Arten von Kriterien: [[ohne Beleg]]
 | Ordnung am Arbeitsplatz | |
 
 ### Grundsätze der Leistungseinschätzung im Fach Werken
-- Sie ist **fördernd und ermutigend**, würdigt Anstrengung und individuellen Lernfortschritt. [[ohne Beleg]]
+- Sie ist **fördernd und ermutigend**, würdigt Anstrengung und individuellen Lernfortschritt. [[lpwe26 21]]
 - Die Kriterien sind **vorher bekannt** und verständlich formuliert.
 - Bewertet wird erst **nach Erprobungs- und Übungsphasen**.
 - **Produkt und Prozess** zählen gleichermaßen; Zwischeneinschätzungen geben Gelegenheit zur Korrektur.
@@ -75,15 +75,9 @@ Der Lehrplan 2026 unterscheidet zwei Arten von Kriterien: [[ohne Beleg]]
 - **Selbst- und Fremdeinschätzung** gehören dazu.
 
 ### Formen
-- **Werkstück-Galerie:** Alle Werkstücke liegen aus, Kinder gehen herum und kleben Punkte oder schreiben Rückmeldungen. [[ohne Beleg]]
 - **Einschätzbogen** mit Smileys oder Sternen zu 3–4 Kriterien, erst selbst, dann Lehrkraft.
 - **Zwei Sterne und ein Wunsch:** zwei Dinge loben, einen Verbesserungsvorschlag machen.
 - **Lerntagebuch / Fotodokumentation** des Arbeitsprozesses (MB).
-
-## Typische Fehler
-- Kriterien erst nach der Arbeit nennen. [[ohne Beleg]]
-- Nur das fertige Produkt bewerten und den Arbeitsprozess übersehen. [[ohne Beleg]]
-- Rückmeldungen wie „schön“ oder „doof“ ohne Begründung. [[ohne Beleg]]
 
 ## Bilder
 ![Einschätzbogen mit Kriterien](werken/bewerten.svg)
@@ -94,11 +88,6 @@ Der Lehrplan 2026 unterscheidet zwei Arten von Kriterien: [[ohne Beleg]]
 - **Ausstellen:** Präsentieren und Ausstellen der Ergebnisse der technischen Erkundung (Fachwerkwand auf A4-Karton). [[swk 16]]
 - **Modelle beurteilen:** Modelle von Fachwerkhäusern aus Papier und Papierwerkstoffen in Gruppenarbeit herstellen und anschließend beurteilen. [[swk 16]]
 - **Bewertungsbogen** mit Smileys für eine Konstruktionsaufgabe (Leiter): Planung, Arbeitsweise, Ausführung. [[swk 19]]
-
-### Weitere Ideen
-- **Kriterien gemeinsam finden:** Am Original überlegen, woran man ein gelungenes Werkstück erkennt. [[ohne Beleg]]
-- **Ausstellung** im Schulhaus oder beim Schulfest mit Werkstück-Kärtchen (Name, Werkstoff, Technik). [[ohne Beleg]]
-- **Fotoreportage** über den Arbeitsprozess als digitale Präsentation (MB). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Museumsrundgang:** Kinder sind Museumsführer ihres Werkstücks.

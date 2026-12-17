@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Ein Buch mit Fadenheftung binden, Pappe beziehen, Gelenkverbindung mit Buchbinderleinen, Leinenecken – Buch und Mappe entstehen.
 lehrplan: th26-we-1, th26-we-2, th10-we-1, th10-we-2, pr-te-dah1, pr-te-tb2
 bild: werken/buchbinden.svg
-buch: upb 1–10
+buch: upb 1–10 | lpwe26 10, 11 | guvpap 5
 laender: th
 schlagworte: Buchbinden, Buchbinderei, Pappe beziehen, Bezugspapier, Einschlag, Buchbinderleinen, Gelenk, Rücken, Leinenecken, Mappe, Notizbuch, Leim, Kleister, Laufrichtung, Falzbein, Fadenheftung, Heft, Buchblock, Buchdeckel, Buchrücken, Lesezeichen, Stopfnadel, Dekorpapier, Holzleim
 ---

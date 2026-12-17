@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Schaltzeichen und Schaltplan, Leiter und Nichtleiter, Reihen- und Parallelschaltung, Fehlersuche, Licht und Motor einbauen.
 lehrplan: th26-we-13, th26-we-14, th26-we-15, th10-we-25, th10-we-26, th10-we-27, th10-we-28, pr-te-tb4, pr-nawi-tb3
 bild: werken/schaltzeichen.svg
-buch: swk 20, 23–26, 40, 43
+buch: swk 20, 23–26, 40, 43 | bfstrom 2, 3, 4 | suvast 1 | lpwe10 26
 werkzeug: stromkreis
 laender: th
 schlagworte: Stromkreis, Elektrobaukasten, Batterie, Spannungsquelle, Pluspol, Minuspol, Leitung, Kabel, Schalter, Taster, Glühlampe, LED, Motor, Summer, Schaltzeichen, Schaltplan, Leiter, Nichtleiter, Isolator, Reihenschaltung, Parallelschaltung, Funktionsprobe, Fehlersuche, Kurzschluss, Sicherheit

@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Mit Schablone, Stahlmaßstab, Geodreieck und Anschlagwinkel genau anzeichnen und prüfen.
 lehrplan: th26-we-2, th26-we-5, th26-we-8, th10-we-2, th10-we-6, th10-we-10, pr-te-dah1, pr-te-tb2
 bild: werken/messen.svg
-buch: swk 12–14, 22, 31, 33, 39, 43
+buch: swk 12–14, 22, 31, 33, 39, 43 | lpwe26 11 | lihhwz 5 | lpwe10 10
 werkzeug: massstab
 laender: th
 schlagworte: Messen, Anreißen, Anzeichnen, Schablone, Stahlmaßstab, Lineal, Geodreieck, Anschlagwinkel, Flachwinkel, Bezugskante, Bezugslinie, Zentimeter, Millimeter, Lichtspaltmethode, Prüfen

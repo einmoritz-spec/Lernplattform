@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Ton erkunden und formen – Kugel, Daumenschale, Aufbau aus Würsten; Trocknen, Brennen, Glasieren und sicheres Arbeiten mit Ton.
 lehrplan: th26-we-g1, th26-we-g2, th26-we-g3, th26-we-g4, th10-we-g1, th10-we-g3, pr-te-dah1, pr-nawi-tb1
 bild: werken/ton.svg
-buch: dgk 4–20 | oot 18, 20, 32, 40, 42 | swk 40
+buch: dgk 4–20 | oot 18, 20, 32, 40, 42 | swk 40 | nepsi 3 | kmbwte 2, 3
 laender: th
 schlagworte: Ton, Keramik, keramische Masse, Töpfern, Modellieren, Daumenschale, Plattentechnik, Aufbaumethode, Wulst, Wurst, Tonkugel, Schlicker, lederhart, Trocknen, Schwinden, Schrumpfung, Schamotte, Brennofen, Rohbrand, Schrühbrand, Glasur, Glattbrand, Engobe, Modellierholz, Tonschneider, Spanndraht
 ---

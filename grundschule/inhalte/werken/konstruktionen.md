@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Dreieck und Viereck, Strebe, Ein- und Zweilochverschraubung, Kontern – stabile Modelle mit dem Baukasten.
 lehrplan: th26-we-10, th26-we-11, th26-we-12, th10-we-13, th10-we-14, th10-we-15, th10-we-16, pr-te-tb1, pr-ls-te34
 bild: werken/konstruktion.svg
-buch: swk 5–6, 10, 15–19, 37–38, 45
+buch: swk 5–6, 10, 15–19, 37–38, 45 | lpwe10 18, 19 | lpwe26 16, 17 | lihhwz 7
 laender: th
 schlagworte: Konstruktion, Modell, Modellbaukasten, Baukasten, Bauteil, Lochstreifen, Platte, Schraube, Mutter, Strebe, Diagonale, Dreieck, Viereck, Stabilität, Einlochverschraubung, Zweilochverschraubung, Überlappung, Gelenk, Kontern, Kontermutter, Schraubendreher, Schraubenschlüssel, Brücke, Gerüst, Leiter, Fachwerk
 ---
