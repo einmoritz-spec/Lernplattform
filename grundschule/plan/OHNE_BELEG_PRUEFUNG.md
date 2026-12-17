@@ -133,6 +133,10 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | sachunterricht | fotosynthese.md | 3 | 0 | 3 | 0 |
 | sachunterricht | pflanzen-wachstum.md (Sachinfo/Versuche) | 9 | 0 | 2 | 7 |
 | sachunterricht | pflanzen-wachstum.md | 9 | 0 | 0 | 9 |
+| werken | werkraum-sicherheit.md | 16 | 0 | 5 | 11 |
+| werken | bohren-nageln-leimen.md | 14 | 0 | 5 | 9 |
+| werken | saegen-feilen-schleifen.md | 15 | 0 | 4 | 11 |
+| werken | oberflaechen.md | 13 | 0 | 3 | 10 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -154,7 +158,6 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | rdrreg | Rat für deutsche Rechtschreibung (2024): Amtliches Regelwerk | pronomen |
 | ubakf | UBA (2015): Kompostfibel | boden-kompost |
 | nabrw | NABU (2026): Der Regenwurm im Porträt | boden-kompost |
-| risu | KMK (2023): Richtlinie zur Sicherheit im Unterricht (RiSU) | faerbe-faser-oelpflanzen |
 | splbr | Lexikon der Biologie (Spektrum, 1999): Ranken | kletterpflanzen |
 | vnkrk16 | Lux (2016), Vereinte Nationen 2/2016: Rechte des Kindes, Tagungen 2015 | kinderrechte |
 | unsom15 | UN SRSG Violence against Children (2015): Somalia 196. Vertragsstaat | kinderrechte |
@@ -169,6 +172,15 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | splkp | Lexikon der Biologie (Spektrum): Lichtkompensationspunkt | fotosynthese |
 | splgo | Lexikon der Biologie (Spektrum): Grundorgane | pflanzen-wachstum |
 | skblu | Kompaktlexikon der Biologie (Spektrum): Blüte | pflanzen-wachstum |
+| risu | KMK (2023): Richtlinie zur Sicherheit im Unterricht (RiSU) | faerbe-faser-oelpflanzen, werkraum-sicherheit |
+| kmbwte | Kultusministerium Baden-Württemberg (2025): Unterweisungshilfe für das technische Arbeiten | werkraum-sicherheit |
+| dguvbo | DGUV (2023): Sicheres Bohren, DGUV Information 202-068 | werkraum-sicherheit |
+| ukbdok | Unfallkasse Berlin: Eine gute Dokumentation ist wichtig (Verbandbuch) | werkraum-sicherheit |
+| lihhwz | Kretzschmar & Schneider (LI Hamburg): Tippliste Holzwerkzeuge | bohren-nageln-leimen u. a. |
+| urwfha | Universität Rostock: Werkzeugführerschein, Arbeiten mit dem Hammer | bohren-nageln-leimen |
+| urwffs | Universität Rostock: Werkzeugführerschein, Die Feinsäge | saegen-feilen-schleifen |
+| urwfls | Universität Rostock: Werkzeugführerschein, Die Laubsäge | saegen-feilen-schleifen |
+| komnet | KomNet NRW (LGA NRW, 2020): Aufbewahrung ölgetränkter Lappen nach DGUV Information 205-001 | oberflaechen |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -189,6 +201,13 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - sachunterricht/tiere-winter.md (Sachinfo): „Bei der Winterruhe sinkt die Körpertemperatur nur wenig“ – nach NABU Winterruhe ohne Absenkung der Körpertemperatur.
 - sachunterricht/fotosynthese.md: „Bei Licht stellen Pflanzen viel mehr Sauerstoff her, als sie verbrauchen“ – gilt erst oberhalb des Lichtkompensationspunkts; bei schwachem Licht gleichen sich Fotosynthese und Atmung aus.
 - sachunterricht/pflanzen-wachstum.md (Sachinfo/Versuche): Keimversuch mit Kresse: „Kresse keimt nur mit Wasser und Wärme“ (Schale im Kühlschrank) – ohne Beleg und so nicht haltbar; Versuch gestrichen.
+- werken/werkraum-sicherheit.md: Späne an der Bohrmaschine „mit Handfeger oder Pinsel“ entfernen – nach DGUV 202-068 Bohrspäne nur bei stillstehender Bohrspindel mit einem Staubsauger; Holzstaub wird aufgesaugt, nicht gekehrt oder abgeblasen (RiSU).
+- werken/bohren-nageln-leimen.md: Späne an der Tischbohrmaschine „bei Stillstand mit Pinsel“ entfernen – nach DGUV 202-068 mit einem Staubsauger bei stillstehender Bohrspindel.
+- werken/bohren-nageln-leimen.md: Nagellänge „2,5- bis 3-mal“ die Dicke des oberen Holzes – nach Uni Rostock ein Drittel im oberen, zwei Drittel im unteren Werkstück (also etwa dreimal).
+- werken/bohren-nageln-leimen.md: „Schraubverbindungen sind lösbar und halten fester als Nägel“ – auch Nagelverbindungen gelten als lösbar (Uni Rostock); Aussage gestrichen.
+- werken/saegen-feilen-schleifen.md: Feinsäge „Die Zähne zeigen vom Griff weg, gesägt wird beim Vorschieben“ ohne Einschränkung – viele Feinsägen arbeiten nur schwach auf Stoß, solche mit schwenkbarer Angel auf Stoß und Zug (Uni Rostock).
+- werken/saegen-feilen-schleifen.md: Laubsägeblatt „erst oben einspannen“ – laut LI Hamburg zuerst an der unteren Schraube einsetzen.
+- werken/saegen-feilen-schleifen.md: Schleifstaub „mit Handfeger“ entfernen – Tische und Boden mit einem Staubsauger (Klasse M) reinigen (LI Hamburg; RiSU: Staub nicht aufkehren).
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -1059,3 +1078,73 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Kresse-Igel:** Kressesamen auf nassen Wattebausch (Eierschale) keimen lassen.
 - Unterrichtsideen / Weitere Ideen: - **Pflanzen als Mitbewohner:** Pflege der Klassenzimmerpflanzen übernehmen.
 - Unterrichtsideen / Weitere Ideen: - **Pflanzenwerkstatt:** Stecklinge ziehen (Usambaraveilchen, Zimmerlinde, Grünlilie).
+### werken/werkraum-sicherheit.md
+
+- Sachinfo „Belehrung und Werkraumordnung“ (ersetzt): Die Handreichung (2013) verweist auf die KMK-Richtlinien zur Sicherheit im Unterricht in der Fassung von 2003; maßgeblich ist heute die überarbeitete **RiSU** (Fassung 2023) in der Umsetzung des jeweiligen Landes.
+- Sachinfo „Weitere Regeln“ (ersetzt): Ergänzend zur Werkraumordnung: lange **Haare zusammenbinden**, Schals, Ketten, Armbänder und Uhren ablegen. An Maschinen (z. B. Tischbohrmaschine) **Schutzbrille** tragen und **keine Handschuhe** – drehende Teile können Handschuhe, Haare und Schmuck erfassen. Späne nie mit der Hand oder durch Pusten entfernen, sondern mit Handfeger oder Pinsel bei stillstehender Maschine.
+- Sachinfo „Der Werkraum als Lernort“ (ersetzt): Der Werkunterricht ist an den **Werkraum** gebunden: Dort gibt es Werkbänke oder stabile Tische, Schraubstöcke, eine geordnete Werkzeugwand, Materiallager und einen Erste-Hilfe-Kasten. Feste Plätze für jedes Werkzeug (Umrisse an der Wand) machen sofort sichtbar, ob alles zurückgelegt wurde. Die Werkraumordnung wird zu Beginn des Schuljahres gemeinsam besprochen.
+- Sachinfo „Sicher mit Werkzeugen umgehen“ (ersetzt): Werkzeuge **mit der Spitze bzw. Schneide nach unten** tragen, nicht damit laufen oder herumfuchteln.
+- Sachinfo „Den Arbeitsplatz einrichten“: Rechtshänder legen das Werkzeug rechts, das Material links bereit (Linkshänder umgekehrt). Auf dem Tisch liegt nur, was gebraucht wird; eine **Unterlage** (Pappe, Schneidunterlage, Zeitung beim Kleistern) schützt den Tisch. Am Ende: Material sortieren, Reste aufheben (Restekiste), Tisch abwischen, kehren, Hände waschen.
+- Sachinfo „Wenn doch etwas passiert“ (ersetzt): Kleine Schnitt- und Schürfwunden versorgt die Lehrkraft aus dem Erste-Hilfe-Kasten; jede Verletzung wird gemeldet und im **Verbandbuch** eingetragen. Kinder lernen: sofort Bescheid sagen, Werkzeug ablegen, nicht weiterarbeiten.
+- Sachinfo „Werkzeugführerschein“: Viele Schulen arbeiten mit einem **Werkzeugführerschein**: Erst nach Einweisung und kleiner Prüfung (Werkzeug benennen, sicher halten, sachgerecht benutzen, aufräumen) darf ein Kind mit Säge, Bohrer oder Handhebelschere selbstständig arbeiten.
+- Typische Fehler: - Mit der Schere oder der Säge in der Hand durch den Raum gehen.
+- Typische Fehler: - Das Werkstück nur mit der Hand festhalten statt einspannen.
+- Typische Fehler: - Handschuhe an der Bohrmaschine tragen („weil es sicherer aussieht“) – genau das ist gefährlich.
+- Typische Fehler: - Späne mit dem Mund wegpusten (Splitter fliegen in die Augen).
+- Unterrichtsideen / Weitere Ideen: - **Werkraum-Rallye** zu Schuljahresbeginn: Werkzeuge an der Wand finden, Feuerlöscher und Erste-Hilfe-Kasten zeigen, Fluchtweg ablaufen.
+- Unterrichtsideen / Weitere Ideen: - **Werkraumordnung gemeinsam formulieren** und als Plakat mit Piktogrammen gestalten (DB).
+- Unterrichtsideen / Weitere Ideen: - **Werkzeugführerschein** mit Stationen: Benennen, Halten, Einspannen, Aufräumen.
+- Unterrichtsideen / Weitere Ideen: - **Umrisse der Werkzeuge** an der Werkzeugwand nachzeichnen.
+- Unterrichtsideen / Weitere Ideen: - **Aufräum-Dienste** im Wechsel (Kehren, Werkzeugkontrolle, Restekiste).
+
+### werken/bohren-nageln-leimen.md
+
+- Sachinfo „Vorstechen und Bohren von Hand“ (ersetzt): **Spitz- oder Nagelbohrer** (Vorstecher): kleines Loch vorstechen, damit der Bohrer nicht verläuft und Schrauben besser greifen.
+- Sachinfo „Tischbohrmaschine“ (ersetzt, mit den drei folgenden Punkten): Durchgangslöcher in **Vollholz** bohrt deshalb die **Lehrkraft** an der **Tischbohrmaschine**; die Kinder schauen zu und bohren selbst mit Hand- oder Drillbohrer. Für das Bohren an der Maschine gilt: Werkstück im **Maschinenschraubstock** spannen, Abfallholz unterlegen. – **Schutzbrille** tragen, lange Haare zusammenbinden, Schmuck und **Handschuhe** ablegen. – Bohrer gerade ansetzen, gleichmäßig und ohne Gewalt bohren, Späne nur bei Stillstand mit Pinsel entfernen.
+- Sachinfo „Nageln“ (ersetzt): Der **Nagel** soll etwa **2,5- bis 3-mal so lang** sein, wie das obere (anzunagelnde) Holzstück dick ist.
+- Sachinfo „Schrauben“ (ersetzt): Schraubverbindungen sind **lösbar** und halten fester als Nägel. Holz **vorbohren** (Bohrer etwas dünner als die Schraube), passenden **Schraubendreher** wählen (Schlitz oder Kreuzschlitz, richtige Größe), mit Druck und gleichmäßigem Drehen **im Uhrzeigersinn** eindrehen („rechts rein, links raus“).
+- Sachinfo „Leimen“ (ersetzt): **Holzleim** (Weißleim) verbindet Holzteile dauerhaft. Klebeflächen müssen sauber, trocken und staubfrei sein. Leim **dünn auf beide Flächen** auftragen, Teile zusammenfügen und mit **Zwingen** oder Gewichten **pressen**. Austretenden Leim sofort feucht abwischen (trockener Leim nimmt keine Beize oder Lasur an). Presszeit je nach Leim etwa 15–30 Minuten, voll belastbar nach einigen Stunden.
+- Versuche „Welche Verbindung hält am besten?“: Je zwei Leisten werden genagelt, geschraubt und geleimt. Nach dem Trocknen werden sie belastet (Gewichte anhängen): Was hält am meisten?
+- Versuche „Holz spaltet“: Nägel einmal nah am Rand und einmal weiter innen einschlagen. Was passiert?
+- Typische Fehler: - Ohne Unterlage bohren – der Bohrer fährt in den Tisch, das Holz franst aus.
+- Typische Fehler: - Den Hammer kurz am Kopf fassen.
+- Typische Fehler: - Zu dicke Schrauben ohne Vorbohren – das Holz spaltet.
+- Typische Fehler: - Zu viel Leim und keine Pressung.
+- Unterrichtsideen / Weitere Ideen: - **Nagelbrett-Bilder** (Fadenbilder mit Nägeln und Wolle).
+- Unterrichtsideen / Weitere Ideen: - **Kleiner Kasten oder Vogelfutterhaus** mit Nägeln oder Schrauben (Stückliste nutzen).
+- Unterrichtsideen / Weitere Ideen: - **Werkzeugführerschein Bohren** mit Hand- bzw. Drillbohrer (die Tischbohrmaschine bedient laut Handreichung nur die Lehrkraft).
+
+### werken/saegen-feilen-schleifen.md
+
+- Sachinfo „Feinsäge“ (ersetzt): Die **Feinsäge** (Rückensäge) hat ein dünnes Blatt mit feinen Zähnen und eine **Rückenverstärkung**, damit sich das Blatt nicht verbiegt. Sie arbeitet **auf Stoß**: Die Zähne zeigen vom Griff weg, gesägt wird beim Vorschieben. Sie dient für gerade Schnitte in **Leisten** und Stäben.
+- Sachinfo „Laubsäge“ (ersetzt): Die **Laubsäge** hat einen U-förmigen Bügel und ein sehr dünnes, auswechselbares Blatt. Sie arbeitet **auf Zug**: Das Blatt wird so eingespannt, dass die **Zähne zum Griff** (nach unten) zeigen; gesägt wird beim Herunterziehen. Sie dient für **Kurven** und Formen in **Sperrholz** (3–6 mm).
+- Sachinfo „Laubsäge“, Punkt ohne Kennzeichnung (ersetzt): **Blatt einspannen:** Zähne nach außen und zum Griff, erst oben einspannen, Bügel leicht zusammendrücken, unten einspannen. Richtig gespannt klingt das Blatt beim Anzupfen hell.
+- Sachinfo „Raspeln und Feilen“ (doppelt zur Tabelle der Handreichung): **Raspel:** einzelne, grobe Zähne – trägt schnell viel Holz ab, die Oberfläche wird rau.
+- Sachinfo „Schleifen“ (ersetzt): **Schleifpapier** hat eine **Körnung**: Je **größer die Zahl**, desto **feiner** (z. B. 80 grob, 120 mittel, 180–240 fein). Man beginnt grob und wird immer feiner. Für ebene Flächen wird das Papier um einen **Schleifklotz** gelegt; geschliffen wird **in Faserrichtung**, damit keine Kratzer quer zur Maserung entstehen. Kanten werden leicht gebrochen (abgerundet), damit sie nicht splittern. Staub mit Handfeger, nicht pusten.
+- Sachinfo „Sicherheit“ (ersetzt): Werkstück immer einspannen, Hände aus der Säge- und Feilrichtung, nicht mit dem Finger am Sägeblatt fühlen, Sägen nur mit Blattschutz weglegen.
+- Versuche „Körnung vergleichen“: Drei Holzstücke mit Körnung 80, 120 und 180 schleifen und mit geschlossenen Augen befühlen. Welche Reihenfolge ergibt die glatteste Oberfläche?
+- Versuche „Säge auf Stoß oder Zug?“: Zahnform mit der Lupe betrachten und zeichnen: In welche Richtung „beißen“ die Zähne?
+- Typische Fehler: - Mit viel Druck sägen – die Säge verkantet, das Laubsägeblatt reißt.
+- Typische Fehler: - Laubsägeblatt falsch herum einspannen (Zähne nach oben).
+- Typische Fehler: - Bei Kurven die Laubsäge drehen statt das Werkstück.
+- Typische Fehler: - Quer zur Faser schleifen – sichtbare Kratzer.
+- Unterrichtsideen / Weitere Ideen: - **Sägeführerschein:** gerader Schnitt mit Sägelade, Wellenlinie mit der Laubsäge.
+- Unterrichtsideen / Weitere Ideen: - **Laubsägearbeiten:** Tiere als Kühlschrankmagnete, Puzzle, Schlüsselbrett.
+- Unterrichtsideen / Weitere Ideen: - **Leisten-Bilderrahmen** mit Sägelade (Gehrung 45°).
+- Unterrichtsideen / Weitere Ideen: - **Werkzeug-Steckbriefe** zu Säge, Raspel, Feile (DS).
+
+### werken/oberflaechen.md
+
+- Sachinfo „Warum Holz behandelt wird“: Unbehandeltes Holz nimmt Feuchtigkeit und Schmutz auf, wird fleckig, kann quellen, reißen oder grau werden. Eine **Oberflächenbehandlung** schützt das Holz und macht Werkstücke **langlebiger** (BNE). Sie hebt außerdem die **Maserung** hervor oder gibt dem Werkstück Farbe.
+- Sachinfo „Vorbereitung“ (ersetzt): Fläche zum Schluss fein **schleifen** (Körnung 180–240), Staub gründlich entfernen, Unterlage auslegen, Raum **lüften**. In der Grundschule nur **wasserbasierte** oder natürliche, kindgeeignete Mittel verwenden.
+- Sachinfo „Die Verfahren“ (Tabelle Verfahren – Was passiert? – Wirkung): **Ölen** – Öl (z. B. Leinöl, Hartöl) zieht ins Holz ein und härtet an der Luft aus – natürliche Optik, Maserung wird kräftiger („angefeuert“), wasserabweisend | **Wachsen** – Wachs (z. B. Bienenwachs) wird aufgetragen und poliert – seidiger Glanz, angenehmer Griff, leichter Schutz | **Beizen** – Beize färbt die obersten Holzfasern – Farbe, Maserung bleibt sichtbar; kein Schutz – danach versiegeln | **Lasieren** – dünne, farbige, durchscheinende Schicht – Farbe und Schutz, Maserung sichtbar | **Lackieren** – geschlossene, deckende oder klare Schicht auf dem Holz – starker Schutz, Glanz; Maserung bei Klarlack sichtbar
+- Sachinfo „Arbeitstechnik“ (ersetzt): Mit Pinsel, Schwamm oder Lappen **dünn und in Faserrichtung** auftragen. Lieber zwei dünne Schichten als eine dicke; dazwischen trocknen lassen und eventuell leicht nachschleifen (Zwischenschliff). Öl nach etwa 15–20 Minuten mit einem Lappen abnehmen, was nicht eingezogen ist.
+- Sachinfo „Achtung: Öllappen“ (ersetzt): Mit **trocknenden Ölen** (z. B. Leinöl) getränkte Lappen können sich durch die Reaktion mit Luftsauerstoff erhitzen und **von selbst entzünden**, wenn sie zusammengeknüllt liegen bleiben. Lappen deshalb **ausgebreitet** an der Luft auf nicht brennbarem Untergrund trocknen lassen oder mit Wasser durchtränkt in einem **verschlossenen Metallbehälter** entsorgen. Das erledigt die Lehrkraft.
+- Versuche „Wassertropfen-Test“: Ein Brett in Felder teilen: unbehandelt, geölt, gewachst, lasiert, lackiert. Nach dem Trocknen auf jedes Feld einen Wassertropfen setzen: Wo perlt er ab, wo zieht er ein?
+- Typische Fehler: - Auf staubiges Holz streichen – Staubkörner kleben fest.
+- Typische Fehler: - Zu dick auftragen – es entstehen Nasen und Tropfen.
+- Typische Fehler: - Quer zur Faser streichen.
+- Typische Fehler: - Öllappen zusammengeknüllt in den Papierkorb werfen.
+- Unterrichtsideen / Weitere Ideen: - **Musterbrett** mit allen Oberflächen für die Werkraumwand.
+- Unterrichtsideen / Weitere Ideen: - **Eigenes Werkstück** (Schlüsselbrett, Untersetzer) passend behandeln und die Wahl begründen.
+- Unterrichtsideen / Weitere Ideen: - **Möbel früher und heute:** Wie wurde Holz früher geschützt? (KB)

@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Feinsäge mit Sägelade, Laubsäge mit Laubsägetischchen, Raspel und Feile, Schleifpapier und Körnung.
 lehrplan: th26-we-8, th26-we-9, th10-we-10, th10-we-12, pr-te-tb2, pr-ls-te12
 bild: werken/saegen.svg
-buch: swk 22, 28–29, 31, 33, 39–42
+buch: swk 22, 28–29, 31, 33, 39–42 | urwffs 1 | urwfls 1 | lihhwz 1, 2, 3
 laender: th
 schlagworte: Sägen, Feinsäge, Rückensäge, Sägelade, Gehrungslade, Laubsäge, Laubsägeblatt, Laubsägetischchen, Zwinge, Stoß, Zug, Raspel, Feile, Hieb, Schleifen, Schleifpapier, Körnung, Schleifklotz, Faserrichtung, Schraubstock
 ---
@@ -30,47 +30,34 @@ schlagworte: Sägen, Feinsäge, Rückensäge, Sägelade, Gehrungslade, Laubsäge
 | **Dekupiersäge, Tischkreissäge** | Zur Vorbereitung für die Lehrenden. Hinweis: GUV Vorschriften beachten (heute: Regelwerk der DGUV) |
 
 ### Feinsäge
-Die **Feinsäge** (Rückensäge) hat ein dünnes Blatt mit feinen Zähnen und eine **Rückenverstärkung**, damit sich das Blatt nicht verbiegt. Sie arbeitet **auf Stoß**: Die Zähne zeigen vom Griff weg, gesägt wird beim Vorschieben. Sie dient für gerade Schnitte in **Leisten** und Stäben. [[ohne Beleg]]
+Die **Feinsäge** hat ein rechteckiges Blatt mit kleinen, eng stehenden Zähnen; ihr **Rücken** ist mit einem U-förmigen Profil verstärkt, damit das schmale Blatt stabil bleibt – das begrenzt aber die Schnitttiefe. Viele Feinsägen arbeiten schwach **auf Stoß**: Gesägt wird beim Wegdrücken, beim Zurückziehen werden nur die Späne herausbefördert (Feinsägen mit schwenkbarer Angel arbeiten auf Stoß und Zug). Sie eignet sich für gerade Schnitte in **Leisten**, Latten und Rundstäben, gut quer zur Faser, nicht für Rundungen. [[urwffs 1]]
 - Werkstück in den Schraubstock, eine Zwinge oder in eine **Sägelade** legen; die Sägelade führt die Säge rechtwinklig (oder im 45°-Winkel = Gehrung).
 - **Neben** der Linie sägen (auf der Abfallseite), sonst wird das Teil zu kurz.
 - Mit kurzen Zügen ohne Druck **ansägen**, dann mit dem ganzen Blatt lang und gleichmäßig sägen.
 - Gegen Ende langsamer werden und das abfallende Stück festhalten, damit es nicht abbricht.
 
 ### Laubsäge
-Die **Laubsäge** hat einen U-förmigen Bügel und ein sehr dünnes, auswechselbares Blatt. Sie arbeitet **auf Zug**: Das Blatt wird so eingespannt, dass die **Zähne zum Griff** (nach unten) zeigen; gesägt wird beim Herunterziehen. Sie dient für **Kurven** und Formen in **Sperrholz** (3–6 mm). [[ohne Beleg]]
-- **Blatt einspannen:** Zähne nach außen und zum Griff, erst oben einspannen, Bügel leicht zusammendrücken, unten einspannen. Richtig gespannt klingt das Blatt beim Anzupfen hell.
+Die **Laubsäge** arbeitet **auf Zug**: Die Sägezähne zeigen nach unten, also **zum Griff**. Sie bearbeitet typischerweise **Sperrholz** oder dünne Brettchen und eignet sich besonders für **Rundungen**, Schweifschnitte und beliebige Formen, auch für filigrane Teile wie Puzzleteile. [[urwfls 1]] Gut geeignet ist weiches Pappelsperrholz (4 mm). [[lihhwz 2]]
+- **Blatt einspannen:** Die Zähne zeigen nach unten und nach vorne zum Werkstück; das Blatt zuerst an der unteren Schraube einsetzen, zum Spannen die Säge (Bogen voran) in eine Einspannvorrichtung oder zwischen die Oberschenkel klemmen. [[lihhwz 2]]
 - Das Werkstück liegt auf dem **Laubsägetischchen** (Brett mit V-Ausschnitt, mit Zwinge am Tisch befestigt).
 - Säge **senkrecht** halten, ohne Druck gleichmäßig auf und ab bewegen; bei Kurven das **Werkstück drehen**, die Säge bleibt an der Stelle und bewegt sich weiter.
 - **Innenausschnitte:** Loch vorbohren, Blatt durchfädeln und erst dann wieder einspannen.
 
 ### Raspeln und Feilen
-- **Raspel:** einzelne, grobe Zähne – trägt schnell viel Holz ab, die Oberfläche wird rau. [[ohne Beleg]]
 - **Feile:** feine Rillen (**Hiebe**) – glättet Kanten und Rundungen.
 Es gibt sie flach, halbrund, rund und dreikantig. Das Werkstück wird eingespannt, die Raspel oder Feile mit beiden Händen geführt; sie arbeitet **auf Stoß** (beim Vorschieben), beim Zurückziehen anheben.
 
 ### Schleifen
-**Schleifpapier** hat eine **Körnung**: Je **größer die Zahl**, desto **feiner** (z. B. 80 grob, 120 mittel, 180–240 fein). Man beginnt grob und wird immer feiner. Für ebene Flächen wird das Papier um einen **Schleifklotz** gelegt; geschliffen wird **in Faserrichtung**, damit keine Kratzer quer zur Maserung entstehen. Kanten werden leicht gebrochen (abgerundet), damit sie nicht splittern. Staub mit Handfeger, nicht pusten. [[ohne Beleg]]
+**Schleifpapier** dient zum **Kantenbrechen** und Glätten. Die Form entsteht vorher mit Säge, Raspel und Feile, damit weniger Schleifstaub entsteht. Immer zuerst **grob** (60er/80er **Körnung**), dann **fein** (z. B. 120er) schleifen, mit **Schleifklotz** oder umwickelten Holzabschnitten und nur **in Faserrichtung**. Tische und Boden danach mit einem **Staubsauger** (Klasse M) reinigen. [[lihhwz 3]]
 
 ### Sicherheit
-Werkstück immer einspannen, Hände aus der Säge- und Feilrichtung, nicht mit dem Finger am Sägeblatt fühlen, Sägen nur mit Blattschutz weglegen. [[ohne Beleg]]
-
-## Typische Fehler
-- Mit viel Druck sägen – die Säge verkantet, das Laubsägeblatt reißt. [[ohne Beleg]]
-- Laubsägeblatt falsch herum einspannen (Zähne nach oben). [[ohne Beleg]]
-- Bei Kurven die Laubsäge drehen statt das Werkstück. [[ohne Beleg]]
-- Quer zur Faser schleifen – sichtbare Kratzer. [[ohne Beleg]]
+Beim Sägen, Raspeln und Feilen das Werkstück **fest einspannen**; der Unterarm muss sich frei bewegen können, und das Holz darf nur wenig über die Tischkante ragen. Zum Schluss vorsichtig sägen und das Werkstück festhalten. [[lihhwz 1, 2]]
 
 ## Bilder
 ![Feinsäge mit Sägelade und Laubsäge mit Laubsägetischchen](werken/saegen.svg)
 ![Raspel, Feile und Schleifklotz](werken/feilen.svg)
 
 ## Versuche
-### Körnung vergleichen
-Drei Holzstücke mit Körnung 80, 120 und 180 schleifen und mit geschlossenen Augen befühlen. Welche Reihenfolge ergibt die glatteste Oberfläche? [[ohne Beleg]]
-
-### Säge auf Stoß oder Zug?
-Zahnform mit der Lupe betrachten und zeichnen: In welche Richtung „beißen“ die Zähne? [[ohne Beleg]]
-
 ### Stationenlernen zu Werkstoffeigenschaften
 An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften von Holz und Kunststoffen. Prüfe, welche Arbeitsmittel besonders gut für welchen Werkstoff geeignet sind. Vervollständige die Tabelle. [[swk 29]]
 - **Station 1 – Trennbarkeit (sägen, schneiden, bohren):** Laubsäge, Puksäge, Feinsäge, Fuchsschwanz, Sägelade, Schraubstock; Schere, Handhebelschere, Handbohrer; Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff. Für den Lehrenden: Tischbohrmaschine/Forstnerbohrer. [[swk 28]]
@@ -85,12 +72,6 @@ Station 3 (Fügbarkeit) steht bei [Bohren, Nageln, Schrauben, Leimen](#/thema/we
 - **Wasserrad aus Kiefernholzleisten** (Arbeitsablaufplan): auf Länge sägen – Feinsäge, Sägelade, Schraubstock; Flächen und Kanten (Flügel) schleifen – Schleifklotz, Schleifpapier. Mehr bei [Energie](#/thema/werken/energie-kraftwerk). [[swk 22]]
 - **Labyrinth:** Leisten sägen – Feinsäge, Sägelade, Schraubstock oder Zwinge; Platten schleifen – Schleifpapier unterschiedlicher Körnung; Labyrinthteile schneiden oder sägen – Feinsäge, Schraubstock, Heißdrahtschneidegerät. [[swk 31]]
 - **Bildhalter aus Acrylglas:** auf Länge sägen – Laubsäge; durch Schleifen entgraten – Schleifpapier (mit Körnung 480). Mehr bei [Planen mit Orientierungshilfen](#/thema/werken/planen-orientierungshilfen). [[swk 33]]
-
-### Weitere Ideen
-- **Sägeführerschein:** gerader Schnitt mit Sägelade, Wellenlinie mit der Laubsäge. [[ohne Beleg]]
-- **Laubsägearbeiten:** Tiere als Kühlschrankmagnete, Puzzle, Schlüsselbrett. [[ohne Beleg]]
-- **Leisten-Bilderrahmen** mit Sägelade (Gehrung 45°). [[ohne Beleg]]
-- **Werkzeug-Steckbriefe** zu Säge, Raspel, Feile (DS). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Werkzeug-Detektiv:** Spuren auf Holz dem Werkzeug zuordnen.
