@@ -118,7 +118,7 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   .blatt-chip span{display:none}
   #kopf{transition:transform .25s,background .25s}
   .gs-menue{right:6px;left:auto;min-width:240px;max-height:calc(100dvh - 70px);overflow:auto}
-  .gs-menue-eintrag{height:46px;font-size:15.5px}
+  .gs-menue-eintrag{height:42px;font-size:15.5px}.gs-menue-trenner{margin:4px 10px}
   .gs-menue-eintrag kbd{display:none}
 
   /* Unterleiste: ein Knopf mit dem aktiven Bereich, Liste von unten */
