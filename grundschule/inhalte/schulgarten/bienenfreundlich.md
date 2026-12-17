@@ -102,6 +102,7 @@ Wissenswert: Sie lebt als Kuckucksbiene bei anderen Bienen und nutzt deren Brutz
 ## Pflanzenlexikon
 Auswahl bienenfreundlicher Pflanzen aus dem Lexikon des BMLEH. Pollen und Nektar: ● = Gehalt von gering bis sehr hoch. Topf: für Topf oder Kübel geeignet. [[bfp 20]]
 
+:::pflanzenfinder
 ### Gehölze [[bfp 21–27]]
 Bäume, Sträucher und Kletterpflanzen sind eher für Gärten geeignet: Sie haben tiefe Wurzeln, bilden weitverzweigte Äste und werden zum Teil sehr groß. Da sie winterhart sind, bereiten sie bei regelmäßigem Beschnitt viele Jahre Freude. Für den Balkon enthält die Liste auch einige Gewürzpflanzen und Kleinsträucher.
 
@@ -269,9 +270,10 @@ Etwa ein Drittel der knapp 600 heimischen Wildbienenarten sammelt Pollen nur von
 | **Schöterich** *Erysimum spec.* | ●●○○ | ●●○○ | April bis August | Sonne | ja | Naher Verwandter des Goldlacks. Attraktive Blüten. Wächst gerne auf durchlässigen Standorten. Sehr giftig für Gänse und Kleinsäuger, zum Beispiel Katzen, Kaninchen. Spezialisten: Schöterich-Mauerbiene. |
 | **Wiesen-Pippau** *Crepis biennis* | ●●○○ | ●●○○ | Mai bis Juli | Sonne | ja | Wächst auf nährstoffreichen, basenarmen Böden an sonnigeren Standorten. Löwenzahnartige Blüte. Besonders für zweijährige Blühwiesen geeignet. Spezialisten: Pippau-Sandbiene, Bedornte Schneckenhausbiene. |
 | **Wiesen-Schafgarbe** *Achillea millefolium* | ●●○○ | ●○○○ | Juni bis September | Sonne | ja | Wächst auf trockenen Wiesen, an Wegrändern und als Zierpflanze im Garten, anspruchslos und Stickstoff liebend. Spezialisten: Filzbindige Seidenbiene, Gewöhnliche Löcherbiene. |
-| **Wilde Möhre** *Daucus carota* | ●●○○ | ●●○○ | Juni bis August | Sonne | ja | Stammform der Speisemöhre. Wurzel essbar. Benötigt tiefgründige Böden. Nestförmig eingerollte Fruchts tände nach der Blüte. Besonders für Wildblumenwiesen geeignet. Spezialisten: Sommer-Kielsandbiene, Frühe Doldensandbiene. |
+| **Wilde Möhre** *Daucus carota* | ●●○○ | ●●○○ | Juni bis August | Sonne | ja | Stammform der Speisemöhre. Wurzel essbar. Benötigt tiefgründige Böden. Nestförmig eingerollte Fruchtstände nach der Blüte. Besonders für Wildblumenwiesen geeignet. Spezialisten: Sommer-Kielsandbiene, Frühe Doldensandbiene. |
 | **Zaunrübe** *Bryonia spec.* | ●○○○ | ●●○○ | Juni bis September | Sonne, Halbschatten | ja | Bevorzugt humose, nährstoffreiche, feuchte Böden. Rankende winterharte Staude. Stark giftig bei Verzehr. Verbreitet sich stark. Spezialisten: Zaunrüben-Sandbiene. |
 | **Ziest** *Stachys spec.* | ●○○○ | ●●●○ | Juli bis September | Sonne | ja | Für Steingärten und Staudenrabatten. Für Haus- und Kleingarten sind der Wollige Ziest und der Heil-Ziest besonders empfehlenswert. Spezialisten: Frühe Ziest-Schlürfbiene, Rote Schneckenhausbiene. |
+:::
 
 ## Bilder
 ![Honigbiene (Apis mellifera) saugt mit dem Rüssel Nektar aus einer Lavendelblüte](sachunterricht/bienen/honigbiene-lavendel.webp)
