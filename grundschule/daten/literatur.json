@@ -11955,5 +11955,218 @@
       "url": "https://www.spektrum.de/lexikon/biologie/friedfische/25679"
     },
     "web": true
+  },
+  {
+    "id": "thbwipm",
+    "kurz": "Thünen-Institut: Pressemitteilung BWI 2022",
+    "titel": "Bundeswaldinventur 2022 (Pressemitteilung)",
+    "autoren": "",
+    "verlag": "Johann Heinrich von Thünen-Institut",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://thuenen.de/media/ti/Newsroom/Presse/Pressemitteilungen/2024/2024-10-08_Bundeswaldinventur_2022/2024-10-08_PM_BWI.pdf",
+    "apa": {
+      "org": "Johann Heinrich von Thünen-Institut",
+      "zusatz": "Pressemitteilung vom 08.10.2024; abgerufen am 17.12.2026",
+      "url": "https://thuenen.de/media/ti/Newsroom/Presse/Pressemitteilungen/2024/2024-10-08_Bundeswaldinventur_2022/2024-10-08_PM_BWI.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "frsaftv5",
+    "kurz": "FrSaftErfrischGetrV Anlage 5",
+    "titel": "Fruchtsaft- und Erfrischungsgetränkeverordnung, Anlage 5 (Mindestgehalt an Fruchtsaft/Fruchtmark in Fruchtnektaren)",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/frsaftv_2004/anlage_5.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "zusatz": "Fruchtsaft- und Erfrischungsgetränkeverordnung (FrSaftErfrischGetrV), Anlage 5; abgerufen am 17.12.2026",
+      "url": "https://www.gesetze-im-internet.de/frsaftv_2004/anlage_5.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "lmiv",
+    "kurz": "LMIV Anhang X",
+    "titel": "Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel (LMIV), Anhang X",
+    "autoren": "",
+    "verlag": "Amt für Veröffentlichungen der Europäischen Union (EUR-Lex)",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32011R1169",
+    "apa": {
+      "org": "Europäisches Parlament und Rat der Europäischen Union",
+      "zusatz": "Verordnung (EU) Nr. 1169/2011, Anhang X Nr. 2 (Verbrauchsdatum); abgerufen am 17.12.2026",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32011R1169"
+    },
+    "web": true
+  },
+  {
+    "id": "imbwfw",
+    "kurz": "IM Baden-Württemberg: Feuerwehr – Historisches",
+    "titel": "Der Rote Hahn – Historisches zur Feuerwehr",
+    "autoren": "",
+    "verlag": "Ministerium des Inneren, für Digitalisierung und Kommunen Baden-Württemberg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://im.baden-wuerttemberg.de/de/sicherheit/feuerwehr/historisches",
+    "apa": {
+      "org": "Ministerium des Inneren, für Digitalisierung und Kommunen Baden-Württemberg",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://im.baden-wuerttemberg.de/de/sicherheit/feuerwehr/historisches",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bfchron",
+    "kurz": "Strumpf (2026): Chronik der Berliner Feuerwehr 1851–2026",
+    "titel": "Chronik der Berliner Feuerwehr 1851–2026",
+    "autoren": "Strumpf, G.",
+    "verlag": "Berliner Feuerwehr",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.berliner-feuerwehr.de/fileadmin/bfw/dokumente/Publikationen/chronik_der_berliner_feuerwehr_1851-2026.pdf",
+    "apa": {
+      "autoren": [
+        "Strumpf, G."
+      ],
+      "verlag": "Berliner Feuerwehr",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.berliner-feuerwehr.de/fileadmin/bfw/dokumente/Publikationen/chronik_der_berliner_feuerwehr_1851-2026.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "tschhuv2",
+    "kurz": "TierSchHuV § 2",
+    "titel": "Tierschutz-Hundeverordnung, § 2 Allgemeine Anforderungen an das Halten",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/tierschhuv/__2.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "zusatz": "Tierschutz-Hundeverordnung (TierSchHuV), § 2 Abs. 4; abgerufen am 17.12.2026",
+      "url": "https://www.gesetze-im-internet.de/tierschhuv/__2.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "skkar",
+    "kurz": "Kompaktlexikon der Biologie: Zahnkaries",
+    "titel": "Zahnkaries",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "2001",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie-kompakt/zahnkaries/13002",
+    "apa": {
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "org": "Kompaktlexikon der Biologie",
+      "url": "https://www.spektrum.de/lexikon/biologie-kompakt/zahnkaries/13002"
+    },
+    "web": true
+  },
+  {
+    "id": "sepg",
+    "kurz": "Lexikon der Ernährung: Propionsäure-Gärung",
+    "titel": "Propionsäure-Gärung",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "2001",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/ernaehrung/propionsaeure-gaerung/7238",
+    "apa": {
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "org": "Lexikon der Ernährung",
+      "url": "https://www.spektrum.de/lexikon/ernaehrung/propionsaeure-gaerung/7238"
+    },
+    "web": true
+  },
+  {
+    "id": "spebr",
+    "kurz": "Lexikon der Chemie: enzymatische Bräunung",
+    "titel": "enzymatische Bräunung",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "1998",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/chemie/enzymatische-braeunung/2989",
+    "apa": {
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "org": "Lexikon der Chemie",
+      "url": "https://www.spektrum.de/lexikon/chemie/enzymatische-braeunung/2989"
+    },
+    "web": true
+  },
+  {
+    "id": "dojbbv",
+    "kurz": "Dörken & Jagel (2012): Besenheide und Schneeheide",
+    "titel": "Besenheide und Schneeheide – Winterblüher der Friedhöfe",
+    "autoren": "Dörken, V. M., Jagel, A.",
+    "verlag": "Bochumer Botanischer Verein",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.zobodat.at/pdf/Jahrb-Bochumer-Bot-Ver_3_0203-0209.pdf",
+    "apa": {
+      "autoren": [
+        "Dörken, V. M.",
+        "Jagel, A."
+      ],
+      "zusatz": "Jahrbuch des Bochumer Botanischen Vereins 3, S. 203–209",
+      "verlag": "Bochumer Botanischer Verein",
+      "url": "https://www.zobodat.at/pdf/Jahrb-Bochumer-Bot-Ver_3_0203-0209.pdf"
+    },
+    "web": true
   }
 ]

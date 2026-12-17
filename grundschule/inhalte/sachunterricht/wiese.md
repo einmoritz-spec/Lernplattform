@@ -5,28 +5,24 @@ klassen: 1, 2
 kurz: Gräser, Wiesenblumen, Insekten und Kleintiere – die Wiese als Lebensgemeinschaft.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/wiese.svg
-buch: bfp 15 | lkb 12, 78, 127
+buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1
 schlagworte: Wiese, Gräser, Löwenzahn, Gänseblümchen, Klee, Margerite, Insekten, Heuschrecke, Schmetterling, Regenwurm, Mähen, Blühwiese, Becherlupe
 ---
 ## Sachinfo
 ### Lebensraum Wiese
-Eine Wiese ist eine **Lebensgemeinschaft** aus Gräsern, Kräutern, Blumen und vielen Tieren. Sie entsteht durch regelmäßiges **Mähen oder Beweiden** – ohne den Menschen würden dort langsam Büsche und Bäume wachsen. Es gibt **Fettwiesen** (viele Nährstoffe, wenige Arten) und **Magerwiesen** (nährstoffarm, sehr artenreich). Eine **Blumenwiese** mit Margerite, Wiesen-Salbei, Klee, Hahnenfuß und Glockenblume bietet Nahrung für Insekten. [[ohne Beleg]]
+Artenreiche Wiesen entwickeln sich nur auf **nährstoffarmen Böden**; auf mineralstoffreichem Boden dominieren Löwenzahn und Gräser. [[lkb 78]] Ohne Eingriffe des Menschen stünde am Ende der natürlichen Entwicklung (Sukzession) in Mitteleuropa ein Wald. [[lkb 133]] Auf einer artenreichen Wiese wachsen Pflanzen wie Flockenblume, Schafgarbe oder Wilde Möhre; Insekten finden dort fast das ganze Jahr über Nahrung – vorausgesetzt, es wird selten und nicht alles auf einmal gemäht. [[bfp 15]]
 
 ### Stockwerke der Wiese
-- **Boden:** Regenwurm, Ameisen, Maulwurf [[ohne Beleg]]
 - **Kraut- und Grasschicht:** Heuschrecken, Käfer, Ameisen, Spinnen
 - **Blütenschicht:** Bienen, Hummeln, Schmetterlinge, Schwebfliegen
 
 Auch Vögel (Feldlerche, Star) und Säugetiere (Feldhase, Maus, Igel) nutzen die Wiese.
 
-### Typische Wiesenpflanzen
-Gräser (Knäuelgras, Wiesen-Fuchsschwanz), Wiesen-Schaumkraut, Löwenzahn, Gänseblümchen, Spitzwegerich, Weißklee, Rotklee, Margerite, Hahnenfuß, Wiesen-Flockenblume. Viele sind **Nahrungspflanzen** für Raupen. [[ohne Beleg]]
-
 ### Bedeutung und Gefährdung
-Wiesen sind Futter für Nutztiere, Lebensraum für **Insekten** und Vögel, speichern Wasser und schützen den Boden. Blühende, selten gemähte Wiesen sind besonders artenreich – doch sie sind seltener geworden: durch **intensive Düngung**, **frühes Mähen** und **Bebauung**. Naturnahe Pflege (**ein- bis zweimal im Jahr mähen**, Randstreifen stehen lassen) hilft Insekten. Auch ein **Rasen** im Garten kann zur Blumenwiese werden. [[ohne Beleg]]
+**Vom Rasen zur Blumenwiese:** Es genügt nicht, das häufige Mähen einzustellen – der Boden muss „ausgemagert“ werden, etwa durch konsequente, zweimal pro Jahr stattfindende Mahd, bei der das Heu entfernt wird. Auch dann kann es mehr als 10 Jahre dauern, bis sich die Artenvielfalt merklich erhöht. [[lkb 78]]
 
 ### Verhaltensregeln
-Beim Erkunden Pflanzen und Tiere **nicht unnötig stören**: auf den Wegen bleiben, Pflanzen nicht ausreißen, Tiere nur kurz in Becherlupen beobachten und wieder freilassen. Im Frühjahr nicht in Wiesen gehen, in denen **Wildtiere** brüten. **Zecken beachten** (lange Kleidung, danach absuchen) und Kinder mit **Allergien** schützen. [[ohne Beleg]]
+**Zecken:** Beim Durchstreifen von Wiesen helle, körperbedeckende Kleidung und festes Schuhwerk tragen; die wichtigste Maßnahme danach ist, den ganzen Körper und die Kleidung gründlich nach Zecken abzusuchen. [[nlgazk 1]]
 
 > Ein Löwenzahn ist eigentlich viele kleine Blüten in einem Körbchen.
 

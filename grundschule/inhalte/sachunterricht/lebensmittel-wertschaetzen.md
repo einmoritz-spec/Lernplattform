@@ -5,12 +5,11 @@ klassen: 2, 3, 4
 kurz: Warum so viele Lebensmittel im Müll landen, was in ihnen steckt, mit den Sinnen prüfen statt wegwerfen, Mindesthaltbarkeits- und Verbrauchsdatum, richtig lagern, Resteküche und Initiativen, die Lebensmittel retten.
 lehrplan: lsa-s34-konsum, he-s-gesellschaft, he-s-natur, he-s-beurteilen, th15-s-12, pr-ne, pr-sowi-tb4, pr-nawi-dah4
 bild: sachunterricht/lebensmittel-wertschaetzen.svg
-buch: zgt 1–13 | mlr 2–8 | laf 23, 75 | lef 15, 29, 45, 47, 51
+buch: zgt 1–13 | mlr 2–8 | laf 23, 75 | lef 15, 29, 45, 47, 51 | spebr 1
 schlagworte: Lebensmittelverschwendung, Lebensmittel retten, Lebensmittelabfall, wegwerfen, Reste, Resteküche, Resteverwertung, Mindesthaltbarkeitsdatum, MHD, Verbrauchsdatum, Haltbarkeit, Schimmel, Lagerung, Kühlschrank, Vorratsschrank, Gefrierfach, krummes Gemüse, Foodsharing, Tafel, Retterbox, Mensa, Zu gut für die Tonne, Gelbes Band, Mundraub, Nachernte, reif, Fruchtreife, braune Äpfel, Apfel, Wasser, Ressourcen, Einkaufen
 ---
 ## Sachinfo
 Lebensmittel sind doppelt wertvoll: Sie sind unsere **Mittel zum Leben**, und in ihnen stecken Wasser, Energie, gesunder Boden und die Arbeit vieler Menschen. Wer sie wegwirft, verschwendet all das. Das Thema setzt deshalb bei dem an, was Kinder selbst beeinflussen können: Pausenbrot, Reste, Aufbewahrung. Die Zahlen stammen aus dem Lehrkräfteheft „Zu gut für die Tonne!“ (Stand Mai 2025). [[zgt 4]]
-
 
 ### Was und wie viel werfen wir weg? [[zgt 1]]
 - **Weltweit:** Etwa 14 % aller erzeugten Lebensmittel erreichen den Handel nicht (FAO 2019). In Haushalten, Gastronomie und Handel werden weitere rund 931 Millionen Tonnen weggeworfen (UNEP 2021).
@@ -19,7 +18,6 @@ Lebensmittel sind doppelt wertvoll: Sie sind unsere **Mittel zum Leben**, und in
 - **Was?** Vermeidbare Abfälle im Haushalt: Obst und Gemüse 35 %, Zubereitetes 15 %, Brot und Backwaren 13 %, Getränke 12 %, Milchprodukte 9 %, Sonstiges 7 %, Fertigprodukte 6 %, Fleisch, Wurst und Fisch 4 % (GfK 2021, gerundet).
 - Das BZfE-Heft „Mission: Lebensmittel retten“ (2026) nennt rund 75 kg pro Person und Jahr; am häufigsten landen Obst und Gemüse im Müll, danach Brot und Backwaren. [[mlr 2]] [[mlr 4]]
 - Die Landfibel (Stand Juni 2025) schreibt: „In Deutschland entstehen jedes Jahr rund 11 Millionen Tonnen Lebensmittelabfälle. Der Großteil der Lebensmittelabfälle fällt in privaten Haushalten an. Jede Verbraucherin bzw. jeder Verbraucher wirft etwa 78 Kilogramm Lebensmittel im Jahr weg. Hauptgrund ist der Verderb frischer und zubereiteter Lebensmittel.“ [[laf 23]]
-- Die 78 kg der Landfibel sind vermutlich der ältere Wert für das Berichtsjahr 2020; das Lehrkräfteheft nennt für 2022 74,5 kg (siehe oben). [[ohne Beleg]]
 
 ### Warum werfen wir Lebensmittel weg? [[zgt 1]]
 Lebensmittel sind jederzeit zu haben; woher sie kommen und wie viel Aufwand in ihnen steckt, erleben die meisten nicht mehr selbst. Gründe für vermeidbare Abfälle im Haushalt (GfK 2021, gerundet):
@@ -38,7 +36,7 @@ Für ein Kilogramm Äpfel werden mehr als 800 Liter Wasser gebraucht – rund zw
 
 **Der Weg des Apfels:** Blüte im Frühjahr, Ernte von September bis Oktober. In Niederstammanlagen pflücken Erntehelfer ohne Leiter in Großkisten. Im Obstpacklager werden die Äpfel gewaschen, nach Größe und Farbe sortiert, getrocknet und verpackt. Sommeräpfel werden schnell verkauft, Winteräpfel halten sich kühl, feucht und mit wenig Sauerstoff gelagert bis zu einem Jahr. Etwa die Hälfte der Äpfel im Handel kommt aus Deutschland. An jeder Station können Äpfel aussortiert werden: Würmer, komische Form, zu klein, Druckstellen, schrumpelig.
 
-**Warum wird ein Apfelschnitz braun?** Beim Aufschneiden reagieren Stoffe aus dem Fruchtfleisch mit Hilfe eines Enzyms mit dem Sauerstoff der Luft. Zitronensaft (Vitamin C, Säure) bremst das. Ein brauner Schnitz ist nicht verdorben. [[ohne Beleg]]
+**Warum wird ein Apfelschnitz braun?** In der heilen Zelle sind Enzyme und bestimmte Pflanzenstoffe (Polyphenole) getrennt. Beim Aufschneiden werden Zellen zerstört, und die Enzyme verwandeln diese Stoffe mit dem Sauerstoff der Luft in braune Verbindungen (**enzymatische Bräunung**) – das passiert auch bei Bananen und Kartoffeln. [[spebr 1]]
 
 ### Schön ist nicht gleich lecker [[mat mlr:4]] [[mlr 2, 4, 6]]
 Optisch perfektes Obst und Gemüse schmeckt nicht zwingend besser als „lustig gewachsenes“ – eine krumme Möhre oder ein Apfel mit Verwachsungen ist genauso gut. Obst schmeckt am besten, wenn es **reif** ist: Beim Vergleich unterschiedlich reifer Früchte (eine Banane mit vielen braunen Stellen und eine mit gelb-grüner Schale, eine sehr reife und eine harte Pflaume, eine ganz rote und eine noch grün-weiße Erdbeere) merken die Kinder, wie sich Obst beim Reifen verändert. Auch **braun gewordene Apfelstücke** schmecken kaum anders als helle – das zeigt ein einfacher Versuch. [[mlr 5]]

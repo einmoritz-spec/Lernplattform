@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Vielfalt, wo und wie es wächst, ein Apfel von innen, der Weg der Möhre, unperfektes Obst und Gemüse mit allen Sinnen.
 lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th15-s-2, pr-ges, pr-ls-ges, pr-nawi-tb4
 bild: sachunterricht/obst-gemuese.svg
-buch: mog 2–8 | oss 1–3 | mot 1–4 | mes 9–13 | sas 12–15 | laf 69 | lef 17, 23, 25, 33
+buch: mog 2–8 | oss 1–3 | mot 1–4 | mes 9–13 | sas 12–15 | laf 69 | lef 17, 23, 25, 33 | mfj 8, 35
 schlagworte: Obst, Gemüse, Vielfalt, Apfel, Kerngehäuse, Möhre, Möhrensorten, Weg der Möhre, Ernte, unperfekt, krumm, Handelsklasse, Schönheitsfehler, Sinnesparcours, SinnExperiment, Krallengriff, Obstsalat, Rohkost, Kernobst, Steinobst, Beerenobst, Zitrusfrüchte, Exoten
 ---
 ## Sachinfo
@@ -103,8 +103,6 @@ Eine gewohnte und eine „unperfekte“ Möhre (krumm, frisch geerntet oder ande
 ### Geheimbotschaften auf Bananen [[lef 33]]
 Bananen können keine Geheimnisse für sich behalten. Sticht man mit einer Nadel Buchstaben in die Schale, sieht man erst mal nichts. Doch nach einiger Zeit enthüllt die Banane die geheime Botschaft. Das passiert, weil man beim Piksen in der Banane Stoffe durcheinanderwirbelt. An den Einstichlöchern trifft die wilde Mischung auf den Sauerstoff aus der Luft. Der färbt die Stellen braun – außer man träufelt Zitronensaft über die Löcher. Das Vitamin C der Zitrone hält das Braunwerden auf. Der Zitronen-Trick klappt auch bei geschnittenen Äpfeln oder Birnen, die man in der Brotdose mitnehmen will.
 
-Mit einer Stecknadel oder einem Zahnstocher arbeiten; nach dem Versuch die Banane bald essen. [[ohne Beleg]]
-
 ## Rezepte
 :::rezept Gemüsesticks [[mat mog:8]]
 portionen: 4 Portionen
@@ -172,7 +170,7 @@ gruppe: Süße Speisen
 ### Aus der Leckerfibel [[lef 33]]
 - **Bananenmilch:** Smoothies bestehen meist aus Obstpüree und Saft. Bananenmilch kann man ganz einfach herstellen: Frucht einfach im Küchenmixer zerkleinern und Milch dazugeben.
 
-Die Leckerfibel nennt hierzu keine Hygiene- oder Allergiehinweise. Für die Praxis: Hände waschen, Milchunverträglichkeiten vorher erfragen, den Mixer bedienen Erwachsene. [[ohne Beleg]]
+Die Leckerfibel nennt hierzu keine Hygiene- oder Allergiehinweise. Für die Praxis: vor Projektstart Allergien und Unverträglichkeiten per Elternbrief abfragen [[mfj 8]]; Küchenpraxis beginnt mit gründlichem Händewaschen. [[mfj 35]]
 
 ### Aus dem Grundschulmagazin
 - **Heimisch oder exotisch?** Die Kinder ordnen Sorten zu (Apfel, Birne, Radieschen – Banane, Ananas, Mango), besprechen, warum manche Pflanzen bei uns nicht wachsen, und entdecken im Reifezeitenkalender, wann heimisches Obst und Gemüse geerntet wird. Mehr unter [Saison, Region und Klima](#/thema/sachunterricht/saison-region). [[gsm-2022-6 20]]

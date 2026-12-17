@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Milchzähne, Zahnwechsel, Zahnarten und richtiges Zähneputzen.
 lehrplan: lsa-s12-koerper, he-s-natur, th26-s-1, th26-s-5, th15-s-2, pr-ges
 bild: sachunterricht/zahn.svg
-buch: mes 18
+buch: mes 18 | skkar 1
 schlagworte: Zähne, Milchzähne, bleibende Zähne, Zahnwechsel, Schneidezahn, Eckzahn, Backenzahn, Karies, Zähneputzen, KAI-Methode, Zahnarzt, Zucker
 ---
 ## Sachinfo
@@ -30,7 +30,7 @@ Ab etwa 6 Jahren beginnt der **Zahnwechsel**: Die Wurzeln der Milchzähne lösen
 
 Zähne wollen kauen und beißen – knackiges Obst und Gemüse und Vollkornbrot halten sie fit; Milch und Käse machen Knochen und Zähne stark, Wasser spült die Zähne sauber. Zähne brauchen **Esspausen**, und vor dem Einschlafen wird kein Bonbon mehr gelutscht. Zähneputzen nicht vergessen! „Unser Essen enthält auch Säuren“ – „Schütze deshalb deine Zähne. Putze sie morgens und abends gründlich. Süßes und Limo bitte nur ganz selten!“ [[mes 18]]
 
-Zucker schadet den Zähnen vor allem, weil Bakterien im Zahnbelag daraus Säuren bilden. [[ohne Beleg]]
+Bei Karies wird der Zahn durch Säuren entkalkt, die Bakterien beim Abbau von Zuckern bilden; entscheidend sind dabei bakterienreiche Zahnbeläge (Plaques). [[skkar 1]]
 
 > Gesunde Milchzähne sind wichtig – sie halten den Platz für die bleibenden Zähne frei.
 
@@ -44,7 +44,6 @@ Zucker schadet den Zähnen vor allem, weil Bakterien im Zahnbelag daraus Säuren
 
 ## Versuche
 ### Zahnschmelz und Säure (Ei-Versuch) [[mat mes:16]]
-Eierschale besteht aus Kalk, ähnlich wie Zahnschmelz. Ein hartgekochtes Ei über Nacht in Cola legen, ein zweites in Essig, ein drittes in Wasser (Vergleich). Am nächsten Tag vergleichen: verfärbt, angegriffen? Im Essig löst sich die Schale auf. Ergebnis: Säure greift Kalk an – und schadet dem Zahnschmelz. [[ohne Beleg]]
 
 **Variante mit Zahnpasta** („Warum ist Zähneputzen so wichtig?“): Ein rohes Ei zur Hälfte mit Fluorid-Zahnpasta einreiben, 15 Minuten warten, die Zahnpasta abwaschen und das Ei für 5 Minuten in ein Glas mit Essig legen. Vorher vermuten (Die Eischale verfärbt sich. / Es bilden sich Bläschen. / Es passiert nichts.), dann beobachten, die Vermutung überprüfen und erklären. [[mes 18]]
 

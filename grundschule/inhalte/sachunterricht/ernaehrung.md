@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Ernährungspyramide, Frühstück und Pausenbrot, Süßes als Extra, gut für dich und die Umwelt – und Projekttage Ernährung.
 lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th26-s-5, th15-s-2, he-s-beurteilen, pr-ges, pr-sowi-tb4, pr-ls-ges
 bild: sachunterricht/ernaehrung.svg
-buch: epp 1 | lef 6–63 | mes 2–7, 14–15 | mfj 14–16 | sas 3–8, 22–23 | ptg 2–6
+buch: epp 1 | lef 6–63 | mes 2–7, 14–15 | mfj 14–16 | sas 3–8, 22–23 | ptg 2–6 | frsaftv5 1 | lmiv 1
 schlagworte: Ernährung, Ernährungskreis, Ernährungspyramide, Obst, Gemüse, Getreide, Milch, Wasser, Zucker, Pausenbrot, Frühstück, saisonal, regional, Lebensmittelverschwendung, Ampelfarben, Portion, Pyramidenfrühstück, Projekttag, Mission, Feinschmecker
 ---
 ## Sachinfo
@@ -29,9 +29,6 @@ Im Entdeckerheft für Kinder heißt es: „Wenn du alle Bausteine mit gleichen L
 
 Ältere Hefte (*Schmecken mit allen Sinnen* 2019, *Milchforscher* 2017) zeigen eine frühere Fassung, in der Milch, Fisch, Fleisch, Wurst und Eier eine gemeinsame Ebene bilden und andere Bausteinzahlen gelten (zum Beispiel drei Milchportionen).
 
-### Was der Körper braucht
-Ausgewogene Ernährung liefert dem Körper **Energie** (Kohlenhydrate, Fette), **Baustoffe** (Eiweiß), **Schutzstoffe** (Vitamine, Mineralstoffe), **Ballaststoffe** und **Wasser**. Die DGE zeigt das außerdem im **Ernährungskreis**. [[ohne Beleg]]
-
 ### Frühstück und Pausenbrot [[mfj 14]] [[mes 4–5]]
 Ein **Pyramidenfrühstück** besteht aus vier Bausteinen: **Brot oder ungesüßte Frühstücksflocken** (am besten Vollkorn), **Milch oder ein Milchprodukt**, **Gemüse oder Obst der Saison** und ein **Getränk** (zum Beispiel Wasser oder ungesüßter Früchtetee). Manche Kinder frühstücken ausgiebig zu Hause, andere bekommen erst in der Schule Appetit – für beide gilt: **zweimal frühstücken**, ein kleines und ein größeres Frühstück ergänzen sich. Zu einem echten **Fitmacher-Pausenbrot** gehören Vollkornbrot und buntes Gemüse oder Obst – nichts Süßes und keine verpackten Fertigprodukte; das ist gut für dich und die Umwelt. Süße Frühstücksflakes, Schokohörnchen und fertige Milchmischgetränke zählen zu den Süßigkeiten in der Pyramidenspitze. Mehr: [Milch und Milchprodukte](#/thema/sachunterricht/milch), [Getreide und Brot](#/thema/sachunterricht/getreide-brot). [[mfj 15]]
 
@@ -45,9 +42,6 @@ Die Vorliebe für Süßes ist angeboren, Zucker muss nicht tabu sein. Problemati
 Klimafreundlich essen heißt: reichlich Gemüse, Obst und Getreideprodukte, Gemüse und Obst aus der Nähe, Pausenbrot ohne Plastik, auch Obst essen, das nicht schön aussieht, Leitungswasser trinken, mittags das Essen mit viel Gemüse wählen, nur so viel nehmen, wie man essen kann, Reste aus der Brotdose später essen und kurze Wege zu Fuß oder mit dem Rad gehen. Die Gründe im Entdeckerheft: Ist der Weg in den Mund kurz, entsteht weniger CO2; Gemüse verursacht viel weniger Treibhausgase als Fleisch; die Müllberge sind schon jetzt riesig und die Meere voller Plastik; Lebensmittel sind zu wertvoll für die Tonne; zu Fuß und mit dem Rad bleibt die Luft sauber und man hält sich fit. Mehr: [Saison, Region und Klima](#/thema/sachunterricht/saison-region). [[mes 15]]
 
 Am besten das kaufen, was aus heimischem Anbau verfügbar ist: Frisch geerntetes Obst und Gemüse ist besonders lecker, und die kürzeren Transportwege schonen die Umwelt. [[mog 2]]
-
-### Lebensmittelkennzeichnung
-Zutatenlisten, Nährwerttabelle, Bio-Siegel, Haltungsform-Kennzeichnung, Nutri-Score. Kinder lernen, einfache Angaben zu lesen. **Allergene** müssen gekennzeichnet sein. [[ohne Beleg]]
 
 ### Frühstück aus aller Welt
 Das Frühstück ist für unseren Körper wie Energie für eine leere Batterie. Jedes Land hat dafür seine eigenen Speisen. In Deutschland ist das Brot eine typische Stärkung für den Tag. [[lef 6]]
@@ -73,7 +67,7 @@ Sie geben unseren Speisen und Getränken erst die richtige Würze, das besagt sc
 ### Was steckt in Getränken?
 In Getränken sind Früchte zum Beispiel als Fruchtmark enthalten. Das ist eine Art Fruchtpüree. So viel Fruchtanteil ist mindestens in: Limonade 0 %, Fruchtsaftgetränk 6 %, Fruchtnektar 25 %, Fruchtsaft 100 %. [[lef 40]]
 
-Die Werte für Fruchtsaftgetränk und Fruchtnektar sind jeweils der niedrigste Mindestanteil; er hängt von der Frucht ab. Ein Fruchtsaftgetränk aus Zitrusfrüchten enthält mindestens 6 %, aus anderen Früchten mindestens 10 %, aus Kernobst (Äpfel, Birnen) oder Trauben mindestens 30 % (Leitsätze für Erfrischungsgetränke). Bei Fruchtnektar liegt der Mindestanteil je nach Frucht zwischen 25 und 50 %, bei Apfel und Birne bei 50 %. [[ohne Beleg]]
+Der Mindestanteil hängt von der Frucht ab: Bei Fruchtnektar schreibt die Fruchtsaft- und Erfrischungsgetränkeverordnung je nach Frucht 25 bis 50 % vor, bei Äpfeln und Birnen 50 %. [[frsaftv5 1]]
 
 Übrigens: Wenn „100 Prozent Frucht“ auf der Packung steht, ist auch nur der Saft von Früchten enthalten. Allerdings ist der Saft deshalb nicht zuckerfrei. Es wurde dann zwar kein Zucker zugesetzt, aber der natürliche (Frucht-)Zuckergehalt des Obstes kann ebenfalls hoch sein. Also in Maßen genießen! Am besten mischt man den Saft mit Wasser zur Schorle. Wenn Kinder und Jugendliche regelmäßig zu viel Koffein trinken, können sie Konzentrationsschwierigkeiten und Schlafprobleme bekommen. [[lef 39]]
 
@@ -91,7 +85,7 @@ Schimmel ist weiß, grau oder grün-bläulich und riecht nach Erde; falsch gelag
 
 Bakterien können sich bei Kälte nicht oder nur langsam vermehren, deshalb bleibt gefrorenes Essen länger haltbar. Fischfleisch wird deshalb schon auf dem Meer tiefgekühlt. [[lef 49]]
 
-Auf der Packung steht genau „zu verbrauchen bis“ (Verbrauchsdatum). [[ohne Beleg]]
+Auf der Packung steht dann genau „zu verbrauchen bis“ (Verbrauchsdatum). [[lmiv 1]]
 
 Mehr dazu, warum Lebensmittel im Müll landen und wie man sie lagert: [Lebensmittel wertschätzen](#/thema/sachunterricht/lebensmittel-wertschaetzen).
 
@@ -114,7 +108,7 @@ Die Lust auf Süßes ist uns angeboren. Denn Süßes ist in der Natur nur selten
 - **Kinder viel selbst machen lassen** – das Ergebnis muss nicht perfekt sein.
 - **Alle Lebensmittel und die Umwelt wertschätzen** und zum Weitermachen zu Hause motivieren.
 - **Vorbild sein und zusammenarbeiten:** Eltern, Kollegium, Küchenpersonal und Caterer.
-- **Allergien und Unverträglichkeiten** vor jeder Praxis mit einem Elternbrief abfragen; Familien essen unterschiedlich (zum Beispiel vegetarisch, halal, koscher, vegan). Keine Bewertung von Familien oder Körpern, keine Diäten oder Gewichtsthemen. [[ohne Beleg]]
+- **Allergien und Unverträglichkeiten** vor Projektstart mit einem Elternbrief abfragen. [[mfj 8]]
 
 > Über Essen wird nicht wertend gesprochen. Jedes Kind hat seinen eigenen Geschmack – und wer etwas nicht mag, probiert vielleicht beim nächsten Mal.
 

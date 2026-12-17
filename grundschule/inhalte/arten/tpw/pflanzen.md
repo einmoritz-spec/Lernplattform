@@ -100,7 +100,7 @@ Blüte: rosa bis violettrot, in dichten Trauben aus kleinen Glöckchen (etwa 4 m
 Wächst: auf nährstoffarmen, sauren, eher trockenen Böden in Hochmooren und Heiden; oft in Küstennähe
 Wusstest du: Die Besenheide heißt auch Heidekraut. Für Insekten ist sie eine wichtige Nahrungsquelle.
 Erkennen: wächst sehr langsam · lichtliebend
-Mehr: Die Blüten haben 4 Zipfel. Die Pflanze liebt Licht und wächst nur langsam; als Insektenweide ist sie wertvoll. Sie blüht spät im Jahr (August bis Oktober), wenn sonst wenig blüht – darum ist sie eine wichtige Insektenweide. Das Buch nennt hier Mai bis Juli; das ist ein Fehler, nach botanischen Floren blüht die Besenheide im Spätsommer und Herbst. [[ohne Beleg]]
+Mehr: Die Blüten haben 4 Zipfel. Die Pflanze liebt Licht und wächst nur langsam; als Insektenweide ist sie wertvoll. Das Buch nennt als Blütezeit Mai bis Juli; die natürliche Blütezeit der Besenheide liegt aber zwischen August und Oktober. [[dojbbv 206]]
 :::
 
 :::steckbrief Schwarze Krähenbeere [[tpw 246–247]]

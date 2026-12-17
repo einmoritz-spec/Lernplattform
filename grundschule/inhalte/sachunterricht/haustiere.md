@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Welches Tier passt zu mir? Kleintiere, Hunde, Katzen, Fische und Vögel richtig halten, ihre Körpersprache verstehen und Verantwortung übernehmen.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-4, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/haustiere/collie.webp
-buch: htf 6–59
+buch: htf 6–59 | tschhuv2 1
 schlagworte: Haustier, Heimtier, Kaninchen, Meerschweinchen, Ratte, Degu, Farbmaus, Hamster, Hund, Hunderasse, Katze, Katzenrasse, Guppy, Goldfisch, Aquarium, Wellensittich, Kanarienvogel, Nymphensittich, Terrarium, Körpersprache, Tierheim, Züchter, Qualzucht, Mikrochip, Kastration, artgerecht, Tierschutz, Verantwortung
 ---
 ## Sachinfo
@@ -33,7 +33,7 @@ Je nach Alter, Rasse und Charakter kann ein Tier auch mehr Zeit und Geld brauche
 
 ### Woher bekomme ich mein Tier? [[htf 30–31]]
 - **Tierheim:** Die Beschäftigten kennen Geschichte und Charakter der Tiere und helfen bei der Wahl. Das Lieblingstier vorher mehrmals besuchen.
-- **Züchterinnen und Züchter:** Die ersten Lebensmonate prägen das Verhalten. Gute Züchter haben wenige Tiere, die mit Mutter, Geschwistern und Menschen zusammenleben, und fragen nach, ob die Familie gut für das Tier sorgen kann. Hunde- und Katzenwelpen sollen frühestens mit acht Wochen von der Mutter getrennt werden – für Hunde schreibt das die Tierschutz-Hundeverordnung vor. [[ohne Beleg]]
+- **Züchterinnen und Züchter:** Die ersten Lebensmonate prägen das Verhalten. Gute Züchter haben wenige Tiere, die mit Mutter, Geschwistern und Menschen zusammenleben, und fragen nach, ob die Familie gut für das Tier sorgen kann. Ein Hundewelpe darf nach der Tierschutz-Hundeverordnung erst im Alter von über acht Wochen vom Muttertier getrennt werden. [[tschhuv2 1]]
 - **Handel:** Händler kennen ihre Tiere weniger gut. Hinter Online-Angeboten wie „süße Welpen, günstig und sofort“ stecken manchmal Kriminelle; die Welpen sind oft krank. Immer zuerst den Anbieter besuchen. [[htf 23]]
 - **Nie als Überraschungsgeschenk:** Viele verschenkte Tiere landen kurz danach im Tierheim – besonders nach Ostern, Weihnachten und Tierfilmen. Ausgesetzte Tiere verhungern, werden überfahren oder gefressen.
 
@@ -399,7 +399,6 @@ bild: sachunterricht/haustiere/goldfisch.webp
 gruppe: Fische
 Haltung: große Fische im Gartenteich, kleine auch im Aquarium (mindestens 100 cm lang)
 Alter und Größe: bis zu 25 Jahre, bis 41 cm lang
-Besonders: eines der ältesten Haustiere, die nur zur Freude gehalten werden [[ohne Beleg]]
 Text: Mit seinen großen Augen sieht er mehr als ein Mensch. In ein rundes Glas gehört er nicht.
 :::
 
@@ -480,7 +479,6 @@ Besonders: freundlich und recht anspruchslos
 - Goldfische leben im runden Glas – darin fehlen Platz, Sauerstoff und Orientierung.
 - Ein Spiegel soll dem Vogel Gesellschaft leisten – er verwirrt ihn nur.
 - Katzen bekommen Milch – viele bekommen davon Durchfall.
-- Ein wedelnder Schwanz heißt immer „freundlich“ – auf den ganzen Körper achten: Ohren, Blick, Haltung. [[ohne Beleg]]
 
 ## Bilder
 ![Kaninchen](sachunterricht/haustiere/kaninchen.webp)

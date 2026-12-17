@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Was ein Feuer braucht, wie man es löscht und wie man sich im Brandfall verhält.
 lehrplan: lsa-s34-energie, he-s-natur, th26-s-8, th26-s-6, th15-s-10, th15-s-12, pr-nawi-tb2, pr-nawi-tb1
 bild: sachunterricht/feuer.svg
-buch: lfr 16–19, 39–45, 63–67, 78–86, 142–149, 162–165
+buch: lfr 16–19, 39–45, 63–67, 78–86, 142–149, 162–165 | imbwfw 1 | bfchron 1
 schlagworte: Feuer, Verbrennung, Verbrennungsdreieck, brennbares Material, Sauerstoff, Zündtemperatur, Mengenverhältnis, löschen, Ersticken, Kühlen, Fettexplosion, Brandrauch, Kohlenmonoxid, Rauchwarnmelder, Fluchtweg, Sammelstelle, Rettungszeichen, Notruf, 112, fünf W, Sirene, Feuerwehr, Retten, Löschen, Bergen, Schützen, Brandschutzerziehung
 ---
 ## Sachinfo
@@ -139,7 +139,7 @@ Die Aufgaben der Feuerwehr: **Retten** (Menschen und Tiere in Not, z. B. Eingesc
 
 In Deutschland gibt es etwa 23.500 Feuerwehren: **Freiwillige Feuerwehren** (etwa 22.700, ehrenamtlich, also unbezahlt; sie arbeiten bei größeren Einsätzen mit den Nachbarorten zusammen), **Berufsfeuerwehren** (hauptamtlich, in 24-Stunden-Schichten, in Städten über 100.000 Einwohner; ihre Wachen sind rund um die Uhr besetzt, oft übernehmen sie auch den Rettungsdienst) und **Werkfeuerwehren** (in großen Betrieben mit erhöhtem Gefahrenpotenzial wie Werften, Raffinerien oder Flughäfen, mit Spezialfahrzeugen). Die Aufgaben sind bei allen gleich, nur Dienstherr und Bezahlung unterscheiden sich; alle sind in Alarmbereitschaft und unterstützen sich gegenseitig. [[lfr 162]] [[lfr 164]] Mehr in [Feuerwehr, Polizei und Hilfsorganisationen](#/thema/sachunterricht/hilfe-institutionen).
 
-Zur Geschichte: Organisierte Löschmannschaften gab es schon früh (in Hamburg die „Wittkittel“ seit 1676). Als erste Freiwillige Feuerwehren in Deutschland gelten Meißen (1841) und Durlach (1846); die erste Berufsfeuerwehr entstand 1851 in Berlin. [[ohne Beleg]]
+Zur Geschichte: Zu den ältesten Freiwilligen Feuerwehren gehört die in Durlach (heute Karlsruhe-Durlach), gegründet 1846 [[imbwfw 1]]; 1851 entstand in Berlin die erste Berufsfeuerwehr Deutschlands. [[bfchron 1]]
 
 ## Typische Fehler
 - „Feuer braucht Hitze.“ Genauer: Feuer braucht eine bestimmte **Zündtemperatur** (Entzündungstemperatur); dazu brennbares Material, Sauerstoff und das richtige Mengenverhältnis.
@@ -179,8 +179,6 @@ Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselst
 - **Notruf üben** mit dem Notruf-Abfrage-Blatt und Bildkarten von Brandsituationen: Situationen ruhig, vollständig und mit Worten statt Gesten beschreiben, deutlich sprechen. Mit der Notruf-Übungsanlage (zwei schnurlose Telefone in verschiedenen Räumen, Verbindung nur bei richtig gewählter 112) wird es realitätsnah. [[lfr 145–146]] [[mat lfr:11]]
 - **Rauchhaus-Vorführung** durch die Feuerwehr (Modell mit Nebelmaschine). [[lfr 66]]
 - **Besuch bei der Feuerwehr:** Schutzkleidung, Atemschutz, Fahrzeugkunde, Fragen an die Feuerwehr. [[mat lfr:12]]
-### Weitere Ideen
-- **Rauchwarnmelder-Check** zu Hause. [[ohne Beleg]]
 
 ## Spiele und Methoden
 ### Aus dem Ordner [[lfr 44, 81, 197–199]]
@@ -194,8 +192,6 @@ Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselst
 ### Aus dem Ordner [[lfr 58–59, 83–84, 143]]
 - **Hilfen:** Bildkarten, Lückentexte mit Wortkasten, Notruf-Abfrage-Blatt oder die Hand als Merkhilfe für die fünf W.
 - **Fordern:** maßstabsgetreue Zeichnung des Klassenzimmers auf Millimeterpapier mit Fluchtwegen; brennbare Flüssigkeiten (nur die Dämpfe brennen); Funktionsweise des Rauchwarnmelders.
-### Hinweis
-- Bei Kindern mit Brand-Erfahrung behutsam vorgehen. [[ohne Beleg]]
 
 ## Wortschatz
 - Verbrennungsdreieck: brennbares Material, Sauerstoff, Zündtemperatur
