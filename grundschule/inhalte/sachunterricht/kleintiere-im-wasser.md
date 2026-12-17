@@ -122,7 +122,7 @@ Aus den Porträts lässt sich ablesen, wovon sich die Kleintiere ernähren:
 | **Räuber** | Libellenlarven, [[art Gelbrandkäfer]] (Larve und Käfer), [[art Stabwanze]], [[art Wasserskorpion]], [[art Schwimmwanze]], [[art Rückenschwimmer]], Strudelwürmer, [[art Hundeegel]], [[art Wasserspinne]], [[art Süßwassermilben]] |
 | **Pflanzenfresser, Weidegänger** | Schnecken raspeln Algen ab ([[art Spitzschlammschnecke]], [[art Teichnapfschnecke]]); Großer Kolbenwasserkäfer (erwachsen); Schilfkäfer, [[art Seerosen-Blattkäfer]] |
 | **Detritusfresser** (fressen abgestorbene Pflanzen- und Tierreste) | [[art Wasserassel]], [[art Flussflohkrebs]], Larven der Uferfliege, Schnake, Eintagsfliege |
-| **Filtrierer** | [[art Gemeine Teichmuschel]], Kugelmuschel, Körbchenmuschel, [[art Malermuschel]] (strudelt Plankton ein), Larven der Stechmücke (filtrieren Mikroorganismen), Kriebelmückenlarven (mit Borstenfächern), [[art Geweihschwamm]]; außerdem Dreikantmuschel und Wasserflöhe [[ohne Beleg]] |
+| **Filtrierer** | [[art Gemeine Teichmuschel]], Kugelmuschel, Körbchenmuschel, [[art Malermuschel]] (strudelt Plankton ein), Larven der Stechmücke (filtrieren Mikroorganismen), Kriebelmückenlarven (mit Borstenfächern), [[art Geweihschwamm]] |
 | **Blutsauger** | [[art Medizinischer Blutegel]], [[art Gemeiner Fischegel]] (an Fischen), [[art Karpfenlaus]], Stechmückenweibchen |
 
 Ein **Parasit** lebt auf Kosten eines anderen Tiers: Der Fischegel bleibt mehrere Tage auf dem Fisch; die Larven von Malermuschel und Kleiner Flussmuschel leben einige Wochen an den Kiemen von Fischen; die Flussperlmuschel-Larven sogar zehn Monate in den Kiemen von Bachforellen. [[tpw 166–167]] [[tpw 180–183]] [[tpw 198–199]]
@@ -177,8 +177,6 @@ Die vollständige Anleitung und die Regeln stehen im Thema [Unterwegs am Wasser]
 ### Stechen und Beißen
 Das Buch weist bei einigen Arten auf schmerzhafte Stiche oder Bisse hin: Rückenschwimmer („Wasserbiene“), Schwimmwanze und Wasserskorpion können stechen, die Larve des Großen Kolbenwasserkäfers kann schmerzhaft beißen, Gnitzen und Kriebelmückenweibchen stechen. Von der Wasserspinne heißt es, sie sei die giftigste heimische Spinne. Schnaken dagegen sind harmlos. [[tpw 224–227]] [[tpw 230–231]] [[tpw 234–237]] [[tpw 240–241]]
 
-Beim Keschern keine Tiere mit bloßen Fingern anfassen, die stechen können; mit Löffel oder Pinsel umsetzen. [[ohne Beleg]]
-
 ## Steckbriefe
 :::artenbrowser tpw gruppe=Wirbellose lebensraum=T,S,B,F
 
@@ -213,8 +211,6 @@ Beim Keschern keine Tiere mit bloßen Fingern anfassen, die stechen können; mit
 ![Medizinischer Blutegel](sachunterricht/tpw/wirbellose/medizinischer-blutegel.webp)
 
 ## Versuche
-### Wasserläufer und Wasserhaut
-Beobachtet am Teich oder Bach einen Wasserläufer: Wie bewegt er sich? Wo sind die Wasserdellen unter den Füßen? In der Klasse: Eine Büroklammer vorsichtig auf ein kleines Stück Papier legen und auf Wasser setzen. Das Papier sinkt, die Klammer bleibt oben; ein Tropfen Spülmittel lässt sie untergehen. Die Wasseroberfläche als „Haut“ nennt das Buch auf S. 7; der Versuch selbst steht nicht im Buch. [[tpw 7]] [[ohne Beleg]]
 
 ### Tiere im Bach schonend beobachten
 Mit Sieb oder Kescher Kleintiere aus Bach oder Teich holen, in eine flache weiße Schale mit Wasser setzen, im Schatten halten. Fragen: Wie bewegen sie sich? Wie ist der Körper gebaut? Wie nehmen sie Nahrung auf? Nach kurzer Beobachtung am Fangort wieder freilassen. [[tpw 48]]
@@ -234,7 +230,6 @@ An Steinen am Bachufer nach leeren Larvenhäuten (Exuvien) von Steinfliegen such
 ## Spiele und Methoden
 - **Wer bin ich?** Merkmale vorlesen („Ich hänge mit dem Hinterende an der Wasseroberfläche …“), Tier erraten.
 - **Wasserwesen-Memory:** Tier ↔ Name oder Larve ↔ erwachsenes Tier.
-- **Strömungsspiel:** In einer Wanne eine Strömung erzeugen; wer sich festhalten kann, bleibt (Haken, Saugnapf, flacher Körper) – Rollenspiel zu den Anpassungen. [[ohne Beleg]]
 - **Gruppenpuzzle:** Jede Gruppe wird Expertin für eine Gruppe (Libellen, Wanzen, Käfer, Schnecken/Muscheln, Krebse).
 
 ## Differenzierung

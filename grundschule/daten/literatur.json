@@ -11764,5 +11764,196 @@
       "url": "https://www.lehrplanplus.bayern.de/sixcms/media.php/71/WG34_Unterwasserwelt%20gefilzt_Aug22.21472.pdf"
     },
     "web": true
+  },
+  {
+    "id": "nabuam",
+    "kurz": "NABU: Amsel",
+    "titel": "Amsel – Vogelporträt",
+    "autoren": "",
+    "verlag": "NABU – Naturschutzbund Deutschland",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/tiere-und-pflanzen/voegel/portraets/amsel/",
+    "apa": {
+      "org": "NABU – Naturschutzbund Deutschland",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.nabu.de/tiere-und-pflanzen/voegel/portraets/amsel/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "nabukw",
+    "kurz": "NABU: Hilfe für wandernde Amphibien",
+    "titel": "Aktion Krötenwanderung – Hilfe für wandernde Amphibien",
+    "autoren": "",
+    "verlag": "NABU – Naturschutzbund Deutschland",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/aktiv-werden/tieren-helfen/aktion-kroetenwanderung",
+    "apa": {
+      "org": "NABU – Naturschutzbund Deutschland",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.nabu.de/aktiv-werden/tieren-helfen/aktion-kroetenwanderung",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "nabuas",
+    "kurz": "NABU: Amphibienschutz",
+    "titel": "Amphibien schützen",
+    "autoren": "",
+    "verlag": "NABU – Naturschutzbund Deutschland",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/tiere-und-pflanzen/amphibien-und-reptilien/amphibien/schutz.html",
+    "apa": {
+      "org": "NABU – Naturschutzbund Deutschland",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.nabu.de/tiere-und-pflanzen/amphibien-und-reptilien/amphibien/schutz.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "rpbwbib",
+    "kurz": "RP Baden-Württemberg: Bibermanagement",
+    "titel": "Bibermanagement in Baden-Württemberg",
+    "autoren": "",
+    "verlag": "Regierungspräsidien Baden-Württemberg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://rp.baden-wuerttemberg.de/themen/natur/artenschutz/bibermanagement/",
+    "apa": {
+      "org": "Regierungspräsidien Baden-Württemberg",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://rp.baden-wuerttemberg.de/themen/natur/artenschutz/bibermanagement/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "shseeh",
+    "kurz": "Schleswig-Holstein: Seehundmanagement",
+    "titel": "Seehundmanagement – Nationalpark Schleswig-Holsteinisches Wattenmeer",
+    "autoren": "",
+    "verlag": "Land Schleswig-Holstein",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.schleswig-holstein.de/DE/fachinhalte/N/nationalpark_wattenmeer/Seehundmanagement",
+    "apa": {
+      "org": "Land Schleswig-Holstein",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.schleswig-holstein.de/DE/fachinhalte/N/nationalpark_wattenmeer/Seehundmanagement",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "nlpgez",
+    "kurz": "Nationalpark Niedersächsisches Wattenmeer: Gezeiten",
+    "titel": "Gezeiten (Faltblatt)",
+    "autoren": "",
+    "verlag": "Nationalparkverwaltung Niedersächsisches Wattenmeer",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nationalpark-wattenmeer.de/wp-content/uploads/2021/10/FB_Gezeiten-web.pdf",
+    "apa": {
+      "org": "Nationalparkverwaltung Niedersächsisches Wattenmeer",
+      "zusatz": "Faltblatt; abgerufen am 17.12.2026",
+      "url": "https://www.nationalpark-wattenmeer.de/wp-content/uploads/2021/10/FB_Gezeiten-web.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "dsagez",
+    "kurz": "Sager & Hagen (2017), Deutsches Schiffahrtsarchiv: Gezeiten",
+    "titel": "Gezeiten – Grundbegriffe des Tidenganges",
+    "autoren": "Sager, G., Hagen, E.",
+    "verlag": "Deutsches Schifffahrtsmuseum",
+    "jahr": "2017",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://urn.dsm.museum/DSA/DSA40_2017_325362_SagerHagen.pdf",
+    "apa": {
+      "autoren": [
+        "Sager, G.",
+        "Hagen, E."
+      ],
+      "zusatz": "Deutsches Schiffahrtsarchiv 40 (2017), S. 325 ff.",
+      "verlag": "Deutsches Schifffahrtsmuseum",
+      "url": "https://urn.dsm.museum/DSA/DSA40_2017_325362_SagerHagen.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "berwvf",
+    "kurz": "Bezirksamt Treptow-Köpenick: Wasservögel nicht füttern",
+    "titel": "Fütterung von Wasservögeln",
+    "autoren": "",
+    "verlag": "Bezirksamt Treptow-Köpenick von Berlin, Umwelt- und Naturschutzamt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/aemter/umwelt-und-naturschutzamt/artikel.118385.php",
+    "apa": {
+      "org": "Bezirksamt Treptow-Köpenick von Berlin, Umwelt- und Naturschutzamt",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/aemter/umwelt-und-naturschutzamt/artikel.118385.php",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "spfried",
+    "kurz": "Lexikon der Biologie: Friedfische",
+    "titel": "Friedfische",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/friedfische/25679",
+    "apa": {
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "url": "https://www.spektrum.de/lexikon/biologie/friedfische/25679"
+    },
+    "web": true
   }
 ]

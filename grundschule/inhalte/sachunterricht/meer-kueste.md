@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Nord- und Ostsee, Watt und Gezeiten, Strand und Düne, Salzwiese, Strandfunde, Tiere und Pflanzen der Küste, Fischerei und Meeresschutz.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2
 bild: sachunterricht/meer/kegelrobbe.webp
-buch: tpw 34–45, 52–53 | gwf 6–45
+buch: tpw 34–45, 52–53 | gwf 6–45 | nlpgez 1 | dsagez 326
 schlagworte: Meer, Nordsee, Ostsee, Küste, Watt, Wattenmeer, Ebbe, Flut, Gezeiten, Tidenhub, Bodden, Förde, Haff, Schäre, Sandbank, Strand, Spülsaum, Strandfunde, Düne, Salzwiese, Priel, Steilküste, Kreideküste, Helgoland, Deich, Küstenschutz, Hering, Kabeljau, Scholle, Robbe, Schweinswal, Qualle, Muschel, Schnecke, Wattwurm, Seepocke, Möwe, Fischerei, Plastikmüll
 feld: wasser
 ---
@@ -35,9 +35,9 @@ An der Küste müssen Tiere und Pflanzen mit Extremen zurechtkommen: Salzwasser,
 - **Sandbänke und Riffe:** Sandbänke entstehen aus abgelagertem Kies und Sand; bei Ebbe werden Teile sichtbar. Riffe sind dauerhaft überflutete Erhebungen am Meeresgrund und Kinderstuben vieler Fischarten. [[gwf 8–9]]
 
 ### Ebbe und Flut
-An der Nordsee geht das Wasser etwa sechs Stunden lang zurück (**Ebbe**) und kommt etwa sechs Stunden lang wieder (**Flut**). Grund ist vor allem die **Anziehungskraft des Mondes**: Auf der dem Mond zugewandten Seite der Erde entsteht ein Flutberg, ein zweiter auf der gegenüberliegenden Seite. Weil sich die Erde dreht, wandern die Flutberge weiter. Auch die Sonne wirkt mit, aber schwächer. Stehen Sonne, Erde und Mond in einer Linie, gibt es besonders hohe und niedrige Wasserstände (**Springtide**). [[gwf 43]] Das ist bei Vollmond und bei Neumond der Fall. [[ohne Beleg]]
+An der Nordsee geht das Wasser etwa sechs Stunden lang zurück (**Ebbe**) und kommt etwa sechs Stunden lang wieder (**Flut**). Grund ist vor allem die **Anziehungskraft des Mondes**: Auf der dem Mond zugewandten Seite der Erde entsteht ein Flutberg, ein zweiter auf der gegenüberliegenden Seite. Weil sich die Erde dreht, wandern die Flutberge weiter. Auch die Sonne wirkt mit, aber schwächer. Stehen Sonne, Erde und Mond in einer Linie, gibt es besonders hohe und niedrige Wasserstände (**Springtide**). [[gwf 43]] Das ist bei Vollmond und bei Neumond der Fall; bei Halbmond schwächen sich die Kräfte ab (**Nipptide**). [[nlpgez 1]]
 
-Genauer: Zwischen Niedrig- und Hochwasser vergehen 6 Stunden und 12 Minuten, alle 12 Stunden und 25 Minuten folgt also an der Nordsee ein neues Hochwasser. Das muss man bei Wattwanderungen einplanen. [[tpw 35]] Der Unterschied zwischen Niedrig- und Hochwasser heißt **Tidenhub** (Werte siehe Tabelle oben; die Erklärung des Begriffs ist ergänzt). [[ohne Beleg]] Streng genommen sind **Ebbe und Flut keine Wasserstände, sondern Zeiträume**: Flut = Wasser steigt, Ebbe = Wasser fällt; die Wasserstände heißen Hoch- und Niedrigwasser. [[tpw 35]] An der Ostsee spielen die Gezeiten kaum eine Rolle. [[tpw 36]]
+Genauer: Zwischen Niedrig- und Hochwasser vergehen 6 Stunden und 12 Minuten, alle 12 Stunden und 25 Minuten folgt also an der Nordsee ein neues Hochwasser. Das muss man bei Wattwanderungen einplanen. [[tpw 35]] Der Höhenunterschied zwischen Niedrig- und Hochwasser heißt **Tidenhub** (Werte siehe Tabelle oben). [[dsagez 326]] Streng genommen sind **Ebbe und Flut keine Wasserstände, sondern Zeiträume**: Flut = Wasser steigt, Ebbe = Wasser fällt; die Wasserstände heißen Hoch- und Niedrigwasser. [[tpw 35]] An der Ostsee spielen die Gezeiten kaum eine Rolle. [[tpw 36]]
 
 ### Das offene Meer
 Das offene Meer gliedert sich in das **Freiwasser** (Pelagial) und den **Meeresboden** (Benthal). Nur im obersten Stockwerk, bis etwa 200 m Tiefe, dringt genug Licht ein, sodass Planktonalgen und Tange Photosynthese betreiben können. Urlauber begegnen Tieren und Pflanzen des offenen Meeres am ehesten am Strand: Nach Stürmen liegen im Spülsaum oft Bewohner tieferer Regionen, meist schon tot. Meeresaquarien sind eine gute Möglichkeit, das offene Meer näher kennenzulernen. [[tpw 36–37]]
@@ -180,7 +180,6 @@ Robbenbabys liegen oft allein am Strand, weil die Mutter jagt – das ist normal
 
 ## Steckbriefe
 :::artenbrowser tpw lebensraum=M
-
 
 :::steckbrief Hering [[gwf 10–11]]
 Art: Der
@@ -360,11 +359,6 @@ Text: Deutschlands größtes Raubtier. Die Jungen kommen im Winter mit weißem F
 ![Kanadagans](sachunterricht/meer/kanadagans.webp)
 
 ## Versuche
-### Schlick- und Sandwatt
-In ein hohes Glas mit Wasser eine Mischung aus Sand, feiner Erde und etwas Kies geben, umrühren und stehen lassen. Grobe Körner sinken schnell, feine Teilchen erst nach Stunden: So erklärt sich, warum es Sand- und Schlickwatt gibt. [[ohne Beleg]]
-
-### Salz- und Süßwasser
-Ein Ei in Leitungswasser sinkt, in stark gesalzenem Wasser schwimmt es. So erfahren Kinder, dass Salzwasser andere Eigenschaften hat. [[ohne Beleg]]
 
 ### Loch im Watt oder Sand
 Mit einem kleinen Spaten ein Loch graben und die Wand betrachten: Oben liegt die helle, sauerstoffreichere Schicht, darunter der fast sauerstofffreie, schwarze Untergrund; Muscheln und Schnecken lassen sich im Boden finden. Nur an erlaubten, ungefährlichen Stellen und beim Wattwandern mit Aufsicht. [[tpw 52–53]]

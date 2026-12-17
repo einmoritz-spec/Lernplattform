@@ -47,7 +47,7 @@ Welche Pflanzen wachsen, hängt auch vom Gewässer ab: [[tpw 20–23]]
 | [[art Silber-Weide]] | größte heimische Weide, silbrig glänzende Blätter, schnellwüchsig; „Leitart der Weichholzaue“; alte Bäume oft hohl |
 | [[art Schwarz-Pappel]] | bis über 30 m, bis 300 Jahre alt; erträgt periodische Überschwemmung |
 
-Das sind Bäume, die mit zeitweise nassen Füßen zurechtkommen. Eine **Aue** ist das Land am Fluss, das bei Hochwasser überflutet wird. [[ohne Beleg]] Das Buch nennt die Silber-Weide „Leitart der Weichholzaue“; die Schwarz-Pappel wächst in Auwäldern und an Ufern. [[tpw 244–245]]
+Das Buch nennt die Silber-Weide „Leitart der Weichholzaue“; die Schwarz-Pappel wächst in Auwäldern und an Ufern. [[tpw 244–245]]
 Der Sanddorn wächst als Dünenpflanze an Nord- und Ostsee; mehr im Thema [Meer und Küste](#/thema/sachunterricht/meer-kueste). [[art Sanddorn|Steckbrief]] [[tpw 246–247]]
 
 ### Röhricht und Seggen
@@ -143,8 +143,6 @@ Weitere Angaben zu Giftigkeit im Buch:
 - [[art Sumpf-Schwertlilie]]: geschützt, giftig. [[tpw 280–281]]
 - [[art Gewöhnlicher Froschlöffel]]: der Milchsaft ist für Rinder giftig. [[tpw 268–269]]
 
-Nichts am Wasser pflücken oder essen. Der Wasserschierling gehört zu den Doldenblütlern; auch [[art Schmalblättriger Merk]] und [[art Großer Wasserfenchel]] sind Doldenblütler und sehen ihm ähnlich. Deshalb gilt: nur Pflanzen essen, die man sicher kennt – und im Unterricht gar nichts am Wasser pflücken. [[ohne Beleg]]
-
 Brunnenkresse, Bachbunge und Bitteres Schaumkraut gelten im Buch als Wildgemüse bzw. enthalten Vitamin C; aus Wasser-Minze lässt sich Tee machen. [[tpw 270–271]] [[tpw 288–291]]
 
 ### Geschützte Pflanzen
@@ -209,12 +207,6 @@ Mehr im Thema [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden).
 ## Versuche
 ### Pflanzen mit der Lupe betrachten
 Blüten und Blätter einer Wasser- oder Uferpflanze mit der Handlupe (7–10-fach) betrachten: Saftmale, Staubbeutel, Haare auf Blättern und Stängeln; Schwimmblätter und Unterwasserblätter vergleichen; zählen, wie viele Blütenfarben am Ufer zu sehen sind. Pflanzen nicht ausreißen. [[tpw 49]]
-
-### Wasser auf Blättern
-Ein Schwimmblatt (z. B. von Seerose oder Schwimmfarn) oder ein Blatt im Garten mit Wassertropfen betrachten: Perlen die Tropfen ab? Beim Schwimmfarn nennt das Buch wasserabstoßende Härchen. Nur Blätter von Pflanzen nehmen, die nicht geschützt sind – oder Fotos verwenden. [[tpw 294–295]] [[ohne Beleg]]
-
-### Torfmoos als Wasserspeicher
-Ein trockenes Moospolster (z. B. gekauftes Torfmoos aus dem Gartenbedarf) wiegen, in Wasser tauchen und wieder wiegen. Das Buch sagt, Torfmoos könne das 20-Fache seines Trockengewichts speichern; der Versuch selbst stammt nicht aus dem Buch. [[tpw 296–297]] [[ohne Beleg]]
 
 ## Unterrichtsideen
 - **Uferzonen-Bild:** Ein Querschnitt vom Land zum Wasser, mit Pflanzen und typischen Tieren (Zeichnung von S. 15 im Thema [Teich, Weiher, See](#/thema/sachunterricht/teich-see)).

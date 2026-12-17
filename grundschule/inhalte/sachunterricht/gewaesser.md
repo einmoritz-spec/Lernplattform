@@ -41,14 +41,12 @@ Ob ein Gewässer für eine Art geeignet ist, hängt von mehreren Bedingungen ab,
 - **Nährstoffe:** Nährstoffarme Gewässer (Hochgebirgsseen, Quellflüsse) ernähren nur wenige Fische. Zu viele Nährstoffe lassen erst Pflanzen und Algen stark wachsen; sterben sie ab, verbrauchen Bakterien und Pilze beim Abbau Sauerstoff. Im Extremfall sterben dann Fische. [[tpw 9–10]]
 - **Säure:** Sehr saures Wasser, etwa in vielen Moorweihern, ist für viele Wassertiere unbewohnbar; dort leben oft keine Fische. [[tpw 9]]
 
-Wasserpflanzen geben im Licht Sauerstoff ab. [[tpw 13]] [[tpw 17]] Seerose und Wasserpest bieten Tieren außerdem Verstecke. [[ohne Beleg]]
+Wasserpflanzen geben im Licht Sauerstoff ab. [[tpw 13]] [[tpw 17]]
 
 Außerdem trägt die Oberflächenspannung („Haut“ des Wassers) Wasserläufer und Wasserlinsen. [[tpw 7–8]]
 
 ### Sicherheit am Wasser
 **Nie allein** ans Wasser, Gewässer nur mit Aufsicht erkunden, rutschige Ufer meiden, Hände waschen nach Wasserkontakt, **Rettungsregeln** besprechen. Gegen Mückenstiche helfen lange Kleidung und für Kinder geeignete Schutzmittel; gegen Juckreiz kühlen statt kratzen. [[gwf 77]] Tipps zum Erkunden stehen im Thema [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden).
-
-> In Sachsen-Anhalt fließen Elbe und Saale, in Thüringen Saale und Werra, in Hessen Main, Lahn und Fulda. [[ohne Beleg]]
 
 ### Gewässerschutz
 Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Begradigte Flüsse und Deiche haben viele **Auen** zerstört, die bei Hochwasser Wasser aufnehmen und Lebensraum für über 12.000 Arten sind; heute werden Auen wiederhergestellt. Die Bachmuschel ist aus 90 % ihres früheren Gebiets verschwunden, auch wegen Nährstoffen aus der Landwirtschaft; die Wasserqualität hat sich vielerorts verbessert. An Straßen helfen **Krötenzäune** und **Amphibientunnel**: Bei 60 Autos pro Stunde können 90 % der wandernden Kröten überfahren werden. [[gwf 57]] [[gwf 61]] [[gwf 89]]
@@ -56,8 +54,6 @@ Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Beg
 Auch Bauwerke belasten Flüsse: Wehre, Schleusen und Kraftwerke unterbrechen das Gewässer, Wanderfische kommen nicht mehr zu ihren Laichplätzen, und in Mitteleuropa gibt es keinen Fluss mehr, der von der Quelle bis zur Mündung ganz naturnah ist. [[tpw 25–26]]
 
 Süßwasser bedeckt weniger als 1 % der Erdoberfläche, beherbergt aber über 10 % aller bekannten Arten und 30 % aller Wirbeltiere. Durch Staudämme, Wasserentnahme und Verschmutzung schrumpfen Süßwasserpopulationen schneller als die aller anderen Lebensräume – medial stehen dagegen meist Insekten wie Bienen im Blick. Welche Arten besonderen Schutz brauchen, zeigt die Rote Liste der IUCN, die seit 1966 den Gefährdungsstatus von Arten beurteilt. [[gsm-2026-3 24]]
-
-Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen. [[ohne Beleg]]
 
 ### Gewässergüte anzeigen
 Manche Tiere zeigen an, wie sauber ein Gewässer ist: Muscheln wie die Bachmuschel reagieren empfindlich auf Schadstoffe, der Bestand des Fischadlers zeigt die Schadstoffbelastung an. [[gwf 57]] [[gwf 91]] Steinfliegenlarven wie die des Uferbolds kommen nur in sauberen, sauerstoffreichen Fließgewässern vor und gelten als wichtige Zeigerarten für die Gewässergüte. [[tpw 222–223]] [[tpw 33]]
@@ -96,7 +92,6 @@ Neben den Fischen leben am und im Wasser Insekten (Libellen, Wasserläufer, Rüc
 
 ## Steckbriefe
 :::artenbrowser tpw
-
 
 :::steckbrief Forelle [[gwf 50–51]]
 Art: Die
@@ -241,7 +236,6 @@ Artenschutz: gefährdet; Zunahme der Bestände im Nordosten Deutschlands
 Text: Im Sturzflug greift er Fische und taucht dabei bis zu einen Meter tief. Sein Bestand zeigt an, wie sauber die Gewässer sind.
 :::
 
-
 ## Typische Fehler
 - „Alles Wasser ist gleich.“ Bach, Weiher und Meer unterscheiden sich in Temperatur, Sauerstoff, Nährstoffen und Salz, deshalb leben dort verschiedene Tiere.
 - „Ein Fluss ist einfach ein großer Bach mit festen Maßen.“ Der Übergang ist fließend, es gibt keine feste Grenze.
@@ -285,11 +279,6 @@ Text: Im Sturzflug greift er Fische und taucht dabei bis zu einen Meter tief. Se
 ![Bach-Quellkraut](sachunterricht/gewaesser/bach-quellkraut.webp)
 
 ## Versuche
-### Oberflächenspannung
-Eine Büroklammer vorsichtig mit einem Stück Papier auf Wasser legen. Das Papier sinkt, die Klammer schwimmt. Ein Tropfen Spülmittel – und sie geht unter. [[ohne Beleg]]
-
-### Wasserproben
-Wasserproben von Teich und Leitungswasser in Gläsern vergleichen: Farbe, Geruch, Trübung, Schwebeteilchen unter der Lupe. Teichwasser mit Mikroskop betrachten (wenn vorhanden). [[ohne Beleg]]
 
 ### Gewässergüte mit Tieren
 Kleintiere im Bach mit Kescher fangen und als **Zeigerarten** einordnen: Wer lebt hier, wie sauber ist der Bach? Grundlage ist das Saprobiensystem mit seinen Indikatorarten (Tabelle in [Bach und Fluss](#/thema/sachunterricht/bach-fluss)). [[tpw 32–33]]

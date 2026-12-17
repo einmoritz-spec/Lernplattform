@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Körperbau, Federn, Nestbau, heimische Vögel, Zugvögel und Vogelschutz.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-4, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/vogel.svg
-buch: gaf 40–41, 51, 64–65, 70–73, 78–79 | wrb 24, 36–39, 47–50, 118–119, 122–123, 129–131, 136–142, 185, 199, 243, 260, 262
+buch: gaf 40–41, 51, 64–65, 70–73, 78–79 | wrb 24, 36–39, 47–50, 118–119, 122–123, 129–131, 136–142, 185, 199, 243, 260, 262 | nabuam 1
 schlagworte: Vögel, Federn, Schnabel, Nest, Ei, Amsel, Meise, Spatz, Rotkehlchen, Stieglitz, Distelfink, Neuntöter, Grünspecht, Buntspecht, Waldrand, Gesang, Zugvögel, Standvögel, Vogelschutz, Nistkasten, Vogelzug
 ---
 ## Sachinfo
@@ -29,11 +29,6 @@ Jeder Vogel hat einen Schnabel, der perfekt zu seinem Lebensstil passt. Die Schn
 - **Kompakt-Schnabel – Blaumeise:** Die Blaumeise frisst kleine Insekten, Spinnen, Blattläuse und Sämereien. Sie hat einen kräftigen kurzen Schnabel. [[wrb 140]]
 - **Haken-Schnabel – Neuntöter:** Der Neuntöter hat einen den Greifvögeln ähnlichen Haken-Schnabel. Er hat einen scharfen, gekrümmten Schnabel, um seine Beute zu fangen und zu zerteilen. [[wrb 142]]
 - **Meißelschnabel – Grünspecht:** Mit seinem kräftigen Schnabel stochert er im Boden und in Ameisenhaufen nach Nahrung. Der Grünspecht hat einen starken Meißelschnabel und er besitzt eine Superzunge. Diese kann er bis zu 10 cm herausstrecken. [[wrb 130]]
-
-### Weitere Schnabelformen
-- **Kegelförmig, kurz und kräftig:** Körnerfresser (Spatz, Fink) [[ohne Beleg]]
-- **Haken:** Greifvögel (Mäusebussard, Turmfalke) [[ohne Beleg]]
-- **Seihschnabel:** Ente [[ohne Beleg]]
 
 ### Vogelgesang [[wrb 37]]
 Im Frühling sind die Vögel auf Partnersuche und mit dem Nestbau beschäftigt. Überall kann man fröhliches Vogelgezwitscher hören. Meist stimmen die Vogelmännchen das Konzert an, um die Vogelweibchen zu beeindrucken. Dabei hat jede Vogelart einen artspezifischen Gesang, der zu unterschiedlicher Nacht- und Tageszeit beginnt.
@@ -84,7 +79,7 @@ Art: Die
 Latein: Turdus merula
 bild: schulgarten/fibel/amsel.webp
 gruppe: Gartenvögel
-Größe: 24 bis 29 cm [[ohne Beleg]]
+Größe: 23 bis 29 cm [[nabuam 1]]
 Alter: bis zu 6 Jahre
 Nahrung: Beeren, Schnecken, Spinnen, Würmer
 Text: Was den Gesang betrifft, gilt die Amsel als besonders kreativ in der Erfindung und Variation von Motiven. Die Amsel ist wegen ihrer hohen Anpassungsfähigkeit fast überall anzutreffen. Sie mag Laubwälder genauso wie Parkanlagen, Gärten, aber auch Industriegebiete. Sie braucht lediglich eine gute Versteckmöglichkeit und etwas Dickicht für ihr Nest und schon fühlt sie sich zu Hause. Das kann eine Hecke sein, eine mit Efeu berankte Wand oder ein dichter Strauch. Als Schneckenfresserin ist die Amsel im Garten sehr nützlich. In den frühen Morgenstunden hört man oft den schönen Gesang der schwarz gefiederten Männchen. Das braune Amselweibchen sieht anderen Drosselarten zum Verwechseln ähnlich.
@@ -210,16 +205,6 @@ Verschiedene „Schnäbel“ (Pinzette, Zange, Löffel, Sieb) probieren, Futter 
 - **Schnabelformen erforschen:** Vögel haben unterschiedlich geformte Schnäbel, weil sie verschiedene Arten von Nahrung fressen; der Schnabel ist wie ein Werkzeug zum Fressen, Nestbauen, zur Gefiederpflege und zur Verteidigung. „Die Schnabelform verrät uns, was Vögel fressen.“ Die Kinder formen aus Ton, Knete oder Salzteig den Schnabel ihres Vogels nach und suchen mit Becherlupen Nahrung für ihn. [[wrb 129]]
 - **Ein Weihnachtsbäumchen für die Vögel:** An einen Strauch oder ein Bäumchen Vogelfutterringe und Äpfel hängen. Durch den Apfel wird ein kleiner Ast senkrecht und waagerecht gesteckt. Der senkrechte Stock ist zum Aufhängen, an dem waagerechten Ast können sich die Vögel festhalten. Zum Aufhängen Material verwenden, das in der Natur verbleiben kann (z. B. Wollfäden). [[wrb 262]]
 - **Futterscheiben basteln:** Eine Wollkordel an einer größeren Holzscheibe mit Loch befestigen, die Scheibe mit einem abgerundeten Messer mit ungesalzenem Schmalz bestreichen und mit Sonnenblumenkernen, Körnern und Beeren verzieren; die Scheiben kommen für eigene Vogelbeobachtungen mit nach Hause. [[wrb 262]]
-
-### Weitere Ideen
-- **Nistkasten bauen mit Eltern oder Hausmeister:** Lochgröße je nach Vogelart. [[ohne Beleg]]
-- **Stunde der Wintervögel (NABU) mitmachen:** Zählen, melden, auswerten. [[ohne Beleg]]
-- **Vogelstimmen mit App erkennen:** Zum Beispiel mit Bestimmungs-Apps. [[ohne Beleg]]
-- **Vogelbeobachtung mit Fernglas:** Spaziergang mit Beobachtungsbogen. [[ohne Beleg]]
-- **Vogelfutter selber herstellen:** Fettfutter in Töpfen, Futtersäulen. [[ohne Beleg]]
-- **Vogel-Steckbriefe:** Merkmale, Nahrung, Nest. [[ohne Beleg]]
-- **Zugvogelweg:** Strecke auf der Karte nachzeichnen, Kilometer berechnen. [[ohne Beleg]]
-- **Federsammlung:** Federn sammeln (nur Funde, keine Wildvögel stören). [[ohne Beleg]]
 
 ### Aus der Gartenfibel
 - **Wassertränke für das Rotkehlchen:** Wer ihm etwas Gutes tun will, stellt eine Wassertränke auf. Der Vogel liebt es, sein Gefieder in einer Tränke ausgiebig zu reinigen. [[gaf 73]]

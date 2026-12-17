@@ -27,8 +27,6 @@ Man spricht oft vom **Oberlauf**, **Mittellauf** und **Unterlauf** eines Fließg
 
 > **Wann wird aus einem Bach ein Fluss?** Das Buch sagt: Der Übergang ist fließend, man setzt ihn meist bei einer Gewässerbreite von etwa 5 m an. [[tpw 26]] Die Gewässerfibel nennt als Grenze: tiefer als 150 cm **und** breiter als 5 m. [[gwf 48–49]] Beide Angaben passen nicht ganz zusammen; eine feste Grenze gibt es nicht. Für Kinder daher keine genaue Zahl abfragen.
 
-> In Hessen fließen z. B. Main, Lahn und Fulda, in Thüringen Saale und Werra, in Sachsen-Anhalt Elbe und Saale. [[ohne Beleg]]
-
 ![Ein Quellbach mit Sumpfdotterblume](sachunterricht/gewaesser-tpw/bach-fluss/quellbach-dotterblume.webp)
 
 ### Quellen
@@ -144,7 +142,7 @@ Mehr zu den Tieren: [Kleintiere im Wasser](#/thema/sachunterricht/kleintiere-im-
 Die gwf nennt zwei weitere Hinweise: Muscheln wie die Bachmuschel reagieren empfindlich auf Schadstoffe, und der Bestand des Fischadlers zeigt die Schadstoffbelastung an. [[gwf 57]] [[gwf 91]] (Die Flussmuschel steht in der Tabelle des Buchs bei Güteklasse II, „mäßig belastet“; ob Bach- und Flussmuschel hier gemeint dasselbe sind, ist offen.)
 
 ### Gewässerschutz am Fließgewässer
-Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Die Bachmuschel ist aus 90 % ihres früheren Gebiets verschwunden, auch wegen Nährstoffen aus der Landwirtschaft; die Wasserqualität hat sich vielerorts verbessert. [[gwf 57]] [[gwf 61]] Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen. [[ohne Beleg]]
+Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Die Bachmuschel ist aus 90 % ihres früheren Gebiets verschwunden, auch wegen Nährstoffen aus der Landwirtschaft; die Wasserqualität hat sich vielerorts verbessert. [[gwf 57]] [[gwf 61]]
 
 ## Steckbriefe
 :::artenbrowser tpw lebensraum=B,F
@@ -175,16 +173,6 @@ Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Die
 ![Hochwasser in einem Gebirgsfluss](sachunterricht/gewaesser-tpw/bach-fluss/hochwasser-gebirgsfluss.webp)
 ![Stauwehr an der Weißach](sachunterricht/gewaesser-tpw/bach-fluss/stauwehr-weissach.webp)
 ![Köcherlose Köcherfliegenlarve](sachunterricht/gewaesser-tpw/bach-fluss/koecherlose-koecherfliegenlarve.webp)
-
-## Versuche
-### Fluss im Sandkasten: Prallhang und Gleithang
-Im Sandkasten eine Rinne mit einer Kurve graben und Wasser langsam durchlaufen lassen. Beobachten, an welcher Seite der Kurve der Sand ausgewaschen wird (außen) und wo er liegen bleibt (innen). [[ohne Beleg]] Hintergrund: [[tpw 28]]
-
-### Wo ist die Strömung am stärksten?
-In einer Wasserrinne oder einem Bach kleine Blätter oder Korken in der Mitte und am Rand ins Wasser setzen und die Geschwindigkeit vergleichen. Nur mit Aufsicht und an flachen Stellen. [[ohne Beleg]] Hintergrund: [[tpw 29]]
-
-### Wo verstecken sich Bachtiere?
-Am Bach (mit Aufsicht und Kescher oder weißer Schale) Steine vorsichtig umdrehen und die Tiere auf der Unterseite betrachten; danach alle Tiere und Steine an denselben Platz zurücksetzen. [[ohne Beleg]] Hintergrund: [[tpw 29]]
 
 ## Unterrichtsideen
 ### Aus dem Grundschulmagazin

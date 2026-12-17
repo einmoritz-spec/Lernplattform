@@ -96,7 +96,7 @@ Am Rand nährstoffreicher Seen und Weiher folgen auf dem Weg vom Land zum freien
 
 Mehr Pflanzen: [Wasserpflanzen](#/thema/sachunterricht/wasserpflanzen).
 
-Wasserpflanzen geben im Licht Sauerstoff ab. [[tpw 13]] [[tpw 17]] Seerose und Wasserpest bieten Tieren außerdem Verstecke. [[ohne Beleg]]
+Wasserpflanzen geben im Licht Sauerstoff ab. [[tpw 13]] [[tpw 17]]
 
 ### Weiher und Teiche genauer
 - **Pflanzenreich:** Weil das Sonnenlicht in flachen Gewässern bis zum Boden dringt, wachsen Pflanzen oft üppig, häufig ist der ganze Untergrund bewachsen. Das Wasser ist meist nährstoffreich, pflanzliches Plankton gedeiht. [[tpw 17]]
@@ -164,7 +164,7 @@ Salzhaltige Gewässer gibt es nicht nur am Meer. Im Binnenland entstehen **Salzl
 - **Zu viel** davon führt zu **Eutrophierung** („Überdüngung“): Zuerst wachsen Pflanzen stark, oft sichtbar als **Algenblüte**. Sterben sie ab, bauen Bakterien und Pilze sie unter starkem Sauerstoffverbrauch ab. Im Extremfall entsteht **Sauerstoffarmut**, und Fische sterben. [[tpw 10]]
 - Stehende Gewässer gelten als „Nährstofffallen“: Nährstoffe bleiben im See, während sich eine kurzzeitige Nährstoffzufuhr in Fließgewässern meist kaum auswirkt. [[tpw 10]]
 - Beispiele aus den Seentypen: In Zanderseen entziehen sommerliche Algenblüten den unteren Schichten den Sauerstoff; in tiefen Brachsenseen kann im Sommer Sauerstoff im Tiefenwasser fehlen. [[tpw 20–21]]
-- Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer allgemein. [[gwf 57]] Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen. [[ohne Beleg]]
+- Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer allgemein. [[gwf 57]]
 
 ## Steckbriefe
 :::artenbrowser tpw lebensraum=T,S
@@ -194,13 +194,6 @@ Salzhaltige Gewässer gibt es nicht nur am Meer. Im Binnenland entstehen **Salzl
 ![Torfstich in einem Hochmoor](sachunterricht/gewaesser-tpw/teich-see/torfstich-hochmoor.webp)
 ![Torf-Mosaikjungfer](sachunterricht/gewaesser-tpw/teich-see/torf-mosaikjungfer.webp)
 ![Salzlacke mit Graugänsen](sachunterricht/gewaesser-tpw/teich-see/salzlacke.webp)
-
-## Versuche
-### Kaltes und warmes Wasser schichten
-Zwei gleiche Gläser: eines mit kaltem, eines mit warmem Wasser (mit Lebensmittelfarbe gefärbt). Das gefärbte warme Wasser vorsichtig über einen Löffel auf das kalte gießen: Es bleibt oben liegen. Beobachten, wie sich die Schichten erst nach längerer Zeit mischen. So lässt sich die Sommerschichtung im See veranschaulichen (warmes Wasser ist leichter und „schwimmt“ oben). [[ohne Beleg]] Hintergrund: [[tpw 13–14]]
-
-### Eine Pfütze trocknet aus
-Zwei flache Schalen mit gleich viel Wasser, eine in der Sonne, eine im Schatten. Messen, wie lange das Wasser jeweils bleibt. Dazu passt die Frage: Welche Tiere müssten sich beeilen, um sich zu entwickeln? [[ohne Beleg]] Hintergrund: [[tpw 17]]
 
 ## Unterrichtsideen
 ### Aus dem Grundschulmagazin
