@@ -175,6 +175,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | sachunterricht | wald.md | 8 | 0 | 0 | 8 |
 | werken | stromkreis-modell.md | 17 | 1 | 3 | 13 |
 | werken | ton.md | 17 | 0 | 2 | 15 |
+| werken | fasern-faeden.md | 16 | 0 | 2 | 14 |
+| werken | filzen.md | 14 | 0 | 3 | 11 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -249,6 +251,9 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | bartschv | BArtSchV Anlage 1 (Weinbergschnecke) | wald |
 | bfstrom | SenBJF Berlin (2026): Fachbrief Sachunterricht Nr. 5, Unterrichtsreihe Strom, Energie und Schaltungen | stromkreis-modell |
 | nepsi | BG RCI (2020): NEPSI-Blatt 2.2.23 Plastische Formgebung – Keramik (Quarzfeinstaub) | ton |
+| pwwolle | Planet Wissen (WDR/SWR): Die Geschichte der Wolle | fasern-faeden, filzen |
+| wdweb | wissen.de-Lexikon: Weberei | fasern-faeden, weben |
+| isbfilz | ISB Bayern (2022): Lernaufgabe „Unterwasserwelt gefilzt“ | filzen |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -284,6 +289,7 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - sachunterricht/landwirtschaft.md (Sachinfo, Steckbrief, Versuch, Idee): Kleingruppenhaltung: Frist und Härtefall nach § 45 TierSchNutztV gelten für Anlagen, die vor dem 22.04.2016 genehmigt oder in Benutzung genommen wurden.
 - sachunterricht/nahrungskette.md (Sachinfo): „Eine Nahrungskette beginnt immer mit einer Pflanze“ – Destruenten-Nahrungsketten beginnen beim abgestorbenen Bestandsabfall (Kompaktlexikon der Biologie); grüne Pflanzen sind die typischen Produzenten.
 - werken/stromkreis-modell.md: „In der Schule wird nur mit Batterien gearbeitet“ – die Handreichung erlaubt die Schülerstromversorgung (Flachbatterie oder zentrale Stromversorgung bis 24 Volt).
+- werken/fasern-faeden.md: „Das Schaf wird im Frühjahr geschoren“ – in Deutschland meist einmal im Jahr zwischen April und Mitte Juni (Planet Wissen).
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -1702,3 +1708,39 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Trocknen beobachten:** gleich große Tonplättchen messen, nach einigen Tagen wieder messen und vergleichen (Schwund).
 - Differenzierung: - **Hilfen:** vorbereitete, gleich große Tonportionen; feuchtes Tuch am Platz; bei der Daumenschale die Hand führen.
 - Differenzierung: - **Fordern:** Gefäß aus Würsten aufbauen, Henkel garnieren, Plattengefäß nach Schablone.
+
+### werken/fasern-faeden.md
+
+- Sachinfo „Trieseln“: In Deutschland sagt man dazu meist **aufdröseln** (siehe Versuch „Faden aufdröseln“).
+- Sachinfo „Woher kommen die Fasern?“ (mit Tabelle Herkunft – Beispiele): Die Einteilung ist eine eigene Zusammenstellung. | **tierisch** – Schafwolle, Alpaka, Seide (vom Seidenspinner) | **pflanzlich** – Baumwolle (Samenhaare), Leinen (Stängel des Flachses), Hanf, Jute | **künstlich** (Chemiefasern) – Polyester, Polyamid (aus Erdöl), Viskose (aus Holz-Zellulose)
+- Sachinfo „Von der Wolle zum Faden“, Schritt 1 (ersetzt): **Schur:** Das Schaf wird im Frühjahr geschoren; das ganze Fell heißt **Vlies**.
+- Sachinfo „Von der Baumwolle zum Faden“: Baumwolle wächst als Strauch in warmen Ländern (z. B. Indien, China, USA, Brasilien). Aus der Blüte entsteht eine **Kapsel**, in der die Samen mit weißen Haaren sitzen. Die Kapseln platzen auf, die Baumwolle wird **gepflückt**, die Samen werden **entkörnt**, die Fasern gereinigt, kardiert und **versponnen**. Baumwollanbau braucht viel Wasser – Kleidung lange tragen und reparieren schont Ressourcen (BNE).
+- Sachinfo „Fäden untersuchen“: Ein Faden lässt sich **aufdröseln**: Ein Garn besteht oft aus mehreren gedrehten Einzelfäden, diese aus vielen kurzen Fasern. Mit **Lupe** und **Befühlen** vergleichen die Kinder Stärke (dick, dünn) und Struktur (glatt, flauschig, kraus, glänzend). In Kl. 3/4: **Reißprobe** (Dehnbarkeit und Reißfestigkeit) – Wolle dehnt sich, Baumwolle reißt eher plötzlich.
+- Sachinfo „Stoffe unterscheiden“ (ersetzt): **Gewebe:** zwei Fadensysteme kreuzen sich rechtwinklig (**Kette** längs, **Schuss** quer). Am Rand franst es aus.
+- Versuche „Faden aufdröseln“: Ein Wollgarn aufdrehen: Wie viele Einzelfäden? Einen Einzelfaden weiter aufdrehen, bis nur Fasern übrig sind. Unter die Lupe legen und zeichnen.
+- Versuche „Selbst einen Faden drehen“: Ein Büschel Märchenwolle etwas auseinanderziehen und zwischen den Fingern (oder an einer Handspindel) verdrehen. Wie lange hält der Faden ohne Drehung?
+- Versuche „Reißprobe (Kl. 3/4)“: Gleich lange Fäden (Wolle, Baumwolle, Polyester) an einem Ende festhalten, langsam ziehen: Was dehnt sich? Was reißt zuerst?
+- Typische Fehler: - „Wolle kommt vom Schaf, also ist jeder Pullover aus Wolle.“ – Viele Pullover sind aus Kunstfasern.
+- Typische Fehler: - Faser und Faden verwechseln: Die Faser ist das kurze Härchen, der Faden ist daraus gedreht.
+- Typische Fehler: - Baumwolle für eine Wolle vom Tier halten.
+- Unterrichtsideen / Weitere Ideen: - **Stoff-Detektive:** Stoffreste mit Lupe untersuchen und sortieren (Gewebe, Gestrick, Filz).
+- Unterrichtsideen / Weitere Ideen: - **Etiketten lesen:** Woraus ist meine Kleidung? (Pflegeetikett)
+- Unterrichtsideen / Weitere Ideen: - **Schaf-Besuch** oder Schäferin einladen, Rohwolle befühlen (BO).
+- Unterrichtsideen / Weitere Ideen: - **Spinnen früher und heute:** Handspindel ausprobieren, Bilder einer Spinnerei (KB).
+
+### werken/filzen.md
+
+- Sachinfo „Lernaufgabe Vom Schaf, das seine Wolle verlor“: Die Seifenlauge so temperieren, dass die Kinder sie gut anfassen können (Verbrühungsgefahr).
+- Sachinfo „Warum verfilzt Wolle?“ (ersetzt): Wollhaare tragen auf der Oberfläche winzige **Schuppen** und sind **gekräuselt**. Durch **Wärme**, **Feuchtigkeit**, **Seife** (öffnet die Schuppen) und **Reibung** schieben sich die Haare ineinander und **verhaken sich** – so fest, dass man sie nicht mehr lösen kann. Ein Wollpullover, der zu heiß gewaschen wird, verfilzt genauso und schrumpft. Filz ist eine der ältesten Textiltechniken der Menschheit; Nomadenvölker bauen bis heute Jurten aus Filz (KB).
+- Sachinfo „Nassfilzen einer Fläche“, Schritt 1 (ersetzt): Auf Noppenfolie oder einer Bambusmatte dünne Wolllagen (Märchenwolle, Kammzug) auslegen, jede Lage **quer zur vorherigen**.
+- Sachinfo „Nassfilzen einer Kugel“: Wolle fest zu einem Knäuel wickeln, in warmes Seifenwasser tauchen und zwischen den Händen erst ganz sanft, dann immer fester **rollen**. Es entstehen Ketten, Murmeln oder Figuren.
+- Sachinfo „Trockenfilzen (Nadelfilzen)“ (ersetzt): Eine **Filznadel** hat kleine **Widerhaken**. Sticht man sie immer wieder in Wolle auf einer Schaumstoffunterlage, verhaken sich die Fasern. So entstehen Figuren oder Motive auf Filzplatten. Die Nadeln sind **sehr spitz und brechen leicht** – nur unter Aufsicht, gerade auf und ab stechen, Finger weg von der Stichstelle, ggf. Fingerschutz.
+- Versuche „Schuppen sichtbar machen“: Ein Wollhaar zwischen Daumen und Zeigefinger hin- und herrollen: Es wandert in eine Richtung (wegen der Schuppen). Mit einem Baumwollfaden vergleichen.
+- Versuche „Was braucht der Filz?“: Vier Wollbüschel gleich lange reiben: nur trocken, nur mit kaltem Wasser, mit warmem Wasser, mit warmem Seifenwasser. Welches filzt?
+- Typische Fehler: - Zu viel Wasser – die Wolle schwimmt weg; zu wenig – sie filzt nicht.
+- Typische Fehler: - Gleich am Anfang zu kräftig reiben – die Fasern verschieben sich.
+- Typische Fehler: - Mit der Filznadel schräg stechen oder hebeln – die Nadel bricht.
+- Unterrichtsideen / Weitere Ideen: - **Filzkugeln** für eine Kette oder ein Mobile.
+- Unterrichtsideen / Weitere Ideen: - **Filzbild** als Gemeinschaftsarbeit zu einem Thema (Jahreszeiten, Unterwasserwelt).
+- Unterrichtsideen / Weitere Ideen: - **Filzhülle** für einen Stein (Handschmeichler) oder eine Seife (Seifensäckchen).
+- Unterrichtsideen / Weitere Ideen: - **Filz in anderen Kulturen:** Jurte, Filzhut (KB).
