@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Tümpel, Weiher, Teich und See – Zonen, der See im Jahreslauf, Pflanzengürtel, Leben im stehenden Wasser, Seentypen und Überdüngung.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/gewaesser-tpw/teich-see/teich-zu-ablauf.webp
-buch: tpw 10, 12–23 | gwf 70–73, 83
+buch: tpw 10, 12–23, 46–48 | gwf 70–73, 83
 schlagworte: Tümpel, Weiher, Teich, See, stehendes Gewässer, Uferzone, Freiwasserzone, Tiefenzone, Sprungschicht, Sommerstagnation, Winterstagnation, Zirkulation, Plankton, Nahrungsnetz, Schilf, Seerose, Röhricht, Laichgewässer, Baggersee, Stausee, Talsperre, Hochmoor, Salzlacke, Überdüngung, Algenblüte, Sauerstoffmangel
 feld: wasser
 ---
@@ -92,6 +92,8 @@ Am Rand nährstoffreicher Seen und Weiher folgen auf dem Weg vom Land zum freien
 7. **Tiefenalgenzone**: nur in klaren, nährstoffarmen Seen mit großer Sichttiefe: [[art Armleuchteralge|Armleuchteralgen]] („Unterwasserwiesen“)
 [[tpw 15–16]]
 
+In der Zone der Seerosen und Unterwasserpflanzen suchen manche Fische Schutz und Laichplätze. [[gwf 73]]
+
 ![Ein Teich mit Röhrichtgürtel und Schwimmblattzone](sachunterricht/gewaesser-tpw/teich-see/teich-pflanzenzonen.webp)
 
 Mehr Pflanzen: [Wasserpflanzen](#/thema/sachunterricht/wasserpflanzen).
@@ -164,7 +166,7 @@ Salzhaltige Gewässer gibt es nicht nur am Meer. Im Binnenland entstehen **Salzl
 - **Zu viel** davon führt zu **Eutrophierung** („Überdüngung“): Zuerst wachsen Pflanzen stark, oft sichtbar als **Algenblüte**. Sterben sie ab, bauen Bakterien und Pilze sie unter starkem Sauerstoffverbrauch ab. Im Extremfall entsteht **Sauerstoffarmut**, und Fische sterben. [[tpw 10]]
 - Stehende Gewässer gelten als „Nährstofffallen“: Nährstoffe bleiben im See, während sich eine kurzzeitige Nährstoffzufuhr in Fließgewässern meist kaum auswirkt. [[tpw 10]]
 - Beispiele aus den Seentypen: In Zanderseen entziehen sommerliche Algenblüten den unteren Schichten den Sauerstoff; in tiefen Brachsenseen kann im Sommer Sauerstoff im Tiefenwasser fehlen. [[tpw 20–21]]
-- Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer allgemein. [[gwf 57]]
+- Süßwasser-Lebensräume sind durch Staudämme, Wasserentnahme und Verschmutzung bedroht. [[gsm-2026-3 24]]
 
 ## Steckbriefe
 :::artenbrowser tpw lebensraum=T,S
@@ -204,7 +206,7 @@ Salzhaltige Gewässer gibt es nicht nur am Meer. Im Binnenland entstehen **Salzl
 - **Der See im Jahreslauf:** Vier Stationen (Sommer, Herbst, Winter, Frühjahr) mit Temperaturschichten als Wandbild; Kinder legen die Schichten mit farbigen Streifen.
 - **Tümpelbeobachtung:** Ein Tümpel im Frühjahr und im Hochsommer vergleichen (Foto, Wasserstand); Fragen: Wer legt hier Eier?
 - **Winterfische:** Spielerisch den Weg der Fische im Herbst „in die Tiefe“ nachspielen.
-- **Sicherheit:** Gewässer nur mit Aufsicht erkunden, rutschige Ufer meiden. [[gwf 77]]
+- **Sicherheit:** Kinder nie unbeaufsichtigt ans Gewässer lassen; flache Ufer wählen. [[tpw 46–48]]
 - **Nahrungsnetz knüpfen:** Wollfaden zwischen Plankton, Wasserfloh, Rotauge, Hecht, Fischadler (siehe [Nahrungskette](#/thema/sachunterricht/nahrungskette)).
 
 ## Spiele und Methoden

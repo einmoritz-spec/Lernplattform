@@ -34,11 +34,11 @@ Je nach Alter, Rasse und Charakter kann ein Tier auch mehr Zeit und Geld brauche
 ### Woher bekomme ich mein Tier? [[htf 30–31]]
 - **Tierheim:** Die Beschäftigten kennen Geschichte und Charakter der Tiere und helfen bei der Wahl. Das Lieblingstier vorher mehrmals besuchen.
 - **Züchterinnen und Züchter:** Die ersten Lebensmonate prägen das Verhalten. Gute Züchter haben wenige Tiere, die mit Mutter, Geschwistern und Menschen zusammenleben, und fragen nach, ob die Familie gut für das Tier sorgen kann. Ein Hundewelpe darf nach der Tierschutz-Hundeverordnung erst im Alter von über acht Wochen vom Muttertier getrennt werden. [[tschhuv2 1]]
-- **Handel:** Händler kennen ihre Tiere weniger gut. Hinter Online-Angeboten wie „süße Welpen, günstig und sofort“ stecken manchmal Kriminelle; die Welpen sind oft krank. Immer zuerst den Anbieter besuchen. [[htf 23]]
+- **Handel:** Händler kennen ihre Tiere weniger gut. Hinter Online-Angeboten wie „süße Welpen, günstig und sofort“ stecken manchmal Kriminelle; die Welpen sind oft krank. Immer zuerst den Anbieter besuchen. [[htf 23]] [[htf 31]]
 - **Nie als Überraschungsgeschenk:** Viele verschenkte Tiere landen kurz danach im Tierheim – besonders nach Ostern, Weihnachten und Tierfilmen. Ausgesetzte Tiere verhungern, werden überfahren oder gefressen.
 
 ### Wie pflege ich mein Tier? [[htf 40–41]]
-- **Putzen:** Käfige nur mit warmem Wasser und Bürste reinigen, ab und zu mit Essigwasser. Chemische Putzmittel stinken für feine Tiernasen und können giftig sein. Bei Ratten etwas alte Streu liegen lassen, damit der Käfig nach Zuhause riecht. [[htf 9]]
+- **Putzen:** Käfige nur mit warmem Wasser und Bürste reinigen, ab und zu mit Essigwasser. Chemische Putzmittel stinken für feine Tiernasen und können giftig sein. Bei Ratten etwas alte Streu liegen lassen, damit der Käfig nach Zuhause riecht. [[htf 9]] [[htf 40]]
 - **Gesundheit:** Tiere verbergen Krankheiten, weil Schwäche in der Wildnis Fressfeinde anlockt. Anzeichen: mehr schlafen, weniger fressen und trinken. Tierärztinnen und Tierärzte untersuchen, impfen Hund, Katze und Kaninchen, entfernen Zahnbelag und kürzen Krallen. Hautpilze, Flöhe, Zecken oder Schnupfen können zwischen Tier und Mensch übertragen werden.
 - **Futter:** Jedes Tier braucht das Futter seiner Art. Katzen brauchen Fleisch, sonst drohen Seh- und Herzprobleme. Knochen können beim Hund splittern. Frisches Trinkwasser muss immer da sein.
 - **Gefährliche Leckereien:** Schokolade ist für Hund und Katze gefährlich; Degus können von Süßem zuckerkrank werden. [[htf 15]]
@@ -53,7 +53,7 @@ Kaninchen, Meerschweinchen, Ratten, Degus und Farbmäuse sind **gesellig** und l
 
 ### Hunde [[htf 18–29]]
 Der Hund ist das **älteste Haustier**: Menschen zogen vor mindestens 15.000 Jahren Wolfsjunge auf und ließen die zahmsten Tiere Junge bekommen – so wurde aus dem Wolf der Hund. Für verschiedene Aufgaben wurden Rassen gezüchtet: Hirten- und Hütehunde, Assistenz- und Diensthunde, Begleithunde, Jagdhunde, Wach- und Schutzhunde. Ihre Eigenschaften behalten sie auch als Familienhund und brauchen dann passende Beschäftigung. Ein Hund lebt 12 bis 16 Jahre, ist je nach Rasse 20 cm bis 1 m hoch, braucht täglich Spaziergänge und sollte in die Hundeschule gehen. [[htp 1]]
-- **Leinenpflicht** und **Hundeführerschein** sind je nach Bundesland verschieden geregelt. [[htf 25]] [[htf 27]]
+- Einen **Hundeführerschein** kann man machen, um den Umgang mit Hunden zu lernen; in einigen Teilen Deutschlands ist er für Halterinnen und Halter Pflicht. [[htf 25]]
 - **Tollwut** ist eine tödliche Viruskrankheit, die auch Menschen anstecken kann. In Deutschland gibt es sie dank Impfungen nicht mehr; ungeimpfte Straßenhunde aus dem Ausland darf man deshalb nie mitbringen. [[htf 27]]
 - **Qualzucht:** Wird ein Tier so gezüchtet, dass es leidet – etwa mit so kurzer Schnauze, dass es schlecht Luft bekommt –, ist das nach dem Tierschutzgesetz verboten. Das gibt es auch bei Katzen, Kaninchen, Vögeln, Reptilien und Fischen. Ein Mischling ist nicht automatisch gesünder; wichtig ist die Gesundheit der Eltern. [[htf 29]]
 
@@ -77,7 +77,7 @@ Katzen schnurren, miauen, trillern, fauchen und knurren, sprechen aber vor allem
 Ein Aquarium ist ein kleines **Ökosystem**: In der Natur reinigen Mikroorganismen und Regen das Wasser, im Becken müssen wir Wasserwerte prüfen, Wasser wechseln und den Filter reinigen. Je größer das Becken und je weniger Fische, desto leichter. Pflanzen liefern Sauerstoff und Verstecke, Schnecken fressen Algen. Runde Goldfischgläser und Säulenaquarien sind nicht artgerecht: zu wenig Platz, keine Rückzugsorte, schlechte Orientierung. Fische nur so viel füttern, wie sie in zwei bis drei Minuten fressen. Fische haben keine Lider und schlafen mit offenen Augen; die Beleuchtung sollte etwa 8, höchstens 10–12 Stunden am Tag brennen. [[htf 33]] [[htf 35]] [[htf 37]] [[htf 39]]
 
 ### Vögel [[htf 54–59]]
-Kanarienvögel und Sittiche leben **mindestens zu zweit**, brauchen täglich Freiflug und Badegelegenheit. Ein Spiegel gehört nicht in den Käfig: Die meisten Vögel erkennen sich nicht und werden von dem „anderen Vogel“ verwirrt oder greifen ihn an. Wellensittiche fühlen sich in einer Zimmerecke oder mit Sichtschutz sicher. Körnerfresser brauchen Magengrit. Stromkabel, manche Pflanzen und zink- oder bleihaltiges Metall sind beim Freiflug gefährlich. [[htf 55]] [[htf 57]] [[htf 59]]
+Kanarienvögel und Sittiche leben **mindestens zu zweit**, brauchen täglich Freiflug und Badegelegenheit. Ein Spiegel gehört nicht in den Käfig: Die meisten Vögel erkennen sich nicht und werden von dem „anderen Vogel“ verwirrt oder greifen ihn an. Wellensittiche fühlen sich in einer Zimmerecke oder mit Sichtschutz sicher. Körnerfresser brauchen Magengrit. Stromkabel, manche Pflanzen und zink- oder bleihaltiges Metall sind beim Freiflug gefährlich. [[htf 54–59]]
 
 ### Schlange, Spinne und Co. [[htf 52–53]]
 Terrarientiere stammen meist nicht aus Deutschland; ihr Lebensraum muss mit viel Technik und Wissen nachgebaut werden. Vorher klären: Wie alt und groß wird das Tier? Steht es unter Artenschutz? Gibt es eine spezialisierte Tierarztpraxis? Manche Arten gefährden bei Flucht unsere Natur.
@@ -479,6 +479,7 @@ Besonders: freundlich und recht anspruchslos
 - Goldfische leben im runden Glas – darin fehlen Platz, Sauerstoff und Orientierung.
 - Ein Spiegel soll dem Vogel Gesellschaft leisten – er verwirrt ihn nur.
 - Katzen bekommen Milch – viele bekommen davon Durchfall.
+- Nur auf den Schwanz achten: Ein Hund wedelt auch, wenn er spielbereit ist; ob er freundlich, ängstlich oder drohend ist, zeigen Ohren, Maul, Blick und Körperhaltung. [[htf 24–25]]
 
 ## Bilder
 ![Kaninchen](sachunterricht/haustiere/kaninchen.webp)

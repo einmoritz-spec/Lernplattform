@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Übersicht und Einstieg: Was ein Gewässer ist, stehend und fließend, Leben im Wasser, Gewässerschutz – mit Wegweiser zu allen Unterthemen.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/gewaesser-tpw/gewaesser/teich-zu-ablauf.webp
-buch: tpw 5–12, 24, 34 | gwf 46–91
+buch: tpw 5–12, 24, 34, 46–48 | gwf 46–91 | anlkaul 1
 schlagworte: Gewässer, Teich, See, Bach, Fluss, Meer, stehendes Gewässer, fließendes Gewässer, Moor, Grundwasser, Speichern, Transportieren, Sauerstoff, Temperatur, Salz, Nährstoffe, Frosch, Libelle, Wasserläufer, Fisch, Schilf, Seerose, Gewässerschutz, Wassergüte
 feld: wasser
 ---
@@ -46,10 +46,10 @@ Wasserpflanzen geben im Licht Sauerstoff ab. [[tpw 13]] [[tpw 17]]
 Außerdem trägt die Oberflächenspannung („Haut“ des Wassers) Wasserläufer und Wasserlinsen. [[tpw 7–8]]
 
 ### Sicherheit am Wasser
-**Nie allein** ans Wasser, Gewässer nur mit Aufsicht erkunden, rutschige Ufer meiden, Hände waschen nach Wasserkontakt, **Rettungsregeln** besprechen. Gegen Mückenstiche helfen lange Kleidung und für Kinder geeignete Schutzmittel; gegen Juckreiz kühlen statt kratzen. [[gwf 77]] Tipps zum Erkunden stehen im Thema [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden).
+Kinder **nie unbeaufsichtigt** an Gewässern spielen lassen; gute Stellen sind flache Ufer. Ins Wasser nur mit Stiefeln oder wasserfesten Sandalen und nur an seichten Stellen ohne starke Strömung – selbst kleine Bäche können nach heftigem Regen schnell reißend werden. [[tpw 46–48]] Gegen Mückenstiche helfen dichte Kleidung und speziell für Kinder ausgewiesene, gering konzentrierte Schutzmittel; gegen Juckreiz kühlen statt kratzen. [[gwf 77]] Tipps zum Erkunden stehen im Thema [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden).
 
 ### Gewässerschutz
-Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Begradigte Flüsse und Deiche haben viele **Auen** zerstört, die bei Hochwasser Wasser aufnehmen und Lebensraum für über 12.000 Arten sind; heute werden Auen wiederhergestellt. Die Bachmuschel ist aus 90 % ihres früheren Gebiets verschwunden, auch wegen Nährstoffen aus der Landwirtschaft; die Wasserqualität hat sich vielerorts verbessert. An Straßen helfen **Krötenzäune** und **Amphibientunnel**: Bei 60 Autos pro Stunde können 90 % der wandernden Kröten überfahren werden. [[gwf 57]] [[gwf 61]] [[gwf 89]]
+Süßwasser-Lebensräume sind durch Staudämme, Wasserentnahme und Verschmutzung bedroht. [[gsm-2026-3 24]] Begradigte Flüsse und Deiche haben viele **Auen** zerstört, die bei Hochwasser Wasser aufnehmen und Lebensraum für über 12.000 Arten sind; heute werden Auen wiederhergestellt. Die Bachmuschel ist aus 90 % ihres früheren Gebiets verschwunden, auch wegen Nährstoffen aus der Landwirtschaft; die Wasserqualität hat sich vielerorts verbessert. An Straßen helfen **Krötenzäune** und **Amphibientunnel**: Bei 60 Autos pro Stunde können 90 % der wandernden Kröten überfahren werden. [[gwf 57]] [[gwf 61]] [[gwf 89]]
 
 Auch Bauwerke belasten Flüsse: Wehre, Schleusen und Kraftwerke unterbrechen das Gewässer, Wanderfische kommen nicht mehr zu ihren Laichplätzen, und in Mitteleuropa gibt es keinen Fluss mehr, der von der Quelle bis zur Mündung ganz naturnah ist. [[tpw 25–26]]
 
@@ -69,14 +69,14 @@ Die ausführlichen Abschnitte stehen in den Unterthemen; hier jeweils das Wichti
 
 **Wanderfische** ([Fische](#/thema/sachunterricht/fische)): Lachse schlüpfen im Fluss, wandern ins Meer und kehren zum Laichen an ihren Geburtsort zurück. Aale wachsen in Flüssen auf und wandern bis zu 7.000 km zum Laichen in die Sargassosee. Staustufen versperren den Weg, Fischtreppen helfen. [[gwf 55]] [[gwf 65]]
 
-**Entwicklung des Frosches** ([Frösche, Kröten, Molche](#/thema/sachunterricht/amphibien)): Laich (Eier im Wasser) → Kaulquappe mit Kiemen und Schwanz → Hinterbeine → Vorderbeine → Jungfrosch mit Lungenatmung. Die meisten Amphibien verbringen ihre erste Lebensphase im Wasser; im Frühjahr wandern die Erwachsenen zu ihren Laichgewässern. [[gwf 89]]
+**Entwicklung des Frosches** ([Frösche, Kröten, Molche](#/thema/sachunterricht/amphibien)): Laich (Eier im Wasser) → Kaulquappe mit Kiemen und Schwanz → Hinterbeine → Vorderbeine → Jungfrosch mit Lungenatmung. Die meisten Amphibien verbringen ihre erste Lebensphase im Wasser; im Frühjahr wandern die Erwachsenen zu ihren Laichgewässern. [[gwf 89]] [[anlkaul 1]]
 
 **Angeln und Fischerei** ([Fische](#/thema/sachunterricht/fische)): Wer angeln will, braucht einen Fischereischein (meist nach einer Prüfung) und einen Erlaubnisschein für das jeweilige Gewässer. Die meisten Süßwasserfische aus Deutschland, vor allem Forellen und Karpfen, stammen aus Aquakultur (Zuchtteichen). [[gwf 59]] [[gwf 81]]
 
 **Meer** ([Meer und Küste](#/thema/sachunterricht/meer-kueste)): Salzwasser stellt andere Anforderungen als Süßwasser, Gezeiten lassen weite Strandbereiche trockenfallen, starke Strömungen erschweren das Festhalten, Stürme türmen Wellen auf. [[tpw 34]]
 
 ### Bewohner
-Neben den Fischen leben am und im Wasser Insekten (Libellen, Wasserläufer, Rückenschwimmer, Stechmücken), Muscheln, Krebse, Amphibien (Frösche, Kröten, Unken, Molche), die Ringelnatter, Vögel (Graureiher, Eisvogel, Blässhuhn, Wasseramsel, Graugans) und Säugetiere wie Fischotter und Biber. Wasservögel fetten ihr Gefieder mit dem Sekret der Bürzeldrüse; Reiher nutzen Puderdunen. [[gwf 56–57]] [[gwf 62–63]] [[gwf 66–67]] [[gwf 76–77]] [[gwf 88–89]]
+Neben den Fischen leben am und im Wasser Insekten (Libellen, Wasserläufer, Rückenschwimmer, Stechmücken), Muscheln, Krebse, Amphibien (Frösche, Kröten, Unken, Molche), die Ringelnatter, Vögel (Graureiher, Eisvogel, Blässhuhn, Wasseramsel, Graugans) und Säugetiere wie Fischotter und Biber. Gänse, Enten und Wasseramseln fetten ihr Gefieder mit dem Sekret der Bürzeldrüse ein; Reiher nutzen Puderdunen. [[gwf 56–57]] [[gwf 60–63]] [[gwf 66–67]] [[gwf 76–77]] [[gwf 88–89]]
 
 ### Wegweiser zu den Unterthemen
 - [Teich, Weiher, See](#/thema/sachunterricht/teich-see)
@@ -317,7 +317,7 @@ Kleintiere im Bach mit Kescher fangen und als **Zeigerarten** einordnen: Wer leb
 - **Hilfen:** Bilderkarten, Zonenbilder, Beschriftungshilfen.
 - **Fördern:** Stehend und fließend unterscheiden, drei Tierarten kennen, Froschentwicklung ordnen.
 - **Fordern:** Gewässergüte, Anpassungen von Tieren, Gewässerschutz diskutieren, Messungen (Temperatur, pH).
-- **Sicherheit:** Nur unter Aufsicht, rutschfeste Schuhe, Kinder nicht ins Wasser lassen.
+- **Sicherheit:** Nur mit Aufsicht; ins Wasser nur mit Stiefeln an seichten Stellen ohne starke Strömung. [[tpw 46–48]]
 
 ## Wortschatz
 - Gewässer: Wasser in der Natur, zum Beispiel Bach, Teich, See oder Meer

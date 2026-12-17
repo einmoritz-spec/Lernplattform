@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Von der Erle am Ufer bis zur Alge im tiefen Wasser: Pflanzenzonen, Anpassungen, Giftpflanzen und eingeschleppte Arten an Teich, Bach und Moor.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/gewaesser-tpw/wasserpflanzen/pflanzenzonen-teich.webp
-buch: tpw 15–16, 47, 244–305
+buch: tpw 15–16, 47, 244–305 | gwf 61
 schlagworte: Wasserpflanzen, Ufer, Schilf, Röhricht, Seggen, Seerose, Teichrose, Schwimmblattpflanze, Unterwasserpflanze, Laichkraut, Wasserlinse, Wasserpest, Erle, Weide, Moor, Torfmoos, Quellmoos, Alge, Armleuchteralge, Wasserschierling, Giftpflanze, Springkraut, Kalmus, Brunnenkresse, Pflanzenzonen
 feld: wasser
 ---
@@ -47,7 +47,7 @@ Welche Pflanzen wachsen, hängt auch vom Gewässer ab: [[tpw 20–23]]
 | [[art Silber-Weide]] | größte heimische Weide, silbrig glänzende Blätter, schnellwüchsig; „Leitart der Weichholzaue“; alte Bäume oft hohl |
 | [[art Schwarz-Pappel]] | bis über 30 m, bis 300 Jahre alt; erträgt periodische Überschwemmung |
 
-Das Buch nennt die Silber-Weide „Leitart der Weichholzaue“; die Schwarz-Pappel wächst in Auwäldern und an Ufern. [[tpw 244–245]]
+Das Buch nennt die Silber-Weide „Leitart der Weichholzaue“; die Schwarz-Pappel wächst in Auwäldern und an Ufern. [[tpw 244–245]] **Auen** entstehen an Flussufern durch Überschwemmungen und nehmen bei Hochwasser die Fluten auf; viele wurden durch Flussbegradigungen und Deiche eingeengt. [[gwf 61]]
 Der Sanddorn wächst als Dünenpflanze an Nord- und Ostsee; mehr im Thema [Meer und Küste](#/thema/sachunterricht/meer-kueste). [[art Sanddorn|Steckbrief]] [[tpw 246–247]]
 
 ### Röhricht und Seggen

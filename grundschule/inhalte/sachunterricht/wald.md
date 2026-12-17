@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Stockwerke des Waldes, Tiere und Pflanzen, Bedeutung und Gefährdung des Waldes.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-3, th15-s-5, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2
 bild: sachunterricht/wald.svg
-buch: wf 6–11, 44–51, 52–75, 76–89 | wb 6, 10, 13–19, 24–33, 36–45, 52–59, 66, 68–73, 84–89 | wfe 6–53 | tiw 4–29 | wrb 3, 10–11, 165, 247–249 | mat wkk:1, wdo:1, whb:1, wbp:7, tiw:1 | sglmyk 1 | bnatsg44 1 | bartschv 1 | nlgazk 1
+buch: wf 3, 6–11, 29, 44–51, 52–75, 76–89 | wb 6, 10, 13–19, 24–33, 36–45, 52–59, 66, 68–73, 84–89 | wfe 6–53 | tiw 4–29 | wrb 3, 10–11, 165, 247–249 | mat wkk:1, wdo:1, whb:1, wbp:7, tiw:1 | sglmyk 1 | bnatsg44 1 | bartschv 1 | nlgazk 1
 schlagworte: Wald, Stockwerke, Kronenschicht, Strauchschicht, Krautschicht, Moosschicht, Wurzelschicht, Fuchs, Reh, Wildschwein, Specht, Pilze, Totholz, Waldsterben, Borkenkäfer, Nationalpark, Aufforstung, Klimawandel
 ---
 ## Sachinfo
@@ -16,11 +16,11 @@ Der Wald ist ein **Ökosystem** mit vielen Lebewesen. Er ist in **Stockwerke** g
 4. **Moosschicht** („Erdgeschoss“: Moose, Pilze, Blumen; Ameisen, Spinnen, Käfer, Eidechsen, Igel, Kröten) [[wf 8–9]]
 5. **Wurzelschicht** („Keller“: Wurzeln aller Pflanzen, Regenwürmer, Tausendfüßler, Dachsbau; Winterschlaf von Insekten, Fröschen, Kröten) [[wf 8–9]]
 
-### Wald als Ökosystem [[wb 10]] [[tiw 4–5, 8]]
-**Mischwälder** mit Laub- und Nadelbäumen sind artenreicher als **Monokulturen**. Wälder produzieren **Sauerstoff**, speichern **Wasser** und **Kohlenstoff** (sie binden Kohlenstoffdioxid), filtern die **Luft**, schützen den **Boden**, liefern **Holz** und dienen der **Erholung**.
-- Knapp ein Drittel Deutschlands ist bewaldet (rund 11,4 Millionen Hektar), mit über 574.000 km Waldwegen.
-- Unter dem Kronendach entsteht ein eigenes **Waldinnenklima**: kühler, feuchter, windstiller. Eine große Eiche verdunstet an einem Sommertag etwa 200 Liter Wasser.
-- In unseren Wäldern leben rund 140 Wirbeltierarten und unzählige Kleinlebewesen, die Laub und Nadeln zersetzen.
+### Wald als Ökosystem
+**Mischwälder** sind widerstandsfähiger gegen die Klimakrise als **Monokulturen**, und artenreiche Mischwälder sind durch Schädlinge weniger gefährdet. [[wf 29]] [[wf 80]] Der Wald reinigt **Wasser** und **Luft**, schützt den **Boden**, erzeugt **Sauerstoff**, speichert **Kohlenstoff**, liefert **Holz** und dient der **Erholung**. [[wf 3]] [[wb 89]] [[tiw 5]]
+- Knapp ein Drittel Deutschlands ist bewaldet (rund 11,4 Millionen Hektar), mit über 574.000 km Waldwegen. [[tiw 4]] [[wb 36]]
+- Unter dem Kronendach entsteht ein eigenes **Waldinnenklima**: kühler, feuchter, windstiller. Eine große Eiche verdunstet an einem Sommertag etwa 200 Liter Wasser. [[wb 10]]
+- In unseren Wäldern leben rund 140 Wirbeltierarten und unzählige Kleinlebewesen, die Laub- und Nadelstreu zersetzen. [[tiw 8]]
 
 ### Der Waldrand [[wrb 165]]
 Der Waldrand ist ein wichtiger Übergangsbereich zwischen Wald und offener Landschaft. Strukturreiche Waldränder sind Lebensraum für viele Tier- und Pflanzenarten. Hier treffen unterschiedliche Lebensräume aufeinander, was den Waldrand zu einem spannenden und dynamischen Bereich macht. Rund 12.000 Kilometer Waldrand umfassen den hessischen Staatswald. [[wrb 3, 10]]
@@ -88,7 +88,7 @@ Die Waldfibel nennt elf Waldregeln [[wf 10–11]]:
 10. Aufpassen, wohin man geht: Waldwege können unwegsam sein.
 11. Sich um den Wald kümmern: Er schützt das Klima, ist Erholungsraum und Wirtschaftsfaktor.
 
-Das Betreten des Waldes zur Erholung ist erlaubt, geschieht aber auf eigene Gefahr. Für Notfälle gibt es **Forst-Rettungspunkte**, die den Rettungsdiensten bekannt sind; die kostenlose App „Hilfe im Wald“ zeigt den nächsten an. Jedes Jahr verbrennen in Deutschland rund 700 Hektar Wald, fast immer durch Menschen verursacht [[wb 29]].
+Das Betreten des Waldes zur Erholung ist erlaubt, geschieht aber auf eigene Gefahr. Für Notfälle gibt es **Forst-Rettungspunkte**, die den Rettungsdiensten bekannt sind; die kostenlose App „Hilfe im Wald“ zeigt den nächsten an. Jedes Jahr verbrennen in Deutschland rund 700 Hektar Wald, fast immer durch Menschen verursacht. [[tiw 27–28]] [[wb 29]]
 
 ### Sammeln im Wald
 Grundsätzlich gehört alles, was im Wald wächst, den Waldbesitzern. Für den eigenen Bedarf dürfen aber wildwachsende Blumen, Kräuter, Beeren und Pilze in geringen Mengen gesammelt werden („Handstraußregelung“ im Bundesnaturschutzgesetz): „Eine Handvoll Waldmeister ist also erlaubt, ein Sack voll nicht.“ In Naturschutzgebieten ist es verboten, Pflanzen und Früchte zu pflücken. [[wf 45]]

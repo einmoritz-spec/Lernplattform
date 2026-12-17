@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Ausrüstung, Verhaltensregeln, Tümpeln, Tiere und Pflanzen beobachten, Fernglas, Notizbuch, Watt und Strand – mit den Bestimmungszeichnungen des Buchs.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/gewaesser-tpw/gewaesser-erkunden/seerosenteich.webp
-buch: tpw 46–53, 320–326
+buch: tpw 46–53, 320–326 | gwf 77
 schlagworte: Exkursion, Packliste, Kescher, Becherlupe, Tümpeln, Fernglas, Beobachten, Bestimmen, Notizbuch, Verhaltensregeln, Watt, Strand, Spülsaum, Strandfunde, geschützte Pflanzen, Libellen, Wasservögel
 feld: wasser
 ---

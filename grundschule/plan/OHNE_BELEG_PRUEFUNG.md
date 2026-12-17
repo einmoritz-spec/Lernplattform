@@ -36,7 +36,7 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
   Ohne verlässliche Quelle gestrichen und ggf. später neu zu belegen: Seifenlauge beim Nassfilzen handwarm temperieren,
   Nadelregeln beim Nähen, „Kinder vom Brennofen fernhalten“, Steckdosen-/Kabelregeln im Energie-Thema, Linkshänderschere.
 - **Offen:** Sachunterricht (32 + `arten/…/pflanzen.md`) – Stand jederzeit mit `python3 tools/ohne_beleg.py`.
-- **Sachunterricht fertig** (32 Dateien + `arten/tpw/pflanzen.md`, 244 Stellen: 3 belegt, 65 korrigiert/umformuliert und belegt, 176 gestrichen). Belegt vor allem mit BMLEH-/BZfE-Heften, Schulgarten-Handbuch, Heften (Volltext), Spektrum-Lexika, NABU/Deutsche Wildtier Stiftung, Gesetzestexten (BNatSchG, BArtSchV, TierSchNutztV, TierSchHuV, FrSaftErfrischGetrV, LMIV) und Behördenseiten. Nicht ladbar (Host gesperrt): Gewässerfibel, Waldbäume, Ein Tag im Wald, Haustierfibel, Zu gut für die Tonne (bmleh.de), BfR-Solanin-PDF; Leitsätze für Erfrischungsgetränke (Neufassung 2023) nicht frei abrufbar.
+- **Sachunterricht fertig** (32 Dateien + `arten/tpw/pflanzen.md`, 244 Stellen: 3 belegt, 65 korrigiert/umformuliert und belegt, 176 gestrichen). Belegt vor allem mit BMLEH-/BZfE-Heften, Schulgarten-Handbuch, Heften (Volltext), Spektrum-Lexika, NABU/Deutsche Wildtier Stiftung, Gesetzestexten (BNatSchG, BArtSchV, TierSchNutztV, TierSchHuV, FrSaftErfrischGetrV, LMIV) und Behördenseiten. Die zunächst nicht ladbaren PDFs (Gewässerfibel, Waldbäume, Ein Tag im Wald, Haustierfibel, Zu gut für die Tonne, BfR-Solanin) liegen jetzt komprimiert im Dateien-Repo; alle 230 Zitate daraus wurden nachgeprüft (siehe Fortschritt); Leitsätze für Erfrischungsgetränke (Neufassung 2023) nicht frei abrufbar.
 - **Offen:** Sachunterricht (32 + `arten/…/pflanzen.md`), Werken (20; teilweise begonnen) – Stand jederzeit mit
   `python3 tools/ohne_beleg.py`.
 - **Vorgehen je Datei** (so wurde Mathe gemacht):
@@ -234,6 +234,7 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | sachunterricht | obst-gemuese.md | 1 | 0 | 0 | 1 |
 | sachunterricht | wiese.md | 5 | 0 | 3 | 2 |
 | arten | tpw/pflanzen.md (Besenheide) | 1 | 0 | 1 | 0 |
+| sachunterricht | Nachprüfung gwf/htf/wb/tiw/zgt/bfrsol (PDFs jetzt lesbar) | 230 | 5 | 19 | 3 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -330,6 +331,7 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | sepg | Lexikon der Ernährung (Spektrum): Propionsäure-Gärung | milch |
 | spebr | Lexikon der Chemie (Spektrum): enzymatische Bräunung | lebensmittel-wertschaetzen |
 | dojbbv | Dörken & Jagel (2012), Jahrb. Bochumer Bot. Ver. 3: Besenheide und Schneeheide | arten/pflanzen (Besenheide) |
+| anlkaul | Cigler/Grün Stadt Zürich: Aktion Kaulquappenaufzucht (ANL Bayern) | amphibien, gewaesser |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -375,6 +377,14 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - werken/messen-anreissen.md: „In Klasse 1/2 wird in cm, ab Klasse 3/4 in mm gemessen“ – laut Lehrplan 2026 in der Schuleingangsphase cm-Einheiten, mm-Einheiten in Klassenstufe 4.
 - sachunterricht/haustiere.md (Züchter): „Hunde- und Katzenwelpen sollen frühestens mit acht Wochen …“ – die Verordnung gilt nur für Hunde und verlangt „über acht Wochen“; Katzen gestrichen.
 - sachunterricht/wiese.md: „Naturnahe Pflege (ein- bis zweimal im Jahr mähen) – auch ein Rasen kann zur Blumenwiese werden“ war zu einfach: nach dem Schulgarten-Handbuch reicht es nicht, das Mähen einzustellen; der Boden muss ausgemagert werden (zweimalige Mahd mit Abtransport des Heus, oft mehr als 10 Jahre).
+- sachunterricht/Nachprüfung gwf/htf/wb/tiw/zgt/bfrsol (PDFs jetzt lesbar): amphibien/gewaesser: Krötenwanderung mit [[gwf 61]] belegt – steht auf gwf 89; Metamorphose-Schritte (Hinterbeine vor Vorderbeinen, Lungenatmung) stehen nicht in der Fibel, jetzt [[anlkaul 1]]
+- sachunterricht/Nachprüfung gwf/htf/wb/tiw/zgt/bfrsol (PDFs jetzt lesbar): gewaesser/teich-see/fische/wasservoegel: Sicherheitsregeln („rutschige Ufer meiden“, „Hände waschen“, „Rettungsregeln“, „Ufer nicht betreten“) mit [[gwf 77]] belegt – dort steht nur Mückenschutz; ersetzt durch die Regeln aus [[tpw 46–48]]
+- sachunterricht/Nachprüfung gwf/htf/wb/tiw/zgt/bfrsol (PDFs jetzt lesbar): gewaesser/teich-see: „Müll, Dünger, Abwasser, Begradigung, Wasserentnahme belasten Gewässer“ mit [[gwf 57]] belegt – steht dort nicht; ersetzt durch [[gsm-2026-3 24]]
+- sachunterricht/Nachprüfung gwf/htf/wb/tiw/zgt/bfrsol (PDFs jetzt lesbar): wasservoegel/gewaesser: „Viele Wasservögel fetten ihr Gefieder (Bürzeldrüse)“ mit [[gwf 56–57]] belegt – richtig gwf 67, dort: Gänse, Enten, Wasseramseln; Reiher mit verkümmerter Bürzeldrüse
+- sachunterricht/Nachprüfung gwf/htf/wb/tiw/zgt/bfrsol (PDFs jetzt lesbar): haustiere: „Leinenpflicht und Hundeführerschein je nach Bundesland verschieden“ – Fibel nennt keine Leinenpflicht, nur: Hundeführerschein in einigen Teilen Pflicht (htf 25)
+- sachunterricht/Nachprüfung gwf/htf/wb/tiw/zgt/bfrsol (PDFs jetzt lesbar): haustiere: Online-Welpen/Händler nur mit htf 23, Essigwasser nur mit htf 9 belegt – ergänzt htf 31 bzw. htf 40; Vögel htf 54–59
+- sachunterricht/Nachprüfung gwf/htf/wb/tiw/zgt/bfrsol (PDFs jetzt lesbar): wald: „Mischwälder artenreicher als Monokulturen“, Boden-/Kohlenstoffaussagen mit [[wb 10]] belegt – stehen dort nicht; jetzt wf 3, 29, 80, wb 89, tiw 4–8; Rettungs-App mit wb 29 belegt – steht in tiw 28
+- sachunterricht/Nachprüfung gwf/htf/wb/tiw/zgt/bfrsol (PDFs jetzt lesbar): lebensmittel-wertschaetzen: Schimmel-Regeln mit zgt 10 belegt – Grundwissen steht auf zgt 8
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -2165,3 +2175,9 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 ### arten/tpw/pflanzen.md (Besenheide)
 
 - Steckbrief Besenheide, „Mehr“ (gekürzt): Sie blüht spät im Jahr (August bis Oktober), wenn sonst wenig blüht – darum ist sie eine wichtige Insektenweide. Das Buch nennt hier Mai bis Juli; das ist ein Fehler, nach botanischen Floren blüht die Besenheide im Spätsommer und Herbst.
+
+### sachunterricht/Nachprüfung gwf/htf/wb/tiw/zgt/bfrsol (PDFs jetzt lesbar)
+
+- gewaesser.md Sicherheit: Hände waschen nach Wasserkontakt, Rettungsregeln besprechen; Gewässer nur mit Aufsicht erkunden, rutschige Ufer meiden.
+- wasservoegel.md Sicherheit: Ufer nicht betreten.
+- haustiere.md: Leinenpflicht … je nach Bundesland verschieden geregelt.

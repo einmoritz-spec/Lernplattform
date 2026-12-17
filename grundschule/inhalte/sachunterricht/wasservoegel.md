@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Schwimmen, Gründeln und Tauchen, Schnäbel und Nahrung, Zugvögel und Brüten im Schilf – Vögel an Teich, Fluss und Küste.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/voegel/eisvogel.webp
-buch: tpw 64–119 | gwf 56–57, 62–63, 66–67, 76–77, 86–91 | berwvf 1
+buch: tpw 46–48, 64–119 | gwf 56–57, 62–63, 66–67, 76–77, 86–91 | berwvf 1
 schlagworte: Wasservögel, Ente, Gründeln, Tauchen, Schwan, Gans, Schnabel, Seihen, Zugvogel, Wintergast, Schilf, Nest, Brutröhre, Eisvogel, Reiher, Kormoran, Haubentaucher, Möwe, Watvogel, Vogelschutz, feld Wasser
 feld: wasser
 ---
@@ -68,7 +68,7 @@ Die Greifvögel packen ihre Beute mit den **Krallen**: Der [[art Seeadler]] grei
 
 ### Gefieder und Wasser
 - Beim [[art Kormoran]] ist das Gefieder **nicht wasserabweisend**. Er muss es nach jedem Tauchgang trocknen und breitet dazu die Flügel aus. [[tpw 80–81]]
-- Viele andere Wasservögel fetten dagegen ihr Gefieder mit dem Sekret der **Bürzeldrüse** ein; Reiher nutzen Puderdunen. [[gwf 56–57]] [[gwf 62–63]] [[gwf 66–67]] [[gwf 76–77]] [[gwf 88–89]]
+- Gänse, Enten und Wasseramseln fetten dagegen ihr Gefieder mit dem Sekret der **Bürzeldrüse** ein. Reiher haben nur eine verkümmerte Bürzeldrüse; sie pudern ihr Gefieder mit dem Pulver ständig nachwachsender **Puderdunen**. [[gwf 67]]
 - Die Eiderente polstert ihr Nest mit Daunen. Das Buch erwähnt, dass der Mensch diese Daunen als Füllung für Federbetten und Jacken nutzt. [[tpw 74–75]]
 - Viele Arten haben ein **Prachtkleid** und ein unscheinbareres **Schlichtkleid**. Bei der [[art Stockente]] hat das Männchen im Prachtkleid einen metallisch grünen Kopf mit weißem Halsring, das Weibchen ist bräunlich. [[tpw 68–69]]
 
@@ -184,7 +184,7 @@ Mit dem Fernglas an einem Dorfteich oder Stadtpark Wasservögel beobachten: Wer 
 - **Hilfen:** Foto-Karten mit Namen, nur fünf Arten (Stockente, Reiherente, Haubentaucher, Graureiher, Eisvogel); gemeinsames Beobachten.
 - **Fördern:** Gründeln und Tauchen unterscheiden, Nester zuordnen.
 - **Fordern:** Zugtypen (Langstrecke, Wintergast, Durchzügler) begründen; Schnabel und Nahrung vergleichen; Neubürger recherchieren.
-- **Sicherheit:** Nur mit Aufsicht ans Wasser, Abstand zu Nestern, Ufer nicht betreten. [[gwf 77]]
+- **Sicherheit:** Nur mit Aufsicht ans Wasser; Wasservögel nie an ihren Nestern stören. [[tpw 46–48]]
 
 ## Wortschatz
 - Wasservogel: Vogel, der am oder im Wasser lebt

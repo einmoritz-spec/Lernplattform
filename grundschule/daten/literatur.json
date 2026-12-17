@@ -165,7 +165,7 @@
     "seiten": 96,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/UnsereWaldbaeume.pdf?__blob=publicationFile",
+    "pdf": "literatur/bmleh/wb.pdf",
     "reihe": "bmleh",
     "apa": {
       "org": "Bundesministerium für Ernährung und Landwirtschaft",
@@ -203,7 +203,7 @@
     "seiten": 32,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Ein-Tag-im-Wald.pdf?__blob=publicationFile",
+    "pdf": "literatur/bmleh/tiw.pdf",
     "reihe": "bmleh",
     "apa": {
       "org": "Bundesministerium für Ernährung und Landwirtschaft",
@@ -281,7 +281,7 @@
     "seiten": 92,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Gewaesserfibel.pdf?__blob=publicationFile",
+    "pdf": "literatur/bmleh/gwf.pdf",
     "reihe": "bmleh",
     "apa": {
       "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
@@ -404,7 +404,7 @@
     "seiten": 60,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Haustierfibel.pdf?__blob=publicationFile",
+    "pdf": "literatur/bmleh/htf.pdf",
     "reihe": "bmleh",
     "apa": {
       "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
@@ -462,7 +462,7 @@
     "seiten": 16,
     "versatz": 2,
     "drive": "",
-    "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/zgfdT_Lehrkraefte_3-6.pdf?__blob=publicationFile",
+    "pdf": "literatur/bmleh/zgt.pdf",
     "reihe": "bmleh",
     "apa": {
       "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
@@ -7328,7 +7328,7 @@
     "seiten": 12,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://www.bfr.bund.de/cm/343/speisekartoffeln-sollten-niedrige-gehalte-an-glykoalkaloiden-solanin-enthalten.pdf",
+    "pdf": "literatur/sachunterricht/bfrsol.pdf",
     "apa": {
       "org": "Bundesinstitut für Risikobewertung",
       "url": "https://www.bfr.bund.de/cm/343/speisekartoffeln-sollten-niedrige-gehalte-an-glykoalkaloiden-solanin-enthalten.pdf",
@@ -12166,6 +12166,25 @@
       "zusatz": "Jahrbuch des Bochumer Botanischen Vereins 3, S. 203–209",
       "verlag": "Bochumer Botanischer Verein",
       "url": "https://www.zobodat.at/pdf/Jahrb-Bochumer-Bot-Ver_3_0203-0209.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "anlkaul",
+    "kurz": "Kaulquappenaufzucht (ANL Bayern)",
+    "titel": "Aktion Kaulquappenaufzucht – Eine Pflegeanleitung für Schulen (Amphibien A 3)",
+    "autoren": "Cigler, H.",
+    "verlag": "Grün Stadt Zürich, Fachstelle Naturschutz; bereitgestellt von der Bayerischen Akademie für Naturschutz und Landschaftspflege (ANL)",
+    "jahr": "o.J.",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.anl.bayern.de/projekte/tierelive/doc/06_amphibien_a3.pdf",
+    "apa": {
+      "org": "Grün Stadt Zürich",
+      "url": "https://www.anl.bayern.de/projekte/tierelive/doc/06_amphibien_a3.pdf"
     },
     "web": true
   }
