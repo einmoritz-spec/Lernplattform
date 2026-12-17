@@ -49,7 +49,15 @@ Nicht vorhanden: Fachseminar-Unterlagen für **Werken** und **Schulgarten** (Sch
 
 Für alle Fächer gleich (Studienseminar): Einstieg ≠ Begrüßungsritual/Stundentransparenz (ma-hw S. 7); jede Stunde endet mit Abschluss (Ergebnissicherung, Würdigung, Ausblick), Reflexion ca. 8 Min., Impulsfragen ausformulieren (S. 8); Arbeitsaufträge mit 7 Aspekten Zeit/Wie/Mit wem/Hilfe/Fertig, wenn/Ergebniskontrolle/Was (ma-fs S. 15); Lernvoraussetzungen: Abweichung vom Soll → Teilziel (ma-hw S. 2); Didaktische Reduktion mit Klafkis fünf Fragen (orientierend).
 
-## Konflikte, die er entscheiden muss
+## Seine Entscheidungen (17. Dez. 2026)
+
+1. Satzform: **umschaltbar Uni (Blumberg) | Studienseminar, Standard Studienseminar** (alle Fächer „kann …“).
+2. Leinefelde-Handout: **voll nutzen** – Bausteinliste und Warnung bei „erkennen, verstehen, schulen, erfassen, glauben, verinnerlichen, Vorstellungen entwickeln“ in Teilzielen (Quelle im Tooltip als Seminarschulverbund Nordthüringen kennzeichnen).
+3. Einheit SU/SG: **Seminar-Tabelle als Standard, GUS als zusätzliche Ansicht**.
+4. Deutsch: **Lehrplan 2010 und Erprobungsfassung 26/27 umschaltbar** (5 bzw. 6 Lernbereiche).
+5. Werken/Schulgarten: offen – fragen, ob er Seminar-Material dazu hat; bis dahin allgemeine Studienseminar-Vorgaben.
+
+## Konflikte (Ausgangslage vor den Entscheidungen)
 
 1. **Satzform SU/SG.** Werkstatt: Indikativ nach Blumberg („Die Schüler*innen kennen …“). Fachseminar HSK und alle Ref-Beispiele: Teilziele „Der Schüler kann …“. Vorschlag: Schalter „Uni (Blumberg) | Studienseminar“; im Referendariat Standard „Studienseminar“ → alle Fächer „können“, Subjekt je Fach (Ma/HSK „Der Schüler kann“, De „Die Schülerinnen und Schüler können“).
 2. **„erkennen, verstehen …“.** Nordthüringen-Handout: nicht verwenden. Blumberg: erlaubt, mit „indem“ präzisieren. HSK-Seminar selbst nutzt „kennt“ im Hauptziel. Vorschlag: im Studienseminar-Modus bei **Teilzielen** rot („nicht abrechenbar“), beim Hauptziel nur Hinweis. Frage: Gilt das Leinefelde-Handout für ihn überhaupt (er ist Regionalstelle Mitte/Erfurt)?
