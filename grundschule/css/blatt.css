@@ -731,6 +731,8 @@ body.ab-modus,html:has(body.ab-modus){overflow:hidden;overscroll-behavior:none}
 .ab-marke.flaeche{border-radius:6px;background:color-mix(in srgb,var(--akzent) 13%,transparent);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--akzent) 70%,transparent);transition:left .14s ease,width .14s ease,top .14s ease,height .14s ease}
 .ab-zielnachbar{position:absolute;z-index:5;pointer-events:none;border-radius:6px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--akzent) 45%,transparent);background:color-mix(in srgb,var(--akzent) 4%,transparent)}
 body.ab-zieht .ab-platz{opacity:0}
+.ab-marke.flaeche.nein{background:color-mix(in srgb,#c0392b 8%,transparent);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,#c0392b 55%,transparent)}
+.ab-geist[data-nein]:not([data-nein=""])::after{content:" · " attr(data-nein);font-weight:600;opacity:.75}
 /* Meine Bausteine in der Bibliothek */
 .ab-bib-eigen{display:flex;align-items:center;position:relative}
 .ab-bib-eigen .ab-bib-el span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}

@@ -2281,7 +2281,7 @@ function minBruch(b) {
   const c0 = AB.ctxBasis(doc, false), eigen = AB.skFaktor(b);
   const rnd = f => { const w = (cw + ABSTAND) * f - ABSTAND, bb = { ...b, bf: f }; delete bb.br; return AB.rendere(bb, AB.ctxBaustein(c0, bb, w), 1); };
   // Bausteine, die ihre Schrift selbst verkleinern (z. B. Tabellen): höchstens etwas kleiner als bei halber Breite, Aufgabenstellung höchstens zweizeilig
-  const ref = AB.lesbarRef(rnd(.5)), refKopf = { ...ref, sk: 0, schrift: ref.schrift ? ref.schrift * .9 / .93 : null };
+  const ref = AB.lesbarRef(rnd(.5), b), refKopf = { ...ref, eigen: 0, schrift: ref.schrift ? ref.schrift * .9 / .93 : null };
   const gut = f => { const r = rnd(f); return !r.eng && (!r.autoSk || r.autoSk / eigen >= MIN_SK - .001) && AB.lesbarWie(r, refKopf, 2); };
   let f = .15;
   if (!gut(.15)) { let lo = .15, hi = 1; if (!gut(1)) hi = 1; else { for (let i = 0; i < 7; i++) { const m = (lo + hi) / 2; if (gut(m)) hi = m; else lo = m; } } f = Math.ceil(hi * 100) / 100; }
@@ -2370,13 +2370,14 @@ function ziehStart(ev, info) {
     if (ziel) {
       ziel.seite.querySelector(".ab-treffer").appendChild(marke); marke.hidden = false;
       const fl = !!ziel.flaeche;
-      marke.classList.toggle("flaeche", fl); marke.classList.remove("senk");
+      marke.classList.toggle("flaeche", fl); marke.classList.toggle("nein", !!ziel.nein); marke.classList.remove("senk");
+      geist.dataset.nein = ziel.nein ? "Zu eng nebeneinander" : "";
       Object.assign(marke.style, fl ? { top: ziel.flaeche.y + "px", left: ziel.flaeche.x + "px", width: ziel.flaeche.w + "px", height: ziel.flaeche.h + "px", right: "auto" }
         : { top: ziel.y + "px", left: "", width: "", height: "", right: "" });
       // Nachbarn rücken in der Vorschau schon auf ihre neue Breite
       vorschauNachbarn(ziel);
     }
-    else { marke.hidden = true; vorschauNachbarn(null); }
+    else { marke.hidden = true; vorschauNachbarn(null); geist.dataset.nein = ""; }
   };
   const ende = ev => {
     document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
@@ -2391,6 +2392,7 @@ function ziehStart(ev, info) {
     if (!aktiv) { info.klick?.(); if (info.neu) { geistKlick = Date.now(); einfuegen(ausInfo(info)); if (istSchmal()) bibUmschalten(false); else if (tq()) bibUmschalten(false); } return; }
     if (!ziel) return;
     if (ziel.platz) { platzAblegen(info, ziel); return; }
+    if (ziel.neben && ziel.nein) { meldung("Nebeneinander wären beide zu klein – unter- oder übereinander ablegen"); return; }
     if (ziel.neben) { nebenAblegen(info, ziel); return; }
     if (info.neu) einfuegen(ausInfo(info), ziel.index);
     else {
@@ -2499,8 +2501,8 @@ function nebenPlan(reihe, neuB, pos, cw) {
   // Bezug je Baustein: sein Aussehen bei gleichem Anteil an der Reihe (bzw. seiner jetzigen Breite) – kleiner werdende Schrift oder
   // eine Aufgabenstellung, die Wort für Wort umbricht, kommt nicht in Frage
   const gleich = 1 / (reihe.length + 1) - .002, refs = new Map();
-  const refVon = (b, f0) => { if (!refs.has(b)) refs.set(b, { ...AB.lesbarRef(rnd(b, f0)), f0 }); return refs.get(b); };
-  const hoehe = (b, f) => { const q = refVon(b, b === neuB ? gleich : Math.max(gleich, bruch(b))); if (f < q.f0 * .6 - .001) return Infinity; const r = rnd(b, f); return AB.lesbarWie(r, q) ? r.h : Infinity; };
+  const refVon = (b, f0) => { if (!refs.has(b)) refs.set(b, { ...AB.lesbarRef(rnd(b, f0), b), f0 }); return refs.get(b); };
+  const hoehe = (b, f) => { const q = refVon(b, b === neuB ? gleich : Math.max(gleich, bruch(b))); if (f < gleich * .6 - .001) return Infinity; const r = rnd(b, f); return AB.lesbarWie(r, q) ? r.h : Infinity; };
   const minAlt = alte.map(b => Math.min(minBruch(b), bruch(b))), summeAlt = alte.reduce((a, b) => a + bruch(b), 0) || 1;
   const minNeu = neuB ? Math.max(.15, Math.min(.75, minBruch(neuB))) : .25;
   let best = null;
@@ -2514,8 +2516,8 @@ function nebenPlan(reihe, neuB, pos, cw) {
       else best = { h: Math.min(h, best.h), f, teile }; // gleich hoch: mehr Platz für den neuen
     }
   }
-  if (!best) { const f = 1 / (alte.length + 1); best = { f, teile: alte.map(() => f - .001) }; }
-  return { breiten: new Map(alte.map((b, i) => [b.id, rund(Math.max(.12, best.teile[i]))])), neu: rund(best.f), pos };
+  if (!best) { const f = 1 / (alte.length + 1); return { passt: false, breiten: new Map(alte.map(b => [b.id, rund(f - .001)])), neu: rund(f), pos }; }
+  return { passt: true, breiten: new Map(alte.map((b, i) => [b.id, rund(Math.max(.12, best.teile[i]))])), neu: rund(best.f), pos };
 }
 /* Reihe (Ids von links nach rechts) einer Zeile, Stücke dazu */
 function reiheStuecke(p, st) { return p.stuecke.filter(x => !x.umbruch && !x.frei && x.h > 0 && Math.abs(x.y - st.y) < .01).sort((a, b) => a.x - b.x); }
@@ -2559,14 +2561,14 @@ function ablageZiel(cx, cy, info) {
       zielMerk = { key, plan, kasten, y: reiheSt[0].y, h: hoehe };
     }
     const kn = zielMerk.kasten["#neu"];
-    return { neben: seite, id: st.b.id, seite: sEl, plan: zielMerk.plan, kasten: zielMerk.kasten, mm, flaeche: flaeche(kn.x, zielMerk.y, kn.w, zielMerk.h) };
+    return { neben: seite, id: st.b.id, seite: sEl, plan: zielMerk.plan, kasten: zielMerk.kasten, mm, flaeche: flaeche(kn.x, zielMerk.y, kn.w, zielMerk.h), nein: !zielMerk.plan.passt };
   }
   return null;
 }
 /* Vorschau: Nachbarn in der Reihe zeigen schon ihre neue Breite (feiner Rahmen) */
 function vorschauNachbarn(ziel) {
   $$(".ab-zielnachbar").forEach(x => x.remove());
-  if (!ziel?.kasten || !ziel.seite) return;
+  if (!ziel?.kasten || !ziel.seite || ziel.nein) return;
   const tr = ziel.seite.querySelector(".ab-treffer"), mm = ziel.mm, y = ziel.flaeche.y, h = ziel.flaeche.h;
   for (const [id, q] of Object.entries(ziel.kasten)) {
     if (id === "#neu") continue;

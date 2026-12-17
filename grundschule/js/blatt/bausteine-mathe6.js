@@ -68,7 +68,7 @@ baustein("einmaleins", {
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, h = K(c) * 1.2 + 3;
     if (d.modus === "tafel") {
-      const re = (d.reihen && d.reihen.length ? d.reihen : [2, 3, 4, 5, 6, 7, 8, 9, 10]).map(Number).sort((a, b) => a - b), cw = Math.min(14, (c.w - 12) / 11), ch = Math.max(8, K(c) * 1.2 + 3), bl = new Set(d.blank || []);
+      const re = (d.reihen && d.reihen.length ? d.reihen : [2, 3, 4, 5, 6, 7, 8, 9, 10]).map(Number).sort((a, b) => a - b), cwMin = Math.max(10.5, txtBreite("100", { ...o, size: c.size * .9 }) + 4), cw = Math.max(cwMin, Math.min(14, (c.w - 12) / 11)), ch = Math.max(8, K(c) * 1.2 + 3), bl = new Set(d.blank || []);
       let svg = S.rect(0, 0, 12, ch, { fill: "#eef1f4", d: .3 }) + txt(6, ch / 2 + K(c) * .35, "·", { ...o, anchor: "mitte", b: true });
       for (let k = 1; k <= 10; k++) svg += S.rect(12 + (k - 1) * cw, 0, cw, ch, { fill: "#eef1f4", d: .3 }) + txt(12 + (k - .5) * cw, ch / 2 + K(c) * .35, String(k), { ...o, anchor: "mitte", b: true, farbe: "#2d6cdf" });
       re.forEach((r, i) => {
