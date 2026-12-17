@@ -289,15 +289,36 @@ Keimung und Wachstum ausgewählter Pflanzen über längere Zeit beobachten [[lkb
 - **Sicherheit:** Giftige Arten besprechen, nur sicher bekannte Blüten essen, Pollenallergien beachten.
 
 ## Wortschatz
-- Rabatte: Blumenbeet am Rand eines Beetes oder Weges
-- einjährig: blüht und stirbt im ersten Jahr
-- zweijährig: blüht erst im zweiten Jahr
-- Staude: mehrjährige Pflanze, die jahrelang am gleichen Standort wächst
-- Zwiebelpflanze: Pflanze mit Vorratsorgan in der Erde
-- Knolle: verdickter Speicher in der Erde
-- Vorkultur: Anzucht im Haus oder Gewächshaus vor dem Auspflanzen
-- ungefüllt: Blüte mit Pollen und wenigen Blütenblättern
-- Maskenblume: Blüte, die ein „Mäulchen“ öffnen lässt
-- Frühblüher: Pflanze, die früh im Jahr blüht
-- Brutzwiebel: kleine Tochterzwiebel zum Vermehren
-- Schnittblume: Blume für den Strauß
+### Beete und Pflanzenarten
+- die Rabatte: Zierpflanzenbeet, das die Nutzpflanzenbeete umrandet; Pflanzen, die Schädlinge anlocken, lenken diese von den Nutzpflanzenbeeten ab [[lkb 109]]
+- die Sommerblume: blüht im Schulgarten die ganze Saison hindurch, wie in alten Bauerngärten [[lkb 109]]
+- einjährig: durchläuft Keimung, Blüte und Samenbildung innerhalb eines Gartenjahres und stirbt dann ab; muss jedes Jahr neu ausgesät werden [[lkb 111–113]]
+- zweijährig: wird im Sommer ausgesät und überwintert als Rosette; erst im zweiten Jahr entwickelt sich der Blütenstand, nach der Samenreife stirbt sie ab [[lkb 113]]
+- die Rosette: Form, in der zweijährige Pflanzen überwintern [[lkb 113]]
+- die Staude: mehrjährige, winterharte Pflanze, deren oberirdischer Teil nicht oder nur gering verholzt; sie treibt nach dem Winter immer wieder aus einer Zwiebel, einem Wurzelstock oder einem anderen Wurzelspeicher aus [[gaf 32]]
+- die Vorkultur: im März im Gewächshaus oder auf der sonnigen Fensterbank angelegt; Mitte Mai kommen die Pflanzen ins Beet [[lkb 111–113]]
+- der Entwicklungszyklus: im Jahreslauf verfolgen, im Herbst Samen sammeln, trocknen und im Frühjahr wieder aussäen [[lkb 111–113]]
+- die Samentüte: darin bewahrt man übrige Samen auf, verkauft oder verschenkt sie [[mat 1.13]]
+- ungefüllt: Im naturnahen Garten bevorzugt man ungefüllte Sorten, da gefüllte keinen Pollen für Insekten bereithalten [[lkb 111]]
+- der Bestäuber: Blüten sind Nahrungsquelle für Bestäuber [[lkb 109]]
+- die Nachblüte: Das Entfernen verwelkter Blüten regt sie an [[lkb 113]]
+- teilen: Stauden kann man gelegentlich teilen, das fördert den Wuchs [[lkb 113]]
+### Besondere Blumen
+- die Maskenblume: z. B. das Löwenmäulchen; beim seitlichen Zusammendrücken öffnet es sein „Mäulchen“ [[lkb 111]]
+- die essbare Blüte: z. B. die Kapuzinerkresse [[lkb 111]]
+- die Trockenblume: für dekorative Sträuße, z. B. Strandflieder oder Strohblumen [[lkb 111]]
+- die Tastpflanze: z. B. Woll-Ziest und Muskateller-Salbei [[lkb 111]]
+- die Duftpflanze: z. B. Woll-Ziest und Muskateller-Salbei [[lkb 111]]
+- die Schnittblume: Dahlien sind hervorragende Schnittblumen [[lkb 114]]
+- die Ringelblume: Blüten für Salben; vermehrt sich selbst [[lkb 111–113]] {bild: schulgarten/fibel/ringelblume.webp}
+- die Dahlie: sommerblühende Knollenpflanze; übersteht den Winter im Freiland nicht, wird Anfang Mai gepflanzt und im Herbst ausgegraben [[lkb 114]]
+- die Pfingstrose: Eine einzelne Blüte der ungefüllten Sorten produziert etwa 3,6 Millionen Pollenkörner; sie zieht nicht gerne um [[gaf 30–31]] {bild: schulgarten/fibel/pfingstrose.webp}
+- das Stiefmütterchen: Die Blütenblätter sind essbar; ab April schmücken sie Gärten, Beete und Töpfe [[gaf 10–11]] {bild: schulgarten/fibel/stiefmuetterchen.webp}
+### Zwiebeln und Knollen
+- die Zwiebel: Speicherorgan, mit dem Pflanzen im Boden überwintern [[lkb 113–114]]
+- die Knolle: Speicherorgan, mit dem Pflanzen im Boden überwintern [[lkb 113–114]]
+- das Speicherorgan: Zwiebeln oder Knollen, mit denen Pflanzen im Boden überwintern [[lkb 113–114]]
+- der Frühblüher: wird schon im Herbst in die Erde gesteckt, damit er früh blüht und eine erste Nahrungsquelle für Insekten darstellt [[lkb 113–114]]
+- die Ersatzzwiebel: große Zwiebel, die man nach der Blüte beim Ausgraben findet [[lkb 54]]
+- die Brutzwiebel: kleine Zwiebel; daraus werden meist erst nach mehr als 3 Jahren wieder große blühende Pflanzen [[lkb 54]]
+- die Tochterzwiebel: Nur Tulpen aus Brut- oder Tochterzwiebeln haben die gleichen Eigenschaften wie die Mutterpflanze [[lkb 54]]

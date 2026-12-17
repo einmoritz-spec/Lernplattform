@@ -155,14 +155,36 @@ Das Kind ist in der Lage, …
 - **Hilfen:** Zehnerstangen und Einerwürfel, Stellenwerttafel, Hunderterfeld; zuerst Zehnerzahlen, dann Zahlen mit Einern. [[gsm-2024-4 7–8]] Zahlwortbestandteile farblich markieren (z. B. Zehner blau und Einer rot); großes Papier zum Legen, auf dem die Kinder ihre Gruppierungen einkreisen. [[gsm-2024-4 17]] [[gsm-2024-4 23]]
 
 ## Wortschatz
-- Zehner: Bündel aus 10 Einern
-- Einer: einzelne Stücke, die nicht gebündelt sind
-- bündeln, entbündeln: 10 Einer zu 1 Zehner zusammenfassen und umgekehrt
-- Nachbarzehner: die Zehnerzahlen davor und danach (46 → 40 und 50)
-- Stellenwert: Ort einer Ziffer in der Zahl, bestimmt ihren Wert
-- Stellenwerttafel: Tafel mit Spalten für Zehner (Z) und Einer (E)
-- Hunderterfeld: Feld mit 100 Punkten, 10 mal 10
-- Hundertertafel: die Zahlen von 1 bis 100 in Zehnerreihen
+### Stellenwertsystem
+- das Zehnersystem: mit 10 Ziffern von 0 bis 9 lassen sich Zahlen in beliebiger Größe und Genauigkeit darstellen [[pkarsv 30]]
+- die Ziffer: eines der 10 Zeichen von 0 bis 9 [[pkarsv 30]]
+- der Stellenwert: Position der Ziffer; die Bündelungseinheiten steigen von rechts nach links an [[pkarsv 30]]
+- der Zahlenwert: Wert der Ziffer an einer bestimmten Position; er gibt die Anzahl der entsprechenden Bündel des zugehörigen Stellenwerts an [[pkarsv 30]]
+- das Positions-Prinzip: die Position der Ziffer bestimmt ihren Stellenwert; deshalb muss man z. B. bei Zehntausendern nicht dazuschreiben, dass es Zehntausender sind [[gsm-2024-4 2–3]]
+- das Nennwert-Prinzip: der Wert der Ziffer an einer Position gibt die Anzahl der Bündel an [[gsm-2024-4 2–3]]
+- die Null: Ziffer, mit der die Anzahl der Bündel an einer Position notiert werden kann, an der gar keine Bündel vorhanden sind [[gsm-2024-4 2–3]]
+- bündeln: Objekte immer zu 10er-Bündeln zusammenfassen, bis kein neues Bündel mehr voll wird [[pkarsv 30]]
+- entbündeln: Gegenstück zum Bündeln, im Hunderterraum z. B. das Eintauschen einer Zehnerstange gegen zehn Einerwürfel [[pkabk 9]]
+- das Bündelungsprinzip: wird handelnd erarbeitet, im Hunderterraum z. B. durch das Eintauschen von zehn Einerwürfeln in eine Zehnerstange [[pkabk 9]]
+- die Inversion: Umkehrung der Zahlwörter; bei allen zweistelligen Zahlwörtern außer den reinen Zehnerzahlen, elf und zwölf (drei-und-vierzig, aber 43) [[padbenz21 82]]
+- der Zahlendreher: Zehner und Einer werden verwechselt (28 als 82) [[gsm-2024-4 22]]
+- der Einer: Stellenkonvention: rechts die Einer, links daneben die Zehner („6 Zehner 3 Einer“ → „6Z 3E“ → 63) [[padbenz21 77–78]]
+- der Zehner: Beim Bündeln werden zehn Einerwürfel in eine Zehnerstange, zehn Plättchen in einen Zehnerstreifen eingetauscht [[pkabk 9]]
+### Zahlen darstellen
+- die Stellenwerttafel: Tafel, in die die Ziffern immer von rechts nach links eingetragen werden; nicht besetzte Stellen werden durch Nullen kenntlich gemacht [[gsm-2024-4 28]]
+- die Sortiertafel: ordnet das Material; Einerwürfel dürfen nur unter den Einern stehen, Zehnerstangen nur unter den Zehnern [[gsm-2024-4 28]]
+- der Zehnerblock: Arbeitsmittel aus Würfeln, Zehnerstangen und Hunderterplatten; die Einkerbungen zeigen die zehn Würfel einer Stange [[padbenz21 78–82]]
+- das Hunderterfeld: vier 5·5-Felder; führt das Zwanzigerfeld fort, Zahlen lassen sich mit dem Abdeckwinkel darstellen [[padbenz21 78–82]]
+- die Hundertertafel: viele Übungen zur Anordnung der Zahlen auf der Tafel; sie wird leicht zur reinen Zähl- und Rechenhilfe {bild: mathe/hundertertafel.svg} [[padbenz21 78–82]]
+- der Zahlenstrahl: Zahlen linear nach der Größe geordnet; „liegt links von“ zeigt „ist kleiner als“ [[padbenz21 78–82]]
+- der Rechenstrich: Zahlenstrahl ohne Skala [[padbenz21 78–82]]
+- das schnelle Sehen: eine am Hunderterfeld oder an der Hunderterkette strukturiert dargebotene Zahldarstellung schnell in Zehner und Einer differenziert wahrnehmen [[pkarsv 34]]
+### Zahlwörter und Vergleichen
+- das Zahlwort: im Deutschen von Unregelmäßigkeiten betroffen, z. B. vier-und-dreißig und nicht dreißig-und-vier [[pkarsv 32]]
+- die Normalform: die am häufigsten verwendete Schreibweise einer Zahl (23) [[pkarsv 32]]
+- vergleichen: Zahlen vergleichen und dabei die Zeichen <, =, > und „mehr“, „weniger“, „gleich viel/groß“ verständig verwenden [[pkaw100zv 1]]
+- der Vorgänger: die Zahl 8 ist der Vorgänger der 9 [[pkarsv 22]]
+- der Nachfolger: die Zahl 8 ist der Nachfolger der 7 [[pkarsv 22]]
 
 ## Bücher und Medien
 - PIKAS-Unterrichtsseiten zum Zahlraum bis 100: Zahlen darstellen (pikas.dzlm.de/node/1555), Stellenwerte (node/1558), Zahlen vergleichen und ordnen (node/1557)

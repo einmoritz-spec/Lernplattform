@@ -34,6 +34,7 @@ ARTEN_WERKE = ("tpw",)  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
 ARTEN_BROWSER = []      # Werk des Arten-Browsers im gerade gebauten Abschnitt
 ARTEN_FIBEL = {}        # werk -> thema -> Steckbriefe aus Broschüren, die im Browser mit erscheinen
 REZEPTE = []          # alle :::rezept-Blöcke des Portals (für die Rezeptübersicht)
+WORTSCHATZ_ALLE = []
 AKTUELL = {}          # Thema, das gerade gebaut wird
 REZEPT_GRUPPEN = ["Getränke", "Frühstück und Müsli", "Aufstriche und Dips", "Salate", "Gemüse und Obst", "Warme Gerichte", "Backen", "Süße Speisen"]
 REZEPT_UEBERSICHT = '<div class="rezept-alle"></div>'
@@ -905,6 +906,58 @@ def buchRefs(v):
     return out
 
 
+@functools.lru_cache(maxsize=1)
+def _gwb():
+    """Duden Grundschulwörterbuch (js/blatt/woerter/gwb.js): Wort -> (Trennung, Artikel, Mehrzahl/Verbform, Seite)."""
+    t = (ROOT / "js/blatt/woerter/gwb.js").read_text(encoding="utf-8")
+    d = json.loads(t[t.index("{", t.index("AB.GWB")):t.rindex("}") + 1])
+    out = {}
+    for w, tr, art, form, haupt, s in d["e"]:
+        if haupt == -1 and w not in out:
+            out[w] = (tr, art, form, s)
+    return out
+
+
+WS_ART = re.compile(r"^(der|die|das)\s+(.+)$")
+
+
+def wortschatz_lesen(inhalt, pfad):
+    """## Wortschatz – Zeilen „- [der|die|das] Wort: Erklärung [[werk S.]]“, optional gegliedert mit „### Gruppe“.
+    Zusätze hinter der Erklärung: {bild: pfad/ohne/bilder.webp} (sonst passendes Bild des Themas), {mz: Mehrzahl}.
+    Artikel, Silbentrennung und Mehrzahl kommen – wenn vorhanden – aus dem Duden Grundschulwörterbuch (Beleg mit S.)."""
+    out, gruppe = [], ""
+    gwb = _gwb()
+    for z in inhalt.split("\n"):
+        z = z.strip()
+        if z.startswith("### "):
+            gruppe = z[4:].strip(); continue
+        mm = re.match(r"^-\s*(.+?):\s+(.+)$", z) or re.match(r"^-\s*([^:]+?):(.+)$", z)
+        if not mm:
+            if z: FEHLER.append(f"{pfad.name}: Wortschatz-Zeile nicht lesbar: {z[:50]}")
+            continue
+        wort, erkl = mm.group(1).strip(), mm.group(2).strip()
+        e = {"wort": wort}
+        a = WS_ART.match(wort)
+        if a:
+            e["art"], e["wort"] = a.group(1), a.group(2)
+        for k, v in re.findall(r"\{(bild|mz):\s*([^}]+)\}", erkl):
+            e[k] = ("bilder/" + v.strip()) if k == "bild" else v.strip()
+        erkl = re.sub(r"\s*\{(?:bild|mz):[^}]*\}", "", erkl).strip()
+        e["erkl"] = inline(erkl)
+        if gruppe:
+            e["gruppe"] = gruppe
+        g = gwb.get(e["wort"])
+        if g:
+            tr, art, form, s = g
+            # anderer Artikel = anderes Wort gleicher Schreibung (der Leiter / die Leiter): dann keine Duden-Angaben
+            if not (art and e.get("art") and art != e["art"] and not art.startswith(e["art"])):
+                e["gwb"] = {k: v for k, v in (("t", tr), ("a", art), ("f", form), ("s", s)) if v}
+        if "[[" in erkl and "ohne Beleg" not in erkl and not re.search(r'class="quelle', e["erkl"]):
+            FEHLER.append(f"{pfad.name}: Wortschatz „{e['wort']}“ – Beleg nicht erkannt")
+        out.append(e)
+    return out
+
+
 def baue_thema(pfad, fach):
     src = pfad.read_text(encoding="utf-8")
     kopf, rumpf = frontmatter(src, pfad)
@@ -937,10 +990,7 @@ def baue_thema(pfad, fach):
                                  "loesung": inline(loes.strip()), "land": land})
             continue
         if key == "wortschatz":
-            for z in inhalt.split("\n"):
-                mm = re.match(r"^-\s*(.+?):\s*(.+)$", z.strip())
-                if mm:
-                    wortschatz.append({"wort": mm.group(1), "erkl": inline(mm.group(2))})
+            wortschatz += wortschatz_lesen(inhalt, pfad)
             continue
         if key == "werkzeug":
             werkzeuge += [w for w in liste(inhalt.replace("\n", ",")) if w not in werkzeuge]
@@ -960,6 +1010,19 @@ def baue_thema(pfad, fach):
         abschnitte.append({"key": key, "titel": ABSCHNITTE[key], "land": land, "html": h})
     if not kopf.get("titel"):
         FEHLER.append(f"{pfad.name}: titel fehlt")
+    # Wortschatz: passendes Bild des Themas (Bildtitel nennt das Wort), wenn keins angegeben ist
+    _n = lambda x: re.sub(r"[^a-zäöüß]", "", x.lower())
+    for e in wortschatz:
+        if "bild" in e or len(e["wort"]) < 4:
+            continue
+        w = _n(e["wort"].split("(")[0])
+        kand = [(re.split(r"[:,(–]", b.get("titel", ""))[0].strip(), b) for b in bilder]
+        treffer = next((b for t, b in kand if w and _n(t) == w), None)
+        if not treffer and w and e.get("art"):   # Nomen: Beispielbild einer Art, z. B. „Grasfrosch“ für „der Frosch“
+            treffer = next((b for t, b in kand if " " not in t and _n(t).endswith(w) and len(_n(t)) > len(w) + 2), None)
+        if treffer:
+            e["bild"] = treffer["src"]
+            if _n(treffer.get("titel", "")) != w: e["bt"] = treffer.get("titel", "")
     thema = {
         "id": tid, "fach": fach, "titel": kopf.get("titel", tid),
         "bereich": kopf.get("bereich", ""), "klassen": [int(k) for k in liste(kopf.get("klassen", ""))],
@@ -1167,6 +1230,17 @@ def main():
             thema, meta = baue_thema(p, fach)
             (ziel / f"{p.stem}.json").write_text(json.dumps(thema, ensure_ascii=False), encoding="utf-8")
             index.append(meta)
+            for e in thema["wortschatz"]:
+                WORTSCHATZ_ALLE.append({**e, "f": fach, "id": thema["id"], "ti": thema["titel"], "kl": thema["klassen"]})
+    # Gesamt-Wortschatz (Burger „Wortschatz“): gleiche Wörter aus mehreren Themen zusammengeführt
+    ws = {}
+    for e in WORTSCHATZ_ALLE:
+        k = e["wort"].lower()
+        z = ws.setdefault(k, {"w": e["wort"], "t": []})
+        for f in ("art", "gwb", "bild", "bt", "mz"):
+            if f in e and f not in z: z[f] = e[f]
+        z["t"].append({k2: e[k1] for k1, k2 in (("f", "f"), ("id", "id"), ("ti", "ti"), ("erkl", "e"), ("gruppe", "g"), ("kl", "kl")) if k1 in e})
+    (daten / "wortschatz.json").write_text(json.dumps(sorted(ws.values(), key=lambda z: z["w"].lower()), ensure_ascii=False), encoding="utf-8")
     if REZEPTE:
         uebersicht, liste_ = rezept_uebersicht()
         for pf in (daten / "themen").glob("*/*.json"):

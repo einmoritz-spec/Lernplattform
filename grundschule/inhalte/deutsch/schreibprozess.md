@@ -86,11 +86,31 @@ Schreiben macht Freude, wenn Texte **Leser** haben: Klassenbuch, Ausstellung, Br
 - **Hinweis:** Rechtschreibfehler beim Entwurf nicht überbetonen; zuerst Inhalt, später Korrektur.
 
 ## Wortschatz
-- Entwurf: erste Fassung eines Textes
-- überarbeiten: einen Text verbessern
-- Schreibkonferenz: Kinder besprechen gemeinsam einen Text
-- Reinschrift: sauber abgeschriebene Endfassung
-- Textlupe: Prüfen nach Kriterien
+### Schreibprozess
+- der Schreibprozess: Gute Texte entstehen in mehreren Schritten, die sich wiederholen können: planen, entwerfen, überarbeiten, korrigieren, veröffentlichen [[ohne Beleg]]
+- planen: Schreibziel und Leser klären, Thema wählen, Ideen sammeln und ordnen [[ohne Beleg]]
+- entwerfen: einen ersten Text aufschreiben – Ideen zählen mehr als Rechtschreibung [[ohne Beleg]]
+- überarbeiten: einen Text inhaltlich (Verständlichkeit, Aufbau) und sprachlich (Satzanfänge, Wortwahl) verbessern [[ohne Beleg]]
+- korrigieren: Rechtschreibung und Zeichensetzung prüfen [[ohne Beleg]]
+- veröffentlichen: Reinschrift, vorlesen, aushängen, Klassenbuch, Blog [[ohne Beleg]]
+- das Cluster: Möglichkeit, Ideen zu sammeln [[ohne Beleg]]
+- die Mindmap: Möglichkeit, Ideen zu sammeln [[ohne Beleg]]
+- der rote Faden: Kinder beschreiben Strukturen und Muster und nutzen sie für zusammenhängende eigene Texte [[gd-83 35–37]]
+### Rückmeldung und Kriterien
+- die Schreibkonferenz: Kinder lesen ihren Text vor, andere geben Rückmeldung [[ohne Beleg]]
+- die Textlupe: Der Text wandert, und jedes Kind schreibt Hinweise zu einem Kriterium dazu [[ohne Beleg]]
+- das Kriterium: Für Texte gelten klare Kriterien: Inhalt, Aufbau, Sprache, Rechtschreibung, Form [[ohne Beleg]]
+- die dialogische Rückmeldung: folgt dem Muster von Mechtild Dehn (Was kannst du schon? Was kannst du als Nächstes lernen?) und beginnt stets mit einem Lob [[gd-74 27–29]]
+- der Fehlerschlüssel: unterstützt Kinder, ihre Texte rechtschriftlich zu überarbeiten [[gd-74 21–23]]
+- das Textgespräch: Gespräch in der Planungs- und Formulierungsphase beim gemeinsamen Schreiben [[gd-72 18–21]]
+- das kollaborative Schreiben: Kinder müssen sich über Inhalt und Formulierung verständigen [[gd-72 18–21]]
+### Schreibflüssigkeit
+- die Schreibflüssigkeit: Fertigkeit, Ideen zügig zu formulieren sowie Buchstaben, Wörter und kurze Sätze schnell, mühelos und korrekt aufzuschreiben [[gsm-2024-5 2–3]]
+- die Formulierungsflüssigkeit: Ideen zügig formulieren [[gsm-2024-5 2–3]]
+- die Transkriptionsflüssigkeit: Buchstaben, Wörter und kurze Sätze schnell, mühelos und korrekt aufschreiben [[gsm-2024-5 2–3]]
+- der basale Schreibprozess: Sind basale Schreibprozesse automatisiert, bleiben genügend Ressourcen für Planen und Überarbeiten [[gsm-2024-5 2–3]]
+- das Wochenwort: wird mehrmals wöchentlich in kurzen, gleichbleibenden Trainingsschritten geschrieben [[gsm-2024-5 34–36]]
+- das Zehn-Finger-Schreiben: Wer flüssig auf der Tastatur schreibt, hat mehr Kapazität für die höheren Schreibprozesse [[gsm-2024-5 16]]
 
 ## Bücher und Medien
 - Grundschulverband: Materialien „Schreiben im Prozess“

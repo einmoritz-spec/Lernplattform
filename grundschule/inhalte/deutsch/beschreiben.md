@@ -65,12 +65,22 @@ Meinung statt Beschreibung („schön“, „toll“), Erzählen statt Beschreib
 - **Hinweis:** Beschreiben ist Grundlage für Sachtexte und naturwissenschaftliches Arbeiten.
 
 ## Wortschatz
-- sachlich: ohne Gefühle und Meinungen
-- Adjektiv: Wiewort, beschreibt Eigenschaften
-- Anleitung: Schritt-für-Schritt-Beschreibung
-- Merkmal: Eigenschaft, die etwas kennzeichnet
-- Reihenfolge: Ordnung der Schritte
-- Präsens: Gegenwartsform
+### Beschreibungsarten
+- die Beschreibung: kommt auf Genauigkeit an: Die Leser sollen sich etwas genau vorstellen oder einen Vorgang nachmachen können [[ohne Beleg]]
+- die Gegenstandsbeschreibung: vom Gesamteindruck zu Einzelheiten – Form, Farbe, Größe, Material, Besonderheiten [[ohne Beleg]]
+- die Personenbeschreibung: Aussehen, Kleidung, auffällige Merkmale – von oben nach unten oder vom Auffälligen zum Detail [[ohne Beleg]]
+- die Tierbeschreibung: Steckbrief, Merkmale, Lebensraum [[ohne Beleg]]
+- die Wegbeschreibung: in der richtigen Reihenfolge, mit Richtungswörtern (geradeaus, links, rechts) und markanten Punkten [[ohne Beleg]]
+- die Vorgangsbeschreibung: verallgemeinert die Situation durch Präsensgebrauch [[gd-90 8–11]]
+- die Anleitung: Die Handlungsform „Anleiten“ richtet sich direkt an die Leser; sie werden aufgefordert, etwas zu tun. Typisch ist, dass meistens die Reihenfolge der Handlungsschritte wichtig ist; häufig muss man sich präzise genug ausdrücken [[gd-90 8–11]]
+### Sprachliche Mittel
+- sachlich: Keine Gefühle, Wertungen oder erzählenden Ausschmückungen; dargestellt werden Größe, Form, Farbe, Material, Verwendung [[ohne Beleg]]
+- das Merkmal: Kinder lernen, Merkmale gezielt zu beobachten und sachlich darzustellen [[ohne Beleg]]
+- das Präsens: Gegenwartsform des Verbs; Beschreibungen stehen im Präsens [[gsg 138]]
+- das Adjektiv: Wiewort; treffende Adjektive helfen beim Beschreiben, z. B. gestreift, oval, glänzend [[gsg 136]]
+- die Reihenfolge: zuerst, dann, danach, zum Schluss [[ohne Beleg]]
+- das Richtungswort: geradeaus, links, rechts [[ohne Beleg]]
+- der Wortspeicher: hilft zusammen mit Checklisten gegen typische Fehler; Hilfe mit Adjektiven und Verben [[ohne Beleg]]
 
 ## Bücher und Medien
 - Kinderkochbücher als Vorbild für Rezepte

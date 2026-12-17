@@ -88,11 +88,31 @@ Eine Kerze (Erwachsene) brennt unter einem Glas kurze Zeit; ohne Sauerstoff erli
 - **Sicherheit:** Kerzen nur mit Aufsicht, keine Plastiktüten über Kopf.
 
 ## Wortschatz
-- Sauerstoff: Teil der Luft, den wir zum Atmen brauchen
-- Luftdruck: Kraft, mit der die Luft drückt
-- Wind: bewegte Luft
-- Atmosphäre: Lufthülle der Erde
-- Feinstaub: Winzige Staubteilchen in der Luft
+### Luft und ihre Eigenschaften
+- die Luft: unsichtbares Gasgemisch; sie ist nicht nichts, hat Masse, braucht Platz, lässt sich zusammendrücken und übt Druck aus [[ohne Beleg]]
+- das Gasgemisch: Gemisch aus Stickstoff (ca. 78 %), Sauerstoff (ca. 21 %), Edelgasen und Kohlenstoffdioxid (ca. 0,04 %) [[ohne Beleg]]
+- der Sauerstoff: Teil der Luft (ca. 21 %), den wir zum Atmen brauchen; er reagiert beim Verbrennen mit dem Wachs zu neuen Stoffen [[gsm-2023-6 7–9]]
+- der Stickstoff: Bestandteil der Luft (ca. 78 %) [[ohne Beleg]]
+- das Kohlenstoffdioxid: Gas in der Luft (ca. 0,04 %); Menschen atmen es aus, Pflanzen nehmen es bei Licht auf [[ohne Beleg]]
+- das Edelgas: Bestandteil der Luft neben Stickstoff, Sauerstoff und Kohlenstoffdioxid [[ohne Beleg]]
+- die Masse: Luft hat Gewicht; ein aufgeblasener Ballon ist etwas schwerer als ein leerer [[ohne Beleg]]
+- die Atmosphäre: „Luftmeer“ der Erde, an dessen Boden wir leben [[ohne Beleg]]
+- der Luftdruck: Druck, den die Luft ausübt; er verändert sich mit Höhe und Wetter und drückt z. B. das Ei in die Flasche [[hart13 5–6]]
+- zusammendrücken: Luft lässt sich zusammenpressen, z. B. in einer Spritze ohne Nadel [[ohne Beleg]]
+- sich ausdehnen: warme Luft dehnt sich aus und steigt nach oben, z. B. beim Heißluftballon [[ohne Beleg]]
+- das Teilchenmodell: Modell, mit dem nachgespielt wird, wie Sauerstoff mit dem Wachs reagiert [[gsm-2023-6 7–9]]
+### Wind
+- der Wind: bewegte Luft, entsteht durch unterschiedlich erwärmte Luft [[ohne Beleg]]
+- der Luftdruckunterschied: Unterschied im Luftdruck, den die Luft ausgleicht, indem sie vom Hoch zum Tief strömt [[ohne Beleg]]
+### Saubere Luft
+- die Luftverschmutzung: Belastung der Luft, z. B. durch Abgase, Industrie, Heizungen, Feinstaub und Rauchen [[ohne Beleg]]
+- das Abgas: Gas aus Autos, Industrie und Heizungen, das die Luft belastet [[ohne Beleg]]
+- der Feinstaub: winzige Staubteilchen in der Luft, die sie belasten [[ohne Beleg]]
+- der Luftschadstoff: Stoff, der die Luft belastet; Luftschadstoffe sollen begrenzt werden [[ohne Beleg]]
+### Atmung und Verbrennung
+- die Atmung: Menschen atmen Sauerstoff ein und Kohlenstoffdioxid aus [[ohne Beleg]]
+- die Verbrennung: Vorgang, der Sauerstoff braucht; eine Kerze unter dem Glas erlischt ohne ihn [[gsm-2023-6 7–9]]
+- die Fotosynthese: Vorgang, bei dem Pflanzen bei Licht Kohlenstoffdioxid aufnehmen und mehr Sauerstoff abgeben, als sie verbrauchen [[ohne Beleg]]
 
 ## Bücher und Medien
 - *Experimente mit Luft* – Forscherkarten der Stiftung Kinder forschen

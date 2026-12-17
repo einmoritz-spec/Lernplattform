@@ -46,12 +46,17 @@ Mehr zum eigenen Bundesland: [Thüringen](#/thema/sachunterricht/bundesland-th),
 - **Herzlich willkommen:** Die Rückseite begrüßt in mehreren Sprachen (u. a. Deutsch, Englisch, Arabisch, Ukrainisch, Russisch); Kinder tragen Namen, Ort und Bundesland ein – gut für neue Kinder in der Klasse. [[mat hdk:2]]
 
 ## Wortschatz
-- Bundesland: einer der 16 Länder, aus denen Deutschland besteht
-- Landeshauptstadt: Stadt, in der die Landesregierung sitzt
-- Hauptstadt: Berlin ist die Hauptstadt Deutschlands
-- Stadtstaat: Stadt, die zugleich ein Bundesland ist
-- Bundesrat: Vertretung der Bundesländer beim Bund
-- Föderalismus: Aufteilung der Macht zwischen Bund und Ländern
+- die Bundesrepublik: Zusammenschluss der 16 Bundesländer [[bpbbl 1]]
+- der Bundesstaat: Staat, in dem 16 Länder zusammen die Bundesrepublik bilden [[bpbbl 1]]
+- das Bundesland: eines der 16 Länder, die zusammen Deutschland bilden [[bpbbl 1]]
+- die Landeshauptstadt: Hauptstadt eines Bundeslandes, z. B. Erfurt für Thüringen [[hdk 1]]
+- die Hauptstadt: Berlin ist Hauptstadt und zugleich Landeshauptstadt von Berlin [[hdk 1]]
+- der Stadtstaat: Stadt und Land zugleich: Berlin, Hamburg und Bremen [[bpbbl 1]]
+- der Freistaat: Bezeichnung, die Bayern, Sachsen und Thüringen für sich nutzen; alle 16 Länder sind trotzdem gleichberechtigt [[bpbbl 1]]
+- das Grundgesetz: legt fest, wer wofür zuständig ist [[bpbbl 1]]
+- der Bundesrat: Einrichtung, über die die Länder an der Politik des Bundes mitwirken [[bpbbl 1]]
+- der Föderalismus: Aufteilung der Macht zwischen Bund und Ländern (von lateinisch foedus „Bündnis“) [[bpbbl 1]]
+- die Außenpolitik: Aufgabe des Bundes [[bpbbl 1]]
 
 ## Bücher und Medien
 - HanisauLand – Politik für Kinder (Bundeszentrale für politische Bildung): Lexikon und Spezial „Bundesländer/Föderalismus“

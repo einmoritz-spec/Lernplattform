@@ -156,21 +156,46 @@ Zur Laichzeit Gewässer besuchen und rufende Männchen mit sichtbaren Schallblas
 - **Fordern:** Laichformen vergleichen; Unterschiede Amphibien/Reptilien; Gefährdung und Schutz (Krötenzaun, Tümpel) diskutieren; Rufe zuordnen.
 
 ## Wortschatz
-- Amphibie, Lurch: Tier, das im Wasser und an Land lebt (Frosch, Kröte, Molch, Salamander)
-- Laich: Eier im Wasser
-- Laichschnur: lange Schnur aus Eiern (z. B. Erdkröte)
-- Laichballen: Ball aus Eiern (z. B. Grasfrosch)
-- Kaulquappe: Larve eines Frosches oder einer Kröte
-- Metamorphose: Verwandlung von der Larve zum erwachsenen Tier
-- Kiemen: Atmungsorgane im Wasser
-- Schallblase: Hautsack am Hals der Männchen, macht das Rufen laut
-- Hochzeitskleid: Farben und Kämme der Männchen zur Laichzeit
-- Warntracht: auffällige Farben, die Feinde warnen
-- Sekret: Flüssigkeit, die ein Tier abgibt
-- Haftscheiben: Scheibchen an den Zehen des Laubfroschs
-- Reptil: Kriechtier (Ringelnatter, Schildkröte)
-- Krötenzaun: Zaun, der Kröten zum Sammeleimer leitet
-- Tümpel: kleines Gewässer, das zeitweise austrocknet
+### Gruppen und Arten
+- der Frosch: Amphibie mit glatter Haut; Braunfrösche, grüne Wasserfrösche und der Laubfrosch gehören dazu [[tpw 120–129]]
+- die Kröte: kräftige Amphibie mit warziger Haut; Erd- und Wechselkröte haben waagrechte Pupillen [[tpw 124–127]]
+- die Unke: kleine Amphibie (Gelbbauchunke 3–5 cm) mit herzförmigen Pupillen und gelbschwarzer Unterseite [[tpw 124–125]]
+- der Molch: Amphibie, deren Männchen zur Laichzeit ein Hochzeitskleid tragen [[tpw 122–123]]
+- der Salamander: schwarz-gelbe Amphibie, die an Land lebt (Feuersalamander) [[tpw 120–121]]
+- die Amphibie: Frösche, Kröten, Unken, Molche und Salamander; alle heimischen Amphibien stehen unter Naturschutz [[tpw 48]]
+- der Lurch: anderes Wort für Amphibie; auch Lurche stehen unter Naturschutz [[tpw 48]]
+- das Reptil: Kriechtier; als Reptilien am Wasser stellt das Buch die Ringelnatter und die Sumpfschildkröte vor [[tpw 120–121]]
+- die Ringelnatter: scheue, harmlose Natter mit halbmondförmigen schwarz-gelben Nackenflecken; sie schwimmt und taucht sehr gut [[tpw 120–121]]
+- die Sumpfschildkröte: dunkle Schildkröte mit gelben Punkten und flachem Panzer; sie kann über 70 Jahre alt werden und ist vom Aussterben bedroht [[tpw 120–121]]
+### Körper und Erkennungsmerkmale
+- die Haftscheibe: Scheibe an Fingern und Zehen des Laubfroschs, mit der er klettert [[tpw 128–129]]
+- die Pupille: bei Erd- und Wechselkröte waagrecht, bei der Knoblauchkröte senkrecht, bei der Gelbbauchunke herzförmig [[tpw 124–127]]
+- die Ohrdrüse: Drüse hinter dem Auge; die Erdkröte hat große Ohrdrüsen, die Unke keine [[tpw 124–127]]
+- das Hochzeitskleid: auffällige Färbung und Körperform der Männchen zur Laichzeit, z. B. Rückenkamm und Schwanzsaum beim Kammmolch [[tpw 122–123]]
+- die Schallblase: Hautsack an der Kehle der rufenden Männchen; der Laubfrosch hat die lautesten Rufe aller heimischen Amphibien [[tpw 128–129]]
+### Fortpflanzung und Entwicklung
+- der Laich: Eier der Amphibien im Wasser [[anlkaul 1]]
+- die Laichschnur: meterlange Schnur aus Eiern, die an Wasserpflanzen geheftet wird (Erd- und Wechselkröte) [[tpw 124–127]]
+- der Laichballen: Ballen aus Eiern (Grasfrosch, Moorfrosch, Kleiner Wasserfrosch) [[tpw 126–129]]
+- der Laichplatz: Gewässer, in dem Amphibien laichen; Tümpel sind wichtige Laichplätze für seltene Amphibien [[tpw 16–18]]
+- laichen: Eier ins Wasser legen [[tpw 122–127]]
+- die Kaulquappe: Larve mit Kiemen und Schwanz, die im Wasser lebt [[anlkaul 1]]
+- die Larve: Jungtier mit Kiemen, das im Wasser lebt (z. B. beim Teichmolch und Feuersalamander) [[tpw 120–123]]
+- die Metamorphose: Verwandlung von der Kaulquappe zum Jungfrosch [[anlkaul 1]]
+- die Kieme: Atmungsorgan der Kaulquappe im Wasser [[anlkaul 1]]
+- die Lungenatmung: Atmung des Jungfroschs, der an Land geht [[anlkaul 1]]
+- der Jungfrosch: junger Frosch mit Lungenatmung, der an Land geht [[anlkaul 1]]
+### Lebensraum, Wanderung und Schutz
+- der Tümpel: Gewässer, das zeitweise austrocknet; Fische und echte Wasserpflanzen überleben dort nicht dauerhaft [[tpw 16–18]]
+- das Laichgewässer: Gewässer, zu dem Kröten, Frösche und Molche im Frühjahr wandern [[nabukw 1]]
+- die Krötenwanderung: Wanderung der Kröten, Frösche und Molche zu ihren Laichgewässern; dabei müssen sie oft Straßen überqueren [[nabukw 1]]
+- der Krötenzaun: Zaun, an dem die Tiere in eingegrabene Eimer fallen und von Helfern über die Straße getragen werden [[nabuas 1]]
+- der Amphibientunnel: Tunnel, der Amphibien sicher unter der Straße hindurchführt [[gwf 89]]
+- die Winterruhe: Ruhezeit im Winter; die Ringelnatter hält sie in frostgeschützten Verstecken [[tpw 120–121]]
+### Schutz und Abwehr
+- die Warntracht: auffällige schwarz-gelbe Färbung, die Fressfeinde warnt (Feuersalamander) [[tpw 120–121]]
+- das Sekret: Absonderung der Hautdrüsen, beim Feuersalamander giftig [[tpw 120–121]]
+- die Kahnstellung: Abwehrhaltung der Gelbbauchunke; sie legt sich auf den Bauch und biegt die Beine hoch, die gelbschwarze Warnfärbung wird sichtbar [[tpw 124–125]]
 
 ## Bücher und Medien
 - BMLEH: *Entdecke das Wasser – Die kleine Gewässerfibel* (kostenlos)

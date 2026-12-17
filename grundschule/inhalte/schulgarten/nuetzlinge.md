@@ -425,15 +425,46 @@ Ein Moospolster einen Tag umgekehrt in eine Petrischale mit Wasser legen, dann d
 - **Sicherheit:** Bei Bohrmaschine und Glas Schutzbrille, Handschuhe und Erwachsene. Allergien (Stiche) abfragen. Tiere nicht direkt anfassen.
 
 ## Wortschatz
-- Nützling: Tier, das dem Gärtner hilft
-- Schädling: Tier, das Kulturpflanzen schadet
-- Biozid: Gift gegen Schädlinge, Pilze oder Unkraut
-- Nahrungskette: Wer frisst wen
-- Strukturvielfalt: viele verschiedene Verstecke und Lebensräume
-- Biotop: Lebensraum von Tieren und Pflanzen
-- Neozoon: Tier, das der Mensch eingeschleppt hat
-- Imago: erwachsenes Insekt
-- Larve: Jugendform eines Insekts
-- Nisthilfe: Platz zum Nisten, den der Mensch baut
-- Wildbiene: Biene, die nicht zu den Honigbienen gehört
-- Ameisenlöwe: Larve der Ameisenjungfer
+### Pflanzenschutz und Nützlinge
+- der biologische Pflanzenschutz: im ökologischen Schulgarten die erste Wahl gegen Schädlinge; an erster Stelle steht die Erhöhung der Strukturvielfalt und die gezielte Förderung von Nützlingen [[lkb 66–67]]
+- der Nützling: Tiere werden oft in Nützlinge oder Schädlinge eingeteilt; das ist einseitig: Ohne Blattläuse gibt es keine Marienkäfer und ohne Raupen keine Meisen [[lkb 121]]
+- der Schädling: gehört mit Krankheitserregern und „Unkräutern“ zu den Unbilden, mit denen sich Gärtner auseinandersetzen müssen [[lkb 64–65]]
+- das Pflanzenschutzmittel: synthetische Mittel schädigen auch Nützlinge, z. B. räuberische Arten und Bestäuber [[lkb 64–65]]
+- die Monokultur: fördert pflanzenfressende (phytophage) Insekten, pilzliche Parasiten und mikrobielle Krankheitserreger [[lkb 64–65]]
+- der Stoffkreislauf: Natürliche Ökosysteme haben weitgehend geschlossene Stoffkreisläufe; synthetische Dünger und Pestizide unterbrechen diese [[lkb 64–65]]
+- die Strukturvielfalt: Ihre Erhöhung steht an erster Stelle beim biologischen Pflanzenschutz [[lkb 66–67]]
+- der Blühstreifen: Rabatten und Blühstreifen neben den Beeten bieten Nützlingen und Schädlingen Nahrungsalternativen [[lkb 66–67]]
+- der Schlupfwinkel: unter Steinen, Trockenbereiche, Laub- und Reisighaufen bieten Spinnen und anderen Räubern Lebensraum [[lkb 66–67]]
+- der Florfliegenkasten: mit Holzwolle; bietet Unterschlupf und Winterquartier [[lkb 66–67]]
+- die Pflanzenjauche: zum Düngen und zur Abwehr von Blattläusen [[lkb 67]]
+- samenfest: Sorte, die zu den Standards im ökologischen Schulgarten gehört [[lkb 67]]
+- die Blattlaus: In Europa kommen etwa 800 verschiedene Arten vor; wohl die häufigsten und lästigsten Pflanzenschädlinge überhaupt [[gaf 76]]
+- der Honigtau: die zuckerreichen Ausscheidungen der Blattläuse; verursacht klebrige Flecken auf den Blättern, ist Nahrung für Ameisen [[gaf 77]]
+- die Symbiose: Ameisen „melken“ den Honigtau und schützen dafür die Blattläuse vor Fressfeinden [[gaf 77]]
+### Tiere im Garten
+- die Schlupfwespe: sticht die Blattlaus und deponiert ihren Nachwuchs in deren Körper; die Larve frisst die Laus innerlich auf [[gaf 76]] {bild: schulgarten/fibel/schlupfwespe.webp}
+- die Schwebfliege: Die Larven sind wichtige Gegenspieler von Blattläusen [[gaf 76]] {bild: schulgarten/fibel/schwebfliege.webp}
+- der Marienkäfer: Ein einziger Käfer vertilgt pro Tag durchschnittlich 50 Blattläuse [[gaf 77]] {bild: schulgarten/fibel/marienkaefer.webp}
+- die Florfliege: Auch die Larven haben Blattläuse zum Fressen gern; genau genommen saugen sie die Läuse aus [[gaf 77]] {bild: schulgarten/fibel/florfliege.webp}
+- der Ohrwurm: frisst gerne Blattläuse, Milben oder Pilzgeflechte, knabbert aber auch süßes Obst, zarte Gemüsepflänzchen und Blüten [[gaf 56]] {bild: schulgarten/fibel/ohrwurm.webp}
+- die Ameise: hält natürliche Fressfeinde von Blattläusen ab, wälzt aber auch den Boden um und trägt Samen weiter [[gaf 56]] {bild: schulgarten/fibel/ameise.webp}
+- der Springschwanz: ernährt sich von abgestorbenen Pflanzenteilen [[gaf 56]] {bild: schulgarten/fibel/springschwanz.webp}
+- die Assel: Modernde Pflanzenteile sind ihre Hauptnahrung, deshalb ist sie im Kompost sehr nützlich [[gaf 57]] {bild: schulgarten/fibel/assel.webp}
+- der Regenwurm: sorgt dafür, dass die Gartenerde locker und nährstoffreich ist; er ist taub, blind und atmet durch die Haut [[gaf 57]] {bild: schulgarten/fibel/regenwurm.webp}
+- die Spinne: fängt große Mengen uns häufig lästiger Insekten [[gaf 57]] {bild: schulgarten/fibel/spinne.webp}
+- der Maulwurf: frisst Schädlinge wie Schnecken und Engerlinge und lockert mit seiner Wühlarbeit den Boden auf [[gaf 58–59]] {bild: schulgarten/fibel/maulwurf.webp}
+- die Wespe: baut Nester aus einer papierartigen Masse; Wespennester werden nur für ein Jahr „bewohnt“ [[gaf 68–69]] {bild: schulgarten/fibel/wespe.webp}
+- die Schnecke: Schnecken sind Zwitter, das heißt, jedes Tier produziert männliche und weibliche Keimzellen; die Weinbergschnecke steht unter Artenschutz [[gaf 54–55]] {bild: schulgarten/fibel/schnecke.webp}
+- der Ameisenlöwe: Larve der Ameisenjungfer; sitzt vergraben am Grund eines Trichters im Sand und ergreift Insekten mit Zangen [[lkb 120–121]]
+- das Neozoon: Tiere, die seit 1492 mit Hilfe des Menschen in ein neues Gebiet gelangt sind und dort neue Populationen aufgebaut haben [[lkb 123]]
+- die Kirschessigfliege: aus Ostasien; erst im Spätsommer 2011 in Deutschland nachgewiesen [[lkb 122]]
+### Nisthilfen und Beobachten
+- die Nisthilfe: aus Hartholz, mit Bohrern von 2 bis 10 mm angebohrt; die Gänge dürfen das Holz nicht durchstoßen [[mat 3.7]]
+- das Wildbienenhaus: vereint Nisthilfen aus verschiedenen Materialien: Bambusstäbe, Riedgras, angebohrte Holzklötze, Tonziegel, Lehm, Löss [[mat 3.8]]
+- die Beobachtungskiste: Glasröhren erlauben Einblicke in die Kinderstube der Wildbienen [[mat 3.9]]
+- der Nistkasten: bietet insektenfressenden Singvögeln Nist- und Schlafplätze; wird einmal jährlich kontrolliert und gereinigt [[lkb 66–67]]
+- der Insektenkescher: aus Aluband, Besenstiel, Schlauchschelle und einem Beutel aus Gardinenstoff [[mat 3.4]]
+- der Exhaustor: damit saugt man Tiere ein und überführt sie in Beobachtungsgläser oder Dosenlupen [[mat 3.2]]
+- die Mesofauna: Tiere bis 2 mm [[lkb 127]]
+- der Artenschutz: Schulgärten sind besonders in Städten wichtig für die biologische Vielfalt [[lkb 126]]
+- die holometabole Verwandlung: Marienkäfer als Beispiel (holometabole Verwandlung) [[lkb 125]]

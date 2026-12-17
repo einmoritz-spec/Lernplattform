@@ -62,9 +62,15 @@ Fotokarton einmal längs und einmal quer zur Laufrichtung falten: Welche Falte w
 - **Fordern:** Fröbelstern, Faltschachtel mit Deckel, eigene Anleitung.
 
 ## Wortschatz
-- falten: Papier umlegen
-- falzen: Faltkante scharf nachziehen
-- rillen: Linie vor dem Falten eindrücken
-- Falzbein: Werkzeug zum Rillen und Falzen
-- Talfalte, Bergfalte: Faltrichtungen
-- Origami: japanische Faltkunst
+- falten: Papier umlegen, sodass Kante auf Kante oder Ecke auf Ecke liegt [[ohne Beleg]]
+- falzen: die Faltkante scharf nachziehen [[ohne Beleg]]
+- rillen: bei Karton die Faltlinie mit dem Falzbein entlang eines Lineals eindrücken, damit der Karton genau und ohne Bruch knickt (vorrillen) [[ohne Beleg]]
+- das Falzbein: flacher Stab aus Knochen, Kunststoff oder Holz mit abgerundeter Spitze zum Rillen und Falzen [[ohne Beleg]]
+- die Laufrichtung: Die Faltlinie liegt bei Karton möglichst in Laufrichtung [[ohne Beleg]]
+- die Talfalte: der Knick liegt unten wie ein Tal; in Anleitungen gestrichelt gezeichnet [[ohne Beleg]]
+- die Bergfalte: der Knick zeigt nach oben wie ein Bergrücken; in Anleitungen mit Strich-Punkt gezeichnet [[ohne Beleg]]
+- die Grundfaltform: einfache Form, mit der viele Faltarbeiten beginnen [[ohne Beleg]]
+- die Buchfaltung: Grundform; das Blatt wird halbiert zum Rechteck [[ohne Beleg]]
+- die Schrankfaltung: Grundform; beide Seiten werden zur Mitte gefaltet [[ohne Beleg]]
+- die Drachenform: Grundform; zwei Kanten werden zur Diagonale gefaltet [[ohne Beleg]]
+- das Origami: japanische Kunst, aus einem quadratischen Blatt ohne Schneiden und Kleben Figuren zu falten [[ohne Beleg]]

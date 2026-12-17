@@ -97,13 +97,42 @@ Eine Woche Klassenmüll wiegen und sortieren; Diagramm erstellen.
 - **Sicherheit:** Handschuhe, keine Scherben, keine Spritzen anfassen.
 
 ## Wortschatz
-- Recycling: Wiederverwerten von Stoffen
-- Wertstoff: Stoff, der wiederverwendet werden kann
-- Pfand: Geld, das man zurückbekommt
-- Kompost: Erde aus Bioabfall
-- Restmüll: Müll, der nicht recycelt wird
-- Upcycling: Aus Altem etwas Wertvolleres machen
-- Mikroplastik: Winzige Plastikteilchen
+### Müll trennen
+- der Müll: Abfall, der getrennt wird, damit Wertstoffe wiederverwertet werden können [[ohne Beleg]]
+- die Mülltrennung: Sortieren des Mülls in gelbe Tonne, blaue Tonne, Biotonne, Restmüll und Glascontainer [[ohne Beleg]]
+- der Wertstoff: Stoff im Müll, der wiederverwertet werden kann [[ohne Beleg]]
+- die gelbe Tonne: für Verpackungen aus Kunststoff, Metall und Verbundstoff, z. B. Joghurtbecher, Dosen, Getränkekartons [[ohne Beleg]]
+- die blaue Tonne: für Papier und Pappe [[ohne Beleg]]
+- die Biotonne: braune Tonne für Obst- und Gemüsereste und Gartenabfälle [[ohne Beleg]]
+- der Restmüll: Müll, der nicht verwertet werden kann, z. B. Windeln und Staubsaugerbeutel [[ohne Beleg]]
+- der Glascontainer: Sammelbehälter für Glas, nach Farben getrennt (weiß, braun, grün) [[ohne Beleg]]
+- der Sondermüll: Batterien, Elektrogeräte, Farben; gehört zu Sammelstellen oder zum Wertstoffhof [[ohne Beleg]]
+- der Wertstoffhof: Sammelstelle für Sondermüll [[ohne Beleg]]
+- das Pfand: Geld, das man bei der Rückgabe von Pfandflaschen zurückbekommt [[ohne Beleg]]
+### Recycling und Vermeiden
+- das Recycling: Wertstoffe werden sortiert, zerkleinert, eingeschmolzen und zu neuen Produkten verarbeitet [[ohne Beleg]]
+- das Altpapier: wird zu Recyclingpapier [[ohne Beleg]]
+- der Kompost: entsteht aus Bioabfall [[ohne Beleg]]
+- das Biogas: entsteht aus Bioabfall [[ohne Beleg]]
+- der Kreislauf: Kunststoff im Kreislauf führen heißt recyceln und wiederverwenden [[gsm-2022-6 26]]
+- die 5 R: Refuse (ablehnen), Reduce (reduzieren), Reuse (wiederverwenden), Repair (reparieren), Recycle [[ohne Beleg]]
+- die Müllvermeidung: z. B. Brotdose statt Alufolie, Stoffbeutel, Mehrweg, reparieren statt wegwerfen [[ohne Beleg]]
+- das Reparatur-Café: Ort, an dem man Dinge reparieren lässt, statt sie wegzuwerfen [[ohne Beleg]]
+- das Upcycling: aus Altem etwas Neues machen, z. B. Flaschen-Blumentöpfe [[ohne Beleg]]
+### Verpackungen
+- die Mehrwegflasche: Flasche, die häufig wieder befüllt werden kann [[mwt 15]]
+- die Einwegflasche: Kunststoffflasche, die nur einmal befüllt werden kann und deren Herstellung viel Energie kostet [[mwt 15]]
+- der Getränkekarton: Verpackung aus Karton, Kunststoff und Aluminium mit kurzer Lebensdauer; aufwendig zu recyceln [[mwt 15]]
+- die Dose: Aluminiumverpackung mit kurzer Lebensdauer; Herstellung und Recycling kosten sehr viel Energie [[mwt 15]]
+- die Trinkflasche: hat ein langes Leben und ist mit Leitungswasser befüllt die beste Wahl [[mwt 15]]
+- unverpackt: ohne Verpackung gekauft, mit eigenem Beutel, Netz oder Dose [[mle 6]]
+### Müll und Umwelt
+- das Mikroplastik: winzige Plastikteilchen, die über die Kläranlage und Flüsse ins Meer und in die Nahrungskette gelangen [[gsm-2023-5 42–43]]
+- das Meeresplastik: Plastik im Meer, das Tiere gefährdet [[ohne Beleg]]
+- die Kläranlage: filtert Mikroplastik nicht, sodass es über Flüsse und Seen ins Meer gelangt [[gsm-2023-5 42–43]]
+- die Müllverbrennungsanlage: Anlage, die Strom und Wärme aus Müll liefert [[gs-100 13–16]]
+- die Kraft-Wärme-Kopplung: Prinzip, nach dem eine Müllverbrennungsanlage Strom und Wärme zugleich liefert [[gs-100 13–16]]
+- das Littering: illegale Müllentsorgung, z. B. „wilder“ Müll [[gs-100 17–21]]
 
 ## Bücher und Medien
 - Die Sendung mit der Maus: Was passiert mit dem Müll?

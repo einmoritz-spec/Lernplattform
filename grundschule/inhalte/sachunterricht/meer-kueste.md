@@ -387,27 +387,91 @@ Mit einem kleinen Spaten ein Loch graben und die Wand betrachten: Oben liegt die
 - **Fordern:** Gezeiten erklären, Fischerei und Überfischung diskutieren, Rote Liste nachschlagen; Nord- und Ostsee vergleichen und Unterschiede begründen; Dünenfolge und Salzwiesenzonen erklären.
 
 ## Wortschatz
-- Watt: Meeresboden, der bei Ebbe trocken fällt
-- Wattenmeer: Watt und das Wasser darüber, das sich mit den Gezeiten bewegt
-- Ebbe: Das Wasser geht zurück
-- Flut: Das Wasser kommt wieder
-- Gezeiten: Ebbe und Flut zusammen
-- Niedrigwasser, Hochwasser: der tiefste und der höchste Wasserstand
-- Priel: Wasserrinne im Watt
-- Spülsaum: Streifen am Strand, an dem das Meer Dinge anspült
-- Strandgut: alles, was das Meer an den Strand spült
-- Düne: Sandhügel an der Küste
-- Salzwiese: Wiese am Meer, die bei Flut zeitweise überflutet wird
-- Salzpflanze: Pflanze, die Salzwasser verträgt (z. B. Queller)
-- Schulp: Rückenschale des Tintenfischs
-- Nixentasche: Eikapsel von Hai oder Rochen
-- Seepocke: kleiner Krebs, der festsitzt und sich in ein Kalkhäuschen zurückzieht
-- Förde, Haff: Meeresbuchten der Ostsee
-- Steilküste: Küste, an der Land steil zum Meer abfällt
-- Bodden: abgetrenntes Küstengewässer der Ostsee
-- Deich: Damm, der das Land vor dem Meer schützt
-- Beifang: Tiere, die ungewollt mitgefangen werden
-- Plankton: winzige Lebewesen, die im Wasser treiben
+### Meere und Küsten
+- die Nordsee: Randmeer des Atlantiks, das durch eine breite Öffnung und den schmalen Ärmelkanal offen mit dem Ozean verbunden ist [[tpw 34–36]]
+- die Ostsee: ringsum von Festland umgebenes Brackwassermeer [[tpw 34–36]]
+- der Salzgehalt: in der Nordsee rund 3,5 % (35 g Salz in 1 kg Wasser); in der Ostsee nimmt die Artenzahl mit dem Salzgehalt nach Norden und Osten ab [[tpw 34–36]]
+- die Küste: die ganze Landschaft zwischen Meer und Land, die von der Brandung beeinflusst wird [[tpw 37]]
+- die Brandung: formt die Küste ständig um, z. B. mit Brandungshohlkehlen, Brandungshöhlen und einzelnen Felstürmen [[tpw 38]]
+- die Schäre: kleines, glatt geschliffenes, rundrückiges Inselchen der Ostsee, durch Gletscher entstanden [[tpw 36]]
+- die Förde: geschwungene Bucht der westlichen Ostsee, z. B. die Kieler Förde [[tpw 36]]
+- der Bodden: flache, von der offenen Ostsee mehr oder weniger abgetrennte Bucht in Mecklenburg-Vorpommern [[tpw 36]]
+- das Haff: Bucht der Ostsee, in die ein großer Fluss mündet, z. B. das Stettiner Haff mit der Oder [[tpw 36]]
+- das Kliff: Felsküste, wo festes Gestein direkt ans Wasser grenzt [[tpw 38]]
+- die Steilküste: Küste, an der das Land steil zum Meer abfällt, z. B. die Kreideküste auf Rügen [[tpw 36]]
+- der Seevogelfelsen: Felsen, an dem Seevögel brüten; Helgoland hat den einzigen in Deutschland [[tpw 45]]
+- das Felswatt: bei Ebbe sichtbarer Hartboden mit Tangvegetation, wie auf Helgoland [[tpw 45]]
+### Gezeiten
+- die Ebbe: Zeitraum, in dem das Wasser fällt, an der Nordsee etwa sechs Stunden lang [[tpw 35]] [[gwf 43]]
+- die Flut: Zeitraum, in dem das Wasser steigt, an der Nordsee etwa sechs Stunden lang [[tpw 35]] [[gwf 43]]
+- die Gezeiten: das regelmäßige Steigen und Fallen des Wassers durch Ebbe und Flut, vor allem durch die Anziehungskraft des Mondes [[gwf 43]]
+- das Hochwasser: Wasserstand; Ebbe und Flut sind dagegen Zeiträume, keine Wasserstände [[tpw 35]]
+- das Niedrigwasser: Wasserstand; zwischen Niedrig- und Hochwasser vergehen 6 Stunden und 12 Minuten [[tpw 35]]
+- der Tidenhub: Höhenunterschied zwischen Niedrig- und Hochwasser [[dsagez 326]]
+- die Springtide: besonders hohe und niedrige Wasserstände, wenn Sonne, Erde und Mond in einer Linie stehen [[gwf 43]]
+- die Nipptide: schwächere Gezeiten bei Halbmond, wenn sich die Kräfte abschwächen [[nlpgez 1]]
+- der Gezeitenkalender: verrät die Zeiten für Hoch- und Niedrigwasser (Tidenkalender) [[tpw 52]]
+### Watt und Wattenmeer
+- das Watt: das gesamte bei Ebbe trockenfallende Gebiet schlickiger bis schlickig-sandiger weicher Küstenböden [[tpw 41]]
+- das Wattenmeer: Wasserkörper über den Wattböden, der sich mit den Gezeiten verlagert [[tpw 41]]
+- das Sandwatt: helles, weitgehend trittfestes Watt aus fast nur Feinsand [[tpw 41–42]]
+- das Mischwatt: Watt mit 5–10 % Silt und Ton und gut ausgebildeten Rippelmarken [[tpw 41–42]]
+- das Schlickwatt: dunkles Watt mit über 50 % Silt und Ton, zäh und klebrig; nicht zu betreten [[tpw 41–42]]
+- der Priel: Wasserlauf, der das Watt wie ein Adergeflecht durchzieht; Rückzugsort für Garnelen, Krabben und Fische [[tpw 42]]
+- der Muschelfriedhof: abgestorbene Sandklaffmuscheln, die an den Rändern von Prielen senkrecht aus dem Boden ragen [[tpw 42]]
+- die Lahnung: Bauwerk zur Landgewinnung; an Lahnungen, Molen und Pfählen sitzen festsitzende Pflanzen und Tiere [[gwf 37–39]] [[tpw 53]]
+- das Windwatt: in flachen Buchten der Ostsee entstehende, zeitweise trockengelegte Fläche, wenn Wind das Wasser zurückdrängt [[tpw 43]]
+- die Wattwanderung: Wanderung durch das Watt, die man genau planen muss; nie allein und am besten mit Führer [[tpw 52]]
+### Strand und Düne
+- der Spülsaum: Uferstreifen, an dem das Meer Treibgut parallel zur Wasserlinie ablagert (Flutsaum, Strandlinie) [[tpw 39–40]]
+- das Treibgut: Algen, Tang, Schalen, Fossilien, Bernstein, aber auch Plastikmüll, die im Spülsaum liegen [[tpw 39–40]]
+- der Flugsand: von Sonne und Wind getrockneter, lockerer Sand, den auflandige Winde landeinwärts wehen [[tpw 40]]
+- die Düne: Flugsand bleibt im Windschatten der Pflanzen liegen, der Strandhafer hält ihn zurück, so wächst die Düne in die Höhe [[tpw 40]]
+- die Vordüne: niedrige Düne im Windschatten der ersten Pflanzen [[tpw 40–41]]
+- die Weißdüne: bis 10 m hohe Düne mit Sand in Bewegung und lückigem Bewuchs, z. B. mit Strandhafer [[tpw 40–41]]
+- die Graudüne: Düne mit kaum bewegtem Sand und dünner Humusschicht [[tpw 40–41]]
+- die Braundüne: gealterte Düne mit viel Humus und geschlossener Pflanzendecke mit Heidecharakter [[tpw 40–41]]
+### Zonen und Lebensräume
+- die Dauerflutzone: Zone unterhalb der Niedrigwasserlinie, ständig unter Wasser [[tpw 37]]
+- die Wechselflutzone: Zone zwischen Niedrig- und Hochwasserlinie, die im Takt der Gezeiten trockenfällt [[tpw 37]]
+- die Spritzwasserzone: Zone landwärts, die bei Wind und Sturm von Gischt erreicht wird [[tpw 37]]
+- das Freiwasser: Teil des offenen Meeres (Pelagial) [[tpw 36–37]]
+- der Meeresboden: Teil des offenen Meeres (Benthal) [[tpw 36–37]]
+- der Hartboden: Felsen, Molen, Steinwälle; beherbergt meist artenreichere Lebensgemeinschaften als Weichboden [[tpw 38–39]]
+- die Salzwiese: Übergang vom Meer zum Land an flachen Weichbodenküsten, bei Flut überflutet [[tpw 43–44]]
+- der Halophyt: salztolerante Pflanze (Salzpflanze), die in der Salzwiese wächst [[tpw 43–44]]
+- die Sukkulenz: Wasserspeicherung in kleinen, dicken Blättern, mit der Salzpflanzen Wasser sparen [[tpw 44]]
+- die Quellerzone: niedrige Salzmarsch, Pionier im Watt und Wegbereiter der Salzwiese [[tpw 44–45]]
+- die Seegraswiese: am weitesten seewärts gelegene Zone, wichtiger Lebensraum für viele Meerestiere [[tpw 44–45]]
+### Tiere und Pflanzen
+- die Seepocke: festsitzender Kleinkrebs, der sich bei Niedrigwasser in ein Kalkgehäuse zurückzieht und es verschließt [[tpw 37]] {bild: sachunterricht/gewaesser-tpw/meer-kueste/seepocken.webp}
+- der Wattwurm: lebt in einer Wohnröhre im Wattboden und scheidet den gefressenen Sand als Kotkringel wieder aus [[tpw 42]] [[tpw 164–165]]
+- der Kotkringel: Sandhäufchen, mit dem der Wattwurm den gefressenen Sand ausscheidet [[tpw 42]]
+- der Watvogel: Vogel mit langen Beinen und langen, spitzen Schnäbeln, mit denen er im nassen Boden stochert [[tpw 43]]
+- der Strandhafer: Dünengras, das Überschüttung verträgt und mit seinem Wurzelsystem den Sand festigt [[tpw 40]]
+- der Queller: Pionier der Verlandungszone des Watts [[tpw 44]]
+- das Seegras: bildet Unterwasserwiesen und dient Meeresfischen als Laichplatz und Kinderstube [[tpw 260–261]]
+- der Blasentang: Braunalge, die in der mittleren Gezeitenzone auf Steinen und Molen wächst [[tpw 300–301]]
+### Strandfunde
+- der Schulp: kalkige, poröse Rückenstütze des Gemeinen Tintenfischs (innere Schale) [[tpw 53]]
+- die Nixentasche: angeschwemmte Eihülle von Rochen und Haien [[tpw 53]]
+- der Donnerkeil: versteinerter Schalenrest ausgestorbener Tintenfische (Belemniten) [[tpw 53]]
+- der Hühnergott: Feuerstein mit einem Loch [[tpw 53]]
+- der Laichballen: auffälliges Eipaket der Wellhornschnecke aus zusammengeklebten Eikapseln [[tpw 53]]
+### Schutz und Fischerei
+- der Deich: Bauwerk zum Küstenschutz [[gwf 37–39]]
+- die Buhne: Wellenbrecher zum Küstenschutz [[gwf 37–39]]
+- das Siel: Bauwerk, das das Hinterland entwässert [[gwf 37–39]]
+- das Schöpfwerk: Anlage, die das Hinterland entwässert [[gwf 37–39]]
+- der Küstenschutz: Schutz des Landes vor Abtragung durch das Meer, z. B. Dünen, Deiche, Buhnen, Sandaufspülung [[gwf 37–39]]
+- das Schleppnetz: Fangnetz, das ohne Bodenberührung für Schwarmfische wie Hering und Makrele eingesetzt wird [[gwf 15]] [[gwf 23]] [[gwf 25]] [[gwf 27–29]]
+- das Stellnetz: Fangnetz, in dem sich auch Schweinswale und Seevögel verfangen können [[gwf 15]] [[gwf 23]] [[gwf 25]] [[gwf 27–29]]
+- die Ringwade: Fangnetz, das einen Schwarm umkreist [[gwf 15]] [[gwf 23]] [[gwf 25]] [[gwf 27–29]]
+- der Beifang: unerwünscht mitgefangene Tiere, z. B. zu kleine Fische, Bodentiere, Schweinswale und Seevögel [[gwf 15]] [[gwf 23]] [[gwf 25]] [[gwf 27–29]]
+- die Höchstfangmenge: von der EU nach wissenschaftlichen Bestandsuntersuchungen festgelegte Fangmenge [[gwf 15]] [[gwf 23]] [[gwf 25]] [[gwf 27–29]]
+- das MSC-Siegel: blaues Siegel für Fisch aus überprüfter, nachhaltiger Fischerei [[gwf 15]] [[gwf 23]] [[gwf 25]] [[gwf 27–29]]
+- die Überfischung: zu starke Befischung; Dornhai und Europäische Auster sind dadurch selten geworden [[gwf 21]] [[gwf 31]]
+- der Plastikmüll: gefährdet Meerestiere, die ihn für Nahrung halten oder sich in Geisternetzen verfangen [[gwf 35]]
 
 ## Bücher und Medien
 - BMLEH: *Entdecke das Wasser – Die kleine Gewässerfibel* (kostenlos)

@@ -106,13 +106,30 @@ Das Teil-Ganzes-Verständnis entwickeln und Sicherheit im Umgang mit Mengen als 
 - **Mathestärken fördern:** Begründen, warum alle Möglichkeiten gefunden wurden und Anzahl der Möglichkeiten verallgemeinern; Zahlen in einem größeren Zahlenraum in zwei (oder mehr) Teilmengen zerlegen; Geldbeträge zerlegen. [[pkazz 1]]
 
 ## Wortschatz
-- zerlegen: eine Zahl in Teile aufteilen („Ich zerlege die 7 in 4 und 3.“)
-- das Ganze, der Teil: die ganze Menge und ihre Teile
-- Zerlegungshaus: Haus, in dem die Zerlegungen einer Zahl als Plusaufgaben wohnen
-- umdrehen: ein Wendeplättchen wenden („wird immer eins mehr/weniger“)
-- sortieren, ordnen: Zerlegungen so aufschreiben, dass man sieht, ob alle da sind
-- verdoppeln: eine Zahl zweimal nehmen
-- halbieren: in zwei gleich große Teile teilen
+### Zerlegen und Zahlbeziehungen
+- zerlegen: eine Menge in mehrere Teilmengen zerlegen; die Handlungen werden sprachlich begleitet („Ich zerlege 8 in 5 und 3.“) [[pkaw20zz 1]]
+- die Zerlegung: die Gesamtanzahl bleibt bestehen, nur die Aufteilung variiert [[pkazz 2]]
+- die Teilmenge: Teil einer zerlegten Menge, der (zunehmend symbolisch) bestimmt wird [[pkaw20zz 1]]
+- das Ganze: die Zahl, deren Beziehung zu ihren Teilen numerisch erfasst wird [[pkarsv 22]]
+- der Teil: Teile einer Zahl, z. B. 4 und 4, 6 und 2, 3 und 5 für die Zahl 8 [[pkarsv 22]]
+- das Teil-Ganzes-Verständnis: Voraussetzung, um das zählende Rechnen zu überwinden [[pkazzh 1]]
+- die Teil-Teil-Ganzes-Beziehung: Zahlbeziehung wie (3, 5, 8); mit jeder Dreier-Zahlengruppe lassen sich vier Grundaufgaben bilden [[pkarsv 22]]
+- der Vorgänger: die Zahl 8 ist der Vorgänger der 9 [[pkarsv 22]]
+- der Nachfolger: die Zahl 8 ist der Nachfolger der 7 [[pkarsv 22]]
+- das Doppelte: die Zahl 8 ist das Doppelte der 4 [[pkarsv 22]]
+- die Hälfte: die Zahl 8 ist die Hälfte von 16 [[pkarsv 22]]
+- der Basisfakt: Zerlegungen aller Zahlen bis 10 sind notwendige Basisfakten für das Kopfrechnen bis 20 und darüber hinaus [[gm-71 4–5]]
+### Systematik und Material
+- das Zerlegungshaus: darin werden die Zerlegungen einer Zahl in Form von Plusaufgaben gesammelt, sortiert, sodass man schnell erkennt, dass alle gefunden und keine doppelt eingetragen wurden [[pkazz 8]]
+- die gegensinnige Veränderung: die Anzahl der roten Plättchen nimmt schrittweise ab, die der blauen entsprechend zu, die Gesamtmenge bleibt gleich [[pkazz 4]]
+- das Wendeplättchen: eignet sich, um das Prinzip der gegensinnigen Veränderung zu entdecken, da die Zerlegung farblich zu sehen ist [[pkazz 4]]
+- die Tauschaufgabe: bei geraden Zahlen gibt es eine Zerlegung, zu der es keine Tauschaufgabe gibt (z. B. 6 → 3 + 3) [[pkazz 12]]
+- der Summand: der erste Summand wird um eins kleiner und der zweite Summand um eins größer [[pkazz 4]]
+- die Reihendarstellung: man sieht besonders die Zerlegung in 5 und Rest und den Bezug zur 10 [[gm-71 4–5]]
+- die Blockdarstellung: in ihr lassen sich alle Zerlegungen entdecken [[gm-71 4–5]]
+- das Schnelle Sehen: ein Zahlbild wird nur kurz gezeigt, sodass Abzählen unmöglich ist; die Kinder beschreiben die Anordnung [[gm-71 4–5]]
+- das Zwanzigerfeld: strukturierte Darstellung, die die Fünfer- und Zehnerstruktur nutzt [[gm-71 4–5]]
+- das Zehnerfeld: strukturierte Darstellung, die die Fünfer- und Zehnerstruktur nutzt [[gm-71 4–5]]
 
 ## Bücher und Medien
 - PIKAS-Unterrichtsseite „Zahlen zerlegen“ (pikas.dzlm.de/node/1544)

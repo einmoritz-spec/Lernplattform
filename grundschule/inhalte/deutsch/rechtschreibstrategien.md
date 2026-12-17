@@ -137,13 +137,44 @@ Manche Wörter muss ich mir merken. Dazu muss ich sie mir mehrmals genau anschau
 - **Hinweis:** Bei Lese-Rechtschreib-Schwäche gezielte Förderung und Nachteilsausgleich prüfen.
 
 ## Wortschatz
-- Strategie: kluger Weg, um etwas zu lösen
-- verlängern: Wort länger machen, um das Ende zu hören
-- ableiten: von einem verwandten Wort herleiten
-- Merkwort: Wort, dessen Schreibung man sich merken muss
-- Silbe: Sprecheinheit
-- Wortstamm: Kern eines Wortes
-- Wortfamilie: Wörter mit gleichem Stamm
+### Strategien, Regeln, Prinzipien
+- die Strategie: Handlungsfolge – wie ein Werkzeug –, mit der sich die richtige Schreibung herleiten und erklären lässt [[gd-74 7–8]]
+- die Regel: amtlich festgelegt (Duden), Teil der Norm; gibt Handlungsanweisungen für das normgerechte Schreiben [[mueller10 38]]
+- das Prinzip: beschreibt die allgemeinen Grundsätze des Schriftsystems [[mueller10 38]]
+- das phonographische Prinzip: auch alphabetisches Prinzip; das Mitsprechen bildet es ab [[gd-74 7–8]]
+- das morphematische Prinzip: Morpheme, die kleinsten bedeutungstragenden Einheiten der Sprache, werden stets gleich geschrieben [[hgr 10]]
+- das syntaktische Prinzip: wortübergreifendes Prinzip der Schreibung; die Artikelprobe bildet es ab [[gd-74 7–8]]
+- die Durchgangsstrategie: Strategie, die anfangs hilft, aber später durch eine tragfähige ersetzt werden muss, z. B. lautorientiertes Schreiben [[gd-74 8]]
+- der kognitive Zusatz: Begründung und Folgerung beim Wörterlernen („Gefahr kommt von fahren, also mit a-h!“) [[mann10 16]]
+### Die Strategien
+- mitsprechen: Bei vielen Wörtern kannst du hören, wie man sie schreibt, wenn du sie deutlich sprichst [[gwb 202]]
+- schwingen: Wörter deutlich in Silben sprechen; das Schwingen macht z. B. die geschlossene erste Silbe hörbar (schwim-men) [[gsm-2023-3 39]]
+- verlängern: Wort so verändern (Mehrzahl, Grundform, Steigern), dass der Auslaut hörbar wird (Wald – Wälder) [[gsm-2023-3 39]]
+- die Auslautverhärtung: Am Wortende hört man oft nicht, ob d oder t, g oder k, b oder p geschrieben wird [[gsm-2023-3 39]]
+- ableiten: verwandte Wörter mit a oder au suchen (Bälle – Ball → ä, Häuser – Haus → äu) [[gsm-2023-3 39]]
+- der Wortstamm: bleibt beim Ableiten erhalten (Stammprinzip) [[gsm-2023-3 39]]
+- merken: Manche Wörter muss man sich merken (Vogel, Vater, Haar) [[gsm-2023-3 39]]
+- das Merkwort: Wort, dessen Schreibung man sich merken muss [[ssf 34]]
+- nachdenken: Nachdenken und Knobeln helfen, wenn man nicht genau weiß, wie ein Wort geschrieben wird [[gwb 203]]
+- nachschlagen: Bei Unsicherheit hilft das Nachschlagen im Wörterbuch [[gwb 204]]
+- kontrollieren: Kontrolliere, was du geschrieben hast; entdeckte Fehler musst du verbessern [[gwb 205]]
+### Merken und Üben
+- die Merkhilfe: Man sammelt Merkwörter und schreibt sie in einen passenden Umriss [[ssf 34]]
+- der Merkzettel: Merkwörter auf kleine Zettel schreiben und gut sichtbar aufhängen [[ssf 34]]
+- das Lernplakat: Merkwörter mit ihren Wortfamilien zusammenstellen und auf ein Plakat schreiben [[ssf 34]]
+- die Lernkartei: Merkwörter werden auf Karteikarten geschrieben und eingeordnet [[ssf 35]]
+- das Merkheft: Heft, in dem man Wörter mit schwierigen Lauten oder Buchstabenverbindungen sammelt [[ssf 35]]
+- die Eselsbrücke: hilft zusammen mit Reimen, etwas zu behalten [[ssf 42]]
+### Fehler und Diagnose
+- die Fehleranalyse: Verfahren, das Aufschluss über den Stand in den einzelnen Strategien gibt [[neub21 40]]
+- der standardisierte Test: Test mit Altersnorm; zeigt, ob die Entwicklung altersgemäß verläuft [[neub21 40]]
+- das Textdiktat: als Übungsform ungeeignet; dokumentiert allenfalls bereits Gelerntes [[fix04 8–10]]
+- das Zweistufendiktat: Möglichkeit zur Leistungskontrolle [[fix04 8–10]]
+- das Eigendiktat: Leistungskontrolle aus einem geübten Wortschatz [[fix04 8–10]]
+- das Rechtschreibgespräch: Gespräch darüber, warum man ein Wort so schreibt; ein Wort passend zum Fehlerschwerpunkt wird diktiert und untersucht [[brose19 2]]
+- die Stolperstelle: persönliche Stelle im Wort, die markiert und gemeinsam erklärt wird [[brose19 2]]
+- die Lernleiter: ermöglicht selbstreguliertes Lernen bei vorstrukturierten Lernprozessen [[gd-89 28–31]]
+- der Rechtschreibkompass: zeigt, wie die Rechtschreibkompetenz mit dem Kind strukturiert reflektiert und der Bedarf für Weiterüben diagnostiziert werden kann [[gd-82 11–14]]
 
 ## Bücher und Medien
 - FRESCH-Methode (Freiburger Rechtschreibschule)

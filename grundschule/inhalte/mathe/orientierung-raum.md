@@ -84,13 +84,15 @@ Lagebeziehungen müssen nicht nur verstanden, sondern auch **sprachlich ausgedr�
 - **Hilfen:** farbige Würfel und eine beschriftete Bauunterlage zur Beschreibung der Lage; Wortspeicher und Satzmuster vor Augen. [[pkckbes 3]]
 
 ## Wortschatz
-- links, rechts: Seiten aus deiner Sicht
-- zwischen: in der Mitte von zwei Dingen
-- vor, hinter: näher bei mir oder weiter weg
-- Perspektive: Blickwinkel, von dem aus man etwas sieht
-- Plan: Zeichnung von oben
-- Draufsicht: Ansicht von oben
-- Legende: Erklärung der Zeichen auf einem Plan
+- die Raumwahrnehmung: Wahrnehmung konkret vorhandener Objekte, Handlungen, Situationen, Merkmale; die mentale Anstrengung richtet sich auf Wahrnehmung, Analyse und Interpretation des Wahrgenommenen [[pkcgag 15]]
+- die Raumvorstellung: Mentales Reproduzieren nicht mehr vorhandener Objekte, Handlungen, Situationen, Merkmale; die Fähigkeit, in der Vorstellung räumlich zu sehen und räumlich zu denken [[pkcgag 15]] [[pkcgag 16]]
+- das räumliche Denken: Mentales Operieren mit nicht mehr vorhandenen Objekten, Handlungen, Situationen, Merkmalen [[pkcgag 15]]
+- die räumliche Wahrnehmung: Fähigkeiten, Objekte, Lagebeziehungen zwischen Objekten und Lagebeziehungen von Objekten bezüglich des eigenen Körpers wahrzunehmen [[pkcsom 1–2]]
+- die räumlichen Beziehungen: das Vorstellen und Beschreiben von räumlichen Lagebeziehungen unbewegter Objekte, z. B. darüber – darunter, dahinter – davor [[pkcsom 2]]
+- die räumliche Orientierung: Fähigkeit, die eigene Person gedanklich richtig in eine räumliche Situation einzuordnen, sich real und mental im Raum zurechtzufinden [[pkcsom 2]]
+- die räumliche Visualisierung: das gedankliche Falten oder Zerschneiden von Objekten, also das mentale Operieren mit Teilen eines Objektes [[pkcsom 2]]
+- die mentale Rotation: Fähigkeit, sich Rotationen eines Objektes als Ganzes „schnell und präzise“ vorstellen zu können [[pkcsom 2]]
+- die Lagebeziehung: Sie muss nicht nur verstanden, sondern auch sprachlich ausgedrückt werden: auf, unter, links neben, rechts neben, vor, hinter, zwischen [[pkckbes 4–5, 7]]
 
 ## Bücher und Medien
 - PIKAS: Kartei „Mathematik am Schulanfang“ und Fortbildungsmodul „Gute Aufgaben – auch im Geometrieunterricht“ (pikas.dzlm.de)

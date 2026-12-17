@@ -93,13 +93,37 @@ Zwei Becher mit gespanntem Faden verbinden: Schall wandert durch den Faden.
 - **Hinweis:** Rücksicht auf hörempfindliche Kinder und Kinder mit Hörbeeinträchtigung.
 
 ## Wortschatz
-- Schwingung: schnelles Hin- und Herbewegen
-- Trommelfell: dünne Haut im Ohr
-- Echo: zurückgeworfener Schall
-- Schallwelle: Ausbreitung der Schwingung
-- Lautstärke: Wie laut ein Ton ist
-- Tonhöhe: Hoch oder tief
-- Dämmung: Schutz vor Schall
+### Schall und Schwingung
+- der Schall: entsteht durch Schwingungen und braucht einen Stoff als Träger (Luft, Wasser, Holz, Metall) [[ohne Beleg]]
+- die Schwingung: Eine Gitarrensaite, ein Gummiband, ein Trommelfell oder unsere Stimmbänder schwingen hin und her [[ohne Beleg]]
+- die Schallwelle: Weitergabe eines Wackelns, kein Ding, das durch die Luft fliegt [[gsm-2023-6 14]]
+- das Vakuum: im luftleeren Weltall gibt es keinen Schall [[ohne Beleg]]
+- der Stoff: Träger des Schalls; in festen Stoffen und Wasser breitet er sich schneller aus als in Luft [[ohne Beleg]]
+- die Schallgeschwindigkeit: In Luft ist Schall etwa 340 m/s schnell [[ohne Beleg]]
+### Laut und leise, hoch und tief
+- die Lautstärke: hängt davon ab, wie stark etwas schwingt (Einheit Dezibel, dB) [[ohne Beleg]]
+- die Tonhöhe: hängt davon ab, wie schnell etwas schwingt: schnell = hoch, langsam = tief [[ohne Beleg]]
+- die Amplitude: große Auslenkung hören wir als laut, kleine als leise [[ohne Beleg]]
+- die Frequenz: Zahl der Schwingungen pro Sekunde, in Hertz (Hz) angegeben [[ohne Beleg]]
+- das Hertz: 1 Hz = 1 Schwingung pro Sekunde [[ohne Beleg]]
+- das Dezibel: Einheit der Lautstärke; Dauerhafte Lautstärke über 85 dB kann das Gehör schädigen [[ohne Beleg]]
+- der Ton: gleichmäßige Schwingungen [[ohne Beleg]]
+- der Klang: zusammengesetzte Töne aus Grund- und Obertönen [[ohne Beleg]]
+- das Geräusch: unregelmäßige Schwingungen [[ohne Beleg]]
+- der Infraschall: liegt unter 20 Hz; Wale verständigen sich damit über Hunderte Kilometer [[ohne Beleg]]
+### Das Ohr
+- das Ohr: besteht aus äußerem Ohr (Ohrmuschel, Gehörgang), Mittelohr und Innenohr; zwei Ohren helfen, die Richtung zu erkennen [[ohne Beleg]]
+- das Trommelfell: Teil des Ohres, das schwingt [[ohne Beleg]]
+- das Gehörknöchelchen: Hammer, Amboss und Steigbügel; sie wirken wie ein Hebel [[ohne Beleg]]
+- das Innenohr: Hörschnecke und Gleichgewichtsorgan [[ohne Beleg]]
+- die Hörschnecke: hier sitzen auf einer schwingenden Membran rund 3.500 innere und etwa 12.000 äußere Haarzellen [[gs-91 7]]
+- die Haarzelle: wird sie gebogen, entsteht ein elektrischer Impuls [[gs-91 7]]
+- der Hörnerv: führt zum Gehirn [[ohne Beleg]]
+- die Hörrinde: liegt im Schläfenlappen des Gehirns [[gs-91 7]]
+### Echo und Lärmschutz
+- das Echo: Schall wird von harten Flächen zurückgeworfen [[ohne Beleg]]
+- die Schalldämmung: weiche Stoffe schlucken Schall (Vorhang, Teppich) und halten Räume leiser [[ohne Beleg]]
+- der Lärmschutz: Kopfhörer nicht zu laut, Pausen, Ruhezonen, Gehörschutz bei Feuerwerk und Konzerten [[ohne Beleg]]
 
 ## Bücher und Medien
 - Checker Tobi: Der Ohren-Check

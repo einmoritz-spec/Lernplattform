@@ -106,13 +106,29 @@ Diese Fähigkeit, aufgabenbezogen eine geeignete Rechenmethode (Kopfrechnen, hal
 - **Ziel:** Jeder Lernende sollte eine Übertragstechnik beherrschen. [[pkbmsk7b 145]]
 
 ## Wortschatz
-- Minuend: Zahl, von der subtrahiert wird (obere Zahl)
-- Subtrahend: Zahl, die subtrahiert wird (untere Zahl)
-- Differenz: Ergebnis einer Subtraktion
-- entbündeln: eine Einheit der nächsthöheren Stelle in 10 Einheiten der kleineren Stelle tauschen
-- auffüllen: den Subtrahenden zum Minuenden ergänzen
-- erweitern: Minuend und Subtrahend gleichsinnig verändern
-- Übertrag: die kleine Eins beim Stellenübergang
+### Rechnen und Zahlen
+- subtrahieren: abziehen; Rechenart, bei der der Subtrahend vom Minuenden weggenommen wird [[pkbbi2 4]]
+- die Subtraktion: Rechenart des Abziehens; hier als schriftliches Verfahren [[pkbbi2 2]]
+- der Minuend: obere Zahl, von der subtrahiert wird [[pkbbi2 3]]
+- der Subtrahend: untere Zahl, die abgezogen wird [[pkbbi2 4]]
+- die Differenz: Ergebnis der Subtraktion [[pkbbi2 3]]
+- die Ziffer: beim schriftlichen Rechnen wird nicht mehr mit Zahlen, sondern mit Ziffern gerechnet [[pkbsr 2]]
+- der Algorithmus: festgelegte Rechenschritte, die immer nach einem bestimmten Muster ausgeführt werden [[pkbsr 2]]
+### Die Verfahren
+- abziehen: Grundvorstellung des Wegnehmens; Rechenweg in Minus-Sprechweise [[pkbbi2 3]]
+- ergänzen: Grundvorstellung des Hinzufügens; Rechenweg in Plus-Sprechweise [[pkbbi2 3]]
+- die Minus-Sprechweise: Sprechweise beim Abziehen („3 Zehner minus 6 Zehner geht nicht …“) [[pkbmsk7b 144]]
+- die Plus-Sprechweise: Sprechweise beim Ergänzen („6 Zehner plus 7 Zehner gleich 13 Zehner“) [[pkbmsk7b 145]]
+- entbündeln: eine Einheit der nächsthöheren Stelle des Minuenden in 10 Einheiten der kleineren Stelle eintauschen (auch „Borge-Technik“); die Aufgabe bleibt gleich [[pkbbi2 4]]
+- der Wechseltrick: Kindername für das Entbündeln; ein Hunderter wird in 10 Zehner gewechselt (auch „Eintausch-Trick“) [[pkbbi2 4]]
+- auffüllen: den Subtrahenden zum Minuenden ergänzen; statt 526 – 283 wird 283 + __ = 526 gerechnet [[pkbbi2 5]]
+- erweitern: Minuend und Subtrahend gleichsinnig verändern; man rechnet eine andere Aufgabe mit demselben Ergebnis [[pkbeentb 1]]
+- die Konstanz der Differenz: Gesetz, das der Erweiterungstechnik zugrunde liegt; bei gleichsinniger Veränderung bleibt die Differenz gleich [[pkbeentb 2]]
+- der Übertrag: die kleine Eins beim Stellenübergang, die beim Auffüllen oder Erweitern notiert wird [[pkbbi2 5]]
+- stellenweise: halbschriftliche Strategie, an die die schriftliche Subtraktion anknüpft [[pkbsr 4]]
+- das flexible Rechnen: aufgabenbezogen eine geeignete Rechenmethode (Kopfrechnen, halbschriftlich, schriftlich) auswählen [[pkbsr 2]]
+- der Rechenstrich: Hilfsmittel für das Ergänzen („Forschermittel“) [[pkbbi2 5]]
+- der Zehner-System-Block: Material (Dienes-Material), das beim Entbündeln genutzt werden sollte [[pkbbi2 5]]
 
 ## Bücher und Medien
 - PIKAS: Von den eigenen Wegen zu den schriftlichen Algorithmen (Haus 5, Ich-Du-Wir)

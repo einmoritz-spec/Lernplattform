@@ -192,12 +192,27 @@ Zum Material der Bundesbank für die Primarstufe gehören ein Heft mit ausstanzb
 - **Hinweis:** Manche Kinder kennen aus dem Alltag kaum Bargeld – Karten und Online-Zahlung gesondert thematisieren.
 
 ## Wortschatz
-- Euro (€), Cent (ct): unsere Geldeinheiten
-- Wechselgeld: Geld, das man zurückbekommt
-- Preis: was etwas kostet
-- Betrag: Summe an Geld
-- Münze, Schein: Bargeld
-- sparen: Geld für später aufheben
+### Bargeld
+- das Geld: keine physikalische oder geometrische Größe, sondern eine „Zählgröße“ [[pkepkgv 1]]
+- der Euro: Ein Euro entspricht 100 Cent [[bbnoten 3]] [[bbmuenz 3]]
+- der Cent: Im konkreten Zahlungsverkehr ist 1 Cent die kleinste Geldeinheit [[pkemige1 1]]
+- die Währung: Rund 345 Millionen Menschen in 20 europäischen Ländern haben mit dem Euro eine gemeinsame Währung [[bbnoten 3]]
+- die Münze: Es gibt 8 Euro-Münzen (1, 2, 5, 10, 20, 50 Cent, 1 €, 2 €) [[ezbbm 1]]
+- die Banknote: Die erste Serie der Euro-Banknoten umfasst 7 Stückelungen (5, 10, 20, 50, 100, 200, 500 €) [[ezbbm 1]]
+- die Stückelung: Die im Umlauf befindlichen Scheine und Münzen haben eine fest vorgegebene Stückelung; mit ihnen müssen alle anderen Geldwerte dargestellt werden [[pkepkgv 1]]
+- die europäische Seite: Sie ist in allen Ländern gleich [[bbmuenz 4–6]]
+- die nationale Seite: Die nationale Seite gestaltet jedes Land mit eigenen Motiven [[bbmuenz 4–6]]
+- das Wasserzeichen: Gegen das Licht gehalten zeigt das Wasserzeichen das Porträt der Europa, das Hauptmotiv und die Wertzahl [[bbnoten 14–17]]
+- das Hologramm: Im silbernen Hologrammstreifen erscheinen Wertzahl, €-Symbol, Europa und Hauptmotiv [[bbnoten 14–17]]
+### Wert, Preis und Rechnen mit Geld
+- der Wert: Münzen und Scheine nach Wert ordnen (nicht nach Größe!); zwischen Anzahl und Wert der Münzen unterscheiden [[pkemige2 1]]
+- der Preis: Der Preis einer Ware kann zur selben Zeit in verschiedenen Geschäften unterschiedlich sein [[pkemige1 1]]
+- die Ware: Repräsentanten der Größe Geld sind zum einen Münzen und Scheine, aber auch Waren bzw. Preise von Waren [[pkepkgv 1]]
+- wechseln: Kinder können Geldbeträge wechseln und auf verschiedene Weise darstellen [[pkemige2 1]]
+- das Rückgeld: Rückgeld ist „weniger als das bezahlte Geld“ [[gm-80 9]]
+- die Zerlegung: Die Kinder suchen möglichst alle Zerlegungen eines Betrags [[mat pkdgeldab:1]]
+- die Kommaschreibweise: Bei Euro stehen nach dem Komma immer zwei Stellen: die erste zählt die 10-Cent, die zweite die Cent [[pwb 175]]
+- runden: Muss ein Geldbetrag aufgeteilt werden, kann es erforderlich sein, einen Rest zu lassen bzw. zu runden [[pkemige1 1]]
 
 ## Bücher und Medien
 - PIKAS: „Mit Größen umgehen/rechnen“ – Geldmemory (pikas.dzlm.de)

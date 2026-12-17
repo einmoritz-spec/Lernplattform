@@ -103,11 +103,29 @@ Schüler:innen verbringen nicht nur im Deutschunterricht durchschnittlich 75 % d
 - **Hinweis:** Wenn einzelne Schülerinnen und Schüler überdurchschnittlich starke Schwierigkeiten in diesem Bereich zeigen, kann in einem Elterngespräch eine mögliche Abklärung durch den Kinderarzt angeraten werden. [[sks 57]]
 
 ## Wortschatz
-- Hörauftrag: Aufgabe, auf die man beim Zuhören achtet
-- Hörspiel: Geschichte nur zum Hören, mit Stimmen und Geräuschen
-- zusammenfassen: das Wichtigste kurz wiedergeben
-- Stichwort: Wichtiges Wort zum Merken
-- nachfragen: fragen, wenn man etwas nicht verstanden hat
+### Hören und Zuhören
+- das Hören: Wahrnehmung akustischer Reize; der Hörsinn entwickelt sich schon vor der Geburt und lässt sich kaum abschalten [[gd-80 4–5]]
+- das Zuhören: beginnt, wenn wir unsere Aufmerksamkeit bewusst und mit einem Ziel auf das Gesprochene richten [[gd-80 4–5]]
+- die auditive Wahrnehmung: die Leistung, Gehörtes zu erfassen, zu ordnen und zu interpretieren, zu verarbeiten und im Anschluss wiederzugeben [[sks 57]]
+- die Auditive Verarbeitungs- und Wahrnehmungsstörung (AVWS): Schwierigkeiten mit dem Hören trotz intaktem Hörapparat; die Problematik liegt in der weiteren Verarbeitung des Gehörten [[sks 83]]
+- die Hörumgebung: Eine schlechte Hörumgebung ist für Schülerinnen und Schüler eine Barriere für das Sprachverständnis [[sks 42]]
+- die Zuhörkompetenz: Kompetente Zuhörer:innen entnehmen gezielt Informationen und überwachen ihr Verstehen [[gd-80 14]]
+- das Zuhörverhalten: Beim Zuhören im Morgenkreis wird der Eindruck beim Sprecher bewusst gemacht [[sks 65]]
+- das selektive Zuhören: Jedes Kind achtet im Zuhörrätsel auf andere Hinweise [[gd-80 28–30]]
+- die Kompensationsstrategie: unproduktiv ist z. B., Fragen mit „ja“ zu beantworten [[sks 50]]
+- die Repair-Strategie: wird angewendet, wenn Passagen nicht verstanden wurden [[sks 38]]
+### Hörstrategien
+- die Hörstrategie: eigene Strategie für die Informationsentnahme aus mündlichen Texten, die nach und nach eingeführt wird [[gsm-2023-1 6–7]]
+- die Zuhörabsicht: Der Zuhörer aktiviert sein Vorwissen und richtet seine Aufmerksamkeit auf die relevanten Informationen [[gsm-2023-1 6–7]]
+- die Zuhörhaltung: zuhörfreundliche Atmosphäre (Fenster zu, Füße still, bequem sitzen) [[gsm-2023-1 7]]
+- Vermutungen anstellen: Vor dem Hören anhand eines Bildes oder einer Überschrift Vorwissen aktivieren und nach dem Hören die Vermutung überprüfen [[gsm-2023-1 7]]
+- nachfragen: verstehend zuhören – z. B. gezielt nachfragen [[sks 14]]
+- Notizen machen: eine anspruchsvolle Strategie, die erst später eingeführt und gut trainiert wird [[gsm-2023-1 8]]
+### Übungen
+- das Bilddiktat: Ein Schüler beschreibt dem anderen das Kunstwerk, der andere versucht währenddessen zu malen [[sks 76]]
+- das Reihum-Erzählen: Die nächste Äußerung soll sich auf die vorangegangene beziehen [[sks 79]]
+- die Hörspurgeschichte: Eine Geschichte wird in „Häppchen“ gehört; die Kinder achten auf Signalwörter, entnehmen Hinweise und ziehen daraus Schlüsse [[gsm-2022-3 51]]
+- die Ohrenmassage: Zuhör-Ritual; zeigt an, dass jetzt ganz besonders gut zugehört wird [[gsm-2023-1 7]]
 
 ## Bücher und Medien
 - Kinderpodcasts der öffentlich-rechtlichen Sender (z. B. „Kakadu“, „Mikado“)

@@ -121,16 +121,44 @@ Die Leckerfibel nennt hierzu keine Hygiene- oder Allergiehinweise. Für die Prax
 - **Klasse 1–2:** Schatzsuche, Wasserverkostung, Schorle mischen. **Klasse 3–4:** Zuckerrechnung, Süß-Sauer-Versuch, Herkunft von Trink- und Mineralwasser.
 
 ## Wortschatz
-- Durstlöscher: Getränk, das den Durst stillt, ohne viel Energie zu liefern
-- Leitungswasser: Trinkwasser aus dem Wasserhahn
-- Mineralwasser: Wasser aus der Tiefe, das Mineralstoffe aus den Erdschichten enthält
-- Kohlensäure: Gas, das Wasser sprudeln lässt
-- Schorle: Saft mit Wasser gemischt (1 Teil Saft, 3 Teile Wasser)
-- Grundwasser: Wasser im Boden
-- Wasserwerk: Anlage, die Trinkwasser aufbereitet und in die Leitungen pumpt
-- Klärwerk: Anlage, die Abwasser reinigt
-- Mehrweg: Flasche, die oft wieder befüllt wird
-- Einweg: Verpackung, die nur einmal benutzt wird
+### Trinken und Durstlöscher
+- der Durstlöscher: Getränk, das den Durst löscht und den Körper mit Wasser versorgt – nicht mit Nährstoffen und Energie; ideal sind Trinkwasser, Mineralwasser und ungesüßte Tees [[cdl 1]]
+- das Trinkwasser: ideales Getränk; Leitungswasser ist fast überall in bester Qualität verfügbar, preiswert und klimafreundlich [[cdl 1]]
+- das Leitungswasser: Trinkwasser aus der Leitung; spart Transport und Verpackung [[cdl 1]]
+- das Mineralwasser: entsteht, wenn Regen- und Oberflächenwasser durch verschiedene Erdschichten sickert und dabei Mineralstoffe aufnimmt [[mwt 14]]
+- der Mineralstoff: Wasser enthält z. B. Kalzium und Magnesium, die gut für Knochen und Muskeln sind [[lef 37]]
+- die Kohlensäure: steigt in Regionen mit Vulkangestein auf und löst sich unter hohem Druck im Wasser; so entsteht natürliches Sprudelwasser [[mwt 14]]
+- die Schorle: verdünnter Saft; als Durstlöscher 1 Teil Saft und 3 Teile Wasser [[cdl 1]]
+- die Saftschorle: Gekaufte Saftschorlen sind weniger verdünnt und daher immer noch ziemlich süß [[cdl 1]]
+- der Fruchtsaft: enthält naturgemäß Zucker und Energie; Mindest-Fruchtanteil 100 % [[lef 39]]
+- die Limonade: zuckergesüßtes Getränk, kein Durstlöscher; Mindest-Fruchtanteil 0 % [[cdl 1]]
+- das Fruchtsaftgetränk: zuckergesüßtes Getränk, kein Durstlöscher; Mindest-Fruchtanteil 6 % [[lef 39]]
+- der Fruchtnektar: Mindest-Fruchtanteil 25 % [[lef 39]]
+- der Energydrink: enthält sehr viel Zucker und Koffein [[lef 39]]
+- das Koffein: Wie es wirkt, hängt von der Menge ab; zu viel kann Konzentrationsschwierigkeiten und Schlafprobleme verursachen [[lef 39]]
+- der Getränkebaustein: In der Ernährungspyramide gibt es sechs Getränkebausteine am Tag [[sas 10]]
+### Zucker in Getränken
+- der Zucker: In Limonaden, Eistees, Fruchtsäften und Energydrinks sehr viel; Risikofaktor für Übergewicht, Diabetes, Herzerkrankungen und Karies [[mwt 2]]
+- der Würfelzucker: 1 Stück entspricht 3 g Zucker [[mwt 5]]
+- die Zutatenliste: Zucker kann dort verschiedene Namen haben [[mwt 5]]
+- der Süß-Sauer-Trick: Wird Süßes mit Saurem kombiniert, schmeckt es weniger süß; die Säure versteckt eine große Zuckermenge [[mwt 5]]
+- die Zitronensäure: Säure (E 330), die in Limonade eine große Zuckermenge versteckt [[mwt 5]]
+### Wasserversorgung
+- das Grundwasser: Quelle des Trinkwassers aus der Leitung [[mwt 13]]
+- das Oberflächenwasser: Quelle des Trinkwassers aus der Leitung [[mwt 13]]
+- der Brunnen: darüber wird Trinkwasser gefördert [[mwt 13]]
+- das Wasserwerk: bereitet Trinkwasser auf und pumpt es in die Leitungen [[mwt 13]]
+- das Klärwerk: reinigt Abwasser [[mwt 13]]
+- das Vulkangestein: Gestein, durch das Kohlensäure aufsteigt [[mwt 14]]
+### Verpackungen und Schule
+- die Trinkflasche: langes Leben, mit Leitungswasser befüllt die beste Wahl [[mwt 15]]
+- die Mehrwegflasche: häufig wieder befüllbar; Glas ist besser als Kunststoff; am besten aus der eigenen Region [[mwt 15]]
+- die Einwegflasche: Herstellung kostet viel Energie, nur einmal befüllbar, aus Kunststoff [[mwt 15]]
+- der Getränkekarton: kurze Lebensdauer, aus Karton, Kunststoff und Aluminium, aufwändiges Recycling [[mwt 15]]
+- die Dose: aus Aluminium, belastet die Umwelt sehr, kurze Lebensdauer [[mwt 15]]
+- der Trinkbrunnen: macht Wasser in der Schule leicht zugänglich [[cdl 1–2]]
+- der Trinkwasserspender: macht Wasser in der Schule leicht zugänglich [[cdl 1–2]]
+- das Gesundheitsamt: berät in Hygienefragen [[cdl 1–2]]
 
 ## Bücher und Medien
 - BZfE: *Clevere Durstlöscher* (Unterrichtsmodul ab Klasse 1) und *Mission: Wasser trinken* (Projekttag) – siehe Literatur

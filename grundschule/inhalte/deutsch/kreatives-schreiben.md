@@ -83,11 +83,20 @@ Texte werden **nicht korrigiert**, sondern gewürdigt: Vorlesen, Ausstellen, Bü
 - **Hinweis:** Rechtschreibung nicht überbetonen; kreative Texte brauchen Freiraum.
 
 ## Wortschatz
-- Elfchen: Gedicht aus elf Wörtern
-- Akrostichon: Gedicht, dessen Zeilenanfänge ein Wort bilden
-- Haiku: kurzes Gedicht aus Japan
-- Reim: Gleichklang am Zeilenende
-- Fantasie: Vorstellungskraft
+- das kreative Schreiben: macht Freude an Sprache und erlaubt individuelle Ausdrucksweisen; fördert Wortschatz, Fantasie und Mut [[ohne Beleg]]
+- die feste Form: feste Formen mit klaren Regeln geben Kindern Sicherheit und lassen gleichzeitig Spielraum [[ohne Beleg]]
+- das Elfchen: Gedicht aus 11 Wörtern auf fünf Zeilen (1–2–3–4–1) [[mkr 5]]
+- das Haiku: drei Zeilen mit 5-7-5 Silben, Naturthema [[ohne Beleg]]
+- das Akrostichon: Die Anfangsbuchstaben der Zeilen ergeben ein Wort; mit dem eigenen Vornamen eine gute Einstiegsübung, weil es außer Thema und Buchstabenfolge keine Vorgaben gibt [[gsm-2021-4 32]]
+- das Rondell: Rondelle bestehen immer aus einer Überschrift und einer bestimmten Anzahl von Sätzen, von denen sich einige nach einem bestimmten Schema wiederholen [[gsm-2021-4 32–38]]
+- das Schneeballgedicht: eine feste Form des kreativen Schreibens neben Parallelgedicht, Reimgedicht, Bildgedicht und Wortbildern [[ohne Beleg]]
+- das Wortbild: Wortbilder (Ideogramme) gehören zu den grafischen Sprachspielen: Buchstaben, Wörter, Texte als Schriftbild [[reger00 82–90]]
+- die konkrete Poesie: spielt nicht nur mit Sprache, sondern macht diese selbst zum Gegenstand des Gedichtes, indem Wörter und Laute in eine bestimmte Form gebracht werden: Die grafische oder akustische Darbietung der Wörter verdeutlicht deren Semantik [[gsm-2021-4 20]]
+- der Schreibimpuls: Bilder, Musik, Gegenstände, Düfte, Reizwörter, Traumreisen, offene Satzanfänge, Fantasiewörter [[ohne Beleg]]
+- die Wundertüte: Tüte mit Impulsen und Schreibaufträgen [[ohne Beleg]]
+- der offene Satzanfang: z. B. „Wenn ich ein Vogel wäre, …“ [[ohne Beleg]]
+- die Würdigung: Texte werden nicht korrigiert, sondern gewürdigt: Vorlesen, Ausstellen, Bücher binden [[ohne Beleg]]
+- die Überarbeitung: erst nach dem Entwurf wird die Sprache auf Wunsch überarbeitet; Rechtschreibung kommt bei der Überarbeitung [[ohne Beleg]]
 
 ## Bücher und Medien
 - *Überall und neben dir* (Gedichte für Kinder, Hrsg. Hans-Joachim Gelberg)

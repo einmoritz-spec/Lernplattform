@@ -74,11 +74,23 @@ Stift als Drehpunkt, Lineal als Hebel; ein Buch mit dem Finger anheben, den Dreh
 - **Sicherheit:** Beim Spielplatz Rücksicht; Werkzeuge nur unter Aufsicht.
 
 ## Wortschatz
-- Hebel: Stange mit Drehpunkt
-- Drehpunkt: Stelle, um die sich der Hebel dreht
-- Last: was gehoben werden soll
-- Hebelarm: Abstand vom Drehpunkt
-- Flaschenzug: Rollen mit Seil
+### Hebel
+- der Hebel: starre Stange, die sich um einen Drehpunkt dreht; mit ihm kann man Kraft sparen [[ohne Beleg]]
+- der Drehpunkt: Punkt, um den sich der Hebel dreht [[ohne Beleg]]
+- der Hebelarm: Abstand zum Drehpunkt; je länger der Hebelarm auf der Kraftseite, desto weniger Kraft braucht man [[ohne Beleg]]
+- die Kraft: Mit einem Hebel kann man Kraft sparen, muss dafür aber einen weiteren Weg zurücklegen [[ohne Beleg]]
+- das Hebelgesetz: Kraft × Kraftarm = Last × Lastarm [[ohne Beleg]]
+- der zweiseitige Hebel: Hebel, bei dem der Drehpunkt zwischen Kraft und Last liegt, zum Beispiel Wippe, Schere, Zange [[ohne Beleg]]
+- der einseitige Hebel: Hebel, bei dem der Drehpunkt am Ende liegt, zum Beispiel Schubkarre, Nussknacker, Flaschenöffner [[ohne Beleg]]
+- die Wippe: zweiseitiger Hebel; ein leichtes Kind weit außen kann ein schweres Kind nahe der Mitte heben [[ohne Beleg]]
+### Einfache Maschinen
+- die einfache Maschine: erleichtert die Arbeit, spart aber keine Energie [[ohne Beleg]]
+- die Rolle: einfache Maschine, mit der man Lasten nach oben zieht [[ohne Beleg]]
+- der Flaschenzug: Rolle und Flaschenzug: Lasten nach oben ziehen [[ohne Beleg]]
+- die schiefe Ebene: auch Rampe genannt; längerer Weg, weniger Kraft [[ohne Beleg]]
+- das Zahnrad: überträgt Drehbewegungen, zum Beispiel am Fahrrad [[gsm-2023-6 26–27]]
+- das Getriebe: Die Kinder erkunden Zahnrad und Getriebe am Fahrrad [[gsm-2023-6 26–27]]
+- das Kettengetriebe: Die Kinder erkunden es mit seiner Drehgeschwindigkeit, ausgehend vom Fahrradritzel [[gsm-2023-6 26–27]]
 
 ## Bücher und Medien
 - Die Sendung mit der Maus: Sachgeschichten zu Werkzeugen

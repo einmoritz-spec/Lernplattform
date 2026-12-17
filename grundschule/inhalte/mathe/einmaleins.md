@@ -133,14 +133,29 @@ Das Kind ist in der Lage, …
 - **Fordern:** „Finde alle Mal-Aufgaben mit dem Ergebnis 12! Zeichne passende Punktefelder! Warum kann es nicht noch mehr geben?“ [[pkarsv 55]]
 
 ## Wortschatz
-- Faktor: Zahl, die malgenommen wird
-- Produkt: Ergebnis einer Malaufgabe
-- Kernaufgabe: leichte Aufgabe (1 ·, 2 ·, 5 ·, 10 ·), von der man andere ableitet
-- Quadratzahlaufgabe: Aufgabe mit zwei gleichen Faktoren (4 · 4)
-- Einmaleinsreihe: alle Aufgaben mit demselben zweiten Faktor
-- Tauschaufgabe: gleiche Aufgabe mit vertauschten Faktoren
-- Nachbaraufgabe: ein Faktor ist um 1 größer oder kleiner (6 · 8 neben 5 · 8)
-- Vierer: Gruppe aus vier Dingen („3 Vierer“)
+### Multiplikation verstehen
+- die Multiplikation: Multiplikation ist das Operieren mit gleich großen Gruppen (3 Vierer); sie ist nicht nur die Verkürzung der wiederholten Addition [[pkarsv 44]]
+- der Faktor: Die Faktoren der Malaufgabe werden als Länge der Seiten eines Rechtecks interpretiert [[gsm-2023-2 16–17]]
+- das Produkt: Das Produkt ist der durch die Faktoren aufgespannte Flächeninhalt [[gsm-2023-2 16–17]]
+- die Gruppensprache: bedeutungsbezogene Sprache: 3 Vierer oder 3 Vierergruppen, und erst später 3 mal 4 [[pkarsv 44]]
+- der Vierer: 3 Vierer = 3 Vierergruppen [[pkarsv 44]]
+- das Wiederholen: Gruppen gleicher Größe werden zusammengefasst [[pkarsv 24]]
+- das Zusammenfassen: Anzahlen gleicher Größe werden gruppiert und deren Gesamtzahl ermittelt [[pkarsv 24]]
+- das Vergleichen: Zwischen Anzahlen oder Größen werden multiplikative Vergleiche hergestellt [[pkarsv 24]]
+- das Punktefeld: Multiplikationsaufgaben können mit Hilfe von Punktefeldern flächig dargestellt werden [[pkabk 4]]
+- das Rechteckmodell: Die Faktoren der Malaufgabe sind die Länge der Seiten eines Rechtecks, das Produkt ist der aufgespannte Flächeninhalt [[gsm-2023-2 16–17]]
+- der Abdeckwinkel: Am Hunderterfeld kann mit dem Abdeckwinkel das Kommutativgesetz „gesehen“ werden; durch mentales Verschieben lassen sich Malaufgaben mithilfe von Kernaufgaben lösen [[gsm-2023-2 4]]
+- das kleine Einmaleins: Mitte der Jahrgangsstufe 3 sollen alle Kinder die Aufgaben des kleinen Einmaleins automatisiert wiedergeben und deren Umkehrungen sicher ableiten können [[pkarsv 44]]
+### Aufgabenbeziehungen
+- die Kernaufgabe: Aufgaben, die sich die Lernenden vergleichsweise schnell merken können (1mal, 2mal, 10mal und 5mal); auch Königsaufgaben genannt [[pkarsv 44]]
+- die Quadratzahlaufgabe: z. B. 3 · 3 = 9, 6 · 6 = 36 oder 9 · 9 = 81; die können sich die Kinder in der Regel leicht merken [[pkarsv 44]]
+- die Tauschaufgabe: Erkennen in rechteckiger Anordnung: „Ich sehe 4 Fünfer.“ – „Ich sehe 5 Vierer.“ [[pkarsv 25]]
+- die Nachbaraufgabe: z. B. 5 · 8 bei 6 · 8 oder 8 · 8 bei 9 · 8 [[pkarsv 45]]
+- das Kommutativgesetz: 5 mal 4 ist dasselbe wie 4 mal 5 [[gsm-2023-2 4]]
+- das Distributivgesetz: Es gilt auch, wenn der zweite Faktor „zerlegt“ wird [[pka1x1 2]]
+- die Verdopplungsaufgabe: Aufgaben mit einem Faktor 2 stehen in einem direkten Zusammenhang mit den zugehörigen Verdopplungsaufgaben der Addition [[pkamkh 1]]
+- die Umkehraufgabe: Einsdurcheinsaufgaben als Umkehraufgaben zu den Einmaleinsaufgaben, z. B. 80 : 8 = 10, weil 10 · 8 = 80 [[pkarsv 47]]
+- die wiederholte Addition: z. B. 3 + 3 + 3 + 3 + 3 = 15 und 5 · 3 = 15 [[pkarsv 29]]
 
 ## Bücher und Medien
 - PIKAS-Unterrichtsseiten „Multiplikation verstehen“ (pikas.dzlm.de/node/1561) und „Sicher im 1·1“ (node/1588)

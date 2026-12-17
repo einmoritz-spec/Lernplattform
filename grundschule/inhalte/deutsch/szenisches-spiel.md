@@ -73,14 +73,27 @@ Die Commedia dell’Arte entstand im 16. Jahrhundert in Italien; ihre Einflüsse
 - **Mathe als Fremdsprache**: Die Förderung der mathematischen Ausdrucksfähigkeit im Anfangsunterricht ist nachhaltig gewinnbringend – nicht nur für den Erwerb inhaltsbezogener und prozessbezogener Kompetenzen der Mathematik, sondern auch für allgemeine Prozesse des Denkens und Verstehens. [[fm-2025-2 24–29]]
 
 ## Wortschatz
-- Rolle: Figur, die man spielt
-- Kulisse: Hintergrund auf der Bühne
-- Requisit: Gegenstand, der im Spiel benutzt wird
-- Regieanweisung: Hinweis, wie gespielt werden soll
-- Standbild: Eingefrorene Szene
-- Improvisation: Spiel ohne festen Text
-- Mimik: Gesichtsausdruck
-- Gestik: Bewegungen der Hände und Arme
+### Formen des Spiels
+- das szenische Spiel: sich in eine Rolle hineinversetzen und sie gestalten [[sks 14, 74, 78]]
+- die Bewährungssituation im Team: Möglichkeit für Kinder mit wenig sprachlichem Selbstvertrauen, z. B. im Theaterspiel [[sks 57]]
+- das Rollenspiel: bringt geübte Sprachformen in Gebrauch, z. B. Einkauf im Kaufladen [[sks 62–64, 73]]
+- die Pantomime: bekanntes, meist stark motivierendes Spielformat, um am Wortschatz oder Sprachverständnis zu arbeiten [[sks 62–64, 73]]
+- das Stegreifspiel: Improvisation; frei spielen [[ohne Beleg]]
+- das szenische Lesen: Kinder teilen in Gruppen Strophen, Verse oder Wörter untereinander auf, sprechen auch im Chor, wiederholen Teile, verabreden Lautstärke und Tempo und überlegen, wo sie im Raum stehen [[spin10 200]]
+- das Theaterstück: geprobtes Spiel mit Text, Kulisse und Requisiten [[ohne Beleg]]
+- die Commedia dell’Arte: entstand im 16. Jahrhundert in Italien; das Spiel basiert viel auf Bewegung und wenig Text [[gsm-2025-2 40]]
+- das Szenario: knapper Handlungsbogen der Commedia dell’Arte; alles andere wird frei und spontan gespielt [[gsm-2025-2 40]]
+### Darstellendes Spiel und szenische Interpretation
+- das darstellende Spiel: zielt auf eine Aufführung [[spin10 230]]
+- die szenische Interpretation: prozessorientiert; dient dem tieferen Verstehen eines Textes [[spin10 230]]
+- das Schattenspiel: Ein Kind bewegt die Figur, ein anderes spricht; es entlastet, verlangt aber Abstimmung [[spin10 230–231]]
+- das Standbild: Ein unsichtbarer Fotograf hat an einer Textstelle ein Foto gemacht, das stumm nachgestellt wird [[spin10 231–235]]
+- die Statue: abstrakter als das Standbild; zeigt zum Beispiel die Beziehungen der Figuren oder mehrere Seiten einer Figur [[spin10 231–235]]
+- das Rolleninterview: Eine Figur wird befragt, etwa auf dem „heißen Stuhl“ in der Mitte des Sitzkreises [[spin10 231–235]]
+- der innere Monolog: Nach einem Stopp-Ruf spricht die Figur aus, was sie denkt [[spin10 231–235]]
+- das Hilfs-Ich: andere treten hinter die Figur und sprechen ihre Gedanken, etwa Argumente für und gegen eine Entscheidung [[spin10 231–235]]
+- das fiktive Interview: Ein Schüler schlüpft in die Rolle einer dargestellten Person oder eines Tieres und wird von den Mitschülern interviewt (Heißer Stuhl) [[sks 76]]
+- das Storyboard: Zur Situation im Bild wird eine Bildgeschichte mit Vorher- und Nachherbildern erstellt [[sks 76]]
 
 ## Bücher und Medien
 - *Die Konferenz der Tiere* (Erich Kästner) – szenisch umsetzbar

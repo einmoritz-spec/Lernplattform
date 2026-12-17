@@ -68,12 +68,22 @@ Ein fertiges Programm mit einem eingebauten Fehler testen: Was passiert? Wo stec
 - **Fordern:** Variablen, Sensoren, eigene Spiele, Flussdiagramm vor dem Programmieren.
 
 ## Wortschatz
-- Programmierumgebung: Programm, in dem man programmiert
-- Block: grafischer Befehl
-- Minicomputer: kleiner programmierbarer Computer
-- Sensor: Fühler, der etwas misst (Licht, Bewegung)
-- Variable: Speicher für eine Zahl oder ein Wort
-- Simulator: Vorschau des Programms auf dem Bildschirm
+- die grafische Programmierumgebung: Befehle werden nicht getippt, sondern als farbige Blöcke wie Puzzleteile aneinandergesteckt [[ohne Beleg]]
+- der Block: farbiges Puzzleteil, das einen Befehl darstellt [[ohne Beleg]]
+- das Programm: wird am Tablet oder PC erstellt und dann auf den Minicomputer übertragen [[ohne Beleg]]
+- der Minicomputer: kleiner, programmierbarer Computer ohne Bildschirm (Mikrocontroller-Platine) [[ohne Beleg]]
+- der Calliope mini: Minicomputer, mit dem Thüringer Grundschullehrkräfte fortgebildet wurden [[ohne Beleg]]
+- das LED-Feld: Teil des Minicomputers [[ohne Beleg]]
+- der Sensor: Teil des Minicomputers, misst z. B. Licht, Temperatur oder Bewegung [[ohne Beleg]]
+- die Schleife: Wiederholung, z. B. dauerhaft Bild zeigen, warten, Bild löschen, warten [[ohne Beleg]]
+- die Bedingung: wenn …, dann …; z. B. wenn es dunkel ist, dann LED an, sonst aus [[ohne Beleg]]
+- die Variable: Wert, z. B. ein Zähler, der bei jedem Tastendruck um 1 erhöht wird [[ohne Beleg]]
+- das EVA-Prinzip: Eingabe, Verarbeitung, Ausgabe; z. B. beim Nachtlicht mit Sensor [[ohne Beleg]]
+- das Flussdiagramm: Plan des Ablaufs vor dem Programmieren [[ohne Beleg]]
+- der Simulator: Programme werden im Simulator oder auf dem Gerät getestet [[ohne Beleg]]
+- testen: ein Programm im Simulator oder auf dem Gerät ausprobieren [[ohne Beleg]]
+- der Fehler: gehört zur Arbeit; er wird gesucht und verbessert [[ohne Beleg]]
+- der Datenschutz: keine persönlichen Daten (Fotos, Namen, Adressen) in fremde Programme laden, Passwörter für sich behalten [[ohne Beleg]]
 
 ## Bücher und Medien
 - [Open Roberta Lab](https://lab.open-roberta.org) – Programmierumgebung im Browser (Fraunhofer IAIS)

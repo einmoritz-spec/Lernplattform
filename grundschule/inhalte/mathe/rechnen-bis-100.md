@@ -100,14 +100,24 @@ Bevor die Kinder den Rechenstrich als Lösungshilfe nutzen, sollten sie sich ohn
 - **Zahlraum anpassen:** Die Unterrichtsreihe kann mit angepasstem Zahlraum auch im 3. Schuljahr durchgeführt werden. [[pkahap 1]]
 
 ## Wortschatz
-- Rechenstrich: leerer Zahlenstrahl für Rechensprünge
-- schrittweise: eine Zahl zerlegen und in Schritten dazurechnen oder abziehen
-- stellenweise: Zehner und Einer getrennt rechnen
-- Hilfsaufgabe: leichtere Aufgabe, aus der man das Ergebnis ableitet
-- vereinfachen: beide Zahlen so verändern, dass die Aufgabe leichter wird
-- ergänzen: herausfinden, wie viel bis zu einer Zahl fehlt
-- Rechenweg: Weg, wie man zu einem Ergebnis kommt
-- überschlagen: Ergebnis grob schätzen
+### Rechenwege
+- schrittweise: Bei der Addition wird ein Summand (stellengerecht) zerlegt und schrittweise addiert, bei der Subtraktion wird der Subtrahend zerlegt und schrittweise abgezogen [[pkahah 1]]
+- stellenweise: Beide Summanden werden stellengerecht zerlegt und die identischen Stellenwerte miteinander addiert; die Teilergebnisse werden anschließend addiert [[pkahah 1]]
+- die Hilfsaufgabe: Das Ergebnis der leichter zu rechnenden Aufgabe wird im zweiten Schritt korrigiert [[pkahah 1]]
+- vereinfachen: Konstanzgesetze werden ausgenutzt, indem Summanden gegensinnig verändert werden (bei der Subtraktion Minuend und Subtrahend gleichsinnig) [[pkahah 1]]
+- ergänzen: Wenn Minuend und Subtrahend nah beieinander liegen, ist es einfacher, additiv zu rechnen [[pkahsh 1]]
+- der Rechenstrich: Im Gegensatz zum Zahlenstrahl keine festen Zahlenmarkierungen, sondern eine flexible Linie, auf der nur die für die Rechnung benötigten Schritte eingezeichnet werden [[gsm-2026-2 6–7]]
+- der Zahlenblick: Fähigkeit zu entscheiden, ob sich eine bestimmte Rechenstrategie für eine bestimmte Aufgabe mit bestimmten Zahlenwerten eignet; auch Aufgabenblick genannt [[pkarsv 42]]
+- der Aufgabenblick: Fähigkeit zu entscheiden, ob sich eine bestimmte Rechenstrategie für eine bestimmte Aufgabe eignet; es kommt nicht auf das Ausrechnen an, sondern auf die Aufgabenmerkmale [[pkarsv 42]]
+- die Hauptstrategie: Hauptstrategien, an denen sich die einzelnen halbschriftlichen Vorgehensweisen orientieren [[pkahah 1]]
+- das zählende Rechnen: Die Verfestigung über den Anfang des 2. Schuljahres hinaus ist eines der Hauptmerkmale von Kindern mit Schwierigkeiten; es erschwert das Erkennen von Zahlstrukturen [[pkarsv 40]]
+### Begriffe der Rechenarten
+- der Summand: Zahl, die addiert wird [[pkbbi2 1]]
+- die Differenz: Ergebnis der Subtraktion [[pkbbi2 3]]
+- der Minuend: Zahl, von der subtrahiert wird [[pkbbi2 3]]
+- der Subtrahend: Zahl, die abgezogen wird [[pkbbi2 4]]
+- der Stellenwert: Wert einer Stelle (Einer, Zehner, Hunderter) [[pkbsr 2]]
+- der Überschlag: Überschlagsrechnen gibt eine Vorstellung von der Größenordnung der Zahlen und hilft, das Ergebnis zu kontrollieren [[pkbpadd 1]]
 
 ## Bücher und Medien
 - PIKAS-Unterrichtsseiten „(Halbschriftliche) Addition“ (pikas.dzlm.de/node/1559) und „(Halbschriftliche) Subtraktion“ (node/1560)

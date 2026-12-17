@@ -82,9 +82,27 @@ Bei der Montage orientieren sich die Kinder an einem Modell oder an einer bildli
 - **Fordern:** eigene stabile Konstruktion entwerfen und skizzieren, bewegliche Teile kontern (Klapphocker).
 
 ## Wortschatz
-- Modell: verkleinerte, vereinfachte Nachbildung
-- Strebe: schräges, stabilisierendes Bauteil
-- Einlochverschraubung: beweglich (Gelenk)
-- Zweilochverschraubung: starr
-- kontern: Mutter mit zweiter Mutter sichern
-- Schraubenschlüssel, Schraubendreher: Montagewerkzeuge
+### Bau- und Tragwerke
+- das Bauwerk: auch Tragwerk; die Kinder untersuchen, wie Konstruktionen beschaffen sein müssen, um stabil zu sein [[swk 15]]
+- das Fachwerkhaus: Beispiel, an dem die Begriffe Träger, Ständer und Strebe erläutert werden [[swk 16]]
+- der Träger: Teil des Fachwerkhauses; wird mit dem Ständer durch mindestens eine Strebe zu einer stabilen Konstruktion [[swk 16]]
+- der Ständer: Teil des Fachwerkhauses; wird mit dem Träger durch mindestens eine Strebe zu einer stabilen Konstruktion [[swk 16]]
+- die Strebe: stabilisiert die Viereckskonstruktion; sie ist wie die Dreieckskonstruktion ein wesentliches Merkmal stabiler Konstruktionen [[lpwe26 16]]
+- die Konstruktion: Lösung eines technischen Problems durch Entwerfen, Realisieren und Optimieren; Ergebnis ist ein funktionsfähiges Modell [[swk 5]]
+- die technische Erkundung: ein Erkundungsobjekt (Maschine, Anlage, Bauwerk, technisches Denkmal) wird genau beobachtet und zielgerichtet analysiert [[swk 6]]
+- das Modell: im Modell gestaltetes technisches Objekt, z. B. Leiter, Brücke oder Baugerüst [[lpwe10 18]]
+- das Realobjekt: das wirkliche technische Objekt, dessen Zweck und Einsatzmöglichkeiten die Kinder beschreiben [[lpwe10 18]]
+- der Modellbaukasten: seine Teile werden entsprechend ihrer Funktion verwendet [[lpwe10 18]]
+- die Stabilität: Anforderung an ein Modell; es wird durch Belastung getestet [[lpwe10 19]]
+### Verbindungen und Werkzeug
+- das Dreieck: wird montiert und auf Stabilität getestet [[lpwe26 16]]
+- das Viereck: wird montiert, auf Stabilität getestet und mit einer Strebe stabilisiert [[lpwe26 16]]
+- die Einlochverschraubung: Zwei Bauteile werden mit einer Schraube verbunden [[lpwe10 19]]
+- die Zweilochverschraubung: Zwei Bauteile überlappen sich und sind mit zwei Schrauben verbunden; die Verbindung ist starr [[ohne Beleg]]
+- die Platte: Platten unterschiedlicher Form stabilisieren ein Modell zusätzlich [[ohne Beleg]]
+- die Gelenkverbindung: starre oder bewegliche Verbindung durch Schrauben und Kontern [[lpwe26 17]]
+- die Kontermutter: sichert eine bewegliche Gelenkverbindung [[lpwe10 18]]
+- kontern: Eine bewegliche Gelenkverbindung wird durch eine Kontermutter gesichert [[lpwe26 17]]
+- der Schraubendreher: passend zur Schraube wählen; beim Ansetzen gleichmäßig nach unten drücken und drehen [[lihhwz 7]]
+- der Schraubenschlüssel: auch Maulschlüssel; hält oder dreht die Mutter [[ohne Beleg]]
+- die Montagefolge: Reihenfolge der Montage, an die sich die Kinder nach Modell oder Abbildung halten [[lpwe26 17]]

@@ -87,12 +87,22 @@ Egal ob als Nutzgarten oder doch lieber als Ruheoase – rund 35 Millionen Mensc
 - **Hinweis:** Nicht alle Kinder haben einen Garten. Fehlt ein eigener Garten, wird die Fensterbank, der Balkon oder sogar der öffentliche Raum genutzt. [[lkb 163]]
 
 ## Wortschatz
-- Schulgarten: Garten oder naturnahes Gelände der Schule
-- Arbeitsgarten: Garten mit eigenen Beeten der Schüler
-- Ertragsgarten: Garten, dessen Ernte genutzt wird
-- Lehrgarten: Garten zum Lernen über Pflanzen
-- Schulbiotop: von Menschen angelegter Lebensraum auf dem Schulgelände
-- Wildnis: Fläche, auf der alles wachsen darf
-- Gemeinschaftsbeet: Beet, das alle Kinder pflegen
-- Parzelle: abgeteiltes Stück Land
-- Sukzession: Veränderung einer Fläche, die sich selbst überlassen wird
+### Arten von Schulgärten
+- der Schulgarten: im Buch auch das naturnah gestaltete Schulgelände, das vor allem Schüler absichtsvoll mitgestalten und nutzen; im engeren Sinn ein abgegrenzter Bereich, in dem Schüler gärtnern [[lkb 11]]
+- der Arbeitsgarten: Schüler bearbeiten Beete und kultivieren Nutz- oder Zierpflanzen; der Fokus liegt auf Wissen, Fähigkeiten, Fertigkeiten, Einstellungen und Werten rund ums Gärtnern [[lkb 15]]
+- der Ertragsgarten: Gartenprodukte werden direkt in der Schulküche verarbeitet oder in der Schulmensa serviert [[lkb 16–17]]
+- der Lehrgarten: Pflanzen und viele Tiere können in ihrer Originalität und Unversehrtheit mit allen Sinnen erfahren werden; zeigt z. B. Giftpflanzen, Arzneipflanzen und nachwachsende Rohstoffe [[lkb 14]]
+- der Liefergarten: Anschaulicher Unterricht braucht echte Pflanzen und Tiere; im letzten Viertel des 19. Jahrhunderts die wichtigste Aufgabe des Schulgartens [[lkb 14]]
+- der Zentralschulgarten: an einigen städtischen Schulen, z. B. in Berlin, weil der Platz auf dem Schulgelände oft nur für den Pausenhof reicht [[lkb 11]]
+- der Erholungsraum: Ein Garten zur Erholung neben dem Schulgebäude forderte schon Comenius 1657; mit lauschigen Winkeln und Sitzplätzen [[lkb 14]]
+- der Erfahrungsraum: Lernen gründet auf Erfahrungen; Kinder haben immer weniger Gelegenheit zu authentischen Naturerfahrungen [[lkb 14]]
+- das Schulbiotop: Typisch sind Schulteiche, Kräuterspiralen, Insektenhotels, Wildwiesen, Hecken, begrünte Wände, Gartenarchen und Totholzstapel [[lkb 18]]
+- die Schulgartenbewegung: „Erste Schulgartenbewegung“ im letzten Viertel des 19. Jahrhunderts bis zum Ersten Weltkrieg; „Dritte Schulgartenbewegung“ zu Beginn der 1980er Jahre [[lkb 14, 18]]
+- die Arbeitsschulbewegung: Lernen durch Tätigsein; mit ihr entstand der Arbeitsgarten [[lkb 16]]
+- das Gemeinschaftsbeet: Ausdauernde Pflanzen kommen auf Gemeinschaftsbeete, bei deren Pflege jedes Kind mithilft [[lkb 16]]
+- das Beet: Die Schüler haben eigene Beete, allein oder in Kleingruppen [[lkb 16]]
+- die Schülerfirma: trifft die ökonomischen Entscheidungen, Wirtschaftslehre, Mathematik und Technik erhalten Möglichkeiten zu handlungsorientiertem Unterricht [[lkb 16–17]]
+### Drei Bereiche
+- die Stadtnatur: Gebäude, Technik, Bodenversiegelung und Beton dominieren; Aufforderung „Tu was!“ [[lkb 12]]
+- die Kulturlandschaft: intensiv und extensiv genutzte Flächen; Aufforderung „Pflege!“ [[lkb 12]]
+- die Wildnis: Aufforderung „Tu nichts!“; jeder Aufwuchs wird geduldet, kein Tier wird verfolgt [[lkb 12]]

@@ -76,10 +76,22 @@ Er drückt **Verwunderung und Bewunderung** aus und endet **immer mit Ausrufezei
 - **Hinweis:** Auf Betonung achten, besonders bei Kindern mit anderer Erstsprache.
 
 ## Wortschatz
-- Aussagesatz: Satz, der etwas mitteilt
-- Fragesatz: Satz, der etwas wissen will
-- Aufforderungssatz: Satz, der etwas verlangt
-- Intonation: Satzmelodie
+### Satzarten
+- die Satzart: Es gibt vier; sie sind unterschiedlich aufgebaut, haben verschiedene Satzschlusszeichen und drücken verschiedene Absichten aus [[gsg 106]]
+- das Satzschlusszeichen: Zeichen am Satzende; Punkt, Fragezeichen oder Ausrufezeichen [[gsg 106]]
+- der Aussagesatz: Satz, mit dem etwas ausgesagt, mitgeteilt oder festgestellt wird; endet mit einem Punkt [[gsg 107]]
+- der Fragesatz: Satz, mit dem man etwas erfragen kann, was man noch nicht weiß; endet mit einem Fragezeichen [[gsg 108]]
+- der Aufforderungssatz: Satz, der Personen direkt anspricht und Befehle, Aufforderungen oder Wünsche ausdrückt; endet mit einem Punkt oder, wenn man es sehr bestimmt sagen will, mit einem Ausrufezeichen [[gsg 112]]
+- der Ausrufesatz: Satz, der Verwunderung und Bewunderung ausdrückt; endet immer mit einem Ausrufezeichen [[gsg 113]]
+### Fragen
+- die Entscheidungsfrage: Frage, auf die man mit ja, nein oder nie antwortet; die konjugierte Verbform steht meistens an erster Stelle [[gsg 108]]
+- die Ergänzungsfrage: wird durch ein Fragewort eingeleitet; die konjugierte Verbform steht meistens direkt hinter dem Fragewort [[gsg 109]]
+- das Fragewort: leitet eine Ergänzungsfrage ein [[gsg 109]]
+- das Fragepronomen: wer (Person) und was (Sache) stehen als Stellvertreter eines Nomens und werden dekliniert [[gsg 110]]
+### Satzbau und Stimme
+- die konjugierte Verbform: steht im Aussagesatz an zweiter Stelle [[gsg 107]]
+- die Befehlsform: Im Aufforderungssatz steht das Verb meist in der Befehlsform am Satzanfang [[gsg 112]]
+- die Stimme: Am Ende eines Aussagesatzes senkt sie sich, am Ende eines Fragesatzes hebt sie sich [[gsg 107, 109]]
 
 ## Bücher und Medien
 - ANTON-App: Satzarten

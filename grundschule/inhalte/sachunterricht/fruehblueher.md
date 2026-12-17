@@ -83,12 +83,27 @@ Eine Tulpen- oder Narzissenzwiebel aufschneiden (Erwachsener): Man sieht die kle
 - **Sicherheit:** Giftigkeit besprechen, nach Kontakt Hände waschen, nichts in den Mund nehmen.
 
 ## Wortschatz
-- Frühblüher: Pflanze, die sehr früh im Jahr blüht
-- Zwiebel: Speicherorgan aus fleischigen Blättern
-- Knolle: Verdickter Pflanzenteil als Vorrat
-- geschützt: darf nicht gepflückt werden
-- einziehen: Oberirdische Teile sterben ab
-- giftig: Schädlich beim Verzehr
+### Frühblüher und ihre Speicherorgane
+- der Frühblüher: Pflanze, die im zeitigen Frühjahr schon aus der Erde sprießt [[bgbm 5]]
+- mehrjährig: Pflanzen, die im Vorjahr Reservestoffe aufgebaut haben; nur sie können gleich nach dem Winter blühen [[bgbm 5]]
+- der Reservestoff: im Vorjahr aufgebauter Vorrat, aus dem die Pflanze in kürzester Zeit bis zur Blüte wächst [[bgbm 5]]
+- das Speicherorgan: unterirdisches Organ, das Energie speichert und für den Frühling bereithält [[bgbm 5]]
+- die Zwiebel: Speicherorgan aus fleischigen, unterirdischen Blättern (Schneeglöckchen, Tulpe, Narzisse) [[bgbm 6]]
+- die Zwiebelschuppe: fleischiges, unterirdisches Blatt der Zwiebel, die einander überlappen [[bgbm 6]]
+- die Zwiebelscheibe: gestauchte, flache Sprossachse, aus der auch die Wurzeln entspringen [[bgbm 6]]
+- die Sprossknospe: sitzt im Zentrum der Zwiebelscheibe; aus ihr wachsen Laubblätter und Blüten [[bgbm 6]]
+- die Knolle: unterirdischer, verdickter Spross (Krokus, Scharbockskraut) [[bgbm 6]]
+- der Erdspross: waagerecht in der Erde wachsende Sprossachse, auch Rhizom oder Wurzelstock genannt [[bgbm 6]]
+- das Rhizom: anderes Wort für Erdspross (Buschwindröschen, Maiglöckchen) [[bgbm 6]]
+- schrumpfen: Mutterzwiebel, -knolle oder Muttererdspross werden kleiner, weil die Pflanze die Nährstoffe verbraucht [[bgbm 6]]
+- einziehen: Im Sommer geht die Pflanze wieder in ihr Speicherorgan zurück; vorher werden neue Vorratsspeicher angelegt [[bgbm 6]]
+- die vegetative Vermehrung: Vermehrung über die Überdauerungsorgane [[bgbm 6]]
+### Warum und wann sie blühen
+- der Laubwald: Lebensraum vieler Frühblüher; im frühen Frühjahr gelangt viel Licht auf den Waldboden [[bgbm 6]]
+- der Bestäuber: Tier, um das die Frühblüher konkurrieren [[bgbm 7]]
+- die Konkurrenz: Wettbewerb um Licht, Nährstoffe, Wasser und Bestäuber [[bgbm 7]]
+- die Blütezeit: hängt von Witterung, Temperatur und Sonneneinstrahlung ab [[bgbm 1]]
+- besonders geschützt: Märzenbecher und Leberblümchen dürfen wild lebend nicht gepflückt oder ausgegraben werden [[bnatsg44 1]]
 
 ## Bücher und Medien
 - *Was blüht denn da?* (Kosmos) – Bestimmungsbuch

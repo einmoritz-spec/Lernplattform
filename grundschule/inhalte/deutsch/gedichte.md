@@ -148,11 +148,45 @@ Das **Auswendiglernen** von Gedichten war lange eine zentrale Lernform und ist s
 - **Hinweis:** Auswendiglernen ohne Zwang; Alternative: Gedicht vorlesen.
 
 ## Wortschatz
-- Vers: Zeile in einem Gedicht
-- Strophe: Abschnitt aus mehreren Versen
-- Reim: gleicher Klang am Wortende
-- Reimschema: Reihenfolge der Reime
-- Rhythmus: Wechsel von betonten und unbetonten Silben
+### Gedichtbau
+- das Gedicht: Sprache in verdichteter Form; spielt mit Rhythmus, Reim, Klang und Bildern und ist meist kurz [[ohne Beleg]]
+- die Lyrik: Gedichte; Kinder erleben sie über Hören, Sprechen, Bewegen und Auswendiglernen [[ohne Beleg]]
+- der Vers: Zeile [[ohne Beleg]]
+- die Strophe: Gruppe von Versen (Abschnitt) [[ohne Beleg]]
+- der Reim: gleicher Klang ab dem letzten betonten Vokal (Haus – Maus) [[ohne Beleg]]
+- das Reimschema: Paarreim aabb, Kreuzreim abab, umarmender Reim abba [[ohne Beleg]]
+- der Paarreim: Reimschema aabb [[ohne Beleg]]
+- der Kreuzreim: Reimschema abab [[ohne Beleg]]
+- der umarmende Reim: Reimschema abba [[ohne Beleg]]
+- der Rhythmus: Wechsel von betonten und unbetonten Silben [[ohne Beleg]]
+- das lyrische Ich: die Stimme, die im Gedicht spricht (Klasse 3/4) [[ohne Beleg]]
+- das sprachliche Bild: Vergleiche (wie), Wiederholungen, Metapher als Ausblick [[ohne Beleg]]
+- die Prosodie: Rhythmus und Klangmelodie der Sprache, die Kinder schon im letzten Viertel der Schwangerschaft wahrnehmen [[gd-76 8]]
+- die Alliteration: Gleichklang, der an die frühe Sensibilität für den Klang anknüpft [[gd-76 8]]
+- die Lautmalerei: knüpft an die frühe Sensibilität für den Klang an [[gd-76 8]]
+### Formen
+- das Sprachspiel: Sprache wird experimentell und abweichend vom normalen Gebrauch verwendet – aber nicht regellos; seit den 1970er-Jahren eine eigene Untergattung der Kinderlyrik [[reger00 80–81]]
+- das Lautgedicht: Gedicht, das ausschließlich aus Lauten besteht [[gd-76 36–38]]
+- der Zungenbrecher: Sprachspiel auf der phonetischen Ebene [[reger00 90–98]]
+- der Schüttelreim: Sprachspiel auf der phonetischen Ebene [[reger00 90–98]]
+- der Limerick: Sprachspiel auf der phonetischen Ebene [[reger00 90–98]]
+- das Typogramm: Buchstabenbild; Spielart auf der grafischen Ebene [[reger00 82–90]]
+- das Anagramm: Spielart auf der grafischen Ebene, z. B. Lied – Leid [[reger00 82–90]]
+- das Palindrom: Spielart auf der grafischen Ebene, z. B. Anna [[reger00 82–90]]
+- das Rätsel: Spielart auf der semantischen Ebene [[reger00 98–107]]
+- das Lügengedicht: Spielart auf der semantischen Ebene [[reger00 98–107]]
+- die Parodie: Spielart auf der stilistischen Ebene, z. B. auf Werbung (ab Klasse 4) [[reger00 107–111]]
+- die konkrete Poesie: macht Sprache selbst zum Gegenstand des Gedichtes, indem Wörter und Laute in eine bestimmte Form gebracht werden; die grafische oder akustische Darbietung der Wörter verdeutlicht deren Semantik [[gsm-2021-4 20]]
+- die Ballade: volkstümliche Erzählung in Liedform, die in der Tradition des Heldenliedes steht und der Unterhaltung, Information und moralischen Belehrung dient [[gsm-2021-4 26]]
+- das Lyrik-Bilderbuch: Bilderbuch, das einem einzigen Gedicht gewidmet ist; das Bild wird zur Deutung [[zoehrer21 19–22]]
+- der Abzählreim: liefert Kindern schon im Kleinkindalter spielerische Zugänge zu Lyrik [[gsm-2021-4 32]]
+- das Fingerspiel: liefert Kindern schon im Kleinkindalter spielerische Zugänge zu Lyrik [[gsm-2021-4 32]]
+### Vortragen
+- das Auswendiglernen: geht leichter in kleinen Schritten (strophenweise) und mit Hilfen: Bilder malen, Gesten, mit Bewegung sprechen [[ohne Beleg]]
+- der Gedichtvortrag: mit Betonung, Pausen, Lautstärke und Tempo [[ohne Beleg]]
+- das Chorsprechen: Die Strophen werden von der Gruppe chorisch oder von einem Kind solistisch vorgetragen; betontes Sprechen gelingt besser, wenn man nur sich selbst hört [[gd-76 32–35]]
+- der Souffleur: ein Kind, das Vortragenden die Angst nimmt, stecken zu bleiben [[spin10 199]]
+- das szenische Lesen: Kinder teilen in Gruppen Strophen, Verse oder Wörter untereinander auf, sprechen auch im Chor, wiederholen Teile, verabreden Lautstärke und Tempo und überlegen, wo sie im Raum stehen [[spin10 200]]
 
 ## Bücher und Medien
 - *Überall und neben dir* (Hrsg. Hans-Joachim Gelberg)

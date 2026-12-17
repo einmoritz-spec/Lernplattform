@@ -105,14 +105,25 @@ Das Domino „Längen“ übt 1 mm, 1 cm, 1 m, 1 km und die Wörter **die Länge
 - **Fordern:** Umrechnen mit Komma, Kartenmaßstäbe, „Kann das stimmen?“-Aufgaben mit Begründung.
 
 ## Wortschatz
-- messen: mit einer Einheit vergleichen
-- Millimeter (mm), Zentimeter (cm), Meter (m), Kilometer (km): Längeneinheiten
-- die Länge, die Breite
-- länger als, gleich lang, kürzer als: Vergleichswörter
-- schätzen: ungefähr angeben, ohne zu messen
-- Spanne: Abstand zwischen gespreiztem Daumen und kleinem Finger
-- Maßzahl und Maßeinheit: 2 m – 2 ist die Maßzahl, m die Maßeinheit
-- Stützpunktvorstellung: gedankliches Bild für eine Größe (Tür ≈ 2 m)
+### Messen und Größen
+- messen: festzustellen, wie oft ein Repräsentant einer als Einheit dienenden Größe in einem Repräsentanten einer anderen Größe gleicher Art enthalten ist; Messen ist nicht mit Zählen gleichzusetzen [[pkemila2 1]]
+- die Maßeinheit: eine vorher festgelegte Länge, die in die zu messende Länge hineinpasst [[pkemila2 1]]
+- die Maßzahl: gibt an, wie häufig die Maßeinheit in die zu messende Länge hineinpasst [[pkemila2 1]]
+- der Repräsentant: Körpermaße wie Fingerbreite, Handbreite oder Fingerspanne sowie ein großer Schritt dienen als Repräsentanten für 1 cm, 10 cm und 1 m [[pkemila4 1]]
+- die Stützpunktvorstellung: realistische, alltagstaugliche Vorstellung zu Größen und Größenbegriffen; gedankliche Bilder, die ihren Ursprung in konkreten Messerfahrungen haben [[pkemila4 1]]
+- schätzen: das Ermitteln einer ungefähren Größenangabe durch gedankliches Vergleichen mit eingeprägten Repräsentanten als Stützpunkten – anders als beim Raten [[pkepkmk 1]]
+### Einheiten und Umwandeln
+- der Meter (m): 1 m ist genauso lang wie 10 dm und 100 cm und 1000 mm [[pkemila5 1]]
+- der Dezimeter (dm): Dezi steht für Zehntel [[pkemila5 1]]
+- der Zentimeter (cm): Zenti steht für Hundertstel [[pkemila5 1]]
+- der Millimeter (mm): Milli steht für Tausendstel [[pkemila5 1]]
+- der Kilometer (km): Kilo steht für Tausend [[pkemila5 1]]
+- umwandeln: Die Maßeinheit und die Maßzahl werden in Relation zueinander so verändert, dass die Größe als solche konstant bleibt, z. B. 2 m in 200 cm oder 20 dm [[pkemila5 1]]
+- die Umrechnungszahl: 10, 100, 1000 usw.; damit wird mit einer Umrechnungsoperation (Multiplikation bzw. Division) umgewandelt [[pkemila5 1]]
+- die Stellenwerttafel: Größenangaben werden eingetragen, daraus kann die Ergebnismaßzahl abgelesen werden [[pkemila5 1]]
+- länger als: Vergleichswort des Dominos „Längen“ („… länger als …“) [[pkddomlaengen 1–2]]
+- gleich lang: Vergleichswort des Dominos „Längen“ („… gleich lang …“) [[pkddomlaengen 1–2]]
+- kürzer als: Vergleichswort des Dominos „Längen“ („… kürzer als …“) [[pkddomlaengen 1–2]]
 
 ## Bücher und Medien
 - PIKAS: „Messen“ und Mathebriefkasten (pikas.dzlm.de)

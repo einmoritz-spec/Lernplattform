@@ -74,10 +74,17 @@ Die Lehrkraft führt eine Anleitung „Butterbrot schmieren“ wörtlich aus (Me
 - **Fordern:** Schleifen und Bedingungen, eigene Befehle erfinden, Hindernisse auf dem Raster.
 
 ## Wortschatz
-- Algorithmus: genaue Handlungsanleitung
-- Befehl: einzelne Anweisung
-- Schleife: Wiederholung von Befehlen
-- Bedingung: wenn-dann-Regel
-- EVA-Prinzip: Eingabe, Verarbeitung, Ausgabe
-- Flussdiagramm: Zeichnung eines Ablaufs
-- Fehler suchen (debuggen): ein Programm verbessern
+- der Algorithmus: genaue Schritt-für-Schritt-Anleitung, mit der man eine Aufgabe löst, z. B. ein Rezept oder eine Bauanleitung [[ohne Beleg]]
+- das Programm: ein Algorithmus in einer Sprache, die ein Gerät versteht [[ohne Beleg]]
+- der Roboter: führt Befehle genau so aus, wie sie dastehen [[ohne Beleg]]
+- der Bodenroboter: programmierbarer Roboter, dessen Tasten die Befehle speichern [[ohne Beleg]]
+- der Befehl: auch Anweisung; ein einzelner Schritt, z. B. „Gehe 1 vorwärts“ [[ohne Beleg]]
+- die Sequenz: Befehle, die nacheinander ausgeführt werden [[ohne Beleg]]
+- die Schleife: auch Wiederholung; Befehle werden mehrmals ausgeführt [[ohne Beleg]]
+- die Bedingung: auch wenn-dann; Befehle werden nur unter einer Bedingung ausgeführt [[ohne Beleg]]
+- das EVA-Prinzip: Jedes digitale Gerät arbeitet nach Eingabe, Verarbeitung, Ausgabe [[ohne Beleg]]
+- die Eingabe: Tastendruck, Sensor, Mikrofon oder Kamera [[ohne Beleg]]
+- die Verarbeitung: das Programm entscheidet, was passiert [[ohne Beleg]]
+- die Ausgabe: Bildschirm, Lautsprecher, Lampe oder Motor [[ohne Beleg]]
+- das Flussdiagramm: zeigt einen Ablauf mit Symbolen: Start/Ende, Tätigkeit, Frage und Pfeile [[ohne Beleg]]
+- der Fehler: wird gesucht und korrigiert, wenn das Ziel nicht stimmt [[ohne Beleg]]

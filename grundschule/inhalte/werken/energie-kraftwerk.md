@@ -71,10 +71,37 @@ Die Handreichung verknüpft die Lernbereiche „Nutzen von elektrischem Strom“
 - **Fordern:** Präsentation über eine Kraftwerksart (MB), Stromzähler zu Hause eine Woche ablesen.
 
 ## Wortschatz
-- Energieträger: Stoff oder Quelle, aus der Energie gewonnen wird
-- erneuerbar: wird immer wieder neu zur Verfügung gestellt
-- Kraftwerk: Anlage zur Stromerzeugung
-- Generator: Maschine, die aus Drehung Strom macht
-- Umspannwerk, Trafostation: verändern die Spannung
-- Wasserrad: Rad, das die Kraft des Wassers nutzt
-- Stand-by: Bereitschaftsbetrieb, Gerät ist nicht ganz aus
+### Energiequellen
+- der Energieträger: dient zur Stromerzeugung; es gibt fossile Energieträger und erneuerbare Energien [[ubaee 1]]
+- die erneuerbare Energie: steht immer wieder zur Verfügung und verursacht beim Betrieb kaum Kohlendioxid; Beispiele sind Sonne, Wind, Wasser, Biomasse und Erdwärme [[ubaee 1]]
+- fossil: Energieträger wie Braunkohle, Steinkohle, Erdgas und Erdöl; sie sind vor Millionen Jahren entstanden und gehen zur Neige [[ubaee 1]]
+- das Kohlendioxid: wird beim Verbrennen fossiler Energieträger frei und erwärmt das Klima [[ubaee 1]]
+- die Photovoltaik: Nutzung von Sonnenlicht als erneuerbare Energiequelle [[swk 21]]
+- die Solarthermie: Nutzung von Sonnenwärme als erneuerbare Energiequelle [[swk 21]]
+- die Wasserkraft: erneuerbare Energiequelle [[swk 21]]
+- die Windkraft: erneuerbare Energiequelle [[swk 21]]
+- die Biomasse: erneuerbare Energiequelle, z. B. Holz und Biogas [[swk 21]]
+### Wasserkraftanlage
+- das Wasserrad: ermöglicht die Nutzung der Wasserkraft [[swk 26]]
+- die Welle: Bauteil der Wasserkraftanlage (Wasserrad – Welle – Reduzierhülse – Generator – Litze – LED) [[swk 26]]
+- die Reduzierhülse: Bauteil der Wasserkraftanlage (Wasserrad – Welle – Reduzierhülse – Generator – Litze – LED) [[swk 26]]
+- der Generator: In der Wasserkraftanlage wird ein Motor als Generator verwendet [[swk 26]]
+- die Litze: Bauteil der Wasserkraftanlage (Wasserrad – Welle – Reduzierhülse – Generator – Litze – LED) [[swk 26]]
+- die LED: Statt der LED (5 mm, Low-Current 2 mA) kann ein Messgerät angeschlossen werden [[swk 26]]
+- der Stromkreis: durch ihn wird die erzeugte mechanische Energie in elektrische Energie umgewandelt und sichtbar gemacht [[swk 21]]
+- der Schaltplan: wird beim Planen der Wasserkraftanlage angefertigt [[swk 24]]
+- die Schülerstromversorgung: Beim Umgang mit elektrischem Strom wird ausschließlich sie genutzt [[swk 20]]
+### Kraftwerk und Stromnetz
+- die Turbine: wird im Kohle- oder Gaskraftwerk vom Dampf, im Wasserkraftwerk vom fließenden Wasser angetrieben [[ohne Beleg]]
+- das Windrad: seine Rotorblätter drehen den Generator [[ohne Beleg]]
+- die Solarzelle: wandelt Sonnenlicht direkt in Strom um [[ohne Beleg]]
+- das Übertragungsnetz: transportiert den Strom mit Höchstspannung [[bmwenetz 1]]
+- die Höchstspannung: Spannung im Übertragungsnetz, 220 oder 380 Kilovolt [[bmwenetz 1]]
+- das Umspannwerk: dort gelangt der Strom aus dem Übertragungsnetz in die Verteilnetze [[bmwenetz 1]]
+- das Niederspannungsnetz: dient der Feinverteilung (230 V oder 400 V); die privaten Haushalte sind daran angeschlossen [[bmwenetz 1]]
+### Gefahren und Strom sparen
+- die Netzspannung: Wechselspannung von 230 Volt; sie kann tödlich sein [[suvast 1]]
+- die Oberleitung: Bahn-Oberleitungen führen 15.000 Volt, der Strom kann schon in 1,5 Metern Abstand überspringen [[dbstrom 1]]
+- der Hochspannungsmast: auf ihn zu steigen ist lebensgefährlich [[dbsich 1]]
+- das Stand-by: Geräte ganz ausschalten statt Stand-by, z. B. mit einer schaltbaren Steckerleiste [[ohne Beleg]]
+- die LED-Lampe: braucht nur einen Bruchteil des Stroms einer Glühlampe [[ohne Beleg]]

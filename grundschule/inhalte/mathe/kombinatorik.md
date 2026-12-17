@@ -116,10 +116,17 @@ Die gefundenen Kombinationsmöglichkeiten für die Summe zweier Würfelzahlen we
 - **Fordern:** Freunde selbst erfinden, Aufgaben variieren (mehr Farben, mehr Etagen), Vollständigkeit begründen, Wahrscheinlichkeit aus Kombinationen. Statt eines dreistelligen einen vierstelligen Code verwenden; Gruppengespräch: „Wie verändert sich dein Baumdiagramm, wenn eine Zahl hinzukommt?“ [[gsm-2022-5 35]]
 
 ## Wortschatz
-- Möglichkeit, Kombination: Zusammenstellung
-- systematisch: geordnet, Schritt für Schritt
-- Baumdiagramm: verzweigte Zeichnung, die alle Möglichkeiten zeigt
-- Reihenfolge: welches zuerst, welches danach
+- die Kombinatorik: Die Kinder können dadurch das systematische Ermitteln von Anzahlen erlernen [[pkdwdhw 1]]
+- die Möglichkeit: Ziel ist es, die Anzahl aller Möglichkeiten zu ermitteln; diese müssen erst aus den einzelnen Elementen erstellt werden [[pkdfm16 24]]
+- die Vollständigkeit: Wichtig ist, die Vollständigkeit der Lösungen begründen zu können [[pkdfm16 24]]
+- die Dopplung: Dopplungen bzw. Mehrfachzählungen müssen ausgeschlossen werden [[pkdfm16 24]]
+- das Baumdiagramm: abstrakte Form zur Darstellung der Variation; strukturierte Lösungshilfe, die auch zum Berechnen von Wahrscheinlichkeiten bei mehrstufigen Vorgängen geeignet ist [[gsm-2022-5 13]]
+- das Anordnungsproblem: kombinatorisches Problem, bei dem die Reihenfolge wichtig ist [[pkdfm16 28]]
+- das Auswahlproblem: kombinatorisches Problem, bei dem die Reihenfolge nicht wichtig ist [[pkdfm16 28]]
+- die Permutation: ohne Wiederholung darf jedes Element nur einmal verwendet werden, mit Wiederholung darf ein Element mehrfach verwendet werden [[pkdfm16 28]]
+- die Variation: ohne oder mit Wiederholung; nicht jedes Element wird verwendet [[pkdfm16 28]]
+- die Tachometer-Strategie: Der Basisstein wird so lange beibehalten, bis alle Lösungen mit diesem Basisstein gefunden wurden [[gsm-2022-5 3]]
+- das algorithmische Verfahren: Der unterste Stein wird immer weggenommen und oben auf den Turm gesetzt, so lange, bis eine Dopplung entsteht [[gsm-2022-5 4]]
 
 ## Bücher und Medien
 - PIKAS: „Kombinatorik“ mit Pikos Geburtstagsmaterial (pikas.dzlm.de)

@@ -136,14 +136,28 @@ Die **Buchpräsentation** ist vor allem in unteren Klassen verbreitet. Sie zielt
 - **Hinweis:** Auch Comics, Sachbücher und Zeitschriften sind „richtiges Lesen“.
 
 ## Wortschatz
-- Ganzschrift: ganzes Buch statt Auszug
-- Hauptfigur: wichtigste Person der Geschichte
-- Klappentext: kurzer Text auf dem Buchrücken
-- Lesetagebuch: Heft mit Notizen zum Buch
-- Illustrator: Person, die Bilder zeichnet
-- Bilderbuch: Buch, in dem Bilder und Text zusammen erzählen
-- Sachbilderbuch: Bilderbuch, das Wissen zeigt, z. B. über Tiere oder Technik
-- Bibliothek: Sammlung von Büchern
+### Literarisches Lernen
+- die Ganzschrift: gemeinsame Lektüre eines Kinderbuchs; Kern literarischen Lernens [[ohne Beleg]]
+- die Kinderliteratur: umfasst Bilderbücher, Erstlesebücher, Kinderromane, Sachbücher, Comics, Lyrik, Hörbücher [[ohne Beleg]]
+- die Lesebiografie: Ziel ist neben der Lesefreude der Aufbau einer eigenen Lesebiografie [[ohne Beleg]]
+- die Figurenkonstellation: Figuren beschreiben: Aussehen, Eigenschaften, Gefühle, Beziehungen [[ohne Beleg]]
+- die Empathie: die Perspektive übernehmen: Was denkt die Figur? [[ohne Beleg]]
+- das literarische Gespräch: gemeinsame, offene Suche nach Sinnmöglichkeiten eines Textes; Ziel ist keine geschlossene Interpretation [[steinb10 9]]
+- die Alteritätserfahrung: Frage bei der Auswahl: Bietet der Text Alteritätserfahrungen, z. B. durch Andersartigkeit der Figuren? [[gsm-2025-1 2–3]]
+- die Subjektorientierung: ein guter Literaturunterricht verbindet die Orientierung am Lerngegenstand mit einer Subjektorientierung, bezieht also die Deutungen der Kinder mit ein [[gsm-2025-1 2–3]]
+- die Anschlusskommunikation: Gespräch über Literatur im Anschluss an die gemeinsame Klassenlektüre; die Lehrperson nimmt eine zurückhaltende Rolle ein [[gsm-2024-1 31]]
+- der Medienverbund: weitere Medien (Hörspiel, Comic, Verfilmung, Theaterstück, Spiele) werden auf ein Leitmedium – hier das Buch – bezogen [[gsm-2021-6 43]]
+### Leseförderung
+- die Leseanimation: will Lust aufs Lesen machen und eine Lesekultur in der Schule aufbauen, die über den Unterricht hinausreicht; vor allem in der Grundschule verbreitet [[spin10 191]]
+- die Klassenbücherei: mit Leseecke; eine Möglichkeit der Leseanimation [[spin10 192]]
+- die Lesekiste: steht eine Zeit lang im Klassenzimmer, aus ihr wird ausgeliehen [[spin10 192]]
+- die Lesestunde: alle lesen still in einem selbst gewählten Buch [[spin10 192]]
+- das extensive Lesen: mit einem Lesepass, in den gelesene Bücher eingetragen werden – mit Urkunde ab einer bestimmten Zahl [[spin10 192]]
+- die Buchempfehlung: schreiben und austauschen [[spin10 192]]
+- das Lesetagebuch: Kinder halten fest, was sie wann gelesen haben, und notieren Eindrücke, Gedanken, Fragen und Meinungen; sie reflektieren ihr eigenes Lesen und gehen selbstständig mit Texten um [[spin10 193]]
+- die Lesemappe: sammelt Arbeiten zu einem Buch [[spin10 195]]
+- das Lesebegleitheft: besteht aus vorgegebenen Arbeitsblättern, oft mit Verständnisfragen und Rätseln; birgt die Gefahr, dass Lesen zum Abarbeiten von Blättern wird [[spin10 195]]
+- die Buchpräsentation: vor allem in unteren Klassen verbreitet; sich intensiver auf ein Buch einlassen und vor anderen anschaulich sprechen und vorlesen [[spin10 201]]
 
 ## Bücher und Medien
 - *Das Sams* (Paul Maar), *Pippi Langstrumpf* (Astrid Lindgren), *Die kleine Hexe* (Otfried Preußler)

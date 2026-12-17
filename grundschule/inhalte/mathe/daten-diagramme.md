@@ -120,12 +120,35 @@ Mögliche Kennwerte: häufigster Wert (Modalwert), größter Wert (Maximalwert),
 - **Fordern:** Eigene Fragestellung planen, durchführen und auswerten; Daten in Kreis- oder Balkendiagramm darstellen; Streudiagramme; manipulierte Diagramme.
 
 ## Wortschatz
-- Strichliste: Zählen mit Strichen, Fünferbündel
-- Tabelle: Darstellung in Zeilen und Spalten
-- Säulendiagramm, Säule, x-Achse, y-Achse, Beschriftung, Überschrift
-- die meisten / die wenigsten Kinder mögen …, kein Kind mag …
-- Umfrage: Befragung vieler Personen
-- Merkmal: was erfragt wird (z. B. Lieblingsobst)
+### Daten erheben
+- die Daten: Zu interessanten Fragen und Problemen können Daten gesammelt und untersucht werden [[pkdfm15 7]]
+- die Datenerhebung: Von einer Fragestellung ausgehend wird die Datenerhebung geplant und durchgeführt [[pkdfm15 11]]
+- die Grundgesamtheit: Erhebungen beziehen sich auf eine Grundgesamtheit, z. B. alle Kinder einer Klasse [[pkdfm15 15]]
+- das Merkmal: Erhebungen beziehen sich auf ein bestimmtes Merkmal, z. B. die Haarfarbe [[pkdfm15 15]]
+- der Merkmalsträger: Jeder Schüler der Klasse ist Merkmalsträger [[pkdfm15 15]]
+- die Merkmalsausprägung: Die verschiedenen Haarfarben sind Merkmalsausprägungen [[pkdfm15 15]]
+- die Totalerhebung: Erfassung der Grundgesamtheit [[pkdfm15 15]]
+- die Teilerhebung: Stichprobe [[pkdfm15 15]]
+- die Urliste: unstrukturierte Darstellung der Daten [[pkdfm15 17]]
+- das kategoriale Merkmal: Merkmal wie das Fortbewegungsmittel, das Lieblingsfach, das Lieblingsessen [[gsm-2024-2 5]]
+- das numerische Merkmal: Merkmal wie der Schulweg in Minuten oder die Körpergröße [[gsm-2024-2 5–6]]
+### Daten darstellen
+- die Strichliste: Daten werden strukturiert in Tabellen, Strichlisten und Diagrammen dargestellt [[pkdfm15 17]]
+- die Tabelle: strukturierte Darstellung von Daten [[pkdfm15 17]]
+- das Diagramm: strukturierte Darstellung von Daten [[pkdfm15 17]]
+- das Säulendiagramm: Mit einem Blick können Unterschiede durch die verschiedenen Säulenhöhen erkannt werden; es ist für Kinder aber nicht selbsterklärend [[gsm-2024-2 13–14]]
+- die Säule: Die Säulen beginnen immer an der Grundlinie und werden von dort aus nach oben gezeichnet [[mat pkdcheck:1]]
+- das Kreisdiagramm: Es lässt sich darstellen, wie viele Anteile von 100 % die einzelnen Merkmale übernehmen [[pkdkolesen 6]]
+- das Piktogramm: Darstellung der Merkmalsausprägungen in Form von Bildern; genaue Zahlenwerte können nicht abgelesen werden [[pkdkolesen 6]] [[gsm-2024-2 8]]
+- das gestapelte Punktdiagramm: Ein Punkt steht für einen Merkmalsträger, also ein Kind [[gsm-2024-2 22]]
+- das Streudiagramm: In Streudiagrammen wird deutlich, ob zwei Merkmale eines Merkmalsträgers in einer Beziehung zueinanderstehen [[pkdkolesen 15]]
+### Daten auswerten
+- der Modalwert: häufigster Wert [[pkdfm15 24–27]]
+- der Maximalwert: größter Wert [[pkdfm15 24–27]]
+- der Minimalwert: kleinster Wert [[pkdfm15 24–27]]
+- der Median: Mitte [[pkdfm15 24–27]]
+- das arithmetische Mittel: Mittelwert [[pkdfm15 24–27]]
+- die Manipulation: Ursachen sind z. B. ein kleiner Ausschnitt der y-Achse, eine Achse, die nicht bei 0 beginnt, oder eine Variation der Abstände auf der y-Achse [[mat pkdmanip:1]]
 
 ## Bücher und Medien
 - PIKAS: Daten und Diagramme – Sammeln und darstellen, Lesen und interpretieren; PIKAS kompakt (pikas.dzlm.de)

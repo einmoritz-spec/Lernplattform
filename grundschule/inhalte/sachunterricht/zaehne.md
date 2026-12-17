@@ -78,13 +78,34 @@ Mit Plaque-Färbetabletten (Apotheke, mit Zahnarztfreigabe) zeigen sich Beläge 
 - **Hinweis:** Zahnarztangst ernst nehmen; positive Erfahrungen fördern.
 
 ## Wortschatz
-- Milchzähne: erste Zähne eines Kindes
-- Karies: Loch im Zahn
-- Zahnschmelz: Harte Schicht auf der Zahnkrone
-- Zahnwechsel: Milchzähne werden durch bleibende Zähne ersetzt
-- Plaque: Zahnbelag aus Bakterien
-- Fluorid: Stoff, der Zähne stärkt
-- Prophylaxe: Vorbeugung
+### Aufbau und Gebiss
+- der Zahn: zerkleinert die Nahrung und hilft beim Sprechen [[ohne Beleg]] {bild: sachunterricht/zahn.svg}
+- die Zahnkrone: sichtbarer Teil des Zahns, von Zahnschmelz bedeckt [[ohne Beleg]]
+- der Zahnschmelz: bedeckt die Zahnkrone; härteste Substanz im Körper [[ohne Beleg]]
+- die Zahnwurzel: sitzt im Kiefer [[ohne Beleg]]
+- das Zahnbein: liegt unter dem Zahnschmelz [[ohne Beleg]]
+- das Zahnmark: liegt innen im Zahn mit Nerven und Blutgefäßen [[ohne Beleg]]
+- das Milchgebiss: 20 Milchzähne [[ohne Beleg]] {bild: sachunterricht/gebiss.svg}
+- das bleibende Gebiss: 32 Zähne mit Weisheitszähnen (28 ohne) [[ohne Beleg]]
+- der Milchzahn: Gesunde Milchzähne halten den Platz für die bleibenden Zähne frei [[ohne Beleg]]
+- der Zahnwechsel: beginnt ab etwa 6 Jahren; die Wurzeln der Milchzähne lösen sich auf, die bleibenden Zähne schieben sich nach [[ohne Beleg]]
+- der Sechsjahrmolar: erster bleibender Backenzahn; kommt hinter den Milchzähnen durch, ohne dass ein Milchzahn ausfällt [[ohne Beleg]]
+- der Schneidezahn: zum Abbeißen [[ohne Beleg]]
+- der Eckzahn: zum Festhalten und Reißen [[ohne Beleg]]
+- der Backenzahn: zum Zermahlen [[ohne Beleg]]
+### Karies und Zahnpflege
+- die Karies: entsteht, wenn Bakterien im Zahnbelag Zucker in Säure umwandeln; der Zahn wird durch Säuren entkalkt [[skkar 1]]
+- das Bakterium: wandelt im Zahnbelag Zucker in Säure um [[ohne Beleg]]
+- die Plaque: bakterienreicher Zahnbelag, der Karies entscheidend begünstigt [[skkar 1]]
+- die Säure: greift den Zahnschmelz an; auch unser Essen enthält Säuren [[mes 18]]
+- die Zahnfleischentzündung: Gingivitis; entsteht durch Beläge [[ohne Beleg]]
+- die Fluorid-Zahnpasta: Vorbeugung gegen Karies: mindestens 2-mal täglich 2 Minuten putzen [[ohne Beleg]]
+- der Zahnarzt: Zur Vorbeugung geht man regelmäßig zum Zahnarzt [[ohne Beleg]]
+- die Zahnseide: Erwachsene nutzen sie zusätzlich [[ohne Beleg]]
+- die KAI-Methode: erst Kauflächen, dann Außenflächen, dann Innenflächen putzen, mit kleinen kreisenden Bewegungen, etwa 2–3 Minuten [[ohne Beleg]]
+### Ernährung und Zähne
+- zahngesund: Zucker nur zu Mahlzeiten, nicht nebenbei; knackiges Obst und Gemüse, Vollkornbrot, Milch und Käse; Wasser spült die Zähne sauber [[mes 18]]
+- die Esspause: Zähne brauchen Esspausen; vor dem Einschlafen wird kein Bonbon mehr gelutscht [[mes 18]]
 
 ## Bücher und Medien
 - *Karius und Baktus* (Thorbjørn Egner)

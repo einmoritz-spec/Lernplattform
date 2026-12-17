@@ -111,14 +111,49 @@ Raupen des Distelfalters in einer Raupenbox (Fachhandel) beobachten, Puppe und S
 - **Sicherheit:** Allergien (Bienen- und Wespengift) klären, Notfallmedikamente, Abstand zu Bienenstöcken.
 
 ## Wortschatz
-- Insekt: Tier mit 6 Beinen und 3 Körperteilen
-- bestäuben: Pollen zu einer anderen Blüte tragen
-- Nektar: süßer Saft in Blüten
-- Metamorphose: Verwandlung
-- Königin: Einzige eierlegende Biene im Volk
-- Drohne: Männliche Biene
-- Pollen: Blütenstaub
-- Verwandlung: Veränderung vom Ei zum fertigen Tier
+### Bau der Insekten
+- das Insekt: Tier mit sechs Beinen und drei Körperabschnitten (Kopf, Brust, Hinterleib), meist mit Fühlern und häufig mit Flügeln [[ohne Beleg]]
+- das Außenskelett: Chitinpanzer, der Insekten schützt [[ohne Beleg]]
+- der Fühler: Körperteil, den Insekten meist haben [[ohne Beleg]]
+- die Spinne: gehört nicht zu den Insekten; sie hat acht Beine und zwei Körperabschnitte [[ohne Beleg]]
+- der Rüssel: Mit ihm saugen Bienen den Nektar vom Blütenboden auf [[bfp 18]]
+- die Brutzelle: Bei einzeln lebenden Wildbienen legt das Weibchen in jede Zelle ein Pollenpaket und darauf ein Ei [[bfp 19]]
+### Honigbiene und Wildbienen
+- die Honigbiene: lebt in mehrjährigen Staaten [[bfp 5–9]]
+- die Wildbiene: lebt meist allein; in Deutschland gibt es fast 600 Arten [[bfp 5–9]]
+- die Hummel: eigentlich eine Wildbiene; es gibt 41 Arten [[bfp 4]]
+- die Schwebfliege: Zweiflügler, der Bienen oder Wespen nachahmt [[bfp 4]]
+- die Königin: legt im Bienenvolk die Eier [[ohne Beleg]]
+- die Arbeiterin: weibliche Biene, die Nektar sammelt, baut, die Brut pflegt und Wache hält [[ohne Beleg]]
+- die Drohne: männliche Biene; Drohnen gibt es nur im Sommer [[ohne Beleg]]
+- der Schwänzeltanz: Mit ihm zeigen Bienen anderen die Futterquelle [[ohne Beleg]]
+- die Wintertraube: Im Winter wärmen sich die Bienen dort gegenseitig [[ohne Beleg]]
+### Nektar, Pollen und Bestäubung
+- der Nektar: Bienen saugen ihn mit dem Rüssel vom Blütenboden auf; er wird zu Honig [[bfp 18]]
+- der Pollen: Blütenstaub, den Bienen und andere Bestäuber sammeln, um sich und ihren Nachwuchs zu ernähren [[bfp 18]]
+- der Kropf: Dorthin befördern Bestäuber den Nektar; bei Honigbienen heißt er Honigmagen [[bfp 18]]
+- das Pollenkörbchen: Hier lagern Insekten den Pollen am Bein für den Transport ein [[bfp 19]]
+- die Bauchbürste: Unter dem Hinterleib lagern manche Insekten den Pollen für den Transport ein [[bfp 19]]
+- der Honig: Honigbienen wandeln den Nektar im Stock zu Honig um, als Nahrungsvorrat für den Winter [[bfp 19]]
+- bestäuben: Pollenreste am Körper gelangen beim Weiterflug zur nächsten Blüte [[bfp 19]]
+- die Bestäubung: Rund 80 Prozent der Pflanzenarten, die uns Nahrung liefern, sind auf Bestäubung durch Insekten angewiesen [[bfp 10]]
+- der Bestäuber: Neben Bienen bestäuben auch Hummeln, Schwebfliegen, Schmetterlinge und manche Käfer [[bfp 4]]
+### Verwandlung
+- die vollständige Verwandlung: Ei – Raupe – Puppe – Schmetterling [[ohne Beleg]]
+- die unvollständige Verwandlung: Ei – Larve – fertiges Tier, zum Beispiel bei Heuschrecken und Libellen [[ohne Beleg]]
+- die Raupe: Entwicklungsstufe des Schmetterlings zwischen Ei und Puppe [[ohne Beleg]]
+- die Puppe: Entwicklungsstufe des Schmetterlings zwischen Raupe und Schmetterling [[ohne Beleg]]
+### Insektenschutz
+- die Monokultur: Gründe für das Bienensterben sind unter anderem Monokulturen; den Bienen fehlt dort Nahrung [[gsm-2022-6 13–14]]
+- das Pestizid: Insektenbestände gingen unter anderem wegen Pestiziden zurück [[gsm-2022-6 13–14]]
+- das Insektizid: Besonders Neonikotinoide schaden Bienen; selbst „bienenfreundliche“ Insektizide sind für kleinere Wildbienen besonders schädlich [[gsm-2022-6 13–14]]
+- die Flächenversiegelung: Sie nimmt Bienen Nistplätze [[gsm-2022-6 13–14]]
+- die Bienenweide: Die Kinder säen sie an und beobachten sie [[gsm-2022-6 12–14]]
+- die Blühwiese: Maßnahme zur Hilfe für Insekten [[ohne Beleg]]
+- das Totholz: Man soll es, wie Laub, zur Hilfe für Insekten liegen lassen [[ohne Beleg]]
+- das Insektenhotel: Nisthilfe für Insekten; man muss es richtig bauen [[ohne Beleg]]
+- die Blattlaus: wohl häufigster und lästigster Pflanzenschädling; in Europa gibt es etwa 800 Arten [[gaf 76–77]]
+- der Marienkäfer: Ein einziger vertilgt pro Tag durchschnittlich 50 Blattläuse [[gaf 76–77]]
 
 ## Bücher und Medien
 - *Die kleine Raupe Nimmersatt* (Eric Carle)

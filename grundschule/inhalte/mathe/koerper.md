@@ -71,15 +71,20 @@ Umgangssprachlich heißen Quader oft „viereckige Kisten“ – genau genommen 
 - **Hilfen:** Echte Körper zum Anfassen, Wortspeicher mit Bildkarten, Zählen von Flächen am Modell. [[pkcwg1 1–2]] [[mat pkcwgws:1]]
 
 ## Wortschatz
-- Körper: Geometrische Form mit Länge, Breite und Höhe
-- Fläche: Begrenzung eines Körpers (eben oder gekrümmt)
-- Kante: Linie, an der zwei Flächen zusammenstoßen
-- Ecke: Punkt, an dem mehrere Kanten zusammentreffen
-- Quader: Körper aus sechs Rechtecken
-- Würfel: Quader aus sechs gleich großen Quadraten
-- Pyramide: Körper mit einem Vieleck als Grundfläche und Dreiecken, die sich in einer Spitze treffen
-- Prisma: Körper mit zwei gleichen, parallelen Vielecken als Grund- und Deckfläche
-- Kugel, Zylinder, Kegel: Körper mit gekrümmten Flächen
+### Körper
+- der Würfel: 6 Flächen in der Form eines Quadrates, 8 Ecken, 12 Kanten [[pkcwgws 2]]
+- der Quader: 8 Ecken, 12 Kanten, 6 rechteckige Flächen (je 2 gegenüberliegende gleich); jeder Würfel ist ein besonderer Quader [[ohne Beleg]]
+- die Kugel: keine Ecken, keine Kanten, eine gekrümmte Fläche [[ohne Beleg]]
+- der Zylinder: 2 Kreisflächen, 1 gekrümmte Fläche, 2 (gekrümmte) Kanten [[ohne Beleg]]
+- der Kegel: 1 Kreisfläche, 1 gekrümmte Fläche, 1 Kante, 1 Spitze [[ohne Beleg]]
+- die Pyramide: Pyramide mit quadratischer Grundfläche: 5 Ecken, 8 Kanten, 5 Flächen (1 Quadrat, 4 Dreiecke) [[ohne Beleg]]
+- das Prisma: hat zwei deckungsgleiche Vielecke als Grund- und Deckfläche [[gm-84 4–6]]
+- das gerade Prisma: Prisma, dessen Seitenflächen Rechtecke sind [[gm-84 4–6]]
+- das Parallelepiped: Prisma, das ganz aus sechs Parallelogrammen besteht: zwölf Kanten, je vier parallel und gleich lang [[gm-84 4–6]]
+- das Kantenmodell: Beim Bau eines Kantenmodells aus Papier zählen die Kinder die benötigten Kanten und Flächen selbst ab [[mat pkcwgws:1]]
+- das Körperrätsel: Körper werden beschrieben und begründet eingeordnet [[pkcwgk 1]]
+### Lage der Kanten
+- parallel: Zwei Geraden heißen parallel, wenn es keinen Punkt gibt, in dem sie sich schneiden [[gm-81 4–7]]
 
 ## Bücher und Medien
 - PIKAS: Unterrichtsreihe „Würfelgebäude“, Einheit 1 „Wir entdecken wichtige Eigenschaften des Würfels“ (pikas.dzlm.de)

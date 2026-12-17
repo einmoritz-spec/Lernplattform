@@ -68,11 +68,14 @@ Ware und Preis verhalten sich nur selten proportional zueinander (Mengenrabatt);
 - **Hinweis:** Sprache beachten: „pro“, „je“, „für jeden“.
 
 ## Wortschatz
-- Zuordnung: Jedem Wert gehört ein anderer Wert
-- proportional: verdoppelt sich das eine, verdoppelt sich das andere
-- Tabelle: Darstellung in Zeilen und Spalten
-- Einheitspreis: Preis für eine Einheit
-- je, pro: für jedes Stück
+- der funktionale Zusammenhang: Beziehung zwischen verschiedenen Größen, zum Beispiel Körpergröße und Preis oder zurückgelegte Wegstrecke und Fahrtdauer [[pkdfrisach 1]]
+- die Zuordnung: hier wird jedem Wert einer Größe ein Wert einer anderen Größe zugeordnet, z. B. der Körpergröße ein Preis [[pkdfrisach 1]]
+- die Tabelle: Bearbeitungshilfe zur Darstellung funktionaler Beziehungen [[pkdfrikomp 1–2]]
+- die Schließtabelle: Weg, auf dem eine Aufgabe gelöst werden kann, neben Division und Vergleich [[pkdfrihinw 2]]
+- das Pfeilbild: grafische Bearbeitungshilfe für den Zusammenhang zwischen Wegstrecken und Fahrtdauer [[pkdsomhinw 1]]
+- der Mengenrabatt: Ware und Preis verhalten sich nur selten proportional zueinander [[pkepkmog 1]]
+- die Mogelpackung: Frage: „Ist es sinnvoll, die größere Packung zu kaufen, oder ist das vermeintliche Sonderangebot gar nicht günstiger?“ [[pkepkmog 1]]
+- die zusammengesetzte Größe: „0,08 € je cm“ ist eine zusammengesetzte Größe (€/cm) [[ptbsi 15]]
 
 ## Bücher und Medien
 - PIKAS: „Preisangebote beim Friseur“ (Sachrechenprobleme prüfen und hinterfragen, pikas.dzlm.de)

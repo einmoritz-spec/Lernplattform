@@ -73,10 +73,23 @@ Ein Modell mit starrer und eines mit drehbarer Vorderachse um eine Kurve aus Kle
 - **Fordern:** Lenkung mit Lenkstange, Ladefläche kippbar, Messprotokoll.
 
 ## Wortschatz
-- Achse: Stange, auf der die Räder sitzen
-- Rahmen (Fahrgestell): trägt das Fahrzeug
-- Karosserie: Aufbau des Fahrzeugs
-- Lenkung: Vorrichtung zum Richtungswechsel
-- Drehschemellenkung: ganze Achse dreht sich um einen Punkt
-- Reibung: bremst die Bewegung
-- schiefe Ebene: Rampe
+### Baugruppen
+- das Fahrgestell: auch Rahmen; trägt alle anderen Teile [[ohne Beleg]]
+- die Achse: trägt die Räder [[ohne Beleg]]
+- das Rad: ermöglicht das Rollen [[ohne Beleg]]
+- die Lenkung: ändert die Fahrtrichtung [[ohne Beleg]]
+- der Aufbau: auch Karosserie; nimmt Personen oder Ladung auf und gibt dem Fahrzeug sein Aussehen [[ohne Beleg]]
+- der Antrieb: bewegt das Fahrzeug, im Grundschulmodell meist durch Schieben, Ziehen oder Rollen an der schiefen Ebene [[ohne Beleg]]
+### Rollfähigkeit und Lenkung
+- die Reibung: Ein Modell rollt gut, wenn möglichst wenig Reibung entsteht [[ohne Beleg]]
+- die schiefe Ebene: Rampe, an der man die Rollfähigkeit der Modelle testet [[ohne Beleg]]
+- das Spiel: etwas Abstand, damit die Räder nicht am Rahmen schleifen [[ohne Beleg]]
+- kontern: die Räder sichern, damit sie nicht abfallen [[ohne Beleg]]
+- die Drehschemellenkung: die ganze Vorderachse dreht sich um ein Drehgelenk in der Mitte [[ohne Beleg]]
+- die Deichsel: damit wird der Bollerwagen gelenkt [[ohne Beleg]]
+- die Lenkstange: überträgt die Lenkbewegung [[ohne Beleg]]
+### Geschichte des Rades
+- der Schlitten: damit wurden Lasten vor der Erfindung des Rades geschleift [[ohne Beleg]]
+- das Rundholz: über Rundhölzer wurden Lasten gerollt [[ohne Beleg]]
+- das Scheibenrad: ältestes Rad aus Holz, vor etwa 5500 Jahren [[ohne Beleg]]
+- das Speichenrad: später entstandenes, leichteres Rad [[ohne Beleg]]

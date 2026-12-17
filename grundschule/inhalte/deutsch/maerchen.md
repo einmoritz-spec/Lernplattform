@@ -101,13 +101,26 @@ Kinder können Symbole noch kaum erklären, verstehen aber intuitiv den Wald im 
 - **Hinweis:** Mehrsprachigkeit nutzen: Märchen in den Herkunftssprachen sind eine Bereicherung.
 
 ## Wortschatz
-- Märchen: fantastische Geschichte mit Zauber
-- Brüder Grimm: Sammler deutscher Märchen
-- Held: Hauptfigur, die Aufgaben besteht
-- Volksmärchen: Mündlich überlieferte Märchen
-- Kunstmärchen: Märchen von einem bekannten Autor
-- Formel: Wiederkehrender Satz („Es war einmal“)
-- Gegenspieler: Figur, die dem Helden schadet
+### Das Märchen als Gattung
+- das Märchen: fantasievolle Welt geheimnisvoller Burgen oder verwunschener Wälder, in der Tiere sprechen können, Menschen besondere Fähigkeiten besitzen, Alltagsgegenstände magische Kräfte haben und so oft das Gute über das Böse siegt [[gd-82 37–40]]
+- das Volksmärchen: Märchen wurden mündlich überliefert, bevor sie aufgeschrieben wurden [[richter05 116]]
+- das Kunstmärchen: Märchen, das von einem einzelnen Autor stammt (z. B. Hans Christian Andersen, Wilhelm Hauff, Michael Ende) [[ohne Beleg]]
+- die Brüder Grimm: Das Sammeln und Aufschreiben der Märchen, die in der ländlichen Bevölkerung erzählt wurden, geschah durch die Brüder Grimm [[richter05 122–123]]
+- das Drachentötermärchen: eines der zwei Urmuster in von Kindern erzählten Märchen; Jungen wählten es häufiger [[richter05 114–115]]
+- das Märchen vom verlassenen, verstoßenen Kind: das zweite Urmuster in von Kindern erzählten Märchen; Mädchen wählten es häufiger [[richter05 114–115]]
+- die Märchenparodie: Märchen, das z. B. mit Nöstlingers „Rumpelstilzchen. Eine Richtigstellung“ die Frage aufwirft, ob es im Märchen immer gerecht zugeht [[richter05 122–123]]
+### Merkmale
+- die Anfangsformel: Märchenmerkmal „Es war einmal …“ [[gsm-2023-5 6]]
+- die Schlussformel: fester Märchenschluss, z. B. „… und wenn sie nicht gestorben sind …“ [[ohne Beleg]]
+- die Formelhaftigkeit: Formelhaftigkeit, Wiederholung und Dreischritt machen Märchen auch ohne Schrift gut verarbeitbar [[abraham08 22]]
+- die magische Zahl: im Märchen typisch sind 3, 7 und 12 [[ohne Beleg]]
+- der Zauber: Tiere können sprechen, Menschen besitzen besondere Fähigkeiten, Alltagsgegenstände haben magische Kräfte [[gd-82 37–40]]
+- der Held: besteht Prüfungen im Märchen [[ohne Beleg]]
+- gut und böse: so oft siegt das Gute über das Böse [[gd-82 37–40]]
+### Mit Märchen arbeiten
+- das Symbol: Der Wald im Märchen wird intuitiv als Ort von Gefahr und Bewährung verstanden [[spin06ll 11–12]]
+- umschreiben: ein Märchen aus anderer Perspektive erzählen (z. B. der Wolf erzählt Rotkäppchen) [[ohne Beleg]]
+- die Zettel-Methode: auf zehn Zetteln je eine Idee zur Geschichte notieren, ordnen und dann in ganzen Sätzen aufschreiben [[khm 32]]
 
 ## Bücher und Medien
 - *Kinder- und Hausmärchen* (Brüder Grimm)

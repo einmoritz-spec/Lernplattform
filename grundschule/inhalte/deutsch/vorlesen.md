@@ -134,10 +134,36 @@ Unvorbereitetes **Reihum-Lesen** bringt wenig, weil immer nur ein Kind liest; be
 - **Hinweis:** Ängstliche Kinder zuerst in kleiner Gruppe oder allein mit Tonaufnahme üben lassen.
 
 ## Wortschatz
-- Leseflüssigkeit: Schnell, genau und mit Betonung lesen
-- betonen: Wörter besonders hervorheben
-- Lesetandem: Zwei Kinder, die sich vorlesen
-- Pause: Kurze Unterbrechung beim Lesen
+### Leseflüssigkeit
+- die Leseflüssigkeit: automatisiert, schnell, korrekt und gestaltend lesen; Konstrukt aus den vier Dimensionen Lesegeschwindigkeit, Lesegenauigkeit, Automatisierung und Prosodie [[lsb 7]]
+- die Brückenfunktion: Flüssiges Lesen hat eine Brückenfunktion zum Aufbau von Leseverständnis, Lesefreude und Lesemotivation [[lsb 7]]
+- die Automatisierung: Häufig vorkommende Wörter ruft man automatisch ab, statt sie Buchstabe für Buchstabe zu erlesen [[lsb 7, 8]]
+- der Sichtwortschatz: häufig vorkommende Wörter, die erfahrene Leser automatisch abrufen [[lsb 7, 8]]
+- die Lesegenauigkeit: Schrift entschlüsseln (dekodieren) können; ein Text wird gut verstanden, wenn 95 Prozent aller Wörter fehlerlos gelesen werden [[lsb 8]]
+- die Lesegeschwindigkeit: Es geht nicht um Höchstgeschwindigkeit; zu schnelles wie zu langsames Lesen schadet dem Verständnis [[lsb 8, 9]]
+- die Prosodie: das betonte und sinngestaltende Lesen – Tonhöhe, Intonation und Satzmelodie, angepasster Rhythmus bzw. Tempo, bewusst gesetzte Pausen [[lsb 9]]
+- das Lautleseprotokoll: informelles Screening zur Erfassung der Lesegeschwindigkeit und der Lesegenauigkeit [[lsb 13]]
+### Lautlese- und Vielleseverfahren
+- das Lautleseverfahren: Kinder lesen Texte, meist in kooperativen Settings, halblaut und mehrfach [[lsb 11]]
+- das wiederholte Lautlesen: eine Art der Lautleseverfahren [[lsb 11]]
+- das chorische Lesen: auch begleitetes Lesen; Varianten sind Chorlesen, Echolesen und Lückenlesen [[lsb 30]]
+- das Mono- und Stereolesen: allein halblaut lesen („mono“), dann mit einem Partner im Gleichklang („stereo“) [[lsb 23]]
+- das Ich-Du-Wir-Würfeln: Ein Würfel bestimmt, wer den nächsten Abschnitt liest – „Ich“, ein gewähltes „Du“ oder „Wir“ im Chor [[lsb 25]]
+- das Lautlesetandem: Ein besser lesendes Kind (Lese-Trainer) und ein weniger gut lesendes (Lese-Sportler) lesen synchron halblaut [[lsb 27]]
+- das Echolesen: Der Sportler liest zeitlich verzögert nach und ahmt Betonung und Tempo nach [[lsb 30]]
+- das Lesen mit Hörbüchern: Mitleseverfahren („reading while listening“); das Lesemodell wird über auditive Medien vermittelt [[lsb 32]]
+- das Lesetheater: Literarische Texte werden in Leseskripts umgewandelt; jedes Kind gestaltet eine Figur mit Intonation, Mimik und Gestik [[lsb 37]]
+- das Vielleseverfahren: Kinder lesen in festen freien Lesezeiten selbst gewählte Literatur still und im eigenen Tempo [[lsb 41]]
+- die Lesemotivation: Die freie Wahl beim Viellesen unterstützt sie [[lsb 41]]
+### Vorlesen
+- das dialogische Vorlesen: Die Kinder werden aktiv in den Leseprozess einbezogen; so entstehen kognitiv anregende Gespräche [[lsb 10]]
+- das Sustained Shared Thinking: gemeinsam geteiltes Denken, zu dem dialogisches Vorlesen herausfordert [[lsb 17]]
+- das Leseband: tägliche, mindestens zehnminütige Lesezeit, fest im Stundenplan [[lsb 4]]
+- das Vorlesegespräch: unterbricht die Geschichte kurz und regt Mit- und Nachdenken an [[spin10 196–197]]
+- das implizite literarische Lernen: Vorlesen ist wichtig dafür [[spin06ll 16]]
+- das Reihum-Lesen: bringt unvorbereitet wenig, weil immer nur ein Kind liest [[spin10 197–198]]
+- das vorbereitete Vorlesen: besser als Reihum-Lesen, z. B. mit einfachen Markierungen für Betonung und Pausen [[spin10 197–198]]
+- das szenische Lesen: Mehrere Kinder teilen einen Text auf, verteilen sich im Raum und setzen Stimme, Haltung, Mimik und Gestik ein [[spin10 200]]
 
 ## Bücher und Medien
 - Bundesweiter Vorlesetag (Stiftung Lesen)

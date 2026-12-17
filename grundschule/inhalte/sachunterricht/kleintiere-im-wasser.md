@@ -239,23 +239,43 @@ An Steinen am Bachufer nach leeren Larvenhäuten (Exuvien) von Steinfliegen such
 - **Sicherheit:** Nur mit Aufsicht am Wasser; Libellen und Amphibien nicht fangen (Naturschutz); stechende Wanzen und Käfer nicht mit bloßen Fingern anfassen. [[tpw 48]]
 
 ## Wortschatz
-- Wirbellose: Tiere ohne Wirbelsäule
-- Larve: Jugendform von Insekten, lebt hier im Wasser
-- erwachsenes Tier: Tier, das fliegt und sich fortpflanzt (das Buch nennt es bei Libellen „Imago“)
-- Oberflächenspannung: Wasserhaut, die leichte Tiere trägt
-- Neuston: Lebensgemeinschaft an der Wasseroberfläche
-- Atemrohr: Schnorchel am Hinterleib
-- Kiemen: Organe, mit denen Wassertiere Sauerstoff aus dem Wasser holen
-- Köcher: selbst gebaute Röhre der Köcherfliegenlarve
-- Strömung: fließendes Wasser, das Tiere mitreißen kann
-- Plankton: winzige Lebewesen, die im Wasser schweben
-- Detritus: abgestorbene Pflanzen- und Tierreste
-- filtern: Wasser durch ein „Sieb“ im Körper schicken und Nahrung herausholen
-- Parasit: Tier, das auf Kosten eines anderen lebt
-- Tandem: Libellenpaar, das zusammen fliegt und Eier legt
-- Kleinlibelle, Großlibelle: zwei Gruppen der Libellen; Großlibellen breiten die Flügel in Ruhe waagrecht aus, Kleinlibellen klappen sie meist über dem Rücken zusammen
-- Larvenhaut (Exuvie): leere Haut, die ein Tier beim Schlüpfen zurücklässt
-- Neubürger: Tier, das vom Menschen eingeschleppt wurde
+### Wer gehört dazu?
+- die Wirbellosen: Tiere ohne Wirbelsäule, die man mit Kescher, Sieb und Becherlupe findet [[tpw 152–241]]
+- der Schwamm: festsitzendes Tier, das Einzeller und Bakterien filtert [[tpw 152–241]]
+- der Polyp: Aus einem winzigen Polypen (0,5–2 mm) knospt bei der Süßwasserqualle die Meduse [[tpw 154–155]]
+- die Meduse: die eigentliche Qualle [[tpw 154–155]]
+- die Nesselzelle: Der Polyp fängt damit seine Beute [[tpw 152–241]]
+- der Egel: saugt Blut oder frisst Kleintiere [[tpw 166–167]]
+- die Lungenschnecke: muss regelmäßig an die Wasseroberfläche kommen, um ihren Luftvorrat aufzufrischen [[tpw 170–171]]
+### Larve und erwachsenes Tier
+- die Larve: Viele Wasserinsekten sehen als Larve ganz anders aus als als erwachsenes Tier und leben an einem anderen Ort: die Larve im Wasser, das erwachsene Tier meist in der Luft oder am Ufer [[ohne Beleg]]
+- die Exuvie: leere Larvenhaut [[tpw 222–223]]
+- der Köcher: Die Larve der Köcherfliege baut sich je nach Art einen Köcher aus Steinchen, Pflanzenteilen oder Schneckenhäusern [[tpw 238–239]]
+- das Fangnetz: Manche Köcherfliegenlarven bauen statt eines Köchers ein Fangnetz [[tpw 238–239]]
+- der Detritus: Pflanzen- und Tierreste, von denen sich die Larve der Gemeinen Eintagsfliege ernährt [[tpw 210–211]]
+### Atmen unter Wasser
+- die Wasserhaut: Viele Wasserinsekten durchstoßen sie regelmäßig, um den Luftvorrat zu erneuern [[tpw 15]]
+- das Atemrohr: Stabwanze und Wasserskorpion haben am Hinterleib ein Atemrohr (Schnorchel); auch Stechmückenlarven haben eins [[tpw 224–225]]
+- die Luftglocke: Die Wasserspinne baut mit Netzen luftgefüllte „Taucherglocken“ [[tpw 240–241]]
+- die Tracheenkieme: Larven atmen mit Kiemenblättchen am Körper; Kleinlibellenlarven tragen am Hinterleib drei blattförmige Anhänge [[tpw 212–215]]
+- die Trachee: fein verästeltes Netz röhrenförmiger Kanäle, über das der Sauerstoff direkt in die Zellen gelangt [[gsm-2026-3 16]]
+- das Stigma: Öffnung, über die luftlebende Insekten den Sauerstoff aufnehmen [[gsm-2026-3 16]]
+### Wasseroberfläche und Strömung
+- die Oberflächenspannung: dünne, elastische „Haut“ des Wassers, die Wasserläufer und Wasserlinsen trägt [[tpw 7]]
+- das Neuston: Gemeinschaft der Tiere und Pflanzen an der Wasseroberfläche [[tpw 15]]
+- die Wanze: Der Wasserläufer ist eine Wanze und keine Spinne; sein Rüssel zeigt es [[ohne Beleg]]
+- das Totwasser: Zone auf der Unterseite von Steinen und zwischen Pflanzenpolstern, in der die Strömung deutlich schwächer ist [[tpw 29]]
+- das Haftorgan: zum Beispiel klebrige Schleimsohlen, Haftscheiben, Saugnäpfe oder Haken [[tpw 29]]
+- die Grenzschicht: strömungsarme Schicht, in der ein flacher Körper bleibt, weil die Strömung ihn an die Unterlage drückt [[tpw 29]]
+### Ernährung
+- der Räuber: Alle Libellenlarven und erwachsenen Libellen leben räuberisch [[tpw 212–215]]
+- der Weidegänger: Pflanzenfresser, zum Beispiel Schnecken, die Algen abraspeln [[tpw 152–241]]
+- der Filtrierer: Muscheln strudeln ständig frisches Wasser ein und filtern mit ihren Kiemen Plankton und organische Abfallstoffe heraus [[tpw 180–181]]
+- der Parasit: lebt auf Kosten eines anderen Tiers; der Fischegel bleibt mehrere Tage auf dem Fisch [[tpw 166–167]]
+### Zeigerarten und eingeschleppte Arten
+- das Saprobiensystem: beschreibt für Fließgewässer Güteklassen und Indikatorarten [[tpw 32–33]]
+- die Zeigerart: Anspruchsvolle Eintags-, Köcher- und Steinfliegenlarven leben nur in unbelasteten oder gering belasteten Gewässern [[tpw 32–33]]
+- die Krebspest: um 1870 aus Nordamerika eingeschleppte Pilzkrankheit, durch die der Edelkrebs stark gefährdet ist [[tpw 204–209]]
 
 ## Bücher und Medien
 - Naturschutzverbände (NABU, BUND) und Umweltbildungszentren: Gewässerexkursionen mit Keschern und Becherlupen

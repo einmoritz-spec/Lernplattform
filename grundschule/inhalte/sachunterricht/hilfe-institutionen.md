@@ -67,13 +67,31 @@ Alle können beitragen: **Ehrenamt**, **Spenden**, Rücksicht, Müll vermeiden, 
 - **Hinweis:** Kinder mit Polizei- oder Behörden-Erfahrungen (Flucht, Migration) können unsicher sein; sensibel agieren.
 
 ## Wortschatz
-- Feuerwehr: löscht Brände und rettet
-- Polizei: sorgt für Sicherheit
-- öffentliche Einrichtung: Ort, der für alle da ist
-- Ehrenamt: Freiwillige, unbezahlte Arbeit
-- Steuern: Geld für öffentliche Aufgaben
-- Verwaltung: Behörde
-- Rettungsdienst: Notfallhilfe
+### Helferinnen und Helfer
+- die Feuerwehr: löscht Brände, rettet Menschen und Tiere, hilft bei Unfällen und Unwettern; Notruf 112 [[ohne Beleg]]
+- die freiwillige Feuerwehr: Viele Feuerwehrleute arbeiten dort ehrenamtlich [[ohne Beleg]]
+- die Jugendfeuerwehr: Es gibt Kinder- und Jugendfeuerwehren [[ohne Beleg]]
+- der Rettungsdienst: versorgt Verletzte und Kranke; Notruf 112 [[ohne Beleg]]
+- die Polizei: sorgt für Sicherheit, regelt den Verkehr, hilft bei Gefahr; Notruf 110 [[ohne Beleg]]
+- der Notruf: Die Nummer 112 gilt für Feuerwehr und Rettungsdienst, die 110 für die Polizei [[ohne Beleg]]
+- die Hilfsorganisation: zum Beispiel Deutsches Rotes Kreuz, Johanniter, Malteser, Arbeiter-Samariter-Bund, DLRG und Technisches Hilfswerk [[ohne Beleg]]
+- die DLRG: Hilfsorganisation für Wasserrettung [[ohne Beleg]]
+- das Technische Hilfswerk: Hilfsorganisation (THW), die auch bei Hochwasser oder Katastrophen hilft [[ohne Beleg]]
+- die Nachbarschaftshilfe: Sie unterstützt zusammen mit Vereinen, Kirchen und Initiativen Menschen [[ohne Beleg]]
+### Öffentliche Einrichtungen
+- die öffentliche Einrichtung: Einrichtung in einer Gemeinde, die für alle da ist und aus Steuern bezahlt wird [[ohne Beleg]]
+- die Steuern: Geld, aus dem öffentliche Einrichtungen bezahlt werden [[ohne Beleg]]
+- das Rathaus: auch Gemeindeverwaltung genannt; öffentliche Einrichtung [[ohne Beleg]]
+- das Bürgeramt: Hier gibt es Ausweise und Anmeldungen [[ohne Beleg]]
+- das Jugendamt: öffentliche Einrichtung; auch eine Anlaufstelle zur Hilfe für Kinder [[ohne Beleg]]
+### Hilfe und Verantwortung
+- die Nummer gegen Kummer: Hilfsangebot für Kinder unter 116 111 [[ohne Beleg]]
+- die Schulsozialarbeit: Hilfe für Kinder [[ohne Beleg]]
+- die Beratungsstelle: Hilfe für Kinder [[ohne Beleg]]
+- der Kinderschutzbund: Hilfe für Kinder [[ohne Beleg]]
+- das Ehrenamt: Mit dem Ehrenamt können alle zum Zusammenleben beitragen [[ohne Beleg]]
+- die Spende: Damit können alle beitragen [[ohne Beleg]]
+- die Obdachlosigkeit: Lebenssituation von Menschen ohne Wohnung; Kinder lernen Biografien obdachloser Menschen kennen und denken über Hilfe nach [[gs-93 31–35]]
 
 ## Bücher und Medien
 - Kinder- und Jugendfeuerwehren der Länder

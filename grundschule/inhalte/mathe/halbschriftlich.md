@@ -121,13 +121,34 @@ Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strate
 - **Fordern:** dieselbe Aufgabe auf zwei verschiedenen Wegen lösen. [[pkbhsadd 2]]
 
 ## Wortschatz
-- halbschriftlich: Rechenweg mit notierten Teilschritten
-- Stellenweise: beide Zahlen nach Stellenwerten zerlegen
-- Schrittweise: eine Zahl zerlegen und Schritt für Schritt rechnen
-- Hilfsaufgabe: einfachere Aufgabe rechnen und das Ergebnis korrigieren
-- Vereinfachen: beide Zahlen so verändern, dass das Ergebnis gleich bleibt
-- Ergänzen: vom Subtrahenden bis zum Minuenden hochrechnen
-- Malkreuz: Tabelle zum stellenweisen Multiplizieren
+### Rechentypen
+- das Kopfrechnen: Bei der Bearbeitung einer Rechenaufgabe werden keine Zwischennotationen vorgenommen [[gsm-2026-2 2]]
+- das halbschriftliche Rechnen: Zwischenrechnungen oder Teilergebnisse werden notiert, um das Arbeitsgedächtnis nicht zusätzlich zu belasten; auch gestütztes Kopfrechnen genannt [[gsm-2026-2 2–3]]
+- das schriftliche Rechnen: Algorithmen mit festgelegten Verfahrensschritten [[gsm-2026-2 3]]
+- flexibel rechnen: Die Lernenden entscheiden je nach Aufgabe, welche Rechenmethode am sinnvollsten bzw. welcher Rechenweg für sie am geschicktesten ist [[pkbhr 2]]
+- der Rechenweg: Einzelne Rechenschritte werden notiert, bis am Schluss das Ergebnis ermittelt ist [[pkbhsadd 1]]
+- die Teilaufgabe: Das zentrale Kennzeichen des halbschriftlichen Rechnens ist das Zerlegen von Aufgaben in leichtere Teilaufgaben [[pkbhsadd 1]]
+- die Hauptstrategie: Stellenweise, Schrittweise, Hilfsaufgabe und Vereinfachen [[pkbhr 2]]
+- der Rechenstrich: Am Rechenstrich werden die einzelnen Teilaufgaben durch die Bögen dargestellt [[pkbhr 6]]
+### Strategien
+- stellenweise: Beide Ausgangszahlen werden stellengerecht zerlegt und anschließend miteinander verrechnet [[pkbhr 3]]
+- schrittweise: Nur eine der beiden Ausgangszahlen wird zerlegt, wobei sich die Zerlegung nicht zwingend an den Stellenwerten orientieren muss [[pkbhr 6]]
+- die Hilfsaufgabe: Aufgaben werden geschickt verändert, indem Zahlbeziehungen genutzt werden; Veränderungen müssen am Ende wieder ausgeglichen werden [[pkbhr 8]]
+- vereinfachen: Beide Ausgangswerte werden mithilfe der Konstanzgesetze gegen- bzw. gleichsinnig verändert, sodass ein Korrekturschritt entfällt [[pkbhr 11]]
+- ergänzen: Wenn Minuend und Subtrahend nah beieinander liegen, ist es einfacher, additiv zu rechnen [[pkbhssub 1]]
+- das Konstanzgesetz der Summe: Beide Summanden werden gegensinnig um denselben Wert verändert [[pkbhr 11]]
+- das Konstanzgesetz der Differenz: Minuend und Subtrahend werden gleichsinnig um denselben Wert verändert [[pkbhr 11]]
+- der Rechentrick: Er dient zum Durchschauen mathematischer Beziehungen, Muster und Strukturen und wird als Strategie verstanden; er soll angeboten, aber nicht vorgesetzt werden [[mrdk 16]]
+### Begriffe der Rechenarten
+- der Summand: Zahl, die addiert wird [[pkbbi2 1]]
+- die Summe: Ergebnis der Addition [[pkbbi2 1]]
+- die Differenz: Ergebnis der Subtraktion [[pkbbi2 3]]
+- der Minuend: Zahl, von der subtrahiert wird [[pkbbi2 3]]
+- der Subtrahend: Zahl, die abgezogen wird [[pkbbi2 4]]
+- der Faktor: Zahl, die multipliziert wird [[pkbsmdm 3]]
+- der Dividend: die Zahl, die geteilt wird [[pkbsr 6]]
+- der Divisor: die Zahl, durch die geteilt wird [[pkbsr 6]]
+- der Stellenwert: Wert einer Stelle (Einer, Zehner, Hunderter) [[pkbsr 2]]
 
 ## Bücher und Medien
 - DZLM: Informationen für Lehrkräfte „Halbschriftliche Rechenstrategien“

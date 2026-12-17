@@ -60,13 +60,21 @@ Ein Liter entspricht einem Kubikdezimeter: 1 l = 1 dm³. [[ptbsi 31]]
 - **Stufen:** erst direkt vergleichen (aufeinanderlegen), dann zerlegen, dann mit Einheitsquadraten auslegen und zählen. [[pkcwfl 1]]
 
 ## Wortschatz
-- Flächeninhalt: Größe einer Fläche
-- Umfang: Länge des Randes
-- Einheitsquadrat: kleines Quadrat zum Auslegen
-- flächengleich: gleich großer Flächeninhalt, auch bei verschiedener Form
-- Rauminhalt: wie viel in einen Körper hineinpasst
-- Einheitswürfel: kleiner Würfel zum Ausmessen von Körpern
-- Quadratzentimeter (cm²): Fläche eines Quadrats mit 1 cm Seitenlänge
+- die Fläche: geometrisches Objekt; sie ist etwas anderes als der Flächeninhalt, der eine Größe ist [[brgg 119–121]]
+- der Flächeninhalt: Größe einer ebenen Figur; Frage: „Wie viele Plättchen passen hinein?“ [[pkcwfl 1]]
+- der Umfang: Größe der Randlinie; Frage: „Wie lang ist der Rand?“ [[brgg 119–121]]
+- die Randlinie: geometrisches Objekt, dessen Länge der Umfang ist [[brgg 119–121]]
+- das Einheitsquadrat: Quadrat als Maßeinheit zum Auslegen; Flächen werden danach nach der Anzahl der Einheitsquadrate sortiert [[pkcwfl 1]]
+- das Kästchen: Einheitsquadrat auf kariertem Papier; Flächeninhalte werden durch Auszählen der Kästchen bestimmt [[lisarf 2]]
+- auslegen: indirektes Vergleichen von Flächen mit Einheitsquadraten [[pkcwfl 1]]
+- das direkte Vergleichen: Flächen werden durch Aufeinanderlegen verglichen [[pkcwfl 1]]
+- zerlegen: Flächen in vergleichbare Teilfiguren zerlegen [[pkcwfl 1]]
+- zusammensetzen: Formen zu flächengleichen Figuren zusammensetzen [[pkcwfl 1]]
+- flächengleich: Figuren mit gleichem Flächeninhalt, auch bei verschiedener Form [[pkcwfl 1]]
+- umfangsgleich: Flächen mit gleichem Umfang; sie können unterschiedlich groß sein [[brgg 119–121]]
+- der Rauminhalt: wird mit Einheitswürfeln ausgemessen; Körper werden über Einheitswürfel verglichen [[pkcwgk 1]]
+- der Einheitswürfel: Würfel als Maßeinheit zum Ausmessen von Körpern [[pkcwgk 1]]
+- der Kubikdezimeter: ein Liter entspricht einem Kubikdezimeter (1 l = 1 dm³) [[ptbsi 31]]
 
 ## Bücher und Medien
 - PIKAS: Unterricht – Raum und Form – Ebene Figuren – Flächeninhalt (pikas.dzlm.de)

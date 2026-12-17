@@ -201,23 +201,57 @@ Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Die
 - **Fordern:** Fischregionen mit der Tabelle vergleichen, Prall- und Gleithang erklären, Hochwasserschutz und Wanderhindernisse diskutieren, Zeigerarten.
 
 ## Wortschatz
-- Quelle: Stelle, an der Grundwasser aus dem Boden tritt
-- Oberlauf, Mittellauf, Unterlauf: Abschnitte eines Flusses
-- Mündung: Stelle, an der ein Fluss in einen größeren Fluss, einen See oder das Meer fließt
-- Leitfisch: Fisch, der für eine Region eines Flusses typisch ist
-- Strömung: Fließbewegung des Wassers
-- Prallhang: Außenufer einer Kurve, das das Wasser ausspült
-- Gleithang: Innenufer einer Kurve, an dem sich Sand und Kies ablagern
-- Kolk: tiefe Stelle im Bach oder Fluss
-- Hochwasser: Der Fluss führt sehr viel Wasser.
-- Wasserführung: Wassermenge, die ein Fluss führt
-- Staustufe: Bauwerk, das den Fluss aufstaut
-- Fischtreppe: Hilfe, über die Fische ein Wehr überwinden
-- Wanderfisch: Fisch, der zum Laichen weit wandert
-- Brackwasser: Mischung aus Süß- und Salzwasser
-- Aue: Land am Fluss, das bei Hochwasser überflutet wird
-- Zeigerart: Tier, dessen Vorkommen etwas über die Wasserqualität verrät
-- Renaturierung: Wiederherstellen eines natürlichen Gewässers
+### Vom Ursprung zur Mündung
+- das Fließgewässer: Gewässer, das sein Wasser transportiert; stehende Gewässer speichern es [[tpw 24]]
+- der Bach: kleines Fließgewässer; der Übergang zum Fluss ist fließend, meist setzt man ihn bei etwa 5 m Breite an [[tpw 26]]
+- der Fluss: größeres Fließgewässer; die Gewässerfibel nennt als Grenze: tiefer als 150 cm und breiter als 5 m [[gwf 48–49]]
+- die Quelle: Stelle, an der Grundwasser an die Oberfläche tritt; jedes Fließgewässer beginnt als Quelle [[tpw 26]]
+- das Grundwasser: Wasser im Boden, das als Quellwasser an die Oberfläche tritt [[tpw 26]]
+- der Oberlauf: Abschnitt unter der Quelle mit schnellem, kühlem, sauerstoffreichem Wasser über Steinen und Kies [[gwf 48–49]]
+- der Mittellauf: Abschnitt, in dem die Strömung nachlässt und sich Kies und Sand ablagern [[gwf 48–49]]
+- der Unterlauf: Abschnitt mit trägem Wasser, Sand und Schlamm am Grund und weniger Sauerstoff [[gwf 48–49]]
+- die Mündung: Stelle, an der ein Fließgewässer ins Meer oder in einen See fließt; breit, langsam und trüb [[gwf 48–49]]
+- das Gefälle: Neigung des Gewässerbetts; in Mittelgebirgen und Alpen haben viele Bäche ein starkes Gefälle [[tpw 28]]
+- die Strömung: Fließbewegung des Wassers; sie nimmt durch Reibung zum Boden und zu den Rändern hin ab [[tpw 29]]
+- die Wasserführung: Wassermenge eines Fließgewässers [[tpw 24]]
+- das Brackwasser: Mischung aus Süß- und Salzwasser in der Flussmündung [[tpw 31]]
+- die Gezeiten: Ebbe und Flut, die in der Mündung Süß- und Salzwasser mischen [[tpw 31]]
+### Quelle und Gebirgsbach
+- die Quellregion: Bereich der Quelle mit kaltem, nährstoffarmem Wasser, in dem meist noch keine Fische leben [[tpw 26–27]]
+- die Kalkquellflur: Quellbereich mit sehr kalkhaltigem Wasser, in dem sich Quelltuff bildet [[tpw 27]]
+- der Quelltuff: Kalkablagerung an Quellen mit „hartem“ Wasser; es bilden sich mächtige Tuffbänke [[tpw 27]]
+- der Prallhang: Außenseite einer Kurve; die Strömung wäscht das Ufer aus, es entstehen Steilufer mit tiefen Kolken [[tpw 28]]
+- der Gleithang: Innenseite einer Kurve; die schwächere Strömung lagert feines Material ab [[tpw 28]]
+- der Kolk: tiefe Stelle im Gewässer, die durch Strömung entsteht [[tpw 28]]
+- der Gumpen: Vertiefung im Bach; an der Oberfläche von Gumpen und Kolken ist die Temperatur etwa so hoch wie in der Tiefe [[tpw 24]]
+- das Kerbtal: V-förmiges Tal mit steilen Hängen, das sich ein Bach eingeschnitten hat [[tpw 28–29]]
+- der Wildbach: Bergbach mit starkem Gefälle, der bei Gewitterregen innerhalb von Minuten reißend wird [[tpw 31–32]]
+### Fischregionen
+- die Fischregion: Abschnitt eines Flusses, in dem für Fische jeweils andere Lebensbedingungen herrschen; es gibt bis zu fünf [[tpw 24]]
+- der Leitfisch: Fisch, nach dem eine Fischregion benannt ist und der dort typischerweise vorkommt [[tpw 24]]
+- die Forellenregion: Region mit starkem Gefälle, hoher Strömung und sehr hohem Sauerstoffgehalt; Leitfisch ist die Bachforelle [[tpw 25]]
+- die Äschenregion: Region mit klarem, sauerstoffreichem Wasser; Leitfisch ist die Äsche [[tpw 25]]
+- die Barbenregion: Region mit leicht trübem Wasser, das sich im Sommer bis 18 °C erwärmt; Leitfisch ist die Barbe [[tpw 25]]
+- die Brachsenregion: Region mit langsamem, trübem Wasser und schlammigem Boden; Leitfisch ist der Brachsen [[tpw 25]]
+- die Kaulbarsch-/Flunderregion: Region an der Mündung ins Meer, in der Ebbe und Flut spürbar sind; Leitfische sind Kaulbarsch und Flunder [[tpw 25]]
+### Anpassung und Bewohner
+- die Haftorgane: Körperteile, mit denen sich Bachtiere festhalten, z. B. Schleimsohlen, Haftscheiben, Saugnäpfe, Haken [[tpw 29]]
+- das Totwasser: strömungsarme Bereiche unter und hinter Steinen, in denen Bachtiere Schutz suchen [[tpw 29]]
+- die Köcherfliegenlarve: Larve, die sich anheften oder zur Beschwerung Steinchen in ihren Köcher einbauen kann [[tpw 29]]
+- der Lückenraum: Raum zwischen den Kieseln unter dem Bachbett, in den sich Kleinlebewesen bei Trockenheit zurückziehen [[tpw 32]]
+### Hochwasser und Verbauung
+- das Hochwasser: sehr hohe Wassermenge, z. B. wenn Schneeschmelze mit starkem Regen zusammenfällt [[tpw 31]]
+- die Trockenheit: Zeit ohne Niederschläge, in der die Wassermenge sinkt und kleine Bäche ganz trocken fallen können [[tpw 32]]
+- der Rückhalteraum: Fläche, die bei Hochwasser Wasser zurückhält und nach und nach wieder abgibt [[tpw 32]]
+- die Aue: Land am Fluss, das bei Hochwasser Wasser aufnimmt; Lebensraum für über 12.000 Arten [[gwf 61]]
+- die Staustufe: Querbauwerk, das den Fluss aufstaut und für wandernde Tiere ein Hindernis ist [[tpw 25–26]]
+- der Wanderfisch: Fisch, der zum Laichen weit wandert, z. B. Lachs, Meerforelle, Stör und Aal [[tpw 25–26]]
+- die Fischtreppe: Bauwerk, das Fischen hilft, Staustufen zu überwinden [[tpw 25–26]]
+- das Geschiebe: Gestein und Kies, die ein Fließgewässer am Boden transportiert [[tpw 25–26]]
+### Gewässergüte
+- das Saprobiensystem: biologisches Verfahren, das Organismen danach einteilt, wie widerstandsfähig sie gegen Verunreinigungen sind [[tpw 32]]
+- die Gewässergüte: Maß für die Belastung eines Gewässers mit organischen Stoffen; es gibt die Güteklassen I bis IV [[tpw 33]]
+- die Indikatorart: Art, die für eine bestimmte Güteklasse typisch ist [[tpw 32]]
 
 ## Bücher und Medien
 - BMLEH: *Entdecke das Wasser – Die kleine Gewässerfibel* (kostenlos)

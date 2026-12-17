@@ -87,13 +87,14 @@ Der Fachlehrplan Mathematik Sachsen-Anhalt (Stand 01.08.2026) verlangt, „erste
 - **Hinweis:** Auch ohne Geräte möglich – Unplugged-Aufgaben sind gleichwertig.
 
 ## Wortschatz
-- Anweisung: Vorschrift, die beim Abarbeiten eines Programms ausgeführt wird
-- Block: mehrere Anweisungen zusammengefasst
-- Algorithmus: genaue Schritt-für-Schritt-Anleitung
-- Befehl: einzelne Anweisung
-- Programmcode: aufgeschriebene Befehle
-- Schleife: Wiederholung von Befehlen
-- debuggen: Fehler im Programm finden
+- der Algorithmus: ausführbare Handlungsvorschrift zur Lösung eines Problems; seine Schritte sind eindeutig, und er liefert nach endlicher Zeit ein Ergebnis [[giprim 19]]
+- die Anweisung: Vorschrift, die im Rahmen der Abarbeitung eines Programms auszuführen ist, z. B. „zeichne Quadrat“ [[pkedform 5]]
+- der Block: Mehrere Anweisungen (Sequenzen von Anweisungen) stellen einen Block dar [[pkedform 5]]
+- die Schleife: Schleifen ermöglichen, Anweisungen oder Blöcke mehrfach hintereinander auszuführen [[pkedform 5]]
+- das Programm: Ein Computerprogramm arbeitet alle Anweisungen und Blöcke der Reihe nach ab, von oben nach unten und von links nach rechts [[pkedform 5]]
+- die Syntax: Die Programmiersprache hat eine feste Syntax: Sachverhalte sind mit einem vordefinierten und begrenzten Wortschatz zu beschreiben [[pkedform 5]]
+- die blockbasierte Programmierumgebung: formal reduzierte Anwendung, die grundlegende Konzepte verdeutlicht [[pkdinfsteck 1]]
+- der Ozobot: farbsensorgesteuerter Roboter, der Geschwindigkeits- und Richtungsanweisungen umsetzen kann [[pkdinfstat 41–54]]
 
 ## Bücher und Medien
 - PIKAS-Fortbildung „Informatische Bildung“ (Modul 6, pikas.dzlm.de)

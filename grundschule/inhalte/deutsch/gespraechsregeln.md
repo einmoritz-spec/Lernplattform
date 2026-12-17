@@ -107,15 +107,32 @@ Auffälligkeiten im Bereich des Sprachhandelns (Kommunikation/Pragmatik) ab dem 
 - **Unsere Wohlfühlregeln** (Kl. 3–4): Kann es Regeln zum Wohlfühlen geben, die alle verstehen und nachvollziehen können? Wenn sich Lernende aktiv an der Ausgestaltung ihrer Klassenregeln beteiligen, kann dies tatsächlich gelingen. [[fm-2023-2 22–27]]
 
 ## Wortschatz
-- Gesprächsregel: Abmachung, wie wir miteinander sprechen
-- Sprecherwechsel: Wer gerade spricht, gibt das Wort an den Nächsten weiter
-- Ich-Botschaft: sagen, wie es mir geht, ohne anzuklagen
-- Feedback: Rückmeldung
-- moderieren: ein Gespräch leiten
-- Redestein: Gegenstand, der zum Sprechen berechtigt
-- Argument: Begründung für eine Meinung
-- Protokoll: Schriftliche Zusammenfassung
-- Streitschlichter: Kind, das bei Konflikten vermittelt
+### Regeln und Verhalten
+- die Gesprächsregel: deutlich und zusammenhängend sprechen, den Gesprächspartner ansehen, Äußerungen folgen, ausreden lassen [[sks 38]]
+- die Gesprächskonvention: Sprecherwechsel, Initiieren, Aufrechterhalten und Beenden von Gesprächen [[sks 12]]
+- der Sprecherwechsel: geeignete Pausen setzen, um den Übergang zu zeigen; auch Turn-Taking genannt [[sks 38]]
+- der Blickkontakt: gehört zu den Gesprächsregeln [[sks 38]]
+- das Zuhörverhalten: Schulen des Zuhörverhaltens: Bewusstmachen des Eindrucks beim Sprecher; metasprachliche Reflexion über unterschiedliches Zuhörverhalten [[sks 65]]
+- die Metasprache: Einsetzen zur Kommentierung und Einschätzung der Äußerungen Anderer: Für mich klang es so, als ob … [[sks 65]]
+- die Reparatur: gezielte Umsetzung eigeninitiierter Reparaturen, die die Bedürfnisse des Kommunikationspartners berücksichtigen (ab 7 Jahre) [[sks 12]]
+- die Anrede- und Höflichkeitsformel: Das Duzen/Siezen wird erlernt, wenn das Verständnis für soziale Rollen vorliegt [[sks 12]]
+- die Kohärenz: beim Thema bleiben [[sks 38]]
+- die wertschätzende Kommunikation: u. a. Würdigung aller sprachlichen Beiträge und spezifisch formuliertes Lob [[sks 41]]
+- die Rückmeldung: Formulierungen für Mitschüler: Dein Werk gefällt mir, weil …; Ich gebe dir noch einen Tipp: …; Mir gefällt gut, dass … [[sks 41]]
+### Gesprächsformen
+- der Erzählkreis: freier Austausch, jeder kommt dran [[ohne Beleg]]
+- der Morgenkreis: Wiederholen gemeinsam ausgehandelter Gesprächsregeln, Vorgeben von Satzanfängen und Unterstützen des Sprecherwechsels [[sks 65]]
+- der Klassenrat: Anliegen, Lob, Konflikte, Beschlüsse [[ohne Beleg]]
+- das Partnergespräch: Think – Pair – Share (auch Ich – Du – Wir): Jedes Kind schreibt zunächst eigene Ideen auf, dann stellen sich die Lernenden in Partner- oder Kleingruppenarbeit gegenseitig ihre Ideen vor [[fm-2023-2 22–27]]
+- die Murmelphase: Bevor in der gesamten Klasse eine Aufgabe besprochen wird, besprechen die Schülerinnen und Schüler sie mit einem Partner oder in der Kleingruppe [[sks 69]]
+- die Diskussion: Argumente austauschen, Meinungen begründen [[ohne Beleg]]
+- die Debatte: gegensätzliche Ansichten stehen sich gegenüber und werden sachlich von verschiedenen Rednern vertreten; Entscheidungen werden gemeinsam auf Basis begründeter Meinungen getroffen [[gsm-2024-1 7]]
+- das Argument: Erst durch eine Begründung wird eine Meinung zu einem Argument [[gsm-2024-1 7]]
+- die Positionslinie: Vorübung zum Debattieren; ein Ende der Linie am Boden steht für „Ich stimme vollständig zu“, das andere für Ablehnung [[gsm-2024-1 7]]
+- das philosophische Gespräch: offene Fragen ohne richtige Antwort, ergebnisoffen; Gesprächskreis, eindeutige Regeln und ein Zeichen für den Redner organisieren das Zuhören [[gsm-2024-1 13–14]]
+- das Interview: Präzise Fragen und Nachfragen entscheiden darüber, ob man an die wichtigen Informationen gelangt; konzentriertes Zuhören ist das Schlüsselmoment [[gsm-2023-1 10]]
+- das Fishbowl: Innenkreis diskutiert, Außenkreis beobachtet [[ohne Beleg]]
+- der Redestein: auch Gesprächsstein; unterstützt den Sprecherwechsel [[sks 65]]
 
 ## Bücher und Medien
 - *Das kleine Ich bin ich* (Mira Lobe) – Gesprächsanlass zu Identität

@@ -97,7 +97,30 @@ Literatur weckt innere Bilder und Klänge – „Kino im Kopf“. Bildnerische u
 ![Handelnd und produktiv mit Literatur](deutsch/handlungs-produktionsorientiert.svg)
 
 ## Wortschatz
-- handlungsorientiert: auf Selbsttätigkeit gerichtet, verbindet Denken, Sinne und Gefühl [[spin06hpo 247]]
-- produktionsorientiert: Kinder schreiben selbst literarisch zu Texten [[spin06hpo 247]]
-- Rezeptionsästhetik: Theorie, nach der Lesende den Sinn eines Textes mitschaffen [[spin06hpo 250]]
-- Parallelgeschichte: eigene Geschichte nach dem Muster eines Textes [[spin06hpo 253]]
+### Grundbegriffe
+- handlungsorientiert: verweist auf einen Unterricht, der auf Selbsttätigkeit setzt und kognitive, sinnliche und gefühlsmäßige Zugänge verbindet [[spin06hpo 247]]
+- produktionsorientiert: betont das eigene literarische Schreiben – bis hin zu begrenzten Verfahren wie dem Wiederherstellen einer vertauschten Versfolge [[spin06hpo 247]]
+- der handelnde Umgang mit Texten: für alle Formen geläufiger Ausdruck [[spin06hpo 247]]
+- die Rezeptionsästhetik: Wer liest, schafft den Sinn mit – der Text ist wie eine Partitur, die erst in der Vorstellung erklingt [[spin06hpo 250]]
+- die Reformpädagogik: betonte das Schöpferische im Kind und kritisierte das Frage-Antwort-Spiel der Lehrerfrage [[spin06hpo 249]]
+- die szenische Interpretation: gehört zu diesem Ansatz [[spin06hpo 254–255]]
+- die Gemachtheit von Texten: Wer weggelassene Wörter einsetzt oder aus einer anderen Perspektive umschreibt, kommt ihr auf die Spur [[spin06hpo 252–253]]
+### Operative Verfahren
+- das operative Verfahren: durch einfache Eingriffe ins sprachliche Material gewinnen Kinder Einsichten; passt zum entdeckenden Lernen [[spin10 220]]
+- Wörter einsetzen: einzelne Wörter weglassen und Vorschläge sammeln [[spin10 221–222]]
+- entflechten: ineinandergeschobene Texte wieder trennen [[spin10 221–222]]
+- die Reihenfolge herstellen: vertauschte Verse oder Strophen ordnen [[spin10 221–222]]
+- in Verse umbrechen: bei Gedichten Fließtext in Verse umbrechen [[spin10 221–222]]
+### Textproduktive Verfahren
+- das textproduktive Arbeiten: Kinder schreiben selbst in literarischer Form zu Texten; fordert mehr Kreativität als operative Verfahren und fördert die Vorstellungsbildung [[spin10 222]]
+- die Leerstelle: fehlende Textstellen füllen [[spin06hpo 250]]
+- der innere Monolog: für jüngere Kinder einfach „Stell dir vor, du bist …: Was denkst und fühlst du gerade?“ – oder Denkblasen wie im Comic [[spin10 224–227]]
+- die Parallelgeschichte: eine erfundene Parallelgeschichte kann Verstehen zeigen und anstoßen [[spin06hpo 252–253]]
+- die Fortsetzung: an einer Wendestelle schreiben oder einen anderen Schluss erfinden [[spin10 224–227]]
+- die Rollenbiografie: eine Figur in Ich-Form vorstellen und von der Klasse befragen lassen [[spin10 224–227]]
+- der Perspektivwechsel: aus der Sicht einer anderen Figur, eines Tieres oder Gegenstands erzählen [[spin10 224–227]]
+### Bildnerisch und musisch
+- das Strukturlegen: Gruppen stellen mit Spielfiguren, Gegenständen oder Knetfiguren eine Szene abbildhaft oder symbolisch auf einem Tisch dar und besprechen sie [[spin10 229]]
+- die Klangcollage: zu zweit oder zu dritt pro Zeile ein Wort finden, das sich vertonen lässt, und eine Klangcollage aufführen oder aufnehmen [[karst21 29]]
+- das Orff-Instrument: wird in der Grundschule vor allem zu literarischen Texten eingesetzt [[spin10 229]]
+

@@ -96,14 +96,12 @@ Zum Abschluss der Reihe entwerfen Gruppen zu einem neuen Körper (**Quader, quad
 - **Inter-Netzzo:** Ebenengeometrische Abbildungen (1. und 2. Faltzustand) fordern vor allem die visuelle Wahrnehmung, raumgeometrische (3. und 4. Faltzustand) das räumliche Vorstellen und Denken. [[pkcinz 260–262]]
 
 ## Wortschatz
-- Würfelnetz: Sechs zusammenhängende Quadrate, die sich zu einem Würfel falten lassen
-- Netzfläche: Eine Fläche (ein Quadrat) im Netz
-- zusammenfalten: Das Netz an den Kanten zum Körper falten
-- hochklappen: Eine Netzfläche an einer Kante nach oben klappen
-- gegenüberliegend: Flächen, die sich am Würfel nicht berühren
-- Viererstange: Vier Quadrate in einer Reihe
-- Schachtelnetz: Fünf Quadrate, die sich zu einer offenen Schachtel falten lassen
-- drehen, spiegeln: Ein Netz in eine andere Lage bringen – es bleibt dasselbe Netz
+- das Würfelnetz: Sechs zusammenhängende Quadratflächen, die so angeordnet sind, dass sie sich zu einem Würfel zusammenfalten lassen [[pkcwnb 1–2]]
+- das Hexomino: Würfelnetze gehören mathematisch zu den Hexominos, da sie aus sechs zusammenhängenden Quadratflächen bestehen [[pkcwnb 1–2]]
+- die Viererstange: Sie ergibt beim Falten einen Ring („Mantel“) um den Würfel, dann braucht man nur noch auf jeder Seite eine Fläche [[pkcinz 251]]
+- gegenüberliegend: Mental ermitteln, welche Würfelnetzflächen sich gegenüberliegen; beim Spielwürfel ergeben die Punkte auf zwei gegenüberliegenden Seiten zusammengezählt immer 7 [[pkcwnu4 2]]
+- das Schachtelnetz: Quadrat-Fünflinge, die sich zu einer offenen Schachtel zusammenfalten lassen [[pkcinz 257–258]]
+- das Raumvorstellungsvermögen: Fähigkeit, mental mit geometrischen Objekten zu operieren [[pkcwnb 1]]
 
 ## Bücher und Medien
 - PIKAS: Unterrichtsreihe „Würfelnetze handlungsorientiert entdecken“ und Lernumgebung „Inter-Netzzo“ (pikas.dzlm.de)

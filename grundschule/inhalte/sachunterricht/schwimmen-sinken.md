@@ -82,12 +82,18 @@ Gegenstände (Holz, Stein, Radiergummi, Alu-Folie, Kork, Münze) vorher vermuten
 - **Sicherheit:** Wasser auf dem Boden: Rutschgefahr; Handtücher bereitlegen.
 
 ## Wortschatz
-- schwimmen: bleibt an der Oberfläche
-- sinken: geht unter
-- Auftrieb: Kraft des Wassers nach oben
-- Vermutung: was ich glaube, bevor ich es teste
-- Dichte: Wie schwer ein Stoff bei gleicher Größe ist
-- verdrängen: Wasser wegschieben
+### Schwimmen und Sinken
+- schwimmen: Holz, Kork und Styropor schwimmen; ein Körper schwimmt, wenn er im Mittel leichter ist als das Wasser, das er verdrängt [[ohne Beleg]]
+- sinken: Metall, Stein und Glas sinken (als Klumpen) [[ohne Beleg]]
+- der Auftrieb: drückt Gegenstände nach oben; er ist so groß wie das Gewicht des verdrängten Wassers [[ohne Beleg]]
+- verdrängen: Ein als Boot geformter Knetklumpen schwimmt, weil er mehr Wasser verdrängt [[ohne Beleg]]
+- die Dichte: Schwere bei gleicher Größe; Wasser hat eine Dichte von 1 g/cm³ [[ohne Beleg]]
+- der Hohlraum: Form und Hohlräume entscheiden mit; so schwimmen auch große Stahlschiffe [[ohne Beleg]]
+- das Salzwasser: Bei Salzwasser ist der Auftrieb größer (Totes Meer) [[ohne Beleg]]
+### Forschen
+- der Forscherkreislauf: Frage, Vermutung, Versuch planen, durchführen, beobachten, Ergebnis formulieren und erklären, neue Fragen [[ohne Beleg]]
+- die Vermutung: wird vorher festgehalten und darf auch falsch sein [[ohne Beleg]]
+- das forschende Lernen: in fünf Phasen: Lernumgebung vorbereiten, Vorstellungen äußern, frei explorieren, gezielt experimentieren, präsentieren [[gsm-2023-6 30–32]]
 
 ## Bücher und Medien
 - Löwenzahn: Folgen zu Schiffen und Wasser

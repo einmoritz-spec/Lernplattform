@@ -82,11 +82,24 @@ Schriftliche Rechenverfahren sind Konventionen, die von den Schülern in der Reg
 - **Voraussetzung:** ein verständiger sicherer Umgang mit dem Malkreuz. [[pkbmsk8a 153]]
 
 ## Wortschatz
-- Faktor: Zahl, die multipliziert wird
-- Produkt: Ergebnis der Multiplikation
-- Teilprodukt: Ergebnis einer Teilrechnung
-- Malkreuz: Tabelle zum stellenweisen Multiplizieren
-- Übertrag: wird im Sinn behalten und im nächsten Schritt dazugerechnet
+### Rechnen und Zahlen
+- multiplizieren: malnehmen; jede Ziffer des zweiten Faktors wird mit jeder Ziffer des ersten Faktors multipliziert [[pkbsr 5]]
+- die Multiplikation: Rechenart des Malnehmens; hier als schriftliches Verfahren [[pkbsmdm 3]]
+- der Faktor: Zahl, die multipliziert wird; die Faktoren werden in einer Zeile nebeneinander notiert [[pkbsmdm 3]]
+- das Produkt: Ergebnis der Multiplikation [[pkbhsm 1]]
+- der Multiplikator: der „Vervielfacher“; beim schriftlichen Rechnen steht er rechts [[pkbhsm 2]]
+- das Teilprodukt: Ergebnis einer Teilrechnung; es wird entsprechend seinem Stellenwert unter dem zweiten Faktor angeordnet [[pkbsr 5]]
+- das kleine Einmaleins: damit muss beim schriftlichen Verfahren nur gerechnet werden; die sichere Beherrschung ist unverzichtbar [[pkbsr 5]]
+- die Ziffer: das schriftliche Verfahren ist Ziffernrechnen nach genau definierten Regeln [[pkbhsm 1]]
+- der Stellenwert: Wert einer Stelle (Einer, Zehner, Hunderter) [[pkbsr 2]]
+### Das Verfahren
+- der Algorithmus: festes Verfahren des schriftlichen Rechnens, hier der Multiplikationsalgorithmus [[pkbmsk8a 153]]
+- das Normalverfahren: schriftliches Verfahren, in dem jede Ziffer des zweiten Faktors mit jeder Ziffer des ersten multipliziert wird [[pkbhsm 1]]
+- der Übertrag: bei einem zweistelligen Teilergebnis wird die Einerziffer notiert und die Zehnerziffer als Übertrag für die nächste Stelle im Sinn behalten [[pkbsr 5]]
+- das Malkreuz: halbschriftliche Notation in Tabellenform; die Faktoren werden zerlegt, jeder Teilsummand wird mit jedem anderen multipliziert [[pkbhsm 1]]
+- halbschriftlich: Rechnen mit Zahlganzheiten, mit flexibel einsetzbaren Vorgehensweisen, in der Regel von „groß nach klein“ [[pkbhsm 1]]
+- schrittweise: halbschriftliche Vorgehensweise; ein oder beide Faktoren werden zerlegt, die Teilprodukte berechnet und untereinander notiert, zuletzt werden alle Teilsummanden addiert [[pkbhsm 1]]
+- Nepersche Streifen: von John Neper erfundenes Rechenmittel, als Papierversion ein schriftliches Verfahren; es wird stellenwertweise multipliziert und stellengerecht schräg addiert [[pkbhsm 1]]
 
 ## Bücher und Medien
 - PIKAS: Von der halbschriftlichen zur schriftlichen Multiplikation (Haus 5)

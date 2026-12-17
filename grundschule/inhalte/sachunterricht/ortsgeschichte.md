@@ -64,12 +64,24 @@ Wie hat sich der Ort verändert? Wachsende Stadt, schrumpfendes Dorf, Strukturwa
 - **Hinweis:** Kinder aus anderen Orten ihre Herkunftsorte einbringen lassen.
 
 ## Wortschatz
-- Denkmal: erinnert an Menschen oder Ereignisse
-- Chronik: Aufzeichnung der Geschichte eines Ortes
-- Denkmalschutz: Schutz alter Gebäude
-- Gedenkstätte: Ort der Erinnerung
-- Stolperstein: Gedenkstein im Gehweg
-- Archiv: Sammlung alter Schriftstücke
+### Geschichte im Ort
+- die Ortsgeschichte: Geschichte eines Ortes, die an Gebäuden, Namen und Denkmälern sichtbar ist [[ohne Beleg]]
+- der Straßenname: kann verraten, nach wem oder was etwas benannt wurde [[ohne Beleg]]
+- der Ortsname: Endungen wie -rode, -leben, -dorf, -hausen verraten Geschichte [[ohne Beleg]]
+- das Wappen: Zeichen eines Ortes, das Geschichte sichtbar macht [[ohne Beleg]]
+- die Inschrift: Schrift an Gebäuden und Denkmälern [[ohne Beleg]]
+- die Gedenktafel: Tafel mit Jahreszahlen, die an etwas erinnert [[ohne Beleg]]
+- die Burgruine: wird im Unterricht wie von Archäologen erforscht, vom ersten Eindruck über Funde bis zum Forschungskongress [[gsm-2024-6 6–8]]
+### Erinnern und Schützen
+- das Denkmal: erinnert an Menschen oder Ereignisse [[ohne Beleg]]
+- die Gedenkstätte: erinnert an Menschen und Ereignisse [[ohne Beleg]]
+- der Stolperstein: Gedenkstein, der an Verfolgte der NS-Zeit erinnert [[ohne Beleg]]
+- die Erinnerungskultur: Umgang mit dem Erinnern, z. B. an Lebensgeschichten jüdischer Kinder [[ohne Beleg]]
+- der Denkmalschutz: Schutz alter Gebäude, damit sie als Zeugnisse der Vergangenheit erhalten bleiben [[ohne Beleg]]
+- das kulturelle Erbe: Zeugnisse der Vergangenheit, für die Kinder Verantwortung erleben [[ohne Beleg]]
+### Wandel
+- der Strukturwandel: Wandel des Ortes, neben wachsender Stadt, schrumpfendem Dorf und Zuwanderung [[ohne Beleg]]
+- die Zuwanderung: neue Bewohner, die einen Ort verändern [[ohne Beleg]]
 
 ## Bücher und Medien
 - Heimatvereine, Ortschronisten

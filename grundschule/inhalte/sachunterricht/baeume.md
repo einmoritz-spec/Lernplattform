@@ -308,14 +308,50 @@ Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum ode
 - **Sicherheit:** Giftige Früchte (Eibe, Goldregen, Kastanie), nicht in den Mund nehmen; Zecken beachten.
 
 ## Wortschatz
-- Laubbaum: Baum mit Blättern
-- Nadelbaum: Baum mit Nadeln
-- Krone: Äste und Blätter oben am Baum
-- Jahresring: zeigt ein Jahr Wachstum
-- Rinde: Äußere Schicht des Stammes
-- Knospe: Anlage für Blätter oder Blüten
-- Bestimmungsschlüssel: Ja-Nein-Anleitung zum Bestimmen
-- Mischwald: Wald aus Laub- und Nadelbäumen
+### Aufbau und Gruppen
+- der Baum: hat einen Stamm, der sich oben zur Krone verzweigt [[ohne Beleg]]
+- der Stamm: Hauptteil des Baumes, der sich oben zur Krone verzweigt [[ohne Beleg]]
+- die Krone: oberer, verzweigter Teil des Baumes mit Ästen und Blättern [[ohne Beleg]]
+- der Strauch: hat mehrere gleich starke Triebe direkt am Boden (Haselnuss, Holunder) [[ohne Beleg]]
+- der Laubbaum: Baum mit breiten Blättern, die er meist im Herbst abwirft (Eiche, Buche, Ahorn, Linde, Birke, Rosskastanie) [[wf 12–43]]
+- der Nadelbaum: Baum mit schmalen Nadeln, meist immergrün (Fichte, Kiefer, Tanne) [[wf 12–43]]
+- immergrün: ganzjährig grün; die meisten Nadelbäume behalten ihre Nadeln [[wf 12–43]]
+- die Lärche: Nadelbaum, der im Herbst seine Nadeln abwirft [[wf 38–39]]
+- der Mischwald: Wald aus verschiedenen Baumarten; er übersteht Dürren und Stürme besser als Monokulturen [[wf 80–81]]
+- die Monokultur: Wald aus nur einer Baumart [[wf 80–81]]
+### Bäume bestimmen
+- der Bestimmungsschlüssel: führt über Ja-Nein-Fragen zum Ergebnis (z. B. Blätter oder Nadeln?) [[wb 17–18, 51]]
+- die Blattform: Merkmal zum Bestimmen: Eiche gebuchtet, Ahorn handförmig gelappt, Kastanie gefingert, Buche eiförmig, Eberesche gefiedert [[wb 17–18, 51]]
+- gebuchtet: Blattform der Eiche [[wb 17–18, 51]]
+- gelappt: Blattform des Ahorns (handförmig gelappt) [[wb 17–18, 51]]
+- gefingert: Blattform der Rosskastanie [[wb 17–18, 51]]
+- gefiedert: Blattform der Eberesche [[wb 17–18, 51]]
+- ganzrandig: Blattrand ohne Einschnitte, z. B. bei der Rotbuche [[wb 17–18, 51]]
+- die Rinde: äußere Schicht des Stammes; zur Bestimmung nutzt man sie: Birke weiß, Buche glatt und grau, Eiche rissig [[wb 17–18, 51]]
+- die Frucht: Merkmal zum Bestimmen: Eichel, Buchecker, Ahorn-„Nase“, Kastanie, Zapfen [[wb 17–18, 51]]
+- die Eichel: Frucht der Eiche [[wb 17–18, 51]]
+- die Buchecker: Frucht der Rotbuche, roh leicht giftig [[wb 17–18, 51]]
+- die Flügelfrucht: Frucht des Bergahorns, auch „Nase“ genannt [[wb 17–18, 51]]
+- der Zapfen: Frucht der Nadelbäume; bei der Fichte hängend, bei der Tanne aufrecht [[wf 28–29]]
+### Baum im Jahreslauf
+- die Knospe: wird schon im Spätsommer angelegt; im Frühjahr pumpt der Baum nur noch Wasser hinein [[wb 12–13, 38, 51]]
+- der Laubfall: Abwerfen der Blätter im Herbst; ein Trenngewebe am Blattstiel schließt vorher die Leitungsbahnen [[wb 12–13, 38, 51]]
+- die Herbstfärbung: erscheint, wenn das Blattgrün abgebaut wird [[wb 12–13, 38, 51]]
+- das Blattgrün: Farbstoff der Blätter, der vor dem Laubfall abgebaut wird [[wb 12–13, 38, 51]]
+- die Nadel: schmales Blatt der Nadelbäume mit dickem Wachsüberzug, fester Haut und versenkten Spaltöffnungen [[wb 12–13, 38, 51]]
+- die Spaltöffnung: Öffnung in der Nadel, durch die kaum Wasser verloren geht [[wb 12–13, 38, 51]]
+- die Fotosynthese: Vorgang, bei dem Bäume Sauerstoff abgeben und Kohlenstoffdioxid binden [[wf 31]]
+- der Frühblüher: Pflanze, die das Licht im Buchenwald nutzt, bevor sich das Laubdach im Mai schließt [[wb 12–13, 38, 51]]
+### Wuchs und Alter
+- der Jahresring: zeigt ein Jahr Wachstum; breite Ringe bedeuten ein gutes Jahr, schmale Ringe magere Jahre [[wf 31]]
+- das Frühholz: helles, großes Holz, das der Baum im Frühjahr bildet [[wf 31]]
+- das Spätholz: dunkles, schmales Holz, das zum Herbst hin entsteht [[wf 31]]
+- die Dendrochronologie: Bestimmung des Wachstumsjahres alter Hölzer anhand der Ringfolgen [[wb 20–21, 26–27, 38–39, 48, 65]]
+- das Mastjahr: Jahr, in dem es reichlich Bucheckern gibt, nur alle sechs bis zehn Jahre [[wb 7–78]]
+- der Wildverbiss: Fressen der Knospen durch Rehe, besonders an der Weißtanne [[wb 7–78]]
+- der Borkenkäfer: befällt geschwächte Bäume und zerstört unter der Rinde die Wasserleitungen [[wf 80]]
+- der Waldumbau: Maßnahme der Försterinnen und Förster, um Wälder widerstandsfähiger zu machen [[wf 80–81]]
+- die Biodiversität: Vielfalt an Pflanzen und Tieren, die verschiedene Baumarten schaffen [[wf 80–81]]
 
 ## Bücher und Medien
 - *Welcher Baum ist das?* (Kosmos)

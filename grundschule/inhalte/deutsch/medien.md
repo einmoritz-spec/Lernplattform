@@ -78,13 +78,28 @@ Hörspiel, Podcast, Erklärvideo, Fotostory, Klassenzeitung, Blog, Stop-Motion-F
 - **Hinweis:** Elternarbeit: Mediennutzung ist Familiensache; Altersfreigaben besprechen.
 
 ## Wortschatz
-- Medien: Mittel zur Information (Zeitung, Radio, Internet)
-- Suchmaschine: Programm, das Internetseiten findet
-- Fake News: falsche Nachricht
-- Urheberrecht: Recht der Person, die etwas geschaffen hat
-- Quelle: Ursprung einer Information
-- Datenschutz: Schutz persönlicher Daten
-- Faktencheck: Prüfung, ob etwas stimmt
+### Medien und Medienkompetenz
+- die Medien: Bücher, Fernsehen, Hörspiele, Videospiele, Apps, Streaming, Social Media [[ohne Beleg]]
+- die Medienkompetenz: umfasst Nutzen, Verstehen, Gestalten und Reflektieren [[ohne Beleg]]
+- das Hörspiel: wird wie ein literarischer Text erschlossen: Figuren, Handlung, Gestaltungsmittel wie Musik und Geräusche [[ohne Beleg]]
+- das Erklärvideo: Die Kinder erarbeiten Informationen und produzieren daraus ein eigenes Erklärvideo [[gsm-2023-1 27]]
+- der Podcast: Kinder erklären darin z. B., wie Tiere an ihren Lebensraum angepasst sind [[gsm-2026-1 18]]
+- die Literaturverfilmung: Die Kinder lernen schrittweise, wie sie entsteht, und verfilmen ihre Lektüre [[gsm-2021-6 43]]
+- der Medienverbund: Lesen im Medienverbund – die Kinder schreiben Kapitel der Klassenlektüre szenisch um und verfilmen sie [[gsm-2021-6 43]]
+- die Medienproduktion: Schritt vom Medienkonsum zur Medienproduktion: Die Lernenden gestalten aktiv, statt nur zuzuschauen [[fm-2026-1 36–37]]
+### Recherchieren
+- die Informationskompetenz: den Bedarf an Informationen erkennen, diese gezielt aufspüren, bewerten und anwenden – über alle Kanäle [[gsm-2023-1 2–4]]
+- die Kindersuchmaschine: eigens für Kinder gestaltetes Angebot im Internet, um Informationen zu finden [[gsm-2023-1 2–4]]
+- die Gütequalität: Kriterium beim Bewerten von Informationen – wissenschaftlich gestützt oder fake? [[gsm-2023-1 2–4]]
+- die Quelle: Sie wird notiert; beim Faktencheck werden Quellen geprüft [[gsm-2022-4 51–52]]
+- der Datenschutz: keine persönlichen Daten angeben [[ohne Beleg]]
+- das Urheberrecht: Bilder und Texte nicht einfach kopieren [[ohne Beleg]]
+- das Recht am eigenen Bild: wird bei der Medienproduktion thematisiert [[ohne Beleg]]
+### Falschmeldungen erkennen
+- die Fake News: täuschen etwas vermeintlich Authentisches vor, um Aufmerksamkeit, Klicks oder persönliche Daten zu gewinnen [[gsm-2022-4 51–52]]
+- der Faktencheck: Prüfung von Informationen in fünf Schritten: fiktiv oder Fake News? – Wo wurde der Text gefunden? – Quellen prüfen – Informationen vergleichen – Gestaltung des Textes untersuchen [[gsm-2022-4 51–52]]
+- fiktiv: Märchen und Sagen haben keinen Anspruch auf Wahrheit [[gsm-2022-4 51–52]]
+- die Rückwärts-Bildersuche: Möglichkeit zu prüfen, ob ein Bild echt ist [[gsm-2022-4 51–52]]
 
 ## Bücher und Medien
 - fragFINN, Blinde Kuh, Helles Köpfchen (Kindersuchmaschinen)

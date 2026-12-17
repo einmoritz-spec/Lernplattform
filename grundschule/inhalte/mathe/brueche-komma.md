@@ -155,15 +155,37 @@ Die **Komma-trennt-Strategie** ist sehr intuitiv: Vor der Behandlung der Dezimal
 - **Hinweis:** Fachbegriffe (Zähler, Nenner) erst nach dem Erleben einführen; Kommazahlen mit Stellenwerten mitsprechen.
 
 ## Wortschatz
-- Bruch: Anteil eines Ganzen
-- halb, Viertel, Dreiviertel
-- Kommaschreibweise: Größenangabe mit Komma, z. B. 2,50 €
-- Zähler: Zahl über dem Bruchstrich; gibt an, wie viele Teile betrachtet werden
-- Nenner: Zahl unter dem Bruchstrich; gibt an, in wie viele gleich große Teile das Ganze zerlegt ist
-- Stammbruch: Bruch mit dem Zähler 1
-- echter Bruch: Zähler kleiner als Nenner (¾); unechter Bruch: Zähler mindestens so groß wie der Nenner (5/3)
-- gemischte Zahl: z. B. 1⅔
-- Zehntel, Hundertstel, Tausendstel: Stellenwerte rechts vom Komma
+### Bruchteile und Bruchschreibweise
+- der Bruch: Anteil eines Ganzen; in Größenangaben bezeichnet er zusammen mit der Maßeinheit eine Größe [[pwb 19–22]]
+- das Ganze: Anteile müssen immer in Bezug zu ihrem Ganzen und einem Teil interpretiert werden [[pkemibr4 1]]
+- der Teil: Die Teile eines Ganzen müssen gleich groß sein, nur dann ist die Zerlegung mathematisch korrekt [[pkemibr4 1]]
+- der Anteil: Gesucht ist der Anteil eines Ganzen (3 von 4 gleich großen Pizzastücken, also ¾ der Pizza) [[pwb 19–22]]
+- gleich groß: Es reicht nicht, das Ganze in drei Teile zu unterteilen, um ⅓ darzustellen – zentral ist, dass alle Teile gleich groß sind [[pwb 25]]
+- das Halbe: Zerlegt man das Ganze in 2 gleich große Teile, erhält man Halbe [[pwb 25]]
+- das Drittel: ein Drittel (⅓) ist eins von drei gleich großen Teilen eines Ganzen [[pwb 25]]
+- das Viertel: Zerlegt man das Ganze in 4 gleich große Teile, erhält man Viertel [[pwb 25]]
+- das Dreiviertel: ¾ als „3 Viertel“ [[pwb 19–22]]
+- der Zähler: gibt an, wie viele der gleich großen Teile betrachtet werden [[pwb 26–27]]
+- der Nenner: gibt an, in wie viele gleich große Teile das Ganze zerlegt wird [[pwb 26–27]]
+- der Stammbruch: Bruch mit dem Zähler 1 [[pwb 25]]
+- der echte Bruch: Bruch, dessen Zähler kleiner als der Nenner ist [[pwb 26–27]]
+- der unechte Bruch: Bruch, dessen Zähler nicht kleiner als der Nenner ist; er lässt sich auch als gemischte Zahl schreiben [[pwb 26–27]]
+- die gemischte Zahl: Schreibweise für einen unechten Bruch, z. B. 5/3 = 1⅔ [[pwb 26–27]]
+- gleichwertig: Verschiedene Brüche beschreiben die gleiche Zahl: aus ⅔ werden 4/6 und 8/12 [[pwb 43]]
+- der Bruchstreifen: Anschauungsmittel, mit dem Anteile von Mengen sowie die Gleichwertigkeit von Brüchen anschaulich bestimmt werden können [[pkemibr2 1]]
+- der Operator: Bruch als multiplikative Handlungsanweisung, z. B. „⅗ von 30 kg“ aus „teile durch 5“ und „verdreifache“ [[pwb 19–22]]
+### Kommazahlen und Größen
+- die Maßzahl: Brüche treten in Sachsituationen kombiniert mit einer Maßeinheit auf und bezeichnen Größen [[pwb 18, 20]]
+- die Kommaschreibweise: Größenangaben in dezimaler Darstellung, z. B. 1,50 m oder 0,08 € [[pkdfrikomp 2]]
+- die Dezimalzahl: Das Stellenwertsystem wird nach rechts fortgesetzt [[pwb 177–178]]
+- das Komma: steht zwischen Einer- und Zehntelstelle [[pwb 182]]
+- der Stellenwert: Der linke Stellenwert ist immer das 10-Fache, der rechte der zehnte Teil [[pwb 182]]
+- die Stellenwerttafel: Eine Brücke bilden einheitenbasierte Stellenwerttafeln (m, dm, cm, mm) [[pwb 175]]
+- das Zehntel: 1 Zehntel bedeutet, dass die Einheit in 10 gleich große Teile unterteilt und ein Teil davon betrachtet wird [[pwb 177–178]]
+- das Hundertstel: Der Einer wird fortgesetzt entbündelt in Zehntel, Hundertstel, Tausendstel [[pwb 177–178]]
+- das Tausendstel: Der Einer wird fortgesetzt entbündelt in Zehntel, Hundertstel, Tausendstel [[pwb 177–178]]
+- die Endnull: Angehängte Endnullen rechts vom Komma ändern die Größe nicht [[pwb 182]]
+- die Zwischennull: Zwischennullen zeigen leere Stellen an [[pwb 182]]
 
 ## Bücher und Medien
 - Padberg, F. & Wartha, S. (2017): Didaktik der Bruchrechnung. Springer Spektrum – Kap. 3 (Einführung) und Kap. 11–14 (Dezimalbrüche)

@@ -188,14 +188,46 @@ Die Leckerfibel nennt hierzu keine Hygiene- oder Allergiehinweise. Für die Prax
 - **Sprache:** Verben zur Bildanleitung konjugieren, Sinneswörter sammeln.
 
 ## Wortschatz
-- Kerngehäuse: Mitte des Apfels mit den Kernen, fünf Kammern
-- Fruchtfleisch: essbarer Teil der Frucht
-- Blütenansatz: Rest der Blüte unten am Apfel
-- Handelsklasse: Einteilung von Obst und Gemüse nach Aussehen
-- Bundmöhren: Möhren, die mit ihrem Grün verkauft werden
-- Krallengriff: sichere Handhaltung beim Schneiden
-- Sinnesparcours: Stationen zum Sehen, Riechen, Hören, Fühlen und Schmecken
-- Exoten: Obst aus warmen Ländern, das bei uns nicht wächst
+### Obst und Gemüse
+- das Obst: essbare Früchte oder Samen von Pflanzen; dazu zählen auch Nüsse [[oss 1, 3]] [[ods 12]]
+- das Gemüse: bringt Farbe, Geschmack und Nährstoffe auf den Teller; in der Ernährungspyramide hat es drei Bausteine [[oss 1]]
+- das Kernobst: Obstgruppe, zu der der Apfel gehört [[oss 3]]
+- das Steinobst: Obstgruppe [[oss 3]]
+- das Beerenobst: Obstgruppe [[oss 3]]
+- das Schalenobst: Obstgruppe [[oss 3]]
+- die Zitrusfrucht: Obstgruppe; wächst bei uns nicht [[oss 3]]
+- der Exot: Obst, das bei uns nicht wächst [[oss 3]]
+- die Ballaststoffe: Stoffe in Obst und Gemüse, neben Vitaminen, Mineralstoffen, Spurenelementen und sekundären Pflanzenstoffen [[oss 1]]
+- der sekundäre Pflanzenstoff: gibt einem Gemüse z. B. seine Farbe; die meisten sitzen in oder unter der Schale [[lef 25]]
+- das Vitamin: fettlösliche Vitamine verwertet der Körper nur mit Fett; andere sind wasserlöslich [[lef 17]]
+### Ein Apfel von innen
+- die Blüte: aus ihr wächst der Apfel heraus [[oss 3]]
+- der Blütenansatz: Blütenrest, den man am Apfel noch erkennt [[oss 3]]
+- der Kern: dient der Fortpflanzung [[oss 3]]
+- das Kerngehäuse: Mitte des Apfels mit fünf Kammern [[oss 3]]
+- das Fruchtfleisch: bildet eine zusätzliche Schutzhülle um die Kerne [[oss 3]]
+- die Schale: schützt vor dem Austrocknen [[oss 3]]
+- der Stiel: Verbindung zum Baum [[oss 3]]
+- das Polyphenol: Stoff im Fruchtfleisch, der mit dem Sauerstoff der Luft zu braunen Farbstoffen reagiert [[oss 2]]
+- die Zitronensäure: hält das Braunwerden von Apfelstücken auf [[oss 2]]
+### Wo es wächst
+- bestäuben: Bienen übertragen Blütenstaub; Kirschen gibt es nur, wenn Bienen die Blüten bestäuben [[mog 4, 12]]
+### Der Weg der Möhre
+- die Waschmöhre: Möhre, die gewaschen und lose oder verpackt verkauft wird [[mot 3]]
+- die Bundmöhre: Möhre, die mit ihrem Grün verkauft wird [[mot 3]]
+- die Snackmöhre: schlanke Möhre [[mot 3]]
+- die Babymöhre: mundgerecht geschnittene und geschälte Möhre [[mot 3]]
+- die Bio-Möhre: Möhre, die auf besondere Art angebaut wurde [[mot 3]]
+- das Fließband: Band in der Fabrik, auf das die Möhren abgeladen werden [[mot 13]]
+### Aussehen und Qualität
+- die Handelsklasse: Fast alle Früchte im Geschäft haben die Handelsklasse I [[oss 2]]
+- der Schönheitsfehler: Flecken, ungewöhnliche Form oder Druckstellen, die Obst nicht schlechter schmecken lassen [[oss 2]]
+- unperfekt: Obst oder Gemüse mit Flecken, ungewöhnlicher Form oder Druckstellen, aber ohne Faulstellen [[oss 2]]
+- die Blindverkostung: Probieren ohne zu sehen; sie widerlegt, dass nur Schönes schmeckt [[oss 2]] [[mes 12]]
+### Mit allen Sinnen
+- der Sinnesparcours: Stationen mit je einer Station für Auge, Nase, Ohr, Hand und Zunge [[mog 6]] [[sas 12–15]]
+- das SinnExperiment: Probieren mit allen Sinnen nach festen Spielregeln [[mot 2, 4, 17]]
+- der Krallengriff: sichere Haltung beim Schneiden: Eine Hand formt eine Kralle und hält das Gemüse, die andere schneidet vor den Fingerknöcheln [[sas 13]] [[mot 2]]
 
 ## Bücher und Medien
 - BZfE: *Mission: Obst und Gemüse erkunden*, *Muss Obst immer schön sein?*, *Wie kommt die Möhre auf den Teller?* – siehe Literatur

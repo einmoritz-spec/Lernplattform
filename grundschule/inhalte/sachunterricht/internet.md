@@ -84,13 +84,32 @@ Quellen vergleichen, **Absender** ansehen, **Datum**, **Beweisbild**. Künstlich
 - **Hinweis:** Nicht alle Kinder haben Geräte; Schulgeräte nutzen; Nutzungsregeln der Schule beachten.
 
 ## Wortschatz
-- Browser: Programm für Internetseiten
-- Passwort: geheimes Kennwort
-- Datenschutz: Schutz persönlicher Informationen
-- Cybermobbing: Mobbing im Internet
-- Server: Computer, der Daten bereitstellt
-- Link: Verbindung zu einer Seite
-- Cookie: Kleine Datei der Webseite
+### Grundbegriffe
+- das Internet: weltweites Netz aus vielen Computern; Informationen werden über Server zu Geräten geschickt [[ohne Beleg]]
+- der Server: Über Server werden Informationen zu Geräten geschickt [[ohne Beleg]]
+- das World Wide Web: Teil des Internets [[ohne Beleg]]
+- der Browser: Programm zum Öffnen von Internetseiten (Webseiten, Links) [[ohne Beleg]]
+- die Suchmaschine: findet Internetseiten zu Suchbegriffen [[ohne Beleg]]
+- die Kindersuchmaschine: zum Beispiel fragFINN, Blinde Kuh, Helles Köpfchen [[ohne Beleg]]
+- die Hardware: Geräte zum Anfassen, zum Beispiel Bildschirm, Tastatur, Maus [[ohne Beleg]]
+- die Software: Programme und Apps [[ohne Beleg]]
+- die Datei: kann man erstellen, speichern, öffnen und wiederfinden [[ohne Beleg]]
+- der Ordner: kann man erstellen, speichern, öffnen und wiederfinden [[ohne Beleg]]
+- die Künstliche Intelligenz: kann Texte und Bilder erzeugen; nicht alles ist echt [[ohne Beleg]]
+### Sicher im Netz
+- das Passwort: sicher ist es lang, mit Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen; man gibt es nicht weiter [[ohne Beleg]]
+- die persönlichen Daten: Name, Adresse, Telefonnummer, Schule und Fotos teilt man nicht ungefragt [[ohne Beleg]]
+- die Schadsoftware: Gefahr beim Öffnen unbekannter Links oder Anhänge [[ohne Beleg]]
+- der Screenshot: sichert bei Cybermobbing Beweise [[ohne Beleg]]
+- das Cybergrooming: gezieltes Ansprechen von Kindern durch Erwachsene im Internet mit dem Ziel, sexuelle Kontakte anzubahnen; schon die Anbahnung ist strafbar [[gsm-2025-3 24–25]]
+- der Messenger: Täter wechseln für den weiteren Kontakt von Plattformen auf private Messenger [[gsm-2025-3 24–25]]
+- das Cybermobbing: Beleidigungen oder bloßstellende Fotos in Chats verbreiten sich schnell und bleiben gespeichert [[ohne Beleg]]
+- blockieren: hilft bei Cybermobbing, neben nicht antworten, Beweise sichern und Erwachsene informieren [[ohne Beleg]]
+### Datenschutz und Prüfen
+- der Datenschutz: Daten sind wertvoll (Werbung, Profile); das Internet speichert Spuren [[ohne Beleg]]
+- die Einwilligung: wird bei Apps und Cookies verlangt [[ohne Beleg]]
+- das Recht am eigenen Bild: Fotos anderer darf man nur mit Erlaubnis verschicken [[ohne Beleg]]
+- der Absender: Beim kritischen Prüfen sieht man ihn an, ebenso das Datum [[ohne Beleg]]
 
 ## Bücher und Medien
 - Internet-ABC (internet-abc.de) mit Surfschein

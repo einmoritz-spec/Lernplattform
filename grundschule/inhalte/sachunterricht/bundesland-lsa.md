@@ -61,12 +61,26 @@ Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser 
 - **Hinweis:** Vorkenntnisse über das Land sehr unterschiedlich; Heimatorte der Kinder einbeziehen.
 
 ## Wortschatz
-- Landeshauptstadt: Sitz der Landesregierung
-- Kreisstadt: Hauptort eines Landkreises
-- Börde: Fruchtbare Landschaft
-- Biosphärenreservat: Schutzgebiet, in dem Mensch und Natur zusammenleben
-- Brocken: Höchster Harzberg
-- Himmelsscheibe: Fund von Nebra
+### Land und Verwaltung
+- das Bundesland: Teil Deutschlands mit eigener Landesregierung und eigenem Landtag; Sachsen-Anhalt wurde 1990 wiedergegründet [[ohne Beleg]]
+- die Landeshauptstadt: Sitz der Landesregierung; in Sachsen-Anhalt ist es Magdeburg [[ohne Beleg]]
+- der Landkreis: Verwaltungseinheit; Sachsen-Anhalt hat 11 Landkreise [[ohne Beleg]]
+- die Kreisstadt: Hauptort eines Landkreises [[ohne Beleg]]
+- die kreisfreie Stadt: Stadt ohne Landkreis; in Sachsen-Anhalt Magdeburg, Halle und Dessau-Roßlau [[ohne Beleg]]
+- der Landtag: Parlament des Landes; er sitzt in Magdeburg [[ohne Beleg]]
+- das Landeswappen: vereint Zeichen der früheren Landesteile, u. a. Adler und den Bären von Anhalt [[ohne Beleg]]
+### Landschaft
+- die Altmark: flaches Tiefland im Norden mit Wäldern und Elbniederung [[ohne Beleg]]
+- die Börde: Landschaft mit sehr fruchtbaren Böden (Weizen, Zuckerrüben); die Magdeburger Börde liegt in der Mitte [[ohne Beleg]]
+- der Brocken: höchster Berg Sachsen-Anhalts (1 141 m) im Harz [[ohne Beleg]]
+- die Elbe: Fluss, an dem Magdeburg liegt [[ohne Beleg]]
+- die Saale: Fluss, an dem Halle liegt [[ohne Beleg]]
+- das Saale-Unstrut-Gebiet: Hügelland mit Weinbau [[ohne Beleg]]
+### Natur und Kultur
+- das Biosphärenreservat: Schutzgebiet, z. B. Mittelelbe mit Elbebiber und Auenwäldern [[ohne Beleg]]
+- der Nationalpark: Schutzgebiet für Natur; in Sachsen-Anhalt der Nationalpark Harz mit Luchs und Brockenbahn [[ohne Beleg]]
+- das Welterbe: von der UNESCO geschützte Stätte, z. B. Quedlinburg, Naumburger Dom, Bauhaus in Dessau [[ohne Beleg]]
+- die Himmelsscheibe von Nebra: rund 3 600 Jahre alt, älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[ohne Beleg]]
 
 ## Bücher und Medien
 - Landtag Sachsen-Anhalt: Angebote für Schulen

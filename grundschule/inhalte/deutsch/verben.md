@@ -112,13 +112,42 @@ Wer ein Verb sucht, das treffender sagt, was man eigentlich meint, findet es im 
 - **Hinweis:** Bei Mehrsprachigkeit auf Hilfsverben und Konjugation besonders achten.
 
 ## Wortschatz
-- Verb: Tätigkeitswort
-- Grundform: Form mit -en am Ende
-- Personalform: Form, die zur Person passt
-- Präteritum: Vergangenheit in Erzählungen
-- Infinitiv: Grundform des Verbs
-- Konjugation: Verändern des Verbs nach Person und Zeit
-- Hilfsverb: sein, haben, werden
+### Das Verb
+- das Verb: Tunwort, Zeitwort; drückt aus, was jemand tut, was geschieht oder in welchem Zustand sich jemand oder etwas befindet [[gsg 34]]
+- die Grundform: Infinitiv; in dieser Form stehen Verben im Wörterbuch (lachen, sitzen) [[gsg 35]]
+- der Infinitiv: Grundform des Verbs [[gsg 35]]
+- der Wortstamm: Teil des Verbs neben der Endung (sing-en, bastel-n) [[gsg 35]]
+- die Endung: Verben bestehen aus mindestens zwei Teilen, dem Wortstamm und einer Endung [[gsg 35]]
+- das Hilfsverb: haben, sein und werden bilden zusammengesetzte Zeitformen [[gsg 46, 47]]
+- das reflexive Verb: rückbezügliches Verb; das Wörtchen sich bezieht sich zurück auf das Subjekt [[gsg 37]]
+- das unechte reflexive Verb: kann mit und ohne das Wörtchen sich benutzt werden (lieben – sich lieben) [[gsg 37]]
+- das echte reflexive Verb: braucht immer das Wörtchen sich (sich freuen, sich beeilen) [[gsg 38]]
+- der Imperativ: Befehlsform; damit wird jemand direkt angesprochen [[gsg 39]]
+- die Verbvalenz: Verben rufen Szenen mit ein, zwei oder drei Mitspielern hervor [[gd-79 25–28]]
+### Konjugation
+- die Konjugation: Veränderung des Verbs, je nachdem wer etwas tut und wann etwas geschieht [[gsg 35]]
+- die Personalform: ich turne, du turnst … [[ssf 78]]
+- das regelmäßige Verb: verändert sich nur wenig oder schwach (suchen – Er suchte seine Brille.) [[gsg 35]]
+- das unregelmäßige Verb: verändert sich stark (essen – Er aß wenig.) [[gsg 35]]
+- die 1. Person: Eine Person meint sich selbst (ich) oder sich selbst und andere (wir) [[gsg 36]]
+- die 2. Person: Eine oder mehrere Personen werden direkt angesprochen (du, ihr) [[gsg 36]]
+- die 3. Person: Es wird über Personen gesprochen (er, sie, es, sie) [[gsg 36]]
+- das starke Verb: bildet die Vergangenheitsformen mit dem Ablaut, einem systematischen Wechsel im Stammvokal (trinken – trank – getrunken) [[gsm-2022-1 12]]
+- das schwache Verb: bildet die Tempora mit dem Dentalsuffix -t- (lachte, gelacht) [[gsm-2022-1 12]]
+- das Partizip II: endet bei starken Verben auf -en, bei schwachen Verben auf -t [[gsm-2022-1 12]]
+### Zeitformen
+- das Tempus: Zeitform des Verbs; passend zu den drei Zeitstufen früher, jetzt, später [[gsg 40]]
+- die Zeitstufe: früher, jetzt, später [[gsg 40]]
+- das Präsens: Gegenwartsform; wird verwendet, wenn man ausdrücken will, was gerade geschieht oder was immer gültig ist [[gsg 41]]
+- das Präteritum: 1. Vergangenheitsform; wird verwendet für das, was schon einige Zeit zurückliegt, vor allem in Märchen, Geschichten und Erzählungen [[gsg 43]]
+- die Erzählzeit: anderer Name für das Präteritum [[gsg 43]]
+- das Perfekt: 2. Vergangenheitsform; wird meistens verwendet, wenn man über etwas Vergangenes spricht [[gsg 45]]
+- die Sprechvergangenheit: anderer Name für das Perfekt [[gsg 45]]
+- die zusammengesetzte Zeitform: Perfekt und Futur; werden mit Hilfsverben gebildet [[gsg 46, 47]]
+- das Futur: Zukunftsform; wird mit dem Hilfsverb werden gebildet [[gsg 47]]
+### Aktiv und Passiv
+- das Aktiv: Mit Verbformen im Aktiv sagt man, was eine Person oder Sache macht [[gsg 48–49]]
+- das Passiv: Mit Verbformen im Passiv wird gesagt, was mit einer Person oder Sache gemacht wird; wird mit dem Hilfsverb werden gebildet [[gsg 48–49]]
 
 ## Bücher und Medien
 - ANTON-App: Verben und Zeitformen

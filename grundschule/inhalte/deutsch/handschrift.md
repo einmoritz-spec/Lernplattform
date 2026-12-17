@@ -104,13 +104,32 @@ Ob Handschreiben dem Tastaturschreiben überlegen ist, lässt sich nach der Fors
 - **Hinweis:** Bei Schreibschwierigkeiten Ergotherapie oder Schreibmotorik-Training erwägen; Linkshänder gezielt unterstützen.
 
 ## Wortschatz
-- Lineatur: Linien im Heft
-- Oberlänge: Teil eines Buchstabens über der Mittelzone
-- Unterlänge: Teil unter der Grundlinie
-- Grundschrift: Druckschrift mit Ausgangsschwüngen
-- Schwungübung: Übung für gleichmäßige Bewegungen
-- Ausgangsschrift: Schrift, die in der Schule gelehrt wird
-- Verbindung: Übergang zwischen Buchstaben
+### Schriftformen
+- die Druckschrift: Fachname Gemischt-Antiqua; die Kinder lernen sie in fast allen Bundesländern zuerst [[barkow15 12]]
+- die Gemischt-Antiqua: Fachname der Druckschrift [[barkow15 12]]
+- die Ausgangsschrift: verbundene Schrift, die bisher meist am Ende des 1. oder im 2. Schuljahr in einem Schreiblehrgang folgte [[gsv13 3]]
+- die Lateinische Ausgangsschrift: nach dem Zweiten Weltkrieg aus der Deutschen Normalschrift von 1941 übernommen; verschnörkelte Großbuchstaben, viele Deckstriche [[siegen19 3]]
+- die Vereinfachte Ausgangsschrift: 1972 in der Bundesrepublik eingeführt; Großbuchstaben den Druckbuchstaben angepasst, alle Kleinbuchstaben beginnen und enden an der Mittellinie [[siegen19 3–4]]
+- die Schulausgangsschrift: 1968 in der DDR eingeführt; Kleinbuchstaben ähnlich der LA, schlichte Großbuchstaben [[siegen19 4–5]]
+- die Grundschrift: vom Grundschulverband entwickelt; eine an der Leseschrift orientierte Schreibschrift [[gsv13 4–5]]
+- der Wendebogen: Kleinbuchstaben, die in der Leseschrift rechts mit einem Abstrich enden, erhalten ihn; er kann zur Verbindung mit dem nächsten Buchstaben anregen [[gsv13 4–5]]
+- die Übergangsschrift: bewegungsgünstige, formklare Schrift auf dem Weg zu einer verbundenen, flüssigen Handschrift [[lpdth26 19]]
+- die Siegener Erklärung: plädiert (2019) für eine verbundene Schrift von Anfang an, konkret für die SAS als erste und einzige Schrift [[siegen19 2–3, 5]]
+### Schreiben lernen
+- die Handschrift: Feinmotorik, Wahrnehmung und Denken zugleich; Ziel ist eine individuelle, leserliche und flüssige Handschrift [[gsv13 13]]
+- die Lineatur: Kinder orientieren sich an ihr (Ober-, Mittel- und Unterlänge); das Grundschrift-Konzept lässt Kinder anfangs ohne Lineatur oder nur auf einer Grundlinie schreiben [[gsv13 13]]
+- die Schwungübung: Das Lernen beginnt mit Schwungübungen, geht über Buchstabenformen zu Wörtern und Sätzen [[gsv13 13]]
+- die Bewegungsrichtung: Buchstaben werden in festgelegter Bewegungsrichtung geschrieben [[gsv13 13]]
+- die Schreibmotorik: umfasst vier Teilkompetenzen: Schreibdruck dosieren, Schreibtempo steuern, Form üben, Schreibrhythmus finden [[gd-88 4–5]]
+- die Automatisierung: Geübte Schreiber denken nicht mehr über Form und Bewegungsablauf der Buchstaben nach; das macht Kapazität frei für das Planen und Formulieren eines Textes [[gd-88 4–5]]
+- hierarchieniedrig: Handschreiben ist eine hierarchieniedrige Tätigkeit [[gd-88 4–5]]
+- der Schreibrhythmus: gleichmäßige, flüssige Bewegungen [[gd-88 4–5]]
+- die Flüssigkeit: lässt sich objektiv nur mit einer digitalen Aufzeichnung der Schreibbewegung messen [[odersky18 19–20]]
+### Haltung
+- die Schreibhaltung: gerader Rücken, aufrecht sitzen, beide Füße am Boden, Blatt oder Heft leicht schräg [[ohne Beleg]]
+- die Stifthaltung: Es gibt individuell verschiedene günstige Stifthaltungen; entscheidend ist, dass der Stift locker in alle Schreibrichtungen bewegt werden kann, der Schreibdruck nicht zu hoch wird und die Haltung (Hand, Arm, Schulter) insgesamt nicht verkrampft ist [[gd-88 15–16]]
+- der Dreipunktgriff: eine unter mehreren günstigen Stifthaltungen, aber nicht die einzige; es gibt keinen wissenschaftlichen Beleg dafür, dass er die beste ist [[gd-88 15–16]]
+- die Schub- und Zugbewegung: Die Schreibbewegung von Linkshändern ist eine Schub- statt einer Zugbewegung [[lpdth26 19]]
 
 ## Bücher und Medien
 - Grundschulverband: Projekt „Grundschrift“ mit Materialien

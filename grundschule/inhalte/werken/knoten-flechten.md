@@ -72,8 +72,19 @@ Auf festem Karton mit Bastelkleber arbeiten; Fäden nicht spannen, sondern aufle
 - **Fordern:** Vierer-Zopf, mehrfarbige Kordeln, Fadenbild mit Schattierungen.
 
 ## Wortschatz
-- Überhandknoten: einfacher Knoten
-- Schlaufe: gebogener Fadenbogen
-- Kordel: gedrehte, feste Schnur
-- flechten: Stränge abwechselnd übereinanderlegen
-- Strang: ein Bündel Fäden
+- knoten: ein Verfahren der 1. Schulstufe, z. B. einen Knoten binden [[oot 16, 38]]
+- der Überhandknoten: einfacher Knoten zum Anbinden oder Festknoten und, mit zwei Fäden, zur Fadenverlängerung [[lpwe10 14]]
+- der Endknoten: gehört beim Nähen zum Vorbereiten des Fadens [[lpwe26 13]]
+- der Schuhbindeknoten: erst ein einfacher Knoten, dann eine Schlaufe mit einem Ende legen, das andere Ende herumführen und als zweite Schlaufe durch die Öffnung ziehen; als Schmuck heißt er Schleife [[ohne Beleg]]
+- die Schlaufe: Fadenbogen, der beim Schuhbindeknoten gelegt und durch die Öffnung gezogen wird [[ohne Beleg]]
+- die Kordel: durch Drehen eines Fadens hergestellte Schnur; das Drehen gehört im Lehrplan 2026 zu den verbindlichen Fertigungsverfahren [[lpwe26 13]]
+- drehen: einen Faden in eine Richtung verdrehen, bis er sich zu kringeln beginnt [[lpwe26 13]]
+- wickeln: Verfahren der 1. Schulstufe [[oot 16, 38]]
+- flechten: ein Verfahren der 2. Schulstufe [[oot 18, 19, 40]]
+- der Dreier-Zopf: Das Flechten eines Dreier-Zopfes ist im Lehrplan 2026 fakultativ [[lpwe26 13]]
+- das Fadenlegen: Schneiden, Legen und Kleben von Fäden; im Lehrplan 2026 fakultativ [[lpwe26 13]]
+- das freie Fadenlegen: Umrisse von Figuren oder grafischen Formen mit einem Faden nachlegen [[lpwe26 13]]
+- das flächenfüllende Fadenlegen: eine Fläche Reihe an Reihe oder spiralförmig mit Fäden füllen [[lpwe26 13]]
+- trieseln: Schnüre oder Garne aufdrehen [[oot 11]]
+- zwirnen: Verfahren der Lernaufgabe „Wassergeist trifft Feuerball“ [[oot 28]]
+- das Fingerstricken: Verfahren der 2. Schulstufe; in der Lernaufgabe wird mit den Fingern gestrickt [[oot 18, 19, 40]]

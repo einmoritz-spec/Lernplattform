@@ -79,11 +79,26 @@ Schreiben im Netz (Chat, E-Mail, Blog) verlangt **Umgangsregeln** (Netiquette), 
 - **Hinweis:** Vor dem Veröffentlichen Datenschutz und Persönlichkeitsrechte besprechen.
 
 ## Wortschatz
-- Umschalttaste: Taste für Großbuchstaben
-- speichern: Datei sichern
-- Rechtschreibprüfung: Programm, das Fehler markiert
-- formatieren: Aussehen von Text verändern
-- Netiquette: Höflichkeitsregeln im Netz
+### Tastatur und Schreiben
+- die Tastaturkompetenz: Neben dem Zehn-Finger-Schreiben gehören dazu die Orientierung auf verschiedenen Tastaturen und das Zusammenspiel von Maus und Tastatur beim Überarbeiten (Löschen, Verschieben) [[fm-2025-1 2–3]]
+- die Umschalttaste: für die Groß- und Kleinschreibung [[ohne Beleg]]
+- das Zehn-Finger-Schreiben: übertrifft alle anderen gängigen Schreibmethoden hinsichtlich Schnelligkeit und Genauigkeit; bietet ergonomische Vorteile und schafft Kapazität für die höheren Schreibprozesse [[gsm-2024-5 16]]
+- die Zehn-Finger-Grundstellung: die Finger der linken Hand liegen auf den Tasten A, S, D, F, die der rechten auf J, K, L, Ö [[fm-2025-1 18–23]]
+- das Tastaturschreiben: seit den überarbeiteten Bildungsstandards von 2022 in Deutschland verankert; Kinder sollen flüssig, zügig, sicher und korrekt (automatisiert) schreiben können, in Handschrift und mithilfe digitaler Schreibwerkzeuge [[fm-2025-1 2–3]]
+### Textverarbeitung
+- die Textverarbeitung: Programme bedienen: öffnen, speichern mit sinnvollem Dateinamen, Ordner nutzen, drucken [[ohne Beleg]]
+- die Bearbeitungstechnik: z. B. kopieren, einfügen, speichern, rückgängig machen; Sachsen-Anhalt nennt sie ausdrücklich [[ohne Beleg]]
+- speichern: mit sinnvollem Dateinamen, in einem Ordner [[ohne Beleg]]
+- kopieren: Bearbeitungstechnik: Text markieren, kopieren, einfügen, verschieben [[ohne Beleg]]
+- einfügen: Bearbeitungstechnik: Text markieren, kopieren, einfügen, verschieben [[ohne Beleg]]
+- gestalten: Schriftgröße, Fett, Überschrift, Bilder einfügen, Layout [[ohne Beleg]]
+- das Layout: gehört zum Gestalten eines Textes am Computer [[ohne Beleg]]
+### Korrekturhilfen und Netz
+- die Rechtschreibhilfe: mit ihr sollen Kinder kritisch umgehen [[ohne Beleg]]
+- die Rechtschreibprüfung: markiert oder ändert Wörter; findet nicht alle Fehler (z. B. das/dass, Homophone, Groß-/Kleinschreibung im Kontext) und schlägt manchmal Falsches vor, z. B. bei Eigennamen [[ohne Beleg]]
+- die Autokorrektur: ändert Wörter; Kinder lernen, Vorschläge zu prüfen und nicht blind zu vertrauen [[ohne Beleg]]
+- die Netiquette: Umgangsregeln beim Schreiben im Netz (Chat, E-Mail, Blog) [[ohne Beleg]]
+- der Datenschutz: Texte, die online veröffentlicht werden, brauchen die Zustimmung der Eltern und Schutz persönlicher Daten [[ohne Beleg]]
 
 ## Bücher und Medien
 - Kinderseiten: internet-abc.de (Lernmodule zu Computer und Internet)

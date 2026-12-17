@@ -109,13 +109,35 @@ Informierte Lehrkräfte kennen die Unterschiede von Allgemein-, Bildungs- und Fa
 - **Hinweis:** Keine Sprache abwerten; Familiensprachen willkommen heißen.
 
 ## Wortschatz
-- Dialekt: regionale Sprechweise
-- Standardsprache: Hochdeutsch
-- Gebärdensprache: Sprache mit Händen und Mimik
-- Mehrsprachigkeit: Mehr als eine Sprache sprechen
-- Lehnwort: Wort aus einer anderen Sprache
-- Herkunftssprache: Sprache, die ein Kind in der Familie spricht
-- Bildungssprache: Sprache, wie sie in Schule und Büchern gebraucht wird
+### Mehrsprachigkeit
+- simultan: gleichzeitig (Geburt bis 2. Lebensjahr); das Kind wächst im Sinne eines doppelten Erstspracherwerbs von Geburt an mit Deutsch und einer weiteren Familiensprache auf [[sks 9–10, 12, 26]]
+- sukzessiv: nacheinander (ab 2. Lebensjahr); Kinder lernen Deutsch als Zweitsprache [[sks 9–10, 12, 26]]
+- die Mehrsprachigkeit: Sie überfordert Kinder nicht und verursacht keine Sprachstörungen [[sks 9–10, 12, 26]]
+- der Erbsprachenerwerb: Kinder lernen zuerst die Familiensprache und Deutsch erst später systematisch, oft ab dem Kindergarten oder Schulbeginn [[sks 9–10, 12, 26]]
+- das Transferphänomen: Schwierigkeiten mit Aspekten der Phonologie, die in der Herkunftssprache anders geregelt sind als im Deutschen [[sks 18]]
+- das Zwillings-Wort (Cognate): Wörter verschiedener Sprachen, die etwas Ähnliches bedeuten und eine sehr ähnliche Wortform haben [[sks 61]]
+- der herkunftssprachliche Unterricht (HSU): Mehrsprachige Schülerinnen und Schüler lernen u. a., in ihrer nicht-deutschen Sprache zu lesen und zu schreiben [[sks 29]]
+- das Sprachenporträt: Die Kinder bringen auf einer Körpersilhouette Körperteile durch Ausmalen mit ihren Sprachen in Verbindung [[gd-75 6]]
+### Aufbau von Sprachen
+- der Bauplan: Jede Sprache hat ihren individuellen Bauplan; er wird in den ersten Lebensjahren implizit angeeignet [[gsm-2022-4 23]]
+- das Schriftsystem: unterscheidet sich zwischen Sprachen in Schreibrichtung, Zahl der Buchstaben oder Zeichen und Laut-Buchstaben-Beziehung [[gsm-2022-4 23]]
+### Dialekt und Standardsprache
+- der Dialekt: Mundart; regionale Sprachvariante, die sich in Wortschatz, Grammatik und Aussprache von der Standardsprache unterscheidet [[gsm-2026-1 35]]
+- der Akzent: besondere Aussprache einer Standardsprache, beeinflusst von Herkunft oder Muttersprache; betrifft hauptsächlich Lautbildung und Intonation [[gsm-2026-1 35]]
+- das Niederdeutsch: Platt; wird im Norden Sachsen-Anhalts gesprochen, in drei großen Varianten [[ovgund 1]]
+- die Standardsprache: Hochdeutsch; wird überall verstanden und ist in Schule, Schrift und Medien üblich [[ohne Beleg]]
+- das Code-Switching: Kinder lernen zu wechseln und zu wissen, wann welche Sprache passt [[ohne Beleg]]
+- der dialektale Einfluss: kann in der gesprochenen Sprache zu Rechtschreibfehlern führen (grün → krün) [[sks 51]]
+### Gebärden und Kommunikation
+- die Deutsche Gebärdensprache: in Deutschland als eigenständige Sprache anerkannt [[bggs6 1]]
+- die lautsprachbegleitende Gebärde: als Kommunikationsform der deutschen Sprache anerkannt [[bggs6 1]]
+- die Unterstützte Kommunikation (UK): alle therapeutischen und pädagogischen Hilfen und Maßnahmen für Menschen mit einer fehlenden oder eingeschränkten Lautsprache [[sks 53, 83]]
+- der Talker: Kommunikationsgerät mit Sprachausgabe [[sks 53, 83]]
+### Sprachregister
+- das Sprachregister: Allgemein-, Bildungs- und Fachsprache; sie unterscheiden sich in Wortschatz und Grammatik [[sks 40]]
+- die Allgemeinsprache: für Alltagserfahrungen und -handlungen typische Sprache [[sks 41]]
+- die Bildungssprache: für schulisch-akademische Kontexte typische Sprache; auch im Mündlichen durch formale Schriftlichkeit charakterisiert [[sks 41]]
+- die Fachsprache: für bestimmte Fachgebiete typische Sprache [[sks 41]]
 
 ## Bücher und Medien
 - *Irgendwie Anders* (Kathryn Cave) – Gesprächsanlass zu Vielfalt

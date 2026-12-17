@@ -85,14 +85,40 @@ Sand und Salz mischen, in Wasser lösen, filtern (Sand bleibt im Filter), Wasser
 - **Sicherheit:** Haushaltschemikalien nie in den Mund; Hände waschen.
 
 ## Wortschatz
-- Material: woraus etwas gemacht ist
-- elastisch: springt in die alte Form zurück
-- löslich: verteilt sich unsichtbar im Wasser
-- abbaubar: zerfällt in der Natur
-- Eigenschaft: Merkmal eines Stoffes
-- Gemisch: Mehrere Stoffe gemischt
-- Filtern: Feste Stoffe abtrennen
-- Kunststoff: Künstlich hergestellter Stoff
+### Stoffe und Eigenschaften
+- das Material: Alle Gegenstände bestehen aus Materialien (Stoffen) wie Holz, Metall, Glas, Kunststoff, Papier, Stein, Textil, Gummi [[ohne Beleg]] {bild: sachunterricht/stoffe.svg}
+- der Stoff: in der Naturwissenschaft jedes Material, nicht nur Stoff zum Nähen [[ohne Beleg]]
+- die Eigenschaft: Merkmal, nach dem man Materialien unterscheidet, z. B. hart/weich, biegsam/starr, durchsichtig/undurchsichtig [[ohne Beleg]]
+### Eigenschaften testen
+- die Formbarkeit: wird mit Knete getestet [[ohne Beleg]]
+- die Elastizität: Ein Gummiband springt zurück [[ohne Beleg]]
+- elastisch: springt in die alte Form zurück, z. B. Wolle [[ohne Beleg]]
+- die Festigkeit: wird im Bruchtest geprüft [[ohne Beleg]]
+- die Löslichkeit: Zucker und Salz lösen sich in Wasser, Sand nicht [[ohne Beleg]]
+- löslich: löst sich in Wasser [[ohne Beleg]]
+- die Abbaubarkeit: wird getestet, indem man etwas vergräbt und nach Wochen nachsieht [[ohne Beleg]]
+### Natürliche und künstliche Stoffe
+- natürlich: von Natur aus vorhanden, z. B. Holz, Wolle, Baumwolle, Leder, Stein, Ton [[ohne Beleg]]
+- künstlich: hergestellt, z. B. Kunststoff, Glas, Beton, Papier (aus Holz) [[ohne Beleg]]
+- der Kunststoff: wird aus Erdöl hergestellt; langlebig, belastet aber die Umwelt (Mikroplastik) [[ohne Beleg]]
+- das Erdöl: Rohstoff, aus dem Kunststoffe hergestellt werden [[ohne Beleg]]
+- das Mikroplastik: Kunststoffe belasten die Umwelt (Mikroplastik) [[ohne Beleg]]
+### Stoffe verändern sich
+- das Lösen: Zucker oder Salz verschwinden im Wasser, sind aber noch da; Verdunsten lässt Salz zurück [[ohne Beleg]]
+- verdunsten: Verdunsten lässt Salz zurück [[ohne Beleg]]
+- schmelzen: Schmelzen/Erstarren bei Wachs, Schokolade, Eis [[ohne Beleg]]
+- erstarren: Schmelzen/Erstarren bei Wachs, Schokolade, Eis [[ohne Beleg]]
+- rosten: Rosten bei Eisen [[ohne Beleg]]
+- verbrennen: Der Ausgangsstoff bleibt nicht erhalten, neue Stoffe entstehen [[gsm-2023-6 3]]
+- backen: Aus Teig wird Brot [[ohne Beleg]]
+- umkehrbar: Manche Veränderungen lassen sich rückgängig machen, andere nicht [[ohne Beleg]]
+- das Teilchenmodell: Alles besteht aus kleinsten Teilchen, die stets erhalten bleiben; auf der Welt geht nichts verloren [[gsm-2023-6 7–8]]
+### Gemische trennen
+- das Gemisch: mehrere Stoffe gemischt, z. B. Sand-Salz-Wasser, Kies-Sand, Eisen-Sand [[ohne Beleg]]
+- sieben: trennt Gemische [[ohne Beleg]]
+- filtern: trennt Gemische [[ohne Beleg]]
+- sortieren: Sortieren mit Magnet trennt Gemische [[ohne Beleg]]
+- absetzen: Absetzenlassen trennt Gemische [[ohne Beleg]]
 
 ## Bücher und Medien
 - Stiftung Kinder forschen: Lösen und Mischen

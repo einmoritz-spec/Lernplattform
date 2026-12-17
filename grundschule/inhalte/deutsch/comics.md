@@ -87,11 +87,30 @@ Comics lesen und ordnen, Sprechblasen ergänzen, Comics selbst zeichnen (Storybo
 - **Hinweis:** Comics sind kein „Leseersatz“, sondern ein eigenes Lesemedium.
 
 ## Wortschatz
-- Panel: Einzelnes Bild im Comic
-- Sprechblase: Blase mit gesprochenem Text
-- Soundword: Lautmalendes Wort (Peng!)
-- Bilderbuch: Buch, in dem Bilder mit erzählen
-- Storyboard: Skizzenfolge einer Geschichte
+### Comic und Verwandte
+- der Comic: Bildreihungen mit gezeichnetem Bild und Text, erzählender Charakter und Fortsetzungsform; das Besondere ist die enge Verschränkung von Bild, Grafik und geschriebenem Text, die das Auge simultan wahrnimmt [[gsm-2023-5 2]]
+- multimodal: Bild, Sprache und Gestaltung wirken zusammen [[staiger22 3–4]]
+- die Bildlesekompetenz: Details in Bildern entdecken, Mimik und Körperhaltung interpretieren, also Bilder decodieren; gilt als wichtige Kompetenz für das Verständnis der Geschichte [[gsm-2023-5 31–33]]
+- der Medienverbund: interessant für den Unterricht sind Comics im Medienverbund, z. B. zu bekannten Kinderbuchserien [[gsm-2023-5 2]]
+- die Graphic Novel: „grafischer Roman“ (Will Eisner 1978); wird als neue Erzählform sehr viel ernster genommen als das klassische Comicheftchen [[gsm-2023-5 3]]
+- der Manga: Printversion und Trickfilm (Anime) gehören eng zusammen; gedruckte Mangas sind in der japanischen Leserichtung gestaltet, von hinten nach vorne und von rechts nach links [[gsm-2023-5 3]]
+- der Anime: der Trickfilm zum Manga [[gsm-2023-5 3]]
+- das Bilderbuch: lässt sich im Unterschied zum erzählenden Kinderbuch durch die besondere Wechselbeziehung von Bild und Text charakterisieren [[thi 217–218]]
+### Comic-Elemente
+- das Panel: die Kästchen, in die die einzelnen Bilder gezeichnet sind [[gsm-2023-5 12–13]]
+- der Rinnstein: Was sich zwischen den einzelnen Panels abspielt, ist wesentlich für das Verständnis: Die Lesenden müssen zwischen den Einzelbildern eine Verbindung schaffen [[gsm-2023-5 31–33]]
+- die Sprechblase: Italienisch fumetti, weil die Sprechblasen wie Rauchwölkchen aussehen [[gsm-2023-5 2]]
+- die Denkblase: Wolkenform [[ohne Beleg]]
+- die Flüsterblase: gestrichelt [[ohne Beleg]]
+- die Schreiblase: gezackt [[ohne Beleg]]
+- der Erzählkasten: Textkasten, Blocktext [[ohne Beleg]]
+- das Soundword: entsteht, indem Wörter verwendet werden, die bereits klanglich eine Ähnlichkeit zum Gemeinten haben, und die Effekte zusätzlich in ihren Buchstaben als Bild geformt werden [[gsm-2023-5 36]]
+- die Onomatopoesie: Wörter, die klanglich Ähnlichkeit zum Gemeinten haben, z. B. WUMM, KRACH, Zisch [[gsm-2023-5 36]]
+- die Speedline: Bewegungslinie [[ohne Beleg]]
+- die Leserichtung: Mangas haben die japanische Leserichtung: von hinten nach vorne, die Seiten und Panels von rechts oben nach links unten; westlich wird von links nach rechts gelesen [[gd-87 30–32]]
+### Bild und Text im Bilderbuch
+- das textlose Bilderbuch: erzählt allein mit Bildern [[thi 222–223]]
+- der Medienvergleich: Buch, Film und Comic vergleichen [[ohne Beleg]]
 
 ## Bücher und Medien
 - *Die Torte ist weg!* (Thé Tjong-Khing) – Bilderbuch ohne Worte

@@ -94,10 +94,41 @@ Mit Wort und Bild beschilderte Aufhängevorrichtungen (Piktogramme) halten die O
 - **Fordern:** Gerät nach Aufgabe auswählen, Einweisung für Jüngere geben.
 
 ## Wortschatz
-- Zinken: spitze Zähne von Harke und Gabel
-- Stiel: langer Griff eines Gerätes
-- Spaten: Gerät zum Graben
-- Grabegabel: Gabel zum Lockern der Erde
-- Harke: Rechen mit Zinken
-- Gießkanne: Behälter zum Gießen
-
+### Geräte
+- das Kleingerät: z. B. Handhacke und Handgrubber; eignet sich besonders für Anfänger und kleinräumige Arbeiten, etwa auf Hochbeeten [[lkb 30]]
+- das Gerät mit Stiel: für größere Beete besser, man arbeitet schneller und schont den Rücken; die Stiellänge richtet sich nach dem Alter der Kinder [[lkb 30]]
+- der Spaten: Grabearbeiten, Gehölzpflanzung; bei schwerem Boden nur kleine Erdmengen abstechen [[lkb 30]] {bild: schulgarten/geraete/spaten.webp}
+- die Schaufel: Umschichten von lockerem Material, Kompost aufbringen [[lkb 30]] {bild: schulgarten/geraete/schaufel.webp}
+- die Grabegabel: Boden lockern und bearbeiten, gröberes Material umschichten; schont Regenwürmer [[lkb 30]] {bild: schulgarten/geraete/grabegabel.webp}
+- die Mistgabel: unreifen Kompost umsetzen, Heu aufnehmen; nur für lockeres, langfaseriges Material [[lkb 30]] {bild: schulgarten/geraete/mistgabel.webp}
+- der Rechen: auch Harke; Beet vorbereiten, Boden fein krümeln, krautiges Material aufnehmen [[lkb 30]] {bild: schulgarten/geraete/harke.webp}
+- der Grubber: Boden oberflächlich lockern; die Spitzen ermöglichen kleinräumiges Arbeiten [[lkb 30]] {bild: schulgarten/geraete/grubber.webp}
+- der Krail: Universalgerät zum Lockern und Beetvorbereiten (kleiner Krail); mit den Spitzen lässt sich der Boden gut zerkrümeln [[lkb 30]] {bild: schulgarten/geraete/kleiner-krail.webp}
+- der Sauzahn: tiefe Lockerung ohne Umschichten; schont die Bodentiere [[lkb 30]] {bild: schulgarten/geraete/sauzahn.webp}
+- die Bügelhacke: Jäten, Wegepflege; gut zum schnellen Jäten bei genug Reihenabstand [[lkb 30]] {bild: schulgarten/geraete/buegelhacke.webp}
+- die Hacke: Jäten, fest verwurzelte Pflanzen entfernen [[lkb 30]] {bild: schulgarten/geraete/hacke.webp}
+- der Laubbesen: Laub zusammenfegen (nur leichtes Material) [[lkb 30]] {bild: schulgarten/geraete/laubbesen.webp}
+- die Pflanzschaufel: Pflanzen setzen, nur in gut gelockertem Boden [[lkb 30]] {bild: schulgarten/geraete/pflanzschaufel.webp}
+- die Handhacke: kleinräumig jäten; besonders für Hochbeete [[lkb 30]]
+- der Handgrubber: kleinräumig lockern und jäten; besonders für Hochbeete [[lkb 30]]
+- die Pflanzschnur: mit Pflöcken; Beete und Beetreihen anlegen, nach Gebrauch gleich aufwickeln [[lkb 30]] {bild: schulgarten/geraete/pflanzschnur.webp}
+- das Pflanzholz: Pflanzen setzen, besonders Zwiebeln [[lkb 30]]
+- die Gartenschere: feine Schnittarbeiten; 0,5 cm oberhalb einer Blattknospe schräg ansetzen [[lkb 30]] {bild: schulgarten/geraete/gartenschere.webp}
+- die Astschere: grobe Schnittarbeiten; oft mit verstellbarer Hebelübersetzung [[lkb 30]] {bild: schulgarten/geraete/astschere.webp}
+- die Astsäge: grobe Schnittarbeiten; oft mit verstellbarem Sägeblatt [[lkb 30]]
+- der Eimer: zum Transportieren; einige bleiben sauber und werden nur für die Ernte benutzt [[lkb 31]]
+- die Gießkanne: für Grundschulkinder wegen des Gewichts kleine Kannen mit etwa 2,5–5 Litern [[lkb 31]] {bild: schulgarten/geraete/giesskanne.webp}
+- die Schubkarre: am besten mit Vollgummireifen („unplattbar“) [[lkb 31]]
+- die Arbeitshandschuhe: schützen; nasse Handschuhe vor dem Wegräumen trocknen [[lkb 31]]
+- die Großgeräte: Gartenhäcksler, Rasenmäher, Balken- oder Kreiselmäher; meist setzt sie der kommunale Bauhof oder der Hausmeister ein [[lkb 31]]
+- der Vertikutierer: funktioniert ähnlich wie ein Rechen, nur mit scharfen Messern bestückt; die oberste Rasenschicht wird durchschnitten und das Moos aus dem Rasen gezogen [[gaf 43]]
+- vertikutieren: Einmal im Jahr sollte der Rasen durchlüftet werden [[gaf 43]]
+### Sicherheit und Pflege
+- die Gefahrenquelle: offene Wasserflächen, giftige Pflanzen und der unsachgemäße Umgang mit Geräten [[lkb 22]]
+- die Gefährdungsbeurteilung: Zur Feststellung von Gefahren regelmäßig durchführen [[lkb 22]]
+- die Sicherheitsunterweisung: Über bekannte Gefahren werden die Betroffenen regelmäßig informiert [[lkb 22]]
+- die Schulgartenordnung: soll auf den sicheren Umgang verweisen [[lkb 22]]
+- das Piktogramm: Mit Wort und Bild beschilderte Aufhängevorrichtungen halten die Ordnung auch mit großen Gruppen [[lkb 32]]
+- die Giftpflanze: Nur essen, was man sicher kennt – für den Rest gilt „Nur schauen, nicht kauen!“ [[lkb 115–116]]
+- der Giftnotruf: Die Lehrkraft notiert sich vorab die Nummer der nächsten Giftnotrufzentrale [[lkb 116]]
+- winterfest machen: Wasserbehälter und Regentonnen müssen geleert werden, damit der Frost sie nicht beschädigt [[gaf 51]]

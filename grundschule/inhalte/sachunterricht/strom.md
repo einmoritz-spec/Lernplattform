@@ -71,14 +71,34 @@ Batterie, Lampe und zwei Kabel: Wie muss man sie verbinden, damit sie leuchtet? 
 - **Sicherheit:** Nur Batterien, nie Haushaltsstrom; nie Zerlegen von Akkus.
 
 ## Wortschatz
-- Stromkreis: geschlossener Weg für den Strom
-- Leiter: Stoff, der Strom weiterleitet
-- Isolator: Stoff, der keinen Strom leitet
-- Schalter: öffnet und schließt den Stromkreis
-- Verbraucher: Gerät, das Strom nutzt
-- Spannung: Antrieb des Stromes
-- Reihenschaltung: Bauteile hintereinander
-- Parallelschaltung: Bauteile nebeneinander
+### Stromkreis
+- der Strom: Elektrischer Strom fließt nur in einem geschlossenen Stromkreis [[ohne Beleg]]
+- der Stromkreis: geschlossener Weg für den Strom von einem Pol der Stromquelle durch Leitungen und Verbraucher zum anderen Pol [[ohne Beleg]] {bild: sachunterricht/stromkreis.svg}
+- die Batterie: Stromquelle (chemisch); Versuche nur mit Batterien, höchstens 4,5 V [[ohne Beleg]]
+- der Pol: Der Strom fließt von einem Pol der Stromquelle zum anderen [[ohne Beleg]]
+- das Kabel: hat Kupferadern mit Kunststoffhülle [[ohne Beleg]]
+- der Draht: wird im Stromkreis verlängert oder verändert, um das Leuchten des Lämpchens zu prüfen [[hart13 13]]
+- der Verbraucher: Gerät im Stromkreis, z. B. Lämpchen oder Motor [[ohne Beleg]]
+- das Lämpchen: Verbraucher; leuchtet nur im geschlossenen Stromkreis [[ohne Beleg]]
+- der Schalter: öffnet und schließt den Stromkreis; ist er offen, ist der Kreis unterbrochen und das Lämpchen leuchtet nicht [[ohne Beleg]] {bild: sachunterricht/stromkreis-gross.svg}
+- geschlossen: Strom fließt nur in einem geschlossenen Stromkreis [[ohne Beleg]]
+- unterbrochen: Ist der Schalter offen, ist der Kreis unterbrochen und das Lämpchen leuchtet nicht [[ohne Beleg]]
+- die Spannung: in Volt gemessen; wird in der Grundschule nur kurz angesprochen [[ohne Beleg]]
+- die Stromstärke: in Ampere gemessen; wird in der Grundschule nur kurz angesprochen [[ohne Beleg]]
+- der Magnetismus: magnetische Wirkung des Stroms; mit einem Kompass testen [[hart13 6–7]]
+### Leiter und Schaltungen
+- der Leiter: Stoff, der Strom weiterleitet: Metalle (Kupfer, Eisen, Alu), Graphit, Salzwasser [[ohne Beleg]]
+- der Nichtleiter: Stoff, der keinen Strom leitet: Kunststoff, Gummi, Holz, Glas, Papier [[ohne Beleg]]
+- der Isolator: Nichtleiter (Isolatoren): Kunststoff, Gummi, Holz, Glas, Papier [[ohne Beleg]]
+- der Leitertester: Stromkreis mit einer Lücke; leuchtet das Lämpchen, leitet der Stoff [[ohne Beleg]]
+- die Reihenschaltung: Lämpchen hintereinander, sie leuchten schwächer; geht eins kaputt, gehen alle aus [[ohne Beleg]]
+- die Parallelschaltung: Lämpchen nebeneinander, jedes hat seinen eigenen Weg, leuchtet hell und funktioniert für sich; im Haushalt sind Geräte parallel geschaltet [[ohne Beleg]]
+### Stromerzeugung und Sicherheit
+- fossil: Kohle und Gas dienen der Stromerzeugung [[ohne Beleg]]
+- die erneuerbaren Energien: Sonne, Wind, Wasser; sie schonen das Klima [[ohne Beleg]]
+- die Steckdose: Strom aus der Steckdose ist lebensgefährlich; nie etwas hineinstecken [[ohne Beleg]]
+- die Freileitung: Abstand halten, ebenso zu Strommasten, Trafohäusern und Oberleitungen; keine Drachen an Stromleitungen [[ohne Beleg]]
+- der Stand-by-Betrieb: Geräte ganz ausschalten statt Stand-by, um Strom zu sparen [[ohne Beleg]]
 
 ## Bücher und Medien
 - Stiftung Kinder forschen: Strom und Energie

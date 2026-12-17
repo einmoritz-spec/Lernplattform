@@ -120,12 +120,37 @@ Das mündliche Nacherzählen dient in unteren Klassen oft als Einstieg in die Te
 - **Hinweis:** Beim Reihum-Erzählen kann ein Kind mit einem vereinbarten Zeichen aussetzen, wenn es möchte. [[sks 79]]
 
 ## Wortschatz
-- erzählen: etwas mündlich berichten oder ausdenken
-- Reihenfolge: was zuerst, was danach passiert
-- roter Faden: Zusammenhang, der eine Geschichte zusammenhält
-- Spannung: Gefühl, dass man wissen will, wie es weitergeht
-- Höhepunkt: spannendster Teil
-- Erzähler: Person, die erzählt
+### Erzählkompetenz
+- die Erzählkompetenz: Die Handreichung ordnet den Lehrplaninhalten Ziele der Erzählkompetenz zu [[sks 38]]
+- die Erzählfähigkeit: Förderung mündlicher und schriftlicher Erzählfähigkeit steht bei Textverständnis und -produktion im Vordergrund [[sks 11]]
+- der rote Faden: Herstellen des „roten Fadens“, beim Thema bleiben (Kohärenz) [[sks 38]]
+- die Kohärenz: beim Thema bleiben [[sks 38]]
+- die Kohäsion: Finden und Nutzen geeigneter Satzverbindungen (kohäsive Mittel: Konjunktionen, Pronomen) [[sks 38]]
+- das kohäsive Mittel: Konjunktionen und Pronomen, mit denen man Sätze sinnvoll und abwechslungsreich verbindet [[sks 38]]
+- das Vorwissen: Beachten des Vorwissens der Zuhörer: unbekannte Personen, Orte usw. einführen [[sks 38]]
+- die chronologische Reihenfolge: Darstellen des chronologischen Ablaufs [[sks 38]]
+- die Ereignisfolge: eine Geschichte oder eigene Erlebnisse in richtiger Ereignisfolge erzählen [[sks 91]]
+### Geschichtenstruktur
+- die Geschichtengrammatik: Verständnis der Geschichtenstruktur [[sks 79]]
+- die Geschichtenmaus: Kopf = Einleitung (Wer? Wo? Was? Wie? Wann? Warum?), Rumpf = Hauptteil (Problem, Plan, Lösungsversuch, Ergebnis), Schwanz = Schluss (Zusammenfassung, Gefühle und Gedanken, Moral) [[sks 79]]
+- der Plan-Bruch: unvorhergesehenes Ereignis, aus dem viele interessante Geschichten ihre Spannung beziehen [[sks 79]]
+- die Höhepunkterzählung: Strukturmodell nach Labov und Waletzky mit fünf Stufen: Orientierung, Komplikation, Evaluation, Auflösung, Coda [[dehn15 15–16]]
+- die Orientierung: erste Stufe der Höhepunkterzählung; fällt kleinen Kindern besonders schwer [[dehn15 15–16]]
+- der Erzählkreis: Form des freien Erzählens im Unterricht, z. B. der Morgenkreis [[sks 78]]
+- der Morgenkreis: Die Woche beginnt mit einem Kreis, in dem die Schülerinnen und Schüler Erlebnisse des vergangenen Wochenendes erzählen [[sks 78]]
+### Erzählanlässe und Methoden
+- die Bildergeschichte: Impuls für freies Erzählen; ihre Ereignisstruktur hilft den Kindern als Orientierung [[sks 78]]
+- das Kamishibai: Japanisches Erzähltheater [[sks 79]]
+- der Erzählbaukasten: Wörter auf Wortkarten bzw. Bildkarten, nach Oberbegriffen in Umschlägen sortiert, als Erzählhilfe oder „roter Faden“ [[sks 79]]
+- das Reihum-Erzählen: gemeinsam eine Geschichte erfinden; Kinder sitzen im Kreis und fügen nacheinander neue Aussagen hinzu [[sks 79]]
+- das Storyboard: zur Situation im Bild eine Bildgeschichte mit Vorher- und Nachherbildern erstellen [[sks 76]]
+### Erzählforschung
+- die Erfahrungshaftigkeit: In eine erzählte Welt eintauchen, als wäre es die eigene [[dehn15 12–13]]
+- die Erzählwürdigkeit: Was erzählt wird, muss für Erzählende oder Zuhörende bedeutsam sein [[dehn15 14]]
+- der Geschichtenfundus: Vorrat gehörter, gelesener und gesehener Geschichten, Figurenkonstellationen und Handlungsmuster, an dem sich Erzählen orientiert [[dehn15 14–17]]
+- fiktional und faktual: Fantasiegeschichten entwickeln sich deutlich schneller als Erlebniserzählungen [[dehn15 17–18]]
+- das Nacherzählen: Kinder erzählen eine Geschichte auf ihre eigene Weise nach und setzen Akzente [[spin10 199–200]]
+- das Erzählen aus der Sicht einer Figur: anspruchsvoller; das Kind hält eine selbst gebastelte Pappfigur in der Hand [[spin10 199]]
 
 ## Bücher und Medien
 - *Der Grüffelo* (Julia Donaldson, Axel Scheffler) – zum Nacherzählen

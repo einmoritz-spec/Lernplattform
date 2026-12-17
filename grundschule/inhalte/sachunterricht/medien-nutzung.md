@@ -68,10 +68,21 @@ Kinder können selbst **produzieren**: Foto, Film, Hörspiel, Zeitung. So verste
 - **Hinweis:** Medienzugang in Familien sehr unterschiedlich; nicht bewerten.
 
 ## Wortschatz
-- Medium: Mittel zur Übertragung von Informationen
-- Bildschirmzeit: Zeit vor Fernseher, Tablet oder Handy
-- Altersfreigabe: ab welchem Alter etwas geeignet ist
-- Fake News: Falsche Nachrichten
+### Medien und ihre Absichten
+- das Medium: Mittel, mit dem Informationen, Unterhaltung und Botschaften übermittelt werden, z. B. Buch, Zeitung, Radio, Fernsehen, Film, Smartphone [[ohne Beleg]]
+- das Massenmedium: Zeitung, Radio und Fernsehen sind historische Massenmedien [[ohne Beleg]]
+- informieren: eine Absicht von Medien, z. B. durch Nachrichten [[ohne Beleg]]
+- unterhalten: eine Absicht von Medien, z. B. durch Filme und Spiele [[ohne Beleg]]
+- werben: Medien können bilden, werben und überzeugen [[ohne Beleg]]
+- manipulieren: Medien können überzeugen – oder auch manipulieren [[ohne Beleg]]
+- die Fake News: erfundene Inhalte; manches in Medien ist wahr, manches erfunden [[gs-96 30–36]]
+- der Faktencheck: Überprüfen, ob eine Information stimmt; journalistische Faktenchecks prüfen Falschinformationen [[gs-96 30–36]]
+### Eigene Mediennutzung
+- das Medientagebuch: zeigt, wie viel Zeit man womit verbringt [[ohne Beleg]]
+- die Bildschirmzeit: soll begrenzt werden; Faustregel für die Grundschule: höchstens etwa 30 bis 60 Minuten pro Tag in der Freizeit [[ohne Beleg]]
+- die Altersfreigabe: gibt Orientierung (USK für Spiele, FSK für Filme) und soll beachtet werden [[ohne Beleg]]
+- die Medienkompetenz: bewusster und kritischer Umgang mit Medien; sie wächst, wenn Kinder selbst produzieren [[ohne Beleg]]
+- produzieren: selbst Medien herstellen, z. B. Foto, Film, Hörspiel, Zeitung [[ohne Beleg]]
 
 ## Bücher und Medien
 - klick-tipps.net, internet-abc.de

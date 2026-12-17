@@ -313,16 +313,50 @@ Boden mit Grabegabel oder Sauzahn lockern, mit Harke zerkrümeln und glattziehen
 - **Weiter im Sachunterricht:** Gemüsekalender, Pflanzenteile und Rätsel „Wer bin ich?“ in [Obst und Gemüse entdecken](#/thema/sachunterricht/obst-gemuese) und [Saison, Region und Klima](#/thema/sachunterricht/saison-region); Experiment „Wie bleiben Radieschen knackig?“ [[mat mes:10]]
 
 ## Wortschatz
-- jäten: wild gewachsene Pflanzen entfernen
-- hacken: den Boden lockern
-- mulchen: den Boden mit Pflanzenresten bedecken
-- Starkzehrer: Pflanze mit hohem Mineralstoffbedarf
-- Schwachzehrer: Pflanze mit geringem Mineralstoffbedarf
-- Fruchtfolge: zeitliche Abfolge von Vor-, Haupt- und Nachkultur
-- Mischkultur: verschiedene Pflanzen nebeneinander
-- Bodenmüdigkeit: der Boden ist durch immer dieselbe Pflanze ausgelaugt
-- Vorkultur: Kultur, die vor der Hauptkultur wächst
-- ausgeizen: Seitentriebe entfernen
-- Kopfdüngung: Düngen während der Wachstumszeit
-- Tropfbewässerung: Wasser tropft direkt an die Wurzeln
-- Dauerkultur: bleibt über mehrere Jahre auf dem Beet
+### Beet und Boden
+- das Beet: Schüler bevorzugen eigene Beete, die sie zu zweit oder in Kleingruppen pflegen; für Grundschulkinder reicht eine Fläche von 1 m² [[lkb 37]] {bild: schulgarten/buch/schuelerbeete-lkb38.webp}
+- der Hauptweg: 70–100 cm breit; zwischen den Beeten und an den Beeträndern reichen 40 cm [[lkb 38]]
+- der Charlie-Chaplin-Schritt: Mit nach außen gedrehten Schuhspitzen entsteht gleich ein ausreichend breiter Weg [[lkb 38]]
+- lockern: Lehmiger Boden wird mit Gabelspaten und/oder Sauzahn tiefgründig gelockert, nicht umgegraben [[lkb 38–39]]
+- die Gründüngung: aus dem Herbst, wird im Frühjahr oberflächlich eingearbeitet [[lkb 38–39]]
+- der Kompost: ohne Gründüngung im Vorjahr vor der Bepflanzung gesiebten Kompost (ca. 10 Liter pro m²) gleichmäßig verteilen [[lkb 38–39]]
+- das Frühbeet: hilft, das Gartenjahr zu verlängern und frostige Nächte zu überbrücken [[gaf 18]] {bild: schulgarten/fibel/fruehbeet.webp}
+- das Hochbeet: dank unterschiedlicher Schichten besonders nährstoffreich; Schnecken haben es schwerer, außerdem ist es rückenschonender [[gaf 18]] {bild: schulgarten/fibel/hochbeet.webp}
+- das Gewächshaus: macht unabhängig; nicht winterharte Pflanzen können zum Überwintern eingestellt werden, wärmeliebende Gewächse lassen sich leichter anbauen [[gaf 19]] {bild: schulgarten/fibel/gewaechshaus.webp}
+### Düngen und Fruchtfolge
+- der Starkzehrer: Nutzpflanzen werden nach ihrem Mineralstoffbedarf eingeteilt, z. B. Gurken, Kartoffeln, Kohl, Kürbis, Tomaten, Zucchini [[lkb 39]]
+- der Mittelzehrer: z. B. Fenchel, Kohlrabi, Möhren, Radieschen, Salat, Spinat [[lkb 39]]
+- der Schwachzehrer: z. B. Bohnen, Erbsen, Feldsalat, Kräuter, Kresse, Rucola [[lkb 39]]
+- die Kopfdüngung: Während der Wachstumszeit gibt es je nach Bedarf weitere Düngergaben [[lkb 39]]
+- die Knöllchenbakterien: Schmetterlingsblütler wie Bohnen und Erbsen binden damit Stickstoff aus der Luft und brauchen keinen Stickstoffdünger [[lkb 39]]
+- die Dauerkultur: bleibt über mehrere Jahre auf dem Beet, z. B. viele Gewürz- und Teepflanzen, Erdbeeren, Rhabarber [[lkb 39]]
+- der Fruchtwechsel: Die Anbaufläche wird im Zwei-, Drei- oder Vier-Jahresrhythmus gewechselt, um Bodenmüdigkeit vorzubeugen [[lkb 39–40]]
+- die Bodenmüdigkeit: Dieselbe Art entzieht dem Boden immer dieselben Stoffe bzw. gibt sie an ihn ab; ihr beugt man durch Fruchtwechsel vor [[lkb 39–40]]
+- die Monokultur: In Landwirtschaft und Ertragsgartenbau wachsen Nutzpflanzen meist so [[lkb 39–40]]
+- die Fruchtfolge: in intensiv genutzten Kleingärten innerhalb einer Vegetationsperiode: Vorkultur, Hauptkultur, Nachkultur [[lkb 39–40]]
+- die Vorkultur: z. B. Radieschen im März [[lkb 39–40]]
+- die Hauptkultur: z. B. nach der Ernte Mitte Mai vorgezogene Tomaten [[lkb 39–40]]
+- die Nachkultur: z. B. im September nach der Tomatenernte Feldsalat [[lkb 39–40]]
+- die Mischkultur: Idealerweise stellen die Nachbarn unterschiedliche Ansprüche an den Boden, sodass er optimal genutzt wird [[lkb 40]] {bild: schulgarten/buch/beetplan-mischkultur-lkb41.webp}
+- der Flachwurzler: holt zusammen mit Tiefwurzlern Wasser und Mineralstoffe aus verschiedenen Bodenschichten [[lkb 40]]
+- der Tiefwurzler: holt zusammen mit Flachwurzlern Wasser und Mineralstoffe aus verschiedenen Bodenschichten [[lkb 40]]
+### Pflege
+- der Beetplan: Vor der ersten Aussaat entsteht ein Plan: Was wächst gleichzeitig, was nacheinander? [[lkb 40–41]]
+- der Pflegeplan: für die Kulturdauer, mit Schneckenkontrolle, Jäten, Hacken, Düngen und Gießen [[lkb 41–42]]
+- mulchen: rund um die Pflanzen, um Wasser zu sparen und Wildpflanzen zu unterdrücken [[lkb 41–42]]
+- jäten: Beim Jäten wird die wild gewachsene Konkurrenz der Kulturpflanzen verringert; erst ab dem 4-Blatt-Stadium [[lkb 45]]
+- hacken: Einmal Hacken ist so wichtig wie dreimal Gießen; es kappt Verbindungen in tiefere Schichten, sodass weniger verdunstet [[lkb 45]]
+- die Schneckenkontrolle: von Saisonbeginn an; Absammeln, Schneckenzaun, Brett als Versteck [[lkb 42–43]] {bild: schulgarten/buch/schnecke-lkb45.webp}
+- der Schneckenzaun: muss sorgfältig und ohne Lücken aufgebaut werden [[lkb 43]]
+- ausgeizen: bei Tomaten alle Seitentriebe in den Achseln über den Fiederblättern ausbrechen oder ausschneiden [[lkb 45]]
+- der Seitentrieb: bei Tomaten ausbrechen oder ausschneiden, so bleibt die Pflanze durchlüftet, was Braunfäule vermindert [[lkb 45]]
+- das 4-Blatt-Stadium: ab dann beginnt das Jäten [[lkb 45]]
+- das Bohnentipi: Kletternde Pflanzen brauchen je nach Art ein Rankgitter, Klettergerüst oder Kletterstangen [[mat 4.23]]
+- die Tropfbewässerung: beste Möglichkeit zum Wassersparen, kostet aber in der Anschaffung; spart bis zu 60 % Wasser gegenüber Beregnung [[lkb 46–47]]
+- die Zapfstelle: gut erreichbar eingerichtet, damit niemand Kannen durch den Garten schleppen muss [[lkb 46–47]]
+- die Wassertonne: lässt das Leitungswasser abstehen und sich erwärmen; mit dicht schließendem Deckel [[lkb 46–47]]
+- das Regenwasser: ist kostenlos; im Sommerhalbjahr kommen im Mittel 300 Liter pro m² Dachfläche zusammen [[lkb 46–47]]
+### Gemüsearten
+- das Wurzelgemüse: Rettich, Radieschen, Sellerie oder Karotten [[lkb 47–48]]
+- das Blattgemüse: Kopfsalat, Feldsalat, Spinat, Rucola oder Kresse werden über der Erde abgeschnitten [[lkb 47–48]]
+- das Fruchtgemüse: Zucchini, Zuckermais, Paprika, Aubergine, Tomaten, Zuckererbsen, Bohnen und Gurken; wird mehrfach geerntet [[lkb 47–48]]

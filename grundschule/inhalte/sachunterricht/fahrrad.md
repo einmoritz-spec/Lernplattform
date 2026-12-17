@@ -78,12 +78,32 @@ Ein rohes Ei in einen „Helm“ aus Styropor- oder Schaumstoffschale packen und
 - **Sicherheit:** Helmpflicht im Unterricht beachten; Fahrräder prüfen.
 
 ## Wortschatz
-- StVO: Straßenverkehrs-Ordnung
-- Schulterblick: kurzer Blick nach hinten über die Schulter
-- Vorfahrt: wer zuerst fahren darf
-- verkehrssicher: hat alles, was das Gesetz verlangt
-- Rückstrahler: Reflektor am Fahrrad
-- Handzeichen: Zeichen zum Abbiegen
+### Das Fahrrad
+- das Fahrrad: Verkehrsmittel, mit dem Kinder Gleichgewicht, Reaktion und Verkehrsregeln üben [[ohne Beleg]]
+- verkehrssicher: Fahrrad mit zwei unabhängigen Bremsen, Klingel, Licht und Rückstrahlern, funktionierenden Reifen und festem Lenker [[ohne Beleg]]
+- die StVZO: Vorschrift (Straßenverkehrs-Zulassungs-Ordnung), die festlegt, wie ein verkehrssicheres Fahrrad ausgestattet ist [[ohne Beleg]]
+- die Bremse: ein Fahrrad braucht zwei unabhängige [[ohne Beleg]]
+- die Klingel: gehört zum verkehrssicheren Fahrrad [[ohne Beleg]]
+- das Licht: vorne weiß, hinten rot [[ohne Beleg]]
+- der Rückstrahler: vorne weiß, hinten roter Großflächenrückstrahler, gelbe an Pedalen und Speichen [[ohne Beleg]]
+- der Helm: gesetzlich nicht vorgeschrieben, aber für Kinder dringend empfohlen; er muss gerade und gut sitzen und wird nach einem Sturz ausgetauscht [[ohne Beleg]]
+### Regeln im Verkehr
+- die StVO: Straßenverkehrs-Ordnung mit den Regeln für den Straßenverkehr [[ohne Beleg]]
+- die Radfahrausbildung: in Klasse 3/4 mit Polizei, Verkehrswacht und Jugendverkehrsschule, meist mit theoretischer und praktischer Prüfung [[ohne Beleg]]
+- der Fahrradführerschein: Nachweis nach der theoretischen und praktischen Prüfung der Radfahrausbildung [[ohne Beleg]]
+- der Radweg: Weg für Radfahrer, den man benutzt, wenn er vorgeschrieben ist (blaues Schild) [[ohne Beleg]]
+- der Gehweg: Kinder bis 8 Jahre müssen, bis 10 Jahre dürfen dort fahren; Fußgänger haben Vorrang [[ohne Beleg]]
+- die Vorfahrt: Regel, wer zuerst fahren darf [[ohne Beleg]]
+- rechts vor links: Vorfahrtsregel an Kreuzungen ohne Zeichen [[ohne Beleg]]
+- die Vorfahrtstraße: Straße, auf der man Vorfahrt hat [[ohne Beleg]]
+- die Einbahnstraße: Straße, die nur in eine Richtung befahren werden darf [[ohne Beleg]]
+- der Schulterblick: Umsehen vor dem Linksabbiegen [[ohne Beleg]]
+- das Handzeichen: Zeichen beim Linksabbiegen [[ohne Beleg]]
+### Verkehrszeichen
+- das Gebotszeichen: blaues Verkehrszeichen [[ohne Beleg]]
+- das Verbotszeichen: rot umrandetes Verkehrszeichen [[ohne Beleg]]
+- das Warnzeichen: dreieckiges Verkehrszeichen [[ohne Beleg]]
+- das Vorfahrtszeichen: Verkehrszeichen, das die Vorfahrt regelt [[ohne Beleg]]
 
 ## Bücher und Medien
 - Deutsche Verkehrswacht, ADAC und Polizei: Radfahrausbildung

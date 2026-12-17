@@ -158,13 +158,35 @@ Mit geschlossenen Augen an einem Blatt oder einer Blüte riechen und die Pflanze
 - **Weiter im Sachunterricht:** Feinschmeckerprinzip in [Unser Körper und die Sinne](#/thema/sachunterricht/koerper-sinne), Sinnesparcours mit Obst und Gemüse in [Obst und Gemüse entdecken](#/thema/sachunterricht/obst-gemuese).
 
 ## Wortschatz
-- Sinne: Sehen, Hören, Riechen, Schmecken und Tasten
-- Duftbeet: Beet mit duftenden Pflanzen
-- ätherisches Öl: Duftstoff in Blättern und Blüten
-- Fühlpfad: Weg aus verschiedenen Materialien zum Barfußgehen
-- Tastkasten: Kasten mit Loch, in dem man etwas ertastet
-- Tarnfarbe: Farbe, mit der sich ein Tier in der Umgebung versteckt
-- Warnfarbe: auffällige Farbe giftiger oder wehrhafter Tiere
-- Exuvie: leere Larvenhülle, zum Beispiel einer Libelle
-- Vernissage: Eröffnung einer Ausstellung
-- Elfchen: Gedicht aus elf Wörtern
+### Sehen und Hören
+- das Sinnesorgan: Mit den Sinnesorganen nehmen wir die Umwelt auf, im Gehirn entstehen daraus Begriffe und Vorstellungen [[lkb 150]]
+- die NaturGalerie: Mit selbst gebauten, bunten Rahmen werden Pflanzen im Garten eingerahmt und so in den Fokus der Aufmerksamkeit gerückt [[mat 4.3]] {bild: schulgarten/sinne/naturgalerie.webp}
+- das Herbarium: Beim Vergleichen und Ordnen werden Unterschiede und Gemeinsamkeiten entdeckt [[lkb 150]]
+- die Spur: Tiere hinterlassen Spuren, ohne dass man sie sieht: ein angefressener Zapfen, ein rundes Loch in einer Haselnuss, Fährten im Schnee, eine Kotspur [[mat 4.5]]
+- die Exuvie: die Larvenhülle, z. B. einer Libelle [[mat 4.5]]
+- die Geräuschelandkarte: mit Symbolen; zeigt, wie viele Geräusche von Menschen und Technik stammen [[lkb 151]]
+- das Hörquiz: Aufgenommene Gartengeräusche werden zum Hörquiz [[lkb 151]]
+### Riechen und Schmecken
+- das Duftbeet: Beet mit duftenden, aber auch stinkenden Pflanzen, das den Geruchssinn differenziert; kann einer Duftnote folgen, z. B. Zitrone [[lkb 151]]
+- der Duftgarten: entsteht um die Duftbeete herum mit Kübelpflanzen und wohlriechenden Sträuchern [[lkb 153]]
+- das ätherische Öl: Bei manchen Pflanzen duften die Blätter, wenn man sie berührt oder zwischen den Fingern reibt [[mat 4.12]]
+- der Blütenduft: lockt Bestäuber an; die Duftnote richtet sich nach der Art des Bestäubers [[mat 4.12]]
+- die Duftnote: z. B. blumig bei Rosen für Bienen und Käfer; der Aronstab riecht nach Aas für Fliegen [[mat 4.12]]
+- das Duftsäckchen: aus getrockneten Lavendelblüten oder Zitronen-Verbenen-Blättern [[mat 4.8]]
+- das Duftmemory: in Filmdöschen mit etwas Watte darüber; nur Pflanzen, die ohne Zerreiben duften [[mat 4.8]]
+- das Duftquiz: am Beet mit geschlossenen Augen riechen und die Pflanze suchen [[mat 4.8]]
+- die Minze: breitet sich mit unterirdischen Sprossen stark aus [[lkb 151]]
+- der natürliche Geschmack: Kinder entdecken ihn bei Obst und Gemüse [[lkb 154]]
+### Tasten
+- das Fühlsäckchen: mit Naturmaterial wie Bucheckern, Eicheln oder Kastanien; einfachste Möglichkeit, den Tastsinn zu erproben [[lkb 154]]
+- der Tastkasten: aus Holz mit Eingriffsloch; mit verbundenen Augen ertasten die Kinder den Inhalt [[lkb 154]] {bild: schulgarten/sinne/tastkaesten.webp}
+- der Woll-Ziest: Pflanze mit samtweichen Blättern (Eselsohren) [[lkb 154]]
+- der Fühlpfad: mit bloßen Füßen erkunden, ob der Untergrund spitz, glatt, kalt, weich oder stachelig ist; mit verbundenen Augen übt man Tast- und Gleichgewichtssinn [[lkb 154]]
+- der Handlauf: macht den Fühlpfad auch allein mit geschlossenen Augen begehbar [[lkb 154]]
+### Kunst und Sprache
+- die Gartenkunst: Verwendung von organischem und anorganischem Material für die Gestaltung einer abgegrenzten Fläche unter freiem Himmel nach den Regeln und mit den Formen der Kunst [[mat 4.26]]
+- der Nutzgarten: zählt nicht zur Gartenkunst, hat aber auch eine ästhetische Seite [[mat 4.26]]
+- der Ziergarten: lädt zu Muße und Entspannung ein [[mat 4.26]]
+- das Märchenpflanzenbeet: Pflanzen aus Märchen wie Rapunzel, Erbse, Erdbeere, Lein, Lilie, Narzisse oder Nelke [[lkb 180]]
+- das Elfchen: eine Form des kreativen Schreibens, z. B. zu einer Pflanze, einem Tier oder einer Gartenarbeit [[lkb 180]]
+- CLIL: Content and Language Integrated Learning; Ziel ist es, Fachliches und Sprachliches zu verknüpfen [[lkb 181–182]]

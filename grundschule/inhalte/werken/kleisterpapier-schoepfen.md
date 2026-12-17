@@ -60,8 +60,21 @@ Zeitung, Eierkarton und Kopierpapier getrennt schöpfen und vergleichen: Farbe, 
 - **Fordern:** geplante Muster (Rapport), eingelegte Pflanzen, Wasserzeichen aus Draht.
 
 ## Wortschatz
-- Kleister: Klebstoff aus Zellulose und Wasser
-- Bezugspapier: Papier zum Überziehen von Pappe
-- Schöpfrahmen: Sieb mit Deckel zum Papierschöpfen
-- Pulpe: Faserbrei aus Papier und Wasser
-- gautschen: das nasse Blatt vom Sieb auf ein Tuch legen
+### Kleisterpapier
+- das Kleisterpapier: altes Verfahren, um farbiges Bezugspapier für Bücher, Mappen und Schachteln herzustellen [[ohne Beleg]]
+- der Tapetenkleister: Methylcellulose ohne Kunstharzzusätze, dick angerührt und gequollen [[ohne Beleg]]
+- das Bezugspapier: farbiges Papier zum Überziehen von Büchern, Mappen und Schachteln [[ohne Beleg]]
+- mustern: mit Kämmen, Spachtel, Gabel, Finger, Korken, Schwamm, Bürste, zerknülltem Papier oder Wellpappe Spuren ziehen, tupfen oder drücken [[ohne Beleg]]
+- der Abklatsch: entsteht, wenn man zwei bestrichene Blätter aufeinanderlegt und wieder abzieht [[ohne Beleg]]
+### Papierschöpfen
+- das Papierschöpfen: Papier von Hand herstellen; aus Altpapier entsteht neues Papier [[ohne Beleg]]
+- das Altpapier: Zeitung, Eierkarton oder Kopierpapier, aus dem neues Papier entsteht [[ohne Beleg]]
+- der Schöpfrahmen: Rahmen mit Sieb und ein gleich großer leerer Rahmen als Deckel [[ohne Beleg]]
+- das Sieb: Der Schöpfrahmen ist ein Rahmen mit Sieb [[ohne Beleg]]
+- der Deckel: gleich großer leerer Rahmen, der auf dem Sieb liegt [[ohne Beleg]]
+- einweichen: das klein gerissene Altpapier über Nacht ins Wasser legen [[ohne Beleg]]
+- pürieren: das eingeweichte Papier zu einem Brei machen; nur die Lehrkraft [[ohne Beleg]]
+- die Pulpe: Papierbrei mit viel Wasser in der Wanne [[ohne Beleg]]
+- gautschen: das Sieb mit Schwung auf ein Tuch stürzen und abheben [[ohne Beleg]]
+- das Gautschtuch: Tuch, auf das das Blatt gestürzt wird, z. B. Spültuch [[ohne Beleg]]
+- pressen: mehrere Blätter stapeln und das Wasser herausdrücken [[ohne Beleg]]

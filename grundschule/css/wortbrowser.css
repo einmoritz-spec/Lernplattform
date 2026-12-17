@@ -1,0 +1,226 @@
+/* ---------- Wortschatz-Browser (Themenseite klein, Burger-Menü groß) ---------- */
+.wb{display:grid;grid-template-columns:minmax(190px,240px) 1fr;background:var(--karte);border:1px solid var(--linie);border-radius:var(--rad);overflow:hidden;font-size:14.5px}
+.wb-mini{height:clamp(300px,44vh,420px);margin:4px 0 8px}
+.wb-seite{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--linie);background:var(--papier)}
+.wb-such{display:flex;align-items:center;gap:7px;height:34px;margin:10px 10px 4px;padding:0 10px;border-radius:9px;background:var(--flaeche);flex:none}
+.wb-such svg{width:15px;height:15px;color:var(--hell);flex:none}
+.wb-such input{border:0;background:none;outline:0;font:600 13.5px Nunito,system-ui,sans-serif;width:100%;min-width:0;color:var(--tinte)}
+.wb-liste{flex:1;overflow:auto;padding:6px 6px 10px;outline:0;scrollbar-width:thin}
+.wb-g{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell);padding:10px 8px 3px}
+.wb-g:first-child{padding-top:4px}
+.wb-w{display:flex;align-items:center;justify-content:space-between;gap:6px;width:100%;text-align:left;padding:4px 8px;border-radius:7px;font-weight:600;font-size:14px;line-height:1.35;color:var(--tinte)}
+.wb-w:hover{background:var(--flaeche)}
+.wb-w.an{background:var(--akzent-hell);color:var(--akzent)}
+.wb-pkte{display:flex;gap:3px;flex:none}
+.wb-punkt{display:inline-block;width:7px;height:7px;border-radius:50%;flex:none}
+.wb-leer{color:var(--hell);font-size:13px;padding:8px}
+
+.wb-karte{min-width:0;overflow:auto;padding:18px 22px 16px;scrollbar-width:thin}
+.wb-kopf h3{margin:0;font-size:24px;line-height:1.2;font-weight:800;color:var(--tinte)}
+.wb-art{font-weight:600;color:var(--hell)}
+.wb-info{display:flex;flex-wrap:wrap;align-items:center;gap:2px 0;margin-top:4px;font-size:13px;color:var(--grau)}
+.wb-pkt{margin:0 7px;color:var(--hell)}
+.wb-silben i{font-style:normal;color:var(--akzent);margin:0 1px;font-weight:700}
+.wb-info .quelle{font-size:12px}
+.wb-rumpf{margin-top:12px}
+.wb-rumpf.mit-bild{display:grid;grid-template-columns:1fr minmax(130px,38%);gap:18px;align-items:start}
+.wb-erkl{margin:0;line-height:1.6}
+.wb-erkl .quelle{font-size:12px;margin-left:3px}
+.wb-bild{margin:0;border-radius:10px;overflow:hidden;background:var(--flaeche);display:grid;place-items:center;aspect-ratio:4/3}
+.wb-bild img{width:100%;height:100%;object-fit:contain;display:block}
+.wb-fuss{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:16px}
+.wb-text{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--grau);padding:4px 9px 4px 7px;border-radius:8px;background:var(--flaeche)}
+.wb-text:hover{color:var(--akzent)}
+.wb-text svg{width:16px;height:16px}
+.wb-auch{display:flex;flex-wrap:wrap;align-items:center;gap:5px;font-size:12.5px}
+.wb-auch>span{color:var(--hell);font-weight:700;margin-right:2px}
+.wb-auch a,.wb-auch button{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:20px;border:1px solid var(--linie);text-decoration:none;font-weight:600;color:var(--grau);font-size:12.5px}
+.wb-auch a:hover,.wb-auch button:hover{color:var(--tinte);border-color:var(--hell)}
+.wb-blitz{animation:wbBlitz 2.2s ease-out}
+@keyframes wbBlitz{0%,35%{background:color-mix(in srgb,var(--akzent) 16%,transparent)}100%{background:transparent}}
+
+/* Grammatik-Fachbegriff */
+.wb-fb{border-left:3px solid var(--deutsch);padding:2px 0 2px 12px;margin-bottom:14px}
+.wb-fb-z{display:flex;flex-direction:column}
+.wb-fb-z span{font-size:12px;color:var(--hell);font-weight:700}
+.wb-fb-z b{font-size:15px}
+.wb-bsp{color:var(--grau);font-style:italic;margin-top:3px}
+.wb-q{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--hell);margin-top:3px}
+
+/* groß (Burger) */
+.info-box.wb-gross-box{width:min(1180px,94vw);height:min(820px,88vh);max-height:none;padding:0;overflow:hidden;display:flex}
+.wb-gross{flex:1;grid-template-columns:minmax(220px,290px) 1fr;grid-template-rows:auto 1fr;border:0;border-radius:0;min-height:0}
+.wb-oben{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:16px 22px 12px;border-bottom:1px solid var(--linie)}
+.wb-oben h2{margin:0;font-size:20px}
+.wb-oben .wb-such{margin:0;flex:1;min-width:220px;max-width:420px}
+.wb-filter{display:flex;flex-wrap:wrap;align-items:center;gap:4px;width:100%}
+.wb-filter button{display:inline-flex;align-items:center;gap:6px;padding:3px 11px;border-radius:20px;font-size:13px;font-weight:700;color:var(--grau)}
+.wb-filter button:hover{background:var(--flaeche);color:var(--tinte)}
+.wb-filter button.an{background:var(--akzent-hell);color:var(--akzent)}
+.wb-trenn{width:1px;height:18px;background:var(--linie);margin:0 6px}
+.wb-zahl{font-size:12px;color:var(--hell);font-weight:700;padding:10px 14px 0}
+.wb-gross .wb-karte{padding:24px 30px}
+.wb-gross .wb-kopf h3{font-size:30px}
+.wb-bed{padding:10px 0;border-top:1px solid var(--linie)}
+.wb-bed:first-child{border-top:0;padding-top:0}
+.wb-thema{display:inline-flex;align-items:baseline;gap:6px;font-size:13px;font-weight:800;text-decoration:none;color:var(--grau);margin-bottom:2px}
+.wb-thema .wb-punkt{align-self:center}
+.wb-thema small{font-weight:600;color:var(--hell)}
+.wb-thema:hover{color:var(--tinte)}
+.wb-gross .wb-rumpf.mit-bild{grid-template-columns:1fr minmax(180px,34%)}
+
+/* schmal: Liste als wischbare Zeile oben */
+@media (max-width:700px){
+  .wb,.wb-gross{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .wb-gross{grid-template-rows:auto auto 1fr}
+  .wb-mini{height:auto}
+  .wb-seite{border-right:0;border-bottom:1px solid var(--linie)}
+  .wb-liste{display:flex;gap:4px;overflow-x:auto;overflow-y:hidden;padding:4px 8px 8px;scrollbar-width:none}
+  .wb-liste::-webkit-scrollbar{display:none}
+  .wb-g{align-self:center;padding:0 4px 0 8px!important;white-space:nowrap}
+  .wb-w{width:auto;white-space:nowrap;flex:none;background:var(--flaeche)}
+  .wb-pkte{display:none}
+  .wb-zahl{display:none}
+  .wb-rumpf.mit-bild,.wb-gross .wb-rumpf.mit-bild{grid-template-columns:1fr}
+  .wb-bild{max-width:340px}
+  .info-box.wb-gross-box{width:100vw;height:100dvh;border-radius:0}
+  .wb-karte{padding:14px 16px}
+}
+
+/* Bildunterschrift (Beispielart) und weitere Wörter der Gruppe */
+.wb-bild{position:relative}
+.wb-bild figcaption{position:absolute;left:8px;bottom:6px;font-size:11.5px;font-weight:700;color:#fff;background:rgba(20,24,30,.45);padding:1px 7px;border-radius:6px}
+.wb-weitere{margin-top:18px;padding-top:6px;border-top:1px solid var(--linie)}
+.wb-weitere .wb-g{padding-left:0}
+.wb-weitere button{display:grid;grid-template-columns:minmax(120px,30%) 1fr;gap:12px;width:100%;text-align:left;padding:5px 8px 5px 0;border-radius:7px;font-size:13.5px;line-height:1.4}
+.wb-weitere button:hover{background:var(--flaeche)}
+.wb-weitere button b{font-weight:700}
+.wb-weitere button span:last-child{color:var(--grau);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:700px){.wb-weitere button{grid-template-columns:1fr;gap:0}.wb-weitere button span:last-child{white-space:normal}}
+
+/* ---------- Themenseite: schlankes Raster ---------- */
+.wbm{margin:2px 0 8px}
+.wbm-leiste{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-bottom:6px}
+.wbm-leiste .wb-such{margin:0;height:30px;width:200px}
+.wbm-gr{display:flex;flex-wrap:wrap;gap:2px;flex:1;min-width:260px}
+.wbm-gr button{padding:2px 10px;border-radius:20px;font-size:13px;font-weight:700;color:var(--grau)}
+.wbm-gr button small{font-weight:600;color:var(--hell);margin-left:2px}
+.wbm-gr button:hover{background:var(--flaeche);color:var(--tinte)}
+.wbm-gr button.an{background:var(--akzent-hell);color:var(--akzent)}
+.wbm-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 22px}
+.wbm-g{grid-column:1/-1;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell);padding:10px 0 2px}
+.wbm-g:first-child{padding-top:2px}
+.wbm-k{display:flex;gap:9px;align-items:flex-start;padding:5px 6px;margin:0 -6px;border-radius:8px;cursor:pointer;font-size:14px;line-height:1.45}
+.wbm-k:hover{background:var(--flaeche)}
+.wbm-k.auf{background:var(--akzent-hell);grid-column:span 1}
+.wbm-bild{width:34px;height:34px;border-radius:7px;object-fit:cover;flex:none;margin-top:1px;background:var(--flaeche)}
+.wbm-k.auf .wbm-bild{width:84px;height:84px;object-fit:contain}
+.wbm-t{min-width:0}
+.wbm-t>b{font-weight:800}
+.wbm-e{color:var(--grau)}
+.wbm-e .quelle{font-size:11.5px;margin-left:2px}
+.wbm-k:not(.auf) .wbm-t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.wbm-mehr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;margin-top:5px;font-size:12.5px;color:var(--grau)}
+.wbm-mehr .wb-text{margin-left:10px;padding:1px 8px 1px 6px;font-size:12px;background:var(--karte)}
+.wbm-mehr .wb-text svg{width:14px;height:14px}
+.wbm-mehr .wb-auch{margin-left:8px;gap:4px}
+.wbm-mehr .wb-auch a,.wbm-mehr .wb-auch button{background:var(--karte);padding:1px 8px;font-size:12px}
+@media (max-width:700px){
+  .wbm-leiste .wb-such{width:100%}
+  .wbm-gr{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;min-width:0;width:100%}
+  .wbm-gr::-webkit-scrollbar{display:none}
+  .wbm-gr button{white-space:nowrap;flex:none;background:var(--flaeche)}
+  .wbm-raster{grid-template-columns:minmax(0,1fr)}
+  .wb-gross{grid-template-columns:minmax(0,1fr)}
+  .wb-oben{padding:12px 14px 8px}
+  .wb-oben h2{display:none}
+  .wb-oben .wb-such{min-width:0;max-width:none;width:100%}
+  .wb-filter{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .wb-filter::-webkit-scrollbar{display:none}
+  .wb-filter button{white-space:nowrap;flex:none}
+  .wb-gross .wb-karte{padding:16px}
+  .wb-gross .wb-kopf h3{font-size:24px}
+  .overlay:has(.wb-gross-box){padding:0}
+}
+.overlay:has(.wb-gross-box){padding-top:5vh}
+.wb-schliessen{margin-left:auto;width:32px;height:32px;display:grid;place-items:center;border-radius:8px;color:var(--hell)}
+.wb-schliessen:hover{background:var(--flaeche);color:var(--tinte)}
+.wb-schliessen svg{width:18px;height:18px}
+@media (max-width:700px){.wb-oben{flex-wrap:wrap}.wb-oben .wb-such{flex:1;width:auto}.wb-schliessen{margin-left:0}}
+
+/* ---------- Gesamtbrowser als Raster ---------- */
+.wbg{flex:1;display:flex;flex-direction:column;min-height:0;font-size:14.5px}
+.wbg .wb-oben{grid-column:auto}
+.wbg .wb-zahl{padding:0;font-size:12px;color:var(--hell);font-weight:700}
+.wbg-rumpf{flex:1;overflow:auto;padding:8px 22px 20px;scrollbar-width:thin}
+.wbg-pk{display:inline-flex;gap:3px;margin-left:6px;vertical-align:middle}
+.wbg-mehr{margin-top:6px}
+.wbg-mehr .wbm-mehr{margin:0 0 6px}
+.wbg-mehr .wb-bed{padding:6px 0}
+.wbg-mehr .wb-erkl{color:var(--tinte);font-size:14px}
+.wbg-mehr .wb-fb{margin:4px 0 8px}
+.wbg .wbm-k.auf{grid-column:1/-1}
+.wbg .wbm-k.auf .wbm-bild{width:120px;height:120px}
+.wbg-mehr-laden{grid-column:1/-1;height:1px}
+@media (max-width:700px){.wbg-rumpf{padding:6px 14px 16px}.wbg .wb-zahl{display:none}}
+
+/* ---------- Variante A: Wort oben, Erklärung darunter ---------- */
+.va .wbm-raster{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:2px 14px}
+.va .wbm-k{flex-direction:row;padding:7px 8px;margin:0}
+.va .wbm-t>b{display:block;font-size:15px;line-height:1.3}
+.va .wbm-e{display:block;font-size:13px;line-height:1.4;margin-top:1px}
+.va .wbm-k:not(.auf) .wbm-t{display:block;-webkit-line-clamp:unset}
+.va .wbm-k:not(.auf) .wbm-e{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.va .wbm-g{font-size:12.5px;letter-spacing:0;text-transform:none;color:var(--tinte);font-weight:800;padding:14px 8px 4px;border-bottom:1px solid var(--linie);margin-bottom:4px}
+.va .wbm-bild{width:40px;height:40px}
+
+.va .wbm-k.auf{grid-column:span 2}
+@media (max-width:700px){.va .wbm-k.auf{grid-column:auto}}
+
+/* ---------- Auswahl fürs Arbeitsblatt ---------- */
+.wbm-k{position:relative}
+.wb-wahl{position:absolute;top:6px;right:6px;width:22px;height:22px;border-radius:7px;border:1.5px solid var(--linie);background:var(--karte);display:grid;place-items:center;color:transparent;opacity:0;transition:opacity .12s,background .12s;z-index:1}
+.wb-wahl svg{width:14px;height:14px;stroke-width:2.6}
+.wbm-k:hover .wb-wahl,.wbm-k.gew .wb-wahl{opacity:1}
+.wb-wahl:hover{border-color:var(--akzent);color:var(--akzent)}
+.wbm-k.gew{background:var(--akzent-hell)}
+.wbm-k.gew .wb-wahl{background:var(--akzent);border-color:var(--akzent);color:#fff}
+@media (hover:none){.wb-wahl{opacity:.55}}
+.wbm-alle{display:inline-flex;align-items:center;gap:5px;margin-left:auto;font-size:12.5px;font-weight:700;color:var(--grau);padding:3px 9px;border-radius:8px}
+.wbm-alle:hover{background:var(--flaeche);color:var(--tinte)}
+.wbm-alle svg{width:16px;height:16px}
+
+.wbl{position:sticky;bottom:12px;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px auto 0;width:fit-content;max-width:100%;padding:7px 8px 7px 16px;border-radius:14px;background:var(--tinte);color:#fff;box-shadow:0 10px 30px rgba(20,26,34,.28);font-size:13px;animation:wblAuf .18s ease-out}
+@keyframes wblAuf{from{transform:translateY(8px);opacity:0}}
+.wbl-n b{font-size:15px}
+.wbl-seg{display:flex;gap:1px;background:rgba(255,255,255,.1);border-radius:9px;padding:2px}
+.wbl-seg button{padding:3px 9px;border-radius:7px;color:rgba(255,255,255,.72);font-weight:700;font-size:12.5px}
+.wbl-seg button:hover{color:#fff}
+.wbl-seg button.an{background:#fff;color:var(--tinte)}
+.wbl-ps button{display:flex;align-items:center;gap:3px;padding:3px 6px}
+.wbl-ps i{font-style:normal;font-size:11px}
+.wb-rast{width:10px;height:14px;fill:currentColor;stroke:none;opacity:.85}
+.wbl-los{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border-radius:9px;background:var(--akzent);color:#fff;font-weight:800}
+.wbl-los svg{width:16px;height:16px}
+.wbl-los:disabled{opacity:.85;cursor:default}
+.wbl-oeffnen{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.wbl-weg{width:28px;height:28px;display:grid;place-items:center;border-radius:8px;color:rgba(255,255,255,.6)}
+.wbl-weg:hover{color:#fff;background:rgba(255,255,255,.1)}
+.wbl-weg svg{width:16px;height:16px}
+.wbg .wbl{position:absolute;left:0;right:0;bottom:16px;margin:0 auto;animation:none}
+.wbg{position:relative}
+
+/* A–Z wie im Wörterbuch */
+.wbg-abc{display:flex;justify-content:space-between;gap:2px;padding:6px 22px;border-bottom:1px solid var(--linie)}
+.wbg-abc button{flex:1;max-width:34px;height:24px;border-radius:6px;font-size:12.5px;font-weight:800;color:var(--grau)}
+.wbg-abc button:hover:not(:disabled){background:var(--akzent-hell);color:var(--akzent)}
+.wbg-abc button:disabled{color:var(--linie);cursor:default}
+.wbg-rumpf{position:relative}
+.wbg .va .wbm-g{font-size:20px;font-weight:800;color:var(--akzent);border-bottom:1px solid var(--linie);padding:16px 8px 2px}
+@media (max-width:700px){
+  .wbg-abc{overflow-x:auto;justify-content:flex-start;padding:4px 10px;scrollbar-width:none}
+  .wbg-abc button{flex:none;width:26px}
+  .wbl{border-radius:12px;padding:7px 8px;gap:6px}
+  .wbl-seg{overflow-x:auto;max-width:100%}
+  .wbg .wbl{width:calc(100% - 20px)}
+}

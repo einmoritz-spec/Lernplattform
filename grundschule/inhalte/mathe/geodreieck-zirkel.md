@@ -94,13 +94,23 @@ Jeder Kreis hat einen **Mittelpunkt (M)**. Der Abstand zwischen Mittelpunkt und 
 - **Hilfsmittel stufen:** erst aus freier Hand und auf Gitterpapier, mit Schablonen und Lineal, dann mit Geodreieck und Zirkel. [[pkcwze 1]]
 
 ## Wortschatz
-- parallel: Linien mit überall gleichem Abstand
-- senkrecht: Zwei Linien, die einen rechten Winkel bilden
-- Gerade: Gerade Linie ohne Anfang und Ende
-- Kreisbogen: Teil einer Kreislinie
-- Radius: Abstand vom Mittelpunkt zur Kreislinie
-- Durchmesser: Strecke durch den Mittelpunkt von Rand zu Rand
-- rechter Winkel: Winkel wie an der Ecke eines Quadrats (90°)
+### Zeichengeräte und Papiere
+- das Geodreieck: Man braucht es, um rechte Winkel zu messen und zu zeichnen, Parallelen zu kontrollieren und zu zeichnen, aber auch, um Längen zu messen [[mrdk 273, 275]]
+- die Abstandslinie: Das Geodreieck wird mit einer der Abstandslinien genau auf die Gerade gelegt und eine weitere Gerade gezeichnet – sie ist parallel zur ersten [[mrdk 273, 275]]
+- die Nulllinie: Das Geodreieck wird mit der Nulllinie (Mittellinie) genau auf die Gerade gelegt und eine weitere Gerade gezeichnet [[mrdk 273, 275]]
+- der Nullpunkt: liegt in der Mitte der langen Seite; am Anfang der Strecke anlegen [[ohne Beleg]]
+- der Zirkel: Die Kinder müssen lernen, den Zirkel mit der Spitze in das Papier zu stecken und nur oben an der Halterung um diese Spitze zu drehen [[pkepkze 1]]
+- die Zeichenuhr: ein in 60 gleich große Abschnitte unterteilter Kreis; Hilfsmittel zum Zeichnen von regelmäßigen und symmetrischen Figuren [[pkepkze 1]]
+- das Karoraster: Kästchenpapier; gute Orientierung für gerade Linien [[pkepkze 1]]
+- das Punkteraster: Isometriepapier; eignet sich zum Zeichnen von symmetrischen Mustern, Kreisbildern oder Würfelgebäuden [[pkepkze 1]]
+- das Weißblatt: zwingt zum exakten Zeichnen [[pkepkze 1]]
+- die Skizze: Freihandzeichnen wird in der Literatur auch häufig als Skizzieren bezeichnet [[pkepkze 1]]
+### Linien, Winkel und Kreis
+- die Parallele: Parallelen können senkrecht, waagerecht oder schräg liegen – die Ausrichtung ist egal [[mrdk 273, 275]]
+- der rechte Winkel: Die beiden Geraden schneiden sich im rechten Winkel [[mrdk 273, 275]]
+- der Mittelpunkt: Jeder Kreis hat einen Mittelpunkt (M) [[mrdk 276]]
+- der Radius: Der Abstand zwischen Mittelpunkt und Kreislinie heißt Radius (r) [[mrdk 276]]
+- der Durchmesser: Der Durchmesser verläuft immer durch den Mittelpunkt und ist immer doppelt so lang wie der Radius [[mrdk 277]]
 
 ## Bücher und Medien
 - PIKAS: Unterricht – Raum und Form – Zeichnen (pikas.dzlm.de)

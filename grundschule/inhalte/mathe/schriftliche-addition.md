@@ -90,11 +90,29 @@ Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit dr
 - **Fordern:** Kann die Summe 1000 auch mit drei Summanden erzielt werden? [[pkbzkp 10]]
 
 ## Wortschatz
-- Summand: Zahl, die addiert wird
-- Summe: Ergebnis der Addition
-- Übertrag: gebündelte Einheit, die in der nächsten Spalte mitgerechnet wird
-- bündeln: 10 Einer zu 1 Zehner zusammenfassen
-- stellengerecht: Einer unter Einer, Zehner unter Zehner
+### Rechnen und Zahlen
+- addieren: zusammenzählen; Rechenart, bei der die Summanden zur Summe zusammengefasst werden [[pkbbi2 1]]
+- die Addition: Rechenart des Zusammenzählens; hier als schriftliches Verfahren [[pkbbi2 1]]
+- der Summand: Zahl, die addiert wird; die Summanden werden stellengerecht untereinander geschrieben [[pkbbi2 1]]
+- die Summe: Ergebnis der Addition [[pkbbi2 1]]
+- die Teilsumme: Ergebnis der Addition einer einzelnen Stelle, zum Beispiel der Einer [[pkbbi2 1]]
+- die Ziffer: beim schriftlichen Rechnen wird nicht mehr mit Zahlen, sondern mit Ziffern gerechnet [[pkbsr 2]]
+- der Stellenwert: Wert einer Stelle (Einer, Zehner, Hunderter); Zahlen werden in ihre Stellenwerte zerlegt, diese werden separat verrechnet [[pkbsr 2]]
+### Das Verfahren
+- der Algorithmus: festes Verfahren, nach dem die Zahlen beim schriftlichen Rechnen systematisch miteinander verrechnet werden [[pkbsr 2]]
+- schriftlich addieren: die Summanden untereinander schreiben und Stelle für Stelle von rechts nach links addieren [[pkbbi2 1]]
+- stellengerecht: Einer unter Einer, Zehner unter Zehner, Hunderter unter Hunderter [[pkbbi2 1]]
+- der Übertrag: überschreitet die Summe einer Spalte den Wert 9, wird er am unteren Rand der nächsten (linken) Spalte notiert und dort mitaddiert [[pkbbi2 1]]
+- bündeln: bei einem zweistelligen Teilergebnis wird nur der Einer notiert, die übrigen 10 Einheiten werden gebündelt als Übertrag beim nächstgrößeren Stellenwert vermerkt [[pkbsr 3]]
+- das Normalverfahren: stellenweise mit den Einern beginnend von oben nach unten addieren; Überträge stehen in einer Extrareihe unter dem zweiten Summanden [[mrdk 16]]
+- stellenweise: halbschriftliche Strategie, bei der die Stellenwerte separat verrechnet werden; die schriftliche Addition knüpft daran an [[pkbbi2 2]]
+- halbschriftlich: Rechnen, bei dem Teilaufgaben und Teilergebnisse jeweils als Zahlganzheit notiert werden [[pkbsasm 4]]
+- die Kommutativität: die Reihenfolge der Summanden darf vertauscht werden, daher muss nicht von unten nach oben addiert werden [[pkbbi2 1]]
+- der Überschlag: Überschlagsrechnen gibt eine Vorstellung von der Größenordnung der Zahlen und hilft, das Ergebnis zu kontrollieren [[pkbpadd 1]]
+- das Einsundeins: die Aufgaben des Einsundeins sollte man beherrschen, um das Verfahren auszuführen [[pkbpadd 1]]
+### Üben mit Ziffernkarten
+- die Ziffernkarte: Karte mit einer Ziffer; aus Ziffernkarten werden Zahlen gebildet und schriftlich addiert [[pkbzks 1]]
+- die Zielzahl: vorgegebene Zahl (zum Beispiel 1000), der die Summe möglichst nahe kommen soll [[pkbzks 1]]
 
 ## Bücher und Medien
 - PIKAS: Von den eigenen Wegen zu den schriftlichen Algorithmen (Haus 5) und Schriftliches Addieren mit Ziffernkarten (Haus 8)

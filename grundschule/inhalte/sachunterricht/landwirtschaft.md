@@ -650,15 +650,67 @@ Aus Gerste lässt sich auch Kaffee-Ersatz machen. Dazu werden die Körner zum Ke
 - **Sensibilität:** Familien haben unterschiedliche Haltungen zu Tieren und Ernährung; respektvoll besprechen.
 
 ## Wortschatz
-- Landwirtschaft: Anbau von Pflanzen und Haltung von Tieren
-- Nutztier: liefert Nahrung oder Rohstoffe
-- Ähre: Blütenstand des Getreides mit den Körnern
-- Granne: Borste an der Ähre
-- Grünland: Wiesen und Weiden
-- Beikraut: Wildpflanze auf dem Acker
-- Haltungsform: Art, wie Tiere gehalten werden
-- Ökolandbau: Landwirtschaft ohne synthetischen Dünger und chemische Pflanzenschutzmittel
-- Wiederkäuer: kaut das Futter ein zweites Mal
+### Betrieb und Flächen
+- das Ackerland: Rund 12 Mio. ha der landwirtschaftlich genutzten Fläche in Deutschland [[laf 92–94]]
+- das Grünland: Dort werden Gräser, Kräuter und Hülsenfrüchte für die Heugewinnung gemäht, oder die Tiere grasen selbst auf der Weide [[laf 24]]
+- die Saisonarbeitskraft: arbeitet vorwiegend im Gemüse-, Obst- und Weinbau [[laf 92–94]]
+- die Nutzpflanze: wichtig für die Versorgung der Menschen und der Tiere; aus ihr entstehen auch Lebensmittel oder Rohstoffe für die Industrie [[laf 16]]
+- die Artenvielfalt: Grundlage unserer Ernährungssicherung [[laf 26]]
+### Getreide
+- der Weichweizen: im Anbau und in der Lagerung anspruchsvoller als Roggen oder Gerste; die am meisten angebaute Getreideart in Deutschland [[laf 9]]
+- die Triticale: Kreuzung aus Weizen und Roggen [[laf 8–9]]
+- der Silo: Dort wird Getreide zumeist gelagert; ständig kontrolliert man Feuchtigkeit und Temperatur [[laf 9]]
+- die Braugerste: Sommergerste, aus der vor allem Bier gemacht wird [[laf 11]]
+- das Wintergetreide: wird bereits ab September des Vorjahres gesät und braucht eine Frostperiode, um im nächsten Jahr Blüten und Samen zu bilden [[laf 11]]
+- das Sommergetreide: wird erst ab dem Frühjahr gesät [[laf 11]]
+- das Mälzen: Die Körner werden zum Keimen gebracht und anschließend getrocknet; daher der Name „Malzkaffee“ [[laf 11]]
+- der Kolben: Mais bildet Kolben, keine Ähren [[laf 12]]
+- die Rispe: Hafer hat keine Ähren, sondern verzweigte Rispen, die sich nach unten neigen [[laf 14]]
+- die Spelze: Beim Dinkel sind zwei bis drei Körner jeweils fest mit einer umhüllenden Spelze verwachsen [[laf 14]]
+### Weitere Nutzpflanzen
+- die Zuckerrübe: Aus ihr wird in fast allen europäischen Ländern Zucker hergestellt [[laf 19]]
+- der Raps: gelbe Blütenmeere im April und Mai; sein Schatz steckt in den ölhaltigen Samen und dem eiweißreichen Rapsschrot [[laf 21]]
+- das Rapsschrot: eiweißreicher Teil des Rapses [[laf 21]]
+- der Biodiesel: Rapsöl ist dafür eine Basis [[laf 21]]
+- die Ölpflanze: Als solche wird die Sonnenblume in Deutschland heute hauptsächlich angebaut [[laf 23]]
+- die Hülsenfrucht: zum Beispiel Erbsen, Bohnen, Linsen, Soja und Lupinen; sie binden Stickstoff aus der Luft und machen den Boden fruchtbarer [[laf 91]]
+- der Stickstoff: Hülsenfrüchte binden ihn aus der Luft [[laf 91]]
+### Rund um den Acker
+- das Beikraut: Wildpflanze, die zwischen den Kulturpflanzen auf den Äckern oder an deren Rändern steht [[laf 29]]
+- die Zeigerpflanze: zeigt bestimmte Bodenbedingungen an, zum Beispiel der Löwenzahn [[laf 29]]
+- das Ackerkraut: hat sich über die Jahrhunderte an die traditionellen Bewirtschaftungsmethoden angepasst und mit dem Ackerbau verbreitet [[laf 29]]
+### Tiere in der Landwirtschaft
+- das Wiederkäuen: Bevor das Futter verdaut wird, kauen es die Rinder ein zweites Mal [[laf 35]]
+- der Pansen: Dort befinden sich viele Mikroorganismen, die für den Menschen unverdauliche Pflanzenbestandteile abbauen [[laf 35]]
+- die Ohrmarke: „Ausweispflicht für Rinder“; in der EU grundsätzlich vorgeschrieben [[laf 35]]
+- das Herdentier: Rinder sind Herdentiere, die sich gerne viel bewegen und auf der Weide selbst ihr Futter suchen [[laf 35]]
+- der Mobilstall: Stall, den man vermehrt auf Feldern und Wiesen beobachten kann [[laf 43]]
+- die Bodenhaltung: Code 2 auf dem Ei; 9 Hennen teilen sich 1 m² Stallfläche [[laf 43]]
+- die Freilandhaltung: Code 1; 9 Hennen teilen sich 1 m² Stallfläche, haben aber zusätzlich 4 m² Auslauf im Freien [[laf 43]]
+- die ökologische Haltung: Code 0; Bio-Hennen haben 4 m² Auslauf und mit 6 Tieren je 1 m² den meisten Platz im Stall [[laf 43]]
+- die Kleingruppenhaltung: Code 3 bei Eiern aus Deutschland [[laf 43]]
+- der Tierschutz: Seit 2002 als Staatsziel im Grundgesetz verankert [[laf 37]]
+- die artgerechte Haltung: Haltung, die den Tieren ein ihrer Art und Bedürfnissen entsprechend natürliches Verhalten ermöglicht; der Begriff ist nicht geschützt [[laf 39]]
+- die Tierhaltungskennzeichnung: wird künftig staatlich verpflichtend auf der Verpackung stehen [[laf 39]]
+- das Antibiotikum: wichtigstes Mittel zur Behandlung von bakteriellen Krankheiten; es wird nur eingesetzt, wenn es unbedingt notwendig ist [[laf 45]]
+- die Molke: Aus Milch wird Quark; was übrig bleibt, heißt Molke [[mfj 27]]
+### Obst, Wein und Technik
+- das Gemüse: wächst in Deutschland zumeist im Freiland; die Kartoffel wird nicht zum Gemüse gezählt [[laf 50]]
+- die Sonderkultur: Wein und Hopfen spielen beim Thema Anbaufläche nur eine untergeordnete Rolle [[laf 79]]
+- keltern: So gut wie alle Weintrauben aus hiesigem Anbau werden gekeltert und zu Wein vergoren [[laf 79]]
+- der Eiswein: Dafür müssen die Weintrauben bei der Lese und Kelterung gefroren sein [[laf 79]]
+- der Hopfen: wichtiger Bestandteil des Biers; er sorgt für den bitteren Geschmack und die Schaumbildung [[laf 81]]
+- das Reinheitsgebot: Nach ihm gebrautes Bier darf nur Hopfen, Malz, Hefe und Wasser enthalten [[laf 81]]
+- die Mechanisierung: setzte in Deutschland in den 1950er-Jahren ein und brachte den Betrieben zahlreiche Erleichterungen [[laf 84]]
+- der Mähdrescher: kann Getreide in Minuten ernten, das früher in stundenlanger Handarbeit mit Sicheln und Sensen geerntet wurde [[laf 84]]
+- die Digitalisierung: Sensoren im Boden, Drohnen in der Luft und Satelliten können prüfen, welche Pflanzen Dünger oder Wasser benötigen [[laf 84]]
+- der Hofladen: Dort vermarkten Landwirte selbst erzeugte Waren wie Marmelade, Käse oder Wurst [[laf 85]]
+### Ökolandbau
+- der Ökolandbau: wirtschaftet in natürlichen Kreisläufen und verzichtet auf synthetischen Mineraldünger, chemisch-synthetische Pflanzenschutzmittel und Gentechnik [[laf 88]]
+- die nachhaltige Bewirtschaftung: schützt Tiere, Pflanzen, Boden, Luft und Wasser so, dass auch künftige Generationen damit leben und arbeiten können [[laf 88]]
+- der Mist: Er kommt als natürlicher Dünger auf die Felder [[laf 88]]
+- das EU-Bio-Logo: weiße Sterne auf grünem Grund; es zeigt, dass die Lebensmittel nach den Vorschriften der EU für den Ökolandbau hergestellt wurden [[laf 89]]
+- das Bio-Siegel: sechseckiges deutsches Siegel, 2001 eingeführt [[laf 89]]
 
 ## Bücher und Medien
 - BMLEH: *Entdecke die Landwirtschaft – Die kleine Landfibel* (kostenlos)

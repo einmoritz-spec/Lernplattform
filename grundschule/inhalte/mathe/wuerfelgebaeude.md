@@ -112,15 +112,32 @@ Beim Suchen der Vierlinge machen die Kinder die Erfahrung, dass man nur dann ein
 - **Fordern:** „Finde alle Möglichkeiten. Sortiere, um zu zeigen, dass du alle verschiedenen Gebäude mit 4 Würfeln gefunden hast.“; Würfelgebäude mit 5 Würfeln; „Baue ein Gebäude aus 20 Würfeln. Notiere eine möglichst kurze Beschreibung.“; Schrägbilder auf Isometriepapier zeichnen. [[pkckbau 11–12]] [[pkckbes 10]] [[pkcksei 11]]
 
 ## Wortschatz
-- Würfelgebäude: Gebäude aus gleich großen Würfeln
-- Bauplan: Grundriss mit Zahlen – wie viele Würfel stehen übereinander
-- Grundriss: Fläche, auf der das Gebäude steht
-- Seitenansicht: Wie das Gebäude von einer Seite aussieht
-- Schrägbild: Zeichnung, die das Gebäude schräg von oben zeigt
-- Draufsicht: Ansicht von oben
-- spiegelverkehrt: Gegenüberliegende Seitenansichten sind seitenverkehrt
-- Architekt, Baumeister: Wer beschreibt und wer nach Anleitung baut
-- Würfelvierling: Gebäude aus vier Würfeln, Fläche an Fläche
+### Gebäude und Würfel
+- das Würfelgebäude: Gebäude aus Würfeln, das nach Sicht, Anleitung, Bauplan, Seitenansicht oder Schrägbild nachgebaut wird [[pkcwga 1]]
+- das Stockwerk: Würfel übereinander; die Komplexität eines Gebäudes lässt sich über die Anzahl der Stockwerke variieren [[pkckbau 3]]
+- der verdeckte Würfel: nicht sichtbarer Würfel; Seitenansichten geben nicht immer eindeutig Aufschluss darüber („versteckte Würfel“) [[pkcksei 6]]
+- die Bauregel: „Fläche an Fläche“, „Kante an Kante“ und „Alle Würfel berühren sich“; die Würfel berühren sich nur mit der gesamten Fläche [[pkcwg2 1–2]]
+- die Bauunterlage: z. B. eine CD-Hülle mit Gitternetz in der Größe der Bauwürfel; sie begrenzt die Baufläche [[pkcwg2 1–2]]
+- die räumliche Strukturierung: ein Bauwerk gedanklich in Schichten oder Stangen zerlegen [[gm-70 4–5]]
+### Plan und Ansichten
+- der Bauplan: einheitliche Darstellung eines Gebäudes; die Quadrate zeigen den Grundriss, die Zahlen, wie viele Würfel übereinander stehen [[pkcwg3 2]]
+- der Grundriss: Fläche, auf der das Gebäude stehen soll; im Bauplan als Quadrate dargestellt [[pkcwg3 2]]
+- die Seitenansicht: Ansicht des Gebäudes von einer Seite; spiegelverkehrte Ansichten liegen sich gegenüber [[pkcksei 2]]
+- das Schrägbild: Zeichnung oder Foto eines Gebäudes, die als Vorlage zum Nachbauen dient [[pkckbau 3]]
+- die Draufsicht: Ansicht von oben; bei der Dreitafelansicht wird das Gebäude von vorn, von der Seite und von oben gezeichnet [[gm-70 28–31]]
+- spiegelverkehrt: gegenüberliegende Seitenansichten sind spiegelverkehrt [[pkcksei 2]]
+- übereinander: wie viele Würfel an einer Stelle übereinander stehen, geben die Zahlen im Bauplan an [[pkcwg3 2]]
+- hintereinander: die Zahlen des Bauplans stehen im Kästchen übereinander, die Würfel liegen aber hintereinander [[pkckbau 4]]
+### SOMA-Würfel
+- der SOMA-Würfel: 3 × 3 × 3-Würfel aus 27 Würfeln, zusammengesetzt aus sieben Teilen; 1936 von Piet Hein erfunden [[pkcsom 2]]
+- der Würfelzwilling: zwei Würfel, die sich an einer Fläche berühren [[pkcsom 2]]
+- der Würfeldrilling: drei verbundene Würfel; es gibt zwei verschiedene [[pkcsom 2]]
+- der Würfelvierling: vier verbundene Würfel, bei denen sich immer zwei Flächen berühren; es gibt acht verschiedene [[pkcsom 2]]
+- die kombinatorische Geometrie: Bereich, zu dem die Arbeit mit dem SOMA-Würfel gehört [[pkcso6 1]]
+### Beschreiben und Bauen
+- der Architekt: beschreibt sein Gebäude [[pkckbes 2–5]]
+- der Baumeister: baut nach der Beschreibung des Architekten nach [[pkckbes 2–5]]
+- die Bauanleitung: schriftliche oder mündliche Beschreibung eines Gebäudes; „daneben“ ist zu ungenau, die Lage muss genau erklärt werden [[pkckbes 4]]
 
 ## Bücher und Medien
 - PIKAS: Unterrichtsreihe „Würfelgebäude“ und „PIKAS kompakt: Raumvorstellung Würfelgebäude“ (pikas.dzlm.de)

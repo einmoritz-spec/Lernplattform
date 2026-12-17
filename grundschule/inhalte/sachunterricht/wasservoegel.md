@@ -187,23 +187,46 @@ Mit dem Fernglas an einem Dorfteich oder Stadtpark Wasservögel beobachten: Wer 
 - **Sicherheit:** Nur mit Aufsicht ans Wasser; Wasservögel nie an ihren Nestern stören. [[tpw 46–48]]
 
 ## Wortschatz
-- Wasservogel: Vogel, der am oder im Wasser lebt
-- gründeln: mit dem Vorderkörper unter Wasser Nahrung suchen
-- tauchen: ganz unter Wasser schwimmen
-- Bürzel: Schwanzansatz des Vogels
-- seihen: Wasser durch den Schnabel laufen lassen
-- Zugvogel: Vogel, der im Herbst wegzieht
-- Wintergast: Vogel, der im Winter aus dem Norden zu uns kommt
-- Durchzügler: Vogel, der auf dem Zug nur kurz rastet
-- Prachtkleid: auffälliges Gefieder, bei Enten vor allem der Männchen
-- Schlichtkleid: unscheinbares Gefieder
-- Brutröhre: Röhre in einer Uferwand, in der Vögel brüten
-- Röhricht: Schilf und andere hohe Pflanzen am Ufer
-- Pfahlstellung: starre Haltung der Rohrdommel mit gestrecktem Hals
-- Nestflüchter: Küken, die das Nest bald verlassen
-- Neubürger (Neozoen): Tiere, die der Mensch eingeführt hat
-- Kolonie: viele Nester dicht beieinander
-- Watvogel: Vogel mit langen Beinen, der im Flachwasser watet
+### Gruppen und Fortbewegung
+- der Wasservogel: Vogel, der seine Nahrung am oder im Wasser findet und dort oft auch brütet [[tpw 64–119]] {bild: sachunterricht/tpw/voegel/eisvogel.webp}
+- der Watvogel: sucht Nahrung im Flachwasser, Schlick und feuchten Boden; lange Beine erlauben ihm, im Flachwasser zu stehen und zu waten [[tpw 84–85]]
+- der Schwimmlappen: Hautsaum an den Zehen, z. B. beim Blässhuhn [[tpw 88–89]]
+- die Schwimmhaut: Das Teichhuhn hat lange Zehen ohne Schwimmhäute [[tpw 88–89]]
+- das Gründeln: Der Vogel steckt Kopf und Vorderkörper unter Wasser, der Bürzel ragt senkrecht nach oben [[tpw 66–71]]
+- die Gründelente: gründelt mit dem Vorderkörper unter Wasser, z. B. Stockente, Löffelente, Schnatterente, Krickente [[tpw 66–71]] {bild: sachunterricht/tpw/voegel/stockente-a.webp}
+- das Tauchen: Der Vogel verschwindet ganz unter Wasser [[tpw 72–77]]
+- die Tauchente: taucht ganz unter Wasser, z. B. Tafelente, Kolbenente, Reiherente, Eiderente, Schellente [[tpw 72–77]] {bild: sachunterricht/tpw/voegel/reiherente.webp}
+- das Stoßtauchen: Aus der Luft ins Wasser stürzen, z. B. Basstölpel, Fischadler, Eisvogel [[tpw 80–81]]
+- der Bürzel: Schwanzansatz des Vogels [[tpw 66–71]]
+### Schnabel und Gefieder
+- der Seihschnabel: Wasser durchseihen (Löffelente, Löffler) [[tpw 68–71, 84–85]] {bild: sachunterricht/tpw/voegel/loeffelente.webp}
+- seihen: Wasser durchseihen und kleine Tiere und Pflanzenteile herausfiltern [[tpw 68–71, 84–85]]
+- der Hakenschnabel: zum Fischfangen (Gänsesäger, Kormoran) [[tpw 76–83, 112–113]]
+- der Dolchschnabel: dolchartiger Schnabel zum Fischfangen (Graureiher, Eisvogel) [[tpw 76–83, 112–113]]
+- der Stocherschnabel: langer Schnabel, mit dem im Boden gesucht wird (Austernfischer, Bekassine) [[tpw 90–97, 102–103]]
+- der Wendeschnabel: kräftiger Schnabel, um Dinge umzudrehen (Steinwälzer, Wasseramsel) [[tpw 94–95, 112–113]]
+- die Kralle: Greifvögel packen ihre Beute mit den Krallen [[tpw 86–87]]
+- die Bürzeldrüse: Gänse, Enten und Wasseramseln fetten ihr Gefieder mit ihrem Sekret ein [[gwf 67]]
+- die Puderdune: Reiher pudern ihr Gefieder mit dem Pulver ständig nachwachsender Puderdunen [[gwf 67]]
+- das Prachtkleid: auffälliges Gefieder; bei der Stockente hat das Männchen einen metallisch grünen Kopf mit weißem Halsring [[tpw 68–69]]
+- das Schlichtkleid: unscheinbareres Gefieder [[tpw 68–69]]
+### Zug und Jahreslauf
+- der Langstreckenzieher: überwintert weit weg, meist in Afrika (z. B. Weißstorch, Uferschwalbe, Küstenseeschwalbe) [[tpw 70, 82–87, 108–113, 116]]
+- der Sommervogel: ist nur im Sommer hier (z. B. Brandseeschwalbe, Sumpfrohrsänger) [[tpw 84, 108, 116]]
+- der Wintergast: kommt aus dem Norden und verbringt den Winter an unseren Küsten oder Seen [[tpw 64–77]]
+- der Durchzügler: rastet nur kurz auf dem Zug (z. B. Goldregenpfeifer, Knutt) [[tpw 92–103]]
+- der Jahresvogel: ist das ganze Jahr hier (z. B. Bartmeise, Austernfischer) [[tpw 90, 106, 114]]
+- die Keilformation: Graugans, Kranich und Goldregenpfeifer ziehen in V-Form [[tpw 64–65]]
+### Brüten
+- das schwimmende Nest: Haubentaucher legen Eier in ein schwimmendes Nest [[tpw 78–79]]
+- das Röhricht: Rohrdommel, Zwergdommel und Rohrweihe brüten im Röhricht [[tpw 82–83, 86–87]]
+- die Brutröhre: Der Eisvogel gräbt in Steilufern eine 50–90 cm lange Brutröhre [[tpw 112–113]]
+- die Pfahlstellung: Bei Gefahr stehen Rohrdommel, Zwergdommel und Rohrschwirl bewegungslos darin und sind im Schilf kaum zu sehen [[tpw 82–83, 114–115]]
+- der Nestflüchter: Die Jungen der Schnatterente sind Nestflüchter [[tpw 70–71]]
+- die Kolonie: Graureiher brüten in Kolonien auf großen Bäumen, Kormorane auf Felsen oder Bäumen [[tpw 66–67, 80–83]]
+- der Höhlenbrüter: Die Rostgans ist ein Höhlenbrüter [[tpw 68–69]]
+- das Neozoon: Einige Gänse haben sich bei uns erst durch den Menschen verbreitet (Kanadagans, Nilgans, Rostgans) [[tpw 66–69]]
+- der Pinguintanz: auffällige Balz der Haubentaucher [[tpw 78–79]]
 
 ## Bücher und Medien
 - Das Buch (tpw) enthält Fotos und Porträts aller Arten.

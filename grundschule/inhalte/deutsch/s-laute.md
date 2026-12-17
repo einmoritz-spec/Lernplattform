@@ -60,12 +60,29 @@ In der Schweiz und in Liechtenstein kann man immer *ss* schreiben (*Straße – 
 - **Hinweis:** „Lang“ und „kurz“ meinen die Vokalqualität, nicht die Dauer (hgr 9).
 
 ## Wortschatz
-- stimmhaft: die Stimme schwingt, man spürt den Kehlkopf vibrieren (summendes s)
-- stimmlos: ohne Schwingen der Stimme (zischendes s)
-- ß (Eszett): scharfes s nach langem Vokal oder Doppellaut
-- Doppellaut (Diphthong): ei, ai, au, äu, eu
-- Bindewort (Konjunktion): verbindet Sätze, z. B. *dass, weil*
-- Ersatzprobe: Probe mit Ersatzwort
+### Laute
+- stimmhaft: auch weich; die Stimmhaftigkeit spürt man am vibrierenden Kehlkopf (Paare d/t, b/p, g/k, s/ß) [[hgr 54]]
+- stimmlos: auch hart; im Flüstern sind alle Konsonanten stimmlos [[hgr 54]]
+- der Konsonant: Laute wie d/t, b/p, g/k, s/ß werden in stimmhaft und stimmlos unterschieden [[hgr 54]]
+- der Kehlkopf: vibriert bei stimmhaften Lauten [[hgr 54]]
+- der Diphthong: Doppellaut; nach ihm wird das scharfe s als ß geschrieben [[hgr 9]]
+- der Vokal: kurz oder lang gesprochen; „lang“ und „kurz“ meinen die Vokalqualität, nicht die Dauer [[hgr 9]]
+### Schreibung
+- der Doppelkonsonant: ll, mm, nn, pp, rr, ss, tt; folgt auf einen kurz gesprochenen Vokal [[ssf 26]]
+- das ss: wird nach kurz gesprochenem Vokal geschrieben, wenn man nur ein zischendes s hört (verdoppelt) [[ssf 19]]
+- das ß: Eszett; scharfes s nach langem Vokal und nach Diphthong (Straße, reißen) [[hgr 9]]
+- der Wortstamm: Weil sich in manchen Wortstämmen die Vokallänge ändert, wechseln ß und ss (fließen – er floss) [[rdrreg 48]]
+- die Auslautverhärtung: Am Wort- oder Silbenende werden stimmlos gesprochene Laute geschrieben, die im verlängerten Wort stimmhaft sind (Los – Lose) [[hgr 53]]
+- das morphematische Prinzip: Morpheme werden stets gleich geschrieben, damit die Bedeutung schnell erfasst wird; deshalb schreibt man Los mit s [[hgr 10]]
+- das Morphem: kleinste bedeutungstragende Einheit der Sprache [[hgr 10]]
+- verlängern: auch bei ss und ß hilfreich (Fluss – Flüsse, Fuß – Füße) [[rdrreg 34, 48]]
+### das oder dass?
+- der Artikel: das ist der bestimmte Artikel (das Hemd) [[gsg 20]]
+- das Demonstrativpronomen: hinweisendes Fürwort; zeigt auf etwas oder weist auf etwas Gesagtes hin [[gsg 58, 61]]
+- das Relativpronomen: bezügliches Fürwort (der, die, das), z. B. in „Dort hüpft ein Mädchen herum, das auf den Bus wartet.“ [[gsg 120]]
+- die Konjunktion: Bindewort; dass leitet einen Nebensatz ein [[gsg 116, 119]]
+- der Nebensatz: Die konjugierte Verbform steht darin immer am Ende [[gsg 116, 119]]
+- die Ersatzprobe: Lässt sich das Wort durch dies(es), jenes oder welches ersetzen, schreibt man das; sonst dass [[duddass 1]]
 
 ## Bücher und Medien
 - Handreichung NRW „Hinweise und Materialien für einen systematischen Rechtschreibunterricht in der Primarstufe“ (2019), kostenlos als PDF; Wortlisten unter grundwortschatz.nrw.de

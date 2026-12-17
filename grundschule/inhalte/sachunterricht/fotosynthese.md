@@ -84,10 +84,28 @@ Auf eine frische Kartoffelscheibe einen Tropfen **Iod-Kaliumiodid-Lösung** (Apo
 - **Sicherheit:** Lampen werden heiß; Iod-Kaliumiodid-Lösung nur durch die Lehrkraft.
 
 ## Wortschatz
-- Fotosynthese: Pflanzen stellen mit Licht aus Wasser und Kohlenstoffdioxid Zucker her
-- Blattgrün (Chlorophyll): grüner Farbstoff, der das Licht auffängt
-- Kohlenstoffdioxid: Gas in der Luft, das Pflanzen aufnehmen
-- Sauerstoff: Gas, das bei der Fotosynthese entsteht und das wir zum Atmen brauchen
-- Spaltöffnungen: winzige Öffnungen im Blatt
-- Stärke: Vorrat, den Pflanzen aus Zucker bilden
-- Erzeuger: Pflanzen, die ihre Nahrung selbst herstellen
+### Was die Pflanze braucht und herstellt
+- die Fotosynthese: Grüne Pflanzen stellen ihre Nahrung selbst her: aus Wasser und Kohlenstoffdioxid entstehen mit Licht und Blattgrün Zucker und Sauerstoff [[ohne Beleg]]
+- das Licht: liefert die Energie für die Fotosynthese [[ohne Beleg]]
+- das Blattgrün: grüner Farbstoff (Chlorophyll), der das Licht auffängt [[ohne Beleg]]
+- das Chlorophyll: anderes Wort für Blattgrün [[ohne Beleg]]
+- das Kohlenstoffdioxid: Gas aus der Luft, das durch die Spaltöffnungen ins Blatt gelangt [[ohne Beleg]]
+- die Spaltöffnung: winzige Öffnung, meist an der Blattunterseite, durch die Kohlenstoffdioxid ins Blatt kommt und Sauerstoff abgegeben wird [[ohne Beleg]]
+- der Sauerstoff: wird bei der Fotosynthese frei und an die Luft abgegeben [[ohne Beleg]]
+- der Zucker: Traubenzucker, den die Pflanze zum Leben und Wachsen nutzt [[ohne Beleg]]
+- die Stärke: Vorrat in Kartoffel und Getreide, den die Pflanze aus Zucker baut [[ohne Beleg]]
+- die Wortgleichung: Wasser + Kohlenstoffdioxid → (mit Licht und Blattgrün) → Zucker + Sauerstoff [[ohne Beleg]]
+- die Autotrophie: Pflanzen ernähren sich nach der Keimung durch Fotosynthese selbst [[lkb 33]]
+- die Biomasse: wird von Pflanzen mit Sonnenenergie aus Wasser und Kohlenstoffdioxid aufgebaut [[lkb 133]]
+### Pflanze im Ökosystem
+- der Produzent: Pflanze, die mit Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse aufbaut [[lkb 133]]
+- der Konsument: ist auf die durch Fotosynthese erzeugte organische Substanz direkt oder indirekt angewiesen [[lkb 133]]
+- der Destruent: ernährt sich wie die Konsumenten heterotroph, also von anderer organischer Substanz [[lkb 133]]
+- heterotroph: von anderer organischer Substanz ernähren [[lkb 133]]
+- der Energiefluss: Das System wird durch die Energie der Sonne betrieben [[lkb 133]]
+### Atmung und Licht
+- die Atmung: Pflanzen nehmen auch Sauerstoff auf und geben Kohlenstoffdioxid ab [[splkp 1]]
+- der Lichtkompensationspunkt: Helligkeit, ab der die Fotosynthese die Atmung ausgleicht; Schattenpflanzen erreichen ihn bei viel weniger Licht [[splkp 1]]
+- vergeilen: im Dunkeln wachsen, die Sprossabschnitte werden stark verlängert, die Blätter bleiben klein und die Pflanze ergrünt nicht [[spetio 1]]
+- das Etiolement: anderes Wort für das Vergeilen von Pflanzen im Dunkeln [[spetio 1]]
+- das Magnesium: Mineralstoff, den die Pflanze für die Fotosynthese braucht [[lkb 62]]

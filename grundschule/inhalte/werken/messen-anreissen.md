@@ -66,9 +66,21 @@ Mit dem **Anschlagwinkel** zuerst kleine Markierungsstriche setzen, dann den dic
 - **Fordern:** Maße in mm, mehrere Teile nach Skizze anreißen.
 
 ## Wortschatz
-- anreißen: Linien auf das Material zeichnen
-- Schablone: Vorlage zum Umfahren
-- Stahlmaßstab: Metalllineal, beginnt bei 0 an der Kante
-- Anschlagwinkel: Winkel mit dickem Schenkel zum Anlegen
-- Bezugskante: gerade Kante, von der aus gemessen wird
-- Lichtspaltmethode: Prüfen des rechten Winkels gegen das Licht
+### Werkzeuge
+- der Stahlmaßstab: dient zum Messen und Anreißen; in Klassenstufe 4 wird mit ihm in mm-Einheiten gemessen [[swk 39, 43]]
+- der Anschlagwinkel: dient zum Prüfen und Anreißen der Winkel und der Bezugskante [[swk 39, 43]]
+- der Flachwinkel: dient zum Prüfen der Winkligkeit [[swk 39, 43]]
+- das Geodreieck: wird in Klassenstufe 4 zusammen mit dem Stahlmaßstab zum Prüfen, Messen und Anreißen genutzt [[lpwe26 11]]
+- die Schablone: Vorlage, mit der man anreißt (Lehrplan 2026, Schuleingangsphase) [[lpwe26 11]]
+- der Zirkel: damit lässt sich ein kreisförmiges Spielfeld anreißen [[swk 13]]
+- der Filzstift: damit werden Platten angerissen [[swk 22, 31, 33]]
+- der Bleistift: damit werden Leisten angerissen [[swk 22, 31, 33]]
+### Arbeitsschritte
+- messen: Länge bestimmen; in der Schuleingangsphase in cm-Einheiten, in Klassenstufe 4 in mm-Einheiten [[lpwe26 11]]
+- der Anriss: wird mit einer Schablone geprüft [[swk 22, 31, 33]]
+- die Biegelinie: wird beim Acrylglas gemessen und angerissen; beim Biegen liegt sie auf der Außenseite [[swk 22, 31, 33]]
+- der Nullpunkt: Stelle, an der das Lineal sorgfältig angelegt wird [[lihhwz 5]]
+- die Bezugskante: gerade Kante, von der aus gemessen wird; die beste Kante wird so gekennzeichnet [[ohne Beleg]]
+- der rechte Winkel: wird mit dem Anschlagwinkel angerissen; dazu den dicken Schenkel an die Holzkante setzen [[lihhwz 5]]
+- prüfen: maßlich durch Messen mit dem Stahlmaßstab oder durch Betrachten [[lpwe10 10]]
+- die Lichtspaltmethode: Anschlagwinkel an die Kante halten und gegen das Licht schauen; ein Lichtspalt zeigt, dass die Kante nicht rechtwinklig ist [[ohne Beleg]]

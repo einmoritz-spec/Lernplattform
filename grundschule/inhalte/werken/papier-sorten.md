@@ -75,10 +75,31 @@ Die verschiedenen Papierquadrate auf Fotokarton (50 × 70 cm) zu einer Collage a
 - **Fordern:** Laufrichtung bestimmen, Grammatur vergleichen, Steckbrief einer Papiersorte.
 
 ## Wortschatz
-- Papier: dünner Werkstoff aus Fasern
-- Karton: fester als Papier, dünner als Pappe
-- Pappe: dicker, steifer Werkstoff aus Papierfasern
-- Grammatur: Gewicht von einem Quadratmeter Papier
-- Zellstoff: reine Fasern aus Holz
-- Laufrichtung: Richtung, in der die Fasern liegen
-- Recyclingpapier: Papier aus Altpapier
+### Herstellung
+- der Rohstoff: für Papier vorrangig Holz, seltener Stroh, bei besonderen Festigkeitsanforderungen Lumpen [[guvpap 4]]
+- das Altpapier: auch als Rohstoff verwendet; heute der wichtigste Rohstoff in Deutschland [[guvpap 4]]
+- der Holzschliff: Holz, das an Schleifsteinen zerfasert wird [[ohne Beleg]]
+- der Zellstoff: Hackschnitzel werden mit Chemikalien gekocht, bis nur die Fasern übrig bleiben [[ohne Beleg]]
+- der Faserbrei: Fasern, Wasser und Füllstoffe, fast nur Wasser [[ohne Beleg]]
+- die Papiermaschine: auf ihrem bewegten Sieb läuft das Wasser ab und die Fasern verfilzen zu einer Bahn [[ohne Beleg]]
+- das Recyclingpapier: spart Holz, Wasser und Energie; mit dem Siegel Blauer Engel [[ohne Beleg]]
+### Papier, Karton, Pappe
+- das Flächengewicht: das auf die Fläche bezogene Gewicht in g/m² [[guvpap 4]]
+- das Papier: Erzeugnis bis etwa 150 g/m² [[guvpap 4]]
+- der Karton: Erzeugnis zwischen 150 und 600 g/m² [[guvpap 4]]
+- die Pappe: Erzeugnis über 600 g/m² [[guvpap 4]]
+- die Klangprobe: Papier raschelt hell, Karton klingt dumpfer, Pappe „klopft“ [[ohne Beleg]]
+- die Biegeprobe: Papier lässt sich leicht biegen und knüllen, Karton federt zurück, Pappe knickt eher [[ohne Beleg]]
+### Laufrichtung und Verarbeitung
+- die Laufrichtung: Richtung, in die sich die Fasern auf den Sieben der Papiermaschine ausrichten; bei Büchern parallel zum Buchrücken [[guvpap 5]]
+- die Reißprobe: gerader Riss zeigt die Laufrichtung [[ohne Beleg]]
+- die Fingernagelprobe: Die Kante quer zur Laufrichtung wird wellig [[ohne Beleg]]
+- die Nassprobe: feuchtes Papier rollt sich um eine Achse in Laufrichtung [[ohne Beleg]]
+- kaschieren: eine Fertigungstechnik für Karton neben schneiden, kleben und falten [[oot 20, 42]]
+- reißen: Papier kreuz und quer oder in gerader Linie mit dem Lineal reißen [[oot 30–31]]
+- prägen: mit stumpfer Nadel auf die Rückseite malen, auf der Vorderseite entstehen Erhebungen [[oot 30–31]]
+- die Hexentreppe: aus Papierstreifen gefaltet [[oot 30–31]]
+- die Stechahle: Werkzeug zum Lochen von Papier [[oot 30–31]]
+- die Prickelnadel: Werkzeug zum Lochen von Papier [[oot 30–31]]
+- das Locheisen: Werkzeug zum Lochen von Papier [[oot 30–31]]
+- die Lochzange: Werkzeug zum Lochen von Papier [[oot 30–31]]

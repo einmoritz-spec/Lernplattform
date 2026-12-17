@@ -62,12 +62,13 @@ Was konnte ich mit einem Jahr, drei, sechs? Kinder erkennen: **Veränderung** ge
 - **Hinweis:** Sensible Familiensituationen (Adoption, Pflegefamilie, Flucht) berücksichtigen.
 
 ## Wortschatz
-- Zeitstrahl: Linie, auf der Ereignisse geordnet werden
-- Quelle: etwas, das über die Vergangenheit erzählt
-- Erinnerung: was man im Kopf behalten hat
-- Lebensgeschichte: Verlauf des eigenen Lebens
-- Zeitzeuge: Person, die etwas erlebt hat
-- Urkunde: Offizielles Dokument
+- die Lebensgeschichte: Jeder Mensch hat eine eigene: Geburt, Kindergarten, Schule, Umzüge, Familie, Freunde, Erlebnisse [[ohne Beleg]]
+- der Zeitstrahl: ordnet Ereignisse in der richtigen Reihenfolge und mit Abständen; jedes Jahr hat gleich viel Platz [[ohne Beleg]]
+- die Quelle: Fotos, Erzählungen, Urkunden, Kinderbücher, Zeichnungen und Gegenstände sind Quellen für die Geschichte [[ohne Beleg]]
+- die Erinnerung: Kinder unterscheiden zwischen Erinnerung und Quelle; Erinnerungen können täuschen [[ohne Beleg]]
+- der Zeitzeuge: Ältere Familienmitglieder, die erzählen [[ohne Beleg]]
+- die Veränderung: gehört zum Leben, auch Lernen: Laufen, Sprechen, Lesen, Radfahren [[ohne Beleg]]
+- die Freiwilligkeit: Kinder entscheiden selbst, was sie zeigen [[ohne Beleg]]
 
 ## Bücher und Medien
 - *Das kleine Ich bin ich* (Mira Lobe)

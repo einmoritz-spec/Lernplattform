@@ -115,14 +115,29 @@ Eine Puzzlekompetenz steht nicht im Lehrplan! Ungerichtetes, wahlloses Handeln m
 - **Eigenes Tempo und eigener Weg:** Bei den Pentomino-Aufgaben wählen die Kinder Arbeitstempo und Lösungsweg (konkret oder in der Vorstellung) selbst; für Leistungsstarke sind komplexere Auslegeübungen, verschiedene Auslegevarianten und das Vorhersehen in der Vorstellung eine Herausforderung. [[pkcpeb 2]]
 
 ## Wortschatz
-- Ecke: Punkt, an dem zwei Seiten zusammentreffen
-- Seite: Gerade Linie zwischen zwei Ecken
-- Quadrat: Viereck mit 4 gleich langen Seiten und 4 rechten Winkeln
-- Rechteck: Viereck mit 4 rechten Winkeln
-- Raute: Viereck mit 4 gleich langen Seiten
-- rechter Winkel: Winkel wie bei einer Quadratecke
-- parallel: Zwei Seiten mit überall gleichem Abstand, die sich nie treffen
-- Pentomino: Figur aus fünf Quadraten, Seite an Seite
+### Figuren und Begriffe
+- die ebene Figur: Um die Merkmale zu erkennen und zu unterscheiden, müssen Kinder ebene Figuren selbst herstellen und mit ihnen hantieren [[pkcwef 1]]
+- das Dreieck: 3 Ecken, 3 Seiten [[ohne Beleg]]
+- das Viereck: 4 Ecken, 4 Seiten – z. B. Quadrat, Rechteck, Raute, Parallelogramm, Trapez, Drachen [[ohne Beleg]]
+- das Rechteck: Viereck mit 4 rechten Winkeln [[ohne Beleg]]
+- das Quadrat: Viereck mit 4 rechten Winkeln und 4 gleich langen Seiten [[ohne Beleg]]
+- die Raute: Viereck mit 4 gleich langen Seiten [[ohne Beleg]]
+- der Kreis: keine Ecken, eine gebogene Linie [[ohne Beleg]]
+- der Mittelpunkt: Jeder Punkt der Kreislinie ist gleich weit vom Mittelpunkt entfernt [[ohne Beleg]]
+- der Unterbegriff: Das Quadrat gehört zur Klasse der Rechtecke, es ist Unterbegriff des Rechtecks [[gsm-2025-2 3]]
+- der Prototyp: Geometrische Begriffe werden häufig in Form eines „besten“ oder ganz typischen Beispiels abgespeichert [[gsm-2023-2 2]]
+- das Pentomino: besteht aus fünf Quadraten, die Seite an Seite aneinanderliegen; es gibt zwölf verschiedene [[pkcpeb 2]]
+- das Tangram: Figuren mit allen sieben Formen auslegen und nachlegen; alle Formen müssen sich berühren und dürfen sich nicht überschneiden [[gsm-2022-2 17–18]]
+- die Umrissfigur: Umrissfiguren mit eingezeichneten Formen, die größengleich zu den Legeteilen sind [[pkcgag 46]]
+- überlappen: Legeregel: Pentominos dürfen sich nicht überlappen [[pkcpeb 1]]
+### Ecken, Seiten und Linien
+- die Ecke: Vier verschiedene Punkte, von denen keine drei auf einer Geraden liegen, bilden die Ecken eines Vierecks [[gm-81 4–7]]
+- die Seite: Die verbindenden Strecken zwischen den Ecken werden als Seiten bezeichnet [[gm-81 4–7]]
+- die Diagonale: Verbindungsstrecke zwischen zwei nicht benachbarten, sich gegenüber liegenden Ecken [[gm-81 4–7]]
+- parallel: Zwei Geraden heißen parallel, wenn es keinen Punkt gibt, in dem sie sich schneiden [[gm-81 4–7]]
+- senkrecht: Zwei Geraden stehen senkrecht (orthogonal) zueinander, wenn sie sich im rechten Winkel schneiden [[gm-81 4–7]]
+- das konvexe Viereck: Alle Diagonalen liegen im Inneren des Vierecks [[gm-81 4–7]]
+- das konkave Viereck: nicht konvexes Viereck mit einer „einspringenden Ecke“ [[gm-81 4–7]]
 
 ## Bücher und Medien
 - PIKAS: Lernumgebung „Pentominos“ und „Muster-Werkstatt“ (pikas.dzlm.de)

@@ -107,11 +107,15 @@ Muster-Lernaufgaben, bei denen die Kinder die Ausgangsfigur selbst wählen, sind
 - **Hinweis:** Auch Fehler führen zu Entdeckungen – „Passt das Muster noch?“
 
 ## Wortschatz
-- Muster: etwas, das sich nach einer Regel wiederholt
-- Regel: Vorschrift, nach der das Muster entsteht
-- Folge: Zahlen oder Figuren in einer Reihenfolge
-- Wiederholung: Etwas erneut tun
-- Fibonacci-Folge: Jede Zahl ist die Summe der zwei vorherigen
+- das Muster: Merkmale eines (mathematischen) Musters sind die Fortsetzbarkeit durch Wiederholung einer eindeutigen Anordnung (Sequenz) und das Erkennen von Gesetzmäßigkeiten [[pkedform 3, 5, 8]]
+- die Sequenz: immer wiederkehrende Abfolge in einem Muster [[pkedform 5]]
+- die Schleife: Die immer wiederkehrende Sequenz lässt sich auch als Programm mit einer Schleife beschreiben [[mat pkedformkv:1]]
+- die Zahlenfolge: Jeder natürlichen Zahl (1., 2., 3. …) wird ein Folgenglied zugeordnet [[ohne Beleg]]
+- das Folgenglied: Wert, der einer natürlichen Zahl (1., 2., 3. …) in der Zahlenfolge zugeordnet wird [[ohne Beleg]]
+- die arithmetische Folge: Es kommt immer derselbe Wert dazu oder weg, der Abstand zwischen zwei Gliedern bleibt gleich [[ohne Beleg]]
+- die Figurenfolge: Folge aus Plättchen, Würfeln, Punkten oder Kästchen [[gm-76 8]]
+- die figurierte Zahl: Bei figurierten Zahlen sind die Zuwächse zwischen benachbarten Folgengliedern nicht konstant, sondern bilden selbst wieder eine Zahlenfolge [[gm-76 8]]
+- die Knobelleine: Jedes Kind erfindet eine eigene Folge für die Knobelleine; die anderen Kinder setzen diese Folgen fort [[mat pkbmwsm:1]]
 
 ## Bücher und Medien
 - PIKAS: Musterwerkstatt „Wir erfinden Folgen mit Farben und Formen“

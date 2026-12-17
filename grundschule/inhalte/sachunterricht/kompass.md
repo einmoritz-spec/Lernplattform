@@ -69,13 +69,15 @@ Kompass auf Tisch legen, Magnete und Eisen annähern: Die Nadel weicht ab. Kinde
 - **Sicherheit:** Gruppen im Gelände nicht allein lassen.
 
 ## Wortschatz
-- Himmelsrichtung: Norden, Osten, Süden, Westen
-- Kompass: Gerät, das Norden anzeigt
-- Windrose: Darstellung aller Himmelsrichtungen
-- einnorden: Karte nach Norden ausrichten
-- Magnetnadel: Nadel des Kompasses
-- Peilung: Richtung zu einem Ziel
-- Polarstern: Stern im Norden
+- die Haupthimmelsrichtung: Norden, Osten, Süden und Westen [[ohne Beleg]]
+- die Nebenhimmelsrichtung: liegt zwischen den Haupthimmelsrichtungen: Nordosten, Südosten, Südwesten, Nordwesten (NO, SO, SW, NW) [[gsm-2021-6 11]]
+- die Windrose: Die vier Haupt- und die vier Nebenhimmelsrichtungen zusammen bilden die Windrose [[ohne Beleg]]
+- die Sonnenuhr: richtet sich nach den Schatten, die morgens lang, mittags kurz und abends lang sind [[ohne Beleg]]
+- die Magnetnadel: richtet sich nach dem Magnetfeld der Erde aus; die rote Spitze zeigt nach Norden [[ohne Beleg]]
+- der Kompass: Man hält ihn flach, mit Abstand zu Metall und Magneten, und dreht die Kompassdose, bis N oben ist [[ohne Beleg]]
+- die Kompassdose: Man dreht sie, bis N oben ist [[ohne Beleg]]
+- einnorden: die Karte so drehen, dass der Norden der Karte zum Norden des Kompasses zeigt [[ohne Beleg]]
+- der Polarstern: Stern, der Norden zeigt [[ohne Beleg]]
 
 ## Bücher und Medien
 - *Was ist was – Karten und Kompass*

@@ -85,10 +85,20 @@ Teilbarkeit führt Kinder in **Entdeckerhaltung**: Muster finden, Vermutungen au
 - **Beobachten:** Wer Muster erkennt, aber nicht begründet – Begründen mit Beispielen trainieren.
 
 ## Wortschatz
-- Teiler: Zahl, durch die man ohne Rest teilen kann
-- Vielfaches: Ergebnis einer Einmaleinsreihe
-- Primzahl: Zahl mit genau zwei Teilern
-- Quersumme: Summe aller Ziffern einer Zahl
+### Teiler und Vielfache
+- die Teilbarkeit: Eine Zahl ist durch eine andere teilbar, wenn die Division ohne Rest aufgeht [[padbue15 17]]
+- der Teiler: Zahl, die eine andere ohne Rest teilt (Teiler von 12: 1, 2, 3, 4, 6, 12); a ist genau dann Teiler von b, wenn b ein Vielfaches von a ist [[padbue15 41]]
+- das Vielfache: Ergebnis der Einmaleins-Reihen (Vielfache von 3: 3, 6, 9, 12 …) [[padbue15 41]]
+- der Rest: bleibt übrig, wenn die Division nicht aufgeht; 18 Nüsse lassen sich nicht zu fünft verpacken (Rest 3) [[padbue15 16–17]]
+### Teilbarkeitsregeln
+- die Quersumme: Summe aller Ziffern einer Zahl [[padbue15 117]]
+- die Quersummenregel: gilt für 3 und 9; ist die Quersumme durch 3 bzw. 9 teilbar, ist es die Zahl auch (27 369: Quersumme 27) [[padbue15 117]]
+- die Endstellenregel: für 2, 5 und 10 entscheidet die letzte Ziffer, für 4 und 25 die letzten zwei Ziffern, für 8 die letzten drei Ziffern [[padbue15 109–113, 116]]
+### Primzahlen
+- die Primzahl: Zahl mit genau zwei Teilern (2, 3, 5, 7, 11, 13 …); die 1 gehört aus Zweckmäßigkeit nicht dazu [[padbue15 44]]
+- unzerlegbar: eines der drei „Gesichter“ der Primzahl (unzerlegbar · Bausteine der natürlichen Zahlen · genau zwei Teiler) [[padbue15 44]]
+- die Primfaktorzerlegung: Zerlegung einer Zahl in Primzahlen; die 1 zählt nicht zu den Primzahlen, sonst hätte jede Zahl viele verschiedene Primfaktorzerlegungen [[padbue15 44]]
+- das Sieb des Eratosthenes: 1 streichen, von jeder Primzahl alle Vielfachen außer ihr selbst streichen; die nächste nicht gestrichene Zahl ist Primzahl [[padbue15 51–53]]
 
 ## Bücher und Medien
 - PIKAS: „Teiler und Vielfache entdecken“

@@ -83,11 +83,28 @@ Die übrigen Stationen stehen bei [Sägen, Raspeln, Feilen, Schleifen](#/thema/w
 - **Fordern:** mehrteilige Werkstücke mit Stückliste, Verbindungen begründet auswählen.
 
 ## Wortschatz
-- vorstechen: kleines Loch mit dem Nagelbohrer machen
-- Drillbohrer: Handbohrer mit Drehstange
-- Tischbohrmaschine: elektrische Bohrmaschine auf einem Ständer
-- Zwinge: Klemme zum Pressen und Festhalten
-- Handversenker: glättet und senkt Bohrlöcher an
-- Maschinenschraubstock: spannt Material beim Bohren fest
-- Weißleim: Holzleim
-- lösbare Verbindung: lässt sich wieder trennen
+### Werkzeuge und Geräte
+- der Hammer: Werkzeug zum Nageln [[swk 39–43]]
+- der Vorstecher: dient zum Einstechen und Vorbereiten größerer Bohrungen; Aufsicht und Extrabelehrung sind erforderlich [[swk 39–43]]
+- der Nagelbohrer: gehärtet; stellt Bohrlöcher mit geringem Durchmesser in dünnem Material her [[swk 39–43]]
+- der Drillbohrer: Handbohrer; durch Auf- und Abbewegen des Griffs auf einer gedrehten Stange dreht sich der kleine Bohrer abwechselnd nach links und rechts [[ohne Beleg]]
+- der Handversenker: dient zum Versäubern, Glätten und Ansenken von Bohrlöchern [[swk 39–43]]
+- der Akkubohrschrauber: für Schraubverbindungen; mit zweitem Akku, geringes Gewicht, Zubehör [[swk 39–43]]
+- die Tischbohrmaschine: Arbeitsmittel für Lehrende; auf dem Maschinentisch verschraubt, mit Bohrfutterschutzklappe und Höhenverstellung [[swk 39–43]]
+- der Schraubendreher: dient zum Festdrehen oder Lösen von Schraubverbindungen (Schlitz- und Kreuzschraubendreher) [[swk 39–43]]
+- der Maschinenschraubstock: dient zum Festspannen von Material beim Bohren mit der Bohrmaschine oder dem Akkuschrauber [[swk 39–43]]
+- der Schraubstock: dient zum Befestigen der Sägelade oder (mit Schutzbacken) der Werkstücke [[swk 39–43]]
+- die Schraubzwinge: dient zum Festspannen einzelner Werkstückteile, der Sägelade oder von Pressbrettern [[swk 39–43]]
+- die Leimzwinge: auch Klemmzwinge; spannt kleine Werkstückteile fest, bis der Kleber abgebunden hat [[swk 40]]
+- die Klebepistole: dient zur Fixierung oder Verbindung einzelner Teile [[swk 39–43]]
+### Arbeitsschritte und Sicherheit
+- vorstechen: mit dem Vorstecher zuerst flach ansetzen, dann senkrecht aufstellen und kräftig nach unten drücken [[lihhwz 5]]
+- schrauben: Schrauben mit dem passenden Schraubendreher eindrehen, ohne zusätzlichen Druck [[lihhwz 7]]
+- die Unterlage: Auflage unter dem Werkstück; sie verringert das Ausreißen beim Durchbohren [[lihhwz 3]]
+- das Abfallholz: kommt unter das Werkstück, damit der Bohrer nicht in den Tisch fährt und das Loch hinten nicht ausfranst [[ohne Beleg]]
+- die Schutzbrille: wird beim Bohren an der Maschine getragen [[dguvbo 1]]
+- die Bohrspindel: muss stillstehen, bevor man Bohrspäne mit dem Staubsauger entfernt [[dguvbo 1]]
+### Nagel und Schraube
+- die Nagellänge: hängt von der Materialstärke ab; der Nagel steckt zu etwa einem Drittel im oberen und zu zwei Dritteln im unteren Werkstück [[urwfha 1]]
+- der Kreuzschlitz: Bei Kreuzschlitzschrauben unterscheiden sich Pozidriv (PZ) und Phillips (PH) in der Form [[lihhwz 7]]
+- der Holzleim: wird zum Verbinden der Teile genutzt, zusammen mit Unterlage, Pinsel und Schraubzwingen [[swk 26]]

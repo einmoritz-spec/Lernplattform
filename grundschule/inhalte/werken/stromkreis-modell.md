@@ -75,11 +75,28 @@ Mit dem Stromkreis werden Werkstücke lebendig (Lehrplan 2010): Beleuchtung in e
 - **Fordern:** Reihen- und Parallelschaltung, Wechselschaltung, eigener Schaltplan für ein Werkstück.
 
 ## Wortschatz
-- Stromkreis: geschlossener Weg für den Strom
-- Spannungsquelle: liefert die Energie (Batterie)
-- Verbraucher: Lampe, Motor, Summer
-- Schaltplan: Zeichnung mit Schaltzeichen
-- Leiter, Nichtleiter: lassen Strom durch oder nicht
-- Reihenschaltung, Parallelschaltung: Arten, mehrere Verbraucher anzuschließen
-- Abisolierzange: entfernt die Kunststoffhülle von Leitungen
-- Kurzschluss: direkte Verbindung der Pole ohne Verbraucher
+### Stromkreis und Bauteile
+- der Stromkreis: besteht aus Energiequelle, Leitungen und Verbraucher und funktioniert nur, wenn er geschlossen ist [[bfstrom 2, 3]]
+- die Energiequelle: Bestandteil des Stromkreises [[bfstrom 2, 3]]
+- die Leitung: Bestandteil des Stromkreises; im Schaltplan eine gerade Linie [[bfstrom 2, 3]]
+- der Verbraucher: Bestandteil des Stromkreises, z. B. Lampe, Motor oder Summer [[bfstrom 2, 3]]
+- der Schalter: unterbricht den Stromfluss [[bfstrom 2, 3]]
+- die Spannungsquelle: Batterie; im Schaltzeichen ein langer dünner Strich (Pluspol) und ein kurzer dicker Strich (Minuspol) [[ohne Beleg]]
+- die Schülerstromversorgung: Flachbatterie oder zentrale Stromversorgung bis 24 Volt; sie wird ausschließlich genutzt [[swk 20, 23]]
+- der Schaltplan: wird mit Hilfe vorgegebener Bauteile erstellt [[swk 20, 23–24, 40, 43]]
+- das Schaltzeichen: Die Glühlampe ist ein Kreis mit Kreuz, der Motor ein Kreis mit M, die LED ein Dreieck mit Strich und zwei Pfeilen nach außen [[ohne Beleg]]
+- die Glühlampe: wird zum Testen der Leitfähigkeit mit Fassung und Flachbatterie eingesetzt [[swk 23]]
+### Leiter und Nichtleiter
+- der Leiter: Metalle leiten meist den Strom [[bfstrom 4]]
+- der Nichtleiter: Kunststoff und Holz verhindern den Stromfluss [[bfstrom 4]]
+- der Isolator: Kunststoff, Gummi, Holz, Glas, Papier, Stoff und Wolle gehören zu den Nichtleitern; Kabel haben eine Kunststoffhülle als Isolator [[ohne Beleg]]
+- die Leitfähigkeit: wird mit Leitungsdrähten, Glühlampe, Fassung und Flachbatterie getestet [[swk 23]]
+### Schaltungen
+- die Parallelschaltung: Jede Lampe hat ihren eigenen Weg zur Batterie; fällt eine aus, leuchten die anderen weiter [[ohne Beleg]]
+- die Reihenschaltung: im Lehrplan 2026 fakultativ neben der Parallelschaltung [[ohne Beleg]]
+- der Kurzschluss: Batterie nicht kurzschließen (Pole direkt verbinden); sie wird heiß und kann auslaufen [[ohne Beleg]]
+### Werkzeuge und Sicherheit
+- die Abisolierzange: dient zur Vorbereitung von Leitungen für die Arbeit am einfachen Stromkreis [[swk 20, 23–24, 40, 43]]
+- der Seitenschneider: dient zum Trennen von Draht, Litze etc. [[swk 20, 23–24, 40, 43]]
+- der Lötkolben: für Reparaturarbeiten [[swk 20, 23–24, 40, 43]]
+- die Netzspannung: 230 Volt Wechselspannung können tödlich sein [[suvast 1]]

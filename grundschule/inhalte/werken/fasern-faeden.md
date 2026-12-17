@@ -54,10 +54,22 @@ Ein grobes, leinenbindiges Gewebe kann man ausfransen, Fäden herausziehen und n
 - **Fordern:** Kunstfasern einbeziehen, Weg eines T-Shirts recherchieren (MB).
 
 ## Wortschatz
-- Faser: feines Härchen, aus dem Fäden entstehen
-- spinnen: Fasern zu einem Faden drehen
-- Garn: aus mehreren Fäden gedrehter Faden
-- kardieren: Fasern kämmen
-- Vlies: das geschorene Fell des Schafs
-- Gewebe: Stoff aus sich kreuzenden Fäden
-- Kette und Schuss: Längs- und Querfäden im Gewebe
+### Von der Wolle zum Faden
+- die Schur: Schafe werden in Deutschland in der Regel einmal im Jahr geschoren, zwischen April und Mitte Juni [[pwwolle 1]]
+- das Vlies: das geschorene Fell des Schafs [[pwwolle 1]]
+- das Lanolin: Wollfett, das beim Waschen ausgewaschen wird [[ohne Beleg]]
+- kardieren: die Fasern kämmen und parallel legen [[ohne Beleg]]
+- spinnen: Fasern ziehen und verdrehen; durch die Drehung halten sie zusammen [[ohne Beleg]]
+- die Handspindel: früheres Gerät zum Spinnen [[ohne Beleg]]
+- das Spinnrad: früheres Gerät zum Spinnen [[ohne Beleg]]
+- verzwirnen: mehrere Fäden zu Garn drehen [[ohne Beleg]]
+- das Garn: aus mehreren Fäden verzwirnter Faden [[ohne Beleg]]
+- trieseln: Schnüre oder Garne aufdrehen [[oot 11]]
+### Stoffe und Flächen
+- die textile Fläche: z. B. gewebte oder gestrickte Fläche [[oot 18]]
+- das Gewebe: textile Fläche aus zwei verkreuzten Fadensystemen, die rechtwinklig aufeinandertreffen [[wdweb 1]]
+- die Kette: das erste Fadensystem des Gewebes [[wdweb 1]]
+- der Schuss: das hindurchgeführte Fadensystem des Gewebes [[wdweb 1]]
+- das Gestrick: Fläche aus Maschen, dehnbar [[ohne Beleg]]
+- der Filz: verfilzte Wolle; Fasern ohne Fäden verbunden [[ohne Beleg]]
+- der Vliesstoff: Fasern ohne Fäden verbunden [[ohne Beleg]]

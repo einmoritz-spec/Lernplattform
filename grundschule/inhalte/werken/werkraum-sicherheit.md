@@ -113,12 +113,34 @@ Bei kleineren Unfällen reicht es aus, Grund, Hergang und Art der Verletzungen i
 - **Fordern:** Kinder werden „Werkzeug-Experten“ und weisen andere ein.
 
 ## Wortschatz
-- Werkraumordnung: Regeln für das sichere Arbeiten im Werkraum
-- Werkbank: stabiler Arbeitstisch mit Spannvorrichtung
-- Schraubstock: hält Werkstücke fest
-- Schraubzwinge: klemmt ein Werkstück am Tisch fest
-- Schutzbrille: schützt die Augen vor Spänen
-- Einweisung: Die Lehrkraft zeigt, wie ein Werkzeug sicher benutzt wird.
+### Ordnung und Regeln
+- die Werkraumordnung: muss in jedem Werkraum aushängen; schafft Klarheit für das sichere Arbeiten im praktischen Unterricht [[swk 35]]
+- aktenkundig belehren: Die Lernenden werden in regelmäßigen Abständen belehrt; dabei werden Ordnungsprinzipien und sicherheitstechnische Anforderungen bewusst gemacht [[swk 35]]
+- die RiSU: Richtlinie zur Sicherheit im Unterricht, aktuell in der Fassung vom 21.09.2023 [[risu 1]]
+- die Einweisung: Arbeiten an Maschinen nur nach Einweisung durch den Lehrer [[swk 36]]
+- die Schutzausrüstung: bei gefährlichen Arbeiten festgelegte Schutzausrüstung benutzen, z. B. Haarband, Schutzbrille, Gehörschutz [[swk 36]]
+- der Fluchtweg: Fluchtwege und Einrichtungen zur Brandbekämpfung kennen und freihalten [[swk 36]]
+- die Schülerstromversorgung: Flachbatterie oder zentrale Stromversorgung bis 24 Volt; ausschließlich sie wird beim Arbeiten mit Strom genutzt [[swk 20, 23, 28, 30–31]]
+- der Arbeitsplatz: Ab der 3. Schulstufe übersichtlich organisieren [[oot 17, 19, 21, 23]]
+- das Ordnungssystem: Materiallager, Fächer (Schachteln), Mappen; das Kind übernimmt Verantwortung für sich, seine Materialien und Werkstücke [[oot 33]]
+### Werkzeuge und Geräte
+- der Vorstecher: Aufsicht und Extrabelehrung erforderlich [[swk 41–43]]
+- der Cutter: sehr scharfe Klinge, die nach Gebrauch unbedingt eingezogen werden muss; ständige Aufsicht, Extrabelehrung und Lehrerdemonstration erforderlich [[swk 41–43]]
+- die Ziehklinge: ständige Aufsicht und Extrabelehrung erforderlich [[swk 41–43]]
+- die Handhebelschere: Sicherung gegen unbefugtes Benutzen [[swk 41–43]]
+- die Tischbohrmaschine: für Lehrende; auf Maschinentisch verschraubt, mit Bohrfutterschutzklappe und Höhenverstellung [[swk 41–43]]
+- der Industriestaubsauger: dient zur Säuberung der Arbeitsplätze bei Staubabfall [[swk 40]]
+- der Schraubstock: Werkstück einspannen, damit die Hände frei und aus der Schnittrichtung sind [[ohne Beleg]]
+- die Schraubzwinge: Werkstück einspannen, damit die Hände frei und aus der Schnittrichtung sind [[ohne Beleg]]
+### Sicher arbeiten
+- die Schutzbrille: wird an der Bohrmaschine getragen [[dguvbo 1]]
+- die Bohrspindel: Bohrspäne nur bei stillstehender Bohrspindel mit einem Staubsauger entfernen [[dguvbo 1]]
+- der Schmuck: Schmuck und Schals ablegen; Haare zusammenbinden [[kmbwte 2, 3]]
+- der Verbandkasten: muss griffbereit zur Verfügung stehen und regelmäßig überprüft werden [[risu 14]]
+- das Verbandbuch: Grund, Hergang und Art der Verletzungen werden bei kleineren Unfällen festgehalten [[ukbdok 1]]
+- die Gefahrstoffverordnung: bei Alleskleber und Beize beachten [[swk 20, 23, 28, 30–31]]
+- der Holzstaub: Holzstaub wird aufgesaugt, nur Späne und grobe Stücke werden gekehrt [[kmbwte 2, 3]]
+- tragen und übergeben: spitze und scharfe Werkzeuge mit der Spitze nach unten tragen und mit dem Griff voran übergeben [[kmbwte 3]]
 
 ## Bücher und Medien
 - DGUV Information 202-071 „Werkraum – Ordnung und Sicherheit“ (Aushang für den Werkraum, kostenlos bei publikationen.dguv.de)

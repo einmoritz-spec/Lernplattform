@@ -100,10 +100,26 @@ Das Domino „Gewichte“ aus der PIKAS-Sprachförderung übt die Einheiten 1 g,
 - **Fordern:** Umrechnen mit Komma (1,250 kg = 1 250 g), Gewichte von Mischungen berechnen, Sachaufgaben mit Preisen pro kg, eigene „Kann das stimmen?“-Aufgaben.
 
 ## Wortschatz
-- Gramm (g), Kilogramm (kg), Tonne (t): Gewichtseinheiten
-- Balkenwaage: Waage, die zwei Seiten vergleicht
-- Masse (im Alltag: Gewicht): wie schwer etwas ist
-- leichter als, genauso schwer wie, schwerer als: Vergleichswörter
+### Größe und Einheiten
+- das Gewicht: Größenbereich, in der Physik als „Masse“ bekannt [[pkepkgv 1]]
+- die Masse: Die Masse eines Körpers ist überall gleich, auf der Erde wie im Weltall [[gm-85 4–5]]
+- die Gewichtskraft: hängt davon ab, wie stark die Schwerkraft wirkt – auf dem Mond beträgt sie nur etwa ein Sechstel [[gm-85 4–5]]
+- das Gramm (g): 1 kg = 1 000 g [[gm-85 4–5]]
+- das Kilogramm (kg): 1 kg = 1 000 g, 1 t = 1 000 kg; bei der Masse ist das Kilogramm die Basiseinheit [[gm-85 4–5]] [[pkepkmku 1]]
+- die Tonne (t): 1 t = 1 000 kg [[gm-85 4–5]]
+- die Basiseinheit: Bei der Masse ist das Kilogramm die Basiseinheit [[pkepkmku 1]]
+- der Repräsentant: Gegenstände aus dem Erfahrungsbereich der Kinder, die von den Schülerinnen und Schülern eigenständig ausgewogen wurden [[pkepkgew 1]]
+- die Stützpunktvorstellung: z. B. das eigene Körpergewicht, das Gewicht des Schulranzens sowie das Gewicht alltäglicher Gegenstände (Paket Mehl) [[pkepkgv 1]]
+### Wiegen und Vergleichen
+- auswiegen: Das Auswiegen von Gegenständen ist ein Massenvergleich mit standardisierten Gewichtsstücken [[pkepkgew 1]]
+- die Waage: Tafel- oder Balkenwaage, Federwaage, Küchenwaage, Personenwaage [[gm-85 24–27]]
+- die Balkenwaage: Das zu wiegende Objekt liegt auf der einen Seite; auf die andere Seite werden so lange gleich schwere Wägestücke gestellt, bis ein Gleichgewicht herrscht [[pkepkmk 1]]
+- das Wägestück: gleich schweres Stück, das auf die andere Seite der Balkenwaage gestellt wird [[pkepkmk 1]]
+- das Gleichgewicht: Auf der anderen Seite werden so lange Wägestücke gestellt, bis ein Gleichgewicht herrscht [[pkepkmk 1]]
+- das Volumen: Es kann nicht alleine über das Volumen auf die Masse eines Gegenstandes geschlossen werden [[pkepkgv 1]]
+- leichter: „… ist leichter als …“ [[pkddomgew 1–2]]
+- genauso schwer: „… ist genauso schwer wie …“ [[pkddomgew 1–2]]
+- schwerer: „… ist schwerer als …“ [[pkddomgew 1–2]]
 
 ## Bücher und Medien
 - PIKAS Sprachförderung: Domino „Gewichte“ und Lernwörter „Gewichte“ (pikas.dzlm.de)

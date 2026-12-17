@@ -209,7 +209,7 @@ const ST=[
  [1271,28,"Klassenwerkzeuge","Timer, Lautstärke, Gruppen, Tagesplan – die Tafel für den Unterricht (k)."],
  [1313,28,"Suche","Die große Suche als Fenster über jeder Seite (f)."],
  [1355,28,"Dunkler Modus","Der Mond- bzw. Sonnenknopf schaltet hell und dunkel (d)."],
- [1397,28,"Menü","In Gruppen geordnet: Arbeitsblatt, Merkliste und Notizen · Lehrplan, Fachbegriffe, Zeitschriften, Galerie und Referendariat · Sichern & Laden, Teilen und Offline · Farbe und Einstellungen · Rundgang und Info. Die Farbe der Bedienelemente wählt man nur hier im Menü."]],
+ [1397,28,"Menü","In Gruppen geordnet: Arbeitsblatt, Merkliste und Notizen · Lehrplan, Wortschatz, Zeitschriften, Galerie und Referendariat · Sichern & Laden, Teilen und Offline · Farbe und Einstellungen · Rundgang und Info. Die Farbe der Bedienelemente wählt man nur hier im Menü."]],
  geht:["Fach wählen und loslegen","Widgets nach Wunsch zusammenstellen: Kalender, Als Nächstes, Weiterarbeiten, Gerade dran, Zu erledigen, Idee für zwischendurch, Bis zu den Ferien, Arbeitsblätter, Merkliste","Im Kalender auf einen Tag tippen und direkt eine Stunde planen","Am Handy: Fächer als Kacheln oben, Widgets darunter"],k:"Strg + ← / → wechselt die Fächer"},
 {g:"Orientierung",id:"fach",ziel:"#/mathe",f:"var(--mathe)",t:"Fach und Themen",weg:"Startseite › Mathematik",img:"fach",p:[
  [730,28,"Reiter der Fächer","Alle Fächer und „Unterricht gestalten“ stehen nebeneinander. Der aktive Reiter geht in die Unterleiste über."],
@@ -261,7 +261,7 @@ const ST=[
  [1395,206,"Arbeitsblatt","Der Editor mit allen Blättern."],
  [1395,269,"Zeitschriften und Galerie","Alle Friedrich-Hefte und alle Bilder der App."],
  [1395,374,"Offline, Sichern & Laden, Teilen","Inhalte fürs Arbeiten ohne Netz speichern, alles als Datei sichern, einen Link nur für die Grundschule oder die ganze Plattform teilen – auch als QR-Code zum Scannen."],
- [1395,479,"Fachbegriffe und Einstellungen","Fachbegriffe nachschlagen; „Meine Fächer“, Bundesländer, Desktop-Ansicht."]],
+ [1395,479,"Wortschatz und Einstellungen","Wortschatz aller Themen und Grammatik-Fachbegriffe nachschlagen (mit Duden-Silben und Mehrzahl); „Meine Fächer“, Bundesländer, Desktop-Ansicht."]],
  geht:["Ein Gerät auf ein Fach beschränken (Teilen)","Sichern auch nur für die Grundschule"],k:"m Merkliste · n Zettel · a Arbeitsblatt"},
 {g:"Inhalte",id:"lehrplan",ziel:"#/lehrplan/mathe",f:"var(--mathe)",t:"Lehrplan",weg:"Menü › Lehrplan",img:"lehrplan_th",p:[
  [290,76,"Länder und Rahmen","Hessen, Thüringen, Sachsen-Anhalt, im Sachunterricht der Perspektivrahmen, in Mathe und Deutsch die KMK-Bildungsstandards."],
@@ -577,7 +577,7 @@ const W=[
  ["Alles sichern","Menü › Sichern & Laden","menue"],
  ["Nur die Grundschule teilen","Menü › Teilen › nur dieses Fach","menue"],
  ["Fächer ausblenden","Menü › Einstellungen › Meine Fächer","menue"],
- ["Fachbegriffe nachschlagen","Menü › Fachbegriffe","menue"],
+ ["Wortschatz und Fachbegriffe nachschlagen","Menü › Wortschatz","menue"],
  ["Am Handy benutzen","Gleiche Adresse – eigene Handy-Ansicht","handy"]];
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
 function finde(q){const n=norm(q.trim()),l=n?W.filter(w=>norm(w[0]+" "+w[1]).includes(n)):W;

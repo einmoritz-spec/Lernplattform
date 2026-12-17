@@ -73,14 +73,25 @@ Lesen- und Schreibenlernen gehören zusammen. Kinder, die sicher lautieren, vers
 - **Hinweis:** Bei anhaltenden Schwierigkeiten (Lese-Rechtschreib-Schwäche) frühzeitig Förderung und Diagnostik.
 
 ## Wortschatz
-- Laut: was man hört
-- Buchstabe: was man schreibt
-- Anlaut: erster Laut eines Wortes
-- Vokal: Selbstlaut (a, e, i, o, u)
-- Konsonant: Mitlaut (b, d, f, g …)
-- Silbe: Sprecheinheit
-- Reim: Wörter mit gleichem Klang am Ende
-- Lautgebärde: Bewegung, die zu einem Laut gehört
+### Laute und Buchstaben
+- der Laut: was man hört, z. B. /m/; auch Phonem genannt [[ohne Beleg]]
+- der Buchstabe: was man schreibt, z. B. M m; auch Graphem genannt; nicht immer passt ein Buchstabe zu einem Laut: sch sind drei Buchstaben für einen Laut, x ist ein Buchstabe für zwei Laute (/ks/) [[ohne Beleg]]
+- der Vokal: Selbstlaut (a, e, i, o, u) [[gsg 139]]
+- der Konsonant: Mitlaut (b, c, d, f …) [[gwb 256]]
+- der Umlaut: ä, ö, ü [[ssf 78]]
+- der Diphthong: Doppellaut (ai, ei, au, äu, eu) [[mmg 11]]
+- der Silbenkern: Vokale, Umlaute und Diphthonge sind mögliche Silbenkerne und werden in einer guten Anlauttabelle deutlich hervorgehoben [[gsm-2025-5 41–42]]
+- die Silbe: Vokale (a, e, i, o, u) und Umlaute (ä, ö, ü) sind die „Königsbuchstaben“: Jede Silbe hat einen [[ohne Beleg]]
+- der Reim: Reime spielen beim Spiel mit Klang und Melodie eine wichtige Rolle; es schult die phonologische Bewusstheit [[ajum21 4]]
+### Anfangsunterricht
+- die phonologische Bewusstheit: Fähigkeit, in der gesprochenen Sprache eine Lautstruktur zu erkennen; gilt als wichtige Voraussetzung für einen gelingenden Schriftspracherwerb [[gsm-2022-4 2]]
+- die Anlauttabelle: zeigt zu jedem Buchstaben ein Bild, dessen Name mit dem Laut beginnt; eine gute Tabelle bildet alle häufigsten und regelhaften Grapheme ab und gibt die Richtformen der Schreibrichtung an; sie muss erst intensiv erschlossen und geübt werden, bevor man sie für erste Schreibversuche nutzt [[gsm-2025-5 41–42]]
+- lautieren: Buchstaben mit ihrem Laut benennen (/mmm/), nicht mit dem Buchstabennamen (/em/) [[ohne Beleg]]
+- verschleifen: Laute zu Wörtern verbinden; wird getrennt vom Lautieren geübt [[ohne Beleg]]
+- die Lautgebärde: zu jedem Laut eine Bewegung, die den Laut unterstützt [[ohne Beleg]]
+- das Silbenhüpfen: zu jeder Silbe hüpfen oder klatschen [[ohne Beleg]]
+- das Schreiben nach Gehör: Kinder schreiben anfangs, wie sie hören; lautorientiertes Verschriften fördert die phonologische Bewusstheit [[gsm-2022-4 5]]
+- die lautgetreue Schreibung: Schreibungen wie FATA (Vater) sind in der Anfangsphase ein wertvoller Entwicklungsschritt, kein Fehler: Sie zeigen, was die Kinder schon verstanden haben [[ohne Beleg]]
 
 ## Bücher und Medien
 - Anlauttabellen der Fibeln (z. B. *Tinto*, *Jo-Jo*, *Fara und Fu*)

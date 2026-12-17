@@ -74,12 +74,33 @@ Handkurbel-Lampe: Muskelkraft wird in Strom und Licht umgewandelt.
 - **Hinweis:** Zukunftsängste behutsam besprechen; handlungsorientiert bleiben.
 
 ## Wortschatz
-- Energie: Kraft, um etwas zu bewegen, zu erwärmen oder zu beleuchten
-- erneuerbar: geht nicht aus
-- fossil: aus Resten früherer Lebewesen entstanden (Kohle, Öl, Gas)
-- Umwandlung: Energie wird in andere Form gebracht
-- Solarzelle: Wandelt Licht in Strom
-- Treibhauseffekt: Erwärmung durch Gase in der Luft
+### Energie und Umwandlung
+- die Energie: Fähigkeit, Arbeit zu verrichten; man braucht sie, um etwas zu bewegen, zu erwärmen oder zu beleuchten [[ohne Beleg]]
+- die Energieumwandlung: Energie entsteht nicht und verschwindet nicht, sie wird nur umgewandelt, z. B. im Windrad Bewegungsenergie zu elektrischer Energie [[ohne Beleg]]
+- die Bewegungsenergie: Energie des Windes, die im Windrad zu elektrischer Energie wird [[ohne Beleg]]
+- die elektrische Energie: wird in der Lampe zu Licht und Wärme [[ohne Beleg]]
+- das Joule: Einheit der Energie [[ohne Beleg]]
+- die Kilowattstunde: Einheit der Energie, Kurzzeichen kWh [[ohne Beleg]]
+- der Wirkungsgrad: LEDs sind effizienter als Glühlampen [[ohne Beleg]]
+### Energiequellen
+- erneuerbar: unerschöpflich, z. B. Sonne, Wind, Wasser, Biomasse, Erdwärme [[ohne Beleg]]
+- fossil: nicht erneuerbar und begrenzt: Kohle, Erdöl, Erdgas [[ohne Beleg]]
+- die Solarzelle: nutzt die Energie der Sonne [[ohne Beleg]]
+- der Sonnenkollektor: nutzt die Energie der Sonne [[ohne Beleg]]
+- die Windkraftanlage: nutzt den Wind als erneuerbare Energiequelle [[ohne Beleg]]
+- das Wasserkraftwerk: nutzt Wasser als Energiequelle, z. B. an Talsperren [[ohne Beleg]]
+- die Biomasse: erneuerbare Energiequelle [[ohne Beleg]]
+- die Erdwärme: erneuerbare Energiequelle [[ohne Beleg]]
+- die Kohle: fossiler Energieträger; beim Verbrennen entsteht CO₂ [[ohne Beleg]]
+- das Erdöl: fossiler Energieträger; beim Verbrennen entsteht CO₂ [[ohne Beleg]]
+- das Erdgas: fossiler Energieträger; beim Verbrennen entsteht CO₂ [[ohne Beleg]]
+- die Kernenergie: Energie aus Uran; es entsteht radioaktiver Abfall [[ohne Beleg]]
+### Klima und Energiesparen
+- der Klimawandel: wird durch das beim Verbrennen fossiler Energie entstehende CO₂ verstärkt [[ohne Beleg]]
+- der Treibhauseffekt: wird durch CO₂ in der Luft verstärkt; Folgen sind Erwärmung, Extremwetter und steigende Meere [[ohne Beleg]]
+- der Klimaschutz: beginnt im Kleinen, z. B. beim Energiesparen [[ohne Beleg]]
+- der Stand-by-Betrieb: Geräte im Bereitschaftszustand verbrauchen Energie, man soll ihn vermeiden [[ohne Beleg]]
+- das Energielabel: Kennzeichnung für Geräte, die Energie sparen [[ohne Beleg]]
 
 ## Bücher und Medien
 - Planet Schule: Energie

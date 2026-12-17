@@ -314,18 +314,42 @@ Vier Sorten mit je sechs Pflanzen anbauen und im nächsten Jahr nach Geschmack, 
 - **Weiter im Sachunterricht:** Obstkalender und Saison im Thema [Saison, Region und Klima](#/thema/sachunterricht/saison-region), einen Apfel untersuchen und unperfektes Obst in [Obst und Gemüse entdecken](#/thema/sachunterricht/obst-gemuese). [[akl 15]] [[oss 3]]
 
 ## Wortschatz
-- Obstbaum: Baum, an dem essbare Früchte wachsen
-- Unterlage: Wurzel, auf die die Edelsorte gesetzt wird
-- Veredelungsstelle: Stelle, an der Edelsorte und Unterlage zusammengewachsen sind
-- Hochstamm: großer Obstbaum auf stark wachsender Unterlage
-- Spindelbusch: kleiner Obstbaum auf schwach wachsender Unterlage
-- Fremdbestäubung: Pollen kommt von einer anderen Sorte
-- Befruchtersorte: Sorte, die Pollen für eine andere spendet
-- Baumscheibe: freigehaltener Boden rund um den Stamm
-- Gießrand: kleiner Erdwall, der das Wasser am Baum hält
-- Pflanzschnitt: Schnitt direkt nach dem Pflanzen
-- Erziehungsschnitt: Schnitt, der die Krone aufbaut
-- Rankhilfe: Gerüst, an dem Ruten befestigt werden
-- Sammelsteinfrucht: Frucht aus vielen kleinen Steinfrüchten wie bei der Himbeere
-- Sammelnussfrucht: Frucht aus vielen kleinen Nüsschen wie bei der Erdbeere
-- Absenker: Trieb, der im Boden Wurzeln bildet
+### Obstbäume
+- die Obstwiese: Hochstämme werden bevorzugt dort gepflanzt [[lkb 97–98]]
+- der Spindelbusch: bis 3 m hoher Obstbaum auf schwach wachsender Unterlage; erste Erträge kommen 2 bis 3 Jahre nach der Pflanzung [[lkb 98]]
+- der Hochstamm: steht auf stark wachsender Unterlage; die erste, bescheidene Ernte kommt frühestens nach 10 Jahren [[lkb 97–98]]
+- die Unterlage: schwach wachsend bei Spindelbüschen, stark wachsend bei Hochstämmen [[lkb 98]]
+- die Fremdbestäubung: Äpfel sind darauf angewiesen, sonst entwickeln sie keine Früchte; mehrere Sorten müssen sich gegenseitig den Pollen „spenden“ [[lkb 98]]
+- die Apfelverkostung: Damit die Sortenwahl keine Einzelentscheidung wird [[mat 4.15]]
+- das Streuobst: Im Herbst gibt es Erntefeste, bei denen Apfelsaft aus dem Streuobstanbau gekeltert wird [[lkb 97–98]]
+- wurzelnackt: Die Anleitung zum Pflanzen gilt für wurzelnackte Bäume aus Baumschule oder Versand; Containerpflanzen gibt es ganzjährig, sie sind deutlich teurer [[lkb 99]]
+- das Pflanzloch: für eine Spindel 50 cm Durchmesser und 50 cm Tiefe [[mat 4.16]]
+- die Veredelungsstelle: liegt etwa eine Handbreit (10 bis 15 cm) über dem Boden [[lkb 99]]
+- der Baumpfahl: etwa 15 cm vom Stamm entfernt, idealerweise in Hauptwindrichtung, also westlich [[lkb 99]]
+- der Gießrand: wird geformt, dann mit etwa 20 l Wasser angießen [[lkb 100]]
+- die Kokosschnur: damit bindet man den Baum in Form einer Acht um Stamm und Pfahl an [[lkb 100]]
+- der Pflanzschnitt: Beim Hochstamm werden alle Kronentriebe auf ein Außenauge zurückgeschnitten, die Wurzel wird um ein Drittel eingekürzt [[lkb 100]]
+- der Erziehungsschnitt: Nach dem Pflanzschnitt wird die Krone aufgebaut, vor jedem Laubaustrieb ein Erziehungsschnitt [[lkb 100]]
+- der Ertragsschnitt: folgt später auf den Erziehungsschnitt [[lkb 100]]
+- der Kurztrieb: entsteht an waagerechten oder leicht aufwärts wachsenden einjährigen Zweigen; an den Enden bilden sich ab Sommer die Blütenknospen [[mat 4.17]]
+- einkürzen: etwa 2 mm über einer Knospe, leicht schräg von der Knospe abfallend [[mat 4.17]]
+- der Astring: Beim Wegschneiden eines Zweiges bleibt ein kleiner Wulst, der schnell überwächst [[mat 4.17]]
+- die Sollbruchstelle: Reife Früchte brechen zwischen Zweig und Stiel ab [[lkb 100]]
+- der Frischverzehr: steht bei der Ernte an erster Stelle [[lkb 100]]
+- lagern: Äpfel lassen sich je nach Sorte am längsten lagern: kühler Platz und regelmäßige Kontrolle [[lkb 100]]
+### Beeren
+- die Beere: Für Biologen saftige oder luftgefüllte Früchte mit mehreren Samen, die aus einem Fruchtknoten hervorgegangen sind [[lkb 102]]
+- die Sammelsteinfrucht: Himbeere und Brombeere sind aus vielen Steinfrüchten zusammengesetzt [[lkb 102]]
+- die Sammelnussfrucht: Die kleinen Kerne der Erdbeere sind viele kleine Nussfrüchte auf einer fleischig verdickten Blütenstandsachse, genauso wie bei der Hagebutte [[lkb 102]]
+- die Panzerbeere: So nennt man den Kürbis wegen der harten Schale [[lkb 102]]
+- die Erdbeere: Reihenabstand 60 cm, Pflanzabstand 30 cm; spätestens im 3. Jahr lässt der Ertrag nach, dann zieht das Beet um [[lkb 102–103]]
+- die Himbeere: Waldrandpflanze; braucht ständige Bodenbedeckung mit Mulch und eine Rankhilfe (Drahtspalier) [[lkb 103]] {bild: schulgarten/fibel/himbeere.webp}
+- die Brombeere: trägt an den zweijährigen Trieben [[lkb 103–105]] {bild: schulgarten/fibel/brombeere.webp}
+- die Rankhilfe: Drahtspalier für Himbeeren [[lkb 103]]
+- die Johannisbeere: Die Beeren reifen etwa zum Johannistag (24. Juni); es gibt sie in Rot, Rosa, Weiß und Schwarz [[lkb 105]] {bild: schulgarten/fibel/rote-johannisbeere.webp}
+- die Jostabeere: eine stark wachsende Kreuzung aus Schwarzer Johannisbeere und Stachelbeere, bis zwei Meter hoch [[lkb 105]]
+- die Stachelbeere: Sie trägt die besten Früchte an zwei- und dreijährigen Trieben [[lkb 105]] {bild: schulgarten/fibel/stachelbeere.webp}
+- der Echte Mehltau: Pilzkrankheit; erkennbar als weißer, später bräunlicher Belag [[gaf 21]]
+- das Säulenobst: Kennzeichnend ist eine schlanke und aufrechte Wuchsform [[gaf 36]]
+- das Wildobst: Pflanzen mit genießbaren Früchten neben den klassischen Obstarten wie Apfel, Birne oder Zwetschge [[gaf 36]]
+- die Zwetschge: länglich mit deutlicher Bauchnaht; Pflaumen sind eher gleichmäßig rund [[gaf 34–35]] {bild: schulgarten/fibel/zwetschge.webp}

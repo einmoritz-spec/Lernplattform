@@ -85,13 +85,29 @@ Mehr: [Landwirtschaft und Bauernhof](#/thema/sachunterricht/landwirtschaft).
 - **Hinweis:** Berufe der Eltern nicht bewerten; Familien ohne Beschäftigung sensibel behandeln.
 
 ## Wortschatz
-- Beruf: Arbeit, die man gelernt hat
-- Arbeitsteilung: jeder macht einen Teil
-- Ehrenamt: freiwillige Arbeit ohne Bezahlung
-- Handwerk: Arbeit mit den Händen
-- Dienstleistung: Arbeit für andere
-- Ausbildung: Lernen im Beruf
-- Lohn: Bezahlung für Arbeit
+### Arbeit und Berufe
+- die Arbeit: im Alltag körperlich oder geistig anstrengende Tätigkeit oder der Beruf, mit dem man Geld verdient; in der Physik gilt Arbeit = Kraft mal Weg [[gsm-2023-3 2–3]]
+- der Beruf: Tätigkeit, mit der Menschen Geld verdienen, anderen helfen und sich selbst verwirklichen [[ohne Beleg]]
+- das Werkzeug: Gerät, das bei der Arbeit in einem Beruf benutzt wird [[ohne Beleg]]
+- die Erwerbsarbeit: Arbeit für Geld [[ohne Beleg]]
+- die Haus- und Familienarbeit: unbezahlte, aber notwendige Arbeit [[ohne Beleg]]
+- das Ehrenamt: freiwillige Arbeit für andere, z. B. bei der freiwilligen Feuerwehr oder im Sportverein [[ohne Beleg]]
+- die Landwirtschaft: Berufsfeld, in dem Landwirtinnen und Landwirte Pflanzen anbauen und Tiere halten [[laf 18, 53, 65, 85]]
+- das Handwerk: Berufsbereich, in dem Menschen mit ihren Händen Dinge herstellen oder reparieren [[ohne Beleg]]
+- die Industrie: Berufsbereich, in dem Waren in Fabriken hergestellt werden [[ohne Beleg]]
+- die Dienstleistung: Berufsbereich, in dem Menschen Arbeit für andere leisten [[ohne Beleg]]
+- die Verwaltung: Berufsbereich, in dem Büroarbeit für Behörden und Betriebe erledigt wird [[ohne Beleg]]
+### Zusammenarbeit
+- die Arbeitsteilung: Niemand kann alles selbst herstellen; sie macht Arbeit effizienter [[ohne Beleg]]
+- die Wertschöpfungskette: Ein Brot entsteht durch viele Berufe: Landwirt, Müller, Bäcker, Fahrer, Verkäufer [[ohne Beleg]]
+- das Rollenbild: Vorstellung davon, welche Berufe zu wem passen; Bilder in Büchern und Medien zeigen oft einseitige Rollen [[ohne Beleg]]
+### Arbeitsleben
+- die Ausbildung: Lernen für einen Beruf [[ohne Beleg]]
+- der Lohn: Bezahlung für Arbeit [[ohne Beleg]]
+- die Arbeitslosigkeit: Zustand, keine Arbeit zu haben [[ohne Beleg]]
+- die soziale Sicherung: Unterstützung für Menschen ohne Arbeit, z. B. Arbeitslosengeld und Bürgergeld [[ohne Beleg]]
+- die Digitalisierung: verändert zusammen mit dem Klimawandel Berufe [[gsm-2023-3 13]]
+- New Work: Arbeitswelt mit neuen Arbeitsmethoden, veränderten Teamstrukturen, flachen Hierarchien und Fokus auf der Sinnhaftigkeit der Arbeit [[gsm-2023-3 13]]
 
 ## Bücher und Medien
 - Die Sendung mit der Maus: Sachgeschichten über Berufe

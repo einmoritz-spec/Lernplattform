@@ -95,12 +95,27 @@ Kinderrechte stehen bisher nicht ausdrücklich im **Grundgesetz**. Ein Entwurf d
 - **Hinweis:** Kinder aus Kriegs- oder Fluchtgebieten sensibel einbeziehen.
 
 ## Wortschatz
-- Recht: etwas, das einem zusteht
-- Konvention: Vereinbarung zwischen Ländern
-- Beteiligung: mitreden und mitentscheiden
-- Pflicht: Das, was man tun muss
-- UN: Vereinte Nationen
-- Gleichberechtigung: Gleiche Rechte für alle
+### Die Konvention
+- die Kinderrechtskonvention: Konvention über die Rechte des Kindes, am 20. November 1989 in der UN-Generalversammlung verabschiedet; sie besteht aus 54 Artikeln [[mkr 2]]
+- das Grundprinzip: Vier Grundprinzipien prägen die Konvention: Gleichheit, Schutz, Förderung und Partizipation [[mkr 2]]
+- das Diskriminierungsverbot: Kein Kind darf etwa wegen Geschlecht, Herkunft oder einer Behinderung benachteiligt werden [[gs-105 4]]
+- das Kindeswohl: Es hat Vorrang bei allen Entscheidungen, die Kinder betreffen [[gs-105 4]]
+- der Kindeswille: Er wird entsprechend Alter und Reife berücksichtigt [[gs-105 4]]
+- die Schutzrechte: Schutz vor Gewalt und Missbrauch und vor wirtschaftlicher Ausbeutung [[gs-105 4–5]]
+- die Förderrechte: Recht auf Bildung, bestmögliche Gesundheitsversorgung, Freizeit und Erholung [[gs-105 4–5]]
+- die Beteiligungsrechte: gehört werden und die eigene Meinung einbringen, sich friedlich versammeln [[gs-105 4–5]]
+- die Partizipation: Beteiligung; gehört werden und die eigene Meinung einbringen [[gs-105 4–5]]
+- die Staatsangehörigkeit: Kinder haben das Recht, eine zu erwerben [[krkwl 11]]
+- das Grundgesetz: Kinderrechte stehen bisher nicht ausdrücklich darin [[gs-105 12]]
+### Rechte im Alltag
+- die Privatsphäre: Kinder haben das Recht auf ihren Schutz; sie unterscheiden privat und öffentlich [[gs-105 20–24]]
+- die Kinderarbeit: Das Thema ist eng mit Kinderarmut verbunden [[gs-105 34]]
+- das Jugendamt: Kinder und Jugendliche haben das Recht, sich in allen Angelegenheiten der Erziehung und Entwicklung an das Jugendamt zu wenden [[gs-94 22]]
+- der Klassenrat: Hier können Kinder mitbestimmen [[mkr 9]]
+- der Weltkindertag: am 20. September [[gs-105 9]]
+- der Tag der Kinderrechte: am 20. November [[gs-105 9]]
+- das Elfchen: Gedicht aus 11 Wörtern auf fünf Zeilen (1–2–3–4–1) [[mkr 5]]
+- der Kinderstadtplan: Plan, in den Kinder Spielplätze, Bolz- und Sportplätze und Schulwege der Wohngemeinde eintragen [[mkr 10]]
 
 ## Bücher und Medien
 - UNICEF: Kinderrechte für Kinder erklärt

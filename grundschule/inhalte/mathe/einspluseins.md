@@ -126,15 +126,42 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 - **Fördern:** Nachbaraufgaben mit Hilfe von Plättchen im Zwanzigerfeld darstellen, vergleichen und die Veränderungen beschreiben. [[pkagah 2]]
 
 ## Wortschatz
-- plus, addieren: dazutun
-- minus, subtrahieren: wegnehmen
-- Tauschaufgabe: Zahlen vertauschen, das Ergebnis bleibt gleich (bei plus)
-- Umkehraufgabe: Minusaufgabe, die eine Plusaufgabe rückgängig macht
-- Zehnerübergang: Rechnen über die 10 hinweg
-- Summand: Zahl, die zu einer anderen addiert wird
-- Differenz: Ergebnis einer Subtraktion
-- Verdopplungsaufgabe: Aufgabe mit zwei gleichen Summanden (6 + 6)
-- Nachbaraufgabe: Aufgabe, die sich nur um 1 von einer bekannten unterscheidet
+### Plus und Minus
+- die Addition: Grundvorstellungen: Hinzufügen, Zusammenfassen und Vergleichen [[pkarsv 24]]
+- die Subtraktion: Grundvorstellungen: Abziehen, Ergänzen und Vergleichen [[pkarsv 24]]
+- der Summand: Bei Nachbaraufgaben wird einer der beiden Summanden um 1 verändert [[pkarsv 38]]
+- die Summe: Vertauscht man die beiden Summanden, bleibt die Summe gleich [[pkarsv 28]]
+- das Einspluseins: die Aufgaben von 1 + 1 bis 10 + 10 [[pka11b 1]]
+- das Gleichheitszeichen: Es wird als Handlungszeichen („ergibt“) verstanden, ist aber ein Beziehungszeichen [[gm-78 8]]
+- die Differenz: Ergebnis der Subtraktion [[pkbbi2 3]]
+- der Minuend: Zahl, von der subtrahiert wird [[pkbbi2 3]]
+- der Subtrahend: Zahl, die abgezogen wird [[pkbbi2 4]]
+### Grundvorstellungen
+- das Hinzufügen: Einer Menge von Objekten wird eine weitere hinzugefügt (dynamisch) [[pkarsv 24]]
+- das Zusammenfassen: Zwei Mengen werden zusammengelegt (statisch) [[pkarsv 24]]
+- das Vergleichen: Zwei Mengen werden durch Addition verglichen bzw. ein Unterschied wird statisch bestimmt [[pkarsv 24]]
+- das Abziehen: Objekte werden weggenommen, sodass ein Rest entsteht (dynamisch) [[pkarsv 24]]
+- das Ergänzen: Ein Unterschied wird dynamisch bestimmt [[pkarsv 24]]
+- der Rest: Beim Abziehen werden Objekte weggenommen, sodass ein Rest entsteht [[pkarsv 24]]
+### Material und Rechenwege
+- das Zwanzigerfeld: Arbeitsmittel mit Fünfer- und Zehner-Struktur [[gsm-2023-2 4]]
+- der Zehnerstopp: 7 + 6 wird gelöst durch 7 + 3; + 3 [[pkarsv 38]]
+- zerlegen: Zerlegen eines Summanden: (6 + 4) + 4; Zerlegen beider Summanden: (5 + 5) + (1 + 3) [[pkarsv 36]]
+- ableiten: Die Lernenden lernen, wie sie sich Ergebnisse von Aufgaben aus anderen beherrschten Aufgaben ableiten können [[pkarsv 38]]
+- zählendes Rechnen: zu Beginn ein normales Vorgehen; verfestigt deutlich über den Anfang des 2. Schuljahres hinaus gilt es als deutliches Anzeichen für besondere Schwierigkeiten [[pkarsv 38]]
+### Aufgabenbeziehungen
+- die Kernaufgabe: Bei der Addition z. B. Aufgaben mit 10 als Ergebnis, mit 10, 1 oder 5 als erstem oder zweitem Summanden und die Verdopplungsaufgaben [[pkaakh 1]]
+- die Verdopplungsaufgabe: z. B. 7 + 7 = 14 oder 8 + 8 = 16 [[pkarsv 38]]
+- die Halbierungsaufgabe: Umkehrung der Verdopplungsaufgaben; Kernaufgabe, weil sie häufig leichter automatisiert werden kann [[pkaskh 1]]
+- die Tauschaufgabe: Vertauscht man die beiden Summanden, bleibt die Summe gleich (9 + 2 = 2 + 9) [[pkarsv 28]]
+- die Umkehraufgabe: Die Subtraktion stellt die Umkehroperation der Addition dar [[pkagsh 1]]
+- die Nachbaraufgabe: Einer der beiden Summanden wird um 1 verändert [[pkarsv 38]]
+- die Doppel-Nachbaraufgabe: Beide Summanden werden um 1 verändert (aus 6 + 7 wird z. B. 5 + 6) [[pkarsv 38]]
+- die Ausgleichsaufgabe: Ein Summand wird um 1 verändert und der andere gegensinnig ebenfalls um 1, sodass das Resultat gleichbleibt (aus 9 + 4 wird 10 + 3) [[pkarsv 38]]
+- die Hilfsaufgabe: Nachbaraufgaben, Doppel-Nachbaraufgaben und Ausgleichsaufgaben lassen sich unter dem Oberbegriff der Hilfsaufgaben zusammenfassen [[pkarsv 38]]
+- das Fastverdoppeln: auch „Verdoppeln +1 (oder −1)“, z. B. 7 + 8 über 7 + 7 = 14 [[pkarsv 38]]
+- die Analogieaufgabe: Geübtes aus dem Zahlenraum 10 wird zum Lösen der Aufgaben im höheren Zahlenraum genutzt, wenn kein Zehnerübergang notwendig ist [[pkagah 1]]
+- das Kommutativgesetz: Tauschaufgaben beruhen darauf; es gilt nicht für die Subtraktion (7 – 3 ist ungleich 3 – 7) [[pkarsv 28]]
 
 ## Bücher und Medien
 - PIKAS-Unterrichtsseiten „Sicher im 1+1“ (pikas.dzlm.de/node/1586) und „Sicher im 1−1“ (node/1587)

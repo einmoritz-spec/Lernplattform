@@ -135,14 +135,39 @@ Hände waschen, Geschichte „Ein Getreidekorn erzählt“ [[mat sas:2]] mit Äh
 - **Fordern:** Getreide-Kochbuch gestalten, Mensaplan auswerten, Getreide weltweit auf der Karte.
 
 ## Wortschatz
-- Getreide: Pflanzen, deren Körner wir essen (Weizen, Roggen, Gerste, Hafer, Mais, Reis, Hirse)
-- Ähre: oberer Teil des Halms mit den Körnern
-- Mehlkörper: innerer Teil des Korns, vor allem Stärke
-- Keimling: Teil des Korns, aus dem eine neue Pflanze wächst
-- Vollkorn: das ganze Korn wird verwendet
-- Auszugsmehl: helles Mehl ohne Schale und Keimling
-- Haferflocken: plattgewalzte Haferkörner
-- Graupen: Lebensmittel aus Gerste
+### Getreide und Korn
+- das Getreide: eines unserer Hauptnahrungsmittel seit Jahrtausenden; die häufigsten Arten sind Weizen, Roggen, Gerste, Hafer, Mais, Reis und Hirse [[mgt 2]]
+- die Ähre: Teil der Pflanze, in dem die Körner sitzen, umhüllt von Spelzen [[mgt 2]]
+- die Rispe: Teil der Pflanze, in dem bei manchen Getreidearten die Körner sitzen [[mgt 2]]
+- die Spelze: Hülle, die die Körner in Ähren und Rispen umgibt [[mgt 2]]
+- die Schale: äußerer Teil des Getreidekorns; sie enthält vor allem Ballaststoffe, Mineralstoffe und Vitamine [[mgt 2]]
+- der Mehlkörper: Teil des Getreidekorns, in dem vor allem Stärke steckt [[mgt 2]]
+- der Keimling: Teil des Getreidekorns, der hauptsächlich Fett enthält [[mgt 2]]
+- der Roggen: wächst auf den hiesigen Böden und im kühleren Klima besser als etwa in Südeuropa; zweites Brotgetreide neben dem Weizen [[laf 15]]
+- der Dinkel: „Urgetreide“, das in deutschen Küchen ein Comeback erlebt [[laf 14]]
+- das Einkorn: „Urgetreide“, das in deutschen Küchen ein Comeback erlebt [[laf 14]]
+- der Hartweizen: Getreide, aus dem meist Bulgur hergestellt wird [[mgt 2]]
+### Mehl und Getreideprodukte
+- das Auszugsmehl: helles Mehl, zum Beispiel Weizenmehl Type 405 [[mgt 6]]
+- die Mehltype: Typenzahl eines Mehls; Vollkornmehl hat keine Typenzahl [[mgt 5]]
+- das Vollkorn: Werden alle essbaren Teile des Korns verwendet, spricht man von Vollkorn [[mgt 5]]
+- die Haferflocken: plattgewalzte Haferkörner [[sas 16–17]]
+- der Nackthafer: Hafer, der über Nacht in Wasser eingeweicht und mit dem Nudelholz plattgewalzt werden kann [[mgt 5]]
+- das Couscous: wird aus dem Grieß von Weizen, Gerste oder Hirse hergestellt [[mgt 2]]
+- der Bulgur: wird meist aus Hartweizen hergestellt [[mgt 2]]
+- die Graupen: werden aus Gerste hergestellt [[mgt 2]]
+- das Müsli: kommt vom schweizerischen „Muesli“, und das heißt „kleines Mus“ [[lef 11]]
+- die Nudel: Die ersten Nudeln wurden nicht in Italien, sondern in China gekocht [[lef 13]]
+- al dente: Nudeln, die gekocht, aber noch nicht zu weich sind; das heißt „bissfest“ [[lef 13]]
+### Brot
+- das Vollkornbrot: Das ganze Korn wird gemahlen und verbacken; mindestens 90 % Vollkorn müssen enthalten sein [[mgt 5]]
+- das Weißbrot: Brot nur aus dem Mehlkörper, daher viel weniger Vitamine, Mineralstoffe und Ballaststoffe [[sas 19]]
+- das Mischbrot: besteht aus Weizen und Roggen; im Roggenmischbrot überwiegt Roggen, im Weizenmischbrot Weizen [[sas 19]]
+- das Körnerbrot: meist kein Vollkornbrot, sondern überwiegend aus hellem Weizenmehl (Auszugsmehl) [[sas 19]]
+- das Bio-Brot: Alle Zutaten stammen aus ökologischem Anbau [[sas 19]]
+- die Zutatenliste: verrät, ob ein Brot Vollkorn enthält oder nur durch Zutaten wie Malz dunkel gefärbt ist [[mgt 5]]
+- das Malz: Zutat, die ein Brot dunkel färben kann [[mgt 5]]
+- die Ballaststoffe: stecken vor allem in der Schale des Getreidekorns [[mgt 2]]
 
 ## Bücher und Medien
 - BZfE: *Mission: Getreide aufspüren* und Feinschmeckerkurs *Schmecken mit allen Sinnen* – siehe Literatur

@@ -110,13 +110,28 @@ Wörter anderer Wortarten werden großgeschrieben, wenn sie als Nomen gebraucht 
 - **Hinweis:** „Nomen kann man anfassen“ greift zu kurz – Abstrakta ausdrücklich behandeln (hgr 21).
 
 ## Wortschatz
-- Nomen (Namenwort, Substantiv): Wörter, die mit einem großen Anfangsbuchstaben geschrieben werden
-- Konkreta: Nomen für etwas, das sichtbar, hörbar oder anfassbar ist
-- Abstrakta: Nomen für etwas, was man fühlt, denkt oder sich nur vorstellt
-- Artikel (Begleiter): der, die, das, ein, eine
-- Eigenname: Name einer Person, eines Ortes, eines Landes (Luisa, Heidelberg, Deutschland)
-- Nominalgruppe: Nomen mit Begleitern; ihr erweiterbarer Kern wird großgeschrieben
-- Nominalisierung: Verb oder Adjektiv als Nomen gebraucht
+### Nomen
+- das Nomen: Wörter, die mit einem großen Anfangsbuchstaben geschrieben werden, sind Nomen; man bezeichnet damit Lebewesen, Pflanzen und Gegenstände [[gsg 8–9]]
+- die Konkreta: Nomen, die etwas benennen, das sichtbar, hörbar oder anfassbar ist [[gsg 9]]
+- die Abstrakta: Nomen, die etwas Nichtgegenständliches benennen, was man fühlt, denkt oder sich nur vorstellt (die Freude, das Glück, die Wut) [[gsg 9]]
+- der Eigenname: gehört zu den Konkreta, z. B. Max, Mannheim, Rhein [[gsg 9]]
+- der Sammelname: gehört zu den Konkreta, z. B. Insekten, Möbel, Obst [[gsg 9]]
+- der Stoffname: gehört zu den Konkreta, z. B. Wasser, Salz, Wolle [[gsg 9]]
+- der Artikel: begleitet das Nomen; bestimmter Artikel (der, die, das) und unbestimmter Artikel (ein, eine, ein) [[gsg 20]]
+- der Wortbaustein: heit, keit, ung; Wörter mit dem Wortbaustein ung sind Nomen [[ssf 63]]
+### Proben und Strategien
+- der Beweis für ein Nomen: Kann ich anfassen, sehen oder zählen, fühlen oder empfinden, mir vorstellen [[ssf 20]]
+- die Artikelprobe: Wenn ein Artikel vor das Wort gesetzt werden kann, ist es ein Nomen; schwer, weil es bestimmte, unbestimmte und versteckte Artikel gibt (beim) [[hgr 10]]
+- der versteckte Artikel: z. B. beim, zum [[hgr 10]]
+- die Plural-Probe: Wenn man die Mehrzahl bilden kann, ist es ein Nomen (die Maus – die Mäuse) [[hgr 10]]
+- die Erweiterungsprobe: auch Attribuierungsprobe; Wenn vor ein Wort ein Attribut gesetzt werden kann, ist es ein Nomen und wird großgeschrieben [[hgr 11]]
+### Satzinterne Großschreibung
+- die satzinterne Großschreibung: das auffälligste Kennzeichen des deutschen Schriftsystems im Vergleich zu allen anderen Alphabetschriften; ein Fehlerschwerpunkt [[hgr 10]]
+- die Nominalgruppe: Erweiterbare Kerne von Nominalgruppen werden großgeschrieben [[hgr 10]]
+- das wortübergreifende Prinzip: dient dazu, dass Leserinnen und Leser die Struktur von Sätzen schnell erfassen können [[hgr 10]]
+- die satzgrammatische Markierung: Großschreibung gehört mit Wortzwischenräumen und Satzzeichen zu den satzgrammatischen Markierungen der wortübergreifenden Strategie [[hgr 65]]
+- die Nominalisierung: Wörter anderer Wortarten werden großgeschrieben, wenn sie als Nomen gebraucht werden (das Laufen, beim Spielen, etwas Schönes) [[rdrreg 88–90]]
+- das Anredepronomen: Sie und das Possessivpronomen Ihr werden mit ihren gebeugten Formen großgeschrieben [[rdrreg 101]]
 
 ## Bücher und Medien
 - Duden: So schreibe ich fehlerfrei, S. 18–22 (Strategie „Nachdenken“)

@@ -111,14 +111,41 @@ Der Begriff **Biodiversität** umfasst die genetische Variabilität innerhalb de
 - **Hinweis:** Pfeile zeigen in Fressrichtung – typische Fehlvorstellung vermeiden.
 
 ## Wortschatz
-- Nahrungskette: wer frisst wen
-- Pflanzenfresser, Fleischfresser, Allesfresser
-- Artenschutz: Schutz gefährdeter Tier- und Pflanzenarten
-- Rote Liste: Verzeichnis gefährdeter Arten
-- Produzent: Lebewesen, das Nahrung selbst herstellt (Pflanze)
-- Konsument: Verbraucher von Nahrung
-- Destruent: Zersetzer
-- Biodiversität: Vielfalt des Lebens
+### Nahrungskette und Nahrungsnetz
+- die Nahrungskette: Abfolge von Organismen, die bezüglich ihrer Ernährung direkt voneinander abhängig sind [[sglnk 1]]
+- das Nahrungsnetz: System aus zahlreichen miteinander verbundenen Nahrungsketten [[sknn 1]]
+- die Nahrungsbeziehung: verbindet viele Arten einer Lebensgemeinschaft [[sknn 1]]
+- der Energiefluss: verbindet die Glieder einer Nahrungskette [[sglnk 1]]
+- das Glied: einzelnes Lebewesen einer Nahrungskette [[sglnk 1]]
+- die Destruenten-Nahrungskette: Nahrungskette, die beim abgestorbenen Bestandsabfall beginnt [[sknn 1]]
+- das ökologische Gleichgewicht: stellt sich in der Regel zwischen Produzenten und Konsumenten ein [[sglnk 1]]
+### Produzenten, Konsumenten, Destruenten
+- der Produzent: grüne Pflanze, die sich durch Fotosynthese selbst ernährt und organische Substanz aufbaut [[sglnk 1]]
+- die Fotosynthese: Pflanzen bauen mit Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf [[lkb 132]]
+- der Konsument: Lebewesen, das die organische Substanz der Produzenten verwertet [[sglnk 1]]
+- der Konsument 1. Ordnung: Tier, das Pflanzen frisst oder Pflanzensaft saugt, z. B. Raupen, Käfer, Schnecken, Blattläuse [[lkb 133]]
+- der Konsument 2. Ordnung: Tier, das sich räuberisch von anderen Tieren ernährt, z. B. Spinnen, Laufkäfer, Singvögel [[lkb 133]]
+- der Konsument 3. Ordnung: z. B. Greifvögel und Marder [[lkb 133]]
+- der Destruent (Zersetzer): Organismus, der abgestorbene organische Substanz wieder in die Ausgangsbestandteile zurückverwandelt, z. B. Bakterien und Pilze [[sglnk 1]] [[lkb 133]]
+- die Sukzession: natürliche Entwicklung, an deren Ende in Mitteleuropa ein Wald stünde [[lkb 133]]
+- das Ökosystem: Lebensraum wie ein Garten, in dem Produzenten, Konsumenten und Zersetzer zusammenwirken [[lkb 132]]
+### Ernährungsweisen
+- der Pflanzenfresser: verzehrt meist mehrere Pflanzenarten [[sknn 1]]
+- der Allesfresser: z. B. der Dachs (Pilze, Früchte, Blindschleichen, Regenwürmer) und das Wildschwein (Mäuse, Schnecken, Feldfrüchte) [[wf 55]] [[wf 61]]
+- der Räuber: Tier, das sich von verschiedenen Beutetieren ernährt [[sknn 1]]
+- die Beute: Tier, das ein Räuber frisst, z. B. Rehe für den Luchs [[wf 61]]
+- der Feind: Baummarder zählen zu den Feinden des Eichhörnchens [[wf 57]]
+### Gleichgewicht und Artenschutz
+- die Biodiversität: Vielfalt an Baumarten, Pflanzen und Tieren; umfasst genetische Variabilität, Artenvielfalt und Lebensraumvielfalt [[wf 81]] [[lkb 117]]
+- die Monokultur: ausgedehnte Monokulturen sind stärker gefährdet als artenreiche Mischwälder [[wf 29]]
+- das Totholz: abgestorbenes Holz, auf das rund ein Fünftel aller Waldtiere angewiesen ist [[wf 53]]
+- die Artenvielfalt: Vielfalt der Arten, z. B. durch Wildobst im Wald [[wf 37]]
+- der Artenschutz: Schutz gefährdeter Arten, z. B. von Blindschleichen, Alpenbock und Eibe [[wf 13]]
+- der Naturschutz: Waldameisen und ihre Nester stehen unter Naturschutz [[wf 69]]
+- ausgerottet: von Menschen vollständig beseitigt, so wie Luchs und Wolf bei uns zeitweise [[wf 61]]
+- die Wiederansiedelung: Projekte, die den Luchs zurückbrachten [[wf 61]]
+- der Wildkorridor: Verbindung für Tiere, z. B. Krötentunnel oder begrünte Brücken [[wf 73]]
+- Natura 2000: 25 % des deutschen Waldes sind danach geschützt [[wf 89]]
 
 ## Bücher und Medien
 - Nationalpark Harz: Luchsprojekt

@@ -61,13 +61,29 @@ Parkette und Bandornamente sind praktisch unbegrenzt (im Sinne von beliebig fort
 - **Lücken und Anfang:** Muster, deren Beginn gegeben ist, sind leichter; Muster mit Lücken in der Mitte fordern mehr. [[pkcwmu 1]]
 
 ## Wortschatz
-- Maßstab: Gibt an, wie stark vergrößert oder verkleinert wird
-- vergrößern: Alle Längen mit derselben Zahl malnehmen
-- Parkett: Lückenlose Pflasterung einer Fläche ohne Überlappung
-- Bandornament: Streifenförmiges Muster aus einem immer wieder verschobenen Motiv
-- Motiv (Grundeinheit): Das Stück, das sich im Muster wiederholt
-- Fries: Bandornament als Wandschmuck
-- verschieben, spiegeln: Bewegungen, mit denen das Motiv wiederholt wird
+### Vergrößern und Verkleinern
+- vergrößern: maßstäblich verändern; bei einer Vergrößerung 2 : 1 werden alle Strecken doppelt so lang, die Fläche wird viermal so groß [[phfzs 1]]
+- verkleinern: maßstäblich verändern; es entstehen ähnliche Figuren [[phfzs 1]]
+- maßstäblich: beim Vergrößern oder Verkleinern entstehen ähnliche Figuren, die Abbildung ist winkeltreu, die Form bleibt gleich [[phfzs 1]]
+- ähnlich: Figuren mit gleicher Form, die beim maßstäblichen Vergrößern oder Verkleinern entstehen [[phfzs 1]]
+- der Faktor: Wird jede Strecke mit dem Faktor k vervielfacht, hat die Bildfigur den k²-fachen Flächeninhalt [[phfzs 1]]
+### Muster und Bandornamente
+- die Grundeinheit: der sich wiederholende Teil eines Musters, Bandornaments oder Parketts [[pkcwmu 1]]
+- das Motiv: das Grundmuster, das beim Bandornament regelmäßig wiederholt wird [[pkcsy2 2]]
+- das Bandornament: streifenförmiges Muster, das durch regelmäßige Wiederholung (Verschieben) eines Motivs entsteht [[pkcsy2 2]]
+- der Fries: Wandschmuck als Bandornament [[pkcsy2 2]]
+- verschieben: ein Motiv regelmäßig wiederholen; Bandornamente und Parkette lassen Verschiebungen als Deckabbildungen zu [[pkcsy2 2]]
+- die Längsspiegelung: die Spiegelachse ist die Mittellinie des Bandes [[pkcsy2 3]]
+- die Querspiegelung: Spiegelachsen sind Geraden senkrecht zur Band-Richtung [[pkcsy2 3]]
+- die Punktspiegelung: Die Spiegelpunkte liegen auf der Mittellinie [[pkcsy2 3]]
+- die Schubspiegelung: Verschiebung in Band-Richtung zusammen mit einer Spiegelung an der Mittellinie [[pkcsy2 3]]
+### Parkette
+- das Parkettieren: eine Fläche ohne Lücken mit Formen bedecken oder füllen [[mrdk 241–242]]
+- die Parkettierung: Bedeckung einer Fläche mit Formen, die sich nicht überlappen und keine Lücken lassen [[mrdk 241–242]]
+- der Parkettstein: Figur (zum Beispiel ein Tier bei Escher), mit der man eine Fläche nach allen Seiten unbegrenzt ohne Lücken füllen kann [[mrdk 241–242]]
+- die Knabbertechnik: Technik, mit der Escher Tiere so malte, dass sie genau ineinanderpassen [[mrdk 241–242]]
+- überlappen: die Figuren einer Parkettierung dürfen sich nicht überlappen [[mrdk 241–242]]
+- die Lücke: zwischen den Figuren einer Parkettierung dürfen keine Lücken entstehen [[mrdk 241–242]]
 
 ## Bücher und Medien
 - PIKAS: Unterricht – Raum und Form – Muster; Sachinformationen „Symmetrie“ (pikas.dzlm.de)

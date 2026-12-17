@@ -78,11 +78,19 @@ Wer ein Wort sucht, das treffender sagt, was man eigentlich meint, findet es im 
 - **Hinweis:** Bei Deutsch als Zweitsprache auf Endungen (-er, -e, -es) achten.
 
 ## Wortschatz
-- Adjektiv: Wiewort, Eigenschaftswort
-- steigern: Vergleichsstufen bilden
-- Wortfeld: Wörter mit ähnlicher Bedeutung
-- Komparativ: 1. Vergleichsstufe (größer)
-- Superlativ: 2. Vergleichsstufe (am größten)
+- das Adjektiv: Wiewort, Eigenschaftswort; sagt, wie etwas ist, und bezeichnet Eigenschaften und Merkmale von Lebewesen, Gegenständen und Gefühlen [[gsg 26]]
+- deklinieren: das Adjektiv vor dem Nomen verändert sich mit dem Nomen, es wird gebeugt [[gsg 27]]
+- das Hilfsverb: sein, werden oder bleiben; nach dem Nomen ist das Adjektiv meistens damit verbunden und verändert seine Form nicht [[gsg 29]]
+- das Adverb: Beiwort zum Verb; ein Adjektiv, das sich auf ein Verb bezieht, beschreibt es näher und verändert seine Form nicht [[gsg 29]]
+- steigern: Unterschiede ausdrücken und etwas miteinander vergleichen [[gsg 30]]
+- der Positiv: Grundstufe, z. B. die schnelle Strecke [[gsg 30]]
+- der Komparativ: 1. Vergleichsstufe, wird mit -er gebildet, z. B. die schnellere Strecke [[gsg 32]]
+- der Superlativ: 2. Vergleichsstufe, wird mit -st gebildet, z. B. die schnellste Strecke [[gsg 32]]
+- die Vergleichsstufe: Steigerungsstufe des Adjektivs; es gibt drei Steigerungsstufen [[gsg 30]]
+- das Vergleichswort: so … wie, ebenso … wie, genauso … wie, als und am; man benutzt sie, wenn man etwas direkt miteinander vergleicht [[gsg 32]]
+- die besondere Steigerungsform: einige wenige Adjektive steigert man ganz besonders, z. B. gut – besser – am besten [[gsg 33]]
+- das Farbadjektiv: Adjektive für Farben werden meistens nicht gesteigert [[gsg 33]]
+- Sag es besser!: Stelle im Wörterbuch, an der man ein Wort findet, das treffender sagt, was man eigentlich meint [[gwb 208, 211]]
 
 ## Bücher und Medien
 - ANTON-App: Adjektive

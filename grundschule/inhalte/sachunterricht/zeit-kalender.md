@@ -66,14 +66,31 @@ Früher: **Sonnenuhr, Wasseruhr, Kerzenuhr**; heute Quarz- und Atomuhren. **Zeit
 - **Hinweis:** Kinder lernen in unterschiedlichem Tempo; Digitaluhr kann Einstieg sein.
 
 ## Wortschatz
-- Woche: 7 Tage
-- Monat: 28 bis 31 Tage
-- Jahreszeit: Frühling, Sommer, Herbst, Winter
-- Kalender: zeigt Tage, Wochen und Monate
-- Zeitspanne: Dauer zwischen zwei Zeitpunkten
-- Schaltjahr: Jahr mit 366 Tagen
-- Sanduhr: Zeitmesser mit Sand
-- Jahrhundert: 100 Jahre
+### Zeiteinheiten
+- die Sekunde: 60 Sekunden sind 1 Minute [[ohne Beleg]]
+- die Minute: 60 Minuten sind 1 Stunde [[ohne Beleg]]
+- die Stunde: 60 Minuten [[ohne Beleg]]
+- der Tag: 24 Stunden; er gliedert sich in Morgen, Vormittag, Mittag, Nachmittag, Abend und Nacht [[ohne Beleg]]
+- die Woche: 7 Tage, Montag bis Sonntag [[ohne Beleg]]
+- der Monat: 12 Monate sind 1 Jahr [[ohne Beleg]]
+- das Jahr: 365 Tage, im Schaltjahr 366 Tage [[ohne Beleg]]
+- das Schaltjahr: Jahr mit 366 Tagen; der Februar hat dann 29 Tage [[ohne Beleg]]
+- die Jahreszeit: Frühling, Sommer, Herbst oder Winter [[ohne Beleg]]
+### Zeitbegriffe
+- der Rhythmus: Der Tag, die Woche und das Jahr haben einen wiederkehrenden Ablauf [[ohne Beleg]]
+### Uhr und Kalender
+- die Uhrzeit: wird an der analogen Uhr mit Stunden- und Minutenzeiger oder an der digitalen Uhr gelesen [[ohne Beleg]]
+- der Kalender: zeigt Tage, Wochen und Monate; Datum schreibt man Tag.Monat.Jahr [[ohne Beleg]]
+- der Jahreskreis: Feste im Jahreskreis aus verschiedenen Kulturen und Religionen werden gemeinsam entdeckt [[ohne Beleg]]
+### Zeit messen
+- die Sanduhr: Zeit messen mit Sand: Sanduhr, Stoppuhr, Wecker [[ohne Beleg]]
+- die Stoppuhr: Zeit messen: Sanduhr, Stoppuhr, Wecker [[ohne Beleg]]
+- der Wecker: Zeit messen: Sanduhr, Stoppuhr, Wecker [[ohne Beleg]]
+- die Sonnenuhr: Früher gab es Sonnenuhr, Wasseruhr, Kerzenuhr [[ohne Beleg]]
+- die Wasseruhr: Früher gab es Sonnenuhr, Wasseruhr, Kerzenuhr [[ohne Beleg]]
+- die Kerzenuhr: Früher gab es Sonnenuhr, Wasseruhr, Kerzenuhr [[ohne Beleg]]
+- die Zeitzone: Auf der Erde ist nicht überall gleichzeitig Mittag [[ohne Beleg]]
+- die Sommerzeit: Sommerzeit/Winterzeit (Regelung in der EU bisher noch gültig) [[ohne Beleg]]
 
 ## Bücher und Medien
 - *Die kleine Raupe Nimmersatt* (Eric Carle)

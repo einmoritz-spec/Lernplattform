@@ -357,16 +357,42 @@ Beispiele aus dem Heft: eine **Woche** „Wir retten Obst und Gemüse“ (alters
 - **Sicherheit:** Allergien, Hygiene beim Kochen, Messer nur mit Aufsicht.
 
 ## Wortschatz
-- Ernährungspyramide: zeigt mit Bausteinen und Ampelfarben, wie viel wir von welchen Lebensmitteln essen und trinken
-- Portion: ein Baustein der Pyramide, etwa so groß wie die eigene Hand
-- Pyramidenfrühstück: Frühstück aus Getreide, Milchprodukt, Gemüse oder Obst und Getränk
-- Vollkorn: aus dem ganzen Korn gemacht
-- saisonal: passend zur Jahreszeit
-- regional: aus der Nähe
-- Kohlenhydrate: Energiespender
-- Eiweiß: Baustoff
-- Vitamine: Schutzstoffe
-- Ballaststoffe: Unverdauliche Pflanzenfasern
+### Ernährungspyramide und Mahlzeiten
+- die Ernährungspyramide: zeigt, wie ausgewogenes Essen und Trinken aussieht; unten ist sie breit, oben schmal [[epp 1]]
+- die Portion: jedes Kästchen der Pyramide steht für eine Portion; ihre Größe orientiert sich an der eigenen Hand [[epp 1]]
+- die Ampelfarben: helfen bei der Orientierung: grün = reichlich, gelb = mäßig, rot = sparsam [[epp 1]]
+- pflanzenbetont: viel Gemüse und viel Pflanzliches, Lebensmittel von Tieren ergänzen das Essen [[mes 6]]
+- ausgewogen: Ernährung mit überwiegend pflanzlichen Produkten: viel frisches Gemüse, Obst, Hülsenfrüchte, Vollkorngetreide und Milchprodukte [[lef 51]]
+- das Pyramidenfrühstück: Frühstück aus vier Bausteinen: Brot oder Frühstücksflocken, Milch oder Milchprodukt, Gemüse oder Obst der Saison und ein Getränk [[mfj 14]]
+- das Pausenbrot: der Fitmacher besteht aus Vollkornbrot und buntem Gemüse oder Obst, ohne Süßes und ohne Fertigprodukte [[mfj 15]]
+- das Vollkorn: am besten für Brot und Frühstücksflocken; Vollkornbrot macht fit und lange satt [[lef 8–9]]
+- das Extra: Süßes und Knabbereien an der Spitze der Pyramide, rot; Eis, Schokowaffeln und Milchschokolade sind Süßigkeiten, keine Milchportion [[sas 22]]
+- die Hülsenfrucht: pflanzliche Proteinquelle, z. B. Bohnen [[lef 55]]
+### Nährstoffe und Geschmack
+- der Nährstoff: wichtiger Stoff im Essen; bei Ersatzprodukten lohnt ein Blick auf die Nährwertangaben [[lef 57]]
+- das Protein (Eiweiß): steckt in pflanzlichen Quellen wie Hülsenfrüchten, Getreide, Nüssen, Saaten, Pilzen und Kartoffeln [[lef 55]]
+- das Vitamin: lebenswichtiger Nährstoff; Vitamin B12 und Eisen brauchen wir z. B. für die Blutbildung [[lef 50–51]]
+- der Zucker: gibt viel Energie, zu viel kann krank machen und zu schlechten Zähnen führen [[lef 59]]
+- die Nährwerttabelle: zeigt, wie viel Zucker ein Lebensmittel enthält [[lef 59]]
+- die Geschmacksrichtung: Die Zunge kann auf ihrer ganzen Fläche alle Geschmacksrichtungen wahrnehmen [[lef 7]]
+- die Geschmacksknospe: Kleinkinder haben mehr davon als Erwachsene und nehmen Geschmäcker intensiver wahr [[lef 7]]
+- das Gewürz: gibt Speisen und Getränken die Würze; die meisten kamen aus fernen Ländern nach Deutschland [[lef 26]]
+- das Fruchtmark: Art Fruchtpüree, das in Getränken enthalten ist [[lef 40]]
+- die Schorle: Saft mit Wasser gemischt; sie enthält weniger Zucker [[lef 38–39]]
+- die Salzdrüse: innere Entsalzungsanlage der Möwen, mit der sie Meerwasser trinken können [[lef 63]]
+### Haltbarkeit und Umwelt
+- haltbar: „mindestens haltbar bis“: auch nach dem Datum ist das Lebensmittel meist noch gut, wenn es gut aussieht, riecht und schmeckt [[lef 47]]
+- das Verbrauchsdatum: „zu verbrauchen bis“ steht meist bei rohem Fleisch oder Fisch; danach wegwerfen [[lmiv 1]]
+- der Schwimmtest: zeigt, wie frisch ein rohes Ei ist; ein frisches Ei bleibt am Boden [[lef 47]]
+- der Sinnestest: zeigt, ob man ein Lebensmittel noch essen kann: aussehen, riechen, schmecken [[lef 47]]
+- der Schimmel: weiß, grau oder grün-bläulich; verschimmelte Lebensmittel muss man ganz wegwerfen [[lef 45]]
+- tiefkühlen: Bakterien vermehren sich bei Kälte nicht oder nur langsam, gefrorenes Essen bleibt länger haltbar [[lef 49]]
+- saisonal: passend zur Jahreszeit; Obst und Gemüse der Saison [[mfj 14]]
+- regional: aus heimischem Anbau; kürzere Transportwege schonen die Umwelt [[mog 2]]
+- klimafreundlich: reichlich Gemüse, Obst und Getreideprodukte, Gemüse und Obst aus der Nähe, Pausenbrot ohne Plastik [[mes 15]]
+- die Mission: Projekttag des BZfE mit Ideen, Rezepten, Arbeitsaufträgen und Exkursionen [[ptg 3]]
+- der Projekttag: fächerübergreifender Tag zur Ernährungsbildung mit Reflexion und Meinungsbildung [[ptg 2]]
+- die Ernährungsbildung: Ziel ist, dass Kinder ihr Essen und Trinken reflektiert, selbstbestimmt und verantwortungsbewusst gestalten [[ptg 2]]
 
 ## Bücher und Medien
 - BZfE: Ernährungspyramide (Poster), *So macht Essen Spaß*, *Schmecken mit allen Sinnen*, *Projekttage Ernährung* – siehe Literatur; Ernährungsführerschein im Thema [Kochen in der Schule](#/thema/sachunterricht/kochen)

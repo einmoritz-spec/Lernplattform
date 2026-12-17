@@ -85,12 +85,29 @@ Globus mit schiefer Achse um die Lampe führen: Nord- und Südhalbkugel zeigen u
 - **Sicherheit:** Nie ungeschützt in die Sonne blicken.
 
 ## Wortschatz
-- Planet: Himmelskörper, der um einen Stern kreist
-- Mondphase: wie viel vom Mond wir beleuchtet sehen
-- Erdachse: gedachte Linie, um die sich die Erde dreht
-- Umlaufbahn: Weg um die Sonne
-- Satellit: Künstlicher Himmelskörper
-- Finsternis: Verdunkelung von Sonne oder Mond
+### Sonnensystem
+- die Sonne: ein Stern; 8 Planeten kreisen um sie; ihr Licht braucht ca. 8 Minuten bis zur Erde [[ohne Beleg]]
+- der Stern: Die Sonne ist ein Stern [[ohne Beleg]]
+- der Planet: 8 Planeten kreisen um die Sonne: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun [[ohne Beleg]] {bild: sachunterricht/planeten.svg}
+- der Gesteinsplanet: einer der ersten vier Planeten (Merkur, Venus, Erde, Mars) [[ohne Beleg]]
+- der Gasplanet: einer der äußeren Planeten (Jupiter, Saturn, Uranus, Neptun) [[ohne Beleg]]
+- der Zwergplanet: z. B. Pluto [[ohne Beleg]]
+- der Mond: umkreist die Erde in rund 27 bis 29 Tagen; er leuchtet nicht selbst, sondern spiegelt Sonnenlicht [[ohne Beleg]]
+- die Lufthülle: schützt die Erde; ihr dichter Teil ist nur etwa 20 km dick, bei einem Erddurchmesser von 12.750 km [[gs-102 4]]
+### Erde und Mond
+- die Erdachse: gedachte Linie, um die sich die Erde in 24 Stunden einmal dreht; sie ist geneigt [[ohne Beleg]]
+- die Erdumdrehung: Die Erde dreht sich in 24 Stunden einmal um ihre Achse; so entstehen Tag und Nacht [[ohne Beleg]]
+- der Tag: Die Seite der Erde, die zur Sonne zeigt, hat Tag [[ohne Beleg]]
+- die Nacht: Die Seite der Erde, die von der Sonne abgewandt ist, hat Nacht [[ohne Beleg]]
+- das Jahr: In etwa 365 Tagen umkreist die Erde die Sonne [[ohne Beleg]]
+- die Jahreszeit: entsteht, weil die Erdachse geneigt ist; im Sommer fallen die Sonnenstrahlen steiler auf uns, es ist wärmer und die Tage sind länger [[ohne Beleg]]
+- die Mondphase: Der Mond spiegelt Sonnenlicht; dadurch sehen wir Mondphasen: Neumond, zunehmender Halbmond, Vollmond, abnehmender Halbmond [[ohne Beleg]] {bild: sachunterricht/mondphasen.svg}
+- die Sonnenfinsternis: Der Mond schiebt sich vor die Sonne; nie ohne Spezialbrille anschauen [[ohne Beleg]]
+- die Mondfinsternis: Die Erde schattet den Mond ab [[ohne Beleg]]
+### Weltbild und Raumfahrt
+- das geozentrische Weltbild: Die Erde steht im Mittelpunkt, die Sonne dreht sich um sie [[ohne Beleg]]
+- das heliozentrische Weltbild: Die Erde dreht sich um die Sonne [[ohne Beleg]]
+- die ISS: Außenposten der Erde [[gs-102 15–23]]
 
 ## Bücher und Medien
 - *Was ist was – Planeten* (Tessloff)

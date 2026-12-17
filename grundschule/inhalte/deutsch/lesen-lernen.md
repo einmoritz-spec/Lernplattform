@@ -125,10 +125,35 @@ Wenn Kinder nach mehreren Monaten **sehr langsam** lesen, Buchstaben verwechseln
 - **Hinweis:** Leseförderung beginnt zu Hause; Eltern informieren und einbinden.
 
 ## Wortschatz
-- Silbe: Sprecheinheit eines Wortes
-- Sichtwort: Wort, das man sofort erkennt
-- zusammenschleifen, verschleifen: Laute zu Silben und Wörtern verbinden
-- Lesefluss: Zügiges, sinnvolles Lesen
+### Lesen lernen
+- dekodieren: Buchstaben stehen für Laute; Wörter und Sätze werden über die Buchstaben-Laut-Zuordnung erlesen [[nefzer15 24–25]]
+- verschleifen: Laute zu Silben und Wörtern verbinden [[ohne Beleg]]
+- das Lautieren und Zusammenschleifen: erste Phase, z. B. /mmm/ + /aaa/ = ma [[ohne Beleg]]
+- das Silbenlesen: zweite Phase, z. B. Ma-ma, Ro-se [[ohne Beleg]]
+- die Silbe: natürliche Sprecheinheit; ihre Trennung oder Verbindung ist beim Singen und rhythmischen Sprechen vertraut [[gd-87 46]]
+- die Silbenbögen: viele Lehrwerke markieren Silben mit Farben oder Bögen (Ba-na-ne) [[ohne Beleg]]
+- der Sichtwortschatz: Fähigkeit, häufig verwendete Wörter auf Anhieb zu erkennen, ohne sie einzeln zu deuten [[gd-89 11–14]]
+- der trochäische Rhythmus: die Folge einer betonten Silbe und einer unbetonten; das typische Kennzeichen deutscher Wörter [[gsm-2024-4 47]]
+### Entwicklungsmodelle
+- das logografische Lesen: Wörter werden direkt an einzelnen Buchstaben oder Buchstabengruppen erkannt [[scheer06 517]]
+- das alphabetische Lesen: Laut für Laut [[scheer06 517]]
+- das orthografische Lesen: Silben, Morpheme, Wortbausteine [[scheer06 517]]
+- das Zwei-Wege-Modell: Geübte Leser erkennen häufige Wörter wie Artikel, häufige Verben und häufige Morpheme direkt; andere Wörter werden über die alphabetische Strategie erlesen [[scheer06 515]]
+- die phonologische Bewusstheit: Fähigkeit, in der gesprochenen Sprache eine Lautstruktur zu erkennen; wichtige Voraussetzung für einen gelingenden Schriftspracherwerb [[gsm-2022-4 2]]
+- die morphologische Bewusstheit: Fähigkeit, Wortbestandteile zu erkennen und damit zu operieren [[gsm-2022-4 2]]
+- die Lesesozialisation: Vorerfahrungen spielen beim Lesenlernen eine wichtige Rolle [[gsm-2022-4 2]]
+- das Mehrebenenmodell: Nach Rosebrock/Nix verbindet Lesen kognitive, persönliche (Motivation, Selbstbild) und soziale Dimensionen [[gd-91 12]]
+### Lesekompetenz und Leseförderung
+- hierarchieniedrige Prozesse: Rekodieren und Dekodieren, die flüssig beherrscht werden müssen [[gsm-2022-4 3]]
+- hierarchiehohe Prozesse: Verstehen der gelesenen Inhalte [[gsm-2022-4 3]]
+- die Fibel: silben- oder schreiborientiertes Lehrwerk [[gsm-2022-4 3–4]]
+- der Spracherfahrungsansatz: offeneres Konzept, das strukturierte Materialien bietet [[gsm-2022-4 3–4]]
+- die Lesemotivation: umfasst Ziele, Werte und Überzeugungen rund um das Lesen – mit Blick auf den Inhalt, den Vorgang und das Ergebnis [[gd-86 4–5]]
+- das Leseselbstkonzept: Wer sich als kompetente Leserin oder kompetenter Leser erlebt, liest häufiger [[gd-86 4–5]]
+- die Leseflüssigkeit: Brücke zwischen den hierarchieniedrigen und den hierarchiehohen Leseprozessen [[gsm-2022-4 5]]
+- das Lautleseverfahren: Kinder lesen Texte, meist in kooperativen Settings, halblaut und mehrfach [[lsb 11]]
+- das Lesetandem: Form des begleitenden Lautlesens [[gsm-2022-4 5]]
+- das Trainer-Sportler-Modell: strukturiertes Verfahren mit Chorlesen, Echolesen und Lückenlesen [[gsm-2022-4 5]]
 
 ## Bücher und Medien
 - Erstlesebücher mit Silbenfärbung (z. B. Reihen „Lesemaus“, „Leselöwen“, „Leserabe“)

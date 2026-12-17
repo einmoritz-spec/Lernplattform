@@ -96,11 +96,32 @@ Das Blatt enthält keine Lösungen und keine Hinweise zur Auswertung. Was die Au
 - **Aufgabenpool:** Aufgaben ohne Rest, dann mit Rest, dann Nullen im Dividenden und in den Teilrechnungen; die Aufgaben sind nur ein Pool – das Kind braucht ggf. weniger oder zusätzliche Aufgaben. [[pkemhdiv2 3]] [[pkemhdiv3 3]]
 
 ## Wortschatz
-- Dividend: Zahl, die geteilt wird
-- Divisor: Zahl, durch die geteilt wird
-- Quotient: Ergebnis einer Division
-- herunterholen: die nächste Ziffer neben den Rest schreiben
-- Rest: was beim Teilen übrig bleibt
+### Rechnen und Zahlen
+- dividieren: teilen; geprüft wird, welches größtmögliche Vielfache des Divisors in die einzelnen Stellenwerte passt [[pkbsr 6]]
+- die Division: Rechenart des Teilens; hier als schriftliches Verfahren [[pkbsr 6]]
+- der Dividend: die Zahl, die geteilt wird; die Rechnung beginnt mit seinem größten Stellenwert [[pkbsr 6]]
+- der Divisor: die Zahl, durch die geteilt wird [[pkbsr 6]]
+- der Quotient: Ergebnis der Division; vor dem Ausrechnen kann die Anzahl seiner Stellen ermittelt werden [[gsm-2026-2 30]]
+- das Vielfache: das größtmögliche Vielfache des Divisors, das in die einzelnen Stellenwerte passt, wird gesucht [[pkbsr 6]]
+- die Vielfachenliste: Liste der Vielfachen des Divisors (z. B. 0 · 7 = 0, 1 · 7 = 7, 2 · 7 = 14 …) als Hilfe [[pkemhdiv2 3]]
+- der Rest: das, was beim Teilen übrig bleibt; er wird in der Restschreibweise hinter das Ergebnis geschrieben [[pkemhdivw 1]]
+- restlos: ohne Rest; zum Beispiel lässt sich 24 restlos durch 4 teilen [[pkbsmdm 6]]
+- der Teildividend: Teil des Dividenden, der jeweils durch den Divisor geteilt wird [[pkbsr 6]]
+- das Teilergebnis: Ergebnis einer Teilrechnung; es wird stellengerecht im Ergebnis notiert [[pkbsmdm 5]]
+- der Stellenwert: Wert einer Stelle (Einer, Zehner, Hunderter) [[pkbsr 2]]
+- der Überschlag: Überschlagsrechnen gibt eine Vorstellung von der Größenordnung der Zahlen und hilft, das Ergebnis zu kontrollieren [[pkbpadd 1]]
+- die Differenz: Ergebnis der Subtraktion [[pkbbi2 3]]
+### Das Verfahren
+- der Algorithmus: Verfahren mit klar vorgegebenen Handlungsanweisungen; gilt als das schwierigste der schriftlichen Rechenverfahren [[pkemhdivw 1]]
+- schriftlich dividieren: von links, dem größten Stellenwert, beginnen; Teilergebnis notieren, Rest ermitteln, nächste Ziffer herunterholen [[pkbsmdm 5]]
+- herunterholen: die nächste Ziffer des Dividenden neben den Rest schreiben („Hole die 2 runter“) [[pkbsmdm 5]]
+- entbündeln: übrige Einheiten eines Stellenwerts in die nächstkleinere Stelle tauschen (2 Hunderter werden zu 20 Zehnern) [[pkbsmdm 5]]
+- die Restschreibweise: der Rest wird mit „R“ hinter das Ergebnis geschrieben [[pkemhdivw 1]]
+- die Probe: schriftlich multiplizieren; die Umkehraufgabe dient der Kontrolle, ob die Division korrekt ausgeführt wurde [[pkemhdiv2 2–3]]
+- die Umkehraufgabe: Multiplikation, mit der die Divisionsaufgabe kontrolliert wird [[pkemhdiv2 2–3]]
+- schrittweise: halbschriftliche Strategie, bei der der Dividend in geeignete Teildividenden zerlegt wird, die jeweils durch den Divisor geteilt werden [[pkbsr 6]]
+- halbschriftlich: Teildividenden und Teilergebnisse werden als Zahlganzheit notiert [[pkbsr 6]]
+- ausmessen: eine Zahl restlos durch eine andere teilen, zum Beispiel 24 durch 4 [[pkbsmdm 6]]
 
 ## Bücher und Medien
 - DZLM: Informationen für Mathehelfende „Schriftliche Multiplikation und Division“

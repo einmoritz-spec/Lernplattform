@@ -107,12 +107,27 @@ Wird ein als fair eingeschätztes Spiel mehrmals gespielt, wird deutlich, dass i
 - **Hinweis:** Experimentierfreude fördern; in der Grundschule bleiben Wahrscheinlichkeiten auf der Ebene der verbalen Beschreibung.
 
 ## Wortschatz
-- Zufall: Ergebnis, das man nicht vorhersagen kann
-- sicher: tritt auf jeden Fall ein
-- wahrscheinlich, unwahrscheinlich, möglich
-- unmöglich: tritt niemals ein
-- fair: alle haben die gleiche Chance
-- Gewinnregel, Gewinnfeld, Augensumme
+### Begriffe der Wahrscheinlichkeit
+- der Zufall: es gibt zufällige Ereignisse, deren Ausgang vorher nicht angegeben werden kann; zufällige und vorhersehbare Vorgänge werden unterschieden [[gsm-2022-5 18]]
+- das Zufallsexperiment: wird durchgeführt, die Ergebnisse werden übersichtlich dargestellt [[pkdwzufall 1]]
+- die Wahrscheinlichkeit: gibt an, mit welchem Grad an Sicherheit ein zufälliges Ergebnis eintreffen wird [[pkdzzbasis 1]]
+- sicher: ein Ereignis tritt auf jeden Fall ein [[pkdfm16 21]]
+- unmöglich: ein Ereignis tritt niemals ein [[pkdfm16 21]]
+- unwahrscheinlich: Begriff, der später zu unmöglich – möglich – sicher ergänzt wird [[gsm-2022-5 18]]
+- die Wahrscheinlichkeitsskala: reicht von „sicher“ über „eher wahrscheinlich – wahrscheinlich – möglich – weniger wahrscheinlich“ bis „unmöglich“ [[pkdfm16 21]]
+- die Gleichwahrscheinlichkeit: bei einem symmetrischen Würfel „Gleichwahrscheinlichkeit für das Eintreten der sechs Augenzahlen“, die bei jeweils 1/6 liegt [[pkdglueck 1]]
+- die Gewinnchance: Gewinnchancen von Glücksspielen werden verglichen und bewertet [[pkdwzufall 1]]
+- die Augensumme: beim Würfeln mit zwei Würfeln ist die Augensumme 7 am wahrscheinlichsten [[pkdglueck 2]]
+### Spiele und Fairness
+- das Glücksspiel: der Ausgang hängt nicht allein von „Glück“ und „Pech“ ab, sondern auch von den Gewinnregeln [[pkddhwbasis 2]]
+- das Glücksrad: die Eintrittswahrscheinlichkeit hängt vom flächenmäßigen Vorkommen auf dem Glücksrad ab [[mat pkdgsrad:1]]
+- die Gewinnregel: durch ihre Änderung kann dasselbe Spiel fair bzw. unfair werden [[pkddhwbasis 2]]
+- fair: ein Spiel mit gleichen Chancen für beide Teams [[gsm-2022-5 24]]
+- die relative Häufigkeit: Verhältnis aus der Anzahl des Eintretens des Ereignisses zur Gesamtzahl der Versuche [[pkdfm16 29–31]]
+- das Gesetz der großen Zahlen: bei sehr vielen Versuchen nähert sich die relative Häufigkeit der theoretisch berechneten Wahrscheinlichkeit an [[pkdfm16 29–31]]
+- die Strichliste: hier werden die Augenzahlen beim Würfeln notiert [[pkdgsup1 1–2]]
+- das Denken in Möglichkeiten: Ausgangsbasis für das Denken in Wahrscheinlichkeiten; die Menge aller möglichen Ergebnisse wird ermittelt und dargestellt [[gsm-2022-5 2]]
+- der günstige Fall: die Wahrscheinlichkeit ist die Anzahl der für das Ereignis günstigen Ergebnisse geteilt durch die Anzahl aller möglichen Ergebnisse, sofern sie gleich möglich sind [[pkdfm16 32]]
 
 ## Bücher und Medien
 - PIKAS: Lernumgebung „Glücksspiele“ und „Ziffernkarten ziehen“ (Zufallsexperimente, pikas.dzlm.de)

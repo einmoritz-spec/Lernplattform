@@ -62,11 +62,28 @@ Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Gr
 - **Hinweis:** Zugewanderte Kinder mit anderen Heimatregionen einbeziehen.
 
 ## Wortschatz
-- Landeshauptstadt: Sitz der Landesregierung
-- Landkreis: Teil eines Bundeslands mit mehreren Gemeinden
-- Mittelgebirge: Gebirge bis etwa 1 500 m
-- Landtag: Parlament des Landes
-- Weltnaturerbe: Von UNESCO geschützte Natur
+### Land und Verwaltung
+- das Bundesland: Teil Deutschlands mit eigener Landesregierung und eigenem Landtag; Hessen liegt in der Mitte Deutschlands [[ohne Beleg]]
+- die Landeshauptstadt: Sitz der Landesregierung; in Hessen ist es Wiesbaden [[ohne Beleg]]
+- der Landkreis: Verwaltungseinheit; Hessen hat 21 Landkreise [[ohne Beleg]]
+- die kreisfreie Stadt: Stadt ohne Landkreis; in Hessen Frankfurt, Wiesbaden, Kassel, Darmstadt und Offenbach [[ohne Beleg]]
+- der Regierungsbezirk: größere Verwaltungseinheit; Hessen hat drei (Darmstadt, Gießen, Kassel) [[ohne Beleg]]
+- der Landtag: Parlament des Landes; er sitzt in Wiesbaden und wird alle fünf Jahre gewählt [[ohne Beleg]]
+- das Wappen: Zeichen des Landes; in Hessen der gestreifte rot-silberne Löwe auf blauem Grund [[ohne Beleg]]
+### Landschaft
+- das Mittelgebirge: Gebirge, z. B. Rhön, Vogelsberg, Taunus, Spessart, Odenwald, Westerwald, Knüll, Kellerwald [[ohne Beleg]]
+- die Wasserkuppe: höchster Berg Hessens (950 m) in der Rhön [[ohne Beleg]]
+- die Rhön: Mittelgebirge in Hessen mit der Wasserkuppe [[ohne Beleg]]
+- der Main: Fluss in Hessen [[ohne Beleg]]
+- der Rhein: Fluss in Hessen [[ohne Beleg]]
+- der Edersee: großer Stausee in Hessen [[ohne Beleg]]
+- der Rheingau: Landschaft in Hessen mit Weinbau [[ohne Beleg]]
+- die Wetterau: Ebene in Hessen [[ohne Beleg]]
+### Natur und Kultur
+- das Weltnaturerbe: von der UNESCO geschützte Natur, z. B. die alten Buchenwälder im Nationalpark Kellerwald-Edersee [[ohne Beleg]]
+- das Welterbe: von der UNESCO geschützte Stätte, z. B. Bergpark Wilhelmshöhe, Kloster Lorsch, Oberes Mittelrheintal, Grube Messel [[ohne Beleg]]
+- der Nationalpark: Schutzgebiet für Natur; in Hessen der Nationalpark Kellerwald-Edersee [[ohne Beleg]]
+- die Grube Messel: Welterbe bei Darmstadt mit Fossilien [[ohne Beleg]]
 
 ## Bücher und Medien
 - Hessischer Landtag: Angebote für Schulklassen

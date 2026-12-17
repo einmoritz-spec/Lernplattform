@@ -97,12 +97,30 @@ Damit die Flächen gut von allen Seiten bearbeitet werden können, sollten die B
 - **Sicherheit:** Werkzeuge nur unter Aufsicht, Teich kindersicher. [[lkb 21–22]]
 
 ## Wortschatz
-- Nutzungsraum: Bereich des Schulgeländes mit einer bestimmten Aufgabe
-- Standort: Platz mit Licht, Boden und Wasser
-- Gartenplan: Zeichnung des Gartens von oben
-- Bestandsaufnahme: Erfassen dessen, was schon da ist
-- tiefgründig: Boden, der tief locker und bearbeitbar ist
-- Barrierefreiheit: Wege und Flächen für alle, auch für Rollstuhl
-- Schulträger: Stadt oder Gemeinde, der die Schule gehört
-- Pergola: Rankgerüst mit Sitzplatz
-- Gefährdungsbeurteilung: Prüfung, welche Gefahren es gibt
+### Planen
+- der Nutzungsraum: Aus den Nutzungen des Geländes ergeben sich fünf Nutzungsräume; Nischen und Teilräume entstehen durch Geländemodellierung, Bepflanzung, Mauern, Treppen oder Pergolen [[lkb 18–19]] {bild: schulgarten/plan/nutzungsraeume.webp}
+- das Schulgelände: Schüler nutzen es zum Spielen, um miteinander zu reden, um etwas zu tun, um Erfahrungen in der Natur zu machen und um ihre Sinne zu schulen [[lkb 18–19]]
+- die Pergola: Die Begrünung einer Pergola eignet sich als kleiner, überschaubarer Anfang [[lkb 18]]
+- der Schulträger: muss mit dem Gartenbauamt eingebunden werden, wenn das Projekt in die Struktur des Geländes eingreift; er nennt Rahmenbedingungen und Sicherheitsvorgaben [[lkb 18–21]]
+- die Gesamtplanung: Dann wird das ganze Schulgelände betrachtet und eine Gesamtplanung mit fachlicher Unterstützung erstellt [[lkb 18]]
+- die Bestandsaufnahme: Wege, Elemente, Vegetation und bisherige Nutzung erfassen; Grundlage der Beteiligung [[lkb 19–21]]
+- der Pachtvertrag: Bereiche für Nutz- und Zierpflanzen werden z. B. darüber an Klassen oder AGs vergeben [[lkb 19–21]]
+- das Nutzungskonzept: entsteht bei der Nutzung und Pflege [[lkb 19–21]]
+- die Bildung für nachhaltige Entwicklung: Die Bedürfnisse aller Nutzergruppen werden in Einklang gebracht und künftige Entwicklungen vorweggenommen [[lkb 19–21]]
+- das Modell: Schüler, Eltern, Kollegium und Schulleitung formulieren ihre Wünsche, z. B. mit Modellen ihres „Traumschulhofs“ [[lkb 19–21]]
+### Standort
+- der Standort: Für das Pflanzenwachstum zählen Licht, Boden und Wasser [[lkb 20–21]]
+- tiefgründig: Der Boden soll gesund, mindestens spatentief (30 cm) und kaum steinig sein [[lkb 20–21]]
+- die Terrasse: Ein Hang darf nicht zu stark und möglichst nicht nach Norden geneigt sein, eventuell wird terrassiert [[lkb 20–21]]
+- der Wasseranschluss: nahe an den Beeten, im Winter frostsicher abzusperren [[lkb 20–21]]
+- die Zisterne: Alternativ Regenwasser über Regensammler am Fallrohr mit Tonnen oder Zisternen [[lkb 20–21]]
+- barrierefrei: Zugänge und Wege, auf denen mehrere Personen arbeiten können [[lkb 20–21]]
+- das Klassenbeet: Jede Klasse sollte ein eigenes Beet haben, das sie bepflanzt, pflegt und aberntet [[gsm-2022-6 7]]
+### Sicherheit und Öffentlichkeit
+- die Flachwasserzone: Teiche werden an den Ufern gesichert; bei höchstens 1,2 m Wassertiefe reicht sie mindestens 1 m ins Wasser hinein [[lkb 22]]
+- die Gefährdungsbeurteilung: wird regelmäßig durchgeführt [[lkb 22]]
+- die Sicherheitsunterweisung: wird regelmäßig durchgeführt [[lkb 22]]
+- die Ferienbetreuung: Eltern, Senioren oder Nachbarn übernehmen sie [[lkb 189]]
+- die Schülerfirma: Aus der Vermarktung von Produkten kann eine Schülerfirma entstehen [[lkb 189]]
+- das Netzwerk: Lokale, regionale oder landesweite Netzwerke unterstützen sich durch gegenseitige Besuche und gemeinsame Fortbildungen [[lkb 189]]
+- das Hochbeet: die größten Pflanzgefäße (Größe XL); für Menschen im Rollstuhl erreichbar, bringt die Pflanzen in Arbeitshöhe (Grundschulkinder etwa 0,6 m) [[lkb 70–72]]

@@ -62,8 +62,29 @@ Literarisches Lernen ist nicht erst Sache höherer Klassen, sondern beginnt in d
 ![Erstlesebuch](deutsch/erstleseliteratur.svg)
 
 ## Wortschatz
-- Vignettentext: Text, in dem häufige Nomen durch kleine Bilder ersetzt sind [[nefzer15 24]]
-- Mischtext: Vorlesetext mit eingestreuten kurzen Abschnitten zum Selberlesen [[nefzer15 25]]
-- Lesestufe: Einteilung eines Verlags nach Leseschwierigkeit, von Verlag zu Verlag verschieden [[nefzer15 26]]
-- sinnbezogener Flattersatz: Zeilenumbruch nach Sinneinheiten [[nefzer15 28]]
-- Wörterliste: Verzeichnis aller Bildchen und Wörter am Buchende [[nefzer15 29]]
+### Textmodelle und Phasen
+- die Erstleseliteratur: muss didaktischen und literarischen Ansprüchen zugleich genügen und soll Kinder beim Schriftspracherwerb unterstützen [[nefzer15 26]]
+- die Gebrauchsliteratur: abwertende Bezeichnung für Erstleseliteratur; Nefzer dreht das um: Ihre klare Funktion ist es, Kinder beim Schriftspracherwerb zu unterstützen [[nefzer15 26]]
+- das Textmodell: verlagsübergreifend schaut man nach Textmodellen und ordnet sie den Phasen des Lesenlernens zu [[nefzer15 24–25]]
+- die Symbolhaftigkeit: Phase 1: Schrift steht für etwas; Kinder ahmen das Lesen Erwachsener nach [[nefzer15 24–25]]
+- die Buchstabenbindung: Phase 2: Schrift besteht aus festen Zeichen; Wörter wie der eigene Name werden als Ganzes erkannt [[nefzer15 24–25]]
+- der Lautbezug: Phase 3: Buchstaben stehen für Laute; Wörter und Sätze werden über die Buchstaben-Laut-Zuordnung erlesen [[nefzer15 24–25]]
+- die orthografische Regelhaftigkeit: Phase 4: Schrift folgt Regeln; größere Einheiten, Wörter werden automatisch erkannt [[nefzer15 24–25]]
+- der Vignettentext: häufige Nomen sind durch kleine Bilder ersetzt; beim Vorlesen benennt das Kind die Bildchen und „liest“ mit; funktioniert nur beim gemeinsamen Lesen [[nefzer15 24–25]]
+- der Mischtext: Vorleseabschnitte wechseln mit kurzen Erstleseabschnitten aus einzelnen, meist einsilbigen Wörtern [[nefzer15 24–25]]
+- das ABC: Buchstaben werden z. B. mit gereimten Vierzeilern voller Wörter mit demselben Anlaut geübt [[nefzer15 24–25]]
+- die Bildergeschichte: Textmodell für Phase 4 [[nefzer15 24–25]]
+### Auswahl und Analyse
+- die Lesestufe: Was bei einem Verlag „1. Lesestufe“ heißt, ist beim anderen schon „Lesestufe 3“; deshalb stehen oft zusätzlich Klasse oder Alter auf dem Buch [[nefzer15 26]]
+- das Erzähltempus: Präsens ist leichter als Präteritum, weil Zeitsprünge entfallen [[nefzer15 27]]
+- das Muster: ein Muster wird gebildet, wiederholt, abgewandelt oder gesteigert; Reihungen, Reime und Wiederholungen erleichtern das erste Lesen [[nefzer15 27]]
+- das Klischee: wenn eine Figur bewusst gegen gängige Erwartungen gezeichnet wird, entsteht Komik [[nefzer15 27]]
+- das Kompositum: lange oder ungewohnte Komposita sind Stolperstellen; einfache witzige Komposita zeigen, dass Sprache Spaß macht [[nefzer15 27–28]]
+- die Lautmalerei: gehört zu den kreativen Wörtern, die besonders in Phase 3 zeigen, dass Sprache Spaß macht [[nefzer15 28]]
+- die Interjektion: Ausruf, gehört zu den kreativen Wörtern [[nefzer15 28]]
+- der sinnbezogene Flattersatz: Jede Zeile beginnt links und enthält nur, was inhaltlich eng zusammengehört; unterstützt die begrenzte Blickspanne beim Lesen [[nefzer15 28–29]]
+- die Illustration: gliedert die Seite, lockert auf, bestätigt oder korrigiert Leseerwartungen und kann vorausdeuten, Leerstellen füllen und Gefühle verstärken [[nefzer15 29]]
+- die Vignette: Bildchen, das ein Wort ersetzt; sie soll eindeutig sein (Pfeile helfen bei Details) [[nefzer15 29–30]]
+- die Wörterliste: gehört ans Buchende, muss vollständig sein und die Wortform aus dem Text zeigen; alphabetisch geordnet stehen Einzahl und Mehrzahl beieinander [[nefzer15 29–30]]
+- das implizite literarische Lernen: Wer vorliest, fördert es, etwa durch Tempo und Pausen, die Vorstellungen entstehen lassen [[spin06ll 7, 16]]
+

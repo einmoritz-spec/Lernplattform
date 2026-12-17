@@ -124,11 +124,30 @@ Handlungsorientiert wird die Umstellprobe, wenn Kinder mit Wortkarten vor der Kl
 - **Hinweis:** Satzglieder-Wissen ist wichtig für Fremdsprachen und Textschreiben.
 
 ## Wortschatz
-- Satzglied: Teil des Satzes, der beim Umstellen zusammenbleibt
-- Subjekt: Satzgegenstand
-- Prädikat: Satzaussage
-- Umstellprobe: Satzglieder verschieben
-- Objekt: Satzergänzung
+### Satzglieder
+- das Satzglied: Wort oder Wortgruppe, die man umstellen kann, ohne dass sich der Sinn des Satzes verändert [[gsg 84, 85]]
+- die Umstellprobe: Probe, mit der man Satzglieder findet, indem man Wörter und Wortgruppen umstellt [[gsg 85]]
+- das Prädikat: Satzaussage; wichtigster Teil des Satzes, wird immer mit einem Verb gebildet; steht im Aussagesatz an zweiter Stelle [[gsg 86, 88]]
+- das Subjekt: Satzgegenstand; steht im 1. Fall (Nominativ); man fragt nach ihm mit wer oder was [[gsg 90, 91]]
+- das Objekt: Satzergänzung; ergänzt Subjekt und Prädikat und gibt weitere Auskünfte [[gsg 92, 93]]
+- die Ergänzung: Subjekt und Prädikat reichen oft für einen sinnvollen Satz nicht aus; das Prädikat bestimmt, welche und wie viele Objekte nötig sind [[gsg 92]]
+- das Akkusativobjekt: Satzergänzung im 4. Fall; man fragt nach ihm mit wen oder was [[gsg 94, 95]]
+- das Dativobjekt: Satzergänzung im 3. Fall; bezeichnet hauptsächlich Personen; man fragt nach ihm mit wem [[gsg 96, 97]]
+- das Genitivobjekt: Satzergänzung im 2. Fall; wird nur noch selten benutzt; man fragt nach ihm mit wessen [[gsg 98]]
+- die adverbiale Bestimmung: Umstandsbestimmung; ergänzt Angaben über Ort, Zeit, Grund sowie Art und Weise [[gsg 100, 101]]
+### Prädikat genauer
+- die Satzklammer: Bei mehrteiligem Prädikat bleibt ein Teil an zweiter Stelle, der andere rutscht an das Satzende [[gsg 89]]
+- das mehrteilige Prädikat: wird im Perfekt, im Futur, im Passiv, bei Modalverben und bei trennbaren Verben verwendet [[gsg 89]]
+- das Modalverb: Es gibt sechs: müssen, dürfen, können, mögen, sollen, wollen [[gsg 89]]
+- das Verb: Mit einem Verb wird das Prädikat gebildet; es kann eine Handlung, einen Vorgang oder einen Zustand ausdrücken [[gsg 87]]
+### Fragen nach adverbialen Bestimmungen
+- die Ortsangabe: Wo? Woher? Wohin? Wie weit? [[gsg 102]]
+- die Zeitangabe: Wann? Seit wann? Wie oft? Wie lange? [[gsg 103]]
+- die Angabe des Grundes: Warum? Weshalb? [[gsg 101, 104]]
+- die Angabe der Art und Weise: Wie? Auf welche Weise? Woraus? [[gsg 105]]
+### Satzbau
+- das Feldermodell: beschreibt mit den Bildern „Feld“ und „Klammer“, wie Satzglieder und Prädikatsteile angeordnet sind (Feld- und Klammerstruktur) [[gsm-2022-1 26]]
+- die Verbzweitstellung: Im Aussagesatz steht im linken Verbfeld ausschließlich ein Verb [[gsm-2022-1 26]]
 
 ## Bücher und Medien
 - ANTON-App: Satzglieder

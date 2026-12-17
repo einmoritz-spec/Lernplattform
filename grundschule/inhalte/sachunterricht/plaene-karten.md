@@ -98,13 +98,36 @@ Gegenstände auf dem Tisch fotografieren (von oben) und mit Zeichnung vergleiche
 - **Hinweis:** Digitale Karten datenschutzbewusst nutzen.
 
 ## Wortschatz
-- Grundriss: Zeichnung von oben
-- Legende: Erklärung der Kartenzeichen
-- Maßstab: Verhältnis von Karte zu Wirklichkeit
-- Globus: Modell der Erde als Kugel
-- Vogelperspektive: Sicht von oben
-- Himmelsrichtung: Norden, Osten, Süden, Westen
-- Atlas: Kartenbuch
+### Von der Draufsicht zum Plan
+- die Draufsicht: Blick von oben auf die Welt, wie ihn eine Karte zeigt (Vogelperspektive) [[ohne Beleg]]
+- die Vogelperspektive: Sicht von oben [[ohne Beleg]]
+- der Grundriss: Zeichnung von oben, z. B. des Klassenzimmers mit Tischen als Rechtecken [[ohne Beleg]]
+- der Plan: Darstellung z. B. des Schulhofs, der Schule oder des Schulwegs [[ohne Beleg]]
+- der Globus: zeigt die Erde ohne Verzerrung [[ohne Beleg]]
+- die Karte: zeigt die Welt von oben, verkleinert und mit Symbolen [[ohne Beleg]]
+### Bestandteile einer Karte
+- der Titel: gehört zu den Bestandteilen einer Karte [[ohne Beleg]]
+- die Legende: erklärt die Symbole der Karte [[ohne Beleg]]
+- das Kartenzeichen: Symbol, mit dem die Karte die Welt zeigt; die Legende erklärt es [[ohne Beleg]]
+- der Maßstab: Verhältnis von Karte zu Wirklichkeit; 1 : 10 000 bedeutet 1 cm auf der Karte = 100 m in Wirklichkeit [[ohne Beleg]]
+- der Nordpfeil: zeigt, wo Norden ist; Karten sind meist eingenordet (oben = Norden) [[ohne Beleg]]
+- das Gitternetz: Felder (A1, B2) zum Finden von Orten [[ohne Beleg]]
+- die physische Karte: zeigt mit Farben: Grün = Tiefland, Wiese, Wald; Gelb/Braun = Gebirge; Blau = Wasser [[ohne Beleg]]
+### Orientierung
+- der Kompass: Mit Karte und Kompass findet man ein Ziel [[ohne Beleg]]
+- die Himmelsrichtung: wird zum Beschreiben des Wegs genutzt (links, rechts, geradeaus; Himmelsrichtungen) [[ohne Beleg]]
+- der Standort: Ort, an dem man sich befindet; man bestimmt ihn mit der Karte [[gsm-2021-6 27]]
+### Kartenkompetenz
+- das Kartenzeichnen: Karten oder Skizzen selbstständig erstellen [[gsm-2021-6 27–28]]
+- das Kartenlesen: besteht aus Dekodieren und Beschreiben [[gsm-2021-6 27–28]]
+- dekodieren: Legende, Symbole, Maßstab und Titel erfassen und den eigenen Standort bestimmen [[gsm-2021-6 27–28]]
+- die Karteninterpretation: besteht aus Erklären und Beurteilen [[gsm-2021-6 27–28]]
+- das Kartenreflektieren: die Absicht des Kartenherstellers und die Darstellung infrage stellen [[gsm-2021-6 27–28]]
+### Digitale Karten
+- die digitale Karte: Online-Karte, die den eigenen Standort zeigt, Routen berechnet und sich zoomen lässt [[gsm-2021-6 38]]
+- die Navigationsapp: App, die den Standort zeigt und Routen berechnet [[gsm-2021-6 38]]
+- die Standortdaten: sensible Daten; Datenschutz ist zu beachten [[gsm-2021-6 38]]
+- die Geomedienkompetenz: reflexive Kompetenz, die über Anwendungswissen und klassisches Kartenlesen hinausgeht [[gsm-2021-6 38]]
 
 ## Bücher und Medien
 - Diercke- und Westermann-Grundschulatlanten

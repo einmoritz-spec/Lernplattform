@@ -87,13 +87,32 @@ Roter Faden, Zusammenhang, Spannung, **Show, don’t tell** (Gefühle zeigen: �
 - **Hinweis:** Kinder mit Schreibhemmungen zunächst mündlich erzählen lassen oder Diktierfunktion nutzen.
 
 ## Wortschatz
-- Einleitung: Anfang einer Geschichte
-- Höhepunkt: spannendste Stelle
-- Präteritum: Vergangenheitsform zum Erzählen
-- wörtliche Rede: was eine Figur genau sagt
-- Spannungskurve: Verlauf der Spannung in einer Geschichte
-- Redebegleitsatz: Satz, der sagt, wer spricht („sagte Anna“)
-- Perspektive: Blickwinkel des Erzählers
+### Arten und Aufbau
+- die Erlebniserzählung: Erzählung, was wirklich passiert ist [[ohne Beleg]]
+- die Fantasiegeschichte: eine der Erzählarten, die Kinder schreiben; Ich-Erzählungen und Fantasiegeschichten erlauben unterschiedliche Perspektiven [[ohne Beleg]]
+- die Bildergeschichte: Geschichte zu einer Bildfolge schreiben [[zbt 3–18]]
+- die Reizwortgeschichte: Geschichte mit drei vorgegebenen Wörtern [[ohne Beleg]]
+- die Einleitung: Kopf der Geschichtenmaus: Wer? Wo? Was? Wie? Wann? Warum? [[sks 79]]
+- der Hauptteil: Rumpf der Geschichtenmaus: Problem, Plan, Lösungsversuch, Ergebnis [[sks 79]]
+- der Höhepunkt: Stelle, bis zu der sich die Ereignisse steigern (Problem, Spannung) [[ohne Beleg]]
+- der Schluss: Schwanz der Geschichtenmaus: Zusammenfassung, Gefühle und Gedanken, Moral [[sks 79]]
+- die Spannungskurve: zeigt, wie die Spannung steigt und nach dem Höhepunkt wieder fällt [[ohne Beleg]]
+- der rote Faden: beim Erzählen der Reihe nach beachten [[zbt 3–18]]
+### Sprachliche Mittel
+- das Verb: treffende Verben (flüstern, brüllen, schleichen, stürmen statt sagen, gehen) machen lebendig [[ohne Beleg]]
+- das Adjektiv: Wiewort [[gsg 136]]
+- die wörtliche Rede: macht die Erzählung zusammen mit Gefühlen lebendig [[ohne Beleg]]
+- der Vergleich: macht die Erzählung lebendig [[ohne Beleg]]
+- der Satzanfang: abwechslungsreich (Zuerst, Dann, Danach, Nun, Später, Endlich, Schließlich, Zum Schluss, Jetzt, Plötzlich) [[zbt 3–18]]
+- das Präteritum: 1. Vergangenheitsform des Verbs; Erzählt wird meist im Präteritum („Er ging, sie sah“) [[gsg 139]]
+- Show, don’t tell: Gefühle zeigen: „Ihre Knie zitterten.“ statt „Sie hatte Angst.“ [[ohne Beleg]]
+### Narrative Muster
+- das narrative Muster: Kinder probieren Muster aus ihrem Geschichtenfundus beim Schreiben aus; sie betreffen Inhalte, Strukturen und Sprachformen [[gd-83 8–9]]
+- der Geschichtenfundus: erweitert sich, wenn Kinder viele Geschichten hören, lesen und sehen (auch Filme und Spiele) [[gd-83 8–9]]
+- die Figurenkonstellation: Inhalt narrativer Muster, z. B. der Gute und der Böse, die Arme und die Reiche [[gd-83 8–9]]
+- der Schreibanlass: Bildergeschichten, Reizwörter, Geschichtenwürfel, Erlebnisse, Fortsetzungen, Märchenabwandlungen, Geschichten mit vorgegebenem Anfang [[ohne Beleg]]
+- der Wortspeicher: unterstützt gemeinsam mit Schreibkonferenzen die Schreibanlässe [[ohne Beleg]]
+- die Schreibkonferenz: unterstützt gemeinsam mit Wortspeichern die Schreibanlässe [[ohne Beleg]]
 
 ## Bücher und Medien
 - *Das Sams* (Paul Maar) – Fantasie als Schreibanlass

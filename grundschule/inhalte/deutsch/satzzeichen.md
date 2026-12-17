@@ -72,12 +72,24 @@ Lies deinen Text nach dem Schreiben noch einmal genau durch. Fehlt ein Buchstabe
 - **Hinweis:** Wörtliche Rede im Alltag (Bücher) entdecken.
 
 ## Wortschatz
-- Satzzeichen: Zeichen, die Sätze gliedern
-- wörtliche Rede: genau, was jemand sagt
-- Begleitsatz: Satz, der sagt, wer spricht
-- Redezeichen: Anführungszeichen „ “
-- Satzschlusszeichen: Zeichen am Satzende
-- Aufzählung: Mehrere Dinge nebeneinander
+### Satzzeichen
+- das Satzzeichen: gliedert Texte; zeigt, wo ein Satz endet, welche Satzart vorliegt und wann jemand spricht [[hgr 10]]
+- das wortübergreifende Prinzip: Satzzeichen dienen dazu, dass man die Struktur von Sätzen schnell erfassen kann [[hgr 10]]
+- das Satzschlusszeichen: Zeichen am Satzende; jede Satzart hat ihr eigenes [[gsg 106]]
+- der Punkt: Zeichen am Ende des Aussagesatzes; die Stimme senkt sich [[gsg 106, 107]]
+- das Fragezeichen: Zeichen am Ende des Fragesatzes; die Stimme hebt sich [[gsg 108, 109]]
+- das Ausrufezeichen: Zeichen am Ende des Ausrufesatzes; steht auch am Ende eines Aufforderungssatzes, wenn man etwas sehr bestimmt ausdrücken will [[gsg 112, 113]]
+### Komma
+- das Komma: trennt gleichrangige Glieder einer Aufzählung, Haupt- und Nebensatz sowie verbundene Hauptsätze [[rdrreg 115–116]]
+- die Aufzählung: gleichrangige Glieder (Frühling, Sommer, Herbst, Winter); vor und oder oder steht kein Komma [[rdrreg 115–116]]
+- das Bindewort: Konjunktion; verbindet Hauptsätze (und, oder – dann entfällt das Komma) oder schließt einen Nebensatz an [[gsg 114–116, 119]]
+- der Nebensatz: wird mit einem Bindewort an den Hauptsatz angeschlossen und durch Komma abgetrennt [[gsg 114–116, 119]]
+### Wörtliche Rede
+- die wörtliche Rede: das Gesprochene, das durch Redezeichen eingeschlossen wird [[rdrreg 136, 148–149]]
+- das Redezeichen: Anführungszeichen; schließt das Gesprochene ein; im Deutschen beginnt es unten („) und endet oben (“) [[rdrreg 136, 148–149]]
+- der Begleitsatz: Satz, der sagt, wer spricht; er kann vorne, hinten oder in der Mitte stehen [[rdrreg 136, 148–149]]
+- der Redebegleitsatz: hilft zu unterscheiden, wer spricht, wenn mehrere Figuren miteinander reden [[gd-82 27]]
+- der Doppelpunkt: steht, wenn der Begleitsatz vorne steht (Lea fragt: „Kommst du mit?“) [[rdrreg 136, 148–149]]
 
 ## Bücher und Medien
 - Comics (z. B. *Tim und Struppi*) als Material zum Umschreiben

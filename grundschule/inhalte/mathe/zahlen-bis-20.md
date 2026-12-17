@@ -144,16 +144,49 @@ Das Kind ist in der Lage, …
 - **Zahlraum anpassen:** Bei den Standortbestimmungen sollte darauf geachtet werden, dass der Zahlraum für die Lernenden angemessen ist; ggf. sollte nur im Zahlraum bis 10 gezählt werden. [[pkazlh 1]]
 
 ## Wortschatz
-- Anzahl: wie viele Dinge es sind
-- Ziffer: Zeichen von 0 bis 9, aus denen Zahlen bestehen
-- Vorgänger: die Zahl direkt davor
-- Nachfolger: die Zahl direkt danach
-- Zwanzigerfeld: Feld mit 2 Reihen zu je 10 Plätzen, gegliedert in Fünfer
-- größer, kleiner, gleich: Vergleich von Zahlen oder Mengen
-- Zahlenstrahl: Zahlen auf einer Linie angeordnet
-- Fünferstreifen: Streifen mit fünf Punkten zur Mengenerfassung
-- zählen: Zahlen der Reihe nach nennen
-- Zahlwort: Zahl in Worten (zum Beispiel „sieben“)
+### Zahlen und Zahlaspekte
+- die Zahl: wird kardinal (als Anzahl bzw. Menge) und ordinal (als Position in einer Reihe) erfasst [[pkabk 5]]
+- die Ziffer: Zeichen, aus dem Zahlen geschrieben werden; beim Zählenlernen werden Ziffern als Formen mit dem Zahlwort verbunden [[gallin12 10–11]]
+- die Anzahl: wie viele Dinge es sind; Zahlen werden als Anzahlen erfasst (Kardinalzahlaspekt) [[pkarsv 18]]
+- das Zahlwort: gesprochene Zahl; die Zahlwörter von 1 bis 12 sind ein- oder zweisilbige Eigennamen [[gsm-2024-4 23]]
+- die Zahlwortreihe: die Reihe der Zahlwörter; sie sicher aufsagen zu können ist zentral für das ordinale Zahlverständnis [[pkarsv 18]]
+- der Kardinalzahlaspekt: Zahlen als Anzahlen bzw. Mengen; Frage „Wie viele?“ [[pkarsv 18]]
+- der Ordinalzahlaspekt: Zahlen bilden eine Reihe, jede Zahl hat eine Position; Frage „Die nächste Zahl?“ (Zählzahl) bzw. „Das wievielte?“ (Ordnungszahl) [[pkarsv 18]]
+- die Zählzahl: Zahl als Position in der Zahlwortreihe (1, 2, 3, …) [[pkarsv 18]]
+- die Ordnungszahl: Zahl, die die Position angibt; Frage „Das wievielte?“ [[pkarsv 18]]
+- der Maßzahlaspekt: Zahl als Maß; Frage „Wie groß/schwer?“ [[pkarsv 18]]
+- der Operatorzahlaspekt: Zahl als Vielfaches; Frage „Das wievielfache?“ [[pkarsv 18]]
+- der Codierungszahlaspekt: Zahl als Nummer; Frage „Welche Nummer?“ [[pkarsv 18]]
+- der Rechenzahlaspekt: Zahl im Rechenausdruck; Frage „Welches Ergebnis?“ [[pkarsv 18]]
+### Zählen
+- abzählen: beim Abzählen einer Menge darf kein Element doppelt gezählt und keines ausgelassen werden [[pkazlh 1]]
+- rhythmisch zählen: am Anfang des Zählenlernens; synchrones Zeigen beim Aufsagen muss eigens gelernt werden [[gallin12 10–11]]
+- die Eins-zu-Eins-Zuordnung: jedem Element wird genau ein Zahlwort zugeordnet [[pkazlh 1]]
+- vorwärts zählen: in 1er-Schritten von eins an oder von einer beliebigen Zahl aus weiterzählen [[pkazlh 1]]
+- rückwärts zählen: von einer beliebigen Zahl aus zurückzählen [[pkazlh 1]]
+### Anzahlen erfassen und darstellen
+- die Simultanerfassung: Anzahlen auf einen Blick erkennen; bei Schulanfängern meist bis 4 oder 5 [[pkarsv 22]]
+- quasi-simultan: Anzahl einer größeren Menge ohne Abzählen bestimmen, indem man sie in Untergruppen unterteilt und gedanklich zusammensetzt [[pkarsv 22]]
+- der Blitzblick: schnelle, nicht-zählende Anzahlbestimmung; dazu braucht man ein kardinales Zahlverständnis und ein Teil-Ganzes-Verständnis [[gsm-2024-4 11]]
+- die Fünferstruktur: Gliederung in Fünfer, die das schnelle Sehen von Anzahlen erleichtert [[pkarsv 22]]
+- das Zwanzigerfeld: flächige Darstellung im 20er-Raum, in die Einzelplättchen, Fünfer- oder Zehnerstreifen hineingelegt werden; es sollte nicht durchnummeriert sein {bild: mathe/zwanzigerfeld.svg} [[pkabk 5]]
+- das Zehnerfeld: flächige Darstellung für die kardinale Gesamtmenge; es sollte nicht durchnummeriert sein [[pkabk 5]]
+- der Fünferstreifen: Streifen, der in das Zwanzigerfeld gelegt wird [[pkabk 5]]
+- die Zwanzigerkette: lineare Darstellung im 20er-Raum (wie die Plättchenreihe) mit klar erkennbarer Fünfer- bzw. Zehnerstruktur [[pkabk 5]]
+- der Zahlenstrahl: lineare Darstellung der Zahlenreihe [[pkarsv 18]]
+- das Punktefeld: flächige Darstellung einer Zahl als Anzahl [[pkarsv 18]]
+- die Darstellung: Zahlen werden durch Handlungen, Bilder, gesprochene oder geschriebene Sprache und Mathesprache (Symbole) dargestellt [[pkarsv 20]]
+### Vergleichen und Ordnen
+- die Differenzmenge: Unterschied beim Vergleich zweier Anzahlen [[pkazvh 1]]
+- vergleichen: Abzählen beider Mengen, Eins-zu-Eins-Zuordnung oder Nutzen von Strukturen; „Um wie viel mehr bzw. weniger?“ [[pkazvh 1]]
+- ordnen: die „Ranghöhe“ innerhalb der Zahlwortreihe vergleichen; Frage „Der/Die/Das wievielte …?“ [[pkazoh 1]]
+### Zahlbeziehungen
+- der Vorgänger: die Zahl 8 ist der Vorgänger der 9 [[pkarsv 22]]
+- der Nachfolger: die Zahl 8 ist der Nachfolger der 7 [[pkarsv 22]]
+- das Doppelte: die Zahl 8 ist das Doppelte der 4 [[pkarsv 22]]
+- die Hälfte: die Zahl 8 ist die Hälfte von 16 [[pkarsv 22]]
+- die gerade Zahl: Zahl, die sich halbieren lässt; paarweise in zwei Säulen angeordnete Steckwürfel ergeben nach dem Halbieren zwei gleich große Säulen (Doppelsäule) [[gm-75 12–13]]
+- die ungerade Zahl: Zahl, bei der nach dem Halbieren zwei unterschiedlich große Säulen entstehen, eine Säule ist um einen Steckwürfel größer [[gm-75 12–13]]
 
 ## Bücher und Medien
 - PIKAS-Unterrichtsseiten zum Zahlraum bis 20 – Zählen (pikas.dzlm.de/node/1628), Zahlen darstellen (node/1539), Zahlen schnell sehen (node/1540), Zahlen vergleichen und ordnen (node/1545)

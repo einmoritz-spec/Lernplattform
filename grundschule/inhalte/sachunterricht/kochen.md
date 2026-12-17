@@ -144,13 +144,27 @@ gruppe: Aufstriche und Dips
 - **Fordern:** Mengen umrechnen, eigenes Rezept auf der Blankovorlage schreiben [[mat mfj:40]], Büfett planen.
 
 ## Wortschatz
-- Krallengriff: Hand formt eine Kralle und hält das Gemüse beim Schneiden
-- Chefkochprobe: mit zwei Löffeln hygienisch abschmecken
-- Sparschäler: Schäler für Obst und Gemüse
-- Abtropfsieb: Sieb zum Abtropfen von gewaschenem Obst und Gemüse
-- Abfallschüssel: Schüssel für Schalen und Reste beim Zubereiten
-- Prise: so viel, wie zwischen Daumen und Zeigefinger passt
-- Messbecher: Becher mit Skala zum Abmessen von Flüssigkeiten
+### Hygiene und Sicherheit
+- der Ernährungsführerschein: Darin lernen Kinder den Umgang mit frischen Lebensmitteln und Küchengeräten, nehmen Lebensmittel mit allen Sinnen wahr und stärken ihre Teamfähigkeit [[fdk 2]]
+- die Selbsteinschätzung: „Was kannst du?“ – zu Beginn und am Ende ausfüllen [[fdk 3]]
+- der Startklar-Check: Vor dem Zubereiten prüfen: gesund? Ringe, Uhr, Armbänder abgelegt? Lange Haare zusammengebunden? Saubere Hände? Saubere Schürze? [[fdk 9]]
+- Hände waschen: Uhr und Schmuck ablegen, Ärmel hochkrempeln, einseifen, Handflächen, Handrücken, Fingernägel, Zwischenräume und Unterarme reinigen, abspülen, abtrocknen [[fdk 10]]
+- die Chefkochprobe: Mit einem großen Löffel aus der Schüssel nehmen, etwas davon auf einen kleinen Löffel geben und nur den kleinen Löffel in den Mund stecken [[mfj 13, 46]]
+- das Aufräumen: Abfall weg, Arbeitsplatz sauber, Geschirr gespült, Lappen ausgewaschen [[mat fdk:3]]
+- der Krallengriff: Die haltende Hand bildet eine Kralle, das Messer schneidet vor den Fingerknöcheln [[sas 13]]
+- das Enzym: Kiwi, Ananas und Papaya enthalten Enzyme, die Milchproteine spalten; die Speise schmeckt dann bitter [[mfj 35]]
+### Messen und wiegen
+- die Küchenwaage: Damit wiegt man Lebensmittel [[fdk 17]]
+- der Messbecher: Damit misst man nach, wie viel in Becher, Trinkflasche und Glas passt [[fdk 17]]
+- der Esslöffel: Abkürzung EL; auf einen Esslöffel passen etwa 10 g [[fdk 14, 17]]
+- die Prise: Das, was zwischen Daumen und Zeigefinger passt [[fdk 14, 17]]
+- das Pfund: 1 Pfund = 500 g [[fdk 14, 17]]
+- der Spickzettel: Kater Cooks Umrechnungen: 1 l = 1000 ml, 1 kg = 1000 g, 1 Pfund = 500 g [[fdk 14, 17]]
+### Essen und Tischdecken
+- das Büfett: Zum Abschluss kann man eines aufbauen [[fdk 3]]
+- die Tischmanieren: Kater Cooks Regeln: zum Beispiel warten, bis alle sich bedient haben, nicht mit vollem Mund sprechen, nicht über den Tisch greifen [[fdk 25]]
+- das Besteck: Beim Tischdecken liegt das Messer rechts, die Gabel links [[fdk 26]]
+- die Vorgangsbeschreibung: Die Kinder schreiben sie aus einem Rezept-Tutorial, das jeden Arbeitsschritt eindeutig zeigt [[gsm-2021-6 58]]
 
 ## Bücher und Medien
 - BZfE: *Fit für die Küche* (Schülerheft) und *Der Ernährungsführerschein* (Lehrkräfte-Material, Artikel-Nr. 3941; liegt hier nicht vor) – siehe Literatur

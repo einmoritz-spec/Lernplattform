@@ -72,9 +72,28 @@ Am Kranmodell schrittweise Lasten anhängen: Ab wann kippt es ohne, ab wann mit 
 - **Fordern:** schwenkbarer Kran mit Laufkatze, Flaschenzug, Motor als Antrieb (→ Motor und Getriebe).
 
 ## Wortschatz
-- Fördermittel: Gerät zum Heben und Befördern
-- Rolle: Rad mit Rille für ein Seil
-- Seilwinde: Trommel mit Kurbel zum Aufwickeln
-- Sperrrad, Sperrklinke: verhindern das Zurückdrehen
-- Ausleger: langer Arm des Krans
-- Gegengewicht: Gewicht gegen das Kippen
+### Fördermittel, Rolle und Winde
+- das Fördermittel: hebt, senkt, schwenkt oder befördert Lasten und Personen in einem begrenzten Bereich, z. B. Kran, Seilwinde, Bauaufzug, Aufzug, Seilbahn [[ohne Beleg]]
+- die Rolle: Rad mit einer Rille, in der ein Seil läuft [[ohne Beleg]]
+- die feste Rolle: auch Umlenkrolle; ändert die Richtung der Kraft, die Kraft bleibt gleich groß [[ohne Beleg]]
+- die lose Rolle: wird mit festen Rollen zum Flaschenzug kombiniert [[ohne Beleg]]
+- der Flaschenzug: feste und lose Rollen zusammen; man braucht weniger Kraft, muss aber mehr Seil ziehen [[ohne Beleg]]
+- die Seilwinde: besteht aus Trommel und Kurbel; dreht man die Kurbel, wickelt sich das Seil auf [[ohne Beleg]]
+- die Trommel: auch Walze; darauf wickelt sich das Seil auf [[ohne Beleg]]
+- die Kurbel: je länger sie ist, desto leichter lässt sie sich drehen [[ohne Beleg]]
+- das Seil: muss in der Rille geführt und gespannt sein, damit es nicht herausspringt [[ohne Beleg]]
+### Sperrvorrichtung
+- die Sperrvorrichtung: verhindert, dass die Last wieder herunterfällt, wenn man die Kurbel loslässt [[ohne Beleg]]
+- das Sperrrad: Zahnrad mit schrägen Zähnen auf der Trommelachse [[ohne Beleg]]
+- die Sperrklinke: greift in die Zähne des Sperrrads; in Hubrichtung rutscht sie darüber, in Gegenrichtung blockiert sie [[ohne Beleg]]
+### Der Kran
+- der Kran: Fördermittel mit Unterbau, Turm, Ausleger, Gegengewicht, Drehkranz, Laufkatze, Seil, Rolle, Haken und Winde [[ohne Beleg]]
+- der Unterbau: auch Fundament; steht fest und trägt alles [[ohne Beleg]]
+- der Turm: bringt den Ausleger in die Höhe; Streben machen ihn stabil [[ohne Beleg]]
+- der Ausleger: ragt weit hinaus; an ihm hängt die Last [[ohne Beleg]]
+- das Gegengewicht: verhindert, dass der Kran zur Lastseite kippt [[ohne Beleg]]
+- der Drehkranz: lässt den Ausleger schwenken [[ohne Beleg]]
+- die Laufkatze: fährt am Ausleger hin und her [[ohne Beleg]]
+- der Haken: hebt mit Seil und Rolle die Last [[ohne Beleg]]
+- die Strebe: macht den Turm stabil [[ohne Beleg]]
+- das Tretrad: großes Rad, in dem Menschen die Kräne der Römer antrieben [[ohne Beleg]]

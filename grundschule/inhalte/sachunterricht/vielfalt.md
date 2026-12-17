@@ -78,12 +78,29 @@ Feste und Bräuche in unterschiedlichen Religionen (Weihnachten, Ramadan, Chanuk
 - **Hinweis:** Keine Kinder als Vertreter einer Gruppe befragen; Freiwilligkeit.
 
 ## Wortschatz
-- Respekt: andere achten
-- Vorurteil: Urteil ohne genaues Hinsehen
-- Mobbing: wiederholtes Ärgern und Ausgrenzen
-- Zivilcourage: Mut, anderen zu helfen
-- Vielfalt: Verschiedenheit
-- Inklusion: Alle gehören dazu
+### Verschieden und gleichberechtigt
+- die Vielfalt: Menschen sind verschieden (Aussehen, Sprache, Herkunft, Religion, Familienform, Fähigkeiten, Interessen); Vielfalt wird als Normalität und Bereicherung erlebt [[ohne Beleg]]
+- die Würde: Alle Menschen haben die gleiche Würde und die gleichen Rechte (Grundgesetz Artikel 1 und 3) [[ohne Beleg]]
+- die Familienform: Es gibt viele: Eltern mit Kindern, Alleinerziehende, Patchwork, Regenbogenfamilien, Großeltern, Pflegefamilien [[ohne Beleg]]
+- die Patchworkfamilie: eine Familienform [[ohne Beleg]]
+- die Regenbogenfamilie: eine Familienform [[ohne Beleg]]
+- die Pflegefamilie: eine Familienform [[ohne Beleg]]
+- die Geschlechtsidentität: Vielfalt von Geschlechtsidentitäten (weiblich, männlich, trans, inter, nicht-binär) [[gs-101 10–15]]
+### Vorurteile und Ausgrenzung
+- das Vorurteil: vorschnelles, festes Urteil über Menschen ohne Prüfung, nur weil sie zu einer Gruppe gehören [[ohne Beleg]]
+- das Stereotyp: vereinfachende Aussage über eine Gruppe, z. B. „Mädchen mögen Rosa“ [[ohne Beleg]]
+- hinterfragen: Aussagen prüfen und Einzelne nicht pauschal beurteilen [[ohne Beleg]]
+- das Mobbing: wiederholtes, absichtliches Ausgrenzen, Schikanieren oder Verletzen einer Person durch eine oder mehrere andere [[ohne Beleg]]
+- die Diskriminierung: Benachteiligung von Menschen; Formen sind z. B. Rassismus und Antisemitismus [[ohne Beleg]]
+- der Rassismus: Form von Diskriminierung [[ohne Beleg]]
+- der Antisemitismus: Form von Diskriminierung [[ohne Beleg]]
+- die Zivilcourage: hinschauen, Hilfe holen und Betroffene unterstützen [[ohne Beleg]]
+### Inklusion und Kulturen
+- die Inklusion: Alle gehören dazu und lernen gemeinsam, mit und ohne Behinderung [[ohne Beleg]]
+- die Barrierefreiheit: Barrieren abbauen ist Aufgabe aller [[ohne Beleg]]
+- die Behinderung: ist keine Krankheit [[ohne Beleg]]
+- die Religion: Feste und Bräuche in unterschiedlichen Religionen, z. B. Weihnachten, Ramadan, Chanukka, Diwali [[ohne Beleg]]
+- das Fest: z. B. Weihnachten, Ramadan, Chanukka, Diwali, Neujahr [[ohne Beleg]]
 
 ## Bücher und Medien
 - *Irgendwie Anders* (Kathryn Cave, Chris Riddell)

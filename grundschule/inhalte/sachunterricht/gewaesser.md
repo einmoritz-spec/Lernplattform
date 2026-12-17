@@ -320,20 +320,58 @@ Kleintiere im Bach mit Kescher fangen und als **Zeigerarten** einordnen: Wer leb
 - **Sicherheit:** Nur mit Aufsicht; ins Wasser nur mit Stiefeln an seichten Stellen ohne starke Strömung. [[tpw 46–48]]
 
 ## Wortschatz
-- Gewässer: Wasser in der Natur, zum Beispiel Bach, Teich, See oder Meer
-- stehendes Gewässer: Wasser ohne Strömung
-- fließendes Gewässer: Wasser, das in eine Richtung strömt
-- Grundwasser: Wasser im Boden
-- Süßwasser: Wasser mit sehr wenig Salz
-- Plankton: winzige Lebewesen, die im Wasser schweben
-- Kaulquappe: Junge Frösche mit Schwanz
-- Laich: Eier von Fröschen und Fischen
-- Metamorphose: Verwandlung
-- Strömung: Fließbewegung des Wassers
-- Renaturierung: Wiederherstellen eines natürlichen Gewässers
-- Aue: Land am Fluss, das bei Hochwasser überflutet wird
-- Aquakultur: Zucht von Fischen, Muscheln oder Krebsen
-- Laichen: Eier ablegen (bei Fischen und Amphibien)
+### Arten von Gewässern
+- das Gewässer: Oberflächengewässer sind zum Beispiel Bäche, Flüsse, Ströme, Tümpel, Weiher, Teiche und Seen [[tpw 5–6]]
+- das Fließgewässer: Gewässer, das Wasser transportiert; das Wasser bleibt nur kurz an einer Stelle und wird ständig durchmischt [[tpw 10]]
+- das stehende Gewässer: Gewässer, das Wasser speichert; es wird über Zu- und Abflüsse erneuert, das dauert aber viel länger [[tpw 10]]
+- das Binnengewässer: meist Süßwasser mit sehr wenig Salz; daneben gibt es Lebensräume im Meer [[tpw 10]]
+- das Süßwasser: Wasser mit sehr wenig Salz; nur etwa 2,5 % der Wasservorräte der Erde [[tpw 5–6]]
+- das Salzwasser: Wasser des Meeres, das andere Anforderungen an Lebewesen stellt als Süßwasser [[tpw 34]]
+- das Grundwasser: unterirdisches Gewässer; rund 1,7 % aller Wasservorräte [[tpw 5–6]]
+- das Meer: Lebensraum, in dem der hohe Salzgehalt das Leben prägt [[tpw 10]]
+- der Gebirgsbach: kälter, nährstoffärmer und sauerstoffreicher als ein Weiher [[tpw 6]]
+- der Tümpel: stehendes Gewässer, das zeitweise austrocknet [[gwf 70]]
+- der Weiher: natürlich entstandenes stehendes Gewässer ohne Tiefenzone [[tpw 16]]
+- der Teich: vom Menschen künstlich gemachtes stehendes Gewässer ohne Tiefenzone, zum Beispiel Fisch-, Löschwasser- und Gartenteich [[tpw 16]]
+- der See: stehendes Gewässer mit einer Tiefen- oder Freiwasserzone [[tpw 16]]
+- der Stausee: vom Menschen angelegtes stehendes Gewässer [[gwf 70]]
+- das Moor: Übergang zwischen Gewässer und Land (Verlandung) [[tpw 10]]
+### Fließgewässer von der Quelle zur Mündung
+- der Oberlauf: Quelle und Bach; das Wasser ist schnell, kühl (meist unter 15 °C), sauerstoffreich und nährstoffarm [[gwf 48–49]]
+- der Mittellauf: Die Strömung lässt nach, Kies und Sand lagern sich ab [[gwf 48–49]]
+- der Unterlauf: Das Wasser ist träge, im Sommer über 20 °C und sauerstoffärmer [[gwf 48–49]]
+- die Mündung: Das Gewässer ist breit, trüb und manchmal leicht salzig [[gwf 48–49]]
+- die Strömung: bewegt das Wasser im Fließgewässer; Tiere und Pflanzen brauchen Anpassungen, sonst werden sie fortgespült [[tpw 10]]
+### Zonen eines Sees
+- die Uferregion: Dort leben die meisten Tiere und Pflanzen; sie reicht so weit, wie Licht auf den Boden fällt [[gwf 72–73]]
+- die Freiwasserzone: lichtdurchflutet, reich an Plankton und Sauerstoff und Heimat vieler Fische [[gwf 72–73]]
+- die Tiefenzone: dunkel und sauerstoffarm [[gwf 72–73]]
+- das Plankton: schwebende Kleinstlebewesen im freien Wasser stehender Gewässer [[tpw 10]]
+- das Zooplankton: wird von kleinen Fischen wie Brachse und Rotauge gefressen [[gwf 83]]
+### Lebensbedingungen im Wasser
+- die Temperatur: Kaltes Wasser enthält mehr Sauerstoff als warmes [[tpw 6]]
+- der Sauerstoff: Fische nehmen ihn mit den Kiemen aus dem Wasser; Wasserpflanzen geben ihn im Licht ab [[tpw 9]]
+- die Kieme: Organ, mit dem Fische Sauerstoff aus dem Wasser nehmen [[tpw 9]]
+- der Nährstoff: Zu viele Nährstoffe lassen Pflanzen und Algen stark wachsen; beim Abbau verbrauchen Bakterien und Pilze Sauerstoff [[tpw 9–10]]
+- die Oberflächenspannung: „Haut“ des Wassers, die Wasserläufer und Wasserlinsen trägt [[tpw 7–8]]
+- die Zeigerart: Tier, das anzeigt, wie sauber ein Gewässer ist, zum Beispiel Steinfliegenlarven [[tpw 33]]
+- die Gewässergüte: gibt an, wie sauber ein Gewässer ist; Tiere zeigen sie an [[tpw 33]]
+### Gewässerschutz
+- der Gewässerschutz: Süßwasser-Lebensräume sind durch Staudämme, Wasserentnahme und Verschmutzung bedroht [[gsm-2026-3 24]]
+- die Aue: Land am Fluss, das bei Hochwasser Wasser aufnimmt und Lebensraum für über 12.000 Arten ist [[gwf 61]]
+- die Staustufe: Staustufen versperren Wanderfischen den Weg [[gwf 65]]
+- die Fischtreppe: hilft Wanderfischen über Staustufen [[gwf 65]]
+- der Wanderfisch: Fisch, der zum Laichen wandert; Lachse schlüpfen im Fluss, wandern ins Meer und kehren zum Laichen an ihren Geburtsort zurück [[gwf 65]]
+- der Krötenzaun: schützt wandernde Kröten an Straßen [[gwf 89]]
+- der Amphibientunnel: hilft an Straßen den wandernden Amphibien [[gwf 89]]
+- die Rote Liste: beurteilt seit 1966 den Gefährdungsstatus von Arten und zeigt, welche Arten besonderen Schutz brauchen [[gsm-2026-3 24]]
+- die Aquakultur: Zucht in Teichen; die meisten Süßwasserfische aus Deutschland stammen von dort [[gwf 81]]
+- der Fischereischein: Erlaubnis zum Angeln, meist nach einer Prüfung [[gwf 59]]
+### Entwicklung des Frosches
+- der Laich: Eier im Wasser [[gwf 89]]
+- die Kaulquappe: Entwicklungsstufe des Frosches mit Kiemen und Schwanz [[gwf 89]]
+- der Jungfrosch: Entwicklungsstufe des Frosches mit Lungenatmung [[gwf 89]]
+- die Amphibie: verbringt die erste Lebensphase im Wasser; im Frühjahr wandern die Erwachsenen zu ihren Laichgewässern [[gwf 89]]
 
 ## Bücher und Medien
 - BMLEH: *Entdecke das Wasser – Die kleine Gewässerfibel* (kostenlos)

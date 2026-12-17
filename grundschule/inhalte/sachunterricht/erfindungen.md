@@ -83,10 +83,28 @@ Buchstaben spiegelverkehrt in Kartoffeln schnitzen und drucken – wie Gutenberg
 - **Hinweis:** Erfindungen auch aus anderen Kulturen (Schießpulver, Papier, Kompass aus China) beachten.
 
 ## Wortschatz
-- Erfindung: etwas Neues, das sich jemand ausgedacht hat
-- Jahrhundert: 100 Jahre
-- Zeitleiste: Linie mit Ereignissen in zeitlicher Reihenfolge
-- Industrie: Herstellung von Waren in Fabriken
+### Erfinden und Erfindungen
+- die Erfindung: verändert, wie Menschen leben, arbeiten, reisen und kommunizieren; sie erleichtert Arbeit und Alltag [[ohne Beleg]]
+- der Erfinder: Person, die etwas Neues erfindet; oft sind viele beteiligt [[ohne Beleg]]
+- das Rad: Erfindung vor über 5 000 Jahren (ca. 3500 v. Chr.) für den Transport [[ohne Beleg]]
+- der Buchdruck: Druck mit beweglichen Lettern (Gutenberg, Mainz, um 1450); Bücher wurden günstiger und Wissen verbreitete sich [[ohne Beleg]]
+- die Dampfmaschine: Erfindung von James Watt für Industrie und Eisenbahn [[ohne Beleg]]
+- die Laufmaschine: Erfindung von Karl Drais (1817), Vorläufer des Fahrrads [[ohne Beleg]]
+- das Telefon: ermöglicht Gespräche über Entfernung [[ohne Beleg]]
+- die Glühlampe: Licht ohne Feuer [[ohne Beleg]]
+- das Auto: Erfindung von Carl Benz (1886) für Mobilität [[ohne Beleg]]
+- der Computer: Konrad Zuse baute 1941 die Z3 [[ohne Beleg]]
+- das Internet: entstand Ende des 20. Jahrhunderts [[ohne Beleg]]
+- die Industrie: Herstellung von Waren in Fabriken [[ohne Beleg]]
+- die Folge: Vor- und Nachteile einer Erfindung, z. B. macht das Auto mobil, verursacht aber Abgase und Unfälle [[ohne Beleg]]
+### Zeit einordnen
+- die Zeitleiste: Linie, auf der Kinder Erfindungen einordnen [[ohne Beleg]]
+- der Zeitstrahl: Linie, an der Kinder historische Zeiträume einordnen [[ohne Beleg]]
+- das Jahrzehnt: 10 Jahre [[ohne Beleg]]
+- das Jahrhundert: 100 Jahre; das 20. Jahrhundert umfasst die Jahre 1901–2000 [[ohne Beleg]]
+- das Jahrtausend: 1 000 Jahre [[ohne Beleg]]
+- v. Chr.: vor Christi Geburt [[ohne Beleg]]
+- n. Chr.: nach Christi Geburt [[ohne Beleg]]
 
 ## Bücher und Medien
 - *Was ist was – Erfindungen* (Tessloff)

@@ -86,11 +86,32 @@ Pflaster, Mullbinde, Dreiecktuch, Verbandschere, Handschuhe, Rettungsdecke anseh
 - **Hinweis:** Kinder nicht überfordern; Ziel: Hilfe holen, nicht medizinisch behandeln.
 
 ## Wortschatz
-- Notruf: Anruf bei Rettungsdienst
-- Leitstelle: dort kommt der Notruf an
-- stabile Seitenlage: sichere Lage für Bewusstlose
-- Ersthelfer: Person, die zuerst hilft
-- Verband: Schutz einer Wunde
+### Hilfe holen
+- die Erste Hilfe: Hilfe bei Notfällen; Kinder können Notfälle erkennen, Ruhe bewahren, Erwachsene rufen, trösten und kleine Wunden versorgen [[ohne Beleg]]
+- der Notfall: Situation, in der Hilfe nötig ist [[ohne Beleg]]
+- der Notruf: Anruf bei Feuerwehr, Rettungsdienst oder Polizei; die Nummern 112 und 110 sind kostenlos, auch vom Handy ohne Guthaben [[ohne Beleg]]
+- die 112: Notrufnummer für Feuerwehr und Rettungsdienst, europaweit [[ohne Beleg]]
+- die 110: Notrufnummer der Polizei [[ohne Beleg]]
+- der Rettungsdienst: kommt bei der Notrufnummer 112 [[ohne Beleg]]
+- die Leitstelle: nimmt den Notruf an; man legt nicht auf, bis sie das Gespräch beendet [[ohne Beleg]]
+- die W-Fragen: Wo ist es passiert? Wer ruft an? Was ist passiert? Wie viele Verletzte? Welche Verletzungen? Warten auf Rückfragen [[ohne Beleg]]
+- der Ärztliche Bereitschaftsdienst: Telefonnummer 116 117 [[ohne Beleg]]
+- die Nummer gegen Kummer: Telefonnummer 116 111 [[ohne Beleg]]
+- der Juniorhelfer: Kurs des DRK für Grundschulkinder [[ohne Beleg]]
+### Verletzungen versorgen
+- die Wunde: kleine Verletzung der Haut, z. B. die Schürfwunde, die man mit sauberem Wasser reinigt und mit einem Pflaster versorgt [[ohne Beleg]]
+- die Schürfwunde: Verletzung der Haut, die mit sauberem Wasser gereinigt und mit Pflaster versorgt wird [[ohne Beleg]]
+- die Prellung: Beule, die man kühlt (Kühlpack in ein Tuch) [[ohne Beleg]]
+- kühlen: bei Beule, Verbrennung und Insektenstich; bei Verbrennung mit kaltem Wasser, nicht mit Eis [[ohne Beleg]]
+- das Nasenbluten: Kopf leicht nach vorn beugen, Nase zudrücken, Nacken kühlen [[ohne Beleg]]
+- die Verbrennung: mit kaltem Wasser kühlen; große Verbrennungen nur kühlen und Notruf [[ohne Beleg]]
+- der Verband: Schutz einer Wunde; Material sind Pflaster, Mullbinde, Dreiecktuch [[ohne Beleg]]
+- das Pflaster: Verbandsmaterial für kleine Wunden [[ohne Beleg]]
+- die Mullbinde: Verbandsmaterial [[ohne Beleg]]
+- das Dreiecktuch: Verbandsmaterial [[ohne Beleg]]
+- die Rettungsdecke: Verbandsmaterial, mit dem man Verletzte zudecken kann [[ohne Beleg]]
+- die stabile Seitenlage: Lage für eine bewusstlose Person, die atmet; die Atemwege bleiben frei, dazu Notruf 112 [[ohne Beleg]]
+- bewusstlos: eine Person, die nicht ansprechbar ist, aber atmet, kommt in die stabile Seitenlage [[ohne Beleg]]
 
 ## Bücher und Medien
 - DRK: Juniorhelfer-Programm

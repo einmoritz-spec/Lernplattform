@@ -108,13 +108,41 @@ Im Zauberdreieck stehen Zahlen in den drei Ecken und in den drei Seitenmitten; a
 - **Entdecker-Päckchen:** Mit variiertem Zahlenmaterial und zunehmend komplexeren Entdeckungen ist auch ein Einsatz in Klasse 3 und 4 möglich. [[pkbep 1]]
 
 ## Wortschatz
-- Zahlenmauer: Mauer aus Zahlensteinen
-- Deckzahl: Zahl im obersten Stein (Deckstein)
-- Grundreihe: unterste Reihe mit linker, mittlerer und rechter Grundzahl
-- Entdecker-Päckchen: Aufgabenfolge mit Muster
-- Zahlenkette: Startzahlen, Summen und Zielzahl
-- Rechendreieck: Dreieck mit Innen- und Außenzahlen
-- Vermutung: Annahme, die geprüft wird
+### Zahlenmauern
+- die Zahlenmauer: Aufgabenformat zum Entdecken, Beschreiben und Begründen; die Zahlen in zwei nebeneinanderliegenden Steinen („Teile“) ergeben zusammen die Zahl im Stein darüber („Ganzes“) [[pkbzm 2]]
+- die Deckzahl: oberste Zahl der Mauer; sie wird von unten nach oben ermittelt [[pkbzm 2]]
+- der Deckstein: oberster Stein der Zahlenmauer [[pkbzm 2]]
+- die Grundreihe: unterste Reihe der Zahlenmauer [[pkbzm 6]]
+- die Grundzahl: Zahl in der Grundreihe (linke, mittlere, rechte Grundzahl) [[pkbzm 1–3, 6]]
+- das Teil-Ganzes-Verständnis: additive Zusammenhänge; die Zahlen in den Steinen darunter sind die „Teile“ der Zahl im Stein darüber [[pkbzm 2]]
+- von unten nach oben: die Zahlen in nebeneinanderliegenden Steinen ergeben jeweils die Zahl im Stein darüber [[pkbzm 2]]
+- von oben nach unten: die Zahl in einem Stein besteht aus den Zahlen in den Steinen darunter („7 besteht aus 3 und 4“) [[pkbzm 2]]
+- das Plättchen: Mittel, mit dem das Verständnis für das Aufgabenformat ermöglicht wird [[pkbzm 1–3, 6]]
+- die Schablone: lenkt den Fokus auf bestimmte Entdeckungen [[pkbzm 1–3, 6]]
+- der Summand: Zahl, die addiert wird [[pkbbi2 1]]
+- die Summe: Ergebnis der Addition [[pkbbi2 1]]
+### Entdecker-Päckchen
+- das Entdecker-Päckchen: operative Aufgabenserie, die zum Entdecken, Erforschen und Erklären anregt (z. B. 4 + 1, 5 + 2, 6 + 3) [[pkbep 3]]
+- das schöne Päckchen: anderes Wort für Entdecker-Päckchen [[pkbep 3]]
+- die Konstanz der Summe: bei gegensinniger Veränderung der Summanden um den gleichen Wert bleibt das Ergebnis immer gleich (aus 5 + 7 = 12 wird 4 + 8 = 12) [[pkbep 2]]
+### Zahlenketten und Zahlengitter
+- die Zahlenkette: Kette von Zahlen, die sich durch wiederholte Addition einzelner Kettenglieder ergeben [[pkbzket 2]]
+- die Startzahl: Zahl, mit der eine Zahlenkette oder ein Zahlengitter beginnt (links oben) [[selter04 3]]
+- die Zielzahl: letzte Zahl der Zahlenkette; im Zahlengitter die Zahl rechts unten [[pkbzket 2]]
+- das Zahlengitter: 3·3-Gitter; nach rechts wird die obere, nach unten die linke Pluszahl addiert [[selter04 3]]
+- die Pluszahl: Zahl, die im Zahlengitter nach rechts bzw. nach unten addiert wird [[selter04 3]]
+- die Mittelzahl: Zahl in der Mitte des Zahlengitters [[selter04 3]]
+- die Randzahl: übrige Felder des Zahlengitters [[selter04 3]]
+- der Forscherbericht: hier hält man Vorgehen und Auffälliges fest [[selter04 4–5]]
+### Rechenquadrat und Zauberdreieck
+- das Rechenquadrat mit Ohren: vier Basiszahlen im Quadrat; beide Zeilensummen sind gleich, jede Spaltensumme steht außen im „Ohr“ [[huhmann10 2]]
+- die Basiszahl: eine der vier Zahlen im Rechenquadrat [[huhmann10 2]]
+- das Ohr: Feld außen, in dem die Spaltensumme steht [[huhmann10 2]]
+- das Zauberdreieck: Zahlen in den drei Ecken und den drei Seitenmitten; auf jeder Seite ergibt sich dieselbe Summe [[gm-83 8–9]]
+- die Zauberzahl: die Summe, die auf jeder Seite eines Zauberdreiecks entsteht [[gm-83 8–9]]
+### Entdecken und Begründen
+- vermuten: zunächst eine Annahme aufstellen, ohne auszurechnen („Vermute zunächst und rechne noch nicht aus“) [[pkbzm 5]]
+- begründen: Entdeckungen erklären, zum Beispiel warum die Deckzahl am größten wird, wenn die größte Zahl in der Mitte steht [[pkbzm 5, 7]]
 
 ## Bücher und Medien
 - PIKAS: Unterrichtsreihen Zahlenmauern, Entdecker-Päckchen und Zahlenketten (Gute Aufgaben)

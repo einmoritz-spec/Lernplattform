@@ -80,13 +80,28 @@ Der **Klassenrat** ist ein regelmäßiges Gremium: Anliegen sammeln, besprechen,
 - **Hinweis:** Bei Ausgrenzung frühzeitig eingreifen, mit Kindern und Eltern sprechen.
 
 ## Wortschatz
-- Regel: Vereinbarung, an die sich alle halten
-- Gemeinschaft: Gruppe, die zusammengehört
-- Streitschlichtung: Streit fair lösen
-- Klassenrat: Gesprächsrunde der Klasse
-- Ich-Botschaft: Aussage über eigene Gefühle
-- Rücksicht: Auf andere achten
-- Vertrag: Vereinbarung
+### Zusammen leben
+- die Gemeinschaft: Die Klasse ist eine der ersten Gemeinschaften außerhalb der Familie; sie entsteht durch gemeinsame Regeln, Rituale, Aufgaben und Respekt [[ohne Beleg]]
+- die Regel: Regeln wirken besser, wenn Kinder sie mitentwickeln, wenn sie verständlich und positiv formuliert sind und für alle gelten, auch für Erwachsene [[ohne Beleg]]
+- der Klassenvertrag: Regeln, die Kinder mitentwickeln [[ohne Beleg]]
+- das Ritual: Es gehört zu dem, was eine Klassengemeinschaft entstehen lässt [[ohne Beleg]]
+- die Verantwortung: Kinder lernen, sie zu übernehmen, zum Beispiel durch Klassendienste [[ohne Beleg]]
+- der Klassendienst: zum Beispiel Tafeldienst, Blumendienst, Ordnungsdienst, Austeil- und Tischdienst; die Dienste wechseln im Wochenrhythmus [[ohne Beleg]]
+- die Zugehörigkeit: Aufgaben stärken sie [[ohne Beleg]]
+- der Klassenrat: regelmäßiges Gremium: Anliegen sammeln, besprechen, Beschlüsse fassen [[ohne Beleg]]
+- die Demokratie: Im Klassenrat lernen Kinder sie kennen [[ohne Beleg]]
+### Streit lösen
+- der Konflikt: Konflikte sind normal; Kinder lernen, sie fair zu lösen [[ohne Beleg]]
+- die Streitschlichtung: in Schritten: Stopp sagen, beide erzählen und die anderen hören zu, Gefühle benennen mit Ich-Botschaften, Lösungen sammeln, Einigung, gegebenenfalls entschuldigen [[ohne Beleg]]
+- die Ich-Botschaft: Gefühle benennen mit „Ich fühle mich …, wenn …“ [[ohne Beleg]]
+- der Streitschlichter: Das können ältere Kinder werden [[ohne Beleg]]
+### Gefühle und Selbstvertrauen
+- das Selbstvertrauen: Das Zutrauen in das Gelingen von Plänen; es wird in der Kindheit entwickelt und muss trainiert werden [[gsm-2022-3 12–13]]
+- der Glaubenssatz: einer von vier Bereichen, an denen Methoden aus dem Lerncoaching ansetzen, zum Beispiel „Ich kann das“ [[gsm-2022-3 2–3]]
+- das Embodiment: das Zusammenwirken von Körper, Denken und Gefühlen [[gsm-2022-3 2–3]]
+- der Zielpfeil: Darauf halten Kinder fest, wie sie ein Ziel erreichen [[gsm-2022-3 7–9]]
+- die Einsamkeit: ist mehr als Alleinsein, sie ist ein Gefühl [[gsm-2023-1 45]]
+- das Alleinsein: ist wichtig; in solchen Phasen finden Emotionsverständnis und Emotionsregulation oft statt [[gsm-2023-1 45]]
 
 ## Bücher und Medien
 - *Irgendwie Anders* (Kathryn Cave)

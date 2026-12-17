@@ -70,11 +70,18 @@ Eine **Einladung** braucht: Wer lädt ein? Wozu (Anlass)? Wann? Wo? Was mitbring
 - **Hinweis:** Anschrift auf Umschlag und Briefmarke zusammen üben.
 
 ## Wortschatz
-- Anrede: Wie man den Empfänger anspricht
-- Grußformel: Verabschiedung am Ende
-- Höflichkeitsform: Sie, Ihnen, Ihr
-- Betreff: Überschrift einer E-Mail
-- Adressat: Empfänger
+- der Adressat: Briefe, Karten, E-Mails und Nachrichten sind adressatenbezogen: Wer schreibt wem und warum? Davon hängen Ton und Form ab [[ohne Beleg]]
+- der Anlass: Kinder lernen, Adressat, Anlass und Form zu beachten [[ohne Beleg]]
+- das Textsortenwissen: heißt, die Wirkung der Sprache zu steuern [[ohne Beleg]]
+- das Datum: steht mit dem Ort oben rechts [[ohne Beleg]]
+- die Anrede: steht mit Komma (Liebe Oma, / Sehr geehrte Frau Müller,); nach der Anrede geht es klein weiter (außer bei Namen und Nomen); richtet sich nach der Beziehung, persönlich oder förmlich [[ohne Beleg]]
+- der Brieftext: die konkreten Inhalte eines Briefes; die Formalia eines Briefes sind Anrede, Einleitungssatz und Grußwort [[gd-82 24–26]]
+- die Grußformel: z. B. Viele Grüße / Mit freundlichen Grüßen; richtet sich nach der Beziehung, persönlich oder förmlich [[ohne Beleg]]
+- die Unterschrift: z. B. Deine Mia [[ohne Beleg]]
+- die Höflichkeitsform: Das Anredepronomen Sie und das Possessivpronomen Ihr werden mit ihren gebeugten Formen großgeschrieben [[rdrreg 101]]
+- die vertraute Anrede: du, dich, dein; darf im Brief klein- oder großgeschrieben werden [[ohne Beleg]]
+- die Einladung: braucht Angaben: Wer lädt ein? Wozu (Anlass)? Wann? Wo? Was mitbringen? Bis wann zusagen? [[ohne Beleg]]
+- die E-Mail: hat Empfängeradresse, Betreff, Anrede, Text und Gruß; wichtig sind Datenschutz, Höflichkeit und Rechtschreibung [[ohne Beleg]]
 
 ## Bücher und Medien
 - *Post für den Tiger* (Janosch) – Briefe im Bilderbuch

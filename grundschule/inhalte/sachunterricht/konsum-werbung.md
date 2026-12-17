@@ -104,15 +104,39 @@ gruppe: Süße Speisen
 - **Hinweis:** Familien haben unterschiedliche finanzielle Möglichkeiten; keine Markenvergleiche.
 
 ## Wortschatz
-- Bedürfnis: etwas, das man zum Leben braucht
-- Werbung: will zum Kaufen bewegen
-- nachhaltig: so, dass es auch für später reicht
-- Siegel: Zeichen für bestimmte Eigenschaften eines Produkts
-- Fairtrade: Fairer Handel
-- Taschengeld: Geld, das du regelmäßig von deinen Eltern bekommst
-- Budget: das Geld, das einem zur Verfügung steht
-- Dienstleistung: Arbeit, die für uns gemacht wird
-- Taschengeldparagraph: Gesetz (§ 110 BGB), nach dem Kinder mit ihrem Taschengeld selbst einkaufen dürfen
+### Bedürfnisse, Geld und Budget
+- das Bedürfnis: etwas, das du wirklich zum Leben brauchst, zum Beispiel Essen, Wasser, Schlaf, Kleidung, ein Zuhause [[gvs 7]]
+- der Wunsch: etwas, das du gerne haben möchtest, aber nicht unbedingt brauchst, zum Beispiel neues Spielzeug [[gvs 7]]
+- das Grundbedürfnis: lebensnotwendig, zum Beispiel Essen, Trinken, Kleidung, Wohnen, Sicherheit, Gesundheit, Zuneigung [[ohne Beleg]]
+- das Taschengeld: Geld, das du regelmäßig von deinen Eltern bekommst; es ist dein eigenes Geld, mit dem du üben kannst, verantwortungsvoll umzugehen [[gvs 8–12, 33]]
+- der Taschengeldparagraph: § 110 BGB; ein Kauf ist von Anfang an wirksam, wenn das Kind mit Geld bezahlt, das ihm zu diesem Zweck oder zur freien Verfügung überlassen wurde [[bgb 1]]
+- geschäftsunfähig: Kinder unter 7 Jahren sind geschäftsunfähig (§ 104 BGB) [[bgb 1]]
+- beschränkt geschäftsfähig: Ab 7 Jahren brauchen Verträge grundsätzlich die Zustimmung der Eltern (§ 106 BGB) [[bgb 1]]
+- das Budget: das Geld, das einem zur Verfügung steht [[gvs 20–22]]
+- der Budgetplan: Plan, mit dem man sein Geld so einteilt, dass man genug für alle wichtigen Dinge hat und sich auch noch etwas für später aufheben kann [[gvs 20–22]]
+- der Budgetplaner: Er hilft, Ausgaben und Ziele im Blick zu behalten [[mat gvs:2]]
+- das Taschengeldtagebuch: Darin hält man Einnahmen und Ausgaben fest [[mat gvs:3]]
+- die Ware: Sachen, die wir kaufen [[gvs 14]]
+- die Dienstleistung: Arbeit, die für uns gemacht wird [[gvs 14]]
+### Einkaufen und Werbung
+- die bewusste Kaufentscheidung: vor dem Geldausgeben darüber nachdenken, ob du etwas wirklich brauchst und ob es seinen Preis wert ist [[gvs 17]]
+- der Wochenmarkt: frische, regionale Produkte, unterstützt lokale Bauern; weniger Auswahl, höhere Preise [[gvs 28]]
+- der Supermarkt: große Auswahl, meist günstige Preise; oft sehr voll, viele verarbeitete Produkte [[gvs 28]]
+- die Werbung: will, dass wir etwas kaufen; sie muss gekennzeichnet sein („Anzeige“, „Werbung“) [[ohne Beleg]]
+- der Influencer: Über Influencer kommt Werbung zu uns [[ohne Beleg]]
+- die Kassenzone: Kaugummi, Schokoriegel, Gummibärchen, Eis und Getränke stehen dort zusätzlich auf Sondertischen und mit Plakaten [[mle 8]]
+- die Quengelzone: die Kassenzone, in der Kinder etwas kaufen möchten [[mle 7]]
+- das Nudging: Ansatz, der mit „Anstupsen“ übersetzt wird; er erleichtert die Entscheidung für „gesündere“ Speisen, ohne Zwang und Verbote [[mfj 32–33]]
+- regional: Regionale Lebensmittel sind gut für Klima und Umwelt und unterstützen Betriebe vor Ort [[mle 6]]
+- saisonal: Saisonales Obst ist besonders frisch und aromatisch und enthält die meisten Nährstoffe, wenn es vollreif geerntet wird [[mle 6]]
+- unverpackt: Viele Lebensmittel lassen sich unverpackt kaufen; dafür nimmt man eigene Beutel und Dosen mit [[mle 6]]
+- die Zutatenliste: Sie verrät, was in Fertigprodukten steckt; in Fruchtjoghurts liegt der Fruchtanteil häufig bei nur 5 bis 15 g pro 100 g [[mle 5]]
+### Nachhaltiger Konsum
+- die Produktionskette: zeigt lange Wege und Arbeitsbedingungen, zum Beispiel vom Kakao zur Schokolade [[ohne Beleg]]
+- das Siegel: hilft beim Einkaufen, zum Beispiel Fairtrade, Bio, Blauer Engel [[ohne Beleg]]
+- der ökologische Fußabdruck: zeigt, wie viele Ressourcen wir verbrauchen [[ohne Beleg]]
+- der faire Handel: schützt Arbeiter [[ohne Beleg]]
+- die Kinderarbeit: kommt auf Plantagen vor, zum Beispiel beim Kakaoanbau in Westafrika [[ohne Beleg]]
 
 ## Bücher und Medien
 - Verbraucherzentralen: Materialien für die Grundschule

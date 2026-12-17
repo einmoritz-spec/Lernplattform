@@ -70,9 +70,27 @@ Motor an die Batterie anschließen, Fähnchen auf die Welle stecken. Anschlüsse
 - **Fordern:** zweistufiges Getriebe, Messprotokoll, Zahnradgetriebe.
 
 ## Wortschatz
-- Antrieb: das, was eine Maschine bewegt
-- Getriebe: überträgt und verändert Bewegungen
-- Riemenscheibe: Rad mit Rille für den Riemen
-- Treibriemen: Band, das zwei Scheiben verbindet
-- Drehzahl: Anzahl der Umdrehungen in einer bestimmten Zeit
-- Arbeitsorgan: Teil, das die eigentliche Arbeit macht (Propeller, Schleifscheibe)
+### Motor und Antrieb
+- der Elektromotor: wandelt elektrische Energie in Drehbewegung um [[ohne Beleg]]
+- der Gleichstrommotor: kleiner Elektromotor aus dem Elektrobaukasten; wird mit einer Batterie betrieben [[ohne Beleg]]
+- umpolen: die Anschlüsse an der Batterie vertauschen; dadurch ändert sich die Drehrichtung [[ohne Beleg]]
+- die Drehrichtung: ändert sich beim Umpolen; sie ist bei Zahnrädern gegenläufig [[ohne Beleg]]
+- die Drehzahl: Ist die Abtriebsscheibe doppelt so groß, dreht sie sich nur halb so oft [[ohne Beleg]]
+- der direkte Antrieb: das Arbeitsorgan sitzt direkt auf der Motorwelle und dreht sich genauso schnell wie der Motor, z. B. beim Ventilator [[ohne Beleg]]
+- der indirekte Antrieb: zwischen Motor und Arbeitsorgan liegt ein Getriebe [[ohne Beleg]]
+- das Arbeitsorgan: Arbeitsteil, z. B. Propeller oder Schleifscheibe [[ohne Beleg]]
+- die Motorwelle: Welle des Motors, auf der beim direkten Antrieb das Arbeitsorgan sitzt [[ohne Beleg]]
+### Getriebe
+- das Getriebe: Riemen, Zahnräder oder Kette; es kann Drehzahl, Kraft und Drehrichtung verändern [[ohne Beleg]]
+- das Riemengetriebe: Antriebsscheibe und Abtriebsscheibe sind durch einen Treibriemen verbunden [[ohne Beleg]]
+- die Antriebswelle: Welle des Motors, auf der die Antriebsscheibe sitzt [[ohne Beleg]]
+- die Abtriebswelle: Welle, auf der die Abtriebsscheibe sitzt [[ohne Beleg]]
+- die Antriebsscheibe: Scheibe auf der Antriebswelle [[ohne Beleg]]
+- die Abtriebsscheibe: Scheibe auf der Abtriebswelle; ist sie größer als die Antriebsscheibe, dreht sie langsamer [[ohne Beleg]]
+- der Treibriemen: verbindet beide Scheiben, z. B. ein Gummiring; er muss gespannt sein, sonst rutscht er durch [[ohne Beleg]]
+- der offene Riemen: lässt beide Scheiben in dieselbe Richtung drehen [[ohne Beleg]]
+- der gekreuzte Riemen: lässt beide Scheiben in entgegengesetzte Richtungen drehen [[ohne Beleg]]
+- das Zahnrad: Greifen zwei Zahnräder ineinander, drehen sie sich gegenläufig [[ohne Beleg]]
+- die Kette: verbindet beim Fahrrad zwei Zahnräder (gleiche Drehrichtung) [[ohne Beleg]]
+- die Übersetzung: wird beim Fahrrad mit der Gangschaltung gewählt [[ohne Beleg]]
+- die Schutzvorrichtung: Abdeckung aus Karton oder Kunststoff um drehende Teile [[ohne Beleg]]

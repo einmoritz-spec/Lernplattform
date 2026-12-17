@@ -79,13 +79,37 @@ Kinder vergleichen: Wo dürfen Menschen ihre Meinung sagen, wo nicht? Hinweis au
 - **Hinweis:** Parteipolitisch **neutral** bleiben (Beutelsbacher Konsens); keine Wahlempfehlungen.
 
 ## Wortschatz
-- Demokratie: Herrschaft des Volkes
-- Mehrheit: die meisten Stimmen
-- Landtag: Parlament eines Bundeslands
-- geheim: niemand darf es sehen
-- Wahl: Entscheidung durch Stimmen
-- Grundgesetz: Verfassung Deutschlands
-- Parlament: Gewählte Volksvertretung
+### Demokratie und Wahl
+- die Demokratie: „Herrschaft des Volkes“; alle Bürgerinnen und Bürger bestimmen durch Wahlen, Abstimmungen und Beteiligung mit [[ohne Beleg]]
+- die Wahl: Entscheidung durch Stimmen [[ohne Beleg]]
+- die Abstimmung: Entscheidung, z. B. per Handzeichen oder geheim [[ohne Beleg]]
+- die Mehrheit: die meisten Stimmen; die Mehrheit entscheidet [[ohne Beleg]]
+- die Minderheit: wird in einer Demokratie geschützt [[ohne Beleg]]
+- die Mitbestimmung: Kinder erleben sie in Klasse und Schule und üben, Meinungen zu äußern [[ohne Beleg]]
+### Wahlgrundsätze
+- allgemein: alle dürfen wählen [[ohne Beleg]]
+- unmittelbar: direkt gewählt [[ohne Beleg]]
+- frei: ohne Druck gewählt [[ohne Beleg]]
+- gleich: jede Stimme zählt gleich viel [[ohne Beleg]]
+- geheim: niemand sieht, was ich wähle [[ohne Beleg]]
+### Klasse, Gemeinde, Land und Bund
+- der Klassensprecher: wird geheim, gleich und frei gewählt und vertritt die Klasse [[ohne Beleg]]
+- der Klassenrat: Runde, in der Anliegen besprochen und gemeinsam entschieden werden [[ohne Beleg]]
+- der Schülerrat: Klassensprecher vertreten die Klassen [[ohne Beleg]]
+- der Gemeinderat: entscheidet in der Gemeinde, z. B. über Spielplätze, Schulgebäude und Busverkehr [[ohne Beleg]]
+- der Bürgermeister: leitet die Gemeinde [[ohne Beleg]]
+- der Landtag: Parlament des Landes (Hessen: Wiesbaden, Thüringen: Erfurt, Sachsen-Anhalt: Magdeburg) [[ohne Beleg]]
+- der Bundestag: Parlament des Bundes in Berlin [[ohne Beleg]]
+- das Parlament: gewählte Volksvertretung [[ohne Beleg]]
+- die Landesregierung: Regierung des Landes mit Ministerpräsident, zuständig z. B. für Schulen und Polizei [[ohne Beleg]]
+- die Bundesregierung: Regierung des Bundes mit dem Bundeskanzler [[ohne Beleg]]
+- das Grundgesetz: Grundlage der Demokratie in Deutschland [[ohne Beleg]]
+### Gewaltenteilung
+- die Gewaltenteilung: Gesetzgebung, Regierung/Verwaltung und Rechtsprechung kontrollieren einander, so wird Machtmissbrauch verhindert [[ohne Beleg]]
+- die Gesetzgebung: Aufgabe des Parlaments [[ohne Beleg]]
+- die Rechtsprechung: Aufgabe der Gerichte [[ohne Beleg]]
+- die Diktatur: Gegenteil der Demokratie, in der Menschen ihre Meinung nicht frei sagen dürfen [[ohne Beleg]]
+- die Meinungsfreiheit: Grundlage der Demokratie: Meinungen dürfen frei geäußert werden [[ohne Beleg]]
 
 ## Bücher und Medien
 - Bundeszentrale für politische Bildung: Hanisauland (Kinderseite)

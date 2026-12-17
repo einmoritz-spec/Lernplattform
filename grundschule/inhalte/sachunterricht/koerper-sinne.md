@@ -110,13 +110,32 @@ Mit zugehaltener Nase Apfel, Kartoffel, Zwiebel probieren: Der Unterschied ist s
 - **Sicherheit:** Allergien, Hygiene, keine Gerüche, die Kindern Probleme machen.
 
 ## Wortschatz
-- Sinnesorgan: Organ, mit dem wir Reize aus der Umwelt aufnehmen
-- Reiz: Signal aus der Umwelt
-- Nerven: Leitungen zum Gehirn
-- Blindenschrift (Braille): Schrift aus fühlbaren Punkten
-- Gleichgewichtssinn: sorgt dafür, dass wir nicht umfallen
-- Körpersinn: spürt, wo die Körperteile sind und wie sie sich bewegen
-- Temperatursinn: spürt Wärme und Kälte
+### Die Sinne
+- der Sinn: Seit Aristoteles spricht man von fünf Sinnen; das ist eine starke Vereinfachung, der Mensch hat je nach Einteilung 8 bis über 20 [[ohne Beleg]]
+- der Temperatursinn: Wärme- und Kältesensoren in der Haut [[ohne Beleg]]
+- der Schmerzsinn: Schmerzsensoren in fast allen Körpergeweben; er warnt vor Verletzungen [[ohne Beleg]]
+- der Gleichgewichtssinn: Gleichgewichtsorgan im Innenohr; Innenohr, Augen und Körpersinn arbeiten zusammen [[ohne Beleg]]
+- der Körpersinn: auch Tiefensensibilität; Sensoren in Muskeln, Sehnen und Gelenken melden Lage und Bewegung der Körperteile, auch mit geschlossenen Augen [[ohne Beleg]]
+- die Interozeption: Wahrnehmung des Körperinneren, zum Beispiel Hunger, Durst, Herzschlag, Atmung, Harndrang [[ohne Beleg]]
+- umami: eine der Geschmacksrichtungen der Zunge neben süß, sauer, salzig und bitter [[ohne Beleg]]
+- das Feinschmeckerprinzip: Lebensmittel bewusst und in Ruhe mit allen Sinnen kosten: 1 sehen, 2 riechen, 3 hören, 4 fühlen, 5 schmecken [[sas 7]]
+### Wahrnehmung im Gehirn
+- der Reiz: Sinneszellen leiten Reize über Nerven zum Gehirn [[ohne Beleg]]
+- der Nerv: leitet Reize von den Sinneszellen zum Gehirn [[ohne Beleg]]
+- das Gehirn: Dort entsteht die Wahrnehmung; es kann „getäuscht“ werden [[ohne Beleg]]
+- die Wahrnehmung: entsteht im Gehirn [[ohne Beleg]]
+- die optische Täuschung: Das Gehirn kann „getäuscht“ werden [[ohne Beleg]]
+- das Trommelfell: Das Wackeln der Luftteilchen gelangt darüber bis in die Hörschnecke [[gsm-2023-6 13–14]]
+- das Gehörknöchelchen: Das Wackeln der Luftteilchen gelangt darüber bis in die Hörschnecke [[gsm-2023-6 13–14]]
+- die Hörschnecke: Dorthin gelangt das Wackeln der Luftteilchen über Trommelfell und Gehörknöchelchen [[gsm-2023-6 13–14]]
+### Sinnesbeeinträchtigung
+- die Blindenschrift: auch Braille; Blinde und sehbehinderte Menschen lesen damit [[ohne Beleg]]
+- der Blindenstock: Hilfsmittel blinder und sehbehinderter Menschen [[ohne Beleg]]
+- der Blindenführhund: Hilfsmittel blinder und sehbehinderter Menschen [[ohne Beleg]]
+- die Gebärdensprache: Damit verständigen sich gehörlose und schwerhörige Menschen [[ohne Beleg]]
+- das Hörgerät: Hilfsmittel gehörloser und schwerhöriger Menschen [[ohne Beleg]]
+- das Cochlea-Implantat: Hilfsmittel gehörloser und schwerhöriger Menschen [[ohne Beleg]]
+- die Hörstörung: Kinder befassen sich mit der Entstehung von Lärm und Hörstörungen und lernen Hilfen und Lärmschutz kennen [[gs-91 22–27]]
 
 ## Bücher und Medien
 - *Das kleine Ich bin ich* (Mira Lobe)

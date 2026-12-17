@@ -107,10 +107,26 @@ Die Vorschläge stammen aus dem bayerischen Modellversuch GribS und wurden posit
 - **Bilder statt Zahlen:** Ergebnisse bildlich darstellen, damit Kinder sie mit ihrer Vermutung vergleichen können. [[sodkoe11 32]]
 
 ## Wortschatz
-- Frage: das, was wir herausfinden wollen
-- Vermutung: was ich glaube, was passiert, und warum
-- Experiment: eine Frage selbst prüfen
-- beobachten: genau hinschauen und aufschreiben
-- vergleichen: Was ist gleich, was ist anders?
-- Ergebnis: was herausgekommen ist
-- Beweis: ein Ergebnis, das zeigt, ob die Vermutung stimmt
+### Arbeitsformen
+- das Experiment: echte Frage oder Vermutung der Kinder; das Vorgehen planen sie selbst [[hart13 5]]
+- das Experimentieren: Schritte: Frage/Vermutung, Plan, Ausführen, Beobachten, Antwort aus den Ergebnissen [[hart13 5]]
+- der Versuch: Durchführung mit vorgegebenen Schritten, Start mit Handlungsanweisung statt Frage [[hart13 5–6]]
+- explorieren: freier Umgang mit Material oder Thema ohne Ausgangsfrage [[hart13 6]]
+- laborieren: „vorstrukturiertes Experimentieren“: Frage vorhanden, Vorgehen angeleitet [[hart13 6]]
+- der Forscherauftrag: Auftrag ohne Anleitung, mit dem Kinder selbstständig erarbeiten [[hart13 11–13]]
+- der Phänomenkreis: verschiedene Versuche mit gleicher Erklärung [[hart13 11–13]]
+- die Phänomenbegegnung: erste Phase: Vorwissen aktivieren, vorläufige Erklärungen finden [[hart13 9–11]]
+- die Lernumgebung: offene Aufgaben mit natürlicher Differenzierung, aus der Mathematik übertragen [[hart13 4]]
+### Denken und Prüfen
+- die Frage: das, was Kinder herausfinden wollen [[hart13 5]]
+- die Vermutung: Annahme der Kinder, die sich bewähren muss [[hart13 13]]
+- die Hypothese: theoriegeleitete Vermutung; von Grundschulkindern nicht erwartbar [[hart13 5]]
+- die Evidenz: Ergebnis, an dem sich eine Vermutung bewährt; widersprechende Ergebnisse werden oft übersehen [[sodkoe11 22]]
+- die Prüfidee: ab Klasse 1 meist „eine Bedingung verändern und beobachten“ [[sodkoe11 28–29]]
+- die Variablenkontrolle: zwischen zwei Durchgängen nur eine Bedingung ändern [[leuch17 48–49]]
+- die Erklärung: Kinder entwickeln und vertreten eigene Erklärungen zu zweit, in der Gruppe und im Plenum [[hart13 13]]
+- der Widerspruch: Ergebnis, das nicht zur Vermutung passt; ab Klasse 3 erkennt die Mehrheit ihn [[sodkoe11 31]]
+### Grundbildung
+- die Scientific Literacy: naturwissenschaftliche Grundbildung; Teil der Allgemeinbildung für die Orientierung im Alltag [[gryg08 31–32]]
+- die Nature of Science: Besonderheiten der Naturwissenschaft, auch ihre Grenzen [[gryg08 32]]
+- die Alltagsvorstellung: Vorstellung der Kinder, die die Grundschule aufgreift und wo nötig korrigiert [[gryg08 34]]

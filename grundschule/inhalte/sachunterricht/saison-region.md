@@ -107,16 +107,30 @@ Blinde Kostproben mit verschiedenen Sorten, Größen oder unperfekten Früchten 
 - **Fordern:** Pro- und Contra-Argumente für regionale Produkte gegenüberstellen; Forscherfragen zu Hause bearbeiten. [[akl 3]] [[ods 7]]
 
 ## Wortschatz
-- Saison: Zeit, in der ein Obst oder Gemüse bei uns reif ist
-- regional: in der Nähe erzeugt und verkauft
-- Freiland: Anbau unter freiem Himmel
-- Gewächshaus: beheiztes oder sonnenwarmes Haus für Pflanzen
-- Folientunnel: Folie über den Pflanzen als Schutz vor Regen und Kälte
-- Lagerobst: über Winter gelagerte Äpfel und Birnen
-- Ursprung: Land, in dem das Obst geerntet wurde
-- Kohlendioxid (CO₂): Gas, das die Erde erwärmt
-- fair: gerecht gehandelt
-- lose: ohne Verpackung
+### Saison und Region
+- die Saison: Erntezeit eines Obstes; hängt mit unserem Klima zusammen [[ods 4, 8]]
+- saisonal: Wer nach dem Saisonkalender kauft, bekommt Frisches und in der Regel regional Gewachsenes [[laf 73]]
+- regional: Erzeugung, Verarbeitung und Verbrauch liegen nah beieinander [[akl 2]]
+- aus der Region: in der Nähe geerntet – nicht unbedingt um die Ecke, aber nicht Tausende Kilometer entfernt [[akl 11–14]]
+- der Erzeuger: Landwirtin oder Landwirt, die das Lebensmittel anbauen und ernten; zu kaufen im Hofladen, auf dem Markt oder im Supermarkt [[akl 11–14]]
+- der Ursprung: Land, in dem das Obst geerntet wurde; daran lässt sich abschätzen, wie weit es gereist ist [[akl 11–14]]
+- der Obst- und Gemüsekalender: zeigt das Angebot an heimischem Obst und Gemüse in jedem Monat [[akl 3, 15]]
+### Anbau
+- das Freiland: Obst und Gemüse wachsen unter freiem Himmel, nicht im warmen Gewächshaus [[akl 11–14]]
+- das Gewächshaus: Haus für Pflanzen, dessen Dach und Wände Licht durchlassen; drinnen ist es wärmer, die Ernte beginnt früher und dauert länger [[akl 11–14]]
+- der Folientunnel: über junge Pflanzen gespannte Folien schützen vor Regen, Hagel und Kälte [[akl 11–14]]
+- das Lagerobst: Äpfel und Birnen, die über Winter bis ins Frühjahr so gelagert werden, dass sie nicht verderben [[akl 11–14]]
+- die Südfrucht: Bananen, Mandarinen, Melonen wachsen nur im warmen Süden; viele kommen mit dem Schiff [[akl 11–14]]
+### Klima und Transport
+- die Treibhausgase: dazu zählt Kohlendioxid (CO₂), das die Erde erwärmt; zu viel schadet dem Klima [[akl 11–14]]
+- der Import: Deutschland importiert etwa 80 Prozent seines Gemüses und Obstes [[ods 1]]
+- der Transportweg: Jeder Transportkilometer verbraucht Energie und erzeugt Abgase [[akl 4]]
+### Einkaufen
+- fair: Fairer Handel: Arbeiterinnen und Arbeiter auf den Plantagen werden gerechter behandelt und bezahlt [[akl 11–14]]
+- bio: besonders umweltfreundlich erzeugt, ohne künstlichen Dünger [[ods 8]]
+- lose: unverpackt; unverpackte Möhren aus der Nähe sind besser fürs Klima [[akl 2, 4]]
+- der Hofladen: hier und auf dem Wochenmarkt erkennt man regionale Produkte [[akl 2]]
+- der Wochenmarkt: hier und im Hofladen erkennt man regionale Produkte [[akl 2]]
 
 ## Bücher und Medien
 - BZfE: *Was ist Obst der Saison?* und *Was hat mein Apfel mit dem Klima zu tun?* – siehe Literatur

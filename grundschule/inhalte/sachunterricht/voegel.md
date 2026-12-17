@@ -244,15 +244,41 @@ Verschiedene „Schnäbel“ (Pinzette, Zange, Löffel, Sieb) probieren, Futter 
 - **Hinweis:** Beobachtungen ohne Störung; Nistkästen im Frühjahr nicht kontrollieren.
 
 ## Wortschatz
-- Zugvogel: Vogel, der im Winter fortzieht
-- Standvogel: bleibt das ganze Jahr
-- Daune: weiche, wärmende Feder
-- Gefiederpflege: Federn mit dem Schnabel pflegen
-- Heckenbrüter: baut sein Nest in Hecken (z. B. Neuntöter)
-- Nistkasten: künstliche Bruthöhle
-- Gleichwarm: Körpertemperatur bleibt gleich
-- Schnabel: Mundwerkzeug der Vögel
-- Nest: Brutplatz
+### Körperbau und Federn
+- der Vogel: gleichwarmes Wirbeltier mit Federn, Schnabel und Flügeln; legt Eier mit harter Schale; Körper leicht gebaut mit hohlen Knochen [[ohne Beleg]] {bild: sachunterricht/vogel-koerperbau.svg}
+- gleichwarm: Die Körpertemperatur bleibt gleich [[ohne Beleg]]
+- die Feder: Vögel haben Deckfedern, Schwungfedern und Daunen [[ohne Beleg]] {bild: sachunterricht/vogel-federn.svg}
+- die Deckfeder: gibt die Form und schützt [[ohne Beleg]]
+- die Schwungfeder: Feder an Flügeln und Schwanz zum Fliegen [[ohne Beleg]]
+- die Daune: weiche, wärmende Feder [[ohne Beleg]]
+- das Gefieder: alle Federn eines Vogels [[ohne Beleg]]
+- die Gefiederpflege: Vögel pflegen mit dem Schnabel ihre Federn [[wrb 129]]
+- das Ei: Vögel legen Eier mit harter Schale [[ohne Beleg]]
+### Schnabel
+- der Schnabel: Werkzeug des Vogels zum Finden und Fressen von Nahrung, Nestbau, zur Gefiederpflege und Verteidigung; die Schnabelform verrät, was Vögel fressen [[wrb 129]] {bild: sachunterricht/vogel-schnaebel.svg}
+- der Pinzetten-Schnabel: spitzer Schnabel, typisch für Insektenfresser (Rotkehlchen) [[wrb 136]]
+- der Finken-Schnabel: kräftiger, kegelförmiger Schnabel, mit dem verborgene Samen aufgenommen werden (Stieglitz) [[wrb 138]]
+- der Kompakt-Schnabel: kräftiger, kurzer Schnabel (Blaumeise) [[wrb 140]]
+- der Haken-Schnabel: scharfer, gekrümmter Schnabel zum Fangen und Zerteilen der Beute, ähnlich wie bei Greifvögeln (Neuntöter) [[wrb 142]]
+- der Meißelschnabel: starker Schnabel des Grünspechts, mit dem er im Boden und in Ameisenhaufen stochert [[wrb 130]]
+### Nest, Gesang und Ernährung
+- das Nest: Vögel sammeln Zweige, Blätter und Moos und formen damit das Nest; Nester dürfen nicht gestört werden [[wrb 129]]
+- der Nistkasten: Mindert die Wohnungsnot von Meisen, Hausrotschwanz oder Spatz [[gaf 70]]
+- der Heckenbrüter: Vogel, der sein Nest in dichten Hecken baut (z. B. Neuntöter) [[wrb 118–119, 122–123]]
+- der Höhlenbrüter: Vogel, der in Höhlen brütet (Blaumeise, Kohlmeise, Buntspecht) [[ohne Beleg]]
+- der Vogelgesang: Im Frühling singen meist die Männchen, um die Weibchen zu beeindrucken; jede Vogelart hat einen artspezifischen Gesang [[wrb 37]]
+- der Insektenfresser: Vogel, der sich von Insekten ernährt (z. B. Rotkehlchen, Blaumeise) [[wrb 136, 140]]
+- der Körnerfresser: Finken und Spatzen sind ausgesprochene Körnerfresser [[gaf 51]]
+- die Vogeltränke: Wasser zum Trinken und für die Gefiederpflege [[gaf 73]]
+### Vogelzug und Vogelschutz
+- der Zugvogel: Vogel, der im Herbst nach Süden fliegt und dort überwintert (z. B. Weißstorch, Rauchschwalbe, Kuckuck, Kranich), weil er hier keine Insekten mehr findet [[ohne Beleg]]
+- der Standvogel: Vogel, der hierbleibt (z. B. Meise, Amsel, Spatz) [[ohne Beleg]]
+- der Teilzieher: Vogel, der teilweise zieht (z. B. Rotkehlchen) [[ohne Beleg]]
+- der Magnetsinn: Gespür für das Erdmagnetfeld, das Vögeln hilft, nach Hause zu finden [[gaf 73]]
+- der Vogelschutz: Viele Arten gehen zurück durch Lebensraumverlust, Insektensterben, Gifte, Glasflächen und Katzen [[ohne Beleg]]
+- der Lebensraumverlust: eine Ursache für den Rückgang vieler Vogelarten [[ohne Beleg]]
+- das Insektensterben: eine Ursache für den Rückgang vieler Vogelarten [[ohne Beleg]]
+- die Winterfütterung: nur Körner- und Fettfutter, ohne Salz, sauber [[ohne Beleg]]
 
 ## Bücher und Medien
 - NABU: „Stunde der Gartenvögel“ und „Stunde der Wintervögel“

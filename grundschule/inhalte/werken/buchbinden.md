@@ -132,9 +132,33 @@ Der Lehrplan 2026 nennt als Werkzeuge Stahlmaßstab, Falzbein, Schere und Handhe
 - **Fordern:** Mappe mit Leinenecken und Verschluss (Band), Buch mit Fadenheftung.
 
 ## Wortschatz
-- beziehen: Pappe mit Papier oder Stoff überziehen
-- Einschlag: umgeschlagener Rand des Bezugspapiers
-- Buchbinderleinen: fester Stoff mit Papierrücken
-- Gelenk: beweglicher Spalt zwischen zwei Pappen
-- Leinenecken: Eckenschutz aus Leinen
-- Makulatur: Altpapier als Unterlage beim Kleben
+### Teile des Buches
+- das Heft: vier zugeschnittene A5-Blätter, zusammen in der Mitte gefaltet; es hat 16 Seiten [[upb 2]]
+- der Buchblock: wird genäht und mittig in den Buchdeckel eingesetzt [[upb 9]]
+- der Buchdeckel: Buchvorder- und -rückseite; sie sind etwas größer als der Buchblock [[upb 6]]
+- der Buchrücken: sein Maß richtet sich nach den weißen gebundenen Heften; er wird aus Pappe ausgeschnitten [[upb 6]]
+- der Falz: Stelle, an der Buchrücken, Vorder- und Rückseite gefaltet werden [[upb 7]]
+- das Lesezeichen: aus Wolle; wird am obersten Steg vernäht und mit einem Doppelknoten fixiert [[upb 5]]
+- die Fadenheftung: so heißt das Nähen des Buches [[upb 3]]
+- der Steg: bereits vorhandener Fadenabschnitt, durch den die Nadel beim Verbinden der Hefte gezogen wird [[upb 4]]
+- die Schlaufe: Fadenschlinge neben dem Loch, durch die die Nadel geführt wird [[upb 4]]
+- die Orientierungslinie: Linie in anderer Farbe als Hilfe für das spätere Nähen; sie soll in einer Reihe verlaufen [[upb 3]]
+### Material und Werkzeug
+- die Stopfnadel: Nadel zum Nähen der Hefte [[upb 2]]
+- das Zwirngarn: Nähfaden, ca. 1,60 m lang [[upb 2]]
+- der Tonkarton: schwarzer Karton als erste und letzte Lage des Stapels [[upb 3]]
+- das Dekorpapier: Papier für den Buchdeckel; es soll nicht zu dünn sein [[upb 2]]
+- das Buchbinderleinen: Gewebe, auf das Buchrücken und beide Buchdeckel mit 3–5 mm Abstand gelegt werden [[upb 6]]
+- der Holzleim: wird für das Buchbinderleinen im Verhältnis 3:2 mit Wasser angemischt [[upb 7]]
+- die Filzunterlage: Unterlage zum Lochen der Hefte mit der Stopfnadel [[upb 3]]
+- das Falzbein: Werkzeug laut Lehrplan 2026 [[lpwe26 10]]
+- der Stahlmaßstab: Werkzeug laut Lehrplan 2026 [[lpwe26 10]]
+- die Handhebelschere: Werkzeug laut Lehrplan 2026 [[lpwe26 10]]
+- das Kleisterpapier: Papier, mit dem eine Pappe überzogen werden kann [[lpwe26 11]]
+### Arbeitsschritte
+- beziehen: eine Pappe mit Papier überziehen [[lpwe26 11]]
+- die Laufrichtung: muss bei Büchern parallel zum Buchrücken liegen, sonst wird der Buchblock durch die Leimfeuchte wellig [[guvpap 5]]
+- der Einschlag: der umgeschlagene Rand des Bezugspapiers, etwa 1,5–2 cm größer als die Pappe [[ohne Beleg]]
+- die Gelenkverbindung: Verbindung von Buchrücken und Buchdeckeln mit Buchbinderleinen [[lpwe26 11]]
+- das Gelenk: Abstand zwischen den Pappen, damit sich die Mappe schließen lässt [[ohne Beleg]]
+- die Leinenecken: Ein Leinenquadrat wird diagonal aufgeklebt, die Spitze abgeschnitten und die Seiten werden eingeschlagen [[ohne Beleg]]

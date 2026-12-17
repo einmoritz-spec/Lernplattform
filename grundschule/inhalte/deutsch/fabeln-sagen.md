@@ -80,10 +80,16 @@ Fabeln szenisch spielen, Lehren formulieren, **Tiereigenschaften** sammeln, Sage
 - **Hinweis:** Lehren kritisch hinterfragen („Stimmt das immer?“).
 
 ## Wortschatz
-- Fabel: Tiergeschichte mit Lehre
-- Sage: Geschichte mit wahrem Kern, an einem bestimmten Ort
-- Lehre, Moral: Aussage am Ende einer Fabel
-- überliefert: von Generation zu Generation weitergegeben
+- die Fabel: kurze Erzählung; Tiere sind die Protagonisten mit menschlichen Eigenschaften (Spieler und Gegenspieler), Konflikte stehen im Zentrum des Geschehens; Tiere werden genutzt, um typische Schwächen der Menschen auf schonende Art und Weise vor Augen zu führen; die Leser sollen sich wiedererkennen und im besten Fall eine Lehre daraus ziehen [[gd-82 20–23]]
+- die Lehre: Die Leser sollen sich in der Fabel wiedererkennen und im besten Fall eine Lehre daraus ziehen; die Lehre wird herausgearbeitet und auf die eigene Lebenswelt übertragen [[gd-82 20–23]]
+- die Tiereigenschaft: Tiere als Protagonisten haben menschliche Eigenschaften; mit ihnen werden typische Schwächen der Menschen vor Augen geführt [[gd-82 20–23]]
+- die Ausgangssituation: Aufbau einer Fabel: Ausgangssituation – Rede und Gegenrede – überraschende Lösung – Lehre [[ohne Beleg]]
+- die Rede und Gegenrede: Teil im Aufbau einer Fabel zwischen Ausgangssituation und überraschender Lösung [[ohne Beleg]]
+- die überraschende Lösung: Teil im Aufbau einer Fabel vor der Lehre [[ohne Beleg]]
+- die Sage: mündlich überlieferte Erzählung über reale Orte, Personen, Burgen, Naturerscheinungen oder Ereignisse; mit wahrem Kern, aber fantastisch ausgeschmückt [[ohne Beleg]]
+- der wahre Kern: Sagen haben einen wahren Kern, sind aber fantastisch ausgeschmückt [[ohne Beleg]]
+- das Märchen: Zauber, Feen, Helden; gerechter Schluss; unbestimmter Ort [[ohne Beleg]]
+- das Fabelerfinden: Schüler sollten in Anlehnung an überlieferte Fabeln selbst neue erfinden (Lessing) [[spin06hpo 248]]
 
 ## Bücher und Medien
 - *Fabeln* von Äsop, La Fontaine, Lessing (Kinderausgaben)

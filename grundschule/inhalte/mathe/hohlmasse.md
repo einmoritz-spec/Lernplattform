@@ -65,11 +65,17 @@ Im Größenbereich Volumen lässt sich das Prinzip des Messens mit Messbechern a
 - **Hinweis:** Umgang mit Wasser gut planen (Handtücher, Wannen, Schürzen).
 
 ## Wortschatz
-- Liter (l), Milliliter (ml): Einheiten für Hohlmaße
-- Messbecher: Gefäß mit Skala
-- umfüllen: Flüssigkeit von einem Gefäß ins andere gießen
-- Fassungsvermögen: wie viel in ein Gefäß passt
-- Volumen: Rauminhalt
+- das Hohlmaß: Hohlmaße beschreiben, wie viel in ein Gefäß hineinpasst [[ptbsi 29]]
+- der Liter (l): 1 l = 1 000 ml; außerdem gilt 1 l = 1 dm³ [[ptbsi 29]] [[ptbsi 31]]
+- der Milliliter (ml): Milli bedeutet ein Tausendstel, also 1 l = 1 000 ml [[ptbsi 29]]
+- das Volumen: Da Rauminhalte in der Grundschule noch nicht als zusammengesetzte Größen behandelt werden, beschränkt man sich auf die Hohlmaße (ml, l usw.) [[pkepkgv 1]]
+- der Rauminhalt: Mit einer Kantenlänge von 10 cm hat der 1000er-Würfel einen Rauminhalt von 1000 cm³ und fasst somit einen Liter [[pkepkgv 1]]
+- der Messbecher: Viele Messbecher sind trichterförmig und daher die Skalen nicht proportional [[pkepkgv 1]]
+- umfüllen: Beim Umfüllen bleibt die Menge gleich, auch wenn das Gefäß anders aussieht [[pkepkums 1]]
+- die Volumeninvarianz: Nach Piaget erreichen Kinder im Alter von 7 bis 11 Jahren die Phase der konkreten Operationen und sind in der Lage, die Volumeninvarianz zu erkennen [[pkepkums 1]]
+- messen: Man füllt nacheinander jeweils 1 Liter mit dem Messbecher in den Eimer; ist der Eimer noch nicht ganz voll, wählt man die nächstkleinere Einheit [[pkepkmk 1]]
+- der Einheitswürfel: Der 1000er-Würfel fasst einen Liter, der tausendste Teil davon, ein 1er-Würfel, entspricht 1 ml [[pkepkgv 1]]
+- der Stützpunkt: Gegenstände, die von ihrer Form her für gedankliche Vergleiche geeignet sind, z. B. das Dienes-Material [[pkepkgv 1]]
 
 ## Bücher und Medien
 - PIKAS: „Kann das stimmen?“ – Einheit 2: Wir rechnen rund um den Wasserverbrauch (pikas.dzlm.de)

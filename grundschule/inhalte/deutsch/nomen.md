@@ -109,14 +109,39 @@ Gerade Kinder mit Deutsch als Zweitsprache sollten zu einem Nomen immer auch den
 - **Hinweis:** In der Erstsprache fehlen Artikel oft oder sind anders – Fehler sind Entwicklungsschritte.
 
 ## Wortschatz
-- Nomen: Namenwort
-- Artikel: Begleiter
-- Einzahl/Mehrzahl: eins oder mehrere
-- zusammengesetztes Nomen: aus zwei Wörtern gebaut
-- Genus: Grammatisches Geschlecht
-- Fall (Kasus): Form des Nomens im Satz
-- Grundwort: Letztes Wort im zusammengesetzten Nomen
-- Singular, Plural: Einzahl, Mehrzahl
+### Nomen
+- das Nomen: Wort, das mit großem Anfangsbuchstaben geschrieben wird (Substantiv, Namenwort); bezeichnet Lebewesen, Pflanzen und Gegenstände [[gsg 8]]
+- das Konkretum: Nomen für etwas Sichtbares, Hörbares oder Anfassbares (Mehrzahl: die Konkreta) [[gsg 8]]
+- das Abstraktum: Nomen für etwas Nichtgegenständliches, das man fühlt, denkt oder sich nur vorstellt (Mehrzahl: die Abstrakta) [[gsg 9]]
+- der Eigenname: Nomen wie Max, Mannheim, Rhein [[gsg 9]]
+- der Sammelname: Nomen wie Insekten, Möbel, Obst [[gsg 9]]
+- der Stoffname: Nomen wie Wasser, Salz, Wolle [[gsg 9]]
+- das zusammengesetzte Nomen: besteht aus Grund- und Bestimmungswort [[gsg 13]]
+- das Grundwort: steht am Ende des zusammengesetzten Nomens und bestimmt sein Geschlecht [[gsg 13]]
+### Genus
+- das Genus: grammatisches Geschlecht des Nomens: männlich, weiblich oder sächlich [[gsg 10]]
+- das natürliche Geschlecht: bei Nomen für Menschen oder Tiere oft leicht zu erkennen [[gsg 11]]
+- das grammatische Geschlecht: Für die meisten Nomen gibt es keine Regel; man kann es biologisch nicht erklären [[gsg 11]]
+- der Wortbaustein am Ende des Wortes: zeigt das Geschlecht einiger Nomen an, z. B. -ung, -heit, -keit, -chen, -lein [[gsg 12]]
+### Numerus
+- der Numerus: gibt an, ob etwas nur einmal oder mehrmals vorkommt [[gsg 14]]
+- der Singular: Einzahl; etwas ist nur einmal vorhanden [[gsg 14]]
+- der Plural: Mehrzahl; etwas ist mehrmals vorhanden [[gsg 14]]
+- die Pluralform: wird mit den Endungen -e, -n, -en, -er, -s, mit Umlaut oder mit Endung und Umlaut gebildet [[gsg 16]]
+- der Umlaut: ä, ö, ü; kann den Plural anzeigen (der Apfel – die Äpfel) [[gsg 16]]
+- das Fremdwort: hat teils eine besondere Pluralform (das Lexikon – die Lexika) [[gsg 17]]
+### Kasus
+- der Kasus: Fall; Form des Nomens im Satz [[gsg 18]]
+- die Deklination: Beugung; das Nomen verändert seine Form, wenn es im Satz verwendet wird [[gsg 18]]
+- die Frageprobe: mit Fragewörtern den Fall eines Nomens herausfinden [[gsg 19]]
+- der Nominativ: 1. Fall; Wer? Was? [[gsg 19]]
+- der Genitiv: 2. Fall; Wessen? [[gsg 19]]
+- der Dativ: 3. Fall; Wem? [[gsg 19]]
+- der Akkusativ: 4. Fall; Wen? Was? [[gsg 19]]
+### Artikel
+- der Artikel: Begleiter des Nomens; an ihm erkennt man das Genus [[gsg 10]]
+- der bestimmte Artikel: der, die, das; steht, wenn man eine bestimmte Person oder Sache meint [[gsg 21]]
+- der unbestimmte Artikel: ein, eine, ein; steht, wenn man noch nichts Genaueres sagen kann [[gsg 21]]
 
 ## Bücher und Medien
 - ANTON-App: Wortarten

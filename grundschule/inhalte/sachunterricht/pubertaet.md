@@ -69,10 +69,24 @@ Bilder in Medien sind oft bearbeitet und zeigen **unrealistische Körper**. Kind
 - **Hinweis:** **Eltern informieren**, Beteiligungsrechte beachten; Lehrkräfte sprechen sachlich, respektvoll und ohne Peinlichkeiten; niemand wird zur Teilnahme an persönlichen Äußerungen gezwungen. Landesvorgaben zur Sexualerziehung beachten.
 
 ## Wortschatz
-- Pubertät: Zeit, in der Kinder zu Erwachsenen werden
-- Hormone: Botenstoffe im Körper
-- Menstruation: monatliche Regelblutung
-- Stimmbruch: Stimmveränderung bei Jungen
+### Entwicklung und Pubertät
+- die Pubertät: beginnt bei Mädchen meist zwischen 8 und 13, bei Jungen zwischen 9 und 14 Jahren; bedeutet Wachstumsschub, körperliche Reife und seelische Veränderungen [[ohne Beleg]]
+- das Hormon: steuert die Veränderungen der Pubertät [[ohne Beleg]]
+- der Wachstumsschub: Wachstum, das zur Pubertät gehört [[ohne Beleg]]
+- die Regelblutung (Menstruation): körperliche Veränderung bei Mädchen [[ohne Beleg]]
+- der Stimmbruch: körperliche Veränderung bei Jungen [[ohne Beleg]]
+- der Bartwuchs: körperliche Veränderung bei Jungen [[ohne Beleg]]
+- der Samenerguss: körperliche Veränderung bei Jungen; der erste gehört zur Pubertät [[ohne Beleg]]
+- die Hygiene: tägliches Waschen, Haare pflegen, Kleidung wechseln, Zähneputzen [[ohne Beleg]]
+### Fortpflanzung
+- die Eizelle: Zelle der Frau, die sich mit der Samenzelle verbindet [[ohne Beleg]]
+- die Samenzelle (das Spermium): Zelle des Mannes, die sich mit der Eizelle verbindet [[ohne Beleg]]
+- die Befruchtung: Verbindung von Eizelle und Samenzelle; so entsteht ein Baby [[ohne Beleg]]
+- die Gebärmutter: Hier wächst das Baby etwa neun Monate [[ohne Beleg]]
+### Körperbilder
+- das Körperbild: Bilder in Medien sind oft bearbeitet und zeigen unrealistische Körper; Aussehen bestimmt nicht den Wert eines Menschen [[ohne Beleg]]
+- das Rollenbild: was „typisch Junge“ oder „typisch Mädchen“ sei; Rollenbilder werden hinterfragt [[ohne Beleg]]
+- die Sexualerziehung: Aufgabe der Schule; Eltern werden vorher informiert [[ohne Beleg]]
 
 ## Bücher und Medien
 - BZgA / BIÖG: Materialien zur Sexualerziehung in der Grundschule

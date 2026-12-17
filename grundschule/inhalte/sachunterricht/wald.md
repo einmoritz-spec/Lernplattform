@@ -666,14 +666,57 @@ Literatur: Klein, M. (2010). *Exkursionsdidaktik. Eine Arbeitshilfe für Lehrer,
 - **Sicherheit:** Zecken, Wetter, Wege, Erste-Hilfe-Material, Notfallplan.
 
 ## Wortschatz
-- Ökosystem: Lebensraum mit allen Lebewesen
-- Mischwald: Wald aus Laub- und Nadelbäumen
-- Totholz: abgestorbenes Holz, Lebensraum für Tiere
-- Nationalpark: großes Schutzgebiet
-- Myzel: Pilzgeflecht im Boden
-- Brunft: Paarungszeit der Hirsche
-- Kobel: Nest des Eichhörnchens
-- Aufforstung: Neue Bäume pflanzen
+### Stockwerke und Ökosystem
+- das Ökosystem: Der Wald ist ein Lebensraum mit vielen Lebewesen [[wf 3]]
+- das Stockwerk: Gliederung des Waldes in fünf Schichten [[wf 8–9]]
+- die Kronenschicht: das „Dach“ aus Zweigen und Ästen; Revier von Eichhörnchen, Baummarder, Uhu und Specht [[wf 8–9]]
+- die Strauchschicht: Holunder, Haselnuss, Himbeere; Reh, Wildschwein, Zaunkönig, Maus [[wf 8–9]]
+- die Krautschicht: Gräser, Farne, Kräuter; Biene, Hummel, Schmetterling [[wf 8–9]]
+- die Moosschicht: das „Erdgeschoss“ mit Moosen, Pilzen und Blumen [[wf 8–9]]
+- die Wurzelschicht: der „Keller“ mit Wurzeln aller Pflanzen, Regenwürmern, Tausendfüßlern und Dachsbau [[wf 8–9]]
+- der Mischwald: Wald aus verschiedenen Baumarten; widerstandsfähiger gegen die Klimakrise als eine Monokultur [[wf 29]]
+- die Monokultur: Wald aus nur einer Baumart; anfälliger gegen Schädlinge und Klimakrise [[wf 29]]
+- das Waldinnenklima: kühler, feuchter, windstiller als außerhalb, unter dem Kronendach [[wb 10]]
+- der Waldrand: wichtiger Übergangsbereich zwischen Wald und offener Landschaft [[wrb 165]]
+- die Krautzone: Zone des Waldrands, die direkt an die offene Landschaft grenzt, mit Gräsern, Kräutern und Wiesenblumen [[wrb 11]]
+- die Strauchzone: Zone des Waldrands aus dichten Sträuchern und niedrigen Bäumen [[wrb 11]]
+- die Übergangszone: Zone des Waldrands mit mittelgroßen Bäumen wie Salweide, Vogelkirsche und Feldahorn [[wrb 11]]
+### Pflanzen und Pilze
+- der Dorn: fest mit dem holzigen Teil des Zweigs verbunden, schwer abzubrechen (Schlehe, Weißdorn) [[wrb 247]]
+- der Stachel: lässt sich leicht ablösen, wie aufgesetzt (Brombeere, Heckenrose) [[wrb 247]]
+- die Knospe: hat oft Schuppen wie Dachziegel; darin sind Blatt und Blüte schon fertig angelegt [[wrb 248]]
+- das Kätzchen: männliche Blüte der Hasel, verteilt den Blütenstaub [[wrb 249]]
+- einhäusig: männliche und weibliche Blüten kommen auf einer Pflanze vor (Hasel) [[wrb 249]]
+- die Zeigerpflanze: wächst nur unter ganz bestimmten Bedingungen und „zeigt“ so den Boden an [[wb 16–17, 84–85]]
+- die Waldgesellschaft: Je nach Boden, Wasser und Klima entstehen von Natur aus unterschiedliche, etwa Buchenwald oder Eschenwald am Bach [[wb 16–17, 84–85]]
+- der Pilz: eigenes Lebewesen, keine Pflanze; lebt in Partnerschaft mit Bäumen [[ohne Beleg]]
+- das Myzel: Pilzgeflecht im Boden, das die Bäume mit Wasser und Nährstoffen versorgt [[wf 49]]
+- die Mykorrhiza: Symbiose zwischen Pilzen und den Wurzeln höherer Pflanzen; der Pilz bekommt Kohlenhydrate und Aminosäuren und begünstigt die Wasser- und Mineralstoffaufnahme [[sglmyk 1]]
+- der Knollenblätterpilz: tödlich giftiger Pilz [[wf 48–49]]
+- der Fliegenpilz: giftiger Pilz [[wf 48–49]]
+### Tiere und Kreislauf
+- das Totholz: abgestorbenes Holz; bietet Nahrung und Wohnraum für Käfer, Pilze und Spechte [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]
+- die Bodenlebewesen: Würmer, Asseln und Pilze zersetzen das Laub; die Nährstoffe gelangen zurück zu den Bäumen [[wf 49]]
+- der Kobel: Nest des Eichhörnchens [[wf 56–57]]
+- der Borkenkäfer: nur 4–6 mm groß; seine Gänge unterbrechen die Saftleitung unter der Rinde; befallene Fichten müssen schnell aus dem Wald [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]
+- das Gewölle: Unverdauliches, das der Uhu auswürgt [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]
+- der Keiler: männliches Wildschwein [[wf 74–75]]
+- die Bache: weibliches Wildschwein [[wf 74–75]]
+- der Frischling: junges Wildschwein [[wf 74–75]]
+- die Rotte: Gruppe von Wildschweinen [[wf 74–75]]
+- die Brunft: Paarungszeit der Hirsche; im September ist das Röhren zu hören [[wf 66–67]]
+### Forstwirtschaft und Schutz
+- die Nachhaltigkeit: nicht mehr Holz schlagen, als nachwächst (Hans Carl von Carlowitz, 1713) [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]
+- der Förster: betreut ein Revier, „zeichnet aus“, welche Bäume gefällt werden, sorgt für junge, stabile Wälder und achtet auf Naturschutz [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]
+- die Bundeswaldinventur: misst alle zehn Jahre an Stichprobenpunkten, wie es dem Wald geht [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]
+- das Bundeswaldgesetz: schützt den Wald vor Rodung; kahle Flächen müssen wieder aufgeforstet werden [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]
+- die Aufforstung: Auf kahlen Flächen werden wieder neue Bäume gepflanzt [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]
+- der Waldumbau: Umbau zu Mischwald, damit Wälder stabiler werden [[ohne Beleg]]
+- die Naturverjüngung: Neue Bäume wachsen von selbst nach [[ohne Beleg]]
+- der Nationalpark: großes Schutzgebiet, in dem sich die Natur ungestört entwickeln darf (z. B. Hainich, Harz, Kellerwald-Edersee) [[ohne Beleg]]
+- die Handstraußregelung: Wildwachsende Blumen, Kräuter, Beeren und Pilze dürfen für den eigenen Bedarf in geringen Mengen gesammelt werden [[wf 45]]
+- der Fuchsbandwurm: Seine Eier werden mit dem Kot von Füchsen ausgeschieden; Waldbeeren deshalb vor dem Essen gründlich waschen [[wf 47]]
+- der Forst-Rettungspunkt: für Notfälle; den Rettungsdiensten bekannt [[tiw 27–28]]
 
 ## Bücher und Medien
 - Schutzgemeinschaft Deutscher Wald, Waldjugendspiele

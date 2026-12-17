@@ -90,13 +90,34 @@ Deshalb steht nach *l, n, r* nie *tz* oder *ck* (*Wolke, Herz, Pilz*): Dort folg
 - **Hinweis:** Dialekte und Aussprache variieren regional; „kurz“ und „lang“ meinen die Vokalqualität, nicht die Dauer (hgr 9).
 
 ## Wortschatz
-- Vokal (Selbstlaut): a, e, i, o, u
-- Konsonant (Mitlaut): b, c, d, f …
-- Doppelkonsonant: zwei gleiche Konsonanten nach kurzem Vokal (*ll, mm, nn, pp, rr, ss, tt*; statt *kk* ck, statt *zz* tz)
-- Dehnungs-h: stummes h nach langem Vokal vor *l, m, n, r*, das man sich merken muss (*fahren, Zahl*)
-- silbentrennendes h (silbeninitiales h): h zwischen zwei Vokalen in aufeinanderfolgenden Silben (*ge-hen*)
-- Doppelvokal: zwei gleiche Vokale (*Boot, Meer, Haar*)
-- Merkwort: Wort, dessen Schreibung man sich merken muss
+### Laute und Silben
+- der Vokal: Selbstlaut (a, e, i, o, u) [[gsg 139]]
+- der Konsonant: Mitlaut (b, c, d, f …) [[gwb 256]]
+- der lange Vokal: Der Vokal in einer betonten Silbe wird lang oder kurz gesprochen; „lange“ und „kurze“ Vokale unterscheiden sich nicht in der zeitlichen Länge, sondern in der Vokalqualität [[hgr 9]]
+- der kurze Vokal: nach einem kurz gesprochenen Vokal folgen mindestens zwei Konsonanten [[ssf 26]]
+- die Vokalqualität: wird mit der Kiefer-/Mundöffnung, der Zungenlage bzw. der Anspannung der Lippen beschrieben (gespannt – ungespannt) [[hgr 56]]
+- die betonte Silbe: das orthografische Prinzip markiert in ihr die Vokalqualität [[hgr 8]]
+- die offene Silbe: das h kennzeichnet unter bestimmten Bedingungen die offene Silbe – der Vokal davor ist gespannt und lang zu lesen [[mueller10 46]]
+- die Sprechsilbe: Silbe, die man hören kann, besonders beim Rufen, Klatschen, Singen und Schwingen (Pu-ppe, we-tten); für die Rechtschreibung nur beschränkt hilfreich [[hgr 57]]
+- die Schreibsilbe: dient der Trennung am Zeilenende (fah-ren, ge-hen, Pup-pe, Küs-te, We-cker); man muss sie lernen [[hgr 57]]
+- das Silbenhäuschen: veranschaulicht die Silbenstruktur zweisilbiger Grundwörter, die auf der ersten Silbe betont sind [[hgr 9]]
+- das Silbengelenk: Silbenbasierte Ansätze deuten Doppelkonsonanten als Markierung eines Silbengelenks: Ein Konsonant gehört zugleich zur betonten ersten und zur unbetonten zweiten Silbe (ken-nen) [[riegler19 4]]
+### Doppelkonsonanten
+- der Doppelkonsonant: nach „kurzem“ Vokal stehen zwei Konsonanten, entweder zwei unterschiedliche (Nest) oder zwei gleiche (Ball) [[hgr 9]]
+- ck: statt kk geschrieben (Jacke, Acker) [[hgr 9]]
+- tz: statt zz geschrieben (Katze) [[hgr 9]]
+- das orthografische Prinzip: dient in erster Linie dazu, für Leserinnen und Leser die Vokalqualität in betonten Silben zu markieren [[hgr 8]]
+- der quantitätsbasierte Ansatz: liegt dem amtlichen Regelwerk zugrunde: Folgt im Wortstamm auf einen betonten kurzen Vokal nur ein einzelner Konsonant, wird der Konsonantenbuchstabe verdoppelt [[riegler19 3–4]]
+- der silbenbasierte Ansatz: deutet Doppelkonsonanten als Markierung eines Silbengelenks [[riegler19 4]]
+- die Stammkonstanz: bleibt die Schreibung auch in er kennt; einsilbige Formen werden aus der zweisilbigen hergeleitet (Bett, weil Betten) [[riegler19 4]]
+### Dehnung und Merkwörter
+- das Dehnungs-h: sog. Dehnungs-h (fährt, fah-ren); wird in der Grundschule als Ausnahme bzw. Merkwort behandelt; steht nur vor l, m, n, r und auch dort nur in etwa der Hälfte der möglichen Fälle [[hgr 9]]
+- das silbentrennende h: trennt zwei Vokale in aufeinanderfolgenden Silben (gehen, sehen); systematisch, kann mit Hilfe der Grundform erschlossen werden (geht wegen ge-hen) [[hgr 9]]
+- das silbeninitiale h: h, das die Silbenfuge markiert (ge-hen, Kü-he) [[rdrreg 37]]
+- der Doppelvokal: kommt nur selten vor; steht bis auf leer nur in Nomen; i und u werden nie verdoppelt [[mueller10 46]]
+- das Merkwort: Fremdwörter, Funktionswörter und Ausnahmen werden als Merkwörter gelernt – in der Grundschule z. B. auch Wörter mit Dehnungs-h [[hgr 11]]
+- die ie-Ausnahme: Der „lange“ Vokal /i:/ wird in der Regel als ie geschrieben; Ausnahmen mit langem i: wir, dir, der Tiger, der Biber, der Igel, die Primel, das Kino [[gwb 204, 207]]
+- die Pilotsprache: „künstliche“ Rechtschreibsprache beim Sprechen von Mut-ter, Pup-pe, Wet-ter; kann leicht zu Fehlern führen (Sal-lat) [[hgr 57]]
 
 ## Bücher und Medien
 - Duden: So schreibe ich fehlerfrei, S. 19, 26–27, 39, 42

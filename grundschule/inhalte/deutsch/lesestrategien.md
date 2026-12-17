@@ -79,11 +79,29 @@ Expertenkärtchen zum Ausschneiden (Zusammenfassen, Fragen, Klären, Vorhersagen
 - **Hinweis:** Auch Zuhören schult Lesestrategien (Hörstrategien).
 
 ## Wortschatz
-- Lesestrategie: Methode, um Texte zu verstehen
-- Schlüsselwort: besonders wichtiges Wort
-- überfliegen: schnell lesen, um das Thema zu erfassen
-- Strategie: Planvolles Vorgehen
-- zusammenfassen: Kurz das Wichtigste sagen
+### Lesestrategien
+- die Lesestrategie: „mentale Werkzeuge“, mit denen Verstehensleistungen vor, während und nach dem Lesen unterstützt werden; sie müssen systematisch erarbeitet und angewendet werden [[lsb 11]]
+- das flüssige Lesen: Damit kognitive Ressourcen für das Textverstehen zur Verfügung stehen, müssen Kinder flüssig lesen können [[lsb 11]]
+- das Vorwissen aktivieren: Vor dem Lesen werden über Bilder oder die Überschrift erste Vermutungen über den Textinhalt geäußert [[lsb 11]]
+- der Schlüsselbegriff: Während des Lesens werden Schlüsselbegriffe markiert oder aufgeschrieben [[lsb 11]]
+- das Schlüsselwort: wichtige Schlüsselwörter sollten vorher gemeinsam erarbeitet und in unterschiedlichen Kontexten immer wieder verwendet werden [[lsb 6]]
+- die Überschrift für Abschnitte: Während des Lesens Überschriften für Abschnitte schreiben [[lsb 11]]
+- der Lesepilot: Papierfächer, auf dem die wichtigsten Strategien stehen [[lsb 12]]
+- das laute Denken: Die Lehrperson führt die Strategien selbst wie ein Lesemeister vor und spricht alles aus, was sie beim Bearbeiten des Textes denkt [[gsm-2024-6 49]]
+- der Lesestrategien-Schatz: gemeinsames Paket, das nach einem Reflexionsgespräch darüber entsteht, welche Strategien den Kindern am besten helfen [[gsm-2024-6 49]]
+- die Lesekonferenz: Strategien werden später immer wieder eingesetzt, z. B. in Lesekonferenzen, Teamlesen, reziprokem Lesen, dialogischem Vorlesen [[lsb 12]]
+- die hierarchieniedrigen Prozesse: Rekodieren und Dekodieren von Wörtern (Leseflüssigkeit) [[lsb 5]]
+- die hierarchiehohen Prozesse: Leseverständnis, Kohärenz und Inferenz [[lsb 5]]
+- die wortschatzbasierte Strategie: setzt vor, beim und nach dem Lesen an (Kennst du das Wort oder Wortteile davon? Was könnte das Wort bedeuten?) [[hellm12 28–29]]
+- die Wort-Bild-Karte: hilft bei der Erarbeitung neuer Wörter [[hellm12 28–29]]
+### Reziprokes Lesen
+- das reziproke Lesen: kooperative Methode, die das Leseverständnis durch die Anwendung bestimmter Lesestrategien fördert (Palincsar & Brown 1984) [[lsb 44]]
+- vorhersagen: Vorhersagen zum weiteren Textinhalt treffen, vor dem Lesen eines neuen Abschnitts, anhand von Überschrift, Bild oder vorigem Abschnitt [[lsb 44, 45]]
+- Fragen stellen: W-Fragen an den Text (Wer? Wann? Was? Wo?); sie entstehen während des Lesens und wirken auch verständnisüberwachend [[lsb 44, 45]]
+- Unklarheiten beseitigen: Klären nach dem Lesen: unbekannte Wörter und unverstandene Textstellen werden im reziproken Dialog gegenseitig erklärt [[lsb 44, 45]]
+- das Zusammenfassen: nach dem Lesen den Textinhalt zusammenfassen, reflektieren und bewerten; wirkt verständnisüberwachend und verständnisfördernd; Fokus auf der Reduktion auf eine Kernaussage [[lsb 44, 45]]
+- der Experte: Jedes Kind ist für einen Abschnitt Experte für eine Strategie [[lsb 44, 45]]
+- das Expertenkärtchen: mit Satzanfängen wie „Es geht um …“ [[lsb 46]]
 
 ## Bücher und Medien
 - *Wir werden Lesedetektive* (Rühl, Souvignier) – Strategietraining für die Grundschule

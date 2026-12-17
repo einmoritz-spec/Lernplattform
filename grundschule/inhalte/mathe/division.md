@@ -93,14 +93,30 @@ Nicht jede Division geht auf: 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 
 - **Ablösung vom Material:** Wurde ausreichend mit dem Material operiert, sollte eine schrittweise Ablösung von diesem stattfinden, sodass die Handlungen zunehmend mental stattfinden können. [[pka1d1 2]]
 
 ## Wortschatz
-- teilen, dividieren: aufteilen oder verteilen
-- aufteilen: Gruppengröße ist bekannt, gesucht ist die Anzahl der Gruppen
-- verteilen: Anzahl der Gruppen ist bekannt, gesucht ist die Größe jeder Gruppe
-- Quotient: Ergebnis einer Geteiltaufgabe
-- Dividend: Zahl, die geteilt wird
-- Divisor: Zahl, durch die geteilt wird
-- Rest: was beim Teilen übrig bleibt
-- Umkehraufgabe: die Malaufgabe zur Geteiltaufgabe (24 : 8 = 3, denn 3 · 8 = 24)
+### Begriffe der Division
+- die Division: Es gibt zwei Grundvorstellungen: Aufteilen und Verteilen [[pka1d1 1]]
+- aufteilen: Die Größe der zu bildenden Gruppen ist bekannt, deren Anzahl ist zu bestimmen (20 Kinder bilden Vierergruppen) [[pkarsv 24]]
+- verteilen: Die Anzahl der Gruppen ist bekannt, deren Größe muss ermittelt werden (24 Bonbons, 3 Kinder) [[pkarsv 24]]
+- der Dividend: Im Rechteckmodell der Flächeninhalt [[gsm-2023-2 16–17]]
+- der Divisor: Im Rechteckmodell eine Seitenlänge [[gsm-2023-2 16–17]]
+- der Quotient: Im Rechteckmodell die andere Seitenlänge [[gsm-2023-2 16–17]]
+- die Geteiltaufgabe: Aus einer Situation lassen sich die Mal- und beide Geteiltaufgaben gewinnen, z. B. 4 · 6 = 24, 24 : 6 = 4 und 24 : 4 = 6 [[gsm-2023-2 16–17]]
+- der Rest: Der Rest muss kleiner sein als der Divisor [[gm-87 24]]
+- die Division mit Rest: Eine Gesamtmenge, z. B. 14 Äpfel auf 3 Kinder, kann nicht ohne Rest verteilt werden; der Rest wird durch das „R“ gekennzeichnet, z. B. 123 : 4 = 30 R 3 [[pkemhdvw 1]]
+- die Gruppensprache: in gleich großen Gruppen denken, z. B. „drei Fünfer passen in die 15“ [[pkaw100dv 1]]
+- das Doppelte: die Zahl 8 ist das Doppelte der 4 [[pkarsv 22]]
+- der Faktor: Zahl, die multipliziert wird [[pkbsmdm 3]]
+### Aufgabenbeziehungen und Ableiten
+- die Umkehraufgabe: 24 : 8 = 3, denn 3 · 8 = 24 [[pka1d1 1]]
+- die Umkehroperation: Die Multiplikation bildet die Umkehroperation der Division [[pkarsv 28]]
+- die Kernaufgabe: Aufgaben, die sich die Kinder leichter merken können und aus denen die anderen Aufgaben der Reihe rekonstruiert werden können [[pka1d1 2]]
+- die Quadratzahlaufgabe: Bei umgekehrten Quadratzahlaufgaben sind Divisor und Ergebnis gleich, z. B. 36 : 6 = 6 [[pkadkh 1]]
+- die Nachbaraufgabe: Bei den Nachbaraufgaben ist die erste Zahl um die zweite Zahl verringert, somit verringert sich das Ergebnis um 1 (80 : 8 ist bekannt, daher 72 : 8 = 9) [[pkagdh 1]]
+- das Distributivgesetz: schrittweise rechnen: 48 : 8 ist 40 : 8 + 8 : 8, also 5 + 1, also 6 [[pka1d1 3]]
+- das Konstanzgesetz des Quotienten: 250 : 5 über gleichsinniges Verändern mit Faktor 2 lösen, also 500 : 10 = 50 [[pka1d1 3]]
+- verdoppeln: 24 : 8 = 3 ist bekannt; 48 ist das Doppelte von 24, also ist 48 : 8 = 6 [[pka1d1 3]]
+- die wiederholte Subtraktion: 24 : 8 = 3, weil 24 – 8 – 8 – 8 = 0; sehr fehleranfällig und ineffizient [[pka1d1 1]]
+- die wiederholte Addition: 8 + 8 + 8 = 3 · 8, also 24 : 8 = 3 [[pka1d1 1]]
 
 ## Bücher und Medien
 - PIKAS-Unterrichtsseiten „Division verstehen“ (pikas.dzlm.de/node/1562) und „Sicher im 1:1“ (node/1556)

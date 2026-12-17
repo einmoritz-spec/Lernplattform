@@ -82,13 +82,34 @@ Warmes Wasser ins Glas, Eiswürfel auf Teller darauflegen, Wasserdampf kondensie
 - **Sicherheit:** Bei Gewitter in Gebäuden bleiben; Hitzeschutz.
 
 ## Wortschatz
-- Thermometer: misst die Temperatur
-- Niederschlag: Wasser, das vom Himmel fällt
-- Klima: durchschnittliches Wetter über viele Jahre
-- Grad Celsius: Einheit der Temperatur
-- Atmosphäre: Lufthülle der Erde
-- Wolke: Ansammlung von Wassertröpfchen
-- Klimawandel: Veränderung des Klimas
+### Wetter beobachten
+- das Wetter: Zustand der Luft (Atmosphäre) zu einem bestimmten Zeitpunkt an einem Ort; kurzfristig, ändert sich täglich [[ohne Beleg]] {bild: sachunterricht/wetter.svg}
+- die Atmosphäre: Wetter ist der Zustand der Luft (Atmosphäre) [[ohne Beleg]]
+- das Wetterelement: Temperatur, Niederschlag, Wind, Bewölkung und Sonne, Luftdruck [[ohne Beleg]]
+- die Temperatur: wird mit dem Thermometer in Grad Celsius gemessen; bei 0 °C gefriert Wasser [[ohne Beleg]]
+- das Thermometer: misst die Temperatur [[ohne Beleg]]
+- der Grad Celsius: Einheit der Temperatur (°C) [[ohne Beleg]]
+- der Regenmesser: misst den Niederschlag in Litern pro m² (= mm) [[ohne Beleg]]
+- die Windfahne: zeigt die Windrichtung [[ohne Beleg]]
+- das Wetterhäuschen: zum Beobachten und Protokollieren des Wetters [[ohne Beleg]]
+- das Barometer: misst den Luftdruck (Klasse 3/4) [[ohne Beleg]]
+- der Luftdruck: wird mit dem Barometer gemessen [[ohne Beleg]]
+### Wolken und Niederschlag
+- die Wolke: besteht aus winzigen Wassertröpfchen oder Eiskristallen [[ohne Beleg]]
+- die Schäfchenwolke: Wolkenart (Cumulus) [[ohne Beleg]]
+- die Schleierwolke: Wolkenart (Cirrus) [[ohne Beleg]]
+- die Schichtwolke: Wolkenart (Stratus) [[ohne Beleg]]
+- die Gewitterwolke: Wolkenart (Cumulonimbus) [[ohne Beleg]]
+- der Niederschlag: Regen, Schnee, Hagel, Graupel [[ohne Beleg]]
+- der Nebel: Wolke am Boden [[ohne Beleg]]
+- das Gewitter: Bei Gewitter Schutz in Gebäuden suchen, nicht unter einzelnen Bäumen [[ohne Beleg]]
+### Wind und Klima
+- der Wind: bewegte Luft; sie strömt von Hochdruck zu Tiefdruck [[ohne Beleg]]
+- die Windstärke: wird in Beaufort gemessen (0 bis 12) [[ohne Beleg]]
+- die Windrichtung: wird nach der Herkunft benannt: Westwind kommt aus Westen [[ohne Beleg]]
+- das Klima: durchschnittliches Wetter über viele Jahre (Jahrzehnte) [[ohne Beleg]]
+- der Klimawandel: Die globale Temperatur steigt, Extremwetter nimmt zu [[ohne Beleg]]
+- das Extremwetter: z. B. Gewitter, Hitze, Sturm, Frost und Glätte, Starkregen und Hochwasser [[ohne Beleg]]
 
 ## Bücher und Medien
 - Deutscher Wetterdienst (DWD): Wetter und Klima für Kinder

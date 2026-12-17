@@ -74,10 +74,27 @@ Grundschulkinder übernehmen Beleidigungen aus dem sexuellen Bereich oft von äl
 - **Hinweis:** Niemand muss persönliche Erlebnisse mitteilen; Gespräche in Kleingruppen, geschützter Rahmen, Hilfen vorab klären.
 
 ## Wortschatz
-- Grenze: bis hierhin und nicht weiter
-- Vertrauensperson: Erwachsener, dem man sich anvertrauen kann
-- Prävention: Schutz und Vorbeugung
-- Selbstbestimmung: Über sich selbst entscheiden
+### Gefühle und Grenzen
+- die Selbstbestimmung: selbst über den eigenen Körper bestimmen und sich gegen ungewollte Handlungen abgrenzen [[ohne Beleg]]
+- das Gefühl: Gute, schlechte und komische Gefühle darf man ernst nehmen und ihnen trauen [[ohne Beleg]]
+- die Grenze: Kinder lernen, ihre Grenzen zu kennen, zu benennen und zu setzen [[ohne Beleg]]
+- Nein sagen: eigene Grenzen setzen; das kann ein sanftes oder ein hartes Nein sein [[gsm-2022-3 22–23]]
+- das Geheimnis: es gibt gute (z. B. Geburtstagsüberraschung) und schlechte Geheimnisse [[ohne Beleg]]
+- das schlechte Geheimnis: Geheimnis, das Bauchweh macht; man darf und soll es weitererzählen [[ohne Beleg]]
+- das Petzen: Hilfe holen ist kein Petzen [[ohne Beleg]]
+- die Prävention: Präventionsunterricht stärkt Kinder; Prävention ist Stärkung, nicht Angstmachen [[ohne Beleg]]
+### Hilfe
+- die Vertrauensperson: Erwachsener, dem man sich anvertrauen kann (z. B. Eltern, Lehrkräfte, Schulsozialarbeit) [[ohne Beleg]]
+- die Nummer gegen Kummer: kostenfreies, anonymes Beratungstelefon für Kinder (116 111) [[ohne Beleg]]
+- das Hilfetelefon Sexueller Missbrauch: Beratungstelefon (0800 22 55 530) [[ohne Beleg]]
+- die Beratungsstelle: eine Hilfe neben Vertrauenspersonen und Telefonberatung [[ohne Beleg]]
+### Körper und Sprache
+- der Körperteil: Kinder sollten korrekte Begriffe für Körperteile kennen und benutzen können [[gsm-2025-3 32]]
+- das Geschlechtsorgan: Dafür Wörter zu haben und darüber sprechen zu können, ist ein wichtiger erster Schritt [[gsm-2025-3 32]]
+- die Körpersprache: der Körper als Sprachinstrument und Verständigungsmittel [[fm-2024-2 6–9]]
+- das Schimpfwort: Wort, mit dem man andere kränken will; Kinder übernehmen sie oft von älteren Sprachvorbildern [[gsm-2025-3 2–5]]
+- der Tabubruch: das Brechen eines Verbots durch ein Schimpfwort aus dem sexuellen Bereich [[gsm-2025-3 2–5]]
+- die Sprachreflexion: Nachdenken über Sprache; ein empfohlener Weg zusammen mit Sprachwahrnehmung und Sprachintegration [[gsm-2025-3 2–5]]
 
 ## Bücher und Medien
 - *Das große und das kleine Nein!* (Gisela Braun, Dorothee Wolters)

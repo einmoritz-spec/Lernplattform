@@ -232,17 +232,37 @@ Einladung zur Mission [[mat mlr:1]].
 - **Rücksicht:** Beim Probieren auf Hygiene achten [[mlr 5]]. Was einzelne Kinder wegwerfen, wird nicht vor der Klasse besprochen oder bewertet [[zgt 2]]. Eltern früh mit einem Brief einbinden: Es wird mit Messern gearbeitet und verkostet, deshalb nach Allergien fragen (Lehrkräfteheft „Zu gut für die Tonne!“, Einleitung).
 
 ## Wortschatz
-- Lebensmittelverschwendung: wenn noch essbare Lebensmittel weggeworfen werden
-- Mindesthaltbarkeitsdatum (MHD): bis zu diesem Tag ist ein Lebensmittel sicher gut, oft auch länger
-- reif: Obst hat seinen besten Geschmack erreicht
-- Resteküche: aus übrig gebliebenen Lebensmitteln ein neues Gericht kochen
-- Tafel: Verein, der Lebensmittel an Bedürftige verteilt
-- Foodsharing: Lebensmittel teilen und retten
-- vermeidbar: hätte noch gegessen werden können
-- Verbrauchsdatum: Datum, nach dem man ein Lebensmittel nicht mehr essen darf
-- Schimmel: Pilz, der Lebensmittel verdirbt
-- Ressourcen: Wasser, Energie, Boden und Arbeit, die in Lebensmitteln stecken
-- Vorrat: Lebensmittel, die zu Hause aufbewahrt werden
+### Verschwendung und Wert
+- die Lebensmittelverschwendung: In Lebensmitteln stecken Wasser, Energie, gesunder Boden und die Arbeit vieler Menschen; wer sie wegwirft, verschwendet all das [[zgt 4]]
+- der Lebensmittelabfall: Jede Verbraucherin und jeder Verbraucher wirft in Deutschland im Jahr viele Kilogramm Lebensmittel weg; der Hauptgrund ist der Verderb frischer und zubereiteter Lebensmittel [[laf 23]]
+- vermeidbar: Von den Abfällen im Haushalt gilt knapp die Hälfte als vermeidbar; nicht vermeidbar sind zum Beispiel Schalen oder Kaffeesatz [[zgt 1]]
+- die Außer-Haus-Verpflegung: verursacht 18 % der Lebensmittelabfälle [[zgt 1]]
+- die Ressource: Verarbeitete und tierische Lebensmittel brauchen noch mehr Ressourcen [[zgt 4]]
+- reif: Obst schmeckt am besten, wenn es reif ist; beim Reifen verändert es sich [[mlr 5]]
+- die enzymatische Bräunung: Beim Aufschneiden werden Zellen zerstört, die Enzyme verwandeln Pflanzenstoffe mit dem Sauerstoff der Luft in braune Verbindungen [[spebr 1]]
+- das Enzym: In der heilen Zelle sind Enzyme und bestimmte Pflanzenstoffe (Polyphenole) getrennt [[spebr 1]]
+- das Polyphenol: bestimmter Pflanzenstoff, der mit Enzymen zusammen braune Verbindungen bildet [[spebr 1]]
+### Haltbarkeit und Lagern
+- das Mindesthaltbarkeitsdatum: Der Hersteller garantiert bis dahin Farbe, Konsistenz und Geschmack; es ist kein Wegwerfdatum, danach prüft man selbst [[zgt 8]]
+- das Verbrauchsdatum: steht auf leicht Verderblichem wie frischem Fisch, Hähnchen oder Hackfleisch; danach nicht mehr essen [[zgt 8]]
+- der Keim: Nach dem Verbrauchsdatum können Keime wie Salmonellen im Lebensmittel sein [[zgt 8]]
+- der Schimmel: Er breitet sich unsichtbar im ganzen Lebensmittel aus; verschimmelte Lebensmittel wirft man ganz weg, bei Hartkäse kann man die Stelle großzügig herausschneiden [[lef 45]]
+- der Schwimmtest: Ein frisches Ei bleibt im Wasserglas am Boden, ein schwimmendes isst man nicht mehr [[lef 47]]
+- das Marinieren: altbewährte Methode, Fleisch, Tofu und Gemüse haltbarer zu machen; Basis der Marinade ist Öl [[laf 23]]
+- der Kühlschrank: oben und in der Mitte 5–7 °C, unten 0–4 °C; in die Tür gehören Eier, Butter, Milch [[zgt 9]]
+- das Gemüsefach: 6–10 °C; Obst und Gemüse, Sorten, die Reifegas abgeben, getrennt [[zgt 9]]
+- das Gefrierfach: −18 °C; vieles hält sich tiefgekühlt länger [[zgt 9]]
+- der Vorratsschrank: Kakao, Schokolade, Müsli, Babybrei, geschlossene Konserven; Kartoffeln, Zwiebeln und Öl trocken und dunkel [[zgt 9]]
+- der Brotkasten: Dort gehören Brot und Brötchen hinein [[zgt 9]]
+### Lebensmittel retten
+- die Resteküche: kreatives Kochen mit Resten aus Kühlschrank, Mensa, Schulgarten oder EU-Schulprogramm [[mat mlr:5]]
+- das Foodsharing: Privatpersonen holen bei Supermärkten, Bäckereien und Cafés Lebensmittel ab, die sonst weggeworfen würden [[mlr 5]]
+- die Retterbox: Manche Geschäfte verkaufen Lebensmittel mit kleinen Schönheitsfehlern oder kurzer Resthaltbarkeit günstiger [[mlr 7]]
+- die Tafel: gibt Lebensmittel an Bedürftige weiter [[mlr 8]]
+- das Gelbe Band: Aktion, bei der Obstbäume und -sträucher markiert sind, an denen man kostenlos für den Eigenbedarf ernten darf [[mlr 7]]
+- der Mundraub: Online-Gemeinschaft, die frei wachsende Obstbäume, Nüsse und Kräuter auf einer Karte zeigt [[mlr 7]]
+- die Nachernte: Nach Absprache darf man nach der Ernte übriggebliebene Kartoffeln, Gemüse usw. kostenlos auf den Feldern ernten [[mlr 7]]
+- das Rettertagebuch: Darin hält man fest, was man weggeworfen und was man gerettet hat, und warum [[mlr 4]]
 
 ## Bücher und Medien
 - BZfE: *Mission: Lebensmittel retten* – siehe Literatur

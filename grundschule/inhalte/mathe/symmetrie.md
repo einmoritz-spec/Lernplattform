@@ -114,13 +114,33 @@ Es sollte keine Beschränkung der unterrichtlichen Untersuchungen auf „Achsens
 - **Wahl des Niveaus:** Die Arbeitsblätter A6a und A6b (Stein bzw. Feder) wählen die Kinder selbst; Kontrollblätter liegen bereit. [[pkcfsu 7]]
 
 ## Wortschatz
-- achsensymmetrisch: Die Figur lässt sich so falten, dass beide Hälften genau aufeinanderliegen
-- Symmetrieachse (Spiegelachse): Linie, an der gespiegelt bzw. gefaltet wird
-- Faltkante: Die Kante, an der das Papier gefaltet ist – beim Faltschnitt die Symmetrieachse
-- Faltschnitt: Ausgeschnittene Figur aus gefaltetem Papier, die an der Faltkante anliegt
-- spiegelverkehrt: Links und rechts sind vertauscht
-- deckungsgleich: Passt genau aufeinander
-- Drehsymmetrie: Figur passt nach einer Drehung (weniger als eine ganze Drehung) auf sich selbst
+### Symmetrie und Abbildungen
+- die Symmetrie: aus dem Altgriechischen, übersetzt „Ebenmaß / Gleichmaß“; zeigt sich in der Wiederholung von Gleichartigem [[pkcsy1 1]]
+- achsensymmetrisch: eine Figur heißt achsensymmetrisch, wenn sie durch eine Achsenspiegelung deckungsgleich auf sich selbst abgebildet werden kann [[gsm-2023-2 23]]
+- die Achsensymmetrie: Eigenschaft von Figuren; die Achsenspiegelung ist die dazugehörige Kongruenzabbildung [[gsm-2023-2 23]]
+- die Symmetrieachse: Achse einer achsensymmetrischen Figur; beim Faltschnitt entspricht sie der Faltkante [[pkcfsb 1]]
+- die Spiegelachse: Achse, an der gespiegelt wird; der Begriff wird zusammen mit „Symmetrieachse“ eingeführt [[pkcfsu 4]]
+- die Achsenspiegelung: Kongruenzabbildung, bei der die Strecke PP′ von der Achse senkrecht halbiert wird [[pkcsy2 1]]
+- spiegeln: eine Figur an einer Achse abbilden; durch Spiegeln wird oft eine Ausgangsfigur verdoppelt [[gsm-2025-2 11]]
+- das Spiegelbild: Bildfigur, die bei der Spiegelung zu einer Figur entsteht [[gsm-2025-2 4]]
+- spiegelverkehrt: die beiden Hälften liegen sich gegenüber und sind spiegelverkehrt bezüglich der Spiegelachse [[gsm-2023-2 25]]
+- deckungsgleich: in der Geometrie das, was „kongruent“ (übereinstimmend) heißt; Form und Größe bleiben erhalten [[pkcsy2 2, 4]]
+- kongruent: allgemein „übereinstimmend“, in der Geometrie „deckungsgleich“ [[pkcsy2 2, 4]]
+- die Kongruenzabbildung: Abbildung, bei der Form und Größe der Figuren erhalten bleiben; Grundtypen sind Spiegelung, Drehung und Verschiebung [[pkcsy2 1]]
+- die Deckabbildung: Abbildung, die eine Figur mit sich selbst zur Deckung bringt; bei begrenzten Figuren nur Spiegelungen und Drehungen [[pkcsy2 1]]
+- der Bildpunkt: zu jedem Punkt einer symmetrischen Figur gibt es einen zugehörigen Bildpunkt, der gleich weit von der Achse entfernt ist [[gsm-2023-2 25]]
+- die Hälfte: eine symmetrische Figur hat zwei deckungsgleiche Hälften [[gsm-2023-2 25]]
+### Falten, Schneiden, Prickeln
+- der Faltschnitt: Figur, die durch Falten eines Blatts und Ausschneiden einer Teilfigur entsteht, die an der Faltkante anliegen muss [[pkcfsb 1]]
+- die Faltkante: Kante des gefalteten Blatts; sie ist die Symmetrieachse des Faltschnitts [[pkcfsb 1]]
+- der Abstand: gegenüberliegende Kanten haben den gleichen Abstand zur Symmetrieachse (Abstandstreue) [[pkcfsb 1]]
+- prickeln: nach dem Falten den Rand einer Figur mit einer Nadel durchstechen; so wird jedem Punkt ein Bildpunkt zugeordnet [[gsm-2025-2 4]]
+- der Zauberspiegel: MIRA-Spiegel, mit dem sich Punkt und Bildpunkt untersuchen lassen [[gsm-2023-2 5]]
+### Drehung und Verschiebung
+- die Drehsymmetrie: eine Figur passt nach einer Drehung auf sich selbst; der kleinste Drehwinkel ist ein ganzzahliger Teil des Vollwinkels (360° : n) [[pkcsy2 2]]
+- die Drehung: Grundtyp der Kongruenzabbildung [[pkcsy2 1]]
+- die Verschiebung: Grundtyp der Kongruenzabbildung (Translation); Parkette und Bandornamente lassen sie zu [[pkcsy2 1]]
+- die Punktspiegelung: Drehung um 180°; Z ist immer der Mittelpunkt der Strecke PP′ [[pkcsy2 2]]
 
 ## Bücher und Medien
 - PIKAS: Unterrichtsreihe „Faltschnitte“ und Modul „Kontinuität fundamentaler Ideen – Symmetrie“ (pikas.dzlm.de)

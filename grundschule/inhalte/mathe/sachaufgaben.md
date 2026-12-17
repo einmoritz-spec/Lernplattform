@@ -137,13 +137,34 @@ Weitere Aktivitäten: Rechengeschichten und Bildsachaufgaben zu vorgegebenen Rec
 - **Sprachsensibel:** Wörterlisten, Textvereinfachung, Aufgaben vorlesen.
 
 ## Wortschatz
-- Sachaufgabe: Aufgabe zu einer Situation aus dem Alltag
-- Rechengeschichte: kleine Geschichte, mit der man rechnen kann
-- Skizze: einfache Zeichnung zur Aufgabe
-- markieren, unterstreichen: wichtige Informationen hervorheben
-- Kapitänsaufgabe: Aufgabe, die man wegen fehlender Angaben nicht lösen kann
-- Fermi-Aufgabe: Aufgabe, für die man Daten schätzen oder erfragen muss
-- überschlagen: grob vorrechnen
+### Aufgaben und ihre Arten
+- die Sachaufgabe: Aufgabe zu einer Sachsituation, die mit mathematischen Mitteln gelöst wird; „gute Sachaufgaben“ erwachsen aus einer Thematik, die Neugier und Interesse wecken kann [[pkdsach 1]]
+- das Sachrechnen: die reale Umgebung wird mit „mathematischen Augen“ betrachtet, Sachprobleme werden mit mathematischen Mitteln gelöst [[pkdsach 1]]
+- die Rechengeschichte: erzählt in kindgerechter Sprache Ereignisse mit mathematischem Gehalt aus der Lebenswelt der Kinder; verbindet Mathematik und Deutsch [[pkdsach 3]]
+- die Fermi-Aufgabe: enthält keine oder nur unzureichende Zahlen für die Rechnung; benötigte Daten müssen erfragt, erhoben oder geschätzt werden, oft gibt es mehrere richtige Lösungen [[pkdsach 4]]
+- die Kapitänsaufgabe: Aufgabe, die wegen fehlender Informationen unlösbar ist; sie verhindert, dass Kinder nur auf die Zahlen schauen [[pkdwerfassen 1]]
+- die offene Aufgabe: erlaubt unterschiedliche Vorgehensweisen und Lösungswege und bietet Raum für eigene Fragestellungen [[pkdsach 4]]
+- die Denksportaufgabe: problemhaltige Aufgabe mit anspruchsvoller mathematischer Struktur, bei der mehrere voneinander abhängige Bedingungen berücksichtigt werden müssen [[pkdsach 5]]
+- das Sachrechenproblem: Aufgabe in einer Sachsituation, bei der nicht alle Daten vollständig angegeben sind [[pkdsach 4]]
+- unterbestimmt: zu wenige Angaben; fehlende Daten müssen selbstständig eingeholt werden [[pkdsach 2]]
+- überbestimmt: zu viele Angaben; Wichtiges muss herausgefiltert werden [[pkdsach 2]]
+### Lösen und Prüfen
+- erfassen: der Sachsituation die für die Bearbeitung relevanten Informationen entnehmen [[pkdbearb 1]]
+- lösen: die Aufgabenstellung in ein mathematisches Modell übersetzen und mithilfe des Modells lösen [[pkdbearb 1]]
+- validieren: das Ergebnis wieder zur Sachsituation in Beziehung setzen, als Antwort deuten und auf Plausibilität prüfen [[pkdbearb 2]]
+- modellieren: „sich ein Bild machen“; Beziehungen der realen Welt mit mathematischen Mitteln beschreiben [[gm-73 32]]
+- das mathematische Modell: beschreibt Beziehungen in der realen Welt mit mathematischen Mitteln [[gm-73 32]]
+- der Modellierungskreislauf: reales Problem → mathematisches Modell → mathematisches Ergebnis → Deutung und Prüfung in der Wirklichkeit [[gm-73 32]]
+- die Antwort: das Ergebnis wird als Antwort auf die Aufgabenstellung gedeutet; sie muss zur Ausgangsfrage passen [[pkdbearb 2]]
+- der Überschlag: Überschlagsrechnen gibt eine Vorstellung von der Größenordnung der Zahlen und hilft, das Ergebnis zu kontrollieren [[pkbpadd 1]]
+### Hilfen beim Bearbeiten
+- markieren: Wichtiges von Unwichtigem unterscheiden; bei längeren Texten besteht die Gefahr, dass zu viel markiert wird [[pkdwerfassen 1]]
+- die Skizze: Situationsskizze oder Zeichnung als grafische Bearbeitungshilfe, begonnene Skizzen können vervollständigt werden [[pkdbearb 4]]
+- das Pfeilbild: grafische Bearbeitungshilfe für Strecken, Teilstrecken und Zeitabschnitte [[pkdbearb 4]]
+- das Rechendreieck: grafische Bearbeitungshilfe für Verteilungsaufgaben [[pkdbearb 4]]
+- die Vierfeldertafel: grafische Bearbeitungshilfe für Verteilungsaufgaben [[pkdbearb 4]]
+- die Strichliste: Darstellung für Datenerhebungen und Häufigkeiten [[pkdbearb 4]]
+- die Lesestrategie: hilft, sich Inhalte aus Texten zu erschließen; Abschnitte: vor dem Lesen – während des Lesens – nach dem Lesen [[pkdbearb 2]]
 
 ## Bücher und Medien
 - PIKAS: Sachsituationen – Sachrechenprobleme erfassen, lösen, prüfen und hinterfragen; Sachrechentexte schreiben (pikas.dzlm.de)

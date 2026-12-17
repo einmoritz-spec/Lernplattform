@@ -163,11 +163,44 @@ Mulchen des Bodens um die Pflanzen herum kann Wasser sparen. [[lkb 41]] Zwei Tö
 - **Hinweis:** Zukunftsängste behutsam besprechen, Handlungsmöglichkeiten betonen.
 
 ## Wortschatz
-- Niederschlag: Regen, Schnee, Hagel
-- Eisheilige: Tage Mitte Mai
-- Klimawandel: langfristige Veränderung des Wetters auf der Erde
-- Spätfrost: Frost im späten Frühjahr
-- Regentonne: Behälter für Regenwasser
-- Phänologie: Beobachtung der Natur im Jahreslauf
-- Hitzeperiode: Längere sehr heiße Zeit
-
+### Tag, Jahr und Jahreszeiten
+- der Tageslauf: entsteht durch die Drehung der Erde um die eigene Achse; auf der sonnenzugewandten Seite ist Tag, auf der abgewandten Nacht [[lkb 160]]
+- der Jahreslauf: entsteht, weil die Erde eine Kreisbahn um die Sonne beschreibt und dabei etwa 365-mal um ihre eigene, geneigte Achse rotiert [[lkb 160]]
+- die Sommersonnenwende: am 21. Juni; mittags steht die Sonne bei uns am höchsten [[lkb 160]]
+- die Wintersonnenwende: am 21. Dezember; die Sonne steht mittags am niedrigsten, nur sehr flach und wenige Stunden am Himmel [[lkb 160]]
+- die Eisheilige: 11. Mai Mamertus bis 15. Mai Kalte Sophie; Merksatz: Pflanze nie vor der Kalten Sophie! [[mat 6.1]]
+- die Schafskälte: 4.–20. Juni; Kälteeinbruch Anfang Juni [[mat 6.1]]
+- die Schutzzeit: 1. März bis 30. September für Hecken, Wallhecken, Gebüsche, Röhricht und Schilf [[mat 6.1]]
+- die Zeigerpflanze: Das Jahr lässt sich daran ablesen, z. B. Beginn des Vorfrühlings mit der Blüte von Haselnuss und Zaubernuss [[mat 6.1]]
+- die phänologische Jahreszeit: Vorfrühling, Erstfrühling, Vollfrühling, Frühsommer, Hochsommer, Spätsommer, Frühherbst, Vollherbst, Spätherbst, Winter [[mat 6.1]] {bild: schulgarten/jahr/phaenologische-jahresuhr.webp}
+- die Jahresuhr: ordnet die phänologischen Jahreszeiten im Durchschnitt ein, z. B. Vorfrühling – Haselblüte, Erstfrühling – Forsythienblüte [[mat 6.1]]
+- der Gartenkalender: gilt meist für ein durchschnittliches Jahr in einer warmen Region wie der Rheinebene; der Beginn kann sich bis zu vier Wochen nach hinten verschieben [[lkb 186–188]] {bild: schulgarten/jahr/gartenkalender-ferien.webp}
+- der Arbeitsplan: schon im Jahr davor mit Ferien, Feiertagen, Aussaat-, Pflanz- und Ernteterminen und Festen [[lkb 183–185]]
+- die Nachkultur: Gründüngung wie Phacelia säen oder großflächig mulchen [[lkb 183–185]]
+### Entwicklung und Kreisläufe
+- der Entwicklungszyklus: Kreislauf bei Pflanzen und Tieren; der Kreislauf wird modellhaft verwendet (life cycle) [[lkb 160–161]]
+- die Befruchtung: Durch Befruchtung entstehen wieder Samen, eingeschlossen in einer Frucht [[mat 4.7]]
+- die Larve: beim Asiatischen Marienkäfer 21 Tage; sie frisst, wächst, häutet sich mehrfach und verpuppt sich [[lkb 160–161]] {bild: schulgarten/jahr/marienkaefer-zyklus.webp}
+- die Puppe: In ihr verwandelt sich das Insekt in das erwachsene Tier [[lkb 160–161]]
+- die Spirale: Genau genommen sind Entwicklungszyklen Spiralen: Beim nächsten Durchlauf ist es die nächste Generation [[lkb 160–161]]
+- der Kreislauf des Wassers: Wasser verdunstet, Wolken und Niederschläge bilden sich, Wasser gelangt ins Grundwasser oder fließt ab [[lkb 161]] {bild: schulgarten/jahr/wasserkreislauf.webp}
+- die Evaporation: Wasser verdunstet über offenen Wasserflächen und feuchten Böden [[lkb 161]]
+- die Transpiration: Auch die Pflanzen geben Feuchtigkeit ab [[lkb 161]]
+- das Grundwasser: Oberflächenwasser wird im Boden gespeichert und gelangt langsam hinein; Trinkwasser wird bei uns vorwiegend daraus gewonnen [[lkb 161]]
+### Wasser, Wetter und Klima
+- die Tropfbewässerung: mindert die Verdunstung, statt Sprenger [[lkb 161]]
+- mulchen: mindert die Verdunstung; das Wasser bleibt länger im Boden [[lkb 161]]
+- das Regenwasser: wird gesammelt, z. B. mit: Gartenhütte mit Dachrinne und Tonne, Fallrohr mit „Wasserdieb“, Zisterne [[lkb 162]]
+- die Versiegelung: soll vermieden werden, z. B. durch Wege mit wassergebundenem Belag und Versickerungsflächen [[lkb 162]]
+- die Suffizienz: mit möglichst wenig auszukommen und Kreisläufe klein und geschlossen zu halten [[lkb 162]]
+- die Bodenfruchtbarkeit: bleibt erhalten, wenn alle Biomaterialien im Garten kompostiert werden [[lkb 162]]
+- der Niederschlag: wird als Niederschlagshöhe in Millimetern angegeben; 1 mm entspricht einem Liter Wasser pro Quadratmeter Bodenfläche [[lanuvns 2]]
+- der Klimawandel: Sommer sind heiß und trocken oder sehr nass, Winter mild, dazu kommen Stürme [[nabkg 1]]
+- die abiotischen Faktoren: Licht, Wasser und Wärme [[lkb 147]]
+### Arbeiten im Gartenjahr
+- vertikutieren: Einmal im Jahr sollte der Rasen im Garten durchlüftet werden [[gaf 43]]
+- der Winterschutz: Laub auf freie Stellen in Beeten oder unter Sträuchern verteilen [[gaf 51]]
+- das Winterlager: empfindliche Kübelpflanzen wie Oleander, Rosmarin oder Agaven kommen bei drohendem Frost dorthin [[gaf 51]]
+- das Wintergemüse: Grünkohl, Rosenkohl, Feldsalat, Pastinaken oder Topinambur [[gaf 50]]
+- der Gründünger: Wer nichts mehr pflanzen oder säen möchte, sollte Gründünger wie Phacelia aussäen [[gaf 49]]
+- der Steckling: viele Pflanzen kann man als Stecklinge vermehren, z. B. Buchs, Lavendel, Hortensien, Flieder oder Salbei [[gaf 49]]

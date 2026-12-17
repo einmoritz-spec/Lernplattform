@@ -81,13 +81,25 @@ Die Reflexion erfolgt als Selbsteinschätzung des Kindes und kann vom Feedback d
 - **Erklären lernen mit dem Erklärfächer** (Kl. 2–4): Schritt für Schritt werden die Kinder mit einem Erklärfächer und Feedbackbögen ans gute Erklären herangeführt – fächerübergreifend. [[gsm-2026-1 7]]
 
 ## Wortschatz
-- Stichwortzettel: Zettel mit wichtigen Wörtern als Gedächtnisstütze
-- Präsentation: Vorstellen eines Themas
-- Blickkontakt: die Zuhörer anschauen
-- Vortrag: Mündliche Darstellung eines Themas
-- Referat: Ausführlicher Vortrag
-- Quelle: Herkunft von Informationen
-- Lampenfieber: Aufregung vor einem Auftritt
+### Präsentieren
+- das Präsentieren: Kompetenz, die aus vielen Teilfertigkeiten besteht, die einzeln geübt werden können und müssen [[gsm-2025-4 2–3]]
+- der Inhalt: ein Thema erschließen, recherchieren und die Ergebnisse in eine schlüssige Reihenfolge bringen (roter Faden) [[gsm-2025-4 2–3]]
+- die Visualisierung: Inhalte schlüssig, knapp und strukturiert anordnen und bebildern – auf Plakat, Tafel, Präsentation, unter der Dokumentenkamera oder als Handout [[gsm-2025-4 2–3]]
+- die Selbstregulierung: Das Selbstkonzept entscheidet mit, wie ein Vortrag wirkt [[gsm-2025-4 2–3]]
+- der Adressatenbezug: Alles wird auf die Zuhörenden zugeschnitten; der Vortragende reagiert auf ihre Fragen [[gsm-2025-4 2–3]]
+- der Blickkontakt: zeigt Interesse und Aufmerksamkeit; das Publikum hört dann aktiver zu [[gsm-2025-4 7]]
+- das Handout: Blatt mit den wichtigsten Informationen; in Klasse 4 zugleich Spickzettel [[gsm-2025-4 3–5]]
+- der Spickzettel: Zettel, auf den die Kinder während der Präsentation schauen dürfen; gibt Sicherheit [[gsm-2025-4 3–5]]
+- die Gesprächsbausteine: erleichtern Überleitungen und helfen bei Unsicherheit [[gsm-2025-4 3–4]]
+- die Forscherkonferenz: Schülerinnen und Schüler berichten ihren Mitschülern von Ergebnissen und Beobachtungen mit allmählicher Verwendung der Forschersprache (= Fachsprache) [[sks 76]]
+- der Erklärfächer: führt die Kinder zusammen mit Feedbackbögen schrittweise ans gute Erklären heran [[gsm-2026-1 7]]
+### Üben und Rückmeldung
+- die Rückmeldung: Selbsteinschätzung des Kindes, begleitet vom Feedback der Mitschüler:innen [[gsm-2025-4 4]]
+- das Sprachritual: Kalender-Dienst, Begrüßungs-Dienst, Lied der Woche schaffen Sprechanlässe [[sks 54]]
+- der Pfeilchef: Kind, das zu Beginn des Tages sowie beim Stundenwechsel den Tagesablauf vorträgt [[sks 53]]
+- der Sprecherthron: Das Kind mit Sprecherkarte sitzt darauf und darf bei der Präsentation Satzanfänge oder Wortkarten nutzen [[sks 77]]
+- die Muggelsteine: Die Kinder verteilen drei Steine an Stellen im Werk, die besonders gut gelungen sind oder an denen weitergearbeitet werden soll [[sks 77]]
+- die Tipp-Kiste: Kiste, in der wertschätzende Tipps zur Weiterarbeit auf kleinen Zetteln gesammelt werden [[sks 77]]
 
 ## Bücher und Medien
 - Vorlagen „Buchvorstellung“ der Stiftung Lesen

@@ -516,15 +516,44 @@ Besonders: freundlich und recht anspruchslos
 - **Sensibilität:** Nicht alle Kinder haben oder dürfen ein Haustier; manche haben Angst vor Hunden oder Allergien. Familien haben unterschiedliche Haltungen zu Tieren.
 
 ## Wortschatz
-- Haustier: lebt beim Menschen als Begleiter
-- artgerecht: passend zu den Bedürfnissen der Tierart
-- Gruppentier: lebt mit Artgenossen zusammen
-- nachtaktiv: wach in der Nacht, schläft am Tag
-- Körpersprache: Mitteilen mit Haltung von Körper, Ohren und Schwanz
-- Rasse: gezüchtete Form einer Tierart mit bestimmten Merkmalen
-- Qualzucht: Zucht, durch die Tiere leiden
-- Kastration: Operation, nach der ein Tier keine Jungen mehr bekommen oder zeugen kann
-- Terrarium: Behälter mit nachgebautem Lebensraum, ohne Wasser
+### Verantwortung und Haltung
+- das Haustier: Ein Haustier tut gut, bedeutet aber immer Verantwortung [[htf 3]]
+- die Verantwortung: Vor der Anschaffung klärt die Familie, welches Tier zu ihrem Alltag passt, wer sich kümmert und wie es gepflegt wird [[htf 3]]
+- artgerecht: Runde Goldfischgläser und Säulenaquarien sind nicht artgerecht: zu wenig Platz, keine Rückzugsorte, schlechte Orientierung [[htf 32–39]]
+- das Tierheim: Die Beschäftigten kennen Geschichte und Charakter der Tiere und helfen bei der Wahl [[htf 30–31]]
+- der Züchter: Gute Züchter haben wenige Tiere, die mit Mutter, Geschwistern und Menschen zusammenleben [[htf 30–31]]
+- der Welpe: Ein Hundewelpe darf erst im Alter von über acht Wochen vom Muttertier getrennt werden [[tschhuv2 1]]
+- der Tierarzt: untersucht, impft Hund, Katze und Kaninchen, entfernt Zahnbelag und kürzt Krallen [[htf 40–41]]
+- der Mikrochip: Chip mit Code, eingetragen in eine Datenbank; er hilft, weggelaufene Hunde und Katzen zurückzubringen [[htf 21]]
+- das Gesundheitszeugnis: Für manche Reisen braucht das Tier Mikrochip, Impfungen oder ein Gesundheitszeugnis [[htf 7]]
+- die Streu: Bei Ratten lässt man etwas alte Streu liegen, damit der Käfig nach Zuhause riecht [[htf 9]]
+- nachtaktiv: Tiere wie Hamster oder Chinchilla schlafen, wenn Kinder wach sind; geweckt werden stresst sie [[htf 15]]
+- gesellig: Kaninchen, Meerschweinchen, Ratten, Degus und Farbmäuse leben zu zweit oder in Gruppen [[htf 6–17]]
+- der Einzelgänger: Der Hamster ist meist Einzelgänger und nachtaktiv [[htf 6–17]]
+- die Körpersprache: Hunde sprechen mit dem Körper: Schwanz, Kopf, Ohren, groß oder klein machen [[htf 24–25]]
+### Hund
+- die Hunderasse: Für verschiedene Aufgaben wurden Rassen gezüchtet, zum Beispiel Hirten- und Hütehunde, Assistenz- und Diensthunde, Begleithunde, Jagdhunde, Wach- und Schutzhunde [[htp 1]]
+- der Mischling: Hund, der nicht automatisch gesünder ist; wichtig ist die Gesundheit der Eltern [[htf 29]]
+- die Qualzucht: Wird ein Tier so gezüchtet, dass es leidet, ist das nach dem Tierschutzgesetz verboten [[htf 29]]
+- die Hundeschule: Ein Hund sollte in die Hundeschule gehen [[htp 1]]
+- der Hundeführerschein: Damit lernt man den Umgang mit Hunden; in einigen Teilen Deutschlands ist er für Halterinnen und Halter Pflicht [[htf 25]]
+- die Tollwut: tödliche Viruskrankheit, die auch Menschen anstecken kann; in Deutschland gibt es sie dank Impfungen nicht mehr [[htf 27]]
+- der Jagdtrieb: wird geweckt, wenn man vor einem Hund wegrennt, schreit oder mit den Armen fuchtelt [[htf 24–25]]
+### Katze
+- die Falbkatze: Tier, von dem die Hauskatze abstammt; es jagte in den Vorratslagern der Menschen Mäuse [[htf 43]]
+- die Kastration: verhindert ungewollten Nachwuchs, beendet meist das Markieren mit Urin, und Kater kämpfen weniger [[htf 47–49]]
+- der Kratzbaum: gehört zum Wohnen der Katze, ebenso Verstecke und ein Beobachtungsplatz am Fenster [[htf 42–49]]
+- das Katzennetz: Ein Balkon ist nur damit für Katzen geeignet [[htf 42–49]]
+- der Milchtritt: Zeichen von Wohlbefinden bei Katzen [[htf 50–51]]
+- der Nasenstupser: Zeichen von Wohlbefinden bei Katzen [[htf 50–51]]
+### Aquarium, Vogel und Terrarium
+- das Aquarium: ein kleines Ökosystem; man muss Wasserwerte prüfen, Wasser wechseln und den Filter reinigen [[htf 32–39]]
+- das Ökosystem: In der Natur reinigen Mikroorganismen und Regen das Wasser, im Aquarium müssen wir das selbst übernehmen [[htf 32–39]]
+- der Filter: Im Aquarium muss er gereinigt werden [[htf 32–39]]
+- das Terrarium: Der Lebensraum der Tiere muss mit viel Technik und Wissen nachgebaut werden [[htf 52–53]]
+- der Artenschutz: Vor der Anschaffung eines Terrarientiers klären, ob es unter Artenschutz steht [[htf 52–53]]
+- der Freiflug: Kanarienvögel und Sittiche brauchen täglich Freiflug und Badegelegenheit [[htf 54–59]]
+- der Magengrit: Körnerfresser brauchen ihn [[htf 54–59]]
 
 ## Bücher und Medien
 - BMLEH: *Entdecke die Haustiere – Die kleine Tierfibel* (kostenlos) mit Arbeitsheft und Postern

@@ -221,20 +221,67 @@ Salzhaltige Gewässer gibt es nicht nur am Meer. Im Binnenland entstehen **Salzl
 - **Fordern:** Sommer- und Winterschichtung erklären (4 °C), Sauerstoff im Tageslauf, Überdüngung und ihre Folgen, Seentypen vergleichen.
 
 ## Wortschatz
-- Tümpel: kleines Gewässer, das regelmäßig austrocknet
-- Weiher: natürlich entstandenes, flaches Gewässer
-- Teich: vom Menschen angelegtes Gewässer
-- Uferzone: Bereich am Rand des Sees (Fachwort: Litoral)
-- Freiwasser: das freie Wasser über dem Boden (Fachwort: Pelagial)
-- Tiefenzone: dunkler Bereich am tiefen Boden (Fachwort: Profundal)
-- Sprungschicht: Schicht im See, in der die Temperatur stark abnimmt
-- Zirkulation: Durchmischung des Seewassers
-- Plankton: winzige Lebewesen, die im Wasser schweben
-- Röhricht: Schilfgürtel am Ufer
-- Verlandung: Ein Gewässer wird flacher und wird zu Land
-- Torf: Boden aus abgestorbenen Pflanzen im Moor
-- Überdüngung: zu viele Nährstoffe im Wasser (Fachwort: Eutrophierung)
-- Laichgewässer: Wasser, in dem Frösche, Kröten oder Fische ihre Eier ablegen
+### Gewässertypen
+- das stehende Gewässer: Gewässer, in dem die Strömung kaum eine Rolle spielt; es speichert Wasser (Fließgewässer transportieren es) [[tpw 10]]
+- das Stillgewässer: anderes Wort für stehendes Gewässer [[tpw 10]]
+- der Tümpel: flaches, nur zeitweise wasserführendes Kleingewässer, das regelmäßig austrocknet; dort leben weder Fische noch dauerhaft echte Wasserpflanzen [[tpw 16–17]]
+- der Weiher: natürlich entstandenes, dauerhaftes Gewässer, meist nicht tiefer als 2 m („See ohne Tiefe“); das Licht erreicht den ganzen Boden [[tpw 18]]
+- der Teich: künstlich vom Menschen angelegtes, flaches Gewässer ohne Tiefenzone mit oft regulierbarem Zu- und Ablauf [[tpw 12]]
+- der See: dauerhaftes Gewässer mit einer Tiefen- oder Freiwasserzone [[tpw 12]]
+- der Stausee: künstliches Gewässer mit starken Wasserspiegelschwankungen [[tpw 21]]
+- die Talsperre: künstliches Gewässer mit starken Wasserspiegelschwankungen; in Thüringen die Bleilochtalsperre [[tpw 21]] {bild: sachunterricht/gewaesser-tpw/teich-see/talsperre-bleiloch.webp}
+- der Baggersee: mit Wasser gefüllte Grube nach dem Abbau von Ton, Lehm, Sand, Kies oder Gestein [[tpw 21]] {bild: sachunterricht/gewaesser-tpw/teich-see/baggersee-herbst.webp}
+- die Salzlacke: Binnengewässer, wo salzhaltiges Quellwasser aufsteigt; seicht, trocknet regelmäßig aus [[tpw 23]] {bild: sachunterricht/gewaesser-tpw/teich-see/salzlacke.webp}
+- das Hochmoor: Moor mit meterdicker Torfschicht ohne Verbindung zum Grundwasser (Regenmoor); nährstoffarm und vom Niederschlag abhängig [[tpw 22]]
+- der Torf: Schicht aus abgestorbenem organischem Material im Hochmoor [[tpw 22]]
+- der Torfstich: künstlich entstandener Moorteich vom früheren Torfabbau [[tpw 22–23]] {bild: sachunterricht/gewaesser-tpw/teich-see/torfstich-hochmoor.webp}
+### Zonen und Schichten
+- die Uferzone: reicht vom Gewässerrand bis zu den „Unterwasserwiesen“; hier wachsen Pflanzen und leben die meisten Tiere (Fachwort: Litoral) [[tpw 12–13]] {bild: sachunterricht/gewaesser-tpw/teich-see/zonen-see.webp}
+- die Freiwasserzone: das freie Wasser über dem Boden (Fachwort: Pelagial) [[tpw 12–13]]
+- die Tiefenzone: lichtlos, kein pflanzliches Leben mehr möglich (Fachwort: Profundal) [[tpw 12–13]]
+- der Gewässerboden: besteht aus Uferzone und Tiefenzone [[tpw 12]]
+- die Sprungschicht: teilt im Sommer das freie Wasser in warmes Oberflächenwasser und kühles Tiefenwasser; die Temperatur nimmt dort sehr stark ab [[tpw 13–14]] {bild: sachunterricht/gewaesser-tpw/teich-see/see-sommer.webp}
+- die Nährschicht: obere, vom Licht erreichte Wasserschicht, in der Photosynthese stattfindet [[tpw 13]]
+- die Zehrschicht: lichtloses Tiefenwasser, in dem nur abgebaut wird [[tpw 13]]
+- die Kompensationsebene: Grenze zwischen Nährschicht und Zehrschicht; zugleich Grenze zwischen Ufer- und Tiefenzone [[tpw 13]]
+- die Photosynthese: Nur in der vom Licht erreichten Wasserschicht bauen Wasserpflanzen und pflanzliches Plankton organische Stoffe auf [[tpw 13]]
+### Der See im Jahreslauf
+- die Zirkulation: vollständige Durchmischung des Sees, größere Seen werden zweimal im Jahr durchmischt [[tpw 13]]
+- die Frühjahrszirkulation: Sobald das Oberflächenwasser 4 °C erreicht, kann der Wind den gesamten Wasserkörper durchmischen [[tpw 14]] {bild: sachunterricht/gewaesser-tpw/teich-see/fruehjahrszirkulation-bodensee.webp}
+- die Herbstzirkulation: Das Oberflächenwasser kühlt ab, sinkt und der See wird umgewälzt [[tpw 14]]
+- die Sommerstagnation: stabile Schichtung im Sommer [[tpw 13–14]]
+- die Winterstagnation: stabile Schichtung im Winter; das Tiefenwasser bleibt bei 4 °C [[tpw 14]]
+- die Dichteanomalie: Wasser ist bei 4 °C am dichtesten, also am schwersten [[tpw 14]]
+- die Winterstarre: Einige Fischarten, z. B. die Schleie, verfallen in diesen Ruhezustand [[tpw 14]]
+- wechselwarm: Die Körpertemperatur der Fische sinkt im Winter auf 4 °C [[tpw 14]]
+### Lebensgemeinschaften
+- das Plankton: im Wasser schwebende Kleinstlebewesen [[tpw 14–15]]
+- das Phytoplankton: ein- und mehrzellige Algen im Plankton [[tpw 14–15]]
+- das Zooplankton: kleine Tiere im Plankton wie Rädertiere und Kleinkrebse [[tpw 14–15]]
+- das Nekton: aktive Schwimmer im freien Wasser, z. B. Fische und Schwimmkäfer [[tpw 14–15]]
+- das Neuston: Tiere und Pflanzen an der Wasseroberfläche, die die Oberflächenspannung nutzen [[tpw 15]]
+- die Oberflächenspannung: wird von Tieren und Pflanzen an der Wasseroberfläche genutzt [[tpw 15]]
+- das Benthal: Gewässerboden mit besonders artenreicher Lebensgemeinschaft [[tpw 15]]
+- das Nahrungsnetz: Planktonalgen und Zooplankton stehen am Anfang der Nahrungsketten im See [[tpw 14–15]]
+- das Gleichgewicht: Fehlen die Räuber, vermehren sich Kleinfische stark; Algen können wuchern, Sauerstoffmangel entsteht [[gwf 83]]
+- das Laichgewässer: Gewässer, in dem Amphibien ihre Eier ablegen; Tümpel sind wichtige Laichgewässer für seltene Amphibien [[tpw 17]]
+- das Dauerstadium: Tümpelbewohner überstehen damit Trockenzeiten, z. B. Dauereier der Wasserflöhe oder Cysten [[tpw 17]]
+- der Krötenzaun: hilft wandernden Amphibien an Straßen [[gwf 89]]
+- der Amphibientunnel: hilft wandernden Amphibien an Straßen [[gwf 89]]
+### Pflanzenzonen
+- der Bruchwald: landseitiger Pflanzengürtel, von Schwarzerlen gebildet [[tpw 15–16]] {bild: sachunterricht/gewaesser-tpw/teich-see/pflanzenzonen.webp}
+- der Buschwald: Pflanzengürtel zum Ufer hin aus Faulbäumen und Weidenarten [[tpw 15–16]]
+- der Großseggengürtel: meist breiter Gürtel mit Sauergräsern, vor allem Seggen [[tpw 15–16]]
+- der Röhrichtgürtel: von Schilf beherrschte Wechselwasserzone [[tpw 15–16]] {bild: sachunterricht/gewaesser-tpw/teich-see/teich-pflanzenzonen.webp}
+- die Schwimmblattzone: in ruhigen Buchten Seerosen, Teichrosen, Seekanne und Laichkräuter [[tpw 15–16]]
+- der Unterwasserpflanzengürtel: ganz untergetauchte Pflanzen wie Laichkräuter, Hornblatt und Tausendblatt; reicht bis 4–8 m Tiefe [[tpw 15–16]]
+- die Tiefenalgenzone: nur in klaren, nährstoffarmen Seen mit Armleuchteralgen („Unterwasserwiesen“) [[tpw 15–16]]
+### Nährstoffe und Überdüngung
+- der Nährstoff: Nitrat und Phosphat sind Voraussetzung für alle Wasserpflanzen [[tpw 9–10]]
+- die Eutrophierung: „Überdüngung“ durch zu viele Nährstoffe [[tpw 10]]
+- die Algenblüte: starkes Pflanzenwachstum bei zu vielen Nährstoffen [[tpw 10]]
+- der Sauerstoffmangel: Abbau abgestorbener Pflanzen verbraucht viel Sauerstoff; im Extremfall sterben Fische [[tpw 10]]
+- verlanden: Ein Gewässer wird durch abgestorbenes organisches Material flacher und wird zu Moor oder Land [[tpw 22]]
 
 ## Bücher und Medien
 - BMLEH: *Entdecke das Wasser – Die kleine Gewässerfibel* (kostenlos)

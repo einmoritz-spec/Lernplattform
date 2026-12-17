@@ -128,8 +128,31 @@ Ein Ablauf für Gedichte in Anlehnung an das Heidelberger Modell, mit Karten in 
 ![Literarisches Gespräch](deutsch/literarisches-gespraech.svg)
 
 ## Wortschatz
-- literarisches Gespräch: gemeinsame, offene Suche nach Sinnmöglichkeiten eines Textes [[steinb10 9]]
-- erste Runde: Jede und jeder äußert sich reihum kurz zum Text [[steinb10 8]]
-- Schlussrunde: alle äußern sich abschließend, als Spiegel der ersten Runde [[steinb10 9]]
-- Schreibgespräch: schriftliches Gespräch auf einem gemeinsamen Papierbogen, ohne zu sprechen [[spin10 204]]
-- partizipierende Leitung: Die Lehrkraft leitet und beteiligt sich zugleich mit eigenen Beiträgen [[steinb10 3]]
+### Modell und Haltung
+- das literarische Gespräch: gemeinsame, offene Suche nach Sinnmöglichkeiten eines Textes; Ziel ist keine geschlossene Interpretation [[steinb10 9]]
+- das Heidelberger Modell: erprobter Ansatz, Gespräche über Literatur zu planen, zu leiten und auszuwerten; entstand an der Pädagogischen Hochschule Heidelberg [[steinb10 2]]
+- das fragend-entwickelnde Unterrichtsgespräch: Die Lehrkraft hat eine Deutung als Ziel und führt mit Fragen schrittweise dorthin; Kinder erleben es oft als Gängelung [[spin10 204–205]]
+- die partizipierende Leitung: Die Lehrkraft leitet das Gespräch und bringt sich zugleich mit eigenen echten Wahrnehmungen und Fragen ein [[steinb10 3–4]]
+- die Moderation: Die Leitung ist keine Lenkung, sondern Moderation: zurückhaltende Kinder einbinden, auf widersprüchliche Beiträge hinweisen, sich selbst zurückhaltend als Teilnehmende äußern [[spin10 203]]
+- die Lesart: Kinder lernen, sich über unterschiedliche Lesarten zu verständigen [[steinb10 4–6]]
+- das Nicht-Verstehen: Irritation und Nicht-Verstehen äußern und aushalten; es gehört zum literarischen Gespräch [[steinb10 4–6]]
+- die Irritation: besonders anregend sind Texte mit Irritationen, etwa Stellen, die dem Weltwissen der Kinder widersprechen [[spin10 203]]
+- die Mehrdeutigkeit: Geeignet sind Texte, die durch Mehrdeutigkeit, Rätselhaftigkeit und ungewöhnliche Sprache einen Anreiz bieten [[steinb10 7]]
+### Ablauf
+- der Sitzkreis: alle sehen einander; Wertschätzung für alle Beteiligten und den Text [[steinb10 7]]
+- die Textbegegnung: Die Lehrkraft liest den Text ein- oder mehrmals vor, dann lesen alle still; Ziel: den Text möglichst präsent machen [[steinb10 8]]
+- die erste Runde: Ein Impuls gibt allen – auch der Lehrkraft – die Gelegenheit zu einem kurzen Beitrag [[steinb10 8]]
+- das offene Gespräch: Alle dürfen sich beteiligen; Raum für Deutungen, Ideen, Irritationen und Nicht-Verstehen [[steinb10 8]]
+- die Schlussrunde: Noch einmal kommen alle zu Wort – als Spiegel der ersten Runde, mit einem Fazit, in das auch offene Fragen einfließen dürfen [[steinb10 9]]
+- das Vorbereitungsblatt: hilft beim Planen: Gründe für die Textwahl, mögliche Gesprächspunkte, Impulse für die erste Runde, für den Text, für eigene Erfahrungen und für die Schlussrunde [[steinb10 12]]
+- der Innenkreis: führt das Gespräch; der Außenkreis hört zu und kommt danach zu Wort [[spin10 203]]
+- der Außenkreis: hört zu und kommt nach dem Innenkreis zu Wort [[spin10 203]]
+- das Schreibgespräch: schriftliches Gespräch auf einem gemeinsamen Papierbogen, ohne zu sprechen [[spin10 204]]
+### Impulse
+- der Impuls: Die Lehrkraft setzt Impulse; zwei Sorten werden vorbereitet: solche, die eher zum Text hinführen, und solche, die eher eigene Erfahrungen einbeziehen [[steinb10 8]]
+- der initiierende Impuls: bringt einen Aspekt überhaupt erst ins Gespräch [[zabka22 155–156]]
+- der steuernde Impuls: lenkt die Aufmerksamkeit auf Beiträge anderer, bittet um Klärung oder Weiterführung oder erinnert an Gesprächsregeln [[zabka22 155–156]]
+- der Reflexionsimpuls: hält inne: Wo stehen wir, was haben wir herausgefunden, wie geht es weiter? [[zabka22 155–156]]
+- ausdrückend: Art des Interpretierens im Gespräch: eigene Eindrücke [[spin06ll 13]]
+- erörternd: Art des Interpretierens im Gespräch; mehrere Deutungen werden geprüft, ohne Mehrdeutigkeit aufzulösen [[spin06ll 13]]
+

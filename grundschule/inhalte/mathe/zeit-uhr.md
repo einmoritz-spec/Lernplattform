@@ -100,12 +100,32 @@ Am analogen Ziffernblatt ist eine Zeitspanne ansatzweise sichtbar: als Winkelfel
 - **Beobachten:** Kinder, die digitale Uhren gewohnt sind, haben mit Zeigern oft Schwierigkeiten – analog üben.
 
 ## Wortschatz
-- Zeitpunkt: Wann passiert etwas?
-- Zeitspanne: Wie lange dauert etwas?
-- Stunde (h), Minute (min), Sekunde (s): Zeiteinheiten
-- halb, viertel nach, viertel vor: Uhrzeiten
-- Viertelstunde, halbe Stunde: Zeitspannen
-- Fahrplan: Tabelle mit Abfahrts- und Ankunftszeiten
+### Zeitpunkt und Zeitspanne
+- der Zeitpunkt: wie die Uhrzeit oder das Datum (Wann?) ein Wert auf einer Messskala; „13.15 Uhr“ ist keine Größe, sondern ein Punkt auf einer Skala [[gm-80 4]]
+- die Zeitspanne: (Wie lange?) die Größe zwischen zwei Messpunkten; nur mit Zeitspannen kann man rechnen [[gm-80 4]]
+- die Differenzbildung: durch sie kann eine Zeitspanne zwischen zwei Zeitpunkten berechnet werden [[pkepkgv 1]]
+- der Stützpunkt: für überschaubare Zeitspannen festgelegte Vorstellung, z. B. die Dauer einer Sekunde, kurze Abläufe wie Zähneputzen, Schulstunde, große Pause [[pkepkgv 1]]
+- zyklisch: Zeit als immer Wiederkehrendes (Tag und Nacht, Woche, Jahreszeiten, Feste), meist als Kreis dargestellt [[gm-80 4]]
+- linear: Zeit als Abfolge von Vergangenheit, Gegenwart und Zukunft, dargestellt als Zeitstrahl oder Zeitleiste [[gm-80 4]]
+### Uhr
+- die Uhr: gibt Zeitpunkte an; üblicherweise verwenden wir für Zeitspannen Stopp- oder Sanduhren [[pkepkgv 1]]
+- die analoge Uhr: am Ziffernblatt ist eine Zeitspanne ansatzweise sichtbar, als Winkelfeld, das der große Zeiger überstreicht [[gm-80 4–5]]
+- die digitale Uhr: digital lässt sich eine Zeitspanne leichter als Unterschied zweier Uhrzeiten bestimmen, aber nicht sehen [[gm-80 4–5]]
+- das Zifferblatt: hat nur zwölf längere Striche, auf die der Stundenzeiger bei einer vollen Stunde zeigt [[gm-80 4]]
+- die Lernuhr: bei ihr sollte sich der kleine Zeiger immer mitdrehen, wenn man den großen bewegt [[gm-80 4–5]]
+- halb: „halb 1“ bedeutet 12:30 [[pkddomzeit 1–2]]
+- viertel nach: „Viertel nach 12“ [[pkddomzeit 1–2]]
+- viertel vor: „Viertel vor 1“ [[pkddomzeit 1–2]]
+### Einheiten und Kalender
+- die Sekunde (s): Einheit der Zeit; 1 min = 60 s [[ptbsi 31]]
+- die Minute (min): Einheit der Zeit; 1 h = 60 min [[ptbsi 31]]
+- die Stunde (h): Einheit der Zeit; 1 Tag (d) = 24 h [[ptbsi 31]]
+- der Tag: 24 Stunden [[pkddomzeit 1–2]]
+- die Woche: ein Jahr hat 52 Wochen [[pkdkdszeit 3]]
+- der Monat: das Jahr ist in zwölf Monate unterteilt [[gm-80 37]]
+- das Schaltjahr: Jahr, dessen Jahreszahl durch 4 teilbar ist – außer sie ist durch 100 teilbar; durch 400 teilbare Jahre (wie 2000) sind aber doch Schaltjahre [[gm-80 37]]
+- die halbe Minute: 30 s [[pkddomzeit 1–2]]
+- die halbe Stunde: 30 min [[pkddomzeit 1–2]]
 
 ## Bücher und Medien
 - PIKAS Sprachförderung: Domino „Zeit“ und Lernwörter „Zeit“ (pikas.dzlm.de)

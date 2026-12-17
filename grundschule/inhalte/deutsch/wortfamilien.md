@@ -108,13 +108,29 @@ Zur Wortbildung gehören auch **Wortkürzungen**. Bei Wortkürzungen können ste
 - **Hinweis:** Wortfamilien sind auch für mehrsprachige Kinder eine Brücke (Ähnlichkeiten zu anderen Sprachen).
 
 ## Wortschatz
-- Wortstamm: Teil, der in allen Familienwörtern vorkommt
-- Vorsilbe: Baustein vor dem Stamm
-- Nachsilbe: Baustein nach dem Stamm
-- Wortfamilie: Wörter mit gleichem Stamm
-- Präfix: Vorsilbe
-- Suffix: Nachsilbe
-- Stammschreibung: Gleicher Stamm, gleiche Schreibung
+### Wortbildung
+- die Wortbildung: Neue Wörter werden aus bestehenden Wörtern und Wortbausteinen gebildet – durch Zusammensetzung, Ableitung und Wortkürzung [[gsg 72]]
+- die Wortfamilie: besteht aus Wörtern verschiedener Wortarten, die sprachlich miteinander verwandt sind und alle den gleichen Wortstamm haben [[gsg 73]]
+- der Wortstamm: Im Mittelpunkt der Ableitung; gemeinsamer Teil aller Wörter einer Wortfamilie [[gsg 73, 78]]
+- der Wortbaustein: Präfix, Fugenzeichen, Suffix oder Endung [[gsg 126–127]]
+- das Morphem: kleinste bedeutungstragende Einheit im Sprachsystem [[gsm-2022-4 12]]
+- das Stammmorphem: der lexikalische Kern, z. B. {spiel} in spielen, verspielt [[gsm-2022-4 12]]
+- die Stammschreibung: Ein Wort übernimmt das Merkmal der gesamten Familie (kannte von kennen); sie macht das Schreiben schwieriger, vereinfacht und beschleunigt aber das Lesen [[gsm-2024-5 46–47]]
+- die morphologische Konstanz: anderer Name für die Stammschreibung [[gsm-2024-5 46–47]]
+- die Silbe: Sprecheinheit; Silben und Morpheme können übereinstimmen, müssen aber unabhängig voneinander betrachtet werden [[gsm-2022-4 13]]
+### Zusammensetzung
+- die Zusammensetzung: zwei oder mehrere selbstständige Wörter werden miteinander verbunden [[gsg 74]]
+- das Grundwort: das letzte Wort einer Zusammensetzung; bestimmt die Wortart und bei Nomen auch Geschlecht und Singular und Plural [[gsg 75]]
+- das Bestimmungswort: das erste Wort; erklärt und bestimmt das Grundwort näher [[gsg 75]]
+- das Fugenzeichen: Buchstaben, die zwischen Bestimmungs- und Grundwort eingefügt werden (-e-, -n-, -en-, -es-, -s-, -ens-, -er-) [[gsg 76]]
+### Ableitung
+- die Ableitung: Bildung neuer Wörter vom Wortstamm aus; im Mittelpunkt steht der Wortstamm [[gsg 78]]
+- das Präfix: vorangestellter Wortbaustein, der nicht alleine stehen kann (bequem → unbequem); Vorsilbe [[gsg 78, 79]]
+- das Suffix: nachgestellter Wortbaustein, der nicht alleine stehen kann (Kleid → Kleidchen); Nachsilbe [[gsg 78, 80, 81]]
+- die Endung: verändert das Verb, je nachdem wie es konjugiert wird [[gsg 126–127]]
+- der Wortartwechsel: Der Wortstamm wird verändert oder das Wort wechselt nur die Wortart (fliegen → der Flug) [[gsg 78, 82]]
+### Wortkürzung
+- die Wortkürzung: Es bleiben einzelne Buchstaben, Silben oder ein zusammenhängender Teil des Wortes stehen (ZDF, Kita, Mathe) [[gsg 83]]
 
 ## Bücher und Medien
 - Grundschulwörterbücher mit Wortfamilien

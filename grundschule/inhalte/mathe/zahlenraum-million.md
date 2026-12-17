@@ -99,14 +99,31 @@ Das Zehnersystem-Material lässt sich mental erweitern: Auf Einerwürfel, Zehner
 - **Fordern:** geschicktere Hilfszahlen statt der Mitte finden und begründen. [[pkbkzs 10]]
 
 ## Wortschatz
-- Zehntausender (ZT): Bündel aus 10 Tausendern
-- Hunderttausender (HT): Bündel aus 10 Zehntausendern
-- Million: 1 000 000, tausendmal tausend
-- Zahlenstrahl: Strich mit gleich großen Abständen, beginnt bei 0
-- leerer Zahlenstrahl: Zahlenstrahl ohne Skalierung
-- runden: Zahl auf einen Stellenwert annähern
-- überschlagen: eine Aufgabe vereinfachen, um das Ergebnis ungefähr zu bestimmen
-- ungefähr (≈): nicht ganz genau
+### Zahlen lesen und ordnen
+- die Stellenwerttafel: fokussiert die Trennung der einzelnen Stellenwerte, um die dekadische Struktur sowie die Beziehung zwischen den Stellenwerten zu verdeutlichen [[pkbormio 1]]
+- der Stellenwert: der Wert der Ziffer innerhalb einer Zahl wird mithilfe der Stellenwerttafel verdeutlicht [[pkbkzs 2]]
+- bündeln: liegen mehr als 9 Elemente in einem Stellenwert vor, wird beim Zahlsymbol zum nächsthöheren Stellenwert gebündelt [[pkbormio 1]]
+- die inverse Sprechweise: beim Lesen großer Zahlen muss man wissen, welche Ziffern „verdreht“ gelesen werden müssen [[gsm-2024-4 5]]
+- die Lesepunkte: Punkte oder Abstände (3.014.237 bzw. 3 014 237), die von rechts gesehen immer einen neuen Tausender-, Millionen-, Milliardenwürfel markieren [[gsm-2024-4 5]]
+- das Zehnersystem-Material: lässt sich mental erweitern: auf Tausenderwürfel folgen Zehntausenderstangen, Hunderttausenderplatten, Millionenwürfel, Zehnmillionenstangen [[gsm-2024-4 5–6]]
+- die Nachbarzahl: Zur Orientierung gehören Vorgänger und Nachfolger einer Zahl sowie Nachbareiner, -zehner, -hunderter, -tausender, -zehntausender und -hunderttausender [[pkbormio 1]]
+### Zahlenstrahl
+- der Zahlenstrahl: beginnend bei der Null werden die Zahlen nach rechts immer größer, er wird durch Striche skaliert, die Abstände zwischen den Zahlen sind gleich [[pkbkzs 2]]
+- der leere Zahlenstrahl: Zahlenstrahl ohne Skalierung; Abstände können nur ungenau und ohne Abzählen ermittelt werden [[pkbkzs 2]]
+- die Orientierungszahl: hilfreich am leeren Zahlenstrahl (die Mitte, Anfangs- und Endzahl, glatte Zehnerzahlen usw.) [[pkbkzs 2]]
+- die Hilfszahl: passendere Hilfszahlen anstelle der Mitte; leistungsstarke Lernende können herausgefordert werden, sie zu finden [[pkbkzs 5]]
+- die Mitte: Strategien, um die Mitte zu finden: Zahlenstrahl knicken, Abstand abmessen oder die Mitte rechnerisch ermitteln [[pkbkzs 2]]
+### Überschlagen und Runden
+- überschlagen: das Vereinfachen der Ausgangsaufgabe mit dem Ziel, das Ergebnis einer Rechnung mit einer gewissen Näherung zu bestimmen [[pkemhuew 1]]
+- der Überschlag: Es gibt nicht DEN Überschlag und nicht DIE Notationsweise für den Überschlag [[pkepkue 1]]
+- schätzen: bestimmte Zahlenwerte sind unbekannt und müssen daher abgeschätzt werden [[pkemhuew 1]]
+- runden: zählt zu den bekanntesten Vorgehensweisen des Überschlagsrechnens [[pkemhuew 1]]
+- das schematische Runden: Runden nach den konventionellen Rundungsregeln (ab 5 aufrunden, bis 4 abrunden) [[pkemhuew 1]]
+- das geschickte Runden: kein einheitliches Verfahren vorgeschrieben; es wird so gerundet, dass Rechenvorteile entstehen [[pkemhuew 1]]
+- das Abbruchverfahren: Rechnen nur mit den führenden Ziffern, kleinere Einheiten werden vernachlässigt („abgebrochen“) [[pkemhuew 1]]
+- die Kompensation: nach dem eigentlichen Überschlag wird die Abweichung zum genauen Ergebnis ausgeglichen, das Ergebnis somit „verfeinert“ [[pkepkue 1]]
+- die direkte Überschlagsfrage: eine Zahl als Ergebnis ist gefordert [[pkemhue3 1]]
+- die indirekte Überschlagsfrage: keine Zahl als Ergebnis, sondern eine mathematisch begründete Entscheidung nötig („Reicht das Geld?“) [[pkemhue3 1]]
 
 ## Bücher und Medien
 - PIKAS kompakt: Zahlraumerweiterung – Zahlenstrahl

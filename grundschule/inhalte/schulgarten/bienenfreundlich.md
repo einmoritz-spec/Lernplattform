@@ -318,12 +318,43 @@ Welche Insekten besuchen welche Blüten? Ein Insekt beim Besuch mehrerer Blüten
 - **Fordern:** Spezialisierte Wildbienen, Pflanzplan mit Blühkalender, Bestäubung erklären.
 
 ## Wortschatz
-- Bestäubung: Blütenstaub gelangt auf eine andere Blüte
-- Pollen: Blütenstaub
-- Nektar: süßer Saft in der Blüte
-- Wildbiene: Biene, die nicht von Menschen gehalten wird
-- Nisthilfe: künstlicher Nistplatz, z. B. Insektenhotel
-- Kuckucksbiene: legt ihre Eier in fremde Nester
+### Bestäuber und Bestäubung
+- die Bestäubung: Bienen und andere Insekten fliegen von Blüte zu Blüte und tragen Pollen zur nächsten Blüte; nur so tragen Obstbäume und viele Kulturpflanzen Früchte [[bfp 10]]
+- der Bestäuber: Insekt, das Pollen von Blüte zu Blüte trägt; Bestäuber tragen zum Erhalt der Artenvielfalt bei [[bfp 10]]
+- der Pollen: bleibt beim Nektarsuchen an den Körpern der Insekten hängen und wird zur nächsten Blüte getragen; Futter für den Nachwuchs [[bfp 10, 18]]
+- der Nektar: Bienen saugen ihn mit dem Rüssel vom Blütenboden und befördern ihn in ihren Kropf [[bfp 18]]
+- der Rüssel: damit saugen die Insekten den Nektar; er ist etwa 1 mm (Maskenbienen) bis 21 mm (Pelzbienen) lang [[bfp 18]]
+- der Kropf: darin befördern die Insekten den Nektar; bei Honigbienen heißt er Honigmagen [[bfp 18]]
+- das Pollenpaket: Bei einzeln lebenden Wildbienen legt das Weibchen es in jede Brutzelle, darauf ein Ei [[bfp 19]]
+- die Brutzelle: Bei einzeln lebenden Wildbienen legt das Weibchen in jede Brutzelle ein Pollenpaket und darauf ein Ei und verschließt die Zelle [[bfp 19]]
+### Bienen und andere Insekten
+- die Honigbiene: braungrauer Pelz, hell-dunkel geringelter Hinterleib; lebt in mehrjährigen Staaten und erzeugt Honig [[bfp 4]] {bild: sachunterricht/bienen/honigbiene-lavendel.webp}
+- die Wildbiene: in Deutschland kommen fast 600 Arten vor; sie unterscheiden sich im Aussehen, in der Vorliebe für Pflanzen und im Nistverhalten [[bfp 4]]
+- die Hummel: eine Gattung innerhalb der Wildbienen mit 41 Arten; Königinnen gründen einjährige Staaten [[bfp 7]] {bild: sachunterricht/bienen/ackerhummel-lavendel.webp}
+- die Erdhummel: häufigste Hummelart; bildet große Völker und ist auf keine Blüte spezialisiert [[bfp 7]] {bild: schulgarten/fibel/erdhummel.webp}
+- die Sandbiene: artenreichste Gattung in Deutschland; gräbt Nester in den Boden und trägt den Pollen in Haarbürsten an den Hinterbeinen [[bfp 4]] {bild: schulgarten/fibel/graue-sandbiene.webp}
+- die Holzbiene: blauschwarz schimmernde Flügel; die Weibchen nagen Gänge in Totholz und legen dort ihre Eier [[bfp 5]] {bild: sachunterricht/bienen/blaue-holzbiene-muskatellersalbei-1.webp}
+- die Furchenbiene: benannt nach der Furche am Hinterleib der Weibchen; nistet im Boden [[bfp 5]]
+- die Mauerbiene: nistet in vorhandenen Hohlräumen und baut Brutzellen aus Lehm-, Sand- oder Pflanzenmörtel [[bfp 6]] {bild: schulgarten/fibel/gehoernte-mauerbiene.webp}
+- die Wollbiene: baut Brutzellen aus Pflanzenhaaren [[bfp 6]]
+- die Harzbiene: baut Brutzellen aus dem Harz von Nadelbäumen [[bfp 6]]
+- die Kuckucksbiene: baut keine eigenen Nester, sondern legt ihre Eier in die Nester anderer Bienenarten [[bfp 7]] {bild: sachunterricht/bienen/kegelbiene-lavendel.webp}
+- die Blutbiene: leuchtend roter Hinterleib; lebt als Kuckucksbiene bei anderen Bienen [[bfp 7]] {bild: schulgarten/fibel/blutbiene.webp}
+- die Wespe: Gemeine und Deutsche Wespe leben in Staaten; ihr Stachel hat keinen Widerhaken, deshalb können sie beliebig oft zustechen [[bfp 8]]
+- die Schwebfliege: verharrt im Flug auf der Stelle; ein Zweiflügler (Bienen und Wespen haben vier Flügel) [[bfp 8]]
+- der Schmetterling: ernährt sich überwiegend von Nektar; einige Pflanzen mit tiefen Blütenkelchen können nur von Schmetterlingen bestäubt werden [[bfp 9]]
+- der Käfer: Etwa 20 Prozent der 7.000 Käferarten in Deutschland ernähren sich von Nektar und Pollen [[bfp 9]]
+- die Käferblume: Magnolien, Seerosen und Tulpen werden überwiegend von Käfern bestäubt [[bfp 9]]
+### Garten und Nisthilfen
+- die Nisthilfe: entsteht aus einem Hartholzklotz mit Bohrungen von 5 bis 10 cm Tiefe und 2 bis 8 mm Durchmesser oder aus hohlen Stängeln wie Bambus und Schilf [[bfp 17]]
+- der Hartholzklotz: Holzklotz mit Bohrungen für die Nisthilfe [[bfp 17]]
+- der Stängel: markhaltige Stängel, z. B. von Brombeeren, senkrecht angebunden, dienen als Nistplatz [[bfp 17]]
+- der Honig: Honigbienen wandeln den Nektar mit Drüsensekreten und Pollen zu Honig als Wintervorrat um [[bfp 19]]
+- die Staude: mehrjährige krautige Pflanze, die nicht verholzt und aus dem Wurzelstock immer wieder austreibt [[bfp 28–37]]
+- das Gehölz: Bäume, Sträucher und Kletterpflanzen; eher für Gärten geeignet [[bfp 21–27]]
+- ungefüllt: Nur ungefüllte oder halbgefüllte Sorten eignen sich für Bienen, z. B. bei Rose, Dahlie und Ringelblume [[bfp 25, 38, 39]]
+- mulchen: Dünger und Wasser sparen; offene Bodenstellen für Wildbienen frei lassen [[bfp 16]]
+- die Kräuterschnecke: Kräuterspirale an einem sonnigen Gartenplatz mit Platz für viele Arten [[bfp 13]]
 
 ## Bücher und Medien
 - BMLEH: *Bienenfreundliche Pflanzen – Das Pflanzenlexikon für Balkon und Garten* (kostenlos)

@@ -87,12 +87,33 @@ Kennzeichnend für das Sachbuch sind drei Merkmale: Es vermittelt Wissen (von Sa
 - **Textvereinfachung in drei Versionen:** Den Originaltext gibt es zusätzlich als vereinfachten Text (moderat gekürzt, sprachliche Stolpersteine beseitigt – für alle) und als Rote-Faden-Text (Kürzestversion mit stark reduziertem Wortschatz für sprachlich schwächere Kinder). Zwei bis drei Wochen vorher wird im Förderunterricht mit dem Rote-Faden-Text gearbeitet, eine Woche vorher mit dem vereinfachten Text, dann mit dem Original. Alle drei Versionen sollten auch als Audioaufnahme verfügbar sein; typografisch helfen Schriftgröße mind. 12 Pkt., Zeilenbreite max. 12 cm, Zeilenabstand mind. 1,5 und Flattersatz. [[gsm-2025-6 52]]
 
 ## Wortschatz
-- Sachtext: Text, der informiert
-- Register: alphabetisches Stichwortverzeichnis
-- Steckbrief: kurze Übersicht der wichtigsten Infos
-- Schaubild: Bild, das Zusammenhänge zeigt
-- Glossar: Wörterliste mit Erklärungen
-- Quelle: Herkunft einer Information
+### Sachtexte und Sachbücher
+- der Sachtext: informiert über die Wirklichkeit; ist sachlich, enthält Fachwörter und ist durch Überschriften und Abschnitte gegliedert [[ohne Beleg]]
+- das Fachwort: Sachtexte enthalten Fachwörter; sie werden gemeinsam erklärt und im Glossar gesammelt [[ohne Beleg]]
+- das nicht-lineare Element: Bilder, Tabellen, Diagramme, Schaubilder, Infokästen in Sachtexten [[ohne Beleg]]
+- der informative Text: beleuchtet verschiedene Ebenen des Themas und füllt sie mit konkreten Details [[gsm-2023-1 16–17]]
+- die Schlagzeile: bei Zeitungs- und Zeitschriftenartikeln in erster Linie Blickfang [[gsm-2023-1 16–17]]
+- die Auswahlkompetenz: Fähigkeit der Kinder, Sachtexte selbst auszuwählen; spielt kaum eine Rolle, weil meist die Lehrkraft auswählt [[gsm-2023-1 16–17]]
+- das Sachbuch: vermittelt Wissen, richtet sich an eine bestimmte Zielgruppe und will zugleich informieren und unterhalten [[gd-73 4–5]]
+- das Handlungsmuster: im Sachbuch: erzählen, beschreiben, erklären, anleiten [[gd-73 4–5]]
+- multimodal: mit Bild, Text, Typografie, Klappen oder Hörangeboten [[gd-73 4–5]]
+- das Kindersachbuch: lässt sich nach acht Punkten begutachten, z. B. sachliche Richtigkeit, Zielgruppe, Darstellung, Nutzwert [[gd-73 12]]
+- das Sachbilderbuch: dient als Vorbild für eigene Texte oder regt zur Auseinandersetzung mit einem Thema an [[gd-84 16–18]]
+- die Reportage: Gestaltungsmittel der Reportage können untersucht werden, um Informationen zu entnehmen [[gsm-2025-6 10]]
+- die Biografie: Kinder lesen Biografien, recherchieren über Personen und schreiben erste eigene biografische Texte [[gd-73 21–23]]
+- die Anleitung: z. B. Rezept, Faltanleitung oder Zaubertrick [[rsl 18–21, 28–29]]
+- der Paralleltext: erzählender Schreibstil neben dem Sachtext im Sachbilderbuch [[gd-73 35–37]]
+### Informationen entnehmen und nutzen
+- das Schaubild: hat eine eigene Lesweise (Legende, Achsen, Überschriften) [[ohne Beleg]]
+- der Steckbrief: Ergebnisse werden darin festgehalten; Kinder können eigene Steckbriefe schreiben [[ohne Beleg]]
+- das Schlüsselwort: Während des Lesens werden Schlüsselbegriffe markiert oder aufgeschrieben [[lsb 11]]
+- das Inhaltsverzeichnis: hilft beim Nachschlagen [[ohne Beleg]]
+- das Register: hilft beim Nachschlagen [[ohne Beleg]]
+- das Glossar: Unbekannte Wörter werden erklärt und gemeinsam in einem Glossar eingetragen [[gd-73 14]]
+- die Quelle: wird geprüft (Wer schreibt? Wann? Wozu?) und angegeben [[ohne Beleg]]
+- der Kreislauf: lässt sich am Sachbuch in einzelne Stationen zerlegen und wieder zusammensetzen [[gd-73 24–27]]
+- der Rote-Faden-Text: Kürzestversion eines Textes mit stark reduziertem Wortschatz für sprachlich schwächere Kinder [[gsm-2025-6 52]]
+- der vereinfachte Text: moderat gekürzt, sprachliche Stolpersteine beseitigt – für alle [[gsm-2025-6 52]]
 
 ## Bücher und Medien
 - *Wieso? Weshalb? Warum?* (Ravensburger)

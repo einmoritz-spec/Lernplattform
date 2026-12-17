@@ -154,11 +154,46 @@ Schmutziges Wasser durch Kaffeefilter, Sand, Kies filtern; sauber aussehendes Wa
 - **Sicherheit:** Heiße Flüssigkeiten nur Erwachsene; Rutschgefahr.
 
 ## Wortschatz
-- verdunsten: Wasser wird zu Wasserdampf
-- kondensieren: Wasserdampf wird zu Wasser
-- Talsperre: Staudamm, der einen See aufstaut
-- Kläranlage: Anlage zur Abwasserreinigung
-- Grundwasser: Wasser im Boden
+### Zustände und Übergänge
+- der Zustand: Wasser kommt in drei Zuständen vor: fest, flüssig, gasförmig [[ohne Beleg]]
+- fest: Zustand des Wassers als Eis [[ohne Beleg]]
+- flüssig: Zustand des Wassers als Wasser [[ohne Beleg]]
+- gasförmig: Zustand des Wassers als Wasserdampf [[ohne Beleg]]
+- das Eis: Wasser im festen Zustand; schwimmt, weil es eine geringere Dichte hat [[ohne Beleg]] {bild: sachunterricht/gewaesser-tpw/wasser/eisdecke.webp}
+- der Wasserdampf: Wasser im gasförmigen Zustand, unsichtbar; der sichtbare „Dampf“ über dem Topf besteht schon wieder aus winzigen Tröpfchen [[ohne Beleg]]
+- gefrieren: flüssig wird fest bei 0 °C; Wasser dehnt sich dabei aus [[ohne Beleg]]
+- schmelzen: fest wird flüssig [[ohne Beleg]]
+- sieden: Wasser siedet bei 100 °C [[ohne Beleg]]
+- verdunsten: flüssig wird gasförmig, auch ohne Kochen; schneller bei Wärme und Wind [[ohne Beleg]]
+- verdampfen: flüssig wird gasförmig [[ohne Beleg]]
+- kondensieren: gasförmig wird flüssig [[ohne Beleg]]
+- die Dichte: Eis hat eine geringere Dichte als flüssiges Wasser; bei gleicher Menge nimmt es mehr Platz ein und ist leichter [[ohne Beleg]]
+- die Dichteanomalie: Wasser hat seine größte Dichte als Flüssigkeit bei 4 °C, nicht als Eis [[tpw 8]]
+### Wasserkreislauf und Wasservorräte
+- der Wasserkreislauf: Verdunsten, Aufsteigen des Wasserdampfs, Kondensieren zu Wolken, Niederschlag, Versickern, Flüsse, Meer; das Wasser bleibt zum großen Teil im Kreislauf [[tpw 5–6]] {bild: sachunterricht/wasserkreislauf-gross.svg}
+- der Niederschlag: Wenn Wolken zu schwer werden, fällt Regen, Schnee oder Hagel [[tpw 5–6]]
+- die Wolke: entsteht, wenn steigende Luftmassen abkühlen und der Dampf kondensiert [[tpw 5–6]] {bild: sachunterricht/gewaesser-tpw/wasser/wolken-ueber-see.webp}
+- die Transpiration: Pflanzen geben darüber Wasserdampf ab [[tpw 5–6]]
+- das Haftwasser: Teil des Wassers, der in den obersten Bodenschichten bleibt, wo Pflanzenwurzeln es aufnehmen [[tpw 5–6]]
+- das Grundwasser: Teil des Niederschlags, der versickert; Trinkwasser stammt größtenteils daraus oder aus Quellen [[tpw 5–6]]
+- das Süßwasser: macht nur etwa 2,5 % der Wasservorräte aus und ist deshalb kostbar [[tpw 5]]
+- das Weltmeer: enthält 96,5 % der Wasservorräte [[tpw 5]]
+### Trinkwasser
+- das Trinkwasser: kommt aus Grundwasser, Quellwasser oder Talsperren, wird im Wasserwerk aufbereitet und streng kontrolliert [[ohne Beleg]]
+- die Talsperre: Staudamm, der einen See aufstaut; liefert Trinkwasser (z. B. Rappbodetalsperre im Harz, Ohratalsperre in Thüringen) [[ohne Beleg]]
+- das Wasserwerk: bereitet Trinkwasser auf [[ohne Beleg]]
+- die Kanalisation: Abwasser fließt darüber in die Kläranlage [[ohne Beleg]]
+- die Kläranlage: Anlage zur Abwasserreinigung [[ohne Beleg]]
+- das Wassersparen: Hahn zudrehen, Dusche statt Wanne, Regenwasser nutzen [[ohne Beleg]]
+- der Wasserverbrauch: Ein Mensch in Deutschland verbraucht etwa 125 Liter pro Tag [[ohne Beleg]]
+- das virtuelle Wasser: Wassermenge, die insgesamt in allen Schritten der Herstellung eines Produkts verbraucht wurde [[gsm-2026-3 11]]
+### Eigenschaften von Wasser
+- die Oberflächenspannung: Die Anziehung der Wassermoleküle bildet an der Oberfläche eine elastische, dünne „Haut“, die Wasserläufer und Wasserlinsen trägt [[tpw 7–8]] {bild: sachunterricht/gewaesser-tpw/wasser/wasserlaeufer.webp}
+- das Molekül: Ein Wassermolekül besteht aus zwei Wasserstoffatomen und einem Sauerstoffatom (H2O) [[tpw 7–8]]
+- die Kapillare: Wasser steigt darin, z. B. in der Pflanzenwurzel [[ohne Beleg]]
+- der Sauerstoff: Kaltes Wasser kann viel mehr Sauerstoff binden als warmes [[tpw 8–9]]
+- der pH-Wert: Die Skala reicht von 1 bis 14, 7 ist neutral [[tpw 9–10]]
+- der Nährstoff: Nitrate und Phosphate lassen Wasserpflanzen wachsen [[tpw 9–10]]
 
 ## Bücher und Medien
 - Die Sendung mit der Maus: Wo kommt das Wasser her?

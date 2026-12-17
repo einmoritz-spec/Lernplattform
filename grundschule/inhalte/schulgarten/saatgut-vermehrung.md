@@ -162,21 +162,42 @@ Hängt die Bewurzelung von Stecklingen vom Substrat ab? [[lkb 149]] Gleiche Trie
 - **Fordern:** generativ und vegetativ vergleichen, Bestäubung und Befruchtung erklären, Sortenvielfalt und F1 diskutieren.
 
 ## Wortschatz
-- generativ: Vermehrung durch Samen
-- vegetativ: Vermehrung ohne Samen, aus Pflanzenteilen
-- Klon: genetisch identische Nachkommen
-- samenfest: Samen ergeben wieder Pflanzen mit den Sorteneigenschaften
-- F1-Hybride: Kreuzung zweier Elternsorten, nicht nachbaufähig
-- Bestäubung: Pollen gelangt auf die Narbe
-- Befruchtung: Spermakern verschmilzt mit der Eizelle
-- Ausläufer: Trieb, der läuft und weit entfernt eine Tochterpflanze bildet
-- Ableger: Trieb, der sich auf den Boden legt und bewurzelt
-- Absenker: Trieb, der in den Boden gesenkt wird und Wurzeln bildet
-- Steckling: abgeschnittener Trieb, der Wurzeln bildet
-- Steckholz: Steckling aus verholztem Trieb
-- Staude: mehrjährige Pflanze mit Überwinterungsknospen
-- Brutzwiebel: kleine Tochterzwiebel
-- Unterlage: unterer Teil eines veredelten Baums
-- Edelsorte: oberer Teil eines veredelten Baums
-- Okulieren: Veredeln mit einem Auge (Knospe)
-- Kallus: Wundgewebe
+### Fortpflanzung und Samen
+- generativ: Vermehrung durch Samen; es entstehen neue Pflanzen mit neu gemischten Erbanlagen [[lkb 50]]
+- vegetativ: Vermehrung ohne Samen; aus Ausläufern, Ablegern, Stecklingen oder anderen Teilen wachsen genetisch identische Klone [[lkb 50]]
+- der Klon: durch Zellteilung und Wachstum entstehende, genetisch identische Pflanze [[lkb 50]]
+- das F1-Saatgut: F1-Sorten (Hybridsorten) sind Kreuzungen zweier Elternsorten; aus ihren Früchten lässt sich kein brauchbares Saatgut gewinnen, es muss jedes Jahr neu gekauft werden [[lkb 52]]
+- der Heterosiseffekt: Die erste Tochtergeneration (F1, Filialgeneration) übertrifft oft beide Eltern in Wuchshöhe und Ertrag [[lkb 52]]
+- die Bestäubung: Tiere (z. B. Bienen) oder der Wind tragen die Pollenkörner mit den männlichen Geschlechtszellen von Blüte zu Blüte [[lkb 50]]
+- der Pollenschlauch: Durch ihn wandern zwei Spermakerne zur Samenanlage [[lkb 50]]
+- die Eizelle: Mit ihrem Zellkern verschmilzt der eine Spermakern, das ist die Befruchtung [[lkb 50]]
+- die Befruchtung: kombiniert die Gene neu; das Pflanzenkind trägt die Anlagen beider Eltern [[lkb 50]]
+- die doppelte Befruchtung: Bei den Bedecktsamern bildet der zweite Spermakern mit zwei weiteren Zellen den sekundären Endospermkern, aus dem ein Nährgewebe hervorgeht [[lkb 50]]
+- der Same: enthält einen Embryo, einen Nährstoffvorrat und eine Samenschale aus den Hüllen der Samenanlage [[lkb 51]]
+- die Keimwurzel: Bei der Keimung nimmt der Same Wasser auf, die Keimwurzel durchbricht die Samenschale [[lkb 51]]
+- der Entwicklungszyklus: Samen, Keimung, Keimpflanze, Pflanze, Blüte, Frucht mit Samen [[lkb 51]]
+- die Sorte: Heute braucht jede Sorte eine Zulassung (Sortenliste des Bundessortenamtes bzw. der EU-Behörde) [[lkb 51–52]]
+- die Saatgutzüchtung: Seit der industriellen Revolution produzieren Betriebe und staatliche Einrichtungen hochwertige Zuchtsorten mit definierten Eigenschaften [[lkb 51–52]]
+- samenfest: Für die eigene Saatgutgewinnung nur samenfeste Sorten, keine F1-Hybriden [[lkb 52]]
+- die Keimschutzpackung: verhindert den Gasaustausch, deshalb bleibt der Same länger keimfähig [[lkb 53]]
+- die Keimprobe: macht man am besten zwei Wochen vor der Aussaat [[lkb 53]]
+### Vegetativ vermehren
+- die Totipotenz: Aus einer lebenden Pflanzenzelle kann wieder eine embryonale Zelle und daraus jede andere Zelle werden [[lkb 53]]
+- der Kallus: Bei einer Verletzung bildet die Pflanze zuerst Wundgewebe (Kallus), aus dem Wurzel-, Stängelzellen usw. entstehen [[lkb 53]]
+- die Mutterknolle: Die Setzkartoffel treibt aus und speichert Reserven in neuen Tochterknollen [[lkb 53]]
+- die Tochterknolle: wird geerntet und frostfrei gelagert; einige dienen im nächsten Jahr als Setzkartoffeln [[lkb 53]]
+- die Brutzwiebel: kleine Zwiebel; nur Pflanzen aus Brut- oder Tochterzwiebeln haben die Eigenschaften der Mutterpflanze [[lkb 54]]
+- das Teilen: Stauden mit dem Spaten teilen, die Teile in gute, mit Kompost angereicherte Erde setzen und angießen [[lkb 54]]
+- der Ausläufer: läuft unter- oder oberirdisch und bildet weit weg Tochterpflanzen [[lkb 54]]
+- der Ableger: legt sich auf den Boden ab und bewurzelt sich [[lkb 54]]
+- der Absenker: senkt sich von oben auf den Boden und bildet Wurzeln, oft mit Nachhilfe; der Trieb wird längs eingeschnitten und mit Erde bedeckt [[lkb 54, 56]]
+- der Steckling: wird in den Boden gesteckt; beim Kopfsteckling nimmt man unverholzte Sprossspitzen mit vier voll entwickelten Blättern oder Blattpaaren [[lkb 54–56]] {bild: schulgarten/buch/lavendel-stecklinge-lkb55.webp}
+- der Kopfsteckling: Vermehrung über unverholzte Sprossspitzen; günstig ist der Frühsommer [[lkb 55–56]]
+- das Steckholz: ähnlich wie ein Steckling, stammt aber von holzigen Pflanzen; bleistiftstarke, ausgereifte Triebe; idealer Zeitpunkt ist der Spätherbst [[lkb 54, 56]] {bild: schulgarten/buch/steckholz-lkb56.webp}
+- der Bodenschluss: Das Steckholz wird seitlich festgedrückt, nach jeder Frostperiode wiederholen [[lkb 56]]
+### Veredeln
+- die Unterlage: unten am Obstbaum; schwach wachsende eignen sich für kleine Spindelbäume mit frühem Ertrag, stark wachsende für große Bäume [[lkb 57]]
+- die Edelsorte: oben am Obstbaum [[lkb 57]]
+- das Okulieren: Etwa 15 cm über dem Boden einen T-Schnitt in die Rinde der Unterlage machen, ein Rindenstück mit einer Knospe (Auge) der Edelsorte unter die Rinde schieben und mit Bast verbinden [[lkb 57]] {bild: schulgarten/buch/okulieren-lkb57.svg}
+- das Auge: die Knospe der Edelsorte beim Okulieren [[lkb 57]]
+- der Zufallssämling: Wer die Kerne eines Apfels sät, erhält ihn, meist mit unbefriedigenden Früchten [[lkb 57]]

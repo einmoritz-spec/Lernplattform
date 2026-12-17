@@ -100,7 +100,33 @@ Räumliche Präpositionen lassen sich an einem Foto oder an Dingen im Klassenrau
 - **Fordern:** Präpositionen mit Genitiv, Adverbien der Art und Weise, Nebensätze mit verschiedenen Bindewörtern.
 
 ## Wortschatz
-- Präposition: Verhältniswort (auf, unter, mit)
-- Adverb: Umstandswort (heute, draußen, gern)
-- Zahlwort: Numerale (drei, dreimal, viele)
-- Konjunktion: Bindewort (und, weil, dass)
+### Wörter, die sich nicht verändern
+- das Fragewort: unveränderlich, z. B. wo, wann, warum, wie [[gsg 125]]
+### Präposition
+- die Präposition: Verhältniswort; tritt immer mit einem anderen Wort auf und beschreibt, in welchem Verhältnis Menschen oder Dinge zueinander stehen (nach Ort/Richtung, Zeit, Grund, Art und Weise); verändert ihre Form nie, bestimmt aber den Fall des folgenden Wortes [[gsg 62–65]]
+- der Fall: Präpositionen bestimmen den Fall; mit dem 2. Fall: trotz, wegen, während, dank; mit dem 3. Fall: aus, seit, bei, gegenüber, zu, nach, mit, von; mit dem 4. Fall: für, durch, um, ohne, gegen [[gsg 62–65]]
+- wo und wohin: bei auf, an, hinter, neben, zwischen, vor, über, unter entscheidet die Frage: Wo? (Ort, Lage) → 3. Fall, Wohin? (Richtung) → 4. Fall [[gsg 62–65]]
+### Adverb
+- das Adverb: Beiwort / Umstandswort; liefert im Satz zusätzliche Informationen und steht oft beim Verb; gibt Ort, Zeit, Grund und Art und Weise an; verändert seine Form nicht [[gsg 66–69]]
+- das Adverb des Ortes: gibt einen Ort an, ein Ziel oder die Herkunft (Wo? Wohin? Woher?), z. B. überall, draußen, links [[gsg 67]]
+- das Adverb der Zeit: gibt einen Zeitpunkt, eine Dauer oder eine Wiederholung an (Wann? Wie lange? Wie oft?), z. B. jetzt, oft, gestern [[gsg 67]]
+- das Adverb des Grundes: gibt den Grund oder die Ursache einer Handlung oder eines Geschehens an (Warum? Weshalb? Wieso?), z. B. darum, deshalb [[gsg 68]]
+- das Adverb der Art und Weise: gibt an, wie etwas geschieht oder vorkommt (Wie? Auf welche Weise?), z. B. sehr, gern, bestimmt [[gsg 68]]
+### Zahlwort
+- das Zahlwort: Numerale; gibt die Zahl oder die Menge an, in der etwas vorkommt oder gemacht wird [[gsg 70]]
+- das Zahlnomen: Zahlwort als Nomen (Die Fünf ist meine Lieblingszahl.) [[gsg 70]]
+- das Zahladjektiv: Zahlwort als Adjektiv (Ich habe fünf Wünsche.) [[gsg 70]]
+- das Zahladverb: Zahlwort als Adverb (zehnmal, erstens, zweitens) [[gsg 70]]
+- das bestimmte Zahlwort: gibt die genaue Zahl an [[gsg 71]]
+- das unbestimmte Zahlwort: bezeichnet eine nicht genaue, unbestimmte Menge, z. B. wenig, einige, viele [[gsg 71]]
+- die Kardinalzahl: Grundzahl, z. B. null, eins, zwei, tausend [[gsg 71]]
+- die Ordinalzahl: Ordnungszahl, Zahl + -te oder -ste, z. B. der Zweite, der Elfte [[gsg 71]]
+- die Bruchzahl: Zahl + -tel, z. B. ein Viertel [[gsg 71]]
+- die Vervielfältigungszahl: Zahl + -fach, z. B. zweifach [[gsg 71]]
+- die Wiederholungszahl: Zahl + -mal, z. B. zweimal [[gsg 71]]
+- die Einteilungszahl: je + Zahl, z. B. je zwei [[gsg 71]]
+### Konjunktion
+- die Konjunktion: Bindewort; verbindet Hauptsätze (z. B. und, oder; dann entfällt das Komma) oder verknüpft einen Nebensatz mit einem Hauptsatz [[gsg 115–117]]
+- der Nebensatz: wird durch ein Bindewort mit einem Hauptsatz verknüpft; je nach Bindewort ändert sich der Inhalt des ganzen Satzgefüges [[gsg 116, 117]]
+- das Satzgefüge: der Inhalt des ganzen Satzgefüges ändert sich, je nachdem durch welches Bindewort der Nebensatz eingeleitet wird [[gsg 116, 117]]
+

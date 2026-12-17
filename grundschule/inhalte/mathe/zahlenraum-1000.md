@@ -85,13 +85,25 @@ Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“)
 - **Sprache:** Sprachspeicher mit den Kindern erarbeiten (der Tausenderwürfel, die Hunderterplatte, die Zehnerstange, der Einerwürfel, die Stellenwerttafel). [[pkbkzl 8–9]]
 
 ## Wortschatz
-- Hunderter: Bündel aus 10 Zehnern
-- Tausender: Bündel aus 10 Hundertern
-- Nachbarhunderter: die Hunderterzahlen davor und danach
-- Stellenwerttafel: Tabelle für T, H, Z, E
-- bündeln: 10 gleiche Teile zum nächstgrößeren Teil tauschen
-- entbündeln: ein Teil in 10 kleinere Teile tauschen
-- Rechenstrich: Strich ohne Skalierung zum ungefähren Einordnen
+### Zahlen darstellen
+- das Würfelmaterial: greift ebenso wie die Stellenwerttafel die dekadische Struktur des Stellenwertsystems auf [[pkbor1000 1]]
+- die Zehnerstange: 10 Einerwürfel werden in eine Zehnerstange getauscht [[padbenz21 84–85]]
+- die Hunderterplatte: 10 Zehnerstangen werden in eine Hunderterplatte getauscht [[pkbkzl 3]]
+- der Tausenderwürfel: 10 Platten werden zu einem Tausenderwürfel [[padbenz21 84–85]]
+- die Stellenwerttafel: Würfelmaterial, Stellenwerttafel und Zahlsymbol werden miteinander verknüpft [[pkbor1000 1]]
+- das Zahlsymbol: Liegen mehr als 9 Elemente in einem Stellenwert vor, wird beim Zahlsymbol zum nächsthöheren Stellenwert gebündelt [[pkbor1000 1]]
+- bündeln: bei mehr als 9 Elementen in einem Stellenwert zum nächsthöheren Stellenwert bündeln [[pkbor1000 1]]
+- entbündeln: Bündeln und Entbündeln werden handelnd durchgeführt: „Ich tausche zehn Zehnerstangen in eine Hunderterplatte.“ [[pkbkzl 3]]
+- das Stellenwertprinzip: die Position der Ziffer innerhalb einer Zahl gibt die Mächtigkeit (Einer, Zehner, …) an [[pkbkzl 2]]
+- das additive Prinzip: die gesamte Zahl setzt sich aus Einern, Zehnern, Hundertern und Tausendern zusammen (3000 + 200 + 50 + 4 = 3254) [[pkbkzl 3]]
+- die Wortform: Zahlschreibung in Worten (zweihundertfünfundsechzig) [[padbenz21 86]]
+- der Einer: Stellenkonvention: rechts die Einer, links daneben die Zehner („6 Zehner 3 Einer“ → „6Z 3E“ → 63) [[padbenz21 77–78]]
+- der Zehner: Beim Bündeln werden zehn Einerwürfel in eine Zehnerstange, zehn Plättchen in einen Zehnerstreifen eingetauscht [[pkabk 9]]
+### Ordnen und Einordnen
+- der Zahlenstrahl: Zahlen werden hier genau eingeordnet [[pkbor1000 2]]
+- der Rechenstrich: Strich ohne Skalierung; Zahlen werden hier ungefähr eingeordnet [[pkbor1000 2]]
+- die Nachbarzahl: die Nennung der Nachbarzahlen überprüft die ordinale Zahlvorstellung und das Stellenwertverständnis [[pkbor1000 2]]
+- die ordinale Zahlvorstellung: jede Zahl besitzt einen zugewiesenen Rang in der Zahlenfolge [[pkbor1000 2]]
 
 ## Bücher und Medien
 - PIKAS: Zahl unter der Lupe (Zahlraum bis 1000)

@@ -411,14 +411,33 @@ gruppe: Warme Gerichte
 - **Sicherheit:** Nichts essen, was ein Erwachsener nicht sicher kennt. Allergien beachten. Nummer der Giftnotrufzentrale bereithalten.
 
 ## Wortschatz
-- Kraut: Pflanze, die man zum Würzen oder für Tee nutzt
-- ätherisches Öl: Duftstoff aus den Öldrüsen der Blätter
-- Öldrüse: winzige Stelle im Blatt, die Duftöl bildet
-- Kräuterspirale: schneckenförmig gewendeltes Kräuterbeet aus Steinen
-- Drainage: Schicht aus Schotter, durch die Wasser abfließt
-- Staude: mehrjährige Pflanze
-- Zwergstrauch: kleiner, verholzender Strauch wie Rosmarin
-- Wildpflanze: Pflanze, die von selbst wächst
-- Zeigerpflanze: Pflanze, die etwas über den Boden verrät
-- Samenbank: Samen von Wildpflanzen, die im Boden liegen
-- Giftpflanze: Pflanze, die beim Essen krank machen kann
+### Kräuter
+- das Kraut: Botanisch alle nicht oder nur wenig verholzten Pflanzen, deren oberirdische Teile im Herbst oder Winter absterben; im Garten meint man Pflanzen, die man nutzt [[lkb 92]]
+- einjährig: z. B. Borretsch, Dill und Kresse [[lkb 92]]
+- zweijährig: z. B. Kümmel, Fenchel und Petersilie [[lkb 92]]
+- die Staude: mehrjährige Kräuter wie Dost, Estragon, Liebstöckel und Meerrettich [[lkb 92]]
+- der Zwergstrauch: z. B. Rosmarin, Thymian, Salbei und Lavendel [[lkb 92]]
+- der Inhaltsstoff: Kräuter sind sehr vielfältig; man ordnet sie nach chemischen Stoffgruppen, nach Verwendung und nach Geruch [[lkb 91–92]]
+- die generative Vermehrung: Kräuter lassen sich leicht selbst vermehren; so lernt man generative und vegetative Vermehrung zu unterscheiden [[lkb 91–92]]
+- die vegetative Vermehrung: Arten aus wärmeren Gebieten vermehrt man durch Teilung, Ableger oder Stecklinge [[lkb 92]]
+- der Kräuterturm: bei wenig Platz aus Töpfen; in jeder Etage muss ein Pflanzstreifen von mindestens 8 cm bleiben [[lkb 93]] {bild: schulgarten/kraeuter/kraeuterturm.webp}
+- die Kräuterspirale: schneckenartig gewendeltes Beet; mindestens 2,50 m Durchmesser und 70 cm Höhe, sonnig und windgeschützt [[lkb 93]] {bild: schulgarten/kraeuter/kraeuterspirale-schnitt.webp}
+- die Trockenmauer: soll möglichst lange besonnt werden, um viel Wärme zu speichern [[lkb 93]]
+- die Drainageschicht: in der Kräuterspirale aus Bauschutt oder Schotter, darüber Sand und komposthaltige Gartenerde [[lkb 96]]
+- die Rettungsrampe: z. B. ein Stein am Miniteich; verhindert, dass Insekten oder andere Tiere ertrinken [[lkb 97]]
+- die Öldrüse: sitzt auf der Blattunterseite; dort werden ätherische Öle gebildet und abgegeben [[mat 4.12]] {bild: schulgarten/kraeuter/oeldruesen-rosmarin.webp}
+- das ätherische Öl: Kräuter aus den Mittelmeerländern verströmen an heißen, sonnigen Tagen einen intensiven Duft [[mat 4.12]]
+- die Pfefferminze: wohl aus drei Arten entstanden: Wasserminze, Rossminze und Rundblättrige Minze; 1696 in einem Garten in England entdeckt [[mat 4.9]] {bild: schulgarten/fibel/pfefferminze.webp}
+- das Pesto: Pesto alla Genovese aus Basilikumblättern, Olivenöl, Pinienkernen, Knoblauch und Salz [[mat 4.11]] {bild: schulgarten/fibel/basilikum.webp}
+### Wildpflanzen und Giftpflanzen
+- die Wildpflanze: Wildpflanzen konkurrieren mit den Nutzpflanzen um Wasser, Mineralstoffe und Licht [[lkb 117–118]]
+- das Unkraut: „In der Natur gibt es kein Unkraut“; spontan wachsende Wildpflanzen werden so bekämpft [[lkb 117–118]]
+- die Biodiversität: umfasst die genetische Vielfalt innerhalb der Arten, die Vielfalt der Arten und die Vielfalt der Lebensräume [[lkb 117–118]]
+- der Bioindikator: auch Zeigerpflanze; gibt Hinweise auf Standort- und Wachstumsbedingungen, z. B. Vogelmiere und Portulak [[lkb 117–118]]
+- die Samenbank: Welche Wildpflanzensamen im Boden stecken, zeigt eine Bodenprobe in Töpfen [[lkb 117–118]]
+- jäten: um den Nutzpflanzen bessere Bedingungen zu verschaffen [[lkb 117–118]]
+- die einheimische Wildpflanze: bietet zahlreichen Insektenarten Nahrung und einheimischen Nutzinsekten Lebensraum [[lkb 119]]
+- der Giersch: bildet unterirdische Ausläufer, junge Blätter essbar; zeigt Stickstoff an [[lkb 118]] {bild: schulgarten/fibel/giersch.webp}
+- die Giftpflanze: Man isst nur, was man sicher kennt; für den Rest gilt: Nur schauen, nicht kauen! [[lkb 115–116]]
+- der Giftpflanzengarten: klar begrenzt und gut beschildert, um heimische Giftpflanzen und ihre tatsächlichen Gefahren kennenzulernen [[lkb 115–116]]
+- die Kornrade: Ihre giftigen Samen wurden früher mit dem Getreide geerntet und gemahlen, das führte zu Massenvergiftungen [[lkb 115–116]]

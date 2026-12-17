@@ -76,13 +76,29 @@ Kinder verstehen das Gleichheitszeichen meist **operational** als „ergibt“: 
 - **Beobachten:** Inwiefern ist das Kind in der Lage, Beziehungen zwischen Aufgaben zu erkennen, Forschermittel einzusetzen, um Beziehungen zu veranschaulichen, und Zusammenhänge zwischen Aufgaben zum flexiblen Rechnen (7 + 6 ist 1 mehr als 6 + 6) einzusetzen? [[pkarsv 29]]
 
 ## Wortschatz
-- Tauschaufgabe: Aufgabe mit vertauschten Zahlen (Kommutativgesetz)
-- gegensinnig verändern: eine Zahl größer, die andere gleich viel kleiner machen (bei plus)
-- gleichsinnig verändern: beide Zahlen um dasselbe größer oder kleiner machen (bei minus)
-- Punkt vor Strich: Mal und Geteilt zuerst
-- Klammer: was darin steht, wird zuerst gerechnet
-- Rechenvorteil: geschickter Weg, eine Aufgabe zu lösen
-- Verteilungsgesetz: a · (b + c) = a · b + a · c
+### Die Gesetze
+- das Kommutativgesetz: Die Summanden einer Additionsaufgabe (bzw. die Faktoren einer Multiplikationsaufgabe) können vertauscht werden, ohne dass sich das Ergebnis ändert; es gilt nicht für Subtraktion und Division [[pkarsv 28]]
+- das Assoziativgesetz: Die Summanden einer (mehrgliedrigen) Additionsaufgabe können beliebig miteinander verbunden werden, ebenso die Faktoren einer Multiplikationsaufgabe; es gilt nicht für Subtraktion und Division [[pkarsv 28]]
+- das Distributivgesetz: Eine Summe wird mit einem Faktor multipliziert, indem jeder Summand mit dem Faktor multipliziert wird und die Resultate addiert werden, z. B. 8 · 7 = 5 · 7 + 3 · 7 [[pkarsv 28]]
+- das Konstanzgesetz der Addition: Das Ergebnis ändert sich nicht, wenn man eine Zahl vergrößert und die andere entsprechend verkleinert, z. B. 9 + 5 = 10 + 4 [[pkarsv 28]]
+- das Konstanzgesetz der Subtraktion: Das Ergebnis ändert sich nicht, wenn man beide Zahlen um dieselbe Zahl vergrößert (oder verkleinert), z. B. 14 – 9 = 15 – 10 [[pkarsv 28]]
+- das Konstanzgesetz der Multiplikation: Das Ergebnis ändert sich nicht, wenn man eine Zahl multipliziert und die andere entsprechend dividiert, z. B. 25 · 12 = 50 · 6 [[pkarsv 28]]
+- das Konstanzgesetz der Division: Das Ergebnis ändert sich nicht, wenn man beide Zahlen durch dieselbe Zahl dividiert (oder entsprechend multipliziert), z. B. 72 : 4 = 36 : 2 [[pkarsv 28]]
+- die Umkehroperation: Die Multiplikation bildet die Umkehroperation der Division (36 : 4 = 9, weil 9 · 4 = 36) [[pkarsv 28]]
+- das Verteilungsgesetz: Am Punktefeld lässt sich ein Rechteck in zwei Rechtecke zerschneiden – 7 · 6 sind 5 Sechser und 2 Sechser [[ohne Beleg]]
+- das Gleichheitszeichen: Operational als „ergibt“ verstanden; die relationale Sichtweise fasst es als Beziehung auf – beide Seiten sind gleich viel, wie bei einer Waage im Gleichgewicht [[ohne Beleg]]
+### Begriffe der Rechenarten
+- der Summand: Zahl, die addiert wird [[pkbbi2 1]]
+- die Summe: Ergebnis der Addition [[pkbbi2 1]]
+- die Differenz: Ergebnis der Subtraktion [[pkbbi2 3]]
+- der Minuend: Zahl, von der subtrahiert wird [[pkbbi2 3]]
+- der Subtrahend: Zahl, die abgezogen wird [[pkbbi2 4]]
+- der Faktor: Zahl, die multipliziert wird [[pkbsmdm 3]]
+- der Dividend: die Zahl, die geteilt wird [[pkbsr 6]]
+- der Divisor: die Zahl, durch die geteilt wird [[pkbsr 6]]
+### Aufgabenbeziehungen
+- die Tauschaufgabe: Vertauscht man die beiden Summanden, bleibt die Summe gleich (9 + 2 = 2 + 9) [[pkarsv 28]]
+- die Nachbaraufgabe: Einer der beiden Summanden wird um 1 verändert [[pkarsv 38]]
 
 ## Bücher und Medien
 - PIKAS: Entdeckerpäckchen (pikas.dzlm.de/edp) und Forschermittel (pikas.dzlm.de/392)

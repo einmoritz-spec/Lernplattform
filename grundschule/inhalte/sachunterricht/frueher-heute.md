@@ -94,11 +94,20 @@ Früher war nicht „besser“ oder „schlechter“, sondern anders. Kinder dis
 - **Hinweis:** Familienerfahrungen sind verschieden (Migration, DDR, BRD); respektvoll bleiben.
 
 ## Wortschatz
-- Zeitzeuge: jemand, der etwas selbst erlebt hat
-- Wandel: Veränderung über die Zeit
-- Quelle: Etwas, das uns über die Vergangenheit informiert
-- Archiv: Sammlung alter Dokumente
-- Museum: Haus für Sammlungen
+### Zeit und Wandel
+- der Wandel: das, was sich verändert hat [[ohne Beleg]]
+- die Kontinuität: das, was gleich geblieben ist [[ohne Beleg]]
+- die Schulpflicht: in Preußen ab 1717 gefordert, allgemein im 19. Jahrhundert [[ohne Beleg]]
+- die Schiefertafel: Schreiben früher auf Schiefertafel mit Griffel [[ohne Beleg]]
+- der Zeitstrahl: Methode des historischen Lernens [[ohne Beleg]]
+- die Vergleichstabelle: Methode des historischen Lernens [[ohne Beleg]]
+### Geschichte erforschen
+- die Quelle: Geschichte wird aus schriftlichen, bildlichen und mündlichen Quellen rekonstruiert [[gsm-2024-6 2–4]]
+- die Rekonstruktion: Geschichte ist die immer wieder neue Auseinandersetzung mit den Spuren der Vergangenheit; diese Deutung ist nie völlig objektiv [[gsm-2024-6 2–4]]
+- der Zeitzeuge: Zeitzeugenberichte sind eine besondere historische Quelle [[gs-99 26–31]]
+- das Interview: Die Kinder bereiten Zeitzeugeninterviews vor und führen sie durch [[gs-103 24–30]]
+- das Museum: Kinder lernen Aufbau und Funktion von Museen kennen [[gs-92 16–22]]
+- die Gucklochgeschichte: Nur einzelne Ausschnitte prägen das Bild einer ganzen Epoche, etwa Ritter und Burgen fürs Mittelalter [[gsm-2024-6 3]]
 
 ## Bücher und Medien
 - Schulmuseen in der Region
