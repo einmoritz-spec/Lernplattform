@@ -148,6 +148,7 @@ baustein("paeckchen", {
     ...AB.FRAGE_FELDER(),
     { t: "wuerfel", wenn: d => !d.eigenAn || (d.aufbau && d.aufbau !== "zufall") }],
   gen: paeckchenAlles,
+  teilListe: d => Array.isArray(d.packs) && d.aufbau && d.aufbau !== "zufall" ? "packs" : "items", // einzeln wählbar: je Päckchen
   eigen: {
     modusK: "aufbau", modi: ["zufall"], ohne: ["n", "art", "reihe"], titel: "Eigene Aufgaben",
     felder: [{ k: "eigene", l: "Eigene Aufgaben", z: 7, modi: ["zufall"], beispiel: "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13", platzhalter: "je Zeile eine Aufgabe" }],
