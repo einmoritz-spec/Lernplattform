@@ -173,6 +173,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | sachunterricht | nahrungskette.md | 9 | 0 | 0 | 9 |
 | sachunterricht | wald.md (Sachinfo, Exkursion: Belege und Satzteile) | 7 | 0 | 4 | 3 |
 | sachunterricht | wald.md | 8 | 0 | 0 | 8 |
+| werken | stromkreis-modell.md | 17 | 1 | 3 | 13 |
+| werken | ton.md | 17 | 0 | 2 | 15 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -245,6 +247,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | nlgazk | NLGA: Merkblatt Zecken für Kindergemeinschaftseinrichtungen | wald |
 | bnatsg44 | BNatSchG §§ 7, 44 | wald |
 | bartschv | BArtSchV Anlage 1 (Weinbergschnecke) | wald |
+| bfstrom | SenBJF Berlin (2026): Fachbrief Sachunterricht Nr. 5, Unterrichtsreihe Strom, Energie und Schaltungen | stromkreis-modell |
+| nepsi | BG RCI (2020): NEPSI-Blatt 2.2.23 Plastische Formgebung – Keramik (Quarzfeinstaub) | ton |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -279,6 +283,7 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - sachunterricht/landwirtschaft.md (Sachinfo, Steckbrief, Versuch, Idee): Steckbrief Feldlerche: „die meisten Feldlerchen ziehen im Herbst nach Südwesteuropa (die Fibel nennt sie „Standvogel“)“ – nach NABU Standvogel und Kurzstreckenzieher, häufig überwinternd bei uns, teilweise Ausweichen nach Süden; die Fibel lag also nicht falsch.
 - sachunterricht/landwirtschaft.md (Sachinfo, Steckbrief, Versuch, Idee): Kleingruppenhaltung: Frist und Härtefall nach § 45 TierSchNutztV gelten für Anlagen, die vor dem 22.04.2016 genehmigt oder in Benutzung genommen wurden.
 - sachunterricht/nahrungskette.md (Sachinfo): „Eine Nahrungskette beginnt immer mit einer Pflanze“ – Destruenten-Nahrungsketten beginnen beim abgestorbenen Bestandsabfall (Kompaktlexikon der Biologie); grüne Pflanzen sind die typischen Produzenten.
+- werken/stromkreis-modell.md: „In der Schule wird nur mit Batterien gearbeitet“ – die Handreichung erlaubt die Schülerstromversorgung (Flachbatterie oder zentrale Stromversorgung bis 24 Volt).
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -1658,3 +1663,42 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Exkursion / Vorbereitung: - Gut findbare Farben: Dunkelgrün, Hellgrün, Gelb, Orange, Rot, Hellbraun, Dunkelbraun, Grau, Schwarz, Weiß; Rosa und Lila eher im Frühling und Sommer.
 - Exkursion / Achtung: > Nur sammeln, was am Boden liegt, und die Fundstücke nach dem Raten wieder zurücklegen.
 - Exkursion / Regeln für alle Spiele: - Fundstücke nach dem Spiel wieder in den Wald zurücklegen; nichts probieren oder in den Mund nehmen.
+
+### werken/stromkreis-modell.md
+
+- Sachinfo „Der einfache Stromkreis“ (ersetzt): Strom fließt nur in einem **geschlossenen Kreis**: vom einen Pol der **Spannungsquelle** (Batterie) durch die **Leitung** zum **Verbraucher** (Glühlampe, LED, Motor, Summer) und zurück zum anderen Pol. Ein **Schalter** öffnet und schließt den Kreis. In der Schule wird nur mit **Batterien** (z. B. Flachbatterie 4,5 V) gearbeitet. Eine **LED** leuchtet nur, wenn sie richtig herum (langes Bein zum Pluspol) und meist mit Vorwiderstand angeschlossen ist.
+- Sachinfo „Schaltzeichen und Schaltplan“ (Einleitungssatz): Ein **Schaltplan** zeigt einen Stromkreis mit genormten **Schaltzeichen** (nach DIN EN 60617) und geraden Linien für die Leitungen:
+- Sachinfo „Leiter und Nichtleiter“ (ersetzt): Baut man in den Stromkreis eine Lücke und überbrückt sie mit verschiedenen Gegenständen, zeigt die Lampe an, ob der Stoff **leitet**:
+- Sachinfo „Funktionsprobe und Fehlersuche“: Leuchtet die Lampe nicht, wird der Kreis Schritt für Schritt geprüft: Ist die Batterie voll? Sitzen alle Stecker und Klemmen fest? Ist die Lampe eingeschraubt und heil? Ist der Kreis wirklich geschlossen? Ist der Schalter geschlossen? Ist die LED richtig herum?
+- Sachinfo „Sicherheit“ (ersetzt): **Nie** an der **Steckdose** (230 V) experimentieren – Lebensgefahr!
+- Versuche „Reihe oder parallel?“: Zwei Lampen erst hintereinander, dann nebeneinander anschließen. Helligkeit vergleichen, eine Lampe herausdrehen.
+- Versuche „Heißer Draht“: Gebogener Draht, Ring an einem Kabel, Lampe oder Summer: Berührt der Ring den Draht, schließt sich der Kreis.
+- Sachinfo / Reihen- und Parallelschaltung: - **Reihenschaltung:** Mehrere Lampen liegen **hintereinander** in einem Kreis. Sie leuchten **schwächer**. Fällt eine aus, sind **alle** aus.
+- Typische Fehler: - Nur ein Kabel zur Lampe führen („der Strom geht hin und verbraucht sich“).
+- Typische Fehler: - Im Schaltplan krumme Linien oder Bauteile statt Zeichen malen.
+- Typische Fehler: - Schalter falsch einbauen, sodass er den Kreis gar nicht unterbricht.
+- Typische Fehler: - LED falsch herum anschließen.
+- Unterrichtsideen / Weitere Ideen: - **Schaltplan-Diktat:** Ein Kind zeichnet, das andere baut nach.
+- Unterrichtsideen / Weitere Ideen: - **Fragespiel** mit Kontakten (Musterbeutelklammern) und Signallampe: Richtige Antwort – Lampe leuchtet.
+- Unterrichtsideen / Weitere Ideen: - **Laterne oder Schatztruhe mit Licht** als Werkstück.
+- Unterrichtsideen / Weitere Ideen: - **Elektrische Geräte früher und heute:** Licht aus Kerze, Gaslaterne, Glühlampe, LED (KB).
+
+### werken/ton.md
+
+- Sachinfo „Der Werkstoff Ton“: Im Töpferbedarf heißt ein sehr bildsamer Ton mit wenig Magerung **fett**, ein Ton mit viel Sand oder Schamotte **mager**: Fetter Ton lässt sich gut formen, schwindet aber stärker; magerer Ton ist weniger geschmeidig, schwindet weniger und eignet sich für dickere Stücke.
+- Sachinfo „Tonstaub und Hygiene“ (ersetzt): Getrockneter Ton enthält Quarz. Wird er trocken gekehrt, abgeschliffen oder zerbröselt, entsteht feiner Staub, der beim Einatmen auf Dauer die Lunge schädigen kann (Silikose). Deshalb Tische, Werkzeuge und Boden nach der Tonarbeit **feucht abwischen**, nicht trocken kehren oder abblasen; trockene Tonreste in Wasser einweichen statt zerbröseln; Schleifarbeiten an trockenen Rohlingen nur wenig und möglichst feucht, nicht in der ganzen Klasse gleichzeitig. Nach der Arbeit Hände waschen; am Tonplatz nicht essen und trinken. Den Brennofen nur die Lehrkraft bedienen lassen; während des Brandes und Abkühlens bleiben Kinder vom Ofen fern (heiße Oberflächen).
+- Sachinfo „Ohne Brennofen“: Ungebrannter Ton bleibt nach dem Trocknen zerbrechlich und wird in Wasser wieder weich. Trockene, ungebrannte Stücke und Reste lassen sich deshalb einweichen und wieder verwenden. Wer keinen Brennofen hat, kann ungebrannte Arbeiten als Ausstellungsstücke nutzen oder einen Brennofen einer anderen Schule, einer Töpferei oder einer Volkshochschule anfragen. Lufttrocknende Modelliermassen sind kein Ton im Sinne der Keramik; sie werden nach Herstellerangabe verarbeitet.
+- Typische Fehler (ersetzt): Teile nur aneinanderdrücken, ohne anzuritzen und zu verstreichen – sie lösen sich beim Trocknen oder Brennen.
+- Sachinfo / Weitere Hinweise zum Formen: - **Tonkugel:** ein Stück Ton zwischen den flachen Händen kreisend rollen, bis die Kugel rund und glatt ist.
+- Sachinfo / Weitere Hinweise zum Formen: - **Plattentechnik:** Ton mit einem Rundholz zwischen zwei gleich dicken Leisten gleichmäßig dick ausrollen; aus der Platte Teile schneiden (z. B. nach Schablone), die Kanten anritzen und zusammenfügen.
+- Sachinfo / Weitere Hinweise zum Formen: - **Schlicker:** Viele Anleitungen streichen auf die angeritzten Flächen zusätzlich Schlicker (mit Wasser zu einem dicken Brei angerührter Ton, möglichst vom selben Ton), bevor die Teile zusammengedrückt und verstrichen werden. Das Handbuch nennt nur Anritzen und Verstreichen.
+- Sachinfo / Weitere Hinweise zum Formen: - **Wandstärke:** Figuren und Gefäße möglichst gleichmäßig dick arbeiten; dicke Stücke von unten aushöhlen.
+- Typische Fehler / Weitere typische Fehler: - Eingeschlossene Luft (z. B. in zusammengeklappten Teilen oder massiven Figuren) – das Stück kann beim Brennen reißen oder platzen.
+- Typische Fehler / Weitere typische Fehler: - Sehr dicke oder ungleich dicke Wände – das Stück trocknet ungleichmäßig und reißt leichter.
+- Typische Fehler / Weitere typische Fehler: - Mit zu nassen Händen arbeiten – der Ton wird schmierig und sackt zusammen.
+- Unterrichtsideen / Weitere Ideen: - **Daumenschale als Schälchen** für Kleinigkeiten (Büroklammern, Schmuck), mit Stäbchen oder Naturmaterialien verziert.
+- Unterrichtsideen / Weitere Ideen: - **Abdrücke:** Blätter, Muscheln oder Rinde in eine Tonplatte drücken (Fliese, Anhänger mit Loch).
+- Unterrichtsideen / Weitere Ideen: - **Ton im Wandel der Zeit:** Tonscherben, Ziegel und Blumentopf mitbringen; was ist gebrannt, was nicht? Verbindung zu Sachunterricht (Geschichte, KB).
+- Unterrichtsideen / Weitere Ideen: - **Trocknen beobachten:** gleich große Tonplättchen messen, nach einigen Tagen wieder messen und vergleichen (Schwund).
+- Differenzierung: - **Hilfen:** vorbereitete, gleich große Tonportionen; feuchtes Tuch am Platz; bei der Daumenschale die Hand führen.
+- Differenzierung: - **Fordern:** Gefäß aus Würsten aufbauen, Henkel garnieren, Plattengefäß nach Schablone.
