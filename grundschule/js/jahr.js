@@ -1,6 +1,6 @@
 /* Jahresplanung (Unterricht gestalten → Jahresplan): Schuljahr als Wochenraster mit Ferien und Feiertagen des gewählten
    Bundeslands (daten/kalender.json, aus OpenHolidays), Themen je Fach in Wochen ziehen, Termine je Woche,
-   Lehrplan-Abdeckung (HE, TH, LSA). Gespeichert im Browser (localStorage „gsp.jahresplaene“). Plan: Etappe 4. */
+   Lehrplan-Abdeckung (HE, TH, LSA). Mehrere Pläne je Klassenstufe (Parallelklassen). Gespeichert im Browser (localStorage „gsp.jahresplaene“). Plan: Etappe 4. */
 (() => {
   const LS = "gsp.jahresplaene";
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -31,8 +31,17 @@
     if (!e.klasse) e.klasse = "3";
     return e;
   }
-  const planKey = e => `${e.land}-${e.jahr}-${e.klasse}`;
+  /* Mehrere Pläne je Klassenstufe (Parallelklassen 3a, 3b …): der erste Plan liegt unter „Land-Jahr-Stufe“ (wie bisher),
+     weitere unter „Land-Jahr-Stufe~id“; welcher gerade offen ist, merkt sich einst.aktiv je Stufe. */
+  const stufeKey = e => `${e.land}-${e.jahr}-${e.klasse}`;
+  const planListe = e => { const b = stufeKey(e); return Object.keys(S.plaene).filter(k => k === b || k.startsWith(b + "~")).sort((a, c) => (S.plaene[a].t || 0) - (S.plaene[c].t || 0)); };
+  const planKey = e => { const b = stufeKey(e), a = (e.aktiv ||= {})[b]; return a && S.plaene[a] ? a : (planListe(e)[0] || b); };
   const plan = e => (S.plaene[planKey(e)] ||= { eintraege: [], termine: {} });
+  const planName = (e, k) => S.plaene[k]?.name || `Klasse ${e.klasse}`;
+  // Namen aus dem Tafeltool (Klassenwerkzeuge) als Vorschläge, passend zur Stufe
+  function tafelKlassen(e) {
+    try { const D = JSON.parse(localStorage.getItem("gsp.klassenwerkzeuge") || "{}"); return (D.klassen || []).map(k => String(k.name || "").trim()).filter(n => new RegExp(`^(klasse\\s*)?${e.klasse}(\\D|$)`, "i").test(n)); } catch { return []; }
+  }
   function faecher(e) { return ["mathe", "deutsch", "sachunterricht", ...(e.land === "TH" ? ["schulgarten", "werken"] : [])]; }
 
   /* ---------- Kalender ---------- */
@@ -92,6 +101,8 @@
         <label class="jp-feld"><span>Bundesland</span><select id="jpLand">${Object.entries(K.laender).sort((a, b) => a[1].name.localeCompare(b[1].name, "de")).map(([k, l]) => `<option value="${k}" ${k === e.land ? "selected" : ""}>${esc(l.name)}</option>`).join("")}</select></label>
         <label class="jp-feld"><span>Schuljahr</span><select id="jpJahr">${[2024, 2025, 2026, 2027, 2028, 2029, 2030].map(j => `<option value="${j}" ${j === e.jahr ? "selected" : ""}>${j}/${String(j + 1).slice(2)}</option>`).join("")}</select></label>
         <label class="jp-feld"><span>Klasse</span><div class="jp-seg" id="jpKlasse">${[1, 2, 3, 4].map(k => `<button data-k="${k}" class="${String(k) === e.klasse ? "an" : ""}">${k}</button>`).join("")}</div></label>
+        <div class="jp-feld"><span>Plan</span><div class="jp-seg jp-plaene" id="jpPlaene">${(() => { const l = planListe(e), ak = planKey(e); return (l.length ? l : [ak]).map(k => `<button data-p="${esc(k)}" class="${k === ak ? "an" : ""}" data-tip="${k === ak ? "Umbenennen, kopieren, löschen" : "Plan öffnen"}">${esc(planName(e, k))}</button>`).join(""); })()}<button class="jp-pneu" data-pneu data-tip="Weitere Klasse anlegen">${IC.plus}</button></div></div>
+        <h2 class="jp-drucktitel">Jahresplan ${esc(planName(e, planKey(e)))} · ${e.jahr}/${String(e.jahr + 1).slice(2)}</h2>
         <div class="jp-info"><b>${schulwochen}</b> Schulwochen · ${kurz(iso(sj.start))}${sj.start.getFullYear()} – ${kurz(iso(sj.ende))}${sj.ende.getFullYear()}</div>
         <button class="jp-rund" id="jpDruck" data-tip="Drucken / PDF">${IC.druck}</button>
       </div>
@@ -115,6 +126,12 @@
     $("#jpJahr", el).onchange = ev => { e.jahr = +ev.target.value; speichern(); zeichne(); };
     $("#jpMFach", el).onclick = ev => { const b = ev.target.closest("button"); if (b) { e.mFach = b.dataset.f; speichern(); zeichne(); } };
     $("#jpKlasse", el).onclick = ev => { const b = ev.target.closest("button"); if (b) { e.klasse = b.dataset.k; speichern(); zeichne(); } };
+    $("#jpPlaene", el).onclick = ev => {
+      const b = ev.target.closest("button"); if (!b) return;
+      if (b.dataset.pneu !== undefined) return planNeu(b, e);
+      if (b.classList.contains("an")) return planMenue(b, e);
+      (e.aktiv ||= {})[stufeKey(e)] = b.dataset.p; speichern(); zeichne();
+    };
     $("#jpDruck", el).onclick = () => { document.body.classList.add("jp-drucken"); const weg = () => { document.body.classList.remove("jp-drucken"); removeEventListener("afterprint", weg); }; addEventListener("afterprint", weg); setTimeout(() => print(), 50); };
     const tb = $("tbody", el);
     tb.oninput = ev => { const t = ev.target.closest("[data-termin]"); if (t) { const v = t.innerText.trim(); if (v) p.termine[t.dataset.termin] = v; else delete p.termine[t.dataset.termin]; speichern(); } };
@@ -148,6 +165,48 @@
         <div class="jp-ab-liste">${fehlt.map(([id, r]) => `<a href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"><b>${esc(r.k.titel)}</b><small>${esc([r.stufe, r.bereich].filter(Boolean).join(" · "))}</small></a>`).join("") || `<div class="jp-hinweis">Alles abgedeckt</div>`}</div></details>`;
     }).join("");
     return bloecke ? `<section class="jp-abdeckung"><h3>Lehrplan ${esc(C.LAENDER[pl]?.[0] || "")}: abgedeckte Punkte</h3><div class="jp-ab-raster">${bloecke}</div></section>` : "";
+  }
+
+  /* ---------- Pläne (Parallelklassen) ---------- */
+  function planNeu(knopf, e) {
+    const vor = plan(e), alt = planKey(e), namen = planListe(e).map(k => planName(e, k).toLowerCase());
+    const vorschlag = tafelKlassen(e).filter(n => !namen.includes(n.toLowerCase()));
+    pop(knopf, `<div class="pl-pop-titel">Weitere Klasse ${e.klasse}</div>
+      <div class="pl-pop-neu"><input id="jpPName" placeholder="Name, z. B. ${e.klasse}b" maxlength="30"></div>
+      ${vorschlag.length ? `<div class="jp-vorschlag">${vorschlag.map(n => `<button data-n="${esc(n)}">${esc(n)}</button>`).join("")}</div>` : ""}
+      <div class="jp-start"><button class="an" data-art="leer">Leer</button><button data-art="kopie" ${vor.eintraege.length || Object.keys(vor.termine).length ? "" : "disabled"}>Kopie von ${esc(planName(e, alt))}</button></div>
+      <button class="pl-knopf haupt jp-anlegen" data-anlegen>Anlegen</button>`, pp => {
+      const i = $("#jpPName", pp); i.focus();
+      const anlegen = () => {
+        const name = i.value.trim(); if (!name) { i.focus(); return; }
+        const b = stufeKey(e), k = S.plaene[b] ? b + "~" + uid() : b; // der erste Plan bleibt unter dem alten Schlüssel
+        const kopie = $(".jp-start .an", pp).dataset.art === "kopie";
+        S.plaene[k] = { name, t: Date.now(), eintraege: kopie ? vor.eintraege.map(x => ({ ...x, id: uid() })) : [], termine: kopie ? { ...vor.termine } : {} };
+        (e.aktiv ||= {})[b] = k; speichern(); pp.remove(); zeichne();
+      };
+      i.onkeydown = ev => { if (ev.key === "Enter") anlegen(); };
+      pp.onclick = ev => {
+        const n = ev.target.closest("[data-n]"); if (n) { i.value = n.dataset.n; i.focus(); }
+        const a = ev.target.closest("[data-art]"); if (a && !a.disabled) { $$(".jp-start button", pp).forEach(x => x.classList.toggle("an", x === a)); }
+        if (ev.target.closest("[data-anlegen]")) anlegen();
+      };
+    });
+  }
+  function planMenue(knopf, e) {
+    const k = planKey(e), p = plan(e), viele = planListe(e).length > 1;
+    pop(knopf, `<div class="pl-pop-neu"><input id="jpPName" value="${esc(p.name || "")}" placeholder="Name, z. B. ${e.klasse}a" maxlength="30"></div>
+      <button class="pl-pop-eintrag leise" data-weg>${IC.weg}<span>${viele ? "Plan löschen" : "Plan leeren"}</span></button>`, pp => {
+      const i = $("#jpPName", pp); i.focus(); i.select();
+      const umben = () => { const v = i.value.trim(); if (v) p.name = v; else delete p.name; speichern(); };
+      i.oninput = () => { umben(); knopf.textContent = planName(e, k); const h = $(".jp-drucktitel", el); if (h) h.textContent = `Jahresplan ${planName(e, k)} · ${e.jahr}/${String(e.jahr + 1).slice(2)}`; };
+      i.onkeydown = ev => { if (ev.key === "Enter") { pp.remove(); zeichne(); } };
+      pp.onclick = ev => {
+        const w = ev.target.closest("[data-weg]"); if (!w) return;
+        if (!w.classList.contains("sicher")) { w.classList.add("sicher"); $("span", w).textContent = `Wirklich ${viele ? "löschen" : "leeren"}? Nicht rückgängig zu machen`; return; }
+        if (viele) { delete S.plaene[k]; delete e.aktiv[stufeKey(e)]; } else { p.eintraege = []; p.termine = {}; }
+        speichern(); pp.remove(); zeichne();
+      };
+    });
   }
 
   /* ---------- Popover ---------- */

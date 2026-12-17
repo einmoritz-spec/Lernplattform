@@ -7,6 +7,21 @@
 .jp-seg{display:inline-flex;background:var(--flaeche);border-radius:11px;padding:3px;gap:2px;height:40px;box-sizing:border-box}
 .jp-seg button{border:0;background:none;cursor:pointer;font:700 14px Nunito,sans-serif;color:var(--grau);padding:0 13px;border-radius:8px}
 .jp-seg button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(30,38,51,.12)}
+.jp-plaene{max-width:100%;flex-wrap:wrap;height:auto;min-height:40px}
+.jp-plaene button{height:34px;max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.jp-plaene .jp-pneu{padding:0 9px;color:var(--hell);display:grid;place-items:center}
+.jp-plaene .jp-pneu:hover{color:var(--akzent)}
+.jp-plaene .jp-pneu svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.jp-drucktitel{display:none}
+.jp-vorschlag{display:flex;flex-wrap:wrap;gap:5px;padding:2px 6px 8px}
+.jp-vorschlag button{border:0;background:var(--flaeche);border-radius:7px;padding:4px 9px;font:700 13px Nunito,sans-serif;color:var(--grau);cursor:pointer}
+.jp-vorschlag button:hover{color:var(--akzent)}
+.jp-start{display:flex;background:var(--flaeche);border-radius:9px;padding:3px;gap:2px;margin:2px 6px 8px}
+.jp-start button{flex:1;border:0;background:none;border-radius:7px;padding:6px 8px;font:700 13px Nunito,sans-serif;color:var(--grau);cursor:pointer;white-space:nowrap}
+.jp-start button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(30,38,51,.12)}
+.jp-start button:disabled{opacity:.4;cursor:default}
+.jp-anlegen{margin:0 6px 4px;width:calc(100% - 12px);justify-content:center}
+.jp-pop [data-weg].sicher,.jp-pop [data-weg].sicher svg{color:#c0392b}
 .jp-info{font-size:14px;color:var(--grau);margin-left:auto;padding-bottom:10px}
 .jp-info b{color:var(--tinte)}
 .jp-rund{position:relative;width:40px;height:40px;border-radius:50%;border:0;background:var(--flaeche);color:var(--grau);display:grid;place-items:center;cursor:pointer}
@@ -79,6 +94,7 @@ html.gs-dunkel .jp-frei{color:#f4c46b}
 @media print{
   @page{size:A4 landscape;margin:10mm}
   body.jp-drucken #kopf,body.jp-drucken .jp-kopf .jp-feld,body.jp-drucken .jp-rund,body.jp-drucken .jp-abdeckung,body.jp-drucken .jp-plus,body.jp-drucken .zt-ebene{display:none!important}
+  body.jp-drucken .jp-drucktitel{display:block;margin:0 0 4px;font-size:14pt}
   body.jp-drucken .jp-tabelle{max-height:none;overflow:visible;box-shadow:none}
   body.jp-drucken .jp th{position:static}
   body.jp-drucken .jp table{min-width:0;font-size:9pt}
