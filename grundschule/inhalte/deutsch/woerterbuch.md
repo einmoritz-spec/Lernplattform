@@ -48,7 +48,7 @@ Alle 11 500 Wörter, die im Grundschulwörterbuch stehen, hat niemand im Kopf. M
 Hinten im Buch stehen außerdem die Rechtschreibstrategien, Merkwörter, „Sag es besser“ (Wortfelder), schwierige Verbformen, je ein Bildwörterbuch Englisch und Französisch und die Fachbegriffe.
 
 ### Im Unterricht
-Voraussetzung fürs Nachschlagen ist ein sicheres **Alphabet** (vorwärts und rückwärts, Vorgänger und Nachfolger von Buchstaben). Die **Leitwörter** oben auf der Seite zeigen das erste und letzte Wort der Seite und sparen Blättern. Digitale Wörterbücher helfen schnell, oft mit Vorlesefunktion; auch dort gilt: Grundform eingeben, Ergebnis prüfen – und man muss ungefähr wissen, wie das Wort beginnt. [[ohne Beleg]]
+Im Wörterbuch sind die Wörter nach dem Alphabet geordnet. Wenn ich das Abc gut kenne, fällt mir das Nachschlagen leichter. [[ssf 46]]
 
 ## Typische Fehler
 - Gebeugte Formen werden direkt gesucht (*lief* statt *laufen*, *Äpfel* statt *Apfel*).

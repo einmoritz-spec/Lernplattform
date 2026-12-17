@@ -5,13 +5,11 @@ klassen: 3, 4
 kurz: Fürwörter ersetzen Nomen und vermeiden Wiederholungen.
 lehrplan: lsa-d34-strukturen, he-d-sprachformen, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/pronomen.svg
-buch: gsg 50–61, 110, 120–121
+buch: gsg 50–61, 110, 120–121 | rdrreg 101
 werkzeug: wortarten
 schlagworte: Pronomen, Fürwort, Personalpronomen, Possessivpronomen, ich du er sie es, mein dein sein, Wiederholungen vermeiden, Ersatzprobe
 ---
 ## Sachinfo
-### Stellvertreter und Begleiter
-**Pronomen** (Fürwörter) stehen **für** ein Nomen (Stellvertreter: *er, sie, es*) oder **begleiten** es (*mein Freund, dieser Rock*). Sie vermeiden Wiederholungen und schaffen Textzusammenhang: *Anna kommt. Sie bringt ein Buch.* Wie Nomen werden sie gebeugt. [[ohne Beleg]]
 
 ### Personalpronomen [[gsg 50–53]]
 *ich, du, er, sie, es, wir, ihr, sie* stehen für eine Person, die von sich spricht (1. Person), die angesprochen wird (2. Person) oder über die gesprochen wird (3. Person) – jeweils im Singular und Plural. Das Personalpronomen richtet sich in Zahl, Geschlecht und Fall nach dem Wort, das es ersetzt:
@@ -47,8 +45,8 @@ Das Demonstrativpronomen kann auch als **Stellvertreter** für ein Nomen verwend
 ### Fragewörter und Relativpronomen [[gsg 110, 121]]
 *Wer* (Person) und *was* (Sache) sind Fragepronomen und werden gebeugt (*wessen, wem, wen*); *welcher, welche, welches* ebenso. **Relativpronomen** (*der, die, das*) leiten einen Relativsatz ein und beziehen sich auf ein Wort im Hauptsatz: *Dort sitzt ein Junge, der auf den Bus wartet.* → [Haupt- und Nebensatz](#/thema/deutsch/satzgefuege) [[gsg 120]]
 
-### Höflichkeitsform und Ersatzprobe
-**Sie, Ihnen, Ihr** werden in der Anrede großgeschrieben (Erwachsene, förmliche Anlässe); unter Kindern sagt man *du*. Mit der **Ersatzprobe** (Nomen durch Pronomen ersetzen) prüft man, welche Wörter zusammengehören. Auf klaren Bezug achten: *Tim und Max spielen. Er lacht.* – Wer lacht? Im Arbeitsblatt-Editor sind Pronomen **violett** markiert. [[ohne Beleg]]
+### Höflichkeitsform
+Das Anredepronomen **Sie** und das entsprechende Possessivpronomen **Ihr** werden mit ihren gebeugten Formen großgeschrieben (*Sie, Ihnen, Ihr*). *du* und *ihr* mit *dein* und *euer* schreibt man klein; in Briefen dürfen sie auch großgeschrieben werden. [[rdrreg 101]]
 
 ## Typische Fehler
 - Unklarer Bezug des Pronomens.

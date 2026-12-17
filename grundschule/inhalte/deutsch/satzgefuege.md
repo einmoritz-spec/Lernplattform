@@ -58,9 +58,6 @@ Er wird mit denselben Fragewörtern eingeleitet wie die direkte Frage oder mit *
 | **Relativsatz** | Der Relativsatz ist ein Nebensatz. Er kann nicht alleine stehen. Er wird durch ein Relativpronomen (bezügliches Fürwort) eingeleitet. Relativpronomen sind der, die, das. | Leos Schwester holt die Zeitung, die schon im Briefkasten liegt. |
 | **Indirekter Fragesatz** | Der indirekte Fragesatz ist ein Nebensatz. Er kann nicht alleine stehen. Eingeleitet wird er mit den gleichen Fragepronomen und Fragewörtern wie der direkte Fragesatz. Am Ende eines indirekten Fragesatzes steht ein Punkt. | Einigt euch, wer den Sportteil zuerst liest. [[gsg 135]] |
 
-### Im Unterricht
-Satzgefüge machen Texte genauer und abwechslungsreicher als Reihen mit „und dann“. Die Verbstellung am Ende des Nebensatzes ist ein gutes Erkennungszeichen; das Komma lernen Kinder über diese Regel. Bindewörter sind im Arbeitsblatt-Editor **rosa** markiert. [[ohne Beleg]]
-
 ## Typische Fehler
 - Komma vor dem Nebensatz vergessen (*Ich bleibe drinnen weil es regnet.*).
 - Verbstellung aus der gesprochenen Sprache: *weil es regnet heute* statt *weil es heute regnet*.

@@ -101,6 +101,17 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | mathe | orientierung-raum.md | 14 | 0 | 0 | 14 |
 | mathe | zahlen-bis-20.md | 15 | 0 | 0 | 15 |
 | mathe | zuordnungen.md | 11 | 0 | 0 | 11 |
+| deutsch | adjektive.md | 1 | 0 | 1 | 0 |
+| deutsch | kleine-wortarten.md | 1 | 0 | 1 | 0 |
+| deutsch | nomen.md | 1 | 0 | 1 | 0 |
+| deutsch | pronomen.md | 2 | 0 | 0 | 2 |
+| deutsch | rechtschreibstrategien.md | 2 | 1 | 1 | 0 |
+| deutsch | satzarten.md | 1 | 0 | 0 | 1 |
+| deutsch | satzgefuege.md | 1 | 0 | 0 | 1 |
+| deutsch | satzglieder.md | 1 | 0 | 0 | 1 |
+| deutsch | verben.md | 2 | 0 | 1 | 1 |
+| deutsch | woerterbuch.md | 1 | 0 | 1 | 0 |
+| deutsch | wortfamilien.md | 1 | 0 | 1 | 0 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -117,12 +128,15 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | brgg | Breidenstein, Fritzlar & Tyagunova (2025): Streichhölzer, Umfang und Inhalt von Flächen (peDOCS) | umfang-flaeche |
 | lisarf | LISA Sachsen-Anhalt (2026): Impulse für die Unterrichtsentwicklung – Raum und Form | umfang-flaeche |
 | phfzs | Deißler (2005), PH Freiburg: Vorlesungsfolien Geometrie Kap. 4 (Ähnlichkeit, k²) | vergroessern-parkette |
+| rdrreg | Rat für deutsche Rechtschreibung (2024): Amtliches Regelwerk | pronomen |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
 - mathe/zeit-uhr.md: „viertel 4“/„dreiviertel 4“ „besonders in Sachsen und Thüringen“ – laut Atlas zur deutschen Alltagssprache in einem breiten Streifen quer durch Deutschland und im Osten Österreichs (rückläufig).
 - mathe/programmieren.md: Algorithmus als „Schritt-für-Schritt-Anleitung“ – nach GI: ausführbare Handlungsvorschrift, eindeutig, endlich.
 - mathe/muster-folgen.md: Typischer Fehler „Bei wachsenden Figuren wird immer die gleiche Anzahl dazugelegt, obwohl sie wächst“ unklar – fachlich: bei figurierten Zahlen sind die Zuwächse nicht konstant (Steinweg, gm-76).
+- deutsch/rechtschreibstrategien.md: Merken: „Fahrrad“ als Merkwort ohne Regel – Fahrrad ist eine Zusammensetzung (fahr- + Rad) und lässt sich durch Zerlegen erschließen; Merkwörter jetzt mit Duden-Beispielen (Vogel, Vater, Haar).
+- deutsch/wortfamilien.md: Wortfamilie: „Der Stamm wird gleich geschrieben, auch wenn sich der Vokal ändert (fahren – Fähre)“ – widersprüchlich (der Vokal ändert sich ja); jetzt Duden-Definition. Abgrenzung zum Wortfeld ohne Beleg gestrichen.
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -720,3 +734,49 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Geschwindigkeit erfahren:** Mit Schritten messen: Wie weit in 10 Sekunden?
 - Spiele und Methoden: - **Zuordnungs-Memory:** Tabelle, Graph und Situation zuordnen.
 - Spiele und Methoden: - **Tabellen-Detektive:** Fehler in Tabellen finden.
+
+### deutsch/adjektive.md
+
+- Sachinfo / Adjektive beim Schreiben (ersetzt): Treffende Adjektive machen Beschreibungen genau und Geschichten lebendig – nicht möglichst viele, sondern passende. **Wortfelder** (*kalt – eisig, kühl, frostig*) erweitern den Wortschatz; Vergleiche wie „schnell wie der Blitz“ regen zum kreativen Schreiben an. Im Arbeitsblatt-Editor sind Adjektive **grün** markiert.
+
+### deutsch/kleine-wortarten.md
+
+- Sachinfo / Im Unterricht (ersetzt): Präpositionen lassen sich gut handelnd einführen (Gegenstand *auf, unter, neben* den Tisch legen) und mit Bildern üben; Wo-/Wohin-Fragen helfen besonders Kindern, die Deutsch als Zweitsprache lernen. Im Arbeitsblatt-Editor sind Präpositionen **braun**, Adverbien **orange**, Zahlwörter **hellgrün** und Konjunktionen **rosa** markiert.
+
+### deutsch/nomen.md
+
+- Sachinfo / Im Unterricht (ersetzt): Kinder lernen Nomen **immer mit Artikel**. Für Kinder mit anderer Herkunftssprache ist der Artikel besonders schwer, weil es ihn in vielen Sprachen nicht oder anders gibt – Fehler sind hier Entwicklungsschritte. Farbige Artikelkarten und Sammelplakate helfen beim Merken. Im Arbeitsblatt-Editor sind Nomen **blau**, Artikel **hellblau** markiert.
+
+### deutsch/pronomen.md
+
+- Sachinfo / Stellvertreter und Begleiter: **Pronomen** (Fürwörter) stehen **für** ein Nomen (Stellvertreter: *er, sie, es*) oder **begleiten** es (*mein Freund, dieser Rock*). Sie vermeiden Wiederholungen und schaffen Textzusammenhang: *Anna kommt. Sie bringt ein Buch.* Wie Nomen werden sie gebeugt.
+- Sachinfo / Höflichkeitsform (gekürzt): **Sie, Ihnen, Ihr** werden in der Anrede großgeschrieben (Erwachsene, förmliche Anlässe); unter Kindern sagt man *du*. Mit der **Ersatzprobe** (Nomen durch Pronomen ersetzen) prüft man, welche Wörter zusammengehören. Auf klaren Bezug achten: *Tim und Max spielen. Er lacht.* – Wer lacht? Im Arbeitsblatt-Editor sind Pronomen **violett** markiert.
+
+### deutsch/rechtschreibstrategien.md
+
+- Sachinfo / Die vier Grundstrategien im Unterricht (FRESCH) (ersetzt): 4. **Merken:** Merkwörter folgen keiner Regel (*Vater, Vogel, Hexe, Saal, Fahrrad*). Sie werden mit Wörterlisten, Karteien und häufigem Schreiben gelernt; schwierige Stellen farbig markieren.
+
+### deutsch/satzarten.md
+
+- Sachinfo / Satzgrenzen und Wirkung: Satzgrenzen erkennen ist Voraussetzung für das Lesen und das Setzen der Satzschlusszeichen; Hilfen sind Vorlesen mit Pausen, Umstellproben und die Großschreibung am Satzanfang. Typisch sind Endlossätze mit „und dann“. Satzarten verändern die Wirkung: „Gib mir das Buch!“ klingt anders als „Kannst du mir bitte das Buch geben?“
+
+### deutsch/satzgefuege.md
+
+- Sachinfo / Im Unterricht: Satzgefüge machen Texte genauer und abwechslungsreicher als Reihen mit „und dann“. Die Verbstellung am Ende des Nebensatzes ist ein gutes Erkennungszeichen; das Komma lernen Kinder über diese Regel. Bindewörter sind im Arbeitsblatt-Editor **rosa** markiert.
+
+### deutsch/satzglieder.md
+
+- Sachinfo / Proben im Unterricht: Neben **Umstell-** und **Frageprobe** helfen die **Ersatzprobe** (ein Satzglied durch ein anderes ersetzen, Wiederholungen vermeiden), die **Weglassprobe** (Was ist unverzichtbar?) und die **Erweiterungsprobe** (Texte anschaulicher machen). Satzglieder helfen beim Schreiben (Satzanfänge variieren) und beim Setzen von Kommas.
+
+### deutsch/verben.md
+
+- Sachinfo / Aktiv und Passiv [[gsg 48–49]] (gekürzt): Im **Aktiv** sagt man, was jemand tut (*Sam repariert das Fahrrad*), im **Passiv**, was mit jemandem oder etwas gemacht wird (*Das Fahrrad wird von Sam repariert*). Das Passiv wird mit *werden* gebildet und gibt es in allen Zeitformen. In den Grundschul-Lehrplänen spielt es kaum eine Rolle.
+- Sachinfo / Verben im Unterricht (ersetzt): Zeitformprobe: Ein Wort ist ein Verb, wenn man es in eine andere Zeitform setzen kann (*er läuft → er lief*). Treffende Verben machen Texte lebendig (*schleichen* statt *gehen*); Wortfelder wie *sagen – flüstern, rufen, brüllen* erweitern den Ausdruck. Im Arbeitsblatt-Editor sind Verben **rot** markiert.
+
+### deutsch/woerterbuch.md
+
+- Sachinfo / Im Unterricht (ersetzt): Voraussetzung fürs Nachschlagen ist ein sicheres **Alphabet** (vorwärts und rückwärts, Vorgänger und Nachfolger von Buchstaben). Die **Leitwörter** oben auf der Seite zeigen das erste und letzte Wort der Seite und sparen Blättern. Digitale Wörterbücher helfen schnell, oft mit Vorlesefunktion; auch dort gilt: Grundform eingeben, Ergebnis prüfen – und man muss ungefähr wissen, wie das Wort beginnt.
+
+### deutsch/wortfamilien.md
+
+- Sachinfo / Wortfamilie [[gsg 73]] (ersetzt): Eine **Wortfamilie** besteht aus Wörtern **verschiedener Wortarten** mit dem **gleichen Wortstamm** – zusammengesetzte und abgeleitete: *spielen, der Spieler, die Spielerei, das Ballspiel, spielerisch, verspielt, das Spielzeug*. Der Stamm wird in der Regel gleich geschrieben, auch wenn sich der Vokal ändert (*fahren – Fähre*); das hilft beim **Ableiten** in der Rechtschreibung (*Bäume* von *Baum*). Abgrenzung: Ein **Wortfeld** sammelt Wörter **ähnlicher Bedeutung** (*gehen, laufen, rennen*), eine Wortfamilie Wörter **gleichen Stamms**.
