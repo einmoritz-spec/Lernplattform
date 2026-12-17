@@ -42,6 +42,28 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | mathe | wuerfelgebaeude.md | 3 | 0 | 0 | 3 |
 | mathe | zahlenmauern.md | 4 | 0 | 0 | 4 |
 | mathe | sachaufgaben.md | 6 | 0 | 0 | 6 |
+| mathe | laengen.md (Sachinfo) | 1 | 0 | 0 | 1 |
+| mathe | einspluseins.md (Typische Fehler) | 1 | 0 | 1 | 0 |
+| mathe | symmetrie.md (Sachinfo) | 1 | 0 | 0 | 1 |
+| mathe | zahlenraum-million.md (Sachinfo) | 1 | 0 | 0 | 1 |
+| mathe | zahlzerlegung.md (Sachinfo) | 1 | 0 | 0 | 1 |
+| mathe | zahlenraum-100.md | 9 | 0 | 0 | 9 |
+| mathe | symmetrie.md | 8 | 0 | 0 | 8 |
+| mathe | zahlenraum-million.md | 6 | 0 | 0 | 6 |
+| mathe | zahlzerlegung.md | 10 | 0 | 0 | 10 |
+| mathe | laengen.md | 10 | 0 | 0 | 10 |
+| mathe | einspluseins.md | 10 | 0 | 0 | 10 |
+| mathe | schriftliche-division.md (Sachinfo/Fehler) | 4 | 2 | 0 | 2 |
+| mathe | brueche-komma.md (Sachinfo/Fehler) | 6 | 0 | 2 | 4 |
+| mathe | division.md (Sachinfo/Fehler) | 2 | 0 | 1 | 1 |
+| mathe | ebene-figuren.md (Sachinfo/Fehler) | 1 | 0 | 1 | 0 |
+| mathe | schriftliche-division.md | 7 | 0 | 0 | 7 |
+| mathe | brueche-komma.md | 6 | 0 | 0 | 6 |
+| mathe | koerpernetze.md | 12 | 0 | 0 | 12 |
+| mathe | rechengesetze.md | 12 | 0 | 0 | 12 |
+| mathe | rechnen-bis-100.md | 12 | 0 | 0 | 12 |
+| mathe | division.md | 11 | 0 | 0 | 11 |
+| mathe | ebene-figuren.md | 12 | 0 | 0 | 12 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -327,3 +349,211 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Aufgaben im Projekt:** Klassenfahrt, Schulfest, Schulgarten mit Rechnungen planen.
 - Spiele und Methoden: - **Rechengeschichten raten:** Rechnung wird genannt, Kinder erfinden die Geschichte.
 - Spiele und Methoden: - **Detektiv-Spiel:** Welche Angaben brauchen wir? Streiche Unwichtiges.
+
+### mathe/laengen.md (Sachinfo)
+
+- Sachinfo „Stufen beim Einführen eines Größenbereichs“ (ganzer Abschnitt): ### Stufen beim Einführen eines Größenbereichs Kinder durchlaufen typischerweise diese Stufen: 1. **Direkt vergleichen** (Stifte nebeneinanderlegen) 2. **Indirekt vergleichen** (mit einem Band) 3. Mit **Körpermaßen** messen (Spanne, Elle, Schritt, Fuß) – und feststellen, dass die Ergebnisse verschieden sind 4. Mit **genormten Einheiten** messen: Millimeter, Zentimeter, Dezimeter, Meter, Kilometer
+
+### mathe/einspluseins.md (Typische Fehler)
+
+- Typische Fehler (ersetzt durch Beleg aus gm-78 S. 8, Balkenwaagen-Satz bleibt): - Das Gleichheitszeichen wird als „ergibt“ verstanden, nicht als „ist gleich viel wie“ (3 + 4 = ☐ + 5 wird mit 7 gelöst). 
+
+### mathe/symmetrie.md (Sachinfo)
+
+- Sachinfo: Manche Figuren haben mehrere Achsen (Quadrat 4, Rechteck 2, gleichseitiges Dreieck 3, Kreis unendlich viele – jede Gerade durch den Mittelpunkt), andere keine (z. B. ein Parallelogramm, das weder Rechteck noch Raute ist). Die Diagonalen eines Rechtecks sind keine Symmetrieachsen, es sei denn, es ist ein Quadrat.
+
+### mathe/zahlenraum-million.md (Sachinfo)
+
+- Sachinfo: Große Zahlen werden durch Vergleiche vorstellbar: Eine Million Sekunden sind etwa 11,5 Tage.
+
+### mathe/zahlzerlegung.md (Sachinfo)
+
+- Sachinfo: Verdoppeln und Halbieren sind besondere Zerlegungen in zwei gleiche Teile; nur gerade Zahlen lassen sich in zwei gleiche (ganze) Teile zerlegen.
+
+### mathe/zahlenraum-100.md
+
+- Typische Fehler / Weitere: - In der Hundertertafel wird nach unten mit +1 statt +10 gedacht.
+- Unterrichtsideen / Weitere Ideen: - **Hundertertafel-Puzzle:** Zerschnittene Tafelausschnitte wieder zusammensetzen.
+- Unterrichtsideen / Weitere Ideen: - **Zahlenstrahl-Kordel:** Eine lange Schnur durchs Klassenzimmer mit Wäscheklammern und Zahlenkarten – Zahlen einordnen.
+- Unterrichtsideen / Weitere Ideen: - **Zahlen-Steckbrief:** Zu einer Zahl (z. B. 63) alle Eigenschaften sammeln: Nachbarn, Zehner, Einer, Zerlegungen, gerade/ungerade.
+- Unterrichtsideen / Weitere Ideen: - **Münzen und Scheine:** Mit Spielgeld Beträge legen und erkennen, dass Zehner und Einer „gebündelt“ sind.
+- Spiele und Methoden: - **Hunderterfeld-Schatzsuche:** Ein Kind versteckt einen Schatz auf einer Zahl, die anderen fragen („Liegt er zwischen 40 und 50?“).
+- Spiele und Methoden: - **Zahlenwürfeln:** Mit zwei Würfeln Zehner und Einer bestimmen; wer die größere Zahl hat, gewinnt.
+- Spiele und Methoden: - **Zahlen raten:** „Ich denke mir eine Zahl bis 100“, Ja-Nein-Fragen (mit geschickten Fragen reichen 7).
+- Differenzierung: - **Fordern:** Zahlen mit Bedingungen finden (Quersumme 9, nur ungerade Ziffern), Zahlenraum erweitern (bis 1000 erkunden).
+
+### mathe/symmetrie.md
+
+- Unterrichtsideen / Weitere Ideen: - **Symmetrie-Fotojagd:** Symmetrische Dinge im Schulgelände fotografieren.
+- Unterrichtsideen / Weitere Ideen: - **Buchstaben-Forschung:** Welche Buchstaben sind symmetrisch (waagerechte, senkrechte Achse)?
+- Unterrichtsideen / Weitere Ideen: - **Mandalas:** Muster mit Dreh- und Spiegelsymmetrie zeichnen.
+- Unterrichtsideen / Weitere Ideen: - **Wörter spiegeln:** Mit dem Spiegel „OTTO“ oder „TOT“ untersuchen.
+- Spiele und Methoden: - **Spiegelbild-Tanz:** Ein Kind bewegt sich, das andere spiegelt.
+- Spiele und Methoden: - **Gitterbilder spiegeln:** Partner ergänzt die Hälfte.
+- Spiele und Methoden: - **Symmetrie-Memory:** Figur und passende Spiegelfigur.
+- Differenzierung: - **Fordern:** Figuren mit mehreren Achsen, Drehsymmetrie, schräge Achsen.
+
+### mathe/zahlenraum-million.md
+
+- Typische Fehler / Weitere: - Nullen werden beim Schreiben vergessen (Fünfzigtausendsieben → 5 007).
+- Typische Fehler / Weitere: - Beim Runden wird nur die nächste Ziffer verändert, die übrigen Stellen werden nicht zu Nullen.
+- Typische Fehler / Weitere: - Beim Runden über einen Übergang (39 960 auf Hunderter → 40 000) entstehen Fehler.
+- Unterrichtsideen / Weitere Ideen: - **Große Zahlen in der Zeitung:** Artikel nach großen Zahlen durchsuchen; sind sie gerundet?
+- Unterrichtsideen / Weitere Ideen: - **Einwohnerzahlen:** Städte des eigenen Bundeslands ordnen, runden und am Zahlenstrahl einordnen.
+- Spiele und Methoden: - **Rundungsduell:** Kartenzahl ziehen, wer sie richtig rundet, bekommt Punkte.
+
+### mathe/zahlzerlegung.md
+
+- Typische Fehler / Weitere: - Tauschaufgaben werden nicht als zusammengehörig erkannt.
+- Unterrichtsideen / Weitere Ideen: - **Schüttelbox:** Plättchen in einer Schachtel mit Trennwand schütteln; die Ergebnisse werden in einer Strichliste gesammelt. Welche Zerlegung kommt am häufigsten?
+- Unterrichtsideen / Weitere Ideen: - **Zahlenhaus-Straße:** Für jede Zahl von 2 bis 10 ein Haus an die Wand; Kinder ergänzen fehlende Stockwerke.
+- Unterrichtsideen / Weitere Ideen: - **Doppelt sehen:** Mit Spiegel und Plättchen verdoppeln.
+- Unterrichtsideen / Weitere Ideen: - **Handspiel:** Die Hände zeigen 10 Finger; die Hand hinter dem Rücken zeigt, wie viele fehlen.
+- Unterrichtsideen / Weitere Ideen: - **Zahlenrätsel:** „Ich habe 9 Murmeln, 4 in der linken Hand. Wie viele in der rechten?“
+- Spiele und Methoden: - **Fingerblitz:** Die Lehrkraft nennt eine Zahl (7), die Kinder zeigen blitzschnell mit beiden Händen eine Zerlegung (3 und 4).
+- Spiele und Methoden: - **Zerlegungs-Quartett:** Karten mit Zerlegungen sammeln; wer vier Zerlegungen einer Zahl hat, hat ein Quartett.
+- Spiele und Methoden: - **Domino mit Zerlegung:** Dominosteine als Zerlegungen lesen (Punkte links und rechts) und nach Summe sortieren.
+- Differenzierung: - **Tipp:** Auf Zerlegungen mit 0 und gleichen Teilen (3 + 3) achten – sie werden oft vergessen.
+
+### mathe/laengen.md
+
+- Typische Fehler / Weitere: - Messen beginnt am Linealrand oder bei 1.
+- Typische Fehler / Weitere: - Einheiten werden weggelassen („Der Tisch ist 80 lang“).
+- Typische Fehler / Weitere: - Gemischte Angaben werden falsch umgewandelt (1 m 5 cm wird als 15 cm statt 105 cm geschrieben).
+- Unterrichtsideen / Weitere Ideen: - **Körpermaße-Tag:** Tisch mit Spannen, Klassenraum mit Schritten messen – warum kommen verschiedene Zahlen heraus?
+- Unterrichtsideen / Weitere Ideen: - **Meterband-Ausstellung:** Gegenstände sammeln, die etwa 1 m, 10 cm, 1 cm lang sind.
+- Unterrichtsideen / Weitere Ideen: - **Weitsprung-Messung:** Sprungweiten messen und in Tabellen eintragen.
+- Unterrichtsideen / Weitere Ideen: - **Schulweg messen:** Wie viele Schritte, wie viele Meter?
+- Unterrichtsideen / Weitere Ideen: - **Messen im Schulgarten:** Beetlängen, Pflanzenhöhen und Wuchs im Jahr.
+- Spiele und Methoden: - **Schätzduell:** Länge eines Gegenstands schätzen, wer am besten liegt, gewinnt.
+- Spiele und Methoden: - **Einheiten-Quiz:** „Ist ein Auto 4 cm, 4 dm oder 4 m lang?“
+
+### mathe/einspluseins.md
+
+- Typische Fehler / Weitere: - Bei Minusaufgaben wird die größere Zahl von der kleineren abgezogen.
+- Unterrichtsideen / Weitere Ideen: - **Rechenkonferenz:** Drei Kinder erklären, wie sie 7 + 8 gerechnet haben – verdoppeln, über die 10, mit der 5. [Ablauf, Rollen und Druckvorlagen](#/gestalten/klassenleben/kooperativ/mathekonferenz).
+- Unterrichtsideen / Weitere Ideen: - **Rechenschiffe:** Kinder malen Aufgaben als Rechenschiff, das Ergebnis steht auf der Fahne.
+- Unterrichtsideen / Weitere Ideen: - **Tägliches Kopfrechnen:** Jeden Morgen 3 Blitzaufgaben, Fortschritte im Kopfrechenheft eintragen.
+- Spiele und Methoden: - **Würfel-Plus:** Zwei Würfel, Summe nennen; Variante mit 3 Würfeln oder Würfel mit Zahlen bis 10.
+- Spiele und Methoden: - **Wettlauf zur 20:** Auf dem Zahlenstrahl wird vorwärts gegangen; wer genau auf der 20 landet, gewinnt.
+- Spiele und Methoden: - **Rechen-Memory:** Aufgabe und Ergebnis als Paare, auch Aufgabe und Zwanzigerfeld.
+- Spiele und Methoden: - **Tauschaufgaben-Domino:** Aufgabe und Tauschaufgabe zusammenlegen.
+- Differenzierung: - **Hilfen:** Zwanzigerfeld, Rechenschiffchen und Fünferstreifen bereithalten; Aufgaben im Zehnerraum zuerst sichern.
+- Differenzierung: - **Fordern:** Aufgaben mit drei Summanden, Aufgabenfamilien (3 + 5 = 8, 5 + 3, 8 − 3, 8 − 5), Zahlenmauern mit Lücken.
+
+### mathe/schriftliche-division.md (Sachinfo/Fehler)
+
+- Sachinfo „Weitere Hinweise“: Vor dem Rechnen sollte **überschlagen** werden, wie viele Stellen das Ergebnis hat (846 : 3 → Ergebnis über 200, also dreistellig). Der Rest muss immer kleiner als der Divisor sein.
+- Typische Fehler: - Der Rest wird größer als der Divisor.
+- (belegt, nur Beleg ergänzt) - Marvins Fehler gehört zu dem bei Mahiko beschriebenen Typ „nicht das maximale Vielfache nutzen“: In 23 nimmt er nur 6 · 3 = 18, der Rest 5 ist größer als der Divisor; danach schreibt er das Teilergebnis 18 zweistellig ins Ergebnis. Richtig: 786.
+
+### mathe/brueche-komma.md (Sachinfo/Fehler)
+
+- Sachinfo „Wichtige Zusammenhänge“ (vier Zeilen durch das Beispiel aus Padberg & Wartha ersetzt): - ½ h = 30 min, ¼ h = 15 min, ¾ h = 45 min
+- ½ kg = 500 g, ¼ kg = 250 g
+- ½ m = 50 cm, ¼ m = 25 cm
+- ½ l = 500 ml, ¼ l = 250 ml, ¾ l = 750 ml
+- Typische Fehler (ersetzt): - 1,5 kg wird als 1 kg 5 g verstanden (richtig: 1 kg 500 g).
+- Typische Fehler: - 2,5 h werden als 2 h 50 min gedeutet (richtig: 2 h 30 min).
+
+### mathe/division.md (Sachinfo/Fehler)
+
+- Sachinfo „Den Rest prüfen und deuten“ (gekürzt, Sachaufgaben-Beispiele gestrichen): Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 = 2. Der Rest ist immer **kleiner als der Divisor** (Teiler). In Sachaufgaben muss man überlegen, was der **Rest bedeutet**: 17 Kinder, Autos mit 5 Plätzen → man braucht 4 Autos; 17 Kekse, je 5 pro Tüte → 3 volle Tüten, 2 Kekse bleiben übrig.
+- Sachinfo „Teilen und die Null“: 0 : 5 = 0, aber durch 0 kann man **nicht** teilen – 5 : 0 ist nicht definiert, weil keine Zahl mal 0 die 5 ergibt.
+
+### mathe/ebene-figuren.md (Sachinfo/Fehler)
+
+- Typische Fehler (ersetzt): - Nur gleichseitige Dreiecke werden als Dreiecke anerkannt.
+
+### mathe/schriftliche-division.md
+
+- Unterrichtsideen / Weitere Ideen: - **Teilen mit Geld:** 846 € (Scheine und Münzen) auf 3 Personen aufteilen; Hunderter müssen gewechselt werden.
+- Unterrichtsideen / Weitere Ideen: - **Verteilen mit Dienes-Material:** Hunderter, Zehner, Einer auf Gruppen verteilen und entbündeln.
+- Unterrichtsideen / Weitere Ideen: - **Probe-Partner:** Ein Kind dividiert, das andere prüft mit der Malaufgabe.
+- Spiele und Methoden: - **Quotienten-Bingo:** Ergebnisse auf Bingokarten, Aufgaben werden genannt.
+- Spiele und Methoden: - **Rest gesucht:** Wer findet zu 50 einen Teiler mit Rest 2?
+- Differenzierung: - **Fördern:** Zuerst einstellige Divisoren ohne Rest, dann mit Rest; erst dreistellige, dann vierstellige Dividenden.
+- Differenzierung: - **Fordern:** Zehnerzahlen als Divisor, Rest-Interpretationen in Sachaufgaben.
+
+### mathe/brueche-komma.md
+
+- Unterrichtsideen / Weitere Ideen: - **Pizza- und Kuchenbruchteile:** Papierkreise falten und Brüche zeigen.
+- Unterrichtsideen / Weitere Ideen: - **Rezepte umrechnen:** Zutaten halbieren, Viertel nehmen, verdoppeln.
+- Unterrichtsideen / Weitere Ideen: - **Kommajagd:** Dezimalzahlen im Supermarktprospekt suchen.
+- Unterrichtsideen / Weitere Ideen: - **Musik:** Notenwerte (Ganze, Halbe, Viertel) als Brüche erleben.
+- Spiele und Methoden: - **Bruch-Memory:** Bruch, Bild, Dezimalzahl.
+- Spiele und Methoden: - **Bruchstreifen-Wettlauf:** Wer legt zuerst ein Ganzes aus verschiedenen Teilen?
+
+### mathe/koerpernetze.md
+
+- Sachinfo / Wie viele Würfelnetze? 11, 20 oder 64: Die Zahl hängt davon ab, was als „gleich“ gilt. Lässt man gedrehte und gespiegelte (umgedrehte) Netze als gleich gelten, gibt es **11** Würfelnetze. Zählt man Spiegelbilder als verschieden und nur gedrehte Netze als gleich, sind es **20**; in fester Lage auf dem Kästchenpapier (jede Drehung und Spiegelung einzeln gezählt) sind es **64**. Die PIKAS-Basisinfos sprechen von „zwanzig Netzformen“ – gemeint ist die Zählung, bei der nur Drehungen gleich gelten; erst durch Spiegeln (Umdrehen) werden daraus die 11.
+- Sachinfo / Quader und andere Körper [[pkcwnu4 3]]: Ein Quadernetz besteht aus sechs Rechtecken, von denen je zwei gleich groß sind (gegenüberliegende Flächen). Weitere Netze: quadratische Pyramide (ein Quadrat und vier Dreiecke), Tetraeder (vier Dreiecke), Zylinder (ein Rechteck und zwei Kreise).
+- Sachinfo / Netze in der Praxis: Verpackungen werden als Netze gestanzt und zusammengeklebt. Wer Schachteln aufschneidet, sieht, wie ein Netz entsteht – ein praxisnaher Anlass zum Experimentieren.
+- Typische Fehler / Weitere: - Netze mit vier Quadraten im 2×2-Block werden für Würfelnetze gehalten.
+- Typische Fehler / Weitere: - Gegenüberliegende Flächen werden falsch bestimmt.
+- Unterrichtsideen / Weitere Ideen: - **Verpackungen aufschneiden:** Schachteln zerlegen und Netze vergleichen.
+- Unterrichtsideen / Weitere Ideen: - **Netze entwerfen:** Eigene Körper (Haus, Zelt) mit Netzen konstruieren.
+- Unterrichtsideen / Weitere Ideen: - **Geschenkschachteln bauen:** Aus Karton Verpackungen entwerfen und gestalten.
+- Unterrichtsideen / Weitere Ideen: - **Kalender-Würfel:** Ein Netz mit Zahlen gestalten.
+- Spiele und Methoden: - **Netz oder nicht?** Karten mit Netzen vorlegen, Kinder entscheiden und begründen.
+- Spiele und Methoden: - **Wo liegt die rote Fläche?** Im Netz ist eine Fläche markiert; welche liegt gegenüber?
+- Differenzierung: - **Fordern:** Quadernetze mit Maßen konstruieren, Oberflächeninhalt berechnen.
+
+### mathe/rechengesetze.md
+
+- Sachinfo / Klammern und Rechenreihenfolge: Was in **Klammern** steht, wird zuerst gerechnet. **Punkt vor Strich** bedeutet: Mal und Geteilt werden vor Plus und Minus gerechnet: 3 + 4 · 5 = 23, aber (3 + 4) · 5 = 35. Der Rechenbaum und farbige Markierungen helfen, die Reihenfolge zu sehen. Typisches Missverständnis: Kinder rechnen strikt von links nach rechts.
+- Typische Fehler / Weitere: - Punkt vor Strich wird missachtet (3 + 4 · 5 = 35).
+- Typische Fehler / Weitere: - Beim Verteilen wird ein Teil vergessen: 7 · 16 = 70 + 6.
+- Unterrichtsideen / Weitere Ideen: - **Klammer-Rätsel:** Wie viele verschiedene Ergebnisse kann man mit Klammern bei 2 + 3 · 4 − 1 erreichen?
+- Unterrichtsideen / Weitere Ideen: - **Punktefelder zerschneiden:** 6 · 8 zerlegen in 5 · 8 + 1 · 8 – Felder ausschneiden und neu legen.
+- Unterrichtsideen / Weitere Ideen: - **Rechenbaum zeichnen:** Aufgaben mit Klammern als Baum darstellen.
+- Unterrichtsideen / Weitere Ideen: - **Rechenregeln-Plakat:** Eigene Beispiele für Tausch- und Verteilungsgesetz mit Bildern.
+- Spiele und Methoden: - **Vorteil oder nicht?** Aufgabenkarten ziehen, Rechenvorteil nennen und anwenden.
+- Spiele und Methoden: - **Klammer-Memory:** Aufgaben mit Klammern und ohne – gleiche Ergebnisse zuordnen.
+- Spiele und Methoden: - **Würfelaufgaben mit Klammern:** Würfelergebnisse in die Aufgabe (a + b) · c einsetzen.
+- Differenzierung: - **Hilfen:** Punktefelder und Material zum Erkunden; Beispiele mit kleinen Zahlen.
+- Differenzierung: - **Fordern:** Rechenvorteile bei großen Zahlen (25 · 48), Klammeraufgaben mit mehreren Klammern, Begründungen mit Punktefeldern.
+
+### mathe/rechnen-bis-100.md
+
+- Sachinfo / Überschlagen und Kontrollieren: Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überprüfen („Es müssen mehr als 70 sein“). Das hilft, Stellenwertfehler (47 + 25 = 612) zu entdecken.
+- Typische Fehler / Weitere: - Bei 52 − 27 stellenweise: 50 − 20 = 30, 2 − 7 wird als 7 − 2 = 5 gerechnet („kleinere von größerer“).
+- Typische Fehler / Weitere: - Bei Hilfsaufgaben wird in die falsche Richtung korrigiert (45 + 29 = 45 + 30 + 1).
+- Typische Fehler / Weitere: - Der Zehnerübergang wird vergessen (38 + 5 = 33).
+- Unterrichtsideen / Weitere Ideen: - **Rechenwege-Galerie:** Eine Aufgabe, viele Lösungswege – Kinder hängen ihre Rechenstriche aus und vergleichen.
+- Unterrichtsideen / Weitere Ideen: - **Einkaufen bis 1 €:** Mit Spielgeld und Preisschildern bis 100 ct rechnen.
+- Unterrichtsideen / Weitere Ideen: - **Fehlerdetektive:** Aufgaben mit absichtlichen Fehlern (z. B. 35 + 28 = 513) – Fehler finden, erklären, verbessern.
+- Unterrichtsideen / Weitere Ideen: - **Zahlenmauern selber bauen:** Kinder bauen Mauern, die genau 100 oben ergeben.
+- Spiele und Methoden: - **Rechen-Domino:** Aufgaben und Ergebnisse passen aneinander.
+- Spiele und Methoden: - **Zielzahl 100:** Mit zwei Würfeln erwürfelte Zahlen werden addiert; wer genau 100 trifft, gewinnt.
+- Spiele und Methoden: - **Memory mit Rechenwegen:** Aufgabe und passender Rechenstrich zusammen.
+- Differenzierung: - **Fordern:** Mehrere Wege finden, begründen, welcher am geschicktesten ist; Aufgaben mit Bedingungen („Ergebnis genau 100“).
+
+### mathe/division.md
+
+- Typische Fehler / Weitere: - Dividend und Divisor werden vertauscht (3 : 12).
+- Typische Fehler / Weitere: - Der Rest ist größer als der Divisor (17 : 5 = 2 R 7).
+- Typische Fehler / Weitere: - In Sachaufgaben wird der Rest ignoriert (25 Kinder, Autos mit 4 Plätzen → 6 Autos statt 7).
+- Unterrichtsideen / Weitere Ideen: - **Rest-Detektive:** Sachaufgaben, bei denen der Rest unterschiedlich zu deuten ist (ein Auto mehr, Rest bleibt übrig).
+- Unterrichtsideen / Weitere Ideen: - **Aufgabenfamilien-Poster:** Eine Mal- und die zugehörigen Geteiltaufgaben auf Plakaten sammeln.
+- Unterrichtsideen / Weitere Ideen: - **Verpackungsspiel:** Mit Eierkartons und Schachteln Aufteilsituationen nachbauen.
+- Spiele und Methoden: - **Gerecht teilen:** Eine Handvoll Plättchen wird auf Teller verteilt; was übrig bleibt, wird als Rest benannt.
+- Spiele und Methoden: - **Rest-Bingo:** Karten mit Ergebnissen und Rest („4 R 2“).
+- Spiele und Methoden: - **Geteilt-Memory:** Aufgabe und Ergebnis als Paare.
+- Differenzierung: - **Fordern:** Teilen mit Rest, Sachaufgaben mit Resten, Teilen größerer Zahlen (360 : 4 über 36 : 4).
+- Differenzierung: - **Achtung:** Immer „Wie viele in jeder Gruppe?“ und „Wie viele Gruppen?“ unterscheiden lassen.
+
+### mathe/ebene-figuren.md
+
+- Typische Fehler / Weitere: - Würfel und Quadrat werden verwechselt.
+- Typische Fehler / Weitere: - Gedrehte oder gespiegelte Pentominos werden für verschiedene gehalten.
+- Unterrichtsideen / Weitere Ideen: - **Formen-Steckbriefe:** Jede Form bekommt einen Steckbrief mit Eigenschaften.
+- Unterrichtsideen / Weitere Ideen: - **Formen-Collage:** Bilder (Haus, Stadt, Tier) nur aus Formen kleben.
+- Unterrichtsideen / Weitere Ideen: - **Falten und Schneiden:** Aus Papier Dreiecke, Rechtecke und Quadrate falten und die Eigenschaften prüfen.
+- Unterrichtsideen / Weitere Ideen: - **Formen mit dem Körper:** Gruppen bilden mit ihren Körpern ein Dreieck oder Quadrat.
+- Unterrichtsideen / Weitere Ideen: - **Formenrätsel:** „Ich habe vier Ecken, alle Seiten gleich lang, aber keine rechten Winkel.“ (Raute)
+- Spiele und Methoden: - **Spiele mit Quadratmehrlingen:** z. B. Ubongo, Penta, Callisto – Flächen schnell und vorausschauend auslegen.
+- Spiele und Methoden: - **Formen-Bingo:** Karten mit Formen, Eigenschaften werden genannt.
+- Spiele und Methoden: - **Wer bin ich?** Formen anhand ihrer Eigenschaften erraten.
+- Differenzierung: - **Fordern:** Vierecke systematisch ordnen, Eigenschaften begründen („Ist jedes Quadrat ein Rechteck?“).
+- Differenzierung: - **Hinweis:** Drehung und Lage variieren (Quadrat auf der Ecke), damit die Formen unabhängig von der Position erkannt werden.
