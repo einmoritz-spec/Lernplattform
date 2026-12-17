@@ -2360,17 +2360,23 @@ function ziehStart(ev, info) {
     }
     m.preventDefault();
     geist.style.left = m.clientX + 12 + "px"; geist.style.top = m.clientY + 10 + "px";
-    ziel = nebenBei(m.clientX, m.clientY, info) || zielBei(m.clientX, m.clientY);
+    ziel = ablageZiel(m.clientX, m.clientY, info) || zielBei(m.clientX, m.clientY);
+    // an die Stelle, an der der Baustein schon steht: keine Linie, es würde sich nichts ändern
+    if (ziel && info.id && !ziel.neben && !ziel.platz && ziel.index != null) { const i = idx(info.id); if ((ziel.index === i || ziel.index === i + 1) && reiheVon(info.id).length === 1) ziel = null; }
     if (ziel) {
       ziel.seite.querySelector(".ab-treffer").appendChild(marke); marke.hidden = false;
-      marke.classList.toggle("senk", !!ziel.neben);
-      Object.assign(marke.style, ziel.neben ? { top: ziel.y + "px", left: ziel.x + "px", height: ziel.h + "px" } : { top: ziel.y + "px", left: "", height: "" });
+      const fl = !!ziel.flaeche;
+      marke.classList.toggle("flaeche", fl); marke.classList.remove("senk");
+      Object.assign(marke.style, fl ? { top: ziel.flaeche.y + "px", left: ziel.flaeche.x + "px", width: ziel.flaeche.w + "px", height: ziel.flaeche.h + "px", right: "auto" }
+        : { top: ziel.y + "px", left: "", width: "", height: "", right: "" });
+      // Nachbarn rücken in der Vorschau schon auf ihre neue Breite
+      vorschauNachbarn(ziel);
     }
-    else marke.hidden = true;
+    else { marke.hidden = true; vorschauNachbarn(null); }
   };
   const ende = ev => {
     document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
-    geist?.remove(); marke?.remove(); document.body.classList.remove("ab-zieht"); zieh = null;
+    geist?.remove(); marke?.remove(); vorschauNachbarn(null); document.body.classList.remove("ab-zieht"); zieh = null;
     clearTimeout(lt); langDruck = false; haltEl?.classList.remove("ab-gehalten");
     if (gehalten && !aktiv && ev?.type !== "pointercancel") { // lang gedrückt, nicht gezogen: Menü wie beim Rechtsklick
       if (info.id) menueFuer(info.id, sx, sy);
@@ -2380,24 +2386,17 @@ function ziehStart(ev, info) {
     if (ev?.type === "pointercancel" || (!aktiv && Math.hypot(ev.clientX - sx, ev.clientY - sy) > 10)) return; // gescrollt
     if (!aktiv) { info.klick?.(); if (info.neu) { geistKlick = Date.now(); einfuegen(ausInfo(info)); if (istSchmal()) bibUmschalten(false); else if (tq()) bibUmschalten(false); } return; }
     if (!ziel) return;
+    if (ziel.platz) { platzAblegen(info, ziel); return; }
     if (ziel.neben) { nebenAblegen(info, ziel); return; }
     if (info.neu) einfuegen(ausInfo(info), ziel.index);
     else {
       const i = idx(info.id); if (i < 0) return;
       let j = ziel.index; if (j > i) j--;
       if (j === i) return;
-      const alt = reiheVon(info.id).filter(x => x !== info.id);
-      merken(); const [b] = doc.bs.splice(i, 1); doc.bs.splice(j, 0, b);
-      // aus einer Spaltenreihe herausgezogen: wieder ganze Breite, ein allein übrig gebliebener Nachbar ebenso
-      if (alt.length) {
-        const f0 = bruch(b); delete b.bf; delete b.nz; b.br = "1";
-        const rest = alt.map(x => doc.bs.find(y => y.id === x)).filter(Boolean);
-        if (rest.every(n => Math.abs(bruch(n) - f0) < .01)) { // gleich aufgeteilt: Rest neu aufteilen
-          const f = Math.floor(1000 / rest.length) / 1000;
-          rest.forEach(n => { if (rest.length === 1) { delete n.bf; delete n.nz; n.br = "1"; } else { n.bf = f; delete n.br; } });
-        }
-        if (rest.length > 1) rest[0].nz = true;
-      }
+      const inReihe = reiheVon(info.id).length > 1;
+      merken(); ausReiheLoesen(info.id); const [b] = doc.bs.splice(i, 1); doc.bs.splice(j, 0, b);
+      // aus einer Spaltenreihe herausgezogen: wieder ganze Breite
+      if (inReihe) { delete b.bf; delete b.nz; delete b.pos; b.br = "1"; }
       geaendert(true);
     }
   };
@@ -2476,19 +2475,147 @@ function reiheVon(id) {
   }
   return [id];
 }
+/* ---------- Ablegen beim Ziehen: neben einen Baustein oder in eine freie Fläche, Breiten teilen sich von selbst auf ----------
+   Über einem Baustein: oberer/unterer Streifen = davor/danach (Linie), Mitte = daneben (links/rechts je nach Hälfte).
+   Freie Fläche rechts neben Bausteinen (dort, wo das + steht) = genau dort einsetzen. Vorschau als Fläche statt Linie. */
+const NEBEN_MAX = 4;
+function inhaltBreite(id) {
+  // tatsächlich belegte Breite (mm) eines Bausteins auf dem Blatt – z. B. Päckchen in drei Spalten belegen nur einen Teil
+  const g = $(`#abSeiten g[data-b="${CSS.escape(id)}"]`); if (!g) return null;
+  try { const bb = g.getBBox(); return bb.width > 0 ? bb.x + bb.width : null; } catch { return null; }
+}
+/* Breiten einer Reihe mit neuem Baustein planen – so, dass die Reihe möglichst niedrig wird:
+   alle Aufteilungen durchprobieren (jeder Baustein nie schmaler als sinnvoll), die niedrigste gewinnt;
+   bei gleicher Höhe bekommt der neue Baustein so viel Platz wie möglich (die anderen rücken nur so weit zusammen, wie es nichts kostet). */
+function nebenPlan(reihe, neuB, pos, cw) {
+  const A = ABSTAND, rund = f => Math.round(f * 1000) / 1000;
+  const alte = reihe.map(id => doc.bs.find(b => b.id === id)).filter(Boolean);
+  const c0 = AB.ctxBasis(doc, false);
+  const hoehe = (b, f) => { const w = f * (cw + A) - A, bb = { ...b, bf: f }; delete bb.br; const r = AB.rendere(bb, AB.ctxBaustein(c0, bb, w), 1); return r.eng ? Infinity : r.h + (r.autoSk && r.autoSk < .97 ? (1 - r.autoSk) * 80 : 0); };
+  const minAlt = alte.map(b => Math.min(minBruch(b), bruch(b))), summeAlt = alte.reduce((a, b) => a + bruch(b), 0) || 1;
+  const minNeu = neuB ? Math.max(.15, Math.min(.75, minBruch(neuB))) : .25;
+  let best = null;
+  for (let f = Math.max(minNeu, .15); f <= 1 - minAlt.reduce((a, v) => a + v, 0) + .001 && f <= .85; f += .025) {
+    const rest = 1 - f - .001, teile = alte.map(b => bruch(b) / summeAlt * rest);
+    if (teile.some((t, i) => t < minAlt[i] - .005)) continue;
+    const h = Math.max(neuB ? hoehe(neuB, f) : 0, ...alte.map((b, i) => hoehe(b, teile[i])));
+    if (!best || h < best.h - 1.5 || (Math.abs(h - best.h) <= 1.5 && h <= best.h + 1.5)) {
+      if (!best || h < best.h - 1.5) best = { h, f, teile };
+      else best = { h: Math.min(h, best.h), f, teile }; // gleich hoch: mehr Platz für den neuen
+    }
+  }
+  if (!best) { const f = 1 / (alte.length + 1); best = { f, teile: alte.map(() => f - .001) }; }
+  return { breiten: new Map(alte.map((b, i) => [b.id, rund(Math.max(.12, best.teile[i]))])), neu: rund(best.f), pos };
+}
+/* Reihe (Ids von links nach rechts) einer Zeile, Stücke dazu */
+function reiheStuecke(p, st) { return p.stuecke.filter(x => !x.umbruch && !x.frei && x.h > 0 && Math.abs(x.y - st.y) < .01).sort((a, b) => a.x - b.x); }
+let zielMerk = null;
+function ablageZiel(cx, cy, info) {
+  const sEl = document.elementsFromPoint(cx, cy).map(x => x.closest?.(".ab-seite")).find(Boolean); if (!sEl) return null;
+  const p = L.seiten[+sEl.dataset.seite]; if (!p || p.lhTeil) return null;
+  const P = seiteL(p), sr = sEl.getBoundingClientRect(), mm = sr.width / P.W, x = (cx - sr.left) / mm, y = (cy - sr.top) / mm;
+  const px = v => v * mm, x0 = P.m + (p.dx || 0);
+  const flaeche = (fx, fy, fw, fh) => ({ x: px(fx), y: px(fy), w: px(fw), h: px(fh) });
+  // 1) freie Fläche neben Bausteinen (dort, wo sonst das + steht)
+  for (const q of PLAETZE) {
+    if (!q.neben || q.seite !== p.nr || (info.id && q.nachbar === info.id)) continue;
+    if (x >= q.x - 2 && x <= q.x + q.w + 4 && y >= q.y - 1 && y <= q.y + q.h + 1) {
+      const reihe = reiheVon(q.nachbar);
+      if (!info.id || !reihe.includes(info.id)) return { platz: true, q, seite: sEl, flaeche: flaeche(q.x, q.y, q.w, q.h) };
+    }
+  }
+  // 2) über einem Baustein
+  for (const st of p.stuecke) {
+    if (st.umbruch || st.frei || !st.h) continue;
+    if (x < st.x - 1 || x > st.x + st.w + 1 || y < st.y - 1 || y > st.y + st.h + 1) continue;
+    if (info.id && st.b.id === info.id) return null;          // auf sich selbst: nichts ändern
+    const band = Math.max(4, Math.min(12, st.h * .2));
+    if (y < st.y + band || y > st.y + st.h - band) return null; // oben/unten: Linie davor bzw. danach (zielBei)
+    const reiheSt = reiheStuecke(p, st), reihe = reiheSt.map(x => x.b.id).filter(id => id !== info.id);
+    if (reihe.length >= NEBEN_MAX) return null;
+    if (st.off > 0 || st.h < st.ganz - .01) return null;      // über eine Seite geteilte Bausteine: nur davor/danach
+    // Seite: rechts der belegten Fläche immer „rechts“, sonst nach Hälfte
+    const iw = inhaltBreite(st.b.id), rechtsFrei = iw != null && x > st.x + iw + 2;
+    const seite = rechtsFrei || x > st.x + st.w / 2 ? "rechts" : "links";
+    const key = [st.b.id, seite, reihe.join(","), info.id || info.neu || ""].join("|");
+    if (!zielMerk || zielMerk.key !== key) {
+      const neuB = info.id ? doc.bs.find(b => b.id === info.id) : (info.neu ? (() => { try { return neuerBaustein(info.neu); } catch { return null; } })() : null);
+      const plan = nebenPlan(reihe, neuB, { id: st.b.id, seite }, P.cw);
+      // Vorschau-Rechtecke aller Bausteine der neuen Reihe
+      const ordnung = [...reihe]; const i = ordnung.indexOf(st.b.id); ordnung.splice(seite === "links" ? i : i + 1, 0, "#neu");
+      const kasten = {}; let xx = x0;
+      const hoehe = Math.max(...reiheSt.map(x => x.h));
+      for (const id of ordnung) { const f = id === "#neu" ? plan.neu : plan.breiten.get(id), w = f * (P.cw + ABSTAND) - ABSTAND; kasten[id] = { x: xx, w }; xx += w + ABSTAND; }
+      zielMerk = { key, plan, kasten, y: reiheSt[0].y, h: hoehe };
+    }
+    const kn = zielMerk.kasten["#neu"];
+    return { neben: seite, id: st.b.id, seite: sEl, plan: zielMerk.plan, kasten: zielMerk.kasten, mm, flaeche: flaeche(kn.x, zielMerk.y, kn.w, zielMerk.h) };
+  }
+  return null;
+}
+/* Vorschau: Nachbarn in der Reihe zeigen schon ihre neue Breite (feiner Rahmen) */
+function vorschauNachbarn(ziel) {
+  $$(".ab-zielnachbar").forEach(x => x.remove());
+  if (!ziel?.kasten || !ziel.seite) return;
+  const tr = ziel.seite.querySelector(".ab-treffer"), mm = ziel.mm, y = ziel.flaeche.y, h = ziel.flaeche.h;
+  for (const [id, q] of Object.entries(ziel.kasten)) {
+    if (id === "#neu") continue;
+    const d = document.createElement("div"); d.className = "ab-zielnachbar";
+    Object.assign(d.style, { left: q.x * mm + "px", top: y + "px", width: q.w * mm + "px", height: h + "px" });
+    tr.appendChild(d);
+  }
+}
+/* aus einer Reihe herausnehmen: übrig gebliebene Nachbarn bekommen den Platz zurück */
+function ausReiheLoesen(id) {
+  const alt = reiheVon(id).filter(x => x !== id); if (!alt.length) return;
+  const rest = alt.map(x => doc.bs.find(y => y.id === x)).filter(Boolean);
+  if (rest.length === 1) { const n = rest[0]; if (!n.sk) { delete n.bf; n.br = "1"; } delete n.nz; return; }
+  const summe = rest.reduce((a, n) => a + bruch(n), 0), f = 1 / summe;
+  rest.forEach((n, i) => { n.bf = Math.round(Math.min(1, bruch(n) * f) * 1000) / 1000 - .001; delete n.br; if (i === 0) n.nz = true; });
+}
+function reiheAbschliessen(ids) {
+  // der Baustein nach der Reihe darf nicht in die Reihe rutschen
+  const letzt = Math.max(...ids.map(idx)), n = doc.bs[letzt + 1];
+  if (n && bruch(n) < .999 && !B[n.typ]?.umbruch) n.nz = true;
+}
 function nebenAblegen(info, ziel) {
   const reihe = reiheVon(ziel.id).filter(x => x !== info.id);
-  if (reihe.length >= 4) { meldung("Höchstens vier nebeneinander"); return; }
+  if (reihe.length >= NEBEN_MAX) { meldung("Höchstens vier nebeneinander"); return; }
   merken();
   let b;
   if (info.neu) { b = ausInfo(info); kopfFuerBogen(b); }
-  else { const i = idx(info.id); if (i < 0) return; [b] = doc.bs.splice(i, 1); }
+  else { const i = idx(info.id); if (i < 0) return; ausReiheLoesen(info.id); [b] = doc.bs.splice(i, 1); }
   const t = idx(ziel.id); doc.bs.splice(ziel.neben === "links" ? t : t + 1, 0, b);
-  // gleich breit aufteilen
-  const f = Math.floor(1000 / (reihe.length + 1)) / 1000, ids = new Set([...reihe, b.id]);
-  doc.bs.filter(y => ids.has(y.id)).forEach((bb, i) => { bb.bf = f; delete bb.br; if (i === 0) bb.nz = true; else delete bb.nz; });
+  const plan = ziel.plan || nebenPlan(reihe, b, null, L.cw);
+  const ids = new Set([...reihe, b.id]);
+  doc.bs.filter(y => ids.has(y.id)).forEach((bb, i) => {
+    const f = bb.id === b.id ? plan.neu : plan.breiten.get(bb.id) ?? bruch(bb);
+    bb.bf = f; delete bb.br; delete bb.pos; if (i === 0) bb.nz = true; else delete bb.nz;
+  });
+  reiheAbschliessen([...ids]);
+  zielMerk = null;
   wahl = b.id; wahlFrei = null; geaendert(true); zeigeEig();
 }
+function platzAblegen(info, ziel) {
+  // die freie Fläche ganz füllen (nicht auf ¼, ⅓ … runden)
+  const belegt = reiheVon(ziel.q.nachbar).filter(id => id !== info.id).reduce((a, id) => a + bruch(doc.bs.find(b => b.id === id) || {}), 0);
+  const q = { ...ziel.q, bf: Math.max(.12, Math.round((1 - belegt - .001) * 1000) / 1000) };
+  if (info.neu) { wahl = null; wahlFrei = null; platzZiel = { ...q, nr: PLAETZE.indexOf(ziel.q) }; einfuegen(ausInfo(info)); return; }
+  const i = idx(info.id); if (i < 0) return;
+  merken();
+  ausReiheLoesen(info.id);
+  const [b] = doc.bs.splice(i, 1);
+  const n = idx(q.nachbar); doc.bs.splice(n < 0 ? doc.bs.length : n + 1, 0, b);
+  b.bf = q.bf; delete b.br; delete b.pos; delete b.nz;
+  reiheAbschliessen(reiheVonDoc(b.id));
+  wahl = b.id; wahlFrei = null; geaendert(true); zeigeEig();
+}
+/* Reihe im Dokument (ohne Layout): vom letzten nz bzw. vollen Baustein bis zum Baustein */
+function reiheVonDoc(id) {
+  const i = idx(id); let a = i; while (a > 0 && !doc.bs[a].nz && bruch(doc.bs[a - 1]) < .999 && !B[doc.bs[a - 1].typ]?.umbruch) a--;
+  return doc.bs.slice(a, i + 1).map(b => b.id);
+}
+
 function zielBei(cx, cy) {
   const seiten = $$(".ab-seite");
   let best = null;
@@ -3684,7 +3811,7 @@ function rahmenZiehen(e, sonst) {
   const mv = v => {
     cx = v.clientX; cy = v.clientY;
     if (!box) {
-      if (Math.hypot(cx - sx, cy - sy) < 4) return;
+      if (Math.hypot(cx - sx, cy - sy) < 4 || zieh || document.body.classList.contains("ab-zieht")) return;
       inlineZu(); elementZu(true); textZiel = null;
       if (!dazu) mehr = null;
       if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); }
