@@ -1389,7 +1389,7 @@ function presetBaustein(id) {
 const UNTER = {
   sache: [
     ["Untersuchen und Forschen", ["forscherbogen", "beobachtung", "stromkreis"]],
-    ["Ordnen und Darstellen", ["beschriften", "kreislauf", "gruppen", "venn", "kwl", "steckbrief"]],
+    ["Ordnen und Darstellen", ["beschriften", "kreislauf", "gruppen", "venn", "kwl", "steckbrief", "scheinwirklich"]],
     ["Karten und Zeitleisten", ["karte", "zeitleiste"]],
     ["Zusammen leben", ["meinung"]],
   ],
