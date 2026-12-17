@@ -45,21 +45,9 @@ Schon in der Antike hoben Menschen Lasten mit Seilen und Rollen; die Römer baut
 - Kurbel ohne Sperre – die Last saust herunter.
 - Turm ohne Streben – er verbiegt sich.
 
-## Für Kinder
-Ein **Kran** hebt schwere Lasten. Das **Seil** läuft über eine **Rolle** und wird von einer **Kurbel** auf eine Walze gewickelt. Das **Gegengewicht** hinten sorgt dafür, dass der Kran nicht umfällt. Eine **Sperrklinke** hält die Last fest, wenn du die Kurbel loslässt.
-
 ## Bilder
 ![Kran mit Baugruppen](werken/kran.svg)
 ![Seilwinde mit Sperrrad und Sperrklinke](werken/sperrklinke.svg)
-
-## Aufgaben
-- ★ Nenne drei Fördermittel. => z. B. Kran, Aufzug, Seilbahn, Förderband, Rolltreppe
-- ★ Wozu hat ein Kran ein Gegengewicht? => damit er nicht umkippt
-- ★★ Was bewirkt eine feste Rolle? => Sie lenkt die Kraft um: Man zieht nach unten, die Last geht nach oben.
-- ★★ Was passiert bei einer Seilwinde ohne Sperre, wenn man die Kurbel loslässt? => Die Last fällt herunter.
-- ★★ Wie heißen die Teile der Sperrvorrichtung? => Sperrrad und Sperrklinke
-- ★★★ Erkläre, wie die Sperrklinke funktioniert. => Beim Hochkurbeln rutscht sie über die schrägen Zähne, beim Zurückdrehen hakt sie ein und blockiert.
-- ★★★ Warum darf man nie unter einer schwebenden Last stehen? => Die Last kann herunterfallen oder pendeln.
 
 ## Versuche
 ### Feste Rolle

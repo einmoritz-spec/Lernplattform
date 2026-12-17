@@ -76,25 +76,8 @@ Mit Wort und Bild beschilderte Aufhängevorrichtungen (Piktogramme) halten die O
 - Mit dem Spaten wird gehebelt – er kann zerbrechen.
 - Beeren und Blätter werden einfach probiert – vieles im Garten ist giftig.
 
-## Für Kinder
-Mit dem **Spaten** graben wir um, mit der **Harke** machen wir die Erde glatt. Wir tragen Werkzeuge vorsichtig und legen sie nie mit den Spitzen nach oben hin. Wir essen nur, was die Lehrerin oder der Lehrer erlaubt.
-
 ## Bilder
 ![Gartengeräte {ganz}](schulgarten/buch/geraete-lkb29.webp)
-
-## Aufgaben
-- ★ Womit gräbst du die Erde um? => mit dem Spaten
-- ★ Womit machst du die Erde glatt? => mit der Harke (dem Rechen)
-- ★ Womit schneidest du dünne Zweige? => mit der Gartenschere
-- ★ Wie legst du eine Harke ab? => mit den Zinken nach unten, nie mit den Spitzen nach oben
-- ★★ Welches Gerät nimmst du zum Jäten auf einem Hochbeet? => eine Handhacke
-- ★★ Wofür verwendest du einen Eimer, den du sauber hältst? => nur für die Ernte
-- ★★ Wie groß sollten Gießkannen für Grundschulkinder sein? => klein, etwa 2,5 bis 5 Liter, damit sie nicht zu schwer sind
-- ★★ Warum trägt man im Garten feste Schuhe? => Flipflops und leichte Kleidung schützen nicht vor Verletzungen.
-- ★★★ Was ist die wichtigste Regel für Pflanzen im Garten? => Nur essen, was man sicher kennt – sonst nur schauen, nicht kauen.
-- ★★★ Warum sind Verwechslungen gefährlich? => Herbstzeitlose und Maiglöckchen sehen Bärlauch ähnlich, aber sie sind giftig.
-- ★★★ Warum bewegt man mit dem Spaten nur kleine Erdmengen? => Er verkantet sonst und kann zerbrechen.
-- ★★★ Schreibe drei Regeln für sicheres Arbeiten im Garten. => z. B. Geräte nicht herumschwingen, Zinken nach unten ablegen, stabile Schuhe tragen
 
 ## Unterrichtsideen
 ### Geräte erarbeiten [[lkb 31]]

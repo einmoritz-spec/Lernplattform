@@ -81,26 +81,11 @@ Das größte Problem im Garten ist die **Standardisierung**: **Nur ein Faktor da
 - Basilikum solle man nicht abschneiden. Regelmäßiger Rückschnitt bringt mehr Blätter. [[lkb 147]]
 - Ein Versuch brauche keine Kontrolle. Erst der Vergleich mit der unveränderten Pflanze zeigt die Wirkung. [[lkb 148]]
 
-## Für Kinder
-Im Garten kannst du **forschen** wie ein Wissenschaftler: Du stellst eine **Frage**, hast eine **Vermutung**, planst einen **Versuch**, beobachtest genau und schaust, ob deine Vermutung stimmt. Mit **Schildern** weißt du, was wo wächst. Wenn du Pflanzen mit Namen kennst, entdeckst du sie überall wieder.
-
 ## Bilder
 ![Von Kindern gestaltetes Beetschild](schulgarten/sinne/beetschild-kinder.webp)
 ![Steckschild bei der Aussaat](schulgarten/sinne/steckschild-kapuzinerkresse.webp)
 ![Schild aus einem Tontopf an der Brunnenkresse](schulgarten/sinne/tontopf-schild-brunnenkresse.webp)
 ![Die Jahresuhr der phänologischen Jahreszeiten](schulgarten/jahr/phaenologische-jahresuhr.webp)
-
-## Aufgaben
-- ★ Warum steckt man bei jeder Aussaat ein Schild ins Beet? => damit man weiß, was dort wächst und wo gegossen werden muss
-- ★ Was kann auf einem Pflanzenschild stehen? => z. B. Name, Familie, Besonderheiten
-- ★ Nenne die drei Grundorgane einer Pflanze. => Wurzel, Sprossachse, Blatt
-- ★★ Warum soll man Basilikum regelmäßig abschneiden? => Es verzweigt sich und bildet mehr Blätter.
-- ★★ Warum darf man Salat nicht zu tief pflanzen? => Die Sprossspitze würde mit Erde bedeckt und der Salat fault.
-- ★★ Bringe in die richtige Reihenfolge: Versuch durchführen, Vermutung, Frage, Auswertung, Planung. => Frage, Vermutung, Planung, Versuch durchführen, Auswertung
-- ★★ Wann blühen Zweijährige? => im zweiten Jahr
-- ★★★ Warum braucht ein Versuch eine Kontrollpflanze? => um zu vergleichen, ob die Veränderung wirklich wirkt
-- ★★★ Plane einen Versuch: Wachsen Bohnen im Schatten genauso gut wie in der Sonne? => zwei gleiche Bohnen, eine in Sonne, eine im Schatten, alles andere gleich, regelmäßig messen
-- ★★★ Warum beginnt der Frühling im Norden Deutschlands später? => Die phänologischen Jahreszeiten treten von Süden nach Norden später ein.
 
 ## Versuche
 ### Verwelkte Blüten entfernen [[lkb 148]]

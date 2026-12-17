@@ -63,23 +63,8 @@ Viele Frühblüher in der freien Natur stehen unter **Naturschutz** (z. B. März
 ## Typische Fehler
 - Zwiebel und Knolle werden gleichgesetzt. [[ohne Beleg]]
 - Frühblüher werden für „unbeständig“ gehalten, weil sie im Sommer verschwinden. [[ohne Beleg]]
-## Für Kinder
-Frühblüher sind die ersten Blumen im Jahr. Sie haben unter der Erde eine **Zwiebel** oder **Knolle** – das ist ihr **Vorratsspeicher**.
-
-Viele Frühblüher in der Natur sind **geschützt**. Lass sie stehen!
-
 ## Bilder
 ![Tulpe, Schneeglöckchen, Krokus](sachunterricht/fruehblueher.svg)
-
-## Aufgaben
-- ★ Nenne drei Frühblüher. => z. B. Schneeglöckchen, Krokus, Tulpe
-- ★ Woher hat die Tulpe ihre Kraft so früh im Jahr? => aus der Zwiebel (Vorrat)
-- ★ Male einen Frühblüher mit Zwiebel. => Zeichnung
-- ★★ Schneide eine Küchenzwiebel längs durch. Was erkennst du? => Schichten (Speicherblätter), Spross in der Mitte
-- ★★ Warum blühen Frühblüher, bevor die Bäume Blätter haben? => Dann bekommen sie genug Licht.
-- ★★ Ordne zu: Krokus, Tulpe, Buschwindröschen – Zwiebel, Knolle, Wurzelstock => Krokus – Knolle, Tulpe – Zwiebel, Buschwindröschen – Wurzelstock
-- ★★★ Lege eine Frühblüher-Ausstellung mit Steckbriefen an. => Projekt
-- ★★★ Warum darf man Märzenbecher im Wald nicht pflücken? => Sie sind selten und geschützt.
 
 ## Versuche
 ### Zwiebel im Wasserglas

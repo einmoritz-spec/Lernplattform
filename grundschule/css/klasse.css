@@ -985,12 +985,101 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 @media (max-width:440px){.kw-stift-leiste{gap:2px;padding:5px;overflow:visible}.kw-stift-leiste button{width:clamp(24px,calc((100vw - 64px) / 11),30px);height:32px;border-radius:10px}.kw-stift-leiste svg{width:18px;height:18px}.kw-stift-leiste .farbe span{width:17px;height:17px}.kw-stift-leiste i{margin:0 1px}}
 .kw-bl-flaeche svg{fill:#16202b;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter}
 
-/* ---------- Thema an der Tafel (Folien aus js/tafel.js im Feld) ---------- */
-.kw-werk.kw-thema{align-self:stretch;width:100%;flex:1}
-.kw-thema .kw-buehne{position:relative;align-self:stretch;width:100%;min-height:0}
-.kw-thema .tf-folie{margin:0;position:absolute;inset:0;padding:clamp(8px,2.5cqmin,40px) clamp(10px,4cqw,80px);box-sizing:border-box}
-.kw-th-arten{flex-wrap:wrap;justify-content:center}
-@container feld (max-width:520px){.kw-th-arten{display:none}}
+/* ---------- Thema (js/klasse/thema.js): Übersicht, Thema mit Reitern, Bild groß, Blatt/Spiel eingebettet ---------- */
+.kw-th{align-self:stretch;width:100%;flex:1;min-height:0;display:flex;flex-direction:column;gap:clamp(10px,2cqh,20px);max-width:1500px;margin:0 auto;box-sizing:border-box}
+.kw-seite>.kw-th{max-height:calc(var(--kw-h) - 2 * var(--kw-pad))}
+.kw-feld-inhalt>.kw-th{height:100%;padding-top:40px}
+.kw-th-kopf{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;flex:none}
+.kw-th-kopf h2{margin:0;font:800 clamp(19px,2.6cqw,26px)/1.15 Nunito,sans-serif;letter-spacing:-.01em;color:var(--tinte)}
+.kw-th-such{display:flex;align-items:center;gap:8px;height:38px;width:min(260px,100%);padding:0 12px;border-radius:12px;background:var(--karte);box-shadow:inset 0 0 0 1.5px var(--linie);color:var(--hell);box-sizing:border-box}
+.kw-th-such:focus-within{box-shadow:inset 0 0 0 2px var(--akzent)}
+.kw-th-such svg{width:17px;height:17px;flex:none}
+.kw-th-such input{flex:1;min-width:0;border:0;outline:0;background:none;font:600 15px Nunito,sans-serif;color:var(--tinte)}
+.kw-th-faecher button i{width:8px;height:8px;border-radius:50%;margin-right:6px;flex:none}
+.kw-th-kl{margin-left:auto}
+.kw-th-liste{flex:1;min-height:0;overflow-y:auto;scrollbar-width:thin;margin:0 -6px;padding:2px 6px 16px}
+.kw-th-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr));gap:16px 14px}
+.kw-th-karte{display:flex;flex-direction:column;text-align:left;background:var(--karte);border:0;border-radius:14px;box-shadow:0 1px 2px rgba(30,38,51,.06),0 4px 14px rgba(30,38,51,.06);cursor:pointer;overflow:hidden;padding:0;color:var(--tinte);transition:box-shadow .15s,transform .15s}
+.kw-th-karte:hover{box-shadow:0 0 0 2px var(--f),0 8px 22px rgba(30,38,51,.1);transform:translateY(-1px)}
+.kw-th-vorschau{height:112px;display:flex;gap:4px;padding:10px 10px 0;box-sizing:border-box}
+.kw-th-vorschau img{flex:1;min-width:0;height:100%;object-fit:contain}
+.kw-th-ohnebild{flex:1;display:grid;place-items:center;background:color-mix(in srgb,var(--f) 7%,var(--karte));border-radius:10px;color:var(--f)}
+.kw-th-ohnebild svg{width:34px;height:34px;stroke-width:1.6}
+.kw-th-karte b{font:800 15px/1.25 Nunito,sans-serif;padding:10px 12px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kw-th-karte small{display:flex;align-items:center;gap:7px;font:700 12px Nunito,sans-serif;color:var(--hell);padding:3px 12px 11px}
+.kw-th-karte small i,.kw-th-weitere button i{width:7px;height:7px;border-radius:50%;background:var(--f);flex:none}
+.kw-th-nix{padding:30px 4px;color:var(--grau);font:600 15px Nunito,sans-serif}
+.kw-th-weitere{margin-top:22px}
+.kw-th-weitere summary{display:inline-flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font:800 13px Nunito,sans-serif;color:var(--grau);text-transform:uppercase;letter-spacing:.05em;padding:4px 0}
+.kw-th-weitere summary::-webkit-details-marker{display:none}
+.kw-th-weitere summary small{font-size:12px;color:var(--hell)}
+.kw-th-weitere summary svg{width:16px;height:16px;transition:transform .2s}
+.kw-th-weitere[open] summary svg{transform:rotate(180deg)}
+.kw-th-weitere p{margin:4px 0 10px;font:600 13px Nunito,sans-serif;color:var(--hell)}
+.kw-th-weitere>div{display:flex;flex-wrap:wrap;gap:6px}
+.kw-th-weitere button{display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 12px;border:0;border-radius:10px;background:var(--karte);box-shadow:0 0 0 1px var(--linie);cursor:pointer;font:700 13.5px Nunito,sans-serif;color:var(--tinte)}
+.kw-th-weitere button:hover{box-shadow:0 0 0 2px var(--f)}
+
+/* Thema geöffnet */
+.kw-th-zur{width:38px;height:38px;flex:none;border:0;border-radius:11px;display:grid;place-items:center;cursor:pointer;background:var(--karte);box-shadow:0 0 0 1px var(--linie);color:var(--grau)}
+.kw-th-zur:hover{color:var(--tinte);box-shadow:0 0 0 1.5px var(--hell)}
+.kw-th-zur svg{width:20px;height:20px}
+.kw-th-titel{min-width:0}
+.kw-th-titel small{display:block;font:800 11.5px Nunito,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--f)}
+.kw-th-titel h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kw-th-reiter{margin-left:auto}
+.kw-th-reiter small{margin-left:6px;font-size:11.5px;color:var(--hell)}
+.kw-th-inhalt{flex:1;min-height:0;overflow-y:auto;scrollbar-width:thin;margin:0 -6px;padding:2px 6px 16px}
+.kw-th-bilder{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));gap:12px}
+.kw-th-bilder button{display:flex;flex-direction:column;background:var(--karte);border:0;border-radius:12px;box-shadow:0 1px 2px rgba(30,38,51,.06),0 4px 14px rgba(30,38,51,.05);cursor:pointer;padding:8px 8px 0;overflow:hidden}
+.kw-th-bilder button:hover{box-shadow:0 0 0 2px var(--f)}
+.kw-th-bilder span{aspect-ratio:1;display:block;overflow:hidden}
+.kw-th-bilder img{display:block;width:100%;height:100%;object-fit:contain}
+.kw-th-bilder small{font:700 12.5px Nunito,sans-serif;color:var(--grau);padding:5px 2px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+.kw-th-spiele,.kw-th-blaetter{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:12px}
+.kw-th-spiele button,.kw-th-blatt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:var(--karte);border:0;border-radius:12px;box-shadow:0 1px 2px rgba(30,38,51,.06),0 4px 14px rgba(30,38,51,.05);cursor:pointer;padding:14px 16px;color:var(--tinte)}
+.kw-th-spiele button:hover,.kw-th-blatt:hover{box-shadow:0 0 0 2px var(--f)}
+.kw-th-spiele b,.kw-th-blatt b{font:800 15px/1.3 Nunito,sans-serif}
+.kw-th-spiele small,.kw-th-blatt small{font:600 12.5px/1.4 Nunito,sans-serif;color:var(--grau)}
+.kw-th-blatt-bild{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:color-mix(in srgb,var(--f) 10%,var(--karte));color:var(--f);margin-bottom:4px}
+.kw-th-blatt-bild svg{width:19px;height:19px}
+.kw-th-weg{position:absolute;top:8px;right:8px;width:28px;height:28px;border:0;border-radius:8px;background:none;display:grid;place-items:center;cursor:pointer;color:var(--hell);opacity:0;transition:opacity .15s}
+.kw-th-blatt:hover .kw-th-weg{opacity:1}
+.kw-th-weg:hover{background:var(--flaeche);color:var(--tinte)}
+.kw-th-weg svg{width:15px;height:15px}
+@media (hover:none){.kw-th-weg{opacity:1}}
+.kw-th-neu{align-items:center;justify-content:center;flex-direction:row;gap:8px;background:none;box-shadow:inset 0 0 0 1.5px var(--linie);color:var(--grau);min-height:96px}
+.kw-th-neu:hover{color:var(--f);box-shadow:inset 0 0 0 1.5px var(--f)}
+.kw-th-neu svg{width:18px;height:18px}
+.kw-th-zu{display:flex;flex-direction:column;gap:6px;min-width:280px}
+.kw-th-zu input{height:36px;padding:0 12px;border:0;border-radius:10px;background:var(--flaeche);font:600 14px Nunito,sans-serif;color:var(--tinte);outline:0}
+.kw-th-zu-l{display:flex;flex-direction:column;gap:2px;max-height:min(360px,55vh);overflow-y:auto}
+.kw-th-zu-l p{margin:6px 8px;color:var(--grau);font:600 14px Nunito,sans-serif}
+.kw-th-zu-l button{display:flex;align-items:center;gap:10px;padding:7px 8px;border:0;border-radius:9px;background:none;cursor:pointer;text-align:left;font:700 14px Nunito,sans-serif;color:var(--tinte)}
+.kw-th-zu-l button:hover{background:var(--flaeche)}
+.kw-th-zu-l i{width:20px;height:20px;flex:none;border-radius:6px;box-shadow:inset 0 0 0 1.5px var(--hell);display:grid;place-items:center;color:transparent}
+.kw-th-zu-l i svg{width:14px;height:14px;stroke-width:3}
+.kw-th-zu-l button.an i{background:var(--akzent);box-shadow:none;color:#fff}
+.kw-th-zu-l span{display:flex;flex-direction:column;line-height:1.25}
+.kw-th-zu-l span small{font-size:12px;font-weight:600;color:var(--hell)}
+
+/* Bild groß */
+.kw-th-bild .kw-buehne{flex-direction:column;gap:1.4cqh}
+.kw-th-name{margin:0;flex:none;font:800 clamp(18px,3.2cqmin,40px)/1.2 Nunito,sans-serif;color:var(--tinte);text-align:center;transition:opacity .2s}
+.kw-th-bild.gezoomt .kw-th-name{opacity:0}
+
+/* Blatt oder Spiel eingebettet: kleiner Zurück-Knopf oben links */
+.kw-th-einbett{position:relative;align-self:stretch;width:100%;flex:1;min-height:0;display:flex;flex-direction:column}
+.kw-seite>.kw-th-einbett{max-height:calc(var(--kw-h) - 2 * var(--kw-pad))}
+.kw-feld-inhalt>.kw-th-einbett{height:100%}
+.kw-th-ein{flex:1;min-height:0;display:flex;flex-direction:column}
+.kw-th-ein>*{flex:1}
+.kw-th-zur-schwebe{position:absolute;top:0;left:0;z-index:5;background:color-mix(in srgb,var(--karte) 90%,transparent)}
+.kw-feld-inhalt .kw-th-zur-schwebe{top:40px}
+
+@container feld (max-width:760px){.kw-th-faecher{display:none}}
+@container feld (max-width:560px){.kw-th-kl{margin-left:0}.kw-th-reiter{margin-left:0}.kw-th-such{width:100%}.kw-th-vorschau{height:84px}.kw-th-raster{gap:10px}}
+@media (max-width:600px){.kw-th-kl{margin-left:0}.kw-th-reiter{margin-left:0;width:100%}.kw-th-such{width:100%}.kw-th-raster{grid-template-columns:1fr 1fr;gap:10px}.kw-th-vorschau{height:80px;padding:8px 8px 0}.kw-th-karte b{font-size:14px;padding:8px 10px 0}.kw-th-karte small{padding:2px 10px 9px}.kw-th-bilder{grid-template-columns:repeat(3,1fr);gap:8px}}
 .kw-tb-box{margin-top:14px;padding-top:12px;border-top:1px solid var(--linie)}
 .kw-tb-titel{margin-bottom:8px}
 .kw-tb-liste{display:flex;flex-wrap:wrap;gap:6px}

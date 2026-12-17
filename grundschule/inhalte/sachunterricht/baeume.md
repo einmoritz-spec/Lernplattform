@@ -268,23 +268,8 @@ Text: Tannenzapfen wachsen aufrecht am Zweig.
 - Alle Nadelbäume werden „Tannenbaum“ genannt.
 - Kastanien (Rosskastanie) werden für essbar gehalten.
 
-## Für Kinder
-**Laubbäume** haben Blätter, **Nadelbäume** haben Nadeln. Im Herbst verlieren die meisten Laubbäume ihre Blätter.
-
-Die **Eiche** hat Eicheln, die **Buche** Bucheckern und der **Ahorn** Flügelfrüchte, die wie kleine Propeller fliegen.
-
 ## Bilder
 ![Laub- und Nadelbaum](sachunterricht/baum.svg)
-
-## Aufgaben
-- ★ Nenne drei Laubbäume und zwei Nadelbäume. => z. B. Eiche, Buche, Ahorn; Fichte, Kiefer
-- ★ Sammle 5 verschiedene Blätter und klebe sie auf. => Herbarium
-- ★ Welche Frucht gehört zu welchem Baum? Eichel, Buchecker, Zapfen => Eiche, Buche, Nadelbaum
-- ★★ Warum werfen Laubbäume im Herbst ihre Blätter ab? => Im Winter fehlt Wasser (gefrorener Boden); über die Blätter würde der Baum zu viel Wasser verlieren.
-- ★★ Welcher Nadelbaum verliert im Herbst seine Nadeln? => die Lärche
-- ★★ Wie alt ist ein Baum? Zähle die Jahresringe auf einer Baumscheibe. => individuell
-- ★★★ Miss den Umfang eines Baums in 1 m Höhe und schätze sein Alter (Faustregel bei Laubbäumen: ca. 2,5 cm Umfang pro Jahr [[ohne Beleg]]). => individuell
-- ★★★ Lege ein Baumtagebuch an: Beobachte „deinen“ Baum ein Jahr lang. => Projekt
 
 ## Versuche
 ### Rindenabdruck

@@ -58,23 +58,9 @@ In der Papiermaschine richten sich die Fasern überwiegend in **Laufrichtung** d
 - Laufrichtung beim Zuschneiden nicht beachten – das Werkstück wellt sich beim Kleben. [[ohne Beleg]]
 - Glauben, Papier werde nur aus gefällten Bäumen gemacht (Altpapier ist wichtigster Rohstoff). [[ohne Beleg]]
 
-## Für Kinder
-Papier wird aus **Holzfasern** gemacht – oder aus **Altpapier**. Die Fasern schwimmen in viel Wasser, werden auf einem Sieb gesammelt, gepresst und getrocknet. Dünnes Papier raschelt, **Karton** ist fester, **Pappe** ist dick und steif. Wenn du Papier sparst und Altpapier sammelst, schonst du den Wald.
-
 ## Bilder
 ![Papier, Karton und Pappe](werken/papiersorten.svg)
 ![Vom Baum zum Papier](werken/baum-papier.svg)
-
-## Aufgaben
-- ★ Nenne drei Dinge aus Papier. => z. B. Heft, Buch, Zeitung, Taschentuch
-- ★ Was ist dicker: Karton oder Papier? => Karton
-- ★ Woraus wird Papier gemacht? => aus Holzfasern oder Altpapier
-- ★★ Ordne: Kopierpapier, Fotokarton, Graupappe – Papier, Karton, Pappe. => Kopierpapier – Papier, Fotokarton – Karton, Graupappe – Pappe
-- ★★ Welches Papier saugt am besten: Küchenpapier, Kopierpapier, Fotokarton? => Küchenpapier
-- ★★ Bringe in die richtige Reihenfolge: trocknen, Faserbrei, Sieb, pressen. => Faserbrei, Sieb, pressen, trocknen
-- ★★★ Was bedeutet 80 g/m²? => Ein Quadratmeter dieses Papiers wiegt 80 Gramm.
-- ★★★ Wie findest du die Laufrichtung heraus? => z. B. Reißprobe: In Laufrichtung reißt es gerade; Fingernagelprobe: Die Kante quer zur Laufrichtung wird wellig.
-- ★★★ Warum ist Recyclingpapier gut für die Umwelt? => Es spart Holz, Wasser und Energie.
 
 ## Versuche
 ### Saugfähigkeit

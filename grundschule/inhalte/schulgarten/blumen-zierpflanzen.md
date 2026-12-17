@@ -254,29 +254,8 @@ Wissenswert: Bienen lieben die Pflanze wegen der langen Blütezeit.
 - Verblühte Blumen sollten am besten dranbleiben. Abgeblühte Teile entfernen, damit neue Blüten kommen. [[lkb 112–113]]
 - Alle Blumen seien gut für Bienen. [[ohne Beleg]]
 
-## Für Kinder
-**Tulpenzwiebeln** stecken wir im Herbst in die Erde. Im Frühling blühen sie, und die Bienen finden dort als Erste Futter. **Sonnenblumen, Ringelblumen und Kornblumen** säen wir, im Sommer blühen sie, und im Herbst sammeln wir ihre **Samen** für das nächste Jahr. Blumen mit **einfachen Blüten** sind gut für Bienen. Manche Blüten kann man essen, andere sind giftig. **Wir essen nur, was ein Erwachsener sicher kennt.**
-
 ## Bilder
 ![Blumen-Rabatte im Frühling](schulgarten/blumen/rabatte.webp)
-
-## Aufgaben
-- ★ Wann steckt man Frühblüher wie Tulpen in die Erde? => im Herbst
-- ★ Nenne drei Sommerblumen. => z. B. Sonnenblume, Ringelblume, Kornblume, Zinnie
-- ★ Wann blühen Tulpen, die im Herbst gesteckt wurden? => im Frühling
-- ★★ Was ist eine einjährige Sommerblume? => Sie keimt, blüht und bildet Samen in einem Jahr und stirbt dann.
-- ★★ Was ist eine Staude? => Pflanze, die jahrelang am gleichen Standort wächst
-- ★★ Wie überwintern Zweijährige? => Sie bilden im ersten Jahr eine Rosette und blühen erst im zweiten Jahr.
-- ★★ Warum sind ungefüllte Blüten besser für Insekten? => Gefüllte Sorten haben keinen Pollen.
-- ★★ Wann zieht man Sommerblumen vor und wann pflanzt man sie ins Beet? => im März im Gewächshaus oder auf der Fensterbank, Mitte Mai ins Beet
-- ★★ Wie bekommt man bei Sommerblumen neue Blüten? => abgeblühte Teile entfernen
-- ★★ Welche Blume öffnet beim Zusammendrücken ihr „Mäulchen“? => das Löwenmäulchen
-- ★★ Welche Blüten kann man essen? => z. B. Kapuzinerkresse
-- ★★ Was macht man im Herbst mit Dahlienknollen? => ausgraben und kühl, aber frostfrei aufbewahren
-- ★★★ Warum lässt man einige Stauden im Winter stehen? => Insekten überwintern darin.
-- ★★★ Warum pflanzt man Zwiebelblumen schon im Herbst? => Sie blühen dann früh im Jahr und sind eine erste Nahrungsquelle für Insekten.
-- ★★★ Was sind Ersatz- und Brutzwiebeln? => große Zwiebeln und kleine Zwiebeln, die man beim Ausgraben findet und zum Vermehren pflanzt
-- ★★★ Welchen Nutzen haben Blumenrabatten um die Nutzpflanzenbeete? => Sie locken Bestäuber an und lenken manche Schädlinge von den Nutzpflanzen ab.
 
 ## Versuche
 ### Samen sammeln und Samentüten gestalten [[mat 1.13]]

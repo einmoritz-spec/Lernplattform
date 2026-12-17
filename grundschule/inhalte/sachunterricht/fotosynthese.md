@@ -46,26 +46,9 @@ Im Dunkeln bilden Keimlinge kein Blattgrün: Sie werden **gelb, lang und dünn**
 - „Pflanzen machen Sauerstoff, damit wir atmen können.“ (Der Sauerstoff entsteht nebenbei. Die Pflanze stellt Zucker für sich selbst her.)
 - „Pflanzen brauchen Licht nur zum Wärmen.“ (Licht ist die Energiequelle für die Fotosynthese.)
 
-## Für Kinder
-Pflanzen müssen nicht essen. Sie **kochen sich ihr Essen selbst** – in ihren grünen Blättern.
-
-Dafür brauchen sie **Licht** von der Sonne, **Wasser** aus dem Boden und **Luft**. Daraus machen sie **Zucker**. Davon leben und wachsen sie.
-
-Dabei geben die Blätter **Sauerstoff** in die Luft ab. Den brauchen wir Menschen und die Tiere zum Atmen.
-
 ## Bilder
 ![Fotosynthese: Licht, Wasser und Kohlenstoffdioxid werden zu Zucker und Sauerstoff](sachunterricht/fotosynthese.svg)
 ![Wasserpest im Hellen und im Dunkeln](sachunterricht/wasserpest.svg)
-
-## Aufgaben
-- ★ Was braucht eine Pflanze, um ihre Nahrung herzustellen? => Licht, Wasser und Kohlenstoffdioxid aus der Luft
-- ★ In welchem Teil der Pflanze findet die Fotosynthese statt? => in den grünen Blättern
-- ★ Welches Gas geben Pflanzen bei Licht an die Luft ab? => Sauerstoff
-- ★★ Woher bekommt die Pflanze das Wasser, woher das Kohlenstoffdioxid? => Wasser aus dem Boden über die Wurzeln, Kohlenstoffdioxid aus der Luft über die Spaltöffnungen
-- ★★ Warum werden Kressekeimlinge im dunklen Schrank gelb? => Ohne Licht bilden sie kein Blattgrün und können keine Fotosynthese machen.
-- ★★ Wozu nutzt die Pflanze den Zucker? => zum Leben und Wachsen; sie speichert ihn als Stärke (z. B. in der Kartoffel)
-- ★★★ Begründe: Auch ein Fuchs lebt von der Fotosynthese. => Der Fuchs frisst z. B. Mäuse, die Mäuse fressen Pflanzen, und die Pflanzen haben ihre Nahrung durch Fotosynthese hergestellt.
-- ★★★ Atmen Pflanzen nachts? Erkläre. => Ja, Pflanzen atmen Tag und Nacht. Fotosynthese machen sie nur bei Licht.
 
 ## Versuche
 ### Wasserpest im Hellen und im Dunkeln

@@ -56,22 +56,8 @@ Licht kam früher von Kerzen, Öl- und Gaslampen. Ab Ende des 19. Jahrhunderts s
 - Glauben, ausgeschaltete Geräte im Stand-by verbrauchen nichts. [[ohne Beleg]]
 - Strom und Energie gleichsetzen: Strom ist eine Form, Energie zu transportieren. [[ohne Beleg]]
 
-## Für Kinder
-Strom wird im **Kraftwerk** gemacht – aus Kohle, Gas oder mit **Wind**, **Sonne** und **Wasser**. Über große **Strommasten** und Kabel kommt er bis in dein Haus. Wind und Sonne gehen nie aus und schonen das Klima. Strom sparen kannst du auch: Licht aus, wenn du rausgehst!
-
 ## Bilder
 ![Der Weg des Stroms vom Kraftwerk bis zur Steckdose](werken/kraftwerk.svg)
-
-## Aufgaben
-- ★ Nenne zwei erneuerbare Energien. => z. B. Sonne, Wind, Wasser
-- ★ Nenne einen Stromspartipp. => z. B. Licht ausschalten
-- ★★ Nenne zwei Arten, die Sonne zu nutzen. => Sonnenlicht (Photovoltaik), Sonnenwärme (Solarthermie)
-- ★★ Welche Energieträger sind fossil? => Kohle, Erdöl, Erdgas
-- ★★ Bringe in die Reihenfolge: Steckdose, Kraftwerk, Hochspannungsleitung, Trafostation. => Kraftwerk, Hochspannungsleitung, Trafostation, Steckdose
-- ★★ Warum sind erneuerbare Energien gut für das Klima? => Sie erzeugen beim Betrieb kaum Kohlendioxid und gehen nicht zur Neige.
-- ★★★ Was dreht sich in fast allen Kraftwerken? => ein Generator (angetrieben von einer Turbine oder einem Windrad)
-- ★★★ Warum wird die Spannung für lange Leitungen erhöht? => damit auf dem Weg weniger Energie verloren geht
-- ★★★ Was bedeutet Stand-by? Warum solltest du es vermeiden? => Das Gerät ist nicht ganz aus und verbraucht weiter Strom.
 
 ## Versuche
 ### Dynamo

@@ -51,11 +51,6 @@ Die Geschichte dieser Vielfalt beginnt im Mittelalter: Wo heute Deutschland ist,
 - „Mischbrot ist gemischt aus Vollkorn und hellem Mehl.“ – Es ist eine Mischung aus Weizen und Roggen. [[sas 19]]
 - „Reis und Mais sind kein Getreide.“ – Beide gehören zu den häufigsten Getreidearten. [[mgt 2]]
 
-## Für Kinder
-Brot, Brötchen, Nudeln, Reis und Haferflocken sind aus **Getreide**. Jedes Korn hat eine **Schale**, einen **Mehlkörper** und einen **Keimling**.
-
-Beim **Vollkorn** wird das ganze Korn verwendet. Das macht lange satt.
-
 ## Bilder
 ![Weißbrot](sachunterricht/getreide-brot/weissbrot.webp)
 ![Mischbrot](sachunterricht/getreide-brot/mischbrot.webp)
@@ -79,16 +74,6 @@ Beim **Vollkorn** wird das ganze Korn verwendet. Das macht lange satt.
 ![Vollkornnudeln](sachunterricht/getreide-brot/vollkornnudeln.webp)
 ![Reis](sachunterricht/getreide-brot/reis.webp)
 ![Vollkornreis](sachunterricht/getreide-brot/vollkornreis.webp)
-
-## Aufgaben
-- ★ Nenne fünf Getreidearten. => z. B. Weizen, Roggen, Gerste, Hafer, Mais, Reis, Hirse
-- ★ Woraus werden Haferflocken gemacht? => aus Haferkörnern, die plattgewalzt werden
-- ★ Nenne fünf Lebensmittel aus Getreide. => z. B. Brot, Brötchen, Nudeln, Haferflocken, Popcorn
-- ★★ Aus welchen drei Teilen besteht ein Getreidekorn? => Schale, Mehlkörper, Keimling
-- ★★ Was bedeutet Vollkorn? => Alle essbaren Teile des Korns werden verwendet.
-- ★★ Warum ist Weißbrot weniger wertvoll als Vollkornbrot? => Es besteht nur aus dem Mehlkörper und hat weniger Vitamine, Mineralstoffe und Ballaststoffe.
-- ★★★ Ein Brot ist dunkel und hat viele Körner. Ist es ein Vollkornbrot? Wie findest du es heraus? => Nicht unbedingt; die Zutatenliste zeigt, ob mindestens 90 % Vollkorn enthalten ist.
-- ★★★ Warum isst man in verschiedenen Ländern unterschiedliche Getreideprodukte? => Die Essgewohnheiten haben sich nach dem Getreide entwickelt, das dort gut wächst und verfügbar ist.
 
 ## Versuche
 ### Haferflocken selbst gemacht [[mgt 5]]

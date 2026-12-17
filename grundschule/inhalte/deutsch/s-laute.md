@@ -56,27 +56,8 @@ Das ß wird in der Schweiz und in Liechtenstein nicht verwendet; dort schreibt m
 - *Waßer* – ß nach kurzem Vokal. [[ohne Beleg]]
 - *das/dass* verwechselt. [[ohne Beleg]]
 
-## Für Kinder
-**Summt** das s wie eine Biene? Dann schreibst du **s**: *Rose*.
-
-**Zischt** es nach einem **kurzen** Vokal? Dann **ss**: *Wasser*.
-
-**Zischt** es nach einem **langen** Vokal oder nach **au, ei, eu**? Dann **ß**: *Straße, draußen*.
-
 ## Bilder
 ![s, ss, ß](deutsch/s-laute.svg)
-
-## Aufgaben
-- ★ ss oder ß? Wa☐er, Stra☐e, Fu☐, Ta☐e, gro☐, Kla☐e => Wasser, Straße, Fuß, Tasse, groß, Klasse
-- ★★ Sortiere nach ss und ß: draußen, essen, grüßen, müssen, Spaß, Schloss, süß, wissen => ss: essen, müssen, Schloss, wissen; ß: draußen, grüßen, Spaß, süß
-- ★ Summt oder zischt es? Hase, Tasse, Sonne, Kuss => summt, zischt, summt, zischt
-- ★ s oder ß? Grä☐er, Grü☐e, Hau☐ => Gräser, Grüße, Haus
-- ★★ Verlängere: Gras, Glas, Maus, Fuß => Gräser, Gläser, Mäuse, Füße
-- ★★ Bilde die Vergangenheit: essen, wissen, beißen => aß, wusste, biss
-- ★★ das oder dass? Ich hoffe, ☐ ☐ Wetter schön wird. => dass das
-- ★★★ Erkläre: *Schloss* mit ss, aber *schließen* mit ß. => Im Schloss ist das o kurz, in schließen ist ie lang.
-- ★★★ Finde Wörter mit ß nach ei, au oder eu. => heiß, weiß, draußen, außen, Strauß, äußern
-- ★★★ Schreibe 5 Sätze mit *dass*. => individuell
 
 ## Unterrichtsideen
 ### Aus der Handreichung

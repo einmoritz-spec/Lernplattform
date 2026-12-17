@@ -67,23 +67,9 @@ Satzgefüge machen Texte genauer und abwechslungsreicher als Reihen mit „und d
 - Nebensatz allein als Satz geschrieben (*Weil ich müde war.*).
 - *das* und *dass* verwechselt.
 
-## Für Kinder
-Ein **Hauptsatz** kann allein stehen: *Ich bleibe drinnen.*
-
-Ein **Nebensatz** braucht einen Hauptsatz. Er beginnt mit einem **Bindewort** wie *weil* oder *dass*, und das **Verb steht am Ende**: *…, weil es **regnet**.* Dazwischen steht ein **Komma**.
-
 ## Bilder
 ![Das Haus der Sätze (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-saetze.webp)
 ![Hauptsatz, Nebensatz, Relativsatz erklärt (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-saetze-erklaert.webp)
-
-## Aufgaben
-- ★ Hauptsatz oder Nebensatz? Wir gehen raus. – weil die Sonne scheint => Hauptsatz; Nebensatz
-- ★★ Verbinde mit weil: Lisa lacht. Der Clown stolpert. => Lisa lacht, weil der Clown stolpert.
-- ★★ Setze das Komma: Ich weiß dass du kommst. => Ich weiß, dass du kommst.
-- ★★ Welches Bindewort passt? (obwohl, damit, wenn) Ich nehme einen Schirm mit, ___ es regnet. => wenn
-- ★★★ Stelle den Nebensatz an den Anfang: Wir spielen drinnen, weil es stürmt. => Weil es stürmt, spielen wir drinnen.
-- ★★★ Verbinde mit einem Relativsatz: Das ist der Hund. Der Hund wohnt nebenan. => Das ist der Hund, der nebenan wohnt.
-- ★★★ Forme in eine indirekte Frage um: Wann kommt der Bus? => z. B. Ich weiß nicht, wann der Bus kommt.
 
 ## Unterrichtsideen
 - **Satzbaustelle:** Satzstreifen mit Haupt- und Nebensätzen kombinieren, Bindewortkarten dazwischen legen.

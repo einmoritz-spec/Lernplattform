@@ -98,9 +98,6 @@ Himbeeren und Brombeeren müssen angebunden werden, denn die schwachen Ruten kö
 - Das Holz für Rosenbogen und Rankgerüst dürfe tief in der Erde stehen. Es soll keinen dauerhaften Erdkontakt haben, sonst fault es. [[mat 4.24]]
 - Himbeeren und Brombeeren stünden von allein aufrecht. Die schwachen Ruten müssen angebunden werden. [[mat 4.25]]
 
-## Für Kinder
-**Kletterpflanzen** wachsen an Stangen, Zäunen oder Wänden nach oben, denn oben ist mehr Licht. Manche **winden** sich um eine Stange, manche haben **Ranken**, die sich einrollen, wenn man sie berührt. Der **Efeu** hält sich mit kleinen **Haftwurzeln** fest, die **Kletterrose** mit **Stacheln**. Aus **Stangenbohnen** und langen Stangen kann man ein **Bohnentipi** bauen.
-
 ## Bilder
 ![Hopfen an der Wand](schulgarten/klettern/hopfen.webp)
 ![Blauregen an einer Stange](schulgarten/klettern/blauregen.webp)
@@ -114,19 +111,6 @@ Himbeeren und Brombeeren müssen angebunden werden, denn die schwachen Ruten kö
 ![Stachel der Kletterrose](schulgarten/klettern/kletterrose-stachel.webp)
 ![Zimbelkraut als Spaltenkletterer](schulgarten/klettern/zimbelkraut.webp)
 ![Weinrebe am Spalier](schulgarten/klettern/weinrebe-spalier.webp)
-
-## Aufgaben
-- ★ Warum wachsen Kletterpflanzen an Wänden, Stangen und Zäunen nach oben? => Sie sind „Lichtjäger“ und kommen so zum Licht.
-- ★ Wie hält sich der Efeu fest? => mit Haftwurzeln
-- ★ Wie hält sich die Kletterrose fest? => mit Stacheln, oder sie wird festgebunden
-- ★★ Was geschieht, wenn man eine Kürbisranke streichelt? => Sie rollt sich nach etwa 10 Minuten ein.
-- ★★ Nenne drei Arten, wie Kletterpflanzen sich festhalten. => z. B. winden, mit Ranken, mit Haftwurzeln, mit Haftscheiben, mit Stacheln
-- ★★ Wie viele Bohnensamen legt man um jede Stange eines Bohnentipis und wie tief? => etwa 6 Samen, 2 cm tief
-- ★★ Wie weit stehen die Stangen eines Bohnentipis auseinander? => etwa 50 cm
-- ★★ Warum dürfen Rosenbogen und Rankgerüst keinen dauerhaften Erdkontakt haben? => Das Holz würde faulen.
-- ★★★ Warum brauchen Kletterpflanzen weniger Material als Bäume? => Sie nutzen vorhandene Strukturen und bilden weniger Festigungsgewebe.
-- ★★★ Wie kann man untersuchen, ob eine begrünte Wand das Klima beeinflusst? => Temperaturen an einer bewachsenen und einer nicht bewachsenen Wand messen und vergleichen
-- ★★★ Warum bindet man Himbeeren und Brombeeren an ein Spalier? => Die schwachen Ruten könnten sonst unter der Last der Früchte abknicken.
 
 ## Versuche
 ### Ranken berühren [[lkb 108]]

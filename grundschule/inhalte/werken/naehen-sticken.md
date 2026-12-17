@@ -58,21 +58,9 @@ Nadeln nie in den Mund nehmen, immer ins Nadelkissen stecken, vom Körper weg st
 - Stiche ungleich lang oder zu weit vom Rand. [[ohne Beleg]]
 - Mit der Papierschere Stoff schneiden (und umgekehrt). [[ohne Beleg]]
 
-## Für Kinder
-Schneide den Faden so lang wie deinen Arm, fädle ein und mache einen **Knoten** ans Ende. Beim **Vorstich** gehst du immer auf und ab wie ein Wurm, der aus der Erde auftaucht. Beim **Kreuzstich** machst du kleine Kreuze in die Kästchen. Nadeln kommen nach der Arbeit ins Nadelkissen.
-
 ## Bilder
 ![Die wichtigsten Handstiche](werken/stiche.svg)
 ![Knopf annähen und Applikation](werken/knopf.svg)
-
-## Aufgaben
-- ★ Wie lang soll dein Faden ungefähr sein? => etwa so lang wie dein Arm
-- ★ Wohin kommen die Nadeln nach der Arbeit? => ins Nadelkissen
-- ★★ Welcher Stich sieht aus wie eine gestrichelte Linie? => der Vorstich
-- ★★ Mit welchem Stich nähst du zwei Filzkanten zusammen? => mit dem Überwendlichstich (oder Langettenstich)
-- ★★ Warum eignet sich Filz für Anfänger? => Er franst nicht aus.
-- ★★★ Was ist der Unterschied zwischen Vorstich und Steppstich? => Beim Steppstich sticht man zurück, sodass oben eine durchgehende Linie entsteht; die Naht ist fester.
-- ★★★ Beschreibe, wie man einen Vierlochknopf annäht. => markieren, abwechselnd durch gegenüberliegende Löcher nähen, Stiel wickeln, hinten vernähen
 
 ## Versuche
 ### Welche Naht hält?

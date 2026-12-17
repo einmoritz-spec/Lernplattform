@@ -125,36 +125,12 @@ okulieren
 - Das Haltbarkeitsdatum auf der Tüte als sicheres Ende der Keimfähigkeit ansehen: Eine Keimprobe zeigt es.
 - Jede Pflanze brauche Samen, um sich zu vermehren. [[ohne Beleg]]
 
-## Für Kinder
-Pflanzen bekommen **Kinder** auf zwei Wegen. Entweder bilden sie nach der Blüte **Samen**, aus denen neue Pflanzen wachsen. Oder ein **Stück** der Pflanze wächst zu einer neuen Pflanze an: ein Ausläufer bei der Erdbeere, ein Steckling beim Lavendel, eine Knolle bei der Kartoffel. Samen, die wir selbst ernten, müssen **trocken** sein. Wir beschriften die Tüte mit **Name, Sorte und Jahr**.
-
 ## Bilder
 ![Knoblauch mit Zehen und Wurzeln](schulgarten/buch/knoblauch-lkb53.webp)
 ![Fruchtkapsel einer Tulpe](schulgarten/buch/tulpenkapsel-lkb54.webp)
 ![Lavendelstecklinge](schulgarten/buch/lavendel-stecklinge-lkb55.webp)
 ![Steckhölzer](schulgarten/buch/steckholz-lkb56.webp)
 ![Okulieren in fünf Schritten](schulgarten/buch/okulieren-lkb57.svg)
-
-## Aufgaben
-- ★ Wo stecken die Samen einer Sonnenblume? => in der Mitte des Blütenkorbs (Fruchtstand)
-- ★ Was schreibst du auf eine Samentüte? => mindestens Name der Pflanze, Sorte und Erntejahr
-- ★ Wie bewahrt man Samen auf? => kühl, trocken und sicher vor Tieren
-- ★ Wie vermehrt man Erdbeeren ohne Samen? => durch Ausläufer
-- ★ Aus welchem Teil der Kartoffel wächst im nächsten Jahr eine neue Pflanze? => aus der Knolle (Setzkartoffel)
-- ★★ Nenne zwei Wege, wie eine neue Pflanze entstehen kann. => aus Samen (generativ) oder aus einem Pflanzenteil (vegetativ)
-- ★★ Was ist ein Steckling? => ein abgeschnittenes Triebstück, das Wurzeln bildet und zu einer neuen Pflanze wird
-- ★★ Wie unterscheiden sich Ausläufer, Ableger und Absenker? => Ausläufer laufen und bilden weit weg Tochterpflanzen, Ableger legen sich auf den Boden ab, Absenker senken sich von oben auf den Boden und bilden Wurzeln.
-- ★★ Wann teilt man im Frühling blühende Stauden? => im Herbst
-- ★★ Warum sät man Samen von F1-Sorten nicht aus Eigenernte aus? => Die Tochterpflanzen haben andere Eigenschaften als die Mutterpflanzen.
-- ★★ Was bedeutet „samenfest“? => Aus den Samen wachsen wieder Pflanzen mit den Eigenschaften der Sorte.
-- ★★ Wie vermehrt man Johannisbeeren? => durch Steckhölzer im Spätherbst
-- ★★★ Warum ist eine Pflanze aus einem Steckling genauso wie die Mutterpflanze? => Sie ist ein Klon: Es gibt keine Neukombination von Erbanlagen aus zwei Eltern.
-- ★★★ Was passiert bei der Bestäubung, was bei der Befruchtung? => Bestäubung: Pollen gelangt auf die Narbe. Befruchtung: Ein Spermakern aus dem Pollenschlauch verschmilzt mit der Eizelle.
-- ★★★ Warum sät man nur eine Sorte pro Art, wenn man Saatgut gewinnen will? => Sonst entstehen nicht definierte Kreuzungen.
-- ★★★ Aus dem Kern eines Apfels wächst ein Baum. Warum schmecken die Äpfel anders? => Der Same enthält neu kombinierte Erbanlagen (Zufallssämling); Apfelsorten werden vegetativ vermehrt.
-- ★★★ Aus welchen zwei Teilen besteht ein veredelter Obstbaum? => aus der Unterlage (unten) und der Edelsorte (oben)
-- ★★★ Warum werden Hybridsorten gezüchtet? Nenne zwei Ziele. => z. B. höhere Erträge, Resistenzen gegen Krankheiten, frühe Ernte, samenlose Früchte
-- ★★★ Warum können alte Sorten verschwinden? => Nicht mehr zugelassene Sorten dürfen nicht mehr gehandelt werden.
 
 ## Versuche
 ### Früchte ohne Bestäuber? [[mat 5.5]]

@@ -60,23 +60,9 @@ Werkstück immer einspannen, Hände aus der Säge- und Feilrichtung, nicht mit d
 - Bei Kurven die Laubsäge drehen statt das Werkstück. [[ohne Beleg]]
 - Quer zur Faser schleifen – sichtbare Kratzer. [[ohne Beleg]]
 
-## Für Kinder
-Die **Feinsäge** sägt beim **Schieben**, die **Laubsäge** beim **Ziehen nach unten** – darum zeigen ihre Zähne zum Griff. Sägen ohne Druck, ganz ruhig. Mit der **Raspel** nimmst du viel Holz weg, mit der **Feile** machst du es glatter, mit **Schleifpapier** wird es ganz glatt.
-
 ## Bilder
 ![Feinsäge mit Sägelade und Laubsäge mit Laubsägetischchen](werken/saegen.svg)
 ![Raspel, Feile und Schleifklotz](werken/feilen.svg)
-
-## Aufgaben
-- ★ Wohin zeigen die Zähne beim Laubsägeblatt? => nach unten zum Griff
-- ★ Womit sägst du eine Kurve in Sperrholz? => mit der Laubsäge
-- ★★ Welche Säge nimmst du für dickere Holzteile? => den Fuchsschwanz
-- ★★ Wozu dient die Feilenbürste? => zum Säubern der Feile
-- ★★ Was ist feiner: Schleifpapier 80 oder 180? => 180
-- ★★ Warum sägt man neben der Linie? => damit das Werkstück nicht zu kurz wird
-- ★★ Was ist der Unterschied zwischen Raspel und Feile? => Die Raspel hat grobe Einzelzähne und nimmt viel ab, die Feile hat feine Rillen und glättet.
-- ★★★ Wie sägst du ein Loch in der Mitte eines Sperrholzbrettes aus? => Loch vorbohren, Blatt oben lösen, durchfädeln, wieder einspannen und aussägen
-- ★★★ Warum schleift man in Faserrichtung? => Quer zur Faser entstehen sichtbare Kratzer.
 
 ## Versuche
 ### Körnung vergleichen

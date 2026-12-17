@@ -226,8 +226,6 @@ body.kopf-weg .seitenleiste{top:var(--lt);max-height:calc(100vh - var(--lt) - 14
 .text li::marker{color:var(--akzent)}
 .merke{background:var(--akzent-hell);border-radius:12px;padding:12px 16px;margin:4px 0 14px;font-weight:600;break-inside:avoid;position:relative;padding-left:44px}
 .merke::before{content:"!";position:absolute;left:14px;top:11px;width:20px;height:20px;border-radius:50%;background:var(--akzent);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
-.kinder .text{font-family:Andika,Nunito,sans-serif;font-size:19px;line-height:1.75;background:#fffdf3;border-radius:18px;padding:22px 28px;border:2px dashed #f1e5c2}
-.kinder .text strong{color:var(--akzent)}
 figure.bild{margin:0;break-inside:avoid}
 .bilder{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start}
 .bilder figure.bild{background:var(--karte);border-radius:14px;padding:14px;box-shadow:var(--schatten);cursor:zoom-in;flex:1 1 300px;max-width:520px}

@@ -128,32 +128,12 @@ Längere Hitze- und Trockenperioden, Starkregen, mildere Winter und Spätfröste
 - Gießen in der Mittagshitze sei am besten. Man gießt am Morgen und nicht bei praller Sonne. [[lkb 161]]
 - Die Jahreszeiten entstehen, weil die Erde der Sonne mal näher und mal ferner ist. Sie entstehen durch die geneigte Erdachse auf der Kreisbahn um die Sonne. [[lkb 159–160]]
 
-## Für Kinder
-Im **Frühling** säen wir, im **Sommer** gießen und ernten wir, im **Herbst** ernten wir und räumen die Beete ab, im **Winter** planen wir den neuen Garten und füttern die Vögel. Gegossen wird **morgens**. **Pflanze nie vor der Kalten Sophie!** Das heißt: Frostempfindliche Pflanzen kommen erst nach Mitte Mai ins Beet. Regenwasser aus der Tonne ist gut zum Gießen.
-
 ## Bilder
 ![Entwicklungszyklus des Asiatischen Marienkäfers](schulgarten/jahr/marienkaefer-zyklus.webp)
 ![Der Kreislauf des Wassers](schulgarten/jahr/wasserkreislauf.webp)
 ![Zwei Marienkäfer bei der Begattung](schulgarten/jahr/marienkaefer-paarung.webp)
 ![Die Jahresuhr der phänologischen Jahreszeiten](schulgarten/jahr/phaenologische-jahresuhr.webp)
 ![Gartenkalender mit fünf Kulturen und den Schulferien](schulgarten/jahr/gartenkalender-ferien.webp)
-
-## Aufgaben
-- ★ In welcher Himmelsrichtung geht die Sonne auf? => im Osten
-- ★ Wann säen wir die meisten Pflanzen? => im Frühjahr, ab März
-- ★ Woher bekommen wir Wasser zum Gießen, ohne die Leitung zu nutzen? => aus der Regentonne
-- ★ Was heißt „Pflanze nie vor der Kalten Sophie“? => Frostempfindliche Pflanzen erst nach dem 15. Mai pflanzen
-- ★★ Ordne die Stadien des Marienkäfers: Larve, Ei, erwachsener Käfer, Puppe. => Ei, Larve, Puppe, erwachsener Käfer
-- ★★ Was macht man im Winter im Schulgarten? => planen, Saatgut sortieren, Geräte prüfen, Vögel füttern, Nisthilfen und Nistkästen bauen
-- ★★ Der Regenmesser zeigt 12 mm. Wie viel Liter fielen auf 1 m²? => 12 Liter
-- ★★ Ein Beet ist 4 m² groß und braucht 5 l Wasser pro m². Wie viel Liter brauchst du? => 20 Liter
-- ★★ Wie lange dauert die Entwicklung des Marienkäfers vom Ei bis zur fertigen Puppe? => 2–7 Tage Ei, 21 Tage Larve, 7 Tage Puppe
-- ★★★ Nenne drei Wege, im Garten Wasser zu sparen. => Tropfbewässerung statt Sprenger, morgens gießen, hacken, mulchen, Regenwasser sammeln
-- ★★ Was pflanzt man im August, damit vor den Sommerferien geerntet werden kann? => Erdbeeren, dazwischen Knoblauch
-- ★★★ Warum muss man die Sommerferien bei der Gartenplanung bedenken? => Sechs Wochen lang ist niemand da zum Gießen und Pflegen, ohne Gießdienst vertrocknen Pflanzen.
-- ★★★ Warum entstehen die Jahreszeiten? => Die Erde umkreist die Sonne mit geneigter Achse.
-- ★★★ Warum bleibt im Garten der Stoffkreislauf nahezu geschlossen, wenn man kompostiert? => Pflanzenreste werden wieder zu Komposterde, Nährstoffe und Humus bleiben im Garten.
-- ★★★ Wie hängen Verdunstung, Wolken und Grundwasser zusammen? => Wasser verdunstet, bildet Wolken, fällt als Niederschlag, versickert und wird Grundwasser
 
 ## Versuche
 ### Vom Samen zum Samen beobachten [[mat 4.7]]

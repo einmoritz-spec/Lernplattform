@@ -65,21 +65,6 @@ Gewohnheiten und Vorlieben werden **nicht bewertet**. Statt „Wasser ist gesund
 - „Milch ist ein Getränk.“ – Milch zählt zur Gruppe Milch und Milchprodukte. [[sas 11]]
 - „Mineralwasser ist besser als Leitungswasser.“ – Leitungswasser hat beste Qualität, ist preiswert und spart Transport und Verpackung. [[cdl 1]]
 
-## Für Kinder
-Wasser ist der **beste Durstlöscher**. Wasser aus der Leitung ist sauber, kostet wenig und braucht keine Flasche.
-
-Saft schmeckt lecker, hat aber viel Zucker. Mische ihn selbst: **1 Becher Saft und 3 Becher Wasser** – das ist eine Schorle.
-
-## Aufgaben
-- ★ Nenne drei gute Durstlöscher. => Leitungswasser, Mineralwasser, ungesüßter Kräuter- oder Früchtetee
-- ★ Wie mischst du eine Saftschorle? => 1 Becher Saft und 3 Becher Wasser
-- ★ Warum ist Leitungswasser gut für die Umwelt? => Es braucht keinen Transport und keine Verpackung.
-- ★★ Eine Limonade hat 9 g Zucker in 100 ml. Wie viele Würfel Zucker sind das? (1 Würfel = 3 g) => 3 Würfel
-- ★★ Warum schmeckt saure Zitronenlimo nicht so süß, obwohl viel Zucker drin ist? => Die Säure der Zitrone überdeckt den süßen Geschmack (Süß-Sauer-Trick).
-- ★★ Welche Verpackung ist am besten für die Umwelt: Dose, Einweg-Flasche oder Trinkflasche? => Trinkflasche, mit Leitungswasser befüllt
-- ★★★ Woher kommt das Wasser aus unserem Wasserhahn? Beschreibe den Weg. => Grund- oder Oberflächenwasser, Brunnen, Wasserwerk, Leitungen
-- ★★★ Wie entsteht Sprudelwasser in der Natur? => Wasser sickert durch Erdschichten und nimmt Mineralstoffe auf; aus Vulkangestein steigt Kohlensäure auf und löst sich unter Druck im Wasser.
-
 ## Versuche
 ### Wie schmeckt Wasser? [[mat mwt:3]]
 Leitungswasser, Mineralwasser still und Mineralwasser mit viel Kohlensäure nacheinander probieren. Dabei alle Sinne einsetzen: **sehen, riechen, hören, mit der Zunge fühlen, schmecken**. Die Kinder beschreiben ihre Eindrücke (zum Beispiel kalt, kitzelt, kribbelt, weich, klar, trüb, spritzig, prickelnd, salzig) und bewerten die Wässer. Hygiene: vorher Hände waschen, jedes Kind hat einen eigenen Becher. [[sas 10]] [[mwt 4]]

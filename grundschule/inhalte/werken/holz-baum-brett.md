@@ -97,26 +97,9 @@ Die Übersicht ist eine eigene Zusammenstellung. [[ohne Beleg]]
 - Sperrholz für ein gewachsenes Brett halten. [[ohne Beleg]]
 - Frisches, feuchtes Holz verbauen – es verzieht sich. [[ohne Beleg]]
 
-## Für Kinder
-Holz kommt aus dem **Wald**. Bäume werden gefällt, im **Sägewerk** zu Brettern gesägt und getrocknet. Es gibt **weiches** Holz wie Kiefer und **hartes** Holz wie Buche. **Sperrholz** besteht aus dünnen Holzschichten, die über Kreuz verleimt sind – darum ist es so stabil.
-
 ## Bilder
 ![Vom Baum zum Brett](werken/baum-brett.svg)
 ![Holzwerkstoffe im Querschnitt](werken/holzwerkstoffe.svg)
-
-## Aufgaben
-- ★ Nenne drei Dinge aus Holz. => z. B. Tisch, Bleistift, Spielzeug
-- ★ Wo werden Baumstämme zu Brettern gesägt? => im Sägewerk
-- ★★ Ordne: Kiefer, Buche, Fichte, Eiche – Hartholz oder Weichholz? => Weichholz: Kiefer, Fichte; Hartholz: Buche, Eiche
-- ★★ Warum verzieht sich frisches Holz? => Es trocknet und schwindet ungleichmäßig.
-- ★★ Wie heißen die Holzformen mit quadratischem und rundem Querschnitt? => Vierkantstab und Rundstab
-- ★★★ Warum verzieht sich Sperrholz kaum? => Die Lagen liegen kreuzweise; jede Lage hindert die nächste am Quellen und Schwinden.
-- ★★★ Was bedeutet nachhaltige Forstwirtschaft? => Es wird nur so viel Holz geschlagen, wie nachwächst.
-- ★★★ Nenne zwei Holzberufe und was dort gemacht wird. => z. B. Tischler baut Möbel, Zimmerer baut Dachstühle, Forstwirt fällt Bäume
-- ★ Wie heißen die Stapel aus Baumstämmen am Waldweg? => Holzpolter
-- ★★ Was bedeutet ein breiter Jahresring? => Der Baum hatte ein gutes Jahr.
-- ★★ Aus welchem Holz sind viele Dachstühle in Deutschland? => aus Fichtenholz
-- ★★★ Warum hilft Holz aus nachhaltiger Forstwirtschaft dem Klima? => Im Holz ist Kohlenstoff aus der Luft gespeichert; Holz kann Metall, Plastik und fossile Brennstoffe ersetzen, so wird weniger CO2 freigesetzt.
 
 ## Versuche
 ### Nagelprobe

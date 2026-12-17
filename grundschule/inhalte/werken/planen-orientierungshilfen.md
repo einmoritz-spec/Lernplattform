@@ -96,22 +96,9 @@ Eine einfache technische Skizze zeigt das Teil **in einer Ansicht** mit **Maßan
 - Arbeitsschritte vertauschen (z. B. erst kleben, dann ausschneiden). [[ohne Beleg]]
 - Maße aus der Skizze in der falschen Einheit übernehmen (cm statt mm). [[ohne Beleg]]
 
-## Für Kinder
-Bevor du baust, schaust du dir das **fertige Werkstück** und die **Schritte** an. Die Bilder der Methodischen Reihe zeigen dir, wie dein Teil nach jedem Schritt aussehen muss. So kannst du selbst prüfen, ob alles stimmt.
-
 ## Bilder
 ![Methodische Reihe: ein Papierschiff in vier Schritten](werken/methodische-reihe.svg)
 ![Technische Skizze mit Maßen](werken/skizze.svg)
-
-## Aufgaben
-- ★ Was zeigt die Methodische Reihe? => wie das Werkstück nach jedem Arbeitsschritt aussieht
-- ★ Ordne: kleben – ausschneiden – aufzeichnen. => aufzeichnen, ausschneiden, kleben
-- ★★ Welche drei Fragen klärst du beim Planen? => Welches Material? Welche Schritte? Welche Werkzeuge?
-- ★★ Was steht in einem Arbeitsablaufplan? => die Arbeitsschritte der Reihe nach mit den passenden Werkzeugen und Hilfsmitteln
-- ★★ Wozu dient das Original? => Man sieht und fühlt, wie das fertige Werkstück aussehen soll.
-- ★★★ Lies die Skizze: Ein Brett ist mit 200 und 80 bemaßt. Wie lang und breit ist es in cm? => 20 cm lang und 8 cm breit (Maße in mm)
-- ★★★ Was gehört in eine Stückliste? => Nummer, Anzahl, Benennung, Maße, Werkstoff
-- ★★★ Schreibe einen Arbeitsablaufplan für eine Faltschachtel aus Karton. => z. B. 1. anreißen (Bleistift, Stahlmaßstab), 2. falzen (Falzbein), 3. schneiden (Schere), 4. falten, 5. kleben (Klebstoff)
 
 ## Unterrichtsideen
 ### Aus der Handreichung [[swk 31–32]]

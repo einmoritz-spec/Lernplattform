@@ -48,23 +48,9 @@ Auf Papier und Karton hilft das **Geodreieck** oder der **Flachwinkel**, auf Hol
 - Mit stumpfem oder weichem Bleistift breite Linien ziehen. [[ohne Beleg]]
 - Schablone mitten auf das Material legen und viel Abfall erzeugen. [[ohne Beleg]]
 
-## Für Kinder
-Erst messen, dann schneiden! Der **Stahlmaßstab** fängt genau an der Kante mit 0 an. Lege ihn flach hin und schau von oben drauf. Mit dem **Winkel** ziehst du eine Linie, die ganz gerade zur Kante steht.
-
 ## Bilder
 ![Stahlmaßstab, Anschlagwinkel und Schablone](werken/messen.svg)
 ![Lichtspaltmethode](werken/lichtspalt.svg)
-
-## Aufgaben
-- ★ Womit zeichnest du eine Form auf Karton? => mit einer Schablone und einem Bleistift
-- ★ Wie viele Millimeter sind 1 cm? => 10 mm
-- ★★ Wozu dient der Flachwinkel? => zum Prüfen der Winkligkeit
-- ★★ 12 cm sind wie viele mm? => 120 mm
-- ★★ Warum liest man von oben ab? => Sonst sieht man den Strich verschoben und misst falsch.
-- ★★ Wozu dient der Anschlagwinkel? => um rechtwinklige Linien anzureißen und Winkel zu prüfen
-- ★★★ Beschreibe die Lichtspaltmethode. => Winkel an die Kante halten, gegen das Licht schauen: Spalt bedeutet nicht rechtwinklig.
-- ★★★ Lege drei Kreise (Durchmesser 6 cm) sparsam auf ein Blatt 20 × 7 cm. Wie? => in einer Reihe direkt am Rand, dicht nebeneinander
-- ★★★ Eine Leiste soll 185 mm lang werden. Wie gehst du vor? => Bezugskante prüfen, 185 mm abmessen, Strich, mit Anschlagwinkel Linie ziehen
 
 ## Versuche
 ### Wer misst am genauesten?

@@ -57,22 +57,9 @@ Ein grobes, leinenbindiges Gewebe kann man ausfransen, Fäden herausziehen und n
 - Faser und Faden verwechseln: Die Faser ist das kurze Härchen, der Faden ist daraus gedreht. [[ohne Beleg]]
 - Baumwolle für eine Wolle vom Tier halten. [[ohne Beleg]]
 
-## Für Kinder
-Ein Faden besteht aus vielen winzigen **Fasern**, die zusammengedreht sind. **Wolle** kommt vom Schaf, **Baumwolle** wächst an einer Pflanze in warmen Ländern. Wenn Fäden sich kreuzen, entsteht **Stoff** – unter der Lupe kannst du das sehen.
-
 ## Bilder
 ![Vom Faden zur Faser](werken/faden.svg)
 ![Wolle und Baumwolle](werken/wolle-baumwolle.svg)
-
-## Aufgaben
-- ★ Woher kommt Wolle? => vom Schaf
-- ★ Woher kommt Baumwolle? => von der Baumwollpflanze
-- ★ Was entsteht, wenn man Fasern zusammendreht? => ein Faden
-- ★★ Ordne: Spinnen, Schur, Waschen, Kardieren. => Schur, Waschen, Kardieren, Spinnen
-- ★★ Woran erkennst du ein Gewebe? => Längs- und Querfäden kreuzen sich, der Rand franst aus.
-- ★★ Nenne eine Kunstfaser. => z. B. Polyester, Polyamid
-- ★★★ Warum hält ein gesponnener Faden, obwohl die Fasern kurz sind? => Durch die Drehung pressen sich die Fasern aneinander und reiben sich fest.
-- ★★★ Warum ist es gut, Kleidung zu reparieren? => Für neue Kleidung werden viel Wasser, Energie und Rohstoffe gebraucht.
 
 ## Versuche
 ### Faden aufdröseln

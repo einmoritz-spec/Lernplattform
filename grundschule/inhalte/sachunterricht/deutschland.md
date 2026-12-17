@@ -41,19 +41,6 @@ Der Wohnort liegt in einem Landkreis oder einer kreisfreien Stadt, diese in eine
 - Hauptstadt (Berlin) und Landeshauptstadt werden verwechselt.
 - Bundesland und Stadt werden gleichgesetzt – bei den Stadtstaaten Berlin, Hamburg und Bremen stimmt beides.
 
-## Für Kinder
-Deutschland hat **16 Bundesländer**. Jedes Bundesland hat eine **Landeshauptstadt**, zum Beispiel Thüringen: **Erfurt**.
-
-**Berlin, Hamburg und Bremen** sind Städte und Bundesländer zugleich. Man nennt sie **Stadtstaaten**.
-
-## Aufgaben
-- ★ Wie viele Bundesländer hat Deutschland? => 16
-- ★ In welchem Bundesland wohnst du? Wie heißt seine Landeshauptstadt? => individuell
-- ★★ Nenne die drei Stadtstaaten. => Berlin, Hamburg, Bremen
-- ★★ Welche Landeshauptstadt gehört zu Sachsen? => Dresden
-- ★★ Welche Bundesländer nennen sich „Freistaat“? => Bayern, Sachsen, Thüringen
-- ★★★ Welche Bundesländer grenzen an dein Bundesland? Schau auf der Karte nach. => individuell
-
 ## Unterrichtsideen
 - **Deutschlandplakat:** Auf dem Plakat das eigene Bundesland, die Landeshauptstadt und die Flüsse in der Nähe suchen; Bilder und Personen den Ländern zuordnen (Wo steht der Kölner Dom?). [[mat hdk:1]]
 - **Herzlich willkommen:** Die Rückseite begrüßt in mehreren Sprachen (u. a. Deutsch, Englisch, Arabisch, Ukrainisch, Russisch); Kinder tragen Namen, Ort und Bundesland ein – gut für neue Kinder in der Klasse. [[mat hdk:2]]

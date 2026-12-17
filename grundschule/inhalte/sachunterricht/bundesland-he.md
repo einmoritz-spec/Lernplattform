@@ -35,23 +35,8 @@ Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Gr
 
 > Eigene Gemeinde und Landkreis zuerst – dann Schritt für Schritt das ganze Land.
 
-## Für Kinder
-**Hessen** liegt in der Mitte Deutschlands. Die Landeshauptstadt ist **Wiesbaden**. Die größte Stadt ist **Frankfurt** mit seinen Hochhäusern.
-
-Der höchste Berg ist die **Wasserkuppe** in der Rhön. Dort starten Segelflieger.
-
 ## Bilder
 ![Hessen mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-he.svg)
-
-## Aufgaben
-- ★ Wie heißt die Landeshauptstadt von Hessen? => Wiesbaden
-- ★ In welchem Landkreis wohnst du? => individuell
-- ★ Nenne zwei hessische Flüsse. => z. B. Main, Lahn
-- ★★ Wie heißt der höchste Berg Hessens? Wie hoch ist er? => Wasserkuppe, 950 m
-- ★★ Welche Bundesländer grenzen an Hessen? => Nordrhein-Westfalen, Niedersachsen, Thüringen, Bayern, Baden-Württemberg, Rheinland-Pfalz
-- ★★ Finde deinen Wohnort auf der Hessenkarte. In welcher Himmelsrichtung liegt Wiesbaden? => individuell
-- ★★★ Welches Märchen spielt der Sage nach am Hohen Meißner? => Frau Holle
-- ★★★ Plane einen Ausflug zu einer Sehenswürdigkeit in Hessen. => individuell
 
 ## Unterrichtsideen
 - **Hessenpuzzle** der Landkreise.

@@ -45,25 +45,8 @@ Computer rechnen im **Binärsystem** mit nur zwei Ziffern (0 und 1). Jede Stelle
 - IC für 99 (richtig: XCIX). [[ohne Beleg]]
 - Römische Zahlen werden stellenweise gelesen. [[ohne Beleg]]
 
-## Für Kinder
-Die Römer hatten keine Ziffern wie wir, sondern **Buchstaben**: I, V, X, L, C, D, M.
-
-**XIV** heißt: X (10) + IV (4) = **14**. Steht ein kleiner Buchstabe vor einem großen, wird abgezogen.
-
 ## Bilder
 ![XIV = 14](mathe/roemisch.svg)
-
-## Aufgaben
-- ★ Schreibe in unseren Zahlen: VII, XII, XX, XV => 7, 12, 20, 15
-- ★ Schreibe römisch: 3, 8, 11, 30 => III, VIII, XI, XXX
-- ★ IV oder VI – welche Zahl ist größer? => VI (6) ist größer als IV (4)
-- ★★ XLIV, LXXVIII, XCIX => 44, 78, 99
-- ★★ Schreibe dein Geburtsjahr in römischen Zahlen. => z. B. 2017 = MMXVII
-- ★★ Wie viele Streichhölzer brauchst du für XXVIII? => X und V brauchen je 2, I braucht 1: 2 + 2 + 2 + 1 + 1 + 1 = 9
-- ★★★ Lege mit 3 Streichhölzern eine römische Zahl so um, dass aus VI eine 4 wird. => IV
-- ★★★ Welche Zahl ist 1101 im Zweiersystem? => 8 + 4 + 0 + 1 = 13
-- ★★★ Warum ist Rechnen mit römischen Zahlen schwer? => Es gibt keinen Stellenwert und keine Null, schriftliche Verfahren funktionieren nicht.
-- ★★ Rechne auf Linien wie Adam Ries: 73 + 65 + 103 + 14 => 255
 
 ## Unterrichtsideen
 ### Aus Ad fontes

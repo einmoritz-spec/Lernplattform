@@ -174,9 +174,6 @@ Wenig Substrat und Trockenheit lassen anspruchsvolle Pflanzen schlecht wachsen. 
 - Thuja und Kirschlorbeer seien gute Heckenpflanzen. Einheimische Gehölze sind besser. [[lkb 84]]
 - Hecken schneide man im Sommer. Vom 1. März bis zum 30. September verzichtet man darauf. [[lkb 84]]
 
-## Für Kinder
-Ein **Teich** ist ein Lebensraum für viele kleine Tiere. Mit dem Kescher fangen wir **Teichtiere**, schauen sie in einer Schale mit der Lupe an und setzen sie danach wieder zurück. Goldfische gehören nicht in unseren Teich. **Totholz** ist nicht tot: Käfer, Wildbienen und Pilze leben darin. In einer **Hecke** bauen Vögel ihre Nester, und in der **Trockenmauer** wohnen Eidechsen. **Am Teich passen wir gut auf** und gehen nur mit einem Erwachsenen ans Wasser.
-
 ## Bilder
 ![Holzbiene an Schmetterlingsblüte](schulgarten/lebensraeume/holzbiene.webp)
 ![Eingang zur Brutröhre der Holzbiene mit Pollen](schulgarten/lebensraeume/holzbiene-brutroehre.webp)
@@ -202,24 +199,6 @@ Ein **Teich** ist ein Lebensraum für viele kleine Tiere. Mit dem Kescher fangen
 ![Wasserkäfer](schulgarten/teich/wasserkaefer.webp)
 ![Wasserassel](schulgarten/teich/wasserassel.webp)
 ![Fliegenlarve](schulgarten/teich/fliegenlarve.webp)
-
-## Aufgaben
-- ★ Warum soll man keine Goldfische in den Teich setzen? => Sie verdrängen wildlebende Tiere, fressen Wasserpflanzen und wühlen den Boden auf.
-- ★ Nenne drei Tiere, die im Totholz leben. => z. B. Käfer, Wildbienen, Spinnen, Mauerasseln
-- ★ Wie hoch darf ein Totholzstapel sein? => höchstens einen Meter
-- ★ Wohin kommen die herausgefischten Wasserpflanzen zuerst? => an den Teichrand, damit die Tiere ins Wasser zurückkehren können
-- ★★ Wie groß und wie tief soll ein Schulteich mindestens sein? => mindestens 30 m² und 70 cm tief
-- ★★ Wie tief darf ein Schulteich höchstens sein? => höchstens 100 cm, aus Sicherheitsgründen
-- ★★ Wie lange soll die Sonne auf den Teich scheinen? => mindestens den halben Tag
-- ★★ Warum ist ein grüner Teich am Anfang normal? => Algen vermehren sich bei Licht und vielen Mineralstoffen kräftig.
-- ★★ Wann darf man Hecken nicht schneiden? => vom 1. März bis zum 30. September, wegen brütender Vögel
-- ★★ Was bedeutet „auf den Stock setzen“? => Die Sträucher werden etwa kniehoch abgeschnitten und treiben neu aus.
-- ★★ Welche Tiere leben in einer Trockenmauer? => z. B. Eidechsen und Wildbienen
-- ★★★ Warum muss man für eine Blumenwiese den Boden abmagern? => Artenreiche Wiesen wachsen nur auf nährstoffarmen Böden, sonst dominieren Löwenzahn und Gräser.
-- ★★★ Warum füllt man erst nach dem Pflanzen Wasser in den Teich? => Die Pflanzen werden in Körben auf den trockenen Teichgrund gesetzt.
-- ★★★ Warum verwendet man in der Hecke einheimische Gehölze? => Nur dann haben auch die Tiere, die mit ihnen leben, einen Vorteil.
-- ★★★ Was macht das Zimbelkraut, damit es sich in Mauerritzen aussät? => Nach der Befruchtung wachsen die Fruchtstiele vom Licht weg in dunkle Ritzen.
-- ★★★ Warum bringt man am Teichrand Steine oder Kies an? => Diese Kapillarsperre verhindert, dass Wasser aus dem Teich gesaugt wird.
 
 ## Versuche
 ### Teichtiere keschern und bestimmen [[mat 3.5]]

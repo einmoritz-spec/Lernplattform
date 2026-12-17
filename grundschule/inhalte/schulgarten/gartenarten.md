@@ -82,24 +82,10 @@ Egal ob als Nutzgarten oder doch lieber als Ruheoase – rund 35 Millionen Mensc
 - Ohne eigene Fläche gehe kein Schulgarten. Es gibt Zentralschulgärten, geliehene Flächen und auch Beete bei den Kindern zu Hause. [[lkb 11–12]]
 - Im Wildnisbereich solle man aufräumen. Dort gilt „Tu nichts!“. [[lkb 12–13]]
 
-## Für Kinder
-Ein Schulgarten kann vieles sein: ein Ort zum **Erholen**, ein Ort zum **Lernen**, zum **Gärtnern** und **Ernten**, und ein **Lebensraum** für Tiere. Im Garten gibt es Bereiche, in denen wir **etwas tun** (gärtnern) und Bereiche, in denen wir **nichts tun** (Wildnis).
-
 ## Bilder
 ![Gartentypen: Schrebergarten, Gemeinschaftsgarten](schulgarten/fibel/gartentypen-1.webp)
 ![Gartentypen: Kräutergarten, Balkon- und Dachgarten, Bauerngarten](schulgarten/fibel/gartentypen-2.webp)
 ![Modell für einen Schulgarten: der Lerngarten der Pädagogischen Hochschule Karlsruhe](schulgarten/plan/lerngarten-karlsruhe.webp)
-
-## Aufgaben
-- ★ Wo gärtnern Kinder im Schulgarten? Nenne zwei Beispiele. => in eigenen Beeten, in Gemeinschaftsbeeten
-- ★ Wozu kann ein Schulgarten genutzt werden? Nenne zwei Möglichkeiten. => z. B. Erholung, Lernen, Ernte, Lebensraum für Tiere
-- ★★ Was bedeutet „Tu nichts!“ im Schulgarten? => Im Wildnisbereich darf alles wachsen, kein Tier wird verfolgt.
-- ★★ Welche Pflanzen kommen auf Gemeinschaftsbeete? => ausdauernde Pflanzen wie Frühblüher, Beerensträucher, Obstgehölze, mehrjährige Küchenkräuter, Erdbeeren
-- ★★ Nenne drei Schulbiotope. => z. B. Schulteich, Kräuterspirale, Insektenhotel, Wildwiese, Hecke, Totholzstapel
-- ★★ Was ist ein Ertragsgarten? => Garten, dessen Ernte in Schulküche oder Mensa verwendet oder verkauft wird
-- ★★★ Warum ist die Ernte im Arbeitsgarten nicht das Wichtigste? => Es geht vor allem um Wissen, Fähigkeiten, Einstellungen und Werte rund ums Gärtnern.
-- ★★★ Warum sollte man in Kinderbeeten nur einjährige Pflanzen oder Pflanzen mit schneller Ernte wählen? => Damit die Kinder noch in der Schulzeit ernten können und nicht enttäuscht werden.
-- ★★★ Was heißt „Wo ein Wille ist, ist auch ein Schulgarten“? => Fehlender Platz allein verhindert selten einen Schulgarten, es gibt Alternativen wie Zentralschulgärten oder geliehene Flächen.
 
 ## Unterrichtsideen
 - **Gartenspaziergang** im Ort: Gartenarten fotografieren und ordnen. [[ohne Beleg]]

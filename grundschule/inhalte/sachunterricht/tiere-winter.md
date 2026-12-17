@@ -75,25 +75,8 @@ Nicht alle Tiere halten Winterschlaf; „Winterruhe“ ist etwas anderes. Und ni
 ## Typische Fehler
 - Eichhörnchen halten keinen Winterschlaf (sondern Winterruhe). [[wrb 276]]
 - Winterruhe und Winterschlaf werden verwechselt. [[ohne Beleg]]
-## Für Kinder
-Der **Igel** hält **Winterschlaf**. Er rollt sich unter einem Laubhaufen zusammen und schläft bis zum Frühling.
-
-Das **Eichhörnchen** wacht zwischendurch auf und holt sich Nüsse aus seinem **Versteck**.
-
 ## Bilder
 ![Igel im Laub](sachunterricht/igel.svg)
-
-## Aufgaben
-- ★ Nenne zwei Tiere, die Winterschlaf halten. => Igel, Siebenschläfer, Fledermaus
-- ★ Was macht das Eichhörnchen im Winter? => Winterruhe; es frisst von seinen Vorräten
-- ★ Welche Vögel fliegen im Winter in den Süden? => Zugvögel, z. B. Storch, Schwalbe, Kranich
-- ★★ Ordne zu: Igel, Eichhörnchen, Frosch, Reh – Winterschlaf, Winterruhe, Winterstarre, winteraktiv => Igel–Winterschlaf, Eichhörnchen–Winterruhe, Frosch–Winterstarre, Reh–winteraktiv
-- ★★ Warum frisst sich der Igel im Herbst dick? => Er lebt im Winterschlaf von seinem Fett.
-- ★★ Wie hilft ein Laubhaufen im Garten den Tieren? => Er bietet frostgeschütztes Versteck.
-- ★★ Warum ist es gut für den Wald, dass Eichhörnchen nicht alle Verstecke wiederfinden? => Aus jeder nicht wiedergefundenen Nuss oder Eichel kann ein neuer Baum oder Strauch wachsen.
-- ★★ Wie heißt das Nest des Eichhörnchens? => Kobel
-- ★★★ Warum ist es gefährlich, einen Winterschläfer zu wecken? => Aufwachen kostet viel Energie, die Fettreserven reichen dann nicht.
-- ★★★ Erkläre den Unterschied zwischen wechselwarmen und gleichwarmen Tieren. => Wechselwarme nehmen die Umgebungstemperatur an, gleichwarme halten ihre Körpertemperatur.
 
 ## Versuche
 ### Experiment: Winterfell [[hdw 15]]

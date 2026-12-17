@@ -342,9 +342,6 @@ Wissenswert: Auch die Larven der Florfliege haben Blattläuse zum Fressen gern. 
 - Es gebe „gute“ und „böse“ Tiere. Das Buch nennt diese Einteilung einseitig. [[lkb 121]]
 - Ein Marienkäfer mit wenigen Punkten sei jünger als einer mit vielen. [[lkb 125]]
 
-## Für Kinder
-Im Garten leben viele Tiere. Manche fressen die Blattläuse von unseren Pflanzen, andere bestäuben die Blüten. Aber kein Tier ist „böse“: Ohne Blattläuse gäbe es keine Marienkäfer. Wir helfen den Tieren mit Laubhaufen, Totholz, Blumen und Nisthilfen. Wir benutzen **kein Gift**.
-
 ## Bilder
 ![Mehr Artenvielfalt im Garten](schulgarten/fibel/artenvielfalt-1.webp)
 ![Insektenhotel, Teich und Steinhaufen](schulgarten/fibel/artenvielfalt-2.webp)
@@ -376,37 +373,6 @@ Im Garten leben viele Tiere. Manche fressen die Blattläuse von unseren Pflanzen
 ![Uhrglastierchen](schulgarten/nuetzlinge/uhrglastierchen.webp)
 ![Schmelztierchen](schulgarten/nuetzlinge/schmelztierchen.webp)
 ![Bärtierchen](schulgarten/nuetzlinge/baertierchen.webp)
-
-## Aufgaben
-- ★ Wie nennt man Tiere, die dem Gärtner helfen? => Nützlinge
-- ★ Was fressen Marienkäfer und ihre Larven? => Blattläuse
-- ★★ Wie kannst du die Hügel von Maulwurf und Wühlmaus unterscheiden? => Wühlmäuse werfen längliche, flache Erdhügel auf, die Hügel von Maulwürfen sind hoch und rundlich.
-- ★★ Warum ist es sinnvoller, das Essen abzudecken, als eine Wespe zu verscheuchen? => Wespen steuern ihr Ziel fast ausschließlich über den Geruchssinn an. Wenn es durch wildes Herumwedeln zu Störungen der Geruchsfahne kommt, müssen sie wieder neu Witterung aufnehmen.
-- ★ Was fressen Florfliegenlarven (Blattlauslöwen)? => Blattläuse
-- ★ Wo wohnt der Ameisenlöwe? => in einem Sandtrichter im Boden
-- ★ Welche Schutzausrüstung braucht man beim Bohren einer Nisthilfe? => Schutzbrille und Schutzhandschuhe
-- ★★ Wozu hängt man mit Holzwolle gefüllte Blumentöpfe in Obstbäume? => Ohrwürmer ziehen ein und fressen Blattläuse und Kleininsekten.
-- ★★ Wie groß sind die Bohrlöcher in einer Wildbienen-Nisthilfe? => 2 bis 10 mm, verschieden groß für verschiedene Arten
-- ★★ Warum dürfen die Bohrlöcher das Holz nicht durchstoßen? => Die Gänge sollen hinten geschlossen sein, damit die Wildbienen darin nisten können.
-- ★★ Warum hängt man eine Nisthilfe wackelfrei und sonnig auf? => Sie darf nicht wackeln; Wildbienen brauchen einen sonnigen Standort.
-- ★★ Wie fängt man Laufkäfer, die auf dem Boden leben? => mit einer Barberfalle
-- ★★ Wie fängt man Insekten, die auf Sträuchern sitzen? => mit Klopfschirm oder Wanne
-- ★★ Wie kann man nachtaktive Insekten beobachten? => mit Lichtfalle, Taschenlampe oder weißem Tuch und starker Lampe
-- ★★ Warum ist die Einteilung in Nützlinge und Schädlinge einseitig? => Ohne Blattläuse gäbe es keine Marienkäfer und ohne Raupen keine Meisen.
-- ★★ Warum sind Ameisen nicht einfach Nützlinge? => Sie beschützen Blattlauskolonien als ihre „Nutztiere“.
-- ★★ Was sind Neozoen? => Tiere, die erst durch den Menschen bei uns eingeführt oder eingeschleppt wurden
-- ★ Womit erkennst du einen Regenwurm im Kompost? => mit bloßem Auge
-- ★★ Womit erkennst du Rädertierchen und Bärtierchen? => nur mit dem Mikroskop
-- ★★ Wovon leben Springschwänze, Modermilben und Fadenwürmer? => Sie weiden Bakterien und Pilze im Boden ab.
-- ★★ Was fressen Asseln, Dungwürmer und Engerlinge? => pflanzlichen Abfall
-- ★★ Nenne zwei räuberische Tiere im Kompost. => z. B. Erdläufer, Steinläufer, Raubmilbe, Weberknecht, Spinne
-- ★★ Nenne ein Neozoon im Garten. => z. B. Kirschessigfliege, Asiatischer Marienkäfer, Büffelzikade, Kartoffelkäfer
-- ★★★ Warum schadet Gift auch den Nützlingen? => Es trifft auch Räuber und Bestäuber, reichert sich in der Nahrungskette an und stört Bodenpilze und Destruenten.
-- ★★★ Was ist ein Lebensraum aus zweiter Hand? => ein Biotop im Garten als Ersatz für natürliche Lebensräume, die der Mensch zerstört hat
-- ★★★ Warum bleiben Tiere aus, obwohl ein Nistkasten hängt? => Es fehlt eine Komponente, z. B. Nahrung oder Rückzugsort im Umfeld.
-- ★★★ Warum ist ein Amphibienteich auf einem Schulgelände an stark befahrenen Straßen keine gute Idee? => Wandernde Arten wie Erdkröte oder Grasfrosch müssten die Straßen queren; das Umfeld muss passen.
-- ★★★ Warum muss man vor der Arbeit mit Honigbienen nach Allergien fragen? => Ein Stich ist möglich; allergische Kinder dürfen nicht unmittelbar mit den Bienen arbeiten.
-- ★★★ Erkläre, wie man mit Fangen, Markieren und Wiederfangen etwas über die Zahl der Tiere erfährt. => Das Verhältnis von markierten zu unmarkierten Tieren verrät etwas über die Populationsgröße.
 
 ## Versuche
 ### Wer lebt an der Stockrose? [[mat 3.3]]

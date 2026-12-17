@@ -67,24 +67,9 @@ Mit dem Stromkreis werden Werkstücke lebendig (Lehrplan 2010): Beleuchtung in e
 - Schalter falsch einbauen, sodass er den Kreis gar nicht unterbricht. [[ohne Beleg]]
 - LED falsch herum anschließen. [[ohne Beleg]]
 
-## Für Kinder
-Strom braucht einen **Kreis**: Von der Batterie durch das Kabel zur Lampe und wieder zurück. Ist der Kreis irgendwo offen, bleibt die Lampe dunkel. Mit einem **Schalter** öffnest und schließt du den Kreis. **Niemals** an der Steckdose ausprobieren!
-
 ## Bilder
 ![Schaltzeichen](werken/schaltzeichen.svg)
 ![Reihen- und Parallelschaltung](werken/reihe-parallel.svg)
-
-## Aufgaben
-- ★ Was braucht ein einfacher Stromkreis? => Batterie, Leitungen, Verbraucher (z. B. Lampe), evtl. Schalter
-- ★ Leitet eine Büroklammer den Strom? => ja (Metall)
-- ★ Warum darf man nicht an der Steckdose experimentieren? => Lebensgefahr durch hohe Spannung
-- ★★ Warum haben Kabel und Werkzeuge Kunststoffhüllen? => Kunststoff leitet den elektrischen Strom nicht.
-- ★★ Wie sieht das Schaltzeichen der Glühlampe aus? => Kreis mit Kreuz
-- ★★ Sortiere: Holz, Alufolie, Gummi, Münze, Glas. => Leiter: Alufolie, Münze; Nichtleiter: Holz, Gummi, Glas
-- ★★ Warum besteht ein Kabel aus Kupfer und Kunststoff? => Kupfer leitet den Strom, Kunststoff isoliert und schützt.
-- ★★★ In einer Reihenschaltung geht eine Lampe kaputt. Was passiert? => Alle Lampen gehen aus, weil der Kreis unterbrochen ist.
-- ★★★ Warum sind die Lampen im Haus parallel geschaltet? => Damit jede einzeln leuchtet und weiterleuchtet, wenn eine kaputt ist.
-- ★★★ Die Lampe leuchtet nicht. Nenne vier Dinge, die du prüfst. => Batterie, Kontakte, Lampe, Schalter, Kabel, Polung der LED
 
 ## Versuche
 ### Reihe oder parallel?

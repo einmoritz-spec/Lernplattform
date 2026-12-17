@@ -29,22 +29,8 @@ Kompass, Lautsprecher, Kühlschrank, Türschließer, Schrottplatz-Kran, Magnetsc
 - „Magnete ziehen alle Metalle an.“
 - „Magnetkraft wirkt nur bei Berührung.“
 
-## Für Kinder
-Ein **Magnet** zieht Dinge aus **Eisen** an, zum Beispiel Büroklammern und Nägel. Eine Münze aus Kupfer bleibt liegen.
-
-Jeder Magnet hat zwei **Pole**. Gleiche Pole **stoßen sich ab**, verschiedene **ziehen sich an**.
-
 ## Bilder
 ![Hufeisenmagnet](sachunterricht/magnet.svg)
-
-## Aufgaben
-- ★ Was zieht der Magnet an? Büroklammer, Radiergummi, Nagel, Holzstift, Schlüssel (Eisen) => Büroklammer, Nagel, Schlüssel
-- ★ Sortiere Gegenstände in magnetisch und nicht magnetisch. => Forscherbogen
-- ★★ Halte zwei Magnete aneinander. Wann ziehen sie sich an, wann stoßen sie sich ab? => ungleiche Pole ziehen an, gleiche stoßen ab
-- ★★ Wirkt der Magnet durch ein Blatt Papier? Durch ein Buch? => durch Papier ja, durch ein dickes Buch kaum
-- ★★ Wie viele Büroklammern kann dein Magnet als Kette halten? => individuell
-- ★★★ Baue einen Kompass mit einer magnetisierten Nadel, Korken und Wasserschale. => Die Nadel zeigt nach Norden.
-- ★★★ Hol Büroklammern aus einem Wasserglas, ohne nass zu werden. => Magnet außen am Glas entlangführen
 
 ## Versuche
 ### Magnet-Angelspiel

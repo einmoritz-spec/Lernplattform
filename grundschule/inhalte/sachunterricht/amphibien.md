@@ -116,17 +116,6 @@ Frühjahr: Wanderung und Laichen. Sommer: Erwachsene verlassen die Gewässer (Te
 - „Ich nehme Laich oder Kaulquappen mit nach Hause.“ – Amphibien sind geschützt; Laich bleibt im Gewässer.
 - „Der Feuersalamander lebt im Wasser.“ – Er lebt an Land; nur die Larven kommen ins Wasser.
 
-## Für Kinder
-**Frösche, Kröten, Unken, Molche** und **Salamander** gehören zu den **Amphibien**. Im Frühling gehen sie zum **Teich** und legen dort **Laich** ab.
-
-So wird aus dem Ei ein Frosch: **Laich** → **Kaulquappe** mit Kiemen und Schwanz → Hinterbeine → Vorderbeine → **Frosch** mit Lunge.
-
-Die **Erdkröte** legt lange **Laichschnüre**, der **Grasfrosch** legt **Laichballen**. **Molche** legen jedes Ei einzeln in ein Wasserpflanzenblatt. Der **Feuersalamander** ist schwarz-gelb: Das ist eine Warnung, denn seine Haut ist giftig. Fass Amphibien nicht an!
-
-Im Frühling wandern viele **Kröten** zum Teich und überqueren Straßen. Dafür gibt es **Krötenzäune**.
-
-Die **Ringelnatter** ist keine Amphibie, sondern ein Reptil. Sie ist harmlos.
-
 ## Bilder
 ![Grasfrosch](sachunterricht/tpw/amphibien/grasfrosch.webp)
 ![Erdkröte](sachunterricht/tpw/amphibien/erdkroete.webp)
@@ -148,22 +137,6 @@ Die **Ringelnatter** ist keine Amphibie, sondern ein Reptil. Sie ist harmlos.
 ![Ringelnatter](sachunterricht/tpw/amphibien/ringelnatter.webp)
 ![Europäische Sumpfschildkröte](sachunterricht/tpw/amphibien/europaeische-sumpfschildkroete.webp)
 ![Grünfrösche beim Froschkonzert](sachunterricht/gewaesser-tpw/gewaesser-erkunden/gruenfroesche-froschkonzert.webp)
-
-## Aufgaben
-- ★ Richtig oder falsch: Kaulquappen sind Fische. => Falsch. Sie sind Larven von Fröschen und Kröten.
-- ★ Ordne: Frosch, Laich, Kaulquappe mit Hinterbeinen, Kaulquappe. => Laich, Kaulquappe, Kaulquappe mit Hinterbeinen (dann Vorderbeinen), Frosch
-- ★ Womit atmet die Kaulquappe, womit der Frosch? => Kaulquappe mit Kiemen, Frosch mit Lunge.
-- ★ Richtig oder falsch: Alle heimischen Amphibien sind geschützt. => Richtig.
-- ★ Wie sieht der Laich der Erdkröte aus? => Meterlange Schnüre, an Wasserpflanzen festgeheftet.
-- ★★ Wie sieht der Laich des Grasfroschs aus? => Als Ballen (bis zu 4000 Eier).
-- ★★ Wie legen Molche ihre Eier ab? => Einzeln, in Unterwasserpflanzen eingewickelt.
-- ★★ Woran erkennst du den Feuersalamander und warum ist das wichtig? => Schwarz mit gelben Flecken (Warntracht); seine Haut ist giftig, deshalb nicht anfassen.
-- ★★ Warum werden an Straßen im Frühling Krötenzäune gebaut? => Kröten wandern zum Laichgewässer und würden überfahren.
-- ★★ Welcher Frosch hat Haftscheiben und klettert? => Laubfrosch.
-- ★★ Wer ist keine Amphibie: Teichmolch, Ringelnatter, Erdkröte? => Die Ringelnatter (Reptil).
-- ★★★ Der Laubfrosch ruft am lautesten. Warum können Männchen so laut rufen? => Sie haben eine große Schallblase an der Kehle (Rufen, um Weibchen anzulocken).
-- ★★★ Warum sind Tümpel wichtig für seltene Amphibien, obwohl sie austrocknen? => Weil dort keine Fische leben können und die Amphibien dort laichen; z. B. Gelbbauchunke in Fahrspuren.
-- ★★★ Vergleiche Frosch, Kröte und Molch: zwei Unterschiede. => z. B. Kröte warzige Haut; Frosch: Haftscheiben (Laubfrosch)/Kaulquappen schlüpfen aus Ballen; Molch: Schwanz und einzelne Eier im Pflanzenblatt.
 
 ## Versuche
 ### Laichkreislauf-Station

@@ -140,9 +140,6 @@ Hände und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern
 - Apfelringe nicht richtig durchtrocknen (weich und „labberig“): Pilze und Bakterien haben leichtes Spiel.
 - Gemüse ungewaschen essen. [[ohne Beleg]]
 
-## Für Kinder
-Beim **Ernten** nehmen wir Eimer und saubere Schüsseln mit. **Radieschen** ziehen wir aus der Erde, **Salat** schneiden wir über der Erde ab. **Zucchini** ernten wir früh, wenn sie klein sind. **Kartoffeln** lagern wir **dunkel**, sonst werden sie grün und giftig. Aus Äpfeln machen wir **Apfelringe** und **Apfelkompott**.
-
 ## Bilder
 ![Frisch geerntete Radieschen](schulgarten/buch/radieschen-ernte-lkb48.webp)
 ![Scharfe Paprika und Lavendel trocknen](schulgarten/buch/paprika-lavendel-trocknen-lkb49.webp)
@@ -150,34 +147,6 @@ Beim **Ernten** nehmen wir Eimer und saubere Schüsseln mit. **Radieschen** zieh
 ![Himbeer-Minze-Joghurt, Kräuter und essbare Blüten](schulgarten/verwerten/goethe-joghurt-essbare-blueten.webp)
 ![Getrocknete Teekräuter](schulgarten/verwerten/teekraeuter-getrocknet.webp)
 ![Pizza mit frisch geernteter Zucchini](schulgarten/verwerten/pizza-zucchini.webp)
-
-## Aufgaben
-- ★ Was nimmst du mit in den Garten, wenn du ernten willst? => Eimer, Körbe, Schüsseln oder Tüten, Schere oder Messer
-- ★ Wie lagerst du Kartoffeln? => dunkel
-- ★ Was machst du mit dem Abfall bei der Ernte? => Er kommt auf den Kompost.
-- ★ Wann erntest du Gemüse am besten? => direkt vor dem Essen oder Zubereiten
-- ★★ Warum lagert man Kartoffeln dunkel? => Im Licht werden sie grün und durch Solanin giftig.
-- ★★ Wie erntest du Salat? => mit scharfem Messer oder Schere über der Erde abschneiden, damit wenig Erde anhaftet
-- ★★ Was passiert, wenn man Radieschen zu lange im Beet lässt? => Sie werden pelzig und platzen.
-- ★★ Wann sind Zucchini am besten? => etwa einen Tag nach der Blüte, wenn sie noch klein sind
-- ★★ Warum erntet man Zucchini und Gurken regelmäßig? => Die Pflanze bildet dann neue Blüten und weitere Früchte.
-- ★★ Welche Gemüse bleiben im Winter im Beet? => Feldsalat, Pastinaken, Lauch, Rosenkohl
-- ★★ Welche Gemüse müssen vor dem ersten Frost geerntet werden? => Kürbisse, Karotten, Sellerie, Rote Bete
-- ★★ Wo und wie überwintert Wurzelgemüse? => in Eimern mit feuchtem Sand an einem kühlen, frostfreien Ort, z. B. im ungeheizten Keller
-- ★★ Wie lange sind Apfelringe haltbar, wenn sie trocken gelagert werden? => mindestens ein Jahr
-- ★★★ Warum wäscht man Wurzelgemüse nicht, wenn man es lagern will? => Durch Verletzungen der Oberfläche kann es faulen.
-- ★★★ Warum liest man in Vorräten faulige Stücke sofort heraus? => Sonst stecken sie anderes Gemüse an.
-- ★★★ Warum sollen Apfelringe fest und kross sein? => Nur bei einem Wassergehalt deutlich unter 50 % können Pilze und Bakterien nichts anrichten.
-- ★★★ Aus 1 kg Äpfeln wird Kompott mit 100 g Zucker. Wie viel Zucker braucht man für 3 kg? => 300 g
-- ★★★ Für 20 Brötchen braucht man 375 ml Wasser. Wie viel für 40 Brötchen? => 750 ml
-- ★★★ Warum ist die Verwendung saisonaler Produkte ein Thema der nachhaltigen Entwicklung? => Man isst, was bei uns gerade wächst, und kann Vorräte aus eigener Ernte anlegen. [[ohne Beleg]]
-- ★ Wie trocknet man Teekräuter? => zu Sträußen gebunden kopfüber an einem luftigen Ort aufhängen
-- ★★ Warum müssen die Kräuter im Essig oder Öl ganz bedeckt sein? => Unbedeckte Pflanzenteile schimmeln.
-- ★★ Wie lange steht Kräuteröl oder Kräuteressig auf der Fensterbank? => etwa zwei bis drei Wochen
-- ★★ Wie bewahrt man Kräuteröl auf? => kühl und dunkel in lichtdichten Flaschen
-- ★★ Wie warm darf der Backofen zum Trocknen von Teekräutern höchstens sein? => 30 °C, sonst verflüchtigen sich die Inhaltsstoffe
-- ★★★ Warum darf man Apfelsaft nur in Maßen trinken? => Er wirkt abführend.
-- ★★★ Wie lagert man getrocknete Teekräuter, damit das Aroma lange bleibt? => in lichtdichten, gut verschlossenen Schraubgläsern oder Dosen
 
 ## Versuche
 ### Vitamin-C-Gehalt verändern [[mat 5.4]]

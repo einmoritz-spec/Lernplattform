@@ -56,24 +56,9 @@ Wachstum lässt sich **messen** (cm pro Woche), **zeichnen** und **fotografieren
 - „Pflanzen fressen Erde.“ (Die Erde liefert Wasser und Mineralstoffe, die Nahrung bildet die Pflanze selbst.)
 - Beim Versuch werden mehrere Bedingungen gleichzeitig verändert.
 
-## Für Kinder
-Eine Pflanze hat **Wurzeln** in der Erde, einen **Stängel**, grüne **Blätter** und oft eine bunte **Blüte**.
-
-Ein Samen braucht **Wasser** und **Wärme**, damit er keimt. Danach braucht die kleine Pflanze **Licht**.
-
 ## Bilder
 ![Keimling](sachunterricht/keimling.svg)
 ![Teile einer Pflanze](sachunterricht/pflanze-teile.svg)
-
-## Aufgaben
-- ★ Benenne die Teile einer Pflanze. => Wurzel, Stängel, Blatt, Blüte
-- ★ Was braucht ein Samen zum Keimen? => Wasser, Wärme, Luft
-- ★ Säe Kresse und beobachte sie eine Woche lang. Male jeden Tag ein Bild. => Wachstumsprotokoll
-- ★★ Wozu braucht die Pflanze die Wurzel? => Halt, Wasser und Nährstoffe aufnehmen
-- ★★ Plane einen Versuch: Keimt Kresse ohne Wasser? => zwei Schalen, nur eine wird gegossen
-- ★★ Warum werden Pflanzen im Dunkeln gelb und lang? => Ihnen fehlt Licht für die Fotosynthese; sie wachsen zum Licht.
-- ★★★ Lege eine Bohne zwischen nasses Küchenpapier und ein Glas. Beschreibe, was zuerst wächst. => zuerst die Wurzel, dann der Spross
-- ★★★ Drehe eine wachsende Pflanze auf die Seite. Was passiert nach einigen Tagen? => Der Spross wächst wieder nach oben, die Wurzel nach unten.
 
 ## Versuche
 ### Keimprobe [[lkb 33]]

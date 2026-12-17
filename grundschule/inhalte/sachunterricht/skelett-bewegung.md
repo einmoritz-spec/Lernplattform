@@ -35,23 +35,8 @@ Regelmäßige Bewegung (mindestens 1 Stunde am Tag), **Aufwärmen** und **Dehnen
 - Muskeln würden „drücken“ – sie können nur ziehen.
 - Gelenke werden mit Knochen verwechselt.
 
-## Für Kinder
-Dein **Skelett** besteht aus über **200 Knochen**. Es hält dich aufrecht und schützt dein Gehirn und dein Herz.
-
-**Muskeln** bewegen die Knochen. Fühl mal deinen Oberarm, wenn du den Arm beugst!
-
 ## Bilder
 ![Skelett mit Gelenken](sachunterricht/skelett.svg)
-
-## Aufgaben
-- ★ Welche Knochen schützen das Gehirn, welche das Herz? => Schädel; Rippen (Brustkorb)
-- ★ Ertaste an deinem Körper fünf Knochen. => z. B. Schlüsselbein, Rippen, Kniescheibe, Schienbein, Schädel
-- ★ Nenne drei Gelenke. => Knie, Ellenbogen, Schulter
-- ★★ Wie viele Knochen hat ein Erwachsener ungefähr? => etwa 206
-- ★★ Welche Gelenke funktionieren wie eine Tür, welche wie eine Kugel? => Knie, Ellenbogen; Schulter, Hüfte
-- ★★ Fühle Bizeps und Trizeps beim Beugen und Strecken. Was merkst du? => Beim Beugen wird der Bizeps dick, beim Strecken der Trizeps.
-- ★★★ Warum ist die Wirbelsäule nicht gerade? => Die S-Form federt Stöße ab.
-- ★★★ Plane eine Bewegungspause für die Klasse. => individuell
 
 ## Versuche
 ### Muskelmodell
