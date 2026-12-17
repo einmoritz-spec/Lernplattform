@@ -79,8 +79,8 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 - **±1-Fehler bei Nachbaraufgaben:** Aufgabenbeziehungen werden erkannt und genutzt, jedoch wird die Erhöhung/Verringerung des einen Summanden am Ende in falscher Richtung verrechnet. Förderung: Nachbaraufgaben mit Plättchen im Zwanzigerfeld darstellen, vergleichen und die Veränderungen beschreiben. [[pkagah 2]]
 
 ### Weitere
-- Bei Minusaufgaben wird die größere Zahl von der kleineren abgezogen. [[ohne Beleg]]
-- Das Gleichheitszeichen wird als „ergibt“ verstanden, nicht als „ist gleich viel wie“ (3 + 4 = ☐ + 5 wird mit 7 gelöst). [[ohne Beleg]] Bei der Arbeit mit Kombigleichungen an der Balkenwaage nehmen Kinder das Gleichheitszeichen dagegen nicht als Algorithmus – als bloße Aufforderung zum Rechnen – wahr, sondern richten ihren Blick auf die Zahl- und Aufgabenbeziehungen. [[gsm-2022-2 12]]
+- Das Gleichheitszeichen wird als Handlungszeichen („ergibt“) verstanden, nicht als Beziehungszeichen: Bei „25 + 4 = __ + 25“ trugen die meisten Zweit- und Drittklässler 29 ein. [[gm-78 8]]
+- Bei der Arbeit mit Kombigleichungen an der Balkenwaage nehmen Kinder das Gleichheitszeichen dagegen nicht als Algorithmus – als bloße Aufforderung zum Rechnen – wahr, sondern richten ihren Blick auf die Zahl- und Aufgabenbeziehungen. [[gsm-2022-2 12]]
 
 ## Bilder
 ![8 + 5 am Zwanzigerfeld](mathe/zwanzigerfeld.svg)
@@ -105,24 +105,13 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 - **Gleich hohe Türme** (Kl. 1): Terme und Gleichungen mit gleich hohen Steckwürfeltürmen: Mit einer Kartenabfrage sammeln Kinder Terme mit gleichem Wert und ordnen sie. [[gm-78 12–15]]
 - **Das Kartenspiel „Mathetornado“** (Kl. 2): Kartenspiel für flexibles Kopfrechnen bis 20: Eine Gleichung wird durch Austauschen einzelner Karten immer wieder verändert. Mit Spielregeln, Sonderfällen und Differenzierung. [[gm-71 18–19]]
 
-### Weitere Ideen
-- **Rechenkonferenz:** Drei Kinder erklären, wie sie 7 + 8 gerechnet haben – verdoppeln, über die 10, mit der 5. [[ohne Beleg]] [Ablauf, Rollen und Druckvorlagen](#/gestalten/klassenleben/kooperativ/mathekonferenz).
-- **Rechenschiffe:** Kinder malen Aufgaben als Rechenschiff, das Ergebnis steht auf der Fahne. [[ohne Beleg]]
-- **Tägliches Kopfrechnen:** Jeden Morgen 3 Blitzaufgaben, Fortschritte im Kopfrechenheft eintragen. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Kombigleichungen an der Waage** (kooperativ, ab Kl. 1): An der Tafel hängen 5 + 4 und 5 + 5 an einer Balkenwaage im Gleichgewicht – „Das ist so aber nicht richtig“. Die Kinder verändern die Terme, bis beide Seiten gleich sind. Im Spiel legen zwei bis vier Kinder ihre Ziffernkarten (1–9) offen reihum auf eine der beiden Waagschalen und entscheiden, ob addiert oder subtrahiert wird – Ziel: die Waage im Gleichgewicht halten. Am Ende dürfen zwei Karten getauscht werden. Hilfe: kleine Waagen und Steckwürfel. [[gsm-2022-2 12–13]]
 - **Mit Ziffernkarten zocken** (kooperativ, Zahlenraum bis 30): Ein Kind schlägt eine Zielzahl zwischen 10 und 30 vor und wettet, dass die Summe seiner verdeckt gezogenen Ziffernkarten am nächsten daran liegt, ohne sie zu überschreiten; die anderen halten mit eigenen Karten dagegen. Lerntandems diskutieren, ob 2, 3, 4 oder 5 Karten am besten sind; Rechnen auch gestützt am 30er-Streifen oder 100er-Feld. [[gsm-2025-5 12]]
-- **Würfel-Plus:** Zwei Würfel, Summe nennen; Variante mit 3 Würfeln oder Würfel mit Zahlen bis 10. [[ohne Beleg]]
-- **Wettlauf zur 20:** Auf dem Zahlenstrahl wird vorwärts gegangen; wer genau auf der 20 landet, gewinnt. [[ohne Beleg]]
-- **Rechen-Memory:** Aufgabe und Ergebnis als Paare, auch Aufgabe und Zwanzigerfeld. [[ohne Beleg]]
-- **Tauschaufgaben-Domino:** Aufgabe und Tauschaufgabe zusammenlegen. [[ohne Beleg]]
 
 ## Differenzierung
 - **Beobachten:** Inwiefern ist das Kind in der Lage, Ableitungsstrategien zur Berechnung schwieriger Aufgaben zu nutzen, die benutzten Strategien zu benennen und mit geeignetem Material Beziehungen zwischen Aufgaben zu zeigen? [[pkarsv 39]]
 - **Fördern:** Nachbaraufgaben mit Hilfe von Plättchen im Zwanzigerfeld darstellen, vergleichen und die Veränderungen beschreiben. [[pkagah 2]]
-- **Hilfen:** Zwanzigerfeld, Rechenschiffchen und Fünferstreifen bereithalten; Aufgaben im Zehnerraum zuerst sichern. [[ohne Beleg]]
-- **Fordern:** Aufgaben mit drei Summanden, Aufgabenfamilien (3 + 5 = 8, 5 + 3, 8 − 3, 8 − 5), Zahlenmauern mit Lücken. [[ohne Beleg]]
 
 ## Wortschatz
 - plus, addieren: dazutun

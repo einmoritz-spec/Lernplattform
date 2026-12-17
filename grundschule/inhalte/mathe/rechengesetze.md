@@ -46,7 +46,6 @@ Beim Ausnutzen von Zusammenhängen entfalten die Rechengesetze ihre volle Kraft,
 Kinder verstehen das Gleichheitszeichen meist **operational** als „ergibt“: Links steht eine Aufgabe, rechts das Ergebnis. Für das Rechnen ist das nicht falsch, aber unvollständig. Die **relationale** Sichtweise fasst es als Beziehung auf – beide Seiten sind gleich viel, wie bei einer Waage im Gleichgewicht. Sie führt zur Algebra und macht das Gleichheitszeichen zum Mitglied einer Zeichenfamilie mit <, ≤, ≥, > und ≠. Bloße Gewöhnung an Aufgaben wie „__ = 3 + 4“ reicht nicht; hilfreich sind Lerngelegenheiten, in denen Kinder richtige und falsche Term-Vergleiche beschreiben, bewerten und begründen oder verschiedene Rechenketten mit gleichem Ergebnis finden (Kombigleichungen wie 2 · 6 = 4 · 3). Die operationale Vorstellung hält sich oft bis in die Sekundarstufe und darüber hinaus. [[gm-78 8–9]]
 
 ### Klammern und Rechenreihenfolge
-Was in **Klammern** steht, wird zuerst gerechnet. **Punkt vor Strich** bedeutet: Mal und Geteilt werden vor Plus und Minus gerechnet: 3 + 4 · 5 = 23, aber (3 + 4) · 5 = 35. Der Rechenbaum und farbige Markierungen helfen, die Reihenfolge zu sehen. Typisches Missverständnis: Kinder rechnen strikt von links nach rechts. [[ohne Beleg]]
 
 > Am Punktefeld sieht man das Verteilungsgesetz: Ein Rechteck lässt sich in zwei Rechtecke zerschneiden – 7 · 6 sind 5 Sechser und 2 Sechser.
 
@@ -56,9 +55,7 @@ Was in **Klammern** steht, wird zuerst gerechnet. **Punkt vor Strich** bedeutet:
 
 ### Weitere
 - Tauschen bei Minus: 3 − 8 = 8 − 3. Es kommt häufig vor, dass Kinder das Kommutativgesetz der Addition auf die Subtraktion übertragen; sie müssen inhaltlich verstehen, warum das Vertauschen bei der Subtraktion (7 − 5 ist nicht das gleiche wie 5 − 7) „nicht geht“, und es nicht einfach auswendig lernen. [[pkepkov 1]]
-- Punkt vor Strich wird missachtet (3 + 4 · 5 = 35). [[ohne Beleg]]
 - **„Verkehrt herum“:** Aufgaben wie „__ = 3 + 4“ halten viele Kinder für verkehrt herum oder unlösbar; 3 + 2 = 2 + 3 wird nicht akzeptiert und in 3 + 2 = 5 und 2 + 3 = 5 umgeschrieben, 3 = 3 ohne Rechenzeichen ebenfalls nicht. Bei 25 + 4 = __ + 25 tragen die meisten Zweit- und Drittklässler 29 ein, manche schreiben noch „= 54“ dahinter. [[gm-78 8–9]]
-- Beim Verteilen wird ein Teil vergessen: 7 · 16 = 70 + 6. [[ohne Beleg]]
 
 ## Bilder
 ![Tauschaufgabe am Punktefeld](mathe/rechengesetze.svg)
@@ -75,21 +72,8 @@ Was in **Klammern** steht, wird zuerst gerechnet. **Punkt vor Strich** bedeutet:
 - Beziehungen zwischen Rechenoperationen (materialgestützt) veranschaulichen, z. B. wiederholte Addition und Multiplikation 3 + 3 + 3 + 3 + 3 = 15 und 5 · 3 = 15 oder Umkehroperation 15 : 3 = 5, denn 5 · 3 = 15.
 - Übungsformate (Rechendreiecke, Zahlenmauern, Mal-Plus-Häuser etc.) einsetzen und zum Entdecken von Mustern und Strukturen nutzen – gemeinsam darüber sprechen.
 
-### Weitere Ideen
-- **Klammer-Rätsel:** Wie viele verschiedene Ergebnisse kann man mit Klammern bei 2 + 3 · 4 − 1 erreichen? [[ohne Beleg]]
-- **Punktefelder zerschneiden:** 6 · 8 zerlegen in 5 · 8 + 1 · 8 – Felder ausschneiden und neu legen. [[ohne Beleg]]
-- **Rechenbaum zeichnen:** Aufgaben mit Klammern als Baum darstellen. [[ohne Beleg]]
-- **Rechenregeln-Plakat:** Eigene Beispiele für Tausch- und Verteilungsgesetz mit Bildern. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Vorteil oder nicht?** Aufgabenkarten ziehen, Rechenvorteil nennen und anwenden. [[ohne Beleg]]
-- **Klammer-Memory:** Aufgaben mit Klammern und ohne – gleiche Ergebnisse zuordnen. [[ohne Beleg]]
-- **Würfelaufgaben mit Klammern:** Würfelergebnisse in die Aufgabe (a + b) · c einsetzen. [[ohne Beleg]]
-
 ## Differenzierung
 - **Beobachten:** Inwiefern ist das Kind in der Lage, Beziehungen zwischen Aufgaben zu erkennen, Forschermittel einzusetzen, um Beziehungen zu veranschaulichen, und Zusammenhänge zwischen Aufgaben zum flexiblen Rechnen (7 + 6 ist 1 mehr als 6 + 6) einzusetzen? [[pkarsv 29]]
-- **Hilfen:** Punktefelder und Material zum Erkunden; Beispiele mit kleinen Zahlen. [[ohne Beleg]]
-- **Fordern:** Rechenvorteile bei großen Zahlen (25 · 48), Klammeraufgaben mit mehreren Klammern, Begründungen mit Punktefeldern. [[ohne Beleg]]
 
 ## Wortschatz
 - Tauschaufgabe: Aufgabe mit vertauschten Zahlen (Kommutativgesetz)

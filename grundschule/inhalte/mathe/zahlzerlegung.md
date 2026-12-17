@@ -54,7 +54,6 @@ Das Kind ist in der Lage, …
 Das Teil-Ganzes-Verständnis entwickeln und Sicherheit im Umgang mit Mengen als Zahlzusammensetzung gewinnen. Materialgestützt entdecken, dass Zahlen auf vielfältige Weise aus anderen Zahlen zusammengesetzt sind und die Vielfalt der Zahlzerlegungen begreifen. Ausgehend vom unsystematischen Vorgehen eine Systematik in die Vielfalt der Zahlzerlegungen bringen und das Prinzip der gegensinnigen Veränderung erkennen und nutzen. [[pkazz 1]]
 
 ### Verdoppeln und Halbieren
-Verdoppeln und Halbieren sind besondere Zerlegungen in zwei gleiche Teile; nur gerade Zahlen lassen sich in zwei gleiche (ganze) Teile zerlegen. [[ohne Beleg]]
 
 > Systematisch vorgehen lohnt sich: 0 + 7, 1 + 6, 2 + 5 … So findet man alle Zerlegungen und sieht ein Muster.
 
@@ -64,9 +63,6 @@ Verdoppeln und Halbieren sind besondere Zerlegungen in zwei gleiche Teile; nur g
 - Schwierigkeiten bei Zerlegungen der 5/10/15 (Teil-Ganzes-Verständnis noch nicht gesichert). [[pkazzh 4]]
 - Zerlegungen mit der Zahl 0 als eine Teilmenge werden nicht berücksichtigt bzw. es bestehen Schwierigkeiten, wenn eine Teilmenge 0 ist und die zweite Teilmenge bestimmt werden soll. [[pkazzh 4]]
 - Lange Bearbeitungszeit, zusätzliche Notizen wie Plättchen über der Abdeckung eingezeichnet, Teilmengen werden zählend bestimmt – Strukturen des Zwanzigerfeldes werden nicht zur Anzahlbestimmung genutzt. [[pkazzh 5]]
-
-### Weitere
-- Tauschaufgaben werden nicht als zusammengehörig erkannt. [[ohne Beleg]]
 
 ## Bilder
 ![Zahlenhaus zur 7](mathe/zerlegung.svg)
@@ -97,28 +93,17 @@ Verdoppeln und Halbieren sind besondere Zerlegungen in zwei gleiche Teile; nur g
 - **Eigentlich ist es das Gleiche** (Kl. 1): Zusammenhänge zwischen Zerlegungen und Minusaufgaben herausarbeiten; Zerlegungen auf Streifen festhalten. [[gm-86 12–15]]
 - **Zerlegungen in Musterbüchern** (Kl. 1): Gerasterte Quadrate zweifarbig färben: Muster und Symmetrien, dazu Zahlzerlegungen als Zahlenkolonnen – und umgekehrt. [[gm-89 15–17]]
 
-### Weitere Ideen
-- **Schüttelbox:** Plättchen in einer Schachtel mit Trennwand schütteln; die Ergebnisse werden in einer Strichliste gesammelt. Welche Zerlegung kommt am häufigsten? [[ohne Beleg]]
-- **Zahlenhaus-Straße:** Für jede Zahl von 2 bis 10 ein Haus an die Wand; Kinder ergänzen fehlende Stockwerke. [[ohne Beleg]]
-- **Doppelt sehen:** Mit Spiegel und Plättchen verdoppeln. [[ohne Beleg]]
-- **Handspiel:** Die Hände zeigen 10 Finger; die Hand hinter dem Rücken zeigt, wie viele fehlen. [[ohne Beleg]]
-- **Zahlenrätsel:** „Ich habe 9 Murmeln, 4 in der linken Hand. Wie viele in der rechten?“ [[ohne Beleg]]
-
 ### Aus dem Schüler-Rechen-Set (Betzold) [[brs 8, 17]]
 - **Bonbons teilen:** 10 Wendeplättchen sind 10 Bonbons – „Wie kannst du die 10 Bonbons auf uns aufteilen?“ Die eine Menge wird umgedreht; dazu sprechen: „10 Bonbons sind das Ganze. 6 und 4 Bonbons sind die Teile.“ bzw. „Ich zerlege 10 Bonbons in 6 und 4 Bonbons.“ Danach andere Anzahlen. [[brs 8]]
 - **Schüttelbox:** 10 Kugeln in die Box, schütteln, beschreiben: „Es sind 10 Kugeln, 7 und 3.“ Steigerung: andere Anzahlen, mit Abdeckung (ein Teil ist verdeckt und wird erschlossen), mit zweitem Einleger in drei Teile zerlegen. [[brs 17]]
 
 ## Spiele und Methoden
 - **Auf die Socke, fertig los!** (Kl. 1, 2–3 Kinder): Eine „Sockenzahl“ (5 oder 6) liegt aus, die Kinder decken reihum Herz- und Blumenkarten mit strukturierten Anzahlen 1 bis 5 auf. Wer zuerst sieht, dass zwei Karten einer Sorte zusammen die Sockenzahl ergeben, schnappt die mit Watte gefüllte Socke. Ziel: Anzahlen quasi-simultan erfassen und Zahlzerlegungen automatisieren; Variante mit drei Karten. [[gsm-2025-5 6–8]]
-- **Fingerblitz:** Die Lehrkraft nennt eine Zahl (7), die Kinder zeigen blitzschnell mit beiden Händen eine Zerlegung (3 und 4). [[ohne Beleg]]
-- **Zerlegungs-Quartett:** Karten mit Zerlegungen sammeln; wer vier Zerlegungen einer Zahl hat, hat ein Quartett. [[ohne Beleg]]
-- **Domino mit Zerlegung:** Dominosteine als Zerlegungen lesen (Punkte links und rechts) und nach Summe sortieren. [[ohne Beleg]]
 
 ## Differenzierung
 - **Reduktion:** kleinere Zahlen, Fokussierung auf Zerlegungen der Zahlen 5 und 10. [[pkazzh 4]]
 - **Erweiterung:** selbstgewählte größere Zahlen, Zerlegen in mehrere Teilmengen, Ergänzen von Zahlzerlegungen. [[pkazzh 4]]
 - **Mathestärken fördern:** Begründen, warum alle Möglichkeiten gefunden wurden und Anzahl der Möglichkeiten verallgemeinern; Zahlen in einem größeren Zahlenraum in zwei (oder mehr) Teilmengen zerlegen; Geldbeträge zerlegen. [[pkazz 1]]
-- **Tipp:** Auf Zerlegungen mit 0 und gleichen Teilen (3 + 3) achten – sie werden oft vergessen. [[ohne Beleg]]
 
 ## Wortschatz
 - zerlegen: eine Zahl in Teile aufteilen („Ich zerlege die 7 in 4 und 3.“)

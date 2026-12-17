@@ -27,10 +27,7 @@ Brüche werden in sehr unterschiedlichen Situationen verwendet:
 Diese Aspekte überlappen sich vielfach. Der Aspekt **Anteil** ist für das Verständnis von Brüchen grundlegend (**Grundvorstellung 1: Bruch als Anteil**). Daneben hat die **Grundvorstellung 2: Bruch als Operator** größere Bedeutung, insbesondere später bei der Multiplikation. Die Operator-Vorstellung betont stärker die Herstellung (dynamisch), die Anteil-Vorstellung stärker das Ergebnis (statisch).
 
 ### Wichtige Zusammenhänge
-- ½ h = 30 min, ¼ h = 15 min, ¾ h = 45 min [[ohne Beleg]]
-- ½ kg = 500 g, ¼ kg = 250 g [[ohne Beleg]]
-- ½ m = 50 cm, ¼ m = 25 cm [[ohne Beleg]]
-- ½ l = 500 ml, ¼ l = 250 ml, ¾ l = 750 ml [[ohne Beleg]]
+- Brüche von Größen lassen sich durch Umwandeln in die kleinere Einheit vergleichen: ½ kg < ¾ kg, da 500 g < 750 g; ¾ m < ⅘ m, da 75 cm < 80 cm; ¼ h < ⅓ h, da 15 min < 20 min. [[pwb 61]]
 
 ### Bruch als Anteil eines Ganzen
 Beim Einstieg werden häufig Kreise verwendet, die als Pizzas oder Torten gedeutet werden; so ist das Ganze besonders prägnant. Sobald die Lernenden Teile eines Ganzen selbst herstellen müssen, eignen sich **Rechtecke** und auch **Strecken** deutlich besser. Durch **Falten** eines rechteckigen Blattes Papier lassen sich Anteile auch enaktiv gewinnen – besonders leicht Halbe, Viertel, Achtel, aber auch Drittel und Sechstel. [[pwb 24–25]]
@@ -115,9 +112,8 @@ Die **Komma-trennt-Strategie** ist sehr intuitiv: Vor der Behandlung der Dezimal
 - ⅛ wird für größer gehalten als ¼, weil 8 größer ist als 4. [[pkemibr4 1]]
 - ¾ m wird für 15 cm länger gehalten als ½ m (Übertragung von ¾ h − ½ h = 15 min). [[pwb 57]]
 - 3,7 m wird mit 3 m 7 cm gleichgesetzt (Komma-trennt-Fehlvorstellung). [[pwb 175]]
-- 1,5 kg wird als 1 kg 5 g verstanden (richtig: 1 kg 500 g). [[ohne Beleg]]
+- 1,5 m wird in 1 m + 5 cm umgewandelt (1,50 m dagegen richtig in 1 m + 50 cm) – die Gleichwertigkeit von 1,5 m und 1,50 m wird nicht erkannt. [[pwb 192]]
 - 3,48 m + 4,3 m = 7,51 m (Komma-trennt-Strategie; richtig: 7,78 m). [[pwb 226]]
-- 2,5 h werden als 2 h 50 min gedeutet (richtig: 2 h 30 min). [[ohne Beleg]]
 
 ## Bilder
 ![Ein Viertel](mathe/brueche.svg)
@@ -146,17 +142,11 @@ Die **Komma-trennt-Strategie** ist sehr intuitiv: Vor der Behandlung der Dezimal
 - **Wir teilen gerecht!** (Kl. 4–5): Grundvorstellung von Brüchen als Anteil eines Ganzen fördern. [[gm-82 28–31]]
 
 ### Weitere Ideen
-- **Pizza- und Kuchenbruchteile:** Papierkreise falten und Brüche zeigen. [[ohne Beleg]]
-- **Rezepte umrechnen:** Zutaten halbieren, Viertel nehmen, verdoppeln. [[ohne Beleg]]
-- **Kommajagd:** Dezimalzahlen im Supermarktprospekt suchen. [[ohne Beleg]]
 - **Bruchstreifen:** Streifen in Halbe, Drittel, Viertel, Sechstel teilen und vergleichen; mit dem Bruchstreifen können Anteile von Mengen sowie die Gleichwertigkeit von Brüchen anschaulich bestimmt werden. [[pkemibr2 1]]
-- **Musik:** Notenwerte (Ganze, Halbe, Viertel) als Brüche erleben. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Domino „Hohlmaße“:** Passende Karten aneinanderlegen, bis die Ziel-Karte erreicht wird. [[pkddomhohl 1]]
 - **Bruch-Labyrinth:** Vom Start zum Ziel muss der nächste Bruch immer größer sein als der vorige; möglichst viele Wege finden und begründen. [[pwb 64]]
-- **Bruch-Memory:** Bruch, Bild, Dezimalzahl. [[ohne Beleg]]
-- **Bruchstreifen-Wettlauf:** Wer legt zuerst ein Ganzes aus verschiedenen Teilen? [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Bruchstreifen, Kreise zum Falten, Stellenwerttafel mit Einheiten, Messbecher mit Skala.

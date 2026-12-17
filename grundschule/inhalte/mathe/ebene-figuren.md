@@ -69,9 +69,7 @@ Eine Puzzlekompetenz steht nicht im Lehrplan! Ungerichtetes, wahlloses Handeln m
 - **Scheinbare Vierecke:** Das Karo-Zeichen auf Spielkarten hat zwar vier Ecken, aber gebogene Seiten – es ist kein Viereck. [[gm-81 2]]
 
 ### Weitere
-- Nur gleichseitige Dreiecke werden als Dreiecke anerkannt. [[ohne Beleg]]
-- Würfel und Quadrat werden verwechselt. [[ohne Beleg]]
-- Gedrehte oder gespiegelte Pentominos werden für verschiedene gehalten. [[ohne Beleg]]
+- Begriffe bleiben an Prototypen hängen: Nur „typische“, z. B. gleichseitige oder achsensymmetrische Dreiecke werden erkannt, nur spitze Außenecken gelten als Ecke; ein konkaves Viereck wird für ein Dreieck gehalten. [[fm-2022-4 16]]
 
 ## Bilder
 ![Grundformen](mathe/figuren.svg)
@@ -108,25 +106,13 @@ Eine Puzzlekompetenz steht nicht im Lehrplan! Ungerichtetes, wahlloses Handeln m
 ### Aus dem Fördermagazin
 - **Formen sortieren**: Kommunizieren und Argumentieren im Geometrieunterricht. [[fm-2022-4 16–19]]
 
-### Weitere Ideen
-- **Formen-Steckbriefe:** Jede Form bekommt einen Steckbrief mit Eigenschaften. [[ohne Beleg]]
-- **Formen-Collage:** Bilder (Haus, Stadt, Tier) nur aus Formen kleben. [[ohne Beleg]]
-- **Falten und Schneiden:** Aus Papier Dreiecke, Rechtecke und Quadrate falten und die Eigenschaften prüfen. [[ohne Beleg]]
-- **Formen mit dem Körper:** Gruppen bilden mit ihren Körpern ein Dreieck oder Quadrat. [[ohne Beleg]]
-- **Formenrätsel:** „Ich habe vier Ecken, alle Seiten gleich lang, aber keine rechten Winkel.“ (Raute) [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Tangram-Partnerdiktat:** Kinder beschreiben sich ihre selbst erfundenen Figuren gegenseitig; Fotos nachlegen und andere raten lassen, was gelegt wurde. [[pkcgag 44]]
 - **Pentomino-Memory und -Domino:** nach den bekannten Regeln; ein Domino ist schwieriger, weil die Pentominos darin gedreht sind. [[pkcpeb 1]]
-- **Spiele mit Quadratmehrlingen:** z. B. Ubongo, Penta, Callisto – Flächen schnell und vorausschauend auslegen. [[ohne Beleg]]
-- **Formen-Bingo:** Karten mit Formen, Eigenschaften werden genannt. [[ohne Beleg]]
-- **Wer bin ich?** Formen anhand ihrer Eigenschaften erraten. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Umrissfiguren mit eingezeichneten Formen; Formen im Fühlsäckchen ertasten und beschreiben; Material zum Anfassen. [[pkcgag 45–46]]
 - **Eigenes Tempo und eigener Weg:** Bei den Pentomino-Aufgaben wählen die Kinder Arbeitstempo und Lösungsweg (konkret oder in der Vorstellung) selbst; für Leistungsstarke sind komplexere Auslegeübungen, verschiedene Auslegevarianten und das Vorhersehen in der Vorstellung eine Herausforderung. [[pkcpeb 2]]
-- **Fordern:** Vierecke systematisch ordnen, Eigenschaften begründen („Ist jedes Quadrat ein Rechteck?“). [[ohne Beleg]]
-- **Hinweis:** Drehung und Lage variieren (Quadrat auf der Ecke), damit die Formen unabhängig von der Position erkannt werden. [[ohne Beleg]]
 
 ## Wortschatz
 - Ecke: Punkt, an dem zwei Seiten zusammentreffen

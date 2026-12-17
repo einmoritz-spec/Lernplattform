@@ -44,7 +44,6 @@ Bei manchen Aufgaben ist die erste Ziffer der ersten Stelle des Dividenden nicht
 Dem Kind soll bewusst werden, dass die Rechnung noch nicht beendet ist, wenn die vorletzte Ziffer des Dividenden ausgerechnet wurde – auch wenn die Division genau aufging und nun „nur“ noch eine Null an der Einerstelle steht (8760 : 4 = 2190: die 4 passt 0-mal in 0 Einer, also wird eine 0 bei den Einern im Ergebnis notiert). Nullen an anderen Stellen im Dividenden müssen – wie alle anderen Ziffern bei der schriftlichen Division – mitgerechnet bzw. heruntergeholt werden (2002 : 7 = 286). Treten innerhalb der Rechnung Ziffern auf, die 0-mal durch den Divisor teilbar sind (12246 : 6 = 2041), lassen Kinder die Null, die dabei im Ergebnis an der passenden Stelle notiert werden muss, häufig weg. [[mat pkemhdiv3:1]]
 
 ### Weitere Hinweise
-Vor dem Rechnen sollte **überschlagen** werden, wie viele Stellen das Ergebnis hat (846 : 3 → Ergebnis über 200, also dreistellig). Der Rest muss immer kleiner als der Divisor sein. [[ohne Beleg]]
 
 > Steht beim Herunterholen eine Zahl kleiner als der Divisor, schreibt man **0** in das Ergebnis.
 
@@ -60,8 +59,8 @@ Vor dem Rechnen sollte **überschlagen** werden, wie viele Stellen das Ergebnis 
 - Marvin rechnet 2 358 : 3 = 6 186. Auf dem KIRA-Blatt sollen die Kinder den Fehler finden und Marvin einen Tipp geben, wie er den Fehler in Zukunft vermeiden kann. [[kirsd 7]]
 
 ### Weitere
-- Der Rest wird größer als der Divisor. [[ohne Beleg]]
-- Marvins Fehler gehört zu dem bei Mahiko beschriebenen Typ „nicht das maximale Vielfache nutzen“: In 23 nimmt er nur 6 · 3 = 18, der Rest 5 ist größer als der Divisor; danach schreibt er das Teilergebnis 18 zweistellig ins Ergebnis. Richtig: 786. [[ohne Beleg]]
+
+- Marvins Fehler gehört zu dem bei Mahiko beschriebenen Typ „nicht das maximale Vielfache nutzen“: In 23 nimmt er nur 6 · 3 = 18, der Rest 5 ist größer als der Divisor; danach schreibt er das Teilergebnis 18 zweistellig ins Ergebnis. Richtig: 786. [[kirsd 7]] [[pkemhdiv4 1–4]]
 
 ## Bilder
 ![846 : 3 schriftlich](mathe/schriftlich-geteilt.svg)
@@ -82,28 +81,19 @@ Das Blatt von KIRA (Kinder rechnen anders, TU Dortmund) liegt in zwei Fassungen 
 - **Aufgabe 6:** Welchen Fehler hat Marvin gemacht? (2 358 : 3 = 6 186) Kannst du ihm einen Tipp geben, wie er den Fehler in Zukunft vermeiden kann?
 - **Aufgabe 7:** Entscheide, ob du im Kopf, halbschriftlich oder schriftlich rechnest. (2 424 : 6, 1 211 : 7) Wie hast du die Aufgabe gelöst? Warum hast du dich so entschieden?
 
-Das Blatt enthält keine Lösungen und keine Hinweise zur Auswertung. Was die Aufgaben prüfen (eigene Zuordnung): Nullen im Ergebnis (21 612 : 6, 22 545 : 5, 3 120 : 6, 4 860 : 9 – vgl. „Nullen im Dividenden und im Ergebnis“), erste Stelle kleiner als der Divisor (2 356 : 4, 5 301 : 9, 2 808 : 8), Rest und Deutung des Rests im Sachkontext (5 218 : 8, 1 249 : 4), zweistellige Divisoren (5 472 : 12, 13 780 : 20), Verständnis des Verfahrens (Lara), Fehlertyp „nicht das maximale Vielfache“ (Marvin) und flexibles Rechnen statt Verfahren um jeden Preis (Aufgabe 7). [[ohne Beleg]]
+Das Blatt enthält keine Lösungen und keine Hinweise zur Auswertung. Was die Aufgaben prüfen (eigene Zuordnung): Nullen im Ergebnis (21 612 : 6, 22 545 : 5, 3 120 : 6, 4 860 : 9 – vgl. „Nullen im Dividenden und im Ergebnis“), erste Stelle kleiner als der Divisor (2 356 : 4, 5 301 : 9, 2 808 : 8), Rest und Deutung des Rests im Sachkontext (5 218 : 8, 1 249 : 4), zweistellige Divisoren (5 472 : 12, 13 780 : 20), Verständnis des Verfahrens (Lara), Fehlertyp „nicht das maximale Vielfache“ (Marvin) und flexibles Rechnen statt Verfahren um jeden Preis (Aufgabe 7). [[kirsd 1–7]]
 
 ### Aus dem Grundschulmagazin
 - **Fehler diagnostizieren und fördern** (Kl. 4): Diagnose- und Förderaufgaben zu häufigen Fehlerquellen – Probleme mit der 0, Teilschritte des Algorithmus (Teildividenden ermitteln, Dividieren-Multiplizieren-Subtrahieren, nächste Ziffer herunterholen) und unübersichtliche Notation; den Algorithmus in einem Ablaufplan visualisieren. [[gsm-2026-2 30]]
 
 ### Weitere Ideen
-- **Teilen mit Geld:** 846 € (Scheine und Münzen) auf 3 Personen aufteilen; Hunderter müssen gewechselt werden. [[ohne Beleg]]
-- **Verteilen mit Dienes-Material:** Hunderter, Zehner, Einer auf Gruppen verteilen und entbündeln. [[ohne Beleg]]
 - **Verfahren vergleichen:** Dieselbe Aufgabe schrittweise und schriftlich lösen; die Teilrechnungen einander zuordnen (624 : 4: 600 : 4 = 150, 20 : 4 = 5, 4 : 4 = 1, zusammen 156). Die Zerlegung des Dividenden kann beim halbschriftlichen Rechnen frei gewählt werden, beim schriftlichen Verfahren sind die Teildividenden durch das systematische Vorgehen vorgegeben. [[pkbsmdm 6]]
-- **Probe-Partner:** Ein Kind dividiert, das andere prüft mit der Malaufgabe. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Quotienten-Bingo:** Ergebnisse auf Bingokarten, Aufgaben werden genannt. [[ohne Beleg]]
-- **Rest gesucht:** Wer findet zu 50 einen Teiler mit Rest 2? [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Stellenwerte über Dividend und Ergebnis notieren. [[pkbsmdm 5]]
 - **Stellen vorab bestimmen:** Ergänzend zum Überschlag kann die Anzahl der Stellen des Quotienten vor dem Ausrechnen ermittelt werden: Zuerst wird entschieden, ob für den ersten Teilschritt zwei Ziffern zusammengefasst werden müssen; dann wird für jede zu erwartende Stelle ein Punkt gesetzt. [[gsm-2026-2 30]]
 - **Stellenwerte und Pfeile:** Gerade zu Beginn unterstützen die Markierung der Stellenwerte (T H Z E) und das Nutzen von Pfeilen beim stellenweisen Herunterholen eine stellengerechte Notation. [[pkemhdiv2 1]]
 - **Aufgabenpool:** Aufgaben ohne Rest, dann mit Rest, dann Nullen im Dividenden und in den Teilrechnungen; die Aufgaben sind nur ein Pool – das Kind braucht ggf. weniger oder zusätzliche Aufgaben. [[pkemhdiv2 3]] [[pkemhdiv3 3]]
-- **Fördern:** Zuerst einstellige Divisoren ohne Rest, dann mit Rest; erst dreistellige, dann vierstellige Dividenden. [[ohne Beleg]]
-- **Fordern:** Zehnerzahlen als Divisor, Rest-Interpretationen in Sachaufgaben. [[ohne Beleg]]
 
 ## Wortschatz
 - Dividend: Zahl, die geteilt wird

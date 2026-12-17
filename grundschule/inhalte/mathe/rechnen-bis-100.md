@@ -60,7 +60,6 @@ Im Gegensatz zum Zahlenstrahl zeigt der **Rechenstrich** keine festen Zahlenmark
 Bevor die Kinder den Rechenstrich als Lösungshilfe nutzen, sollten sie sich ohne Probleme darauf orientieren können – z. B. indem Zahlen auf Klebezetteln an einem Rechenstrich an der Tafel verortet werden. Die ersten Rechnungen sollten gemeinsam dargestellt werden und so einfach sein, dass nur ein bis zwei Sprünge nötig sind; eine eindeutige und einheitliche Notationsweise ist dabei wichtig. Addition und Subtraktion werden zunächst getrennt behandelt; die Aufgaben sollten so gewählt sein, dass verschiedene sinnvolle Wege zur Lösung führen. Impulsfragen: „Warum hast du diese Sprungzahlen gewählt?“, „Gäbe es noch eine andere Möglichkeit?“, „Welcher Weg ist besonders leicht im Kopf zu rechnen?“ [[gsm-2026-2 6–7]]
 
 ### Überschlagen und Kontrollieren
-Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überprüfen („Es müssen mehr als 70 sein“). Das hilft, Stellenwertfehler (47 + 25 = 612) zu entdecken. [[ohne Beleg]]
 
 > Stellenweises Rechnen bei Minus mit Übergang (52 − 27) führt leicht zu Fehlern: Ist ein Wert im Minuenden kleiner als im Subtrahenden, können Probleme auftreten.
 
@@ -70,11 +69,6 @@ Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überp
 - Rechenfehler bei der Berechnung der Teilergebnisse (Operationsverständnis nicht ausreichend, Strukturen zwischen Aufgaben nicht genutzt, kleines 1−1 nicht automatisiert). [[pkahsh 4]]
 - Einzelne Rechenschritte werden vergessen oder nicht konsequent der gewählten Strategie entsprechend umgesetzt (z. B. Vermischung stellenweise und schrittweise, fehlende oder fehlerhafte Korrektur bei der Hilfsaufgabe); das Endergebnis wird nicht notiert oder fehlerhaft aus den Zwischenergebnissen ermittelt. [[pkahsh 4–5]]
 - Probleme beim Stellenwertübergang, bei Teilaufgaben mit negativem Ergebnis (sogenannter ‚Größer-minus-kleiner-Fehler‘) und beim stellengerechten Notieren; die Strategie Vereinfachen wird nicht erkannt oder nicht passend beschrieben. [[pkahsh 5–7]]
-
-### Weitere
-- Bei 52 − 27 stellenweise: 50 − 20 = 30, 2 − 7 wird als 7 − 2 = 5 gerechnet („kleinere von größerer“). [[ohne Beleg]]
-- Bei Hilfsaufgaben wird in die falsche Richtung korrigiert (45 + 29 = 45 + 30 + 1). [[ohne Beleg]]
-- Der Zehnerübergang wird vergessen (38 + 5 = 33). [[ohne Beleg]]
 
 ## Bilder
 ![Rechenstrich zu 45 + 34](mathe/rechenstrich.svg)
@@ -100,22 +94,10 @@ Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überp
 - **Erst sortieren, dann flexibel rechnen** (Kl. 2): Minusaufgaben werden nicht gerechnet, sondern nach passendem Rechenweg sortiert. In einer Sortierkonferenz stellen Paare ihre Tabellen vor und begründen. Schult den Blick dafür, welche Aufgabe welchen Weg nahelegt. [[gm-71 12–13]]
 - **Aufgaben in der Kiste: Schatzkistenaufgaben** (Kl. 2): Kinder sortieren Aufgaben in Kisten („weiß ich auswendig“, „rechne ich mit Trick“, „Taschenrechner hilft“). So lässt sich ihre Lernentwicklung im Kopfrechnen langfristig beobachten. [[gm-71 14–17]]
 
-### Weitere Ideen
-- **Rechenwege-Galerie:** Eine Aufgabe, viele Lösungswege – Kinder hängen ihre Rechenstriche aus und vergleichen. [[ohne Beleg]]
-- **Einkaufen bis 1 €:** Mit Spielgeld und Preisschildern bis 100 ct rechnen. [[ohne Beleg]]
-- **Fehlerdetektive:** Aufgaben mit absichtlichen Fehlern (z. B. 35 + 28 = 513) – Fehler finden, erklären, verbessern. [[ohne Beleg]]
-- **Zahlenmauern selber bauen:** Kinder bauen Mauern, die genau 100 oben ergeben. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Rechen-Domino:** Aufgaben und Ergebnisse passen aneinander. [[ohne Beleg]]
-- **Zielzahl 100:** Mit zwei Würfeln erwürfelte Zahlen werden addiert; wer genau 100 trifft, gewinnt. [[ohne Beleg]]
-- **Memory mit Rechenwegen:** Aufgabe und passender Rechenstrich zusammen. [[ohne Beleg]]
-
 ## Differenzierung
 - **Beobachten:** Inwiefern ist das Kind in der Lage, die benötigten Vorkenntnisse zu aktivieren, die Aufgaben sauber zu notieren, die Teilergebnisse so zu verknüpfen, dass das Endergebnis erhalten wird, und auch mit schwierigen Aufgabenanforderungen bei der Subtraktion (z. B. Einer im Subtrahenden größer als im Minuenden) angemessen umzugehen? [[pkarsv 41, 43]]
 - **Fördern:** Einen oder mehrere Rechenwege wiederholen und üben; das Vorgehen unterschiedlicher Strategien visualisieren. [[pkahsh 3]]
 - **Zahlraum anpassen:** Die Unterrichtsreihe kann mit angepasstem Zahlraum auch im 3. Schuljahr durchgeführt werden. [[pkahap 1]]
-- **Fordern:** Mehrere Wege finden, begründen, welcher am geschicktesten ist; Aufgaben mit Bedingungen („Ergebnis genau 100“). [[ohne Beleg]]
 
 ## Wortschatz
 - Rechenstrich: leerer Zahlenstrahl für Rechensprünge

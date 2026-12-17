@@ -43,9 +43,6 @@ Bei **direkten** Überschlagsfragen ist eine Zahl als Ergebnis gefordert („Mac
 
 Beispiel: „Jana hat 80 €. Sie möchte sich drei Hosen zu je 26 € kaufen. Reicht das Geld?“ Jana hat für ihren Überschlag dreimal aufgerundet (90 €). Deshalb muss das genaue Ergebnis auf jeden Fall kleiner sein als das Überschlagsergebnis – es ist um 3 · 4 €, also 12 € kleiner. Das Geld reicht also doch. [[pkepkueu 1]]
 
-### Große Zahlen vorstellen
-Große Zahlen werden durch Vergleiche vorstellbar: Eine Million Sekunden sind etwa 11,5 Tage. [[ohne Beleg]]
-
 ### Zahlwort und Schreibweise
 Schwierigkeiten kann das (Vor-)Lesen großer Zahlen bereiten. Ein Grund hierfür ist erneut die inverse Sprechweise: Wenn eine große Zahl gelesen werden soll, muss die lesende Person genau wissen, welche Ziffern „verdreht“ gelesen werden müssen. Daher ist beim Lesen großer Zahlen das schnelle Erfassen der Positionen der Ziffern relevant. Eine systematische und vor allem gut nachvollziehbare Hilfestellung kann hier das Setzen von sog. **Lesepunkten oder Leseabständen** sein (3.014.237 bzw. 3 014 237). Diese Punkte bzw. Abstände markieren (von rechts gesehen) immer einen neuen Tausender-, Millionen-, Milliardenwürfel. [[gsm-2024-4 5]]
 
@@ -64,11 +61,6 @@ Das Zehnersystem-Material lässt sich mental erweitern: Auf Einerwürfel, Zehner
 ### Aus dem Grundschulmagazin
 - **Nicht-kanonische Darstellungen:** Liegen in einer Stellenwerttafel z. B. 4 ZT, 1 T, 13 H, 5 Z und 7 E, notieren Kinder häufig 411.357, statt die noch notwendigen Bündelungen vorzunehmen. Solche Darstellungen bieten Anlässe, erneut über die Prinzipien des Stellenwertsystems nachzudenken: „Warum ist in der Stellenwerttafel nicht die 411.357 eingetragen? Welchen Tipp hast du, damit so ein Fehler nicht passieren kann?“ [[gsm-2024-4 4]]
 - **Inverse Sprechweise:** Auch in großen Zahlenräumen werden die Tausender vor den Zehntausendern, die Millionen vor den Zehnmillionen genannt – eine sehr große Hürde beim Verstehen, Sprechen und Schreiben von Zahlen. [[gsm-2024-4 4]]
-
-### Weitere
-- Nullen werden beim Schreiben vergessen (Fünfzigtausendsieben → 5 007). [[ohne Beleg]]
-- Beim Runden wird nur die nächste Ziffer verändert, die übrigen Stellen werden nicht zu Nullen. [[ohne Beleg]]
-- Beim Runden über einen Übergang (39 960 auf Hunderter → 40 000) entstehen Fehler. [[ohne Beleg]]
 
 ### Beim Überschlagen
 - Überschlagsspezifische Fehler entstehen zum Beispiel durch fehlerhafte Anwendung der Rundungsregeln; überschlagsunabhängige Fehler, wenn sich das Kind verrechnet oder eine Zahl falsch notiert. [[pkemhuew 1]]
@@ -97,14 +89,9 @@ Das Zehnersystem-Material lässt sich mental erweitern: Auf Einerwürfel, Zehner
 ### Aus Grundschule Mathematik
 - **Was passt – warum?** (Kl. 4): Zahlenstrahlausschnitte und Aufgaben zuordnen und Zusammenhänge begründen. [[gm-86 28–31]]
 
-### Weitere Ideen
-- **Große Zahlen in der Zeitung:** Artikel nach großen Zahlen durchsuchen; sind sie gerundet? [[ohne Beleg]]
-- **Einwohnerzahlen:** Städte des eigenen Bundeslands ordnen, runden und am Zahlenstrahl einordnen. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Mathe-Dings:** Ein Kind umschreibt einen Ausdruck aus dem Wortspeicher, die anderen raten. [[pkbkzs 9]]
 - **Platzhalteraufgaben:** „Welche Ziffern kannst du hier einsetzen, sodass der Vergleich der Zahlen richtig ist?“ [[pkbkzs 2]]
-- **Rundungsduell:** Kartenzahl ziehen, wer sie richtig rundet, bekommt Punkte. [[ohne Beleg]]
 
 ## Differenzierung
 - **Zahlenraum verkleinern:** Bei Schwierigkeiten im Vergleichen und Ordnen kann es sinnvoll sein, den Zahlenraum zunächst zu verkleinern und mit grundlegenden Übungen zu beginnen. [[pkbkzs 2]]

@@ -52,16 +52,10 @@ In einer Befragung von Viertklässlern, die mit einer „klassischen“ Lernumge
 ### Schachtelnetze als Zwischenschritt [[pkcinz 257–258]]
 **Schachtelnetze** sind Quadrat-Fünflinge, die sich zu einer **offenen Schachtel** zusammenfalten lassen. Ausgehend von den Quadrat-Vierlingen lassen sich durch Hinzufügen einer Quadratfläche die Schachtelnetze finden; methodisch analog lassen sich aus den Schachtelnetzen alle Würfelnetze entwickeln. An jedem Schachtelnetz gibt es vier Möglichkeiten, eine sechste Fläche anzusetzen (an den vier „leeren Kanten“ der gefalteten Schachtel) – immer vier, nicht aber immer vier verschiedene Würfelnetze. [[pkcinz 256]]
 
-### Wie viele Würfelnetze? 11, 20 oder 64
-Die Zahl hängt davon ab, was als „gleich“ gilt. Lässt man gedrehte und gespiegelte (umgedrehte) Netze als gleich gelten, gibt es **11** Würfelnetze. Zählt man Spiegelbilder als verschieden und nur gedrehte Netze als gleich, sind es **20**; in fester Lage auf dem Kästchenpapier (jede Drehung und Spiegelung einzeln gezählt) sind es **64**. Die PIKAS-Basisinfos sprechen von „zwanzig Netzformen“ – gemeint ist die Zählung, bei der nur Drehungen gleich gelten; erst durch Spiegeln (Umdrehen) werden daraus die 11. [[ohne Beleg]]
-
 ### Quader und andere Körper [[pkcwnu4 3]]
 Zum Abschluss der Reihe entwerfen Gruppen zu einem neuen Körper (**Quader, quadratische Pyramide, Tetraeder**) ein oder mehrere Körpernetze – möglichst ohne Material, bei Bedarf mit Geo-Clix gebaut.
 
-Ein Quadernetz besteht aus sechs Rechtecken, von denen je zwei gleich groß sind (gegenüberliegende Flächen). Weitere Netze: quadratische Pyramide (ein Quadrat und vier Dreiecke), Tetraeder (vier Dreiecke), Zylinder (ein Rechteck und zwei Kreise). [[ohne Beleg]]
-
 ### Netze in der Praxis
-Verpackungen werden als Netze gestanzt und zusammengeklebt. Wer Schachteln aufschneidet, sieht, wie ein Netz entsteht – ein praxisnaher Anlass zum Experimentieren. [[ohne Beleg]]
 
 > Werden gedrehte und gespiegelte Netze als gleich angesehen, gibt es genau 11 verschiedene Würfelnetze.
 
@@ -70,10 +64,6 @@ Verpackungen werden als Netze gestanzt und zusammengeklebt. Wer Schachteln aufsc
 - Kinder sehen gedrehte und spiegelverkehrte Würfelnetze als verschiedene Würfelnetze an. Diese sollten zunächst akzeptiert und nicht korrigiert werden; das Erkennen der gedrehten und spiegelverkehrten Netze passiert erfahrungsgemäß eher zufällig (z. B. in der Mathe-Konferenz). [[pkcwnu1 5–6]]
 - Es kann Kindern schwerfallen, mentale Vorgänge zu verbalisieren und darzustellen. Unter Zuhilfenahme von Material können viele diese Schwierigkeiten überwinden; nonverbalen Darstellungsmitteln (Forschermitteln) kommt dabei eine wesentliche Bedeutung zu. [[pkcwnu2 3]]
 - Netze werden auswendig gewusst statt im Kopf gefaltet. Ein bekanntes Netz wird in ungewohnter Lage dann nicht wiedererkannt und muss doch gefaltet werden. „Klassische Lernumgebungen“, die nur Start- und Endzustand abbilden, begünstigen solches Auswendig-Wissen; mentales Falten kommt dann nur noch vor, wenn Auswendig-Wissen und Reduktionsstrategien nicht angewendet werden können. [[pkcinz 252–254]]
-
-### Weitere
-- Netze mit vier Quadraten im 2×2-Block werden für Würfelnetze gehalten. [[ohne Beleg]]
-- Gegenüberliegende Flächen werden falsch bestimmt. [[ohne Beleg]]
 
 ## Bilder
 ![Würfelnetz](mathe/wuerfelnetz.svg)
@@ -93,26 +83,17 @@ Verpackungen werden als Netze gestanzt und zusammengeklebt. Wer Schachteln aufsc
 ### Aus dem Grundschulmagazin
 - **Inter-Netzzo:** Acht Schachtel- und elf Würfelnetze sind auf je vier Karten als Faltzustände dargestellt – vom Netz zur Schachtel bzw. zum Würfel und zurück. Zentrale Fragen: Welche Netze gehören zusammen? Welche können durch Hinzufügen, Wegnehmen oder Umlegen einer Quadratfläche an eine andere Kante auseinander erzeugt werden? Über die Auswahl der Faltzustände lassen sich Raumwahrnehmung (erste Faltzustände) oder Raumvorstellung gezielt fordern. [[gsm-2025-5 27–28]]
 
-### Weitere Ideen
-- **Verpackungen aufschneiden:** Schachteln zerlegen und Netze vergleichen. [[ohne Beleg]]
-- **Netze entwerfen:** Eigene Körper (Haus, Zelt) mit Netzen konstruieren. [[ohne Beleg]]
-- **Geschenkschachteln bauen:** Aus Karton Verpackungen entwerfen und gestalten. [[ohne Beleg]]
-- **Kalender-Würfel:** Ein Netz mit Zahlen gestalten. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Quartette bilden:** Die Abbildungskarten der Netze gut mischen und offen auslegen; ohne Zeitdruck die vier zu einem Netz gehörenden Faltzustände finden. Für die Einzelarbeit: 5 Karten offen in eine Reihe legen, die übrigen als verdeckten Stapel nacheinander zuordnen. [[pkcinz 260–261]]
 - **Blitz-Inter-Netzzo (4–6 Kinder):** Alle Karten aufgedeckt, alle spielen gleichzeitig gegeneinander und legen zusammengehörende Karten vor sich ab. Wertung: vollständiges Quartett 4 Punkte, drei Karten 2 Punkte, zwei Karten 1 Punkt, jede falsch zugeordnete Karte 1 Minuspunkt. Leichter oder schwerer, wenn nur Trios aus dem 1., 3. und 4. bzw. 1., 2. und 3. Faltzustand gebildet werden. [[pkcinz 261–262]]
 - **Gleiche suchen (2–4 Kinder):** Jedes Kind legt 5 Karten offen aus und zieht vom eigenen verdeckten Stapel; passt die Karte, kommt sie auf die zugehörige, sonst unter den Stapel. [[pkcinz 262]]
 - **Mathe-Konferenz:** Gefundene Würfelnetze präsentieren, vergleichen und gleiche Netze auf Stapeln einander zuordnen; am Gruppentisch eröffnen die unterschiedlichen Blickrichtungen neue Sichtweisen. [[pkcwnu1 6]]
-- **Netz oder nicht?** Karten mit Netzen vorlegen, Kinder entscheiden und begründen. [[ohne Beleg]]
-- **Wo liegt die rote Fläche?** Im Netz ist eine Fläche markiert; welche liegt gegenüber? [[ohne Beleg]]
 
 ## Differenzierung
 - **Offene Aufgabe:** „Finde möglichst viele verschiedene Würfelnetze“ umfasst die Abstufungen „Finde ein weiteres Würfelnetz“, „Finde weitere“, bis hin zu „Finde alle“ und sogar „Begründe, warum es keine weiteren geben kann“. [[pkcwnu1 2]]
 - **Hilfen:** Tipp-Karte 1 (Viererstange legen, zwei Quadrate anlegen, ein Quadrat entlang der Stange „wandern“ lassen) und Tipp-Karte 2 (vom Drilling aus); Kästchen auf dem Papiermodell mit kleinen Kreuzchen markieren. [[pkcwnu1 5]] [[mat pkcwntk:1]]
 - **Material oder Kopf:** Von Netz zu Netz entscheiden die Kinder, ob sie sich erinnern, am Material prüfen oder in der Vorstellung falten. [[pkcwnu2 5]]
 - **Inter-Netzzo:** Ebenengeometrische Abbildungen (1. und 2. Faltzustand) fordern vor allem die visuelle Wahrnehmung, raumgeometrische (3. und 4. Faltzustand) das räumliche Vorstellen und Denken. [[pkcinz 260–262]]
-- **Fordern:** Quadernetze mit Maßen konstruieren, Oberflächeninhalt berechnen. [[ohne Beleg]]
 
 ## Wortschatz
 - Würfelnetz: Sechs zusammenhängende Quadrate, die sich zu einem Würfel falten lassen

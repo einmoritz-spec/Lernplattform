@@ -60,10 +60,7 @@ Aus dem Alltag kennen die Kinder auch Situationen, in denen eine Gesamtmenge, zu
 Es ist wichtig, dass die Kinder ein Verständnis für gerechtes Teilen im mathematischen Sinn entwickeln, also lernen, dass bspw. nicht die Größe der Äpfel entscheidend ist, sondern, dass jedes Kind die gleiche Anzahl an Äpfeln erhält. Insbesondere didaktisches Material, wie z. B. Plättchen, eignet sich zur Verdeutlichung des gerechten Teilens im mathematischen Sinne, da die Elemente stets gleichwertig sind. [[pkemhdvw 1]]
 
 ### Den Rest prüfen und deuten
-Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 = 2. Der Rest ist immer **kleiner als der Divisor** (Teiler). In Sachaufgaben muss man überlegen, was der **Rest bedeutet**: 17 Kinder, Autos mit 5 Plätzen → man braucht 4 Autos; 17 Kekse, je 5 pro Tüte → 3 volle Tüten, 2 Kekse bleiben übrig. [[ohne Beleg]]
-
-### Teilen und die Null
-0 : 5 = 0, aber durch 0 kann man **nicht** teilen – 5 : 0 ist nicht definiert, weil keine Zahl mal 0 die 5 ergibt. [[ohne Beleg]]
+Nicht jede Division geht auf: 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 = 2. Der Rest muss kleiner sein als der Divisor. [[gm-87 24]]
 
 ## Typische Fehler
 ### Aus PIKAS
@@ -72,9 +69,6 @@ Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 
 
 ### Weitere
 - Zu einem vorgegebenen Term wird eine Rechengeschichte formuliert, die nicht zur Division passt, sondern evtl. eine andere Grundrechenart anspricht; oder einzelne Angaben, z. B. die erste oder zweite Zahl der Aufgabe, werden nicht definiert. [[pkemhdvw 1]]
-- Dividend und Divisor werden vertauscht (3 : 12). [[ohne Beleg]]
-- Der Rest ist größer als der Divisor (17 : 5 = 2 R 7). [[ohne Beleg]]
-- In Sachaufgaben wird der Rest ignoriert (25 Kinder, Autos mit 4 Plätzen → 6 Autos statt 7). [[ohne Beleg]]
 
 ## Bilder
 ![12 : 3 = 4](mathe/teilen.svg)
@@ -94,21 +88,9 @@ Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 
 - Divisionsaufgaben des 1:1 sortieren (z. B. in individuell einfache und schwierige Aufgaben), über die Sortierung sprechen und Kernaufgaben identifizieren. [[pkaw100dd 1]]
 - **Standortbestimmung „Geschickte Division“:** Umkehraufgaben und Nachbaraufgaben von Aufgaben mit Ergebnis 2, 5 und 10 nutzen. [[mat pkagds:1]]
 
-### Weitere Ideen
-- **Rest-Detektive:** Sachaufgaben, bei denen der Rest unterschiedlich zu deuten ist (ein Auto mehr, Rest bleibt übrig). [[ohne Beleg]]
-- **Aufgabenfamilien-Poster:** Eine Mal- und die zugehörigen Geteiltaufgaben auf Plakaten sammeln. [[ohne Beleg]]
-- **Verpackungsspiel:** Mit Eierkartons und Schachteln Aufteilsituationen nachbauen. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Gerecht teilen:** Eine Handvoll Plättchen wird auf Teller verteilt; was übrig bleibt, wird als Rest benannt. [[ohne Beleg]]
-- **Rest-Bingo:** Karten mit Ergebnissen und Rest („4 R 2“). [[ohne Beleg]]
-- **Geteilt-Memory:** Aufgabe und Ergebnis als Paare. [[ohne Beleg]]
-
 ## Differenzierung
 - **Beobachten:** Inwiefern ist das Kind in der Lage, zueinander passende Multiplikations- und Divisionsaufgaben zu benennen und Divisionsaufgaben mit Hilfe der Umkehraufgaben zu lösen? [[pkarsv 47]]
 - **Ablösung vom Material:** Wurde ausreichend mit dem Material operiert, sollte eine schrittweise Ablösung von diesem stattfinden, sodass die Handlungen zunehmend mental stattfinden können. [[pka1d1 2]]
-- **Fordern:** Teilen mit Rest, Sachaufgaben mit Resten, Teilen größerer Zahlen (360 : 4 über 36 : 4). [[ohne Beleg]]
-- **Achtung:** Immer „Wie viele in jeder Gruppe?“ und „Wie viele Gruppen?“ unterscheiden lassen. [[ohne Beleg]]
 
 ## Wortschatz
 - teilen, dividieren: aufteilen oder verteilen

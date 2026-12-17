@@ -91,9 +91,6 @@ Das Kind ist in der Lage, …
 - **Zeilenfehler** am Rechenrahmen oder am Hunderterpunktefeld: Dieser und andere Fehler sind selten Zufall, sondern meist Denk-Produkte, die einer inneren Logik folgen. Gerade weil sie so typisch sind, ist es sinnvoll, sie im Unterricht aufzugreifen – am besten sogar schon bevor sie passieren. So kann ein reflektiertes Abgrenzungswissen entstehen („Das passiert mir nicht, denn ich achte auf ...“). [[gsm-2023-2 7]]
 - Werden Material- oder Tafeldarstellungen mit zehn oder mehr Objekten einer Bündelungseinheit vorgelegt, nehmen Kinder die noch notwendigen Bündelungen oft nicht (korrekt) vor, sondern schreiben die Zahlen einfach „hintereinander“ auf. [[gsm-2024-4 4]]
 
-### Weitere
-- In der Hundertertafel wird nach unten mit +1 statt +10 gedacht. [[ohne Beleg]]
-
 ## Bilder
 ![Hundertertafel mit der Fünferreihe](mathe/hundertertafel.svg)
 
@@ -124,16 +121,7 @@ Das Kind ist in der Lage, …
 ### Aus dem Fördermagazin
 - **Stellenwertverständnis aufbauen** (ab Kl. 2): Ein tragfähiges Verständnis des Stellenwertsystems ist ein wesentliches Lernziel der Grundschule, das für viele Lernende eine große Herausforderung darstellt. [[fm-2024-4 18–23]]
 
-### Weitere Ideen
-- **Hundertertafel-Puzzle:** Zerschnittene Tafelausschnitte wieder zusammensetzen. [[ohne Beleg]]
-- **Zahlenstrahl-Kordel:** Eine lange Schnur durchs Klassenzimmer mit Wäscheklammern und Zahlenkarten – Zahlen einordnen. [[ohne Beleg]]
-- **Zahlen-Steckbrief:** Zu einer Zahl (z. B. 63) alle Eigenschaften sammeln: Nachbarn, Zehner, Einer, Zerlegungen, gerade/ungerade. [[ohne Beleg]]
-- **Münzen und Scheine:** Mit Spielgeld Beträge legen und erkennen, dass Zehner und Einer „gebündelt“ sind. [[ohne Beleg]]
-
 ## Spiele und Methoden
-- **Hunderterfeld-Schatzsuche:** Ein Kind versteckt einen Schatz auf einer Zahl, die anderen fragen („Liegt er zwischen 40 und 50?“). [[ohne Beleg]]
-- **Zahlenwürfeln:** Mit zwei Würfeln Zehner und Einer bestimmen; wer die größere Zahl hat, gewinnt. [[ohne Beleg]]
-- **Zahlen raten:** „Ich denke mir eine Zahl bis 100“, Ja-Nein-Fragen (mit geschickten Fragen reichen 7). [[ohne Beleg]]
 - **Bündelmatch:** Zu zweit abwechselnd würfeln; die gewürfelte Zahl ergibt die Einer, die an der „Einersammelstelle“ geparkt werden. Wird die 10 überschritten, werden 10 Einheiten gegen eine Zehnerstange getauscht. Wer zuerst die Zahl der Runde auf dem Matchplan erreicht, gewinnt. Varianten: Zielzahlen nach Lernstand (z. B. zunächst Zehnerzahlen), zwei Würfel für stärkere Kinder (dann wird ggf. direkt gewechselt), Bingo-Variante im Klassenverband. Voraussetzung: 10er-Bündelung und Stellenwerttabelle sind bekannt. [[gsm-2024-4 7–8]]
 - **Zig-Zahlen-Spiel:** Die Kinder legen die Zehnerzahlen vor sich und schnappen sich nur die Zehnerzahl aus der gesprochenen Zahl (bei „fünfunddreißig“ die 30). Beim Zahlenlegen suchen sie beide Karten (50 und 8 bei „achtundfünfzig“) – und umgekehrt. [[gsm-2024-4 17]]
 
@@ -141,7 +129,6 @@ Das Kind ist in der Lage, …
 - **Beobachten:** Inwiefern ist das Kind in der Lage, Anzahlen gezielt durch das Hinzufügen bzw. Wegnehmen zu verändern und bei der Zehnerüberschreitung die Notwendigkeit des Bündelns (bzw. Entbündelns) zu erkennen und den Vorgang zu erklären? [[pkarsv 31]]
 - **Fördern:** Zahlen mit Würfelmaterial darstellen und als Zahlbild zeichnen; Zahlen auch in der Stellentafel darstellen. [[pka100o 3]]
 - **Hilfen:** Zehnerstangen und Einerwürfel, Stellenwerttafel, Hunderterfeld; zuerst Zehnerzahlen, dann Zahlen mit Einern. [[gsm-2024-4 7–8]] Zahlwortbestandteile farblich markieren (z. B. Zehner blau und Einer rot); großes Papier zum Legen, auf dem die Kinder ihre Gruppierungen einkreisen. [[gsm-2024-4 17]] [[gsm-2024-4 23]]
-- **Fordern:** Zahlen mit Bedingungen finden (Quersumme 9, nur ungerade Ziffern), Zahlenraum erweitern (bis 1000 erkunden). [[ohne Beleg]]
 
 ## Wortschatz
 - Zehner: Bündel aus 10 Einern

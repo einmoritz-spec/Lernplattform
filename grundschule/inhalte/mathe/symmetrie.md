@@ -46,9 +46,6 @@ Die Grundtypen der Symmetrie- oder Kongruenzabbildungen sind Spiegelung, Drehung
 
 Werden zwei Achsenspiegelungen nacheinander ausgeführt, entsteht eine **Drehung**, wenn sich die Achsen schneiden (um den Schnittpunkt, mit dem doppelten Winkel zwischen den Achsen), und eine **Verschiebung**, wenn die Achsen parallel sind (um den doppelten Abstand der Achsen). [[pkcsy2 7]]
 
-### Wie viele Symmetrieachsen?
-Manche Figuren haben mehrere Achsen (Quadrat 4, Rechteck 2, gleichseitiges Dreieck 3, Kreis unendlich viele – jede Gerade durch den Mittelpunkt), andere keine (z. B. ein Parallelogramm, das weder Rechteck noch Raute ist). Die Diagonalen eines Rechtecks sind keine Symmetrieachsen, es sei denn, es ist ein Quadrat. [[ohne Beleg]]
-
 ### Warum Symmetrie?
 Symmetrische Figuren und Objekte sind nicht nur ein wesentlicher Bestandteil unserer Umwelt, sondern offenbar auch von zentraler Bedeutung für unser räumliches Auffassungs- und Gliederungsvermögen. Dies zeigt sich zum Beispiel darin, dass symmetrische Figuren auf Grund ihrer Struktur vom Gehirn schneller analysiert und gespeichert werden können als asymmetrische. Darüber hinaus liegt dem symmetrischen Aufbau von Objekten meist eine bestimmte **Zweckmäßigkeit** zugrunde: Eine Schaukel benötigt beispielsweise zwei gleich lange Seile, um stabil und flüssig schwingen zu können. [[pkcfsb 1]]
 
@@ -101,12 +98,6 @@ Es sollte keine Beschränkung der unterrichtlichen Untersuchungen auf „Achsens
 - **Spieglein, Spieglein …** (Kl. 2–3): Mit dem Spiegel verdoppeln: Verdopplungsaufgaben legen, ausstellen und besprechen. [[gm-89 26–27]]
 - **„Das vierte Bild ist wie das erste“** (Kl. 3–4): Mehrfaches Spiegeln und Drehen an vier transparenten 5×5-Geobrettern. Spannregeln und eine Notationsform werden gemeinsam vereinbart. [[gm-74 28–31]]
 
-### Weitere Ideen
-- **Symmetrie-Fotojagd:** Symmetrische Dinge im Schulgelände fotografieren. [[ohne Beleg]]
-- **Buchstaben-Forschung:** Welche Buchstaben sind symmetrisch (waagerechte, senkrechte Achse)? [[ohne Beleg]]
-- **Mandalas:** Muster mit Dreh- und Spiegelsymmetrie zeichnen. [[ohne Beleg]]
-- **Wörter spiegeln:** Mit dem Spiegel „OTTO“ oder „TOT“ untersuchen. [[ohne Beleg]]
-
 ### Aus „Rechnen mit Rico Schnabel“ (Mildenberger) [[rsg 44–46]]
 - **Klecksbilder und Faltschnitte (Klasse 1):** Figuren mit der passenden Schneidevorlage verbinden; Tiere symmetrisch ergänzen (passende Hälfte ankreuzen) und Figuren mit Legeplättchen spiegelgleich nachlegen und anmalen. [[mat rsg:1]] [[mat rsg:2]] [[mat rsg:3]]
 
@@ -116,15 +107,11 @@ Es sollte keine Beschränkung der unterrichtlichen Untersuchungen auf „Achsens
 
 ## Spiele und Methoden
 - **Plakat als Wissensspeicher:** Zum Abschluss die Eigenschaften achsensymmetrischer Figuren auf dem Plakat mit den Kinderfiguren festhalten und Tipps formulieren, woran man erkennt, welche Figur achsensymmetrisch ist. [[pkcfsu 7–8]]
-- **Spiegelbild-Tanz:** Ein Kind bewegt sich, das andere spiegelt. [[ohne Beleg]]
-- **Gitterbilder spiegeln:** Partner ergänzt die Hälfte. [[ohne Beleg]]
-- **Symmetrie-Memory:** Figur und passende Spiegelfigur. [[ohne Beleg]]
 
 ## Differenzierung
 - **Natürliche Differenzierung:** Da die herzustellenden Figuren nicht vorgegeben sind, bestimmen die Kinder den Schwierigkeitsgrad selbst; Entdeckungen dürfen auch gezeichnet werden. [[pkcfsu 3]]
 - **Tipp-Karten:** Tipp 1 – „Zeichne die Symmetrieachse (die Faltkante) in die aufgeklappten Figuren ein. Vergleiche dann die linke Hälfte der Figuren mit dem Faltschnitt.“ Tipp 2 – „Nimm dir einen Spiegel und halte ihn an den Faltschnitt. Nun kannst du sehen, wie die aufgeklappte Figur aussehen muss.“ [[pkcfsu 6–7]]
 - **Wahl des Niveaus:** Die Arbeitsblätter A6a und A6b (Stein bzw. Feder) wählen die Kinder selbst; Kontrollblätter liegen bereit. [[pkcfsu 7]]
-- **Fordern:** Figuren mit mehreren Achsen, Drehsymmetrie, schräge Achsen. [[ohne Beleg]]
 
 ## Wortschatz
 - achsensymmetrisch: Die Figur lässt sich so falten, dass beide Hälften genau aufeinanderliegen

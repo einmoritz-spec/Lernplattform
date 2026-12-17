@@ -20,13 +20,6 @@ Drei grundlegende Ideen des Messens:
 
 Zumindest die dritte Idee ist mit nicht-normierten Maßeinheiten (Stifte, Handspannen) nicht zu verwirklichen: Wenn eine Länge nicht genau durch ein Vielfaches der gewählten Einheit ausgemessen werden kann, muss diese Einheit systematisch zerlegt werden, um auch den „Rest“ der Länge erfassen zu können. [[pkemila2 1]]
 
-### Stufen beim Einführen eines Größenbereichs
-Kinder durchlaufen typischerweise diese Stufen: [[ohne Beleg]]
-1. **Direkt vergleichen** (Stifte nebeneinanderlegen)
-2. **Indirekt vergleichen** (mit einem Band)
-3. Mit **Körpermaßen** messen (Spanne, Elle, Schritt, Fuß) – und feststellen, dass die Ergebnisse verschieden sind
-4. Mit **genormten Einheiten** messen: Millimeter, Zentimeter, Dezimeter, Meter, Kilometer
-
 ### Ziele beim Messen
 In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Größen sollen verglichen, geordnet und gemessen werden. Dabei sollen die Kinder alltagstaugliche Stützpunktvorstellungen entwickeln und nutzen. Das Kind ist in der Lage, … [[pkdwgroessen 1]]
 - eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen). [[pkdwmessen 1]]
@@ -81,11 +74,6 @@ Das Domino „Längen“ übt 1 mm, 1 cm, 1 m, 1 km und die Wörter **die Länge
 - Das Kind weiß nicht, dass oder wie es die Maßzahl beim Verändern der Maßeinheit mit der Umrechnungszahl multiplizieren oder durch diese dividieren muss. [[pkemila2 1]]
 - Unverstandene Regeln („Komma verschieben“) führen zu Fehlern wie 6,7 cm mal 100 = 6,700 cm. [[pkemila5 1]]
 
-### Weitere
-- Messen beginnt am Linealrand oder bei 1. [[ohne Beleg]]
-- Einheiten werden weggelassen („Der Tisch ist 80 lang“). [[ohne Beleg]]
-- Gemischte Angaben werden falsch umgewandelt (1 m 5 cm wird als 15 cm statt 105 cm geschrieben). [[ohne Beleg]]
-
 ## Bilder
 ![Lineal](mathe/laengen.svg)
 
@@ -108,17 +96,8 @@ Das Domino „Längen“ übt 1 mm, 1 cm, 1 m, 1 km und die Wörter **die Länge
 - **Klassenraum ausmessen:** Das Tafellineal wird an einer Seite des Klassenraumes angelegt, jeweils genau dort, wo das vorherige Messen endete; mitzählen, wie oft es angelegt wurde. Bleibt eine kleine Lücke, muss eine kleinere Einheit dazu genommen werden. [[pkepkmk 1]]
 - **Welche Maßeinheit?** Lückensätze mit passenden Einheiten ergänzen („Ein Lineal ist 30 ___ lang.“). [[mat pkepkeinh:1]]
 
-### Weitere Ideen
-- **Körpermaße-Tag:** Tisch mit Spannen, Klassenraum mit Schritten messen – warum kommen verschiedene Zahlen heraus? [[ohne Beleg]]
-- **Meterband-Ausstellung:** Gegenstände sammeln, die etwa 1 m, 10 cm, 1 cm lang sind. [[ohne Beleg]]
-- **Weitsprung-Messung:** Sprungweiten messen und in Tabellen eintragen. [[ohne Beleg]]
-- **Schulweg messen:** Wie viele Schritte, wie viele Meter? [[ohne Beleg]]
-- **Messen im Schulgarten:** Beetlängen, Pflanzenhöhen und Wuchs im Jahr. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Domino „Längen“:** Passende Karten aneinanderlegen, bis die Ziel-Karte erreicht wird. [[pkddomlaengen 1]]
-- **Schätzduell:** Länge eines Gegenstands schätzen, wer am besten liegt, gewinnt. [[ohne Beleg]]
-- **Einheiten-Quiz:** „Ist ein Auto 4 cm, 4 dm oder 4 m lang?“ [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Lineal mit Markierungen, Umrechnungstabelle, Maßband, Tipp-Karte mit Vergleichslängen.
