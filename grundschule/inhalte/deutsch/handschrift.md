@@ -5,37 +5,50 @@ klassen: 1, 2, 3, 4
 kurz: Grundschrift, verbundene Schrift, Stifthaltung, Lineatur und flüssiges, leserliches Schreiben.
 lehrplan: lsa-d12-schrift, lsa-d34-schrift, he-d-schreiben-texte, th26-d-9, th10-d-8, kmk-d-sc1
 bild: deutsch/schrift.svg
-schlagworte: Grundschrift, Schulausgangsschrift, Lateinische Ausgangsschrift, vereinfachte Ausgangsschrift, Stifthaltung, Lineatur, Schreibmotorik, Handschrift
+schlagworte: Wendebogen, Gemischt-Antiqua, Siegener Erklärung, teilverbunden, Grundschrift, Schulausgangsschrift, Lateinische Ausgangsschrift, vereinfachte Ausgangsschrift, Stifthaltung, Lineatur, Schreibmotorik, Handschrift
 ---
 ## Sachinfo
 Ziel ist eine **individuelle, leserliche und flüssige Handschrift**.
 
 ### Schreiben lernen mit der Hand
-Handschrift ist **Feinmotorik, Wahrnehmung und Denken** zugleich. Sie muss lesbar, flüssig und mit der Zeit zügig sein. Das Lernen beginnt mit **Schwungübungen**, geht über **Buchstabenformen** zu **Wörtern und Sätzen** und mündet in eine persönliche, gut lesbare **Handschrift**. Dabei orientieren sich Kinder an der **Lineatur** (Ober-, Mittel- und Unterlänge); Buchstaben werden in festgelegter **Bewegungsrichtung** geschrieben.
+Handschrift ist **Feinmotorik, Wahrnehmung und Denken** zugleich. Sie muss lesbar, flüssig und mit der Zeit zügig sein. Das Lernen beginnt mit **Schwungübungen**, geht über **Buchstabenformen** zu **Wörtern und Sätzen** und mündet in eine persönliche, gut lesbare **Handschrift**. Dabei orientieren sich Kinder an der **Lineatur** (Ober-, Mittel- und Unterlänge); Buchstaben werden in festgelegter **Bewegungsrichtung** geschrieben. Das Grundschrift-Konzept lässt Kinder anfangs ohne Lineatur oder nur auf einer Grundlinie schreiben, weil das genaue Einpassen zwischen die Linien der Klasse-1-Lineatur den Schwung bremst. [[gsv13 13]]
 
 ### Schriftformen
-Genutzt werden unterschiedliche Ausgangsschriften: **Grundschrift** (Druckschrift mit Ausgangsschwüngen, aus der sich verbundene Formen entwickeln), **Druckschrift** als Erstschrift, **Schulausgangsschrift (SAS)**, **Lateinische Ausgangsschrift (LA)**, **Vereinfachte Ausgangsschrift (VA)**. Die Länder regeln das unterschiedlich:
-- **Sachsen-Anhalt:** Kinder lernen die Grundschrift.
-- **Hessen** und **Thüringen:** Die Schulen wählen; verbreitet sind Druckschrift als Erstschrift und danach eine verbundene Schrift oder ebenfalls die Grundschrift.
+In fast allen Bundesländern lernen die Kinder zuerst die **Druckschrift** (Fachname: *Gemischt-Antiqua*); bisher folgte meist am Ende des 1. oder im 2. Schuljahr ein Schreiblehrgang mit einer verbundenen Ausgangsschrift. [[barkow15 12]] [[gsv13 3]] Zur Wahl stehen drei verbundene Ausgangsschriften und die Grundschrift:
+- **Lateinische Ausgangsschrift (LA):** nach dem Zweiten Weltkrieg aus der Deutschen Normalschrift von 1941 übernommen; verschnörkelte Großbuchstaben, viele Deckstriche. [[siegen19 3]] [[barkow15 13]]
+- **Vereinfachte Ausgangsschrift (VA):** 1972 in der Bundesrepublik eingeführt; Großbuchstaben den Druckbuchstaben angepasst, alle Kleinbuchstaben beginnen und enden an der Mittellinie (z. B. „Köpfchen-e“). [[siegen19 3–4]]
+- **Schulausgangsschrift (SAS):** 1968 in der DDR eingeführt; Kleinbuchstaben ähnlich der LA, schlichte Großbuchstaben. [[siegen19 4–5]]
+- **Grundschrift:** vom Grundschulverband entwickelt; eine an der Leseschrift orientierte Schreibschrift. Kleinbuchstaben, die in der Leseschrift rechts mit einem Abstrich enden, erhalten einen **Wendebogen**, der zur Verbindung mit dem nächsten Buchstaben anregen kann. In einer zweiten Phase erproben die Kinder Verbindungen und Buchstabenvarianten und entwickeln daraus ihre individuelle Handschrift – ohne zweite Ausgangsschrift. [[gsv13 4–5]]
 
-Wichtig ist, was an der Schule vereinbart ist.
+Die Länder regeln das unterschiedlich: In **Sachsen-Anhalt** schreiben die Kinder in teil- oder unverbundener **Grundschrift**. [[lpdlsa26 17]] In **Thüringen** lernen sie eine unverbundene oder teilverbundene Erstschrift; auf dem Weg zu einer verbundenen, flüssigen Handschrift kann eine bewegungsgünstige, formklare Übergangsschrift dienen. Maßgeblicher als die gewählte Schriftform ist die Qualität des Handschreibunterrichts. [[lpdth26 19]] Wichtig ist, was an der Schule vereinbart ist.
+
+### Verbunden oder unverbunden?
+Die Frage ist fachlich umstritten, und belastbare Forschung zu Schulschriften gibt es bisher wenig. [[barkow15 13–14]]
+- **Für eine verbundene Schrift von Anfang an** plädiert die *Siegener Erklärung* (2019), konkret für die SAS als erste und einzige Schrift: Druckbuchstaben würden oft ohne feste Bewegungsrichtung abgemalt, und der spätere Wechsel zur verbundenen Schrift sei eine Zusatzbelastung. [[siegen19 2–3, 5]] Bei der Grundschrift würden Verbindungen nicht systematisch gelehrt, sodass viele Kinder unverbunden weiterschrieben. [[siegen19 4]]
+- **Gegen eine normierte Ausgangsschrift** argumentiert Barkow (2015): Die Umstellung binde Aufmerksamkeit, die beim Textschreiben fehlt; viele kehren später zur Druckschrift zurück, und handgeschriebene Druckschrift gilt meist als leichter lesbar. Auch geübte Schreiber verbinden selten mehr als drei bis vier Buchstaben, bevor sie den Stift abheben. [[barkow15 12–13]]
+- **Befund:** Von 336 Viertklässlern, die alle die VA gelernt hatten, schrieben am Ende der Grundschulzeit 49 % verbunden, 29 % unverbunden und 18 % teilverbunden. Unverbundene und teilverbundene Schriften waren im Durchschnitt schneller und stärker automatisiert – die Bewegung läuft dort in der Luft weiter. [[odersky18 20]] Ob der Umweg über eine verbundene Schrift das flüssige Schreiben fördert, ließ sich nicht klären. [[odersky18 21]]
 
 ### Körperhaltung und Stifthaltung
 - **Schreibhaltung:** gerader Rücken, aufrecht sitzen, beide Füße am Boden, Blatt/Heft leicht schräg
 - **Stifthaltung:** Dreipunktgriff, Stift locker mit drei Fingern halten
-- **Linkshänder:** brauchen Platz links, Heft nach rechts gedreht, Stift weiter oben fassen, damit sie das Geschriebene nicht verdecken; spezielle Füller. Sie dürfen nicht umgewöhnt werden.
+- **Linkshänder:** brauchen Platz links, Heft nach rechts gedreht, Stift weiter oben fassen, damit sie das Geschriebene nicht verdecken; spezielle Füller. Sie dürfen nicht umgewöhnt werden. Ihre Schreibbewegung ist eine Schub- statt einer Zugbewegung und stellt eigene Anforderungen an die Schreibmotorik. [[lpdth26 19]]
 
 Eine **entspannte Haltung** beugt Verkrampfung vor.
 
 ### Schreibmotorik und Automatisierung
 Handschreiben ist eine **hierarchieniedrige** Tätigkeit: Geübte Schreiber denken nicht mehr über Form und Bewegungsablauf der Buchstaben nach. Erst diese Automatisierung macht Kapazität frei für das Planen und Formulieren eines Textes. Kinder, die nicht automatisiert schreiben, zeigen auch geringere Rechtschreibleistungen, und schwer lesbare Schrift führt nachweislich zu schlechteren Bewertungen des Inhalts. Am Anfang gleicht das Schreiben eher einem Abzeichnen aus Geraden, Schrägen, Kreisen und Bögen; zum flüssigen Schreiben braucht es schwungvolle, bewegungsgünstige Abläufe. Die Schreibmotorik umfasst vier Teilkompetenzen: **Schreibdruck dosieren**, **Schreibtempo steuern**, **Form üben** (gut lesbare Grundformen) und **Schreibrhythmus finden** (gleichmäßige, flüssige Bewegungen). Die persönliche Handschrift entwickelt sich bis weit in die Sekundarstufe und braucht dabei Anleitung und Begleitung. [[gd-88 4–5]] [[gsm-2024-5 34]]
 
+Flüssigkeit lässt sich objektiv nur mit einer digitalen Aufzeichnung der Schreibbewegung messen; routinierte Erwachsene schreiben mit einer Frequenz von 4–6 Hertz. In einer Studie mit Viertklässlern unterschieden sich die Klassen stark – ein Hinweis darauf, wie wichtig der Unterricht der einzelnen Lehrkraft ist. [[odersky18 19–20]] Lehrkräfte sollten Schwierigkeiten im Schreibablauf früh erkennen und zu geeigneten Bewegungsabläufen verhelfen, denn motorische Abläufe verfestigen sich schnell und lassen sich dann nur mit großem Aufwand ändern. [[ossner15 17]]
+
 ### Digital und analog
 Auch im digitalen Zeitalter bleibt die Handschrift wichtig: Sie fördert **Gedächtnis und Textverständnis**. Aus schulischer Sicht sind besonders eine lesbare Schrift und die Kompetenz, flüssig (und damit schnell) schreiben zu können, von Bedeutung: Das, was die Lehrkraft lesen kann, kann sie werten; das, was der Lernende schnell mitschreiben kann, kann er sich zu Hause noch einmal ansehen. [[gsm-2024-5 12]] Wie sich flüssiges Schreiben gezielt üben lässt, steht unter [Schreibflüssigkeit](#/thema/deutsch/schreibprozess). Tastaturschreiben ergänzt sie später (siehe Digital schreiben).
+
+Ob Handschreiben dem Tastaturschreiben überlegen ist, lässt sich nach der Forschungslage nicht eindeutig sagen: Den Vorteil handschriftlicher Notizen bei Studierenden führt die Studie auf das langsamere Schreiben zurück, das zum Auswählen und Umformulieren zwingt. [[bulut19 4]] Kinder mit Lese-Rechtschreib-Schwierigkeiten schrieben mit der Tastatur schneller und längere Texte, weil das Arbeitsgedächtnis entlastet wird. [[bulut19 5]] Am meisten profitieren Kinder, die beide Techniken lernen. [[bulut19 13]]
 
 > Handschrift und Tastaturschreiben ergänzen sich – beide werden in der Grundschule geübt.
 
 ## Typische Fehler
+- Druckbuchstaben werden ohne feste Bewegungsrichtung abgemalt (z. B. ein Kringel mit Strich, mal oben, mal unten begonnen); Formen, Größen und Abstände geraten dann ungleich. [[siegen19 2–3]]
 - Verkrampfte Stifthaltung führt zu schneller Ermüdung.
 - Buchstaben werden „gemalt“ statt in einem Bewegungsfluss geschrieben.
 - Ober- und Unterlängen werden nicht beachtet.

@@ -6,7 +6,7 @@ kurz: Nach kurzem Vokal oft Doppelkonsonant, ck oder tz; langes i meist ie.
 lehrplan: lsa-d34-rs, he-d-schreibnormen, th26-d-11, th26-d-betrachten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/doppel.svg
 buch: ssf 19, 26–27, 39, 42 | gwb 204, 207 | hgr 8–9, 11, 20, 48–49, 56–57 | rdrreg 38–39, 37, 34–35
-schlagworte: Doppelkonsonant, Schärfung, ck, tz, langer Vokal, kurzer Vokal, ie, Dehnungs-h, Doppelvokal, Silbe, silbentrennendes h, silbeninitiales h, Merkwort, Silbenhäuschen
+schlagworte: Silbengelenk, Schärfungsschreibung, Doppelkonsonant, Schärfung, ck, tz, langer Vokal, kurzer Vokal, ie, Dehnungs-h, Doppelvokal, Silbe, silbentrennendes h, silbeninitiales h, Merkwort, Silbenhäuschen
 ---
 ## Sachinfo
 ### Ein oder zwei Konsonanten?
@@ -25,12 +25,15 @@ Das orthografische Prinzip dient in erster Linie dazu, für Leserinnen und Leser
 
 Das sog. **Dehnungs-h** (*fährt, fah-ren*) wird in der Grundschule als Ausnahme bzw. **Merkwort** behandelt. Wichtig ist, von Anfang an zu thematisieren, dass wir nicht schreiben, wie wir sprechen; orthografische Markierungen sollten an geschriebenen Wörtern erforscht werden. [[hgr 9]]
 
-Das h „dehnt“ dabei nichts: Es wird nicht gesprochen. Steht nach einem betonten langen Vokal *l, m, n* oder *r*, wird in vielen, aber nicht in allen Wörtern ein h eingefügt (*Sohn, Uhr*, aber *Blume, Nadel*). [[rdrreg 38–39]] Davon zu unterscheiden ist das **silbeninitiale h** (*ge-hen, Kü-he*), das die Silbenfuge markiert. [[rdrreg 37]] [[gd-74 18]]
+Der Begriff **Dehnungs-h** ist etabliert, aber sachlich unzutreffend: Das h dehnt nicht, sondern kennzeichnet unter bestimmten Bedingungen die offene Silbe – der Vokal davor ist gespannt und lang zu lesen. Es steht nur vor *l, m, n, r* und auch dort nur in etwa der Hälfte der möglichen Fälle (*Sohle, nehmen, wohnen*, aber *Schule, Name, Krone*); es gehört deshalb zum wenig systematischen Randbereich der Orthografie. [[mueller10 46]] [[rdrreg 38–39]] Das h in *Huhn* steht für keinen Laut, sondern zeigt die Gespanntheit des vorausgehenden Vokals an. [[bredel11 231]] Davon zu unterscheiden ist das **silbeninitiale h** (*ge-hen, Kü-he*), das die Silbenfuge markiert. [[rdrreg 37]] [[gd-74 18]]
 
 ### „Lang“ und „kurz“ – genauer betrachtet [[hgr 56]]
 Sogenannte „lange“ und „kurze“ Vokale unterscheiden sich **nicht in der zeitlichen Länge** bei der Aussprache: Man kann auch sogenannte kurze Vokale langandauernd aussprechen (*Soooonne*). Dem Graphem *o* in *Sonne* und *Ofen* entsprechen vielmehr qualitativ ganz unterschiedliche Vokale. Kinder sollten deshalb nicht auf die zeitliche Länge der Vokale hingewiesen werden (z. B. mit Gummibändern), sondern auf die **Kiefer-/Mundöffnung**, die **Zungenlage** bzw. die **Anspannung der Lippen** (gespannt – ungespannt). Der Einfachheit halber werden die Begriffe „langer“ / „kurzer“ Vokal trotzdem benutzt. [[hgr 9]]
 
 Das Phänomen der Doppelkonsonanten wird auch mit der **Silbenstruktur** zweisilbiger Grundwörter erklärt, die auf der ersten Silbe betont sind; silbenorientierte Ansätze veranschaulichen das z. B. mit **Silbenhäuschen**. In betonten Silben kann die Aussprache des Vokals markiert sein, z. B. „kurze“ Vokale durch zwei folgende Konsonanten (Silbenanfangs- und -endrand) wie in *Mutter*. [[hgr 9]]
+
+### Zwei Erklärungen für Doppelkonsonanten
+Der **quantitätsbasierte** Ansatz liegt dem amtlichen Regelwerk zugrunde: Folgt im Wortstamm auf einen betonten kurzen Vokal nur ein einzelner Konsonant, wird der Konsonantenbuchstabe verdoppelt. Die Regel hat vier Bedingungen (kurzer Vokal, nur ein folgender Konsonant, Wortstamm, betonte Silbe) – ein kurzer Vokal allein reicht also nicht. [[riegler19 3–4]] **Silbenbasierte** Ansätze (z. B. Eisenberg) deuten Doppelkonsonanten als Markierung eines **Silbengelenks**: Ein Konsonant gehört zugleich zur betonten ersten und zur unbetonten zweiten Silbe (*ken-nen*). Wegen der Stammkonstanz bleibt die Schreibung auch in *er kennt*; einsilbige Formen werden aus der zweisilbigen hergeleitet (*Bett*, weil *Betten*). [[riegler19 4]] Die Zuordnung „offene Silbe – langer Vokal, geschlossene Silbe – kurzer Vokal“ trifft auf über 90 % der deutschen Wörter zu. [[mueller10 43]]
 
 **Sprechsilben** (*Pu-ppe, we-tten*) kann man hören, besonders beim Rufen, Klatschen, Singen und Schwingen; für die Rechtschreibung sind sie nur beschränkt hilfreich. Das Sprechen von *Mut-ter, Pup-pe, Wet-ter* zum Erwerb der Doppelkonsonanz erfordert hingegen eine „künstliche“ Rechtschreibsprache (Pilotsprache) und kann leicht zu Fehlern führen (*Sal-lat*). **Schreibsilben** (*fah-ren, ge-hen, Pup-pe, Küs-te, We-cker*) dienen der Trennung am Zeilenende – man muss sie lernen. [[hgr 57]]
 
@@ -38,7 +41,7 @@ Das Phänomen der Doppelkonsonanten wird auch mit der **Silbenstruktur** zweisil
 Fremdwörter, Funktionswörter und Ausnahmen werden als Merkwörter gelernt – in der Grundschule z. B. auch Wörter mit Dehnungs-h. [[hgr 11]]
 
 Wörter mit schwierigen Lauten musst du üben und auswendig lernen: [[gwb 207]]
-- **Wörter mit doppeltem Vokal:** *der Aal, der Saal, das Haar, der See, die Beere, leer, das Boot, das Moos, der Zoo* [[gwb 207]]
+- **Wörter mit doppeltem Vokal:** *der Aal, der Saal, das Haar, der See, die Beere, leer, das Boot, das Moos, der Zoo* [[gwb 207]] – Doppelvokale stehen bis auf *leer* nur in Nomen; *i* und *u* werden nie verdoppelt. [[mueller10 46]]
 - **Wörter mit Dehnungs-h:** *der Lohn, der Lehrer, die Uhr, fehlen, fahren, stöhnen, hohl, ihm* [[gwb 207]]
 - **Wörter mit langem I/i statt ie:** *wir, dir, der Tiger, der Biber, der Igel, die Primel, das Kino* – „Den Tiger sprich mit langem i, jedoch mit ie schreib ihn nie.“ [[gwb 204, 207]]
 
@@ -58,6 +61,7 @@ Verdoppelt wird nur, wenn im Wortstamm auf den betonten kurzen Vokal ein einzeln
 Deshalb steht nach *l, n, r* nie *tz* oder *ck* (*Wolke, Herz, Pilz*): Dort folgen schon zwei Konsonanten.
 
 ## Typische Fehler
+- Falsche Regel, die sich Kinder selbst zurechtlegen oder von Eltern lernen: „Nach kurzem Selbstlaut steht immer ein doppelter Mitlaut.“ Lehrkräfte sollten solche Regeln erkennen und korrigieren. [[mann10 17]]
 ### Aus der Handreichung [[hgr 57]]
 - *konte, betrift* – Verdopplung vergessen (Anschlussaufgabe zum Ableiten und zu Doppelkonsonanten möglich). [[hgr 19]]
 - *Tirweld, ferabschidet, zimlich* – ie vergessen (Information, dass das gespannte „lange“ /i:/ meist als ie geschrieben wird). [[hgr 19]]

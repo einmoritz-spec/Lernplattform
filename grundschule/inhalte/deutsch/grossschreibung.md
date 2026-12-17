@@ -76,6 +76,7 @@ Wörter anderer Wortarten werden großgeschrieben, wenn sie als Nomen gebraucht 
 > Die satzinterne Großschreibung ist das auffälligste Kennzeichen der deutschen Schrift im Vergleich zu anderen Alphabetschriften.
 
 ## Typische Fehler
+- Falsche Regel, die sich Kinder selbst zurechtlegen oder von Eltern lernen: „Ein Wort wird großgeschrieben, wenn man *der, die* oder *das* davorsetzen kann.“ Lehrkräfte sollten solche Regeln erkennen und korrigieren. [[mann10 17]]
 ### Aus dem Buch
 - Artikel steht nicht direkt vor dem Nomen: *Die Verrückte maus läuft weg.* [[hgr 10]]
 - Bei schon vorhandenem Attribut wird das falsche Wort großgeschrieben: *Die Katze frisst coole Graue mäuse.* [[hgr 11]]

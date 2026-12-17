@@ -12187,5 +12187,403 @@
       "url": "https://www.anl.bayern.de/projekte/tierelive/doc/06_amphibien_a3.pdf"
     },
     "web": true
+  },
+  {
+    "id": "barkow15",
+    "kurz": "Barkow 2015: Ausgangsschrift nein",
+    "titel": "Von Hand schreiben lernen ja – Ausgangsschrift nein",
+    "autoren": "Barkow, I.",
+    "verlag": "Schneider Verlag Hohengehren",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 5,
+    "versatz": -9,
+    "drive": "",
+    "pdf": "literatur/deutsch/barkow15.pdf",
+    "apa": {
+      "autoren": [
+        "Barkow, I."
+      ],
+      "zs": {
+        "name": "Didaktik Deutsch",
+        "jg": "20",
+        "heft": "39",
+        "seiten": "11–14"
+      }
+    }
+  },
+  {
+    "id": "ossner15",
+    "kurz": "Ossner 2015: Handschreiben",
+    "titel": "Das Neueste ist manchmal der Feind des Besseren",
+    "autoren": "Ossner, J.",
+    "verlag": "Schneider Verlag Hohengehren",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 5,
+    "versatz": -13,
+    "drive": "",
+    "pdf": "literatur/deutsch/ossner15.pdf",
+    "apa": {
+      "autoren": [
+        "Ossner, J."
+      ],
+      "zs": {
+        "name": "Didaktik Deutsch",
+        "jg": "20",
+        "heft": "39",
+        "seiten": "15–18"
+      }
+    }
+  },
+  {
+    "id": "bulut19",
+    "kurz": "Faktencheck Handschrift (Mercator)",
+    "titel": "Handschrift in der digitalisierten Welt – Faktencheck",
+    "autoren": "Bulut, N.",
+    "verlag": "Mercator-Institut für Sprachförderung und Deutsch als Zweitsprache, Köln",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 20,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/bulut19.pdf",
+    "apa": {
+      "autoren": [
+        "Bulut, N."
+      ],
+      "zusatz": "Faktencheck",
+      "verlag": "Mercator-Institut für Sprachförderung und Deutsch als Zweitsprache"
+    }
+  },
+  {
+    "id": "siegen19",
+    "kurz": "Siegener Erklärung zur Handschrift",
+    "titel": "Jedes Kind muss eine verbundene Handschrift lernen! Siegener Erklärung zur Schrift in der Schule",
+    "autoren": "Steinig, W.; Eisfeld, K.; Oehme, V.; Schulze Brüning, M.-A.",
+    "verlag": "",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/siegen19.pdf",
+    "apa": {
+      "autoren": [
+        "Steinig, W.",
+        "Eisfeld, K.",
+        "Oehme, V.",
+        "Schulze Brüning, M.-A."
+      ],
+      "zusatz": "Positionspapier der Arbeitsgruppe „Schrift in der Schule“"
+    }
+  },
+  {
+    "id": "gsv13",
+    "kurz": "Grundschrift – Warum und Wie (Grundschulverband)",
+    "titel": "Grundschrift – Warum und Wie",
+    "autoren": "",
+    "verlag": "Grundschulverband, Frankfurt am Main",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 24,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "literatur/deutsch/gsv13.pdf",
+    "apa": {
+      "org": "Grundschulverband",
+      "zusatz": "Grundschule aktuell Spezial, Mai 2013",
+      "url": "https://www.die-grundschrift.de"
+    }
+  },
+  {
+    "id": "odersky18",
+    "kurz": "Odersky 2018: Flüssiges Schreiben",
+    "titel": "Flüssiges Schreiben = verbundenes Schreiben? Zur Automatisierung der Schriften am Ende der Grundschulzeit",
+    "autoren": "Odersky, E.",
+    "verlag": "Friedrich Verlag",
+    "jahr": "2018",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 4,
+    "versatz": -17,
+    "drive": "",
+    "pdf": "literatur/deutsch/odersky18.pdf",
+    "apa": {
+      "autoren": [
+        "Odersky, E."
+      ],
+      "zs": {
+        "name": "Die Grundschulzeitschrift",
+        "heft": "308",
+        "seiten": "18–21"
+      }
+    }
+  },
+  {
+    "id": "mueller10",
+    "kurz": "Müller 2010: Rechtschreiben lernen (Auszug)",
+    "titel": "Rechtschreiben lernen. Die Schriftstruktur entdecken – Grundlagen und Übungsvorschläge (Auszug S. 38–51)",
+    "autoren": "Müller, A.",
+    "verlag": "Klett/Kallmeyer, Seelze",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/mueller10.pdf",
+    "apa": {
+      "autoren": [
+        "Müller, A."
+      ],
+      "titel": "Rechtschreiben lernen: Die Schriftstruktur entdecken – Grundlagen und Übungsvorschläge",
+      "zusatz": "Auszug S. 38–51",
+      "verlag": "Klett/Kallmeyer"
+    },
+    "seitenkarte": {
+      "38": 1,
+      "39": 1,
+      "40": 2,
+      "41": 2,
+      "42": 3,
+      "43": 3,
+      "44": 4,
+      "45": 4,
+      "46": 5,
+      "47": 5,
+      "48": 6,
+      "49": 6,
+      "50": 7,
+      "51": 7
+    }
+  },
+  {
+    "id": "bredel11",
+    "kurz": "Bredel/Fuhrhop/Noack 2011: Glossar",
+    "titel": "Wie Kinder lesen und schreiben lernen (Auszug: Glossar)",
+    "autoren": "Bredel, U.; Fuhrhop, N.; Noack, C.",
+    "verlag": "Francke (UTB), Tübingen",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/bredel11.pdf",
+    "apa": {
+      "autoren": [
+        "Bredel, U.",
+        "Fuhrhop, N.",
+        "Noack, C."
+      ],
+      "titel": "Wie Kinder lesen und schreiben lernen",
+      "zusatz": "Auszug: Glossar",
+      "verlag": "Francke"
+    },
+    "seitenkarte": {
+      "224": 1,
+      "225": 1,
+      "226": 2,
+      "227": 2,
+      "228": 3,
+      "229": 3,
+      "230": 4,
+      "231": 4,
+      "232": 5,
+      "233": 5,
+      "234": 6,
+      "235": 6
+    }
+  },
+  {
+    "id": "mann10",
+    "kurz": "Mann 2010: Strategiebasiertes Rechtschreiblernen (Auszug)",
+    "titel": "Strategiebasiertes Rechtschreiblernen (Auszug S. 16–19)",
+    "autoren": "Mann, C.",
+    "verlag": "Beltz, Weinheim",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/mann10.pdf",
+    "apa": {
+      "autoren": [
+        "Mann, C."
+      ],
+      "titel": "Strategiebasiertes Rechtschreiblernen",
+      "zusatz": "Auszug S. 16–19",
+      "verlag": "Beltz"
+    },
+    "seitenkarte": {
+      "16": 1,
+      "17": 1,
+      "18": 2,
+      "19": 2
+    }
+  },
+  {
+    "id": "riegler19",
+    "kurz": "Riegler u. a. 2019: Doppelkonsonanten im Unterricht",
+    "titel": "Wie Primarlehrpersonen Unterricht zur Doppelkonsonantenschreibung gestalten",
+    "autoren": "Riegler, S.; Wiprächtiger-Geppert, M.; Schmidt, R.",
+    "verlag": "leseforum.ch",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 15,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/deutsch/riegler19.pdf",
+    "apa": {
+      "autoren": [
+        "Riegler, S.",
+        "Wiprächtiger-Geppert, M.",
+        "Schmidt, R."
+      ],
+      "zs": {
+        "name": "leseforum.ch",
+        "heft": "3"
+      },
+      "url": "https://www.leseforum.ch"
+    }
+  },
+  {
+    "id": "fix04",
+    "kurz": "Fix 2004: Diktatkritik",
+    "titel": "Funktionen des Diktats und Diktatkritik",
+    "autoren": "Fix, M.",
+    "verlag": "Westermann",
+    "jahr": "2004",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 3,
+    "versatz": -7,
+    "drive": "",
+    "pdf": "literatur/deutsch/fix04.pdf",
+    "apa": {
+      "autoren": [
+        "Fix, M."
+      ],
+      "zs": {
+        "name": "Grundschule",
+        "heft": "1",
+        "seiten": "8–10"
+      }
+    }
+  },
+  {
+    "id": "neub21",
+    "kurz": "Neubauer 2021: Rechtschreibdiagnostik",
+    "titel": "Rechtschreibdiagnostik: Lernprozesse verstehen und unterstützen",
+    "autoren": "Neubauer, S.",
+    "verlag": "Westermann",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 6,
+    "versatz": -34,
+    "drive": "",
+    "pdf": "literatur/deutsch/neub21.pdf",
+    "apa": {
+      "autoren": [
+        "Neubauer, S."
+      ],
+      "zs": {
+        "name": "Grundschule",
+        "heft": "4",
+        "seiten": "36–40"
+      }
+    }
+  },
+  {
+    "id": "siekm21",
+    "kurz": "Siekmann 2021: Testabhängige vs. testunabhängige Diagnostik",
+    "titel": "Testabhängige vs. testunabhängige Rechtschreibdiagnostik",
+    "autoren": "Siekmann, K.",
+    "verlag": "Westermann",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 8,
+    "versatz": -40,
+    "drive": "",
+    "pdf": "literatur/deutsch/siekm21.pdf",
+    "apa": {
+      "autoren": [
+        "Siekmann, K."
+      ],
+      "zs": {
+        "name": "Grundschule",
+        "heft": "4",
+        "seiten": "41–43"
+      }
+    }
+  },
+  {
+    "id": "brose19",
+    "kurz": "Brose 2019: Rechtschreibgespräche",
+    "titel": "Rechtschreibgespräche im Unterricht – didaktische Hinweise für Grundschulen",
+    "autoren": "Brose, J. L.",
+    "verlag": "Senatsverwaltung für Bildung, Jugend und Familie Berlin – Zentrum für Sprachbildung",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 12,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "literatur/deutsch/brose19.pdf",
+    "apa": {
+      "autoren": [
+        "Brose, J. L."
+      ],
+      "verlag": "Zentrum für Sprachbildung Berlin"
+    }
+  },
+  {
+    "id": "lpdth26",
+    "kurz": "Thüringer Lehrplan Deutsch 2026",
+    "titel": "Lehrplan für die Grundschule – Deutsch",
+    "autoren": "",
+    "verlag": "Thüringer Ministerium für Bildung, Wissenschaft und Kultur",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 37,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "lehrplaene/pdf/th-deutsch.pdf",
+    "apa": {
+      "org": "Thüringer Ministerium für Bildung, Wissenschaft und Kultur",
+      "url": "https://www.schulportal-thueringen.de/lehrplaene"
+    },
+    "web": false
+  },
+  {
+    "id": "lpdlsa26",
+    "kurz": "Fachlehrplan Deutsch Sachsen-Anhalt 2026",
+    "titel": "Fachlehrplan Grundschule – Deutsch",
+    "autoren": "",
+    "verlag": "Ministerium für Bildung des Landes Sachsen-Anhalt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 32,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "lehrplaene/pdf/lsa-deutsch.pdf",
+    "apa": {
+      "org": "Ministerium für Bildung des Landes Sachsen-Anhalt",
+      "zusatz": "Stand: 01.08.2026",
+      "url": "https://www.bildung-lsa.de/files/7c5f6ff122fa27b7eb9822ab54ee6396/FLP_GS_Deutsch_LT_01082026.pdf"
+    },
+    "web": false
   }
 ]

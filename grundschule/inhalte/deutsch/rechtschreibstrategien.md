@@ -55,11 +55,20 @@ Zuordnung für den Unterricht [[gsm-2023-3 39]] [[gwb 202–205]]
 
 **Durchgangsstrategien:** Lautorientiertes Schreiben ist für den Anfang unverzichtbar, führt auf Dauer aber zu Fehlern wie *schbringen*; silbisches Sprechen, Schwingen oder Klatschen hilft anfangs, führt langfristig aber zu Fehlschreibungen wie *mut tig*. Solche Strategien müssen später durch tragfähige ersetzt werden. Ob eine Strategie taugt, zeigt sich an vier Fragen: Was leistet sie? Wie zuverlässig ist sie? Wie viele Schritte setzt sie voraus? Hilft sie langfristig beim alltäglichen Schreiben? [[gd-74 8]]
 
+Die Schreibung des Deutschen beruht auf mehreren **Prinzipien**: dem phonographischen, dem silbischen, dem morphologischen und dem syntaktischen (wortübergreifenden) Prinzip. Prinzipien beschreiben die allgemeinen Grundsätze des Systems; **Regeln** sind Teil der Norm und geben Handlungsanweisungen für das normgerechte Schreiben. [[mueller10 38]] Nicht das Regelwissen entscheidet über die Rechtschreibfähigkeit, sondern die Strategie der Regelanwendung – Regeln entlasten vor allem das Gedächtnis. Beim Wörterlernen hilft ein **kognitiver Zusatz** aus Begründung und Folgerung: *„Gefahr kommt von fahren, also mit a-h!“* Fehlt der zweite Teil, schreiben Kinder das Wort oft falsch, obwohl sie die Regel nennen können. [[mann10 16]]
+
 ### Fehler als Lernchancen
 Fehler zeigen, **welche Strategie fehlt**. Wer „Hunt“ schreibt, braucht Verlängern, wer „Beume“ schreibt, braucht Ableiten. Eine Fehleranalyse bildet die Basis für **gezielte Förderung**.
 
+### Diagnose: Tests, freie Texte, Diktate
+Für die Wahl eines Verfahrens ist vorab zu klären, wozu die Diagnose dienen soll: Ob die Entwicklung altersgemäß verläuft, zeigt ein standardisierter Test mit Altersnorm arbeitsökonomisch; verläuft sie nicht altersgemäß, geben Verfahren zur detaillierten Fehleranalyse Aufschluss über den Stand in den einzelnen Strategien. [[neub21 40]] Standardisierte Tests ähneln Diktaten; ihre Aussagekraft ist umstritten, weil von wenigen Testwörtern auf die gesamte Rechtschreibkompetenz geschlossen wird – Kinder mit Deutsch als Zweitsprache sind dabei durch Wortschatzlücken oft im Nachteil. Freie Texte, in entspannter Atmosphäre geschrieben, verraten oft mehr über die tatsächlichen Kompetenzen; Förderung am eigenen, häufig gebrauchten Schreibwortschatz ist wirksam. [[siekm21 41, 43]]
+
+Das klassische **Textdiktat** ist als Übungsform ungeeignet: Ein Text lässt sich kaum auf ein Rechtschreibproblem begrenzen, und das Diktat dokumentiert allenfalls bereits Gelerntes. Für die alltägliche Fehleranalyse eignen sich frei geschriebene Texte besser, für bestimmte Strategien Testinstrumente wie die Hamburger Schreib-Probe. Als Leistungskontrolle kommen eher Zweistufendiktat, Lückentext mit Lösungshilfe oder Eigendiktat aus einem geübten Wortschatz infrage. [[fix04 8–10]]
+
 ### Lernen im Alltag
 Regelmäßig kurze Übungen, **Wörterkarteien**, **Lernwörter** mit Strategie, **Rechtschreibgespräche** (Warum schreibt man das so?), Selbstkontrolle beim Schreiben (Prüfen mit Wörterbuch).
+
+**Rechtschreibgespräche:** Mehrmals in der Woche wird ein Wort (später ein Satz) diktiert, das zu einem Fehlerschwerpunkt der Klasse passt. Nach Beate Leßmann schreibt die Lehrkraft das Wort danach korrekt an; die Kinder nennen ihre persönlichen **Stolperstellen**, die markiert und gemeinsam erklärt werden. Nach Erika Brinkmann untersuchen die Kinder das Wort zuerst und die Lehrkraft schreibt es erst danach korrekt an. [[brose19 2]] Eine „Ampel“ mit den Phasen **Hören – Sehen – Denken** kann das Gespräch strukturieren; Stolperstellen werden rot, Wortbausteine gelb, Strategien und Regeln grün markiert. [[brose19 4–5]]
 
 > In vielen Lehrwerken gibt es Symbole für die Strategien (z. B. FRESCH: Schwingen, Verlängern, Ableiten, Merken).
 
