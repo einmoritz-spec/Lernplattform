@@ -34,6 +34,9 @@ Voraussetzungen sind ein kardinales Zahlverständnis sowie die Klärung des Begr
 
 Wichtig: Mathesprache handlungsbegleitend verwenden, um die Verstehensprozesse zu unterstützen „Ich zerlege 8 in 5 und 3.“ Allmähliche Verinnerlichung der Materialhandlung durch (teilweise) verdeckte Materialhandlung: 8 Holzwürfel werden mit einem Tuch abgedeckt, 3 Holzwürfel werden unter dem Tuch hervorgeholt. [[pkazz 2–3]]
 
+### Zahlbilder als Stütze
+Die Zerlegungen aller Zahlen bis 10 sind notwendige **Basisfakten** für das Kopfrechnen bis 20 und darüber hinaus: Für 45 − 7 braucht man 7 = 5 + 2, für 40 − 2 die Zerlegung 10 = 8 + 2. Fehlen solche auswendig gewussten Zahlensätze, bleibt nur das zählende Rechnen. Ungeordnete Mengen (Bohnen, Muggelsteine, verstreute Plättchen) sind dafür keine Stütze. Strukturierte Darstellungen wie Zehner- oder Zwanzigerfeld, Rechenschiffchen oder Abaco nutzen die Fünfer- und Zehnerstruktur: In der **Reihendarstellung** sieht man besonders die Zerlegung in 5 und Rest und den Bezug zur 10, in der **Blockdarstellung** lassen sich alle Zerlegungen entdecken. Beim „**Schnellen Sehen**“ wird ein Zahlbild nur kurz gezeigt, sodass Abzählen unmöglich ist; die Kinder sagen, wie viele es sind, und beschreiben die Anordnung („oben vier und unten drei“, „Doppeldrei und noch eins“) – eine normierte Sprechweise ist dabei nicht nötig. [[gm-71 4–5]]
+
 ### Systematisch zerlegen: gegensinnige Veränderung
 Wendeplättchen eignen sich gut, um das Prinzip der gegensinnigen Veränderung zu entdecken, da die jeweilige Zerlegung farblich zu sehen ist und anschaulich deutlich wird, dass die Anzahl der roten Plättchen schrittweise ab und die der blauen Plättchen entsprechend zunimmt, während die Gesamtmenge gleich bleibt. Strukturelle Beziehungen zwischen Zerlegungsaufgaben sollen beschrieben werden: „Da ist eins weniger, dort ist eins mehr.“ „Der erste Summand wird um eins kleiner und der zweite Summand wird um eins größer.“ [[pkazz 4]]
 

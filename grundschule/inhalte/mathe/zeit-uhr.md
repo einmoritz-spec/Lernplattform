@@ -13,6 +13,8 @@ schlagworte: Uhr, Uhrzeit, Stunde, Minute, Sekunde, Zeitpunkt, Zeitspanne, Kalen
 ### Zeit als Größe
 Zeit ist eine besonders abstrakte Größe: Man kann sie nicht sehen oder anfassen. Kinder unterscheiden **Zeitpunkte** (Wann? – Uhrzeit, Datum: 8:15 Uhr) und **Zeitspannen** (Wie lange? – Dauer: 45 Minuten). Erste Zugänge sind Rhythmen: Tagesablauf, Wochentage, Jahreszeiten. [[ohne Beleg]]
 
+Zeit wird auf zwei Arten erlebt, die sich durchdringen: **zyklisch** als immer Wiederkehrendes (Tag und Nacht, Woche, Jahreszeiten, Feste – meist als Kreis dargestellt, z. B. Jahreskreis) und **linear** als Abfolge von Vergangenheit, Gegenwart und Zukunft, vom eigenen Leben bis zur Geschichte (dargestellt als Zeitstrahl oder Zeitleiste). Kein anderer Größenbereich reicht für Kinder schon so weit – von der Sekunde bis über das Jahr hinaus –, und nur hier sind die Einheiten nicht dezimal (dezimal erst bei Jahrzehnt, Jahrhundert, Jahrtausend und bei Zehntel- und Hundertstelsekunden). Zeit hat außerdem keinen natürlichen Nullpunkt und keine sichtbare Ausdehnung. [[gm-80 4]]
+
 ### Zeitspannen als Größe [[pkepkgv 1]] [[pkepkmk 1]] [[pkepkmku 1]]
 Größen desselben Bereichs können verglichen, addiert und vervielfacht werden. „13.15 Uhr“ ist dagegen keine Größe: Dabei handelt es sich um einen Punkt auf einer Skala, genauer gesagt um einen **Zeitpunkt**. Rechnen kann man aber nur mit **Zeitspannen**, also der Spanne zwischen zwei Zeitpunkten. Die Uhr ist eigentlich nicht dazu da, Zeitspannen zu messen, sondern sie gibt Zeitpunkte an. Durch Differenzbildung kann aber eine Zeitspanne zwischen zwei Zeitpunkten berechnet werden – üblicherweise verwenden wir für Zeitspannen Stopp- oder Sanduhren.
 
@@ -44,6 +46,8 @@ Die Reihenfolge ist wichtig: erst **volle Stunden**, dann **halbe**, dann **Vier
 1 min = 60 s, 1 h = 60 min, 1 Tag = 24 h, 1 Woche = 7 Tage, 1 Jahr = 12 Monate = 365 Tage (Schaltjahr 366); ein Jahr hat 52 Wochen und einen Tag (im Schaltjahr zwei Tage). [[ohne Beleg]]
 
 ### Digital und analog
+Am analogen Ziffernblatt ist eine Zeitspanne ansatzweise sichtbar: als Winkelfeld, das der große Zeiger überstreicht. Digital lässt sich eine Zeitspanne leichter als Unterschied zweier Uhrzeiten bestimmen, aber nicht sehen. Bei **Lernuhren** sollte sich der kleine Zeiger immer mitdrehen, wenn man den großen bewegt. Viele Bezeichnungen sind reine Konvention, etwa die Namen und die Reihenfolge der Wochentage und Monate oder die Schreibweise „8:27 Uhr“ – obwohl eine Uhrzeit keine Größe, sondern ein Punkt auf der Skala ist. [[gm-80 4–5]]
+
 **Analoge Uhren** zeigen den Zeitverlauf anschaulich, **digitale Uhren** liefern genaue Zahlen. Kinder sollen beide Zeitangaben kennen und die **24-Stunden-Angabe** (15:30 Uhr = halb vier nachmittags) verstehen. [[ohne Beleg]]
 
 ### Rechnen mit Zeit

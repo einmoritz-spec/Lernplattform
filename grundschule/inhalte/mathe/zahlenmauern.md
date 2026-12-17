@@ -36,6 +36,13 @@ Unter dem Aufgabenformat „Zahlenketten“ wird eine Kette von Zahlen verstande
 ### Rechendreiecke
 Innen liegen Plättchen oder Zahlen in den drei Feldern, außen steht die Summe der beiden angrenzenden Felder. Rechendreiecke können vorwärts (innen → außen) und rückwärts (aus den Außenzahlen die Innenzahlen finden) gelöst werden. Rückwärts ist anspruchsvoller und lädt zum Probieren und systematischen Denken ein. [[ohne Beleg]]
 
+### Zauberdreiecke
+Im Zauberdreieck stehen Zahlen in den drei Ecken und in den drei Seitenmitten; auf jeder Seite ergibt sich dieselbe Summe, die **Zauberzahl**. Daraus folgen Entdeckungen, die Kinder beschreiben und begründen können [[gm-83 8–9]]:
+- **Teilschenkel:** Zwei gegenüberliegende Teilschenkel an einer Ecke haben dieselbe Summe – beide sind „Zauberzahl minus Eckzahl“.
+- **Teildreiecke:** Eckzahl plus die beiden anliegenden Mittenzahlen ergeben immer dieselbe Summe, denn es ist jeweils „Gesamtsumme minus eine Seite“ (z. B. 21 − 9 = 12).
+- **Eck- und Mittenzahlen:** Der Unterschied zwischen einer Eckzahl und der gegenüberliegenden Mittenzahl ist überall gleich (k). Die Zauberzahl ist deshalb die Summe der drei Eckzahlen plus k.
+- **Verändern:** Erhöht man eine Eckzahl um k, ändern sich zwei Seiten; erhöht man auch die gegenüberliegende Mittenzahl um k, ist es wieder ein Zauberdreieck.
+
 > Um das Aufgabenformat ergiebig einzusetzen, ist es wichtig, die Lernenden nicht das gesamte Übungsformat durchrechnen zu lassen, sondern sie zum Entdecken, Beschreiben und Begründen anzuregen.
 
 ## Typische Fehler

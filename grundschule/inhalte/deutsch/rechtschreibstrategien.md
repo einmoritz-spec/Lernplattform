@@ -50,6 +50,11 @@ Zuordnung für den Unterricht [[ohne Beleg]]
 | – | Nachdenken: Zerlegen, den langen und kurzen Vokal unterscheiden |
 | – | Nachschlagen, Kontrollieren |
 
+### Strategien, Regeln, Prinzipien
+**Regeln** sind amtlich festgelegt (Duden); die Groß- und Kleinschreibung ist deshalb keine Strategie, sondern eine Norm. **Strategien** sind Handlungsfolgen – wie Werkzeuge –, mit denen sich die richtige Schreibung herleiten und erklären lässt: Laute mitsprechen, Vokalqualität bestimmen, Silben mitsprechen und Schriftsilben analysieren, Ableiten, Verlängern, Wörter zerlegen und Wortbausteine deuten, Analogien bilden, Plural bilden, Artikelwörter voranstellen, um Schiebewörter erweitern, Intonation beachten – und Ausnahmen merken. **Prinzipien** beschreiben dagegen die Struktur der Schrift: das phonographische (alphabetische), das silbische, das morphematische und das syntaktische Prinzip. Strategien bilden Prinzipien ab (Mitsprechen → phonographisch, Verlängern → morphematisch, Artikelprobe → syntaktisch). Weil die deutsche Schrift ein Mischsystem ist (Großschreibung lässt sich auch über Endungen wie -ung, -heit, -keit erklären), brauchen Kinder vielfältige Zugänge. [[gd-74 7–8]]
+
+**Durchgangsstrategien:** Lautorientiertes Schreiben ist für den Anfang unverzichtbar, führt auf Dauer aber zu Fehlern wie *schbringen*; silbisches Sprechen, Schwingen oder Klatschen hilft anfangs, führt langfristig aber zu Fehlschreibungen wie *mut tig*. Solche Strategien müssen später durch tragfähige ersetzt werden. Ob eine Strategie taugt, zeigt sich an vier Fragen: Was leistet sie? Wie zuverlässig ist sie? Wie viele Schritte setzt sie voraus? Hilft sie langfristig beim alltäglichen Schreiben? [[gd-74 8]]
+
 ### Fehler als Lernchancen
 Fehler zeigen, **welche Strategie fehlt**. Wer „Hunt“ schreibt, braucht Verlängern, wer „Beume“ schreibt, braucht Ableiten. Eine Fehleranalyse bildet die Basis für **gezielte Förderung**.
 

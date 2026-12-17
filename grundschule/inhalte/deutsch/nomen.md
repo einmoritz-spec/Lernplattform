@@ -67,6 +67,8 @@ Kinder lernen Nomen **immer mit Artikel**. Für Kinder mit anderer Herkunftsspra
 - Abstrakte Nomen werden nicht erkannt.
 - Falscher Artikel bei Zusammensetzungen (*das Haustür*).
 - Pluralbildung übergeneralisiert (*die Mausen*).
+- **„Im Englischen gibt es keine Nomen“:** Kinder schließen aus der Kleinschreibung, dass Sprachen ohne Großschreibung keine Nomen haben. Solche vorunterrichtlichen Vorstellungen (Präkonzepte) sind teils richtig, teils falsch; im Gespräch – auch über die Herkunftssprachen der Kinder – werden sie sichtbar und lassen sich weiterentwickeln, oft über Zwischenvorstellungen, die Alltags- und Fachwissen mischen. [[gd-79 4–5]]
+- **Wortlänge nach Sache:** Schriftunkundige Kinder trennen den Inhalt noch nicht von der Wortform: „Zug“ ist für sie ein längeres Wort als „Raupe“, weil ein Zug länger ist. [[gd-79 5]]
 
 ## Bilder
 ![Jedes Nomen hat ein Geschlecht – im Wartezimmer (Duden Grundschulgrammatik)](deutsch/duden/gsg/genus-wartezimmer.webp)

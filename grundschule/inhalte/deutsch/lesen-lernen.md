@@ -42,6 +42,8 @@ Die Fachwissenschaft beschreibt den trochäischen Rhythmus, also die Folge einer
 Häufige Wörter (*und, der, ist, ich*) sollen schnell und ohne Erlesen erkannt werden – sie bilden den **Sichtwortschatz**.
 
 ### Leseförderung
+**Lesemotivation** umfasst Ziele, Werte und Überzeugungen rund um das Lesen – mit Blick auf den Inhalt, den Vorgang und das Ergebnis. Sie kann phasenweise schwanken und verändert sich mit dem Leselernprozess. Entscheidend ist das **Leseselbstkonzept**: Wer sich als kompetente Leserin oder kompetenter Leser erlebt, liest häufiger – und Lesen lernt man nur durch Lesen. Dazu brauchen Kinder Texte auf ihrem Niveau, positive Rückmeldungen, Wiederholungen, Strukturierungshilfen und sichtbare Fortschritte von Anfang an. [[gd-86 4–5]]
+
 Lesen entsteht durch **Lesen**: täglich lesen, laut und leise, mit Partnern, mit Büchern im eigenen Niveau. **Lautleseverfahren** (Lesetandem, Wiederholtes Lesen) fördern Flüssigkeit. Vorlesen weckt Interesse und Wortschatz. Die Leseflüssigkeit als Brücke zwischen den hierarchieniedrigen und den hierarchiehohen Leseprozessen kann nachweislich durch Formen des wiederholenden (z. B. das Vorlesen aus Lieblingsbüchern) und des begleitenden Lautlesens (z. B. Lesetandems) gefördert werden; strukturierte Verfahren wie das Trainer-Sportler-Modell enthalten Chorlesen, Echolesen und Lückenlesen. [[gsm-2022-4 5]]
 
 ### Frühe Hinweise auf Schwierigkeiten
