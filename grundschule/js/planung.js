@@ -478,7 +478,7 @@
   /* Verlaufsplan als Word: nur Kopf und Tabelle, A4 quer, alles als echter Text und echte Tabelle bearbeitbar */
   async function word(p, t) {
     const D = await docxLaden();
-    const T = (s, o = {}) => new D.TextRun({ text: s, font: "Times New Roman", size: o.size || 22, bold: o.bold, color: o.color });
+    const T = (s, o = {}) => new D.TextRun({ text: window.LernVoraussetzungen?.anonym ? window.LernVoraussetzungen.anonym(s) : s, font: "Times New Roman", size: o.size || 22, bold: o.bold, color: o.color });
     const zelle = (s, o = {}) => new D.TableCell({ children: String(s || "").split("\n").map(z => new D.Paragraph({ children: [T(z, { bold: o.kopf, size: 21 })] })),
       shading: o.kopf ? { fill: "EDEDED", type: D.ShadingType.CLEAR, color: "auto" } : undefined, width: { size: o.w, type: D.WidthType.DXA }, margins: { top: 60, bottom: 60, left: 90, right: 90 } });
     const A = window.PlanungVerlauf.artikulation(p), breiten = twips(A.gewichte, 14850); // A4 quer, 2 cm Ränder
@@ -500,6 +500,7 @@
   function druckeHtml(html, hoch, titel) {
     const d = document.createElement("div"); d.innerHTML = html;
     $$(".seite-link, .quelle, button", d).forEach(x => x.remove());
+    window.LernVoraussetzungen?.anonymDom?.(d); // Datenschutz: in jedem Ausdruck nur Anfangsbuchstaben statt Vornamen
     $$("#plDruckRahmen").forEach(x => x.remove());
     const f = document.createElement("iframe"); f.id = "plDruckRahmen"; f.setAttribute("aria-hidden", "true");
     f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0;visibility:hidden";
