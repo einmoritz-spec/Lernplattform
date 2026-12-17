@@ -39,6 +39,9 @@ Szenisches Spiel hat viele Formen – von der Pantomime bis zum geprobten Theate
 ### Bezug zu Texten
 Märchen, Gedichte, Bilderbücher und Fabeln lassen sich **szenisch erschließen**: Welche Gefühle hat die Figur? Wie spricht und bewegt sie sich? Was denkt sie in diesem Moment (Hilfs-Ich hinter der Figur)? So wird Textverständnis **erlebt** statt abgefragt. [[ohne Beleg]]
 
+### Commedia dell’Arte
+Die Commedia dell’Arte entstand im 16. Jahrhundert in Italien; ihre Einflüsse finden sich bis heute z. B. im Kasperle des Puppentheaters. Die Handlung ist nur in einem knappen Szenario (Handlungsbogen) festgelegt, alles andere wird frei und spontan gespielt. Für die Grundschule eignet sie sich besonders: Das Spiel basiert viel auf Bewegung und wenig Text, nähert sich dem kindlichen Spiel und gibt auch sprachlich schwächeren Kindern die Möglichkeit, sicherer im Vortrag zu werden; die Bühne braucht nur ein bemaltes Tuch. [[gsm-2025-2 40]]
+
 ### Sicherer Rahmen
 Wichtig: Regeln (niemand wird ausgelacht), Freiwilligkeit bei Auftritten, Aufwärmspiele, Rollenwechsel. Auch **Beobachtung** und **Feedback** (Was hat mir gefallen?) sind Teil des Lernens. [[ohne Beleg]]
 
@@ -56,6 +59,12 @@ Wichtig: Regeln (niemand wird ausgelacht), Freiwilligkeit bei Auftritten, Aufwä
 ### Aus der Handreichung [[sks 76]]
 - **Fiktives Interview (Heißer Stuhl):** Ein Schüler schlüpft in die Rolle einer dargestellten Person/oder eines Tieres und wird von den Mitschülern interviewt. Im Vorfeld sollten mögliche Fragen gesammelt werden.
 - **Storyboard:** Zur Situation im Bild wird eine Bildgeschichte mit Vorher- und Nachherbildern erstellt. Dazu kann dann gemalt, erzählt und geschrieben werden.
+
+### Aus dem Grundschulmagazin
+- **Wir spielen Commedia dell’Arte** (Kl. 3–4): In Gruppen von etwa sechs Kindern werden die typischen Figuren erarbeitet und ein kurzes Szenario frei gespielt; vor jeder Theaterstunde wärmen sich die Kinder mit Improvisationsübungen auf. [[gsm-2025-2 40–41]]
+- **Vorlesetheater:** Dialoge mit verteilten Rollen lesen, aufnehmen und reflektieren – siehe [Leseflüssigkeit und Vorlesen](#/thema/deutsch/vorlesen). [[gsm-2026-1 22]]
+- **Mit Blicken fangen:** Übungen zu Blickkontakt und Lautstärke – siehe [Vortragen und Präsentieren](#/thema/deutsch/vortragen). [[gsm-2025-4 7]]
+- **Historische Rollenspiele verfilmen** (Kl. 3–4, mit Sachunterricht): Ergebnisse historischer Quellenarbeit werden als Stab- oder Rollenspiel mit dem Tablet gefilmt, ohne aufwendige Schnitte. Anders als bei der Aufführung lässt sich das Video beliebig oft anhalten und analysieren: Handeln die Figuren typisch für ihre Zeit? [[gsm-2025-6 28–29]]
 
 ### Weitere Ideen
 - **Aufwärmspiele:** Spiegelspiel, Gefühle-Würfel, Zauberstab, Raumlauf, Bewegungsgeschichten. [[ohne Beleg]]

@@ -37,6 +37,13 @@ Das Kind ist in der Lage, ...
 
 **Jedes Quadrat ist ein Rechteck** (und zugleich eine Raute) – nicht umgekehrt. Ein auf der Spitze stehendes Quadrat bleibt ein Quadrat; die Lage ändert den Namen nicht. [[ohne Beleg]]
 
+### Begriffe verstehen statt Prototypen erkennen
+Das Begriffswort zu kennen und es in Einzelfällen, wie bei prototypischen Rechtecksformen, richtig anzuwenden, heißt noch nicht, den Begriff auch verstanden zu haben. Begriffsverständnis heißt den Begriffsinhalt verstehen (Eigenschaften und Beziehungen zwischen Eigenschaften kennen, eine Beschreibung geben können), den Begriffsumfang verstehen (entscheiden können, ob ein Objekt den Begriff repräsentiert oder nicht), das Begriffsnetz durchdringen (Zusammenhänge zu anderen Begriffen kennen, z. B. Ober-, Unterbegriffe) und den Begriff anwenden können. [[gsm-2025-2 2]]
+
+Häufig werden geometrische Begriffe in Form eines „besten“ oder ganz typischen Beispiels abgespeichert – in Form eines Prototyps. Für anschlussfähiges Lernen kann das problematisch sein: Vergleicht man ein Quadrat mit dem prototypischen mentalen Bild des Rechtecks (zwei Seitenpaare unterschiedlicher Länge), wird es schwer zu verstehen, dass ein Quadrat auch zur Klasse der Rechtecke gehört. [[gsm-2023-2 2]] Um einem prototypischen Begriffsverständnis vorzubeugen, ist es wichtig, von Anfang an eine breite Auswahl an Formen zu nutzen. Vor allem das Sortieren ist eine hilfreiche mathematische Tätigkeit: Die Kinder vergleichen Figuren nach Eigenschaften, erkennen begriffsbestimmende Merkmale und ordnen den gefundenen Figurengruppen einen Begriff zu. Aufgaben, die Kinder auffordern, Formen nach Quadrat, Rechteck, Dreieck und Kreis zu sortieren („Male alle Quadrate rot, alle Rechtecke blau an“), werden dem Kriterium der Anschlussfähigkeit nicht gerecht, weil sie Rechteck und Quadrat als eigene Figuren betrachten lassen. [[gsm-2025-2 3]] [[gsm-2025-2 29]]
+
+Tragfähige Vorstellungen des Vierecksbegriffs entstehen, wenn die vier Ecken deutlich gemacht werden: Vierecke am Geobrett spannen oder vier Pinnadeln in Styropor stecken und mit einem Gummi verbinden. Sobald vier Nadeln so gesteckt werden, dass nicht mehr als zwei davon auf einer geraden Linie liegen, entsteht ein Viereck. Klassische Formenplättchen aus dem Lehrmittelbedarf lassen eine solche variable Darstellung meist nicht zu. [[gsm-2023-2 5]]
+
 ### Pentominos [[pkcpeb 2]] [[pkcgag 20]]
 **Pentominos** (Quadratfünflinge) bestehen aus fünf Quadraten, die Seite an Seite aneinanderliegen; es gibt **zwölf verschiedene** Pentominos. Da sich erst auf der Grundlage vielfältiger Handlungserfahrungen die geometrischen Operationen allmählich auch in der Vorstellung vollziehen lassen, ist es notwendig, dass die Kinder sich intensiv handelnd mit Pentominos auseinandersetzen: (frei) legen, nachlegen, auslegen, größere Formen bzw. Muster zusammensetzen, zeichnen und spielen – so dass sie geometrische Operationen wie **Drehen, Spiegeln und Verschieben** mithilfe des Materials oder auch als mentales Operieren mit ebenen Figuren ausführen können. Voraussetzungen: Die Legeregeln (nicht über die Außenlinie legen, Pentominos dürfen sich nicht überlappen) sind bekannt, und den Kindern ist bewusst, dass sich die Lage der Pentominos durch Drehen und/oder Spiegeln verändern lässt. [[pkcpeb 1]]
 
@@ -50,6 +57,12 @@ Eine Puzzlekompetenz steht nicht im Lehrplan! Ungerichtetes, wahlloses Handeln m
 > Jedes Quadrat ist ein Rechteck – aber nicht jedes Rechteck ist ein Quadrat.
 
 ## Typische Fehler
+### Aus dem Grundschulmagazin
+- **Prototypisches Rechteck:** Kinder erklären Rechtecke im Wesentlichen mit „ein Rechteck hat zwei lange und zwei kurze Seiten“ und beschreiben es nicht als Viereck mit vier rechten Winkeln; das Quadrat wird kaum als Unterbegriff des Rechtecks erkannt. [[gsm-2025-2 3]]
+- **Das Viereck ist ein Quadrat:** Der Anteil der Kinder, der bei der Beschreibung eines Vierecks die Definition des Quadrates angibt, ist in Jahrgangsstufe 3 deutlich höher als in den Jahrgangsstufen 1 und 2. [[gsm-2025-2 2]]
+- **Ungewohnte Vierecke:** Schmale Rechtecke oder ein Drachenviereck werden von Dritt- und Viertklasskindern nicht deutlich besser als Viereck erkannt als von Kindern vor Schuleintritt. [[gsm-2025-2 2]] Ein Quadrat auf der Spitze erkennen noch mehr als drei Viertel der Kinder als Viereck, ein Drachenviereck weniger als ein Drittel. [[gsm-2023-2 5]]
+
+### Weitere
 - Ein gedrehtes Quadrat wird nicht als Quadrat erkannt. [[ohne Beleg]]
 - Nur gleichseitige Dreiecke werden als Dreiecke anerkannt. [[ohne Beleg]]
 - Würfel und Quadrat werden verwechselt. [[ohne Beleg]]
@@ -66,6 +79,12 @@ Eine Puzzlekompetenz steht nicht im Lehrplan! Ungerichtetes, wahlloses Handeln m
 - **Figuren legen und auslegen:** Figuren durch Zusammensetzen von Formen legen, auslegen, nachlegen (u. a. Tangram); Figuren in andere Teilfiguren zerlegen; Formen beim Auslegen verschieben, spiegeln und drehen; die Position der Formen in der Umrissfigur vor dem Hineinlegen mental vorstellen, systematisch vorgehen und das Vorgehen beschreiben; Formenzusammensetzungen entdecken (z. B. zwei Dreiecke ergeben ein Viereck); Umrissfiguren auslegen, bei denen alle, einige oder keine Formen eingezeichnet sind; verschiedene Möglichkeiten finden und beschreiben, weshalb sich eine Figur nicht auslegen lässt; eigene Figuren erfinden und dokumentieren. [[pkcwfi 1]]
 - **Lernumgebung Pentominos (Klasse 3):** Tierfiguren mit Pentominos nachlegen, eigene Figuren erfinden, eine Fläche mit 2 Pentominos auslegen und weitere Lösungen finden, eigene Rätselkarten erstellen; Memory und Domino mit gedrehten Pentominos. [[mat pkcpab:1]]
 - **Pentominos auf Kongruenz prüfen:** Im Anschluss an das handlungsorientierte Entdecken der zwölf Pentominos überprüfen die Kinder auf Arbeitsblättern Pentominos auf Kongruenz und kontrollieren mit dem Lösungsblatt selbst. Leistungsschwächere „begreifen“ konkret, wie Pentominos gedreht und umgedreht werden müssen; für Leistungsstarke sind komplexere Auslegeübungen, verschiedene Auslegevarianten, möglichst schnelles Auslegen und das Legen in der Vorstellung eine Herausforderung. Regelmäßige Reflexionsphasen in Kleingruppen und im Plenum vertiefen die Arbeit. [[pkcpeb 1–2]]
+
+### Aus dem Grundschulmagazin
+- **Vierecke am Geobrett** (Kl. 3–4): Nach spielerischen Grundaufträgen („Spanne eine Blume.“) spannen die Kinder möglichst viele verschiedene Vierecke (auch am digitalen Geobrett), vergleichen sie und finden eigene Kriterien, um sie zu gruppieren – dabei werden Eigenschaften erkannt und Begriffe geklärt. [[gsm-2025-2 29–30]]
+- **Wie viele Dreiecke?** (Figur-Grund-Wahrnehmung): In einem gleichschenkligen Dreieck, das durch Linien in acht Felder unterteilt ist, alle Dreiecke entdecken – insgesamt 22, teilweise aus mehreren Flächen zusammengesetzt; weil die Figur achsensymmetrisch ist, treten einige Dreiecke paarweise auf. [[gsm-2025-2 5]]
+- **Tangram kooperativ** (Kl. 2–4): Figuren mit allen sieben Formen auslegen und nachlegen (alle Formen müssen sich berühren und dürfen sich nicht überschneiden) – im kooperativen Setting mit Aushandeln und Begründen; das Tangram fördert die oft vernachlässigte Kopfgeometrie. [[gsm-2022-2 17–18]]
+- **„Graf Tüpo, Lina Tschornaja und die anderen“:** Im Bilderbuch von Manfred Bofinger spielen zehn geometrische Formen „das Figurenbauspiel“ – zu geometrischen Formen, ihrer Lage und Anordnung werden Phänomene der Erfahrungswelt assoziiert. Die Kinder bauen selbst Figuren und beschreiben sie. [[gsm-2025-2 25–26]]
 
 ### Weitere Ideen
 - **Formen-Steckbriefe:** Jede Form bekommt einen Steckbrief mit Eigenschaften. [[ohne Beleg]]

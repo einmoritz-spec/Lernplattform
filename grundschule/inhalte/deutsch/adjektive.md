@@ -49,6 +49,12 @@ Treffende Adjektive machen Beschreibungen genau und Geschichten lebendig – nic
 ![Steigerung](deutsch/adjektive.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Du bist so schrecklich schön!** (Bilderbuch, Kl. 3): Mit dem Bilderbuch von Eva Dax und Sabine Dully erarbeiten die Kinder die Vergleichsstufen der Adjektive selbstentdeckend. [[gsm-2022-1 30]]
+- **Legetrickvideo zur Steigerung:** Die Kinder übertragen ihr induktiv erworbenes Wissen zur Steigerung auf ein neues Thema und halten es in einem selbst gemachten Erklärvideo im Legetrickstil fest. [[gsm-2025-6 33]]
+- **Der blaue Hund** (DaZ, Spracheinsteiger): Kinder mit weniger Erfahrung im Deutschen verwenden Adjektive oft nur prädikativ („Der Hund ist braun.“). Mit dem Gedicht „Der blaue Hund“ von Peter Hacks wird die Nominalgruppe mit unbestimmtem Artikel, Farbadjektiv und Nomen geübt; die Tiere werden vorher nach Genus sortiert (bei Sprachanfänger:innen durch die Lehrkraft, mit Artikelfarben), dann schreiben die Kinder eigene kreative Texte. [[gsm-2026-1 30]]
+
+### Weitere Ideen
 - **Adjektiv-Fühlkiste:** Gegenstände fühlen und beschreiben (rau, weich, spitz).
 - **Steigerungs-Treppe mit Wortkarten:** Stufen von Positiv bis Superlativ.
 - **Elfchen** mit vielen Adjektiven.

@@ -20,6 +20,9 @@ Schritte: Vorwissen klären → Überschrift, Bilder und Bildunterschriften betr
 ### Sachtexte nutzen
 **Inhaltsverzeichnis**, **Register**, **Glossar** und **Stichwortsuche** helfen beim Nachschlagen. Digitale Quellen: Kindersuchmaschinen (z. B. Blinde Kuh, Frag Finn), Kinderlexika; **Quellen prüfen** (Wer schreibt? Wann? Wozu?).
 
+### Sachtexte auswählen und prüfen
+Meist wählt die Lehrkraft den Sachtext aus, sodass die **Auswahlkompetenz** der Kinder kaum eine Rolle spielt. Schon vor dem Lesen lässt sich aus Bildern, Überschrift und Fachbegriffen erahnen, ob ein Text informativ ist; während des Lesens geht der Blick auf Korrektheit, Informationsumfang und Intention des Textes. Bei Zeitungs- und Zeitschriftenartikeln fungieren die Schlagzeilen in erster Linie als Blickfang – hier rückt das Plakative gerne mal das Informative in den Hintergrund. Ein „guter“ informativer Text beleuchtet verschiedene Ebenen des Themas (z. B. Lebensraum, Nahrung, Fähigkeiten) und füllt sie mit konkreten Details. [[gsm-2023-1 16–17]]
+
 ### Eigene Sachtexte
 **Steckbrief**, **Lexikoneintrag**, **Plakat**, **Vortrag**, **Wissensblatt**: Kinder fassen Informationen **in eigenen Worten** zusammen, ohne abzuschreiben, und geben Quellen an.
 
@@ -34,6 +37,12 @@ Schritte: Vorwissen klären → Überschrift, Bilder und Bildunterschriften betr
 ![Sachtext mit Bild](deutsch/sachtext.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Welcher Text informiert am besten über den Hai?** (Kl. 3–4): Die Kinder wählen aus verschiedenen Überschriften und vergleichen zwei Zeitschriftenartikel nach Informationsgehalt, Wahrheitsgehalt und Nutzen (Welcher eignet sich für ein Referat über den weißen Hai?); dabei unterscheiden sie informative von reißerischen Texten. [[gsm-2023-1 16–17]]
+- **„Stimmt’s?“ – Informationen aus Hörtexten** (Kl. 3–4): Irrtümer und ihre Aufklärung als Hörtexte; die Kinder üben Zuhörstrategien zur gezielten Informationsentnahme. [[gsm-2023-1 6–8]]
+- **Checker-Reportagen untersuchen** (Kl. 4): Die rund 25 Minuten langen Reportagen der ARD (kostenfrei in der Mediathek) nutzen die Kinder, um Informationen zu entnehmen und Gestaltungsmittel der Reportage zu untersuchen. [[gsm-2025-6 10]]
+
+### Weitere Ideen
 - **Anleitungen und Rezepte lesen (Kl. 3, silbiert):** Rezept „Gesunder Karotten-Apfel-Salat“ [[mat rsl:1]], Faltanleitung „Eine Katze falten“ mit Textabschnitten zu den Bildern [[mat rsl:2]], Zaubertrick „Die verzauberten Münzen“ [[mat rsl:4]]; dazu Fragen wie „Welche Art von Text ist das? – eine Anleitung, eine Anzeige, ein Rezept“. [[rsl 18–21, 28–29]]
 - **Expertenkarten:** Gruppen lesen Sachtexte und informieren sich gegenseitig. Kinder werden Experten für ein Thema und stellen eine Karte her.
 - **Klassenlexikon zu einem Sachunterrichtsthema:** Jedes Kind schreibt einen Eintrag.
@@ -56,6 +65,7 @@ Schritte: Vorwissen klären → Überschrift, Bilder und Bildunterschriften betr
 - **Fördern:** Kurze Sachtexte, Partnerarbeit, Wortklärung.
 - **Fordern:** Mehrere Quellen, Schaubilder, Zusammenfassungen, Quellenkritik.
 - **Hinweis:** Fachwörter gemeinsam erklären und im Glossar sammeln.
+- **Textvereinfachung in drei Versionen:** Den Originaltext gibt es zusätzlich als vereinfachten Text (moderat gekürzt, sprachliche Stolpersteine beseitigt – für alle) und als Rote-Faden-Text (Kürzestversion mit stark reduziertem Wortschatz für sprachlich schwächere Kinder). Zwei bis drei Wochen vorher wird im Förderunterricht mit dem Rote-Faden-Text gearbeitet, eine Woche vorher mit dem vereinfachten Text, dann mit dem Original. Alle drei Versionen sollten auch als Audioaufnahme verfügbar sein; typografisch helfen Schriftgröße mind. 12 Pkt., Zeilenbreite max. 12 cm, Zeilenabstand mind. 1,5 und Flattersatz. [[gsm-2025-6 52]]
 
 ## Wortschatz
 - Sachtext: Text, der informiert

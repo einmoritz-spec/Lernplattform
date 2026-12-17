@@ -59,8 +59,17 @@
       if (!ps.length) return null;
       return ps.length === 1 ? ps[0] : ps.length === 2 ? `${ps[0]} & ${ps[1]}` : `${ps[0]} et al.`;
     };
+    /* Heft-Beleg aus dem Thema (data-buch="gsm-2024-1|9"): Beitrag, auf dessen Seiten die Stelle steht */
+    const heftBeleg = (id, seite) => {
+      const h = (C.Z.hefte || []).find(x => x.id === id), s = parseInt(seite, 10); if (!h || !s) return "";
+      const a = h.artikel.filter(x => x.seite <= s).sort((x, y) => y.seite - x.seite)[0]; if (!a) return "";
+      const key = "z:" + h.id + "/" + a.seite; werke.set(key, { art: "zs", a: Object.assign(a, { heft: a.heft || h }) }); genutzt.add(key);
+      const k = S.kurzArtikel(a, h);
+      if (din) return S.beleg(k, String(s));
+      return `(${k.wer}, ${k.jahr}, S. ${s})`;
+    };
     const buch = (id, seite) => {
-      const b = lit(id); if (!b) return "";
+      const b = lit(id); if (!b) return heftBeleg(id, seite);
       werke.set("b:" + id, { art: "buch", b }); genutzt.add("b:" + id);
       if (din) return S.beleg(S.kurzBuch(b), seite);
       const a = b.apa || {}, wer = nachnamen(a, b) || `„${a.titel || b.kurz || b.titel}“`, jahr = a.jahr ?? b.jahr ?? "";

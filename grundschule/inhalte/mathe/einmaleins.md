@@ -20,6 +20,8 @@ Wichtig ist in diesem Kontext, dass die Multiplikation nicht nur als Verkürzung
 
 Beim Wiederholen werden Gruppen gleicher Größe zusammengefasst (auch zeitlich-sukzessiv), während beim Zusammenfassen Anzahlen gleicher Größe gruppiert und deren Gesamtzahl ermittelt wird (auch räumlich-simultan). Beim Vergleichen werden zwischen Anzahlen oder Größen multiplikative Vergleiche hergestellt. [[pkarsv 24]]
 
+Die Grundvorstellung prägt die Rechenstrategie: Stellt man sich die Operation so vor, dass immer drei Murmeln aus einem Säckchen genommen werden (zeitlich-sukzessive Vorstellung), so ist die einzige Rechenstrategie, die damit verbunden werden kann, die der sukzessiven Addition. Nutzt man hingegen das Hunderterfeld mit einem Abdeckwinkel, so kann vor dem inneren Auge das Kommutativgesetz „gesehen“ werden: 5 mal 4 ist dasselbe wie 4 mal 5. Zum anderen können durch ein mentales Verschieben des Abdeckwinkels Malaufgaben mithilfe von Kernaufgaben gelöst werden: „Ich weiß, dass 5 mal 4 zwanzig sind. Wenn ich den Winkel um eine Reihe nach unten verschiebe, sehe ich 6 mal 4, das sind vier mehr, also 24.“ [[gsm-2023-2 4]]
+
 | Vorstellung | Beispiel |
 |---|---|
 | Wiederholen | Max isst jeden Tag 2 Brötchen. Wie viele Brötchen isst er an 5 Tagen? |
@@ -28,6 +30,8 @@ Beim Wiederholen werden Gruppen gleicher Größe zusammengefasst (auch zeitlich-
 
 ### Darstellungen: das Punktefeld
 Multiplikationsaufgaben können mit Hilfe von Punktefeldern flächig dargestellt werden, und es reicht nicht aus, dass ein Kind die 4 und die 3 irgendwo im Punktefeld sehen kann. Vielmehr muss es verstanden haben, dass 4 mal 3 als vier Dreiergruppen gedacht werden können und das Ergebnis 12 ist. Darstellungen mit rechteckiger Anordnung von Gegenständen oder Punkten bieten die Möglichkeit zur Thematisierung der Rechteckstruktur und zum Darstellen und Erkennen von Tauschaufgaben („Ich sehe 4 Fünfer.“ „Ich sehe 5 Vierer.“). [[pkabk 4]] [[pkarsv 25]]
+
+**Rechteckmodelle** sind besonders tragfähig. Sie sind auch in größeren Zahlenräumen und in anderen Zahlbereichen fortsetzbar. Die Faktoren der Malaufgabe werden als Länge der Seiten eines Rechtecks interpretiert, das Produkt ist der durch sie aufgespannte Flächeninhalt. Wie alle mathematischen Modelle sind auch Rechteckmodelle nicht selbsterklärend: Der Zusammenhang zwischen einer Sachsituation (4 Kisten mit je 6 Autos) und dem Modell muss hergestellt werden – am besten durch Handlungen an konkreten Objekten. Dann können auch andere, strukturgleiche Situationen (immer 6 Blumen in vier Vasen) am gleichen Modell „gesehen“ werden. Ein flexibles und automatisiertes Abrufen von multiplikativen Zahlzusammenhängen wie 4 – 6 – 24 ist die Grundlage für den Aufbau von Rechenstrategien zur Multiplikation und Division im Zahlenraum bis und über 100. [[gsm-2023-2 16–17]]
 
 Kinder achten beim Darstellungswechsel auf unterschiedliche Kriterien: Einige ordnen alle Darstellungen mit 12 Elementen – unabhängig von deren Anordnung – der Aufgabe 3 · 4 zu. Manche Kinder fokussieren einzelne Elemente; sie nehmen zum Beispiel die 4 in den Blick und wählen Darstellungen aus, bei welchen mehrmals 4 zu sehen sind. [[pkarsv 26]]
 

@@ -32,6 +32,11 @@ Dabei wächst auch der Wortschatz. Kinderliteratur umfasst **Bilderbücher, Erst
 ### Bilderbücher im Unterricht [[thi 227–228]]
 „Bilderbücher sind die ersten Bücher, zu denen Kinder eine intensive Beziehung entwickeln und durch die sie zur Literatur hingeführt werden“ (Spinner 1992, zit. nach Thiele). In der Grundschule sind sie Brücke zwischen vorschulischer literarischer Erfahrung und Leseunterricht – und eine „Grundschule der Künste“ (Mattenklott 2002, zit. nach Thiele): Bilder und Texte in Ruhe wahrnehmen, neugierig und kritisch betrachten, eigene Zugänge finden. Praktisch verbunden mit Malen und Zeichnen sowie mit **szenischem Spiel, Rollen-, Figuren- und Schattenspiel**. Stand 2013: Eine gesicherte Rezeptionsforschung zum Bilderbuch gibt es noch nicht.
 
+### Qualitätsvoller Literaturunterricht
+Der Umgang mit Kinderliteratur bietet das Potenzial, neben literarischer Bildung auch Persönlichkeitsbildung zu initiieren – auch wenn literarisches Lernen, anders als Leseleistungen, nur schwer messbar ist. Welche Schwerpunkte gesetzt werden, sollte von der Auswahl der Kinderliteratur abhängig sein; mitbedacht werden sollte, dass Literatur gleichzeitig mehrdeutige Zugänge eröffnet. Schon die Auswahl des Lerngegenstands kann Potenzial zur kognitiven Aktivierung aufweisen. Fragen für die Auswahl: Bietet der Text Alteritätserfahrungen, z. B. durch Andersartigkeit der Figuren? Bietet er ein besonderes Aktivierungspotenzial, z. B. durch Interaktivität innerhalb einer App? Welche exemplarischen literarischen oder sprachlichen Merkmale weist er auf? Bietet er einen aktuellen Lebensweltbezug? Weist er besondere, z. B. sprachliche Leerstellen auf? Ein guter Literaturunterricht verbindet die Orientierung am Lerngegenstand mit einer Subjektorientierung, bezieht also die Deutungen der Kinder mit ein. Einen Grundstein für Konzepte literarischen Lernens legten die elf Aspekte literarischen Lernens nach Spinner (2006). [[gsm-2025-1 2–3]]
+
+Gerade die gemeinsame Klassenlektüre ermöglicht Gespräche über Literatur: Leseerfahrungen werden in eigene Worte gefasst, unterschiedliche Textzugänge sichtbar gemacht, und es gilt auch Widersprüche und eventuelles Nicht-Verstehen – ein originär literarisches Merkmal – auszuhalten und produktiv damit umzugehen. In der Anschlusskommunikation nimmt die Lehrperson eine zurückhaltende Rolle ein. [[gsm-2024-1 31]] Beim Arbeiten im **Medienverbund** werden weitere Medien (Hörspiel, Comic, Verfilmung, Theaterstück, Spiele) auf ein Leitmedium – hier das Buch – bezogen; so werden verschiedene Sinne angesprochen und das literarische Lernen wird erleichtert und vertieft. [[gsm-2021-6 43]]
+
 ### Buchwissen
 Titel, Autor/Autorin, Illustrator/Illustratorin, Verlag, **Klappentext**, Inhaltsverzeichnis, Kapitel, Umschlag. Kinder lernen, wie Bücher aufgebaut sind und wie man **Bücher findet** (Bibliothek, Signatur).
 
@@ -52,6 +57,17 @@ Kinder lesen mehr, wenn sie **frei wählen** dürfen, **Zeit zum Lesen** bekomme
 ![Bücherstapel](deutsch/kinderbuch.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Über Bücher sprechen** (Anschlusskommunikation, auch inklusiv): Nach der Klassenlektüre mit durchdacht geplanten Gesprächsimpulsen ins literarische Gespräch kommen – mit Angeboten aus der Unterstützten Kommunikation für Kinder, die sie brauchen. [[gsm-2024-1 31]]
+- **Wir machen aus unserem Buch einen Film** (Medienverbund, ab Kl. 1): Die Kinder lernen das schrittweise Vorgehen bei einer Literaturverfilmung kennen und vergleichen Buch und Film. [[gsm-2021-6 43]]
+- **Angst im Kinderbuch:** Neue Kindersach- und Bilderbücher helfen, Ängste kindgerecht zu thematisieren, Hemmschwellen zu senken und einen sicheren Umgang mit der Angst zu erlernen. [[gsm-2025-1 12]]
+- **Philosophieren über Glück** mit Bilderbüchern: Bilderbücher werfen spannende Fragen auf, die gute Anlässe zum Philosophieren mit Kindern bieten („Wann ist es Glück?“). [[gsm-2025-1 20]]
+- **Zines** (Mini-Magazine): Die Kinder gestalten eigene Zines, in denen sie Themen, Figuren und Botschaften aus Bilderbüchern reflektieren. [[gsm-2025-1 36]]
+- **Bücher über Vielfalt:** Bilderbücher, die Diversität und Anderssein thematisieren, um andere Lebenswelten kennenzulernen und vorurteilsfreie Zugänge zu finden – siehe [Vielfalt](#/thema/sachunterricht/vielfalt). [[gsm-2025-1 6]]
+- **Lieblingsbuch auf der digitalen Pinnwand:** Buchvorstellungen als mehrdimensionaler Leistungsnachweis mit einem Online-Pinnwandtool. [[gsm-2025-4 34]]
+- **Lapbook zum Bilderbuch:** Mit dialogischem Vorlesen und potenzialfokussierten Gesprächen erarbeiten die Kinder Einzelbeiträge zu einem thematischen Bilderbuch, stellen sie in Lapbooks zusammen und präsentieren schrittweise. [[gsm-2025-4 12]]
+
+### Weitere Ideen
 - **Lesekiste** und **Leserolle** als Buchvorstellung.
 - **Büchereibesuch** und Leseausweis.
 - **Lesenacht in der Schule:** Taschenlampen, Schlafsäcke, Vorlesen.

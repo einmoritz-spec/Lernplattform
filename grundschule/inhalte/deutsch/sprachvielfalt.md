@@ -18,6 +18,9 @@ Je nachdem, wie lange ein Kind Kontakt zur deutschen Sprache hat, variieren die 
 
 Zur Einschätzung der Lernausgangslage muss ermittelt werden, wie die Schülerinnen und Schüler aufgewachsen sind: einsprachig mit Deutsch, einsprachig mit einer anderen Sprache, simultan oder sukzessiv mehrsprachig. Das mehrsprachige Aufwachsen kann die Entwicklung grundlegender kommunikativ-pragmatischer Fähigkeiten begünstigen, wie mehrere Studien im Vergleich zu einsprachigen Kindern zeigen konnten (z. B. Theory of Mind, Verständnis referenzieller Gestik, Berücksichtigung der Bedürfnisse des Gesprächspartners). Mehrsprachige Kinder, die Deutsch von Geburt an oder als Zweitsprache erlernen, erbringen in vielen Studien zur **phonologischen Bewusstheit** vergleichbare oder sogar bessere Leistungen als einsprachige Kinder, obgleich die Forschungslage dahingehend nicht abschließend geklärt ist.
 
+### Jede Sprache hat ihren eigenen Bauplan
+Jede Sprache hat ihren individuellen Bauplan: Sie unterscheidet sich im **Schriftsystem** (Schreibrichtung, Zahl der Buchstaben oder Zeichen, Laut-Buchstaben-Beziehung), im **Lautsystem**, auf der **Wortebene** und auf der **Satzebene** (Stellung der Satzglieder, Verneinung, Betonung). Dieser Bauplan wird in den ersten Lebensjahren implizit angeeignet – viele Kinder erleben deshalb zu Schulbeginn, dass sprachliche Konzepte, die bisher erfolgreich waren, im schulischen Deutsch nicht mehr passen. [[gsm-2022-4 23]]
+
 ### Akzent und Transfer sind keine Störung [[sks 18]]
 Wenn mehrsprachige Kinder (simultan und sukzessiv) Lautbildungsarten aus ihrer Herkunftssprache nutzen (z. B. ein rollendes Zungenspitzen-R), ist dies gemäß der Toleranz von Transferphänomenen („Akzent“) kein Indiz für eine Störung der phonetischen Entwicklung. Auch können mehrsprachige Kinder (insbesondere Kinder, die Deutsch als Zweitsprache lernen) ggf. Schwierigkeiten mit bestimmten Aspekten der Phonologie aufweisen, die in ihrer Herkunftssprache anders geregelt sind als im Deutschen (**Transferphänomene**): So treten beispielsweise bei türkisch-deutsch-sprachigen Kindern Vokalersetzungen (z. B. Flasche ➔ Flaschä) oder Vokaleinschübe in Konsonantenverbindungen (z. B. Straße ➔ Schitraße) auf. Solche Veränderungen, die sich durch die andere Sprache erklären lassen, sind keine Anzeichen für eine phonologische Auffälligkeit. [[sks 19]]
 
@@ -31,7 +34,9 @@ Bei sukzessiv mehrsprachigen Kindern können beispielsweise Wörter für z. B. F
 Im **herkunftssprachlichen Unterricht (HSU)** lernen mehrsprachige Schülerinnen und Schüler u. a., in ihrer nicht-deutschen Sprache zu lesen und zu schreiben. Mehrsprachige Kinder und ihre Eltern sollten über dieses Angebot zur Förderung ihres Kindes in der nicht-deutschen Sprache unbedingt informiert werden. Die Aufrechterhaltung und Förderung sprachlicher Kompetenzen der Schülerinnen und Schüler in deren Herkunftssprachen ist ein ausgewiesenes Ziel innerhalb der DaZ-Didaktik. [[sks 29]]
 
 ### Dialekte und Standardsprache
-Dialekte (Mundarten) gehören zur regionalen Identität und unterscheiden sich in Aussprache, Wortschatz und Grammatik: [[ohne Beleg]]
+Ein **Dialekt** (Mundart) ist eine regionale Sprachvariante, die sich in Wortschatz, Grammatik und Aussprache von der Standardsprache unterscheidet. Er wird in der Regel nur in einem begrenzten Raum gesprochen und auch nur dort vollständig verstanden; Dialekte können schon von Nachbarort zu Nachbarort verschieden sein. Ein **Akzent** dagegen ist die besondere Aussprache einer Standardsprache, beeinflusst von Herkunft oder Muttersprache – er betrifft hauptsächlich Lautbildung und Intonation, nicht Wortschatz oder Grammatik. [[gsm-2026-1 35]]
+
+Dialekte in den drei Ländern: [[ohne Beleg]]
 - **Hessisch** (z. B. *Ebbelwoi* für Apfelwein)
 - **Thüringisch** (z. B. *Rostbrätel*, *nu* für ja)
 - **Sachsen-Anhalt:** im Süden ostmitteldeutsche Mundarten (z. B. Anhaltisch), im Norden niederdeutsche (Altmärkisch)
@@ -82,6 +87,12 @@ Sprachen verändern sich: Neue Wörter (Handy, Selfie), Fremdwörter, alte Wört
 - **Zwillings-Wörter finden:** Schülerinnen und Schüler ermuntern, zu neuen Wörtern Bezeichnungen aus der anderen Sprache zuzuordnen und ggf. nachzufragen, Zwillings-Wörter finden (sog. „Cognates“). [[sks 61]]
 - **Interaktive Hausaufgaben:** Die Kinder erhalten etwa die Aufgabe, ein Elternteil zu ihrem Lieblingsbuch zu befragen oder gemeinsam daraus zu lesen. Bei mehrsprachigen Kindern kann so auch die weitere Entwicklung der Herkunftssprache gestützt werden. [[sks 89]]
 - **Feste Lesezeiten** ermöglichen den Umgang mit unterschiedlichen Textarten, Medien und Sprachen. [[sks 41]]
+
+### Aus dem Grundschulmagazin
+- **Sprachen im Alltag hörbar machen:** Lieder, Sprechverse und Reime in unterschiedlichen Sprachen im Unterrichtsalltag zur Rhythmisierung nutzen und so Neugier auf die Sprachen der Klasse wecken. [[gsm-2024-6 55]]
+- **Pezzettino mehrsprachig** (Family Literacy): Mit dem Bilderbuch von Leo Lionni und den Familien der Kinder über die eigene Persönlichkeit nachdenken – mehrsprachig und mit den liebsten Bezugspersonen. [[gsm-2024-1 27]]
+- **Was ist an dem Witz lustig?** Doppeldeutige Sprachwitze („Wo wohnen Katzen? Im Miezhaus.“) bringen Kinder dazu, über Sprache zu sprechen und Wortbedeutungen bewusst zu machen. [[gsm-2026-1 13]]
+- **Dialekte und Akzente im Animationsfilm** (Kl. 3–4): Die Kinder hören genau hin, wie Dialekte und Akzente Figuren charakterisieren und Schauplätze verorten – oft klischeehaft oder übertrieben – und sprechen über diese Wirkung. [[gsm-2026-1 35–36]]
 
 ### Weitere Ideen
 - **Sprachenporträt:** Kinder malen ihre Sprachen in eine Körperumriss-Figur. [[ohne Beleg]]

@@ -55,7 +55,9 @@ Das Kind ist in der Lage, …
 - vorteilhafte Rechenwege für Aufgaben auszuwählen und dies zu begründen. [[pkaw100hs 1]] [[pkaw100ha 1]]
 
 ### Der Rechenstrich
-Der **Rechenstrich** ist ein leerer Zahlenstrahl ohne Maßstab. Auf ihm notieren Kinder ihre Sprünge: Zehner und Einer, Rückwärtssprünge, Ergänzungen. Er ist ein Notierwerkzeug, das eigene Denkwege sichtbar macht, und eignet sich gut zum Vergleichen verschiedener Strategien. [[ohne Beleg]]
+Im Gegensatz zum Zahlenstrahl zeigt der **Rechenstrich** keine festen Zahlenmarkierungen an, sondern dient als flexible Linie, auf der nur die für die jeweilige Rechnung benötigten Schritte eingezeichnet werden; einzelne Zahlen sind nur ungefähr markiert. Die Sprünge orientieren sich am Leistungsstand der Kinder – kleinschrittig und leicht im Kopf zu rechnen oder geschickt und mit wenig Aufwand. Der Rechenstrich eignet sich vor allem für die Addition (Sprünge nach rechts) und Subtraktion (Sprünge nach links). Besonders in der 3. und 4. Jahrgangsstufe hat er sich bewährt, aber auch in der 2. Klasse kann er bereits Anwendung finden. [[gsm-2026-2 6–7]]
+
+Bevor die Kinder den Rechenstrich als Lösungshilfe nutzen, sollten sie sich ohne Probleme darauf orientieren können – z. B. indem Zahlen auf Klebezetteln an einem Rechenstrich an der Tafel verortet werden. Die ersten Rechnungen sollten gemeinsam dargestellt werden und so einfach sein, dass nur ein bis zwei Sprünge nötig sind; eine eindeutige und einheitliche Notationsweise ist dabei wichtig. Addition und Subtraktion werden zunächst getrennt behandelt; die Aufgaben sollten so gewählt sein, dass verschiedene sinnvolle Wege zur Lösung führen. Impulsfragen: „Warum hast du diese Sprungzahlen gewählt?“, „Gäbe es noch eine andere Möglichkeit?“, „Welcher Weg ist besonders leicht im Kopf zu rechnen?“ [[gsm-2026-2 6–7]]
 
 ### Überschlagen und Kontrollieren
 Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überprüfen („Es müssen mehr als 70 sein“). Das hilft, Stellenwertfehler (47 + 25 = 612) zu entdecken. [[ohne Beleg]]

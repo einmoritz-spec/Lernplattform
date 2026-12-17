@@ -20,6 +20,8 @@ Mit jeder Dreier-Zahlengruppe lassen sich nun vier verschiedene Grundaufgaben (3
 ### Warum Zerlegen so wichtig ist
 Eine der Kompetenzerwartungen am Ende der Schuleingangsphase ist es, Zahlbeziehungen und Zerlegungsstrategien für vorteilhaftes Rechnen zu nutzen. Das heißt: erst wenn die Lernenden ein tragfähiges Teil-Ganzes-Verständnis entwickelt und Zerlegungen automatisiert haben, können sie das zählende Rechnen zu Gunsten operativer Rechenstrategien überwinden. Dabei ist insbesondere die Kenntnis über die Zerlegungen der Zahl 10 wichtig, um Aufgaben mit Zehnerübergang geschickt lösen zu können. [[pkazzh 1]]
 
+Zählstrategien spielen zu Beginn des Mathematiklernens eine zentrale Rolle. Bleiben sie jedoch über einen längeren Zeitraum die einzigen genutzten Strategien, kann dies zu Schwierigkeiten bei der Zahlbegriffsentwicklung sowie beim Rechnenlernen führen. Dies wird vor allem im Zahlenraum bis 100 deutlich. Zahlzerlegungen bilden die Basis für alle nicht-zählenden (Rechen-)Strategien. Im Mathematikunterricht dienen auswendig gelernte Zahlzerlegungen als notwendige Ankerpunkte, damit schwierigere Aufgaben gelöst werden können, ohne auf fehleranfällige Zählstrategien zurückgreifen zu müssen. [[gsm-2025-5 6]]
+
 Die Teil-Ganzes-Beziehungen sind auch in größeren Zahlräumen bedeutsam (100 sind 60 und 40, 1.000 sind 800 und 200, aber auch 165 sind 100 und 60 und 5 …). Zahlen zerlegen und zusammensetzen zu können, ist unverzichtbar, um insbesondere auch in größeren Zahlräumen rechnen zu können. [[pkabk 7]]
 
 ### Vom Material zur Vorstellung
@@ -96,6 +98,7 @@ Verdoppeln und Halbieren sind besondere Zerlegungen in zwei gleiche Teile; nur g
 - **Schüttelbox:** 10 Kugeln in die Box, schütteln, beschreiben: „Es sind 10 Kugeln, 7 und 3.“ Steigerung: andere Anzahlen, mit Abdeckung (ein Teil ist verdeckt und wird erschlossen), mit zweitem Einleger in drei Teile zerlegen. [[brs 17]]
 
 ## Spiele und Methoden
+- **Auf die Socke, fertig los!** (Kl. 1, 2–3 Kinder): Eine „Sockenzahl“ (5 oder 6) liegt aus, die Kinder decken reihum Herz- und Blumenkarten mit strukturierten Anzahlen 1 bis 5 auf. Wer zuerst sieht, dass zwei Karten einer Sorte zusammen die Sockenzahl ergeben, schnappt die mit Watte gefüllte Socke. Ziel: Anzahlen quasi-simultan erfassen und Zahlzerlegungen automatisieren; Variante mit drei Karten. [[gsm-2025-5 6–8]]
 - **Fingerblitz:** Die Lehrkraft nennt eine Zahl (7), die Kinder zeigen blitzschnell mit beiden Händen eine Zerlegung (3 und 4). [[ohne Beleg]]
 - **Zerlegungs-Quartett:** Karten mit Zerlegungen sammeln; wer vier Zerlegungen einer Zahl hat, hat ein Quartett. [[ohne Beleg]]
 - **Domino mit Zerlegung:** Dominosteine als Zerlegungen lesen (Punkte links und rechts) und nach Summe sortieren. [[ohne Beleg]]

@@ -47,7 +47,9 @@ Beispiel: „Jana hat 80 €. Sie möchte sich drei Hosen zu je 26 € kaufen. R
 Große Zahlen werden durch Vergleiche vorstellbar: Eine Million Sekunden sind etwa 11,5 Tage. [[ohne Beleg]]
 
 ### Zahlwort und Schreibweise
-Beim Lesen hilft die Gliederung in Dreiergruppen: 407 253 → „vierhundertsiebentausendzweihundertdreiundfünfzig“. Zahlwörter wie **zweihunderttausenddreihundertfünfzig** schreibt man 200 350. [[ohne Beleg]]
+Schwierigkeiten kann das (Vor-)Lesen großer Zahlen bereiten. Ein Grund hierfür ist erneut die inverse Sprechweise: Wenn eine große Zahl gelesen werden soll, muss die lesende Person genau wissen, welche Ziffern „verdreht“ gelesen werden müssen. Daher ist beim Lesen großer Zahlen das schnelle Erfassen der Positionen der Ziffern relevant. Eine systematische und vor allem gut nachvollziehbare Hilfestellung kann hier das Setzen von sog. **Lesepunkten oder Leseabständen** sein (3.014.237 bzw. 3 014 237). Diese Punkte bzw. Abstände markieren (von rechts gesehen) immer einen neuen Tausender-, Millionen-, Milliardenwürfel. [[gsm-2024-4 5]]
+
+Das Zehnersystem-Material lässt sich mental erweitern: Auf Einerwürfel, Zehnerstangen, Hunderterplatten und Tausenderwürfel folgen Zehntausenderstangen, Hunderttausenderplatten, Millionenwürfel, Zehnmillionenstangen usw. Diese Arbeit mit konkreten und mentalen Veranschaulichungen ist deshalb so wichtig, weil die Arbeit auf der rein symbolischen Ebene nur selten zu tragfähigem Verständnis führt. Auch Zahlwörter lassen sich so „auseinandernehmen“: „Welche Zahlwörter hörst du in Siebenundvierzigtausendfünfhundertneununddreißig? Wie sähe die Zahl mit dem Zehnersystemmaterial aus? Beschreibe.“ [[gsm-2024-4 5–6]]
 
 > Der Abstand, der optisch gleich aussieht, umfasst im höheren Zahlenraum einen deutlich größeren Zahlbereich.
 
@@ -58,6 +60,10 @@ Beim Lesen hilft die Gliederung in Dreiergruppen: 407 253 → „vierhundertsieb
 - Die Bedeutung der Striche auf dem Zahlenstrahl (Skalierung, Anfangs- und Endwert) ist unklar; es wird nicht erkannt, ob Zahlen genau eingetragen werden können. [[pkbormio 2]] [[pkbor1000 5]]
 - Zahlen werden nur nach dem Wert der Ziffern, ungeachtet ihres Stellenwertes, geordnet. [[pkbor1000 6]]
 - Nachbarzahlen, deren Angabe einen Stellenwertübergang erfordert, werden nicht oder falsch notiert. [[pkbor1000 7]]
+
+### Aus dem Grundschulmagazin
+- **Nicht-kanonische Darstellungen:** Liegen in einer Stellenwerttafel z. B. 4 ZT, 1 T, 13 H, 5 Z und 7 E, notieren Kinder häufig 411.357, statt die noch notwendigen Bündelungen vorzunehmen. Solche Darstellungen bieten Anlässe, erneut über die Prinzipien des Stellenwertsystems nachzudenken: „Warum ist in der Stellenwerttafel nicht die 411.357 eingetragen? Welchen Tipp hast du, damit so ein Fehler nicht passieren kann?“ [[gsm-2024-4 4]]
+- **Inverse Sprechweise:** Auch in großen Zahlenräumen werden die Tausender vor den Zehntausendern, die Millionen vor den Zehnmillionen genannt – eine sehr große Hürde beim Verstehen, Sprechen und Schreiben von Zahlen. [[gsm-2024-4 4]]
 
 ### Weitere
 - Nullen werden beim Schreiben vergessen (Fünfzigtausendsieben → 5 007). [[ohne Beleg]]

@@ -50,6 +50,9 @@ Märchen erzählen von **Mut, Angst, Neid, Freundschaft und Gerechtigkeit**. Sie
 - **Wer wird Märchen(rätsel)könig?** 36 Inhaltskarten und die passenden Titelkarten: Inhaltskarte vorlesen, wer den passenden Titel hat, „sticht“. Varianten: Memory, Titel ohne Vokale raten, Schlagzeilen zu Märchen erfinden („Verwöhnter Prinz sucht adlige Ehefrau!“). [Spielregeln und Varianten](#/gestalten/klassenleben/spiele/maerchenraetsel) – die Karten gibt es als Arbeitsblatt-Baustein „Märchenrätsel“.
 - **Die Zettel-Methode:** Auf zehn Zetteln stichwortartig je eine Idee zur eigenen Geschichte notieren, ausschneiden, in eine sinnvolle Reihenfolge bringen und dann das Märchen in ganzen Sätzen aufschreiben. [[khm 32]]
 
+### Aus dem Grundschulmagazin
+- **Der Froschkönig ohne Worte** (Kl. 3–4): Das Märchen ist ganz ohne Schrift erzählt, nur mit stark vereinfachten Zeichnungen und Symbolen in Sprech- und Denkblasen. Mit den gesammelten Märchenmerkmalen (magische Wesen, Gegensätze wie gut – böse, Held, scheinbar unlösbare Aufgabe) gestalten die Kinder anschließend selbst ein Märchen als Comic. [[gsm-2023-5 6]]
+
 ## Spiele und Methoden
 - **Märchen-Memory:** Figuren und Gegenstände.
 - **Märchen-Quartett:** Märchen, Held, Gegenspieler, Zauber.
@@ -60,6 +63,7 @@ Märchen erzählen von **Mut, Angst, Neid, Freundschaft und Gerechtigkeit**. Sie
 
 ## Differenzierung
 - **Hilfen:** Bildkarten, Märchen in einfacher Sprache, Hörfassungen, Figurenkarten.
+- **Märchen in drei Textversionen:** Am Beispiel „Von dem Fischer und seiner Frau“ gibt es einen Rote-Faden-Text (Kürzestversion) und eine vereinfachte Version, die schrittweise auf das Original vorbereiten; die repetitive Struktur des Märchens hilft besonders Kindern mit Deutsch als Zweitsprache. [[gsm-2025-6 52]]
 - **Fördern:** Kurze Märchen, Nacherzählen mit Bildern.
 - **Fordern:** Märchen vergleichen, Strukturen erkennen, eigene Märchen schreiben, Märchen als Theater.
 - **Hinweis:** Mehrsprachigkeit nutzen: Märchen in den Herkunftssprachen sind eine Bereicherung.

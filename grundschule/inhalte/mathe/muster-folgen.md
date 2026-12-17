@@ -75,6 +75,9 @@ Muster eignen sich für **natürliche Differenzierung**: Alle Kinder können ein
 ### Aus Mahiko [[pkemhzf 1–3]]
 - **Fehlerhafte Zahlenfolgen:** Das Kind findet die Zahl, die nicht dem Muster entspricht, begründet mit Forschermitteln und korrigiert den Fehler. „Welche Zahl müsste dort stehen, damit sie in das Muster der Zahlenfolge passt?“ In den Folgen kann sich ein Fehler verstecken oder auch mehrere. [[mat pkemhzf:1]]
 
+### Aus dem Grundschulmagazin
+- **ANNA-Zahlen** (ab Kl. 4): Vierstellige Zahlen, die vorwärts und rückwärts gelesen gleich sind (3443, 8118). Es gibt 90 ANNA-Zahlen; jede hat eine Partner-ANNA-Zahl (2112 und 1221). Zieht man die kleinere von der größeren Partnerzahl ab, entstehen 45 Aufgaben mit nur neun verschiedenen Ergebnissen – alles Vielfache von 891, die Quersumme ist immer 18. Eine Lernlandkarte führt durch offene Forscheraufträge. [[gsm-2021-5 19]]
+
 ### Weitere Ideen
 - **Musterketten:** Aus Perlen, Plättchen oder Steckwürfeln Muster legen und fortsetzen. [[ohne Beleg]]
 - **Mustertheater:** Kinder stellen sich als Muster auf (stehen – sitzen – hocken). Kinder stellen Muster mit Bewegungen dar (klatschen, stampfen, hüpfen). [[ohne Beleg]]

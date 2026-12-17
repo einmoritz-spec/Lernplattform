@@ -139,6 +139,9 @@ Die **Komma-trennt-Strategie** ist sehr intuitiv: Vor der Behandlung der Dezimal
 - **Stolperstellen:** Zeichnungen prüfen, ob sie den Bruch richtig zeigen, und eine richtige Lösung zeichnen. [[pwb 27]]
 - **Komma im Gespräch:** Wie wurde von Meter in Zentimeter, von Euro in Cent umgerechnet? Wie trägt man die Angaben in eine Stellenwerttafel ein? Warum stimmt „Komma trennt Euro und Cent“ bei 3 Euro und 7 Cent nicht? [[pwb 175]]
 
+### Aus dem Grundschulmagazin
+- **Downloadstreifen** (Kl. 4, im Anschluss an die Brüche): Wie viel einer App ist schon heruntergeladen? Der Downloadstreifen eignet sich besser als die Kreisdarstellung, die oft zur Hälfte für den Installationsprozess steht; Anteile lassen sich vergleichen. Zur Einführung der Größen B, KB und MB laden die Kinder unterschiedlich große Apps herunter und stoppen die Zeit – je kürzer die Downloadzeit, umso kleiner die Datenmenge. [[gsm-2024-2 35–36]]
+
 ### Weitere Ideen
 - **Pizza- und Kuchenbruchteile:** Papierkreise falten und Brüche zeigen. [[ohne Beleg]]
 - **Rezepte umrechnen:** Zutaten halbieren, Viertel nehmen, verdoppeln. [[ohne Beleg]]

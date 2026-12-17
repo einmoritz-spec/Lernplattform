@@ -15,6 +15,17 @@ Ein zentrales Ziel des Mathematikunterrichts der Primarstufe besteht darin, dass
 
 Das Verständnis und der sichere Umgang mit den halbschriftlichen Rechenstrategien bilden nicht nur die Grundlage, um die schriftlichen Algorithmen verständig erarbeiten und ausführen zu können. Durch die verständnisbasierte Nutzung der einzelnen Strategien wird auch der Zahl- und Aufgabenblick der Kinder gefördert. Die halbschriftlichen Rechenstrategien stellen zusätzlich aber auch die Basis für das Rechnen mit Termen und Formeln in der Sekundarstufe dar.
 
+### Drei Rechentypen
+In der fachdidaktischen Literatur werden drei Rechentypen unterschieden: das Kopfrechnen, das halbschriftliche Rechnen bzw. gestützte Kopfrechnen sowie das schriftliche Rechnen. Die neu gelernten Rechenmöglichkeiten sollten nicht die alten ablösen, sondern sozusagen den Werkzeugkasten erweitern. [[gsm-2026-2 2]]
+- **Kopfrechnen:** Bei der Bearbeitung einer Rechenaufgabe werden keine Zwischennotationen vorgenommen. Das Kopfrechnen ist Grundlage für die anderen beiden Rechentypen. [[gsm-2026-2 2]]
+- **Halbschriftliches Rechnen bzw. gestütztes Kopfrechnen:** Zwischenrechnungen oder auch Teilergebnisse werden notiert, um das Arbeitsgedächtnis nicht zusätzlich zu belasten. Mit der Bezeichnung „gestütztes Kopfrechnen“ soll auch hervorgehoben werden, dass keine Vorschriften für die Notationen herrschen. Ziel ist die schrittweise Reduktion der Notationen, sodass schließlich auch im größeren Zahlenraum (zumindest bis 100) im Kopf gerechnet werden kann. [[gsm-2026-2 2–3]]
+- **Schriftliches Rechnen:** Algorithmen mit festgelegten Verfahrensschritten, die Rechnungen im großen Zahlenraum auf Rechnungen im kleinen Einspluseins und Einmaleins zurückführen. Weil beim Kopf- und halbschriftlichen Rechnen Zahleigenschaften genutzt werden, werden sie auch als „Zahlenrechnen“ dem „Ziffernrechnen“ gegenübergestellt. [[gsm-2026-2 3]]
+
+### Flexibel rechnen
+Kinder sollten eine breite Auswahl an Herangehensweisen kennen und sie passend verwenden können – bei der Strategiewahl wie bei der Wahl des Rechentyps. „Passend“ bestimmt sich u. a. durch das Zahlenmaterial und die Frage, wie schnell der gewählte Rechenweg durchführbar ist oder wie sehr er kognitiv fordert. Wird ein objektiv effektiver Rechenweg regelhaft gewählt („bei Multiplikation immer schriftlich“), ist das kein flexibles Vorgehen. Die Bildungsstandards fordern die schriftlichen Algorithmen nur bei „geeigneten Aufgaben“. [[gsm-2026-2 4]] Beispiel: 4999 · 5 – Laura rechnet 5000 · 5 = 25.000, 1 · 5 = 5, 25.000 – 5 = 24.995 („Diese Zahl ist sehr nah an 5000“), Kyrellos rechnet schriftlich („Weil ich das Multiplizieren so gelernt habe“). [[gsm-2026-2 2]]
+
+Zur Förderung der Wahrnehmung von Zahl- und Aufgabeneigenschaften eignen sich Aufgabensortierungen (beispielsweise nach „leicht“, „auf leichte Aufgaben zurückführbar“ und „aufwendiger zu lösen“). So müssen die Kinder auf die Zahlen und ihre Eigenschaften reagieren, bevor sie rechnen. Studien zeigen eine Präferenz von Kindern für die schriftlichen Rechenverfahren bei Aufgaben, für die sie vor der Einführung der Algorithmen Strategien nutzten. [[gsm-2026-2 4]]
+
 ### Charakteristika
 Das zentrale Kennzeichen des halbschriftlichen Rechnens ist das Zerlegen von Aufgaben in leichtere Teilaufgaben. Einzelne Rechenschritte werden notiert, bis am Schluss das Ergebnis ermittelt ist. Bei den halbschriftlichen Rechenstrategien wird kein Rechenweg verbindlich vorgegeben, es gibt aber Hauptstrategien, an denen sich die einzelnen Vorgehensweisen orientieren. [[pkbhsadd 1]]
 
@@ -64,7 +75,7 @@ Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strate
 - Probleme bei Rechenschritten, bei denen ein Stellenwertübergang erforderlich ist; Probleme beim Rechnen mit 0 (Probleme bei der Deutung der Null, möglicherweise durch falsche Übertragung der Multiplikation mit Null auf die Addition von Null). [[pkbhsadd 5]]
 - Die Strategie Hilfsaufgabe wird nicht korrekt beschrieben, oder es werden Aufgaben ausgewählt, die sich für sie offensichtlich nicht anbieten (Vorteile der Hilfsaufgabe noch nicht erkannt). [[pkbhsadd 5–6]]
 - Bei der Subtraktion: Vermischung von stellenweisem und schrittweisem Rechnen; fehlende oder fehlerhafte Korrektur bei der Hilfsaufgabe; Probleme bei Teilaufgaben mit negativem Ergebnis (sogenannter „Größer-minus-kleiner-Fehler“). [[pkbhssub 4–6]]
-- Eine Aufgabe kann nur mit einer Strategie gelöst werden; einseitige Nutzung einer bestimmten Strategie über alle Aufgaben hinweg. [[pkbhsadd 6]]
+- Eine Aufgabe kann nur mit einer Strategie gelöst werden; einseitige Nutzung einer bestimmten Strategie über alle Aufgaben hinweg. [[pkbhsadd 6]] In einer Untersuchung von Selter (2000) im Zahlenraum bis 1000 wendete die Mehrheit der Kinder – unabhängig von den konkreten Zahlenwerten – bevorzugt die Strategien Schrittweise und Stellenweise an. [[gsm-2026-2 35]]
 
 ## Bilder
 ![Rechenstrich mit Zwischenschritten](mathe/rechenstrich.svg)
@@ -79,6 +90,11 @@ Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strate
 
 ### Mia rechnet Mal mit großen Zahlen (Kl. 3) [[mia3 1–9]]
 - **Einmaleins mit Zehnerzahlen:** Plus- und Malaufgabe zu Zehnerstangen [[mat mia3:1]], Maltabellen und Mal-Busse mit 20 und 40 bis 80 und 90 [[mat mia3:2]] [[mat mia3:3]] („Prüfe am Ende mit den Einmaleins-Tabellen!“), „Erst klein, dann groß“ in der Stellenwerttafel (4 · 5, dann 40 · 5: „Die kleinen Aufgaben helfen dir bei den großen Aufgaben!“) [[mat mia3:4]], Aufgabenreihen fortsetzen [[mat mia3:5]]. Im Baustein „Mal-Bus“ die Zahlen „Mit Zehnerzahlen“ wählen.
+
+### Aus dem Grundschulmagazin
+- **Lernvideos zu Rechenwegen** (Multiplikation, Kl. 3–4): Die Kinder halten die Teilschritte halbschriftlicher Rechenwege in eigenen Lernvideos fest und erklären sie parallel – so entsteht eine dynamische Darstellung des Rechenweges; sie vergleichen Rechenwege und entscheiden, welche Art der Berechnung zu einer Aufgabe passt. [[gsm-2026-2 11–12]]
+- **Rechenkonferenz in der Bubble Tea Bar** (halbschriftliche Subtraktion): Rechenstrategien werden entdeckend entwickelt und in Rechenkonferenzen besprochen. [[gsm-2026-2 35–36]]
+- **Aufgaben sortieren:** „leicht“, „auf leichte Aufgaben zurückführbar“, „aufwendiger zu lösen“ – auch nach dem passenden Rechentyp (im Kopf, halbschriftlich, schriftlich). [[gsm-2026-2 4]]
 
 ### Weitere Ideen
 - **Aufgabenpäckchen mit Mustern:** 27 · 4, 27 · 40, 27 · 400. [[ohne Beleg]]

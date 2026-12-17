@@ -51,7 +51,7 @@ Vor dem Rechnen sollte **überschlagen** werden, wie viele Stellen das Ergebnis 
 ## Typische Fehler
 ### Aus Mahiko [[pkemhdivw 1]] [[pkemhdiv4 1–4]]
 - Kinder holen bei der Notation Ziffern nicht oder falsch herunter, sodass mit falschen Ziffern weitergerechnet wird (2432 : 8 = 34 statt 304: zu viele Ziffern heruntergeholt). Grund dafür kann auch eine fehlende Berücksichtigung der Nullen innerhalb des Dividenden sein.
-- Oftmals wird keine Null im Ergebnis notiert, wenn nach dem Herunterholen einer Ziffer der Stellenwert nicht als Ganzes durch den Divisor geteilt werden kann (6412 : 4 = 163 statt 1603).
+- Oftmals wird keine Null im Ergebnis notiert, wenn nach dem Herunterholen einer Ziffer der Stellenwert nicht als Ganzes durch den Divisor geteilt werden kann (6412 : 4 = 163 statt 1603). Ebenso werden Endnullen vergessen und Nullen am Ende des Dividenden nicht beachtet. [[gsm-2026-2 30]]
 - Kinder nutzen nicht das maximale Vielfache des Divisors im Teildividenden, wodurch das Ergebnis häufig zu groß wird (3194 : 6 = 5212 R 2 statt 532 R 2: die Differenz wird in einem „neuen“ Stellenwert im Ergebnis notiert).
 - Ein Teilergebnis wird nicht aufgeschrieben (7835 : 5 = 157 statt 1567).
 - Schwierigkeiten im Zusammenhang mit der Subtraktion: Manchmal vergessen die Kinder, die Differenz zu notieren, oder berechnen sie falsch. [[mat pkemhdiv4:1]]
@@ -84,6 +84,9 @@ Das Blatt von KIRA (Kinder rechnen anders, TU Dortmund) liegt in zwei Fassungen 
 
 Das Blatt enthält keine Lösungen und keine Hinweise zur Auswertung. Was die Aufgaben prüfen (eigene Zuordnung): Nullen im Ergebnis (21 612 : 6, 22 545 : 5, 3 120 : 6, 4 860 : 9 – vgl. „Nullen im Dividenden und im Ergebnis“), erste Stelle kleiner als der Divisor (2 356 : 4, 5 301 : 9, 2 808 : 8), Rest und Deutung des Rests im Sachkontext (5 218 : 8, 1 249 : 4), zweistellige Divisoren (5 472 : 12, 13 780 : 20), Verständnis des Verfahrens (Lara), Fehlertyp „nicht das maximale Vielfache“ (Marvin) und flexibles Rechnen statt Verfahren um jeden Preis (Aufgabe 7). [[ohne Beleg]]
 
+### Aus dem Grundschulmagazin
+- **Fehler diagnostizieren und fördern** (Kl. 4): Diagnose- und Förderaufgaben zu häufigen Fehlerquellen – Probleme mit der 0, Teilschritte des Algorithmus (Teildividenden ermitteln, Dividieren-Multiplizieren-Subtrahieren, nächste Ziffer herunterholen) und unübersichtliche Notation; den Algorithmus in einem Ablaufplan visualisieren. [[gsm-2026-2 30]]
+
 ### Weitere Ideen
 - **Teilen mit Geld:** 846 € (Scheine und Münzen) auf 3 Personen aufteilen; Hunderter müssen gewechselt werden. [[ohne Beleg]]
 - **Verteilen mit Dienes-Material:** Hunderter, Zehner, Einer auf Gruppen verteilen und entbündeln. [[ohne Beleg]]
@@ -96,6 +99,7 @@ Das Blatt enthält keine Lösungen und keine Hinweise zur Auswertung. Was die Au
 
 ## Differenzierung
 - **Hilfen:** Stellenwerte über Dividend und Ergebnis notieren. [[pkbsmdm 5]]
+- **Stellen vorab bestimmen:** Ergänzend zum Überschlag kann die Anzahl der Stellen des Quotienten vor dem Ausrechnen ermittelt werden: Zuerst wird entschieden, ob für den ersten Teilschritt zwei Ziffern zusammengefasst werden müssen; dann wird für jede zu erwartende Stelle ein Punkt gesetzt. [[gsm-2026-2 30]]
 - **Stellenwerte und Pfeile:** Gerade zu Beginn unterstützen die Markierung der Stellenwerte (T H Z E) und das Nutzen von Pfeilen beim stellenweisen Herunterholen eine stellengerechte Notation. [[pkemhdiv2 1]]
 - **Aufgabenpool:** Aufgaben ohne Rest, dann mit Rest, dann Nullen im Dividenden und in den Teilrechnungen; die Aufgaben sind nur ein Pool – das Kind braucht ggf. weniger oder zusätzliche Aufgaben. [[pkemhdiv2 3]] [[pkemhdiv3 3]]
 - **Fördern:** Zuerst einstellige Divisoren ohne Rest, dann mit Rest; erst dreistellige, dann vierstellige Dividenden. [[ohne Beleg]]

@@ -61,6 +61,14 @@ Sie ergänzen Angaben über **Ort, Zeit, Grund** sowie **Art und Weise**; oft be
 | **Akkusativobjekt** | (Satzergänzung im 4. Fall) Man fragt nach ihm mit wen oder was. | Simon lädt seine Freundin ein. Wen lädt Simon ein? → seine Freundin |
 | **Adverbiale Bestimmung** | Die adverbiale Bestimmung ergänzt einen Satz mit Angaben über Ort, Zeit, Grund und die Art und Weise. Nach ihr fragt man mit wo, wann, warum, wie. | Simon taucht am Nachmittag. Wann taucht Simon? → am Nachmittag |
 
+### Was Kinder mitbringen
+Das grammatische Können der Kinder ist das Fundament für grammatisches Wissen – und es ist während der ganzen Grundschulzeit sehr heterogen. Die **Syntax** gilt bei Kindern mit Deutsch als Muttersprache schon bei der Einschulung als wenig fehleranfällig; bei **Flexion** (v. a. Kasusmarkierung, Steigerung, Zeitformen, Passiv) und **Wortbildung** weicht die kindliche Sprache dagegen noch stark von der Zielsprache ab. Besonders gut zugänglich ist das Nachdenken über Laute und Bedeutungen, etwa im Spiel mit Sprache. Deshalb sind altersgemäße, lebensnahe Sprach- und Kommunikationssituationen der Ausgangspunkt eines funktionalen, handlungsorientierten Grammatikunterrichts. [[gsm-2022-1 2–3]]
+
+### Das Feldermodell
+Die unterschiedlichen Formen des deutschen Satzes lassen sich auf ein gemeinsames Grundmuster zurückführen. Die Anordnung von Satzgliedern und Prädikatsteilen entlang dieses Grundmusters wird mit der bildhaften Metapher „Feld“ und „Klammer“ beschrieben (Feld- und Klammerstruktur des deutschen Satzes): Im Aussagesatz steht im linken Verbfeld ausschließlich ein Verb (Verbzweitstellung). Eine frühe Einsicht in die Feldgliederung und die zentrale Rolle des Verbs bildet den Ausgangs-, Dreh- und Angelpunkt für zahlreiche grammatische Phänomene (Satzglieder, Nebensätze, Kommasetzung …); sie hilft, mentale Strukturierungsmuster aufzubauen, und dient ebenso dem Leseverständnis, weil strukturell bedeutsame Verbteile oder Satzglieder rasch gefunden werden können. [[gsm-2022-1 26]]
+
+Bereits Schulanfänger können mit geeigneten Visualisierungshilfen – auch vor dem Schrifterwerb – Einsicht in den Aufbau deutscher Sätze gewinnen. Die aus der Zweitspracherwerbsforschung bekannten Aneignungsstufen deutscher Satzmuster (von einfachen Bruchstücken über finite Verben in Zweitposition bis zum Nebensatz mit Verbendstellung) bilden den roten Faden der Progression. Auch zielsprachlich nicht korrekte Versionen („Eine Karotte | das Schwein | frisst“) können zu Einsichten führen: An welchen Stellen darf das finite Verb stehen, damit es richtig klingt? [[gsm-2022-1 19–20]]
+
 ### Proben im Unterricht
 Neben **Umstell-** und **Frageprobe** helfen die **Ersatzprobe** (ein Satzglied durch ein anderes ersetzen, Wiederholungen vermeiden), die **Weglassprobe** (Was ist unverzichtbar?) und die **Erweiterungsprobe** (Texte anschaulicher machen). Satzglieder helfen beim Schreiben (Satzanfänge variieren) und beim Setzen von Kommas. [[ohne Beleg]]
 
@@ -78,6 +86,12 @@ Neben **Umstell-** und **Frageprobe** helfen die **Ersatzprobe** (ein Satzglied 
 ![Satzglieder erfragen](deutsch/satzglieder-gross.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Erste Sätze stecken** (ab Kl. 1, auch DaZ): Steckbausteine (z. B. Duplo) stehen als Platzhalter für Satzglieder; jedes Kind steckt mit Spielzeugfiguren oder Bildkarten einen Satz nach Muster und spricht bei jedem Stein mit („Der Esel | frisst | Gras.“). Zuerst wird nur ein Baustein verändert, dann Satzglieder verschoben (Umstellprobe); das finite Verb hat eine eigene Farbe. [[gsm-2022-1 19–20]]
+- **Die große Wörterfabrik** (Kl. 1–2): Ausgehend vom Bilderbuch ordnen die Kinder Wörter den Satzfeldern zu und entdecken die Verbzweitstellung im Aussagesatz. [[gsm-2022-1 26]]
+- **So spricht Yoda** (Kl. 3–4): Die Objekt-Subjekt-Verb-Stellung in Yodas Sätzen entdecken („Jede Menge zu lernen du noch hast“), Sätze umstellen und selbst mit diesem Stilmittel spielen. [[gsm-2022-1 6]]
+
+### Weitere Ideen
 - **Satzglieder-Streifen zerschneiden und umlegen:** Satz auf Streifen schreiben, schneiden, neu legen.
 - **Menschensätze:** Kinder stellen Satzglieder als Personen auf und tauschen Plätze.
 - **Farbcode:** Subjekt blau, Prädikat rot, Objekte grün. Satzglieder farbig markieren.

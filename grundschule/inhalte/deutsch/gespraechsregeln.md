@@ -53,6 +53,9 @@ Je nach Anlass eignen sich verschiedene Formen; in Klasse 3/4 übernehmen Kinder
 - **Klassenrat:** Anliegen, Lob, Konflikte, Beschlüsse mit Protokoll
 - **Partner- und Gruppengespräch:** Austausch zu Aufgaben (Think – Pair – Share)
 - **Diskussion:** Argumente austauschen, Meinungen begründen
+- **Debatte:** Gegensätzliche Ansichten stehen sich gegenüber und werden sachlich von verschiedenen Rednern vertreten. Erst durch eine Begründung wird eine Meinung zu einem Argument; Entscheidungen werden gemeinsam auf Basis begründeter Meinungen getroffen. [[gsm-2024-1 7]]
+- **Philosophisches Gespräch:** Offene Fragen ohne richtige Antwort, ergebnisoffen – „Jeder Gedanke ist wertvoll!“. Gesprächskreis, eindeutige Regeln und ein Zeichen für den Redner organisieren das Zuhören; die Lehrkraft moderiert und hält sich mit eigenen Standpunkten zurück. [[gsm-2024-1 13–14]]
+- **Interview:** Präzise Fragen und Nachfragen entscheiden darüber, ob man an die wichtigen Informationen gelangt; konzentriertes Zuhören ist dafür das Schlüsselmoment. [[gsm-2023-1 10]]
 - **Fishbowl:** Innenkreis diskutiert, Außenkreis beobachtet
 - **Schreibkonferenz, Feedbackrunde**
 
@@ -110,6 +113,11 @@ Auffälligkeiten im Bereich des Sprachhandelns (Kommunikation/Pragmatik) ab dem 
 - Schulen des Zuhörverhaltens: Bewusstmachen des Eindrucks beim Sprecher; metasprachliche Reflexion über unterschiedliches Zuhörverhalten [[sks 65]]
 
 **Murmelphasen einplanen:** Bevor in der gesamten Klasse eine Aufgabe besprochen wird, dürfen die Schülerinnen und Schüler mit einem Partner/in der Kleingruppe die Aufgabe besprechen. [[sks 69]]
+
+### Aus dem Grundschulmagazin
+- **Positionslinie** (Vorübung zum Debattieren): Ein Ende der Linie am Boden steht für „Ich stimme vollständig zu“, das andere für Ablehnung; die Kinder stellen sich zu einer lebensnahen Frage auf (z. B. Sollen Kinder im Haushalt mithelfen?) und kommen über ihre Positionen ins Gespräch. [[gsm-2024-1 7]]
+- **Die Kuscheltier-Reporter** (Kl. 2–4): In einer fiktiven Journalistenschule lernen die Kinder, Interviews zu führen – mit ihren liebsten Kuscheltieren als Interviewpartnern. [[gsm-2023-1 10]]
+- **Reflexion nach dem Gespräch:** Hast du dich in dem Gespräch wohl gefühlt? Hast du anderen Kindern gut zugehört? Hattest du das Gefühl, dass die anderen dir gut zugehört haben? [[gsm-2024-1 14]]
 
 ### Weitere Ideen
 - **Regeln-Plakat gemeinsam entwickeln:** Mit Symbolen (Ohr, Hand, Mund, Augen) und eigenen Zeichnungen gestalten. [[ohne Beleg]]

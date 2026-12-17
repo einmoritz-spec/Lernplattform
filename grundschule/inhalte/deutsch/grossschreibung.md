@@ -61,7 +61,9 @@ Es gibt zwei Ansätze zur linguistischen Erklärung und unterrichtlichen Vermitt
 
 Die richtige Anwendung der Nomen-Proben erfordert anspruchsvolle grammatische, also analytische (Denk-)Operationen und setzt beim Kind bereits eine Idee vom Begriff „Wortart(en)“ voraus. [[hgr 11]]
 
-Satzinterne Großschreibung gehört zu den **wortübergreifenden Prinzipien**: Sie dienen dazu, dass Leserinnen und Leser die Struktur von Sätzen schnell erfassen können. [[hgr 10]]
+Satzinterne Großschreibung gehört zu den **wortübergreifenden Prinzipien**: Sie dienen dazu, dass Leserinnen und Leser die Struktur von Sätzen schnell erfassen können. [[hgr 10]] Ihre Funktion besteht darin, die Vielzahl der Wörter eines Textes für das Lesen in grammatisch und inhaltlich bedeutsame Gruppen zu bündeln: Das großgeschriebene Wort zeigt an, wo eine Nominalgruppe endet und die nächste beginnt. Das Deutsche braucht diese Hilfe, weil es keine feste Satzstellung hat (*Eine Maus piepst in ihrer Ecke in der Küche. – In der Küche piepst eine Maus in ihrer Ecke.*). Erfunden haben diese Lesehilfe die Drucker im 15. Jahrhundert, die die Großbuchstaben, die ursprünglich Satzanfänge markierten, für die optische Gliederung der Sätze nutzten. [[gsm-2023-1 22–24]]
+
+Beim Vorlesen entsprechen der Großschreibung Betonung und Pausen: Die Kerne der Nominalgruppen werden betont, nach jeder Nominalgruppe kann eine Pause gemacht werden (*Eine Maus (.) piepst (.) seit einer Stunde (.) in einer Ecke (.) in der Küche.*). So können Leseanfänger:innen jede Information erst verarbeiten, bevor die nächste hinzukommt. [[gsm-2023-1 23]]
 
 In der Übersicht über Strategien im Schriftspracherwerb gehört sie mit Wortzwischenräumen und Satzzeichen zu den **satzgrammatischen Markierungen** der wortübergreifenden Strategie („Satzgrammatisches Schreiben“), Beispiel: *Die kleinen Feldmäuse sammeln Körner.* [[hgr 65]]
 
@@ -77,6 +79,9 @@ Wenn ein Verb oder Adjektiv als Nomen gebraucht wird, schreibt man es groß: *da
 ### Aus dem Buch
 - Artikel steht nicht direkt vor dem Nomen: *Die Verrückte maus läuft weg.* [[hgr 10]]
 - Bei schon vorhandenem Attribut wird das falsche Wort großgeschrieben: *Die Katze frisst coole Graue mäuse.* [[hgr 11]]
+
+### Aus dem Grundschulmagazin
+- Dass „nur Nomen“ großgeschrieben werden, stimmt nicht: Wörter aller Wortarten werden großgeschrieben, wenn sie eine bestimmte grammatische Funktion im Satz übernehmen. Die Wortartenfixierung des Unterrichts führt dazu, dass die Großschreibung auch bei älteren Lernenden, teilweise noch bei Erwachsenen, die Fehlerquelle Nr. 1 ist. [[gsm-2023-1 22]]
 
 ### Weitere
 - Abstrakte Nomen klein (*die angst*). [[ohne Beleg]]
@@ -94,6 +99,9 @@ Wenn ein Verb oder Adjektiv als Nomen gebraucht wird, schreibt man es groß: *da
 ### Aus der Handreichung [[hgr 21]]
 - **Forscherstunde „Großschreibung erforschen“:** Zu zweit oder in Kleingruppen eine Sammlung von Sätzen aus richtig abgeschriebenen Kindertexten (oder Nomen aus dem Rechtschreibwortschatz auf Wortkarten) untersuchen: *Warum werden Wörter groß geschrieben? Sucht Erklärungen! Sortiert oder markiert die Beispiele farbig, schreibt sie ab und findet Überschriften!* Dabei unterschiedlichste Nomen anbieten (Konkreta und Abstrakta, Satzanfänge und Namen).
 - **Rahmen für wiederkehrende Forscherstunden** (z. B. einmal im Monat): Die Kinder werden mit „Herr Dr. …“ oder „Frau Dr. …“ angesprochen, erhalten als Forschergruppe einen Auftrag und stellen ihre Ergebnisse als „Wissenschaftlerinnen und Wissenschaftler“ der Klasse vor.
+
+### Aus dem Grundschulmagazin
+- **Großschreibung als Lesehilfe entdecken** (Kl. 2–4): Die Lehrkraft liest Sätze mit Pausen nach jeder Nominalgruppe vor; die Kinder entdecken die Pausen, gliedern selbst und leiten Vorleseregeln ab: „Nach jedem großgeschriebenen Wort kann ich eine Pause machen. Die Wörter zwischen den Pausen lese ich zusammen wie ein Wort.“ – „Die großgeschriebenen Wörter vor den Pausen werden stärker betont als die anderen Wörter.“ Das Wissen wird danach fürs Schreiben genutzt. [[gsm-2023-1 24–25]]
 
 ### Weitere Ideen
 - **Nomen-Detektive:** Im Text alle Nomen suchen und markieren. [[ohne Beleg]]

@@ -963,6 +963,8 @@ const buchFinde = id => (Z.lit || []).find(b => b.id === id);
 /* Seitenkarte: Auszüge/Leseproben mit Lücken („S. 235“ → PDF-Seite 92); bei Bereichen zählt die erste Seite */
 function buchSeite(b, ref) { const z = parseInt(ref, 10) || 1; const n = b.material?.[ref] ?? b.seitenkarte?.[ref] ?? b.seitenkarte?.[z] ?? (z + (b.versatz || 0)); return Math.max(1, n); }
 async function buchOeffne(id, ref, el, pdfSeite) {
+  /* Heft-Beleg im Thema ([[gsm-2024-1 9]] → data-buch="gsm-2024-1|9"): Heft im Leser auf der gedruckten Seite */
+  if (!buchFinde(id) && Z.hefte?.some(h => h.id === id)) { zsOeffne(id, parseInt(ref, 10) || 1, el); return; }
   const b = buchFinde(id); if (!b) return;
   ref = ref || "";
   if (!pdfSeite && (id === "lkbm" || ref.includes(":")) && Z.mat?.[ref]) { matBlatt(ref); return; }

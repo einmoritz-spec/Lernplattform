@@ -26,7 +26,10 @@ Sind einer Leserin oder einem Leser zu viele Wörter unbekannt, kann ein Text ni
 **Überfliegendes** Lesen (Worum geht es? Schnell nach Stichwörtern suchen), **selektives** Lesen (gezielt Information suchen), **genaues** Lesen, **Zeilen- und Abschnittslesen**, **Markieren** mit Farben, **Randnotizen**. In Klasse 3/4 kommen **Schlüsselwörter und Stichwortzettel** dazu. [[ohne Beleg]]
 
 ### Lautes Denken
-Die Lehrkraft (später die Kinder) denkt beim Lesen **laut**: „Das Wort kenne ich nicht, ich lese weiter und schaue, ob ich es verstehe.“ So lernen Kinder, **Verstehen zu überwachen**. [[ohne Beleg]]
+Besonders geeignet für die Einführung von Lesestrategien ist die Methode des **lauten Denkens**: Die Lehrperson führt die Strategien selbst wie ein Lesemeister vor und spricht alles aus, was sie beim Bearbeiten des Textes denkt – so bekommen die Kinder Einblick in ein Vorgehen, das ihnen sonst verborgen bliebe. [[gsm-2024-6 49]] Beispiel: „Das Wort kenne ich nicht, ich lese weiter und schaue, ob ich es verstehe.“ So lernen Kinder, **Verstehen zu überwachen**. [[ohne Beleg]]
+
+### Strategien gemeinsam etablieren
+Lehrpersonen einer Klasse sollten sich auf ein Paket von Lesestrategien einigen und es in allen Fächern konsequent vermitteln und festigen. Nicht jede Strategie eignet sich für jedes Kind: Nach der Einführung klärt ein Reflexionsgespräch, welche Strategien den Kindern am besten helfen; daraus kann ein gemeinsamer **Lesestrategien-Schatz** entstehen. Je mehr Zeit in eine genaue Einführung investiert wird, desto selbstständiger arbeiten die Kinder später. [[gsm-2024-6 49]]
 
 ### Reziprokes Lesen
 Reziprokes Lehren und Lernen (Palincsar & Brown 1984) ist eine kooperative Methode, die zum Ziel hat, das Leseverständnis durch die Anwendung bestimmter Lesestrategien zu fördern. Sie orientiert sich an Vorgehensweisen, die gute Leserinnen und Leser automatisch anwenden. Kinder erlernen damit einen aktiven, strategieorientierten Umgang mit **Sach- und Fachtexten**, üben diesen ein und können ihn zunehmend selbstständiger anwenden. Vier Strategien: [[lsb 44]]
@@ -50,6 +53,13 @@ Expertenkärtchen zum Ausschneiden (Zusammenfassen, Fragen, Klären, Vorhersagen
 ![Markieren](deutsch/lesestrategien.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Mapping-Bogen für Sachtexte** (Kl. 3–4): Nach dem Vorbild der Story-Map (Zeit und Ort, Personen, Ziele, Problem, Ausgang, Schluss) halten die Kinder auf einem Bogen fest, worum es geht, was sie schon wissen und welche Informationen der Text liefert – sie üben Strukturmerkmale nutzen, Vorwissen aktivieren und Notizen machen. [[gsm-2024-6 50]]
+- **Lesespur** (Kl. 2–4): Die Kinder lösen Leseaufträge entlang einer Spur, z. B. im Abenteuer von Mephisto dem Kater (differenziert) oder auf Schatzsuche durch Paris mit vereinfachtem Stadtplan. [[gsm-2022-2 40]] [[gsm-2024-3 33]]
+- **POP-IT-Lesespiel:** Zu einem Text gibt es Aussagen; ist Aussage eins richtig, wird Reihe eins eingedrückt – am Ende entsteht ein Muster, das mit dem Lösungsbild verglichen wird. Lesestarke Kinder nutzen die „Lesespielzeuge“, wenn sie früher fertig sind. [[gsm-2025-4 51]]
+- **Großschreibung als Lesehilfe:** siehe [Groß- und Kleinschreibung](#/thema/deutsch/grossschreibung). [[gsm-2023-1 24–25]]
+
+### Weitere Ideen
 - **Lesedetektive mit Strategiekarten:** Karten mit Aufgaben pro Phase. [[ohne Beleg]]
 - **Lesepilot mit lautem Denken:** Die Lehrkraft zeigt am Papierfächer mit den Strategien, wie sie einen Text erschließt. [[lsb 12]]
 - **Reziprokes Lesen** in Gruppen mit vier bis sechs Kindern, Expertenkärtchen rotieren. [[mat lsb:8]]
@@ -69,6 +79,7 @@ Expertenkärtchen zum Ausschneiden (Zusammenfassen, Fragen, Klären, Vorhersagen
 - **Hilfen:** Strategiekarten, farbige Markierung, Texte mit Bildern, Fragen zu Abschnitten.
 - **Fördern:** Texte in kleinen Abschnitten, Partnerlesen, Wortklärung.
 - **Fordern:** Längere Sachtexte, Zusammenfassungen, Fragen entwerfen, Vergleich mehrerer Quellen.
+- **Für lesestarke Kinder:** Ein Abenteuer zur Feuerinsel mit differenzierten Lese- und Schreibaufgaben, deren Bearbeitung als Belohnung erlebt wird. [[gsm-2025-3 50]]
 - **Hinweis:** Auch Zuhören schult Lesestrategien (Hörstrategien).
 
 ## Wortschatz

@@ -90,6 +90,9 @@ Verpackungen werden als Netze gestanzt und zusammengeklebt. Wer Schachteln aufsc
 - **Vorbereitend: Vom Vierling zur Schachtel:** Erst die verschiedenen Quadrat-Vierlinge finden, dann fragen: „Aus welchen Quadrat-Vierlingen entstehen durch Hinzufügen einer Quadratfläche welche Schachtelnetze?“ (Schachtelnetze sind Quadrat-Fünflinge, die sich zu einer offenen Schachtel zusammenfalten lassen.) Begriffe wie „die Bodenfläche der Schachtel“, „rechte, linke, vordere und hintere Seitenfläche“ in einem Wortspeicher sammeln. Methodisch analog lassen sich aus den Schachtelnetzen alle Würfelnetze entwickeln: Für jedes Schachtelnetz gibt es immer genau vier Möglichkeiten, ein Würfelnetz zu erzeugen (vier „leere“ Kanten), aber nicht immer vier verschiedene. [[pkcinz 256–258]]
 - **Apps:** Mit „Klipp Klapp“ (entscheiden, ob ein Netz ein Würfelnetz ist; Netze ergänzen) und „Shapes – 3D Geometrie Lernen“ (27 Körper entfalten und bauen) können Raumvorstellungsaufgaben an Körpernetzen auch digital am Tablet geübt werden. [[pkcwkn 1]]
 
+### Aus dem Grundschulmagazin
+- **Inter-Netzzo:** Acht Schachtel- und elf Würfelnetze sind auf je vier Karten als Faltzustände dargestellt – vom Netz zur Schachtel bzw. zum Würfel und zurück. Zentrale Fragen: Welche Netze gehören zusammen? Welche können durch Hinzufügen, Wegnehmen oder Umlegen einer Quadratfläche an eine andere Kante auseinander erzeugt werden? Über die Auswahl der Faltzustände lassen sich Raumwahrnehmung (erste Faltzustände) oder Raumvorstellung gezielt fordern. [[gsm-2025-5 27–28]]
+
 ### Weitere Ideen
 - **Verpackungen aufschneiden:** Schachteln zerlegen und Netze vergleichen. [[ohne Beleg]]
 - **Netze entwerfen:** Eigene Körper (Haus, Zelt) mit Netzen konstruieren. [[ohne Beleg]]

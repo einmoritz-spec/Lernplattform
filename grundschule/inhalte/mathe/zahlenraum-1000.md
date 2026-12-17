@@ -46,7 +46,7 @@ Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“)
 - Nachbarzahlen, deren Angabe einen Stellenwertübergang erfordert, werden nicht oder falsch notiert. [[pkbor1000 7]]
 
 ### Weitere
-- Zahlwörter wie „dreihundertfünf“ werden als 3005 notiert. [[ohne Beleg]]
+- Zahlwörter werden so notiert, wie man sie hört: Valentin schreibt für „dreihundertfünfzehn“ 30015 und begründet es damit, dass man die „Dreihundert“ in dieser Schreibweise gut erkennen kann. Stünde ein Pluszeichen zwischen der 300 und der 15, hätte er die Zahl korrekt notiert; ohne diesen Kontext hat er die Zahl dreißigtausendfünfzehn geschrieben. Das ist zu Beginn des dritten Schuljahres kein Einzelfall: Die Rolle der Null im Zahlzeichen ist lange unklar – der Null und ihrer Rolle als Zahlzeichen sollten viel Zeit und Raum für Diskussionen im Unterricht gegeben werden. [[gsm-2024-4 4]]
 - Beim Weiterzählen über Hunderter: Auf 299 folgt „2100“ statt 300. [[ohne Beleg]]
 
 ## Bilder
@@ -70,6 +70,7 @@ Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“)
 - **Hausnummern würfeln:** Mit dem Würfel Ziffern erzeugen und in H, Z, E eintragen (Mathekartei Nr. 37). [[pkbkzl 4]]
 - **Größte Zahl:** Mit … Teilen die größtmögliche Zahl legen und erklären, warum es die größte ist. [[pkbkzl 4]]
 - **Zahlenjagd:** Zahlenkarten im Raum verstecken, Aufgaben wie „Finde die Zahl 758“. [[ohne Beleg]]
+- **Summen anpeilen** (kooperativ): Mit sechs Ziffernkarten eine Additionsaufgabe zweier dreistelliger Zahlen legen, deren Summe möglichst nahe an einer Zielsumme liegt. Entscheidend ist, welche Ziffern als Hunderter, Zehner und Einer gesetzt werden. Die möglichen Summen unterscheiden sich um 9 oder um Vielfache von 9 (321 + 456 = 777, 154 + 632 = 786); bei geschickter Wahl kommt man meist bis auf 4 an die Zielzahl heran. [[gsm-2025-5 16]]
 
 ## Differenzierung
 - **Zuerst kleinerer Zahlraum:** Lernende, die noch Schwierigkeiten bei der Übertragung in den höheren Zahlenraum haben, vorab durch eine konkrete Thematisierung der Struktur des Zahlaufbaus und strukturiertes Anschauungsmaterial unterstützen. [[pkbkzl 2]]

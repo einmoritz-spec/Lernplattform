@@ -85,6 +85,9 @@ Der Fachlehrplan Mathematik Sachsen-Anhalt (Stand 01.08.2026) verlangt, „erste
 - **Algorithmen im Schulalltag:** Viele tägliche Rituale lassen sich in Form von Anweisungen, Anweisungsblöcken und Schleifen darstellen – Programmcodes zu Situationen im Schulalltag erstellen lassen. [[pkedform 7]]
 - **Wortspeicher** mit geometrischen Begriffen und Begriffen wie Sequenz, Anweisung, Block, Schleife. [[pkedform 8]]
 
+### Aus dem Grundschulmagazin
+- **Blue-Bot als Lernbegleiter** (ab Kl. 3): Kooperative und spielerische Aufgaben mit dem Roboter Blue-Bot im Mathematikunterricht – der Roboter tritt als Vermittler auf, im Mittelpunkt steht weiterhin der mathematische Lerngegenstand. Die technische Ausstattung allein führt zu keinem Mehrwert; die Lernumgebung muss entsprechend gestaltet werden. [[gsm-2021-4 54]]
+
 ### Weitere Ideen
 - **Roboter-Spiel auf dem Schulhof:** Ein Kind ist Roboter, das andere programmiert. [[ohne Beleg]]
 - **Tanz-Algorithmus:** Eine Choreografie als Befehlsfolge mit Schleifen. [[ohne Beleg]]

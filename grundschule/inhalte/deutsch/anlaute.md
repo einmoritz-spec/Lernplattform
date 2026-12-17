@@ -16,10 +16,14 @@ Kinder lernen, **Laute (Phoneme)** zu unterscheiden und ihnen **Buchstaben (Grap
 ### Methoden im Anfangsunterricht
 Die **Anlauttabelle** zeigt zu jedem Buchstaben ein Bild, dessen Name mit dem Laut beginnt (A – Apfel, A wie Affe). Kinder sprechen das Wort, hören den Anlaut und schreiben den Buchstaben – so können sie früh **eigene Wörter verschriften**.
 
+Eine gute (An-)Lauttabelle erfüllt sprachwissenschaftliche und schriftsprachdidaktische Kriterien: Alle häufigsten / regelhaften Grapheme sind abgebildet und hervorgehoben (das <f> deutlicher als das <v>); wo mehrere Phoneme durch ein Graphem angezeigt werden, sind diese auch durch Bilder sichtbar („Ameise“ und „Apfel“ bei <a>, „Vogel“ und „Vampir“ bei <v>); keine Konsonantenhäufungen bei den Beispielen, da die Anlaute dann schwieriger wahrzunehmen sind (also nicht „Drache“ für <d>); der Wortanfang soll nicht den Buchstabennamen lautlich abbilden (nicht „Hase“ für <h>); Vokale, Umlaute und Diphthonge (als mögliche Silbenkerne) sind deutlich hervorgehoben; die Richtformen der Schreibrichtung sind angegeben. Eine Anlauttabelle muss immer intensiv erschlossen und der Umgang damit geübt werden, bevor sie für erste individuelle Schreibversuche genutzt wird; die Kinder sollten immer wieder erklären, warum ein Bild den entsprechenden Buchstaben repräsentiert. [[gsm-2025-5 41–42]]
+
 Beim **Lautieren** werden Buchstaben mit ihrem **Laut** benannt (/mmm/), nicht mit dem Buchstabennamen (/em/) – sonst gelingt das Zusammenschleifen nicht. Lautieren (Laute einzeln sprechen) und **Verschleifen** (Laute zu Wörtern verbinden) werden getrennt geübt. Ergänzend: **Lautgebärden**, **Silbenhüpfen** und **Buchstabenhäuser**.
 
 ### Schreiben nach Gehör
 Kinder schreiben anfangs, wie sie hören. Lautgetreue Schreibungen wie *FATA* (Vater) sind in dieser Phase ein wertvoller **Entwicklungsschritt**, kein Fehler: Sie zeigen, was die Kinder schon verstanden haben. Rechtschreibung wird parallel und zunehmend systematisch aufgebaut – mit **Rechtschreibregeln** und Merkwörtern.
+
+Das zunächst lautorientierte Verschriften, auch mithilfe sog. Lauttabellen, fördert die für den basalen Schriftspracherwerb so wichtige phonologische Bewusstheit. Dieses lautorientierte Format wird von gezielt instruierenden Phasen ergänzt. [[gsm-2022-4 5]] Lautorientiertes Schreiben vor Schulanfang oder im Anfangsunterricht hat laut Forschungsstand positive Effekte auf das Niveau der Verschriftung und die phonologische Bewusstheit, aber auch auf die späteren Lese- und Rechtschreibleistungen – besonders, wenn den Kindern zu ihren Schreibungen orthografisch korrekte Verschriftungen zur Verfügung gestellt und einzelne Phänomene nach und nach thematisiert werden. Orthografisch korrektes Schreiben wird jedoch weitgehend nur durch weiterführende, explizit rechtschreibbezogene Unterrichtseinheiten gelernt („You get what you teach!“). Zu „Lesen durch Schreiben“ zeigte die bislang elaborierteste Einzelstudie (2024): Die Kinder schreiben von Anfang an orthografisch schlechter als in anderen Ansätzen, haben aber im Verlauf der 2. Klasse mehr Lernfreude und ein höheres Selbstkonzept beim Schreiben von Texten; im Lesen haben sie keine Vorteile. [[gsm-2025-5 41]]
 
 ### Vom Hören zum Lesen
 Lesen- und Schreibenlernen gehören zusammen. Kinder, die sicher lautieren, verstehen Wörter beim Lesen schneller. Wichtig ist Lesen **von Anfang an** mit sinnvollen Texten, nicht nur Silbenübungen.
@@ -35,6 +39,13 @@ Lesen- und Schreibenlernen gehören zusammen. Kinder, die sicher lautieren, vers
 ![A wie Apfel](deutsch/anlaute.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Multisensorischer Buchstabenlehrgang** (Kl. 1): Eine Rahmengeschichte (z. B. Bär Bruno für das B/b) einführen, den Buchstaben nach akustischen und optischen Kriterien untersuchen, die Schreibrichtung mit dem Finger in der Luft, auf dem Boden und auf dem Rücken des Partners üben – auch Buchstaben auf den Rücken schreiben und erraten lassen. [[gsm-2022-4 6]]
+- **Klangvarianten von Konsonanten** (Kl. 1–2): Konsonanten klingen teils unterschiedlich und teilen sich dennoch ein Phonem – die Klangvarianten werden kindgerecht erarbeitet und auf Regelmäßigkeiten untersucht. [[gsm-2022-4 27]]
+- **Der Buchstabendschungel** (Kl. 1): Das Bilderbuch von Ursula Poznanski als Anlass für Sprachförderung auf der alphabetischen Stufe („Ziger, Miger oder Tiger?“). [[gsm-2025-1 30]]
+- **Zehn Grundsätze zur Anlauttabelle:** z. B. die zum Lehrgangswerk passende Tabelle nutzen, aber ihre Stärken und Schwächen kennen; den Umgang intensiv üben; ein Schreibheft für die individuellen Schreibversuche führen; geschriebene Texte immer wertschätzen (Autorenkonferenzen). [[gsm-2025-5 42]]
+
+### Weitere Ideen
 - **Buchstabenhaus:** Jede Woche ein neuer Buchstabe mit Fühlbuchstaben, Kneten, Spuren. Jedes Kind „besitzt“ einen Buchstaben und sucht Gegenstände dazu.
 - **Anlaut-Kiste:** Gegenstände, deren Anlaute geübt werden, in Kisten sortieren.
 - **Silbenhüpfen:** Zu jeder Silbe hüpfen oder klatschen.

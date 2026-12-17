@@ -18,13 +18,29 @@ Beim Stellenwertverständnis geht es nicht nur um die Zahlen selbst, sondern auc
 
 Zum Verständnis dieser Konventionen ist einerseits die Einsicht in die Zerlegbarkeit von Zahlen (Teil-Teil-Ganzes-Beziehung) wichtig: 24 ist dasselbe wie 20 und 4 oder 2 Z(ehner) und 4 E(iner) oder 4 und 20 oder 4 E und 2 Z.
 
+Die beiden letzten Prinzipien heißen auch **Positions-Prinzip** und **Nennwert-Prinzip**. Das Positions-Prinzip ist deshalb so bahnbrechend, weil wir z. B. bei den Zehntausendern nicht mehr dazuschreiben müssen, dass es Zehntausender sind; diese Information wird in der Position quasi mitgeliefert. Und genau deshalb musste eine weitere Ziffer erfunden werden: die Null. Denn nur mit der Null kann die Anzahl der Bündel an einer Position notiert werden, an der gar keine Bündel vorhanden sind. Die Regeln bzw. Prinzipien, die unser Stellenwertsystem so genial machen, machen es aber auch unfassbar abstrakt – und deshalb ist unser Umgang mit notierten Zahlen auch so störanfällig. [[gsm-2024-4 2–3]]
+
 ### Bündeln und Entbündeln [[pkabk 9]]
 Im Unterricht ist es wichtig, genügend Gelegenheiten zu bieten, um am konkreten Anschauungsmaterial das Bündelungsprinzip (bündeln und entbündeln) handelnd zu erarbeiten. Dies kann z. B. durch Ordnung einer unübersichtlichen Menge passieren, im Hunderterraum beispielsweise durch das Eintauschen von zehn Einerwürfeln in eine Zehnerstange oder von zehn Plättchen in einen Zehnerstreifen. Solches Handeln allein reicht jedoch nicht aus. Wichtig ist, dass darüber gemeinsam nachgedacht und gesprochen wird.
+
+Es ist sinnvoll, das Prinzip der (fortgesetzten) Bündelung bereits in kleinen Zahlenräumen gemeinsam zu erarbeiten, es dann aber in größeren Zahlenräumen immer wieder aufzugreifen, zu vertiefen und anschaulich zu klären – zum Beispiel mit Streichhölzern, Kastanien oder dicken Bohnen. [[gsm-2024-4 3]]
 
 ### Zahlwörter: die Sprechweise [[pkarsv 30]]
 Im Gegensatz zur Notation von Zahlen, die regelgeleitet unter Benutzung des Stellenwertsystems und der arabischen Ziffern erfolgt, ist die Zahlwortbildung im deutschen Sprachraum von Unregelmäßigkeiten betroffen. Bezogen auf zweistellige Zahlwörter ist das deutsche Zahlwortsystem beispielsweise durch Inkonsistenzen zwischen dem gesprochenen Zahlwort und der Abfolge der Ziffern in der geschriebenen Zahl (twenty-three – drei-und-zwanzig) gekennzeichnet. Lernhürden: elf statt zehn-eins oder eins-zehn; vier-und-dreißig und nicht dreißig-und-vier; siebzig statt siebenzig; drei-ßig statt drei-zig. [[pkarsv 32]]
 
 In dem Zusammenhang ist es auch bedeutsam, über die ‚unregelmäßige‘ Zahlwortbildung im Deutschen zu sprechen und die korrekten Sprechweisen materialgestützt zu veranschaulichen: 54 sind 5 Zehner und 4 Einer, also 50 + 4, und 45 sind 4 Zehner und 5 Einer, also 40 + 5. [[pkabk 9]]
+
+Schon im Zahlenraum ab 13 sollten immer wieder materialgestützte Aktivitäten eingebunden werden, bei denen die Lernenden die Zahlwörter bewusst „auseinandernehmen“: Mit Zehnerstangen und Einerwürfeln wird z. B. 43 gelegt, dann werden die einzelnen Zahlbestandteile genannt („Vierzig und Drei“, „Drei Einer und vier Zehner“, „Drei und Vierzig“), Gemeinsamkeiten und Unterschiede gesammelt und geklärt, dass genau eine dieser Sprechweisen (nämlich ungünstigerweise die inverse) unsere konventionelle Sprechweise ist. Eine der wichtigsten Voraussetzungen dafür ist deutliches Sprechen. Wörter wie „Siebnfuffzsch“ oder „Fümmenvierzig“ erschweren das Hören der Stellenwerte enorm. [[gsm-2024-4 6]] Im Unterrichtsgespräch kann das betonte Aussprechen eingefordert werden (drei—und—vier-zig); dabei darf auch „vierzig drei“ im Bezug zur „drei-und-vierzig“ thematisiert werden – mit dem Hinweis, dass mathematisch beide Sprachen richtig sind, wir im Alltag aber die inverse Sprechweise nutzen. [[gsm-2024-4 23]]
+
+### Zahlen notieren
+Um den Bündelungsgedanken zu verstehen, kann es sinnvoll sein, die Notationsregel zunächst bildlich zu formulieren: Zehnerhaufen links und „Reste“ bzw. Einzelne rechts. Diese bildliche Sprache sollte nur vorübergehend genutzt und durch die Begriffe Zehner und Einer ersetzt werden. So kann auch in Klasse 1 mit Zahlen über 20 gearbeitet werden; die Kinder lernen dann nicht nur die 1 (bzw. 2) als möglichen Zehner kennen, sondern haben das Prinzip im Blick, dass grundsätzlich jede Ziffer sowohl auf der linken als auch auf der rechten Stelle stehen kann. [[gsm-2024-4 23]]
+
+In die Stellenwerttafel werden die Ziffern immer von rechts nach links eingetragen; nicht besetzte Stellen werden durch Nullen kenntlich gemacht. Um das Material zu ordnen, wird eine Sortiertafel genutzt: Einerwürfel dürfen nur unter den Einern stehen, Zehnerstangen nur unter den Zehnern. [[gsm-2024-4 28]] Jedes technische Gerät (Tablet, Laptop, Taschenrechner) muss zuerst mit den Zehnern, dann mit den Einern befüllt werden – ein Grund mehr, warum Kinder lernen müssen, die Zahlen von links nach rechts zu schreiben. [[gsm-2024-4 17]]
+
+### Stellenwertverständnis: Zahlwort, Zahlzeichen, Menge
+Das Stellenwertverständnis kann umschrieben werden als die flexible Einsicht in den Zusammenhang zwischen Zahlwort, Zahlzeichen und Menge bzw. Größe der Zahl vor dem Hintergrund der fortgesetzten Bündelung (Fromme 2016). Die Bestandteile des Zahlworts müssen in Zusammenhang gebracht werden mit den Ziffern und deren Position im Zahlzeichen und umgekehrt („‚Vierzig‘ bedeutet eine 4 an der zweiten Stelle von rechts.“). Diese beiden Zahldarstellungen müssen wiederum übersetzt werden können in die vorliegenden Bündel der dargestellten Menge und umgekehrt („Vier Zehnerstangen heißen ‚vierzig‘ und werden als 4 an der zweiten Stelle von rechts notiert.“). Fehler beim Lesen, Schreiben und Benennen von Zahlen können bei jeder einzelnen dieser Übersetzungen entstehen. [[gsm-2024-4 4]]
+
+Veranschaulichungen sollen die Entwicklung „innerer Bilder“ ermöglichen, denn die Arbeit auf der rein symbolischen Ebene führt nur selten zu tragfähigem Verständnis und kann auch Fehlvorstellungen meist nicht aufdecken. [[gsm-2024-4 5]] Für die Arbeit mit Zehnersystem-Material bietet sich das 4-Phasen-Modell an: 1. Handlung am geeigneten Material, 2. Beschreibung der Materialhandlung mit Sicht auf das Material, 3. Beschreibung der Materialhandlung ohne Sicht auf das Material, 4. Beschreibung der Materialhandlung nur in der Vorstellung. [[gsm-2024-4 29]]
 
 ### Darstellungen vernetzen [[pkarsv 32]]
 - **Sprache:** „dreiundzwanzig“
@@ -69,8 +85,13 @@ Das Kind ist in der Lage, …
 - An der Hunderterkette werden Abschnitte abgezählt und falsch zugeordnet – der Aufbau der Hunderterkette ist unklar. [[pka100o 4]]
 - Zahlen am leeren Zahlenstrahl werden immer im identischen Abstand eingetragen. [[pka100o 4]]
 
+### Aus dem Grundschulmagazin
+- **Zahlendreher:** Zehner und Einer werden verwechselt (28 als 82). [[gsm-2024-4 22]] Dieser Fehler ist im deutschen Sprachraum deshalb so häufig, weil wir eine sehr ungünstige Regel für die Zahlwortbildung haben: die sog. inverse Sprechweise. Diese Reihenfolge beim Sprechen entspricht nicht der Reihenfolge der Bündel, die durch das Positions-Prinzip festgelegt wurde. [[gsm-2024-4 4]]
+- Bündelungen werden nicht richtig angegeben („28 hat 20 Zehner“), was auf ein Verständnisproblem des Bündelungsprinzips hindeuten kann. [[gsm-2024-4 22]]
+- **Zeilenfehler** am Rechenrahmen oder am Hunderterpunktefeld: Dieser und andere Fehler sind selten Zufall, sondern meist Denk-Produkte, die einer inneren Logik folgen. Gerade weil sie so typisch sind, ist es sinnvoll, sie im Unterricht aufzugreifen – am besten sogar schon bevor sie passieren. So kann ein reflektiertes Abgrenzungswissen entstehen („Das passiert mir nicht, denn ich achte auf ...“). [[gsm-2023-2 7]]
+- Werden Material- oder Tafeldarstellungen mit zehn oder mehr Objekten einer Bündelungseinheit vorgelegt, nehmen Kinder die noch notwendigen Bündelungen oft nicht (korrekt) vor, sondern schreiben die Zahlen einfach „hintereinander“ auf. [[gsm-2024-4 4]]
+
 ### Weitere
-- Zahlendreher: 74 statt 47. [[ohne Beleg]]
 - In der Hundertertafel wird nach unten mit +1 statt +10 gedacht. [[ohne Beleg]]
 
 ## Bilder
@@ -88,6 +109,13 @@ Das Kind ist in der Lage, …
 - Zahlen in der 100er-Reihe finden, Lücken füllen; Vorgänger und Nachfolger (Nachbarzehner) bestimmen; Zahlen an linearen Materialien zeigen und einordnen. [[pkaw100zv 1]]
 - **Standortbestimmung „Orientierung im Zahlraum bis 100“:** Zahlbild, Stellenwerttafel und Zahlsymbol vernetzen, Zahlen in Stellenwerte zerlegen, Zahlen an Hunderterkette, Rechenstrich und Zahlenstrahl eintragen, Nachbareiner und Nachbarzehner bestimmen. [[mat pka100s:1]]
 
+### Aus dem Grundschulmagazin
+- **„Lege so, dass man es auf einen Blick sieht“** (Eröffnung des Zahlenraums bis 100): Gruppen bekommen Materialkisten mit unterschiedlich vielen gleichförmigen Elementen (Zahnstocher, Holzherzen, Büroklammern, Nudeln, Muggelsteine …) und legen sie so, dass die Anzahl auf einen Blick erkannt werden kann. Im Museumsgang wird darauf geachtet, dass nicht einzelne Elemente gezählt werden müssen; Fünferbilder, Zehnerstapel („Kann ich sicher sein, dass auf jedem Stapel 10 Förmchen sind?“) und unpraktische Ordnungen werden besprochen. Danach werden Zehnergruppen und Einzelne im Stellenwerthaus notiert. [[gsm-2024-4 16–17]]
+- **Strukturen herstellen** (ab Kl. 1, in fast allen Zahlenräumen): Eine Menge von Objekten so hinlegen, dass man gut sehen kann, wie viele es sind. Stellschrauben: Wie viele Objekte? Alle dieselbe Anzahl? Homogenes (Plättchen) oder heterogenes Material (Kastanien, Muscheln)? Ein- oder mehrfarbig? [[gsm-2024-4 12]]
+- **Zahlen eintippen:** Die Lehrkraft spricht zweistellige Zahlen als Tonspuren ein (z. B. mit der App Book Creator), die Kinder tippen daneben die Zahl in ein Textfeld. [[gsm-2024-4 17]]
+- **Zahlendiktat mit Sortiertafel** (Kl. 3–4): Eine genannte Zahl mit Dienes-Material in die Sortiertafel legen, in die Stellenwerttafel schreiben und verbalisieren: „Meine Zahl heißt 54. Sie besteht aus 50 und 4 und hat 5 Zehner und 4 Einer.“ Partner kontrollieren sich gegenseitig; ein Wortspeicher hilft. Vorher: „Zahlen sammeln“ – zu einer Zahl alle passenden Darstellungsformen im Klassenzimmer suchen (auch als Quartett spielbar). [[gsm-2024-4 30]]
+- **Sicherndes Üben:** Je nach Lerngruppe einmal in der Woche unabhängig von den übrigen Unterrichtsinhalten Zahlübersetzungen einfordern – Basiskompetenzen sollten kontinuierlich trainiert, aber auch mit zeitlichem Abstand wiederholt werden. [[gsm-2024-4 24]]
+
 ### Weitere Ideen
 - **Hundertertafel-Puzzle:** Zerschnittene Tafelausschnitte wieder zusammensetzen. [[ohne Beleg]]
 - **Zahlenstrahl-Kordel:** Eine lange Schnur durchs Klassenzimmer mit Wäscheklammern und Zahlenkarten – Zahlen einordnen. [[ohne Beleg]]
@@ -98,12 +126,13 @@ Das Kind ist in der Lage, …
 - **Hunderterfeld-Schatzsuche:** Ein Kind versteckt einen Schatz auf einer Zahl, die anderen fragen („Liegt er zwischen 40 und 50?“). [[ohne Beleg]]
 - **Zahlenwürfeln:** Mit zwei Würfeln Zehner und Einer bestimmen; wer die größere Zahl hat, gewinnt. [[ohne Beleg]]
 - **Zahlen raten:** „Ich denke mir eine Zahl bis 100“, Ja-Nein-Fragen (mit geschickten Fragen reichen 7). [[ohne Beleg]]
-- **Bündelspiel:** Mit Würfeln Einerplättchen sammeln und bei 10 gegen eine Zehnerstange tauschen. [[ohne Beleg]]
+- **Bündelmatch:** Zu zweit abwechselnd würfeln; die gewürfelte Zahl ergibt die Einer, die an der „Einersammelstelle“ geparkt werden. Wird die 10 überschritten, werden 10 Einheiten gegen eine Zehnerstange getauscht. Wer zuerst die Zahl der Runde auf dem Matchplan erreicht, gewinnt. Varianten: Zielzahlen nach Lernstand (z. B. zunächst Zehnerzahlen), zwei Würfel für stärkere Kinder (dann wird ggf. direkt gewechselt), Bingo-Variante im Klassenverband. Voraussetzung: 10er-Bündelung und Stellenwerttabelle sind bekannt. [[gsm-2024-4 7–8]]
+- **Zig-Zahlen-Spiel:** Die Kinder legen die Zehnerzahlen vor sich und schnappen sich nur die Zehnerzahl aus der gesprochenen Zahl (bei „fünfunddreißig“ die 30). Beim Zahlenlegen suchen sie beide Karten (50 und 8 bei „achtundfünfzig“) – und umgekehrt. [[gsm-2024-4 17]]
 
 ## Differenzierung
 - **Beobachten:** Inwiefern ist das Kind in der Lage, Anzahlen gezielt durch das Hinzufügen bzw. Wegnehmen zu verändern und bei der Zehnerüberschreitung die Notwendigkeit des Bündelns (bzw. Entbündelns) zu erkennen und den Vorgang zu erklären? [[pkarsv 31]]
 - **Fördern:** Zahlen mit Würfelmaterial darstellen und als Zahlbild zeichnen; Zahlen auch in der Stellentafel darstellen. [[pka100o 3]]
-- **Hilfen:** Zehnerstangen und Einerwürfel, Stellenwerttafel, Hunderterfeld; zuerst Zehnerzahlen, dann Zahlen mit Einern. [[ohne Beleg]]
+- **Hilfen:** Zehnerstangen und Einerwürfel, Stellenwerttafel, Hunderterfeld; zuerst Zehnerzahlen, dann Zahlen mit Einern. [[gsm-2024-4 7–8]] Zahlwortbestandteile farblich markieren (z. B. Zehner blau und Einer rot); großes Papier zum Legen, auf dem die Kinder ihre Gruppierungen einkreisen. [[gsm-2024-4 17]] [[gsm-2024-4 23]]
 - **Fordern:** Zahlen mit Bedingungen finden (Quersumme 9, nur ungerade Ziffern), Zahlenraum erweitern (bis 1000 erkunden). [[ohne Beleg]]
 
 ## Wortschatz

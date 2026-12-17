@@ -24,6 +24,9 @@ Bei 14 · 13 sind die entsprechenden Teilrechnungen beim halbschriftlichen Verfa
 
 Auch wenn eine direkte Herleitung des schriftlichen Verfahrens aus den halbschriftlichen Strategien (schon allein aufgrund der vertauschten Rollen von Multiplikator und Multiplikand) nicht möglich ist, können doch durch Vergleich des halbschriftlichen und schriftlichen Rechnens Einsichten in den Multiplikationsalgorithmus gewonnen werden. Dazu werden Besonderheiten des schriftlichen Algorithmus thematisiert, wie beispielsweise: „Warum kann man im Vergleich zum halbschriftlichen Rechnen die Nullen weglassen?“ oder „Wieso schreibt man die Produkte versetzt untereinander?“ [[pkbmsk8a 153]]
 
+### Verständnis vor Automatisierung
+Viele Fehler lassen sich durch mangelndes Verständnis des Verfahrens der schriftlichen Multiplikation erklären. Die Lernenden müssen Einsicht in das Verfahren entwickeln, ehe dieses automatisiert wird. Manchen Schüler:innen, die sichere 1x1-Kenntnisse haben und sich den Algorithmus merken können, gelingt die Ausführung auch ohne Einsicht (leider) gut. Die Entstehung der Teilprodukte muss nachvollzogen und erläutert werden können. Ergänzend ist die Beherrschung des kleinen Einmaleins für das sichere Durchführen unverzichtbar. Fehlerschwerpunkte sind Übertragsfehler, Stellenwertfehler, Probleme mit der 0 und Flüchtigkeitsfehler. [[gsm-2025-5 33]]
+
 ### Komplexer als Addition und Subtraktion [[pkbmsk8a 153]]
 Bei der Multiplikation ist das Verfahren jedoch um einiges komplexer als bei Addition und Subtraktion, da die multiplikative Verrechnung der Stellenwerte nicht direkt sichtbar bleibt. Da die Notation der Überträge in der Rechnung (wie es bei Addition oder Subtraktion üblich ist) zu Schwierigkeiten führen kann, empfiehlt Gerster (1982), sich die Überträge bloß durch ein Zeigen mit den Fingern zu merken.
 
@@ -42,10 +45,11 @@ Schriftliche Rechenverfahren sind Konventionen, die von den Schülern in der Reg
 
 ## Typische Fehler
 ### Aus Mathe sicher können
-- Fehler beim Abrufen des kleinen Einmaleins.
+- Fehler beim Abrufen des kleinen Einmaleins: Manche Kinder entwickeln ein Verständnis für das Verfahren, scheitern aber an mangelnden 1x1-Kenntnissen. [[gsm-2025-5 33]]
 - Teilergebnisse werden nicht stellengerecht notiert und verrechnet.
 - Vertauschen der Stellenwerte bei der Notation der Teilergebnisse. [[pkbmsk8a 155]]
 - Additionsfehler beim Zusammenrechnen der Teilergebnisse.
+- Flüchtigkeitsfehler, z. B. durch unsaubere Notation. [[gsm-2025-5 33]]
 - Fehlvorstellung, dass eine Multiplikation mit dem Faktor 1 immer 1 ergibt. [[pkbmsk8a 156]]
 - Überträge werden nicht mit den entsprechenden Stellenwerten verrechnet oder vergessen. [[pkbmsk8a 156]]
 - Fehlende Verrechnung des Übertrags aufgrund der Multiplikation mit Null. [[pkbmsk8a 156]]
@@ -61,6 +65,9 @@ Schriftliche Rechenverfahren sind Konventionen, die von den Schülern in der Reg
 - **Nepersche Streifen:** als historisches Rechenverfahren vorstellen und mit dem Malkreuz vergleichen. [[pkbhsm 2]]
 - **Normalverfahren:** erklären und mit den Neperschen Streifen vergleichen. [[pkbhsm 3]]
 - **Wie geht es am leichtesten?** Die Kinder suchen sich Aufgaben aus und rechnen sie mit der Methode, die ihnen am leichtesten erscheint; eine Aufgabe nach allen vier Vorgehensweisen rechnen und vergleichen. [[pkbhsm 4]]
+
+### Aus dem Grundschulmagazin
+- **Fehler diagnostizieren und fördern** (Kl. 4): Diagnoseaufgaben nach Schwierigkeitsstufen und Fehlerschwerpunkten (ein- oder zweistelliger Multiplikator bzw. Zehnerzahlen, keine, eine oder mehrere Gemerktzahlen, Null an unterschiedlichen Stellenwerten im Multiplikanden), dazu analog strukturierte Förderaufgaben, die bewusst im Heft berechnet werden; die Kontrolle mit dem Taschenrechner ist für die Kinder motivierend. Die Kinder müssen verstehen, wie ihre Fehler zustande kommen. [[gsm-2025-5 33–34]]
 
 ### Weitere Ideen
 - **Teilprodukte farbig markieren:** Malkreuz und Normalverfahren nebeneinander, gleiche Teilprodukte in derselben Farbe. [[pkbmsk8a 153]]

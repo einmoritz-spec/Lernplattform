@@ -17,6 +17,8 @@ Hörspiele, Filme und Erklärvideos werden wie literarische Texte erschlossen: F
 ### Recherchieren
 Kinder üben, Fragen zu formulieren, **Kindersuchmaschinen** zu nutzen (fragFINN, Blinde Kuh, Helles Köpfchen), passende Suchbegriffe zu wählen und Treffer zu bewerten: Wer hat die Seite gemacht? Ist sie aktuell? Ist es Werbung? Quellen werden notiert. **Datenschutz** (keine persönlichen Daten angeben) und **Urheberrecht** (Bilder und Texte nicht einfach kopieren) gehören dazu.
 
+**Informationskompetenz** ist die Kompetenz, den Bedarf an Informationen zu erkennen, diese gezielt aufzuspüren, zu bewerten und anzuwenden – über alle Kanäle, vom Gespräch mit einer Fachperson über das Fachbuch bis zum Video. Für die Grundschule hat sich ein Vorgehen in **sechs Schritten** bewährt: (1) klären, welche Informationen mich interessieren, und das Ziel nicht aus den Augen verlieren, (2) Informationen suchen – die richtigen Fragen an den richtigen Orten stellen, (3) Informationen finden, im Internet mit eigens für Kinder gestalteten Angeboten, (4) Informationen auswählen, (5) Informationen bewerten nach Gütequalität (wissenschaftlich gestützt oder fake?), Reichhaltigkeit und Brauchbarkeit, (6) Informationen nutzen und mit dem eigenen Wissen zu einem stimmigen Bild verbinden. [[gsm-2023-1 2–4]]
+
 ### Falschmeldungen erkennen
 Merkmale von **Fake News**: übertriebene Überschriften, fehlende oder nur eine Quelle, Emotionen schüren, Bilder ohne Beleg. Kinder lernen, Informationen zu **prüfen**: **Wer sagt das? Gibt es andere Quellen? Wann wurde es veröffentlicht? Ist das Bild echt?** (z. B. Rückwärts-Bildersuche, Faktencheck-Seiten).
 
@@ -34,6 +36,11 @@ Hörspiel, Podcast, Erklärvideo, Fotostory, Klassenzeitung, Blog, Stop-Motion-F
 ![Tablet und Kopfhörer](deutsch/medien.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Gut informiert über den Hund** (Kl. 2–4): Der völlig unspezifische Auftrag „Suche Informationen zum Hund!“ führt zu einer unüberschaubaren Trefferflut – daran entdecken die Kinder, warum sie zuerst ihr Ziel klären und dann die sechs Schritte der Informationssuche gehen. [[gsm-2023-1 4]]
+- **Kamera ab! Vom Sachtext zum Erklärvideo** (Kl. 3–4): Die Kinder erarbeiten Informationen und produzieren daraus ein eigenes Erklärvideo. [[gsm-2023-1 27]]
+
+### Weitere Ideen
 - **Hörspielwerkstatt** mit Geräuschekiste.
 - **Fake-News-Detektive** mit Checkliste.
 - **Medientagebuch eine Woche lang:** Wie lange nutze ich welches Medium?

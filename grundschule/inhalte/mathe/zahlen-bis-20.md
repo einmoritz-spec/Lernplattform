@@ -34,6 +34,11 @@ Weitere Grundvorstellungen von Zahlen (Übersicht nach Selter & Zannetin, 2018):
 | Codierungszahlaspekt | Welche Nummer? | 58285 Gevelsberg |
 | Rechenzahlaspekt | Welches Ergebnis? | 71 – 32 = |
 
+Für den Aufbau solider Grundvorstellungen spielt die Entwicklung des kardinalen Zahlaspekts eine entscheidende Rolle. Er bildet das Fundament zur Vorbeugung von Rechenschwierigkeiten und fördert so die Entwicklung des flexiblen Rechnens. [[gsm-2021-5 9]] Kinder, deren Zahlvorstellungen nur einseitig aufgebaut sind, sehen Zahlen häufig als feste Position auf der Zahlwortreihe und nicht als ein vielfältiges Konstrukt. [[gsm-2023-4 7]]
+
+### Die Zahlwörter
+Die Zahlwörter von 1 bis 12 sind ein- oder zweisilbige Eigennamen, die in Verbindung mit der passenden Zahldarstellung gelernt werden müssen. Eine eigene Zahlwortstruktur findet sich bei 13 bis 19. Sie werden gebildet durch Anzahl Einer und zehn (z. B. fünf-zehn). Erst ab 20 bis 99 werden die Zahlen nach der Struktur Anzahl Einer-und-Dekadenname (sechs-und-achtzig) bzw. nur Dekadenname (neunzig) gebildet. Durch diese Unregelmäßigkeiten zwischen der Zahlwortstruktur und der Notationsstruktur werden Zahlendreher und die inverse Zahlschreibweise (erst Einer, dann Zehner) begünstigt. [[gsm-2024-4 23]] Vor dem Hintergrund der Idee „Zehnerhaufen links und ‚Reste‘ bzw. Einzelne rechts“ kann auch in Klasse 1 mit Zahlen über 20 gearbeitet werden – siehe [Zahlenraum bis 100](#/thema/mathe/zahlenraum-100).
+
 ### Zählen [[pkazlh 2]]
 Für die Zählkompetenz sind zwei Aspekte zentral: Das Beherrschen der Zahlwortreihe sowie das Abzählen von Mengen. [[pkazlh 1]]
 - Neben dem Vorwärtszählen in 1er-Schritten von eins an sind auch das Weiter- und Rückwärtszählen von beliebigen Zahlen aus sowie das Zählen in 2er-, 5er- oder 10er-Schritten wichtige Kompetenzen, die die Kinder erwerben müssen. [[pkazlh 1]]
@@ -46,10 +51,16 @@ Mit der simultanen Zahlauffassung ist gemeint, dass Anzahlen auf einen Blick erk
 
 Je besser ein Kind die gruppenweise Anzahlbestimmung beherrscht, desto leichter, schneller und sicherer kann es später rechnen. Neben der Strukturierung im Zwanziger- oder Hunderterfeld, können Mengen auch mit Hilfe von Würfelbildern oder anderen Strukturierungen quasi-simultan erfasst werden. [[pkazsh 1]] [[pkarsv 22]]
 
+Beim Blitzblick steht zunächst eine schnelle und damit nicht-zählende Anzahlbestimmung im Vordergrund, vor allem aber geht es um tragfähige mathematische Konzepte, die ein schnelles Sehen erst ermöglichen: Neben einem kardinalen Zahlverständnis ist hier vor allem ein Teil-Ganzes-Verständnis notwendig. Die Menge muss beim schnellen Sehen aus leicht wahrnehmbaren Teilmengen zusammengesetzt bzw. in Teilmengen zerlegt werden können. Deswegen besitzen viele Anschauungsmaterialien eine sog. intendierte Struktur, zum Beispiel den Farbwechsel oder eine räumliche Zäsur nach fünf Elementen. Diese intendierten Strukturen müssen thematisiert werden, damit Kinder sie „sehen“ lernen. [[gsm-2024-4 11]]
+
 ### Darstellungen vernetzen [[pkarsv 48–49]] [[pkazdh 1]]
 Zahlen können in unterschiedlichen Darstellungsformen repräsentiert werden: durch Handlungen mit Material, durch bildliche Darstellungen, durch Darstellungen in gesprochener oder geschriebener Sprache sowie durch Mathesprache (symbolische Darstellungen). Diese Darstellungen sind nicht in streng linearer Abfolge zu durchlaufen. Insofern gilt es im Unterricht, die verschiedenen Darstellungsformen immer wieder wechselseitig zu vernetzen. [[pkarsv 20]]
 
 Wichtig sind zum einen die Wechsel von einer in eine andere Darstellungsform und zurück (‚Male ein Bild zur 3.’ ‚Wie viele Kastanien siehst du auf dem Bild?’). Zum anderen ist es wichtig, innerhalb einer Darstellungsform von einem Darstellungsmittel in ein anderes zu übersetzen, also zum Beispiel die bildliche Darstellung von 3 Plättchen mit der von 3 Kastanien zu vergleichen. [[mat pkazwf:1]]
+
+Materialien und Veranschaulichungen sind weder eindeutig noch selbsterklärend und schon gar kein Garant dafür, dass keine Fehler passieren. Diese Mehrdeutigkeit lässt sich nutzen: Kindern – sowohl leistungsstarken als auch leistungsschwachen – gelingt es fast ansatzlos, sehr unterschiedliche, passende Aufgaben zu vorgegebenen Punktemustern oder Bildern zu finden; diese Aufgaben sind Ausgangspunkt für Begründungen, für Erklärungen, für den Austausch über Mathematik. Struktur kommt durch räumliche, arithmetische und manchmal farbliche Strukturierungen in die Materialien – die arithmetische Struktur bestimmt die räumliche Strukturierung und sollte daher mit der angestrebten mathematischen Idee übereinstimmen. [[gsm-2023-2 6–8]]
+
+Als erstes „Arbeitsmittel“ helfen die Finger dabei, eine Vorstellung von Zahlen zu entwickeln. Wesentlich ist allerdings, dass die Finger als statische Bilder genutzt werden. [[gsm-2023-4 8]]
 
 **Vier-Phasen-Modell:** Anfängliche Handlungen am Material werden nach und nach zugunsten mentaler Vorstellungen abgelöst: 1. Das Kind handelt an geeignetem Material. 2. Das Kind beschreibt die Handlung mit Sicht auf das Material. 3. Das Kind beschreibt die Handlung ohne Sicht auf das Material. 4. Das Kind arbeitet auf symbolischer Ebene, übt und automatisiert. So wäre es für die Darstellung der Zahl 17 zentral, Plättchen nicht nur einzeln nacheinander zu legen. Das Vier-Phasen-Modell ist keineswegs als ein Stufenmodell zu verstehen. [[pkarsv 50–51]]
 
@@ -80,6 +91,9 @@ Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt;
 - Zweisilbige Zahlwörter wie „sie-ben“ werden zwei Objekten zugeordnet (ein Objekt je Silbe). [[pkazdh 3]]
 - Nach dem sichtbaren Verschieben der Plättchen kann beobachtet werden, inwiefern das Kind die Anzahl erneut ermittelt oder bereits weiß, dass sich durch eine reine Verschiebung die Plättchenanzahl nicht verändert. [[pkazlh 2]]
 
+### Aus dem Grundschulmagazin
+- **Synästhesie:** Bei etwa 4 % aller Menschen (statistisch etwa ein Kind pro Klasse) werden Zahlen zugleich als Farbe (Graphem-Farb-Synästhesie) oder mit Charaktereigenschaften (Ordinal Linguistic Personification) wahrgenommen. Problematisch wird das beim Mathematiklernen, wenn für das Rechnen bedeutsame Zahlaspekte von anderen Aspekten überlagert werden, etwa vom Farbmischkonzept („Die 1, die ist doch grün, und die 2, die ist rot …“). Die Kinder erzählen nur selten von sich aus davon. Einem Kind zu sagen, dass Zahlen keine Charaktereigenschaften besitzen, kann nicht zielführend sein, da es sich nicht um eine fantasievolle Idee des Kindes handelt, sondern um eine echte Sinneswahrnehmung. Hinweise: „Warum ist denn die 5 da rot? Eigentlich ist die ja blau.“ – dann bei Tafelanschrieben und Materialgestaltung darauf eingehen. [[gsm-2023-4 26–28]]
+
 ### Weitere
 - Die Zahlen 13 bis 19 werden in der Sprechweise umgekehrt notiert (31 statt 13), weil wir „drei-zehn“ sagen. [[ohne Beleg]]
 - Das letzte Zahlwort wird nicht als Anzahl verstanden („Wie viele?“ – das Kind zählt erneut). [[ohne Beleg]]
@@ -102,9 +116,15 @@ Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt;
 - Anzahlen strukturiert legen (z. B. mit Plättchen); selbstgewählte Struktur zum Erkennen der Menge dokumentieren und erklären. [[pkaw20ss 1]]
 - Zahlen in der 20er-Reihe finden, Lücken in der 20er-Reihe füllen; Vorgänger und Nachfolger einer Zahl bestimmen. [[pkaw20zv 1]]
 
+### Aus dem Grundschulmagazin
+- **Wie stellst du dir die 7 vor?** (Kl. 1, Diagnose): Mit der Weißblatt-Methode stellen die Kinder die Zahl 7 auf dem Tablet dar („Zeichne oder fotografiere alles, was du zur 7 findest“) und erklären per Sprachaufnahme. Dabei zeigen sich die Zahlaspekte, die sie mit der 7 verknüpfen. Ergänzend sortieren sie vielfältige Darstellungen (Würfelbilder, Fingerbilder, Ziffern, Punkte, Bilder) ohne Vorgaben – zählend oder quasi-simultan? [[gsm-2023-4 7–8]]
+- **Fingerbilder blitzlesen:** Ein Fingerbild kurz zeigen (auch als Video, das sich die Kinder beliebig oft ansehen können), alternative Fingerbilder suchen, eine mögliche Erklärung einsprechen („Es ist eine volle Hand mit fünf Fingern und noch zusätzliche zwei Finger“). Die Finger als statische Bilder nutzen. [[gsm-2023-4 8]]
+- **Sachensucher-Tour** (Schulbeginn): „Finde Sachen im Schulhaus, bei denen man schnell sieht, wie viele es sind“ – mit einer Mengenlupe oder der Tablet-Kamera; die gefundenen Mengen mit Klebezetteln markieren und im Museumsrundgang erklären, warum man sie schnell sieht. Variante: Sachen finden, bei denen man ganz sicher ist, dass es 10 (oder 5, 50, 100) Objekte sind. [[gsm-2024-4 11–12]]
+- **Welche Aufgaben siehst du?** Zu einem Punktemuster schreibt jedes Kind seine Aufgaben auf je einen Zettel (Ich-Phase); im Austausch werden die Zettel sortiert und die gefundenen Strukturen eingekreist oder farbig markiert („Ich sehe in der Mitte eine Würfel-Fünf, so schräg, und dann noch einen Punkt oben und einen unten.“). [[gsm-2023-2 6]]
+- **Zahlen sind überall:** Zahlen im Alltag (Küche, Kinderzimmer, Hauswände) sammeln und ihre Funktion besprechen: Eine Eins an der Hauswand bedeutet etwas anderes als eine Eins bei einer Klassenarbeit. [[gsm-2021-5 9]]
+
 ### Weitere Ideen
 - **Blitzblick-Rituale:** Punktebilder kurz zeigen (1–2 Sekunden), Kinder nennen die Anzahl und erklären, wie sie sie gesehen haben. [[ohne Beleg]]
-- **Fingerbilder:** Zahlen schnell mit den Fingern zeigen, ohne abzuzählen (6 = eine ganze Hand und ein Finger). [[ohne Beleg]]
 - **Zahlenstrahl auf dem Schulhof:** Mit Kreide bis 20 aufmalen und Sprünge machen. [[ohne Beleg]]
 - **Zahlenkarten an der Wäscheleine:** Karten von 0 bis 20 aufhängen; Kinder ordnen und finden fehlende Karten. [[ohne Beleg]]
 - **Zahlenjagd:** Zahlen im Schulgebäude suchen und fotografieren (Raumnummer, Uhr, Kalender). [[ohne Beleg]]
@@ -114,6 +134,7 @@ Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt;
 ## Spiele und Methoden
 - **Wer hat mehr?** Zwei Kinder würfeln gleichzeitig, wer mehr hat, bekommt einen Punkt (auch mit zwei Würfeln und Zahlvergleich). [[ohne Beleg]]
 - **Zahlenfangen:** Eine Zahlenkarte wird verdeckt aufgehängt; die Klasse fragt „Ist sie größer als 10?“ – Ja/Nein, bis die Zahl erraten ist. [[ohne Beleg]]
+- **Fülle die 20er-Felder** (Kl. 1–2, kooperativ): In Dreier- oder Vierergruppen zählt jedes Kind 20 Glasnuggets ab und hat ein 20er-Feld. Alle würfeln gleichzeitig mit zwei Würfeln; um als Gruppe gleichmäßig voranzukommen, dürfen Würfel getauscht werden. Ist gegen Ende die Würfelsumme größer als die verbleibenden Nuggets, darf ein Würfel beiseitegelegt werden. Ziel: als Gruppe möglichst viele 20er-Felder füllen – dabei rücken Begriffe wie „mehr“, „weniger“, „gleich viel“ in den Fokus. [[gsm-2022-2 6–8]]
 - **Das Zwanzigerfeld-Spiel:** Zwei Kinder legen abwechselnd 1 bis 3 Plättchen ins Feld; wer das 20. legt, gewinnt. [[ohne Beleg]]
 - **Stuhlkreis-Zählen:** Reihum zählen, bei Zahlen mit 5 oder 10 aufstehen; Variante rückwärts. [[ohne Beleg]]
 

@@ -19,6 +19,11 @@ Gute Texte entstehen in mehreren Schritten, die sich wiederholen können:
 
 Kinder erleben, dass Texte **wachsen** und verbessert werden dürfen.
 
+### Schreibflüssigkeit
+Das Schreiben von Texten gelingt nur, wenn grundlegende basale Schreibprozesse flüssig und mühelos ablaufen. Schreibflüssigkeit ist die Fertigkeit, (1) Ideen zügig zu formulieren sowie (2) Buchstaben, Wörter und kurze Sätze schnell, mühelos und korrekt aufzuschreiben – also **Formulierungsflüssigkeit** und **Transkriptionsflüssigkeit**. Das Nachdenken über die richtige Schreibweise oder die Suche nach dem passenden Wort beansprucht sehr viel Arbeitsgedächtniskapazität; vor allem jüngere Schreiber:innen vergessen dann mitten im Satz, was sie eigentlich schreiben wollten. Sind basale Schreibprozesse automatisiert, bleiben genügend Ressourcen für Planen und Überarbeiten. [[gsm-2024-5 2–3]]
+
+Grundschüler:innen unterscheiden sich darin auch innerhalb einer Klassenstufe stark: Fast ein Viertel der Lernenden der 4. Klassenstufe erreicht nur das mittlere Niveau der 2. Klassenstufe. Die Förderung sollte über einen längeren Zeitraum kurz in engen Abständen erfolgen (je nach Altersgruppe 5 bis 15 Minuten, mindestens zweimal pro Woche), mit sich wiederholenden Aufgaben, und mit Aufgaben zur Textproduktion verbunden werden. [[gsm-2024-5 3, 5]] Für eine schnelle Einschätzung schreiben die Kinder in einer Minute bekannte zweisilbige Wörter zu Bildern auf; in Klasse 3 deuten weniger als fünf, in Klasse 4 weniger als etwa sieben Wörter auf eine problematische Schreibflüssigkeit hin (Orientierungswerte, keine Normen). [[gsm-2024-5 5]]
+
 ### Schreibkonferenz und Textlupe
 In der **Schreibkonferenz** lesen Kinder ihren Text vor, andere geben Rückmeldung: Was gefällt mir? Was habe ich nicht verstanden? Was könnte der Autor ändern? Bei der **Textlupe** wandert der Text, und jedes Kind schreibt Hinweise zu einem Kriterium dazu (Anfang, Spannung, Satzanfänge, wörtliche Rede). So lernen Kinder, **Texte kritisch und freundlich** zu beurteilen.
 
@@ -40,6 +45,11 @@ Schreiben macht Freude, wenn Texte **Leser** haben: Klassenbuch, Ausstellung, Br
 ![Vier Schritte zum fertigen Text](deutsch/schreibprozess-gross.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Schreibflüssigkeit mit Wochenwörtern** (Kl. 1–2): Ca. fünf Wochenwörter (Häufigkeitswörter und möglichst lautgetreue Wörter aus dem Grundwortschatz 1/2) werden mehrmals wöchentlich in kurzen, gleichbleibenden Trainingsschritten geschrieben; eingeleitet wird mit dem Wörter-Check zum flüssigen Lesen, dessen Wortreihe die Lehrkraft täglich umstellt. [[gsm-2024-5 34–36]]
+- **Zehn-Finger-Schreiben** (ab Kl. 2): Wer flüssig auf der Tastatur schreibt, hat mehr Kapazität für die höheren Schreibprozesse; das Lernprogramm Typewriter bietet einen systematischen Lehrgang. [[gsm-2024-5 16]]
+
+### Weitere Ideen
 - **Autorenstuhl:** Ein besonderer Stuhl, auf dem fertige Texte vorgelesen werden.
 - **Schreibkonferenz-Karten:** Mit Satzanfängen („Mir gefällt, dass …“, „Ich verstehe nicht, …“).
 - **Klassenbuch mit Texten aller Kinder:** Gemeinsame Sammlung.

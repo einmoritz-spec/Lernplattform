@@ -103,6 +103,11 @@ Weitere Aktivitäten: Rechengeschichten und Bildsachaufgaben zu vorgegebenen Rec
 - **„Kann das stimmen?“-Reihe:** Einheit 1 Aufgaben kennenlernen und Tipps sammeln (Tipp-Plakat), Einheit 2 Wasserverbrauch, Einheit 3 eigene Aufgaben erfinden, die in einer Aufgabenleine oder einem Karteikasten gesammelt werden. [[mat pkdkdstipp:1]] [[mat pkdkdsstart:1]] [[pkdkdsup1 1–3]] [[pkdkdsup3 1]]
 - **Rechengeschichtenbuch:** Kinder schreiben Rechengeschichten, stellen sie im Kreis vor („Was könnte man alles rechnen?“), die anderen bearbeiten sie, das Autorenkind berät und leitet das Reflexionsgespräch; Rückmeldung mit einer Zielscheibe zu den Kriterien. [[pkdrechg 2–3]]
 
+### Aus dem Grundschulmagazin
+- **Sportzeit gewinnen** (Modellieren, Kl. 3): „Stelle dir vor, deine Klasse könnte sich für den Sportunterricht in einer Minute umziehen. Wie viele Minuten hättest du dann in einer Woche mehr Sport?“ Die Kinder müssen selbst eine Vergleichsgröße finden („Normalerweise brauchen wir zum Umziehen fünf Minuten.“) und das Umziehen vor und nach dem Sport berücksichtigen. Checkliste für gute Modellierungsaufgaben: bedeutsam für mathematisches Lernen, aus dem Erfahrungsbereich der Kinder, verständlich formuliert, herausfordernd, aber eigenständig zu bewältigen, mit interessanten und anschlussfähigen Ergebnissen, unterstützt kritisches Denken, steht stellvertretend für ähnliche Probleme. [[gsm-2023-4 20–21]]
+- **Wie verbreitet sich ein Virus?** (Kl. 3–4): Eine problemhaltige Textaufgabe, deren mathematische Struktur nicht sofort offensichtlich ist: Vom probierend-suchenden Lösen gelangen die Kinder zu sprachlichen Darstellungen und Skizzen; mit Tippkarten und einer Differenzierung nach unten. [[gsm-2021-5 30]]
+- **Modellierungskompetenz erheben** (Kl. 3–4): Der Test TeMod 3–4 besteht aus vier Modellierungsaufgaben (zwei im geschlossenen, zwei im offenen Format), je 8 Minuten; jede Aufgabe wird vorher vollständig vorgelesen. [[gsm-2025-5 37]]
+
 ### Weitere Ideen
 - **Fermi-Fragen:** Wöchentliche Schätzfrage mit Lösungsplakat. [[ohne Beleg]]
 - **Aufgaben-Doktor:** Aufgaben mit fehlenden oder zu vielen Angaben „heilen“. [[ohne Beleg]]

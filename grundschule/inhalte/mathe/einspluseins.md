@@ -27,6 +27,10 @@ Beim Hinzufügen wird einer Menge von Objekten eine weitere hinzugefügt, währe
 | Ergänzen | Milena hat 9 €, eine Fahrkarte kostet 11 €. Wie viel Euro benötigt Milena noch, um eine Fahrkarte kaufen zu können? |
 | Vergleichen (Subtraktion) | Jan hat 6 Bonbons. Maren hat 4 Bonbons. Wie viele Bonbons hat Jan mehr? [[pkarsv 24]] |
 
+Hinzufügen, Abziehen und Ergänzen sind dynamische, Zusammenfassen und Vergleichen statische Grundvorstellungen. Dynamische Situationen sind schwerer bildlich darzustellen. Darum sollten Kinder Bildsituationen immer versprachlichen. Nur so kann festgestellt werden, welche Grundvorstellungen sie bereits erworben haben. Da Bilder oft einen Interpretationsspielraum haben, ist es sehr wichtig, dass Kinder die Chance haben, diese selbst zu deuten – und auch eigene Darstellungen anfertigen. Schwierigkeiten beim Mathematiklernen sind fast immer auf zu wenig ausgebildete Grundvorstellungen zurückzuführen. [[gsm-2023-2 11–12]]
+
+Mit tragfähigen Zahlvorstellungen lässt sich auch mental operieren: 13 Plättchen am Zwanzigerfeld mit Zehner- und Fünferstruktur – davon gedanklich 8 wegnehmen – gelingt leicht und lässt sich gedanklich schnell wieder rückgängig machen (5 + 8 = 13). Mit 13 verstreut liegenden Plättchen gelingt das kaum. Für tragfähige Vorstellungen von Zahlen als Mengen, mit denen auch die Rechenoperationen veranschaulicht werden können, braucht es deshalb Arbeitsmittel mit einer Fünfer- und Zehner-Struktur. [[gsm-2023-2 4]]
+
 Natürlich sollen die Schülerinnen und Schüler nicht lernen, die unterschiedlichen Grundvorstellungen explizit zu benennen. Verfügt ein Kind beispielsweise bei der Addition nur über die Grundvorstellung des dynamischen Hinzufügens, so könnte es durchaus Schwierigkeiten bei Aufgaben des eher statischen Vergleichens bekommen. [[pkarsv 24]]
 
 ### Verstehen mit Material [[pkarsv 36]]
@@ -76,7 +80,7 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 
 ### Weitere
 - Bei Minusaufgaben wird die größere Zahl von der kleineren abgezogen. [[ohne Beleg]]
-- Das Gleichheitszeichen wird als „ergibt“ verstanden, nicht als „ist gleich viel wie“ (3 + 4 = ☐ + 5 wird mit 7 gelöst). [[ohne Beleg]]
+- Das Gleichheitszeichen wird als „ergibt“ verstanden, nicht als „ist gleich viel wie“ (3 + 4 = ☐ + 5 wird mit 7 gelöst). [[ohne Beleg]] Bei der Arbeit mit Kombigleichungen an der Balkenwaage nehmen Kinder das Gleichheitszeichen dagegen nicht als Algorithmus – als bloße Aufforderung zum Rechnen – wahr, sondern richten ihren Blick auf die Zahl- und Aufgabenbeziehungen. [[gsm-2022-2 12]]
 
 ## Bilder
 ![8 + 5 am Zwanzigerfeld](mathe/zwanzigerfeld.svg)
@@ -92,6 +96,9 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 - Additionsaufgaben in Alltagssituationen finden und beschreiben (z. B. im Klassenraum, in Wimmelbildern); Rechengeschichten erzählen und ggf. szenisch nachspielen. [[pkaw20av 1]]
 - Üben mit dem Vierphasenmodell; Blitzrechnen-Material; Zahlenmauern und Zahlenketten. [[pkarsv 39]]
 
+### Aus dem Grundschulmagazin
+- **Rechentheater** (Kl. 1): Die Lehrkraft spielt Additions- und Subtraktionshandlungen mit Alltagsgegenständen vor (5 Stifte aus einem Mäppchen und 3 aus einem anderen zusammenlegen; von 9 Heften 5 in die Tasche packen; Geburtstagskerzen auspusten), die Kinder erzählen nach und entscheiden: Plus oder Minus? Danach spielen sich die Kinder eigene „Theaterstücke“ vor und schreiben sie als Rechengeschichten auf. [[gsm-2023-2 12]]
+
 ### Weitere Ideen
 - **Rechenkonferenz:** Drei Kinder erklären, wie sie 7 + 8 gerechnet haben – verdoppeln, über die 10, mit der 5. [[ohne Beleg]] [Ablauf, Rollen und Druckvorlagen](#/gestalten/klassenleben/kooperativ/mathekonferenz).
 - **Rechenschiffe:** Kinder malen Aufgaben als Rechenschiff, das Ergebnis steht auf der Fahne. [[ohne Beleg]]
@@ -99,6 +106,8 @@ Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzen
 - **Rechentheater:** Kinder stellen eine Aufgabe mit Spielfiguren (Zugabe, Wegnahme, Vergleich) dar. [[ohne Beleg]]
 
 ## Spiele und Methoden
+- **Kombigleichungen an der Waage** (kooperativ, ab Kl. 1): An der Tafel hängen 5 + 4 und 5 + 5 an einer Balkenwaage im Gleichgewicht – „Das ist so aber nicht richtig“. Die Kinder verändern die Terme, bis beide Seiten gleich sind. Im Spiel legen zwei bis vier Kinder ihre Ziffernkarten (1–9) offen reihum auf eine der beiden Waagschalen und entscheiden, ob addiert oder subtrahiert wird – Ziel: die Waage im Gleichgewicht halten. Am Ende dürfen zwei Karten getauscht werden. Hilfe: kleine Waagen und Steckwürfel. [[gsm-2022-2 12–13]]
+- **Mit Ziffernkarten zocken** (kooperativ, Zahlenraum bis 30): Ein Kind schlägt eine Zielzahl zwischen 10 und 30 vor und wettet, dass die Summe seiner verdeckt gezogenen Ziffernkarten am nächsten daran liegt, ohne sie zu überschreiten; die anderen halten mit eigenen Karten dagegen. Lerntandems diskutieren, ob 2, 3, 4 oder 5 Karten am besten sind; Rechnen auch gestützt am 30er-Streifen oder 100er-Feld. [[gsm-2025-5 12]]
 - **Würfel-Plus:** Zwei Würfel, Summe nennen; Variante mit 3 Würfeln oder Würfel mit Zahlen bis 10. [[ohne Beleg]]
 - **Wettlauf zur 20:** Auf dem Zahlenstrahl wird vorwärts gegangen; wer genau auf der 20 landet, gewinnt. [[ohne Beleg]]
 - **Rechen-Memory:** Aufgabe und Ergebnis als Paare, auch Aufgabe und Zwanzigerfeld. [[ohne Beleg]]

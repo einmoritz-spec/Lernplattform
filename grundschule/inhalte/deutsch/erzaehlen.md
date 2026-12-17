@@ -54,6 +54,8 @@ Für die Einschätzung der Erzählfähigkeit liegen separate Überprüfungsverfa
 ### Erzählanlässe
 Erlebnisse aus Ferien, Wochenende oder Ausflug (Montagskreis), Bilder, Bildergeschichten und Bilderbücher ohne Text, Gegenstände im Beutel, Erzählsteine, Erzählwürfel (Figur, Ort, Problem), Fantasiereisen, Reizwörter. Wichtig ist eine **angstfreie Atmosphäre**, in der alle sprechen dürfen und niemand unterbrochen wird. [[ohne Beleg]]
 
+Damit der Erzählkreis am Montag nicht langweilig wird, planen die Kinder ihre Geschichte vorher: mit Fragewörtern (Wer? Wo? Was?), drei Stichwörtern, Satzmustern (*am schönsten …, am aufregendsten …*) oder Satzanfängen (*Am Wochenende … Dort haben wir …*); auch ein Thema für den Tag hilft. Abwechslung bringen neue Zuhörerkreise: Partner erzählen die Geschichte des anderen im Kreis weiter, Gruppen wählen eine Erzählung aus, Rätsel zu Details halten die Aufmerksamkeit, Placemat, Kugellager oder Haltestellen lösen den Kreis ganz auf. [[gsm-2024-4 55]]
+
 ### Erzählmittel
 Gute Erzählungen haben einen **Anfang** (Wer? Wo? Wann?), eine spannende **Mitte** (Was passiert?) und einen **Schluss** (Wie endet es?) und nutzen Wörter wie *zuerst, dann, plötzlich, zum Schluss*. Lebendig wird es durch wörtliche Rede („‚Hilfe!‘, rief Mia“), treffende Verben und Adjektive, Gestik und Mimik und die Stimme (laut – leise, schnell – langsam). Beim mündlichen Erzählen wirken auch **Pausen** und **Betonung**. [[ohne Beleg]]
 
@@ -87,6 +89,10 @@ Kinder mit wenig Wortschatz profitieren von Bildern, Gegenständen und Sprechanl
 - **Sand-, Tisch- oder Tuch-Geschichten:** Ein Tisch, Tuch oder Tischsandkasten bildet den strukturierten Untergrund für die Erzählung. Hier können die Kinder beispielsweise begleitend Figuren agieren lassen. [[sks 79]]
 - **Geschichte aus der Pappröhre:** Eine Geschichte, die auf Stichwörter verkürzt wurde, befindet sich auf Wort- bzw. Bildkarten verteilt an einer Schnur („roter Faden“) in einer Pappröhre. Beim Erzählen wird die Schnur Stück für Stück herausgezogen. So wird die Geschichte in der richtigen Reihenfolge vorgegeben erzählbar. Auf diese Weise können auch eigene Geschichten selbst erstellt und gespeichert werden. [[sks 79]]
 - **Storyboard:** Zur Situation im Bild wird eine Bildgeschichte mit Vorher- und Nachherbildern erstellt. Dazu kann dann gemalt, erzählt und geschrieben werden. [[sks 76]]
+
+### Aus dem Grundschulmagazin
+- **Gruselgeschichten am roten Faden** (Kl. 2–4): Ausgehend vom Bild einer alten Burg entsteht eine Gedankenlandkarte zu den W-Fragen, daraus ein Spickzettel; entlang eines roten Fadens wächst die Geschichte. Die Kinder erzählen sich den Anfang mehrmals ohne Notizen und präsentieren im Erzähltheater (Tafel mit Theatervorhang, Kinositz). [[gsm-2024-1 22–23]]
+- **Kamishibai:** Geschichten erzählen, aufschreiben oder malen und Text, Erzählung und Bildkarten im Erzähltheater verbinden. [[gsm-2024-4 55]]
 
 ### Weitere Ideen
 - **Montagskreis mit Erzählstein:** Wochenenderlebnisse reihum. [[ohne Beleg]]

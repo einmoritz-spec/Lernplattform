@@ -16,6 +16,8 @@ Digitales Schreiben ergänzt das Handschreiben: Kinder lernen, Texte **am Comput
 - Text markieren, kopieren, einfügen, verschieben
 - Gestalten: Schriftgröße, Fett, Überschrift, Bilder einfügen, Layout
 
+Das **Zehn-Finger-Schreiben** übertrifft alle anderen gängigen Schreibmethoden hinsichtlich Schnelligkeit und Genauigkeit: Geübte Schreiber:innen erreichen rasch 200 bis 400 Anschläge pro Minute, Lernende der 5. und 6. Klasse schaffen mit der Handschrift durchschnittlich weniger als 60 Zeichen pro Minute. Die Technik bietet zudem ergonomische Vorteile und schafft – wie flüssiges Handschreiben – Kapazität für die höheren Schreibprozesse (siehe [Schreibflüssigkeit](#/thema/deutsch/schreibprozess)). [[gsm-2024-5 16]]
+
 ### Digitale Korrekturhilfen
 Rechtschreibprüfung und Autokorrektur **markieren** oder **ändern** Wörter. Sie finden nicht alle Fehler (z. B. *das/dass*, Homophone, Groß-/Kleinschreibung im Kontext) und schlagen manchmal Falsches vor (z. B. bei Eigennamen). Kinder lernen: **Vorschläge prüfen, nicht blind vertrauen**.
 
@@ -33,6 +35,10 @@ Schreiben im Netz (Chat, E-Mail, Blog) verlangt **Umgangsregeln** (Netiquette), 
 ![Tastatur](deutsch/tastatur.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Zehn-Finger-Lehrgang mit Typewriter** (Kl. 2–4): Das Online-Lernprogramm typewriter.at führt ohne Installation in strukturierten Lektionen durch alle Tasten; das Basisprogramm umfasst ca. 6–8 Unterrichtsstunden, die Lehrkraft sieht die Lernstände. [[gsm-2024-5 16–17]]
+
+### Weitere Ideen
 - **Tipp-Training:** Mit kindgerechten Programmen üben.
 - **Klassenzeitung digital:** Artikel, Fotos, Layout am Computer gestalten.
 - **Steckbrief am Tablet mit Foto:** Eigene Steckbriefe gestalten.

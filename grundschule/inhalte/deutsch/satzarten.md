@@ -50,6 +50,11 @@ Satzgrenzen erkennen ist Voraussetzung für das Lesen und das Setzen der Satzsch
 ![Satzarten](deutsch/satzarten.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Satzmuster im Feldermodell** (Kl. 1–2, auch DaZ): Mit Steckbausteinen Aussagesätze bauen und umstellen – das finite Verb hat eine eigene Farbe und steht im Aussagesatz an zweiter Stelle, in der Entscheidungsfrage am Anfang („Magst du bunte Blumen?“). Ausführlich unter [Satzglieder und Proben](#/thema/deutsch/satzglieder). [[gsm-2022-1 19–22]]
+- **Satzarten betont vorlesen:** Aussage-, Frage- und Ausrufesatz sowie Aufforderung mit Erklärung, Beispielsatz und Betonungszeichen untersuchen – Grundlage für das betonte Vorlesen. [[gsm-2023-6 40]]
+
+### Weitere Ideen
 - **Satzarten-Kärtchen mit Zeichen hochhalten:** Kinder zeigen Punkt, Fragezeichen, Ausrufezeichen.
 - **Interviews führen und aufschreiben:** Fragen formulieren.
 - **Satzumbau-Werkstatt:** Aussagesätze in Fragen umwandeln.

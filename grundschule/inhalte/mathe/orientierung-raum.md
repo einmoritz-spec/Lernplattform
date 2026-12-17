@@ -69,6 +69,10 @@ Links und rechts sind für viele Kinder lange schwierig. Hilfen: Körperbezug (l
 - **Visuelle Wahrnehmung:** Gegenstände in Wimmelbildern finden; Spiele wie Puzzles, „Ich sehe was, das du nicht siehst“, „Was fehlt?“, Stapelspiele, Perlen auffädeln, Labyrinthe mit dem Stift durchfahren, Nachspuren. [[pkcwvw 1]]
 - **Würfelgebäude ordnen:** Fotos eines Würfelgebäudes aus vier Blickrichtungen in die Reihenfolge eines Rundgangs bringen – weil das Gebäude nicht real umrundet werden kann, wird die Raumvorstellung gefördert. [[mat pkcgab:1]]
 
+### Aus dem Grundschulmagazin
+- **Wo steht der gelbe Würfel?** (kooperativ, Kl. 1–4): Mit bunten Einheitswürfeln Bauanweisungen geben und befolgen („Stelle den roten Würfel auf den gelben Würfel! Wo steht der gelbe Würfel?“) – so werden das Vorstellungsvermögen im dreidimensionalen Raum und der fachgerechte Einsatz von Lagebegriffen geschult. [[gsm-2022-2 23–24]]
+- **Orientierung im Tierpark:** Ein als Tierpark gestalteter Sandkasten (oder ein Bodenbild) lässt die Kinder die Vogelperspektive einnehmen; Himmelsrichtungen mit dem Kompass im Klassenzimmer markieren, nach Anweisungen gehen („Gehe vier Schritte nach Norden und dann zwei nach Osten.“) und schließlich einen eigenen Tierparkplan gestalten. Siehe [Pläne und Karten](#/thema/sachunterricht/plaene-karten). [[gsm-2021-6 11]]
+
 ### Weitere Ideen
 - **Schatzsuche im Schulhaus:** Kinder schreiben Wegbeschreibungen und folgen denen der Mitschüler. [[ohne Beleg]]
 - **Mein Schulweg als Plan:** Skizze des eigenen Schulwegs mit wichtigen Orten. [[ohne Beleg]]

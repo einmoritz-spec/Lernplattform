@@ -70,7 +70,7 @@ Diese Fähigkeit, aufgabenbezogen eine geeignete Rechenmethode (Kopfrechnen, hal
 
 ## Typische Fehler
 ### Aus Mathe sicher können [[pkbmsk7b 146]]
-- Es wird konsequent die kleinere minus die größere Ziffer gerechnet (631 – 579 = 148). [[pkbmsk7b 147]]
+- Es wird konsequent die kleinere minus die größere Ziffer gerechnet (631 – 579 = 148). [[pkbmsk7b 147]] „Drei minus acht geht nicht, also tausche ich die Zahlen einfach – dann kommt fünf raus!“ Dieser Verständnisfehler sollte nicht übergangen, sondern gezielt aufgegriffen werden, damit den Lernenden bewusst wird, dass in bestimmten Fällen ein Wechsel (Entbündeln) notwendig ist. [[gsm-2026-2 18–19]]
 - Der Übertrag wird nicht berücksichtigt (726 – 351 = 475). [[pkbmsk7b 147]]
 - Es wird von links nach rechts gerechnet; der Übertrag wird in der rechts anliegenden Spalte berücksichtigt (726 – 351 = 474). [[pkbmsk7b 147]]
 - Die Überträge werden erst in der höchsten Stelle berücksichtigt (845 – 347 = 408). [[pkbmsk7b 147]]
@@ -93,6 +93,10 @@ Diese Fähigkeit, aufgabenbezogen eine geeignete Rechenmethode (Kopfrechnen, hal
 - **Forscherbericht und Mathe-Konferenz:** Die Kinder schreiben ihre Entdeckungen auf und tauschen sich in Mathe-Konferenzen aus. [[pkbpsub 14]]
 - **Elternbrief:** Eltern bitten, ihrem Kind nicht das selbst erlernte Verfahren beizubringen; die Informationspapiere stellen jeweils eines der beiden Verfahren vor und vergleichen es mit dem früher vorgeschriebenen Erweiterungs-Verfahren. [[mat pkbeentb:1]] [[mat pkbeauff:1]] [[pkbpsub 1]]
 - **Flexibles Rechnen anschließen:** Die Kinder sollen erkennen, dass der neue schriftliche Algorithmus kein „Königsweg“ ist. [[pkbpsub 16]]
+
+### Aus dem Grundschulmagazin
+- **Detektiv Minus** (Kl. 3): Zum Einstieg wählt jedes Kind eine Ziffer mit persönlicher Bedeutung und schreibt sie in einer Stellenwertfarbe (z. B. E grün, Z blau, H rot) auf ein Kärtchen – so wird der Unterschied zwischen Ziffer und Zahl besprochen. Nach der Einführung ohne Übertrag legen die Kinder mit Ziffernkarten fehlerfreie Aufgaben; die Lehrkraft markiert „Aufpassstellen“ mit einer Lupe. Detektiv Minus fordert zum genauen Kontrollieren auf: Subtrahiert werden kann nur, wenn die abzuziehende Menge kleiner oder gleich der vorhandenen ist. [[gsm-2026-2 18–20]]
+- **Fehler diagnostizieren und fördern:** Diagnose- und Förderaufgaben mit „Stolpersteinen“ (Überträge, Nullen im Minuenden oder im Ergebnis), siehe [Schriftliche Addition](#/thema/mathe/schriftliche-addition). [[gsm-2025-1 40]]
 
 ### Weitere Ideen
 - **Tauschbörse mit Spielgeld:** 1-€-Münzen in 10-ct-Münzen tauschen und so Minusaufgaben lösen. [[ohne Beleg]]

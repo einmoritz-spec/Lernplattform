@@ -27,11 +27,22 @@ Entwicklungsmodelle beschreiben die Zugänge so:
 
 Kinder durchlaufen die Phasen unterschiedlich schnell. Entscheidend sind **Übung, Zeit und Freude**.
 
+### Was Kinder mitbringen
+Für das Lesen und Schreiben unterscheidet man internale (z. B. die Sprachentwicklung, das phonologische Arbeitsgedächtnis oder die phonologische Bewusstheit) und externale Faktoren (z. B. Intelligenz, Selbstkonzept oder Konzentrationsfähigkeit). Die phonologische Bewusstheit (= Fähigkeit, in der gesprochenen Sprache eine Lautstruktur zu erkennen) gilt als wichtige Voraussetzung für einen gelingenden Schriftspracherwerb, darf aber nicht zulasten anderer Faktoren wie der morphologischen Bewusstheit (= Fähigkeit, Wortbestandteile zu erkennen und damit zu operieren) überbewertet werden. Daneben spielen Vorerfahrungen durch die Lesesozialisation eine wichtige Rolle. [[gsm-2022-4 2]]
+
+### Lesekompetenz und Lehrgangskonzepte
+Im Lesen kompetent zu sein, bedeutet, Prozesse wie Rekodieren und Dekodieren (sog. hierarchieniedrige Prozesse) flüssig zu beherrschen, um die gelesenen Inhalte besser verstehen zu können (sog. hierarchiehohe Prozesse). Darüber hinaus beeinflusst die Lesemotivation die Kompetenzen stark. Lesen und Schreiben bedingen sich gegenseitig und entwickeln sich parallel. [[gsm-2022-4 3]]
+
+Fibeln sind silben- oder schreiborientiert, offenere Konzepte wie der Spracherfahrungsansatz bieten strukturierte Materialien, silbenanalytische Ansätze bauen auf hochstrukturierten Lehrgängen auf. Jede Konzeption hat Vor- und Nachteile, jeweils für unterschiedliche Lerngruppen auch innerhalb gleicher Klassen. Deshalb setzen sich methodenintegrierende Unterrichtskonzepte durch, die analytische, synthetische, schreiborientierte und silbenorientierte Elemente verbinden; im Mittelpunkt stehen die Lautorientierung genauso wie die Silben- und Morphemstruktur der Wörter. Ein wirksamer Unterricht muss vor allem die Lese- und Schreibmotivation erhalten oder aufbauen – das gelingt nur, wenn sich Kinder häufig als kompetent erleben. [[gsm-2022-4 3–4]]
+
+### Rhythmus der Wörter
+Die Fachwissenschaft beschreibt den trochäischen Rhythmus, also die Folge einer betonten Silbe und einer unbetonten, als das typische Kennzeichen deutscher Wörter. Wenn Kinder sprechen lernen, erwerben sie zuerst die Rhythmisierung der Wörter; die Orthografie zeigt den Lesenden regelhaft, wie sie schnell und sicher Texte verstehen können. Viele Kinder haben auch im dritten und vierten Schuljahr noch Leseschwierigkeiten, weil sie die leisen Silben betonen und möglicherweise sogar mit einem e-Laut als Langvokal aussprechen. Die Aufmerksamkeit auf die Betonung zu lenken, ist besonders für Kinder von Bedeutung, deren Erstsprache andere Betonungsmuster als das Deutsche hat. [[gsm-2024-4 47]]
+
 ### Sichtwortschatz
 Häufige Wörter (*und, der, ist, ich*) sollen schnell und ohne Erlesen erkannt werden – sie bilden den **Sichtwortschatz**.
 
 ### Leseförderung
-Lesen entsteht durch **Lesen**: täglich lesen, laut und leise, mit Partnern, mit Büchern im eigenen Niveau. **Lautleseverfahren** (Lesetandem, Wiederholtes Lesen) fördern Flüssigkeit. Vorlesen weckt Interesse und Wortschatz.
+Lesen entsteht durch **Lesen**: täglich lesen, laut und leise, mit Partnern, mit Büchern im eigenen Niveau. **Lautleseverfahren** (Lesetandem, Wiederholtes Lesen) fördern Flüssigkeit. Vorlesen weckt Interesse und Wortschatz. Die Leseflüssigkeit als Brücke zwischen den hierarchieniedrigen und den hierarchiehohen Leseprozessen kann nachweislich durch Formen des wiederholenden (z. B. das Vorlesen aus Lieblingsbüchern) und des begleitenden Lautlesens (z. B. Lesetandems) gefördert werden; strukturierte Verfahren wie das Trainer-Sportler-Modell enthalten Chorlesen, Echolesen und Lückenlesen. [[gsm-2022-4 5]]
 
 ### Frühe Hinweise auf Schwierigkeiten
 Wenn Kinder nach mehreren Monaten **sehr langsam** lesen, Buchstaben verwechseln oder Wörter raten, sollte frühzeitig Diagnostik und Förderung erfolgen, auch in Kooperation mit Eltern, Förderlehrkräften und Beratungsstellen.
@@ -47,6 +58,12 @@ Wenn Kinder nach mehreren Monaten **sehr langsam** lesen, Buchstaben verwechseln
 ![Silbenbögen](deutsch/silben.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Untertitelte Bilderbücher** (Kl. 1): Nach der Idee des Same Language Subtitling wird ein Bilderbuch beim Vorlesen schriftlich „untertitelt“ – so wird der Zusammenhang zwischen gesprochener und geschriebener Sprache sichtbar; mit Impulsen zu Vorlesesituationen und zur Sprachanalyse. [[gsm-2022-4 18]]
+- **Lassolesen** (ab Kl. 1, auch in der Förderung): Betonungsmuster mit großen und kleinen Steinen unter Bildkarten legen („laute“ und „leise“ Silben); Bildkarten nach der Aussprache des Wortendes ordnen (Maler, Esel, Kuchen, Schere) und auf der Rückseite die Schreibung entdecken. [[gsm-2024-4 47–48]]
+- **Tiger- und Bärenkinder** (Jahrgangsmischung 1/2): Die Erstklässler lernen mit ihren Paten aus Klasse 2 die Schreibtabelle kennen („Ich sehe einen Apfel und höre ein A“) – in kleinen, wiederkehrenden Einheiten bis zu den Herbstferien. [[gsm-2022-4 33]]
+
+### Weitere Ideen
 - **Silbenteppich:** Silben auf einem Teppich, Kinder hüpfen und lesen Wörter.
 - **Lesehaus mit Lesekarten in Stufen:** Karten für verschiedene Niveaus.
 - **Lesepaten aus höheren Klassen:** Regelmäßig mit jüngeren Kindern lesen.

@@ -40,6 +40,11 @@ Es gibt die drei **Zeitstufen** früher, jetzt, später und dazu passende **Zeit
 - Das Perfekt ist eine **zusammengesetzte Zeitform**. Sie wird mit den Hilfsverben **haben** oder **sein** gebildet (*ich habe gemalt*). Verben, die eine Bewegung oder Veränderung ausdrücken, werden im Perfekt mit dem Hilfsverb *sein* gebildet (*ich bin gefallen*). Verben, die eine Bewegung ausdrücken, sind zum Beispiel: *fallen, fahren, rennen, rasen, laufen, fliegen, krabbeln, schleichen*. [[gsg 46]]
 - Das **Futur** (Zukunftsform) ist eine Zeitform, die verwendet wird, wenn man ausdrücken will, was noch nicht stattgefunden hat. Man kann damit aber auch eine Vermutung oder eine Absicht äußern (*Sicher werden viele Eltern kommen. Ich werde bestimmt auch hingehen.*). Das Futur ist eine zusammengesetzte Zeitform. Sie wird mit dem Hilfsverb **werden** gebildet (*ich werde malen, du wirst malen …*). [[gsg 47]]
 
+### Starke und schwache Verben
+Starke Verben sind Verben mit innerer Flexion und bilden die Vergangenheitsformen mit dem Ablaut, einem systematischen Wechsel im Stammvokal, z. B. trinken – trank – getrunken. Das Partizip II endet auf -en. Schwache Verben bilden die Tempora mit dem Dentalsuffix -t-, z. B. lachte, gelacht. Ihr Partizip II endet auf -t. Im Mittelhochdeutschen gab es 349 starke Verben; heute existieren nur noch 169. Doppelformen wie scheinte / schien, backte / buk zeigen, dass sich der Sprachwandel weiter vollzieht. [[gsm-2022-1 12]]
+
+Da den Kindern das Perfekt als gesprochene Vergangenheit aus dem Alltag vertraut ist, sollte mit dieser Zeitstufe begonnen werden. [[gsm-2022-1 12]] Lückentextaufgaben sind ungeeignet, um das Wissen der Kinder über Präteritalformen (starker Verben) abzufragen: Im Lückentext wird bewusstes Wissen über Sprache abgefragt, Grundschulkinder können die Verbformen aber noch nicht auf dieser Ebene abrufen – es kommt häufig zu Übergeneralisierungen. Besser ist es, die Verbformen in einem sinnvollen Kontext einzusetzen und den Satz dazu selbst zu konstruieren, z. B. beim Schreiben zu Bildern oder beim freien Schreiben. [[gsm-2022-1 14]]
+
 ### Aktiv und Passiv [[gsg 48–49]]
 Im **Aktiv** sagt man, was jemand tut (*Sam repariert das Fahrrad*), im **Passiv**, was mit jemandem oder etwas gemacht wird (*Das Fahrrad wird von Sam repariert*). Das Passiv wird mit *werden* gebildet und gibt es in allen Zeitformen. In den Grundschul-Lehrplänen spielt es kaum eine Rolle. [[ohne Beleg]]
 
@@ -62,7 +67,7 @@ Im **Aktiv** sagt man, was jemand tut (*Sam repariert das Fahrrad*), im **Passiv
 Zeitformprobe: Ein Wort ist ein Verb, wenn man es in eine andere Zeitform setzen kann (*er läuft → er lief*). Treffende Verben machen Texte lebendig (*schleichen* statt *gehen*); Wortfelder wie *sagen – flüstern, rufen, brüllen* erweitern den Ausdruck. Im Arbeitsblatt-Editor sind Verben **rot** markiert. [[ohne Beleg]]
 
 ## Typische Fehler
-- Falsche Präteritumformen starker Verben (*er gehte*).
+- Falsche Präteritumformen starker Verben (*er gehte*). Kleinkinder flektieren starke Verben häufig schwach („ich bin runter gefallt“, „ich habe ausgetrinkt“); bei älteren Schulkindern und Erwachsenen herrscht zum Teil Unsicherheit über den korrekten Stammvokal („er schwomm“). Übergeneralisierungen wie beißen – bieß (Muster: bleiben – blieb) lassen darauf schließen, dass die Vergangenheitsformen assoziativ im Gedächtnis gespeichert werden. [[gsm-2022-1 12]]
 - Nominalisierte Verben werden als Verben behandelt (*das Laufen*).
 - Personalform passt nicht zur Person (*du spielt*).
 
@@ -73,6 +78,10 @@ Zeitformprobe: Ein Wort ist ein Verb, wenn man es in eine andere Zeitform setzen
 ![Verben](deutsch/verben.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Sammeln – Ordnen – Vergleichen** (Perfekt und Präteritum): Im Erzählkreis am Montagmorgen notiert die Lehrkraft die Perfektformen der Kinder auf Sprechblasen-Wortkarten („habe gemacht“, „bin geschwommen“); die Kinder ordnen sie, finden Regeln – und verwerfen sie wieder. Danach im Wechsel von Sprachhandeln und Sprachreflexion zur ersten Vergangenheit. [[gsm-2022-1 12–14]]
+
+### Weitere Ideen
 - **Verben-Pantomime:** Tätigkeiten darstellen, andere raten.
 - **Zeitreise-Spiel:** Sätze auf Zeitstrahl legen. Dieselbe Geschichte in Präsens, Präteritum, Perfekt erzählen.
 - **Starke-Verben-Quartett:** Verben mit Stammformen.

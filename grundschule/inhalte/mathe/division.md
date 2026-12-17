@@ -19,6 +19,8 @@ Beim Aufteilen ist die Größe der zu bildenden Gruppen bekannt, und deren Anzah
 
 Grundlegend bei der Einführung der Division ist, dass Aufteil- und Verteilhandlungen aktiv von den Kindern durchgeführt werden. Dies sollte sowohl in Alltagssituationen (z. B. Gruppenbildung im Sportunterricht) sowie handelnd am homogenen Material (z. B. Perlen auf- und verteilen) stattfinden. [[pka1d1 1]]
 
+Aus einer Situation lassen sich die Mal- und beide Geteiltaufgaben gewinnen: „Nathalie hat 4 Kisten. Sie legt in jede Kiste 6 Autos.“ (4 · 6 = 24) – „Elias hat 24 Autos. Er legt immer 6 Autos in eine Kiste. Wie viele Kisten braucht er?“ (Aufteilen, 24 : 6 = 4) – „Jürgen hat 24 Autos und 4 Kisten. Wie viele legt er in jede Kiste, wenn es immer gleich viele sein sollen?“ (Verteilen, 24 : 4 = 6). Im Rechteckmodell ist bei Divisionsaufgaben der Dividend der Flächeninhalt und eine Seitenlänge der Divisor; der Quotient ist die andere Seitenlänge. Insbesondere bei der Division ist die Deutung des Modells durchaus anspruchsvoll. [[gsm-2023-2 16–17]]
+
 ### Division und die anderen Rechenarten
 Aufteil- und Verteilhandlungen stehen in enger Verbindung mit der Multiplikation, Addition und Subtraktion. Die Aufgabe 24 : 8 kann wie folgt mit Rückgriff auf die anderen Grundrechenarten gelöst werden: [[pka1d1 1]]
 - **Umkehraufgabe:** 24 : 8 = 3, denn 3 · 8 = 24 [[pka1d1 1]]

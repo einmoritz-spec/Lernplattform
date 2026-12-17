@@ -52,10 +52,12 @@ Kinder mit einer **Auditiven Verarbeitungs- und Wahrnehmungsstörung (AVWS)** ha
 - Vor wichtigen Instruktionen oder Inhalten sollte die Aufmerksamkeit der Schülerinnen und Schüler auch durch nichtakustische Reize gesichert werden (z. B. durch Antippen). [[sks 84]]
 
 ### Hörstrategien
-Zuhören gelingt besser mit einem klaren Ziel; Strategien helfen vor, während und nach dem Hören. [[ohne Beleg]]
-- **Vor dem Hören:** Ziel klären („Worauf achte ich?“). **Hörauftragskarten** machen den Auftrag konkret („Wer kommt in der Geschichte vor?“).
-- **Während des Hörens:** auf Schlüsselwörter achten, Stichwörter oder Bilder notieren oder merken, Bilder im Kopf entstehen lassen.
-- **Nach dem Hören:** wiedergeben, zusammenfassen, Fragen beantworten, über Gehörtes sprechen und Eindrücke austauschen.
+Schüler:innen verbringen nicht nur im Deutschunterricht durchschnittlich 75 % der Unterrichtszeit mit Zuhören. Nach Margarete Imhofs Modell der auditiven Informationsverarbeitung beginnt jedes Zuhören mit einer **Zuhörabsicht**: Der Zuhörer aktiviert sein Vorwissen und richtet seine Aufmerksamkeit auf die relevanten Informationen. Bei mündlichen Texten entfällt zwar das mühsame Erlesen, aber das gesprochene Wort ist vergänglich: Wer eine Information verpasst hat, kann nicht zurückgehen und nachlesen. Deshalb braucht die Informationsentnahme aus mündlichen Texten eigene Strategien, die nach und nach eingeführt werden: [[gsm-2023-1 6–7]]
+- **Vor dem Hören – Vermutungen anstellen:** Anhand eines Bildes oder einer Überschrift Vorwissen aktivieren, sich mit dem Partner besprechen und Fragen an den Text stellen; nach dem Hören die Vermutung überprüfen. [[gsm-2023-1 7]] **Hörauftragskarten** machen den Auftrag konkret („Wer kommt in der Geschichte vor?“). [[ohne Beleg]]
+- **Zuhörhaltung einnehmen:** zuhörfreundliche Atmosphäre (Fenster zu, Füße still, bequem sitzen); vielen Kindern hilft es, die Augen zu schließen und den Kopf in die Arme auf die Bank zu legen. [[gsm-2023-1 7]]
+- **Unbekannte Wörter sofort klären:** Sonst bleiben die Hörenden gedanklich an dieser Stelle hängen und nehmen den restlichen Text nicht mehr wahr. Die Kinder klopfen bei einem unbekannten Wort auf den Tisch, die Lehrperson stoppt und klärt den Begriff. [[gsm-2023-1 7]]
+- **Notizen machen:** eine anspruchsvolle Strategie, die erst später eingeführt und gut trainiert wird – frühestens beim zweiten Anhören. [[gsm-2023-1 8]]
+- **Nach dem Hören:** Nach dem zweiten oder dritten Anhören Fragen beantworten, dann den Text noch einmal abspielen und die Antworten überprüfen. [[gsm-2023-1 8]]
 
 ### Hörmedien
 Vorlesegeschichten, Hörspiele, Hörbücher, Kinderpodcasts und Radiosendungen bieten Anlässe für **konzentriertes Zuhören** und gezieltes Üben des Hörverstehens. Kinder untersuchen, wie **Geräusche, Musik und Stimmen** Stimmung erzeugen, und können eigene Hörspiele aufnehmen. [[ohne Beleg]]
@@ -84,6 +86,9 @@ Hörverständnis ist Teil der **Lesekompetenz**: Wer Geschichten gut verstehen k
 - **Bilddiktat:** In Partnerarbeit beschreibt ein Schüler dem anderen Schüler das Kunstwerk, z. B. „In der Mitte ist ein blaues Pferd. Im Hintergrund gibt es Berge …“. Der andere Schüler versucht während der Erklärung zu malen. Am Ende wird das Kunstwerk mit dem Bilddiktat verglichen. [[sks 76]]
 - **Reihum-Erzählen:** Die nächste Äußerung soll sich auf die Vorangegangene beziehen. Dabei ist genaues Zuhören Voraussetzung. [[sks 79]]
 - **Kopfaufgaben:** Zuhörverhalten der Schülerinnen und Schüler trainieren durch Kopfaufgaben: dabei möglichst gleiche Redewendungen/Aufgabenoperatoren verwenden und regelmäßige Wortschatzarbeit im Vorfeld. [[sks 69]]
+
+### Aus dem Grundschulmagazin
+- **Ohrenmassage als Zuhör-Ritual:** Ohrläppchen massieren und Ohrmuschel ausstreichen – das Ritual zeigt an, dass jetzt ganz besonders gut zugehört wird; danach folgt ein Hörtext mit den eingeführten Zuhörstrategien. [[gsm-2023-1 7]]
 
 ### Weitere Ideen
 - **Geräusche-Memory und -Raten:** Geräusche aufnehmen und zuordnen. [[ohne Beleg]]

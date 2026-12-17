@@ -17,6 +17,18 @@ Gemeinsames Merkmal all dieser Kongruenzabbildungen ist: **Form und Größe der 
 ### Achsenspiegelung [[pkcsy2 1]]
 Bei der Spiegelung an einer Geraden g wird die Strecke PP′ (Punkt und Bildpunkt) von der Achse g **senkrecht halbiert**. Konkret heißt das: Wenn man auf die Achse einen Spiegel stellt (senkrecht zur Zeichenebene), dann liegt der Bildpunkt P′ genauso weit „hinter“ dem Spiegel wie der Urpunkt P „vor“ dem Spiegel. Die geometrische Spiegelung modelliert also den realen Spiegel.
 
+### Symmetrie verstehen: von der Handlung zu den Eigenschaften
+Grundsätzlich gilt es zwischen der Achsensymmetrie als Eigenschaft von Figuren und der Achsenspiegelung als dazugehörige Kongruenzabbildung zu unterscheiden: Eine Figur heißt achsensymmetrisch, wenn sie durch eine Achsenspiegelung deckungsgleich auf sich selbst abgebildet werden kann. Die Merkmale achsensymmetrischer Figuren ergeben sich somit aus den Eigenschaften von Achsenspiegelungen. [[gsm-2023-2 23]] Spiegelungen an Achsen können also symmetrische Figuren erzeugen, sie können aber auch zu einer Figur eine eigenständige Bildfigur erzeugen. [[gsm-2025-2 4]] Durch Falten, Klappen und Legen werden meist achsensymmetrische Figuren hergestellt (Symmetrieachse innerhalb der Figur), durch Spiegeln wird oft eine Ausgangsfigur verdoppelt (zueinander symmetrische Figuren, Achse außerhalb). Diese Unterschiede sollten mit den Kindern explizit thematisiert werden. [[gsm-2025-2 11]]
+
+In Jahrgangsstufe 1 und 2 haben die Lernenden über viele Handlungserfahrungen (Spiegeln, Falten) ein intuitives Verständnis von Achsensymmetrie erreicht; in den Jahrgangsstufen 3 und 4 folgt der Übergang zu einem inhaltlichen, eigenschaftsgebundenen Begriffsverständnis. Die Entwicklungsschritte sind im Wesentlichen das Verständnis dieser Eigenschaften:
+1. Eine symmetrische Figur hat zwei deckungsgleiche Hälften bzw. Figur und Bildfigur sind deckungsgleich.
+2. Die Hälften bzw. Figuren liegen sich gegenüber und sind spiegelverkehrt bezüglich der Spiegelachse.
+3. Ein Punkt auf der einen Seite der Achse hat immer einen Spiegelpunkt auf der anderen Seite der Achse, der gleich weit von der Achse weg ist. [[gsm-2023-2 25]]
+
+Im Unterricht der Grundschule bleibt man beim Thema Symmetrie jedoch oft auf einem intuitiven Begriffsverständnis stehen und begnügt sich mit handlungsorientierten, ästhetischen Zugängen wie dem Falten oder Klecksen. Dabei wird die Eigenschaft, dass es bei einer symmetrischen Figur immer zu jedem Punkt einen zugehörigen Bildpunkt gibt, nicht reflektiert. Um dieses Verständnis anzubahnen, ist das **Prickeln** eine zielführende Materialhandlung: Nach dem Falten wird der Rand einer Figur mit einer Nadel durchgestochen. Jedem Punkt kann so genau ein Bildpunkt zugeordnet werden; verbindet man Punkt und Bildpunkt, erkennen die Kinder, dass die Strecke durch die Achse halbiert wird. [[gsm-2025-2 4]] Ähnliches ermöglicht der „Zauberspiegel“ (MIRA-Spiegel). Mit einem einfachen Spiegel gelingt das nicht, weil der Blick in den Spiegel immer ein symmetrisches Bild zeigt. [[gsm-2023-2 5]] Es liegt in der Natur von Materialien wie dem Spiegel, dass Aktivitäten damit häufig nur vertikale Achsen anbieten. [[gsm-2023-2 25]]
+
+Die Ansprüche lassen sich schrittweise steigern über die Lage der Symmetrieachsen (innerhalb und außerhalb der Figuren), ihre Ausrichtung (senkrecht, waagerecht, diagonal), ihre Anzahl und den Abstand der Achse zur Figur. Erweiternd sollten bereits in der Grundschule Drehsymmetrie und Verschiebungssymmetrie untersucht werden, um zu verhindern, dass sich eine einseitige Vorstellung aufbaut. [[gsm-2025-2 11]]
+
 ### Faltschnitte: achsensymmetrische Figuren herstellen [[pkcfsb 2]]
 Der Begriff **Faltschnitt** bezeichnet eine Figur, die durch das Falten eines Blatt Papiers und das anschließende Ausschneiden einer Teilfigur entsteht, wobei diese an der **Faltkante** des Blattes anliegen muss. Die aufgeklappte Figur ist folglich **achsensymmetrisch**, wobei ihre **Symmetrieachse der Faltkante** entspricht. [[pkcfsb 1]] [[pkcfsu 1]]
 
@@ -54,10 +66,13 @@ Es sollte keine Beschränkung der unterrichtlichen Untersuchungen auf „Achsens
 - Beim Zuordnen von Faltschnitt und aufgeklappter Figur nur im Kopf (ohne Nachschneiden) haben einige Kinder zunächst Schwierigkeiten. Tipp: „Zeichne die Symmetrieachse (die Faltkante) in die aufgeklappten Figuren ein. Vergleiche dann die linke Hälfte der Figuren mit dem Faltschnitt.“ Eine kurze Zwischenreflexion nach 15–20 Minuten, in der die Kinder über ihre Vorgehensweisen berichten, gibt Kindern mit Schwierigkeiten verschiedene Lösungsansätze.
 - Manche Kinder können Entdeckungen schwer in Worte fassen; Zeichnungen und ein Beispiel am Plakat eröffnen einen anderen Darstellungszugang.
 
-### Weitere
-- Beim Spiegeln wird verschoben statt gespiegelt. [[ohne Beleg]]
-- Abstände zur Achse werden nicht eingehalten. [[ohne Beleg]]
-- Diagonalen im Rechteck werden für Symmetrieachsen gehalten. [[ohne Beleg]]
+### Aus dem Grundschulmagazin
+- **Verschieben statt Spiegeln:** Liegt die Figur nicht an der Achse, wird sie häufig ungeachtet der Achse verschoben. [[gsm-2023-2 24]]
+- **Immer senkrecht:** Statt an einer schrägen Achse wird an einer vertikalen Achse gespiegelt – vermutlich durch ein stark ausgeprägtes Bild von Spiegelungen an vertikalen Achsen. [[gsm-2023-2 24]] Ebenso werden schräge Achsen oft nicht eingezeichnet, z. B. in ein gleichseitiges Dreieck nur eine statt drei; dem mag die Fehlvorstellung zugrunde liegen, dass Symmetrieachsen immer vertikal sind. [[gsm-2025-2 4]]
+- **Seiten fortsetzen:** Liegt die Figur an der Achse an, werden auffällige Seiten „einfach auf der anderen Seite fortgesetzt“ oder die Figur wird zu einer „bekannten“ Figur vervollständigt – gleich lange Seiten, aber ohne Bezug zur Lage der Achse. [[gsm-2023-2 24]]
+- **Abstand zur Achse:** Bildfigur und Ausgangsfigur sind kongruent und spiegelverkehrt, aber Punkt und Bildpunkt haben nicht denselben Abstand zur Achse. Fehler dieser Art zeigen sich auch in der Sekundarstufe: Solche Aufgaben wurden in einer Studie in Klasse 7 nur von knapp einem Drittel richtig gelöst. [[gsm-2025-2 4]]
+- **Parallelogramm:** Häufig wird nicht erkannt, dass das Parallelogramm nicht achsensymmetrisch ist, und Diagonalen werden als vermeintliche Symmetrieachsen eingezeichnet: Die beiden Hälften sind zwar deckungsgleich, haben aber dieselbe statt der entgegengesetzten Orientierung. Rein achsensymmetrische Figuren wie Drachenviereck oder gleichschenkliges Dreieck erkannten dagegen über 80 % der Drittklasskinder. [[gsm-2025-2 3–4]]
+- **Spiegeln heißt ergänzen:** Eine weitverbreitete Fehlvorstellung ist, dass Spiegeln nur bedeutet, eine Figur symmetrisch zu ergänzen – „aus einem halben Herz ein ganzes zu machen“. [[gsm-2023-2 5]]
 
 ## Bilder
 ![Symmetrischer Schmetterling](mathe/symmetrie.svg)
@@ -71,6 +86,12 @@ Es sollte keine Beschränkung der unterrichtlichen Untersuchungen auf „Achsens
 - **Weiterarbeit:** Mit Faltschnitten alle Symmetrieachsen geometrischer Formen bestimmen; durch mehrfaches Falten vor dem Ausschneiden Mehrfachspiegelungen erzeugen. [[pkcfsu 8]]
 - **Grunderfahrungen zur Symmetrie:** sich bewegen (symmetrische Körperformen bilden), ertasten, falten (Klecksbilder, Origami, Faltschnitte), spiegeln (auch mehrfach und mit halbdurchsichtigen Spiegeln), Dinge bewegen (klappen, drehen, verschieben), sortieren nach Symmetrieeigenschaften, symmetrische Formen erzeugen (Geobrett, Friese, Parkettierungen). [[pkcsy1 3]]
 - **Symmetrie in Technik und Umwelt:** „Bastel einen Papierflieger. Warum ist er symmetrisch? Was passiert mit einem Papierflieger, der nicht symmetrisch ist?“ [[pkcsy1 3]]
+
+### Aus dem Grundschulmagazin
+- **Ein Herz prickeln** (ab Kl. 2): Ein unsymmetrisches Herz entlang der vermeintlichen Achse falten und entlang der Außenlinie mit einer Pinnwandnadel durchstechen – die Punkte links und rechts kommen nicht zur Deckung, das Herz ist also nicht symmetrisch. [[gsm-2023-2 5]]
+- **Der Blätterdieb** (Kl. 1–2): Das Bilderbuch von Alice Hemming und Nicola Slater wird in Abschnitten vorgelesen; an jeden Abschnitt schließt eine Aufgabe an („Wie kannst du dir sicher sein, dass es nicht mein Blatt ist?“). Die Kinder stellen symmetrische Figuren her, überprüfen sie und untersuchen auch Dreh- und Verschiebungssymmetrien. [[gsm-2025-2 11–14]]
+- **Schau mal, was mein Spiegelbild macht!** (Kl. 3–4): Sich selbst im Spiegel betrachten, Abstände und Winkel beobachten („Wie verändert sich der Abstand bei einem Schritt nach vorne?“), dann vom Spiegel an der Wand zum Spiegel in der Hand; für Leistungsstarke die Kombination von Achsenspiegelungen. [[gsm-2025-5 21–22]]
+- **Farbquadrate wie Gerhard Richter** (Kunst und Mathematik): Aus selbst gemischten Farbkarten Collagen aus 25 Quadraten legen – erst zufällig, dann geplant nach den Kriterien Tauschen, Verschieben, Drehen und Spiegeln. [[gsm-2025-2 18–19]]
 
 ### Weitere Ideen
 - **Symmetrie-Fotojagd:** Symmetrische Dinge im Schulgelände fotografieren. [[ohne Beleg]]

@@ -28,7 +28,7 @@ Wichtig ist, was an der Schule vereinbart ist.
 Eine **entspannte Haltung** beugt Verkrampfung vor.
 
 ### Digital und analog
-Auch im digitalen Zeitalter bleibt die Handschrift wichtig: Sie fördert **Gedächtnis und Textverständnis**. Tastaturschreiben ergänzt sie später (siehe Digital schreiben).
+Auch im digitalen Zeitalter bleibt die Handschrift wichtig: Sie fördert **Gedächtnis und Textverständnis**. Aus schulischer Sicht sind besonders eine lesbare Schrift und die Kompetenz, flüssig (und damit schnell) schreiben zu können, von Bedeutung: Das, was die Lehrkraft lesen kann, kann sie werten; das, was der Lernende schnell mitschreiben kann, kann er sich zu Hause noch einmal ansehen. [[gsm-2024-5 12]] Ist die Handschrift nicht automatisiert, hemmt sie den Schreibfluss – mehr dazu unter [Schreibflüssigkeit](#/thema/deutsch/schreibprozess). [[gsm-2024-5 34]] Tastaturschreiben ergänzt sie später (siehe Digital schreiben).
 
 > Handschrift und Tastaturschreiben ergänzen sich – beide werden in der Grundschule geübt.
 
@@ -36,11 +36,19 @@ Auch im digitalen Zeitalter bleibt die Handschrift wichtig: Sie fördert **Gedä
 - Verkrampfte Stifthaltung führt zu schneller Ermüdung.
 - Buchstaben werden „gemalt“ statt in einem Bewegungsfluss geschrieben.
 - Ober- und Unterlängen werden nicht beachtet.
+- Nach der Schreibschrift endet der Schriftunterricht in den meisten Klassenzimmern – an diesem Punkt verlieren viele Kinder den Blick auf ihre eigene Schrift, denn Schreiben ist nun nur noch Mittel zum Zweck. [[gsm-2024-5 12]]
 
 ## Bilder
 ![Schreiben auf Lineatur](deutsch/schrift.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Schrift-Kunstwerk** (Kl. 3–4): Den eigenen Namen kreuz und quer in verschiedenen Schriftarten schreiben (auch als Hefteinband) – Experimentieren mit Schrift weckt bei frustrierten Schreiber:innen die Freude am Schreiben wieder. [[gsm-2024-5 12]]
+- **Lupenblick auf die eigene Schrift:** Die Kinder untersuchen eine eigene Schriftprobe (z. B. einen Abschreibtext) mit einem Raster, erkennen Problemstellen und setzen sich eigene Ziele. [[gsm-2024-5 13]]
+- **Schreib-Atelier:** Stationen zu Schreibgeschwindigkeit, Schreibdruck, Sitzhaltung und passendem Stift machen den Kindern ihr eigenes Schriftverhalten bewusst. [[gsm-2024-5 13]]
+- **Yoga für Finger und Hände:** Hand- und Fingergesten (Mudras) aus der Yoga-Praxis unterstützen Feinmotorik und Konzentration. [[gsm-2024-5 7]]
+
+### Weitere Ideen
 - **Schwungübungen mit Musik:** Wellen, Girlanden, Kreise mit Fingern oder Stiften zu Musik.
 - **Schreibmotorik-Stationen:** Knete, Fädeln, Sand schreiben. Rollen, Fädeln, Kneten, Scherenschnitte zur Stärkung der Handmuskulatur.
 - **Schönschrift-Wettbewerb:** Gemeinsame Kriterien entwickeln (Lage, Größe, Abstand, Lesbarkeit).

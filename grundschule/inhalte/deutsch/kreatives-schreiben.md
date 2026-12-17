@@ -14,7 +14,7 @@ Kreatives Schreiben macht **Freude an Sprache** und erlaubt individuelle Ausdruc
 ### Formen
 - **Elfchen:** Gedicht aus elf Wörtern in fünf Zeilen (1 – 2 – 3 – 4 – 1)
 - **Haiku:** drei Zeilen mit 5-7-5 Silben, Naturthema
-- **Akrostichon:** Die Anfangsbuchstaben der Zeilen ergeben ein Wort.
+- **Akrostichon:** Die Anfangsbuchstaben der Zeilen ergeben ein Wort. Mit dem eigenen Vornamen ist es eine gute Einstiegsübung, weil es außer Thema und Buchstabenfolge keine Vorgaben gibt; die Wörter und Satzanfänge lassen sich anschließend zu Rondellen weiterverwenden. [[gsm-2021-4 32]]
 - **Rondell:** 8 Zeilen, die erste Zeile wiederholt sich als 4. und 7.
 - **Schneeballgedicht, Parallelgedicht, Reimgedicht, Bildgedicht, Wortbilder (konkrete Poesie)**
 - **Geschichten, Briefe, Tagebuch, Zungenbrecher, Rätsel**
@@ -42,6 +42,13 @@ Texte werden **nicht korrigiert**, sondern gewürdigt: Vorlesen, Ausstellen, Bü
 ![Elfchen zum Herbst](deutsch/elfchen.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Schreib-Warm-ups in Klasse 1:** Niederschwellige, handlungsorientierte Vorübungen helfen Kindern, die keine Ideen finden, bevor sie schreiben – z. B. zu „Räuber Ratte“ (Axel Scheffler) Bilder der anderen „rauben“, zu „Paulas Reisen“ (Paul Maar) Gegenstandskärtchen auf dem Marktplatz Traumländern zuordnen, zum sprachfreien Bilderbuch „Die Vulkaninsel“ (John Hare) Denk- und Sprechblasen schreiben. [[gsm-2023-4 40–41]]
+- **Kreative Lyrik-Werkstatt** (ab Kl. 2): Eindrücke an einem selbst gewählten Ort notieren und als Haiku oder Ketten-Elfchen verdichten, Vornamen-Akrostichon, Paarreim-Stafette, Gedichtpuzzle – ausführlich unter [Gedichte](#/thema/deutsch/gedichte). [[gsm-2021-4 32]]
+- **Spieltagebuch im Tandem** (Kl. 4): Zwei Kinder spielen das Videospiel „Omno“ und halten ihre Erlebnisse in einem Spieltagebuch fest; ein Padlet gibt Anregungen und Hilfen. [[gsm-2023-5 18]]
+- **Bildergeschichten mit Knietzsches Werkstatt** (auch DaZ): In der App von Planet Schule (SWR) gestalten und schreiben Kinder eigene Bildergeschichten – niederschwellig und differenziert. [[gsm-2026-1 50]]
+
+### Weitere Ideen
 - **Gedichtewerkstatt** mit Stationen für jede Form.
 - **Schreibimpulse aus der Wundertüte:** Gegenstand, Bild, Wort, Frage.
 - **Lesung der Texte mit Kerzenlicht:** Besondere Atmosphäre.

@@ -62,6 +62,9 @@ Ware und Preis verhalten sich nur selten proportional zueinander (Mengenrabatt);
 - **Aufgaben „Schnipp-Schnapp“ und „Bei welchem Friseur waren diese Kinder?“:** geschlossenere, eindeutig lösbare Aufgaben zum Übersetzen in ein mathematisches Modell bzw. zur Informationsentnahme, mit Tipps. Lösungswege sind vielfältig: Ob Paula größer als Murat ist, lässt sich durch Division, über eine Schließtabelle oder durch Vergleich ermitteln (Murat zahlt 11,84 €, Paula 16 ct mehr, also ist sie 2 cm größer). [[mat pkdfriaufg:1]] [[pkdfrihinw 2]]
 - **Eigenes „Lockangebot“ entwickeln** und auf Plakaten präsentieren – z. B. mit einem Preis nach der Anzahl der Buchstaben im Namen. [[pkdfrivergl 3]]
 
+### Aus dem Grundschulmagazin
+- **Wie viele Insekten frisst ein Singvogel?** (fächerverbindend): Mit Tabellen als heuristischem Hilfsmittel funktionale Zusammenhänge erkunden – die Insektenmenge eines mittelgroßen Singvogels im Jahr berechnen und die Nahrungszusammensetzung des Hausrotschwanzes betrachten. Siehe [Insekten und Bienen](#/thema/sachunterricht/insekten-bienen). [[gsm-2024-2 27–28]]
+
 ### Weitere Ideen
 - **Rezepte hochrechnen:** Für 4, 8, 12 Personen Rezepte berechnen. [[ohne Beleg]]
 - **Proportional oder nicht?** Kartensortierung mit Alltagssituationen. [[ohne Beleg]]

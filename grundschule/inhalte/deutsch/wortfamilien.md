@@ -15,6 +15,11 @@ Neue Wörter werden aus bestehenden Wörtern und **Wortbausteinen** gebildet –
 ### Wortfamilie [[gsg 73]]
 Eine **Wortfamilie** besteht aus Wörtern **verschiedener Wortarten** mit dem **gleichen Wortstamm** – zusammengesetzte und abgeleitete: *spielen, der Spieler, die Spielerei, das Ballspiel, spielerisch, verspielt, das Spielzeug*. Der Stamm wird in der Regel gleich geschrieben, auch wenn sich der Vokal ändert (*fahren – Fähre*); das hilft beim **Ableiten** in der Rechtschreibung (*Bäume* von *Baum*). Abgrenzung: Ein **Wortfeld** sammelt Wörter **ähnlicher Bedeutung** (*gehen, laufen, rennen*), eine Wortfamilie Wörter **gleichen Stamms**. [[ohne Beleg]]
 
+### Morpheme und Stammschreibung
+**Morpheme** sind die kleinsten bedeutungstragenden Einheiten im Sprachsystem. Man unterscheidet **Stammmorpheme** (der lexikalische Kern, z. B. {spiel} in *spielen, verspielt*), **Flexionsmorpheme** und **wortbildende Morpheme**. [[gsm-2022-4 12]] [[gsm-2024-5 47]] Damit ein Wort einer „Familie“ zugeordnet werden kann, in der ein Mitglied für seine Aussprache eine besondere Schreibung braucht, übernimmt es das Merkmal der gesamten Familie (*kannte* von *kennen*, nicht *Kante*) – das nennt man **Stammschreibung** oder morphologische Konstanz. Ausnahmen sind Wörter wie *traf* (von *treffen*) oder *kam* (von *kommen*), die wegen ihres langen Vokals nicht so geschrieben werden können. Die Stammschreibung macht das Schreiben schwieriger, vereinfacht und beschleunigt aber das Lesen. [[gsm-2024-5 46–47]]
+
+Morpheme und Silben können übereinstimmen, müssen aber unabhängig voneinander betrachtet werden: Silben sind Sprecheinheiten, Morpheme bedeutungstragende Einheiten (*Hun-de* – *Hund/e*). [[gsm-2022-4 13]] [[gsm-2024-5 50]]
+
 ### Zusammensetzung
 Bei **Zusammensetzungen** werden zwei oder mehrere selbstständige Wörter miteinander verbunden. Es können Wörter der gleichen Wortart sowie Wörter verschiedener Wortarten miteinander kombiniert werden: *hinter + der Hof = der Hinterhof, hoch + das Haus = das Hochhaus, nieseln + der Regen = der Nieselregen, bitter + kalt = bitterkalt, der Regen + der Bogen = der Regenbogen, das Wunder + schön = wunderschön, weiter + spielen = weiterspielen*. [[gsg 74]]
 - In zusammengesetzten Wörtern wird das letzte Wort als **Grundwort** bezeichnet. Es bestimmt die **Wortart** (*gegen + das Tor = das Gegentor, zurück + spielen = zurückspielen, das Haus + hoch = haushoch*). Bei Nomen bestimmt das Grundwort auch **Geschlecht und Singular und Plural** des zusammengesetzten Wortes (*der Fußballspieler, die Fußballspielerin, das Fußballfeld, die Fußballspieler*). [[gsg 75]]
@@ -67,6 +72,11 @@ Zur Wortbildung gehören auch **Wortkürzungen**. Bei Wortkürzungen können ste
 ![Wortfamilie fahren](deutsch/wortfamilie.svg)
 
 ## Unterrichtsideen
+### Aus dem Grundschulmagazin
+- **Stamm im Befehl finden** (Kl. 2): Ein Kind zieht ein Verbkärtchen (*schließen*), richtet einen Befehlssatz an ein anderes Kind („Paul, schließ bitte deine Augen!“), schreibt das Verb an die Tafel und umrahmt die Imperativform *schließ* – damit ist das Stammmorphem markiert. Danach Stämme in flektierten Verben und Wörtern der Wortfamilie unterstreichen (*Die Fahrerin fährt*). [[gsm-2024-5 49–50]]
+- **Silben- und Morphemgrenzen markieren:** An Wörtern, bei denen Morphemgrenze und Silbengrenze nicht übereinstimmen, werden beide Grenzen mit unterschiedlichen Symbolen markiert; anschließend wird das schnelle Erkennen von Stammmorphemen beim Lesen trainiert. [[gsm-2022-4 13]]
+
+### Weitere Ideen
 - **Wortfamilien-Bäume an der Wand:** Stamm als Baumstamm, Wörter als Blätter.
 - **Wortbaukasten mit Vorsilben-, Stamm- und Nachsilbenkarten:** Neue Wörter bauen.
 - **Erfinderwörter:** lustige neue Zusammensetzungen. Neue Wörter erfinden und erklären (Eisgeburtstag).

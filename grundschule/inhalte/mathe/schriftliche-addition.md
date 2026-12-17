@@ -59,7 +59,7 @@ Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit dr
 - Kein Übertrag in die leere Stelle der kürzeren Zahl (1697 + 85 = 1682). [[pkbmsk7a 138]]
 
 ### Weitere
-- Fehler beim Einspluseins, z. B. durch zählendes Rechnen (Ergebnis um eins zu groß oder zu klein). [[pkbmsk7a 137]]
+- Fehler beim Einspluseins, z. B. durch zählendes Rechnen (Ergebnis um eins zu groß oder zu klein). [[pkbmsk7a 137]] Eine Fehlerquelle liegt oft in der unzureichenden Sicherung von Vorläuferfähigkeiten wie dem kleinen 1+1 bzw. 1-1; diese müssen bei Bedarf durch Automatisierungsübungen gefestigt werden. [[gsm-2025-1 41]]
 
 ## Bilder
 ![457 + 368 schriftlich](mathe/schriftlich-plus.svg)
@@ -71,6 +71,10 @@ Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit dr
 - **Kleine und große Summen:** Aus sechs Ziffernkarten zwei dreistellige Zahlen mit möglichst kleiner bzw. großer Summe bilden. [[pkbzkp 3]]
 - **Wie treffen wir die 1000?** Mit Forscherbericht, Mathe-Konferenz und Tippkarten. [[mat pkbzk1000:1]]
 - **Eigene Aufgaben erfinden:** andere Zielzahlen (z. B. 1010), weniger Ziffernkarten, die Null als zusätzliche Ziffer, drei Summanden. [[pkbzkp 5]]
+
+### Aus dem Grundschulmagazin
+- **Fehler diagnostizieren und fördern** (Kl. 3): Diagnoseaufgaben mit steigendem Schwierigkeitsgrad, nach Fehlerschwerpunkten kategorisiert (z. B. ein oder zwei Überträge, Null im 1. Summanden oder im Ergebnis), mit Lösungsblättern und analog aufgebauten Förderaufgaben. Aufgaben zu bestimmten Fehlertypen sollen nicht nur symbolisch ausgerechnet, sondern auch mit Materialhandlungen (Mehrsystemblöcke, besonders bei Überträgen) verknüpft werden; Fehler gemeinsam „unter die Lupe“ nehmen. [[gsm-2025-1 40–41]]
+- **Erklärvideos drehen** (Kl. 3–4): Kinder gestalten eigene Erklärvideos zum schriftlichen Rechenverfahren und verbalisieren ihr Vorgehen mit der an der Handlung orientierten Sprechweise („Ist mein Rechenweg für andere Kinder verständlich?“) – auch als alternative Leistungserhebung, die Fachkompetenz und Fachsprache berücksichtigt. [[gsm-2026-2 24]]
 
 ### Weitere Ideen
 - **Mit Geld rechnen:** Scheine und Münzen tauschen, um das Bündeln sichtbar zu machen. [[ohne Beleg]]
