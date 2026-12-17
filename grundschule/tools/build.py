@@ -254,11 +254,18 @@ HEFT_ID = re.compile(r"^(?:" + "|".join(["gsm", "gm", "gd", "gs", "fm", "pg"]) +
 LI_RE = re.compile(r"<li>(.*?)</li>", re.S)
 
 
+ABSCHNITT_KEY = [None]
+KARTEN_ABSCHNITTE = ("fehler", "differenzierung")   # Listenpunkte werden in der App zu Karten (js/app.js themaListen)
+OBEN_MAX = 4   # mehr verschiedene Angaben in einem Abschnitt → Angaben bleiben klein am jeweiligen Absatz
+
+
 def belege_oben(out):
     """Seitenangaben nicht hinter jeder Aussage: je Abschnitt (bis zur nächsten Zwischenüberschrift) sammeln
     und einmal klein hinter die Überschrift setzen; vor der ersten Überschrift oben rechts. „ohne Beleg“ bleibt im Text.
     Jede gesammelte Angabe merkt sich (data-ziele), aus welchem Absatz bzw. Listenpunkt sie stammt – beim Überfahren
-    wird diese Stelle markiert."""
+    wird diese Stelle markiert.
+    Ausnahmen: In Karten-Abschnitten (typische Fehler, Differenzierung) steht die Angabe klein auf der Karte selbst;
+    hat ein Abschnitt mehr als OBEN_MAX verschiedene Angaben, bleibt jede klein am Ende ihres Absatzes bzw. Listenpunkts."""
     segs, akt = [], [None, []]
     for i, h in enumerate(out):
         if h.startswith("<h4>"):
@@ -271,8 +278,17 @@ def belege_oben(out):
         BELEG_NR[0] += 1
         return f"b{BELEG_NR[0]}"
 
+    def am_ende(inhalt):
+        refs = [re.sub(r'^(?:\s*[,;]|\s+und)?\s*', '', m.group(0)) for m in QUELLE_RE.finditer(inhalt)]
+        refs = list(dict.fromkeys(refs))
+        rumpf = QUELLE_RE.sub("", inhalt).rstrip()
+        return rumpf + ' <span class="quellen-am">' + " ".join(refs) + "</span>"
+
+    karten = ABSCHNITT_KEY[0] in KARTEN_ABSCHNITTE
     for kopf, idx in segs:
         gesammelt = {}   # Anker-HTML -> [ids]
+        anzahl = {re.sub(r'^(?:\s*[,;]|\s+und)?\s*', '', m.group(0)) for i in idx if out[i].startswith(TEXT_TEILE) for m in QUELLE_RE.finditer(out[i])}
+        einzeln = len(anzahl) > OBEN_MAX
 
         def merke(text, bid):
             for m in QUELLE_RE.finditer(text):
@@ -289,9 +305,13 @@ def belege_oben(out):
                     inhalt = mm.group(1)
                     if not QUELLE_RE.search(inhalt):
                         return mm.group(0)
+                    if karten or einzeln:
+                        return "<li>" + am_ende(inhalt) + "</li>"
                     bid = neue_id(); merke(inhalt, bid)
                     return f'<li data-b="{bid}">' + QUELLE_RE.sub("", inhalt) + "</li>"
                 out[i] = LI_RE.sub(li_ersatz, out[i])
+            elif einzeln and out[i].startswith("<p>"):
+                out[i] = am_ende(out[i][3:-4]).join(["<p>", "</p>"]) if out[i].endswith("</p>") else out[i]
             else:
                 bid = neue_id(); merke(out[i], bid)
                 out[i] = QUELLE_RE.sub("", out[i])
@@ -766,7 +786,9 @@ def baue_thema(pfad, fach):
             werkzeuge += [w for w in liste(inhalt.replace("\n", ",")) if w not in werkzeuge]
             continue
         STECK_AKT.clear(); ARTEN_BROWSER.clear()
+        ABSCHNITT_KEY[0] = key
         h, b = md(inhalt)
+        ABSCHNITT_KEY[0] = None
         _sl = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower().translate(str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}))).strip("-")
         _ids = set()
         for st in STECK_AKT:

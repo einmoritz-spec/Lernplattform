@@ -814,6 +814,7 @@ figure.pr-abb figcaption{font-size:12.5px;color:var(--grau);margin-top:5px;line-
 @media (max-width:640px){.rezept-raster{grid-template-columns:repeat(2,1fr)}}
 .quellen-oben{float:right;margin:-4px 0 4px 12px;font-size:15px}
 .quellen-oben .quelle{margin-left:6px}
+.quellen-am{margin-left:3px}.quellen-am .quelle{font-weight:600;margin-left:4px}.quellen-am .quelle:first-child{margin-left:0}
 h4 .quelle+.quelle{margin-left:5px}
 /* viele Bilder (z. B. Artengalerien): kleinere Kacheln, ruhiges Raster */
 .bilder:has(>figure.bild:nth-of-type(9)){display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
