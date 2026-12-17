@@ -73,7 +73,7 @@ export async function dailyView(entry, main){
   const words = udata.flatMap(u => u.words).filter(w => w.example);
   const low = Math.min(...words.map(w => store.box(w.en)));
   const vocab = pick(words.filter(w => store.box(w.en) <= low + 1), 6, rnd).map(w => ({
-    sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [w.example.match(/\[(.*?)\]/)[1]], _en: w.en
+    sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [w.example.match(/\[(.*?)\]/)[1]], _en: w.en, _de: w.de
   }));
 
   // Der Mix eines Tages bleibt fest – samt Eingaben, auch wenn man zwischendurch woanders nachliest
@@ -127,9 +127,23 @@ export async function dailyView(entry, main){
   anchor = gram;
   main.append(gram);
   mix.retry.forEach(items => retryCard(items));
-  main.append(auftrag(renderSet('mc', { items: mix.mc }, { ...ctx, id: idb, title: 'Multiple Choice', fest: true, thema: true }), 'Wähle die richtige Antwort.'));
-  main.append(auftrag(renderSet('sentences', { items: mix.vocab }, { id: idc, title: 'Vokabeln', noMistakes: true,
-    onItem: (it, ok) => { const b = store.box(it._en); store.setBox(it._en, ok ? Math.min(5, b + 1) : 1); } }), 'Setze das englische Wort für den Begriff in Klammern ein.'));
+  const mcCard = auftrag(renderSet('mc', { items: mix.mc }, { ...ctx, id: idb, title: 'Multiple Choice', fest: true, thema: true }), 'Wähle die richtige Antwort.');
+  main.append(mcCard);
+  const vocCard = auftrag(renderSet('sentences', { items: mix.vocab }, { id: idc, title: 'Vokabeln', noMistakes: true,
+    onItem: (it, ok) => { const b = store.box(it._en); store.setBox(it._en, ok ? Math.min(5, b + 1) : 1); } }), 'Setze das englische Wort für den Begriff in Klammern ein.');
+  main.append(vocCard);
+
+  // Ein Teil ist fertig, sobald er mit allen Antworten geprüft wurde – dann automatisch abhaken
+  [[gram, ida], [mcCard, idb], [vocCard, idc]].forEach(([c, id]) => {
+    c?.addEventListener('click', e => {
+      if(!e.target.closest('[data-a="check"]')) return;
+      setTimeout(() => {
+        const ins = [...c.querySelectorAll('input.blank')], qs = [...c.querySelectorAll('.mc-q')];
+        const voll = ins.every(x => x.value.trim()) && qs.every(q => q.querySelector('.opt.sel'));
+        if(voll && !store.isDone(id)) store.markDone(id);
+      });
+    });
+  });
 
   // Eingaben, Auswahl, Lösungen und Ergebnisse der Karten festhalten und wiederherstellen
   const karten = () => [...main.querySelectorAll('section.card.ex')];

@@ -47,6 +47,13 @@ function checker(card, getAlts, onItem){
   };
 }
 
+// Vokabel-Lückensätze: deutsches Wort in der Klammer per Langdruck in die Wortliste (englisches Wort = Lösung)
+function vokAttr(it){
+  if(!it._en) return '';
+  const de = it._de || (it.sentence.match(/\(([^)]*)\)\s*\.?$/) || it.sentence.match(/\(([^)]*)\)/) || [])[1] || '';
+  return de ? ` data-vok-en="${esc(it._en)}" data-vok-de="${esc(de)}"` : '';
+}
+
 // items: [{sentence, answers} | {sentence, blanks}]
 export function sentences(set, ctx){
   const items = set.items || set;
@@ -56,7 +63,7 @@ export function sentences(set, ctx){
   // gleiche Breite für alle Lücken eines Sets – die Feldlänge verrät sonst die Lösung
   const width = inputWidth(items.flatMap(it => blanksOf(it).map(a => a[0])));
   card.body.innerHTML = `<div class="items ${ctx.single ? 'single' : ''}">${items.map((it, i) =>
-    `<div class="item"><div>${sentenceHtml(it.sentence, width, i)}${themaTag(it, ctx)}</div></div>`).join('')}</div>`;
+    `<div class="item"${vokAttr(it)}><div>${sentenceHtml(it.sentence, width, i)}${themaTag(it, ctx)}</div></div>`).join('')}</div>`;
   Object.assign(handlers, checker(card, (i, b) => blanksOf(items[i])[b] || [], (i, ok) => { note(ctx, 's', items[i], ok); ctx.onItem?.(items[i], ok); }));
   return card.el;
 }
