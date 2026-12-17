@@ -54,6 +54,9 @@ Impulsfragen gibt es für vor dem Lesen (*Was erwartest du nach dem Lesen der Ü
 ### Die tägliche Lesezeit [[lsb 12]]
 In Rheinland-Pfalz gibt es seit dem Schuljahr 2024/25 das **Leseband**: eine tägliche, mindestens zehnminütige Lesezeit, fest im Stundenplan, auf Schul-, Stufen- oder Klassenebene organisiert. [[lsb 4]]
 
+### Vorlesen in der Familie
+„Vorlesen“ beginnt lange vor dem Vorlesen von Texten: mit Stoff-, Holz- und Pappbüchern, dem Benennen und Erzählen beim Betrachten von Bilderbüchern und dem Entdecken von Figuren in Wimmelbüchern. Immer geht es auch um sprachliche Anregung und den Austausch zwischen Erwachsenen und Kind. Kinder, denen zu Hause regelmäßig – am besten täglich – vorgelesen wurde, lernen in der Schule leichter lesen. Das ist bedeutsam, weil Lesekompetenz in Deutschland stark von der Herkunft abhängt: 2021 erreichte fast jedes fünfte Kind (19 %) beim Wechsel auf die weiterführende Schule die Mindeststandards im Lesen nicht. [[gd-78 7–8]]
+
 ### Vorlesen mit Ausdruck
 Gutes Vorlesen beachtet **Satzzeichen** (Stimme hebt sich bei Fragen), variiert die **Stimme** (laut – leise, schnell – langsam, Figurenstimmen), zeigt Gefühle, setzt **Pausen** und sucht **Blickkontakt**. Vorbereitung: **Probelesen**, Text markieren (Betonungen, Pausenstriche). [[ohne Beleg]]
 

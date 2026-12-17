@@ -27,6 +27,9 @@ Wichtig ist, was an der Schule vereinbart ist.
 
 Eine **entspannte Haltung** beugt Verkrampfung vor.
 
+### Schreibmotorik und Automatisierung
+Handschreiben ist eine **hierarchieniedrige** Tätigkeit: Geübte Schreiber denken nicht mehr über Form und Bewegungsablauf der Buchstaben nach. Erst diese Automatisierung macht Kapazität frei für das Planen und Formulieren eines Textes. Kinder, die nicht automatisiert schreiben, zeigen auch geringere Rechtschreibleistungen, und schwer lesbare Schrift führt nachweislich zu schlechteren Bewertungen des Inhalts. Am Anfang gleicht das Schreiben eher einem Abzeichnen aus Geraden, Schrägen, Kreisen und Bögen; zum flüssigen Schreiben braucht es schwungvolle, bewegungsgünstige Abläufe. Die Schreibmotorik umfasst vier Teilkompetenzen: **Schreibdruck dosieren**, **Schreibtempo steuern**, **Form üben** (gut lesbare Grundformen) und **Schreibrhythmus finden** (gleichmäßige, flüssige Bewegungen). Die persönliche Handschrift entwickelt sich bis weit in die Sekundarstufe und braucht dabei Anleitung und Begleitung. [[gd-88 4–5]]
+
 ### Digital und analog
 Auch im digitalen Zeitalter bleibt die Handschrift wichtig: Sie fördert **Gedächtnis und Textverständnis**. Aus schulischer Sicht sind besonders eine lesbare Schrift und die Kompetenz, flüssig (und damit schnell) schreiben zu können, von Bedeutung: Das, was die Lehrkraft lesen kann, kann sie werten; das, was der Lernende schnell mitschreiben kann, kann er sich zu Hause noch einmal ansehen. [[gsm-2024-5 12]] Ist die Handschrift nicht automatisiert, hemmt sie den Schreibfluss – mehr dazu unter [Schreibflüssigkeit](#/thema/deutsch/schreibprozess). [[gsm-2024-5 34]] Tastaturschreiben ergänzt sie später (siehe Digital schreiben).
 

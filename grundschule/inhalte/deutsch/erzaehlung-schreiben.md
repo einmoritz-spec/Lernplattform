@@ -26,6 +26,9 @@ Die **Spannungskurve** zeigt, wie die Spannung steigt und nach dem Höhepunkt wi
 
 Erzählt wird meist im **Präteritum** („Er ging, sie sah“). Ich-Erzählungen und Fantasiegeschichten erlauben unterschiedliche Perspektiven.
 
+### Narrative Muster
+Kinder, die viele Geschichten hören, lesen und sehen (auch Filme und Spiele), erweitern ihren **Geschichtenfundus** und probieren daraus beim Schreiben narrative Muster aus. Solche Muster betreffen **Inhalte** – Figurenkonstellationen (der Gute und der Böse, die Arme und die Reiche), Handlungsmomente (Aufgabe und Suche, Not und Bewährung) und Bedeutungen (Sieg des Guten, erwachsen werden) –, **Strukturen** (Höhepunkt-, Reihen- oder episodische Geschichte, Rückblenden, Zeitsprünge) und **Sprachformen**. Im Kern vermittelt Erzählen vorgestellte Erfahrung. In Kindertexten zeigt sie sich dreifach: Erfahrungen werden benannt („Rotkäppchen war *traurig*“), direkt verstärkt („*echt traurig*“) oder literarisch hervorgehoben („*Ihr Geist flog herum wie ein Vogel*“). Die Abfolge der Ereignisse entsteht durch bloßes Nacheinander („und“), zeitliche Marker („danach“), Ortswechsel („zum Walde“) oder Ursache und Wirkung („weil“). [[gd-83 8–9]]
+
 ### Schreibanlässe
 Bildergeschichten, Reizwörter, Geschichtenwürfel, Erlebnisse, Fortsetzungen, Märchenabwandlungen, Geschichten mit vorgegebenem Anfang. Gemeinsame Wortspeicher und Schreibkonferenzen unterstützen.
 

@@ -79,6 +79,9 @@ Wenn man die Reihen in der Hundertertafel farbig markiert, entstehen **Muster**:
 - Alle Darstellungen mit 12 Elementen werden – unabhängig von deren Anordnung – der Aufgabe 3 · 4 zugeordnet. [[pkarsv 26]]
 - Beim Ableiten aus der Kernaufgabe wird nicht der Faktor addiert oder subtrahiert, der in beiden Aufgaben vorkommt. [[pkagmh 2]]
 
+### Aus Grundschule Mathematik
+- **Hochzählen statt Ableiten:** Auch leistungsstarke Drittklässler sagen die Reihe auf und zählen bei jeder Aufgabe von vorn (7 · 6: „14, 28 … 42“, 50 Sekunden), statt vom bekannten 7 · 5 = 35 auszugehen; eine andere kommt auf 41. Wer das Einmaleins nur auswendig kann, versteht später nicht, warum 0,7 · 6 = 4,2, aber 0,7 · 0,6 = 0,42 ist. Zentrale Verstehensgrundlage ist das **Denken in gleich großen Gruppen**, sprachlich aufgebaut von „4 Dreier“ bis zur Fachsprache. [[gm-87 8–9]]
+
 ### Weitere
 - Malaufgaben werden mit Plusaufgaben verwechselt (3 · 5 = 8). [[ohne Beleg]]
 - 0 · n wird als n gerechnet. [[ohne Beleg]]

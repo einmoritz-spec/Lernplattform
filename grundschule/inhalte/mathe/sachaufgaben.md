@@ -88,6 +88,10 @@ Weitere Aktivitäten: Rechengeschichten und Bildsachaufgaben zu vorgegebenen Rec
 - Die ermittelten Zahlenwerte sind für den geschilderten Sachverhalt irreal oder höchst unwahrscheinlich. [[pkdbearb 2]]
 - Die Kinder sind mit dem geschilderten Sachverhalt nicht vertraut; die Texte sind komplex und lang, enthalten Fachbegriffe oder Fremdwörter. [[pkdbearb 1]]
 
+### Aus Grundschule Mathematik
+- **Drei Ebenen der Schwierigkeit:** Ob eine Sachaufgabe misslingt, kann an der **mathematischen** Struktur liegen (der multiplikative Zusammenhang wird nicht erkannt, Größen und Stellenwerte werden vermischt), an der **sprachlichen** Struktur (Passiv, Klammern, lange Zusammensetzungen, unbekannte Wörter) oder an der **Sache** selbst, die sich ein Kind nicht vorstellen kann. [[gm-73 4]]
+- **Alle Zahlen verrechnen:** Kinder nehmen alle Zahlen aus dem Text und verknüpfen sie mit der Operation, die ihnen liegt oder die zuletzt dran war, oder orientieren sich an Signalwörtern („und“, „mehrmals“, „weniger“). Bei nur vier Grundrechenarten führt das oft genug zum Erfolg – und lehrt, dass die Sache egal ist. Im Extremfall rechnen sie aus Schafen und Ziegen das Alter des Kapitäns aus („Kapitänssyndrom“). [[gm-73 4–5]]
+
 ### Weitere
 - Schlüsselwörter werden mechanisch übersetzt („mehr“ heißt immer plus): „Anna hat 8 Murmeln, das sind 3 mehr als Ben. Wie viele hat Ben?“ – gerechnet wird trotz „mehr“ minus. [[ohne Beleg]]
 
