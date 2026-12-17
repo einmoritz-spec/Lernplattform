@@ -207,7 +207,8 @@
       const von = zeit; zeit += +x.min || 0;
       const tzx = L().tzText(p, x);
       met.push(h3(`${x.phase || "Phase"} (${uhr(p.beginn, von)} Uhr, ${x.min} Min.${tzx ? "; " + tzx : ""})`));
-      const teile = [x.lehrer && `Lehrkraft: ${x.lehrer}`, x.kinder && `Kinder: ${x.kinder}`, x.sozial && `Sozialform: ${x.sozial}`, x.medien.length && `Medien/Material: ${x.medien.map(m => m.name).join(", ")}`].filter(Boolean);
+      const soz = window.PlanungVerlauf.sozialText(x);
+      const teile = [x.lehrer && `Lehrkraft: ${x.lehrer}`, x.kinder && `Kinder: ${x.kinder}`, soz && `Sozialform: ${soz}`, x.methoden?.length && `Methode: ${x.methoden.join(", ")}`, x.medien.length && `Medien/Material: ${x.medien.map(m => m.name).join(", ")}`, x.kommentar && `Begründung: ${x.kommentar}`].filter(Boolean);
       met.push(...(teile.length ? teile.map(s => abs(s)) : [leer()]));
     });
     if (p.material) { met.push(h3("Weiteres Material")); met.push(...absaetze(p.material)); }
@@ -256,13 +257,13 @@
     ];
 
     /* Verlaufsplan im Anhang, A4 quer */
-    const breiten = [1150, 1650, 3500, 3500, 1550, 2000];
+    const A = window.PlanungVerlauf.artikulation(p), breiten = L().twips(A.gewichte, 14850);
     const zelle = (s, o = {}) => new D.TableCell({ children: String(s || "").split("\n").map(z => new D.Paragraph({ children: [new D.TextRun({ text: z, bold: o.kopf, size: 21 })] })),
       shading: o.kopf ? { fill: "EDEDED", type: D.ShadingType.CLEAR, color: "auto" } : undefined, width: { size: o.w, type: D.WidthType.DXA }, margins: { top: 60, bottom: 60, left: 90, right: 90 } });
-    let z2 = 0;
-    const tabelle = new D.Table({ columnWidths: breiten, width: { size: breiten.reduce((a, b) => a + b), type: D.WidthType.DXA }, layout: D.TableLayoutType.FIXED, rows: [
-      new D.TableRow({ tableHeader: true, children: ["Zeit", "Phase", "Lehrkraft", "Kinder", "Sozialform", "Medien / Material"].map((s, i) => zelle(s, { kopf: true, w: breiten[i] })) }),
-      ...p.phasen.map(x => { const von = z2; z2 += +x.min || 0; return new D.TableRow({ cantSplit: true, children: [`${uhr(p.beginn, von)}\n${x.min} Min.`, [x.phase, L().tzText(p, x)].filter(Boolean).join("\n"), x.lehrer, x.kinder, x.sozial, x.medien.map(m => m.name).join("\n")].map((s, i) => zelle(s, { w: breiten[i] })) }); })] });
+    const tabelle = new D.Table({ columnWidths: breiten, width: { size: 14850, type: D.WidthType.DXA }, layout: D.TableLayoutType.FIXED, rows: [
+      new D.TableRow({ tableHeader: true, children: A.kopf.map((s, i) => zelle(s, { kopf: true, w: breiten[i] })) }),
+      ...A.zeilen.map(r => new D.TableRow({ cantSplit: true, children: r.map((s, i) => zelle(s, { w: breiten[i] })) }))] });
+    const legende = A.legende ? [new D.Paragraph({ children: [new D.TextRun({ text: A.legende, size: 18, color: "666666" })], spacing: { before: 120 } })] : [];
 
     const fuss = new D.Footer({ children: [new D.Paragraph({ alignment: D.AlignmentType.CENTER, children: [new D.TextRun({ children: [D.PageNumber.CURRENT] })] })] });
     const rand = { top: 1418, bottom: 1134, left: 1418, right: 1418 };
@@ -287,7 +288,7 @@
         { properties: { page: { size: { orientation: D.PageOrientation.LANDSCAPE, width: 11906, height: 16838 }, margin: { top: 1134, bottom: 1134, left: 1134, right: 1134 } } }, footers: { default: fuss }, children: [
           new D.Paragraph({ text: "Anhang: Verlaufsplan", heading: D.HeadingLevel.HEADING_1 }),
           new D.Paragraph({ children: [new D.TextRun({ text: [t ? (FACHNAME[t.fach] || "") + ": " + t.titel : "", p.klasse ? "Klasse " + p.klasse : "", datumDe(p.datum), `${p.beginn}–${uhr(p.beginn, p.dauer)} (${p.dauer} Min.)`].filter(Boolean).join(" · "), size: 22 })], spacing: { after: 160 } }),
-          tabelle,
+          tabelle, ...legende,
         ] },
       ],
     });

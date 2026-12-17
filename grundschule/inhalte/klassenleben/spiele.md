@@ -5,7 +5,7 @@ unter: Bewegungsspiele
 kurz: Im Stuhlkreis werden Früchte aufgerufen und tauschen die Plätze – bei „Fruchtsalat!“ wechseln alle.
 dauer: 10
 klassen: 1–4
-sozialform: Stuhlkreis
+sozialform: Plenum (Stuhlkreis)
 bewegung: viel
 platz: mittel
 material: Stühle (einer weniger als Kinder)
@@ -41,7 +41,7 @@ unter: Bewegungsspiele
 kurz: Zwei Reihen stehen sich gegenüber. In der Geschichte fällt ein Signalwort – die eine Seite flieht, die andere fängt.
 dauer: 10
 klassen: 1–4
-sozialform: zwei Gruppen
+sozialform: Plenum (zwei Reihen)
 bewegung: viel
 platz: viel
 material: eine kurze Geschichte
@@ -75,7 +75,7 @@ unter: Kurzspiele
 kurz: Je zwei Kinder machen dieselbe Bewegung – wer vor der Tür war, muss die Paare aufdecken.
 dauer: 10
 klassen: 1–4
-sozialform: Kreis
+sozialform: Plenum (im Kreis)
 bewegung: mittel
 platz: viel
 material: –
@@ -104,7 +104,7 @@ unter: Kurzspiele
 kurz: Ein heimlicher Zwinkerer lässt die anderen umfallen – kann der Detektiv ihn entlarven?
 dauer: 10–15
 klassen: 2–4
-sozialform: Kreis
+sozialform: Plenum (im Kreis)
 bewegung: ruhig
 platz: viel
 material: –
@@ -137,7 +137,7 @@ unter: Kurzspiele
 kurz: Hinter dem Rücken wandern Murmeln heimlich weiter – der Zöllner in der Mitte muss sie finden.
 dauer: 10
 klassen: 1–4
-sozialform: Kreis
+sozialform: Plenum (im Kreis)
 bewegung: ruhig
 platz: mittel
 material: 2 Murmeln, Magnete o. Ä.
@@ -163,7 +163,7 @@ unter: Kooperationsspiele
 kurz: Ein langer Stab liegt auf vielen Zeigefingern und soll gemeinsam auf den Boden – das ist schwerer als gedacht.
 dauer: 10
 klassen: 2–4
-sozialform: Gruppen
+sozialform: Gruppenarbeit
 bewegung: ruhig
 platz: mittel
 material: langer, leichter Stab (z. B. Gymnastikstab, Zollstock)
@@ -191,7 +191,7 @@ unter: Kooperationsspiele
 kurz: Reihum legt jeder seine Holzstäbchen an – ohne ein Wort entsteht ein gemeinsames Bild.
 dauer: 10
 klassen: 1–4
-sozialform: Sitzkreis
+sozialform: Plenum (Sitzkreis)
 bewegung: ruhig
 platz: mittel
 material: 3 Hölzchen je Kind (z. B. Zahnstocher, Eisstiele, Streichhölzer ohne Kopf)
@@ -224,7 +224,7 @@ unter: Kooperationsspiele
 kurz: Zu zweit: Das vordere Kind hat die Augen zu und wird nur durch Antippen gelenkt.
 dauer: 10
 klassen: 2–4
-sozialform: Partner
+sozialform: Partnerarbeit
 bewegung: mittel
 platz: viel
 material: –
@@ -260,7 +260,7 @@ unter: Kooperationsspiele
 kurz: Alle liegen als Möhrenbeet im Kreis und halten sich fest – der Gärtner versucht, eine Möhre herauszuziehen.
 dauer: 10
 klassen: 1–4
-sozialform: Kreis
+sozialform: Plenum (im Kreis)
 bewegung: mittel
 platz: viel
 material: Matten oder Teppich
@@ -293,7 +293,7 @@ unter: Kooperationsspiele
 kurz: Ein Reifen wandert durch einen geschlossenen Kreis – ohne dass jemand die Hände loslässt.
 dauer: 10–15
 klassen: 1–4
-sozialform: Kreis
+sozialform: Plenum (im Kreis)
 bewegung: mittel
 platz: viel
 material: Gymnastikreifen
@@ -325,7 +325,7 @@ unter: Kooperationsspiele
 kurz: Einen Luftballon nur mit einer gerollten Zeitung in der Luft halten – er darf nie den Boden berühren.
 dauer: 5
 klassen: 1–4
-sozialform: Partner oder Gruppen
+sozialform: Partner- oder Gruppenarbeit
 bewegung: viel
 platz: wenig
 material: Zeitung oder A3-Blatt, Luftballon
@@ -367,7 +367,7 @@ auch: spiele/Draußen und Natur
 kurz: Eine Zahlenschlange aus Kreide – die Kinder hüpfen von Feld zu Feld und zählen laut mit.
 dauer: 10
 klassen: 1
-sozialform: ganze Klasse, nacheinander
+sozialform: Plenum (reihum)
 bewegung: viel
 platz: viel
 material: Straßenkreide
@@ -403,7 +403,7 @@ auch: bewegung/Bewegungspausen
 kurz: Ein Kind würfelt – und hüpft, klatscht oder zwinkert so oft, wie der Würfel zeigt.
 dauer: 5–10
 klassen: 1
-sozialform: Partner oder Kleingruppe
+sozialform: Partner- oder Gruppenarbeit
 bewegung: mittel
 platz: mittel
 material: Würfel (gern ein großer Schaumstoffwürfel)
@@ -434,7 +434,7 @@ auch: gruppen/Gruppen losen
 kurz: Es wird gewürfelt – schnell finden sich so viele Kinder zusammen, wie der Würfel zeigt.
 dauer: 5
 klassen: 1–2
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: viel
 platz: viel
 material: großer Würfel
@@ -467,7 +467,7 @@ unter: Bewegungsspiele
 kurz: Bei Musik laufen alle um Dreieck, Viereck und Kreis – stoppt die Musik, laufen alle in die gezeigte Form.
 dauer: 10
 klassen: 1–2
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: viel
 platz: viel
 material: Kreide oder Seile, Musik, Formkärtchen
@@ -503,7 +503,7 @@ auch: spiele/Draußen und Natur
 kurz: Die Lehrkraft beschreibt ein Bild aus Formen – die Kinder malen es mit Kreide auf den Boden.
 dauer: 10
 klassen: 1–2
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: mittel
 platz: viel
 material: Straßenkreide in mehreren Farben
@@ -534,7 +534,7 @@ unter: Bewegungsspiele
 kurz: Geometrische Körper liegen verteilt – das erste Kind der Reihe läuft auf Ansage zum richtigen Körper.
 dauer: 10
 klassen: 1–2
-sozialform: ganze Klasse in einer Reihe
+sozialform: Plenum (in einer Reihe)
 bewegung: viel
 platz: viel
 material: geometrische Körper (Kugel, Würfel, Quader, Zylinder, Kegel …)
@@ -568,7 +568,7 @@ auch: spiele/Draußen und Natur
 kurz: Zu zweit werfen sich die Kinder einen Ball zu und zählen, wie oft er nicht herunterfällt.
 dauer: 5–10
 klassen: 1
-sozialform: Partner
+sozialform: Partnerarbeit
 bewegung: mittel
 platz: viel
 material: je Paar ein Ball
@@ -597,7 +597,7 @@ auch: vertretung/5-Minuten-Füller
 kurz: Wer richtig antwortet, schießt den Ball an der Tafel ein Feld weiter Richtung Tor.
 dauer: 10–15
 klassen: 2–4
-sozialform: zwei Mannschaften
+sozialform: Plenum (zwei Mannschaften)
 bewegung: ruhig
 platz: wenig
 material: Tafel, Magnetball (oder Kreide)
@@ -635,7 +635,7 @@ auch: spiele/Lernspiele Deutsch
 kurz: Jedes Kind trägt 16 Zahlen in ein 4 × 4-Feld ein – wer zuerst vier Ergebnisse in einer Reihe hat, ruft „Bingo!“.
 dauer: 10–15
 klassen: 1–4
-sozialform: einzeln, ganze Klasse
+sozialform: Plenum (jedes Kind mit eigenem Feld)
 bewegung: ruhig
 platz: wenig
 material: Blatt mit 4 × 4 Feldern (oder laminiert mit Folienstift)
@@ -674,7 +674,7 @@ auch: vertretung/Material ohne Vorbereitung
 kurz: Nach jedem Signal wandert das Arbeitsblatt zum nächsten Kind – und dort wird weitergerechnet.
 dauer: 10–15
 klassen: 1–4
-sozialform: einzeln, im Wechsel
+sozialform: Einzelarbeit (Blätter wandern weiter)
 bewegung: ruhig
 platz: wenig
 material: vier oder fünf verschiedene Arbeitsblätter, Signal (Timer)
@@ -707,7 +707,7 @@ unter: Lernspiele Deutsch
 kurz: Inhaltskarten vorlesen, passende Märchentitel ablegen – wer zuerst keine Titelkarten mehr hat, wird Märchen(rätsel)könig.
 dauer: 15–20
 klassen: 3–4
-sozialform: Gruppe (2–6)
+sozialform: Gruppenarbeit (2–6 Kinder)
 bewegung: ruhig
 platz: wenig
 material: Märchenrätsel-Karten
@@ -750,7 +750,7 @@ unter: Lernspiele Deutsch
 kurz: Vorher sagen, wie viele Sätze man fehlerfrei vorliest – wer es schafft, bekommt so viele Punkte.
 dauer: 10–15
 klassen: 2–4
-sozialform: Gruppe, ganze Klasse
+sozialform: Plenum oder Gruppenarbeit
 bewegung: ruhig
 platz: wenig
 material: Lesetext
@@ -775,7 +775,7 @@ unter: Lernspiele Deutsch
 kurz: Die Lehrkraft liest vor und macht eine Pause – wer das fehlende Wort zuerst nennt, bekommt einen Punkt.
 dauer: 10
 klassen: 1–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: Geschichte zum Vorlesen
@@ -803,7 +803,7 @@ unter: Lernspiele Deutsch
 kurz: Beim Vorlesen sind Fehler eingebaut – wer „Stopp!“ ruft und den Fehler nennt, bekommt einen Punkt.
 dauer: 10
 klassen: 2–4
-sozialform: ganze Klasse
+sozialform: Plenum
 bewegung: ruhig
 platz: wenig
 material: Geschichte zum Vorlesen

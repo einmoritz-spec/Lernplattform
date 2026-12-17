@@ -1,7 +1,7 @@
 /* Stundenplanung (js/planung.js) – Verlaufsplan im Portal-Stil; Druck/PDF auf A4 quer */
 .pl-knopf{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:11px;border:0;cursor:pointer;font:700 15px Nunito,sans-serif;background:var(--flaeche);color:var(--tinte)}
 .pl-knopf.haupt{background:var(--akzent);color:#fff}
-.pl-knopf svg,.pl-klein svg,.pl-rund svg,.pl-thema svg,.pl-pop svg,.pl-chip svg,.pl-leer svg,.pl-karte-k svg,.pl-verlauf .ak svg,.pl-plus svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.pl-knopf svg,.pl-klein svg,.pl-rund svg,.pl-thema svg,.pl-pop svg,.pl-chip svg,.pl-leer svg,.pl-karte-k svg,.pl-plus svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 [contenteditable][data-leer]:empty::before{content:attr(data-leer);color:var(--hell);pointer-events:none}
 
 /* Übersicht */
@@ -70,21 +70,11 @@
 /* unsichtbare Quellen-Hinweise nicht mitmessen – sonst entsteht im Kasten eine waagerechte Scrollleiste */
 .pl-sach .text [data-tip]:not(:hover)::after{display:none}
 
-/* Verlauf */
-.pl-verlauf{background:var(--karte);border-radius:14px;box-shadow:var(--schatten);padding:14px 16px 10px}
-.pl-v-kopf{display:flex;align-items:baseline;gap:12px}
-.pl-summe{font-weight:800;font-size:13px;padding:2px 9px;border-radius:8px}
+/* Verlauf: Rahmen (Tabelle, Zeitleiste usw. in css/planung-verlauf.css) */
+.pl-verlauf{background:var(--karte);border-radius:14px;box-shadow:var(--schatten);padding:14px 16px 10px;position:relative}
+.pl-summe{font-weight:800;font-size:13px;padding:2px 9px;border-radius:8px;position:relative}
 .pl-summe.ok{background:#d7f0e0;color:#17693f}
 .pl-summe.ab{background:#fdf0c4;color:#7a5600}
-.pl-verlauf table{width:100%;border-collapse:collapse;table-layout:fixed}
-.pl-verlauf th{font-size:11.5px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.05em;text-align:left;padding:6px 6px;border-bottom:2px solid var(--linie)}
-.pl-verlauf th.z{width:74px}.pl-verlauf th.ph{width:130px}.pl-verlauf th.so{width:140px}.pl-verlauf th.me{width:20%}.pl-verlauf th.ak{width:92px}
-.pl-verlauf td{vertical-align:top;padding:8px 6px;border-bottom:1px solid var(--linie)}
-.pl-verlauf td.z input{width:52px;font:800 15px Nunito,sans-serif;color:var(--tinte);background:var(--flaeche);border:0;border-radius:7px;padding:5px 6px}
-.pl-verlauf td.z small{display:block;margin-top:4px;font-size:12px;color:var(--hell);font-weight:700;font-variant-numeric:tabular-nums}
-.pl-verlauf td.ph input{width:100%;box-sizing:border-box;font:800 14.5px Nunito,sans-serif;color:var(--f);background:none;border:0;border-bottom:1.5px dashed var(--linie);padding:4px 2px;outline:none}
-.pl-verlauf td div[contenteditable]{outline:none;min-height:42px;padding:4px 6px;border-radius:7px;font-size:14.5px;line-height:1.45;white-space:pre-wrap}
-.pl-verlauf td.so select{width:100%;font:600 13.5px Nunito,sans-serif;color:var(--tinte);background:var(--flaeche);border:0;border-radius:8px;padding:6px 4px}
 .pl-chips{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
 .pl-chip{display:inline-flex;align-items:center;gap:2px;background:color-mix(in srgb,var(--f) 10%,var(--karte));border-radius:8px;font-size:12.5px;font-weight:700;max-width:100%}
 .pl-chip a,.pl-chip>span:first-child{display:flex;align-items:center;gap:5px;color:var(--tinte);text-decoration:none;padding:4px 4px 4px 8px;min-width:0}
@@ -95,10 +85,6 @@
 .pl-chip-weg svg{color:inherit;width:12px;height:12px}
 .pl-plus{position:relative;border:1.5px dashed var(--linie);background:none;color:var(--hell);width:28px;height:26px;border-radius:8px;display:grid;place-items:center;cursor:pointer}
 .pl-plus:hover{color:var(--akzent);border-color:var(--akzent)}
-.pl-verlauf td.ak{white-space:nowrap;opacity:.35;transition:opacity .15s}
-.pl-verlauf tr:hover td.ak{opacity:1}
-.pl-verlauf td.ak button{position:relative;border:0;background:none;width:26px;height:26px;border-radius:7px;color:var(--grau);cursor:pointer;display:inline-grid;place-items:center}
-.pl-verlauf td.ak button:hover{background:var(--flaeche);color:var(--tinte)}
 
 /* Auswahl-Popover */
 .pl-pop{position:fixed;z-index:80;width:min(380px,calc(100vw - 16px));max-height:min(70vh,560px);overflow:auto;background:var(--karte);border-radius:14px;box-shadow:0 12px 40px rgba(30,38,51,.18),0 0 0 1px var(--linie);padding:10px;display:flex;flex-direction:column;gap:6px;scrollbar-width:thin}
@@ -124,17 +110,6 @@
 @media (max-width:760px){
   .pl-drei,.pl-zwei{grid-template-columns:1fr}
   .pl-verlauf{padding:10px 12px}
-  /* Verlauf als Karten je Phase */
-  .pl-verlauf table,.pl-verlauf tbody{display:block}
-  .pl-verlauf thead{display:none}
-  .pl-verlauf tr{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:6px 10px;padding:12px 0;border-bottom:1px solid var(--linie)}
-  .pl-verlauf td{display:block;border:0;padding:0}
-  .pl-verlauf td.z{grid-row:1;grid-column:1}.pl-verlauf td.ph{grid-row:1;grid-column:2}.pl-verlauf td.ak{grid-row:1;grid-column:3;opacity:1}
-  .pl-verlauf td:nth-child(3),.pl-verlauf td:nth-child(4),.pl-verlauf td.so,.pl-verlauf td.me{grid-column:1/-1}
-  .pl-verlauf td:nth-child(3)::before,.pl-verlauf td:nth-child(4)::before{display:block;font-size:11px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.05em;margin-bottom:2px}
-  .pl-verlauf td:nth-child(3)::before{content:"Lehrkraft"}
-  .pl-verlauf td:nth-child(4)::before{content:"Kinder"}
-  .pl-verlauf td div[contenteditable]{min-height:0;background:var(--flaeche)}
   .pl-titelzeile h1{font-size:24px}
 }
 html.gs-dunkel .pl-summe.ok{background:#24402f;color:#9fe0b6}

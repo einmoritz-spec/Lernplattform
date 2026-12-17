@@ -84,7 +84,7 @@
       kind(36, 46, .86, { haut: 2, haar: 3, hemd: 3, frisur: "kurz", blick: 1 }) + kind(60, 42, .86, { haut: 0, haar: 4, hemd: 4, frisur: "zopf" }) + kind(84, 46, .86, { haut: 1, haar: 1, hemd: 5, frisur: "lang", blick: -1 })
       + tisch(14, 106, 66, 14) + blatt(30, 69, 22, 8, -6) + blatt(66, 70, 22, 8, 5)
       + hinten(40, 98, .95, { haar: 0, hemd: 0 }) + hinten(80, 98, .95, { haar: 2, hemd: 1, frisur: "zopf" }))],
-    kreis: ["Sitz­kreis", "sozial", svg("sozial",
+    kreis: ["Sitz­kreis", "weiter", svg("weiter",
       kreis(60, 60, 25, "#cfdcf8") + `<path d="M60 47 l3.4 7 7.6 1 -5.5 5.3 1.3 7.6 -6.8 -3.6 -6.8 3.6 1.3 -7.6 -5.5 -5.3 7.6 -1z" fill="#ffffff" opacity=".75"/>`
       + Array.from({ length: 8 }, (_, i) => { const a = i / 8 * Math.PI * 2 - Math.PI / 2, x = 60 + Math.cos(a) * 34, y = 60 + Math.sin(a) * 34; return oben(x, y, a * 180 / Math.PI + 90, { haar: i % 5, hemd: i % 6 }); }).join(""))],
     plenum: ["Klassen\u00adgespräch", "sozial", svg("sozial",

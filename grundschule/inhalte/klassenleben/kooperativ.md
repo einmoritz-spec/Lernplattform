@@ -6,7 +6,7 @@ auch: kooperativ/Think-Pair-Share
 kurz: Drei Kinder stellen sich ihre Lösungswege vor, klären Fragen und vergleichen – mit Rollen, Regeln und Protokoll.
 dauer: 10–20
 klassen: 1–4
-sozialform: Dreiergruppen
+sozialform: Gruppenarbeit (Dreiergruppen)
 bewegung: ruhig
 platz: mittel
 material: Druckvorlagen, Forschermittel, Papier
@@ -83,7 +83,7 @@ unter: Think-Pair-Share
 kurz: Erst allein nachdenken, dann mit einem Partner austauschen, dann in der Klasse vorstellen.
 dauer: 10–20
 klassen: 1–4
-sozialform: Einzel-, Partner- und Klassenarbeit
+sozialform: Einzelarbeit → Partnerarbeit → Plenum
 bewegung: ruhig
 platz: wenig
 material: –
@@ -117,7 +117,7 @@ unter: Lerntempoduett
 kurz: Wer fertig ist, zeigt mit dem Daumen auf und tauscht sich mit dem nächsten Kind aus, das ebenfalls fertig ist.
 dauer: 5–15
 klassen: 1–4
-sozialform: Einzel-, dann Partnerarbeit
+sozialform: Einzelarbeit → Partnerarbeit
 bewegung: mittel
 platz: mittel
 material: –
@@ -153,7 +153,7 @@ unter: Kugellager
 kurz: Zwei Kreise stehen sich gegenüber; die Paare sprechen kurz über eine Frage, dann rückt das Kugellager weiter.
 dauer: 10–15
 klassen: 2–4
-sozialform: Innen- und Außenkreis
+sozialform: Partnerarbeit (Innen- und Außenkreis)
 bewegung: mittel
 platz: viel
 material: Signal (Klangschale, Klatschen)
@@ -194,7 +194,7 @@ unter: Placemat
 kurz: Jedes Kind schreibt seine Idee in sein Feld des Plakats, die Gruppe einigt sich und schreibt das Ergebnis in die Mitte.
 dauer: 15–25
 klassen: 2–4
-sozialform: Gruppen zu 3 oder 4
+sozialform: Gruppenarbeit (3–4 Kinder)
 bewegung: ruhig
 platz: mittel
 material: je Gruppe ein Plakat mit Feldern (ein Feld je Kind und eins in der Mitte), dicke Stifte in verschiedenen Farben
