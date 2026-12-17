@@ -159,7 +159,7 @@
         <td class="sv-ph"><input list="svPhasen" value="${esc(x.phase)}" data-f="phase" placeholder="Phase" aria-label="Phase">${tz}</td>
         <td class="sv-lk" data-l="${esc(lk)}"><div contenteditable="plaintext-only" data-f="lehrer" data-leer="${esc(lk)} …">${esc(x.lehrer)}</div></td>
         <td class="sv-ki" data-l="${esc(ki)}"><div contenteditable="plaintext-only" data-f="kinder" data-leer="${esc(ki)} …">${esc(x.kinder)}</div></td>
-        <td class="sv-so" data-l="Sozialform"><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button></td>
+        <td class="sv-so" data-l="Sozialform"><button class="sv-soz-k ${x.soz.length || x.ort ? "da" : ""}" data-sozwahl>${x.soz.length || x.ort ? esc(sozialText(x, true)) : `${IC.plus}<span>Sozialform</span>`}</button><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button></td>
         ${sp.methode ? `<td class="sv-mt" data-l="Methode"><div class="sv-chips">${x.methoden.map((m, mi) => `<span class="sv-m" data-mi="${mi}"><span>${esc(m)}</span><button class="sv-m-weg" aria-label="Entfernen">${IC.weg}</button></span>`).join("")}<button class="pl-plus" data-methode data-tip="Methode wählen">${IC.plus}</button></div></td>` : ""}
         ${sp.medien ? `<td class="sv-me" data-l="Material"><div class="pl-chips">${x.medien.map((m, mi) => L().chip(m, mi)).join("")}<button class="pl-plus" data-medium data-tip="Material hinzufügen">${IC.plus}</button></div></td>` : ""}
         ${sp.kommentar ? `<td class="sv-ko" data-l="Kommentar"><div contenteditable="plaintext-only" data-f="kommentar" data-leer="Begründung …">${esc(x.kommentar)}</div></td>` : ""}
@@ -219,6 +219,7 @@
       if ((b = nimm("step"))) { x.min = Math.max(1, Math.min(240, (+x.min || 0) + +b.dataset.step)); L().$('[data-f="min"]', b.closest("tr")).value = x.min; S.aendern(); zeitNachziehen(); return; }
       if ((b = nimm("schieb"))) { const j = i + +b.dataset.schieb; if (j < 0 || j >= p.phasen.length) return; p.phasen.splice(j, 0, p.phasen.splice(i, 1)[0]); geaendert(true); return; }
       if ((b = nimm("soz"))) { const k = b.dataset.soz; x.soz = x.soz.includes(k) ? x.soz.filter(y => y !== k) : [...x.soz, k]; geaendert(true); }
+      else if (nimm("sozwahl")) sozWaehlen(nimm("sozwahl"), x);
       else if (nimm("ort")) ortWaehlen(nimm("ort"), x);
       else if (nimm("methode")) methodeWaehlen(nimm("methode"), x);
       else if (e.target.closest(".sv-m-weg")) { x.methoden.splice(+e.target.closest(".sv-m").dataset.mi, 1); geaendert(true); }
@@ -288,6 +289,26 @@
   }
 
   /* ---------- Auswahlfenster ---------- */
+  /* Sozialform (mehrere in Reihenfolge, z. B. EA → PA) und Raum in einem Fenster */
+  function sozWaehlen(knopf, x) {
+    const { pop, esc, IC } = L();
+    const inhalt = () => `<div class="pl-pop-titel">Sozialform</div><div class="sv-soz sv-soz-pop">${SOZ.map(([k, n, s, t]) => { const pos = x.soz.indexOf(k); return `<button data-soz="${k}" class="${pos >= 0 ? "an" : ""}" data-tip="${esc(t || n)}">${s}${pos >= 0 && x.soz.length > 1 ? `<sup>${pos + 1}</sup>` : ""}</button>`; }).join("")}</div>
+      <div class="sv-soz-hin">Mehrere nacheinander antippen, z. B. EA → PA</div>
+      <div class="pl-pop-titel">Raum und Sitzordnung</div><div class="sv-orte">${ORTE.map(o => `<button class="${x.ort === o ? "an" : ""}" data-o="${o}">${esc(o)}</button>`).join("")}</div>
+      <div class="pl-pop-neu"><input id="svOrt2" placeholder="Eigener Ort, z. B. Schulgarten" value="${ORTE.includes(x.ort) ? "" : esc(x.ort)}"><button class="pl-knopf haupt" data-frei>${IC.haken}</button></div>`;
+    pop(knopf, inhalt(), pp => {
+      pp.classList.add("sv-pop-soz");
+      const neu = () => { pp.innerHTML = inhalt(); S.aendern(); const k2 = knopf.closest("td")?.querySelector("[data-sozwahl]"); if (k2) { const t = sozialText(x, true); k2.classList.toggle("da", !!t); k2.innerHTML = t ? esc(t) : `${IC.plus}<span>Sozialform</span>`; } };
+      pp.onclick = e => {
+        const b = e.target.closest("[data-soz]"), o = e.target.closest("[data-o]");
+        if (b) { const k = b.dataset.soz; x.soz = x.soz.includes(k) ? x.soz.filter(y => y !== k) : [...x.soz, k]; neu(); }
+        else if (o) { x.ort = x.ort === o.dataset.o ? "" : o.dataset.o; neu(); }
+        else if (e.target.closest("[data-frei]")) { x.ort = L().$("#svOrt2", pp).value.trim(); neu(); }
+      };
+      pp.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.id === "svOrt2") { x.ort = e.target.value.trim(); neu(); } });
+      pp.addEventListener("remove", () => { });
+    });
+  }
   function ortWaehlen(knopf, x) {
     const { pop, esc, IC } = L();
     pop(knopf, `<div class="pl-pop-titel">Raum und Sitzordnung</div>${ORTE.map(o => `<button class="pl-pop-eintrag sv-o ${x.ort === o ? "an" : ""}" data-o="${o}">${esc(o)}</button>`).join("")}
