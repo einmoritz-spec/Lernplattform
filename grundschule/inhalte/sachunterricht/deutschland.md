@@ -34,8 +34,8 @@ Deutschland ist ein **Bundesstaat**: 16 Länder, die **Bundesländer**, bilden z
 
 Bund und Länder teilen sich die Aufgaben, das Grundgesetz legt fest, wer wofür zuständig ist: Der Bund kümmert sich z. B. um die Außenpolitik, die Länder z. B. um Schulen und die Polizei. Über den **Bundesrat** wirken die Länder an der Politik des Bundes mit. Diese Aufteilung der Macht heißt **Föderalismus** (von lateinisch *foedus* „Bündnis“).
 
-### Die eigene Region einordnen [[ohne Beleg]]
-Der Wohnort liegt in einem Landkreis oder einer kreisfreien Stadt, diese in einem Bundesland, das Bundesland in der Bundesrepublik Deutschland und Deutschland in Europa. Für das eigene Bundesland: [Thüringen](#/thema/sachunterricht/bundesland-th), [Hessen](#/thema/sachunterricht/bundesland-he), [Sachsen-Anhalt](#/thema/sachunterricht/bundesland-lsa); zu Karten: [Pläne und Karten](#/thema/sachunterricht/plaene-karten).
+### Das eigene Bundesland
+Mehr zum eigenen Bundesland: [Thüringen](#/thema/sachunterricht/bundesland-th), [Hessen](#/thema/sachunterricht/bundesland-he), [Sachsen-Anhalt](#/thema/sachunterricht/bundesland-lsa); zu Karten: [Pläne und Karten](#/thema/sachunterricht/plaene-karten).
 
 ## Typische Fehler
 - Hauptstadt (Berlin) und Landeshauptstadt werden verwechselt.
@@ -44,7 +44,6 @@ Der Wohnort liegt in einem Landkreis oder einer kreisfreien Stadt, diese in eine
 ## Unterrichtsideen
 - **Deutschlandplakat:** Auf dem Plakat das eigene Bundesland, die Landeshauptstadt und die Flüsse in der Nähe suchen; Bilder und Personen den Ländern zuordnen (Wo steht der Kölner Dom?). [[mat hdk:1]]
 - **Herzlich willkommen:** Die Rückseite begrüßt in mehreren Sprachen (u. a. Deutsch, Englisch, Arabisch, Ukrainisch, Russisch); Kinder tragen Namen, Ort und Bundesland ein – gut für neue Kinder in der Klasse. [[mat hdk:2]]
-- **Bundesland-Steckbrief:** Jede Gruppe stellt ein Bundesland vor (Landeshauptstadt, Fluss, Sehenswürdigkeit). [[ohne Beleg]]
 
 ## Wortschatz
 - Bundesland: einer der 16 Länder, aus denen Deutschland besteht

@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Laub- und Nadelbäume erkennen, Blätter und Früchte sammeln, Bäume im Jahreslauf.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-3, th15-s-5, pr-nawi-tb4, pr-nawi-tb5, pr-ls-nawi12
 bild: sachunterricht/baum.svg
-buch: wf 12–43, 31, 80–81 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6
+buch: wf 12–43, 31, 80–81 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1
 schlagworte: Laubbaum, Nadelbaum, Strauch, Eiche, Buche, Ahorn, Linde, Kastanie, Fichte, Kiefer, Tanne, Lärche, Blätter, Früchte, Jahreslauf, Herbarium, Baumbestimmung
 ---
 ## Sachinfo
@@ -69,7 +69,7 @@ Ob Fichte, Kiefer, Buche oder Eiche: Dürre und Hitze erschweren die Wasserverso
 
 „Mischwälder sind widerstandsfähiger gegen die Klimakrise als Monokulturen.“ Verschiedene Baumarten haben unterschiedliche Überlebensstrategien (flache oder tiefe Wurzeln, Schatten oder Sonne), so überstehen Mischwälder Dürren und Stürme besser und sind besser vor Schädlingen wie dem Borkenkäfer geschützt. „Eine breite Palette an Baumarten schafft zudem einen abwechslungsreichen Lebensraum für eine Vielzahl an Pflanzen und Tieren – das nennt man Biodiversität.“ Försterinnen und Förster helfen durch Bewirtschaftung, **Waldumbau** und Pflanzungen. [[wf 80–81]]
 
-Die Broschüren nennen noch die Fichte als häufigsten Baum (Bundeswaldinventur 2012). Nach der Bundeswaldinventur 2022 ist es inzwischen die Kiefer (22 %), vor Fichte (21 %), Buche (17 %) und Eiche (12 %); die Fichte hat seit 2012 rund 460.000 Hektar verloren. [[ohne Beleg]]
+Die Broschüren nennen noch die Fichte als häufigsten Baum (Bundeswaldinventur 2012). Nach der Bundeswaldinventur 2022 ist es inzwischen die Kiefer (22 % des Holzbodens), vor Fichte (21 %), Buche (17 %) und Eiche (12 %) [[bwi22 6]]; die Fichte hat seit 2012 rund 460.000 Hektar verloren. [[thbwipm 1]]
 
 > Merkhilfe Fichte/Tanne: „Die Fichte sticht, die Tanne nicht.“ Fichtenzapfen hängen, Tannenzapfen stehen.
 

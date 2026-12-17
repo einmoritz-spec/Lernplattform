@@ -36,6 +36,9 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
   Ohne verlässliche Quelle gestrichen und ggf. später neu zu belegen: Seifenlauge beim Nassfilzen handwarm temperieren,
   Nadelregeln beim Nähen, „Kinder vom Brennofen fernhalten“, Steckdosen-/Kabelregeln im Energie-Thema, Linkshänderschere.
 - **Offen:** Sachunterricht (32 + `arten/…/pflanzen.md`) – Stand jederzeit mit `python3 tools/ohne_beleg.py`.
+- **Sachunterricht fertig** (32 Dateien + `arten/tpw/pflanzen.md`, 244 Stellen: 3 belegt, 65 korrigiert/umformuliert und belegt, 176 gestrichen). Belegt vor allem mit BMLEH-/BZfE-Heften, Schulgarten-Handbuch, Heften (Volltext), Spektrum-Lexika, NABU/Deutsche Wildtier Stiftung, Gesetzestexten (BNatSchG, BArtSchV, TierSchNutztV, TierSchHuV, FrSaftErfrischGetrV, LMIV) und Behördenseiten. Nicht ladbar (Host gesperrt): Gewässerfibel, Waldbäume, Ein Tag im Wald, Haustierfibel, Zu gut für die Tonne (bmleh.de), BfR-Solanin-PDF; Leitsätze für Erfrischungsgetränke (Neufassung 2023) nicht frei abrufbar.
+- **Offen:** Sachunterricht (32 + `arten/…/pflanzen.md`), Werken (20; teilweise begonnen) – Stand jederzeit mit
+  `python3 tools/ohne_beleg.py`.
 - **Vorgehen je Datei** (so wurde Mathe gemacht):
   1. `python3 tools/ohne_beleg.py inhalte/<fach>/<datei>.md` – Stellen mit Abschnitt.
   2. Quellen der App durchsuchen: `python3 tools/ohne_beleg_hilfen/q.py <thema> "<Regex>"` durchsucht die dem Thema zugeordneten
@@ -216,6 +219,21 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | werken | messen-anreissen.md | 14 | 0 | 4 | 10 |
 | werken | planen-orientierungshilfen.md | 12 | 0 | 4 | 8 |
 | werken | praesentieren-bewerten.md | 10 | 2 | 1 | 7 |
+| sachunterricht | ernaehrung.md (Getränke, Verbrauchsdatum, Elternbrief) | 3 | 1 | 2 | 0 |
+| sachunterricht | ernaehrung.md | 2 | 0 | 0 | 2 |
+| sachunterricht | feuer.md (Geschichte) / baeume.md (BWI 2022) | 2 | 1 | 1 | 0 |
+| sachunterricht | feuer.md | 2 | 0 | 0 | 2 |
+| sachunterricht | haustiere.md (Züchter) | 1 | 0 | 1 | 0 |
+| sachunterricht | haustiere.md | 2 | 0 | 0 | 2 |
+| sachunterricht | deutschland.md (Region einordnen) | 1 | 0 | 0 | 1 |
+| sachunterricht | deutschland.md | 1 | 0 | 0 | 1 |
+| sachunterricht | milch / zaehne / lebensmittel-wertschaetzen / trinken / obst-gemuese (Sachinfo, Hinweise) | 5 | 0 | 5 | 0 |
+| sachunterricht | zaehne.md | 1 | 0 | 0 | 1 |
+| sachunterricht | lebensmittel-wertschaetzen.md | 1 | 0 | 0 | 1 |
+| sachunterricht | trinken.md | 1 | 0 | 0 | 1 |
+| sachunterricht | obst-gemuese.md | 1 | 0 | 0 | 1 |
+| sachunterricht | wiese.md | 5 | 0 | 3 | 2 |
+| arten | tpw/pflanzen.md (Besenheide) | 1 | 0 | 1 | 0 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -302,6 +320,16 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | dsagez | Sager & Hagen (2017), Deutsches Schiffahrtsarchiv 40: Gezeiten | meer-kueste |
 | berwvf | Bezirksamt Treptow-Köpenick (Berlin): Wasservögel nicht füttern | wasservoegel |
 | spfried | Lexikon der Biologie (Spektrum): Friedfische | fische |
+| frsaftv5 | FrSaftErfrischGetrV Anlage 5 (Fruchtnektar) | ernaehrung |
+| lmiv | LMIV (EU) 1169/2011, Anhang X | ernaehrung |
+| imbwfw | IM Baden-Württemberg: Feuerwehr – Historisches | feuer |
+| bfchron | Strumpf (2026): Chronik der Berliner Feuerwehr | feuer |
+| thbwipm | Thünen-Institut (2024): Pressemitteilung Bundeswaldinventur 2022 | baeume |
+| tschhuv2 | Tierschutz-Hundeverordnung § 2 | haustiere |
+| skkar | Kompaktlexikon der Biologie (Spektrum): Zahnkaries | zaehne |
+| sepg | Lexikon der Ernährung (Spektrum): Propionsäure-Gärung | milch |
+| spebr | Lexikon der Chemie (Spektrum): enzymatische Bräunung | lebensmittel-wertschaetzen |
+| dojbbv | Dörken & Jagel (2012), Jahrb. Bochumer Bot. Ver. 3: Besenheide und Schneeheide | arten/pflanzen (Besenheide) |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -345,6 +373,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - sachunterricht/wasservoegel.md / fische.md / kleintiere-im-wasser.md (Sachinfo): fische.md, Versuch „Warmes Wasser enthält weniger Gas“: Schlusssatz „dass sich Gas im Wasser bei Wärme löst“ war verkehrt (bei Wärme löst sich weniger Gas); Versuch ohne Beleg gestrichen.
 - sachunterricht/wasservoegel.md / fische.md / kleintiere-im-wasser.md (Sachinfo): wasservoegel.md: „oder nur mit geeignetem Futter“ füttern – Behörden raten, Wasservögel gar nicht zu füttern.
 - werken/messen-anreissen.md: „In Klasse 1/2 wird in cm, ab Klasse 3/4 in mm gemessen“ – laut Lehrplan 2026 in der Schuleingangsphase cm-Einheiten, mm-Einheiten in Klassenstufe 4.
+- sachunterricht/haustiere.md (Züchter): „Hunde- und Katzenwelpen sollen frühestens mit acht Wochen …“ – die Verordnung gilt nur für Hunde und verlangt „über acht Wochen“; Katzen gestrichen.
+- sachunterricht/wiese.md: „Naturnahe Pflege (ein- bis zweimal im Jahr mähen) – auch ein Rasen kann zur Blumenwiese werden“ war zu einfach: nach dem Schulgarten-Handbuch reicht es nicht, das Mähen einzustellen; der Boden muss ausgemagert werden (zweimalige Mahd mit Abtransport des Heus, oft mehr als 10 Jahre).
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -2064,3 +2094,74 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Kriterien gemeinsam finden:** Am Original überlegen, woran man ein gelungenes Werkstück erkennt.
 - Unterrichtsideen / Weitere Ideen: - **Ausstellung** im Schulhaus oder beim Schulfest mit Werkstück-Kärtchen (Name, Werkstoff, Technik).
 - Unterrichtsideen / Weitere Ideen: - **Fotoreportage** über den Arbeitsprozess als digitale Präsentation (MB).
+### sachunterricht/ernaehrung.md (Getränke, Verbrauchsdatum, Elternbrief)
+
+- Sachinfo „Was steckt in Getränken?“ (gekürzt): Die Werte für Fruchtsaftgetränk und Fruchtnektar sind jeweils der niedrigste Mindestanteil; er hängt von der Frucht ab. Ein Fruchtsaftgetränk aus Zitrusfrüchten enthält mindestens 6 %, aus anderen Früchten mindestens 10 %, aus Kernobst (Äpfel, Birnen) oder Trauben mindestens 30 % (Leitsätze für Erfrischungsgetränke). – Die Leitsätze wurden 2023 neu gefasst (BAnz AT 16.05.2024 B3); die aktuellen Werte waren nicht frei abrufbar.
+- Sachinfo „So gelingt Ernährungsbildung“ (gekürzt): Familien essen unterschiedlich (zum Beispiel vegetarisch, halal, koscher, vegan). Keine Bewertung von Familien oder Körpern, keine Diäten oder Gewichtsthemen.
+
+### sachunterricht/ernaehrung.md
+
+- Sachinfo / Was der Körper braucht: Ausgewogene Ernährung liefert dem Körper **Energie** (Kohlenhydrate, Fette), **Baustoffe** (Eiweiß), **Schutzstoffe** (Vitamine, Mineralstoffe), **Ballaststoffe** und **Wasser**. Die DGE zeigt das außerdem im **Ernährungskreis**.
+- Sachinfo / Lebensmittelkennzeichnung: Zutatenlisten, Nährwerttabelle, Bio-Siegel, Haltungsform-Kennzeichnung, Nutri-Score. Kinder lernen, einfache Angaben zu lesen. **Allergene** müssen gekennzeichnet sein.
+
+### sachunterricht/feuer.md (Geschichte) / baeume.md (BWI 2022)
+
+- feuer.md, Sachinfo „Die Feuerwehr“ (ersetzt): Zur Geschichte: Organisierte Löschmannschaften gab es schon früh (in Hamburg die „Wittkittel“ seit 1676). Als erste Freiwillige Feuerwehren in Deutschland gelten Meißen (1841) und Durlach (1846); die erste Berufsfeuerwehr entstand 1851 in Berlin.
+
+### sachunterricht/feuer.md
+
+- Unterrichtsideen / Weitere Ideen: - **Rauchwarnmelder-Check** zu Hause.
+- Differenzierung / Hinweis: - Bei Kindern mit Brand-Erfahrung behutsam vorgehen.
+
+### sachunterricht/haustiere.md (Züchter)
+
+- Sachinfo „Woher bekomme ich mein Tier?“ (ersetzt): Hunde- und Katzenwelpen sollen frühestens mit acht Wochen von der Mutter getrennt werden – für Hunde schreibt das die Tierschutz-Hundeverordnung vor.
+
+### sachunterricht/haustiere.md
+
+- Steckbriefe: Besonders: eines der ältesten Haustiere, die nur zur Freude gehalten werden
+- Typische Fehler: - Ein wedelnder Schwanz heißt immer „freundlich“ – auf den ganzen Körper achten: Ohren, Blick, Haltung.
+
+### sachunterricht/deutschland.md (Region einordnen)
+
+- Sachinfo „Die eigene Region einordnen“ (Satz; Links bleiben): Der Wohnort liegt in einem Landkreis oder einer kreisfreien Stadt, diese in einem Bundesland, das Bundesland in der Bundesrepublik Deutschland und Deutschland in Europa.
+
+### sachunterricht/deutschland.md
+
+- Unterrichtsideen: - **Bundesland-Steckbrief:** Jede Gruppe stellt ein Bundesland vor (Landeshauptstadt, Fluss, Sehenswürdigkeit).
+
+### sachunterricht/milch / zaehne / lebensmittel-wertschaetzen / trinken / obst-gemuese (Sachinfo, Hinweise)
+
+- milch.md (ersetzt): Bei Käse wie Emmentaler bilden aber Propionsäurebakterien das Gas (Kohlenstoffdioxid).
+- zaehne.md (ersetzt): Zucker schadet den Zähnen vor allem, weil Bakterien im Zahnbelag daraus Säuren bilden.
+- lebensmittel-wertschaetzen.md (ersetzt): Beim Aufschneiden reagieren Stoffe aus dem Fruchtfleisch mit Hilfe eines Enzyms mit dem Sauerstoff der Luft. Zitronensaft (Vitamin C, Säure) bremst das. Ein brauner Schnitz ist nicht verdorben.
+- trinken.md (ersetzt): Für die Praxis: Hände waschen, Früchte und Kräuter gründlich waschen, Unverträglichkeiten vorher erfragen.
+- obst-gemuese.md (ersetzt): Für die Praxis: Hände waschen, Milchunverträglichkeiten vorher erfragen, den Mixer bedienen Erwachsene.
+
+### sachunterricht/zaehne.md
+
+- Versuche / Zahnschmelz und Säure (Ei-Versuch) [[mat mes:16]]: Eierschale besteht aus Kalk, ähnlich wie Zahnschmelz. Ein hartgekochtes Ei über Nacht in Cola legen, ein zweites in Essig, ein drittes in Wasser (Vergleich). Am nächsten Tag vergleichen: verfärbt, angegriffen? Im Essig löst sich die Schale auf. Ergebnis: Säure greift Kalk an – und schadet dem Zahnschmelz.
+
+### sachunterricht/lebensmittel-wertschaetzen.md
+
+- Sachinfo / Was und wie viel werfen wir weg? [[zgt 1]]: - Die 78 kg der Landfibel sind vermutlich der ältere Wert für das Berichtsjahr 2020; das Lehrkräfteheft nennt für 2022 74,5 kg (siehe oben).
+
+### sachunterricht/trinken.md
+
+- Sachinfo / Wasser und Saft in der Leckerfibel [[lef 36, 38, 40]]: Die Leckerfibel nennt etwa einen Liter am Tag; das BZfE-Heft zählt sechs Getränkebausteine (siehe oben) – beides sind Orientierungswerte.
+
+### sachunterricht/obst-gemuese.md
+
+- Versuche / Geheimbotschaften auf Bananen [[lef 33]]: Mit einer Stecknadel oder einem Zahnstocher arbeiten; nach dem Versuch die Banane bald essen.
+
+### sachunterricht/wiese.md
+
+- Sachinfo „Lebensraum Wiese“ (ersetzt): Eine Wiese ist eine **Lebensgemeinschaft** aus Gräsern, Kräutern, Blumen und vielen Tieren. Sie entsteht durch regelmäßiges **Mähen oder Beweiden** – ohne den Menschen würden dort langsam Büsche und Bäume wachsen. Es gibt **Fettwiesen** (viele Nährstoffe, wenige Arten) und **Magerwiesen** (nährstoffarm, sehr artenreich). Eine **Blumenwiese** mit Margerite, Wiesen-Salbei, Klee, Hahnenfuß und Glockenblume bietet Nahrung für Insekten.
+- Sachinfo „Stockwerke der Wiese“: **Boden:** Regenwurm, Ameisen, Maulwurf
+- Sachinfo „Typische Wiesenpflanzen“: Gräser (Knäuelgras, Wiesen-Fuchsschwanz), Wiesen-Schaumkraut, Löwenzahn, Gänseblümchen, Spitzwegerich, Weißklee, Rotklee, Margerite, Hahnenfuß, Wiesen-Flockenblume. Viele sind **Nahrungspflanzen** für Raupen.
+- Sachinfo „Bedeutung und Gefährdung“ (ersetzt): Wiesen sind Futter für Nutztiere, Lebensraum für **Insekten** und Vögel, speichern Wasser und schützen den Boden. Blühende, selten gemähte Wiesen sind besonders artenreich – doch sie sind seltener geworden: durch **intensive Düngung**, **frühes Mähen** und **Bebauung**. Naturnahe Pflege (**ein- bis zweimal im Jahr mähen**, Randstreifen stehen lassen) hilft Insekten. Auch ein **Rasen** im Garten kann zur Blumenwiese werden.
+- Sachinfo „Verhaltensregeln“ (ersetzt): Beim Erkunden Pflanzen und Tiere **nicht unnötig stören**: auf den Wegen bleiben, Pflanzen nicht ausreißen, Tiere nur kurz in Becherlupen beobachten und wieder freilassen. Im Frühjahr nicht in Wiesen gehen, in denen **Wildtiere** brüten. **Zecken beachten** (lange Kleidung, danach absuchen) und Kinder mit **Allergien** schützen.
+
+### arten/tpw/pflanzen.md (Besenheide)
+
+- Steckbrief Besenheide, „Mehr“ (gekürzt): Sie blüht spät im Jahr (August bis Oktober), wenn sonst wenig blüht – darum ist sie eine wichtige Insektenweide. Das Buch nennt hier Mai bis Juli; das ist ein Fehler, nach botanischen Floren blüht die Besenheide im Spätsommer und Herbst.

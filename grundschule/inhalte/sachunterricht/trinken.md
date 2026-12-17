@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Warum Trinken wichtig ist, Leitungs- und Mineralwasser, Zucker in Getränken, Schorle und Verpackungen.
 lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th15-s-2, pr-ges, pr-ls-ges
 bild: sachunterricht/trinken.svg
-buch: cdl 1–2 | mwt 2–7 | sas 10–11 | lef 36–40
+buch: cdl 1–2 | mwt 2–7 | sas 10–11 | lef 36–40 | mfj 8, 35
 schlagworte: Trinken, Wasser, Leitungswasser, Trinkwasser, Mineralwasser, Kohlensäure, Durst, Durstlöscher, Schorle, Saftschorle, Limonade, Zucker, Zuckerwürfel, Süß-Sauer-Trick, Einweg, Mehrweg, Trinkflasche, Wasserwerk, Grundwasser
 ---
 ## Sachinfo
@@ -41,8 +41,6 @@ Waschbären scheinen reinliche Tiere zu sein: Vor dem Fressen hantieren sie mit 
 Wenn „100 Prozent Frucht“ auf der Packung steht, ist auch nur der Saft von Früchten enthalten. Allerdings ist der Saft deshalb nicht zuckerfrei. Es wurde dann zwar kein Zucker zugesetzt, aber der natürliche (Frucht-)Zuckergehalt des Obstes kann ebenfalls hoch sein. Mindest-Fruchtanteil: Limonade 0 %, Fruchtsaftgetränk 6 %, Fruchtnektar 25 %, Fruchtsaft 100 %. [[lef 39]]
 
 Manchmal ist es mit Energydrinks wie in einer verkehrten Welt. Das zeigte ein Experiment mit Computerspielerinnen und -spielern: Diejenigen, die zu viel Koffein tranken, reagierten langsamer – obwohl sie sich fitter fühlten. Denn wie Koffein wirkt, hängt von der Menge ab. Die koffeinreichen Energydrinks verursachen leicht eine Überdosis, weil sie sich anders als heißer Kaffee schnell in großen Mengen trinken lassen. Wenn Kinder und Jugendliche regelmäßig zu viel Koffein trinken, können sie Konzentrationsschwierigkeiten und Schlafprobleme bekommen. [[lef 39]]
-
-Die Leckerfibel nennt etwa einen Liter am Tag; das BZfE-Heft zählt sechs Getränkebausteine (siehe oben) – beides sind Orientierungswerte. [[ohne Beleg]]
 
 ### Getränkeverpackungen [[mwt 15]]
 | Verpackung | Bewertung im Heft |
@@ -109,7 +107,7 @@ Hände waschen, Schatzsuche nach der Wasserkaraffe, Sinnesschulung mit Leitungs-
 - **Wassereis:** Aus Fruchtsäften kann man Wassereis selber machen. Einfach in Eisförmchen mit Stiel füllen und über Nacht einfrieren. [[lef 38]]
 - **Schorle mischen:** Besonders erfrischend schmeckt ein Fruchtsaft, wenn man ihn mit Wasser mischt. Zudem enthalten Saftschorlen auch weniger Zucker. [[lef 39]]
 
-Die Leckerfibel nennt hierzu keine Hygiene- oder Allergiehinweise. Für die Praxis: Hände waschen, Früchte und Kräuter gründlich waschen, Unverträglichkeiten vorher erfragen. [[ohne Beleg]]
+Die Leckerfibel nennt hierzu keine Hygiene- oder Allergiehinweise. Für die Praxis: vor Projektstart Allergien und Unverträglichkeiten per Elternbrief abfragen [[mfj 8]]; Küchenpraxis beginnt mit gründlichem Händewaschen. [[mfj 35]]
 
 ## Spiele und Methoden
 - **Schatzsuche:** Wasserkaraffe verstecken; wer sie findet, verrät sie nicht. [[sas 10]]

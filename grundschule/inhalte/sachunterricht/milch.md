@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Vielfalt der Milchprodukte, Weg der Milch von der Weide in den Kühlschrank, Quark und Butter selbst machen, Zucker in Milchprodukten, Kakao, Werbung.
 lehrplan: lsa-s12-koerper, lsa-s34-mensch, lsa-s34-konsum, he-s-natur, th15-s-2, pr-ges, pr-nawi-tb4
 bild: sachunterricht/milch.svg
-buch: mfj 4–39 | sas 20–21 | laf 34–35 | lef 42–45
+buch: mfj 4–39 | sas 20–21 | laf 34–35 | lef 42–45 | sepg 1
 schlagworte: Milch, Milchprodukte, Joghurt, Quark, Käse, Butter, Buttermilch, Molke, Sahne, Kuh, Molkerei, Frischmilch, H-Milch, ESL-Milch, Rohmilch, pasteurisieren, homogenisieren, Laktose, Milchzucker, Milcheiweiß, Kakao, Schulmilch, Kühlschrank, MHD, Nudging, Werbung
 ---
 ## Sachinfo
@@ -84,7 +84,7 @@ Erwachsene sagen oft, dass Bio-Milch von glücklichen Tieren stammt. Doch was me
 
 Manche Erwachsene nennen kleine Kinder scherzhaft „Dreikäsehoch“. Damit machen die Großen den Kleinen eigentlich ein Kompliment. Denn Käse ist ein wertvolles Lebensmittel: Das enthaltene Kalzium sorgt für stabile Knochen und Zähne, sein Milcheiweiß stärkt die Muskeln. Joghurt wird wie Käse aus Milch gemacht: Wenn die Milchsäurebakterien sie andicken, wird sie leicht säuerlich, wie Naturjoghurt eben. Etwa 4.000 Käsesorten gibt es weltweit. [[lef 45]]
 
-Die Fibel erklärt die Löcher im Käse mit Gas der Milchsäurebakterien. Bei Käse wie Emmentaler bilden aber Propionsäurebakterien das Gas (Kohlenstoffdioxid). [[ohne Beleg]]
+Die Fibel erklärt die Löcher im Käse mit Gas der Milchsäurebakterien. Bei Emmentaler entsteht das Gas aber bei der Propionsäure-Gärung durch Propionsäurebakterien: Sie bauen Milchzucker zu Propionsäure, Essigsäure und Kohlendioxid ab, und das Kohlendioxid führt zu den typischen Löchern. [[sepg 1]]
 
 ### Milch weltweit [[mfj 4]]
 Milch und Milchprodukte gibt es überall, aber verschieden: In einem Dorf in Nigeria gab es zum Frühstück Kakao oder Tee mit Milch aus Milchpulver; die Milch der eigenen Kühe und Ziegen wurde gemischt, dick gelegt und mit dem Löffel gegessen (ähnlich wie Joghurt) – Käse, wie wir ihn kennen, gibt es dort nicht. In einem Dorf in Sri Lanka hat fast jede Familie eine eigene Kuh, oft auch eine Ziege; die Milch wird immer abgekocht. Es gibt Milchbreie mit Obst, Pfannkuchen aus Bananen, Mehl und Milch, in gesüßte Milch getauchte Brotfladen oder herzhaften Milchreis, dazu Tee mit Milch; übrige Milch wird mit Zitronensaft zu „Quark“ dick gelegt. Kinder können hier viel voneinander lernen.
