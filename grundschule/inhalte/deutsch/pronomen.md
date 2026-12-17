@@ -10,7 +10,6 @@ werkzeug: wortarten
 schlagworte: Pronomen, Fürwort, Personalpronomen, Possessivpronomen, ich du er sie es, mein dein sein, Wiederholungen vermeiden, Ersatzprobe
 ---
 ## Sachinfo
-
 ### Personalpronomen [[gsg 50–53]]
 *ich, du, er, sie, es, wir, ihr, sie* stehen für eine Person, die von sich spricht (1. Person), die angesprochen wird (2. Person) oder über die gesprochen wird (3. Person) – jeweils im Singular und Plural. Das Personalpronomen richtet sich in Zahl, Geschlecht und Fall nach dem Wort, das es ersetzt:
 
