@@ -139,7 +139,7 @@
     const sgOp = sg && sgOps().some(x => endetMit(norm(tl.inhalt + " " + op).toLowerCase(), x.v.toLowerCase()));
     const liste = [
       { id: "lern", name: "Aus Sicht der Kinder", ok: !!m && !lehr, tip: lehr ? "Das ist ein Lehrziel (Absicht der Lehrperson), kein Lernziel" : "Lernziele beziehen sich auf die Ebene der Schüler*innen", seite: "166" },
-      { id: "inhalt", name: "Inhalt", ok: inhaltWorte >= 2, tip: "Inhaltskomponente: was gelernt werden soll", seite: "177" },
+      { id: "inhalt", name: "Inhalt", ok: inhaltWorte >= 1, tip: "Inhaltskomponente: was gelernt werden soll", seite: "177" },
     ];
     if (prf.pruef === "faktor") {
       liste.push({ id: "verhalten", name: "Zielverb", ok: verb, tip: "Verb im Infinitiv bzw. Indikativ, das die angestrebte Entwicklung im Wissen, Verstehen, Können, Empfinden, Wollen, Urteilen oder Handeln ausdrückt", seite: "171" });
