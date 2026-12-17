@@ -23,7 +23,7 @@ export function renderSubbar(tab, activeArea){
     // Handy: nur der aktive Unterbereich in einer Zeile, Pfeil klappt die Liste auf
     + (t.areas.length > 1 ? `<button type="button" class="sub-pick" aria-label="Unterbereiche zeigen" aria-expanded="false"><svg aria-hidden="true"><use href="#i-cdown"/></svg></button>` : '') : '';
   const pick = sb.querySelector('.sub-pick');
-  const mobil = () => window.matchMedia('(max-width:700px)').matches;
+  const mobil = () => window.matchMedia('(max-width:560px)').matches;
   const umschalten = () => { const open = sb.classList.toggle('open'); if(pick) pick.setAttribute('aria-expanded', open); };
   if(pick) pick.addEventListener('click', umschalten);
   // Handy: Klick auf die ganze aktive Zeile klappt die Auswahl auf/zu (statt nur auf den Pfeil)

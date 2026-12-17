@@ -9,6 +9,7 @@ import { pageHead, sidebarFor } from './common.js';
 import { renderSet } from '../ex/index.js';
 import { vocabTest } from '../ex/vocabtest.js';
 import { formsTest } from '../ex/formstest.js';
+import { dayDone, streak } from './daily.js';
 
 // ------------------------------------------------------------------ Wortliste
 export function wordListView(main){
@@ -262,6 +263,21 @@ export function statsView(main){
     }).join('');
     grid.append(el(`<section class="card"><div class="ex-head"><h3>${esc(tab.title)}</h3></div>${rows}</section>`));
   });
+  // Tagesmix zählt mit: gelöste Aufgaben (bester Stand je Übung) und geschaffte Tage
+  const prog = store.progressAll(), keys = Object.keys(prog);
+  const geloest = keys.reduce((a, k) => a + (prog[k].best || 0), 0);
+  const mixKeys = keys.filter(k => k.startsWith('tagesmix/'));
+  const mixGeloest = mixKeys.reduce((a, k) => a + (prog[k].best || 0), 0);
+  const tage = [...new Set(mixKeys.map(k => k.split('/')[1]))].filter(dayDone);
+  const seit30 = tage.filter(t => (Date.now() - new Date(t)) / 864e5 < 30).length;
+  const serie = streak();
+  const tr = grid.querySelectorAll('section.card')[[...manifest.tabs].findIndex(t => t.id === 'training')];
+  tr?.querySelector('.ex-head')?.insertAdjacentHTML('afterend', `<a class="stat-row" href="#/training/wiederholen/tagesmix" style="text-decoration:none"><span>Tagesmix</span><span class="stat-bar"><i style="width:${Math.round(seit30 / 30 * 100)}%"></i></span><span class="num">${tage.length} ${tage.length === 1 ? 'Tag' : 'Tage'}</span></a>`);
+  main.append(el(`<div class="stat-tiles">
+    <div class="stat-tile"><b>${geloest}</b><span>Aufgaben richtig gelöst</span><small>davon ${mixGeloest} im Tagesmix</small></div>
+    <div class="stat-tile"><b>${tage.length}</b><span>${tage.length === 1 ? 'Tag' : 'Tage'} Tagesmix geschafft</span><small>${serie ? `Serie: ${serie} ${serie === 1 ? 'Tag' : 'Tage'}` : 'ab 80 % richtig in allen drei Teilen'}</small></div>
+    <div class="stat-tile"><b>${store.words().length}</b><span>Wörter in der Wortliste</span><small>${(n => `${n} ${n === 1 ? 'offener Fehler' : 'offene Fehler'}`)(store.mistakes().length)}</small></div>
+  </div>`));
   const pct = Math.round(store.share(entries) * 100);
   main.append(el(`<section class="card"><div class="stat-row" style="grid-template-columns:1fr 2fr 70px;font-size:18px"><b>Insgesamt</b><span class="stat-bar" style="height:12px"><i style="width:${pct}%"></i></span><span class="num" style="font-size:16px">${pct} %</span></div>
     <p class="instruction" style="margin:6px 0 0">${done} von ${all} Einträgen vollständig erledigt · ${store.words().length} Wörter in der Wortliste</p></section>`), grid);
