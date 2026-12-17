@@ -4,7 +4,7 @@ bereich: natur
 klassen: 1, 2, 3, 4
 kurz: Körperbau der Insekten, das Bienenvolk, Bestäubung und Insektenschutz.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
-bild: sachunterricht/biene.svg
+bild: sachunterricht/bienen/honigbiene-wolfsmilch.webp
 buch: bfp 4–19 | gaf 66–67, 74–77
 schlagworte: Insekten, sechs Beine, Kopf Brust Hinterleib, Honigbiene, Wildbiene, Hummel, Bienenvolk, Königin, Drohne, Arbeiterin, Bestäubung, Honig, Insektensterben, Insektenhotel, Schmetterling, Metamorphose
 ---
@@ -57,7 +57,6 @@ Blattläuse sind wohl die häufigsten und lästigsten Pflanzenschädlinge überh
 - Spinnen werden zu den Insekten gezählt.
 
 ## Bilder
-![Biene an der Blüte](sachunterricht/biene.svg)
 ![Honigbiene (Apis mellifera) saugt mit dem Rüssel Nektar aus einer Lavendelblüte](sachunterricht/bienen/honigbiene-lavendel.webp)
 ![Honigbiene (Apis mellifera) trinkt Nektar an einer Wolfsmilch-Blüte](sachunterricht/bienen/honigbiene-wolfsmilch.webp)
 ![Honigbiene (Apis mellifera) auf einem Stein, den Rüssel nach unten geklappt](sachunterricht/bienen/honigbiene-stein.webp)

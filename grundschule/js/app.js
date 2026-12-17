@@ -341,7 +341,7 @@ async function zeigeThema(fach, id) {
   const bvOben = bvListe.length >= 5;
   const teile = [];
   for (const key of ABSCHNITT_REIHE) {
-    if (key === "bilder" && bvOben) continue;
+    if (key === "bilder" && bvOben) { teile.push({ key, html: '<div class="bv-slot"></div>' }); continue; }
     if (key === "aufgaben") teile.push({ key, html: `<div class="vorschlaege" id="vorschlaege"><div class="vs-raster">${'<div class="vk leer"></div>'.repeat(4)}</div></div>` });
     else if (key === "werkzeug" && t.werkzeuge.length) teile.push({ key, html: `<div id="werkzeuge"></div>` });
     else if (key === "wortschatz" && t.wortschatz.length)
@@ -382,7 +382,7 @@ async function zeigeThema(fach, id) {
     <div class="notiz" id="notiz"><textarea placeholder="Eigene Notizen zu diesem Thema …">${esc(notiz)}</textarea></div>
     <div class="mit-leiste thema-seite ${Z.leisteZu ? "zu" : ""}" id="mitLeiste">
       <nav class="seitenleiste" id="leiste"></nav>
-      <div class="inhalt">${bvOben ? '<div class="bv-slot"></div>' : ""}${teile.map((s, i) => `
+      <div class="inhalt">${teile.map((s, i) => `
         <section class="abschnitt" id="a-${s.key}${s.land ? "-" + s.land : ""}" data-key="${s.key}" data-name="${esc(ABSCHNITT_NAME[s.key] + (s.land ? " " + LAENDER[s.land][1] : ""))}">
           <h2>${ABSCHNITT_NAME[s.key]}${s.land ? `<span class="land">${LAENDER[s.land][1]}</span>` : ""}${s.key === "quellen" ? `<span class="h2-zusatz">APA</span><button class="knopf leise" id="quKopie">${ICON.kopie}<span>Kopieren</span></button>` : ""}</h2>${s.html}</section>`).join("")}
       </div>
