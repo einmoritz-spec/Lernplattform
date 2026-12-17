@@ -10618,5 +10618,281 @@
       "url": "https://www.spektrum.de/lexikon/biologie/ranken/55620"
     },
     "web": true
+  },
+  {
+    "id": "vnkrk16",
+    "kurz": "Vereinte Nationen: Rechte des Kindes 2015",
+    "titel": "Rechte des Kindes: 68. bis 70. Tagung 2015",
+    "autoren": "Lux, S.",
+    "verlag": "Deutsche Gesellschaft für die Vereinten Nationen",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dgvn.de/publications/PDFs/Zeitschrift_VN/VN_2016/Heft_2_2016/07_c_Berichte_Lux_VN_2-16_11-4-2016.pdf",
+    "apa": {
+      "autoren": [
+        "Lux, S."
+      ],
+      "titel": "Rechte des Kindes: 68. bis 70. Tagung 2015",
+      "zusatz": "Vereinte Nationen 64 (2016), Heft 2, S. 82–83",
+      "verlag": "Deutsche Gesellschaft für die Vereinten Nationen",
+      "url": "https://www.dgvn.de/publications/PDFs/Zeitschrift_VN/VN_2016/Heft_2_2016/07_c_Berichte_Lux_VN_2-16_11-4-2016.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "unsom15",
+    "kurz": "UN: Somalia 196. Vertragsstaat der KRK",
+    "titel": "Joint statement on Somalia’s ratification of the Convention on the Rights of the Child – Somalia becomes 196th State Party to the Convention",
+    "autoren": "",
+    "verlag": "Vereinte Nationen, Sonderbeauftragte für Gewalt gegen Kinder",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://violenceagainstchildren.un.org/ru/node/305",
+    "apa": {
+      "org": "United Nations, Office of the Special Representative of the Secretary-General on Violence against Children",
+      "zusatz": "2. Oktober 2015; abgerufen am 17.12.2026",
+      "url": "https://violenceagainstchildren.un.org/ru/node/305"
+    },
+    "web": true
+  },
+  {
+    "id": "krkwl",
+    "kurz": "Übereinkommen über die Rechte des Kindes (Wortlaut)",
+    "titel": "Übereinkommen über die Rechte des Kindes. UN-Kinderrechtskonvention im Wortlaut mit Materialien",
+    "autoren": "",
+    "verlag": "Bundesministerium für Familie, Senioren, Frauen und Jugend",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.soziales.niedersachsen.de/download/64633/Uebereinkommen_ueber_die_Rechte_des_Kindes_-_Wortlaut_der_UN-Kinderrechtsreform.pdf",
+    "apa": {
+      "org": "Bundesministerium für Familie, Senioren, Frauen und Jugend",
+      "zusatz": "amtliche Übersetzung; PDF bereitgestellt vom Niedersächsischen Sozialministerium, abgerufen am 17.12.2026",
+      "url": "https://www.soziales.niedersachsen.de/download/64633/Uebereinkommen_ueber_die_Rechte_des_Kindes_-_Wortlaut_der_UN-Kinderrechtsreform.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "lpbkgg",
+    "kurz": "LpB BW: Kinderrechte im Grundgesetz",
+    "titel": "Kinderrechte im Grundgesetz",
+    "autoren": "",
+    "verlag": "Landeszentrale für politische Bildung Baden-Württemberg",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.lpb-bw.de/kinderrechte-im-gg",
+    "apa": {
+      "org": "Landeszentrale für politische Bildung Baden-Württemberg",
+      "zusatz": "letzte Aktualisierung Oktober 2025; abgerufen am 17.12.2026",
+      "url": "https://www.lpb-bw.de/kinderrechte-im-gg"
+    },
+    "web": true
+  },
+  {
+    "id": "dkhwlv",
+    "kurz": "DKHW: Kinderrechte in der Landesverfassung",
+    "titel": "Kinderrechte in der Landesverfassung. Datengrundlage für den Strukturindikator zum Recht auf Schutz (Kinderrechte-Index 2025)",
+    "autoren": "",
+    "verlag": "Deutsches Kinderhilfswerk",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dkhw.de/filestorage/1_Informieren/1.1_Unsere_Themen/Kinderrechte/Kinderrechte-Index/2025/Indikatoren_Datengrundlage/Schutz/Kinderrechte_in_der_Landesverfassung.pdf",
+    "apa": {
+      "org": "Deutsches Kinderhilfswerk",
+      "zusatz": "Stand Juli 2025",
+      "url": "https://www.dkhw.de/filestorage/1_Informieren/1.1_Unsere_Themen/Kinderrechte/Kinderrechte-Index/2025/Indikatoren_Datengrundlage/Schutz/Kinderrechte_in_der_Landesverfassung.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "nabuwi",
+    "kurz": "NABU: Wie Tiere den Winter überstehen",
+    "titel": "Winterschlaf, Winterruhe, Winterstarre – wie Tiere den Winter überstehen",
+    "autoren": "Bosch, S.",
+    "verlag": "NABU – Naturschutzbund Deutschland",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/natur-und-artenwissen/saeugetiere/wissen-ueber-saeugetiere/wie-tiere-den-winter-ueberstehen",
+    "apa": {
+      "autoren": [
+        "Bosch, S."
+      ],
+      "verlag": "NABU – Naturschutzbund Deutschland",
+      "zusatz": "aus „Naturschutz heute“; abgerufen am 17.12.2026",
+      "url": "https://www.nabu.de/natur-und-artenwissen/saeugetiere/wissen-ueber-saeugetiere/wie-tiere-den-winter-ueberstehen",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "nabueh",
+    "kurz": "NABU: Eichelhäher",
+    "titel": "Eichelhäher – Vogelporträt",
+    "autoren": "",
+    "verlag": "NABU – Naturschutzbund Deutschland",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/eichelhaeher",
+    "apa": {
+      "org": "NABU – Naturschutzbund Deutschland",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/eichelhaeher",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "nabuigel",
+    "kurz": "NABU: Igel im Winter",
+    "titel": "Unterschlupf für Winterschläfer – Naturnahe Gärten sind der beste Igelschutz",
+    "autoren": "",
+    "verlag": "NABU – Naturschutzbund Deutschland",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/umwelt-und-ressourcen/oekologisch-leben/balkon-und-garten/tiere/saeugetiere/00755.html",
+    "apa": {
+      "org": "NABU – Naturschutzbund Deutschland",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.nabu.de/umwelt-und-ressourcen/oekologisch-leben/balkon-und-garten/tiere/saeugetiere/00755.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwsmaul",
+    "kurz": "Deutsche Wildtier Stiftung: Maulwurf",
+    "titel": "Maulwurf – Wildtier-Porträt",
+    "autoren": "",
+    "verlag": "Deutsche Wildtier Stiftung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.deutschewildtierstiftung.de/wildtiere/maulwurf",
+    "apa": {
+      "org": "Deutsche Wildtier Stiftung",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.deutschewildtierstiftung.de/wildtiere/maulwurf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "spetio",
+    "kurz": "Lexikon der Biologie: Etiolement",
+    "titel": "Etiolement",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/etiolement/22746",
+    "apa": {
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "url": "https://www.spektrum.de/lexikon/biologie/etiolement/22746"
+    },
+    "web": true
+  },
+  {
+    "id": "splkp",
+    "kurz": "Lexikon der Biologie: Lichtkompensationspunkt",
+    "titel": "Lichtkompensationspunkt",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/lichtkompensationspunkt/39248",
+    "apa": {
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "url": "https://www.spektrum.de/lexikon/biologie/lichtkompensationspunkt/39248"
+    },
+    "web": true
+  },
+  {
+    "id": "splgo",
+    "kurz": "Lexikon der Biologie: Grundorgane",
+    "titel": "Grundorgane",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/grundorgane/29603",
+    "apa": {
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "url": "https://www.spektrum.de/lexikon/biologie/grundorgane/29603"
+    },
+    "web": true
+  },
+  {
+    "id": "skblu",
+    "kurz": "Kompaktlexikon der Biologie: Blüte",
+    "titel": "Blüte",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "2001",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie-kompakt/bluete/1707",
+    "apa": {
+      "org": "Kompaktlexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "url": "https://www.spektrum.de/lexikon/biologie-kompakt/bluete/1707"
+    },
+    "web": true
   }
 ]

@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Die UN-Kinderrechtskonvention: Rechte auf Schutz, Förderung und Beteiligung.
 lehrplan: lsa-s12-kinderrechte, he-s-gesellschaft, th26-s-22, th15-s-20, pr-sowi-tb1, pr-sowi-tb3
 bild: sachunterricht/kinderrechte.svg
-buch: mkr 2, 4–5, 8–11
+buch: mkr 2, 4–5, 8–11, 14 | vnkrk16 82 | unsom15 1 | krkwl 11 | lpbkgg 1 | dkhwlv 4
 schlagworte: Kinderrechte, UN-Kinderrechtskonvention, Recht auf Bildung, Recht auf Spiel, Schutz vor Gewalt, Beteiligung, Gleichheit, Kinder weltweit, 20. November, UNICEF
 ---
 ## Sachinfo
@@ -23,7 +23,7 @@ Inhaltlich lassen sich die Rechte in drei Gruppen ordnen [[gs-105 4–5]]:
 
 Die Gruppen hängen zusammen: Schutz vor Gewalt gelingt nicht ohne Beteiligung. Kinderrechte müssen nicht verdient werden – Kinder sind von Anfang an Träger:innen eigener Rechte. [[gs-105 5]]
 
-Die Broschüre (2012) nennt noch Somalia und die USA als Staaten ohne Ratifizierung. Somalia und Südsudan haben 2015 ratifiziert; heute haben alle UN-Mitgliedstaaten außer den **USA** die Konvention ratifiziert (196 Vertragsstaaten). [[ohne Beleg]]
+Die Broschüre (2012) nennt noch Somalia und die USA als Staaten ohne Ratifizierung. Südsudan ist der Konvention im Januar 2015 beigetreten, Somalia im Oktober 2015; seitdem sind die **USA** der einzige Staat, der sie nicht ratifiziert hat. [[vnkrk16 82]] Somalia wurde damit der 196. Vertragsstaat. [[unsom15 1]]
 
 In der Grundschule sind die Kinderrechte als ausdrückliches Unterrichtsthema dem **Sachunterricht** zugeordnet; sie passen aber auch zu Deutsch, Religion, Ethik und Kunst. Wirklich wirksam werden sie erst, wenn sie selbstverständlicher Teil des Alltags sind und Kinder von klein auf in eine kindergerechte, demokratische Lebensform hineinwachsen. [[mkr 4]]
 
@@ -39,25 +39,20 @@ In der Grundschule sind die Kinderrechte als ausdrückliches Unterrichtsthema de
 - **R9** Kinder haben das Recht, im Krieg und auf der Flucht besonders geschützt zu werden.
 - **R10** Kinder mit Behinderung haben das Recht auf besondere Fürsorge und Förderung, damit sie aktiv am Leben teilnehmen können.
 
-Dazu kommt das Recht auf einen **Namen und eine Staatsangehörigkeit**. [[ohne Beleg]]
+Dazu kommt Artikel 7: Das Kind ist nach der Geburt in ein Register einzutragen und hat das Recht auf einen **Namen** von Geburt an und das Recht, eine **Staatsangehörigkeit** zu erwerben. [[krkwl 11]]
 
 ### Gedenktage
-Der **20. November** ist der Internationale Tag der Kinderrechte; in Deutschland wird der Weltkindertag meist am **20. September** gefeiert. [[ohne Beleg]]
+Anlässe sind der Internationale Tag des Kindes (**1. Juni**), der Weltkindertag (**20. September**) und der Tag der Kinderrechte (**20. November**). [[gs-105 9]]
 
 ### Rechte und Wirklichkeit
-Nicht überall werden Kinderrechte eingehalten: **Kinderarbeit**, **Krieg**, **Armut**, **fehlende Schulen**. Auch in Deutschland gibt es **Kinderarmut**, Gewalt und Mobbing. Kinder vergleichen Lebensbedingungen, überlegen, was sie selbst tun können, und lernen, wo sie **Hilfe** bekommen (Nummer gegen Kummer, Jugendamt). [[ohne Beleg]]
-
-### Rechte und Pflichten
-Kinder haben auch **Pflichten** (Rücksicht, Regeln, Schulpflicht). Rechte bedeuten nicht, alles tun zu dürfen: Die **Rechte anderer** sind zu achten. [[ohne Beleg]]
+Auch in Deutschland ist das Thema **Kinderarbeit** eng mit **Kinderarmut** verbunden. [[gs-105 34]] Kinder und Jugendliche haben das Recht, sich in allen Angelegenheiten der Erziehung und Entwicklung an das **Jugendamt** zu wenden (SGB VIII). [[gs-94 22]]
 
 ### Kinderrechte in Deutschland
-Kinderrechte stehen bisher nicht ausdrücklich im **Grundgesetz** (Stand 2026); ob und wie sie aufgenommen werden, wird seit Jahren politisch diskutiert. In den Landesverfassungen sind Kinderrechte verankert. Wichtig ist die **Beteiligung von Kindern** in Schule und Gemeinde (Klassenrat, Kinderparlament). [[ohne Beleg]]
+Kinderrechte stehen bisher nicht ausdrücklich im **Grundgesetz**. Ein Entwurf der Großen Koalition (2021) scheiterte, weil sich die Fraktionen nicht auf eine Formulierung mit Zweidrittelmehrheit einigen konnten; die Ampelkoalition legte keinen Vorschlag mehr vor. [[gs-105 12]] Im Koalitionsvertrag der Regierung aus Union und SPD (2025) taucht das Vorhaben nicht mehr auf. [[lpbkgg 1]] Die Landesverfassungen nennen Kinderrechte; Hamburg ist ein Sonderfall, weil seine Verfassung außer der Präambel keine Grundrechte enthält. [[dkhwlv 4]]
 
 > Rechte gelten für alle Kinder – auch für die anderen in der Klasse.
 
 ## Typische Fehler
-- Kinderrechte werden mit „Ich darf alles“ verwechselt. [[ohne Beleg]]
-- Rechte werden als selbstverständlich angesehen. [[ohne Beleg]]
 ## Bilder
 ![Kinderrechte](sachunterricht/kinderrechte.svg)
 
@@ -86,21 +81,12 @@ Kinderrechte stehen bisher nicht ausdrücklich im **Grundgesetz** (Stand 2026); 
 - **Zugänge zu Informationen – mein Recht!** (Kl. 4): Recht auf Information: Kinder erschließen und analysieren Informationen, lernen Kriterien für kindergerechte Informationen kennen und bereiten Informationen eigener Wahl für einen Podcast auf. [[gs-105 25–33]]
 
 ### Weitere Ideen
-- **Kinderrechte-Ausstellung** zum 20. November. [[ohne Beleg]]
-- **Kinderrechte-Memory** mit Bildkarten. [[ohne Beleg]]
-- **Klassenrat** als gelebte Beteiligung. [[ohne Beleg]]
-- **Plakat „Meine Rechte“.** [[ohne Beleg]]
-- **Kinderrechte-Rap oder -Lied.** [[ohne Beleg]]
-- **Kinder der Welt:** Wie leben Kinder in anderen Ländern? [[ohne Beleg]]
-- **Spendenlauf oder Aktion mit Hilfsorganisationen (UNICEF, Plan, Save the Children).** [[ohne Beleg]]
-- **Kinderrechte-Spaziergang durch die Schule.** [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Kinderrechte-Memory.** [[ohne Beleg]]
-- **Ich habe das Recht auf ...:** Satzspiel. [[ohne Beleg]]
-- **Rollenspiele.** [[ohne Beleg]]
-- **Quiz.** [[ohne Beleg]]
-- **Welt-Karten-Spiel.** [[ohne Beleg]]
+- **Ausstellung** am Ende der Einheit: Plakate, Zeichnungen, kurze Texte, Podcasts und Erklärfilme für andere Klassen oder die Schulöffentlichkeit. [[gs-105 9]]
+- **Übersichtsposter:** Rechte entdecken und markieren, welche man (noch nicht) kennt; passende Fotos zuordnen. [[gs-105 9]]
+- **Kinderrechte-Song:** z. B. „Ich darf das!“ (Deutsches Kinderhilfswerk/Honigkuchenpferd) als Gesprächs-, Schreib- und Zeichenanlass. [[gs-105 9]]
+- **Maskottchen auf Weltreise:** Mit einer Partnerklasse Bild- und Tondokumente tauschen und erfahren, wie Kinder in anderen Ländern leben. [[mkr 14]]
+- **Kinder helfen Kindern:** Klassenmarkt oder Spendenaktion, z. B. zum Weltkindertag. [[gs-105 9]]
+- **Kinderrechte vor Ort:** untersuchen, wie Kinderrechte in der eigenen Schule oder im Wohnort umgesetzt werden (Zeit zum Spielen? Mitbestimmung?), mit Fotos oder einer Landkarte der Kinderrechte. [[gs-105 9]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten, vereinfachte Texte.

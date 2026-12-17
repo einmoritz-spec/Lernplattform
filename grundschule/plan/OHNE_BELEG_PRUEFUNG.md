@@ -127,6 +127,12 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | schulgarten | gaertnern-ohne-garten.md | 2 | 0 | 1 | 1 |
 | schulgarten | garten-sinne.md | 2 | 0 | 1 | 1 |
 | schulgarten | kletterpflanzen.md | 4 | 0 | 2 | 2 |
+| sachunterricht | kinderrechte.md | 21 | 0 | 11 | 10 |
+| sachunterricht | tiere-winter.md (Sachinfo) | 7 | 0 | 5 | 2 |
+| sachunterricht | tiere-winter.md | 16 | 0 | 0 | 16 |
+| sachunterricht | fotosynthese.md | 3 | 0 | 3 | 0 |
+| sachunterricht | pflanzen-wachstum.md (Sachinfo/Versuche) | 9 | 0 | 2 | 7 |
+| sachunterricht | pflanzen-wachstum.md | 9 | 0 | 0 | 9 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -150,6 +156,19 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | nabrw | NABU (2026): Der Regenwurm im Porträt | boden-kompost |
 | risu | KMK (2023): Richtlinie zur Sicherheit im Unterricht (RiSU) | faerbe-faser-oelpflanzen |
 | splbr | Lexikon der Biologie (Spektrum, 1999): Ranken | kletterpflanzen |
+| vnkrk16 | Lux (2016), Vereinte Nationen 2/2016: Rechte des Kindes, Tagungen 2015 | kinderrechte |
+| unsom15 | UN SRSG Violence against Children (2015): Somalia 196. Vertragsstaat | kinderrechte |
+| krkwl | BMFSFJ: UN-Kinderrechtskonvention im Wortlaut (Art. 7) | kinderrechte |
+| lpbkgg | LpB Baden-Württemberg (2025): Kinderrechte im Grundgesetz | kinderrechte |
+| dkhwlv | Deutsches Kinderhilfswerk (2025): Kinderrechte in der Landesverfassung | kinderrechte |
+| nabuwi | NABU (Bosch): Wie Tiere den Winter überstehen | tiere-winter |
+| nabueh | NABU: Vogelporträt Eichelhäher | tiere-winter |
+| nabuigel | NABU: Unterschlupf für Winterschläfer (Igel) | tiere-winter |
+| dwsmaul | Deutsche Wildtier Stiftung: Maulwurf | tiere-winter |
+| spetio | Lexikon der Biologie (Spektrum): Etiolement | fotosynthese |
+| splkp | Lexikon der Biologie (Spektrum): Lichtkompensationspunkt | fotosynthese |
+| splgo | Lexikon der Biologie (Spektrum): Grundorgane | pflanzen-wachstum |
+| skblu | Kompaktlexikon der Biologie (Spektrum): Blüte | pflanzen-wachstum |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -166,6 +185,10 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - schulgarten/gaertnern-ohne-garten.md: Sicherheit: „Holz und Werkzeug gehören nicht in Kinderhände“ pauschal falsch – Grundschulkinder arbeiten im Werkunterricht mit Holz und Handwerkzeug; die RiSU beschränkt Elektrosägen und Akkubohrschrauber.
 - schulgarten/kletterpflanzen.md: „Gurke, Kürbis, Flaschenkürbis, Luffa … klettern mit Sprossranken“ – Kürbisgewächse haben nach dem Lexikon der Biologie Blattranken; Sprossranken hat die Weinrebe, die Passionsblume Seitensprossranken (lkb 108).
 - schulgarten/kletterpflanzen.md: Sicherheit: „Bohr-, Säge- und Hammerarbeiten … führen Erwachsene aus“ pauschal – nach RiSU sind Elektrosägen (außer Stich-/Dekupiersäge) für Schüler ausgeschlossen, Akkubohrschrauber erst ab Kl. 5/6 unter Aufsicht.
+- sachunterricht/kinderrechte.md: „In den Landesverfassungen sind Kinderrechte verankert“ pauschal – Hamburg nennt sie nur in der Präambel, seine Verfassung enthält keine Grundrechte (DKHW 2025). „Recht auf eine Staatsangehörigkeit“ → nach Art. 7 das Recht, eine Staatsangehörigkeit zu erwerben.
+- sachunterricht/tiere-winter.md (Sachinfo): „Bei der Winterruhe sinkt die Körpertemperatur nur wenig“ – nach NABU Winterruhe ohne Absenkung der Körpertemperatur.
+- sachunterricht/fotosynthese.md: „Bei Licht stellen Pflanzen viel mehr Sauerstoff her, als sie verbrauchen“ – gilt erst oberhalb des Lichtkompensationspunkts; bei schwachem Licht gleichen sich Fotosynthese und Atmung aus.
+- sachunterricht/pflanzen-wachstum.md (Sachinfo/Versuche): Keimversuch mit Kresse: „Kresse keimt nur mit Wasser und Wärme“ (Schale im Kühlschrank) – ohne Beleg und so nicht haltbar; Versuch gestrichen.
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -968,3 +991,71 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Differenzierung (ersetzt): **Sicherheit:** Bohr-, Säge- und Hammerarbeiten beim Rosenbogen und beim Rankgerüst führen Erwachsene aus.
 - Spiele und Methoden: - **Wer klettert wie?** Fotos der Kletterorgane den Pflanzen zuordnen.
 - Spiele und Methoden: - **Wettbewerb:** Welche Bohne ist nach vier Wochen am höchsten?
+### sachunterricht/kinderrechte.md
+
+- Sachinfo „Rechte und Wirklichkeit“ (ersetzt): Nicht überall werden Kinderrechte eingehalten: **Kinderarbeit**, **Krieg**, **Armut**, **fehlende Schulen**. Auch in Deutschland gibt es **Kinderarmut**, Gewalt und Mobbing. Kinder vergleichen Lebensbedingungen, überlegen, was sie selbst tun können, und lernen, wo sie **Hilfe** bekommen (Nummer gegen Kummer, Jugendamt).
+- Sachinfo „Rechte und Pflichten“: Kinder haben auch **Pflichten** (Rücksicht, Regeln, Schulpflicht). Rechte bedeuten nicht, alles tun zu dürfen: Die **Rechte anderer** sind zu achten.
+- Sachinfo „Kinderrechte in Deutschland“ (ersetzt): Kinderrechte stehen bisher nicht ausdrücklich im **Grundgesetz** (Stand 2026); ob und wie sie aufgenommen werden, wird seit Jahren politisch diskutiert. In den Landesverfassungen sind Kinderrechte verankert. Wichtig ist die **Beteiligung von Kindern** in Schule und Gemeinde (Klassenrat, Kinderparlament).
+- Typische Fehler: Kinderrechte werden mit „Ich darf alles“ verwechselt.
+- Typische Fehler: Rechte werden als selbstverständlich angesehen.
+- Weitere Ideen (ersetzt): **Kinderrechte-Ausstellung** zum 20. November. / **Plakat „Meine Rechte“.** / **Kinderrechte-Rap oder -Lied.** / **Kinder der Welt:** Wie leben Kinder in anderen Ländern? / **Spendenlauf oder Aktion mit Hilfsorganisationen (UNICEF, Plan, Save the Children).** / **Kinderrechte-Spaziergang durch die Schule.**
+- Weitere Ideen: **Kinderrechte-Memory** mit Bildkarten.
+- Weitere Ideen: **Klassenrat** als gelebte Beteiligung (steht schon bei „Wir haben die Wahl“).
+- Spiele und Methoden: **Kinderrechte-Memory.** / **Ich habe das Recht auf ...:** Satzspiel. / **Rollenspiele.** / **Quiz.** / **Welt-Karten-Spiel.**
+
+### sachunterricht/tiere-winter.md (Sachinfo)
+
+- Sachinfo „Fünf Überwinterungsstrategien“, Hinweis (ersetzt): Der Maulwurf hält aber weder Winterschlaf noch Winterruhe: Er bleibt aktiv und gräbt seine Gänge tiefer unter die Frostgrenze. Fische sind im Winter nur träger; sie werden deshalb hier nicht aufgeführt.
+- Sachinfo „Weitere Hinweise“ (ersetzt): Weckt man einen Winterschläfer, verbraucht er viel Energie – das kann lebensgefährlich sein. / Bei der **Winterruhe** sinkt die Körpertemperatur nur wenig. Zur Winterruhe zählt auch der Braunbär.
+- Sachinfo „Anpassung der Körper“: Fettpolster, Verhalten (zusammen kuscheln), Farbwechsel (Schneehase, Hermelin). Auch Pflanzen reagieren: Blätter fallen, Zwiebeln speichern.
+- Sachinfo „Menschen helfen – aber richtig“ (ersetzt): Vögel füttern (nur im Winter, sauberes Futter), Laub- und Reisighaufen im Garten lassen, **Igelhaus** bauen. **Wildtiere nicht stören**: Schlafende Igel nicht in die Wohnung holen (nur kranke, untergewichtige oder verletzte).
+- Sachinfo „Falsche Vorstellungen“ (doppelt): Nicht alle Tiere halten Winterschlaf; „Winterruhe“ ist etwas anderes. Und nicht jeder Vogel fliegt weg (viele bleiben).
+
+### sachunterricht/tiere-winter.md
+
+- Typische Fehler: - Winterruhe und Winterschlaf werden verwechselt.
+- Versuche / Fett hält warm: Eine Hand in einen Gefrierbeutel mit Speiseöl- oder Fettschicht („Fetthandschuh“) stecken, die andere Hand in einen leeren Beutel. Beide in Eiswasser tauchen. Welche Hand friert schneller?
+- Versuche / Fell und Federn als Wärmeschutz: Zwei Gläser mit warmem Wasser: Eines in Wolle oder Federn wickeln, das andere nicht. Nach 20 Minuten die Temperatur messen. Kinder erkennen: Luft zwischen Fasern isoliert.
+- Versuche / Spuren im Schnee: Spuren von Katze, Hund, Hase, Reh und Vogel erkunden und im Gips abformen (Hinweis auf Naturschutz: Wildspuren nur fotografieren).
+- Unterrichtsideen / Weitere Ideen: - **Spurensuche im Schnee:** Spuren lesen und zeichnen.
+- Unterrichtsideen / Weitere Ideen: - **Futterstelle für Vögel beobachten:** Beobachtungsbogen, Strichliste.
+- Unterrichtsideen / Weitere Ideen: - **Igelhaus im Schulgarten bauen:** Laub, Reisig und Holz.
+- Unterrichtsideen / Weitere Ideen: - **Wintertier-Steckbriefe:** Wie überwintert es?
+- Unterrichtsideen / Weitere Ideen: - **Tierfiguren-Rollenspiel:** Verschiedene Überwinterungsstrategien spielen.
+- Unterrichtsideen / Weitere Ideen: - **Mein Winterquartier:** Kinder erfinden ein Winterquartier für ein Tier.
+- Unterrichtsideen / Weitere Ideen: - **Futterglocken basteln:** Meisenknödel selbst gießen (ohne Netz).
+- Unterrichtsideen / Weitere Ideen: - **Wintertagebuch:** Beobachtungen im Winter festhalten.
+- Spiele und Methoden: - **Überwinterungs-Memory:** Tier und Strategie.
+- Spiele und Methoden: - **Winterschlaf-Spiel:** Kinder „schlafen“ ein und wachen auf.
+- Spiele und Methoden: - **Wer bin ich?** Winterstrategien raten.
+- Spiele und Methoden: - **Quiz:** Winterschlaf – Winterruhe – Winterstarre.
+
+### sachunterricht/fotosynthese.md
+
+- Sachinfo „Warum Fotosynthese für alle wichtig ist“ (ersetzt): Jede **Nahrungskette** beginnt mit Pflanzen (Erzeugern). Auch wer Fleisch isst, lebt letztlich von der Fotosynthese.
+- Sachinfo „Pflanzen atmen auch“ (ersetzt): Pflanzen **atmen** Tag und Nacht wie Tiere: Sie verbrauchen Sauerstoff und geben Kohlenstoffdioxid ab. Bei Licht stellen sie durch Fotosynthese aber **viel mehr Sauerstoff her**, als sie selbst verbrauchen.
+- Sachinfo „Ohne Licht keine Fotosynthese“ (ersetzt): Im Dunkeln bilden Keimlinge kein Blattgrün: Sie werden **gelb, lang und dünn** und wachsen dem Licht entgegen. Wenn ihr Vorrat im Samen aufgebraucht ist, sterben sie ohne Licht ab.
+
+### sachunterricht/pflanzen-wachstum.md (Sachinfo/Versuche)
+
+- Sachinfo „Was Pflanzen zum Wachsen brauchen“ (ersetzt): Pflanzen brauchen **Licht, Wasser, Luft (Kohlenstoffdioxid), Wärme und Nährstoffe** (im Boden). Mit Hilfe von Licht bilden sie in den grünen Blättern Zucker (Fotosynthese) und geben dabei Sauerstoff ab.
+- Sachinfo „Versuche gut planen“: Im Keimversuch wird immer nur **eine Bedingung verändert** (z. B. mit/ohne Wasser), alles andere bleibt gleich. So lernen Kinder naturwissenschaftliches Arbeiten: Vermutung – Versuch – Beobachtung – Ergebnis.
+- Sachinfo „Aufbau einer Pflanze“ (ersetzt): Eine Blütenpflanze besteht aus **Wurzel, Sprossachse (Stängel), Blättern und Blüte**:
+- Sachinfo „Verschiedene Keimlinge“: Die **Bohne** (Zweikeimblättrige) keimt mit einer Wurzel, dann zeigt sich ein gebogener Spross. Der **Mais** oder **Weizen** (Einkeimblättrige) bildet ein einzelnes Keimblatt. In der Grundschule genügt: Alle Samen enthalten einen **kleinen Pflanzenkeim** und einen **Vorrat**.
+- Sachinfo „Wachstum beobachten“: Wachstum lässt sich **messen** (cm pro Woche), **zeichnen** und **fotografieren**. Das **Wachstumstagebuch** verbindet Sachunterricht, Mathematik und Deutsch. Wichtig: **Fehlschläge** (Samen faulen, Pflanzen vertrocknen) sind Lerngelegenheiten.
+- Versuch „Keimversuch mit Kresse“: **Material:** 4 Schalen, Watte, Kressesamen, Wasser / 1. Schale 1: Watte nass, warm, hell / 2. Schale 2: Watte trocken / 3. Schale 3: Watte nass, im Kühlschrank / 4. Schale 4: Watte nass, im dunklen Schrank / **Ergebnis:** Kresse keimt nur mit Wasser und Wärme; im Dunkeln keimt sie, wird aber gelb und lang.
+- Versuch „Bohnenglas“: Eine eingeweichte Bohne zwischen Glaswand und nasses Küchenpapier stecken. So sieht man Wurzel und Spross wachsen.
+- Versuch „Licht und Dunkel“: Gleiche Bohnenkeimlinge: einer im Hellen, einer im Dunkeln, einer im Schrank mit Licht von der Seite. Täglich beobachten und zeichnen. Ergebnis: Ohne Licht werden Pflanzen lang, dünn und blass; sie wachsen zum Licht hin.
+- Versuch „Wasser und Wurzel“: Im Bohnenglas sieht man: Die Wurzel wächst zuerst und immer nach unten (Schwerkraft). Glas drehen und beobachten: Die Wurzel biegt sich wieder nach unten.
+
+### sachunterricht/pflanzen-wachstum.md
+
+- Unterrichtsideen / Weitere Ideen: - **Klassengarten auf der Fensterbank mit Wachstumskalender:** Bohnen, Kresse, Radieschen, Sonnenblumen.
+- Unterrichtsideen / Weitere Ideen: - **Samensammlung aus Obst und Gemüse:** Kerne von Apfel, Kürbis, Tomate, Paprika sammeln, vergleichen und aussäen.
+- Unterrichtsideen / Weitere Ideen: - **Schulgarten:** eigene Beete anlegen (in Thüringen eigenes Fach).
+- Unterrichtsideen / Weitere Ideen: - **Wachstumstagebuch:** Messen, zeichnen, fotografieren.
+- Unterrichtsideen / Weitere Ideen: - **Zeitraffer-Film:** Mit Tablet jeden Tag ein Foto und daraus einen Film machen.
+- Unterrichtsideen / Weitere Ideen: - **Pflanzen-Steckbrief:** Wurzel, Stängel, Blatt, Blüte, Frucht.
+- Unterrichtsideen / Weitere Ideen: - **Kresse-Igel:** Kressesamen auf nassen Wattebausch (Eierschale) keimen lassen.
+- Unterrichtsideen / Weitere Ideen: - **Pflanzen als Mitbewohner:** Pflege der Klassenzimmerpflanzen übernehmen.
+- Unterrichtsideen / Weitere Ideen: - **Pflanzenwerkstatt:** Stecklinge ziehen (Usambaraveilchen, Zimmerlinde, Grünlilie).

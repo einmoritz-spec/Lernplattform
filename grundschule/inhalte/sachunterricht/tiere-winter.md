@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Winterschlaf, Winterruhe, Winterstarre und Winteraktivität – wie Tiere den Winter überstehen.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-4, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb1
 bild: sachunterricht/igel.svg
-buch: hdw 2–21 | wrb 210–211, 217–220, 243, 260, 264–267, 276–279, 283, 286, 289 | gaf 51, 69–70
+buch: hdw 2–21 | wrb 210–211, 217–220, 243, 260, 264–267, 276–279, 283, 286, 289 | gaf 51, 69–70 | dwsmaul 1 | nabuwi 1 | nabueh 1 | nabuigel 1
 schlagworte: Winterschlaf, Winterruhe, Winterstarre, winteraktiv, Igel, Siebenschläfer, Haselmaus, Fledermaus, Eichhörnchen, Kobel, Dachs, Fuchs, Feldhase, Weinbergschnecke, Frosch, Eidechse, Zugvögel, Fell, Vorrat
 ---
 ## Sachinfo
@@ -24,7 +24,7 @@ In der kalten Jahreszeit verändern viele Tiere nicht nur ihr Aussehen, sondern 
 4. **Winterstarre:** Die Körpertemperatur **wechselwarmer** Tiere passt sich an die Außentemperatur an. Wird es kalt, fallen sie in eine Winterstarre, die man leicht mit einem toten Tier verwechseln könnte. Atmung, Herzschlag, Stoffwechsel und Energieverbrauch sind ganz stark heruntergefahren. Sie verbringen den Winter regungslos im Schutz vor Frost in Baumstämmen, Erdlöchern, Spalten oder wie der Frosch im Schlamm. Manche haben eine Art Frostschutzmittel im Blut. – *Frösche, Kröten, Eidechsen, Insekten* [[hdw 9]]
 5. **Zugvögel:** Wenn zum Winter hin die Nahrung knapp wird, starten sie in den Süden und überwintern in wärmeren Gebieten wie Südeuropa oder Afrika. Manche Arten starten schon im August, andere erst im Oktober oder noch später; zwischen März und Mai kommen sie zurück in ihre Brutgebiete. – *Storch, Schwalbe, Kuckuck, Star, Kranich, Nachtigall, Feldlerche* [[hdw 10]]
 
-Hinweis: Die Quelle zählt auch den **Maulwurf** zur Winterruhe und **Fische** zur Winterstarre. Der Maulwurf hält aber weder Winterschlaf noch Winterruhe: Er bleibt aktiv und gräbt seine Gänge tiefer unter die Frostgrenze. Fische sind im Winter nur träger; sie werden deshalb hier nicht aufgeführt. [[ohne Beleg]]
+Hinweis: Die Quelle zählt auch den **Maulwurf** zur Winterruhe und **Fische** zur Winterstarre; beide sind hier nicht aufgeführt. Der Maulwurf sammelt als Vorbereitung auf den Winter Nahrung in Vorratskammern – Regenwürmer, die er durch einen Biss lähmt – und gräbt seine Gänge bei Frost noch tiefer. [[dwsmaul 1]]
 
 ### Überwinterungsstrategien am Waldrand [[wrb 267]]
 Der erste Schnee fällt – es ist Winter. Viele Waldtiere schlafen oder ruhen sich aus. Sie halten Winterruhe, Winterschlaf oder sind in Winterstarre. Die winteraktiven Tiere, wie Reh und Fuchs, haben ein dichtes Winterfell bekommen. So schützen sie sich vor der eisigen Kälte. [[wrb 243]]
@@ -48,21 +48,15 @@ Die Vögel, die im Winter hierbleiben, sind an Schnee und Kälte angepasst. Aufg
 - **Fuchs (winteraktiv):** Der Fuchs ist auch im kalten Winter aktiv. Sein dichtes wärmendes Winterfell hilft ihm, den tiefen Temperaturen standzuhalten. Tagsüber hält er sich oft im Schutz der Hecken am Waldrand auf. In der Abenddämmerung geht er auf Nahrungssuche. Füchse können sogar die Geräusche hören, die Mäuse unter dem Schnee oder im Gras machen. Hört der Fuchs eine Maus, schleicht er sich ganz leise heran. Dann macht der Fuchs etwas ganz Besonderes: Er springt hoch in die Luft und landet mit seinen Vorderpfoten genau dort, wo die Maus ist. Man nennt dies den Mäusesprung. [[wrb 286, 289]]
 
 ### Weitere Hinweise
-- Weckt man einen Winterschläfer, verbraucht er viel Energie – das kann lebensgefährlich sein. [[ohne Beleg]]
-- Bei der **Winterruhe** sinkt die Körpertemperatur nur wenig. Zur Winterruhe zählt auch der Braunbär. [[ohne Beleg]]
-- Vorräte legen außer dem Eichhörnchen auch Eichelhäher und Hamster an. [[ohne Beleg]]
+- Störungen können Winterschläfer zu einem ungeplanten, energiezehrenden Aufwachen bringen. Für Igel hat man errechnet, dass ein Tag Leben bei Normaltemperatur zehn Tagen Winterschlaf entspricht. [[nabuwi 1]]
+- Echte Winterschläfer (Fledermäuse, Siebenschläfer, Hamster, Murmeltiere) senken ihre Körpertemperatur drastisch ab. **Winterruhe** ohne Absenkung der Körpertemperatur halten Dachs, Eichhörnchen, Waschbär und Braunbär. [[nabuwi 1]]
+- Vorräte legen außer dem Eichhörnchen auch der **Eichelhäher** [[nabueh 1]] und der **Feldhamster** an; dessen Winterschlaf wird von kurzen Fressphasen unterbrochen. [[nabuwi 1]]
 
 ### Rücksicht auf Tiere im Winter [[hdw 13]]
 Tiere müssen im Winter mit ihrer Energie haushalten. Deshalb ist es besonders wichtig, sie **nicht zu stören**. Werden Wildtiere aufgescheucht, fliehen sie wie im Sommer – das ist eine Höchstleistung, schwächt die Tiere, macht sie anfälliger für Krankheiten, und sie müssen mehr Nahrung suchen. Deshalb bei Spaziergängen auf den Wegen bleiben, besonders mit Hund; auch Wintersportler bleiben auf Pisten und Wegen. Rücksicht gilt auch für rastende Vögel.
 
-### Anpassung der Körper
-Fettpolster, Verhalten (zusammen kuscheln), Farbwechsel (Schneehase, Hermelin). Auch Pflanzen reagieren: Blätter fallen, Zwiebeln speichern. [[ohne Beleg]]
-
 ### Menschen helfen – aber richtig
-Vögel füttern (nur im Winter, sauberes Futter), Laub- und Reisighaufen im Garten lassen, **Igelhaus** bauen. **Wildtiere nicht stören**: Schlafende Igel nicht in die Wohnung holen (nur kranke, untergewichtige oder verletzte). [[ohne Beleg]]
-
-### Falsche Vorstellungen
-Nicht alle Tiere halten Winterschlaf; „Winterruhe“ ist etwas anderes. Und nicht jeder Vogel fliegt weg (viele bleiben). [[ohne Beleg]]
+Igel sollten nicht aus falsch verstandener Fürsorge aufgenommen werden. Nur ein auffallend unterernährter oder kranker Igel wird versorgt oder einer Igelstation übergeben. [[nabuigel 1]]
 
 ### Winterhilfe im Garten
 - **Laubhaufen:** Einfachstes und kostengünstigstes Winterquartier für Igel und Co. Ein **Reisighaufen** ist perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel. [[gaf 70]]
@@ -74,7 +68,6 @@ Nicht alle Tiere halten Winterschlaf; „Winterruhe“ ist etwas anderes. Und ni
 
 ## Typische Fehler
 - Eichhörnchen halten keinen Winterschlaf (sondern Winterruhe). [[wrb 276]]
-- Winterruhe und Winterschlaf werden verwechselt. [[ohne Beleg]]
 ## Bilder
 ![Igel im Laub](sachunterricht/igel.svg)
 
@@ -95,15 +88,6 @@ Nicht alle Tiere halten Winterschlaf; „Winterruhe“ ist etwas anderes. Und ni
 3. Die Mädchen und Jungen haben die Aufgabe, das Döschen so gut im Laubhaufen zu verstecken, dass es bis zum Ende der Veranstaltung möglichst wenig Temperatur verliert.
 4. Zum Schluss der Veranstaltung wird die Temperatur erneut gemessen. Welche Gruppe hat ihren »Igel« am besten vor der Winterkälte geschützt?
 
-### Fett hält warm
-Eine Hand in einen Gefrierbeutel mit Speiseöl- oder Fettschicht („Fetthandschuh“) stecken, die andere Hand in einen leeren Beutel. Beide in Eiswasser tauchen. Welche Hand friert schneller? [[ohne Beleg]]
-
-### Fell und Federn als Wärmeschutz
-Zwei Gläser mit warmem Wasser: Eines in Wolle oder Federn wickeln, das andere nicht. Nach 20 Minuten die Temperatur messen. Kinder erkennen: Luft zwischen Fasern isoliert. [[ohne Beleg]]
-
-### Spuren im Schnee
-Spuren von Katze, Hund, Hase, Reh und Vogel erkunden und im Gips abformen (Hinweis auf Naturschutz: Wildspuren nur fotografieren). [[ohne Beleg]]
-
 ## Unterrichtsideen
 ### Aus dem Waldrandbuch [[wrb 210, 217, 219, 264, 267]]
 - **Kalter Winter (Einstieg):** Die Gruppenleitung regt mit Fragestellungen zum Gruppengespräch an: »Wann ist für euch Winter? Bereitet ihr euch auf den Winter vor? Wie zieht ihr euch im Winter an? Was macht ihr, wenn euch kalt ist?« Alle wärmen sich auf. Dazu reiben die Mädchen und Jungen die Hände aneinander und laufen auf der Stelle – schon wird es wärmer. [[wrb 265]]
@@ -113,24 +97,10 @@ Spuren von Katze, Hund, Hase, Reh und Vogel erkunden und im Gips abformen (Hinwe
 - **Spurensuche unterm Haselstrauch:** Nüsse mit Fraßspuren suchen. Haselmäuse knabbern ein fast rundes Loch in die Nuss, um an den schmackhaften Kern zu gelangen. Parallel zum Rand angeordnet sind Zahnspuren erkennbar. Eichhörnchen hinterlassen in zwei Hälften aufgespaltene Nussschalen. [[wrb 211]]
 - **Ein kuscheliges Zuhause für das Eichhörnchen:** In Kleingruppen (je 5 Personen) aus Naturmaterial einen Kobel bauen und vorstellen. [[wrb 218]]
 
-### Weitere Ideen
-- **Spurensuche im Schnee:** Spuren lesen und zeichnen. [[ohne Beleg]]
-- **Futterstelle für Vögel beobachten:** Beobachtungsbogen, Strichliste. [[ohne Beleg]]
-- **Igelhaus im Schulgarten bauen:** Laub, Reisig und Holz. [[ohne Beleg]]
-- **Wintertier-Steckbriefe:** Wie überwintert es? [[ohne Beleg]]
-- **Tierfiguren-Rollenspiel:** Verschiedene Überwinterungsstrategien spielen. [[ohne Beleg]]
-- **Mein Winterquartier:** Kinder erfinden ein Winterquartier für ein Tier. [[ohne Beleg]]
-- **Futterglocken basteln:** Meisenknödel selbst gießen (ohne Netz). [[ohne Beleg]]
-- **Wintertagebuch:** Beobachtungen im Winter festhalten. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Laufspiel zu den Überwinterungsstrategien:** Bewegungen üben: Winterschlaf – in die Hocke gehen und sich zusammenkauern; Winterstarre – erstarrt stehen bleiben; Winteraktiv – auf der Stelle laufen; Winterruhe – mit beiden Händen Grabbewegungen nachstellen. Die Gruppenleitung gibt mit einer Rassel den Laufrhythmus vor. Stoppt das Rasselgeräusch, nennt sie eine Tierart (Waldeidechse, Weinbergschnecke, Fuchs, Blaumeise, Feldhase, Igel, Haselmaus, Eichhörnchen), und die Kinder stellen das Winterverhalten nach. [[wrb 267]]
 - **Minispiel Kuschelwärme:** Alle verteilen sich in einem begrenzten Gebiet (10 × 10 m) und stehen eine Weile ruhig – sie spüren, wie sich langsam die Kälte um sie legt. Auf ein Zeichen kommen alle zusammen und kuscheln sich so dicht wie möglich aneinander – jetzt spürt man, wie sich die Wärme ausbreitet. So schützen sich Mäuse in ihren Nestern. [[hdw 21]]
 - **Zuordnen:** Weitere Tiere den fünf Überwinterungsstrategien zuordnen. [[hdw 11–12]]
-- **Überwinterungs-Memory:** Tier und Strategie. [[ohne Beleg]]
-- **Winterschlaf-Spiel:** Kinder „schlafen“ ein und wachen auf. [[ohne Beleg]]
-- **Wer bin ich?** Winterstrategien raten. [[ohne Beleg]]
-- **Quiz:** Winterschlaf – Winterruhe – Winterstarre. [[ohne Beleg]]
 - **Vorrats-Spiel (Gut versteckt … / Hungriges Eichhörnchen):** Jedes Kind sammelt fünf Haselnüsse und versteckt sie in einem festgelegten Bereich; später sucht es sie wieder. Trotz Supergedächtnis finden die Eichhörnchen nicht alle Verstecke wieder: »Warum ist das gut für den Wald?« [[wrb 217, 219]]
 
 ## Differenzierung
