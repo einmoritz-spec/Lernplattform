@@ -18,7 +18,7 @@ import { wordListView, flashcardsView, statsView, mistakesView, vocabTestView, v
 import { errorBox, pageHead } from './views/common.js';
 import { writingView } from './views/writing.js';
 import { notebookView, notebookEntryView, correctionView, feedbackView } from './views/notebook.js';
-import { el, esc, toast } from './util.js';
+import { el, esc, toast, tts } from './util.js';
 
 // Übertragungs-Link öffnen: Zusammenfassung zeigen, dann zusammenführen
 async function transferView(main, code){
@@ -205,7 +205,7 @@ window.addEventListener('progress', () => {
     await init();
     initShell();
     await initDictionary().catch(() => {});
-    window.addEventListener('hashchange', route);
+    window.addEventListener('hashchange', () => { tts.stop(); route(); });
     route();
     // offline nutzbar (nur über https bzw. localhost)
     if('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js', { scope: '../' })

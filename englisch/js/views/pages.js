@@ -111,37 +111,23 @@ function autoCloze(text){
   return { title: 'Lückentext', text: c.text, blanks: c.blanks, words: c.blanks.map(b => b[0]) };
 }
 
-// Reihenfolge: erste Sätze der Absätze, bei Dialogen die Redebeiträge, bei kurzen Texten gleichmäßig verteilte Sätze
-const clip = s => s.length > 170 ? s.slice(0, s.lastIndexOf(' ', 160)) + ' …' : s;
-const spread = (arr, n) => arr.length <= n ? arr : Array.from({ length: n }, (_, k) => arr[Math.round(k * (arr.length - 1) / (n - 1))]);
-const sentencesOf = t => t.replace(/\s+/g, ' ').trim().split(/(?<=[.!?]["”’]?)\s+(?=["“A-Z])/);
-function makeSequence(text){
-  const paras = text.split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
-  const lines = text.split('\n').map(l => l.trim()).filter(Boolean);
-  let items, title;
-  if(lines.length >= 6 && lines.filter(l => /^[A-Z][\w .'-]{1,24}:\s/.test(l)).length >= lines.length * .6){
-    items = spread(lines, 7); title = 'Bring das Gespräch in die richtige Reihenfolge';
-  } else if(paras.length >= 4){
-    items = spread(paras.map(p => sentencesOf(p)[0]), 7); title = 'In welcher Reihenfolge kommen die Abschnitte?';
-  } else {
-    items = spread(sentencesOf(text), 6); title = 'Was passiert zuerst? Bring die Sätze in die Reihenfolge des Textes';
-  }
-  items = [...new Set(items.map(clip))];
-  return items.length >= 4 ? { title, items } : null;
+// Lückentext zum Mithören nur bei etwa jedem dritten Hörtext (fest je Text, damit er nicht hin und her springt)
+function withListenCloze(entry){
+  let h = 0; for(const c of entry.id) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return h % 3 === 0;
 }
 
 export async function textView(entry, main){
   const data = await load(entry.file);
   const id = `${entry.key}/fragen`, idT = `${entry.key}/richtig-falsch`, idL = `${entry.key}/hoerluecken`, idK = `${entry.key}/lueckentext`;
-  const idR = `${entry.key}/reihenfolge`;
-  // Lückentext: aus den Schlüsselwörtern, sonst automatisch (bei Hörtexten gibt es den Hör-Lückentext)
+  // Lückentext: aus den Schlüsselwörtern, sonst automatisch. Bei Hörtexten nur ab und zu ein Lückentext zum Mithören
+  // (er verrät sonst den Text) – als letzter Reiter, erst sichtbar, wenn man ihn öffnet
   const cloze = data.listening ? null : (data.keywords && keywordCloze(data)) || autoCloze(data.text);
-  const seq = makeSequence(data.text);
-  setTotals(entry.key, [id, ...(data.trueFalse ? [idT] : []), ...(data.listening ? [idL] : []), ...(cloze ? [idK] : []), ...(seq ? [idR] : [])]);
+  const listenCloze = data.listening && withListenCloze(entry) ? makeCloze(data.text) : null;
+  setTotals(entry.key, [id, ...(data.trueFalse ? [idT] : []), ...(listenCloze ? [idL] : []), ...(cloze ? [idK] : [])]);
   const subs = [{ title: data.listening ? 'Hören' : 'Text', href: href(entry), anchor: 'text' }, { title: 'Fragen', href: href(entry), anchor: 'fragen', done: store.isDone(id) }];
   if(data.trueFalse) subs.push({ title: 'Richtig oder falsch?', href: href(entry), anchor: 'richtig-falsch', done: store.isDone(idT) });
-  if(seq) subs.push({ title: 'Reihenfolge', href: href(entry), anchor: 'reihenfolge', done: store.isDone(idR) });
-  if(data.listening) subs.push({ title: 'Hör-Lückentext', href: href(entry), anchor: 'hoerluecken', done: store.isDone(idL) });
+  if(listenCloze) subs.push({ title: 'Hör-Lückentext', href: href(entry), anchor: 'hoerluecken', done: store.isDone(idL) });
   if(cloze) subs.push({ title: 'Lückentext', href: href(entry), anchor: 'lueckentext', done: store.isDone(idK) });
   if(data.keywords) subs.push({ title: 'Schlüsselwörter', href: href(entry), anchor: 'schluesselwoerter' });
   if(data.openQuestions?.length) subs.push({ title: 'Eigene Meinung', href: href(entry), anchor: 'vertiefung' });
@@ -153,17 +139,24 @@ export async function textView(entry, main){
 
   const textCard = el(`<section class="card" id="text">
       ${data.listening ? `<div class="player">
-        <button class="btn" data-play>${icon('play')} Abspielen</button><button class="btn ghost" data-stop>${icon('stop')}</button>
+        <button class="btn play-btn" data-play>${icon('play')} Abspielen</button>
         <label>Tempo <input type="range" min="0.6" max="1.2" step="0.05" value="${store.settings().rate || 1}" data-rate></label>
-        <button class="btn ghost small" data-show style="margin-left:auto">${icon('eye')} Text zeigen</button></div>` : ''}
-      <div class="reading ${data.listening ? 'hidden-text' : ''}">${data.html || paragraphs(data.text)}</div></section>`);
+        <button class="btn ghost small icon-only" data-show data-tip="Text zeigen" aria-label="Text zeigen" style="margin-left:auto">${icon('eye')}</button></div>` : ''}
+      <div class="reading-wrap">${data.listening ? `<button class="btn show-text" data-show>${icon('eye')} Text zeigen</button>` : ''}<div class="reading ${data.listening ? 'hidden-text' : ''}">${data.html || paragraphs(data.text)}</div></div></section>`);
   left.append(textCard);
   textCard.addEventListener('click', e => {
-    if(e.target.closest('[data-play]')) tts.speak(data.text, +textCard.querySelector('[data-rate]').value);
-    if(e.target.closest('[data-stop]')) tts.stop();
+    const pb = e.target.closest('[data-play]');
+    if(pb){
+      // ein Knopf: Abspielen ↔ Stopp
+      const label = on => { pb.innerHTML = on ? `${icon('stop')} Stopp` : `${icon('play')} Abspielen`; pb.classList.toggle('on', on); };
+      if(pb.classList.contains('on')){ tts.stop(); label(false); }
+      else { tts.speak(data.text, +textCard.querySelector('[data-rate]').value, () => label(false)); label(true); }
+    }
     if(e.target.closest('[data-show]')){
-      const r = textCard.querySelector('.reading'); r.classList.toggle('hidden-text');
-      e.target.closest('button').innerHTML = `${icon('eye')} ${r.classList.contains('hidden-text') ? 'Text zeigen' : 'Text verbergen'}`;
+      const r = textCard.querySelector('.reading'), zu = r.classList.toggle('hidden-text');
+      textCard.querySelector('.show-text').hidden = !zu;
+      const b = textCard.querySelector('.player [data-show]');
+      b.dataset.tip = zu ? 'Text zeigen' : 'Text verbergen'; b.setAttribute('aria-label', b.dataset.tip); b.classList.toggle('on', !zu);
     }
   });
   const qc = right.appendChild(renderSet('mc', { items: data.questions }, { id, anchor: 'fragen', title: 'Fragen zum Text', single: true, noMistakes: true }));
@@ -172,17 +165,14 @@ export async function textView(entry, main){
     rc.push(right.appendChild(renderSet('mc', { items: data.trueFalse }, { id: idT, anchor: 'richtig-falsch', title: 'Richtig, falsch oder nicht im Text?', single: true, keepOrder: true })));
     rid.push(idT); rn.push('Richtig / falsch');
   }
-  if(seq){
-    rc.push(right.appendChild(renderSet('sequence', seq, { id: idR, anchor: 'reihenfolge', title: seq.title })));
-    rid.push(idR); rn.push('Reihenfolge');
-  }
-  if(rc.length > 1) collapseRounds(rc, rid, rn);
-  if(data.listening){
+  if(listenCloze){
     // Lückentext zum Mithören: Abspielen und dabei die fehlenden Wörter eintragen
-    const cl = renderSet('gaptext', makeCloze(data.text), { id: idL, anchor: 'hoerluecken', noMistakes: true });
-    cl.querySelector('.ex-body').insertAdjacentHTML('beforebegin', `<p class="instruction" style="margin:-4px 0 12px">Hör den Text noch einmal (oben auf „Abspielen“) und trage die fehlenden Wörter ein.</p>`);
-    left.append(cl);
+    const cl = renderSet('gaptext', listenCloze, { id: idL, anchor: 'hoerluecken', noMistakes: true });
+    cl.querySelector('.ex-body').insertAdjacentHTML('beforebegin', `<p class="instruction" style="margin:-4px 0 12px">Hör den Text noch einmal und trage die fehlenden Wörter ein.</p>`);
+    rc.push(right.appendChild(cl)); rid.push(idL); rn.push('Mithören');
   }
+  // Reiter immer alle sichtbar (kein Ausklappmenü), damit man sieht, was es noch gibt
+  if(rc.length > 1) collapseRounds(rc, rid, rn, { visible: true });
   if(data.keywords){
     const kc = el(`<section class="card" id="schluesselwoerter"><div class="ex-head"><h3>Schlüsselwörter</h3>
       <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn ghost small" href="#/karteikarten/${entry.area}/${entry.id}">${icon('cards')} Als Karteikarten</a>
