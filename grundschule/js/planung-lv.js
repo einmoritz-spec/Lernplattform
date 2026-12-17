@@ -470,7 +470,7 @@
     const p = o.p, t = o.t, td = o.td, v = lv(p);
     vorbelegen(p);
     document.querySelector(".lvx")?.remove();
-    const fach = t?.fach || "sachunterricht";
+    const fach = L().fachVon(p) || "sachunterricht";
     const AL = ausgangslage(td, C), VS = vorstellungen(td, C), SB = standorte(td, C);
     let schritt = ALT[o.tab] || o.tab || "gruppe";
     if (!SCHRITTE.some(s => s[0] === schritt)) schritt = "gruppe";
