@@ -25,12 +25,12 @@
   {
    "en": "to do homework",
    "de": "Hausaufgaben machen",
-   "example": "I [do my homework] after lunch."
+   "example": "After lunch I [do homework] for an hour."
   },
   {
    "en": "to do a favour",
    "de": "einen Gefallen tun",
-   "example": "Can you [do me a favour]?"
+   "example": "It's nice to [do a favour] for a friend."
   },
   {
    "en": "to do your best",
@@ -100,7 +100,7 @@
   {
    "en": "to break a record",
    "de": "einen Rekord brechen",
-   "example": "She [broke the world record]."
+   "example": "She [broke a record] at sports day."
   },
   {
    "en": "heavy rain",

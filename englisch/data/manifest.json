@@ -2991,7 +2991,7 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/typische-deutsche-aussprachefallen.json",
-       "n": 3
+       "n": 4
       },
       {
        "id": "vokale-die-im-deutschen-aehnlich-klingen",
@@ -2999,7 +2999,7 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/vokale-die-im-deutschen-aehnlich-klingen.json",
-       "n": 3
+       "n": 2
       },
       {
        "id": "aussprache-be-ae",

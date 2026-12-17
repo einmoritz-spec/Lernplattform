@@ -98,9 +98,9 @@
     {
      "who": "you",
      "options": [
-      "I'll ask her. (zur Angestellten) Wir nehmen die schnelle Variante mit Sendungsnummer, bitte.",
-      "I ask her. (zur Angestellten) Wir nehmen die schnelle Variante mit Sendungsnummer, bitte.",
-      "I'll ask her. (zur Angestellten) Wir nehmen das billige Paket ohne Nummer, bitte."
+      "I'll tell her. (zur Angestellten) Wir nehmen die schnelle Variante mit Sendungsnummer, bitte.",
+      "I tell her. (zur Angestellten) Wir nehmen die schnelle Variante mit Sendungsnummer, bitte.",
+      "I'll tell her. (zur Angestellten) Wir nehmen das billige Paket ohne Nummer, bitte."
      ],
      "correctIndex": 0
     }

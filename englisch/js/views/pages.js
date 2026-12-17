@@ -1,5 +1,5 @@
 // Seiten für Übungssammlungen, Vokabeln, Texte, Schreibaufgaben und die Verbliste
-import { $, el, esc, icon, paragraphs, words, tts, toast, shuffle } from '../util.js';
+import { $, el, esc, icon, paragraphs, words, tts, toast, shuffle, gapHint } from '../util.js';
 import { load, href } from '../data.js';
 import { store } from '../store.js';
 import { vocabTest } from '../ex/vocabtest.js';
@@ -26,7 +26,7 @@ export async function exerciseView(entry, main){
 export async function vocabView(entry, main){
   const data = await load(entry.file);
   const id = `${entry.key}/zuordnen`, idS = `${entry.key}/saetze`;
-  const hasEx = data.words.some(w => w.example);
+  const hasEx = data.words.some(w => w.example && /\[.+\]/.test(w.example));
   setTotals(entry.key, hasEx ? [id, idS] : [id]);
   sidebarFor(entry, [{ title: 'Wörter', href: href(entry), anchor: 'woerter' }, { title: 'Zuordnen', href: href(entry), anchor: 'zuordnen', done: store.isDone(id) },
     ...(hasEx ? [{ title: 'Lückensätze', href: href(entry), anchor: 'saetze', done: store.isDone(idS) }] : []),
@@ -63,9 +63,9 @@ export async function vocabView(entry, main){
   main.append(m);
   if(hasEx){
     // Lückensätze: das Wort in [Klammern] wird zur Lücke, die deutsche Bedeutung ist der Hinweis
-    const items = shuffle(data.words.filter(w => w.example)).map(w => {
+    const items = shuffle(data.words.filter(w => w.example && /\[.+\]/.test(w.example))).map(w => {
       const m = w.example.match(/\[(.*?)\]/);
-      return { sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [m[1]], _en: w.en, _de: w.de };
+      return { sentence: w.example.replace(/\[.*?\]/, `___ (${gapHint(w, m[1])})`), answers: [m[1]], _en: w.en, _de: w.de };
     });
     main.append(renderSet('sentences', { items }, { id: idS, anchor: 'saetze', title: 'Lückensätze', src: entry.key }));
   }

@@ -477,7 +477,10 @@
     },
     {
      "sentence": "Me and my sister love pizza.",
-     "wrong": 0,
+     "wrong": [
+      0,
+      3
+     ],
      "answers": [
       "My sister and I"
      ]

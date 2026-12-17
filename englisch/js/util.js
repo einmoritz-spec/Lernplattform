@@ -157,3 +157,21 @@ export function fitLine(el, min, cut){
     el._fitRO.observe(el);
   }
 }
+
+// Deutsche Bedeutungen trennen („,“ „;“ „/“), aber nie innerhalb von Klammern: „Geschichte (Fach, Vergangenheit)“ bleibt ganz
+export function splitDe(de, seps = ',;/'){
+  const out = []; let cur = '', depth = 0;
+  for(const c of String(de)){
+    if(c === '(') depth++; else if(c === ')') depth = Math.max(0, depth - 1);
+    if(!depth && seps.includes(c)){ out.push(cur.trim()); cur = ''; } else cur += c;
+  }
+  out.push(cur.trim());
+  return out.filter(Boolean);
+}
+// Hinweis für Lückensätze: erste Bedeutung; weicht die Lösung von der Grundform ab (Plural, Vergangenheit …), steht „Form anpassen“ dabei
+export function gapHint(w, word){
+  const de = splitDe(w.de)[0];
+  const n = s => String(s).toLowerCase().replace(/\(.*?\)/g, '').replace(/[.,!?…–—"“”]/g, ' ').replace(/\s+/g, ' ').trim().replace(/^to /, '');
+  const same = String(w.en).split(/\s*[/;]\s*/).map(n).includes(n(word));
+  return same ? de : `${de}; Form anpassen`;
+}

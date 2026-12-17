@@ -1,5 +1,6 @@
 // Blitzrunde: 60 Sekunden, so viele richtige Antworten wie möglich
 import { esc, shuffle, icon, fitLine } from '../util.js';
+import { shuffleOptions } from './choice.js';
 import { same } from '../check.js';
 import { store } from '../store.js';
 import { makeCard } from './card.js';
@@ -7,7 +8,9 @@ import { translate } from '../dictionary.js';
 import { loadVerbs, verbOf, verbDe, irregular } from '../verbs.js';
 
 // {title, mode:"type"|"choice", items:[{prompt, answer} | {question, options, correctIndex}]}
-export function speed(set, ctx){
+export function speed(set0, ctx){
+  // Auswahl-Optionen mischen, damit die richtige Antwort nicht immer an derselben Stelle steht
+  const set = { ...set0, items: set0.items.map(it => it.options && it.correctIndex != null && !it.fest ? shuffleOptions(it) : it) };
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor });
   card.el.classList.add('sp-card');
   // Blitzrunden hakt man nicht ab – sie werden in der Statistik gezählt

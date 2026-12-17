@@ -567,7 +567,10 @@
     },
     {
      "sentence": "You should told me earlier!",
-     "wrong": 1,
+     "wrong": [
+      1,
+      2
+     ],
      "answers": [
       "should have told"
      ]

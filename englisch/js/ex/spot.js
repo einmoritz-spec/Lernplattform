@@ -4,6 +4,8 @@ import { esc } from '../util.js';
 import { same } from '../check.js';
 import { makeCard, inputWidth } from './card.js';
 
+const range = it => Array.isArray(it.wrong) ? it.wrong : [it.wrong, it.wrong];
+const fullWith = (it, fix) => { const w = it.sentence.split(' '), [a, b] = range(it); return [...w.slice(0, a), fix, ...w.slice(b + 1)].join(' '); };
 const hits = (it, k) => Array.isArray(it.wrong) ? k >= it.wrong[0] && k <= it.wrong[1] : k === it.wrong;
 
 export function spot(set, ctx){
@@ -13,7 +15,8 @@ export function spot(set, ctx){
       rows().forEach((row, i) => {
         const it = set.items[i], pick = row.querySelector('.sp.sel'), inp = row.querySelector('input');
         const okWord = pick && hits(it, +pick.dataset.k);
-        const okFix = okWord && same(inp.value, it.answers);
+        // auch richtig: die Eingabe ergibt zusammen mit dem Rest des Satzes den richtigen Satz
+        const okFix = okWord && (same(inp.value, it.answers) || same(fullWith(it, inp.value), it.answers.map(a => fullWith(it, a))));
         row.querySelectorAll('.sp').forEach(s => s.classList.remove('ok', 'bad'));
         if(pick) pick.classList.add(okWord ? 'ok' : 'bad');
         const tried = pick || inp.value.trim();

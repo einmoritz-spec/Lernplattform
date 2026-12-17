@@ -15,7 +15,7 @@ const SIT = [
   ['We ___ (nicht müssen) get up early tomorrow – it\'s Sunday!', "don't have to|needn't|don't need to"],
   ['Visitors ___ (nicht dürfen) feed the animals.', "mustn't|are not allowed to|aren't allowed to|may not"],
   ['I ___ (nicht können) find my keys anywhere.', "can't|cannot"],
-  ['You ___ (müssen) wear a helmet when you ride a bike.', 'must|have to|should'],
+  ['You ___ (müssen) wear a helmet when you ride a bike.', 'must|have to'],
   ['That ___ (kann nicht) be true – I saw him five minutes ago!', "can't|cannot"],
   ['She has been working all day. She ___ (muss) be exhausted.', 'must'],
   ['___ we (sollen) take a taxi?', 'Shall|Should'],

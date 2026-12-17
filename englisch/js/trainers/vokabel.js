@@ -1,6 +1,7 @@
 // Vokabel-Trainer: alle Themenwortschätze gemischt – Auswahl nach Thema (nach Klassen gruppiert) und Aufgabenart
 import { trainer } from '../ex/trainer.js';
 import { entries, load } from '../data.js';
+import { splitDe, gapHint } from '../util.js';
 
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
@@ -12,7 +13,7 @@ const groups = () => {
 };
 // englische Antworten: „to look after“ → auch „look after“; „/“ trennt Varianten
 const enAlts = en => String(en).split(/\s*\/\s*|\s*;\s*/).flatMap(x => [x, x.replace(/^to /, ''), x.replace(/\s*\(.*?\)\s*/g, ' ').trim()]).filter((x, i, a) => x && a.indexOf(x) === i);
-const firstDe = de => String(de).split(/\s*[;,]\s*/)[0];
+const firstDe = de => splitDe(de, ',;')[0];
 
 function make(f, recent, data){
   const pool = data.filter(w => f.themen.includes(w.theme));
@@ -31,7 +32,7 @@ function make(f, recent, data){
     if(task === 'satz'){
       if(!w.example || !/\[.+\]/.test(w.example)) continue;
       const word = w.example.match(/\[([^\]]+)\]/)[1];
-      return { ...base, type: 'blanks', sentence: w.example.replace(/\[[^\]]+\]/, `___ (${firstDe(w.de)})`), blanks: [[word]], badge: 'Lückensatz' };
+      return { ...base, type: 'blanks', sentence: w.example.replace(/\[[^\]]+\]/, `___ (${gapHint(w, word)})`), blanks: [[word]], badge: 'Lückensatz' };
     }
     if(task === 'wahl'){
       if(!w.example || !/\[.+\]/.test(w.example)) continue;

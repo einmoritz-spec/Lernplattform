@@ -43,10 +43,10 @@
      "bde": "Vers"
     },
     {
-     "a": "bath",
-     "ade": "Bad",
-     "b": "bass",
-     "bde": "Bass"
+     "a": "thick",
+     "ade": "dick",
+     "b": "sick",
+     "bde": "krank"
     }
    ]
   },
@@ -63,7 +63,7 @@
      "a": "thank",
      "ade": "danken",
      "b": "sank",
-     "bde": "sank"
+     "bde": "sank (sinken, Vergangenheit)"
     },
     {
      "a": "mouth",
@@ -141,6 +141,47 @@
      "ade": "Bus",
      "b": "buzz",
      "bde": "Summen"
+    }
+   ]
+  },
+  {
+   "title": "r, l, sh und ch",
+   "pairs": [
+    {
+     "a": "right",
+     "ade": "rechts",
+     "b": "light",
+     "bde": "Licht"
+    },
+    {
+     "a": "rock",
+     "ade": "Fels",
+     "b": "lock",
+     "bde": "Schloss"
+    },
+    {
+     "a": "sheet",
+     "ade": "Blatt",
+     "b": "cheat",
+     "bde": "betrügen"
+    },
+    {
+     "a": "watch",
+     "ade": "Uhr",
+     "b": "wash",
+     "bde": "waschen"
+    },
+    {
+     "a": "chair",
+     "ade": "Stuhl",
+     "b": "share",
+     "bde": "teilen"
+    },
+    {
+     "a": "chop",
+     "ade": "hacken",
+     "b": "shop",
+     "bde": "Laden"
     }
    ]
   }

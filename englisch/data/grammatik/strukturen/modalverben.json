@@ -10,7 +10,8 @@
     "text": "At our school you ___ (müssen) be on time. You ___ (nicht dürfen) use your phone in class. You ___ (dürfen) eat in the canteen, and you ___ (sollte) bring a water bottle.",
     "blanks": [
      [
-      "must"
+      "must",
+      "have to"
      ],
      [
       "mustn't",
@@ -49,7 +50,8 @@
      ],
      [
       "might",
-      "may"
+      "may",
+      "could"
      ]
     ]
    }
@@ -115,7 +117,8 @@
     {
      "sentence": "He ___ ride a bike when he was five.",
      "answers": [
-      "could"
+      "could",
+      "was able to"
      ]
     },
     {

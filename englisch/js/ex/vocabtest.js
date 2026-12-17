@@ -1,6 +1,6 @@
 // Vokabeltest mit Eintippen – Deutsch → Englisch oder Englisch → Deutsch
 // words: [{en, de}] · opts: {id, title, leitner, src, anchor}
-import { esc, icon, shuffle, tts, fitLine } from '../util.js';
+import { esc, icon, shuffle, tts, fitLine, splitDe } from '../util.js';
 import { store } from '../store.js';
 import { same } from '../check.js';
 import { makeCard } from './card.js';
@@ -8,11 +8,12 @@ import { makeCard } from './card.js';
 // mögliche Antworten aus einem Eintrag wie "to look after (sb)" oder "Zahn / Zähne"
 const clean = s => s.replace(/\(.*?\)/g, '').replace(/\s+/g, ' ').trim();
 export function altsEn(en){
-  const base = en.split(/\s*[/;]\s*|,\s+(?=[a-z])/).map(clean).filter(Boolean);
+  // ganze Sätze („Can you help me, please?“) immer auch als Ganzes gelten lassen
+  const base = [...en.split(/\s*[/;]\s*|,\s+(?=[a-z])/), ...en.split(/\s*[/;]\s*/)].map(clean).filter(Boolean);
   return [...new Set(base.flatMap(x => [x, x.replace(/^to /, ''), x.replace(/^(a|an|the) /i, '')]))];
 }
 export function altsDe(de){
-  const base = de.split(/\s*[/,;]\s*/).map(clean).filter(Boolean);
+  const base = splitDe(de).map(clean).filter(Boolean);
   return [...new Set(base.flatMap(x => [x, x.replace(/^(der|die|das|ein|eine|sich) /i, '')]))];
 }
 

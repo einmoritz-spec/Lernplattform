@@ -262,9 +262,9 @@
      ]
     },
     {
-     "sentence": "The school is a ten ___ walk from here. (Minuten)",
+     "sentence": "The school is a ten-___ walk from here. (Minute)",
      "answers": [
-      "minutes'"
+      "minute"
      ]
     },
     {
@@ -498,9 +498,9 @@
      "options": [
       "minute's",
       "minutes'",
-      "minutes"
+      "minute"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
      "question": "Which is correct?",

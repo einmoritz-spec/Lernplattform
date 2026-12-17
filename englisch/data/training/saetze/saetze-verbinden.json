@@ -107,7 +107,8 @@
     {
      "task": "Verbinde mit 'so … that': The soup was hot. I couldn't eat it.",
      "answers": [
-      "The soup was so hot that I couldn't eat it."
+      "The soup was so hot that I couldn't eat it.",
+      "The soup was so hot I couldn't eat it."
      ]
     },
     {
@@ -122,7 +123,8 @@
      "answers": [
       "Wash your hands before you eat.",
       "Before you eat, wash your hands.",
-      "Before eating, wash your hands."
+      "Before eating, wash your hands.",
+      "Wash your hands before eating."
      ]
     },
     {

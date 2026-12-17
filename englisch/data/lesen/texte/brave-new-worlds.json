@@ -34,12 +34,12 @@
    "correctIndex": 0
   },
   {
-   "question": "According to the text, what is a dystopia \"less\" than \"more\"?",
+   "question": "According to the text, a dystopia is …",
    "options": [
-    "Less entertainment than education",
-    "Less fiction than history",
-    "Less a prediction than a warning",
-    "Less a novel than a film"
+    "less entertainment than education",
+    "less fiction than history",
+    "less a prediction than a warning",
+    "less a novel than a film"
    ],
    "correctIndex": 2
   },

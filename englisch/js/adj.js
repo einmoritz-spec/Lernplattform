@@ -195,7 +195,7 @@ export function adjTask({ kinds, tasks, recent = [] }){
       const v = Math.random() < .5 ? 0 : Math.random() < .5 ? 1 : 2;
       if(v === 0){
         const opts = shuffle([`not as ${w.a} as`, `as ${w.a} as`, `${c[0]} than`]);
-        task = { task: t, question: `${A} ${be} ${c[0]} than ${B}. → ${cap(B)} ${isAre(B)} ___ ${lowFirst(A)}.`, options: opts, correct: opts.indexOf(`not as ${w.a} as`), info: 'not as … as = weniger … als' };
+        task = { task: t, question: `${A} ${be} ${c[0]} than ${B}. → ${B === 'me' ? 'I am' : `${cap(B)} ${isAre(B)}`} ___ ${lowFirst(A)}.`, options: opts, correct: opts.indexOf(`not as ${w.a} as`), info: 'not as … as = weniger … als' };
       } else if(v === 1) task = { task: t, sentence: `${A} ${be} just as ___ (${w.a}) as ${B} – they are the same.`, blanks: [[w.a]], info: 'as + Grundform + as = genauso … wie' };
       else task = { task: t, sentence: `${A} ${be} not as ___ (${w.a}) as ${B}.`, blanks: [[w.a]], info: 'not as + Grundform + as = nicht so … wie' };
     }

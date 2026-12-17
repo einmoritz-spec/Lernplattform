@@ -1743,13 +1743,14 @@
   {
    "format": "free",
    "title": "Fehler korrigieren",
-   "subtitle": "Anzeichen oder Meinung?",
+   "subtitle": "Anzeichen, Plan oder spontan?",
    "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
    "items": [
     {
-     "task": "I think the Greens are going to win the election, but who knows.",
+     "task": "The phone is ringing. – Wait, I'm going to answer it!",
      "answers": [
-      "I think the Greens will win the election, but who knows."
+      "The phone is ringing. – Wait, I'll answer it!",
+      "The phone is ringing. – Wait, I will answer it!"
      ]
     },
     {
@@ -1759,15 +1760,17 @@
      ]
     },
     {
-     "task": "She is pregnant. She will have a baby in May.",
+     "task": "That bag looks heavy. I am going to carry it for you.",
      "answers": [
-      "She is pregnant. She is going to have a baby in May."
+      "That bag looks heavy. I'll carry it for you.",
+      "That bag looks heavy. I will carry it for you."
      ]
     },
     {
-     "task": "Maybe it is going to be sunny next month.",
+     "task": "Don't worry, I am going to pay you back tomorrow, I promise.",
      "answers": [
-      "Maybe it will be sunny next month."
+      "Don't worry, I'll pay you back tomorrow, I promise.",
+      "Don't worry, I will pay you back tomorrow, I promise."
      ]
     },
     {
@@ -1813,7 +1816,10 @@
     {
      "task": "Shall you open the window, please?",
      "answers": [
-      "Will you open the window, please?"
+      "Will you open the window, please?",
+      "Could you open the window, please?",
+      "Would you open the window, please?",
+      "Can you open the window, please?"
      ]
     }
    ]

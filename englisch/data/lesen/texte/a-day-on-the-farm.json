@@ -44,14 +44,14 @@
    "correctIndex": 2
   },
   {
-   "question": "Why did some students change their minds about the cows during the visit?",
+   "question": "How did some students' feelings about the cows change?",
    "options": [
-    "The farmer forced them to touch the cows",
-    "Getting closer to the animals made them seem less scary",
-    "The cows were moved to a different field",
-    "They had read about cows before the trip"
+    "They were afraid at first, but soon wanted to pet them.",
+    "They liked them at first, but then were afraid.",
+    "They were never interested in the cows.",
+    "They were angry because the cows were moved."
    ],
-   "correctIndex": 1
+   "correctIndex": 0
   }
  ],
  "trueFalse": [

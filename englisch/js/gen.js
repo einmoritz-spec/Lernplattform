@@ -429,7 +429,7 @@ const IF = [
   ['you', 'ask', 'her', 'she', 'help', 'you'], ['the weather', 'be', 'nice', 'we', 'go', 'to the beach'],
   ['I', 'find', 'your keys', 'I', 'give', 'them back to you'], ['we', 'take', 'a taxi', 'we', 'arrive', 'on time'],
   ['my parents', 'let', 'me', 'I', 'go', 'to the party'], ['Tom', 'practise', 'more', 'he', 'play', 'in the first team'],
-  ['you', 'heat', 'ice', 'it', 'melt', ''], ['I', 'live', 'by the sea', 'I', 'go', 'surfing every day'],
+  ['I', 'live', 'by the sea', 'I', 'go', 'surfing every day'],
   ['she', 'know', 'the answer', 'she', 'tell', 'us'], ['we', 'have', 'a dog', 'we', 'walk', 'in the park every morning'],
   ['you', 'water', 'the plants', 'they', 'grow', 'faster'], ['he', 'apologise', 'to her', 'she', 'forgive', 'him'],
   ['I', 'be', 'you', 'I', 'talk', 'to the teacher'], ['they', 'invite', 'us', 'we', 'come', 'to the wedding'],
@@ -455,8 +455,6 @@ export function ifTask({ types, gaps = ['if', 'main'], level = 2, recent = [] })
     if(type === 1){ cond = [pres(cv0, pc)]; main = [negMain ? `won't ${mv}` : `will ${mv}`]; why = 'Typ I: if + Simple Present → will + Grundform (realistisch möglich)'; }
     if(type === 2){ cond = cv0 === 'be' ? ['were', ...(pc !== 2 ? ['was'] : [])] : [past(cv0)]; main = [negMain ? `wouldn't ${mv}` : `would ${mv}`]; why = 'Typ II: if + Simple Past → would + Grundform (unwahrscheinlich oder nur gedacht)'; }
     if(type === 3){ cond = [`had ${pp(cv0)}`]; main = [negMain ? `wouldn't have ${pp(mv)}` : `would have ${pp(mv)}`]; why = 'Typ III: if + Past Perfect → would have + Partizip (Vergangenheit, nicht mehr änderbar)'; }
-    // „Typ I mit ice/melt“ ist ein Fakt → Typ 0 wäre auch richtig
-    if(type === 1 && cv0 === 'heat') main.push(third(mv));
     const hintM = `${negMain ? 'not / ' : ''}${mv}`;
     // Hauptsatz vorn nur, wenn kein Pronomen auf etwas im if-Satz verweist
     const front = Math.random() < .7 || level < 2 || !/^(I|we|you)$/.test(ms) || /\b(them|him|her|it)\b/.test(mr);

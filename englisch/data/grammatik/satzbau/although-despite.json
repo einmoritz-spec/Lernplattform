@@ -316,7 +316,8 @@
     {
      "sentence": "Korrigiere: In spite the noise, she slept. → ___",
      "answers": [
-      "In spite of the noise, she slept."
+      "In spite of the noise, she slept.",
+      "Despite the noise, she slept."
      ]
     },
     {

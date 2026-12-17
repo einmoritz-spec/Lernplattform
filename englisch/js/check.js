@@ -15,15 +15,18 @@ const SYNONYM = {
   mom:'mum', bicycle:'bike', bicycles:'bikes', mobile:'phone', cellphone:'phone', apartment:'flat', apartments:'flats', soccer:'football',
   vacation:'holiday', vacations:'holidays', candy:'sweets', elevator:'lift', trash:'rubbish', garbage:'rubbish', kids:'children', kid:'child'
 };
+const NUM = Object.fromEntries('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ').map((w, i) => [w, String(i)]).concat([['thirty', '30'], ['forty', '40'], ['fifty', '50'], ['sixty', '60'], ['hundred', '100']]));
 export function norm(s){
   let t = String(s ?? '').toLowerCase()
     .replace(/[’‘`´]/g, "'").replace(/[“”„"]/g, '')
     .replace(/\bwon't\b/g, 'will not').replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not')
     .replace(/\bshan't\b/g, 'shall not').replace(/n't\b/g, ' not')
     .replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will')
+    .replace(/'d (like|love|prefer|rather)\b/g, ' would $1').replace(/'d better\b/g, ' had better')
     .replace(/[.,!?;:()…–—]/g, ' ').replace(/\s+/g, ' ').trim();
   t = t.replace(/\b(mobile|cell) phone\b/g, 'phone');
-  return t.split(' ').map(w => SYNONYM[w] || SPELLING[w] || w).join(' ');
+  // Zahlwörter und Ziffern gelten gleich („at 7“ = „at seven“)
+  return t.split(' ').map(w => NUM[w] || SYNONYM[w] || SPELLING[w] || w).join(' ');
 }
 
 // Zeitangaben dürfen am Satzanfang oder -ende stehen („Yesterday I …“ = „I … yesterday“),
