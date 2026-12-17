@@ -5,12 +5,12 @@ klassen: 1, 2
 kurz: Wurzel, Stängel, Blatt, Blüte – und was Pflanzen zum Wachsen brauchen.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-5, th15-s-6, he-s-dokumentieren, he-s-erkunden, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2, pr-ls-nawi12
 bild: sachunterricht/keimling.svg
-buch: lkb 21, 32–36
+buch: lkb 21, 32–36, 62, 133 | splgo 1 | skblu 1
 schlagworte: Pflanze, Fotosynthese, Photosynthese, Wurzel, Stängel, Blatt, Blüte, Samen, keimen, Keimversuch, Kresse, Bohne, Wasser, Licht, Wärme, Wachstumsprotokoll
 ---
 ## Sachinfo
 ### Was Pflanzen zum Wachsen brauchen
-Pflanzen brauchen **Licht, Wasser, Luft (Kohlenstoffdioxid), Wärme und Nährstoffe** (im Boden). Mit Hilfe von Licht bilden sie in den grünen Blättern Zucker ([Fotosynthese](#/thema/sachunterricht/fotosynthese)) und geben dabei Sauerstoff ab. [[ohne Beleg]]
+Pflanzen bauen mit Hilfe der Sonnenenergie aus **Wasser und Kohlenstoffdioxid** Biomasse auf ([Fotosynthese](#/thema/sachunterricht/fotosynthese)). [[lkb 133]] Aus dem Boden kommen außerdem die **Mineralstoffe**, die die Pflanze zum Wachsen braucht. [[lkb 62]]
 
 ### Vom Samen zur Pflanze
 Viele der im Schulgarten angezogenen Sommerblumen und Gemüsearten sind **einjährig**, d. h. sie schließen innerhalb einer Gartensaison ihren Entwicklungszyklus vom Samen über Blüte, Frucht zum reifen Samen ab und müssen daher jedes Jahr wieder neu ausgesät werden. [[lkb 32]]
@@ -32,23 +32,14 @@ Haben die Pflanzen das sog. **Vier-Blatt-Stadium** erreicht, d. h. neben den **K
 ### Aussäen [[lkb 33, 35–36]]
 Die Samen von Lichtkeimern (z. B. Basilikum, Sellerie, Männertreu) bleiben unbedeckt; alle anderen werden etwa fingerdick mit Erde bedeckt, größere Samen etwas tiefer. Größere Samen bedeckt man mit so viel Erde, wie sie selbst dick sind. Während des Keimvorgangs darf das Substrat nicht austrocknen. Kälteunempfindliche Pflanzen wie Radieschen können schon im März direkt ins Freiland gesät werden, frostempfindliche erst ab 15. Mai (Eisheilige). Da verschiedene Pflanzenarten unterschiedlich schnell keimen, hilft ein Schild mit Aussaatdatum. Mehr im Schulgarten-Thema [Pflanzenanzucht](#/thema/schulgarten/aussaat-keimung).
 
-### Versuche gut planen
-Im Keimversuch wird immer nur **eine Bedingung verändert** (z. B. mit/ohne Wasser), alles andere bleibt gleich. So lernen Kinder naturwissenschaftliches Arbeiten: Vermutung – Versuch – Beobachtung – Ergebnis. [[ohne Beleg]]
-
 ### Aufbau einer Pflanze
-Eine Blütenpflanze besteht aus **Wurzel, Sprossachse (Stängel), Blättern und Blüte**: [[ohne Beleg]]
+Alle Sprosspflanzen haben drei **Grundorgane**: Wurzel, Sprossachse (Stängel) und Blatt. [[splgo 1]] Die **Blüte** ist ein Kurzspross mit umgestalteten Blättern, die der geschlechtlichen Fortpflanzung dienen. [[skblu 1]]
 - **Wurzel:** verankert die Pflanze, nimmt Wasser und Nährstoffe auf
 - **Stängel:** trägt die Pflanze und leitet Wasser und Nährstoffe nach oben
 - **Blätter:** stellen mit Sonnenlicht die Nahrung her (Fotosynthese)
 - **Blüte:** dient der Fortpflanzung; nach der Bestäubung entstehen **Früchte mit Samen**, die verbreitet werden
 
 Kinder zeichnen und beschriften Pflanzen und erkennen, wie die Teile zusammenarbeiten.
-
-### Verschiedene Keimlinge
-Die **Bohne** (Zweikeimblättrige) keimt mit einer Wurzel, dann zeigt sich ein gebogener Spross. Der **Mais** oder **Weizen** (Einkeimblättrige) bildet ein einzelnes Keimblatt. In der Grundschule genügt: Alle Samen enthalten einen **kleinen Pflanzenkeim** und einen **Vorrat**. [[ohne Beleg]]
-
-### Wachstum beobachten
-Wachstum lässt sich **messen** (cm pro Woche), **zeichnen** und **fotografieren**. Das **Wachstumstagebuch** verbindet Sachunterricht, Mathematik und Deutsch. Wichtig: **Fehlschläge** (Samen faulen, Pflanzen vertrocknen) sind Lerngelegenheiten. [[ohne Beleg]]
 
 > Kresse keimt in 1–2 Tagen, Bohnen in etwa einer Woche – ideal für die Schule.
 
@@ -75,40 +66,12 @@ Wie tief einzelne Samen gesät werden müssen, können Schüler mit kleinen Expe
 ### Pikieren lohnt sich [[lkb 34]]
 Um die Vorteile des Pikierens für das Pflanzenwachstum zu verdeutlichen, können die Schüler kleine Experimente durchführen. [[mat 5.3]]
 
-### Keimversuch mit Kresse
-**Material:** 4 Schalen, Watte, Kressesamen, Wasser [[ohne Beleg]]
-1. Schale 1: Watte nass, warm, hell
-2. Schale 2: Watte trocken
-3. Schale 3: Watte nass, im Kühlschrank
-4. Schale 4: Watte nass, im dunklen Schrank
-**Ergebnis:** Kresse keimt nur mit Wasser und Wärme; im Dunkeln keimt sie, wird aber gelb und lang.
-
-### Bohnenglas
-Eine eingeweichte Bohne zwischen Glaswand und nasses Küchenpapier stecken. So sieht man Wurzel und Spross wachsen. [[ohne Beleg]]
-
-### Licht und Dunkel
-Gleiche Bohnenkeimlinge: einer im Hellen, einer im Dunkeln, einer im Schrank mit Licht von der Seite. Täglich beobachten und zeichnen. Ergebnis: Ohne Licht werden Pflanzen lang, dünn und blass; sie wachsen zum Licht hin. [[ohne Beleg]]
-
-### Wasser und Wurzel
-Im Bohnenglas sieht man: Die Wurzel wächst zuerst und immer nach unten (Schwerkraft). Glas drehen und beobachten: Die Wurzel biegt sich wieder nach unten. [[ohne Beleg]]
-
 ## Unterrichtsideen
 ### Aus dem Buch [[lkb 32, 35]]
 - **Vorkultur im Klassenzimmer:** Für Kinder ist es besonders spannend, wenn im Klassenzimmer eine Vorkultur angelegt wird, da sie dort die Keim- und Wachstumsvorgänge direkt beobachten und dokumentieren können. Jeder Topf erhält ein eigenes Schild mit dem Namen der Pflanze, dem Aussaatdatum und dem eigenen Namen – Kindern ist es sehr wichtig zu wissen, welches ihre Pflanzen sind. [[lkb 33]]
 - **Wochenendbewässerung mit Dochten:** Ein Streifen Fensterputzlappen wird vor der Aussaat durch zwei Löcher im Topfboden gezogen und hängt in ein Vorratsgefäß mit Wasser. [[lkb 34]]
 - **Keimungskarussell** bauen. [[mat 1.10]]
 - **Saatband** herstellen, das die Abstände der Samen festlegt. [[mat 1.11]]
-
-### Weitere Ideen
-- **Klassengarten auf der Fensterbank mit Wachstumskalender:** Bohnen, Kresse, Radieschen, Sonnenblumen. [[ohne Beleg]]
-- **Samensammlung aus Obst und Gemüse:** Kerne von Apfel, Kürbis, Tomate, Paprika sammeln, vergleichen und aussäen. [[ohne Beleg]]
-- **Schulgarten:** eigene Beete anlegen (in Thüringen eigenes Fach). [[ohne Beleg]]
-- **Wachstumstagebuch:** Messen, zeichnen, fotografieren. [[ohne Beleg]]
-- **Zeitraffer-Film:** Mit Tablet jeden Tag ein Foto und daraus einen Film machen. [[ohne Beleg]]
-- **Pflanzen-Steckbrief:** Wurzel, Stängel, Blatt, Blüte, Frucht. [[ohne Beleg]]
-- **Kresse-Igel:** Kressesamen auf nassen Wattebausch (Eierschale) keimen lassen. [[ohne Beleg]]
-- **Pflanzen als Mitbewohner:** Pflege der Klassenzimmerpflanzen übernehmen. [[ohne Beleg]]
-- **Pflanzenwerkstatt:** Stecklinge ziehen (Usambaraveilchen, Zimmerlinde, Grünlilie). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Pflanzenteile-Memory:** Bild und Name.
