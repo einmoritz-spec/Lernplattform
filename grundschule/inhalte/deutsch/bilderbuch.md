@@ -6,7 +6,7 @@ klassen: 1, 2, 3, 4
 kurz: Wie Bild und Text gemeinsam erzählen – Bilderbücher genau ansehen, besprechen und analysieren.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, lsa-d12-textwissen, he-d-textformen, he-d-rezipieren, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/bilderbuch.svg
-buch: staiger22 3–23 | thi 217–229
+buch: staiger22 3–23 | thi 217–229 | spin10 219–220
 schlagworte: Bilderbuch, Bild-Text-Beziehung, multimodal, Sachbilderbuch, textloses Bilderbuch, Wimmelbuch, Spielbilderbuch, Problembilderbuch, Lyrik-Bilderbuch, monoszenisch, pluriszenisch, kontrapunktisch, Bilderbuchanalyse, Bilderbuchkino, Visual Literacy
 ---
 ## Sachinfo
@@ -86,6 +86,8 @@ Ein Beispiel für das Zusammenspiel: Eine Figur wird durch Mimik, Gestik und Kle
 - **Frühe Begegnung:** Das gemeinsame Anschauen ist für Kinder zugleich eine frühe bildnerisch-literarische und emotionale Erfahrung. Die stehenden Bilder laden zum Verweilen ein, führen in fiktionale Bild- und Textwelten ein und bieten Erzählmuster an – ein Beitrag zur **Visual Literacy**. [[thi 227]]
 - **Vorlesen im Dialog:** Studien zum Vorlesen in der Familie zeigen die Bedeutung des Gesprächs zwischen Erwachsenem und Kind – und wie stark Erwachsene dabei lenken und bewerten. [[thi 229]]
 - **Lyrik-Bilderbücher:** Ein einzelnes Gedicht wird über Doppelseiten verteilt und vom Bild gedeutet – mehr dazu unter [Gedichte](#/thema/deutsch/gedichte). [[zoehrer21 20–21]]
+
+- **Text und Bild vergleichen:** Was vom Text steht im Bild, was vom Bild im Text? Das beginnt bei Aussehen und Schauplätzen und führt weiter zu Fragen wie: Wie zeigen Text und Bild die Angst einer Figur? So kann es bis zum symbolischen Verstehen gehen, etwa wenn runde und zackige Linien gedeutet werden. Spannend ist auch der Vergleich mehrerer Bilderbücher zum selben Text, besonders bei Märchen. [[spin10 219–220]]
 
 ## Typische Fehler
 - Ein Bilderbuch gilt als „leichte“ Lektüre für Kleine, weil es viele Bilder hat – das unterschätzt Kinder und Medium. [[staiger22 5]]

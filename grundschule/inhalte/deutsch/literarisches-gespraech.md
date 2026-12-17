@@ -6,8 +6,8 @@ klassen: 1, 2, 3, 4
 kurz: Offen über Texte sprechen – das Heidelberger Modell mit Haltung, Textauswahl, sechs Phasen und Impulsen.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, lsa-d12-sprechen-zu, he-d-lesarten, he-d-gespraeche, th26-d-2, th10-d-6, kmk-d-tm3, kmk-d-sz1
 bild: deutsch/literarisches-gespraech.svg
-buch: steinb10 2–12 | spin06ll 12–15 | ohlsen17 25–29
-schlagworte: literarisches Gespräch, literarisches Unterrichtsgespräch, Heidelberger Modell, Härle, Steinbrenner, Gesprächskreis, Sitzkreis, erste Runde, Schlussrunde, Impuls, Nicht-Verstehen, Anschlusskommunikation, Themenzentrierte Interaktion, partizipierende Leitung, Lyrikgespräch
+buch: steinb10 2–12 | spin06ll 12–15 | ohlsen17 25–29 | spin10 202–205 | zabka22 155–162
+schlagworte: literarisches Gespräch, literarisches Unterrichtsgespräch, Heidelberger Modell, Härle, Steinbrenner, Gesprächskreis, Sitzkreis, erste Runde, Schlussrunde, Impuls, Nicht-Verstehen, Anschlusskommunikation, Themenzentrierte Interaktion, partizipierende Leitung, Lyrikgespräch, Schreibgespräch, Innenkreis, Außenkreis, fragend-entwickelnd, initiierender Impuls, steuernder Impuls, Reflexionsimpuls
 ---
 ## Sachinfo
 ### Worum es geht [[steinb10 2–4]]
@@ -63,6 +63,42 @@ Ziel ist keine geschlossene Interpretation, sondern das gemeinsame Suchen nach S
 
 Ein **Vorbereitungsblatt** hilft beim Planen: Gründe für die Textwahl, mögliche Gesprächspunkte, Impulse für die erste Runde, für den Text, für eigene Erfahrungen und für die Schlussrunde. [[steinb10 12]]
 
+### Woran man ein literarisches Gespräch erkennt [[spin10 202–203]]
+Spinner fasst die Kennzeichen so zusammen: [[spin10 202]]
+- Alle nennen ihre **eigenen Leseeindrücke**, und die Eindrücke der anderen gelten als subjektive Äußerungen.
+- Sichtweisen werden **aufeinander bezogen** – das kann Deutungen ergänzen oder korrigieren, verschiedene Auffassungen dürfen aber auch nebeneinander stehen bleiben. Niemand muss sich einigen.
+- Immer wieder kommt der **Text** ins Spiel – nicht unbedingt als Beleg, auch als vorsichtig kreisende Suche.
+- **Nicht-Verstehen gehört dazu:** Wenn manches rätselhaft bleibt, ist das zu akzeptieren.
+
+Das Gespräch lebt also von einer Balance aus Selbstkundgabe, Ernstnehmen der anderen und Textbezug. Weil das Kindern nicht leichtfällt, muss es längerfristig geübt werden; es reibt sich außerdem mit der schulischen Logik von richtig und falsch. [[spin10 203]] Die Leitung ist keine Lenkung, sondern **Moderation**: zurückhaltende Kinder einbinden, auf widersprüchliche Beiträge hinweisen, sich selbst (zurückhaltend) als Teilnehmende äußern, bei Bedarf Kontextinformationen geben. Besonders anregend sind Texte mit **Irritationen** – in einer Untersuchung an der Förderschule regten gerade Stellen, die dem Weltwissen der Kinder widersprechen, das Gespräch an. [[spin10 203]]
+
+### Mit einer ganzen Klasse [[spin10 203–204]]
+Bei 25 und mehr Kindern kann kaum jedes seine Leseerfahrung einbringen und eine Rückmeldung bekommen. Zwei Auswege: [[spin10 203]]
+- **Innen- und Außenkreis:** Ein Innenkreis führt das Gespräch, der Außenkreis hört zu und kommt danach zu Wort.
+- **Gruppengespräche:** Mehrere Gruppen sprechen parallel – das setzt voraus, dass die Kinder literarische Gespräche schon kennen.
+
+Damit alle zu Wort kommen, äußert sich zu Beginn jede und jeder, etwa zu einem Satz, der wichtig oder rätselhaft erscheint. [[spin10 204]] Eine schriftliche Variante ist das **Schreibgespräch**: Jede Gruppe hat einen großen Papierbogen auf zusammengeschobenen Tischen; alle stehen darum und schreiben schweigend Eindrücke und Fragen auf und antworten auf die Einträge der anderen. [[spin10 204]]
+
+### Impulse genauer unterscheiden [[zabka22 155–157]]
+Zabka, Winkler, Wieser und Pieper unterscheiden drei Arten von Lehrkraft-Impulsen: [[zabka22 155–156]]
+- **initiierende Impulse** bringen einen Aspekt überhaupt erst ins Gespräch – überflüssig, wenn die Kinder schon vorher über eine Aufgabe oder eigene Notizen und Fragen nachgedacht haben;
+- **steuernde Impulse** lenken die Aufmerksamkeit auf Beiträge anderer, bitten um Klärung oder Weiterführung oder erinnern an Gesprächsregeln – sie sollten erkennbar an das Gesagte anknüpfen;
+- **Reflexionsimpulse** halten inne: Wo stehen wir, was haben wir herausgefunden, wie geht es weiter?
+
+Steuernde Impulse können vier Richtungen haben: [[zabka22 156–157]]
+
+| Richtung | Beispiele für Impulse |
+|---|---|
+| **zum Text** | nach der Textstelle fragen, am Text begründen lassen, Zusammenhänge herstellen lassen, ein Zwischenergebnis formulieren lassen |
+| **zur Gruppe** | an einen anderen Beitrag anknüpfen lassen, nach Zustimmung oder Widerspruch fragen, verschiedene Positionen vergleichen |
+| **zum Kind selbst** | nach Vorwissen, Gefühlen, Meinungen fragen; fragen, ob eine Deutung einleuchtet oder zu weit hergeholt wirkt |
+| **zur Sprache** | um treffendere Wörter bitten, um eine Vermutung oder Begründung bitten, um zusammenhängendes Sprechen bitten |
+
+Wer eine bestimmte Deutung anstrebt, muss nicht enger fragen: Hilfreich ist, eine gute Antwort aufzugreifen und „noch mehr“ statt „etwas anderes“ zu verlangen und nach abweichenden Sichtweisen zu fragen, statt das erste passende Ergebnis abzuhaken. [[zabka22 162–163]]
+
+### Abgrenzung: das fragend-entwickelnde Gespräch [[spin10 204–205]]
+Im fragend-entwickelnden Gespräch hat die Lehrkraft eine Deutung als Ziel und führt mit Fragen schrittweise dorthin. Gedacht war das als Anregung zum eigenen Nachdenken. In der Praxis erleben Kinder es oft als Gängelung und rätseln, was die Lehrkraft hören will – Zabka nennt das „pseudo-mäeutisch“. Langsamer denkende und zurückhaltende Kinder kommen kaum zum Zug, weil die Antwort meist schon gefallen ist. Spinner rät deshalb, die Methode sparsam und in Verbindung mit anderen einzusetzen. [[spin10 204–205]] Seit 2010 zählt Spinner das literarische Gespräch zu den Methoden, nicht mehr zu den Aspekten literarischen Lernens. [[zabka22 39]]
+
 ### Literarische Gespräche in der Grundschule einführen [[ohlsen17 28–29]]
 - **Zuhören üben:** Viele Kinder haben jahrelang gelernt, sich zu melden und nicht „reinzureden“. Fehlen noch Gesprächskompetenzen, helfen vorab Übungen zum aktiven Zuhören, etwa Bilddiktat oder stummes Malen. [[ohlsen17 28–29]]
 - **Erste Runde vereinfachen:** Nach Härle wählt jede und jeder ein Wort oder eine Zeile aus dem Text und nennt sie, ohne die Wahl zu begründen. [[ohlsen17 28]]
@@ -85,6 +121,8 @@ Ein Ablauf für Gedichte in Anlehnung an das Heidelberger Modell, mit Karten in 
 - Die Lehrkraft lenkt auf eine vorher festgelegte Deutung hin. [[ohlsen17 28]]
 - Alle schwierigen Wörter werden vorab geklärt – das nimmt dem Gespräch seinen Anlass. [[steinb10 9]]
 - Ein Text wird gewählt, der nur eine Botschaft transportiert und keine Fragen offenlässt. [[steinb10 7]]
+- Immer engere Fragen, bis die erwartete Antwort fällt – die Kinder raten dann nur noch, was gemeint ist. [[spin10 205]] [[zabka22 162]]
+- Nach dem ersten passenden Beitrag ist Schluss; weitere Sichtweisen werden nicht mehr erfragt. [[zabka22 163]]
 
 ## Bilder
 ![Literarisches Gespräch](deutsch/literarisches-gespraech.svg)
@@ -93,4 +131,5 @@ Ein Ablauf für Gedichte in Anlehnung an das Heidelberger Modell, mit Karten in 
 - literarisches Gespräch: gemeinsame, offene Suche nach Sinnmöglichkeiten eines Textes [[steinb10 9]]
 - erste Runde: Jede und jeder äußert sich reihum kurz zum Text [[steinb10 8]]
 - Schlussrunde: alle äußern sich abschließend, als Spiegel der ersten Runde [[steinb10 9]]
+- Schreibgespräch: schriftliches Gespräch auf einem gemeinsamen Papierbogen, ohne zu sprechen [[spin10 204]]
 - partizipierende Leitung: Die Lehrkraft leitet und beteiligt sich zugleich mit eigenen Beiträgen [[steinb10 3]]
