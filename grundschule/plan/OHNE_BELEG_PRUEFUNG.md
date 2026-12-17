@@ -165,6 +165,14 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | schulgarten | nuetzlinge.md | 9 | 1 | 3 | 5 |
 | schulgarten | obst-beeren.md | 6 | 0 | 3 | 3 |
 | schulgarten | schulgarten-gestalten.md | 5 | 0 | 1 | 4 |
+| sachunterricht | nutzpflanzen.md (Sachinfo, Hinweis, Ideen) | 10 | 0 | 9 | 1 |
+| sachunterricht | nutzpflanzen.md | 7 | 0 | 0 | 7 |
+| sachunterricht | landwirtschaft.md (Sachinfo, Steckbrief, Versuch, Idee) | 6 | 0 | 5 | 1 |
+| sachunterricht | landwirtschaft.md | 9 | 0 | 0 | 9 |
+| sachunterricht | nahrungskette.md (Sachinfo) | 6 | 0 | 4 | 2 |
+| sachunterricht | nahrungskette.md | 9 | 0 | 0 | 9 |
+| sachunterricht | wald.md (Sachinfo, Exkursion: Belege und Satzteile) | 7 | 0 | 4 | 3 |
+| sachunterricht | wald.md | 8 | 0 | 0 | 8 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -227,6 +235,16 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | bfn731 | Nehring & Rabitsch (2025): Gebietsfremde Gefäßpflanzen in Deutschland (BfN-Schriften 731) | lebensraeume-biotope |
 | lflsf | LfL Bayern (2024): Schwebfliegen in der Agrarlandschaft | nuetzlinge |
 | slkern | Wilcke (2006), Sächs. Landesanstalt für Landwirtschaft: Lagerung von Kernobst | obst-beeren |
+| spstae | Lexikon der Biologie (Spektrum): Stärkepflanzen | nutzpflanzen |
+| tschnv45 | TierSchNutztV § 45 (gesetze-im-internet.de) | landwirtschaft |
+| thoeko | Thünen-Institut (2019): Was der Ökolandbau für Umwelt und Gesellschaft leistet | landwirtschaft |
+| nabufl | NABU: Vogelporträt Feldlerche | landwirtschaft |
+| sglnk | Lexikon der Geowissenschaften (Spektrum): Nahrungskette | nahrungskette |
+| sknn | Kompaktlexikon der Biologie (Spektrum): Nahrungsnetz | nahrungskette |
+| sglmyk | Lexikon der Geowissenschaften (Spektrum): Mykorrhiza | wald |
+| nlgazk | NLGA: Merkblatt Zecken für Kindergemeinschaftseinrichtungen | wald |
+| bnatsg44 | BNatSchG §§ 7, 44 | wald |
+| bartschv | BArtSchV Anlage 1 (Weinbergschnecke) | wald |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -258,6 +276,9 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - werken/schneiden-kleben.md: „Lösemittelhaltige Kleber gehören nicht in die Grundschule“ – die Handreichung setzt Alleskleber ein (Gefahrstoffverordnung beachten); laut GUV-SI 8037 nur mit ausreichender Lüftung und sofort verschließen.
 - schulgarten/gemueseanbau.md: Tabelle „Gemüse nach Pflanzenteilen“: Radieschen und Rote Bete als „Wurzel“ – botanisch Hypokotylknollen (Lexikon der Biologie: Sproßknolle i. w. S.); jetzt die Einteilung des Buchs (Wurzel- und Sprossgemüse, Blatt-, Fruchtgemüse).
 - schulgarten/schulgarten-gestalten.md: Beetbreite „höchstens etwa 1,20 m“ – das Buch nennt für Schulbeete die doppelte Armlänge der Schüler (bei Grundschulkindern weniger); jetzt Buchwortlaut.
+- sachunterricht/landwirtschaft.md (Sachinfo, Steckbrief, Versuch, Idee): Steckbrief Feldlerche: „die meisten Feldlerchen ziehen im Herbst nach Südwesteuropa (die Fibel nennt sie „Standvogel“)“ – nach NABU Standvogel und Kurzstreckenzieher, häufig überwinternd bei uns, teilweise Ausweichen nach Süden; die Fibel lag also nicht falsch.
+- sachunterricht/landwirtschaft.md (Sachinfo, Steckbrief, Versuch, Idee): Kleingruppenhaltung: Frist und Härtefall nach § 45 TierSchNutztV gelten für Anlagen, die vor dem 22.04.2016 genehmigt oder in Benutzung genommen wurden.
+- sachunterricht/nahrungskette.md (Sachinfo): „Eine Nahrungskette beginnt immer mit einer Pflanze“ – Destruenten-Nahrungsketten beginnen beim abgestorbenen Bestandsabfall (Kompaktlexikon der Biologie); grüne Pflanzen sind die typischen Produzenten.
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -1553,3 +1574,87 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Differenzierung: - **Hilfen:** Vorgezeichneter Plan, Symbole, Materialkarten.
 - Differenzierung: - **Fördern:** Elemente im Garten benennen und einem Nutzungsraum zuordnen.
 - Differenzierung: - **Fordern:** Maßstabsplan zeichnen, Standortanalyse.
+
+### sachunterricht/nutzpflanzen.md (Sachinfo, Hinweis, Ideen)
+
+- Sachinfo „Von der Pflanze zur Nahrung“ (ersetzt): **Nutzpflanzen** liefern Nahrung, Futter, Rohstoffe oder Energie.
+- Sachinfo „Getreide“ (ersetzt): Getreide sind **Gräser**, deren Körner wir essen. Aus ihnen entstehen **Mehl, Brot, Nudeln, Flocken, Bier**.
+- Sachinfo „Getreide“: **Vom Korn zum Brot:** säen – wachsen – ernten (Mähdrescher) – mahlen (Mühle) – Teig kneten – backen (Bäckerei).
+- Sachinfo „Kartoffel“ (ersetzt): Botanisch ist die Knolle ein Speicherorgan an unterirdischen Ausläufern, nicht die Frucht. Auch die grünen Beeren, grünen Pflanzenteile und grünen Stellen der Knolle sind **giftig** (Solanin). Im Frühjahr werden **Saatkartoffeln** gelegt; aus einer wachsen viele neue Knollen, die im Spätsommer und Herbst geerntet werden.
+- Sachinfo „Weitere Nutzpflanzen“ (ersetzt): **Zuckerrübe** (Zucker), **Raps** (Öl), **Sonnenblume** (Öl), **Lein** (Leinöl, Stoff), **Hülsenfrüchte** (Erbse, Bohne, Linse – Eiweiß). Auch Gemüse und Obst, Kräuter, Gewürze, Tee.
+- Sachinfo „Pflanzenschutz“ (ersetzt): … genauer legen sie ihre Eier in Schädlinge wie Weiße Fliegen oder Blattläuse, und die Larven entwickeln sich darin.
+- Unterrichtsideen, Hinweis zur Leckerfibel (Teil gestrichen): … am Herd und mit heißem Essigwasser oder kochendem Fruchtaufstrich arbeiten nur Erwachsene.
+- Weitere Ideen (ersetzt): **Kartoffeln anpflanzen im Schulgarten oder in einem Eimer:** Pflanzen, häufeln, ernten. / **Mühlenbesuch** oder Bäckerei. / **Getreide-Fühlkiste:** Körner und Ähren unterscheiden.
+
+### sachunterricht/nutzpflanzen.md
+
+- Typische Fehler: - Kartoffeln werden für Wurzeln gehalten (es sind Sprossknollen).
+- Typische Fehler: - Mehl „wächst“ – der Weg vom Korn wird nicht gesehen.
+- Unterrichtsideen / Weitere Ideen: - **Brot-Tag:** Brot backen, verschiedene Brote vergleichen.
+- Unterrichtsideen / Weitere Ideen: - **Kartoffelküche:** Kartoffeln auf viele Arten zubereiten, Sorten verkosten.
+- Unterrichtsideen / Weitere Ideen: - **Nutzpflanzenweg:** Vom Feld zum Teller als Wandfries.
+- Unterrichtsideen / Weitere Ideen: - **Kartoffeldruck:** Stempel aus Kartoffeln.
+- Unterrichtsideen / Weitere Ideen: - **Getreidefeld besuchen:** Landwirt kommt, erklärt Ernte.
+
+### sachunterricht/landwirtschaft.md (Sachinfo, Steckbrief, Versuch, Idee)
+
+- Sachinfo „Der Code auf dem Ei“ (ersetzt): Seit dem 1. Januar 2026 ist die Kleingruppenhaltung in Deutschland nicht mehr erlaubt; nur mit einer behördlichen Härtefall-Genehmigung dürfen bestehende Anlagen noch höchstens bis Ende 2028 genutzt werden (Tierschutz-Nutztierhaltungsverordnung).
+- Sachinfo „Tierwohl und Tierschutz“: Das Thema eignet sich, um mit Kindern über **Tierwohl** und **Konsum** zu sprechen – sachlich informieren, ohne zu moralisieren oder Schuldgefühle auszulösen.
+- Sachinfo „Ökolandbau“ (ersetzt): Kritisch wird angemerkt, dass der Ökolandbau je Hektar meist weniger erntet und für dieselbe Menge Lebensmittel mehr Fläche braucht.
+- Steckbrief Feldlerche (ersetzt): Lebensweise: Bodenbrüter; die meisten Feldlerchen ziehen im Herbst nach Südwesteuropa (die Fibel nennt sie „Standvogel“)
+- Versuch „Butter selbst herstellen“ (ersetzt): Ohne Rührgerät geht es auch im fest verschlossenen Schraubglas: kräftig schütteln, bis sich Butter und Buttermilch trennen.
+- Weitere Ideen (ersetzt): **Milchprodukte-Werkstatt:** Butter, Quark, Joghurt herstellen.
+
+### sachunterricht/landwirtschaft.md
+
+- Typische Fehler: - Milch „kommt aus dem Supermarkt“ – der Weg vom Hof wird nicht gesehen.
+- Versuche / Ist das Ei noch frisch? [[lef 47]]: Zusätzlich rohe Eier aufschlagen (Schale, Hagelschnur, Eiweiß, Dotter) und hart gekochte Eier aufschneiden, um die Luftkammer zu finden. Nach dem Anfassen roher Eier Hände waschen.
+- Versuche / Getreide keimen lassen [[laf 11]]: Weizen- oder Gerstenkörner auf feuchter Watte keimen lassen und täglich beobachten.
+- Unterrichtsideen / Weitere Ideen: - **Bauernhofbesuch (Lernort Bauernhof):** Tiere und Maschinen kennenlernen, Fragen an Landwirtinnen und Landwirte stellen.
+- Unterrichtsideen / Weitere Ideen: - **Getreide-Ausstellung:** Ähren und Körner sammeln, mit den Steckbriefen bestimmen.
+- Unterrichtsideen / Weitere Ideen: - **Eier-Detektive:** Eiercodes im Supermarkt entschlüsseln und Haltungsformen vergleichen.
+- Unterrichtsideen / Weitere Ideen: - **Bio-Siegel suchen:** Verpackungen mitbringen und nach EU-Bio-Logo und deutschem Bio-Siegel sortieren.
+- Unterrichtsideen / Weitere Ideen: - **Landwirtschaft in Zahlen:** Diagramme zur Flächennutzung zeichnen.
+- Unterrichtsideen / Weitere Ideen: - **Tiere im Dorf:** Welche Nutztiere gibt es in der Umgebung?
+
+### sachunterricht/nahrungskette.md (Sachinfo)
+
+- Sachinfo, Einleitung (ersetzt): In der Natur sind Lebewesen durch **Nahrungsbeziehungen** verbunden. Eine **Nahrungskette** zeigt, wie Energie von Pflanzen zu Tieren übertragen wird. Sie beginnt immer mit einer **Pflanze** (Erzeuger, **Produzent**), die mit Sonnenlicht Nahrung herstellt (**Fotosynthese**, eigenes Thema). Dann folgen **Konsumenten** (Pflanzenfresser, Fleischfresser); dazu kommen **Destruenten** (Zersetzer: Pilze, Bakterien, Würmer):
+- Sachinfo: Der Pfeil bedeutet „wird gefressen von“.
+- Sachinfo „Nahrungsnetz“ (ersetzt): In der Natur sind Ketten **verknüpft**: Ein Tier hat mehrere Nahrungsquellen und mehrere Fressfeinde. Das **Nahrungsnetz** zeigt Abhängigkeiten. Fällt eine Art weg, hat das Folgen für viele andere.
+- Sachinfo „Gleichgewicht“ (ersetzt): Räuber und Beute beeinflussen sich: Gibt es viele Mäuse, haben Füchse und Eulen genug Futter und bekommen mehr Junge. Im **Gleichgewicht** schwankt die Zahl der Tiere um einen Mittelwert: viele Mäuse → mehr Füchse und Eulen → weniger Mäuse → weniger Füchse und Eulen. Fällt ein Glied weg, gerät das Netz durcheinander. Menschen können das Gleichgewicht **stören** (Jagd, Lebensraumverlust, eingeschleppte Arten).
+- Sachinfo „Artenvielfalt und Artenschutz“ (ersetzt): **Biodiversität** ist die Vielfalt von Arten, Lebensräumen und Genen. Viele Arten sind gefährdet; sie stehen auf der **Roten Liste**. Artenschutz: Lebensräume erhalten, Naturschutzgebiete, nachhaltig wirtschaften, Pestizide reduzieren, Zugvögel schützen, Wiederansiedlung (z. B. **Luchs im Harz**), Rückkehr des **Wolfs**.
+- Sachinfo „Falsche Vorstellungen“ (doppelt): „Raubtiere sind böse“ stimmt nicht: Sie sind Teil des Gleichgewichts. „Tiere füttern hilft immer“ – Wildtiere sollten nicht gefüttert werden.
+
+### sachunterricht/nahrungskette.md
+
+- Unterrichtsideen / Weitere Ideen: - **Nahrungsnetz des Waldes legen:** Mit den Nahrungsbeziehungen aus der Waldfibel (Tabelle in der Sachinfo) Karten legen und mit Pfeilen verbinden, z. B. Haselnuss → Eichhörnchen → Baummarder, Haselnuss → Maus → Waldkauz.
+- Unterrichtsideen / Weitere Ideen: - **Nahrungsnetz-Spiel mit Wollknäuel:** Kinder sind Pflanzen und Tiere, verbinden sich mit Wollfäden.
+- Unterrichtsideen / Weitere Ideen: - **Rote-Liste-Plakat zu Tieren der Region:** Gefährdete Arten recherchieren.
+- Unterrichtsideen / Weitere Ideen: - **Nahrungskettenkarten:** Eigene Ketten legen und erklären.
+- Unterrichtsideen / Weitere Ideen: - **Wer frisst was im Teich/Wald/Wiese?** Lebensraumspezifische Netze.
+- Unterrichtsideen / Weitere Ideen: - **Spurensuche und Gewölle:** Eulengewölle zerlegen (Fachhandel) und Beutetiere bestimmen.
+- Unterrichtsideen / Weitere Ideen: - **Artenschutz-Projekt:** Nistkästen, Blühstreifen, Laubhaufen.
+- Unterrichtsideen / Weitere Ideen: - **Gleichgewichts-Simulation:** Mit Bohnen und Würfeln Räuber-Beute-Zahlen spielen.
+- Unterrichtsideen / Weitere Ideen: - **Tierporträts:** Steckbrief mit Nahrung und Fressfeinden.
+
+### sachunterricht/wald.md (Sachinfo, Exkursion: Belege und Satzteile)
+
+- Sachinfo „Kreislauf im Wald“ (ersetzt): Der Fachbegriff **Mykorrhiza** steht nicht in den Broschüren.
+- Sachinfo „Verhalten im Wald“ (Satzteil): Bei Gewitter nicht unter Bäumen Schutz suchen.
+- Exkursion Naturentdecker, Vorbereitung (Satz): Dafür gibt es die zusätzliche Tüte „Körper“ mit Aufträgen zum Gleichgewichts- und Temperatursinn.
+- Exkursion Memory, Achtung (ersetzt): Federn heimischer Wildvögel darf man nach dem Bundesnaturschutzgesetz grundsätzlich nicht mitnehmen, und die Weinbergschnecke ist besonders geschützt; leere Häuser vorher prüfen, ob nicht doch etwas darin wohnt.
+- Exkursion Barfußpfad, Achtung (ersetzt): Den Untergrund vorher auf Scherben, Dornen und spitze Äste absuchen; nach dem Waldtag den Körper auf Zecken absuchen.
+- Regeln für alle Spiele (ersetzt): Vor dem Essen Hände waschen; nach dem Waldtag auf Zecken absuchen.
+- Exkursion Barfußpfad, Ablauf (Satz): Wer nicht barfuß gehen kann oder möchte (Kälte, Verletzung, Unsicherheit), geht in Socken oder Schuhen mit – barfuß bleibt das Ziel.
+
+### sachunterricht/wald.md
+
+- Sachinfo / Forstwirtschaft und Nachhaltigkeit [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]: - Das Begleitheft betont, dass der deutsche Wald ein seit Jahrhunderten genutzter **Kulturwald** und keine Plantage sei: viele heimische Baumarten, meist Naturverjüngung ohne Kahlschlag, Produktionszeiten über 100 Jahre, keine flächige Düngung. Das ist die Sicht der Forstwirtschaft; Naturschutzverbände bewerten manche Waldbewirtschaftung kritischer.
+- Exkursion / Varianten: - Nur einzelne Tüten ausgeben (z. B. nur Hören und Riechen) oder die Tüte „Körper“ ergänzen.
+- Exkursion / Achtung: > Nichts probieren oder in den Mund nehmen; Tiere nur anschauen. Zum Riechen und Ertasten nur Dinge weitergeben, die die Lehrkraft freigegeben hat – keine Pilze, keine unbekannten Pflanzen, nichts Stacheliges. Den Geschmackssinn lässt das Spiel bewusst aus.
+- Exkursion / Vorbereitung: - Im Arbeitsblatt-Baustein „Wald-Bingo“ zieht jede Karte ihre Motive in eigener Reihenfolge; mehr Motive als Felder wählen, damit die Karten verschieden sind.
+- Exkursion / Achtung: > Gefundene Tiere und Pflanzen werden nur angekreuzt, nicht gepflückt oder eingesammelt. Das Feld „Müll“ heißt: zeigen statt anfassen – Glasscherben oder Spritzen kann es auch im Wald geben.
+- Exkursion / Vorbereitung: - Gut findbare Farben: Dunkelgrün, Hellgrün, Gelb, Orange, Rot, Hellbraun, Dunkelbraun, Grau, Schwarz, Weiß; Rosa und Lila eher im Frühling und Sommer.
+- Exkursion / Achtung: > Nur sammeln, was am Boden liegt, und die Fundstücke nach dem Raten wieder zurücklegen.
+- Exkursion / Regeln für alle Spiele: - Fundstücke nach dem Spiel wieder in den Wald zurücklegen; nichts probieren oder in den Mund nehmen.

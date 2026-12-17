@@ -11451,5 +11451,214 @@
       "url": "https://publikationen.sachsen.de/bdb/artikel/13804/documents/16049"
     },
     "web": true
+  },
+  {
+    "id": "spstae",
+    "kurz": "Lexikon der Biologie: Stärkepflanzen",
+    "titel": "Stärkepflanzen",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/staerkepflanzen/63333",
+    "apa": {
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "url": "https://www.spektrum.de/lexikon/biologie/staerkepflanzen/63333"
+    },
+    "web": true
+  },
+  {
+    "id": "tschnv45",
+    "kurz": "TierSchNutztV § 45",
+    "titel": "Tierschutz-Nutztierhaltungsverordnung, § 45 Übergangsregelungen",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/tierschnutztv/__45.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "zusatz": "Tierschutz-Nutztierhaltungsverordnung (TierSchNutztV), § 45 Abs. 4; abgerufen am 17.12.2026",
+      "url": "https://www.gesetze-im-internet.de/tierschnutztv/__45.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "thoeko",
+    "kurz": "Thünen-Institut: Leistungen des Ökolandbaus",
+    "titel": "Was der Ökolandbau für Umwelt und Gesellschaft leistet (Pressemitteilung)",
+    "autoren": "",
+    "verlag": "Johann Heinrich von Thünen-Institut",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://idw-online.de/de/news709229",
+    "apa": {
+      "org": "Johann Heinrich von Thünen-Institut",
+      "zusatz": "Pressemitteilung vom 21.01.2019 zum Thünen Report 65 (Sanders & Heß); abgerufen am 17.12.2026",
+      "url": "https://idw-online.de/de/news709229"
+    },
+    "web": true
+  },
+  {
+    "id": "nabufl",
+    "kurz": "NABU: Feldlerche",
+    "titel": "Feldlerche – Vogelporträt",
+    "autoren": "",
+    "verlag": "NABU – Naturschutzbund Deutschland",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/tiere-und-pflanzen/voegel/portraets/feldlerche/",
+    "apa": {
+      "org": "NABU – Naturschutzbund Deutschland",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.nabu.de/tiere-und-pflanzen/voegel/portraets/feldlerche/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "sglnk",
+    "kurz": "Lexikon der Geowissenschaften: Nahrungskette",
+    "titel": "Nahrungskette",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "2000",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/geowissenschaften/nahrungskette/10940",
+    "apa": {
+      "org": "Lexikon der Geowissenschaften",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "url": "https://www.spektrum.de/lexikon/geowissenschaften/nahrungskette/10940"
+    },
+    "web": true
+  },
+  {
+    "id": "sknn",
+    "kurz": "Kompaktlexikon der Biologie: Nahrungsnetz",
+    "titel": "Nahrungsnetz",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "2001",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie-kompakt/nahrungsnetz/7998",
+    "apa": {
+      "org": "Kompaktlexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "url": "https://www.spektrum.de/lexikon/biologie-kompakt/nahrungsnetz/7998"
+    },
+    "web": true
+  },
+  {
+    "id": "sglmyk",
+    "kurz": "Lexikon der Geowissenschaften: Mykorrhiza",
+    "titel": "Mykorrhiza",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "2000",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/geowissenschaften/mykorrhiza/10881",
+    "apa": {
+      "org": "Lexikon der Geowissenschaften",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 17.12.2026",
+      "url": "https://www.spektrum.de/lexikon/geowissenschaften/mykorrhiza/10881"
+    },
+    "web": true
+  },
+  {
+    "id": "nlgazk",
+    "kurz": "NLGA: Zecken – Merkblatt für Kindergemeinschaftseinrichtungen",
+    "titel": "Merkblatt mit Hinweisen für Kindergemeinschaftseinrichtungen zum Schutz vor Zecken",
+    "autoren": "",
+    "verlag": "Niedersächsisches Landesgesundheitsamt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nlga.niedersachsen.de/download/169617/Merkblatt_mit_Hinweisen_fuer_Kindergemeinschaftseinrichtungen.pdf",
+    "apa": {
+      "org": "Niedersächsisches Landesgesundheitsamt",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.nlga.niedersachsen.de/download/169617/Merkblatt_mit_Hinweisen_fuer_Kindergemeinschaftseinrichtungen.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bnatsg44",
+    "kurz": "BNatSchG §§ 7, 44",
+    "titel": "Bundesnaturschutzgesetz, § 7 (Begriffsbestimmungen) und § 44 (Vorschriften für besonders geschützte Tier- und Pflanzenarten)",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/bnatschg_2009/__44.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "zusatz": "Bundesnaturschutzgesetz (BNatSchG), § 7 Abs. 2 Nr. 13 und § 44 Abs. 2; abgerufen am 17.12.2026",
+      "url": "https://www.gesetze-im-internet.de/bnatschg_2009/__44.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bartschv",
+    "kurz": "BArtSchV Anlage 1",
+    "titel": "Bundesartenschutzverordnung, Anlage 1 (besonders und streng geschützte Arten)",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/bartschv_2005/anlage_1.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "zusatz": "Bundesartenschutzverordnung (BArtSchV), Anlage 1: Helix pomatia; abgerufen am 17.12.2026",
+      "url": "https://www.gesetze-im-internet.de/bartschv_2005/anlage_1.html",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]

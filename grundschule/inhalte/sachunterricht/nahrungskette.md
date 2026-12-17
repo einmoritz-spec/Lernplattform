@@ -5,15 +5,13 @@ klassen: 3, 4
 kurz: Wer frisst wen? Nahrungsbeziehungen, Gleichgewicht in der Natur und Schutz bedrohter Arten.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-3, th26-s-4, th15-s-6, pr-nawi-tb5, pr-nawi-dah3
 bild: sachunterricht/nahrungskette.svg
-buch: lkb 132–133 | wrb 96–97, 130–131 | wf 13, 17, 21, 29, 33, 37, 41, 53, 55, 57, 61, 65, 69, 71, 73, 75, 76, 80–81, 89 | gaf 55, 57–58, 65, 69, 76–77
+buch: lkb 117, 132–133 | wrb 96–97, 130–131 | wf 13, 17, 21, 29, 33, 37, 41, 53, 55, 57, 61, 65, 69, 71, 73, 75, 76, 80–81, 89 | gaf 55, 57–58, 65, 69, 76–77 | sglnk 1 | sknn 1
 schlagworte: Nahrungskette, Nahrungsnetz, Produzent, Pflanzenfresser, Fleischfresser, Allesfresser, Räuber, Beute, Gleichgewicht, Artenschutz, Rote Liste, Biodiversität, Wolf, Luchs
 ---
 ## Sachinfo
-In der Natur sind Lebewesen durch **Nahrungsbeziehungen** verbunden. Eine **Nahrungskette** zeigt, wie Energie von Pflanzen zu Tieren übertragen wird. Sie beginnt immer mit einer **Pflanze** (Erzeuger, **Produzent**), die mit Sonnenlicht Nahrung herstellt (**Fotosynthese**, eigenes Thema). Dann folgen **Konsumenten** (Pflanzenfresser, Fleischfresser); dazu kommen **Destruenten** (Zersetzer: Pilze, Bakterien, Würmer): [[ohne Beleg]]
+Eine **Nahrungskette** ist eine Abfolge von Organismen, die bezüglich ihrer Ernährung direkt voneinander abhängig sind. Grüne Pflanzen ernähren sich durch Fotosynthese selbst und bauen als **Produzenten** organische Substanz auf, die von **Konsumenten** verwertet wird; **Zersetzer (Destruenten)** verwandeln abgestorbene organische Substanz wieder in die Ausgangsbestandteile zurück. Verbunden sind die Glieder über den Energiefluss. [[sglnk 1]] Nicht jede Kette beginnt bei einer lebenden Pflanze: Destruenten-Nahrungsketten beginnen beim abgestorbenen Bestandsabfall. [[sknn 1]] Beispiele:
 
 *Gras → Maus → Schlange → Bussard*, *Haselnuss → Maus → Waldkauz*
-
-Der Pfeil bedeutet „wird gefressen von“. [[ohne Beleg]]
 
 ### Produzenten, Konsumenten, Destruenten – am Beispiel Garten [[lkb 132]]
 Gärten sind Ökosysteme, in denen Pflanzen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse aufbauen (**Produzenten**), die von Tieren und vom Menschen teilweise als Nahrung aufgenommen und verbraucht wird (**Konsumenten**). Tierische und pflanzliche Abfälle werden schließlich von Tieren zerkleinert und von Mikroorganismen (Bakterien und Pilzen) zu Kohlenstoffdioxid, Wasser und Mineralstoffen abgebaut (**Zersetzer/Destruenten** bzw. Reduzenten). Betrieben wird dieses System durch die Energie der Sonne. [[lkb 133]]
@@ -34,10 +32,10 @@ Zu den **Destruenten** gehören abbauende Organismen, die sich von abgestorbener
 - **Feinde der Blattlaus:** Ein einziger Marienkäfer vertilgt pro Tag durchschnittlich 50 Blattläuse. Auch die Larven der Florfliege haben Blattläuse zum Fressen gern. Die Schlupfwespe sticht die Blattlaus und deponiert ihren eigenen Nachwuchs in deren Körper. Die Larve frisst die Laus dann innerlich auf. [[gaf 76–77]]
 
 ### Nahrungsnetz
-In der Natur sind Ketten **verknüpft**: Ein Tier hat mehrere Nahrungsquellen und mehrere Fressfeinde. Das **Nahrungsnetz** zeigt Abhängigkeiten. Fällt eine Art weg, hat das Folgen für viele andere. [[ohne Beleg]]
+Ein **Nahrungsnetz** ist ein System aus zahlreichen miteinander verbundenen Nahrungsketten: Ein Pflanzenfresser verzehrt meist mehrere Pflanzenarten, ein Räuber ernährt sich von verschiedenen Beutetieren. Durch diese Nahrungsbeziehungen sind viele Arten einer Lebensgemeinschaft verbunden. [[sknn 1]]
 
 ### Gleichgewicht
-Räuber und Beute beeinflussen sich: Gibt es viele Mäuse, haben Füchse und Eulen genug Futter und bekommen mehr Junge. Im **Gleichgewicht** schwankt die Zahl der Tiere um einen Mittelwert: viele Mäuse → mehr Füchse und Eulen → weniger Mäuse → weniger Füchse und Eulen. Fällt ein Glied weg, gerät das Netz durcheinander. Menschen können das Gleichgewicht **stören** (Jagd, Lebensraumverlust, eingeschleppte Arten). [[ohne Beleg]]
+Zwischen Produzenten und Konsumenten stellt sich in der Regel ein **ökologisches Gleichgewicht** ein; in natürlichen Lebensgemeinschaften bilden die Nahrungsketten ein komplexes Netzwerk. [[sglnk 1]]
 
 ### Wer frisst was im Wald? [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]
 Die Waldfibel nennt viele Nahrungsbeziehungen, aus denen sich ein Nahrungsnetz des Waldes legen lässt:
@@ -74,10 +72,7 @@ Die Waldfibel nennt viele Nahrungsbeziehungen, aus denen sich ein Nahrungsnetz d
 - 25 % des deutschen Waldes sind geschützt nach Natura 2000. [[wf 89]]
 
 ### Artenvielfalt und Artenschutz
-**Biodiversität** ist die Vielfalt von Arten, Lebensräumen und Genen. Viele Arten sind gefährdet; sie stehen auf der **Roten Liste**. Artenschutz: Lebensräume erhalten, Naturschutzgebiete, nachhaltig wirtschaften, Pestizide reduzieren, Zugvögel schützen, Wiederansiedlung (z. B. **Luchs im Harz**), Rückkehr des **Wolfs**. [[ohne Beleg]]
-
-### Falsche Vorstellungen
-„Raubtiere sind böse“ stimmt nicht: Sie sind Teil des Gleichgewichts. „Tiere füttern hilft immer“ – Wildtiere sollten nicht gefüttert werden. [[ohne Beleg]]
+Der Begriff **Biodiversität** umfasst die genetische Variabilität innerhalb der Arten, die Vielfalt der Arten selbst und die Vielfalt der Lebensräume bzw. Ökosysteme. Biologische Vielfalt ist weltweit gefährdet. [[lkb 117]]
 
 > Zersetzer (Pilze, Bakterien, Regenwürmer) schließen den Kreislauf: Sie machen aus toten Pflanzen und Tieren wieder Nährstoffe für Pflanzen.
 
@@ -101,17 +96,6 @@ Die Waldfibel nennt viele Nahrungsbeziehungen, aus denen sich ein Nahrungsnetz d
 ### Aus dem Waldrandbuch [[wrb 97, 130]]
 - **Schnecken schmecken Igeln:** Unter einem weißen Tuch liegen eine Pflanze, eine Schnecke und ein Uhu (Fingerpuppen). Die Kinder legen mit der Pflanze und den Tieren eine Nahrungskette: Am Anfang steht die Pflanze, diese wird von der Schnecke gefressen, die Schnecke dient dem Igel als Nahrung, der Uhu ernährt sich u. a. von Igeln. Danach Bewegungsspiel »Stachelkugel gegen Feinde«: Ruft der Uhu »Huhu«, gehen alle Kinder in die Hocke und kauern sich zusammen. [[wrb 96]]
 - **Grünspecht und Ameise:** Die Nahrungsbeziehung Ameise – Grünspecht – Uhu besprechen und mit Spieltieren auf dem Tuch nachlegen. Die Lieblingsspeise des Grünspechts sind Ameisen, Ameiseneier, Ameisenlarven und die Puppen der Ameisen. Danach Fangspiel: Ein Kind ist der Grünspecht, die anderen sind Ameisen; eine gefangene Ameise verwandelt sich in einen Grünspecht. [[wrb 131]]
-
-### Weitere Ideen
-- **Nahrungsnetz des Waldes legen:** Mit den Nahrungsbeziehungen aus der Waldfibel (Tabelle in der Sachinfo) Karten legen und mit Pfeilen verbinden, z. B. Haselnuss → Eichhörnchen → Baummarder, Haselnuss → Maus → Waldkauz. [[ohne Beleg]]
-- **Nahrungsnetz-Spiel mit Wollknäuel:** Kinder sind Pflanzen und Tiere, verbinden sich mit Wollfäden. [[ohne Beleg]]
-- **Rote-Liste-Plakat zu Tieren der Region:** Gefährdete Arten recherchieren. [[ohne Beleg]]
-- **Nahrungskettenkarten:** Eigene Ketten legen und erklären. [[ohne Beleg]]
-- **Wer frisst was im Teich/Wald/Wiese?** Lebensraumspezifische Netze. [[ohne Beleg]]
-- **Spurensuche und Gewölle:** Eulengewölle zerlegen (Fachhandel) und Beutetiere bestimmen. [[ohne Beleg]]
-- **Artenschutz-Projekt:** Nistkästen, Blühstreifen, Laubhaufen. [[ohne Beleg]]
-- **Gleichgewichts-Simulation:** Mit Bohnen und Würfeln Räuber-Beute-Zahlen spielen. [[ohne Beleg]]
-- **Tierporträts:** Steckbrief mit Nahrung und Fressfeinden. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Räuber-Beute-Spiel (Fangspiel):** Rollen wechseln, Kinder werden zu „Beutetieren“.

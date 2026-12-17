@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Getreide und andere Nutzpflanzen, Grünland und Ackerkräuter, Tiere auf dem Bauernhof, Landtechnik, Ökolandbau und Landwirtschaft in Zahlen.
 lehrplan: lsa-s12-tiere, lsa-s34-konsum, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-ne
 bild: sachunterricht/landwirtschaft/maehdrescher.webp
-buch: laf 6–50, 66, 76–94 | lef 43, 47 | ubaoeko 1
+buch: laf 6–50, 66, 76–94 | lef 43, 47 | ubaoeko 1 | mfj 27, 37 | tschnv45 1 | thoeko 1 | nabufl 1
 schlagworte: Landwirtschaft, Bauernhof, Getreide, Weizen, Gerste, Roggen, Hafer, Mais, Dinkel, Zuckerrübe, Raps, Sonnenblume, Grünland, Ackerkräuter, Beikraut, Feldtiere, Nutztiere, Rind, Schwein, Huhn, Honigbiene, Schaf, Ziege, Rassen, Haltungsform, Eiercode, Tierwohl, Mähdrescher, Traktor, Ökolandbau, Bio-Siegel, Wein, Hopfen, Wintergetreide
 ---
 ## Sachinfo
@@ -71,7 +71,7 @@ Bis auf wenige Ausnahmen trägt jedes Ei in der EU einen aufgedruckten Code, üb
 - 1 bedeutet Freilandhaltung, auch hier teilen sich 9 Hennen 1 m² Stallfläche, haben aber zusätzlich 4 m² Auslauf im Freien.
 - 0 steht für ökologische Haltung. Die Bio-Hennen haben 4 m² Auslauf und mit 6 Tieren je 1 m² den meisten Platz im Stall.
 
-Seit dem 1. Januar 2026 ist die Kleingruppenhaltung in Deutschland nicht mehr erlaubt; nur mit einer behördlichen Härtefall-Genehmigung dürfen bestehende Anlagen noch höchstens bis Ende 2028 genutzt werden (Tierschutz-Nutztierhaltungsverordnung). [[ohne Beleg]]
+Legehennen in Kleingruppenhaltung (Anlagen, die vor dem 22. April 2016 genehmigt oder in Benutzung genommen wurden) durften nur noch bis zum 31. Dezember 2025 gehalten werden; auf Antrag kann die Behörde die Nutzung zur Vermeidung einer unbilligen Härte längstens bis zum 31. Dezember 2028 genehmigen. [[tschnv45 1]]
 
 ### Tierwohl und Tierschutz [[laf 41]]
 Seit 2002 ist der Tierschutz als Staatsziel im Grundgesetz verankert. Der Mensch ist den Tieren zu Schutz und Fürsorge verpflichtet – das gilt für alle Tiere, für Haus-, Wildtiere wie für Tiere aus landwirtschaftlicher Haltung. [[laf 37]]
@@ -79,8 +79,6 @@ Seit 2002 ist der Tierschutz als Staatsziel im Grundgesetz verankert. Der Mensch
 „Art- oder tiergerecht“ bezeichnet eine Haltung, die den Tieren ein ihrer Art und Bedürfnissen entsprechend natürliches Verhalten ermöglicht, etwa durch mehr Bewegungsfreiheit, Auslauf, Weide oder Beschäftigungsmaterial. Im Gegensatz zu „bio“ und „ökologische Landwirtschaft“ sind diese Begriffe nicht geschützt und können frei verwendet werden. Tierhaltung unter höheren Standards ist deutlich teurer. Welche Produkte wir kaufen, beeinflusst deshalb auch, wie Tiere gehalten werden. Damit beim Einkauf einfach zu erkennen ist, wie ein Tier gehalten wurde, wird es in Zukunft eine staatlich verpflichtende Tierhaltungskennzeichnung auf der Verpackung geben. [[laf 39]]
 
 Antibiotika sind für Menschen und Tiere das wichtigste Mittel zur Behandlung von bakteriellen Krankheiten. Mit Vorschriften wird in Deutschland und in der Europäischen Union sichergestellt, dass Antibiotika verantwortungsvoll angewendet und nur dann eingesetzt werden, wenn sie unbedingt notwendig sind. Darüber hinaus können saubere Ställe, medizinische Vorsorge und eine bessere Haltung der Tiere dazu beitragen, dass diese weniger Antibiotika benötigen. [[laf 45]]
-
-Das Thema eignet sich, um mit Kindern über **Tierwohl** und **Konsum** zu sprechen – sachlich informieren, ohne zu moralisieren oder Schuldgefühle auszulösen. [[ohne Beleg]]
 
 ### Gemüse und Obst [[laf 66]]
 Bunt und gesund: Gemüse wächst in Deutschland zumeist im Freiland. Hier nimmt es zwar nur knapp ein Prozent der gesamten Ackerfläche ein. Doch die Vielfalt ist groß und reicht vom Spargel bis zum Kohl. Die Kartoffel wird übrigens nicht zum Gemüse gezählt. Sie nimmt insgesamt fast doppelt so viel Anbaufläche wie das gesamte Gemüse in Deutschland ein. Das meiste Obst in Deutschland wächst an Bäumen: Mit jährlich rund einer Million Tonnen machen Birnen, Kirschen, Pflaumen und vor allem Äpfel fast 90 Prozent der hiesigen Obsternte aus. Mehr dazu: [Nutzpflanzen](#/thema/sachunterricht/nutzpflanzen), [Saison, Region und Klima](#/thema/sachunterricht/saison-region). [[laf 50]]
@@ -108,8 +106,7 @@ Seit 2010 gilt für alle Länder der Europäischen Union verpflichtend das EU-Bi
 
 Eine gute Methode, den Boden langfristig und natürlich mit Nährstoffen zu versorgen, ist der Anbau von Hülsenfrüchten. Zu den Hülsenfrüchten gehören zum Beispiel Erbsen, Bohnen, Linsen, Soja und Lupinen. Sie binden Stickstoff aus der Luft, machen den Boden dadurch fruchtbarer und schützen zugleich das Klima. [[laf 91]]
 
-Die Landfibel nennt den Ökolandbau „eine besonders nachhaltige Anbauweise“ – das ist die Sicht des herausgebenden Ministeriums. Kritisch wird angemerkt, dass der Ökolandbau je Hektar meist weniger erntet und für dieselbe Menge Lebensmittel mehr Fläche braucht. [[ohne Beleg]]
-
+Die Landfibel nennt den Ökolandbau „eine besonders nachhaltige Anbauweise“ – das ist die Sicht des herausgebenden Ministeriums. Eine Auswertung wissenschaftlicher Studien unter Leitung des Thünen-Instituts zeigt Vorteile je Hektar, etwa beim Klimaschutz (im Mittel 1.082 kg weniger CO₂-Äquivalente pro Hektar und Jahr); wegen des niedrigeren Ertragsniveaus im Ökolandbau sind die Klimaschutzleistungen bezogen auf den Ertrag aber vermutlich vergleichbar. [[thoeko 1]]
 
 ### Ökolandbau heute [[ubaoeko 1]]
 2025 wurden 11,4 % der gesamten landwirtschaftlich genutzten Fläche in Deutschland ökologisch bewirtschaftet. Damit liegt der Flächenanteil weiterhin deutlich unter dem 30 %-Ziel der Deutschen Nachhaltigkeitsstrategie.
@@ -342,7 +339,7 @@ Lebenserwartung: bis zu 3 Jahren
 Latein: Alauda arvensis
 bild: sachunterricht/landwirtschaft/feldlerche.webp
 gruppe: Feldtiere
-Lebensweise: Bodenbrüter; die meisten Feldlerchen ziehen im Herbst nach Südwesteuropa (die Fibel nennt sie „Standvogel“) [[ohne Beleg]]
+Lebensweise: Standvogel, Bodenbrüter [[laf 30]]; Standvogel und Kurzstreckenzieher: verbringt häufig den Winter bei uns oder weicht teilweise in den Süden aus [[nabufl 1]]
 Lebenserwartung: bis zu 10 Jahren
 :::
 
@@ -613,7 +610,6 @@ Funktion: Der Mähdrescher wird für die Ernte von Körnerfrüchten wie Getreide
 :::
 
 ## Typische Fehler
-- Milch „kommt aus dem Supermarkt“ – der Weg vom Hof wird nicht gesehen. [[ohne Beleg]]
 - Braune Hühner legen braune Eier – das Gefieder hat in der Regel keinen Einfluss auf die Eierfarbe. [[laf 43]]
 - Mais hat Ähren – Mais bildet Kolben, keine Ähren. [[laf 12]]
 - „Artgerecht“ auf der Packung sei geschützt – im Gegensatz zu „bio“ und „ökologische Landwirtschaft“ ist der Begriff nicht geschützt. [[laf 39]]
@@ -625,17 +621,13 @@ Funktion: Der Mähdrescher wird für die Ernte von Körnerfrüchten wie Getreide
 ### Butter selbst herstellen [[lef 43]]
 Auch Butter und Schlagsahne werden aus Milch gemacht. Butter kann man ganz einfach selbst herstellen, indem man flüssige Sahne mit einem Rührgerät lange kräftig schlägt.
 
-Ohne Rührgerät geht es auch im fest verschlossenen Schraubglas: kräftig schütteln, bis sich Butter und Buttermilch trennen. [[ohne Beleg]]
+Ohne Rührgerät: 100 ml Sahne (30 %) ins Glas geben, fest zuschrauben und kräftig schütteln, bis sich Klümpchen bilden; dann alles ins Sieb gießen. Beim Schütteln platzen die Eiweißhüllen der Fettkügelchen, zuerst entsteht Schlagsahne, dann Butter. [[mfj 37]]
 
 ### Ist das Ei noch frisch? [[lef 47]]
 Wie frisch ein rohes Ei ist, zeigt der Schwimmtest im Wasserglas: Ein frisches Ei bleibt am Boden. Schwimmt das Ei an der Oberfläche, sollte man es nicht mehr essen. Das liegt an der Luft im Ei: Sie wird beim Altern mehr, weil mit der Zeit Flüssigkeit aus dem Ei verdunstet.
 
-Zusätzlich rohe Eier aufschlagen (Schale, Hagelschnur, Eiweiß, Dotter) und hart gekochte Eier aufschneiden, um die Luftkammer zu finden. Nach dem Anfassen roher Eier Hände waschen. [[ohne Beleg]]
-
 ### Getreide keimen lassen [[laf 11]]
 Aus Gerste lässt sich auch Kaffee-Ersatz machen. Dazu werden die Körner zum Keimen gebracht und anschließend getrocknet. Mälzen nennt sich dieser Vorgang – daher auch der Name „Malzkaffee“.
-
-Weizen- oder Gerstenkörner auf feuchter Watte keimen lassen und täglich beobachten. [[ohne Beleg]]
 
 ## Unterrichtsideen
 ### Aus dem Fördermagazin
@@ -643,13 +635,7 @@ Weizen- oder Gerstenkörner auf feuchter Watte keimen lassen und täglich beobac
 - **Alles Kühe – oder was?**: Bezeichnungen für das Rind und seine Charakteristika als Nutztier im wortschatzorientierten Sachunterricht. [[fm-2024-2 10–15]]
 
 ### Weitere Ideen
-- **Bauernhofbesuch (Lernort Bauernhof):** Tiere und Maschinen kennenlernen, Fragen an Landwirtinnen und Landwirte stellen. [[ohne Beleg]]
-- **Getreide-Ausstellung:** Ähren und Körner sammeln, mit den Steckbriefen bestimmen. [[ohne Beleg]]
-- **Eier-Detektive:** Eiercodes im Supermarkt entschlüsseln und Haltungsformen vergleichen. [[ohne Beleg]]
-- **Bio-Siegel suchen:** Verpackungen mitbringen und nach EU-Bio-Logo und deutschem Bio-Siegel sortieren. [[ohne Beleg]]
-- **Landwirtschaft in Zahlen:** Diagramme zur Flächennutzung zeichnen. [[ohne Beleg]]
-- **Milchprodukte-Werkstatt:** Butter, Quark, Joghurt herstellen. [[ohne Beleg]]
-- **Tiere im Dorf:** Welche Nutztiere gibt es in der Umgebung? [[ohne Beleg]]
+- **Aus Milch wird Quark:** Milch mit Zitronensaft verrühren, bis sich Flocken bilden, und durch einen Filter gießen – was übrig bleibt, heißt Molke. [[mfj 27]]
 
 ## Spiele und Methoden
 - **Tier-Memory:** Tier und Produkt.

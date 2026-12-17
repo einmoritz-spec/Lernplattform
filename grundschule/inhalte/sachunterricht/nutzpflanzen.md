@@ -5,15 +5,15 @@ klassen: 3, 4
 kurz: Vom Korn zum Brot, von der Knolle auf den Teller – Anbau, Herkunft und Verarbeitung.
 lehrplan: lsa-s12-tiere, lsa-s34-konsum, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-ne
 bild: sachunterricht/getreide.svg
-buch: mhf 2, 4–7 | laf 8–15, 23, 50–75 | lef 14–35 | bfrsol 1–2
+buch: mhf 2, 4–7 | laf 8–23, 50–75 | lef 14–35 | bfrsol 1–2 | lkb 53, 73 | gaf 76 | mgt 4, 6 | mfj 8, 35 | spstae 1
 schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Korn, Mehl, Brot, Mühle, Kartoffel, Knolle, Ernte, Landwirtschaft, Saatgut, regional, saisonal, Hülsenfrüchte, Linsen, Bohnen, Erbsen, Kichererbsen, Sojabohnen, Erdnüsse
 ---
 ## Sachinfo
 ### Von der Pflanze zur Nahrung
-**Nutzpflanzen** liefern Nahrung, Futter, Rohstoffe oder Energie. [[ohne Beleg]]
+Neben dem Getreide gibt es noch andere **Nutzpflanzen**, die wichtig sind für die Versorgung der Menschen und der Tiere. Aus den Pflanzen vom Feld entstehen Lebensmittel, Futter oder Rohstoffe für die Industrie. [[laf 16]] Pflanzen wie Raps oder Mais dienen als Nahrungsmittel, als Futtermittel für Tiere oder als Energielieferant. [[laf 21]]
 
 ### Getreide
-Getreide sind **Gräser**, deren Körner wir essen. Aus ihnen entstehen **Mehl, Brot, Nudeln, Flocken, Bier**. [[ohne Beleg]]
+Getreide gehören zu den **Süßgräsern**; sie speichern Stärke in ihren Samen, den Körnern: Weizen, Roggen, Gerste, Hafer, Reis, Mais und verschiedene Hirse-Arten. [[spstae 1]]
 
 Die wichtigsten Arten in der Landfibel:
 - **Weichweizen:** Haupterntezeit Juli bis August; meist ohne Grannen (sortenabhängig); Verwendung: Brot, Gebäck, Grieß, Futtermittel. Kreuzungen aus Weizen und Roggen heißen Triticale. [[laf 8]]
@@ -29,8 +29,6 @@ Die wichtigsten Arten in der Landfibel:
 
 Mehr zu Anbau, Ernte und Landtechnik: [Landwirtschaft und Bauernhof](#/thema/sachunterricht/landwirtschaft).
 
-**Vom Korn zum Brot:** säen – wachsen – ernten (Mähdrescher) – mahlen (Mühle) – Teig kneten – backen (Bäckerei). [[ohne Beleg]]
-
 ### Kartoffel [[laf 50, 58]] [[lef 14]]
 Kartoffeln kommen ursprünglich aus Amerika. Lange Zeit wussten die Menschen in Europa nicht viel mit ihnen anzufangen und hielten sich die hübsch blühende Pflanze höchstens als Blume. Die unscheinbare, braune Knolle fiel nicht weiter auf. Dabei ist gerade sie der Kraftspeicher der Pflanze: voll von Stärke, Eiweiß und Vitaminen, gesund und sattmachend. [[lef 15]]
 
@@ -40,13 +38,15 @@ Noch 1950 wurden auf mehr als einer Million Hektar Kartoffeln angebaut, heute si
 
 Grumbeere, Erdapfel oder Tüfte: Für die Kartoffel gibt es zahlreiche regionale Bezeichnungen und noch viel mehr Sorten. Unterteilt werden diese nach Reifezeit. Frühe Kartoffeln sind schon ab Juli auf dem Markt, späte dagegen erst ab Oktober. Bei den Speisekartoffeln wird zudem nach Verwendung in mehlige, vorwiegend festkochende und festkochende Sorten unterschieden; bei Ersteren platzt die Schale beim Kochen stark auf, Letztere eignen sich gut für Pellkartoffeln. Egal ob in Säcken, Horden oder Kisten gelagert: Die Kartoffelknollen mögen es am liebsten kühl, trocken, frostfrei und abgedunkelt. Dann können sie sich monatelang halten. [[laf 59]]
 
-Botanisch ist die Knolle ein Speicherorgan an unterirdischen Ausläufern, nicht die Frucht. Auch die grünen Beeren, grünen Pflanzenteile und grünen Stellen der Knolle sind **giftig** (Solanin). Im Frühjahr werden **Saatkartoffeln** gelegt; aus einer wachsen viele neue Knollen, die im Spätsommer und Herbst geerntet werden. [[ohne Beleg]]
+Eine **Setzkartoffel**, die Mutterknolle, treibt aus und bildet grüne Blätter. Die Pflanze betreibt Photosynthese, blüht, fruchtet und speichert Reserven in neuen **Tochterknollen**; einige davon dienen im nächsten Jahr wieder als Setzkartoffeln. [[lkb 53]] Die Pflanzen werden gehäufelt, damit sich unterirdisch mehr Knollen bilden und diese nicht dem Licht ausgesetzt sind: Licht macht die Knollen grün und damit **giftig**. [[lkb 73]]
 
 ### Kartoffeln mit Schale? [[bfrsol 1–2]]
 Wenn Verbraucherinnen und Verbraucher Kartoffeln mit Schalen verzehren möchten, sollten sie hierfür grundsätzlich nur unverletzte, frische Kartoffeln verwenden. Insbesondere kleine Kinder sollten keine ungeschälten Kartoffeln essen. Verbraucherinnen und Verbraucher sollten das Kochwasser von Kartoffeln nicht wieder verwenden und Frittierfett für Kartoffelprodukte regelmäßig wechseln. Das BfR empfiehlt zudem, Kartoffelgerichte nicht zu verzehren, wenn diese einen bitteren Geschmack aufweisen.
 
 ### Weitere Nutzpflanzen
-**Zuckerrübe** (Zucker), **Raps** (Öl), **Sonnenblume** (Öl), **Lein** (Leinöl, Stoff), **Hülsenfrüchte** (Erbse, Bohne, Linse – Eiweiß). Auch Gemüse und Obst, Kräuter, Gewürze, Tee. [[ohne Beleg]]
+- **Zuckerrübe:** Zucker, Sirup, Futtermittel, Bioenergie, Biokunststoffe, Klebstoffe, Waschmittel [[laf 18]]
+- **Raps:** Öl, Margarine, Honig, Futtermittel, Schmier- und Kunststoffe, Waschmittel, Grundstoff für Farben und Lacke, Bioenergie [[laf 20]]
+- **Hülsenfrüchte:** In vielen Ländern Grundnahrungsmittel, denn sie sättigen, liefern viele Proteine und haben positive Effekte auf die Gesundheit. [[mhf 2]]
 
 ### Gemüse vom Feld [[laf 50, 53, 62, 64–65]]
 Bunt und gesund: Gemüse wächst in Deutschland zumeist im Freiland. Hier nimmt es zwar nur knapp ein Prozent der gesamten Ackerfläche ein. Doch die Vielfalt ist groß und reicht vom Spargel bis zum Kohl. Rund ein Prozent des in Deutschland angebauten Gemüses wird in Gewächshäusern angebaut. Hier regeln Landwirtinnen und Landwirte das Klima, sodass die Ernte planbarer ist.
@@ -58,7 +58,7 @@ Pflanzen brauchen Schutz: Sie können etwa durch Pilze, Bakterien oder Viren erk
 
 Wenn man beim Anbau die richtige Fruchtfolge berücksichtigt, werden Nähr- und Mineralstoffe des Bodens optimal genutzt. Der Boden wird weniger ausgelaugt, benötigt weniger Dünger und ist vor Erosionen geschützt. Daher ist es wichtig, auf die richtige Fruchtfolge, also die zeitliche Aufeinanderfolge verschiedener Kulturpflanzen auf einem Feld, zu achten. [[laf 57]]
 
-Die Landfibel schreibt, Schlupfwespen „fressen“ die Schädlinge; genauer legen sie ihre Eier in Schädlinge wie Weiße Fliegen oder Blattläuse, und die Larven entwickeln sich darin. [[ohne Beleg]]
+Die Landfibel schreibt, Schlupfwespen „fressen“ die Schädlinge. Genauer: Die Schlupfwespe sticht zum Beispiel die Blattlaus und deponiert ihren Nachwuchs in deren Körper; die Larve frisst die Laus dann innerlich auf. [[gaf 76]]
 
 ### Obst
 Etwa 1.500 Apfelsorten wachsen in Deutschland, davon rund 40 im Erwerbsobstbau. Die meisten dieser Sorten sind Züchtungen, entstanden durch Kreuzung. Leitern benötigt man für die erwerbsmäßige Apfelernte übrigens meistens nicht mehr. Im heute üblichen Anbau stehen spindelförmige kleine Bäume dicht an dicht, bis zu 35-mal so viele wie früher. [[laf 69–70]]
@@ -370,10 +370,6 @@ Pflückreife: September bis Oktober
 Geschmack: süß mit feiner Säure
 :::
 
-## Typische Fehler
-- Kartoffeln werden für Wurzeln gehalten (es sind Sprossknollen). [[ohne Beleg]]
-- Mehl „wächst“ – der Weg vom Korn wird nicht gesehen. [[ohne Beleg]]
-
 ## Bilder
 ![Salat](sachunterricht/ernaehrung/salat.webp)
 ![Champignon](sachunterricht/ernaehrung/champignon.webp)
@@ -433,20 +429,15 @@ gruppe: Salate
 - **Erdbeer-Fruchtaufstrich:** So schmecken Erdbeeren auch im Winter: Mit Gelierzucker gekocht und in Gläser gefüllt, halten sie als Fruchtaufstrich ein Jahr lang. [[lef 31]]
 - **Reste verwerten:** Haben Sie mal zu viel Kartoffeln gekocht, lassen sich die übrig gebliebenen mit etwas Milch und (je nach Vorliebe) Butter zu einem Kartoffelpüree für die nächste Mahlzeit verwerten. [[lef 15]]
 
-Die Leckerfibel nennt keine Mengen, Hygiene- oder Allergiehinweise. Für die Praxis: vorher Allergien und Unverträglichkeiten bei den Eltern erfragen, Hände waschen, am Herd und mit heißem Essigwasser oder kochendem Fruchtaufstrich arbeiten nur Erwachsene. [[ohne Beleg]]
+Die Leckerfibel nennt keine Mengen, Hygiene- oder Allergiehinweise. Für die Praxis: vor Projektstart mit einem Elternbrief Allergien und Unverträglichkeiten abfragen [[mfj 8]]; Küchenpraxis beginnt mit gründlichem Händewaschen und endet mit dem Aufräumen. [[mfj 35]]
 
 ### Projekttag: Mission Hülsenfrüchte entdecken
 Hülsenfrüchte benennen [[mat mhf:2]]; Kurzfilme zum Anbau von Linse („Gibt es Linsenbäume?“) und Ackerbohne als bewegte Fragerunde – die Kinder kreuzen nicht an, sondern stellen sich an die Stelle der gewählten Antwort und begründen [[mat mhf:3]]; Hörexperiment „Was rappelt da?“ (gleiche Hülsenfrüchte in je zwei blickdichten Dosen, Paare durch Schütteln finden und der Bildkarte zuordnen); Salatbar „Bunte Bohnenbande“ mit verschiedenen Hülsenfrüchten [[mat mhf:4]] und Probierbogen [[mat mhf:6]]; Hummus und Linsen-Möhren-Aufstrich als Pausensnack für Mitschüler anbieten und Rückmeldungen sammeln; Umfrage „Wer mag was?“; Mensa-Check [[mat mhf:9]] und die Wünsche an die Verantwortlichen weitergeben; Exkursion zum Schulcaterer mit Experteninterview; Klimahelden (Buschbohnen, dicke Bohnen, Erbsen, Stangenbohnen) im Schulgarten anpflanzen. Zum Abschluss z. B. Aufstriche zum Probieren, Rezepte zum Mitnehmen, Umfrageergebnisse, Fotocollage oder ein Quiz. Einladung: [[mat mhf:1]] [[mhf 4–7]]
 
 ### Weitere Ideen
-- **Kartoffeln anpflanzen im Schulgarten oder in einem Eimer:** Pflanzen, häufeln, ernten. [[ohne Beleg]]
-- **Mühlenbesuch** oder Bäckerei. [[ohne Beleg]]
-- **Getreide-Fühlkiste:** Körner und Ähren unterscheiden. [[ohne Beleg]]
-- **Brot-Tag:** Brot backen, verschiedene Brote vergleichen. [[ohne Beleg]]
-- **Kartoffelküche:** Kartoffeln auf viele Arten zubereiten, Sorten verkosten. [[ohne Beleg]]
-- **Nutzpflanzenweg:** Vom Feld zum Teller als Wandfries. [[ohne Beleg]]
-- **Kartoffeldruck:** Stempel aus Kartoffeln. [[ohne Beleg]]
-- **Getreidefeld besuchen:** Landwirt kommt, erklärt Ernte. [[ohne Beleg]]
+- **Kartoffeln im Eimer, im Sack oder im Autoreifen:** eine Setzkartoffel pflanzen und zweimal Erde nachfüllen (häufeln). [[lkb 73]]
+- **Woher kommt unser Brot?** Bei einem Besuch einer Mühle oder Bäckerei einen Teil der Wertschöpfungskette näher betrachten; vorab Fragen überlegen (Welche Maschinen? Woher kommt das Getreide? Was passiert mit übrigen Brötchen?). [[mgt 6]]
+- **Getreidearten unterscheiden:** verschiedene Getreidekörner und Ähren zeigen; Lebensmittel den Getreidearten zuordnen. [[mgt 4]]
 
 ## Spiele und Methoden
 - **Memory:** Pflanze und Produkt.

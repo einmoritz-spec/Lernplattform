@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Stockwerke des Waldes, Tiere und Pflanzen, Bedeutung und Gefährdung des Waldes.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-3, th15-s-5, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2
 bild: sachunterricht/wald.svg
-buch: wf 6–11, 44–51, 52–75, 76–89 | wb 6, 10, 13–19, 24–33, 36–45, 52–59, 66, 68–73, 84–89 | wfe 6–53 | tiw 4–29 | wrb 3, 10–11, 165, 247–249 | mat wkk:1, wdo:1, whb:1, wbp:7, tiw:1
+buch: wf 6–11, 44–51, 52–75, 76–89 | wb 6, 10, 13–19, 24–33, 36–45, 52–59, 66, 68–73, 84–89 | wfe 6–53 | tiw 4–29 | wrb 3, 10–11, 165, 247–249 | mat wkk:1, wdo:1, whb:1, wbp:7, tiw:1 | sglmyk 1 | bnatsg44 1 | bartschv 1 | nlgazk 1
 schlagworte: Wald, Stockwerke, Kronenschicht, Strauchschicht, Krautschicht, Moosschicht, Wurzelschicht, Fuchs, Reh, Wildschwein, Specht, Pilze, Totholz, Waldsterben, Borkenkäfer, Nationalpark, Aufforstung, Klimawandel
 ---
 ## Sachinfo
@@ -55,7 +55,7 @@ Wissenswertes zu den Tieren auf den Waldbaum-Postern:
 - **Dachs:** größter heimischer Marder, gräbt Baue mit Kesseln bis fünf Meter tief, die über Generationen bewohnt werden; frisst vor allem Regenwürmer.
 
 ### Kreislauf im Wald
-Laub fällt, **Bodenlebewesen** (Würmer, Asseln, Pilze) zersetzen es, die Nährstoffe gelangen zurück zu den Bäumen. Pilze leben in Partnerschaft mit Bäumen: Das Pilzgeflecht (Myzel) im Boden versorgt die Bäume mit Wasser und Nährstoffen, die Bäume geben dem Pilz Kohlenhydrate [[wf 49]]. Der Fachbegriff **Mykorrhiza** steht nicht in den Broschüren [[ohne Beleg]].
+Laub fällt, **Bodenlebewesen** (Würmer, Asseln, Pilze) zersetzen es, die Nährstoffe gelangen zurück zu den Bäumen. Pilze leben in Partnerschaft mit Bäumen: Das Pilzgeflecht (Myzel) im Boden versorgt die Bäume mit Wasser und Nährstoffen, die Bäume geben dem Pilz Kohlenhydrate [[wf 49]]. Diese Symbiose zwischen Pilzen und den Wurzeln höherer Pflanzen heißt **Mykorrhiza**: Der Pilz bekommt Kohlenhydrate und Aminosäuren und begünstigt die Wasser- und Mineralstoffaufnahme des Baums. [[sglmyk 1]]
 
 ### Forstwirtschaft und Nachhaltigkeit [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]
 Wälder wurden vom Mittelalter bis ins 18. Jahrhundert stark übernutzt: Holz war Bau-, Werk- und Brennstoff für Haushalte, Glashütten, Salinen und Bergwerke, und Vieh fraß die jungen Bäume. 1713 beschrieb der sächsische Oberberghauptmann **Hans Carl von Carlowitz** als Erster eine nachhaltige Waldbewirtschaftung: **nicht mehr Holz schlagen, als nachwächst**. Frühe Spuren dieser Idee finden sich schon in der kursächsischen Forstordnung von 1560.
@@ -64,7 +64,6 @@ Wälder wurden vom Mittelalter bis ins 18. Jahrhundert stark übernutzt: Holz wa
 - **Försterinnen und Förster** betreuen ein Revier: Sie „zeichnen aus“, welche Bäume gefällt werden, sorgen für junge, stabile Wälder, achten auf Naturschutz, pflegen Wege, organisieren die Holzernte und führen Gruppen durch den Wald.
 - Die **Bundeswaldinventur** misst alle zehn Jahre an Zehntausenden Stichprobenpunkten, wie es dem Wald geht; 2012 wurden rund 420.000 Bäume vermessen.
 - Rund 1,1 Millionen Menschen arbeiten in Forst- und Holzwirtschaft (Cluster Forst und Holz). [[tiw 16]]
-- Das Begleitheft betont, dass der deutsche Wald ein seit Jahrhunderten genutzter **Kulturwald** und keine Plantage sei: viele heimische Baumarten, meist Naturverjüngung ohne Kahlschlag, Produktionszeiten über 100 Jahre, keine flächige Düngung. Das ist die Sicht der Forstwirtschaft; Naturschutzverbände bewerten manche Waldbewirtschaftung kritischer. [[ohne Beleg]]
 
 ### Wem gehört der Wald? [[tiw 29]] [[wb 28–29, 55]]
 Rund 48 % des Waldes gehören Privatleuten, 29 % den Ländern, 19 % Städten und Gemeinden, knapp 4 % dem Bund. Trotzdem darf jeder den Wald zur Erholung betreten (§ 14 Bundeswaldgesetz). Mitnehmen darf man aber nur wenig: einen Handstrauß Blumen und geringe Mengen Beeren, Pilze und Kräuter für den eigenen Bedarf (nicht geschützte Arten). Weihnachtsbaum, Schmuckreisig, Brennholz, Steine, Geweihe oder Tiere nur mit Erlaubnis des Waldbesitzers – Tiere und Geweihe gar nicht.
@@ -89,7 +88,7 @@ Die Waldfibel nennt elf Waldregeln [[wf 10–11]]:
 10. Aufpassen, wohin man geht: Waldwege können unwegsam sein.
 11. Sich um den Wald kümmern: Er schützt das Klima, ist Erholungsraum und Wirtschaftsfaktor.
 
-Das Betreten des Waldes zur Erholung ist erlaubt, geschieht aber auf eigene Gefahr. Bei Gewitter nicht unter Bäumen Schutz suchen [[ohne Beleg]]. Für Notfälle gibt es **Forst-Rettungspunkte**, die den Rettungsdiensten bekannt sind; die kostenlose App „Hilfe im Wald“ zeigt den nächsten an. Jedes Jahr verbrennen in Deutschland rund 700 Hektar Wald, fast immer durch Menschen verursacht [[wb 29]].
+Das Betreten des Waldes zur Erholung ist erlaubt, geschieht aber auf eigene Gefahr. Für Notfälle gibt es **Forst-Rettungspunkte**, die den Rettungsdiensten bekannt sind; die kostenlose App „Hilfe im Wald“ zeigt den nächsten an. Jedes Jahr verbrennen in Deutschland rund 700 Hektar Wald, fast immer durch Menschen verursacht [[wb 29]].
 
 ### Sammeln im Wald
 Grundsätzlich gehört alles, was im Wald wächst, den Waldbesitzern. Für den eigenen Bedarf dürfen aber wildwachsende Blumen, Kräuter, Beeren und Pilze in geringen Mengen gesammelt werden („Handstraußregelung“ im Bundesnaturschutzgesetz): „Eine Handvoll Waldmeister ist also erlaubt, ein Sack voll nicht.“ In Naturschutzgebieten ist es verboten, Pflanzen und Früchte zu pflücken. [[wf 45]]
@@ -471,7 +470,7 @@ Den Lebensraum Wald mit verschiedenen Sinnen spielerisch entdecken. [[hne 1]]
 ### Vorbereitung
 - Papiertüten mit je einem Symbol: Auge (Sehen), Ohr (Hören), Nase (Riechen), Hand (Tasten), Stern (Zusatzaufgaben, aufwendigere Aufträge). [[hne 2]]
 - In jede Tüte die Aktionskarten des Sinns legen. Die Aufträge der Karten folgen dem Handout, sprachlich vereinheitlicht und um Sicherheitshinweise ergänzt (z. B. „Finde etwas Rotes. Pflücke es nicht und iss es nicht.“). [[hne 2]]
-- Den Kindern sagen, dass es mehr als die klassischen fünf Sinne gibt. [[hne 1]] Dafür gibt es die zusätzliche Tüte „Körper“ mit Aufträgen zum Gleichgewichts- und Temperatursinn. [[ohne Beleg]]
+- Den Kindern sagen, dass es mehr als die klassischen fünf Sinne gibt. [[hne 1]]
 ### Ablauf
 1. Die Lehrkraft bringt die vorbereiteten Tüten mit.
 2. Jedes Kind zieht einen Zettel aus einer beliebigen Tüte.
@@ -480,10 +479,6 @@ Den Lebensraum Wald mit verschiedenen Sinnen spielerisch entdecken. [[hne 1]]
 ### Auswertung
 - Welchen Auftrag hattest du? Was ist dein Ergebnis?
 - Welche Erfahrungen hast du dabei gemacht? Wie hast du dich beim Entdecken gefühlt? [[hne 1]]
-### Varianten
-- Nur einzelne Tüten ausgeben (z. B. nur Hören und Riechen) oder die Tüte „Körper“ ergänzen. [[ohne Beleg]]
-### Achtung
-> Nichts probieren oder in den Mund nehmen; Tiere nur anschauen. Zum Riechen und Ertasten nur Dinge weitergeben, die die Lehrkraft freigegeben hat – keine Pilze, keine unbekannten Pflanzen, nichts Stacheliges. Den Geschmackssinn lässt das Spiel bewusst aus. [[ohne Beleg]]
 ### Fördert
 Wahrnehmung mit verschiedenen Sinnen (Hören, Sehen, Tasten, Riechen), Aufmerksamkeit für Naturphänomene, Wertschätzung und respektvollen Umgang mit der Natur, Rücksichtnahme und Regeln, Kenntnis von Pflanzen, Tieren und Lebensräumen, Selbstständigkeit und Mut, Neues auszuprobieren, Motorik (Gleichgewicht auf unebenem Boden, Geschicklichkeit beim Sammeln), soziale, kognitive und sprachliche Fähigkeiten (Beobachtungen beschreiben, Erlebnisse erzählen). [[hne 1]]
 :::
@@ -500,7 +495,6 @@ blatt: Bingo-Karten | waldbingo | {"karten": 2, "n": 4}
 Die Kinder finden verschiedene Elemente des Waldes und kennzeichnen sie auf der Bingo-Karte. [[hwb 2]]
 ### Vorbereitung
 - Bingo-Karten drucken und ausschneiden, Stifte mitnehmen. [[hwb 2]]
-- Im Arbeitsblatt-Baustein „Wald-Bingo“ zieht jede Karte ihre Motive in eigener Reihenfolge; mehr Motive als Felder wählen, damit die Karten verschieden sind. [[ohne Beleg]]
 ### Ablauf
 1. Die Kinder gehen durch den Wald und suchen die Dinge auf ihrer Karte.
 2. Gefundenes wird auf der Karte angekreuzt.
@@ -512,8 +506,6 @@ Die Kinder finden verschiedene Elemente des Waldes und kennzeichnen sie auf der 
 - Einen Zeitrahmen vorgeben.
 - Anzahl der Symbole verändern (3 × 3, 4 × 4, 5 × 5).
 - Symbole passend zur Thematik verändern. [[hwb 2]]
-### Achtung
-> Gefundene Tiere und Pflanzen werden nur angekreuzt, nicht gepflückt oder eingesammelt. Das Feld „Müll“ heißt: zeigen statt anfassen – Glasscherben oder Spritzen kann es auch im Wald geben. [[ohne Beleg]]
 :::
 
 :::spiel memory | Wald-Memory [[hmy 1–3]]
@@ -538,7 +530,7 @@ Die Kinder schärfen ihre Wahrnehmung und lernen typische Naturmaterialien ihrer
 - Welche Details (Form, Farbe, Struktur) haben geholfen?
 - Was zeigt uns das über unsere Wahrnehmung der Natur? [[hmy 2]]
 ### Achtung
-> Nur ungefährliche und erlaubte Fundstücke verwenden. [[hmy 1]] Federn und Schneckenhäuser nur zeigen und danach wieder hinlegen: Federn heimischer Wildvögel darf man nach dem Bundesnaturschutzgesetz grundsätzlich nicht mitnehmen, und die Weinbergschnecke ist besonders geschützt; leere Häuser vorher prüfen, ob nicht doch etwas darin wohnt. [[ohne Beleg]]
+> Nur ungefährliche und erlaubte Fundstücke verwenden. [[hmy 1]] Federn und Schneckenhäuser nur zeigen und danach wieder hinlegen: Alle europäischen Vogelarten sind besonders geschützt, und Tiere besonders geschützter Arten – auch Teile wie Federn – darf man nicht in Besitz nehmen [[bnatsg44 1]]; auch die Weinbergschnecke ist besonders geschützt. [[bartschv 1]]
 ### Fördert
 Genaues Beobachten, Konzentration und Merkfähigkeit, bewusste Wahrnehmung der Umwelt, Interesse am Lebensraum Wald. [[hmy 3]]
 :::
@@ -554,7 +546,6 @@ blatt: Kinder-Anleitung | waldspiel | {"spiel": "schatzkiste", "groesse": "halb"
 Die Kinder suchen in einem kleinen Radius kleine Wald-Schätze, die die Farben ihres Eierkartons haben, und legen sie in das passende Fach. [[hns 1]]
 ### Vorbereitung
 - Eierkarton mit 10 Feldern; die einzelnen Felder in 10 verschiedenen Farben markieren. [[hns 2]]
-- Gut findbare Farben: Dunkelgrün, Hellgrün, Gelb, Orange, Rot, Hellbraun, Dunkelbraun, Grau, Schwarz, Weiß; Rosa und Lila eher im Frühling und Sommer. [[ohne Beleg]]
 ### Ablauf
 1. In kleinen Gruppen bekommt jede Gruppe eine bunte Eierpackung.
 2. Die Kinder suchen im kleinen Radius nach kleinen Wald-Schätzen (keine Lebewesen) in diesen Farben und legen sie in ihre Packung.
@@ -583,8 +574,6 @@ Die Kinder nehmen den Wald und ihre Umgebung achtsam wahr. [[hwa 1]]
 3. Die anderen Gruppen erraten den Namen. [[hwa 1]]
 ### Einsatz
 - Kennenlernspiel, Einstieg in das Thema „Wald“, Bewegungs- und Aktivierungsspiel oder Abschluss einer Waldexkursion; auch in einer anderen Umgebung möglich. [[hwa 1]]
-### Achtung
-> Nur sammeln, was am Boden liegt, und die Fundstücke nach dem Raten wieder zurücklegen. [[ohne Beleg]]
 ### Fördert
 Naturbeobachtung (bewusst auf Pflanzen, Materialien und Besonderheiten des Waldes achten), Kooperation, Kreativität und Umweltbildung (bewusster, wertschätzender Umgang mit Naturmaterialien). [[hwa 1]]
 :::
@@ -599,7 +588,7 @@ blatt: Kinder-Anleitung | waldspiel | {"spiel": "barfuss", "groesse": "halb"}
 ### Vorbereitung
 - Die Kinder sammeln in kurzer Zeit so viele unterschiedliche Materialien wie möglich, z. B. Rinde, Steine, Blätter oder Nadeln. Daraus wird ein Pfad gelegt. [[hbp 1]]
 ### Ablauf
-1. Die Kinder laufen den Pfad barfuß ab. [[hbp 1]] Wer nicht barfuß gehen kann oder möchte (Kälte, Verletzung, Unsicherheit), geht in Socken oder Schuhen mit – barfuß bleibt das Ziel. [[ohne Beleg]]
+1. Die Kinder laufen den Pfad barfuß ab. [[hbp 1]]
 2. Wichtig: Sie lassen sich Zeit, damit sie die verschiedenen Materialien genau fühlen können. [[hbp 1]]
 ### Auswertung
 - Welches Material hat sich am besten angefühlt?
@@ -607,7 +596,7 @@ blatt: Kinder-Anleitung | waldspiel | {"spiel": "barfuss", "groesse": "halb"}
 ### Warum barfuß?
 Barfußgehen stärkt die Fußmuskulatur. [[hbp 1]] Eine Studie mit über 1000 Kindern und Jugendlichen aus Deutschland und Südafrika fand: Wer im Alltag oft barfuß läuft, schneidet bei Gleichgewicht und Weitsprung besser ab – am deutlichsten bei den 6- bis 10-Jährigen. [[zech 1]] Die Aussagen des Handouts, Barfußlaufen stärke über die Temperaturregulierung das Immunsystem und beuge Fuß- und Nagelpilz vor, sind nicht belegt und stehen deshalb nicht auf den Karten.
 ### Achtung
-> Den Untergrund vorher auf Scherben, Dornen und spitze Äste absuchen; nach dem Waldtag den Körper auf Zecken absuchen. [[ohne Beleg]]
+> Nach dem Waldtag Körper und Kleidung gründlich nach Zecken absuchen – die wichtigste Maßnahme nach einem Aufenthalt im Freien. [[nlgazk 1]]
 :::
 
 ### Exkursion planen [[exr 1–4]]
@@ -633,8 +622,7 @@ Literatur: Klein, M. (2010). *Exkursionsdidaktik. Eine Arbeitshilfe für Lehrer,
 ### Regeln für alle Spiele
 - Nur sammeln, was schon am Boden liegt – nichts Lebendiges. [[hns 1]]
 - Achtsam bewegen und Pflanzen, Tieren und ihren Lebensräumen mit Respekt begegnen. [[hns 1]]
-- Fundstücke nach dem Spiel wieder in den Wald zurücklegen; nichts probieren oder in den Mund nehmen. [[ohne Beleg]]
-- Vor dem Essen Hände waschen; nach dem Waldtag auf Zecken absuchen. [[ohne Beleg]]
+- Nach dem Waldtag Körper und Kleidung gründlich nach Zecken absuchen; Eltern vorher informieren. [[nlgazk 1]]
 - Die Waldregeln im Abschnitt „Verhalten im Wald“ der Sachinfo gelten immer.
 
 ## Unterrichtsideen
