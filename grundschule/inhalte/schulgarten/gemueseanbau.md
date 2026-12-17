@@ -6,7 +6,7 @@ kurz: Beete anlegen, Mischkultur und Fruchtfolge planen, Gemüse pflegen und ric
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5, pr-ges
 bild: schulgarten/gemuesebeet.svg
 laender: th
-buch: lkb 37–47, 67–68 | mat 1.12, 1.14, 1.15, 4.23 | gaf 14–19
+buch: lkb 37–47, 67–68 | mat 1.12, 1.14, 1.15, 4.23 | gaf 14–19 | splsk 1
 schlagworte: Gemüse, Beet, Beetplan, Radieschen, Möhre, Salat, Kohlrabi, Bohne, Erbse, Kartoffel, Tomate, Kürbis, Zucchini, gießen, hacken, jäten, mulchen, Mischkultur, Fruchtfolge, Starkzehrer, Mittelzehrer, Schwachzehrer, ausgeizen, Schnecken, Pflegeplan, Tropfbewässerung, Regenwasser
 ---
 ## Sachinfo
@@ -183,18 +183,11 @@ Fünf Liter aus der Gießkanne, gleichmäßig auf 1 m² trockenen Boden verteilt
 - **Tropfbewässerung** für Dauerkulturen (Rabatten, Beerenhecken, Staudenbeete) und Kübel: spart bis zu 60 % Wasser gegenüber Beregnung, die Blätter bleiben trocken, Pilzbefall wird minimiert. Mit Zeitschaltuhr und Feuchtefühler bedarfsgerecht, mit Einzeltropfern auch für Kübelpflanzen; je komplexer, desto eher gibt es technische Störungen oder „menschliches Versagen“. Dann ist vielleicht ein Gießdienst besser. [[lkb 68]]
 - **Regenwasser** ist kostenlos, entlastet Trinkwasseraufbereitung und Kanalisation und ist kalkarm und temperiert. Im Sommerhalbjahr kommen im Mittel **300 Liter pro m² Dachfläche** zusammen. Das Dach der Gartenhütte liefert wenig, ein Fallrohr vom Schulgebäude deutlich mehr (die Schulleitung wendet sich ans Bauamt, damit ein Wassersammler ins Fallrohr eingebaut wird; manche Systeme stoppen den Zufluss bei voller Tonne). Auch beim Sammeln von Regenwasser gilt: Tonnen mit Deckel oder geschlossene Zisternen verwenden. Das Wasser wird aus einem Hahn in die Kannen gezapft oder per Schlauch oder Tropfbewässerung verteilt; für eine fast drucklose Tropfbewässerung muss die Tonne **1,5 m erhöht** stehen. [[lkb 68]]
 
-### Gemüse nach Pflanzenteilen
-| Pflanzenteil | Gemüse |
-|---|---|
-| Wurzel | Möhre, Radieschen, Rote Bete |
-| Sprossknolle | Kartoffel, Kohlrabi |
-| Stängel | Rhabarber |
-| Blatt | Salat, Spinat, Mangold |
-| Blüte | Blumenkohl, Brokkoli |
-| Frucht | Tomate, Gurke, Kürbis, Zucchini, Paprika |
-| Samen | Erbse, Bohnenkerne, Mais |
-
-[[ohne Beleg]]
+### Gemüse nach Pflanzenteilen [[lkb 47–48]]
+Bei der Ernte ist es sinnvoll, zwischen **Wurzel-, Spross-, Blatt- und Fruchtgemüse** zu unterscheiden.
+- **Wurzel- und Sprossgemüse:** Rettich, Radieschen, Sellerie oder Karotten; die Grabegabel hilft beim Lockern, danach lässt es sich leicht aus der Erde ziehen.
+- **Blattgemüse:** Kopfsalat, Feldsalat, Spinat, Rucola oder Kresse werden über der Erde abgeschnitten; ähnlich werden Weißkohl, Rotkohl und Kohlrabi geerntet.
+- **Fruchtgemüse:** Zucchini, Zuckermais, Paprika, Aubergine, Tomaten, Zuckererbsen, Bohnen und Gurken; weil die Früchte nacheinander reif werden, wird mehrfach geerntet.
 
 ### Beet ist nicht gleich Beet
 Wo ziehe ich mein Gemüse vor und wie sorge ich trotz mäßigen Bodens für eine üppige Ernte? Alles eine Frage des richtigen Beets. [[gaf 18]]
@@ -281,7 +274,7 @@ Ernte: Juli bis September
 - Nur kurz „anfeuchten“: Fünf Liter pro m² erreichen die Wurzeln nicht.
 - Die Bierfalle als Schneckenfalle verwenden.
 - Jäten, bevor man die Kulturpflanzen sicher erkennt.
-- Die Kartoffel sei eine Wurzel (sie ist eine Sprossknolle). [[ohne Beleg]]
+- Die Kartoffel sei eine Wurzel (sie ist eine Sprossknolle, ein verdickter Abschnitt der Sprossachse). [[splsk 1]]
 
 ## Bilder
 ![Frühbeet](schulgarten/fibel/fruehbeet.webp)
@@ -297,7 +290,7 @@ Ernte: Juli bis September
 Auf 1 m² trockenen Boden 5 Liter Wasser gleichmäßig gießen und versickern lassen. Dann ein Stück Erde abstechen und messen, wie tief der Boden feucht ist (laut Buch nur ca. 2 cm). Mit 10–12 Litern wiederholen und vergleichen.
 
 ### Gehackt oder nicht?
-Zwei gleich große Beetstücke gleich gießen, eines hacken, eines nicht. Nach zwei Tagen mit dem Finger prüfen, wo die Erde feuchter ist. [[ohne Beleg]]
+„Einmal Hacken ist so wichtig wie dreimal Gießen!“ Wird ein lehmiger Boden nicht gelockert, können Verkrustungen mit tiefen Spalten entstehen, aus denen besonders viel Wasser verdunstet. [[lkb 45]] Zwei gleich große Beetstücke gleich gießen, eines hacken, eines nicht. Nach zwei Tagen mit dem Finger prüfen, wo die Erde feuchter ist.
 
 ### Beet im Frühjahr vorbereiten [[mat 1.14]]
 Boden mit Grabegabel oder Sauzahn lockern, mit Harke zerkrümeln und glattziehen.
@@ -308,15 +301,8 @@ Boden mit Grabegabel oder Sauzahn lockern, mit Harke zerkrümeln und glattziehen
 - **Pflegeplan** abhaken. [[mat 1.12]]
 - **Bohnentipi bauen.** [[mat 4.23]]
 - **Wege festtreten** mit dem Charlie-Chaplin-Schritt.
-- **Gemüse-Steckbriefe** (Aussaat, Ernte, Pflanzenteil, Zehrer). [[ohne Beleg]]
-- **Erntekalender** für das Schuljahr anlegen. [[ohne Beleg]]
-- **Kürbis-Wettbewerb** (Größe, Gewicht). [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Beet-Rätsel:** Welche Pflanze passt neben welche? (mit der Nachbar-Tabelle) [[ohne Beleg]]
-- **Welcher Pflanzenteil?** Sortierspiel. [[ohne Beleg]]
-- **Gemüse-Memory** und **Gemüse-Quartett.** [[ohne Beleg]]
-- **Fühlkiste Gemüse.** [[ohne Beleg]]
+- **Gemüse-Steckbriefe** schreiben und das Beet damit beschildern. [[lkb 143]]
+- **Erntekalender** mit der Dauer der Kulturen als Orientierung für den Erntetermin. [[lkb 47]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten, fertige Bepflanzungspläne zur Auswahl, Pflegeplan zum Abhaken.

@@ -60,18 +60,6 @@ Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Mo
 - **Natur:** Teich mit Bachlauf, Hügel und Landschaftshecke, extensiv gepflegte Biotopbereiche mit Färbepflanzen, Stauden und Wildobst, Totholz als Lebensraum für Kleinsäuger, Reptilien, Amphibien und Gliedertiere, Laubwald mit Frühblühern, Wildbienen (Infowand und Nisthilfen), Honigbienen (9 Völker am Waldrand, Fluglöcher vom Weg abgewandt), Nisthilfen für Vögel.
 - **Weiteres:** Garten für die Sinne mit Barfußpfad, Duft- und Tastbeeten; Feuerstelle und Kommunikationsinsel; Regenwasser-Sammelbehälter und Tröpfchenbewässerung; Trinkwasserleitung abstellbar und frostsicher zu entleeren; Wege mit wassergebundenem Belag, auch rollstuhlgeeignet.
 
-### Gartenarten im Vergleich
-| Gartenart | Merkmal |
-|---|---|
-| Hausgarten | gehört zum Wohnhaus |
-| Kleingarten (Schrebergarten) | gepachtete Parzelle in einer Kleingartenanlage, mit Laube |
-| Bauerngarten | Gemüse, Kräuter und Blumen gemischt |
-| Gemeinschaftsgarten | viele Menschen gärtnern gemeinsam, oft in der Stadt |
-| Park | öffentlicher Garten zur Erholung |
-| Klostergarten | Heil- und Küchenkräuter |
-
-[[ohne Beleg]]
-
 ### Welcher Gartentyp soll es sein? [[gaf 6–8]]
 Die Gartenfibel zeigt auf einer Doppelseite diese Gartentypen: **Schrebergarten & Nutzgarten**, **Gemeinschaftsgarten & Urban Gardening**, **Kräutergarten**, **Balkongarten & Dachgarten** sowie **Hausgarten & Bauerngarten**.
 
@@ -88,19 +76,15 @@ Egal ob als Nutzgarten oder doch lieber als Ruheoase – rund 35 Millionen Mensc
 ![Modell für einen Schulgarten: der Lerngarten der Pädagogischen Hochschule Karlsruhe](schulgarten/plan/lerngarten-karlsruhe.webp)
 
 ## Unterrichtsideen
-- **Gartenspaziergang** im Ort: Gartenarten fotografieren und ordnen. [[ohne Beleg]]
 - **Schulgelände untersuchen:** Wo heißt es „Tu was!“, wo „Pflege!“, wo „Tu nichts!“? [[lkb 12]]
 - **Eigene Beete** mit selbst gemachten Schildern. [[lkb 16]]
 - **Gemeinschaftsbeet** für ausdauernde Pflanzen. [[lkb 16]]
 - **Ernte in der Schulküche** verarbeiten, Slow-Mobil oder Kochaktion. [[lkb 16–17]]
 - **Sukzessionsfläche** sich selbst überlassen und Veränderungen dokumentieren. [[lkb 18]]
-- **Mein Wunschgarten:** Plakat mit Begründung. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Bildkarten der Gartenarten, Wortspeicher. [[ohne Beleg]]
-- **Fördern:** Zwei Funktionen des Schulgartens benennen. [[ohne Beleg]]
 - **Fordern:** Die drei Bereiche Tu was, Pflege, Tu nichts am Schulgelände unterscheiden und begründen. [[lkb 12]]
-- **Hinweis:** Nicht alle Kinder haben einen Garten, Balkon, Park und Fensterbank einbeziehen. [[ohne Beleg]]
+- **Hinweis:** Nicht alle Kinder haben einen Garten. Fehlt ein eigener Garten, wird die Fensterbank, der Balkon oder sogar der öffentliche Raum genutzt. [[lkb 163]]
 
 ## Wortschatz
 - Schulgarten: Garten oder naturnahes Gelände der Schule

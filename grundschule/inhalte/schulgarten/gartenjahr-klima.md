@@ -6,7 +6,7 @@ kurz: Arbeiten im Jahreslauf, Wetter beobachten, Wasser sparen und Folgen des Kl
 lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, th10-sg-4, pr-geo-tb1, pr-nawi-tb5
 bild: schulgarten/gartenjahr.svg
 laender: th
-buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7 | gaf 3, 40–43, 48–51
+buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7 | gaf 3, 40–43, 48–51 | lanuvns 2 | nabkg 1
 schlagworte: Gartenjahr, Jahreszeiten, Frühling, Sommer, Herbst, Winter, Arbeitskalender, Frost, Eisheilige, Wetter, Regenmesser, Gießen, Regenwasser, Wasser sparen, Mulchen, Klimawandel, Trockenheit, Hitze
 ---
 ## Sachinfo
@@ -92,10 +92,10 @@ Es gibt drei Bereiche, in denen man den Wasserkreislauf positiv beeinflussen kan
 Nachhaltigkeit kann auch heißen, **mit möglichst wenig auszukommen** (Suffizienz) und **Kreisläufe klein und geschlossen** zu halten. Bleiben alle Biomaterialien im Garten, werden kompostiert und wieder zu Komposterde, bleibt die **Bodenfruchtbarkeit** erhalten und es muss nur wenig Dünger gekauft werden. Wird das Material über die Biotonne entsorgt, gehen **Stickstoff-, Phosphat- und Kaliumverbindungen** sowie **Humus** für den Garten verloren. Humus ist für die Wasserspeicherung und die Bodenfruchtbarkeit wichtig.
 
 ### Wetter beobachten
-Temperatur, Niederschlag, Wind und Sonne wirken auf Pflanzen. Eine Wetterstation mit Thermometer und Regenmesser misst das Gartenwetter. Ein Liter Wasser pro Quadratmeter entspricht 1 mm Niederschlag. [[ohne Beleg]]
+Wetter und Klima wirken sich unmittelbar auf die abiotischen Faktoren (Licht, Wasser, Wärme) aus und bedingen die (jahres-)zeitliche Blühfolge und Entwicklung der Pflanzen. [[lkb 147]] Niederschlag wird als Niederschlagshöhe in Millimetern angegeben; 1 mm entspricht einem Liter Wasser pro Quadratmeter Bodenfläche. [[lanuvns 2]]
 
 ### Klimawandel im Garten
-Längere Hitze- und Trockenperioden, Starkregen, mildere Winter und Spätfröste nach früher Blüte werden häufiger. Der Wasserbedarf steigt. Mulch, Wasserspeicher, Schattenplätze, Hecken als Windschutz, angepasste Pflanzen und humusreicher Boden helfen. [[ohne Beleg]]
+Auch im Garten zeigt sich der Klimawandel: Sommer sind heiß und trocken oder sehr nass, Winter mild, dazu kommen Stürme. Es helfen Humus und Kompost, die Wasser im Boden speichern, Mulch und Gründüngung, gesammeltes und versickerndes Regenwasser, standortangepasste Pflanzen, Mischkultur und Schatten durch Bäume und Sträucher. [[nabkg 1]]
 
 ### Was mache ich im Winter?
 - **Gemüsebeet planen:** Die ruhige Jahreszeit kann gut dazu genutzt werden, sich zu überlegen, welches Beet im kommenden Jahr mit welcher Gemüsesorte bepflanzt wird. [[gaf 40]]
@@ -141,9 +141,9 @@ Eine Pflanze vom ausgesäten Samen bis zur Frucht mit neuen Samen beobachten, mi
 ### Lerngartenkalender führen [[mat 6.1]]
 Pro Monat Beobachtungen mit Datum eintragen und aufschreiben, was im Garten getan wurde.
 ### Regenmesser bauen
-Eine Plastikflasche mit geraden Wänden oben abschneiden, umgedreht als Trichter einsetzen, mit Lineal eine mm-Skala aufkleben. Täglich ablesen und eine Tabelle führen. [[ohne Beleg]]
+Eine Plastikflasche mit geraden Wänden oben abschneiden, umgedreht als Trichter einsetzen, mit Lineal eine mm-Skala aufkleben. Täglich ablesen und eine Tabelle führen: 1 mm Wasserstand entspricht einem Liter Regen pro Quadratmeter. [[lanuvns 2]]
 ### Mulch oder nicht?
-Zwei Töpfe mit gleicher Erde gleich gießen, einen mit Rasenschnitt abdecken. Nach drei Tagen Feuchtigkeit vergleichen oder wiegen. [[ohne Beleg]]
+Mulchen des Bodens um die Pflanzen herum kann Wasser sparen. [[lkb 41]] Zwei Töpfe mit gleicher Erde gleich gießen, einen mit Rasenschnitt abdecken. Nach drei Tagen Feuchtigkeit vergleichen oder wiegen.
 
 ## Unterrichtsideen
 - **Lerngartenkalender** über das ganze Jahr führen. [[mat 6.1]]
@@ -151,8 +151,6 @@ Zwei Töpfe mit gleicher Erde gleich gießen, einen mit Rasenschnitt abdecken. N
 - **Lebenskreislauf einer Pflanze** vom Samen zum Samen zeichnen. [[mat 4.7]]
 - **Samen sammeln** für die nächste Aussaat, Futterpflanzen für Raupen schonen. [[lkb 160]]
 - **Wasser sparen:** Gießen am Morgen, Mulchen, Regenwasser sammeln. [[lkb 161]]
-- **Regentonne aufstellen und Wasserverbrauch messen.** [[ohne Beleg]]
-- **Wetterstation** im Schulgarten mit Wetterprotokoll. [[ohne Beleg]]
 
 ### Aus der Gartenfibel
 - **Fragen zum Gartenjahr:** Was wächst alles in einem Garten und wann kann welches Gemüse oder Obst geerntet werden? Und was ist in den verschiedenen Jahreszeiten zu tun? [[gaf 3]]

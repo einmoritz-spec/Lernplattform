@@ -6,7 +6,7 @@ kurz: Biologischer Pflanzenschutz, Nützlinge fördern, Wildbienen, Insekten erf
 lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/nuetzlinge.svg
 laender: th
-buch: lkb 64–67, 120–127 | mat 3.1, 3.2, 3.3, 3.4, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 5.5 | gaf 52–61, 66–79
+buch: lkb 64–67, 120–127 | mat 3.1, 3.2, 3.3, 3.4, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 5.5 | gaf 52–61, 66–79 | lflsf 1
 schlagworte: Nützlinge, Schädlinge, biologischer Pflanzenschutz, Marienkäfer, Blattlaus, Florfliege, Ohrwurm, Spinnen, Wildbienen, Nisthilfe, Insektenhotel, Ameisenlöwe, Kescher, Barberfalle, Neozoen, Honigbiene, Artenschutz, Strukturvielfalt, Blühstreifen, Biotop, Totholz, Nistkasten, Gleichgewicht
 ---
 ## Sachinfo
@@ -317,7 +317,7 @@ Latein: Syrphidae
 bild: schulgarten/fibel/schwebfliege.webp
 gruppe: Feinde der Blattlaus
 Größe: 5 bis 15 mm
-Wissenswert: Die Larven vieler Schwebfliegenarten fressen Blattläuse; diese Arten legen ihre Eier in der Nähe von Blattlauskolonien ab. [[ohne Beleg]]
+Wissenswert: Die Larven nutzen unterschiedliche Nahrungsquellen; viele Arten sind wichtige Gegenspieler von Blattläusen. Zur Eiablage suchen die Fliegen gezielt Pflanzen mit stärkerem Blattlausbefall aus. [[lflsf 1]]
 :::
 
 :::steckbrief Marienkäfer [[gaf 77]]
@@ -337,8 +337,7 @@ Wissenswert: Auch die Larven der Florfliege haben Blattläuse zum Fressen gern. 
 :::
 
 ## Typische Fehler
-- Alle Insekten im Garten seien schädlich. [[ohne Beleg]]
-- Gift sei die einzige Hilfe gegen Blattläuse. [[ohne Beleg]]
+- Gift sei die einzige Hilfe gegen Blattläuse: Im naturnahen Garten werden Nützlinge gefördert, z. B. mit Florfliegenkästen; die Larven der Florfliegen sind wichtige Blattlausvertilger. [[lkb 67]]
 - Es gebe „gute“ und „böse“ Tiere. Das Buch nennt diese Einteilung einseitig. [[lkb 121]]
 - Ein Marienkäfer mit wenigen Punkten sei jünger als einer mit vielen. [[lkb 125]]
 
@@ -412,18 +411,12 @@ Ein Moospolster einen Tag umgekehrt in eine Petrischale mit Wasser legen, dann d
 - **Florfliegenkasten und Ohrwurmtopf** einrichten. [[lkb 65]]
 - **Nistkästen** aufhängen und jährlich reinigen. [[lkb 65]]
 - **Biotop im Garten** planen: Totholzstapel, Steinhaufen, Hecke, Blumenwiese. [[lkb 127]]
-- **Tierspuren-Suche** im Schulgarten. [[ohne Beleg]]
-- **Gartentiere-Steckbriefe.** [[ohne Beleg]]
+- **Tierspuren-Suche** im Schulgarten: Viele Beobachtungen sind möglich, wenn man die Spuren kennt und deuten kann. [[lkb 121]]
+- **Gartentiere-Steckbriefe** zu im Garten häufig vorkommenden Tieren schreiben. [[lkb 143]]
 
 ### Aus der Gartenfibel
 - **Gartenrundgang:** Es kriecht, krabbelt und kreucht – im Garten ist immer etwas los. Wer genau hinschaut, kann jede Menge kleine und größere Tiere entdecken. [[gaf 52]]
 - **Wer buddelt hier?** Stammen die Erdhaufen im Beet wirklich von einem Maulwurf? Oder treibt eine Wühlmaus ihr Unwesen? Doch wie kann man die Hügel der beiden unterscheiden? Während Wühlmäuse längliche, flache Erdhügel aufwerfen, sind die Hügel von Maulwürfen hoch und rundlich. [[gaf 59]]
-
-## Spiele und Methoden
-- **Nützling oder Schädling? (Sortierspiel),** dabei zeigen, dass die Einteilung einseitig ist. [[ohne Beleg]]
-- **Memory** mit Gartentieren. [[ohne Beleg]]
-- **Quiz: Wer frisst wen?** [[ohne Beleg]]
-- **Rollenspiel: Gartenbewohner.** [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten der Gartentiere, Wörterkasten, Beobachtungsbogen mit Tabelle.
