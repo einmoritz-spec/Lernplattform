@@ -216,44 +216,11 @@ function feldUnterleiste(t) {
 const haupt = () => $("#haupt");
 
 function zeigeStart() {
-  document.body.classList.add("start");
+  document.body.classList.add("startseite");
   kopf(""); unterleiste("");
   const zahl = f => Z.index.filter(t => t.fach === f && passtLand(t)).length;
-  const zul = Z.zuletzt.map(k => Z.index.find(t => themaKey(t) === k)).filter(Boolean).slice(0, 8);
-  haupt().innerHTML = `
-    <section class="held"><img class="hg" src="bilder/held.svg" alt="">
-      <div class="text"><h1>Grundschulportal</h1>
-      <button class="such-start" id="suchStart"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Thema suchen …<kbd>f</kbd></button></div>
-    </section>
-    <section class="faecher" style="--n:${faecherSichtbar().length + 1}">${faecherSichtbar().map(f => `
-      <a class="fach-karte fk-${f}" href="#/${f}"><div class="bild"><img src="bilder/start-${f}.svg" alt=""></div>
-      <div class="unten"><span class="zahl">${zahl(f)} Themen</span><h2>${fachName(f)}</h2></div></a>`).join("")}
-      <a class="fach-karte fk-gestalten" href="#/gestalten"><div class="bild"><img src="bilder/start-gestalten.svg" alt=""></div>
-      <div class="unten"><h2>Unterricht gestalten</h2></div></a>
-    </section>
-    ${blattStart()}
-    <section class="start-unten">${zul.length ? `<h3>Zuletzt angesehen</h3><div class="zuletzt">${zul.map(t =>
-      `<a href="#/thema/${t.fach}/${t.id}"><img src="${esc(t.bild)}" alt="">${esc(t.titel)}</a>`).join("")}</div>` : ""}</section>`;
-  $("#suchStart").onclick = sucheAuf;
-}
-
-/* Einstieg zum Arbeitsblatt-Editor auf der Startseite: flache Leiste – neues Blatt, Meine Blätter, zuletzt bearbeitete Blätter */
-function blattStart() {
-  if (!window.ABSpeicher) return "";
-  const docs = ABSpeicher.liste(), akt = ABSpeicher.aktuell();
-  const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short" }) : "";
-  const zuletzt = docs.filter(d => d.bs?.length).sort((a, b) => (b.id === akt?.id) - (a.id === akt?.id) || (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, 4);
-  const ic = d => `<svg viewBox="0 0 24 24"><path d="${d}"/></svg>`;
-  const zeile = d => `<a href="#/arbeitsblatt/${d.id}" class="${d.id === akt?.id ? "aktiv" : ""}">${ic("M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6")}<span><b>${esc(d.name || "Arbeitsblatt")}</b><small>${[d.s?.klasse ? "Kl. " + d.s.klasse : "", d.bs.length + (d.bs.length === 1 ? " Aufgabe" : " Aufgaben"), datum(d.geaendert)].filter(Boolean).join(" · ")}</small></span></a>`;
-  return `<section class="ab-start${zuletzt.length ? "" : " ohne-liste"}">
-    <a class="ab-start-bild" href="#/arbeitsblatt/neu/leer" aria-label="Neues Arbeitsblatt"><img src="bilder/start-arbeitsblatt.svg" alt=""></a>
-    <div class="ab-start-text"><h2>Arbeitsblätter</h2>
-      <div class="ab-start-knoepfe">
-        <a class="ab-start-knopf haupt" href="#/arbeitsblatt/neu/leer">${ic("M12 5v14M5 12h14")}Neues Blatt</a>
-        <a class="ab-start-knopf" href="#/arbeitsblatt/alle">${ic("M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z")}Meine Blätter${docs.length ? `<span>${docs.length}</span>` : ""}</a>
-      </div></div>
-    ${zuletzt.length ? `<div class="ab-start-liste"><h4>Zuletzt bearbeitet</h4><div class="ab-start-raster">${zuletzt.map(zeile).join("")}</div></div>` : ""}
-  </section>`;
+  const faecher = [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), farbe: f, zahl: zahl(f) })), { id: "gestalten", name: "Unterricht gestalten", farbe: "zs-fm" }, { id: "arbeitsblatt", name: "Arbeitsblätter", farbe: "akzent", ziel: "arbeitsblatt/alle", trenn: true }];
+  Start.zeige(haupt(), { Z, LAENDER, thema, faecher, planungLaden, klassenleben, ladeSkript, sucheAuf });
 }
 
 function zeigeFach(fach, bereich) {
@@ -1618,7 +1585,7 @@ async function route() {
   if (nurAB() && p[0] !== "arbeitsblatt") { let z = "#/arbeitsblatt"; try { z = sessionStorage.getItem(NUR_AB + ".ziel") || z; } catch { } location.replace(z); return; }
   if (nurAB() && p[0] === "arbeitsblatt") { try { sessionStorage.setItem(NUR_AB + ".ziel", location.hash); } catch { } }
   if (p[0] === "thema" && UMBENANNT[p[1] + "/" + p[2]]) { location.replace("#/thema/" + [UMBENANNT[p[1] + "/" + p[2]], ...p.slice(3)].join("/")); return; }
-  document.body.classList.remove("start", "gescrollt");
+  document.body.classList.remove("start", "startseite", "gescrollt");
   $$(".overlay").forEach(o => o.hidden = true);
   window.scrollTo(0, 0);
   beobachter?.disconnect(); sichtAbbrechen();

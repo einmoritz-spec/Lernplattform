@@ -56,10 +56,6 @@ html.gs-dunkel body{background:var(--papier);color:var(--tinte)}
 @media screen{
 /* Bilder-Flächen: Zeichnungen haben dunkle Linien und Schrift – auf gedämpft hellem Grund bleiben sie lesbar */
 html.gs-dunkel .karte .kbild,html.gs-dunkel .thema-kopf .tbild{background:color-mix(in srgb,var(--akzent) 13%,#cfd3d9)}
-html.gs-dunkel .held img.hg,html.gs-dunkel .fach-karte .bild img{filter:brightness(.82) saturate(.95)}
-html.gs-dunkel .held h1{text-shadow:0 2px 24px rgba(0,0,0,.45)}
-html.gs-dunkel .held .such-start{background:rgba(37,40,44,.94);color:var(--grau)}
-html.gs-dunkel .fach-karte,html.gs-dunkel .fach-karte:hover{box-shadow:0 12px 40px rgba(0,0,0,.35)}
 /* Kopfzeile */
 html.gs-dunkel [data-tip]::after{background:rgba(27,29,32,.92)}
 html.gs-dunkel .klassen button{background:rgba(255,255,255,.08)}
@@ -104,10 +100,6 @@ html.gs-dunkel .nb-paar{background:#30343a}.gs-dunkel .nb-paar.g{background:#263
 html.gs-dunkel table.nb th,html.gs-dunkel table.nb td{border-color:#454a52}
 html.gs-dunkel table.nb td.nb-x{background:#3a3f46}
 /* Arbeitsblatt-Einstieg auf der Startseite */
-html.gs-dunkel .ab-start-bild{background:#d9dde2}
-html.gs-dunkel .ab-start-liste{background:#212428}
-html.gs-dunkel .ab-start-liste a:hover,html.gs-dunkel .ab-start-liste a.aktiv{background:var(--flaeche)}
-html.gs-dunkel .ab-start-knopf span{background:var(--flaeche)}
 html.gs-dunkel .blatt-chip:hover{filter:brightness(1.15)}
 /* Arten-Browser */
 html.gs-dunkel .arb-chip,html.gs-dunkel .arb-k b,html.gs-dunkel .arb-detail,html.gs-dunkel .arb-dfuss button{background:var(--karte)}
@@ -124,8 +116,6 @@ html.gs-dunkel body.ab-dunkel .ab-rail button.an,html.gs-dunkel body.ab-dunkel .
 }
 
 /* feste Blautöne, die zur Akzentfarbe gehören */
-.ab-start-knopf.haupt{box-shadow:0 6px 16px color-mix(in srgb,var(--akzent) 30%,transparent)}
-.ab-start-knopf.haupt:hover{background:color-mix(in srgb,var(--akzent) 88%,#000)}
 .blatt-chip:hover{background:color-mix(in srgb,var(--akzent) 18%,var(--karte))}
 html.gs-dunkel .kl-karte .bild img,html.gs-dunkel .kl-kopf img{filter:brightness(.82) saturate(.95)}
 html.gs-dunkel .kl-karte,html.gs-dunkel .kl-karte:hover{box-shadow:0 10px 32px rgba(0,0,0,.35)}

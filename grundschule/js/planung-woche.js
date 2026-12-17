@@ -468,5 +468,5 @@
   window.PlanKlassen = { googleLink, kalenderMenue, liste, aktiv, fuer, setze, anlegen, menue, chip, editor, einrichten, importieren, kalender, land, frei, tagesStunden, fachStunden, proWoche,
     naechsteFrei, stundenVon, nrVon, gehoert, fachName, istPortal, stundeNeu, kopieIn, verschieben, hinweis, neueStunde, stundenMenue, zeitenVon,
     iso, datum, plusTage, montag, kw, kurz, heute, WT, WT_LANG };
-  window.PlanWoche = { zeige };
+  window.PlanWoche = { zeige, setzeWoche: mo => { wocheMo = mo; try { sessionStorage.setItem(LS_WOCHE, mo); } catch { } } };
 })();

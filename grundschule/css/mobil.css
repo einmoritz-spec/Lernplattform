@@ -68,25 +68,12 @@
   .aufgabe .ankreuz{width:34px;height:34px;right:4px;top:4px}
   .aufgabe .loes-knopf{padding:6px 0}
   .vk-fuss button{width:38px;height:38px}
-  .karte:hover,.fach-karte:hover,.zs-karte:hover,.zs-heftkachel:hover{transform:none}
-  .fach-karte:hover .bild img{transform:none}
+  .karte:hover,.zs-karte:hover,.zs-heftkachel:hover{transform:none}
 }
 
 /* ---------- Tablet (und Handy) ---------- */
 @media (max-width:1100px){
   .seite{padding:24px 24px 70px}
-  /* 5 Fächer: oben drei, unten zwei breitere – keine Lücke */
-  .faecher{grid-template-columns:repeat(6,minmax(0,1fr));padding:0 24px;gap:16px}
-  .fach-karte{grid-column:span 2}
-  .fach-karte:nth-last-child(2):nth-child(3n+1),.fach-karte:nth-last-child(1):nth-child(3n+2){grid-column:span 3}
-  .fach-karte .bild{max-height:200px}
-  .held img.hg{object-position:14% bottom}
-  /* Startseite: Kopfzeile in der Himmelfarbe des Titelbilds – keine Wolke hinter den Knöpfen */
-  body.start:not(.gescrollt) #kopf{background:#3f74d6}
-  .fach-karte h2{font-size:21px}
-  .held .text{left:40px}
-  .start-unten{padding:0 24px 70px}
-  .ab-start{width:calc(100% - 48px)}
   /* Bereiche dürfen umbrechen statt seitlich herauszulaufen */
   .unterleiste{height:auto;min-height:var(--unter);flex-wrap:wrap;padding:0 14px}
   .unterleiste a,.unterleiste button.ul{min-height:42px}
@@ -109,7 +96,6 @@ html.reiter-eng .kopf-zeile{height:var(--kopf)}
 html.reiter-eng .m-fach{display:flex;align-items:center;gap:2px;height:40px;margin:0 auto 0 4px;padding:0 6px 0 10px;border-radius:10px;font-size:17px;font-weight:800;color:var(--akzent)}
 html.reiter-eng .m-fach svg{width:18px;height:18px;stroke-width:2.4}
 html.reiter-eng .m-fach.ohne{color:var(--tinte)}
-html.reiter-eng body.start:not(.gescrollt) .m-fach{color:#fff}
 
 /* ---------- Handy ---------- */
 @media (max-width:700px){
@@ -126,7 +112,6 @@ html.reiter-eng body.start:not(.gescrollt) .m-fach{color:#fff}
   .m-fach svg{width:18px;height:18px;flex:none;stroke-width:2.4}
   .m-fach.ohne{color:var(--tinte)}
   .m-fach:active{background:var(--flaeche)}
-  body.start:not(.gescrollt) .m-fach{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.25)}
   .knoepfe{gap:2px}
   .m-fach.lang{font-size:15px}
   .blatt-chip{margin:0 2px 0 0;padding:0 4px 0 9px;height:34px;gap:5px}
@@ -162,24 +147,6 @@ html.reiter-eng body.start:not(.gescrollt) .m-fach{color:#fff}
   .bereich-titel h2{font-size:19px}
 
   /* Startseite */
-  .held{height:300px}
-  .held img.hg{object-position:left bottom}
-  .held .text{left:18px;right:18px;top:calc(var(--kopf) + env(safe-area-inset-top) + 18px);max-width:none}
-  .held h1{font-size:clamp(30px,9.4vw,40px);margin:0}
-  .held .such-start{width:100%;height:48px;margin-top:16px;font-size:15.5px}
-  .held .such-start kbd{display:none}
-  .faecher{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 16px;margin-top:18px}
-  .fach-karte,.fach-karte:nth-last-child(2):nth-child(3n+1),.fach-karte:nth-last-child(1):nth-child(3n+2){grid-column:auto}
-  .fach-karte{border-radius:16px;box-shadow:0 6px 22px rgba(30,38,51,.1)}
-  .fach-karte .unten{padding:9px 12px 11px}
-  .fach-karte h2{font-size:16.5px;line-height:1.2;overflow-wrap:anywhere}
-  .fach-karte .zahl{font-size:12px}
-  .fach-karte:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
-  .fach-karte:last-child:nth-child(odd) .unten{padding:10px 16px}
-  .ab-start{width:calc(100% - 32px);margin-top:16px}
-  .ab-start-text{padding:14px 16px}
-  .ab-start-text h2{font-size:18px}
-  .start-unten{margin-top:26px;padding:0 16px 60px}
   .zuletzt{gap:8px}
   .zuletzt a{font-size:13.5px;padding:6px 12px 6px 6px}
   .zuletzt a img{width:34px;height:34px}
@@ -299,7 +266,6 @@ html.reiter-eng body.start:not(.gescrollt) .m-fach{color:#fff}
 @media (max-width:380px){
   .m-fach{font-size:15.5px;padding-left:6px}
   .klassen button{width:29px}
-  .fach-karte h2{font-size:15.5px}
 }
 @media (hover:none){.fw-knopf{width:30px;height:40px}}
 @media (max-width:700px){

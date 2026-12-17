@@ -70,7 +70,7 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 .gs-menue-zeile{display:flex;align-items:center;gap:2px}.gs-menue-zeile .gs-menue-eintrag{flex:1;min-width:0}
 .gs-menue-neben{position:relative;flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:10px;color:var(--grau)}
 .gs-menue-neben svg{width:19px;height:19px}.gs-menue-neben[data-tip]::after{left:auto;right:0;transform:none}.gs-menue-neben:hover{background:var(--flaeche);color:var(--akzent)}
-.gs-menue [data-tip]::after,body.start .gs-menue [data-tip]::after{top:auto;bottom:calc(100% - 2px);background:var(--karte);color:var(--grau);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.gs-menue [data-tip]::after{top:auto;bottom:calc(100% - 2px);background:var(--karte);color:var(--grau);box-shadow:0 2px 8px rgba(0,0,0,.08)}
 
 .gsd-menue-punkt{display:grid;place-items:center;width:19px;height:19px}.gsd-menue-punkt .gsd-punkt{width:16px;height:16px}
 .gs-menue-eintrag .zaehler{position:static;margin-left:auto}
@@ -100,50 +100,11 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 .versuch h4{margin:0 0 6px;font-size:17px}
 .versuch p{margin:0 0 10px}.versuch ol,.versuch ul{margin:0 0 10px;padding-left:20px}
 
-/* Startseite: Kopfzeile über dem Titelbild */
-body.start:not(.gescrollt) .logo span{color:#fff}
-body.start:not(.gescrollt) .fw-knopf{color:rgba(255,255,255,.8)}
-body.start:not(.gescrollt) .fw-knopf:hover,body.start:not(.gescrollt) .fw-knopf.offen{background:rgba(255,255,255,.15);color:#fff}
-body.start #kopf{position:fixed;left:0;right:0;background:transparent}
-body.start .reiter{visibility:hidden}
-body.start .reiter a{color:rgba(255,255,255,.85)}
-body.start .reiter a:hover{color:#fff}
-body.start .knoepfe button{color:rgba(255,255,255,.85)}
-body.start .knoepfe button:hover{background:rgba(255,255,255,.15);color:#fff}
-body.start .land-knopf{color:rgba(255,255,255,.8)}
-body.start.gescrollt #kopf{background:rgba(250,248,244,.96);box-shadow:0 1px 0 var(--linie)}
-body.start.gescrollt .reiter a,body.start.gescrollt .knoepfe button,body.start.gescrollt .land-knopf{color:var(--grau)}
-body.start [data-tip]::after{background:rgba(0,0,0,.35);color:#fff}
-body.start.gescrollt [data-tip]::after{background:rgba(250,248,244,.92);color:var(--grau)}
 
 main{min-height:calc(100vh - var(--kopf))}
 .seite{padding:28px 40px 80px;max-width:1600px;margin:0 auto}
 
-/* ---------- Startseite ---------- */
-.held{position:relative;width:100%;height:clamp(380px,30.94vw,720px);overflow:hidden;color:#fff;background:#24324a}
-.held img.hg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
-.held .text{position:absolute;left:64px;top:21%;max-width:620px}
-.held h1{font-size:clamp(46px,4.2vw,66px);line-height:1.05;margin:0 0 14px;font-weight:800;letter-spacing:-.02em;text-shadow:0 2px 24px rgba(0,0,0,.25)}
-.held .such-start{margin-top:22px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.96);color:var(--grau);border-radius:14px;height:52px;padding:0 18px;width:460px;font-size:16px;box-shadow:0 8px 30px rgba(0,0,0,.18)}
-.held .such-start svg{width:20px;height:20px}
-.held .such-start kbd{margin-left:auto}
 kbd{font:700 11px Nunito;border:1px solid var(--linie);border-bottom-width:2px;border-radius:5px;padding:1px 6px;color:var(--grau);background:#fff}
-.faecher{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:22px;max-width:max(1500px,min(72vw,calc(var(--n,4) * 420px)));margin:28px auto 0;padding:0 40px;position:relative}
-.fach-karte{display:block;text-decoration:none;background:var(--karte);border-radius:20px;overflow:hidden;box-shadow:0 12px 40px rgba(30,38,51,.12);transition:transform .2s,box-shadow .2s}
-.fach-karte:hover{transform:translateY(-4px);box-shadow:0 18px 50px rgba(30,38,51,.18)}
-.fach-karte .bild{aspect-ratio:16/10;max-height:260px;width:100%;overflow:hidden}
-.fach-karte .bild img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
-.fach-karte:hover .bild img{transform:scale(1.04)}
-.fach-karte .unten{padding:18px 22px 20px;display:flex;flex-direction:column}
-.fach-karte .unten h2{order:1}
-.fach-karte .unten .bereiche{order:3}
-.fach-karte h2{margin:0;font-size:24px;font-weight:800}
-.fach-karte .bereiche{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.fach-karte .bereiche span{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:20px;background:var(--flaeche);color:var(--grau)}
-.fach-karte .zahl{order:2;font-size:13px;color:var(--hell);font-weight:700;margin-top:2px}
-.fk-mathe h2{color:var(--mathe)} .fk-deutsch h2{color:var(--deutsch)} .fk-sachunterricht h2{color:var(--sachunterricht)} .fk-schulgarten h2{color:var(--schulgarten)} .fk-werken h2{color:var(--werken)} .fk-gestalten h2{color:var(--zs-fm);line-height:1.15}
-.start-unten{max-width:max(1500px,min(72vw,1680px));margin:48px auto 0;padding:0 40px 80px}
-.start-unten h3{font-size:15px;color:var(--grau);font-weight:800;margin:0 0 12px;letter-spacing:.02em}
 
 /* ---------- Themen-Raster ---------- */
 .bereich-titel{display:flex;align-items:baseline;gap:12px;margin:30px 0 14px}
@@ -710,35 +671,6 @@ body.laedt #ladeLinie{opacity:1}
 #haupt{transition:opacity .25s}
 body.laedt #haupt{opacity:.5}
 
-/* ---------- Startseite: Einstieg Arbeitsblätter (flache Leiste) ---------- */
-.ab-start{display:grid;grid-template-columns:200px max-content minmax(300px,1fr);align-items:stretch;max-width:calc(max(1500px,min(72vw,1680px)) - 80px);margin:26px auto 0;box-sizing:border-box;width:calc(100% - 80px);background:var(--karte);border-radius:18px;overflow:hidden;box-shadow:0 10px 32px rgba(30,38,51,.1)}
-.ab-start.ohne-liste{grid-template-columns:200px minmax(0,1fr)}
-.ab-start-text{padding-right:32px}
-.ab-start-bild{display:block;overflow:hidden;background:#eef3fe;min-height:118px}
-.ab-start-bild img{width:100%;height:100%;object-fit:cover;object-position:60% 35%;display:block;transition:transform .4s}
-.ab-start:hover .ab-start-bild img{transform:scale(1.04)}
-.ab-start-text{padding:16px 24px;display:flex;flex-direction:column;justify-content:center;gap:11px;min-width:0}
-.ab-start-text h2{margin:0;font-size:21px;font-weight:800;color:var(--tinte)}
-.ab-start-knoepfe{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.ab-start-knopf{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px 0 11px;border-radius:11px;background:var(--flaeche);color:var(--tinte);font-weight:800;font-size:14px;text-decoration:none;white-space:nowrap;transition:background .15s,transform .15s}
-.ab-start-knopf:hover{background:var(--linie)}
-.ab-start-knopf svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
-.ab-start-knopf span{font-size:12px;font-weight:800;color:var(--grau);background:#fff;border-radius:20px;padding:1px 8px;margin-left:2px}
-.ab-start-knopf.haupt{background:var(--akzent);color:#fff;box-shadow:0 5px 14px color-mix(in srgb,var(--akzent) 28%,transparent)}
-.ab-start-knopf.haupt:hover{background:#235ac2;transform:translateY(-1px)}
-.ab-start-liste{padding:10px 12px;border-left:1px solid var(--linie);background:#fcfbf8;display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:0}
-.ab-start-liste h4{margin:0 0 2px 8px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
-.ab-start-raster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 6px}
-.ab-start-liste a{display:flex;align-items:center;gap:9px;padding:5px 8px;border-radius:10px;text-decoration:none;color:var(--tinte);min-width:0}
-.ab-start-liste a:hover{background:#fff;box-shadow:var(--schatten)}
-.ab-start-liste a>svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--akzent);stroke-width:1.8}
-.ab-start-liste span{display:flex;flex-direction:column;min-width:0;flex:1}
-.ab-start-liste b{font-size:13.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ab-start-liste small{font-size:11.5px;color:var(--hell);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ab-start-liste a.aktiv{background:#fff;box-shadow:0 0 0 1.5px var(--akzent-hell),var(--schatten)}
-@media (max-width:1400px){.ab-start{grid-template-columns:max-content minmax(300px,1fr)}.ab-start-bild{display:none}}
-@media (max-width:1000px){.ab-start{grid-template-columns:minmax(0,1fr)}.ab-start-liste{grid-column:1/-1;border-left:0;border-top:1px solid var(--linie)}}
-@media (max-width:640px){.ab-start{grid-template-columns:1fr;width:calc(100% - 24px)}.ab-start-bild{display:none}.ab-start-raster{grid-template-columns:1fr}}
 
 /* ---------- Kopfzeile: aktuelles Arbeitsblatt ---------- */
 .blatt-chip{position:relative;display:flex;align-items:center;gap:7px;height:34px;margin:2px 6px 0 0;padding:0 5px 0 11px;border-radius:20px;background:var(--akzent-hell);color:var(--akzent);text-decoration:none;font-size:13.5px;font-weight:800;max-width:240px;transition:background .15s}
@@ -749,9 +681,6 @@ body.laedt #haupt{opacity:.5}
 .blatt-chip b{flex:none;min-width:22px;height:24px;padding:0 7px;border-radius:12px;background:var(--akzent);color:#fff;font-size:12px;display:grid;place-items:center;box-sizing:border-box}
 .blatt-chip.neu b{animation:blattNeu .7s ease}
 @keyframes blattNeu{0%{transform:scale(1)}35%{transform:scale(1.35)}100%{transform:scale(1)}}
-body.start:not(.gescrollt) .blatt-chip{background:rgba(255,255,255,.18);color:#fff;backdrop-filter:blur(4px)}
-body.start:not(.gescrollt) .blatt-chip:hover{background:rgba(255,255,255,.28)}
-body.start:not(.gescrollt) .blatt-chip b{background:#fff;color:var(--akzent)}
 body.ab-modus .blatt-chip{display:none}
 .knoepfe{align-items:center}
 

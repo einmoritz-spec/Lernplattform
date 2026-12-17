@@ -566,6 +566,8 @@
       if (p) return editor(el, p);
       window.PlanWoche ? window.PlanWoche.zeige(el) : uebersicht(el);
     },
+    /* ohne Anzeige vorbereiten (Startseiten-Widgets) */
+    init(ctx) { C = ctx; P.forEach(window.PlanungVerlauf.migrieren); if (!C.Z.kl) fetch("daten/klassenleben.json").then(r => r.json()).then(d => { C.Z.kl ||= d; }).catch(() => { }); },
     anzahl: () => P.length,
     liste: () => P,
   };
