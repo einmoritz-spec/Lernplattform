@@ -34,6 +34,22 @@ WERTE = {"bewegung": {"ruhig", "mittel", "viel"}, "platz": {"wenig", "mittel", "
          "wirkung": {"aktivierend", "konzentrierend", "beruhigend"}}
 SONDER = {"Für die Kinder": "kinder", "ABC": "abc", "Geändert": "geaendert"}
 LIT = {b["id"]: b for b in json.loads((ROOT / "daten" / "literatur.json").read_text(encoding="utf-8"))}
+
+
+def _hefte():
+    """Zeitschriftenhefte (gsm-2024-6 …) als Quelle: id → „Grundschulmagazin 6/24“."""
+    namen = {"gsm": "Grundschulmagazin", "gm": "Grundschule Mathematik", "gd": "Grundschule Deutsch",
+             "gs": "Grundschule Sachunterricht", "fm": "Fördermagazin Grundschule", "pg": "Praxis Grundschule"}
+    out = {}
+    for f in (ROOT / "zeitschriften").glob("*.md"):
+        kopf = f.read_text(encoding="utf-8").split("\n---", 1)[0]
+        g = dict(re.findall(r"(?m)^(\w+): *(.*)$", kopf))
+        if g.get("reihe") in namen:
+            out[f.stem] = namen[g["reihe"]] + (" " + g["heftnr"] if g.get("heftnr") else " " + g.get("nr", ""))
+    return out
+
+
+HEFTE = _hefte()
 MAT = json.loads((ROOT / "daten" / "material.json").read_text(encoding="utf-8"))
 
 
@@ -94,7 +110,9 @@ def quelle(text, fehler, eid):
     teile = [x.strip() for x in text.split(";") if x.strip()]
     liste = []
     for t in teile:
-        m = re.fullmatch(r"([a-z0-9]+) ([0-9][0-9–, -]*)", t)
+        m = re.fullmatch(r"([a-z0-9-]+) ([0-9][0-9–, -]*)", t)
+        if m and m.group(1) in HEFTE:   # Zeitschriftenheft: „S.“-Link öffnet das Heft im Leser
+            liste.append({"werk": m.group(1), "seite": m.group(2).strip(), "text": HEFTE[m.group(1)]}); continue
         if not (m and m.group(1) in LIT): return {"text": text.strip()}
         liste.append({"werk": m.group(1), "seite": m.group(2).strip(), "text": LIT[m.group(1)]["kurz"]})
     return {"liste": liste}
