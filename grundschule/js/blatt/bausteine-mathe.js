@@ -203,16 +203,18 @@ baustein("paeckchen", {
       const its = d.items, bAuf = Math.max(10, ...its.map(it => breiteAufgabe(it, o) + c.size * PT * .8)) + LW, spPasst = Math.max(1, Math.floor((c.w + gap) / (bAuf + gap)));
       const sp = Math.max(1, Math.min(d.sp || 3, its.length || 1, spPasst)), cw = (c.w - gap * (sp - 1)) / sp;
       const proSp = Math.ceil(its.length / sp);
+      // neben einem höheren Nachbarn: Zeilen etwas weiter auseinander, damit beide zusammen enden (höchstens anderthalbfach)
+      const lhZ = c.hoehe > 0 && !d.frage && proSp > 1 ? Math.max(lh, Math.min(lh * 1.5, (c.hoehe - lh) / (proSp - 1))) : lh;
       // Gemischte Päckchen: Aufgaben direkt auf dem Blatt änderbar, die Lösung rechnet sich neu
       for (let s = 0; s < sp; s++) its.slice(s * proSp, (s + 1) * proSp).forEach((it, i) => {
         AB.txMeta(AB.loeseAufgabe(it.t) != null ? { frei: true, aufgabe: s * proSp + i } : null);
-        svg += zeichneAufgabe(it, s * (cw + gap) + LW, i * lh + lh * .68, o).svg;
-        teilFl += `<rect data-teil="${s * proSp + i}" x="${r2(s * (cw + gap))}" y="${r2(i * lh)}" width="${r2(cw)}" height="${r2(lh)}" fill="none" stroke="none"/>`;
+        svg += zeichneAufgabe(it, s * (cw + gap) + LW, i * lhZ + lh * .68, o).svg;
+        teilFl += `<rect data-teil="${s * proSp + i}" x="${r2(s * (cw + gap))}" y="${r2(i * lhZ)}" width="${r2(cw)}" height="${r2(lh)}" fill="none" stroke="none"/>`;
       });
       teilLw = LW; teilStd = "spalte";
       AB.txMeta(null);
-      for (let i = 1; i <= proSp; i++) br.push(i * lh);
-      h = proSp * lh;
+      for (let i = 1; i <= proSp; i++) br.push(Math.min(i * lhZ, (proSp - 1) * lhZ + lh));
+      h = (proSp - 1) * lhZ + lh;
     }
     const f = AB.forscher(d, c, h);
     void breiteAufgabe;

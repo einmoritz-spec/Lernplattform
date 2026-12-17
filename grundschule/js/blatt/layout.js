@@ -262,6 +262,8 @@ function rendereInnen(b, c, nr) {
    werden nie höher als ihr Nachbar. Sie ordnen sich dafür etwas kleiner neu an – oft passen dann zwei Figuren nebeneinander,
    ohne dass sie deutlich schrumpfen. Von Hand gesetzte Größen (Ecke ziehen) bleiben unangetastet. */
 const ANGLEICHBAR = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "uhr", "geld", "zwanzigerfeld", "punktfeld", "malplushaus", "zauberdreieck", "zauberquadrat", "zahlengitter", "bruchteile", "wuerfelbau", "koerper"]);
+/* dürfen ihre Zeilen über die Höhe des Nachbarn verteilen (Texte werden dabei nie verkleinert, nur die Abstände wachsen) */
+const DEHNBAR = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "uhr", "zwanzigerfeld", "paeckchen"]);
 const SK_STUFEN = Array.from({ length: 16 }, (_, i) => Math.round((1 - i * .02) * 100) / 100); // 100 % … 70 %
 function angleichen(teile, c0) {
   const koerper = r => r.h - (r.kopfH || 0);
@@ -269,14 +271,15 @@ function angleichen(teile, c0) {
   const cA = c0.loes ? { ...c0, loes: false } : c0;
   const mess = (t, x = {}) => rendere(x.sk ? { ...t.b, sk: x.sk } : t.b, { ...ctxBaustein(cA, t.b, t.w), ...(x.hoehe ? { hoehe: x.hoehe } : {}) }, t.nr);
   const hA = t => koerper(c0.loes ? mess(t) : t.r);
-  const frei = t => ANGLEICHBAR.has(t.b.typ) && !(+t.b.sk > 0) && !t.b.frei && hA(t) > 0;
+  const vonHand = t => +t.b.sk > 0 || t.b.frei;
+  const frei = t => ANGLEICHBAR.has(t.b.typ) && !vonHand(t) && hA(t) > 0;
   const fest = teile.filter(t => !frei(t) && koerper(t.r) > 0), beweglich = teile.filter(frei);
-  if (!beweglich.length) return;
-  // Zielhöhe: der höchste feste Nachbar; stehen nur Rechenformate nebeneinander, der niedrigste von ihnen
-  const ziel = fest.length ? Math.max(...fest.map(hA)) : Math.min(...beweglich.map(hA));
-  for (const t of beweglich) {
-    const h0 = hA(t); let wahl = {}, h = h0;
-    if (h0 > ziel + 1) {
+  const wahl = new Map(), hoehe = new Map(teile.map(t => [t, hA(t)]));
+  // 1) Rechenformate nie höher als der höchste feste Nachbar (stehen nur Rechenformate nebeneinander: der niedrigste)
+  if (beweglich.length) {
+    const ziel = fest.length ? Math.max(...fest.map(t => hoehe.get(t))) : Math.min(...beweglich.map(t => hoehe.get(t)));
+    for (const t of beweglich) {
+      const h0 = hoehe.get(t); if (h0 <= ziel + 1) continue;
       // erst die größte Stufe, bei der alles neben den Nachbarn passt; sonst die erste Stufe, ab der eine Figur mehr in eine Zeile passt
       let best = null, sprung = null, vorher = h0;
       for (const sk of SK_STUFEN.slice(1)) {
@@ -287,17 +290,23 @@ function angleichen(teile, c0) {
         vorher = hh;
       }
       best = best || sprung;
-      if (best && best.h < h0 - 2) { wahl = { sk: best.sk }; h = best.h; }
+      if (best && best.h < h0 - 2) { wahl.set(t, { sk: best.sk }); hoehe.set(t, best.h); }
     }
-    // niedriger als der Nachbar: Zeilen über dessen Höhe verteilen, damit beide Seiten zusammen enden
-    if (fest.length && h < ziel - 3) {
-      const r = mess(t, { ...wahl, hoehe: ziel }), hh = koerper(r);
-      if (!r.eng && hh <= ziel + 1 && hh > h + .5) wahl = { ...wahl, hoehe: ziel };
-    }
-    if (wahl.sk || wahl.hoehe) {
-      const r = rendere(wahl.sk ? { ...t.b, sk: wahl.sk } : t.b, { ...ctxBaustein(c0, t.b, t.w), ...(wahl.hoehe ? { hoehe: wahl.hoehe } : {}) }, t.nr);
-      t.r = { ...r, angeglichen: wahl.sk || 1 };
-    }
+  }
+  // 2) niedrigere Bausteine verteilen ihre Zeilen über die Höhe der Reihe, damit alle zusammen enden
+  // Zeilen-Bausteine (Päckchen) richten sich nur nach Figuren-Nachbarn – neben anderen Zeilen bleiben die Zeilen auf einer Linie
+  const zeilig = t => t.b.typ === "paeckchen" || TEILBAR.has(t.b.typ);
+  for (const t of teile) {
+    const andere = teile.filter(x => x !== t && (!zeilig(t) || !zeilig(x)));
+    if (!andere.length) continue;
+    const reiheH = Math.max(...andere.map(x => hoehe.get(x)));
+    if (!DEHNBAR.has(t.b.typ) || t.b.frei || hoehe.get(t) >= reiheH - 3) continue;
+    const w = wahl.get(t) || {}, r = mess(t, { ...w, hoehe: reiheH }), hh = koerper(r);
+    if (!r.eng && hh <= reiheH + 1 && hh > hoehe.get(t) + .5) { wahl.set(t, { ...w, hoehe: reiheH }); hoehe.set(t, hh); }
+  }
+  for (const [t, w] of wahl) {
+    const r = rendere(w.sk ? { ...t.b, sk: w.sk } : t.b, { ...ctxBaustein(c0, t.b, t.w), ...(w.hoehe ? { hoehe: w.hoehe } : {}) }, t.nr);
+    t.r = { ...r, angeglichen: w.sk || 1 };
   }
 }
 
