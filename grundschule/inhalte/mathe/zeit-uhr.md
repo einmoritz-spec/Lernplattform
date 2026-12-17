@@ -11,7 +11,9 @@ schlagworte: Uhr, Uhrzeit, Stunde, Minute, Sekunde, Zeitpunkt, Zeitspanne, Kalen
 ---
 ## Sachinfo
 ### Zeit als Größe
-Zeit ist eine besonders abstrakte Größe: Man kann sie nicht sehen oder anfassen. Kinder unterscheiden **Zeitpunkte** (Wann? – Uhrzeit, Datum: 8:15 Uhr) und **Zeitspannen** (Wie lange? – Dauer: 45 Minuten). Erste Zugänge sind Rhythmen: Tagesablauf, Wochentage, Jahreszeiten. [[ohne Beleg]]
+Zeit lässt sich – wie Geld – nicht mit den eigenen Sinnen erfahren, sondern nur indirekt: Zeitspannen werden durch Vorgänge und Bewegungen erlebbar, etwa den Sand in der Sanduhr. [[gm-80 2]]
+
+**Zeitpunkte** wie die Uhrzeit oder das Datum (Wann?) sind Werte auf einer Messskala, die **Zeitspanne** (Wie lange?) ist die Größe zwischen zwei solchen Messpunkten. [[gm-80 4]]
 
 Zeit wird auf zwei Arten erlebt, die sich durchdringen: **zyklisch** als immer Wiederkehrendes (Tag und Nacht, Woche, Jahreszeiten, Feste – meist als Kreis dargestellt, z. B. Jahreskreis) und **linear** als Abfolge von Vergangenheit, Gegenwart und Zukunft, vom eigenen Leben bis zur Geschichte (dargestellt als Zeitstrahl oder Zeitleiste). Kein anderer Größenbereich reicht für Kinder schon so weit – von der Sekunde bis über das Jahr hinaus –, und nur hier sind die Einheiten nicht dezimal (dezimal erst bei Jahrzehnt, Jahrhundert, Jahrtausend und bei Zehntel- und Hundertstelsekunden). Zeit hat außerdem keinen natürlichen Nullpunkt und keine sichtbare Ausdehnung. [[gm-80 4]]
 
@@ -37,22 +39,21 @@ Das Domino „Zeit“ der PIKAS-Sprachförderung verbindet Uhrbilder mit **„Es
 Auf die Aufgabe „Stell dir vor, dies sei eine Uhr. Zeichne ein, was noch fehlt, damit es aussieht wie eine richtige Uhr“ zeigen sich in einer vierten Klasse unterschiedliche Niveaustufen: Die erste Uhr hat nur einen Zeiger und es werden so lange Zahlen in das Ziffernblatt eingetragen, bis die Uhr „voll“ ist. Die zweite verfügt schon über Minuten- und Stundenzeiger, die 12 Stunden sind aber nicht gleichmäßig verteilt. Bei der dritten ist die Gleichmäßigkeit erfüllt, bei der vierten sind auch Minutenstriche zwischen den Stunden eingetragen. Kinder, die nur Zahlen notieren, interpretieren die Zeichen auf der Uhr im arithmetischen Sinn und erkennen die Abstände nicht als Einheiten – gerade sie benötigen konkrete Messerfahrungen.
 
 ### Die Uhr lesen lernen
-- Ein Tag hat 24 Stunden; die Uhr zeigt 12 – also kann 3 Uhr morgens oder 15 Uhr nachmittags gemeint sein. [[ohne Beleg]]
-- Umgangssprachlich: „Viertel nach 3“, „halb 4“ (= 3:30!), „Viertel vor 4“, regional auch „viertel 4“ (= 3:15) und „dreiviertel 4“ (= 3:45), besonders in Sachsen und Thüringen. [[ohne Beleg]]
-
-Die Reihenfolge ist wichtig: erst **volle Stunden**, dann **halbe**, dann **Viertelstunden**, dann **Fünf-Minuten-Schritte** und zuletzt **genaue Minuten**. Der kleine Zeiger zeigt die Stunde, der große die Minuten. [[ohne Beleg]]
+- Ein Tag hat 24 Stunden [[pkddomzeit 1–2]]; das Zifferblatt hat aber nur zwölf längere Striche, auf die der Stundenzeiger bei einer vollen Stunde zeigt – 3 Uhr kann also 3 Uhr morgens oder 15 Uhr nachmittags sein. [[gm-80 4]]
+- Umgangssprachlich: „Viertel nach 12“, „halb 1“ (= 12:30!), „Viertel vor 1“. [[pkddomzeit 1–2]]
+- Statt „viertel nach zehn“ sagt man in einem breiten Streifen quer durch Deutschland und im Osten Österreichs „viertel elf“ (= 10:15), ebenso „dreiviertel sechs“ (= 5:45) – eine ältere Zählweise, die von der nächsten Stunde aus rechnet; seit den 1970er-Jahren werden diese Formen seltener. [[ada1015 1]]
 
 ### Einheiten
-1 min = 60 s, 1 h = 60 min, 1 Tag = 24 h, 1 Woche = 7 Tage, 1 Jahr = 12 Monate = 365 Tage (Schaltjahr 366); ein Jahr hat 52 Wochen und einen Tag (im Schaltjahr zwei Tage). [[ohne Beleg]]
+1 min = 60 s, 1 h = 60 min, 1 Tag (d) = 24 h. [[ptbsi 31]]
+
+Ein Jahr hat 52 Wochen. [[pkdkdszeit 3]]
+
+Das Jahr ist in zwölf Monate unterteilt. Schaltjahre im gregorianischen Kalender sind die Jahre, deren Jahreszahl durch 4 teilbar ist – außer sie sind durch 100 teilbar; durch 400 teilbare Jahre (wie 2000) sind aber doch Schaltjahre. [[gm-80 37]]
 
 ### Digital und analog
 Am analogen Ziffernblatt ist eine Zeitspanne ansatzweise sichtbar: als Winkelfeld, das der große Zeiger überstreicht. Digital lässt sich eine Zeitspanne leichter als Unterschied zweier Uhrzeiten bestimmen, aber nicht sehen. Bei **Lernuhren** sollte sich der kleine Zeiger immer mitdrehen, wenn man den großen bewegt. Viele Bezeichnungen sind reine Konvention, etwa die Namen und die Reihenfolge der Wochentage und Monate oder die Schreibweise „8:27 Uhr“ – obwohl eine Uhrzeit keine Größe, sondern ein Punkt auf der Skala ist. [[gm-80 4–5]]
 
-**Analoge Uhren** zeigen den Zeitverlauf anschaulich, **digitale Uhren** liefern genaue Zahlen. Kinder sollen beide Zeitangaben kennen und die **24-Stunden-Angabe** (15:30 Uhr = halb vier nachmittags) verstehen. [[ohne Beleg]]
-
 ### Rechnen mit Zeit
-Zeitspannen werden durch **Ergänzen** berechnet, am besten in Schritten am **Zeitstrahl**: von 7:45 Uhr bis 9:10 Uhr → 15 min bis 8:00, 1 h bis 9:00, 10 min → 1 h 25 min. Wichtig: 1 h = 60 min, nicht 100. [[ohne Beleg]]
-
 > Achtung: Zeit wird nicht im Zehnersystem gerechnet – 1 h 30 min sind nicht 1,30 h!
 
 ## Typische Fehler
@@ -61,12 +62,9 @@ Zeitspannen werden durch **Ergänzen** berechnet, am besten in Schritten am **Ze
 - Manche Kinder deuten „Kann das stimmen?“ anders als intendiert (z. B. „so viele Sendungen wären langweilig“). Das ist nicht falsch, sondern eine Umdeutung; im Gespräch kann herausgestellt werden, dass man durch eine Überprüfung der Zahlen ein wirklich stichhaltiges Argument findet. [[pkdkdszeit 3–4]]
 - Bei einer „Kann das stimmen?“-Aufgabe rechnet ein Kind mit 56 Wochen im Jahr: Ein Grundschulkind sollte schon wissen, dass ein Jahr 52 und nicht 56 Wochen hat. Ein solches Kind kann man anregen, diese Angabe nachzuschlagen bzw. zu recherchieren. [[pkdkdszeit 3]]
 
-### Weitere
-- „Halb 4“ wird als 4:30 Uhr verstanden. [[ohne Beleg]]
-- Stunden- und Minutenzeiger werden verwechselt. [[ohne Beleg]]
+### Aus primakom
 - Auf einer gezeichneten Uhr werden nur Zahlen (allenfalls mit einzelnen Strichen) notiert: Die Kinder interpretieren die Zeichen auf der Uhr im arithmetischen Sinn und erkennen die Abstände nicht als Längeneinheiten; andere zeichnen nur einen Zeiger oder verteilen die 12 Stunden ungleichmäßig. Diese Kinder benötigen konkrete Messerfahrungen und das selbstständige Erstellen von Skalen. [[pkepkmku 1]]
 - Zeitpunkte und Zeitspannen werden nicht unterschieden – für Zeitpunkte braucht man andere Messgeräte als für Zeitspannen (Analoguhr vs. Stopp- oder Sanduhr). [[pkepkmku 1]]
-- Zeitspannen werden wie Dezimalzahlen berechnet (9:10 − 7:45 = 1:65). [[ohne Beleg]]
 
 ## Bilder
 ![Analoge Uhr](mathe/uhr.svg)
@@ -92,19 +90,8 @@ Zeitspannen werden durch **Ergänzen** berechnet, am besten in Schritten am **Ze
 - **Eigene Zeitmesser bauen (Klasse 2):** Sanduhr aus zwei Flaschen, deren Schraubverschlüsse zusammengeklebt und durchbohrt werden; Wasseruhr aus einem Plastikbecher mit Loch über einem Glas. Nach jeder Minute den Wasserstand markieren. Vorher vergleichen: Was dauert länger – rückwärts zählen von 50 bis 0 oder 50-mal in die Hände klatschen? Dann recherchieren, wie Menschen ohne Uhren Zeit gemessen haben (Sanduhren im Mittelalter, Wasseruhren bei Babyloniern und Ägyptern). Durch die Sandmenge lassen sich Sanduhren für verschiedene Zeitspannen herstellen (z. B. so lange, wie die Klasse braucht, um bis 100 zu zählen, oder 1, 2, 3 Minuten). So wird mit nicht-standardisierten Einheiten das Messprinzip verdeutlicht. [[pkepkzm 1]]
 - **Messgeräte für die Zeit:** „Womit misst du die Zeit beim Zähneputzen?“ „… beim 100-Meter-Lauf?“ „Wo schaust du nach, wenn du wissen willst, wie viel Zeit es noch bis Weihnachten ist?“ Auswählen und begründen. [[pkepkmku 1]]
 
-### Weitere Ideen
-- **Lernuhr** (siehe Ausprobieren) und Bastel-Uhren aus Papptellern. [[ohne Beleg]]
-- **Tagesablauf-Zeitstrahl:** Kinder zeichnen ihren Tag mit Uhrzeiten und Tätigkeiten. [[ohne Beleg]]
-- **Eine Minute schätzen:** Augen zu, aufstehen, wenn man glaubt, eine Minute ist um. [[ohne Beleg]]
-- **Klassenkalender:** Geburtstage, Feiertage, Ferien. [[ohne Beleg]]
-- **Stundenplan-Rechnen:** Wie lange dauert Schule? Wie viele Minuten Pause? [[ohne Beleg]]
-- **Zeit in der Geschichte:** Sonnenuhr, Sanduhr, Kerzenuhr, Wasseruhr bauen und vergleichen. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Domino „Zeit“:** Passende Karten aneinanderlegen, bis die Ziel-Karte erreicht wird. [[pkddomzeit 1]]
-- **Uhr-Memory:** Analoge und digitale Uhren, Zeitwort und Uhr. [[ohne Beleg]]
-- **Zeigerstellen mit dem Körper:** Arme als Zeiger – „Zeige 6:15 Uhr“. [[ohne Beleg]]
-- **Zeitspannen-Duell:** Karten mit Start- und Endzeit, wer die Dauer zuerst nennt, gewinnt. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Lernuhr mit farbigen Zeigern, Zifferblatt mit Minutenzahlen, Zeitstrahl-Vorlagen.

@@ -10,12 +10,14 @@ schlagworte: römische Zahlen, Abakus, Rechnen auf Linien, Adam Ries, I V X L C 
 ---
 ## Sachinfo
 ### Zahlensysteme im Vergleich
-Unsere Zahlschrift ist ein **Stellenwertsystem**: zehn Ziffern 0 bis 9, der Wert einer Ziffer hängt von ihrer Stelle ab. Andere Kulturen schrieben Zahlen anders: Römische Zahlen sind ein **additives System**, ägyptische Zeichen ein **Bündelungssystem**. Der Vergleich zeigt, warum das Stellenwertsystem so mächtig und die Null so wichtig ist. [[ohne Beleg]]
+Die ägyptischen Hieroglyphenzahlen sind wie die frühen römischen Zahlen ein **additives System** zur Basis zehn und **kein Stellenwertsystem**. Wer sie mit unserem indisch-arabischen System vergleicht, versteht unser dezimales **Stellenwertsystem** besser. [[maaaeg 1]]
 
 ### Regeln der römischen Zahlen
 Zeichen: **I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000**. Die römischen Zahlzeichen werden während des gesamten Mittelalters im Westen benutzt, um Zahlen darzustellen; in alten Schriften steht für fünfhundert auch «IↃ» und für eintausend «CIↃ». [[adfrz 1]]
 
-Die Werte werden **addiert** (III = 3, XVI = 16). Steht ein kleineres Zeichen **vor** einem größeren, wird es **abgezogen** (IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900). Ein Zeichen steht höchstens dreimal hintereinander (auf Uhren steht aber oft IIII statt IV). Es gibt keine Null. [[ohne Beleg]]
+Die Zeichen stehen von links nach rechts nach absteigendem Wert, ihre Werte werden **addiert** (III = 3, XVI = 16). I, X und C dürfen dem nächst- oder übernächstgrößeren Zeichen **vorangestellt** werden, dann wird ihr Wert **abgezogen** (IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900). Nie folgen mehr als drei gleiche Zeichen aufeinander; nur M darf beliebig oft stehen. [[hemmerz 1]]
+
+Auf Zifferblättern steht oft **IIII** statt IV: IIII war lange die übliche Schreibweise der Vier, entspricht dem Zählen (1 + 1 + 1 + 1) und lässt sich nicht mit VI verwechseln. [[duhiiii 1]]
 
 Die elementarsten Berechnungen mit römischen Ziffern sind mühsam. Die komplizierte Handhabung macht das römische System als Medium für Berechnungen praktisch unbrauchbar. Deswegen werden Rechnungen am **Abakus** ausgeführt. [[adfrz 1]]
 
@@ -32,18 +34,17 @@ Der Abakus, das Rechenbrett, erleichtert besonders beim Fehlen einer positionell
 Beim **Rechnen auf Linien** werden Linien auf eine Unterlage gezeichnet. Auf der ersten Linie liegen die Einer-Rechensteine, auf der nächsten die Zehner usw. Die Zwischenräume bedeuten fünf Einheiten der unteren Linie: 5 Rechensteine der Einerlinie sind durch 1 Rechenstein im Zwischenraum zwischen Einer- und Zehnerlinie zu ersetzen. **Adam Ries** wird mit seinen Rechenbüchern (z. B. „Rechnung auf der Linien und Federn“) durch besonders anschauliche Darstellungen populär. [[adfrz 1]]
 
 ### Ägyptische Zahlen
-Für 1, 10, 100, 1000 … gab es eigene Bildzeichen (Strich, Bügel, Seil, Lotusblüte). Sie wurden so oft **wiederholt** wie nötig – ein **Additionssystem** ohne Stellenwert, das keine Null brauchte. [[ohne Beleg]]
+Für 1, 10, 100, 1000 … gab es eigene Bildzeichen (Strich, Bügel, Seil, Lotusblüte). Ein Zeichen wird ein- bis neunmal **wiederholt**, die Zeichen stehen nach absteigendem Wert – ein **Additionssystem** ohne Stellenwert. [[maaaeg 1]]
 
 ### Das Zweiersystem
 
-Computer rechnen im **Binärsystem** mit nur zwei Ziffern (0 und 1). Jede Stelle hat den Wert 1, 2, 4, 8, 16 … Die Zahl 13 = 8 + 4 + 1 wird als 1101 geschrieben. So lässt sich zeigen, dass auch ein Stellenwertsystem mit anderer Basis funktioniert. [[ohne Beleg]]
+Computer stellen Daten im **Binärsystem** mit nur zwei Ziffern (0 und 1) dar. Jede Stelle hat den Wert 1, 2, 4, 8, 16 … Die Zahl 13 = 8 + 4 + 1 wird als 1101 geschrieben. [[csubin 1]]
 
 > Römische Zahlen findest du heute noch auf Uhren, Gebäuden und in Buchkapiteln.
 
 ## Typische Fehler
-- VV statt X; IIII statt IV (auf Uhren ist IIII allerdings üblich). [[ohne Beleg]]
-- IC für 99 (richtig: XCIX). [[ohne Beleg]]
-- Römische Zahlen werden stellenweise gelesen. [[ohne Beleg]]
+- IIII statt IV (auf Uhren ist IIII allerdings üblich). [[hemmerz 1]] [[duhiiii 1]]
+- IC für 99 (richtig: XCIX) – I darf nur vor V und X stehen. [[hemmerz 1]]
 
 ## Bilder
 ![XIV = 14](mathe/roemisch.svg)
@@ -53,29 +54,9 @@ Computer rechnen im **Binärsystem** mit nur zwei Ziffern (0 und 1). Jede Stelle
 - **Rechnen auf Linien:** Will man 73, 65, 103 und 14 addieren, so legt man zunächst die einzelnen Zahlen nebeneinander und fasst dann zusammen: In der Einerlinie befinden sich 3+3+4 Steine, das bedeutet: 10 Steine sind durch 1 Stein auf der Zehnerlinie zu ersetzen. Auf der Zehnerlinie befinden sich dann 2+2+1 Steine: Das ergibt einen Stein im Zwischenraum zur Hunderterlinie. Nun liegen 3 Steine in diesem Zwischenraum: 2 davon werden durch einen Stein auf der Hunderterlinie ersetzt und schon kann man das Ergebnis 255 ablesen. [[adfrz 1]]
 - **Fingerzahlen:** Die Zahlen 1 bis 10'000 werden durch verschiedene Stellungen und Beugungen der Finger angezeigt, wobei die Einer und Zehner in der linken, die nächsten beiden Stufen in der rechten Hand gebildet werden. Die Bedeutung der Fingerstellungen ist interkulturell verschieden. [[adfrz 1]]
 
-### Weitere Ideen
-- **Römische Zahlen suchen:** Uhren, Kirchen, Buchkapitel, Jahreszahlen an Gebäuden fotografieren. [[ohne Beleg]]
-- **Geheimschrift-Werkstatt:** Mit ägyptischen Zeichen Nachrichten schreiben. [[ohne Beleg]]
-- **Zweiersystem mit Fingern:** Mit einer Hand bis 31 zählen. [[ohne Beleg]]
-- **Römische Zahlen legen:** Mit Streichhölzern oder Stäbchen Zahlen legen, Streichholz-Rätsel („Lege eine Streichholz um: VI + IV = X“). [[ohne Beleg]]
-- **Eigene Zahlschrift erfinden:** Kinder entwerfen ein eigenes Zahlsystem und schreiben eine Botschaft mit Zahlen. [[ohne Beleg]]
-- **Rechnen ohne Null:** Aufgaben mit römischen Zahlen lösen und das Problem erleben. [[ohne Beleg]]
-- **Geburtsjahre schreiben:** Das Jahr der Einschulung oder der Geburt in römischen Zahlen. [[ohne Beleg]]
-- **Binärarmband:** Perlen in zwei Farben als Binärzahl – Namen oder Alter kodieren. [[ohne Beleg]]
-- **Zahlensystem-Museum:** Poster zu römischen, ägyptischen, babylonischen und indisch-arabischen Zahlen. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Römisches Domino:** Zahlen und römische Zeichen verbinden. [[ohne Beleg]]
-- **Zahlen-Memory:** Römische und arabische Schreibweisen. [[ohne Beleg]]
-- **Zahlen-Kryptografie:** Kinder verschlüsseln Botschaften in selbst gewählten Zahlzeichen. [[ohne Beleg]]
-- **Binär-Fingerspiel:** An den Fingern bis 31 zählen (jeder Finger = eine Potenz von 2). [[ohne Beleg]]
-- **Zahlenrätsel:** „Ich bin das römische Zeichen für 50. Welcher Buchstabe bin ich?“ [[ohne Beleg]]
-
-## Differenzierung
-- **Hilfen:** Tabelle mit allen Zeichen, Umwandlungsschritte auf Karten. [[ohne Beleg]]
-- **Fördern:** Erst bis 20 (I bis XX), dann bis 100. [[ohne Beleg]]
-- **Fordern:** Große Zahlen (MCMXCIX), Subtraktionsregel erklären, Binärzahlen umrechnen, Zahlensysteme vergleichen. [[ohne Beleg]]
-- **Fächerverbindung:** Geschichte (Römer, Ägypter), Technik (Computer). [[ohne Beleg]]
+### Aus CS Unplugged
+- **Binärkarten:** Fünf Kinder halten Karten mit 1, 2, 4, 8 und 16 Punkten; eine gezeigte Karte ist „ein“, eine verdeckte „aus“. So wird binär gezählt, bis alle Karten „ein“ sind und 31 erreicht ist. [[csubin 1]]
+- **Binäre Namenskette:** Den eigenen Namen in Binärcode als Kette auffädeln. [[csubin 1]]
 
 ## Wortschatz
 - Stellenwertsystem: Wert einer Ziffer hängt von ihrer Stelle ab

@@ -10228,5 +10228,138 @@
     "apa": {
       "org": "Staatliches Studienseminar für Lehrerausbildung Erfurt"
     }
+  },
+  {
+    "id": "hemmerz",
+    "kurz": "Spektrum: Römische und arabische Zahlen",
+    "titel": "Hemmes mathematische Rätsel: Römische und arabische Zahlen",
+    "autoren": "Hemme, H.",
+    "verlag": "Spektrum der Wissenschaft",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/raetsel/roemische-und-arabische-zahlen/1580636",
+    "apa": {
+      "autoren": [
+        "Hemme, H."
+      ],
+      "verlag": "Spektrum der Wissenschaft",
+      "zusatz": "26. Februar 2019; abgerufen am 17.12.2026",
+      "url": "https://www.spektrum.de/raetsel/roemische-und-arabische-zahlen/1580636"
+    },
+    "web": true
+  },
+  {
+    "id": "duhiiii",
+    "kurz": "Deutsches Uhrenmuseum: IIII oder IV?",
+    "titel": "Clock Facts: Clock dials with 4, IIII or IV?",
+    "autoren": "",
+    "verlag": "Deutsches Uhrenmuseum Furtwangen",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.deutsches-uhrenmuseum.de/en/museum/knowledge/clock-facts/clock-dials-with-4-iiii-or-iv.html",
+    "apa": {
+      "org": "Deutsches Uhrenmuseum Furtwangen",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.deutsches-uhrenmuseum.de/en/museum/knowledge/clock-facts/clock-dials-with-4-iiii-or-iv.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "maaaeg",
+    "kurz": "MAA Convergence: Ägyptische Zahlzeichen",
+    "titel": "An Ancient Egyptian Mathematical Photo Album: Hieroglyph Numerals and More",
+    "autoren": "Huffman, C. J.",
+    "verlag": "Mathematical Association of America, Convergence",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://old.maa.org/node/3432784",
+    "apa": {
+      "autoren": [
+        "Huffman, C. J."
+      ],
+      "verlag": "Mathematical Association of America",
+      "zusatz": "Convergence, April 2022; abgerufen am 17.12.2026",
+      "url": "https://old.maa.org/node/3432784"
+    },
+    "web": true
+  },
+  {
+    "id": "csubin",
+    "kurz": "CS Unplugged: Binärzahlen",
+    "titel": "CS Unplugged: Binärzahlen (Themenseite und Lektion „Wie binäre Einheiten funktionieren“)",
+    "autoren": "",
+    "verlag": "University of Canterbury, CS Unplugged",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.csunplugged.org/de/topics/binary-numbers/",
+    "apa": {
+      "org": "University of Canterbury, Computer Science Education Research Group",
+      "zusatz": "CS Unplugged, CC BY-SA 4.0; abgerufen am 17.12.2026",
+      "url": "https://www.csunplugged.org/de/topics/binary-numbers/",
+      "ohneJahr": true
+    },
+    "web": true,
+    "lizenz": "CC BY-SA 4.0 · CS Unplugged (University of Canterbury)"
+  },
+  {
+    "id": "ptbsi",
+    "kurz": "PTB: Das Internationale Einheitensystem (SI)",
+    "titel": "Das Internationale Einheitensystem (SI). Deutsche Übersetzung der SI-Broschüre des BIPM, 9. Auflage (Update 2024)",
+    "autoren": "",
+    "verlag": "Physikalisch-Technische Bundesanstalt",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://oar.ptb.de/files/download/689ae7f376c686d02a05d7b1",
+    "apa": {
+      "org": "Physikalisch-Technische Bundesanstalt",
+      "zusatz": "PTB-Mitteilungen 135 (2025), Heft 2",
+      "url": "https://oar.ptb.de/files/download/689ae7f376c686d02a05d7b1"
+    },
+    "web": true
+  },
+  {
+    "id": "ada1015",
+    "kurz": "Atlas zur deutschen Alltagssprache: Uhrzeit 10.15",
+    "titel": "Atlas zur deutschen Alltagssprache, Runde 7, Frage 11e: Uhrzeit 10.15 („viertel nach zehn“ / „viertel elf“)",
+    "autoren": "Elspaß, S., Möller, R.",
+    "verlag": "Universität Salzburg und Universität Lüttich",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.atlas-alltagssprache.de/runde-7/f11e/",
+    "apa": {
+      "autoren": [
+        "Elspaß, S.",
+        "Möller, R."
+      ],
+      "verlag": "Atlas zur deutschen Alltagssprache",
+      "zusatz": "24. Januar 2012; abgerufen am 17.12.2026",
+      "url": "https://www.atlas-alltagssprache.de/runde-7/f11e/"
+    },
+    "web": true
   }
 ]
