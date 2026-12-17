@@ -146,6 +146,9 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | deutsch | vorlesen.md | 14 | 0 | 0 | 14 |
 | deutsch | zuhoeren.md | 23 | 0 | 0 | 23 |
 | deutsch | lesestrategien.md | 11 | 0 | 0 | 11 |
+| werken | holz-baum-brett.md | 16 | 2 | 3 | 11 |
+| werken | papier-sorten.md | 16 | 0 | 3 | 13 |
+| werken | schneiden-kleben.md | 14 | 0 | 4 | 10 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -191,6 +194,12 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | komnet | KomNet NRW (LGA NRW, 2020): Aufbewahrung ölgetränkter Lappen nach DGUV Information 205-001 | oberflaechen |
 | bggs6 | Behindertengleichstellungsgesetz § 6 (Gebärdensprache) | sprachvielfalt |
 | ovgund | OVGU Magdeburg (2023): Niederdeutsch in Sachsen-Anhalt | sprachvielfalt |
+| bwi22 | BMEL/Thünen (2024): Der Wald in Deutschland, BWI 2022 | holz-baum-brett |
+| bnwdarr | BauNetz Wissen Holz: Glossar Darrdichte | holz-baum-brett |
+| urwfho | Universität Rostock: Werkzeugführerschein, Der Werkstoff Holz | holz-baum-brett |
+| guvpap | Bundesverband der Unfallkassen (1996): Papier – Ein Handbuch für Lehrkräfte, GUV-SI 8037 (gedruckte Seiten) | papier-sorten u. a. |
+| lpwe26 | Thüringer Lehrplan Werken 2026 (Erprobungsfassung) als Beleg im Text | schneiden-kleben u. a. |
+| lpwe10 | Thüringer Lehrplan Werken 2010 als Beleg im Text | schneiden-kleben u. a. |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -218,6 +227,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - werken/saegen-feilen-schleifen.md: Feinsäge „Die Zähne zeigen vom Griff weg, gesägt wird beim Vorschieben“ ohne Einschränkung – viele Feinsägen arbeiten nur schwach auf Stoß, solche mit schwenkbarer Angel auf Stoß und Zug (Uni Rostock).
 - werken/saegen-feilen-schleifen.md: Laubsägeblatt „erst oben einspannen“ – laut LI Hamburg zuerst an der unteren Schraube einsetzen.
 - werken/saegen-feilen-schleifen.md: Schleifstaub „mit Handfeger“ entfernen – Tische und Boden mit einem Staubsauger (Klasse M) reinigen (LI Hamburg; RiSU: Staub nicht aufkehren).
+- werken/schneiden-kleben.md: Handhebelschere „Lehrplan 2026, Kl. 3/4“ – der Lehrplan nennt sie (fakultativ) nur für Klassenstufe 4.
+- werken/schneiden-kleben.md: „Lösemittelhaltige Kleber gehören nicht in die Grundschule“ – die Handreichung setzt Alleskleber ein (Gefahrstoffverordnung beachten); laut GUV-SI 8037 nur mit ausreichender Lüftung und sofort verschließen.
 
 ## Gestrichene Stellen (alter Wortlaut)
 
@@ -1349,3 +1360,55 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Lesetagebuch:** Fragen, Notizen und Gedanken festhalten.
 - Unterrichtsideen / Weitere Ideen: - **Textvergleich:** Zwei Texte zum gleichen Thema vergleichen.
 - Unterrichtsideen / Weitere Ideen: - **Quiz selbst erstellen:** Kinder schreiben Fragen zu einem Text für Mitschüler.
+### werken/holz-baum-brett.md
+
+- Sachinfo „Holz arbeitet“ (ersetzt): Holz nimmt Feuchtigkeit aus der Luft auf und **quillt**, beim Trocknen **schwindet** es. Dadurch können sich Bretter verziehen oder reißen.
+- Sachinfo „Holzwerkstoffe“ (ersetzt; Tabelle Werkstoff – Aufbau – Eigenschaften): Die Übersicht ist eine eigene Zusammenstellung. | **Vollholz** – gewachsenes Holz aus einem Stück – Maserung, Äste, arbeitet stark | **Sperrholz** – dünne **Furnierlagen**, deren Faserrichtung jeweils **um 90° versetzt** ist, verleimt; meist ungerade Anzahl (3, 5, 7 Lagen) – arbeitet kaum, verzieht sich wenig, stabil auch bei geringer Dicke – ideal für Laubsägearbeiten | **Spanplatte** – Holzspäne mit Leim gepresst – günstig, Kanten bröseln | **Faserplatte** (MDF, Hartfaser) – feine Holzfasern gepresst – glatte Oberfläche, gut fräsbar
+- Sachinfo „Handelsformen“ (ersetzt): **Brett** (flach, breit), **Bohle** (dicker), **Latte** und **Leiste** (schmal), **Kantholz** und **Vierkantstab** (quadratischer Querschnitt), **Rundstab** (rund), **Platten** (Sperrholz, Spanplatte).
+- Versuche „Nagelprobe“: Gleich große Klötze aus Kiefer, Fichte, Linde, Buche und Eiche: Mit je drei gleichen Hammerschlägen einen Nagel einschlagen, Eindringtiefe messen und in einer Tabelle festhalten.
+- Versuche „Holz quillt“: Ein Stück Weichholz genau messen, über Nacht in Wasser legen, erneut messen. Dann trocknen lassen. Auch ein Sperrholzstück gleicher Größe testen.
+- Versuche „Jahresringe zählen“: Baumscheiben betrachten: Wie alt war der Baum? Wo ist die Rinde, wo das Kernholz? Breite und schmale Ringe vergleichen: Welche Jahre waren gut, welche mager (siehe „Was die Jahresringe erzählen“)?
+- Sachinfo / Im Sägewerk: - Im Sägewerk werden die Stämme **entrindet** und zu **Brettern, Bohlen, Kanthölzern und Leisten** gesägt.
+- Typische Fehler: - „Holz ist Holz“ – dabei unterscheiden sich Härte, Farbe und Geruch deutlich.
+- Typische Fehler: - Sperrholz für ein gewachsenes Brett halten.
+- Typische Fehler: - Frisches, feuchtes Holz verbauen – es verzieht sich.
+- Unterrichtsideen / Weitere Ideen: - **Waldexkursion mit Försterin** oder Besuch im Sägewerk (BO).
+- Unterrichtsideen / Weitere Ideen: - **Holzmuster-Kiste:** Holzarten nach Farbe, Gewicht, Geruch, Härte vergleichen.
+- Unterrichtsideen / Weitere Ideen: - **Holz-Steckbriefe** für heimische Bäume (Verbindung Sachunterricht Wald).
+- Unterrichtsideen / Weitere Ideen: - **Ausstellung:** Gegenstände aus Holz früher und heute (KB).
+
+### werken/papier-sorten.md
+
+- Sachinfo „Gebrauch und Nutzen“: Papier begegnet Kindern überall: Hefte, Bücher, Zeitungen, Verpackungen, Taschentücher, Tapeten, Fahrkarten, Geldscheine. Es lässt sich bedrucken, beschreiben, falten, kleben und wiederverwerten. Papier wurde vor rund 2000 Jahren in **China** erfunden und kam über die arabische Welt nach Europa; die erste deutsche Papiermühle entstand 1390 in Nürnberg.
+- Sachinfo „Vom Baum zum Papier“, Schritt 1 (ersetzt): **Holz** (meist Fichte, Kiefer, Buche, Eukalyptus) wird entrindet und zerkleinert.
+- Sachinfo „Papier, Karton und Pappe“ (ersetzt): Unterschieden wird nach dem **Flächengewicht** (Grammatur, g/m²) und der Steifigkeit.
+- Sachinfo „Eigenschaften erforschen“ (Tabelle Eigenschaft – Probe): Die Proben sind eine eigene Zusammenstellung. | Oberflächenbeschaffenheit – befühlen: glatt, rau, geprägt, glänzend | Reißfestigkeit – Streifen gleicher Breite zerreißen | Saugfähigkeit – Streifen in gefärbtes Wasser hängen, Steighöhe messen | Härte / Steifigkeit – biegen, mit dem Fingernagel eindrücken | Lichtdurchlässigkeit – gegen das Licht oder auf eine Schrift halten
+- Sachinfo „Laufrichtung“ (ersetzt): In der Papiermaschine richten sich die Fasern überwiegend in **Laufrichtung** der Bahn aus. Papier lässt sich deshalb **in Laufrichtung** leichter gerade reißen, biegen und falzen.
+- Versuche „Saugfähigkeit“: Streifen verschiedener Papiere (Küchenpapier, Zeitung, Kopierpapier, Fotokarton) gleich breit schneiden, unten in gefärbtes Wasser hängen. Nach 5 Minuten die Steighöhe messen und in eine Tabelle eintragen.
+- Versuche „Reißfestigkeit“: Gleich breite Streifen an einen Haken hängen und Wäscheklammern oder Gewichte anhängen, bis sie reißen.
+- Versuche „Laufrichtung“: Ein Blatt Zeitungspapier längs und quer reißen: Welcher Riss wird gerader? Einen Papierstreifen anfeuchten und beobachten, in welche Richtung er sich rollt.
+- Typische Fehler: - „Pappe ist einfach dickes Papier, Karton ist eine Kiste.“ – Karton ist hier der Werkstoff, nicht die Schachtel.
+- Typische Fehler: - Laufrichtung beim Zuschneiden nicht beachten – das Werkstück wellt sich beim Kleben.
+- Typische Fehler: - Glauben, Papier werde nur aus gefällten Bäumen gemacht (Altpapier ist wichtigster Rohstoff).
+- Unterrichtsideen / Weitere Ideen: - **Papier-Sammlung:** Kinder bringen Papiersorten mit; gemeinsames Fühl- und Sortierplakat.
+- Unterrichtsideen / Weitere Ideen: - **Papier-Detektive:** Eigenschaften testen und in einer Tabelle festhalten (Methodenkompetenz).
+- Unterrichtsideen / Weitere Ideen: - **Papierverbrauch der Klasse** eine Woche lang wiegen und Sparideen sammeln (BNE).
+- Unterrichtsideen / Weitere Ideen: - **Geschichte des Papiers:** von Papyrus und Pergament über China bis zur Papiermühle (KB).
+- Unterrichtsideen / Weitere Ideen: - **Exkursion** in eine Papierfabrik oder ein Papiermuseum.
+
+### werken/schneiden-kleben.md
+
+- Sachinfo „Die Schere“ (ersetzt): Eine gute Kinderschere hat **abgerundete Spitzen**, scharfe Klingen und passt zur Hand; für Linkshänder gibt es **Linkshänderscheren** (die Klingen liegen andersherum, sodass man die Linie sieht). Halten: Daumen oben im kleinen Griff, Mittel- und Ringfinger im großen, der Zeigefinger stützt. Die Schere zeigt **vom Körper weg**, das Papier wird mit der anderen Hand geführt.
+- Sachinfo „Handhebelschere und Papierschneidemaschine“ (ersetzt): Für lange, gerade Schnitte in Karton und Pappe gibt es die **Handhebelschere** (Lehrplan 2026, Kl. 3/4, fakultativ) bzw. die **Papierschneidemaschine** (Lehrplan 2010). Nur nach Einweisung, einzeln, mit Fingern hinter dem Anschlag und Schutzleiste; nach dem Schnitt Hebel immer ganz nach unten und sichern.
+- Sachinfo „Lochen“ (ersetzt): Mit der **Lochzange** (Revolverlochzange mit verschiedenen Durchmessern) stanzt man Löcher in Karton, z. B. für Fäden oder Musterklammern. Das **Locheisen** wird mit dem Hammer auf einer Holz- oder Kunststoffunterlage durchgeschlagen.
+- Sachinfo „Klebstoffe“ (ersetzt): Regeln: **Unterlage** nehmen, Klebstoff **sparsam** und von der Mitte zum Rand verstreichen, Klebeflächen **andrücken**, Reste sofort wegwischen, Tube oder Stift schließen. Lösemittelhaltige Kleber gehören nicht in die Grundschule.
+- Versuche „Welcher Kleber hält?“: Papierstreifen mit Klebestift, Bastelkleber und Weißleim auf Karton kleben, trocknen lassen und abziehen. Was hält am besten? Was wellt sich?
+- Sachinfo / Schneidtechniken: - **Gerader Riss:** mit langen Schnitten, die Schere nicht ganz schließen, damit keine Treppen entstehen.
+- Typische Fehler: - Mit der Schere „knabbern“ statt in langen Schnitten zu schneiden.
+- Typische Fehler: - Bei Kurven die Schere drehen statt das Papier.
+- Typische Fehler: - Zu viel Klebstoff – das Papier wellt sich und klebt an den Fingern.
+- Typische Fehler: - Klebestift ohne Kappe austrocknen lassen.
+- Unterrichtsideen / Weitere Ideen: - **Schneideführerschein:** gerade Linie, Welle, Zickzack, Spirale, Kreis.
+- Unterrichtsideen / Weitere Ideen: - **Collage** aus ausgeschnittenen Zeitschriftenformen (Formen und Farben, KB).
+- Unterrichtsideen / Weitere Ideen: - **Scherenschnitt** (gefaltetes Papier, symmetrische Muster – Verbindung Mathe).
+- Unterrichtsideen / Weitere Ideen: - **Tisch- oder Fensterschmuck** zu Jahreszeiten.

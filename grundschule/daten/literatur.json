@@ -11102,5 +11102,126 @@
       "url": "https://ovgu.de/unimagdeburg_media/Presse/Dokumente/Pressemitteilungen/2023/PM+Wie+steht+es+um+Nedderd%C3%BCtsch+in+Sassen_Anholt-p-109430.pdf"
     },
     "web": true
+  },
+  {
+    "id": "bwi22",
+    "kurz": "BMEL/Thünen: Der Wald in Deutschland (BWI 2022)",
+    "titel": "Der Wald in Deutschland. Ausgewählte Ergebnisse der vierten Bundeswaldinventur",
+    "autoren": "",
+    "verlag": "Bundesministerium für Ernährung und Landwirtschaft; Thünen-Institut",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.thuenen.de/media/institute/wo/Waldmonitoring/THG/Dokumente/BWI-2022_Broschuere_bf-neu.pdf",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "zusatz": "Thünen-Institut für Waldökosysteme",
+      "url": "https://www.thuenen.de/media/institute/wo/Waldmonitoring/THG/Dokumente/BWI-2022_Broschuere_bf-neu.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "bnwdarr",
+    "kurz": "BauNetz Wissen Holz: Darrdichte",
+    "titel": "Glossar: Darrdichte",
+    "autoren": "",
+    "verlag": "BauNetz Wissen Holz (Informationsdienst Holz)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.baunetzwissen.de/glossar/d/darrdichte-6977028",
+    "apa": {
+      "org": "BauNetz Wissen Holz",
+      "zusatz": "Glossar, getragen u. a. vom Informationsdienst Holz",
+      "url": "https://www.baunetzwissen.de/glossar/d/darrdichte-6977028",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "urwfho",
+    "kurz": "Universität Rostock: Werkzeugführerschein, Der Werkstoff Holz",
+    "titel": "Der Werkzeugführerschein, Modul 1, Abschnitt 2: Der Werkstoff Holz",
+    "autoren": "",
+    "verlag": "Universität Rostock, Institut für Grundschulpädagogik, Fachbereich Werken",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://hackmd.io/@Digilab/M1A2",
+    "apa": {
+      "org": "Universität Rostock, Institut für Grundschulpädagogik, Fachbereich Werken",
+      "zusatz": "Der Werkzeugführerschein (Online-Kurs)",
+      "url": "https://hackmd.io/@Digilab/M1A2",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "guvpap",
+    "kurz": "GUV-SI 8037: Papier – Ein Handbuch für Lehrkräfte",
+    "titel": "Papier. Ein Handbuch für Lehrkräfte (GUV-SI 8037, Sicherheit im Unterricht)",
+    "autoren": "",
+    "verlag": "Bundesverband der Unfallkassen",
+    "jahr": "1996",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.sachsen.schule/~nw/tc/files/SI_8037.pdf",
+    "apa": {
+      "org": "Bundesverband der Unfallkassen",
+      "zusatz": "GUV-SI 8037 (heute DGUV)",
+      "url": "https://www.sachsen.schule/~nw/tc/files/SI_8037.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "lpwe26",
+    "kurz": "Thüringer Lehrplan Werken 2026 (Erprobungsfassung)",
+    "titel": "Lehrplan für die Grundschule – Werken (Erprobungsfassung, Stand 13.08.2026)",
+    "autoren": "",
+    "verlag": "Thüringer Ministerium für Bildung, Wissenschaft und Kultur",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.schulportal-thueringen.de/lehrplaene",
+    "apa": {
+      "org": "Thüringer Ministerium für Bildung, Wissenschaft und Kultur",
+      "zusatz": "Erprobungsfassung, Stand 13.08.2026",
+      "url": "https://www.schulportal-thueringen.de/lehrplaene"
+    },
+    "web": true
+  },
+  {
+    "id": "lpwe10",
+    "kurz": "Thüringer Lehrplan Werken 2010",
+    "titel": "Lehrplan für die Grundschule und für die Förderschule mit dem Bildungsgang Grundschule – Werken",
+    "autoren": "",
+    "verlag": "Thüringer Ministerium für Bildung, Wissenschaft und Kultur",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.schulportal-thueringen.de/lehrplaene",
+    "apa": {
+      "org": "Thüringer Ministerium für Bildung, Wissenschaft und Kultur",
+      "url": "https://www.schulportal-thueringen.de/lehrplaene"
+    },
+    "web": true
   }
 ]
