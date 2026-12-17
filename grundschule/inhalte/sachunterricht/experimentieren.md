@@ -9,57 +9,54 @@ buch: hart13 3–14 | gryg08 31–35 | sodkoe11 21–32 | leuch17 42–51
 schlagworte: Experiment, Versuch, Explorieren, Laborieren, Forscherauftrag, Vermutung, Hypothese, Evidenz, Variablenkontrolle, Phänomenkreis, Lernumgebung, Scientific Literacy, Nature of Science, naturwissenschaftliche Grundbildung, Denk- und Arbeitsweisen
 ---
 ## Sachinfo
-### Naturwissenschaftliche Grundbildung [[gryg08 31–35]]
-Naturwissenschaftliche Grundbildung („Scientific Literacy“) gilt als Teil der Allgemeinbildung: Sie soll helfen, sich im Alltag zurechtzufinden und an Diskussionen über naturwissenschaftliche und technische Fragen teilzunehmen. [[gryg08 31–32]] Nach Prenzel u. a. (2003) umfasst sie vier Bereiche: [[gryg08 32]]
-- naturwissenschaftliche **Begriffe und Prinzipien**,
-- naturwissenschaftliche **Untersuchungsmethoden und Denkweisen**,
-- Vorstellungen über die **Besonderheiten der Naturwissenschaft** („Nature of Science“, auch ihre Grenzen),
-- Vorstellungen über die Beziehungen zwischen **Naturwissenschaft, Technik und Gesellschaft**.
+### Naturwissenschaftliche Grundbildung
+- **Scientific Literacy:** Teil der Allgemeinbildung; Orientierung im Alltag und Teilhabe an Diskussionen über Naturwissenschaft und Technik. [[gryg08 31–32]]
+- **Vier Bereiche (Prenzel u. a. 2003):** Begriffe und Prinzipien · Untersuchungsmethoden und Denkweisen · Besonderheiten der Naturwissenschaft („Nature of Science“, auch ihre Grenzen) · Beziehungen Naturwissenschaft–Technik–Gesellschaft. [[gryg08 32]]
+- **Wissen ist theoriegebunden:** nicht direkt aus der Natur ablesbar. Ziel: verstehen, warum eine Erklärung vernünftig ist, statt Fakten wiederzugeben. [[gryg08 33]]
+- **Auftrag der Grundschule:** Alltagsvorstellungen aufgreifen, wo nötig korrigieren, anschlussfähiges Wissen aufbauen. Interesse an Experimenten schon mit 5–6 Jahren groß. [[gryg08 34]]
+- **Nature of Science** schon in der Grundschule kindgemäß einführen (Grygier). [[gryg08 35]]
 
-Naturwissenschaftliches Wissen lässt sich nicht direkt aus der Natur ablesen, sondern steht immer in einem theoretischen Rahmen. Kinder sollen deshalb nicht nur Fakten wiedergeben, sondern verstehen, warum eine Erklärung vernünftig ist. [[gryg08 33]] Die Grundschule hat dabei die Aufgabe, die Alltagsvorstellungen der Kinder aufzugreifen, sie wo nötig zu korrigieren und anschlussfähiges Wissen aufzubauen. Das Interesse an Experimenten ist schon bei Fünf- bis Sechsjährigen groß. [[gryg08 34]] Grygier hält es deshalb für wichtig, auch die Ebene des Nachdenkens über Naturwissenschaft schon in der Grundschule in kindgemäßer Form einzuführen. [[gryg08 35]]
-
-### Experiment, Versuch, Explorieren, Laborieren [[hart13 4–7]]
-Im Unterricht wird sehr Unterschiedliches „Experiment“ genannt. Hartinger, Grygier, Tretter und Ziegler unterscheiden vier Formen, damit Lehrkräfte wissen, welche Form welches Ziel unterstützt: [[hart13 4–5]]
-- **Experimentieren:** Am Anfang steht eine echte Frage oder Vermutung der Kinder; sie überlegen selbst, wie sie sie beantworten können. Die Schritte nach Soostmeyer: Frage/Vermutung → Plan → Ausführen → Beobachten → Frage mit den Ergebnissen beantworten. Eine echte, aus einer Theorie abgeleitete Hypothese ist bei Kindern nicht zu erwarten, wohl aber Vermutungen und Überlegungen, wie man sie prüft. [[hart13 5]]
-- **Versuche durchführen:** Die Kinder führen vorgegebene Schritte aus; am Anfang steht eine Handlungsanweisung, keine Frage. Versuche fördern Teilfähigkeiten wie genaues Beobachten, Vermuten und vergleichendes Prüfen und können mit einem verblüffenden Phänomen zum Weiterforschen anregen. [[hart13 5–6]]
-- **Explorieren:** freier Umgang mit Material oder einem Thema, ohne vorab gestellte Frage. Es fördert Interesse und Kreativität; nach einer Studie von Köster kann es auch die Fähigkeit zum zielgerichteten Experimentieren stärken. [[hart13 6]]
-- **Laborieren:** „vorstrukturiertes Experimentieren“ (Wiebel). Es beginnt mit einer Frage, die Kinder werden beim Vorgehen aber angeleitet – sinnvoll, wenn sie den Weg nicht selbst finden können. [[hart13 6]]
-
+### Experiment, Versuch, Explorieren, Laborieren
 | | Fragestellung vorhanden | keine Fragestellung |
 |---|---|---|
 | **Vorgehen vorgegeben** | Laborieren | Versuche durchführen |
 | **Vorgehen nicht vorgegeben** | Experimentieren | Explorieren |
 
-Die Einteilung ist als Orientierung gedacht, nicht als festes System; alle vier Formen haben ihre eigenen Ziele. Mit den Kindern sprechen die Autoren immer von „Experimenten“ – der Begriff ist bei ihnen eingeführt und positiv besetzt. [[hart13 7]]
+- **Experimentieren:** echte Frage oder Vermutung der Kinder; Vorgehen selbst planen. Schritte (Soostmeyer): Frage/Vermutung → Plan → Ausführen → Beobachten → Antwort aus den Ergebnissen. Keine theoriegeleitete Hypothese erwartbar, aber Vermutungen und Prüfideen. [[hart13 5]]
+- **Versuche durchführen:** vorgegebene Schritte; Start mit Handlungsanweisung statt Frage. Fördert Beobachten, Vermuten, vergleichendes Prüfen; verblüffende Phänomene regen zum Weiterforschen an. [[hart13 5–6]]
+- **Explorieren:** freier Umgang mit Material oder Thema ohne Ausgangsfrage. Fördert Interesse und Kreativität, nach Köster auch das zielgerichtete Experimentieren. [[hart13 6]]
+- **Laborieren** („vorstrukturiertes Experimentieren“, Wiebel): Frage vorhanden, Vorgehen angeleitet – wenn Kinder den Weg nicht selbst finden. [[hart13 6]]
+- **Einordnung:** Im Unterricht heißt sehr Unterschiedliches „Experiment“; Lehrkräfte sollten wissen, welche Form welches Ziel unterstützt. Die Einteilung ist Orientierung, kein starres System; jede Form hat eigene Ziele. Mit Kindern immer „Experiment“ sagen. [[hart13 4–5, 7]]
 
-### Was Kinder schon mitbringen [[leuch17 42–50]]
-Leuchter fasst die Forschung zu den Denk- und Arbeitsweisen in den ersten Lebensjahren zusammen:
-- **Implizites und explizites Wissen:** Gerade bei physikalischen Phänomenen weichen beide oft voneinander ab. Kinder können zum Beispiel schlecht sagen, welches von zwei gleich hoch gefüllten Gläsern man weiter kippen muss, bis Wasser ausläuft – beim tatsächlichen Kippen gelingt es ihnen eher (es ist das schmalere Glas). [[leuch17 42]]
-- **Kategorien bilden:** Schon Säuglinge unterscheiden Kategorien nach dem Aussehen. Vierjährige ordnen oft thematisch (die Banane zum Affen, weil er sie frisst) statt nach Fruchtart; auch solche Zuordnungen sind nützlich, weil sie Wissensnetze bilden. [[leuch17 44–45]]
-- **Kausale Zusammenhänge** erkennen Kinder in Grundzügen schon im ersten Lebensjahr. [[leuch17 45]]
-- **Schlussfolgern:** Induktiv schließen Kinder schon mit zwei Jahren aus typischen Merkmalen. Deduktiv gelingt es Vierjährigen, wenn ihr Wissen nicht stört – „Alle Feps sind lila. Bella ist ein Fep. Ist Bella lila?“ lösen sie, mit lila Katzen dagegen nicht. [[leuch17 46]]
-- **Wissen über das Denken anderer:** Erst etwa ab vier Jahren erkennen Kinder, dass andere anders denken können; ohne dieses Wissen gibt es keinen Grund, Vermutungen auszutauschen. [[leuch17 47]]
-- **Problemlösestrategien** wie Ausprobieren, Hilfsmittel nutzen oder um Hilfe bitten setzen Kinder ab etwa vier Jahren situationsgerecht ein; das Planen des eigenen Vorgehens fällt drei- bis sechsjährigen Kindern dagegen noch schwer. [[leuch17 48]]
+### Lernvoraussetzungen: frühe Denk- und Arbeitsweisen
+- **Implizit vs. explizit:** bei physikalischen Phänomenen oft verschieden – Kinder kippen das richtige Glas (das schmalere muss weiter gekippt werden), können es aber nicht benennen. [[leuch17 42]]
+- **Kategorien:** Säuglinge ordnen nach dem Aussehen; Vierjährige oft thematisch (Banane zum Affen) – nützlich für Wissensnetze. [[leuch17 44–45]]
+- **Kausalität:** Grundverständnis ab etwa 6 Monaten. [[leuch17 45]]
+- **Schlussfolgern:** induktiv ab 2 Jahren; deduktiv ab 4, wenn Vorwissen nicht stört („Alle Feps sind lila. Bella ist ein Fep …“ gelingt, mit lila Katzen nicht). [[leuch17 46]]
+- **Denken anderer:** ab etwa 4 Jahren – Voraussetzung, um Vermutungen auszutauschen. [[leuch17 47]]
+- **Problemlösen:** Ausprobieren, Hilfsmittel nutzen, Hilfe holen ab etwa 4 Jahren; Planen fällt 3- bis 6-Jährigen noch schwer. [[leuch17 48]]
 
-### Nur eine Bedingung verändern: die Variablenkontrolle [[leuch17 48–49]]
-Für ein aussagekräftiges Experiment darf zwischen zwei Durchgängen **nur eine Bedingung verändert** werden, alle anderen bleiben gleich. Soll etwa geprüft werden, ob große Gegenstände schwimmen, dürfen sich die verglichenen Gegenstände nur in der Größe unterscheiden, nicht in Form und Material. [[leuch17 48–49]] Nach Inhelder und Piaget setzen Sieben- bis Neunjährige diese Strategie nicht von selbst ein. In einfachen Anordnungen erkennen aber schon Erstklässler einen aussagekräftigen Test: Um herauszufinden, ob eine große oder eine kleine Maus den Käse holt, wählen über 60 % die Falle mit der kleinen Öffnung. [[leuch17 49]] Hartinger u. a. empfehlen, Kinder vorgegebene Versuche gezielt verändern zu lassen – so wird das Verändern genau einer Bedingung als Kern des Experimentierens deutlich. [[hart13 13]]
+### Variablenkontrolle
+- **Regel:** zwischen zwei Durchgängen nur eine Bedingung ändern (z. B. Schwimmen großer Gegenstände: nur die Größe variieren, Form und Material gleich). [[leuch17 48–49]]
+- **Entwicklung:** 7- bis 9-Jährige wenden sie nicht von selbst an (Inhelder & Piaget); in einfachen Situationen erkennen über 60 % der Erstklässler den aussagekräftigen Test (Mausfalle mit kleiner Öffnung). [[leuch17 49]]
+- **Im Unterricht:** vorgegebene Versuche gezielt verändern lassen. [[hart13 13]]
 
-### Vermutung und Ergebnis auseinanderhalten [[sodkoe11 21–32]]
-Ob Kinder aus einem Experiment etwas lernen, hängt davon ab, ob sie Ergebnisse bemerken, die ihrer eigenen Vorstellung widersprechen. In Unterrichtsgesprächen werden oft Behauptungen ohne Beleg aufgestellt, und widersprechende Daten werden häufig gar nicht bemerkt. [[sodkoe11 22]] Sodian und Koerber befragten Kindergartenkinder, Erst-, Dritt- und Fünftklässler sowie Erwachsene zu ihren Erklärungen für Erkältungen und Karies. [[sodkoe11 25]]
-- Fast alle konnten spontan eine Erklärung nennen. [[sodkoe11 27]]
-- Nach einem Test gefragt, schlug die Mehrheit ab Klasse 1 vor, **eine Bedingung zu verändern und zu beobachten**; einen echten Vergleich zweier Bedingungen schlugen erst Erwachsene häufiger vor. [[sodkoe11 28–29]]
-- Sich ein Ergebnis vorzustellen, das gegen die eigene Vermutung spricht, gelang etwa der Hälfte ab Klasse 3 – und Erwachsenen kaum besser. [[sodkoe11 30]]
-- Die Autorinnen folgern: Ab Klasse 1 können Kinder ihre Annahmen grundsätzlich prüfbar machen, ab Klasse 3 erkennt die Mehrheit Widersprüche zwischen Vermutung und Befund; eine sehr plausible eigene Vermutung als widerlegbar zu sehen, fällt aber auch Erwachsenen schwer. [[sodkoe11 31]]
+### Vermutung und Ergebnis (Hypothese und Evidenz)
+- **Problem:** widersprechende Ergebnisse werden oft übersehen; in Unterrichtsgesprächen viele Behauptungen ohne Beleg. [[sodkoe11 22]]
+- **Studie:** Kindergarten, Kl. 1, 3, 5 und Erwachsene; eigene Erklärungen zu Erkältung und Karies. [[sodkoe11 25]]
+- **Eigene Erklärung:** gelingt nahezu allen. [[sodkoe11 27]]
+- **Prüfidee:** ab Kl. 1 meist „eine Bedingung verändern und beobachten“; echter Bedingungsvergleich vor allem bei Erwachsenen. [[sodkoe11 28–29]]
+- **Widersprechendes Ergebnis ausdenken:** etwa die Hälfte ab Kl. 3; Erwachsene kaum besser. [[sodkoe11 30]]
+- **Fazit:** ab Kl. 1 Annahmen prüfbar machen; ab Kl. 3 erkennt die Mehrheit Widersprüche zwischen Vermutung und Befund; eine plausible eigene Vermutung als widerlegbar zu sehen fällt auch Erwachsenen schwer. [[sodkoe11 31]]
+- **Förderung:** Ergebnisse bildlich darstellen. [[sodkoe11 32]]
 
-Für den Unterricht schlagen sie vor, die Kinder auf konkrete, **bildlich dargestellte Ergebnisse** zu lenken; in einer Studie half das beim Überwinden von Vorüberzeugungen. [[sodkoe11 32]]
-
-### Lernumgebungen zum Experimentieren [[hart13 8–14]]
-Hartinger u. a. übertragen die Idee der substanziellen Lernumgebung aus der Mathematik, die durch offenere Aufgaben eine natürliche Differenzierung erreicht, auf das Experimentieren. [[hart13 4]] Kinder sollen Versuche nicht „kochrezeptartig“ abarbeiten, sondern selbst Fragen nachgehen oder zu vorgegebenen Versuchen eigene Erklärungen finden. Ein Experiment oder ein Kreis aufeinander abgestimmter Phänomene wird in drei Phasen eingebettet: [[hart13 8]]
-1. **Phänomenbegegnung:** Die Kinder aktivieren ihr Vorwissen und formulieren vorläufige Erklärungen – etwa nach einem überraschenden Lehrerversuch, einem Schülerversuch mit dem Auftrag, ihn zu erklären, einem Forscherauftrag oder einer Ordnungsaufgabe. [[hart13 9–11]]
-2. **Selbstständiges Erarbeiten:** Forscheraufträge ohne Versuchsanleitung, Phänomenkreise, in denen verschieden aussehende Versuche dieselbe Erklärung haben (Spreckelsen), oder vorgegebene Versuche, die die Kinder verändern dürfen („Was passiert, wenn …?“). Wer lange nicht weiterkommt, bekommt Hilfen, z. B. Material. [[hart13 11–13]]
-3. **Bewährung im sozialen Austausch:** Die Erklärungen werden mit einem Partner, in der Gruppe und im Plenum vertreten und, wo nötig, verändert. [[hart13 13]]
-
-Im Gespräch **moderiert** die Lehrkraft, statt zu instruieren: Begründungen einfordern, Widersprüche herausstellen, Übertragungen und weitere Versuche anregen, Ideen hervorheben, beim Thema bleiben. Hilfreiche Impulse sind etwa „Was ist gleich, was ist anders?“ und „Gilt das hier auch?“. Die Versuchsaufbauten sollten dabei sichtbar bleiben. [[hart13 13–14]]
+### Lernumgebungen zum Experimentieren
+- **Idee:** substanzielle Lernumgebung aus der Mathematik übertragen – offene Aufgaben, natürliche Differenzierung. [[hart13 4]]
+- **Grundsatz:** keine „Kochrezepte“; eigene Fragen verfolgen oder zu vorgegebenen Versuchen eigene Erklärungen finden. [[hart13 8]]
+- **1. Phänomenbegegnung:** Vorwissen aktivieren, vorläufige Erklärungen – über überraschenden Lehrerversuch, Schülerversuch mit Erklärauftrag, Forscherauftrag oder Ordnungsaufgabe. [[hart13 9–11]]
+- **2. Selbstständiges Erarbeiten:** Forscheraufträge ohne Anleitung; Phänomenkreise (verschiedene Versuche, gleiche Erklärung; Spreckelsen); Versuche verändern („Was passiert, wenn …?“); bei Bedarf Hilfen, z. B. Material. [[hart13 11–13]]
+- **3. Bewährung im sozialen Austausch:** Erklärungen zu zweit, in der Gruppe und im Plenum vertreten, ggf. ändern. [[hart13 13]]
+- **Gesprächsführung:** moderieren statt instruieren – Begründungen einfordern, Widersprüche herausstellen, Übertragungen und weitere Versuche anregen, Ideen hervorheben, beim Thema bleiben. Impulse: „Was ist gleich, was ist anders?“, „Gilt das hier auch?“. Versuchsaufbauten sichtbar lassen. [[hart13 13–14]]
 
 ## Typische Fehler
 - Die Lehrkraft nennt schnell die „richtige“ Erklärung oder hebt passende Antworten hervor – dann äußern die Kinder ihre anderen Erklärungen meist nicht mehr, obwohl gerade sie viel Lernpotenzial bieten; auf Dauer sehen Kinder keinen Grund mehr, eigene Erklärungen zu entwickeln. [[hart13 13]]

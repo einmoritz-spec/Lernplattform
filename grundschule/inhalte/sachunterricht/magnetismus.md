@@ -47,7 +47,7 @@ Gegenstände sortieren: magnetisch – nicht magnetisch. Kinder vermuten und pr�
 Magnet in verschiedener Entfernung zur Büroklammer: Wann zieht er an? Abstand messen und aufschreiben.
 
 ## Unterrichtsideen
-### Lernumgebung „Magnete“ (SINUS) [[hart13 9–12]]
+### Lernumgebung „Magnete“ (SINUS)
 - **Die magnetische Schere:** Kleine Nägel bleiben an einer „ganz normalen“ Schere hängen. Sie wurde vorher magnetisiert, indem man mit einem Dauermagneten mehrmals in gleicher Richtung über sie strich – das widerspricht den Erfahrungen der Kinder und fordert Erklärungen heraus. [[hart13 9]]
 - **Welcher Stab ist der Magnet?** Ein Dauermagnet und ein Eisenstab, beide mit Alufolie umwickelt. Ohne andere Gegenstände herausfinden, welcher der Magnet ist: Man legt die Stäbe zu einem „T“. Ziehen sie sich an, ist der Stab, der in der Mitte berührt wird, der Eisenstab; wirkt nichts, ist er der Dauermagnet. [[hart13 10–11]]
 - **Wo ist der Magnet am stärksten?** Untersuchen oder mit verschiedenen Verfahren zeigen, dass die Wirkung an den Polen am größten ist und ob das bei Stab- und Hufeisenmagneten gleich ist – z. B. mit Büroklammerketten an verschiedenen Stellen oder mit Bildern aus Eisenspänen. [[hart13 11–12]]

@@ -26,8 +26,9 @@ Auch Vögel (Feldlerche, Star) und Säugetiere (Feldhase, Maus, Igel) nutzen die
 
 > Ein Löwenzahn ist eigentlich viele kleine Blüten in einem Körbchen.
 
-### Unterrichtsgang auf die Wiese [[kill09 98–102]]
-Draußen lernen Kinder Pflanzen und Tiere am **originalen Objekt** kennen. Arten, die man beim Namen nennen kann, werden bewusster wahrgenommen und mehr wertgeschätzt. [[kill09 98–99]] In einer Münchner Studie mit Viertklässlern erwarben Kinder, deren Pflanzenkundeunterricht einen Unterrichtsgang einschloss, bei etwa gleichem Zeitaufwand mehr Formenkenntnis als Kinder, die nur im Klassenzimmer lernten. Andere Untersuchungen zeigen, dass leistungsschwächere Kinder besonders profitieren; ein Teil der Wirkung kann allerdings auf den Reiz des Neuen zurückgehen. [[kill09 99]]
+### Unterrichtsgang auf die Wiese
+- **Nutzen:** Lernen am originalen Objekt; Arten, die man benennen kann, werden bewusster wahrgenommen und mehr wertgeschätzt. [[kill09 98–99]]
+- **Befunde:** Viertklässler (München) mit Unterrichtsgang erwarben bei gleichem Zeitaufwand mehr pflanzliche Formenkenntnis als im reinen Klassenzimmerunterricht; Leistungsschwächere profitieren besonders; ein Teil der Wirkung kann Neuigkeitseffekt sein. [[kill09 99]]
 - **Vorbereiten:** Den Lernort vorher selbst erkunden, den Gang in die Unterrichtseinheit einbetten und die nötigen Arbeitstechniken schon im Klassenzimmer einführen. Mit der Klasse klären: Was wollen wir erkunden und wie gehen wir vor? Hilfsmittel bereitstellen (Bestimmungskarten, Becherlupen, Gläser, Schreibunterlagen), Gefahren klären (z. B. Zecken) und das Verhalten in der Natur besprechen. [[kill09 100]]
 - **Vor Ort:** Am wirksamsten ist gelenkt entdeckendes Lernen mit klaren Aufträgen, die auf das biologisch Wesentliche lenken. Gearbeitet wird zu zweit oder in Gruppen von höchstens drei bis vier Kindern; in größeren Gruppen lassen sich weniger Interessierte leicht bedienen. Stationen eignen sich, wenn alle dieselben Erfahrungen machen sollen. Experten sind willkommen, wenn sie beraten – nicht als lange Führung. [[kill09 101–102]]
 - **Nachbereiten:** Ergebnisse vorstellen; gefangene Kleintiere am Fundort wieder freilassen; Fundstücke, Zeichnungen und Fotos – soweit der Naturschutz es erlaubt – ausstellen. [[kill09 102]]
