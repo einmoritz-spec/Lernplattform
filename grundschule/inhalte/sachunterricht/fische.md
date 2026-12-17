@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Kiemen und Sauerstoff, Fische im Winter, Räuber und Friedfische, Laichen und Wanderfische, Leitfische in Bach, Fluss und See.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/fische/bachforelle.webp
-buch: tpw 130–151, 9, 14, 19–21, 24–26 | gwf 50–59, 64–65, 74–75, 80–81 | spfried 1
+buch: tpw 46–48, 130–151, 9, 14, 19–21, 24–26 | gwf 50–59, 64–65, 74–75, 80–81 | spfried 1
 schlagworte: Fische, Kiemen, Sauerstoff, Forelle, Karpfen, Raubfisch, Friedfisch, Laichen, Winter, Winterstarre, Lachs, Aal, Wanderfische, Fischtreppe, Leitfisch, Fischregion, Hecht, Zander, Barsch, Stichling, Regenbogenforelle, Angeln, feld Wasser
 feld: wasser
 ---
@@ -191,7 +191,7 @@ Beide Arten mit Steckbriefen (Arten-Browser) nebeneinanderlegen: Wie lebt jede, 
 - **Hilfen:** Foto-Karten mit Namen; nur fünf Arten (Bachforelle, Karpfen, Hecht, Aal, Stichling).
 - **Fördern:** Forelle und Karpfen vergleichen; Winter im See erklären.
 - **Fordern:** Sauerstoffwerte deuten, Leitfische begründen, Wanderfische vergleichen, Meeres- und Süßwasserfische sortieren.
-- **Sicherheit:** Nur mit Aufsicht ans Wasser, rutschige Ufer meiden. [[gwf 77]]
+- **Sicherheit:** Kinder nie unbeaufsichtigt ans Wasser lassen; flache Ufer wählen. [[tpw 46–48]]
 
 ## Wortschatz
 - Kiemen: Atmungsorgane der Fische

@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Frösche, Kröten, Unken, Molche und Salamander unterscheiden, vom Laich zum Frosch, Krötenwanderung, Hautgifte, Ringelnatter und Sumpfschildkröte, Schutz.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/amphibien/grasfrosch.webp
-buch: tpw 16–17, 120–129 | gwf 61, 89 | nabukw 1 | nabuas 1
+buch: tpw 16–17, 120–129 | gwf 61, 89 | nabukw 1 | nabuas 1 | anlkaul 1
 schlagworte: Frosch, Kröte, Unke, Molch, Salamander, Lurch, Amphibien, Laich, Laichschnur, Laichballen, Kaulquappe, Metamorphose, Krötenwanderung, Krötenzaun, Hochzeitskleid, Schallblase, Hautgift, Warntracht, Ringelnatter, Sumpfschildkröte, Tümpel, Reptilien
 feld: wasser
 ---
@@ -45,7 +45,7 @@ Mit dem Fernglas sind die Schallblasen der rufenden Männchen gut zu sehen (sieh
 1. **Laich:** Eier im Wasser.
 2. **Kaulquappe** schlüpft: mit **Kiemen** und Schwanz, lebt im Wasser.
 3. Es wachsen zuerst die **Hinterbeine**, dann die **Vorderbeine**.
-4. **Jungfrosch** mit **Lungenatmung**; er geht an Land. [[gwf 89]]
+4. **Jungfrosch** mit **Lungenatmung**; er geht an Land. [[anlkaul 1]]
 
 Beispiel **Grasfrosch**: Aus bis zu 4000 Eiern schlüpfen nach 3–4 Wochen die Kaulquappen; nach weiteren 2–3 Monaten wandeln sie sich zu kleinen Fröschen um. [[tpw 126–127]]
 Beispiel **Teichmolch**: Aus den eingewickelten Eiern schlüpfen kiementragende Larven, die sich zu lungenatmenden Jungmolchen entwickeln. [[tpw 122–123]]
@@ -77,7 +77,7 @@ Weitere Laichorte laut Porträts: Kreuzkröte in flachen, besonnten Kleingewäss
 - Männliche Erdkröten umklammern in der Paarungszeit nicht nur Weibchen, sondern auch Frösche, Fische und tote Tiere. [[tpw 126–127]]
 
 ### Krötenwanderung und Schutz an der Straße
-Auf dem Weg zum Laichgewässer müssen viele Tiere Straßen überqueren. **Krötenzäune** und **Amphibientunnel** helfen: Bei 60 Autos pro Stunde können 90 % der wandernden Kröten überfahren werden. [[gwf 61]] [[gwf 89]]
+Auf dem Weg zum Laichgewässer müssen viele Tiere Straßen überqueren. **Krötenzäune** und **Amphibientunnel** helfen: Bei 60 Autos pro Stunde können 90 % der wandernden Kröten überfahren werden. [[gwf 89]]
 
 Weitere Gefährdung und Schutz laut Buch: Der **Kammmolch** gehört zu den am stärksten gefährdeten Molchen Europas. Alle Amphibien sind geschützt; nicht fangen, nur aus sicherer Entfernung mit dem Fernglas beobachten. [[tpw 48]] [[tpw 122–123]]
 Wenn im Spätwinter und Frühjahr die Temperaturen steigen und die Nächte feucht werden, wandern Kröten, Frösche und Molche zu ihren Laichgewässern und müssen dabei oft Straßen überqueren. [[nabukw 1]] An Krötenzäunen fallen sie in eingegrabene Eimer, werden von Helferinnen und Helfern entnommen und sicher über die Straße getragen. [[nabuas 1]]
