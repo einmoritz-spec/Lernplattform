@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Münzen und Scheine kennen, Beträge legen, bezahlen und Wechselgeld berechnen.
 lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/geld.svg
-buch: pwb 174–175 | pwb 183 | pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1 | pkepkgvm 1 | ezbbm 1 | ptbsi 15, 33
+buch: pwb 174–175 | pwb 183 | pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1 | pkepkgvm 1 | ezbbm 1 | bbmuenz 3–6, 16, 19, 42–43 | bbnoten 3–17 | ptbsi 15, 33
 werkzeug: rechnen:geld
 schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibweise, einkaufen
 ---
@@ -18,6 +18,47 @@ Am Schulanfang kennen Kinder Münzen und Scheine, können sie benennen und wisse
 In Interviews mit Schulanfänger:innen (2005 und wiederholt 2023) konnten nur 36 % alle Münzen und Scheine richtig benennen; beim Bestimmen eines Gesamtbetrags zählten viele die Münzen einfach ab, unabhängig von ihrem Wert. Nur 29 % bekamen regelmäßig Taschengeld, Preisvorstellungen gingen kaum über „teuer“ und „billig“ hinaus. Eine 10-Cent-Münze konnten zu Schulbeginn 47 % mindestens einmal richtig wechseln, Mitte der 1. Klasse 2023 schon 93 %. Obwohl Eltern heute seltener bar bezahlen, unterscheiden sich die Kenntnisse kaum von denen vor 20 Jahren. [[gm-80 8]]
 
 Das Geldwertverständnis in Kaufsituationen entwickelt sich in Stufen: Zuerst bekommt auch der Käufer Geld vom Verkäufer, dann müssen Ware und Münze genau zueinander passen (ein 3-Cent-Bonbon kann man nicht mit einer 5-Cent-Münze bezahlen, wohl aber mit drei 1-Cent-Münzen). Später wird der Wert einer Münzmenge von der Anzahl der Münzen getrennt, und Rückgeld ist „weniger als das bezahlte Geld“, wird aber noch nicht berechnet. Erst auf einer weiteren Stufe – manche Kinder erreichen sie im Vorschulalter, andere erst am Ende der Grundschulzeit – werden alle Wertbeziehungen beherrscht und das Rückgeld korrekt ermittelt; persönliche Sympathie spielt dabei noch lange mit („Wen ich mag, dem gebe ich mehr zurück“). [[gm-80 9]]
+
+### Euro-Bargeld [[bbnoten 3]] [[bbmuenz 3]]
+Am 1. Januar 2002 haben zwölf europäische Länder das gemeinsame Euro-Bargeld eingeführt. Rund 345 Millionen Menschen in 20 europäischen Ländern haben mit dem Euro eine gemeinsame Währung (Stand 2025). Das Euro-Bargeld wird durch die nationalen Zentralbanken in Umlauf gebracht; in Deutschland sorgt die Deutsche Bundesbank dafür, dass Banknoten und Münzen jederzeit in hoher Qualität und ausreichender Menge verfügbar sind. Für Gestaltung und Herstellung der Euro-Banknoten sind die Europäische Zentralbank und die nationalen Zentralbanken gemeinsam zuständig; die Euro-Münzen werden im Auftrag der jeweiligen Regierungen nach einheitlichen Standards mit landestypischen Motiven auf den nationalen Münzseiten produziert. Ein Euro entspricht 100 Cent.
+
+### Euro-Münzen [[bbmuenz 4–6]] [[bbmuenz 16]] [[bbmuenz 19]] [[bbmuenz 42–43]]
+Die **europäische Seite** ist in allen Ländern gleich. Bei den Münzwerten von 10 Cent bis 2 Euro zeigt sie die geografischen Umrisse des europäischen Kontinents, auf den 1-, 2- und 5-Cent-Münzen ist das Motiv „Europa in der Welt“ zu sehen. Gestaltet hat sie Luc Luycx aus Belgien, der auf den Münzen durch seine Initialen „LL“ gewürdigt wird. Seit 2007 zeigen die Münzen Europa ohne Ländergrenzen; ältere Münzen mit der Darstellung der 15 EU-Staaten bleiben gültig.
+
+Die **nationale Seite** gestaltet jedes Land mit eigenen Motiven; mit allen Euro-Umlaufmünzen kann im gesamten Euro-Raum bezahlt werden. Ende Dezember 2025 waren rund 154 Milliarden Euro-Münzen mit einem Wert von ca. 35 Milliarden Euro im Umlauf. Die deutschen 1- und 2-Euro-Münzen zeigen den Bundesadler, die 10-, 20- und 50-Cent-Münzen das Brandenburger Tor, auf den drei kleinsten Münzwerten ist ein Eichenzweig abgebildet. 2-Euro-Gedenkmünzen sind Umlaufmünzen und überall gültig; jedes Land kann jährlich bis zu 2 davon prägen.
+
+| Münze | Durchmesser | Gewicht | Farbe | Rand |
+|---|---|---|---|---|
+| 2 € | 25,75 mm | 8,50 g | außen weiß, innen gelb | Schriftprägung, fein geriffelt |
+| 1 € | 23,25 mm | 7,50 g | außen gelb, innen weiß | unterbrochen geriffelt |
+| 50 ct | 24,25 mm | 7,80 g | gelb | feine Wellenstruktur |
+| 20 ct | 22,25 mm | 5,74 g | gelb | glatt mit 7 Kerben („Spanische Blume“) |
+| 10 ct | 19,75 mm | 4,10 g | gelb | feine Wellenstruktur |
+| 5 ct | 21,25 mm | 3,92 g | rot | glatt |
+| 2 ct | 18,75 mm | 3,06 g | rot | glatt mit Einkerbung |
+| 1 ct | 16,25 mm | 2,30 g | rot | glatt |
+
+Die gelben Münzen bestehen aus „Nordischem Gold“ (Kupfer, Aluminium, Zink, Zinn), die roten aus Stahl mit Kupferauflage. Die Münzgröße wächst also nicht mit dem Wert: Die 5-Cent-Münze ist größer als die 10-Cent-Münze, die 50-Cent-Münze größer als die 1-Euro-Münze.
+
+### Euro-Banknoten [[bbnoten 4]] [[bbnoten 6–9]] [[bbnoten 12–13]]
+Von 2013 bis 2019 wurde die zweite Banknotenserie eingeführt, die **Europa-Serie** – benannt nach Europa, einer Gestalt aus der griechischen Mythologie, deren Porträt im Wasserzeichen und im Hologramm erscheint. Bis auf die 500-€-Banknote finden sich alle Stückelungen der ersten Serie in der Europa-Serie wieder. Entworfen wurden die Banknoten von Robert Kalina zum Thema „Zeitalter und Stile in Europa“: Auf der Vorderseite stehen Fenster und Tore, auf der Rückseite Brücken. Sie zeigen keine bestimmten Bauwerke, sondern erfundene Beispiele jeder Epoche.
+
+| Schein | Stil | Größe | Europa-Serie seit |
+|---|---|---|---|
+| 5 € | Klassik | 120 × 62 mm | Mai 2013 |
+| 10 € | Romanik | 127 × 67 mm | September 2014 |
+| 20 € | Gotik | 133 × 72 mm | November 2015 |
+| 50 € | Renaissance | 140 × 77 mm | April 2017 |
+| 100 € | Barock und Rokoko | 147 × 77 mm | Mai 2019 |
+| 200 € | Eisen- und Glasarchitektur | 153 × 77 mm | Mai 2019 |
+| 500 € | Architektur des 20. Jahrhunderts | 160 × 82 mm | nur erste Serie |
+
+Je höher der Wert, desto größer der Schein.
+
+### Echtheit prüfen: Fühlen, Sehen, Kippen [[bbnoten 14–17]]
+- **Fühlen:** Das Papier aus Baumwollfasern fühlt sich griffig an; am linken und rechten Rand der Vorderseite lässt sich jeweils eine Reihe kurzer erhabener Linien ertasten, auch Hauptmotiv, Schrift und große Wertzahl sind als Relief spürbar. Die 5- und 10-Euro-Scheine der Europa-Serie sind lackiert und fühlen sich glatt an.
+- **Sehen:** Gegen das Licht gehalten zeigt das Wasserzeichen das Porträt der Europa, das Hauptmotiv und die Wertzahl; der Sicherheitsfaden erscheint als dunkler Streifen.
+- **Kippen:** Die Smaragdzahl links unten wechselt die Farbe von Smaragdgrün zu Tiefblau, und ein Lichtbalken bewegt sich auf und ab; im silbernen Hologrammstreifen erscheinen Wertzahl, €-Symbol, Europa und Hauptmotiv.
 
 ### Besonderheiten des Größenbereichs Geldwerte [[pkepkgv 1]]
 Die Größe Geld ist keine physikalische oder geometrische Größe, sondern gilt als sogenannte „Zählgröße“. Repräsentanten der Größe Geld sind zum einen Münzen und Scheine, aber auch Waren bzw. Preise von Waren. Die im Umlauf befindlichen Scheine und Münzen haben eine fest vorgegebene Stückelung; mit ihnen müssen alle anderen Geldwerte dargestellt werden (können). Geld ist – im Gegensatz zu anderen Größenbereichen – nicht beliebig in kleinere Einheiten unterteilbar. Im konkreten Zahlungsverkehr ist 1 Cent die kleinste Geldeinheit. Muss ein Geldbetrag aufgeteilt werden, dann kann es deshalb erforderlich sein, einen Rest zu lassen bzw. zu runden. [[pkemige1 1]]

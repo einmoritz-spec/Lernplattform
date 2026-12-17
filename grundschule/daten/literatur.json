@@ -10491,6 +10491,42 @@
     "web": true
   },
   {
+    "id": "bbmuenz",
+    "kurz": "Bundesbank: Die Euro-Münzen",
+    "titel": "Die Euro-Münzen",
+    "autoren": "",
+    "verlag": "Deutsche Bundesbank, Frankfurt am Main",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 44,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/bbmuenz.pdf",
+    "apa": {
+      "org": "Deutsche Bundesbank",
+      "url": "https://www.bundesbank.de/euro-muenzen"
+    }
+  },
+  {
+    "id": "bbnoten",
+    "kurz": "Bundesbank: Die Euro-Banknoten",
+    "titel": "Die Euro-Banknoten",
+    "autoren": "",
+    "verlag": "Deutsche Bundesbank, Frankfurt am Main",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 32,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/bbnoten.pdf",
+    "apa": {
+      "org": "Deutsche Bundesbank",
+      "url": "https://www.bundesbank.de/de/aufgaben/bargeld/euro-banknoten"
+    }
+  },
+  {
     "id": "rdrreg",
     "kurz": "Rat für deutsche Rechtschreibung: Amtliches Regelwerk 2024",
     "titel": "Deutsche Rechtschreibung. Regeln und Wörterverzeichnis. Amtliche Regelung gemäß den Empfehlungen des Rats für deutsche Rechtschreibung, überarbeitete Fassung 2024",
