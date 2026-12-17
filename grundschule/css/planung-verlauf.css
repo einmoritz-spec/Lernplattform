@@ -166,28 +166,80 @@
 /* Druck */
 .pl-druck .pl-d-legende{font-size:8.5pt;color:#666;margin-top:4pt}
 
-/* Schmal: Tabelle wird zu Karten je Phase */
+/* Nur am Handy */
+.sv-kurz,.sv-step,.sv-m-nur{display:none}
+
 @media (max-width:900px){
   .sv-t th.sv-mt,.sv-t th.sv-me{width:130px}.sv-t th.sv-so{width:160px}
 }
-@media (max-width:760px){
+
+/* ---------- Handy: Phasen als Karten, antippen zum Bearbeiten ---------- */
+@media (max-width:700px){
+  .pl-verlauf.sv{background:none;box-shadow:none;padding:0}
+  .sv-kopf{margin:0 2px 10px}
   .sv-knoepfe .sv-k span{display:none}
-  .sv-t,.sv-t tbody{display:block}
-  .sv-t thead{display:none}
-  .sv-t tr[data-i]{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 10px;padding:12px 0 12px 10px;border-bottom:1px solid var(--linie);box-shadow:inset 3px 0 0 var(--ton);position:relative}
-  .sv-t td{display:block;border:0;padding:0;background:none}
-  .sv-t td.sv-g{display:none}
-  .sv-t td.sv-z{grid-row:1;grid-column:1}.sv-t td.sv-ph{grid-row:1;grid-column:2;box-shadow:none}.sv-t td.sv-ak{grid-row:1;grid-column:3}
-  .sv-t td:not(.sv-z):not(.sv-ph):not(.sv-ak){grid-column:1/-1}
-  .sv-t td div[contenteditable]{min-height:0;background:var(--flaeche)}
-  .sv-t td div[contenteditable]:empty::before{font-size:13px}
-  .sv-ak button,.sv-ort,.sv-t td .pl-plus{opacity:1}
-  .sv-zw{display:none!important}
-  .sv-t td[data-l]{display:flex!important;align-items:center;gap:10px}
-  .sv-t td[data-l]::before{content:attr(data-l);flex:none;width:64px;font-size:11px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.05em}
-  .sv-t td.sv-so{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px 10px}
-  .sv-t td.sv-so .sv-soz{flex:1 1 220px}
-  .sv-t td.sv-so .sv-ort{margin:0}
+  .sv-knoepfe .sv-k{width:38px;height:38px;justify-content:center;padding:0;background:var(--karte);box-shadow:var(--schatten)}
+  .sv-leiste-w{margin:0 0 14px}
   .sv-leiste-w .sv-uhr{display:none}
-  .sv-seg span{padding:0 4px;font-size:11.5px}
+  .sv-leiste{height:34px}
+  .sv-seg span{padding:0 4px;font-size:11px;gap:3px}
+  .sv-grenze{display:none}
+
+  .sv-t,.sv-t tbody{display:block}
+  .sv-t thead,.sv-zw{display:none!important}
+  .sv-t tr[data-i]{position:relative;display:block;margin:0 0 10px;background:var(--karte);border-radius:16px;box-shadow:var(--schatten);overflow:hidden}
+  .sv-t tr[data-i]::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--ton)}
+  .sv-t td{display:none;border:0;padding:0;background:none}
+
+  /* zugeklappt */
+  .sv-t tr[data-i]:not(.offen) td.sv-kurz{display:block}
+  .sv-kurz-b{display:flex;align-items:flex-start;gap:14px;width:100%;border:0;background:none;text-align:left;padding:14px 14px 14px 19px;font:inherit;color:var(--tinte);cursor:pointer}
+  .sv-kurz-b:active{background:var(--flaeche)}
+  .sv-k-zeit{flex:none;width:46px;display:flex;flex-direction:column;gap:2px;padding-top:1px}
+  .sv-k-zeit b{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+  .sv-k-zeit small{font-size:12px;font-weight:700;color:var(--hell)}
+  .sv-k-mitte{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+  .sv-k-mitte>b{font-size:16px;font-weight:800;line-height:1.25}
+  .sv-k-text{font-size:14px;line-height:1.4;color:var(--grau);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .sv-k-text.leer{color:var(--hell);font-style:italic}
+  .sv-k-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+  .sv-k-tags i{font-style:normal;font-size:12px;font-weight:700;color:var(--tinte);background:var(--flaeche);border-radius:7px;padding:3px 8px}
+  .sv-k-tags i:first-child{background:color-mix(in srgb,var(--f) 13%,var(--karte));color:color-mix(in srgb,var(--f) 75%,var(--tinte))}
+  .sv-k-pfeil{flex:none;color:var(--hell);padding-top:2px}
+  .sv-k-pfeil svg{width:18px;height:18px}
+
+  /* aufgeklappt */
+  .sv-t tr.offen{display:grid!important;grid-template-columns:auto minmax(0,1fr);gap:16px 12px;padding:16px 16px 12px 21px;box-shadow:0 0 0 2px color-mix(in srgb,var(--f) 35%,transparent),var(--schatten)}
+  .sv-t tr.offen td{display:block}
+  .sv-t tr.offen td.sv-kurz,.sv-t tr.offen td.sv-g{display:none}
+  .sv-t tr.offen td.sv-z{grid-column:1;grid-row:1}
+  .sv-t tr.offen td.sv-ph{grid-column:2;grid-row:1;box-shadow:none;align-self:start}
+  .sv-t tr.offen td:not(.sv-z):not(.sv-ph){grid-column:1/-1}
+  .sv-t tr.offen td[data-l]::before{content:attr(data-l);display:block;margin:0 0 6px 2px;font-size:11px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.06em}
+  .sv-step{display:grid;place-items:center;width:32px;height:32px;border:0;border-radius:9px;background:var(--karte);color:var(--tinte);font:700 20px/1 Nunito,sans-serif;cursor:pointer;box-shadow:0 1px 2px rgba(30,38,51,.12)}
+  .sv-min{gap:2px;padding:3px;align-items:center;border-radius:11px}
+  .sv-min input{width:30px;text-align:center;font-size:16px}
+  .sv-min span{display:none}
+  .sv-z small{margin:6px 0 0 4px}
+  .sv-ph input{font-size:17px;padding:6px 8px;background:var(--flaeche)}
+  .sv-tz{margin:8px 0 0 2px;gap:5px}
+  .sv-tz button{min-width:28px;height:28px;font-size:12.5px;border-radius:8px}
+  .sv-t tr.offen td div[contenteditable]{min-height:52px;padding:10px 12px;background:var(--flaeche);border-radius:11px;font-size:16px}
+  .sv-soz{gap:5px}
+  .sv-soz button{height:40px;font-size:14px;border-radius:10px}
+  .sv-soz sup{top:-7px;right:-3px}
+  .sv-ort,.sv-t td .pl-plus{opacity:1}
+  .sv-ort{margin-top:8px;font-size:13.5px;padding:5px 10px}
+  .sv-t td .pl-plus{width:38px;height:34px;border-radius:10px}
+  .sv-m{font-size:14px;border-radius:9px}
+  .sv-m>span{padding:6px 2px 6px 10px}
+  .sv-m-weg{width:30px;height:32px}
+  .pl-chip{font-size:14px}
+  .sv-t tr.offen td.sv-ak{display:flex!important;align-items:center;gap:2px;margin:2px -6px -4px;padding-top:10px;border-top:1px solid var(--linie)}
+  .sv-ak button{opacity:1;width:40px;height:40px;border-radius:10px}
+  .sv-ak button svg{width:18px;height:18px}
+  .sv-m-nur{display:inline-grid!important}
+  .sv-ak .sv-fertig{margin-left:auto;width:auto;padding:0 18px;background:var(--f);color:#fff;font:800 14.5px Nunito,sans-serif;border-radius:11px}
+  .sv-ak [data-tip]::after{display:none}
+  #svNeu{display:flex;width:100%;justify-content:center;height:50px;margin:2px 0 0;border:1.5px dashed var(--linie);border-radius:16px;font-size:15px}
 }

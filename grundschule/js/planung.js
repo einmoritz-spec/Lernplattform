@@ -22,6 +22,9 @@
     griff: ic('<circle cx="9" cy="6" r="1.3"/><circle cx="15" cy="6" r="1.3"/><circle cx="9" cy="12" r="1.3"/><circle cx="15" cy="12" r="1.3"/><circle cx="9" cy="18" r="1.3"/><circle cx="15" cy="18" r="1.3"/>'),
     vorlage: ic('<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11M14 9v11"/>'), spalten: ic('<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/>'),
     haken: ic("M5 12.5l4.5 4.5L19 7"),
+    zu2: ic("M6 9l6 6 6-6"),
+    teilen: ic('<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/>'),
+    mehr: ic('<circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/>'),
     entwurf: ic('<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 12h3M9 15.5h7M9 19h7"/><path d="M15.5 10.5l1.5 1.5"/>'),
   };
   const WERKZEUGE = [["timer", "Timer"], ["laut", "Lautstärke-Ampel"], ["arbeit", "Arbeitsform"], ["ablauf", "Tagesablauf"], ["ziehen", "Namen ziehen"], ["gruppen", "Gruppen bilden"]];
@@ -83,12 +86,13 @@
           <small>${IC.einheit}Einheit${e.zeitraum ? " · " + esc(e.zeitraum) : ""}</small>
           <span class="pl-karte-k"><button data-weg="${e.id}" data-tip="Löschen">${IC.muell}</button></span></a>`; };
     el.innerHTML = `<div class="seite pl-ueber">
-      <div class="pl-ue-kopf"><button class="pl-knopf" id="plNeuE">${IC.einheit}Neue Einheit</button><button class="pl-knopf haupt" id="plNeu">${IC.plus}Neue Stunde</button></div>
+      <div class="pl-ue-kopf"><button class="pl-knopf" id="plNeuE">${IC.einheit}Neue Einheit</button><button class="pl-knopf haupt" id="plNeu">${IC.plus}Neue Stunde</button><button class="pl-rund" id="plTeilenU" data-tip="Stundenplanung teilen">${IC.teilen}</button></div>
       ${einheiten.length ? `<h3 class="pl-ue-h">Einheiten</h3><div class="pl-raster">${einheiten.map(karteEinheit).join("")}</div>${liste.length ? `<h3 class="pl-ue-h">Stunden</h3>` : ""}` : ""}
       ${liste.length ? `<div class="pl-raster">${liste.map(karteStunde).join("")}</div>`
         : einheiten.length ? "" : `<button class="pl-leer" id="plNeu2">${IC.plus}<b>Erste Stunde planen</b></button>`}</div>`;
     const anlegen = () => { const p = neu(); P.push(p); speichern(); location.hash = "#/gestalten/planung/" + p.id; };
     $("#plNeu", el).onclick = anlegen; $("#plNeu2", el)?.addEventListener("click", anlegen);
+    $("#plTeilenU", el).onclick = () => teilen(null);
     $("#plNeuE", el).onclick = () => { const e = window.PlanungEinheit.neu(); E.push(e); speichern(); location.hash = "#/gestalten/planung/" + e.id; };
     el.onclick = e => {
       const k = e.target.closest("[data-kopie]"), w = e.target.closest("[data-weg]");
@@ -120,7 +124,8 @@
         <div class="pl-titelzeile">
           <h1 contenteditable="plaintext-only" spellcheck="true" data-leer="${esc(t?.titel || "Titel der Stunde")}" id="plTitel">${esc(p.titel)}</h1>
           <div class="pl-seg pl-ansicht" id="plAnsicht"><button data-a="planung" class="${ansicht === "planung" ? "an" : ""}">Planung</button><button data-a="reflexion" class="${ansicht === "reflexion" ? "an" : ""}">Reflexion</button></div>
-          <div class="pl-export"><button class="pl-rund" id="plUeber" data-tip="Übersicht als PDF">${IC.ueber}</button><button class="pl-rund" id="plDruck" data-tip="Verlaufsplan als PDF">${IC.tabelle}</button><button class="pl-rund" id="plWord" data-tip="Verlaufsplan als Word-Datei">${IC.word}</button><button class="pl-rund" id="plEntwurf" data-tip="Entwurf als Word-Datei">${IC.entwurf}</button></div>
+          <div class="pl-export"><button class="pl-rund" id="plUeber" data-tip="Übersicht als PDF">${IC.ueber}</button><button class="pl-rund" id="plDruck" data-tip="Verlaufsplan als PDF">${IC.tabelle}</button><button class="pl-rund" id="plWord" data-tip="Verlaufsplan als Word-Datei">${IC.word}</button><button class="pl-rund" id="plEntwurf" data-tip="Entwurf als Word-Datei">${IC.entwurf}</button><button class="pl-rund" id="plTeilen" data-tip="Stundenplanung teilen">${IC.teilen}</button></div>
+          <button class="pl-rund pl-mehr" id="plMehr" aria-label="Exportieren und Teilen">${IC.mehr}</button>
         </div>
         <div class="pl-meta">
           <button class="pl-thema ${t ? "da" : ""}" id="plThema">${IC.buch}${t ? `<span><small>${esc(FACHNAME[t.fach] || t.fach)}</small>${esc(t.titel)}</span>` : "<span>Thema wählen</span>"}${IC.zu}</button>
@@ -131,9 +136,9 @@
           <label class="pl-feld"><span>Dauer</span><div class="pl-seg" id="plDauer">${[45, 90].map(d => `<button data-d="${d}" class="${p.dauer === d ? "an" : ""}">${d} Min.</button>`).join("")}<input type="number" min="5" max="300" step="5" value="${p.dauer}" id="plDauerFrei" aria-label="Dauer in Minuten"></div></label>
         </div>
       </div>
-      <div id="plKoerper">${ansicht === "reflexion" ? "" : `<div class="pl-koerper">
+      <div id="plKoerper">${ansicht === "reflexion" ? "" : `<nav class="pl-sprung" id="plSprung">${[["plZielBox", "Ziele"], ["svVerlauf", "Verlauf"], ["plSachBox", "Analyse"], ["plNotizBox", "Notizen"]].map(([i, n], k) => `<a href="#" data-s="${i}" class="${k ? "" : "an"}">${n}</a>`).join("")}</nav><div class="pl-koerper">
       <div class="pl-drei">
-        <section class="pl-box pl-lz"><h3>Lernziele</h3>
+        <section class="pl-box pl-lz" id="plZielBox"><h3>Lernziele</h3>
           <div class="pl-lz-k">Stundenziel</div>
           <div class="pl-ziel grob"><div contenteditable="plaintext-only" id="plGrob" data-leer="Die Kinder können …">${esc(p.grobziel || "")}</div><span class="pl-lz-r" data-r="grob">${ZW.ring(p.grobziel, fachP)}</span><button class="pl-zw" data-zw="grob" data-tip="Lernziel-Werkstatt">${IC.zauber}</button></div>
           <div class="pl-lz-k pl-kz-k" data-tip="${esc(ZW.LZ.transparenz.tip)}">Für die Kinder</div>
@@ -147,12 +152,12 @@
       </div>
       <section class="pl-verlauf sv" id="svVerlauf"></section>
       <div class="pl-zwei">
-        <section class="pl-box"><h3>Sachanalyse</h3>
+        <section class="pl-box" id="plSachBox"><h3>Sachanalyse</h3>
           ${sachHtml ? `<details class="pl-sach"><summary>Sachinformation aus dem Thema</summary><div class="text">${sachHtml}</div></details>` : ""}
           <div contenteditable="plaintext-only" class="pl-frei gross" id="plSach" data-leer="Eigene Sachanalyse …">${esc(p.sachanalyse)}</div></section>
         <div class="pl-spalte">
           <section class="pl-box pl-lv-box"><h3>Lernvoraussetzungen<button class="pl-zw" data-lvtab="gruppe" data-tip="Lernvoraussetzungen-Werkstatt">${IC.zauber}</button></h3>${LVW.box(p, esc, IC)}<div contenteditable="plaintext-only" class="pl-frei" id="plLv" data-leer="Weitere Überlegungen …">${esc(p.lernvoraussetzungen || "")}</div></section>
-          <section class="pl-box"><h3>Notizen</h3><div contenteditable="plaintext-only" class="pl-frei gross" id="plNotizen" data-leer="Didaktische Überlegungen, Differenzierung …">${esc(p.notizen)}</div></section>
+          <section class="pl-box" id="plNotizBox"><h3>Notizen</h3><div contenteditable="plaintext-only" class="pl-frei gross" id="plNotizen" data-leer="Didaktische Überlegungen, Differenzierung …">${esc(p.notizen)}</div></section>
         </div>
       </div></div>`}</div>
     </div>`;
@@ -163,6 +168,9 @@
     $("#plWord", el).onclick = () => word(p, t);
     $("#plEntwurf", el).onclick = async e => { const k = e.currentTarget; await litLaden(); if (!window.APA) await new Promise((ok, f) => { const sc = document.createElement("script"); sc.src = "js/apa.js"; sc.onload = ok; sc.onerror = f; document.head.append(sc); }); window.PlanungEntwurf.dialog(k, p); };
     $("#plDruck", el).onclick = () => drucken(p, t);
+    $("#plTeilen", el).onclick = () => teilen(p);
+    $("#plMehr", el).onclick = () => mehrBlatt(el);
+    sprungBinden(el);
     const t1 = $("#plTitel", el); t1.oninput = () => { p.titel = t1.innerText.trim(); aendern(); }; t1.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); t1.blur(); } };
     $("#plKlasse", el).onclick = e => { const b = e.target.closest("button"); if (!b) return; p.klasse = p.klasse === b.dataset.k ? "" : b.dataset.k; aendern(true); };
     $("#plDauer", el).onclick = e => { const b = e.target.closest("button"); if (!b) return; p.dauer = +b.dataset.d; aendern(true); };
@@ -208,6 +216,13 @@
   /* ---------- Auswahl-Popover (Thema, Material) ---------- */
   function pop(knopf, html, bind) {
     $(".pl-pop")?.remove();
+    /* Handy: als Blatt von unten (wie die übrigen Auswahllisten im Portal) */
+    if (window.Mobil?.handy?.()) {
+      const p = document.createElement("div"); p.className = "pl-pop pl-pop-blatt"; p.innerHTML = html;
+      Mobil.blatt("", p, { klasse: "pl-blatt" });
+      p.remove = () => Mobil.blattZu();
+      bind(p); return p;
+    }
     const p = document.createElement("div"); p.className = "pl-pop"; p.innerHTML = html; document.body.append(p);
     const r = knopf.getBoundingClientRect(), w = p.offsetWidth;
     p.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left)) + "px";
@@ -248,7 +263,7 @@
       <details><summary>Klassenwerkzeuge<small>${WERKZEUGE.length}</small></summary>${WERKZEUGE.map(([k, n]) => `<button class="pl-pop-eintrag" data-m="werkz|${k}|${n}">${IC.werkz}${n}</button>`).join("")}</details>
       ${(C.Z.kl?.kategorien || []).map(k => { const es = C.Z.kl.eintraege.filter(e => e.kategorie === k.id); return es.length ? `<details class="pl-kl"><summary>${esc(k.name)}<small>${es.length}</small></summary>${es.map(e => `<button class="pl-pop-eintrag" data-kl="${esc((e.titel + " " + e.unter).toLowerCase())}" data-m="kl|${k.id}/${e.id}|${esc(e.titel)}">${IC.stern}${esc(e.titel)}<small>${esc(e.dauer)} Min.</small></button>`).join("")}</details>` : ""; }).join("")}`, pp => {
       const frei = () => { const v = $("#plMFrei", pp).value.trim(); if (v) { phase.medien.push({ typ: "frei", ref: "", name: v }); pp.remove(); fertig(); } };
-      $("#plMFrei", pp).focus(); $("#plMFrei", pp).onkeydown = e => { if (e.key === "Enter") frei(); };
+      if (matchMedia("(pointer:fine)").matches) $("#plMFrei", pp).focus(); $("#plMFrei", pp).onkeydown = e => { if (e.key === "Enter") frei(); };
       /* Tippen filtert zugleich die Ideen aus dem Klassenleben (Spiele, Rituale, Bewegungspausen …) */
       $("#plMFrei", pp).oninput = e => {
         const q = e.target.value.trim().toLowerCase();
@@ -260,6 +275,68 @@
         const [typ, ref, ...n] = b.dataset.m.split("|"); phase.medien.push({ typ, ref, name: n.join("|") }); pp.remove(); fertig();
       };
     });
+  }
+
+  /* ---------- Handy: Menü „⋯“ und Sprungleiste ---------- */
+  function mehrBlatt(el) {
+    const z = (id, ic, n, k) => `<button class="m-zeile pl-m-zeile" data-z="${id}">${ic}<span>${n}${k ? `<small>${k}</small>` : ""}</span></button>`;
+    const b = Mobil.blatt("Stunde", `<div class="m-liste">
+      ${z("plUeber", IC.ueber, "Übersicht als PDF", "Ziele, Analyse, Verlauf auf A4")}${z("plDruck", IC.tabelle, "Verlaufsplan als PDF", "Artikulationstabelle, A4 quer")}
+      ${z("plWord", IC.word, "Verlaufsplan als Word", "zum Weiterbearbeiten")}${z("plEntwurf", IC.entwurf, "Entwurf als Word", "Unterrichtsentwurf mit Gliederung")}
+      <div class="m-trenn"></div>${z("plTeilen", IC.teilen, "Teilen", "nur die Stundenplanung, mit oder ohne Stunden")}</div>`, { klasse: "pl-blatt" });
+    b.onclick = e => { const k = e.target.closest("[data-z]"); if (!k) return; Mobil.blattZu(true); $("#" + k.dataset.z, el)?.click(); };
+  }
+  function sprungBinden(el) {
+    const nav = $("#plSprung", el); if (!nav) return;
+    nav.onclick = e => { const a = e.target.closest("[data-s]"); if (!a) return; e.preventDefault(); const z = $("#" + a.dataset.s, el); if (!z) return;
+      const oben = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--kopf-h")) || 96) + nav.offsetHeight + 8;
+      scrollTo({ top: z.getBoundingClientRect().top + scrollY - oben, behavior: "smooth" }); };
+    const teile = $$("[data-s]", nav).map(a => [a, $("#" + a.dataset.s, el)]).filter(x => x[1]);
+    let rf = 0;
+    const pruefen = () => { rf = 0; if (!nav.isConnected) { removeEventListener("scroll", beiScroll); return; }
+      const grenze = nav.getBoundingClientRect().bottom + 40; let akt = teile[0];
+      for (const x of teile) if (x[1].getBoundingClientRect().top < grenze) akt = x;
+      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) akt = teile[teile.length - 1];
+      teile.forEach(([a]) => a.classList.toggle("an", a === akt[0])); };
+    const beiScroll = () => { if (!rf) rf = requestAnimationFrame(pruefen); };
+    addEventListener("scroll", beiScroll, { passive: true }); pruefen();
+  }
+
+  /* ---------- Teilen: nur die Stundenplanung (…/grundschule/?planung), leer, mit dieser Stunde oder mit allen Planungen.
+     Empfangene Stunden und Einheiten kommen als neue Einträge dazu und überschreiben nie etwas. ---------- */
+  const b64u = buf => { let s = ""; const a = new Uint8Array(buf); for (let i = 0; i < a.length; i += 8192) s += String.fromCharCode.apply(null, a.subarray(i, i + 8192)); return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); };
+  const vonB64u = s => { const b = atob(s.replace(/-/g, "+").replace(/_/g, "/")); const a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; };
+  async function packen(o) { const st = new Blob([JSON.stringify(o)]).stream().pipeThrough(new CompressionStream("deflate-raw")); return b64u(await new Response(st).arrayBuffer()); }
+  async function entpacken(t) { const st = new Blob([vonB64u(t)]).stream().pipeThrough(new DecompressionStream("deflate-raw")); return JSON.parse(await new Response(st).text()); }
+  const sauber = p => { const q = structuredClone(p); delete q.quelle; return q; };
+  function teilen(p) {
+    const basis = (window.LernplattformFachwahl?.adresse?.() || location.origin + location.pathname) + "?planung";
+    const nS = P.length, nE = E.length, ei = p && einheitVon(p);
+    const zahl = [nS && nS + (nS === 1 ? " Stunde" : " Stunden"), nE && nE + (nE === 1 ? " Einheit" : " Einheiten")].filter(Boolean).join(", ");
+    const wahl = [{ id: "leer", titel: "Nur die Stundenplanung", klein: "leer, ohne deine Planungen", icon: IC.tabelle },
+      ...(p ? [{ id: "stunde", titel: "Mit dieser Stunde", klein: p.titel || themaVon(p)?.titel || "die aktuelle Stunde", icon: IC.ueber }] : []),
+      ...(nS + nE > (p ? 1 : 0) ? [{ id: "alle", titel: "Mit allen Planungen", klein: zahl, icon: IC.einheit }] : [])];
+    const link = async id => {
+      if (id === "leer") return basis + "#/gestalten/planung";
+      const daten = id === "stunde" ? { s: [sauber(p)], e: [] } : { s: P.map(sauber), e: E.map(sauber) };
+      if (id === "stunde") daten.s[0].einheit = "";
+      return basis + "#/gestalten/planung/teilen/" + await packen(daten);
+    };
+    const opt = { titel: "Stundenplanung teilen", titelSenden: p?.titel || "Stundenplanung", akzent: "var(--akzent, #2d6cdf)", start: p ? "stunde" : wahl.length > 1 ? "alle" : "leer", wahl, link };
+    if (window.LernplattformTeilen?.werkzeug) { window.LernplattformTeilen.werkzeug(opt); return; }
+    link(opt.start).then(async u => { try { await navigator.clipboard.writeText(u); } catch { prompt("Link zum Teilen:", u); } });
+  }
+  async function empfangen(daten) {
+    const marke = daten.slice(0, 48) + daten.length;
+    const schon = P.find(x => x.quelle === marke) || E.find(x => x.quelle === marke);
+    if (schon) return schon.id;
+    let d; try { d = await entpacken(daten); } catch { return null; }
+    const neuId = new Map();
+    for (const x of [...(d.s || []), ...(d.e || [])]) neuId.set(x.id, uid());
+    const es = (d.e || []).map(e => ({ ...e, id: neuId.get(e.id), quelle: marke, stunden: (e.stunden || []).map(id => neuId.get(id)).filter(Boolean), geaendert: Date.now() }));
+    const ps = (d.s || []).map(x => { const q = { ...x, id: neuId.get(x.id), quelle: marke, einheit: x.einheit ? neuId.get(x.einheit) || "" : "", geaendert: Date.now() }; window.PlanungVerlauf.migrieren(q); return q; });
+    P.push(...ps); E.push(...es); allesSichern();
+    return ps.length + es.length === 1 ? (ps[0] || es[0]).id : "";
   }
 
   /* ---------- Export ---------- */
@@ -350,7 +427,9 @@
 
   window.Planung = {
     zeige(el, id, ctx) {
-      C = ctx; P.forEach(window.PlanungVerlauf.migrieren); if (!C.Z.kl) fetch("daten/klassenleben.json").then(r => r.json()).then(d => { C.Z.kl ||= d; }).catch(() => { });
+      C = ctx; P.forEach(window.PlanungVerlauf.migrieren);
+      if (id === "teilen" && ctx.daten) { empfangen(ctx.daten).then(z => location.replace("#/gestalten/planung" + (z ? "/" + z : ""))); el.innerHTML = `<div class="seite leer">Planung wird übernommen …</div>`; return; }
+      if (!C.Z.kl) fetch("daten/klassenleben.json").then(r => r.json()).then(d => { C.Z.kl ||= d; }).catch(() => { });
       const e = id && E.find(x => x.id === id); if (e) { litLaden().then(() => window.PlanungEinheit.editor(el, e)); return; }
       const p = id && fuer(id); if (id && !p) { location.replace("#/gestalten/planung"); return; } p ? editor(el, p) : uebersicht(el);
     },

@@ -29,7 +29,7 @@
   // Wer so hereinkommt, bleibt im Werkzeug: jeder andere Weg in dieses Fach führt wieder zum freigegebenen Fach.
   // Neues einzeln teilbares Werkzeug → hier eintragen.
   const EINZEL = {
-    grundschule: (h) => q.has('tafel') || q.has('arbeitsblatt') || /^#\/arbeitsblatt\/teilen\//.test(h) || (() => { try { return sessionStorage.getItem('gsp.nurArbeitsblatt') === '1'; } catch { return false; } })(),
+    grundschule: (h) => q.has('tafel') || q.has('arbeitsblatt') || q.has('planung') || /^#\/arbeitsblatt\/teilen\//.test(h) || (() => { try { return sessionStorage.getItem('gsp.nurArbeitsblatt') === '1'; } catch { return false; } })(),
     mathe: (h) => /^#\/stand\//.test(h),
     englisch: (h) => /^#\/(korrektur|rueckmeldung)\//.test(h),
   };
