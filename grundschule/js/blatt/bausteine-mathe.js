@@ -534,9 +534,10 @@ baustein("zahlenmauer", {
     const st = d.stufen, stellen = String(d.max).length;
     const bw = Math.max(11, stellen * 3.4 + 4) * Math.max(.8, c.size / 15), bh = bw * .62, mw = st * bw, gap = 8;
     const R = raster(d.items.length, c.w, mw, gap), mh = st * bh;
+    const gy = AB.zeilenAbstand(c, d, R.zeilen, mh, gap);
     let svg = "";
     d.items.forEach((m, i) => {
-      const p = R.pos(i), ox = p.x + (R.zw - mw) / 2, oy = p.z * (mh + gap);
+      const p = R.pos(i), ox = p.x + (R.zw - mw) / 2, oy = p.z * (mh + gy);
       if (d.eigen) mauerAlt(d, m);
       const E = d.eigen && m.eig ? MAUER_SELBST.werte(d, m) : null;
       const reihen = E ? Array.from({ length: st }, (_, ri) => Array.from({ length: st - ri }, (_, ci) => E[`${ri},${ci}`] ?? null)) : m.reihen, sichtM = E ? Object.keys(m.eig) : m.sicht;
@@ -551,8 +552,8 @@ baustein("zahlenmauer", {
       }));
       if (i === 0 && d.erkl === "element" && AB.erklEl) svg += AB.erklEl("zahlenmauer", { ox, oy, mh, bw, bh, fam: c.fam });
     });
-    const br = []; for (let i = 1; i <= R.zeilen; i++) br.push(i * (mh + gap) - gap);
-    return { h: R.zeilen * (mh + gap) - gap, svg, br };
+    const br = []; for (let i = 1; i <= R.zeilen; i++) br.push(i * (mh + gy) - gy);
+    return { h: R.zeilen * (mh + gy) - gy, svg, br };
   },
 });
 
@@ -607,12 +608,13 @@ baustein("rechendreieck", {
     const xs = [0, sd, ...seiten.map(t => t.box[0]), ...seiten.map(t => t.box[0] + bw)], ys = [0, hd, ...seiten.map(t => t.box[1]), ...seiten.map(t => t.box[1] + bh)];
     const minX = Math.min(...xs), minY = Math.min(...ys), ww = Math.max(...xs) - minX, hh = Math.max(...ys) - minY, gap = 8;
     const R = raster(d.items.length, c.w, ww, gap);
+    const gy = AB.zeilenAbstand(c, d, R.zeilen, hh, gap);
     // Mittelpunkte der drei Innenfelder (Viereck aus Ecke, zwei Seitenmitten und Schwerpunkt)
     const ecken = [A, Bp, C], feldM = ecken.map((E, i) => { const m1 = mid(E, ecken[(i + 1) % 3]), m2 = mid(E, ecken[(i + 2) % 3]); return [(E[0] + m1[0] + m2[0] + G[0]) / 4, (E[1] + m1[1] + m2[1] + G[1]) / 4]; });
     let svg = "";
     d.items.forEach((it, i) => {
       const W = d.eigen && it?.eig ? DREI_SELBST.werte(d, it) : null, [a, b, cc] = W ? [W.i0, W.i1, W.i2] : it;
-      const p = R.pos(i), ox = p.x + (R.zw - ww) / 2 - minX, oy = p.z * (hh + gap) - minY;
+      const p = R.pos(i), ox = p.x + (R.zw - ww) / 2 - minX, oy = p.z * (hh + gy) - minY;
       const P = q => `${r2(ox + q[0])} ${r2(oy + q[1])}`;
       svg += `<path d="M${P(A)}L${P(Bp)}L${P(C)}Z" fill="#fff" stroke="${FARBE.linie}" stroke-width=".45" stroke-linejoin="round"/>`;
       for (const t of seiten) svg += S.linie(ox + G[0], oy + G[1], ox + t.M[0], oy + t.M[1], { d: .35 });
@@ -635,7 +637,7 @@ baustein("rechendreieck", {
       });
       if (i === 0 && d.erkl === "element" && AB.erklEl) svg += AB.erklEl("rechendreieck", { ox, oy, A, Bp, G, seite: seiten[0], bw, bh, abst, fam: c.fam });
     });
-    return { h: R.zeilen * (hh + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gap) - gap) };
+    return { h: R.zeilen * (hh + gy) - gy, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gy) - gy) };
   },
 });
 
@@ -671,12 +673,13 @@ baustein("zahlenhaus", {
     const groesste = d.eigen ? Math.max(20, ...d.items.flatMap(it => it?.eig ? [...Object.values(it.eig), ...(it.los || [])] : [])) : d.dach || 20;
     const cw = Math.max(11, String(groesste).length * 3.4 + 4), hw = 2 * cw, zh = 8, dachH = 12, gap = 8;
     const hh = dachH + d.stockwerke * zh, R = raster(d.items.length, c.w, hw, gap);
+    const gy = AB.zeilenAbstand(c, d, R.zeilen, hh, gap);
     const fs = Math.min(c.size, 5.4 / PT);
     let svg = "";
     d.items.forEach((hs0, i) => {
       const W = d.eigen && hs0?.eig ? ZHAUS_SELBST.werte(d, hs0) : null, g = k => hs0.eig[k] != null;
       const hs = W ? { dach: W.d, st: Array.from({ length: d.stockwerke }, (_, k) => [W["a" + k], W["b" + k], 0]) } : hs0;
-      const p = R.pos(i), ox = p.x + (R.zw - hw) / 2, oy = p.z * (hh + gap);
+      const p = R.pos(i), ox = p.x + (R.zw - hw) / 2, oy = p.z * (hh + gy);
       const feldTxt = (key, gegeben, v, x, y, farbe0) => {
         if (W) AB.txMeta({ z: [i, key] });
         if (gegeben || (c.loes && v != null)) svg += txt(x, y, String(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: gegeben ? farbe0 : L });
@@ -694,7 +697,7 @@ baustein("zahlenhaus", {
         });
       });
     });
-    return { h: R.zeilen * (hh + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gap) - gap) };
+    return { h: R.zeilen * (hh + gy) - gy, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gy) - gy) };
   },
 });
 
@@ -1071,9 +1074,10 @@ baustein("uhr", {
     if (!d.items) uhrGen(d);
     if (d.modus === "spanne") {
       const D = Math.min(d.groesse || 32, 30), r = D / 2, unten = 11, gap = 10, ww = 2 * D + 14, R = raster(d.items.length, c.w, ww, gap), hh = D + unten, fs = Math.min(c.size, 5.2 / PT);
+      const gy = AB.zeilenAbstand(c, d, R.zeilen, hh, gap);
       let svg = "";
       d.items.forEach(([h, m, dauer], i) => {
-        const p = R.pos(i), ox = p.x + (R.zw - ww) / 2, cy = p.z * (hh + gap) + r;
+        const p = R.pos(i), ox = p.x + (R.zw - ww) / 2, cy = p.z * (hh + gy) + r;
         const t2 = h * 60 + m + (dauer || 0), h2 = Math.floor(t2 / 60) % 12 || 12, m2 = t2 % 60;
         svg += uhrSvg(ox + r, cy, r, h, m, true, FARBE.linie, c) + uhrSvg(ox + D + 14 + r, cy, r, h2, m2, true, FARBE.linie, c);
         svg += S.pfad(`M${r2(ox + D + 2)} ${r2(cy)}L${r2(ox + D + 12)} ${r2(cy)}M${r2(ox + D + 9.5)} ${r2(cy - 2)}L${r2(ox + D + 12)} ${r2(cy)}L${r2(ox + D + 9.5)} ${r2(cy + 2)}`, { d: .45 });
@@ -1081,7 +1085,7 @@ baustein("uhr", {
         svg += txt(ox, ly - 1.2, vor, { fam: c.fam, size: fs * .9 }) + S.linie(ox + wv, ly, ox + ww - (d.satz !== false ? 2 : 0), ly, { d: .3 }) + (d.satz !== false ? txt(ox + ww - 1.2, ly - 1.2, ".", { fam: c.fam, size: fs }) : "");
         if (c.loes) svg += txt(ox + wv + 2, ly - 1.2, dauer % 60 === 0 ? `${dauer / 60} h` : dauer > 60 ? `${Math.floor(dauer / 60)} h ${dauer % 60} min` : `${dauer} min`, { fam: c.fam, size: fs, farbe: L });
       });
-      return { h: R.zeilen * (hh + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gap) - gap) };
+      return { h: R.zeilen * (hh + gy) - gy, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gy) - gy) };
     }
     const D = d.groesse || 32, r = D / 2, gap = 8, zeig = d.modus === "ablesen", satz0 = d.satz !== false;
     const fs = Math.min(c.size, 5.2 / PT), fsT = fs * .92, lhT = fsT * PT * 1.35, opt = { halb: d.sprech === "halb", regional: d.sprech === "regional" };
@@ -1332,10 +1336,11 @@ baustein("zwanzigerfeld", {
     const sp = 10, k = zl > 2 ? 5 : 6.5, fw = sp * k, fh = zl * k, gap = 10, fs = Math.min(c.size, 5.4 / PT);
     const o = { fam: c.fam, size: c.size * .9, loes: c.loes, minW: 8 };
     const rechts = m === "anzahl" || m === "malen" ? 20 : 44, ww = fw + rechts, R = raster(d.items.length, c.w, ww, gap), hh = fh;
+    const gy = AB.zeilenAbstand(c, d, R.zeilen, hh, gap);
     let svg = "";
     const punkt = (ox, oy, j, farbe, voll = true) => { const r = Math.floor(j / sp), s = j % sp; return S.kreis(ox + s * k + k / 2, oy + r * k + k / 2, k * .36, voll ? { fill: farbe, farbe: "none" } : { farbe: "#9aa3ad", d: .3 }); };
     d.items.forEach((it, i) => {
-      const p = R.pos(i), ox = p.x + (R.zw - ww) / 2, oy = p.z * (hh + gap);
+      const p = R.pos(i), ox = p.x + (R.zw - ww) / 2, oy = p.z * (hh + gy);
       svg += S.rect(ox, oy, fw, fh, { d: .45 });
       for (let s2 = 1; s2 < sp; s2++) svg += S.linie(ox + s2 * k, oy, ox + s2 * k, oy + fh, { d: s2 === 5 ? .6 : .25 });
       for (let r = 1; r < zl; r++) svg += S.linie(ox, oy + r * k, ox + fw, oy + r * k, { d: r === 5 ? .6 : .25 });
@@ -1358,7 +1363,7 @@ baustein("zwanzigerfeld", {
         svg += zeichneAufgabe({ t: `${it.v} + {} = ${it.ziel}`, l: [it.ziel - it.v] }, ex, ey, o).svg;
       }
     });
-    return { h: R.zeilen * (hh + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gap) - gap) };
+    return { h: R.zeilen * (hh + gy) - gy, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gy) - gy) };
   },
 });
 
@@ -1665,9 +1670,10 @@ baustein("rechenquadrat", {
     const r0 = Math.min(zl * k / 2 * .92, Math.max(k * .8, noetig, zl > 2 ? k * 1.2 : 0)), rz = Math.max(k * .62, (zw / 2 + 1.2) / .5);
     const pruefen = !d.eigen && d.aufbau === "pruefen", oben = d.zsumme ? rz + 1 : 0, pruefH = pruefen ? 9 : qs.some(q => q.label) ? 8 : 0;
     const ww = 2 * k + 2 * r0 + 2, hh = oben + zl * k + pruefH, gap = 9, R = raster(d.items.length, c.w, ww, gap);
+    const gy = AB.zeilenAbstand(c, d, R.zeilen, hh, gap);
     let svg = "";
     qs.forEach((q, i) => {
-      const W = q.W, p = R.pos(i), ox = p.x + (R.zw - ww) / 2 + r0 + 1, oy = p.z * (hh + gap) + oben, my = oy + zl * k / 2;
+      const W = q.W, p = R.pos(i), ox = p.x + (R.zw - ww) / 2 + r0 + 1, oy = p.z * (hh + gy) + oben, my = oy + zl * k / 2;
       const zeige = (key, v, cx, cy) => {
         const g = q.sicht.includes(key); if (W) AB.txMeta({ z: [i, key] });
         if (g || (c.loes && (W || d.aufbau !== "leer") && v != null && !Number.isNaN(v))) svg += txt(cx, cy + fs * PT * .35, zahl(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: g ? FARBE.tinte : L });
@@ -1705,7 +1711,7 @@ baustein("rechenquadrat", {
         });
       }
     });
-    return { h: R.zeilen * (hh + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gap) - gap) };
+    return { h: R.zeilen * (hh + gy) - gy, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gy) - gy) };
   },
 });
 
