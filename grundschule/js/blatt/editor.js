@@ -3047,7 +3047,7 @@ function vorleseWahlHtml(d, o = {}) {
   }
   h += `<div class="ab-vq-liest"><span class="ab-vq-l">Liest</span>${liest || "–"}</div>`;
   if (v.fehlt.length) h += `<p class="ab-vq-hw">${o.baustein ? `Für ${esc(aufz(v.fehlt))} gibt es keine fertige Übersetzung – den Text oben selbst eintragen, sonst ${v.fehlt.length > 1 ? "werden diese Sprachen" : "wird die Sprache"} ausgelassen.` : `Diese Aufgabenstellung ist nicht auf ${esc(aufz(v.fehlt))} übersetzt – ${W.modus === "nur" && !v.teile.some(t => t.l !== "de") ? "der Code liest sie auf Deutsch" : (v.fehlt.length > 1 ? "diese Sprachen werden" : "die Sprache wird") + " ausgelassen"}.`}</p>`;
-  else if (v.teilweise.length) h += `<p class="ab-vq-hw">${esc(aufz(v.teilweise))}: nur teilweise übersetzt – gelesen wird, was übersetzt ist.</p>`;
+  else if (v.teilweise.length) h += `<p class="ab-vq-hw">${esc(aufz(v.teilweise))}: nur teilweise übersetzt – ${W.modus === "nur" ? "der Code liest erst Deutsch, dann den übersetzten Teil" : "gelesen wird, was übersetzt ist"}.</p>`;
   const ohne = W.sprachen.filter(c => OHNE_STIMME.has(c));
   if (ohne.length) h += `<p class="ab-vq-hw">Für ${esc(aufz(ohne))} haben viele Handys und Tablets keine Stimme. Die Seite zeigt den Text dann nur an.</p>`;
   if (!o.baustein) { const q = AB.vorleseQr?.(d, { doc }); if (q && q.g / (q.plan.m.length + 4) < .3) h += `<p class="ab-vq-hw">Zu viel Text für einen gut lesbaren QR-Code – weniger Sprachen wählen.</p>`; }
@@ -3055,6 +3055,20 @@ function vorleseWahlHtml(d, o = {}) {
   return h + `</div>`;
 }
 /* QR-Code zum Vorlesen an der Aufgabenstellung: an/aus, dann die Sprachen */
+/* Übersetzung der Aufgabenstellung: nur sichtbar, wenn das Wörterbuch sie nicht ganz übersetzt (oder eine eigene da ist).
+   Sprachen: die des Blatts und die des QR-Codes. Eigene Übersetzung gilt für genau diesen Wortlaut (b.anwUeb). */
+function anwUebFeld(d) {
+  if (!(d.anw || "").trim() || !AB.anwUebStatus) return "";
+  const codes = [...new Set([doc.s.sprache, ...(d.vq ? AB.vorleseWahl?.(d, doc.s)?.sprachen || [] : [])])].filter(c => c && AB.SP?.[c]);
+  let h = "";
+  for (const c of codes) {
+    const st = AB.anwUebStatus(d, c); if (!st || (st.art === "voll" && !st.veraltet)) continue;
+    const sp = AB.SP[c], n = sp.n.replace(/ \(.*\)/, ""), e = d.anwUeb?.[c];
+    const hw = st.veraltet ? `Aufgabenstellung geändert – Übersetzung prüfen` : st.art === "keine" ? `Nicht übersetzt` : st.art === "teil" ? `Nur teilweise übersetzt` : "";
+    h += `<div class="ab-vq-eigen" data-anwueb-z="${c}">${AB.flagge?.(c) || ""}<div class="ab-anwueb-sp">${hw ? `<p class="ab-vq-hw">${esc(hw)}${st.veraltet ? ` · <button class="ab-link" data-anwok="${c}">Passt so</button>` : ""}</p>` : ""}<textarea data-anwueb="${c}" rows="2" dir="${sp.rtl ? "rtl" : "ltr"}" lang="${c}" spellcheck="false" placeholder="${esc(st.u?.t || "Aufgabenstellung auf " + n)}">${esc(e?.t || "")}</textarea></div></div>`;
+  }
+  return h ? `<div class="ab-f ab-anwueb"><label>Übersetzung</label>${h}</div>` : "";
+}
 function vqFeld(d) {
   if (!(d.anw || "").trim()) return "";
   const h = `<label class="ab-f ab-schalter"><input type="checkbox" data-k="vq" ${d.vq ? "checked" : ""}><span></span><em>QR-Code zum Vorlesen<small>Scannen und die Aufgabenstellung hören</small></em></label>`;
@@ -3100,7 +3114,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
         return f < .999 ? `<div class="ab-f"><label>Position</label><div class="ab-seg" data-k="pos">${[["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(d.pos || "links") === v ? "an" : ""}">${n}</button>`).join("")}</div></div>` : "";
       }
       case "anw": // Text und Format der Anweisung werden direkt auf dem Blatt bearbeitet; Symbole kommen über die Leiste links
-        return `<div class="ab-f reihe"><label>Niveau</label><div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div>` + vqFeld(d);
+        return `<div class="ab-f reihe"><label>Niveau</label><div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div>` + anwUebFeld(d) + vqFeld(d);
       case "raster": return rasterFeld(d, f);
       case "stufe": return `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg" data-stufe>${[["leicht", "Leicht", "★"], ["mittel", "Mittel", "★★"], ["knifflig", "Knifflig", "★★★"]].map(([v, n, st]) => `<button data-v="${v}" data-tip="${n}" class="${d.stufe === v ? "an" : ""}"><span class="n">${n}</span><small>${st}</small></button>`).join("")}</div></div>`;
       case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}"><span>${esc(n)}</span>${IC.pfeil}</button></div>`; }
@@ -4114,6 +4128,17 @@ function bindeFelder(box, d, istBaustein) {
       ta.onchange = () => geaendert(true);
     });
   });
+  // eigene Übersetzung der Aufgabenstellung (gilt für den aktuellen Wortlaut)
+  $$("textarea[data-anwueb]", box).forEach(ta => {
+    ta.oninput = () => {
+      merken(true); const c = ta.dataset.anwueb, u = { ...(d.anwUeb || {}) };
+      if (ta.value.trim()) u[c] = { de: AB.anwSchluessel(d.anw), t: ta.value }; else delete u[c];
+      if (Object.keys(u).length) d.anwUeb = u; else delete d.anwUeb;
+      AB.cacheLeeren?.(); geaendert(false);
+    };
+    ta.onchange = () => geaendert(true);
+  });
+  $$("[data-anwok]", box).forEach(bt => bt.onclick = () => { const c = bt.dataset.anwok; if (!d.anwUeb?.[c]) return; merken(); d.anwUeb = { ...d.anwUeb, [c]: { ...d.anwUeb[c], de: AB.anwSchluessel(d.anw) } }; AB.cacheLeeren?.(); geaendert(true); });
   // Baustein „QR-Code“: nach dem Schreiben des Texts Hinweise (fehlende Übersetzungen) auffrischen
   if (d.typ === "qr") $$('textarea[data-k="text"]', box).forEach(ta => ta.addEventListener("change", () => geaendert(true)));
   $$(".ab-richbox", box).forEach(rb => { const ce = $(".ab-ce", rb); bindeRich(ce, $(".ab-rich", rb), () => setze(ce, ce.dataset.k, ausRich(ce), true, false)); });

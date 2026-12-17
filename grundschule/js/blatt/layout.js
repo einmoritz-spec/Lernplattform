@@ -80,9 +80,10 @@ function anweisung(b, c, nr) {
   // QR-Code zum Vorlesen ganz rechts, die Sterne davor
   const vq = b.vq && text ? AB.vorleseQr?.(b, c) : null, vqM = AB.vorleseQrMass?.(vq), rechts = c.w - (vqM?.w || 0);
   const sternW = b.niveau ? b.niveau * d * .62 + 2 : 0;
-  const tw = rechts - xx - sternW, spr = c.doc?.s?.sprache, u = spr && text && AB.uebersetze ? AB.uebersetze(text, spr) : null;
+  const tw = rechts - xx - sternW, spr = c.doc?.s?.sprache, u = spr && text && AB.anwUebersetzung ? AB.anwUebersetzung(b, spr) : null;
   let t, hU = 0;
-  if (u && AB.blattSprache(c)?.nur) {
+  // „Nur Übersetzung“ nur, wenn alles übersetzt ist – sonst Deutsch mit dem übersetzten Teil darunter (nichts geht verloren)
+  if (u && u.voll && AB.blattSprache(c)?.nur) {
     // nur die Übersetzung: in normaler Größe und Tintenfarbe statt des deutschen Texts
     t = AB.uebersetzungSvg(u, { x0: xx, y0: d * .02, w: tw, size: c.size, farbe: FARBE.tinte, code: spr });
     t.h = Math.max(t.h, d * 1.3);
