@@ -1799,7 +1799,9 @@ function binden() {
     const zh = e.target.closest("[data-zsheft]");
     if (zh) { e.preventDefault(); e.stopPropagation(); const [hid, sei] = zh.dataset.zsheft.split("|"); zsOeffne(hid, sei, zh); return; }
     const zs = e.target.closest("[data-zs]");
-    if (zs && (!e.target.closest("a") || e.target.closest("a").dataset.zs)) { $("#suche").hidden = true; e.preventDefault(); const [hid, sei] = zs.dataset.zs.split("|"); zsZeige(hid, sei); return; }
+    if (zs && (!e.target.closest("a") || e.target.closest("a").dataset.zs)) { $("#suche").hidden = true; e.preventDefault(); const [hid, sei] = zs.dataset.zs.split("|");
+      /* Hefte mit mitgelieferter Lesefassung (Grundschulmagazin): direkt im Leser auf der Seite des Beitrags öffnen */
+      if (Z.hefte.find(x => x.id === hid)?.pdf) zsOeffne(hid, sei, zs); else zsZeige(hid, sei); return; }
     const mb = e.target.closest("[data-matblatt]");
     if (mb) { e.preventDefault(); e.stopPropagation(); matBlatt(mb.dataset.matblatt); return; }
     const cg = e.target.closest("[data-chipgruppe]");
