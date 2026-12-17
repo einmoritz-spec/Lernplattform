@@ -10445,5 +10445,28 @@
       "url": "https://www.bildung-lsa.de/files/74b52d018c4021321c03b3d0e1a7e49a/SPZ_DID_Raum_und_Form.pdf"
     },
     "web": true
+  },
+  {
+    "id": "phfzs",
+    "kurz": "PH Freiburg: Zentrische Streckung und Ähnlichkeit (Vorlesungsfolien)",
+    "titel": "Geometrie, Kapitel 4: Zentrische Streckung, Strahlensätze, Ähnlichkeitsabbildungen (Vorlesungsfolien)",
+    "autoren": "Deißler, F.",
+    "verlag": "Pädagogische Hochschule Freiburg",
+    "jahr": "2005",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://home.ph-freiburg.de/deisslerfr/geometrie/export_pdf_ss05/folien-kapitel_4_05-1s.pdf",
+    "apa": {
+      "autoren": [
+        "Deißler, F."
+      ],
+      "verlag": "Pädagogische Hochschule Freiburg",
+      "zusatz": "Vorlesungsfolien Geometrie, Sommersemester 2005, Sätze 4.4 und Definition 4.2",
+      "url": "https://home.ph-freiburg.de/deisslerfr/geometrie/export_pdf_ss05/folien-kapitel_4_05-1s.pdf"
+    },
+    "web": true
   }
 ]

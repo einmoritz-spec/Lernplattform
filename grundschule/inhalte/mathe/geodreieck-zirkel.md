@@ -38,7 +38,7 @@ Unter Zeichnen ist nicht nur das exakte Zeichnen mit Lineal, Geodreieck oder Zir
 - **Weißblatt:** zwingt zum exakten Zeichnen und sollte – wenn die Zeichnungen exakt werden sollen – erst nach dem Zeichnen auf dem Karo- oder dem Punkteraster erfolgen. Die Kinder erwerben die Sicherheit mit den Zeichengeräten besser, wenn sie auf Papieren mit Orientierungslinien zeichnen.
 
 ### Geodreieck richtig nutzen
-Mit dem Geodreieck zeichnet man gerade Linien, parallele und senkrechte Linien und misst Strecken und Winkel. Genaues Arbeiten erfordert Übung und Geduld. [[ohne Beleg]]
+
 - **Strecken messen und zeichnen:** Der Nullpunkt liegt in der Mitte der langen Seite; am Anfang der Strecke anlegen.
 - **Senkrechte und rechte Winkel:** die Mittellinie (senkrecht zur langen Seite) auf die Gerade legen.
 - **Parallelen:** mit den Hilfslinien parallel zur langen Seite zeichnen.
@@ -54,17 +54,12 @@ Das Geodreieck braucht man, um **rechte Winkel** zu messen und zu zeichnen, **Pa
 Regeln (ähnlich dem Umgang mit der Schere): Nutze immer eine Unterlage, wenn du mit dem Zirkel zeichnest; die Spitze des Zirkels zeigt immer nach unten. Beim Zeichnen: **Zirkel nur oben am Griff anfassen, leicht schräg halten, locker aus dem Handgelenk drehen – nicht mit Gewalt.** Der Durchmesser verläuft immer durch den Mittelpunkt und ist immer doppelt so lang wie der Radius. Ist der Durchmesser vorgegeben, wird zuerst der Radius berechnet (Durchmesser halbieren), denn am Zirkel wird der Radius eingestellt.
 
 ### Zirkel und Kreis
-Ein Kreis besteht aus allen Punkten, die vom **Mittelpunkt M** den gleichen Abstand haben. Dieser Abstand ist der **Radius r**. Der **Durchmesser d** ist doppelt so lang wie der Radius. So geht's: Radius einstellen, Spitze fest in den Mittelpunkt setzen, Zirkel am Griff gleichmäßig drehen. Zirkelmuster (Blumen, Rosetten) sind eine kreative Anwendung. [[ohne Beleg]]
-
-### Vierecke zeichnen
-Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck lassen sich nach Eigenschaften ordnen (parallele Seiten, gleich lange Seiten, rechte Winkel). Das Quadrat hat alle diese Eigenschaften und gehört zu allen Familien. Beim Zeichnen werden die Eigenschaften erlebbar: Rechteck mit 4 rechten Winkeln, Parallelogramm mit zwei Paaren paralleler Seiten, Raute mit 4 gleich langen Seiten. [[ohne Beleg]]
+Jeder Kreis hat einen **Mittelpunkt (M)**. Der Abstand zwischen Mittelpunkt und Kreislinie heißt **Radius (r)**. [[mrdk 276]]
 
 > Spitzer Bleistift, Lineal fest andrücken, Zirkel am Griff drehen – Genauigkeit braucht Übung.
 
 ## Typische Fehler
-- Beim Messen wird am Rand statt beim Nullpunkt angesetzt. [[ohne Beleg]]
-- Radius und Durchmesser werden verwechselt. [[ohne Beleg]]
-- Die Zirkelspitze verrutscht, der Kreis schließt nicht. [[ohne Beleg]]
+- Ist der Durchmesser vorgegeben, wird er am Zirkel eingestellt – dabei muss zuerst der Radius berechnet werden (Durchmesser halbieren). [[mrdk 277]]
 - Der Zirkel wird an den Schenkeln statt oben an der Halterung gedreht. [[pkepkze 1]]
 - Das Zeichengerät wird mit der Nichtschreibhand nicht festgehalten und verrutscht. [[pkepkze 1]]
 
@@ -88,13 +83,6 @@ Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck lassen sich 
 - **Zeichenuhr:** regelmäßige und symmetrische Figuren durch Verbinden von Punkten mit gleichen Abständen zeichnen. [[mat pkepkzuhr:1]]
 - **Legematerial auf dem Punkteraster:** Aus dicker Pappe ausgeschnittenes Legematerial (Kreise, Dreiecke, Trapeze, Rauten …) wird auf das Punkteraster gelegt, die Kinder umfahren es und erzeugen so Muster.
 
-### Weitere Ideen
-- **Zirkelkunst:** Rosetten, Blumenmuster und Mandalas mit dem Zirkel zeichnen und ausmalen. [[ohne Beleg]]
-- **Haus der Vierecke:** Vierecke nach Eigenschaften sortieren. [[ohne Beleg]]
-- **Geodreieck-Führerschein:** Stationen mit Aufgaben (Messen, Parallelen, rechte Winkel). [[ohne Beleg]]
-- **Plan zeichnen:** Klassenzimmer oder Schulhof maßstabsgetreu zeichnen. [[ohne Beleg]]
-- **Winkel suchen:** Im Raum rechte Winkel finden und prüfen. [[ohne Beleg]]
-
 ### Aus dem Matherad [[mrdk 273–279]]
 - **Stummer Impuls:** Ein Geodreieck (bzw. ein Zirkel mit Papier auf einer Unterlage) liegt im Kreis: „Weißt du, was das ist, wie es heißt und wofür man es benutzt?“ Dazu einen Wörterkoffer anlegen.
 - **Parallele oder nicht?** Im Kreis an zwei Beispielen kontrollieren, ob es Parallelen bzw. rechte Winkel sind (ein Beispiel ja, eines nein) – dabei auf richtiges Anlegen achten.
@@ -102,15 +90,8 @@ Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck lassen sich 
 - **Kreismuster:** Erst frei Kreise verschiedener Größe zeichnen; Zwischenreflexion: „Was musst du verändern, wenn du den Kreis vergrößern bzw. verkleinern möchtest?“ Bei Mustern zuerst die Mittelpunkte finden, dann Radius messen und weiterzeichnen. Eigene Muster in einer Ausstellung zeigen, Zeichenanleitungen schreiben oder eine Musterkartei anlegen.
 - **Spurensuche:** Wo findest du Senkrechte, Parallelen oder Kreise? Warum sind es Senkrechte, Parallelen oder Kreise?
 
-## Spiele und Methoden
-- **Zeichenrätsel:** Ein Kind beschreibt eine Figur, das andere zeichnet. [[ohne Beleg]]
-- **Schätzen und Messen:** Länge schätzen, dann messen – wer liegt am nächsten? [[ohne Beleg]]
-- **Linienrennen:** Mit Geodreieck Linien in Spuren zeichnen, ohne den Rand zu berühren. [[ohne Beleg]]
-
 ## Differenzierung
 - **Hilfsmittel stufen:** erst aus freier Hand und auf Gitterpapier, mit Schablonen und Lineal, dann mit Geodreieck und Zirkel. [[pkcwze 1]]
-- **Hilfen:** Geodreieck mit farbigen Markierungen, Linienvorlagen; Geodreieck und Zirkel für Linkshänder bereithalten. [[ohne Beleg]]
-- **Fordern:** Winkel messen und zeichnen, Figuren nach Beschreibung konstruieren. [[ohne Beleg]]
 
 ## Wortschatz
 - parallel: Linien mit überall gleichem Abstand

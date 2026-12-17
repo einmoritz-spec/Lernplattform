@@ -24,6 +24,9 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | mathe | programmieren.md | 19 | 1 | 4 | 14 |
 | mathe | muster-folgen.md | 19 | 0 | 5 | 14 |
 | mathe | umfang-flaeche.md | 18 | 0 | 7 | 11 |
+| mathe | vergroessern-parkette.md | 17 | 0 | 1 | 16 |
+| mathe | gewichte.md | 16 | 0 | 5 | 11 |
+| mathe | geodreieck-zirkel.md | 16 | 0 | 2 | 14 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -39,6 +42,7 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | flpmlsa | Fachlehrplan Mathematik Sachsen-Anhalt (2026) als Beleg im Text | programmieren |
 | brgg | Breidenstein, Fritzlar & Tyagunova (2025): Streichhölzer, Umfang und Inhalt von Flächen (peDOCS) | umfang-flaeche |
 | lisarf | LISA Sachsen-Anhalt (2026): Impulse für die Unterrichtsentwicklung – Raum und Form | umfang-flaeche |
+| phfzs | Deißler (2005), PH Freiburg: Vorlesungsfolien Geometrie Kap. 4 (Ähnlichkeit, k²) | vergroessern-parkette |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -154,3 +158,60 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - **Schätzduell:** Fläche eines Kartons schätzen, dann auslegen.
 - **Hilfen:** Karopapier, Auslegematerial, Einheitswürfel.
 - **Fordern:** zusammengesetzte Figuren, Aufgaben mit fehlender Seite, Optimierungsfragen (Welches Rechteck hat bei gegebenem Umfang die größte Fläche?).
+
+### mathe/vergroessern-parkette.md
+
+- Wird eine Figur **maßstäblich vergrößert**, werden alle Strecken mit demselben Faktor multipliziert: Bei **2 : 1** werden alle Seiten doppelt so lang, bei **1 : 2** wird verkleinert. Die Form bleibt gleich, die Winkel bleiben erhalten, nur die Größe ändert sich (**Ähnlichkeit**). Auf Kästchenpapier gelingt das gut: Aus 1 Kästchen werden 2. Der **Maßstab** gibt den Faktor an – bei Landkarten und Plänen ist das alltäglich (1 : 100: 1 cm auf dem Plan sind 100 cm in Wirklichkeit). Bei einer Vergrößerung mit 2 : 1 wird die Fläche viermal so groß.
+- Sachinfo „Welche Figuren pflastern lückenlos?“ (gestrichen, Definition und Escher stehen schon belegt unter „Parkettieren“): Ein **Parkett** bedeckt eine Fläche lückenlos und ohne Überlappung mit Figuren. Mit Quadraten, Rechtecken, gleichseitigen Dreiecken und regelmäßigen Sechsecken geht das, ebenso mit jedem beliebigen Dreieck und jedem Viereck; mit regelmäßigen Fünfecken nicht. Die Winkel, die an einem Punkt zusammenstoßen, müssen zusammen 360° ergeben. M. C. Escher hat Parkette mit Tieren gestaltet; Kinder können eigene Parkettfiguren erfinden, indem sie an einer Seite eines Quadrats etwas wegschneiden und es an der gegenüberliegenden Seite wieder ansetzen.
+- Nur eine Seite wird verdoppelt, die Form verzerrt sich.
+- Beim Vergrößern werden Abstände nicht mitvergrößert.
+- Parkettfiguren werden mit Lücken oder überlappend gelegt.
+- Beim Fortsetzen eines Bandornaments wird die Grundeinheit nicht erkannt.
+- **Parkettwerkstatt:** Mit Moosgummi-Formen Parkette legen und aufkleben.
+- **Escher-Parkette:** Eine Seite eines Quadrats verändern und das Stück gegenüber ansetzen.
+- **Vergrößern mit Gitter:** Ein Bild auf ein größeres Gitter übertragen.
+- **Maßstab erleben:** Zimmer im Maßstab 1 : 20 zeichnen oder Modelle bauen.
+- **Karten lesen:** Maßstab von Karten untersuchen und Entfernungen bestimmen.
+- **Parkett-Puzzle:** Formen so legen, dass keine Lücken entstehen.
+- **Zeichen-Staffel:** Eine Gruppe beginnt ein Muster, die nächste setzt es fort.
+- **Vergrößerungs-Rätsel:** Original und vergrößertes Bild zuordnen.
+- **Hilfen:** Schablonen, Gitterpapier, Vorlagen zum Nachfahren.
+- **Fordern:** Maßstabsrechnen, Parkette mit mehreren Formen, Bandornamente nach ihren Symmetrien ordnen.
+- **Fächerverbindung Kunst:** Escher, Ornamente, Mosaike.
+
+### mathe/gewichte.md
+
+- Sachinfo (doppelt zu „Repräsentanten selbst auswiegen“): Wie bei den Längen geht der Weg vom **direkten Vergleich** (in den Händen abwägen) über die **Balkenwaage** zum Wiegen mit **Standardeinheiten**.
+- Sachinfo „Masse und Gewicht“ (doppelt zum belegten Folgeabsatz und zu „Die Besonderheit des Gewichts“): Im Alltag sagen wir „Gewicht“, fachlich meint man die **Masse** (in g, kg, t). Das Gewicht ist die Kraft, mit der ein Körper zur Erde gezogen wird. Für die Grundschule genügt: Wir **wiegen** und sprechen vom Gewicht, die Einheiten sind g, kg und t.
+- Einheiten (zusammengefasst und belegt): - 1 kg = 1 000 g (½ kg = 500 g, ¼ kg = 250 g) / - 1 t = 1 000 kg
+- Sachinfo „Wiegen“ (ersetzt; gestrichen: Briefwaage, „Waage auf null stellen, Last gleichmäßig legen“): Waagen: **Balkenwaage** (Gleichgewicht), Küchenwaage, Personenwaage, Briefwaage, Federwaage. Kinder lernen, die passende Waage auszuwählen und zu benutzen: Waage auf null stellen, Last gleichmäßig legen, Skala ablesen. Auch das **Vergleichen** ohne Zahlen (Balkenwaage im Gleichgewicht) ist wichtig.
+- Sachinfo (doppelt zu „Gewicht fühlen“): Schwer bedeutet nicht groß: Ein Wattebausch ist groß und leicht, ein Stein klein und schwer.
+- Größe wird mit Gewicht gleichgesetzt.
+- Skalen werden falsch abgelesen (Zwischenstriche).
+- Beim Umrechnen fehlen Nullen (2 kg 50 g wird als 250 g geschrieben statt 2 050 g).
+- **Wiegestationen:** Schulsachen schätzen, wiegen und nach Gewicht ordnen.
+- **1-kg-Tüten packen:** Mit Sand, Reis oder Kastanien genau 1 kg abfüllen.
+- **Rezepte wiegen:** Backen und Kochen mit Mengenangaben in g und kg.
+- **Briefwaage:** Briefe wiegen, Portotabelle lesen.
+- **Gewicht raten:** Gegenstand mit geschlossenen Augen heben und schätzen.
+- **Leicht oder schwer?** Gegenstände nach Gewicht sortieren.
+- **Mit der Waage im Gleichgewicht:** Gewichte kombinieren, bis die Waage ausgeglichen ist.
+
+### mathe/geodreieck-zirkel.md
+
+- Sachinfo „Geodreieck richtig nutzen“ (doppelt zu „Parallelen und rechte Winkel zeichnen“): Mit dem Geodreieck zeichnet man gerade Linien, parallele und senkrechte Linien und misst Strecken und Winkel. Genaues Arbeiten erfordert Übung und Geduld.
+- Sachinfo „Zirkel und Kreis“ (ersetzt; Durchmesser und Zirkelhaltung stehen belegt unter „Umgang mit dem Zirkel“): Ein Kreis besteht aus allen Punkten, die vom **Mittelpunkt M** den gleichen Abstand haben. Dieser Abstand ist der **Radius r**. Der **Durchmesser d** ist doppelt so lang wie der Radius. So geht's: Radius einstellen, Spitze fest in den Mittelpunkt setzen, Zirkel am Griff gleichmäßig drehen. Zirkelmuster (Blumen, Rosetten) sind eine kreative Anwendung.
+- Sachinfo „Vierecke zeichnen“ (gehört zu Ebene Figuren, dort belegt): Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck lassen sich nach Eigenschaften ordnen (parallele Seiten, gleich lange Seiten, rechte Winkel). Das Quadrat hat alle diese Eigenschaften und gehört zu allen Familien. Beim Zeichnen werden die Eigenschaften erlebbar: Rechteck mit 4 rechten Winkeln, Parallelogramm mit zwei Paaren paralleler Seiten, Raute mit 4 gleich langen Seiten.
+- Radius und Durchmesser werden verwechselt.
+- Beim Messen wird am Rand statt beim Nullpunkt angesetzt.
+- Die Zirkelspitze verrutscht, der Kreis schließt nicht.
+- **Zirkelkunst:** Rosetten, Blumenmuster und Mandalas mit dem Zirkel zeichnen und ausmalen.
+- **Haus der Vierecke:** Vierecke nach Eigenschaften sortieren.
+- **Geodreieck-Führerschein:** Stationen mit Aufgaben (Messen, Parallelen, rechte Winkel).
+- **Plan zeichnen:** Klassenzimmer oder Schulhof maßstabsgetreu zeichnen.
+- **Winkel suchen:** Im Raum rechte Winkel finden und prüfen.
+- **Zeichenrätsel:** Ein Kind beschreibt eine Figur, das andere zeichnet.
+- **Schätzen und Messen:** Länge schätzen, dann messen – wer liegt am nächsten?
+- **Linienrennen:** Mit Geodreieck Linien in Spuren zeichnen, ohne den Rand zu berühren.
+- **Hilfen:** Geodreieck mit farbigen Markierungen, Linienvorlagen; Geodreieck und Zirkel für Linkshänder bereithalten.
+- **Fordern:** Winkel messen und zeichnen, Figuren nach Beschreibung konstruieren.

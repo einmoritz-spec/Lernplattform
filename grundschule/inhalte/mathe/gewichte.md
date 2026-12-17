@@ -10,7 +10,6 @@ werkzeug: rechnen:gewicht
 schlagworte: Gewicht, Masse, wiegen, Waage, Gramm, Kilogramm, Tonne, Balkenwaage, Küchenwaage, schätzen
 ---
 ## Sachinfo
-Wie bei den Längen geht der Weg vom **direkten Vergleich** (in den Händen abwägen) über die **Balkenwaage** zum Wiegen mit **Standardeinheiten**. [[ohne Beleg]]
 
 ### Die Besonderheit des Gewichts
 Ab der dritten Klasse wird der Größenbereich Gewicht (in der Physik als „Masse“ bekannt) systematischer betrachtet. Die Besonderheit dieses Größenbereiches ist, dass nicht alleine über das Volumen auf die Masse eines Gegenstandes geschlossen werden kann. Somit gewinnen hier haptische Erfahrungen für die Kinder an Bedeutung. Wichtige Stützpunktvorstellungen sind beispielsweise das eigene Körpergewicht, das jedoch keine direkt wahrnehmbare Größe darstellt, das Gewicht des Schulranzens sowie das Gewicht alltäglicher Gegenstände, die in der Regel in gleichen Größen abgepackt bzw. angeboten werden (Paket Mehl). [[pkepkgv 1]]
@@ -28,7 +27,6 @@ Das Kind ist in der Lage, …
 - die Maßzahl in Verbindung mit der verwendeten Maßeinheit zu nennen und zu verstehen. [[pkdwmessen 1]]
 
 ### Masse und Gewicht
-Im Alltag sagen wir „Gewicht“, fachlich meint man die **Masse** (in g, kg, t). Das Gewicht ist die Kraft, mit der ein Körper zur Erde gezogen wird. Für die Grundschule genügt: Wir **wiegen** und sprechen vom Gewicht, die Einheiten sind g, kg und t. [[ohne Beleg]]
 
 Die **Masse** eines Körpers ist überall gleich, auf der Erde wie im Weltall; die **Gewichtskraft** hängt davon ab, wie stark die Schwerkraft wirkt – auf dem Mond beträgt sie nur etwa ein Sechstel. Die Bildungsstandards von 2004 sprachen durchgehend von „Gewicht“, die von 2022 sprechen von „Masse“. Grundschule Mathematik empfiehlt für die Grundschule trotzdem „Gewicht“, weil es der Sprache des Alltags entspricht (Körpergewicht, Nettogewicht, Gewichtsstücke); die Unterscheidung von Masse und Gewichtskraft ist Aufgabe des Physikunterrichts der Sekundarstufe. [[gm-85 4–5]]
 
@@ -41,8 +39,7 @@ Weil wir die Welt vor allem mit den Augen erfassen, schließen Kinder (und Erwac
 Kinder verstehen zuerst, dass die **Substanz** gleich bleibt, wenn man etwas verformt, dann, dass das **Gewicht** gleich bleibt, und erst danach das **Volumen** (Piaget und Inhelder). Eine Hamburger Studie fand dieselbe Reihenfolge, aber im Schnitt etwa zwei Jahre früher und mit großen Unterschieden zwischen den Kindern – vom Alter allein lässt sich nicht auf ein einzelnes Kind schließen. Gewichtserhaltende und -verändernde Vorgänge sollten deshalb früh und immer wieder untersucht werden (Knete verformen und zerteilen, Taschentuch falten, Brotdose befüllen, Mais und Popcorn). [[gm-85 8–10]]
 
 ### Einheiten und Stützpunkte
-- 1 kg = 1 000 g (½ kg = 500 g, ¼ kg = 250 g) [[ohne Beleg]]
-- 1 t = 1 000 kg [[ohne Beleg]]
+- Benachbarte Einheiten unterscheiden sich durchgängig um das Tausendfache: 1 kg = 1 000 g (½ kg = 500 g, ¼ kg = 250 g), 1 t = 1 000 kg. [[gm-85 4–5]]
 
 ### Repräsentanten selbst auswiegen [[pkepkgew 1]]
 Um Größenvorstellungen zu entwickeln, sind Handlungserfahrungen von besonderer Bedeutung. Schülerinnen und Schüler sollten immer wieder dazu angeregt werden, Gewichte von Gegenständen miteinander zu vergleichen und auszuwiegen. Nur so können Stützpunktvorstellungen ausgebaut und zum sinnvollen Schätzen herangezogen werden.
@@ -55,19 +52,16 @@ Das Auswiegen von Gegenständen ist ein Massenvergleich mit standardisierten Gew
 Im Sachkontext „Dinosaurier“ vergleichen Kinder das Gewicht des Stegosaurus mit Tieren, deren Gewicht sie sich vorstellen können; die Tipp-Karte nennt: Ein Schäferhund 25 kg, eine Katze 5 kg, ein Schwein 350 kg, eine Kuh 600 kg, ein Nashorn 3500 kg, ein Elefant 6000 kg, ein Flusspferd 3000 kg. [[mat pkdstego:1]] Beim Aufgreifen der Thematik unter mathematischen Aspekten kann die Information über die Sache durch die Auseinandersetzung mit Zahlen und Größen anschaulicher und verständlicher werden. Die Kinder geben Größen von vertrauten Objekten an und nutzen diese als Bezugsgrößen beim Schätzen.
 
 ### Wiegen
-Waagen: **Balkenwaage** (Gleichgewicht), Küchenwaage, Personenwaage, Briefwaage, Federwaage. Kinder lernen, die passende Waage auszuwählen und zu benutzen: Waage auf null stellen, Last gleichmäßig legen, Skala ablesen. Auch das **Vergleichen** ohne Zahlen (Balkenwaage im Gleichgewicht) ist wichtig. [[ohne Beleg]]
+Waagen: **Tafel- oder Balkenwaage** (Gleichgewicht), Federwaage, Küchenwaage, Personenwaage. Nach konkretem Erproben schätzen Kinder ein, wann sich welche Waage eignet; die Funktionsweisen der Waagen sind sehr unterschiedlich komplex. [[gm-85 24–27]]
 
 ### Schwer und leicht – die Wörter dazu [[pkddomgew 1–2]]
 Das Domino „Gewichte“ aus der PIKAS-Sprachförderung übt die Einheiten 1 g, 100 g, 250 g, 500 g, 1 kg und 1 t sowie die Vergleichswörter **„… ist leichter als …“**, **„… ist genauso schwer wie …“** und **„… ist schwerer als …“** an Bildern (1 kg – Packung Mehl, 100 g – Tafel Schokolade, 250 g – Butter, 1 g – Büroklammer, 1 t – Auto, 500 g – Packung Spaghetti; die Vergleichswörter an Balkenwaagen). [[mat pkddomgew:1]]
 
-Schwer bedeutet nicht groß: Ein Wattebausch ist groß und leicht, ein Stein klein und schwer. [[ohne Beleg]]
-
 > Groß heißt nicht schwer: Ein Luftballon ist größer, aber leichter als eine Kartoffel.
 
 ## Typische Fehler
-- Größe wird mit Gewicht gleichgesetzt. [[ohne Beleg]]
-- Skalen werden falsch abgelesen (Zwischenstriche). [[ohne Beleg]]
-- Beim Umrechnen fehlen Nullen (2 kg 50 g wird als 250 g geschrieben statt 2 050 g). [[ohne Beleg]]
+- Vom sichtbaren Volumen wird auf das Gewicht geschlossen (groß = schwer). [[gm-85 5–6]]
+- Auf der Skala ist unklar, wo das Gewicht abzulesen ist („Hier sind überall Zahlen.“). [[gm-85 24–27]]
 - Aus dem Volumen wird auf das Gewicht geschlossen – das geht beim Gewicht nicht alleine. [[pkepkgv 1]]
 - **„Man reibt das Gewicht weg“:** Ein Kind meint, ein aufgefaltetes Taschentuch bleibe gleich schwer, geriebener Käse werde aber leichter, „weil man das Gewicht sozusagen wegreibt“. In einem Test mit fast 300 Dritt- und Viertklässler:innen lösten über 80 % die Aufgaben richtig, bei denen sich das Gewicht deutlich ändert (Eimer befüllen, Torte anschneiden), aber nur etwa die Hälfte die, bei denen es gleich bleibt (Knetkugel zerdrücken, Taschentuch falten). [[gm-85 9]]
 
@@ -95,17 +89,10 @@ Schwer bedeutet nicht groß: Ein Wattebausch ist groß und leicht, ein Stein kle
 - **Schwergewichte:** Sehr schwere Gewichte üben auf Kinder eine große Faszination aus; für solche Aufgaben sollten Stützpunktvorstellungen zur Einheit Tonne vorhanden sein. [[pkepkschw 1]]
 
 ### Weitere Ideen
-- **Wiegestationen:** Schulsachen schätzen, wiegen und nach Gewicht ordnen. [[ohne Beleg]]
-- **1-kg-Tüten packen:** Mit Sand, Reis oder Kastanien genau 1 kg abfüllen. [[ohne Beleg]]
-- **Rezepte wiegen:** Backen und Kochen mit Mengenangaben in g und kg. [[ohne Beleg]]
 - **Schulranzen wiegen:** Wie schwer ist der Ranzen? Welche Waage passt? [[pkepkmk 1]]
-- **Briefwaage:** Briefe wiegen, Portotabelle lesen. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Domino „Gewichte“:** Passende Karten aneinanderlegen, bis die Ziel-Karte erreicht wird. [[pkddomgew 1]]
-- **Gewicht raten:** Gegenstand mit geschlossenen Augen heben und schätzen. [[ohne Beleg]]
-- **Leicht oder schwer?** Gegenstände nach Gewicht sortieren. [[ohne Beleg]]
-- **Mit der Waage im Gleichgewicht:** Gewichte kombinieren, bis die Waage ausgeglichen ist. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Waagen mit großer Skala, Gewichtsstücke (10 g, 100 g, 1 kg), Umrechnungstabellen, Tipp-Karte mit Vergleichsgewichten.
