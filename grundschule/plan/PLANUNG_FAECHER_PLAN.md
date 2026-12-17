@@ -117,3 +117,33 @@ Mockups 2 sind bei den Bausteinen noch nicht richtig. Befund (hsk-teilzielformul
 - Erfundenes aus den Mockups raus: Platzhalter „z. B. sie die Wörter im Text markieren“, Hinweistext „besser z. B. markieren oder herausschreiben“, Kinderziel-Beispiele, Chip „SeKo“ (kommt in keiner Unterlage einzeln vor; belegt sind SaKo, MeKo, SeSoKo, SoKo). Platzhalter nur wörtlich aus den Seminar-Beispielen des jeweiligen Fachs.
 - Je Fach belegt: Mathe (Handout + Fachseminar), Deutsch (Handout + Startseminar), HSK (Folien, Beispiele, Leinefelde). **Nicht belegt: Schulgarten, Werken** – dort nur allgemeine Vorgaben + Lehrplan-Operatoren. Thillm-Heft Nr. 113 (vollständige Operatorenliste, in Ma- und De-Seminar genannt) fehlt im Repo.
 - Noch nicht als Mockup gezeigt: Teilziel-Dialog Deutsch (mit Lernbereich) und Mathe, Lernziel-Box HSK, Schulgarten, Werken.
+
+## Bausteine je Fach – Vorschlag zur Freigabe (17. Dez. 2026, er wählte „je Fach vorsortiert“)
+
+Wortlaut = Original (Seitenbild). Die Fach-Zuordnung ist meine Sortierung, nicht aus dem Handout. „Alle Fächer“ erscheint überall, der Rest zusätzlich im genannten Fach; „alle anzeigen“ klappt immer die ganze Liste auf.
+
+**Bedingung** (Nordthüringen S. 3, 11 Einträge)
+- Alle Fächer: in Einzelarbeit · in Partnerarbeit · in Gruppenarbeit · selbstständig · überwiegend selbstständig · mit Lernhilfen · ohne Lernhilfen · mit Hilfe von Stichpunkten · aus dem Gedächtnis
+- Deutsch, HSK: mit Hilfe von Nachschlagwerken
+- HSK, Schulgarten: anhand der bereitgestellten Experimentiermittel
+
+**Qualität** (S. 3, 19 Einträge)
+- Alle Fächer: sicher · zunehmend sicher · inhaltlich richtig · korrekt · mit eigenen Worten · sauber / übersichtlich · gut lesbar · übersichtlich geordnet · sachlogisch geordnet
+- Deutsch: wortwörtlich · alphabetisch geordnet · gut betont · laut und deutlich unter Beachtung der Satzzeichen · im angemessenen Tempo · in unterschiedlicher Stimmlage
+- Mathe: geordnet der Größe nach
+- Deutsch, HSK (stehen im Original unter Qualität, sind inhaltlich eher Inhalt – offen): Gemeinsamkeiten und Unterschiede · pro und contra · Vor- und Nachteile
+
+**Verhalten / Operatoren** (S. 3–4, 53 Anstriche; zusammengeführt: „durch Linien miteinander verbinden“, „nach Anweisung ausführen“, „einordnen (in einen Zusammenhang)“; „frei Hand“ und „mit Lineal / Dreieck“ als Zusätze zu „skizzieren“)
+- Alle Fächer: beschreiben · erläutern · begründen · benennen · zuordnen · ordnen · sortieren nach ... · einordnen (in einen Zusammenhang) · miteinander vergleichen · gegenüber stellen · beurteilen · bewerten · argumentieren · formulieren · aufschreiben · notieren · mündlich wiedergeben · schriftlich wiedergeben · frei wiedergeben · kontrollieren · korrigieren · auf ... überprüfen · markieren · unterstreichen · ankreuzen · durch Linien miteinander verbinden · in ...Tabelle übertragen · auflisten / Liste erstellen · sammeln · Fragen stellen · nach Anweisung ausführen · zuhören
+- Mathe: lösen · berechnen · ausrechnen · abmessen · zeichnerisch darstellen · skizzieren (frei Hand / mit Lineal / Dreieck)
+- Deutsch: abschreiben · nachschreiben · nachspüren · mitschreiben · herausschreiben · Zeichen setzen · aufsagen · vorlesen · vortragen · heraushören
+- HSK: experimentieren · protokollieren · interviewen / befragen · zeichnerisch darstellen · skizzieren · abmessen · herausschreiben
+- Schulgarten: experimentieren · protokollieren · abmessen (+ Lehrplan-Operatoren wie bisher)
+- Werken: abmessen · zeichnerisch darstellen · skizzieren (frei Hand / mit Lineal / Dreieck) (+ Lehrplan wie bisher)
+- Warnung in Teilzielen (S. 4): erkennen, verstehen, schulen, erfassen, glauben, verinnerlichen, Vorstellungen entwickeln
+
+**Erfurter Operatoren** (operatoren-zielformulierung, 16; Begriffsbestimmung wörtlich als Hover)
+- Alle Fächer: zuordnen · zuhören · benennen (nennen) · beschreiben · vergleichen · zusammenarbeiten · einhalten · entnehmen · einsetzen · agieren
+- Nur Deutsch (sprachbezogene Begriffsbestimmung): vortragen · imitieren · mit- und nachsprechen · anwenden · reproduzieren · einbeziehen…wiedergeben
+
+Offen: „nachspüren“ wörtlich lassen oder als „nachspuren“ (vermutlich Tippfehler im Handout)? Die drei Einträge „Gemeinsamkeiten und Unterschiede / pro und contra / Vor- und Nachteile“ bei Qualität lassen (wie Original) oder weglassen?
