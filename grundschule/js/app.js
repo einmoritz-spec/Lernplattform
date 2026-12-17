@@ -904,7 +904,7 @@ function literaturHtml() {
     : `<div class="lit"><div><b>${esc(b.titel)}</b><small>${b.autoren ? esc(b.autoren) + " · " : ""}${esc(b.verlag)} ${esc(b.jahr)}${b.isbn ? " · ISBN " + esc(b.isbn) : ""}</small></div>
     <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`;
   const REIHEN_LIT = { bmleh: "Broschüren des Bundeslandwirtschaftsministeriums", bzfe: "Bundeszentrum für Ernährung (BZfE)", pikas: "PIKAS (DZLM) – Handreichungen, Sachinfos und Unterrichtsseiten", dzlm: "DZLM – Mahiko und primakom" };
-  return `<h3 id="literatur">Literatur</h3>` + l.filter(b => !REIHEN_LIT[b.reihe]).map(zeile).join("")
+  return `<h3 id="literatur">Literatur</h3>` + l.filter(b => !REIHEN_LIT[b.reihe] && b.reihe !== "ref").map(zeile).join("")
     + Object.entries(REIHEN_LIT).map(([r, n]) => { const g = l.filter(b => b.reihe === r); return g.length ? `<h4 class="lit-reihe">${n}</h4>` + g.map(zeile).join("") : ""; }).join("");
 }
 function literaturBinden() {
@@ -1615,6 +1615,7 @@ async function routeZeigen(p) {
   else if (p[0] === "arbeitsblatt") await zeigeBlatt(p.slice(1));
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
+  else if (p[0] === "referendariat") { kopf(""); await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]); await window.Referendariat.zeige(haupt(), unterleiste, p[1]); }
   else if (p[0] === "gestalten") await zeigeGestalten(p[1], p[2], p[3]);
   else if (p[0] === "klasse") await zeigeKlasse(p[1]);
   else if (p[0] === "vorlesen") zeigeVorlesen();
@@ -1666,6 +1667,7 @@ function binden() {
   $("#kBlatt").onclick = () => location.hash = "#/arbeitsblatt";
   $("#kGalerie").onclick = () => location.hash = "#/galerie";
   $("#kZeitschriften").onclick = () => location.hash = "#/zeitschriften";
+  $("#kReferendariat").onclick = () => location.hash = "#/referendariat";
   const menue = $("#gsMenue"), menueKnopf = $("#kMenue");
   const menueZu = () => { menue.hidden = true; menueKnopf.setAttribute("aria-expanded", "false"); };
   menueKnopf.onclick = e => { e.stopPropagation(); menue.hidden = !menue.hidden; menueKnopf.setAttribute("aria-expanded", String(!menue.hidden)); };

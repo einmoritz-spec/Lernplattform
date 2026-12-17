@@ -1,0 +1,25 @@
+/* Referendariat (js/referendariat.js) */
+.rf-seite{max-width:1500px}
+.rf-kat{margin-bottom:34px}
+.rf-kat .bereich-titel .n{color:var(--hell);font-weight:700;font-size:14px}
+.rf-hinweis{margin:-6px 0 12px;font-size:13.5px;color:var(--grau);line-height:1.5}
+.rf-hinweis a{display:inline-flex;align-items:center;gap:4px;color:var(--akzent,#3a6ea5);font-weight:700;text-decoration:none;margin-left:4px}
+.rf-hinweis svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rf-liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:8px}
+.rf-zeile{display:flex;align-items:stretch;background:var(--karte);border-radius:12px;box-shadow:var(--schatten);min-width:0;transition:transform .12s}
+.rf-zeile:hover{transform:translateY(-1px)}
+.rf-z{flex:1;min-width:0;display:flex;align-items:center;gap:12px;padding:11px 14px;text-decoration:none;color:var(--tinte)}
+.rf-i{flex:none;width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:var(--flaeche);color:var(--grau)}
+.rf-i svg,.rf-k svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rf-t{min-width:0;display:flex;flex-direction:column;gap:1px}
+.rf-t b{font-size:14.5px;font-weight:700;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rf-t small{font-size:12.5px;color:var(--hell);font-weight:600}
+.rf-k{flex:none;width:44px;display:grid;place-items:center;color:var(--hell);border-left:1px solid var(--linie);text-decoration:none;border-radius:0 12px 12px 0}
+.rf-k:hover{color:var(--tinte);background:var(--flaeche)}
+@media (min-width:1800px){.rf-seite{max-width:2000px}.rf-liste{grid-template-columns:repeat(auto-fill,minmax(440px,1fr))}}
+@media (max-width:700px){.rf-liste{grid-template-columns:1fr}.rf-z{padding:10px 12px}.rf-k{width:42px}}
+.rf-gruppe{grid-column:1/-1;align-items:flex-start;gap:12px;padding:12px 14px}
+.rf-gruppe .rf-t{flex:1}
+.rf-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rf-chips a{font-size:13px;font-weight:700;color:var(--tinte);text-decoration:none;background:var(--flaeche);border-radius:8px;padding:5px 10px}
+.rf-chips a:hover{background:color-mix(in srgb,var(--akzent,#3a6ea5) 14%,var(--flaeche))}
