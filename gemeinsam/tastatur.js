@@ -69,10 +69,11 @@ window.Bildschirmtastatur = (() => {
     else liste.forEach(laut);
   }
   const sichtbarEl = x => x.getClientRects().length > 0 && getComputedStyle(x).visibility !== "hidden";
-  const gruppe = f => f.closest("[data-tastatur-gruppe], .card, .dialog, form") || document.body;
+  const gruppe = f => f.closest("[data-tastatur-gruppe], .card, .dialog, .popover, [role=dialog], form") || f.closest("main");
   function felderVon(f){
-    if(f.type === "search") return [f];
-    return [...gruppe(f).querySelectorAll("input, textarea")].filter(x => x === f || (x.type !== "search" && istFeld(x) && sichtbarEl(x)));
+    const g = f.type === "search" ? null : gruppe(f);
+    if(!g) return [f];
+    return [...g.querySelectorAll("input, textarea")].filter(x => x === f || (x.type !== "search" && istFeld(x) && sichtbarEl(x)));
   }
   function feldArt(f){
     const a = f.closest("[data-tastatur]")?.dataset.tastatur;
@@ -110,17 +111,18 @@ window.Bildschirmtastatur = (() => {
     tasten = root.querySelector(".lpt-tasten"); leiste = root.querySelector(".lpt-leiste");
     vorschauEl = root.querySelector(".lpt-vorschau"); variantenEl = root.querySelector(".lpt-varianten");
     document.body.appendChild(root);
-    root.addEventListener("pointerdown", runter);
-    root.addEventListener("pointermove", bewegen);
-    root.addEventListener("pointerup", hoch);
-    root.addEventListener("pointercancel", e => ende(e.pointerId));
+    // Berührungen gehören nur der Tastatur: nichts davon erreicht die Seite (z. B. „lange drücken = Übersetzung“)
+    const fuerSich = e => e.stopPropagation();
+    root.addEventListener("pointerdown", e => { fuerSich(e); runter(e); });
+    root.addEventListener("pointermove", e => { fuerSich(e); bewegen(e); });
+    root.addEventListener("pointerup", e => { fuerSich(e); hoch(e); });
+    root.addEventListener("pointercancel", e => { fuerSich(e); ende(e.pointerId); });
     root.addEventListener("lostpointercapture", e => { if(zeiger.has(e.pointerId)) ende(e.pointerId); });
-    const halt = e => { if(e.cancelable) e.preventDefault(); };
-    root.addEventListener("touchstart", halt, { passive: false });
-    root.addEventListener("touchend", halt, { passive: false });
-    root.addEventListener("mousedown", halt);
-    root.addEventListener("contextmenu", halt);
+    const halt = e => { fuerSich(e); if(e.cancelable) e.preventDefault(); };
+    for(const t of ["touchstart", "touchmove", "touchend", "touchcancel"]) root.addEventListener(t, halt, { passive: false });
+    for(const t of ["mousedown", "mouseup", "contextmenu", "dblclick", "selectstart"]) root.addEventListener(t, halt);
     root.addEventListener("click", e => {   // Bildschirmleser ohne Zeigerereignisse
+      fuerSich(e);
       if(jetzt() - letzterZeiger < 700) return;
       const el = e.target.closest("[data-k],[data-f]"); if(!el) return;
       const z = { el, k: el.dataset.k, f: el.dataset.f, x0: 0, y0: 0, x: 0, y: 0 };
@@ -166,26 +168,36 @@ window.Bildschirmtastatur = (() => {
     }
     return "";
   }
+  // Jede Ebene (Buchstaben je Sprache, Zahlen, Zeichen, Ziffern) wird einmal gebaut und danach nur umgeschaltet
+  const ebenen = new Map();
+  let aktiv_ = null;
   function zeichnen(){
     const key = ebene + "|" + sprache + "|" + sprachTaste;
     if(key !== layoutKey){
       layoutKey = key;
-      let reihen;
-      if(ebene === "buchstaben") reihen = [...(B.buchstaben[sprache] || B.buchstaben.en), sprachTaste || sprache !== (opt.sprache || "en") ? B.untenSprache : B.unten];
-      else reihen = B[ebene];
-      tasten.innerHTML = reihen.map(r => `<div class="lpt-reihe">${tokens(r).map(tasteHtml).join("")}</div>`).join("");
+      let c = ebenen.get(key);
+      if(!c){
+        const reihen = ebene === "buchstaben"
+          ? [...(B.buchstaben[sprache] || B.buchstaben.en), sprachTaste || sprache !== (opt.sprache || "en") ? B.untenSprache : B.unten]
+          : B[ebene];
+        c = document.createElement("div"); c.className = "lpt-ebene";
+        c.innerHTML = reihen.map(r => `<div class="lpt-reihe">${tokens(r).map(tasteHtml).join("")}</div>`).join("");
+        tasten.appendChild(c); ebenen.set(key, c);
+      }
+      for(const x of ebenen.values()){ const an = x === c; x.hidden = !an; x.classList.toggle("lpt-an", an); }
+      aktiv_ = c;
       root.dataset.ebene = ebene; root.dataset.sprache = sprache;
     }
     zeigeShift(); zeigeEnter();
   }
   function zeigeShift(){
-    const s = tasten.querySelector('[data-f="shift"]');
+    const s = aktiv_?.querySelector('[data-f="shift"]');
     if(s) s.dataset.zustand = shift;
     root.classList.toggle("lpt-gross", shift !== "aus" && ebene === "buchstaben");
   }
   let enterJetzt = "";
   function zeigeEnter(){
-    const e = tasten.querySelector('[data-f="enter"]'); if(!e || !feld) return;
+    const e = aktiv_?.querySelector('[data-f="enter"]'); if(!e || !feld) return;
     const a = enterArt(feld);
     if(e.dataset.art !== a || e.innerHTML === ""){ e.dataset.art = a; e.innerHTML = IC[a]; }
     enterJetzt = a;

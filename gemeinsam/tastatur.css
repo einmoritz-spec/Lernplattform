@@ -17,6 +17,7 @@
 .lpt-reihe{display:flex;gap:var(--lpt-gap)}
 .lpt-reihe+.lpt-reihe{margin-top:var(--lpt-gap)}
 .lpt-halb{flex:.5 1 0;min-width:0}
+.lpt-ebene[hidden]{display:none}
 
 /* Tasten */
 .lpt-t{flex:1 1 0;min-width:0;height:var(--lpt-kh);display:flex;align-items:center;justify-content:center;position:relative;
