@@ -358,21 +358,29 @@ function setGloss(hit, en, de, undo){
   const r2 = document.createRange(); r2.setStart(node, end); r2.setEnd(block, block.childNodes.length);
   const davor = r1.toString(), danach = r2.toString();
   if(davor.lastIndexOf('(') > davor.lastIndexOf(')') && /^[^()]*\)/.test(danach)) g.classList.add('ohne-klammer');
-  if(undo){
-    const b = document.createElement('button');
-    b.type = 'button'; b.className = 'gloss-x'; b.setAttribute('aria-label', `„${en}“ wieder aus der Wortliste nehmen`); b.dataset.tip = 'Rückgängig';
-    g.append(b);
-  }
   node.parentNode.insertBefore(g, rest || node.nextSibling);
+  if(!undo) return;
+  // Rückgängig-Pfeil steht hinter der Klammer, nicht darin
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'gloss-x'; b.dataset.en = en; b.setAttribute('aria-label', `„${en}“ wieder aus der Wortliste nehmen`); b.dataset.tip = 'Rückgängig';
+  if(!g.classList.contains('ohne-klammer')){ g.after(b); return; }
+  // Wort steht in fremder Klammer („(play · spielen)“): Pfeil hinter deren „)“
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT);
+  w.currentNode = rest || g; let t = rest || w.nextNode();
+  while(t && t.textContent.indexOf(')') < 0) t = w.nextNode();
+  if(!t){ g.after(b); return; }
+  const k = t.textContent.indexOf(')') + 1;
+  const hinten = k < t.textContent.length ? t.splitText(k) : null;
+  t.parentNode.insertBefore(b, hinten || t.nextSibling);
 }
 function removeGloss(en){
-  $$('.gloss').forEach(g => { if(g.dataset.en === en){ const prev = g.previousSibling; g.remove(); prev?.parentNode?.normalize(); } });
+  $$('.gloss, .gloss-x').forEach(g => { if(g.dataset.en === en){ const eltern = g.parentNode; g.remove(); eltern?.normalize(); } });
 }
 document.addEventListener('click', e => {
   const x = e.target.closest('.gloss-x');
   if(!x) return;
   e.preventDefault(); e.stopPropagation();
-  const en = x.parentElement.dataset.en;
+  const en = x.dataset.en;
   store.removeWord(en); removeGloss(en); $('#popover').hidden = true; toast(`„${en}“ aus der Wortliste genommen`);
 }, true);
 
