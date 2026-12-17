@@ -25,7 +25,7 @@ export function match(set, ctx){
   function draw(){
     const btn = (side, i, text) => {
       const c = colorOf(i), sel = (side === 'l' ? state.selL : state.selR) === i, bad = state.flash && state.flash[side] === i;
-      return `<button class="mbtn${c ? ' done' : ''}${sel ? ' sel' : ''}${bad ? ' bad' : ''}" data-s="${side}" data-i="${i}" ${c ? `disabled style="--c:${c}"` : ''}><span>${esc(text)}</span></button>`;
+      return `<button class="mbtn${c ? ' done' : ''}${sel ? ' sel' : ''}${bad ? ' bad' : ''}" data-s="${side}" data-i="${i}"${side === 'r' && ctx.vokabel ? ` data-vok-en="${esc(set.pairs[i].left)}" data-vok-de="${esc(text)}" data-vok-ganz` : ''} ${c ? `disabled style="--c:${c}"` : ''}><span>${esc(text)}</span></button>`;
     };
     card.body.innerHTML = `<div class="match${labels ? ' labelled' : ''}">
       ${labels ? `<div class="match-lbl">${esc(labels[0])}</div><div></div><div class="match-lbl">${esc(labels[1])}</div>` : ''}

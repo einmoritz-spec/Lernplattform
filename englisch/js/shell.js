@@ -332,16 +332,42 @@ function showPopover(hit){
   if(inp){ inp.focus({ preventScroll: true }); inp.addEventListener('keydown', e => { if(e.key === 'Enter') pop.querySelector('[data-save]').click(); }); }
 }
 // Rechtsklick / langes Drücken: nur englische Wörter; deutsche Texte behalten das normale Menü
+// Wörter, die klein geschrieben auch deutsch sind – in deutschem Text nie als Englisch behandeln
+const AUCH_DEUTSCH = new Set(['die', 'will', 'also', 'war', 'man', 'hat', 'bin', 'in', 'an', 'so', 'was', 'fast', 'bald', 'arm', 'rot', 'hell', 'best', 'still', 'um', 'am', 'her', 'kind', 'gift', 'rock', 'mist', 'hand', 'art', 'alt', 'bis']);
 function lookupAt(x, y){
+  const el = document.elementFromPoint(x, y);
+  // Deutsche Vokabel in einer Vokabelübung (z. B. „(Zahn)“): das englische Wort dazu in die Wortliste
+  const vok = el?.closest('[data-vok-en]');
+  if(vok){
+    const de = vok.dataset.vokDe || '', t = (el.closest('.w') || el).textContent.trim().toLowerCase();
+    const teile = de.toLowerCase().split(/[\s,;/()]+/).filter(Boolean);
+    if('vokGanz' in vok.dataset || teile.includes(t)){ showVokabel(vok.dataset.vokEn, de, (el.closest('.w') || vok).getBoundingClientRect()); return true; }
+  }
   const hit = wordAt(x, y);
   if(!hit) return false;
-  // In deutschem Text (Erklärungen, Bedienung) nur die englischen Beispiele – die stehen kursiv oder markiert
+  // In deutschem Text (Erklärungen, Aufgabenstellungen) nur englische Wörter: markierte Beispiele
+  // oder klein geschriebene Wörter, die das Wörterbuch kennt und die nicht auch deutsch sind (z. B. „studying“)
   if(hit.german){
-    const el = document.elementFromPoint(x, y);
-    if(!el || !el.closest('em, mark, i, .w, code, .opt, .tok, .chip, .sig span')) return false;
+    const markiert = el && el.closest('em, mark, i, .w, code, .opt, .tok, .chip, .sig span');
+    const englisch = /^[a-z]/.test(hit.word) && !AUCH_DEUTSCH.has(hit.word.toLowerCase()) && translate(hit.word);
+    if(!markiert && !englisch) return false;
   }
   showPopover(hit);
   return true;
+}
+// Vokabel mit bekannter Bedeutung direkt übernehmen
+function showVokabel(en, de, rect){
+  const pop = $('#popover');
+  const source = document.querySelector('.page-head h1')?.textContent || document.title.replace(/ · Englisch$/, '');
+  const res = store.addWord(en, de, source), added = res === true;
+  // Das englische Wort ist hier die Lösung der Aufgabe – darum nur das deutsche zeigen
+  pop.innerHTML = `<div class="en">${esc(de)}</div>
+    <div class="row"><span class="pop-note">${icon('check')} ${added ? 'in der Wortliste' : res === 'merged' ? 'Bedeutung in der Wortliste ergänzt' : 'steht schon in der Wortliste'}</span>
+    ${added ? `<button class="btn ghost small" data-undo>Rückgängig</button>` : ''}</div>`;
+  pop.onclick = e => {
+    if(e.target.closest('[data-undo]')){ store.removeWord(en); pop.hidden = true; toast(`„${de}“ entfernt`); }
+  };
+  placePopover(pop, rect);
 }
 
 // ------------------------------------------------------------------ Menü oben rechts (alle Werkzeuge)
@@ -404,7 +430,7 @@ export function initShell(){
   $('#overlay').addEventListener('mousedown', e => { if(e.target.id === 'overlay') closeOverlay(); });
   document.addEventListener('contextmenu', e => {
     if(Date.now() - lastPress < 800){ e.preventDefault(); return; }
-    if(lookupAt(e.clientX, e.clientY)) e.preventDefault();
+    if(lookupAt(e.clientX, e.clientY)){ e.preventDefault(); lastPress = Date.now(); clearTimeout(timer); }
   });
   // langes Drücken auf Touch-Geräten (iOS kennt kein contextmenu-Ereignis)
   let timer = null, start = null;
@@ -412,7 +438,7 @@ export function initShell(){
     if(e.touches.length !== 1) return;
     const t = e.touches[0]; start = { x: t.clientX, y: t.clientY };
     clearTimeout(timer);
-    timer = setTimeout(() => { if(lookupAt(start.x, start.y)){ lastPress = Date.now(); window.getSelection()?.removeAllRanges(); } }, 550);
+    timer = setTimeout(() => { if(Date.now() - lastPress < 800) return; if(lookupAt(start.x, start.y)){ lastPress = Date.now(); window.getSelection()?.removeAllRanges(); } }, 550);
   }, { passive: true });
   document.addEventListener('touchmove', e => { const t = e.touches[0]; if(start && Math.hypot(t.clientX - start.x, t.clientY - start.y) > 10) clearTimeout(timer); }, { passive: true });
   document.addEventListener('touchend', e => { clearTimeout(timer); if(Date.now() - lastPress < 800) e.preventDefault(); });

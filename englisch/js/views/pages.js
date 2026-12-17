@@ -59,13 +59,13 @@ export async function vocabView(entry, main){
       else tts.speak(c.dataset.en.replace(/\(.*?\)/g, ''));
     }
   });
-  const m = renderSet('match', { pairs: data.words.map(w => ({ left: w.en, right: w.de })) }, { id, anchor: 'zuordnen', title: 'Zuordnen', labels: ['Englisch', 'Deutsch'] });
+  const m = renderSet('match', { pairs: data.words.map(w => ({ left: w.en, right: w.de })) }, { id, anchor: 'zuordnen', title: 'Zuordnen', labels: ['Englisch', 'Deutsch'], vokabel: true });
   main.append(m);
   if(hasEx){
     // Lückensätze: das Wort in [Klammern] wird zur Lücke, die deutsche Bedeutung ist der Hinweis
     const items = shuffle(data.words.filter(w => w.example)).map(w => {
       const m = w.example.match(/\[(.*?)\]/);
-      return { sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [m[1]] };
+      return { sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [m[1]], _en: w.en, _de: w.de };
     });
     main.append(renderSet('sentences', { items }, { id: idS, anchor: 'saetze', title: 'Lückensätze', src: entry.key }));
   }

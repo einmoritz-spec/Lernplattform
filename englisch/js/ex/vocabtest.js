@@ -33,6 +33,8 @@ export function vocabTest(words, opts = {}){
     if(!queue.length) return finish();
     cur = queue[0]; answered = false;
     const q = dirEn ? cur.w.de : cur.w.en;
+    const vq = card.body.querySelector('.vt-q');
+    if(dirEn) Object.assign(vq.dataset, { vokEn: cur.w.en, vokDe: cur.w.de, vokGanz: '' }); else { delete vq.dataset.vokEn; delete vq.dataset.vokDe; delete vq.dataset.vokGanz; }
     card.body.querySelector('.vt-q').innerHTML = `${esc(q)}${dirEn ? '' : ` <button class="icon-btn plain" data-say title="Vorlesen">${icon('speaker')}</button>`}`;
     fitLine(card.body.querySelector('.vt-q'), 18);
     const inp = card.body.querySelector('.vt-in');
