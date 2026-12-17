@@ -310,7 +310,7 @@ function wordAt(x, y){
   else if(document.caretRangeFromPoint){ const r = document.caretRangeFromPoint(x, y); if(!r) return null; node = r.startContainer; off = r.startOffset; }
   if(!node || node.nodeType !== 3) return null;
   const el = node.parentElement;
-  if(!el || el.closest('input, textarea, select, #popover, .dialog-head, #lpt-tastatur, .lpt-chip')) return null;
+  if(!el || el.closest('input, textarea, select, #popover, .dialog-head, #lpt-tastatur, .lpt-chip, .gloss')) return null;
   const t = node.textContent;
   let i = off, j = off;
   while(i > 0 && WORD.test(t[i - 1])) i--;
@@ -321,7 +321,7 @@ function wordAt(x, y){
   const range = document.createRange(); range.setStart(node, i); range.setEnd(node, j);
   const rect = range.getBoundingClientRect();
   if(x < rect.left - 4 || x > rect.right + 4 || y < rect.top - 4 || y > rect.bottom + 4) return null;
-  return { word: word.replace(/’/g, "'"), rect, german: GERMAN.test(t), before: t.slice(Math.max(0, i - 60), i), after: t.slice(j, j + 40) };
+  return { word: word.replace(/’/g, "'"), rect, german: GERMAN.test(t), before: t.slice(Math.max(0, i - 60), i), after: t.slice(j, j + 40), node, end: j };
 }
 
 function placePopover(pop, rect){
@@ -331,6 +331,51 @@ function placePopover(pop, rect){
   pop.style.top = (window.scrollY + rect.bottom + 6) + 'px';
 }
 
+// Übersetzung klein und grau in Klammern hinter das Wort setzen – nur in Lesetext (Aufgabenstellungen,
+// Sätze, Texte), nie in Antwortfeldern, Auswahlknöpfen, Wortkärtchen oder Abfragen, wo sie die Lösung verraten würde.
+// Der Text selbst bleibt unverändert: Klammer und Bedeutung kommen per CSS (::before/::after), damit Prüfungen,
+// die textContent lesen, nichts merken.
+const KEIN_GLOSS = 'button, label, a, [draggable="true"], [contenteditable], [data-vok-en], .opt, .tok, .chip, .sp, .seq, .mbtn, .vt-q, .fm-q, .solution, .sample, .diff, .page-head';
+function glossErlaubt(hit){
+  if(/^#\/(wortliste|karteikarten)/.test(location.hash)) return false;
+  const el = hit.node?.parentElement;
+  return !!el && el.isConnected && !!el.closest('#main') && !el.closest(KEIN_GLOSS);
+}
+function setGloss(hit, en, de, undo){
+  if(!glossErlaubt(hit)) return;
+  const { node, end } = hit;
+  const kurz = String(de).split(/\s*;\s*/)[0];
+  // gleiche Stelle schon übersetzt? dann nur aktualisieren
+  const next = end >= node.textContent.length ? node.nextSibling : null;
+  if(next?.classList?.contains('gloss')){ next.dataset.de = kurz; return; }
+  const rest = end < node.textContent.length ? node.splitText(end) : null;
+  const g = document.createElement('span');
+  g.className = 'gloss'; g.dataset.de = kurz; g.dataset.en = en;
+  // steht das Wort selbst schon in Klammern (z. B. „(play)“ als Verb-Hinweis), keine zweite Klammer
+  // (das Wort kann in einem eigenen <span> stehen – darum den Text des ganzen Absatzes ansehen)
+  const block = node.parentElement.closest('p, li, td, th, div') || node.parentElement;
+  const r1 = document.createRange(); r1.setStart(block, 0); r1.setEnd(node, end);
+  const r2 = document.createRange(); r2.setStart(node, end); r2.setEnd(block, block.childNodes.length);
+  const davor = r1.toString(), danach = r2.toString();
+  if(davor.lastIndexOf('(') > davor.lastIndexOf(')') && /^[^()]*\)/.test(danach)) g.classList.add('ohne-klammer');
+  if(undo){
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'gloss-x'; b.setAttribute('aria-label', `„${en}“ wieder aus der Wortliste nehmen`); b.dataset.tip = 'Rückgängig';
+    g.append(b);
+  }
+  node.parentNode.insertBefore(g, rest || node.nextSibling);
+}
+function removeGloss(en){
+  $$('.gloss').forEach(g => { if(g.dataset.en === en){ const prev = g.previousSibling; g.remove(); prev?.parentNode?.normalize(); } });
+}
+document.addEventListener('click', e => {
+  const x = e.target.closest('.gloss-x');
+  if(!x) return;
+  e.preventDefault(); e.stopPropagation();
+  const en = x.parentElement.dataset.en;
+  store.removeWord(en); removeGloss(en); $('#popover').hidden = true; toast(`„${en}“ aus der Wortliste genommen`);
+}, true);
+
 // Übersetzung zeigen und das Wort gleich in die Wortliste übernehmen
 function showPopover(hit){
   const { word, rect } = hit;
@@ -339,12 +384,13 @@ function showPopover(hit){
   const source = document.querySelector('.page-head h1')?.textContent || document.title.replace(/ · Englisch$/, '');
   if(t){
     const res = store.addWord(t.lemma, t.de, source), added = res === true;
+    setGloss(hit, t.lemma, t.de, added);
     pop.innerHTML = `<div class="en">${esc(t.lemma)}</div><div class="de">${esc(t.de)}</div>
       <div class="row"><span class="pop-note">${icon('check')} ${added ? 'in der Wortliste' : res === 'merged' ? 'Bedeutung in der Wortliste ergänzt' : 'steht schon in der Wortliste'}</span>
       ${added ? `<button class="btn ghost small" data-undo>Rückgängig</button>` : ''}<button class="btn ghost small" data-say title="Vorlesen">${icon('speaker')}</button></div>`;
     pop.onclick = e => {
       if(e.target.closest('[data-say]')) tts.speak(t.lemma);
-      if(e.target.closest('[data-undo]')){ store.removeWord(t.lemma); pop.hidden = true; toast(`„${t.lemma}“ entfernt`); }
+      if(e.target.closest('[data-undo]')){ store.removeWord(t.lemma); removeGloss(t.lemma); pop.hidden = true; toast(`„${t.lemma}“ entfernt`); }
     };
   } else {
     pop.innerHTML = `<div class="en">${esc(word.toLowerCase())}</div><div style="font-size:13px;color:#c9ccd3">Noch keine Übersetzung – selbst eintragen:</div>
@@ -355,7 +401,7 @@ function showPopover(hit){
         const de = pop.querySelector('[data-de]').value.trim();
         if(!de) return;
         const en = word.toLowerCase();
-        store.addDict(en, de); store.addWord(en, de, source); toast(`„${en}“ in der Wortliste`); pop.hidden = true;
+        store.addDict(en, de); const neu = store.addWord(en, de, source) === true; setGloss(hit, en, de, neu); toast(`„${en}“ in der Wortliste`); pop.hidden = true;
       }
     };
   }
