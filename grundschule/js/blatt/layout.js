@@ -270,24 +270,28 @@ function lesbarWie(r, ref, kopfSpiel = 1) {
   if (!r || r.eng) return false;
   const s = kleinsteSchrift(r), s0 = ref.schrift;
   if (s0 && s && s < s0 * .93) return false;
-  if ((r.autoSk || 1) < (ref.sk || 1) * .93) return false;
+  // nie verkleinern, damit es passt (Tafeln, Tabellen mit Mindestgröße) – lieber bekommt der Baustein mehr Breite
+  if ((r.autoSk || ref.eigen || 1) < (ref.eigen || 1) * .97) return false;
   if ((r.kopfH || 0) > (ref.kopf || 0) * kopfSpiel + .8) return false;
   return true;
 }
-const lesbarRef = r => ({ schrift: kleinsteSchrift(r), sk: r.autoSk || 1, kopf: r.kopfH || 0 });
+const lesbarRef = (r, b) => ({ schrift: kleinsteSchrift(r), eigen: b ? skFaktor(b) : 1, kopf: r.kopfH || 0 });
 function breitenAusgleich(teile, cw, c0) {
   const cA = c0.loes ? { ...c0, loes: false } : c0;
   const key = teile.map(t => JSON.stringify(t.b)).join("§") + "|" + cw + "|" + c0.fam + c0.size + c0.lin;
-  if (breitCache.has(key)) { breitCache.get(key).forEach((f, i) => teile[i].f = f); return; }
+  if (breitCache.has(key)) { const g = breitCache.get(key); if (!g) return false; g.forEach((f, i) => teile[i].f = f); return true; }
   const rnd = (t, f) => rendere(t.b, ctxBaustein(cA, t.b, f * (cw + ABSTAND) - ABSTAND), 1);
   // Bezug: so, wie der Baustein bei seiner gespeicherten Breite aussieht (mindestens bei gleichem Anteil an der Reihe) –
-  // schlechter darf es nicht werden, und schmaler als 60 % davon wird er nie. Ein schon zu schmaler Baustein holt sich so Platz zurück.
+  // schlechter darf es nicht werden, und schmaler als 60 % des gleichen Anteils wird er nie. Ein schon zu schmaler Baustein holt sich so Platz zurück.
   const gleich = 1 / teile.length - .002;
-  const ref = new Map(teile.map(t => { const f0 = Math.max(t.f, gleich); return [t, { ...lesbarRef(rnd(t, f0)), f0 }]; }));
+  const ref = new Map(teile.map(t => { const f0 = Math.max(t.f, gleich); return [t, { ...lesbarRef(rnd(t, f0), t.b), f0 }]; }));
   const mess = (t, f) => {
-    const q = ref.get(t); if (f < q.f0 * .6 - .001 || f < BREIT_MIN) return Infinity;
+    const q = ref.get(t); if (f < gleich * .6 - .001 || f < BREIT_MIN) return Infinity;
     const r = rnd(t, f);
-    return lesbarWie(r, q) ? r.h : Infinity;
+    if (lesbarWie(r, q)) return r.h;
+    // passt nirgends ganz lesbar: der kleinste Verlust gewinnt (so wenig verkleinert wie möglich)
+    const sk = (r.autoSk || q.eigen || 1) / (q.eigen || 1), s = kleinsteSchrift(r), sv = q.schrift && s ? s / q.schrift : 1;
+    return r.eng ? Infinity : 1000 + (1 - Math.min(sk, sv)) * 2000 + r.h;
   };
   const f = teile.map(t => t.f), h = teile.map((t, i) => mess(t, f[i]));
   // immer von den gespeicherten Breiten aus rechnen, damit Bildschirm, PDF und Word dasselbe Ergebnis bekommen
@@ -306,10 +310,13 @@ function breitenAusgleich(teile, cw, c0) {
     if (!best) break;
     f[hi] = best.fHi; f[best.lo] = best.fLo; h[hi] = best.hHi; h[best.lo] = best.hLo;
   }
-  const rund = f.map(v => Math.round(v * 1000) / 1000);
+  // auch der beste Kompromiss verkleinert etwas: nebeneinander geht es nicht lesbar – dann untereinander
+  const rund = hoch() >= 1000 ? null : f.map(v => Math.round(v * 1000) / 1000);
   if (breitCache.size > 300) breitCache.clear();
   breitCache.set(key, rund);
+  if (!rund) return false;
   rund.forEach((v, i) => teile[i].f = v);
+  return true;
 }
 
 /* Nebeneinander stehende Bausteine aufeinander abstimmen: Rechenformate aus einzelnen Figuren (Zahlenmauern, Rechendreiecke …)
@@ -400,7 +407,12 @@ function layoutEinfach(doc, o = {}) {
   for (const z of zeilen) {
     if (z.umbruch) continue;
     const cw = z.G.cw;
-    if (z.teile.length > 1 && z.teile.every(t => t.b.bfAuto && !(+t.b.sk > 0))) breitenAusgleich(z.teile, cw, c0);
+    if (z.teile.length > 1 && z.teile.every(t => t.b.bfAuto && !(+t.b.sk > 0)) && !breitenAusgleich(z.teile, cw, c0)) {
+      // passt nicht lesbar nebeneinander: jeder Baustein bekommt eine eigene Zeile in voller Breite
+      const rest = z.teile.slice(1).map(t => ({ teile: [{ ...t, f: 1 }], G: z.G }));
+      z.teile = [{ ...z.teile[0], f: 1 }];
+      zeilen.splice(zeilen.indexOf(z) + 1, 0, ...rest);
+    }
     // Position der Zeile (links, mittig, rechts) nach dem ersten Baustein
     const belegt = z.teile.reduce((a, t) => a + t.f * (cw + ABSTAND), 0) - ABSTAND, frei = Math.max(0, cw - belegt), pos = z.teile[0].b.pos;
     let xx = pos === "mitte" ? frei / 2 : pos === "rechts" ? frei : 0;
