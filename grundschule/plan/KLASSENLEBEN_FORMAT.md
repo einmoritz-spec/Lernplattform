@@ -22,6 +22,8 @@ platz: wenig | mittel | viel
 material: –                        oder Liste
 wirkung: aktivierend | konzentrierend | beruhigend   → Farbe (Orange, Violett, Blaugrün) und Filter
 quelle: f4f A7                     Karte im fit4future-Kartenset (A = Aktivierung, E = Entspannung) → „S.“-Link aufs Original
+                                   oder Zeitschriftenheft: gsm-2024-6 42 → „Grundschulmagazin 6/24 S. 42“, öffnet das Heft
+                                   (mehrere Quellen mit „;“ trennen: mrdk 130; gsm-2024-5 41)
                                    oder freier Text, z. B. Seminar-Handout „…“
 tafel: pinker-zeh                  optional: eigenes Tafel-Werkzeug (siehe unten)
 link: https://… | Linktext         optional

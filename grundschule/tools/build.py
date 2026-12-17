@@ -56,7 +56,7 @@ def inline(t):
     t = re.sub(r"\[\[art ([^\]|]+)(?:\|([^\]]+))?\]\]", art_link, t)
     t = re.sub(r"\[\[ohne Beleg\]\]", '<span class="ohnebeleg" data-tip="Im Fachbuch nicht belegt">ohne Beleg</span>', t)
     t = re.sub(r"\[\[(" + "|".join(["lkb", "mat"] + [k for k in _werke() if k not in ("lkb", "lkbm")]) + r")\s+([^\]]+)\]\]", quelle, t)
-    t = re.sub(r"\[\[((?:" + "|".join(REIHEN) + r")-\d{4}-\d+)\s+([^\]]+)\]\]", heft_quelle, t)
+    t = re.sub(r"\[\[((?:" + "|".join(REIHEN) + r")(?:-\d{4})?-\d+)\s+([^\]]+)\]\]", heft_quelle, t)
     return t
 
 
@@ -250,7 +250,7 @@ TEXT_TEILE = ("<p>", "<ul>", "<ol>", '<div class="merke">', '<table class="tab">
 
 
 BELEG_NR = [0]
-HEFT_ID = re.compile(r"^[a-z]+-\d{4}-\d+$")   # Zeitschriftenheft (gsm-2024-1) statt Buch-Kürzel
+HEFT_ID = re.compile(r"^(?:" + "|".join(["gsm", "gm", "gd", "gs", "fm", "pg"]) + r")(?:-\d{4})?-\d+$")   # Zeitschriftenheft (gsm-2024-1, gm-81) statt Buch-Kürzel
 LI_RE = re.compile(r"<li>(.*?)</li>", re.S)
 
 
@@ -794,7 +794,7 @@ def baue_thema(pfad, fach):
         thema["buch"] = buchRefs(kopf["buch"])
     # Zeitschriftenhefte, aus denen das Thema belegt ist ([[gsm-2022-5 7]]), als Chips neben den Büchern
     hb = {}
-    for hid, seiten in re.findall(r"\[\[((?:" + "|".join(REIHEN) + r")-\d{4}-\d+)\s+([^\]]+)\]\]", rumpf):
+    for hid, seiten in re.findall(r"\[\[((?:" + "|".join(REIHEN) + r")(?:-\d{4})?-\d+)\s+([^\]]+)\]\]", rumpf):
         for s in re.split(r"\s*,\s*", seiten.strip()):
             z = [int(x) for x in re.findall(r"\d+", s)]
             if z: hb.setdefault(hid, set()).update(range(z[0], (z[1] if len(z) > 1 else z[0]) + 1))
