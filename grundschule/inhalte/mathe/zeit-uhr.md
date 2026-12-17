@@ -5,7 +5,7 @@ klassen: 1, 2, 3
 kurz: Uhrzeiten ablesen und einstellen, Zeitpunkte und Zeitspannen berechnen, Kalender nutzen.
 lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/uhr.svg
-buch: pkdsach 3 | pkdwmessen 1 | pkdwrechnen 1 | pkdwbrief 1 | pkddomzeit 1–2 | pkdkdszeit 1–4 | pkepkgv 1 | pkepkmk 1 | pkepkmku 1 | pkepkzeit 1 | pkepkzm 1
+buch: pkdsach 3 | pkdwmessen 1 | pkdwrechnen 1 | pkdwbrief 1 | pkddomzeit 1–2 | pkdkdszeit 1–4 | pkepkgv 1 | pkepkmk 1 | pkepkmku 1 | pkepkzeit 1 | pkepkzm 1 | ada1015 1 | ptbsi 31
 werkzeug: uhr
 schlagworte: Uhr, Uhrzeit, Stunde, Minute, Sekunde, Zeitpunkt, Zeitspanne, Kalender, Datum, Viertel, halb, analog, digital
 ---

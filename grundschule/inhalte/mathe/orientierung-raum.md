@@ -45,7 +45,6 @@ Das Kind ist in der Lage, ...
 Lagebeziehungen müssen nicht nur verstanden, sondern auch **sprachlich ausgedrückt** werden: auf, unter, links neben, rechts neben, vor, hinter, zwischen. „Daneben“ allein reicht oft nicht – „Das muss man genau erklären, z. B. links neben den zweiten Würfel.“ Lokale Präpositionen werden mit konkreten Handlungen verknüpft („Stelle den zweiten Würfel rechts neben den ersten Würfel.“) und durch Bilder und farbige Würfel verdeutlicht („Der rote Würfel liegt rechts neben dem lila Würfel.“). [[pkckbes 6]]
 
 ### Links und rechts, Pläne und Wege
-Links und rechts sind für viele Kinder lange schwierig. Hilfen: Körperbezug (linke Hand), ein Armband an einem Handgelenk, Spiele mit Bewegung. Verwechslungen kommen auch dann vor, wenn das Gegenüber eine andere Sicht hat (rechts von mir ist links von dir). Der Weg führt von der Handlung (Weg gehen) über das Modell (Wege mit Spielfiguren) und das Bild (Skizze) zum Plan (Draufsicht, Symbole, Legende). Wegbeschreibungen sind zugleich Befehlsfolgen – das verbindet Raumorientierung mit informatischem Denken. [[ohne Beleg]]
 
 > Erst bewegen und legen, dann beschreiben: Lagebegriffe werden mit Handlungen am Material verknüpft.
 
@@ -53,10 +52,6 @@ Links und rechts sind für viele Kinder lange schwierig. Hilfen: Körperbezug (l
 ### Aus PIKAS [[pkckbes 4]]
 - „Daneben“ wird ungenau verwendet: Es bleibt offen, ob links oder rechts neben welchem Würfel.
 - Bauanleitungen sind unvollständig: Gesamtzahl der Würfel, Platz des ersten Würfels oder die Reihenfolge fehlen. Mögliche Kriterien: langsam und deutlich sprechen, mit der Gesamtanzahl der Würfel beginnen, in der „Ich“-Form und in der richtigen Reihenfolge beschreiben („zu Beginn“, „danach“, „zuletzt“).
-
-### Weitere
-- Links und rechts werden aus der Sicht des Gegenübers vertauscht. [[ohne Beleg]]
-- Wegbeschreibungen vergessen Richtungswechsel. [[ohne Beleg]]
 
 ## Bilder
 ![Lagebeziehungen](mathe/lage.svg)
@@ -82,24 +77,11 @@ Links und rechts sind für viele Kinder lange schwierig. Hilfen: Körperbezug (l
 ### Aus dem Fördermagazin
 - **Karten und Pläne**: Karten als kommunikative Hilfsmittel im Geometrieunterricht. [[fm-2022-4 25–29]]
 
-### Weitere Ideen
-- **Schatzsuche im Schulhaus:** Kinder schreiben Wegbeschreibungen und folgen denen der Mitschüler. [[ohne Beleg]]
-- **Mein Schulweg als Plan:** Skizze des eigenen Schulwegs mit wichtigen Orten. [[ohne Beleg]]
-- **Klassenzimmer-Modell:** Klassenzimmer im Schuhkarton nachbauen; Draufsicht zeichnen. [[ohne Beleg]]
-- **Roboter-Spiel:** Ein Kind ist der „Roboter“, das andere steuert mit Befehlen („Zwei Schritte vor, nach links drehen“). [[ohne Beleg]]
-- **Fotos aus verschiedenen Perspektiven:** Einen Gegenstand von vorn, hinten, oben fotografieren und zuordnen. [[ohne Beleg]]
-
 ## Spiele und Methoden
 - **Architekt und Baumeister:** Hinter einem Sichtschutz beschreibt ein Kind sein Würfelgebäude, das andere baut nach; danach vergleichen. [[pkckbes 5]]
-- **Simon sagt:** „Simon sagt, tippe mit der rechten Hand an das linke Ohr.“ [[ohne Beleg]]
-- **Blinde Karawane:** Ein Kind führt ein anderes mit geschlossenen Augen durch den Raum. [[ohne Beleg]]
-- **Schiffe versenken (einfach):** Koordinaten in einem Quadratgitter. [[ohne Beleg]]
-- **Pfeilkarten-Spiel:** Mit Karten (vor, rechts, links) einen Weg legen. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** farbige Würfel und eine beschriftete Bauunterlage zur Beschreibung der Lage; Wortspeicher und Satzmuster vor Augen. [[pkckbes 3]]
-- **Fördern:** Gleiche Blickrichtung zwischen Kind und Partner, später Perspektivwechsel. [[ohne Beleg]]
-- **Fordern:** Pläne mit Koordinaten, Wegbeschreibungen für Fremde. [[ohne Beleg]]
 
 ## Wortschatz
 - links, rechts: Seiten aus deiner Sicht

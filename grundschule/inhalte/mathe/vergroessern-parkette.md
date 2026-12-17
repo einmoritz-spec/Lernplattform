@@ -5,7 +5,7 @@ klassen: 4
 kurz: Figuren maßstäblich verändern, Muster aus Figuren legen und fortsetzen.
 lehrplan: lsa-m34-abb, he-m-raum, he-m-muster, th26-m-18, th10-m-17, kmk-m-rf3
 bild: mathe/parkett.svg
-buch: pkcwmu 1 | pkcsy1 2–3 | pkcsy2 1–3, 8–9 | mrdk 241–242
+buch: pkcwmu 1 | pkcsy1 2–3 | pkcsy2 1–3, 8–9 | mrdk 241–242 | phfzs 1
 schlagworte: vergrößern, verkleinern, Maßstab, Parkett, Parkettierung, Bandornament, Fries, Motiv, Muster, Verschiebung, Spiegelung, Schubspiegelung, Escher, Pentomino
 ---
 ## Sachinfo

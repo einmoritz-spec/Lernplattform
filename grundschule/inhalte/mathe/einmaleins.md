@@ -70,9 +70,6 @@ Das Kind ist in der Lage, …
 - „einfache“ Aufgaben des 1·1 zu identifizieren und zu beschreiben. [[pkaw100mm 1]]
 - verschiedene Ableitungsstrategien (z. B. Nutzung von Tauschaufgaben oder Nachbaraufgaben) abhängig von der Aufgabe sicher anzuwenden. [[pkaw100mm 1]]
 
-### Muster an der Hundertertafel
-Wenn man die Reihen in der Hundertertafel farbig markiert, entstehen **Muster**: Die 5er-Reihe bildet zwei Spalten, die 10er-Reihe eine Spalte, die 9er-Reihe (bis 81) eine Schrägreihe. Die Quersummen der Zahlen der 9er-Reihe bis 90 ergeben immer 9. [[ohne Beleg]]
-
 ## Typische Fehler
 ### Aus PIKAS [[pkabk 4]]
 - Die Fünftklässlerin Lisa ermittelte für die Aufgabe 14 · 23 das Ergebnis 212: Sie multiplizierte Zehner mit Zehnern (10 · 20 = 200) und Einer mit Einern (4 · 3 = 12) – ohne zu verstehen, dass auch Zehner mit Einern und Einer mit Zehnern multipliziert werden müssen. [[pkabk 3]]
@@ -81,11 +78,6 @@ Wenn man die Reihen in der Hundertertafel farbig markiert, entstehen **Muster**:
 
 ### Aus Grundschule Mathematik
 - **Hochzählen statt Ableiten:** Auch leistungsstarke Drittklässler sagen die Reihe auf und zählen bei jeder Aufgabe von vorn (7 · 6: „14, 28 … 42“, 50 Sekunden), statt vom bekannten 7 · 5 = 35 auszugehen; eine andere kommt auf 41. Wer das Einmaleins nur auswendig kann, versteht später nicht, warum 0,7 · 6 = 4,2, aber 0,7 · 0,6 = 0,42 ist. Zentrale Verstehensgrundlage ist das **Denken in gleich großen Gruppen**, sprachlich aufgebaut von „4 Dreier“ bis zur Fachsprache. [[gm-87 8–9]]
-
-### Weitere
-- Malaufgaben werden mit Plusaufgaben verwechselt (3 · 5 = 8). [[ohne Beleg]]
-- 0 · n wird als n gerechnet. [[ohne Beleg]]
-- Reihen werden nur „heruntergesagt“, einzelne Aufgaben können nicht gezielt abgerufen werden. [[ohne Beleg]]
 
 ## Bilder
 ![3 · 5 als Punktefeld](mathe/einmaleins.svg)
@@ -125,23 +117,10 @@ Wenn man die Reihen in der Hundertertafel farbig markiert, entstehen **Muster**:
 - **„Schöne Päckchen“ bei der Multiplikation** (Kl. 3–4): Päckchen, in denen sich nur ein Faktor ändert: beschreiben und begründen, warum das Ergebnis immer um denselben Wert wächst. [[gm-87 20–23]]
 - **Schau genau! Rechne schlau!** (Kl. 4): Multiplikationsaufgaben wie 5 · 399 oder 48 · 25 nach vorteilhaftem Rechenweg sortieren und strukturierte Lernplakate gestalten. Mit „Aufgabenmaschine“. [[gm-72 24–27]]
 
-### Weitere Ideen
-- **Einmaleins-Plakat:** Jede Reihe in der Hundertertafel färben – welche Muster entstehen? [[ohne Beleg]]
-- **Malwinkel:** Mit einem Papierwinkel am Hunderterpunktefeld Aufgaben abdecken. [[ohne Beleg]]
-- **Eigenes Einmaleinsbuch:** Zu jeder Reihe eine Seite mit Bildern, Kernaufgaben und Ableitungen. [[ohne Beleg]]
-- **Kopfrechen-Rituale:** Täglich fünf Aufgaben, Lieblingsreihe der Woche. [[ohne Beleg]]
-
-## Spiele und Methoden
-- **Würfel-Einmaleins:** Zwei Würfel, Produkt berechnen; mit zwei Zehnerwürfeln bis 100. [[ohne Beleg]]
-- **Kartenduell:** Zwei Kinder decken je eine Karte auf, wer zuerst das Produkt nennt, gewinnt beide Karten. [[ohne Beleg]]
-- **Einmaleins-Bingo:** Karte mit Ergebnissen, Aufgaben werden genannt. [[ohne Beleg]]
-- **Wer bin ich?** „Ich bin 24, ich stehe in der 3er- und in der 4er-Reihe.“ Zahlen erraten. [[ohne Beleg]]
-
 ## Differenzierung
 - **Beobachten:** Inwiefern ist das Kind in der Lage, Einmaleinsaufgaben von Kern- und Quadratzahlaufgaben korrekt abzuleiten und verschiedene Strategien beim Ableiten anzuwenden und zu erklären? [[pkarsv 47]]
 - **Mehr Zeit:** Kinder mit besonderen Schwierigkeiten in Mathematik benötigen oft mehr Zeit, mehr Anregung und mehr Übung als andere Schülerinnen und Schüler. Aber sie verstehen das Ableiten, wenn man in geeigneter Weise geduldig mit ihnen arbeitet. [[pkarsv 46]]
 - **Fordern:** „Finde alle Mal-Aufgaben mit dem Ergebnis 12! Zeichne passende Punktefelder! Warum kann es nicht noch mehr geben?“ [[pkarsv 55]]
-- **Hilfen:** Einmaleins-Tafel und Punktefeld als Nachschlagehilfe; Malaufgaben mit Material legen. [[ohne Beleg]]
 
 ## Wortschatz
 - Faktor: Zahl, die malgenommen wird

@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Flächen vergleichen und auslegen, Umfang messen – zwei verschiedene Größen unterscheiden.
 lehrplan: lsa-m34-figuren, lsa-m34-messen, he-m-raum, he-m-groessen, th26-m-17, th10-m-16, kmk-m-rf2, kmk-m-gm2
 bild: mathe/flaeche.svg
-buch: pkcwfl 1 | pkcgag 12 | pkcwgk 1 | pkcwg3 4
+buch: pkcwfl 1 | pkcgag 12 | pkcwgk 1 | pkcwg3 4 | brgg 119–121, 121, 118–120 | lisarf 2 | ptbsi 31
 schlagworte: Umfang, Flächeninhalt, Einheitsquadrate, Kästchen, Rechteck, auslegen, vergleichen, zerlegen, Zaun, Fliesen, Rauminhalt, Einheitswürfel
 ---
 ## Sachinfo

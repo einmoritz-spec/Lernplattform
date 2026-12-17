@@ -10468,5 +10468,26 @@
       "url": "https://home.ph-freiburg.de/deisslerfr/geometrie/export_pdf_ss05/folien-kapitel_4_05-1s.pdf"
     },
     "web": true
+  },
+  {
+    "id": "ezbbm",
+    "kurz": "EZB: Banknoten und Münzen",
+    "titel": "Banknoten und Münzen (Stückelungen der Euro-Banknoten und -Münzen)",
+    "autoren": "",
+    "verlag": "Europäische Zentralbank",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.ecb.europa.eu/banknotes_coins.de.html",
+    "apa": {
+      "org": "Europäische Zentralbank",
+      "zusatz": "abgerufen am 17.12.2026",
+      "url": "https://www.ecb.europa.eu/banknotes_coins.de.html",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]

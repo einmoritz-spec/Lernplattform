@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Anweisungen in genauer Reihenfolge – analog, mit Bildsprache und mit kleinen Robotern.
 lehrplan: lsa-m34-muster, he-m-muster, th26-m-7, kmk-m-ms1, kmk-m-p6
 bild: mathe/programmieren.svg
-buch: pkdinfsteck 1 | pkdinfstat 41–54 | pkedform 1–8 | mat pkedformkv:1
+buch: pkdinfsteck 1 | pkdinfstat 41–54 | pkedform 1–8 | mat pkedformkv:1 | giprim 19, 9, 13 | flpmlsa 25
 schlagworte: Algorithmus, programmieren, Befehle, Schleife, Bedingung, Bee-Bot, Scratch Jr, Ozobot, Calliope, informatische Bildung
 ---
 ## Sachinfo

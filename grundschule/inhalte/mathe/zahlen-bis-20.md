@@ -81,7 +81,6 @@ Das Kind ist in der Lage, …
 - Unterschiede zwischen zwei Anzahlen genau zu bestimmen und zu beschreiben (Um wie viel mehr bzw. weniger?). [[pkaw20zv 1]]
 
 ### Zahlen schreiben
-Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt; bei Zahlen wie 12 oder 21 kommt es zu Zahlendrehern. Spiegelschreibung ist in Klasse 1 häufig und kein Grund zur Sorge, sollte aber beobachtet werden. [[ohne Beleg]]
 
 > Ziel ist nicht schnelles Zählen, sondern das Sehen von Strukturen: „7 ist 5 und 2“.
 
@@ -97,10 +96,6 @@ Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt;
 ### Aus Grundschule Mathematik
 - **Zahl nur als Ergebnis des Zählens:** Bleibt die Zahl vor allem Zählzahl, steht das kraftvolleren Strategien im Weg und erschwert später die Null und größere Zahlbereiche. Tragfähiger ist eine räumliche Vorstellung von Zahlen als Längen: Abstände werden sichtbar, eine Zahl ist „die Hälfte“ der anderen. [[gm-77 8]]
 - **Gewusst, aber nicht verbunden:** Ein über Zählen gewonnenes und auswendig gewusstes 5 + 3 = 8 bedeutet noch nicht, dass das Kind es bei 8 − 3 nutzt – der Zusammenhang von Addition und Subtraktion entsteht erst, wenn Handlungen umgekehrt und Vorstellungen erweitert werden (dazutun, verlängern, finden …). [[gm-77 8–9]]
-
-### Weitere
-- Die Zahlen 13 bis 19 werden in der Sprechweise umgekehrt notiert (31 statt 13), weil wir „drei-zehn“ sagen. [[ohne Beleg]]
-- Das letzte Zahlwort wird nicht als Anzahl verstanden („Wie viele?“ – das Kind zählt erneut). [[ohne Beleg]]
 
 ## Bilder
 ![Zahl 7 am Zwanzigerfeld](mathe/zahlen-20.svg)
@@ -136,26 +131,12 @@ Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt;
 - **Vier Zahlen im Quadrat** (Kl. 1): Mit dem Würfelspiel „Colour Square“ Strategien entwickeln und Zahlbeziehungen nutzen; Spielregeln für die Klasse anpassen. [[gm-90 12–15]]
 - **Elfer raus!** (Kl. 1): Mit dem Kartenspielklassiker die Zahlen bis 20 erkunden und Gewinnchancen verbessern. [[gm-90 16–17]]
 
-### Weitere Ideen
-- **Blitzblick-Rituale:** Punktebilder kurz zeigen (1–2 Sekunden), Kinder nennen die Anzahl und erklären, wie sie sie gesehen haben. [[ohne Beleg]]
-- **Zahlenstrahl auf dem Schulhof:** Mit Kreide bis 20 aufmalen und Sprünge machen. [[ohne Beleg]]
-- **Zahlenkarten an der Wäscheleine:** Karten von 0 bis 20 aufhängen; Kinder ordnen und finden fehlende Karten. [[ohne Beleg]]
-- **Zahlenjagd:** Zahlen im Schulgebäude suchen und fotografieren (Raumnummer, Uhr, Kalender). [[ohne Beleg]]
-- **Mengen schätzen:** Ein Glas mit Muggelsteinen (bis 20) – erst schätzen, dann gemeinsam strukturiert legen und bestimmen. [[ohne Beleg]]
-- **Ziffern formen:** Ziffern aus Knete, Seil, Sand oder mit dem Finger auf den Rücken des Partners schreiben. [[ohne Beleg]]
-
 ## Spiele und Methoden
-- **Wer hat mehr?** Zwei Kinder würfeln gleichzeitig, wer mehr hat, bekommt einen Punkt (auch mit zwei Würfeln und Zahlvergleich). [[ohne Beleg]]
-- **Zahlenfangen:** Eine Zahlenkarte wird verdeckt aufgehängt; die Klasse fragt „Ist sie größer als 10?“ – Ja/Nein, bis die Zahl erraten ist. [[ohne Beleg]]
 - **Fülle die 20er-Felder** (Kl. 1–2, kooperativ): In Dreier- oder Vierergruppen zählt jedes Kind 20 Glasnuggets ab und hat ein 20er-Feld. Alle würfeln gleichzeitig mit zwei Würfeln; um als Gruppe gleichmäßig voranzukommen, dürfen Würfel getauscht werden. Ist gegen Ende die Würfelsumme größer als die verbleibenden Nuggets, darf ein Würfel beiseitegelegt werden. Ziel: als Gruppe möglichst viele 20er-Felder füllen – dabei rücken Begriffe wie „mehr“, „weniger“, „gleich viel“ in den Fokus. [[gsm-2022-2 6–8]]
-- **Das Zwanzigerfeld-Spiel:** Zwei Kinder legen abwechselnd 1 bis 3 Plättchen ins Feld; wer das 20. legt, gewinnt. [[ohne Beleg]]
-- **Stuhlkreis-Zählen:** Reihum zählen, bei Zahlen mit 5 oder 10 aufstehen; Variante rückwärts. [[ohne Beleg]]
 
 ## Differenzierung
 - **Beobachten:** Inwiefern ist das Kind in der Lage, vorwärts, rückwärts, in Schritten zu zählen, Zahlen der Größe nach zu ordnen, Anzahlen bis 20 simultan oder quasi-simultan zu erfassen und Darstellungen von Anzahlen bis 20 zu beschreiben („Oben 10, unten 2“)? [[pkarsv 19]]
 - **Zahlraum anpassen:** Bei den Standortbestimmungen sollte darauf geachtet werden, dass der Zahlraum für die Lernenden angemessen ist; ggf. sollte nur im Zahlraum bis 10 gezählt werden. [[pkazlh 1]]
-- **Hilfen:** Zwanzigerfeld und Fünferstreifen bereitlegen; Mengen bis 5 sicher simultan erfassen lassen, bevor weitere dazukommen. [[ohne Beleg]]
-- **Fordern:** Zahlen über 20 erkunden, Zahlenreihen mit Lücken ergänzen, „Zahl-Rätsel“ erfinden (Ich bin größer als 12 und kleiner als 15 …). [[ohne Beleg]]
 
 ## Wortschatz
 - Anzahl: wie viele Dinge es sind

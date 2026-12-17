@@ -5,13 +5,13 @@ klassen: 1, 2
 kurz: Münzen und Scheine kennen, Beträge legen, bezahlen und Wechselgeld berechnen.
 lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/geld.svg
-buch: pwb 174–175 | pwb 183 | pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1 | pkepkgvm 1
+buch: pwb 174–175 | pwb 183 | pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1 | pkepkgvm 1 | ezbbm 1 | ptbsi 15, 33
 werkzeug: rechnen:geld
 schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibweise, einkaufen
 ---
 ## Sachinfo
 ### Geld als Lernfeld
-Geld verbindet Zahlen, Größen und Alltag; für viele Kinder ist es die erste **Größe**, mit der sie rechnen. Es gibt **8 Münzen** (1, 2, 5, 10, 20, 50 Cent, 1 €, 2 €) und **7 Scheine** (5, 10, 20, 50, 100, 200, 500 €; der 500-€-Schein wird seit 2019 nicht mehr ausgegeben, bleibt aber gesetzliches Zahlungsmittel). Kinder lernen sie und ihre Wertigkeit kennen. Die Umrechnung **1 € = 100 ct** ist ein Anwendungsfall des Stellenwertsystems. [[ohne Beleg]]
+Es gibt **8 Euro-Münzen** (1, 2, 5, 10, 20, 50 Cent, 1 €, 2 €). Die erste Serie der Euro-Banknoten umfasst **7 Stückelungen** (5, 10, 20, 50, 100, 200, 500 €); die Europa-Serie hat nur sechs, weil die Ausgabe von 500-€-Banknoten eingestellt wurde. [[ezbbm 1]]
 
 Am Schulanfang kennen Kinder Münzen und Scheine, können sie benennen und wissen, dass man im Laden bezahlt – bar, mit Karte oder mit dem Smartphone. Woher das Geld im Bankautomaten oder in der Ladenkasse kommt, verstehen die meisten im Grundschulalter nur ansatzweise; Zinsen oder Gewinn kennen sie in der Regel noch nicht. Den Wert von Münzen und Scheinen erfassen sie erst mit wachsenden Rechenfähigkeiten im Lauf der Grundschulzeit. [[gs-94 4–5]]
 
@@ -51,7 +51,6 @@ Unter der Problemstellung **„Immer … Euro. Lege und schreibe. Finde verschie
 | Ausgehend von den Zerlegungen des Vorgänger-Betrages werden die Zerlegungen ermittelt | aus 1111, 112, 22 (4 €) wird 11111, 1121, 221 – dazu 5 | Weniger wird mehr [[pkdgeldinfo 2]] |
 
 ### Schreibweisen
-Preise werden auf zwei Arten geschrieben: **2,50 €** (mit Komma) und **2 € 50 ct**; auch in Cent ist möglich: 3,45 € = 3 € 45 ct = 345 ct. Kinder sollten die Schreibweisen lesen und ineinander umwandeln. [[ohne Beleg]]
 
 Merksätze wie „Komma trennt Euro und Cent“ sind sehr problematisch: Sie legen die **Komma-trennt-Fehlvorstellung** nahe, bei der 3,75 € als „3 Euro 75“ verstanden wird und das Komma nur Einheit und Untereinheit trennt. Richtiger wäre „Komma trennt Euro und 10 Cent“ – bei 3 Euro und 7 Cent führt die verkürzte Regel zu Fehlern (3,7 € statt 3,07 €). Gemeinsamkeiten und Unterschiede der Funktion des Kommas sollen gezielt thematisiert werden. [[pwb 175]] Die Sprechweise „zwei Euro dreiundvierzig“ für 2,43 € unterstützt diese Fehlvorstellung ebenfalls. [[pwb 183]]
 
@@ -60,7 +59,6 @@ Geld hilft beim Rechnen mit Kommazahlen: „Ein Glas Marmelade kostet 1,35 €. 
 ### Rechnen mit Geld
 - Münzen und Scheine erkennen und nach **Wert** ordnen (nicht nach Größe!); zwischen Anzahl und Wert der Münzen unterscheiden [[pkemige2 1]]
 - Beträge auf verschiedene Weise legen (Geldbeträge wechseln und darstellen) [[pkemige2 1]]
-- **Wechselgeld** bestimmen: Beim Herausgeben wird oft **ergänzt** – bei 3,70 € Preis und 5 € Zahlung legt man zum Preis dazu, bis 5 € erreicht sind. [[ohne Beleg]]
 
 ### Verantwortungsvoller Umgang mit Geld
 Bereits in der Grundschule sollen Kinder den verantwortungsvollen Umgang mit Geld erlernen. Sie sollen Planungskompetenz aufbauen und kritisches Konsumverhalten so früh wie möglich entwickeln. Zu den Zielvorstellungen gehört u. a. die kritische Auseinandersetzung mit Werbung bzw. eine vergleichende Bewertung von Preisangeboten mit dem Ziel fiskalisch richtiger Entscheidungen. [[pkdfrivergl 1]]
@@ -74,12 +72,7 @@ Die Lösung verlangt neben Kenntnissen und Fertigkeiten beim Umgang mit Größen
 ## Typische Fehler
 ### Aus PIKAS
 - Sollten die Ergebnisse zeigen, dass ein Kind Schwierigkeiten mit der Darstellung des Geldes hat, sollten mit diesem zunächst die Münzen und Scheine, dann das Bestimmen von Geldwerten erneut thematisiert werden. [[pkdgeldinfo 3]]
-- Eine Aufgabe zum Preis je cm Körpergröße verlangt ggf. als Lösungsweg die Multiplikation zweier verschiedener Größen. Da dies mathematisch nicht möglich ist, sollte bei der Notation der Rechenaufgabe auf Größenbezeichnungen ganz verzichtet oder lediglich die für Geld verwendet werden. [[pkdfrihinw 2]] Fachlich genauer: „0,08 € je cm“ ist eine zusammengesetzte Größe (€/cm); 148 cm · 0,08 €/cm = 11,84 € ist korrekt – nicht multiplizierbar sind nur zwei Größen wie cm und € ohne Bezug aufeinander. In der Grundschule wird deshalb 148 · 8 ct = 1184 ct gerechnet. [[ohne Beleg]]
-
-### Weitere
-- Größere Münzen werden für wertvoller gehalten (die 10-Cent-Münze ist kleiner als die 5-Cent-Münze). [[ohne Beleg]]
-- 3,5 € wird als 3 € 5 ct gelesen. [[ohne Beleg]]
-- Beim Wechselgeld wird subtrahiert statt ergänzt und dabei verrechnet. [[ohne Beleg]]
+- Eine Aufgabe zum Preis je cm Körpergröße verlangt ggf. als Lösungsweg die Multiplikation zweier verschiedener Größen. Da dies mathematisch nicht möglich ist, sollte bei der Notation der Rechenaufgabe auf Größenbezeichnungen ganz verzichtet oder lediglich die für Geld verwendet werden. [[pkdfrihinw 2]] Fachlich genauer: „0,08 € je cm“ ist eine zusammengesetzte Größe (€/cm); 148 cm · 0,08 €/cm = 11,84 € ist korrekt – nicht multiplizierbar sind nur zwei Größen wie cm und € ohne Bezug aufeinander. In der Grundschule wird deshalb 148 · 8 ct = 1184 ct gerechnet. [[ptbsi 15]] [[ptbsi 33]]
 
 ## Bilder
 ![Münzen und Scheine](mathe/geld.svg)
@@ -113,18 +106,10 @@ Die Lösung verlangt neben Kenntnissen und Fertigkeiten beim Umgang mit Größen
 - **Preise einschätzen:** Stützpunkte in Preisstufen sammeln, z. B. 10 ct bis 1 €: Kugel Eis, Bleistift, Brötchen; 5 € bis 10 €: Taschenbuch, Eintritt ins Schwimmbad; 100 € bis 500 €: Fahrrad. Die Kinder bei der Auswahl der Repräsentanten beteiligen; den sozialen und kulturellen Kontext der Kinder beachten. Anders als bei Längen oder Gewichten ist eine genaue Zuordnung nicht möglich, denn die Preise von Waren sind von unterschiedlichen Faktoren abhängig und unterliegen Schwankungen. Wichtig kann es sein, direkte Beziehungen zwischen den Preisen verschiedener Waren herzustellen: So kosten beispielsweise 10 Kugeln Eis ungefähr soviel wie ein Taschenbuch. [[pkemige2 1]]
 
 ### Weitere Ideen
-- **Prospektrechnen:** Einkaufsliste mit 10 € Budget planen. [[ohne Beleg]]
-- **Münz-Fühlspiel:** Münzen ertasten (Rand, Größe, Dicke). [[ohne Beleg]]
-- **Flohmarkt:** Eigene Gegenstände mit Preisen anbieten, Einnahmen berechnen. [[ohne Beleg]]
 - **Budgetplan:** Turnja bekommt 5 € Taschengeld pro Woche und 20 € von der Oma – wie viel Geld hat sie nach vier Wochen? Was ist wichtig, was unwichtig? Mit einem Budget von 50 € auswählen und die Summe berechnen. [[gvs 21–22]] [[mat gvs:5]] [[mat gvs:6]]
-- **Münzen-Forschung:** Bildseite, Wertseite, Land; Münzdurchreiben mit Bleistift. [[ohne Beleg]]
-- **Geld im Wandel:** Tauschhandel, Muscheln, Münzen, Papiergeld und Karten – eine Zeitleiste. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Geldmemory** in den Varianten Karten zuordnen, klassisches Memory, „Wer hat die passende Karte?“ und Karten tauschen. [[pkdgeldinfo 3–4]]
-- **Wer zuerst 5 Euro hat?** Würfeln und Münzen sammeln; immer sofort gegen die nächstgrößere Münze eintauschen. [[ohne Beleg]]
-- **Wechselgeld-Duell:** Kassenkinder geben Wechselgeld, Prüfer kontrolliert. [[ohne Beleg]]
-- **Preisraten:** Gegenstände schätzen und mit realen Preisen vergleichen. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Spielgeld in Originalgröße, Preislisten mit glatten Beträgen (1 €, 2 €, 5 €).
