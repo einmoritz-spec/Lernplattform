@@ -5,11 +5,10 @@ klassen: 1, 2, 3, 4
 kurz: Sprachen und Schriften der Klasse, Mundarten der Region, Standardsprache und Gebärdensprache.
 lehrplan: lsa-d12-verstaendigung, lsa-d34-verstaendigung, he-d-sprachmittel, he-d-sprachnormen, th26-d-5, th26-d-7, th10-d-10, kmk-d-su1
 bild: deutsch/sprachen.svg
-buch: sks 9–10, 12–13, 15, 18–19, 26, 29, 40–41, 51, 53, 59, 61, 83, 86–87, 89
+buch: sks 9–10, 12–13, 15, 18–19, 26, 29, 40–41, 51, 53, 59, 61, 83, 86–87, 89 | ovgund 1 | bggs6 1
 schlagworte: Mehrsprachigkeit, Herkunftssprachen, Dialekt, Mundart, Standardsprache, Hochdeutsch, Gebärdensprache, DGS, Schriftsysteme, Sprachvergleich, Jugendsprache, simultan, sukzessiv, Deutsch als Zweitsprache, herkunftssprachlicher Unterricht, Bildungssprache, Sprachregister
 ---
 ## Sachinfo
-In vielen Klassen werden **mehrere Sprachen** gesprochen: Deutsch, Türkisch, Arabisch, Russisch, Polnisch, Englisch, Ukrainisch und mehr. Mehrsprachigkeit ist eine **Ressource**: Kinder können vergleichen, übersetzen und besitzen oft besondere Sprachsensibilität; Sprachvergleiche machen Strukturen des Deutschen bewusst (Artikel, Wortstellung, Schrift). Wertschätzung stärkt **Selbstvertrauen und Lernmotivation**. [[ohne Beleg]]
 
 ### Mehrsprachig aufwachsen [[sks 9–10, 12, 26]]
 Je nachdem, wie lange ein Kind Kontakt zur deutschen Sprache hat, variieren die sprachlichen Fähigkeiten im Deutschen, die das Kind bis zur Schuleingangsphase entwickelt haben kann. Mehrsprachige Kinder, die beispielsweise im Kindergarten mit etwa drei Jahren mit dem Deutscherwerb begonnen haben, können daher nicht mit einsprachig deutsch aufwachsenden Kindern verglichen werden.
@@ -40,10 +39,7 @@ Im **herkunftssprachlichen Unterricht (HSU)** lernen mehrsprachige Schülerinnen
 ### Dialekte und Standardsprache
 Ein **Dialekt** (Mundart) ist eine regionale Sprachvariante, die sich in Wortschatz, Grammatik und Aussprache von der Standardsprache unterscheidet. Er wird in der Regel nur in einem begrenzten Raum gesprochen und auch nur dort vollständig verstanden; Dialekte können schon von Nachbarort zu Nachbarort verschieden sein. Ein **Akzent** dagegen ist die besondere Aussprache einer Standardsprache, beeinflusst von Herkunft oder Muttersprache – er betrifft hauptsächlich Lautbildung und Intonation, nicht Wortschatz oder Grammatik. [[gsm-2026-1 35]]
 
-Dialekte in den drei Ländern: [[ohne Beleg]]
-- **Hessisch** (z. B. *Ebbelwoi* für Apfelwein)
-- **Thüringisch** (z. B. *Rostbrätel*, *nu* für ja)
-- **Sachsen-Anhalt:** im Süden ostmitteldeutsche Mundarten (z. B. Anhaltisch), im Norden niederdeutsche (Altmärkisch)
+In **Sachsen-Anhalt** wird im Norden **Niederdeutsch** (Platt) gesprochen – in drei großen Varianten: Altmärker Platt, Harzer Platt und das Plattdeutsch der Börde. [[ovgund 1]]
 
 Daneben gibt es die **Standardsprache** (Hochdeutsch), die überall verstanden wird und in Schule, Schrift und Medien üblich ist. Kinder lernen zu wechseln (**Code-Switching**) und zu wissen, wann welche Sprache passt (Familie, Freunde, Schule).
 
@@ -51,13 +47,10 @@ Daneben gibt es die **Standardsprache** (Hochdeutsch), die überall verstanden w
 Die alphabetische Schreibstrategie ermöglicht das korrekte Schreiben von lautgetreuen Wörtern (z. B. Oma) und führt natürlicherweise zu Fehlern beim Schreiben von nicht-lautgetreuen Wörtern (z. B. Hand ➔ Hant aufgrund der Auslautverhärtung). **Dialektale Einflüsse** in der gesprochenen Sprache können in vergleichbarer Weise zu Rechtschreibfehlern führen (z. B. grün ➔ krün bei entsprechender dialektaler Prägung). Für die Sprache der Lehrkraft gilt: Bei Redensarten, Sprachbildern, Ironie, seltenen Wörtern und auch bei nicht allgemein genutzten dialektalen Ausdrücken Passung zu den Sprachkompetenzen prüfen, sonst eher nicht nutzen. [[sks 29]]
 
 ### Gebärdensprache
-Die **Deutsche Gebärdensprache (DGS)** ist eine eigenständige Sprache mit eigener Grammatik und eigenem Wortschatz, kein „Zeichenalphabet“. Sie wird mit Händen, Mimik und Körperhaltung gesprochen und ist in Deutschland als Sprache anerkannt; ein **Fingeralphabet** ergänzt sie. Gehörlose Menschen sind eine **Sprachgemeinschaft**. Kinder lernen einfache Gebärden und erleben Verständigung ohne Lautsprache. [[ohne Beleg]]
+Die **Deutsche Gebärdensprache** ist in Deutschland als eigenständige Sprache anerkannt; lautsprachbegleitende Gebärden sind als Kommunikationsform der deutschen Sprache anerkannt. [[bggs6 1]]
 
 ### Gebärden in der Schule [[sks 53, 83]]
 Gehörlose Schülerinnen und Schüler sprechen häufig Gebärdensprache und haben eine Assistenz durch einen Gebärdendolmetscher. Unter dem Begriff **Unterstützte Kommunikation (UK)** werden alle therapeutischen und pädagogischen Hilfen und Maßnahmen zusammengefasst, die Menschen mit einer fehlenden oder eingeschränkten Lautsprache bei der Erweiterung ihrer kommunikativen Kompetenz helfen. Dies können ergänzende oder ersetzende körpereigene Kommunikationsmittel sein (z. B. Gebärden), nichtelektronische und/oder elektronische Kommunikationsmethoden/-hilfen (Kommunikationstafeln und -bücher; Kommunikationsgeräte – sog. „Talker“ mit Sprachausgabe). Auch in anderen, unterrichtlichen Zusammenhängen können Pantomimen und Gebärden das Verstehen von Wörtern unterstützen. [[sks 13]]
-
-### Sprachregister
-Je nach Situation sprechen wir anders: **Umgangssprache/Alltagssprache**, **Standardsprache**, **Bildungssprache**, **Fachsprache**, **Jugendsprache**, **formelle Sprache**, digitale Kommunikation (Emojis, Abkürzungen). Kinder lernen **angemessen** zu sprechen („Was passt zu wem?“) und **sprachliche Vielfalt** wertzuschätzen. [[ohne Beleg]]
 
 ### Allgemein-, Bildungs- und Fachsprache [[sks 40]]
 Informierte Lehrkräfte kennen die Unterschiede von Allgemein-, Bildungs- und Fachsprache und können diese sog. **Sprachregister** vielfältig und reichhaltig anbieten. Sprachregister unterscheiden sich in ihrem bevorzugten Wortschatz und der Grammatik und werden entsprechend ihrer kommunikativen Funktion sprecher-, situations- und adressatengerecht eingesetzt. Bildungssprache ist auch im „Mündlichen“ durch formale „Schriftlichkeit“ charakterisiert. [[sks 41]]
@@ -68,20 +61,11 @@ Informierte Lehrkräfte kennen die Unterschiede von Allgemein-, Bildungs- und Fa
 | Bildungssprache | für schulisch-akademische Kontexte typische Sprache („nachschlagen“) | eher lange Sätze durch Nebensätze, durch Verwendung von Adjektiven, Bestimmungen von Ort/Zeit/Art und Weise, dadurch oft „lange“ Verbklammer bei Präfix-Verben, unpersönliche „man“ Formulierungen, rhetorische und indirekte Fragen |
 | Fachsprache | für bestimmte Fachgebiete typische Sprache („Rücktritt“) | zusätzlich zu bildungssprachlichen Merkmalen: niedrig frequente Wörter, Fremdwörter, spezielle Bedeutung auch alltagssprachlicher Wörter („mal nehmen“ vs. „kannst dir mal was nehmen“) [[sks 41]] |
 
-### Sprachwandel
-Sprachen verändern sich: Neue Wörter (Handy, Selfie), Fremdwörter, alte Wörter verschwinden. **Lehnwörter** (Fenster, Kaffee, Sofa) zeigen, wie Sprachen sich beeinflussen. [[ohne Beleg]]
-
-> Jedes Kind darf zeigen, welche Sprachen es spricht – das stärkt und macht die Klasse reicher. [[ohne Beleg]]
-
 ## Typische Fehler
 ### Aus der Handreichung
 - Vokalersetzungen (z. B. Flasche ➔ Flaschä) oder Vokaleinschübe in Konsonantenverbindungen (z. B. Straße ➔ Schitraße), etwa bei türkisch-deutsch-sprachigen Kindern: Solche Veränderungen, die sich durch die andere Sprache erklären lassen, sind keine Anzeichen für eine phonologische Auffälligkeit. [[sks 19]]
 - Artikel werden weggelassen: Das kann ein Transferphänomen sein, da die andere Sprache keine Artikel kennt oder diese nicht weitgehend obligatorisch sind wie im Deutschen. [[sks 59]]
 - Dialektale Einflüsse in der gesprochenen Sprache können zu Rechtschreibfehlern führen (z. B. grün ➔ krün bei entsprechender dialektaler Prägung). [[sks 29]]
-
-### Weitere
-- Dialekte werden als „falsches Deutsch“ abgewertet. [[ohne Beleg]]
-- Mehrsprachigkeit wird als Defizit gesehen. [[ohne Beleg]]
 
 ## Bilder
 ![Hallo in vielen Sprachen](deutsch/sprachen.svg)
@@ -111,21 +95,11 @@ Sprachen verändern sich: Neue Wörter (Handy, Selfie), Fremdwörter, alte Wört
 - **Spannende Sprachen** (ab Kl. 3): Ein großer Teil der Kinder und Jugendlichen bringt vielfältige mehrsprachige Fähigkeiten mit in die Schule, die im Unterricht aber oft nicht berücksichtigt werden. [[fm-2025-2 6–11]]
 
 ### Weitere Ideen
-- **Sprachenporträt:** Kinder malen ihre Sprachen in eine Körperumriss-Figur. [[ohne Beleg]]
-- **Willkommensplakat** in allen Klassensprachen. [[ohne Beleg]]
-- **Gebärdensprach-Workshop** mit gehörlosen Gästen. [[ohne Beleg]]
-- **Wörter aus aller Welt:** Begrüßung, Zahlen, Familie in allen Klassensprachen sammeln. [[ohne Beleg]]
-- **Dialekt-Forschung:** Großeltern befragen, Dialektwörter sammeln. [[ohne Beleg]]
-- **Lehnwörter-Detektive:** Wörter aus anderen Sprachen im Deutschen suchen. [[ohne Beleg]]
-- **Mehrsprachiges Buch:** Kinder bringen Bücher aus ihren Sprachen mit. [[ohne Beleg]]
-- **Sprachen-Landkarte:** Auf einer Weltkarte die Sprachen der Klasse markieren. [[ohne Beleg]]
+- **Sprachenporträt:** Die Kinder bringen auf einer Körpersilhouette Körperteile durch Ausmalen mit ihren Sprachen in Verbindung (*Kurdisch ist die Sprache meines Herzens*) und erzählen einander, was dahintersteckt. [[gd-75 6]]
+- **Mehrsprachige Beschriftungen** im Klassenzimmer zeigen die sprachliche Vielfalt. [[fm-2025-2 6–11]]
+- **Mehrsprachige Bücher**, Zeitschriften und Spiele mitbringen oder die Kinder darum bitten – das macht die sprachliche Vielfalt deutlich und zeigt Wertschätzung. [[fm-2025-2 6–11]]
 
 ## Spiele und Methoden
-- **Hallo in allen Sprachen:** Begrüßungsrunde. [[ohne Beleg]]
-- **Wörter-Memory:** Gleiche Wörter in verschiedenen Sprachen. [[ohne Beleg]]
-- **Gebärden-Pantomime:** Wörter in Gebärden zeigen. [[ohne Beleg]]
-- **Dialekt-Quiz:** Dialektwörter raten. [[ohne Beleg]]
-- **Sprachenrätsel:** „Welche Sprache ist das?“ (Audio). [[ohne Beleg]]
 - **Zungenbrecher:** Im Internet findet man eine Menge Zungenbrecher wie diese zum Ausprobieren: „Wenn Fliegen hinter Fliegen fliegen, fliegen Fliegen Fliegen nach“ – „Zehn zahme Zebras zogen zehn Zentner Zucker zum Zirkus“. Probieren Sie doch mal gemeinsam, sich eigene auszudenken! [[mmg 9]]
 - **Buchstaben- und Wörterspiele:** Wörter finden, die mit dem gleichen Buchstaben beginnen und aufhören: „nein“, „Ente“, „Tat“, „gering“ … – In kurzen Wörtern einige Buchstaben vertauschen und die Wörter erraten lassen: „Ketar“ (Kater), „Maub“ (Baum), „Trob“ (Brot) … – Sätze finden, in denen alle Wörter mit demselben Buchstaben beginnen: „Kein Kater kann Kürbis kochen.“ – Geheimsprachen erfinden, indem nach jeder Silbe zum Beispiel „bi“ eingeschoben wird: „Wasbi möchbitestbi dubi heubitebi esbisenbi?“ [[mmg 9]]
 

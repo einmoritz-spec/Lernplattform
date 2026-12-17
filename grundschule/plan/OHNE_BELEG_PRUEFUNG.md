@@ -137,6 +137,7 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | werken | bohren-nageln-leimen.md | 14 | 0 | 5 | 9 |
 | werken | saegen-feilen-schleifen.md | 15 | 0 | 4 | 11 |
 | werken | oberflaechen.md | 13 | 0 | 3 | 10 |
+| deutsch | sprachvielfalt.md | 21 | 0 | 5 | 16 |
 
 ## Neue Web-Quellen (daten/literatur.json)
 
@@ -155,7 +156,6 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | phfzs | Deißler (2005), PH Freiburg: Vorlesungsfolien Geometrie Kap. 4 (Ähnlichkeit, k²) | vergroessern-parkette |
 | rdrreg | Rat für deutsche Rechtschreibung (2024): Amtliches Regelwerk | pronomen, doppelkonsonant-dehnung |
 | duddass | Duden Sprachratgeber: das oder dass | s-laute |
-| rdrreg | Rat für deutsche Rechtschreibung (2024): Amtliches Regelwerk | pronomen |
 | ubakf | UBA (2015): Kompostfibel | boden-kompost |
 | nabrw | NABU (2026): Der Regenwurm im Porträt | boden-kompost |
 | splbr | Lexikon der Biologie (Spektrum, 1999): Ranken | kletterpflanzen |
@@ -181,6 +181,8 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 | urwffs | Universität Rostock: Werkzeugführerschein, Die Feinsäge | saegen-feilen-schleifen |
 | urwfls | Universität Rostock: Werkzeugführerschein, Die Laubsäge | saegen-feilen-schleifen |
 | komnet | KomNet NRW (LGA NRW, 2020): Aufbewahrung ölgetränkter Lappen nach DGUV Information 205-001 | oberflaechen |
+| bggs6 | Behindertengleichstellungsgesetz § 6 (Gebärdensprache) | sprachvielfalt |
+| ovgund | OVGU Magdeburg (2023): Niederdeutsch in Sachsen-Anhalt | sprachvielfalt |
 
 ## Vorher falsch (Korrekturen)
 - mathe/roemische-zahlen.md: „Ein Zeichen steht höchstens dreimal hintereinander“ ohne Ausnahme – M darf beliebig oft stehen (Hemme); IIII war lange die übliche Schreibweise (Uhrenmuseum). Ägyptische Zahlen als „Bündelungssystem“ → additives System zur Basis zehn.
@@ -1148,3 +1150,30 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - Unterrichtsideen / Weitere Ideen: - **Musterbrett** mit allen Oberflächen für die Werkraumwand.
 - Unterrichtsideen / Weitere Ideen: - **Eigenes Werkstück** (Schlüsselbrett, Untersetzer) passend behandeln und die Wahl begründen.
 - Unterrichtsideen / Weitere Ideen: - **Möbel früher und heute:** Wie wurde Holz früher geschützt? (KB)
+
+### deutsch/sprachvielfalt.md
+
+- Sachinfo: In vielen Klassen werden **mehrere Sprachen** gesprochen: Deutsch, Türkisch, Arabisch, Russisch, Polnisch, Englisch, Ukrainisch und mehr. Mehrsprachigkeit ist eine **Ressource**: Kinder können vergleichen, übersetzen und besitzen oft besondere Sprachsensibilität; Sprachvergleiche machen Strukturen des Deutschen bewusst (Artikel, Wortstellung, Schrift). Wertschätzung stärkt **Selbstvertrauen und Lernmotivation**.
+- Sachinfo / Dialekte und Standardsprache (ersetzt): Dialekte in den drei Ländern:
+- Sachinfo / Dialekte (Liste zur Stelle): **Hessisch** (z. B. *Ebbelwoi* für Apfelwein)
+- Sachinfo / Dialekte (Liste zur Stelle): **Thüringisch** (z. B. *Rostbrätel*, *nu* für ja)
+- Sachinfo / Dialekte (Liste zur Stelle): **Sachsen-Anhalt:** im Süden ostmitteldeutsche Mundarten (z. B. Anhaltisch), im Norden niederdeutsche (Altmärkisch)
+- Sachinfo / Gebärdensprache (ersetzt): Die **Deutsche Gebärdensprache (DGS)** ist eine eigenständige Sprache mit eigener Grammatik und eigenem Wortschatz, kein „Zeichenalphabet“. Sie wird mit Händen, Mimik und Körperhaltung gesprochen und ist in Deutschland als Sprache anerkannt; ein **Fingeralphabet** ergänzt sie. Gehörlose Menschen sind eine **Sprachgemeinschaft**. Kinder lernen einfache Gebärden und erleben Verständigung ohne Lautsprache.
+- Sachinfo / Sprachregister: Je nach Situation sprechen wir anders: **Umgangssprache/Alltagssprache**, **Standardsprache**, **Bildungssprache**, **Fachsprache**, **Jugendsprache**, **formelle Sprache**, digitale Kommunikation (Emojis, Abkürzungen). Kinder lernen **angemessen** zu sprechen („Was passt zu wem?“) und **sprachliche Vielfalt** wertzuschätzen.
+- Sachinfo / Sprachwandel: Sprachen verändern sich: Neue Wörter (Handy, Selfie), Fremdwörter, alte Wörter verschwinden. **Lehnwörter** (Fenster, Kaffee, Sofa) zeigen, wie Sprachen sich beeinflussen.
+- Sachinfo / Sprachwandel: > Jedes Kind darf zeigen, welche Sprachen es spricht – das stärkt und macht die Klasse reicher.
+- Typische Fehler / Weitere: - Dialekte werden als „falsches Deutsch“ abgewertet.
+- Typische Fehler / Weitere: - Mehrsprachigkeit wird als Defizit gesehen.
+- Unterrichtsideen / Weitere Ideen (ersetzt): - **Sprachenporträt:** Kinder malen ihre Sprachen in eine Körperumriss-Figur.
+- Unterrichtsideen / Weitere Ideen (ersetzt): - **Willkommensplakat** in allen Klassensprachen.
+- Unterrichtsideen / Weitere Ideen (ersetzt): - **Mehrsprachiges Buch:** Kinder bringen Bücher aus ihren Sprachen mit.
+- Unterrichtsideen / Weitere Ideen: - **Gebärdensprach-Workshop** mit gehörlosen Gästen.
+- Unterrichtsideen / Weitere Ideen: - **Wörter aus aller Welt:** Begrüßung, Zahlen, Familie in allen Klassensprachen sammeln.
+- Unterrichtsideen / Weitere Ideen: - **Dialekt-Forschung:** Großeltern befragen, Dialektwörter sammeln.
+- Unterrichtsideen / Weitere Ideen: - **Lehnwörter-Detektive:** Wörter aus anderen Sprachen im Deutschen suchen.
+- Unterrichtsideen / Weitere Ideen: - **Sprachen-Landkarte:** Auf einer Weltkarte die Sprachen der Klasse markieren.
+- Spiele und Methoden: - **Hallo in allen Sprachen:** Begrüßungsrunde.
+- Spiele und Methoden: - **Wörter-Memory:** Gleiche Wörter in verschiedenen Sprachen.
+- Spiele und Methoden: - **Gebärden-Pantomime:** Wörter in Gebärden zeigen.
+- Spiele und Methoden: - **Dialekt-Quiz:** Dialektwörter raten.
+- Spiele und Methoden: - **Sprachenrätsel:** „Welche Sprache ist das?“ (Audio).

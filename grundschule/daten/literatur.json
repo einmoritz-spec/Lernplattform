@@ -11061,5 +11061,46 @@
       "url": "https://www.komnet.nrw.de/_sitetools/dialog/11795"
     },
     "web": true
+  },
+  {
+    "id": "bggs6",
+    "kurz": "BGG § 6: Gebärdensprache",
+    "titel": "Gesetz zur Gleichstellung von Menschen mit Behinderungen (Behindertengleichstellungsgesetz – BGG), § 6 Gebärdensprache und Kommunikation von Menschen mit Hör- und Sprachbehinderungen",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/bgg/__6.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "zusatz": "Gesetze im Internet; abgerufen am 17.12.2026",
+      "url": "https://www.gesetze-im-internet.de/bgg/__6.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ovgund",
+    "kurz": "OVGU Magdeburg: Niederdeutsch in Sachsen-Anhalt",
+    "titel": "Wie steht es um Nedderdütsch in Sassen-Anholt? (Pressemitteilung Nr. 94/2023)",
+    "autoren": "",
+    "verlag": "Otto-von-Guericke-Universität Magdeburg",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://ovgu.de/unimagdeburg_media/Presse/Dokumente/Pressemitteilungen/2023/PM+Wie+steht+es+um+Nedderd%C3%BCtsch+in+Sassen_Anholt-p-109430.pdf",
+    "apa": {
+      "org": "Otto-von-Guericke-Universität Magdeburg",
+      "zusatz": "Pressemitteilung Nr. 94/2023 vom 28.09.2023",
+      "url": "https://ovgu.de/unimagdeburg_media/Presse/Dokumente/Pressemitteilungen/2023/PM+Wie+steht+es+um+Nedderd%C3%BCtsch+in+Sassen_Anholt-p-109430.pdf"
+    },
+    "web": true
   }
 ]
