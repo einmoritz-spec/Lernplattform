@@ -339,9 +339,11 @@ baustein("richtigfalsch", {
     const sp = 16, tw = c.w - 2 * sp, kb = 5;
     let y = 0, svg = txt(tw + sp / 2, 4, "richtig", { fam: c.fam, size: c.size * .75, anchor: "mitte", farbe: FARBE.grau }) + txt(tw + sp * 1.5, 4, "falsch", { fam: c.fam, size: c.size * .75, anchor: "mitte", farbe: FARBE.grau });
     y = 6; const br = [];
+    // neben einem höheren Nachbarn: Zeilen etwas weiter auseinander (höchstens 6 mm mehr je Zeile)
+    const ex = AB.dehnExtra(this, d, c, items.length, 6);
     for (const it of items) {
-      const s = satz(it.t, { w: tw - 3, size: c.size, fam: c.fam, y0: y });
-      const h = Math.max(s.h, 8), my = y + h / 2;
+      const s = satz(it.t, { w: tw - 3, size: c.size, fam: c.fam, y0: y + ex / 2 });
+      const h = Math.max(s.h, 8) + ex, my = y + h / 2;
       svg += s.svg;
       [true, false].forEach((v, i) => {
         const cx = tw + sp / 2 + i * sp;
@@ -377,6 +379,7 @@ baustein("auswahl", {
       else { f = { t: z, a: [] }; fragen.push(f); }
     }
     let y = 0, svg = ""; const br = [], kb = c.size * PT * .72;
+    const ex = AB.dehnExtra(this, d, c, fragen.length - 1, 10);
     for (const q of fragen) {
       if (q.t) { const s = satz(q.t, { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += s.svg; y += s.h; }
       const lh = c.size * PT * 1.55;
@@ -391,7 +394,7 @@ baustein("auswahl", {
         else { /* lange Antworten umbrechen statt das ganze Blatt zu verkleinern */
           const s = satz(a.t, { w: c.w - xx - kb - 2, size: c.size, fam: c.fam, x0: xx + kb + 2, y0: zeileY + lh * .72 - c.size * PT * .95 }); svg += s.svg; zeileY += Math.max(lh, s.h + lh * .3); }
       }
-      y = (d.nebeneinander ? zeileY + lh : zeileY) + 2.5; br.push(y);
+      y = (d.nebeneinander ? zeileY + lh : zeileY) + 2.5 + (q !== fragen[fragen.length - 1] ? ex : 0); br.push(y);
     }
     return { h: y, svg, br };
   },
@@ -419,7 +422,8 @@ baustein("zuordnen", {
       size *= .92;
     }
     /* sehr viele Paare (z. B. 24): Zeilenabstand enger, damit der Baustein auf eine Seite passt */
-    const lh = Math.min(Math.max(9, size * PT * 1.9), Math.max(195 / Math.max(1, paare.length), size * PT * 1.25)), luecke = Math.max(22, Math.min(55, c.w - lw - rw - 8));
+    const lh0 = Math.min(Math.max(9, size * PT * 1.9), Math.max(195 / Math.max(1, paare.length), size * PT * 1.25));
+    const lh = c.hoehe > 0 && paare.length > 1 ? Math.max(lh0, Math.min(lh0 * 1.6, c.hoehe / paare.length)) : lh0, luecke = Math.max(22, Math.min(55, c.w - lw - rw - 8));
     const start = Math.max(0, (c.w - (lw + rw + 8 + luecke)) / 2), sw = start + lw + 4, rx = sw + luecke;
     let svg = "";
     const H = paare.length * lh, rh = H / Math.max(1, rechts.length), ry = j => rechts.length === paare.length ? j * lh + lh / 2 : j * rh + rh / 2;

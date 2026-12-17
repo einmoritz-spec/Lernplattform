@@ -1062,6 +1062,13 @@ function zeilenAbstand(c, d, zeilen, h, gap) {
   if (!(c.hoehe > 0) || zeilen < 2 || d.frage) return gap;
   return Math.max(gap, Math.min(gap * 3, (c.hoehe - zeilen * h) / (zeilen - 1)));
 }
+/* Zusätzlicher Abstand je Lücke, damit ein Listen-Baustein neben einem höheren Nachbarn mit ihm zusammen endet:
+   einmal ohne Dehnen messen (Texte dabei nicht anmelden), Rest auf die Lücken verteilen, höchstens max mm je Lücke */
+function dehnExtra(def, d, c, luecken, max) {
+  if (!(c.hoehe > 0) || luecken < 1 || d.frage) return 0;
+  const h0 = txPause(() => def.render(d, { ...c, hoehe: 0 }).h);
+  return Math.max(0, Math.min(max, (c.hoehe - h0) / luecken));
+}
 /* höchstens max je Zeile, aber gleichmäßig verteilt (5 bei max 4 → 3 je Zeile), ohne zusätzliche Zeile */
 const gleichVerteilt = (n, max) => Math.max(1, Math.ceil(n / Math.ceil(n / Math.max(1, max)))) || 1;
 /* Unvollständige letzte Zeile mittig setzen (5 bei 3 Spalten → die unteren 2 stehen in der Mitte) */
@@ -1295,5 +1302,5 @@ function rechne(a) {
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
 return { linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, leseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
-  anwAbgleich, anwEigenMerken, ANW_TEXTE, S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, teilWert, raster, zeilenAbstand, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
+  anwAbgleich, anwEigenMerken, ANW_TEXTE, S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, teilWert, raster, zeilenAbstand, dehnExtra, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();
