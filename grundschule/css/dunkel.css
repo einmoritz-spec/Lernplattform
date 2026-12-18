@@ -54,6 +54,16 @@ html.gs-dunkel body{background:var(--papier);color:var(--tinte)}
 
 /* ---------- Dunkler Modus: Einzelheiten ---------- */
 @media screen{
+/* Arbeitsblatt › Meine Blätter: Leiste dunkel statt voller Akzentfläche, nur der gewählte Eintrag farbig */
+html.gs-dunkel .ab-datei-nav{background:var(--karte);box-shadow:inset -1px 0 0 var(--linie)}
+html.gs-dunkel .ab-datei-nav button{color:var(--tinte)}
+html.gs-dunkel .ab-datei-nav button svg{color:var(--grau)}
+html.gs-dunkel .ab-datei-nav button:hover{background:var(--flaeche)}
+html.gs-dunkel .ab-datei-nav button.an{background:var(--akzent-hell);color:var(--akzent)}
+html.gs-dunkel .ab-datei-nav button.an svg{color:var(--akzent)}
+html.gs-dunkel .ab-datei-trenn{background:var(--linie)}
+html.gs-dunkel .ab-rahmen.handy .ab-datei-nav{background:var(--papier);box-shadow:none}
+html.gs-dunkel .ab-rahmen.handy .ab-datei-nav>button{background:var(--karte)}
 /* Bilder-Flächen: Zeichnungen haben dunkle Linien und Schrift – auf gedämpft hellem Grund bleiben sie lesbar */
 html.gs-dunkel .karte .kbild,html.gs-dunkel .thema-kopf .tbild{background:color-mix(in srgb,var(--akzent) 13%,#cfd3d9)}
 /* Kopfzeile */
