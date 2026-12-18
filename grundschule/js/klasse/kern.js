@@ -15,6 +15,14 @@
   let speicherT = 0;
   const speichern = sofort => { clearTimeout(speicherT); const f = () => { try { localStorage.setItem(LS, JSON.stringify(D)); } catch { } }; sofort ? f() : (speicherT = setTimeout(f, 200)); };
   addEventListener("pagehide", () => speichern(true));
+  /* zweites Fenster (Tafel auf dem zweiten Bildschirm) hat gespeichert: Stand übernehmen, solange hier kein Werkzeug offen ist –
+     sonst würde dieses Fenster beim Schließen den älteren Stand zurückschreiben */
+  function neuLaden() {
+    try { const n = JSON.parse(localStorage.getItem(LS)) || {}; for (const k of Object.keys(D)) delete D[k]; Object.assign(D, leer(), n); } catch { }
+    D.einst ||= {}; D.ablauf ||= leerAblauf();
+    D.klassen.forEach(k => { k.einst ||= structuredClone(D.einst); k.ablauf ||= structuredClone(D.ablauf); });
+  }
+  addEventListener("storage", e => { if (e.key === LS && e.newValue && !aktivW) { clearTimeout(speicherT); neuLaden(); } });
 
   /* Alles gilt je Klasse: Einstellungen der Werkzeuge (Ampel, Timer, Gruppen …) und der Tagesplan liegen in der Klasse.
      D.einst / D.ablauf bleiben nur für „noch keine Klasse“ und als Vorlage. Ältere Daten: jede Klasse bekommt einmalig eine Kopie. */
@@ -129,6 +137,13 @@
     // im Verlauf zurück (dann öffnet „Zurück“ danach nicht wieder die Tafel); nur wenn es keine Seite davor gibt, zum gemerkten Ziel
     if (window.GSP_ZURUECK) GSP_ZURUECK.seiteZurueck(ziel); else location.hash = ziel;
   }
+  /* Tafel auf den zweiten Bildschirm (js/bildschirm.js): dort weiter, hier zurück ins Portal */
+  const tvGeht = () => !!window.Bildschirm && !Bildschirm.IST_TV && !nurTafel() && "BroadcastChannel" in window;
+  async function aufTv() {
+    $(".kw-pop")?.remove();
+    if (fsEl()) echt(false);
+    if (await Bildschirm.starten(aktivW)) verlassen();
+  }
   /* obere Leiste: Werkzeuge in der Mitte, rechts Vollbild-Schalter und Schließen */
   function oben() {
     let l = $("#kwVL"), x = $("#kwX");
@@ -143,7 +158,7 @@
     const uhrDa = !sichtbar("timer") && $("#kwMini")?.hidden !== false;
     if (handy) x.innerHTML = `<button class="kw-x-mehr" id="kwMehr" aria-label="Mehr">${ic('<circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/>')}</button>
       ${nurTafel() ? "" : `<button class="kw-x-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
-    else x.innerHTML = `${!sichtbar("timer") && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}${KL.stift ? `<button class="kw-x-stift ${KL.stift.an ? "an" : ""}" data-tip="Stift (s)">${ic(KL.stift.ic)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
+    else x.innerHTML = `${!sichtbar("timer") && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}${KL.stift ? `<button class="kw-x-stift ${KL.stift.an ? "an" : ""}" data-tip="Stift (s)">${ic(KL.stift.ic)}</button>` : ""}${tvGeht() ? `<button class="kw-x-tv" data-tip="Auf zweitem Bildschirm zeigen">${ic(Bildschirm.IC)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
       ${nurTafel() ? "" : `<button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
     $("#kwKlasse", l)?.addEventListener("click", e => klassenWahl(e.currentTarget));
     $("nav", l).oncontextmenu = e => { const a = e.target.closest("a[data-w]"); if (a) { e.preventDefault(); werkzeugMenue(a); } };
@@ -152,15 +167,17 @@
     eng();
     $(".kw-x-zu", x)?.addEventListener("click", verlassen);
     $(".kw-x-teilen", x)?.addEventListener("click", teilen);
+    $(".kw-x-tv", x)?.addEventListener("click", aufTv);
     $(".kw-x-stift", x)?.addEventListener("click", () => KL.stift.schalten());
     /* Handy: Timer, Teilen und Vollbild stecken hinter den drei Punkten */
     $("#kwMehr", x)?.addEventListener("click", e => pop(e.currentTarget, `<div class="kw-fw-liste">
         ${uhrDa ? `<button data-m="uhr">${ic(UHR)}<span>Timer einblenden</span></button>` : ""}
         ${KL.stift ? `<button data-m="stift">${ic(KL.stift.ic)}<span>${KL.stift.an ? "Stift aus" : "Stift"}</span></button>` : ""}
+        ${tvGeht() ? `<button data-m="tv">${ic(Bildschirm.IC)}<span>Auf zweitem Bildschirm</span></button>` : ""}
         <button data-m="teilen">${ic(TEILEN)}<span>Teilen</span></button>
         ${fsGeht() ? `<button data-m="voll">${fsEl() ? IC.vollAus : IC.voll}<span>${fsEl() ? "Vollbild verlassen" : "Vollbild"}</span></button>` : ""}</div>`, p => {
       p.classList.add("kw-fw-pop");
-      p.onclick = ev => { const b = ev.target.closest("[data-m]"); if (!b) return; p.remove(); ({ uhr: miniAuf, teilen, voll: () => echt(!fsEl()), stift: () => KL.stift.schalten() })[b.dataset.m](); };
+      p.onclick = ev => { const b = ev.target.closest("[data-m]"); if (!b) return; p.remove(); ({ uhr: miniAuf, tv: aufTv, teilen, voll: () => echt(!fsEl()), stift: () => KL.stift.schalten() })[b.dataset.m](); };
     }));
     $(".kw-x-uhr", x)?.addEventListener("click", () => miniAuf());
     $(".kw-x-voll", x)?.addEventListener("click", () => echt(!fsEl()));
@@ -602,6 +619,7 @@
 
   window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, einst,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
-    get aktiv() { return aktivW; }, sichtbar, zeigbar, ausblenden, get ausgeblendet() { return [...ausListe()]; }, obenNeu: () => oben(), nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, geh, ICON_EINST, AUGE, AUGE_ZU };
+    get aktiv() { return aktivW; }, sichtbar, zeigbar, ausblenden, get ausgeblendet() { return [...ausListe()]; }, obenNeu: () => oben(), nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, geh, neuLaden, anzeigeZeit,
+    liste: () => REIHE.filter(inLeisteZeigen).map(w => ({ w, name: W[w].name, ic: W[w].ic || "M4 4h16v16H4z" })), ICON_EINST, AUGE, AUGE_ZU };
   timerTakt();
 })();

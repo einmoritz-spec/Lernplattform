@@ -13,6 +13,7 @@
   /* Richtung: „hoch“ (Standard) – die Fläche füllt sich, die Ziffern zählen hoch; „ab“ – die Restzeit wird weniger (wie ein Time Timer) */
   const hoch = () => E().richtung !== "ab";
   KL.timerHoch = hoch;
+  KL.timerBedienen = { startPause: () => startPause(), plus: m => plus(m), zurueck: () => zurueck() };   // Steuerung vom zweiten Bildschirm (js/bildschirm.js)
   const zeitAuf = ms => zeit(Math.floor(ms / 1000) * 1000);
   const anzeige = () => ANZEIGEN.some(([k]) => k === E().anzeige) ? E().anzeige : "uhr";
   /* Farbe: einer der Töne oder eine eigene (#rrggbb) */
