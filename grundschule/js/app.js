@@ -1957,7 +1957,7 @@ function binden() {
   document.addEventListener("keydown", e => {
     if (NUR_TAFEL && !["ArrowLeft", "ArrowRight"].includes(e.key)) return; // geteiltes Tafeltool: keine Portal-Kürzel
     const offen = $$(".overlay").filter(o => !o.hidden).pop();
-    if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } location.hash = eltern(); return; }
+    if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } if (window.GSP_ZURUECK?.aktiv) { GSP_ZURUECK.seiteZurueck(eltern()); return; } location.hash = eltern(); return; }
     if (offen?.id === "zsDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); zsBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen?.id === "spielDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); spielBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen || e.target.matches("input, textarea, select") || e.target.isContentEditable || e.altKey || e.metaKey) return;
@@ -2034,7 +2034,7 @@ window.Portal = { blattKern, zaehler, lupe, zsKlassenleben, zsKarten,
   try { await laden(); } catch (e) { datenDa(); haupt().innerHTML = `<div class="seite leer">Daten konnten nicht geladen werden.</div>`; return; }
   datenDa();
   /* war beim Schließen der App die Tafelansicht (Klassenwerkzeuge) offen, geht es dort weiter */
-  try { const offen = localStorage.getItem("gsp.kwOffen"); if (offen && /^#\/klasse\//.test(offen) && (!location.hash || location.hash === "#/" || location.hash === "#")) history.replaceState(null, "", offen); } catch { }
+  try { const offen = localStorage.getItem("gsp.kwOffen"); if (offen && /^#\/klasse\//.test(offen) && (!location.hash || location.hash === "#/" || location.hash === "#")) history.replaceState(history.state, "", offen); } catch { }
   route();
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(() => {});
 })();

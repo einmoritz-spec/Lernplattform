@@ -61,10 +61,12 @@
     D.aus = ausListe().filter(x => x !== w && W[x]); if (an) D.aus.push(w);
     speichern();
     if (!aktivW) return;
-    if (an && w === aktivW) { location.hash = "#/klasse/" + REIHE.find(zeigbar); return; }
+    if (an && w === aktivW) { geh("#/klasse/" + REIHE.find(zeigbar)); return; }
     oben(); ctx?.unterleiste(REIHE.filter(inLeisteZeigen).map(x => `<a href="#/klasse/${x}" class="ul-l ${x === aktivW ? "aktiv" : ""}">${W[x].name}</a>`).join(""));
   }
   let aktivW = null, ctx = null;
+  /* Wechsel innerhalb der Tafel ohne neuen Verlaufsschritt („Zurück“ schließt die Tafel in einem Schritt) */
+  const geh = h => window.GSP_ZURUECK ? GSP_ZURUECK.tafelGehe(h) : (location.hash = h);
 
   const IC = {
     voll: ic("M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"),
@@ -80,7 +82,7 @@
     if (!W[id]) id = REIHE[0];
     /* geteilte Einrichtung im Link (…?k=…): als neue Klasse übernehmen, dann den Link aufräumen */
     const paket = location.hash.match(/[?&]k=([^&]+)/);
-    if (paket) { history.replaceState(null, "", location.pathname + location.search + "#/klasse/" + id); uebernehmen(paket[1]); }
+    if (paket) { history.replaceState(history.state, "", location.pathname + location.search + "#/klasse/" + id); uebernehmen(paket[1]); }
     const neuDa = !aktivW;
     if (aktivW && aktivW !== id) W[aktivW].weg?.();
     $(".kw-pop")?.remove();
@@ -112,6 +114,8 @@
     } catch { }
   }
   ["fullscreenchange", "webkitfullscreenchange"].forEach(ev => document.addEventListener(ev, () => {
+    // im Vollbild fängt sonst der Browser Esc ab (beendet nur das Vollbild) – so schließt Esc wie gewohnt Fenster und Tafel; Vollbild verlassen: Esc gedrückt halten oder „v“
+    try { if (fsEl()) navigator.keyboard?.lock?.(["Escape"])?.catch?.(() => { }); else navigator.keyboard?.unlock?.(); } catch { }
     if (fsEl()) { echtesVoll = true; }
     else if (echtesVoll) echtesVoll = false; // endet das Vollbild (App gewechselt, Esc, Wischgeste), bleibt die Tafelansicht offen
     fsSelbst = false; oben(); dispatchEvent(new Event("resize"));
@@ -122,7 +126,8 @@
     try { localStorage.removeItem("gsp.kwOffen"); } catch { }
     let ziel = sessionStorage.getItem("gsp.kwZurueck") || "#/";
     if (/^#\/klasse/.test(ziel)) ziel = "#/";
-    location.hash = ziel;
+    // im Verlauf zurück (dann öffnet „Zurück“ danach nicht wieder die Tafel); nur wenn es keine Seite davor gibt, zum gemerkten Ziel
+    if (window.GSP_ZURUECK) GSP_ZURUECK.seiteZurueck(ziel); else location.hash = ziel;
   }
   /* obere Leiste: Werkzeuge in der Mitte, rechts Vollbild-Schalter und Schließen */
   function oben() {
@@ -398,7 +403,7 @@
     const kb = t => t.split(" ").map(x => `<kbd>${esc(x)}</kbd>`).join("");
     const zeile = ([t, was]) => `<div>${kb(t)}<span>${esc(was)}</span></div>`;
     const alle = [["← →", "Werkzeug wechseln"], ["k", "Klasse wechseln"], ["a", "Wer fehlt heute?"], ["t", "Timer hier einblenden"], ["s", "Stift (z = rückgängig)"], ["v", "Vollbild"], ["?", "Diese Übersicht"]];
-    if (!nurTafel()) alle.push(["Esc", "Tafeltool schließen"]);
+    if (!nurTafel()) alle.push(["Esc", "Tafeltool schließen (auch Zurück)"]);
     const tw = aktivW === "raster" ? KL.rasterFokus?.() : aktivW, eigen = W[tw]?.tasten || [];
     const o = ov(`<div class="kw-ov-kopf"><b>Tastenkürzel</b><button class="kw-ov-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button></div>
       <div class="kw-hi-spalten">${eigen.length ? `<section><h4>${esc(W[tw].name)}</h4>${eigen.map(zeile).join("")}</section>` : ""}<section><h4>Überall</h4>${alle.map(zeile).join("")}</section></div>`, "kw-hilfe");
@@ -466,14 +471,14 @@
     if (e.key === "Escape" && e.target.closest?.(".kw-pop") && e.target.matches?.("input[type=checkbox], input[type=color]")) { e.preventDefault(); e.stopImmediatePropagation(); e.target.closest(".kw-pop").remove(); return; }
     if (e.target.matches?.("input, textarea, select") || e.target.isContentEditable || e.ctrlKey || e.altKey || e.metaKey) return;
     if ($(".kw-ov") && e.key !== "Escape") { if ($(".kw-ov.kw-an") && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); ovZu(); } e.stopImmediatePropagation(); return; }
-    if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if ($(".kw-pop")) $(".kw-pop").remove(); else if ($(".kw-ov")) ovZu(); else if (KL.stift?.an) KL.stift.schalten(false); else verlassen(); }
+    if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if ($(".kw-pop")) $(".kw-pop").remove(); else if ($(".kw-ov")) ovZu(); else if (KL.stift?.an) KL.stift.schalten(false); else if (!nurTafel()) verlassen(); }
     else if (e.key === "v") { e.preventDefault(); e.stopPropagation(); echt(!fsEl()); }
     else if (e.key === "a" && klasse()?.kinder.length) { e.preventDefault(); e.stopPropagation(); anwesenheit(); }
     else if (e.key === "t" && !sichtbar("timer")) { e.preventDefault(); e.stopPropagation(); miniAuf(); }
     else if (e.key === "?" || (e.key === "ß" && e.shiftKey)) { e.preventDefault(); e.stopPropagation(); hilfe(); }
     else if (e.key === "k" && D.klassen.length) {
       e.preventDefault(); e.stopPropagation(); const da = document.body.classList.contains("kw-oben"); obenZeigen(true);
-      setTimeout(() => { const b = $("#kwKlasse"); if (b) klassenWahl(b); else location.hash = "#/klasse/liste"; }, da ? 0 : 260);
+      setTimeout(() => { const b = $("#kwKlasse"); if (b) klassenWahl(b); else geh("#/klasse/liste"); }, da ? 0 : 260);
     }
   }, true);
   /* Seite verlassen: Werkzeug aufräumen (Mikrofon aus usw.), Tafelansicht und Vollbild beenden */
@@ -587,7 +592,7 @@
     el.innerHTML = `<div class="kw-leer">${ic(KIDS)}<b>${esc(was)}</b>
       ${k ? `<a class="kw-knopf haupt" href="#/klasse/liste">${ic("M12 5v14M5 12h14")}Namen eintragen</a>`
         : `<div class="kw-l-neu"><input id="kwOkName" placeholder="Name der Klasse, z. B. 4b" autocomplete="off"><button class="kw-knopf haupt" id="kwOkAn">${ic("M12 5v14M5 12h14")}Anlegen</button></div>`}</div>`;
-    const an = () => { klasseAnlegen($("#kwOkName", el).value.trim() || "Meine Klasse"); location.hash = "#/klasse/liste"; };
+    const an = () => { klasseAnlegen($("#kwOkName", el).value.trim() || "Meine Klasse"); geh("#/klasse/liste"); };
     $("#kwOkAn", el)?.addEventListener("click", an);
     $("#kwOkName", el)?.addEventListener("keydown", e => { if (e.key === "Enter") an(); });
   }
@@ -597,6 +602,6 @@
 
   window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, einst,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
-    get aktiv() { return aktivW; }, sichtbar, zeigbar, ausblenden, get ausgeblendet() { return [...ausListe()]; }, obenNeu: () => oben(), nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, ICON_EINST, AUGE, AUGE_ZU };
+    get aktiv() { return aktivW; }, sichtbar, zeigbar, ausblenden, get ausgeblendet() { return [...ausListe()]; }, obenNeu: () => oben(), nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, geh, ICON_EINST, AUGE, AUGE_ZU };
   timerTakt();
 })();
