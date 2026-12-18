@@ -68,7 +68,7 @@ Die Lernausgangslage jeder Schülerin bzw. jedes Schülers ist entlang folgender
 - Welche Erfahrungen haben die Schülerinnen und Schüler mit Gärten als vom Menschen gestaltete Lebensräume?
 - Was wissen die Schülerinnen und Schüler über die Bedeutung von Gärten als Lebensräume für Menschen, Pflanzen und Tiere?
 - Welche unterschiedlichen Erfahrungen, Interessen und Zugänge bringen Schülerinnen und Schüler bezüglich Gärten mit?
-Teilkompetenzen. http://www.transfer-21.de/indexb4c.html?p=222 (29.04.2026) In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildung (DS), Medienbildung (MB), Demokratiebildung (DB), Kulturelle Bildung (KB), Bildung für nachhaltige Entwicklung (BNE) umgesetzt werden.
+In diesem Lernbereich können die Querschnittsaufgaben Durchgängige Sprachbildung (DS), Medienbildung (MB), Demokratiebildung (DB), Kulturelle Bildung (KB), Bildung für nachhaltige Entwicklung (BNE) umgesetzt werden.
 #### th26-sg-2 | Kompetenzen | 10
 [Schuleingangsphase]
 - unterschiedliche Gartenarten (z. B. Kleingarten, Gemeinschaftsgarten, Park) und deren Funktionen benennen (z. B. Ertrag, Zierde, Lebens- und Erholungsraum)

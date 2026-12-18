@@ -278,11 +278,11 @@
     const d = new Date(), kwN = (() => { const x = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); const n = x.getUTCDay() || 7; x.setUTCDate(x.getUTCDate() + 4 - n); return Math.ceil(((x - new Date(Date.UTC(x.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7); })();
     const tag = `${WT_L[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`, leer = !bearbeiten && !S.w.some(w => W[w.id]);
     const such = `<button class="st-such" id="suchStart">${IC.such}<span>${leer ? "Thema, Baustein oder Idee suchen" : "Suchen"}</span><kbd>f</kbd></button>`;
-    if (leer) el.innerHTML = `<div class="st st-ohne"><div class="st-mitte"><span class="st-kw">KW ${kwN}</span><h1>${tag}</h1>${such}
+    if (leer) el.innerHTML = `<div class="st-seite st-ohne"><div class="st-mitte"><span class="st-kw">KW ${kwN}</span><h1>${tag}</h1>${such}
         <nav class="st-apps">${C.faecher.map(f => `${f.id === "gestalten" ? `<i class="st-trenn"></i>` : ""}<a href="#/${f.ziel || f.id}" class="st-app">${symbol(f)}<b>${esc(f.name)}</b></a>`).join("")}</nav>
         <div class="st-akt"><a href="#/arbeitsblatt/neu/leer">${IC.blatt}<span>Neues Arbeitsblatt</span>${IC.rechts}</a><button data-tafel-auf>${IC.tafel}<span>Tafel öffnen</span>${IC.rechts}</button><a href="#/gestalten/planung">${IC.kal}<span>Stunde planen</span>${IC.rechts}</a><button class="st-wplus" id="stAnpassen">${IC.plus}<span>Widgets hinzufügen</span></button></div>
       </div></div>`;
-    else el.innerHTML = `<div class="st">
+    else el.innerHTML = `<div class="st-seite">
         <div class="st-kopf"><div><h1>${tag}</h1><p>KW ${kwN}</p></div>${such}
           <button class="st-anpassen ${bearbeiten ? "an" : ""}" id="stAnpassen" data-tip="Widgets hinzufügen, anordnen, Größe">${bearbeiten ? IC.haken : IC.regler}<span>${bearbeiten ? "Fertig" : "Anpassen"}</span></button></div>
         <div class="st-raster" id="stRaster"></div>
@@ -366,7 +366,7 @@
   /* Beim Verlassen der Startseite aufräumen */
   addEventListener("hashchange", () => { if (bearbeiten && location.hash && location.hash !== "#/") { bearbeiten = false; document.body.classList.remove("st-bearb"); $(".st-schub")?.remove(); } });
   /* Minütlich auffrischen (Uhrzeit, „läuft“), wenn die Startseite offen ist */
-  setInterval(() => { if (el?.isConnected && $(".st", el) && !bearbeiten && !document.querySelector(".pl-pop") && document.visibilityState === "visible") $$(".stw", el).forEach(s => { const w = S.w.filter(x => W[x.id])[+s.dataset.i]; if (w && ["kalender", "naechstes", "todo"].includes(w.id) && plan) W[w.id].zeichne($(".stw-in", s), w).catch(() => { }); }); }, 60000);
+  setInterval(() => { if (el?.isConnected && $(".st-seite", el) && !bearbeiten && !document.querySelector(".pl-pop") && document.visibilityState === "visible") $$(".stw", el).forEach(s => { const w = S.w.filter(x => W[x.id])[+s.dataset.i]; if (w && ["kalender", "naechstes", "todo"].includes(w.id) && plan) W[w.id].zeichne($(".stw-in", s), w).catch(() => { }); }); }, 60000);
 
   window.Start = { zeige };
 })();
