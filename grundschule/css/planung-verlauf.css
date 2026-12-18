@@ -17,6 +17,7 @@
 .sv-knoepfe{margin-left:auto;display:flex;gap:4px}
 .sv-k{position:relative;display:inline-flex;align-items:center;gap:6px;border:0;background:none;color:var(--grau);font:700 13px Nunito,sans-serif;padding:6px 10px;border-radius:9px;cursor:pointer}
 .sv-k:hover{background:var(--flaeche);color:var(--tinte)}
+.sv-knoepfe .sv-k:last-child[data-tip]::after{left:auto;right:0;transform:none}
 
 /* Zeitleiste */
 .sv-leiste-w{display:flex;align-items:center;gap:10px;margin:0 0 14px}
@@ -267,8 +268,8 @@
 .pl-pop-titel.sv-pop-k .pl-s{margin-left:auto;text-transform:none;letter-spacing:0}
 .sv-7z{padding:4px 6px}
 .pl-pop.sv-pop-7{width:240px}
-.pl-pop.sv-pop-ph{width:min(260px,calc(100vw - 16px));max-height:min(420px,70vh);overflow:auto}
-.pl-pop.sv-pop-ph:has(.drei){width:min(540px,calc(100vw - 16px))}
+.pl-pop.sv-pop-ph{width:min(340px,calc(100vw - 16px));max-height:min(460px,72vh);overflow:auto;padding-top:8px}
+.pl-pop.sv-pop-ph:has(.drei){width:min(560px,calc(100vw - 16px))}
 .sv-ph-g{display:grid;gap:2px 10px;padding:0 4px 6px}
 .sv-ph-g.drei{grid-template-columns:repeat(3,1fr)}
 .sv-ph-g h6{margin:6px 6px 2px;font-size:11px;font-weight:800;color:var(--f)}
@@ -280,3 +281,43 @@
 .sv-t.eng th.sv-ph{width:118px}.sv-t.eng th.sv-so{width:124px}.sv-t.eng th.sv-mt{width:118px}.sv-t.eng th.sv-me{width:112px}.sv-t.eng th.sv-z{width:84px}
 .sv-t.eng th.sv-ko{width:12%}
 .sv-t.eng .sv-soz button{padding-inline:4px}
+
+/* Spaltenköpfe nie abschneiden: umbrechen, unten bündig */
+.sv-t th{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.25;vertical-align:bottom;hyphens:manual;overflow-wrap:normal}
+/* breite Tabellen: feste Spalten wachsen anteilig mit, Lehrkraft/Kinder behalten den Rest */
+@media (min-width:1300px){
+  .sv-t th.sv-ph{width:max(140px,10%)}.sv-t.sv-t th.sv-so{width:max(118px,9%)!important}.sv-t th.sv-mt{width:12%}.sv-t th.sv-me{width:12%}
+  .sv-t.eng th.sv-ph{width:max(132px,9%)}.sv-t.eng th.sv-mt{width:11%}.sv-t.eng th.sv-me{width:11%}.sv-t.eng th.sv-ko{width:14%}
+}
+/* große Monitore: Stundenplanung darf breiter werden als 1600 px */
+@media (min-width:1900px){ .seite.pl-ed{max-width:min(2400px,100%)} }
+
+/* Phasen-Auswahl: schmale Suche, klare Gruppen */
+.sv-ph-kopf{position:sticky;top:-8px;z-index:2;background:var(--karte);display:flex;align-items:center;gap:10px;padding:0 4px 8px;margin-top:-8px;padding-top:8px}
+.sv-ph-such{flex:1;display:flex;align-items:center;gap:7px;height:32px;padding:0 10px;border-radius:9px;background:var(--flaeche);color:var(--hell)}
+.sv-ph-such svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.sv-ph-such input{flex:1;min-width:0;border:0;background:none;outline:none;font:600 13.5px Nunito,sans-serif;color:var(--tinte);padding:0}
+.sv-ph-such input::-webkit-search-cancel-button{display:none}
+.sv-ph-q{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--hell);white-space:nowrap}
+.sv-ph-g{gap:8px 14px}
+.sv-ph-g h6{margin:2px 8px 3px;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
+.sv-ph-l{display:grid;grid-template-columns:1fr 1fr;gap:1px 4px}
+.sv-ph-g.drei .sv-ph-l{grid-template-columns:1fr}
+.sv-ph-g .sv-ph-l button{padding:5px 8px;font-size:13px}
+.sv-ph-g .sv-ph-l button.an{color:var(--akzent);font-weight:800}
+.sv-ph-gr+.sv-ph-gr{border-top:1px solid var(--linie);padding-top:6px}
+.sv-ph-g.drei .sv-ph-gr+.sv-ph-gr{border-top:0;padding-top:0}
+.sv-ph-g .sv-ph-auf{display:flex;align-items:center;gap:6px;width:100%;border:0;background:none!important;padding:0;border-radius:0;font:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;cursor:pointer}
+.sv-ph-auf i{font-style:normal;font-weight:700;letter-spacing:0;margin-left:2px;color:var(--hell);opacity:.8}
+.sv-ph-auf svg{width:12px;height:12px;margin-left:auto;fill:none;stroke:currentColor;stroke-width:2.2;transition:transform .15s}
+.sv-ph-gr.zu .sv-ph-auf svg{transform:rotate(-90deg)}
+.sv-ph-gr.zu .sv-ph-l{display:none}
+.sv-ph-auf:hover{color:var(--tinte)}
+.sv-ph-leer{padding:10px 8px 12px;font-size:13px;color:var(--hell)}
+/* Prüfpunkte selbst abhaken */
+.zw-p.klick{cursor:pointer}
+.zw-p.klick:hover{filter:brightness(1.08)}
+/* Tabelle: feine senkrechte Linien */
+@media (min-width:701px){
+  .sv-t td+td:not(.sv-ak):not(.sv-z):not(.sv-ph),.sv-t th+th:not(.sv-ak):not(.sv-z):not(.sv-ph){border-left:1px solid color-mix(in srgb,var(--linie) 70%,transparent)}
+}
