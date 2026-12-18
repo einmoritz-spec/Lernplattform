@@ -15,7 +15,8 @@ apa_url: https://www.schulportal-thueringen.de/lehrplaene
 Alle Fächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen, die zentrale Bedeutung für die erfolgreiche Bewältigung von Anforderungen in der Schule und in der Auseinandersetzung mit der Welt haben. Lernkompetenzen umfassen Methoden-, Selbst- und Sozialkompetenzen, die im jeweiligen Unterrichtsfach fachspezifisch ausgeprägt werden. Daher sind sie von der Sachkompetenz nicht zu lösen.
 Für den Deutschunterricht in der Grundschule erfolgt die Zielbeschreibung für Sach- und Methodenkompetenz und für Sozial- und Selbstkompetenz im Kontext der Lernbereiche „Zuhören“, „Sprechen“, „Lesen“ und „Schreiben“ als prozessbezogene Kompetenzbereiche. Die Lernbereiche „Sprache und Sprachgebrauch untersuchen“ und „Sich mit Texten und anderen Medien auseinandersetzen“ weisen die fachspezifischen Domänen aus, in denen die prozessbezogenen Kompetenzen verbindlich konkretisiert sind (siehe Abs. 1.2).
 Lernkompetenzen befähigen die Schülerinnen und Schüler, in ihrer durch sprachliche und kulturelle Vielfalt bestimmten Lebenswelt zu handeln. Sprachliches Handeln erfordert neben kognitiven Fähigkeiten auch Haltungen, Strategien und Routinen. Damit wird nicht nur inhaltlich-fachliches, sondern gleichermaßen methodisch-strategisches, sozialkommunikatives sowie selbstregulierendes Lernen gefördert. Die nachstehenden Lernkompetenzen sind zentrale Ziele des Deutschunterrichts und in allen Lernbereichen zu entwickeln.
-Methodenkompetenz - effizient lernen Die Schülerinnen und Schüler entwickeln Methodenkompetenz indem sie
+[Methodenkompetenz – effizient lernen]
+Die Schülerinnen und Schüler entwickeln Methodenkompetenz indem sie
 - Lerntechniken und -strategien anwenden,
 - Arbeitsschritte planen und umsetzen,
 - Techniken der Informationsbeschaffung, -bearbeitung und -auswertung analog und digital nutzen,
@@ -27,7 +28,8 @@ Methodenkompetenz - effizient lernen Die Schülerinnen und Schüler entwickeln M
 - Lernergebnisse verständlich, aufgaben- und adressatenadäquat präsentieren (mündlich, schriftlich und medial unterstützt),
 - Kommunikationstechniken und -strategien situationsadäquat anwenden
 - sprachliches Vorwissen und ihr Weltwissen einbeziehen und nutzen.
-Selbst- und Sozialkompetenz - selbstregulierend und miteinander lernen Die Schülerinnen und Schüler entwickeln Selbst- und Sozialkompetenz, indem sie
+[Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen]
+Die Schülerinnen und Schüler entwickeln Selbst- und Sozialkompetenz, indem sie
 - sich selbst Arbeits- und Verhaltensziele setzen,
 - zielstrebig sowie ausdauernd lernen und arbeiten,
 - sorgfältig arbeiten,

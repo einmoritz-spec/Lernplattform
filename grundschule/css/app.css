@@ -354,6 +354,97 @@ a.pr-ver{color:var(--akzent);font-weight:700;text-decoration:none}a.pr-ver:hover
 .lp-k ul.lp-pu{margin:4px 0 2px;padding-left:18px;font-size:inherit}.lp-k ul.lp-pu li{list-style:circle;margin:0 0 2px}.lp-k ul.lp-pu li::marker{color:var(--hell)}
 .lp-p{margin:0 0 9px}.lp-p>p{margin:0}
 .lp-fuss{font-size:12px;color:var(--hell);margin:14px 4px 0}
+/* Lehrplan: Stufenband, Stufenfilter, Seitenspalte, Lernausgangslage (Dez. 2026) */
+.lp-b.lp-beide{background:color-mix(in srgb,var(--akzent-hell) 55%,transparent);border-radius:10px;padding:8px 12px 4px;margin-left:-12px;margin-right:-12px}
+.lp-zwei>.lp-beide+.lp-beide{margin-top:0;border-top-left-radius:0;border-top-right-radius:0;padding-top:0}
+.lp-zwei>.lp-beide:has(+.lp-beide){border-bottom-left-radius:0;border-bottom-right-radius:0}
+.lp-beide-l{font-size:10.5px;font-weight:800;color:var(--akzent);letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.lp-zwei>.lp-b.s1,.lp-zwei>.lp-b.s2{padding-top:4px}
+.lp-blatt.nur-s1 .s2,.lp-blatt.nur-s1 .st-s2,.lp-blatt.nur-s2 .s1,.lp-blatt.nur-s2 .st-s1{display:none!important}
+.lp-blatt.nur-s1 .lp-zwei,.lp-blatt.nur-s2 .lp-zwei{grid-template-columns:minmax(0,1fr)}
+.lp-blatt.nur-s1 .lp-zwei>*,.lp-blatt.nur-s2 .lp-zwei>*{grid-column:1!important}
+.lp-stw{margin-right:2px}.lp-stw a{white-space:nowrap}
+.lp-blattrahmen.hat-neben{display:grid;grid-template-columns:minmax(0,1fr) clamp(240px,18vw,300px);gap:0 18px;align-items:start}
+.lp-blattrahmen>.lp-blatt{min-width:0}
+.lp-rail{position:sticky;top:calc(var(--kopf) + var(--unter) + 18px);max-height:calc(100vh - var(--kopf) - var(--unter) - 36px);overflow:auto;scrollbar-width:thin}
+.lp-rp{display:none;flex-direction:column;gap:10px}.lp-rp.an{display:flex}
+.lp-rt{font-size:12.5px;font-weight:800;color:var(--grau);line-height:1.3;padding:2px 4px 0}
+.lp-rt .kz{font-size:10.5px;margin-right:6px}
+.lp-rail .lp-nb{background:var(--karte);box-shadow:var(--schatten)}
+.lp-rail .lp-chips span{background:var(--flaeche)}
+.lp-blattrahmen.hat-neben .lp-k>.lp-neben{display:none}
+.lp-neben{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.lp-neben>.lp-nb{flex:1 1 260px}
+.lp-rail.nur-s1 .st-s2,.lp-rail.nur-s2 .st-s1{display:none}
+.lp-nb{background:var(--flaeche);border-radius:12px;padding:11px 14px 12px}
+.lp-nt{font-size:10.5px;font-weight:800;color:var(--hell);letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.lp-nk{font-size:11.5px;font-weight:800;color:var(--grau);margin:8px 0 5px}.lp-fw:first-of-type .lp-nk,.lp-nt+.lp-fw .lp-nk{margin-top:0}
+.lp-fw+.lp-fw{margin-top:8px}
+.lp-chips{display:flex;flex-wrap:wrap;gap:5px}
+.lp-chips span{font-size:12.5px;font-weight:700;line-height:1.4;padding:1px 8px;border-radius:7px;background:var(--karte);color:var(--tinte)}
+.lp-chips span.fak{color:var(--hell)}
+.lp-nb ul{margin:0;padding-left:18px;font-size:13.5px}
+.lp-nth a{display:block;font-size:13.5px;font-weight:700;line-height:1.35;color:var(--akzent);text-decoration:none;padding:5px 0;border-top:1px solid var(--linie)}
+.lp-nth .lp-nt+a{border-top:0;padding-top:0}
+.lp-nth a:hover{text-decoration:underline}
+details.lp-ziel{background:var(--karte);border-radius:14px;box-shadow:var(--schatten);margin:0 0 14px;scroll-margin-top:calc(var(--kopf) + var(--unter) + 12px)}
+details.lp-ziel>summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 18px 12px 22px;cursor:pointer;font-size:14.5px}
+details.lp-ziel>summary::-webkit-details-marker{display:none}
+details.lp-ziel>summary b{font-weight:800;white-space:nowrap}
+.lp-zv{flex:1;min-width:0;color:var(--grau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+details.lp-ziel[open] .lp-zv{visibility:hidden}
+details.lp-ziel .seite-link{font-size:12px;font-weight:700;flex:none}
+.lp-zp{width:18px;height:18px;flex:none;fill:none;stroke:var(--hell);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+details.lp-ziel[open] .lp-zp{transform:rotate(180deg)}
+.lp-zi{padding:0 22px 14px;font-size:15px}
+.lp-zi p{margin:0 0 9px;line-height:1.62;color:#374151}
+.lp-zi ul{margin:0 0 10px;padding-left:20px;line-height:1.55;color:#374151}.lp-zi li{margin:0 0 3px}.lp-zi li::marker{color:var(--akzent)}
+html.gs-dunkel .lp-zi p,html.gs-dunkel .lp-zi ul{color:#c9ced5}
+.seitenleiste .lp-zur-ueb{color:var(--hell)}
+/* Lehrplan-Übersicht */
+.lpu{max-width:none;padding-top:22px}
+.lpu .lp-kopf{margin-bottom:12px}
+.lpu-leg{display:flex;gap:14px;font-size:12px;font-weight:700;color:var(--grau);margin-right:10px;white-space:nowrap}
+.lpu-leg i{display:inline-block;width:14px;height:5px;border-radius:3px;margin-right:6px;vertical-align:2px}
+.lpu-leg .s1,.lpu-bar .s1{background:color-mix(in srgb,var(--akzent) 42%,#fff)}
+.lpu-leg .s0,.lpu-bar .s0{background:var(--akzent)}
+.lpu-leg .s2,.lpu-bar .s2{background:color-mix(in srgb,var(--akzent) 62%,#000)}
+.lpu-rand{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px}
+.lpu-rl{font-size:11px;font-weight:800;color:var(--hell);letter-spacing:.06em;text-transform:uppercase;margin:0 4px 0 2px}
+.lpu-rl:not(:first-child){margin-left:10px}
+.lpu-rand a{background:var(--karte);border-radius:11px;box-shadow:var(--schatten);padding:7px 13px;font-size:13.5px;font-weight:700;color:var(--tinte);text-decoration:none}
+.lpu-rand a:hover,.lpu-kb:hover,.lpu-kk:hover,.lpu-ziel:hover{background:var(--flaeche)}
+.lpu-s{font-size:11.5px;font-weight:700;color:var(--hell);margin-left:6px;white-space:nowrap}
+.lpu-gruppe+.lpu-gruppe{margin-top:22px}
+.lpu-gt{font-size:11.5px;font-weight:800;color:var(--hell);letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px 2px}
+.lpu-raster{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:14px;align-items:start}
+.lpu-karte{background:var(--karte);border-radius:16px;box-shadow:var(--schatten);overflow:hidden;display:flex;flex-direction:column}
+.lpu-karte>a{text-decoration:none;color:inherit;display:block}
+.lpu-breit .lpu-karte{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.lpu-breit .lpu-kk{grid-column:1/-1}
+.lpu-breit .lpu-karte>a.lpu-kb,.lpu-breit .lpu-karte>a.lpu-ziel{border:0;border-radius:10px;margin:4px}
+.lpu-breit .lpu-karte{padding-bottom:6px}
+.lpu-kk{padding:13px 16px 11px;border-bottom:1px solid var(--linie)}
+.lpu-kk .lp-ober{font-size:10.5px}
+.lpu-kk h2{margin:1px 0 0;font-size:16.5px;line-height:1.25;font-weight:800}
+.lpu-karte>a.lpu-ziel{display:flex;justify-content:space-between;font-size:12.5px;color:var(--grau);padding:8px 16px;background:color-mix(in srgb,var(--flaeche) 45%,var(--karte));border-bottom:1px solid var(--linie)}
+.lpu-kb{padding:10px 16px;border-bottom:1px solid var(--linie)}
+.lpu-karte>a:last-child{border-bottom:0}
+.lpu-kb b{display:block;font-size:13.5px;line-height:1.3;font-weight:700}
+.lpu-m{display:flex;gap:10px;align-items:center;margin-top:6px;font-size:11.5px;color:var(--hell);font-weight:700;min-height:16px}
+.lpu-eins .lpu-m{margin-top:0}
+.lpu-bar{flex:1;height:5px;border-radius:3px;overflow:hidden;display:flex;gap:1px;max-width:150px}
+.lpu-bar i{display:block;height:100%}
+.lpu-n{white-space:nowrap}
+.lpu-th{color:var(--akzent);background:var(--akzent-hell);border-radius:10px;padding:0 7px;font-weight:800;white-space:nowrap;margin-left:auto}
+.lpu-sz{background:color-mix(in srgb,var(--flaeche) 45%,var(--karte))}
+.lpu-sz b{color:var(--grau);font-weight:600;font-size:12.5px}
+@media (max-width:1300px){.lpu-raster{grid-template-columns:repeat(min(var(--n),3),minmax(0,1fr))}}
+@media (max-width:1250px){
+  .lp-blattrahmen.hat-neben{display:block}
+  .lp-rail{display:none}
+  .lp-blattrahmen.hat-neben .lp-k>.lp-neben{display:flex}
+}
+
 /* Seitenleiste: Unterpunkte der aktiven Seite */
 .seitenleiste .lp-unter a{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding:2px 0 !important}
 .lp-unter a.aktiv{color:var(--akzent) !important}

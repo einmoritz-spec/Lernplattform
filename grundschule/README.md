@@ -53,7 +53,7 @@ Absatz
   - eingerückter Unterpunkt
 ```
 
-Blöcke mit „Schuleingangsphase“ und „Klassenstufe 4“ stehen nebeneinander, „Schuleingangsphase und Klassenstufe 4“ über die volle Breite. Die Zuordnung Thema → Lehrplanpunkte steht gesammelt in `tools/zuordnung.py` (`python3 tools/zuordnung.py` schreibt sie in die Themendateien).
+Blöcke mit „Schuleingangsphase“ und „Klassenstufe 4“ stehen nebeneinander, „Schuleingangsphase und Klassenstufe 4“ über die volle Breite (getöntes Band „Beide Stufen“). Blöcke „Fachwortschatz · …“ und die verlinkten Themen stehen rechts in einer Spalte, die mit dem sichtbaren Abschnitt wechselt; ein Abschnitt „Lernausgangslage und Ziel“ steht aufklappbar über dem Blatt. Ohne Bereich öffnet der Lehrplan mit einer Übersicht aller Bereiche (`lpUebersicht` in `js/app.js`). Die Zuordnung Thema → Lehrplanpunkte steht gesammelt in `tools/zuordnung.py` (`python3 tools/zuordnung.py` schreibt sie in die Themendateien).
 
 ### Aufbau einer Themendatei
 
