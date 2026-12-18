@@ -284,12 +284,87 @@
       pp.onclick = e => { const b = e.target.closest("[data-t]"); if (!b) return; p.thema = b.dataset.t; const t = themaVon(p); if (t && !p.klasse && t.klassen?.length === 1) p.klasse = String(t.klassen[0]); pp.remove(); fertig(); };
     });
   }
+  /* Meine Arbeitsblätter: eigener Browser (Suche, Klasse, Sortierung, Ordner einklappbar, echte Vorschau);
+     Klick legt ein Blatt in die Phase oder nimmt es wieder heraus – das Fenster bleibt offen */
+  const abVorschau = new Map();
+  let abAnsicht = (() => { try { return JSON.parse(localStorage.getItem("gsp.planung.abBrowser")) || {}; } catch { return {}; } })();
+  async function blattBrowser(p, phase, fertig) {
+    try { await window.Portal?.blattKern?.(); } catch { }
+    const AB = window.AB, docs = ABSpeicher.liste().filter(d => d.bs?.length);
+    const FN = { mathe: "Mathe", deutsch: "Deutsch", sache: "Sache" };
+    const fachVon = d => { const n = new Set((d.bs || []).map(b => AB?.B?.[b.typ]?.kat).filter(k => FN[k])); return n.size === 1 ? FN[[...n][0]] : n.size > 1 ? "Gemischt" : ""; };
+    const klasseVon = d => String(d.s?.klasse || (AB?.planGruppeDoc?.(d)?.kl || "").match(/^\d/)?.[0] || "");
+    const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: new Date(t).getFullYear() === new Date().getFullYear() ? undefined : "numeric" }) : "";
+    const drin = id => phase.medien.some(m => m.typ === "blatt" && m.ref === id);
+    const offeneOrdner = new Set();
+    const merke = () => { try { localStorage.setItem("gsp.planung.abBrowser", JSON.stringify(abAnsicht)); } catch { } };
+    abAnsicht = { sort: "geaendert", klasse: "", ...abAnsicht, q: "" };
+    $(".pl-abb-hg")?.remove();
+    const hg = document.createElement("div"); hg.className = "pl-abb-hg";
+    hg.innerHTML = `<div class="pl-abb" role="dialog" aria-label="Meine Arbeitsblätter">
+      <div class="pl-abb-kopf"><b>Meine Arbeitsblätter</b>
+        <label class="pl-abb-such">${IC.such}<input type="search" placeholder="Blätter suchen" spellcheck="false" autocomplete="off"></label>
+        <div class="pl-abb-seg" data-k="klasse">${[["", "Alle"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]].map(([v, n]) => `<button data-v="${v}" class="${abAnsicht.klasse === v ? "an" : ""}">${n}</button>`).join("")}</div>
+        <select class="pl-abb-sort"><option value="geaendert">Zuletzt bearbeitet</option><option value="erstellt">Neueste zuerst</option><option value="name">Name</option></select>
+        <button class="pl-abb-x" data-tip="Schließen (Esc)">${IC.weg}</button></div>
+      <div class="pl-abb-liste"></div>
+      <div class="pl-abb-fuss"><span></span><button class="pl-knopf haupt" data-fertig>Fertig</button></div></div>`;
+    document.body.append(hg);
+    const box = $(".pl-abb", hg), liste = $(".pl-abb-liste", hg), such = $(".pl-abb-such input", hg);
+    $(".pl-abb-sort", hg).value = abAnsicht.sort;
+    const fuss = () => { const n = phase.medien.filter(m => m.typ === "blatt").length; $(".pl-abb-fuss span", hg).textContent = n ? `${n} ${n === 1 ? "Blatt" : "Blätter"} in „${phase.phase || "dieser Phase"}“` : "Blatt anklicken, um es der Phase hinzuzufügen"; };
+    const karte = d => `<button class="pl-abb-k ${drin(d.id) ? "an" : ""}" data-id="${d.id}"><span class="pl-abb-bild" data-v="${d.id}"></span><span class="pl-abb-haken">${IC.haken}</span>
+      <b>${esc(d.name || "Arbeitsblatt")}</b><small>${[klasseVon(d) ? "Kl. " + klasseVon(d) : "", fachVon(d), datum(d.geaendert)].filter(Boolean).map(esc).join(" · ")}</small></button>`;
+    const zeichne = () => {
+      const q = norm(abAnsicht.q).toLowerCase();
+      let ds = docs.filter(d => (!abAnsicht.klasse || klasseVon(d) === abAnsicht.klasse) && (!q || [d.name, d.s?.titel, d.s?.ordner].join(" ").toLowerCase().includes(q)));
+      const sort = { geaendert: (a, b) => (b.geaendert || 0) - (a.geaendert || 0), erstellt: (a, b) => (b.erstellt || 0) - (a.erstellt || 0), name: (a, b) => (a.name || "").localeCompare(b.name || "", "de") }[abAnsicht.sort];
+      ds.sort(sort);
+      if (!ds.length) { liste.innerHTML = `<div class="pl-abb-leer">Keine Blätter gefunden</div>`; return; }
+      const gruppen = new Map(); for (const d of ds) { const o = (d.s?.ordner || "").trim(); if (!gruppen.has(o)) gruppen.set(o, []); gruppen.get(o).push(d); }
+      const namen = [...gruppen.keys()].sort((a, b) => !a ? 1 : !b ? -1 : a.localeCompare(b, "de"));
+      const nurEine = namen.length === 1;
+      /* ohne Suche: die zuletzt bearbeiteten oben, darunter die Ordner (zugeklappt); mit Suche: alle Treffer offen */
+      const zuletzt = !q && !nurEine && abAnsicht.sort === "geaendert" ? ds.slice(0, 6) : [];
+      liste.innerHTML = (zuletzt.length ? `<section class="pl-abb-gr"><h4>Zuletzt bearbeitet</h4><div class="pl-abb-raster">${zuletzt.map(karte).join("")}</div></section>` : "")
+        + namen.map(n => { const l = gruppen.get(n), auf = nurEine || q || offeneOrdner.has(n);
+          return `<section class="pl-abb-gr ${auf ? "" : "zu"}" data-o="${esc(n)}">${nurEine && !n ? "" : `<h4><button data-ordner="${esc(n)}">${IC.zu}${esc(n || "Ohne Ordner")}<small>${l.length}</small></button></h4>`}${auf ? `<div class="pl-abb-raster">${l.map(karte).join("")}</div>` : ""}</section>`; }).join("");
+      /* Vorschauen erst zeichnen, wenn sie sichtbar werden */
+      const io = new IntersectionObserver(es => es.forEach(e => {
+        if (!e.isIntersecting) return; io.unobserve(e.target);
+        const d = ABSpeicher.holen(e.target.dataset.v); if (!d || !AB?.layout) return;
+        const key = d.id + ":" + (d.geaendert || 0);
+        if (!abVorschau.has(key)) { let svg = ""; try { const Lx = AB.layout(d, { loes: false }); svg = Lx.seiten.length ? AB.seiteSvg(Lx, Lx.seiten[0], d, { id: "pv" + key.replace(/\W/g, "") }) : ""; } catch (err) { console.error(err); } abVorschau.set(key, svg); }
+        e.target.innerHTML = abVorschau.get(key);
+      }), { root: liste, rootMargin: "300px" });
+      $$("[data-v]", liste).forEach(el => io.observe(el));
+    };
+    const zu = () => { hg.remove(); removeEventListener("keydown", taste, true); fertig(); };
+    const taste = e => { if (e.key === "Escape") { e.stopPropagation(); e.preventDefault(); if (such.value && document.activeElement === such) { such.value = ""; abAnsicht.q = ""; zeichne(); } else zu(); } };
+    addEventListener("keydown", taste, true);
+    hg.onpointerdown = e => { if (e.target === hg) zu(); };
+    such.oninput = () => { abAnsicht.q = such.value; zeichne(); };
+    $(".pl-abb-sort", hg).onchange = e => { abAnsicht.sort = e.target.value; merke(); zeichne(); };
+    box.onclick = e => {
+      if (e.target.closest(".pl-abb-x, [data-fertig]")) { zu(); return; }
+      const sg = e.target.closest(".pl-abb-seg button"); if (sg) { abAnsicht.klasse = sg.dataset.v; merke(); $$(".pl-abb-seg button", hg).forEach(x => x.classList.toggle("an", x === sg)); zeichne(); return; }
+      const o = e.target.closest("[data-ordner]"); if (o) { const n = o.dataset.ordner; offeneOrdner.has(n) ? offeneOrdner.delete(n) : offeneOrdner.add(n); zeichne(); return; }
+      const k = e.target.closest(".pl-abb-k"); if (!k) return;
+      const d = ABSpeicher.holen(k.dataset.id); if (!d) return;
+      if (drin(d.id)) phase.medien = phase.medien.filter(m => !(m.typ === "blatt" && m.ref === d.id));
+      else phase.medien.push({ typ: "blatt", ref: d.id, name: d.name || "Arbeitsblatt" });
+      $$(`.pl-abb-k[data-id="${d.id}"]`, liste).forEach(x => x.classList.toggle("an", drin(d.id))); fuss();
+    };
+    zeichne(); fuss();
+    if (matchMedia("(pointer:fine)").matches) such.focus();
+  }
+  const norm = t => String(t || "").replace(/\s+/g, " ").trim();
   function mediumWaehlen(knopf, p, phase, fertig) {
     const blaetter = window.ABSpeicher ? ABSpeicher.liste().filter(d => d.bs?.length) : [];
     const t = themaVon(p), hefte = t ? (C.Z.zsThema[t.id] || []) : [];
     pop(knopf, `<div class="pl-pop-titel">Material</div>
       <div class="pl-pop-neu"><input id="plMFrei" placeholder="Eigenes Material, z. B. Wendeplättchen"><button class="pl-knopf haupt" data-frei>${IC.plus}</button></div>
-      ${blaetter.length ? `<details open><summary>Meine Arbeitsblätter<small>${blaetter.length}</small></summary>${blaetter.map(d => `<button class="pl-pop-eintrag" data-m="blatt|${d.id}|${esc(d.name || "Arbeitsblatt")}">${IC.blatt}${esc(d.name || "Arbeitsblatt")}</button>`).join("")}</details>` : ""}
+      ${blaetter.length ? `<button class="pl-pop-eintrag pl-ab-auf" data-abb>${IC.blatt}<b>Meine Arbeitsblätter</b><small>${blaetter.length}</small>${IC.links}</button>` : ""}
       ${hefte.length ? `<details><summary>Zeitschriften zum Thema<small>${hefte.length}</small></summary>${hefte.map(a => `<button class="pl-pop-eintrag" data-m="heft|${a.heft.id}|${esc(a.titel)}">${IC.heft}${esc(a.titel)}</button>`).join("")}</details>` : ""}
       <details><summary>Klassenwerkzeuge<small>${WERKZEUGE.length}</small></summary>${WERKZEUGE.map(([k, n]) => `<button class="pl-pop-eintrag" data-m="werkz|${k}|${n}">${IC.werkz}${n}</button>`).join("")}</details>
       ${(C.Z.kl?.kategorien || []).map(k => { const es = C.Z.kl.eintraege.filter(e => e.kategorie === k.id); return es.length ? `<details class="pl-kl"><summary>${esc(k.name)}<small>${es.length}</small></summary>${es.map(e => `<button class="pl-pop-eintrag" data-kl="${esc((e.titel + " " + e.unter).toLowerCase())}" data-m="kl|${k.id}/${e.id}|${esc(e.titel)}">${IC.stern}${esc(e.titel)}<small>${esc(e.dauer)} Min.</small></button>`).join("")}</details>` : ""; }).join("")}`, pp => {
@@ -302,6 +377,7 @@
       };
       pp.onclick = e => {
         if (e.target.closest("[data-frei]")) { frei(); return; }
+        if (e.target.closest("[data-abb]")) { pp.remove(); blattBrowser(p, phase, fertig); return; }
         const b = e.target.closest("[data-m]"); if (!b) return;
         const [typ, ref, ...n] = b.dataset.m.split("|"); phase.medien.push({ typ, ref, name: n.join("|") }); pp.remove(); fertig();
       };
