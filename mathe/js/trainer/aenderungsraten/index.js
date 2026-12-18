@@ -20,7 +20,13 @@ export function neueAufgabe(stufe) {
     p = P([h0, v0, -5]); name = 'h'; vName = 't';
     x1 = 0; x2 = wahl([1, 2]); x0 = wahl([1, 2, 3]);
     sach = { v0, h0, tS: v0 / 10 };
-    text = `Ein Ball wird senkrecht nach oben geworfen. Seine Höhe (in m) nach \\(t\\) Sekunden ist \\(h(t)\\).`;
+    sach.th = wahl([
+      { satz: 'Ein Ball wird senkrecht nach oben geworfen. Seine', der: 'der Ball', sein: 'seine' },
+      { satz: 'Ein Stein wird senkrecht nach oben geworfen. Seine', der: 'der Stein', sein: 'seine' },
+      { satz: 'Eine Spielzeugrakete wird senkrecht nach oben abgeschossen. Ihre', der: 'die Spielzeugrakete', sein: 'ihre' },
+      { satz: 'Ein Wasserball wird senkrecht nach oben geschlagen. Seine', der: 'der Wasserball', sein: 'seine' },
+    ]);
+    text = `${sach.th.satz} Höhe (in m) nach \\(t\\) Sekunden ist \\(h(t)\\).`;
     einheit = '\\tfrac{\\text{m}}{\\text{s}}';
   } else {
     p = stufe === 'leicht' ? P([zufall(-3, 3), zufall(-3, 3), nichtNull(-2, 2) / 2]) : P([zufall(-2, 2), zufall(-3, 3), 0, wahl([0.25, -0.25, 0.5, -0.5])]);
@@ -84,12 +90,12 @@ export function neueAufgabe(stufe) {
     }),
     hoch: () => ({
       id: 'hoch', titel: 'Höchster Punkt',
-      frage: 'Wann erreicht der Ball seine größte Höhe? (Dort ist die Geschwindigkeit 0.)',
+      frage: `Wann erreicht ${sach.th.der} ${sach.th.sein} größte Höhe? (Dort ist die Geschwindigkeit 0.)`,
       eingabe: { art: 'felder', felder: [{ name: 't', label: 't =', nach: '\\text{ s}', vorschau: false }] },
       pruefe: (w) => {
         if (nahe(w.t, sach.tS)) return { ok: true };
         if (nahe(w.t, f(sach.tS))) return { ok: false, hinweis: 'Das ist die größte Höhe in Metern. Gefragt ist der Zeitpunkt, an dem sie erreicht wird.' };
-        if (nahe(w.t, 2 * sach.tS)) return { ok: false, hinweis: "Das ist der Zeitpunkt, an dem der Ball wieder in Abwurfhöhe ist. Am höchsten Punkt ist die Geschwindigkeit 0: \\(h'(t) = 0\\)." };
+        if (nahe(w.t, 2 * sach.tS)) return { ok: false, hinweis: `Das ist der Zeitpunkt, an dem ${sach.th.der} wieder in der Ausgangshöhe ist. Am höchsten Punkt ist die Geschwindigkeit 0: \\(h'(t) = 0\\).` };
         if (nahe(w.t, sach.v0 / 5)) return { ok: false, hinweis: "Prüfe die Ableitung: \\(-5t^2\\) wird zu \\(-10t\\) (Exponent als Faktor nach vorne)." };
         const v = zahlWert(w.t);
         if (Number.isFinite(v)) merke({ art: 'zahl', a: v, b: sach.tS });
@@ -106,7 +112,8 @@ export function neueAufgabe(stufe) {
       ...(gez.has('ms') ? [{ f: (x) => f(x1) + ms * (x - x1), farbe: FARBEN[1], breite: 2, gestrichelt: true }] : []),
       ...(gez.has('mt') ? [{ f: (x) => f(x0) + mt * (x - x0), farbe: FARBEN[2], breite: 2 }] : []),
     ],
-    punkte: [{ x: x1, y: f(x1), farbe: FARBEN[1] }, { x: x2, y: f(x2), farbe: FARBEN[1] }, ...(gez.has('ms') ? [{ x: x0, y: f(x0), farbe: FARBEN[2] }] : [])],
+    // Stufe „leicht“ erfragt f(x1), f(x2) selbst: die Punkte erst nach diesem Schritt zeigen
+    punkte: [...(stufe !== 'leicht' || gez.has('werte') ? [{ x: x1, y: f(x1), farbe: FARBEN[1] }, { x: x2, y: f(x2), farbe: FARBEN[1] }] : []), ...(gez.has('ms') ? [{ x: x0, y: f(x0), farbe: FARBEN[2] }] : [])],
   });
   const ys = [f(x1), f(x2), f(x0)], my = (Math.min(...ys) + Math.max(...ys)) / 2;
   return {

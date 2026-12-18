@@ -58,7 +58,7 @@ function erzeuge(stufe) {
     // kubisch mit ganzzahliger Wende- und Extremstelle
     const a = wahl([-1, 1]), xw = zufall(-2, 2);
     const b = -3 * a * xw;
-    const xe = wahl([-3, -2, -1, 0, 1, 2, 3].filter((x) => x !== xw));
+    const xe = wahl([-3, -2, -1, 0, 1, 2, 3].filter((x) => x !== xw && !(stufe === 'mittel' && x === 0)));
     const c = -(3 * a * xe * xe + 2 * b * xe);
     const d = zufall(-4, 4);
     const p = new Polynom([d, c, b, a]);

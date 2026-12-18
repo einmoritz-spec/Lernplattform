@@ -5,7 +5,7 @@ import { THEMEN, ladeThema, materialisiere } from '../js/arbeit/bausteine.js';
 
 let fehler = 0, n = 0;
 const pruef = (ok, was) => { n++; if (!ok) { fehler++; if (fehler < 12) console.log('✗', was); } };
-const fmt = (v) => String(+(+v).toFixed(6)).replace('.', ',');
+const fmt = (v) => { v = +v; const k = 1 / v; if (v > 0 && v < 1e-4 && Math.abs(k - Math.round(k)) < 1e-6) return `1/${Math.round(k)}`; return String(Math.abs(v) < 0.01 && v !== 0 ? +v.toPrecision(12) : +v.toFixed(6)).replace('.', ','); };
 const muster = (b) => {
   const a = {};
   b.aufgaben.forEach((x, i) => x.teile.forEach((t, j) => {

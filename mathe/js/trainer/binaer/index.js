@@ -1,5 +1,5 @@
 // Trainer: Binärsystem (Zweiersystem)
-import { zufall } from '../gemeinsam.js';
+import { zufall, wahl } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Binärzahlen';
@@ -9,8 +9,9 @@ const lang = (b) => b.split('').map((c, i) => [c, b.length - 1 - i]).filter(([c]
 
 export function neueAufgabe(stufe) {
   if (stufe === 'leicht') {
-    const n = zufall(5, 31), b = bin(n);
-    return folge({ text: 'Wandle die Binärzahl ins Dezimalsystem um.', tex: `${b}_2`, schritte: [
+    const n = zufall(5, 47), b = bin(n);
+    const lampen = wahl([true, false]);
+    return folge({ text: lampen ? `Eine Reihe aus ${b.length} Lampen zeigt eine Binärzahl: an = 1, aus = 0. Von links nach rechts: ${b.split('').map((c) => (c === '1' ? 'an' : 'aus')).join(', ')}. Welche Zahl ist das?` : 'Wandle die Binärzahl ins Dezimalsystem um.', tex: lampen ? null : `${b}_2`, schritte: [
       zahlSchritt({ id: 'z', titel: 'Stellenwerte', frage: 'Welche Wertigkeit hat die erste (linke) Stelle?', felder: [{ label: '\\text{erste Stelle} =', soll: 2 ** (b.length - 1) }], tipps: ['Von rechts: 1, 2, 4, 8, 16, …'], loesung: `${b.length} Stellen, vorn steht \\(2^{${b.length - 1}} = ${2 ** (b.length - 1)}\\).` }),
       zahlSchritt({ id: 'd', titel: 'Dezimalzahl', frage: 'Welche Dezimalzahl ist das?', felder: [{ label: '\\text{Zahl} =', soll: n }], tipps: ['Die Werte der Stellen mit einer 1 addieren.'], loesung: `\\(${lang(b)} = ${n}\\)` }),
     ] });

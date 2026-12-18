@@ -1,7 +1,7 @@
 // Trainer: Wurzelgleichungen – quadrieren, lösen, Probe
 import { zufall, wahl } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
-import { vz } from '../poly.js';
+import { vz, polyTex } from '../poly.js';
 
 export const titel = 'Wurzelgleichungen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -24,11 +24,24 @@ export function neueAufgabe(stufe) {
       auswahlSchritt({ id: 'p', titel: 'Probe', frage: `Ist \\(x = ${x}\\) eine Lösung der Ausgangsgleichung?`, optionen: PROBE, soll: 'j', tipps: ['Einsetzen: Steht links dasselbe wie rechts?'], loesung: `\\(\\sqrt{${c * c}} ${vz(d)} = ${c + d}\\) ✓` }),
     ] });
   }
-  // √(x + a) = x + b mit einer echten Lösung s und einer Scheinlösung r
-  const b = zufall(-3, 2), t = zufall(2, 5), s = t - b, a = t * t - s, p = 2 * b - 1, q = b * b - a, r = 1 - 2 * b - s;
-  return folge({ text: 'Löse die Wurzelgleichung. Achtung: Probe!', tex: `\\sqrt{x ${vz(a)}} = x ${vz(b)}`.replace(' + 0', ''), schritte: [
-    zahlSchritt({ id: 'pq', titel: 'Quadrieren', frage: 'Quadriere und bringe alles auf eine Seite: \\(x^2 + px + q = 0\\).', felder: [{ label: 'p =', soll: p }, { label: 'q =', soll: q }], tipps: [`\\(x ${vz(a)} = (x ${vz(b)})^2 = x^2 ${vz(2 * b)}x ${vz(b * b)}\\)`.replace(' + 0x', '').replace(' + 0', '')], loesung: `\\(x^2 ${vz(p)}x ${vz(q)} = 0\\)` }),
-    zahlSchritt({ id: 'l', titel: 'Quadratische Gleichung lösen', frage: 'Bestimme beide Lösungen (\\(x_1 < x_2\\)).', felder: [{ label: 'x_1 =', soll: r }, { label: 'x_2 =', soll: s }], tipps: ['pq-Formel oder Vieta.'], loesung: `\\(x_1 = ${r}\\), \\(x_2 = ${s}\\)` }),
-    auswahlSchritt({ id: 'p', titel: 'Probe', frage: 'Welche Werte lösen die Ausgangsgleichung?', optionen: [{ id: 'b', text: 'beide' }, { id: '1', text: `nur \\(x_1 = ${r}\\)` }, { id: '2', text: `nur \\(x_2 = ${s}\\)` }, { id: 'k', text: 'keiner' }], soll: '2', tipps: ['Die Wurzel ist nie negativ – rechts muss also \\(\\geq 0\\) herauskommen.'], loesung: `\\(x_1 = ${r}\\): rechts \\(${r + b} < 0\\) – Scheinlösung. \\(\\mathbb{L} = \\{${s}\\}\\)` }),
+  // √(m·x + a) = x + b: quadriert x² + px + q = 0 mit ganzzahligen Lösungen; meist ist genau eine davon eine Scheinlösung
+  const ziel = wahl(['eine', 'eine', 'eine', 'beide', 'keiner']);
+  let m, b, a, w1, w2, p, q, gueltig, k = 0;
+  do {
+    m = wahl([1, 1, 2, 3]); b = zufall(-5, 3); w1 = zufall(-4, 9);
+    w2 = m - 2 * b - w1; a = b * b - w1 * w2; p = 2 * b - m; q = b * b - a;
+    [w1, w2] = [Math.min(w1, w2), Math.max(w1, w2)];
+    gueltig = [w1, w2].filter((x) => x + b >= 0);
+    k++;
+  } while (k < 400 && (w1 === w2 || Math.abs(a) > 20 || (ziel === 'eine' ? gueltig.length !== 1 : ziel === 'beide' ? gueltig.length !== 2 : gueltig.length !== 0)));
+  const lin = (c, n) => `${c === 1 ? '' : c}x${n ? ` ${vz(n)}` : ''}`;
+  const links = `\\sqrt{${lin(m, a)}}`, rechts = b ? `x ${vz(b)}` : 'x';
+  const quad = b ? `(${rechts})^2` : 'x^2';
+  const soll = gueltig.length === 2 ? 'b' : gueltig.length === 0 ? 'k' : gueltig[0] === w1 ? '1' : '2';
+  const pruefZeile = (x) => `\\(x = ${x}\\): links \\(\\sqrt{${m * x + a}} = ${Math.sqrt(m * x + a)}\\), rechts \\(${x + b}\\) – ${x + b >= 0 ? 'stimmt' : 'Scheinlösung'}`;
+  return folge({ text: 'Löse die Wurzelgleichung. Achtung: Probe!', tex: `${links} = ${rechts}`, schritte: [
+    zahlSchritt({ id: 'pq', titel: 'Quadrieren', frage: 'Quadriere und bringe alles auf eine Seite: \\(x^2 + px + q = 0\\).', felder: [{ label: 'p =', soll: p }, { label: 'q =', soll: q }], tipps: [`Binomische Formel: \\(${quad} = ${polyTex([1, 2 * b, b * b])}\\). Dann alles von der linken Seite abziehen.`], loesung: `\\(${lin(m, a)} = ${quad} \\Rightarrow ${polyTex([1, p, q])} = 0\\)` }),
+    zahlSchritt({ id: 'l', titel: 'Quadratische Gleichung lösen', frage: 'Bestimme beide Lösungen (\\(x_1 < x_2\\)).', felder: [{ label: 'x_1 =', soll: w1 }, { label: 'x_2 =', soll: w2 }], tipps: ['pq-Formel oder Vieta.'], loesung: `\\(x_1 = ${w1}\\), \\(x_2 = ${w2}\\)` }),
+    auswahlSchritt({ id: 'p', titel: 'Probe', frage: 'Welche Werte lösen die Ausgangsgleichung?', optionen: [{ id: 'b', text: 'beide' }, { id: '1', text: `nur \\(x_1 = ${w1}\\)` }, { id: '2', text: `nur \\(x_2 = ${w2}\\)` }, { id: 'k', text: 'keiner' }], soll, tipps: ['Die Wurzel ist nie negativ – rechts muss also \\(\\geq 0\\) herauskommen.', 'Setze jeden Wert in die Ausgangsgleichung ein und vergleiche beide Seiten.'], loesung: `${pruefZeile(w1)}. ${pruefZeile(w2)}. \\(\\mathbb{L} = \\{${gueltig.join(';\\ ') }\\}\\)`.replace('\\{\\}', '\\{\\,\\}') }),
   ] });
 }

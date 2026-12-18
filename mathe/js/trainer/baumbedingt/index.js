@@ -32,7 +32,7 @@ function baum(sz, w, zeig) {
   texte.push({ x: K.a[0] - 0.7, y: K.a[1], text: sz.A, farbe: '#2563eb', size: 14 }, { x: K.na[0] - 0.7, y: K.na[1], text: `¬${sz.A}`, farbe: '#2563eb', size: 14 });
   const blatt = [['ab', `${sz.A}∩${sz.B}`, 'ab'], ['anb', `${sz.A}∩¬${sz.B}`, 'anb'], ['nab', `¬${sz.A}∩${sz.B}`, 'nab'], ['nanb', `¬${sz.A}∩¬${sz.B}`, 'nanb']];
   for (const [k, t] of blatt) texte.push({ x: K[k][0] + 1.4, y: K[k][1], text: t, farbe: '#0f172a', size: 12 });
-  if (zeig.pfade) for (const [k] of blatt) texte.push({ x: K[k][0] + 4, y: K[k][1], text: z(w.pf[k]).replace('{,}', ','), farbe: '#475569', size: 12 });
+  if (zeig.pfade) for (const [k] of blatt) if (zeig.pfade === true || zeig.pfade.includes(k)) texte.push({ x: K[k][0] + 4, y: K[k][1], text: z(w.pf[k]).replace('{,}', ','), farbe: '#475569', size: 12 });
   return { polygone, texte, raster: false, funktionen: [], mitte: { x: 6.5, y: 0 }, einheiten: { x: 17.5, y: 11.5 } };
 }
 
@@ -63,7 +63,8 @@ export function neueAufgabe(stufe) {
       ]) }));
     schritte.push(zahlSchritt({ id: 'pfad', titel: '1. Pfadregel', frage: `Wie wahrscheinlich ist es, dass ${sz.dassA} und ${sz.dassB}?`, felder: [{ label: `P(${A} \\cap ${B}) =`, soll: pf.ab }], tipps: ['Entlang des Pfades multiplizieren.', `\\(${z(pA)} \\cdot ${z(q1)}\\)`], loesung: `\\(${z(pA)} \\cdot ${z(q1)} = ${z(pf.ab)}\\)`, tol: TOL, falsch: ohne([pf.ab], [{ werte: [pA], hinweis: 'Das ist nur der erste Ast. Noch mit dem zweiten Ast multiplizieren.' }, { werte: [q1], hinweis: 'Das ist nur der zweite Ast. Der ganze Pfad: erster Ast mal zweiter Ast.' }, { werte: [pA + q1], hinweis: 'Entlang eines Pfades wird multipliziert, nicht addiert. (Addiert werden verschiedene Pfade.)' }, { werte: [pf.anb], hinweis: `Das ist der Pfad zu \\(${A} \\cap ${quer(B)}\\). Gesucht ist der Pfad über \\(${A}\\) zu \\(${B}\\).` }, { werte: [pf.nab], hinweis: `Das ist der Pfad über \\(${quer(A)}\\). Gesucht ist der Pfad über \\(${A}\\) zu \\(${B}\\).` }]) }));
     schritte.push(zahlSchritt({ id: 'pb', titel: '2. Pfadregel', frage: `Wie wahrscheinlich ist es insgesamt, dass ${sz.dassB}?`, felder: [{ label: `P(${B}) =`, soll: pB }], tipps: [`Zwei Pfade führen zu \\(${B}\\): über \\(${A}\\) und über \\(${quer(A)}\\). Die Pfade addieren.`, `Der erste Pfad ist \\(${z(pf.ab)}\\). Berechne den zweiten über \\(${quer(A)}\\): \\(${z(1 - pA)} \\cdot ${z(q2)}\\), und addiere beide.`], loesung: `\\(${z(pf.ab)} + ${z(pf.nab)} = ${z(pB)}\\)`, tol: TOL, falsch: ohne([pB], [{ werte: [pf.ab], hinweis: `Es gibt noch einen zweiten Pfad zu \\(${B}\\): über \\(${quer(A)}\\).` }, { werte: [pf.ab * pf.nab], hinweis: 'Verschiedene Pfade werden addiert, nicht multipliziert.' }, { werte: [q1 + q2], hinweis: 'Erst die Äste jedes Pfades multiplizieren, dann die Pfade addieren.' }, { werte: [pf.nab], hinweis: `Das ist nur der Pfad über \\(${quer(A)}\\). Der Pfad über \\(${A}\\) (${z(pf.ab)}) gehört auch dazu.` }, { werte: [1 - pB], hinweis: `Das ist \\(P(${quer(B)})\\), die Gegenwahrscheinlichkeit. Gesucht ist \\(P(${B})\\).` }]) }));
-    return folge({ text, grafik: baum(sz, w, start), schritte, grafikNach: (sid) => baum(sz, w, sid === 'aeste' ? { ...alles } : { ...alles, pfade: true }) });
+    return folge({ text, grafik: baum(sz, w, start), schritte, // Pfadwahrscheinlichkeiten erst zeigen, wenn sie erfragt und beantwortet sind (nach „pfad“ nur P(A∩B), die Summe für P(B) erst danach)
+    grafikNach: (sid) => baum(sz, w, sid === 'aeste' ? { ...alles } : sid === 'pfad' ? { ...alles, pfade: ['ab'] } : { ...alles, pfade: true }) });
   }
 
   const grafik = baum(sz, w, alles);

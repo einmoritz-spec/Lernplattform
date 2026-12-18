@@ -29,10 +29,14 @@ export function neueAufgabe(stufe) {
   const exakt = `\\cos ${w}^\\circ = ${EXAKT[g][0]} \\approx ${dz(cs[0])},\\quad \\sin ${w}^\\circ \\approx ${dz(cs[1])}`;
 
   if (stufe === 'leicht') {
-    const a = zufall(2, 6), P = [a, 0], Q = dre(a, 0, g);
-    return folge({ text: `Der Punkt \\(P(${a}\\mid 0)\\) wird um den Ursprung \\(O\\) um \\(${g}^\\circ\\) gegen den Uhrzeigersinn gedreht. ${RUNDEN}`, grafik: bild([0, 0], P, Q, false), schritte: [
-      zahlSchritt({ tol: 0.06, id: 'q', titel: 'Bildpunkt', frage: "Berechne die Koordinaten von \\(P'\\).", felder: [{ label: "x' =", soll: r2(Q[0]) }, { label: "y' =", soll: r2(Q[1]) }], tipps: [`\\(x' = ${a} \\cdot \\cos ${g}^\\circ\\) und \\(y' = ${a} \\cdot \\sin ${g}^\\circ\\)`, `Mit \\(\\cos ${g}^\\circ = ${EXAKT[g][0]}\\) und \\(\\sin ${g}^\\circ = ${EXAKT[g][1]}\\).`], loesung: `\\(x' = ${a} \\cdot ${EXAKT[g][0]} \\approx ${dz(Q[0])}\\), \\(y' = ${a} \\cdot ${EXAKT[g][1]} \\approx ${dz(Q[1])}\\)` }),
-      zahlSchritt({ tol: 0.06, id: 'd', titel: 'Abstand', frage: "Wie weit ist \\(P'\\) vom Ursprung entfernt?", felder: [{ label: "\\overline{OP'} =", soll: a }], tipps: ['Eine Drehung ändert Längen nicht.'], loesung: `\\(\\overline{OP'} = \\overline{OP} = ${a}\\)` }),
+    // P liegt auf einer Koordinatenachse (Rechtswert oder Hochwert), positiv oder negativ
+    const a = zufall(2, 7) * wahl([1, 1, -1]), aufX = wahl([true, false]);
+    const P = aufX ? [a, 0] : [0, a], Q = dre(P[0], P[1], g), av = a < 0 ? `(${a})` : `${a}`;
+    const [fx, fy] = aufX ? [`${av} \\cdot \\cos ${g}^\\circ`, `${av} \\cdot \\sin ${g}^\\circ`] : [`-${av} \\cdot \\sin ${g}^\\circ`, `${av} \\cdot \\cos ${g}^\\circ`];
+    const tippEx = aufX ? `\\(x' = ${av} \\cdot \\cos ${g}^\\circ\\) und \\(y' = ${av} \\cdot \\sin ${g}^\\circ\\)` : `\\(x' = x\\cos ${g}^\\circ - y\\sin ${g}^\\circ\\) und \\(y' = x\\sin ${g}^\\circ + y\\cos ${g}^\\circ\\) mit \\(x = 0\\) und \\(y = ${a}\\)`;
+    return folge({ text: `Der Punkt \\(P(${P[0]}\\mid ${P[1]})\\) wird um den Ursprung \\(O\\) um \\(${g}^\\circ\\) gegen den Uhrzeigersinn gedreht. ${RUNDEN}`, grafik: bild([0, 0], P, Q, false), schritte: [
+      zahlSchritt({ tol: 0.06, id: 'q', titel: 'Bildpunkt', frage: "Berechne die Koordinaten von \\(P'\\).", felder: [{ label: "x' =", soll: r2(Q[0]) }, { label: "y' =", soll: r2(Q[1]) }], tipps: [tippEx, `Mit \\(\\cos ${g}^\\circ = ${EXAKT[g][0]}\\) und \\(\\sin ${g}^\\circ = ${EXAKT[g][1]}\\).`], loesung: `\\(x' = ${fx} \\approx ${dz(Q[0])}\\), \\(y' = ${fy} \\approx ${dz(Q[1])}\\)` }),
+      zahlSchritt({ tol: 0.06, id: 'd', titel: 'Abstand', frage: "Wie weit ist \\(P'\\) vom Ursprung entfernt?", felder: [{ label: "\\overline{OP'} =", soll: Math.abs(a) }], tipps: ['Eine Drehung ändert Längen nicht.'], loesung: `\\(\\overline{OP'} = \\overline{OP} = ${Math.abs(a)}\\)` }),
     ], grafikNach: () => bild([0, 0], P, Q, true) });
   }
   if (stufe === 'mittel') {

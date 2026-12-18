@@ -1,6 +1,7 @@
 // Trainer: Gebrochenrationale Funktionen – Definitionslücke, Nullstelle, Asymptoten, hebbare Lücke
 import { zufall, wahl, nichtNull } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt, fak, vz } from '../funktionsklassen/gemeinsam.js';
+import { polyTex } from '../poly.js';
 
 export const titel = 'Gebrochenrationale Funktionen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -25,11 +26,29 @@ export function neueAufgabe(stufe) {
       zahlSchritt({ id: 'y', titel: 'y-Achsenabschnitt', frage: 'Berechne \\(f(0)\\).', felder: [{ label: 'f(0) =', soll: c / -b }], tipps: ['\\(x = 0\\) einsetzen.', `\\(f(0) = \\frac{${a} \\cdot 0 ${vz(c)}}{0 ${vz(-b)}}\\)`], loesung: `\\(f(0) = \\frac{${c}}{${-b}} = ${+(c / -b).toFixed(3)}\\)` }),
     ] });
   }
-  // (x^2 - a^2)/(x - a) = x + a, hebbare Lücke bei a
-  const a = nichtNull(-5, 5);
-  return folge({ text: 'Untersuche die Definitionslücke.', tex: `f(x) = \\frac{x^2 - ${a * a}}{x ${vz(-a)}}`, schritte: [
-    zahlSchritt({ id: 'l', titel: 'Definitionslücke', frage: 'Wo ist \\(f\\) nicht definiert?', felder: [{ label: 'x =', soll: a }], tipps: ['Nenner gleich 0.', `\\(x ${vz(-a)} = 0\\)`], falsch: [{ werte: [-a], hinweis: `Vorzeichen: \\(x ${vz(-a)} = 0\\) ergibt \\(x = ${a}\\).` }], loesung: `\\(x ${vz(-a)} = 0 \\Rightarrow x = ${a}\\)` }),
-    auswahlSchritt({ id: 'a', titel: 'Art der Lücke', frage: 'Was liegt bei dieser Stelle vor?', optionen: [{ id: 'h', text: 'hebbare Lücke (Loch im Graphen)' }, { id: 'p', text: 'Polstelle mit senkrechter Asymptote' }], soll: 'h', tipps: ['Zähler mit der 3. binomischen Formel zerlegen und kürzen.', `\\(x^2 - ${a * a} = (x - ${Math.abs(a)})(x + ${Math.abs(a)})\\) – kommt der Nenner darin vor?`], hinweise: { p: 'Prüfe den Zähler an der Stelle: Er wird dort auch 0. Dann lässt sich der Faktor kürzen – es bleibt nur ein Loch.' }, loesung: `\\(x^2 - ${a * a} = (x ${vz(-a)})(x ${vz(a)})\\) – der Faktor \\((x ${vz(-a)})\\) kürzt sich weg.` }),
-    zahlSchritt({ id: 'h', titel: 'Höhe des Lochs', frage: `Die gekürzte Funktion ist \\(x ${vz(a)}\\). Welchen \\(y\\)-Wert hätte sie bei \\(x = ${a}\\)?`, felder: [{ label: 'y =', soll: 2 * a }], tipps: ['Gekürzten Term an der Stelle auswerten.', `\\(${a} ${vz(a)}\\)`], falsch: [{ werte: [0], hinweis: 'In \\(f\\) eingesetzt kommt \\(\\frac{0}{0}\\) heraus – nimm den gekürzten Term.' }], loesung: `\\(${a} ${vz(a)} = ${2 * a}\\) – das Loch liegt bei \\((${a}\\mid ${2 * a})\\).` }),
+  // schwer: Zähler k·x² + bx + c, Nenner x − a – entweder hebbare Lücke (Zähler hat den Faktor x − a) oder Polstelle mit schräger Asymptote
+  const a = nichtNull(-5, 5), k = wahl([1, 1, 1, 2, -1, 3]);
+  const hebbar = wahl([true, true, false]);
+  let s, b, c;
+  if (hebbar) { do s = nichtNull(-6, 6); while (s === a); b = -k * (a + s); c = k * a * s; }
+  else { do { b = nichtNull(-6, 6); c = nichtNull(-8, 8); } while (k * a * a + b * a + c === 0); }
+  const zaehler = polyTex([k, b, c]), nenner = `x${vz(-a)}`, za = k * a * a + b * a + c;
+  const tex = `f(x) = \\frac{${zaehler}}{${nenner}}`;
+  const luecke = zahlSchritt({ id: 'l', titel: 'Definitionslücke', frage: 'Wo ist \\(f\\) nicht definiert?', felder: [{ label: 'x =', soll: a }], tipps: ['Nenner gleich 0.', `\\(${nenner} = 0\\)`], falsch: [{ werte: [-a], hinweis: `Vorzeichen: \\(${nenner} = 0\\) ergibt \\(x = ${a}\\).` }], loesung: `\\(${nenner} = 0 \\Rightarrow x = ${a}\\)` });
+  const tippArt = ['Prüfe, ob der Zähler an der Lücke auch 0 wird: Setze die Lücke in den Zähler ein.', `Berechne \\(${zaehler.replace(/x/g, `(${a})`)}\\). Ist der Wert 0, enthält der Zähler den Faktor \\((${nenner})\\) und du kannst kürzen.`];
+  if (hebbar) {
+    const g = `${fak(k)}x${vz(-k * s)}`;
+    return folge({ text: 'Untersuche die Definitionslücke.', tex, schritte: [
+      luecke,
+      auswahlSchritt({ id: 'a', titel: 'Art der Lücke', frage: 'Was liegt bei dieser Stelle vor?', optionen: [{ id: 'h', text: 'hebbare Lücke (Loch im Graphen)' }, { id: 'p', text: 'Polstelle mit senkrechter Asymptote' }], soll: 'h', tipps: tippArt, hinweise: { p: 'Prüfe den Zähler an der Stelle: Er wird dort auch 0. Dann lässt sich der Faktor kürzen – es bleibt nur ein Loch.' }, loesung: `Der Zähler ist bei \\(x = ${a}\\) gleich 0: \\(${zaehler} = ${fak(k)}(${nenner})(x${vz(-s)})\\) – der Faktor \\((${nenner})\\) kürzt sich weg.` }),
+      zahlSchritt({ id: 'h', titel: 'Höhe des Lochs', frage: `Die gekürzte Funktion ist \\(g(x) = ${g}\\). Welchen \\(y\\)-Wert hätte sie bei \\(x = ${a}\\)?`, felder: [{ label: 'y =', soll: k * (a - s) }], tipps: ['Gekürzten Term an der Stelle auswerten.', `Setze \\(x = ${a}\\) in \\(${g}\\) ein.`], falsch: [{ werte: [0], hinweis: 'In \\(f\\) eingesetzt kommt \\(\\frac{0}{0}\\) heraus – nimm den gekürzten Term.' }], loesung: `\\(${k * a}${vz(-k * s)} = ${k * (a - s)}\\) – das Loch liegt bei \\((${a}\\mid ${k * (a - s)})\\).` }),
+    ] });
+  }
+  const n = b + k * a;
+  const nT = `${fak(k)}x${n ? vz(n) : ''}`;
+  return folge({ text: 'Untersuche die Definitionslücke und das Verhalten für große \\(|x|\\).', tex, schritte: [
+    luecke,
+    auswahlSchritt({ id: 'a', titel: 'Art der Lücke', frage: 'Was liegt bei dieser Stelle vor?', optionen: [{ id: 'h', text: 'hebbare Lücke (Loch im Graphen)' }, { id: 'p', text: 'Polstelle mit senkrechter Asymptote' }], soll: 'p', tipps: tippArt, hinweise: { h: `Setze die Stelle in den Zähler ein: Er ergibt \\(${za}\\), nicht 0. Dann lässt sich nichts kürzen, es bleibt eine Polstelle.` }, loesung: `Der Zähler ist bei \\(x = ${a}\\) gleich \\(${za} \\neq 0\\) – also eine Polstelle.` }),
+    zahlSchritt({ id: 's', titel: 'Schräge Asymptote', frage: 'Der Zählergrad ist um 1 größer als der Nennergrad: Der Graph nähert sich einer Geraden \\(y = mx + n\\). Bestimme \\(m\\) und \\(n\\) (Polynomdivision).', felder: [{ label: 'm =', soll: k }, { label: 'n =', soll: n }], tipps: ['Teile den Zähler durch den Nenner; der Rest geht für große \\(|x|\\) gegen 0.', `Der erste Term des Ergebnisses ist \\(${fak(k)}x\\). Multipliziere ihn mit \\((${nenner})\\), ziehe das vom Zähler ab und teile den Rest durch \\(x\\).`], falsch: [{ werte: [k, b], hinweis: 'Nach dem ersten Divisionsschritt bleibt noch ein Rest mit \\(x\\) – auch der wird durch den Nenner geteilt und liefert einen weiteren Beitrag zu \\(n\\).' }, ...(n !== b - k * a ? [{ werte: [k, b - k * a], hinweis: `Prüfe das Vorzeichen: Beim Abziehen von \\(${fak(k)}x \\cdot (${nenner})\\) ändert sich das Vorzeichen des zweiten Summanden.` }] : [])], loesung: `\\((${zaehler}) : (${nenner}) = ${nT} + \\text{Rest}\\), also \\(y = ${nT}\\)` }),
   ] });
 }

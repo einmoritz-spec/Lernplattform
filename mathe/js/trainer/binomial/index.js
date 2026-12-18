@@ -11,6 +11,11 @@ const SZENEN = [
   { text: (n) => `Ein Würfel wird ${n}-mal geworfen. \\(X\\) ist die Anzahl der Sechsen.`, p: [1 / 6], n: [6, 10, 12, 18, 20], was: 'Sechsen' },
   { text: (n, p) => `Von den Glühlampen einer Lieferung sind ${pt(p)} defekt. Es werden ${n} Lampen zufällig entnommen. \\(X\\) ist die Anzahl der defekten Lampen.`, p: [0.05, 0.1, 0.15, 0.2], n: [10, 20, 25, 30], was: 'defekte Lampen' },
   { text: (n) => `Bei einem Test mit ${n} Fragen gibt es jeweils 4 Antworten, von denen genau eine richtig ist. Jemand rät bei jeder Frage. \\(X\\) ist die Anzahl der richtigen Antworten.`, p: [0.25], n: [8, 10, 12, 16, 20], was: 'richtige Antworten' },
+  { text: (n) => `Eine Münze wird ${n}-mal geworfen. \\(X\\) ist die Anzahl der Würfe, bei denen „Zahl“ oben liegt.`, p: [0.5], n: [8, 10, 12, 16, 20], was: 'Zahl' },
+  { text: (n, p) => `Von den Samen einer Sorte keimen erfahrungsgemäß ${pt(p)} nicht. Es werden ${n} Samen ausgesät. \\(X\\) ist die Anzahl der Samen, die nicht keimen.`, p: [0.05, 0.1, 0.15, 0.2], n: [10, 20, 25, 30], was: 'nicht keimender Samen' },
+  { text: (n, p) => `Bei einer Verkehrskontrolle haben ${pt(p)} der Fahrräder eine defekte Beleuchtung. Es werden ${n} Fahrräder kontrolliert. \\(X\\) ist die Anzahl der Fahrräder mit defekter Beleuchtung.`, p: [0.1, 0.12, 0.2, 0.25], n: [10, 15, 20, 25], was: 'Fahrrad mit defekter Beleuchtung' },
+  { text: (n) => `Bei einem Quiz hat jede Frage 5 Antwortmöglichkeiten, genau eine ist richtig. Jemand rät bei allen ${n} Fragen. \\(X\\) ist die Anzahl der richtigen Antworten.`, p: [0.2], n: [8, 10, 12, 15, 20], was: 'richtige Antwort' },
+  { text: (n, p) => `Ein Glücksrad bleibt mit der Wahrscheinlichkeit ${pt(p)} auf „Gewinn“ stehen. Es wird ${n}-mal gedreht. \\(X\\) ist die Anzahl der Gewinne.`, p: [0.3, 0.4, 0.45], n: [8, 10, 12, 15, 20], was: 'Gewinn' },
 ];
 
 function pt(p) { return `${String(+(p * 100).toFixed(2)).replace('.', ',')}\u202f%`; }
@@ -173,20 +178,23 @@ export function neueAufgabe(stufe) {
   };
 
   const reihe = stufe === 'leicht' ? ['gleich', 'kenn'] : stufe === 'mittel' ? ['gleich', 'hoechstens', 'mindestens', 'kenn'] : ['zwischen', 'mindestens', 'kenn', 'mindestN'];
-  const markiert = new Set();
+  const markiert = new Set(), sichtbar = new Set();
   let erwartung = null;
 
   return {
     text: sz.text(n, p), tex: `X \\sim B(${n};\\ ${pTex(p)})`,
     grafik: null,
-    balken: { werte: verteilung, markiert: [] },
+    // Säulen erst nach dem jeweiligen Schritt einblenden – sonst liest man die gesuchten Werte ab
+    balken: { werte: verteilung.map(() => 0), markiert: [] },
     werte: { n, p, mu, sigma, k1, kLe, kGe, a, b, nMin, ziel },
     nachSchritt: (sid) => {
       const s = S[sid]?.();
       markiert.clear();
       (s?.markiert || []).forEach((k) => markiert.add(k));
+      (s?.markiert || []).forEach((k) => sichtbar.add(k));
       if (s?.erwartung) erwartung = mu;
-      return { balken: { werte: verteilung, markiert: [...markiert], erwartung } };
+      const letzter = sid === reihe[reihe.length - 1];
+      return { balken: { werte: verteilung.map((v, k) => (letzter || sichtbar.has(k) ? v : 0)), markiert: [...markiert], erwartung } };
     },
     naechster() {
       const id = reihe.find((x) => !fertig.includes(x));

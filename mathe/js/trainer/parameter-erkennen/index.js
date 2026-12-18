@@ -126,10 +126,10 @@ export function neueAufgabe(stufe) {
           if (zahlGleich(w.c, -g.c) && zahlGleich(w.d, g.d)) return { ok: false, hinweis: 'Vorzeichen von \\(c\\): Nach rechts verschoben heißt \\(x - c\\) mit positivem \\(c\\).' };
           if (zahlGleich(w.c, g.d) && zahlGleich(w.d, g.c)) return { ok: false, hinweis: '\\(c\\) ist die Verschiebung nach rechts (x), \\(d\\) nach oben (y).' };
           if (zahlGleich(w.c, g.c) && zahlGleich(w.d, -g.d)) return { ok: false, hinweis: '\\(d\\) ist die Höhe des Punktes über der x-Achse: Liegt er darunter, ist \\(d\\) negativ.' };
-          if (zahlGleich(w.c, g.c) || zahlGleich(w.d, g.d)) return { ok: false, hinweis: `Ein Wert stimmt schon: ${zahlGleich(w.c, g.c) ? '\\(c\\)' : '\\(d\\)'}. Lies den anderen am markierten Punkt ab.` };
+          if (zahlGleich(w.c, g.c) || zahlGleich(w.d, g.d)) return { ok: false, hinweis: `Ein Wert stimmt schon: ${zahlGleich(w.c, g.c) ? '\\(c\\)' : '\\(d\\)'}. Lies den anderen am Graphen ab.` };
           return { ok: false, hinweis: `Der ${wo} liegt bei \\((c \\mid d)\\).` };
         },
-        tipps: [`Der ${wo} der Grundfunktion liegt bei \\((0 \\mid 0)\\).`, 'Lies am markierten Punkt die x-Koordinate (\\(c\\)) und die y-Koordinate (\\(d\\)) ab.',],
+        tipps: [`Der ${wo} der Grundfunktion liegt bei \\((0 \\mid 0)\\).`, 'Lies am ${wo} die x-Koordinate (\\(c\\)) und die y-Koordinate (\\(d\\)) ab.',],
         loesung: `\\(c = ${zahl(g.c)},\\; d = ${zahl(g.d)}\\)`, loesungWert: true,
         zusammenfassung: () => `\\(c = ${zahl(g.c)},\\; d = ${zahl(g.d)}\\)`,
       };
@@ -145,12 +145,12 @@ export function neueAufgabe(stufe) {
       eingabe: { art: 'felder', felder: [{ name: 'a', label: 'a =' }] },
       pruefe: (w) => (zahlGleich(w.a, g.a) ? { ok: true }
         : zahlGleich(w.a, -g.a) ? { ok: false, hinweis: 'Achte auf das Vorzeichen: Geht der Graph nach unten, ist \\(a\\) negativ.' }
-        : g.d !== 0 && zahlGleich(w.a, g.d + g.a) ? { ok: false, hinweis: 'Das ist die Höhe über der x-Achse. Gefragt ist die Änderung gegenüber dem markierten Punkt (Anfangs-, Scheitel- bzw. Ausgangspunkt).' }
-        : (k === 'wurzel' || k === 'log') && zahlGleich(w.a, 2 * g.a) ? { ok: false, hinweis: 'Das ist die Änderung über zu viele Schritte. Gehe nur einen Schritt vom markierten Punkt aus bzw. verdopple den Abstand genau einmal.' }
+        : g.d !== 0 && zahlGleich(w.a, g.d + g.a) ? { ok: false, hinweis: 'Das ist die Höhe über der x-Achse. Gefragt ist die Änderung gegenüber dem Anfangs-, Scheitel- bzw. Ausgangspunkt.' }
+        : (k === 'wurzel' || k === 'log') && zahlGleich(w.a, 2 * g.a) ? { ok: false, hinweis: 'Das ist die Änderung über zu viele Schritte. Gehe nur einen Schritt vom Ausgangspunkt aus bzw. verdopple den Abstand genau einmal.' }
         : k === 'quadratisch' && zahlGleich(w.a, 4 * g.a) ? { ok: false, hinweis: 'Das ist die Höhe nach 2 Schritten. Eine Parabel steigt nicht gleichmäßig – gehe genau 1 nach rechts.' }
         : k === 'kubisch' && zahlGleich(w.a, 8 * g.a) ? { ok: false, hinweis: 'Das ist die Höhe nach 2 Schritten. Der Graph steigt nicht gleichmäßig – gehe genau 1 nach rechts.' }
-        : { ok: false, hinweis: 'Zähle die Kästchen vom markierten Punkt aus.' }),
-      tipps: [`Ohne Streckung ginge es genau 1 nach oben. Ist es mehr, ist \\(|a| > 1\\).`, k === 'log' ? `Bei \\(x = ${zahl(g.c + 1)}\\) liegt der Graph bei \\(y = ${zahl(g.d)}\\). Lies die Höhe bei \\(x = ${zahl(g.c + 2)}\\) ab – der Unterschied ist \\(a\\).` : `Der markierte Punkt liegt bei \\((${zahl(g.c)} \\mid ${zahl(g.d)})\\). Lies die Höhe bei \\(x = ${zahl(g.c + 1)}\\) ab – der Unterschied zu \\(y = ${zahl(g.d)}\\) ist \\(a\\).`],
+        : { ok: false, hinweis: 'Zähle die Kästchen vom Ausgangspunkt aus.' }),
+      tipps: [`Ohne Streckung ginge es genau 1 nach oben. Ist es mehr, ist \\(|a| > 1\\).`, k === 'log' ? `Bei \\(x = ${zahl(g.c + 1)}\\) liegt der Graph bei \\(y = ${zahl(g.d)}\\). Lies die Höhe bei \\(x = ${zahl(g.c + 2)}\\) ab – der Unterschied ist \\(a\\).` : `Der Ausgangspunkt liegt bei \\((${zahl(g.c)} \\mid ${zahl(g.d)})\\). Lies die Höhe bei \\(x = ${zahl(g.c + 1)}\\) ab – der Unterschied zu \\(y = ${zahl(g.d)}\\) ist \\(a\\).`],
       loesung: `\\(a = ${zahl(g.a)}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(a = ${zahl(g.a)}\\)`,
     }),
@@ -260,7 +260,7 @@ export function neueAufgabe(stufe) {
       frage: 'Welcher senkrechten Linie \\(x = c\\) nähert sich der Graph?',
       eingabe: { art: 'felder', felder: [{ name: 'c', label: 'c =' }] },
       pruefe: (w) => (zahlGleich(w.c, g.c) ? { ok: true }
-        : zahlGleich(w.c, g.c + 1) ? { ok: false, hinweis: 'Das ist die Stelle des markierten Punktes. Die Asymptote liegt links davon, dort, wo der Graph aufhört.' }
+        : zahlGleich(w.c, g.c + 1) ? { ok: false, hinweis: 'Das ist nicht die Asymptote. Sie liegt links davon, dort, wo der Graph aufhört.' }
         : g.c !== g.d && zahlGleich(w.c, g.d) ? { ok: false, hinweis: 'Das ist eine Höhe (\\(y\\)). Die senkrechte Asymptote ist eine Stelle auf der \\(x\\)-Achse.' }
         : { ok: false, hinweis: 'Links davon gibt es keinen Graphen.' }),
       tipps: ['Bei \\(\\log_2(x)\\) ist es die y-Achse \\(x = 0\\).', 'Der Graph ist nur rechts von einer senkrechten Linie definiert. Bei welchem \\(x\\) hört er nach links auf, ohne die Linie je zu berühren?'],
@@ -311,10 +311,12 @@ export function neueAufgabe(stufe) {
     tex: null,
     grafik: {
       funktionen: [{ f: g.f, farbe: FARBEN[0] }],
-      punkte: sichtbarePunkte,
+      punkte: [],
       mitte: { x: k === 'sin' ? g.c + g.T / 2 : k === 'exp' ? 0 : g.c + (k === 'wurzel' || k === 'log' ? 3 : 0), y: g.d },
       einheiten: k === 'sin' ? { x: Math.max(10, g.T * 1.6), y: 8 } : { x: 11, y: 9 },
     },
+    // Die Markierungen (Scheitel, Asymptoten-Punkte …) würden die gesuchten Werte verraten: erst nach dem letzten Schritt
+    nachSchritt: (sid) => (sid === 'term' ? { punkte: sichtbarePunkte } : null),
     naechster() {
       const n = reihenfolge.find((x) => !fertig.includes(x));
       if (!n) return null;

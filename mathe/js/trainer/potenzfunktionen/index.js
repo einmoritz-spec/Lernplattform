@@ -20,7 +20,7 @@ const DEF = [
 
 export function neueAufgabe(stufe) {
   const n = stufe === 'leicht' ? wahl([2, 3, 4]) : stufe === 'mittel' ? wahl([2, 3, 4, 5, -1, -2]) : wahl([3, 4, 5, -1, -2, -3]);
-  const a = stufe === 'leicht' ? wahl([1, 1, -1, 2]) : wahl([1, -1, 2, -2, 0.5, -0.5, 3]);
+  const a = stufe === 'leicht' ? wahl([1, 1, -1, 2, -2, 3, 0.5]) : wahl([1, -1, 2, -2, 0.5, -0.5, 3]);
   const f = (x) => a * x ** n;
   const nTex = n < 0 ? `{${n}}` : `${n}`;
   const termTex = `${fak(a)}x^${nTex}`;

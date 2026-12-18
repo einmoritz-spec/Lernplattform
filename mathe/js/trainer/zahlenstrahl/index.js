@@ -49,9 +49,9 @@ const namenFuer = (n, wert) => Object.fromEntries(Array.from({ length: n + 1 }, 
 
 export function neueAufgabe(stufe) {
   if (stufe === 'leicht') {
-    const n = wahl([4, 5]);
+    const n = wahl([4, 5, 5, 6, 6, 8, 8]);
     const ks = mischen(Array.from({ length: n - 1 }, (_, i) => i + 1)).slice(0, 3);
-    const karten = ks.map((k) => ({ t: k, text: k % 2 === 0 && n === 4 && Math.random() < 0.5 ? `\\frac{${k}}{${n}}` : bruch(k, n) }));
+    const karten = ks.map((k) => ({ t: k, text: ggT(k, n) > 1 && wahl([true, false]) ? `\\frac{${k}}{${n}}` : bruch(k, n) }));
     const beschr = Array.from({ length: n + 1 }, (_, i) => (i === 0 ? '0' : i === n ? '1' : null));
     return folge({ text: `Der Abschnitt von 0 bis 1 ist in ${n} gleiche Teile geteilt.`, schritte: [
       zahlSchritt({ id: 'n', titel: 'Teilstrich', frage: 'Welchen Bruchteil von 1 ist ein Teilstück lang? Gib den Nenner an: \\(\\frac{1}{?}\\).', felder: [{ label: '\\frac{1}{?} =', soll: n }], tipps: ['Zähle die gleichen Teile zwischen 0 und 1.'], loesung: `\\(${n}\\) Teile → jedes Stück ist \\(\\frac{1}{${n}}\\) lang.` }),
