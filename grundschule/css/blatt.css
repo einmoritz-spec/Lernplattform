@@ -2341,3 +2341,22 @@ button.pv-kz.eigen:hover{background:var(--flaeche);color:var(--akzent)}
 .ab-anwueb .ab-gt{color:var(--akzent,#2f6fdf);text-decoration:none;white-space:nowrap}
 .ab-anwueb .ab-gt:hover{text-decoration:underline}
 .ab-anwueb .ab-gt-z{white-space:nowrap}
+
+/* Lehrplan-Hilfe: winziges „?“ hinter Lehrplan-Überschriften der Bausteinliste und kleines Pop-over daneben */
+.ab-lph{position:relative;display:inline-grid;place-items:center;width:13px;height:13px;margin-left:5px;vertical-align:1px;border-radius:50%;border:1px solid currentColor;font:800 8.5px/1 Nunito,system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--hell);opacity:.55;cursor:pointer;pointer-events:auto;transition:opacity .15s,color .15s}
+.ab-lph::before{content:"";position:absolute;inset:-7px}
+.ab-lph:hover,.ab-lph:focus-visible,.ab-lph.an{opacity:1;color:var(--akzent);outline:none}
+.ab-lb .ab-lph{width:12px;height:12px;font-size:8px;margin-left:4px}
+.ab-bib.ordnen .ab-lph{display:none}
+.ab-lph-pop{position:fixed;z-index:160;width:300px;background:var(--karte);border-radius:12px;padding:12px 14px 10px;box-shadow:0 10px 32px rgba(30,38,51,.18),0 0 0 1px rgba(30,38,51,.05);font-size:12.5px;line-height:1.45;color:var(--tinte);animation:ab-lph-ein .12s ease-out}
+@keyframes ab-lph-ein{from{opacity:0;transform:translateY(3px)}}
+.ab-lph-pop>b{display:block;font-size:14px;line-height:1.25}
+.ab-lph-pop>small{display:block;font-size:11px;color:var(--hell);font-weight:700;margin:1px 0 6px}
+.ab-lph-pop p{margin:0 0 5px}
+.ab-lph-pop ul{margin:0;padding-left:15px;color:var(--grau)}
+.ab-lph-pop li{margin:1px 0}
+.ab-lph-q{display:flex;flex-wrap:wrap;gap:2px 12px;margin-top:8px;padding-top:6px;border-top:1px solid var(--linie);font-size:11px;font-weight:700;color:var(--grau)}
+.ab-lph-q .quelle{font-size:11px;margin-left:2px;vertical-align:0;position:relative}
+.ab-lph-q .quelle[data-tip]::after{top:auto;bottom:calc(100% + 4px);left:0;transform:none}
+.ab-bib .ab-ber>.ab-kat-kopf .ab-lph{margin-left:6px;font-size:8.5px}
+.ab-lph-nw{white-space:nowrap}
