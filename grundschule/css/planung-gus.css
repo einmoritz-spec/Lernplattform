@@ -280,6 +280,8 @@
 .zw-op{position:relative;border:0;background:var(--flaeche);border-radius:7px;padding:3px 8px;font:600 13px Nunito,sans-serif;color:var(--tinte);cursor:pointer}
 .zw-op:hover{background:color-mix(in srgb,var(--f) 14%,var(--karte));color:var(--f)}
 .zw-op.un{color:var(--grau);font-style:italic}
+.zw-op[data-tip]::after{background:var(--karte,#fff);padding:3px 8px;white-space:normal;width:max-content;max-width:260px;left:0;transform:none;z-index:6;text-align:left;line-height:1.35;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.zw-op[data-tip]:hover{z-index:7}
 .zw-ein-z{display:grid;grid-template-columns:128px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--linie)}
 .zw-ein-z:first-of-type{border-top:0}
 .zw-ein-z>span{font-size:12.5px;font-weight:800;color:var(--grau)}

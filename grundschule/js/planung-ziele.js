@@ -324,7 +324,10 @@
     const thLp = LZ.thModell.lp[fach], qaLp = LZ.querschnitt.lp[fach];
 
     /* Operatoren je Fach */
-    const opKnopf = (v, extra = "", un = false) => `<button class="zw-op ${un ? "un" : ""}" data-op="${esc(v)}" ${extra}>${esc(v)}</button>`;
+    /* Mathe: Erläuterung aus der Thillm-Liste „Operatoren Mathematik“ beim Überfahren, nur bei wortgleichem Operator */
+    const thOp = v => fach === "mathe" && LZ.mathe.thillmOps ? LZ.mathe.thillmOps.liste.find(([n]) => n.includes(v)) : null;
+    const opKnopf = (v, extra = "", un = false) => { const t = !/data-tip=/.test(extra) && thOp(v);
+      return `<button class="zw-op ${un ? "un" : ""}" data-op="${esc(v)}" ${extra}${t ? ` data-tip="${esc(t[1] + " (" + LZ.mathe.thillmOps.quelle + ")")}"` : ""}>${esc(v)}</button>`; };
     const unb = v => LZ.pruefung.unbeobachtbar.some(u => endetMit(v.toLowerCase(), u));
     const hh = () => [...LZ.operatoren.I, ...LZ.operatoren.II, ...LZ.operatoren.III].map(([v]) => opKnopf(v)).join("");
     const ops = () => {
