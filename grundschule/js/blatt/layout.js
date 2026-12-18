@@ -509,7 +509,8 @@ function seiteSvg(L0, p, doc, o = {}) {
     else {
       const id = `c${p.nr}_${i}_${o.id || ""}`;
       /* Ausschneide-Karten (r.kante): Schnittlinie an der Umbruchkante auch oben auf der neuen Seite zeichnen */
-      const y0 = st.off > 0 && !st.r.kante ? st.y + .3 : st.y - .4, y1 = st.y + st.h + .4;
+      /* Ausschneidebögen (r.bogen): Karten liegen bündig an der Seitenkante – exakt schneiden, sonst ragt der Rand der nächsten Karte herüber */
+      const y0 = st.r.bogen ? st.y : st.off > 0 && !st.r.kante ? st.y + .3 : st.y - .4, y1 = st.y + st.h + (st.r.bogen ? 0 : .4);
       defs += `<clipPath id="${id}"><rect x="${r2(st.x - 3)}" y="${r2(y0)}" width="${r2(st.w + 6)}" height="${r2(y1 - y0)}"/></clipPath>`;
       svg += `<g clip-path="url(#${id})"><g${o.id === "e" ? ` data-b="${st.b.id}"` : ""} transform="translate(${r2(st.x)} ${r2(st.y - st.off)})">${st.r.svg}</g></g>`;
     }

@@ -152,14 +152,50 @@ AB.festeTexte = [...(AB.festeTexte || []), ...SINN_IDS.flatMap(k => [SINNE[k][0]
 const eigeneAuftraege = d => String(d.eigene || "").split("\n").map(z => z.trim()).filter(Boolean).map(z => {
   const m = z.match(/^(sehen|hören|hoeren|riechen|tasten|extra|stern|körper|koerper)\s*:\s*(.+)$/i);
   const map = { sehen: "auge", hören: "ohr", hoeren: "ohr", riechen: "nase", tasten: "hand", extra: "stern", stern: "stern", körper: "koerper", koerper: "koerper" };
-  return m ? [map[m[1].toLowerCase()], m[2]] : ["stern", z];
+  return m ? [map[m[1].toLowerCase()], m[2], 1] : ["stern", z, 1];
 });
+/* Kartenliste d.items = [[sinn, auftrag, eigen?], …] – jede Karte einzeln entfernbar (Rechtsklick, Auswahlrechteck + Entf, × an der Karte),
+   Texte direkt auf der Karte bearbeitbar. Ältere Blätter (nur Sinne bzw. Textfeld „Sinn: Auftrag“) werden einmal umgestellt. */
+const STD_SINNE = ["auge", "ohr", "nase", "hand", "stern"];
 const sinnKarten = d => {
-  const sinne = (d.sinne || ["auge", "ohr", "nase", "hand", "stern"]).filter(s => SINNE[s]);
-  const l = d.eigeneAn ? eigeneAuftraege(d) : sinne.flatMap(s => SINNE[s][2].map(t => [s, t]));
-  return l.filter(([s]) => d.eigeneAn || sinne.includes(s));
+  if (!Array.isArray(d.items)) {
+    const sinne = (d.sinne || STD_SINNE).filter(s => SINNE[s]);
+    d.items = d.eigeneAn ? eigeneAuftraege(d) : sinne.flatMap(s => SINNE[s][2].map(t => [s, t]));
+    delete d.eigeneAn; delete d.eigene;
+  }
+  d.items = d.items.filter(k => Array.isArray(k) && SINNE[k[0]]);
+  return d.items;
 };
-function sinnKarte(d, c, w, h, sinn, text, gr) {
+/* neue Karte hinter die letzte Karte desselben (oder eines früheren) Sinns, damit die Sinne beisammenbleiben */
+const kartenEinfuegen = (d, neu) => {
+  const l = sinnKarten(d);
+  for (const k of neu) { const r = SINN_IDS.indexOf(k[0]); let pos = 0; for (let i = l.length - 1; i >= 0; i--) if (SINN_IDS.indexOf(l[i][0]) <= r) { pos = i + 1; break; } l.splice(pos, 0, k); }
+};
+/* Anordnung je Seite: Spalten × Zeilen, Hoch- oder Querformat (das Format gilt für den Seitenabschnitt des Bogens) */
+const RASTER = [["2x2", 2, 2], ["2x3", 2, 3], ["3x3", 3, 3], ["2x4", 2, 4], ["3x4", 3, 4]];
+const rasterVon = d => {
+  const r = RASTER.find(x => x[0] === d.raster);
+  if (r) return d.rasterFmt === "quer" ? [r[2], r[1]] : [r[1], r[2]];
+  const je = +d.je || 8; return je === 12 ? [3, 4] : je === 4 ? [2, 2] : [2, 4];
+};
+const rasterAkt = d => d.raster ? `${d.rasterFmt === "quer" ? "q" : "h"}-${d.raster}` : `h-${{ 12: "3x4", 4: "2x2" }[+d.je] || "2x4"}`;
+const rasterHtml = d => {
+  const akt = rasterAkt(d);
+  const bild = (fmt, sp, zl) => { const W = fmt === "quer" ? 30 : 21, H = fmt === "quer" ? 21 : 30, g = 1.4, cw = (W - g * (sp + 1)) / sp, ch = (H - g * (zl + 1)) / zl;
+    let r = `<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="1.5" class="pap"/>`;
+    for (let y = 0; y < zl; y++) for (let x = 0; x < sp; x++) r += `<rect x="${r2(g + x * (cw + g))}" y="${r2(g + y * (ch + g))}" width="${r2(cw)}" height="${r2(ch)}" rx=".8" class="kar"/>`;
+    return `<svg viewBox="0 0 ${W} ${H}" style="width:${W}px;height:${H}px">${r}</svg>`; };
+  const reihe = fmt => RASTER.map(([k, a, b]) => { const sp = fmt === "quer" ? b : a, zl = fmt === "quer" ? a : b, id = `${fmt[0]}-${k}`;
+    return `<button class="${akt === id ? "an" : ""}" data-a="akRaster" data-v="${k}" data-fmt="${fmt}" data-tip="${sp * zl} Karten je Seite (${fmt === "quer" ? "Querformat" : "Hochformat"})">${bild(fmt, sp, zl)}<span>${sp * zl}</span></button>`; }).join("");
+  return `<div class="ab-akraster"><small>Hoch</small><div>${reihe("hoch")}</div><small>Quer</small><div>${reihe("quer")}</div></div>`;
+};
+const neuHtml = d => {
+  const s = SINNE[d.neuSinn] ? d.neuSinn : "auge", W_ = W();
+  return `<div class="ab-akneu"><div class="ab-akneu-sinne">${SINN_IDS.map(id => `<button class="${id === s ? "an" : ""}" data-a="akSinn" data-id="${id}" data-tip="${esc(SINNE[id][0])}"><svg viewBox="0 0 100 100">${W_.sym(id, 0, 0, 100)}</svg></button>`).join("")}</div>
+    <textarea data-k="neuText" data-enter="akDazu" rows="2" placeholder="Neuer Auftrag (${esc(SINNE[s][0])}) …">${esc(d.neuText || "")}</textarea>
+    <button class="knopf" data-a="akDazu">Karte hinzufügen</button></div>`;
+};
+function sinnKarte(d, c, w, h, sinn, text, gr, i) {
   const farbig = d.farbig !== false, [name, ton] = SINNE[sinn] || SINNE.stern, kopf = Math.min(h * .3, Math.max(9, w * .17)), pad = Math.max(2.8, w * .06), rx = 3.5;
   /* Karte mit runden Ecken; der Kopf in der Farbe des Sinns */
   let svg = farbig
@@ -170,8 +206,16 @@ function sinnKarte(d, c, w, h, sinn, text, gr) {
   svg += T(name, { fam: c.fam, size: Math.min(c.size * .95, kopf * .42 / PT), w: w - 2 * pad - g - 2, x0: pad + g + 2.5, y0: kopf / 2 - Math.min(c.size * .95, kopf * .42 / PT) * PT * .75, farbe: farbig ? TITEL : FARBE.tinte }, c).svg;
   /* Auftrag: so groß wie möglich, ohne überzulaufen */
   const verf = h - kopf - 2 * pad, t = T(text, { fam: c.fam, size: gr, w: w - 2 * pad, x0: pad, y0: 0 }, c);
-  svg += `<g transform="translate(0 ${r2(kopf + pad + Math.max(0, (verf - t.h) * .42))})">${t.svg}</g>`;
-  return svg;
+  const ty = kopf + pad + Math.max(0, (verf - t.h) * .42);
+  svg += `<g transform="translate(0 ${r2(ty)})">${t.svg}</g>`;
+  if (i == null) return svg;
+  /* Trefferfläche der Karte (einzeln markieren/entfernen), Auftrag direkt bearbeiten, × zum Entfernen */
+  const zonen = [
+    { t: "text", k: "items", plain: true, x: pad, y: Math.min(ty, kopf + pad), w: w - 2 * pad, h: Math.max(t.h, gr * PT * 1.45), size: gr, lh: 1.45,
+      lies: b => b.items?.[i]?.[1] || "", schreib: (b, v) => { if (b.items?.[i]) b.items[i][1] = v; } },
+    { t: "weg", x: w - 6.2, y: 1.2, w: 5, h: 5, klick: b => { if (b.items?.length > 1) b.items.splice(i, 1); } },
+  ];
+  return { svg: `<rect data-item="${i}" x="0" y="0" width="${r2(w)}" height="${r2(h)}" fill="#fff" fill-opacity="0"/>` + svg, zonen };
 }
 /* Rahmenfarbe zur Kopffarbe: etwas kräftiger als der helle Ton */
 const aufhellenHex = f => { const n = parseInt(f.slice(1), 16), m = v => Math.round(v * .86); return `rgb(${m(n >> 16)},${m(n >> 8 & 255)},${m(n & 255)})`; };
@@ -188,17 +232,30 @@ baustein("sinneskarten", {
   name: "Aktionskarten (Naturentdecker)", kat: "sache", versteckt: true, ohneBeispiel: true,
   such: "sinne sinneskarten naturentdecker tüten auftragskarten wald exkursion sehen hören riechen tasten gleichgewicht karten ausschneiden",
   ic: "M3 5h8v14H3zM13 5h8v14h-8zM5.5 9h3M15.5 9h3",
-  neu: () => ({ anw: "", art: "karten", sinne: ["auge", "ohr", "nase", "hand", "stern"], je: "8", farbig: true, eigeneAn: false,
-    eigene: "Sehen: Finde etwas, das glitzert.\nHören: Wie klingt der Wind in den Blättern?\nKörper: Laufe zehn Schritte rückwärts." }),
+  lasso: true,   // Ziehen auf den Karten zieht ein Auswahlrechteck (der Bogen füllt die Seite, Verschieben ergibt keinen Sinn)
+  neu: () => ({ anw: "", art: "karten", sinne: STD_SINNE.slice(), raster: "2x4", rasterFmt: "hoch", farbig: true, neuSinn: "auge" }),
   f: [
     { t: "wahl", k: "art", l: "Drucken", o: [["karten", "Aktionskarten"], ["schilder", "Schilder für die Tüten"]] },
     { t: "eigen", k: "sinne", l: "Sinne", html: d => chipWahl(d, "sinne", SINN_IDS, [["", "sinn"]]) + `<small class="ab-wsym-hw">„Körper“ ergänzt Gleichgewicht und Temperatur: Es gibt mehr als fünf Sinne.</small>` },
-    { t: "wahl", k: "je", l: "Karten je Seite", o: [["4", "4"], ["8", "8"], ["12", "12"]], wenn: d => d.art !== "schilder" },
-    { t: "an", k: "eigeneAn", l: "Eigene Aufträge", wenn: d => d.art !== "schilder" },
-    { t: "lang", k: "eigene", l: "Eine Zeile je Karte – Sinn: Auftrag", zeilen: 6, wenn: d => d.eigeneAn && d.art !== "schilder" },
+    { t: "eigen", k: "raster", l: "Karten je Seite", html: rasterHtml, wenn: d => d.art !== "schilder" },
+    { t: "eigen", k: "neuText", l: "Eigener Auftrag", html: neuHtml, wenn: d => d.art !== "schilder" },
+    { t: "eigen", k: "anzahl", l: "", wenn: d => d.art !== "schilder", html: d => { const l = sinnKarten(d), e = l.filter(k => k[2]).length;
+      return `<small class="ab-wsym-hw">${l.length} Karten${e ? ` (${e} eigene)` : ""}</small><button class="ab-aklink" data-a="akStandard">Entfernte Aufträge wiederherstellen</button>`; } },
     { t: "an", k: "farbig", l: "Farbig", standard: true },
   ],
-  aktion: { wsym(d, ds) { wsymAktion(d, ds); if (ds.id === "fuss") return; d.sinne = SINN_IDS.filter(s => (d.sinne || []).includes(s)); } },
+  aktion: {
+    wsym(d, ds) {
+      const vorher = new Set(d.sinne || []); wsymAktion(d, ds); d.sinne = SINN_IDS.filter(s => (d.sinne || []).includes(s));
+      if (!SINNE[ds.id] || d.art === "schilder") return;
+      const l = sinnKarten(d);
+      if (vorher.has(ds.id)) d.items = l.filter(k => k[0] !== ds.id || k[2]);   // Sinn abgewählt: seine Standardkarten raus, eigene bleiben
+      else kartenEinfuegen(d, SINNE[ds.id][2].filter(t => !l.some(k => k[0] === ds.id && k[1] === t)).map(t => [ds.id, t]));
+    },
+    akRaster(d, ds) { d.raster = ds.v; d.rasterFmt = ds.fmt; delete d.je; },
+    akSinn(d, ds) { d.neuSinn = ds.id; },
+    akDazu(d) { const t = String(d.neuText || "").trim(); if (!t) return; kartenEinfuegen(d, [[SINNE[d.neuSinn] ? d.neuSinn : "auge", t, 1]]); d.neuText = ""; },
+    akStandard(d) { const l = sinnKarten(d); kartenEinfuegen(d, (d.sinne || []).filter(s => SINNE[s]).flatMap(s => SINNE[s][2].filter(t => !l.some(k => k[0] === s && k[1] === t)).map(t => [s, t]))); },
+  },
   render(d, c) {
     if (d.art === "schilder") {
       /* sechs Schilder je Blatt (2 × 3): alle Sinne auf einem Bogen */
@@ -206,7 +263,7 @@ baustein("sinneskarten", {
       return kartenBogen(c, d, 2, 3, l.length, (i, bw, bh) => sinnSchild(d, c, bw, bh, l[i]));
     }
     const karten = sinnKarten(d); if (!karten.length) return { h: 12, svg: satz("Keine Aufträge ausgewählt.", { fam: c.fam, size: c.size * .85, w: c.w, x0: 0, y0: 2, farbe: FARBE.grau }).svg };
-    const je = +d.je || 8, sp = je === 12 ? 3 : 2, zj = Math.ceil(je / sp);
+    const [sp, zj] = rasterVon(d);
     /* Kastengröße wie im Bogen, damit die gemeinsame Schriftgröße passt */
     const B = bogen(c, d), kw = B.ok ? B.W / sp - 2 * B.m : c.w / sp - 6, kh = B.ok ? B.H / zj - 2 * B.m : B.Hc / zj - 6;
     /* Schriftgröße: eine gemeinsame, die für fast alle Aufträge passt; nur die wenigen langen werden kleiner (statt alle klein) */
@@ -214,7 +271,8 @@ baustein("sinneskarten", {
     const passt = t => { let g = Math.min(c.size * 1.4, 21); for (; g > 7; g -= .5) if (T(t, { fam: c.fam, size: g, w: kw - 2 * pad, x0: 0, y0: 0 }, c).h <= verf * .92) break; return g; };
     const fit = karten.map(([, t]) => passt(t)), sortiert = [...fit].sort((a, b) => a - b);
     const gemeinsam = sortiert[Math.min(sortiert.length - 1, Math.floor(sortiert.length * .15))];
-    return kartenBogen(c, d, sp, zj, karten.length, (i, bw, bh) => sinnKarte(d, c, bw, bh, karten[i][0], karten[i][1], Math.min(gemeinsam, fit[i])));
+    const r = kartenBogen(c, d, sp, zj, karten.length, (i, bw, bh) => sinnKarte(d, c, bw, bh, karten[i][0], karten[i][1], Math.min(gemeinsam, fit[i]), i));
+    return { ...r, svg: r.svg + `<desc data-teile-nein="1"></desc>` };
   },
 });
 
