@@ -1793,6 +1793,7 @@ function zeigeVorlesen() {
 }
 
 /* ---------- Router ---------- */
+window.LP_ZURUECK && (LP_ZURUECK.eltern = () => eltern());
 function eltern() {
   const p = location.hash.replace(/^#\/?/, "").split("/");
   if (p[0] === "thema") { const t = Z.index.find(x => x.fach === p[1] && x.id === p[2]); return `#/${p[1]}/${t?.bereich || ""}`; }

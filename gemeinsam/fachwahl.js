@@ -75,6 +75,13 @@
     menue.hidden = true;
     menue.innerHTML = FAECHER.map((x) => `<a href="../${x.id}/"${x.id === fach ? ' class="aktiv" aria-current="page"' : ''}>${x.logo}<span>${x.name}</span></a>`).join('');
     document.body.append(menue);
+    // Fachwechsel ersetzt die Seite: Zurück im neuen Fach führt zu dessen Startseite und schließt dann die App
+    menue.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href]');
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey || a.classList.contains('aktiv')) return;
+      e.preventDefault();
+      if (window.LP_ZURUECK) LP_ZURUECK.wechseln(a.href); else location.replace(a.href);
+    });
 
     const zu = () => { menue.hidden = true; knopf.classList.remove('offen'); };
     knopf.addEventListener('click', (e) => {

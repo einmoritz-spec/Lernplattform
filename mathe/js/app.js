@@ -708,6 +708,16 @@ function zuruecksetzen() {
 }
 
 // ---------- Router ----------
+// Übergeordnete Seite für Zurück/Esc (gemeinsam/zurueck.js): Übung → Thema → Bereich → Startseite
+if (window.LP_ZURUECK) LP_ZURUECK.eltern = () => {
+  const r = leseRoute(), t = (id) => thema(id);
+  if (r.seite === 'thema') return `#/b/${r.bereich}/${r.jahrgang}`;
+  if (r.seite === 'ueben') { const th = alleThemen().find((x) => x.module.some((m) => m.id === r.id)); return th ? `#/t/${th.id}` : '#/'; }
+  if (r.seite === 'spick') return t(r.id) ? `#/t/${r.id}` : '#/';
+  if (r.seite === 'rueckblick') return '#/verlauf';
+  if (r.seite === 'arbeit' && r.teile.length) return '#/arbeit';
+  return '#/';
+};
 function leseRoute() {
   const teile = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
   if (teile[0] === 'b' && bereich(teile[1])) return { seite: 'bereich', bereich: teile[1], jahrgang: teile[2] || jahrgangVon(speicher.klasse) };
@@ -896,8 +906,8 @@ async function init() {
       if (!$('#suche').hidden) { $('#suche').hidden = true; return; }
       if (!$('#klasseWahl').hidden) { $('#klasseWahl').hidden = true; return; }
       if (!$('#werkzeugMenue').hidden) { $('#werkzeugMenue').hidden = true; $('#knopfMenue').classList.remove('offen'); return; }
-      if (tippt) { e.target.blur(); return; }
-      if (location.hash && location.hash !== '#/') history.back();
+      if (tippt && !window.LP_ZURUECK?.aktiv) { e.target.blur(); return; }
+      if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(); else if (location.hash && location.hash !== '#/') history.back();
       return;
     }
     if (tippt) return;
