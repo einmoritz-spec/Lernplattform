@@ -2001,7 +2001,9 @@ body.ab-dunkel .ab-rahmen .ab-zl .ab-zl-feld .ab-zl-in{background:var(--flaeche)
 .ab-zl-einh em{font:700 11.5px/1 Nunito;color:var(--hell);font-style:normal;padding-right:4px}
 
 /* Bausteinliste: Lernbereiche als Trenner, aufgeklappter Bereich als getönte Fläche, Gruppen mit Zwischentiteln (16. Dez. 2026) */
-.ab-bib-liste .ab-lb{font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--hell);margin:16px 0 2px 2px;line-height:1.3}
+.ab-bib-liste .ab-lb{display:flex;align-items:center;gap:10px;margin:18px 0 3px 2px}
+.ab-bib-liste .ab-lb>em{font:700 11.5px/1.3 Nunito,system-ui,sans-serif;font-style:normal;color:var(--hell);min-width:0}
+.ab-bib-liste .ab-lb::after{content:"";flex:1 1 0;min-width:0;height:1px;background:var(--linie)}
 .ab-bib-liste .ab-fach-inhalt>.ab-lb:first-child{margin-top:4px}
 .ab-bib-liste .ab-lb[hidden]{display:none}
 .ab-bib:not(.ordnen) .ab-bib-liste .ab-ber.offen{background:var(--flaeche);border-radius:10px;padding:0 6px 8px;margin:4px -6px 6px 4px}
@@ -2346,7 +2348,7 @@ button.pv-kz.eigen:hover{background:var(--flaeche);color:var(--akzent)}
 .ab-lph{position:relative;display:inline-grid;place-items:center;width:13px;height:13px;margin-left:5px;vertical-align:1px;border-radius:50%;border:1px solid currentColor;font:800 8.5px/1 Nunito,system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--hell);opacity:.55;cursor:pointer;pointer-events:auto;transition:opacity .15s,color .15s}
 .ab-lph::before{content:"";position:absolute;inset:-7px}
 .ab-lph:hover,.ab-lph:focus-visible,.ab-lph.an{opacity:1;color:var(--akzent);outline:none}
-.ab-lb .ab-lph{width:12px;height:12px;font-size:8px;margin-left:4px}
+.ab-lb .ab-lph{width:12px;height:12px;font-size:8px;margin-left:5px;vertical-align:0}
 .ab-bib.ordnen .ab-lph{display:none}
 .ab-lph-pop{position:fixed;z-index:160;width:300px;background:var(--karte);border-radius:12px;padding:12px 14px 10px;box-shadow:0 10px 32px rgba(30,38,51,.18),0 0 0 1px rgba(30,38,51,.05);font-size:12.5px;line-height:1.45;color:var(--tinte);animation:ab-lph-ein .12s ease-out}
 @keyframes ab-lph-ein{from{opacity:0;transform:translateY(3px)}}
