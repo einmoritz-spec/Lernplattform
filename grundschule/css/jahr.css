@@ -179,7 +179,8 @@ html.gs-dunkel .jp-frei{color:#f4c46b}
   .jp-hover{display:none}
 }
 @media print{
-  @page{size:A4 landscape;margin:10mm}
+  @page{size:A4 landscape;margin:0}  /* Rand 0: keine Kopf-/Fußzeile des Browsers; der Abstand kommt als Innenabstand */
+  body.jp-drucken{padding:10mm;box-sizing:border-box;-webkit-box-decoration-break:clone;box-decoration-break:clone}
   body.jp-drucken #kopf,body.jp-drucken .jp-kopf,body.jp-drucken .jp-ablage,body.jp-drucken .jp-ab-auf,body.jp-drucken .jp-hover,body.jp-drucken .zt-ebene,body.jp-drucken .jp-griff,body.jp-drucken .jp-pk{display:none!important}
   body.jp-drucken .jp-rumpf{display:block}
   body.jp-drucken .jp-drucktitel{display:block;margin:0 0 4px;font-size:14pt}

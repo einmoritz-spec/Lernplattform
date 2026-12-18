@@ -118,8 +118,8 @@ html.gs-dunkel .pl-summe.ab{background:#4a4128;color:#f4d98a}
 /* Druck: nur der Verlaufsplan, A4 quer */
 .pl-druck{display:none}
 @media print{
-  @page{size:A4 landscape;margin:12mm}
-  body.pl-drucken>*:not(.pl-druck){display:none!important}
+  @page{size:A4 landscape;margin:0}
+  body.pl-drucken>*:not(.pl-druck):not(.pl-rand){display:none!important}
   body.pl-drucken{background:#fff!important;color:#1e2633!important}
   body.pl-drucken .pl-druck{display:block;font:10.5pt/1.4 Nunito,sans-serif;color:#1e2633}
   .pl-druck h1{font-size:18pt;margin:0 0 2pt}

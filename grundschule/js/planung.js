@@ -533,8 +533,13 @@
     const name = titel || (d.querySelector("h1")?.textContent || "Planung").trim();
     f.srcdoc = `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><base href="${esc(basis)}"><title>${esc(name)}</title>
       <link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung.css"><link rel="stylesheet" href="css/planung-gus.css">
-      <style>${hoch ? "@page{size:A4 portrait;margin:16mm 17mm 15mm}" : "@page{size:A4 landscape;margin:12mm}"}html,body{background:#fff!important;margin:0}</style>
-      </head><body class="pl-drucken"><div class="pl-druck${hoch ? " hoch" : ""}">${d.innerHTML}</div></body></html>`;
+      <style>/* Seitenrand 0: dann druckt der Browser keine Kopf-/Fußzeile (Titel, Adresse, Seitenzahl, Datum). Den Rand halten oben/unten wiederholte Abstandszeilen, seitlich ein Innenabstand. */
+      @page{size:A4 ${hoch ? "portrait" : "landscape"};margin:0}html,body{background:#fff!important;margin:0}
+      table.pl-rand{width:100%;border-collapse:collapse;border-spacing:0}
+      table.pl-rand>thead>tr>td,table.pl-rand>tfoot>tr>td,table.pl-rand>tbody>tr>td{border:0;padding:0;background:none}
+      table.pl-rand>tbody>tr>td{padding:0 ${hoch ? 17 : 12}mm;vertical-align:top}
+      table.pl-rand>thead>tr>td>div{height:${hoch ? 16 : 12}mm}table.pl-rand>tfoot>tr>td>div{height:${hoch ? 15 : 12}mm}</style>
+      </head><body class="pl-drucken"><table class="pl-rand"><thead><tr><td><div></div></td></tr></thead><tbody><tr><td><div class="pl-druck${hoch ? " hoch" : ""}">${d.innerHTML}</div></td></tr></tbody><tfoot><tr><td><div></div></td></tr></tfoot></table></body></html>`;
     f.onload = async () => {
       const w = f.contentWindow, doc = f.contentDocument;
       try { await doc.fonts.ready; } catch { }
