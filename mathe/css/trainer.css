@@ -265,22 +265,26 @@
 .fertig-icon { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--gruen); color: #fff; }
 .fertig-icon .ic { width: 22px; height: 22px; }
 .fertig .knopf .ic { width: 17px; height: 17px; }
+/* Tablet: Stufenwahl in die zweite Reihe, damit die Knöpfe oben ihre Beschriftung behalten; nur am Handy reine Symbole */
 @media (max-width: 1100px) {
+  .ueben .ueben-leiste { grid-template-columns: minmax(0, 1fr) auto; }
+  .ul-mitte { grid-column: 1 / -1; grid-row: 2; }
+  .ul-trenner { display: none; }
+}
+@media (max-width: 760px) {
   .ul-knopf:not(.haupt) span { display: none; }
   .ul-knopf:not(.haupt) { width: 36px; padding: 0; justify-content: center; }
+  .ul-knopf.haupt span { display: none; }
+  .ul-knopf.haupt { width: 36px; padding: 0; justify-content: center; }
 }
 @media (max-width: 860px) {
   .ueben .ueben-leiste { grid-template-columns: minmax(0, 1fr) auto; padding: 8px 12px; gap: 8px; }
   .ul-mitte { grid-column: 1 / -1; grid-row: 2; justify-content: stretch; }
   .ul-mitte .segment { width: 100%; }
   .ul-mitte .segment a { flex: 1; text-align: center; }
-  .ul-knopf.haupt span { display: none; }
-  .ul-knopf.haupt { width: 36px; padding: 0; justify-content: center; }
-  .ul-trenner { display: none; }
   .ueben .ul-titel h1 { font-size: 16px; }
   .fertig { grid-template-columns: auto 1fr; }
   .fertig-knoepfe { grid-column: 1 / -1; justify-content: flex-end; }
-  .sk span { display: none; }
   .ueben .aufgabe { top: var(--kh, 92px); }
 }
 .option { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
@@ -314,3 +318,4 @@
 /* Auswahl mit Zahlenstrahl-Bildern: zwei Spalten, damit die Bilder groß genug sind */
 .auswahl:has(.zs-bild) { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
 .option .zs-bild { max-width: 100% !important; }
+@media (max-width: 520px) { .sk span { display: none; } }
