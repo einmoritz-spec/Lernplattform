@@ -987,8 +987,8 @@ def feuerdreieck():
     o += form(fl, "#f08a3c", "#e2513b", dx=-4, dy=-4, innen=P("M300 206 C318 228 326 244 322 262 C318 276 308 282 300 282 C288 282 278 272 280 256 C282 240 292 228 300 206 Z", "#f6c445", None))
     o += T_("richtiges Mengenverhältnis", 300, 318, 16, "#9a3412", weight=800)
     # Seitenbeschriftungen (parallel zu den Seiten)
-    o += G(T_("Sauerstoff", 0, 0, 22, INK), 172, 176, 1, -55)
-    o += G(T_("Zündtemperatur", 0, 0, 22, INK), 430, 176, 1, 55)
+    o += G(T_("Sauerstoff", 0, 0, 22, INK), 162, 166, 1, -55)
+    o += G(T_("Zündtemperatur", 0, 0, 22, INK), 438, 166, 1, 55)
     o += T_("brennbares Material", 300, 378, 22, INK)
     # kleine Symbole
     o += G(form(d_rr(-16, -6, 32, 12, 4), "#b4652f", sw=2) + form(d_rr(-12, -16, 24, 10, 4), "#c8874a", sw=2), 300, 352) if False else ""
