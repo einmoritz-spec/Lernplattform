@@ -114,6 +114,37 @@
   }
 
   /* ---------- Editor ---------- */
+  /* Rückgängig/Wiederholen (Strg+Z, Strg+Y bzw. Strg+Umschalt+Z) für die ganze Planung: Schnappschüsse des Plans, Tippen innerhalb von 0,7 s zählt als ein Schritt */
+  const VERLAUF = new WeakMap(); let AKTIV = null;
+  const histVon = p => { let h = VERLAUF.get(p); if (!h) VERLAUF.set(p, h = { u: [], r: [], cur: JSON.stringify(p), t: 0 }); return h; };
+  const histErfassen = p => { const h = histVon(p), neu = JSON.stringify(p); if (neu === h.cur) return; if (!h.t) { h.u.push(h.cur); if (h.u.length > 200) h.u.shift(); h.r.length = 0; } clearTimeout(h.t); h.t = setTimeout(() => { h.t = 0; }, 700); h.cur = neu; };
+  function histSchritt(richtung) {
+    if (!AKTIV || !AKTIV.el.isConnected) return false;
+    const { el, p, neuZeichnen } = AKTIV, h = histVon(p), von = richtung < 0 ? h.u : h.r, nach = richtung < 0 ? h.r : h.u;
+    clearTimeout(h.t); h.t = 0; histErfassen(p);   // noch nicht erfasste Änderungen zuerst festhalten
+    const roh = x => x.replace(/"geaendert":\d+,?/g, "");
+    while (von.length && roh(von[von.length - 1]) === roh(h.cur)) von.pop();   // Schritte ohne sichtbare Änderung überspringen
+    if (!von.length) return true;
+    nach.push(h.cur); const stand = von.pop();
+    Object.keys(p).forEach(k => delete p[k]); Object.assign(p, JSON.parse(stand)); p.geaendert = Date.now(); h.cur = JSON.stringify(p); speichern();
+    /* Fokus merken: Feld in einer Verlaufszeile oder Feld mit Kennung */
+    const a = document.activeElement, tr = a?.closest?.("tr[data-i]"), merk = a && el.contains(a) ? { id: a.id || "", f: a.dataset?.f || "", i: tr ? tr.dataset.i : "" } : null;
+    const y = scrollY;
+    Promise.resolve(neuZeichnen()).then(() => {
+      scrollTo(0, y);
+      if (!merk) return;
+      const g = merk.id ? el.querySelector("#" + merk.id) : merk.f && merk.i !== "" ? el.querySelector(`tr[data-i="${merk.i}"] [data-f="${merk.f}"]`) : null;
+      if (g) { g.focus(); if (g.isContentEditable) { const r = document.createRange(); r.selectNodeContents(g); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); } }
+    });
+    return true;
+  }
+  document.addEventListener("keydown", e => {
+    if (!(e.ctrlKey || e.metaKey) || e.altKey || !AKTIV || !AKTIV.el.isConnected) return;
+    const k = e.key.toLowerCase(); if (k !== "z" && k !== "y") return;
+    if (!AKTIV.el.contains(e.target) && e.target !== document.body) return;   // Eingaben in Auswahlfenstern bleiben unberührt
+    if (histSchritt(k === "y" || e.shiftKey ? 1 : -1)) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
+
   async function editor(el, p) {
     const t = themaVon(p);
     let td = null; if (t) { try { td = await C.thema(t.fach, t.id); } catch { } }
@@ -189,7 +220,9 @@
       </div></div>`}</div></div>
     </div>`;
 
-    const aendern = (neuZeichnen) => { p.geaendert = Date.now(); if (ei) ei.geaendert = p.geaendert; speichern(); if (neuZeichnen) editor(el, p); };
+    { const h = histVon(p); if (!h.t) h.cur = JSON.stringify(p); }
+    AKTIV = { el, p, neuZeichnen: () => editor(el, p) };
+    const aendern = (neuZeichnen) => { histErfassen(p); p.geaendert = Date.now(); if (ei) ei.geaendert = p.geaendert; speichern(); if (neuZeichnen) editor(el, p); };
     $("#plAnsicht", el).onclick = e => { const b = e.target.closest("[data-a]"); if (!b || b.dataset.a === ansicht) return; ansicht = b.dataset.a; editor(el, p); };
     const aktion = aktionen(el, p, t, bz, () => editor(el, p));
     $("#plExport", el).onclick = e => exportMenue(e.currentTarget, p, aktion);
