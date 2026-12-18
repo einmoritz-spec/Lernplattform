@@ -1,51 +1,62 @@
-/* Startseite: Fächerliste links, „Mein Überblick“ mit Widgets (js/start.js) */
+/* Startseite (js/start.js): ohne Widgets Datum, Suche und Fächer-Symbole mittig; mit Widgets das Raster und die Fächer als schwebende Leiste unten */
 body.startseite .reiter{visibility:hidden}
-.st{display:grid;grid-template-columns:236px minmax(0,1fr);gap:36px;max-width:1680px;margin:0 auto;padding:22px 40px 80px 24px}
+.st{max-width:1680px;margin:0 auto;padding:14px 40px 130px}
 .st svg{width:18px;height:18px;flex:none}
-
-/* Links: Suche und Fächer */
-.st-links{position:sticky;top:calc(var(--kopf) + 14px);align-self:start;display:flex;flex-direction:column;gap:12px}
-.st-such{display:flex;align-items:center;gap:9px;height:42px;padding:0 12px;border-radius:12px;background:var(--flaeche);color:var(--grau);font-size:14.5px;font-weight:600;text-align:left}
-.st-such:hover{background:var(--linie)}
+.st-such{display:flex;align-items:center;gap:11px;height:48px;padding:0 14px 0 18px;border-radius:15px;background:var(--karte);box-shadow:0 0 0 1px rgba(30,38,51,.07);color:var(--hell);font-size:15.5px;font-weight:600;text-align:left}
+.st-such svg{width:20px;height:20px;color:var(--grau)}
 .st-such kbd{margin-left:auto}
-.st-faecher{display:flex;flex-direction:column;gap:2px}
-.st-fach{display:flex;align-items:center;gap:12px;padding:6px 10px 6px 6px;border-radius:12px;text-decoration:none;color:var(--tinte);font-weight:800;font-size:15.5px;transition:background .15s,box-shadow .15s}
-.st-fach img{width:42px;height:42px;border-radius:10px;object-fit:cover;flex:none}
-.st-fach b{font-weight:800;min-width:0;line-height:1.2}
-.st-fach small{margin-left:auto;color:var(--hell);font-size:12px;font-weight:700}
-.st-fach:hover{background:var(--karte);box-shadow:var(--schatten)}
-.st-fach:hover b{color:var(--f)}
-.st-trenn{height:1px;background:var(--linie);margin:6px 8px}
+.st-such:hover{box-shadow:0 0 0 1px rgba(30,38,51,.16)}
 
-/* Rechts */
-.st-haupt{min-width:0;display:flex;flex-direction:column;gap:20px}
-.st-kopf{display:flex;align-items:flex-end;gap:16px;min-height:64px}
-.st-kopf h1{margin:0;font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-.01em}
-.st-kopf p{margin:4px 0 0;color:var(--grau);font-weight:700;font-size:14.5px}
-.st-anpassen{margin-left:auto;display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 13px;border-radius:10px;color:var(--grau);font-weight:800;font-size:13.5px}
+/* Ohne Widgets */
+.st.st-ohne{min-height:calc(100vh - var(--kopf));min-height:calc(100dvh - var(--kopf));display:flex;align-items:center;justify-content:center;padding:20px 24px 90px}
+.st-mitte{display:flex;flex-direction:column;align-items:center;width:100%}
+.st-kw{font-size:15px;font-weight:700;color:var(--hell)}
+.st.st-ohne h1{margin:4px 0 26px;font-size:46px;line-height:1.1;font-weight:800;letter-spacing:-.025em;text-align:center}
+.st.st-ohne .st-such{width:min(720px,100%);height:64px;border-radius:20px;padding:0 20px 0 22px;gap:14px;font-size:18px;box-shadow:0 0 0 1px rgba(30,38,51,.05),0 12px 40px rgba(30,38,51,.07)}
+.st.st-ohne .st-such svg{width:22px;height:22px}
+.st.st-ohne .st-such:hover{box-shadow:0 0 0 1px rgba(30,38,51,.12),0 12px 40px rgba(30,38,51,.09)}
+.st-apps{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 26px;margin-top:46px}
+.st-app{display:flex;flex-direction:column;align-items:center;gap:11px;width:124px;text-decoration:none;color:var(--tinte)}
+.st-app img{width:116px;height:116px;border-radius:28px;display:block;box-shadow:0 0 0 1px rgba(30,38,51,.06),0 8px 22px rgba(30,38,51,.08);transition:transform .16s,box-shadow .16s}
+.st-app:hover img{transform:translateY(-5px);box-shadow:0 0 0 1px rgba(30,38,51,.06),0 16px 30px rgba(30,38,51,.13)}
+.st-app b{font-size:14px;font-weight:800;text-align:center;line-height:1.2}
+.st-apps .st-trenn{width:1px;background:var(--linie);margin:8px 0 38px}
+.st-akt{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:44px}
+.st-akt>*{display:flex;align-items:center;gap:9px;height:44px;padding:0 16px 0 13px;border-radius:13px;font-weight:800;font-size:14.5px;color:var(--tinte);text-decoration:none}
+.st-akt>*:hover{background:var(--flaeche)}
+.st-akt svg{width:19px;height:19px;color:var(--akzent)}
+.st-akt svg:last-child:not(:first-child){display:none}
+.st-akt .st-wplus,.st-akt .st-wplus svg{color:var(--grau)}
+
+/* Mit Widgets */
+.st-kopf{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.st-kopf h1{margin:0;font-size:28px;line-height:1.15;font-weight:800;letter-spacing:-.02em}
+.st-kopf p{margin:2px 0 0;color:var(--hell);font-weight:700;font-size:14px}
+.st-kopf .st-such{margin-left:auto;width:min(460px,38vw)}
+.st-anpassen{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 13px;border-radius:10px;color:var(--grau);font-weight:800;font-size:13.5px;flex:none}
 .st-anpassen:hover{background:var(--flaeche);color:var(--tinte)}
 .st-anpassen.an{background:var(--akzent);color:#fff}
 .st-anpassen svg{width:17px;height:17px}
-
-/* Leerer Zustand: nur ein dezenter Einstieg */
-.st-leer{grid-column:1/-1;border:1.5px dashed var(--linie);border-radius:18px;padding:26px 28px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.st-leer-t{display:flex;align-items:center;gap:8px;color:var(--grau);font-size:15px}
-.st-leer-t svg{width:18px;height:18px}
-.st-leer-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:760px}
-.st-leer-chips button{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 13px 0 10px;border-radius:999px;background:var(--karte);box-shadow:var(--schatten);font-weight:700;font-size:13.5px;color:var(--tinte)}
-.st-leer-chips button svg{width:15px;height:15px;color:var(--grau)}
-.st-leer-chips button:hover{color:var(--akzent)}
-.st-leer-chips button:hover svg{color:var(--akzent)}
+.st-leer{grid-column:1/-1;border:1.5px dashed var(--linie);border-radius:22px;padding:30px;display:flex;justify-content:center}
+.st-leer-t{color:var(--grau);font-size:15px;font-weight:700}
+.st-dock{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:26px;background:color-mix(in srgb,var(--karte) 80%,transparent);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:0 0 0 1px rgba(30,38,51,.07),0 18px 50px rgba(30,38,51,.16)}
+.st-dock a{position:relative;display:block;transition:transform .16s;-webkit-touch-callout:none}
+.st-dock img{width:58px;height:58px;border-radius:16px;display:block;box-shadow:0 0 0 1px rgba(30,38,51,.06);-webkit-user-drag:none}
+.st-dock i{width:1px;align-self:stretch;background:var(--linie);margin:6px 2px}
+.st-dock a::after{content:attr(data-name);position:absolute;left:50%;bottom:calc(100% + 9px);transform:translateX(-50%);font-size:12px;font-weight:700;line-height:1.5;background:rgba(30,30,32,.84);color:#fff;padding:2px 9px;border-radius:7px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .12s}
+.st-dock a.zeig::after{opacity:1}
+@media (hover:hover){.st-dock a:hover{transform:translateY(-6px) scale(1.08)}.st-dock a:hover::after{opacity:1}}
+body.st-bearb .st-dock{display:none}
 
 /* Raster: 12 Spalten, S = 4, M = 8, L = 12 */
 .st-raster{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;align-items:start}
-.stw{grid-column:span 4;background:var(--karte);border-radius:16px;box-shadow:var(--schatten);padding:16px 18px 18px;min-width:0;position:relative}
+.stw{grid-column:span 4;background:var(--karte);border-radius:22px;box-shadow:0 0 0 1px rgba(30,38,51,.04),0 6px 20px rgba(30,38,51,.045);padding:18px 20px 20px;min-width:0;position:relative}
 .stw.gM{grid-column:span 8}.stw.gL{grid-column:span 12}
 @media (max-width:1180px){.stw{grid-column:span 6}.stw.gM,.stw.gL{grid-column:span 12}}
 .stw-lade{height:90px;border-radius:10px;background:linear-gradient(90deg,var(--flaeche),color-mix(in srgb,var(--flaeche) 40%,var(--karte)),var(--flaeche));background-size:200% 100%;animation:stw-lade 1.2s linear infinite}
 @keyframes stw-lade{to{background-position:-200% 0}}
 .stw-k{display:flex;align-items:center;gap:8px;margin-bottom:12px;min-height:26px}
-.stw-k h3{margin:0;font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--hell);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stw-k h3{margin:0;font-size:13.5px;font-weight:700;color:var(--grau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stw-r{margin-left:auto;display:flex;align-items:center;gap:2px;color:var(--hell)}
 .stw-p{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;color:var(--grau)}
 .stw-p:hover{background:var(--flaeche);color:var(--tinte)}
@@ -145,19 +156,34 @@ a.stw-tp-z:hover,button.stw-tp-z:hover{background:color-mix(in srgb,var(--f) 16%
 .stw-tp-z i.ok svg{width:14px;height:14px;stroke-width:3}
 .stw-tp-w{margin-top:8px;width:100%;justify-content:center}
 
-/* Als Nächstes */
-.stw-nx{display:flex;flex-direction:column;gap:5px}
-.stw-nx-z{font-size:12.5px;font-weight:800;color:var(--grau);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-.stw-nx-z em{font-style:normal;font-size:10.5px;font-weight:800;border-radius:999px;padding:1px 8px;color:#fff;background:var(--akzent)}
-.stw-nx-z em.laeuft{background:var(--sachunterricht)}
-.stw-nx-z span{color:var(--akzent)}
-.stw-nx-t{font-size:21px;line-height:1.2;font-weight:800;color:var(--tinte);text-decoration:none}
-.stw-nx-t:hover{color:var(--f)}
-.stw-nx-m{font-size:13px;color:var(--grau);font-weight:600;display:flex;gap:8px;align-items:center}
-.stw-nx-m i{width:8px;height:8px;border-radius:2px;background:var(--f);flex:none}
-.stw-nx-ph{display:flex;gap:3px;height:6px;margin:8px 0 8px}
-.stw-nx-ph i{border-radius:3px;background:color-mix(in srgb,var(--f) 35%,var(--karte))}
+/* Als Nächstes: Karte in der Fachfarbe */
+.stw-nx{display:flex;flex-direction:column;gap:4px}
+.stw-nx-t{font-size:25px;line-height:1.15;font-weight:800;letter-spacing:-.01em;color:#fff;text-decoration:none}
+.stw-nx-m{font-size:13.5px;font-weight:700;color:rgba(255,255,255,.78)}
+.stw-nx-ph{display:flex;gap:3px;height:5px;margin:12px 0 0}
+.stw-nx-ph i{border-radius:3px;background:rgba(255,255,255,.34)}
+.stw-nx-z{display:flex;align-items:baseline;gap:10px;margin-top:14px;color:#fff}
+.stw-nx-z b{font-size:42px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.stw-nx-z em{font-style:normal;font-size:13.5px;font-weight:800;background:rgba(255,255,255,.2);border-radius:8px;padding:2px 9px}
+.stw.farbig{background:var(--f);box-shadow:0 8px 24px color-mix(in srgb,var(--f) 28%,transparent)}
+.stw.farbig .stw-k h3{color:rgba(255,255,255,.78)}
+.stw.farbig .stw-kn{margin-top:16px}
+.stw.farbig .stw-kn .stw-b{height:40px;border-radius:12px;background:rgba(255,255,255,.18);color:#fff}
+.stw.farbig .stw-kn .stw-b:hover{background:rgba(255,255,255,.28)}
+.stw.farbig .stw-kn .stw-b.h{background:#fff;color:var(--f)}
+.stw.farbig .stw-kn .stw-b.h:hover{background:rgba(255,255,255,.9)}
 .stw-nx-leer{display:flex;flex-direction:column;align-items:flex-start;gap:10px;color:var(--hell);font-size:13.5px;font-weight:600}
+
+/* Kalender am Handy: Wochentage zum Antippen, darunter die Stunden des Tages */
+.stw-tage{display:grid;grid-template-columns:repeat(5,1fr);margin:0 -4px 8px}
+.stw-tage button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:2px 0}
+.stw-tage small{font-size:11.5px;font-weight:700;color:var(--hell)}
+.stw-tage b{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:16px;font-weight:800;color:var(--tinte)}
+.stw-tage i{width:5px;height:5px;border-radius:50%;background:var(--linie)}
+.stw-tage i.leer{background:none}
+.stw-tage .heute small,.stw-tage .heute b{color:var(--akzent)}
+.stw-tage .an b{background:var(--akzent);color:#fff}
+.stw-kal.tage .stw-ag-h:empty{display:none}
 
 /* Listen (Weiterarbeiten, Merkliste, Arbeitsblätter) */
 .stw-li{display:flex;flex-direction:column;gap:2px}
@@ -232,8 +258,7 @@ body.st-bearb .stw-in{pointer-events:none;user-select:none}
 .stw-x svg{width:15px;height:15px}
 .st-schub{position:fixed;top:calc(var(--kopf) + 12px);right:16px;bottom:16px;width:300px;background:var(--karte);border-radius:18px;box-shadow:0 18px 60px rgba(30,38,51,.18);z-index:60;padding:16px 12px;overflow-y:auto;display:flex;flex-direction:column;gap:2px;animation:st-schub .22s ease}
 @keyframes st-schub{from{transform:translateX(24px);opacity:0}}
-body.st-bearb .st{grid-template-columns:minmax(0,1fr);padding-right:340px}
-body.st-bearb .st-links{display:none}
+body.st-bearb .st{padding-right:340px}
 .st-schub-k{display:flex;align-items:center;justify-content:space-between;padding:0 4px 8px 8px}
 .st-schub-k b{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--hell)}
 .st-wi{display:flex;align-items:center;gap:11px;padding:8px;border-radius:11px;cursor:pointer}
@@ -252,27 +277,51 @@ body.st-bearb .st-links{display:none}
 
 /* Tablet und Handy */
 @media (max-width:900px){
-  .st{grid-template-columns:1fr;gap:18px;padding:16px 16px 60px}
-  .st-links{position:static}
-  .st-faecher{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-  .st-fach{background:var(--karte);box-shadow:var(--schatten);font-size:14.5px}
-  .st-fach img{width:36px;height:36px}
-  .st-trenn{display:none}
-  .st-kopf{min-height:0}
-  .st-kopf h1{font-size:24px}
+  .st{padding:10px 16px 120px}
+  .st.st-ohne h1{font-size:38px}
+  .st-apps{gap:20px 14px;margin-top:36px}
+  .st-app{width:104px}
+  .st-app img{width:92px;height:92px;border-radius:23px}
+  .st-apps .st-trenn{display:none}
   .stw,.stw.gM,.stw.gL{grid-column:1/-1}
   body.st-bearb .st{padding-right:16px}
   .st-schub{top:auto;left:0;right:0;bottom:0;width:auto;max-height:62vh;border-radius:18px 18px 0 0}
 }
 @media (max-width:560px){
+  .st.st-ohne{padding:16px 18px 40px}
+  .st-kw{font-size:13.5px}
+  .st.st-ohne h1{font-size:29px;margin-bottom:20px}
+  .st.st-ohne .st-such{height:50px;border-radius:16px;padding:0 16px;gap:11px;font-size:16px;box-shadow:0 0 0 1px rgba(30,38,51,.05),0 8px 24px rgba(30,38,51,.06)}
+  .st.st-ohne .st-such svg{width:20px;height:20px}
+  .st-such kbd{display:none}
+  .st-apps{gap:20px 4px;margin-top:28px}
+  .st-app{width:calc((100vw - 48px)/4);max-width:92px;gap:7px}
+  .st-app img{width:72px;height:72px;border-radius:19px;box-shadow:0 0 0 1px rgba(30,38,51,.06),0 6px 16px rgba(30,38,51,.08)}
+  .st-app b{font-size:12px}
+  .st-akt{flex-direction:column;flex-wrap:nowrap;align-self:stretch;gap:0;margin-top:28px;background:var(--karte);border-radius:18px;box-shadow:0 0 0 1px rgba(30,38,51,.05)}
+  .st-akt>*{height:52px;padding:0 14px 0 16px;gap:12px;font-size:15px;border-radius:0;border-top:1px solid var(--linie)}
+  .st-akt>*:first-child{border-top:0}
+  .st-akt svg:last-child:not(:first-child){display:block;margin-left:auto;width:16px;height:16px;color:var(--hell)}
+  .st-akt>*:hover{background:none}
+  .st-akt .st-wplus{justify-content:center;color:var(--grau)}
+  .st-kopf{flex-wrap:wrap;gap:0 10px;margin-bottom:14px}
+  .st-kopf>div{order:1;flex:1;min-width:0;display:flex;flex-direction:column-reverse}
+  .st-kopf h1{font-size:26px}
+  .st-kopf p{margin:0;font-size:13.5px}
+  .st-anpassen{order:2;align-self:flex-end;padding:0 9px}
   .st-anpassen span{display:none}
-  .st-fach small{display:none}
-  .stw-woche{grid-template-columns:1fr}
-  .stw-tag{display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 8px;align-items:start}
-  .stw-tag>.stw-tk{grid-row:span 9;flex-direction:column;align-items:flex-start;gap:0}
-  .stw-tk em{margin:2px 0 0}
-  .stw-tag.vorbei{display:none}
+  .st-kopf .st-such{order:3;width:100%;margin:12px 0 0;height:44px}
+  .st-raster{gap:12px}
+  .stw{border-radius:20px;padding:16px 18px 18px}
+  .stw-nx-t{font-size:22px}
+  .stw-nx-z b{font-size:34px}
+  .stw-ag{padding:8px 4px}
+  .stw-ag b{font-size:14.5px}
+  .stw-ag small{font-size:12px}
   .gM .stw-dran,.gL .stw-dran,.gM .stw-li,.gL .stw-li{grid-template-columns:1fr}
+  .st-dock{left:12px;right:12px;bottom:14px;transform:none;justify-content:space-between;gap:4px;padding:8px 10px;border-radius:24px}
+  .st-dock img{width:min(42px,calc((100vw - 74px)/7));height:auto;aspect-ratio:1;border-radius:12px}
+  .st-dock i{margin:6px 0}
 }
 
 /* Dunkler Modus */
