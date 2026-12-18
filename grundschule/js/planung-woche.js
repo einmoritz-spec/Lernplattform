@@ -204,6 +204,19 @@
   }
 
   /* ---------- Stundenplan bearbeiten (Seitenfenster) ---------- */
+  /* Fach für einen Platz im Stundenplan wählen (Editor und leere Plätze der Woche) */
+  function fachWahl(knopf, v, d, i, fertig) {
+    const { esc, IC, pop } = L();
+    const opt = f => `<button class="pw-f-opt ${istPortal(f) ? "portal" : ""}" data-f="${f}" style="--f:${istPortal(f) ? `var(--${f})` : "#a7a196"}">${esc(fachName(f))}</button>`;
+    pop(knopf, `<div class="pl-pop-titel">${WT_LANG[d - 1]}, ${i + 1}. Stunde</div><div class="pw-f-opts">${PORTAL.map(opt).join("")}</div><div class="pw-f-opts">${ANDERE.map(opt).join("")}</div>
+      <div class="pl-pop-neu"><input id="pwFrei" placeholder="Anderes Fach"><button class="pl-knopf haupt" data-fx>${IC.haken}</button></div>
+      ${v.plan?.[d]?.[i] ? `<button class="pl-pop-eintrag leise" data-f="">${IC.weg}Frei</button>` : ""}`, pp => {
+      pp.classList.add("pw-f-pop");
+      const setze = f => { const l = ((v.plan ||= {})[d] ||= []); while (l.length <= i) l.push(""); l[i] = f; while (l.length && !l[l.length - 1]) l.pop(); sichern(); pp.remove(); fertig(); };
+      pp.onclick = x => { const b = x.target.closest("[data-f]"); if (b) setze(b.dataset.f); if (x.target.closest("[data-fx]")) { const t = pp.querySelector("#pwFrei").value.trim(); if (t) setze(t); } };
+      pp.querySelector("#pwFrei").onkeydown = x => { if (x.key === "Enter" && x.target.value.trim()) setze(x.target.value.trim()); };
+    });
+  }
   function editor(k, nachher, am) {
     const { esc, IC, $, $$, pop } = L();
     let v = versionAm(k, am || heute());
@@ -245,15 +258,7 @@
       if (e.target.closest("[data-tafelneu]")) { const tk = tafelKlassen().find(t => t.id === k.tafel); if (tk) { Object.assign(v, ausTafel(tk)); sichern(); zeichne(); hinweis("Aus dem Tafeltool übernommen"); } return; }
       const z = e.target.closest("[data-zelle]"); if (!z) return;
       const [d, i] = z.dataset.zelle.split("|").map(Number);
-      const opt = f => `<button class="pw-f-opt ${istPortal(f) ? "portal" : ""}" data-f="${f}" style="--f:${istPortal(f) ? `var(--${f})` : "#a7a196"}">${esc(fachName(f))}</button>`;
-      pop(z, `<div class="pl-pop-titel">${WT_LANG[d - 1]}, ${i + 1}. Stunde</div><div class="pw-f-opts">${PORTAL.map(opt).join("")}</div><div class="pw-f-opts">${ANDERE.map(opt).join("")}</div>
-        <div class="pl-pop-neu"><input id="pwFrei" placeholder="Anderes Fach"><button class="pl-knopf haupt" data-fx>${IC.haken}</button></div>
-        ${v.plan?.[d]?.[i] ? `<button class="pl-pop-eintrag leise" data-f="">${IC.weg}Frei</button>` : ""}`, pp => {
-        pp.classList.add("pw-f-pop");
-        const setze = f => { const l = ((v.plan ||= {})[d] ||= []); while (l.length <= i) l.push(""); l[i] = f; while (l.length && !l[l.length - 1]) l.pop(); sichern(); pp.remove(); zeichne(); };
-        pp.onclick = x => { const b = x.target.closest("[data-f]"); if (b) setze(b.dataset.f); if (x.target.closest("[data-fx]")) { const v = pp.querySelector("#pwFrei").value.trim(); if (v) setze(v); } };
-        pp.querySelector("#pwFrei").onkeydown = x => { if (x.key === "Enter" && x.target.value.trim()) setze(x.target.value.trim()); };
-      });
+      fachWahl(z, v, d, i, zeichne);
     };
     const sortieren = () => k.wechsel.sort((a, b) => a.ab.localeCompare(b.ab));
     /* Neuer Zeitraum: ab Datum, auf Wunsch mit dem gezeigten Plan als Vorlage */
@@ -339,7 +344,7 @@
           <b>${esc(p.titel || t?.titel || fachName(f) || "Stunde")}</b><small>${esc(p.titel && t ? t.titel : fachName(f))}</small>${laeuft ? `<span class="pw-jetzt">läuft</span>` : status}
           <button class="pw-mehr" data-mehr="${p.id}" aria-label="Mehr">${IC.mehr}</button></a>`;
       }
-      if (!x.fach) return `<div class="pw-s leer-frei" data-slot="${s}|${x.nr}"></div>`;
+      if (!x.fach) return `<button class="pw-s leer-frei" data-fslot="${s}|${x.nr}" aria-label="Fach eintragen">${IC.plus}</button>`;
       const vor = lauf.filter(b => b.fach === x.fach)[0];
       return `<button class="pw-s offen ${portal ? "" : "andere"}" data-slot="${s}|${x.nr}" style="${stil}"><span class="pw-fach">${esc(fachName(x.fach))}</span>${portal ? `<span class="pw-plan">${IC.plus}Stunde planen${vor ? `<small>${esc(vor.titel)}</small>` : ""}</span>` : ""}</button>`;
     };
@@ -391,6 +396,8 @@
     $(".pw-hk", el).onclick = e => { const b = e.target.closest("[data-htag]"); if (!b) return; handyTag = b.dataset.htag; $$(".pw-hk button", el).forEach(x => x.classList.toggle("an", x === b)); $$("[data-tag]", el).forEach(x => x.classList.toggle("h-an", x.dataset.tag === handyTag)); };
     $(".pw-woche", el).onclick = e => {
       const m = e.target.closest("[data-mehr]"); if (m) { e.preventDefault(); return stundenMenue(m, L().fuer(m.dataset.mehr), neu); }
+      const fs = e.target.closest("[data-fslot]");
+      if (fs) { const [s, nr] = fs.dataset.fslot.split("|"); return fachWahl(fs, versionAm(k, s), (datum(s).getDay() + 6) % 7 + 1, +nr - 1, neu); }
       const sl = e.target.closest("button[data-slot]"); if (!sl) return;
       const [s, nr] = sl.dataset.slot.split("|"), x = tagesStunden(k, s).find(y => y.nr === +nr);
       neueStunde(sl, k, { datum: s, ...x }, lauf.filter(b => b.fach === x.fach));

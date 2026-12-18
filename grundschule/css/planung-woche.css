@@ -70,7 +70,10 @@
 .pw-s.offen.andere{border:0;background:color-mix(in srgb,var(--flaeche) 75%,transparent)}
 .pw-s.offen.andere .pw-fach{color:var(--hell);font-weight:700}
 .pw-s.andere.plan{--f:#a7a196}
-.pw-s.leer-frei{background:none}
+.pw-s.leer-frei{background:none;border:0;padding:0;align-items:center;cursor:pointer;color:var(--hell)}
+.pw-s.leer-frei svg{width:18px;height:18px;stroke-width:2.4;opacity:0;transition:opacity .15s}
+.pw-s.leer-frei:hover,.pw-s.leer-frei:focus-visible{background:color-mix(in srgb,var(--flaeche) 60%,transparent);color:var(--grau)}
+.pw-s.leer-frei:hover svg,.pw-s.leer-frei:focus-visible svg{opacity:1}
 .pw-leg{display:flex;align-items:center;gap:16px;font-size:12.5px;color:var(--grau);font-weight:700;padding:0 4px}
 .pw-leg span{display:flex;align-items:center;gap:6px}
 .pw-leg i{display:grid;place-items:center}
@@ -283,6 +286,7 @@ body.ph-auf{overflow:hidden}
   .pw-tag.heute::before{display:none}
   .pw-mehr{opacity:1}
   .pw-plan{opacity:1}
+  .pw-s.leer-frei svg{opacity:.55}
   .pw-leg{flex-wrap:wrap;gap:10px}
   .pl-titelzeile .pl-halten,.pl-titelzeile .pl-exp{display:none}
   .pl-meta .pl-mchip{width:100%;height:54px;border:0;border-radius:0;justify-content:space-between;padding:0 16px;font-size:15px;background:none}
