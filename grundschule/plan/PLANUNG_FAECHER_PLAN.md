@@ -100,7 +100,8 @@ Für alle Fächer gleich (Studienseminar): Einstieg ≠ Begrüßungsritual/Stund
 - SU/SG zusätzlich: Perspektiven der Einheit, Querverbindung Schulgarten, Hinweis „ein Anstrich ≠ eine Stunde“ (hsk S. 21); GUS je nach Entscheidung 4.
 - Didaktische Reduktion: Klafkis fünf Fragen wörtlich nach ma-hinweise S. 3 (für alle Fächer; GUS-Einheit hat sie schon nach Tänzer S. 138).
 
-### Etappe 5 – Entwurf
+### Etappe 5 – Entwurf – erledigt 18. Dez. 2026
+- Entwurf, Rundgang: in Etappe 2–4 jeweils mit angepasst. Dazu: „Beispiele“ im Lernziel-Fenster (Seminar-Modus) mit den wörtlichen Zielformulierungen aus Fachseminar Ma S. 41, Startseminar De S. 28/35, Beispielentwurf praktische Prüfung De S. 10, HSK-Beispiele S. 1–2 (`seminar.beispiele`); Platzhalter in Was/Tun/Bedingung/Qualität im Seminar-Modus aus diesen Beispielen (`seminar.platz`), Schulgarten/Werken ohne Beispiel neutral. Thillm-Heft Nr. 113 hat er nicht (18. Dez. 2026).
 - Deutsch: Lernbereiche + Hauptziel 1/2, Teilziele je Hauptziel.
 - Mathe: allg. math. Kompetenzen aus dem neuen Feld.
 - Einordnung der Stunde aus der Einheitstabelle.

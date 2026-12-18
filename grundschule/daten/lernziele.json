@@ -1808,6 +1808,156 @@
      ]
     }
    }
+  },
+  "beispiele": {
+   "mathe": [
+    {
+     "q": "Fachseminar Mathematik",
+     "buch": "ref-ma-fachseminar-1",
+     "seite": "41",
+     "titel": "Achsensymmetrische Figuren",
+     "lb": "Geometrie – in Raum und Ebene arbeiten",
+     "hz": [
+      "Achsensymmetrische Figuren legen und zeichnen (LP S. 19)"
+     ],
+     "zusatz": "Allgemeine mathematische Kompetenz: mathematische Inhalte darstellen",
+     "tz": [
+      "Der Schüler kann achsensymmetrische Figuren aus Steckwürfeln in der Partnerarbeit legen. (SaKo)",
+      "Der Schüler kann achsensymmetrische Figuren frei Hand auf Karopapier zeichnen. (SaKo)"
+     ]
+    }
+   ],
+   "deutsch": [
+    {
+     "q": "Startseminar Deutsch",
+     "buch": "ref-de-startseminar",
+     "seite": "28",
+     "titel": "Lesespur",
+     "lb": "Leseverstehen · Hör-/Hör-Sehverstehen",
+     "hz": [
+      "Die Schülerinnen und Schüler können einen altersgemäßen Text (Lesespur) sinnverstehend lesen. (LP S. 12)",
+      "Die Schülerinnen und Schüler können durch aktives Zuhören (aus dem Beginn der Lesespur) gezielt Informationen aufnehmen. (vgl. LP S. 8)"
+     ],
+     "tz": []
+    },
+    {
+     "q": "Startseminar Deutsch",
+     "buch": "ref-de-startseminar",
+     "seite": "35",
+     "titel": "Hörgeschichte",
+     "lb": "",
+     "hz": [],
+     "tz": [
+      "Die Schülerinnen und Schüler können den Inhalt der Hörgeschichte hörend verstehen, indem sie zunehmend sicherer die richtigen Bilder auf der Hörspurlandkarte einkreisen. (SaKo)"
+     ]
+    },
+    {
+     "q": "Praktische Prüfung Deutsch – Beispielentwurf",
+     "buch": "ref-de-praktische-pruefung-beispiel",
+     "seite": "10",
+     "titel": "Sachtext erschließen",
+     "lb": "Leseverstehen · Sprechen",
+     "hz": [
+      "HZ1: Der Schüler kann Sachtexte erschließen (vgl. TMBWK, Thüringer Lehrplan Deutsch, 2010, S. 12).",
+      "HZ2: Der Schüler kann sich situationsangemessen, partner- und themenbezogen an Gesprächen beteiligen (vgl. TMWK, Thüringer Lehrplan Deutsch, 2010, S. 7)."
+     ],
+     "tz": [
+      "TZ1: Der Schüler kann Lesestrategien zur Texterschließung nutzen, indem er mindestens drei zentrale Schlüsselwörter in einem Sachtext markiert (MeKo).",
+      "TZ2: Der Schüler kann einen Sachtext erschließen, indem er gemeinsam mit seiner Gruppe eine zentrale Information zu Miss Baba für das Heimatjournal auswählt und auf Nachfrage seine Auswahl begründet. (SaKo)",
+      "TZ3: Der Schüler kann sich im Rahmen der Lesekonferenz und im Sitzkreis situationsangemessen sowie partner- und themenbezogen äußern, indem er eigene Gesprächsbeiträge formuliert, auf Beiträge anderer eingeht und sich an der Klärung der Textinhalte beteiligt (SaKo/SoKo)."
+     ]
+    }
+   ],
+   "sachunterricht": [
+    {
+     "q": "Lernziele formulieren – Beispiele Heimat- und Sachkunde",
+     "buch": "ref-hsk-zielformulierungen-beispiele",
+     "seite": "1",
+     "titel": "Kartenarbeit",
+     "lb": "Raum und Zeit",
+     "hz": [
+      "Kartenarbeit unter dem Aspekt, sich im Raum und mit Plänen zu orientieren"
+     ],
+     "tz": [
+      "TZ 1: Der Schüler kann die Lage seines Heimatortes auf verschiedenen Kartendarstellungen durch exaktes Kartenlesen erkennen, zeigen und beschreiben. (Sachkompetenz)",
+      "TZ 2: Der Schüler kann Kenntnisse der Kartenarbeit auf die Deutschlandkarte, die Thüringenkarte und die Karte des Heimatkreises übertragen. (Methodenkompetenz)",
+      "TZ 3: Der Schüler kann die Höhenlage seines Heimatortes anhand der Höhendarstellungslegende ermitteln. (Methodenkompetenz)",
+      "TZ 4: Der Schüler kann mit Hilfe der Fadentechnik die Entfernung seines Heimatortes zu ausgewählten Standorten des Landkreises bestimmen. (Methodenkompetenz)",
+      "TZ 5: Der Schüler kann kooperativ mit einem Partner zusammen arbeiten. (Selbst- und Sozialkompetenz)"
+     ]
+    },
+    {
+     "q": "Lernziele formulieren – Beispiele Heimat- und Sachkunde",
+     "buch": "ref-hsk-zielformulierungen-beispiele",
+     "seite": "1",
+     "titel": "Löslichkeit",
+     "lb": "Natur und Technik",
+     "hz": [
+      "Erkunden der Löslichkeit bestimmter Stoffe"
+     ],
+     "tz": [
+      "TZ 1: Der Schüler kann die Stoffe Zucker, Öl, Kunststoff, Spülmittel durch Experimentieren auf ihre Löslichkeit im Wasser untersuchen. (Sachkompetenz und Methodenkompetenz)",
+      "TZ 2: Der Schüler kann seine Beobachtungsergebnisse in einer Tabelle aufschreiben. (Methodenkompetenz)",
+      "TZ 3: Der Schüler kann seine Vermutungen in einer Gruppe äußern, begründen und mit anderen darüber diskutieren. (Methodenkompetenz, Selbst- und Sachkompetenz)"
+     ]
+    },
+    {
+     "q": "Lernziele formulieren – Beispiele Heimat- und Sachkunde",
+     "buch": "ref-hsk-zielformulierungen-beispiele",
+     "seite": "2",
+     "titel": "Wald",
+     "lb": "Lebewesen und Lebensräume",
+     "hz": [
+      "Bedeutung und Nutzen des Waldes für den Menschen beschreiben"
+     ],
+     "tz": [
+      "TZ 1: Der Schüler kann in Gruppenarbeit seine Vorkenntnisse über Bedeutung und Nutzen des Waldes in einem Mind-Map darstellen. (Sozial-, Sach- und Methodenkompetenz) oder Der Schüler kann mit einem Partner (in Form eines Schreibgespräches) sein Vorwissen über Bedeutung und Nutzen des Waldes zusammentragen. (Sozial- und Sachkompetenz)",
+      "TZ 2: Der Schüler kann in einem Sachtext zur Bedeutung des Waldes Schlüsselwörter markieren und daraus Stichpunkte aufschreiben. (Sach- und Methodenkompetenz)",
+      "TZ 3: Der Schüler kann erarbeitete Stichpunkte mit den Gruppenmitgliedern abgleichen und das Mind-Map entsprechend ergänzen. (Sach-, Sozial- und Methodenkompetenz)"
+     ]
+    },
+    {
+     "q": "Lernziele formulieren – Beispiele Heimat- und Sachkunde",
+     "buch": "ref-hsk-zielformulierungen-beispiele",
+     "seite": "2",
+     "titel": "Verkehrsregeln",
+     "lb": "Individuum und Gesellschaft",
+     "hz": [
+      "Wichtige Verkehrsregeln beim Vorbeifahren an haltenden Fahrzeugen kennen und anwenden"
+     ],
+     "tz": [
+      "TZ 1: Der Schüler kann bei einer Demonstration des Vorbeifahrens mit dem Fahrrad an einem Hindernis im Schonraum durch gezieltes Beobachten 7 richtige Handlungsschritte erkennen und in Partnerarbeit aufschreiben. (Sach-, Sozial- und Methodenkompetenz)",
+      "TZ 2: Der Schüler kann die 7 Handlungsschritte im Schonraum als Fußgänger (imaginärer Radfahrer) einem Partner demonstrieren. (Sach- und Sozialkompetenz)",
+      "TZ 3: Der Schüler kann die Demonstration des Partners einschätzen und begründen. (Sach- und Sozialkompetenz)",
+      "TZ 4: Der Schüler kann seine erworbenen Kenntnisse in einer schriftlichen Übung richtig anwenden. (Sachkompetenz)"
+     ]
+    }
+   ]
+  },
+  "platz": {
+   "mathe": {
+    "inhalt": "z. B. achsensymmetrische Figuren",
+    "op": "z. B. legen",
+    "bed": "z. B. aus Steckwürfeln in der Partnerarbeit"
+   },
+   "deutsch": {
+    "inhalt": "z. B. den Inhalt der Hörgeschichte",
+    "op": "z. B. hörend verstehen",
+    "mass": "z. B. zunehmend sicherer"
+   },
+   "sachunterricht": {
+    "inhalt": "z. B. seine Beobachtungsergebnisse",
+    "op": "z. B. aufschreiben",
+    "bed": "z. B. in einer Tabelle"
+   },
+   "schulgarten": {
+    "inhalt": "Inhalt …",
+    "op": "Operator …"
+   },
+   "werken": {
+    "inhalt": "Inhalt …",
+    "op": "Operator …"
+   }
   }
  }
 }
