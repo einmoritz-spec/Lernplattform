@@ -1342,7 +1342,8 @@ function namensFeld(span, alt, fertig) {
 /* Umbenennen über den Namens-Speicher (Fach, Lernbereich, Bereich, Zwischentitel, Baustein, Chip, Eintrag, Sammlung) */
 function umbenennenKey(key, span) {
   if (!key || !span) return;
-  const alt = span.textContent.replace(/\s+/g, " ").trim().replace(/\s*\(Kl\. [^)]+\)$/, "");
+  const kl = span.cloneNode(true); kl.querySelectorAll(".ab-lph").forEach(x => x.remove()); // „?“ der Lehrplan-Hilfe gehört nicht zum Namen
+  const alt = kl.textContent.replace(/\s+/g, " ").trim().replace(/\s*\(Kl\. [^)]+\)$/, "");
   namensFeld(span, alt, (v, a) => {
     if (v == null) return;
     if (v && v !== a) { abNamen[key] = v; namenNeu(); meldung(`Umbenannt in „${v}“`); }
@@ -1709,11 +1710,33 @@ function bibVorschauAn(liste) {
   liste.addEventListener("mouseout", e => { const el = e.target.closest(".ab-bib-el"); if (el && !el.contains(e.relatedTarget)) bibVorschauAus(); });
   liste.addEventListener("pointerdown", bibVorschauAus, true);
 }
+/* Lehrplan-Überschriften: kleines „?“ dahinter öffnet eine kurze Erklärung (js/blatt/lehrplan-hilfe.js, aus den Lehrplänen zusammengefasst) */
+const lphKnopf = k => window.LP_HILFE?.[k] ? `<span class="ab-lph" role="button" tabindex="0" data-lph="${esc(k)}" aria-label="Was gehört dazu?">?</span>` : "";
+// „?“ bricht nie allein in die nächste Zeile: letztes Wort und „?“ bleiben zusammen
+const lphMit = (name, k) => { const kn = lphKnopf(k); if (!kn) return esc(name); const m = String(name).match(/^(.*\s)?(\S+)$/); return `${esc(m?.[1] || "")}<span class="ab-lph-nw">${esc(m?.[2] || name)}${kn}</span>`; };
+function lphZu() { $(".ab-lph-pop")?.remove(); $$(".ab-lph.an").forEach(x => x.classList.remove("an")); }
+function lphAuf(knopf) {
+  const offen = knopf.classList.contains("an"); lphZu(); if (offen) return;
+  const h = window.LP_HILFE[knopf.dataset.lph]; if (!h) return;
+  const name = knopf.parentElement.textContent.replace(/\?$/, "").trim();
+  const pop = document.createElement("div"); pop.className = "ab-lph-pop";
+  pop.innerHTML = `<b>${esc(name)}</b><small>${esc(h.h)}</small><p>${esc(h.k)}</p><ul>${h.p.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+    <div class="ab-lph-q">${h.q.map(q => `<span>${esc(q.l)} <a class="quelle" href="#" data-pdf="${esc(q.pdf)}" data-tip="${esc(q.t + "\nöffnet das PDF auf S. " + q.pdf.split("|")[2])}">S. ${esc(q.s)}</a></span>`).join("")}</div>`;
+  document.body.appendChild(pop); knopf.classList.add("an");
+  const r = knopf.getBoundingClientRect(), bib = $("#abBib")?.getBoundingClientRect(), w = pop.offsetWidth, hh = pop.offsetHeight;
+  let x = bib && bib.right + 8 + w < innerWidth ? bib.right + 8 : Math.max(8, Math.min(innerWidth - w - 8, r.left - 10)), y = bib && x >= bib.right ? r.top - 14 : r.bottom + 8;
+  pop.style.left = x + "px"; pop.style.top = Math.max(8, Math.min(innerHeight - hh - 8, y)) + "px";
+  pop.addEventListener("click", e => { if (e.target.closest("[data-pdf]")) setTimeout(lphZu, 0); });
+}
+document.addEventListener("pointerdown", e => { if ($(".ab-lph-pop") && !e.target.closest(".ab-lph-pop, .ab-lph")) lphZu(); }, true);
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $(".ab-lph-pop")) { e.stopImmediatePropagation(); lphZu(); } }, true);
+addEventListener("hashchange", lphZu);
+
 function fachHtml(f) {
   let inhalt;
   if (f.eigene) inhalt = `<div class="ab-ber-flat">${f.eigene.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}">${svgP(B[e.typ]?.ic)}<span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div>`;
-  else { let lb0 = null; inhalt = f.bereiche.map(b => { const lb = lbVon(f.key, b.name0 || b.name), lk = `l:${f.key}:${lb}`, tr = lb && lb !== lb0 ? `<div class="ab-lb" data-nk="${esc(lk)}">${esc(nameVon(lk, lb))}</div>` : ""; lb0 = lb || lb0; return tr + (b.name
-    ? `<div class="ab-kat ab-unterkat ab-ber${b.items.some(it => it.gr) ? " mit-gr" : ""}${bibOffen.has(b.id) ? " offen" : ""}" data-kat="${esc(b.id)}" data-ber="${esc(b.id)}" data-such-ber="${esc((b.name + " " + (b.name0 || "") + " " + (lb ? nameVon(lk, lb) + " " + lb : "")).toLowerCase())}"><button class="ab-kat-kopf" data-nk="${esc("b:" + b.id)}">${IC.pfeil}<em>${klName(b.name, b.kl)}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
+  else { let lb0 = null; inhalt = f.bereiche.map(b => { const lb = lbVon(f.key, b.name0 || b.name), lk = `l:${f.key}:${lb}`, tr = lb && lb !== lb0 ? `<div class="ab-lb" data-nk="${esc(lk)}">${lphMit(nameVon(lk, lb), "lb:" + f.key + "|" + lb)}</div>` : ""; lb0 = lb || lb0; return tr + (b.name
+    ? `<div class="ab-kat ab-unterkat ab-ber${b.items.some(it => it.gr) ? " mit-gr" : ""}${bibOffen.has(b.id) ? " offen" : ""}" data-kat="${esc(b.id)}" data-ber="${esc(b.id)}" data-such-ber="${esc((b.name + " " + (b.name0 || "") + " " + (lb ? nameVon(lk, lb) + " " + lb : "")).toLowerCase())}"><button class="ab-kat-kopf" data-nk="${esc("b:" + b.id)}">${IC.pfeil}<em>${klName(b.name, b.kl)}${lphKnopf(f.key + "|" + (b.name0 || b.name))}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
     : `<div class="ab-ber-flat" data-ber="${esc(b.id)}">${berEls(b)}${f.key === "text" ? `<button class="ab-bib-el" data-sympop="1" data-such="symbol">${svgP("M4 4h7v7H4zM17.5 4a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7M7.5 13.5l4 7h-8zM14 14h7v7h-7z")}<span class="ab-bib-name">Symbol</span></button>` : ""}</div>`); }).join(""); }
   return `<div class="ab-kat ab-fach${f.key === bibFach ? " an" : ""}" data-kat="${esc(f.key)}" data-fach="${esc(f.key)}"><button class="ab-kat-kopf" data-nk="${esc("f:" + f.key)}">${IC.pfeil}<span class="ab-fach-name">${esc(f.name)}</span><span>${f.n}</span></button><div class="ab-kat-inhalt ab-fach-inhalt">${inhalt}</div></div>`;
 }
@@ -1809,6 +1832,7 @@ function baueBib() {
     const r = e.target.closest("[data-rail]"); if (r) { if (bibOrdnen && r.dataset.rail === bibFach) return; fachWaehlen(r.dataset.rail); return; }
     if (e.target.closest("[data-browser]")) { bausteinBrowser(); return; }
     if (e.target.closest("[data-designer]")) { formatOeffnen(null); return; }
+    const lph = e.target.closest(".ab-lph"); if (lph) { e.stopPropagation(); if (!bibOrdnen) lphAuf(lph); return; }
     const kk = e.target.closest(".ab-kat-kopf");
     if (kk) { if (!kk.parentElement.matches(".ab-fach")) { katKlapp(kk.closest(".ab-kat"), bibOffen); requestAnimationFrame(() => bibBreiten()); } return; }
     if (e.target.closest(".ab-zuklapp")) bibUmschalten();
