@@ -19,12 +19,20 @@
   const FACH = f => FAECHER.includes(f) ? f : "sachunterricht";
   const PRF = f => LZ.faecher[FACH(f)];
   const MITFAKTOR = f => ["sachunterricht", "schulgarten"].includes(FACH(f));
-  const SUBJ = /^(die kinder|die schülerinnen und schüler|die schüler\*innen|die schüler:innen|die sus|die schüler|einige kinder|alle kinder|sie)\b(\s+können)?\s*/i;
+  const SUBJ = /^(die kinder|die schülerinnen und schüler|die schüler\*innen|die schüler:innen|die sus|die schüler|der schüler|die schülerin|das kind|jedes kind|einige kinder|alle kinder|sie)\b(\s+(?:können|kann))?\s*/i;
+  const EINZAHL = s => /^(der schüler|die schülerin|das kind|jedes kind)$/i.test(norm(s).replace(/\s+(können|kann)$/i, ""));
+  const PRON = s => !EINZAHL(s) ? "sie" : /^der /i.test(norm(s)) ? "er" : /^die /i.test(norm(s)) ? "sie" : "es";
+  /* Modus der Zielformulierung: Studienseminar (Standard) oder Uni (Blumberg); Lehrplanfassung für die Auswahl „Aus dem Lehrplan“ */
+  const lsLies = (k, d) => { try { return localStorage.getItem(k) || d; } catch { return d; } };
+  const lsSetz = (k, v) => { try { localStorage.setItem(k, v); } catch { } };
+  const modus = () => lsLies("gsp.planung.zielmodus", "sem"), SEM = () => modus() === "sem";
+  const lpAlt = () => lsLies("gsp.planung.lpfassung", "neu") === "alt";
+  const fuerFach = (liste, fach) => liste.filter(x => { const fa = x.find(Array.isArray); return !fa || fa.includes(FACH(fach)); });
   const norm = s => String(s || "").replace(/\s+/g, " ").trim();
   const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const enthaelt = (t, w) => new RegExp(`(^|[\\s,(„"])${reEsc(w)}(?=$|[\\s,.;:!?)“"])`, "i").test(t);
   const gross = s => s ? s[0].toUpperCase() + s.slice(1) : s;
-  let weiterAuf = false, opsModus = "pk"; // „Weitere Einordnung“ offen? Mathe-Operatoren nach Kompetenz oder Anforderungsbereich
+  let weiterAuf = false, opsModus = "pk", semAlle = {}; // „Weitere Einordnung“ offen? Mathe-Operatoren nach Kompetenz oder Anforderungsbereich
 
   /* ---------- Verben: Indikativ bilden (3. Person Plural = Infinitiv, trennbare Vorsilbe ans Satzende) ---------- */
   const TRENN = ["zusammen", "zurück", "heraus", "herein", "hinein", "hervor", "weiter", "wieder", "vorbei", "voraus", "nach", "fest", "dar", "her", "hin", "mit", "vor", "weg", "ab", "an", "auf", "aus", "bei", "ein", "los", "zu", "um", "durch"];
@@ -53,13 +61,14 @@
   }
 
   /* ---------- Zerlegen und Zusammensetzen ---------- */
-  function zerlegen(text) {
+  function zerlegen(text, stich) {
     let t = norm(text).replace(/[.!]$/, "");
     const teile = { subj: "Die Kinder", bed: "", mass: "", inhalt: "", op: "", nach: "", indem: "", form: "k" };
     const m = t.match(SUBJ);
     if (m) { teile.subj = gross(m[1]); t = t.slice(m[0].length); if (!m[2] && !/^sie$/i.test(m[1])) teile.form = "i"; }
-    const i = t.search(/,?\s+indem\s+sie\s+/i);
-    if (i >= 0) { teile.indem = t.slice(i).replace(/^,?\s+indem\s+sie\s+/i, ""); t = t.slice(0, i); }
+    else if (stich) { teile.subj = ""; teile.form = "s"; } // Hauptziel als Stichpunkt (Studienseminar)
+    const i = t.search(/,?\s+indem\s+(sie|er|es)\s+/i);
+    if (i >= 0) { teile.indem = t.slice(i).replace(/^,?\s+indem\s+(sie|er|es)\s+/i, ""); t = t.slice(0, i); }
     const ns = t.search(/,\s+(warum|wie|dass|was|welche[rsnm]?|wo|weshalb|wieso|ob|wofür|womit|wozu|wann)\s/i);
     if (ns > 0) { teile.nach = t.slice(ns + 1).trim(); t = t.slice(0, ns); }
     const w = t.split(" ").filter(Boolean);
@@ -89,9 +98,11 @@
   }
   const KONJ = /^(warum|wie|dass|was|welche[rsnm]?|wo|weshalb|wieso|ob|wofür|womit|wozu|wann)\b/i;
   const nachTeil = n => { n = norm(n); if (!n) return ""; if (/^,/.test(n)) return ", " + n.replace(/^,\s*/, ""); return (KONJ.test(n) || /^z\. ?B\./.test(n) ? ", " : " ") + n; };
-  const nachUndIndem = t => nachTeil(t.nach) + (norm(t.indem) ? ", indem sie " + norm(t.indem).replace(/[.]$/, "") : "");
+  const indemKopf = t => "indem " + (t.form === "s" ? "sie" : PRON(t.subj)) + " ";
+  const nachUndIndem = t => nachTeil(t.nach) + (norm(t.indem) ? ", " + indemKopf(t) + norm(t.indem).replace(/[.]$/, "") : "");
+  const satzStich = t => [t.bed, t.mass, t.inhalt, t.op].map(norm).filter(Boolean).join(" ") + nachUndIndem(t);
   function satzKoennen(t) {
-    const kopf = /können$/i.test(t.subj) ? t.subj : (norm(t.subj) || "Die Kinder") + " können";
+    const kopf = /(können|kann)$/i.test(t.subj) ? t.subj : (norm(t.subj) || "Die Kinder") + (EINZAHL(t.subj) ? " kann" : " können");
     return [kopf, t.bed, t.mass, t.inhalt, t.op].map(norm).filter(Boolean).join(" ") + nachUndIndem(t) + ".";
   }
   /* Indikativ: „Die Kinder ordnen … zu“; null, wenn sich die Form nicht sicher bilden lässt (z. B. zwei trennbare Verben) */
@@ -106,7 +117,7 @@
     const subj = norm(t.subj).replace(/\s+können$/i, "") || "Die Kinder";
     return [subj, f.map(x => x.fin).join(` ${o.konj} `), sich ? "sich" : "", t.bed, t.mass, inhalt, o.obj, f.length === 1 ? f[0].teil : ""].map(norm).filter(Boolean).join(" ") + nachUndIndem(t) + ".";
   }
-  const satz = t => (t.form === "i" && satzIndikativ(t)) || satzKoennen(t);
+  const satz = t => t.form === "s" ? satzStich(t) : (t.form === "i" && satzIndikativ(t)) || satzKoennen(t);
 
   /* ---------- Einordnung aus dem Operator (Vorschlag) ---------- */
   const opListe = () => [...(LZ.operatoren.I || []), ...(LZ.operatoren.II || []), ...(LZ.operatoren.III || [])].map(o => o[0]);
@@ -125,9 +136,10 @@
   }
 
   /* ---------- Prüfung (Heuristik; ersetzt kein eigenes Urteil) ---------- */
-  function pruefen(text, fach) {
+  function pruefen(text, fach, o = {}) {
     const P = LZ?.pruefung; if (!P || !norm(text)) return [];
-    const t = norm(text), tl = zerlegen(t), op = norm(tl.op).toLowerCase(), prf = PRF(fach);
+    const sem = SEM(), haupt = o.art === "haupt";
+    const t = norm(text), tl = zerlegen(t, sem && haupt), op = norm(tl.op).toLowerCase(), prf = PRF(fach);
     if (!op && !norm(tl.inhalt) && !norm(tl.nach)) return [];
     const m = t.match(SUBJ), lehr = /^(die lehrkraft|die lehrerin|der lehrer|die lehrperson|l\b|ich\b)/i.test(t);
     const indem = !!norm(tl.indem);
@@ -137,6 +149,24 @@
     const inhaltWorte = norm(tl.inhalt + " " + tl.nach + " " + opZerlegen(op).obj).split(" ").filter(Boolean).length;
     const S = LZ.mager.seite, sg = FACH(fach) === "schulgarten";
     const sgOp = sg && sgOps().some(x => endetMit(norm(tl.inhalt + " " + op).toLowerCase(), x.v.toLowerCase()));
+    if (sem) {
+      /* Studienseminar: vier Komponenten (Verhalten, Bedingung, Inhalt, Qualität) + Kompetenz; Hauptziel mit mittlerer Präzision */
+      const S2 = LZ.seminar, NT = S2.nt, K = S2.komponenten, mt = o.meta || {};
+      const nicht = NT.nicht.find(u => endetMit(op, u.toLowerCase()));
+      const drin = l => l.some(x => t.toLowerCase().includes(x[0].toLowerCase()));
+      const l2 = [];
+      if (!haupt) l2.push({ id: "lern", name: "Aus Sicht der Kinder", ok: !!m && !lehr, tip: lehr ? "Das ist ein Lehrziel (Absicht der Lehrperson), kein Lernziel" : "Teilziele: „Der Schüler kann …“ bzw. „Die Schülerinnen und Schüler können …“" });
+      l2.push({ id: "verhalten", name: "Operator", ok: verb, tip: "Verhalten (Verb, Tätigkeit, Operatoren)" });
+      if (!haupt) l2.push({ id: "abrechenbar", name: "abrechenbar", ok: !nicht || indem, tip: nicht && !indem ? `„${nicht}“ ist nicht abrechenbar – ${NT.name}, S. ${NT.nichtSeite}: nicht ${NT.nicht.join(", ")}` : nicht ? `„${nicht}“ wird durch „indem …“ abrechenbar (wie im Beispiel des Startseminars Deutsch, S. ${S2.indem.seite})` : "Operator ist abrechenbar" });
+      l2.push({ id: "inhalt", name: "Inhalt", ok: inhaltWorte >= 1, tip: "Inhalt (was?)" });
+      if (haupt) l2.push({ id: "lehrplan", name: "Lehrplanbezug", ok: !!mt.quelle, opt: true, tip: FACH(fach) === "deutsch" ? S2.deutsch.hz.tip : "Hauptziel mit Bezug zum Lehrplan (übernommen aus „Aus dem Lehrplan“)" });
+      else {
+        l2.push({ id: "bedingung", name: "Bedingung", ok: !!norm(mt.teile?.bed) || drin(NT.bed) || P.bedingung.some(b => enthaelt(t, b)) || /\bim zahlenraum\b/i.test(t), opt: true, tip: "Bedingungen (womit?, wodurch?)" });
+        l2.push({ id: "massstab", name: "Qualität", ok: !!norm(mt.teile?.mass) || drin(NT.qual) || P.massstab.some(b => enthaelt(t, b)), opt: true, tip: "Qualität (wie?)" });
+        if (o.meta) l2.push({ id: "kompetenz", name: "Kompetenz", ok: (mt.th || []).length > 0, tip: S2.kompetenz.tip });
+      }
+      return l2;
+    }
     const liste = [
       { id: "lern", name: "Aus Sicht der Kinder", ok: !!m && !lehr, tip: lehr ? "Das ist ein Lehrziel (Absicht der Lehrperson), kein Lernziel" : "Lernziele beziehen sich auf die Ebene der Schüler*innen", seite: "166" },
       { id: "inhalt", name: "Inhalt", ok: inhaltWorte >= 1, tip: "Inhaltskomponente: was gelernt werden soll", seite: "177" },
@@ -157,12 +187,12 @@
   }
   const kernOk = c => c.filter(x => !x.opt).every(x => x.ok);
   /* kleiner Prüfring: Kernkriterien innen, optionale als äußerer Ring */
-  function ring(text, fach) {
-    const c = pruefen(text, fach); if (!c.length) return "";
+  function ring(text, fach, o) {
+    const c = pruefen(text, fach, o); if (!c.length) return "";
     const kern = c.filter(x => !x.opt), n = kern.filter(x => x.ok).length, optAlle = c.filter(x => x.opt), opt = optAlle.filter(x => x.ok).length;
     const fehlt = c.filter(x => !x.ok).map(x => x.name + (x.opt ? " (optional)" : "")).join(", ");
     const r = 7, u = 2 * Math.PI * r, anteil = n / kern.length;
-    return `<span class="zw-ring ${n === kern.length ? "gut" : n >= 2 ? "mittel" : "schwach"}" data-tip="${fehlt ? "Fehlt: " + L().esc(fehlt) : "Vollständig formuliert"}">
+    return `<span class="zw-ring ${n === kern.length ? "gut" : n >= Math.min(2, kern.length - 1) ? "mittel" : "schwach"}" data-tip="${fehlt ? "Fehlt: " + L().esc(fehlt) : "Vollständig formuliert"}">
       <svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="${r}" class="bg"/><circle cx="10" cy="10" r="${r}" class="v" stroke-dasharray="${u * anteil} ${u}" transform="rotate(-90 10 10)"/>
       ${opt ? `<circle cx="10" cy="10" r="9.3" class="o" stroke-dasharray="${2 * Math.PI * 9.3 * opt / optAlle.length} 99" transform="rotate(-90 10 10)"/>` : ""}</svg></span>`;
   }
@@ -191,12 +221,14 @@
   const passtStufe = (st, klasse) => !st || st === "beide" || !klasse || (st === "sep" ? +klasse <= 2 : +klasse >= 3);
   function lehrplan(td, C, fach, klasse) {
     const gruppen = [], fw = [], bed = [];
+    const alt = lpAlt() && (td?.lehrplan || []).some(id => { const r = C.Z.knoten[id]; return r && r.land === "th" && String(r.key).includes("~"); });
     for (const id of td?.lehrplan || []) {
       const r = C.Z.knoten[id];
-      if (!r || !((r.land === "th" && !String(r.key).includes("~")) || r.land === "kmk" || r.land === "pr")) continue;
+      if (!r || !((r.land === "th" && String(r.key).includes("~") === alt) || r.land === "kmk" || r.land === "pr")) continue;
       if (/Lernausgangslage|^Ziel und|Querschnitt/.test(r.k.titel)) continue; // Leitfragen und Querschnittsbeschreibungen sind keine Ziele
-      const leitidee = FACH(fach) === "mathe" && r.land === "th" ? String(r.bereich || "").replace(/^Leitidee\s+/, "") : "";
-      const kb = FACH(fach) === "deutsch" && r.land === "th" ? LZ.deutsch.kb.gruppen.flatMap(g => g.liste).find(x => String(r.bereich || "").includes(x)) || "" : "";
+      const leitidee = FACH(fach) === "mathe" && r.land === "th" && !alt ? String(r.bereich || "").replace(/^Leitidee\s+/, "") : "";
+      const kb = FACH(fach) === "deutsch" && r.land === "th" ? (alt ? String(r.bereich || "") : LZ.deutsch.kb.gruppen.flatMap(g => g.liste).find(x => String(r.bereich || "").includes(x)) || "") : "";
+      const lb = alt && r.land === "th" && FACH(fach) !== "deutsch" ? String(r.bereich || "").replace(/^Lernbereich:?\s+/, "") : "";
       const bloecke = [];
       for (const b of r.k.bloecke || []) {
         const items = (b.l || []).map(x => String(x)); if (!items.length) continue;
@@ -221,14 +253,16 @@
         if (ziele.length) bloecke.push({ t: b.t, stufe: stufeAus(b.t), passt: passtStufe(stufeAus(b.t), klasse), th: thAusTitel(b.t, r.k.titel, r.land, fach), daw: FACH(fach) === "werken" ? dawAusTitel(b.t) : "", ziele });
       }
       const titel = /^Kompetenzen$/.test(r.k.titel) ? String(r.bereich || r.k.titel) : /^(Sach- und Methodenkompetenz|Sachkompetenz|Selbst- und Sozialkompetenz)$/.test(r.k.titel) && r.bereich ? `${r.bereich} · ${r.k.titel}` : r.k.titel;
-      if (bloecke.length) gruppen.push({ id, art: r.land, titel, seite: r.k.seite, lp: `${r.land}|${r.key}`, leitidee, kb, bloecke });
+      if (bloecke.length) gruppen.push({ id, art: r.land, titel, seite: r.k.seite, lp: `${r.land}|${r.key}`, leitidee, kb, lb, bloecke });
     }
     /* überfachliche Ziele: Lernkompetenzen des Fachs (Thüringer Lehrplan) */
     const lk = LZ.lernkompetenzen[FACH(fach)];
-    if (lk) gruppen.push({ id: "lk-" + FACH(fach), art: "lk", titel: "Lernkompetenzen (überfachlich)", seite: lk.seite, lp: lk.lp.replace("/", "|"),
+    if (lk && !alt) gruppen.push({ id: "lk-" + FACH(fach), art: "lk", titel: "Lernkompetenzen (überfachlich)", seite: lk.seite, lp: lk.lp.replace("/", "|"),
       bloecke: lk.gruppen.map(g => ({ t: g.t, stufe: "", passt: true, th: g.th, qa: g.qa || [], ziele: g.l.map(t => ({ t, qa: g.qa || [] })) })) });
     const einmal = l => l.filter((x, i) => l.findIndex(y => y.t === x.t) === i);
-    return { gruppen, fw: einmal(fw), bed: einmal(bed) };
+    const fassungen = [...new Set((td?.lehrplan || []).map(id => C.Z.knoten[id]).filter(r => r && r.land === "th").map(r => String(r.key).includes("~") ? "alt" : "neu"))];
+    const name = k => { const r = (td?.lehrplan || []).map(id => C.Z.knoten[id]).find(r => r && r.land === "th" && String(r.key).includes("~") === (k === "alt")); return r?.plan?.fassung || (k === "alt" ? "alt" : "neu"); };
+    return { gruppen, fw: einmal(fw), bed: einmal(bed), alt, fassungen: fassungen.length > 1 ? [["alt", name("alt")], ["neu", name("neu")]] : [] };
   }
 
   /* ---------- Werkstatt (Seitenfenster) ---------- */
@@ -236,18 +270,21 @@
     await laden();
     const { esc, IC, $, $$, sLink, C } = L();
     document.querySelector(".zw")?.remove();
-    const fach = FACH(o.fach || "sachunterricht"), prf = PRF(fach);
+    const fach = FACH(o.fach || "sachunterricht"), prf = PRF(fach), haupt = o.art === "haupt", modusStart = modus();
+    const SM = LZ.seminar;
     const meta = structuredClone(o.meta || {});
     /* gespeicherte Bausteine nur nutzen, wenn der Text seitdem nicht von Hand geändert wurde */
-    const teile = meta.teile && (!norm(o.text) || satz({ form: "k", ...meta.teile }) === norm(o.text)) ? { form: "k", ...meta.teile } : zerlegen(o.text || "");
+    const teile = meta.teile && (!norm(o.text) || satz({ form: "k", ...meta.teile }) === norm(o.text)) ? { form: "k", ...meta.teile } : zerlegen(o.text || "", SEM() && haupt && !!norm(o.text));
+    const semSubj = () => { try { return JSON.parse(localStorage.getItem("gsp.planung.subjSem") || "{}")[fach] || SM.subj.fach[fach]; } catch { return SM.subj.fach[fach]; } };
     const merkForm = (() => { try { return JSON.parse(localStorage.getItem("gsp.planung.form") || "{}")[fach]; } catch { return null; } })();
     if (!o.text && !meta.teile) {
       Object.assign(teile, { subj: (() => { try { return JSON.parse(localStorage.getItem("gsp.planung.subj")) || "Die Kinder"; } catch { return "Die Kinder"; } })() });
       teile.form = merkForm || prf.form;
+      if (SEM()) { teile.subj = semSubj(); teile.form = haupt && fach === "mathe" ? "s" : "k"; }
     }
     meta.diff ||= {};
     if (fach === "mathe" && meta.kb && !meta.pk) meta.pk = [meta.kb]; // ältere Einordnung (KMK-Kompetenzbereich) übernehmen
-    const LP = lehrplan(o.td, C, fach, o.klasse);
+    let LP = lehrplan(o.td, C, fach, o.klasse);
     if (fach === "mathe" && !meta.leitidee) { const li = LP.gruppen.find(g => g.leitidee)?.leitidee; if (li && LZ.mathe.leitideen.liste.includes(li)) meta.leitidee = li; }
     if (fach === "deutsch" && !meta.kb) { const kb = LP.gruppen.find(g => g.kb)?.kb; if (kb) meta.kb = kb; }
     const lpUebernehmen = (g, b, x) => {
@@ -257,6 +294,7 @@
       if (b.daw) meta.daw = b.daw;
       if (g.leitidee && LZ.mathe.leitideen.liste.includes(g.leitidee)) meta.leitidee = g.leitidee;
       if (g.kb) meta.kb = g.kb;
+      if (g.lb) meta.lb = g.lb; else delete meta.lb;
       meta.quelle = { id: g.id, t: x.t };
     };
     /* Ziel ohne Einordnung: Vorschlag aus dem Verb; stammt der Text wörtlich aus dem Lehrplan, auch Bezug und Kompetenzbereich */
@@ -301,30 +339,41 @@
         + `<div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div>`;
     };
 
+    /* Bausteine der Seminare: im Fach passende zuerst, der Rest unter „alle“ (Zuordnung zu Fächern: eigene Sortierung, Wortlaut der Quelle) */
+    const semChips = (liste, art, knopf) => { const pass = fuerFach(liste, fach), da = [...pass.filter(x => x.some(Array.isArray)), ...pass.filter(x => !x.some(Array.isArray))], rest = liste.filter(x => !pass.includes(x));
+      return da.map(knopf).join("") + (rest.length ? (semAlle[art] ? rest.map(knopf).join("") : "") + `<button class="zw-chip zw-alle" data-semalle="${art}">${semAlle[art] ? "weniger" : `alle ${liste.length}`}</button>` : ""); };
+    const semOps = () => `<div class="zw-op-g sem"><span data-tip="${esc(SM.erfurt.name)}: Mögliche Operatoren für Zielformulierungen">Erfurt</span>${semChips(SM.erfurt.op, "eop", ([v, t]) => opKnopf(v, `data-tip="${esc(t)}"`))}${sLink(SM.erfurt.buch, SM.erfurt.seite, SM.erfurt.name + ": Mögliche Operatoren für Zielformulierungen")}</div>
+      <div class="zw-op-g sem"><span data-tip="${esc(SM.nt.name)}: mögliche Verhaltenskomponenten (Operatoren)">Nordthür.</span>${semChips(SM.nt.op, "nop", ([v]) => opKnopf(v))}${sLink(SM.nt.buch, SM.nt.seite, SM.nt.name + ": mögliche Verhaltenskomponenten (Operatoren), S. " + SM.nt.seiteOp)}</div>`;
+    const opsBlock = () => !SEM() ? ops() : semOps() + (["schulgarten", "werken"].includes(fach) ? ops() : `<details class="zw-weitere-ops"><summary>${fach === "sachunterricht" ? "Weitere Operatoren" : "Lehrplan und Bildungsstandards"}</summary>${ops()}</details>`);
+    const kompAn = id => id === "sesoko" ? (meta.th || []).some(x => x === "selbst" || x === "sozial") : (meta.th || []).includes(id);
+
     /* Einordnung je Fach: wichtige Zeilen offen, der Rest unter „Weitere Einordnung“ */
     const einordnung = () => {
-      const th = zeile("Kompetenzmodell", chips(LZ.thModell.liste, meta.th || [], "th"), lpLink(thLp[0], thLp[1], "Thüringer Lehrplan: Lernkompetenzen"), LZ.thModell.tip);
+      /* Lernbereiche der älteren Lehrplanfassung (z. B. Deutsch 2010: fünf Lernbereiche) */
+      const lbZeile = () => { const k = fach === "deutsch" ? "kb" : "lb", l = [...new Set(Object.values(C.Z.knoten).filter(r => r.land === "th" && r.fach === fach && String(r.key).includes("~") && !/Kompetenzentwicklung/.test(r.bereich || "")).map(r => String(r.bereich || "").replace(/^Lernbereich:?\s+/, "")))];
+        return zeile("Lernbereich", chips(l.map(x => [x, x]), meta[k], k), ""); };
+      const th = SEM() ? "" : zeile("Kompetenzmodell", chips(LZ.thModell.liste, meta.th || [], "th"), lpLink(thLp[0], thLp[1], "Thüringer Lehrplan: Lernkompetenzen"), LZ.thModell.tip);
       const dim = zeile("Dimension", chips(LZ.taxonomie.bereiche.map(b => [b.id, b.name, b.kriterium + ": " + b.stufen.join(" · ")]), meta.dim, "dim"), sLink("tlgus", LZ.taxonomie.seite, "Taxonomie von Lernzielen (Tab. 2)"));
       const qa = zeile("Querschnitt", chips(LZ.querschnitt.liste.map(([k, n]) => [k, k, n]), meta.qa || [], "qa"), lpLink(qaLp[0], qaLp[1], "Thüringer Lehrplan: Beitrag des Faches zu den Querschnittsaufgaben"));
       const abZ = f => zeile("Anforderungsbereich", chips(LZ.ab[f].liste.map(a => [a.id, a.id + " · " + (f === "mathe" ? a.name : ["Wiedergeben", "Zusammenhänge", "Reflektieren"][["I", "II", "III"].indexOf(a.id)]), a.t]), meta.ab, "ab"), lpLink(LZ.ab[f].lp, LZ.ab[f].seite, "KMK-Bildungsstandards"));
-      const faktor = () => zeile("Kompetenzfaktor", chips(LZ.faktoren.liste.map(f => [f.id, f.name, f.t]), meta.faktor, "faktor"), sLink("tlgus", LZ.faktoren.seite, "Kompetenzfaktoren nach Lauterbach"));
-      let haupt = "", mehr = "";
+      const faktor = () => SEM() ? "" : zeile("Kompetenzfaktor", chips(LZ.faktoren.liste.map(f => [f.id, f.name, f.t]), meta.faktor, "faktor"), sLink("tlgus", LZ.faktoren.seite, "Kompetenzfaktoren nach Lauterbach"));
+      let oben = "", mehr = "";
       if (fach === "mathe") {
-        haupt = zeile("Leitidee", chips(LZ.mathe.leitideen.liste.map(x => [x, x]), meta.leitidee, "leitidee"), lpLink(LZ.mathe.leitideen.lp, LZ.mathe.leitideen.seite, "Thüringer Lehrplan: Leitideen (Sachkompetenz)"))
+        oben = (LP.alt ? lbZeile() : zeile("Leitidee", chips(LZ.mathe.leitideen.liste.map(x => [x, x]), meta.leitidee, "leitidee"), lpLink(LZ.mathe.leitideen.lp, LZ.mathe.leitideen.seite, "Thüringer Lehrplan: Leitideen (Sachkompetenz)")))
           + zeile("Prozessbezogen", chips(LZ.mathe.pk.liste.map(k => [k.name, k.kurz, k.name]), meta.pk || [], "pk"), lpLink(LZ.mathe.pk.lp, "8", "Thüringer Lehrplan: prozessbezogene mathematische Kompetenzen (S. 8–9)"))
           + abZ("mathe") + th;
         mehr = dim + qa;
       } else if (fach === "deutsch") {
         const kb = LZ.deutsch.kb;
-        haupt = zeile("Lernbereich", kb.gruppen.map(g => `<span class="zw-chip-g">${esc(g.name)}</span>${chips(g.liste.map(x => [x, x]), meta.kb, "kb")}`).join(""), lpLink(kb.lp, kb.seite, "Thüringer Lehrplan Deutsch: prozessbezogene und domänenspezifische Lernbereiche"))
+        oben = (LP.alt ? lbZeile() : zeile("Lernbereich", kb.gruppen.map(g => `<span class="zw-chip-g">${esc(g.name)}</span>${chips(g.liste.map(x => [x, x]), meta.kb, "kb")}`).join(""), lpLink(kb.lp, kb.seite, "Thüringer Lehrplan Deutsch: prozessbezogene und domänenspezifische Lernbereiche")))
           + abZ("deutsch") + th;
         mehr = dim + qa;
       } else if (fach === "werken") {
         const d = LZ.werken.daw;
-        haupt = zeile("Denk- und Arbeitsweise", d.gruppen.map(g => `<span class="zw-chip-g">${esc(g.name)}</span>${chips(g.liste.map(([id, n]) => [id, n]), meta.daw, "daw")}`).join(""), lpLink(d.lp, d.seite, "Thüringer Lehrplan Werken: technische Denk- und Arbeitsweisen")) + th + dim;
+        oben = zeile("Denk- und Arbeitsweise", d.gruppen.map(g => `<span class="zw-chip-g">${esc(g.name)}</span>${chips(g.liste.map(([id, n]) => [id, n]), meta.daw, "daw")}`).join(""), lpLink(d.lp, d.seite, "Thüringer Lehrplan Werken: technische Denk- und Arbeitsweisen")) + th + dim;
         mehr = qa;
       } else {
-        haupt = faktor() + th;
+        oben = faktor() + th;
         mehr = fach === "sachunterricht"
           ? zeile("Lernbereichsübergreifend", chips(LZ.sachunterricht.lbue.liste.map(x => [x, x]), meta.lbue, "lbue"), lpLink(LZ.sachunterricht.lbue.lp, LZ.sachunterricht.lbue.seite, "Thüringer Lehrplan HSK: lernbereichsübergreifende Kompetenzen (S. 9–10)"), LZ.sachunterricht.lbue.tip)
             + zeile("DAH (Perspektivrahmen)", chips(LZ.kompetenzbereiche.sachunterricht.knoten.map(id => C.Z.knoten[id]).filter(Boolean).map(r => [r.k.id, r.k.titel.replace("/ ", "/")]), meta.dah, "dah"), `<a class="pl-s" href="#" data-pdf="pr|sachunterricht|20" data-tip="Perspektivrahmen: perspektivenübergreifende Denk-, Arbeits- und Handlungsweisen">S. 20</a>`)
@@ -332,68 +381,87 @@
           : dim + qa;
       }
       const zahl = ["dim", "qa", "lbue", "dah"].filter(k => mehr.includes(`data-${k}=`) && (Array.isArray(meta[k]) ? meta[k].length : meta[k]) && !(k === "dim" && !meta.dimFest)).length;
-      return `<section class="zw-b"><h4>Einordnung</h4>${haupt}
+      return `<section class="zw-b"><h4>Einordnung</h4>${oben}
         ${mehr ? `<details class="zw-weiter" ${weiterAuf ? "open" : ""}><summary>Weitere Einordnung${zahl ? ` <i>${zahl}</i>` : ""}</summary>${mehr}</details>` : ""}
-        ${meta.faktor && MITFAKTOR(fach) ? `<div class="zw-bsp"><i>Beispiel bei Blumberg:</i> ${esc(LZ.faktoren.liste.find(f => f.id === meta.faktor).bsp)}</div>` : ""}
+        ${meta.faktor && MITFAKTOR(fach) && !SEM() ? `<div class="zw-bsp"><i>Beispiel bei Blumberg:</i> ${esc(LZ.faktoren.liste.find(f => f.id === meta.faktor).bsp)}</div>` : ""}
       </section>`;
     };
 
     const lehrplanHtml = () => {
       if (!LP.gruppen.length) return "";
       const badge = a => a === "th" ? "TH" : a === "kmk" ? "KMK" : a === "pr" ? "PR" : "TH";
-      return `<section class="zw-b"><h4>Aus dem Lehrplan${o.klasse ? ` <small>Klasse ${esc(o.klasse)}</small>` : ""}</h4><div class="zw-lp">${LP.gruppen.map((g, gi) => `<details ${g.art === "lk" ? 'class="lk"' : ""}><summary><i>${badge(g.art)}</i>${esc(g.titel)}<small>S. ${esc(g.seite)}</small></summary>
+      return `<section class="zw-b"><h4>Aus dem Lehrplan${o.klasse ? ` <small>Klasse ${esc(o.klasse)}</small>` : ""}${LP.fassungen.length ? `<span class="pl-seg zw-seg zw-rechts">${LP.fassungen.map(([k, n]) => `<button data-lpf="${k}" class="${(LP.alt ? "alt" : "neu") === k ? "an" : ""}">${esc(n)}</button>`).join("")}</span>` : ""}</h4><div class="zw-lp">${LP.gruppen.map((g, gi) => `<details ${g.art === "lk" ? 'class="lk"' : ""}><summary><i>${badge(g.art)}</i>${esc(g.titel)}<small>S. ${esc(g.seite)}</small></summary>
         ${g.bloecke.map((b, bi) => `<div class="zw-lp-b ${b.passt ? "" : "anders"}">${b.t ? `<div class="zw-lp-t">${esc(b.t)}</div>` : ""}
           ${b.ziele.map((x, j) => `<button class="zw-lp-e ${x.unter ? "unter" : ""}" data-lp="${gi}|${bi}|${j}">${esc(x.t)}${x.fak ? ` <em class="zw-tag" data-tip="fakultativ">fak.</em>` : ""}${(x.qa || []).map(q => ` <em class="zw-tag">${esc(q)}</em>`).join("")}</button>`).join("")}</div>`).join("")}</details>`).join("")}</div></section>`;
     };
 
+    const pr = () => pruefen(satz(teile), fach, { art: o.art, meta: { ...meta, teile } });
     const pruefHtml = c => c.map(x => `<span class="zw-p ${x.ok ? "ok" : ""} ${x.opt ? "opt" : ""}" data-tip="${esc(x.tip)}">${x.ok ? "✓" : x.opt ? "○" : "!"} ${esc(x.name)}</span>`).join("")
-      + sLink("tlgus", MITFAKTOR(fach) ? "177" : "176", MITFAKTOR(fach) ? "Blumberg: Lernzielformulierung im Sachunterricht" : "Mager: Tätigkeit, Bedingungen, Beurteilungsmaßstab");
+      + (SEM() ? sLink(SM.komponenten.buch, SM.komponenten.seite, SM.komponenten.tip) : sLink("tlgus", MITFAKTOR(fach) ? "177" : "176", MITFAKTOR(fach) ? "Blumberg: Lernzielformulierung im Sachunterricht" : "Mager: Tätigkeit, Bedingungen, Beurteilungsmaßstab"));
     const zeichne = () => {
-      const c = pruefen(satz(teile), fach);
-      const fw = fach === "mathe" ? LP.fw.filter(x => passtStufe(x.stufe, o.klasse)) : [];
+      const c = pr(), sem = SEM();
       const lpBed = LP.bed.filter(x => passtStufe(x.stufe, o.klasse));
-      rumpf.innerHTML = `
-        <div class="zw-satz">${vorschau(teile)}</div>
-        <div class="zw-pruef">${pruefHtml(c)}</div>
-        ${quelleChip()}
-        <section class="zw-b"><h4>Wer</h4><div class="zw-wer"><div class="zw-chips">${chips(LZ.satzanfang.map(x => [x.replace(/ können$/, ""), x.replace(/ können$/, "")]), teile.subj.replace(/ können$/, ""), "subj")}</div>
-          <div class="pl-seg zw-seg zw-form">${["k", "i"].map(k => `<button data-form="${k}" class="${(teile.form || "k") === k ? "an" : ""}" data-tip="${esc(LZ.satzform[k].tip)}">${esc(LZ.satzform[k].name)}</button>`).join("")}</div></div></section>
-        <section class="zw-b"><h4>Was <small>Inhalt</small></h4>${feld("inhalt", fach === "mathe" ? "z. B. Einmaleinsaufgaben" : "z. B. drei Überwinterungsformen")}${norm(teile.nach) ? `<div class="zw-nach"><span>nach dem Operator</span>${feld("nach", ", warum …")}</div>` : ""}
-          ${fw.length ? `<div class="zw-fw"><span data-tip="${esc(LZ.mathe.fachwortschatz.tip)}">Fachwortschatz</span>${fw.map(x => `<button class="zw-chip" data-fw="${esc(x.t)}">${esc(x.t)}</button>`).join("")}</div>` : ""}</section>
-        <section class="zw-b"><h4>Tun <small>Operator</small></h4>${feld("op", fach === "schulgarten" ? "z. B. Freude empfinden" : "z. B. unterscheiden")}<div class="zw-ops">${ops()}</div></section>
-        <section class="zw-b"><h4>Woran man es sieht <small>, indem sie …</small>${MITFAKTOR(fach) ? sLink("tlgus", "178", "„indem“ als Formulierungshilfe") : ""}</h4>${feld("indem", "z. B. die Tiere den Formen zuordnen und ihre Wahl begründen")}</section>
-        <div class="zw-zwei">
-          <section class="zw-b"><h4>Bedingung <small>Mager</small></h4>${feld("bed", fach === "mathe" ? "z. B. im Zahlenraum bis 100" : "z. B. mithilfe von Bildkarten")}
-            <div class="zw-chips klein">${[...lpBed.map(x => x.t), "mithilfe von", "anhand", "in Partnerarbeit", "ohne Hilfe", "nach Anleitung"].map(b => `<button class="zw-chip" data-plus="bed" data-wert="${esc(b)}">${esc(b)}</button>`).join("")}</div></section>
-          <section class="zw-b"><h4>Maßstab <small>Mager</small></h4>${feld("mass", "z. B. mindestens drei")}
-            <div class="zw-chips klein">${["mindestens", "fehlerfrei", "vollständig", "selbstständig", "in eigenen Worten"].map(b => `<button class="zw-chip" data-plus="mass" data-wert="${esc(b)}">${esc(b)}</button>`).join("")}</div></section>
-        </div>
-        ${einordnung()}
-        <section class="zw-b"><h4>Differenzierung ${sLink("tlgus", "175", "zielgleich/zieldifferent")}</h4>
+      const modusSeg = `<span class="pl-seg zw-seg zw-rechts">${["sem", "uni"].map(k => `<button data-modus="${k}" class="${modus() === k ? "an" : ""}" data-tip="${esc(SM.modus[k].tip)}">${esc(SM.modus[k].name)}</button>`).join("")}</span>`;
+      const subjJetzt = norm(teile.subj).replace(/ (können|kann)$/i, "");
+      const wer = sem
+        ? `<section class="zw-b"><h4>${haupt ? "Form" : "Wer"}${modusSeg}</h4><div class="zw-chips">${haupt ? `<button class="zw-chip ${teile.form === "s" ? "an" : ""}" data-form="s">Stichpunkt</button>` : ""}${SM.subj.liste.map(x => `<button class="zw-chip ${teile.form !== "s" && subjJetzt === x ? "an" : ""}" data-subj="${esc(x)}">${esc(x)} ${EINZAHL(x) ? "kann" : "können"}</button>`).join("")}</div></section>`
+        : `<section class="zw-b"><h4>Wer${modusSeg}</h4><div class="zw-wer"><div class="zw-chips">${chips(LZ.satzanfang.map(x => [x.replace(/ können$/, ""), x.replace(/ können$/, "")]), teile.subj.replace(/ können$/, ""), "subj")}</div>
+          <div class="pl-seg zw-seg zw-form">${["k", "i"].map(k => `<button data-form="${k}" class="${(teile.form || "k") === k ? "an" : ""}" data-tip="${esc(LZ.satzform[k].tip)}">${esc(LZ.satzform[k].name)}</button>`).join("")}</div></div></section>`;
+      const ntLink = n => sLink(SM.nt.buch, SM.nt.seite, `${SM.nt.name}: mögliche ${n}`);
+      const plusKnopf = (k, b) => `<button class="zw-chip" data-plus="${k}" data-wert="${esc(b)}">${esc(b)}</button>`;
+      const bedQual = sem
+        ? `<div class="zw-zwei">
+          <section class="zw-b"><h4>Bedingung <small>womit? wodurch?</small>${ntLink("Bedingungskomponenten")}</h4>${feld("bed", "")}
+            <div class="zw-chips klein">${lpBed.map(x => plusKnopf("bed", x.t)).join("")}${semChips(SM.nt.bed, "bed", ([b]) => plusKnopf("bed", b))}</div></section>
+          <section class="zw-b"><h4>Qualität <small>wie?</small>${ntLink("Qualitätskomponenten")}</h4>${feld("mass", "")}
+            <div class="zw-chips klein">${semChips(SM.nt.qual, "qual", ([b]) => plusKnopf("mass", b))}</div></section>
+        </div>` : null;
+      const indemBsp = sem ? (SM.indem.bsp[fach] ? "z. B. " + SM.indem.bsp[fach] : "") : "z. B. die Tiere den Formen zuordnen und ihre Wahl begründen";
+      const kompetenz = sem && !haupt ? `<section class="zw-b"><h4>Kompetenz${sLink(SM.kompetenz.buch, SM.kompetenz.seite, SM.kompetenz.tip)}</h4><div class="zw-chips">${SM.kompetenz.liste.map(([id, k, n]) => `<button class="zw-chip ${kompAn(id) ? "an" : ""}" data-komp="${id}" data-tip="${esc(n)}">${esc(k)}</button>`).join("")}</div></section>` : "";
+      const fw = fach === "mathe" ? LP.fw.filter(x => passtStufe(x.stufe, o.klasse)) : [];
+      const was = `<section class="zw-b"><h4>Was <small>Inhalt</small></h4>${feld("inhalt", fach === "mathe" ? "z. B. Einmaleinsaufgaben" : "z. B. drei Überwinterungsformen")}${norm(teile.nach) ? `<div class="zw-nach"><span>nach dem Operator</span>${feld("nach", ", warum …")}</div>` : ""}
+          ${fw.length ? `<div class="zw-fw"><span data-tip="${esc(LZ.mathe.fachwortschatz.tip)}">Fachwortschatz</span>${fw.map(x => `<button class="zw-chip" data-fw="${esc(x.t)}">${esc(x.t)}</button>`).join("")}</div>` : ""}</section>`;
+      const tun = `<section class="zw-b"><h4>Tun <small>Operator</small></h4>${feld("op", fach === "schulgarten" ? "z. B. Freude empfinden" : "z. B. unterscheiden")}<div class="zw-ops">${sem && haupt ? "" : opsBlock()}</div></section>`;
+      const indem = `<section class="zw-b"><h4>Woran man es sieht <small>, ${esc(indemKopf(teile))}…</small>${sem ? sLink(SM.indem.buch, SM.indem.seite, "Beispiel einer Zielformulierung mit „indem“ (Startseminar Deutsch)") : MITFAKTOR(fach) ? sLink("tlgus", "178", "„indem“ als Formulierungshilfe") : ""}</h4>${feld("indem", indemBsp)}</section>`;
+      const diff = `<section class="zw-b"><h4>Differenzierung ${sLink("tlgus", "175", "zielgleich/zieldifferent")}</h4>
           <div class="pl-seg zw-seg"><button data-diff="0" class="${meta.diff.an ? "" : "an"}">zielgleich</button><button data-diff="1" class="${meta.diff.an ? "an" : ""}">zieldifferent</button></div>
-          ${meta.diff.an ? `<div class="zw-diff"><span>Basis</span><div contenteditable="plaintext-only" class="zw-ein" data-d="basis" data-leer="Die Kinder können …">${esc(meta.diff.basis || "")}</div>
-            <span>Erweitert</span><div contenteditable="plaintext-only" class="zw-ein" data-d="erw" data-leer="Die Kinder können …">${esc(meta.diff.erw || "")}</div></div>` : ""}
-        </section>
-        ${lehrplanHtml()}`;
+          ${meta.diff.an ? `<div class="zw-diff"><span>Basis</span><div contenteditable="plaintext-only" class="zw-ein" data-d="basis" data-leer="${esc(platzhalter(fach))}">${esc(meta.diff.basis || "")}</div>
+            <span>Erweitert</span><div contenteditable="plaintext-only" class="zw-ein" data-d="erw" data-leer="${esc(platzhalter(fach))}">${esc(meta.diff.erw || "")}</div></div>` : ""}
+        </section>`;
+      const kopf = `<div class="zw-satz">${vorschau(teile)}</div>
+        <div class="zw-pruef">${pruefHtml(c)}</div>
+        ${quelleChip()}`;
+      /* Studienseminar, Hauptziel: Hauptanliegen mit Lehrplanbezug – Lehrplan direkt oben, ohne Bedingung/Qualität/indem */
+      rumpf.innerHTML = sem && haupt ? `${kopf}${wer}${lehrplanHtml()}${was}${tun}${einordnung()}`
+        : `${kopf}${wer}${was}${tun}${indem}
+        ${bedQual || `<div class="zw-zwei">
+          <section class="zw-b"><h4>Bedingung <small>Mager</small></h4>${feld("bed", fach === "mathe" ? "z. B. im Zahlenraum bis 100" : "z. B. mithilfe von Bildkarten")}
+            <div class="zw-chips klein">${[...lpBed.map(x => x.t), "mithilfe von", "anhand", "in Partnerarbeit", "ohne Hilfe", "nach Anleitung"].map(b => plusKnopf("bed", b)).join("")}</div></section>
+          <section class="zw-b"><h4>Maßstab <small>Mager</small></h4>${feld("mass", "z. B. mindestens drei")}
+            <div class="zw-chips klein">${["mindestens", "fehlerfrei", "vollständig", "selbstständig", "in eigenen Worten"].map(b => plusKnopf("mass", b)).join("")}</div></section>
+        </div>`}
+        ${kompetenz}${einordnung()}${diff}${lehrplanHtml()}`;
     };
     const vorschau = t => {
       const s = satz(t), leer = k => `<span class="t-${k} leer">${{ inhalt: "Inhalt", op: "Operator" }[k]}</span>`;
+      if (t.form === "s" && !norm(t.inhalt) && !norm(t.op)) return `${leer("inhalt")} ${leer("op")}`;
       if (!norm(t.inhalt) && !norm(t.op)) return t.form === "i" ? `${esc(norm(t.subj).replace(/\s+können$/i, "") || "Die Kinder")} ${leer("op")} ${leer("inhalt")}.` : `${esc(s.replace(/\.$/, ""))} ${leer("inhalt")} ${leer("op")}.`;
       /* Teile im fertigen Satz einfärben: Bedingung, Maßstab, Inhalt, Operatorwörter, Nachsatz, „indem“ */
       let h = esc(s);
       const mark = (txt, k, hinten) => { const x = esc(norm(txt)); if (!x) return; const i = hinten ? h.lastIndexOf(x) : h.indexOf(x); if (i >= 0) h = h.slice(0, i) + `<span class="t-${k}">${x}</span>` + h.slice(i + x.length); };
-      mark(t.indem ? "indem sie " + norm(t.indem).replace(/[.]$/, "") : "", "indem");
+      mark(t.indem ? indemKopf(t) + norm(t.indem).replace(/[.]$/, "") : "", "indem");
       mark(t.bed, "bed"); mark(t.mass, "mass");
       mark(norm(t.inhalt).replace(/^sich\s+/i, ""), "inhalt"); mark(norm(t.nach).replace(/^,\s*/, ""), "inhalt");
       if (t.form === "i" && satzIndikativ(t)) { const oz = opZerlegen(t.op); const f = oz.verben.map(finit); mark(f.map(x => x.fin).join(` ${oz.konj} `), "op"); mark(oz.obj, "op"); if (f.length === 1 && f[0].teil) { const tl = esc(f[0].teil) + "."; if (h.endsWith(tl)) h = h.slice(0, -tl.length) + `<span class="t-op">${esc(f[0].teil)}</span>.`; } }
       else mark(t.op, "op", true);
-      if (!norm(t.inhalt)) h = h.replace(/(können|kinder|schüler)(\s)/i, `$1$2${leer("inhalt")} `);
+      if (t.form === "s") { if (!norm(t.inhalt)) h = leer("inhalt") + " " + h; if (!norm(t.op)) h += " " + leer("op"); return h; }
+      if (!norm(t.inhalt)) h = h.replace(/(können|kann|kinder|schüler)(\s)/i, `$1$2${leer("inhalt")} `);
       if (!norm(t.op)) h = h.replace(/\.$/, ` ${leer("op")}.`);
       return h;
     };
-    const vorschauNeu = () => { $(".zw-satz", el).innerHTML = vorschau(teile); $(".zw-pruef", el).innerHTML = pruefHtml(pruefen(satz(teile), fach)); };
+    const vorschauNeu = () => { $(".zw-satz", el).innerHTML = vorschau(teile); $(".zw-pruef", el).innerHTML = pruefHtml(pr()); };
     zeichne();
-    const zu = () => { el.classList.remove("auf"); setTimeout(() => el.remove(), 180); document.removeEventListener("keydown", taste, true); };
+    const zu = () => { if (modus() !== modusStart) o.beiModus?.(); el.classList.remove("auf"); setTimeout(() => el.remove(), 180); document.removeEventListener("keydown", taste, true); };
     const taste = e => { if (e.key === "Escape" && !document.querySelector(".pdl-pop")) { e.stopPropagation(); zu(); } };
     document.addEventListener("keydown", taste, true);
     el.addEventListener("toggle", e => { if (e.target.matches?.(".zw-weiter")) weiterAuf = e.target.open; }, true);
@@ -403,17 +471,29 @@
     });
     const umschalten = (feldName, wert) => { const l = meta[feldName] || []; meta[feldName] = l.includes(wert) ? l.filter(x => x !== wert) : [...l, wert]; };
     el.addEventListener("click", e => {
-      const z = e.target.closest("[data-subj],[data-form],[data-op],[data-opm],[data-plus],[data-fw],[data-dim],[data-ab],[data-kb],[data-pk],[data-leitidee],[data-faktor],[data-dah],[data-lbue],[data-daw],[data-th],[data-qa],[data-diff],[data-lp],[data-qweg],[data-zu],[data-ok],.zw-x,.zw-grund");
+      const z = e.target.closest("[data-subj],[data-form],[data-modus],[data-komp],[data-semalle],[data-lpf],[data-lb],[data-op],[data-opm],[data-plus],[data-fw],[data-dim],[data-ab],[data-kb],[data-pk],[data-leitidee],[data-faktor],[data-dah],[data-lbue],[data-daw],[data-th],[data-qa],[data-diff],[data-lp],[data-qweg],[data-zu],[data-ok],.zw-x,.zw-grund");
       if (!z) return;
       const d = z.dataset;
       if (z.matches(".zw-x,.zw-grund,[data-zu]")) { zu(); return; }
       if ("ok" in d) {
         const s = norm(teile.inhalt) || norm(teile.op) || norm(teile.nach) ? satz(teile) : ""; meta.teile = { ...teile };
-        try { localStorage.setItem("gsp.planung.subj", JSON.stringify(teile.subj)); const f = JSON.parse(localStorage.getItem("gsp.planung.form") || "{}"); f[fach] = teile.form; localStorage.setItem("gsp.planung.form", JSON.stringify(f)); } catch { }
+        try {
+          if (SEM()) { if (teile.form !== "s" && SM.subj.liste.includes(norm(teile.subj))) { const f = JSON.parse(localStorage.getItem("gsp.planung.subjSem") || "{}"); f[fach] = norm(teile.subj); localStorage.setItem("gsp.planung.subjSem", JSON.stringify(f)); } }
+          else { localStorage.setItem("gsp.planung.subj", JSON.stringify(teile.subj)); const f = JSON.parse(localStorage.getItem("gsp.planung.form") || "{}"); f[fach] = teile.form; localStorage.setItem("gsp.planung.form", JSON.stringify(f)); }
+        } catch { }
         o.speichern(s, meta); zu(); return;
       }
-      if (d.subj) teile.subj = d.subj;
-      else if (d.form) teile.form = d.form;
+      if (d.subj) { teile.subj = d.subj; if (SEM()) teile.form = "k"; }
+      else if (d.form) { teile.form = d.form; if (d.form !== "s" && !norm(teile.subj)) teile.subj = semSubj(); }
+      else if (d.modus) {
+        lsSetz("gsp.planung.zielmodus", d.modus);
+        if (d.modus === "sem") { if (teile.form === "i") teile.form = "k"; if (!SM.subj.liste.includes(norm(teile.subj))) teile.subj = semSubj(); }
+        else { if (teile.form === "s") teile.form = "k"; if (EINZAHL(teile.subj) || !norm(teile.subj)) teile.subj = "Die Kinder"; }
+      }
+      else if (d.komp) { const l = new Set(meta.th || []); const ids = d.komp === "sesoko" ? ["selbst", "sozial"] : [d.komp]; const an = ids.some(x => l.has(x)); ids.forEach(x => an ? l.delete(x) : l.add(x)); meta.th = [...l]; }
+      else if (d.semalle) semAlle[d.semalle] = !semAlle[d.semalle];
+      else if (d.lpf) { lsSetz("gsp.planung.lpfassung", d.lpf); LP = lehrplan(o.td, C, fach, o.klasse); }
+      else if (d.lb) meta.lb = meta.lb === d.lb ? "" : d.lb;
       else if (d.opm) opsModus = d.opm;
       else if (d.op) {
         teile.op = d.op; Object.assign(meta, einordnen(d.op, fach));
@@ -448,6 +528,17 @@
     if (!o.text) setTimeout(() => $('[data-k="inhalt"]', el)?.focus(), 200);
   }
 
+  /* ---------- Studienseminar: Platzhalter, Kürzel, Lernbereich ---------- */
+  const platzhalter = fach => { if (!LZ || !SEM()) return "Die Kinder können …"; let s2 = LZ.seminar.subj.fach[FACH(fach)]; try { s2 = JSON.parse(localStorage.getItem("gsp.planung.subjSem") || "{}")[FACH(fach)] || s2; } catch { } return `${s2} ${EINZAHL(s2) ? "kann" : "können"} …`; };
+  const kuerzel = meta => { const th = new Set(meta?.th || []), k = []; if (th.has("sach")) k.push("SaKo"); if (th.has("methode")) k.push("MeKo"); if (th.has("selbst") || th.has("sozial")) k.push("SeSoKo"); return k.join(", "); };
+  /* Lernbereich bzw. Leitidee eines Ziels mit Lehrplanseite; „zitat“: Wortlaut des Lehrplans steht noch im Ziel */
+  function bereich(meta, text, fach) {
+    const C = L().C, f = FACH(fach), r = meta?.quelle ? C?.Z.knoten[meta.quelle.id] : null;
+    const name = f === "mathe" ? (meta?.lb || (meta?.leitidee ? "Leitidee " + meta.leitidee : "")) : f === "deutsch" ? (meta?.kb || "") : (meta?.lb || (r && r.land === "th" ? String(r.bereich || "") : ""));
+    const zitat = !!meta?.quelle?.t && norm(text).toLowerCase().includes(norm(meta.quelle.t).toLowerCase());
+    return { name, seite: r && r.land === "th" ? r.k.seite : "", lp: r && r.land === "th" ? `${r.land}|${r.key}` : "", zitat };
+  }
+
   /* ---------- Kurzform der Einordnung für Exporte ---------- */
   const thName = th => {
     if (!th?.length) return "";
@@ -469,9 +560,18 @@
   }
 
   /* ---------- Abdeckung: welche Kompetenzbereiche die Ziele zusammen ansprechen (Blumberg S. 173: nicht immer alle) ---------- */
-  function abdeckung(ziele, fach) {
+  function abdeckung(ziele, fach, x = {}) {
     if (!LZ) return "";
     const f = FACH(fach), { esc } = L();
+    if (SEM()) {
+      /* Studienseminar: SaKo-Pflicht bei den Teilzielen; Mathe: i. d. R. zwei allgemeine mathematische Kompetenzen; Deutsch: beide Lernbereiche auf Teilzielebene */
+      const SM = LZ.seminar, tz = ziele.slice(x.haupt ?? 1).filter(z => norm(z.text)), out = [];
+      const p = (ok, opt, name, tip) => `<span class="zw-p ${ok ? "ok" : ""} ${opt ? "opt" : ""}" data-tip="${esc(tip)}">${ok ? "✓" : opt ? "○" : "!"} ${esc(name)}</span>`;
+      if (tz.length) out.push(p(tz.some(z => (z.meta?.th || []).includes("sach")), false, "SaKo", SM.kompetenz.tip));
+      if (f === "mathe" && x.amk) out.push(p(x.amk.length >= 2, true, `${Math.min(x.amk.length, 2)} von 2 Kompetenzen`, SM.mathe.amk.tip));
+      if (f === "deutsch" && x.lb?.filter(Boolean).length === 2 && tz.length) out.push(p(x.lb.every(b => tz.some(z => z.meta?.kb === b)), false, "beide Lernbereiche in Teilzielen", SM.deutsch.hz.tz));
+      return out.length ? `<div class="zw-abd sem">${out.join("")}</div>` : "";
+    }
     const da = ziele.filter(z => norm(z.text));
     if (!da.length) return "";
     const metas = da.map(z => { const m = { ...(z.meta || {}) }; if (!m.faktor && !m.pk && !m.kb && !m.daw) Object.assign(m, Object.fromEntries(Object.entries(einordnen(zerlegen(z.text).op, f)).filter(([k]) => !(k in m)))); return m; });
@@ -489,5 +589,5 @@
     return `<div class="zw-abd"><span class="zw-abd-g" data-tip="${esc(tip)}">${pills(gruppe)}</span><span class="zw-abd-g" data-tip="${esc(ohneSach ? "Studienseminar: Eine Sachkompetenz muss bei den Teilzielen enthalten sein" : LZ.thModell.tip)}">${thHtml}</span>${ohneSach ? L().sLink("ref-ma-hinweise-unterrichtsplanung", "4", "Hinweise zur Unterrichtsplanung: eine SaKo muss zwingend enthalten sein") : ""}</div>`;
   }
 
-  window.ZielWerkstatt = { laden, oeffnen, pruefen, ring, kernOk, zerlegen, satz, etikett, abdeckung, thName, get LZ() { return LZ; } };
+  window.ZielWerkstatt = { laden, oeffnen, pruefen, ring, kernOk, zerlegen, satz, etikett, abdeckung, thName, sem: SEM, platzhalter, kuerzel, bereich, get LZ() { return LZ; } };
 })();

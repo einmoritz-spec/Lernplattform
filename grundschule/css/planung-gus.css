@@ -473,3 +473,31 @@
 @media (max-width:700px){.pl-zeb-z{grid-template-columns:1fr;gap:4px}}
 .pl-u-kz{margin:0 0 6px;font-style:italic}.pl-u-kz small{display:block;font-style:normal;color:#777;font-size:8pt;font-weight:700}
 .zw-chip{text-align:left}
+
+/* ---------- Zielformulierung nach Studienseminar: zwei Hauptziele, Kürzel, Bausteine ---------- */
+.zw-b h4 .zw-rechts{margin-left:auto;text-transform:none;letter-spacing:0;font-size:11.5px;align-self:center}
+.zw-b h4 .zw-rechts+.pl-s{margin-left:6px}
+.zw-op-g.sem{align-items:center}
+.zw-op-g.sem>span{min-width:62px}
+.zw-op-g.sem+.zw-op-g.sem{margin-top:8px}
+.zw-op-g.sem .pl-s{margin-left:2px}
+.zw-op-g.sem+.zw-weitere-ops,.zw-op-g.sem+.zw-op-g:not(.sem){margin-top:8px}
+.zw-chip.zw-alle,.zw-op-g .zw-alle{border-style:dashed;color:var(--hell)}
+.zw-abd.sem{gap:5px}
+.pl-lz{container-type:inline-size}
+.pl-hz{display:grid;gap:0 16px}
+.pl-hz>div{min-width:0}
+@container (min-width:600px){.pl-lz.zwei-hz .pl-hz{grid-template-columns:1fr 1fr}}
+.pl-lb{display:flex;align-items:baseline;gap:6px;margin:0 0 2px;font-size:12.5px;line-height:1.35}
+.pl-lb b{font-weight:800;color:var(--f)}
+.pl-lb small{color:var(--hell);font-weight:700;font-size:11.5px}
+.pl-lb .pl-s{margin-left:auto;white-space:nowrap}
+.pl-lz-kz{display:flex;align-items:baseline;gap:6px}
+.pl-lz-kz i{font-style:normal;text-transform:none;letter-spacing:0;font-weight:700}
+.pl-lz-kz .pl-s{margin-left:auto;text-transform:none;letter-spacing:0}
+.pl-amk{margin:2px 0 4px}
+.pl-lz .pl-ziel .pl-tz-m{flex:none;display:flex;gap:5px;align-items:center;padding-top:5px}
+.pl-tz-k,.pl-tz-lb{font-style:normal;font-size:10.5px;font-weight:800;white-space:nowrap;border-radius:4px;line-height:1.5}
+.pl-tz-k{color:var(--f);background:color-mix(in srgb,var(--f) 11%,var(--karte));padding:0 5px}
+.pl-tz-lb{position:relative;color:var(--hell)}
+@container (max-width:460px){.pl-lz .pl-ziel.pl-tz.mit-lb{flex-wrap:wrap}.pl-lz .pl-ziel.pl-tz.mit-lb>div{flex:1 1 0;min-width:60%}.pl-lz .pl-ziel.pl-tz.mit-lb .pl-tz-m{order:9;flex-basis:100%;padding:0 0 4px 24px}}

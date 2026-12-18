@@ -73,7 +73,9 @@ Für alle Fächer gleich (Studienseminar): Einstieg ≠ Begrüßungsritual/Stund
 - Ohne Thema: Fach-Auswahl in der Stunde (Chips Ma/De/SU/SG/Werken), gespeichert in `p.fach`; Werkstatt bekommt `p.fach`, nie mehr stilles „sachunterricht“.
 - Einheit: dasselbe.
 
-### Etappe 2 – Lernziel-Werkstatt im Studienseminar-Modus
+### Etappe 2 – Lernziel-Werkstatt im Studienseminar-Modus – erledigt 18. Dez. 2026
+- Umgesetzt: Modus-Schalter (gsp.planung.zielmodus, Standard „sem“), Satzanfang wählbar (Standard je Fachseminar, gemerkt je Fach), Hauptziel als Stichpunkt, Prüfung nach vier Komponenten + Kompetenz, „abrechenbar“ (Nordthüringen-Liste; mit „indem“ gilt der Operator als abrechenbar, wie im Beispiel des Startseminars Deutsch „hörend verstehen, indem …“), Bausteine in `daten/lernziele.json` → `seminar` (Fach-Zuordnung von ihm freigegeben; „nachspuren“ korrigiert, drei Qualitäts-Einträge weggelassen, „frei Hand“ und „mit Lineal / Dreieck“ als Bedingung bei Mathe/Werken), Kompetenz-Chips SaKo/MeKo/SeSoKo, Deutsch zwei Hauptziele (`grobziel2`, `grobMeta2`) mit Lernbereich und Prüfung „beide Lernbereiche in Teilzielen“, Mathe `p.amk`, Lehrplanfassung alt/neu in „Aus dem Lehrplan“ (gsp.planung.lpfassung), Entwurf mit Hauptziel 1/2 und amk, Rundgang angepasst.
+- Offen: Ref-Beispiele als „Beispiel ansehen“; Thillm-Heft 113; Platzhalter in „Was“/„Tun“ stammen noch aus der alten Werkstatt (nicht aus Seminar-Unterlagen).
 - Modus-Schalter (gemerkt), Standard „Studienseminar“.
 - Satzform und Subjekt je Fach wie oben; Hauptziel getrennt von Teilzielen behandeln (HZ: Hauptanliegen, mittlere Präzision; TZ: höchste Konkretheit).
 - Prüf-Chips nach den vier Komponenten + Kompetenzkürzel; „SaKo fehlt“ als echter Prüfpunkt über alle Teilziele.
