@@ -9,6 +9,7 @@
   "display": "standalone",
   "background_color": "#f4f2ec",
   "theme_color": "#0f1b33",
+  "related_applications": [{ "platform": "webapp", "url": "https://einmoritz-spec.github.io/Lernplattform/englisch/manifest.webmanifest" }],
   "icons": [
     {
       "src": "assets/app-192.png",
