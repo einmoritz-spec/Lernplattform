@@ -22,8 +22,8 @@ const piTex = (v) => {
 };
 
 export function neueAufgabe(stufe) {
-  const a = wahl(stufe === 'leicht' ? [1, 2, 3] : [1, 2, 3, 0.5, -2, -1]);
-  const b = wahl(stufe === 'leicht' ? [1, 2] : [1, 2, 3, 0.5, PI, PI / 2]);
+  const a = wahl(stufe === 'leicht' ? [1, 2, 3, 4, 5, -1, -2, -3, -4, 0.5, 1.5, 2.5, -0.5, -1.5] : [1, 2, 3, 0.5, -2, -1]);
+  const b = wahl(stufe === 'leicht' ? [1, 2, 3, 4, 6, 0.5, 1.5] : [1, 2, 3, 0.5, PI, PI / 2]);
   const c = stufe === 'schwer' ? wahl(b >= PI / 2 && b < 1.6 || b >= PI ? [1, -1, 0.5] : [PI / 2, -PI / 2, PI / 4, PI]) : 0;
   const d = stufe === 'leicht' ? 0 : wahl([-2, -1, 0, 1, 2]);
   const f = (x) => a * Math.sin(b * (x - c)) + d;
@@ -64,5 +64,5 @@ export function neueAufgabe(stufe) {
   }
   return folge({ text: 'Untersuche die Sinusfunktion (x im Bogenmaß).', tex,
     grafik: { funktionen: [], einheiten: { x: Math.max(8, T * 1.7), y: 2 * Math.abs(a) + 4 }, mitte: { x: c + T / 2, y: d } },
-    schritte: sch, grafikNach: (sid) => (sid === 'amp' ? { funktionen: [{ f, farbe: FARBEN[0] }, { f: () => d, farbe: '#94a3b8', gestrichelt: true }] } : null) });
+    schritte: sch, grafikNach: (sid) => (sid === 'amp' ? { funktionen: [{ f, farbe: FARBEN[0] }] } : sid === 'wb' ? { funktionen: [{ f, farbe: FARBEN[0] }, { f: () => d, farbe: '#94a3b8', gestrichelt: true }] } : null) });
 }

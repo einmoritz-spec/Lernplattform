@@ -199,14 +199,15 @@ export function schnittAufgabe(stufe) {
   };
   const reihe = (c) => (stufe === 'schwer' ? (c.antworten.art === 'nein' ? ['art'] : c.antworten.art ? ['art', 'x', 'y'] : ['art']) : ['x', 'y']);
   const fertig = [];
+  // Schnittpunkt bzw. Parallelität würden im Bild sofort sichtbar: Geraden erst nach dem letzten Schritt zeigen
   const bild = () => ({
-    funktionen: [{ f: (x) => m1.wert * x + n1.wert, farbe: FARBEN[0] }, { f: (x) => m2.wert * x + n2.wert, farbe: FARBEN[1] }],
+    funktionen: gez.has(parallel ? 'art' : 'y') ? [{ f: (x) => m1.wert * x + n1.wert, farbe: FARBEN[0] }, { f: (x) => m2.wert * x + n2.wert, farbe: FARBEN[1] }] : [],
     punkte: gez.has('y') ? [{ x: xs.wert, y: ys.wert, farbe: FARBEN[5], label: 'S' }] : [],
   });
   return {
     text: 'Berechne den Schnittpunkt der beiden Geraden.', tex: [gTex(m1, n1, 'f'), gTex(m2, n2, 'g')],
     werte: { m1, m2, n1, n2, xs, ys, parallel },
-    grafik: { ...bild(), mitte: { x: parallel ? 0 : xs.wert, y: parallel ? 0 : ys.wert }, einheiten: { x: 14, y: 14 } },
+    grafik: { ...bild(), mitte: { x: 0, y: 0 }, einheiten: { x: 14, y: 14 } },
     nachSchritt: (sid) => { gez.add(sid); return bild(); },
     naechster(c) { const id = reihe(c).find((x) => !fertig.includes(x)); if (!id) return null; fertig.push(id); return S[id](); },
   };

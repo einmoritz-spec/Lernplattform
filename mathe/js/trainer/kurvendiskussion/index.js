@@ -18,14 +18,14 @@ function erzeuge(stufe) {
   if (stufe === 'schwer' && Math.random() < 0.5) {
     // gerade Funktion 4. Grades: Extrema bei 0 und ±e
     const e = wahl([1, 2, 3]);
-    const a = wahl({ 1: [new Bruch(1), new Bruch(-1), new Bruch(1, 2), new Bruch(2)], 2: [new Bruch(1, 4), new Bruch(-1, 4), new Bruch(1, 2), new Bruch(1, 8)], 3: [new Bruch(1, 16), new Bruch(-1, 16), new Bruch(1, 18)] }[e]);
-    const c = wahl([new Bruch(0), new Bruch(0), a.mul(e ** 4)]);
+    const a = wahl({ 1: [new Bruch(1), new Bruch(-1), new Bruch(1, 2), new Bruch(-1, 2), new Bruch(2), new Bruch(1, 4)], 2: [new Bruch(1, 4), new Bruch(-1, 4), new Bruch(1, 2), new Bruch(-1, 2), new Bruch(1, 8), new Bruch(-1, 8), new Bruch(3, 16)], 3: [new Bruch(1, 16), new Bruch(-1, 16), new Bruch(1, 18), new Bruch(-1, 18), new Bruch(1, 9), new Bruch(1, 27)] }[e]);
+    const c = wahl([new Bruch(0), new Bruch(0), a.mul(e ** 4), new Bruch(nichtNull(-3, 3))]);
     return new Polynom([c, 0, a.mul(-2 * e * e), 0, a]);
   }
   // kubisch: a·xᵐ(x − r)ⁿ, eventuell verschoben
   const [m, n] = wahl([[1, 2], [2, 1]]);
-  const r = wahl([3, -3, 6, -6].filter((v) => stufe === 'leicht' ? Math.abs(v) === 3 : true));
-  const a = stufe === 'leicht' ? wahl([new Bruch(1), new Bruch(-1), new Bruch(1, 3), new Bruch(-1, 3)]) : wahl([new Bruch(1, 3), new Bruch(-1, 3), new Bruch(1, 9), new Bruch(1, 2), new Bruch(-1, 2), new Bruch(1)]);
+  const r = wahl([3, -3, 6, -6]);
+  const a = stufe === 'leicht' ? (Math.abs(r) === 3 ? wahl([new Bruch(1), new Bruch(-1), new Bruch(1, 3), new Bruch(-1, 3), new Bruch(1, 2), new Bruch(-1, 2), new Bruch(2), new Bruch(-2), new Bruch(1, 4), new Bruch(-1, 4), new Bruch(3, 4), new Bruch(-3, 4), new Bruch(3, 2), new Bruch(-3, 2)]) : wahl([new Bruch(1, 16), new Bruch(-1, 16), new Bruch(1, 8), new Bruch(-1, 8), new Bruch(1, 4), new Bruch(-1, 4)])) : wahl([new Bruch(1, 3), new Bruch(-1, 3), new Bruch(1, 9), new Bruch(1, 2), new Bruch(-1, 2), new Bruch(1)]);
   const s = stufe === 'leicht' ? 0 : wahl([0, nichtNull(-2, 2)]);
   const xs = new Polynom([-s, 1]);   // (x − s)
   let p = xs.hoch(m).mal(new Polynom([-s - r, 1]).hoch(n)).mal(a);

@@ -15,11 +15,12 @@ const gleichFn = (e, term) => { const f = alsSicher(e), g = alsSicher(term); ret
 
 function vorlage(stufe) {
   if (stufe === 'leicht') {
-    if (Math.random() < 0.5) {
-      const L = zufall(4, 20) * 10;
+    if (wahl([0, 1]) === 0) {
+      const ort = wahl([['ein rechteckiges Gehege', 'Mit', 'Zaun', 'langen Mauer', 4, 25], ['eine rechteckige Weide', 'Mit', 'Weidezaun', 'langen Mauer', 10, 20], ['ein rechteckiges Beet', 'Mit', 'Rasenkante', 'Hauswand', 2, 9], ['eine rechteckige Pferdekoppel', 'Mit', 'Weidezaun', 'langen Hecke', 8, 30], ['einen rechteckigen Hundeplatz', 'Mit', 'Zaun', 'langen Hecke', 4, 20], ['einen rechteckigen Auslauf für Hühner', 'Mit', 'Maschendraht', 'Scheunenwand', 3, 10]]);
+      const L = zufall(ort[4], ort[5]) * 10;
       return {
-        text: `Mit ${L} m Zaun soll an einer langen Mauer ein rechteckiges Gehege abgegrenzt werden. Die Mauer bildet eine Seite. Wie groß wird die Fläche höchstens?`,
-        neben: { frage: 'Die beiden Seiten senkrecht zur Mauer sind \\(x\\) lang. Wie lang ist die Seite \\(y\\) parallel zur Mauer?', label: 'y =', term: `${L}-2x`, tipp: `\\(2x + y = ${L}\\)` },
+        text: `${ort[1]} ${L} m ${ort[2]} soll an einer ${ort[3]} ${ort[0]} abgegrenzt werden. Die ${ort[3].replace('langen ', '')} bildet eine Seite. Wie groß wird die Fläche höchstens?`,
+        neben: { frage: `Die beiden Seiten senkrecht zur ${ort[3].replace('langen ', '')} sind \\(x\\) lang. Wie lang ist die Seite \\(y\\) parallel dazu?`, label: 'y =', term: `${L}-2x`, tipp: `\\(2x + y = ${L}\\)` },
         ziel: new Polynom([0, L, -2]), name: 'A', einheit: 'm²', xEinheit: 'm', zielText: 'Fläche \\(A = x \\cdot y\\)',
         grenzen: [0, L / 2],
         nebenFalsch: [[
@@ -35,50 +36,70 @@ function vorlage(stufe) {
         ansatz: `A(x) = x \\cdot (${L} - 2x)`,
       };
     }
-    const c = zufall(3, 9), m = wahl([1, 2, 3]);
+    const c = zufall(3, 15), m = wahl([1, 2, 3, 4]), mt = m === 1 ? '' : m;
     return {
-      text: `Unter der Geraden \\(g(x) = ${m === 1 ? '-' : `-${m}`}x + ${c}\\) liegt im 1. Quadranten ein Rechteck mit einer Ecke im Ursprung und der gegenüberliegenden Ecke auf \\(g\\). Wie groß ist sein Flächeninhalt höchstens?`,
+      text: `Unter der Geraden \\(g(x) = -${mt}x + ${c}\\) liegt im 1. Quadranten ein Rechteck mit einer Ecke im Ursprung und der gegenüberliegenden Ecke auf \\(g\\). Wie groß ist sein Flächeninhalt höchstens?`,
       neben: { frage: 'Die Ecke auf der Geraden hat die x-Koordinate \\(x\\). Wie hoch ist das Rechteck?', label: 'h =', term: `${c}-${m}x`, tipp: 'Die Höhe ist \\(g(x)\\).' },
       ziel: new Polynom([0, c, -m]), name: 'A', einheit: 'FE', xEinheit: 'LE', zielText: 'Fläche \\(A = x \\cdot h\\)',
       grenzen: [0, c / m], gerade: (x) => c - m * x,
       nebenFalsch: [[
         [`${c}-x`, 'Die Höhe ist \\(g(x)\\): Der Faktor vor \\(x\\) in \\(g\\) gehört dazu.'],
         [`${c}+${m}x`, 'Vorzeichen: \\(g\\) fällt, die Höhe nimmt mit wachsendem \\(x\\) ab.'],
-        [`${m}x-${c}`, `Vorzeichen: Die Höhe ist \\(g(x) = -${m === 1 ? '' : m}x + ${c}\\).`],
+        [`${m}x-${c}`, `Vorzeichen: Die Höhe ist \\(g(x) = -${mt}x + ${c}\\).`],
       ]],
       zielFalsch: [
         [`${c}-${m}x`, 'Das ist nur die Höhe \\(h\\). Die Fläche ist Breite mal Höhe: \\(x \\cdot h\\).'],
         [`x*(${c}-x)`, 'Die Höhe ist \\(g(x)\\) – der Faktor vor \\(x\\) in \\(g\\) gehört dazu.'],
-        [`x*(${c}+${m}x)`, `Vorzeichen: \\(g\\) fällt, die Höhe ist \\(${c} - ${m === 1 ? '' : m}x\\).`],
+        [`x*(${c}+${m}x)`, `Vorzeichen: \\(g\\) fällt, die Höhe ist \\(${c} - ${mt}x\\).`],
       ],
-      ansatz: `A(x) = x \\cdot (${c} - ${m === 1 ? '' : m}x)`,
+      ansatz: `A(x) = x \\cdot (${c} - ${mt}x)`,
     };
   }
   if (stufe === 'mittel') {
-    const k = wahl([3, 4, 5, 6, 7, 8, 9, 10, 12]);
+    const k = zufall(3, 16), a = wahl([1, 1, 2, 3]), at = a === 1 ? '' : a, sym = wahl([true, false]);
+    const fx = `-${at}x^2 + ${k}`, hx = `${k}-${at}x^2`;
+    const nebenFalsch = [
+      [`${k}-${a}x`, `In \\(f(x) = ${fx}\\) wird \\(x\\) quadriert.`],
+      [`x^2-${k}`, `Vorzeichen: Die Höhe ist \\(f(x) = ${fx}\\), nicht \\(${at}x^2 - ${k}\\).`],
+      [`${k}+${at}x^2`.replace('+x^2', '+1x^2'), 'Vorzeichen: Vor \\(x^2\\) in \\(f\\) steht ein Minus.'],
+      ...(a !== 1 ? [[`${k}-x^2`, `Der Faktor \\(${a}\\) vor \\(x^2\\) in \\(f\\) gehört dazu.`]] : []),
+    ];
+    if (sym) {
+      return {
+        text: `Unter dem Graphen von \\(f(x) = ${fx}\\) liegt ein Rechteck, das symmetrisch zur y-Achse ist und mit einer Seite auf der x-Achse steht. Wie groß ist seine Fläche höchstens?`,
+        neben: { frage: 'Die rechte obere Ecke liegt bei \\(x\\). Wie hoch ist das Rechteck?', label: 'h =', term: hx, tipp: 'Die Höhe ist \\(f(x)\\).' },
+        ziel: new Polynom([0, 2 * k, 0, -2 * a]), name: 'A', einheit: 'FE', xEinheit: 'LE', zielText: 'Breite \\(2x\\), Fläche \\(A = 2x \\cdot h\\)',
+        grenzen: [0, Math.sqrt(k / a)], parabel: { a, k, sym: true },
+        nebenFalsch: [nebenFalsch],
+        zielFalsch: [
+          [`x*(${hx})`, 'Das Rechteck ist symmetrisch zur \\(y\\)-Achse: Die Breite ist \\(2x\\), nicht \\(x\\).'],
+          [`2*(${hx})`, 'Die Breite ist \\(2x\\) und nicht die Zahl 2: Fläche \\(= 2x \\cdot h\\).'],
+          [`2*x*(${k}-${a}x)`, `Die Höhe ist \\(f(x) = ${hx}\\) – \\(x\\) wird quadriert.`],
+          [hx, 'Das ist nur die Höhe. Fläche \\(= 2x \\cdot h\\).'],
+        ],
+        ansatz: `A(x) = 2x \\cdot (${k} - ${at}x^2)`,
+      };
+    }
     return {
-      text: `Unter dem Graphen von \\(f(x) = -x^2 + ${k}\\) liegt ein Rechteck, das symmetrisch zur y-Achse ist und mit einer Seite auf der x-Achse steht. Wie groß ist seine Fläche höchstens?`,
-      neben: { frage: 'Die rechte obere Ecke liegt bei \\(x\\). Wie hoch ist das Rechteck?', label: 'h =', term: `${k}-x^2`, tipp: 'Die Höhe ist \\(f(x)\\).' },
-      ziel: new Polynom([0, 2 * k, 0, -2]), name: 'A', einheit: 'FE', xEinheit: 'LE', zielText: 'Breite \\(2x\\), Fläche \\(A = 2x \\cdot h\\)',
-      grenzen: [0, Math.sqrt(k)], parabel: k,
-      nebenFalsch: [[
-        [`${k}-x`, `In \\(f(x) = -x^2 + ${k}\\) wird \\(x\\) quadriert.`],
-        [`x^2-${k}`, `Vorzeichen: Die Höhe ist \\(f(x) = -x^2 + ${k}\\), nicht \\(x^2 - ${k}\\).`],
-        [`${k}+x^2`, 'Vorzeichen: Vor \\(x^2\\) in \\(f\\) steht ein Minus.'],
-      ]],
+      text: `Unter dem Graphen von \\(f(x) = ${fx}\\) liegt im 1. Quadranten ein Rechteck mit einer Ecke im Ursprung und der gegenüberliegenden Ecke auf dem Graphen. Wie groß ist seine Fläche höchstens?`,
+      neben: { frage: 'Die Ecke auf dem Graphen hat die x-Koordinate \\(x\\). Wie hoch ist das Rechteck?', label: 'h =', term: hx, tipp: 'Die Höhe ist \\(f(x)\\).' },
+      ziel: new Polynom([0, k, 0, -a]), name: 'A', einheit: 'FE', xEinheit: 'LE', zielText: 'Breite \\(x\\), Fläche \\(A = x \\cdot h\\)',
+      grenzen: [0, Math.sqrt(k / a)], parabel: { a, k, sym: false },
+      nebenFalsch: [nebenFalsch],
       zielFalsch: [
-        [`x*(${k}-x^2)`, 'Das Rechteck ist symmetrisch zur \\(y\\)-Achse: Die Breite ist \\(2x\\), nicht \\(x\\).'],
-        [`2*(${k}-x^2)`, 'Die Breite ist \\(2x\\) und nicht die Zahl 2: Fläche \\(= 2x \\cdot h\\).'],
-        [`2*x*(${k}-x)`, `Die Höhe ist \\(f(x) = ${k} - x^2\\) – \\(x\\) wird quadriert.`],
-        [`${k}-x^2`, 'Das ist nur die Höhe. Fläche \\(= 2x \\cdot h\\).'],
+        [`2*x*(${hx})`, 'Das Rechteck reicht nur von der \\(y\\)-Achse bis zu \\(x\\): Die Breite ist \\(x\\), nicht \\(2x\\).'],
+        [`x*(${k}-${a}x)`, `Die Höhe ist \\(f(x) = ${hx}\\) – \\(x\\) wird quadriert.`],
+        [hx, 'Das ist nur die Höhe. Fläche \\(= x \\cdot h\\).'],
+        [`${k}*x`, 'Die Höhe ist nicht konstant, sondern \\(f(x)\\).'],
       ],
-      ansatz: `A(x) = 2x \\cdot (${k} - x^2)`,
+      ansatz: `A(x) = x \\cdot (${k} - ${at}x^2)`,
     };
   }
-  const [a, b] = wahl([[16, 10], [8, 5], [24, 15], [12, 12], [18, 18], [32, 20], [20, 14], [30, 20], [21, 16], [40, 25], [10, 10], [15, 8]]);
+  const a = zufall(10, 25) * 2, b = zufall(6, a / 2) * 2;
+  const [stoff, form, verb] = wahl([['Karton', 'Schachtel', 'gefaltet'], ['Stück Pappe', 'Schachtel', 'gefaltet'], ['Blech', 'Wanne', 'gebogen'], ['Blechstück', 'Kiste', 'gebogen']]);
   return {
-    text: `Aus einem rechteckigen Karton (${a} cm × ${b} cm) wird eine oben offene Schachtel gefaltet. Dazu schneidet man an den Ecken Quadrate mit der Seitenlänge \\(x\\) aus. Wie groß wird das Volumen höchstens?`,
-    neben: { frage: 'Wie lang und breit ist der Boden der Schachtel?', felder: [['l =', `${a}-2x`], ['b =', `${b}-2x`]], tipp: 'Von jeder Seite gehen zwei Quadrate ab.' },
+    text: `Aus einem rechteckigen ${stoff} (${a} cm × ${b} cm) wird eine oben offene ${form} ${verb}. Dazu schneidet man an den Ecken Quadrate mit der Seitenlänge \\(x\\) aus. Wie groß wird das Volumen höchstens?`,
+    neben: { frage: `Wie lang und breit ist der Boden der ${form}?`, felder: [['l =', `${a}-2x`], ['b =', `${b}-2x`]], tipp: 'Von jeder Seite gehen zwei Quadrate ab.' },
     ziel: new Polynom([0, a * b, -2 * (a + b), 4]), name: 'V', einheit: 'cm³', xEinheit: 'cm', zielText: 'Volumen \\(V = l \\cdot b \\cdot x\\)',
     grenzen: [0, Math.min(a, b) / 2],
     nebenFalsch: [a, b].map((A) => [
@@ -221,12 +242,12 @@ export function neueAufgabe(stufe) {
   // Grafik: Zielfunktion im sinnvollen Bereich, bei geometrischen Aufgaben die Figur
   // Grafik nur bei Aufgaben im Koordinatensystem: Kurve und Rechteck (erst Beispiel, dann Optimum)
   const geo = V.parabel || V.gerade;
-  const h = (x) => (V.parabel ? V.parabel - x * x : V.gerade(x));
+  const h = (x) => (V.parabel ? V.parabel.k - V.parabel.a * x * x : V.gerade(x));
   const bild = () => {
     const x = gezeigt.has('x') ? xE : o * 0.3;
     return {
       funktionen: [{ f: h, farbe: FARBEN[0] }],
-      flaechen: [{ f: () => h(x), a: V.parabel ? -x : 0, b: x, farbe: gezeigt.has('x') ? FARBEN[1] : FARBEN[5] }],
+      flaechen: [{ f: () => h(x), a: V.parabel?.sym ? -x : 0, b: x, farbe: gezeigt.has('x') ? FARBEN[1] : FARBEN[5] }],
       punkte: [{ x, y: h(x), farbe: gezeigt.has('x') ? FARBEN[1] : FARBEN[5] }],
     };
   };
@@ -235,7 +256,7 @@ export function neueAufgabe(stufe) {
   return {
     text: V.text, tex: null,
     werte: { V, ziel, abl, abl2, xE, wert },
-    grafik: geo ? { ...bild(), mitte: { x: V.parabel ? 0 : o / 2, y: hoehe / 2 }, einheiten: { x: (V.parabel ? 2 * o : o) * 1.5, y: hoehe * 1.35 } } : null,
+    grafik: geo ? { ...bild(), mitte: { x: V.parabel?.sym ? 0 : o / 2, y: hoehe / 2 }, einheiten: { x: (V.parabel?.sym ? 2 * o : o) * 1.5, y: hoehe * 1.35 } } : null,
     nachSchritt: (sid) => { gezeigt.add(sid); return geo ? bild() : null; },
     naechster() {
       const id = reihe.find((r) => !fertig.includes(r));

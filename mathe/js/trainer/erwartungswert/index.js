@@ -24,9 +24,9 @@ function szenario(stufe) {
     return { art: 'tabelle', xs, ps, fehlt, text: 'Die Tabelle zeigt die Wahrscheinlichkeitsverteilung einer Zufallsgröße \\(X\\). Ein Wert fehlt.' };
   }
   if (stufe === 'mittel') {
-    const n = wahl([6, 8, 10, 12]);
+    const n = wahl([5, 6, 8, 9, 10, 12]);
     const k1 = 1, k2 = zufall(2, Math.floor(n / 3));
-    const a1 = wahl([5, 10, 20]), a2 = wahl([1, 2]);
+    const a1 = wahl([4, 5, 10, 15, 20]), a2 = wahl([1, 2, 3]);
     const einsatz = wahl([1, 2]);
     const xs = [B(a1 - einsatz), B(a2 - einsatz), B(-einsatz)];
     const ps = [B(k1, n), B(k2, n), B(n - k1 - k2, n)];
@@ -35,9 +35,27 @@ function szenario(stufe) {
       text: `Ein Glücksrad hat ${n} gleich große Felder: ${k1} Feld zahlt ${a1} €, ${k2} Felder zahlen ${a2} €, der Rest zahlt nichts. Ein Spiel kostet ${einsatz} € Einsatz. \\(X\\) ist der Gewinn (Auszahlung minus Einsatz).`,
     };
   }
-  const r = zufall(2, 5), b = zufall(2, 5), N = r + b;
+  const art = wahl(['urne', 'urne', 'mitzl', 'drei', 'bern']);
+  if (art === 'drei') {
+    // drei Kugeln ohne Zurücklegen: hypergeometrisch, Anzahl der roten
+    const r = zufall(3, 5), b = zufall(3, 5), N = r + b;
+    const bk = (n, k) => { let v = 1; for (let i = 1; i <= k; i++) v = (v * (n - k + i)) / i; return Math.round(v); };
+    const ps = [0, 1, 2, 3].map((x) => B(bk(r, x) * bk(b, 3 - x), bk(N, 3)));
+    return { art: 'urne', baum: 'drei', ohne: true, xs: [B(0), B(1), B(2), B(3)], ps, text: `In einer Urne liegen ${r} rote und ${b} blaue Kugeln. Es werden drei Kugeln ohne Zurücklegen gezogen. \\(X\\) ist die Anzahl der roten Kugeln.` };
+  }
+  if (art === 'mitzl') {
+    const r = zufall(2, 6), b = zufall(2, 6), N = r + b;
+    const ps = [B(b * b, N * N), B(2 * r * b, N * N), B(r * r, N * N)];
+    return { art: 'urne', baum: 'zwei', ohne: false, xs: [B(0), B(1), B(2)], ps, text: `In einer Urne liegen ${r} rote und ${b} blaue Kugeln. Es werden zwei Kugeln mit Zurücklegen gezogen. \\(X\\) ist die Anzahl der roten Kugeln.` };
+  }
+  if (art === 'bern') {
+    const [z, n, t] = wahl([[1, 6, 'Bei zwei Würfen eines Würfels ist \\(X\\) die Anzahl der Sechsen.'], [1, 3, 'Ein Würfel wird zweimal geworfen. \\(X\\) ist die Anzahl der Würfe mit mindestens 5 Augen.'], [1, 2, 'Eine Münze wird zweimal geworfen. \\(X\\) ist die Anzahl von „Zahl“.'], [1, 4, 'Ein Glücksrad hat vier gleich große Felder, eines davon ist rot. Es wird zweimal gedreht. \\(X\\) ist die Anzahl der Drehungen, bei denen es auf Rot stehen bleibt.'], [2, 3, 'Ein Würfel wird zweimal geworfen. \\(X\\) ist die Anzahl der Würfe mit höchstens 4 Augen.'], [1, 5, 'Ein Glücksrad hat fünf gleich große Felder, eines davon ist Gold. Es wird zweimal gedreht. \\(X\\) ist die Anzahl der Drehungen auf Gold.'], [3, 4, 'Eine Spielerin verwandelt einen Elfmeter mit der Wahrscheinlichkeit \\(\\frac{3}{4}\\) und schießt zwei Elfmeter nacheinander. \\(X\\) ist die Anzahl der verwandelten Elfmeter.'], [3, 8, 'Ein Glücksrad hat acht gleich große Felder, drei davon sind rot. Es wird zweimal gedreht. \\(X\\) ist die Anzahl der Drehungen auf Rot.'], [1, 3, 'Ein Würfel wird zweimal geworfen. \\(X\\) ist die Anzahl der Würfe mit höchstens 2 Augen.'], [1, 2, 'Ein Würfel wird zweimal geworfen. \\(X\\) ist die Anzahl der Würfe mit einer Primzahl als Augenzahl.'], [2, 5, 'Zwei Kinder ziehen nacheinander je ein Los aus einer sehr großen Trommel, in der \\(40\\,\\%\\) der Lose Gewinne sind (das Ziehen ändert den Anteil praktisch nicht). \\(X\\) ist die Anzahl der Gewinne.']]);
+    const ps = [B((n - z) * (n - z), n * n), B(2 * z * (n - z), n * n), B(z * z, n * n)];
+    return { art: 'urne', baum: 'zwei', ohne: false, xs: [B(0), B(1), B(2)], ps, text: t };
+  }
+  const r = zufall(2, 6), b = zufall(2, 6), N = r + b;
   const ps = [B(b * (b - 1), N * (N - 1)), B(2 * r * b, N * (N - 1)), B(r * (r - 1), N * (N - 1))];
-  return { art: 'urne', xs: [B(0), B(1), B(2)], ps, text: `In einer Urne liegen ${r} rote und ${b} blaue Kugeln. Es werden zwei Kugeln ohne Zurücklegen gezogen. \\(X\\) ist die Anzahl der roten Kugeln.` };
+  return { art: 'urne', baum: 'zwei', ohne: true, xs: [B(0), B(1), B(2)], ps, text: `In einer Urne liegen ${r} rote und ${b} blaue Kugeln. Es werden zwei Kugeln ohne Zurücklegen gezogen. \\(X\\) ist die Anzahl der roten Kugeln.` };
 }
 
 export function neueAufgabe(stufe) {
@@ -71,12 +89,13 @@ export function neueAufgabe(stufe) {
         const falsch = xs.map((x, i) => (nahe(w[`p${i}`], ps[i].wert, 1e-4) ? null : T(x))).filter(Boolean);
         if (!falsch.length) return { ok: true };
         const vs = xs.map((_, i) => zahlWert(w[`p${i}`]));
-        if (Sz.art === 'urne' && Math.abs(vs[1] - ps[1].wert / 2) < 1e-4) return { ok: false, hinweis: 'Für \\(X = 1\\) gibt es zwei Pfade: rot–blau und blau–rot.' };
-        if (Sz.art === 'urne') return { ok: false, hinweis: 'Ohne Zurücklegen: Beim zweiten Zug ist eine Kugel weniger in der Urne.' };
+        if (Sz.art === 'urne' && Sz.baum === 'zwei' && Math.abs(vs[1] - ps[1].wert / 2) < 1e-4) return { ok: false, hinweis: 'Für \\(X = 1\\) gibt es zwei Pfade: rot–blau und blau–rot.' };
+        if (Sz.art === 'urne' && Sz.ohne) return { ok: false, hinweis: 'Ohne Zurücklegen: Bei jedem weiteren Zug ist eine Kugel weniger in der Urne.' };
+        if (Sz.art === 'urne') return { ok: false, hinweis: 'Pfadregel: entlang eines Pfades multiplizieren, dann mit der Anzahl der passenden Pfade malnehmen.' };
         if (Math.abs(vs.reduce((a, b) => a + b, 0) - 1) > 1e-4) return { ok: false, hinweis: 'Die Summe muss 1 ergeben.' };
         return { ok: false, hinweis: `\\(P(X = ${falsch[0]})\\) stimmt noch nicht.` };
       },
-      tipps: Sz.art === 'urne' ? ['Baumdiagramm mit zwei Stufen zeichnen.', 'Pfadregel: entlang des Pfades multiplizieren, Pfade addieren.'] : ['Anzahl der passenden Felder durch Anzahl aller Felder.', 'Gewinn = Auszahlung − Einsatz.'],
+      tipps: Sz.art === 'urne' ? [Sz.baum === 'drei' ? 'Baumdiagramm mit drei Stufen zeichnen – oder die passenden Pfade zählen.' : 'Baumdiagramm mit zwei Stufen zeichnen.', 'Pfadregel: entlang des Pfades multiplizieren, Pfade addieren.'] : ['Anzahl der passenden Felder durch Anzahl aller Felder.', 'Gewinn = Auszahlung − Einsatz.'],
       loesung: `\\(${listeTex}\\)`, loesungWert: true, zusammenfassung: () => `\\(${listeTex}\\)`,
     }),
     E: () => ({

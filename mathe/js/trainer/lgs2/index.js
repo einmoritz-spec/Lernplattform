@@ -23,10 +23,11 @@ const gerade = (g) => (x) => (g.c - g.a * x) / g.b;
 function mitBild(a, gs, xs, ys, wann, extra = {}) {
   const gez = new Set();
   const bild = () => ({
-    funktionen: gs.map((g, i) => ({ f: gerade(g), farbe: FARBEN[i], breite: 2.4, gestrichelt: i === 1 && g.gleich })),
+    // Beide Geraden (Schnittpunkt = Lösung, Lage = Lösungsanzahl) erst nach dem letzten Schritt zeigen; eine einzelne gegebene Gerade bleibt sichtbar
+    funktionen: gs.length === 1 || gez.has(wann) ? gs.map((g, i) => ({ f: gerade(g), farbe: FARBEN[i], breite: 2.4, gestrichelt: i === 1 && g.gleich })) : [],
     punkte: xs != null && gez.has(wann) ? [{ x: xs, y: ys, farbe: FARBEN[5], r: 5.5, label: `(${xs} | ${ys})` }] : [],
   });
-  a.grafik = { ...bild(), mitte: { x: xs ?? 0, y: ys ?? 0 }, einheiten: { x: 16, y: 14 }, ...extra };
+  a.grafik = { ...bild(), mitte: { x: 0, y: 0 }, einheiten: { x: 16, y: 14 }, ...extra };
   a.nachSchritt = (s) => { gez.add(s); return bild(); };
   return a;
 }

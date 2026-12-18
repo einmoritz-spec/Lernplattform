@@ -19,7 +19,9 @@ const MIT = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2];
 export function neueAufgabe(stufe) {
   if (stufe === 'leicht') {
     const satz = wahl(['sss', 'sws', 'wsw']);
-    const g = { sss: 'Gegeben: \\(a = 5\\,\\text{cm},\\ b = 6\\,\\text{cm},\\ c = 7\\,\\text{cm}\\)', sws: `Gegeben: \\(a = ${zufall(4, 7)}\\,\\text{cm},\\ b = ${zufall(4, 7)}\\,\\text{cm},\\ \\gamma = ${wahl([50, 60, 70, 80])}^\\circ\\)`, wsw: `Gegeben: \\(c = ${zufall(5, 8)}\\,\\text{cm},\\ \\alpha = ${wahl([40, 50, 60])}^\\circ,\\ \\beta = ${wahl([50, 60, 70])}^\\circ\\)` }[satz];
+    // drei Seiten, die wirklich ein Dreieck ergeben
+    const sa = zufall(3, 8), sb = zufall(3, 8), sc = zufall(Math.abs(sa - sb) + 1, Math.min(sa + sb - 1, 10));
+    const g = { sss: `Gegeben: \\(a = ${sa}\\,\\text{cm},\\ b = ${sb}\\,\\text{cm},\\ c = ${sc}\\,\\text{cm}\\)`, sws: `Gegeben: \\(a = ${zufall(4, 7)}\\,\\text{cm},\\ b = ${zufall(4, 7)}\\,\\text{cm},\\ \\gamma = ${wahl([50, 60, 70, 80])}^\\circ\\)`, wsw: `Gegeben: \\(c = ${zufall(5, 8)}\\,\\text{cm},\\ \\alpha = ${wahl([40, 50, 60])}^\\circ,\\ \\beta = ${wahl([50, 60, 70])}^\\circ\\)` }[satz];
     const tx = { sss: [['a', MIT(B, C), 0.8, 0.4], ['b', MIT(A, C), -0.8, 0.4], ['c', MIT(A, B), 0, -0.8]], sws: [['a', MIT(B, C), 0.8, 0.4], ['b', MIT(A, C), -0.8, 0.4], ['γ', C, 0.1, -1.3]], wsw: [['c', MIT(A, B), 0, -0.9], ['α', A, 1.6, 0.5], ['β', B, -1.6, 0.5]] }[satz];
     return folge({ text: g, tex: null, grafik: skizze(A, B, C, tx), schritte: [auswahlSchritt({ id: 'k', titel: 'Kongruenzsatz', frage: 'Mit welchem Satz lässt sich das Dreieck konstruieren?', optionen: SATZ.slice(0, 3), soll: satz, tipps: ['Welche Stücke sind gegeben: Seiten (S) und Winkel (W)? In welcher Reihenfolge liegen sie?'], loesung: SATZ.find((s) => s.id === satz).text }),
       zahlSchritt({ id: 'n', titel: 'Bestimmungsstücke', frage: 'Wie viele Stücke (Seiten und Winkel) legen ein Dreieck eindeutig fest?', felder: [{ label: 'Anzahl =', soll: 3 }], tipps: ['Bei SSS, SWS und WSW sind es immer drei passende Stücke.'], loesung: 'Drei passende Stücke.' })] });

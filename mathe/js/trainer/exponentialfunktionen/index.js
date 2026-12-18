@@ -19,8 +19,8 @@ export function neueAufgabe(stufe) {
 
 // Term gegeben: Eigenschaften bestimmen
 function eigenschaften(stufe) {
-  const a = wahl(stufe === 'leicht' ? [2, 3, 0.5] : [2, 3, 1.5, 0.5, 0.8, 4]);
-  const c = wahl(stufe === 'leicht' ? [1, 2, 3] : [1, 2, 3, 5, -1, -2]);
+  const a = wahl(stufe === 'leicht' ? [2, 3, 4, 5, 10, 0.5] : [2, 3, 1.5, 0.5, 0.8, 4]);
+  const c = wahl(stufe === 'leicht' ? [1, 2, 3, 4, 5, 6] : [1, 2, 3, 5, -1, -2]);
   const d = stufe === 'schwer' ? wahl([-3, -2, -1, 1, 2, 4]) : 0;
   const f = (x) => c * a ** x + d;
   const tex = `f(x) = ${fakMal(c)}${z(a)}^{x}${d ? (d > 0 ? ` + ${d}` : ` - ${-d}`) : ''}`;

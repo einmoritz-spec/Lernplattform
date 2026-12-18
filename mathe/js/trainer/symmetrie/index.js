@@ -10,14 +10,40 @@ const P = (n, p) => `${n}(${m(p[0])} \\mid ${m(p[1])})`;
 const FIGUREN = [['ein Quadrat', 4], ['ein Rechteck (kein Quadrat)', 2], ['ein gleichseitiges Dreieck', 3], ['eine Raute (kein Quadrat)', 2], ['ein gleichschenkliges Trapez', 1], ['ein Parallelogramm (kein Rechteck, keine Raute)', 0], ['ein regelmäßiges Sechseck', 6], ['ein Drachenviereck (keine Raute)', 1], ['ein gleichschenkliges Dreieck (nicht gleichseitig)', 1], ['ein regelmäßiges Fünfeck', 5]];
 const PUNKTSYM = [['Quadrat', 'j'], ['Rechteck', 'j'], ['Parallelogramm', 'j'], ['Raute', 'j'], ['gleichseitiges Dreieck', 'n'], ['gleichschenkliges Trapez', 'n'], ['Drachenviereck', 'n'], ['regelmäßiges Sechseck', 'j']];
 const SAETZE = [{ id: 'sss', text: 'SSS' }, { id: 'sws', text: 'SWS' }, { id: 'wsw', text: 'WSW' }, { id: 'ssw', text: 'SsW' }, { id: 'nein', text: 'nicht eindeutig (kein Kongruenzsatz)' }];
-const KONG = [
-  ['drei Seiten: \\(a = 5\\) cm, \\(b = 6\\) cm, \\(c = 7\\) cm', 'sss', 'Drei Seiten gegeben → SSS.'],
-  ['\\(b = 4\\) cm, \\(c = 6\\) cm und der eingeschlossene Winkel \\(\\alpha = 50^\\circ\\)', 'sws', 'Zwei Seiten und der Winkel dazwischen → SWS.'],
-  ['\\(c = 8\\) cm mit den anliegenden Winkeln \\(\\alpha = 40^\\circ\\) und \\(\\beta = 70^\\circ\\)', 'wsw', 'Eine Seite und die beiden anliegenden Winkel → WSW.'],
-  ['\\(a = 7\\) cm, \\(b = 5\\) cm und \\(\\alpha = 80^\\circ\\) (gegenüber der längeren Seite)', 'ssw', 'Zwei Seiten und der Winkel gegenüber der längeren Seite → SsW.'],
-  ['drei Winkel: \\(\\alpha = 50^\\circ\\), \\(\\beta = 60^\\circ\\), \\(\\gamma = 70^\\circ\\)', 'nein', 'Drei Winkel legen nur die Form fest, nicht die Größe – die Dreiecke können verschieden groß sein.'],
-  ['\\(a = 4\\) cm, \\(b = 7\\) cm und \\(\\alpha = 30^\\circ\\) (gegenüber der kürzeren Seite)', 'nein', 'Der Winkel liegt der kürzeren Seite gegenüber – es kann zwei verschiedene Dreiecke geben.'],
-];
+const OPP = { a: '\\alpha', b: '\\beta', c: '\\gamma' };
+const ANL = { a: ['\\beta', '\\gamma'], b: ['\\alpha', '\\gamma'], c: ['\\alpha', '\\beta'] };
+// erzeugt zufällige Angaben zu einem Dreieck: [Text, Kongruenzsatz-Id, Lösungstext]
+function kongruenz() {
+  const typ = wahl(['sss', 'sws', 'wsw', 'ssw', 'nein-www', 'nein-ssw']);
+  const buch = ['a', 'b', 'c'];
+  if (typ === 'sss') {
+    let x, y, z; do { [x, y, z] = [zufall(3, 10), zufall(3, 10), zufall(3, 10)]; } while (x + y <= z || x + z <= y || y + z <= x);
+    return [`drei Seiten: \\(a = ${x}\\) cm, \\(b = ${y}\\) cm, \\(c = ${z}\\) cm`, 'sss', 'Drei Seiten gegeben → SSS.'];
+  }
+  if (typ === 'sws') {
+    const w = mischen(buch).slice(0, 2).sort(), dritte = buch.find((k) => !w.includes(k));
+    const [x, y] = [zufall(3, 9), zufall(3, 9)], ang = 5 * zufall(6, 21);
+    return [`\\(${w[0]} = ${x}\\) cm, \\(${w[1]} = ${y}\\) cm und der eingeschlossene Winkel \\(${OPP[dritte]} = ${ang}^\\circ\\)`, 'sws', 'Zwei Seiten und der Winkel dazwischen → SWS.'];
+  }
+  if (typ === 'wsw') {
+    const sd = wahl(buch), [w1, w2] = ANL[sd], al = 5 * zufall(6, 16), be = 5 * zufall(6, 16);
+    return [`\\(${sd} = ${zufall(4, 10)}\\) cm mit den anliegenden Winkeln \\(${w1} = ${al}^\\circ\\) und \\(${w2} = ${be}^\\circ\\)`, 'wsw', 'Eine Seite und die beiden anliegenden Winkel → WSW.'];
+  }
+  if (typ === 'ssw') {
+    const [lang, kurz] = mischen(buch).slice(0, 2);
+    const l = zufall(6, 10), k = l - zufall(1, 3), ang = 5 * zufall(6, 18);
+    return [`\\(${lang} = ${l}\\) cm, \\(${kurz} = ${k}\\) cm und \\(${OPP[lang]} = ${ang}^\\circ\\) (gegenüber der längeren Seite)`, 'ssw', 'Zwei Seiten und der Winkel gegenüber der längeren Seite → SsW.'];
+  }
+  if (typ === 'nein-www') {
+    let w1, w2; do { w1 = 5 * zufall(6, 20); w2 = 5 * zufall(6, 20); } while (w1 + w2 >= 160 || w1 === w2 || 180 - w1 - w2 === w1 || 180 - w1 - w2 === w2);
+    return [`drei Winkel: \\(\\alpha = ${w1}^\\circ\\), \\(\\beta = ${w2}^\\circ\\), \\(\\gamma = ${180 - w1 - w2}^\\circ\\)`, 'nein', 'Drei Winkel legen nur die Form fest, nicht die Größe – die Dreiecke können verschieden groß sein.'];
+  }
+  // Winkel liegt der kürzeren Seite gegenüber: b·sin(α) < a < b → zwei Dreiecke möglich
+  let kurz, lang, ang;
+  do { lang = zufall(6, 12); ang = wahl([25, 30, 35, 40]); kurz = zufall(3, lang - 1); } while (!(lang * Math.sin((ang * Math.PI) / 180) < kurz - 0.2));
+  const [sk, sl] = mischen(buch).slice(0, 2);
+  return [`\\(${sk} = ${kurz}\\) cm, \\(${sl} = ${lang}\\) cm und \\(${OPP[sk]} = ${ang}^\\circ\\) (gegenüber der kürzeren Seite)`, 'nein', 'Der Winkel liegt der kürzeren Seite gegenüber – es kann zwei verschiedene Dreiecke geben.'];
+}
 
 export function neueAufgabe(stufe) {
   if (stufe === 'leicht') {
@@ -29,7 +55,7 @@ export function neueAufgabe(stufe) {
     ] });
   }
   if (stufe === 'mittel') {
-    const senk = Math.random() < 0.5, k = zufall(-2, 2);
+    const senk = wahl([true, false]), k = zufall(-2, 2);
     const punkt = () => (senk ? [k + nichtNull(-5, 5), zufall(-4, 4)] : [zufall(-6, 6), k + nichtNull(-4, 4)]);
     const A = punkt(); let B; do { B = punkt(); } while (B[0] === A[0] && B[1] === A[1]);
     const sp = ([x, y]) => (senk ? [2 * k - x, y] : [x, 2 * k - y]);
@@ -42,7 +68,7 @@ export function neueAufgabe(stufe) {
         zahlSchritt({ id: 'b', titel: "Bildpunkt B'", frage: "Bestimme \\(B'\\).", felder: [{ label: "x_{B'} =", soll: Bp[0] }, { label: "y_{B'} =", soll: Bp[1] }], tipps: ['Gleiches Vorgehen wie bei \\(A\\).'], loesung: `\\(${P("B'", Bp)}\\)` }),
       ] });
   }
-  const [t, s, l] = wahl(KONG);
+  const [t, s, l] = kongruenz();
   return folge({ text: `Von einem Dreieck sind gegeben: ${t}.`, schritte: [
     auswahlSchritt({ id: 'k', titel: 'Kongruenzsatz', frage: 'Ist das Dreieck dadurch eindeutig festgelegt? Nach welchem Kongruenzsatz?', optionen: SAETZE, soll: s, tipps: ['SSS, SWS, WSW, SsW – der Großbuchstabe S steht bei SsW für die längere Seite.', 'Bei SWS muss der Winkel zwischen den Seiten liegen.'], loesung: l }),
     auswahlSchritt({ id: 'f', titel: 'Kongruent heißt …', frage: 'Was bedeutet „zwei Figuren sind kongruent“?', optionen: [{ id: 'd', text: 'Sie sind deckungsgleich (gleiche Form und Größe).' }, { id: 'f', text: 'Sie haben nur die gleiche Form.' }, { id: 'u', text: 'Sie haben den gleichen Umfang.' }], soll: 'd', tipps: ['Man kann sie durch Verschieben, Drehen oder Spiegeln aufeinanderlegen.'], loesung: 'Kongruent = deckungsgleich: gleiche Form und gleiche Größe.' }),

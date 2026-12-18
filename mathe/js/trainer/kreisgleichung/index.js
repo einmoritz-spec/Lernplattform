@@ -1,6 +1,5 @@
 // Trainer: Kreisgleichung – Mittelpunkt und Radius, quadratische Ergänzung, Lage von Punkt und Gerade
 
-import { Bruch } from '../../core/bruch.js';
 import { FARBEN } from '../../ui/grafik.js';
 import { merke } from '../../core/diagnose.js';
 import { wahl, zufall, nichtNull, zahlWert, dezTex, T } from '../gemeinsam.js';
@@ -9,6 +8,13 @@ export const titel = 'Kreisgleichung';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 
 const kl = (v, x) => (v === 0 ? `${x}^2` : `(${x} ${v < 0 ? '+' : '-'} ${Math.abs(v)})^2`);
+// Gerade u·x + v·y = c als TeX, Beiwert 1 ohne "1"
+const gl2 = (u, v, c) => {
+  const t = [];
+  if (u) t.push(u === 1 ? 'x' : u === -1 ? '-x' : `${u}x`);
+  if (v) t.push(t.length ? `${v < 0 ? '-' : '+'} ${Math.abs(v) === 1 ? '' : Math.abs(v)}y` : `${v === 1 ? '' : v === -1 ? '-' : v}y`);
+  return `${t.join(' ')} = ${c}`;
+};
 const kk = (v) => (v < 0 ? `(${v})` : `${v}`);
 const klam = (v, x) => (v === 0 ? x : `${x} ${v < 0 ? '+' : '-'} ${Math.abs(v)}`);
 const nahe = (e, s) => { const v = zahlWert(e); return Number.isFinite(v) && Math.abs(v - s) <= 0.006; };
@@ -23,19 +29,23 @@ export function neueAufgabe(stufe) {
   const rTex = Number.isInteger(r) ? `${r}` : `\\sqrt{${r2}} \\approx ${dezTex(r, 2)}`;
   const glAllg = `x^2 + y^2 ${D ? `${D < 0 ? '-' : '+'} ${Math.abs(D)}x` : ''} ${E ? `${E < 0 ? '-' : '+'} ${Math.abs(E)}y` : ''} ${F ? `${F < 0 ? '-' : '+'} ${Math.abs(F)}` : ''} = 0`.replace(/\s+/g, ' ');
 
-  // schwer: Punkt und Gerade
-  const P = [a + wahl([-1, 0, 1, 2, 3]) * Math.sign(zufall(-1, 1) || 1), b + zufall(-3, 3)];
-  const dP = Math.hypot(P[0] - a, P[1] - b);
-  const lageP = Math.abs(dP - r) < 1e-9 ? 'auf' : dP < r ? 'innen' : 'aussen';
-  const [mz, mn] = wahl([[0, 1], [3, 4], [-3, 4], [4, 3], [-4, 3]]);
-  const m = new Bruch(mz, mn), wurzel = Math.hypot(mz, mn) / mn; // √(m²+1) rational
+  // schwer: Punkt und Gerade – alle Zahlen ganz: Punkt aus einem Raster, Gerade in Koordinatenform u·x + v·y = c mit ganzzahligem Abstand
+  const lageP = wahl(['auf', 'innen', 'aussen']);
+  const kand = [];
+  for (let dx = -6; dx <= 6; dx++) for (let dy = -6; dy <= 6; dy++) {
+    const e = dx * dx + dy * dy, kl0 = e === r2 ? 'auf' : e < r2 ? 'innen' : 'aussen';
+    if (e > 0 && kl0 === lageP && (kl0 !== 'aussen' || e <= r2 + 30)) kand.push([dx, dy]);
+  }
+  const off = wahl(kand), P = [a + off[0], b + off[1]];
+  const dP = Math.hypot(off[0], off[1]);
+  const [gu, gv] = wahl([[3, 4], [4, 3], [3, -4], [4, -3], [1, 0], [0, 1], [-3, 4], [-4, 3]]);
+  const gN = Math.hypot(gu, gv);
   const art = wahl(['sekante', 'tangente', 'passante']);
-  const nBasis = new Bruch(b).sub(m.mul(a)); // Gerade durch M
-  const versatz = art === 'tangente' ? r * wurzel : art === 'sekante' ? (r * wurzel) / 2 : r * wurzel * 1.6;
-  const nWert = nBasis.wert + versatz * wahl([1, -1]);
-  const n = Bruch.ausDezimal(+nWert.toFixed(4));
-  const gTex = `y = ${m.null ? '' : `${m.eq(1) ? '' : m.eq(-1) ? '-' : m.tex()}x`}${n.null ? (m.null ? '0' : '') : ` ${m.null ? (n.wert < 0 ? '-' : '') : n.wert < 0 ? '-' : '+'} ${n.abs().tex()}`}`;
-  const dG = Math.abs(m.wert * a - b + n.wert) / Math.sqrt(m.wert ** 2 + 1);
+  const tAbst = art === 'tangente' ? r : art === 'sekante' ? zufall(1, r - 1) : r + zufall(1, 3);
+  const gc = gu * a + gv * b + wahl([1, -1]) * tAbst * gN;
+  const gTex = gl2(gu, gv, gc);
+  const dG = Math.abs(gu * a + gv * b - gc) / gN;
+  const gLinie = () => ({ punkte: [-40, 40].map((sv) => [(gc / (gu * gu + gv * gv)) * gu - gv * sv / gN, (gc / (gu * gu + gv * gv)) * gv + gu * sv / gN]), farbe: FARBEN[2], fuellen: false, breite: 2.4 });
 
   const S = {
     M: () => ({
@@ -87,17 +97,18 @@ export function neueAufgabe(stufe) {
       id: 'g', titel: 'Lage der Geraden',
       frage: `Wie liegt die Gerade \\(g\\colon\\ ${gTex}\\) zum Kreis?`,
       eingabe: { art: 'auswahl', optionen: [{ id: 'sekante', text: 'Sekante (zwei Schnittpunkte)' }, { id: 'tangente', text: 'Tangente (ein Berührpunkt)' }, { id: 'passante', text: 'Passante (kein Schnittpunkt)' }] },
-      pruefe: (w) => (w === art ? { ok: true, wert: w } : { ok: false, hinweis: `${{ sekante: 'Sekante hieße: \\(d < r\\) (zwei Schnittpunkte).', tangente: 'Tangente hieße: \\(d = r\\) (genau ein Berührpunkt).', passante: 'Passante hieße: \\(d > r\\) (kein Schnittpunkt).' }[w] || ''} Abstand der Geraden von \\(M\\): \\(d \\approx ${dezTex(dG, 2)}\\) – mit \\(r\\) vergleichen. Oder einsetzen und die Diskriminante prüfen.` }),
-      tipps: ['\\(d = \\frac{|m x_M - y_M + n|}{\\sqrt{m^2 + 1}}\\)', `Setze \\(m\\) und \\(n\\) aus \\(g\\) ein: \\(d = \\frac{|m \\cdot ${kk(a)} - ${kk(b)} + n|}{\\sqrt{m^2 + 1}}\\). Vergleiche dann \\(d\\) mit \\(r = ${rTex}\\).`, 'Alternativ: \\(y\\) in die Kreisgleichung einsetzen, Anzahl der Lösungen bestimmen.'],
-      loesung: `\\(d ${Math.abs(dG - r) < 1e-6 ? '=' : '\\approx'} ${dezTex(dG, 2)} ${art === 'tangente' ? '=' : art === 'sekante' ? '<' : '>'} r\\) – ${art}`, loesungWert: art,
+      pruefe: (w) => (w === art ? { ok: true, wert: w } : { ok: false, hinweis: `${{ sekante: 'Sekante hieße: \\(d < r\\) (zwei Schnittpunkte).', tangente: 'Tangente hieße: \\(d = r\\) (genau ein Berührpunkt).', passante: 'Passante hieße: \\(d > r\\) (kein Schnittpunkt).' }[w] || ''} Abstand der Geraden von \\(M\\): \\(d = ${dG}\\) – mit \\(r = ${rTex}\\) vergleichen. Oder einsetzen und die Diskriminante prüfen.` }),
+      tipps: gv === 0 || gu === 0 ? [gv === 0 ? 'Die Gerade ist senkrecht zur \\(x\\)-Achse: Der Abstand zu \\(M\\) ist der Unterschied der \\(x\\)-Koordinaten.' : 'Die Gerade ist parallel zur \\(x\\)-Achse: Der Abstand zu \\(M\\) ist der Unterschied der \\(y\\)-Koordinaten.', `Vergleiche den Abstand von \\(M(${a} \\mid ${b})\\) zur Geraden mit \\(r = ${rTex}\\): kleiner heißt Sekante, gleich Tangente, größer Passante.`]
+        : ['Für \\(g\\colon\\ ux + vy = c\\) gilt \\(d = \\frac{|u x_M + v y_M - c|}{\\sqrt{u^2 + v^2}}\\).', `Setze \\(M(${a} \\mid ${b})\\) ein: \\(d = \\frac{|${kk(gu)} \\cdot ${kk(a)} + ${kk(gv)} \\cdot ${kk(b)} - ${kk(gc)}|}{\\sqrt{${gu}^2 + ${gv}^2}}\\). Vergleiche dann \\(d\\) mit \\(r = ${rTex}\\).`, 'Alternativ: die Geradengleichung nach einer Variablen auflösen, in die Kreisgleichung einsetzen und die Anzahl der Lösungen bestimmen.'],
+      loesung: `\\(${art === 'tangente' ? `d = r = ${rTex}` : `d = ${dG}\\ ${art === 'sekante' ? '<' : '>'}\\ r = ${rTex}`}\\) – ${{ sekante: 'Sekante', tangente: 'Tangente', passante: 'Passante' }[art]}`, loesungWert: art,
       zusammenfassung: () => `${{ sekante: 'Sekante', tangente: 'Tangente', passante: 'Passante' }[art]}`,
     }),
   };
   const reihe = stufe === 'schwer' ? ['M', 'r', 'P', 'g'] : ['M', 'r'];
   const bild = () => ({
-    polygone: gez.has('r') ? [kreis(a, b, r)] : [],
+    polygone: [...(gez.has('r') ? [kreis(a, b, r)] : []), ...(stufe === 'schwer' && gez.has('g') ? [gLinie()] : [])],
     punkte: [...(gez.has('M') ? [{ x: a, y: b, farbe: FARBEN[5], label: 'M' }] : []), ...(stufe === 'schwer' ? [{ x: P[0], y: P[1], farbe: FARBEN[1], label: 'P' }] : [])],
-    funktionen: stufe === 'schwer' && gez.has('P') ? [{ f: (x) => m.wert * x + n.wert, farbe: FARBEN[2] }] : [],
+    funktionen: [],
   });
   return {
     text: stufe === 'schwer' ? 'Gegeben sind ein Kreis, ein Punkt und eine Gerade.' : 'Bestimme Mittelpunkt und Radius des Kreises.',

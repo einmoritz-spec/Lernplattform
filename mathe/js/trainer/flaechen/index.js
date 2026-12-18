@@ -141,10 +141,10 @@ export function neueAufgabe(stufe) {
     werte: { L, d, F, teilI, flaeche, f, g: A.g },
     grafik: {
       funktionen: [{ f: (x) => f.wert(x), farbe: FARBEN[0] }, ...(zwischen ? [{ f: (x) => A.g.wert(x), farbe: FARBEN[1] }] : [])],
-      flaechen: [{ f: (x) => f.wert(x), g: zwischen ? (x) => A.g.wert(x) : undefined, a: r[0], b: r[r.length - 1], farbe: FARBEN[0] }],
+      flaechen: [], // die Fläche (und damit die Grenzen) erst nach dem Schritt „ns“ zeigen
       mitte: { x: (r[0] + r[r.length - 1]) / 2, y: mitteY }, einheiten: { x: 12, y: 12 },
     },
-    nachSchritt: (sid) => (sid === 'ns' ? { kreuze: zwischen ? [] : L.map((z) => ({ x: z.wert, y: 0 })), punkte: zwischen ? L.map((z) => ({ x: z.wert, y: f.wert(z.wert), farbe: FARBEN[5] })) : [] } : null),
+    nachSchritt: (sid) => (sid === 'ns' ? { flaechen: [{ f: (x) => f.wert(x), g: zwischen ? (x) => A.g.wert(x) : undefined, a: r[0], b: r[r.length - 1], farbe: FARBEN[0] }], kreuze: zwischen ? [] : L.map((z) => ({ x: z.wert, y: 0 })), punkte: zwischen ? L.map((z) => ({ x: z.wert, y: f.wert(z.wert), farbe: FARBEN[5] })) : [] } : null),
     naechster() {
       const id = reihe.find((x) => !fertig.includes(x));
       if (!id) return null;

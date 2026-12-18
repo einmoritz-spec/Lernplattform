@@ -34,7 +34,9 @@ function aufgabe(stufe) {
     const xs = [...new Set([x1, x2])].sort((p, q) => p - q);
     schritte.push(zahlSchritt({ id: 'y', titel: 'y-Werte', frage: 'Setze die x-Werte in \\(g\\) ein (einfachere Gleichung).', felder: xs.map((x, i) => ({ label: `y_${xs.length > 1 ? i + 1 : ''} =`.replace('y_ =', 'y ='), soll: g(x) })), tipps: [`\\(g(x) = ${lin(m, n)}\\)`], loesung: `${xs.map((x) => `\\(S(${x} \\mid ${g(x)})\\)`).join(', ')}` }));
   }
-  return folge({ text: 'Bestimme die Schnittpunkte der Parabel \\(f\\) mit der Geraden \\(g\\).', tex: [`f(x) = ${quad(a, b, c)}`, `g(x) = ${lin(m, n)}`], grafik: { funktionen: [{ f, farbe: FARBEN[0] }, { f: g, farbe: FARBEN[1] }], punkte: pkt.map((p) => ({ ...p, farbe: '#111827', r: 5 })), mitte, einheiten: { x: 16, y: 16 } }, schritte });
+  // Die Schnittpunkte werden erst nach dem letzten Schritt markiert (sonst verraten sie die Lösung).
+  const letzte = schritte[schritte.length - 1].id;
+  return folge({ text: 'Bestimme die Schnittpunkte der Parabel \\(f\\) mit der Geraden \\(g\\).', tex: [`f(x) = ${quad(a, b, c)}`, `g(x) = ${lin(m, n)}`], grafik: { funktionen: [{ f, farbe: FARBEN[0] }, { f: g, farbe: FARBEN[1] }], punkte: [], mitte, einheiten: { x: 16, y: 16 } }, schritte, grafikNach: (sid) => (sid === letzte && pkt.length ? { punkte: pkt.map((p) => ({ ...p, farbe: '#111827', r: 5 })) } : null) });
 }
 
 export const neueAufgabe = aufgabe;

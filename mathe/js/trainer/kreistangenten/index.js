@@ -10,7 +10,7 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 
 // Tripel (r, t, d): Radius, Tangentenabschnitt, Abstand Mittelpunkt–Punkt
 const TRIPEL = [[3, 4, 5], [4, 3, 5], [6, 8, 10], [8, 6, 10], [5, 12, 13], [12, 5, 13], [9, 12, 15], [12, 9, 15], [8, 15, 17], [15, 8, 17], [7, 24, 25], [20, 21, 29], [21, 20, 29]];
-const cm = '\\text{ cm}';
+const EINHEITEN = ['cm', 'mm', 'dm', 'm'];
 const ATAN = (y, x) => (Math.atan2(y, x) * 180) / Math.PI;
 
 // Lage: M links, P rechts auf der Achse, Berührpunkte B1 (oben), B2 (unten); Maßstab so, dass alles passt
@@ -25,10 +25,11 @@ const ansicht = (L) => ({ x: L.P[0] - L.M[0] + L.R + 2.6, y: 2 * L.R + 2.4 });
 
 // eine Tangente von P aus; gesucht t oder d
 function laenge(stufe) {
-  const [r, t, d] = wahl(TRIPEL.slice(0, stufe === 'leicht' ? 8 : TRIPEL.length));
-  const ges = stufe === 'leicht' ? 't' : wahl(['t', 'd', 'r']);
+  const [r, t, d] = wahl(TRIPEL.slice(0, stufe === 'leicht' ? 10 : TRIPEL.length));
+  const ges = stufe === 'leicht' ? wahl(['t', 't', 'd']) : wahl(['t', 'd', 'r']);
+  const u = wahl(EINHEITEN), cm = `\\text{ ${u}}`;
   const L = lage(r, d), werte = { r, t, d };
-  const text = { r: `r = ${r}\\,\\text{cm}`, t: `\\overline{BP} = ${t}\\,\\text{cm}`, d: `\\overline{MP} = ${d}\\,\\text{cm}` };
+  const text = { r: `r = ${r}\\,\\text{${u}}`, t: `\\overline{BP} = ${t}\\,\\text{${u}}`, d: `\\overline{MP} = ${d}\\,\\text{${u}}` };
   const formel = { t: `\\overline{BP} = \\sqrt{${d}^2 - ${r}^2} = ${t}${cm}`, d: `\\overline{MP} = \\sqrt{${r}^2 + ${t}^2} = ${d}${cm}`, r: `r = \\sqrt{${d}^2 - ${t}^2} = ${r}${cm}` };
   const lab = { t: '\\overline{BP} =', d: '\\overline{MP} =', r: 'r =' };
   const linie = { r: [L.M, L.B1], t: [L.B1, L.P], d: [L.M, L.P] };
@@ -38,7 +39,7 @@ function laenge(stufe) {
     punkte: [['M', L.M, [-0.5, 0]], ['B', L.B1], ['P', L.P]],
     linien: [strecke(L.M, L.B1, DUNKEL), strecke(plus(L.B1, minus(L.B1, L.P), 0.35), L.P, '#7c3aed', 2.2), strecke(L.M, L.P, DUNKEL)],
     winkelListe: [{ S: L.B1, P: L.M, Q: L.P, sym: '', wert: 90, schritt: 'w', recht: true }],
-    extra: (gez) => ({ texte: ['r', 't', 'd'].map((k) => (k === ges ? beschr(...linie[k], gez.has('l') ? `${werte[k]} cm` : '?', gez.has('l') ? GRUEN : ROT, k === 'd' ? 0 : -0.35, k === 'd' ? -0.45 : 0.4) : beschr(...linie[k], `${werte[k]} cm`, BLAU, k === 'd' ? 0 : -0.35, k === 'd' ? -0.45 : 0.4))) }),
+    extra: (gez) => ({ texte: ['r', 't', 'd'].map((k) => (k === ges ? beschr(...linie[k], gez.has('l') ? `${werte[k]} ${u}` : '?', gez.has('l') ? GRUEN : ROT, k === 'd' ? 0 : -0.35, k === 'd' ? -0.45 : 0.4) : beschr(...linie[k], `${werte[k]} ${u}`, BLAU, k === 'd' ? 0 : -0.35, k === 'd' ? -0.45 : 0.4))) }),
     schritte: [
       gradSchritt({ id: 'w', titel: 'Winkel bei B', frage: 'Wie groß ist der Winkel \\(\\angle MBP\\) zwischen Berührradius und Tangente?', label: '\\angle MBP =', soll: 90, tipps: ['Eine Tangente steht immer senkrecht auf dem Berührradius.'], loesung: '\\(\\angle MBP = 90^\\circ\\) – das Dreieck \\(MBP\\) ist rechtwinklig.' }),
       zahlSchritt({ id: 'l', titel: 'Länge', frage: `Berechne \\(${lab[ges].slice(0, -2)}\\).`, felder: [{ label: lab[ges], soll: werte[ges], nach: cm }], tipps: [ges === 'd' ? '\\(\\overline{MP}\\) liegt dem rechten Winkel gegenüber – sie ist die Hypotenuse.' : 'Pythagoras im Dreieck \\(MBP\\); die Hypotenuse ist \\(\\overline{MP}\\).', `\\(${formel[ges].split(' = ').slice(0, 2).join(' = ')}\\)`], loesung: `\\(${formel[ges]}\\)`,
@@ -72,10 +73,10 @@ function zweiWinkel() {
 
 // Drachenviereck MAPB: Tangentenabschnitt, Fläche, Winkel
 function drachen() {
-  const [r, t, d] = wahl(TRIPEL);
+  const [r, t, d] = wahl(TRIPEL), u = wahl(EINHEITEN), cm = `\\text{ ${u}}`;
   const L = lage(r, d), ph = 2 * ATAN(r, t);
   return kreisAufgabe({
-    text: 'Von \\(P\\) aus berühren zwei Tangenten den Kreis mit Mittelpunkt \\(M\\) in \\(A\\) und \\(B\\).', tex: [`r = ${r}\\,\\text{cm}`, `\\overline{MP} = ${d}\\,\\text{cm}`],
+    text: 'Von \\(P\\) aus berühren zwei Tangenten den Kreis mit Mittelpunkt \\(M\\) in \\(A\\) und \\(B\\).', tex: [`r = ${r}\\,\\text{${u}}`, `\\overline{MP} = ${d}\\,\\text{${u}}`],
     R: L.R, mitte: L.M, zentrum: L.Z, ansicht: ansicht(L),
     punkte: [['M', L.M, [-0.5, 0]], ['A', L.B1], ['B', L.B2], ['P', L.P]],
     linien: [strecke(L.M, L.B1, DUNKEL), strecke(L.M, L.B2, DUNKEL), strecke(L.B1, L.P, '#7c3aed', 2.2), strecke(L.B2, L.P, '#7c3aed', 2.2), strecke(L.M, L.P, GRAU, 1.4)],
@@ -84,10 +85,10 @@ function drachen() {
       { S: L.B2, P: L.M, Q: L.P, sym: '', wert: 90, schritt: 't', recht: true, nurNach: true },
       { S: L.P, P: L.B1, Q: L.B2, sym: 'φ', wert: ph, text: `${zahl(ph, 1)}°`, schritt: 'w', abstand: 1.5, dy: 0.4 },
     ],
-    extra: (gez) => ({ polygone: gez.has('A') ? [{ punkte: [L.M, L.B1, L.P, L.B2], farbe: '#0d9488', fuellen: true, breite: 0.1 }] : [], texte: [beschr(L.B1, L.P, gez.has('t') ? `${t} cm` : '?', gez.has('t') ? GRUEN : ROT, 0.2, 0.4)] }),
+    extra: (gez) => ({ polygone: gez.has('A') ? [{ punkte: [L.M, L.B1, L.P, L.B2], farbe: '#0d9488', fuellen: true, breite: 0.1 }] : [], texte: [beschr(L.B1, L.P, gez.has('t') ? `${t} ${u}` : '?', gez.has('t') ? GRUEN : ROT, 0.2, 0.4)] }),
     schritte: [
       zahlSchritt({ id: 't', titel: 'Tangentenabschnitt', frage: 'Wie lang ist \\(\\overline{AP}\\)?', felder: [{ label: '\\overline{AP} =', soll: t, nach: cm }], tipps: ['Dreieck \\(MAP\\) ist rechtwinklig bei \\(A\\), Hypotenuse \\(\\overline{MP}\\).'], loesung: `\\(\\overline{AP} = \\sqrt{${d}^2 - ${r}^2} = ${t}${cm}\\)`, falsch: [{ werte: [Math.hypot(d, r)], hinweis: 'Gesucht ist eine Kathete – subtrahieren.' }] }),
-      zahlSchritt({ id: 'A', titel: 'Fläche des Drachenvierecks', frage: 'Wie groß ist der Flächeninhalt des Vierecks \\(MAPB\\)?', felder: [{ label: 'A =', soll: r * t, nach: '\\text{ cm}^2' }], tipps: ['Das Viereck besteht aus zwei rechtwinkligen Dreiecken \\(MAP\\) und \\(MBP\\).', '\\(A = 2 \\cdot \\frac{1}{2} \\cdot r \\cdot \\overline{AP}\\)'], loesung: `\\(A = 2 \\cdot \\frac{1}{2} \\cdot ${r} \\cdot ${t} = ${r * t}\\text{ cm}^2\\)`, falsch: [{ werte: [r * t / 2], hinweis: 'Das ist nur ein Dreieck – es sind zwei.' }] }),
+      zahlSchritt({ id: 'A', titel: 'Fläche des Drachenvierecks', frage: 'Wie groß ist der Flächeninhalt des Vierecks \\(MAPB\\)?', felder: [{ label: 'A =', soll: r * t, nach: `\\text{ ${u}}^2` }], tipps: ['Das Viereck besteht aus zwei rechtwinkligen Dreiecken \\(MAP\\) und \\(MBP\\).', '\\(A = 2 \\cdot \\frac{1}{2} \\cdot r \\cdot \\overline{AP}\\)'], loesung: `\\(A = 2 \\cdot \\frac{1}{2} \\cdot ${r} \\cdot ${t} = ${r * t}${cm}^2\\)`, falsch: [{ werte: [r * t / 2], hinweis: 'Das ist nur ein Dreieck – es sind zwei.' }] }),
       zahlSchritt({ id: 'w', titel: 'Winkel zwischen den Tangenten', frage: 'Wie groß ist \\(\\varphi = \\angle APB\\) (auf eine Nachkommastelle)?', felder: [{ label: '\\varphi \\approx', soll: ph, nach: '^\\circ' }], tol: 0.06, tipps: ['Im Dreieck \\(MAP\\): \\(\\tan\\frac{\\varphi}{2} = \\frac{r}{\\overline{AP}}\\).'], loesung: `\\(\\frac{\\varphi}{2} = \\tan^{-1}\\left(\\frac{${r}}{${t}}\\right) \\approx ${zahl(ph / 2, 2).replace(',', '{,}')}^\\circ \\Rightarrow \\varphi \\approx ${zahl(ph, 1).replace(',', '{,}')}^\\circ\\)`, falsch: [{ werte: [ph / 2], hinweis: 'Das ist erst der halbe Winkel.' }] }),
     ],
   });

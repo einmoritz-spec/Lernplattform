@@ -101,7 +101,7 @@ function luecke() {
     falsch: anders([{ werte: [0], hinweis: '\\(\\frac{0}{0}\\) ist kein Wert. Erst den gemeinsamen Faktor kürzen, dann einsetzen.' }, { werte: [b], hinweis: `Nach dem Kürzen bleibt \\(${P([b, 1]).tex()}\\) – hier musst du noch \\(x = ${c}\\) einsetzen.` }, { werte: [-b + c], hinweis: 'Setze die Lücke in den gekürzten Term ein: Aus \\(x + b\\) wird \\(x_0 + b\\) – prüfe das Vorzeichen von \\(b\\).' }], [grenz]) }));
   const a = folge({ text: 'Untersuche die Definitionslücke von \\(f\\).', tex: `f(x) = \\frac{${Z.tex()}}{${P([-c, 1]).tex()}}`, schritte });
   const gez = new Set();
-  const B = () => ({ funktionen: [{ f: (x) => (Math.abs(x - c) < 1e-3 ? NaN : f(x)), farbe: FARBEN[0] }], punkte: hebbar && gez.has('art') ? offen(c, grenz, FARBEN[0]) : [], mitte: { x: c, y: hebbar ? grenz : 0 }, einheiten: { x: 12, y: 12 } });
+  const B = () => ({ funktionen: [{ f: (x) => (Math.abs(x - c) < 1e-3 ? NaN : f(x)), farbe: FARBEN[0] }], punkte: hebbar && gez.has('gw') ? offen(c, grenz, FARBEN[0]) : [], mitte: { x: c, y: hebbar ? grenz : 0 }, einheiten: { x: 12, y: 12 } });
   a.grafik = B();
   a.nachSchritt = (s) => { gez.add(s); const x = B(); return { funktionen: x.funktionen, punkte: x.punkte }; };
   return a;
