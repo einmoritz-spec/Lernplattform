@@ -31,10 +31,31 @@ window.GSD = (() => {
     if (document.body) document.body.classList.toggle("ab-dunkel", d);
     zeigeAkzent(a);
     const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = d ? "#1b1d20" : "#faf8f4";
-    document.querySelectorAll("[data-gs-dunkel]").forEach(k => { k.innerHTML = d ? IC.mond : IC.sonne; k.dataset.tip = d ? "Heller Modus (d)" : "Dunkler Modus (d)"; k.setAttribute("aria-label", k.dataset.tip); });
+    document.querySelectorAll("[data-gs-dunkel]").forEach(k => { if (!k.querySelector(".gsd-wechsel")) k.innerHTML = WECHSEL; k.dataset.tip = d ? "Heller Modus (d)" : "Dunkler Modus (d)"; k.setAttribute("aria-label", k.dataset.tip); });
   }
   const punkt = a => `<i class="gsd-punkt${a ? "" : " fach"}"${a ? ` style="--p:${a}"` : ""}></i>`;
-  function setzeDunkel(an) { ls("dunkel", an ? "1" : "0"); anwenden(); document.dispatchEvent(new CustomEvent("gs-darstellung")); }
+  /* Sonne und Mond übereinander – CSS dreht das eine heraus, das andere herein */
+  const WECHSEL = `<span class="gsd-wechsel">${IC.sonne.replace("<svg", '<svg class="gsd-sonne"')}${IC.mond.replace("<svg", '<svg class="gsd-mond"')}</span>`;
+  /* Umschalten: neues Aussehen wächst als Kreis aus dem Knopf (View Transitions); ohne Unterstützung oder bei „Bewegung reduzieren“ sofort */
+  let laeuft = null;
+  function setzeDunkel(an, von) {
+    const los = () => { ls("dunkel", an ? "1" : "0"); anwenden(); document.dispatchEvent(new CustomEvent("gs-darstellung")); };
+    if (!document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches) return los();
+    laeuft?.skipTransition();
+    const k = (von?.getClientRects().length ? von : null) || [...document.querySelectorAll("[data-gs-dunkel]")].find(b => b.getClientRects().length);
+    const r = k ? k.getBoundingClientRect() : { left: innerWidth - 60, top: 20, width: 0, height: 0 };
+    const x = r.left + r.width / 2, y = r.top + r.height / 2, rad = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+    const zu = !an; // zurück zu hell: das Dunkle zieht sich in den Knopf zurück
+    html.classList.add("gs-wechsel"); html.classList.toggle("gs-wechsel-zu", zu);
+    laeuft = document.startViewTransition(los);
+    laeuft.ready.then(() => {
+      const kreis = [`circle(0px at ${x}px ${y}px)`, `circle(${rad}px at ${x}px ${y}px)`];
+      html.animate({ clipPath: zu ? kreis.reverse() : kreis },
+        { duration: zu ? 460 : 520, easing: zu ? "cubic-bezier(.55,0,.7,.4)" : "cubic-bezier(.3,0,.2,1)", fill: "both",
+          pseudoElement: zu ? "::view-transition-old(root)" : "::view-transition-new(root)" });
+    }).catch(() => { });
+    laeuft.finished.finally(() => { html.classList.remove("gs-wechsel", "gs-wechsel-zu"); laeuft = null; });
+  }
   function setzeAkzent(a) { ls("akzent", a || null); anwenden(); document.dispatchEvent(new CustomEvent("gs-darstellung")); }
 
   /* Farbwahl: kleines Feld direkt unter dem Knopf – Fachfarben, Farbfläche, Farbton, Schnellwahl, Hex */
@@ -82,7 +103,7 @@ window.GSD = (() => {
   }
 
   document.addEventListener("click", e => {
-    const d = e.target.closest("[data-gs-dunkel]"); if (d) { e.preventDefault(); setzeDunkel(!istDunkel()); return; }
+    const d = e.target.closest("[data-gs-dunkel]"); if (d) { e.preventDefault(); setzeDunkel(!istDunkel(), d); return; }
     const k = e.target.closest("[data-gs-akzent]"); if (k) { e.preventDefault(); e.stopPropagation(); auf(k); return; }
   });
   document.addEventListener("pointerdown", e => { if (pop && !e.target.closest(".gsd-pop, [data-gs-akzent], [data-gs-farbwahl]")) zu(); }, true);
@@ -99,5 +120,5 @@ window.GSD = (() => {
   if (document.body) anwenden(); else document.addEventListener("DOMContentLoaded", anwenden);
   return { istDunkel, setzeDunkel, akzent, setzeAkzent, anwenden, FARBEN, IC, punkt, farbwahl: auf,
     /* fertige Knöpfe für andere Kopfleisten (Arbeitsblatt) */
-    knoepfe: (cls = "") => `<button class="${cls}" data-gs-dunkel data-tip="${istDunkel() ? "Heller Modus (d)" : "Dunkler Modus (d)"}">${istDunkel() ? IC.mond : IC.sonne}</button>` };
+    knoepfe: (cls = "") => `<button class="${cls}" data-gs-dunkel data-tip="${istDunkel() ? "Heller Modus (d)" : "Dunkler Modus (d)"}">${WECHSEL}</button>` };
 })();
