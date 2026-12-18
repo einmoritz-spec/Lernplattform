@@ -23,7 +23,14 @@ export function ausVorlagen(VORLAGEN, stufe) {
   const v = wahl(VORLAGEN[stufe])();
   const buchst = 'abcdefgh';
   v.teile.forEach((t, i) => { t.id = `t${i}`; t.titel = `${buchst[i]}) ${t.titel}`; });
-  const a = folge({ text: v.text, tex: v.tex || null, grafik: v.grafik || null, schritte: v.teile });
+  // Kontext-Graph: erst nur die Achsen; die Kurve erscheint, wenn alle Teile gelöst sind – vorher würde sie
+  // Hochpunkte, Nullstellen usw. verraten, nach denen die Teilaufgaben fragen
+  const kurve = v.grafik && (v.grafik.funktionen?.length || v.grafik.punkte?.length) ? v.grafik : null;
+  const a = folge({ text: v.text, tex: v.tex || null, grafik: kurve ? { ...kurve, funktionen: [], punkte: [] } : v.grafik || null, schritte: v.teile });
+  if (kurve && !v.raum) {
+    const geloest = new Set();
+    a.nachSchritt = (sid) => { geloest.add(sid); return v.teile.every((t) => geloest.has(t.id)) ? { funktionen: kurve.funktionen, punkte: kurve.punkte || [] } : null; };
+  }
   if (v.raum) {
     // raum: Liste oder Funktion (gelöste Teilaufgaben) → Liste; so erscheinen Lösungen erst nach dem Lösen
     const gezeigt = new Set();

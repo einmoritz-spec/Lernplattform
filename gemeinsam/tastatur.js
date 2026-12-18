@@ -44,7 +44,7 @@ window.Bildschirmtastatur = (() => {
   let feld = null, offen = false;
   let ebene = "buchstaben", sprache = "en", sprachTaste = false, art = "en", schmal = true, layoutKey = "";
   let shift = "aus", shiftAuto = false, shiftZeit = 0;
-  let tippZiel = null, tippZeit = 0, letzteTaste = 0, letzterZeiger = 0, schliessT = 0;
+  let tippZiel = null, tippZeit = -1e9, letzteTaste = -1e9, letzterZeiger = 0, schliessT = 0;
   const wahl = new WeakMap();           // von Hand gewählte Sprache je Feld
   const zeiger = new Map();             // aktive Finger auf der Tastatur
 

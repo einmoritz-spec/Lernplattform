@@ -75,6 +75,7 @@ FELD = "main .feld input"
 
 async def t_term(b):
     s = await neue_seite(b, "handy"); await s.geh("/ueben/ableiten")
+    pruefe("öffnet nicht von selbst beim Laden", not await s.offen())
     pruefe("Termfeld hat inputmode=none", await s.js("() => document.querySelector('main .feld input').inputMode === 'none'"))
     await s.tipp_el(FELD)
     pruefe("öffnet beim Antippen", await s.offen())
