@@ -1,4 +1,5 @@
 """Fächer-Symbole der Startseite (bilder/symbol-<fach>.svg): quadratisch, je Fach nur Töne der Fachfarbe („Papier“).
+Dazu bilder/symbol-<fach>-dunkel.svg für den dunklen Modus: dunkel getönte Fläche, helle Formen.
 Aufruf: python3 tools/symbole_start.py"""
 from pathlib import Path
 ZIEL = Path(__file__).resolve().parent.parent / "bilder"
@@ -8,8 +9,12 @@ def mix(c, p, zu="#ffffff"):
     a = [int(c[i:i + 2], 16) for i in (1, 3, 5)]; b = [int(zu[i:i + 2], 16) for i in (1, 3, 5)]
     return "#" + "".join(f"{round(x * p + y * (1 - p)):02x}" for x, y in zip(a, b))
 
-def symbol(f):
-    c = FARBE[f]; t1 = mix(c, .15); t2 = mix(c, .36); t3 = mix(c, .64); d = mix(c, .76, "#000000")
+KARTE_DUNKEL = "#25282c"
+
+def symbol(f, dunkel=False):
+    c = FARBE[f]; t1 = mix(c, .15); t2 = mix(c, .36); t3 = mix(c, .64); d = mix(c, .76, "#000000"); weiss = "#fff"
+    if dunkel:
+        t1 = mix(c, .2, KARTE_DUNKEL); t2 = mix(c, .42, KARTE_DUNKEL); t3 = mix(c, .66, KARTE_DUNKEL); d = mix(c, .45); c = mix(c, .82); weiss = "#dfe3e8"
     def spross(x, y, a, b):
         return f'<rect x="{x - 1.5}" y="{y}" width="3" height="{78 - y}" fill="{d}"/><path d="M{x} {y + 9}a14 14 0 0 1-14-14a14 14 0 0 1 14 14z" fill="{a}"/><path d="M{x} {y + 3}a13 13 0 0 0 13-13a13 13 0 0 0-13 13z" fill="{b}"/>'
     def strich(pfad, farbe, w=6):
@@ -18,17 +23,18 @@ def symbol(f):
         mathe=f'<path d="M58 22L82 62H34z" fill="{t2}" stroke="{t2}" stroke-width="8" stroke-linejoin="round"/><rect x="18" y="54" width="44" height="44" rx="9" fill="{c}"/><circle cx="82" cy="78" r="21" fill="{t3}"/>',
         # aufgeschlagenes Buch, links ein A, rechts ein b
         deutsch=f'<path d="M60 36C47 27 27 27 14 32v56c13-5 33-5 46 4z" fill="{t2}"/><path d="M60 36c13-9 33-9 46-4v56c-13-5-33-5-46 4z" fill="{t3}"/><rect x="58.5" y="36" width="3" height="56" fill="{d}" opacity=".35"/>'
-                + strich("M26 74l11-30l11 30M30.5 64h13", c) + strich("M74 42v32", "#fff") + f'<circle cx="84" cy="64" r="10" fill="none" stroke="#fff" stroke-width="6"/>',
+                + strich("M26 74l11-30l11 30M30.5 64h13", c) + strich("M74 42v32", weiss) + f'<circle cx="84" cy="64" r="10" fill="none" stroke="{weiss}" stroke-width="6"/>',
         sachunterricht=f'<circle cx="86" cy="34" r="14" fill="{t2}"/><ellipse cx="86" cy="116" rx="66" ry="42" fill="{t3}"/><ellipse cx="28" cy="122" rx="64" ry="40" fill="{c}"/><rect x="38" y="56" width="4" height="28" fill="{d}"/><circle cx="40" cy="52" r="15" fill="{d}"/>',
         schulgarten=spross(36, 54, t3, t2) + spross(60, 44, c, t3) + spross(84, 54, t3, t2) + f'<rect x="16" y="76" width="88" height="26" rx="7" fill="{c}"/><path d="M16 83a7 7 0 0 1 7-7h74a7 7 0 0 1 7 7v3H16z" fill="{d}"/>',
         werken=f'<rect x="14" y="80" width="92" height="22" rx="6" fill="{t2}"/><g transform="rotate(-38 60 56)"><rect x="54" y="38" width="12" height="60" rx="6" fill="{t3}"/><rect x="34" y="18" width="52" height="26" rx="7" fill="{c}"/></g>',
         # Wochenplan: Tafel mit Kopfleiste und Feldern
-        gestalten=f'<rect x="20" y="22" width="80" height="78" rx="12" fill="#fff"/><path d="M20 34a12 12 0 0 1 12-12h56a12 12 0 0 1 12 12v8H20z" fill="{c}"/>'
+        gestalten=f'<rect x="20" y="22" width="80" height="78" rx="12" fill="{weiss}"/><path d="M20 34a12 12 0 0 1 12-12h56a12 12 0 0 1 12 12v8H20z" fill="{c}"/>'
                   + "".join(f'<rect x="{30 + 22 * i}" y="{52 + 20 * j}" width="16" height="14" rx="4" fill="{[[t2, c, t2], [t3, t2, t3]][j][i]}"/>' for j in range(2) for i in range(3)),
-        arbeitsblatt=f'<rect x="24" y="24" width="52" height="68" rx="7" fill="{t2}" transform="rotate(-9 50 58)"/><rect x="38" y="26" width="54" height="72" rx="7" fill="#fff"/><rect x="48" y="40" width="34" height="5" rx="2.5" fill="{t3}"/><rect x="48" y="54" width="34" height="5" rx="2.5" fill="{t2}"/><rect x="48" y="68" width="22" height="5" rx="2.5" fill="{t2}"/><g transform="rotate(38 84 80)"><rect x="79" y="52" width="11" height="42" rx="3" fill="{c}"/><path d="M79 94h11l-5.5 11z" fill="{d}"/></g>')
+        arbeitsblatt=f'<rect x="24" y="24" width="52" height="68" rx="7" fill="{t2}" transform="rotate(-9 50 58)"/><rect x="38" y="26" width="54" height="72" rx="7" fill="{weiss}"/><rect x="48" y="40" width="34" height="5" rx="2.5" fill="{t3}"/><rect x="48" y="54" width="34" height="5" rx="2.5" fill="{t2}"/><rect x="48" y="68" width="22" height="5" rx="2.5" fill="{t2}"/><g transform="rotate(38 84 80)"><rect x="79" y="52" width="11" height="42" rx="3" fill="{c}"/><path d="M79 94h11l-5.5 11z" fill="{d}"/></g>')
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" fill="{t1}"/>{g[f]}</svg>'
 
 if __name__ == "__main__":
     for f in FARBE:
         (ZIEL / f"symbol-{f}.svg").write_text(symbol(f), encoding="utf-8")
-    print(len(FARBE), "Symbole geschrieben")
+        (ZIEL / f"symbol-{f}-dunkel.svg").write_text(symbol(f, True), encoding="utf-8")
+    print(2 * len(FARBE), "Symbole geschrieben")
