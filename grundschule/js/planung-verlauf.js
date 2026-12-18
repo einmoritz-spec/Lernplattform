@@ -297,8 +297,10 @@
       else if (nimm("kopie")) { const k = structuredClone(x); k.id = L().uid(); p.phasen.splice(i + 1, 0, k); geaendert(true); }
       else if (nimm("weg")) { const weg = p.phasen.splice(i, 1)[0]; geaendert(true); hinweis(`„${weg.phase || "Phase"}“ entfernt`, () => { p.phasen.splice(i, 0, weg); geaendert(true); }); }
       /* Auswahlfelder (Sozialform, Methode, Material): ein Klick irgendwo in die Zelle öffnet die Auswahl */
-      else if (!e.target.closest("a,input,.sv-m,.pl-chip")) { const td = e.target.closest("td.sv-so,td.sv-mt,td.sv-me"); if (td) zelleOeffnen(td, x); }
+      else if (!e.target.closest("a,input,.sv-m,.pl-chip")) { const td = e.target.closest("td.sv-so,td.sv-mt,td.sv-me"); if (td) zelleOeffnen(td, x); else fokusZelle(e.target); }
     };
+    /* Klick neben das Textfeld einer Zelle (Rand, Leerraum): Cursor ins Feld */
+    const fokusZelle = ziel => { const td = ziel.closest("td.sv-lk,td.sv-ki,td.sv-ko"); const d = td && !ziel.closest("[contenteditable],button") && td.querySelector("[contenteditable]"); if (d) { d.focus(); const r = document.createRange(); r.selectNodeContents(d); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); } };
     /* Auswahlzelle öffnen; mit „taste“ (erstes getipptes Zeichen) landet es direkt im Suchfeld der Auswahl */
     const zelleOeffnen = (td, x, taste) => {
       if (td.classList.contains("sv-so")) { if (matchMedia("(max-width:700px)").matches) return; sozWaehlen(td, x); return; }
