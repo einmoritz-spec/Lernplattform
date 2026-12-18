@@ -2,6 +2,7 @@
 
 import { einlesen, auswerten } from '../../core/ausdruck.js';
 import { zahlWert, dezTex } from '../gemeinsam.js';
+import { merke } from '../../core/diagnose.js';
 
 export const z = (v, n = 3) => (Number.isInteger(v) ? String(v) : dezTex(v, n));
 export const vz = (v) => (v < 0 ? ` - ${z(-v)}` : ` + ${z(v)}`);
@@ -26,7 +27,7 @@ export function termPasst(eingabe, f, xs) {
     if (!Number.isFinite(soll)) continue;
     let ist;
     try { ist = auswerten(baum, { x }); } catch { return { ok: false, hinweis: 'Im Term darf nur \\(x\\) als Variable vorkommen.' }; }
-    if (!Number.isFinite(ist) || Math.abs(ist - soll) > 1e-6 * Math.max(1, Math.abs(soll))) return { ok: false };
+    if (!Number.isFinite(ist) || Math.abs(ist - soll) > 1e-6 * Math.max(1, Math.abs(soll))) { merke({ art: 'term', a: (w) => auswerten(baum, w), b: (w) => f(w.x), vars: ['x'], xs }); return { ok: false }; }
     n++;
   }
   return n >= 4 ? { ok: true } : { ok: false, hinweis: 'Der Term ist nicht lesbar.' };
@@ -47,6 +48,8 @@ export function zahlSchritt({ id, titel, frage, felder, tipps = [], loesung, tol
       const grenze = (f) => (Number.isInteger(f.soll) && tol === 0.011 && Math.abs(f.soll) >= 100 ? 1e-9 : tol + Math.abs(f.soll) * 1e-4);
       if (felder.every((f, i) => Math.abs(werte[i] - f.soll) <= grenze(f))) return { ok: true };
       for (const fa of falsch) if (fa.werte.every((v, i) => Math.abs(werte[i] - v) <= tol)) return { ok: false, hinweis: fa.hinweis };
+      const i = felder.findIndex((f, j) => Math.abs(werte[j] - f.soll) > grenze(f));
+      if (i >= 0) merke({ art: 'zahl', a: werte[i], b: felder[i].soll, wo: felder.length > 1 ? felder[i].label : '' });
       return { ok: false, hinweis: tipps[0] || 'Noch nicht richtig.' };
     },
     tipps, loesung, loesungWert: true, zusammenfassung: () => loesung,

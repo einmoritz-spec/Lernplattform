@@ -1,6 +1,7 @@
 // Eingaben der Schülerin mit der Lösung vergleichen
 
 import { einlesen, auswerten, variablen } from './ausdruck.js';
+import { merke } from './diagnose.js';
 
 // Zahl-Eingabe (auch 1+√2, 3/4, -0,5, 2π) → { wert, baum } oder { fehler }
 export function leseZahl(roh) {
@@ -15,7 +16,7 @@ export function leseZahl(roh) {
   }
 }
 
-export const gleicheZahl = (a, b, tol = 1e-9) => Math.abs(a - b) <= tol * Math.max(1, Math.abs(b));
+export const gleicheZahl = (a, b, tol = 1e-9) => { const ok = Math.abs(a - b) <= tol * Math.max(1, Math.abs(b)); if (!ok) merke({ art: 'zahl', a, b }); return ok; };
 
 // Zwei Terme gleichwertig? (an vielen zufälligen Stellen auswerten)
 export function gleichwertig(a, b, vars = ['x']) {
@@ -29,7 +30,7 @@ export function gleichwertig(a, b, vars = ['x']) {
       const x = auswerten(A, werte), y = auswerten(B, werte);
       if (!Number.isFinite(x) || !Number.isFinite(y)) continue;
       geprueft++;
-      if (Math.abs(x - y) > 1e-7 * Math.max(1, Math.abs(y))) return false;
+      if (Math.abs(x - y) > 1e-7 * Math.max(1, Math.abs(y))) { merke({ art: 'term', a: A, b: B, vars }); return false; }
     }
     return geprueft >= 6;
   } catch {
