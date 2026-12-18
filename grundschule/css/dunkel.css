@@ -137,14 +137,10 @@ html.gs-dunkel .rb-ab{border-color:var(--linie)}
 html.gs-dunkel .schlank .arb-k,html.gs-dunkel .schlank .arb-bild.zeichnung,html.gs-dunkel .arb-zeich{background:#d9dde2}
 html.gs-dunkel .schlank .arb-k b{background:var(--karte)}
 
-/* ---------- Wechsel hell/dunkel: Kreis aus dem Knopf (js/darstellung.js) ---------- */
-html.gs-wechsel::view-transition-old(root),html.gs-wechsel::view-transition-new(root){animation:none;mix-blend-mode:normal}
-html.gs-wechsel-zu::view-transition-old(root){z-index:2}
+/* ---------- Wechsel hell/dunkel: nur das Symbol – Sonne und Mond drehen ineinander (js/darstellung.js) ---------- */
 .gsd-wechsel{position:relative;display:grid;place-items:center}
 .gsd-wechsel svg{grid-area:1/1;transition:transform .5s cubic-bezier(.3,0,.2,1),opacity .3s ease}
 .gsd-mond{opacity:0;transform:rotate(-90deg) scale(.5)}
 html.gs-dunkel .gsd-sonne{opacity:0;transform:rotate(90deg) scale(.5)}
 html.gs-dunkel .gsd-mond{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.gsd-wechsel svg{transition:none}}
-/* während des Wechsels keine Farb-Übergänge (sonst blenden Karten im neuen Bild nach) – nur das Symbol dreht */
-html.gs-wechsel *:not(.gsd-wechsel svg){transition:none!important}
