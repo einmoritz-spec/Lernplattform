@@ -768,6 +768,22 @@ window.Bildschirmtastatur = (() => {
     document.addEventListener("selectionchange", () => { if(offen && document.activeElement === feld && !zeiger.size){ const v = shift; autoGross(); if(v !== shift) zeigeShift(); } });
     addEventListener("resize", () => { if(offen){ zeichnen(); messen(); sichtbar(false); } });
     document.addEventListener("gs-darstellung", aussehen);
+    // App verlassen und zurück: Android stellt den Fokus wieder her und blendet dabei die Systemtastatur ein,
+    // inputmode="none" zählt in dem Moment nicht. Schreibgeschützte Felder bekommen nie eine – also kurz sperren.
+    let gesperrt = null, freiT = 0;
+    const sperren = () => {
+      const a = document.activeElement;
+      if(!aktiv() || gesperrt || !istFeld(a)) return;
+      clearTimeout(freiT);
+      a.readOnly = true; gesperrt = a;
+    };
+    const freigeben = () => {
+      clearTimeout(freiT);
+      freiT = setTimeout(() => { const f = gesperrt; gesperrt = null; if(f) f.readOnly = false; }, 600);
+    };
+    document.addEventListener("visibilitychange", () => document.visibilityState === "hidden" ? sperren() : freigeben());
+    addEventListener("pagehide", sperren);
+    addEventListener("pageshow", e => { if(e.persisted || gesperrt) freigeben(); });
     return api;
   }
 
