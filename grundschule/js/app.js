@@ -725,7 +725,8 @@ function prKopf(titel) {
 const lpLaenge = x => x.p.join(" ").length + x.l.join(" ").length + (x.o || []).reduce((a, [, t]) => a + t.length, 0);
 // kurze Einleitung vor einer Liste („Die Schülerinnen und Schüler können“) gehört zur Liste
 const istLeit = t => (t.length < 70 && !/[.!?]$/.test(t.trim())) || (t.length < 240 && /:\s*$/.test(t));
-const absatz = t => { const h = punkte(prLinks(fakText(t))); return h.includes("<ul") ? `<div class="lp-p">${h.replace(/^([^<]*)/, "<p>$1</p>")}</div>` : `<p>${h}</p>`; };
+// Fußnoten des Lehrplans („⁸ Grundaufgaben sind …“) klein und grau
+const absatz = t => { const h = punkte(prLinks(fakText(t))); if (/^[⁰¹²³⁴⁵⁶⁷⁸⁹]+ /.test(t)) return `<p class="lp-fn">${h}</p>`; return h.includes("<ul") ? `<div class="lp-p">${h.replace(/^([^<]*)/, "<p>$1</p>")}</div>` : `<p>${h}</p>`; };
 function listeBox(x, mitTitel = true) {
   const p = x.p.slice(), lead = p.length && istLeit(p[p.length - 1]) && x.l.length ? p.pop() : "";
   const lang = x.l.length >= 6 && x.l.every(t => t.length < 95);
@@ -768,7 +769,7 @@ function knotenInhalt(k) {
   if (B.some(x => /Schuleingangsphase$|Klassenstufe 4$|Klassenstufen 3\/4$/.test(x.t)) && !B.some(x => /·/.test(x.t)) && !B.some(x => (x.i || []).length || x.o)) {
     const sp = B.map(x => ({ x, s: blockSpalte(x.t) }));
     const hatS1 = sp.some(v => v.s === "s1"), hatS2 = sp.some(v => v.s === "s2");
-    return `<div class="lp-zwei">${hatS1 && hatS2 ? `<div class="lp-zk s1">Schuleingangsphase</div><div class="lp-zk s2">${esc((sp.find(v => v.s === "s2").x.t.match(/Klassenstufen? [\d/]+$/) || ["Klassenstufe 4"])[0])}</div>` : ""}${sp.map(({ x, s }, i) => `<div class="lp-b ${hatS1 && hatS2 ? s + (s === "s0" ? " lp-beide" : "") : "s0 st-" + s}"${hatS1 && hatS2 && s !== "s0" ? ` data-st="${s === "s1" ? "Schuleingangsphase" : esc((sp.find(v => v.s === "s2").x.t.match(/Klassenstufen? [\d/]+$/) || ["Klassenstufe 4"])[0])}"` : ""}>${hatS1 && hatS2 && s === "s0" && sp[i - 1]?.s !== "s0" ? LP_BEIDE : ""}${listeBox({ ...x, t: !(hatS1 && hatS2) ? x.t : s === "s0" ? x.t.replace(/ ?· ?Schuleingangsphase und Klassenstufe 4$|^Schuleingangsphase und Klassenstufe 4$/, "") : "" })}</div>`).join("")}</div>`;
+    return `<div class="lp-zwei">${hatS1 && hatS2 ? `<div class="lp-zk s1">Schuleingangsphase</div><div class="lp-zk s2">${esc((sp.find(v => v.s === "s2").x.t.match(/Klassenstufen? [\d/]+$/) || ["Klassenstufe 4"])[0])}</div>` : ""}${sp.map(({ x, s }, i) => `<div class="lp-b ${hatS1 && hatS2 ? s + (s === "s0" && x.t ? " lp-beide" : "") : "s0 st-" + s}"${hatS1 && hatS2 && s !== "s0" ? ` data-st="${s === "s1" ? "Schuleingangsphase" : esc((sp.find(v => v.s === "s2").x.t.match(/Klassenstufen? [\d/]+$/) || ["Klassenstufe 4"])[0])}"` : ""}>${hatS1 && hatS2 && s === "s0" && x.t && !(sp[i - 1]?.s === "s0" && sp[i - 1].x.t) ? LP_BEIDE : ""}${listeBox({ ...x, t: !(hatS1 && hatS2) ? x.t : s === "s0" ? x.t.replace(/ ?· ?Schuleingangsphase und Klassenstufe 4$|^Schuleingangsphase und Klassenstufe 4$/, "") : "" })}</div>`).join("")}</div>`;
   }
   // Lernsituationen u. Ä. (Abbildungen, nummerierte Aufträge): Fluss mit Zwischenüberschriften, Bilder schweben rechts
   if (B.some(x => (x.i || []).length || x.o)) {

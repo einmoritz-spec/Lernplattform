@@ -584,27 +584,39 @@ Die Schülerinnen und Schüler können folgende Fachtermini in Übungszusammenh�
 ## Leistungseinschätzung
 ### Leistungseinschätzung
 #### th26-d-l0 | Leistungseinschätzung | 33
-Die Leistungseinschätzung richtet sich nach §48, Abs.1 und des Thüringer Schulgesetzes sowie nach §58, Abs. 1 bis und §59, Abs. 1 und der Thüringer Schulordnung. 14
+Die Leistungseinschätzung richtet sich nach §48, Abs.1 und 2 des Thüringer Schulgesetzes¹³ sowie nach §58, Abs. 1 bis 5 und §59, Abs. 1 und 2 der Thüringer Schulordnung.¹⁴
+¹³ Thüringer Ministerium für Bildung, Jugend und Sport (Hrsg.): Thüringer Schulgesetz ab 1. August 2024, 2024.
+¹⁴ Thüringer Ministerium für Bildung, Wissenschaft und Kultur (Hrsg.): Thüringer Schulordnung ab 1. August 2025, 2025.
 #### th26-d-l1 | Grundsätze | 33 | 34
-Für die Leistungseinschätzung ergeben sich die Anforderungen aus den Lernzielen des Lehrplans. Diese werden entsprechend der Klassensituation und den im Unterrichtsprozess bearbeiteten Inhalten unter Berücksichtigung der drei Anforderungsbereiche konkretisiert. Anforderungsbereich I Anforderungsbereich II Anforderungsbereich III Wiedergeben von selbständiges Anordnen, Verarbeiten komplexer Sachverhalten, Textinhalten Verarbeiten, Erklären und Sachverhalte (auch auf der und Kenntnissen im Darstellen bekannter Basis von Texten gelernten Zusammenhang, Sachverhalte (auch auf der unterschiedlicher medialer die Verständnissicherung Basis von Texten Form) mit dem Ziel, zu sowie das Anwenden und unterschiedlicher medialer selbstständigen Lösungen, Beschreiben geübter Form) unter vorgegebenen Gestaltungen oder Arbeitstechniken und Ver- Gesichtspunkten in einem Deutungen, Folgerungen, fahren durch Übung bekannten Verallgemeinerungen, Zusammenhang und Begründungen und selbstständiges Übertragen Wertungen zu gelangen; und Anwenden des Selbstständige Wahl Gelernten auf vergleichbare geeigneter Arbeitstechniken, neue Zusammenhänge und Strategien und Verfahren Sachverhalte zur Bewältigung der Aufgabe; Anwendung auf neue Problemstellungen und Reflektieren des eigenen Vorgehens.
-Übersicht der Anforderungsbereiche entsprechend der Bildungsstandards für das Fach Deutsch im Primarbereich 15 Die der Bewertung zugrunde liegenden Kriterien müssen nachvollziehbar sein und den Schülerinnen und Schüler rechtzeitig bekannt gegeben werden. Diese werden aus der Zielbeschreibung für die Sach- und Methodenkompetenz sowie für die Selbst- und Sozialkompetenz hergeleitet und für die Lernbereiche konkretisiert.
+Für die Leistungseinschätzung ergeben sich die Anforderungen aus den Lernzielen des Lehrplans. Diese werden entsprechend der Klassensituation und den im Unterrichtsprozess bearbeiteten Inhalten unter Berücksichtigung der drei Anforderungsbereiche konkretisiert.
+[Anforderungsbereich I]
+Wiedergeben von Sachverhalten, Textinhalten und Kenntnissen im gelernten Zusammenhang, die Verständnissicherung sowie das Anwenden und Beschreiben geübter Arbeitstechniken und Verfahren
+[Anforderungsbereich II]
+selbständiges Anordnen, Verarbeiten, Erklären und Darstellen bekannter Sachverhalte (auch auf der Basis von Texten unterschiedlicher medialer Form) unter vorgegebenen Gesichtspunkten in einem durch Übung bekannten Zusammenhang und selbstständiges Übertragen und Anwenden des Gelernten auf vergleichbare neue Zusammenhänge und Sachverhalte
+[Anforderungsbereich III]
+Verarbeiten komplexer Sachverhalte (auch auf der Basis von Texten unterschiedlicher medialer Form) mit dem Ziel, zu selbstständigen Lösungen, Gestaltungen oder Deutungen, Folgerungen, Verallgemeinerungen, Begründungen und Wertungen zu gelangen; Selbstständige Wahl geeigneter Arbeitstechniken, Strategien und Verfahren zur Bewältigung der Aufgabe; Anwendung auf neue Problemstellungen und Reflektieren des eigenen Vorgehens.
+[]
+Übersicht der Anforderungsbereiche entsprechend der Bildungsstandards für das Fach Deutsch im Primarbereich¹⁵
+Die der Bewertung zugrunde liegenden Kriterien müssen nachvollziehbar sein und den Schülerinnen und Schüler rechtzeitig bekannt gegeben werden. Diese werden aus der Zielbeschreibung für die Sach- und Methodenkompetenz sowie für die Selbst- und Sozialkompetenz hergeleitet und für die Lernbereiche konkretisiert.
 Die Leistungseinschätzung erfolgt auf der Basis der kriterialen und/oder individuellen Bezugsnorm. Die Verwendung eines individuellen Bezugsystems ermöglicht es, individuelle Lern- und Leistungsprofile zu entwickeln und bietet deshalb günstige Voraussetzungen für differenzierte Maßnahmen hinsichtlich der Entwicklung von Sprachkompetenzen.
 Zur Leistungsbewertung im Deutschunterricht der Grundschule dienen neben schriftlichen und mündlichen Formen auch integrative Lernzielkontrollen. Integrative Lernzielkontrollen beinhalten Aufgaben aus mehreren Lernbereichen.
 Diktate können nur Bestandteil einer integrativen Lernzielkontrolle sein, da sie in einer stressgeprägten Situation nur ausgewählte Leistungsbereiche der Rechtschreibung erfassen. Sie sind in dieser Form eher ein diagnostisches Instrument, um die individuelle Rechtschreibleistung zu ermitteln und darauf aufbauend geeignete Fördermaßnahmen folgen zu lassen. Eine regelmäßige Diagnostik ist unabdingbar, da sie die Entwicklung eines nachhaltigen Rechtschreibbewusstseins gezielt fördert.
 Unterstützend zur Feststellung der individuellen Rechtschreibleistung dienen eigene in offenen Schreibsituationen verfasste Texte. Diese zeigen, welche Strategien die Schülerinnen und Schüler auf dem Weg zur normgerechten Schreibung nutzen. In die Bewertung sollten sie nicht einbezogen werden.
 Im Rahmen der Leistungseinschätzung können selbst verfasste und nach Kriterien überarbeitete Texte bewertet werden. Dabei stehen Inhalt und sprachliches Ausdrucksvermögen im Vordergrund. Zur Kontrolle ihrer eigenen schriftlichen Leistungen können die Schülerinnen und Schüler geeignete Hilfsmittel benutzen.
 Das Vorlesen unbekannter Texte wird nicht bewertet.
+¹⁵ Kultusministerkonferenz (KMK): Bildungsstandards im Fach Deutsch für den Primarbereich (Jahrgangsstufe 4). Beschluss vom 23.06.2022, 2022.
 #### th26-d-l2 | Kriterien | 34 | 35
 Die Kriterien der Leistungseinschätzung ergeben sich aus den Zielbeschreibungen der Kompetenzbereiche im vorliegenden Lehrplan und können sich auf die Qualität des zu erwartenden Produktes, des Lernprozesses und auch auf die Präsentation des Arbeitsergebnisses beziehen.
 Nicht alle nachfolgenden Kriterien müssen zwingend in jede Form der Leistungsbewertung einfließen. Für Aussagen über die Angemessenheit, Qualität und Komplexität der Anforderungen stellen die Anforderungsbereiche einen Orientierungsrahmen dar, in dem sich die Leistungen der Schülerinnen und Schüler erfahrungsgemäß bewegen.
-Die nachfolgend aufgeführten möglichen Kriterien treffen auf alle Lernbereiche zu und sollten entsprechend der Aufgabenstellung in die Leistungseinschätzung einbezogen werden. Produktbezogene Kriterien
+Die nachfolgend aufgeführten möglichen Kriterien treffen auf alle Lernbereiche zu und sollten entsprechend der Aufgabenstellung in die Leistungseinschätzung einbezogen werden.
+[Produktbezogene Kriterien]
 - sprachliche Korrektheit
 - Vollständigkeit
 - inhaltliche Korrektheit
 - Adressatenbezug
 - Übersichtlichkeit
 - Beachtung der Aufgabenstellung
-Prozessbezogene Kriterien
+[Prozessbezogene Kriterien]
 - Grad der Selbstständigkeit
 - Grad der Kooperation
 - Leistung des Einzelnen in der Gruppenarbeit
@@ -612,42 +624,43 @@ Prozessbezogene Kriterien
 - Qualität der Planung und Durchführung
 - Kreativität
 - konstruktiver Umgang mit Fehlern
-Präsentationsbezogene Kriterien
+[Präsentationsbezogene Kriterien]
 - adressatengerechte Präsentation
 - Vortragsweise
 - inhaltliche Qualität
 - Strukturiertheit
 - Zeiteinteilung
 - Mediennutzung
-Reflexionsbezogene Kriterien
+[Reflexionsbezogene Kriterien]
 - Reflexion der einbezogenen Informationen
 - begründete Einschätzung von Vorgehensweisen und Lösungswegen
+[]
 Die nachfolgenden lernbereichsspezifischen Kriterien sollen ebenfalls entsprechend der Aufgabenstellung in die Leistungseinschätzung einbezogen werden.
-Zuhören:
+[Zuhören:]
 - inhaltliches Verständnis
 - Vollständigkeit wiedergegebener Informationen
 - Adäquatheit der entsprechenden Reaktion
-Sprechen:
+[Sprechen:]
 - Funktionsangemessenheit
 - Verständlichkeit
 - fachliche und themenbezogene Reaktion
-Lesen:
+[Lesen:]
 - Lesegeschwindigkeit und Lesegenauigkeit beim Vorlesen geübter Texte
 - angemessene Prosodie
 - korrekte Wiedergabe von Informationen
 - Qualität der Reflexion der eigenen Lesekompetenz
-Schreiben:
+[Schreiben:]
 - Korrektheit der Darstellungsart
 - Textstimmigkeit
 - Prozess des Überarbeitens
 - schriftsprachliche Richtigkeit bezogen auf das Regelverständnis
 - Angemessenheit von Schriftgestaltung
-Sprache und Sprachgebrauch untersuchen
+[Sprache und Sprachgebrauch untersuchen]
 - Korrektheit der Standardsprache
 - Anwendung von Regeln, Strategien und Regelmäßigkeiten
 - Grad der Selbstkontrolle
 - Grad der Sprachreflexion
-Sich mit Texten und anderen Medien auseinandersetzen:
+[Sich mit Texten und anderen Medien auseinandersetzen:]
 - sachgerechte Nutzung von auditiven und audiovisuellen Medien
 - Medien zur Recherche zu vorgegebenen Themen kritisch nutzen.
 - Beteiligung an Reflexionsgesprächen
@@ -662,20 +675,32 @@ Das Anspruchsniveau von Aufgaben in Lern- und Bewertungssituationen ergibt sich 
 - dem Umfang sowie der Tiefe der notwendigen Reflexion bzw. Urteilsbildung.
 Wichtig dabei ist, Leistung in unterschiedlichen Settings zu dokumentieren. Dabei soll nicht jede Ausarbeitung benotet werden - stattdessen dient sie als Diagnose- und Analyseinstrument, um weitere Entwicklungsprozesse gezielt initiieren zu können.
 Die in der Tabelle ausgewiesenen Anregungen sind als exemplarische Möglichkeiten der Leistungsbewertung zu verstehen. Die konkrete Ausgestaltung des Leistungsnachweises erfolgt unter Beachtung der didaktisch-methodischen Grundsätze des integrativen Deutschunterrichts und orientiert sich an den zu entwickelnden Kompetenzen der jeweiligen Lernbereiche. Dabei sind die spezifischen Bedingungen der jeweiligen Lerngruppe sowie die situativen Rahmenbedingungen angemessen zu berücksichtigen.
-Formen Beispiele Leistungskontrollen - integrative Lernzielkontrollen (bzw. - Kurzkontrollen zur Sinnerfassung von HörLernzielabschlüsse) und Lesetexten Leistungsnachweise Schreibaufgaben - kreative Schreibanlässe als Ausgangspunkt Schriftliche zur Diagnose von Regelverständnis,
-- adressaten- und funktionsgerechtes Schreiben Sonstiges - Schriftgestaltung und motorische Fähigkeiten
+[Schriftliche Leistungsnachweise: Leistungskontrollen (bzw. Lernzielabschlüsse)]
+- integrative Lernzielkontrollen
+- Kurzkontrollen zur Sinnerfassung von Hör- und Lesetexten
+[Schriftliche Leistungsnachweise: Schreibaufgaben]
+- kreative Schreibanlässe als Ausgangspunkt zur Diagnose von Regelverständnis,
+- adressaten- und funktionsgerechtes Schreiben
+[Schriftliche Leistungsnachweise: Sonstiges]
+- Schriftgestaltung und motorische Fähigkeiten
 - Portfolio
 - Sammlung eigener Texte (z.B. Geschichtenheft)
 - Lesetagebuch, Medientagebuch, Leserolle
-- Schreibtagebuch mündliche Kontrollen - Kurzvortrag Leistungsnachweise
+- Schreibtagebuch
+[Mündliche Leistungsnachweise: mündliche Kontrollen]
+- Kurzvortrag
 - Buchvorstellung
 - Redebeiträge
-Mündliche
-- Gedichtvortrag Sonstiges - Rollenspiele
+- Gedichtvortrag
+[Mündliche Leistungsnachweise: Sonstiges]
+- Rollenspiele
 - Lesungen
 - Vorlesesituationen
-- Autorenrunden, Schreibkonferenzen, Lesekonferenzen Projektorientiertes - Erstellung von Plakaten, Flipbooks,
-Praktische Leistungs- nachweise Arbeiten Lapbooks (fächerübergreifendes - Gestaltung von medialen Produkten (z.B. Arbeiten) Hörspielen, Videos, Podcasts, etc.)
+- Autorenrunden, Schreibkonferenzen, Lesekonferenzen
+[Praktische Leistungsnachweise: Projektorientiertes Arbeiten (fächerübergreifendes Arbeiten)]
+- Erstellung von Plakaten, Flipbooks, Lapbooks
+- Gestaltung von medialen Produkten (z.B. Hörspielen, Videos, Podcasts, etc.)
 - Gestaltungsaufgaben (z.B. Typogramme, Schriftexperimente mit Schriftgesprächen)
-Hinweis zur Erstellung des Dokuments:
+[]
+[Hinweis zur Erstellung des Dokuments:]
 Im Rahmen der sprachlichen Überarbeitung, Strukturierung sowie der Zusammenführung von Textbausteinen wurde generative KI unterstützend eingesetzt. Die inhaltliche Verantwortung, die Prüfung sowie die Endredaktion wurden von den Autorinnen und Autoren vollständig übernommen.

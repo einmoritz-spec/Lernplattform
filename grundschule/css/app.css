@@ -374,6 +374,8 @@ a.pr-ver{color:var(--akzent);font-weight:700;text-decoration:none}a.pr-ver:hover
 .lp-rail .lp-chips span{background:var(--flaeche)}
 .lp-blattrahmen.hat-neben .lp-k>.lp-neben{display:none}
 .lp-neben{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.lp-neben>.lp-nb{flex:1 1 260px}
+.lp-k p.lp-fn,.lp-zi p.lp-fn{font-size:12.5px;line-height:1.5;color:var(--hell);margin:10px 0 4px}
+.lp-fluss>figure.pr-abb:last-child{float:none;width:min(100%,780px);margin:18px 0 6px}
 .lp-rail.nur-s1 .st-s2,.lp-rail.nur-s2 .st-s1{display:none}
 .lp-nb{background:var(--flaeche);border-radius:12px;padding:11px 14px 12px}
 .lp-nt{font-size:10.5px;font-weight:800;color:var(--hell);letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
