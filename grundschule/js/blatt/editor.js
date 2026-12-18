@@ -229,6 +229,16 @@ function seiteFormat(nr) {
   if (start < 0) doc.s.format = neu; else doc.bs[start].fmt = neu;
   geaendert(true);
 }
+/* Hoch-/Querformat für den Seitenabschnitt eines Bausteins festlegen (z. B. Anordnung eines Ausschneidebogens) */
+function abschnittFormat(b, fmt) {
+  const i = idx(b.id); if (i < 0) return;
+  let start = -1, alt = doc.s.format === "quer" ? "quer" : "hoch";
+  for (let j = 0; j < i; j++) if (B[doc.bs[j].typ]?.umbruch) { start = j; if (doc.bs[j].fmt === "hoch" || doc.bs[j].fmt === "quer") alt = doc.bs[j].fmt; }
+  if (alt === fmt) return;
+  const naechst = doc.bs.findIndex((x, j) => j > i && B[x.typ]?.umbruch);
+  if (naechst >= 0 && !doc.bs[naechst].fmt) doc.bs[naechst].fmt = alt;
+  if (start < 0) doc.s.format = fmt; else doc.bs[start].fmt = fmt;
+}
 function seiteL(p) { return p ? { ...L, W: p.W || L.W, H: p.H || L.H, cw: p.cw || L.cw, unten: p.unten || L.unten } : L; }
 function einfuegen(b, index) {
   merken();
@@ -3384,7 +3394,7 @@ function zoneOeffnen(id, zi, pt) {
   else if (f.z.t === "text") textDirekt(b, f.z, zi);
   else if (f.z.t === "feld") feldFokus(f.z.k, true);   // nur zeigen, nicht hineinschreiben – Entf löscht dann den Baustein
   else if (f.z.t === "nr") nrPop(pt);
-  else if (f.z.t === "klick") { merken(); f.z.klick(b); geaendert(true); }
+  else if (f.z.t === "klick" || f.z.t === "weg") { merken(); f.z.klick(b); geaendert(true); }
   else if (f.z.t === "umschalt") { merken(); const l = new Set(b[f.z.k] || []); l.has(f.z.v) ? l.delete(f.z.v) : l.add(f.z.v); b[f.z.k] = [...l]; geaendert(true); }
 }
 /* Klick auf eine Aufgabennummer: Darstellung der Nummern für das ganze Blatt wählen */
@@ -4365,6 +4375,13 @@ function bindeFelder(box, d, istBaustein) {
       liste.onclick = e => { const bt = e.target.closest("[data-i]"); if (!bt) return; const a = tr[+bt.dataset.i]; merken(); Object.assign(d, { anw: AB.ausHtml(a.frage), loesung: AB.ausHtml(a.loesung), niveau: a.niveau || 0, ref: a.ref }); geaendert(true); };
     };
   }
+  // Enter in einem Feld mit data-enter löst den genannten Knopf aus (z. B. „Karte hinzufügen“), danach geht es im Feld weiter
+  $$("[data-enter]", box).forEach(el => el.addEventListener("keydown", e => {
+    if (e.key !== "Enter" || e.shiftKey || e.isComposing) return;
+    const bt = $(`[data-a="${el.dataset.enter}"]`, box); if (!bt) return;
+    e.preventDefault(); const k = el.dataset.k; knopf(bt);
+    setTimeout(() => $(`#abEig [data-k="${k}"], #abBand [data-k="${k}"]`)?.focus(), 60);
+  }));
   // Knöpfe
   box._knopf = knopf;
   $$("[data-a]", box).forEach(bt => bt.onclick = () => knopf(bt));
@@ -4422,7 +4439,7 @@ function bindeFelder(box, d, istBaustein) {
     }
     else if (a === "linAbst") { const r = bt.getBoundingClientRect(); linPop(d, bt.dataset.k || "lin", { x: r.left + r.width / 2, y: r.bottom }); }
     else if (a === "linStandard") { merken(); for (const x of ["ob", "mi", "un", "ab"]) delete doc.s["lm" + (doc.s.lin || "2") + x]; geaendert(true); }
-    else if (def?.aktion?.[a]) { merken(); if (def.aktion[a](d, bt.dataset) === false && a === "restZufall") meldung("Mit diesen Zahlen lässt sich der Rest nicht ergänzen"); def.gen && a.startsWith("fig") && def.gen(d); geaendert(true); }
+    else if (def?.aktion?.[a]) { merken(); if (bt.dataset.fmt && istBaustein) abschnittFormat(d, bt.dataset.fmt); if (def.aktion[a](d, bt.dataset) === false && a === "restZufall") meldung("Mit diesen Zahlen lässt sich der Rest nicht ergänzen"); def.gen && a.startsWith("fig") && def.gen(d); geaendert(true); }
   }
   $$(".ab-zuklapp, .ab-aufklapp", box).forEach(bt => bt.onclick = () => eigUmschalten());
 }
@@ -4804,6 +4821,7 @@ function binden() {
       };
       const bb = doc.bs.find(x => x.id === id);
       if (bb?.typ === "text" && !bb.fest && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand") && !(tn() && e.pointerType === "touch")) textFreiZiehen(e, id, klick);
+      else if (B[bb?.typ]?.lasso && e.pointerType !== "touch" && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand, .ab-zone.weg")) rahmenZiehen(e, klick);
       else ziehStart(e, { id, klick });
       return;
     }
