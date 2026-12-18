@@ -1422,3 +1422,29 @@ h4 .h-q{display:inline-block;margin-left:8px}h4 .h-q .quelle:first-child{margin-
 .pf-pop-inhalt table.tab thead th{position:sticky;top:-6px}
 .pf-pop-inhalt td.pf-tp{white-space:nowrap;letter-spacing:-1px}
 .pf-fuss{font-size:12.5px;color:var(--grau);margin:0 0 10px}
+
+/* Bereichs-Erklärung: „?“ neben der Bereichsüberschrift und Pop-up */
+.bh-knopf{position:relative;align-self:center;display:inline-grid;place-items:center;width:19px;height:19px;margin-left:-4px;border-radius:50%;border:1.5px solid var(--linie);color:var(--hell);font-size:11.5px;font-weight:800;line-height:1;transition:color .15s,border-color .15s,background .15s}
+.bh-knopf:hover,.bh-knopf:focus-visible{color:var(--akzent);border-color:var(--akzent);background:var(--akzent-hell);outline:none}
+.bh-box{position:relative;width:min(860px,94vw);padding:24px 28px 20px}
+.bh-zu{position:absolute;top:12px;right:14px;width:30px;height:30px;border-radius:50%;font-size:22px;line-height:1;color:var(--hell)}
+.bh-zu:hover{background:var(--flaeche);color:var(--tinte)}
+.bh-zu[data-tip]::after{left:auto;right:0;transform:none}
+.bh-ober{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--akzent)}
+.bh-box h2{margin:0 0 6px;font-size:22px;line-height:1.25;padding-right:34px}
+.bh-kurz{margin:0 0 16px;font-size:15px;line-height:1.55;color:var(--tinte)}
+.bh-teile{display:flex;flex-wrap:wrap;gap:8px}
+.bh-teil{flex:1 1 250px;background:var(--flaeche);border-radius:11px;padding:10px 13px 11px;font-size:13.5px;line-height:1.5}
+.bh-teil b{display:block;font-size:14px;margin-bottom:2px;color:var(--tinte)}
+.bh-teil span{color:var(--tinte);opacity:.8}
+.bh-begr{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px;font-size:12.5px}
+.bh-begr span,.bh-ql{font-size:11.5px;font-weight:700;color:var(--hell);margin-right:2px}
+.bh-begr i{font-style:normal;font-weight:700;background:var(--akzent-hell);color:var(--akzent);padding:1px 8px;border-radius:999px}
+.bh-quellen{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-top:16px;padding-top:11px;border-top:1px solid var(--linie);font-size:12.5px}
+.bh-q{white-space:nowrap}
+.bh-plan{font-weight:700;color:var(--grau);text-decoration:none}
+.bh-plan:hover{color:var(--akzent)}
+.bh-q .quelle{font-size:11.5px;margin-left:5px;vertical-align:0}
+.bh-q [data-tip]{position:relative}
+.bh-quellen .quelle[data-tip]::after{top:auto;bottom:calc(100% + 4px)}
+.bh-knopf::before{content:"";position:absolute;inset:-9px}
