@@ -229,36 +229,66 @@ function kastenPfeil(a, b, hw, hh, m = 2, farbe = PFEIL) {
   return S.linie(p1[0], p1[1], p2[0], p2[1], { farbe, d: .5 }) + S.pfad(`M${r2(p2[0] - s2 * Math.cos(ang - .5))} ${r2(p2[1] - s2 * Math.sin(ang - .5))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] - s2 * Math.cos(ang + .5))} ${r2(p2[1] - s2 * Math.sin(ang + .5))}`, { farbe, d: .5 });
 }
 /* Kreis (Ellipse) für n Kästen bw × bh, Start oben, im Uhrzeigersinn.
-   Gesucht werden die kleinsten Radien, bei denen sich keine Kästen berühren und zwischen Nachbarn ein sichtbarer Bogenpfeil bleibt. */
+   Gesucht werden die kleinsten Radien, bei denen sich keine Kästen berühren und zwischen Nachbarn ein sichtbarer Bogenpfeil bleibt.
+   Schnell: Ergebnisse werden zwischengespeichert (Farbwechsel, Neuzeichnen rechnen nichts neu), der Radius wird grob gesucht und
+   dann fein zurückverfolgt, und die Suche endet, sobald keine günstigere Ellipse mehr möglich ist – das Ergebnis bleibt dasselbe. */
+const KREIS_CACHE = new Map();
 function kreisPlan(n, ws, hs, wMax) {
+  const key = n + "|" + ws.map(x => x.toFixed(3)).join(",") + "|" + hs.map(x => x.toFixed(3)).join(",") + "|" + wMax.toFixed(3);
+  if (KREIS_CACHE.has(key)) return KREIS_CACHE.get(key);
+  const r = kreisPlanRechnen(n, ws, hs, wMax);
+  if (KREIS_CACHE.size > 400) KREIS_CACHE.delete(KREIS_CACHE.keys().next().value);
+  KREIS_CACHE.set(key, r);
+  return r;
+}
+function kreisPlanRechnen(n, ws, hs, wMax) {
   const bw = Math.max(...ws);
   const bh = Math.max(...hs);
   const gx = 5, gy = 3.5, pfeilMin = 5.5;
   const pos = (R, ry) => [...Array(n).keys()].map(i => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [R * Math.cos(a), ry * Math.sin(a), a]; });
   const aus = (q, p, i, m = 1.4) => Math.abs(q[0] - p[0]) > ws[i] / 2 + m || Math.abs(q[1] - p[1]) > hs[i] / 2 + m;
-  /* sichtbares Bogenstück zwischen Kasten i und i+1 */
   const bogen = (R, ry, P, i) => {
-    const j = (i + 1) % n, a1 = P[i][2], a2 = a1 + 2 * Math.PI / n, pt = t => [R * Math.cos(t), ry * Math.sin(t)];
+    const j = (i + 1) % n, a1 = P[i][2], a2 = a1 + 2 * Math.PI / n, pi = P[i], pj = P[j];
+    const xi = ws[i] / 2 + 1.4, yi = hs[i] / 2 + 1.4, xj = ws[j] / 2 + 1.4, yj = hs[j] / 2 + 1.4;
     let t1 = null, t2 = null;
-    for (let k = 0; k <= 120; k++) { const t = a1 + (a2 - a1) * k / 120, q = pt(t); if (aus(q, P[i], i) && aus(q, P[j], j)) { if (t1 == null) t1 = t; t2 = t; } }
+    for (let k = 0; k <= 120; k++) {
+      const t = a1 + (a2 - a1) * k / 120, qx = R * Math.cos(t), qy = ry * Math.sin(t);
+      if ((Math.abs(qx - pi[0]) > xi || Math.abs(qy - pi[1]) > yi) && (Math.abs(qx - pj[0]) > xj || Math.abs(qy - pj[1]) > yj)) { if (t1 == null) t1 = t; t2 = t; }
+    }
     if (t1 == null) return null;
+    const pt = t => [R * Math.cos(t), ry * Math.sin(t)];
     let L = 0; for (let k = 0; k < 12; k++) { const p = pt(t1 + (t2 - t1) * k / 12), q = pt(t1 + (t2 - t1) * (k + 1) / 12); L += Math.hypot(q[0] - p[0], q[1] - p[1]); }
     return { t1, t2, L };
   };
+  /* 0 = passt, 1 = zu eng, 2 = zu breit */
+  const pruefe = (R, ry) => {
+    const P = pos(R, ry);
+    if (P.some((p, i) => Math.abs(p[0]) + ws[i] / 2 > wMax / 2 + .01)) return { z: 2 };
+    if (P.some((p, i) => P.some((q, j) => j > i && Math.abs(p[0] - q[0]) < (ws[i] + ws[j]) / 2 + gx && Math.abs(p[1] - q[1]) < (hs[i] + hs[j]) / 2 + gy))) return { z: 1 };
+    const B = []; for (let i = 0; i < n; i++) { const b = bogen(R, ry, P, i); if (!b || b.L < pfeilMin) return { z: 1 }; B.push(b); }
+    return { z: 0, P, B };
+  };
+  const R0 = bw * .3, schritt = 8; /* grob in 4er-Schritten suchen, dann in halben Schritten zurück zum kleinsten passenden Radius */
   let best = null;
   for (let ry = 4; ry <= bh * 8 + 40; ry += .5) {
-    for (let R = bw * .3; R <= wMax / 2; R += .5) {
-      const P = pos(R, ry);
-      if (P.some((p, i) => Math.abs(p[0]) + ws[i] / 2 > wMax / 2 + .01)) break;
-      if (P.some((p, i) => P.some((q, j) => j > i && Math.abs(p[0] - q[0]) < (ws[i] + ws[j]) / 2 + gx && Math.abs(p[1] - q[1]) < (hs[i] + hs[j]) / 2 + gy))) continue;
-      const B = P.map((_, i) => bogen(R, ry, P, i));
-      if (B.some(b => !b || b.L < pfeilMin)) continue;
-      const h = Math.max(...P.map((p, i) => p[1] + hs[i] / 2)) - Math.min(...P.map((p, i) => p[1] - hs[i] / 2)), w = Math.max(...P.map((p, i) => p[0] + ws[i] / 2)) - Math.min(...P.map((p, i) => p[0] - ws[i] / 2));
-      /* niedrig zuerst, dann schmal; nicht viel flacher als 1 : 2,2 (sonst wirkt es nicht mehr wie ein Kreis) */
-      const kosten = h + w * .35 + (w > h * 2.4 ? (w - h * 2.4) : 0);
-      if (!best || kosten < best.kosten) best = { R, ry, P, B, h, w, kosten };
+    /* untere Schranke: die Höhe ist mindestens 1,5 · ry – danach kann nichts Günstigeres mehr kommen */
+    if (best && ry * 1.5 + bw * .35 > best.kosten) break;
+    let treffer = null;
+    for (let k = 0; ; k += schritt) {
+      const g = pruefe(R0 + k * .5, ry);
+      if (g.z === 1) continue;
+      for (let k2 = Math.max(0, k - schritt + 1); k2 <= k; k2++) {
+        const R = R0 + k2 * .5, f = k2 === k ? g : pruefe(R, ry);
+        if (f.z === 2) break;
+        if (f.z === 0) { treffer = { R, ...f }; break; }
+      }
       break;
     }
+    if (!treffer) continue;
+    const { R, P, B } = treffer;
+    const h = Math.max(...P.map((p, i) => p[1] + hs[i] / 2)) - Math.min(...P.map((p, i) => p[1] - hs[i] / 2)), w = Math.max(...P.map((p, i) => p[0] + ws[i] / 2)) - Math.min(...P.map((p, i) => p[0] - ws[i] / 2));
+    const kosten = h + w * .35 + (w > h * 2.4 ? (w - h * 2.4) : 0);
+    if (!best || kosten < best.kosten) best = { R, ry, P, B, h, w, kosten };
   }
   return best;
 }
