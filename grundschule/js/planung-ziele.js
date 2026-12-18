@@ -32,7 +32,7 @@
   const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const enthaelt = (t, w) => new RegExp(`(^|[\\s,(„"])${reEsc(w)}(?=$|[\\s,.;:!?)“"])`, "i").test(t);
   const gross = s => s ? s[0].toUpperCase() + s.slice(1) : s;
-  let weiterAuf = false, opsModus = "pk", semAlle = {}; // „Weitere Einordnung“ offen? Mathe-Operatoren nach Kompetenz oder Anforderungsbereich
+  let weiterAuf = false, opsModus = "pk", semAlle = {}, opsAuf = {}; // „Weitere Einordnung“ offen? Mathe-Operatoren nach Kompetenz oder Anforderungsbereich
 
   /* ---------- Verben: Indikativ bilden (3. Person Plural = Infinitiv, trennbare Vorsilbe ans Satzende) ---------- */
   const TRENN = ["zusammen", "zurück", "heraus", "herein", "hinein", "hervor", "weiter", "wieder", "vorbei", "voraus", "nach", "fest", "dar", "her", "hin", "mit", "vor", "weg", "ab", "an", "auf", "aus", "bei", "ein", "los", "zu", "um", "durch"];
@@ -311,9 +311,45 @@
     requestAnimationFrame(() => el.classList.add("auf"));
     const rumpf = $(".zw-rumpf", el);
     const lpLink = (lp, seite, tip) => `<a class="pl-s" href="#" data-pdf="${esc(lp.replace("/", "|"))}|${esc(seite)}" data-tip="${esc(tip)}">S. ${esc(seite)}</a>`;
+    /* „?“-Knopf und Erklärungen: nur wörtliche Stellen aus den Quellen, jeweils mit Seitenangabe */
+    const infoKnopf = k => `<button type="button" class="zw-info" data-info="${k}" aria-label="Erklärung">?</button>`;
+    const infoHtml = k => {
+      const zit = (t, link) => `<p>${esc(t)} ${link}</p>`;
+      const def = (n, t, link = "", unter = "") => `<b>${esc(n)}${unter ? `<small>${esc(unter)}</small>` : ""}</b><span>${t}${link ? " " + link : ""}</span>`;
+      const defs = l => `<div class="zw-info-dl">${l.join("")}</div>`;
+      const kmkM = (sei, tip) => lpLink("kmk/mathe", sei, "KMK-Bildungsstandards Mathematik Primarbereich: " + tip);
+      const teil = (h, inhalt) => `<section><h5>${esc(h)}</h5>${inhalt}</section>`;
+      const abTeil = f => teil("Anforderungsbereiche", (f === "mathe"
+          ? zit("Beim Erwerb prozess- und inhaltsbezogener Kompetenzen lassen sich drei Anforderungsbereiche unterscheiden, die für alle Schülerinnen und Schüler in der aktiven Auseinandersetzung mit mathematischen Anforderungen bedeutsam sind und unterschiedliche kognitive Ansprüche mathematischer Aktivitäten beschreiben.", kmkM("7", "Anforderungsbereiche"))
+            + zit("Im Allgemeinen nehmen Anspruch und kognitive Komplexität von Anforderungsbereich I bis Anforderungsbereich III zu. Die Auseinandersetzung mit Aufgabenstellungen zu allen drei Anforderungsbereichen ist für alle Schülerinnen und Schüler – unabhängig vom mathematischen Leistungsvermögen – von zentraler Bedeutung, um erfolgreich und nachhaltig prozessbezogene und inhaltsbezogene Kompetenzen auf- und auszubauen.", kmkM("9", "Anforderungsbereiche"))
+          : zit("Aufgaben können auch mehrere Anforderungsbereiche abdecken.", lpLink("kmk/deutsch", "10", "KMK-Bildungsstandards Deutsch Primarbereich: Anforderungsbereiche")))
+        + defs(LZ.ab[f].liste.map(a => def(a.id, esc(a.t), "", f === "mathe" ? a.name : "")))
+        + `<p class="zw-info-q">Zuordnung der Operatoren: ${esc(LZ.operatoren.hinweis)}.</p>`);
+      const pkTeil = () => teil("Prozessbezogene Kompetenzen",
+          zit("Prozessbezogene Kompetenzen zeigen sich in der lebendigen Auseinandersetzung mit Mathematik und auf die gleiche Weise – in der tätigen Auseinandersetzung – werden sie erworben. Die angestrebten Formen der Nutzung von Mathematik müssen daher auch regelmäßig genutzte Formen des Mathematiklernens sein.", kmkM("9", "Prozessbezogene Kompetenzen"))
+          + zit("Die prozessbezogenen Kompetenzen verdeutlichen, dass die Art und Weise der Auseinandersetzung mit mathematischen Fragen ein wesentlicher Teil der Entwicklung mathematischer Grundbildung ist.", kmkM("7", "Prozessbezogene Kompetenzen"))
+          + `<div class="zw-info-chips">${LZ.mathe.pk.liste.map(x => `<span>${esc(x.name)}</span>`).join("")}${lpLink(LZ.mathe.pk.lp, "8", "Thüringer Lehrplan Mathematik: prozessbezogene mathematische Kompetenzen (S. 8–9)")}</div>`
+          + `<p class="zw-info-q">${esc(LZ.mathe.pk.hinweis)}.</p>`);
+      if (k === "ops") return opsModus === "ab" ? abTeil("mathe") + pkTeil() : pkTeil() + abTeil("mathe");
+      if (k === "abd") return abTeil("deutsch");
+      if (k === "diff") return teil("Zielgleich oder zieldifferent",
+          zit("Je homogener eine Lerngruppe ist, umso eher ist ein zielgleicher Unterricht realisierbar. Bei sehr heterogenen Lernvoraussetzungen ist ein zieldifferenter Unterricht und eine Differenzierung der Lernziele entsprechend der individuellen Lernvoraussetzungen indiziert.", sLink("tlgus", "175", "Blumberg: zielgleich/zieldifferent"))
+          + zit("Entscheidend ist, dass mit dem festgelegten Lernziel ein individueller Lernfortschritt verbunden ist.", sLink("tlgus", "175", "Blumberg: zielgleich/zieldifferent")))
+        + teil("Basis und Erweitert", zit("Zur inneren Differenzierung sind dazu Ziele zur Förderung leistungsschwächerer Schüler*innen ebenso wichtig wie Ziele zum Fordern leistungsstärkerer Schüler*innen.", sLink("tlgus", "175", "Blumberg: innere Differenzierung"))
+          + defs([def("Basis", "Ziele zur Förderung leistungsschwächerer Schüler*innen"), def("Erweitert", "Ziele zum Fordern leistungsstärkerer Schüler*innen")]));
+      if (k === "dim") return teil("Dimensionen von Lernzielen",
+          zit("Eine weitere Differenzierung von Lernzielen betrifft ihre Dimensionierung, womit ursprünglich die Unterscheidung in kognitive, affektive und psychomotorische Lernziele gemeint ist, die auf die in den 1960er Jahren im US-amerikanischen Raum entwickelten Taxonomien von Lernzielen, klassischerweise auf die Lernziel-Taxonomie von Bloom, zurückgeht.", sLink("tlgus", "170", "Blumberg: Dimensionierung von Lernzielen"))
+          + defs(LZ.taxonomie.bereiche.map(b => def(b.name, `<i>${esc(b.kriterium)}</i><ol>${b.stufen.map(x => `<li>${esc(x)}</li>`).join("")}</ol>`)))
+          + `<p class="zw-info-q">Taxonomie nach Keck (2004), Tab. 2 bei Blumberg ${sLink("tlgus", LZ.taxonomie.seite, "Taxonomie von Lernzielen (Tab. 2)")}</p>`);
+      if (k === "qa") return teil("Querschnittsaufgaben",
+          zit("Zentrale Bildungsaufgaben, die sich als gemeinsame Aufgabe aller Fächer verstehen, werden als Querschnittsaufgaben definiert.", lpLink(qaLp[0], fach === "werken" ? "4" : "3", "Thüringer Lehrplan: Querschnittsaufgaben"))
+          + defs(LZ.querschnitt.liste.map(([a, n]) => def(a, esc(n))))
+          + `<p class="zw-info-q">Was das Fach dazu beiträgt: ${lpLink(qaLp[0], qaLp[1], "Thüringer Lehrplan: Beitrag des Faches zu den Querschnittsaufgaben")}</p>`);
+      return "";
+    };
     const chip = (id, n, an, attr, tip = "") => `<button class="zw-chip ${an ? "an" : ""}" data-${attr}="${esc(id)}" ${tip ? `data-tip="${esc(tip)}"` : ""}>${esc(n)}</button>`;
     const chips = (liste, wert, attr) => liste.map(([id, n, tip]) => chip(id, n, Array.isArray(wert) ? wert.includes(id) : wert === id, attr, tip)).join("");
-    const zeile = (name, inhalt, link = "", tip = "") => `<div class="zw-ein-z"><span ${tip ? `data-tip="${esc(tip)}"` : ""}>${esc(name)}</span><div class="zw-chips">${inhalt}</div>${link}</div>`;
+    const zeile = (name, inhalt, link = "", tip = "", info = "") => `<div class="zw-ein-z"><span ${tip ? `data-tip="${esc(tip)}"` : ""}>${esc(name)}${info ? infoKnopf(info) : ""}</span><div class="zw-chips">${inhalt}</div>${link}</div>`;
     const feld = (key, ph) => `<div contenteditable="plaintext-only" class="zw-ein" data-k="${key}" data-leer="${esc(ph)}">${esc(teile[key] || "")}</div>`;
     const quelleChip = () => {
       if (!meta.quelle) return "";
@@ -330,12 +366,15 @@
       return `<button class="zw-op ${un ? "un" : ""}" data-op="${esc(v)}" ${extra}${t ? ` data-tip="${esc(t[1] + " (" + LZ.mathe.thillmOps.quelle + ")")}"` : ""}>${esc(v)}</button>`; };
     const unb = v => LZ.pruefung.unbeobachtbar.some(u => endetMit(v.toLowerCase(), u));
     const hh = () => [...LZ.operatoren.I, ...LZ.operatoren.II, ...LZ.operatoren.III].map(([v]) => opKnopf(v)).join("");
+    /* Operatoren in Zeilen: Name links in fester Spalte, Operatoren rechts umbrechend */
+    const opZeile = (kopf, unter, tip, knoepfe) => `<div class="zw-op-z"><span class="zw-op-n" ${tip ? `data-tip="${esc(tip)}"` : ""}><b>${esc(kopf)}</b>${unter ? `<small>${esc(unter)}</small>` : ""}</span><div class="zw-op-r">${knoepfe}</div></div>`;
+    const abZeilen = f => `<div class="zw-op-tab">${["I", "II", "III"].map(s => { const a = LZ.ab[f].liste.find(x => x.id === s);
+      return opZeile(s, f === "mathe" ? a.name : ["Wiedergeben", "Zusammenhänge herstellen", "Reflektieren"][["I", "II", "III"].indexOf(s)], a.t, LZ.operatoren[s].map(([v]) => opKnopf(v)).join("")); }).join("")}</div>`;
     const ops = () => {
-      if (fach === "mathe") return `<div class="pl-seg zw-seg zw-opmodus"><button data-opm="pk" class="${opsModus === "pk" ? "an" : ""}">Prozessbezogene Kompetenzen</button><button data-opm="ab" class="${opsModus === "ab" ? "an" : ""}">Anforderungsbereiche</button></div>
-        ${opsModus === "pk" ? LZ.mathe.pk.liste.map(k => `<div class="zw-op-g"><span data-tip="${esc(k.name)} (Thüringer Lehrplan Mathematik, S. ${k.seite})">${esc(k.kurz)}</span>${k.verben.map(v => opKnopf(v, `data-pkz="${esc(k.name)}"`)).join("")}</div>`).join("")
-          : ["I", "II", "III"].map(s => `<div class="zw-op-g"><span data-tip="${esc(LZ.ab.mathe.liste.find(a => a.id === s).t)}">${s}</span>${LZ.operatoren[s].map(([v]) => opKnopf(v)).join("")}</div>`).join("")}`;
-      if (fach === "deutsch") return ["I", "II", "III"].map(s => `<div class="zw-op-g"><span data-tip="${esc(LZ.ab.deutsch.liste.find(a => a.id === s).t)}">${s}</span>${LZ.operatoren[s].map(([v]) => opKnopf(v)).join("")}</div>`).join("");
-      const weitere = `<details class="zw-weitere-ops"><summary>Weitere Operatoren</summary><div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div></details>`;
+      if (fach === "mathe") return `<div class="zw-op-kopf"><div class="pl-seg zw-seg zw-opmodus"><button data-opm="pk" class="${opsModus === "pk" ? "an" : ""}">Prozessbezogene Kompetenzen</button><button data-opm="ab" class="${opsModus === "ab" ? "an" : ""}">Anforderungsbereiche</button></div>${infoKnopf("ops")}</div>
+        ${opsModus === "pk" ? `<div class="zw-op-tab">${LZ.mathe.pk.liste.map(k => opZeile(k.kurz, "", `${k.name} (Thüringer Lehrplan Mathematik, S. ${k.seite})`, k.verben.map(v => opKnopf(v, `data-pkz="${esc(k.name)}"`)).join(""))).join("")}</div>` : abZeilen("mathe")}`;
+      if (fach === "deutsch") return `<div class="zw-op-kopf"><span class="zw-op-titel">Anforderungsbereiche</span>${infoKnopf("abd")}</div>${abZeilen("deutsch")}`;
+      const weitere = `<details class="zw-weitere-ops" data-auf="weitere" ${opsAuf.weitere ? "open" : ""}><summary>Weitere Operatoren</summary><div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div></details>`;
       if (fach === "schulgarten") return LZ.schulgarten.operatoren.gruppen.map(g => `<div class="zw-op-g"><span data-tip="${esc(LZ.schulgarten.operatoren.tip)} (Thüringer Lehrplan Schulgarten, S. 6–7)">${esc(g.name)}</span>${g.verben.map(([v, f]) => opKnopf(v, `data-fk="${f}"`)).join("")}</div>`).join("") + weitere;
       if (fach === "werken") return `<div class="zw-op-g"><span data-tip="Tätigkeiten der technischen Denk- und Arbeitsweisen (Thüringer Lehrplan Werken, S. ${LZ.werken.taetigkeiten.seite})">Tätigkeiten</span>${LZ.werken.taetigkeiten.liste.map(v => opKnopf(v)).join("")}</div>` + weitere;
       return `<div class="zw-op-g"><span data-tip="Verben der Kompetenzfaktoren in den Beispielen bei Blumberg (S. ${LZ.blumbergVerben.seite})">Faktor</span>${LZ.blumbergVerben.liste.map(v => opKnopf(v, `data-fk="${LZ.faktoren.liste.find(f => f.verbenIntern.includes(v))?.id || ""}"`, unb(v))).join("")}</div>`
@@ -347,7 +386,7 @@
       return da.map(knopf).join("") + (rest.length ? (semAlle[art] ? rest.map(knopf).join("") : "") + `<button class="zw-chip zw-alle" data-semalle="${art}">${semAlle[art] ? "weniger" : `alle ${liste.length}`}</button>` : ""); };
     const semOps = () => `<div class="zw-op-g sem"><span data-tip="${esc(SM.erfurt.name)}: Mögliche Operatoren für Zielformulierungen">Erfurt</span>${semChips(SM.erfurt.op, "eop", ([v, t]) => opKnopf(v, `data-tip="${esc(t)}"`))}${sLink(SM.erfurt.buch, SM.erfurt.seite, SM.erfurt.name + ": Mögliche Operatoren für Zielformulierungen")}</div>
       <div class="zw-op-g sem"><span data-tip="${esc(SM.nt.name)}: mögliche Verhaltenskomponenten (Operatoren)">Nordthür.</span>${semChips(SM.nt.op, "nop", ([v]) => opKnopf(v))}${sLink(SM.nt.buch, SM.nt.seite, SM.nt.name + ": mögliche Verhaltenskomponenten (Operatoren), S. " + SM.nt.seiteOp)}</div>`;
-    const opsBlock = () => !SEM() ? ops() : semOps() + (["schulgarten", "werken"].includes(fach) ? ops() : `<details class="zw-weitere-ops"><summary>${fach === "sachunterricht" ? "Weitere Operatoren" : "Lehrplan und Bildungsstandards"}</summary>${ops()}</details>`);
+    const opsBlock = () => !SEM() ? ops() : semOps() + (["schulgarten", "werken"].includes(fach) ? ops() : `<details class="zw-weitere-ops" data-auf="lp" ${opsAuf.lp ? "open" : ""}><summary>${fach === "sachunterricht" ? "Weitere Operatoren" : "Lehrplan und Bildungsstandards"}</summary>${ops()}</details>`);
     const kompAn = id => id === "sesoko" ? (meta.th || []).some(x => x === "selbst" || x === "sozial") : (meta.th || []).includes(id);
 
     /* Einordnung je Fach: wichtige Zeilen offen, der Rest unter „Weitere Einordnung“ */
@@ -356,8 +395,8 @@
       const lbZeile = () => { const k = fach === "deutsch" ? "kb" : "lb", l = [...new Set(Object.values(C.Z.knoten).filter(r => r.land === "th" && r.fach === fach && String(r.key).includes("~") && !/Kompetenzentwicklung/.test(r.bereich || "")).map(r => String(r.bereich || "").replace(/^Lernbereich:?\s+/, "")))];
         return zeile("Lernbereich", chips(l.map(x => [x, x]), meta[k], k), ""); };
       const th = SEM() ? "" : zeile("Kompetenzmodell", chips(LZ.thModell.liste, meta.th || [], "th"), lpLink(thLp[0], thLp[1], "Thüringer Lehrplan: Lernkompetenzen"), LZ.thModell.tip);
-      const dim = zeile("Dimension", chips(LZ.taxonomie.bereiche.map(b => [b.id, b.name, b.kriterium + ": " + b.stufen.join(" · ")]), meta.dim, "dim"), sLink("tlgus", LZ.taxonomie.seite, "Taxonomie von Lernzielen (Tab. 2)"));
-      const qa = zeile("Querschnitt", chips(LZ.querschnitt.liste.map(([k, n]) => [k, k, n]), meta.qa || [], "qa"), lpLink(qaLp[0], qaLp[1], "Thüringer Lehrplan: Beitrag des Faches zu den Querschnittsaufgaben"));
+      const dim = zeile("Dimension", chips(LZ.taxonomie.bereiche.map(b => [b.id, b.name, b.kriterium + ": " + b.stufen.join(" · ")]), meta.dim, "dim"), sLink("tlgus", LZ.taxonomie.seite, "Taxonomie von Lernzielen (Tab. 2)"), "", "dim");
+      const qa = zeile("Querschnitt", chips(LZ.querschnitt.liste.map(([k, n]) => [k, k, n]), meta.qa || [], "qa"), lpLink(qaLp[0], qaLp[1], "Thüringer Lehrplan: Beitrag des Faches zu den Querschnittsaufgaben"), "", "qa");
       const abZ = f => zeile("Anforderungsbereich", chips(LZ.ab[f].liste.map(a => [a.id, a.id + " · " + (f === "mathe" ? a.name : ["Wiedergeben", "Zusammenhänge", "Reflektieren"][["I", "II", "III"].indexOf(a.id)]), a.t]), meta.ab, "ab"), lpLink(LZ.ab[f].lp, LZ.ab[f].seite, "KMK-Bildungsstandards"));
       const faktor = () => SEM() ? "" : zeile("Kompetenzfaktor", chips(LZ.faktoren.liste.map(f => [f.id, f.name, f.t]), meta.faktor, "faktor"), sLink("tlgus", LZ.faktoren.seite, "Kompetenzfaktoren nach Lauterbach"));
       let oben = "", mehr = "";
@@ -427,7 +466,7 @@
           ${fw.length ? `<div class="zw-fw"><span data-tip="${esc(LZ.mathe.fachwortschatz.tip)}">Fachwortschatz</span>${fw.map(x => `<button class="zw-chip" data-fw="${esc(x.t)}">${esc(x.t)}</button>`).join("")}</div>` : ""}</section>`;
       const tun = `<section class="zw-b"><h4>Tun <small>Operator</small></h4>${feld("op", PZ.op || (fach === "schulgarten" ? "z. B. Freude empfinden" : "z. B. unterscheiden"))}<div class="zw-ops">${sem && haupt ? "" : opsBlock()}</div></section>`;
       const indem = `<section class="zw-b"><h4>Woran man es sieht <small>, ${esc(indemKopf(teile))}…</small>${sem ? sLink(SM.indem.buch, SM.indem.seite, "Beispiel einer Zielformulierung mit „indem“ (Startseminar Deutsch)") : MITFAKTOR(fach) ? sLink("tlgus", "178", "„indem“ als Formulierungshilfe") : ""}</h4>${feld("indem", indemBsp)}</section>`;
-      const diff = `<section class="zw-b"><h4>Differenzierung ${sLink("tlgus", "175", "zielgleich/zieldifferent")}</h4>
+      const diff = `<section class="zw-b"><h4>Differenzierung${infoKnopf("diff")}${sLink("tlgus", "175", "zielgleich/zieldifferent")}</h4>
           <div class="pl-seg zw-seg"><button data-diff="0" class="${meta.diff.an ? "" : "an"}">zielgleich</button><button data-diff="1" class="${meta.diff.an ? "an" : ""}">zieldifferent</button></div>
           ${meta.diff.an ? `<div class="zw-diff"><span>Basis</span><div contenteditable="plaintext-only" class="zw-ein" data-d="basis" data-leer="${esc(platzhalter(fach))}">${esc(meta.diff.basis || "")}</div>
             <span>Erweitert</span><div contenteditable="plaintext-only" class="zw-ein" data-d="erw" data-leer="${esc(platzhalter(fach))}">${esc(meta.diff.erw || "")}</div></div>` : ""}
@@ -476,9 +515,35 @@
     const vorschauNeu = () => { $(".zw-satz", el).innerHTML = vorschau(teile); $(".zw-pruef", el).innerHTML = pruefHtml(pr()); };
     zeichne();
     const zu = () => { if (modus() !== modusStart) o.beiModus?.(); el.classList.remove("auf"); setTimeout(() => el.remove(), 180); document.removeEventListener("keydown", taste, true); };
-    const taste = e => { if (e.key === "Escape" && !document.querySelector(".pdl-pop")) { e.stopPropagation(); zu(); } };
+    const taste = e => { if (e.key === "Escape" && !document.querySelector(".pdl-pop")) { e.stopPropagation(); if (infoPop) infoZu(); else zu(); } };
     document.addEventListener("keydown", taste, true);
-    el.addEventListener("toggle", e => { if (e.target.matches?.(".zw-weiter")) weiterAuf = e.target.open; }, true);
+    el.addEventListener("toggle", e => { if (e.target.matches?.(".zw-weiter")) weiterAuf = e.target.open; if (e.target.matches?.(".zw-weitere-ops[data-auf]")) opsAuf[e.target.dataset.auf] = e.target.open; }, true);
+    /* „?“-Erklärungen: kleines Fenster unter dem Knopf, schließt bei Klick daneben, Esc oder Scrollen */
+    let infoPop = null;
+    const infoZu = () => { infoPop?.remove(); infoPop = null; $$(".zw-info.an", el).forEach(b => b.classList.remove("an")); };
+    el.addEventListener("click", e => {
+      const k = e.target.closest("[data-info]");
+      if (!k) { if (infoPop && !e.target.closest(".zw-info-pop")) infoZu(); return; }
+      e.preventDefault(); e.stopPropagation();
+      const war = infoPop?.dataset.k === k.dataset.info; infoZu(); if (war) return;
+      infoPop = document.createElement("div"); infoPop.className = "zw-info-pop"; infoPop.dataset.k = k.dataset.info;
+      infoPop.innerHTML = infoHtml(k.dataset.info); el.append(infoPop); k.classList.add("an"); infoPop._k = k;
+      infoLage();
+    }, true);
+    /* unter dem Knopf, sonst darüber – nie über dem Knopf selbst; folgt beim Scrollen */
+    const infoLage = () => {
+      if (!infoPop) return; const k = infoPop._k;
+      if (!k.isConnected) { infoZu(); return; }
+      const feldR = $(".zw-feld", el).getBoundingClientRect(), r = k.getBoundingClientRect(), w = Math.min(540, feldR.width - 24);
+      if (r.bottom < feldR.top || r.top > innerHeight) { infoZu(); return; }
+      infoPop.style.width = w + "px"; infoPop.style.maxHeight = "none";
+      infoPop.style.left = Math.max(feldR.left + 12, Math.min(r.left - 14, feldR.right - 12 - w)) + "px";
+      const h = infoPop.scrollHeight, unten = innerHeight - r.bottom - 16, oben = r.top - 16, nachUnten = unten >= Math.min(h, 280) || unten >= oben;
+      const max = Math.min(h, nachUnten ? unten : oben, 560);
+      infoPop.style.maxHeight = max + "px";
+      infoPop.style.top = (nachUnten ? r.bottom + 8 : r.top - 8 - max) + "px";
+    };
+    rumpf.addEventListener("scroll", infoLage, { passive: true });
     el.addEventListener("input", e => {
       const k = e.target.closest("[data-k]"); if (k) { teile[k.dataset.k] = k.innerText.trim(); if (k.dataset.k === "op" && !meta.dimFest) Object.assign(meta, einordnen(teile.op, fach)); vorschauNeu(); return; }
       const d = e.target.closest("[data-d]"); if (d) meta.diff[d.dataset.d] = d.innerText.trim();
