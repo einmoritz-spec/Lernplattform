@@ -340,3 +340,13 @@ body[data-seite="ueben"] #kopf, body[data-seite="fit"] #kopf { display: none; }
   .ueben .sk { height: 42px; font-size: 14.5px; }
   .schritt-rueck, .tipp { font-size: 15.5px; }
 }
+/* So geht’s: Regel des Schritts vorn, alle Merkpunkte des Themas aufklappbar */
+.erklaer-schritt { margin: 0 0 6px; }
+.erklaer-schritt li { color: var(--text); font-weight: 550; }
+.erklaer-mehr { margin-top: 8px; }
+.erklaer-mehr summary { cursor: pointer; font-size: 13px; font-weight: 650; color: var(--grau); padding: 6px 0; list-style: none; }
+.erklaer-mehr summary::-webkit-details-marker { display: none; }
+.erklaer-mehr summary::before { content: '›'; display: inline-block; width: 14px; transition: transform .15s; }
+.erklaer-mehr[open] summary::before { transform: rotate(90deg); }
+.erklaer-thema li.passend { color: var(--text); }
+.erklaer-thema details li:not(.passend) { color: #64748b; }
