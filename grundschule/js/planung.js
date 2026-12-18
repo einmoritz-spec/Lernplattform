@@ -48,7 +48,7 @@
   const neu = () => {
     const d = new Date();
     return { id: uid(), titel: "", thema: "", klasse: "", datum: d.toISOString().slice(0, 10), beginn: "08:00", dauer: 45,
-      ziele: [""], bezug: null, phasen: [["Einstieg", 5], ["Erarbeitung", 20], ["Sicherung", 15], ["Reflexion", 5]].map(([p, m]) => window.PlanungVerlauf.neuePhase(p, m)),
+      ziele: [""], bezug: null, phasen: [["Einstieg", 5], ["Erarbeitung", 20], ["Sicherung", 15], ["Reflexion", 5]].map(([p, m]) => window.PlanungVerlauf.neuePhase(p, m)), vorlage: "standard",
       material: "", notizen: "", sachanalyse: "", lernvoraussetzungen: "", einheit: "", reflexion: { module: [], werte: {} }, kl: "", std: null, fach: "", geaendert: Date.now() };
   };
   const fuer = id => P.find(p => p.id === id);
@@ -433,7 +433,8 @@
       pp.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); pp.querySelector("[data-ok]").click(); } };
     });
   }
-  function dauerWaehlen(knopf, p, fertig) {
+  function dauerWaehlen(knopf, p, fertig0) {
+    const alt = p.dauer, fertig = () => { fertig0(); window.PlanungVerlauf?.dauerGeaendert?.(p, alt, fertig0); };
     pop(knopf, `<div class="pl-pop-titel">Dauer</div><div class="pl-seg pl-pop-seg">${[45, 90].map(d => `<button data-d="${d}" class="${p.dauer === d ? "an" : ""}">${d} Min.</button>`).join("")}<input type="number" min="5" max="300" step="5" value="${p.dauer}" id="plDF" aria-label="Dauer in Minuten"></div>`, pp => {
       pp.onclick = e => { const b = e.target.closest("[data-d]"); if (!b) return; p.dauer = +b.dataset.d; pp.remove(); fertig(); };
       $("#plDF", pp).onchange = e => { p.dauer = Math.max(5, +e.target.value || 45); pp.remove(); fertig(); };
