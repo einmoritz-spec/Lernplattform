@@ -68,7 +68,7 @@ function bingoKarte(d, c, w, h, liste) {
 }
 baustein("waldbingo", {
   blatt: BOGEN_BLATT,
-  name: "Wald-Bingo", kat: "sache", ohneBeispiel: true,
+  name: "Wald-Bingo", kat: "sache", versteckt: true, ohneBeispiel: true,
   such: "bingo wald waldbingo exkursion suchen finden natur symbole karte ausschneiden draußen naturerfahrung",
   ic: "M4 4h16v16H4zM4 9.3h16M4 14.6h16M9.3 4v16M14.6 4v16",
   neu: () => ({ anw: "", n: 4, karten: 2, woerter: true, farbig: true, joker: false, titel: "WALD-BINGO", motive: BINGO_STD.slice() }),
@@ -185,7 +185,7 @@ function sinnSchild(d, c, w, h, sinn) {
 }
 baustein("sinneskarten", {
   blatt: BOGEN_BLATT,
-  name: "Aktionskarten (Naturentdecker)", kat: "sache", ohneBeispiel: true,
+  name: "Aktionskarten (Naturentdecker)", kat: "sache", versteckt: true, ohneBeispiel: true,
   such: "sinne sinneskarten naturentdecker tüten auftragskarten wald exkursion sehen hören riechen tasten gleichgewicht karten ausschneiden",
   ic: "M3 5h8v14H3zM13 5h8v14h-8zM5.5 9h3M15.5 9h3",
   neu: () => ({ anw: "", art: "karten", sinne: ["auge", "ohr", "nase", "hand", "stern"], je: "8", farbig: true, eigeneAn: false,
@@ -349,7 +349,7 @@ function anleitung(d, c, w, h, aussen) {
 }
 baustein("waldspiel", {
   blatt: BOGEN_BLATT,
-  name: "Spielanleitung Wald", kat: "sache", ohneBeispiel: true,
+  name: "Spielanleitung Wald", kat: "sache", versteckt: true, ohneBeispiel: true,
   such: "spielanleitung anleitung wald exkursion spiel naturentdecker bingo memory naturschatzkiste eierkarton waldalphabet barfußpfad karte ausschneiden",
   ic: "M5 3h14v18H5zM8 8h8M8 12h8M8 16h5",
   neu: () => ({ anw: "", spiel: "schatzkiste", groesse: "halb", fuellen: true, farbig: true, bildAn: true, titelAn: true, braucht: true, achtungAn: true, inhalt: "eins", felder: "10", farben: SCHATZ_STD.slice(), namen: true }),
