@@ -122,6 +122,15 @@
     const ei = einheitVon(p);
     const ZW = window.ZielWerkstatt, LVW = window.LernVoraussetzungen; await Promise.all([ZW.laden(), LVW.laden()]);
     const meta = zielMeta(p), fachP = fachVon(p);
+    /* Studienseminar: Deutsch plant integrativ mit zwei Lernbereichen und je einem Hauptziel */
+    const sem = ZW.sem(), zweiHz = sem && fachP === "deutsch";
+    const LBKURZ = { "Sich mit Texten und anderen Medien auseinandersetzen": "Texte und Medien", "Sprache und Sprachgebrauch untersuchen": "Sprache untersuchen", "Hör-/Hör-Sehverstehen": "Hör-/Hör-Sehv.", "Leseverstehen": "Lesev.", "Über Sprache, Sprachverwendung und Sprachenlernen reflektieren": "Über Sprache reflektieren" };
+    const hzListe = [{ k: "grob", name: !sem ? "Stundenziel" : zweiHz ? "Hauptziel 1" : "Hauptziel", feld: "plGrob", text: "grobziel", meta: "grobMeta", rolle: zweiHz ? "im Mittelpunkt" : "", leer: sem ? (fachP === "mathe" ? "Hauptanliegen der Stunde …" : ZW.platzhalter(fachP)) : "Die Kinder können …" },
+      ...(zweiHz ? [{ k: "grob2", name: "Hauptziel 2", feld: "plGrob2", text: "grobziel2", meta: "grobMeta2", rolle: "dient Hauptziel 1", leer: ZW.platzhalter(fachP) }] : [])];
+    const bereichHtml = h => { if (!sem) return ""; const b = ZW.bereich(p[h.meta], p[h.text], fachP); if (!b.name && !b.seite) return h.rolle ? `<div class="pl-lb"><small>${esc(h.rolle)}</small></div>` : "";
+      return `<div class="pl-lb"><b>${esc(b.name)}</b>${h.rolle ? `<small>${b.name ? "· " : ""}${esc(h.rolle)}</small>` : ""}${b.seite ? `<a class="pl-s" href="#" data-pdf="${esc(b.lp)}|${esc(b.seite)}" data-tip="${b.zitat ? "Zitat aus dem Lehrplan" : "Lehrplanbezug des Hauptziels"}">${b.zitat ? "" : "vgl. "}LP S. ${esc(b.seite)}</a>` : ""}</div>`; };
+    const zieleAlle = () => [...hzListe.map(h => ({ text: p[h.text], meta: p[h.meta] })), ...p.ziele.map((z, i) => ({ text: z, meta: meta[i] }))];
+    const abd = () => ZW.abdeckung(zieleAlle(), fachP, { haupt: hzListe.length, amk: p.amk || [], lb: hzListe.map(h => p[h.meta]?.kb) });
     const KL = window.PlanKlassen, kl = p.kl ? KL?.fuer(p.kl) : null;
     const slot = kl && p.datum ? KL.tagesStunden(kl, p.datum).find(x => x.nr === KL.nrVon(p, kl)) : null;
     const terminText = p.datum ? [new Date(p.datum + "T12:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "numeric" }).replace(",", ""), slot ? slot.nr + ". Std." : "", p.beginn].filter(Boolean).join(" · ") : "Termin wählen";
@@ -152,14 +161,18 @@
         <button class="pl-nav-auf" data-navauf data-tip="Seitenleiste (<)">${IC.links}</button>
       <div id="plKoerper">${ansicht === "reflexion" ? "" : `<nav class="pl-sprung" id="plSprung">${[["plZielBox", "Ziele"], ["svVerlauf", "Verlauf"], ["plSachBox", "Analyse"], ["plNotizBox", "Notizen"]].map(([i, n], k) => `<a href="#" data-s="${i}" class="${k ? "" : "an"}">${n}</a>`).join("")}</nav><div class="pl-koerper">
       <div class="pl-drei">
-        <section class="pl-box pl-lz" id="plZielBox"><h3>Lernziele</h3>
-          <div class="pl-lz-k">Stundenziel</div>
-          <div class="pl-ziel grob"><div contenteditable="plaintext-only" id="plGrob" data-leer="Die Kinder können …">${esc(p.grobziel || "")}</div><span class="pl-lz-r" data-r="grob">${ZW.ring(p.grobziel, fachP)}</span><button class="pl-zw" data-zw="grob" data-tip="Lernziel-Werkstatt">${IC.zauber}</button></div>
+        <section class="pl-box pl-lz ${zweiHz ? "zwei-hz" : ""}" id="plZielBox"><h3>Lernziele</h3>
+          ${sem && fachP === "mathe" ? `<div class="pl-lz-k pl-lz-kz">Allg. math. Kompetenzen<i>i. d. R. 2</i>${sLink(ZW.LZ.seminar.mathe.amk.buch, ZW.LZ.seminar.mathe.amk.seite, "Hinweise zur Unterrichtsplanung: allgemeine mathematische Kompetenzen")}</div>
+            <div class="zw-chips klein pl-amk">${ZW.LZ.mathe.pk.liste.map(k => `<button class="zw-chip ${(p.amk || []).includes(k.name) ? "an" : ""}" data-amk="${esc(k.name)}" data-tip="${esc(k.name)}">${esc(k.kurz)}</button>`).join("")}</div>` : ""}
+          <div class="pl-hz">${hzListe.map(h => `<div>
+            <div class="pl-lz-k">${esc(h.name)}</div>${bereichHtml(h)}
+            <div class="pl-ziel grob"><div contenteditable="plaintext-only" id="${h.feld}" data-g="${h.k}" data-leer="${esc(h.leer)}">${esc(p[h.text] || "")}</div><span class="pl-lz-r" data-r="${h.k}">${ZW.ring(p[h.text], fachP, { art: "haupt", meta: p[h.meta] })}</span><button class="pl-zw" data-zw="${h.k}" data-tip="Lernziel-Werkstatt">${IC.zauber}</button></div></div>`).join("")}</div>
           <div class="pl-lz-k pl-kz-k" data-tip="${esc(ZW.LZ.transparenz.tip)}">Für die Kinder</div>
           <div class="pl-ziel pl-kz"><div contenteditable="plaintext-only" id="plKinderziel" data-leer="Ziel oder Frage der Stunde für die Kinder …">${esc(p.kinderziel || "")}</div></div>
           <div class="pl-lz-k">Teilziele</div>
-          <div class="pl-ziele" id="plZiele">${p.ziele.map((z, i) => { const m = meta[i], drin = p.phasen.some(x => (x.tz || []).includes(m.id)); return `<div class="pl-ziel"><span>${i + 1}</span><div contenteditable="plaintext-only" data-z="${i}" data-leer="Die Kinder können …">${esc(z)}</div>${z && !drin ? `<i class="pl-lz-frei" data-tip="Kommt im Verlauf noch nicht vor"></i>` : ""}<span class="pl-lz-r" data-r="${i}">${ZW.ring(z, fachP)}</span><button class="pl-zw" data-zw="${i}" data-tip="Lernziel-Werkstatt">${IC.zauber}</button></div>`; }).join("")}</div>
-          <div class="pl-lz-fuss"><button class="pl-klein" id="plZielNeu">${IC.plus}Teilziel</button>${ZW.abdeckung([{ text: p.grobziel, meta: p.grobMeta }, ...p.ziele.map((z, i) => ({ text: z, meta: meta[i] }))], fachP)}</div></section>
+          <div class="pl-ziele" id="plZiele">${p.ziele.map((z, i) => { const m = meta[i], drin = p.phasen.some(x => (x.tz || []).includes(m.id)); const kk = sem ? ZW.kuerzel(m) : "", lbk = sem && fachP === "deutsch" && m.kb ? m.kb : "";
+            return `<div class="pl-ziel pl-tz ${lbk ? "mit-lb" : ""}"><span>${i + 1}</span><div contenteditable="plaintext-only" data-z="${i}" data-leer="${esc(ZW.platzhalter(fachP))}">${esc(z)}</div>${kk || lbk ? `<span class="pl-tz-m">${lbk ? `<i class="pl-tz-lb" data-tip="Lernbereich: ${esc(lbk)}">${esc(LBKURZ[lbk] || lbk)}</i>` : ""}${kk ? `<i class="pl-tz-k">${esc(kk)}</i>` : ""}</span>` : ""}${z && !drin ? `<i class="pl-lz-frei" data-tip="Kommt im Verlauf noch nicht vor"></i>` : ""}<span class="pl-lz-r" data-r="${i}">${ZW.ring(z, fachP, { art: "teil", meta: m })}</span><button class="pl-zw" data-zw="${i}" data-tip="Lernziel-Werkstatt">${IC.zauber}</button></div>`; }).join("")}</div>
+          <div class="pl-lz-fuss"><button class="pl-klein" id="plZielNeu">${IC.plus}Teilziel</button>${abd()}</div></section>
         <section class="pl-box" id="plLpBox"><h3>Lehrplanbezug</h3>${bz.length ? `<div class="pl-bezug">${bz.map(b => `<a href="${b.href}"><i>${esc(b.kurz)}</i><span><b>${esc(b.titel)}</b><small>${esc(b.info)}</small></span></a>`).join("")}</div>` : `<div class="pl-hinweis">${t ? "Zu diesem Thema sind keine Bezüge hinterlegt." : "Kommt mit dem Thema."}</div>`}</section>
         <section class="pl-box" id="plMatBox"><h3>Material</h3><div class="pl-material">${[...new Map(p.phasen.flatMap(x => x.medien).map(m => [m.typ + m.ref + m.name, m])).values()].map(m => chip(m)).join("")}</div>
           <div contenteditable="plaintext-only" class="pl-frei" id="plMaterial" data-leer="Weiteres Material …">${esc(p.material)}</div></section>
@@ -196,10 +209,12 @@
     $("#plLv", el).oninput = e => { p.lernvoraussetzungen = e.target.innerText.trim(); aendern(); };
     $(".pl-lv-box", el).addEventListener("click", e => { const b = e.target.closest("[data-lvtab]"); if (!b) return; LVW.oeffnen({ p, t, td, tab: b.dataset.lvtab, aendern: () => aendern(), zu: () => { const y = scrollY; editor(el, p).then(() => scrollTo(0, y)); } }); });
     const ringNeu = (k, txt) => {
-      const r = $(`[data-r="${k}"]`, el); if (r) r.innerHTML = ZW.ring(txt, fachP);
-      const fuss = $(".pl-lz-fuss", el); if (fuss) { $(".zw-abd", fuss)?.remove(); fuss.insertAdjacentHTML("beforeend", ZW.abdeckung([{ text: p.grobziel, meta: p.grobMeta }, ...p.ziele.map((z, i) => ({ text: z, meta: meta[i] }))], fachP)); }
+      const hz = hzListe.find(h => h.k === k);
+      const r = $(`[data-r="${k}"]`, el); if (r) r.innerHTML = ZW.ring(txt, fachP, hz ? { art: "haupt", meta: p[hz.meta] } : { art: "teil", meta: meta[+k] });
+      const fuss = $(".pl-lz-fuss", el); if (fuss) { $(".zw-abd", fuss)?.remove(); fuss.insertAdjacentHTML("beforeend", abd()); }
     };
-    $("#plGrob", el).oninput = e => { p.grobziel = e.target.innerText.trim(); ringNeu("grob", p.grobziel); aendern(); };
+    $(".pl-hz", el).oninput = e => { const g = e.target.closest("[data-g]"); if (!g) return; const hz = hzListe.find(h => h.k === g.dataset.g); p[hz.text] = g.innerText.trim(); ringNeu(hz.k, p[hz.text]); aendern(); };
+    $(".pl-amk", el)?.addEventListener("click", e => { const b = e.target.closest("[data-amk]"); if (!b) return; const l = p.amk || []; p.amk = l.includes(b.dataset.amk) ? l.filter(x => x !== b.dataset.amk) : [...l, b.dataset.amk]; aendern(true); });
     $("#plKinderziel", el).oninput = e => { p.kinderziel = e.target.innerText.trim(); aendern(); };
     $("#plZiele", el).oninput = e => { const z = e.target.closest("[data-z]"); if (z) { p.ziele[+z.dataset.z] = z.innerText.trim(); ringNeu(z.dataset.z, p.ziele[+z.dataset.z]); aendern(); } };
     $("#plZiele", el).onkeydown = e => {
@@ -211,9 +226,10 @@
     $("#plZielNeu", el).onclick = () => { p.ziele.push(""); meta.push({ id: uid() }); aendern(true); $$("[data-z]", el).pop()?.focus(); };
     $(".pl-lz", el).addEventListener("click", e => {
       const b = e.target.closest("[data-zw]"); if (!b) return;
-      const grob = b.dataset.zw === "grob", i = +b.dataset.zw;
-      const oeffnen = () => ZW.oeffnen({ titel: grob ? "Stundenziel" : `Teilziel ${i + 1}`, text: grob ? p.grobziel : p.ziele[i], meta: grob ? p.grobMeta : meta[i], fach: fachVon(p), td, klasse: p.klasse,
-        speichern: (txt, m) => { if (grob) { p.grobziel = txt; p.grobMeta = m; } else { p.ziele[i] = txt; meta[i] = { ...m, id: meta[i].id }; } aendern(true); } });
+      const hz = hzListe.find(h => h.k === b.dataset.zw), grob = !!hz, i = +b.dataset.zw;
+      const neuZeichnen = () => { const y = scrollY; editor(el, p).then(() => scrollTo(0, y)); };
+      const oeffnen = () => ZW.oeffnen({ titel: grob ? hz.name : `Teilziel ${i + 1}`, art: grob ? "haupt" : "teil", text: grob ? p[hz.text] : p.ziele[i], meta: grob ? p[hz.meta] : meta[i], fach: fachVon(p), td, klasse: p.klasse, beiModus: neuZeichnen,
+        speichern: (txt, m) => { if (grob) { p[hz.text] = txt; p[hz.meta] = m; } else { p.ziele[i] = txt; meta[i] = { ...m, id: meta[i].id }; } aendern(true); } });
       if (fachVon(p)) oeffnen(); else fachWaehlen($("#plFach", el) || b, () => setTimeout(oeffnen, 60));
     });
     $("#plMaterial", el).oninput = e => { p.material = e.target.innerText.trim(); aendern(); };

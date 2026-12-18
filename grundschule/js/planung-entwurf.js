@@ -246,7 +246,9 @@
       lz.push(abs(`Die Stunde ist in die Ziele der Unterrichtseinheit eingebettet, die nach Bildungs-, Unterrichts- und Lehrziel unterschieden werden ${Q.buch("tlgus", "172–174").replace(/^\(/, "(vgl. ")}.`));
       zeb.forEach(z => lz.push(abs([run(z.name + ": ", { bold: true }), run(ei.zielebenen[z.id])])));
     }
-    if (p.grobziel) { h4("Stundenziel"); lz.push(...zielAbs(p.grobziel, p.grobMeta)); }
+    const zweiHzU = L().fachVon(p) === "deutsch" && !!p.grobziel2;
+    if (p.grobziel) { h4(zweiHzU ? "Hauptziel 1" : "Stundenziel"); lz.push(...zielAbs(p.grobziel, p.grobMeta)); }
+    if (zweiHzU) { h4("Hauptziel 2"); lz.push(...zielAbs(p.grobziel2, p.grobMeta2)); }
     const tz = p.ziele.map((z, i) => [z, zm[i], i]).filter(([z]) => z);
     if (tz.length) { if (p.grobziel || zeb.length) h4("Teilziele"); tz.forEach(([z, m, i]) => lz.push(...zielAbs(z, m, `TZ ${i + 1}:`))); }
     if (p.kinderziel) { h4("Zieltransparenz für die Kinder"); lz.push(abs(`Um das Ziel für die Kinder transparent zu machen ${Q.buch("tlgus", ZW.LZ.transparenz.tlgus).replace(/^\(/, "(vgl. ")}, wird es ihnen so vorgestellt: „${p.kinderziel.replace(/[„“"]/g, "")}“`)); }
@@ -452,13 +454,17 @@
       H1("Zielformulierungen");
       const lb = [...new Map(refs.filter(r => r.land === "th").map(r => [r.bereich || r.k.titel, r])).values()];
       if (lb.length) { H2(lb.length > 1 ? "Lernbereiche" : "Lernbereich"); k.push(abs(lb.map(r => mitBeleg(String(r.bereich || r.k.titel), Q.lehrplan(r, r.k.seite).replace(/^\(/, "(vgl. ")).replace(/[.]$/, "")).join(" und ") + ".")); }
+      const fachE = L().fachVon(p), zweiHz = fachE === "deutsch" && !!p.grobziel2;
       const metas = [p.grobMeta, ...zm].filter(Boolean);
-      const pk = L().fachVon(p) === "mathe" ? [...new Set(metas.flatMap(m => m.pk || (m.kb ? [m.kb] : [])))] : [];
+      const pk = fachE === "mathe" ? [...new Set([...(p.amk || []), ...metas.flatMap(m => m.pk || (m.kb ? [m.kb] : []))])] : [];
       if (pk.length) { H2("Allgemeine mathematische Kompetenzen"); k.push(abs(pk.join(", ") + ".")); }
       const KUERZEL = { sach: "SaKo", methode: "MeKo", selbst: "SeSoKo", sozial: "SeSoKo" };
       const kurzK = m => [...new Set((m?.th || []).map(x => KUERZEL[x]).filter(Boolean))].join(", ");
       const mitK = (txt, m) => { const kk = kurzK(m); return mitBeleg(txt, vgl(m)).replace(/[.]$/, "") + (kk ? ` (${kk})` : "") + "."; };
-      H2("Hauptziel"); k.push(p.grobziel ? abs(mitK(p.grobziel, p.grobMeta)) : leer());
+      /* Deutsch (integrativer Deutschunterricht): je Lernbereich ein Hauptziel */
+      const hzText = (z, m) => { const b = ZW.bereich(m, z, fachE); return (b.name ? b.name + ": " : "") + mitK(z, m); };
+      if (zweiHz) { H2("Hauptziel 1"); k.push(p.grobziel ? abs(hzText(p.grobziel, p.grobMeta)) : leer()); H2("Hauptziel 2"); k.push(abs(hzText(p.grobziel2, p.grobMeta2))); }
+      else { H2("Hauptziel"); k.push(p.grobziel ? abs(mitK(p.grobziel, p.grobMeta)) : leer()); }
       const tzl = p.ziele.map((z, i) => [z, zm[i], i]).filter(([z]) => z);
       H2("Teilziele");
       if (tzl.length) tzl.forEach(([z, m, i]) => { k.push(abs([run(`TZ ${i + 1}: `, { bold: true }), run(mitK(z, m))])); if (m?.diff?.an) { if (m.diff.basis) k.push(punkt([run("Basis: ", { italics: true }), run(m.diff.basis)])); if (m.diff.erw) k.push(punkt([run("Erweitert: ", { italics: true }), run(m.diff.erw)])); } });

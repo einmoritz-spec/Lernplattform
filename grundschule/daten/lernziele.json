@@ -1174,5 +1174,535 @@
  "abdeckung": {
   "faktorSeite": "173",
   "faktorTip": "Nicht immer sind alle Faktoren mit einem sinnvollen Lernziel für jeden Bildungsinhalt verbunden"
+ },
+ "seminar": {
+  "modus": {
+   "sem": {
+    "name": "Studienseminar",
+    "tip": "Zielformulierung nach den Vorgaben des Studienseminars: „… kann/können“, vier Komponenten, Kompetenzkürzel"
+   },
+   "uni": {
+    "name": "Uni (Blumberg)",
+    "tip": "Zielformulierung nach Blumberg (Tänzer et al., 2020, Kap. 11)"
+   }
+  },
+  "subj": {
+   "liste": [
+    "Der Schüler",
+    "Die Schülerinnen und Schüler",
+    "Die Kinder"
+   ],
+   "fach": {
+    "mathe": "Der Schüler",
+    "sachunterricht": "Der Schüler",
+    "deutsch": "Die Schülerinnen und Schüler",
+    "schulgarten": "Die Schülerinnen und Schüler",
+    "werken": "Die Schülerinnen und Schüler"
+   }
+  },
+  "komponenten": {
+   "buch": "ref-de-startseminar",
+   "seite": "34",
+   "tip": "4 Komponenten: Verhalten (Verb, Tätigkeit, Operatoren), Bedingungen (womit?, wodurch?), Inhalt (was?) und Qualität (wie?) – müssen nicht immer zwingend alle enthalten sein, aber es macht das Ziel abrechenbarer"
+  },
+  "kompetenz": {
+   "buch": "ref-de-startseminar",
+   "seite": "35",
+   "tip": "die Kompetenzen (SaKo, MeKo, SeSoKo) entsprechend zuordnen – eine SaKo als TZ muss zwingend enthalten sein",
+   "liste": [
+    [
+     "sach",
+     "SaKo",
+     "Sachkompetenz"
+    ],
+    [
+     "methode",
+     "MeKo",
+     "Methodenkompetenz"
+    ],
+    [
+     "sesoko",
+     "SeSoKo",
+     "Selbst- und Sozialkompetenz"
+    ]
+   ]
+  },
+  "indem": {
+   "buch": "ref-de-startseminar",
+   "seite": "35",
+   "bsp": {
+    "deutsch": "zunehmend sicherer die richtigen Bilder auf der Hörspurlandkarte einkreisen"
+   }
+  },
+  "nt": {
+   "buch": "ref-hsk-teilzielformulierungen",
+   "name": "Seminarschulverbund Nordthüringen",
+   "seite": "3",
+   "seiteOp": "3–4",
+   "bed": [
+    [
+     "in Einzelarbeit"
+    ],
+    [
+     "in Partnerarbeit"
+    ],
+    [
+     "in Gruppenarbeit"
+    ],
+    [
+     "selbstständig"
+    ],
+    [
+     "überwiegend selbstständig"
+    ],
+    [
+     "mit Lernhilfen"
+    ],
+    [
+     "ohne Lernhilfen"
+    ],
+    [
+     "mit Hilfe von Stichpunkten"
+    ],
+    [
+     "aus dem Gedächtnis"
+    ],
+    [
+     "mit Hilfe von Nachschlagwerken",
+     [
+      "deutsch",
+      "sachunterricht"
+     ]
+    ],
+    [
+     "anhand der bereitgestellten Experimentiermittel",
+     [
+      "sachunterricht",
+      "schulgarten"
+     ]
+    ],
+    [
+     "frei Hand",
+     [
+      "mathe",
+      "werken"
+     ]
+    ],
+    [
+     "mit Lineal / Dreieck",
+     [
+      "mathe",
+      "werken"
+     ]
+    ]
+   ],
+   "qual": [
+    [
+     "sicher"
+    ],
+    [
+     "zunehmend sicher"
+    ],
+    [
+     "inhaltlich richtig"
+    ],
+    [
+     "korrekt"
+    ],
+    [
+     "mit eigenen Worten"
+    ],
+    [
+     "sauber / übersichtlich"
+    ],
+    [
+     "gut lesbar"
+    ],
+    [
+     "übersichtlich geordnet"
+    ],
+    [
+     "sachlogisch geordnet"
+    ],
+    [
+     "wortwörtlich",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "alphabetisch geordnet",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "gut betont",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "laut und deutlich unter Beachtung der Satzzeichen",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "im angemessenen Tempo",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "in unterschiedlicher Stimmlage",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "geordnet der Größe nach",
+     [
+      "mathe"
+     ]
+    ]
+   ],
+   "op": [
+    [
+     "beschreiben"
+    ],
+    [
+     "erläutern"
+    ],
+    [
+     "begründen"
+    ],
+    [
+     "benennen"
+    ],
+    [
+     "zuordnen"
+    ],
+    [
+     "ordnen"
+    ],
+    [
+     "sortieren nach ..."
+    ],
+    [
+     "einordnen (in einen Zusammenhang)"
+    ],
+    [
+     "miteinander vergleichen"
+    ],
+    [
+     "gegenüber stellen"
+    ],
+    [
+     "beurteilen"
+    ],
+    [
+     "bewerten"
+    ],
+    [
+     "argumentieren"
+    ],
+    [
+     "formulieren"
+    ],
+    [
+     "aufschreiben"
+    ],
+    [
+     "notieren"
+    ],
+    [
+     "mündlich wiedergeben"
+    ],
+    [
+     "schriftlich wiedergeben"
+    ],
+    [
+     "frei wiedergeben"
+    ],
+    [
+     "kontrollieren"
+    ],
+    [
+     "korrigieren"
+    ],
+    [
+     "auf ... überprüfen"
+    ],
+    [
+     "markieren"
+    ],
+    [
+     "unterstreichen"
+    ],
+    [
+     "ankreuzen"
+    ],
+    [
+     "durch Linien miteinander verbinden"
+    ],
+    [
+     "in ... Tabelle übertragen"
+    ],
+    [
+     "auflisten / Liste erstellen"
+    ],
+    [
+     "sammeln"
+    ],
+    [
+     "Fragen stellen"
+    ],
+    [
+     "nach Anweisung ausführen"
+    ],
+    [
+     "zuhören"
+    ],
+    [
+     "lösen",
+     [
+      "mathe"
+     ]
+    ],
+    [
+     "berechnen",
+     [
+      "mathe"
+     ]
+    ],
+    [
+     "ausrechnen",
+     [
+      "mathe"
+     ]
+    ],
+    [
+     "abmessen",
+     [
+      "mathe",
+      "sachunterricht",
+      "schulgarten",
+      "werken"
+     ]
+    ],
+    [
+     "zeichnerisch darstellen",
+     [
+      "mathe",
+      "sachunterricht",
+      "werken"
+     ]
+    ],
+    [
+     "skizzieren",
+     [
+      "mathe",
+      "sachunterricht",
+      "werken"
+     ]
+    ],
+    [
+     "abschreiben",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "nachschreiben",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "nachspuren",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "mitschreiben",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "herausschreiben",
+     [
+      "deutsch",
+      "sachunterricht"
+     ]
+    ],
+    [
+     "Zeichen setzen",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "aufsagen",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "vorlesen",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "vortragen",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "heraushören",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "experimentieren",
+     [
+      "sachunterricht",
+      "schulgarten"
+     ]
+    ],
+    [
+     "protokollieren",
+     [
+      "sachunterricht",
+      "schulgarten"
+     ]
+    ],
+    [
+     "interviewen / befragen",
+     [
+      "sachunterricht"
+     ]
+    ]
+   ],
+   "nicht": [
+    "erkennen",
+    "verstehen",
+    "schulen",
+    "erfassen",
+    "glauben",
+    "verinnerlichen",
+    "Vorstellungen entwickeln"
+   ],
+   "nichtSeite": "4"
+  },
+  "erfurt": {
+   "buch": "ref-operatoren-zielformulierung",
+   "name": "Studienseminar Erfurt",
+   "seite": "1",
+   "op": [
+    [
+     "zuordnen",
+     "Verbindung herstellen, als Teil einer Kategorie oder Gruppe ansehen"
+    ],
+    [
+     "zuhören",
+     "aufmerksam den Ausführungen eines Vortragenden folgen"
+    ],
+    [
+     "benennen",
+     "das richtige Wort sagen (Begriff einem bestimmten Sachverhalt zuordnen)"
+    ],
+    [
+     "beschreiben",
+     "Merkmale von Lebewesen, Gegenständen und Vorgängen mit sprachlichen Mitteln zusammenhängend und geordnet darstellen"
+    ],
+    [
+     "vortragen",
+     "lautes, ausdrucksvolles Wiedergeben/Darstellen von Texten, Reimen, Gedichten,…",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "imitieren",
+     "nachahmen",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "mit- und nachsprechen",
+     "als Lerntechnik einsetzen, zu einem bestimmten Zweck benutzen",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "anwenden",
+     "bewusstes Beachten von schreibtechnischen Besonderheiten beim Übertragen von Schriftsprache",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "reproduzieren",
+     "Gelerntes (z. Bsp. Sprachmuster) unverändert wiedergeben",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "agieren",
+     "handeln"
+    ],
+    [
+     "einbeziehen … wiedergeben",
+     "berücksichtigen und als dazugehörig betrachten",
+     [
+      "deutsch"
+     ]
+    ],
+    [
+     "einhalten",
+     "Beachten von Normen und Regeln"
+    ],
+    [
+     "vergleichen",
+     "Informationen und/oder Erfahrungen gegenüberstellen, Gemeinsamkeiten und Unterschiede sehen bzw. erarbeiten"
+    ],
+    [
+     "zusammenarbeiten",
+     "mit anderen gemeinsam Aufgaben erledigen, sich mit eigenem Können einbringen"
+    ],
+    [
+     "entnehmen",
+     "Einzelheiten aus einem Kontext herauslösen und wiedergeben"
+    ],
+    [
+     "einsetzen",
+     "im Sinne von benutzen, verwenden"
+    ]
+   ]
+  },
+  "mathe": {
+   "amk": {
+    "buch": "ref-ma-hinweise-unterrichtsplanung",
+    "seite": "2",
+    "tip": "Allgemeine mathematische Kompetenzen – in der Regel zwei"
+   }
+  },
+  "deutsch": {
+   "hz": {
+    "buch": "ref-de-startseminar",
+    "seite": "25",
+    "tip": "Integrativer Deutschunterricht: je Lernbereich ein Hauptziel als Zitat aus dem Lehrplan; ein Lernbereich steht im Mittelpunkt, der zweite dient ihm",
+    "tz": "Beide Lernbereiche müssen auf Teilzielebene vorkommen"
+   }
+  }
  }
 }
