@@ -293,7 +293,7 @@
       });
     };
     el.oninput = e => {
-      if (e.target.id === "pwName") { k.name = e.target.value.trim() || k.name; if (!k.stufe) { const s = stufeAus(k.name); if (s) { k.stufe = s; $$("#pwStufe button", el).forEach(b => b.classList.toggle("an", b.dataset.s === s)); } } sichern(); return; }
+      if (e.target.id === "pwName") { k.name = e.target.value.trim() || k.name; { const s = stufeAus(k.name); if (s && s !== k.stufe) { k.stufe = s; $$("#pwStufe button", el).forEach(b => b.classList.toggle("an", b.dataset.s === s)); } } sichern(); return; }
       const z = e.target.closest("[data-z]"); if (z) { const [i, j] = z.dataset.z.split("|").map(Number); v.zeiten = structuredClone(zv(v)); while (v.zeiten.length <= i) v.zeiten.push(["", ""]); v.zeiten[i][j] = e.target.value; sichern(); }
     };
   }
@@ -307,6 +307,7 @@
       <div class="pw-start-neu"><input id="pwSName" placeholder="Name, z. B. 3a" maxlength="30"><div class="pl-seg" id="pwSStufe">${[1, 2, 3, 4].map(s => `<button data-s="${s}">${s}</button>`).join("")}</div><button class="pl-knopf ${tk.length ? "" : "haupt"}" data-neu>Anlegen</button></div>
       <a href="#/gestalten/planung/alle" class="pw-start-alle">Alle Planungen ohne Klasse ansehen</a></div></div>`;
     let stufe = "";
+    el.querySelector("#pwSName").oninput = e => { const s = stufeAus(e.target.value); if (s) { stufe = s; el.querySelectorAll("#pwSStufe button").forEach(b => b.classList.toggle("an", b.dataset.s === stufe)); } };
     el.querySelector(".pw-start-k").onclick = e => {
       const s = e.target.closest("[data-s]"); if (s) { stufe = stufe === s.dataset.s ? "" : s.dataset.s; el.querySelectorAll("#pwSStufe button").forEach(b => b.classList.toggle("an", b.dataset.s === stufe)); }
       if (e.target.closest("[data-tafel]")) { importieren(); nachher(); }
