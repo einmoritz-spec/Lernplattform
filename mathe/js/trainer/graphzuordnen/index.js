@@ -25,6 +25,18 @@ const FAM = {
   quadneg: () => { const c = wahl([1, 2, 3]); return { f: (x) => -(x * x) + c, tex: `y = -x^2 + ${c}`, art: 'quad' }; },
 };
 
+// Erkennungsmerkmal je Funktionsart für die Rückmeldung
+const FORM = {
+  lin: 'eine Gerade; die Zahl vor \\(x\\) ist die Steigung (positiv: steigt, negativ: fällt), die Zahl am Ende der Schnittpunkt mit der y-Achse.',
+  konst: 'eine waagerechte Gerade, denn in der Gleichung kommt kein \\(x\\) vor.',
+  quad: 'eine Parabel; ein positiver Faktor vor \\(x^2\\) öffnet sie nach oben, ein negativer nach unten, die Zahl am Ende verschiebt sie nach oben oder unten.',
+  hyp: 'eine Hyperbel mit zwei getrennten Ästen, weil \\(x\\) im Nenner steht; bei positiver Zahl im Zähler liegen die Äste im 1. und 3. Quadranten, bei negativer im 2. und 4.',
+  cub: 'eine S-förmige Kurve durch den Ursprung; bei positivem Faktor steigt sie, bei negativem fällt sie.',
+  exp: 'eine Kurve ohne Nullstelle am Rand, die sich links bzw. rechts einer waagerechten Linie nähert; die y-Achse schneidet sie bei \\(1 + \\)(Zahl am Ende).',
+  sin: 'eine Welle durch den Ursprung; die Zahl vor \\(\\sin\\) ist ihre Höhe.',
+  wurzel: 'eine Kurve, die an einem Punkt auf der x-Achse beginnt und nach rechts immer flacher ansteigt.',
+};
+
 // Ein Koordinatensystem von -4 bis 4 mit dem Graphen
 function graph(f, ox, oy, GW) {
   const U = GW / 8;
@@ -72,10 +84,18 @@ export function neueAufgabe(stufe) {
     pruefe: (w) => {
       const falsche = Object.keys(soll).filter((k) => w[k] !== soll[k]);
       if (!falsche.length) return { ok: true, wert: w };
-      return { ok: false, falsche, hinweis: `${falsche.length === 1 ? 'Eine Gleichung gehört' : `${falsche.length} Gleichungen gehören`} zu einem anderen Graphen (rot markiert).` };
+      const k = falsche[0], i = Number(k.slice(1)), j = typeof w[k] === 'string' ? Number(w[k].slice(1)) : NaN;
+      const zahlTeil = `${falsche.length === 1 ? 'Eine Gleichung gehört' : `${falsche.length} Gleichungen gehören`} zu einem anderen Graphen (rot markiert).`;
+      let detail = '';
+      if (Number.isFinite(j) && fs[j] && fs[i]) {
+        detail = fs[j].art === fs[i].art
+          ? ` Zwei Graphen haben dieselbe Form – unterscheide sie am Punkt bei \\(x = 0\\)${fs[i].art === 'lin' ? ' und an der Steigung' : ''}.`
+          : ` Zu \\(${fs[i].tex}\\) passt: ${FORM[fs[i].art]}`;
+      }
+      return { ok: false, falsche, hinweis: zahlTeil + detail };
     },
-    tipps: stufe === 'leicht' ? ['Steigt der Graph, ist die Zahl vor \\(x\\) positiv; fällt er, negativ. Eine waagerechte Gerade hat kein \\(x\\).', 'Die Zahl am Ende ist der Schnittpunkt mit der y-Achse.']
-      : ['Erkenne zuerst die Form: Gerade, Parabel (U oder umgekehrt), Hyperbel (zwei Äste), Welle, Wachstumskurve, Wurzelkurve.', 'Prüfe dann mit einem Punkt, z. B. dem y-Achsenabschnitt (\\(x = 0\\)).'],
+    tipps: stufe === 'leicht' ? ['Steigt der Graph, ist die Zahl vor \\(x\\) positiv; fällt er, negativ. Eine waagerechte Gerade hat kein \\(x\\).', 'Die Zahl am Ende ist der Schnittpunkt mit der y-Achse.', `Fang mit \\(${fs[0].tex}\\) an: Steigt oder fällt die Gerade, und wo schneidet sie die y-Achse?`]
+      : ['Erkenne zuerst die Form: Gerade, Parabel (U oder umgekehrt), Hyperbel (zwei Äste), Welle, Wachstumskurve, Wurzelkurve.', 'Prüfe dann mit einem Punkt, z. B. dem y-Achsenabschnitt (\\(x = 0\\)).', `Fang mit der auffälligsten Gleichung an: \\(${fs[0].tex}\\) – welche Form hat der zugehörige Graph?`],
     loesung: fs.map((o, i) => `Graph ${L[i]}: ${tex(o.tex)}`).join('; '),
     loesungWert: soll, zusammenfassung: () => 'Alle Graphen richtig zugeordnet.',
   };
@@ -85,6 +105,15 @@ export function neueAufgabe(stufe) {
   const x0v = fs[i].art === 'konst' ? wahl([2, 3]) : wahl([2, -2, 3, -1]);
   const y0 = fs[i].f(x0v);
   const wert = +y0.toFixed(4);
-  const schritt = zahlSchritt({ id: 'wert', titel: 'Funktionswert', frage: `Bestimme für die Funktion von Graph ${L[i]} den Funktionswert an der Stelle \\(x = ${x0v}\\).`, felder: [{ label: `y(${x0v}) =`, soll: wert }], tipps: [`Setze \\(x = ${x0v}\\) in die Gleichung \\(${fs[i].tex}\\) ein.`], loesung: `\\(${fs[i].tex}\\) mit \\(x = ${x0v}\\): \\(y = ${d(wert)}\\)` });
+  // typische Fehlrechnungen; Parameter aus der Funktion zurückgerechnet (keine neuen Zufallsaufrufe)
+  const fi = fs[i].f, p0 = fi(0), p1 = fi(1) - fi(0), ec = p0 - 1, eb = fi(1) - ec;
+  const kandidaten = {
+    lin: [[p1 * x0v, 'Die Zahl am Ende gehört dazu: Sie wird nach dem Malnehmen addiert.'], [p0, 'Das ist der Wert bei \\(x = 0\\). Setze die gegebene Stelle für \\(x\\) ein.'], [p1 * x0v - p0, 'Das Vorzeichen der Zahl am Ende beachten: Sie wird so addiert, wie sie in der Gleichung steht.']],
+    quad: [[p1 * x0v + p0, 'Das Quadrat gehört zu \\(x\\): Es heißt \\(x \\cdot x\\), nicht \\(x\\).'], [(p1 * x0v) ** 2 + p0, 'Quadriere nur \\(x\\), nicht den Faktor davor: erst \\(x^2\\), dann mal den Faktor.'], [p1 * -(x0v * x0v) + p0, x0v < 0 ? '\\((-x)^2\\) ist positiv: Das Quadrat einer negativen Zahl hat kein Minus.' : ''], [p1 * x0v * x0v, 'Die Zahl am Ende gehört zum Funktionswert dazu.']],
+    cub: [[(p1 * x0v) ** 3, 'Hoch 3 gehört nur zu \\(x\\), nicht zum Faktor davor.'], [p1 * 3 * x0v, '\\(x^3\\) heißt \\(x \\cdot x \\cdot x\\), nicht \\(3 \\cdot x\\).'], [p1 * Math.abs(x0v) ** 3, x0v < 0 ? 'Eine negative Zahl hoch 3 bleibt negativ: \\((-x)^3 = -x^3\\).' : '']],
+    exp: [[eb * x0v + ec, 'Hier steht \\(x\\) im Exponenten: Rechne \\(b^x\\), nicht \\(b \\cdot x\\).'], [fi(x0v) - ec, 'Die Zahl am Ende gehört zum Funktionswert dazu.'], [-(eb ** Math.abs(x0v)) + ec, x0v < 0 ? 'Ein negativer Exponent macht die Zahl nicht negativ, er bedeutet den Kehrwert: \\(b^{-n} = \\frac{1}{b^n}\\).' : ''], [eb ** Math.abs(x0v) + ec, x0v < 0 ? 'Ein negativer Exponent bedeutet den Kehrwert: \\(b^{-n} = \\frac{1}{b^n}\\).' : '']],
+  }[fs[i].art] || [];
+  const falsch = kandidaten.filter(([v, h]) => h && Number.isFinite(v) && Math.abs(v - wert) > 0.02).map(([v, h]) => ({ werte: [+v.toFixed(4)], hinweis: h }));
+  const schritt = zahlSchritt({ id: 'wert', titel: 'Funktionswert', frage: `Bestimme für die Funktion von Graph ${L[i]} den Funktionswert an der Stelle \\(x = ${x0v}\\).`, felder: [{ label: `y(${x0v}) =`, soll: wert }], falsch, tipps: [`Setze \\(x = ${x0v}\\) in die Gleichung \\(${fs[i].tex}\\) ein.`, ['quad', 'cub', 'exp'].includes(fs[i].art) ? `Ersetze \\(x\\) durch \\(${x0v}\\)${x0v < 0 ? ' (in Klammern)' : ''}. Rechne zuerst die Potenz, dann den Faktor davor, zuletzt die Zahl am Ende.` : `Ersetze \\(x\\) durch \\(${x0v}\\)${x0v < 0 ? ' (in Klammern)' : ''}. Rechne zuerst das Produkt mit der Zahl vor \\(x\\), dann die Zahl am Ende.`], loesung: `\\(${fs[i].tex}\\) mit \\(x = ${x0v}\\): \\(y = ${d(wert)}\\)` });
   return folge({ text: stufe === 'leicht' ? 'Drei Graphen und drei Geradengleichungen.' : `${n} Graphen und ${n} Funktionsgleichungen.`, schritte: [zuordnung, schritt] });
 }

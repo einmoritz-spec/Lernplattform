@@ -70,5 +70,5 @@ export function stammGleich(eingabe, soll, v = 'x') {
 
 // Wert einer Eingabe als Funktion (für Rückmeldungen)
 export function alsFn(eingabe, v = 'x') {
-  try { const k = einlesen(eingabe); return (x) => auswerten(k, { [v]: x }); } catch { return () => NaN; }
+  try { const k = einlesen(eingabe); return (x) => { try { return auswerten(k, { [v]: x }); } catch { return NaN; } }; } catch { return () => NaN; }
 }

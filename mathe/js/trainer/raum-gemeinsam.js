@@ -28,7 +28,12 @@ export function pruefeVektor(ist, soll, { vielfach = false, gegen = null } = {})
   if (gleich(ist, soll)) return { ok: true };
   if (vielfach && !R.istNull(ist) && parallel(ist, soll)) return { ok: true };
   if (gegen && gleich(ist, R.mal(soll, -1))) return { ok: false, hinweis: gegen };
-  const n = ist.filter((x, i) => Math.abs(x - soll[i]) > 1e-6).length;
+  const falschI = [0, 1, 2].filter((i) => Math.abs(ist[i] - soll[i]) > 1e-6);
+  if (falschI.length && falschI.every((i) => Math.abs(ist[i] + soll[i]) < 1e-6)) {
+    return { ok: false, hinweis: `Bei der ${falschI.map((i) => `${i + 1}.`).join(' und ')} Koordinate stimmt der Betrag, aber das Vorzeichen nicht.` };
+  }
+  if (falschI.length === 2 && [...ist].sort().join() === [...soll].sort().join()) return { ok: false, hinweis: 'Zwei Koordinaten sind vertauscht.' };
+  const n = falschI.length;
   return { ok: false, hinweis: `${n === 1 ? 'Eine Koordinate stimmt' : `${n} Koordinaten stimmen`} noch nicht.` };
 }
 
@@ -41,8 +46,14 @@ export function pruefeKoord(w, n, d) {
   const e = ['a', 'b', 'c', 'd'].map((k) => zahlWert(w[k]));
   if (e.some((x) => !Number.isFinite(x))) return { ok: false, hinweis: 'In jedes Feld eine Zahl (auch 0).' };
   const ist = e.slice(0, 3);
-  if (R.istNull(ist) || !parallel(ist, n)) return { ok: false, hinweis: 'Die Koeffizienten vor x, y, z sind die Koordinaten des Normalenvektors.' };
+  if (R.istNull(ist) || !parallel(ist, n)) {
+    const eins = [0, 1, 2].some((i) => { const f = ist.map((x, j) => (j === i ? -x : x)); return !R.istNull(f) && parallel(f, n); });
+    if (eins) return { ok: false, hinweis: 'Ein Koeffizient hat das falsche Vorzeichen – vergleiche mit den Koordinaten des Normalenvektors.' };
+    if (!R.istNull(ist) && [...ist].sort().join() === [...n].sort().join()) return { ok: false, hinweis: 'Die Koeffizienten stehen in der falschen Reihenfolge: \\(x\\) gehört zur 1., \\(y\\) zur 2., \\(z\\) zur 3. Koordinate von \\(\\vec{n}\\).' };
+    return { ok: false, hinweis: 'Die Koeffizienten vor x, y, z sind die Koordinaten des Normalenvektors.' };
+  }
   const k = R.skalar(ist, n) / R.skalar(n, n);
+  if (Math.abs(e[3] + k * d) < 1e-6 && Math.abs(d) > 1e-9) return { ok: false, hinweis: 'Das Vorzeichen der rechten Seite stimmt nicht: \\(d = \\vec{n} \\cdot \\vec{a}\\) – achte beim Einsetzen auf Minuszeichen.' };
   if (Math.abs(e[3] - k * d) > 1e-6) return { ok: false, hinweis: 'Setze einen Punkt der Ebene ein, um die rechte Seite zu bestimmen.' };
   return { ok: true };
 }

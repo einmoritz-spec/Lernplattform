@@ -3,6 +3,7 @@
 import { FARBEN } from '../../ui/grafik.js';
 import { wahl, zufall, zahlGleich, zahlWert, dezTex } from '../gemeinsam.js';
 import { einlesen, auswerten } from '../../core/ausdruck.js';
+import { merke } from '../../core/diagnose.js';
 
 export const titel = 'Parameter erkennen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -101,7 +102,14 @@ export function neueAufgabe(stufe) {
         sin: 'Eine Sinusfunktion wiederholt sich (Wellenform).',
         log: 'Eine Logarithmusfunktion hat eine senkrechte Asymptote und wächst immer langsamer.',
       }[v] }),
-      tipps: ['Achte auf Symmetrie, Asymptoten und Wiederholungen.'],
+      tipps: ['Achte auf Symmetrie, Asymptoten und Wiederholungen.', {
+        quadratisch: 'Frage dich: Gibt es einen tiefsten oder höchsten Punkt, und ist der Graph links und rechts davon spiegelbildlich?',
+        kubisch: 'Frage dich: Geht der Graph auf der einen Seite nach oben, auf der anderen nach unten, mit einer flachen Stelle in der Mitte?',
+        wurzel: 'Frage dich: Beginnt der Graph an einem Punkt und gibt es links davon gar keinen Graphen?',
+        exp: 'Frage dich: Nähert sich der Graph auf einer Seite einer waagerechten Linie, ohne sie zu berühren, und steigt auf der anderen Seite immer steiler?',
+        sin: 'Frage dich: Wiederholt sich das Muster immer wieder, mit gleich hohen Hoch- und Tiefpunkten?',
+        log: 'Frage dich: Gibt es eine senkrechte Linie, der sich der Graph nähert, und wächst er danach immer langsamer?',
+      }[k]],
       loesung: `${KLASSEN[k].name}: ${KLASSEN[k].text}`, loesungWert: k,
       zusammenfassung: () => `${KLASSEN[k].name}: ${KLASSEN[k].text}`,
     }),
@@ -117,9 +125,11 @@ export function neueAufgabe(stufe) {
           if (zahlGleich(w.c, g.c) && zahlGleich(w.d, g.d)) return { ok: true };
           if (zahlGleich(w.c, -g.c) && zahlGleich(w.d, g.d)) return { ok: false, hinweis: 'Vorzeichen von \\(c\\): Nach rechts verschoben heißt \\(x - c\\) mit positivem \\(c\\).' };
           if (zahlGleich(w.c, g.d) && zahlGleich(w.d, g.c)) return { ok: false, hinweis: '\\(c\\) ist die Verschiebung nach rechts (x), \\(d\\) nach oben (y).' };
+          if (zahlGleich(w.c, g.c) && zahlGleich(w.d, -g.d)) return { ok: false, hinweis: '\\(d\\) ist die Höhe des Punktes über der x-Achse: Liegt er darunter, ist \\(d\\) negativ.' };
+          if (zahlGleich(w.c, g.c) || zahlGleich(w.d, g.d)) return { ok: false, hinweis: `Ein Wert stimmt schon: ${zahlGleich(w.c, g.c) ? '\\(c\\)' : '\\(d\\)'}. Lies den anderen am markierten Punkt ab.` };
           return { ok: false, hinweis: `Der ${wo} liegt bei \\((c \\mid d)\\).` };
         },
-        tipps: [`Der ${wo} der Grundfunktion liegt bei \\((0 \\mid 0)\\).`, `Hier liegt er bei \\((${zahl(g.c)} \\mid ${zahl(g.d)})\\).`],
+        tipps: [`Der ${wo} der Grundfunktion liegt bei \\((0 \\mid 0)\\).`, 'Lies am markierten Punkt die x-Koordinate (\\(c\\)) und die y-Koordinate (\\(d\\)) ab.',],
         loesung: `\\(c = ${zahl(g.c)},\\; d = ${zahl(g.d)}\\)`, loesungWert: true,
         zusammenfassung: () => `\\(c = ${zahl(g.c)},\\; d = ${zahl(g.d)}\\)`,
       };
@@ -135,8 +145,12 @@ export function neueAufgabe(stufe) {
       eingabe: { art: 'felder', felder: [{ name: 'a', label: 'a =' }] },
       pruefe: (w) => (zahlGleich(w.a, g.a) ? { ok: true }
         : zahlGleich(w.a, -g.a) ? { ok: false, hinweis: 'Achte auf das Vorzeichen: Geht der Graph nach unten, ist \\(a\\) negativ.' }
+        : g.d !== 0 && zahlGleich(w.a, g.d + g.a) ? { ok: false, hinweis: 'Das ist die Höhe über der x-Achse. Gefragt ist die Änderung gegenüber dem markierten Punkt (Anfangs-, Scheitel- bzw. Ausgangspunkt).' }
+        : (k === 'wurzel' || k === 'log') && zahlGleich(w.a, 2 * g.a) ? { ok: false, hinweis: 'Das ist die Änderung über zu viele Schritte. Gehe nur einen Schritt vom markierten Punkt aus bzw. verdopple den Abstand genau einmal.' }
+        : k === 'quadratisch' && zahlGleich(w.a, 4 * g.a) ? { ok: false, hinweis: 'Das ist die Höhe nach 2 Schritten. Eine Parabel steigt nicht gleichmäßig – gehe genau 1 nach rechts.' }
+        : k === 'kubisch' && zahlGleich(w.a, 8 * g.a) ? { ok: false, hinweis: 'Das ist die Höhe nach 2 Schritten. Der Graph steigt nicht gleichmäßig – gehe genau 1 nach rechts.' }
         : { ok: false, hinweis: 'Zähle die Kästchen vom markierten Punkt aus.' }),
-      tipps: [`Ohne Streckung ginge es genau 1 nach oben. Ist es mehr, ist \\(|a| > 1\\).`],
+      tipps: [`Ohne Streckung ginge es genau 1 nach oben. Ist es mehr, ist \\(|a| > 1\\).`, k === 'log' ? `Bei \\(x = ${zahl(g.c + 1)}\\) liegt der Graph bei \\(y = ${zahl(g.d)}\\). Lies die Höhe bei \\(x = ${zahl(g.c + 2)}\\) ab – der Unterschied ist \\(a\\).` : `Der markierte Punkt liegt bei \\((${zahl(g.c)} \\mid ${zahl(g.d)})\\). Lies die Höhe bei \\(x = ${zahl(g.c + 1)}\\) ab – der Unterschied zu \\(y = ${zahl(g.d)}\\) ist \\(a\\).`],
       loesung: `\\(a = ${zahl(g.a)}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(a = ${zahl(g.a)}\\)`,
     }),
@@ -146,8 +160,10 @@ export function neueAufgabe(stufe) {
       id: 'd', titel: 'Asymptote',
       frage: 'Welcher waagerechten Linie \\(y = d\\) nähert sich der Graph?',
       eingabe: { art: 'felder', felder: [{ name: 'd', label: 'd =' }] },
-      pruefe: (w) => (zahlGleich(w.d, g.d) ? { ok: true } : { ok: false, hinweis: 'Schau, wohin der Graph auf der flachen Seite läuft.' }),
-      tipps: ['Bei \\(b^x\\) allein ist die Asymptote die x-Achse (\\(y = 0\\)).'],
+      pruefe: (w) => (zahlGleich(w.d, g.d) ? { ok: true }
+        : zahlGleich(w.d, g.a + g.d) ? { ok: false, hinweis: 'Das ist der Schnittpunkt mit der y-Achse (\\(f(0)\\)). Die Asymptote ist die Linie, der sich der Graph nur nähert.' }
+        : { ok: false, hinweis: 'Schau, wohin der Graph auf der flachen Seite läuft.' }),
+      tipps: ['Bei \\(b^x\\) allein ist die Asymptote die x-Achse (\\(y = 0\\)).', 'Gehe in Gedanken weit nach links: In welcher Höhe läuft der Graph dort fast waagerecht entlang? Diese Höhe ist \\(d\\).'],
       loesung: `\\(y = ${zahl(g.d)}\\)`, loesungWert: true,
       zusammenfassung: () => `Asymptote \\(y = ${zahl(g.d)}\\)`,
     }),
@@ -157,8 +173,9 @@ export function neueAufgabe(stufe) {
       eingabe: { art: 'felder', felder: [{ name: 'a', label: 'a =' }] },
       pruefe: (w) => (zahlGleich(w.a, g.a) ? { ok: true }
         : zahlGleich(w.a, g.a + g.d) ? { ok: false, hinweis: 'Das ist \\(f(0)\\). Ziehe noch \\(d\\) ab.' }
+        : g.d !== 0 && zahlGleich(w.a, g.a + 2 * g.d) ? { ok: false, hinweis: 'Du musst \\(d\\) abziehen, nicht addieren: \\(a = f(0) - d\\).' }
         : { ok: false, hinweis: '\\(f(0) = a \\cdot b^0 + d = a + d\\).' }),
-      tipps: [`\\(f(0) = ${zahl(g.a + g.d)}\\)`],
+      tipps: ['\\(f(0) = a \\cdot b^0 + d = a + d\\), also \\(a = f(0) - d\\).', `\\(f(0) = ${zahl(g.a + g.d)}\\) und \\(d = ${zahl(g.d)}\\) kennst du schon.`],
       loesung: `\\(a = ${zahl(g.a + g.d)} - (${zahl(g.d)}) = ${zahl(g.a)}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(a = ${zahl(g.a)}\\)`,
     }),
@@ -168,8 +185,11 @@ export function neueAufgabe(stufe) {
       eingabe: { art: 'felder', felder: [{ name: 'b', label: 'b =' }] },
       pruefe: (w) => (zahlGleich(w.b, g.b) ? { ok: true }
         : zahlGleich(w.b, 1 / g.b) ? { ok: false, hinweis: 'Andersherum: von \\(x = 0\\) nach \\(x = 1\\).' }
+        : g.d !== 0 && zahlGleich(w.b, (g.a * g.b + g.d) / (g.a + g.d)) ? { ok: false, hinweis: 'Ziehe zuerst \\(d\\) ab: Der Faktor gilt für den Abstand zur Asymptote, nicht für die Höhe über der x-Achse.' }
+        : zahlGleich(w.b, g.a * (g.b - 1)) ? { ok: false, hinweis: 'Bei einer Exponentialfunktion wird multipliziert, nicht addiert: Teile die beiden Abstände, statt sie zu subtrahieren.' }
+        : zahlGleich(w.b, g.b - 1) ? { ok: false, hinweis: 'Das ist der Zuwachs. \\(b\\) ist der Faktor: Die neue Größe ist das \\(b\\)-Fache der alten, also \\(b = 1 + \\) Zuwachs.' }
         : { ok: false, hinweis: '\\(b = \\dfrac{f(1) - d}{f(0) - d}\\)' }),
-      tipps: [`\\(f(1) - d = ${zahl(g.a * g.b)}\\), \\(f(0) - d = ${zahl(g.a)}\\)`],
+      tipps: ['Gehe von \\(x = 0\\) nach \\(x = 1\\): Wie ändert sich der Abstand zur Asymptote? Der Faktor dieser Änderung ist \\(b\\).', `\\(f(1) - d = ${zahl(g.a * g.b)}\\), \\(f(0) - d = ${zahl(g.a)}\\)`],
       loesung: `\\(b = ${zahl(g.b)}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(b = ${zahl(g.b)}\\)`,
     }),
@@ -179,8 +199,11 @@ export function neueAufgabe(stufe) {
       id: 'd', titel: 'Mittellinie',
       frage: 'Um welche waagerechte Linie \\(y = d\\) schwingt der Graph?',
       eingabe: { art: 'felder', felder: [{ name: 'd', label: 'd =' }] },
-      pruefe: (w) => (zahlGleich(w.d, g.d) ? { ok: true } : { ok: false, hinweis: 'Mitte zwischen höchstem und tiefstem Wert.' }),
-      tipps: [`Hochpunkte bei \\(y = ${zahl(g.d + g.a)}\\), Tiefpunkte bei \\(y = ${zahl(g.d - g.a)}\\).`],
+      pruefe: (w) => (zahlGleich(w.d, g.d) ? { ok: true }
+        : zahlGleich(w.d, g.d + g.a) || zahlGleich(w.d, g.d - g.a) ? { ok: false, hinweis: 'Das ist die Höhe eines Hoch- bzw. Tiefpunkts. Die Mittellinie liegt genau zwischen beiden.' }
+        : g.d !== 0 && zahlGleich(w.d, g.a) ? { ok: false, hinweis: 'Das ist der Abstand von der Mittellinie (Amplitude), nicht ihre Höhe. Gesucht ist, bei welchem \\(y\\) die Mittellinie verläuft.' }
+        : { ok: false, hinweis: 'Mitte zwischen höchstem und tiefstem Wert.' }),
+      tipps: ['\\(d = \\frac{y_{max} + y_{min}}{2}\\): die Mitte zwischen höchstem und tiefstem Wert.', `Hochpunkte bei \\(y = ${zahl(g.d + g.a)}\\), Tiefpunkte bei \\(y = ${zahl(g.d - g.a)}\\).`],
       loesung: `\\(d = ${zahl(g.d)}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(d = ${zahl(g.d)}\\)`,
     }),
@@ -190,8 +213,9 @@ export function neueAufgabe(stufe) {
       eingabe: { art: 'felder', felder: [{ name: 'a', label: 'a =' }] },
       pruefe: (w) => (zahlGleich(w.a, g.a) ? { ok: true }
         : zahlGleich(w.a, 2 * g.a) ? { ok: false, hinweis: 'Das ist der ganze Abstand von unten nach oben – nimm die Hälfte.' }
+        : g.d !== 0 && zahlGleich(w.a, g.d + g.a) ? { ok: false, hinweis: 'Das ist die Höhe des Hochpunkts über der x-Achse. Gefragt ist der Abstand zur Mittellinie.' }
         : { ok: false, hinweis: 'Abstand vom Hochpunkt zur Mittellinie.' }),
-      tipps: ['\\(a = \\frac{y_{max} - y_{min}}{2}\\)'],
+      tipps: ['\\(a = \\frac{y_{max} - y_{min}}{2}\\)', `Die Mittellinie liegt bei \\(y = ${zahl(g.d)}\\). Miss von dort senkrecht bis zum höchsten Punkt.`],
       loesung: `\\(a = ${zahl(g.a)}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(a = ${zahl(g.a)}\\)`,
     }),
@@ -201,8 +225,11 @@ export function neueAufgabe(stufe) {
       eingabe: { art: 'felder', felder: [{ name: 'b', label: 'b =' }] },
       pruefe: (w) => (zahlGleich(w.b, g.b, 1e-6) ? { ok: true }
         : zahlGleich(w.b, g.T, 1e-6) ? { ok: false, hinweis: 'Das ist die Periode \\(T\\). Gesucht ist \\(b = \\frac{2\\pi}{T}\\).' }
+        : zahlGleich(w.b, 2 * g.b, 1e-6) ? { ok: false, hinweis: 'Das gehört zur halben Periode. Die Periode ist der Abstand von Hochpunkt zu Hochpunkt, nicht zum Tiefpunkt.' }
+        : zahlGleich(w.b, g.b / 2, 1e-6) ? { ok: false, hinweis: 'Das gehört zur doppelten Periode. Die Periode reicht von Hochpunkt zum nächsten Hochpunkt.' }
+        : zahlGleich(w.b, 1 / g.T, 1e-6) || zahlGleich(w.b, 2 * Math.PI * g.T, 1e-6) ? { ok: false, hinweis: 'Die Formel lautet \\(b = \\frac{2\\pi}{T}\\): \\(2\\pi\\) geteilt durch die Periode.' }
         : { ok: false, hinweis: 'Miss von einem Hochpunkt zum nächsten. Du kannst \\(\\pi\\) eintippen.' }),
-      tipps: [`\\(T = ${piText(g.T)}\\)`],
+      tipps: ['\\(T\\) ist der Abstand zweier benachbarter Hochpunkte, danach \\(b = \\frac{2\\pi}{T}\\).', `\\(T = ${piText(g.T)}\\)`],
       loesung: `\\(T = ${piText(g.T)} \\Rightarrow b = ${piText(g.b)}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(b = ${piText(g.b)}\\)`,
     }),
@@ -215,9 +242,14 @@ export function neueAufgabe(stufe) {
         if (!Number.isFinite(v)) return { ok: false, hinweis: 'Bitte eine Zahl eingeben (auch π geht).' };
         const r = ((v - g.c) / g.T) % 1;
         if (Math.abs(r) < 1e-6 || Math.abs(Math.abs(r) - 1) < 1e-6) return { ok: true };
+        const bei = (z) => { const q = (v - z) / g.T; return Math.abs(q - Math.round(q)) < 1e-6; };
+        if (bei(g.c + g.T / 4)) return { ok: false, hinweis: 'Das ist die Stelle eines Hochpunkts. Gesucht ist die Stelle auf der Mittellinie, an der der Graph nach oben geht.' };
+        if (bei(g.c + g.T / 2)) return { ok: false, hinweis: 'Dort kreuzt der Graph die Mittellinie fallend, also von oben nach unten. Gesucht ist die steigende Stelle.' };
+        if (bei(g.c + (3 * g.T) / 4)) return { ok: false, hinweis: 'Das ist die Stelle eines Tiefpunkts. Gesucht ist die Stelle auf der Mittellinie, an der der Graph nach oben geht.' };
+        if (g.c !== 0 && bei(-g.c)) return { ok: false, hinweis: 'Vorzeichen prüfen: Liegt die Stelle rechts von der y-Achse, ist \\(c\\) positiv, links davon negativ.' };
         return { ok: false, hinweis: 'Suche eine Stelle, an der der Graph die Mittellinie von unten nach oben kreuzt.' };
       },
-      tipps: ['\\(\\sin(x)\\) beginnt bei \\(x = 0\\) auf der Mittellinie und steigt.'],
+      tipps: ['\\(\\sin(x)\\) beginnt bei \\(x = 0\\) auf der Mittellinie und steigt.', `Die Mittellinie ist \\(y = ${zahl(g.d)}\\). Suche eine Stelle auf dieser Höhe, an der der Graph nach oben geht – ihre \\(x\\)-Koordinate ist \\(c\\).`],
       loesung: `\\(c = ${piText(g.c)}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(c = ${piText(g.c)}\\)`,
     }),
@@ -227,8 +259,11 @@ export function neueAufgabe(stufe) {
       id: 'c', titel: 'Senkrechte Asymptote',
       frage: 'Welcher senkrechten Linie \\(x = c\\) nähert sich der Graph?',
       eingabe: { art: 'felder', felder: [{ name: 'c', label: 'c =' }] },
-      pruefe: (w) => (zahlGleich(w.c, g.c) ? { ok: true } : { ok: false, hinweis: 'Links davon gibt es keinen Graphen.' }),
-      tipps: ['Bei \\(\\log_2(x)\\) ist es die y-Achse \\(x = 0\\).'],
+      pruefe: (w) => (zahlGleich(w.c, g.c) ? { ok: true }
+        : zahlGleich(w.c, g.c + 1) ? { ok: false, hinweis: 'Das ist die Stelle des markierten Punktes. Die Asymptote liegt links davon, dort, wo der Graph aufhört.' }
+        : g.c !== g.d && zahlGleich(w.c, g.d) ? { ok: false, hinweis: 'Das ist eine Höhe (\\(y\\)). Die senkrechte Asymptote ist eine Stelle auf der \\(x\\)-Achse.' }
+        : { ok: false, hinweis: 'Links davon gibt es keinen Graphen.' }),
+      tipps: ['Bei \\(\\log_2(x)\\) ist es die y-Achse \\(x = 0\\).', 'Der Graph ist nur rechts von einer senkrechten Linie definiert. Bei welchem \\(x\\) hört er nach links auf, ohne die Linie je zu berühren?'],
       loesung: `\\(x = ${zahl(g.c)}\\)`, loesungWert: true,
       zusammenfassung: () => `Asymptote \\(x = ${zahl(g.c)}\\)`,
     }),
@@ -236,8 +271,11 @@ export function neueAufgabe(stufe) {
       id: 'd', titel: 'Verschiebung nach oben',
       frage: `Lies \\(f(${zahl(g.c + 1)})\\) ab – eine Einheit rechts der Asymptote. Das ist \\(d\\).`,
       eingabe: { art: 'felder', felder: [{ name: 'd', label: 'd =' }] },
-      pruefe: (w) => (zahlGleich(w.d, g.d) ? { ok: true } : { ok: false, hinweis: '\\(\\log_2(1) = 0\\), also ist dort \\(f = d\\).' }),
-      tipps: ['\\(\\log_2(1) = 0\\)'],
+      pruefe: (w) => (zahlGleich(w.d, g.d) ? { ok: true }
+        : g.a !== 0 && zahlGleich(w.d, g.d + g.a) ? { ok: false, hinweis: `Das ist die Höhe bei \\(x = ${zahl(g.c + 2)}\\). Gemeint ist die Stelle \\(x = ${zahl(g.c + 1)}\\), einen Schritt rechts der Asymptote.` }
+        : g.c !== 0 && Number.isFinite(g.f(1)) && zahlGleich(w.d, g.f(1)) ? { ok: false, hinweis: `Du hast bei \\(x = 1\\) abgelesen. Gemeint ist \\(x = ${zahl(g.c + 1)}\\), eine Einheit rechts der Asymptote.` }
+        : { ok: false, hinweis: '\\(\\log_2(1) = 0\\), also ist dort \\(f = d\\).' }),
+      tipps: ['\\(\\log_2(1) = 0\\)', `Gehe bei \\(x = ${zahl(g.c + 1)}\\) senkrecht zum Graphen und lies die \\(y\\)-Koordinate ab.`],
       loesung: `\\(d = ${zahl(g.d)}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(d = ${zahl(g.d)}\\)`,
     }),
@@ -251,7 +289,7 @@ export function neueAufgabe(stufe) {
         const ein = w.t.replace(/log_?\{?2\}?\s*\(|log₂\s*\(|ld\s*\(/gi, '(1/ln(2))*ln(');
         return pruefeTerm(ein, g);
       },
-      tipps: ['Grundform: \\(f(x) = a \\cdot g(x - c) + d\\)'],
+      tipps: ['Grundform: \\(f(x) = a \\cdot g(x - c) + d\\)', `Du hast bestimmt: ${paramText(g, piText)}. Setze sie ein; in der Klammer steht \\(x - c\\), das Vorzeichen von \\(c\\) wird also umgekehrt.`],
       loesung: `\\(${g.tex}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(${g.tex}\\)`,
     }),
@@ -286,22 +324,79 @@ export function neueAufgabe(stufe) {
   };
 }
 
+const paramText = (g, piText) => {
+  const k = g.klasse;
+  if (k === 'exp') return `\\(a = ${zahl(g.a)},\\; b = ${zahl(g.b)},\\; d = ${zahl(g.d)}\\)`;
+  if (k === 'sin') return `\\(a = ${zahl(g.a)},\\; b = ${piText(g.b)},\\; c = ${piText(g.c)},\\; d = ${zahl(g.d)}\\)`;
+  return `\\(a = ${zahl(g.a)},\\; c = ${zahl(g.c)},\\; d = ${zahl(g.d)}\\)`;
+};
+
+// typische Fehlversuche beim Zusammensetzen: { f, hinweis }
+function fehlTerme(g) {
+  const { a, c, d, klasse: k } = g;
+  const L = [];
+  const vorz = (f, h) => L.push({ f, hinweis: h });
+  const VZ = 'Das Vorzeichen von \\(c\\) ist vertauscht: Nach rechts verschoben heißt \\(x - c\\) in der Klammer.';
+  if (k === 'quadratisch' || k === 'kubisch') {
+    const n = k === 'quadratisch' ? 2 : 3;
+    if (c !== 0) vorz((x) => a * (x + c) ** n + d, VZ);
+    if (d !== 0) { vorz((x) => a * (x - c) ** n, 'Die Verschiebung nach oben \\(d\\) fehlt: Sie wird hinter der Potenz addiert.'); vorz((x) => a * (x - c + d) ** n, '\\(d\\) gehört nicht in die Klammer: Die Verschiebung nach oben wird hinter der Potenz addiert.'); }
+    if (a !== 1) { vorz((x) => (x - c) ** n + d, 'Der Streckfaktor \\(a\\) fehlt vor der Klammer.'); vorz((x) => (a * (x - c)) ** n + d, 'Der Faktor \\(a\\) steht vor der Potenz, nicht in der Klammer: erst potenzieren, dann mit \\(a\\) multiplizieren.'); }
+  } else if (k === 'wurzel') {
+    if (c !== 0) vorz((x) => a * Math.sqrt(x + c) + d, VZ);
+    if (d !== 0) { vorz((x) => a * Math.sqrt(x - c), 'Die Verschiebung nach oben \\(d\\) fehlt: Sie wird hinter der Wurzel addiert.'); vorz((x) => a * Math.sqrt(x - c + d), '\\(d\\) gehört nicht unter die Wurzel: Die Verschiebung nach oben wird hinter der Wurzel addiert.'); }
+    if (a !== 1) vorz((x) => Math.sqrt(x - c) + d, 'Der Streckfaktor \\(a\\) fehlt vor der Wurzel.');
+  } else if (k === 'exp') {
+    const b = g.b;
+    if (d !== 0) vorz((x) => a * b ** x, 'Die Verschiebung nach oben \\(d\\) (die Asymptote) fehlt.');
+    if (a !== 1) { vorz((x) => b ** x + d, 'Der Faktor \\(a\\) fehlt vor der Potenz.'); vorz((x) => (a * b) ** x + d, '\\(a\\) steht vor der Potenz, nicht in der Basis: \\(a \\cdot b^x\\), nicht \\((ab)^x\\).'); }
+    vorz((x) => a * b * x + d, 'Bei einer Exponentialfunktion steht \\(x\\) im Exponenten: \\(b^x\\), nicht \\(b \\cdot x\\).');
+  } else if (k === 'sin') {
+    const b = g.b;
+    if (c !== 0) { vorz((x) => a * Math.sin(b * (x + c)) + d, VZ); vorz((x) => a * Math.sin(b * x - c) + d, 'Die Verschiebung \\(c\\) gehört in die Klammer mit \\(x\\): \\(\\sin(b \\cdot (x - c))\\), nicht \\(\\sin(bx - c)\\).'); }
+    if (d !== 0) vorz((x) => a * Math.sin(b * (x - c)), 'Die Verschiebung nach oben \\(d\\) (die Mittellinie) fehlt.');
+    if (b !== g.T) vorz((x) => a * Math.sin(g.T * (x - c)) + d, 'In den Term kommt \\(b = \\frac{2\\pi}{T}\\), nicht die Periode \\(T\\) selbst.');
+    if (b !== 1) vorz((x) => a * Math.sin(x - c) + d, 'Der Faktor \\(b\\) vor \\(x\\) im Sinus fehlt.');
+    if (a !== 1) vorz((x) => Math.sin(b * (x - c)) + d, 'Die Amplitude \\(a\\) fehlt vor dem Sinus.');
+  } else {
+    if (c !== 0) vorz((x) => a * Math.log2(x + c) + d, VZ);
+    if (d !== 0) { vorz((x) => a * Math.log2(x - c), 'Die Verschiebung nach oben \\(d\\) fehlt: Sie wird hinter dem Logarithmus addiert.'); vorz((x) => a * Math.log2(x - c + d), '\\(d\\) gehört nicht in das Argument: Die Verschiebung nach oben wird hinter dem Logarithmus addiert.'); }
+    if (a !== 1) vorz((x) => Math.log2(x - c) + d, 'Der Streckfaktor \\(a\\) fehlt vor dem Logarithmus.');
+  }
+  return L;
+}
+
+const stellenFuer = (g) => Array.from({ length: 30 }, (_, i) => g.c + 0.3 + i * 0.37);
+
+// Term an vielen Stellen mit f vergleichen (nur Stellen, an denen f definiert ist)
+function passt(baum, f, xs) {
+  let geprueft = 0;
+  for (const x of xs) {
+    const soll = f(x);
+    if (!Number.isFinite(soll)) continue;
+    let ist;
+    try { ist = auswerten(baum, { x }); } catch { return false; }
+    if (!Number.isFinite(ist) || Math.abs(ist - soll) > 1e-6 * Math.max(1, Math.abs(soll))) return false;
+    geprueft++;
+  }
+  return geprueft > 5;
+}
+
 // Term prüfen: an vielen Stellen im Definitionsbereich vergleichen
 function pruefeTerm(ein, g) {
   let baum;
   try { baum = einlesen(ein); } catch (e) { return { ok: false, hinweis: e.message }; }
+  const xs = stellenFuer(g);
   let geprueft = 0;
-  for (let i = 0; i < 30; i++) {
-    const x = g.c + 0.3 + i * 0.37;
+  for (const x of xs) {
     const soll = g.f(x);
     if (!Number.isFinite(soll)) continue;
-    let ist;
-    try { ist = auswerten(baum, { x }); } catch { return { ok: false, hinweis: 'Im Term darf nur \\(x\\) als Variable vorkommen.' }; }
-    if (!Number.isFinite(ist) || Math.abs(ist - soll) > 1e-6 * Math.max(1, Math.abs(soll))) {
-      return { ok: false, hinweis: 'Der Graph deines Terms passt noch nicht. Prüfe Vorzeichen und Klammern.' };
-    }
+    try { auswerten(baum, { x }); } catch { return { ok: false, hinweis: 'Im Term darf nur \\(x\\) als Variable vorkommen.' }; }
     geprueft++;
   }
-  return geprueft > 5 ? { ok: true } : { ok: false, hinweis: 'Der Term ist nicht lesbar.' };
+  if (passt(baum, g.f, xs)) return { ok: true };
+  if (geprueft <= 5) return { ok: false, hinweis: 'Der Term ist nicht lesbar.' };
+  for (const fe of fehlTerme(g)) if (passt(baum, fe.f, xs)) return { ok: false, hinweis: fe.hinweis };
+  merke({ art: 'term', a: (w) => auswerten(baum, w), b: (w) => g.f(w.x), vars: ['x'], xs: xs.filter((x) => Number.isFinite(g.f(x))) });
+  return { ok: false, hinweis: 'Der Graph deines Terms passt noch nicht. Prüfe Vorzeichen und Klammern.' };
 }
-

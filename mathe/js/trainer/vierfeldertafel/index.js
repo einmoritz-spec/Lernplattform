@@ -1,6 +1,7 @@
 // Trainer: Vierfeldertafel, Baumdiagramm, bedingte Wahrscheinlichkeit, Unabhängigkeit
 
 import { wahl, zufall, zahlWert, dezTex } from '../gemeinsam.js';
+import { merke } from '../../core/diagnose.js';
 
 export const titel = 'Vierfeldertafel und Baumdiagramm';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -13,6 +14,14 @@ const SZENEN = [
 ];
 
 const nahe = (e, s, tol = 1e-4) => { const v = zahlWert(String(e).replace('%', '').trim()) / (String(e).includes('%') ? 100 : 1); return Number.isFinite(v) && Math.abs(v - s) <= tol; };
+// Eingabe prüfen: ok, sonst der erste passende typische Fehler, sonst allgemeiner Hinweis (mit Zahlendiagnose)
+const pruefeP = (eingabe, soll, faelle, hinweis, tol = 6e-4) => {
+  if (nahe(eingabe, soll, tol)) return { ok: true };
+  const roh = String(eingabe).trim(), v = zahlWert(roh.replace('%', '').trim()) / (roh.includes('%') ? 100 : 1);
+  if (Number.isFinite(v)) merke({ art: 'zahl', a: v, b: soll });
+  for (const [x, h] of faelle) if (Number.isFinite(x) && Math.abs(x - soll) > 2 * tol && nahe(eingabe, x, tol)) return { ok: false, hinweis: h };
+  return { ok: false, hinweis };
+};
 const z = (v) => dezTex(v, 4);
 const quer = (x) => `\\overline{${x}}`;
 
@@ -69,10 +78,18 @@ export function neueAufgabe(stufe) {
         for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) { const k = `r${r}c${c}`; if (k in w && !nahe(w[k], voll[r][c], tolT)) falsch.push([r, c]); }
         if (!falsch.length) return { ok: true };
         const [r, c] = falsch[0];
+        { const v = zahlWert(String(w[`r${r}c${c}`]).replace('%', '').trim()); if (Number.isFinite(v)) merke({ art: 'zahl', a: v, b: voll[r][c] }); }
+        if (!absolut) {
+          // bedingte Wahrscheinlichkeit statt Und-Wahrscheinlichkeit eingetragen
+          const qq = [[T[0][0] / zs[0], T[0][1] / zs[0]], [T[1][0] / zs[1], T[1][1] / zs[1]]];
+          for (let i = 0; i < 2; i++) for (let j = 0; j < 2; j++) if (`r${i}c${j}` in w && !nahe(w[`r${i}c${j}`], T[i][j], tolT) && nahe(w[`r${i}c${j}`], qq[i][j], tolT)) return { ok: false, hinweis: `„${zeilen[i]}“ und „${spalten[j]}“: Das ist die bedingte Wahrscheinlichkeit aus dem Text. In die Tafel gehört die Und-Wahrscheinlichkeit – also mit der Wahrscheinlichkeit der Zeile multiplizieren (Pfadregel).` };
+        }
+        const summenZelle = (rr, cc) => rr === 2 || cc === 2;
+        if (!summenZelle(r, c) && falsch.some(([rr, cc]) => summenZelle(rr, cc))) return { ok: false, hinweis: `${falsch.length === 1 ? 'Ein Feld stimmt' : `${falsch.length} Felder stimmen`} noch nicht. Prüfe auch die Summen am Rand: Jede Zeile und jede Spalte muss sich zur Randsumme addieren.` };
         const wo = r === 2 && c === 2 ? 'Gesamtsumme' : r === 2 ? `Summe „${spalten[c]}“` : c === 2 ? `Summe „${zeilen[r]}“` : `„${zeilen[r]}“ und „${spalten[c]}“`;
         return { ok: false, hinweis: `${falsch.length === 1 ? 'Ein Feld stimmt' : `${falsch.length} Felder stimmen`} noch nicht, z. B. ${wo}.` };
       },
-      tipps: absolut ? ['Zeilen und Spalten addieren sich zu den Summen.'] : [`Innen stehen die Pfadwahrscheinlichkeiten: \\(P(${A} \\cap ${B}) = P(${A}) \\cdot P_{${A}}(${B})\\).`, 'Danach Zeilen- und Spaltensummen bilden.'],
+      tipps: absolut ? ['Zeilen und Spalten addieren sich zu den Summen.', `Die Gesamtzahl ist ${N}. Wo in einer Zeile oder Spalte nur ein Feld fehlt, ergibt es sich als Summe minus die bekannte Zahl.`] : [`Innen stehen die Pfadwahrscheinlichkeiten: \\(P(${A} \\cap ${B}) = P(${A}) \\cdot P_{${A}}(${B})\\).`, `Erst die vier Innenfelder berechnen, z. B. oben links \\(${z(zs[0])} \\cdot ${z(T[0][0] / zs[0])}\\); danach Zeilen- und Spaltensummen bilden.`],
       loesung: `\\(\\begin{array}{l|ccc} & \\text{${spalten[0]}} & \\text{${spalten[1]}} & \\text{Summe} \\\\ \\hline ${voll.map((r, i) => `\\text{${zeilen[i]}} & ${r.map(anz).join(' & ')}`).join(' \\\\ ')} \\end{array}\\)`,
       loesungWert: true,
       zusammenfassung: () => `\\(\\begin{array}{l|ccc} & \\text{${spalten[0]}} & \\text{${spalten[1]}} & \\text{Summe} \\\\ \\hline ${voll.map((r, i) => `\\text{${zeilen[i]}} & ${r.map(anz).join(' & ')}`).join(' \\\\ ')} \\end{array}\\)`,
@@ -81,15 +98,15 @@ export function neueAufgabe(stufe) {
       id: 'schnitt', titel: 'Und-Wahrscheinlichkeit',
       frage: `Wie groß ist die Wahrscheinlichkeit, dass ${sz.eins} (zufällig gewählt) ${sz.satzA} und ${sz.satzB}?`,
       eingabe: { art: 'felder', felder: [{ name: 'p', label: `P(${A} \\cap ${B}) =`, vorschau: false }] },
-      pruefe: (w) => (nahe(w.p, pAB) ? { ok: true } : nahe(w.p, T[0][0]) ? { ok: false, hinweis: 'Das ist die Anzahl. Teile durch die Gesamtzahl.' } : { ok: false, hinweis: 'Feld innen oben links durch die Gesamtzahl.' }),
-      tipps: [`\\(\\frac{${T[0][0]}}{${N}}\\)`],
+      pruefe: (w) => pruefeP(w.p, pAB, [[T[0][0], 'Das ist die Anzahl. Teile durch die Gesamtzahl.'], [pA * pB, 'Randwahrscheinlichkeiten zu multiplizieren gilt nur bei Unabhängigkeit. Die Und-Wahrscheinlichkeit steht direkt im Innenfeld der Tafel.'], [pAB / pA, 'Das ist die bedingte Wahrscheinlichkeit (Zeilensumme im Nenner). Gesucht ist die Und-Wahrscheinlichkeit: Innenfeld durch die Gesamtzahl.'], [pAB / pB, 'Das ist die bedingte Wahrscheinlichkeit (Spaltensumme im Nenner). Gesucht ist die Und-Wahrscheinlichkeit: Innenfeld durch die Gesamtzahl.'], [pA + pB - pAB, 'Das ist die Wahrscheinlichkeit für „A oder B“. „Und“ heißt: beides gleichzeitig, also das Innenfeld.']], 'Feld innen oben links durch die Gesamtzahl.'),
+      tipps: ['„Und“ steht im Innenfeld der Tafel: Anzahl im Feld durch Gesamtzahl.', `\\(\\frac{${T[0][0]}}{${N}}\\)`],
       loesung: `\\(P(${A} \\cap ${B}) = \\frac{${T[0][0]}}{${N}} ${runden(pAB)}\\)`, loesungWert: true, zusammenfassung: () => `\\(P(${A} \\cap ${B}) ${runden(pAB)}\\)`,
     }),
     bedingt: () => ({
       id: 'bedingt', titel: 'Bedingte Wahrscheinlichkeit',
       frage: `Man weiß, dass ${sz.eins} ${sz.satzA}. Wie wahrscheinlich ist es, dass ${sz.pro} ${sz.satzB}?`,
       eingabe: { art: 'felder', felder: [{ name: 'p', label: `P_{${A}}(${B}) \\approx`, vorschau: false }] },
-      pruefe: (w) => (nahe(w.p, PaB, 6e-4) ? { ok: true } : nahe(w.p, pAB, 6e-4) ? { ok: false, hinweis: 'Das ist \\(P(A \\cap B)\\). Bedingt heißt: nur die Zeile betrachten.' } : nahe(w.p, PbA, 6e-4) ? { ok: false, hinweis: 'Umgekehrt: Bedingung ist die Zeile, nicht die Spalte.' } : { ok: false, hinweis: `\\(P_{${A}}(${B}) = \\frac{P(${A} \\cap ${B})}{P(${A})}\\)` }),
+      pruefe: (w) => pruefeP(w.p, PaB, [[pAB, 'Das ist \\(P(A \\cap B)\\). Bedingt heißt: nur die Zeile betrachten.'], [PbA, 'Umgekehrt: Bedingung ist die Zeile, nicht die Spalte.'], [1 - PaB, `Das ist die Gegenwahrscheinlichkeit \\(P_{${A}}(${quer(B)})\\). Gesucht ist \\(P_{${A}}(${B})\\).`], [pB, 'Das ist die Wahrscheinlichkeit für die Spalte insgesamt. Die Bedingung schränkt auf die Zeile ein.'], [pAB / (pA + pB), 'Im Nenner steht nur die Summe der Zeile – nicht Zeile plus Spalte.']], `\\(P_{${A}}(${B}) = \\frac{P(${A} \\cap ${B})}{P(${A})}\\)`, 6e-4),
       tipps: [`\\(P_{${A}}(${B}) = \\frac{P(${A} \\cap ${B})}{P(${A})}\\)`, `\\(\\frac{${T[0][0]}}{${zs[0]}}\\)`],
       loesung: `\\(P_{${A}}(${B}) = \\frac{${T[0][0]}}{${zs[0]}} ${runden(PaB)}\\)`, loesungWert: true, zusammenfassung: () => `\\(P_{${A}}(${B}) ${runden(PaB)}\\)`,
     }),
@@ -97,7 +114,7 @@ export function neueAufgabe(stufe) {
       id: 'bayes', titel: 'Umgekehrt bedingt',
       frage: `Man weiß nur, dass ${sz.eins} ${sz.satzB}. Wie wahrscheinlich ist es, dass ${sz.pro} ${sz.satzA}?`,
       eingabe: { art: 'felder', felder: [{ name: 'p', label: `P_{${B}}(${A}) \\approx`, vorschau: false }] },
-      pruefe: (w) => (nahe(w.p, PbA, 6e-4) ? { ok: true } : nahe(w.p, PaB, 6e-4) ? { ok: false, hinweis: `Das ist \\(P_{${A}}(${B})\\) aus dem Text. Gesucht ist die Umkehrung: Bedingung ist \\(${B}\\).` } : nahe(w.p, pAB, 6e-4) ? { ok: false, hinweis: `Noch durch \\(P(${B})\\) teilen.` } : { ok: false, hinweis: `\\(P_{${B}}(${A}) = \\frac{P(${A} \\cap ${B})}{P(${B})}\\) – beides steht in der Tafel.` }),
+      pruefe: (w) => pruefeP(w.p, PbA, [[PaB, `Das ist \\(P_{${A}}(${B})\\) aus dem Text. Gesucht ist die Umkehrung: Bedingung ist \\(${B}\\).`], [pAB, `Noch durch \\(P(${B})\\) teilen.`], [1 - PbA, `Das ist die Gegenwahrscheinlichkeit \\(P_{${B}}(${quer(A)})\\). Gesucht ist \\(P_{${B}}(${A})\\).`], [pA, `Das ist \\(P(${A})\\) ohne Zusatzwissen. Hier ist bekannt, dass \\(${B}\\) eingetreten ist – nur die Spalte betrachten.`]], `\\(P_{${B}}(${A}) = \\frac{P(${A} \\cap ${B})}{P(${B})}\\) – beides steht in der Tafel.`, 6e-4),
       tipps: [`\\(P_{${B}}(${A}) = \\frac{P(${A} \\cap ${B})}{P(${B})}\\)`, `\\(\\frac{${z(pAB)}}{${z(pB)}}\\)`],
       loesung: `\\(P_{${B}}(${A}) = \\frac{${z(pAB)}}{${z(pB)}} ${runden(PbA)}\\)`, loesungWert: true, zusammenfassung: () => `\\(P_{${B}}(${A}) ${runden(PbA)}\\)`,
     }),
@@ -105,8 +122,8 @@ export function neueAufgabe(stufe) {
       id: 'unab', titel: 'Unabhängigkeit',
       frage: `Sind \\(${A}\\) und \\(${B}\\) stochastisch unabhängig?`,
       eingabe: { art: 'auswahl', optionen: [{ id: 'ja', text: `ja, \\(P(${A}) \\cdot P(${B}) = P(${A} \\cap ${B})\\)` }, { id: 'nein', text: `nein, \\(P(${A}) \\cdot P(${B}) \\neq P(${A} \\cap ${B})\\)` }] },
-      pruefe: (w) => (w === (istUnab ? 'ja' : 'nein') ? { ok: true, wert: w } : { ok: false, hinweis: `Rechne nach: \\(${z(pA)} \\cdot ${z(pB)} = ${z(pA * pB)}\\).` }),
-      tipps: [`Vergleiche \\(P(${A}) \\cdot P(${B})\\) mit \\(P(${A} \\cap ${B})\\).`],
+      pruefe: (w) => (w === (istUnab ? 'ja' : 'nein') ? { ok: true, wert: w } : { ok: false, hinweis: istUnab ? `Rechne nach: \\(${z(pA)} \\cdot ${z(pB)} = ${z(pA * pB)}\\) – das ist genau \\(P(${A} \\cap ${B})\\). Dann sind die Ereignisse unabhängig.` : `Rechne nach: \\(${z(pA)} \\cdot ${z(pB)} = ${z(pA * pB)}\\) – das ist nicht \\(P(${A} \\cap ${B})\\). Schon eine kleine Abweichung heißt: abhängig. (Abhängig ist nicht dasselbe wie „kann nicht zugleich eintreten“.)` }),
+      tipps: [`Unabhängig heißt: \\(P(${A} \\cap ${B}) = P(${A}) \\cdot P(${B})\\). Vergleiche beide Seiten.`, `Lies \\(P(${A}) = ${z(pA)}\\) und \\(P(${B}) = ${z(pB)}\\) am Rand der Tafel ab, multipliziere und vergleiche mit dem Innenfeld \\(${z(pAB)}\\).`],
       loesung: `\\(${z(pA)} \\cdot ${z(pB)} = ${z(pA * pB)} ${istUnab ? '=' : '\\neq'} ${z(pAB)}\\) – ${istUnab ? 'unabhängig' : 'abhängig'}`,
       loesungWert: istUnab ? 'ja' : 'nein', zusammenfassung: () => (istUnab ? 'unabhängig' : 'abhängig'),
     }),
@@ -114,8 +131,8 @@ export function neueAufgabe(stufe) {
       id: 'gegen', titel: 'Gegenereignisse',
       frage: `Man weiß nur: „${sz.nb}“. Wie wahrscheinlich ist dann „${sz.na}“?`,
       eingabe: { art: 'felder', felder: [{ name: 'p', label: `P_{${quer(B)}}(${quer(A)}) \\approx`, vorschau: false }] },
-      pruefe: (w) => (nahe(w.p, PnbnA, 6e-4) ? { ok: true } : { ok: false, hinweis: `\\(P_{${quer(B)}}(${quer(A)}) = \\frac{P(${quer(A)} \\cap ${quer(B)})}{P(${quer(B)})}\\)` }),
-      tipps: [`Rechte Spalte der Tafel: \\(\\frac{${z(T[1][1])}}{${z(ss[1])}}\\)`],
+      pruefe: (w) => pruefeP(w.p, PnbnA, [[1 - PnbnA, `Das ist \\(P_{${quer(B)}}(${A})\\), also die Gegenwahrscheinlichkeit. Gesucht ist die Wahrscheinlichkeit für \\(${quer(A)}\\).`], [T[1][1] / zs[1], `Das ist \\(P_{${quer(A)}}(${quer(B)})\\) – Bedingung und Ergebnis sind vertauscht. Bedingung ist \\(${quer(B)}\\): Spalte betrachten.`], [T[1][1] / N, `Noch durch \\(P(${quer(B)})\\) teilen – bedingt heißt: nur die Spalte betrachten.`], [PbA, `Das ist \\(P_{${B}}(${A})\\) aus der anderen Spalte. Hier ist bekannt: \\(${quer(B)}\\).`], [1 - ss[1] / N, `Das ist \\(P(${B})\\). Gesucht ist die Wahrscheinlichkeit für \\(${quer(A)}\\) innerhalb der Spalte \\(${quer(B)}\\).`]], `\\(P_{${quer(B)}}(${quer(A)}) = \\frac{P(${quer(A)} \\cap ${quer(B)})}{P(${quer(B)})}\\)`, 6e-4),
+      tipps: [`Bedingung ist „${sz.nb}“: nur diese Spalte der Tafel betrachten – Feld unten durch Spaltensumme.`, `Rechte Spalte der Tafel: \\(\\frac{${z(T[1][1])}}{${z(ss[1])}}\\)`],
       loesung: `\\(P_{${quer(B)}}(${quer(A)}) = \\frac{${z(T[1][1])}}{${z(ss[1])}} ${runden(PnbnA)}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(P_{${quer(B)}}(${quer(A)}) ${runden(PnbnA)}\\)`,
     }),

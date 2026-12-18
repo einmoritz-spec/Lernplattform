@@ -12,6 +12,7 @@ const k = (v) => (v < 0 ? `(${dezTex(v, 3)})` : dezTex(v, 3));
 const mal = (s, u) => u.map((x) => s * x);
 const add = (u, v) => u.map((x, i) => x + v[i]);
 const vec = () => [nichtNull(-4, 4), zufall(-4, 4), zufall(-4, 4)];
+const fa = (soll, v, hinweis) => (Math.abs(v - soll) > 0.02 ? [{ werte: [v], hinweis }] : []);
 const URTEIL = [{ id: 'ab', text: 'linear abhängig' }, { id: 'un', text: 'linear unabhängig' }];
 const FARBE = ['#2563eb', '#e11d48', '#0d9488'];
 
@@ -33,8 +34,9 @@ function zwei() {
   return mitRaum(folge({
     text: 'Untersuche, ob die Vektoren linear abhängig (kollinear) sind.', tex: [`\\vec{a} = ${vt(a)}`, `\\vec{b} = ${vt(b)}`],
     schritte: [
-      zahlSchritt({ id: 'k', titel: 'Faktor aus der ersten Zeile', frage: 'Bestimme \\(k\\) aus der ersten Koordinate von \\(\\vec{b} = k \\cdot \\vec{a}\\).', felder: [{ label: 'k =', soll: b[0] / a[0] }], tol: 1e-6, tipps: [`\\(${zeilen[0]}\\)`], loesung: `\\(k = \\frac{${b[0]}}{${a[0]}} = ${dezTex(b[0] / a[0], 3)}\\)`, falsch: [{ werte: [a[0] / b[0]], hinweis: 'Umgekehrt: \\(b_1 = k \\cdot a_1\\), also \\(k = \\frac{b_1}{a_1}\\).' }] }),
-      auswahlSchritt({ id: 'u', titel: 'Entscheidung', frage: 'Passt dieser Faktor in allen Koordinaten?', optionen: URTEIL, soll: abh ? 'ab' : 'un', tipps: ['Prüfe \\(b_2 = k \\cdot a_2\\) und \\(b_3 = k \\cdot a_3\\). Nur wenn alle stimmen, ist \\(\\vec{b}\\) ein Vielfaches von \\(\\vec{a}\\).'],
+      zahlSchritt({ id: 'k', titel: 'Faktor aus der ersten Zeile', frage: 'Bestimme \\(k\\) aus der ersten Koordinate von \\(\\vec{b} = k \\cdot \\vec{a}\\).', felder: [{ label: 'k =', soll: b[0] / a[0] }], tol: 1e-6, tipps: [`\\(${zeilen[0]}\\)`, `Löse nach \\(k\\) auf: Teile \\(${k(b[0])}\\) durch \\(${k(a[0])}\\).`], loesung: `\\(k = \\frac{${b[0]}}{${a[0]}} = ${dezTex(b[0] / a[0], 3)}\\)`, falsch: [{ werte: [a[0] / b[0]], hinweis: 'Umgekehrt: \\(b_1 = k \\cdot a_1\\), also \\(k = \\frac{b_1}{a_1}\\).' }, ...fa(b[0] / a[0], b[0] - a[0], 'Der Faktor \\(k\\) ist ein Quotient, keine Differenz: \\(b_1 = k \\cdot a_1\\) wird durch Teilen gelöst.')] }),
+      auswahlSchritt({ id: 'u', titel: 'Entscheidung', frage: 'Passt dieser Faktor in allen Koordinaten?', optionen: URTEIL, soll: abh ? 'ab' : 'un', tipps: ['Prüfe \\(b_2 = k \\cdot a_2\\) und \\(b_3 = k \\cdot a_3\\). Nur wenn alle stimmen, ist \\(\\vec{b}\\) ein Vielfaches von \\(\\vec{a}\\).', `Rechne \\(k \\cdot a_2 = ${dezTex(b[0] / a[0], 3)} \\cdot ${k(a[1])}\\) und \\(k \\cdot a_3 = ${dezTex(b[0] / a[0], 3)} \\cdot ${k(a[2])}\\) und vergleiche mit \\(b_2 = ${k(b[1])}\\) und \\(b_3 = ${k(b[2])}\\).`],
+        hinweise: abh ? { un: 'Der Faktor passt in allen drei Koordinaten – dann ist \\(\\vec{b}\\) ein Vielfaches von \\(\\vec{a}\\), also linear abhängig.' } : { ab: 'Es reicht nicht, dass der Faktor in einer Koordinate passt: Er muss in allen drei Zeilen stimmen. Hier passt er nicht überall.' },
         loesung: abh ? `\\(\\vec{b} = ${k(kk)} \\cdot \\vec{a}\\) – linear abhängig (parallel).` : 'In mindestens einer Koordinate passt der Faktor nicht – linear unabhängig.' }),
     ],
   }), [a, b], ['a', 'b']);
@@ -48,23 +50,26 @@ function drei(stufe) {
   if (!abh) c[2] += nichtNull(-3, 3);
   const zeile = (i) => gl([a[i], b[i]], ['r', 's'], c[i]);
   const lgs = `\\(\\text{I: } ${zeile(0)}\\),\\quad \\(\\text{II: } ${zeile(1)}\\)`;
-  const rsSchritt = zahlSchritt({ id: 'rs', titel: 'Erste zwei Zeilen lösen', frage: 'Setze \\(r \\cdot \\vec{a} + s \\cdot \\vec{b} = \\vec{c}\\) an und löse die ersten beiden Zeilen.', felder: [{ label: 'r =', soll: r }, { label: 's =', soll: s }], tipps: [lgs, 'Eine Variable eliminieren (Additions- oder Einsetzungsverfahren).'], loesung: `\\(r = ${r},\\ s = ${s}\\)` });
+  const rsSchritt = zahlSchritt({ id: 'rs', titel: 'Erste zwei Zeilen lösen', frage: 'Setze \\(r \\cdot \\vec{a} + s \\cdot \\vec{b} = \\vec{c}\\) an und löse die ersten beiden Zeilen.', felder: [{ label: 'r =', soll: r }, { label: 's =', soll: s }], tipps: [lgs, 'Eine Variable eliminieren (Additions- oder Einsetzungsverfahren).', `Um \\(s\\) zu eliminieren: Gleichung I mit \\(${k(b[1])}\\) und Gleichung II mit \\(${k(b[0])}\\) multiplizieren und dann voneinander subtrahieren (bei \\(0\\) als Faktor stattdessen direkt nach \\(r\\) auflösen).`], loesung: `\\(r = ${r},\\ s = ${s}\\)`, falsch: r !== s ? [{ werte: [s, r], hinweis: '\\(r\\) und \\(s\\) vertauscht: \\(r\\) gehört zu \\(\\vec{a}\\), \\(s\\) zu \\(\\vec{b}\\).' }] : [] });
   const ctex = stufe === 'schwer' ? [c[0], c[1], 't'] : c;
   const ziel = `\\vec{c} = \\begin{pmatrix} ${ctex.join(' \\\\ ')} \\end{pmatrix}`;
   if (stufe === 'schwer') {
     return mitRaum(folge({
       text: 'Bestimme \\(t\\) so, dass die drei Vektoren linear abhängig sind (in einer Ebene liegen).', tex: [`\\vec{a} = ${vt(a)}`, `\\vec{b} = ${vt(b)}`, ziel],
       schritte: [rsSchritt,
-        zahlSchritt({ id: 't', titel: 'Parameter', frage: 'Welchen Wert muss \\(t\\) haben, damit auch die dritte Zeile stimmt?', felder: [{ label: 't =', soll: t }], tipps: [`\\(t = r \\cdot a_3 + s \\cdot b_3 = ${r} \\cdot ${k(a[2])} + ${k(s)} \\cdot ${k(b[2])}\\)`], loesung: `\\(t = ${r} \\cdot ${k(a[2])} + ${k(s)} \\cdot ${k(b[2])} = ${t}\\)` }),
-        auswahlSchritt({ id: 'u', titel: 'Andere Werte', frage: 'Was gilt für alle anderen Werte von \\(t\\)?', optionen: [{ id: 'un', text: 'Die Vektoren sind linear unabhängig.' }, { id: 'ab', text: 'Die Vektoren sind ebenfalls linear abhängig.' }], soll: 'un', tipps: ['Dann passt die dritte Zeile nicht zu \\(r\\) und \\(s\\).'], loesung: `Für \\(t \\ne ${t}\\) gibt es kein passendes \\(r, s\\) – linear unabhängig.` }),
+        zahlSchritt({ id: 't', titel: 'Parameter', frage: 'Welchen Wert muss \\(t\\) haben, damit auch die dritte Zeile stimmt?', felder: [{ label: 't =', soll: t }], tipps: ['Die dritte Zeile muss mit denselben \\(r\\) und \\(s\\) gelten wie die ersten beiden: \\(t = r \\cdot a_3 + s \\cdot b_3\\).', `\\(t = ${r} \\cdot ${k(a[2])} + ${k(s)} \\cdot ${k(b[2])}\\) – Vorzeichen beachten.`], loesung: `\\(t = ${r} \\cdot ${k(a[2])} + ${k(s)} \\cdot ${k(b[2])} = ${t}\\)`,
+          falsch: [...fa(t, r * a[2] - s * b[2], 'Vorzeichen: \\(s\\) wird mit seinem Vorzeichen eingesetzt: \\(r \\cdot a_3 + s \\cdot b_3\\).'), ...fa(t, r * b[2] + s * a[2], '\\(r\\) gehört zu \\(\\vec{a}\\) und \\(s\\) zu \\(\\vec{b}\\): \\(r \\cdot a_3 + s \\cdot b_3\\).')] }),
+        auswahlSchritt({ id: 'u', titel: 'Andere Werte', frage: 'Was gilt für alle anderen Werte von \\(t\\)?', optionen: [{ id: 'un', text: 'Die Vektoren sind linear unabhängig.' }, { id: 'ab', text: 'Die Vektoren sind ebenfalls linear abhängig.' }], soll: 'un', tipps: ['Dann passt die dritte Zeile nicht zu \\(r\\) und \\(s\\).', 'Nur für genau einen Wert von \\(t\\) ist \\(\\vec{c}\\) aus \\(\\vec{a}\\) und \\(\\vec{b}\\) kombinierbar. Überlege, was für jeden anderen Wert gilt.'], hinweise: { ab: 'Die Vektoren sind nur für den einen Wert von \\(t\\) aus dem letzten Schritt abhängig. Für jeden anderen Wert passt die dritte Zeile nicht.' }, loesung: `Für \\(t \\ne ${t}\\) gibt es kein passendes \\(r, s\\) – linear unabhängig.` }),
       ],
     }), [a, b, (g) => (g.has('t') ? [c[0], c[1], t] : null)], ['a', 'b', 'c']);
   }
   return mitRaum(folge({
     text: 'Untersuche, ob die drei Vektoren linear abhängig sind.', tex: [`\\vec{a} = ${vt(a)}`, `\\vec{b} = ${vt(b)}`, ziel],
     schritte: [rsSchritt,
-      zahlSchritt({ id: 'p', titel: 'Probe in der dritten Zeile', frage: 'Setze \\(r\\) und \\(s\\) in die dritte Zeile ein. Welcher Wert ergibt sich?', felder: [{ label: 'r \\cdot a_3 + s \\cdot b_3 =', soll: t }], tipps: [`\\(${r} \\cdot ${k(a[2])} + ${k(s)} \\cdot ${k(b[2])}\\)`], loesung: `\\(${r} \\cdot ${k(a[2])} + ${k(s)} \\cdot ${k(b[2])} = ${t}\\)` }),
-      auswahlSchritt({ id: 'u', titel: 'Entscheidung', frage: `Vergleiche mit \\(c_3 = ${c[2]}\\).`, optionen: URTEIL, soll: abh ? 'ab' : 'un', tipps: ['Stimmt die dritte Zeile, ist \\(\\vec{c}\\) eine Linearkombination von \\(\\vec{a}\\) und \\(\\vec{b}\\).'],
+      zahlSchritt({ id: 'p', titel: 'Probe in der dritten Zeile', frage: 'Setze \\(r\\) und \\(s\\) in die dritte Zeile ein. Welcher Wert ergibt sich?', felder: [{ label: 'r \\cdot a_3 + s \\cdot b_3 =', soll: t }], tipps: ['Die dritten Koordinaten von \\(\\vec{a}\\) und \\(\\vec{b}\\) mit \\(r\\) und \\(s\\) aus dem letzten Schritt verrechnen: \\(r \\cdot a_3 + s \\cdot b_3\\).', `\\(${r} \\cdot ${k(a[2])} + ${k(s)} \\cdot ${k(b[2])}\\) – achte auf die Vorzeichen bei negativen Faktoren.`], loesung: `\\(${r} \\cdot ${k(a[2])} + ${k(s)} \\cdot ${k(b[2])} = ${t}\\)`,
+    falsch: [...fa(t, c[2], 'Das ist \\(c_3\\) aus der Angabe. Gesucht ist, was \\(r \\cdot a_3 + s \\cdot b_3\\) ergibt – erst dann vergleichst du.'), ...fa(t, r * a[2] - s * b[2], 'Vorzeichen: Es heißt \\(r \\cdot a_3 + s \\cdot b_3\\), mit dem Wert von \\(s\\) samt Vorzeichen.'), ...fa(t, r * b[2] + s * a[2], '\\(r\\) gehört zu \\(\\vec{a}\\) und \\(s\\) zu \\(\\vec{b}\\): \\(r \\cdot a_3 + s \\cdot b_3\\).')] }),
+      auswahlSchritt({ id: 'u', titel: 'Entscheidung', frage: `Vergleiche mit \\(c_3 = ${c[2]}\\).`, optionen: URTEIL, soll: abh ? 'ab' : 'un', tipps: ['Stimmt die dritte Zeile, ist \\(\\vec{c}\\) eine Linearkombination von \\(\\vec{a}\\) und \\(\\vec{b}\\).', 'Dass \\(\\vec{a}\\) und \\(\\vec{b}\\) nicht parallel sind, genügt nicht: Entscheidend ist, ob der Wert aus dem letzten Schritt mit \\(c_3\\) übereinstimmt (gleich: abhängig, verschieden: unabhängig).'],
+        hinweise: abh ? { un: `Die dritte Zeile stimmt (\\(${t} = ${c[2]}\\)): \\(\\vec{c}\\) lässt sich aus \\(\\vec{a}\\) und \\(\\vec{b}\\) kombinieren, also linear abhängig.` } : { ab: `Die dritte Zeile stimmt nicht (\\(${t} \\ne ${c[2]}\\)): \\(\\vec{c}\\) ist keine Linearkombination von \\(\\vec{a}\\) und \\(\\vec{b}\\), also linear unabhängig.` },
         loesung: abh ? `\\(\\vec{c} = ${r}\\vec{a} ${s < 0 ? '-' : '+'} ${Math.abs(s)}\\vec{b}\\) – linear abhängig.` : `\\(${t} \\ne ${c[2]}\\) – kein passendes \\(r, s\\): linear unabhängig.` }),
     ],
   }), [a, b, c], ['a', 'b', 'c']);
@@ -76,8 +81,9 @@ function zweiParameter() {
   return mitRaum(folge({
     text: 'Bestimme \\(t\\) so, dass die Vektoren linear abhängig (parallel) sind.', tex: [`\\vec{a} = ${vt(a)}`, `\\vec{b} = \\begin{pmatrix} ${kk * a[0]} \\\\ t \\\\ ${kk * a[2]} \\end{pmatrix}`],
     schritte: [
-      zahlSchritt({ id: 'k', titel: 'Faktor', frage: 'Bestimme den Faktor \\(k\\) mit \\(\\vec{b} = k \\cdot \\vec{a}\\) aus der ersten Koordinate.', felder: [{ label: 'k =', soll: kk }], tipps: [`\\(${kk * a[0]} = k \\cdot ${k(a[0])}\\)`], loesung: `\\(k = ${kk}\\)` }),
-      zahlSchritt({ id: 't', titel: 'Parameter', frage: 'Wie groß muss \\(t\\) sein?', felder: [{ label: 't =', soll: t }], tipps: [`\\(t = k \\cdot a_2 = ${kk} \\cdot ${k(a[1])}\\)`, 'Prüfe auch die dritte Koordinate.'], loesung: `\\(t = ${kk} \\cdot ${k(a[1])} = ${t}\\)` }),
+      zahlSchritt({ id: 'k', titel: 'Faktor', frage: 'Bestimme den Faktor \\(k\\) mit \\(\\vec{b} = k \\cdot \\vec{a}\\) aus der ersten Koordinate.', felder: [{ label: 'k =', soll: kk }], tipps: [`\\(${kk * a[0]} = k \\cdot ${k(a[0])}\\)`, `Teile \\(${kk * a[0]}\\) durch \\(${k(a[0])}\\), um \\(k\\) zu erhalten.`], loesung: `\\(k = ${kk}\\)`, falsch: [...fa(kk, kk * a[0] - a[0], '\\(k\\) ist ein Faktor (Quotient), keine Differenz der Koordinaten.')] }),
+      zahlSchritt({ id: 't', titel: 'Parameter', frage: 'Wie groß muss \\(t\\) sein?', felder: [{ label: 't =', soll: t }], tipps: ['Die zweite Koordinate von \\(\\vec{b}\\) ist \\(t = k \\cdot a_2\\), mit demselben \\(k\\) wie in den anderen Koordinaten.', `\\(t = ${kk} \\cdot ${k(a[1])}\\)`, 'Prüfe auch die dritte Koordinate.'], loesung: `\\(t = ${kk} \\cdot ${k(a[1])} = ${t}\\)`,
+        falsch: [...fa(t, a[1], '\\(t\\) ist die zweite Koordinate von \\(\\vec{b}\\) und damit \\(k \\cdot a_2\\), nicht einfach \\(a_2\\).'), ...fa(t, kk * a[2], 'Das ist \\(k \\cdot a_3\\). \\(t\\) steht in der zweiten Zeile, also \\(k \\cdot a_2\\).'), ...fa(t, kk + a[1], '\\(k\\) ist ein Faktor: \\(t = k \\cdot a_2\\), nicht \\(k + a_2\\).')] }),
     ],
   }), [a, (g) => (g.has('t') ? mal(kk, a) : null)], ['a', 'b']);
 }

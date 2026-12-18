@@ -2,12 +2,16 @@
 
 import { Polynom } from '../../core/polynom.js';
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, zahlWert, termGleich, dezTex } from '../gemeinsam.js';
+import { wahl, zufall, zahlWert, termGleich, dezTex, alsFn } from '../gemeinsam.js';
 
 export const titel = 'Extremwertaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 
 const zahl = (v) => dezTex(v, 2);
+const ABL_REGEL = 'Potenzregel: \\((x^n)\' = n \\cdot x^{n-1}\\), Faktoren bleiben stehen, eine Zahl ohne \\(x\\) fällt weg. Die zweite Ableitung ist die Ableitung der ersten.';
+const glied = (b, e) => `${e > 0 && b.eq(1) ? '' : e > 0 && b.eq(-1) ? '-' : b.tex()}${e === 0 ? '' : e === 1 ? 'x' : `x^{${e}}`}`;
+const alsSicher = (e) => { const f = alsFn(e); return (x) => { try { return f(x); } catch { return NaN; } }; };
+const gleichFn = (e, term) => { const f = alsSicher(e), g = alsSicher(term); return [1, 2, 3.5].every((x) => Number.isFinite(f(x)) && Math.abs(f(x) - g(x)) < 1e-9); };
 
 function vorlage(stufe) {
   if (stufe === 'leicht') {
@@ -18,6 +22,17 @@ function vorlage(stufe) {
         neben: { frage: 'Die beiden Seiten senkrecht zur Mauer sind \\(x\\) lang. Wie lang ist die Seite \\(y\\) parallel zur Mauer?', label: 'y =', term: `${L}-2x`, tipp: `\\(2x + y = ${L}\\)` },
         ziel: new Polynom([0, L, -2]), name: 'A', einheit: 'm²', xEinheit: 'm', zielText: 'Fläche \\(A = x \\cdot y\\)',
         grenzen: [0, L / 2],
+        nebenFalsch: [[
+          [`${L}-x`, 'Es gibt zwei Seiten der Länge \\(x\\): Vom Zaun gehen \\(2x\\) ab, nicht nur \\(x\\).'],
+          [`(${L}-x)/2`, 'Die Mauer ersetzt nur eine Seite: Der Zaun besteht aus \\(2x + y\\), nicht aus dem ganzen Umfang.'],
+          [`${L}/2-x`, 'Die Mauer ersetzt nur eine Seite: Der Zaun besteht aus \\(2x + y\\), nicht aus dem ganzen Umfang \\(2x + 2y\\).'],
+        ]],
+        zielFalsch: [
+          [`x*(${L}-x)`, `Für \\(y\\) gilt \\(y = ${L} - 2x\\) – zwei Seiten der Länge \\(x\\).`],
+          [`${L}-2x`, 'Das ist nur die Seite \\(y\\). Die Fläche ist \\(x \\cdot y\\).'],
+          [`2*x*(${L}-2x)`, 'Die Fläche eines Rechtecks ist \\(x \\cdot y\\) – ohne Faktor 2.'],
+        ],
+        ansatz: `A(x) = x \\cdot (${L} - 2x)`,
       };
     }
     const c = zufall(3, 9), m = wahl([1, 2, 3]);
@@ -26,6 +41,17 @@ function vorlage(stufe) {
       neben: { frage: 'Die Ecke auf der Geraden hat die x-Koordinate \\(x\\). Wie hoch ist das Rechteck?', label: 'h =', term: `${c}-${m}x`, tipp: 'Die Höhe ist \\(g(x)\\).' },
       ziel: new Polynom([0, c, -m]), name: 'A', einheit: 'FE', xEinheit: 'LE', zielText: 'Fläche \\(A = x \\cdot h\\)',
       grenzen: [0, c / m], gerade: (x) => c - m * x,
+      nebenFalsch: [[
+        [`${c}-x`, 'Die Höhe ist \\(g(x)\\): Der Faktor vor \\(x\\) in \\(g\\) gehört dazu.'],
+        [`${c}+${m}x`, 'Vorzeichen: \\(g\\) fällt, die Höhe nimmt mit wachsendem \\(x\\) ab.'],
+        [`${m}x-${c}`, `Vorzeichen: Die Höhe ist \\(g(x) = -${m === 1 ? '' : m}x + ${c}\\).`],
+      ]],
+      zielFalsch: [
+        [`${c}-${m}x`, 'Das ist nur die Höhe \\(h\\). Die Fläche ist Breite mal Höhe: \\(x \\cdot h\\).'],
+        [`x*(${c}-x)`, 'Die Höhe ist \\(g(x)\\) – der Faktor vor \\(x\\) in \\(g\\) gehört dazu.'],
+        [`x*(${c}+${m}x)`, `Vorzeichen: \\(g\\) fällt, die Höhe ist \\(${c} - ${m === 1 ? '' : m}x\\).`],
+      ],
+      ansatz: `A(x) = x \\cdot (${c} - ${m === 1 ? '' : m}x)`,
     };
   }
   if (stufe === 'mittel') {
@@ -35,6 +61,18 @@ function vorlage(stufe) {
       neben: { frage: 'Die rechte obere Ecke liegt bei \\(x\\). Wie hoch ist das Rechteck?', label: 'h =', term: `${k}-x^2`, tipp: 'Die Höhe ist \\(f(x)\\).' },
       ziel: new Polynom([0, 2 * k, 0, -2]), name: 'A', einheit: 'FE', xEinheit: 'LE', zielText: 'Breite \\(2x\\), Fläche \\(A = 2x \\cdot h\\)',
       grenzen: [0, Math.sqrt(k)], parabel: k,
+      nebenFalsch: [[
+        [`${k}-x`, `In \\(f(x) = -x^2 + ${k}\\) wird \\(x\\) quadriert.`],
+        [`x^2-${k}`, `Vorzeichen: Die Höhe ist \\(f(x) = -x^2 + ${k}\\), nicht \\(x^2 - ${k}\\).`],
+        [`${k}+x^2`, 'Vorzeichen: Vor \\(x^2\\) in \\(f\\) steht ein Minus.'],
+      ]],
+      zielFalsch: [
+        [`x*(${k}-x^2)`, 'Das Rechteck ist symmetrisch zur \\(y\\)-Achse: Die Breite ist \\(2x\\), nicht \\(x\\).'],
+        [`2*(${k}-x^2)`, 'Die Breite ist \\(2x\\) und nicht die Zahl 2: Fläche \\(= 2x \\cdot h\\).'],
+        [`2*x*(${k}-x)`, `Die Höhe ist \\(f(x) = ${k} - x^2\\) – \\(x\\) wird quadriert.`],
+        [`${k}-x^2`, 'Das ist nur die Höhe. Fläche \\(= 2x \\cdot h\\).'],
+      ],
+      ansatz: `A(x) = 2x \\cdot (${k} - x^2)`,
     };
   }
   const [a, b] = wahl([[16, 10], [8, 5], [24, 15], [12, 12], [18, 18], [32, 20], [20, 14], [30, 20], [21, 16], [40, 25], [10, 10], [15, 8]]);
@@ -43,6 +81,17 @@ function vorlage(stufe) {
     neben: { frage: 'Wie lang und breit ist der Boden der Schachtel?', felder: [['l =', `${a}-2x`], ['b =', `${b}-2x`]], tipp: 'Von jeder Seite gehen zwei Quadrate ab.' },
     ziel: new Polynom([0, a * b, -2 * (a + b), 4]), name: 'V', einheit: 'cm³', xEinheit: 'cm', zielText: 'Volumen \\(V = l \\cdot b \\cdot x\\)',
     grenzen: [0, Math.min(a, b) / 2],
+    nebenFalsch: [a, b].map((A) => [
+      [`${A}-x`, 'Von jeder Seite gehen zwei Quadrate ab: Es sind \\(2x\\), nicht nur \\(x\\).'],
+      [`${A}+2x`, 'Vorzeichen: Die Quadrate werden herausgeschnitten, der Boden wird kürzer.'],
+      [`${A}-4x`, 'Jede Kantenlänge verliert nur zwei Quadrate (an beiden Enden): \\(2x\\), nicht \\(4x\\).'],
+    ]),
+    zielFalsch: [
+      [`(${a}-2x)*(${b}-2x)`, 'Das ist nur die Grundfläche. Das Volumen ist Grundfläche mal Höhe, und die Höhe ist \\(x\\).'],
+      [`(${a}-x)*(${b}-x)*x`, `Von jeder Seite gehen zwei Quadrate ab: \\(l = ${a} - 2x\\) und \\(b = ${b} - 2x\\).`],
+      [`${a}*${b}*x`, 'Der Boden ist kleiner als der Karton – die Ecken fehlen.'],
+    ],
+    ansatz: `V(x) = (${a} - 2x)(${b} - 2x) \\cdot x`,
   };
 }
 
@@ -65,42 +114,68 @@ export function neueAufgabe(stufe) {
   const fertig = [];
 
   const S = {
-    neben: () => ({
+    neben: () => {
+      const NEBEN_REGEL = 'Die Nebenbedingung verbindet die Größen der Figur. Drücke die gesuchte Größe nur mit \\(x\\) aus.';
+      return {
       id: 'neben', titel: 'Nebenbedingung',
       frage: V.neben.frage,
       eingabe: { art: 'felder', felder: (V.neben.felder || [[V.neben.label, V.neben.term]]).map(([label], i) => ({ name: `n${i}`, label, breit: true })) },
       pruefe: (w) => {
         const soll = V.neben.felder || [[V.neben.label, V.neben.term]];
         const falsch = soll.filter(([, t], i) => !termGleich(w[`n${i}`] || '', t));
-        return falsch.length ? { ok: false, hinweis: 'Drücke die Größe mit \\(x\\) aus.' } : { ok: true };
+        if (!falsch.length) return { ok: true };
+        for (let i = 0; i < soll.length; i++) {
+          if (termGleich(w[`n${i}`] || '', soll[i][1])) continue;
+          const t = (V.nebenFalsch?.[i] || []).find(([f]) => gleichFn(w[`n${i}`] || '', f));
+          if (t) return { ok: false, hinweis: t[1] };
+        }
+        return { ok: false, hinweis: NEBEN_REGEL };
       },
-      tipps: [V.neben.tipp],
+      tipps: [NEBEN_REGEL, V.neben.tipp],
       loesung: `\\(${(V.neben.felder || [[V.neben.label, V.neben.term]]).map(([l, t]) => `${l.replace('=', '')} = ${t.replace(/(\d)x/g, '$1x')}`).join(',\\quad ')}\\)`,
       loesungWert: true,
       zusammenfassung: () => `\\(${(V.neben.felder || [[V.neben.label, V.neben.term]]).map(([l, t]) => `${l.replace('=', '')} = ${t}`).join(',\\quad ')}\\)`,
-    }),
-    ziel: () => ({
+      };
+    },
+    ziel: () => {
+      const ZIEL_REGEL = 'Setze die Nebenbedingung in die Formel für die Zielgröße ein, dann hängt alles nur noch von \\(x\\) ab. Danach ausmultiplizieren.';
+      return {
       id: 'ziel', titel: 'Zielfunktion',
       frage: `${V.zielText}. Stelle die Zielfunktion auf.`,
       eingabe: { art: 'felder', felder: [{ name: 'z', label: `${name}(x) =`, breit: true }] },
-      pruefe: (w) => (termGleich(w.z, ziel.toString()) ? { ok: true } : { ok: false, hinweis: 'Setze die Nebenbedingung in die Formel ein und multipliziere aus.' }),
-      tipps: ['Nebenbedingung einsetzen – dann hängt alles nur noch von \\(x\\) ab.'],
+      pruefe: (w) => {
+        if (termGleich(w.z, ziel.toString())) return { ok: true };
+        const t = (V.zielFalsch || []).find(([f]) => !termGleich(f, ziel.toString()) && gleichFn(w.z, f));
+        if (t) return { ok: false, hinweis: t[1] };
+        return { ok: false, hinweis: ZIEL_REGEL };
+      },
+      tipps: [ZIEL_REGEL, `Ansatz: \\(${V.ansatz}\\). Multipliziere aus und ordne nach Potenzen von \\(x\\).`],
       loesung: `\\(${name}(x) = ${ziel.tex()}\\)`, loesungWert: true, zusammenfassung: () => `\\(${name}(x) = ${ziel.tex()}\\)`,
-    }),
+      };
+    },
     abl: () => ({
       id: 'abl', titel: 'Ableitungen',
       frage: 'Bilde die erste und zweite Ableitung.',
       eingabe: { art: 'felder', felder: [{ name: 'a1', label: `${name}'(x) =`, breit: true }, { name: 'a2', label: `${name}''(x) =`, breit: true }] },
       pruefe: (w) => {
-        if (!termGleich(w.a1, abl.toString())) return { ok: false, hinweis: `\\(${name}'\\) stimmt noch nicht.` };
-        if (!termGleich(w.a2, abl2.toString())) return { ok: false, hinweis: `\\(${name}''\\) stimmt noch nicht.` };
+        if (!termGleich(w.a1, abl.toString())) {
+          if (termGleich(w.a1, ziel.toString())) return { ok: false, hinweis: `Das ist noch \\(${name}(x)\\) selbst. Leite jeden Summanden ab.` };
+          if (termGleich(w.a1, abl2.toString())) return { ok: false, hinweis: `Das ist schon \\(${name}''\\). Für \\(${name}'\\) wird nur einmal abgeleitet.` };
+          return { ok: false, hinweis: ABL_REGEL };
+        }
+        if (!termGleich(w.a2, abl2.toString())) {
+          if (termGleich(w.a2, abl.toString())) return { ok: false, hinweis: `Das ist noch \\(${name}'\\). \\(${name}''\\) ist die Ableitung von \\(${name}'\\).` };
+          return { ok: false, hinweis: ABL_REGEL };
+        }
         return { ok: true };
       },
-      tipps: ['Potenzregel für jeden Summanden.'],
+      tipps: [ABL_REGEL, `Zum Beispiel wird das höchste Glied \\(${glied(ziel.leit, ziel.grad)}\\) zu \\(${glied(abl.leit, abl.grad)}\\).`],
       loesung: `\\(${name}'(x) = ${abl.tex()},\\quad ${name}''(x) = ${abl2.tex()}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(${name}'(x) = ${abl.tex()},\\quad ${name}''(x) = ${abl2.tex()}\\)`,
     }),
-    x: () => ({
+    x: () => {
+      const X_REGEL = `Setze \\(${name}'(x) = 0\\) und löse nach \\(x\\) auf – ${abl.grad === 1 ? 'eine lineare Gleichung' : 'quadratische Gleichung: pq-Formel oder nach \\(x^2\\) auflösen'}.`;
+      return {
       id: 'x', titel: 'Extremstelle',
       frage: `Löse \\(${name}'(x) = 0\\). Welche Lösung ist sinnvoll?`,
       eingabe: { art: 'felder', felder: [{ name: 'x', label: 'x =' }] },
@@ -108,14 +183,20 @@ export function neueAufgabe(stufe) {
         const v = zahlWert(w.x);
         if (Math.abs(v - xE) <= 0.011) return { ok: true };
         if (kand.some((k) => Math.abs(v - k) <= 0.011)) return { ok: false, hinweis: `Dort ist \\(${name}''(x) > 0\\) – ein Minimum.` };
-        if (Math.abs(abl.wert(v)) < 1e-6 || Math.abs(abl.wert(-v)) < 1e-6) return { ok: false, hinweis: 'Diese Lösung liegt nicht im sinnvollen Bereich (Längen sind positiv, die Figur muss möglich sein).' };
-        return { ok: false, hinweis: `Setze \\(${abl.tex()} = 0\\).` };
+        if (Math.abs(abl.wert(v)) < 1e-6) return { ok: false, hinweis: `Diese Lösung liegt nicht im sinnvollen Bereich: Länge und Breite der Figur müssen positiv sein (\\(0 < x < ${zahl(o)}\\)).` };
+        if (Math.abs(abl.wert(-v)) < 1e-6) return { ok: false, hinweis: 'Das Vorzeichen stimmt nicht – und negative Längen gibt es nicht. Nur die positive Lösung ist sinnvoll.' };
+        if (Math.abs(v - wert) <= Math.max(0.011, wert * 1e-4)) return { ok: false, hinweis: `Das ist schon der größte Wert von \\(${name}\\). Hier suchst du die Stelle \\(x\\), an der er angenommen wird.` };
+        if (Math.abs(v - o) < 0.011) return { ok: false, hinweis: 'Das ist der Rand des Bereichs (dort ist die Fläche bzw. das Volumen 0), nicht das Maximum.' };
+        return { ok: false, hinweis: X_REGEL };
       },
-      tipps: [abl.grad === 1 ? 'Lineare Gleichung nach \\(x\\) auflösen.' : 'Quadratische Gleichung – pq-Formel oder nach \\(x^2\\) auflösen.', `Probe mit \\(${name}''\\): negativ heißt Maximum.`],
+      tipps: [X_REGEL, `\\(${name}'(x) = ${abl.tex()} = 0\\)`, `Probe mit \\(${name}''\\): negativ heißt Maximum. Außerdem muss \\(x\\) zwischen \\(0\\) und \\(${zahl(o)}\\) liegen.`],
       loesung: `\\(x ${Number.isInteger(+xE.toFixed(9)) ? '=' : '\\approx'} ${zahl(xE)}\\ \\text{${V.xEinheit}}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(x ${Number.isInteger(+xE.toFixed(9)) ? '=' : '\\approx'} ${zahl(xE)},\\ ${name}''(${zahl(xE)}) ${abl2.wert(xE) < 0 ? '<' : '>'} 0\\)`,
-    }),
-    wert: () => ({
+      };
+    },
+    wert: () => {
+      const WERT_REGEL = `Setze die Extremstelle in die Zielfunktion \\(${name}\\) ein (nicht in \\(${name}'\\) und nicht in die Nebenbedingung).`;
+      return {
       id: 'wert', titel: 'Antwort',
       frage: `Wie groß ist ${name === 'V' ? 'das Volumen' : 'die Fläche'} höchstens (in ${V.einheit})?`,
       eingabe: { art: 'felder', felder: [{ name: 'w', label: `${name}_{\\max} \\approx` }] },
@@ -123,12 +204,16 @@ export function neueAufgabe(stufe) {
         const v = zahlWert(w.w);
         if (Math.abs(v - wert) <= Math.max(0.011, wert * 1e-4)) return { ok: true };
         if (Math.abs(v - xE) < 0.02) return { ok: false, hinweis: `Das ist \\(x\\). Setze es in \\(${name}(x)\\) ein.` };
-        return { ok: false, hinweis: `Berechne \\(${name}(${zahl(xE)})\\).` };
+        const mini = kand.find((k) => Math.abs(abl2.wert(k)) > 0 && abl2.wert(k) > 0);
+        if (mini !== undefined && Math.abs(v - ziel.wert(mini)) <= Math.max(0.011, Math.abs(ziel.wert(mini)) * 1e-4)) return { ok: false, hinweis: 'Das ist der Wert beim Minimum. Gesucht ist der Wert an der Stelle mit \\(' + name + '\'\'(x) < 0\\).' };
+        if (Math.abs(v - abl.wert(xE)) < 0.011 && Math.abs(wert) > 0.011) return { ok: false, hinweis: `Das ist \\(${name}'(x) = 0\\) an der Extremstelle. Setze \\(x\\) in \\(${name}\\) ein, nicht in die Ableitung.` };
+        return { ok: false, hinweis: WERT_REGEL };
       },
-      tipps: [`\\(${name}(${zahl(xE)})\\) ausrechnen.`],
+      tipps: [WERT_REGEL, `\\(${name}(x) = ${ziel.tex()}\\): Setze \\(x \\approx ${zahl(xE)}\\) ein und rechne Potenzen vor Punkt vor Strich.`],
       loesung: `\\(${name}_{\\max} \\approx ${zahl(wert)}\\ \\text{${V.einheit}}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(${name}_{\\max} \\approx ${zahl(wert)}\\ \\text{${V.einheit}}\\)`,
-    }),
+      };
+    },
   };
 
   const reihe = ['neben', 'ziel', 'abl', 'x', 'wert'];
