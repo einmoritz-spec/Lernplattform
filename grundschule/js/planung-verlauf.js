@@ -70,9 +70,9 @@
   const METHODE = new Map(METHODEN.flatMap(([, l]) => l.map(m => [m[0], m])));
 
   /* Art einer Phase (für Farbe in der Zeitleiste und Methoden-Vorschläge) */
-  const ART = [["bewegung", /bewegung|pause/i], ["einstieg", /einstieg|hinführ|motivation|ankommen|einstimm|vorwissen|anknüpf|problemstellung|fragestellung|zielangabe|zielorientierung|transparenz/i],
-    ["reflexion", /reflexion|abschluss|feedback|rückblick|rückmeld/i], ["sicherung", /sicherung|präsent|auswert|ergebnis|behalten|vorstell/i],
-    ["uebung", /übung|üben|einüben|transfer|übertrag|anwend|vertief|bereitstell/i], ["erarbeitung", /erarbeit|schwierigkeit|lösung|informier|verarbeit|tun|ausführ|durchführ|untersuch|arbeitsphase|versuch/i]];
+  const ART = [["bewegung", /bewegung|pause/i], ["einstieg", /einstieg|hinführ|motivation|ankommen|einstimm|vorwissen|anknüpf|problemstellung|fragestellung|zielangabe|zielorientierung|transparenz|vorphase|aktivierung|problemsituation|problemformulierung|bewusstmachung|aufgabenstellung|lautgewinnung|benutzen/i],
+    ["reflexion", /reflexion|abschluss|feedback|rückblick|rückmeld|ausklang|ausblick/i], ["sicherung", /sicherung|präsent|auswert|ergebnis|behalten|vorstell|zusammenfass|generalisier|bezeichnen|nach dem hören|anschluss/i],
+    ["uebung", /übung|üben|einüben|transfer|übertrag|anwend|vertief|bereitstell/i], ["erarbeitung", /erarbeit|schwierigkeit|lösung|informier|verarbeit|tun|ausführ|durchführ|untersuch|arbeitsphase|versuch|auseinandersetz|aneignung|hörphase|verstehens|bearbeitung|probier|erforsch|betrachten|begründen|erzähl|schreib|formulier|planung|ideenfindung|einführung|leseübung/i]];
   const art = name => (ART.find(([, r]) => r.test(name || "")) || ["sonst"])[0];
   const VORSCHLAG = {
     einstieg: ["Stummer Impuls", "Erzählkreis", "Kreisgespräch", "Vorlesen"],
@@ -91,14 +91,51 @@
     { id: "seminar", name: "Studienseminar", quelle: "Studienseminar Erfurt: Phasen nach ihrer Funktion benennen, Reflexion ca. 8 Min.", ph: [["Einstieg", 5], ["Zielangabe", 3], ["Erarbeitung", 15], ["Übung", 8], ["Ergebnissicherung", 6], ["Reflexion", 8]] },
     { id: "bewegt", name: "Mit Bewegungspause", quelle: "Grundrhythmus, Erarbeitung geteilt", ph: [["Einstieg", 5], ["Erarbeitung", 12], ["Bewegungspause", 3], ["Erarbeitung", 10], ["Sicherung", 10], ["Reflexion", 5]] },
   ];
-  const PHASEN = [...new Set(["Einstieg", "Hinführung", "Erarbeitung", "Sicherung", "Übung", "Transfer", "Präsentation", "Reflexion", "Abschluss", "Bewegungspause", ...VORLAGEN.flatMap(v => v.ph.map(x => x[0]))])];
+  /* Artikulation nach den Fachseminaren (Studienseminar): Phasennamen wörtlich; Minuten nur Startwerte (belegt ist nur „Reflexion ca. 8 Min.“).
+     lb: Lernbereiche (Deutsch, LP 2010 und 2026), zu denen eine Stufenfolge gehört – nur zum Sortieren */
+  const DE_ST = "ref-de-startseminar", HSK_PH = { buch: "ref-hsk-planung-von-unterricht", seite: "33", name: "Planung Heimat- und Sachkunde",
+    gruppen: [["Einstieg", ["Einstieg", "Motivation / Motivationsrahmen", "Problemsituation schaffen", "Problemformulierung", "Zielangabe / Bewusstmachung"]],
+      ["Auseinandersetzung", ["Erarbeitung", "Problemlösung", "Aneignung"]],
+      ["Anwendung / Reflexion", ["Ergebnisformulierung", "Ergebnissicherung", "Präsentation", "Zusammenfassung", "Transfer", "Übung / Kontrolle", "Ausklang / Ausblick / Hausaufgabe"]]] };
+  const SEM_ALLG = { id: "sem-allg", name: "Studienseminar", quelle: "Hinweise zur Unterrichtsplanung", buch: "ref-ma-hinweise-unterrichtsplanung", seite: "6–8", ph: [["Einstieg", 5], ["Zielangabe", 3], ["Erarbeitung", 15], ["Übung", 8], ["Ergebnissicherung", 6], ["Reflexion", 8]] };
+  const HSK_VL = { id: "sem-hsk", name: "Einstieg – Auseinandersetzung – Anwendung/Reflexion", quelle: HSK_PH.name, buch: HSK_PH.buch, seite: HSK_PH.seite, ph: [["Einstieg", 10], ["Auseinandersetzung", 25], ["Anwendung / Reflexion", 10]] };
+  const FACH_VL = {
+    mathe: [{ ...SEM_ALLG, id: "sem-ma", quelle: "Fachseminar Mathematik", buch: "ref-ma-fachseminar-1", seite: "10" },
+      { id: "sem-rasch1", name: "Entdeckendes Lernen (Rasch) – herausfordernde Situation", quelle: "Modelle für „problemorientiertes“ und „aktiv-entdeckendes“ Lernen", buch: "ref-forschendes-lernen-modelle", seite: "1",
+        ph: [["Einstieg", 8], ["Bearbeitungsphase", 17], ["Präsentationsphase", 10], ["Ergebnissicherung", 10]],
+        tips: ["Angebot einer „herausfordernden Situation“", "Die Schüler eigenständig Lösungen finden lassen", "Vorstellen der Ergebnisse durch die Schüler", "Arbeitsergebnisse bündeln, ordnen"] },
+      { id: "sem-rasch2", name: "Entdeckendes Lernen (Rasch) – Aufgabenstellung", quelle: "Fachseminar Mathematik: mögliche Strukturphasen", buch: "ref-ma-fachseminar-1", seite: "64",
+        ph: [["Aufgabenstellung", 6], ["Probier- und Experimentierphase", 14], ["Systematisches Erforschen", 14], ["Generalisierung und Begründung", 11]] }],
+    deutsch: [
+      { id: "de-hoeren", name: "Hör-/Hör-Sehverstehen – Erschließung von Hörtexten", lb: ["Zuhören", "Hör-/Hör-Sehverstehen"], seite: "8", ph: [["Vorphase", 8], ["Hörphase", 22], ["Nach dem Hören", 15]],
+        tips: ["Pre-listening phase", "While-listening phase: erste Hörphase globales Erfassen, zweite Hörphase detailliertes Erfassen", "Post-listening phase"] },
+      { id: "de-lesen", name: "Leseverstehen – Drei-Phasen-Modell (Storch)", lb: ["Lesen", "Leseverstehen", "Sich mit Texten und anderen Medien auseinandersetzen"], seite: "11", ph: [["Aktivierungs- und Hinführungsphase", 10], ["Verstehensphase", 22], ["Anschlussphase", 13]] },
+      { id: "de-erzaehlen", name: "Sprechen – Erzählen", lb: ["Sprechen"], seite: "10", ph: [["Hinführung", 5], ["Erzählanlass", 8], ["Erzählvorbereitung", 12], ["Erzählen", 12], ["Reflexion", 8]] },
+      { id: "de-rs", name: "Richtig schreiben – induktive Wortschatzarbeit", lb: ["Schreiben"], seite: "9", ph: [["induktive Einführung", 15], ["Phase des Übens", 20], ["Integration", 10]] },
+      { id: "de-schreibprozess", name: "Texte schreiben – Der Schreibprozess", lb: ["Schreiben"], seite: "12", ph: [["Motivation", 5], ["Ideenfindung", 7], ["Bilden einer Zielvorstellung", 5], ["Umsetzung der Idee in Schriftsprache", 7], ["Aufschreiben", 10], ["Überarbeitende Tätigkeiten", 6], ["Präsentation", 5]] },
+      { id: "de-textproduktion", name: "Drei Schritte der Textproduktion", lb: ["Schreiben"], seite: "12", ph: [["Planung", 12], ["Formulierung", 18], ["Überarbeitung", 10], ["Präsentation", 5]], tips: ["", "", "", "auch: Präsentation"] },
+      { id: "de-grammatik", name: "Grammatik – die 4 „B“", lb: ["Sprache und Sprachgebrauch untersuchen", "Über Sprache, Sprachverwendung und Sprachenlernen reflektieren"], seite: "13", ph: [["Benutzen", 10], ["Betrachten", 12], ["Begründen", 12], ["Bezeichnen", 11]] },
+      { id: "de-buchstabe", name: "Anfangsunterricht – Buchstabenerarbeitung", lb: [], seite: "14–16", ph: [["Lautgewinnung", 15], ["Leseübungen mit dem neuen Buchstaben", 15], ["Schreiben des neuen Buchstabens", 15]] },
+    ].map(v => ({ ...v, quelle: "Startseminar Deutsch: didaktische Stufenfolgen", buch: DE_ST })).concat([SEM_ALLG]),
+    sachunterricht: [HSK_VL, SEM_ALLG], schulgarten: [HSK_VL, SEM_ALLG], werken: [SEM_ALLG],
+  };
+  const PHASEN = [...new Set(["Einstieg", "Hinführung", "Erarbeitung", "Sicherung", "Übung", "Transfer", "Präsentation", "Reflexion", "Abschluss", "Bewegungspause", ...VORLAGEN.flatMap(v => v.ph.map(x => x[0])), ...Object.values(FACH_VL).flat().flatMap(v => v.ph.map(x => x[0]))])];
+  /* Studienseminar-Modus und Fach der Stunde */
+  const sem = () => !!window.ZielWerkstatt?.sem?.();
+  const fachVon = p => L().fachVon?.(p) || "";
+  const AUFTRAG = ["Zeit?", "Wie?", "Mit wem?", "Welche Hilfe?", "Fertig, wenn…", "Ergebniskontrolle?", "Was?"]; // Fachseminar Mathematik, S. 15 (Reihenfolge wie dort)
 
   const BESCHRIFTUNG = { kurz: ["Lehrkraft", "Kinder"], taetig: ["Lehrertätigkeit", "Schülertätigkeit"], verhalten: ["Geplantes Lehrerverhalten", "Erwartetes Schülerverhalten"] };
   const LS_SP = "gsp.planung.spalten", LS_VL = "gsp.planung.vorlagen";
   const lesen = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
   const schreiben = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { } };
   const SP_STANDARD = { methode: true, medien: true, kommentar: false, kurz: false, beschriftung: "kurz" };
-  const spalten = p => ({ ...SP_STANDARD, ...lesen(LS_SP, {}), ...(p.spalten || {}) });
+  /* Studienseminar: fachdidaktischer Kommentar ist eine eigene Spalte; Deutsch zusätzlich allgemeinpädagogischer Kommentar (Startseminar S. 31) */
+  const spalten = p => { const s2 = { ...SP_STANDARD, ...(sem() ? { kommentar: true } : {}), ...lesen(LS_SP, {}), ...(p.spalten || {}) };
+    if (s2.kommentarAp == null) s2.kommentarAp = sem() && fachVon(p) === "deutsch"; if (fachVon(p) !== "deutsch") s2.kommentarAp = false;
+    /* Deutsch mit beiden Kommentaren: Methoden gehören laut Startseminar nicht in eine eigene Spalte – ausgeblendet, solange für die Stunde nichts anderes gewählt ist */
+    if (s2.kommentarAp && p.spalten?.methode == null) s2.methode = false; return s2; };
+  const koName = () => sem() ? "Fachdidaktischer Kommentar" : "Kommentar";
 
   /* ---------- Daten ---------- */
   const ALT = { Plenum: [["kl"]], Sitzkreis: [["kl"], "Sitzkreis"], Unterrichtsgespräch: [["kl"], "", "Unterrichtsgespräch"], Lehrervortrag: [["kl"], "", "Lehrervortrag"],
@@ -110,7 +147,7 @@
         if (a?.[2] && !x.methoden.includes(a[2])) x.methoden.push(a[2]);
         if (x.sozial && !a) x.methoden.push(x.sozial); // Unbekanntes geht nicht verloren
       }
-      x.methoden ||= []; x.ort ||= ""; x.kommentar ||= ""; x.medien ||= []; x.id ||= L().uid();
+      x.methoden ||= []; x.ort ||= ""; x.kommentar ||= ""; x.kommentarAp ||= ""; x.medien ||= []; x.id ||= L().uid();
       delete x.sozial;
     }
     return p;
@@ -119,18 +156,18 @@
     const s = (x.soz || []).map(k => (kurz ? SOZ_KURZ : SOZ_NAME)[k]).filter(Boolean).join(" → ");
     return s && x.ort ? `${s} (${x.ort})` : s || x.ort || "";
   };
-  const neuePhase = (phase = "", min = 5) => ({ id: L().uid(), phase, min, lehrer: "", kinder: "", soz: [], ort: "", methoden: [], medien: [], kommentar: "" });
+  const neuePhase = (phase = "", min = 5) => ({ id: L().uid(), phase, min, lehrer: "", kinder: "", soz: [], ort: "", methoden: [], medien: [], kommentar: "", kommentarAp: "" });
 
   /* Tabelle für die Exporte: gleiche Spalten wie im Editor */
   function artikulation(p) {
     const sp = spalten(p), [lk, ki] = BESCHRIFTUNG[sp.beschriftung] || BESCHRIFTUNG.kurz, { uhr, tzText } = L();
     const sps = [["zeit", "Zeit", 1], ["phase", "Phase", 1.45], ["lehrer", lk, 3], ["kinder", ki, 3], ["sozial", "Sozialform", 1.35],
-      sp.methode && ["methode", "Methode", 1.55], sp.medien && ["medien", "Medien / Material", 1.75], sp.kommentar && ["kommentar", "Kommentar", 2.4]].filter(Boolean);
+      sp.methode && ["methode", "Methode", 1.55], sp.medien && ["medien", "Medien / Material", 1.75], sp.kommentar && ["kommentar", koName(), 2.4], sp.kommentarAp && ["kommentarAp", "Allgemeinpädagogischer Kommentar", 2.4]].filter(Boolean);
     let z = 0;
     const zeilen = p.phasen.map(x => {
       const von = z; z += +x.min || 0;
       const w = { zeit: `${uhr(p.beginn, von)}\n${x.min} Min.`, phase: [x.phase, tzText(p, x)].filter(Boolean).join("\n"), lehrer: x.lehrer, kinder: x.kinder,
-        sozial: sozialText(x, sp.kurz), methode: x.methoden.join("\n"), medien: x.medien.map(m => m.name).join("\n"), kommentar: x.kommentar };
+        sozial: sozialText(x, sp.kurz), methode: x.methoden.join("\n"), medien: x.medien.map(m => m.name).join("\n"), kommentar: x.kommentar, kommentarAp: x.kommentarAp || "" };
       return sps.map(([k]) => w[k] || "");
     });
     const genutzt = [...new Set(p.phasen.flatMap(x => x.soz || []))].filter(k => k !== "kl");
@@ -144,7 +181,8 @@
   const fmt = n => n + " Min.";
   function html(p, meta) {
     const { esc, IC, uhr } = L(), sp = spalten(p), [lk, ki] = BESCHRIFTUNG[sp.beschriftung] || BESCHRIFTUNG.kurz;
-    const summe = p.phasen.reduce((a, x) => a + (+x.min || 0), 0), spaltenZahl = 7 + !!sp.methode + !!sp.medien + !!sp.kommentar;
+    const summe = p.phasen.reduce((a, x) => a + (+x.min || 0), 0), spaltenZahl = 7 + !!sp.methode + !!sp.medien + !!sp.kommentar + !!sp.kommentarAp, S2 = sem();
+    const koLeer = fachVon(p) === "deutsch" && S2 ? "z. B. Textbegegnung, stilles Erlesen …" : S2 ? "Fachliche Schwerpunktsetzung …" : "Begründung …";
     let zeit = 0;
     const zeile = (x, i) => {
       const von = zeit; zeit += +x.min || 0;
@@ -157,26 +195,45 @@
           <span class="sv-k-pfeil">${IC.zu}</span></button></td>
         <td class="sv-g"><button class="sv-zieh" data-tip="Ziehen zum Verschieben" aria-label="Verschieben">${IC.griff}</button></td>
         <td class="sv-z"><div class="sv-min"><button class="sv-step" data-step="-1" aria-label="Eine Minute weniger">−</button><input type="number" inputmode="numeric" min="1" max="240" value="${x.min}" data-f="min" aria-label="Minuten"><span>Min.</span><button class="sv-step" data-step="1" aria-label="Eine Minute mehr">+</button></div><small>${uhr(p.beginn, von)}–${uhr(p.beginn, von + (+x.min || 0))}</small></td>
-        <td class="sv-ph"><input list="svPhasen" value="${esc(x.phase)}" data-f="phase" placeholder="Phase" aria-label="Phase">${tz}</td>
-        <td class="sv-lk" data-l="${esc(lk)}"><div contenteditable="plaintext-only" data-f="lehrer" data-leer="${esc(lk)} …">${esc(x.lehrer)}</div></td>
+        <td class="sv-ph"><div contenteditable="plaintext-only" class="sv-ph-n" data-f="phase" data-leer="Phase" role="textbox" aria-label="Phase">${esc(x.phase)}</div>${tz}</td>
+        <td class="sv-lk" data-l="${esc(lk)}"><div contenteditable="plaintext-only" data-f="lehrer" data-leer="${esc(lk)} …">${esc(x.lehrer)}</div>${S2 ? auftragKnopf(x) : ""}</td>
         <td class="sv-ki" data-l="${esc(ki)}"><div contenteditable="plaintext-only" data-f="kinder" data-leer="${esc(ki)} …">${esc(x.kinder)}</div></td>
         <td class="sv-so" data-l="Sozialform"><button class="sv-soz-k ${x.soz.length || x.ort ? "da" : ""}" data-sozwahl>${x.soz.length || x.ort ? esc(sozialText(x, true)) : `${IC.plus}<span>Sozialform</span>`}</button><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button></td>
         ${sp.methode ? `<td class="sv-mt" data-l="Methode"><div class="sv-chips">${x.methoden.map((m, mi) => `<span class="sv-m" data-mi="${mi}"><span>${esc(m)}</span><button class="sv-m-weg" aria-label="Entfernen">${IC.weg}</button></span>`).join("")}<button class="pl-plus" data-methode data-tip="Methode wählen">${IC.plus}</button></div></td>` : ""}
         ${sp.medien ? `<td class="sv-me" data-l="Material"><div class="pl-chips">${x.medien.map((m, mi) => L().chip(m, mi)).join("")}<button class="pl-plus" data-medium data-tip="Material hinzufügen">${IC.plus}</button></div></td>` : ""}
-        ${sp.kommentar ? `<td class="sv-ko" data-l="Kommentar"><div contenteditable="plaintext-only" data-f="kommentar" data-leer="Begründung …">${esc(x.kommentar)}</div></td>` : ""}
+        ${sp.kommentar ? `<td class="sv-ko" data-l="${koName()}"><div contenteditable="plaintext-only" data-f="kommentar" data-leer="${koLeer}">${esc(x.kommentar)}</div></td>` : ""}
+        ${sp.kommentarAp ? `<td class="sv-ko" data-l="Allgemeinpädagogischer Kommentar"><div contenteditable="plaintext-only" data-f="kommentarAp" data-leer="z. B. Motivation aufbauen …">${esc(x.kommentarAp || "")}</div></td>` : ""}
         <td class="sv-ak"><button class="sv-m-nur" data-schieb="-1" aria-label="Nach oben">${IC.hoch}</button><button class="sv-m-nur" data-schieb="1" aria-label="Nach unten">${IC.runter}</button><button data-kopie data-tip="Duplizieren" aria-label="Duplizieren">${IC.kopie}</button><button data-weg data-tip="Entfernen" aria-label="Entfernen">${IC.muell}</button><button class="sv-m-nur sv-fertig" data-auf>Fertig</button></td></tr>
         <tr class="sv-zw" data-nach="${i}"><td colspan="${spaltenZahl}"><button data-einfuegen="${i}" aria-label="Phase einfügen">${IC.plus}</button></td></tr>`;
     };
     const kopf = [["sv-g", ""], ["sv-z", "Zeit"], ["sv-ph", "Phase"], ["", lk], ["", ki], ["sv-so", "Sozialform", "Plenum, Einzel-, Partner- oder Gruppenarbeit"],
-      sp.methode && ["sv-mt", "Methode", "Handlungsmuster, z. B. Unterrichtsgespräch, Versuch"], sp.medien && ["sv-me", "Medien / Material"], sp.kommentar && ["sv-ko", "Kommentar", "Didaktisch-methodische Begründung"], ["sv-ak", ""]].filter(Boolean);
+      sp.methode && ["sv-mt", "Methode", "Handlungsmuster, z. B. Unterrichtsgespräch, Versuch"], sp.medien && ["sv-me", "Medien / Material"], sp.kommentar && ["sv-ko", koName(), S2 ? "Schwerpunktsetzung der Fachlichkeit" : "Didaktisch-methodische Begründung"], sp.kommentarAp && ["sv-ko", "Allgemeinpädagogischer Kommentar", "Allgemeinpädagogische Bezüge"], ["sv-ak", ""]].filter(Boolean);
     return `<div class="sv-kopf"><h3>Verlauf</h3><span class="pl-summe ${summe === p.dauer ? "ok" : "ab"}" data-tip="${summe < p.dauer ? `Noch ${p.dauer - summe} Min. frei` : summe > p.dauer ? `${summe - p.dauer} Min. zu viel` : "Passt genau"}">${summe} / ${p.dauer} Min.</span>
         <span class="sv-knoepfe"><button class="sv-k" id="svVorlage" data-tip="Artikulation aus Vorlage">${IC.vorlage}<span>Vorlage</span></button><button class="sv-k" id="svSpalten" data-tip="Spalten und Beschriftung">${IC.spalten}<span>Spalten</span></button></span></div>
       ${leiste(p, summe)}
-      <div class="sv-tab"><table class="sv-t"><thead><tr>${kopf.map(([c, n, t]) => `<th class="${c}">${t ? `<span data-tip="${t}">${n}</span>` : n}</th>`).join("")}</tr></thead>
+      <div class="sv-tab"><table class="sv-t ${spaltenZahl >= 9 ? "eng" : ""}"><thead><tr>${kopf.map(([c, n, t]) => `<th class="${c}">${t ? `<span data-tip="${t}">${n}</span>` : n}</th>`).join("")}</tr></thead>
       <tbody>${p.phasen.map(zeile).join("")}</tbody></table></div>
-      <datalist id="svPhasen">${PHASEN.map(x => `<option value="${x}">`).join("")}</datalist>
-      <button class="pl-klein" id="svNeu">${IC.plus}Phase</button>`;
+      <div class="sv-fuss"><button class="pl-klein" id="svNeu">${IC.plus}Phase</button>${S2 ? pruefpunkte(p, meta) : ""}</div>`;
   }
+  /* Vollständiger Arbeitsauftrag: 7 Aspekte zum Abhaken (Fachseminar Mathematik, S. 15) */
+  const auftragKnopf = x => { const n = (x.auftrag || []).length; return `<button class="sv-7 ${n && n < 7 ? "teil" : n === 7 ? "voll" : ""}" data-auftrag data-tip="Vollständiger Arbeitsauftrag (7 Aspekte)">${n ? n + "/7" : "7"}</button>`; };
+  /* Prüfpunkte nach den Hinweisen des Studienseminars */
+  function pruefpunkte(p, meta) {
+    const { esc, sLink } = L(), f = fachVon(p), ph = p.phasen.filter(x => norm(x.phase) || +x.min), aus = [];
+    const pk = (ok, opt, name, tip) => `<span class="zw-p ${ok ? "ok" : ""} ${opt ? "opt" : ""}" data-tip="${esc(tip)}">${ok ? "✓" : opt ? "○" : "!"} ${esc(name)}</span>`;
+    const tzIds = p.ziele.map((z, i) => z && norm(z) ? meta[i]?.id : null).filter(Boolean);
+    if (tzIds.length) aus.push(pk(tzIds.every(id => ph.some(x => (x.tz || []).includes(id))), false, "Teilziele zugeordnet", "Teilziele in der Planungstabelle der Phase der Stunde zuordnen"));
+    if (ph.length) aus.push(pk(["reflexion", "sicherung"].includes(art(ph[ph.length - 1].phase)) && !/^(nach dem hören|anschlussphase|bezeichnen|generalisierung)/i.test(ph[ph.length - 1].phase), false, "Abschluss", "Jede Stunde muss zwingend mit einem Abschluss/Feedback enden: Ergebnissicherung, abschließende Würdigung/Rückmeldung durch den Lehrenden an die SuS sowie ein Ausblick auf den folgenden Unterricht"));
+    const refl = ph.find(x => /reflexion/i.test(x.phase));
+    if (ph.length) aus.push(pk(!!refl && +refl.min >= 6 && +refl.min <= 10, true, "Reflexion ca. 8 Min.", "Zeit einplanen: ca. 8 Minuten – nicht jede Stunde beinhaltet eine ausführliche Reflexion"));
+    if (f === "deutsch") {
+      const lb = [p.grobMeta?.kb, p.grobMeta2?.kb].filter(Boolean);
+      if (lb.length === 2 && tzIds.length) { const imVerlauf = new Set(ph.flatMap(x => (x.tz || []).map(id => meta.find(m => m.id === id)?.kb)).filter(Boolean)); aus.push(pk(lb.every(b => imVerlauf.has(b)), false, "beide Lernbereiche im Verlauf", "Beide Lernbereiche müssen ersichtlich sein (über die zugeordneten Teilziele)")); }
+    }
+    return aus.length ? `<span class="sv-pr">${aus.join("")}${sLink("ref-ma-hinweise-unterrichtsplanung", "6–8", "Hinweise zur Unterrichtsplanung: Verlaufsplanung, Einstieg, Reflexion und Abschluss")}</span>` : "";
+  }
+  const norm = t => String(t || "").replace(/\s+/g, " ").trim();
+
   /* Zeitleiste: Phasen als Abschnitte in Zeitlänge; Grenzen ziehen ändert die Minuten */
   function leiste(p, summe) {
     const { esc, uhr } = L(), gesamt = Math.max(summe, p.dauer) || 1;
@@ -225,6 +282,7 @@
       else if (nimm("methode")) methodeWaehlen(nimm("methode"), x);
       else if (e.target.closest(".sv-m-weg")) { x.methoden.splice(+e.target.closest(".sv-m").dataset.mi, 1); geaendert(true); }
       else if ((b = nimm("tz"))) { const id = b.dataset.tz; x.tz = (x.tz || []).includes(id) ? x.tz.filter(y => y !== id) : [...(x.tz || []), id]; S.aendern(); S.voll(); }
+      else if ((b = nimm("auftrag"))) auftragWaehlen(b, x);
       else if (nimm("medium")) L().mediumWaehlen(nimm("medium"), p, x, () => { S.aendern(); S.voll(); });
       else if (e.target.closest(".pl-chip-weg")) { e.preventDefault(); x.medien.splice(+e.target.closest(".pl-chip").dataset.mi, 1); S.aendern(); S.voll(); }
       else if (nimm("kopie")) { const k = structuredClone(x); k.id = L().uid(); p.phasen.splice(i + 1, 0, k); geaendert(true); }
@@ -239,6 +297,8 @@
       else if (e.key === "Enter" && f === "phase") { e.preventDefault(); fokus(i, "lehrer"); }
     };
     tb.addEventListener("pointerdown", ziehenStart);
+    tb.addEventListener("focusin", e => { const n = e.target.closest(".sv-ph-n"); if (n && !window.Mobil?.handy?.()) phaseVorschlag(n, false); });
+    tb.addEventListener("input", e => { const n = e.target.closest(".sv-ph-n"); if (n && document.querySelector(".pl-pop.sv-pop-ph")) phaseVorschlag(n, true); });
     $("#svNeu", sec).onclick = () => { const r = Math.max(5, p.dauer - p.phasen.reduce((a, x) => a + (+x.min || 0), 0)), np = neuePhase("", Math.min(r, 20)); p.phasen.push(np); offen = np.id; geaendert(true); fokus(p.phasen.length - 1, "phase"); };
     $("#svVorlage", sec).onclick = e => vorlageWaehlen(e.currentTarget);
     $("#svSpalten", sec).onclick = e => spaltenWaehlen(e.currentTarget);
@@ -349,16 +409,55 @@
       pp.onclick = e => { const b = e.target.closest("[data-m]"); if (b) nimm(b.dataset.m); if (e.target.closest("#svMFrei")) nimm(inp.value.trim()); };
     });
   }
+  function auftragWaehlen(knopf, x) {
+    const { pop, esc } = L();
+    pop(knopf, `<div class="pl-pop-titel sv-pop-k">Arbeitsauftrag${L().sLink("ref-ma-fachseminar-1", "15", "Fachseminar Mathematik: vollständige Arbeitsaufträge/Instruktionen beinhalten folgende 7 Aspekte")}</div>
+      ${AUFTRAG.map((a, i) => `<label class="sv-sch sv-7z"><input type="checkbox" data-a="${i}" ${(x.auftrag || []).includes(i) ? "checked" : ""}><span></span>${i + 1}. ${esc(a)}</label>`).join("")}`, pp => {
+      pp.classList.add("sv-pop-7");
+      pp.onchange = e => { const i = +e.target.dataset.a; const l = new Set(x.auftrag || []); e.target.checked ? l.add(i) : l.delete(i); x.auftrag = [...l].sort(); S.aendern();
+        const b = knopf, n = x.auftrag.length; b.textContent = n ? n + "/7" : "7"; b.className = `sv-7 ${n && n < 7 ? "teil" : n === 7 ? "voll" : ""}`; };
+    });
+  }
+  /* Phasennamen: HSK-Begriffe (Sachunterricht/Schulgarten) gruppiert, sonst die Phasen der Fach-Vorlagen und die allgemeinen */
+  function phaseVorschlag(feld, filtern) {
+    const { pop, esc } = L(), p = S.p, f = fachVon(p), q = filtern ? norm(feld.innerText).toLowerCase() : "";
+    const passt = n => !q || n.toLowerCase().includes(q) && n.toLowerCase() !== q;
+    const hsk = sem() && ["sachunterricht", "schulgarten"].includes(f);
+    const gruppen = hsk ? HSK_PH.gruppen.map(([g, l]) => [g, l.filter(passt)])
+      : [[sem() ? "Studienseminar" : "Phasen", [...new Set((sem() ? (FACH_VL[f] || [SEM_ALLG]) : VORLAGEN).flatMap(v => v.ph.map(x => x[0])))].filter(passt)], ["Weitere", PHASEN.filter(passt)]];
+    const schon = new Set(); gruppen.forEach(g => { g[1] = g[1].filter(n => !schon.has(n) && schon.add(n)); });
+    if (!gruppen.some(g => g[1].length)) { document.querySelector(".pl-pop.sv-pop-ph")?.remove(); return; }
+    const html = `<div class="pl-pop-titel sv-pop-k">Phase${hsk ? `<i>${f === "schulgarten" ? "Schulgarten" : "Sachunterricht"}</i>${L().sLink(HSK_PH.buch, HSK_PH.seite, HSK_PH.name)}` : ""}</div>
+      <div class="sv-ph-g ${hsk ? "drei" : ""}">${gruppen.filter(g => g[1].length).map(([g, l]) => `<div><h6>${esc(g)}</h6>${l.map(n => `<button data-phn="${esc(n)}">${esc(n)}</button>`).join("")}</div>`).join("")}</div>`;
+    const offenPop = document.querySelector(".pl-pop.sv-pop-ph");
+    if (offenPop && offenPop.dataset.feld === feld.closest("tr").dataset.i) { offenPop.innerHTML = html; return; }
+    pop(feld, html, pp => {
+      pp.classList.add("sv-pop-ph"); pp.dataset.feld = feld.closest("tr").dataset.i;
+      pp.addEventListener("pointerdown", e => { if (e.target.closest("[data-phn]")) e.preventDefault(); });
+      pp.onclick = e => { const b = e.target.closest("[data-phn]"); if (!b) return; feld.innerText = b.dataset.phn; feld.dispatchEvent(new Event("input", { bubbles: true })); pp.remove(); fokus(+feld.closest("tr").dataset.i, "lehrer"); };
+    });
+  }
   function vorlageWaehlen(knopf) {
     const { pop, esc, IC, $ } = L(), p = S.p, eigene = lesen(LS_VL, []);
     const inhalt = p.phasen.some(x => x.lehrer || x.kinder || x.medien.length || x.methoden.length || x.kommentar);
     const balken = ph => { const s = ph.reduce((a, x) => a + x[1], 0); return `<span class="sv-vl-b">${ph.map(([n, m]) => `<i data-art="${art(n)}" style="flex:${m}"></i>`).join("")}</span>`; };
-    const karte = (v, eigen) => `<button class="sv-vl" data-v="${esc(v.id)}"><b>${esc(v.name)}</b>${balken(v.ph)}<small>${esc(v.ph.map(x => x[0]).join(" · "))}</small>${v.quelle ? `<small class="q">${esc(v.quelle)}</small>` : ""}${eigen ? `<span class="sv-vl-weg" data-vweg="${esc(v.id)}" data-tip="Vorlage löschen">${IC.muell}</span>` : ""}</button>`;
-    pop(knopf, `<div class="pl-pop-titel">Artikulation</div>${VORLAGEN.map(v => karte(v)).join("")}
+    const karte = (v, eigen) => `<div class="sv-vl" role="button" tabindex="0" data-v="${esc(v.id)}"><b>${esc(v.name)}</b>${balken(v.ph)}<small>${esc(v.ph.map(x => x[0]).join(" · "))}</small>${v.quelle ? `<small class="q">${esc(v.quelle)}${v.buch ? L().sLink(v.buch, v.seite, v.quelle) : ""}</small>` : ""}${eigen ? `<span class="sv-vl-weg" data-vweg="${esc(v.id)}" data-tip="Vorlage löschen">${IC.muell}</span>` : ""}</div>`;
+    /* Studienseminar: Vorlagen des Fachs zuerst (Deutsch: Lernbereiche dieser Stunde vorn), die allgemeinen darunter */
+    const f = fachVon(p), FN = { mathe: "Mathematik", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
+    let fachHtml = "";
+    if (sem() && FACH_VL[f]) {
+      const lbS = [p.grobMeta?.kb, p.grobMeta2?.kb].filter(Boolean), l = FACH_VL[f];
+      const vorn = f === "deutsch" && lbS.length ? l.filter(v => (v.lb || []).some(b => lbS.includes(b))) : [];
+      fachHtml = vorn.length ? `<div class="sv-vor-t">${FN[f]} · Lernbereiche dieser Stunde</div>${vorn.map(v => karte(v)).join("")}<div class="sv-vor-t">${FN[f]} · weitere</div>${l.filter(v => !vorn.includes(v)).map(v => karte(v)).join("")}`
+        : `<div class="sv-vor-t">${FN[f] || "Studienseminar"}</div>${l.map(v => karte(v)).join("")}`;
+    }
+    pop(knopf, `<div class="pl-pop-titel">Artikulation</div>${fachHtml}${fachHtml ? `<div class="sv-vor-t">Allgemein</div>` : ""}${VORLAGEN.filter(v => !fachHtml || v.id !== "seminar").map(v => karte(v)).join("")}
       ${eigene.length ? `<div class="sv-vor-t">Eigene Vorlagen</div>${eigene.map(v => karte(v, true)).join("")}` : ""}
       <button class="pl-pop-eintrag leise" id="svVlSpeichern">${IC.plus}Diesen Verlauf als Vorlage speichern</button>`, pp => {
       pp.classList.add("sv-pop-vl");
+      pp.onkeydown = e => { if (e.key === "Enter" && e.target.matches(".sv-vl")) { e.preventDefault(); e.target.click(); } };
       pp.onclick = e => {
+        if (e.target.closest(".pl-s")) return;
         const w = e.target.closest("[data-vweg]");
         if (w) { e.stopPropagation(); schreiben(LS_VL, lesen(LS_VL, []).filter(v => v.id !== w.dataset.vweg)); w.closest(".sv-vl").remove(); return; }
         if (e.target.closest("#svVlSpeichern")) {
@@ -369,7 +468,7 @@
           return;
         }
         const k = e.target.closest("[data-v]"); if (!k) return;
-        const v = [...VORLAGEN, ...eigene].find(y => y.id === k.dataset.v);
+        const v = [...VORLAGEN, ...Object.values(FACH_VL).flat(), ...eigene].find(y => y.id === k.dataset.v);
         if (inhalt && !k.classList.contains("frage")) { k.classList.add("frage"); k.dataset.frage = `Ersetzt ${p.phasen.length} Phasen samt Einträgen – nochmal klicken`; return; }
         const alt = structuredClone(p.phasen);
         p.phasen = anwenden(v, p.dauer); pp.remove(); geaendert(true);
@@ -389,13 +488,13 @@
   function spaltenWaehlen(knopf) {
     const { pop, esc } = L(), p = S.p, sp = spalten(p);
     const schalter = (k, n) => `<label class="sv-sch"><input type="checkbox" data-sp="${k}" ${sp[k] ? "checked" : ""}><span></span>${n}</label>`;
-    pop(knopf, `<div class="pl-pop-titel">Spalten</div>${schalter("methode", "Methode")}${schalter("medien", "Medien / Material")}${schalter("kommentar", "Kommentar")}
+    pop(knopf, `<div class="pl-pop-titel">Spalten</div>${schalter("methode", "Methode")}${schalter("medien", "Medien / Material")}${schalter("kommentar", koName())}${fachVon(p) === "deutsch" ? schalter("kommentarAp", "Allgemeinpädagogischer Kommentar") : ""}
       <div class="pl-pop-titel">Beschriftung</div>${Object.entries(BESCHRIFTUNG).map(([k, [a, b]]) => `<label class="sv-rad"><input type="radio" name="svBes" value="${k}" ${sp.beschriftung === k ? "checked" : ""}><span></span>${esc(a)} · ${esc(b)}</label>`).join("")}
       <div class="pl-pop-titel">Export</div>${schalter("kurz", "Sozialformen abkürzen (EA, PA, GA)")}`, pp => {
       pp.classList.add("sv-pop-sp");
       pp.onchange = e => {
         const t = e.target; p.spalten = { ...spalten(p), ...(t.dataset.sp ? { [t.dataset.sp]: t.checked } : { beschriftung: t.value }) };
-        const { methode, medien, kommentar, kurz, beschriftung } = p.spalten; schreiben(LS_SP, { methode, medien, kommentar, kurz, beschriftung }); // gilt auch für neue Stunden
+        const { methode, medien, kommentar, kurz, beschriftung } = p.spalten; schreiben(LS_SP, { methode, medien, kommentar, kurz, beschriftung }); // kommentarAp gilt je Stunde (nur Deutsch) // gilt auch für neue Stunden
         geaendert(true); L().$("#svSpalten", S.sec)?.click();
       };
     });

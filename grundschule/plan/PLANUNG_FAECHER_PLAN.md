@@ -84,7 +84,8 @@ Für alle Fächer gleich (Studienseminar): Einstieg ≠ Begrüßungsritual/Stund
 - Mathe: allg. math. Kompetenzen als eigenes Feld der Stunde (Hinweis „i. d. R. 2“), nicht nur als Etikett am Ziel.
 - Deutsch: **zwei Hauptziele**, je mit Lernbereich; Hauptziel aus dem Lehrplan übernehmen (Lehrplan-Picker gibt es schon: `d.lp`), Kennzeichnung „Zitat“; Prüfung „beide Lernbereiche auf TZ-Ebene“.
 
-### Etappe 3 – Verlauf je Fach
+### Etappe 3 – Verlauf je Fach – erledigt 18. Dez. 2026
+- Umgesetzt (nur im Studienseminar-Modus): Fach-Vorlagen in `js/planung-verlauf.js` (FACH_VL) mit wörtlichen Phasennamen und S.-Links (Ma: Fachseminar S. 10, Rasch S. 1/S. 64; De: Startseminar S. 8–16, Lernbereiche der Stunde zuerst; SU und – auf seinen Wunsch – Schulgarten: HSK S. 33, beschriftet mit dem eigenen Fach; Werken: Studienseminar allgemein). Minuten nur Startwerte. Phasenfeld bricht um, Klick zeigt Vorschläge (HSK-Begriffe gruppiert). Spalte „Fachdidaktischer Kommentar“ (alle Fächer, seine Entscheidung), Deutsch zusätzlich `kommentarAp`; Methode-Spalte in Deutsch dann standardmäßig aus. Arbeitsauftrag 7 Aspekte (`x.auftrag`, Fachseminar S. 15). Prüfpunkte: Teilziele zugeordnet, Abschluss, Reflexion ca. 8 Min. (opt.), Deutsch beide Lernbereiche (über zugeordnete Teilziele). Entwurf: Bemerkungen mit beiden Kommentaren. Korrektur: Schreibprozess ist im Startseminar nicht Böttcher zugeordnet (nur kreatives Schreiben).
 - Vorlagen-Liste nach Fach gefiltert, wörtliche Phasennamen mit S.-Link:
   - Mathe: Studienseminar + Rasch A (herausfordernde Situation … Arbeitsergebnisse ordnen) + Rasch B (Aufgabenstellung … Generalisierung und Begründung).
   - Deutsch: je Lernbereich die Stufenfolge aus de-startseminar S. 8–16; bei zwei LB beide wählbar.
