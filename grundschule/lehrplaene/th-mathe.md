@@ -12,7 +12,7 @@ apa_url: https://www.schulportal-thueringen.de/lehrplaene
 ## Grundlagen
 ### Kompetenzentwicklung im Fach
 #### th26-m-g1 | Lernkompetenzen | 6 | 7
-Alle Unterrichtsfächer der Grundschule fördern die Entwicklung von Lernkompetenzen, die zentrale Bedeutung für schulisches Lernen haben. Lernkompetenzen umfassen über die Sachkompetenz hinaus Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt sind. Sie werden, abgestimmt im Verbund mit anderen Unterrichtsfächern der Grundschule, langfristig entwickelt. In allen Leitideen (Sachkompetenzen) dieses Unterrichtsfachs sind die folgenden Lernkompetenzbereiche zu fördern:
+Alle Unterrichtsfächer der Grundschule⁴ fördern die Entwicklung von Lernkompetenzen, die zentrale Bedeutung für schulisches Lernen haben. Lernkompetenzen umfassen über die Sachkompetenz hinaus Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt sind. Sie werden, abgestimmt im Verbund mit anderen Unterrichtsfächern der Grundschule, langfristig entwickelt. In allen Leitideen (Sachkompetenzen) dieses Unterrichtsfachs sind die folgenden Lernkompetenzbereiche zu fördern:
 [Methodenkompetenz – effizient lernen]
 Die Schülerinnen und Schüler entwickeln Methodenkompetenz, indem sie
 - mathematische Aufgabenstellungen sachgerecht analysieren,
@@ -48,9 +48,9 @@ Aufbauend auf den Alltagserfahrungen und dem Vorwissen der Schülerinnen und Sch
 Schülerinnen und Schüler erhalten bei passenden mathematischen Inhalten Gelegenheit, selbst problemlösend tätig zu werden, über Vorgehensweisen, mathematische Beziehungen und Zusammenhänge zu kommunizieren, mathematische Inhalte verschieden darzustellen und zu begründen, mathematische Sachverhalte zu modellieren sowie mit mathematischen Objekten und Werkzeugen zu arbeiten.
 Durch die Erschließung mathematischer Inhalte im Verbund mit den prozessbezogenen mathematischen Kompetenzen gilt es, bei den Schülerinnen und Schüler eine positive Einstellung und Grundhaltung zum Fach aufzubauen und Interesse an mathematischen Zusammenhängen zu wecken.
 Im Unterricht werden sowohl die Lernprozesse als auch die Lernergebnisse in den Blick genommen. Mit Fehlern und Präkonzepten wird konstruktiv umgegangen. Individuelle Lernwege werden ermöglicht.
-Der Lehrplan weist in Abstimmung mit den Bildungsstandards die inhalts- und prozessbezogenen mathematischen Kompetenzen aus, die Schülerinnen und Schüler am Ende von Klassenstufe 4 erworben haben sollen. Diese Zielbeschreibungen stellen für eine Lehrkraft bei aller notwendigen Offenheit für individuelle, kindliche Lernprozesse einen klaren Perspektivrahmen dar. Bei Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf werden die Ziele des Lernprozesses sowie der zeitliche Rahmen entsprechend dem individuellen Lernstand angepasst.
+Der Lehrplan weist in Abstimmung mit den Bildungsstandards⁵ die inhalts- und prozessbezogenen mathematischen Kompetenzen aus, die Schülerinnen und Schüler am Ende von Klassenstufe 4 erworben haben sollen. Diese Zielbeschreibungen stellen für eine Lehrkraft bei aller notwendigen Offenheit für individuelle, kindliche Lernprozesse einen klaren Perspektivrahmen dar. Bei Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf werden die Ziele des Lernprozesses sowie der zeitliche Rahmen entsprechend dem individuellen Lernstand angepasst.
 [Prozessbezogene mathematische Kompetenzen]
-Die prozessbezogenen mathematischen Kompetenzen werden im Verbund mit der Erschließung mathematischer Inhalte in der aktiven Auseinandersetzung erworben. Sie lassen sich für Schülerinnen und Schüler am Ende von Klassenstufe 4 wie folgt konkretisieren (die Reihenfolge der Auflistung gibt keine Gewichtung vor) 6 :
+Die prozessbezogenen mathematischen Kompetenzen werden im Verbund mit der Erschließung mathematischer Inhalte in der aktiven Auseinandersetzung erworben. Sie lassen sich für Schülerinnen und Schüler am Ende von Klassenstufe 4 wie folgt konkretisieren (die Reihenfolge der Auflistung gibt keine Gewichtung vor)⁶:
 [Mathematisch argumentieren]
 Beim mathematischen Argumentieren entwickeln die Schülerinnen und Schüler ein Bewusstsein für strittige Fragen zu mathematischen Gegenständen und ein Bedürfnis, diese überzeugend aufzuklären. Hierzu hinterfragen und prüfen sie Aussagen ebenso wie sie Vermutungen und Begründungen zu mathematischen Zusammenhängen aufstellen. Das Spektrum reicht dabei vom beispielgebundenen Prüfen und Widerlegen von Vermutungen bis hin zum Nachvollziehen und Entwickeln von verallgemeinernden, inhaltlich-anschaulichen Überlegungen zu mathematischen Zusammenhängen.
 Die Schülerinnen und Schüler
@@ -87,6 +87,12 @@ Die Schülerinnen und Schüler
 - übersetzen symbolische und formale Sprache in Alltagssprache und umgekehrt,
 - verwenden mathematische Fachbegriffe und Zeichen sachgerecht,
 - verwenden mathematische Objekte (z. B. Zahldarstellungen, Terme, Ecken, Kanten, Tabellen, Diagramme) bei der Bearbeitung mathematischer Aufgaben- und Problemstellungen sicher und flexibel,
+- setzen mathematische Werkzeuge (z. B. Zeichenwerkzeuge, digitale Werkzeuge) sachgerecht ein.
+⁴ Die Bezeichnung Grundschule schließt die Primarstufe der Thüringer Gemeinschaftsschule und die Primarstufe der Förderschule mit ein.
+⁵ vgl. Sekretariat der Ständigen Konferenz der Kultusminister der Länder in der Bundesrepublik Deutschland: Bildungsstandrads für das Fach Mathematik. Primarbereich. Beschluss der Kultusministerkonferenz vom 15.10.2004, i.d.F. vom 23.06.2022. https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23Bista-Primarbereich-Mathe.pdf (09.03.2026).
+⁶ Die Beschreibung der prozessbezogenen mathematischen Kompetenzen ist den Bildungsstandards für das Fach Mathematik, Primarbereich (KMK, 2022, S. 10ff.) entnommen.
+[]
+![](lehrplan/th-mathe-kompetenzmodell.webp)
 #### th26-m-g3 | Beitrag des Faches Mathematik zu den Querschnittsaufgaben | 10
 #### th26-m-g4 | Durchgängige Sprachbildung (DS) | 10
 Mathematiklernen und Sprache bedingen einander, weil sich Schülerinnen und Schüler mathematische Inhalte anhand fachbezogener Sprache sowie fachspezifischer Symbole und Darstellungen aneignen und diese bei der Bearbeitung mathematischer Aufgaben nutzen. Ausdruck dessen sind ausgewählte prozessbezogene mathematische Kompetenzen (vgl. 1.2).
@@ -104,6 +110,13 @@ Einblicke in die historische Entwicklung mathematischer Ideen und deren Bedeutun
 Mathematikunterricht eröffnet Bezüge zur frühen beruflichen Orientierung, indem lebensnahe Anwendungssituationen aufgegriffen werden (z. B. Messen, Planen oder Kalkulieren). Die Schülerinnen und Schüler erwerben in verschiedenen Leitideen grundlegende Kompetenzen, die für eine qualifizierte berufliche Ausbildung benötigt werden. Dabei spielen kognitive Basiskompetenzen wie präzises, logisch-strukturiertes Denken, Problemlösefähigkeit oder systematisches Vorgehen ebenso eine Rolle wie Fähigkeiten im Reflektieren, Prüfen und Korrigieren.
 #### th26-m-g9 | Bildung für nachhaltige Entwicklung (BNE) | 11
 Soziale, ökologische, ökonomische und politische Zusammenhänge können unter Verwendung mathematischer Begriffe und Methoden erfasst und beschrieben werden. Darüber hinaus fördert der Mathematikunterricht mit Hilfe realitätsnaher Daten (z. B. Wasserverbrauch) die Bildung für nachhaltige Entwicklung und motiviert Schülerinnen und Schüler, ihr Lebensumfeld verantwortungsbewusst wahrzunehmen sowie zukunftsorientiert zu denken und zu handeln. Dabei analysieren und bewerten sie Informationen aus unterschiedlichen Perspektiven und entwickeln begründete Urteile zu Fragen nachhaltiger Entwicklung.
+
+### Ziele des Kompetenzerwerbs
+#### th26-m-z | Ziele des Kompetenzerwerbs | 12
+Die folgenden Zielbeschreibungen weisen Sach-, Methoden-, Selbst- und Sozialkompetenz entlang von Leitideen⁷ aus. An Inhalte gebunden, geben sie an, welche Kompetenzen Schülerinnen und Schüler am Ende der Schuleingangsphase sowie am Ende der Klassenstufe 4 verbindlich erworben haben sollen. Die in der Schuleingangsphase aufgebauten Kompetenzen sowie der erworbene Fachwortschatz, mit dem ein Beitrag zur durchgängigen Sprachbildung (DS) geleistet wird, werden in den folgenden Jahrgangsstufen erweitert und gefestigt.
+Die diagnostische Erfassung der individuellen Lernausgangslage bildet die Grundlage für die Planung und Gestaltung des Unterrichts. Sie dient dazu, die fachlichen Kompetenzen, Vorerfahrungen, Lernvoraussetzungen sowie den individuellen Unterstützungsbedarf der Schülerinnen und Schüler zu erfassen. Auf dieser Grundlage können Lernangebote differenziert gestaltet und die Lernentwicklung gezielt begleitet werden.
+Die folgenden Leitfragen zu den Leitideen bauen auf der diagnostischen Erfassung der individuellen Lernausganglage auf.
+⁷ Die Zielbeschreibungen zu den Leitideen sind mit denen der Bildungsstandards für das Fach Mathematik Primarstufe (KMK, 2022) abgestimmt.
 
 ## Kompetenzen bis Klassenstufe 4
 ### Leitidee Zahl und Operation
@@ -156,7 +169,7 @@ Mit dieser Leitidee können die Querschnittsaufgaben Durchgängige Sprachbildung
 - Eigenschaften von Operationen wie kommutativ, assoziativ, distributiv erkennen und beim Rechnen nutzen
 - Darstellungswechsel vornehmen (z. B. von einer Handlungssituation in eine bildhafte Darstellung oder symbolische Notation und umgekehrt)
 [Schuleingangsphase]
-- die Grundaufgaben der Addition und Subtraktion (Einspluseins bis zur Summe und Einsminuseins) aus Kernaufgaben ableiten und gedächtnismäßig wiedergeben
+- die Grundaufgaben⁸ der Addition und Subtraktion (Einspluseins bis zur Summe 20 und Einsminuseins) aus Kernaufgaben ableiten und gedächtnismäßig wiedergeben
 - die Grundaufgaben der Multiplikation und Division aus Kernaufgaben ableiten und wiedergeben
 - die Grundaufgaben auf analoge Aufgaben im entsprechenden Zahlenraum übertragen
 - Aufgaben mündlich und halbschriftlich unter Anwendung verschiedener Rechenstrategien (z. B. Ableiten, schrittweises Rechnen, Hilfsaufgabe nutzen) sicher lösen
@@ -181,6 +194,7 @@ Mit dieser Leitidee können die Querschnittsaufgaben Durchgängige Sprachbildung
 - Minuend, Subtrahend
 - Faktor, Produkt
 - Dividend, Divisor, Quotient
+⁸ Grundaufgaben sind alle Additions- und Multiplikationsaufgaben, deren Summanden oder Faktoren einstellig oder 10 sind sowie deren Umkehrungen.
 #### th26-m-4 | Rechenoperationen in Kontexten anwenden | 15
 [Schuleingangsphase und Klassenstufe 4]
 - Sachaufgaben lösen, indem sie die passende(n) Rechenoperation(en) auswählen und anwenden
@@ -247,9 +261,9 @@ Die Leitidee zielt auf die (Weiter-)Entwicklung sicherer Größenvorstellungen z
 Mit dieser Leitidee können die Querschnittsaufgaben Durchgängige Sprachbildung (DS), Medienbildung (MB), kulturelle Bildung (KB), berufliche und arbeitsweltliche Orientierung (BO) und Bildung für nachhaltige Entwicklung (BNE) umgesetzt werden.
 #### th26-m-11 | Über Größenvorstellungen verfügen | 18
 [Schuleingangsphase]
-- Größen vergleichen und ordnen (Geldwert, Länge und Zeitdauer) 9
+- Größen vergleichen und ordnen (Geldwert, Länge und Zeitdauer)⁹
 [Klassenstufe 4]
-- Größen vergleichen und ordnen (Masse und Volumen) 7
+- Größen vergleichen und ordnen (Masse und Volumen)⁷
 [Schuleingangsphase und Klassenstufe 4]
 - Standardeinheiten erkennen und benennen sowie deren Beziehungen zueinander herstellen
 - umgangssprachliche Formulierungen zur Bezeichnung von Bruchteilen von Größen nutzen
@@ -268,6 +282,7 @@ Mit dieser Leitidee können die Querschnittsaufgaben Durchgängige Sprachbildung
 - ist genauso schwer wie
 - fasst mehr/weniger als
 - hat das gleiche Fassungsvermögen wie
+⁹ Eine Abstimmung mit dem Fach Heimat- und Sachkunde ist bei der Erschließung der Größenbereiche vorzunehmen.
 #### th26-m-12 | Größen messen und Maßangaben bestimmen | 18 | 19
 [Schuleingangsphase und Klassenstufe 4]
 - das Grundprinzip des Messens anwenden
@@ -455,31 +470,42 @@ Mit dieser Leitidee können die Querschnittsaufgaben Durchgängige Sprachbildung
 
 ## Leistungseinschätzung
 ### Leistungseinschätzung
-#### th26-m-l0 | Leistungseinschätzung | 25 | 27
-orientierten Unterricht Die Leistungseinschätzung richtet sich nach § 48 Abs. 1 und 2 Thüringer Schulgesetz (ThürSchulG) sowie § 58 Abs. 1 bis und § 59 Abs. 1 und 2 Thüringer Schulordnung für die Grundschule, die Regelschule, die Gemeinschaftsschule, das Gymnasium, die Gesamtschule und die Förderschule (ThürSchulO). Sie erfolgt auf der Basis der kriterialen und/oder individuellen Bezugsnorm. Die Kriterien der Leistungseinschätzung müssen transparent sein. Sie ergeben sich aus den Zielbeschreibungen für den Kompetenzerwerb in den Leitideen und werden hierbei gleichermaßen angewendet.
-Eine Leistung kann in mündlicher, schriftlicher oder praktischer Form erfolgen. Als praktische Leistungen können u. a. Arbeitstechniken wie die Auswahl und der sachgerechte Umgang mit Lern- und Arbeitsmitteln sowie das Anwenden von Verfahren und Strategien gewertet werden. Bei der Bewertung einer Leistung sind alle Kompetenzbereiche berücksichtigt werden. In den verschiedenen Leitideen werden die im Folgenden genannten Kompetenzen bewertet. Produktbezogene Kompetenzen
+#### th26-m-l0 | Leistungseinschätzung im standard- und kompetenzorientierten Unterricht | 25 | 27
+Die Leistungseinschätzung richtet sich nach § 48 Abs. 1 und 2 Thüringer Schulgesetz (ThürSchulG) sowie § 58 Abs. 1 bis 5 und § 59 Abs. 1 und 2 Thüringer Schulordnung für die Grundschule, die Regelschule, die Gemeinschaftsschule, das Gymnasium, die Gesamtschule und die Förderschule (ThürSchulO). Sie erfolgt auf der Basis der kriterialen und/oder individuellen Bezugsnorm. Die Kriterien der Leistungseinschätzung müssen transparent sein. Sie ergeben sich aus den Zielbeschreibungen für den Kompetenzerwerb in den Leitideen und werden hierbei gleichermaßen angewendet.
+Eine Leistung kann in mündlicher, schriftlicher oder praktischer Form erfolgen. Als praktische Leistungen können u. a. Arbeitstechniken wie die Auswahl und der sachgerechte Umgang mit Lern- und Arbeitsmitteln sowie das Anwenden von Verfahren und Strategien gewertet werden. Bei der Bewertung einer Leistung sind alle Kompetenzbereiche berücksichtigt werden.
+In den verschiedenen Leitideen werden die im Folgenden genannten Kompetenzen bewertet.
+[Produktbezogene Kompetenzen]
 - Beachtung der Aufgabenstellung
 - inhaltliche Korrektheit (wie Richtigkeit der Ergebnisse, Genauigkeit geometrischer Zeichnungen)
 - Vollständigkeit
 - angemessene Darstellung des Ergebnisses und des Bearbeitungsweges (wie verständlich, sprachlich korrekt, strukturiert)
 - sachgerechte Nutzung von Informationen aus verschiedenen Quellen
 - Verwendung der Fachsprache
-Prozessbezogene Kompetenzen
+[Prozessbezogene Kompetenzen]
 - Beachtung der prozessbezogenen mathematischen Kompetenzen
 - Qualität des Vorgehens (wie Analyse der Aufgabe, Wahl geeigneter Methoden oder Kontrollverfahren, Zeitmanagement)
 - Leistung des Einzelnen in der Gruppenarbeit
 - konstruktiver Umgang mit Fehlern und Hinweisen
 - Kommunikation und Kooperation (wie Absprachen vornehmen, Vereinbarungen treffen)
-Präsentationsbezogene Kompetenzen
+[Präsentationsbezogene Kompetenzen]
 - inhaltliche Qualität der Präsentation
 - klare Strukturierung
 - adressatengerechte Präsentation
 - verständnisunterstützender Einsatz von Veranschaulichungen (wie Bilder, analoge und digitale Medien)
 - ausgewogenes Zeitmanagement
-Reflexionsbezogene Kompetenzen
+[Reflexionsbezogene Kompetenzen]
 - begründete Einschätzung von Vorgehensweisen, Lösungswegen und der Präsentation anhand von Kriterien
 - Reflexion der einbezogenen Informationen.
-Hinsichtlich der Sachkompetenz sind die verschiedenen Anforderungsbereiche zu berücksichtigen.
-Anforderungsbereich I Anforderungsbereich II Anforderungsbereich III Verallgemeinern und Reproduzieren Zusammenhänge herstellen Reflektieren Wiedergabe von Erkennen mathematischer Übertragen von Grundwissen, Ausführen Zusammenhänge und Erkenntnissen auf von Routinetätigkeiten und Verknüpfen von unbekannte Fragestellungen direkte Anwendung von Kenntnissen, Fertigkeiten sowie Entwickeln und grundlegenden Begriffen und Fähigkeiten bei der Reflektieren von Strategien, und Verfahren Bearbeitung Begründungen und mathematischer Folgerungen Aufgabenstellungen Die Bewertungskriterien werden durch die Abstimmung der Fachkonferenz spezifisch festgelegt.
-Hinweis zur Erstellung des Dokuments:
+[]
+Hinsichtlich der Sachkompetenz sind die verschiedenen Anforderungsbereiche¹⁰ zu berücksichtigen.
+[Anforderungsbereich I: Reproduzieren]
+Wiedergabe von Grundwissen, Ausführen von Routinetätigkeiten und direkte Anwendung von grundlegenden Begriffen und Verfahren
+[Anforderungsbereich II: Zusammenhänge herstellen]
+Erkennen mathematischer Zusammenhänge und Verknüpfen von Kenntnissen, Fertigkeiten und Fähigkeiten bei der Bearbeitung mathematischer Aufgabenstellungen
+[Anforderungsbereich III: Verallgemeinern und Reflektieren]
+Übertragen von Erkenntnissen auf unbekannte Fragestellungen sowie Entwickeln und Reflektieren von Strategien, Begründungen und Folgerungen
+[]
+Die Bewertungskriterien werden durch die Abstimmung der Fachkonferenz spezifisch festgelegt.
+¹⁰ Die Beschreibung der Anforderungsbereiche ist mit denen der Bildungsstandards für das Fach Mathematik Primarstufe (KMK, 2022, S. 9) abgestimmt.
+[Hinweis zur Erstellung des Dokuments:]
 Im Rahmen der sprachlichen Überarbeitung, Strukturierung sowie der Zusammenführung von Textbausteinen wurde generative KI eingesetzt. Die inhaltliche Verantwortung, die Prüfung sowie die Endredaktion wurden von den Autorinnen und Autoren vollständig übernommen.
