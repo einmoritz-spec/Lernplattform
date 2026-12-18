@@ -237,15 +237,17 @@ function kastenPfeil(a, b, hw, hh, m = 2, farbe = PFEIL) {
    Schnell: Ergebnisse werden zwischengespeichert (Farbwechsel, Neuzeichnen rechnen nichts neu), der Radius wird grob gesucht und
    dann fein zurückverfolgt, und die Suche endet, sobald keine günstigere Ellipse mehr möglich ist – das Ergebnis bleibt dasselbe. */
 const KREIS_CACHE = new Map();
-function kreisPlan(n, ws, hs, wMax) {
-  const key = n + "|" + ws.map(x => x.toFixed(3)).join(",") + "|" + hs.map(x => x.toFixed(3)).join(",") + "|" + wMax.toFixed(3);
+function kreisPlan(n, ws, hs, wMax, titel = null) {
+  const key = n + "|" + ws.map(x => x.toFixed(3)).join(",") + "|" + hs.map(x => x.toFixed(3)).join(",") + "|" + wMax.toFixed(3) + (titel ? "|" + titel.opt.map(o => o[0].toFixed(2) + "x" + o[1].toFixed(2)).join(",") : "");
   if (KREIS_CACHE.has(key)) return KREIS_CACHE.get(key);
-  const r = kreisPlanRechnen(n, ws, hs, wMax);
+  const r = kreisPlanRechnen(n, ws, hs, wMax, titel);
   if (KREIS_CACHE.size > 400) KREIS_CACHE.delete(KREIS_CACHE.keys().next().value);
   KREIS_CACHE.set(key, r);
   return r;
 }
-function kreisPlanRechnen(n, ws, hs, wMax) {
+/* passt ein Titelfeld tw × th mittig in die Ellipse, ohne einen Kasten zu berühren? (Mittelpunkt 0/0, Abstand 4 bzw. 2 mm) */
+const titelFrei = (P, ws, hs, tw, th, cx = 0, cy = 0) => P.every((p, i) => Math.abs(p[0] - cx) - ws[i] / 2 >= tw / 2 + 4 || Math.abs(p[1] - cy) - hs[i] / 2 >= th / 2 + 2);
+function kreisPlanRechnen(n, ws, hs, wMax, titel) {
   const bw = Math.max(...ws);
   const bh = Math.max(...hs);
   const gx = 5, gy = 3.5, pfeilMin = 5.5;
@@ -269,6 +271,8 @@ function kreisPlanRechnen(n, ws, hs, wMax) {
     const P = pos(R, ry);
     if (P.some((p, i) => Math.abs(p[0]) + ws[i] / 2 > wMax / 2 + .01)) return { z: 2 };
     if (P.some((p, i) => P.some((q, j) => j > i && Math.abs(p[0] - q[0]) < (ws[i] + ws[j]) / 2 + gx && Math.abs(p[1] - q[1]) < (hs[i] + hs[j]) / 2 + gy))) return { z: 1 };
+    /* Titel in der Mitte gewünscht: Innenraum muss für eine Zeile (bzw. zwei Zeilen) reichen */
+    if (titel && !titel.opt.some(([tw, th]) => titelFrei(P, ws, hs, tw, th))) return { z: 1 };
     const B = []; for (let i = 0; i < n; i++) { const b = bogen(R, ry, P, i); if (!b || b.L < pfeilMin) return { z: 1 }; B.push(b); }
     return { z: 0, P, B };
   };
@@ -303,9 +307,11 @@ baustein("kreislauf", {
   f: [{ t: "wahl", k: "vorlage", l: "Kreislauf", o: Object.entries(KREIS).map(([k, v]) => [k, v.name]), gen: true },
     { t: "text", k: "eigenSt", l: "Stationen (mit Komma, 3–8)", wenn: d => d.vorlage === "eigen", gen: true },
     { t: "wahl", k: "anzahl", l: "Anzahl Kästen", o: ["3", "4", "5", "6", "7", "8"].map(x => [x, x]), wenn: d => d.vorlage === "leer", gen: true },
-    { t: "text", k: "leerTitel", l: "Titel in der Mitte", wenn: d => d.vorlage === "leer" },
     { t: "wahl", k: "modus", l: "Aufbau", o: [["beschriften", "Kästchen beschriften"], ["nummern", "Reihenfolge nummerieren"]], wenn: d => d.vorlage !== "leer" },
-    { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "nummern" && d.vorlage !== "leer" }, { t: "an", k: "mitte", l: "Titel in der Mitte", wenn: d => d.vorlage !== "eigen" && d.vorlage !== "leer" },
+    { t: "an", k: "mitte", l: "Titel in der Mitte" },
+    { t: "text", k: "titelText", l: "Titel", platzhalter: d => KREIS[d.vorlage] && !["leer", "eigen"].includes(d.vorlage) ? KREIS[d.vorlage].name : "", wenn: d => d.mitte !== false },
+    { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "nummern" || d.vorlage === "leer" },
+    { t: "text", k: "wsWoerter", hilfe: true, l: "Wörter", platzhalter: d => d.vorlage === "leer" ? "Wörter mit Komma trennen" : stationen(d).join(", "), wenn: d => (d.modus !== "nummern" || d.vorlage === "leer") && d.wortspeicher !== false },
     { t: "an", k: "farbig", l: "Farbig", standard: true }, { t: "wahl", k: "farbe", l: "Farben", o: Object.entries(FAMILIEN).map(([k, v]) => [k, v.name]), wenn: d => d.farbig !== false },
     { t: "wuerfel", l: "Anordnung mischen", wenn: d => d.modus === "nummern" && d.vorlage !== "leer" }, { t: "lin", k: "lin", l: "Schreiblinien", wenn: d => d.modus !== "nummern" }],
   gen(d) { if (d.vorlage === "leer") { d.modus = "beschriften"; d.anzahl ||= "4"; } anwJe(d, KL_ANW, d.modus || "beschriften"); const n = stationen(d).length; d.mix = mischen([...Array(n).keys()]); if (n > 2 && d.mix.every((v, i) => v === i)) d.mix.push(d.mix.shift()); },
@@ -325,6 +331,19 @@ baustein("kreislauf", {
     const hoeheBei = (zr, s = 1) => nummern ? zr * K(c) * .9 * s * 1.25 + 2 * pad + 1 : kurzFeld(art, 30, zr, c, { probe: true }).h + 2 * pad;
     const breiteVon = (z, s) => Math.max(...z.map(x => txtBreite(x, ofS(s)))) + extra;
     const amOrt = (arr, i) => arr[nummern ? pos[i] : i];
+    /* Titel in der Mitte: Platz dafür wird bei der Kreisform eingeplant (eine Zeile oder zwei Zeilen) */
+    const eigT = String(d.titelText ?? d.leerTitel ?? "").trim();
+    const mTitel = d.mitte === false ? "" : eigT || (!leer && d.vorlage !== "eigen" && KREIS[d.vorlage] ? KREIS[d.vorlage].name : "");
+    const ot = { fam: c.fam, size: c.size * .85, b: true }, tLh = K(c) * 1.05;
+    let titelMass = null;
+    if (mTitel) {
+      const w1 = txtBreite(mTitel, ot), passt2 = w => { const z = teileFuer(mTitel, w, ot.size, c.fam); return z.length <= 2 && z.every(t => txtBreite(t, ot) <= w); };
+      let lo = Math.max(...mTitel.split(/\s+/).map(w => txtBreite(w, ot))), hi = w1;
+      for (let k = 0; k < 12 && hi - lo > .5; k++) { const m = (lo + hi) / 2; if (passt2(m)) hi = m; else lo = m; }
+      /* Möglichkeiten: eine Zeile, zwei Zeilen (je Breite × Höhe, Zeilen) */
+      const z2 = teileFuer(mTitel, hi + .5, ot.size, c.fam);
+      titelMass = { opt: [[w1 + .5, tLh, [mTitel]], ...(z2.length === 2 ? [[Math.max(...z2.map(t => txtBreite(t, ot))) + .5, 2 * tLh, z2]] : [])] };
+    }
     const kandidaten = [];
     for (const s of [1, .9, .8, .72]) {
       const wortMax = Math.max(...st.flatMap(t => t.split(/\s+/)).map(w => txtBreite(w, ofS(s)))), zeileMax = Math.max(...st.map(t => txtBreite(t, ofS(s))));
@@ -336,7 +355,7 @@ baustein("kreislauf", {
         const cap = bwMax - (bwMax - bwMin) * k / 6, tl = zeilenBei(cap, s), zr = Math.max(...tl.map(x => x.length));
         if (zr > 2) continue;
         const bws = tl.map(z => Math.min(cap, Math.max(bwMin, breiteVon(z, s)))), hs = tl.map(z => hoeheBei(z.length, s));
-        const kp = kreisPlan(n, pos.map((_, i) => amOrt(bws, i)), pos.map((_, i) => amOrt(hs, i)), c.w);
+        const kp = kreisPlan(n, pos.map((_, i) => amOrt(bws, i)), pos.map((_, i) => amOrt(hs, i)), c.w, titelMass) || (titelMass && kreisPlan(n, pos.map((_, i) => amOrt(bws, i)), pos.map((_, i) => amOrt(hs, i)), c.w));
         if (kp) kandidaten.push({ typ: "kreis", s, tl, kp, BW: pos.map((_, i) => amOrt(bws, i)), wert: kp.kosten + zr * 6 + strafe });
       }
       /* b) Schleife: oben nach rechts, unten zurück nach links */
@@ -411,15 +430,10 @@ baustein("kreislauf", {
         svg += S.pfad(`M${r2(p1[0])} ${r2(p1[1])}A${r2(kp.R)} ${r2(kp.ry)} 0 0 1 ${r2(p2[0])} ${r2(p2[1])}`, { farbe: pfeilF, d: .5 });
         svg += S.pfad(`M${r2(p2[0] + s2 * Math.cos(ang + 2.6))} ${r2(p2[1] + s2 * Math.sin(ang + 2.6))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] + s2 * Math.cos(ang - 2.6))} ${r2(p2[1] + s2 * Math.sin(ang - 2.6))}`, { farbe: pfeilF, d: .5 });
       });
-      /* Titel in der Mitte, nur wenn er frei Platz hat */
-      const mTitel = leer ? String(d.leerTitel || "").trim() : d.mitte !== false && d.vorlage !== "eigen" && KREIS[d.vorlage] ? KREIS[d.vorlage].name : "";
-      if (mTitel) {
-        const iw = Math.min(...P.map((p, i) => Math.abs(p[0] - cx) > 2 ? Math.abs(p[0] - cx) - BW[i] / 2 : 1e9)) * 2 - 6;
-        const ih = Math.min(...P.map((p, i) => Math.abs(p[1] - cy) > 2 ? Math.abs(p[1] - cy) - hI(i) / 2 : 1e9)) * 2 - 4, ot = { fam: c.fam, size: c.size * .85, b: true, farbe: FV.titel };
-        if (iw > 18 && ih > K(c) * 1.4) {
-          const z = teileFuer(mTitel, iw, ot.size, c.fam), lh = K(c) * 1.05;
-          if (z.length * lh < ih && z.every(t => txtBreite(t, ot) <= iw)) z.forEach((t, j) => { svg += txt(cx, cy + (j - (z.length - 1) / 2) * lh + K(c) * .3, t, { ...ot, anchor: "mitte" }); });
-        }
+      /* Titel in der Mitte (Platz ist bei der Kreisform eingeplant; sonst nur, wenn er frei Platz hat) */
+      if (titelMass) {
+        const op = titelMass.opt.find(([tw, th]) => titelFrei(P, BW, P.map((_, i) => hI(i)), tw, th, cx, cy)), ot2 = { ...ot, farbe: FV.titel };
+        if (op) op[2].forEach((t, j) => { svg += txt(cx, cy + (j - (op[2].length - 1) / 2) * tLh + K(c) * .3, t, { ...ot2, anchor: "mitte" }); });
       }
     } else {
       P = P0;
@@ -445,10 +459,12 @@ baustein("kreislauf", {
     const oben = Math.min(...P.map((p, i) => p[1] - hI(i) / 2)), unten = Math.max(...P.map((p, i) => p[1] + hI(i) / 2));
     svg = g(0, -oben, svg); const hoehe = unten - oben;
     let h = hoehe + 3;
-    if (!nummern && !leer && d.wortspeicher !== false) {
+    const wsEig = String(d.wsWoerter || "").split(",").map(x => x.trim()).filter(Boolean);
+    const wsListe = wsEig.length ? wsEig : leer ? [] : stabil(st);
+    if (!nummern && d.wortspeicher !== false && wsListe.length) {
       /* Wortspeicher in der Farbfamilie des Kreislaufs (aus: grau) */
       const wf = d.farbig === false ? { fuell: "#f4f5f6", rand: "#9aa3ab" } : { fuell: hexMix(FV.rand[0], "#ffffff", .9), rand: FV.rand[Math.floor((n - 1) / 2)] };
-      const ws = wsBox(h, stabil(st), c, undefined, wf); svg += ws.svg; h += ws.h;
+      const ws = wsBox(h, wsListe, c, undefined, wf); svg += ws.svg; h += ws.h;
     }
     return { h: h - 3, svg, br: [] };
   },

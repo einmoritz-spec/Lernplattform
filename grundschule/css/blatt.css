@@ -943,6 +943,12 @@ body.ab-zieht-hoehe .ab-lgriff::before{display:none}
 .ab-abschn:last-child{border-bottom:0}
 .ab-abschn h4{display:flex;align-items:center;gap:6px;margin:0 0 9px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
 .ab-abschn .ab-f{margin-bottom:10px}
+.ab-klapp-kopf{display:flex;align-items:center;gap:6px;width:100%;padding:0;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.ab-klapp-kopf svg{width:13px;height:13px;transform:rotate(-90deg);transition:transform .15s}
+.ab-klapp-kopf.offen svg{transform:none}
+.ab-klapp-kopf:hover{color:var(--tinte)}
+.ab-klapp-kopf:focus{outline:0}
+.ab-abschn.zu h4{margin-bottom:4px}
 .ab-punkt{display:inline-block;width:7px;height:7px;border-radius:50%;background:#e08a16;flex:none}
 .ab-hinweise{padding-top:12px}
 .ab-hinweise p{display:flex;gap:8px;margin:0 0 6px;padding:8px 10px;border-radius:9px;background:#fff6e6;color:#85570b;font-size:12.5px;font-weight:600;line-height:1.35}
