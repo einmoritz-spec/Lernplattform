@@ -1900,4 +1900,6 @@ def run(namen):
 
 
 if __name__ == "__main__":
-    run(sys.argv[1:] or list(REG))
+    import bilder_v2 as _m
+    import bilder_v2_mathe  # noqa: F401  (registriert die Mathe-Bilder)
+    _m.run(sys.argv[1:] or list(_m.REG))
