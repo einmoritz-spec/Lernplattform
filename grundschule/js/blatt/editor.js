@@ -1969,14 +1969,15 @@ function ordnenDown(ev) {
     if (!z.laeuft) return;
     const r = (art === "fach" ? $(".ab-rail", bib) : panel)?.getBoundingClientRect(), rand = 48;
     if (r) { scrollV = py < r.top + rand ? -Math.ceil((r.top + rand - py) / 4) : py > r.bottom - rand ? Math.ceil((py - r.bottom + rand) / 4) : 0;
-      if (scrollV) { (art === "fach" ? $(".ab-rail", bib) : panel).scrollBy(0, scrollV); zeige(); } }
+      if (scrollV) { (art === "fach" ? $(".ab-rail", bib) : panel).scrollBy(0, scrollV); z.neu = true; } }
+    if (z.neu) { z.neu = false; zeige(); }   // höchstens einmal pro Bild messen
     raf = requestAnimationFrame(rollen);
   }
   const bewegt = e => {
     if (e.pointerId !== ev.pointerId) return;
     px = e.clientX; py = e.clientY;
     if (!z.laeuft) { const d = Math.hypot(px - x0, py - y0); if (finger) { if (d > 8) ende(false); } else if (d > 5) los(); return; }
-    e.preventDefault(); zeige();
+    e.preventDefault(); z.neu = true;
   };
   const los2 = e => { if (e.pointerId === ev.pointerId) ende(z.laeuft && e.type === "pointerup"); };
   z.ab = () => ende(false);
@@ -2409,11 +2410,18 @@ function ziehStart(ev, info) {
       aktiv = true; zieh = info;
       geist = document.createElement("div"); geist.className = "ab-geist";
       geist.textContent = info.vor && info.el ? `${B[info.neu]?.name}: ${info.el.textContent.trim()}` : info.preset ? presetVon(info.preset)?.name || "" : info.eigen ? ABSpeicher.eigene().find(e => e.id === info.eigen)?.name || "" : info.neu ? B[info.neu].name : (B[doc.bs.find(b => b.id === info.id)?.typ]?.name || "");
+      geist.style.left = "0px"; geist.style.top = "0px"; geist.style.willChange = "transform";
       document.body.appendChild(geist); document.body.classList.add("ab-zieht");
       marke = document.createElement("div"); marke.className = "ab-marke";
     }
     m.preventDefault();
-    geist.style.left = m.clientX + 12 + "px"; geist.style.top = m.clientY + 10 + "px";
+    geist.style.transform = `translate(${m.clientX + 12}px, ${m.clientY + 10}px)`;
+    letzt = m; if (!schrittRaf) schrittRaf = requestAnimationFrame(schritt);
+  };
+  // Zielsuche (Messen, Marke, Nachbar-Vorschau) höchstens einmal pro Bild – sonst ruckelt das Ziehen bei schnellen Mäusen/Stiften
+  let letzt = null, schrittRaf = 0, nachbarKey = "";
+  const schritt = () => {
+    schrittRaf = 0; const m = letzt; if (!m || !aktiv) return;
     ziel = ablageZiel(m.clientX, m.clientY, info) || zielBei(m.clientX, m.clientY);
     // an die Stelle, an der der Baustein schon steht: keine Linie, es würde sich nichts ändern
     if (ziel && info.id && !ziel.neben && !ziel.platz && ziel.index != null) { const i = idx(info.id); if ((ziel.index === i || ziel.index === i + 1) && reiheVon(info.id).length === 1) ziel = null; }
@@ -2424,12 +2432,15 @@ function ziehStart(ev, info) {
       geist.dataset.nein = ziel.nein ? "Zu eng nebeneinander" : "";
       Object.assign(marke.style, fl ? { top: ziel.flaeche.y + "px", left: ziel.flaeche.x + "px", width: ziel.flaeche.w + "px", height: ziel.flaeche.h + "px", right: "auto" }
         : { top: ziel.y + "px", left: "", width: "", height: "", right: "" });
-      // Nachbarn rücken in der Vorschau schon auf ihre neue Breite
-      vorschauNachbarn(ziel);
+      // Nachbarn rücken in der Vorschau schon auf ihre neue Breite (nur neu zeichnen, wenn sich etwas geändert hat)
+      const nk = ziel.kasten && !ziel.nein ? JSON.stringify([ziel.flaeche, ziel.kasten]) : "";
+      if (nk !== nachbarKey) { nachbarKey = nk; vorschauNachbarn(ziel); }
     }
-    else { marke.hidden = true; vorschauNachbarn(null); geist.dataset.nein = ""; }
+    else { marke.hidden = true; if (nachbarKey) { nachbarKey = ""; vorschauNachbarn(null); } geist.dataset.nein = ""; }
   };
   const ende = ev => {
+    cancelAnimationFrame(schrittRaf); schrittRaf = 0;
+    if (aktiv && letzt && ev?.type === "pointerup") { letzt = ev; schritt(); }   // Ziel genau an der Loslass-Stelle
     document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
     geist?.remove(); marke?.remove(); vorschauNachbarn(null); document.body.classList.remove("ab-zieht"); zieh = null;
     clearTimeout(lt); langDruck = false; haltEl?.classList.remove("ab-gehalten");
@@ -4754,7 +4765,7 @@ function binden() {
     const sp = e.target.closest("[data-sp]"); if (sp) $$(".ab-seite")[+sp.dataset.sp]?.scrollIntoView({ block: "start", behavior: "smooth" });
   };
   $("#abA4").oncontextmenu = e => { if (!e.target.closest('[data-z="echt"]')) return; e.preventDefault(); kalibrieren(() => echtUmschalten(true)); };
-  $("#abMitte").addEventListener("scroll", seitenAktiv, { passive: true });
+  { let sa = 0; $("#abMitte").addEventListener("scroll", () => { if (!sa) sa = requestAnimationFrame(() => { sa = 0; seitenAktiv(); }); }, { passive: true }); }
   // Zoomen ohne Leiste: Strg + Mausrad (auch Zwei-Finger-Zoom am Trackpad), Strg + Plus/Minus, Strg + 0 = Seitenbreite
   $("#abMitte").addEventListener("wheel", e => { if (!e.ctrlKey) return; e.preventDefault(); bandAktion("zoom:" + (e.deltaY < 0 ? "+" : "-")); }, { passive: false });
   document.addEventListener("keydown", e => { if (!(e.ctrlKey || e.metaKey) || !$("#abMitte")) return; const k = e.key === "+" || e.key === "=" ? "+" : e.key === "-" ? "-" : e.key === "0" ? "0" : null; if (!k) return; e.preventDefault(); bandAktion("zoom:" + k); });

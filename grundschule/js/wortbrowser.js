@@ -56,7 +56,7 @@ function kopfHtml(z) {
 function bildHtml(src, w, bt) {
   if (!src) return "";
   const k = window.kleinBild ? window.kleinBild(src) : src;
-  return `<figure class="wb-bild"><img src="${esc(k)}" data-gross="${esc(src)}" alt="${esc(bt || w)}" loading="lazy">${bt ? `<figcaption>${esc(bt)}</figcaption>` : ""}</figure>`;
+  return `<figure class="wb-bild"><img src="${esc(k)}" data-gross="${esc(src)}" alt="${esc(bt || w)}" loading="lazy" decoding="async">${bt ? `<figcaption>${esc(bt)}</figcaption>` : ""}</figure>`;
 }
 function fbHtml(fb, w) {
   return `<div class="wb-fb"><div class="wb-fb-z">${fb.f !== w ? `<span>${esc(fb.f)}</span>` : ""}<b>${esc(fb.b).replace(/\n/g, "<br>")}</b></div>
@@ -156,7 +156,7 @@ function thema(el, t) {
     for (const w of l) alleDa ? W.wahl.delete(key(w)) : W.wahl.set(key(w), item(w)); leisteZeichnen(); });
   const karte = w => {
     const auf = w.i === offen, art = artikel(w), g = w.gwb || {};
-    const bild = w.bild ? `<img class="wbm-bild" src="${esc(window.kleinBild ? window.kleinBild(w.bild) : w.bild)}" alt="${esc(w.bt || w.w)}" loading="lazy"${w.bt ? ` data-tip="${esc(w.bt)}"` : ""}>` : "";
+    const bild = w.bild ? `<img class="wbm-bild" src="${esc(window.kleinBild ? window.kleinBild(w.bild) : w.bild)}" alt="${esc(w.bt || w.w)}" loading="lazy" decoding="async"${w.bt ? ` data-tip="${esc(w.bt)}"` : ""}>` : "";
     const mehr = auf ? `<div class="wbm-mehr">${[g.t && g.t.includes("|") ? `<span class="wb-silben">${esc(g.t).replace(/\|/g, "<i>|</i>")}</span>` : "", (w.mz || g.f) ? `<span>${esc(w.mz || g.f)}</span>` : "",
         g.s ? `<a class="quelle" href="#" data-buch="gwb|${g.s}" data-tip="Duden – Das Grundschulwörterbuch · S. ${g.s}\nöffnet das PDF auf S. ${g.s}">S. ${g.s}</a>` : ""].filter(Boolean).join('<span class="wb-pkt">·</span>')}
         <button class="wb-text" hidden>${IC.text}Im Text</button><span class="wb-auch"></span></div>` : "";
@@ -216,7 +216,7 @@ async function gesamt(start) {
   const karte = z => {
     const auf = z === offen, art = artikel(z), g = z.gwb || {};
     const erst = z.fb ? esc(z.fb.b.split("\n")[0]) : ohneBeleg(z.t[0]?.e || "");
-    const bild = z.bild ? `<img class="wbm-bild" src="${esc(window.kleinBild ? window.kleinBild(z.bild) : z.bild)}" alt="${esc(z.bt || z.w)}" loading="lazy">` : "";
+    const bild = z.bild ? `<img class="wbm-bild" src="${esc(window.kleinBild ? window.kleinBild(z.bild) : z.bild)}" alt="${esc(z.bt || z.w)}" loading="lazy" decoding="async">` : "";
     const pk = [...z.faecher].map(fachPunkt).join("");
     let mehr = "";
     if (auf) {
@@ -227,18 +227,28 @@ async function gesamt(start) {
     }
     return `<div class="wbm-k${auf ? " auf" : ""}${W.wahl.has("g:" + z.w) ? " gew" : ""}" data-w="${esc(z.w)}" data-k="${esc("g:" + z.w)}">${wahlKnopf}${bild}<div class="wbm-t"><b>${art ? `<span class="wb-art">${esc(art)}</span> ` : ""}${esc(z.w)}<span class="wbg-pk">${pk}</span></b> ${auf ? "" : `<span class="wbm-e">${erst}</span>`}${mehr}</div></div>`;
   };
+  // Ohne Suche: je Buchstabe ein eigenes Raster – beim Nachladen wird nur der neue Abschnitt berechnet, nicht die ganze Liste (flüssiges Scrollen)
   const stueck = () => {
-    let h = "", b0 = gezeigt ? norm(sicht[gezeigt - 1].w)[0] : "";
-    for (const z of sicht.slice(gezeigt, gezeigt + 240)) {
-      const b = norm(z.w)[0] || "#";
-      if (!G.q && b !== b0) { h += `<div class="wbm-g">${/[a-z]/.test(b) ? b.toUpperCase() : "#"}</div>`; b0 = b; }
-      h += karte(z);
-    }
+    const teil = sicht.slice(gezeigt, gezeigt + 120);
     raster.querySelector(".wbg-mehr-laden")?.remove();
-    gezeigt = Math.min(sicht.length, gezeigt + 240);
-    raster.insertAdjacentHTML("beforeend", h + (gezeigt < sicht.length ? `<div class="wbg-mehr-laden"></div>` : ""));
-    const m = raster.querySelector(".wbg-mehr-laden");
-    if (m) new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); stueck(); } }, { root: rumpf, rootMargin: "600px" }).observe(m);
+    if (G.q) raster.insertAdjacentHTML("beforeend", teil.map(karte).join(""));
+    else {
+      const kopf = z => { const b = norm(z.w)[0] || "#"; return /[a-z]/.test(b) ? b.toUpperCase() : "#"; };
+      let k0 = gezeigt ? kopf(sicht[gezeigt - 1]) : "", h = "", fort = "", i = 0;
+      while (i < teil.length && kopf(teil[i]) === k0) fort += karte(teil[i++]);
+      if (fort) raster.lastElementChild?.insertAdjacentHTML("beforeend", fort);
+      while (i < teil.length) {
+        const k = kopf(teil[i]); let c = "";
+        while (i < teil.length && kopf(teil[i]) === k) c += karte(teil[i++]);
+        h += `<div class="wbm-g">${k}</div><div class="wbm-raster wbg-abs">${c}</div>`;
+      }
+      raster.insertAdjacentHTML("beforeend", h);
+    }
+    gezeigt = Math.min(sicht.length, gezeigt + 120);
+    if (gezeigt < sicht.length) {
+      raster.insertAdjacentHTML("beforeend", `<div class="wbg-mehr-laden"></div>`);
+      new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); stueck(); } }, { root: rumpf, rootMargin: "1200px" }).observe(raster.querySelector(".wbg-mehr-laden"));
+    }
   };
   const zeichne = () => {
     const q = norm(G.q);
@@ -250,7 +260,7 @@ async function gesamt(start) {
     const da = new Set(sicht.map(z => (norm(z.w)[0] || "").toUpperCase()));
     abc.hidden = !!q; abc.querySelectorAll("button").forEach(x => x.disabled = !da.has(x.dataset.b));
     box.querySelector(".wb-zahl").textContent = `${sicht.length.toLocaleString("de-DE")} ${sicht.length === 1 ? "Wort" : "Wörter"}`;
-    raster.innerHTML = sicht.length ? "" : `<p class="wb-leer">Nichts gefunden.</p>`;
+    raster.innerHTML = sicht.length ? "" : `<p class="wb-leer">Nichts gefunden.</p>`; raster.classList.toggle("abschnitte", !q);
     gezeigt = 0; rumpf.scrollTop = 0;
     if (sicht.length) stueck();
     if (q && sicht.length && norm(sicht[0].w) === q) { offen = sicht[0]; raster.querySelector(".wbm-k").outerHTML = karte(offen); }

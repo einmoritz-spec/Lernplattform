@@ -227,3 +227,11 @@
   .wbl-seg{overflow-x:auto;max-width:100%}
   .wbg .wbl{width:calc(100% - 20px)}
 }
+
+/* Flüssiges Scrollen: Gesamtliste in Buchstaben-Abschnitten (je eigenes Raster), Leiste auf eigener Ebene */
+.wbm-raster.abschnitte{display:block}
+.wbg-abs{contain:layout style}
+.wbm-raster{contain:layout style}
+.wbg-rumpf,.wb-liste{overscroll-behavior:contain}
+.wbl{will-change:transform;transform:translateZ(0)}
+@media (hover:hover){.wb-wahl{transition:none}}
