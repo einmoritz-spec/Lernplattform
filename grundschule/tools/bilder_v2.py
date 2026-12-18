@@ -1191,7 +1191,7 @@ def fotosynthese_karte():
     for x1, y1, x2, y2 in [(80, 64, 166, 112), (84, 54, 176, 92)]:
         o += pfeil(x1, y1, x2, y2, "#f2a81d", 2.8, 8)
     o += pfeil(200, 100, 262, 66, "#2d9fd6", 2.8, 8, bogen=-6)
-    o += T_("O₂", 274, 62, 15, "#1d74a8", "start") if False else T_("Sauerstoff", 252, 52, 12, "#1d74a8")
+    o += ""
     o += schatten(180, 188, 70, 5)
     return o
 
