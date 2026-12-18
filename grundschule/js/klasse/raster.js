@@ -111,7 +111,7 @@
   function ausblenden(i) {
     const e = E(), rest = e.felder.filter((_, j) => j !== i);
     $(".kw-pop")?.remove();
-    if (rest.length < 2) { location.hash = "#/klasse/" + (rest[0] || "timer"); return; }
+    if (rest.length < 2) { KL.geh("#/klasse/" + (rest[0] || "timer")); return; }
     e.art = KLEINER[rest.length + 1] || "zwei"; e.felder = rest; fokusI = 0; fokus = rest[0];
     speichern(); zeichne(); dispatchEvent(new Event("resize"));
   }
@@ -167,7 +167,7 @@
     if (t.teil) (e.teil ||= {})[t.art] = kopie(t.teil); else if (e.teil) delete e.teil[t.art];
     for (const [k, v] of Object.entries(t.einst || {})) { const o = einst(k, {}); Object.keys(o).forEach(x => delete o[x]); Object.assign(o, kopie(v)); }
     speichern(); $(".kw-pop")?.remove();
-    if (KL.aktiv === "raster" && el) { zeichne(); dispatchEvent(new Event("resize")); } else location.hash = "#/klasse/raster";
+    if (KL.aktiv === "raster" && el) { zeichne(); dispatchEvent(new Event("resize")); } else KL.geh("#/klasse/raster");
   }
   const tbHtml = () => { const l = TB().liste; return `<div class="kw-pop-titel kw-tb-titel">Tafelbilder</div><div class="kw-tb-liste">
     ${l.map(t => `<span class="kw-tb"><button data-tb="${t.id}" data-tip="${esc(ARTEN[t.art]?.name || "")}">${esc(t.name)}</button><button data-tbx="${t.id}" aria-label="Löschen" data-tip="Löschen">${ic("M6 6l12 12M18 6 6 18")}</button></span>`).join("")}
@@ -183,7 +183,7 @@
       const neu = () => { $(".kw-tb-box", p).innerHTML = tbHtml(); };
       p.onclick = ev => {
         const b = ev.target.closest("[data-a]");
-        if (b) { e.art = b.dataset.a; speichern(); p.remove(); if (KL.aktiv === "raster" && el) zeichne(); else location.hash = "#/klasse/raster"; return; }
+        if (b) { e.art = b.dataset.a; speichern(); p.remove(); if (KL.aktiv === "raster" && el) zeichne(); else KL.geh("#/klasse/raster"); return; }
         const t = ev.target.closest("[data-tb]"); if (t) return tbLaden(t.dataset.tb);
         const x = ev.target.closest("[data-tbx]"); if (x) { const l = TB().liste; l.splice(l.findIndex(y => y.id === x.dataset.tbx), 1); speichern(); return neu(); }
         if (ev.target.closest("[data-tbneu]")) {
