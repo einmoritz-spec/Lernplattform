@@ -2,6 +2,7 @@
 
 import { FARBEN } from '../../ui/grafik.js';
 import { wahl, zufall, zahlWert, dezTex } from '../gemeinsam.js';
+import { merke } from '../../core/diagnose.js';
 
 export const titel = 'Normalverteilung';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -24,6 +25,14 @@ const SZENEN = [
 
 const nahe = (e, s, tol = 0.006) => { const r = String(e).trim(); const v = zahlWert(r.replace('%', '').trim()) / (r.includes('%') ? 100 : 1); return Number.isFinite(v) && Math.abs(v - s) <= tol; };
 const r4 = (v) => dezTex(v, 4);
+// Eingabe prüfen: ok, sonst erster passender typischer Fehler, sonst allgemeiner Hinweis (mit Zahlendiagnose)
+const pruefeP = (eingabe, soll, faelle, hinweis, tol = 0.006) => {
+  if (nahe(eingabe, soll, tol)) return { ok: true };
+  const r = String(eingabe).trim(), v = zahlWert(r.replace('%', '').trim()) / (r.includes('%') ? 100 : 1);
+  if (Number.isFinite(v)) merke({ art: 'zahl', a: v, b: soll });
+  for (const [x, h] of faelle) if (Number.isFinite(x) && Math.abs(x - soll) > 2 * tol && nahe(eingabe, x, tol)) return { ok: false, hinweis: h };
+  return { ok: false, hinweis };
+};
 
 export function neueAufgabe(stufe) {
   const sz = wahl(SZENEN), mu = wahl(sz.mu), s = wahl(sz.s);
@@ -38,7 +47,13 @@ export function neueAufgabe(stufe) {
       id: 'le', titel: `Höchstens ${b} ${sz.e}`,
       frage: `Berechne \\(P(X \\le ${b})\\).`, markiere: [-Infinity, b],
       eingabe: { art: 'felder', felder: [{ name: 'p', label: `P(X \\le ${b}) \\approx`, vorschau: false }] },
-      pruefe: (w) => (nahe(w.p, P.le) ? { ok: true } : nahe(w.p, 1 - P.le) ? { ok: false, hinweis: 'Das ist die Gegenwahrscheinlichkeit \\(P(X > b)\\).' } : { ok: false, hinweis: `Taschenrechner: normalcdf bzw. \\(\\Phi\\left(\\frac{${b} - ${mu}}{${s}}\\right)\\).` }),
+      pruefe: (w) => pruefeP(w.p, P.le, [
+        [1 - P.le, 'Das ist die Gegenwahrscheinlichkeit \\(P(X > b)\\).'],
+        [(b - mu) / s, 'Das ist der z-Wert. Die Wahrscheinlichkeit ist \\(\\Phi(z)\\).'],
+        [Phi(b - mu), 'Vor dem Nachschlagen standardisieren: \\(z = \\frac{b - \\mu}{\\sigma}\\) – auch durch \\(\\sigma\\) teilen.'],
+        [Phi((b - mu) / (s * s)), 'Beim Standardisieren wird durch \\(\\sigma\\) geteilt, nicht durch \\(\\sigma^2\\).'],
+        [Phi(-(b - mu) / s), 'Das Vorzeichen von \\(z\\) ist vertauscht: \\(z = \\frac{b - \\mu}{\\sigma}\\) (obere Grenze minus Mittelwert).'],
+      ], `Taschenrechner: normalcdf bzw. \\(\\Phi\\left(\\frac{${b} - ${mu}}{${s}}\\right)\\).`),
       tipps: [`\\(z = \\frac{${b} - ${mu}}{${s}} = ${dezTex((b - mu) / s, 2)}\\)`, '\\(P(X \\le b) = \\Phi(z)\\)'],
       loesung: `\\(\\Phi\\left(${dezTex((b - mu) / s, 2)}\\right) \\approx ${r4(P.le)}\\)`, loesungWert: true, zusammenfassung: () => `\\(P(X \\le ${b}) \\approx ${r4(P.le)}\\)`,
     }),
@@ -46,31 +61,59 @@ export function neueAufgabe(stufe) {
       id: 'ge', titel: `Mindestens ${a} ${sz.e}`,
       frage: `Berechne \\(P(X \\ge ${a})\\).`, markiere: [a, Infinity],
       eingabe: { art: 'felder', felder: [{ name: 'p', label: `P(X \\ge ${a}) \\approx`, vorschau: false }] },
-      pruefe: (w) => (nahe(w.p, P.ge) ? { ok: true } : nahe(w.p, 1 - P.ge) ? { ok: false, hinweis: 'Noch von 1 abziehen: \\(P(X \\ge a) = 1 - P(X < a)\\).' } : { ok: false, hinweis: '\\(1 - \\Phi\\left(\\frac{a - \\mu}{\\sigma}\\right)\\)' }),
-      tipps: ['Gegenereignis: \\(P(X \\ge a) = 1 - P(X \\le a)\\) – bei stetigen Größen ist \\(P(X = a) = 0\\).'],
+      pruefe: (w) => pruefeP(w.p, P.ge, [
+        [1 - P.ge, 'Noch von 1 abziehen: \\(P(X \\ge a) = 1 - P(X < a)\\).'],
+        [(a - mu) / s, 'Das ist der z-Wert. Die Wahrscheinlichkeit ist \\(1 - \\Phi(z)\\).'],
+        [Phi(-(a - mu) / s), 'Das ist \\(\\Phi(-z)\\). Das gilt zwar (Symmetrie), aber \\(z\\) muss mit dem richtigen Vorzeichen \\(\\frac{a - \\mu}{\\sigma}\\) berechnet werden.'],
+        [1 - Phi(a - mu), 'Vor dem Nachschlagen standardisieren: \\(z = \\frac{a - \\mu}{\\sigma}\\) – auch durch \\(\\sigma\\) teilen.'],
+      ], '\\(1 - \\Phi\\left(\\frac{a - \\mu}{\\sigma}\\right)\\)'),
+      tipps: ['Gegenereignis: \\(P(X \\ge a) = 1 - P(X \\le a)\\) – bei stetigen Größen ist \\(P(X = a) = 0\\).', `\\(z = \\frac{${a} - ${mu}}{${s}} = ${dezTex((a - mu) / s, 2)}\\), dann \\(1 - \\Phi(z)\\).`],
       loesung: `\\(1 - \\Phi\\left(${dezTex((a - mu) / s, 2)}\\right) \\approx ${r4(P.ge)}\\)`, loesungWert: true, zusammenfassung: () => `\\(P(X \\ge ${a}) \\approx ${r4(P.ge)}\\)`,
     }),
     zw: () => ({
       id: 'zw', titel: `Zwischen ${a} und ${b} ${sz.e}`,
       frage: `Berechne \\(P(${a} \\le X \\le ${b})\\).`, markiere: [a, b],
       eingabe: { art: 'felder', felder: [{ name: 'p', label: `P(${a} \\le X \\le ${b}) \\approx`, vorschau: false }] },
-      pruefe: (w) => (nahe(w.p, P.zw) ? { ok: true } : nahe(w.p, P.le) ? { ok: false, hinweis: `Noch \\(P(X \\le ${a})\\) abziehen.` } : { ok: false, hinweis: '\\(\\Phi(z_b) - \\Phi(z_a)\\)' }),
-      tipps: ['\\(P(a \\le X \\le b) = \\Phi\\left(\\frac{b - \\mu}{\\sigma}\\right) - \\Phi\\left(\\frac{a - \\mu}{\\sigma}\\right)\\)'],
+      pruefe: (w) => pruefeP(w.p, P.zw, [
+        [P.le, `Noch \\(P(X \\le ${a})\\) abziehen.`],
+        [1 - P.zw, 'Das ist die Wahrscheinlichkeit außerhalb des Bereichs. Gesucht ist die Wahrscheinlichkeit dazwischen.'],
+        [Phi((a - mu) / s), `Das ist nur \\(P(X \\le ${a})\\). Gesucht ist die Wahrscheinlichkeit zwischen den Grenzen: \\(\\Phi(z_b) - \\Phi(z_a)\\).`],
+        [Phi((b - mu) / s) + Phi((a - mu) / s), 'Die untere Wahrscheinlichkeit wird abgezogen, nicht addiert: \\(\\Phi(z_b) - \\Phi(z_a)\\).'],
+        [2 * Phi((b - a) / (2 * s)) - 1, 'Dieser Ansatz gilt nur für Intervalle, die symmetrisch um \\(\\mu\\) liegen. Hier beide Grenzen einzeln standardisieren.'],
+      ], '\\(\\Phi(z_b) - \\Phi(z_a)\\)'),
+      tipps: ['\\(P(a \\le X \\le b) = \\Phi\\left(\\frac{b - \\mu}{\\sigma}\\right) - \\Phi\\left(\\frac{a - \\mu}{\\sigma}\\right)\\)', `\\(z_a = \\frac{${a} - ${mu}}{${s}}\\), \\(z_b = \\frac{${b} - ${mu}}{${s}}\\) – beide Grenzen einzeln standardisieren.`],
       loesung: `\\(\\Phi(${dezTex((b - mu) / s, 2)}) - \\Phi(${dezTex((a - mu) / s, 2)}) \\approx ${r4(P.zw)}\\)`, loesungWert: true, zusammenfassung: () => `\\(P(${a} \\le X \\le ${b}) \\approx ${r4(P.zw)}\\)`,
     }),
     sig: () => ({
       id: 'sig', titel: `${k}σ-Umgebung`,
       frage: `Wie groß ist die Wahrscheinlichkeit, dass \\(X\\) höchstens \\(${k}\\sigma\\) von \\(\\mu\\) abweicht, also zwischen \\(${mu - k * s}\\) und \\(${mu + k * s}\\) liegt?`, markiere: [mu - k * s, mu + k * s],
       eingabe: { art: 'felder', felder: [{ name: 'p', label: 'P \\approx', vorschau: false }] },
-      pruefe: (w) => (nahe(w.p, P.sig, 0.006) ? { ok: true } : { ok: false, hinweis: 'Sigma-Regeln: \\(1\\sigma \\approx 68{,}3\\,\\%\\), \\(2\\sigma \\approx 95{,}4\\,\\%\\).' }),
-      tipps: ['Sigma-Regeln merken: 68,3 %, 95,4 %, 99,7 %.'],
+      pruefe: (w) => pruefeP(w.p, P.sig, [
+        [Phi(k), 'Das ist nur die Fläche bis \\(\\mu + k\\sigma\\) (einseitig). Die Umgebung reicht nach beiden Seiten von \\(\\mu\\).'],
+        [Phi(k) - 0.5, 'Das ist nur die Hälfte (von \\(\\mu\\) bis \\(\\mu + k\\sigma\\)). Die Umgebung reicht nach beiden Seiten.'],
+        [Phi(3 - k) - Phi(-(3 - k)), `Hier ist mit einem anderen Faktor gerechnet worden. Die Grenzen liegen bei \\(\\mu \\pm ${k}\\sigma\\).`],
+        [Phi(3) - Phi(-3), `Das ist die \\(3\\sigma\\)-Umgebung. Hier geht es um \\(${k}\\sigma\\).`],
+        [1 - P.sig, 'Das ist die Wahrscheinlichkeit außerhalb der Umgebung. Gesucht ist die Wahrscheinlichkeit innerhalb.'],
+      ], 'Sigma-Regeln: \\(1\\sigma \\approx 68{,}3\\,\\%\\), \\(2\\sigma \\approx 95{,}4\\,\\%\\).'),
+      tipps: ['Sigma-Regeln merken: 68,3 %, 95,4 %, 99,7 %.', `Die Grenzen \\(${mu - k * s}\\) und \\(${mu + k * s}\\) liegen \\(${k}\\)-mal \\(\\sigma = ${s}\\) von \\(\\mu = ${mu}\\) entfernt – welche Sigma-Regel passt dazu?`],
       loesung: `\\(P \\approx ${r4(P.sig)}\\)`, loesungWert: true, zusammenfassung: () => `\\(P(|X - \\mu| \\le ${k}\\sigma) \\approx ${r4(P.sig)}\\)`,
     }),
     quantil: () => ({
       id: 'quantil', titel: 'Grenze gesucht',
       frage: `Welcher Wert wird von ${Math.round(pz * 100)} % nicht überschritten? Bestimme \\(c\\) mit \\(P(X \\le c) = ${dezTex(pz, 2)}\\).`, markiere: [-Infinity, q],
       eingabe: { art: 'felder', felder: [{ name: 'c', label: 'c \\approx', nach: `\\text{ ${sz.e}}`, vorschau: false }] },
-      pruefe: (w) => { const v = zahlWert(w.c); return Math.abs(v - q) <= 0.06 ? { ok: true } : Math.abs(v - (2 * mu - q)) <= 0.06 ? { ok: false, hinweis: 'Die Grenze liegt oberhalb von \\(\\mu\\), da mehr als die Hälfte darunter liegt.' } : { ok: false, hinweis: 'Inverse Normalverteilung (invNorm) oder \\(c = \\mu + z \\cdot \\sigma\\).' }; },
+      pruefe: (w) => {
+        const v = zahlWert(w.c), zq = PhiInv(pz);
+        if (Math.abs(v - q) <= 0.06) return { ok: true };
+        if (Number.isFinite(v)) merke({ art: 'zahl', a: v, b: q });
+        const fall = (x, h) => (Math.abs(v - x) <= 0.06 && Math.abs(x - q) > 0.12 ? { ok: false, hinweis: h } : null);
+        return fall(2 * mu - q, 'Die Grenze liegt oberhalb von \\(\\mu\\), da mehr als die Hälfte darunter liegt.')
+          || fall(zq, 'Das ist nur der z-Wert. Zurückrechnen: \\(c = \\mu + z \\cdot \\sigma\\).')
+          || fall(mu + zq, 'Der z-Wert muss noch mit \\(\\sigma\\) multipliziert werden: \\(c = \\mu + z \\cdot \\sigma\\).')
+          || fall(zq * s, 'Es fehlt noch \\(\\mu\\): \\(c = \\mu + z \\cdot \\sigma\\).')
+          || fall(mu + zq * s * s, 'Mit \\(\\sigma\\) multiplizieren, nicht mit \\(\\sigma^2\\).')
+          || { ok: false, hinweis: 'Inverse Normalverteilung (invNorm) oder \\(c = \\mu + z \\cdot \\sigma\\).' };
+      },
       tipps: [`\\(\\Phi(z) = ${dezTex(pz, 2)} \\Rightarrow z \\approx ${dezTex(PhiInv(pz), 3)}\\)`, '\\(c = \\mu + z \\cdot \\sigma\\)'],
       loesung: `\\(c = ${mu} + ${dezTex(PhiInv(pz), 3)} \\cdot ${s} \\approx ${dezTex(q, 2)}\\)`, loesungWert: true, zusammenfassung: () => `\\(c \\approx ${dezTex(q, 2)}\\text{ ${sz.e}}\\)`,
     }),

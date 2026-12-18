@@ -16,6 +16,8 @@ const wurzel = (q) => {
   for (let f = Math.floor(Math.sqrt(q)); f > 1; f--) if (q % (f * f) === 0) { a = f; b = q / (f * f); break; }
   return b === 1 ? `${a}` : `${a > 1 ? a : ''}\\sqrt{${b}}`;
 };
+const fa = (soll, v, hinweis) => (Math.abs(v - soll) > 0.02 ? [{ werte: [v], hinweis }] : []);
+const nullSchritt = (s, hinweis) => { const p = s.pruefe; s.pruefe = (w) => { const r = p(w); return r.ok ? r : { ok: false, hinweis }; }; return s; };
 const FARBE = { a: '#2563eb', b: '#e11d48', c: '#0d9488', n: '#d97706' };
 
 function nSchritt(a, b, n) {
@@ -23,9 +25,11 @@ function nSchritt(a, b, n) {
   return zahlSchritt({
     id: 'n', titel: 'Vektorprodukt', frage: 'Berechne \\(\\vec{n} = \\vec{a} \\times \\vec{b}\\).',
     felder: [{ label: 'n_1 =', soll: n[0] }, { label: 'n_2 =', soll: n[1] }, { label: 'n_3 =', soll: n[2] }],
-    tipps: ['\\(\\vec{a} \\times \\vec{b} = \\begin{pmatrix} a_2b_3 - a_3b_2 \\\\ a_3b_1 - a_1b_3 \\\\ a_1b_2 - a_2b_1 \\end{pmatrix}\\)', 'Merkhilfe: Für \\(n_1\\) die erste Zeile abdecken und „über Kreuz“ rechnen, für \\(n_2\\) die zweite (mit vertauschter Reihenfolge) usw.'],
+    tipps: ['\\(\\vec{a} \\times \\vec{b} = \\begin{pmatrix} a_2b_3 - a_3b_2 \\\\ a_3b_1 - a_1b_3 \\\\ a_1b_2 - a_2b_1 \\end{pmatrix}\\)', 'Merkhilfe: Für \\(n_1\\) die erste Zeile abdecken und „über Kreuz“ rechnen, für \\(n_2\\) die zweite (mit vertauschter Reihenfolge) usw.', `Erste Koordinate: \\(n_1 = ${zeile(1, 2)}\\). Die weiteren folgen zyklisch (2, 3, 1).`],
     loesung: `\\(\\vec{n} = \\begin{pmatrix} ${zeile(1, 2)} \\\\ ${zeile(2, 0)} \\\\ ${zeile(0, 1)} \\end{pmatrix} = ${vt(n)}\\)`,
-    falsch: [{ werte: n.map((x) => -x), hinweis: 'Das ist \\(\\vec{b} \\times \\vec{a}\\) – die Reihenfolge vertauscht das Vorzeichen.' }],
+    falsch: [{ werte: n.map((x) => -x), hinweis: 'Das ist \\(\\vec{b} \\times \\vec{a}\\) – die Reihenfolge vertauscht das Vorzeichen.' },
+      ...(n[1] !== 0 ? [{ werte: [n[0], -n[1], n[2]], hinweis: 'Die mittlere Koordinate stimmt im Vorzeichen nicht: Es ist \\(n_2 = a_3b_1 - a_1b_3\\) – die Reihenfolge ist gegenüber \\(n_1\\) und \\(n_3\\) vertauscht.' }] : []),
+      ...(a.map((x, i) => x * b[i]).some((x, i) => x !== n[i]) ? [{ werte: a.map((x, i) => x * b[i]), hinweis: 'Das ist das koordinatenweise Produkt. Das Vektorprodukt wird „über Kreuz“ gebildet, z. B. \\(n_1 = a_2b_3 - a_3b_2\\).' }] : [])],
   });
 }
 
@@ -49,7 +53,7 @@ function leicht() {
   return mitRaum(folge({
     text: 'Gegeben sind zwei Vektoren.', tex: [`\\vec{a} = ${vt(a)}`, `\\vec{b} = ${vt(b)}`],
     schritte: [nSchritt(a, b, n),
-      zahlSchritt({ id: 'p', titel: 'Probe', frage: 'Prüfe mit dem Skalarprodukt, dass \\(\\vec{n}\\) senkrecht auf beiden Vektoren steht.', felder: [{ label: '\\vec{a} \\cdot \\vec{n} =', soll: 0 }, { label: '\\vec{b} \\cdot \\vec{n} =', soll: 0 }], tipps: ['\\(\\vec{a} \\cdot \\vec{n} = a_1n_1 + a_2n_2 + a_3n_3\\)'], loesung: `\\(${a.map((x, i) => `${k(x)} \\cdot ${k(n[i])}`).join(' + ')} = 0\\) und ebenso für \\(\\vec{b}\\) – beide Skalarprodukte sind 0.` }),
+      nullSchritt(zahlSchritt({ id: 'p', titel: 'Probe', frage: 'Prüfe mit dem Skalarprodukt, dass \\(\\vec{n}\\) senkrecht auf beiden Vektoren steht.', felder: [{ label: '\\vec{a} \\cdot \\vec{n} =', soll: 0 }, { label: '\\vec{b} \\cdot \\vec{n} =', soll: 0 }], tipps: ['\\(\\vec{a} \\cdot \\vec{n} = a_1n_1 + a_2n_2 + a_3n_3\\)', `Setze ein: \\(${a.map((x, i) => `${k(x)} \\cdot ${k(n[i])}`).join(' + ')}\\). Rechne dann genauso mit \\(\\vec{b}\\).`], loesung: `\\(${a.map((x, i) => `${k(x)} \\cdot ${k(n[i])}`).join(' + ')} = 0\\) und ebenso für \\(\\vec{b}\\) – beide Skalarprodukte sind 0.` }), 'Beim Vektorprodukt muss jeweils \\(0\\) herauskommen, denn \\(\\vec{n}\\) steht senkrecht auf beiden Vektoren. Rechne das Skalarprodukt noch einmal nach (Vorzeichen!) – oder prüfe \\(\\vec{n}\\) aus dem ersten Schritt.'),
     ],
   }), [pfeil(a, 'a'), pfeil(b, 'b'), pfeil(kurz(n), 'n', 'n')]);
 }
@@ -59,8 +63,8 @@ function mittel() {
   return mitRaum(folge({
     text: 'Die Vektoren \\(\\vec{a}\\) und \\(\\vec{b}\\) spannen ein Parallelogramm auf. Ergebnisse auf zwei Nachkommastellen (oder exakt).', tex: [`\\vec{a} = ${vt(a)}`, `\\vec{b} = ${vt(b)}`],
     schritte: [nSchritt(a, b, n),
-      zahlSchritt({ id: 'P', titel: 'Parallelogramm', frage: 'Wie groß ist der Flächeninhalt des Parallelogramms?', felder: [{ label: 'A_P =', soll: l }], tipps: ['\\(A_P = |\\vec{a} \\times \\vec{b}|\\)', `\\(\\sqrt{${n.map((x) => (x < 0 ? `(${x})^2` : `${x}^2`)).join(' + ')}}\\)`], loesung: `\\(A_P = \\sqrt{${q}} = ${wurzel(q)} \\approx ${dezTex(l, 2)}\\)`, falsch: [{ werte: [q], hinweis: 'Noch die Wurzel ziehen.' }] }),
-      zahlSchritt({ id: 'D', titel: 'Dreieck', frage: 'Wie groß ist der Flächeninhalt des Dreiecks, das \\(\\vec{a}\\) und \\(\\vec{b}\\) aufspannen?', felder: [{ label: 'A_D =', soll: l / 2 }], tipps: ['Das Dreieck ist das halbe Parallelogramm.'], loesung: `\\(A_D = \\frac{1}{2}|\\vec{a} \\times \\vec{b}| \\approx ${dezTex(l / 2, 2)}\\)`, falsch: [{ werte: [l], hinweis: 'Das ist das Parallelogramm – das Dreieck ist halb so groß.' }] }),
+      zahlSchritt({ id: 'P', titel: 'Parallelogramm', frage: 'Wie groß ist der Flächeninhalt des Parallelogramms?', felder: [{ label: 'A_P =', soll: l }], tipps: ['\\(A_P = |\\vec{a} \\times \\vec{b}|\\)', `\\(\\sqrt{${n.map((x) => (x < 0 ? `(${x})^2` : `${x}^2`)).join(' + ')}}\\)`], loesung: `\\(A_P = \\sqrt{${q}} = ${wurzel(q)} \\approx ${dezTex(l, 2)}\\)`, falsch: [{ werte: [q], hinweis: 'Noch die Wurzel ziehen.' }, ...fa(l, Math.hypot(...a) * Math.hypot(...b), 'Das ist \\(|\\vec{a}| \\cdot |\\vec{b}|\\) – das wäre die Fläche nur bei einem rechten Winkel. Allgemein gilt \\(A_P = |\\vec{a} \\times \\vec{b}|\\) (mit \\(\\sin\\)).'), ...fa(l, n.reduce((s, x) => s + Math.abs(x), 0), 'Der Betrag eines Vektors ist keine Summe der Koordinaten: jede Koordinate quadrieren, addieren, dann die Wurzel ziehen.')] }),
+      zahlSchritt({ id: 'D', titel: 'Dreieck', frage: 'Wie groß ist der Flächeninhalt des Dreiecks, das \\(\\vec{a}\\) und \\(\\vec{b}\\) aufspannen?', felder: [{ label: 'A_D =', soll: l / 2 }], tipps: ['Das Dreieck ist das halbe Parallelogramm.', `\\(A_D = \\frac{1}{2} \\cdot \\sqrt{${q}}\\) – erst die Wurzel ziehen, dann halbieren.`], loesung: `\\(A_D = \\frac{1}{2}|\\vec{a} \\times \\vec{b}| \\approx ${dezTex(l / 2, 2)}\\)`, falsch: [{ werte: [l], hinweis: 'Das ist das Parallelogramm – das Dreieck ist halb so groß.' }, ...fa(l / 2, q / 2, 'Du hast halbiert, aber die Wurzel vergessen: \\(A_D = \\frac{1}{2}\\sqrt{n_1^2 + n_2^2 + n_3^2}\\).')] }),
     ],
   }), [{ art: 'dreieck', ecken: [[0, 0, 0], a, b], farbe: '#7c3aed', nach: 'D' }, pfeil(a, 'a'), pfeil(b, 'b'), pfeil(kurz(n), 'n', 'n')]);
 }
@@ -72,10 +76,10 @@ function schwer() {
   return mitRaum(folge({
     text: `Die Vektoren \\(\\vec{a}\\), \\(\\vec{b}\\), \\(\\vec{c}\\) spannen einen Spat (Parallelepiped) auf.`, tex: [`\\vec{a} = ${vt(a)}`, `\\vec{b} = ${vt(b)}`, `\\vec{c} = ${vt(c)}`],
     schritte: [nSchritt(a, b, n),
-      zahlSchritt({ id: 's', titel: 'Spatprodukt', frage: 'Berechne das Spatprodukt \\((\\vec{a} \\times \\vec{b}) \\cdot \\vec{c}\\).', felder: [{ label: '(\\vec{a} \\times \\vec{b}) \\cdot \\vec{c} =', soll: s }], tipps: ['Skalarprodukt von \\(\\vec{n}\\) mit \\(\\vec{c}\\).'], loesung: `\\(${n.map((x, i) => `${k(x)} \\cdot ${k(c[i])}`).join(' + ')} = ${s}\\)` }),
+      zahlSchritt({ id: 's', titel: 'Spatprodukt', frage: 'Berechne das Spatprodukt \\((\\vec{a} \\times \\vec{b}) \\cdot \\vec{c}\\).', felder: [{ label: '(\\vec{a} \\times \\vec{b}) \\cdot \\vec{c} =', soll: s }], tipps: ['Skalarprodukt von \\(\\vec{n}\\) mit \\(\\vec{c}\\).', `Setze ein: \\(${n.map((x, i) => `${k(x)} \\cdot ${k(c[i])}`).join(' + ')}\\). Das Ergebnis ist eine Zahl und darf negativ sein.`], loesung: `\\(${n.map((x, i) => `${k(x)} \\cdot ${k(c[i])}`).join(' + ')} = ${s}\\)`, falsch: [...fa(s, Math.abs(s), 'Das Spatprodukt kann negativ sein – den Betrag nimmst du erst beim Volumen.')] }),
       zahlSchritt({ id: 'V', titel: 'Volumen', frage: pyr ? 'Wie groß ist das Volumen der dreiseitigen Pyramide (Tetraeder), die von den drei Vektoren aufgespannt wird?' : 'Wie groß ist das Volumen des Spats?', felder: [{ label: 'V =', soll: pyr ? V / 6 : V }],
-        tipps: [pyr ? '\\(V = \\frac{1}{6}|(\\vec{a} \\times \\vec{b}) \\cdot \\vec{c}|\\)' : '\\(V = |(\\vec{a} \\times \\vec{b}) \\cdot \\vec{c}|\\) – der Betrag, ein Volumen ist nie negativ.'], loesung: pyr ? `\\(V = \\frac{1}{6} \\cdot ${V} ${Number.isInteger(V / 6) ? '=' : '\\approx'} ${dezTex(V / 6, 2)}\\)` : `\\(V = |${s}| = ${V}\\)`,
-        falsch: pyr ? [{ werte: [V], hinweis: 'Das ist der ganze Spat – die Pyramide hat ein Sechstel davon.' }, { werte: [V / 3], hinweis: 'Für die dreiseitige Pyramide: ein Sechstel des Spats (halbe Grundfläche, mal ein Drittel).' }] : [{ werte: [s], hinweis: 'Ein Volumen ist nie negativ – den Betrag nehmen.' }] }),
+        tipps: pyr ? ['\\(V = \\frac{1}{6}|(\\vec{a} \\times \\vec{b}) \\cdot \\vec{c}|\\)', `Nimm das Spatprodukt aus dem letzten Schritt (\\(${s}\\)), bilde den Betrag und teile durch 6.`] : ['\\(V = |(\\vec{a} \\times \\vec{b}) \\cdot \\vec{c}|\\) – der Betrag, ein Volumen ist nie negativ.', 'Das Volumen ist der Betrag des Spatprodukts aus dem letzten Schritt – hier ist nichts mehr zu teilen.'], loesung: pyr ? `\\(V = \\frac{1}{6} \\cdot ${V} ${Number.isInteger(V / 6) ? '=' : '\\approx'} ${dezTex(V / 6, 2)}\\)` : `\\(V = |${s}| = ${V}\\)`,
+        falsch: pyr ? [{ werte: [V], hinweis: 'Das ist der ganze Spat – die Pyramide hat ein Sechstel davon.' }, { werte: [V / 3], hinweis: 'Für die dreiseitige Pyramide: ein Sechstel des Spats (halbe Grundfläche, mal ein Drittel).' }, ...fa(V / 6, V / 2, 'Das ist nur die halbe Grundfläche. Bei der Pyramide kommt der Faktor \\(\\frac{1}{3}\\) dazu: insgesamt \\(\\frac{1}{6}\\).')] : [...fa(V, s, 'Ein Volumen ist nie negativ – den Betrag nehmen.'), ...fa(V, V / 6, 'Das wäre das Volumen der dreiseitigen Pyramide. Gefragt ist der ganze Spat.')] }),
     ],
   }), [pfeil(a, 'a'), pfeil(b, 'b'), pfeil(c, 'c'), pfeil(kurz(n), 'n', 'n')]);
 }

@@ -51,8 +51,16 @@ export function neueAufgabe(stufe) {
       id: 'ns', titel: zwischen ? 'Schnittstellen' : 'Nullstellen',
       frage: zwischen ? 'Wo schneiden sich die Graphen? Setze \\(f(x) = g(x)\\).' : 'Bestimme die Nullstellen – sie sind die Grenzen der Fläche.',
       eingabe: { art: 'menge', variable: 'x' },
-      pruefe: (w) => pruefeMenge(w, L),
-      tipps: zwischen ? ['\\(f(x) - g(x) = 0\\) mit der pq-Formel lösen.'] : [stufe === 'leicht' ? 'Quadratische Gleichung: pq-Formel.' : 'Nullstelle raten, dann Polynomdivision.'],
+      pruefe: (w) => pruefeMenge(w, L, (ws) => {
+        const v = (ws || []).map(zahlWert);
+        if (v.length && v.every(Number.isFinite) && L.some((z) => z.wert !== 0) && v.length === L.length
+          && L.every((z) => v.some((u) => Math.abs(u + z.wert) < 1e-6)) && !L.every((z) => v.some((u) => Math.abs(u - z.wert) < 1e-6))) return 'Die Vorzeichen sind vertauscht. Prüfe bei der pq-Formel bzw. beim Auflösen: \\(-\\frac{p}{2}\\) und \\(x - x_0 = 0 \\Rightarrow x = x_0\\).';
+        if (zwischen && v.length && v.every((u) => Math.abs(u) < 1e-9)) return 'Bring beide Funktionsterme auf eine Seite: \\(f(x) - g(x) = 0\\), und fasse zusammen.';
+        return null;
+      }),
+      tipps: zwischen ? ['\\(f(x) - g(x) = 0\\) mit der pq-Formel lösen.', `Rechne \\(${f.tex()} - (${A.g.tex()}) = 0\\), fasse zusammen und teile durch den Faktor vor \\(x^2\\), falls er nicht 1 ist. Dann pq-Formel.`]
+        : stufe === 'leicht' ? ['Quadratische Gleichung: pq-Formel.', `Löse \\(${f.tex()} = 0\\)${f.leit.eq(1) ? '' : ` – teile zuerst durch \\(${f.leit.tex()}\\), damit vor \\(x^2\\) eine 1 steht`}. Dann \\(p\\) und \\(q\\) ablesen.`]
+          : ['Nullstelle raten, dann Polynomdivision.', 'Probiere kleine ganze Zahlen (\\(\\pm 1, \\pm 2, \\pm 3 \\dots\\)) in \\(f(x)\\) ein. Mit einer Nullstelle \\(x_1\\) teilst du durch \\((x - x_1)\\); den Rest löst du mit der pq-Formel.'],
       loesung: mengeTex(L), loesungWert: true, zusammenfassung: () => mengeTex(L),
     }),
     d: () => ({
@@ -62,9 +70,13 @@ export function neueAufgabe(stufe) {
       pruefe: (w) => {
         if (termGleich(w.d, d.toString()) || termGleich(w.d, d.mal(-1).toString())) return { ok: true };
         if (termGleich(w.d, f.add(A.g).toString())) return { ok: false, hinweis: 'Minus – die ganze Gerade abziehen.' };
+        const [g0, g1] = [A.g.koef(0), A.g.koef(1)];
+        if (termGleich(w.d, f.add(new Polynom([g0, g1.neg()])).toString())) return { ok: false, hinweis: 'Das Minus gilt für die ganze Klammer: Auch das Absolutglied von \\(g\\) wird abgezogen (Vorzeichen drehen sich um).' };
+        if (termGleich(w.d, f.add(new Polynom([0, g1.neg()])).toString())) return { ok: false, hinweis: 'Es fehlt noch das Absolutglied von \\(g\\): Es muss auch abgezogen werden.' };
+        if (termGleich(w.d, f.add(new Polynom([g0.neg()])).toString())) return { ok: false, hinweis: 'Es fehlt noch der \\(x\\)-Term von \\(g\\): Er muss auch abgezogen werden.' };
         return { ok: false, hinweis: 'Klammern setzen: \\(f(x) - (mx + n)\\).' };
       },
-      tipps: [`\\(${f.tex()} - (${A.g.tex()})\\)`],
+      tipps: [`\\(${f.tex()} - (${A.g.tex()})\\)`, 'Ein Minus vor der Klammer dreht beide Vorzeichen in der Klammer um. Danach gleiche Potenzen von \\(x\\) zusammenfassen.'],
       loesung: `\\(d(x) = ${d.tex()}\\)`, loesungWert: true, zusammenfassung: () => `\\(d(x) = ${d.tex()}\\)`,
     }),
     F: () => ({
@@ -74,9 +86,11 @@ export function neueAufgabe(stufe) {
       pruefe: (w) => {
         if (stammGleich(w.F, F.toString()) || (zwischen && stammGleich(w.F, F.mal(-1).toString()))) return { ok: true };
         if (termGleich(w.F, d.ableitung().toString())) return { ok: false, hinweis: 'Das ist die Ableitung.' };
+        if (!d.koef(0).null && stammGleich(w.F, new Polynom([d.koef(0), 0, ...F.k.slice(2)]).toString())) return { ok: false, hinweis: 'Auch das Absolutglied wird aufgeleitet: Aus einer Zahl \\(c\\) wird \\(c \\cdot x\\).' };
+        if (stammGleich(w.F, new Polynom([0, ...d.k]).toString())) return { ok: false, hinweis: 'Du hast den Exponenten erhöht, aber nicht durch den neuen Exponenten geteilt.' };
         return { ok: false, hinweis: '\\(x^n \\to \\frac{1}{n+1}x^{n+1}\\)' };
       },
-      tipps: ['Exponent um 1 erhöhen, durch den neuen Exponenten teilen.'],
+      tipps: ['Exponent um 1 erhöhen, durch den neuen Exponenten teilen.', `Gehe Summand für Summand vor (der höchste Exponent ist \\(x^{${d.grad}}\\)): \\(a x^n \\to \\frac{a}{n+1}x^{n+1}\\). Eine Zahl \\(c\\) ohne \\(x\\) wird zu \\(c \\cdot x\\).`],
       loesung: `\\(${dName === 'd' ? 'D' : 'F'}(x) = ${F.tex()}\\)`, loesungWert: true, zusammenfassung: () => `\\(${dName === 'd' ? 'D' : 'F'}(x) = ${F.tex()}\\)`,
     }),
     ...Object.fromEntries(teilI.map((I, i) => [`I${i}`, () => ({
@@ -86,9 +100,18 @@ export function neueAufgabe(stufe) {
       pruefe: (w) => {
         if (nahe(w.I, I.wert) || (zwischen && nahe(w.I, -I.wert))) return { ok: true };
         if (nahe(w.I, -I.wert)) return { ok: false, hinweis: 'Vorzeichen: obere Grenze minus untere Grenze.' };
+        const Fa = F.wert(r[i]), Fb = F.wert(r[i + 1]);
+        const fehler = [
+          [Fb, 'Du hast nur die obere Grenze eingesetzt. Es gilt \\(F(b) - F(a)\\): Die untere Grenze muss abgezogen werden.'],
+          [-Fa, 'Du hast nur die untere Grenze eingesetzt. Es gilt \\(F(b) - F(a)\\).'],
+          [Fb + Fa, 'Die Werte an den Grenzen werden subtrahiert, nicht addiert: \\(F(b) - F(a)\\).'],
+          [d.wert(r[i + 1]) - d.wert(r[i]), `Die Grenzen gehören in die Stammfunktion \\(${dName === 'd' ? 'D' : 'F'}\\), nicht in \\(${dName}\\) selbst.`],
+          ...(zwischen ? [[integral(f, r[i], r[i + 1]).wert, 'Integriert wird die Differenzfunktion \\(d = f - g\\), nicht \\(f\\) allein.']] : []),
+        ];
+        for (const [v, h] of fehler) if (Math.abs(v - I.wert) > 0.011 && !(zwischen && Math.abs(v + I.wert) <= 0.011) && nahe(w.I, v)) return { ok: false, hinweis: h };
         return { ok: false, hinweis: `\\(F(${r[i + 1]}) - F(${r[i] < 0 ? `(${r[i]})` : r[i]})\\)` };
       },
-      tipps: [`\\(\\left[F(x)\\right]_{${r[i]}}^{${r[i + 1]}} = F(${r[i + 1]}) - F(${r[i]})\\)`],
+      tipps: [`\\(\\left[F(x)\\right]_{${r[i]}}^{${r[i + 1]}} = F(${r[i + 1]}) - F(${r[i]})\\)`, `Berechne \\(F(${r[i + 1]})\\) und \\(F(${r[i]})\\) einzeln${r[i] < 0 || r[i + 1] < 0 ? ' (negative Zahlen in Klammern einsetzen)' : ''} und ziehe dann ab: obere Grenze minus untere Grenze.`],
       loesung: `\\(${wertTex(I)}\\)`, loesungWert: true, zusammenfassung: () => `\\(\\int_{${r[i]}}^{${r[i + 1]}} = ${wertTex(I)}\\)`,
     })])),
     A: () => ({
@@ -99,9 +122,11 @@ export function neueAufgabe(stufe) {
         if (nahe(w.A, flaeche.wert)) return { ok: true };
         if (nahe(w.A, -flaeche.wert)) return { ok: false, hinweis: 'Flächen sind nie negativ – nimm den Betrag.' };
         if (teilI.length > 1 && nahe(w.A, Math.abs(gesamtI.wert))) return { ok: false, hinweis: 'Teile unter der x-Achse zählen beim Integral negativ. Addiere die Beträge der Teilintegrale.' };
+        if (teilI.length > 1 && teilI.some((I) => nahe(w.A, I.abs().wert))) return { ok: false, hinweis: 'Das ist nur eine Teilfläche. Die gesuchte Fläche besteht aus allen Teilstücken zwischen den Nullstellen.' };
+        if (zwischen && nahe(w.A, Math.abs(integral(f, r[0], r[r.length - 1]).wert))) return { ok: false, hinweis: 'Für die Fläche zwischen zwei Graphen integrierst du die Differenz \\(f - g\\), nicht \\(f\\) allein.' };
         return { ok: false, hinweis: teilI.length > 1 ? '\\(A = |I_1| + |I_2|\\)' : '\\(A = |I|\\)' };
       },
-      tipps: [teilI.length > 1 ? 'Beträge der Teilintegrale addieren.' : 'Betrag des Integrals.'],
+      tipps: [teilI.length > 1 ? 'Beträge der Teilintegrale addieren.' : 'Betrag des Integrals.', teilI.length > 1 ? 'Ein Teilintegral unter der x-Achse ist negativ. Nimm von jedem Teilintegral den Betrag und addiere erst dann.' : 'Ist das Integral negativ, liegt die Fläche unter der x-Achse. Lass das Minuszeichen weg: Flächeninhalte sind positiv.'],
       loesung: `\\(A = ${wertTex(flaeche)}\\)`, loesungWert: true, zusammenfassung: () => `\\(A = ${wertTex(flaeche)}\\)`,
     }),
   };

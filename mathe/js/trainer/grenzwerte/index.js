@@ -40,11 +40,12 @@ function ganzrational() {
     text: 'Untersuche das Verhalten der Funktion für \\(x \\to \\pm\\infty\\).', tex: `f(x) = ${p.tex()}`,
     schritte: [
       auswahlSchritt({ id: 'leit', titel: 'Entscheidender Summand', frage: 'Welcher Summand bestimmt das Verhalten für sehr große \\(|x|\\)?', optionen: mischen(terme.map((i) => ({ id: `t${i}`, text: `\\(${glied(i)}\\)` }))), soll: `t${n}`,
-        tipps: ['Für große \\(|x|\\) wächst die höchste Potenz am stärksten – der Summand mit dem größten Exponenten gewinnt.'], loesung: `\\(${glied(n)}\\) (höchste Potenz)`, hinweise: { t0: 'Die Konstante bleibt gleich – sie spielt im Unendlichen keine Rolle.' } }),
+        tipps: ['Für große \\(|x|\\) wächst die höchste Potenz am stärksten – der Summand mit dem größten Exponenten gewinnt.', `Die Exponenten von \\(x\\) in den Summanden sind ${terme.map((i) => i).join(', ')}. Nicht der größte Koeffizient entscheidet, sondern der größte Exponent.`], loesung: `\\(${glied(n)}\\) (höchste Potenz)`,
+        hinweise: Object.fromEntries(terme.filter((i) => i !== n).map((i) => [`t${i}`, i === 0 ? 'Die Konstante bleibt gleich – sie spielt im Unendlichen keine Rolle.' : 'Nicht der größte Koeffizient zählt, sondern der größte Exponent: Eine höhere Potenz wächst für große \\(|x|\\) immer schneller.'])) }),
       reihenSchritt({ id: 'lim', titel: 'Grenzverhalten', frage: 'Wohin streben die Funktionswerte?', reihen: [
         { label: '\\(x \\to +\\infty\\)', optionen: optionen(), soll: plus, hinweis: `Vorzeichen des Leitkoeffizienten: \\(${B(0).add(a).tex()}\\).` },
         { label: '\\(x \\to -\\infty\\)', optionen: optionen(), soll: minus, hinweis: `\\(x^{${n}}\\) ist für negative \\(x\\) ${n % 2 ? 'negativ' : 'positiv'} – dann mit dem Vorzeichen von \\(${B(0).add(a).tex()}\\) verrechnen.` },
-      ], tipps: [`Nur \\(${glied(n)}\\) betrachten: Grad ${n} ist ${n % 2 ? 'ungerade' : 'gerade'}, Leitkoeffizient ${av > 0 ? 'positiv' : 'negativ'}.`],
+      ], tipps: [`Nur \\(${glied(n)}\\) betrachten: Grad ${n} ist ${n % 2 ? 'ungerade' : 'gerade'}, Leitkoeffizient ${av > 0 ? 'positiv' : 'negativ'}.`, `Setze im Kopf \\(x = 100\\) und \\(x = -100\\) in \\(x^{${n}}\\) ein: Welches Vorzeichen hat das Ergebnis jeweils? Dann mit dem Vorzeichen von \\(${B(0).add(a).tex()}\\) verrechnen.`],
       loesung: `\\(\\lim\\limits_{x \\to +\\infty} f(x) = ${plus}\\infty,\\quad \\lim\\limits_{x \\to -\\infty} f(x) = ${minus}\\infty\\)` }),
     ],
   });
@@ -65,11 +66,17 @@ function gebrochen() {
     text: 'Untersuche das Verhalten für \\(x \\to \\pm\\infty\\).', tex: `f(x) = ${ftex}`,
     schritte: [
       auswahlSchritt({ id: 'grad', titel: 'Grade vergleichen', frage: 'Vergleiche Zählergrad und Nennergrad.', optionen: [{ id: 'k', text: 'Zählergrad < Nennergrad' }, { id: 'g', text: 'Zählergrad = Nennergrad' }, { id: 'h', text: 'Zählergrad > Nennergrad' }], soll: gleich ? 'g' : 'k',
-        tipps: ['Grad = höchster Exponent von \\(x\\) im Zähler bzw. Nenner.'], loesung: `Zählergrad ${m}, Nennergrad ${kk}` }),
+        tipps: ['Grad = höchster Exponent von \\(x\\) im Zähler bzw. Nenner.', `Im Zähler \\(${Z.tex()}\\) und im Nenner \\(${N.tex()}\\): Lies jeweils den größten Exponenten von \\(x\\) ab (Koeffizienten und Konstanten zählen nicht) und vergleiche.`], loesung: `Zählergrad ${m}, Nennergrad ${kk}`,
+        hinweise: { h: 'Der Grad ist der größte Exponent, nicht die Anzahl der Summanden oder der größte Koeffizient. Der Zähler hat hier nicht die höhere Potenz.', [gleich ? 'k' : 'g']: gleich ? 'Die höchsten Exponenten in Zähler und Nenner sind gleich – dann haben beide denselben Grad.' : 'Die höchsten Exponenten sind verschieden – der Nenner hat die höhere Potenz.' } }),
       auswahlSchritt({ id: 'lim', titel: 'Grenzwert', frage: 'Bestimme \\(\\lim\\limits_{x \\to \\pm\\infty} f(x)\\).', optionen: optionen(ext), soll: gleich && c !== 0 ? 'c' : '0',
-        tipps: [gleich ? 'Gleiche Grade: Quotient der Leitkoeffizienten.' : 'Nenner wächst schneller als der Zähler – der Bruch geht gegen 0.', 'Tipp: Zähler und Nenner durch die höchste Potenz des Nenners teilen.'],
-        loesung: `\\(\\lim\\limits_{x \\to \\pm\\infty} f(x) = ${cTex}\\)`, hinweise: { d: 'Im Unendlichen zählen nur die höchsten Potenzen, nicht die Konstanten.', '+': 'Zählergrad ist nicht größer als Nennergrad – der Bruch bleibt beschränkt.', '-': 'Zählergrad ist nicht größer als Nennergrad – der Bruch bleibt beschränkt.' } }),
-      zahlSchritt({ id: 'asym', titel: 'Waagerechte Asymptote', frage: 'Gib die Gleichung der waagerechten Asymptote an.', felder: [{ label: 'y =', soll: c }], tol: 1e-6, tipps: ['Die Asymptote ist die Gerade \\(y = \\) Grenzwert.'], loesung: `\\(y = ${cTex}\\)` }),
+        tipps: [gleich ? 'Gleiche Grade: Quotient der Leitkoeffizienten.' : 'Nenner wächst schneller als der Zähler – der Bruch geht gegen 0.', gleich ? `Die Leitkoeffizienten sind \\(${Z.leit.tex()}\\) (Zähler) und \\(${N.leit.tex()}\\) (Nenner): Zähler durch Nenner teilen.` : `Teile Zähler und Nenner durch \\(x^{${kk}}\\): Welche Summanden gehen dann gegen 0, welcher bleibt?`, 'Tipp: Zähler und Nenner durch die höchste Potenz des Nenners teilen.'],
+        loesung: `\\(\\lim\\limits_{x \\to \\pm\\infty} f(x) = ${cTex}\\)`, hinweise: { '0': 'Bei gleichen Graden wird der Bruch nicht klein: Er nähert sich dem Quotienten der Leitkoeffizienten.', d: 'Im Unendlichen zählen nur die höchsten Potenzen, nicht die Konstanten.', '+': 'Zählergrad ist nicht größer als Nennergrad – der Bruch bleibt beschränkt.', '-': 'Zählergrad ist nicht größer als Nennergrad – der Bruch bleibt beschränkt.' } }),
+      zahlSchritt({ id: 'asym', titel: 'Waagerechte Asymptote', frage: 'Gib die Gleichung der waagerechten Asymptote an.', felder: [{ label: 'y =', soll: c }], tol: 1e-6, tipps: ['Die Asymptote ist die Gerade \\(y = \\) Grenzwert.', 'Welchen Grenzwert hast du im vorigen Schritt bestimmt? Genau diese Zahl steht rechts vom Gleichheitszeichen – kein \\(x\\), keine Funktionsgleichung.'], loesung: `\\(y = ${cTex}\\)`,
+        falsch: [
+          { werte: [Z.leit.wert / N.leit.wert], hinweis: 'Der Quotient der Leitkoeffizienten gilt nur bei gleichem Grad. Hier wächst der Nenner schneller.' },
+          ...(gleich && N.koef(0).wert ? [{ werte: [Z.koef(0).wert / N.koef(0).wert], hinweis: 'Das ist der Quotient der konstanten Glieder. Im Unendlichen zählen nur die höchsten Potenzen.' }] : []),
+          ...(gleich ? [{ werte: [Z.leit.wert], hinweis: 'Das ist nur der Leitkoeffizient des Zählers – noch durch den Leitkoeffizienten des Nenners teilen.' }] : []),
+        ].filter((x) => Math.abs(x.werte[0] - c) > 1e-6) }),
     ],
   });
   void soll;
@@ -106,15 +113,27 @@ function exponential() {
   const opts = optionen(cVal != null ? [{ id: 'c', text: `\\(${cVal}\\)` }] : []);
   const asymOpt = mischen([{ id: 'y0', text: '\\(y = 0\\)' }, ...(cVal != null ? [{ id: 'yc', text: `\\(y = ${cVal}\\)` }] : [{ id: 'y1', text: '\\(y = 1\\)' }]), { id: 'k', text: 'keine waagerechte Asymptote' }]);
   const asymSoll = asym == null ? 'k' : asym === 0 ? 'y0' : 'yc';
+  const wort = (id) => ({ '+': '\\(+\\infty\\)', '-': '\\(-\\infty\\)', 0: '\\(0\\)', c: `\\(${cVal}\\)` }[id]);
+  const teilTipp = {
+    linexp: 'Zwei Faktoren einzeln untersuchen: Wohin geht \\(e^{-x}\\) für \\(x \\to +\\infty\\) und für \\(x \\to -\\infty\\)? Wohin geht der lineare Faktor?',
+    konst: `Nur \\(e^{x}\\) verändert sich, die Zahl \\(${cVal}\\) bleibt stehen. Wohin geht \\(e^{x}\\) für \\(x \\to +\\infty\\), wohin für \\(x \\to -\\infty\\)?`,
+    x2ex: 'Zwei Faktoren einzeln untersuchen: \\(x^2\\) und \\(e^{x}\\). Bei \\(x \\to -\\infty\\) „kämpfen“ beide gegeneinander – wer gewinnt?',
+    hoch: 'Zähler- und Nennergrad vergleichen: Teile Zähler und Nenner durch \\(x^2\\). Was bleibt vom Bruch für große \\(|x|\\) übrig?',
+  }[art];
+  const asymHinweise = asym == null
+    ? { y0: 'Der Bruch geht nicht gegen 0: Der Zählergrad ist größer als der Nennergrad.', y1: 'Ein fester Grenzwert wie 1 entsteht nur bei gleichem Grad. Hier wächst der Zähler schneller – \\(f(x)\\) wird beliebig groß.' }
+    : asym === 0
+      ? { k: 'Es gibt eine waagerechte Asymptote: Für eine der beiden Richtungen strebt \\(f(x)\\) gegen eine feste Zahl.', y1: 'Die Asymptote liegt dort, wohin \\(f(x)\\) strebt – das ist hier nicht 1.' }
+      : { k: 'Für \\(x \\to -\\infty\\) strebt \\(f(x)\\) gegen eine feste Zahl – das ist eine waagerechte Asymptote.', y0: `Der Summand \\(${cVal}\\) verschiebt den Graphen: Die Asymptote ist nicht die \\(x\\)-Achse, sondern der Grenzwert \\(${cVal}\\).` };
   const a1 = folge({
     text: 'Untersuche das Verhalten für \\(x \\to \\pm\\infty\\).', tex: ftex,
     schritte: [
       reihenSchritt({ id: 'lim', titel: 'Grenzverhalten', frage: 'Wohin streben die Funktionswerte?', reihen: [
         { label: '\\(x \\to +\\infty\\)', optionen: opts, soll: plus, hinweis: tPlus },
         { label: '\\(x \\to -\\infty\\)', optionen: opts, soll: minus, hinweis: tMinus },
-      ], tipps: ['Große Zahlen einsetzen hilft, z. B. \\(x = 100\\) und \\(x = -100\\). Die Exponentialfunktion wächst schneller als jede Potenz.'],
+      ], tipps: ['Große Zahlen einsetzen hilft, z. B. \\(x = 100\\) und \\(x = -100\\). Die Exponentialfunktion wächst schneller als jede Potenz.', teilTipp],
       loesung: `\\(x \\to +\\infty\\): ${tPlus}<br>\\(x \\to -\\infty\\): ${tMinus}` }),
-      auswahlSchritt({ id: 'asym', titel: 'Waagerechte Asymptote', frage: 'Welche waagerechte Asymptote hat der Graph?', optionen: asymOpt, soll: asymSoll, tipps: ['Eine waagerechte Asymptote gibt es nur, wenn \\(f(x)\\) für \\(x \\to +\\infty\\) oder \\(x \\to -\\infty\\) gegen eine Zahl strebt.'], loesung: asymTex === 'keine' ? 'Keine – \\(f(x)\\) geht auf beiden Seiten gegen unendlich.' : `\\(${asymTex}\\)` }),
+      auswahlSchritt({ id: 'asym', titel: 'Waagerechte Asymptote', frage: 'Welche waagerechte Asymptote hat der Graph?', optionen: asymOpt, soll: asymSoll, hinweise: asymHinweise, tipps: ['Eine waagerechte Asymptote gibt es nur, wenn \\(f(x)\\) für \\(x \\to +\\infty\\) oder \\(x \\to -\\infty\\) gegen eine Zahl strebt.', `Deine Grenzwerte aus Schritt 1: für \\(x \\to +\\infty\\) ${wort(plus)}, für \\(x \\to -\\infty\\) ${wort(minus)}. Ist einer davon eine Zahl, und welche?`], loesung: asymTex === 'keine' ? 'Keine – \\(f(x)\\) geht auf beiden Seiten gegen unendlich.' : `\\(${asymTex}\\)` }),
     ],
   });
   return mitBild(a1, f, asym, 'asym');

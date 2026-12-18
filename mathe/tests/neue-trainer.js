@@ -22,7 +22,7 @@ function falsch(s) {
   if (e.art === 'reihen') return null;
   if (e.art === 'ziehen') { const k = e.karten[0].id; return { ...s._soll, [k]: e.bereiche.find((b) => b.id !== s._soll[k]).id }; }
   if (s._term) return { t: `${s._term}+1` };
-  return Object.fromEntries(e.felder.map((f, i) => [f.name, String(+s._soll[i] + 7.3)]));
+  return Object.fromEntries(e.felder.map((f, i) => [f.name, String(+s._soll[i] + (i ? 3.1 : 7.3))]));
 }
 
 for (const id of IDS.filter((x) => !process.env.NUR || process.env.NUR.split(',').includes(x))) {

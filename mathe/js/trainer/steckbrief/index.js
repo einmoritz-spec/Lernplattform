@@ -3,7 +3,7 @@
 import { Bruch } from '../../core/bruch.js';
 import { Polynom } from '../../core/polynom.js';
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, mischen, T, zahlGleich, termGleich } from '../gemeinsam.js';
+import { wahl, zufall, mischen, T, zahlGleich, zahlWert, termGleich } from '../gemeinsam.js';
 
 export const titel = 'Steckbriefaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -107,6 +107,9 @@ const ABL = {
   3: ["f'(x) = 3ax^2 + 2bx + c", "f''(x) = 6ax + 2b"],
 };
 
+const TERM_REGEL = 'Setze die Zahlen für \\(a, b, c, \\ldots\\) aus dem Gleichungssystem in den Ansatz ein.';
+const ABL_REGEL = 'Die Buchstaben \\(a, b, c\\) behandelst du wie Zahlen: Potenzregel \\((x^n)\' = n \\cdot x^{n-1}\\), Faktoren bleiben stehen, eine Zahl ohne \\(x\\) fällt weg.';
+
 export function neueAufgabe(stufe) {
   const A = erzeuge(stufe), { g, p } = A;
   const vars = VARS.slice(0, g + 1);
@@ -120,8 +123,12 @@ export function neueAufgabe(stufe) {
       id: 'grad', titel: 'Ansatz',
       frage: 'Welcher Ansatz passt?',
       eingabe: { art: 'auswahl', optionen: Object.entries(ANSAETZE).map(([id, t]) => ({ id, text: `\\(${t}\\)` })) },
-      pruefe: (w) => (+w === g ? { ok: true, wert: w } : { ok: false, hinweis: g === 2 ? 'Quadratische Funktion heißt Grad 2.' : 'Im Text steht der Grad: 3.' }),
-      tipps: ['Der Grad steht im Aufgabentext.'],
+      pruefe: (w) => {
+        if (+w === g) return { ok: true, wert: w };
+        if (+w > g) return { ok: false, hinweis: `Der Text nennt ${g === 2 ? 'eine quadratische Funktion (Grad 2)' : 'Grad 3'}. Ein höherer Grad hätte mehr Unbekannte, als der Text Bedingungen liefert.` };
+        return { ok: false, hinweis: g === 2 ? 'Quadratische Funktion heißt Grad 2: \\(ax^2 + bx + c\\).' : 'Im Text steht „3. Grades“: Der Ansatz braucht ein \\(x^3\\) – das niedrigere Polynom hat zu wenige Unbekannte.' };
+      },
+      tipps: ['Der Grad steht im Aufgabentext.', `Der Text liefert ${A.bed.length} Informationen, also brauchst du ${A.bed.length} Unbekannte. Welcher Ansatz hat so viele Koeffizienten?`],
       loesung: `\\(${ANSAETZE[g]}\\)`, loesungWert: String(g), zusammenfassung: () => `\\(${ANSAETZE[g]}\\)`,
     }),
     abl: () => ({
@@ -131,15 +138,26 @@ export function neueAufgabe(stufe) {
       pruefe: (w) => {
         const v = ['x', ...vars];
         const s1 = g === 2 ? '2*a*x+b' : '3*a*x^2+2*b*x+c';
-        if (!termGleich(w.a1, s1, v)) return { ok: false, hinweis: "\\(f'\\) stimmt noch nicht. \\(a, b, c\\) sind feste Zahlen." };
-        if (g === 3 && !termGleich(w.a2, '6*a*x+2*b', v)) return { ok: false, hinweis: "\\(f''\\) stimmt noch nicht – leite \\(f'\\) noch einmal ab." };
+        if (!termGleich(w.a1, s1, v)) {
+          const fall = g === 2
+            ? [['2*x+1', 'Die Buchstaben \\(a, b\\) bleiben als Faktoren stehen: \\((ax^2)\' = 2ax\\).'], ['2*a*x+b+c', 'Eine Zahl ohne \\(x\\) (hier \\(c\\)) wird beim Ableiten zu 0.'], ['2*a*x', 'Aus \\(bx\\) wird \\(b\\), nicht 0.'], ['a*x^2+b*x+c', 'Das ist noch der Ansatz \\(f(x)\\). Leite jeden Summanden ab.']]
+            : [['3*x^2+2*x+1', 'Die Buchstaben \\(a, b, c\\) bleiben als Faktoren stehen: \\((ax^3)\' = 3ax^2\\).'], ['3*a*x^2+2*b*x+c+d', 'Eine Zahl ohne \\(x\\) (hier \\(d\\)) wird beim Ableiten zu 0.'], ['3*a*x^2+2*b*x', 'Aus \\(cx\\) wird \\(c\\), nicht 0.'], ['3*a*x^2+2*b*x+c*x', 'Aus \\(cx\\) wird \\(c\\) – das \\(x\\) fällt weg.'], ['a*x^3+b*x^2+c*x+d', 'Das ist noch der Ansatz \\(f(x)\\). Leite jeden Summanden ab.']];
+          const t = fall.find(([f]) => termGleich(w.a1, f, v));
+          return { ok: false, hinweis: t ? t[1] : ABL_REGEL };
+        }
+        if (g === 3 && !termGleich(w.a2, '6*a*x+2*b', v)) {
+          const fall = [['3*a*x^2+2*b*x+c', "Das ist noch \\(f'\\). \\(f''\\) ist die Ableitung von \\(f'\\)."], ['6*a*x+2*b+c', 'Das \\(c\\) in \\(f\'\\) ist eine Zahl ohne \\(x\\) und fällt beim Ableiten weg.'], ['6*a+2*b', 'Aus \\(3ax^2\\) wird \\(6ax\\) – das \\(x\\) bleibt, der Exponent sinkt nur um 1.'], ['6*a', 'Aus \\(2bx\\) wird \\(2b\\), nicht 0.']];
+          const t = fall.find(([f]) => termGleich(w.a2, f, v));
+          return { ok: false, hinweis: t ? t[1] : "\\(f''\\) stimmt noch nicht – leite \\(f'\\) noch einmal ab." };
+        }
         return { ok: true };
       },
-      tipps: ['Die Buchstaben \\(a, b, c\\) behandelst du wie Zahlen.'],
+      tipps: [ABL_REGEL, g === 2 ? 'Zum Beispiel wird \\(ax^2\\) zu \\(2ax\\) (\\(a\\) bleibt stehen).' : 'Zum Beispiel wird \\(ax^3\\) zu \\(3ax^2\\) (\\(a\\) bleibt stehen). \\(f\'\'\\) ist die Ableitung von \\(f\'\\).'],
       loesung: `\\(${ABL[g].join(',\\quad ')}\\)`, loesungWert: true, zusammenfassung: () => `\\(${ABL[g].join(',\\quad ')}\\)`,
     }),
     ...Object.fromEntries(A.bed.map((b, i) => [`b${i}`, () => {
       const z = zeile(g, b.k, b.x);
+      const BED_REGEL = `Setze \\(x = ${klammer(b.x)}\\) in \\(${fName(b.k)}(x)\\) ein. Die Buchstaben \\(a, b, c, \\ldots\\) bleiben stehen, alles andere rechnest du aus.`;
       return {
         id: `b${i}`, titel: `Bedingung ${i + 1}`,
         frage: `${b.satz}: \\(${fName(b.k)}(${b.x}) = ${b.w}\\). Setze in den Ansatz ein.`,
@@ -148,9 +166,11 @@ export function neueAufgabe(stufe) {
           if (termGleich(w.l, zeileText(z), vars)) return { ok: true };
           const andere = [0, 1, 2].filter((k) => k !== b.k).find((k) => termGleich(w.l, zeileText(zeile(g, k, b.x)), vars));
           if (andere !== undefined) return { ok: false, hinweis: `Hier gehört \\(${fName(b.k)}\\) hin, nicht \\(${fName(andere)}\\).` };
-          return { ok: false, hinweis: `Setze \\(x = ${b.x}\\) in \\(${fName(b.k)}(x)\\) ein.` };
+          if (b.w !== b.x && b.w !== 0 && termGleich(w.l, zeileText(zeile(g, b.k, b.w)), vars)) return { ok: false, hinweis: `Du hast den Funktionswert \\(${b.w}\\) für \\(x\\) eingesetzt. Für \\(x\\) kommt die Stelle \\(${b.x}\\) hinein, der Wert steht rechts vom \\(=\\).` };
+          if (b.x < 0 && termGleich(w.l, zeileText(zeile(g, b.k, -b.x)), vars)) return { ok: false, hinweis: `Bei negativen Zahlen Klammern setzen: \\(${klammer(b.x)}^2\\) ist positiv, \\(${klammer(b.x)}^3\\) negativ.` };
+          return { ok: false, hinweis: BED_REGEL };
         },
-        tipps: [`\\(${fName(b.k)}(${b.x})\\): überall \\(x = ${klammer(b.x)}\\) einsetzen.`],
+        tipps: [BED_REGEL, `\\(${b.k === 0 ? ANSAETZE[g] : ABL[g][b.k - 1]}\\): Setze überall \\(x = ${klammer(b.x)}\\) ein und rechne die Potenzen aus.`],
         loesung: `\\(${zeileTex(z)} = ${b.w}\\)`, loesungWert: true, zusammenfassung: () => `\\(${zeileTex(z)} = ${b.w}\\)`,
       };
     }])),
@@ -161,11 +181,18 @@ export function neueAufgabe(stufe) {
       pruefe: (w) => {
         const falsch = vars.filter((v, i) => !zahlGleich(w[v], koef[i].wert));
         if (!falsch.length) return { ok: true };
-        return { ok: false, hinweis: `\\(${falsch.join(', ')}\\) ${falsch.length === 1 ? 'stimmt' : 'stimmen'} noch nicht. Tipp: Mit der einfachsten Gleichung anfangen und einsetzen.` };
+        const ist = vars.map((v) => zahlWert(w[v]));
+        const vz = falsch.filter((v) => { const i = vars.indexOf(v); return Number.isFinite(ist[i]) && koef[i].wert !== 0 && Math.abs(ist[i] + koef[i].wert) < 1e-6; });
+        const nichtErfuellt = ist.every(Number.isFinite) ? A.bed.map((b, j) => ({ j, ok: Math.abs(zeile(g, b.k, b.x).reduce((sum, c, i) => sum + c * ist[i], 0) - b.w) < 1e-6 })).filter((e) => !e.ok).map((e) => e.j + 1) : [];
+        const kopf = `\\(${falsch.join(', ')}\\) ${falsch.length === 1 ? 'stimmt' : 'stimmen'} noch nicht.`;
+        if (vz.length === falsch.length) return { ok: false, hinweis: `${kopf} Es ist jeweils nur das Vorzeichen falsch – achte beim Umformen auf Plus und Minus.` };
+        if (nichtErfuellt.length) return { ok: false, hinweis: `${kopf} Probe: Deine Werte erfüllen ${nichtErfuellt.length === 1 ? 'Bedingung' : 'die Bedingungen'} ${nichtErfuellt.length > 1 ? `${nichtErfuellt.slice(0, -1).join(', ')} und ${nichtErfuellt[nichtErfuellt.length - 1]}` : nichtErfuellt[0]} nicht – setze sie ein.` };
+        return { ok: false, hinweis: `${kopf} Fange mit der einfachsten Gleichung an und setze das Ergebnis in die anderen ein.` };
       },
       tipps: [
         A.bed.some((b) => b.k === 0 && b.x === 0) ? `Aus \\(f(0)\\) kennst du \\(${vars[g]}\\) sofort.` : 'Löse eine Gleichung nach einer Variablen auf und setze sie in die anderen ein.',
         g === 3 ? "Die Bedingung mit \\(f''\\) enthält nur \\(a\\) und \\(b\\)." : "Die Bedingung mit \\(f'\\) enthält nur \\(a\\) und \\(b\\).",
+        'Mach am Ende die Probe: Setze \\(a, b, \\ldots\\) in alle Gleichungen ein.',
       ],
       loesung: `\\(${vars.map((v, i) => `${v} = ${T(koef[i])}`).join(',\\ ')}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(${vars.map((v, i) => `${v} = ${T(koef[i])}`).join(',\\ ')}\\)`,
@@ -174,8 +201,13 @@ export function neueAufgabe(stufe) {
       id: 'term', titel: 'Funktionsterm',
       frage: 'Gib die gesuchte Funktion an.',
       eingabe: { art: 'felder', felder: [{ name: 't', label: 'f(x) =', breit: true }] },
-      pruefe: (w) => (termGleich(w.t, p.toString()) ? { ok: true } : { ok: false, hinweis: 'Setze \\(a, b, c\\) … in den Ansatz ein.' }),
-      tipps: ['Koeffizienten in den Ansatz einsetzen.'],
+      pruefe: (w) => {
+        if (termGleich(w.t, p.toString())) return { ok: true };
+        if (/[a-d]/.test(String(w.t).replace(/\\s/g, ''))) return { ok: false, hinweis: `Setze die Zahlen für \\(${vars.join(', ')}\\) ein – im Funktionsterm soll nur noch \\(x\\) stehen.` };
+        if (termGleich(w.t, new Polynom(koef).toString())) return { ok: false, hinweis: `Die Reihenfolge ist umgekehrt: \\(${vars[0]}\\) gehört zur höchsten Potenz \\(x^${g}\\), \\(${vars[g]}\\) ist die Zahl ohne \\(x\\).` };
+        return { ok: false, hinweis: TERM_REGEL };
+      },
+      tipps: [TERM_REGEL, `\\(${ANSAETZE[g]}\\): \\(${vars[0]}\\) gehört zu \\(x^${g}\\), \\(${vars[g]}\\) ist die Zahl ohne \\(x\\). Ist ein Wert 0, fällt der Summand weg; ist er 1 oder −1, schreibst du nur \\(x^n\\) bzw. \\(-x^n\\).`],
       loesung: `\\(f(x) = ${p.tex()}\\)`, loesungWert: true, zusammenfassung: () => `\\(f(x) = ${p.tex()}\\)`,
     }),
   };

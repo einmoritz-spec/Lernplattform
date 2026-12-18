@@ -1,6 +1,6 @@
 // Trainer: Schnittgerade zweier Ebenen
 
-import { wahl, zufall, nichtNull } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, zahlWert } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Schnittgerade zweier Ebenen';
@@ -11,7 +11,23 @@ const ebene = (n, c) => {
   return `${t.join('')} = ${c}`;
 };
 const kreuz = (u, v) => [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
+const kk = (v) => (v < 0 ? `(${v})` : `${v}`);
+const ohne = (liste, soll) => liste.filter((f) => !f.werte.every((v, i) => Math.abs(v - soll[i]) < 0.02));
 const vt = (u) => `\\begin{pmatrix} ${u.join(' \\\\ ')} \\end{pmatrix}`;
+
+// Jedes Vielfache von n₁ × n₂ (≠ 0) ist ein richtiger Richtungsvektor
+function mitVielfachen(schritt, r) {
+  const pruefe = schritt.pruefe;
+  schritt.pruefe = (w) => {
+    const v = [w.v0, w.v1, w.v2].map((x) => zahlWert(x));
+    if (v.every(Number.isFinite) && v.some((x) => Math.abs(x) > 1e-9)) {
+      const parallel = [[0, 1], [0, 2], [1, 2]].every(([i, j]) => Math.abs(v[i] * r[j] - v[j] * r[i]) < 1e-6);
+      if (parallel) return { ok: true, hinweis: v.every((x, i) => Math.abs(x - r[i]) < 1e-9) ? '' : 'Richtig – jedes Vielfache von \\(\\vec{n}_1 \\times \\vec{n}_2\\) ist ein Richtungsvektor.' };
+    }
+    return pruefe(w);
+  };
+  return schritt;
+}
 
 export function neueAufgabe(stufe) {
   const kl = stufe === 'leicht' ? 2 : stufe === 'mittel' ? 3 : 4;
@@ -22,9 +38,18 @@ export function neueAufgabe(stufe) {
     const px = zufall(-4, 4), py = zufall(-4, 4);
     const c1 = n1[0] * px + n1[1] * py, c2 = n2[0] * px + n2[1] * py;
     return folge({ text: 'Bestimme die Schnittgerade der Ebenen \\(E_1\\) und \\(E_2\\).', tex: [`E_1\\colon\\ ${ebene(n1, c1)}`, `E_2\\colon\\ ${ebene(n2, c2)}`], schritte: [
-      zahlSchritt({ id: 'r', titel: 'Richtungsvektor', frage: 'Die Richtung der Schnittgeraden steht senkrecht auf beiden Normalenvektoren: \\(\\vec{u} = \\vec{n}_1 \\times \\vec{n}_2\\).', felder: [{ label: 'u_1 =', soll: r[0] }, { label: 'u_2 =', soll: r[1] }, { label: 'u_3 =', soll: r[2] }], tipps: ['Normalenvektoren ablesen: Zahlen vor \\(x, y, z\\). Dann Kreuzprodukt.'], loesung: `\\(\\vec{u} = ${vt(n1)} \\times ${vt(n2)} = ${vt(r)}\\)`, falsch: [{ werte: r.map((x) => -x), hinweis: 'Das ist die Gegenrichtung – ein Vielfaches wäre richtig, hier aber bitte \\(\\vec{n}_1 \\times \\vec{n}_2\\).' }] }),
-      zahlSchritt({ id: 'p', titel: 'Aufpunkt', frage: 'Setze \\(z = 0\\) in beide Gleichungen und löse das System für \\(x\\) und \\(y\\). Das liefert einen Punkt \\(A(x \\mid y \\mid 0)\\) auf der Schnittgeraden.', felder: [{ label: 'x =', soll: px }, { label: 'y =', soll: py }], tipps: ['Zwei Gleichungen mit zwei Unbekannten: Additions- oder Einsetzungsverfahren.'], loesung: `\\(A(${px} \\mid ${py} \\mid 0)\\)` }),
-      zahlSchritt({ id: 'g', titel: 'Probe', frage: 'Setze den Aufpunkt in \\(E_2\\) ein: Welchen Wert liefert die linke Seite?', felder: [{ label: 'links =', soll: c2 }], tipps: ['\\(A\\) muss beide Gleichungen erfüllen.'], loesung: `\\(g\\colon\\ \\vec{x} = ${vt([px, py, 0])} + t \\cdot ${vt(r)}\\)` }),
+      mitVielfachen(zahlSchritt({ id: 'r', titel: 'Richtungsvektor', frage: 'Die Richtung der Schnittgeraden steht senkrecht auf beiden Normalenvektoren: \\(\\vec{u} = \\vec{n}_1 \\times \\vec{n}_2\\).', felder: [{ label: 'u_1 =', soll: r[0] }, { label: 'u_2 =', soll: r[1] }, { label: 'u_3 =', soll: r[2] }], tipps: ['Normalenvektoren ablesen: Zahlen vor \\(x, y, z\\). Dann Kreuzprodukt.', `\\(\\vec{n}_1 = ${vt(n1)}\\), \\(\\vec{n}_2 = ${vt(n2)}\\). Erste Koordinate: \\(u_1 = ${kk(n1[1])} \\cdot ${kk(n2[2])} - ${kk(n1[2])} \\cdot ${kk(n2[1])}\\)`], loesung: `\\(\\vec{u} = ${vt(n1)} \\times ${vt(n2)} = ${vt(r)}\\)`, falsch: ohne([
+        { werte: r.map((x) => -x), hinweis: 'Das ist die Gegenrichtung – ein Vielfaches wäre richtig, hier aber bitte \\(\\vec{n}_1 \\times \\vec{n}_2\\).' },
+        { werte: [r[0], -r[1], r[2]], hinweis: 'Die mittlere Koordinate hat das falsche Vorzeichen: \\(u_2 = a_3 b_1 - a_1 b_3\\) (mit \\(\\vec{n}_1 = (a_i)\\) und \\(\\vec{n}_2 = (b_i)\\)).' },
+        { werte: n1.map((x, i) => x * n2[i]), hinweis: 'Das Kreuzprodukt ist nicht das Produkt der Koordinaten – jede Koordinate ist eine Differenz zweier Produkte.' },
+        { werte: n1.map((x, i) => x + n2[i]), hinweis: 'Die Summe der Normalenvektoren steht nicht senkrecht auf beiden – gesucht ist das Kreuzprodukt.' },
+        { werte: n1.map((x, i) => x - n2[i]), hinweis: 'Die Differenz der Normalenvektoren steht nicht senkrecht auf beiden – gesucht ist das Kreuzprodukt.' },
+      ], r) }), r),
+      zahlSchritt({ id: 'p', titel: 'Aufpunkt', frage: 'Setze \\(z = 0\\) in beide Gleichungen und löse das System für \\(x\\) und \\(y\\). Das liefert einen Punkt \\(A(x \\mid y \\mid 0)\\) auf der Schnittgeraden.', felder: [{ label: 'x =', soll: px }, { label: 'y =', soll: py }], tipps: ['Zwei Gleichungen mit zwei Unbekannten: Additions- oder Einsetzungsverfahren.', `Das System lautet \\(${ebene([n1[0], n1[1], 0], c1)}\\) und \\(${ebene([n2[0], n2[1], 0], c2)}\\). Eliminiere eine Unbekannte.`], loesung: `\\(A(${px} \\mid ${py} \\mid 0)\\)`, falsch: ohne([
+        { werte: [py, px], hinweis: '\\(x\\) und \\(y\\) sind vertauscht – prüfe, welche Unbekannte du berechnet hast.' },
+        { werte: [c1, c2], hinweis: 'Das sind die rechten Seiten der Gleichungen, nicht die Lösung. Löse das System für \\(x\\) und \\(y\\).' },
+      ], [px, py]) }),
+      zahlSchritt({ id: 'g', titel: 'Probe', frage: 'Setze den Aufpunkt in \\(E_2\\) ein: Welchen Wert liefert die linke Seite?', felder: [{ label: 'links =', soll: c2 }], tipps: ['\\(A\\) muss beide Gleichungen erfüllen.', `Setze \\(x = ${px}\\), \\(y = ${py}\\), \\(z = 0\\) in die linke Seite von \\(E_2\\) ein: \\(${n2[0]} \\cdot ${kk(px)} + ${kk(n2[1])} \\cdot ${kk(py)} + ${kk(n2[2])} \\cdot 0\\).`], falsch: ohne([{ werte: [c1], hinweis: 'Das ist die rechte Seite von \\(E_1\\). Hier ist die linke Seite von \\(E_2\\) mit dem Aufpunkt gefragt.' }], [c2]), loesung: `\\(g\\colon\\ \\vec{x} = ${vt([px, py, 0])} + t \\cdot ${vt(r)}\\)` }),
     ] });
   }
 }
