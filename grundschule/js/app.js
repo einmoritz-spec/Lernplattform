@@ -210,7 +210,7 @@ async function zeigeLiteratur() {
       <summary><span class="rb-ruecken"></span><span class="rb-t"><b>${esc(b.titel)}</b><small>${esc(b.autor)}${b.ill ? " · Ill. " + esc(b.ill) : ""}${b.jahr ? " · " + esc(b.jahr) : ""}</small></span>${b.ab ? `<span class="rb-ab">${esc(b.ab)}</span>` : ""}</summary>
       <div class="rb-notiz">${b.notiz}${b.thema && Z.index.some(t => t.id === b.thema) ? ` <a class="thema-link" href="#/thema/deutsch/${b.thema}">${esc(Z.index.find(t => t.id === b.thema).titel)}</a>` : ""}</div></details>`;
   haupt().innerHTML = `<div class="seite lit-seite">
-    ${gatt.length ? `<div class="bereich-titel"><h2>Gattungen und Medien</h2><span class="n">${gatt.length} Themen</span></div><div class="raster">${gatt.map(karte).join("")}</div>` : ""}
+    ${gatt.length ? `<div class="bereich-titel"><h2>Gattungen und Medien</h2>${bhKnopf("deutsch", "literatur", "Literatur")}<span class="n">${gatt.length} Themen</span></div><div class="raster">${gatt.map(karte).join("")}</div>` : ""}
     ${lern.length ? `<div class="bereich-titel"><h2>Literarisches Lernen</h2><span class="n">${lern.length} Themen</span></div><div class="raster">${lern.map(karte).join("")}</div>` : ""}
     ${Z.regal.length ? `<div class="bereich-titel"><h2>Bücherregal</h2><span class="n" id="rbZahl"></span></div>
     <div class="rb-filter"><span class="rb-chips">${["alle", ...arten].map(a => `<button data-art="${esc(a)}" class="${a === filt ? "an" : ""}">${a === "alle" ? "Alle" : esc(a)}</button>`).join("")}</span>
@@ -316,10 +316,52 @@ function zeigeFach(fach, bereich) {
       if (t.feld && FELDER[t.feld]) { if (!gesehen.has(t.feld)) { gesehen.add(t.feld); kacheln.push(feldKarte(t.feld, ts.filter(x => x.feld === t.feld))); } }
       else kacheln.push(karte(t));
     }
-    html += `<div class="bereich-titel"><h2>${n}</h2>${!bereich ? `<a href="#/${fach}/${k}">${ts.length} Themen</a>` : ""}</div>
+    html += `<div class="bereich-titel"><h2>${n}</h2>${bhKnopf(fach, k, n)}${!bereich ? `<a href="#/${fach}/${k}">${ts.length} Themen</a>` : ""}</div>
       <div class="raster">${kacheln.join("")}</div>`;
   }
   haupt().innerHTML = `<div class="seite">${html || `<div class="leer">Für diese Auswahl gibt es keine Themen.</div>`}</div>`;
+}
+
+/* Bereichs-Erklärung: kleines „?“ neben der Überschrift eines Bereichs (Zahl und Operation …) öffnet eine kurze,
+   aus den Lehrplänen zusammengefasste Erklärung (daten/bereiche.json) mit „S.“-Links in die Lehrpläne */
+const bhKnopf = (fach, k, n) => `<button class="bh-knopf" data-bhilfe="${fach}/${k}" data-tip="Was gehört zu „${esc(n)}“?" aria-label="Was gehört zu ${esc(n)}?">?</button>`;
+async function bereichHilfe(schl) {
+  if (!Z.bereiche) { try { Z.bereiche = await fetch("daten/bereiche.json").then(r => r.json()); } catch { Z.bereiche = {}; } }
+  const e = Z.bereiche[schl]; if (!e) return;
+  const [fach, k] = schl.split("/");
+  // Lehrplan-Abschnitte je Plan bündeln: „TH 2026 · S. 12–15“, nur Pläne, die angezeigt werden (Land/Lehrplan-Auswahl)
+  const plaene = new Map();
+  for (const id of e.lp) {
+    const r = Z.knoten[id]; if (!r || !planAn(r.land, r.key)) continue;
+    if (!RAHMEN[r.land] && Z.land !== "alle" && r.land !== Z.land && !FAECHER[fach]?.nur) continue;
+    const s = parseInt(r.k.seite, 10), b = Math.max(parseInt(r.k.bis, 10) || s, s);
+    const g = plaene.get(r.land + "|" + r.key) || plaene.set(r.land + "|" + r.key, { r, seiten: new Set(), titel: [] }).get(r.land + "|" + r.key);
+    if (s > 0) for (let i = s; i <= b; i++) g.seiten.add(i);
+    if (!g.titel.includes(r.bereich)) g.titel.push(r.bereich);
+  }
+  const reihe = l => [...LP_REIHE].indexOf(l);
+  const quellen = [...plaene.values()].sort((x, y) => reihe(x.r.land) - reihe(y.r.land) || (y.r.plan.fassung || "").localeCompare(x.r.plan.fassung || "")).map(g => {
+    // zusammenhängende Seiten zu Spannen: „S. 16–17, 22–23“
+    const { r } = g, sp = [];
+    for (const n of [...g.seiten].sort((x, y) => x - y)) { const l = sp[sp.length - 1]; if (l && n <= l[1] + 1) l[1] = n; else sp.push([n, n]); }
+    const spTxt = x => x[1] > x[0] ? x[0] + "–" + x[1] : String(x[0]), txt = sp.length ? spTxt(sp[0]) : "";
+    g.von = sp.length ? sp[0][0] : 0;
+    const name = lpName(r.land)[1] + (r.plan.fassung ? " " + r.plan.fassung : "");
+    const tip = `${r.plan.titel}${r.plan.fassung ? " (" + r.plan.fassung + ")" : ""}\n${g.titel.slice(0, 3).join(" · ")}\nöffnet das PDF auf S. ${g.von}`;
+    return `<span class="bh-q"><a class="bh-plan" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}" data-tip="Im Lehrplan-Werkzeug öffnen">${esc(name)}</a>${g.von > 0 ? `<a class="quelle" href="#" data-pdf="${r.land}|${r.key}|${txt}" data-tip="${esc(tip)}">S. ${sp.map(spTxt).join(", ")}</a>` : ""}</span>`;
+  }).join("");
+  const titel = k === "literatur" ? "Literatur" : bereichName(fach, k);
+  $("#bhilfeInhalt").innerHTML = `
+    <button class="bh-zu" data-tip="Schließen (Esc)" aria-label="Schließen">×</button>
+    <div class="bh-ober">${esc(fachName(fach))}</div>
+    <h2>${esc(titel)}</h2>
+    <p class="bh-kurz">${esc(e.kurz)}</p>
+    <div class="bh-teile">${e.teile.map(t => `<div class="bh-teil"><b>${esc(t.t)}</b><span>${esc(t.p)}</span></div>`).join("")}</div>
+    ${e.begriffe ? `<div class="bh-begr"><span>Einheiten</span>${e.begriffe.map(b => `<i>${esc(b)}</i>`).join("")}</div>` : ""}
+    ${quellen ? `<div class="bh-quellen"><span class="bh-ql">Zusammengefasst aus</span>${quellen}</div>` : ""}`;
+  const ov = $("#bhilfe"); ov.hidden = false; ov.querySelector(".bh-box").scrollTop = 0;
+  $(".bh-zu", ov).onclick = () => ov.hidden = true;
+  $$(".bh-plan", ov).forEach(a => a.onclick = () => ov.hidden = true);
 }
 
 async function zeigeThema(fach, id) {
@@ -1904,6 +1946,8 @@ function binden() {
     const cg = e.target.closest("[data-chipgruppe]");
     if (cg) { e.preventDefault(); e.stopPropagation(); cg.parentElement.classList.toggle("offen"); return; }
     if (!e.target.closest(".chip-gruppe")) $$(".chip-gruppe.offen").forEach(x => x.classList.remove("offen"));
+    const bh = e.target.closest("[data-bhilfe]");
+    if (bh) { e.preventDefault(); e.stopPropagation(); bereichHilfe(bh.dataset.bhilfe); return; }
     const bu = e.target.closest("[data-buch]");
     if (bu) { e.preventDefault(); e.stopPropagation(); const [bid, ref] = bu.dataset.buch.split("|"); buchOeffne(bid, ref, bu); return; }
     const pdf = e.target.closest("[data-pdf]");
