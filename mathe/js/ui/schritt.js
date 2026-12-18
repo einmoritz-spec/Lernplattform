@@ -6,6 +6,7 @@ import { einlesen, tex } from '../core/ausdruck.js';
 import { formel, mitFormeln } from './formel.js';
 import { icon } from './icons.js';
 import { beginne as diagnoseStart, ende as diagnoseEnde } from '../core/diagnose.js';
+import { passendePunkte } from './passend.js';
 
 // Letzte Tippstufe „Ansatz“: die Musterlösung bis vor das Endergebnis (z. B. „D = 3 · 2 − 1 · 4 = …“).
 // Nur bei genau einem Formelblock mit einer Rechnung davor, damit nichts verraten oder zerschnitten wird.
@@ -99,12 +100,20 @@ export class SchrittAnsicht {
 
   // Erklärung eines Schritts. „Erklären“ (während des Rechnens) wiederholt nie die Tipps, sondern erklärt das Verfahren;
   // „Warum?“ (gelöster Schritt) zeigt zusätzlich das Vorgehen aus den Tipps.
-  erklaerBlock(s, mitErgebnis, aktiv = false) {
+  erklaerBlock(s, mitErgebnis, aktiv = false, gesehen = []) {
     const teile = [];
     if (s.erklaerung) teile.push(`<p>${mitFormeln(s.erklaerung)}</p>`);
     if (!aktiv && s.tipps?.length) teile.push(`<ol>${s.tipps.map((t) => `<li>${mitFormeln(t)}</li>`).join('')}</ol>`);
     const e = this.erklaerung;
-    if (e && !s.erklaerung && (aktiv || !s.tipps?.length)) teile.push(`<div class="erklaer-thema"><span>So geht’s</span><ul>${e.punkte.map((q) => `<li>${mitFormeln(q)}</li>`).join('')}</ul>${e.beispiel ? `<div class="erklaer-beispiel"><span>Beispiel</span>${mitFormeln(e.beispiel)}</div>` : ''}</div>`);
+    if (e && !s.erklaerung && aktiv) {
+      // So geht’s passend zum Schritt: zuerst die Regeln dieses Schritts (ohne schon gezeigte Tipps und ohne „Ansatz“),
+      // die allgemeinen Merkpunkte des Themas aufklappbar darunter – passende zuerst
+      const eigene = (s.tipps || []).filter((t) => !t.startsWith('Ansatz:') && !gesehen.includes(t)).slice(0, 2);
+      const wahl = passendePunkte(e.punkte, s);
+      const reihe = wahl ? [...wahl.passend, ...wahl.rest] : e.punkte.map((_, i) => i);
+      const thema = `<ul>${reihe.map((i) => `<li${wahl?.passend.includes(i) ? ' class="passend"' : ''}>${mitFormeln(e.punkte[i])}</li>`).join('')}</ul>${e.beispiel ? `<div class="erklaer-beispiel"><span>Beispiel</span>${mitFormeln(e.beispiel)}</div>` : ''}`;
+      teile.push(`<div class="erklaer-thema"><span>So geht’s</span>${eigene.length ? `<ul class="erklaer-schritt">${eigene.map((t) => `<li>${mitFormeln(t)}</li>`).join('')}</ul><details class="erklaer-mehr"><summary>Alle Regeln zum Thema</summary>${thema}</details>` : thema}</div>`);
+    } else if (e && !s.erklaerung && !s.tipps?.length) teile.push(`<div class="erklaer-thema"><span>So geht’s</span><ul>${e.punkte.map((q) => `<li>${mitFormeln(q)}</li>`).join('')}</ul>${e.beispiel ? `<div class="erklaer-beispiel"><span>Beispiel</span>${mitFormeln(e.beispiel)}</div>` : ''}</div>`);
     if (mitErgebnis) teile.push(`<div class="erklaer-ergebnis"><span>Ergebnis</span>${mitFormeln(s.loesung)}</div>`);
     return `<div class="erklaer-block"><div class="erklaer-frage">${mitFormeln(s.frage || '')}</div>${teile.join('') || '<p>Direkt aus der Aufgabe.</p>'}</div>`;
   }
@@ -243,7 +252,7 @@ export class SchrittAnsicht {
       }
       if (a === 'erklaeren') {
         const box = li.querySelector('.schritt-erklaerung');
-        if (box.hidden) { box.innerHTML = this.erklaerBlock({ ...s, frage: '' }, false, true); this.ctx.tipps += tippNr < (s.tipps?.length || 0) ? 1 : 0; this.ps(s).erklaert = true; this.melde(); }
+        if (box.hidden) { box.innerHTML = this.erklaerBlock({ ...s, frage: '' }, false, true, [...s.tipps.slice(0, tippNr), ...gezeigt]); this.ctx.tipps += tippNr < (s.tipps?.length || 0) ? 1 : 0; this.ps(s).erklaert = true; this.melde(); }
         box.hidden = !box.hidden;
       }
       if (a === 'loesung') aufdecken();
