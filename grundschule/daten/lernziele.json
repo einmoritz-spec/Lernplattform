@@ -755,6 +755,132 @@
    "lp": "th/mathe",
    "seite": "10",
    "tip": "Der aktiv zu gebrauchende Fachwortschatz ist im Lehrplan zu jedem Inhalt ausgewiesen"
+  },
+  "thillmOps": {
+   "quelle": "Thillm: Operatoren Mathematik",
+   "liste": [
+    [
+     [
+      "nennen",
+      "angeben"
+     ],
+     "reine Aufzählung von Fakten, keine Begründung erforderlich"
+    ],
+    [
+     [
+      "ordnen"
+     ],
+     "nach bestimmten Merkmalen systematisch einteilen"
+    ],
+    [
+     [
+      "bestimmen",
+      "ermitteln"
+     ],
+     "die Art des Vorgehens kann frei gewählt werden"
+    ],
+    [
+     [
+      "berechnen"
+     ],
+     "Ergebnis durch nachvollziehbaren Lösungsweg finden"
+    ],
+    [
+     [
+      "graphisch darstellen",
+      "zeichnen"
+     ],
+     "eine exakte graphische Darstellung unter Verwendung von Zeichengeräten anfertigen"
+    ],
+    [
+     [
+      "skizzieren"
+     ],
+     "Sachverhalt/Objekt/Strukturen auf das Wesentliche reduziert darstellen"
+    ],
+    [
+     [
+      "messen"
+     ],
+     "Größen mit Hilfe geeigneter Messgeräte finden"
+    ],
+    [
+     [
+      "erklären"
+     ],
+     "Strukturen, Prozesse, Zusammenhänge eines Sachverhaltes erfassen und auf allgemeine Aussagen/Gesetzmäßigkeiten zurückführen"
+    ],
+    [
+     [
+      "beschreiben",
+      "darstellen"
+     ],
+     "mit eigenen Worten einen Sachverhalt unter Verwendung der Fachsprache wiedergeben"
+    ],
+    [
+     [
+      "erläutern"
+     ],
+     "eine Beschreibung eines Sachverhaltes an einem Beispiel"
+    ],
+    [
+     [
+      "definieren"
+     ],
+     "die Bedeutung eines Begriffes wiedergeben"
+    ],
+    [
+     [
+      "entscheiden"
+     ],
+     "sich eindeutig auf eine Möglichkeit festlegen"
+    ],
+    [
+     [
+      "begründen",
+      "nachweisen",
+      "zeigen"
+     ],
+     "Aussage treffen und Sachverhalt durch logisches Schließen bestätigen"
+    ],
+    [
+     [
+      "beurteilen"
+     ],
+     "eine Entscheidung treffen und diese begründen"
+    ],
+    [
+     [
+      "deuten",
+      "interpretieren"
+     ],
+     "Zusammenhang herstellen zwischen einer graphischen Darstellung/Term/Ergebnis einer Rechnung und einem vorgegebenen Sachzusammenhang"
+    ],
+    [
+     [
+      "vergleichen"
+     ],
+     "Gemeinsamkeiten und Unterschiede darstellen"
+    ],
+    [
+     [
+      "prüfen"
+     ],
+     "Wahrheitsgehalt feststellen"
+    ],
+    [
+     [
+      "untersuchen"
+     ],
+     "Merkmale/Zusammenhänge herausarbeiten"
+    ],
+    [
+     [
+      "analysieren"
+     ],
+     "einen Sachverhalt in seinen Bestandteilen untersuchen und die Beziehung zueinander darstellen"
+    ]
+   ]
   }
  },
  "deutsch": {
