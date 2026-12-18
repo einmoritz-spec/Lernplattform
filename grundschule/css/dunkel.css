@@ -144,3 +144,13 @@ html.gs-dunkel .schlank .arb-k b{background:var(--karte)}
 html.gs-dunkel .gsd-sonne{opacity:0;transform:rotate(90deg) scale(.5)}
 html.gs-dunkel .gsd-mond{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.gsd-wechsel svg{transition:none}}
+
+/* ---------- Auswahl-Leiste (Wortschatz/Bausteine): dunkle Fläche statt der hellen Textfarbe ---------- */
+html.gs-dunkel .wbl{background:var(--flaeche);color:var(--tinte);box-shadow:0 10px 30px rgba(0,0,0,.45),inset 0 0 0 1px var(--linie)}
+html.gs-dunkel .wbl-seg{background:var(--karte)}
+html.gs-dunkel .wbl-seg button{color:var(--grau)}
+html.gs-dunkel .wbl-seg button:hover{color:var(--tinte)}
+html.gs-dunkel .wbl-seg button.an{background:var(--linie);box-shadow:0 0 0 1px rgba(255,255,255,.08);color:var(--tinte)}
+html.gs-dunkel .wbl-oeffnen{color:var(--tinte)}
+html.gs-dunkel .wbl-weg{color:var(--grau)}
+html.gs-dunkel .wbl-weg:hover{color:var(--tinte);background:var(--karte)}
