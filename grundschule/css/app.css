@@ -75,7 +75,7 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 
 .gsd-menue-punkt{display:grid;place-items:center;width:19px;height:19px}.gsd-menue-punkt .gsd-punkt{width:16px;height:16px}
 .gs-menue-eintrag .zaehler{position:static;margin-left:auto}
-[data-tip]::after{content:attr(data-tip);position:absolute;top:calc(100% + 4px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:11px;color:var(--grau);background:rgba(250,248,244,.92);padding:1px 6px;border-radius:5px;opacity:0;pointer-events:none;transition:opacity .15s .3s}
+[data-tip]::after{content:attr(data-tip);position:absolute;z-index:40;top:calc(100% + 4px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:11px;color:var(--grau);background:rgba(250,248,244,.92);padding:1px 6px;border-radius:5px;opacity:0;pointer-events:none;transition:opacity .15s .3s}
 [data-tip]:hover::after{opacity:1}
 
 .unterleiste{height:var(--unter);background:var(--akzent-hell);display:flex;align-items:stretch;padding:0 24px;gap:2px}

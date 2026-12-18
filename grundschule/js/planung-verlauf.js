@@ -195,7 +195,7 @@
           <span class="sv-k-pfeil">${IC.zu}</span></button></td>
         <td class="sv-g"><button class="sv-zieh" data-tip="Ziehen zum Verschieben" aria-label="Verschieben">${IC.griff}</button></td>
         <td class="sv-z"><div class="sv-min"><button class="sv-step" data-step="-1" aria-label="Eine Minute weniger">−</button><input type="number" inputmode="numeric" min="1" max="240" value="${x.min}" data-f="min" aria-label="Minuten"><span>Min.</span><button class="sv-step" data-step="1" aria-label="Eine Minute mehr">+</button></div><small>${uhr(p.beginn, von)}–${uhr(p.beginn, von + (+x.min || 0))}</small></td>
-        <td class="sv-ph"><div contenteditable="plaintext-only" class="sv-ph-n" data-f="phase" data-leer="Phase" role="textbox" aria-label="Phase">${esc(x.phase)}</div>${tz}</td>
+        <td class="sv-ph"><div contenteditable="plaintext-only" class="sv-ph-n" spellcheck="false" data-f="phase" data-leer="Phase" role="textbox" aria-label="Phase">${esc(x.phase)}</div>${tz}</td>
         <td class="sv-lk" data-l="${esc(lk)}"><div contenteditable="plaintext-only" data-f="lehrer" data-leer="${esc(lk)} …">${esc(x.lehrer)}</div>${S2 ? auftragKnopf(x) : ""}</td>
         <td class="sv-ki" data-l="${esc(ki)}"><div contenteditable="plaintext-only" data-f="kinder" data-leer="${esc(ki)} …">${esc(x.kinder)}</div></td>
         <td class="sv-so" data-l="Sozialform"><button class="sv-soz-k ${x.soz.length || x.ort ? "da" : ""}" data-sozwahl>${x.soz.length || x.ort ? esc(sozialText(x, true)) : `${IC.plus}<span>Sozialform</span>`}</button><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button></td>
@@ -220,12 +220,12 @@
   /* Prüfpunkte nach den Hinweisen des Studienseminars */
   function pruefpunkte(p, meta) {
     const { esc, sLink } = L(), f = fachVon(p), ph = p.phasen.filter(x => norm(x.phase) || +x.min), aus = [];
-    const pk = (ok, opt, name, tip) => `<span class="zw-p ${ok ? "ok" : ""} ${opt ? "opt" : ""}" data-tip="${esc(tip)}">${ok ? "✓" : opt ? "○" : "!"} ${esc(name)}</span>`;
+    const pk = (ok, opt, name, tip, key) => { const hand = key && !ok && (p.haken || {})[key]; ok = ok || hand; return `<span class="zw-p ${ok ? "ok" : ""} ${opt ? "opt" : ""} ${key ? "klick" : ""}" ${key ? `data-haken="${key}" role="button" tabindex="0"` : ""} data-tip="${esc(key ? (hand ? "Selbst abgehakt – klicken zum Entfernen" : ok ? tip : tip + " · klicken zum Abhaken") : tip)}">${ok ? "✓" : opt ? "○" : "!"} ${esc(name)}</span>`; };
     const tzIds = p.ziele.map((z, i) => z && norm(z) ? meta[i]?.id : null).filter(Boolean);
     if (tzIds.length) aus.push(pk(tzIds.every(id => ph.some(x => (x.tz || []).includes(id))), false, "Teilziele zugeordnet", "Teilziele in der Planungstabelle der Phase der Stunde zuordnen"));
     if (ph.length) aus.push(pk(["reflexion", "sicherung"].includes(art(ph[ph.length - 1].phase)) && !/^(nach dem hören|anschlussphase|bezeichnen|generalisierung)/i.test(ph[ph.length - 1].phase), false, "Abschluss", "Jede Stunde muss zwingend mit einem Abschluss/Feedback enden: Ergebnissicherung, abschließende Würdigung/Rückmeldung durch den Lehrenden an die SuS sowie ein Ausblick auf den folgenden Unterricht"));
     const refl = ph.find(x => /reflexion/i.test(x.phase));
-    if (ph.length) aus.push(pk(!!refl && +refl.min >= 6 && +refl.min <= 10, true, "Reflexion ca. 8 Min.", "Zeit einplanen: ca. 8 Minuten – nicht jede Stunde beinhaltet eine ausführliche Reflexion"));
+    if (ph.length) aus.push(pk(!!refl && +refl.min >= 6 && +refl.min <= 10, true, "Reflexion ca. 8 Min.", "Zeit einplanen: ca. 8 Minuten – nicht jede Stunde beinhaltet eine ausführliche Reflexion", "reflexion"));
     if (f === "deutsch") {
       const lb = [p.grobMeta?.kb, p.grobMeta2?.kb].filter(Boolean);
       if (lb.length === 2 && tzIds.length) { const imVerlauf = new Set(ph.flatMap(x => (x.tz || []).map(id => meta.find(m => m.id === id)?.kb)).filter(Boolean)); aus.push(pk(lb.every(b => imVerlauf.has(b)), false, "beide Lernbereiche im Verlauf", "Beide Lernbereiche müssen ersichtlich sein (über die zugeordneten Teilziele)")); }
@@ -255,17 +255,26 @@
     const { uhr } = L(), p = S.p; let z = 0;
     L().$$("tbody tr[data-i]", S.sec).forEach((tr, i) => { const m = +p.phasen[i].min || 0; L().$(".sv-z small", tr).textContent = `${uhr(p.beginn, z)}–${uhr(p.beginn, z + m)}`; const k = L().$(".sv-k-zeit", tr); if (k) k.innerHTML = `<b>${uhr(p.beginn, z)}</b><small>${m} Min.</small>`; z += m; });
     const s = L().$(".pl-summe", S.sec); s.textContent = `${z} / ${p.dauer} Min.`; s.className = `pl-summe ${z === p.dauer ? "ok" : "ab"}`;
-    const alt = L().$(".sv-leiste-w", S.sec); const d = document.createElement("div"); d.innerHTML = leiste(p, z); alt.replaceWith(d.firstElementChild); leisteBinden();
+    const alt = L().$(".sv-leiste-w", S.sec); const d = document.createElement("div"); d.innerHTML = leiste(p, z); alt.replaceWith(d.firstElementChild); leisteBinden(); pruefNachziehen();
+  };
+
+  const pruefNachziehen = () => {
+    const f = L().$(".sv-fuss", S.sec); if (!f || !sem()) return;
+    const alt = L().$(".sv-pr", f), d = document.createElement("div"); d.innerHTML = pruefpunkte(S.p, S.meta);
+    if (alt) alt.replaceWith(...d.childNodes); else f.append(...d.childNodes);
   };
 
   function binden() {
     const { $, $$ } = L(), sec = S.sec, p = S.p, tb = $("tbody", sec);
+    const fuss = $(".sv-fuss", sec);
+    if (fuss) { const haken = e => { const h = e.target.closest("[data-haken]"); if (!h) return; p.haken = { ...(p.haken || {}) }; if (p.haken[h.dataset.haken]) delete p.haken[h.dataset.haken]; else p.haken[h.dataset.haken] = true; S.aendern(); pruefNachziehen(); };
+      fuss.onclick = haken; fuss.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); haken(e); } }; }
     const zeileVon = e => { const tr = e.target.closest("tr[data-i]"); return tr ? [+tr.dataset.i, p.phasen[+tr.dataset.i], tr] : [-1]; };
     tb.oninput = e => {
       const f = e.target.dataset.f, [, x, tr] = zeileVon(e); if (!f || !x) return;
       if (f === "min") { x.min = Math.max(0, Math.round(+e.target.value) || 0); S.aendern(); zeitNachziehen(); return; }
       x[f] = e.target.isContentEditable ? e.target.innerText.trim() : e.target.value;
-      if (f === "phase") { tr.dataset.art = art(x.phase); const seg = $(`.sv-seg[data-i="${tr.dataset.i}"]`, sec); if (seg) { seg.dataset.art = tr.dataset.art; $("b", seg).textContent = x.phase || "Phase"; } }
+      if (f === "phase") { tr.dataset.art = art(x.phase); const seg = $(`.sv-seg[data-i="${tr.dataset.i}"]`, sec); if (seg) { seg.dataset.art = tr.dataset.art; $("b", seg).textContent = x.phase || "Phase"; } pruefNachziehen(); }
       S.aendern();
     };
     tb.onclick = e => {
@@ -420,21 +429,40 @@
   }
   /* Phasennamen: HSK-Begriffe (Sachunterricht/Schulgarten) gruppiert, sonst die Phasen der Fach-Vorlagen und die allgemeinen */
   function phaseVorschlag(feld, filtern) {
-    const { pop, esc } = L(), p = S.p, f = fachVon(p), q = filtern ? norm(feld.innerText).toLowerCase() : "";
-    const passt = n => !q || n.toLowerCase().includes(q) && n.toLowerCase() !== q;
+    const { pop, esc, IC } = L(), p = S.p, f = fachVon(p);
     const hsk = sem() && ["sachunterricht", "schulgarten"].includes(f);
-    const gruppen = hsk ? HSK_PH.gruppen.map(([g, l]) => [g, l.filter(passt)])
-      : [[sem() ? "Studienseminar" : "Phasen", [...new Set((sem() ? (FACH_VL[f] || [SEM_ALLG]) : VORLAGEN).flatMap(v => v.ph.map(x => x[0])))].filter(passt)], ["Weitere", PHASEN.filter(passt)]];
-    const schon = new Set(); gruppen.forEach(g => { g[1] = g[1].filter(n => !schon.has(n) && schon.add(n)); });
-    if (!gruppen.some(g => g[1].length)) { document.querySelector(".pl-pop.sv-pop-ph")?.remove(); return; }
-    const html = `<div class="pl-pop-titel sv-pop-k">Phase${hsk ? `<i>${f === "schulgarten" ? "Schulgarten" : "Sachunterricht"}</i>${L().sLink(HSK_PH.buch, HSK_PH.seite, HSK_PH.name)}` : ""}</div>
-      <div class="sv-ph-g ${hsk ? "drei" : ""}">${gruppen.filter(g => g[1].length).map(([g, l]) => `<div><h6>${esc(g)}</h6>${l.map(n => `<button data-phn="${esc(n)}">${esc(n)}</button>`).join("")}</div>`).join("")}</div>`;
+    const aktuell = norm(feld.innerText);
+    const roh = hsk ? HSK_PH.gruppen.map(([g, l]) => [g, l])
+      : [[sem() ? "Studienseminar" : "Phasen", [...new Set((sem() ? (FACH_VL[f] || [SEM_ALLG]) : VORLAGEN).flatMap(v => v.ph.map(x => x[0])))]], ["Weitere", PHASEN]];
+    const schon = new Set(); roh.forEach(g => { g[1] = g[1].filter(n => !schon.has(n) && schon.add(n)); });
+    const liste = q => {
+      q = q.toLowerCase();
+      const gr = roh.map(([g, l]) => [g, q ? l.filter(n => n.toLowerCase().includes(q)) : l]).filter(g => g[1].length);
+      if (!gr.length) return `<div class="sv-ph-leer">Keine passende Phase</div>`;
+      const zu = g => !q && !hsk && g === "Weitere" && !(roh[1]?.[1] || []).includes(aktuell);
+      return `<div class="sv-ph-g ${hsk ? "drei" : ""}">${gr.map(([g, l]) => `<div class="sv-ph-gr ${zu(g) ? "zu" : ""}"><h6>${zu(g) || g === "Weitere" && !hsk ? `<button class="sv-ph-auf" data-auf>${esc(g)}<i>${l.length}</i>${IC.runter || ""}</button>` : esc(g)}</h6><div class="sv-ph-l">${l.map(n => `<button data-phn="${esc(n)}" class="${n === aktuell ? "an" : ""}">${esc(n)}</button>`).join("")}</div></div>`).join("")}</div>`;
+    };
     const offenPop = document.querySelector(".pl-pop.sv-pop-ph");
-    if (offenPop && offenPop.dataset.feld === feld.closest("tr").dataset.i) { offenPop.innerHTML = html; return; }
+    if (offenPop && offenPop.dataset.feld === feld.closest("tr").dataset.i) {
+      if (filtern) { const q = norm(feld.innerText); const e = offenPop.querySelector(".sv-ph-liste"); if (e) e.innerHTML = liste(q); }
+      return;
+    }
+    const html = `<div class="sv-ph-kopf"><label class="sv-ph-such"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" placeholder="Phase suchen" spellcheck="false" autocomplete="off"></label>${hsk ? `<span class="sv-ph-q">${f === "schulgarten" ? "Schulgarten" : "Sachunterricht"} ${L().sLink(HSK_PH.buch, HSK_PH.seite, HSK_PH.name)}</span>` : ""}</div>
+      <div class="sv-ph-liste">${liste("")}</div>`;
     pop(feld, html, pp => {
       pp.classList.add("sv-pop-ph"); pp.dataset.feld = feld.closest("tr").dataset.i;
-      pp.addEventListener("pointerdown", e => { if (e.target.closest("[data-phn]")) e.preventDefault(); });
-      pp.onclick = e => { const b = e.target.closest("[data-phn]"); if (!b) return; feld.innerText = b.dataset.phn; feld.dispatchEvent(new Event("input", { bubbles: true })); pp.remove(); fokus(+feld.closest("tr").dataset.i, "lehrer"); };
+      const such = pp.querySelector(".sv-ph-such input"), box = pp.querySelector(".sv-ph-liste");
+      const nehmen = n => { feld.innerText = n; feld.dispatchEvent(new Event("input", { bubbles: true })); pp.remove(); fokus(+feld.closest("tr").dataset.i, "lehrer"); };
+      such.oninput = () => { box.innerHTML = liste(norm(such.value)); };
+      such.onkeydown = e => {
+        if (e.key === "Enter") { e.preventDefault(); const b = box.querySelector("[data-phn]:not(.sv-ph-gr.zu *)"); if (b) nehmen(b.dataset.phn); else if (norm(such.value)) nehmen(norm(such.value)); }
+        if (e.key === "Escape") { e.stopPropagation(); pp.remove(); }
+      };
+      pp.addEventListener("pointerdown", e => { if (e.target.closest("[data-phn],[data-auf]")) e.preventDefault(); });
+      pp.onclick = e => {
+        const a = e.target.closest("[data-auf]"); if (a) { a.closest(".sv-ph-gr").classList.toggle("zu"); return; }
+        const b = e.target.closest("[data-phn]"); if (b) nehmen(b.dataset.phn);
+      };
     });
   }
   function vorlageWaehlen(knopf) {
