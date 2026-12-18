@@ -466,6 +466,7 @@
   async function oeffnen(o) {
     await laden();
     const { esc, IC, $, $$, sLink, C, uid, datumDe, uhr, ic } = L();
+    const kurzDatum = d => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ""); if (!m) return datumDe(d); const t = new Date(+m[1], m[2] - 1, +m[3]); return `${["So","Mo","Di","Mi","Do","Fr","Sa"][t.getDay()]}., ${m[3]}.${m[2]}.${m[1].slice(2)}`; };
     if (!window.APA) await new Promise(ok => { const sc = document.createElement("script"); sc.src = "js/apa.js"; sc.onload = ok; sc.onerror = ok; document.head.append(sc); });
     const p = o.p, t = o.t, td = o.td, v = lv(p);
     vorbelegen(p);
@@ -554,7 +555,7 @@
         <div class="lvx-raster2">${LV.lerngruppe.map(f => karte(esc(f.name), feld("gf", f.id, g.f?.[f.id], f.ph) + folgen("feld:" + f.id), sLink("tlgus", f.seite, f.tip))).join("")}</div>
         <h3 class="lvx-h">Rahmenbedingungen</h3>
         ${karte("", `<div class="lvx-rahmen">${LV.rahmen.map(f => `<div class="lvx-r"><span>${esc(f.name)}</span><div>${feld("gr", f.id, g.r?.[f.id], f.ph)}${folgen("feld:" + f.id)}</div></div>`).join("")}
-          <div class="lvx-r"><span>Diese Stunde<small>${esc([datumDe(p.datum), p.beginn ? `${p.beginn}–${uhr(p.beginn, p.dauer)}` : ""].filter(Boolean).join(" · "))}</small></span><div>${feld("lvf", "heute", v.heute, "Besonderheiten heute, z. B. Vertretung, Ausflug am Vortag …")}</div></div></div>`)}
+          <div class="lvx-r"><span>Diese Stunde<small class="lvx-kurz">${esc([kurzDatum(p.datum), p.beginn ? `${p.beginn}–${uhr(p.beginn, p.dauer)}` : ""].filter(Boolean).join(" · "))}</small></span><div>${feld("lvf", "heute", v.heute, "Besonderheiten heute, z. B. Vertretung, Ausflug am Vortag …")}</div></div></div>`)}
         ${karte("Ich als Lehrperson", feld("lvf", "ich", v.ich, LV.ich.ph) + ((LV.ich.anfaenge || []).some(([, a]) => !v.ich.includes(a.trim())) ? `<div class="lvx-anf">${LV.ich.anfaenge.map(([n, a], i) => v.ich.includes(a.trim()) ? "" : `<button class="lvx-chip klein" data-ichanf="${i}" data-tip="${esc(a.trim())} …">${IC.plus}${esc(n)}</button>`).join("")}</div>` : ""), sLink("tlgus", LV.ich.seite, "Lehrvoraussetzungen als Stellschrauben: Fachwissen, Fachdidaktik, Diagnose, Klassenführung, Haltung (Tänzer, Kap. 7)"))}`}`;
     }
 
