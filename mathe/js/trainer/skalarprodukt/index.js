@@ -19,8 +19,8 @@ function winkelPaar() {
   const um = (x) => p.map((i, j) => x[i] * s[j]);
   return { u: um(u0).map((x) => x * a), v: um(v0).map((x) => x * b), w };
 }
-const wSchritt = (w) => auswahlSchritt({ id: 'w', titel: 'Winkel', frage: 'Wie groß ist der Winkel \\(\\varphi\\) zwischen den Vektoren?', optionen: WINKEL.map((x) => ({ id: String(x), text: `\\(${x}^\\circ\\)` })), soll: String(w), tipps: ['\\(\\cos\\varphi = \\frac{\\vec{u} \\cdot \\vec{v}}{|\\vec{u}| \\cdot |\\vec{v}|}\\); typische Werte: \\(\\cos 45^\\circ \\approx 0{,}71\\), \\(\\cos 60^\\circ = 0{,}5\\), \\(\\cos 90^\\circ = 0\\).'], loesung: `\\(\\varphi = ${w}^\\circ\\)` });
-const dotSchritt = (u, v) => zahlSchritt({ id: 'sp', titel: 'Skalarprodukt', frage: 'Berechne \\(\\vec{u} \\cdot \\vec{v}\\).', felder: [{ label: '\\vec{u} \\cdot \\vec{v} =', soll: skalar(u, v) }], tipps: ['Komponentenweise multiplizieren, dann addieren: \\(u_1v_1 + u_2v_2 + u_3v_3\\).'], loesung: `\\(${rechnung(u, v)} = ${skalar(u, v)}\\)` });
+const wSchritt = (w) => auswahlSchritt({ id: 'w', titel: 'Winkel', frage: 'Wie groß ist der Winkel \\(\\varphi\\) zwischen den Vektoren?', optionen: WINKEL.map((x) => ({ id: String(x), text: `\\(${x}^\\circ\\)` })), soll: String(w), tipps: ['\\(\\cos\\varphi = \\frac{\\vec{u} \\cdot \\vec{v}}{|\\vec{u}| \\cdot |\\vec{v}|}\\); typische Werte: \\(\\cos 45^\\circ \\approx 0{,}71\\), \\(\\cos 60^\\circ = 0{,}5\\), \\(\\cos 90^\\circ = 0\\).', 'Negatives Skalarprodukt heißt: Der Winkel ist stumpf (über \\(90^\\circ\\)).'], loesung: `\\(\\varphi = ${w}^\\circ\\)` });
+const dotSchritt = (u, v) => zahlSchritt({ id: 'sp', titel: 'Skalarprodukt', frage: 'Berechne \\(\\vec{u} \\cdot \\vec{v}\\).', felder: [{ label: '\\vec{u} \\cdot \\vec{v} =', soll: skalar(u, v) }], tipps: ['Komponentenweise multiplizieren, dann addieren: \\(u_1v_1 + u_2v_2 + u_3v_3\\).', `\\(${rechnung(u, v)}\\)`], loesung: `\\(${rechnung(u, v)} = ${skalar(u, v)}\\)` });
 
 export function neueAufgabe(stufe) {
   if (stufe === 'leicht') {
@@ -28,7 +28,7 @@ export function neueAufgabe(stufe) {
     let u = vec(), v = vec();
     if (orth) { u = [nichtNull(-4, 4), nichtNull(-4, 4), zufall(-3, 3)]; const q = wahl([1, 2]); v = [-u[1] * q, u[0] * q, 0]; }
     else { while (!u.some(Boolean)) u = vec(); while (skalar(u, v) === 0) v = vec(); }
-    return folge({ text: 'Gegeben sind zwei Vektoren.', tex: [`\\vec{u} = ${vt(u)}`, `\\vec{v} = ${vt(v)}`], schritte: [dotSchritt(u, v), auswahlSchritt({ id: 'o', titel: 'Orthogonal?', frage: 'Stehen die Vektoren senkrecht aufeinander?', optionen: [{ id: 'ja', text: 'ja, orthogonal' }, { id: 'nein', text: 'nein' }], soll: skalar(u, v) === 0 ? 'ja' : 'nein', tipps: ['Senkrecht genau dann, wenn das Skalarprodukt \\(0\\) ist.'], loesung: skalar(u, v) === 0 ? 'Skalarprodukt \\(0\\): orthogonal.' : 'Skalarprodukt \\(\\neq 0\\): nicht orthogonal.' })] });
+    return folge({ text: 'Gegeben sind zwei Vektoren.', tex: [`\\vec{u} = ${vt(u)}`, `\\vec{v} = ${vt(v)}`], schritte: [dotSchritt(u, v), auswahlSchritt({ id: 'o', titel: 'Orthogonal?', frage: 'Stehen die Vektoren senkrecht aufeinander?', optionen: [{ id: 'ja', text: 'ja, orthogonal' }, { id: 'nein', text: 'nein' }], soll: skalar(u, v) === 0 ? 'ja' : 'nein', tipps: ['Senkrecht genau dann, wenn das Skalarprodukt \\(0\\) ist.', `Eben berechnet: \\(\\vec{u} \\cdot \\vec{v} = ${skalar(u, v)}\\).`], loesung: skalar(u, v) === 0 ? 'Skalarprodukt \\(0\\): orthogonal.' : 'Skalarprodukt \\(\\neq 0\\): nicht orthogonal.' })] });
   }
   if (stufe === 'mittel') {
     const { u, v, w } = winkelPaar();

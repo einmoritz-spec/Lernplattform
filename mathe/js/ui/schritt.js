@@ -7,6 +7,27 @@ import { formel, mitFormeln } from './formel.js';
 import { icon } from './icons.js';
 import { beginne as diagnoseStart, ende as diagnoseEnde } from '../core/diagnose.js';
 
+// Letzte Tippstufe „Ansatz“: die Musterlösung bis vor das Endergebnis (z. B. „D = 3 · 2 − 1 · 4 = …“).
+// Nur bei genau einem Formelblock mit einer Rechnung davor, damit nichts verraten oder zerschnitten wird.
+export function ansatzTipp(loesung) {
+  if (typeof loesung !== 'string') return null;
+  const m = /^\\\((.*)\\\)$/s.exec(loesung.trim());
+  if (!m || /\\\(|\\\)/.test(m[1])) return null;
+  const t = m[1];
+  let tiefe = 0, letzte = -1, rel = '=';
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i];
+    if (c === '{') tiefe++; else if (c === '}') tiefe--;
+    else if (tiefe === 0 && c === '=' && t[i - 1] !== '\\') { letzte = i; rel = '='; }
+    else if (tiefe === 0 && t.startsWith('\\approx', i)) { letzte = i; rel = '\\approx'; }
+  }
+  if (letzte < 0) return null;
+  const vor = t.slice(0, letzte).trim();
+  const nach = t.slice(letzte + rel.length).trim();
+  if (!/=/.test(vor) || !/[+\-]|\\cdot|\\frac|\\sqrt|\^|\//.test(vor.slice(vor.indexOf('=') + 1)) || /\\Rightarrow|\\quad|,/.test(nach.replace(/\{,\}/g, '')) || nach.length > 40) return null;
+  return `Ansatz: \\(${vor} ${rel} \\ldots\\)`;
+}
+
 const INDEX = '₁₂₃₄₅₆₇₈₉';
 
 export class SchrittAnsicht {
@@ -170,7 +191,10 @@ export class SchrittAnsicht {
     const ein = li.querySelector('.schritt-eingabe');
     const holen = this.baueEingabe(s, ein, li);
     let tippNr = 0;
-    const gezeigt = new Set();   // Hinweise, die schon als Rückmeldung dastanden – der Tipp-Knopf wiederholt sie nicht
+    const gezeigt = new Set();
+    // Gibt es nur wenige Tipps, kommt als letzte Stufe der Rechenansatz aus der Musterlösung dazu
+    const ansatz = ansatzTipp(s.loesung);
+    if (ansatz && s.tipps && !s.tipps.some((t) => t.includes(ansatz.slice(9, 30)))) s.tipps = [...s.tipps, ansatz];   // Hinweise, die schon als Rückmeldung dastanden – der Tipp-Knopf wiederholt sie nicht
 
     const pruefen = (antwort = holen()) => {
       if (antwort == null) return;
