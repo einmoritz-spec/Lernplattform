@@ -63,11 +63,13 @@ export function neueAufgabe(stufe) {
   const sch = [
     termSchritt({ id: 'term', titel: 'Term der Umkehrfunktion', frage: 'Löse \\(y = f(x)\\) nach \\(x\\) auf und vertausche dann \\(x\\) und \\(y\\).', label: 'f^{-1}(x) =', f: fi, xs: xsI, plain,
       tipps: ['Schreibe \\(y = \\ldots\\), stelle nach \\(x\\) um, tausche die Variablen.', umstellen], loesung: `\\(${texI}\\)`,
-      falsch: [{ f: (x) => 1 / f(x), hinweis: '\\(f^{-1}\\) ist nicht \\(\\frac{1}{f}\\) – es geht ums Umstellen nach \\(x\\).' }] }),
+      falsch: [{ f: (x) => 1 / f(x), hinweis: '\\(f^{-1}\\) ist nicht \\(\\frac{1}{f}\\) – es geht ums Umstellen nach \\(x\\).' }, { f, hinweis: 'Das ist noch \\(f\\) selbst. Stelle \\(y = f(x)\\) nach \\(x\\) um.' }] }),
     auswahlSchritt({ id: 'def', titel: 'Definitionsbereich', frage: 'Welchen Definitionsbereich hat \\(f^{-1}\\)?', optionen: opt, soll: W,
-      tipps: ['Der Definitionsbereich von \\(f^{-1}\\) ist der Wertebereich von \\(f\\).'], loesung: `\\(D_{f^{-1}} = W_f = ${W}\\)` }),
+      tipps: ['Der Definitionsbereich von \\(f^{-1}\\) ist der Wertebereich von \\(f\\).', 'Welche \\(y\\)-Werte nimmt \\(f\\) an? Schau dir den Graphen von \\(f\\) an.'],
+      hinweise: D !== W ? { [D]: 'Das ist der Definitionsbereich von \\(f\\). Beim Umkehren tauschen \\(D\\) und \\(W\\) die Rollen.' } : {}, loesung: `\\(D_{f^{-1}} = W_f = ${W}\\)` }),
     zahlSchritt({ id: 'wert', titel: 'Wert der Umkehrfunktion', frage: `Berechne \\(f^{-1}(${z(y0r)})\\) (zwei Nachkommastellen).`, felder: [{ label: `f^{-1}(${z(y0r)}) \\approx`, soll: fi(y0r) }],
-      tipps: ['Einsetzen in den Term – oder: Für welches \\(x\\) ist \\(f(x) = \\ldots\\)?'], loesung: `\\(f^{-1}(${z(y0r)}) \\approx ${z(+fi(y0r).toFixed(2))}\\)` }),
+      tipps: ['Einsetzen in den Term – oder: Für welches \\(x\\) ist \\(f(x) = \\ldots\\)?', `Setze \\(${z(y0r)}\\) für \\(x\\) in \\(${texI}\\) ein.`],
+      falsch: Number.isFinite(f(y0r)) && Math.abs(f(y0r) - fi(y0r)) > 0.05 ? [{ werte: [f(y0r)], hinweis: 'Das ist \\(f(\\ldots)\\) – gesucht ist der Wert der Umkehrfunktion.' }] : [], loesung: `\\(f^{-1}(${z(y0r)}) \\approx ${z(+fi(y0r).toFixed(2))}\\)` }),
   ];
   const g = [{ f, farbe: FARBEN[0] }];
   return folge({ text: 'Bestimme die Umkehrfunktion.', tex,

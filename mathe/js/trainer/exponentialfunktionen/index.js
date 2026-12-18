@@ -27,17 +27,26 @@ function eigenschaften(stufe) {
   const wachsend = (a > 1) === (c > 0);
   const sch = [
     zahlSchritt({ id: 'y', titel: 'Schnittpunkt mit der y-Achse', frage: 'Berechne \\(f(0)\\).', felder: [{ label: 'f(0) =', soll: c + d }],
-      tipps: ['\\(a^0 = 1\\) für jede Basis.'], loesung: `\\(f(0) = ${z(c)} \\cdot 1${d ? (d > 0 ? ` + ${d}` : ` - ${-d}`) : ''} = ${z(c + d)} \\Rightarrow S_y(0 \\mid ${z(c + d)})\\)` }),
+      tipps: ['\\(a^0 = 1\\) für jede Basis.', `\\(f(0) = ${z(c)} \\cdot ${z(a)}^{0}${d ? (d > 0 ? ` + ${d}` : ` - ${-d}`) : ''}\\)`],
+      falsch: [
+        ...(d ? [{ werte: [c], hinweis: `Die Verschiebung \\(${d > 0 ? `+ ${d}` : `- ${-d}`}\\) gehört auch dazu.` }, { werte: [d], hinweis: '\\(a^0\\) ist 1, nicht 0 – der Faktor \\(c\\) bleibt stehen.' }] : [{ werte: [0], hinweis: '\\(a^0\\) ist 1, nicht 0.' }]),
+        ...(a !== 1 ? [{ werte: [c * a + d], hinweis: '\\(a^0 = 1\\), nicht \\(a\\).' }] : []),
+      ], loesung: `\\(f(0) = ${z(c)} \\cdot 1${d ? (d > 0 ? ` + ${d}` : ` - ${-d}`) : ''} = ${z(c + d)} \\Rightarrow S_y(0 \\mid ${z(c + d)})\\)` }),
     auswahlSchritt({ id: 'mono', titel: 'Monotonie', frage: 'Wie verläuft der Graph?', optionen: VERLAUF, soll: wachsend ? 'wachsend' : 'fallend',
-      tipps: [`Basis \\(a = ${z(a)}\\) ist ${a > 1 ? 'größer' : 'kleiner'} als 1${c < 0 ? ', aber der Vorfaktor ist negativ (Spiegelung an der x-Achse)' : ''}.`],
+      tipps: [`Basis \\(a = ${z(a)}\\) ist ${a > 1 ? 'größer' : 'kleiner'} als 1${c < 0 ? ', aber der Vorfaktor ist negativ (Spiegelung an der x-Achse)' : ''}.`, 'Setze zwei Werte ein, z. B. \\(f(0)\\) und \\(f(1)\\), und vergleiche.'],
+      hinweise: { konstant: 'Konstant wäre der Graph nur bei der Basis \\(a = 1\\).', [wachsend ? 'fallend' : 'wachsend']: c < 0 ? 'Der negative Vorfaktor spiegelt den Graphen an der x-Achse – das kehrt die Richtung um.' : `Bei \\(a ${a > 1 ? '> 1' : '< 1'}\\) wird \\(a^x\\) mit wachsendem \\(x\\) ${a > 1 ? 'größer' : 'kleiner'}.` },
       loesung: `${wachsend ? 'wachsend' : 'fallend'}: \\(a ${a > 1 ? '>' : '<'} 1\\)${c < 0 ? ' und \\(c < 0\\) kehrt das um' : ''}` }),
     zahlSchritt({ id: 'asym', titel: 'Waagerechte Asymptote', frage: 'Der Graph nähert sich einer waagerechten Geraden \\(y = k\\). Bestimme \\(k\\).', felder: [{ label: 'k =', soll: d }],
-      tipps: ['\\(a^x\\) geht auf einer Seite gegen 0 – übrig bleibt die Verschiebung.'], loesung: `\\(y = ${z(d)}\\)` }),
+      tipps: ['\\(a^x\\) geht auf einer Seite gegen 0 – übrig bleibt die Verschiebung.', `Setze ein sehr ${a > 1 ? 'kleines' : 'großes'} \\(x\\) ein: \\(${z(c)} \\cdot ${z(a)}^{x}\\) ist dann fast 0.`],
+      falsch: [...(c !== d ? [{ werte: [c], hinweis: 'Der Faktor \\(c\\) streckt den Graphen nur – die Asymptote verschiebt sich mit dem Summanden am Ende.' }] : []), ...(d ? [{ werte: [0], hinweis: `Ohne Verschiebung wäre es \\(y = 0\\) – hier wird alles um \\(${d}\\) verschoben.` }] : [])],
+      loesung: `\\(y = ${z(d)}\\)` }),
   ];
   const x1 = zufall(2, 3);
   sch.push(zahlSchritt({ id: 'wert', titel: 'Funktionswert', frage: `Berechne \\(f(${x1})\\) und \\(f(-1)\\).`,
     felder: [{ label: `f(${x1}) =`, soll: f(x1) }, { label: 'f(-1) =', soll: f(-1) }], tol: 0.006,
-    tipps: [`\\(${z(a)}^{-1} = \\frac{1}{${z(a)}}\\)`], loesung: `\\(f(${x1}) = ${dezTex(f(x1), 3)},\\quad f(-1) = ${dezTex(f(-1), 3)}\\)` }));
+    tipps: [`\\(${z(a)}^{-1} = \\frac{1}{${z(a)}}\\)`, `Erst die Potenz, dann mal \\(${z(c)}\\): \\(f(${x1}) = ${z(c)} \\cdot ${z(a)}^{${x1}}${d ? (d > 0 ? ` + ${d}` : ` - ${-d}`) : ''}\\)`],
+    falsch: [{ werte: [f(x1), -c * a + d], hinweis: 'Ein negativer Exponent macht nichts negativ: \\(a^{-1} = \\frac{1}{a}\\).' }, ...(c !== 1 ? [{ werte: [(c * a) ** x1 + d, f(-1)], hinweis: `Erst die Potenz \\(${z(a)}^{${x1}}\\), dann mal \\(${z(c)}\\) – nicht \\((${z(c)} \\cdot ${z(a)})^{${x1}}\\).` }] : [])],
+    loesung: `\\(f(${x1}) = ${dezTex(f(x1), 3)},\\quad f(-1) = ${dezTex(f(-1), 3)}\\)` }));
   if (stufe !== 'leicht' && d === 0 && c > 0) {
     const verd = a > 1;
     const t = Math.log(verd ? 2 : 0.5) / Math.log(a);
@@ -64,12 +73,16 @@ function aufstellen(stufe) {
     zahlSchritt({ id: 'a', titel: 'Wachstumsfaktor', frage: `Ansatz \\(f(x) = c \\cdot a^x\\). Teile die beiden Gleichungen durcheinander und bestimme \\(a\\).`,
       felder: [{ label: 'a =', soll: a }],
       tipps: [`\\(\\dfrac{f(${x2})}{f(${x1})} = a^{${x2 - x1}} = \\dfrac{${z(Q.y)}}{${z(P.y)}}\\)`, `Dann die ${x2 - x1 === 1 ? '' : `${x2 - x1}. `}Wurzel ziehen.`],
+      falsch: [...(x2 - x1 > 1 ? [{ werte: [Q.y / P.y], hinweis: `Das ist \\(a^{${x2 - x1}}\\) – jetzt noch die ${x2 - x1}. Wurzel ziehen.` }] : []), { werte: [Q.y - P.y], hinweis: 'Bei Exponentialfunktionen werden die Funktionswerte geteilt, nicht abgezogen.' }],
       loesung: `\\(a^{${x2 - x1}} = ${z(Q.y / P.y)} \\Rightarrow a = ${z(a)}\\)` }),
     zahlSchritt({ id: 'c', titel: 'Anfangswert', frage: 'Bestimme \\(c\\).', felder: [{ label: 'c =', soll: c }],
-      tipps: [x1 === 0 ? 'Bei \\(x = 0\\) ist \\(f(0) = c\\).' : `\\(${z(P.y)} = c \\cdot ${z(a)}^{${x1}}\\) nach \\(c\\) auflösen.`],
+      tipps: [x1 === 0 ? 'Bei \\(x = 0\\) ist \\(f(0) = c\\).' : `\\(${z(P.y)} = c \\cdot ${z(a)}^{${x1}}\\) nach \\(c\\) auflösen.`, ...(x1 === 0 ? [] : [`Durch \\(${z(a)}^{${x1}} = ${z(a ** x1)}\\) teilen.`])],
+      falsch: x1 === 0 ? [] : [{ werte: [P.y], hinweis: `\\(P\\) liegt bei \\(x = ${x1}\\), nicht bei 0 – \\(c\\) ist der Wert bei \\(x = 0\\).` }, { werte: [P.y * a ** x1], hinweis: `Beim Auflösen durch \\(${z(a)}^{${x1}}\\) teilen, nicht damit malnehmen.` }],
       loesung: `\\(c = ${z(c)}\\)` }),
     termSchritt({ id: 'term', titel: 'Funktionsgleichung', frage: 'Gib die Funktionsgleichung an.', f, xs: stellen(-2, 3), plain: `${c}*${a}^x`,
-      tipps: ['\\(f(x) = c \\cdot a^x\\)'], loesung: `\\(f(x) = ${fakMal(c)}${z(a)}^{x}\\)` }),
+      tipps: ['\\(f(x) = c \\cdot a^x\\)', `Setze die gefundenen Werte ein: \\(c = ${z(c)}\\), \\(a = ${z(a)}\\).`],
+      falsch: [{ f: (x) => a * c ** x, hinweis: '\\(c\\) und \\(a\\) vertauscht: \\(c\\) steht vorne als Faktor, \\(a\\) ist die Basis.' }],
+      loesung: `\\(f(x) = ${fakMal(c)}${z(a)}^{x}\\)` }),
   ];
   if (stufe === 'schwer') {
     const y = wahl([10, 20, 50, 100].filter((v) => Math.abs(Math.log(v / c) / Math.log(a)) < 12));
