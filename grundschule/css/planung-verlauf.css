@@ -162,6 +162,7 @@
 .sv-toast{position:fixed;z-index:90;left:50%;bottom:24px;transform:translate(-50%,16px);opacity:0;transition:opacity .2s,transform .2s;display:flex;align-items:center;gap:14px;background:#2a3240;color:#fff;border-radius:12px;padding:10px 12px 10px 16px;font:700 14px Nunito,sans-serif;box-shadow:0 8px 28px rgba(0,0,0,.22)}
 .sv-toast.da{opacity:1;transform:translate(-50%,0)}
 .sv-toast button{border:0;background:none;color:#9fc3ff;font:800 14px Nunito,sans-serif;cursor:pointer;padding:4px 6px;border-radius:7px}
+.sv-toast button.nein{color:rgba(255,255,255,.6);font-weight:700}
 .sv-toast button:hover{background:rgba(255,255,255,.1)}
 
 /* Druck */

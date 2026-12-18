@@ -471,7 +471,7 @@
         const v = [...VORLAGEN, ...Object.values(FACH_VL).flat(), ...eigene].find(y => y.id === k.dataset.v);
         if (inhalt && !k.classList.contains("frage")) { k.classList.add("frage"); k.dataset.frage = `Ersetzt ${p.phasen.length} Phasen samt Einträgen – nochmal klicken`; return; }
         const alt = structuredClone(p.phasen);
-        p.phasen = anwenden(v, p.dauer); pp.remove(); geaendert(true);
+        p.phasen = anwenden(v, p.dauer); p.vorlage = v.id; pp.remove(); geaendert(true);
         if (inhalt) hinweis("Vorlage übernommen", () => { p.phasen = alt; geaendert(true); });
       };
     });
@@ -499,6 +499,28 @@
       };
     });
   }
+  /* Dauer geändert, Verlauf stammt aus einer Vorlage: kurz nachfragen, ob die Minuten mitgehen sollen */
+  function dauerGeaendert(p, alt, fertig) {
+    if (!p.vorlage || !p.phasen?.length || alt === p.dauer) return;
+    const summe = p.phasen.reduce((a, x) => a + (+x.min || 0), 0); if (!summe) return;
+    const ziel = summe === alt ? p.dauer : Math.max(p.phasen.length, Math.round(summe * p.dauer / alt));
+    document.querySelector(".sv-toast")?.remove();
+    const t = document.createElement("div"); t.className = "sv-toast sv-frage";
+    t.innerHTML = `<span>Phasen auf ${p.dauer} Min. anpassen?</span><button data-ja>Anpassen</button><button data-nein class="nein">Nein</button>`;
+    document.body.append(t); requestAnimationFrame(() => t.classList.add("da"));
+    const weg = () => { t.classList.remove("da"); setTimeout(() => t.remove(), 250); }, zeit = setTimeout(weg, 10000);
+    t.querySelector("[data-nein]").onclick = () => { clearTimeout(zeit); weg(); };
+    t.querySelector("[data-ja]").onclick = () => {
+      clearTimeout(zeit); weg();
+      const vorher = p.phasen.map(x => x.min), f = ziel / summe;
+      const mins = p.phasen.map(x => Math.max(1, Math.round((+x.min || 0) * f)));
+      let diff = ziel - mins.reduce((a, b) => a + b, 0);
+      const reihe = mins.map((m, i) => i).sort((a, b) => mins[b] - mins[a]);
+      for (let k = 0; diff !== 0 && k < 500; k++) { const i = reihe[k % reihe.length]; if (diff > 0) { mins[i]++; diff--; } else if (mins[i] > 1) { mins[i]--; diff++; } }
+      p.phasen.forEach((x, i) => x.min = mins[i]); fertig();
+      setTimeout(() => hinweis("Phasen angepasst", () => { p.phasen.forEach((x, i) => x.min = vorher[i]); fertig(); }), 260);
+    };
+  }
   /* Kurzer Hinweis unten mit „Rückgängig“ */
   function hinweis(text, zurueck) {
     document.querySelector(".sv-toast")?.remove();
@@ -509,5 +531,5 @@
     setTimeout(weg, 6000);
   }
 
-  window.PlanungVerlauf = { zeigen, migrieren, sozialText, artikulation, neuePhase, art, SOZ_NAME, METHODE };
+  window.PlanungVerlauf = { zeigen, dauerGeaendert, migrieren, sozialText, artikulation, neuePhase, art, SOZ_NAME, METHODE };
 })();
