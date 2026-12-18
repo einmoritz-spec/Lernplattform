@@ -259,6 +259,7 @@ function karte(d, c, m, seite, w, h, g) {
   const unten = textKarte(c, w, h * .32, m[1], { fs: g.klein, mitte: true, farbe: FARBE.grau });
   return svg + oben + `<g transform="rotate(180 ${r2(w / 2)} ${r2(h * .84)}) translate(0 ${r2(h * .68)})">${unten}</g>`;
 }
+const GR_CACHE = new Map();
 baustein("maerchenraetsel", {
   blatt: () => AB.BOGEN_BLATT(),
   name: "Märchenrätsel", kat: "quiz", ohneBeispiel: true,
@@ -278,11 +279,16 @@ baustein("maerchenraetsel", {
   render(d, c) {
     const l = auswahl(d), zeilen = 6, cache = {}, art = d.titel || "luecke";
     let g = null;   // einheitliche Schriftgrößen für alle Karten (beim ersten Kasten bestimmt)
-    const groessen = (w, h) => ({
-      inhalt: Math.min(...l.map(m => passt(c, w, h, m[2], { max: Math.min(c.size * 1.25, 15) }))),
-      titel: Math.min(...l.map(m => passt(c, w, art === "beides" ? h * .68 : h, `**${art === "voll" ? m[1] : luecken(m[1])}**`, { max: c.size * 1.5, mitte: true }))),
-      klein: Math.min(...l.map(m => passt(c, w, h * .32, m[1], { max: c.size * .8, mitte: true }))) });
-    return AB.kartenBogen(c, d, 2, zeilen, l.length * 2, (i, w, h) => { g ||= groessen(w, h); const m = l[i >> 1], s = i & 1; return cache[i] ||= karte(d, c, m, s, w, h, g); });
+    /* kleinste passende Größe über alle Karten: jede Karte sucht nur unterhalb des bisherigen Minimums weiter (sonst je Karte Dutzende Probesätze) */
+    const minPasst = (max, fn) => l.reduce((cap, m) => { const [inhalt, h, o] = fn(m); return passt(c, w0, h, inhalt, { ...o, max: cap }); }, max);
+    let w0 = 0;
+    const groessen = (w, h) => { const key = [c.fam, c.size, r2(w), r2(h), art, l.map(m => m[0]).join()].join("|"); if (GR_CACHE.has(key)) return GR_CACHE.get(key); w0 = w;
+      const g2 = {
+        inhalt: minPasst(Math.min(c.size * 1.25, 15), m => [m[2], h, {}]),
+        titel: minPasst(c.size * 1.5, m => [`**${art === "voll" ? m[1] : luecken(m[1])}**`, art === "beides" ? h * .68 : h, { mitte: true }]),
+        klein: minPasst(c.size * .8, m => [m[1], h * .32, { mitte: true }]) };
+      if (GR_CACHE.size > 100) GR_CACHE.clear(); GR_CACHE.set(key, g2); return g2; };
+    return AB.kartenBogen(c, d, 2, zeilen, l.length * 2, (i, w, h) => { g ||= AB.txPause(() => groessen(w, h));  /* Probesätze nicht als bearbeitbare Texte zählen */ const m = l[i >> 1], s = i & 1; return cache[i] ||= karte(d, c, m, s, w, h, g); });
   },
 });
 })();

@@ -197,8 +197,12 @@ const KREIS = {
   frosch: { name: "Vom Laich zum Frosch", st: ["Laich", "Kaulquappe", "Kaulquappe mit Hinterbeinen", "Kaulquappe mit Hinter- und Vorderbeinen", "Jungfrosch", "Frosch"] },
   jahr: { name: "Jahreszeiten", st: ["Frühling", "Sommer", "Herbst", "Winter"] },
   eigen: { name: "Eigener Kreislauf", st: [] },
+  leer: { name: "Leerer Kreislauf", st: [] },
 };
-const stationen = d => d.vorlage === "eigen" ? String(d.eigenSt || "").split(",").map(s => s.trim()).filter(Boolean) : (KREIS[d.vorlage] || KREIS.wasser).st;
+/* leerer Kreislauf: Anzahl der Kästen frei wählbar; die Kästen werden so breit wie für ein langes Wort gemessen, bleiben aber leer */
+const LEER_MASS = "Schmetterling";
+const leerAnzahl = d => Math.max(3, Math.min(8, +d.anzahl || 4));
+const stationen = d => d.vorlage === "leer" ? Array(leerAnzahl(d)).fill(LEER_MASS) : d.vorlage === "eigen" ? String(d.eigenSt || "").split(",").map(s => s.trim()).filter(Boolean) : (KREIS[d.vorlage] || KREIS.wasser).st;
 const PFEIL = "#8f9ba7";
 /* Farbfamilien: eine Grundfarbe (Farbton h, Sättigung s), die Kästen werden gleichmäßig in der Helligkeit abgestuft –
    Füllung von sehr hell nach mittelhell, Rand jeweils deutlich dunkler als die eigene Füllung, damit jede Stufe gleich weit springt. */
@@ -298,16 +302,18 @@ baustein("kreislauf", {
   neu: () => ({ anw: "Schreibe die Stationen in die Kästchen.", vorlage: "schmetterling", modus: "beschriften", wortspeicher: true, mitte: true, farbig: true, farbe: "salbei", mix: [], lin: "4" }),
   f: [{ t: "wahl", k: "vorlage", l: "Kreislauf", o: Object.entries(KREIS).map(([k, v]) => [k, v.name]), gen: true },
     { t: "text", k: "eigenSt", l: "Stationen (mit Komma, 3–8)", wenn: d => d.vorlage === "eigen", gen: true },
-    { t: "wahl", k: "modus", l: "Aufbau", o: [["beschriften", "Kästchen beschriften"], ["nummern", "Reihenfolge nummerieren"]] },
-    { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "nummern" }, { t: "an", k: "mitte", l: "Titel in der Mitte", wenn: d => d.vorlage !== "eigen" },
+    { t: "wahl", k: "anzahl", l: "Anzahl Kästen", o: ["3", "4", "5", "6", "7", "8"].map(x => [x, x]), wenn: d => d.vorlage === "leer", gen: true },
+    { t: "text", k: "leerTitel", l: "Titel in der Mitte", wenn: d => d.vorlage === "leer" },
+    { t: "wahl", k: "modus", l: "Aufbau", o: [["beschriften", "Kästchen beschriften"], ["nummern", "Reihenfolge nummerieren"]], wenn: d => d.vorlage !== "leer" },
+    { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "nummern" && d.vorlage !== "leer" }, { t: "an", k: "mitte", l: "Titel in der Mitte", wenn: d => d.vorlage !== "eigen" && d.vorlage !== "leer" },
     { t: "an", k: "farbig", l: "Farbig", standard: true }, { t: "wahl", k: "farbe", l: "Farben", o: Object.entries(FAMILIEN).map(([k, v]) => [k, v.name]), wenn: d => d.farbig !== false },
-    { t: "wuerfel", l: "Anordnung mischen", wenn: d => d.modus === "nummern" }, { t: "lin", k: "lin", l: "Schreiblinien", wenn: d => d.modus !== "nummern" }],
-  gen(d) { anwJe(d, KL_ANW, d.modus || "beschriften"); const n = stationen(d).length; d.mix = mischen([...Array(n).keys()]); if (n > 2 && d.mix.every((v, i) => v === i)) d.mix.push(d.mix.shift()); },
+    { t: "wuerfel", l: "Anordnung mischen", wenn: d => d.modus === "nummern" && d.vorlage !== "leer" }, { t: "lin", k: "lin", l: "Schreiblinien", wenn: d => d.modus !== "nummern" }],
+  gen(d) { if (d.vorlage === "leer") { d.modus = "beschriften"; d.anzahl ||= "4"; } anwJe(d, KL_ANW, d.modus || "beschriften"); const n = stationen(d).length; d.mix = mischen([...Array(n).keys()]); if (n > 2 && d.mix.every((v, i) => v === i)) d.mix.push(d.mix.shift()); },
   render(d, c) {
     kurzLin(d);
     const st = stationen(d).slice(0, 8), n = st.length, o = { fam: c.fam, size: c.size };
     if (n < 3) return { h: 20, svg: txt(0, 8, "Mindestens drei Stationen eintragen.", { ...o, farbe: G }), br: [] };
-    const nummern = d.modus === "nummern", pos = nummern ? (d.mix && d.mix.length === n ? d.mix : [...Array(n).keys()]) : [...Array(n).keys()];
+    const leer = d.vorlage === "leer", nummern = !leer && d.modus === "nummern", pos = nummern ? (d.mix && d.mix.length === n ? d.mix : [...Array(n).keys()]) : [...Array(n).keys()];
     const art = kurzArt(d, c), probe = kurzFeld(art, 40, 1, c, { probe: true }), sz = probe.size, pad = 1.6, nrW = 7;
     const oz = { ...o, size: c.size * .9 };
     const extra = 2 * pad + (nummern ? nrW + 1 : (probe.x0 || 0) + 2.5);
@@ -406,11 +412,12 @@ baustein("kreislauf", {
         svg += S.pfad(`M${r2(p2[0] + s2 * Math.cos(ang + 2.6))} ${r2(p2[1] + s2 * Math.sin(ang + 2.6))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] + s2 * Math.cos(ang - 2.6))} ${r2(p2[1] + s2 * Math.sin(ang - 2.6))}`, { farbe: pfeilF, d: .5 });
       });
       /* Titel in der Mitte, nur wenn er frei Platz hat */
-      if (d.mitte !== false && d.vorlage !== "eigen" && KREIS[d.vorlage]) {
+      const mTitel = leer ? String(d.leerTitel || "").trim() : d.mitte !== false && d.vorlage !== "eigen" && KREIS[d.vorlage] ? KREIS[d.vorlage].name : "";
+      if (mTitel) {
         const iw = Math.min(...P.map((p, i) => Math.abs(p[0] - cx) > 2 ? Math.abs(p[0] - cx) - BW[i] / 2 : 1e9)) * 2 - 6;
         const ih = Math.min(...P.map((p, i) => Math.abs(p[1] - cy) > 2 ? Math.abs(p[1] - cy) - hI(i) / 2 : 1e9)) * 2 - 4, ot = { fam: c.fam, size: c.size * .85, b: true, farbe: FV.titel };
         if (iw > 18 && ih > K(c) * 1.4) {
-          const z = teileFuer(KREIS[d.vorlage].name, iw, ot.size, c.fam), lh = K(c) * 1.05;
+          const z = teileFuer(mTitel, iw, ot.size, c.fam), lh = K(c) * 1.05;
           if (z.length * lh < ih && z.every(t => txtBreite(t, ot) <= iw)) z.forEach((t, j) => { svg += txt(cx, cy + (j - (z.length - 1) / 2) * lh + K(c) * .3, t, { ...ot, anchor: "mitte" }); });
         }
       }
@@ -431,14 +438,14 @@ baustein("kreislauf", {
       } else {
         const Lz = kurzFeld(art, bwi - 2 * pad, zi, c, { ohneRahmen: true });
         svg += g(x + pad, y + pad, Lz.svg);
-        if (c.loes) tl[i].forEach((tt, j) => { svg += txt(x + pad + (Lz.x0 || 0) + 1, y + pad + Lz.grund[j], tt, { fam: c.fam, size: szS, farbe: L }); });
+        if (c.loes && !leer) tl[i].forEach((tt, j) => { svg += txt(x + pad + (Lz.x0 || 0) + 1, y + pad + Lz.grund[j], tt, { fam: c.fam, size: szS, farbe: L }); });
       }
     }
     /* tatsächliche Ober- und Unterkante: oben und unten keinen Leerraum lassen */
     const oben = Math.min(...P.map((p, i) => p[1] - hI(i) / 2)), unten = Math.max(...P.map((p, i) => p[1] + hI(i) / 2));
     svg = g(0, -oben, svg); const hoehe = unten - oben;
     let h = hoehe + 3;
-    if (!nummern && d.wortspeicher !== false) {
+    if (!nummern && !leer && d.wortspeicher !== false) {
       /* Wortspeicher in der Farbfamilie des Kreislaufs (aus: grau) */
       const wf = d.farbig === false ? { fuell: "#f4f5f6", rand: "#9aa3ab" } : { fuell: hexMix(FV.rand[0], "#ffffff", .9), rand: FV.rand[Math.floor((n - 1) / 2)] };
       const ws = wsBox(h, stabil(st), c, undefined, wf); svg += ws.svg; h += ws.h;

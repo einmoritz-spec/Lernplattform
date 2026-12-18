@@ -101,10 +101,32 @@ function anweisung(b, c, nr) {
 /* einen Baustein rendern (mit Zwischenspeicher) */
 /* wie weit ragt eine Zeichnung seitlich über 0 … w hinaus (im Browser gemessen) */
 let messSvg = null;
+/* Mess-SVG in einem Schatten-DOM: Änderungen daran lösen keine MutationObserver der Seite aus (die beobachten document.body)
+   und lassen das restliche Dokument nicht neu berechnen – das war bei großen Bausteinen der Hauptteil der Rechenzeit. */
+function messVorbereiten() {
+  if (messSvg) return;
+  const host = document.createElement("div");
+  host.style.cssText = "position:absolute;left:-9999px;top:0;width:0;height:0;overflow:hidden;visibility:hidden;pointer-events:none;contain:strict";
+  document.body.appendChild(host);
+  const wurzel = host.attachShadow ? host.attachShadow({ mode: "open" }) : host;
+  const st = document.createElement("style"); st.textContent = "svg text{font-kerning:none}"; wurzel.appendChild(st);
+  messSvg = document.createElementNS("http://www.w3.org/2000/svg", "svg"); messSvg.setAttribute("width", "10"); messSvg.setAttribute("height", "10");
+  wurzel.appendChild(messSvg);
+}
+/* gleiche Zeichnung → gleiches Messergebnis: zwischenspeichern (erst wenn die Schriften geladen sind, sonst wäre das Maß falsch) */
+const MESS = new Map();
+const gemessen = (art, svg, w, fn) => {
+  const sicher = !document.fonts || document.fonts.status === "loaded", key = art + "|" + w + "|" + svg;
+  if (sicher && MESS.has(key)) return MESS.get(key);
+  const r = fn();
+  if (sicher) { if (MESS.size > 600) MESS.clear(); MESS.set(key, r); }
+  return r;
+};
 /* laufen Texte ineinander? (z. B. Spaltenköpfe, die zu schmal sind) – Werte in mm */
 function ueberlappt(svg) {
   if (typeof document === "undefined" || !svg) return false;
-  if (!messSvg) ueberstand("<g/>", 1);
+  return gemessen("u", svg, 0, () => {
+  messVorbereiten();
   messSvg.setAttribute("viewBox", "0 0 100 100"); messSvg.setAttribute("width", "1000"); messSvg.setAttribute("height", "1000");
   messSvg.innerHTML = svg;
   try {
@@ -117,14 +139,17 @@ function ueberlappt(svg) {
     }
     return false;
   } finally { messSvg.innerHTML = ""; messSvg.setAttribute("width", "10"); messSvg.setAttribute("height", "10"); messSvg.removeAttribute("viewBox"); }
+  });
 }
 function ueberstand(svg, w) {
   if (typeof document === "undefined" || !svg) return 0;
-  if (!messSvg) { messSvg = document.createElementNS("http://www.w3.org/2000/svg", "svg"); messSvg.setAttribute("width", "10"); messSvg.setAttribute("height", "10"); messSvg.style.cssText = "position:absolute;left:-9999px;top:0;visibility:hidden;pointer-events:none"; document.body.appendChild(messSvg); }
+  return gemessen("s", svg, w, () => {
+  messVorbereiten();
   messSvg.innerHTML = svg;
   let bb; try { bb = messSvg.getBBox(); } catch { return 0; } finally { messSvg.innerHTML = ""; }
   if (!bb || !bb.width) return 0;
   return Math.max(0, bb.x + bb.width - w) + Math.max(0, -bb.x);
+  });
 }
 /* „Erstes als Beispiel ausfüllen“: aus der Lösungsfassung nur den Bereich des ersten Elements übernehmen.
    Bereich = erstes Element des Rasters (data-item="0") oder – allgemein – die erste Lösung in Leserichtung samt allem,
@@ -133,7 +158,7 @@ function ueberstand(svg, w) {
 const BSP_FARBE = FARBE.tinte;
 function beispielOverlay(bodySvg, loesSvg) {
   if (typeof document === "undefined" || !loesSvg) return "";
-  if (!messSvg) ueberstand("<g/>", 1);
+  messVorbereiten();
   messSvg.setAttribute("viewBox", "0 0 100 100"); messSvg.setAttribute("width", "1000"); messSvg.setAttribute("height", "1000");
   const L = FARBE.loes.toLowerCase();
   const istRot = el => { const f = (el.getAttribute("fill") || "").toLowerCase(), st = (el.getAttribute("stroke") || "").toLowerCase(), sy = (el.getAttribute("style") || "").toLowerCase(); return f === L || st === L || sy.includes(L) || el.hasAttribute("data-loes"); };
