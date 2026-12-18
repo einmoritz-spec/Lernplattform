@@ -317,7 +317,3 @@
 /* Prüfpunkte selbst abhaken */
 .zw-p.klick{cursor:pointer}
 .zw-p.klick:hover{filter:brightness(1.08)}
-/* Tabelle: feine senkrechte Linien */
-@media (min-width:701px){
-  .sv-t td+td:not(.sv-ak):not(.sv-z):not(.sv-ph),.sv-t th+th:not(.sv-ak):not(.sv-z):not(.sv-ph){border-left:1px solid color-mix(in srgb,var(--linie) 70%,transparent)}
-}
