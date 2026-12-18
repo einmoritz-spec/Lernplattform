@@ -1703,6 +1703,111 @@
     "tip": "Integrativer Deutschunterricht: je Lernbereich ein Hauptziel als Zitat aus dem Lehrplan; ein Lernbereich steht im Mittelpunkt, der zweite dient ihm",
     "tz": "Beide Lernbereiche müssen auf Teilzielebene vorkommen"
    }
+  },
+  "einheit": {
+   "tabelle": {
+    "buch": "ref-entwurf-anforderungen",
+    "seite": "3",
+    "tip": "Einordnung der Stunde: Stunde, Thema und Funktion"
+   },
+   "planung": {
+    "buch": "ref-ma-hinweise-unterrichtsplanung",
+    "seite": "3",
+    "tip": "Tabellarische Planung der Unterrichtseinheit (Stunde mit Datum, Thema und Funktion); farbliches Hervorheben der Lehrprobe/Prüfungsstunde"
+   },
+   "funktionen": [
+    "Einführung",
+    "Erarbeitung",
+    "Übung",
+    "Wiederholung"
+   ],
+   "funktionTip": "Charakter: Einführungsstunde, Übungsstunde, Wiederholungsstunde etc. (Fachseminar Mathematik, S. 9); Beispiele Einführung, Erarbeitung, Übung (Entwurf-Anforderungen, S. 3)",
+   "klafki": {
+    "buch": "ref-ma-hinweise-unterrichtsplanung",
+    "seite": "3",
+    "titel": "„Fünf Fragen an das Stundenthema“ nach W. Klafki",
+    "fragen": [
+     [
+      "exemplar",
+      "Exemplarische Bedeutung",
+      "Welcher allgemeine Sachverhalt wird durch das Thema erschlossen, welche Grundprinzipien lassen sich erfassen und wie kann es auf andere Situationen übertragen werden?"
+     ],
+     [
+      "gegenwart",
+      "Gegenwartsbedeutung",
+      "Welche Bedeutung hat der Unterrichtsinhalt im bisherigen Leben meiner SuS, wofür können sie ihn gebrauchen und was wissen sie schon darüber?"
+     ],
+     [
+      "zukunft",
+      "Zukunftsbedeutung",
+      "Welche Bedeutung hat der Unterrichtsinhalt für die Zukunft der SuS, wofür können sie ihn später gebrauchen und welche Kulturtechniken erlernen sie für später?"
+     ],
+     [
+      "struktur",
+      "Thematische Struktur",
+      "Was ist der Stunde vorausgegangen, was wird noch folgen und wie ist die Unterrichtseinheit aufgebaut?"
+     ],
+     [
+      "zugang",
+      "Zugänglichkeit",
+      "Wie lässt sich der Inhalt am besten veranschaulichen, für die SuS greifbar machen und ihre Interessen dafür wecken?"
+     ]
+    ]
+   },
+   "perspektiven": {
+    "buch": "ref-hsk-planung-von-unterricht",
+    "seite": "26–29",
+    "tip": "Mehrperspektivität: mögliche Inhalte den Perspektiven zuordnen (Beispiele Sinne, Medien, Wald)",
+    "liste": [
+     [
+      "soz",
+      "Sozialwissenschaftliche Perspektive"
+     ],
+     [
+      "geo",
+      "Geographische Perspektive"
+     ],
+     [
+      "nat",
+      "Naturwissenschaftliche Perspektive"
+     ],
+     [
+      "hist",
+      "Historische Perspektive"
+     ],
+     [
+      "tech",
+      "Technische Perspektive"
+     ]
+    ]
+   },
+   "mittelfristig": {
+    "buch": "ref-hsk-planung-von-unterricht",
+    "seite": "21",
+    "tip": "Mittelfristige Planung: Perspektivvernetzung beachten, Querschnittsverbindung zu Schulgarten, saisonale Planung / Wetter – ein Anstrich im Lehrplan bedeutet NICHT eine Stunde!",
+    "chips": {
+     "sachunterricht": [
+      [
+       "quer",
+       "Querverbindung zu Schulgarten"
+      ],
+      [
+       "saison",
+       "Saisonale Planung / Wetter"
+      ]
+     ],
+     "schulgarten": [
+      [
+       "quer",
+       "Querverbindung zu HSK"
+      ],
+      [
+       "saison",
+       "Saisonale Planung / Wetter"
+      ]
+     ]
+    }
+   }
   }
  }
 }

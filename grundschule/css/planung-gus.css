@@ -501,3 +501,58 @@
 .pl-tz-k{color:var(--f);background:color-mix(in srgb,var(--f) 11%,var(--karte));padding:0 5px}
 .pl-tz-lb{position:relative;color:var(--hell)}
 @container (max-width:460px){.pl-lz .pl-ziel.pl-tz.mit-lb{flex-wrap:wrap}.pl-lz .pl-ziel.pl-tz.mit-lb>div{flex:1 1 0;min-width:60%}.pl-lz .pl-ziel.pl-tz.mit-lb .pl-tz-m{order:9;flex-basis:100%;padding:0 0 4px 24px}}
+
+/* ---------- Einheit nach Studienseminar ---------- */
+.pe-ans{margin-left:auto;align-self:center;font-size:12.5px}
+.pe-ans+.pl-export{margin-left:10px}
+.pe-sem{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start}
+.pe-voll{grid-column:1/-1}
+.pe-h{display:flex;align-items:baseline;gap:8px}
+.pe-h small{font-weight:700;color:var(--hell);text-transform:none;letter-spacing:0;font-size:11px}
+.pe-h .pl-s{margin-left:auto}
+.pe-lp{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.pe-lp .pl-e-chip{text-decoration:none;font-size:12.5px;padding:4px 10px}
+.pe-tab{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;margin-bottom:8px}
+.pe-tab th{font-size:11px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.05em;text-align:left;padding:4px 6px 6px;border-bottom:2px solid var(--linie)}
+.pe-tab th:nth-child(1){width:24px}.pe-tab th:nth-child(2){width:84px}.pe-tab th:nth-child(4){width:98px}.pe-tab th:nth-child(5){width:0}.pe-tab th:nth-child(6){width:30px}
+.pe-tab td{padding:9px 6px;border-bottom:1px solid var(--linie);vertical-align:top}
+.pe-tab tr.pr td{background:color-mix(in srgb,var(--f) 8%,var(--karte))}
+.pe-nr{font-weight:800;color:var(--f)}
+.pe-dat{color:var(--grau);font-weight:700;font-size:13px;white-space:nowrap}
+.pe-th [contenteditable]{font-weight:700;outline:none;border-radius:5px;padding:1px 3px;margin-left:-3px}
+.pe-th [contenteditable]:focus,.pe-th [contenteditable]:hover{background:var(--flaeche)}
+.pe-th [contenteditable]:empty::before{content:attr(data-leer);color:var(--hell);font-weight:600}
+.pe-fk{display:inline-block;margin-left:6px;border:0;font:800 11.5px/1.6 Nunito,sans-serif;color:var(--f);background:color-mix(in srgb,var(--f) 11%,var(--karte));border-radius:6px;padding:0 7px;cursor:pointer;vertical-align:1px}
+.pe-fk.leer{background:none;box-shadow:inset 0 0 0 1px var(--linie);color:var(--hell)}
+.pe-ln{white-space:nowrap;overflow:hidden;text-align:right;font-size:12px;font-weight:700}
+.pe-ln a{color:var(--hell);text-decoration:none}.pe-ln a:hover{color:var(--f)}
+.pe-ak{position:relative;padding:0!important;overflow:visible}
+.pe-ak button{display:none}
+.pe-tab tr:hover .pe-ak{width:auto}
+.pe-tab tr:hover .pe-ak{position:relative}
+.pe-tab tr:hover .pe-ln a{visibility:hidden}
+.pe-tab tr:hover .pe-ak button{display:grid;place-items:center;position:absolute;top:7px;width:24px;height:24px;border:0;background:var(--flaeche);border-radius:6px;color:var(--grau);cursor:pointer}
+.pe-tab tr:hover .pe-ak button svg{width:14px;height:14px}
+.pe-tab tr:hover .pe-ak button:nth-child(1){right:58px}.pe-tab tr:hover .pe-ak button:nth-child(2){right:32px}.pe-tab tr:hover .pe-ak button:nth-child(3){right:6px}
+.pe-pr{text-align:center;padding-inline:0!important}
+.pe-stern{border:0;background:none;color:var(--hell);cursor:pointer;font-size:15px;line-height:1;padding:2px}
+.pe-stern.an{color:var(--f)}
+.pe-fk-frei{padding:4px 8px 6px}.pe-fk-frei input{width:100%;box-sizing:border-box;border:1px solid var(--linie);border-radius:7px;padding:5px 8px;font:600 13px Nunito,sans-serif;background:var(--karte);color:var(--tinte)}
+.pe-kl .z{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px;align-items:start;padding:6px 0;border-top:1px solid var(--linie)}
+.pe-kl .z:first-of-type{border-top:0}
+.pe-kl .z b{font-size:13.5px;padding-top:6px}
+.pe-pv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pe-pv>div{border:1.5px solid var(--linie);border-radius:12px;padding:8px 10px;min-height:80px}
+.pe-pv h6{margin:0 0 4px;font-size:11px;font-weight:800;color:var(--f);text-transform:uppercase;letter-spacing:.04em}
+.pe-pv-t{font-size:13.5px;line-height:1.4;outline:none;min-height:40px}
+.pe-pv-t:empty::before{content:attr(data-leer);color:var(--hell)}
+.pe-pv .pe-sache{display:grid;place-items:center;background:color-mix(in srgb,var(--f) 9%,var(--karte));border-color:transparent;font-weight:800;font-size:15px;text-align:center}
+.pe-sache small{display:block;font-size:11px;color:var(--hell);font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.pe-mf{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin-top:10px}
+.pe-mf button{display:inline-flex;align-items:center;gap:6px;border:0;background:none;padding:2px 0;font:700 12.5px Nunito,sans-serif;color:var(--hell);cursor:pointer}
+.pe-mf button i{width:12px;height:12px;border-radius:4px;box-shadow:inset 0 0 0 1.5px var(--linie)}
+.pe-mf button.an{color:var(--f)}
+.pe-mf button.an i{background:var(--f);box-shadow:none}
+.pe-mf .pl-s{margin-left:auto}
+@media (max-width:900px){.pe-sem{grid-template-columns:1fr}}
+@media (max-width:600px){.pe-h small{display:none}.pe-pv>div:last-child{grid-column:1/-1}.pe-pv{grid-template-columns:1fr 1fr}.pe-pv .pe-sache{grid-column:1/-1;order:-1;min-height:0;padding:10px}.pe-kl .z{grid-template-columns:1fr;gap:2px}.pe-tab th:nth-child(2){width:64px}.pe-tab th:nth-child(4){width:0}.pe-ln{font-size:0}}
