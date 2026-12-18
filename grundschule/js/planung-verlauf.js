@@ -198,9 +198,9 @@
         <td class="sv-ph"><div contenteditable="plaintext-only" class="sv-ph-n" spellcheck="false" data-f="phase" data-leer="Phase" role="textbox" aria-label="Phase">${esc(x.phase)}</div>${tz}</td>
         <td class="sv-lk" data-l="${esc(lk)}"><div contenteditable="plaintext-only" data-f="lehrer" data-leer="${esc(lk)} …">${esc(x.lehrer)}</div>${S2 ? auftragKnopf(x) : ""}</td>
         <td class="sv-ki" data-l="${esc(ki)}"><div contenteditable="plaintext-only" data-f="kinder" data-leer="${esc(ki)} …">${esc(x.kinder)}</div></td>
-        <td class="sv-so" data-l="Sozialform"><button class="sv-soz-k ${x.soz.length || x.ort ? "da" : ""}" data-sozwahl>${x.soz.length || x.ort ? esc(sozialText(x, true)) : `${IC.plus}<span>Sozialform</span>`}</button><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button></td>
-        ${sp.methode ? `<td class="sv-mt" data-l="Methode"><div class="sv-chips">${x.methoden.map((m, mi) => `<span class="sv-m" data-mi="${mi}"><span>${esc(m)}</span><button class="sv-m-weg" aria-label="Entfernen">${IC.weg}</button></span>`).join("")}<button class="pl-plus" data-methode data-tip="Methode wählen">${IC.plus}</button></div></td>` : ""}
-        ${sp.medien ? `<td class="sv-me" data-l="Material"><div class="pl-chips">${x.medien.map((m, mi) => L().chip(m, mi)).join("")}<button class="pl-plus" data-medium data-tip="Material hinzufügen">${IC.plus}</button></div></td>` : ""}
+        <td class="sv-so" data-l="Sozialform" tabindex="0"><button class="sv-soz-k ${x.soz.length || x.ort ? "da" : ""}" data-sozwahl>${x.soz.length || x.ort ? esc(sozialText(x, true)) : `${IC.plus}<span>Sozialform</span>`}</button><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button></td>
+        ${sp.methode ? `<td class="sv-mt" data-l="Methode" tabindex="0"><div class="sv-chips">${x.methoden.map((m, mi) => `<span class="sv-m" data-mi="${mi}"><span>${esc(m)}</span><button class="sv-m-weg" aria-label="Entfernen">${IC.weg}</button></span>`).join("")}<button class="pl-plus" data-methode data-tip="Methode wählen">${IC.plus}</button></div></td>` : ""}
+        ${sp.medien ? `<td class="sv-me" data-l="Material" tabindex="0"><div class="pl-chips">${x.medien.map((m, mi) => L().chip(m, mi)).join("")}<button class="pl-plus" data-medium data-tip="Material hinzufügen">${IC.plus}</button></div></td>` : ""}
         ${sp.kommentar ? `<td class="sv-ko" data-l="${koName()}"><div contenteditable="plaintext-only" data-f="kommentar" data-leer="${koLeer}">${esc(x.kommentar)}</div></td>` : ""}
         ${sp.kommentarAp ? `<td class="sv-ko" data-l="Allgemeinpädagogischer Kommentar"><div contenteditable="plaintext-only" data-f="kommentarAp" data-leer="z. B. Motivation aufbauen …">${esc(x.kommentarAp || "")}</div></td>` : ""}
         <td class="sv-ak"><button class="sv-m-nur" data-schieb="-1" aria-label="Nach oben">${IC.hoch}</button><button class="sv-m-nur" data-schieb="1" aria-label="Nach unten">${IC.runter}</button><button data-kopie data-tip="Duplizieren" aria-label="Duplizieren">${IC.kopie}</button><button data-weg data-tip="Entfernen" aria-label="Entfernen">${IC.muell}</button><button class="sv-m-nur sv-fertig" data-auf>Fertig</button></td></tr>
@@ -296,11 +296,24 @@
       else if (e.target.closest(".pl-chip-weg")) { e.preventDefault(); x.medien.splice(+e.target.closest(".pl-chip").dataset.mi, 1); S.aendern(); S.voll(); }
       else if (nimm("kopie")) { const k = structuredClone(x); k.id = L().uid(); p.phasen.splice(i + 1, 0, k); geaendert(true); }
       else if (nimm("weg")) { const weg = p.phasen.splice(i, 1)[0]; geaendert(true); hinweis(`„${weg.phase || "Phase"}“ entfernt`, () => { p.phasen.splice(i, 0, weg); geaendert(true); }); }
+      /* Auswahlfelder (Sozialform, Methode, Material): ein Klick irgendwo in die Zelle öffnet die Auswahl */
+      else if (!e.target.closest("a,input,.sv-m,.pl-chip")) { const td = e.target.closest("td.sv-so,td.sv-mt,td.sv-me"); if (td) zelleOeffnen(td, x); }
+    };
+    /* Auswahlzelle öffnen; mit „taste“ (erstes getipptes Zeichen) landet es direkt im Suchfeld der Auswahl */
+    const zelleOeffnen = (td, x, taste) => {
+      if (td.classList.contains("sv-so")) { if (matchMedia("(max-width:700px)").matches) return; sozWaehlen(td, x); return; }
+      if (td.classList.contains("sv-mt")) methodeWaehlen(td, x);
+      else L().mediumWaehlen(td, S.p, x, () => { S.aendern(); S.voll(); });
+      if (taste) { const inp = document.querySelector(".pl-pop input[type=text],.pl-pop input:not([type])"); if (inp) { inp.value = taste; inp.focus(); inp.dispatchEvent(new Event("input", { bubbles: true })); } }
     };
     /* Tastatur: Strg+Enter neue Phase darunter, Alt+↑/↓ verschieben */
     tb.onkeydown = e => {
-      const [i] = zeileVon(e); if (i < 0) return;
+      const [i, xz] = zeileVon(e); if (i < 0) return;
       const f = e.target.dataset.f;
+      if (e.target.matches?.("td.sv-so,td.sv-mt,td.sv-me") && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); zelleOeffnen(e.target, xz); return; }
+        if (e.key.length === 1 && !e.target.classList.contains("sv-so")) { e.preventDefault(); zelleOeffnen(e.target, xz, e.key); return; }
+      }
       if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); p.phasen.splice(i + 1, 0, neuePhase("", 5)); geaendert(true); fokus(i + 1, "phase"); }
       else if (e.altKey && (e.key === "ArrowUp" || e.key === "ArrowDown")) { e.preventDefault(); const j = i + (e.key === "ArrowUp" ? -1 : 1); if (j < 0 || j >= p.phasen.length) return; p.phasen.splice(j, 0, p.phasen.splice(i, 1)[0]); geaendert(true); fokus(j, f); }
       else if (e.key === "Enter" && f === "phase") { e.preventDefault(); fokus(i, "lehrer"); }
