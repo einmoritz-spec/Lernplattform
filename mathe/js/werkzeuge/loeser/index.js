@@ -147,7 +147,7 @@ export function loeserWerkzeug(huelle, { speicher, sichern }) {
   huelle.innerHTML = `<section class="rw lo">
     <div class="rw-eingabe">
       <div class="rw-kopf"><h1>Gleichungen &amp; Terme</h1><a class="rw-chip lo-weg" href="#/werkzeug/wegweiser">${icon('pfeil')}Welcher Lösungsweg? – Wegweiser</a></div>
-      <label class="rw-feld lo-haupt"><span>Term oder Gleichung</span><div><input id="loEin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="z. B. 3(x − 2) + 4 = 2x − 1"></div></label>
+      <label class="rw-feld lo-haupt"><span>Term oder Gleichung</span><div><input id="loEin" data-tastatur-extra="; < > ≤ ≥ ␣" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="z. B. 3(x − 2) + 4 = 2x − 1"></div></label>
       <div class="lo-vorschau" id="loVorschau"></div>
       <div class="lo-optionen" id="loOpt"></div>
       <label class="rw-feld" id="loZweitW" hidden><span id="loZweitL"></span><div><input id="loZweit" autocomplete="off" spellcheck="false"></div></label>
@@ -261,7 +261,7 @@ export function loeserWerkzeug(huelle, { speicher, sichern }) {
       <p class="lo-v-ziel">${mitFormeln(ziel)}</p>
       <ol class="lo-v-liste">${zeilen}</ol>
       ${vs.fertig ? `<div class="rw-ergebnis eindeutig"><span>Geschafft!</span><p class="lo-v-lob">Alles richtig umgeformt.</p></div><div class="lo-v-knoepfe"><button class="rw-chip" data-v="muster">${icon('buch')}Lösungsweg vergleichen</button><button class="rw-chip" data-v="neu">${icon('reset')}Neu beginnen</button></div>` : `
-      <div class="lo-v-ein"><input id="loVEin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="nächster Schritt …" value="${(vs.entwurf || '').replace(/"/g, '&quot;')}"><button class="knopf haupt" data-v="pruefen">Prüfen</button></div>
+      <div class="lo-v-ein"><input id="loVEin" data-tastatur-extra="; < > ≤ ≥ ␣" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="nächster Schritt …" value="${(vs.entwurf || '').replace(/"/g, '&quot;')}"><button class="knopf haupt" data-v="pruefen">Prüfen</button></div>
       <div class="lo-v-vorschau" id="loVVor"></div>
       ${vs.meldung ? `<div class="lo-v-meldung ${vs.warnung ? 'warnung' : vs.meldungOk ? 'ok' : 'falsch'}">${mitFormeln(vs.meldung)}</div>` : ''}
       ${vs.tipp ? `<div class="lo-v-tipp">${mitFormeln(vs.tipp)}</div>` : ''}

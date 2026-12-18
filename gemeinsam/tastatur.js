@@ -2,7 +2,8 @@
    Einbinden: <script src="../gemeinsam/tastatur-belegung.js" defer></script>
               <script src="../gemeinsam/tastatur.js" defer data-sprache="en" data-akzent="#ffc845" data-akzent-text="#1b1f27"
                       data-haupt="#1b2b4f" data-kopf=".topbar,.subbar" data-dunkel=".gs-dunkel"></script>
-   Felder: data-tastatur="de|en|mix|ziffern|aus" (am Feld oder einem Vorfahren), enterkeyhint, data-tastatur-gruppe (Container).
+   Felder: data-tastatur="de|en|mix|ziffern|term|zahl|aus" (am Feld oder einem Vorfahren), enterkeyhint, data-tastatur-gruppe (Container),
+   Mathe: data-tastatur-var="t" (Variable), data-tastatur-extra="; < >" (Zusatzreihe, ␣ = Leerzeichen); Optionen standard="term", ziffern="zahl".
    Die Systemtastatur bleibt über inputmode="none" zu; Schreibmarke, Markieren und Einfügen macht weiter der Browser.
    Plan und Entscheidungen: gemeinsam/plan/TASTATUR_PLAN.md · Prüfen: python3 gemeinsam/tools/tastatur_pruefen.py */
 window.Bildschirmtastatur = (() => {
@@ -35,9 +36,11 @@ window.Bildschirmtastatur = (() => {
   };
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const TYPEN = new Set(["", "text", "search", "tel", "url"]);
+  const MATHE = new Set(["term", "fx", "zahl"]);   // Mathe-Ebenen (gemeinsam/plan/TASTATUR_MATHE_PLAN.md)
+  const tex = t => { try { return window.katex ? window.katex.renderToString(t, { throwOnError: false }) : esc(t); } catch { return esc(t); } };
 
   let opt = {}, gestartet = false;
-  let root = null, tasten = null, leiste = null, vorschauEl = null, variantenEl = null, chip = null, spiegel = null;
+  let root = null, tasten = null, leiste = null, extraEl = null, extraJetzt = null, vorschauEl = null, variantenEl = null, chip = null, spiegel = null;
   let feld = null, offen = false;
   let ebene = "buchstaben", sprache = "en", sprachTaste = false, art = "en", schmal = true, layoutKey = "";
   let shift = "aus", shiftAuto = false, shiftZeit = 0;
@@ -79,9 +82,9 @@ window.Bildschirmtastatur = (() => {
     const a = f.closest("[data-tastatur]")?.dataset.tastatur;
     if(a) return a;
     const im = f.dataset.lptIm && f.dataset.lptIm !== "-" ? f.dataset.lptIm : f.getAttribute("inputmode");
-    if(im === "numeric" || im === "decimal" || f.type === "tel") return "ziffern";
+    if(im === "numeric" || im === "decimal" || f.type === "tel") return opt.ziffern || "ziffern";
     if(f.type === "search") return "mix";
-    return opt.sprache || "en";
+    return opt.standard || opt.sprache || "en";
   }
   function enterArt(f){
     if(f.tagName === "TEXTAREA") return "zeile";
@@ -93,6 +96,8 @@ window.Bildschirmtastatur = (() => {
     return l.indexOf(f) < l.length - 1 ? "weiter" : "fertig";
   }
   const grossFeld = f => f.tagName === "TEXTAREA" || f.hasAttribute("data-tastatur-gross");
+  // Variable eines Mathe-Feldes: data-tastatur-var, sonst „Term mit t“ im Platzhalter, sonst x
+  const varVon = f => f?.closest("[data-tastatur-var]")?.dataset.tastaturVar || (/\b(?:mit|nach)\s+([a-z])\b/.exec(f?.placeholder || "") || [])[1] || "x";
 
   // ------------------------------------------------------------------ Aufbau
   function bauen(){
@@ -106,9 +111,9 @@ window.Bildschirmtastatur = (() => {
         <div class="lpt-lk" data-f="nach" role="button" aria-label="${B.ansage.nach}">${IC.nach}</div>
         <span class="lpt-zahl"></span><i class="lpt-frei"></i>
         <div class="lpt-lk" data-f="weg" role="button" aria-label="${B.ansage.weg}">${IC.weg}</div></div>
-        <div class="lpt-tasten"></div></div>
+        <div class="lpt-extra" hidden></div><div class="lpt-tasten"></div></div>
       <div class="lpt-vorschau" hidden></div><div class="lpt-varianten" hidden></div>`;
-    tasten = root.querySelector(".lpt-tasten"); leiste = root.querySelector(".lpt-leiste");
+    tasten = root.querySelector(".lpt-tasten"); leiste = root.querySelector(".lpt-leiste"); extraEl = root.querySelector(".lpt-extra");
     vorschauEl = root.querySelector(".lpt-vorschau"); variantenEl = root.querySelector(".lpt-varianten");
     document.body.appendChild(root);
     // Berührungen gehören nur der Tastatur: nichts davon erreicht die Seite (z. B. „lange drücken = Übersetzung“)
@@ -124,8 +129,8 @@ window.Bildschirmtastatur = (() => {
     root.addEventListener("click", e => {   // Bildschirmleser ohne Zeigerereignisse
       fuerSich(e);
       if(jetzt() - letzterZeiger < 700) return;
-      const el = e.target.closest("[data-k],[data-f]"); if(!el) return;
-      const z = { el, k: el.dataset.k, f: el.dataset.f, x0: 0, y0: 0, x: 0, y: 0 };
+      const el = e.target.closest("[data-k],[data-f],[data-m]"); if(!el) return;
+      const z = { el, k: el.dataset.k, f: el.dataset.f, m: el.dataset.m, x0: 0, y0: 0, x: 0, y: 0 };
       if(z.f === "del") loeschen(false); else ausloesen(z);
     });
     aussehen();
@@ -141,8 +146,9 @@ window.Bildschirmtastatur = (() => {
 
   function tokens(reihe){
     return reihe.split(" ").filter(Boolean).map(t => {
-      const m = t.match(/^\{(\w+)(?::([\d.]+))?\}$/);
+      const m = t.match(/^\{(\w+)(?::([\w.]+))?\}$/);
       if(!m) return { k: t, w: 1 };
+      if(m[1] === "m") return { m: m[2], w: 1 };
       if(m[1] === "halb") return { halb: true, w: +(m[2] || 0.5) };
       return { f: m[1], w: +(m[2] || 1) };
     });
@@ -150,10 +156,12 @@ window.Bildschirmtastatur = (() => {
   function tasteHtml(t){
     if(t.halb) return `<i class="lpt-halb" style="flex-grow:${t.w}"></i>`;
     const st = `style="flex-grow:${t.w}"`;
+    if(t.m) return matheHtml(t.m, st);
     if(t.k != null){
       const b = /^\p{L}$/u.test(t.k) ? " data-b" : "";
       const lage = t.k === "," || t.k === "." ? " lpt-tief" : t.k === "'" || t.k === '"' ? " lpt-hoch" : "";
-      return `<div class="lpt-t${lage}" data-k="${esc(t.k)}"${b} ${st} role="button" aria-label="${esc(t.k)}"><span>${esc(t.k)}</span></div>`;
+      const m = !MATHE.has(ebene) ? "" : /^\p{L}$/u.test(t.k) ? " lpt-mv" : /^[\d,.]$/.test(t.k) ? "" : " lpt-mo";
+      return `<div class="lpt-t${lage}${m}" data-k="${esc(t.k)}"${b} ${st} role="button" aria-label="${esc(t.k)}"><span>${m === " lpt-mv" ? tex(t.k) : esc(t.k)}</span></div>`;
     }
     const a = `role="button" aria-label="${B.ansage[t.f] || t.f}"`;
     switch(t.f){
@@ -165,21 +173,34 @@ window.Bildschirmtastatur = (() => {
       case "zeichen": return `<div class="lpt-t lpt-fn" data-f="zeichen" ${st} ${a}>#+=</div>`;
       case "buchstaben": return `<div class="lpt-t lpt-fn" data-f="buchstaben" ${st} ${a}>ABC</div>`;
       case "sprache": return `<div class="lpt-t lpt-fn lpt-klein" data-f="sprache" ${st} ${a}>${sprache === "de" ? "EN" : "DE"}</div>`;
+      case "term": return `<div class="lpt-t lpt-fn" data-f="term" ${st} ${a}>${ebene === "zahl" ? `<span class="lpt-mtext">${tex("x\\;\\surd\\;\\pi")}</span>` : "123"}</div>`;
+      case "fx": return `<div class="lpt-t lpt-fn" data-f="fx" ${st} ${a}>${tex("f(x)")}</div>`;
+      case "pfeile": return `<div class="lpt-pf" ${st}><div class="lpt-t lpt-fn" data-f="links" role="button" aria-label="${B.ansage.links}">${IC.vor}</div><div class="lpt-t lpt-fn" data-f="rechts" role="button" aria-label="${B.ansage.rechts}">${IC.nach}</div></div>`;
     }
     return "";
   }
-  // Jede Ebene (Buchstaben je Sprache, Zahlen, Zeichen, Ziffern) wird einmal gebaut und danach nur umgeschaltet
+  function matheBeschriftung(name){
+    const sp = B.mathe[name] || {};
+    return sp.tex != null ? tex(sp.tex) : esc(sp.text ?? name);
+  }
+  function matheHtml(name, st){
+    const sp = B.mathe[name]; if(!sp) return "";
+    const kl = sp.art === "v" ? " lpt-mv" : sp.art === "o" ? " lpt-mo" : "";
+    return `<div class="lpt-t lpt-m${kl}" data-m="${name}" ${st} role="button" aria-label="${esc(sp.text || sp.tex || name)}"><span>${matheBeschriftung(name)}</span></div>`;
+  }
+  // Jede Ebene (Buchstaben je Sprache, Zahlen, Zeichen, Ziffern, Mathe) wird einmal gebaut und danach nur umgeschaltet
   const ebenen = new Map();
   let aktiv_ = null;
   function zeichnen(){
-    const key = ebene + "|" + sprache + "|" + sprachTaste;
+    const breit = ebene === "term" && innerWidth >= 900;
+    const key = ebene + "|" + sprache + "|" + sprachTaste + "|" + breit;
     if(key !== layoutKey){
       layoutKey = key;
       let c = ebenen.get(key);
       if(!c){
         const reihen = ebene === "buchstaben"
           ? [...(B.buchstaben[sprache] || B.buchstaben.en), sprachTaste || sprache !== (opt.sprache || "en") ? B.untenSprache : B.unten]
-          : B[ebene];
+          : B[breit ? "termBreit" : ebene];
         c = document.createElement("div"); c.className = "lpt-ebene";
         c.innerHTML = reihen.map(r => `<div class="lpt-reihe">${tokens(r).map(tasteHtml).join("")}</div>`).join("");
         tasten.appendChild(c); ebenen.set(key, c);
@@ -188,7 +209,22 @@ window.Bildschirmtastatur = (() => {
       aktiv_ = c;
       root.dataset.ebene = ebene; root.dataset.sprache = sprache;
     }
-    zeigeShift(); zeigeEnter();
+    zeigeShift(); zeigeEnter(); zeigeVar(); zeigeExtra();
+  }
+  // Variablentaste zeigt die Variable des Feldes
+  function zeigeVar(){
+    const v = varVon(feld);
+    aktiv_?.querySelectorAll('[data-m="var"]').forEach(t => { if(t.dataset.var !== v){ t.dataset.var = v; t.innerHTML = `<span>${tex(v)}</span>`; t.setAttribute("aria-label", v); } });
+  }
+  // Zusatzreihe mit Zeichen für das Thema (data-tastatur-extra), nur in Mathe-Ebenen
+  function zeigeExtra(){
+    const s = feld && MATHE.has(ebene) ? feld.closest("[data-tastatur-extra]")?.dataset.tastaturExtra || "" : "";
+    if(s === extraJetzt) return;
+    extraJetzt = s;
+    extraEl.innerHTML = s ? `<div class="lpt-reihe">${s.split(" ").filter(Boolean).map(z => z === "␣"
+      ? `<div class="lpt-t lpt-mo lpt-x" data-k=" " role="button" aria-label="${B.ansage.space}"><span>␣</span></div>`
+      : `<div class="lpt-t lpt-mo lpt-x" data-k="${esc(z)}" role="button" aria-label="${esc(z)}"><span>${/^\p{L}$/u.test(z) ? tex(z) : esc(z)}</span></div>`).join("")}</div>` : "";
+    extraEl.hidden = !s;
   }
   function zeigeShift(){
     const s = aktiv_?.querySelector('[data-f="shift"]');
@@ -223,7 +259,8 @@ window.Bildschirmtastatur = (() => {
     const f = { klein: .88, mittel: 1, gross: 1.12 }[E.groesse] || 1;
     kh *= f; fs *= f;
     const gap = handy || quer ? 6 : 7, pad = handy ? 5 : 7, reihen = 4;
-    const extra = schmal ? 0 : 40;
+    const zusatz = extraEl && !extraEl.hidden;
+    const extra = (schmal ? 0 : 40) + (zusatz ? Math.round(kh * .78) + gap : 0);
     const max = h * (quer ? 0.5 : 0.4);
     const gesamt = pad * 2 + reihen * kh + (reihen - 1) * gap + extra;
     if(gesamt > max) kh = (max - pad * 2 - (reihen - 1) * gap - extra) / reihen;
@@ -231,7 +268,8 @@ window.Bildschirmtastatur = (() => {
     const st = root.style;
     st.setProperty("--lpt-kh", kh + "px"); st.setProperty("--lpt-fs", Math.round(Math.min(fs, kh * .5)) + "px");
     st.setProperty("--lpt-gap", gap + "px"); st.setProperty("--lpt-pad", pad + "px");
-    st.setProperty("--lpt-max", (ebene === "ziffern" ? Math.min(w, 460) : Math.min(w, 1100)) + "px");
+    const breite = ebene === "ziffern" || ebene === "zahl" ? 460 : MATHE.has(ebene) ? (w >= 900 ? 1240 : 720) : 1100;
+    st.setProperty("--lpt-max", Math.min(w, breite) + "px");
     root.classList.toggle("lpt-handy", w < 600);
     html.style.setProperty("--lpt-h", hoehe() + "px");
     html.classList.toggle("lpt-eng", offen && h < 640);
@@ -329,8 +367,8 @@ window.Bildschirmtastatur = (() => {
     art = feldArt(feld);
     sprache = wahl.get(feld) || (art === "de" ? "de" : art === "en" ? "en" : opt.sprache || "en");
     if(sprache !== "de" && sprache !== "en") sprache = "en";
-    sprachTaste = art === "de" || art === "mix" || wahl.has(feld);
-    if(neu){ ebene = art === "ziffern" ? "ziffern" : "buchstaben"; shift = "aus"; shiftAuto = false; }
+    sprachTaste = ((art === "de" || art === "mix") && (opt.sprache || "en") !== "de") || wahl.has(feld);
+    if(neu){ ebene = MATHE.has(art) ? art : art === "ziffern" ? "ziffern" : "buchstaben"; shift = "aus"; shiftAuto = false; }
     autoGross(); zeichnen(); zeigeLeiste();
   }
   function schliessen(){
@@ -451,6 +489,39 @@ window.Bildschirmtastatur = (() => {
     nachher();
     setTimeout(() => { letzteTaste = jetzt(); if(offen) pruefeFeld(); if(offen && feld){ einrichten(false); messen(); sichtbar(false); } }, 60);
   }
+  // Mathe-Taste: Vorlage mit Schreibmarke („|“), Markierung wird eingeschlossen; Bruch je nach Stelle
+  function matheTaste(name){
+    if(!bereit()) return;
+    letzteTaste = jetzt();
+    const sp = B.mathe[name]; if(!sp) return;
+    const ein = name === "var" ? varVon(feld) : sp.ein;
+    const a = feld.selectionStart ?? feld.value.length, e = feld.selectionEnd ?? a, v = feld.value, sel = v.slice(a, e);
+    let text, pos;
+    if(ein === "BRUCH"){
+      if(sel){ text = `(${sel})/()`; pos = text.length - 1; }
+      else if(/[\p{L}\p{N})π²³]$/u.test(v.slice(0, a))){ text = "/()"; pos = 2; }
+      else { text = "()/()"; pos = 1; }
+    } else {
+      const k = ein.indexOf("|");
+      if(k >= 0){ const vor = ein.slice(0, k), nach = ein.slice(k + 1); text = vor + sel + nach; pos = sel ? text.length : vor.length; }
+      else { text = sel && ein[0] === "^" ? `(${sel})${ein}` : ein; pos = text.length; }
+    }
+    einfuegen(text);
+    try { feld.setSelectionRange(a + pos, a + pos); } catch {}
+    nachher();
+  }
+  // ‹ ›: Schreibmarke bewegen; in Mathe vom Zähler direkt in den Nenner bzw. in die Hochzahl und zurück
+  function pfeil(d){
+    if(!bereit()) return;
+    letzteTaste = jetzt();
+    const v = feld.value, a = feld.selectionStart ?? 0, e = feld.selectionEnd ?? a, m = MATHE.has(ebene);
+    let p;
+    if(a !== e) p = d < 0 ? a : e;
+    else if(d > 0){ const t = m && /^\)(?:\/\(|\^\()?/.exec(v.slice(a)); p = Math.min(v.length, a + (t ? t[0].length : 1)); }
+    else { const t = m && /(?:\)\/|\)\^)\($/.exec(v.slice(0, a)); p = Math.max(0, a - (t ? t[0].length : 1)); }
+    try { feld.setSelectionRange(p, p); } catch {}
+    sichtbar(false);
+  }
   function nachher(){
     autoGross(); zeichnen();
     sichtbar(false);
@@ -490,31 +561,45 @@ window.Bildschirmtastatur = (() => {
   const gross = () => shift !== "aus" && ebene === "buchstaben";
   const zeichenFuer = k => gross() && /^\p{L}$/u.test(k) && k !== "ß" ? k.toUpperCase() : k;
   function variantenVon(k){
+    if(MATHE.has(ebene)){ const s = B.variantenMathe?.[k]; return s ? s.split(" ") : null; }
     const s = (sprache === "de" && B.variantenDe[k]) || B.varianten[k];
     return s ? s.split(" ").map(zeichenFuer) : null;
+  }
+  // Varianten einer Mathe-Taste: Einträge sind Zeichen oder { m: Tastenname }
+  function matheVarianten(name){
+    if(name === "var"){ const v = varVon(feld); return [v, ...B.variablen.split(" ").filter(x => x !== v)]; }
+    const s = B.mathe[name]?.v; if(!s) return null;
+    return s.split(" ").map(x => B.mathe[x] ? { m: x } : x);
   }
   function vibrieren(){ if(E.vibration && kannVibrieren) try { navigator.vibrate(8); } catch {} }
 
   // ------------------------------------------------------------------ Finger auf der Tastatur
   function tasteBei(x, y){
     const el = document.elementFromPoint(x, y);
-    return el && root.contains(el) ? el.closest("[data-k],[data-f]") : null;
+    return el && root.contains(el) ? el.closest("[data-k],[data-f],[data-m]") : null;
   }
   function druck(el, an){ el?.classList.toggle("lpt-druck", an); }
   function runter(e){
     e.preventDefault();
     letzterZeiger = jetzt();
-    const el = e.target.closest("[data-k],[data-f]");
+    const el = e.target.closest("[data-k],[data-f],[data-m]");
     if(!el || !feld) return;
     if(el.classList.contains("lpt-aus")) return;
     // schnelles Tippen mit zwei Fingern: die vorige Taste sofort auslösen
     zeiger.forEach((z, id) => { if(z.k != null && !z.varianten){ ausloesen(z); ende(id); } });
-    const z = { el, k: el.dataset.k, f: el.dataset.f, x0: e.clientX, y0: e.clientY, x: e.clientX, y: e.clientY };
+    const z = { el, k: el.dataset.k, f: el.dataset.f, m: el.dataset.m, x0: e.clientX, y0: e.clientY, x: e.clientX, y: e.clientY };
     zeiger.set(e.pointerId, z);
     druck(el, true); vibrieren();
     if(z.k != null){
       vorschau(el);
       if(variantenVon(z.k)) z.langT = setTimeout(() => variantenAuf(z), 340);
+    } else if(z.m){
+      if(matheVarianten(z.m)) z.langT = setTimeout(() => variantenAuf(z), 340);
+    } else if(z.f === "links" || z.f === "rechts"){
+      const d = z.f === "links" ? -1 : 1; z.gedrueckt = true;
+      pfeil(d); z.n = 0;
+      const rep = () => { z.n++; pfeil(d); z.langT = setTimeout(rep, 70); };
+      z.langT = setTimeout(rep, 420);
     } else if(z.f === "del"){
       loeschen(false); z.n = 0;
       const rep = () => { z.n++; loeschen(z.n > 12); z.langT = setTimeout(rep, z.n > 12 ? 170 : 65); };
@@ -531,7 +616,7 @@ window.Bildschirmtastatur = (() => {
       if(z.wisch){ const n = Math.trunc((z.x - z.xw) / schritt); if(n){ markeSchieben(n); z.xw += n * schritt; } }
       return;
     }
-    if(z.k != null){
+    if(z.k != null && !z.m){
       const u = tasteBei(z.x, z.y);
       if(u && u !== z.el && u.dataset.k != null){
         clearTimeout(z.langT); druck(z.el, false);
@@ -553,12 +638,17 @@ window.Bildschirmtastatur = (() => {
   }
   function ausloesen(z){
     if(z.fertig) return; z.fertig = true;
-    if(z.varianten){ const v = z.varianten[z.sel]; if(v != null) zeichen(v); return; }
+    if(z.varianten){ const v = z.varianten[z.sel]; if(v != null){ if(typeof v === "object") matheTaste(v.m); else zeichen(v); } return; }
+    if(z.m) return matheTaste(z.m);
     if(z.k != null) return zeichen(zeichenFuer(z.k));
     switch(z.f){
       case "space": if(!z.wisch) zeichen(" "); else { letzteTaste = jetzt(); nachher(); } break;
       case "enter": enter(); break;
-      case "zahlen": ebene = feldArt(feld) === "ziffern" ? "ziffern" : "zahlen"; zeichnen(); messen(); break;
+      case "zahlen": ebene = MATHE.has(art) ? (art === "zahl" ? "zahl" : "term") : art === "ziffern" ? "ziffern" : "zahlen"; zeichnen(); messen(); break;
+      case "term": ebene = "term"; zeichnen(); messen(); break;
+      case "fx": ebene = "fx"; zeichnen(); messen(); break;
+      case "links": if(!z.gedrueckt) pfeil(-1); break;
+      case "rechts": if(!z.gedrueckt) pfeil(1); break;
       case "zeichen": ebene = "zeichen"; zeichnen(); break;
       case "buchstaben": ebene = "buchstaben"; autoGross(); zeichnen(); messen(); break;
       case "sprache": sprache = sprache === "de" ? "en" : "de"; wahl.set(feld, sprache); sprachTaste = true; zeichnen(); break;
@@ -578,7 +668,7 @@ window.Bildschirmtastatur = (() => {
     vorschauEl.hidden = false;
   }
   function variantenAuf(z){
-    const liste = variantenVon(z.k); if(!liste) return;
+    const liste = z.m ? matheVarianten(z.m) : variantenVon(z.k); if(!liste) return;
     vorschau(null);
     z.varianten = liste; z.sel = Math.min(1, liste.length - 1);
     const r = z.el.getBoundingClientRect(), rr = root.getBoundingClientRect();
@@ -587,7 +677,8 @@ window.Bildschirmtastatur = (() => {
     let left = r.left - rr.left + r.width / 2 - (z.sel + .5) * (cw + 2) - pad;
     left = Math.max(2, Math.min(rr.width - breite - 2, left));
     variantenEl.style.setProperty("--lpt-vw", cw + "px");
-    variantenEl.innerHTML = liste.map((v, i) => `<span class="lpt-v${i === z.sel ? " lpt-sel" : ""}">${esc(v)}</span>`).join("");
+    const zeig = v => typeof v === "object" ? matheBeschriftung(v.m) : MATHE.has(ebene) && /^\p{L}$/u.test(v) ? tex(v) : esc(v);
+    variantenEl.innerHTML = liste.map((v, i) => `<span class="lpt-v${i === z.sel ? " lpt-sel" : ""}">${zeig(v)}</span>`).join("");
     Object.assign(variantenEl.style, { left: left + "px", top: (r.top - rr.top - r.height - 18) + "px" });
     variantenEl.hidden = false;
     z.popLeft = rr.left + left + pad; z.cw = cw + 2; z.xs = z.x;
@@ -640,7 +731,7 @@ window.Bildschirmtastatur = (() => {
   function start(o = {}){
     if(gestartet) return api;
     const d = SKRIPT?.dataset || {};
-    opt = { sprache: d.sprache || "en", akzent: d.akzent, akzentText: d.akzentText, haupt: d.haupt, hauptText: d.hauptText, kopf: d.kopf, dunkelSel: d.dunkel, ...o };
+    opt = { sprache: d.sprache || "en", akzent: d.akzent, akzentText: d.akzentText, haupt: d.haupt, hauptText: d.hauptText, kopf: d.kopf, dunkelSel: d.dunkel, standard: d.standard, ziffern: d.ziffern, ...o };
     gestartet = true;
     anwenden(document.body);
     new MutationObserver(liste => {
@@ -675,7 +766,7 @@ window.Bildschirmtastatur = (() => {
     });
     document.addEventListener("keydown", echteTaste, true);
     document.addEventListener("selectionchange", () => { if(offen && document.activeElement === feld && !zeiger.size){ const v = shift; autoGross(); if(v !== shift) zeigeShift(); } });
-    addEventListener("resize", () => { if(offen){ messen(); sichtbar(false); } });
+    addEventListener("resize", () => { if(offen){ zeichnen(); messen(); sichtbar(false); } });
     document.addEventListener("gs-darstellung", aussehen);
     return api;
   }

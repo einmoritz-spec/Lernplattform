@@ -83,7 +83,7 @@ export function statistikWerkzeug(huelle, { speicher, sichern }) {
         <button class="ul-knopf" id="sBsp">${icon('zufall')}<span>Beispiel</span></button>
         <button class="ul-knopf" id="sLeer">${icon('reset')}<span>Leeren</span></button>
       </div>
-      <textarea id="sText" class="rw-text" rows="6" spellcheck="false" placeholder="Werte, getrennt durch Leerzeichen, Semikolon oder Zeilenumbruch"></textarea>
+      <textarea id="sText" data-tastatur-extra="; ␣" class="rw-text" rows="6" spellcheck="false" placeholder="Werte, getrennt durch Leerzeichen, Semikolon oder Zeilenumbruch"></textarea>
       <p class="rw-hinweis">Dezimalzahlen mit Komma. Beispiel: 3,5 4 4 6,25</p>
     </div>
     <div class="rw-weg" id="sWeg"></div>
