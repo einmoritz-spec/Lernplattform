@@ -12,6 +12,7 @@ import { hatArbeit } from './arbeit/bausteine.js';
 import { merkeAufgabe, faellige, standDaten, tagNr } from './lernstand.js';
 import { ERKLAERUNGEN as ERKL } from './trainer/erklaerungen.js';
 import { sucheIndex, finde } from './suche.js';
+import { touchHinweise } from './ui/tipp-touch.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const SPEICHER = 'mathe:v1';
@@ -54,13 +55,14 @@ const KUNST = {
 };
 
 // ---------- Kopfzeile ----------
-// Passen die Bereichsnamen nicht in eine Zeile, die kurzen Namen zeigen
+// Passen die Bereichsnamen nicht in eine Zeile, erst die kurzen, dann die ganz kurzen Namen zeigen (Tablet hochkant)
 function reiterPruefen() {
   const kopf = $('#kopf'), r = $('#reiter');
   if (!kopf || !r || !r.firstElementChild) return;
-  kopf.classList.remove('reiter-kurz');
-  const erster = r.firstElementChild, letzter = r.lastElementChild;
-  if (letzter.offsetTop > erster.offsetTop + 4) kopf.classList.add('reiter-kurz');
+  kopf.classList.remove('reiter-kurz', 'reiter-mini');
+  const bricht = () => r.lastElementChild.offsetTop > r.firstElementChild.offsetTop + 4;
+  if (bricht() || matchMedia('(max-width: 900px)').matches) kopf.classList.add('reiter-kurz');
+  if (bricht()) kopf.classList.add('reiter-mini');
 }
 
 function baueKopf(route) {
@@ -837,6 +839,7 @@ async function init() {
   const khSetzen = () => document.documentElement.style.setProperty('--kh', `${$('#kopf').offsetHeight}px`);
   new ResizeObserver(khSetzen).observe($('#kopf'));
   window.addEventListener('resize', reiterPruefen);
+  touchHinweise();
   if (document.fonts) document.fonts.ready.then(reiterPruefen);
   await laden();
   window.addEventListener('hashchange', zeige);
