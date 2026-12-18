@@ -1,7 +1,7 @@
 /* Startseite (js/start.js): ohne Widgets Datum, Suche und Fächer-Symbole mittig; mit Widgets das Raster und die Fächer als schwebende Leiste unten */
 body.startseite .reiter{visibility:hidden}
-.st{max-width:1680px;margin:0 auto;padding:14px 40px 130px}
-.st svg{width:18px;height:18px;flex:none}
+.st-seite{max-width:1680px;margin:0 auto;padding:14px 40px 130px}
+.st-seite svg{width:18px;height:18px;flex:none}
 .st-such{display:flex;align-items:center;gap:11px;height:48px;padding:0 14px 0 18px;border-radius:15px;background:var(--karte);box-shadow:0 0 0 1px rgba(30,38,51,.07);color:var(--hell);font-size:15.5px;font-weight:600;text-align:left}
 .st-such svg{width:20px;height:20px;color:var(--grau)}
 .st-such kbd{margin-left:auto}
@@ -14,13 +14,13 @@ html.gs-dunkel .sym-d{display:block!important}
 html.gs-dunkel .st-app img,html.gs-dunkel .st-dock img{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 8px 22px rgba(0,0,0,.3)}
 
 /* Ohne Widgets */
-.st.st-ohne{min-height:calc(100vh - var(--kopf));min-height:calc(100dvh - var(--kopf));display:flex;align-items:center;justify-content:center;padding:20px 24px 90px}
+.st-seite.st-ohne{min-height:calc(100vh - var(--kopf));min-height:calc(100dvh - var(--kopf));display:flex;align-items:center;justify-content:center;padding:20px 24px 90px}
 .st-mitte{display:flex;flex-direction:column;align-items:center;width:100%}
 .st-kw{font-size:15px;font-weight:700;color:var(--hell)}
-.st.st-ohne h1{margin:4px 0 26px;font-size:46px;line-height:1.1;font-weight:800;letter-spacing:-.025em;text-align:center}
-.st.st-ohne .st-such{width:min(720px,100%);height:64px;border-radius:20px;padding:0 20px 0 22px;gap:14px;font-size:18px;box-shadow:0 0 0 1px rgba(30,38,51,.05),0 12px 40px rgba(30,38,51,.07)}
-.st.st-ohne .st-such svg{width:22px;height:22px}
-.st.st-ohne .st-such:hover{box-shadow:0 0 0 1px rgba(30,38,51,.12),0 12px 40px rgba(30,38,51,.09)}
+.st-seite.st-ohne h1{margin:4px 0 26px;font-size:46px;line-height:1.1;font-weight:800;letter-spacing:-.025em;text-align:center}
+.st-seite.st-ohne .st-such{width:min(720px,100%);height:64px;border-radius:20px;padding:0 20px 0 22px;gap:14px;font-size:18px;box-shadow:0 0 0 1px rgba(30,38,51,.05),0 12px 40px rgba(30,38,51,.07)}
+.st-seite.st-ohne .st-such svg{width:22px;height:22px}
+.st-seite.st-ohne .st-such:hover{box-shadow:0 0 0 1px rgba(30,38,51,.12),0 12px 40px rgba(30,38,51,.09)}
 .st-apps{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 26px;margin-top:46px}
 .st-app{display:flex;flex-direction:column;align-items:center;gap:11px;width:124px;text-decoration:none;color:var(--tinte)}
 .st-app img{width:116px;height:116px;border-radius:28px;display:block;box-shadow:0 0 0 1px rgba(30,38,51,.06),0 8px 22px rgba(30,38,51,.08);transition:transform .16s,box-shadow .16s}
@@ -264,7 +264,7 @@ body.st-bearb .stw-in{pointer-events:none;user-select:none}
 .stw-x svg{width:15px;height:15px}
 .st-schub{position:fixed;top:calc(var(--kopf) + 12px);right:16px;bottom:16px;width:300px;background:var(--karte);border-radius:18px;box-shadow:0 18px 60px rgba(30,38,51,.18);z-index:60;padding:16px 12px;overflow-y:auto;display:flex;flex-direction:column;gap:2px;animation:st-schub .22s ease}
 @keyframes st-schub{from{transform:translateX(24px);opacity:0}}
-body.st-bearb .st{padding-right:340px}
+body.st-bearb .st-seite{padding-right:340px}
 .st-schub-k{display:flex;align-items:center;justify-content:space-between;padding:0 4px 8px 8px}
 .st-schub-k b{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--hell)}
 .st-wi{display:flex;align-items:center;gap:11px;padding:8px;border-radius:11px;cursor:pointer}
@@ -283,16 +283,16 @@ body.st-bearb .st{padding-right:340px}
 
 /* Tablet und Handy */
 @media (max-width:900px){
-  .st{padding:10px 16px 120px}
-  .st.st-ohne h1{font-size:38px}
+  .st-seite{padding:10px 16px 120px}
+  .st-seite.st-ohne h1{font-size:38px}
   .st-apps{gap:20px 14px;margin-top:36px}
   .st-app{width:104px}
   .st-app img{width:92px;height:92px;border-radius:23px}
   .st-apps .st-trenn{display:none}
   .stw,.stw.gM,.stw.gL{grid-column:1/-1}
-  body.st-bearb .st{padding-right:16px}
+  body.st-bearb .st-seite{padding-right:16px}
   /* Bearbeiten am Handy/Tablet: schmale Leiste unten, Widgets bleiben sichtbar und bedienbar */
-  body.st-bearb .st{padding-bottom:190px}
+  body.st-bearb .st-seite{padding-bottom:190px}
   .st-schub{top:auto;left:0;right:0;bottom:0;width:auto;max-height:62vh;border-radius:18px 18px 0 0;padding:0 0 calc(10px + env(safe-area-inset-bottom));gap:0;overflow:hidden;animation:st-schub-h .22s ease;box-shadow:0 -8px 40px rgba(30,38,51,.18)}
   .st-schub-griff{display:block;width:100%;height:22px;flex:none;cursor:pointer;touch-action:manipulation}
   .st-schub-griff i{display:block;width:38px;height:4px;border-radius:2px;background:var(--linie);margin:9px auto 0}
@@ -313,11 +313,11 @@ body.st-bearb .st{padding-right:340px}
 @keyframes st-schub-h{from{transform:translateY(30px);opacity:0}}
 @media (min-width:901px){.st-schub-griff,.st-schub-reihe{display:none}}
 @media (max-width:560px){
-  .st.st-ohne{padding:16px 18px 40px}
+  .st-seite.st-ohne{padding:16px 18px 40px}
   .st-kw{font-size:13.5px}
-  .st.st-ohne h1{font-size:29px;margin-bottom:20px}
-  .st.st-ohne .st-such{height:50px;border-radius:16px;padding:0 16px;gap:11px;font-size:16px;box-shadow:0 0 0 1px rgba(30,38,51,.05),0 8px 24px rgba(30,38,51,.06)}
-  .st.st-ohne .st-such svg{width:20px;height:20px}
+  .st-seite.st-ohne h1{font-size:29px;margin-bottom:20px}
+  .st-seite.st-ohne .st-such{height:50px;border-radius:16px;padding:0 16px;gap:11px;font-size:16px;box-shadow:0 0 0 1px rgba(30,38,51,.05),0 8px 24px rgba(30,38,51,.06)}
+  .st-seite.st-ohne .st-such svg{width:20px;height:20px}
   .st-such kbd{display:none}
   .st-apps{gap:20px 4px;margin-top:28px}
   .st-app{width:calc((100vw - 48px)/4);max-width:92px;gap:7px}
