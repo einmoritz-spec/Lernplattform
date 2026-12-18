@@ -1,0 +1,24 @@
+// Fehlererkennung (js/core/diagnose.js): typische Fehler werden benannt, richtige Antworten nicht
+import { diagnose } from '../js/core/diagnose.js';
+import { einlesen } from '../js/core/ausdruck.js';
+let fehler = 0;
+const soll = (name, ist, muster) => { const ok = muster === null ? ist === null : ist && muster.test(ist); if (!ok) { fehler++; console.log('✗', name, '→', ist); } };
+const z = (a, b) => diagnose({ art: 'zahl', a, b });
+const t = (a, b, vars = ['x']) => diagnose({ art: 'term', a: einlesen(a), b: einlesen(b), vars });
+soll('gleich', z(3, 3), null);
+soll('Vorzeichen', z(-2.5, 2.5), /Vorzeichen/);
+soll('Komma', z(25, 2.5), /Faktor 10\b/);
+soll('Prozent', z(0.3, 30), /Faktor 100.*Prozent/);
+soll('Kehrwert', z(4 / 3, 0.75), /Kehrwert/);
+soll('Faktor 2', z(12, 6), /Faktor 2/);
+soll('Rundung', z(3.14, 3.14159), /gerundet/);
+soll('weit daneben', z(17, 3), null);
+soll('Term gleich', t('2*x^2', 'x^2+x^2'), null);
+soll('Term Vorzeichen', t('-3*x^2', '3*x^2'), /Vorzeichen/);
+soll('Term Faktor', t('6*x^2', '12*x^2'), /Faktor/);
+soll('Term Summand', t('x^2+4', 'x^2+1'), /Summanden/);
+soll('Term Kehrwert', t('(x+1)/(x-1)', '(x-1)/(x+1)'), /Kehrwert/);
+soll('Variable fehlt', t('12', '12*x'), /fehlt/);
+soll('Bei-Feld', diagnose({ art: 'zahl', a: -2, b: 2, wo: 'x_1 =' }), /^Bei \\\(x_1\\\): das Vorzeichen/);
+console.log(fehler ? `Fehlererkennung: ${fehler} Fehler` : 'Fehlererkennung: alles richtig');
+if (fehler) process.exitCode = 1;

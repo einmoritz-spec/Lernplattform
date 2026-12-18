@@ -5,6 +5,7 @@ import { baueEingabe } from './eingaben.js';
 import { einlesen, tex } from '../core/ausdruck.js';
 import { formel, mitFormeln } from './formel.js';
 import { icon } from './icons.js';
+import { beginne as diagnoseStart, ende as diagnoseEnde } from '../core/diagnose.js';
 
 const INDEX = '₁₂₃₄₅₆₇₈₉';
 
@@ -169,10 +170,13 @@ export class SchrittAnsicht {
     const ein = li.querySelector('.schritt-eingabe');
     const holen = this.baueEingabe(s, ein, li);
     let tippNr = 0;
+    const gezeigt = new Set();   // Hinweise, die schon als Rückmeldung dastanden – der Tipp-Knopf wiederholt sie nicht
 
     const pruefen = (antwort = holen()) => {
       if (antwort == null) return;
+      diagnoseStart();
       const r = s.pruefe(antwort, this.ctx);
+      const diag = diagnoseEnde();
       const rueck = li.querySelector('.schritt-rueck');
       rueck.hidden = false;
       if (r.ok) {
@@ -183,7 +187,11 @@ export class SchrittAnsicht {
         const p = this.ps(s); if (p.fehl.length < 6) p.fehl.push(antwort); this.melde();
         li._markiere?.(r.falsche || []);
         rueck.className = 'schritt-rueck falsch';
-        rueck.innerHTML = `${icon('close')}<span>${mitFormeln(r.hinweis || 'Das stimmt noch nicht.')}</span>`;
+        // Erkannter Fehler (Vorzeichen, Faktor, Komma …) zuerst; die allgemeine Regel darunter, damit der Tipp nicht nur wiederholt wird
+        const allgemein = !r.hinweis || (s.tipps || []).includes(r.hinweis);
+        const text = diag && allgemein ? `${diag}${r.hinweis ? `<small class="rueck-regel">${r.hinweis}</small>` : ''}` : r.hinweis || 'Das stimmt noch nicht.';
+        if (r.hinweis) gezeigt.add(r.hinweis);
+        rueck.innerHTML = `${icon('close')}<span>${mitFormeln(text)}</span>`;
         li.classList.remove('wackeln'); void li.offsetWidth; li.classList.add('wackeln');
       }
     };
@@ -192,6 +200,14 @@ export class SchrittAnsicht {
       const a = e.target.closest('[data-a]')?.dataset.a;
       if (a === 'pruefen') pruefen();
       if (a === 'tipp') {
+        while (tippNr < s.tipps.length && gezeigt.has(s.tipps[tippNr])) tippNr++;
+        if (tippNr >= s.tipps.length) {
+          // kein neuer Tipp mehr: gleich die Erklärung zeigen
+          const box = li.querySelector('.schritt-erklaerung');
+          if (box.hidden) li.querySelector('[data-a="erklaeren"]')?.click();
+          e.target.closest('[data-a]').disabled = true;
+          return;
+        }
         if (tippNr < s.tipps.length) {
           const t = document.createElement('div');
           t.className = 'tipp';

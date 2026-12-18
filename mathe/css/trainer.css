@@ -319,3 +319,4 @@
 .auswahl:has(.zs-bild) { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
 .option .zs-bild { max-width: 100% !important; }
 @media (max-width: 520px) { .sk span { display: none; } }
+.rueck-regel { display: block; margin-top: 3px; font-size: 13px; font-weight: 500; opacity: .85; }

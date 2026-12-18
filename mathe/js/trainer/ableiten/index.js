@@ -126,7 +126,11 @@ export function neueAufgabe(stufe) {
 
   // schulübliche Reihenfolge: höchste Potenz zuerst, Zahl am Ende
   const rang = (t) => (t.art === 'konstante' ? -9 : t.art === 'potenz' ? 10 + t.n : t.art === 'linear' ? 1 : 0);
-  const teile = mischen(plan).map((a) => ({ ...summand(a, stufe), art: a })).map((t) => ({ ...t, n: +((/x\^\{(\d)\}/.exec(t.tex) || [])[1] || 0) })).sort((p, q) => rang(q) - rang(p));
+  // zwei Potenzen mit gleichem Exponenten (4x³ − 3x³) würde man im Buch zusammenfassen – neu würfeln
+  const baue = () => mischen(plan).map((a) => ({ ...summand(a, stufe), art: a })).map((t) => ({ ...t, n: +((/x\^\{(\d)\}/.exec(t.tex) || [])[1] || 0) }));
+  let teile = baue();
+  for (let i = 0; i < 30 && new Set(teile.filter((t) => t.art === 'potenz').map((t) => t.n)).size < teile.filter((t) => t.art === 'potenz').length; i++) teile = baue();
+  teile.sort((p, q) => rang(q) - rang(p));
   // Potenzen absteigend sortieren sieht schulüblicher aus
   const ftex = teile.map((t, i) => (i === 0 ? t.tex : t.tex.startsWith('-') ? `- ${t.tex.slice(1)}` : `+ ${t.tex}`)).join(' ');
   const fa = teile.map((t) => t.a).join('+');
