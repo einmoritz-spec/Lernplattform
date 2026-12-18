@@ -320,3 +320,23 @@
 .option .zs-bild { max-width: 100% !important; }
 @media (max-width: 520px) { .sk span { display: none; } }
 .rueck-regel { display: block; margin-top: 3px; font-size: 13px; font-weight: 500; opacity: .85; }
+/* Übungsseite: Kopfzeile ausgeblendet – die Aufgabe bekommt den Platz; Menü über ☰ in der Übungsleiste */
+body[data-seite="ueben"] #kopf, body[data-seite="fit"] #kopf { display: none; }
+.ul-menue { width: 36px; padding: 0; justify-content: center; }
+/* Tablet (Touch, ab 700 px): Aufgabe größer und gut lesbar – der Platz ist da, seit die Kopfzeile in Übungen fehlt */
+@media (pointer: coarse) and (min-width: 700px) {
+  .ueben-schritte { font-size: 17px; }
+  .aufgabe { padding: 18px 22px; }
+  .aufgabe-text { font-size: 16.5px; }
+  .aufgabe-formel { font-size: 26px; }
+  .schritt-titel { font-size: 18px; }
+  .schritt-frage { font-size: 17px; margin: 10px 0 14px; }
+  .schritt-frage .katex { font-size: 1.12em; }
+  .option { font-size: 16.5px; min-height: 52px; }
+  .ueben .feld input { height: 50px; font-size: 18px; }
+  .ueben .ff-anz { font-size: 18px; }
+  .ueben .feld-label { font-size: 18px; }
+  .ueben .schritt-knoepfe .knopf { height: 46px; padding: 0 20px; font-size: 16px; }
+  .ueben .sk { height: 42px; font-size: 14.5px; }
+  .schritt-rueck, .tipp { font-size: 15.5px; }
+}

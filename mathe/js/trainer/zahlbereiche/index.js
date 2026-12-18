@@ -28,7 +28,7 @@ const AUSSAGEN = [
 ];
 
 const enthalten = (klein, b) => B.indexOf(b) >= B.indexOf(klein);
-const tipp = 'Vom innersten Kreis nach außen: \\(\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}\\). Das Bild unter „Wie geht das?“ hilft.';
+const tipp = 'Vom innersten Kreis nach außen: \\(\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}\\). Das Bild unter „Anleitung“ hilft.';
 
 function kleinster(id, [tex, b, h]) {
   return auswahlSchritt({ id, titel: 'Kleinster Zahlbereich', frage: `Zu welchem kleinsten Zahlbereich gehört \\(${tex}\\)?`, optionen: OPT, soll: b,

@@ -30,7 +30,7 @@ export class SchrittAnsicht {
     this.prot = { schritte: {}, reihenfolge: [], muster: false, fertig: false };
     this.huelle.innerHTML = `
       <div class="hilfe-leiste"${this.mitLeiste ? '' : ' hidden'}>
-        ${this.erklaerung ? `<button class="hilfe-knopf" data-h="wie">${icon('buch')}<span>Wie geht das?</span></button>` : ''}
+        ${this.erklaerung ? `<button class="hilfe-knopf" data-h="wie">${icon('buch')}<span>Anleitung</span></button>` : ''}
         ${rueckblick ? '' : `<button class="hilfe-knopf" data-h="muster">${icon('liste')}<span>Musterlösung</span></button>`}
       </div>
       <div class="aufgabe">
@@ -48,7 +48,7 @@ export class SchrittAnsicht {
     this.weiter();
   }
 
-  // Merkkasten „Wie geht das?“ als Fenster
+  // Merkkasten „Anleitung“ als Fenster
   zeigeErklaerung() {
     const e = this.erklaerung;
     document.querySelector('.erklaer-fenster')?.remove();
