@@ -1438,8 +1438,8 @@ async function fachbAuf() {
   const box = $("#fachbInhalt");
   try { await ladeSkript("js/blatt/fachbegriffe-daten.js"); } catch { }
   const L = window.FACHBEGRIFFE || [], G = window.FACHBEGRIFFE_GRUPPEN || [];
-  const zeile = r => { const nm = window.fachbegriffNamen(r); return `<tr><td><b>${esc(nm.f)}</b></td><td>${esc(nm.b).replace(/\n/g, "<br>")}</td><td class="fb-bsp">${esc(r[2]).replace(/\n/g, "<br>")}</td><td><a class="fb-s" href="#" data-buch="${r[4]}|${r[5]}">S. ${r[5]}</a></td></tr>`; };
-  const liste = q => { q = q.trim().toLowerCase(); const l = L.filter(r => !q || (() => { const n = window.fachbegriffNamen(r); return n.f + " " + n.b + " " + r[2]; })().toLowerCase().includes(q));
+  const zeile = r => { const nm = window.fachbegriffNamen(r); return `<tr><td><b>${esc(nm.f)}</b></td><td>${esc(nm.b).replace(/\n/g, "<br>")}</td><td class="fb-bsp">${esc(r[2]).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>")}</td><td><a class="fb-s" href="#" data-buch="${r[4]}|${r[5]}">S. ${r[5]}</a></td></tr>`; };
+  const liste = q => { q = q.trim().toLowerCase(); const l = L.filter(r => !q || (() => { const n = window.fachbegriffNamen(r); return n.f + " " + n.b + " " + r[2].replace(/\*\*/g, ""); })().toLowerCase().includes(q));
     if (!l.length) return `<p class="fb-leer">Nichts gefunden.</p>`;
     return q ? `<table>${l.map(zeile).join("")}</table>` : G.map(g => { const t = l.filter(r => r[3] === g); return t.length ? `<h3>${esc(g)}</h3><table>${t.map(zeile).join("")}</table>` : ""; }).join(""); };
   box.innerHTML = `<h2>Fachbegriffe</h2><div class="such-feld fb-such"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" placeholder="Begriff suchen …" autocomplete="off"></div><div class="fb-liste">${liste("")}</div>`;
