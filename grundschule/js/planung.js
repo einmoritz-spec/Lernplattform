@@ -156,8 +156,8 @@
       </div>
       <div class="pl-rumpf ${navZu ? "nav-zu" : ""}">
         <nav class="pl-nav" id="plNav"><button class="pl-nav-zu" data-navzu data-tip="Einklappen (<)">${IC.links}</button>
-          ${nav.map(n => `<a href="#" data-n="${n.id}" class="${n.id === "reflexion" ? (ansicht === "reflexion" ? "an" : "") : ansicht === "planung" && n === nav[0] ? "an" : ""}"><i class="pl-st ${n.st}">${n.st === "ok" ? IC.haken : ""}</i><span>${esc(n.name)}</span></a>${n.unter ? `<div class="pl-nav-unter" data-u="${n.id}">${n.unter.map(esc).join(" · ")}</div>` : ""}`).join("")}
-          <div class="pl-nav-fort" data-tip="Ausgefüllte Teile für den Unterrichtsentwurf">Unterrichtsentwurf: ${nav.filter(n => n.st === "ok").length} von ${nav.length}<i><i style="width:${Math.round(nav.filter(n => n.st === "ok").length / nav.length * 100)}%"></i></i></div></nav>
+          ${nav.map(n => `<a href="#" data-n="${n.id}" class="${n.id === "reflexion" ? (ansicht === "reflexion" ? "an" : "") : ansicht === "planung" && n === nav[0] ? "an" : ""}"><i class="pl-st ${n.st}" role="checkbox" aria-checked="${n.st === "ok"}" data-tip="${n.st === "ok" ? "Haken entfernen" : "Als erledigt abhaken"}">${n.st === "ok" ? IC.haken : ""}</i><span>${esc(n.name)}</span></a>${n.unter ? `<div class="pl-nav-unter" data-u="${n.id}">${n.unter.map(esc).join(" · ")}</div>` : ""}`).join("")}
+          <div class="pl-nav-fort" data-tip="Von dir abgehakte Teile des Unterrichtsentwurfs">Unterrichtsentwurf: ${nav.filter(n => n.st === "ok").length} von ${nav.length}<i><i style="width:${Math.round(nav.filter(n => n.st === "ok").length / nav.length * 100)}%"></i></i></div></nav>
         <button class="pl-nav-auf" data-navauf data-tip="Seitenleiste (<)">${IC.links}</button>
       <div id="plKoerper">${ansicht === "reflexion" ? "" : `<nav class="pl-sprung" id="plSprung">${[["plZielBox", "Ziele"], ["svVerlauf", "Verlauf"], ["plSachBox", "Analyse"], ["plNotizBox", "Notizen"]].map(([i, n], k) => `<a href="#" data-s="${i}" class="${k ? "" : "an"}">${n}</a>`).join("")}</nav><div class="pl-koerper">
       <div class="pl-drei">
@@ -386,17 +386,18 @@
 
   /* ---------- Seitenleiste mit Ausfüllstand ---------- */
   function navEintraege(p, t, bz, sachHtml) {
-    const lvDa = (() => { const v = p.lv; if (!v) return false; return Object.values(v).some(x => Array.isArray(x) ? x.length : x && typeof x === "object" ? Object.values(x).some(Boolean) : !!x); })();
-    const phasen = p.phasen || [], gefuellt = phasen.filter(x => x.lehrer || x.kinder).length;
+    /* Haken setzt nur der Mensch (Klick auf den Kreis) – nie automatisch aus dem Ausfüllstand */
+    const ok = id => (p.navok || {})[id] ? "ok" : "";
+    const phasen = p.phasen || [];
     return [
-      { id: "plZielBox", name: "Lernziele", st: p.grobziel || p.ziele.some(Boolean) ? "ok" : "" },
-      { id: "plLpBox", name: "Lehrplanbezug", st: bz.length ? "ok" : "" },
-      { id: "plMatBox", name: "Material", st: phasen.some(x => x.medien.length) || p.material ? "ok" : "" },
-      { id: "svVerlauf", name: "Verlauf", st: phasen.length && gefuellt === phasen.length ? "ok" : gefuellt ? "halb" : "", unter: phasen.map(x => x.phase || "Phase") },
-      { id: "plSachBox", name: "Sachanalyse", st: p.sachanalyse ? "ok" : sachHtml ? "halb" : "" },
-      { id: "plLvBox", name: "Lernvoraussetzungen", st: lvDa || p.lernvoraussetzungen ? "ok" : "" },
-      { id: "plNotizBox", name: "Notizen", st: p.notizen ? "ok" : "" },
-      { id: "reflexion", name: "Reflexion", st: reflektiert(p) ? "ok" : "" },
+      { id: "plZielBox", name: "Lernziele", st: ok("plZielBox") },
+      { id: "plLpBox", name: "Lehrplanbezug", st: ok("plLpBox") },
+      { id: "plMatBox", name: "Material", st: ok("plMatBox") },
+      { id: "svVerlauf", name: "Verlauf", st: ok("svVerlauf"), unter: phasen.map(x => x.phase || "Phase") },
+      { id: "plSachBox", name: "Sachanalyse", st: ok("plSachBox") },
+      { id: "plLvBox", name: "Lernvoraussetzungen", st: ok("plLvBox") },
+      { id: "plNotizBox", name: "Notizen", st: ok("plNotizBox") },
+      { id: "reflexion", name: "Reflexion", st: ok("reflexion") },
     ];
   }
   function navBinden(el, p) {
@@ -412,7 +413,10 @@
       scrollTo({ top: z.getBoundingClientRect().top + scrollY - oben, behavior: "smooth" });
       z.classList.add("blink"); setTimeout(() => z.classList.remove("blink"), 900);
     };
-    nav.onclick = e => { if (e.target.closest("[data-navzu]")) return zu(true); const a = e.target.closest("[data-n]"); if (!a) return; e.preventDefault(); springe(a.dataset.n); };
+    nav.onclick = e => { if (e.target.closest("[data-navzu]")) return zu(true);
+      const hk = e.target.closest("i.pl-st"); if (hk) { e.preventDefault(); const id = hk.closest("[data-n]").dataset.n, h = p.navok ||= {}; if (h[id]) delete h[id]; else h[id] = true; p.geaendert = Date.now(); speichern(); const an = !!h[id]; hk.classList.toggle("ok", an); hk.innerHTML = an ? IC.haken : ""; hk.dataset.tip = an ? "Haken entfernen" : "Als erledigt abhaken";
+        const n = $$("i.pl-st.ok", nav).length, tot = $$("i.pl-st", nav).length, f = $(".pl-nav-fort", nav); if (f) { f.firstChild.nodeValue = `Unterrichtsentwurf: ${n} von ${tot}`; const b = $("i > i", f); if (b) b.style.width = Math.round(n / tot * 100) + "%"; } return; }
+      const a = e.target.closest("[data-n]"); if (!a) return; e.preventDefault(); springe(a.dataset.n); };
     const teile = $$("[data-n]", nav).filter(a => a.dataset.n !== "reflexion").map(a => [a, $("#" + a.dataset.n, el)]).filter(x => x[1]);
     let rf = 0;
     const pruefen = () => {
