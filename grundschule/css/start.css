@@ -268,7 +268,7 @@ body.st-bearb .st{padding-right:340px}
 .st-schub-k{display:flex;align-items:center;justify-content:space-between;padding:0 4px 8px 8px}
 .st-schub-k b{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--hell)}
 .st-wi{display:flex;align-items:center;gap:11px;padding:8px;border-radius:11px;cursor:pointer}
-.st-wi:hover{background:var(--flaeche)}
+@media (hover:hover){.st-wi:hover{background:var(--flaeche)}}
 .st-wi-ic{width:34px;height:34px;border-radius:9px;background:var(--flaeche);display:grid;place-items:center;color:var(--grau);flex:none}
 .st-wi-ic svg{width:17px;height:17px}
 .st-wi:has(input:checked) .st-wi-ic{background:var(--akzent-hell);color:var(--akzent)}
@@ -291,8 +291,27 @@ body.st-bearb .st{padding-right:340px}
   .st-apps .st-trenn{display:none}
   .stw,.stw.gM,.stw.gL{grid-column:1/-1}
   body.st-bearb .st{padding-right:16px}
-  .st-schub{top:auto;left:0;right:0;bottom:0;width:auto;max-height:62vh;border-radius:18px 18px 0 0}
+  /* Bearbeiten am Handy/Tablet: schmale Leiste unten, Widgets bleiben sichtbar und bedienbar */
+  body.st-bearb .st{padding-bottom:190px}
+  .st-schub{top:auto;left:0;right:0;bottom:0;width:auto;max-height:62vh;border-radius:18px 18px 0 0;padding:0 0 calc(10px + env(safe-area-inset-bottom));gap:0;overflow:hidden;animation:st-schub-h .22s ease;box-shadow:0 -8px 40px rgba(30,38,51,.18)}
+  .st-schub-griff{display:block;width:100%;height:22px;flex:none;cursor:pointer;touch-action:manipulation}
+  .st-schub-griff i{display:block;width:38px;height:4px;border-radius:2px;background:var(--linie);margin:9px auto 0}
+  .st-schub-k{padding:0 12px 4px 18px}
+  .st-schub-reihe{display:flex;gap:4px;overflow-x:auto;padding:4px 10px 2px;scrollbar-width:none;scroll-snap-type:x proximity}
+  .st-schub-reihe::-webkit-scrollbar{display:none}
+  .st-wt{flex:none;width:72px;display:flex;flex-direction:column;align-items:center;gap:5px;padding:6px 2px;border-radius:12px;scroll-snap-align:start;-webkit-tap-highlight-color:transparent}
+  .st-wt .st-wi-ic{width:42px;height:42px;border-radius:12px;transition:background .15s,color .15s}
+  .st-wt .st-wi-ic svg{width:19px;height:19px}
+  .st-wt>span:last-child{font-size:10.5px;font-weight:700;line-height:1.2;color:var(--grau);text-align:center;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .st-wt.an .st-wi-ic{background:var(--akzent);color:#fff}
+  .st-wt.an>span:last-child{color:var(--tinte)}
+  .st-schub .st-wi{display:none}
+  .st-schub.offen{overflow-y:auto}
+  .st-schub.offen .st-schub-reihe{display:none}
+  .st-schub.offen .st-wi{display:flex;margin:0 10px}
 }
+@keyframes st-schub-h{from{transform:translateY(30px);opacity:0}}
+@media (min-width:901px){.st-schub-griff,.st-schub-reihe{display:none}}
 @media (max-width:560px){
   .st.st-ohne{padding:16px 18px 40px}
   .st-kw{font-size:13.5px}
