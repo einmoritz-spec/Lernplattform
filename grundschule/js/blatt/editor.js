@@ -1374,6 +1374,8 @@ function kopfMenue(ev, key, span) {
 }
 /* ---------- Bibliothek ---------- */
 /* Bausteine nach Fach → Thema (AB.themenBausteine), z. B. Schulgarten → Gartengeräte */
+/* Themen-Bausteine der Fächer Mathe und Deutsch: Thema → Bereich der Bausteinliste */
+const THEMEN_IN_FACH = { deutsch: { "lesen-lernen": "Lesen" }, mathe: {} };
 function themenFaecher() {
   const f = new Map();
   for (const t of AB.themenBausteine || []) { if (!f.has(t.fach)) f.set(t.fach, { name: t.fachName, themen: [] }); f.get(t.fach).themen.push(t); }
@@ -1622,6 +1624,12 @@ function bibDaten() {
     const gr = unterGruppen(k, ds);
     const bereiche = gr ? gr.map(([gn, el]) => ({ name: gn, id: k + "/" + gn, ds: el })) : ds.length ? [{ name: "", id: k, ds }] : [];
     if (k === "sache" && tf.get(SACHE_FACH)) bereiche.push(...thBer(SACHE_FACH, tf.get(SACHE_FACH)));
+    // Themen-Bausteine aus Mathe/Deutsch: kein eigenes Fach in der Leiste, sondern in den passenden Bereich des Fachs
+    if (THEMEN_IN_FACH[k] && tf.get(k)) for (const tb of thBer(k, tf.get(k))) {
+      const ziel = THEMEN_IN_FACH[k][tb.id.split("/").pop()] || tb.name;
+      const b = bereiche.find(y => y.name === ziel);
+      if (b) b.extra = [...(b.extra || []), ...tb.recs]; else bereiche.push({ ...tb, name: ziel });
+    }
     // fertiges Material (Sammlungen, Kopiervorlagen) in seinen Bereich; fehlt der Bereich, an der Stelle aus UNTER bzw. am Ende anlegen
     const reihe = (UNTER[k] || []).map(u => u[0]);
     for (const x of [...(AB.bibExtra ? AB.bibExtra(k) : []), ...(AB.formatExtra ? AB.formatExtra(k) : [])]) {
@@ -1634,7 +1642,7 @@ function bibDaten() {
       b.extra = [...(b.extra || []), ...x.zeilen.map(z => z.art === "sammlung" ? sammlRec(z.id) : z.art === "rec" ? z.rec : blattRec(z.e)).filter(Boolean).map(r => b.kl && r.kl === b.kl ? { ...r, kl: "" } : r)];
     }
     if (bereiche.length) out.push({ key: k, name: n, bereiche });
-    if (k === "sache") for (const [fk, f] of tf) if (fk !== SACHE_FACH) out.push({ key: "f:" + fk, name: f.name, bereiche: thBer(fk, f) });
+    if (k === "sache") for (const [fk, f] of tf) if (fk !== SACHE_FACH && !THEMEN_IN_FACH[fk]) out.push({ key: "f:" + fk, name: f.name, bereiche: thBer(fk, f) });
   }
   // einheitliche Einträge mit festem Schlüssel (für die eigene Reihenfolge)
   for (const f of out) for (const b of f.bereiche) b.items = [...(b.ds ? b.ds.map(d => ({ k: "t:" + d.typ, d })) : b.recs.map(r => ({ k: "p:" + r.preset, r }))), ...(b.extra || []).map(r => ({ k: "r:" + recKey(r), r }))];
