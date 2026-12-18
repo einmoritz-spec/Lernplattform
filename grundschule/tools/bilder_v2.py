@@ -1904,4 +1904,6 @@ if __name__ == "__main__":
     import bilder_v2_mathe  # noqa: F401  (registriert die Mathe-Bilder)
     import bilder_v2_deutsch  # noqa: F401
     import bilder_v2_sg  # noqa: F401
+    import bilder_v2_werken  # noqa: F401
+    import bilder_v2_gestalten  # noqa: F401
     _m.run(sys.argv[1:] or list(_m.REG))
