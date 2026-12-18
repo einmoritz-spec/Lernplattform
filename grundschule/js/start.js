@@ -340,15 +340,27 @@
     $(".st-schub")?.remove();
     if (an) {
       const sb = document.createElement("aside"); sb.className = "st-schub"; document.body.append(sb); schubNeu();
-      sb.onchange = e => { const c = e.target.closest("[data-w]"); if (!c) return; if (c.checked) hinzu(c.dataset.w); else { S.w = S.w.filter(w => w.id !== c.dataset.w); speichern(); } raster(); };
-      sb.onclick = e => { if (e.target.closest("[data-zu]")) modus(false); };
+      sb.onchange = e => { const c = e.target.closest("[data-w]"); if (!c) return; if (c.checked) hinzu(c.dataset.w); else { S.w = S.w.filter(w => w.id !== c.dataset.w); speichern(); } raster(); schubNeu(); };
+      sb.onclick = e => {
+        if (e.target.closest("[data-zu]")) return modus(false);
+        if (e.target.closest("[data-auf]")) { sb.classList.toggle("offen"); return; }
+        const t = e.target.closest("[data-wt]"); if (!t) return; const id = t.dataset.wt;
+        if (S.w.some(w => w.id === id)) { S.w = S.w.filter(w => w.id !== id); speichern(); } else hinzu(id);
+        raster(); schubNeu();
+        if (!t.classList.contains("an")) return; /* frisch eingeschaltet: zum neuen Widget scrollen */
+        setTimeout(() => $(`.stw[data-id="${id}"]`, el)?.scrollIntoView({ behavior: "smooth", block: "center" }), 60);
+      };
       const esc2 = e => { if (e.key === "Escape" && bearbeiten && !document.querySelector(".pl-pop")) { e.stopPropagation(); modus(false); } if (!bearbeiten) removeEventListener("keydown", esc2, true); };
       addEventListener("keydown", esc2, true);
     }
   }
   function schubNeu() {
     const sb = $(".st-schub"); if (!sb) return;
-    sb.innerHTML = `<div class="st-schub-k"><b>Widgets</b><button class="stw-x" data-zu aria-label="Fertig">${IC.weg}</button></div>
+    const an = id => S.w.some(w => w.id === id);
+    /* Handy/Tablet: Griff zum Aufklappen, schmale Symbolreihe; die volle Liste nur aufgeklappt */
+    sb.innerHTML = `<button class="st-schub-griff" data-auf aria-label="Liste auf- oder zuklappen"><i></i></button>
+      <div class="st-schub-k"><b>Widgets</b><button class="stw-x" data-zu aria-label="Fertig">${IC.weg}</button></div>
+      <div class="st-schub-reihe">${Object.entries(W).map(([id, x]) => `<button class="st-wt ${an(id) ? "an" : ""}" data-wt="${id}" aria-pressed="${an(id)}"><span class="st-wi-ic">${x.icon}</span><span>${esc(x.name)}</span></button>`).join("")}</div>
       ${Object.entries(W).map(([id, x]) => `<label class="st-wi"><span class="st-wi-ic">${x.icon}</span><span><b>${esc(x.name)}</b><small>${esc(x.klein)}</small></span><input type="checkbox" data-w="${id}" ${S.w.some(w => w.id === id) ? "checked" : ""}><i></i></label>`).join("")}`;
   }
   /* Beim Verlassen der Startseite aufräumen */
