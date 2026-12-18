@@ -497,12 +497,13 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       </div>
       <div class="ul-mitte">${rb ? `<span class="ul-stufe">${STUFE[stufe]}</span>` : fit ? `<span class="ul-stufe">${t.titel}</span>` : `<div class="segment">${tr.stufen.map((s) => `<a href="#/ueben/${id}/${s}" class="${s === stufe ? 'aktiv' : ''}">${STUFE[s]}</a>`).join('')}</div>`}</div>
       <div class="ul-rechts">
-        <button class="ul-knopf" id="knopfWie" data-tip="Vorgehen mit Beispiel">${icon('buch')}<span>Wie geht das?</span></button>
+        <button class="ul-knopf" id="knopfWie" data-tip="Vorgehen mit Beispiel">${icon('buch')}<span>Anleitung</span></button>
         ${rb ? '' : `<button class="ul-knopf" id="knopfMuster" data-tip="Alle Schritte mit Lösung zeigen">${icon('liste')}<span>Musterlösung</span></button>`}
         <span class="ul-trenner"></span>
         ${rb ? `<a class="ul-knopf" href="#/ueben/${id}/${stufe}">${icon('shuffle')}<span>Neue Aufgabe</span></a>
         <a class="ul-knopf haupt" href="#/ueben/${id}/${stufe}/${rb.samen}">${icon('nochmal')}<span>Nochmal rechnen</span></a>`
         : fit ? `<a class="ul-knopf haupt" href="#/fit/${fit.n + 1}">${icon('pfeil')}<span>${fit.n < FIT_N ? 'Weiter' : 'Fertig'}</span></a>` : `<button class="ul-knopf haupt" id="neueAufgabe">${icon('shuffle')}<span>Neue Aufgabe</span></button>`}
+        <button class="ul-knopf ul-menue" data-menue aria-label="Werkzeuge" data-tip="Werkzeuge: Taschenrechner, Notizen …">${icon('menue')}</button>
       </div>
     </div>
     <div class="ueben-flaeche">
@@ -513,6 +514,16 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
 
   const grafik = new Grafik($('#grafik'), { einheiten: { x: 12, y: 10 } });
   let aufgabe, raum = null, balken = null;
+  // Ein leeres Koordinatensystem (Kurve kommt erst nach dem Lösen) nimmt keinen Platz weg – die Aufgabe bekommt ihn
+  const grafikPlatz = () => {
+    const fl = $('.ueben-flaeche'); if (!fl || !aufgabe) return;
+    const i = grafik.inhalt || {};
+    const leer = !aufgabe.grafik || ['funktionen', 'punkte', 'kreuze', 'flaechen', 'polygone', 'texte', 'boegen'].every((k) => !i[k]?.length);
+    const vorher = fl.classList.contains('ohne-grafik');
+    const jetzt = leer && !aufgabe.raum && !aufgabe.balken;
+    fl.classList.toggle('ohne-grafik', jetzt);
+    if (vorher && !jetzt) requestAnimationFrame(() => window.dispatchEvent(new Event('resize')));
+  };
   const RaumKlasse = (await import('./ui/raum.js')).Raum3D;
   const zaehler = () => {
     if (rb) return;
@@ -566,6 +577,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       else if (u?.raum) raum?.setze(u.raum, { bereich: aufgabe.raum?.bereich });
       else if (u) grafik.setze(u);
       else if (s.id === 'L' && aufgabe.loesungen) grafik.setze({ kreuze: aufgabe.loesungen.map((z) => ({ x: z.wert, y: 0 })) });
+      grafikPlatz();
     },
     onFertig: ({ ohneHilfe, nurMelden, nochmal, aehnlich }) => {
       if (nochmal) { const ziel = `#/ueben/${id}/${stufe}/${samen}`; if (location.hash === ziel) zeige(); else location.hash = ziel; return; }
@@ -605,6 +617,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       grafik.zentriere(gr.mitte?.x || 0, gr.mitte?.y || 0);
       grafik.setze({ funktionen: gr.funktionen || (gr.f ? [{ f: gr.f, farbe: FARBEN[0] }] : []), kreuze: [], punkte: gr.punkte || [], flaechen: gr.flaechen || [], polygone: gr.polygone || [], texte: gr.texte || [], boegen: gr.boegen || [], raster: gr.raster !== false });
     }
+    grafikPlatz();
     $('.ueben-schritte').scrollTop = 0;
   };
   const wie = $('#knopfWie');
@@ -857,9 +870,13 @@ async function init() {
   });
   const menue = $('#werkzeugMenue'), menueKnopf = $('#knopfMenue');
   const menueZu = () => { menue.hidden = true; menueKnopf.setAttribute('aria-expanded', 'false'); menueKnopf.classList.remove('offen'); };
+  // Das Menü öffnet sich auch aus der Übungsleiste (dort ist die Kopfzeile ausgeblendet)
+  let menueAnker = menueKnopf;
+  document.addEventListener('click', (e) => { const k = e.target.closest('[data-menue]'); if (!k) return; menueAnker = k; menueKnopf.onclick(); });
   menueKnopf.onclick = () => {
     if (!menue.hidden) { menueZu(); return; }
-    const r = menueKnopf.getBoundingClientRect();
+    const anker = menueAnker?.isConnected && menueAnker.offsetParent ? menueAnker : menueKnopf; menueAnker = menueKnopf;
+    const r = anker.getBoundingClientRect();
     menue.style.top = `${r.bottom + 6}px`;
     menue.style.right = `${Math.max(8, innerWidth - r.right)}px`;
     const aktiv = (location.hash.match(/^#\/werkzeug\/([^/]+)/) || [])[1];
@@ -874,7 +891,7 @@ async function init() {
     kbKnopf.hidden = false; zeig();
     kbKnopf.addEventListener('click', () => { kb.setze('an', !kb.einstellungen().an); zeig(); });
   }
-  document.addEventListener('pointerdown', (e) => { if (!menue.hidden && !e.target.closest('#werkzeugMenue, #knopfMenue')) menueZu(); });
+  document.addEventListener('pointerdown', (e) => { if (!menue.hidden && !e.target.closest('#werkzeugMenue, #knopfMenue, [data-menue]')) menueZu(); });
   ansicht.addEventListener('click', (e) => {
     const a = e.target.closest('[data-weiter-weg]'), b = e.target.closest('[data-wdh-weg]');
     if (!a && !b) return;
