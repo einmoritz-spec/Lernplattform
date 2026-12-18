@@ -135,6 +135,17 @@
 .pw-sp-f:hover{border-color:var(--akzent);color:var(--akzent)}
 .pw-sp-f.da{border:0;border-left:3px solid var(--f);background:color-mix(in srgb,var(--f) 13%,var(--karte));color:var(--tinte)}
 .pw-sp-f.da:not(.portal){color:var(--grau)}
+.pw-sp-f span{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.pw-sp-k{display:none}
+@media (max-width:700px){
+  .pw-sp-raster{grid-template-columns:44px repeat(5,minmax(0,1fr));gap:5px;padding:10px 8px}
+  .pw-sp-zeit{grid-template-columns:1fr;justify-items:start;gap:0}
+  .pw-sp-zeit b{grid-row:auto;font-size:12.5px}
+  .pw-sp-zeit input{font-size:10.5px}
+  .pw-sp-f .pw-sp-l{display:none}
+  .pw-sp-f .pw-sp-k{display:inline}
+  .pw-sp-f{padding:0 2px}
+}
 .pw-sp-unten{display:flex;gap:4px;flex-wrap:wrap}
 .pw-f-pop{width:min(330px,calc(100vw - 16px))}
 .pw-f-opts{display:flex;flex-wrap:wrap;gap:5px}

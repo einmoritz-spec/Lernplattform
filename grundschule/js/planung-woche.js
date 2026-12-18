@@ -24,6 +24,8 @@
     englisch: "Englisch", sport: "Sport", musik: "Musik", kunst: "Kunst", religion: "Religion / Ethik", foerder: "Förderstunde", freiarbeit: "Freiarbeit",
     schwimmen: "Schwimmen", wochenplan: "Wochenplan", lesen: "Lesezeit", projekt: "Projekt", computer: "Computer" };
   const KURZ = { mathe: "Mathe", sachunterricht: "HSK", schulgarten: "Garten", religion: "Reli/Ethik" };
+  /* ganz kurz für schmale Bildschirme (Stundenplan-Raster am Handy) */
+  const KUERZEL = { mathe: "Ma", deutsch: "De", sachunterricht: "HSK", schulgarten: "SG", werken: "We", englisch: "En", sport: "Sp", musik: "Mu", kunst: "Ku", religion: "Re", foerder: "Fö", freiarbeit: "FA", schwimmen: "Sw" };
   const ANDERE = ["englisch", "sport", "musik", "kunst", "religion", "foerder", "freiarbeit", "schwimmen"];
   const fachName = f => NAMEN[f] || f || "";
   const istPortal = f => PORTAL.includes(f);
@@ -236,7 +238,7 @@
         <div class="pw-sp-raster" style="--n:${n}">
           <div></div>${WT.map(w => `<b>${w}</b>`).join("")}
           ${Array.from({ length: n }, (_, i) => `<div class="pw-sp-zeit"><b>${i + 1}.</b><input type="time" data-z="${i}|0" value="${esc(z[i]?.[0] || "")}"><input type="time" data-z="${i}|1" value="${esc(z[i]?.[1] || "")}"></div>
-            ${[1, 2, 3, 4, 5].map(d => { const f = v.plan?.[d]?.[i] || ""; return `<button class="pw-sp-f ${f ? "da" : ""} ${istPortal(f) ? "portal" : ""}" data-zelle="${d}|${i}" style="--f:${istPortal(f) ? `var(--${f})` : "#a7a196"}">${f ? esc(KURZ[f] || fachName(f)) : IC.plus}</button>`; }).join("")}`).join("")}
+            ${[1, 2, 3, 4, 5].map(d => { const f = v.plan?.[d]?.[i] || ""; return `<button class="pw-sp-f ${f ? "da" : ""} ${istPortal(f) ? "portal" : ""}" data-zelle="${d}|${i}" ${f ? `aria-label="${esc(fachName(f))}"` : ""} style="--f:${istPortal(f) ? `var(--${f})` : "#a7a196"}">${f ? `<span class="pw-sp-l">${esc(KURZ[f] || fachName(f))}</span><span class="pw-sp-k">${esc(KUERZEL[f] || fachName(f).slice(0, 3))}</span>` : IC.plus}</button>`; }).join("")}`).join("")}
         </div>
         <div class="pw-sp-unten"><button class="pl-klein" data-zeile>${IC.plus}Stunde</button>${n > 4 ? `<button class="pl-klein" data-zeileweg>${IC.weg}Letzte Stunde entfernen</button>` : ""}
           ${tk ? `<button class="pl-klein" data-tafelneu data-tip="Tagesplan und Klingelzeiten aus dem Tafeltool">${IC.werkz}Aus dem Tafeltool aktualisieren</button>` : ""}</div>`;
