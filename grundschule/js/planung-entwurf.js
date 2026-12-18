@@ -426,13 +426,18 @@
         if ((ei.anlass || []).length) k.push(abs(mitBeleg(`Anlass der Auswahl: ${ei.anlass.join(", ")}.`, Q.buch("tlgus", "54"))));
         if (ei.felder?.anlass) k.push(...absaetze(ei.felder.anlass));
         if (ei.felder?.bildungsinhalte) k.push(...absaetze(ei.felder.bildungsinhalte));
-        if (kl.length) { k.push(abs(mitBeleg("Orientierung geben die Grundfragen der Didaktischen Analyse nach Klafki.", Q.buch("tlgus", LIT.gus.klafki.seite)))); kl.forEach(q => k.push(abs([run(q.name + ": ", { bold: true }), run(ei.klafki[q.id].text)]))); }
+        if (kl.length) {
+          /* Studienseminar: „Fünf Fragen an das Stundenthema“ nach Klafki (Hinweise zur Unterrichtsplanung, S. 3), sonst Grundfragen nach Tänzer u. a. */
+          const SK = ZW.sem() && ZW.LZ.seminar.einheit.klafki, nm = id => SK ? SK.fragen.find(f => f[0] === id)?.[1] : null;
+          k.push(abs(SK ? mitBeleg("Orientierend werden die „Fünf Fragen an das Stundenthema“ nach W. Klafki genutzt.", Q.buch(SK.buch, SK.seite)) : mitBeleg("Orientierung geben die Grundfragen der Didaktischen Analyse nach Klafki.", Q.buch("tlgus", LIT.gus.klafki.seite))));
+          (SK ? SK.fragen.map(f => kl.find(q => q.id === f[0])).filter(Boolean) : kl).forEach(q => k.push(abs([run((nm(q.id) || q.name) + ": ", { bold: true }), run(ei.klafki[q.id].text)])));
+        }
       }
       if (ei) {
         const st = (ei.stunden || []).map(L().fuer).filter(Boolean);
         H2("Einordnung der Stunde in die Unterrichtseinheit");
         k.push(abs(`Thema der Unterrichtseinheit: ${ei.titel || themaVon(ei)?.titel || "[…]"}`, { keepNext: true }));
-        k.push(tab(["Stunde", "Thema und Funktion"], st.map((x, i) => { const hier = x === p; const c = s => ({ s, bold: hier, hell: hier }); return [c(`${i + 1}. Stunde${x.datum ? "\n" + datumDe(x.datum).replace(/^\w+\.,\s*/, "") : ""}`), c(`${x.titel || themaVon(x)?.titel || "[…]"}${hier ? " (diese Stunde)" : ""}`)]; }), [2200, BREIT - 2200]), luft());
+        k.push(tab(["Stunde", "Thema und Funktion"], st.map((x, i) => { const hier = x === p; const c = s => ({ s, bold: hier, hell: hier }); return [c(`${i + 1}. Stunde${x.datum ? "\n" + datumDe(x.datum).replace(/^\w+\.,\s*/, "") : ""}`), c(`${[x.titel || themaVon(x)?.titel || "[…]", x.funktion].filter(Boolean).join(" – ")}${hier ? " (diese Stunde)" : ""}`)]; }), [2200, BREIT - 2200]), luft());
         if (ei.felder?.artikulation) k.push(...absaetze(ei.felder.artikulation));
       }
       if (p.notizen) k.push(...absaetze(p.notizen));

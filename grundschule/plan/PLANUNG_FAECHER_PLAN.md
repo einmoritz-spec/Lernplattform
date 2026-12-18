@@ -94,7 +94,8 @@ Für alle Fächer gleich (Studienseminar): Einstieg ≠ Begrüßungsritual/Stund
 - Spalten: „fachdidaktischer Kommentar“ und (Deutsch) „allgemeinpädagogischer Kommentar“ getrennt; TZ-Zuordnung je Phase (gibt es schon).
 - Hinweise ohne Erklärtext, nur als dezente Prüfpunkte: Abschluss/Reflexion vorhanden, Reflexionsfragen ausformuliert, Arbeitsauftrag mit 7 Aspekten (kleine Checkliste am Auftragsfeld).
 
-### Etappe 4 – Einheit je Fach
+### Etappe 4 – Einheit je Fach – erledigt 18. Dez. 2026
+- Umgesetzt: Einheiten für alle Fächer (Fach-Chip ohne Thema), Ansicht „Studienseminar“ (Standard im Seminar-Modus; Ma/De/Werken nur diese, SU/SG Schalter zu GUS, `e.ansicht`): Tabelle der Einheit (Stunden mit `p.funktion` – Einführung, Erarbeitung, Übung, Wiederholung oder eigene –, Stern `e.pruefung`), Didaktische Reduktion mit Klafkis fünf Fragen wörtlich nach Hinweise S. 3 (geteilt mit GUS-Feldern `e.klafki`), SU/SG Mehrperspektivität (`e.perspektiven`, HSK S. 26–29) und unauffällige Haken (`e.mittelfristig`: SU „Querverbindung zu Schulgarten“, SG „Querverbindung zu HSK“ auf seinen Wunsch, „Saisonale Planung / Wetter“, S. 21). Entwurf: Einordnung mit Funktion, Klafki im Seminar-Wortlaut. Übersicht-PDF der Seminar-Ansicht.
 - Neue Standard-Einheit „Studienseminar“: Tabelle Stunde · Datum · Thema und Funktion (Einführung/Erarbeitung/Übung …), Prüfungs-/Besuchsstunde hervorgehoben, Stunden verlinkt; geht direkt in den Entwurf (Einordnung der Stunde).
 - SU/SG zusätzlich: Perspektiven der Einheit, Querverbindung Schulgarten, Hinweis „ein Anstrich ≠ eine Stunde“ (hsk S. 21); GUS je nach Entscheidung 4.
 - Didaktische Reduktion: Klafkis fünf Fragen wörtlich nach ma-hinweise S. 3 (für alle Fächer; GUS-Einheit hat sie schon nach Tänzer S. 138).

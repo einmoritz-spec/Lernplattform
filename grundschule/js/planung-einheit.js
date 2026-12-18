@@ -18,16 +18,18 @@
 
   function neu() {
     const { uid } = L();
-    return { id: "e" + uid(), titel: "", thema: "", fach: "sachunterricht", klasse: "", zeitraum: "", phase: 1, nav: true,
+    return { id: "e" + uid(), titel: "", thema: "", fach: "", klasse: "", zeitraum: "", phase: 1, nav: true,
       felder: {}, anlass: [], klafki: {}, kompetenzen: [], module: [], fragen: {}, stunden: [], geaendert: Date.now() };
   }
 
   /* ---------- Editor ---------- */
   async function editor(el, e) {
     const { esc, IC, $, $$, C, LIT, themaVon, sLink, FACHNAME, speichern } = L();
-    const G = LIT.gus, t = themaVon(e), fach = t?.fach || e.fach;
+    const G = LIT.gus, t = themaVon(e), fach = t?.fach || e.fach || "";
     let td = null; if (t) { try { td = await C.thema(t.fach, t.id); } catch { } }
-    await window.ZielWerkstatt.laden();
+    const ZW = window.ZielWerkstatt; await ZW.laden();
+    /* Ansicht: Studienseminar (alle Fächer) oder GUS (nur Sachunterricht/Schulgarten) */
+    const gusOk = FAECHER.includes(fach), semAnsicht = !gusOk || (e.ansicht ? e.ansicht === "sem" : ZW.sem());
     const ph = G.phasen.find(x => x.nr === e.phase) || G.phasen[0];
     const boxen = ph.boxen.map(k => G.boxen.find(b => b.kap === k)).filter(Boolean);
     const stunden = (e.stunden || []).map(L().fuer).filter(Boolean);
@@ -41,31 +43,39 @@
       return `<a href="#" data-ph="${x.nr}" class="${x.nr === ph.nr ? "an" : ""} ${erledigt ? "ok" : ""}"><b>${x.nr}</b><span>${esc(vorne)}${rest.length ? `<small>${esc(rest.join(" – "))}</small>` : ""}</span></a>`;
     }).join("");
 
-    el.innerHTML = `<div class="seite pl-e" style="--f:var(--${fach})">
+    el.innerHTML = `<div class="seite pl-e" style="--f:var(--${fach || "zs-fm"})">
       <div class="pl-kopf">
         <div class="pl-titelzeile">
           <h1 contenteditable="plaintext-only" spellcheck="true" data-leer="${esc(t?.titel || "Titel der Einheit")}" id="peTitel">${esc(e.titel)}</h1>
+          ${gusOk ? `<span class="pl-seg zw-seg pe-ans">${[["sem", "Studienseminar"], ["gus", "GUS"]].map(([k, n]) => `<button data-ans="${k}" class="${(semAnsicht ? "sem" : "gus") === k ? "an" : ""}">${n}</button>`).join("")}</span>` : ""}
           <div class="pl-export"><button class="pl-rund" id="peUeber" data-tip="Übersicht als PDF">${IC.ueber}</button></div>
         </div>
         <div class="pl-meta">
           <button class="pl-thema ${t ? "da" : ""}" id="peThema">${IC.buch}${t ? `<span><small>${esc(FACHNAME[t.fach])}</small>${esc(t.titel)}</span>` : "<span>Thema wählen</span>"}${IC.zu}</button>
+          ${t ? "" : `<button class="pl-mchip ${fach ? "" : "leer"}" id="peFach" data-l="Fach"><span>${esc(FACHNAME[fach] || "Fach wählen")}</span>${IC.zu}</button>`}
           <button class="pl-mchip" id="peKlasse" data-l="Klasse"><span>${esc((e.kl && window.PlanKlassen?.fuer(e.kl)?.name) || (e.klasse ? "Klasse " + e.klasse : "Klasse wählen"))}</span>${IC.zu}</button>
           ${zr ? `<a class="pl-mchip pe-zr" href="#/gestalten/jahr" data-tip="Aus dem Jahresplan">${IC.tabelle}<span>${esc(zr)}</span></a>` : `<label class="pl-mchip pe-zr-in" data-l="Zeitraum">${IC.tabelle}<input id="peZeit" value="${esc(e.zeitraum)}" placeholder="Zeitraum, z. B. Januar"></label>`}
         </div>
       </div>
+      ${semAnsicht ? semRumpf(e, { t, td, stunden, fach }) : `
       <div class="pl-e-rumpf ${boxen.length ? "" : "ohne"} ${e.nav === false ? "nav-zu" : ""}">
         <nav class="pl-e-nav"><button class="pl-e-zu" id="peNavZu" data-tip="${e.nav === false ? "Aufklappen" : "Einklappen"}">${IC.links}</button>${nav}<div class="pl-e-nav-fuss">Prozessmodell GUS ${sLink("tlgus", G.modell_seite, "Tänzer u. a. (2020), Abb. 8")}</div></nav>
         <div class="pl-e-felder">${ph.felder.map(f => feld(e, f, { t, td, stunden })).join("")}</div>
         ${boxen.length ? `<aside class="pl-e-ref" id="peRef">${refFeld(e, ph, boxen)}</aside>` : ""}
-      </div>
+      </div>`}
     </div>`;
 
     /* Kopf */
     const t1 = $("#peTitel", el); t1.oninput = () => { e.titel = t1.innerText.trim(); aendern(); }; t1.onkeydown = x => { if (x.key === "Enter") { x.preventDefault(); t1.blur(); } };
     $("#peKlasse", el).onclick = x => L().klasseWaehlen(x.currentTarget, e, () => aendern(true));
     $("#peZeit", el)?.addEventListener("input", x => { e.zeitraum = x.target.value; aendern(); });
-    $("#peThema", el).onclick = x => L().themaWaehlen(x.currentTarget, e, () => { const tt = themaVon(e); if (tt) e.fach = tt.fach; aendern(true); }, FAECHER);
-    $("#peUeber", el).onclick = () => uebersichtDrucken(e);
+    $("#peThema", el).onclick = x => L().themaWaehlen(x.currentTarget, e, () => { const tt = themaVon(e); if (tt) e.fach = tt.fach; aendern(true); });
+    $("#peUeber", el).onclick = () => semAnsicht ? semDrucken(e) : uebersichtDrucken(e);
+    $$("[data-ans]", el).forEach(b => b.onclick = () => { e.ansicht = b.dataset.ans; aendern(true); });
+    $("#peFach", el)?.addEventListener("click", x => L().pop(x.currentTarget, `<div class="pl-pop-titel">Fach</div>${Object.entries(FACHNAME).map(([k, n]) => `<button class="pl-pop-eintrag ${e.fach === k ? "an" : ""}" data-fach="${k}">${esc(n)}</button>`).join("")}`, pp => {
+      pp.onclick = y => { const b = y.target.closest("[data-fach]"); if (!b) return; e.fach = b.dataset.fach; pp.remove(); aendern(true); };
+    }));
+    if (semAnsicht) { semBinden(el, e, { aendern, fach }); return; }
     $("#peNavZu", el).onclick = () => { e.nav = e.nav === false; aendern(true); };
     $(".pl-e-nav", el).onclick = x => { const a = x.target.closest("[data-ph]"); if (!a) return; x.preventDefault(); e.phase = +a.dataset.ph; aendern(true); scrollTo(0, 0); };
 
@@ -112,6 +122,77 @@
       else if (k) { kapitel[ph.nr] = +k.dataset.kap; ref.innerHTML = refFeld(e, ph, boxen); }
       else if (q) { const id = q.dataset.frage; e.fragen[id] = !e.fragen[id]; q.classList.toggle("ok", !!e.fragen[id]); e.geaendert = Date.now(); speichern(); }
     };
+  }
+
+  /* ---------- Ansicht Studienseminar: Tabelle der Einheit, Didaktische Reduktion (Klafki), Mehrperspektivität ---------- */
+  const SE = () => window.ZielWerkstatt.LZ.seminar.einheit;
+  const kurzDatum = d => d ? new Date(d + "T12:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "numeric" }).replace(",", "") : "";
+  function semRumpf(e, { t, td, stunden, fach }) {
+    const { esc, IC, sLink, C } = L(), X = SE();
+    const lp = (td?.lehrplan || t?.lehrplan || []).map(id => C.Z.knoten[id]).filter(r => r && r.land === "th" && !String(r.key).includes("~"));
+    const zeilen = stunden.map((p, i) => { const tt = L().themaVon(p), pr = e.pruefung === p.id;
+      return `<tr class="${pr ? "pr" : ""}" data-st="${p.id}"><td class="pe-nr">${i + 1}</td><td class="pe-dat">${esc(kurzDatum(p.datum)) || "–"}</td>
+        <td class="pe-th"><span contenteditable="plaintext-only" data-sttitel="${p.id}" data-leer="${esc(tt?.titel || "Thema der Stunde")} …">${esc(p.titel || "")}</span><button class="pe-fk ${p.funktion ? "" : "leer"}" data-fk="${p.id}" data-tip="${esc(X.funktionTip)}">${esc(p.funktion || "Funktion")}</button></td>
+        <td class="pe-ln"><a href="#/gestalten/planung/${p.id}">${L().reflektiert(p) ? "Reflektiert" : "Verlaufsplan"} ›</a></td>
+        <td class="pe-ak"><button data-sthoch="${i}" data-tip="Nach oben">${IC.hoch}</button><button data-strunter="${i}" data-tip="Nach unten">${IC.runter}</button><button data-stlos="${p.id}" data-tip="Aus der Einheit lösen">${IC.weg}</button></td>
+        <td class="pe-pr"><button class="pe-stern ${pr ? "an" : ""}" data-pr="${p.id}" data-tip="Lehrprobe / Prüfungsstunde">${pr ? "★" : "☆"}</button></td></tr>`; }).join("");
+    const kl = X.klafki.fragen.map(([id, n, q]) => `<div class="z"><b>${esc(n)}</b><div contenteditable="plaintext-only" class="pl-frei" data-klafki="${id}" data-leer="${esc(q)}">${esc(e.klafki?.[id]?.text || "")}</div></div>`).join("");
+    let pv = "";
+    if (FAECHER.includes(fach)) {
+      const P = X.perspektiven, M = X.mittelfristig, box = ([k, n]) => `<div><h6>${esc(n)}</h6><div contenteditable="plaintext-only" class="pe-pv-t" data-pv="${k}" data-leer="Inhalte …">${esc(e.perspektiven?.[k] || "")}</div></div>`;
+      const [soz, geo, nat, hist, tech] = P.liste;
+      pv = `<section class="pl-box pe-voll"><h3 class="pe-h">Mehrperspektivität${sLink(P.buch, P.seite, P.tip)}</h3>
+        <div class="pe-pv">${box(soz)}${box(geo)}${box(nat)}${box(hist)}<div class="pe-sache"><span><small>Sache</small>${esc(e.titel || t?.titel || "")}</span></div>${box(tech)}</div>
+        <div class="pe-mf">${(M.chips[fach] || []).map(([k, n]) => `<button class="${(e.mittelfristig || []).includes(k) ? "an" : ""}" data-mf="${k}"><i></i>${esc(n)}</button>`).join("")}${sLink(M.buch, M.seite, M.tip)}</div></section>`;
+    }
+    return `<div class="pe-sem">
+      <section class="pl-box"><h3 class="pe-h">Unterrichtseinheit${sLink(X.planung.buch, X.planung.seite, X.planung.tip)}</h3>
+        ${lp.length ? `<div class="pe-lp">${lp.map(r => `<a class="pl-e-chip an" href="#/lehrplan/${r.key}/th/${r.k.id}"><i>TH</i>${esc(r.k.titel)}</a>`).join("")}</div>` : ""}
+        ${stunden.length ? `<table class="pe-tab"><thead><tr><th></th><th>Datum</th><th>Thema und Funktion</th><th></th><th></th><th></th></tr></thead><tbody>${zeilen}</tbody></table>` : ""}
+        <button class="pl-klein" data-stneu>${IC.plus}Stunde</button></section>
+      <section class="pl-box pe-kl"><h3 class="pe-h">Didaktische Reduktion<small>Fünf Fragen nach Klafki</small>${sLink(X.klafki.buch, X.klafki.seite, X.klafki.titel)}</h3>${kl}</section>
+      ${pv}</div>`;
+  }
+  function semBinden(el, e, { aendern, fach }) {
+    const { $, esc } = L(), X = SE(), r = $(".pe-sem", el);
+    r.oninput = x => {
+      const k = x.target.closest("[data-klafki]"); if (k) { (e.klafki[k.dataset.klafki] ||= {}).text = k.innerText.trim(); aendern(); return; }
+      const v = x.target.closest("[data-pv]"); if (v) { (e.perspektiven ||= {})[v.dataset.pv] = v.innerText.trim(); aendern(); return; }
+      const st = x.target.closest("[data-sttitel]"); if (st) { const p = L().fuer(st.dataset.sttitel); if (p) { p.titel = st.innerText.trim(); p.geaendert = Date.now(); aendern(); } }
+    };
+    r.onkeydown = x => { if (x.key === "Enter" && x.target.closest("[data-sttitel]")) { x.preventDefault(); x.target.blur(); } };
+    r.onclick = x => {
+      const nimm = a => x.target.closest(`[data-${a}]`); let b;
+      if ((b = nimm("stneu"))) { stundeAnlegen(e); aendern(true); }
+      else if ((b = nimm("pr"))) { e.pruefung = e.pruefung === b.dataset.pr ? "" : b.dataset.pr; aendern(true); }
+      else if ((b = nimm("mf"))) { const l = e.mittelfristig || []; e.mittelfristig = l.includes(b.dataset.mf) ? l.filter(y => y !== b.dataset.mf) : [...l, b.dataset.mf]; aendern(true); }
+      else if ((b = nimm("sthoch")) && +b.dataset.sthoch > 0) { const i = +b.dataset.sthoch; [e.stunden[i - 1], e.stunden[i]] = [e.stunden[i], e.stunden[i - 1]]; aendern(true); }
+      else if ((b = nimm("strunter")) && +b.dataset.strunter < e.stunden.length - 1) { const i = +b.dataset.strunter; [e.stunden[i + 1], e.stunden[i]] = [e.stunden[i], e.stunden[i + 1]]; aendern(true); }
+      else if ((b = nimm("stlos"))) { const id = b.dataset.stlos; e.stunden = e.stunden.filter(y => y !== id); const p = L().fuer(id); if (p) p.einheit = ""; if (e.pruefung === id) e.pruefung = ""; aendern(true); }
+      else if ((b = nimm("fk"))) {
+        const p = L().fuer(b.dataset.fk); if (!p) return;
+        L().pop(b, `<div class="pl-pop-titel">Funktion</div>${X.funktionen.map(n => `<button class="pl-pop-eintrag ${p.funktion === n ? "an" : ""}" data-fw="${esc(n)}">${esc(n)}</button>`).join("")}
+          <div class="pe-fk-frei"><input placeholder="Eigene …" value="${X.funktionen.includes(p.funktion || "") ? "" : esc(p.funktion || "")}"></div>
+          ${p.funktion ? `<button class="pl-pop-eintrag leise" data-fw="">Entfernen</button>` : ""}`, pp => {
+          const setz = w => { p.funktion = w; p.geaendert = Date.now(); pp.remove(); aendern(true); };
+          pp.onclick = y => { const c = y.target.closest("[data-fw]"); if (c) setz(c.dataset.fw); };
+          const i = pp.querySelector("input"); i.onkeydown = y => { if (y.key === "Enter") setz(i.value.trim()); };
+        });
+      }
+    };
+  }
+  /* Übersicht als PDF in der Seminar-Ansicht */
+  function semDrucken(e) {
+    const { esc, themaVon, FACHNAME, absaetze } = L(), X = SE(), t = themaVon(e), fach = t?.fach || e.fach;
+    const st = (e.stunden || []).map(L().fuer).filter(Boolean);
+    const kl = X.klafki.fragen.filter(([id]) => e.klafki?.[id]?.text);
+    const pv = FAECHER.includes(fach) ? X.perspektiven.liste.filter(([k]) => e.perspektiven?.[k]) : [];
+    L().druckeHtml(`<div class="pl-u" style="--f:var(--${fach})">
+      <header class="pl-u-kopf"><div class="pl-u-ober">${esc(["Unterrichtseinheit", FACHNAME[fach] || "", e.klasse ? "Klasse " + e.klasse : "", e.zeitraum].filter(Boolean).join(" · "))}</div><h1>${esc(e.titel || t?.titel || "Unterrichtseinheit")}</h1></header>
+      ${st.length ? `<section class="pl-u-k"><h2>Unterrichtseinheit</h2><table class="pl-d-verlauf pl-u-st"><thead><tr><th>Stunde</th><th>Thema und Funktion</th></tr></thead><tbody>${st.map((p, i) => `<tr${e.pruefung === p.id ? ' class="pr"' : ""}><td>${i + 1}. Stunde${p.datum ? "<br>" + esc(kurzDatum(p.datum)) : ""}</td><td>${e.pruefung === p.id ? "<b>" : ""}${esc([p.titel || themaVon(p)?.titel || "", p.funktion].filter(Boolean).join(" – "))}${e.pruefung === p.id ? "</b>" : ""}</td></tr>`).join("")}</tbody></table></section>` : ""}
+      ${kl.length ? `<section class="pl-u-k"><h2>Didaktische Reduktion</h2><dl class="pl-u-dl">${kl.map(([id, n]) => `<dt>${esc(n)}</dt><dd>${esc(e.klafki[id].text)}</dd>`).join("")}</dl></section>` : ""}
+      ${pv.length ? `<section class="pl-u-k"><h2>Mehrperspektivität</h2><dl class="pl-u-dl">${pv.map(([k, n]) => `<dt>${esc(n)}</dt><dd>${esc(e.perspektiven[k])}</dd>`).join("")}</dl></section>` : ""}
+    </div>`, true);
   }
 
   const liste = (e, id) => { const l = (e.listen ||= {})[id] ||= [""]; return l; };
@@ -198,7 +279,7 @@
     const letzte = (e.stunden || []).map(L().fuer).filter(x => x?.datum).sort((a, b) => b.datum.localeCompare(a.datum) || (b.std || 0) - (a.std || 0))[0];
     const platz = k ? KL.naechsteFrei(k, fach, letzte ? letzte.datum : KL.heute(), letzte ? KL.nrVon(letzte, k) || 0 : 0) : null;
     if (platz) { const p = KL.stundeNeu(k, platz, { thema: e.thema, einheit: e.id }); p.titel = ""; return p; }
-    const p = L().neu(); p.einheit = e.id; p.thema = e.thema; p.klasse = e.klasse; if (k) p.kl = k.id;
+    const p = L().neu(); p.einheit = e.id; p.thema = e.thema; p.klasse = e.klasse; p.fach = fach || ""; if (k) p.kl = k.id;
     p.titel = ""; L().P.push(p); e.stunden.push(p.id); return p;
   }
 
