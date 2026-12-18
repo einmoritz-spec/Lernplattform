@@ -6,6 +6,8 @@
 window.Wortbrowser = (() => {
 "use strict";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fett = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>");   // **…** = im Buch fett
+const ohneFett = s => String(s ?? "").replace(/\*\*/g, "");
 const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss");
 const coll = new Intl.Collator("de", { sensitivity: "base", numeric: true });
 const FACH = { mathe: "Mathe", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken", grammatik: "Grammatik" };
@@ -32,7 +34,7 @@ function gesamtLaden() {
     }
     ws.sort((a, b) => coll.compare(a.w, b.w));
     for (const z of ws) {
-      z.such = norm([z.w, ...z.t.map(t => String(t.e).replace(/<[^>]+>/g, " ")), z.fb ? z.fb.b + " " + z.fb.f + " " + z.fb.bsp : ""].join(" "));
+      z.such = norm([z.w, ...z.t.map(t => String(t.e).replace(/<[^>]+>/g, " ")), z.fb ? z.fb.b + " " + z.fb.f + " " + ohneFett(z.fb.bsp) : ""].join(" "));
       z.faecher = new Set(z.t.map(t => t.f)); if (z.fb) z.faecher.add("grammatik");
       z.kl = new Set(z.t.flatMap(t => t.kl || []));
     }
@@ -58,7 +60,7 @@ function bildHtml(src, w, bt) {
 }
 function fbHtml(fb, w) {
   return `<div class="wb-fb"><div class="wb-fb-z">${fb.f !== w ? `<span>${esc(fb.f)}</span>` : ""}<b>${esc(fb.b).replace(/\n/g, "<br>")}</b></div>
-    ${fb.bsp ? `<div class="wb-bsp">${esc(fb.bsp).replace(/\n/g, "<br>")}</div>` : ""}
+    ${fb.bsp ? `<div class="wb-bsp">${fett(fb.bsp)}</div>` : ""}
     <div class="wb-q"><span>${esc(fb.g)}</span><a class="quelle" href="#" data-buch="${esc(fb.q)}|${fb.s}">S. ${fb.s}</a></div></div>`;
 }
 const fachPunkt = f => `<i class="wb-punkt" style="background:var(--${f === "grammatik" ? "deutsch" : f})"></i>`;
@@ -254,7 +256,7 @@ async function gesamt(start) {
     if (q && sicht.length && norm(sicht[0].w) === q) { offen = sicht[0]; raster.querySelector(".wbm-k").outerHTML = karte(offen); }
   };
   const gItem = z => { const t = z.t.find(x => !G.fach || x.f === G.fach) || z.t[0];
-    return { art: artikel(z), w: z.w, e: t ? textOhne(t.e) : z.fb ? z.fb.b.split("\n")[0] + (z.fb.bsp ? " (z. B. " + z.fb.bsp.split("\n")[0] + ")" : "") : "", bild: z.bild || "", q: t ? quelleVon(t.e) : "" }; };
+    return { art: artikel(z), w: z.w, e: t ? textOhne(t.e) : z.fb ? z.fb.b.split("\n")[0] + (z.fb.bsp ? " (z. B. " + ohneFett(z.fb.bsp).split("\n")[0] + ")" : "") : "", bild: z.bild || "", q: t ? quelleVon(t.e) : "" }; };
   leiste(box.querySelector(".wbg"));
   raster.addEventListener("click", e => {
     const wk = e.target.closest(".wb-wahl"); if (wk) { const z = sicht.find(x => x.w === wk.closest(".wbm-k").dataset.w); if (z) waehlen("g:" + z.w, gItem(z)); return; }

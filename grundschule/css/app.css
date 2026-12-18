@@ -1012,7 +1012,7 @@ h4 .quelle+.quelle{margin-left:5px}
 .fb-box .fb-such{height:42px;padding:0 12px;margin:4px 0 6px;border:1px solid var(--linie,#e4e0da);border-radius:10px;padding:6px 10px}
 .fb-box .fb-such input{font-size:14.5px}
 .fb-box td{padding:5px 12px 5px 0;border-bottom:1px solid rgba(0,0,0,.05)}
-.fb-box td:first-child{width:24%}.fb-box td.fb-bsp{color:var(--grau);font-style:italic;width:30%}
+.fb-box td:first-child{width:24%}.fb-box td.fb-bsp{color:var(--grau);font-style:italic;width:30%}.fb-box td.fb-bsp b{font-weight:800;color:var(--tinte)}
 .fb-box .fb-s{color:var(--grau);font-size:11px;text-decoration:none;opacity:.7;white-space:nowrap}
 .fb-box .fb-leer{color:var(--grau)}
 @media (max-width:700px){.fb-box td:last-child{display:none}.fb-box td{font-size:13px}}
