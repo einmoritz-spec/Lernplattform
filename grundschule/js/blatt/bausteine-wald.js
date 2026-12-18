@@ -195,8 +195,11 @@ const neuHtml = d => {
     <textarea data-k="neuText" data-enter="akDazu" rows="2" placeholder="Neuer Auftrag (${esc(SINNE[s][0])}) …">${esc(d.neuText || "")}</textarea>
     <button class="knopf" data-a="akDazu">Karte hinzufügen</button></div>`;
 };
-function sinnKarte(d, c, w, h, sinn, text, gr, i) {
-  const farbig = d.farbig !== false, [name, ton] = SINNE[sinn] || SINNE.stern, kopf = Math.min(h * .3, Math.max(9, w * .17)), pad = Math.max(2.8, w * .06), rx = 3.5;
+/* Kopf und Innenabstand der Karte (kompakt: schmaler Kopf, weniger Rand – mehr Platz für den Auftrag) */
+const kopfH = (h, w) => Math.min(h * .22, Math.max(8, w * .12));
+const padW = w => Math.max(2.6, w * .045);
+function sinnKarte(d, c, w, h, sinn, text, gr, i, kopfFix) {
+  const farbig = d.farbig !== false, [name, ton] = SINNE[sinn] || SINNE.stern, kopf = kopfFix || kopfH(h, w), pad = padW(w), rx = 3.5;
   /* Karte mit runden Ecken; der Kopf in der Farbe des Sinns */
   let svg = farbig
     ? `<path d="M0 ${r2(kopf)}V${rx}Q0 0 ${rx} 0H${r2(w - rx)}Q${r2(w)} 0 ${r2(w)} ${rx}V${r2(kopf)}Z" fill="${ton}"/>` + S.rect(.2, .2, w - .4, h - .4, { farbe: aufhellenHex(ton), d: .4, rx })
@@ -206,7 +209,7 @@ function sinnKarte(d, c, w, h, sinn, text, gr, i) {
   svg += T(name, { fam: c.fam, size: Math.min(c.size * .95, kopf * .42 / PT), w: w - 2 * pad - g - 2, x0: pad + g + 2.5, y0: kopf / 2 - Math.min(c.size * .95, kopf * .42 / PT) * PT * .75, farbe: farbig ? TITEL : FARBE.tinte }, c).svg;
   /* Auftrag: so groß wie möglich, ohne überzulaufen */
   const verf = h - kopf - 2 * pad, t = T(text, { fam: c.fam, size: gr, w: w - 2 * pad, x0: pad, y0: 0 }, c);
-  const ty = kopf + pad + Math.max(0, (verf - t.h) * .42);
+  const ty = kopf + pad + Math.max(0, (verf - t.h) * .5);
   svg += `<g transform="translate(0 ${r2(ty)})">${t.svg}</g>`;
   if (i == null) return svg;
   /* Trefferfläche der Karte (einzeln markieren/entfernen), Auftrag direkt bearbeiten, × zum Entfernen */
@@ -233,11 +236,12 @@ baustein("sinneskarten", {
   such: "sinne sinneskarten naturentdecker tüten auftragskarten wald exkursion sehen hören riechen tasten gleichgewicht karten ausschneiden",
   ic: "M3 5h8v14H3zM13 5h8v14h-8zM5.5 9h3M15.5 9h3",
   lasso: true,   // Ziehen auf den Karten zieht ein Auswahlrechteck (der Bogen füllt die Seite, Verschieben ergibt keinen Sinn)
-  neu: () => ({ anw: "", art: "karten", sinne: STD_SINNE.slice(), raster: "2x4", rasterFmt: "hoch", farbig: true, neuSinn: "auge" }),
+  neu: () => ({ anw: "", art: "karten", sinne: STD_SINNE.slice(), raster: "2x4", rasterFmt: "hoch", groesse: "gleich", farbig: true, neuSinn: "auge" }),
   f: [
     { t: "wahl", k: "art", l: "Drucken", o: [["karten", "Aktionskarten"], ["schilder", "Schilder für die Tüten"]] },
     { t: "eigen", k: "sinne", l: "Sinne", html: d => chipWahl(d, "sinne", SINN_IDS, [["", "sinn"]]) + `<small class="ab-wsym-hw">„Körper“ ergänzt Gleichgewicht und Temperatur: Es gibt mehr als fünf Sinne.</small>` },
-    { t: "eigen", k: "raster", l: "Karten je Seite", html: rasterHtml, wenn: d => d.art !== "schilder" },
+    { t: "wahl", k: "groesse", l: "Kartengröße", o: [["gleich", "Alle gleich"], ["passend", "Passend zum Text"]], wenn: d => d.art !== "schilder" },
+    { t: "eigen", k: "raster", l: "Anordnung", html: rasterHtml, wenn: d => d.art !== "schilder" },
     { t: "eigen", k: "neuText", l: "Eigener Auftrag", html: neuHtml, wenn: d => d.art !== "schilder" },
     { t: "eigen", k: "anzahl", l: "", wenn: d => d.art !== "schilder", html: d => { const l = sinnKarten(d), e = l.filter(k => k[2]).length;
       return `<small class="ab-wsym-hw">${l.length} Karten${e ? ` (${e} eigene)` : ""}</small><button class="ab-aklink" data-a="akStandard">Entfernte Aufträge wiederherstellen</button>`; } },
@@ -267,11 +271,23 @@ baustein("sinneskarten", {
     /* Kastengröße wie im Bogen, damit die gemeinsame Schriftgröße passt */
     const B = bogen(c, d), kw = B.ok ? B.W / sp - 2 * B.m : c.w / sp - 6, kh = B.ok ? B.H / zj - 2 * B.m : B.Hc / zj - 6;
     /* Schriftgröße: eine gemeinsame, die für fast alle Aufträge passt; nur die wenigen langen werden kleiner (statt alle klein) */
-    const kopf = Math.min(kh * .3, Math.max(9, kw * .17)), pad = Math.max(2.8, kw * .06), verf = kh - kopf - 2 * pad;
-    const passt = t => { let g = Math.min(c.size * 1.4, 21); for (; g > 7; g -= .5) if (T(t, { fam: c.fam, size: g, w: kw - 2 * pad, x0: 0, y0: 0 }, c).h <= verf * .92) break; return g; };
-    const fit = karten.map(([, t]) => passt(t)), sortiert = [...fit].sort((a, b) => a - b);
-    const gemeinsam = sortiert[Math.min(sortiert.length - 1, Math.floor(sortiert.length * .15))];
-    const r = kartenBogen(c, d, sp, zj, karten.length, (i, bw, bh) => sinnKarte(d, c, bw, bh, karten[i][0], karten[i][1], Math.min(gemeinsam, fit[i]), i));
+    /* Schrift: höchstens zwei Größen, die kleinere höchstens 20 % kleiner; schmaler Kopf, damit der Auftrag möglichst groß dasteht */
+    const kopf = kopfH(kh, kw), pad = padW(kw), verf = kh - kopf - 2 * pad, tw = kw - 2 * pad;
+    const hoehe = (t, g) => T(t, { fam: c.fam, size: g, w: tw, x0: 0, y0: 0 }, c).h;
+    const passt = t => { let g = Math.min(c.size * 1.4, 21); for (; g > 7; g -= .25) if (hoehe(t, g) <= verf * .97) break; return g; };
+    const fit = karten.map(([, t]) => passt(t)), sortiert = [...fit].sort((a, b) => a - b), min = sortiert[0];
+    const gemeinsam = Math.min(sortiert[Math.min(sortiert.length - 1, Math.floor(sortiert.length * .15))], min / .8);
+    const klein = Math.min(...fit.filter(g => g < gemeinsam), gemeinsam);
+    let r;
+    if (d.groesse === "passend") {
+      /* Karten passend zum Text: eine Schrift für alle, jede Reihe so hoch wie ihr längster Auftrag.
+         Innerhalb eines Sinns stehen ähnlich lange Aufträge nebeneinander, damit wenig Platz verloren geht. */
+      const g = Math.max(gemeinsam, Math.min(c.size * 1.2, 18)), minH = Math.max(kopf + 2 * pad + g * PT * 2.9, kw * .42);
+      const noetig = karten.map(([, t]) => Math.max(minH, kopf + 2 * pad + hoehe(t, g) / .97));
+      const ord = karten.map((_, i) => i).sort((a, b) => SINN_IDS.indexOf(karten[a][0]) - SINN_IDS.indexOf(karten[b][0]) || noetig[b] - noetig[a] || a - b);
+      const hoehen = []; for (let k = 0; k < ord.length; k += sp) hoehen.push(Math.max(...ord.slice(k, k + sp).map(i => noetig[i])));
+      r = AB.kartenBogenVar(c, d, sp, ord.length, hoehen, (k, bw, bh) => sinnKarte(d, c, bw, bh, karten[ord[k]][0], karten[ord[k]][1], g, ord[k], kopf));
+    } else r = kartenBogen(c, d, sp, zj, karten.length, (i, bw, bh) => sinnKarte(d, c, bw, bh, karten[i][0], karten[i][1], fit[i] >= gemeinsam ? gemeinsam : klein, i));
     return { ...r, svg: r.svg + `<desc data-teile-nein="1"></desc>` };
   },
 });

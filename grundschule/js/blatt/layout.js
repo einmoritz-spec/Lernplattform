@@ -518,13 +518,23 @@ function seiteSvg(L0, p, doc, o = {}) {
   /* Ausschneidebögen (r.bogen = { sp, zeilen }): Schnittlinien auf dem Papierraster, von Papierkante zu Papierkante.
      Geschnitten wird nur innen (halbieren, vierteln …), die Außenkante des Blatts ist schon die Kartenkante. */
   const bgSt = p.stuecke.find(st => st.r?.bogen && st.h > 0), bg = bgSt?.r.bogen;
-  if (bg) {
+  if (bg && !bg.var) {
     /* nur so weit schneiden, wie Karten liegen: auf einer halb vollen Seite bleibt der Rest ein Stück */
     const st = { strich: "1.2 1.2", d: .2, farbe: "#9aa3ab" }, proSeite = bg.sp * bg.zeilen, nr = Math.round((bgSt.off || 0) / bg.Hc);
     const hier = Math.max(0, Math.min(proSeite, (bg.anzahl ?? proSeite) - nr * proSeite)), reihen = Math.ceil(hier / bg.sp), zh = L.H / bg.zeilen;
     const unten = reihen >= bg.zeilen ? L.H : reihen * zh, spalten = reihen > 1 ? bg.sp : Math.min(bg.sp, hier);
     for (let k = 1; k < bg.sp; k++) if (k < spalten || reihen > 1) svg += S.linie(r2(k * L.W / bg.sp), 0, r2(k * L.W / bg.sp), r2(k < (hier - (reihen - 1) * bg.sp) || reihen === 1 ? unten : (reihen - 1) * zh), st);
     for (let k = 1; k < bg.zeilen && k <= reihen; k++) svg += S.linie(0, r2(k * zh), L.W, r2(k * zh), st); }
+  /* Bogen mit unterschiedlich hohen Reihen (r.bogen.var[seite] = [{ h: Reihenhöhe auf dem Papier, n: Karten }]): Schnitte quer über das Blatt, senkrecht je Reihe */
+  else if (bg?.var) {
+    const st = { strich: "1.2 1.2", d: .2, farbe: "#9aa3ab" }, nr = Math.round((bgSt.off || 0) / bg.Hc); let y = 0;
+    for (const r of bg.var[nr] || []) {
+      const y1 = Math.min(L.H, y + r.h);
+      for (let k = 1; k < bg.sp && k < r.n; k++) svg += S.linie(r2(k * L.W / bg.sp), r2(y), r2(k * L.W / bg.sp), r2(y1), st);
+      if (y1 < L.H - .5) svg += S.linie(0, r2(y1), L.W, r2(y1), st);
+      y = y1;
+    }
+  }
   for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.sym) svg += `<g data-frei-sym="${f.id}" transform="translate(${r2(f.x)} ${r2(f.y)}) scale(1)">${AB.symbol(f.sym, 0, 0, f.w)}</g>`;
   for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.src) svg += S.bild(f.src, f.x, f.y, f.w, f.w * (f.ratio || .75)) + (f.rahmen ? S.rect(f.x, f.y, f.w, f.w * (f.ratio || .75), { d: .35 }) : "");
   if (doc.s.seitenzahl && L.seiten.length > 1 && !bg) { const sp = doc.s.szPos || "m", x0 = L.m + (p.dx || 0); svg += txt(sp === "l" ? x0 : sp === "r" ? x0 + L.cw : x0 + L.cw / 2, L.H - L.m - (p.heftSeite === "unten" ? L.heft : 0) + 3, `${p.nr + 1}`, { fam: FAM[doc.s.schrift] || "GS", size: 8, farbe: FARBE.grau, anchor: sp === "l" ? "links" : sp === "r" ? "rechts" : "mitte" }); }
@@ -588,5 +598,41 @@ function kartenBogen(c, d, sp, zeilen, anzahl, zeichne) {
   for (let r = 1; r < n; r++) br.push(r * zh);
   return { h: n * zh, svg, br, zonen, kante: true };
 }
-Object.assign(AB, { lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+/* Wie kartenBogen, aber jede Reihe nur so hoch wie nötig: hoehen[r] = Kartenhöhe der Reihe r (ohne Rand), je Reihe sp Karten (die letzte evtl. weniger).
+   Auf dem Papierraster wird weiterhin nur quer durchs Blatt geschnitten; passt eine Reihe nicht mehr auf die Seite, beginnt eine neue. */
+function kartenBogenVar(c, d, sp, anzahl, hoehen, zeichne) {
+  const B0 = bogen(c, d); let svg = ""; const br = [], zonen = [];
+  const karte = (i, x, y, w, h) => { let r = zeichne(i, w, h); if (r == null) return; if (typeof r === "string") r = { svg: r }; if (!r.svg) return;
+    svg += `<g transform="translate(${r2(x)} ${r2(y)})">${r.svg}</g>`; for (const z of r.zonen || []) zonen.push({ ...z, x: (z.x || 0) + x, y: (z.y || 0) + y }); };
+  const reihen = hoehen.length;
+  if (B0.ok) {
+    const zw = B0.W / sp, m = B0.m, seiten = [];
+    /* Seiten füllen: der Reihe nach, passt eine Reihe nicht mehr, rückt eine spätere nach, die noch Platz hat */
+    const offen = hoehen.map((h, r) => ({ r, band: Math.min(h, B0.H - 2 * m) + 2 * m }));
+    while (offen.length) {
+      const s0 = []; let y = 0;
+      for (let k = 0; k < offen.length;) { if (!s0.length || y + offen[k].band <= B0.H + .01) { y += offen[k].band; s0.push(offen.splice(k, 1)[0]); } else k++; }
+      seiten.push(s0);
+    }
+    /* volle Seiten (nicht die letzte): Restplatz gleichmäßig auf die Reihen verteilen, damit unten kein leerer Streifen bleibt */
+    seiten.forEach((s0, p) => {
+      const rest = B0.H - s0.reduce((a, x) => a + x.band, 0), plus = p < seiten.length - 1 ? Math.min(rest / s0.length, 25) : 0; let y = 0;
+      for (const x of s0) { const band = x.band + plus, kh = band - 2 * m, n = Math.min(sp, anzahl - x.r * sp);
+        for (let k = 0; k < n; k++) karte(x.r * sp + k, k * zw, p * B0.Hc + y, zw - 2 * m, kh);
+        x.h = band; x.n = n; y += band; }
+    });
+    for (let q = 1; q < seiten.length; q++) br.push(q * B0.Hc);
+    return { h: seiten.length * B0.Hc - .01, svg, br, zonen, bogen: { sp, var: seiten.map(s0 => s0.map(x => ({ h: x.h, n: x.n }))), Hc: B0.Hc, anzahl } };
+  }
+  const zw = c.w / sp, g = 3; let y = 0;
+  for (let r = 0; r < reihen; r++) {
+    const kh = hoehen[r], n = Math.min(sp, anzahl - r * sp), zh = kh + 2 * g;
+    for (let k = 0; k < n; k++) karte(r * sp + k, k * zw + g, y + g, zw - 2 * g, kh);
+    svg += S.linie(0, y, n * zw, y, SCHNITT) + S.linie(0, y + zh, n * zw, y + zh, SCHNITT);
+    for (let k = 0; k <= n; k++) svg += S.linie(k * zw, y, k * zw, y + zh, SCHNITT);
+    y += zh; if (r < reihen - 1) br.push(y);
+  }
+  return { h: y, svg, br, zonen, kante: true };
+}
+Object.assign(AB, { kartenBogenVar, lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();
