@@ -217,7 +217,7 @@
       $("#kFarbe").after(b);
       const malen = () => b.classList.toggle("an", document.documentElement.classList.contains("gs-dunkel"));
       malen(); new MutationObserver(malen).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
-      b.addEventListener("click", () => window.GSD ? GSD.setzeDunkel(!GSD.istDunkel(), b.querySelector(".m-schalter") || b) : kD.click());
+      b.addEventListener("click", () => kD.click());
     }
   }
 
