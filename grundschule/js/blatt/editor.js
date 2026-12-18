@@ -1651,6 +1651,12 @@ function bibDaten() {
   const aus = lsGet("faecherAus", []), PORTAL = { mathe: "mathe", deutsch: "deutsch", sache: "sachunterricht", "f:schulgarten": "schulgarten", "f:werken": "werken" };
   if (Array.isArray(aus) && aus.length) out = out.filter(f => !aus.includes(PORTAL[f.key]));
   const geordnet = ordnungAnwenden(out);
+  // jeder Lernbereich nur einmal: Bereiche nach Lernbereich bündeln (eigene Reihenfolge innerhalb bleibt)
+  for (const f of geordnet) {
+    const L = LERNBEREICHE[f.key]; if (!L || !f.bereiche.some(b => lbVon(f.key, b.name))) continue;
+    const pos = b => { const lb = lbVon(f.key, b.name), i = L.findIndex(l => l[0] === lb); return i < 0 ? 999 : i; };
+    f.bereiche = f.bereiche.map((b, i) => [b, i]).sort((a, b) => pos(a[0]) - pos(b[0]) || a[1] - b[1]).map(x => x[0]);
+  }
   geordnet.forEach(f => f.n = f.eigene ? f.eigene.length : f.bereiche.reduce((a, b) => a + berN(b), 0));
   for (const f of geordnet) {
     f.name0 = f.name; f.name = nameVon("f:" + f.key, f.name);
@@ -1743,7 +1749,7 @@ addEventListener("hashchange", lphZu);
 function fachHtml(f) {
   let inhalt;
   if (f.eigene) inhalt = `<div class="ab-ber-flat">${f.eigene.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}">${svgP(B[e.typ]?.ic)}<span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div>`;
-  else { let lb0 = null; inhalt = f.bereiche.map(b => { const lb = lbVon(f.key, b.name0 || b.name), lk = `l:${f.key}:${lb}`, tr = lb && lb !== lb0 ? `<div class="ab-lb" data-nk="${esc(lk)}">${lphMit(nameVon(lk, lb), "lb:" + f.key + "|" + lb)}</div>` : ""; lb0 = lb || lb0; return tr + (b.name
+  else { let lb0 = null; inhalt = f.bereiche.map(b => { const lb = lbVon(f.key, b.name0 || b.name), lk = `l:${f.key}:${lb}`, tr = lb && lb !== lb0 ? `<div class="ab-lb" data-nk="${esc(lk)}"><em>${lphMit(nameVon(lk, lb), "lb:" + f.key + "|" + lb)}</em></div>` : ""; lb0 = lb || lb0; return tr + (b.name
     ? `<div class="ab-kat ab-unterkat ab-ber${b.items.some(it => it.gr) ? " mit-gr" : ""}${bibOffen.has(b.id) ? " offen" : ""}" data-kat="${esc(b.id)}" data-ber="${esc(b.id)}" data-such-ber="${esc((b.name + " " + (b.name0 || "") + " " + (lb ? nameVon(lk, lb) + " " + lb : "")).toLowerCase())}"><button class="ab-kat-kopf" data-nk="${esc("b:" + b.id)}">${IC.pfeil}<em>${klName(b.name, b.kl)}${lphKnopf(f.key + "|" + (b.name0 || b.name))}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
     : `<div class="ab-ber-flat" data-ber="${esc(b.id)}">${berEls(b)}${f.key === "text" ? `<button class="ab-bib-el" data-sympop="1" data-such="symbol">${svgP("M4 4h7v7H4zM17.5 4a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7M7.5 13.5l4 7h-8zM14 14h7v7h-7z")}<span class="ab-bib-name">Symbol</span></button>` : ""}</div>`); }).join(""); }
   return `<div class="ab-kat ab-fach${f.key === bibFach ? " an" : ""}" data-kat="${esc(f.key)}" data-fach="${esc(f.key)}"><button class="ab-kat-kopf" data-nk="${esc("f:" + f.key)}">${IC.pfeil}<span class="ab-fach-name">${esc(f.name)}</span><span>${f.n}</span></button><div class="ab-kat-inhalt ab-fach-inhalt">${inhalt}</div></div>`;
