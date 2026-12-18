@@ -33,8 +33,10 @@ function vecSchritt(id, titel, frage, soll, name, falsch) {
       if (v.every((x, i) => Math.abs(x - soll[i]) < 1e-9)) return { ok: true };
       const f = falsch?.(v);
       if (f) return { ok: false, hinweis: f };
-      const zahl = v.filter((x, i) => Math.abs(x - soll[i]) > 1e-9).length;
-      return { ok: false, hinweis: `${zahl === 1 ? 'Eine Koordinate stimmt' : `${zahl} Koordinaten stimmen`} noch nicht.` };
+      const falschI = [0, 1, 2].filter((i) => Math.abs(v[i] - soll[i]) > 1e-9);
+      const vz = falschI.every((i) => Math.abs(v[i] + soll[i]) < 1e-9);
+      const wo = falschI.map((i) => `${i + 1}.`).join(' und ');
+      return { ok: false, hinweis: `Die ${wo} Koordinate stimm${falschI.length === 1 ? 't' : 'en'} noch nicht${vz ? ' – das Vorzeichen ist falsch' : ''}.` };
     },
     loesung: `\\(\\vec{${name}} = ${vecTex(soll)}\\)`, loesungWert: true,
     zusammenfassung: () => `\\(\\vec{${name}} = ${vecTex(soll)}\\)`,
@@ -62,13 +64,13 @@ export function neueAufgabe(stufe) {
   const S = {
     AB: () => ({
       ...vecSchritt('AB', 'Verbindungsvektor', 'Berechne den Vektor von \\(A\\) nach \\(B\\).', AB, 'AB',
-        (v) => (v.every((x, i) => x === -AB[i]) ? '„Spitze minus Fuß“: \\(\\vec{AB} = B - A\\).' : null)),
-      tipps: ['\\(\\vec{AB} = \\vec{OB} - \\vec{OA}\\), koordinatenweise.'],
+        (v) => (v.every((x, i) => x === -AB[i]) ? '„Spitze minus Fuß“: \\(\\vec{AB} = B - A\\).' : v.every((x, i) => x === A[i] + B[i]) ? 'Beim Verbindungsvektor wird subtrahiert, nicht addiert: \\(B - A\\).' : null)),
+      tipps: ['\\(\\vec{AB} = \\vec{OB} - \\vec{OA}\\), koordinatenweise.', `\\(${B.map((b, i) => `${b} - ${A[i] < 0 ? `(${A[i]})` : A[i]}`).join(',\\quad ')}\\)`],
     }),
     AC: () => ({
       ...vecSchritt('AC', 'Zweiter Vektor', 'Berechne den Vektor von \\(A\\) nach \\(C\\).', AC, 'AC',
-        (v) => (v.every((x, i) => x === -AC[i]) ? 'Spitze minus Fuß: \\(C - A\\).' : null)),
-      tipps: ['\\(\\vec{AC} = C - A\\)'],
+        (v) => (v.every((x, i) => x === -AC[i]) ? 'Spitze minus Fuß: \\(C - A\\).' : v.every((x, i) => x === A[i] + C[i]) ? 'Beim Verbindungsvektor wird subtrahiert, nicht addiert: \\(C - A\\).' : null)),
+      tipps: ['\\(\\vec{AC} = C - A\\)', `\\(${C.map((c, i) => `${c} - ${A[i] < 0 ? `(${A[i]})` : A[i]}`).join(',\\quad ')}\\)`],
     }),
     laenge: () => ({
       id: 'laenge', titel: 'Länge',
@@ -87,7 +89,7 @@ export function neueAufgabe(stufe) {
     mitte: () => ({
       ...vecSchritt('mitte', 'Mittelpunkt', 'Bestimme den Mittelpunkt \\(M\\) der Strecke \\(\\overline{AB}\\) (Ortsvektor).', M, 'OM',
         (v) => (v.every((x, i) => Math.abs(x - AB[i] / 2) < 1e-9) ? 'Das ist der halbe Verbindungsvektor. Noch \\(A\\) dazu: \\(\\vec{OM} = \\vec{OA} + \\frac{1}{2}\\vec{AB}\\).' : null)),
-      tipps: ['\\(M = \\frac{1}{2}(A + B)\\)'],
+      tipps: ['\\(M = \\frac{1}{2}(A + B)\\)', `Koordinatenweise: \\(\\frac{${A[0]} + ${B[0] < 0 ? `(${B[0]})` : B[0]}}{2}\\) usw.`],
       loesung: `\\(${pktTex('M', M.map(halbTex))}\\)`,
       zusammenfassung: () => `\\(${pktTex('M', M.map(halbTex))}\\)`,
     }),
@@ -95,8 +97,12 @@ export function neueAufgabe(stufe) {
       id: 'skalar', titel: 'Skalarprodukt',
       frage: 'Berechne \\(\\vec{AB} \\cdot \\vec{AC}\\).',
       eingabe: { art: 'felder', felder: [{ name: 's', label: '\\vec{AB} \\cdot \\vec{AC} =' }] },
-      pruefe: (w) => (zahlGleich(w.s, s) ? { ok: true } : { ok: false, hinweis: 'Koordinatenweise multiplizieren und alles addieren.' }),
-      tipps: ['\\(a_1 b_1 + a_2 b_2 + a_3 b_3\\)'],
+      pruefe: (w) => {
+        if (zahlGleich(w.s, s)) return { ok: true };
+        if (zahlGleich(w.s, AB.reduce((t, x, i) => t + x + AC[i], 0))) return { ok: false, hinweis: 'Die Koordinaten werden paarweise multipliziert, nicht addiert.' };
+        return { ok: false, hinweis: 'Koordinatenweise multiplizieren und alles addieren.' };
+      },
+      tipps: ['\\(a_1 b_1 + a_2 b_2 + a_3 b_3\\)', `\\(${AB.map((x, i) => `${x < 0 ? `(${x})` : x} \\cdot ${AC[i] < 0 ? `(${AC[i]})` : AC[i]}`).join(' + ')}\\)`],
       loesung: `\\(${AB.map((x, i) => `${x < 0 ? `(${x})` : x} \\cdot ${AC[i] < 0 ? `(${AC[i]})` : AC[i]}`).join(' + ')} = ${s}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(\\vec{AB} \\cdot \\vec{AC} = ${s}${s === 0 ? '\\ \\Rightarrow\\ \\text{orthogonal}' : ''}\\)`,
     }),
@@ -130,7 +136,7 @@ export function neueAufgabe(stufe) {
         if (Math.abs(v - 2 * flaeche) < 0.011) return { ok: false, hinweis: 'Das ist das Parallelogramm – das Dreieck ist halb so groß.' };
         return { ok: false, hinweis: '\\(A = \\frac{1}{2}|\\vec{AB} \\times \\vec{AC}|\\)' };
       },
-      tipps: ['\\(A = \\frac{1}{2}|\\vec{AB} \\times \\vec{AC}|\\)'],
+      tipps: ['\\(A = \\frac{1}{2}|\\vec{AB} \\times \\vec{AC}|\\)', `Erst die Länge von \\(\\vec{n} = ${vecTex(n)}\\) berechnen, dann halbieren.`],
       loesung: `\\(A \\approx ${dezTex(flaeche, 2)}\\)`, loesungWert: true, zusammenfassung: () => `\\(A \\approx ${dezTex(flaeche, 2)}\\)`,
     }),
   };

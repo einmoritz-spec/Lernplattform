@@ -1,6 +1,7 @@
 // Gemeinsame Helfer für alle Trainer
 
 import { Bruch } from '../core/bruch.js';
+import { merke } from '../core/diagnose.js';
 import { leseZahl, gleicheZahl, gleichwertig, vergleicheMengen } from '../core/vergleich.js';
 
 export const zufall = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
@@ -14,7 +15,7 @@ export const dezText = (v, n = 2) => String(+(+v).toFixed(n)).replace('.', ',').
 
 export const zahlWert = (e) => { const r = leseZahl(e); return r.fehler ? NaN : r.wert; };
 export const zahlGleich = (e, soll, tol) => { const v = zahlWert(e); return Number.isFinite(v) && gleicheZahl(v, typeof soll === 'number' ? soll : Bruch.von(soll).wert, tol); };
-export const zahlNahe = (e, soll, abs) => { const v = zahlWert(e); return Number.isFinite(v) && Math.abs(v - soll) <= abs; };
+export const zahlNahe = (e, soll, abs) => { const v = zahlWert(e); const ok = Number.isFinite(v) && Math.abs(v - soll) <= abs; if (!ok && Number.isFinite(v)) merke({ art: 'zahl', a: v, b: soll }); return ok; };
 
 export function termGleich(eingabe, soll, vars = ['x']) {
   try { return gleichwertig(eingabe, soll, vars); } catch { return false; }

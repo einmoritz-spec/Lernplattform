@@ -2,6 +2,7 @@
 
 import { Bruch } from '../../core/bruch.js';
 import { wahl, zufall, mischen, T, zahlWert, dezTex } from '../gemeinsam.js';
+import { merke } from '../../core/diagnose.js';
 
 export const titel = 'Erwartungswert';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -9,7 +10,7 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const B = (z, n = 1) => new Bruch(z, n);
 const summe = (l) => l.reduce((s, b) => s.add(b), B(0));
 const wertTex = (b) => (b.n === 1 ? T(b) : Number.isInteger(+(b.wert * 100).toFixed(9)) ? `${T(b)} = ${dezTex(b.wert, 2)}` : `${T(b)} \\approx ${dezTex(b.wert, 2)}`);
-const nahe = (e, soll, tol = 0.006) => { const v = zahlWert(e); return Number.isFinite(v) && Math.abs(v - soll) <= tol; };
+const nahe = (e, soll, tol = 0.006) => { const v = zahlWert(e); const ok = Number.isFinite(v) && Math.abs(v - soll) <= tol; if (!ok && Number.isFinite(v)) merke({ art: 'zahl', a: v, b: soll }); return ok; };
 const euro = (b) => `${dezTex(b.wert, 2)}\\,€`;
 
 const tabelleTex = (xs, ps, name = 'x') => `\\begin{array}{c|${'c'.repeat(xs.length)}} ${name} & ${xs.map(T).join(' & ')} \\\\ \\hline P(X = ${name}) & ${ps.map((p) => (p ? T(p) : '?')).join(' & ')} \\end{array}`;
@@ -53,8 +54,12 @@ export function neueAufgabe(stufe) {
       id: 'fehlt', titel: 'Fehlende Wahrscheinlichkeit',
       frage: `Bestimme \\(P(X = ${T(xs[Sz.fehlt])})\\).`,
       eingabe: { art: 'felder', felder: [{ name: 'p', label: `P(X = ${T(xs[Sz.fehlt])}) =` }] },
-      pruefe: (w) => (nahe(w.p, ps[Sz.fehlt].wert, 1e-9) ? { ok: true } : { ok: false, hinweis: 'Alle Wahrscheinlichkeiten zusammen ergeben 1.' }),
-      tipps: ['\\(\\sum P(X = x_i) = 1\\)'],
+      pruefe: (w) => {
+        if (nahe(w.p, ps[Sz.fehlt].wert, 1e-9)) return { ok: true };
+        if (Math.abs(zahlWert(w.p) - (1 - ps[Sz.fehlt].wert)) < 1e-9) return { ok: false, hinweis: 'Das ist die Summe der anderen Wahrscheinlichkeiten – die fehlende ist 1 minus diese Summe.' };
+        return { ok: false, hinweis: 'Alle Wahrscheinlichkeiten zusammen ergeben 1.' };
+      },
+      tipps: ['\\(\\sum P(X = x_i) = 1\\)', `\\(1 - (${ps.filter((_, i) => i !== Sz.fehlt).map(T).join(' + ')})\\)`],
       loesung: `\\(P(X = ${T(xs[Sz.fehlt])}) = ${T(ps[Sz.fehlt])}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(P(X = ${T(xs[Sz.fehlt])}) = ${T(ps[Sz.fehlt])}\\)`,
     }),
@@ -82,6 +87,9 @@ export function neueAufgabe(stufe) {
         if (nahe(w.e, E.wert, Math.max(0.006, 1e-9))) return { ok: true };
         const mittel = summe(xs).div(xs.length).wert;
         if (nahe(w.e, mittel, 1e-6)) return { ok: false, hinweis: 'Nicht einfach den Mittelwert der Werte – jeder Wert zählt mit seiner Wahrscheinlichkeit.' };
+        const betrag = summe(xs.map((x, i) => B(Math.abs(x.wert)).mul(ps[i]))).wert;
+        if (xs.some((x) => x.wert < 0) && nahe(w.e, betrag, 0.006)) return { ok: false, hinweis: 'Ein Verlust ist ein negativer Gewinn – diese Werte zählen mit Minus.' };
+        if (Sz.art === 'rad' && nahe(w.e, E.wert + Sz.einsatz, 0.006)) return { ok: false, hinweis: `Das ist die erwartete Auszahlung. \\(X\\) ist der Gewinn – davon geht noch der Einsatz von ${Sz.einsatz} € ab.` };
         return { ok: false, hinweis: '\\(E(X) = \\sum x_i \\cdot P(X = x_i)\\)' };
       },
       tipps: ['\\(E(X) = x_1 \\cdot p_1 + x_2 \\cdot p_2 + \\dots\\)', `\\(${ETex}\\)`],
@@ -95,7 +103,7 @@ export function neueAufgabe(stufe) {
         const soll = E.null ? 'fair' : E.wert > 0 ? 'spieler' : 'betreiber';
         return w === soll ? { ok: true, wert: w } : { ok: false, hinweis: 'Schau auf das Vorzeichen von \\(E(X)\\): Gewinn aus Sicht des Spielers.' };
       },
-      tipps: ['Fair heißt \\(E(X) = 0\\).'],
+      tipps: ['Fair heißt \\(E(X) = 0\\).', '\\(E(X) > 0\\): Der Spieler gewinnt im Mittel. \\(E(X) < 0\\): Der Betreiber gewinnt im Mittel.'],
       loesung: E.null ? 'fair' : E.wert > 0 ? 'günstig für den Spieler' : 'günstig für den Betreiber', loesungWert: E.null ? 'fair' : E.wert > 0 ? 'spieler' : 'betreiber',
       zusammenfassung: () => (E.null ? 'fair' : E.wert > 0 ? 'günstig für den Spieler' : `günstig für den Betreiber (im Mittel \\(${euro(E.neg())}\\) Verlust pro Spiel)`),
     }),
@@ -105,8 +113,12 @@ export function neueAufgabe(stufe) {
         id: 'einsatz', titel: 'Fairer Einsatz',
         frage: 'Wie hoch müsste der Einsatz sein, damit das Spiel fair ist?',
         eingabe: { art: 'felder', felder: [{ name: 'e', label: 'Einsatz =', nach: '€' }] },
-        pruefe: (w) => (nahe(w.e, fair.wert) ? { ok: true } : { ok: false, hinweis: 'Fair: Einsatz = erwartete Auszahlung.' }),
-        tipps: ['Erwartete Auszahlung berechnen – ohne Einsatz.'],
+        pruefe: (w) => {
+          if (nahe(w.e, fair.wert)) return { ok: true };
+          if (Math.abs(zahlWert(w.e) - E.wert) < 0.006) return { ok: false, hinweis: 'Das ist der erwartete Gewinn. Fair ist der Einsatz, der der erwarteten Auszahlung entspricht.' };
+          return { ok: false, hinweis: 'Fair: Einsatz = erwartete Auszahlung.' };
+        },
+        tipps: ['Erwartete Auszahlung berechnen – ohne Einsatz.', `Erwartete Auszahlung \\(= E(X) + ${Sz.einsatz}\\,€\\) (der bisherige Einsatz wurde ja abgezogen).`],
         loesung: `\\(${euro(fair)}\\)`, loesungWert: true, zusammenfassung: () => `fairer Einsatz \\(${euro(fair)}\\)`,
       };
     },
@@ -119,6 +131,7 @@ export function neueAufgabe(stufe) {
           if (nahe(w.v, sigma, 0.006)) return { ok: false, hinweis: 'Das ist schon \\(\\sigma\\). Die Varianz ist \\(\\sigma^2\\).' };
           const ohne = summe(xs.map((x, i) => x.mul(x).mul(ps[i]))).wert;
           if (nahe(w.v, ohne, 0.006)) return { ok: false, hinweis: 'Das ist \\(E(X^2)\\). Davon noch \\(E(X)^2\\) abziehen.' };
+          if (nahe(w.v, summe(xs.map((x, i) => x.sub(E).mul(ps[i]))).wert, 0.006)) return { ok: false, hinweis: 'Die Abweichungen \\(x_i - E(X)\\) werden quadriert – sonst heben sie sich auf.' };
           return { ok: false, hinweis: '\\(V(X) = \\sum (x_i - E(X))^2 \\cdot P(X = x_i)\\)' };
         }
         if (!nahe(w.s, sigma, 0.006)) return { ok: false, hinweis: '\\(\\sigma = \\sqrt{V(X)}\\)' };
