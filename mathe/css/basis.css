@@ -302,3 +302,13 @@ body:has(.symbolleiste.inline.an) { padding-bottom: 0; }
 /* Offenes Pop-up: Hintergrund steht still, gescrollt wird nur im Pop-up */
 html:has(.overlay:not([hidden])){overflow:hidden}
 .overlay,.overlay *{overscroll-behavior:contain}
+
+/* Bildschirmtastatur (gemeinsam/tastatur.js) im Stil der Mathe-App */
+html #lpt-tastatur {
+  --lpt-flaeche: #eef1f6; --lpt-rand: #dbe1ea; --lpt-taste: #fff; --lpt-tinte: #0f172a; --lpt-druck: #e2e8f0;
+  --lpt-fn: #dde3ec; --lpt-fn-tinte: #334155; --lpt-fn-druck: #cbd5e1; --lpt-schatten: #cdd5e0; --lpt-leise: #64748b;
+  --lpt-op: #f8fafc; --lpt-var: #e3ecff; --lpt-var-tinte: #1d4ed8; --lpt-var-schatten: #c9d8f7; --lpt-var-druck: #cddcfd;
+  font-family: Inter, system-ui, sans-serif; font-weight: 500;
+}
+.wz-menue .wz-an { margin-left: auto; padding-left: 12px; font-size: 12px; font-weight: 600; color: var(--grau); }
+.wz-menue [hidden] { display: none; }

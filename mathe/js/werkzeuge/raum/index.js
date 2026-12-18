@@ -139,7 +139,7 @@ export function raumWerkzeug(huelle, { speicher, sichern, flash }) {
       el.className = 'g-f' + (zl.an ? '' : ' aus');
       el.style.setProperty('--farbe', zl.farbe);
       el.dataset.id = zl.id;
-      const fe = feld({ name: zl.id, breit: true, vorschau: false, platzhalter: 'A = (1|2|3)' });
+      const fe = feld({ name: zl.id, breit: true, vorschau: false, platzhalter: 'A = (1|2|3)', extra: 'A B C D E X | : r s' });
       fe.querySelector('input').value = zl.text;
       el.innerHTML = '<div class="g-f-zeile"><button class="f-punkt" data-r="an" aria-label="ein/aus"></button><div class="g-f-feld"></div><button class="f-weg" data-r="weg" aria-label="Entfernen" data-tip="Entfernen"></button></div><div class="r-info"></div>';
       el.querySelector('.g-f-feld').append(fe);

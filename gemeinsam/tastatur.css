@@ -12,7 +12,7 @@
   transform:translateY(calc(100% + 30px));visibility:hidden;transition:transform .2s cubic-bezier(.2,.8,.2,1),visibility 0s linear .2s}
 #lpt-tastatur[data-offen="1"]{transform:none;visibility:visible;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
 #lpt-tastatur *{box-sizing:border-box}
-#lpt-tastatur svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:block}
+#lpt-tastatur svg:not(.katex *){width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:block}
 .lpt-innen{max-width:var(--lpt-max);margin:0 auto}
 .lpt-reihe{display:flex;gap:var(--lpt-gap)}
 .lpt-reihe+.lpt-reihe{margin-top:var(--lpt-gap)}
@@ -38,6 +38,27 @@
 #lpt-tastatur [data-f="shift"]:not([data-zustand="aus"]) .lpt-i-an{display:block}
 .lpt-t[data-f="shift"]:not([data-zustand="aus"]){background:var(--lpt-akzent);color:var(--lpt-akzent-tinte)}
 .lpt-t[data-f="shift"][data-zustand="fest"]::after{content:"";position:absolute;left:34%;right:34%;bottom:5px;height:2px;border-radius:2px;background:currentColor}
+
+/* Mathe-Tasten: Variablen, Rechenzeichen/Vorlagen, ‹ › als Doppeltaste, Zusatzreihe (Farben setzt das Fach) */
+.lpt-mv{background:var(--lpt-var,#e3ecff);color:var(--lpt-var-tinte,#1d4ed8);box-shadow:0 1px 0 var(--lpt-var-schatten,#c7d6f5)}
+.lpt-mv.lpt-druck{background:var(--lpt-var-druck,#cfdcfb)}
+.lpt-mo{background:var(--lpt-op,#f6f7f9);color:var(--lpt-op-tinte,var(--lpt-tinte))}
+.lpt-mo.lpt-druck{background:var(--lpt-druck)}
+.lpt-m span{font-size:.95em}
+.lpt-t .katex{font-size:calc(var(--lpt-fs) * 1.18);line-height:1}
+.lpt-m[data-m="bruch"] .katex{font-size:calc(var(--lpt-fs) * .8)}
+.lpt-m[data-m="sin"],.lpt-m[data-m="cos"],.lpt-m[data-m="tan"],.lpt-m[data-m="ln"],.lpt-m[data-m="lg"]{font-size:calc(var(--lpt-fs) * .8)}
+.lpt-fn .katex{font-size:calc(var(--lpt-fs) * .95);font-weight:400}
+.lpt-mtext .katex{font-size:calc(var(--lpt-fs) * .85)}
+.lpt-pf{flex:1 1 0;min-width:0;display:flex;height:var(--lpt-kh);border-radius:8px;overflow:hidden;background:var(--lpt-fn)}
+.lpt-pf .lpt-t{border-radius:0;box-shadow:none}
+.lpt-pf .lpt-t+.lpt-t{border-left:1px solid var(--lpt-schatten)}
+.lpt-extra{margin:0 0 var(--lpt-gap)}
+.lpt-extra[hidden]{display:none}
+.lpt-extra .lpt-reihe{justify-content:flex-start}
+.lpt-x{flex:0 1 calc((100% - 6 * var(--lpt-gap)) / 7);height:calc(var(--lpt-kh) * .78);background:var(--lpt-var,#e3ecff);color:var(--lpt-var-tinte,#1d4ed8);box-shadow:none}
+.lpt-v .katex{font-size:1.1em}
+.lpt-m[data-m="mal"] span,.lpt-m[data-m="minus"] span,.lpt-m[data-m="plus"] span{font-size:1.25em}
 
 /* Sprungleiste (nur bei mehreren Feldern) und Griff (schmale Fassung) */
 .lpt-leiste{display:flex;align-items:center;gap:2px;height:34px;margin:-1px 0 6px}

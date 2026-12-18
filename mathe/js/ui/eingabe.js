@@ -90,7 +90,9 @@ export function symbolleisteFuer(input, satz = SYMBOLE) {
     }, 60));
     return;
   }
-  input.addEventListener('focus', () => { aktiv = input; const l = symbolleiste(satz); if (l.classList.contains('inline')) { l.classList.remove('inline'); document.body.append(l); } l.classList.add('an'); l.classList.remove('schwebend'); leiste.style.left = leiste.style.top = ''; });
+  // Touch: die eigene Bildschirmtastatur (gemeinsam/tastatur.js) hat alle Zeichen – Leiste nur, wenn sie ausgeschaltet ist
+  const eigene = () => window.Bildschirmtastatur?.einstellungen().an;
+  input.addEventListener('focus', () => { if (eigene()) { leiste?.classList.remove('an'); return; } aktiv = input; const l = symbolleiste(satz); if (l.classList.contains('inline')) { l.classList.remove('inline'); document.body.append(l); } l.classList.add('an'); l.classList.remove('schwebend'); leiste.style.left = leiste.style.top = ''; });
   input.addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== input && document.activeElement?.tagName !== 'INPUT') leiste?.classList.remove('an'); }, 60));
 }
 
@@ -120,7 +122,8 @@ export function eingabeFormel(text, pos = null) {
 }
 
 // Ein Feld: <label> = <input> [Vorschau]. Mit Vorschau wird die Eingabe direkt als Formel im Feld gezeigt.
-export function feld({ name, label = '', nach = '', platzhalter = '', breit = false, vorschau = true, formel: alsFormel }) {
+// variable: Taste der Bildschirmtastatur (sonst aus „f(t) =“ im Label), extra: Zusatzreihe der Bildschirmtastatur, z. B. 'A B C |'
+export function feld({ name, label = '', nach = '', platzhalter = '', breit = false, vorschau = true, formel: alsFormel, variable, extra }) {
   const fm = alsFormel ?? vorschau;
   const el = document.createElement('label');
   el.className = 'feld' + (breit ? ' breit' : '');
@@ -128,6 +131,9 @@ export function feld({ name, label = '', nach = '', platzhalter = '', breit = fa
     <span class="ff${fm ? ' formel' : ''}"><input type="text" name="${name}" autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="text" placeholder="${platzhalter}">${fm ? '<span class="ff-anz" aria-hidden="true"></span>' : ''}</span>
     ${nach ? `<span class="feld-label">${formel(nach)}</span>` : ''}`;
   const input = el.querySelector('input');
+  const v = variable || (/^[a-zA-Z]\w*\(([a-z])\)/.exec(label.trim()) || [])[1];
+  if (v && v !== 'x') input.dataset.tastaturVar = v;
+  if (extra) input.dataset.tastaturExtra = extra;
   const box = el.querySelector('.ff'), anz = el.querySelector('.ff-anz');
   input.addEventListener('input', () => el.classList.remove('falsch', 'richtig'));
   if (anz) {

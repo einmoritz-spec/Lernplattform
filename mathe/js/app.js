@@ -864,6 +864,13 @@ async function init() {
     menue.hidden = false; menueKnopf.setAttribute('aria-expanded', 'true'); menueKnopf.classList.add('offen');
   };
   menue.addEventListener('click', (e) => { if (e.target.closest('a, button')) menueZu(); });
+  // Bildschirmtastatur (gemeinsam/tastatur.js): an/aus, nur auf Touch-Geräten
+  const kbKnopf = $('#knopfTastatur'), kb = window.Bildschirmtastatur;
+  if (kbKnopf && kb?.verfuegbar) {
+    const zeig = () => { kbKnopf.querySelector('.wz-an').textContent = kb.einstellungen().an ? 'an' : 'aus'; };
+    kbKnopf.hidden = false; zeig();
+    kbKnopf.addEventListener('click', () => { kb.setze('an', !kb.einstellungen().an); zeig(); });
+  }
   document.addEventListener('pointerdown', (e) => { if (!menue.hidden && !e.target.closest('#werkzeugMenue, #knopfMenue')) menueZu(); });
   ansicht.addEventListener('click', (e) => {
     const a = e.target.closest('[data-weiter-weg]'), b = e.target.closest('[data-wdh-weg]');

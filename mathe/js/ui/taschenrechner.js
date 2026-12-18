@@ -58,7 +58,7 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
     <div class="tr-anzeige" id="trAnzeige">
       <div class="tr-status" id="trStatus"></div>
       <div class="tr-formel" id="trFormel"></div>
-      <input class="tr-roh" id="trEin" inputmode="none" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Rechnung">
+      <input class="tr-roh" id="trEin" data-tastatur="aus" inputmode="none" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Rechnung">
       <div class="tr-ergebnis" id="trErg"></div>
       <div class="tr-vars" id="trVars" hidden></div>
     </div>
