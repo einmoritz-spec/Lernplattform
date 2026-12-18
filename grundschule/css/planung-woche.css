@@ -342,3 +342,5 @@ body.ph-auf{overflow:hidden}
   .sv-t td.sv-so:not(:has(.sv-soz-k.da))::after,.sv-t td.sv-mt:not(:has(.sv-m))::after,.sv-t td.sv-me:not(:has(.pl-chip))::after{opacity:.4}
   .sv-t td.sv-mt .pl-plus,.sv-t td.sv-me .pl-plus{opacity:.7}
 }
+
+.pl-nav .pl-st{cursor:pointer;width:18px;height:18px;transition:box-shadow .12s}.pl-nav .pl-st:hover{box-shadow:0 0 0 3px color-mix(in srgb,var(--sachunterricht) 22%,transparent)}
