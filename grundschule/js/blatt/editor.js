@@ -743,8 +743,10 @@ const DARST_T = new Set(["lin", "breite"]);
 /* Schalter, die die Aufgabe gliedern oder Hilfen geben – eigener Abschnitt unter „Inhalt“ */
 const HILF_AN = new Set(["bsp", "beispiel", "erste", "hilfe", "hilfen", "schema", "speicher", "start", "gitter", "wortspeicher", "frage"]);
 const HILF_K = new Set(["teileWahl", "nr", "frageText", "fz", "fa"]);
-const istHilfe = f => HILF_K.has(f.k) || (f.t === "an" && HILF_AN.has(f.k));
+const istHilfe = f => f.hilfe || HILF_K.has(f.k) || (f.t === "an" && HILF_AN.has(f.k));
 let panelMehr = new Set(lsGet("abPanelMehr", []));
+/* Abschnitt „Darstellung“ (Lineatur, Breite, Niveau …) braucht man selten: standardmäßig zugeklappt, ganz unten */
+let darstAuf = false;
 function hinweiseVon(b) {
   const out = [], def = B[b.typ];
   const w = def?.warnung?.(b); if (w) out.push(w);
@@ -806,9 +808,8 @@ function panelZeigen() {
       + (hw.length ? `<div class="ab-hinweise">${hw.map(t => `<p>${IC.info}<span>${esc(t)}</span></p>`).join("")}</div>` : "")
       + abschn("Inhalt", felder(aufg, d, "b", "ba") + felder(vorn, d, "b", "bi") + (hintenF.length ? `<button class="ab-mehr-knopf ${offen ? "offen" : ""}" data-p="mehrFelder">${IC.pfeil}${offen ? "Weniger" : `Weitere Einstellungen <small>${hintenF.length}</small>`}</button>${offen ? felder(hintenF, d, "b", "bj") : ""}` : ""))
       + (hilf.some(sicht) ? abschn("Gliederung und Hilfen", felder(hilf, d, "b", "bh")) : "")
-      + abschn(`Darstellung${abw.length ? ' <i class="ab-punkt" data-tip="Weicht vom Blatt ab"></i>' : ""}`,
-        (abw.length ? `<div class="ab-abw">${abw.map(([k, t, alle]) => `<div class="ab-abw-z"><span>${esc(t)}</span><button class="ab-ik klein" data-p="abw:zurueck:${k}" data-tip="Wieder wie das Blatt">${IC.leeren}</button>${alle ? `<button class="ab-abw-alle" data-p="abw:alle:${k}" data-tip="Für das ganze Blatt übernehmen">Fürs Blatt</button>` : ""}</div>`).join("")}</div>` : "")
-        + felder(darst, d, "b", "bd"))
+      + (() => { const inh = (abw.length ? `<div class="ab-abw">${abw.map(([k, t, alle]) => `<div class="ab-abw-z"><span>${esc(t)}</span><button class="ab-ik klein" data-p="abw:zurueck:${k}" data-tip="Wieder wie das Blatt">${IC.leeren}</button>${alle ? `<button class="ab-abw-alle" data-p="abw:alle:${k}" data-tip="Für das ganze Blatt übernehmen">Fürs Blatt</button>` : ""}</div>`).join("")}</div>` : "")
+        + felder(darst, d, "b", "bd"); return abschn(`<button class="ab-klapp-kopf ${darstAuf ? "offen" : ""}" data-p="darstKlapp">${IC.pfeil}Darstellung${abw.length ? ' <i class="ab-punkt" data-tip="Weicht vom Blatt ab"></i>' : ""}</button>`, inh && inh.trim() ? (darstAuf ? inh : "<!---->") : "", darstAuf ? "" : "zu"); })()
       + `</div>`
       + `<div class="ab-eig-fuss">${hatW ? `<button class="knopf ab-fuss-haupt" data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}Neu würfeln</button>` : "<span></span>"}<button class="ab-ik ${d.fest ? "an" : ""}" data-p="fest" data-tip="${d.fest ? "Gesperrt – nicht löschbar, bleibt beim Neu-Würfeln" : "Sperren – nicht löschbar, bleibt beim Neu-Würfeln"}">${d.fest ? IC.schloss : IC.schlossAuf}</button><button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik ${d.fest ? "aus" : ""}" data-a="weg" data-tip="${d.fest ? "Gesperrt" : "Löschen (Entf)"}">${IC.muell}</button>${tn() && istHandy() ? `<button class="ab-ik" data-p="menue" aria-label="Weitere Aktionen">${IC.mehrP}</button>` : ""}</div>`;
   }
@@ -823,6 +824,7 @@ function panelZeigen() {
     const p = e.target.closest("[data-p]")?.dataset.p; if (!p) return;
     if (p === "abwahl") { if (istSchmal() && !tn()) eigUmschalten(false); else { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
     else if (p === "menue") { const r = e.target.closest("[data-p]").getBoundingClientRect(); menueFuer(d.id, r.left, r.top); }
+    else if (p === "darstKlapp") { darstAuf = !darstAuf; panelZeigen(); if (darstAuf) requestAnimationFrame(() => $(".ab-klapp-kopf", box)?.closest("section")?.scrollIntoView({ block: "nearest", behavior: "smooth" })); }
     else if (p === "mehrFelder") { panelMehr.has(d.typ) ? panelMehr.delete(d.typ) : panelMehr.add(d.typ); lsSet("abPanelMehr", [...panelMehr]); panelZeigen(); }
     else if (p === "fest") { merken(); d.fest = !d.fest; if (!d.fest) delete d.fest; geaendert(true); }
     else if (p.startsWith("gr:")) bandAktion(p, null);
@@ -3274,7 +3276,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
     const id = pre + i, [lt, lh] = teileLabel(f.l), lab = f.l ? `<label for="${id}">${esc(lt)}${lh ? `<small class="ab-hint">${esc(lh)}</small>` : ""}</label>` : "";
     const wert = f.ziel === "doc" ? doc[f.k] : d[f.k];
     switch (f.t) {
-      case "text": return `<div class="ab-f${f.reihe ? " reihe" : ""}">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.platzhalter ? `placeholder="${esc(f.platzhalter)}"` : ""} value="${esc(wert ?? "")}"></div>`;
+      case "text": return `<div class="ab-f${f.reihe ? " reihe" : ""}">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.platzhalter ? `placeholder="${esc(typeof f.platzhalter === "function" ? f.platzhalter(d) : f.platzhalter)}"` : ""} value="${esc(wert ?? "")}"></div>`;
       case "lang": if (f.rich) return `<div class="ab-f">${lab}${richFeld(f.k, wert, f.zeilen || 4, f.gen)}</div>`;
         return `<div class="ab-f">${lab}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""} ${f.platzhalter ? `placeholder="${esc(f.platzhalter)}"` : ""} spellcheck="false">${esc(wert ?? "")}</textarea></div>`;
       case "zahl": return zahlFeld(f, id, wert, lab);
