@@ -112,6 +112,20 @@ function applyCollapse(){ document.body.classList.toggle('side-collapsed', !!sto
 
 // ------------------------------------------------------------------ Tastenkürzel
 function typing(e){ const t = e.target; return t.matches && t.matches('input, textarea, select, [contenteditable]'); }
+// Übergeordnete Seite für Zurück/Esc (gemeinsam/zurueck.js): Übung → Bereich → Startseite
+if(window.LP_ZURUECK) LP_ZURUECK.eltern = () => {
+  const [a, b, c, d] = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
+  if(!a) return '#/';
+  if(manifest.tabs.some(t => t.id === a)){
+    if(d) return `#/${a}/${b}/${c}`;
+    if(c) return `#/${a}/${b}`;
+    return '#/';
+  }
+  if(a === 'vokabeltest' || a === 'verbformen') return '#/wortliste';
+  if(a === 'korrektur' || a === 'rueckmeldung') return '#/schreibheft';
+  if(b && ['karteikarten', 'schreibheft', 'lernpfad'].includes(a)) return `#/${a}`;
+  return '#/';
+};
 function step(list, current, dir){
   if(!list.length) return null;
   const i = list.indexOf(current);
@@ -125,7 +139,8 @@ function onKey(e){
     if($('.top-menu')){ closeMenu(); return; }
     if(!$('#popover').hidden){ $('#popover').hidden = true; return; }
     if(!$('#overlay').hidden){ closeOverlay(); return; }
-    if(typing(e)){ e.target.blur(); return; }
+    if(typing(e) && !window.LP_ZURUECK?.aktiv){ e.target.blur(); return; }
+    if(window.LP_ZURUECK){ LP_ZURUECK.seiteZurueck(); return; }
     if(history.state && history.state.idx > 0) history.back();
     else if(location.hash && location.hash !== '#/'){
       // keine Vorgeschichte in der App: eine Ebene nach oben
