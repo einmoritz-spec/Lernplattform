@@ -46,6 +46,22 @@ function zeileFeld(namen, bekannt = 0) {
 }
 const lies = (w) => ['a', 'b', 'c', 'd'].map((k) => zahlWert(w[k]));
 
+// Welche Spalten passen nicht? Jede richtige neue Zeile ist ein Vielfaches von soll (x bzw. y fällt ja weg).
+// Liefert einen gezielten Hinweis, wenn die meisten Spalten stimmen und nur einzelne (oft die rechte Seite) nicht.
+const SPALTE = ['vor \\(x\\)', 'vor \\(y\\)', 'vor \\(z\\)', 'auf der rechten Seite'];
+export function spaltenHinweis(r, soll) {
+  const ks = soll.map((s, j) => (s ? r[j] / s : null)).filter((k) => k != null && k !== 0);
+  let best = null, n = 0;
+  for (const k of ks) { const m = ks.filter((q) => Math.abs(q - k) < 1e-9).length; if (m > n) { n = m; best = k; } }
+  if (best == null || n < 2) return null;
+  const falsch = soll.map((s, j) => j).filter((j) => Math.abs(r[j] - best * soll[j]) > 1e-9);
+  if (!falsch.length || falsch.length > 2) return null;
+  const vz = falsch.every((j) => Math.abs(r[j] + best * soll[j]) < 1e-9);
+  const wo = falsch.map((j) => SPALTE[j]).join(' und ');
+  if (falsch.length === 1 && falsch[0] === 3) return `Links stimmt alles – nur die Zahl ${wo} noch nicht. Die rechte Seite wird genauso verrechnet${vz ? ' (Vorzeichen!)' : ''}.`;
+  return `Fast: Nur die Zahl ${wo} stimmt noch nicht${vz ? ' – das Vorzeichen ist falsch' : ''}. Rechne diese Spalte noch einmal.`;
+}
+
 function erzeuge(stufe) {
   for (;;) {
     const L = [zufall(-4, 4), zufall(-4, 4), zufall(-3, 3)];
@@ -93,11 +109,12 @@ export function neueAufgabe(stufe) {
         const r = lies(w);
         if (r.some((v) => !Number.isFinite(v))) return { ok: false, hinweis: 'Bitte in jedes Feld eine Zahl (auch 0).' };
         if (r[0] !== 0) return { ok: false, hinweis: '\\(x\\) muss wegfallen – vor \\(x\\) steht dann 0.' };
-        if (!kombination(r, Z[0], Z[1])) return { ok: false, hinweis: 'Rechne für jede Spalte gleich: z. B. \\(a \\cdot \\text{II} - b \\cdot \\text{I}\\). Auch die rechte Seite!' };
+        if (!kombination(r, Z[0], Z[1])) return { ok: false, hinweis: spaltenHinweis(r, ctx0.IIsoll) || 'Rechne für jede Spalte gleich: z. B. \\(a \\cdot \\text{II} - b \\cdot \\text{I}\\). Auch die rechte Seite!' };
         if (r[1] === 0 && r[2] === 0) return { ok: false, hinweis: 'Da fällt alles weg – nimm andere Faktoren.' };
         return { ok: true, wert: r };
       },
-      tipps: [`Multipliziere II mit \\(${Z[0][0]}\\) und I mit \\(${Z[1][0]}\\), dann subtrahiere.`],
+      tipps: [`Multipliziere II mit \\(${Z[0][0]}\\) und I mit \\(${Z[1][0]}\\), dann subtrahiere.`,
+        `Spalte für Spalte, z. B. vor \\(y\\): \\(${Z[0][0]} \\cdot (${Z[1][1]}) - ${Z[1][0]} \\cdot (${Z[0][1]})\\). Genauso vor \\(z\\) und auf der rechten Seite.`],
       loesung: () => `\\(\\text{II}': ${glTex(ctx0.IIsoll)}\\)`,
       loesungWert: () => ctx0.IIsoll,
       zusammenfassung: (r) => `\\(\\text{II}': ${glTex(r)}\\)`,
@@ -110,10 +127,11 @@ export function neueAufgabe(stufe) {
         const r = lies(w);
         if (r.some((v) => !Number.isFinite(v))) return { ok: false, hinweis: 'Bitte in jedes Feld eine Zahl (auch 0).' };
         if (r[0] !== 0) return { ok: false, hinweis: '\\(x\\) muss wegfallen.' };
-        if (!kombination(r, Z[0], Z[2])) return { ok: false, hinweis: 'Gleiche Rechnung wie eben – diesmal mit I und III.' };
+        if (!kombination(r, Z[0], Z[2])) return { ok: false, hinweis: spaltenHinweis(r, ctx0.IIIsoll) || 'Gleiche Rechnung wie eben – diesmal mit I und III.' };
         return { ok: true, wert: r };
       },
-      tipps: [`Multipliziere III mit \\(${Z[0][0]}\\) und I mit \\(${Z[2][0]}\\), dann subtrahiere.`],
+      tipps: [`Multipliziere III mit \\(${Z[0][0]}\\) und I mit \\(${Z[2][0]}\\), dann subtrahiere.`,
+        `Vor \\(y\\): \\(${Z[0][0]} \\cdot (${Z[2][1]}) - ${Z[2][0]} \\cdot (${Z[0][1]})\\). Genauso vor \\(z\\) und rechts.`],
       loesung: () => `\\(\\text{III}': ${glTex(ctx0.IIIsoll)}\\)`,
       loesungWert: () => ctx0.IIIsoll,
       zusammenfassung: (r) => `\\(\\text{III}': ${glTex(r)}\\)`,
@@ -126,10 +144,11 @@ export function neueAufgabe(stufe) {
         const r = lies(w);
         if (r.some((v) => !Number.isFinite(v))) return { ok: false, hinweis: 'Bitte in jedes Feld eine Zahl (auch 0).' };
         if (r[0] !== 0 || r[1] !== 0) return { ok: false, hinweis: 'Vor \\(x\\) und \\(y\\) muss jetzt 0 stehen.' };
-        if (!kombination(r, ctx0.II, ctx0.III)) return { ok: false, hinweis: 'Nur mit den beiden Gleichungen ohne \\(x\\) rechnen.' };
+        if (!kombination(r, ctx0.II, ctx0.III)) return { ok: false, hinweis: (ctx0.IVsoll && spaltenHinweis(r, ctx0.IVsoll)) || 'Nur mit den beiden Gleichungen ohne \\(x\\) rechnen.' };
         return { ok: true, wert: r };
       },
-      tipps: [`Multipliziere so, dass vor \\(y\\) die gleiche Zahl steht, dann subtrahiere.`],
+      tipps: [`Multipliziere so, dass vor \\(y\\) die gleiche Zahl steht, dann subtrahiere.`,
+        () => ctx0.II && ctx0.III ? `Rechne \\(${ctx0.II[1]} \\cdot \\text{III}' - ${ctx0.III[1]} \\cdot \\text{II}'\\) – Spalte für Spalte, auch rechts.` : 'Vor \\(y\\) die gleiche Zahl erzeugen, dann subtrahieren.'],
       loesung: () => `\\(\\text{III}'': ${glTex(ctx0.IVsoll)}\\)`,
       loesungWert: () => ctx0.IVsoll,
       zusammenfassung: (r) => `\\(\\text{III}'': ${glTex(r)}\\)`,
@@ -154,7 +173,7 @@ export function neueAufgabe(stufe) {
       frage: 'Bestimme \\(z\\) aus III″, setze in II′ ein und dann beides in I.',
       eingabe: { art: 'felder', felder: V.slice().reverse().map((v) => ({ name: v, label: `${v} =`, vorschau: false })) },
       pruefe: (w) => {
-        if (!zahlGleich(w.z, L[2])) return { ok: false, hinweis: '\\(z\\) stimmt noch nicht – III″ nach \\(z\\) auflösen.' };
+        if (!zahlGleich(w.z, L[2])) return { ok: false, hinweis: ctx0.IV?.[2] ? `\\(z\\) stimmt noch nicht: Aus \\(${glTex(ctx0.IV)}\\) folgt \\(z = \\frac{${ctx0.IV[3]}}{${ctx0.IV[2]}}\\) – durch die Zahl vor \\(z\\) teilen.` : '\\(z\\) stimmt noch nicht – III″ nach \\(z\\) auflösen.' };
         if (!zahlGleich(w.y, L[1])) return { ok: false, hinweis: '\\(z\\) passt. \\(y\\) noch einmal aus II′ berechnen.' };
         if (!zahlGleich(w.x, L[0])) return { ok: false, hinweis: '\\(y\\) und \\(z\\) passen. Jetzt in I einsetzen.' };
         return { ok: true };
@@ -193,6 +212,7 @@ export function neueAufgabe(stufe) {
       const s = S[id]();
       if (typeof s.loesung === 'function') s.loesung = s.loesung();
       if (typeof s.loesungWert === 'function') s.loesungWert = s.loesungWert();
+      if (s.tipps) s.tipps = s.tipps.map((t) => (typeof t === 'function' ? t() : t));
       return s;
     },
   };

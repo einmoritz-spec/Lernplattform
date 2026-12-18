@@ -36,7 +36,7 @@ export function neueAufgabe(stufe) {
       frage: 'Wie groß ist der Anfangswert \\(a\\) (zum Zeitpunkt \\(t = 0\\))?',
       eingabe: { art: 'felder', felder: [{ name: 'a', label: 'a =' }] },
       pruefe: (w) => (zahlGleich(w.a, a) ? { ok: true } : { ok: false, hinweis: 'Der Wert zu Beginn steht im Text.' }),
-      tipps: ['„Zu Beginn“ bedeutet \\(t = 0\\).'],
+      tipps: ['„Zu Beginn“ bedeutet \\(t = 0\\).', 'Es ist die erste Zahl im Text – noch ohne Prozente.'],
       loesung: `\\(a = ${a}\\)`, loesungWert: true, zusammenfassung: () => `\\(a = ${a}\\)`,
     }),
     b: () => ({
@@ -62,9 +62,12 @@ export function neueAufgabe(stufe) {
         const t = w.t.replace(/x/g, 't');
         if (termGleich(t, `${a}*${b}^t`, ['t'])) return { ok: true };
         if (termGleich(t, `${a}*${b}*t`, ['t']) || termGleich(t, `${a}+${a * (b - 1)}*t`, ['t'])) return { ok: false, hinweis: 'Das wäre lineares Wachstum. Bei exponentiellem Wachstum steht \\(t\\) im Exponenten.' };
+        if (termGleich(t, `${b}^t`, ['t'])) return { ok: false, hinweis: `Der Startwert fehlt: Vorne steht \\(a = ${a}\\) als Faktor.` };
+        if (termGleich(t, `${a}*t^${b}`, ['t'])) return { ok: false, hinweis: '\\(t\\) gehört in den Exponenten, \\(b\\) ist die Basis: \\(a \\cdot b^t\\).' };
+        if (termGleich(t, `${a}*${1 + p}^t`, ['t']) || termGleich(t, `${a}*${p}^t`, ['t']) || termGleich(t, `${a}*${p / 100}^t`, ['t'])) return { ok: false, hinweis: `Als Basis steht der Wachstumsfaktor \\(b = ${zahlTex(b, 4)}\\), nicht die Prozentzahl.` };
         return { ok: false, hinweis: 'Form: \\(f(t) = a \\cdot b^t\\)' };
       },
-      tipps: ['\\(f(t) = a \\cdot b^t\\)'],
+      tipps: ['\\(f(t) = a \\cdot b^t\\)', `Setze \\(a = ${a}\\) und \\(b = ${zahlTex(b, 4)}\\) ein.`],
       loesung: `\\(f(t) = ${a} \\cdot ${zahlTex(b, 4)}^t\\)`, loesungWert: true, zusammenfassung: () => `\\(f(t) = ${a} \\cdot ${zahlTex(b, 4)}^t\\)`,
     }),
     wert: () => ({
@@ -76,9 +79,11 @@ export function neueAufgabe(stufe) {
         if (Math.abs(v - wert) <= Math.max(0.51 * 10 ** -sz.rund, wert * 0.001)) return { ok: true };
         if (Math.abs(v - a * b * t1) < wert * 0.01) return { ok: false, hinweis: `Nicht mal ${t1}, sondern „hoch ${t1}“.` };
         if (Math.abs(v - a * b ** (t1 - 1)) < wert * 0.002) return { ok: false, hinweis: 'Ein Schritt zu wenig – setze genau \\(t = ' + t1 + '\\) ein.' };
+        if (Math.abs(v - (a * b) ** t1) < Math.abs((a * b) ** t1) * 0.002) return { ok: false, hinweis: `Erst \\(${zahlTex(b, 4)}^{${t1}}\\) ausrechnen, dann mal ${a} – nicht \\((${a} \\cdot ${zahlTex(b, 4)})^{${t1}}\\).` };
+        if (Math.abs(v - a * (1 + (sz.art === '+' ? 1 : -1) * p / 100 * t1)) < wert * 0.002) return { ok: false, hinweis: `Die ${dezText(p)} % beziehen sich jedes Mal auf den neuen Bestand – das ist kein lineares Wachstum.` };
         return { ok: false, hinweis: `Setze \\(t = ${t1}\\) in \\(f(t)\\) ein.` };
       },
-      tipps: [`\\(f(${t1}) = ${a} \\cdot ${zahlTex(b, 4)}^{${t1}}\\)`],
+      tipps: [`\\(f(${t1}) = ${a} \\cdot ${zahlTex(b, 4)}^{${t1}}\\)`, `Erst \\(${zahlTex(b, 4)}^{${t1}}\\) mit dem Taschenrechner, dann mal ${a}. Runde erst ganz am Ende.`],
       loesung: `\\(f(${t1}) \\approx ${zahlTex(wert, sz.rund)}\\)`, loesungWert: true, zusammenfassung: () => `\\(f(${t1}) \\approx ${zahlTex(wert, sz.rund)}\\)`,
     }),
     zeit: () => ({
