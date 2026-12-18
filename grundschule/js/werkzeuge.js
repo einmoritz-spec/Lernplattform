@@ -433,8 +433,8 @@ function nachbarnTabelle(D, cls = "nb", sp = null) {
   return `<table class="${cls}${sp ? " fokus" : ""}"><thead><tr><th class="nb-e"></th>${kopf}</tr></thead><tbody>${zeilen}</tbody></table>`;
 }
 function nachbarnDruck(D, sp = null) {
-  const css = `@page{size:A4 landscape;margin:7mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{margin:0;font-family:Nunito,Arial,sans-serif;color:#1e2633}
+  const css = `@page{size:A4 landscape;margin:0}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;padding:7mm;font-family:Nunito,Arial,sans-serif;color:#1e2633}
 h1{font-size:14pt;margin:0 0 .5mm}.leg{font-size:8.5pt;margin:0 0 2.5mm;display:flex;gap:6mm;align-items:center;color:#444}
 .leg i{display:inline-block;width:4.2mm;height:4.2mm;vertical-align:-1mm;margin-right:1.5mm}
 table{border-collapse:collapse;width:calc(100% - 16mm);table-layout:fixed}th,td{border:.25mm solid #222;padding:0}
