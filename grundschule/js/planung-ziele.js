@@ -305,7 +305,7 @@
       for (const g of LP.gruppen) for (const b of g.bloecke) for (const x of b.ziele) if (!meta.quelle && vergleich(x.t).replace(/^können /, "") === ziel) lpUebernehmen(g, b, x);
     }
     const el = document.createElement("div"); el.className = "zw"; el.style.setProperty("--f", `var(--${fach})`);
-    el.innerHTML = `<div class="zw-grund"></div><aside class="zw-feld" role="dialog" aria-label="Lernziel-Werkstatt"><div class="zw-kopf"><b>${esc(o.titel || "Lernziel")}</b><button class="zw-x" data-tip="Schließen">${IC.weg}</button></div><div class="zw-rumpf"></div>
+    el.innerHTML = `<div class="zw-grund"></div><aside class="zw-feld" role="dialog" aria-label="Lernziel-Werkstatt"><div class="zw-kopf"><b>${esc(o.titel || "Lernziel")}</b>${SM.beispiele[fach] ? `<button class="zw-bsp-k" data-bsp ${SEM() ? "" : "hidden"}>Beispiele</button>` : ""}<button class="zw-x" data-tip="Schließen">${IC.weg}</button></div><div class="zw-rumpf"></div>
       <div class="zw-fuss"><button class="pl-knopf" data-zu>Abbrechen</button><button class="pl-knopf haupt" data-ok>Übernehmen</button></div></aside>`;
     document.body.append(el);
     requestAnimationFrame(() => el.classList.add("auf"));
@@ -400,6 +400,7 @@
       + (SEM() ? sLink(SM.komponenten.buch, SM.komponenten.seite, SM.komponenten.tip) : sLink("tlgus", MITFAKTOR(fach) ? "177" : "176", MITFAKTOR(fach) ? "Blumberg: Lernzielformulierung im Sachunterricht" : "Mager: Tätigkeit, Bedingungen, Beurteilungsmaßstab"));
     const zeichne = () => {
       const c = pr(), sem = SEM();
+      const PZ = sem ? SM.platz[fach] || {} : {}; // Platzhalter: wörtliche Teile aus den Seminar-Beispielen
       const lpBed = LP.bed.filter(x => passtStufe(x.stufe, o.klasse));
       const modusSeg = `<span class="pl-seg zw-seg zw-rechts">${["sem", "uni"].map(k => `<button data-modus="${k}" class="${modus() === k ? "an" : ""}" data-tip="${esc(SM.modus[k].tip)}">${esc(SM.modus[k].name)}</button>`).join("")}</span>`;
       const subjJetzt = norm(teile.subj).replace(/ (können|kann)$/i, "");
@@ -411,17 +412,17 @@
       const plusKnopf = (k, b) => `<button class="zw-chip" data-plus="${k}" data-wert="${esc(b)}">${esc(b)}</button>`;
       const bedQual = sem
         ? `<div class="zw-zwei">
-          <section class="zw-b"><h4>Bedingung <small>womit? wodurch?</small>${ntLink("Bedingungskomponenten")}</h4>${feld("bed", "")}
+          <section class="zw-b"><h4>Bedingung <small>womit? wodurch?</small>${ntLink("Bedingungskomponenten")}</h4>${feld("bed", PZ.bed || "")}
             <div class="zw-chips klein">${lpBed.map(x => plusKnopf("bed", x.t)).join("")}${semChips(SM.nt.bed, "bed", ([b]) => plusKnopf("bed", b))}</div></section>
-          <section class="zw-b"><h4>Qualität <small>wie?</small>${ntLink("Qualitätskomponenten")}</h4>${feld("mass", "")}
+          <section class="zw-b"><h4>Qualität <small>wie?</small>${ntLink("Qualitätskomponenten")}</h4>${feld("mass", PZ.mass || "")}
             <div class="zw-chips klein">${semChips(SM.nt.qual, "qual", ([b]) => plusKnopf("mass", b))}</div></section>
         </div>` : null;
       const indemBsp = sem ? (SM.indem.bsp[fach] ? "z. B. " + SM.indem.bsp[fach] : "") : "z. B. die Tiere den Formen zuordnen und ihre Wahl begründen";
       const kompetenz = sem && !haupt ? `<section class="zw-b"><h4>Kompetenz${sLink(SM.kompetenz.buch, SM.kompetenz.seite, SM.kompetenz.tip)}</h4><div class="zw-chips">${SM.kompetenz.liste.map(([id, k, n]) => `<button class="zw-chip ${kompAn(id) ? "an" : ""}" data-komp="${id}" data-tip="${esc(n)}">${esc(k)}</button>`).join("")}</div></section>` : "";
       const fw = fach === "mathe" ? LP.fw.filter(x => passtStufe(x.stufe, o.klasse)) : [];
-      const was = `<section class="zw-b"><h4>Was <small>Inhalt</small></h4>${feld("inhalt", fach === "mathe" ? "z. B. Einmaleinsaufgaben" : "z. B. drei Überwinterungsformen")}${norm(teile.nach) ? `<div class="zw-nach"><span>nach dem Operator</span>${feld("nach", ", warum …")}</div>` : ""}
+      const was = `<section class="zw-b"><h4>Was <small>Inhalt</small></h4>${feld("inhalt", PZ.inhalt || (fach === "mathe" ? "z. B. Einmaleinsaufgaben" : "z. B. drei Überwinterungsformen"))}${norm(teile.nach) ? `<div class="zw-nach"><span>nach dem Operator</span>${feld("nach", ", warum …")}</div>` : ""}
           ${fw.length ? `<div class="zw-fw"><span data-tip="${esc(LZ.mathe.fachwortschatz.tip)}">Fachwortschatz</span>${fw.map(x => `<button class="zw-chip" data-fw="${esc(x.t)}">${esc(x.t)}</button>`).join("")}</div>` : ""}</section>`;
-      const tun = `<section class="zw-b"><h4>Tun <small>Operator</small></h4>${feld("op", fach === "schulgarten" ? "z. B. Freude empfinden" : "z. B. unterscheiden")}<div class="zw-ops">${sem && haupt ? "" : opsBlock()}</div></section>`;
+      const tun = `<section class="zw-b"><h4>Tun <small>Operator</small></h4>${feld("op", PZ.op || (fach === "schulgarten" ? "z. B. Freude empfinden" : "z. B. unterscheiden"))}<div class="zw-ops">${sem && haupt ? "" : opsBlock()}</div></section>`;
       const indem = `<section class="zw-b"><h4>Woran man es sieht <small>, ${esc(indemKopf(teile))}…</small>${sem ? sLink(SM.indem.buch, SM.indem.seite, "Beispiel einer Zielformulierung mit „indem“ (Startseminar Deutsch)") : MITFAKTOR(fach) ? sLink("tlgus", "178", "„indem“ als Formulierungshilfe") : ""}</h4>${feld("indem", indemBsp)}</section>`;
       const diff = `<section class="zw-b"><h4>Differenzierung ${sLink("tlgus", "175", "zielgleich/zieldifferent")}</h4>
           <div class="pl-seg zw-seg"><button data-diff="0" class="${meta.diff.an ? "" : "an"}">zielgleich</button><button data-diff="1" class="${meta.diff.an ? "an" : ""}">zieldifferent</button></div>
@@ -459,6 +460,16 @@
       if (!norm(t.op)) h = h.replace(/\.$/, ` ${leer("op")}.`);
       return h;
     };
+    /* Beispiele der Seminare (wörtlich, nur zum Ansehen) */
+    const beispiele = knopf => {
+      const B = SM.beispiele[fach]; if (!B) return;
+      const altP = document.querySelector(".zw-bsp"); if (altP) { altP.remove(); knopf.classList.remove("an"); return; }
+      knopf.classList.add("an");
+      const p = document.createElement("div"); p.className = "zw-bsp";
+      p.innerHTML = B.map(b => `<section><h5>${esc(b.titel)}${b.lb ? `<small>${esc(b.lb)}</small>` : ""}${sLink(b.buch, b.seite, b.q)}</h5>
+        ${b.hz.map(h => `<p class="hz">${esc(h)}</p>`).join("")}${b.zusatz ? `<p class="zs">${esc(b.zusatz)}</p>` : ""}${b.tz.map(t => `<p>${esc(t)}</p>`).join("")}</section>`).join("");
+      $(".zw-kopf", el).after(p);
+    };
     const vorschauNeu = () => { $(".zw-satz", el).innerHTML = vorschau(teile); $(".zw-pruef", el).innerHTML = pruefHtml(pr()); };
     zeichne();
     const zu = () => { if (modus() !== modusStart) o.beiModus?.(); el.classList.remove("auf"); setTimeout(() => el.remove(), 180); document.removeEventListener("keydown", taste, true); };
@@ -471,10 +482,11 @@
     });
     const umschalten = (feldName, wert) => { const l = meta[feldName] || []; meta[feldName] = l.includes(wert) ? l.filter(x => x !== wert) : [...l, wert]; };
     el.addEventListener("click", e => {
-      const z = e.target.closest("[data-subj],[data-form],[data-modus],[data-komp],[data-semalle],[data-lpf],[data-lb],[data-op],[data-opm],[data-plus],[data-fw],[data-dim],[data-ab],[data-kb],[data-pk],[data-leitidee],[data-faktor],[data-dah],[data-lbue],[data-daw],[data-th],[data-qa],[data-diff],[data-lp],[data-qweg],[data-zu],[data-ok],.zw-x,.zw-grund");
+      const z = e.target.closest("[data-bsp],[data-subj],[data-form],[data-modus],[data-komp],[data-semalle],[data-lpf],[data-lb],[data-op],[data-opm],[data-plus],[data-fw],[data-dim],[data-ab],[data-kb],[data-pk],[data-leitidee],[data-faktor],[data-dah],[data-lbue],[data-daw],[data-th],[data-qa],[data-diff],[data-lp],[data-qweg],[data-zu],[data-ok],.zw-x,.zw-grund");
       if (!z) return;
       const d = z.dataset;
       if (z.matches(".zw-x,.zw-grund,[data-zu]")) { zu(); return; }
+      if ("bsp" in d) { beispiele(z); return; }
       if ("ok" in d) {
         const s = norm(teile.inhalt) || norm(teile.op) || norm(teile.nach) ? satz(teile) : ""; meta.teile = { ...teile };
         try {
@@ -486,7 +498,7 @@
       if (d.subj) { teile.subj = d.subj; if (SEM()) teile.form = "k"; }
       else if (d.form) { teile.form = d.form; if (d.form !== "s" && !norm(teile.subj)) teile.subj = semSubj(); }
       else if (d.modus) {
-        lsSetz("gsp.planung.zielmodus", d.modus);
+        lsSetz("gsp.planung.zielmodus", d.modus); const bk = $("[data-bsp]", el); if (bk) { bk.hidden = d.modus !== "sem"; if (bk.hidden) { document.querySelector(".zw-bsp")?.remove(); bk.classList.remove("an"); } }
         if (d.modus === "sem") { if (teile.form === "i") teile.form = "k"; if (!SM.subj.liste.includes(norm(teile.subj))) teile.subj = semSubj(); }
         else { if (teile.form === "s") teile.form = "k"; if (EINZAHL(teile.subj) || !norm(teile.subj)) teile.subj = "Die Kinder"; }
       }

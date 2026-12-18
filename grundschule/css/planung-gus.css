@@ -556,3 +556,15 @@
 .pe-mf .pl-s{margin-left:auto}
 @media (max-width:900px){.pe-sem{grid-template-columns:1fr}}
 @media (max-width:600px){.pe-h small{display:none}.pe-pv>div:last-child{grid-column:1/-1}.pe-pv{grid-template-columns:1fr 1fr}.pe-pv .pe-sache{grid-column:1/-1;order:-1;min-height:0;padding:10px}.pe-kl .z{grid-template-columns:1fr;gap:2px}.pe-tab th:nth-child(2){width:64px}.pe-tab th:nth-child(4){width:0}.pe-ln{font-size:0}}
+/* Beispiele der Seminare im Lernziel-Fenster */
+.zw-bsp-k{border:0;background:none;font:800 12.5px Nunito,sans-serif;color:var(--hell);cursor:pointer;padding:4px 8px;border-radius:7px}
+.zw-bsp-k:hover,.zw-bsp-k.an{color:var(--f);background:color-mix(in srgb,var(--f) 10%,var(--karte))}
+.zw-bsp{max-height:42vh;overflow:auto;margin:0 18px 10px;padding:4px 14px 8px;background:var(--karte);border-radius:12px;box-shadow:inset 0 0 0 1px var(--linie)}
+.zw-bsp section{padding:8px 0;border-top:1px solid var(--linie)}
+.zw-bsp section:first-child{border-top:0}
+.zw-bsp h5{display:flex;align-items:baseline;gap:8px;margin:0 0 4px;font-size:13px;font-weight:800}
+.zw-bsp h5 small{font-weight:700;color:var(--hell);font-size:11.5px}
+.zw-bsp h5 .pl-s{margin-left:auto}
+.zw-bsp p{margin:2px 0;font-size:13px;line-height:1.4;color:var(--grau)}
+.zw-bsp p.hz{font-weight:800;color:var(--tinte)}
+.zw-bsp p.zs{font-style:italic}
