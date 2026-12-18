@@ -23,7 +23,8 @@ Sach-, Methoden-, Selbst- und Sozialkompetenz sind nicht nur für die Grundschul
 #### th10-m-g1 | Lernkompetenzen | 5 | 7
 Alle Unterrichtsfächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen, die zentrale Bedeutung für die erfolgreiche Bewältigung von Anforderungen in der Schule haben. Lernkompetenzen umfassen Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt werden. Sie werden, abgestimmt im Verbund mit anderen Unterrichtsfächern der Grundschule, langfristig entwickelt.
 Aus der Sicht des Mathematikunterrichts werden im Folgenden Lernkompetenzen herausgestellt, die in allen Lernbereichen dieses Unterrichtsfachs zu fördern sind:
-Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz, indem er
+[Methodenkompetenz – effizient lernen]
+Der Schüler entwickelt Methodenkompetenz, indem er
 - mathematische Aufgabenstellungen sachgerecht analysiert,
 - Arbeitsschritte und Lösungsstrategien plant und umsetzt,
 - Informationen aus Bildern, Darstellungen und Texten von Print- und elektronischen Medien
@@ -32,7 +33,8 @@ Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz
 - Lern-, Veranschaulichungs- und Arbeitsmittel sachgerecht auswählt und nutzt (wie Lernspiele,
 Software, Mess- und Zeichengeräte),
 - Arbeitsergebnisse und Lösungswege nach vereinbarten Regeln präsentiert (wie Verständlichkeit, Anschaulichkeit).
-Selbst- und Sozialkompetenz - selbstregulierend und miteinander lernen Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er
+[Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen]
+Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er
 - sich zielstrebig Arbeits- und Verhaltensziele setzt und diese ausdauernd erfüllt,
 - eigene Lernfortschritte bezogen auf das Lernergebnis und den Lernprozess sowie das eigene Verhalten einschätzt (wie Richtigkeit, Effektivität des Herangehens, Selbstständigkeit, Sorgfalt, Zielstrebigkeit, Anstrengungsbereitschaft, Fleiß, Disziplin, Mitarbeit, Kooperation),
 - seine Arbeiten kontrolliert, korrigiert und bewertet,

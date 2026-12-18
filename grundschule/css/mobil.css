@@ -84,6 +84,8 @@
   .text.spalten{columns:auto}
   .lp-tl,.lp-zwei{display:block}
   .lp-zwei>.lp-b+.lp-b,.lp-tl .lp-liste{margin-top:10px}
+  .lp-zwei>.lp-zk{display:none}
+  .lp-zwei>.lp-b[data-st]::before{content:attr(data-st);display:block;font-size:11px;font-weight:800;color:var(--akzent);letter-spacing:.04em;text-transform:uppercase;padding-bottom:4px;border-bottom:2px solid var(--akzent-hell);margin-bottom:6px}
   .lp-raster.n3{grid-template-columns:repeat(2,minmax(0,1fr))}
   .lp-blatt{padding:4px 24px 8px}
   .arb-rahmen.mit-detail{grid-template-columns:150px minmax(0,1fr) 340px}
@@ -299,3 +301,17 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   .text ul.fehler-karten,.text ul.diff-karten,.lp-laender{grid-template-columns:1fr}
 }
 @media (max-width:380px){.th-reiter a,.thema-kopf.klein .th-reiter a{font-size:13px;padding:11px 5px}}
+/* Lehrplan-Übersicht und Bereichsseite am Handy */
+@media (max-width:760px){
+  .lpu-raster{grid-template-columns:minmax(0,1fr)!important}
+  .lpu .lp-kopf .rechts{flex-wrap:wrap}
+  .lpu-leg{display:none}
+  .lpu-rand{gap:6px}.lpu-rand a{padding:6px 11px;font-size:13px}
+  .lp-kopf .lp-stw{order:-1}
+  .lp-stw a{padding:4px 9px}
+  details.lp-ziel>summary{padding:11px 14px;flex-wrap:wrap;gap:4px 10px}
+  .lp-zv{display:none}
+  .lp-zp{margin-left:auto}
+  .lp-zi{padding:0 14px 12px}
+  .lp-b.lp-beide{margin-left:-8px;margin-right:-8px;padding-left:8px;padding-right:8px}
+}

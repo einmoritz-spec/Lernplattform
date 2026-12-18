@@ -16,14 +16,16 @@ apa_url: https://www.schulportal-thueringen.de/lehrplaene
 Alle Unterrichtsfächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen , die zentrale Bedeutung für die erfolgreiche Bewältigung von Anforderungen in der Schule haben. Lernkompetenzen umfassen Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt werden und daher von der Sachkompetenz nicht zu lösen sind. In ihrer grundsätzlichen Funktion sind die Lernkompetenzen fachunabhängig und stellen ein gemeinsames (überfachliches) Anliegen aller Unterrichtsfächer der Grundschule dar. In der Grundschule werden Lernkompetenzen an konkreten Inhalten und Themen von greifbarer aktueller Bedeutsamkeit für den Schüler und mit Hilfe von Erfahrungen in seinem realen Umfeld erworben.
 Für die Entwicklung von Lernkompetenzen ist die fachspezifische Ausdifferenzierung der Schülertätigkeiten bedeutsam, die durch Aufgaben unter Verwendung geeigneter Operatoren angeregt werden.
 Im Fach Schulgarten erfahren die Lernkompetenzen die nachfolgende fachspezifische Ausprägung:
-Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz, indem er:
+[Methodenkompetenz – effizient lernen]
+Der Schüler entwickelt Methodenkompetenz, indem er:
 - Aufgabenstellungen sachgerecht analysiert,
 - Arbeitsschritte für das Gärtnern plant und umsetzt,
 - Gestaltungsaufgaben mit Pflanzen löst,
 - Informationen zur Pflanzen- und Tierwelt aus Bildern, Darstellungen und Texten von Print- und elektronischen Medien zielgerichtet beschafft, entnimmt und nutzt,
 - gärtnerische Arbeitsmittel sachgerecht auswählt und nutzt,
 - Ergebnisse und Lösungswege verständlich präsentiert.
-Selbst- und Sozialkompetenz - selbstregulierend und miteinander lernen Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er:
+[Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen]
+Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er:
 - ehrgeizig und ausdauernd Arbeits- und Verhaltensziele im Schulgarten setzt und erfüllt,
 - sachgerecht und sorgfältig die gärtnerische Arbeit unter Beachtung der vorgesehenen Lernzeit gestaltet,
 - eigene Lernfortschritte bezogen auf das Lernergebnis und den Lernprozess sowie das eigene Verhalten einschätzt (wie Mitarbeit, Fleiß, Disziplin, Kooperation, Selbstständigkeit, Anstrengungsbereitschaft, Gründlichkeit),

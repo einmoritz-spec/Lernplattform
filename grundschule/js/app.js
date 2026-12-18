@@ -768,7 +768,7 @@ function knotenInhalt(k) {
   if (B.some(x => /Schuleingangsphase$|Klassenstufe 4$|Klassenstufen 3\/4$/.test(x.t)) && !B.some(x => /·/.test(x.t)) && !B.some(x => (x.i || []).length || x.o)) {
     const sp = B.map(x => ({ x, s: blockSpalte(x.t) }));
     const hatS1 = sp.some(v => v.s === "s1"), hatS2 = sp.some(v => v.s === "s2");
-    return `<div class="lp-zwei">${hatS1 && hatS2 ? `<div class="lp-zk s1">Schuleingangsphase</div><div class="lp-zk s2">${esc((sp.find(v => v.s === "s2").x.t.match(/Klassenstufen? [\d/]+$/) || ["Klassenstufe 4"])[0])}</div>` : ""}${sp.map(({ x, s }) => `<div class="lp-b ${hatS1 && hatS2 ? s : "s0"}">${listeBox({ ...x, t: !(hatS1 && hatS2) ? x.t : s === "s0" ? x.t.replace(/ ?· ?Schuleingangsphase und Klassenstufe 4$|^Schuleingangsphase und Klassenstufe 4$/, "") : "" })}</div>`).join("")}</div>`;
+    return `<div class="lp-zwei">${hatS1 && hatS2 ? `<div class="lp-zk s1">Schuleingangsphase</div><div class="lp-zk s2">${esc((sp.find(v => v.s === "s2").x.t.match(/Klassenstufen? [\d/]+$/) || ["Klassenstufe 4"])[0])}</div>` : ""}${sp.map(({ x, s }, i) => `<div class="lp-b ${hatS1 && hatS2 ? s + (s === "s0" ? " lp-beide" : "") : "s0 st-" + s}"${hatS1 && hatS2 && s !== "s0" ? ` data-st="${s === "s1" ? "Schuleingangsphase" : esc((sp.find(v => v.s === "s2").x.t.match(/Klassenstufen? [\d/]+$/) || ["Klassenstufe 4"])[0])}"` : ""}>${hatS1 && hatS2 && s === "s0" && sp[i - 1]?.s !== "s0" ? LP_BEIDE : ""}${listeBox({ ...x, t: !(hatS1 && hatS2) ? x.t : s === "s0" ? x.t.replace(/ ?· ?Schuleingangsphase und Klassenstufe 4$|^Schuleingangsphase und Klassenstufe 4$/, "") : "" })}</div>`).join("")}</div>`;
   }
   // Lernsituationen u. Ä. (Abbildungen, nummerierte Aufträge): Fluss mit Zwischenüberschriften, Bilder schweben rechts
   if (B.some(x => (x.i || []).length || x.o)) {
@@ -792,7 +792,7 @@ function knotenInhalt(k) {
   const stufenHtml = g => {
     const s1 = g.stufen.some(v => v.s === "s1"), s2 = g.stufen.some(v => v.s === "s2"), beide = s1 && s2;
     const kopf = !g.pre ? "" : `<div class="lp-bt">${esc(g.pre)}${!beide && (s1 || s2) ? ` <span class="lp-stf">${s1 ? "Schuleingangsphase" : "Klassenstufe 4"}</span>` : ""}</div>`;
-    return `<div class="lp-stufen">${kopf}<div class="lp-zwei">${beide ? `<div class="lp-zk s1">Schuleingangsphase</div><div class="lp-zk s2">Klassenstufe 4</div>` : ""}${g.stufen.map(({ x, s }) => `<div class="lp-b ${beide ? s : "s0"}">${listeBox(x)}</div>`).join("")}</div></div>`;
+    return `<div class="lp-stufen${!beide && (s1 || s2) ? (s1 ? " st-s1" : " st-s2") : ""}">${kopf}<div class="lp-zwei">${beide ? `<div class="lp-zk s1">Schuleingangsphase</div><div class="lp-zk s2">Klassenstufe 4</div>` : ""}${g.stufen.map(({ x, s }, i) => `<div class="lp-b ${beide ? s + (s === "s0" ? " lp-beide" : "") : "s0"}"${beide && s !== "s0" ? ` data-st="${s === "s1" ? "Schuleingangsphase" : "Klassenstufe 4"}"` : ""}>${beide && s === "s0" && g.stufen[i - 1]?.s !== "s0" ? LP_BEIDE : ""}${listeBox(x)}</div>`).join("")}</div></div>`;
   };
   const raus = () => {
     if (lauf.length) { html += laufHtml(lauf); lauf = []; }
@@ -848,6 +848,84 @@ function lpSeiten(knoten) {
 function bereichKompakt(b) {
   return b.knoten.length >= 2 && b.knoten.every(k => k.bloecke.length <= 2 && !k.bloecke.some(x => x.t || (x.i || []).length || x.o) && k.bloecke.reduce((a, x) => a + lpLaenge(x), 0) < 900);
 }
+const LP_BEIDE = `<div class="lp-beide-l">Beide Stufen</div>`;
+const LP_RAND = /^(Grundlagen|Leistungseinsch|Anhang|Evaluation)/;
+const LP_ZIEL = /^(Lernausgangslagen?( und Ziel)?|Ziel und Lernausgangslage)$/;
+const LP_SZ = /^(Methoden-, )?Selbst- und Sozialkompetenz/;
+const LP_FW = /^Fachwortschatz/;
+// Stufe eines Blocktitels: s0 = beide, s1 = Schuleingangsphase, s2 = Klassenstufe 4 (bzw. 3/4)
+const lpStufe = t => /Schuleingangsphase und Klassenstufen? [\d/]+$/.test(t) ? "s0" : /Schuleingangsphase$/.test(t) ? "s1" : /Klassenstufen? (4|3\/4)$/.test(t) ? "s2" : "";
+function lpStatistik(k) {
+  const z = { n: 0, s0: 0, s1: 0, s2: 0 };
+  k.bloecke.forEach(x => {
+    if (LP_FW.test(x.t)) return;
+    const n = x.l.filter(i => !i.startsWith("\t")).length + (x.o || []).length;
+    z.n += n; const st = lpStufe(x.t || ""); if (st) z[st] += n;
+  });
+  return z;
+}
+const lpThemen = k => { const ts = [], ids = new Set(); (Z.rueck[k.id] || []).filter(passtLand).forEach(t => { if (!ids.has(t.fach + "/" + t.id)) { ids.add(t.fach + "/" + t.id); ts.push(t); } }); return ts; };
+// Bereichstitel „Leitidee Zahl und Operation“ → Oberzeile „Leitidee“, Titel „Zahl und Operation“
+const lpTeile = t => { const m = t.match(/^(Leitidee|Lernbereich|Kompetenzbereich)\s+(.+)$/); return m ? [m[1], m[2]] : ["", t]; };
+// Kopf-Knöpfe (Fassung, PDF, Quelle) – gleich auf Übersicht und Bereichsseite
+function lpKnoepfe(plan, land, key, varianten, seitenA, hatPdf) {
+  return `${varianten.length > 1 ? `<div class="lp-var">${varianten.map(v => `<a href="#/lehrplan/${v}/${land}" class="${v === key ? "aktiv" : ""}">${esc(Z.lp[land][v].fassung || v)}</a>`).join("")}</div>` : ""}
+    ${plan.pdf ? `<a class="kk" href="#" data-pdf="${land}|${key}|${seitenA || 1}" data-tip="Lehrplan als PDF"><svg viewBox="0 0 24 24"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8zM14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg></a>`
+      : `<button class="kk" id="pdfLaden" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "PDF hochladen (bleibt nur in diesem Browser)"}">${hatPdf ? ICON.haken : ICON.hoch}</button>`}
+    ${plan.url ? `<a class="kk" href="${esc(plan.url)}" target="_blank" rel="noopener" data-tip="Quelle im Netz"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>` : ""}`;
+}
+/* Übersicht eines Lehrplans: alle Bereiche als Karten, Grundlagen u. Ä. als schmale Leiste */
+function lpUebersicht(plan, key, land, alle, varianten, hatPdf) {
+  const basis = `#/lehrplan/${key}/${land}/`;
+  const gruppen = [];
+  alle.forEach(e => { let g = gruppen.find(x => x.g === e.g); if (!g) gruppen.push(g = { g: e.g, e: [] }); g.e.push(e); });
+  let rand = gruppen.filter(x => LP_RAND.test(x.g.stufe)), inhalt = gruppen.filter(x => !LP_RAND.test(x.g.stufe));
+  if (!inhalt.length) { inhalt = rand; rand = []; }
+  let balken = false;
+  const seiteVon = ks => { const s = lpSeiten(ks); return s ? `<span class="lpu-s">S. ${s.txt}</span>` : ""; };
+  const stat = (k, z) => {
+    const ts = lpThemen(k).length, st = z.s1 + z.s2 > 0, sum = z.s0 + z.s1 + z.s2;
+    if (st) balken = true;
+    if (!st && !z.n && !ts) return "";
+    return `<div class="lpu-m">${st ? `<span class="lpu-bar">${["s1", "s0", "s2"].map(s => z[s] ? `<i class="${s}" style="flex:${z[s]}"></i>` : "").join("")}</span>` : ""}${z.n ? `<span class="lpu-n">${z.n} ${z.n === 1 ? "Punkt" : "Punkte"}</span>` : ""}${ts ? `<span class="lpu-th">${ts} ${ts === 1 ? "Thema" : "Themen"}</span>` : ""}</div>`;
+  };
+  const karte = e => {
+    const [ober, titel] = lpTeile(e.kurz);
+    const ks = e.b.knoten, einer = ks.length === 1;
+    const zeilen = ks.map(k => {
+      const z = lpStatistik(k), href = `${basis}${k.id}`;
+      if (LP_ZIEL.test(k.titel) && !einer) return `<a class="lpu-ziel" href="${href}">${esc(k.titel)}<span>›</span></a>`;
+      if (einer) { const m = stat(k, z); return m ? `<a class="lpu-kb lpu-eins" href="${href}">${m}</a>` : ""; }
+      return `<a class="lpu-kb${LP_SZ.test(k.titel) ? " lpu-sz" : ""}" href="${href}"><b>${esc(k.titel)}</b>${stat(k, z)}</a>`;
+    }).join("");
+    return `<div class="lpu-karte"><a class="lpu-kk" href="${basis}${e.id}">${ober ? `<div class="lp-ober">${esc(ober)}</div>` : ""}<h2>${esc(titel)} ${seiteVon(ks)}</h2></a>${zeilen}</div>`;
+  };
+  const spalten = n => n <= 5 ? n : n % 3 === 0 ? 3 : n <= 8 ? 4 : 5;
+  const abschnitte = inhalt.map(x => `<section class="lpu-gruppe">${inhalt.length > 1 ? `<h2 class="lpu-gt">${esc(x.g.stufe)}</h2>` : ""}<div class="lpu-raster${x.e.length === 1 ? " lpu-breit" : ""}" style="--n:${spalten(x.e.length)}">${x.e.map(karte).join("")}</div></section>`).join("");
+  const leiste = rand.length ? `<div class="lpu-rand">${rand.map((x, i) => `${i === 0 || x.e.length > 1 ? `<span class="lpu-rl">${esc(x.g.stufe)}</span>` : ""}${x.e.map(e => `<a href="${basis}${e.id}">${esc(e.kurz)}${seiteVon(e.b.knoten)}</a>`).join("")}`).join("")}</div>` : "";
+  const leg = balken ? `<div class="lpu-leg"><span><i class="s1"></i>Schuleingangsphase</span><span><i class="s0"></i>beide</span><span><i class="s2"></i>Kl. 4</span></div>` : "";
+  const ein = inhalt.length === 1;
+  haupt().innerHTML = `<div class="seite lpu">
+    <div class="lp-kopf"><div class="lp-titel">${ein ? `<div class="lp-ober">${esc(plan.titel)}</div>` : ""}<h1>${esc(ein ? inhalt[0].g.stufe : plan.titel)}</h1></div>
+      <div class="rechts">${leg}${lpKnoepfe(plan, land, key, varianten, 1, hatPdf)}</div></div>
+    ${leiste}${abschnitte}
+    <div class="lp-fuss">${esc(plan.titel)} · ${esc(plan.stand)}${plan.lizenz ? " · " + esc(plan.lizenz) : ""}</div></div>`;
+  if ($("#pdfLaden")) $("#pdfLaden").onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern(land, key, f.files[0]); zeigeLehrplan(key, land); } f.value = ""; }; f.click(); };
+}
+/* Fachwortschatz-Blöcke für die Seitenspalte */
+function fwHtml(bl) {
+  return bl.map(x => {
+    const st = x.t.includes(" · ") ? x.t.split(" · ").slice(1).join(" · ") : "", s = lpStufe(st);
+    const flach = x.l.every(i => !i.startsWith("\t"));
+    const inh = flach ? `<div class="lp-chips">${x.l.map(i => i.startsWith("~ ") ? `<span class="fak">${fakText(i.slice(2))}</span>` : `<span>${fakText(i)}</span>`).join("")}</div>` : listeHtml(x.l);
+    return `<div class="lp-fw${s ? " st-" + s : ""}">${st ? `<div class="lp-nk">${esc(st)}</div>` : ""}${x.p.map(absatz).join("")}${inh}</div>`;
+  }).join("");
+}
+// Lernausgangslage und Ziel: Blöcke in Lehrplan-Reihenfolge (Einleitung – Fragen – Ziel)
+function zielInhalt(k) {
+  if (k.bloecke.some(x => (x.i || []).length || x.o)) return knotenInhalt(k);
+  return k.bloecke.map(x => `<div class="lp-b">${listeBox(x)}</div>`).join("");
+}
 async function zeigeLehrplan(key, land, ziel) {
   key ||= "mathe";
   let fach = key.split("~")[0];
@@ -872,24 +950,48 @@ async function zeigeLehrplan(key, land, ziel) {
     const [kurz, lang] = b.titel.includes(" | ") ? b.titel.split(" | ") : [b.titel, b.titel];
     alle.push({ id: `b${gi}-${bi}`, g, b, kurz, lang });
   }));
-  let akt = alle.find(e => e.id === ziel) || (ziel && alle.find(e => e.b.knoten.some(k => k.id === ziel))) || alle[0];
+  if (!ziel) { lpUebersicht(plan, key, land, alle, varianten, hatPdf); return; }
+  let akt = alle.find(e => e.id === ziel) || alle.find(e => e.b.knoten.some(k => k.id === ziel)) || alle[0];
   const basis = `#/lehrplan/${key}/${land}/`;
   const { b, g } = akt;
   const seiten = lpSeiten(b.knoten);
-  const knotenHtml = b.knoten.map(k => {
-    const ts = (Z.rueck[k.id] || []).filter(passtLand);
-    const themen = ts.length ? `<div class="themen">${ts.map(t => `<a href="#/thema/${t.fach}/${t.id}">${esc(t.titel)}</a>`).join("")}</div>` : "";
+  const kompakt = bereichKompakt(b);
+  // „Lernausgangslage und Ziel“ steht einzeilig und aufklappbar über dem Blatt
+  const zk = b.knoten.length > 1 && LP_ZIEL.test(b.knoten[0].titel) ? b.knoten[0] : null;
+  // Seitenspalte je Abschnitt: Fachwortschatz und verlinkte Themen
+  const teile = b.knoten.filter(k => k !== zk).map(k => {
+    const fw = k.bloecke.filter(x => LP_FW.test(x.t)), ts = lpThemen(k);
+    return { k, fw, ts, k2: fw.length ? { ...k, bloecke: k.bloecke.filter(x => !LP_FW.test(x.t)) } : k };
+  });
+  const mitNeben = !kompakt && teile.some(t => t.fw.length || t.ts.length), railTeile = [];
+  const knotenHtml = teile.map(({ k, fw, ts, k2 }) => {
     const titel = istPr ? prKopf(k.titel) : esc(k.titel);
     const gleich = b.knoten.length === 1 && (k.titel === akt.kurz || k.titel === akt.lang || akt.lang.endsWith(k.titel));
     const sl = gleich ? "" : lpSeitenLink(land, key, k);
-    return `<section class="lp-k" id="k-${k.id}">${gleich ? "" : `<h3>${titel}${sl}</h3>`}${knotenInhalt(k)}${themen}</section>`;
+    const themenLinks = ts.map(t => `<a href="#/thema/${t.fach}/${t.id}">${esc(t.titel)}</a>`).join("");
+    const neben = (fw.length ? `<div class="lp-nb"><div class="lp-nt">Fachwortschatz</div>${fwHtml(fw)}</div>` : "") + (ts.length ? `<div class="lp-nb lp-nth"><div class="lp-nt">Themen im Portal</div>${themenLinks}</div>` : "");
+    // breite Bildschirme: Spalte rechts neben dem Blatt (wechselt mit dem sichtbaren Abschnitt); schmal: unter dem Abschnitt
+    if (mitNeben) railTeile.push(`<div class="lp-rp" data-k="k-${k.id}">${neben ? `<div class="lp-rt">${titel}</div>${neben}` : ""}</div>`);
+    const inhalt = mitNeben ? `${knotenInhalt(k2)}${neben ? `<div class="lp-neben">${neben}</div>` : ""}`
+      : `${knotenInhalt(k2)}${ts.length ? `<div class="themen">${themenLinks}</div>` : ""}`;
+    return `<section class="lp-k" id="k-${k.id}">${gleich ? "" : `<h3>${titel}${sl}</h3>`}${inhalt}</section>`;
   }).join("");
+  const zielHtml = zk ? (() => {
+    const ps = zk.bloecke.flatMap(x => x.p), vor = (ps.find(t => /^Ziel/.test(t)) || ps[0] || zk.bloecke.flatMap(x => x.l)[0] || "").replace(/\{\{|\}\}|\*/g, "");
+    return `<details class="lp-ziel" id="k-${zk.id}"${ziel === zk.id ? " open" : ""}><summary><b>${esc(zk.titel)}</b><span class="lp-zv">${esc(vor)}</span>${lpSeitenLink(land, key, zk)}<svg class="lp-zp" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary><div class="lp-zi">${zielInhalt(zk)}</div></details>`;
+  })() : "";
+  // Stufen-Umschalter nur, wenn der Bereich Schuleingangsphase und Klassenstufe 4 getrennt ausweist
+  const titelAlle = b.knoten.flatMap(k => k.bloecke.map(x => x.t || ""));
+  const hatS1 = titelAlle.some(t => lpStufe(t) === "s1"), hatS2 = titelAlle.some(t => lpStufe(t) === "s2");
+  const kl = titelAlle.some(t => /Klassenstufen 3\/4$/.test(t)) ? "Kl. 3/4" : "Kl. 4";
+  let stufe = hatS1 && hatS2 ? ls.get("lpStufe", "alle") : "alle";
+  const stufenWahl = hatS1 && hatS2 ? `<div class="lp-var lp-stw">${[["s1", "Schuleingangsphase"], ["alle", "Beide"], ["s2", kl]].map(([v, t]) => `<a href="#" data-stufe="${v}" class="${v === stufe ? "aktiv" : ""}">${t}</a>`).join("")}</div>` : "";
   const unter = k => { const t = k.titel.includes(" · ") ? k.titel.split(" · ") : null; return t ? `<span class="uk">${esc(t[0].replace(/ (SOWI|NAWI|GEO|HIST|TE)/, ""))}</span> ${esc(t[1])}` : esc(k.titel.split(":")[0]); };
   let leiste = `<button class="einklapp aufklapp" data-tip="Seitenleiste">${ICON.rechts}</button>`, vorher = null;
-  alle.forEach((e, i) => {
+  leiste += `<div class="erste"><a href="${basis.slice(0, -1)}" class="eintrag lp-zur-ueb" data-seite="1">Übersicht</a><button class="einklapp zuklapp" data-tip="Einklappen">${ICON.links}</button></div>`;
+  alle.forEach(e => {
     if (e.g !== vorher) { leiste += `<div class="st">${esc(e.g.stufe)}</div>`; vorher = e.g; }
-    const a = `<a href="${basis}${e.id}" class="eintrag ${e === akt ? "aktiv" : ""}" data-seite="1">${esc(e.kurz)}</a>`;
-    leiste += i === 0 ? `<div class="erste">${a}<button class="einklapp zuklapp" data-tip="Einklappen">${ICON.links}</button></div>` : a;
+    leiste += `<a href="${basis}${e.id}" class="eintrag ${e === akt ? "aktiv" : ""}" data-seite="1">${esc(e.kurz)}</a>`;
     if (e === akt && e.b.knoten.length > 1) leiste += `<div class="unter lp-unter">${e.b.knoten.map(k => `<a href="#" data-ziel="k-${k.id}">${unter(k)}</a>`).join("")}</div>`;
   });
   haupt().innerHTML = `
@@ -899,25 +1001,29 @@ async function zeigeLehrplan(key, land, ziel) {
         <div class="lp-kopf">
           <div class="lp-titel"><div class="lp-ober">${esc(g.stufe)}</div>
             <h1>${esc(akt.lang)}${seiten ? `<a class="seite-link lp-sl" href="#" data-pdf="${land}|${key}|${seiten.txt}" data-tip="Im Lehrplan markieren">S. ${seiten.txt}</a>` : ""}</h1></div>
-          <div class="rechts">
-            ${varianten.length > 1 ? `<div class="lp-var">${varianten.map(v => `<a href="#/lehrplan/${v}/${land}" class="${v === key ? "aktiv" : ""}">${esc(Z.lp[land][v].fassung || v)}</a>`).join("")}</div>` : ""}
-            ${plan.pdf ? `<a class="kk" href="#" data-pdf="${land}|${key}|${seiten?.a || 1}" data-tip="Lehrplan als PDF"><svg viewBox="0 0 24 24"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8zM14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg></a>`
-              : `<button class="kk" id="pdfLaden" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "PDF hochladen (bleibt nur in diesem Browser)"}">${hatPdf ? ICON.haken : ICON.hoch}</button>`}
-            ${plan.url ? `<a class="kk" href="${esc(plan.url)}" target="_blank" rel="noopener" data-tip="Quelle im Netz"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>` : ""}
-          </div></div>
+          <div class="rechts">${stufenWahl}${lpKnoepfe(plan, land, key, varianten, seiten?.a, hatPdf)}</div></div>
         ${b.text.map(t => `<p class="lp-intro">${esc(t)}</p>`).join("")}
-        <div class="lp-blatt ${bereichKompakt(b) ? "kompakt" : ""}">${knotenHtml}</div>
+        ${zielHtml}
+        ${knotenHtml ? `<div class="lp-blattrahmen ${mitNeben ? "hat-neben" : ""}"><div class="lp-blatt ${kompakt ? "kompakt" : ""} ${stufe !== "alle" ? "nur-" + stufe : ""}" id="lpBlatt">${knotenHtml}</div>${mitNeben ? `<aside class="lp-rail ${stufe !== "alle" ? "nur-" + stufe : ""}" id="lpRail">${railTeile.join("")}</aside>` : ""}</div>` : ""}
         <div class="lp-fuss">${esc(plan.titel)} · ${esc(plan.stand)}${plan.lizenz ? " · " + esc(plan.lizenz) : ""}</div>
       </div></div>`;
+  $$(".lp-stw a").forEach(a => a.onclick = ev => {
+    ev.preventDefault(); stufe = a.dataset.stufe; ls.set("lpStufe", stufe);
+    $$(".lp-stw a").forEach(x => x.classList.toggle("aktiv", x === a));
+    [$("#lpBlatt"), $("#lpRail")].filter(Boolean).forEach(bl => { bl.classList.remove("nur-s1", "nur-s2"); if (stufe !== "alle") bl.classList.add("nur-" + stufe); });
+    lpAusgleich();
+  });
   const wrap = $("#mitLeiste"), lst = $("#leiste");
   lst.onclick = ev => {
     const z = ev.target.closest("[data-ziel]");
-    if (z) { ev.preventDefault(); document.getElementById(z.dataset.ziel)?.scrollIntoView({ behavior: "smooth" }); return; }
+    if (z) { ev.preventDefault(); const el = document.getElementById(z.dataset.ziel); if (el?.tagName === "DETAILS") el.open = true; el?.scrollIntoView({ behavior: "smooth" }); return; }
     if (ev.target.closest(".zuklapp, .aufklapp")) { Z.leisteZu = !wrap.classList.contains("zu"); wrap.classList.toggle("zu", Z.leisteZu); ls.set("leisteZu", Z.leisteZu); setTimeout(lpAusgleich, 260); }
   };
   lpAusgleich(); document.fonts?.ready.then(lpAusgleich);
   // Unterpunkt des sichtbaren Knotens hervorheben
-  const ua = $$(".lp-unter a", lst);
+  const ua = $$(".lp-unter a", lst), rail = $("#lpRail");
+  const zeigeRail = id => { const pn = rail && rail.querySelector(`.lp-rp[data-k="${id}"]`); if (pn && !pn.classList.contains("an")) $$(".lp-rp", rail).forEach(x => x.classList.toggle("an", x === pn)); };
+  if (rail) zeigeRail((ziel && rail.querySelector(`.lp-rp[data-k="k-${ziel}"]`) ? "k-" + ziel : rail.firstElementChild?.dataset.k));
   if (ua.length) {
     beobachter?.disconnect();
     const sicht = new Map();
@@ -925,6 +1031,7 @@ async function zeigeLehrplan(key, land, ziel) {
       es.forEach(e => sicht.set(e.target.id, e.isIntersecting));
       const erst = b.knoten.map(k => "k-" + k.id).find(id => sicht.get(id));
       ua.forEach(a => a.classList.toggle("aktiv", a.dataset.ziel === erst));
+      if (erst) zeigeRail(erst);
     }, { rootMargin: "-185px 0px -55% 0px" });
     b.knoten.forEach(k => { const el = document.getElementById("k-" + k.id); if (el) beobachter.observe(el); });
   }

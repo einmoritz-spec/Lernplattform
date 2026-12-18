@@ -13,7 +13,8 @@ apa_url: https://www.schulportal-thueringen.de/lehrplaene
 ### Kompetenzentwicklung im Fach
 #### th26-m-g1 | Lernkompetenzen | 6 | 7
 Alle Unterrichtsfächer der Grundschule fördern die Entwicklung von Lernkompetenzen, die zentrale Bedeutung für schulisches Lernen haben. Lernkompetenzen umfassen über die Sachkompetenz hinaus Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt sind. Sie werden, abgestimmt im Verbund mit anderen Unterrichtsfächern der Grundschule, langfristig entwickelt. In allen Leitideen (Sachkompetenzen) dieses Unterrichtsfachs sind die folgenden Lernkompetenzbereiche zu fördern:
-Methodenkompetenz – effizient lernen Die Schülerinnen und Schüler entwickeln Methodenkompetenz, indem sie
+[Methodenkompetenz – effizient lernen]
+Die Schülerinnen und Schüler entwickeln Methodenkompetenz, indem sie
 - mathematische Aufgabenstellungen sachgerecht analysieren,
 - Arbeitsschritte und Lösungsstrategien planen und umsetzen,
 - Ergebnisse und Lösungswege beim Bearbeiten mathematischer Aufgaben angemessen darstellen,
@@ -21,7 +22,8 @@ Methodenkompetenz – effizient lernen Die Schülerinnen und Schüler entwickeln
 - Lern-, Veranschaulichungs- und Arbeitsmittel sachgerecht auswählen und gebrauchen (z. B. Mess- und Zeichengeräte, Apps),
 - Informationen aus Bildern, Darstellungen und Texten von Print- und digitalen Medien zielgerichtet beschaffen, entnehmen und nutzen sowie Informationen und Daten selbst erheben und aufbereiten,
 - Arbeitsergebnisse und Lösungswege nach vereinbarten Regeln und Kriterien (z. B. Verständlichkeit, Anschaulichkeit) präsentieren.
-Selbst- und Sozialkompetenz - selbstregulierend und miteinander lernen Die Schülerinnen und Schüler entwickeln Selbst- und Sozialkompetenz, indem sie
+[Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen]
+Die Schülerinnen und Schüler entwickeln Selbst- und Sozialkompetenz, indem sie
 - sich zielstrebig Lern- und Verhaltensziele setzen und diese ausdauernd erfüllen,
 - eigene Lernfortschritte bezogen auf das Lernergebnis und den Lernprozess sowie das eigene Verhalten einschätzen (wie Richtigkeit, Effektivität des Vorgehens, Selbstständigkeit, Sorgfalt, Zielstrebigkeit, Anstrengungsbereitschaft, Fleiß, Disziplin, Mitarbeit, Kooperation),
 - das Lernergebnis und den Lernprozess ggf. korrigieren, dabei die Notwendigkeit des Fragens einschätzen und Fragen angemessen formulieren,
@@ -39,40 +41,48 @@ Für den Mathematikunterricht erfolgen die Zielformulierungen zur Sachkompetenz 
 - Raum und Form sowie
 - Daten und Zufall.
 #### th26-m-g2 | Fachspezifische Kompetenzen | 7 | 9
-Bildungsauftrag des Faches Mathematik Im Mathematikunterricht der Grundschule werden die vorschulischen mathematischen Erfahrungen der Kinder aufgegriffen, vertieft, systematisiert und erweitert. Der Unterricht zielt darauf, grundlegende mathematische Kompetenzen als Basis für das Mathematiklernen in den weiterführenden Schulen sowie für die lebenslange Auseinandersetzung mit mathematischen Anforderungen des täglichen Lebens auf- und auszubauen.
+[Bildungsauftrag des Faches Mathematik]
+Im Mathematikunterricht der Grundschule werden die vorschulischen mathematischen Erfahrungen der Kinder aufgegriffen, vertieft, systematisiert und erweitert. Der Unterricht zielt darauf, grundlegende mathematische Kompetenzen als Basis für das Mathematiklernen in den weiterführenden Schulen sowie für die lebenslange Auseinandersetzung mit mathematischen Anforderungen des täglichen Lebens auf- und auszubauen.
 Entlang der Leitideen setzen sich die Schülerinnen und Schüler mit den mathematischen Inhalten auseinander (vgl. 2). Dabei werden inhalts- und prozessbezogene mathematische Kompetenzen im Verbund miteinander (weiter-)entwickelt.
 Aufbauend auf den Alltagserfahrungen und dem Vorwissen der Schülerinnen und Schüler sollen die mathematischen Inhalte im Zusammenspiel mit den prozessbezogenen mathematischen Kompetenzen verständig erarbeitet, gefestigt und vertieft werden. Ziel ist es, bei den Schülerinnen und Schülern mathematisches Wissen flexibel und mit Einsicht in vielfältige kontextbezogene Situationen anwendbar aufzubauen.
 Schülerinnen und Schüler erhalten bei passenden mathematischen Inhalten Gelegenheit, selbst problemlösend tätig zu werden, über Vorgehensweisen, mathematische Beziehungen und Zusammenhänge zu kommunizieren, mathematische Inhalte verschieden darzustellen und zu begründen, mathematische Sachverhalte zu modellieren sowie mit mathematischen Objekten und Werkzeugen zu arbeiten.
 Durch die Erschließung mathematischer Inhalte im Verbund mit den prozessbezogenen mathematischen Kompetenzen gilt es, bei den Schülerinnen und Schüler eine positive Einstellung und Grundhaltung zum Fach aufzubauen und Interesse an mathematischen Zusammenhängen zu wecken.
 Im Unterricht werden sowohl die Lernprozesse als auch die Lernergebnisse in den Blick genommen. Mit Fehlern und Präkonzepten wird konstruktiv umgegangen. Individuelle Lernwege werden ermöglicht.
-Der Lehrplan weist in Abstimmung mit den Bildungsstandards die inhalts- und prozessbezogenen mathematischen Kompetenzen aus, die Schülerinnen und Schüler am Ende von Klassenstufe erworben haben sollen. Diese Zielbeschreibungen stellen für eine Lehrkraft bei aller notwendigen Offenheit für individuelle, kindliche Lernprozesse einen klaren Perspektivrahmen dar. Bei Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf werden die Ziele des Lernprozesses sowie der zeitliche Rahmen entsprechend dem individuellen Lernstand angepasst.
-Prozessbezogene mathematische Kompetenzen Die prozessbezogenen mathematischen Kompetenzen werden im Verbund mit der Erschließung mathematischer Inhalte in der aktiven Auseinandersetzung erworben. Sie lassen sich für Schülerinnen und Schüler am Ende von Klassenstufe wie folgt konkretisieren (die Reihenfolge der Auflistung gibt keine Gewichtung vor) 6 :
-Mathematisch argumentieren Beim mathematischen Argumentieren entwickeln die Schülerinnen und Schüler ein Bewusstsein für strittige Fragen zu mathematischen Gegenständen und ein Bedürfnis, diese überzeugend aufzuklären. Hierzu hinterfragen und prüfen sie Aussagen ebenso wie sie Vermutungen und Begründungen zu mathematischen Zusammenhängen aufstellen. Das Spektrum reicht dabei vom beispielgebundenen Prüfen und Widerlegen von Vermutungen bis hin zum Nachvollziehen und Entwickeln von verallgemeinernden, inhaltlich-anschaulichen Überlegungen zu mathematischen Zusammenhängen.
+Der Lehrplan weist in Abstimmung mit den Bildungsstandards die inhalts- und prozessbezogenen mathematischen Kompetenzen aus, die Schülerinnen und Schüler am Ende von Klassenstufe 4 erworben haben sollen. Diese Zielbeschreibungen stellen für eine Lehrkraft bei aller notwendigen Offenheit für individuelle, kindliche Lernprozesse einen klaren Perspektivrahmen dar. Bei Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf werden die Ziele des Lernprozesses sowie der zeitliche Rahmen entsprechend dem individuellen Lernstand angepasst.
+[Prozessbezogene mathematische Kompetenzen]
+Die prozessbezogenen mathematischen Kompetenzen werden im Verbund mit der Erschließung mathematischer Inhalte in der aktiven Auseinandersetzung erworben. Sie lassen sich für Schülerinnen und Schüler am Ende von Klassenstufe 4 wie folgt konkretisieren (die Reihenfolge der Auflistung gibt keine Gewichtung vor) 6 :
+[Mathematisch argumentieren]
+Beim mathematischen Argumentieren entwickeln die Schülerinnen und Schüler ein Bewusstsein für strittige Fragen zu mathematischen Gegenständen und ein Bedürfnis, diese überzeugend aufzuklären. Hierzu hinterfragen und prüfen sie Aussagen ebenso wie sie Vermutungen und Begründungen zu mathematischen Zusammenhängen aufstellen. Das Spektrum reicht dabei vom beispielgebundenen Prüfen und Widerlegen von Vermutungen bis hin zum Nachvollziehen und Entwickeln von verallgemeinernden, inhaltlich-anschaulichen Überlegungen zu mathematischen Zusammenhängen.
 Die Schülerinnen und Schüler
 - hinterfragen mathematische Aussagen und prüfen diese auf Korrektheit,
 - stellen Vermutungen zu mathematischen Zusammenhängen auf,
 - formulieren Begründungen und vollziehen Begründungen anderer nach.
-Mathematisch kommunizieren Beim mathematischen Kommunizieren verständigen sich die Schülerinnen und Schüler mündlich oder auch schriftlich und mit Hilfe geeigneter Medien über mathematische Bearbeitungen, treffen darüber fachliche Absprachen und gehen inhaltlich aufeinander ein. Das Spektrum reicht vom Präsentieren, Beschreiben und strukturierten Darlegen eigener mathematischer Überlegungen bis hin zum verständlichen Erläutern von Zusammenhängen zwischen mathematischen Objekten und zum Nachvollziehen und kritischen Hinterfragen von Erläuterungen und Erklärungen anderer.
+[Mathematisch kommunizieren]
+Beim mathematischen Kommunizieren verständigen sich die Schülerinnen und Schüler mündlich oder auch schriftlich und mit Hilfe geeigneter Medien über mathematische Bearbeitungen, treffen darüber fachliche Absprachen und gehen inhaltlich aufeinander ein. Das Spektrum reicht vom Präsentieren, Beschreiben und strukturierten Darlegen eigener mathematischer Überlegungen bis hin zum verständlichen Erläutern von Zusammenhängen zwischen mathematischen Objekten und zum Nachvollziehen und kritischen Hinterfragen von Erläuterungen und Erklärungen anderer.
 Die Schülerinnen und Schüler
 - beschreiben und erklären (auch unter Nutzung geeigneter Medien) Überlegungen zu mathematischen Sachverhalten, Lösungswege und Ergebnisse adressatengerecht,
 - erläutern mathematische Zusammenhänge,
 - vollziehen Lösungen und Lösungswege anderer nach, hinterfragen und entwickeln diese gemeinsam weiter.
-Probleme mathematisch lösen Die Schülerinnen und Schüler bearbeiten mathematische Aufgabenstellungen, die mit vorhandenen Kenntnissen und Fähigkeiten nicht routiniert gelöst werden können. Das Spektrum an Kompetenzen reicht vom Erkennen mathematischer Probleme und dem kreativen Entwickeln neuartiger Lösungsideen über das Auswählen geeigneter heuristischer Strategien und Hilfsmittel bis hin zum kritischen Reflektieren und Adaptieren der Lösungszugänge. Geeignete Heurismen sind vor allem das systematische Probieren, das Nutzen von Analogien oder das Rückwärtsarbeiten, das Erstellen von Skizzen und das Nutzen von Tabellen.
+[Probleme mathematisch lösen]
+Die Schülerinnen und Schüler bearbeiten mathematische Aufgabenstellungen, die mit vorhandenen Kenntnissen und Fähigkeiten nicht routiniert gelöst werden können. Das Spektrum an Kompetenzen reicht vom Erkennen mathematischer Probleme und dem kreativen Entwickeln neuartiger Lösungsideen über das Auswählen geeigneter heuristischer Strategien und Hilfsmittel bis hin zum kritischen Reflektieren und Adaptieren der Lösungszugänge. Geeignete Heurismen sind vor allem das systematische Probieren, das Nutzen von Analogien oder das Rückwärtsarbeiten, das Erstellen von Skizzen und das Nutzen von Tabellen.
 Die Schülerinnen und Schüler
 - entwickeln Lösungsideen zu Aufgaben, zu denen bislang keine Lösungsroutinen bekannt sind,
 - entwickeln Lösungsstrategien (z. B. systematisches Probieren, Analogien nutzen), wählen heuristische Hilfsmittel aus und nutzen diese (z. B. Tabellen),
 - überdenken Vorgehensweisen und passen diese gegebenenfalls an.
-Mathematisch modellieren Beim mathematischen Modellieren geht es um das Lösen eines Sachproblems mit Hilfe der Mathematik, das einen Bezug zur Realität der Schülerinnen und Schüler aufweist und das eine Auseinandersetzung mit dem Kontext erfordert. Von besonderer Bedeutung ist das Übersetzen zwischen Realsituationen und mathematischen Begriffen, Resultaten oder Methoden. Typische Teilschritte des Modellierens sind das Strukturieren und Vereinfachen der gegebenen Realsituation, das Übersetzen des Sachproblems in mathematische Sprache und das Interpretieren sowie Prüfen der mathematischen Ergebnisse bzw. des Modells im Hinblick auf Stimmigkeit und Angemessenheit bezogen auf die Realsituation. Das Spektrum reicht vom Erfassen mathematisch bedeutsamer Informationen im Sachkontext bis hin zum Entwickeln und Formulieren von Sachaufgaben zu mathematischen Sachverhalten.
+[Mathematisch modellieren]
+Beim mathematischen Modellieren geht es um das Lösen eines Sachproblems mit Hilfe der Mathematik, das einen Bezug zur Realität der Schülerinnen und Schüler aufweist und das eine Auseinandersetzung mit dem Kontext erfordert. Von besonderer Bedeutung ist das Übersetzen zwischen Realsituationen und mathematischen Begriffen, Resultaten oder Methoden. Typische Teilschritte des Modellierens sind das Strukturieren und Vereinfachen der gegebenen Realsituation, das Übersetzen des Sachproblems in mathematische Sprache und das Interpretieren sowie Prüfen der mathematischen Ergebnisse bzw. des Modells im Hinblick auf Stimmigkeit und Angemessenheit bezogen auf die Realsituation. Das Spektrum reicht vom Erfassen mathematisch bedeutsamer Informationen im Sachkontext bis hin zum Entwickeln und Formulieren von Sachaufgaben zu mathematischen Sachverhalten.
 Die Schülerinnen und Schüler
 - entnehmen die für die mathematische Bearbeitung einer Fragestellung relevanten Informationen u. a. aus Texten, Darstellungen, der Lebenswirklichkeit,
 - übersetzen Sachprobleme in die Sprache der Mathematik und prüfen und interpretieren die mathematische Lösung in Bezug auf die Ausgangssituation,
 - formulieren zu Termen, Gleichungen und bildlichen Darstellungen Sachaufgaben.
-Mathematisch darstellen Diese Kompetenz umfasst das Auswählen von sowie das verständige Umgehen mit bildlichen, symbolischen, materiellen, verbal-sprachlichen sowie grafisch-visuellen und tabellarischen Darstellungen, die mathematische Objekte und Sachverhalte repräsentieren. Von besonderer Bedeutung ist das Vernetzen von mathematischen Darstellungen. Das Spektrum reicht von Anwenden, Interpretieren und Unterscheiden mathematisch bedeutsamer Darstellungen über das Erstellen von und Wechseln zwischen geeigneten mathematischen Darstellungen bis hin zu deren kritischen Reflexion.
+[Mathematisch darstellen]
+Diese Kompetenz umfasst das Auswählen von sowie das verständige Umgehen mit bildlichen, symbolischen, materiellen, verbal-sprachlichen sowie grafisch-visuellen und tabellarischen Darstellungen, die mathematische Objekte und Sachverhalte repräsentieren. Von besonderer Bedeutung ist das Vernetzen von mathematischen Darstellungen. Das Spektrum reicht von Anwenden, Interpretieren und Unterscheiden mathematisch bedeutsamer Darstellungen über das Erstellen von und Wechseln zwischen geeigneten mathematischen Darstellungen bis hin zu deren kritischen Reflexion.
 Die Schülerinnen und Schüler
 - wählen geeignete Darstellungsformen für das Bearbeiten mathematischer Fragestellungen aus und nutzen und entwickeln diese,
 - übertragen eine Darstellungsform in eine andere,
 - vergleichen Darstellungsformen miteinander und bewerten diese.
-Mit mathematischen Objekten und Werkzeugen arbeiten Diese Kompetenz beinhaltet den fachlich sicheren Umgang mit den im Mathematikunterricht relevanten mathematischen Objekten (z. B. arithmetisch: u. a. Zahlen, Symbole, Terme, Gleichungen; geometrisch: u. a. Ecken, Kanten, Formen, Winkel, Symmetrieachsen) und den adäquaten Einsatz mathematischer Werkzeuge (u. a. Lineal, Zirkel, Taschenrechner, Apps). Hierzu verknüpfen die Schülerinnen und Schüler alltagsgebundene Sprechweisen mit symbolischen und formalen Ausdrucksweisen und nutzen diese fachlich angemessen. Das Spektrum reicht vom sicheren und adressatengerechten Verwenden mathematisch geeigneter Begriffe und Zeichen bis hin zum flexiblen und sachgerechten Umgang mit mathematischen Objekten und Werkzeugen. Diese Kompetenz beinhaltet auch Fakten- und Regelwissen für ein zielgerichtetes und effizientes Bearbeiten von mathematischen Aufgabenstellungen.
+[Mit mathematischen Objekten und Werkzeugen arbeiten]
+Diese Kompetenz beinhaltet den fachlich sicheren Umgang mit den im Mathematikunterricht relevanten mathematischen Objekten (z. B. arithmetisch: u. a. Zahlen, Symbole, Terme, Gleichungen; geometrisch: u. a. Ecken, Kanten, Formen, Winkel, Symmetrieachsen) und den adäquaten Einsatz mathematischer Werkzeuge (u. a. Lineal, Zirkel, Taschenrechner, Apps). Hierzu verknüpfen die Schülerinnen und Schüler alltagsgebundene Sprechweisen mit symbolischen und formalen Ausdrucksweisen und nutzen diese fachlich angemessen. Das Spektrum reicht vom sicheren und adressatengerechten Verwenden mathematisch geeigneter Begriffe und Zeichen bis hin zum flexiblen und sachgerechten Umgang mit mathematischen Objekten und Werkzeugen. Diese Kompetenz beinhaltet auch Fakten- und Regelwissen für ein zielgerichtetes und effizientes Bearbeiten von mathematischen Aufgabenstellungen.
 Die Schülerinnen und Schüler
 - übersetzen symbolische und formale Sprache in Alltagssprache und umgekehrt,
 - verwenden mathematische Fachbegriffe und Zeichen sachgerecht,
@@ -212,10 +222,7 @@ Mit dieser Leitidee können die Querschnittsaufgaben Durchgängige Sprachbildung
 - Grundmuster
 #### th26-m-8 | Funktionale Beziehungen erkennen, beschreiben und darstellen | 17
 [Schuleingangsphase und Klassenstufe 4]
-- funktionale Beziehungen in Sachsituationen erkennen, beschreiben und darstellen (z. B. Menge
-[Klassenstufe 4]
-- Preis)
-[Schuleingangsphase und Klassenstufe 4]
+- funktionale Beziehungen in Sachsituationen erkennen, beschreiben und darstellen (z. B. Menge – Preis)
 - funktionale Beziehungen in Tabellen erkennen, beschreiben und darstellen
 - Sachaufgaben zu funktionalen Zusammenhängen finden und bearbeiten (z. B. Proportionalität)
 [Fachwortschatz · Klassenstufe 4]

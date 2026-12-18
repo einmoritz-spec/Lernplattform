@@ -25,7 +25,8 @@ Eine der wichtigsten Aufgaben des Deutschunterrichts in der Grundschule ist es, 
 Alle Unterrichtsfächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen, die zentrale Bedeutung für die erfolgreiche Bewältigung von Anforderungen in der Schule haben. Lernkompetenzen umfassen Methoden-, Selbst- und Sozialkompetenzen, die im jeweiligen Unterrichtsfach fachspezifisch ausgeprägt werden. Daher sind sie von der Sachkompetenz nicht zu lösen. Für den Deutschunterricht in der Grundschule erfolgt die Zielformulierung für Sach-, Methoden-, Selbst- und Sozialkompetenzen im Kontext der Lernbereiche Hör-/Hör-Sehverstehen, Sprechen, Leseverstehen, Schreiben und Über Sprache, Sprachverwendung und Sprachenlernen reflektieren.
 Lernkompetenzen befähigen den Schüler, in seiner durch sprachliche und kulturelle Vielfalt bestimmten Lebenswelt zu handeln. Sprachliches Handeln erfordert neben kognitiven Fähigkeiten vor allem Haltungen und Einstellungen sowie Strategien und Routinen. Damit wird nicht nur inhaltlich-fachliches, sondern gleichermaßen methodisch-strategisches, sozial-kommunikatives sowie selbstregulierendes und selbstbeobachtendes Lernen gefördert.
 Die nachfolgenden Lernkompetenzen sind zentrale Ziele des Deutschunterrichts und in allen Lernbereichen zu entwickeln.
-Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz, indem er
+[Methodenkompetenz – effizient lernen]
+Der Schüler entwickelt Methodenkompetenz, indem er
 - Lerntechniken und -strategien anwendet,
 - Arbeitsschritte plant und umsetzt,
 - Techniken der Informationsbeschaffung, -bearbeitung und -auswertung nutzt,
@@ -38,7 +39,8 @@ Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz
 - Lernergebnisse verständlich, aufgaben- und adressatenadäquat präsentiert (mündlich, schriftlich und medial unterstützt),
 - Kommunikationstechniken und -strategien situationsadäquat anwendet,
 - sprachliches Vorwissen und sein Weltwissen einbezieht und nutzt.
-Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er
+[Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen]
+Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er
 - sich selbst Arbeits- und Verhaltensziele setzt,
 - zielstrebig, ausdauernd lernt und arbeitet,
 - sorgfältig arbeitet,

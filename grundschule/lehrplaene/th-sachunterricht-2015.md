@@ -15,7 +15,8 @@ variante: 2015
 #### th15-s-g1 | Lernkompetenzen | 6 | 7
 Alle Unterrichtsfächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen , die zentrale Bedeutung für eine erfolgreiche Bewältigung von Anforderungen in Schule, Beruf und Gesellschaft haben. Im Mittelpunkt der Entwicklung von Lernkompetenzen stehen Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt, aber in ihrer grundsätzlichen Funktion fachunabhängig sind.
 Die Entwicklung von Lernkompetenzen ist daher auch zentrales Ziel im Fach Heimat- und Sachkunde. Sie sind nicht von der Sachkompetenz zu lösen. Dabei entwickeln sich auch Lernkompetenzen, die einer Leistungseinschätzung nicht mehr zugänglich sind, sondern als Elemente der Persönlichkeitsentwicklung beschrieben werden können.
-Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz, indem er
+[Methodenkompetenz – effizient lernen]
+Der Schüler entwickelt Methodenkompetenz, indem er
 - beobachtet ,
 In diesem Zusammenhang sind folgende Methoden zu entwickeln:
 - Gegenstände und Vorgänge unter bestimmten Kriterien erkunden,
@@ -45,7 +46,8 @@ In diesem Zusammenhang sind folgende Methoden zu entwickeln:
 In diesem Zusammenhang sind folgende Methoden zu entwickeln:
 - Ergebnisse unter Nutzung verschiedener Medien präsentieren,
 - Skizzen, Tabellen und Diagramme erstellen.
-Selbst- und Sozialkompetenz - selbstregulierend und miteinander lernen Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er
+[Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen]
+Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er
 - mit Partnern kooperiert und gemeinsame Arbeitsprozesse wertschätzt,
 - Hilfe gibt, einfordert und annimmt,
 - Akzeptanz und Toleranz übt,
