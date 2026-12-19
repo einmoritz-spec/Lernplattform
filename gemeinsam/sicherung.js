@@ -5,6 +5,8 @@
 // Nicht dabei: der Offline-Vorrat (Cache), der lädt sich von selbst neu.
 // „Nur dieses Fach“: Sichern und Laden betreffen nur die Daten eines Fachs, alles andere bleibt unangetastet.
 // Ist das Gerät auf ein Fach gesperrt (Freigabe-Link), gilt das immer – ohne Schalter.
+// Teilen per Link: dieselben Daten (ohne hochgeladene PDFs), gepackt und mit Passwort verschlüsselt (AES-GCM, PBKDF2 wie im Tafeltool)
+// hinter dem # im Link – sie gehen an keinen Server. Empfang: Link öffnen, Passwort eintippen, Übersicht, Laden.
 // Dateien (Blob/File), ArrayBuffer und Datum werden als markierte Objekte ({ __lp: "…" }) in Base64 abgelegt.
 (() => {
   'use strict';
@@ -12,12 +14,12 @@
   const VERSION = 1;
   const SPERRE = 'lernplattform:nur';
   // Fallback, falls der Browser indexedDB.databases() nicht kennt
-  const BEKANNTE_DBS = ['gsp-arbeitsblatt', 'grundschulportal'];
+  const BEKANNTE_DBS = ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder'];
   // Was zu welchem Fach gehört (localStorage-Präfixe, IndexedDB-Datenbanken). „lernplattform:…“ gehört dem Gerät.
   const FAECHER = {
     mathe: { name: 'Mathe', ls: ['mathe:', 'ableiten:'], dbs: [], inhalt: 'Fortschritt, Verlauf und Einstellungen' },
     englisch: { name: 'Englisch', ls: ['lae.', 'englishApp'], dbs: [], inhalt: 'Fortschritt, Wortliste, Karteikarten, Texte, Einstellungen' },
-    grundschule: { name: 'Grundschule', ls: ['gsp.'], dbs: ['gsp-arbeitsblatt', 'grundschulportal'], inhalt: 'Arbeitsblätter, Zettel, Notizen, Klassen, Einstellungen' },
+    grundschule: { name: 'Grundschule', ls: ['gsp.'], dbs: ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder'], inhalt: 'Arbeitsblätter, Planungen, Zettel, Notizen, Klassen, Einstellungen' },
   };
   const gehoert = (fach, k) => FAECHER[fach]?.ls.some((p) => k.startsWith(p));
   const aktuellesFach = () => {
@@ -205,6 +207,7 @@
     return {
       erstellt: d.erstellt ? new Date(d.erstellt) : null,
       blaetter: db('gsp-arbeitsblatt', 'blaetter'),
+      planungen: (() => { const v = j('gsp.planungen', []); return Array.isArray(v) ? v.length : 0; })(),
       bausteine: db('gsp-arbeitsblatt', 'eigene'),
       pdfs: db('grundschulportal', 'pdf'),
       zettel: Array.isArray(zettel) ? zettel.length : Object.keys(zettel || {}).length,
@@ -236,6 +239,43 @@
     addEventListener('pagehide', lsSetzen);
   }
 
+
+  /* ---------- Teilen per Link (verschlüsselt) ---------- */
+  const LINK = '#lps=';
+  const RUNDEN = 250000;
+  const kannLink = () => !!(window.crypto?.subtle && window.CompressionStream);
+  const b64u = (buf) => { const u = new Uint8Array(buf); let t = ''; for (let i = 0; i < u.length; i += 0x8000) t += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(t).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+  const vonB64u = (t) => b64ZuBytes(t.replace(/-/g, '+').replace(/_/g, '/'));
+  const strom = async (daten, T) => new Uint8Array(await new Response(new Blob([daten]).stream().pipeThrough(new T('deflate-raw'))).arrayBuffer());
+  async function schluessel(pw, salz) {
+    const roh = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
+    return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: salz, iterations: RUNDEN, hash: 'SHA-256' }, roh, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+  }
+  // Adresse des Fachs (online die eigene, in der Windows-App die Website)
+  const fachAdresse = (fach) => {
+    const hier = window.LernplattformFachwahl?.adresse?.() || location.origin + location.pathname.replace(/index\.html$/, '');
+    return fach ? hier.replace(/[^/]+\/$/, fach + '/') : hier;
+  };
+  // Sicherung (ohne hochgeladene PDFs) → gepackt → verschlüsselt → Link
+  async function linkErstellen(fach, pw) {
+    const gepackt = await strom(await erstellen({ mitDateien: false, fach }), CompressionStream);
+    const salz = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+    const geheim = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await schluessel(pw, salz), gepackt));
+    const alles = new Uint8Array(28 + geheim.length); alles.set(salz); alles.set(iv, 16); alles.set(geheim, 28);
+    return fachAdresse(fach || aktuellesFach()) + LINK + 'v' + b64u(alles);
+  }
+  async function linkLesen(text, pw) {
+    const alles = vonB64u(text.slice(1));
+    const klar = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: alles.slice(16, 28) }, await schluessel(pw, alles.slice(0, 16)), alles.slice(28));
+    return new Blob([await strom(klar, DecompressionStream)]);
+  }
+  // Empfang: Daten aus der Adresse nehmen (bleiben nicht im Verlauf), dann nach dem Passwort fragen
+  let empfang = '';
+  if (location.hash.startsWith(LINK)) {
+    empfang = location.hash.slice(LINK.length);
+    history.replaceState(history.state, '', location.pathname + location.search);
+  }
+
   /* ---------- Oberfläche (gleich in allen Fächern) ---------- */
   const CSS_URL = (document.currentScript?.src || '').replace(/[^/]*$/, 'sicherung.css');
   const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -245,7 +285,7 @@
     auf: '<svg viewBox="0 0 24 24"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg>',
     teilen: '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>',
   };
-  let ov = null, mitDateien = true, bereit = null; // bereit: fertige Datei, falls Teilen eine zweite Berührung braucht
+  let ov = null, mitDateien = true;
   let nurFachAn = false; // Schalter „Nur dieses Fach“ (bei gesperrtem Gerät immer an, ohne Schalter)
   const bereich = () => gesperrt() || (nurFachAn ? aktuellesFach() : '');
 
@@ -253,15 +293,7 @@
     if (document.getElementById('lps-css') || !CSS_URL) return;
     const l = document.createElement('link'); l.id = 'lps-css'; l.rel = 'stylesheet'; l.href = CSS_URL; document.head.append(l);
   }
-  // Teilen mit Dateien (Android/iPhone/Windows: Teilen-Menü mit Blip, Quick Share, Nearby, AirDrop …)
-  function teilDatei(blob, fach) {
-    const n = dateiname(fach);
-    const kandidaten = [new File([blob], n, { type: 'application/json' }), new File([blob], n.replace(/\.json$/, '.txt'), { type: 'text/plain' })];
-    return kandidaten.find((f) => { try { return navigator.canShare?.({ files: [f] }); } catch { return false; } }) || null;
-  }
-  const kannTeilen = () => !!navigator.share && !!teilDatei(new Blob(['{}']));
-
-  function schliessen() { if (ov) { ov.remove(); ov = null; bereit = null; removeEventListener('keydown', taste, true); } }
+  function schliessen() { if (ov) { ov.remove(); ov = null; removeEventListener('keydown', taste, true); } }
   function taste(e) { if (e.key === 'Escape') { e.stopImmediatePropagation(); e.preventDefault(); schliessen(); } }
 
   async function oeffnen(opt = {}) {
@@ -280,13 +312,13 @@
 
   async function zeichnen(meldung = '') {
     const box = ov?.querySelector('.lps-box'); if (!box) return;
-    const teilen = kannTeilen(), fach = bereich(), F = FAECHER[fach], hier = aktuellesFach();
+    const teilen = kannLink(), fach = bereich(), F = FAECHER[fach], hier = aktuellesFach();
     const schalter = !gesperrt() && hier ? `<div class="lps-zeile"><div class="lps-text"><b>Nur ${esc(FAECHER[hier].name)}</b><small>Andere Fächer bleiben beim Laden unverändert</small></div>
         <label class="lps-schalter"><input type="checkbox" data-lps="nur"${nurFachAn ? ' checked' : ''}><i></i></label></div>` : '';
     box.innerHTML = `<h2>Sichern &amp; Laden</h2>
       ${schalter}
       <div class="lps-zeile"><div class="lps-text"><b>${F ? esc(F.name) + ' sichern' : 'Alles sichern'}</b><small>${F ? esc(F.inhalt) : 'Arbeitsblätter, Zettel, Notizen, Klassen, Fortschritt, Einstellungen – alle Fächer'}</small></div>
-        <div class="lps-knoepfe">${teilen ? `<button class="lps-k" data-lps="teilen">${IK.teilen}<span>${bereit ? 'Jetzt teilen' : 'Teilen'}</span></button>` : ''}<button class="lps-k lps-p" data-lps="sichern">${IK.ab}<span>Sichern</span></button></div></div>
+        <div class="lps-knoepfe">${teilen ? `<button class="lps-k" data-lps="teilen">${IK.teilen}<span>Teilen</span></button>` : ''}<button class="lps-k lps-p" data-lps="sichern">${IK.ab}<span>Sichern</span></button></div></div>
       <div class="lps-zeile lps-pdf" hidden></div>
       <div class="lps-zeile"><div class="lps-text"><b>Sicherung laden</b><small>${F ? `Ersetzt nur die ${esc(F.name)}-Daten auf diesem Gerät` : 'Ersetzt die Daten auf diesem Gerät'}</small></div>
         <div class="lps-knoepfe"><label class="lps-k">${IK.auf}<span>Datei wählen</span><input type="file" accept=".json,.txt,application/json,text/plain" hidden></label></div></div>
@@ -297,47 +329,115 @@
       catch (f) { zeichnen(esc('Sichern fehlgeschlagen: ' + (f?.message || f))); }
     };
     const t = box.querySelector('[data-lps="teilen"]');
-    if (t) t.onclick = async () => {
-      const span = t.querySelector('span');
-      let f = bereit;
-      if (!f) {
-        t.disabled = true; span.textContent = 'Wird vorbereitet …';
-        try { f = teilDatei(await erstellen({ mitDateien, fach }), fach); } catch (x) { zeichnen(esc('Teilen fehlgeschlagen: ' + (x?.message || x))); return; }
-        if (!f) { zeichnen('Diese Datei kann auf diesem Gerät nicht geteilt werden – bitte „Sichern“ nutzen.'); return; }
-      }
-      try { await navigator.share({ files: [f], title: 'Lernplattform-Sicherung' }); bereit = null; zeichnen(`Geteilt · ${gr(f.size)}`); }
-      catch (x) {
-        if (x?.name === 'AbortError') { bereit = null; zeichnen(); return; }
-        // Vorbereiten hat zu lange gedauert – Browser verlangt eine neue Berührung
-        if (x?.name === 'NotAllowedError' && !bereit) { bereit = f; zeichnen(); return; }
-        bereit = null; zeichnen(esc('Teilen fehlgeschlagen: ' + (x?.message || x)));
-      }
-    };
+    if (t) t.onclick = () => linkAnsicht(fach);
     box.querySelector('input[type=file]').onchange = async (e) => {
       const f = e.target.files[0]; if (!f) return;
       try { pruefen(nurFach(await lesen(f), bereich())); } catch (x) { zeichnen(esc(x.message)); }
     };
     const nur = box.querySelector('[data-lps="nur"]');
-    if (nur) nur.onchange = (e) => { nurFachAn = e.target.checked; bereit = null; zeichnen(); };
+    if (nur) nur.onchange = (e) => { nurFachAn = e.target.checked; zeichnen(); };
     if (F && !F.dbs.length) return; // Fach ohne hochgeladene Dateien
     const g = await dateiGroesse(fach).catch(() => null), z = box.querySelector('.lps-pdf');
     if (g?.anzahl && z && ov) {
       z.hidden = false;
       z.innerHTML = `<div class="lps-text"><b>Hochgeladene PDFs mitsichern</b><small>${g.anzahl} ${g.anzahl === 1 ? 'Datei' : 'Dateien'} · ${gr(g.bytes)}</small></div>
         <label class="lps-schalter"><input type="checkbox"${mitDateien ? ' checked' : ''}><i></i></label>`;
-      z.querySelector('input').onchange = (e) => { mitDateien = e.target.checked; bereit = null; };
+      z.querySelector('input').onchange = (e) => { mitDateien = e.target.checked; };
     }
+  }
+
+
+  // Touch-Geräte: Textfelder nie von selbst öffnen (Tastatur erst nach eigenem Antippen)
+  const fokus = (el) => { if (el && !matchMedia('(pointer: coarse)').matches) setTimeout(() => el.focus(), 40); };
+  const IK2 = {
+    kopie: '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>',
+    ok: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+    auge: '<svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+    schloss: '<svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>',
+  };
+  const pwFeld = (ph, neu) => `<div class="lps-pw">${IK2.schloss}<input type="password" autocomplete="${neu ? 'new-password' : 'off'}" autocapitalize="off" spellcheck="false" placeholder="${ph}"><button class="lps-auge" type="button" aria-label="Passwort zeigen">${IK2.auge}</button></div>`;
+  const augeBinden = (box) => { const i = box.querySelector('.lps-pw input'); box.querySelector('.lps-auge').onclick = () => { i.type = i.type === 'password' ? 'text' : 'password'; }; return i; };
+
+  /* Link-Ansicht: Passwort festlegen → Link entsteht im Hintergrund (Kopieren/Senden laufen dann direkt im Antippen) */
+  function linkAnsicht(fach) {
+    const box = ov?.querySelector('.lps-box'); if (!box) return;
+    const F = FAECHER[fach];
+    let url = '', lauf = 0, pwT = 0;
+    box.innerHTML = `<h2>Teilen</h2>
+      <div class="lps-zeile"><div class="lps-text"><b>${F ? esc(F.name) : 'Alles'} per Link</b><small>${F ? esc(F.inhalt) : 'Alle Fächer'} · verschlüsselt</small></div></div>
+      ${pwFeld('Passwort festlegen (mind. 6 Zeichen)', true)}
+      <div class="lps-knoepfe lps-ende"><button class="lps-k" data-lps="zurueck"><span>Zurück</span></button>${navigator.share ? `<button class="lps-k" data-lps="senden" disabled>${IK.teilen}<span>Senden</span></button>` : ''}<button class="lps-k lps-p" data-lps="kopieren" disabled>${IK2.kopie}<span>Link kopieren</span></button></div>
+      <p class="lps-fuss" hidden></p>`;
+    const ein = augeBinden(box), fuss = box.querySelector('.lps-fuss');
+    const knoepfe = () => box.querySelectorAll('[data-lps="kopieren"], [data-lps="senden"]');
+    const status = (t) => { fuss.hidden = !t; fuss.innerHTML = t || ''; };
+    async function neu() {
+      const meins = ++lauf, pw = ein.value; url = '';
+      knoepfe().forEach((b) => { b.disabled = true; });
+      if (pw.length < 6) { status(''); return; }
+      status('Link wird erstellt …');
+      try {
+        const u = await linkErstellen(fach, pw);
+        if (meins !== lauf || !ov) return;
+        url = u; knoepfe().forEach((b) => { b.disabled = false; });
+        status(`Link · ${gr(u.length)}${F && !F.dbs.includes('grundschulportal') ? '' : ' · ohne hochgeladene PDFs'}${u.length > 60000 ? ' · sehr lang: in Messengern lieber als Notiz/Mail schicken' : ''}`);
+      } catch (x) { if (meins === lauf) status(esc('Link konnte nicht erstellt werden: ' + (x?.message || x))); }
+    }
+    ein.oninput = () => { clearTimeout(pwT); ++lauf; knoepfe().forEach((b) => { b.disabled = true; }); url = ''; pwT = setTimeout(neu, 350); };
+    ein.onkeydown = (e) => { if (e.key === 'Enter') { clearTimeout(pwT); neu(); } };
+    box.querySelector('[data-lps="zurueck"]').onclick = () => zeichnen();
+    const kop = box.querySelector('[data-lps="kopieren"]');
+    kop.onclick = async () => {
+      if (!url) return;
+      try { await navigator.clipboard.writeText(url); }
+      catch { const ta = document.createElement('textarea'); ta.value = url; ta.style.cssText = 'position:fixed;opacity:0'; document.body.append(ta); ta.select(); try { document.execCommand('copy'); } catch { /* egal */ } ta.remove(); }
+      kop.innerHTML = `${IK2.ok}<span>Kopiert</span>`;
+      clearTimeout(kop.t); kop.t = setTimeout(() => { if (kop.isConnected) kop.innerHTML = `${IK2.kopie}<span>Link kopieren</span>`; }, 1600);
+    };
+    const s = box.querySelector('[data-lps="senden"]');
+    if (s) s.onclick = () => {
+      if (!url) return;
+      navigator.share({ title: (F ? F.name : 'Lernplattform') + ' – geteilte Daten', url }).catch((x) => {
+        if (x?.name !== 'AbortError') status('Senden geht hier nicht – bitte „Link kopieren“ nutzen und einfügen.');
+      });
+    };
+    fokus(ein);
+  }
+
+  /* Empfang eines geteilten Links: Passwort → Übersicht → Laden */
+  function empfangen() {
+    const text = empfang; empfang = '';
+    oeffnen();
+    const box = ov.querySelector('.lps-box');
+    if (text[0] !== 'v' || !kannLink()) { box.innerHTML = `<h2>Geteilte Daten</h2><p class="lps-warn">${text[0] !== 'v' ? 'Der Link ist unvollständig.' : 'Dieser Browser kann den Link nicht öffnen.'}</p><div class="lps-knoepfe lps-ende"><button class="lps-k" data-lps="zu"><span>Schließen</span></button></div>`; box.querySelector('[data-lps="zu"]').onclick = schliessen; return; }
+    box.innerHTML = `<h2>Geteilte Daten</h2>
+      ${pwFeld('Passwort', false)}
+      <p class="lps-fehler" hidden>Das Passwort stimmt nicht.</p>
+      <div class="lps-knoepfe lps-ende"><button class="lps-k" data-lps="zu"><span>Abbrechen</span></button><button class="lps-k lps-p" data-lps="ok">${IK2.ok}<span>Öffnen</span></button></div>`;
+    const ein = augeBinden(box), ok = box.querySelector('[data-lps="ok"]'), fehler = box.querySelector('.lps-fehler');
+    const los = async () => {
+      if (!ein.value) { ein.focus(); return; }
+      ok.disabled = true; ok.querySelector('span').textContent = 'Wird geöffnet …';
+      let d;
+      try { d = await lesen(await linkLesen(text, ein.value)); }
+      catch { ok.disabled = false; ok.querySelector('span').textContent = 'Öffnen'; fehler.hidden = false; ein.select(); return; }
+      try { pruefen(nurFach(d, gesperrt())); } catch (x) { box.innerHTML = `<h2>Geteilte Daten</h2><p class="lps-warn">${esc(x.message)}</p><div class="lps-knoepfe lps-ende"><button class="lps-k" data-lps="zu"><span>Schließen</span></button></div>`; box.querySelector('[data-lps="zu"]').onclick = schliessen; }
+    };
+    ok.onclick = los;
+    ein.onkeydown = (e) => { if (e.key === 'Enter') los(); };
+    box.querySelector('[data-lps="zu"]').onclick = schliessen;
+    fokus(ein);
   }
 
   function pruefen(d) {
     const box = ov?.querySelector('.lps-box'); if (!box) return;
     const u = uebersicht(d), zahl = (n, eins, viele) => (n ? `${n} ${n === 1 ? eins : viele}` : '');
-    const teile = [zahl(u.blaetter, 'Arbeitsblatt', 'Arbeitsblätter'), zahl(u.bausteine, 'eigener Baustein', 'eigene Bausteine'), zahl(u.zettel, 'Zettel', 'Zettel'),
+    const teile = [zahl(u.blaetter, 'Arbeitsblatt', 'Arbeitsblätter'), zahl(u.planungen, 'Planung', 'Planungen'), zahl(u.bausteine, 'eigener Baustein', 'eigene Bausteine'), zahl(u.zettel, 'Zettel', 'Zettel'),
       zahl(u.notizen, 'Notiz', 'Notizen'), zahl(u.pdfs, 'PDF', 'PDFs'), u.mathe && !d.fach ? 'Mathe' : '', u.englisch && !d.fach ? 'Englisch' : ''].filter(Boolean);
     if (d.fach && !teile.length) teile.push(FAECHER[d.fach].inhalt);
     const wann = u.erstellt && !isNaN(u.erstellt) ? u.erstellt.toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' }) : 'unbekannt';
     box.innerHTML = `<h2>Sicherung laden</h2>
-      <div class="lps-zeile"><div class="lps-text"><b>${d.fach ? esc(FAECHER[d.fach].name) + ' · ' : ''}Sicherung vom ${esc(wann)}</b><small>${esc(teile.join(' · ') || 'Einstellungen')}${u.mitDateien ? '' : ' · ohne hochgeladene PDFs'}</small></div></div>
+      <div class="lps-zeile"><div class="lps-text"><b>${d.fach ? esc(FAECHER[d.fach].name) + ' · ' : ''}Sicherung vom ${esc(wann)}</b><small>${esc(teile.join(' · ') || 'Einstellungen')}${u.mitDateien || (d.fach && !FAECHER[d.fach].dbs.includes('grundschulportal')) ? '' : ' · ohne hochgeladene PDFs'}</small></div></div>
       <p class="lps-warn">${d.fach ? `Die jetzigen ${esc(FAECHER[d.fach].name)}-Daten auf diesem Gerät werden ersetzt, andere Fächer bleiben.` : 'Alle jetzigen Daten auf diesem Gerät werden durch die Sicherung ersetzt.'}</p>
       <div class="lps-knoepfe lps-ende"><button class="lps-k" data-lps="zurueck"><span>Abbrechen</span></button><button class="lps-k lps-p" data-lps="laden">${IK.auf}<span>Laden</span></button></div>`;
     box.querySelector('[data-lps="zurueck"]').onclick = () => zeichnen();
@@ -347,5 +447,6 @@
     };
   }
 
-  window.LernplattformSicherung = { erstellen, herunterladen, lesen, uebersicht, wiederherstellen, dateiGroesse, oeffnen, schliessen };
+  window.LernplattformSicherung = { erstellen, herunterladen, lesen, uebersicht, wiederherstellen, dateiGroesse, oeffnen, schliessen, linkErstellen };
+  if (empfang) { if (document.body) setTimeout(empfangen, 300); else addEventListener('DOMContentLoaded', () => setTimeout(empfangen, 300)); }
 })();
