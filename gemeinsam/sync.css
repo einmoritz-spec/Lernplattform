@@ -1,0 +1,30 @@
+/* Synchronisieren (gemeinsam/sync.js): Hinweis-Chip, kurze Meldung, Kopplungs-QR im Dialog „Sichern & Laden“ */
+.lsy-chip{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:1900;display:flex;align-items:center;gap:10px;height:40px;padding:0 6px 0 14px;border:0;border-radius:99px;
+  background:var(--karte,#fff);color:var(--tinte,#1b1f27);box-shadow:0 8px 28px rgba(0,0,0,.18),0 0 0 1px rgba(0,0,0,.05);font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap;animation:lsy-rein .22s ease-out}
+.lsy-chip svg,.lsy-toast svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lsy-chip span{color:var(--grau,#6b7280)}
+.lsy-chip b{height:30px;display:grid;place-items:center;padding:0 12px;border-radius:99px;background:var(--akzent,#2563eb);color:#fff;font-size:13px}
+.lsy-chip:disabled{opacity:.6}
+.lsy-toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:1900;display:flex;align-items:center;gap:8px;height:38px;padding:0 16px;border-radius:99px;
+  background:rgba(30,34,40,.92);color:#fff;font-size:13.5px;box-shadow:0 8px 24px rgba(0,0,0,.2);animation:lsy-rein .22s ease-out;transition:opacity .4s}
+.lsy-toast.weg{opacity:0}
+@keyframes lsy-rein{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}
+html.gs-dunkel .lsy-chip{background:#2a2d31;color:#eee}
+.lps-zeile.lsy-koppeln{align-items:flex-start}
+.lsy-qr{width:104px;height:104px;flex:none;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--lps-linie)}
+.lsy-qr svg{display:block;width:100%;height:100%}
+.lsy-code{margin:6px 0 2px;font-size:34px;font-weight:800;letter-spacing:.14em;font-variant-numeric:tabular-nums;color:var(--lps-ink);display:flex;align-items:center}
+.lsy-code i{width:.35em}
+.lsy-code.alt{opacity:.3;text-decoration:line-through}
+.lsy-link input{font-size:18px;font-weight:700;letter-spacing:.12em}
+.lsy-link input::placeholder{font-weight:400;letter-spacing:0;font-size:15px}
+.lsy-zeile .lps-k svg,.lps-zeile [data-lsy] svg{width:16px;height:16px}
+.lsy-link{padding-left:12px}
+@media (max-width:640px){
+  .lsy-chip span{display:none}
+  .lsy-qr{width:88px;height:88px}
+  .lps-zeile.lsy-koppeln{flex-wrap:nowrap}
+  .lsy-kn .lps-k{flex:1;justify-content:center}
+}
+.lsy-anders{margin-top:18px}
+.lsy-qr svg rect{fill:#fff!important;stroke:none!important}.lsy-qr svg path{fill:#111!important;stroke:none!important}
