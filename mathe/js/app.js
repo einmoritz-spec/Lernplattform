@@ -536,6 +536,8 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
     $('#zaehler').innerHTML = f.geloest ? `${icon('check')}<span>${f.geloest}</span>` : '';
   };
   const { ERKLAERUNGEN } = await import('./trainer/erklaerungen.js');
+  const { wozuVon, FREI } = await import('./trainer/wozu.js');
+  let modus = speicher.modus === 'frei' && FREI[id] ? 'frei' : 'schritte', nurAnsehen = false;
   // „Im Löser“-Knopf je Schritt: Aufgabe (oder Teilaufgabe) in den Löser übernehmen
   const loeserCache = new Map();
   const loeserLink = async (s, a) => {
@@ -566,8 +568,15 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
   };
   const ansichtSchritte = new SchrittAnsicht($('#schritte'), {
     erklaerung: ERKLAERUNGEN[id] || null, titel: tr.titel, mitLeiste: false, loeserLink,
+    wozu: (sid, ids) => wozuVon(id, sid, ids),
+    frei: rb ? null : FREI[id] || null,
+    onModus: (m, { muster = false, nurAnsehen: ansehen = false } = {}) => {
+      modus = m; nurAnsehen = ansehen;
+      if (!ansehen) { speicher.modus = m; sichern(); }
+      zeigeAufgabe({ muster });
+    },
     onProtokoll: (p) => {
-      if (rb) return;
+      if (rb || nurAnsehen) return;
       if (!eintrag) {
         const tx = Array.isArray(aufgabe.tex) ? aufgabe.tex.slice(0, 3) : aufgabe.tex || '';
         eintrag = { eid: neueEid(), art: 'aufgabe', id, stufe, samen, zeit: Date.now(), text: aufgabe.text || '', tex: tx, ...(art && art !== 'mix' ? { aart: art } : {}) };
@@ -588,6 +597,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       if (nochmal) { const ziel = `#/ueben/${id}/${stufe}/${samen}${art && art !== 'mix' ? `/${art}` : ''}`; if (location.hash === ziel) zeige(); else location.hash = ziel; return; }
       if (aehnlich) { location.hash = `#/ueben/${id}/${stufe}`; return; }
       if (nurMelden) {
+        if (nurAnsehen) return;
         const f = (speicher.fortschritt[id] ||= { geloest: 0, ohneHilfe: 0 });
         f.geloest++; if (ohneHilfe) f.ohneHilfe++;
         const meldung = rb ? null : merkeAufgabe(speicher, id, stufe, ohneHilfe);
@@ -601,14 +611,17 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
   let samen, eintrag = null, ersteRunde = true;
   const neu = async () => {
     samen = ersteRunde && festSamen != null ? festSamen : neuerSamen();
-    ersteRunde = false; eintrag = null;
-    aufgabe = aufgabeMitSamen(() => (arten ? tr.neueAufgabe(stufe, art) : tr.neueAufgabe(stufe)), samen);
-    ansichtSchritte.starte(aufgabe, { rueckblick: rb });
+    ersteRunde = false; eintrag = null; nurAnsehen = false;
+    await zeigeAufgabe();
+  };
+  // Aufgabe (zum aktuellen Samen) anzeigen – auch beim Wechsel zwischen „Schritt für Schritt“ und „Frei lösen“
+  const erzeuge = () => aufgabeMitSamen(() => (arten ? tr.neueAufgabe(stufe, art) : tr.neueAufgabe(stufe)), samen);
+  const zeigeAufgabe = async ({ muster = false } = {}) => {
+    aufgabe = erzeuge();
+    ansichtSchritte.starte(aufgabe, { rueckblick: rb, modus, kopie: erzeuge });
     // Aufgabenart wählen: kleines Auswahlfeld oben in der Aufgabenkarte
     if (arten && !rb && !fit) {
-      const lab = $('#schritte .aufgabe-label');
-      if (lab) { const kopf = document.createElement('div'); kopf.className = 'aufgabe-kopf'; lab.before(kopf); kopf.append(lab); }
-      $('#schritte .aufgabe-label')?.insertAdjacentHTML('afterend', `<label class="aufgabe-art" data-tip="Aufgabenart wählen">${icon('liste')}<select id="artWahl" aria-label="Aufgabenart"><option value="mix">Alle Aufgabenarten</option>${arten.map((a) => `<option value="${a.id}"${a.id === art ? ' selected' : ''}>${a.titel}</option>`).join('')}</select></label>`);
+      $('#schritte .aufgabe-optionen')?.insertAdjacentHTML('afterbegin', `<label class="aufgabe-art" data-tip="Aufgabenart wählen">${icon('liste')}<select id="artWahl" aria-label="Aufgabenart"><option value="mix">Alle Aufgabenarten</option>${arten.map((a) => `<option value="${a.id}"${a.id === art ? ' selected' : ''}>${a.titel}</option>`).join('')}</select></label>`);
       $('#artWahl').addEventListener('change', (e) => {
         art = e.target.value;
         (speicher.arten ||= {})[id] = art; sichern();
@@ -636,6 +649,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
     }
     grafikPlatz();
     $('.ueben-schritte').scrollTop = 0;
+    if (muster) ansichtSchritte.musterloesung();
   };
   const wie = $('#knopfWie');
   if (ERKLAERUNGEN[id]) wie.onclick = () => ansichtSchritte.zeigeErklaerung(); else wie.remove();

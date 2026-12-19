@@ -238,7 +238,7 @@
 .ul-titel .zaehler:empty { display: none; }
 .ul-titel .zaehler .ic { width: 15px; height: 15px; }
 .ul-mitte { display: flex; justify-content: center; }
-.aufgabe-kopf { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: -6px -8px 4px 0; }
+.aufgabe-kopf { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin: -6px -8px 4px 0; }
 .aufgabe-art { position: relative; display: inline-flex; align-items: center; gap: 6px; height: 32px; min-width: 0; padding: 0 8px 0 10px; border-radius: 10px; background: var(--hell); color: #475569; }
 .aufgabe-art .ic { width: 15px; height: 15px; flex: none; }
 .aufgabe-art select { appearance: none; -webkit-appearance: none; min-width: 0; border: 0; background: transparent; font: inherit; font-size: 13px; font-weight: 650; color: var(--text); padding: 0 18px 0 0; text-overflow: ellipsis; cursor: pointer; outline: none;
@@ -357,3 +357,52 @@ body[data-seite="ueben"] #kopf, body[data-seite="fit"] #kopf, body[data-seite="n
 .erklaer-mehr[open] summary::before { transform: rotate(90deg); }
 .erklaer-thema li.passend { color: var(--text); }
 .erklaer-thema details li:not(.passend) { color: #64748b; }
+
+/* ---------- Lösungsweise: Schritt für Schritt / Frei lösen ---------- */
+.aufgabe-optionen { display: inline-flex; align-items: center; gap: 8px; min-width: 0; flex-wrap: wrap; justify-content: flex-end; }
+.aufgabe-optionen:empty { display: none; }
+.modus-wahl { display: inline-flex; padding: 3px; border-radius: 11px; background: var(--hell); flex: none; }
+.modus-wahl button { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border: 0; border-radius: 8px; background: transparent; font: inherit; font-size: 13px; font-weight: 650; color: #64748b; cursor: pointer; }
+.modus-wahl button .ic { width: 14px; height: 14px; }
+.modus-wahl button:hover { color: var(--text); }
+.modus-wahl button.an { background: #fff; color: var(--text); box-shadow: 0 1px 3px rgba(15, 23, 42, .12); }
+@media (max-width: 520px) { .modus-wahl button .ic { display: none; } .modus-wahl button { padding: 0 8px; } }
+
+/* Lösungsweg-Überblick über den Schritten */
+.weg { display: flex; align-items: baseline; gap: 10px; margin: 12px 4px -2px; font-size: 12.5px; color: #64748b; }
+.weg-label { flex: none; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #94a3b8; }
+.weg ol { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0; padding: 0; list-style: none; }
+.weg li { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.weg-nr { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; background: #e2e8f0; color: #64748b; font-size: 10px; font-weight: 750; }
+.weg li.aktiv { color: var(--text); font-weight: 700; }
+.weg li.aktiv .weg-nr { background: var(--farbe, var(--blau)); color: #fff; }
+.weg li.fertig { color: #94a3b8; }
+.weg li.fertig .weg-nr { background: #d1fae5; color: #047857; }
+
+/* Wozu dieser Schritt? */
+.erklaer-wozu { margin: 0 0 10px; padding: 0 0 10px; border-bottom: 1px solid #dbe6fd; }
+.erklaer-wozu > span, .erklaer-block > .erklaer-thema > span { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--blau); margin-bottom: 4px; }
+.erklaer-block > .erklaer-thema > span { color: var(--grau); }
+.erklaer-wozu p { margin: 0; color: #1e293b; }
+
+/* Frei lösen */
+.frei { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; padding: 14px 16px; background: #fff; border: 1px solid #93b4f8; border-radius: 16px; box-shadow: 0 0 0 3px rgba(37, 99, 235, .08), var(--schatten); }
+.frei-kopf { display: flex; flex-direction: column; gap: 2px; }
+.frei-kopf b { font-size: 15.5px; font-weight: 750; }
+.frei-kopf span { color: var(--grau); font-size: 13.5px; }
+.frei-teil { padding: 12px 0 0; border-top: 1px solid var(--linie); }
+.frei-teil.wackeln { animation: wackeln .3s; }
+.frei-titel { display: flex; align-items: center; gap: 10px; font-weight: 700; margin-bottom: 8px; }
+.frei-buchst { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--hell); color: #475569; font-size: 13px; font-weight: 750; flex: none; }
+.frei-teil.geloest .frei-buchst { background: var(--gruen); color: #fff; }
+.frei-frage { margin: -2px 0 8px 34px; color: #334155; font-size: 14.5px; }
+.frei-teil .schritt-eingabe, .frei-teil .schritt-rueck { margin-left: 34px; }
+.frei-teil .schritt-eingabe { margin-bottom: 0; }
+.frei-teil .schritt-rueck { margin-top: 8px; margin-bottom: 0; }
+.schritt-rueck.richtig { background: #ecfdf5; color: #047857; }
+.schritt-rueck.leer { background: var(--hell); color: #64748b; font-weight: 500; }
+.frei-teil.geloest input { background: #f8fafc; }
+.frei-knoepfe { padding-top: 4px; border-top: 1px solid var(--linie); padding-top: 12px; align-items: center; }
+.frei-knoepfe .sk.hervor { color: var(--blau); background: #eef4ff; }
+@media (max-width: 600px) { .frei-frage, .frei-teil .schritt-eingabe, .frei-teil .schritt-rueck { margin-left: 0; } }
+@media (max-width: 600px) { .weg ol { gap: 4px 8px; } .weg li:not(.aktiv) .weg-t { display: none; } }
