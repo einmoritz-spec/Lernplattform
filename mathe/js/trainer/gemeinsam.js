@@ -10,6 +10,11 @@ export const nichtNull = (a, b) => { let z; do z = zufall(a, b); while (z === 0)
 export const mischen = (l) => l.map((v) => [Math.random(), v]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
 
 export const T = (b) => Bruch.von(b).tex();
+// Aufgabenart auf die Stufe des passenden Zweigs abbilden (Trainer, deren Typen an den Stufen hängen); 'mix' wählt zufällig
+export function artZweig(art, karte, stufe) {
+  if (art === 'mix') art = wahl(Object.keys(karte));
+  return karte[art] ? { art, stufe: karte[art] } : { art: null, stufe };
+}
 export const dezTex = (v, n = 2) => String(+(+v).toFixed(n)).replace('.', '{,}').replace(/^-/, '-');
 export const dezText = (v, n = 2) => String(+(+v).toFixed(n)).replace('.', ',').replace('-', '−');
 

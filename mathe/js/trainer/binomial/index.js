@@ -40,7 +40,16 @@ const pruefeP = (eingabe, soll, faelle, hinweis, tol = 6e-4) => {
 };
 const r4 = (v) => dezTex(v, 4);
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'genau', titel: 'Genau k Treffer' },
+  { id: 'kumuliert', titel: 'Höchstens und mindestens' },
+  { id: 'zwischen', titel: 'Zwischen zwei Werten' },
+  { id: 'kenn', titel: 'Erwartungswert und Standardabweichung' },
+  { id: 'mindestn', titel: 'Mindestanzahl an Versuchen' },
+];
+const REIHEN = { genau: ['gleich'], kumuliert: ['hoechstens', 'mindestens'], zwischen: ['zwischen', 'mindestens'], kenn: ['kenn'], mindestn: ['mindestN'] };
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(Object.keys(REIHEN));
   const sz = wahl(SZENEN);
   const n = wahl(sz.n), p = wahl(sz.p);
   const mu = n * p, sigma = Math.sqrt(n * p * (1 - p));
@@ -177,7 +186,7 @@ export function neueAufgabe(stufe) {
     }),
   };
 
-  const reihe = stufe === 'leicht' ? ['gleich', 'kenn'] : stufe === 'mittel' ? ['gleich', 'hoechstens', 'mindestens', 'kenn'] : ['zwischen', 'mindestens', 'kenn', 'mindestN'];
+  const reihe = REIHEN[art] || (stufe === 'leicht' ? ['gleich', 'kenn'] : stufe === 'mittel' ? ['gleich', 'hoechstens', 'mindestens', 'kenn'] : ['zwischen', 'mindestens', 'kenn', 'mindestN']);
   const markiert = new Set(), sichtbar = new Set();
   let erwartung = null;
 

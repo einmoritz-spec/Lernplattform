@@ -1,8 +1,8 @@
-import { neueAufgabe } from '../js/trainer/stammfunktionen/index.js';
+import { arten as ARTEN, neueAufgabe } from '../js/trainer/stammfunktionen/index.js';
 import { stammGleich } from '../js/trainer/gemeinsam.js';
 let fehler = 0, n = 0;
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 400; i++) {
-  const a = neueAufgabe(stufe), w = a.werte;
+for (const art of [undefined, ...ARTEN.map((x) => x.id), 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 60 : 400); i++) {
+  const a = neueAufgabe(stufe, art), w = a.werte;
   const antw = { F: { F: w.F + '+C' }, C: { C: String(+w.C.toFixed(4)) } };
   w.teile.forEach((t, j) => { antw[`s${j}`] = { s: t.F }; });
   const ctx = { antworten: {} }; let s;

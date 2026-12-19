@@ -34,7 +34,14 @@ function erzeuge(stufe) {
   return { f: d.add(g), g, d, r: [r1, r2] };
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'xachse', titel: 'Fläche mit der x-Achse' },
+  { id: 'mehrere', titel: 'Mehrere Teilflächen' },
+  { id: 'zwischen', titel: 'Fläche zwischen zwei Graphen' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(['xachse', 'mehrere', 'zwischen']);
+  if (art) stufe = { xachse: 'leicht', mehrere: 'mittel', zwischen: 'schwer' }[art] || stufe;
   const A = erzeuge(stufe), { f, r } = A;
   const fertig = [];
   const L = r.map((z) => new Bruch(z));

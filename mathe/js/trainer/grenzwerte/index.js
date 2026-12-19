@@ -140,5 +140,11 @@ function exponential() {
 }
 
 const VORRAT = { leicht: [ganzrational], mittel: [gebrochen, ganzrational], schwer: [exponential, exponential, gebrochen] };
-export const neueAufgabe = (stufe) => wahl(VORRAT[stufe] || VORRAT.mittel)();
+export const arten = [
+  { id: 'ganzrational', titel: 'Ganzrationale Funktionen' },
+  { id: 'gebrochen', titel: 'Gebrochenrationale Funktionen' },
+  { id: 'exponential', titel: 'Exponentialfunktionen' },
+];
+const ARTEN = { ganzrational, gebrochen, exponential };
+export const neueAufgabe = (stufe, art) => (ARTEN[art] || (art === 'mix' ? wahl(Object.values(ARTEN)) : wahl(VORRAT[stufe] || VORRAT.mittel)))();
 void kz;

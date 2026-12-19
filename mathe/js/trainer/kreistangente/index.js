@@ -1,7 +1,7 @@
 // Trainer: Tangenten an Kreise im Koordinatensystem
 
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall } from '../gemeinsam.js';
+import { wahl, zufall, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Tangenten an Kreise';
@@ -21,7 +21,13 @@ function bild(M, r, P, m, n, extra = []) {
   return { raster: true, funktionen: m === null ? [] : [{ f: y, farbe: FARBEN[1] }], polygone: [{ punkte: kreis, farbe: FARBEN[0], fuellen: false, breite: 2.5 }], punkte: [{ x: M[0], y: M[1], farbe: '#0f172a', r: 4 }, ...(P ? [{ x: P[0], y: P[1], farbe: FARBEN[1], r: 5 }] : []), ...extra], texte: [{ x: M[0] + 0.5, y: M[1] - 0.6, text: 'M', farbe: '#0f172a' }, ...(P ? [{ x: P[0] + 0.5, y: P[1] + 0.5, text: 'P', farbe: FARBEN[1] }] : [])], mitte: { x: M[0], y: M[1] }, einheiten: { x: 4 * r + 6, y: 4 * r + 6 } };
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'normalform', titel: 'Tangente in Normalenform' },
+  { id: 'steigung', titel: 'Tangente als y = mx + n' },
+  { id: 'aussen', titel: 'Tangente von außen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { normalform: 'leicht', steigung: 'mittel', aussen: 'schwer' }, stufe));
   const M = [zufall(-3, 3), zufall(-3, 3)], [u, v, r0] = wahl(TRIPEL), sx = wahl([1, -1]), sy = wahl([1, -1]);
   const r = r0, P = [M[0] + sx * u, M[1] + sy * v];
   const nv = [P[0] - M[0], P[1] - M[1]]; // Normalenvektor der Tangente

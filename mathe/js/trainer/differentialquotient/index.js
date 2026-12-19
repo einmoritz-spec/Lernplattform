@@ -22,10 +22,15 @@ function mitTangente(opt) {
   return folge({ ...opt, grafik: { ...g, funktionen: g.funktionen.slice(0, 1) }, grafikNach: (sid) => (sid === letzte ? { funktionen: g.funktionen } : null) });
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'quadratisch', titel: 'Quadratische Funktionen' },
+  { id: 'kubisch', titel: 'Kubische Funktionen' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(['quadratisch', 'kubisch']);
   const x0 = nichtNull(-3, 3);
   let a = 1, b = 0, c = 0, tex, f, ausg, quo, grenz;
-  if (stufe === 'schwer' && Math.random() < 0.5) {
+  if (art === 'kubisch' || (art !== 'quadratisch' && stufe === 'schwer' && Math.random() < 0.5)) {
     // f(x) = a x^3: ((x0+h)^3 - x0^3)/h = 3 x0^2 + 3 x0 h + h^2
     a = wahl([1, 1, 2, -1]);
     f = (x) => a * x ** 3; tex = `f(x) = ${fk(a)}x^3`;

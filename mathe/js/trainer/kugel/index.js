@@ -1,6 +1,6 @@
 // Trainer: Kugeln – Gleichung, Lage von Punkten, Tangentialebene
 
-import { wahl, zufall, mischen } from '../gemeinsam.js';
+import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Kugeln im Raum';
@@ -20,7 +20,13 @@ const QU = [[1, 2, 2, 3], [2, 3, 6, 7], [2, 4, 4, 6], [1, 4, 8, 9], [4, 4, 7, 9]
 const QN = [[1, 2, 2, 3], [2, 3, 6, 7], [2, 4, 4, 6], [1, 4, 8, 9], [4, 4, 7, 9], [2, 6, 9, 11], [6, 6, 7, 11], [1, 2, 2, 3], [2, 3, 6, 7]];
 const LAGE = { auf: 'auf der Kugel', in: 'innerhalb der Kugel', aus: 'außerhalb der Kugel' };
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'punkt', titel: 'Punkt und Kugel (M und r)' },
+  { id: 'gleichung', titel: 'Punkt und Kugelgleichung' },
+  { id: 'ebene', titel: 'Kugel und Ebene' },
+];
+export function neueAufgabe(stufe, aart) {
+  ({ stufe } = artZweig(aart, { punkt: 'leicht', gleichung: 'mittel', ebene: 'schwer' }, stufe));
   const M = [zufall(-3, 3), zufall(-3, 3), zufall(-3, 3)];
   const q = wahl(QU), r = q[3], d = mischen(q.slice(0, 3)).map((v) => v * wahl([1, -1]));
   const P = M.map((m, i) => m + d[i]);

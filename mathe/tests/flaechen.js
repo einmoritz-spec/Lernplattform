@@ -1,7 +1,7 @@
-import { neueAufgabe } from '../js/trainer/flaechen/index.js';
+import { arten as ARTEN, neueAufgabe } from '../js/trainer/flaechen/index.js';
 let fehler = 0, n = 0;
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 400; i++) {
-  const a = neueAufgabe(stufe), w = a.werte;
+for (const art of [undefined, ...ARTEN.map((x) => x.id), 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 60 : 400); i++) {
+  const a = neueAufgabe(stufe, art), w = a.werte;
   const antw = { ns: { keine: false, werte: w.L.map((z) => z.text().replace(/−/g, '-')) }, d: { d: w.d.toString() }, F: { F: w.F.toString() + '+C' }, A: { A: w.flaeche.wert.toFixed(2) } };
   w.teilI.forEach((I, j) => { antw[`I${j}`] = { I: I.wert.toFixed(4) }; });
   const ctx = { antworten: {} }; let s;

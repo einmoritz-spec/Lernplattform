@@ -1,7 +1,7 @@
 // Trainer: Newton-Verfahren – Näherungswerte für Nullstellen
 
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall } from '../gemeinsam.js';
+import { wahl, zufall, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Newton-Verfahren';
@@ -70,7 +70,13 @@ function zweiSchritte({ text, f, df, ftex, dftex, subF, subDf, x0, extra = [], v
   ] });
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'wurzel', titel: 'Wurzeln näherungsweise berechnen' },
+  { id: 'polynom', titel: 'Nullstellen von Polynomen' },
+  { id: 'intervall', titel: 'Vorzeichenwechsel und Newton' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { wurzel: 'leicht', polynom: 'mittel', intervall: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     // a keine Quadratzahl; Startwert nahe an √a
     let a;

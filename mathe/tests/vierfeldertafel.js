@@ -1,7 +1,7 @@
-import { neueAufgabe } from '../js/trainer/vierfeldertafel/index.js';
+import { arten as ARTEN, neueAufgabe } from '../js/trainer/vierfeldertafel/index.js';
 let fehler = 0, n = 0, unab = 0;
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 500; i++) {
-  const a = neueAufgabe(stufe), w = a.werte; if (w.istUnab) unab++;
+for (const art of [undefined, ...ARTEN.map((x) => x.id), 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 80 : 500); i++) {
+  const a = neueAufgabe(stufe, art), w = a.werte; if (w.istUnab) unab++;
   const V = w.voll; const sum = V[2][2];
   if (Math.abs(V[0][2] + V[1][2] - sum) > 1e-9 || Math.abs(V[2][0] + V[2][1] - sum) > 1e-9 || (!w.absolut && Math.abs(sum - 1) > 1e-9)) { fehler++; console.log('Summen'); }
   if (w.absolut && V.flat().some((x) => !Number.isInteger(x) || x < 0)) { fehler++; console.log('nicht ganzzahlig', V); }

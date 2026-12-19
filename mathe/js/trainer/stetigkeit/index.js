@@ -126,4 +126,11 @@ function knick() {
 }
 
 const VORRAT = { leicht: [sprung], mittel: [parameter, sprung], schwer: [luecke, knick, parameter] };
-export const neueAufgabe = (stufe) => wahl(VORRAT[stufe] || VORRAT.mittel)();
+export const arten = [
+  { id: 'sprung', titel: 'Sprungstellen erkennen' },
+  { id: 'parameter', titel: 'Parameter für Stetigkeit bestimmen' },
+  { id: 'luecke', titel: 'Definitionslücken' },
+  { id: 'knick', titel: 'Stetig und ohne Knick (differenzierbar)' },
+];
+const ARTEN = { sprung, parameter, luecke, knick };
+export const neueAufgabe = (stufe, art) => (ARTEN[art] || (art === 'mix' ? wahl(Object.values(ARTEN)) : wahl(VORRAT[stufe] || VORRAT.mittel)))();

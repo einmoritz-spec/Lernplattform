@@ -1,6 +1,6 @@
 // Trainer: Ebenenformen umwandeln (Parameterform, drei Punkte, Koordinatenform, Spurpunkte)
 
-import { zahlGleich, zahlWert } from '../gemeinsam.js';
+import { zahlGleich, zahlWert, artZweig } from '../gemeinsam.js';
 import { merke } from '../../core/diagnose.js';
 import { R, wahl, zufall, zv, zvNicht0, parallel, vTex, pTex, koordTex, liesVektor, gleich, pruefeVektor, koordFeld, pruefeKoord } from '../raum-gemeinsam.js';
 
@@ -59,7 +59,13 @@ const kSchritt = (n, d, A) => ({
   loesung: `\\(E\\colon\\ ${koordTex(n, d)}\\)`, loesungWert: true, zusammenfassung: () => `\\(E\\colon\\ ${koordTex(n, d)}\\)`,
 });
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'parameter', titel: 'Parameterform → Koordinatenform' },
+  { id: 'dreipunkte', titel: 'Ebene durch drei Punkte' },
+  { id: 'spurpunkte', titel: 'Spurpunkte' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { parameter: 'leicht', dreipunkte: 'mittel', spurpunkte: 'schwer' }, stufe));
   if (stufe === 'schwer') return spurpunkte();
   for (;;) {
     const A = zv(-3, 3);

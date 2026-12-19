@@ -1,5 +1,5 @@
 // Trainer: Vierfeldertafel per Drag & Drop ausfüllen
-import { zufall, wahl, mischen } from '../gemeinsam.js';
+import { zufall, wahl, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Vierfeldertafel ausfüllen';
@@ -35,7 +35,13 @@ function bild(sz, voll, fest, rel) {
   return { svg: s + '</svg>', bereiche };
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'wahrscheinlichkeit', titel: 'Wahrscheinlichkeit ablesen' },
+  { id: 'bedingt', titel: 'Bedingte Wahrscheinlichkeit' },
+  { id: 'relativ', titel: 'Mit relativen Häufigkeiten' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { wahrscheinlichkeit: 'leicht', bedingt: 'mittel', relativ: 'schwer' }, stufe));
   const sz = wahl(SZENEN), A = sz.A, B = sz.B, rel = stufe === 'schwer';
   const N = rel ? 20 : wahl([100, 200, 400, 500, 1000]);
   let T, voll;
