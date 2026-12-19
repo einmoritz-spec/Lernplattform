@@ -1789,7 +1789,7 @@ async function zeigeZeitschriften(heftId) {
 /* Stunden- und Jahresplanung werden erst beim ersten Öffnen geladen */
 let planungGeladen = null;
 function planungLaden() {
-  return planungGeladen ||= Promise.all([cssLaden("css/planung.css"), cssLaden("css/planung-gus.css"), cssLaden("css/planung-verlauf.css"), cssLaden("css/planung-lv.css"), cssLaden("css/jahr.css"), cssLaden("css/planung-woche.css"), ladeSkript("js/planung.js"), ladeSkript("js/planung-verlauf.js"), ladeSkript("js/planung-einheit.js"), ladeSkript("js/planung-reflexion.js"), ladeSkript("js/planung-entwurf.js"), ladeSkript("js/planung-ziele.js"), ladeSkript("js/planung-lv.js"), ladeSkript("js/jahr.js"), ladeSkript("js/planung-woche.js")]).catch(e => { planungGeladen = null; throw e; });
+  return planungGeladen ||= Promise.all([window.Schuljahr?.laden(), cssLaden("css/planung.css"), cssLaden("css/planung-gus.css"), cssLaden("css/planung-verlauf.css"), cssLaden("css/planung-lv.css"), cssLaden("css/jahr.css"), cssLaden("css/planung-woche.css"), ladeSkript("js/planung.js"), ladeSkript("js/planung-verlauf.js"), ladeSkript("js/planung-einheit.js"), ladeSkript("js/planung-reflexion.js"), ladeSkript("js/planung-entwurf.js"), ladeSkript("js/planung-ziele.js"), ladeSkript("js/planung-lv.js"), ladeSkript("js/jahr.js"), ladeSkript("js/planung-woche.js")]).catch(e => { planungGeladen = null; throw e; });
 }
 /* ---------- Unterricht gestalten: Klassenleben (Rituale, Spiele …) und Didaktik (Zeitschriftenbeiträge nach Schlüsseln) ---------- */
 const ZS_DIDAKTIK_GRUPPEN = [
@@ -1888,7 +1888,7 @@ function klasseVorbereiten(lader) {
   if (lader) klasseFortschritt = lader;
   return klasseLaden ||= (async () => {
     let n = 0; klasseFortschritt?.setze(.05);
-    await Promise.all([cssLaden("css/klasse.css"), ...KLASSE_DATEIEN.map(d => ladeSkript(`js/klasse/${d}.js`).then(() => klasseFortschritt?.setze(.05 + ++n / KLASSE_DATEIEN.length * .9)))]);
+    await Promise.all([window.Schuljahr?.laden(), cssLaden("css/klasse.css"), ...KLASSE_DATEIEN.map(d => ladeSkript(`js/klasse/${d}.js`).then(() => klasseFortschritt?.setze(.05 + ++n / KLASSE_DATEIEN.length * .9)))]);
   })().catch(e => { klasseLaden = null; throw e; }).finally(() => { klasseFortschritt = null; });
 }
 async function zeigeKlasse(werkzeug) {

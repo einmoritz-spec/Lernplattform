@@ -528,6 +528,11 @@ body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4cqw,120px)}
 .kw-li-kinder th.gr,.kw-li-kinder td.gr{text-align:center;padding-left:10px;padding-right:10px}
 .kw-li-kinder th.jg,.kw-li-kinder td.jg{text-align:center;padding-left:10px;padding-right:10px}
 .kw-li-kinder td.jg .kw-seg{flex-wrap:nowrap}
+.kw-li-kinder td.jg{white-space:nowrap}
+.kw-li-kinder td.jg .kw-seg{vertical-align:middle}
+.kw-jg-aus{font:700 12.5px Nunito,sans-serif;font-style:normal;color:var(--hell);margin-left:8px;padding:2px 8px;border-radius:9px;background:var(--flaeche);vertical-align:middle}
+.kw-li-kinder tr.weiter td{opacity:.5}
+.kw-li-kinder tr.weiter td:last-child{opacity:1}
 .kw-li-kinder td.gr select{font:700 14px Nunito,sans-serif;color:var(--tinte);background:var(--flaeche);border:0;border-radius:9px;padding:5px 6px;min-width:3.2em;text-align:center}
 .kw-li-fest-t{margin-top:26px!important}
 .kw-li-regeln .kw-pop-schalter{margin:2px 0 10px}

@@ -18,7 +18,7 @@
   let el, warnungen = [], zieh = null;
   const E = () => einst("gruppen", { art: "groesse", groesse: 4, anzahl: 6, rest: "gross", misch: "zufall", spalte: "allg", namen: "nummer", nichtWieder: true });
   /* Jahrgänge zählen nur bei gemischter Klasse, in der Kinder einen Jahrgang haben; sonst verhält sich alles wie vorher */
-  const jgAktiv = (k = klasse()) => !!k && KL.jahrgaenge(k).length > 1 && (k.kinder || []).some(c => KL.jahrgang(c.j));
+  const jgAktiv = (k = klasse()) => !!k && KL.jahrgaenge(k).length > 1 && (k.kinder || []).some(c => KL.jgZaehlt(c));
   const effektiv = (e, k) => { const x = { ...e }; if (!jgAktiv(k)) { x.jg = "egal"; if (x.misch === "paten") x.misch = "zufall"; } else if (!["egal", "gemischt", "gleich"].includes(x.jg)) x.jg = "egal"; return x; };
 
   /* ---------- Gruppengrößen ---------- */
@@ -36,7 +36,7 @@
     const idx = new Map(kinder.map((c, i) => [c.id, i]));
     const lv = kinder.map(c => niveau(c, e.spalte));
     const M = lv.reduce((a, b) => a + b, 0) / (lv.length || 1);
-    const jg = kinder.map(c => KL.jahrgang(c.j)), paten = e.misch === "paten";
+    const jg = kinder.map(c => KL.jgZaehlt(c)), paten = e.misch === "paten";
     const regeln = (k.regeln || []).map(r => [r.typ, idx.get(r.a), idx.get(r.b), r]).filter(r => r[1] != null && r[2] != null);
     // wer war zuletzt zusammen? (letzte Einteilung zählt stark, vorletzte schwach)
     const zuletzt = new Map();
@@ -76,7 +76,7 @@
   function einteilen(kinder, k, e) {
     e = effektiv(e, k);
     const gr = groessen(kinder.length, e); if (!gr.length) return { gruppen: [], verletzt: [] };
-    const lv = kinder.map(c => niveau(c, e.spalte)), jgw = kinder.map(c => KL.jahrgang(c.j) || 0);
+    const lv = kinder.map(c => niveau(c, e.spalte)), jgw = kinder.map(c => KL.jgZaehlt(c) || 0);
     const kosten = bewerter(kinder, k, e);
     const start = () => {
       let ord = mischen(kinder.map((_, i) => i));

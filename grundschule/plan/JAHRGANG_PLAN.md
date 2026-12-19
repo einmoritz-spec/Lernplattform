@@ -184,3 +184,26 @@ Alles nur sichtbar, wenn die Stunde/Einheit zu einer gemischten Klasse gehört (
 1. Kennzeichnung der Jahrgangsfassungen auf dem Blatt: dezente Punkte ● / ●● (Vorschlag) – oder „Kl. 1“ – oder nichts.
 2. Halbjahr-Vorgaben nur für Kl. 1 (Zahlenraum 10 im 1. Hj) als gekennzeichnete Praxis (Vorschlag).
 3. „Vorjahr“-Zusatz im Jahresplan nur bei gemischten Klassen (Vorschlag).
+
+
+## Aufrücken (Jahrgang je Kind rückt mit dem Schuljahr auf)
+
+Umgesetzt (Moritz bestätigt). Nichts an der Klasse ändert sich von selbst; nur der Jahrgang je Kind wird berechnet.
+
+- **Speicher:** am Kind `c.j` (1–4) und optional `c.js` = Schuljahr (Startjahr, 2026 = 26/27 wie `schuljahrJetzt()`), in dem `c.j` eingetragen
+  bzw. zuletzt von Hand gesetzt wurde. Ohne `c.js` (alte Daten) bleibt `c.j` fest, nichts springt um.
+- **Zentrale Funktion:** `Schuljahr.jahrgang(c, datum)` in `js/schuljahr.js` (Datum als Parameter, Standard heute; im Test `page.clock.set_fixed_time`).
+  Ergebnis: 1–4, 5 = „weitere Schule“, `undefined` = nicht angegeben. Aktuell = `c.j` + Zahl der seither begonnenen Schuljahre.
+  `KL.jahrgang(c, datum)` ruft sie auf; `KL.jgZaehlt(c)` liefert nur 1–4 (für Gruppen/Bereich). Der frühere Normalisierer heißt `KL.jgNorm`.
+- **Schuljahresbeginn:** erster Schultag nach den Sommerferien, die im Startjahr beginnen (`daten/kalender.json`, Land wie
+  `PlanKlassen.land()`; ohne Eintrag 1. August). Prüfung: TH 2027 → 23.8., HE 2027 → 9.8. (Juli 2027 noch Kl. 1, danach 2).
+  `sjBeginn` in `planung-woche.js` bleibt unverändert (anderer Zweck: Beschriftung von Stundenplan-Zeiträumen).
+- **Von Hand:** Jahrgang antippen speichert `c.j` und `c.js` = aktuelles Schuljahr (`Schuljahr.setze`); den aktiven noch einmal antippen löscht beides.
+- **Über 4:** Jahrgang 5 = „weitere Schule“, Kind bleibt erhalten (Entfernen nur von Hand), in der Klassenliste Zeile ausgegraut mit kleinem
+  Chip „weiter“; zählt in keiner Gruppierung (Gruppenkosten, Paten-Paare, Klassenbereich); in den Lernvoraussetzungen eigene Gruppe „weitere
+  Schule“ am Ende, nicht in der Zeile „Nach Jahrgang“ der Situation.
+- **Passt nicht mehr:** nur bei gemischter Klasse zeigt die Jahrgangsspalte hinter den Knöpfen einen kleinen grauen Chip mit dem Jahrgang (z. B. „3“
+  in Klasse 1/2). Normale Klasse zeigt nichts Neues (Pixelvergleich Klassenliste 3a vorher/nachher identisch).
+- **Sichern/Laden/Teilen:** `c.js` reist mit; beim Laden/Empfangen nur gültig (ganze Zahl 2000–2099, nur mit gültigem `c.j`), sonst verworfen.
+  Sync läuft über `gsp.klassenwerkzeuge`.
+- **Geladen:** `Schuljahr.laden()` hängt am Laden der Klassenwerkzeuge und der Planung (`klasseVorbereiten`, `planungLaden` in `app.js`).
