@@ -10,6 +10,24 @@ const gegen = (z) => (z === '-' ? '+' : '-');
 const ohneKl = (t) => t.replace(/^\\left\((.*)\\right\)$/, '$1');
 
 const REGELN = [
+  [/^Teilweise Wurzel ziehen/, () => 'Eine Wurzel ist erst vereinfacht, wenn unter ihr keine Quadratzahl mehr als Faktor steckt.'],
+  [/^Nenner rational machen/, () => 'Ergebnisse schreibt man ohne Wurzel im Nenner – so lassen sie sich leichter vergleichen und weiterverrechnen.'],
+  [/^(Potenzgesetze|Wurzelgesetze) anwenden|^Ausmultiplizieren, (Potenzgesetze|Wurzeln)/, () => 'Mit den Gesetzen wird jedes Glied für sich so einfach wie möglich – erst danach sieht man, was sich zusammenfassen lässt.'],
+  [/^Gleiche Potenzen herstellen/, () => 'Zusammenfassen geht nur bei gleichen Potenzen – deshalb zuerst die Exponenten angleichen.'],
+  [/^Gleichartige Glieder zusammenfassen/, () => 'Zum Schluss werden alle gleichartigen Glieder addiert.'],
+  [/^Umformen/, () => 'Erst mit den Potenz- und Wurzelgesetzen vereinfachen – dann sieht man, welches Verfahren passt.'],
+  [/^Mit dem Nenner multiplizieren/, () => 'Die Variable im Nenner stört. Mal Nenner fällt der Bruch weg.'],
+  [/^Gleiche Basis herstellen/, () => 'Potenzen mit verschiedenen Basen lassen sich nicht vergleichen. Schreibt man alle als Potenz derselben Zahl, geht es weiter.'],
+  [/^Potenzen zerlegen/, () => 'Die Potenzen haben verschiedene Exponenten und lassen sich so nicht zusammenfassen. Spaltet man die Zahl im Exponenten ab, steht überall dieselbe Potenz.'],
+  [/^Ausklammern$/, () => 'Jetzt kommt überall dieselbe Potenz vor – sie lässt sich ausklammern bzw. zusammenfassen.'],
+  [/^Exponenten vergleichen/, () => 'Gleiche Basis auf beiden Seiten: Die Potenzen sind nur gleich, wenn die Exponenten gleich sind.'],
+  [/^Gleiche Basis$/, () => 'Lässt sich die Zahl als Potenz derselben Basis schreiben, braucht man keinen Logarithmus.'],
+  [/^Logarithmieren/, () => 'Die Variable steht im Exponenten. Der Logarithmus ist die Gegenrechnung zum Potenzieren und holt sie dort herunter.'],
+  [/^Potenz allein stellen/, () => 'Die Gegenrechnung wirkt nur auf eine allein stehende Potenz – deshalb erst alles andere wegschaffen.'],
+  [/^(Eine )?Wurzel allein stellen/, () => 'Nur eine allein stehende Wurzel verschwindet beim Quadrieren ganz.'],
+  [/^Quadrieren/, () => 'Quadrieren ist die Gegenrechnung zum Wurzelziehen – danach ist die Wurzel weg.'],
+  [/^Beide Seiten hoch/, () => 'Potenzieren mit dem Kehrwert des Exponenten macht die Potenz bzw. Wurzel rückgängig.'],
+  [/^Mit .+ multiplizieren$/, () => 'Negative Exponenten stören bei der Substitution. Nach dem Multiplizieren kommen nur noch positive Exponenten vor.'],
   [/^In der Klammer zusammenfassen/, () => 'Innen zuerst: Was in der Klammer schon zusammengefasst werden kann, erledigt man vor dem Auflösen – das spart Arbeit.'],
   [/^Klammern? auflösen|Minusklammer/, () => 'Solange Klammern stehen, lassen sich die Glieder nicht zusammenfassen. Deshalb kommen die Klammern zuerst weg.'],
   [/^Produkte ausrechnen/, () => 'Erst wenn jedes Produkt ausgerechnet ist, sieht man, welche Glieder gleichartig sind.'],
@@ -55,6 +73,8 @@ const REGELN = [
   [/^Keine ganzen Zahlen/, () => 'Vieta klappt nur bei „schönen“ Lösungen. Sonst führt die Formel immer ans Ziel.'],
   [/^Konstante nach rechts/, () => 'Für die quadratische Ergänzung muss links nur stehen, was zum Binom gehört.'],
   [/^Quadratisch ergänzen/, () => 'So wird die linke Seite zu einem vollständigen Quadrat, aus dem man die Wurzel ziehen kann.'],
+  [/^Substitution/, (s, v) => { const z = /Setze \\\((z = .+?)\\\)/.exec((s.zeilen || []).join(' ')); return z && !z[1].includes(`${v}^{2}`) ? `Mit \\(${z[1]}\\) wird daraus eine quadratische Gleichung in \\(z\\), die man schon lösen kann.` : null; }],
+  [/^Rücksubstitution/, (s, v) => (/z = /.test(s.tex || '') || (s.tex || '').includes(`${v}^{2}`) ? null : `Gesucht ist \\(${v}\\), nicht \\(z\\) – deshalb jede Lösung für \\(z\\) zurück einsetzen.`)],
   [/^Substitution/, (s, v) => `Es kommen nur \\(${v}^4\\) und \\(${v}^2\\) vor. Mit \\(z = ${v}^2\\) wird daraus eine quadratische Gleichung, die man schon lösen kann.`],
   [/^Rücksubstitution/, (s, v) => `Gesucht ist \\(${v}\\), nicht \\(z\\) – deshalb zurück zu \\(${v}^2 = z\\).`],
   [/^Nullstelle raten/, () => 'Für Gleichungen dritten Grades gibt es in der Schule keine Formel. Eine erratene Lösung macht daraus eine quadratische Gleichung.'],
@@ -64,7 +84,7 @@ const REGELN = [
 ];
 
 export function warumVon(s, v = 'x') {
-  for (const [re, f] of REGELN) if (re.test(s.titel || '')) return f(s, v);
+  for (const [re, f] of REGELN) if (re.test(s.titel || '')) { const w = f(s, v); if (w) return w; }
   return '';
 }
 

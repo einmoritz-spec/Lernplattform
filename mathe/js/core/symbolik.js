@@ -20,6 +20,9 @@ const F = (m) => new EingabeFehler(m);
 // ---------- Einlesen ----------
 export function normalisieren(s) {
   return String(s)
+    // n-te Wurzel und Logarithmus mit Basis: root(3, x), wurzel(3; x), cbrt(x), ∛x, log(2, x) → sqrt_3(x), log_2(x)
+    .replace(/(?:root|wurzel|sqrt|√)\s*\(\s*(\d+)\s*[,;]\s*/gi, 'sqrt_$1(').replace(/cbrt\s*\(/g, 'sqrt_3(').replace(/∛/g, 'sqrt_3').replace(/∜/g, 'sqrt_4')
+    .replace(/log\s*\(\s*(\d+(?:[.,]\d+)?|e)\s*[,;]\s*/g, (m, b) => `log_${b.replace(',', '.')}(`)
     .replace(/[−–]/g, '-').replace(/[·×]/g, '*').replace(/[:÷]/g, '/')
     .replace(/²/g, '^2').replace(/³/g, '^3').replace(/[\[{]/g, '(').replace(/[\]}]/g, ')')
     .replace(/(\d),(\d)/g, '$1.$2').replace(/\s+/g, '').replace(/pi/g, 'π').replace(/√/g, 'sqrt').replace(/wurzel/g, 'sqrt').replace(/betrag/g, 'abs').replace(/<=|=</g, '≤').replace(/>=|=>/g, '≥');
@@ -103,10 +106,16 @@ export function einlesen(text) {
       p++;
       let basis = null;
       if (t.n === 'log' && ist('_')) { p++; basis = einfach(); }
+      let idx = null;
+      if (t.n === 'sqrt' && ist('_')) {
+        p++; idx = einfach();
+        if (idx.t !== 'z' || !idx.b.ganz || idx.b.z < 2 || idx.b.z > 12) throw F('Der Wurzelexponent muss eine ganze Zahl ab 2 sein, z. B. sqrt_3(x).');
+      }
       let a;
       if (ist('(')) { p++; a = summe(); if (!ist(')')) throw F('Eine schließende Klammer fehlt.'); p++; }
       else if (t.n === 'sqrt') a = einfach();
       else throw F(`Nach „${t.n}“ fehlt die Klammer, z. B. ${t.n}(x).`);
+      if (idx && idx.b.z !== 2) return { t: 'pow', a: a.t === 'add' ? { t: 'kl', a } : a, b: zahl(new Bruch(1, idx.b.z)), wurzel: idx.b.z };
       if (t.n === 'exp') return { t: 'pow', a: { t: 'v', n: 'e' }, b: a.t === 'add' ? { t: 'kl', a } : a };
       return { t: 'fn', n: t.n, a, basis };
     }
@@ -296,7 +305,7 @@ export function tex(k) {
         let t = x.t === 'add' || x.t === 'neg' || (x.t === 'z' && x.b.vz < 0 && i > 0) ? `\\left(${tex(x)}\\right)` : tex(x);
         if (i > 0) {
           const vor = k.a[i - 1];
-          const zahlFolgt = x.t === 'z' || (x.t === 'mono' && !x.c.eq(1)) || (x.t === 'div') || (x.t === 'pow' && x.a.t === 'z');
+          const zahlFolgt = x.t === 'z' || (x.t === 'mono' && !x.c.eq(1)) || (x.t === 'div') || (x.t === 'pow' && x.a.t === 'z' && !x.wurzel);
           const sep = zahlFolgt || x.t === 'neg' || (vor.t === 'kl' && x.t === 'z') ? ' \\cdot ' : '';
           out += sep + t;
         } else out += t;
@@ -305,6 +314,7 @@ export function tex(k) {
     }
     case 'div': return `\\frac{${tex(entklammert(k.z))}}{${tex(entklammert(k.n))}}`;
     case 'pow': {
+      if (k.wurzel) return `\\sqrt[${k.wurzel}]{${tex(entklammert(k.a))}}`;
       if (k.a.t === 'fn' && ['sin', 'cos', 'tan'].includes(k.a.n)) return `\\${k.a.n}^{${tex(entklammert(k.b))}}\\left(${tex(entklammert(k.a.a))}\\right)`;
       const b = k.a.t === 'kl' || k.a.t === 'v' || k.a.t === 'fn' || (k.a.t === 'z' && k.a.b.vz >= 0 && k.a.b.ganz) ? tex(k.a) : `\\left(${tex(k.a)}\\right)`;
       return `${b}^{${tex(entklammert(k.b))}}`;

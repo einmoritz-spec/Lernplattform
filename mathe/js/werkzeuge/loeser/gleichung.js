@@ -3,7 +3,7 @@
 
 import { Bruch, kgV } from '../../core/bruch.js';
 import { Zahl } from '../../core/zahl.js';
-import { MPoly, alsPoly, ausPoly, tex, polyTex, zahl, variablenVon, echteVariablen, nennerMitVariable, alsRational, wertBruch, einsetzen, EingabeFehler } from '../../core/symbolik.js';
+import { enthaelt, MPoly, alsPoly, ausPoly, tex, polyTex, zahl, variablenVon, echteVariablen, nennerMitVariable, alsRational, wertBruch, einsetzen, EingabeFehler } from '../../core/symbolik.js';
 import { zerlege, zerlegungTex, ausMPoly, zuMPoly, kgVZerlegung, teileZerlegung } from '../../core/faktor.js';
 import { schritt as termSchritt } from './vereinfachen.js';
 import { loesePoly, exakt, ordinal } from './polygleichung.js';
@@ -28,7 +28,39 @@ const klKnoten = (k) => (k.t === 'add' ? { t: 'kl', a: k } : k);
 const ohneKl = (k) => (k.t === 'kl' ? ohneKl(k.a) : k);
 
 // ---------- Einstieg ----------
+// x^(-n) → 1/x^n (Variable in der Basis, negativer ganzzahliger Exponent)
+function negativeExponenten(k) {
+  const neu = (x) => negativeExponenten(x);
+  switch (k.t) {
+    case 'gl': return { ...k, l: neu(k.l), r: neu(k.r) };
+    case 'add': return { ...k, a: k.a.map((x) => ({ s: x.s, k: neu(x.k) })) };
+    case 'mul': return { ...k, a: k.a.map(neu) };
+    case 'div': return { ...k, z: neu(k.z), n: neu(k.n) };
+    case 'kl': case 'neg': case 'fn': return { ...k, a: neu(k.a) };
+    case 'pow': {
+      const a = neu(k.a);
+      let e = null;
+      try { e = alsPoly(k.b); } catch { e = null; }
+      if (e && e.konstant && k.b.t !== 'z' && e.wert.ganz && e.wert.z >= 0 && !k.wurzel) return { ...k, a, b: zahl(e.wert) };
+      if (variablenVon(a).size && e && e.konstant && e.wert.ganz && e.wert.z < 0) {
+        const n = -e.wert.z;
+        return { t: 'div', z: zahl(1), n: n === 1 ? (a.t === 'kl' ? a.a : a) : { t: 'pow', a: a.t === 'add' ? { t: 'kl', a } : a, b: zahl(n) } };
+      }
+      return { ...k, a, b: neu(k.b) };
+    }
+  }
+  return k;
+}
+
 export function loeseGleichung(baum, opt = {}) {
+  const neg = negativeExponenten(baum);
+  if (tex(neg) !== tex(baum)) {
+    const r = loeseGleichung(neg, opt);
+    const negExp = (x) => { if (x.t !== 'pow' || !variablenVon(x.a).size) return false; try { const e = alsPoly(x.b); return !!e && e.konstant && e.wert.vz < 0; } catch { return false; } };
+    if (enthaelt(baum, negExp)) r.schritte?.splice(1, 0, { titel: 'Negative Exponenten als Bruch', zeilen: ['\(a^{-n} = \frac{1}{a^n}\)'], tex: `${tex(neg.l)} = ${tex(neg.r)}` });
+    if (r.schritte?.[0]?.titel === 'Gleichung') r.schritte[0].tex = `${tex(baum.l)} ${baum.rel ? '' : '='} ${tex(baum.r)}`;
+    return r;
+  }
   const vars = echteVariablen(baum);
   if (baum.rel) return loeseUngleichung(baum, opt);
   if (istTranszendent(baum)) return loeseTranszendent(baum, opt);

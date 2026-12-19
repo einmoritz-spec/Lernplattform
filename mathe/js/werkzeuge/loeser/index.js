@@ -5,6 +5,7 @@ import { einlesen, normalisieren, tex, alsPoly, variablenVon, echteVariablen, ne
 import { vereinfache } from './vereinfachen.js';
 import { loeseGleichung, GRUNDMENGEN, standardZiel } from './gleichung.js';
 import { vereinfacheBruchterm } from './bruchterm.js';
+import { vereinfachePotenzterm, brauchtPotenzterm } from './potenzterm.js';
 import { QUAD } from './polygleichung.js';
 import { istTranszendent } from './transzendent.js';
 import { faktorisiere, polynomdivision, horner } from '../terme/index.js';
@@ -20,7 +21,7 @@ import { formel, mitFormeln } from '../../ui/formel.js';
 import { icon } from '../../ui/icons.js';
 
 const TERM_METHODEN = [['vereinfachen', 'Vereinfachen'], ['faktorisieren', 'Faktorisieren'], ['division', 'Division'], ['horner', 'Horner']];
-const TYPEN = { linear: 'Lineare Gleichung', quadratisch: 'Quadratische Gleichung', nullprodukt: 'Produkt gleich null', bruchgleichung: 'Bruchgleichung', formel: 'Formel umstellen', aussage: 'Aussage', wurzelgleichung: 'Wurzelgleichung', betragsgleichung: 'Betragsgleichung', exponentialgleichung: 'Exponentialgleichung', logarithmusgleichung: 'Logarithmusgleichung', naeherung: 'Näherungslösung', trigonometrisch: 'Trigonometrische Gleichung', ungleichung: 'Ungleichung' };
+const TYPEN = { linear: 'Lineare Gleichung', quadratisch: 'Quadratische Gleichung', nullprodukt: 'Produkt gleich null', bruchgleichung: 'Bruchgleichung', formel: 'Formel umstellen', aussage: 'Aussage', wurzelgleichung: 'Wurzelgleichung', potenzgleichung: 'Potenzgleichung', betragsgleichung: 'Betragsgleichung', exponentialgleichung: 'Exponentialgleichung', logarithmusgleichung: 'Logarithmusgleichung', naeherung: 'Näherungslösung', trigonometrisch: 'Trigonometrische Gleichung', ungleichung: 'Ungleichung' };
 
 // ---------- Analyse ----------
 export function analysiere(text) {
@@ -64,9 +65,24 @@ export function loese(z) {
     if (r.parameter) r.merk = 'parameter';
     return { ...r, typ, merk: r.merk, analyse: a };
   }
-  const m = a.bruch ? 'vereinfachen' : z.methodeT;
+  const pot = brauchtPotenzterm(a.baum);
+  const m = a.bruch || pot ? 'vereinfachen' : z.methodeT;
+  if (pot) {
+    const r = vereinfachePotenzterm(a.baum);
+    const wurzel = r.rechner.stil.wurzel;
+    return {
+      typ: wurzel ? 'Wurzelterm' : 'Potenzterm', merk: wurzel ? 'wurzelterm' : 'potenzterm', analyse: a, schritte: r.schritte,
+      art: 'eindeutig', text: r.geaendert ? 'Vereinfacht' : 'Schon vereinfacht', tex: r.ergebnisTex,
+    };
+  }
   if (a.bruch) {
-    const r = vereinfacheBruchterm(a.baum);
+    let r;
+    try { r = vereinfacheBruchterm(a.baum); } catch (e) {
+      // z. B. Quotient von Produkten mit mehreren Variablen: mit den Potenzgesetzen kürzen
+      const p = vereinfachePotenzterm(a.baum);
+      if (p.ergebnis.some((g) => [...g.f.values()].some((x) => x.art === 't'))) throw e;
+      return { typ: 'Potenzterm', merk: 'potenzterm', analyse: a, schritte: p.schritte, art: 'eindeutig', text: p.geaendert ? 'Vereinfacht' : 'Schon vereinfacht', tex: p.ergebnisTex };
+    }
     return { ...r, typ: 'Bruchterm', merk: 'bruchterm', analyse: a };
   }
   if (m === 'vereinfachen') {
@@ -194,7 +210,7 @@ export function loeserWerkzeug(huelle, { speicher, sichern }) {
     }
     // Optionen
     let o = '';
-    if (a.art === 'term') { if (!a.bruch) o += segment('loMT', TERM_METHODEN, z.methodeT); }
+    if (a.art === 'term') { if (!a.bruch && !brauchtPotenzterm(a.baum)) o += segment('loMT', TERM_METHODEN, z.methodeT); }
     else if (a.formel) {
       const nach = a.vars.includes(z.nach) ? z.nach : a.nach;
       o += `<div class="lo-grund"><span>Umstellen nach</span>${segment('loNach', a.vars.map((v) => [v, formel(v)]), nach)}</div>`;

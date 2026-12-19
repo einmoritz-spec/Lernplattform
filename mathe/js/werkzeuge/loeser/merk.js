@@ -1,6 +1,28 @@
 // Merkkästen: kurze Erklärung je Methode mit Beispiel
 
 export const MERK = {
+  potenzterm: {
+    titel: 'Potenzgesetze',
+    punkte: [
+      'Gleiche Basis: \\(a^m \\cdot a^n = a^{m+n}\\) und \\(\\frac{a^m}{a^n} = a^{m-n}\\).',
+      'Gleicher Exponent: \\(a^n \\cdot b^n = (a \\cdot b)^n\\) und \\(\\frac{a^n}{b^n} = \\left(\\frac{a}{b}\\right)^n\\).',
+      'Potenz einer Potenz: \\(\\left(a^m\\right)^n = a^{m \\cdot n}\\).',
+      'Sonderfälle: \\(a^0 = 1\\), \\(a^{-n} = \\frac{1}{a^n}\\), \\(a^{\\frac{p}{q}} = \\sqrt[q]{a^p}\\).',
+      'Addieren lassen sich nur gleiche Potenzen: \\(3x^2 + 5x^2 = 8x^2\\), aber \\(x^2 + x^3\\) bleibt stehen.',
+    ],
+    beispiel: '\\frac{a^5 \\cdot a^{-2}}{a^2} = a^{5-2-2} = a',
+  },
+  wurzelterm: {
+    titel: 'Wurzelgesetze',
+    punkte: [
+      '\\(\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}\\) und \\(\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}\\) (für \\(a, b \\ge 0\\)).',
+      'Teilweise Wurzel ziehen: Quadratzahl abspalten, \\(\\sqrt{50} = \\sqrt{25 \\cdot 2} = 5\\sqrt{2}\\).',
+      'Nur gleiche Wurzeln lassen sich addieren: \\(3\\sqrt{2} + 5\\sqrt{2} = 8\\sqrt{2}\\), aber \\(\\sqrt{2} + \\sqrt{3}\\) bleibt stehen.',
+      'Nenner rational machen: mit der Wurzel erweitern, \\(\\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}\\); bei \\(a + \\sqrt{b}\\) im Nenner mit \\(a - \\sqrt{b}\\) erweitern (3. binomische Formel).',
+      'Eine Wurzel ist eine Potenz: \\(\\sqrt[n]{a} = a^{\\frac{1}{n}}\\) – damit gelten alle Potenzgesetze.',
+    ],
+    beispiel: '\\sqrt{12} + \\sqrt{27} = 2\\sqrt{3} + 3\\sqrt{3} = 5\\sqrt{3}',
+  },
   vereinfachen: {
     titel: 'Terme vereinfachen',
     punkte: [
@@ -160,6 +182,16 @@ export const MERK = {
     ],
     beispiel: '\\sqrt{x+5} = x - 1 \\;\\Rightarrow\\; x + 5 = (x-1)^2 \\;\\Rightarrow\\; x = 4 \\text{ (}x = -1\\text{ fällt bei der Probe weg)}',
   },
+  potenzgl: {
+    titel: 'Potenzgleichungen',
+    punkte: [
+      'Die Potenz allein auf eine Seite bringen: \\(A^{\\frac{p}{q}} = c\\).',
+      'Mit dem Kehrwert des Exponenten potenzieren: \\(A = c^{\\frac{q}{p}}\\). Bei \\(\\sqrt[n]{A} = c\\) beide Seiten hoch \\(n\\).',
+      'Potenzen mit gebrochenem Exponenten und Wurzeln sind nur für Basen \\(\\ge 0\\) erklärt und nie negativ – ist \\(c < 0\\), gibt es keine Lösung.',
+      'Zum Schluss die Probe machen.',
+    ],
+    beispiel: 'x^{\\frac{3}{2}} = 8 \\;\\Rightarrow\\; x = 8^{\\frac{2}{3}} = 4',
+  },
   betrag: {
     titel: 'Betragsgleichungen',
     punkte: [
@@ -175,6 +207,8 @@ export const MERK = {
       'Die Potenz allein stellen: \\(b^{\\ldots} = r\\). Ist \\(r \\le 0\\), gibt es keine Lösung.',
       'Lässt sich \\(r\\) als Potenz von \\(b\\) schreiben, die Exponenten vergleichen.',
       'Sonst logarithmieren: \\(b^x = r \\Leftrightarrow x = \\log_b(r) = \\frac{\\ln(r)}{\\ln(b)}\\).',
+      'Verschiedene Basen wie \\(4^x\\) und \\(2^x\\): auf eine gemeinsame Basis bringen, \\(4^x = 2^{2x}\\).',
+      'Bei \\(b^{x+1}\\) und \\(b^x\\) zusammen: zerlegen, \\(b^{x+1} = b \\cdot b^x\\), dann \\(b^x\\) ausklammern.',
       'Bei \\(b^{2x}\\) und \\(b^x\\) zusammen hilft die Substitution \\(z = b^x\\).',
       '\\(\\mathrm{e}^{\\ldots}\\) ist nie 0 – bei einem Produkt gleich 0 zählt nur der andere Faktor.',
     ],
