@@ -23,7 +23,7 @@ html.gs-dunkel .lsy-chip{background:#2a2d31;color:#eee}
 @media (max-width:640px){
   .lsy-chip span{display:none}
   .lsy-qr{width:88px;height:88px}
-  .lps-zeile.lsy-koppeln{flex-wrap:nowrap}
+  .lps-zeile.lsy-koppeln:has(.lsy-qr){flex-wrap:nowrap}
   .lsy-kn .lps-k{flex:1;justify-content:center}
 }
 .lsy-anders{margin-top:18px}
