@@ -1,7 +1,7 @@
 // Trainer: Negative Zahlen – Zahlengerade, Vergleichen, Addieren und Subtrahieren
 
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, nichtNull } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Negative Zahlen';
@@ -18,7 +18,7 @@ function gerade(punkte) {
   return { raster: false, funktionen: [], polygone: [L([-10.6, 0], [10.6, 0], '#0f172a', 2), ...ticks], texte: [...texte, ...pt.map(([n, x], i) => ({ x, y: 0.95, text: n, farbe: FARBEN[i % 3] }))], punkte: pt.map(([, x], i) => ({ x, y: 0, farbe: FARBEN[i % 3], r: 6 })), mitte: { x: 0, y: 0 }, einheiten: { x: 24, y: 9 } };
 }
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     let a, b; do { a = zufall(-9, 9); b = zufall(-9, 9); } while (a === b || Math.abs(a - b) < 2);
     return folge({ text: 'Lies die Punkte \\(A\\) und \\(B\\) auf der Zahlengeraden ab.', tex: null, grafik: gerade({ A: a, B: b }), schritte: [
@@ -42,4 +42,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'm', titel: 'Malnehmen', frage: `\\(${k(b)} \\cdot ${k(c)} = ?\\)`, felder: [{ label: '=', soll: b * c }], tipps: ['Gleiche Vorzeichen: Ergebnis positiv. Verschiedene Vorzeichen: negativ.'], loesung: `\\(${m(b * c)}\\)` }),
     zahlSchritt({ id: 'd', titel: 'Teilen', frage: `\\(${m(b * c * 2)} : ${k(c)} = ?\\)`, felder: [{ label: '=', soll: b * 2 }], tipps: ['Dieselbe Vorzeichenregel wie beim Malnehmen.'], loesung: `\\(${m(b * 2)}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'zahlengerade', titel: 'Zahlengerade' },
+  { id: 'addieren', titel: 'Addieren und Subtrahieren' },
+  { id: 'multiplizieren', titel: 'Malnehmen und Teilen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { zahlengerade: 'leicht', addieren: 'mittel', multiplizieren: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

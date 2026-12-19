@@ -1,5 +1,5 @@
 // Trainer: Zufallsexperimente – sicher/möglich/unmöglich, Wahrscheinlichkeit als Bruch, erwartete Häufigkeit
-import { zufall, wahl, mischen } from '../gemeinsam.js';
+import { zufall, wahl, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, reihenSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Zufallsexperimente';
@@ -13,7 +13,7 @@ const EREIGNISSE = [
 ];
 const FARB = ['rote', 'blaue', 'grüne', 'gelbe'];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const e = mischen(EREIGNISSE).slice(0, 4);
     return folge({ text: 'Ein Zufallsexperiment wird einmal durchgeführt.', schritte: [
@@ -34,4 +34,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'p', titel: 'Wahrscheinlichkeit', frage: 'Wie groß ist die Wahrscheinlichkeit für Rot (in Prozent, auf 1 Stelle)?', felder: [{ label: 'P =', soll: +((100 * k) / s).toFixed(1), nach: '\\%' }], tol: 0.11, tipps: ['\\(\\frac{\\text{rote Felder}}{\\text{alle Felder}}\\)'], loesung: `\\(\\frac{${k}}{${s}} \\approx ${String(+((100 * k) / s).toFixed(1)).replace('.', '{,}')}\\,\\%\\)` }),
     zahlSchritt({ id: 'e', titel: 'Erwartete Häufigkeit', frage: `Wie oft erwartet man ungefähr Rot bei ${d} Drehungen?`, felder: [{ label: '\\text{Anzahl} \\approx', soll: (d * k) / s }], tipps: ['Wahrscheinlichkeit mal Anzahl der Drehungen.'], loesung: `\\(\\frac{${k}}{${s}} \\cdot ${d} = ${(d * k) / s}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'sicher', titel: 'Sicher, möglich, unmöglich' },
+  { id: 'urne', titel: 'Urne' },
+  { id: 'gluecksrad', titel: 'Glücksrad und Erwartung' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { sicher: 'leicht', urne: 'mittel', gluecksrad: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

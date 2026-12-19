@@ -1,6 +1,6 @@
 // Trainer: Schriftlich rechnen – Überschlag, Ergebnis, Probe
 
-import { wahl, zufall } from '../gemeinsam.js';
+import { wahl, zufall, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Schriftlich rechnen';
@@ -9,7 +9,7 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\\,');
 const r1 = (n) => { const l = String(n).length - 1; return Math.round(n / 10 ** l) * 10 ** l; };
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const plus = Math.random() < 0.5, a = zufall(1200, 8999), b = zufall(1200, plus ? 8999 : a - 100);
     const e = plus ? a + b : a - b, op = plus ? '+' : '-';
@@ -33,4 +33,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'e', titel: 'Quotient und Rest', frage: 'Berechne das Ergebnis mit Rest.', felder: [{ label: 'Quotient =', soll: q }, { label: 'Rest =', soll: rest }], tipps: ['Schriftlich: schrittweise von links die Stellen herunterholen.'], loesung: `\\(${fmt(a)} : ${b} = ${q}\\ \\text{Rest}\\ ${rest}\\)` }),
     zahlSchritt({ id: 'p', titel: 'Probe', frage: `Probe: \\(${q} \\cdot ${b} + ${rest}\\) = ?`, felder: [{ label: '=', soll: a }], tipps: ['Quotient mal Teiler plus Rest ergibt die Ausgangszahl.'], loesung: `\\(${fmt(a)}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'addieren', titel: 'Addieren und Subtrahieren' },
+  { id: 'multiplizieren', titel: 'Multiplizieren' },
+  { id: 'dividieren', titel: 'Dividieren mit Rest' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { addieren: 'leicht', multiplizieren: 'mittel', dividieren: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

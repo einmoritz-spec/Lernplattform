@@ -1,5 +1,5 @@
 // Trainer: Aussagen, Umkehrung und Gegenbeispiele
-import { wahl, mischen } from '../gemeinsam.js';
+import { wahl, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Aussagen und Umkehrung';
@@ -159,7 +159,7 @@ const GEGEN = [
   },
 ];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     let auswahl = mischen(AUSSAGEN).slice(0, 3);
     // nicht alle drei gleich: sonst rät man nach Muster
@@ -180,4 +180,15 @@ export function neueAufgabe(stufe) {
   }
   const g = wahl(GEGEN)();
   return folge({ text: g.text.includes('Widerlege') ? g.text : `${g.text} Widerlege sie mit einem Gegenbeispiel.`, schritte: g.schritte });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'wahrfalsch', titel: 'Wahr oder falsch?' },
+  { id: 'umkehrung', titel: 'Umkehrung' },
+  { id: 'gegenbeispiel', titel: 'Gegenbeispiel finden' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { wahrfalsch: 'leicht', umkehrung: 'mittel', gegenbeispiel: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

@@ -1,5 +1,5 @@
 // Trainer: Römische Zahlen
-import { zufall, mischen } from '../gemeinsam.js';
+import { zufall, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Römische Zahlen';
@@ -14,7 +14,7 @@ const optionen = (n) => {
 };
 const erklaere = (n) => TAB.reduce((l, [w, z]) => { while (n >= w) { l.push(`${z} = ${w}`); n -= w; } return l; }, []).join(', ');
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const n = zufall(4, 39), r = roemisch(n);
     return folge({ text: 'Lies die römische Zahl.', tex: `\\text{${r}}`, schritte: [
@@ -35,4 +35,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 's', titel: 'Addieren', frage: 'Wie groß ist die Summe?', felder: [{ label: '\\text{Summe} =', soll: s }], tipps: ['Normal addieren.'], loesung: `\\(${a} + ${b} = ${s}\\)` }),
     auswahlSchritt({ id: 'r', titel: 'Zurück ins Römische', frage: `Wie schreibt man \\(${s}\\) römisch?`, optionen: optionen(s), soll: roemisch(s), tipps: ['Größte Werte zuerst.'], loesung: `\\(${s}\\) = ${roemisch(s)}` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'lesen', titel: 'Römische Zahlen lesen' },
+  { id: 'schreiben', titel: 'Römisch schreiben' },
+  { id: 'rechnen', titel: 'Römisch rechnen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { lesen: 'leicht', schreiben: 'mittel', rechnen: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

@@ -1,6 +1,6 @@
 // Trainer: Kreis – Umfang, Fläche, Kreisausschnitt, Kreisring
 
-import { wahl, zufall, mischen, dezTex } from '../gemeinsam.js';
+import { wahl, zufall, mischen, dezTex, artZweig } from '../gemeinsam.js';
 import { zahlTeil, teilAufgabe } from '../potenzen/gemeinsam.js';
 
 export const titel = 'Kreis';
@@ -29,7 +29,18 @@ const SCHWER = [
   () => { const k = wahl([2, 3]); return zahlTeil({ titel: 'Radius vervielfachen', frage: `Der Radius eines Kreises wird ver${k === 2 ? 'doppelt' : 'dreifacht'}. Um welchen Faktor wächst die Fläche?`, tex: '\\text{Faktor}', soll: k * k, tipps: ['\\(\\pi (kr)^2 = k^2 \\cdot \\pi r^2\\)'], loesung: `${k}^2 = ${k * k}`, falsch: [{ wert: k, hinweis: 'Der Radius geht quadratisch in die Fläche ein.' }] }); },
 ];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const vorrat = stufe === 'leicht' ? LEICHT : stufe === 'mittel' ? MITTEL : SCHWER;
   return teilAufgabe('Berechne (auf zwei Nachkommastellen).', mischen(vorrat).map((g) => g()));
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'grundlagen', titel: 'Umfang und Fläche' },
+  { id: 'teile', titel: 'Kreisring, Ausschnitt, Bogen' },
+  { id: 'anwendung', titel: 'Anwendungen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { grundlagen: 'leicht', teile: 'mittel', anwendung: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

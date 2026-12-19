@@ -1,5 +1,5 @@
 // Trainer: Gemischte Zahlen, unechte Brüche und Größenvergleich
-import { zufall, wahl, mischen } from '../gemeinsam.js';
+import { zufall, wahl, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Gemischte Zahlen';
@@ -7,7 +7,7 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const gem = (g, z, n) => `${g}\\frac{${z}}{${n}}`;
 const bruch = (z, n) => `\\frac{${z}}{${n}}`;
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const n = wahl([3, 4, 5, 6, 8]), g = zufall(1, 5), r = zufall(1, n - 1), z = g * n + r;
     return folge({ text: 'Schreibe den unechten Bruch als gemischte Zahl.', tex: bruch(z, n), schritte: [
@@ -31,4 +31,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'd', titel: 'Alles als Dezimalzahl', frage: 'Gib die ersten beiden Zahlen als Dezimalzahlen an.', felder: [{ label: '1.\\ \\text{Zahl} =', soll: va }, { label: '2.\\ \\text{Zahl} =', soll: vb }], tipps: ['Brüche in Dezimalzahlen umwandeln (Zähler durch Nenner).'], loesung: `\\(${alle[0].t} = ${String(va).replace('.', '{,}')}\\), \\(${alle[1].t} = ${String(vb).replace('.', '{,}')}\\)` }),
     auswahlSchritt({ id: 'g', titel: 'Größte Zahl', frage: 'Welche Zahl ist die größte?', optionen: alle.map((x, i) => ({ id: String(i), text: `\\(${x.t}\\)` })), soll: String(alle.indexOf(gross)), tipps: ['Die Dezimalzahlen vergleichen.'], loesung: `Die größte Zahl ist \\(${gross.t}\\).` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'gemischt', titel: 'Als gemischte Zahl' },
+  { id: 'unecht', titel: 'Als unechter Bruch' },
+  { id: 'vergleichen', titel: 'Vergleichen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { gemischt: 'leicht', unecht: 'mittel', vergleichen: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

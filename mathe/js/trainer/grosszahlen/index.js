@@ -1,6 +1,6 @@
 // Trainer: Große Zahlen – Stellenwerte, Runden, Ordnen, Überschlag
 
-import { wahl, zufall, mischen } from '../gemeinsam.js';
+import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Große Zahlen und Runden';
@@ -10,7 +10,7 @@ const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\\,');
 const NAME = ['Einer', 'Zehner', 'Hunderter', 'Tausender', 'Zehntausender', 'Hunderttausender', 'Millionen'];
 const rund = (n, s) => Math.round(n / s) * s;
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const stellen = stufe === 'leicht' ? 5 : stufe === 'mittel' ? 6 : 7;
   const n = zufall(10 ** (stellen - 1) + 1, 10 ** stellen - 1);
   const s = String(n);
@@ -37,4 +37,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 's', titel: 'Genaue Summe', frage: 'Berechne die genaue Gesamtzahl.', felder: [{ label: 'Summe =', soll: a + b + c }], tipps: ['Schriftlich addieren, Stelle für Stelle.'], loesung: `\\(${fmt(a + b + c)}\\)` }),
     zahlSchritt({ id: 'm', titel: 'In Millionen', frage: 'Gib die Summe in Millionen an (eine Nachkommastelle).', felder: [{ label: '≈', soll: Math.round((a + b + c) / 100000) / 10, nach: '\\text{ Mio.}' }], tol: 0.051, tipps: ['1 Million = 1\\,000\\,000.'], loesung: `\\(\\approx ${String(Math.round((a + b + c) / 100000) / 10).replace('.', '{,}')}\\ \\text{Mio.}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'stellenwert', titel: 'Stellenwert und Runden' },
+  { id: 'vergleichen', titel: 'Vergleichen' },
+  { id: 'ueberschlag', titel: 'Überschlag und Summe' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { stellenwert: 'leicht', vergleichen: 'mittel', ueberschlag: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

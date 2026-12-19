@@ -1,5 +1,5 @@
 // Trainer: Stellenwerte, Zehnerpotenzen und Runden
-import { zufall, wahl } from '../gemeinsam.js';
+import { zufall, wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Stellenwerte und Runden';
@@ -7,7 +7,7 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const dez = (v) => String(+v.toPrecision(12)).replace('.', '{,}');
 const NAMEN = { '-3': 'Tausendstel', '-2': 'Hundertstel', '-1': 'Zehntel', 0: 'Einer', 1: 'Zehner', 2: 'Hunderter', 3: 'Tausender' };
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     // Zahl mit 3 Vor- und 2 Nachkommastellen, eine Ziffer ungleich 0 unterstrichen
     let ziff;
@@ -36,4 +36,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'g', titel: 'Entscheidungsziffer', frage: 'Welche Ziffer entscheidet über das Auf- oder Abrunden (die Ziffer direkt hinter der Rundungsstelle)?', felder: [{ label: '\\text{Ziffer} =', soll: ziffer }], tipps: ['Die Ziffer rechts neben der Rundungsstelle.'], loesung: `Entscheidend ist die Ziffer ${ziffer}.` }),
     zahlSchritt({ id: 'r', titel: 'Gerundeter Wert', frage: 'Wie lautet die gerundete Zahl?', felder: [{ label: '\\text{gerundet} =', soll: +r.toFixed(2) }], tipps: ['0–4 abrunden, 5–9 aufrunden.'], loesung: `\\(${dez(n)} \\approx ${dez(+r.toFixed(2))}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'wert', titel: 'Wert einer Ziffer' },
+  { id: 'komma', titel: 'Kommaverschiebung' },
+  { id: 'runden', titel: 'Runden' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { wert: 'leicht', komma: 'mittel', runden: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

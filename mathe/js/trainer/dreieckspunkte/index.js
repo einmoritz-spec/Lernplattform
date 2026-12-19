@@ -1,5 +1,5 @@
 // Trainer: Besondere Punkte und Linien im Dreieck
-import { zufall, wahl, mischen } from '../gemeinsam.js';
+import { zufall, wahl, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Besondere Punkte im Dreieck';
@@ -27,7 +27,7 @@ function punktFrage(p, i) {
   return auswahlSchritt({ id: `p${i}`, titel: p.kurz, frage, optionen: LINIEN, soll: p.soll, tipps: ['Überlege, welche Eigenschaft der Punkt haben soll (gleicher Abstand zu Ecken, zu Seiten, …).'], loesung: p.l });
 }
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     return folge({ text: 'Beantworte die Fragen zu den besonderen Punkten im Dreieck.', schritte: mischen(PUNKTE).slice(0, 3).map((p, i) => punktFrage(p, i)) });
   }
@@ -55,4 +55,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'i', titel: 'Winkel am Inkreismittelpunkt', frage: 'Berechne \\(\\angle AIB\\) in Grad.', felder: [{ label: '\\angle AIB =', soll: 90 + ga / 2, nach: '^\\circ' }], tipps: ['\\(I\\) liegt auf den Winkelhalbierenden: im Dreieck \\(ABI\\) sind die Winkel \\(\\frac{\\alpha}{2}\\) und \\(\\frac{\\beta}{2}\\).'], loesung: `\\(180^\\circ - \\frac{${al}^\\circ}{2} - \\frac{${be}^\\circ}{2} = ${90 + ga / 2}^\\circ\\)` }),
     zahlSchritt({ id: 'm', titel: 'Winkel am Umkreismittelpunkt', frage: 'Berechne \\(\\angle AMB\\) in Grad.', felder: [{ label: '\\angle AMB =', soll: 2 * ga, nach: '^\\circ' }], tipps: ['Zentriwinkelsatz: Der Mittelpunktswinkel ist doppelt so groß wie der Umfangswinkel \\(\\gamma\\).'], loesung: `\\(2 \\cdot ${ga}^\\circ = ${2 * ga}^\\circ\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'begriffe', titel: 'Besondere Punkte' },
+  { id: 'radien', titel: 'Umkreis- und Inkreisradius' },
+  { id: 'winkel', titel: 'Winkel am Inkreismittelpunkt' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { begriffe: 'leicht', radien: 'mittel', winkel: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

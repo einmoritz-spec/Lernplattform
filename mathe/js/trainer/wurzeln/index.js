@@ -1,6 +1,6 @@
 // Trainer: Wurzeln – Werte, teilweise Wurzelziehen, Rechenregeln, Nenner rational machen
 
-import { zufall, wahl, mischen, zahlWert, dezTex } from '../gemeinsam.js';
+import { zufall, wahl, mischen, zahlWert, dezTex, artZweig } from '../gemeinsam.js';
 import { zahlTeil, teilAufgabe } from '../potenzen/gemeinsam.js';
 
 export const titel = 'Wurzeln';
@@ -54,7 +54,17 @@ const SCHWER = [
   () => { const b = wahl([2, 3, 5]), a = zufall(1, 4); const w = (a + Math.sqrt(b)) ** 2; return { ...zahlTeil({ tex: `(${a} + \\sqrt{${b}})^2`, soll: w, runden: true, tipps: ['1. binomische Formel, dann auf zwei Nachkommastellen runden.'], loesung: `${a * a + b} + ${2 * a}\\sqrt{${b}} \\approx ${dezTex(w, 2)}` }) }; },
 ];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const vorrat = stufe === 'leicht' ? LEICHT : stufe === 'mittel' ? MITTEL : SCHWER;
   return teilAufgabe(stufe === 'leicht' ? 'Berechne die Wurzeln.' : 'Vereinfache. Wurzeln exakt als \\(a\\sqrt{b}\\) angeben (z. B. 3√2).', mischen(vorrat).slice(0, 4).map((g) => g()));
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'ziehen', titel: 'Wurzeln berechnen' },
+  { id: 'vereinfachen', titel: 'Wurzeln vereinfachen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { ziehen: 'leicht', vereinfachen: 'mittel' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

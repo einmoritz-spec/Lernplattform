@@ -1,6 +1,6 @@
 // Trainer: Winkel – Winkelarten erkennen, schätzen, Winkelsumme
 
-import { wahl, zufall, mischen } from '../gemeinsam.js';
+import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { auf, strecke, winkel, winkelText, DUNKEL, ROT } from '../kreis/skizze.js';
 
@@ -15,7 +15,7 @@ function bild(g, text, S = [0, 0], a0 = 20) {
   return { raster: false, funktionen: [], polygone: [strecke(S, P, DUNKEL, 2.5), strecke(S, Q, DUNKEL, 2.5)], boegen: [winkel(S, P, Q, ROT, g === 90, 28)], texte: text ? [winkelText(S, P, Q, text, ROT, 1.4)] : [], punkte: [], mitte: { x: 1.5, y: 1.5 }, einheiten: { x: 15, y: 11 } };
 }
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const g = wahl([30, 45, 60, 90, 90, 120, 135, 150, 170]);
     return folge({ text: 'Welche Art von Winkel ist abgebildet?', tex: null, grafik: bild(g, null), schritte: [
@@ -36,4 +36,15 @@ export function neueAufgabe(stufe) {
     auswahlSchritt({ id: 'a', titel: 'Winkelart', frage: `Welche Art ist ein Winkel von \\(${ue}^\\circ\\)?`, optionen: ART, soll: 'ueber', tipps: ['Größer als \\(180^\\circ\\): überstumpf.'], loesung: 'überstumpf' }),
     zahlSchritt({ id: 'e', titel: 'Ergänzen', frage: `Zu einem vollen Kreis (\\(360^\\circ\\)) fehlen an \\(${ue}^\\circ\\) noch …`, felder: [{ label: 'Rest =', soll: 360 - ue, nach: '^\\circ' }], tipps: ['\\(360^\\circ\\) minus der Winkel.'], loesung: `\\(${360 - ue}^\\circ\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'art', titel: 'Winkelart und Schätzen' },
+  { id: 'berechnen', titel: 'Fehlende Winkel' },
+  { id: 'viereck', titel: 'Winkel im Viereck' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { art: 'leicht', berechnen: 'mittel', viereck: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

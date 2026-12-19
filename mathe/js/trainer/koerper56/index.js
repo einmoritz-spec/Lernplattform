@@ -1,6 +1,6 @@
 // Trainer: Körper und Netze (Klasse 5/6) – Ecken, Kanten, Flächen, Oberfläche, Volumen
 
-import { wahl, zufall, mischen } from '../gemeinsam.js';
+import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Körper und Netze';
@@ -16,7 +16,7 @@ const KOERPER = [
 const EINHEITEN = ['cm', 'dm', 'm'];
 const nach = (e, h = 1) => `\\text{ ${e}}${h > 1 ? `^${h}` : ''}`;
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const q = wahl(KOERPER);
     const GROESSEN = { f: { titel: 'Flächen', frage: 'Wie viele Flächen hat der Körper?', felder: [{ label: 'Flächen =', soll: q.f }], tipp: 'Seitenflächen und Grundfläche (bei Prismen auch die Deckfläche) zählen.', l: `${q.f}` },
@@ -56,4 +56,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'o', titel: 'Oberfläche', frage: 'Berechne die Oberfläche.', felder: [{ label: 'O =', soll: 2 * (a * b + a * c + b * c), nach: '\\text{ cm}^2' }], tipps: ['\\(O = 2 \\cdot (ab + ac + bc)\\)'], loesung: `\\(2 \\cdot (${a * b} + ${a * c} + ${b * c}) = ${2 * (a * b + a * c + b * c)}\\,\\text{cm}^2\\)` }),
     zahlSchritt({ id: 'v', titel: 'Volumen', frage: 'Berechne das Volumen.', felder: [{ label: 'V =', soll: a * b * c, nach: '\\text{ cm}^3' }], tipps: ['\\(V = a \\cdot b \\cdot c\\)'], loesung: `\\(${a * b * c}\\,\\text{cm}^3\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'zaehlen', titel: 'Ecken, Kanten, Flächen' },
+  { id: 'wuerfel', titel: 'Würfel rückwärts' },
+  { id: 'quader', titel: 'Quader: Oberfläche und Volumen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { zaehlen: 'leicht', wuerfel: 'mittel', quader: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

@@ -1,5 +1,5 @@
 // Trainer: Pyramidenstumpf – Volumen, Ergänzungspyramide, Oberfläche
-import { zufall, wahl } from '../gemeinsam.js';
+import { zufall, wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Pyramidenstumpf';
@@ -7,7 +7,7 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const DREIECKE = [[3, 4, 5], [4, 3, 5], [6, 8, 10], [8, 6, 10], [5, 12, 13], [12, 5, 13], [9, 12, 15], [12, 9, 15]];
 const EINHEITEN = ['cm', 'dm', 'm'];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const b = zufall(2, 6), a = b + zufall(1, 5), h = 3 * zufall(1, 4);
     const v = (h / 3) * (a * a + a * b + b * b), u = wahl(EINHEITEN);
@@ -38,4 +38,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'm', titel: 'Mantelfläche', frage: `Berechne die Mantelfläche (4 Trapeze) in ${u}².`, felder: [{ label: 'M =', soll: m }], tipps: ['Trapez: \\(\\frac{a+b}{2} \\cdot h_s\\)'], loesung: `\\(M = 4 \\cdot \\frac{${a}+${b}}{2} \\cdot ${hs} = ${m}\\)` }),
     zahlSchritt({ id: 'o', titel: 'Oberfläche', frage: `Berechne die gesamte Oberfläche in ${u}².`, felder: [{ label: 'O =', soll: o }], tipps: ['Dazu kommen Grund- und Deckfläche.'], loesung: `\\(O = ${a * a} + ${b * b} + ${m} = ${o}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'volumen', titel: 'Volumen' },
+  { id: 'spitze', titel: 'Ergänzung zur ganzen Pyramide' },
+  { id: 'oberflaeche', titel: 'Mantel und Oberfläche' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { volumen: 'leicht', spitze: 'mittel', oberflaeche: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

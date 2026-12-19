@@ -1,5 +1,5 @@
 // Trainer: Proportionale und antiproportionale Zuordnungen
-import { zufall, wahl, mischen } from '../gemeinsam.js';
+import { zufall, wahl, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Zuordnungen';
@@ -8,7 +8,7 @@ const tabelle = (xs, ys, vx = 'x', vy = 'y') => `\\begin{array}{c|${'c'.repeat(x
 const ART = [{ id: 'p', text: 'proportional' }, { id: 'a', text: 'antiproportional' }];
 const TEIL = [[24, [1, 2, 3, 4, 6, 8, 12]], [36, [1, 2, 3, 4, 6, 9, 12]], [48, [1, 2, 3, 4, 6, 8, 12, 16]], [60, [1, 2, 3, 4, 5, 6, 10, 12]]];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const k = zufall(2, 9), xs = [1, 2, 3, 5].map((x) => x * zufall(1, 2)).sort((a, b) => a - b);
     const uniq = [...new Set(xs)]; while (uniq.length < 4) uniq.push(uniq[uniq.length - 1] + 1);
@@ -38,4 +38,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'k', titel: 'Konstante', frage: prop ? 'Wie groß ist \\(y : x\\)?' : 'Wie groß ist \\(x \\cdot y\\)?', felder: [{ label: 'k =', soll: k }], tipps: ['Einen Spaltenwert der Tabelle verwenden.'], loesung: `\\(k = ${k}\\)` }),
     zahlSchritt({ id: 'y', titel: 'Neuer Wert', frage: `Welcher y-Wert gehört zu \\(x = ${nx}\\)?`, felder: [{ label: 'y =', soll: prop ? k * nx : k / nx }], tipps: [prop ? '\\(y = k \\cdot x\\)' : '\\(y = k : x\\)'], loesung: prop ? `\\(${k} \\cdot ${nx} = ${k * nx}\\)` : `\\(${k} : ${nx} = ${k / nx}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'proportional', titel: 'Proportional' },
+  { id: 'antiproportional', titel: 'Antiproportional' },
+  { id: 'erkennen', titel: 'Art erkennen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { proportional: 'leicht', antiproportional: 'mittel', erkennen: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

@@ -1,7 +1,7 @@
 // Trainer: Abbildungen – Achsenspiegelung, Verschiebung, Drehung, Punktspiegelung
 
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, nichtNull } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Abbildungen im Koordinatensystem';
@@ -21,7 +21,7 @@ function bild(orig, img, ln) {
 }
 const dreieck = () => { const a = [zufall(1, 4), zufall(1, 4)]; return [a, [a[0] + zufall(2, 4), a[1] + zufall(0, 1)], [a[0] + zufall(0, 2), a[1] + zufall(2, 4)]]; };
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const T = dreieck();
   const aufgabe = (text, tex, fn, ln, hinw, nameT) => {
     const img = T.map(fn);
@@ -40,4 +40,15 @@ export function neueAufgabe(stufe) {
   const art = wahl(['punkt', 'dreh']);
   if (art === 'punkt') return aufgabe('Das Dreieck \\(ABC\\) wird am Ursprung \\(O(0 \\mid 0)\\) punktgespiegelt.', T.map((p, i) => P('ABC'[i], p)).join(',\\ '), (p) => [-p[0], -p[1]], null, 'Punktspiegelung am Ursprung: beide Vorzeichen drehen sich.');
   return aufgabe('Das Dreieck \\(ABC\\) wird um den Ursprung \\(O\\) um \\(90^\\circ\\) gegen den Uhrzeigersinn gedreht.', T.map((p, i) => P('ABC'[i], p)).join(',\\ '), (p) => [-p[1], p[0]], null, 'Drehung um \\(90^\\circ\\) gegen den Uhrzeigersinn: \\((x \\mid y) \\to (-y \\mid x)\\).');
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'verschieben', titel: 'Verschieben' },
+  { id: 'spiegeln', titel: 'Achsenspiegelung' },
+  { id: 'drehen', titel: 'Drehen und Punktspiegelung' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { verschieben: 'leicht', spiegeln: 'mittel', drehen: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

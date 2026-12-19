@@ -1,5 +1,5 @@
 // Trainer: Binärsystem (Zweiersystem)
-import { zufall, wahl } from '../gemeinsam.js';
+import { zufall, wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Binärzahlen';
@@ -7,7 +7,7 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const bin = (n) => n.toString(2);
 const lang = (b) => b.split('').map((c, i) => [c, b.length - 1 - i]).filter(([c]) => c === '1').map(([, p]) => `2^{${p}}`).join(' + ');
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const n = zufall(5, 47), b = bin(n);
     const lampen = wahl([true, false]);
@@ -30,4 +30,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 's', titel: 'Summe', frage: 'Wie groß ist die Summe dezimal?', felder: [{ label: '\\text{Summe} =', soll: s }], tipps: ['Normal addieren.'], loesung: `\\(${x} + ${y} = ${s}\\)` }),
     zahlSchritt({ id: 'b', titel: 'Summe binär', frage: 'Schreibe die Summe als Binärzahl.', felder: [{ label: '\\text{binär} =', soll: Number(bin(s)) }], tipps: ['Zweierpotenzen von groß nach klein abziehen.'], loesung: `\\(${s} = ${lang(bin(s))}\\) → \\(${bin(s)}_2\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'lesen', titel: 'Binärzahlen lesen' },
+  { id: 'umwandeln', titel: 'Ins Binärsystem umwandeln' },
+  { id: 'addieren', titel: 'Binärzahlen addieren' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { lesen: 'leicht', umwandeln: 'mittel', addieren: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

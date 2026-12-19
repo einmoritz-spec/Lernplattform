@@ -1,7 +1,7 @@
 // Trainer: Bruchteile – Anteile am Bild erkennen, Bruchteile von Größen, vom Teil aufs Ganze
 
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, mischen } from '../gemeinsam.js';
+import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Bruchteile';
@@ -22,7 +22,7 @@ function streifen(n, z) {
   return { raster: false, funktionen: [], polygone: polys, texte: [], punkte: [], mitte: { x: W / 2, y: H / 2 }, einheiten: { x: W + 3, y: 10 } };
 }
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const n = wahl([2, 3, 4, 5, 6, 7, 8, 9, 10, 12]), z = zufall(1, n - 1);
     return folge({ text: 'Das Rechteck ist in gleich große Teile geteilt.', tex: null, grafik: streifen(n, z), schritte: [
@@ -51,4 +51,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'g', titel: 'Das Ganze', frage: V.ganz, felder: [{ label: 'Ganzes =', soll: g, nach: `\\text{ ${u}}` }], tipps: [`Ein Teil mal \\(${n}\\).`], loesung: `\\(${t / z} \\cdot ${n} = ${g}\\)` }),
     zahlSchritt({ id: 'r', titel: 'Rest', frage: V.rest(bt(n - z, n)), felder: [{ label: 'Rest =', soll: g - t, nach: `\\text{ ${u}}` }], tipps: ['Ganzes minus Teil.'], loesung: `\\(${g} - ${t} = ${g - t}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'bild', titel: 'Anteil im Bild' },
+  { id: 'teil', titel: 'Bruchteil einer Größe' },
+  { id: 'ganzes', titel: 'Das Ganze gesucht' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { bild: 'leicht', teil: 'mittel', ganzes: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }
