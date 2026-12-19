@@ -14,7 +14,9 @@
       const e = E(), gew = GRUPPEN.map(([g]) => e[g]).filter(Boolean);
       /* Überschrift nur, wenn mehrere Arbeitsform-Felder nebeneinander stehen (oder schon eine gesetzt ist) – sonst sieht alles aus wie vorher */
       const titel = mehr || e.titel ? `<div class="kw-a-titel" contenteditable="plaintext-only" spellcheck="false" data-leer="Überschrift">${esc(e.titel || "")}</div>` : "";
-      el.innerHTML = `<div class="kw-werk kw-arbeit">
+      /* gemischte Klasse: leere Auftragszeile wie die Überschrift klickbar (Platzhalter nur beim Überfahren); normale Klasse unverändert */
+      const misch = KL.jahrgaenge().length > 1;
+      el.innerHTML = `<div class="kw-werk kw-arbeit${misch ? " kw-misch" : ""}">
         <div class="kw-buehne">
           ${titel}
           <div class="kw-a-karten n${gew.length}">${gew.map(k => `<div class="kw-a-karte k-${SYM[k][1]}">${SYM[k][2]}<b>${SYM[k][0]}</b></div>`).join("") || `<div class="kw-a-leer">Unten eine Arbeitsform wählen</div>`}</div>

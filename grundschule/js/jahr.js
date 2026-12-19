@@ -433,6 +433,9 @@
   function themaWaehlen(knopf, e, k, fach, fertig) {
     const bereiche = C.FAECHER?.[fach]?.bereiche || [];
     const liste = C.Z.index.filter(t => t.fach === fach);
+    /* Vorjahr: nur bei gemischter Klasse, nur als kleiner Zusatz in dieser Auswahl; ohne Plan im Vorjahr nichts (Plan wird nicht angelegt) */
+    const vjKey = PK().gemischt?.(k) ? Object.keys(S.plaene).find(x => x.startsWith(`${e.land}-${e.jahr - 1}-`) && S.plaene[x].kl === k.id) : null;
+    const vorjahr = new Set(vjKey ? S.plaene[vjKey].eintraege.map(x => x.thema).filter(Boolean) : []);
     PL().pop(knopf, `<div class="pl-pop-titel" style="color:var(--${fach})">${FACH_KURZ[fach]}</div>
       <div class="pl-pop-such">${IC.such}<input placeholder="Thema suchen …" id="jpSuch"></div><div id="jpListe"></div>
       <div class="pl-pop-neu"><input id="jpFrei" placeholder="Eigener Eintrag, z. B. Lernstandserhebung"><button class="pl-knopf haupt" data-frei>${IC.plus}</button></div>`, pp => {
@@ -442,7 +445,7 @@
         const passt = t => !q || t.titel.toLowerCase().includes(q);
         const kl = t => fuerStufe(t, k);
         $("#jpListe", pp).innerHTML = [["__kl", `Klasse ${stufe(k)}`, liste.filter(t => kl(t) && passt(t))], ...bereiche.map(([b, n]) => [b, n, liste.filter(t => t.bereich === b && passt(t))])]
-          .filter(g => g[2].length).map(([b, n, l]) => `<details ${q || b === "__kl" ? "open" : ""}><summary>${esc(n)}<small>${l.length}</small></summary>${l.map(t => `<button class="pl-pop-eintrag" data-t="${t.fach}/${t.id}">${esc(t.titel)}<small>${t.klassen?.length ? "Kl. " + t.klassen.join("/") : ""}</small></button>`).join("")}</details>`).join("") || `<div class="jp-hinweis">Nichts gefunden</div>`;
+          .filter(g => g[2].length).map(([b, n, l]) => `<details ${q || b === "__kl" ? "open" : ""}><summary>${esc(n)}<small>${l.length}</small></summary>${l.map(t => `<button class="pl-pop-eintrag" data-t="${t.fach}/${t.id}">${esc(t.titel)}<small>${[vorjahr.has(t.fach + "/" + t.id) ? "Vorjahr" : "", t.klassen?.length ? "Kl. " + t.klassen.join("/") : ""].filter(Boolean).join(" · ")}</small></button>`).join("")}</details>`).join("") || `<div class="jp-hinweis">Nichts gefunden</div>`;
       };
       zeichneL(""); const i = $("#jpSuch", pp); i.oninput = () => zeichneL(i.value); if (matchMedia("(pointer:fine)").matches) i.focus();
       const frei = () => { const v = $("#jpFrei", pp).value.trim(); if (v) { pp.remove(); fertig("frei:" + v); } };

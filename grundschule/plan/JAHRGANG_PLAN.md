@@ -1,6 +1,6 @@
 # Jahrgangsmischung und Halbjahre (Grundschule)
 
-Stand: 19. Dez. 2026 – **Etappe 1–4 umgesetzt (19. Dez. 2026)**; Etappe 5–6 offen. Plan mit Opus, Umsetzung mit Sonnet. Moritz: „Mach so, wie du es für sinnvoll erachtest.“
+Stand: 19. Dez. 2026 – **Etappe 1–6 umgesetzt (19. Dez. 2026)**. Plan mit Opus, Umsetzung mit Sonnet. Moritz: „Mach so, wie du es für sinnvoll erachtest.“
 „(Vorschlag)“ = von Claude festgelegt, Moritz kann es nach dem Bau ändern.
 
 **Umsetzungsnotizen Etappe 1–2:** `doc.s.klasse` bleibt „1“–„4“ (Grundsatz 3). Bei Mischung steht der Bereich im neuen,
@@ -21,6 +21,12 @@ Päckchen, Zahlenmauer, Rechendreieck, Zahlenstrahl (Zahlenhaus und Geld sind in
 - Verlauf: `phase.jg` = `["1"]` (fehlt = alle), Chips in der Phasenzelle (Plus-Chips erst beim Überfahren), gedruckt als Zeile „nur Kl. 1“ unter dem Phasennamen (`artikulation()`).
 - Lernvoraussetzungen: Kinder mit `c.j` nach Jahrgang gruppiert (Kinderliste, Raster, Bogen-PDF); Zeile „Schüler nach Jahrgang“ im Entwurf nur, wenn alle Kinder einen Jahrgang haben.
 - Klassenanzeige: `PlanKlassen.anzeige(p, lang)` (liefert nur bei gemischter Klasse oder eingeschaltetem Halbjahr einen Text, sonst `null` → alter Text), `PlanKlassen.text(p)` hängt „, 1. Hj“ an.
+
+**Umsetzungsnotizen Etappe 5–6:**
+- Vorjahr: `themaWaehlen()` in `jahr.js` sucht den Plan der Klasse im Vorjahr (Schlüssel `Land-Schuljahr-…`, `kl` = Klassen-Id) **ohne ihn anzulegen**; nur bei `PlanKlassen.gemischt(k)` steht an Themen, die dort eingeplant waren, grau „Vorjahr · Kl. 1“. Kein Plan im Vorjahr = nichts. Wochenraster und Themen-Filter unverändert.
+- Tafeltool (offener Punkt Etappe 3): `.kw-arbeit` bekommt bei gemischter Klasse (`KL.jahrgaenge().length > 1`) die Klasse `kw-misch`; dann ist die leere Auftragszeile in der Tafelansicht sichtbar/klickbar, der Platzhalter erscheint erst beim Überfahren (wie die Überschrift). Normale Klasse pixelgleich.
+- Rundgang: kurze Einträge in den „geht:“-Listen von Menü (Halbjahr), Editor (Je Jahrgang), Klassenwerkzeuge (Gruppen nach Jahrgang, Paten-Paare, mehrere Arbeitsform-Felder), Jahresplan (Vorjahr), Lernziele, Verlauf, Lernvoraussetzungen und zwei Zeilen unter „Ich will“.
+- Werkzeugleiste auf Jahrgangsblättern: zwischen ca. 1100 und 1450 px zweizeilig (vorhandener letzter Ausweg). Ursache: `passt()` misst `scrollWidth`, das verborgene Format-Feld (`.ab-fmt`, links außerhalb) zählt ca. 46 px mit. Ein genauerer Messwert würde einzeilig machen, kürzt dann aber den Blattnamen („Arbeitsblatt 2 (K…“) – darum bewusst **nicht** geändert; zweizeilig ist sauber.
 
 ## Wozu
 Moritz will auch Klassen wie 1/2 oder 1–3 gut unterrichten können und manchmal halbjahresgenau planen

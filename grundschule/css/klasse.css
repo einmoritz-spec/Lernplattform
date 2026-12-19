@@ -309,6 +309,9 @@ body.kw-voll .kw-a-titel:empty:hover::before,body.kw-voll .kw-a-titel:empty:focu
 .kw-a-auftrag:hover{background:color-mix(in srgb,var(--karte) 60%,transparent)}
 .kw-a-auftrag:focus{background:var(--karte);box-shadow:0 0 0 2px var(--akzent-hell)}
 body.kw-voll .kw-a-auftrag:empty{visibility:hidden}
+body.kw-voll .kw-misch .kw-a-auftrag:empty{visibility:visible}
+body.kw-voll .kw-misch .kw-a-auftrag:empty::before{opacity:0;transition:opacity .15s}
+body.kw-voll .kw-misch .kw-a-auftrag:empty:hover::before,body.kw-voll .kw-misch .kw-a-auftrag:empty:focus::before{opacity:1}
 .kw-a-leiste{gap:6px 18px;padding:8px 12px 6px;align-items:flex-start}
 .kw-a-leiste.zu{padding:4px}
 .kw-a-leiste.zu .kw-a-gruppe{display:none}
