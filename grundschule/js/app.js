@@ -1537,6 +1537,7 @@ window.addEventListener("message", e => {
       if (d.tat === "suche") sucheAuf();
       else if (d.tat === "menue") $("#kMenue").click();
       else if (d.tat === "tafel") $("#tafelKnopf")?.click();
+      else if (d.tat === "sichern") sichernAuf();
     }, d.hash ? 700 : 50);
   }
 });
