@@ -2,8 +2,8 @@ import { neueAufgabe } from '../js/trainer/kurvendiskussion/index.js';
 let fehler = 0, n = 0;
 const txt = (z) => z.text().replace(/−/g, '-');
 const ptxt = (q) => ({ x: q.xTex.replace(/\\sqrt\{(\d+)\}/g, 'sqrt($1)').replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, '($1)/($2)').replace(/\\approx /, ''), y: q.yTex.replace(/\\sqrt\{(\d+)\}/g, 'sqrt($1)').replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, '($1)/($2)').replace(/\\approx /, '') });
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 500; i++) {
-  const a = neueAufgabe(stufe), L = a.loes;
+for (const art of [undefined, 'extrema', 'wende', 'monotonie', 'symmetrie', 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 80 : 500); i++) {
+  const a = neueAufgabe(stufe, art), L = a.loes;
   if (!L.hp.length && !L.tp.length) { fehler++; console.log('keine Extrema', a.tex); }
   if ([...L.hp, ...L.tp, ...L.wp].some((q) => /approx/.test(q.xTex + q.yTex))) { fehler++; if (fehler < 5) console.log('nicht exakt', a.tex, JSON.stringify([...L.hp, ...L.tp, ...L.wp].map((q) => [q.xTex, q.yTex]))); }
   const antw = {

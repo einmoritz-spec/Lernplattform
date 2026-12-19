@@ -10,6 +10,27 @@ import { loesePolynom, pq } from '../../core/loesen.js';
 
 export const titel = 'Kurvendiskussion';
 export const stufen = ['leicht', 'mittel', 'schwer'];
+export const arten = [
+  { id: 'komplett', titel: 'Komplette Kurvendiskussion' },
+  { id: 'extrema', titel: 'Hoch- und Tiefpunkte' },
+  { id: 'wende', titel: 'Wendepunkte' },
+  { id: 'monotonie', titel: 'Monotonie' },
+  { id: 'symmetrie', titel: 'Symmetrie, Verhalten, Achsenschnittpunkte' },
+];
+const REIHEN = {
+  komplett: ['sym', 'unendlich', 'y', 'ns', 'abl', 'hp', 'tp', 'wp', 'mono'],
+  extrema: ['abl', 'hp', 'tp'],
+  wende: ['abl', 'wp'],
+  monotonie: ['abl', 'mono'],
+  symmetrie: ['sym', 'unendlich', 'y', 'ns'],
+};
+const TEXTE = {
+  komplett: 'Untersuche die Funktion.',
+  extrema: 'Bestimme die Hoch- und Tiefpunkte des Graphen von \\(f\\).',
+  wende: 'Bestimme die Wendepunkte des Graphen von \\(f\\).',
+  monotonie: 'Untersuche, wo der Graph von \\(f\\) steigt und wo er fällt.',
+  symmetrie: 'Untersuche Symmetrie, Verhalten im Unendlichen und die Schnittpunkte mit den Achsen.',
+};
 
 const lin = (r) => new Polynom([Bruch.von(r).neg(), 1]);
 const X = new Polynom([0, 1]);
@@ -78,7 +99,9 @@ function yFalsch(w, soll, d1, d2) {
   return null;
 }
 
-export function neueAufgabe(stufe) {
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(['komplett', 'extrema', 'extrema', 'wende', 'monotonie', 'symmetrie']);
+  if (!REIHEN[art]) art = 'komplett';
   const p = erzeuge(stufe);
   const k = new Kurve(einlesen(p.toString()));
   const ber = { xMin: -30, xMax: 30 };
@@ -253,7 +276,7 @@ export function neueAufgabe(stufe) {
       zusammenfassung: () => intervalle.map((iv, i) => `\\(${intervallTex(iv)}\\): ${steigt[i] ? 'steigt' : 'fällt'}`).join(' · '),
     }),
   };
-  const reihe = ['sym', 'unendlich', 'y', 'ns', 'abl', 'hp', 'tp', 'wp', 'mono'];
+  const reihe = REIHEN[art];
 
   // Grafik füllt sich mit jedem Schritt
   const nachSchritt = (id) => {
@@ -266,7 +289,7 @@ export function neueAufgabe(stufe) {
     return {
       punkte,
       kreuze: geloest.has('ns') ? ns.map((z) => ({ x: z.wert, y: 0 })) : [],
-      funktionen: geloest.has('mono') ? [{ f: (x) => p.wert(x), farbe: FARBEN[0] }] : [],
+      funktionen: geloest.has(reihe[reihe.length - 1]) ? [{ f: (x) => p.wert(x), farbe: FARBEN[0] }] : [],
     };
   };
 
@@ -277,7 +300,7 @@ export function neueAufgabe(stufe) {
   const einheiten = { x: Math.max(8, (Math.max(...xs) - Math.min(...xs)) * 1.6), y: Math.max(7, (Math.max(...ys) - Math.min(...ys)) * 1.5) };
 
   return {
-    text: 'Untersuche die Funktion.', tex: `f(x) = ${p.tex()}`, poly: p, loes: { ns, hp, tp, wp, d1, d2, sym, plus, minus, f0, steigt },
+    text: TEXTE[art], tex: `f(x) = ${p.tex()}`, art, poly: p, loes: { ns, hp, tp, wp, d1, d2, sym, plus, minus, f0, steigt },
     grafik: { funktionen: [], mitte, einheiten },
     nachSchritt,
     naechster() {

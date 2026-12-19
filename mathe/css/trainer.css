@@ -238,6 +238,13 @@
 .ul-titel .zaehler:empty { display: none; }
 .ul-titel .zaehler .ic { width: 15px; height: 15px; }
 .ul-mitte { display: flex; justify-content: center; }
+.aufgabe-kopf { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: -6px -8px 4px 0; }
+.aufgabe-art { position: relative; display: inline-flex; align-items: center; gap: 6px; height: 32px; min-width: 0; padding: 0 8px 0 10px; border-radius: 10px; background: var(--hell); color: #475569; }
+.aufgabe-art .ic { width: 15px; height: 15px; flex: none; }
+.aufgabe-art select { appearance: none; -webkit-appearance: none; min-width: 0; border: 0; background: transparent; font: inherit; font-size: 13px; font-weight: 650; color: var(--text); padding: 0 18px 0 0; text-overflow: ellipsis; cursor: pointer; outline: none;
+  background-image: linear-gradient(45deg, transparent 50%, #64748b 50%), linear-gradient(135deg, #64748b 50%, transparent 50%); background-position: right 6px center, right 1px center; background-size: 5px 5px; background-repeat: no-repeat; }
+.aufgabe-art:hover { background: #e2e8f0; }
+.aufgabe-art:focus-within { box-shadow: 0 0 0 2px var(--farbe, var(--blau)); }
 .ul-stufe { font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: 10px; background: var(--hell); color: #475569; }
 .ul-rechts { display: flex; align-items: center; justify-content: flex-end; gap: 6px; }
 .ul-knopf { display: inline-flex; align-items: center; gap: 7px; height: 36px; padding: 0 12px; border-radius: 10px; font-size: 13.5px; font-weight: 650; color: #475569; border: 1px solid transparent; white-space: nowrap; }

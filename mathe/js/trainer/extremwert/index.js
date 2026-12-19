@@ -2,10 +2,18 @@
 
 import { Polynom } from '../../core/polynom.js';
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, zahlWert, termGleich, dezTex, alsFn } from '../gemeinsam.js';
+import { wahl, zufall, zahlWert, termGleich, dezTex, alsFn, T, pruefeMenge } from '../gemeinsam.js';
+import { neueAufgabe as kurvenAufgabe } from '../kurvendiskussion/index.js';
 
 export const titel = 'Extremwertaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
+export const arten = [
+  { id: 'extrempunkte', titel: 'Hoch- und Tiefpunkte berechnen' },
+  { id: 'rand', titel: 'Größter und kleinster Wert im Intervall' },
+  { id: 'flaeche', titel: 'Optimieren: Flächen' },
+  { id: 'volumen', titel: 'Optimieren: Volumen' },
+  { id: 'wirtschaft', titel: 'Optimieren: Gewinn' },
+];
 
 const zahl = (v) => dezTex(v, 2);
 const ABL_REGEL = 'Potenzregel: \\((x^n)\' = n \\cdot x^{n-1}\\), Faktoren bleiben stehen, eine Zahl ohne \\(x\\) fällt weg. Die zweite Ableitung ist die Ableitung der ersten.';
@@ -116,8 +124,177 @@ function vorlage(stufe) {
   };
 }
 
-export function neueAufgabe(stufe) {
-  const V = vorlage(stufe), { ziel, name } = V;
+function wirtschaft(stufe) {
+  if (stufe === 'leicht') {
+    const a = wahl([0.5, 1, 2]), xm = zufall(5, 20), b = zufall(2, 10), p = b + 2 * a * xm;
+    let kf = zufall(2, 9) * 10;
+    if (a * xm * xm - kf <= 0) kf = Math.floor(a * xm * xm / 20) * 10 || 5;
+    const K = new Polynom([kf, b, a]);
+    const kt = K.tex();
+    return {
+      text: `Ein Betrieb verkauft ein Produkt für ${p} € pro Stück. Die Kosten für \\(x\\) Stück betragen \\(K(x) = ${kt}\\) (in €). Bei welcher Stückzahl ist der Gewinn am größten – und wie groß ist er?`,
+      ziel: new Polynom([-kf, p - b, -a]), name: 'G', einheit: '€', xEinheit: 'Stück', groesse: 'der Gewinn',
+      zielText: `Gewinn = Erlös − Kosten, der Erlös ist \\(E(x) = ${p}x\\)`, zielName: 'Gewinnfunktion',
+      grenzen: [0, 2 * xm], bereichText: 'Die Stückzahl muss positiv sein.',
+      zielFalsch: [
+        [`${K.toString()}-${p}*x`, 'Umgekehrt: Gewinn = Erlös − Kosten, nicht Kosten − Erlös.'],
+        [`${p}*x`, 'Das ist nur der Erlös. Davon gehen noch die Kosten ab.'],
+        [`${p}*x-(${new Polynom([0, b, a]).toString()})`, 'Die Fixkosten gehören auch zu den Kosten.'],
+        [`${p}*x-${new Polynom([kf, b, a]).toString()}`, `Klammer: Alle Kosten werden abgezogen, \\(G(x) = ${p}x - (${kt})\\).`],
+      ],
+      ansatz: `G(x) = ${p}x - (${kt})`,
+    };
+  }
+  const k3 = wahl([1, 2]), c = 3 * k3, xm = zufall(4, 10);
+  let a = zufall(1, xm - 2);
+  if ((c * (xm - a)) % 2) a = a > 1 ? a - 1 : a + 1;
+  const k2 = (c * (xm - a)) / 2, k1 = zufall(4, 20), p = k1 + c * a * xm;
+  const G0 = new Polynom([0, c * a * xm, k2, -k3]);
+  let kf = zufall(2, 9) * 10;
+  if (G0.wert(xm) - kf <= 0) kf = Math.max(5, Math.floor(G0.wert(xm) / 20) * 10);
+  const K = new Polynom([kf, k1, -k2, k3]);
+  const kt = K.tex();
+  return {
+    text: `Ein Unternehmen stellt ein Produkt her. Die Kosten für \\(x\\) Mengeneinheiten (ME) betragen \\(K(x) = ${kt}\\) Geldeinheiten (GE). Verkauft wird zu ${p} GE je ME. Bei welcher Menge ist der Gewinn am größten, und wie groß ist der höchste Gewinn?`,
+    ziel: new Polynom([-kf, c * a * xm, k2, -k3]), name: 'G', einheit: 'GE', xEinheit: 'ME', groesse: 'der Gewinn',
+    zielText: `Gewinn = Erlös − Kosten, der Erlös ist \\(E(x) = ${p}x\\)`, zielName: 'Gewinnfunktion',
+    grenzen: [0, 3 * xm], bereichText: 'Die Menge muss positiv sein.',
+    zielFalsch: [
+      [`${K.toString()}-${p}*x`, 'Umgekehrt: Gewinn = Erlös − Kosten, nicht Kosten − Erlös.'],
+      [`${p}*x`, 'Das ist nur der Erlös. Davon gehen noch die Kosten ab.'],
+      [`${p}*x-${K.toString().replace(/^/, '')}`.replace(/-(?=[^-]*$)/, '-'), `Klammer: Alle Kosten werden abgezogen, \\(G(x) = ${p}x - (${kt})\\).`],
+      [`${p}*x-(${new Polynom([0, k1, -k2, k3]).toString()})`, 'Die Fixkosten gehören auch zu den Kosten.'],
+    ],
+    ansatz: `G(x) = ${p}x - (${kt})`,
+  };
+}
+
+function vorlageArt(art, stufe) {
+  if (art === 'flaeche') return vorlage(stufe === 'leicht' ? 'leicht' : 'mittel');
+  if (art === 'volumen') return vorlage('schwer');
+  if (art === 'wirtschaft') return wirtschaft(stufe);
+  return vorlage(stufe);
+}
+
+// Hoch- und Tiefpunkte: wie in der Kurvendiskussion, nur dieser Teil
+function extrempunkte(stufe) {
+  const a = kurvenAufgabe(stufe, 'extrema');
+  return { ...a, text: 'Bestimme alle Hoch- und Tiefpunkte des Graphen von \\(f\\) (notwendige und hinreichende Bedingung).' };
+}
+
+// Größter und kleinster Wert auf einem abgeschlossenen Intervall (Randwerte beachten)
+function randwerte(stufe) {
+  let f, krit;
+  if (stufe === 'leicht') {
+    const a = wahl([1, -1, 2, -2]), s = zufall(-3, 3), d = zufall(-5, 5);
+    f = new Polynom([a * s * s + d, -2 * a * s, a]); krit = [s];
+  } else {
+    const a = wahl([1, -1]), c1 = zufall(-3, 1);
+    const c2 = c1 + wahl([2, 4]);
+    f = new Polynom([zufall(-6, 6), 3 * a * c1 * c2, (-3 * a * (c1 + c2)) / 2, a]); krit = [c1, c2];
+  }
+  const lo = Math.min(...krit), hi = Math.max(...krit);
+  let u = lo - zufall(1, 2), o = hi + zufall(1, 2);
+  if (stufe === 'schwer' && krit.length === 2) {
+    // eine kritische Stelle liegt außerhalb: dann zählt sie nicht
+    if (wahl([0, 1])) u = lo + 1; else o = hi - 1;
+    if (u >= o) o = u + 2;
+  }
+  const d1 = f.ableitung();
+  const drin = krit.filter((x) => x > u && x < o);
+  const stellen = [u, ...drin, o];
+  const werte = stellen.map((x) => f.wert(x));
+  const max = Math.max(...werte), min = Math.min(...werte);
+  const xMax = stellen[werte.indexOf(max)], xMin = stellen[werte.indexOf(min)];
+  const iv = `\\left[${T(u)};\\ ${T(o)}\\right]`;
+  const fertig = [];
+  const gezeigt = new Set();
+  const S = {
+    abl: () => ({
+      id: 'abl', titel: 'Ableitung',
+      frage: 'Bilde die erste Ableitung.',
+      eingabe: { art: 'felder', felder: [{ name: 'a1', label: "f'(x) =", breit: true }] },
+      pruefe: (w) => (termGleich(w.a1, d1.toString()) ? { ok: true } : termGleich(w.a1, f.toString()) ? { ok: false, hinweis: 'Das ist noch \\(f(x)\\) selbst. Leite jeden Summanden ab.' } : { ok: false, hinweis: ABL_REGEL }),
+      tipps: [ABL_REGEL],
+      loesung: `\\(f'(x) = ${d1.tex()}\\)`, loesungWert: true, zusammenfassung: () => `\\(f'(x) = ${d1.tex()}\\)`,
+    }),
+    kand: () => ({
+      id: 'kand', titel: 'Kandidaten im Intervall',
+      frage: `Löse \\(f'(x) = 0\\). Welche Lösungen liegen im Inneren des Intervalls \\(${iv}\\)?`,
+      eingabe: { art: 'menge', v: 'x' },
+      pruefe: (w) => pruefeMenge(w, drin.map((x) => ({ wert: x, tex: T(x) })), (ws) => {
+        const v = ws.map(zahlWert).filter(Number.isFinite);
+        const aussen = v.find((x) => krit.includes(x) && !drin.includes(x));
+        if (aussen !== undefined) return `\\(x = ${T(aussen)}\\) löst zwar \\(f'(x) = 0\\), liegt aber nicht im Intervall \\(${iv}\\) – diese Stelle zählt nicht.`;
+        if (v.some((x) => x === u || x === o)) return 'Die Ränder sind keine Lösungen von \\(f\'(x) = 0\\). Sie kommen im nächsten Schritt dazu.';
+        return null;
+      }),
+      tipps: [`\\(f'(x) = ${d1.tex()} = 0\\)${krit.length === 2 ? ' – quadratische Gleichung: durch den Faktor vor \\(x^2\\) teilen, dann pq-Formel.' : ''}`, `Die Lösungen sind \\(${krit.map(T).join(';\\ ')}\\). Prüfe, ob sie zwischen \\(${T(u)}\\) und \\(${T(o)}\\) liegen.`],
+      loesung: drin.length ? `\\(x \\in \\{${drin.map(T).join(';\\ ')}\\}\\)` : 'keine Stelle im Intervall', loesungWert: true,
+      zusammenfassung: () => (drin.length ? `\\(x \\in \\{${drin.map(T).join(';\\ ')}\\}\\)` : 'keine Stelle im Intervall'),
+    }),
+    werte: () => ({
+      id: 'werte', titel: 'Funktionswerte vergleichen',
+      frage: 'Berechne die Funktionswerte an den Kandidaten und an den beiden Rändern.',
+      eingabe: { art: 'felder', felder: stellen.map((x, i) => ({ name: `w${i}`, label: `f(${T(x)}) =` })) },
+      pruefe: (w) => {
+        const i = stellen.findIndex((x, k) => Math.abs(zahlWert(w[`w${k}`]) - werte[k]) > 1e-6);
+        if (i < 0) return { ok: true };
+        const v = zahlWert(w[`w${i}`]);
+        if (Math.abs(v - d1.wert(stellen[i])) < 1e-9) return { ok: false, hinweis: `Bei \\(f(${T(stellen[i])})\\) setzt du in \\(f\\) ein, nicht in \\(f'\\).` };
+        return { ok: false, hinweis: `Prüfe \\(f(${T(stellen[i])})\\): Setze \\(x = ${T(stellen[i])}\\) in \\(f(x) = ${f.tex()}\\) ein.` };
+      },
+      tipps: ['Der größte oder kleinste Wert kann auch am Rand liegen – deshalb gehören die Ränder dazu.', `Zum Beispiel \\(f(${T(u)}) = ${T(werte[0])}\\).`],
+      loesung: `\\(${stellen.map((x, k) => `f(${T(x)}) = ${T(werte[k])}`).join(',\\quad ')}\\)`, loesungWert: true,
+      zusammenfassung: () => `\\(${stellen.map((x, k) => `f(${T(x)}) = ${T(werte[k])}`).join(',\\quad ')}\\)`,
+    }),
+    antwort: () => ({
+      id: 'antwort', titel: 'Antwort',
+      frage: `Wie groß ist der größte und der kleinste Funktionswert auf \\(${iv}\\)?`,
+      eingabe: { art: 'felder', felder: [{ name: 'max', label: 'größter Wert' }, { name: 'min', label: 'kleinster Wert' }] },
+      pruefe: (w) => {
+        const a = zahlWert(w.max), b = zahlWert(w.min);
+        if (Math.abs(a - max) < 1e-6 && Math.abs(b - min) < 1e-6) return { ok: true };
+        if (Math.abs(a - min) < 1e-6 && Math.abs(b - max) < 1e-6) return { ok: false, hinweis: 'Vertauscht: Der größte Wert steht oben.' };
+        const lokal = drin.map((x) => f.wert(x));
+        if (lokal.some((y) => Math.abs(a - y) < 1e-6) && Math.abs(a - max) > 1e-6) return { ok: false, hinweis: `Der Hochpunkt ist nur ein lokales Maximum. Am Rand \\(x = ${T(xMax)}\\) ist der Wert noch größer.` };
+        if (lokal.some((y) => Math.abs(b - y) < 1e-6) && Math.abs(b - min) > 1e-6) return { ok: false, hinweis: `Der Tiefpunkt ist nur ein lokales Minimum. Am Rand \\(x = ${T(xMin)}\\) ist der Wert noch kleiner.` };
+        return { ok: false, hinweis: 'Vergleiche alle berechneten Funktionswerte: der größte und der kleinste davon.' };
+      },
+      tipps: ['Vergleiche alle Werte aus dem letzten Schritt.'],
+      loesung: `größter Wert \\(${T(max)}\\) bei \\(x = ${T(xMax)}\\), kleinster Wert \\(${T(min)}\\) bei \\(x = ${T(xMin)}\\)`, loesungWert: true,
+      zusammenfassung: () => `Maximum \\(${T(max)}\\) bei \\(x = ${T(xMax)}\\), Minimum \\(${T(min)}\\) bei \\(x = ${T(xMin)}\\)`,
+    }),
+  };
+  const reihe = ['abl', 'kand', 'werte', 'antwort'];
+  const ys = werte;
+  const bild = () => ({
+    funktionen: gezeigt.has('werte') ? [{ f: (x) => (x >= u - 1e-9 && x <= o + 1e-9 ? f.wert(x) : NaN), farbe: FARBEN[0] }] : [],
+    punkte: gezeigt.has('werte') ? stellen.map((x, k) => ({ x, y: werte[k], farbe: x === xMax || x === xMin ? FARBEN[1] : FARBEN[5] })) : [],
+  });
+  return {
+    text: `Bestimme den größten und den kleinsten Funktionswert von \\(f\\) auf dem Intervall \\(${iv}\\).`, tex: `f(x) = ${f.tex()}`,
+    rand: { f, d1, drin, stellen, werte, max, min },
+    grafik: { ...bild(), mitte: { x: (u + o) / 2, y: (Math.max(...ys) + Math.min(...ys)) / 2 }, einheiten: { x: (o - u) * 1.6, y: Math.max(6, (Math.max(...ys) - Math.min(...ys)) * 1.5) } },
+    nachSchritt: (sid) => { gezeigt.add(sid); return bild(); },
+    naechster() {
+      const id = reihe.find((r) => !fertig.includes(r));
+      if (!id) return null;
+      fertig.push(id);
+      return S[id]();
+    },
+  };
+}
+
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(['extrempunkte', 'rand', 'flaeche', 'flaeche', 'volumen', 'wirtschaft']);
+  if (art === 'extrempunkte') return extrempunkte(stufe);
+  if (art === 'rand') return randwerte(stufe);
+  return optimierung(art ? vorlageArt(art, stufe) : vorlage(stufe));
+}
+
+function optimierung(V) {
+  const { ziel, name } = V;
   const abl = ziel.ableitung(), abl2 = abl.ableitung();
   // Extremstelle im Definitionsbereich
   const kand = [];
@@ -162,7 +339,7 @@ export function neueAufgabe(stufe) {
       const ZIEL_REGEL = 'Setze die Nebenbedingung in die Formel für die Zielgröße ein, dann hängt alles nur noch von \\(x\\) ab. Danach ausmultiplizieren.';
       return {
       id: 'ziel', titel: 'Zielfunktion',
-      frage: `${V.zielText}. Stelle die Zielfunktion auf.`,
+      frage: `${V.zielText}. Stelle die ${V.zielName || 'Zielfunktion'} auf.`,
       eingabe: { art: 'felder', felder: [{ name: 'z', label: `${name}(x) =`, breit: true }] },
       pruefe: (w) => {
         if (termGleich(w.z, ziel.toString())) return { ok: true };
@@ -204,7 +381,7 @@ export function neueAufgabe(stufe) {
         const v = zahlWert(w.x);
         if (Math.abs(v - xE) <= 0.011) return { ok: true };
         if (kand.some((k) => Math.abs(v - k) <= 0.011)) return { ok: false, hinweis: `Dort ist \\(${name}''(x) > 0\\) – ein Minimum.` };
-        if (Math.abs(abl.wert(v)) < 1e-6) return { ok: false, hinweis: `Diese Lösung liegt nicht im sinnvollen Bereich: Länge und Breite der Figur müssen positiv sein (\\(0 < x < ${zahl(o)}\\)).` };
+        if (Math.abs(abl.wert(v)) < 1e-6) return { ok: false, hinweis: `Diese Lösung liegt nicht im sinnvollen Bereich: ${V.bereichText || `Länge und Breite der Figur müssen positiv sein (\\(0 < x < ${zahl(o)}\\))`}.`.replace('..', '.') };
         if (Math.abs(abl.wert(-v)) < 1e-6) return { ok: false, hinweis: 'Das Vorzeichen stimmt nicht – und negative Längen gibt es nicht. Nur die positive Lösung ist sinnvoll.' };
         if (Math.abs(v - wert) <= Math.max(0.011, wert * 1e-4)) return { ok: false, hinweis: `Das ist schon der größte Wert von \\(${name}\\). Hier suchst du die Stelle \\(x\\), an der er angenommen wird.` };
         if (Math.abs(v - o) < 0.011) return { ok: false, hinweis: 'Das ist der Rand des Bereichs (dort ist die Fläche bzw. das Volumen 0), nicht das Maximum.' };
@@ -219,7 +396,7 @@ export function neueAufgabe(stufe) {
       const WERT_REGEL = `Setze die Extremstelle in die Zielfunktion \\(${name}\\) ein (nicht in \\(${name}'\\) und nicht in die Nebenbedingung).`;
       return {
       id: 'wert', titel: 'Antwort',
-      frage: `Wie groß ist ${name === 'V' ? 'das Volumen' : 'die Fläche'} höchstens (in ${V.einheit})?`,
+      frage: `Wie groß ist ${V.groesse || (name === 'V' ? 'das Volumen' : 'die Fläche')} höchstens (in ${V.einheit})?`,
       eingabe: { art: 'felder', felder: [{ name: 'w', label: `${name}_{\\max} \\approx` }] },
       pruefe: (w) => {
         const v = zahlWert(w.w);
@@ -237,7 +414,7 @@ export function neueAufgabe(stufe) {
     },
   };
 
-  const reihe = ['neben', 'ziel', 'abl', 'x', 'wert'];
+  const reihe = V.neben ? ['neben', 'ziel', 'abl', 'x', 'wert'] : ['ziel', 'abl', 'x', 'wert'];
   const gezeigt = new Set();
   // Grafik: Zielfunktion im sinnvollen Bereich, bei geometrischen Aufgaben die Figur
   // Grafik nur bei Aufgaben im Koordinatensystem: Kurve und Rechteck (erst Beispiel, dann Optimum)

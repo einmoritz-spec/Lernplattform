@@ -1,8 +1,8 @@
-import { neueAufgabe } from '../js/trainer/trigonometrie/index.js';
+import { neueAufgabe, arten as ARTEN } from '../js/trainer/trigonometrie/index.js';
 let fehler = 0, n = 0;
 const RAD = Math.PI / 180;
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 500; i++) {
-  const a = neueAufgabe(stufe), w = a.werte, T = w.T || w.D;
+for (const art of [undefined, ...(ARTEN || []).map((x) => x.id), 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 60 : 500); i++) {
+  const a = neueAufgabe(stufe, art), w = a.werte, T = w.T || w.D;
   // Probe: Dreieck konsistent (Kosinussatz und Winkelsumme)
   const c2 = T.a ** 2 + T.b ** 2 - 2 * T.a * T.b * Math.cos(T.gamma * RAD);
   if (Math.abs(c2 - T.c ** 2) > 1e-6 * T.c ** 2 || Math.abs(T.alpha + T.beta + T.gamma - 180) > 1e-6) { fehler++; console.log('inkonsistent', stufe, T); }

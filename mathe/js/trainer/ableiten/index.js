@@ -5,6 +5,18 @@ import { wahl, zufall, nichtNull, mischen, termGleich } from '../gemeinsam.js';
 
 export const titel = 'Ableiten – Regel für Regel';
 export const stufen = ['leicht', 'mittel', 'schwer'];
+export const arten = [
+  { id: 'potenz', titel: 'Potenz- und Summenregel' },
+  { id: 'wurzelbruch', titel: 'Wurzeln und Brüche umschreiben' },
+  { id: 'trigexp', titel: 'Sinus, Kosinus und e-Funktion' },
+  { id: 'produkt', titel: 'Produktregel' },
+];
+const PLAENE = {
+  potenz: [['potenz', 'potenz', 'linear', 'konstante'], ['potenz', 'linear', 'konstante'], ['potenz', 'potenz', 'konstante'], ['potenz', 'potenz', 'potenz', 'linear']],
+  wurzelbruch: [['potenz', 'wurzel', 'konstante'], ['potenz', 'bruch', 'linear'], ['potenz', 'potenz', 'wurzel'], ['bruch', 'potenz', 'konstante'], ['wurzel', 'bruch']],
+  trigexp: [['potenz', 'sin', 'konstante'], ['cos', 'potenz', 'linear'], ['exp', 'potenz', 'konstante'], ['sin', 'cos'], ['exp', 'sin', 'linear']],
+  produkt: [['produkt']],
+};
 
 const B = (z, n = 1) => new Bruch(z, n);
 const koefTex = (c, rest) => (rest ? (c.eq(1) ? '' : c.eq(-1) ? '-' : c.tex()) : c.tex());
@@ -95,8 +107,9 @@ function produkt() {
   return { n, g, u, v, tex: `${u.tex} \\cdot ${v.tex}`, a: `${u.a}*${v.a}`, abl: `${u.abl}*${v.a}+${u.a}*(${v.abl})`, ablTex: `${u.ablTex} \\cdot ${v.tex} + ${u.tex} \\cdot ${v.ablTex.startsWith('-') ? `\\left(${v.ablTex}\\right)` : v.ablTex}` };
 }
 
-export function neueAufgabe(stufe) {
-  const plan = wahl(ARTEN[stufe]);
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(Object.keys(PLAENE));
+  const plan = wahl(PLAENE[art] || ARTEN[stufe]);
   const fertig = [];
 
   if (plan[0] === 'produkt') {

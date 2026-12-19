@@ -28,7 +28,13 @@ function erzeuge(stufe) {
   }
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'tangente', titel: 'Tangente aufstellen' },
+  { id: 'normale', titel: 'Tangente und Normale' },
+  { id: 'schnitt', titel: 'Tangente und Schnitt mit der x-Achse' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(['tangente', 'normale', 'schnitt']);
   const { p, x0, m, y0 } = erzeuge(stufe);
   const n = y0.sub(m.mul(x0));
   const mN = new Bruch(-1).div(m), nN = y0.sub(mN.mul(x0));
@@ -149,7 +155,8 @@ export function neueAufgabe(stufe) {
     }),
   };
 
-  const reihe = stufe === 'leicht' ? ['y0', 'abl', 'm', 'n', 't'] : stufe === 'mittel' ? ['y0', 'abl', 'm', 'n', 't', 'normale'] : ['y0', 'abl', 'm', 'n', 't', 'normale', 'xs'];
+  const reihe = art === 'tangente' ? ['y0', 'abl', 'm', 'n', 't'] : art === 'normale' ? ['y0', 'abl', 'm', 'n', 't', 'normale'] : art === 'schnitt' ? ['y0', 'abl', 'm', 'n', 't', 'xs']
+    : stufe === 'leicht' ? ['y0', 'abl', 'm', 'n', 't'] : stufe === 'mittel' ? ['y0', 'abl', 'm', 'n', 't', 'normale'] : ['y0', 'abl', 'm', 'n', 't', 'normale', 'xs'];
 
   const bild = () => ({
     funktionen: [

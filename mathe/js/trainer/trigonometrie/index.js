@@ -73,7 +73,16 @@ const FKT = [{ id: 'sin', text: '\\(\\sin\\alpha = \\frac{\\text{Gegenkathete}}{
 // zu α: a Gegenkathete, b Ankathete, c Hypotenuse
 const welcheFkt = (x, y) => { const s = new Set([x, y]); return s.has('a') && s.has('c') ? 'sin' : s.has('b') && s.has('c') ? 'cos' : 'tan'; };
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'seite', titel: 'Rechtwinklig: Seite berechnen' },
+  { id: 'winkel', titel: 'Rechtwinklig: Winkel berechnen' },
+  { id: 'allgemein', titel: 'Sinussatz und Kosinussatz' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(['seite', 'winkel', 'allgemein']);
+  if (art === 'allgemein') return allgemein();
+  if (art === 'seite') stufe = 'leicht';
+  else if (art === 'winkel') stufe = 'mittel';
   if (stufe === 'schwer') return allgemein();
   const T = rechtwinklig();
   const fertig = [];
