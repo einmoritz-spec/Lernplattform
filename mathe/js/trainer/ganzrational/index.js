@@ -1,5 +1,5 @@
 // Trainer: Ganzrationale Funktionen – Grad, Verlauf im Unendlichen, Symmetrie, Vielfachheit von Nullstellen
-import { wahl, zufall, nichtNull, mischen } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { polyTex, linf } from '../poly.js';
 import { FARBEN } from '../../ui/grafik.js';
@@ -11,7 +11,12 @@ const SYM = [{ id: 'a', text: 'achsensymmetrisch zur y-Achse' }, { id: 'p', text
 const verlauf = (n, a) => (n % 2 ? (a > 0 ? 'uo' : 'ou') : a > 0 ? 'oo' : 'uu');
 const tippV = 'Nur der Summand mit der höchsten Potenz zählt: Grad gerade → beide Enden gleich, ungerade → entgegengesetzt; das Vorzeichen des Leitkoeffizienten entscheidet rechts.';
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'verlauf', titel: 'Grad, Verlauf, Symmetrie' },
+  { id: 'nullstellen', titel: 'Berühren oder schneiden' },
+];
+export function neueAufgabe(stufe, aart) {
+  ({ stufe } = artZweig(aart, { verlauf: 'leicht', nullstellen: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     const n = zufall(2, 5), a = nichtNull(-3, 3), art = wahl(['a', 'p', 'k']);
     const k = Array.from({ length: n + 1 }, (_, i) => { const e = n - i; if (i === 0) return a; if (art === 'a' && e % 2) return 0; if (art === 'p' && e % 2 === 0) return 0; return wahl([0, nichtNull(-6, 6)]); });

@@ -1,7 +1,7 @@
-import { neueAufgabe } from '../js/trainer/erwartungswert/index.js';
+import { arten as ARTEN, neueAufgabe } from '../js/trainer/erwartungswert/index.js';
 let fehler = 0, n = 0;
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 500; i++) {
-  const a = neueAufgabe(stufe), w = a.werte;
+for (const art of [undefined, ...ARTEN.map((x) => x.id), 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 60 : 500); i++) {
+  const a = neueAufgabe(stufe, art), w = a.werte;
   const sum = w.ps.reduce((s, p) => s + p.wert, 0);
   if (Math.abs(sum - 1) > 1e-12) { fehler++; console.log('Summe ≠ 1', a.text); }
   const fair = w.E.null ? 'fair' : w.E.wert > 0 ? 'spieler' : 'betreiber';

@@ -1,5 +1,5 @@
 // Trainer: Flächen mit der 2×2-Determinante
-import { zufall, nichtNull } from '../gemeinsam.js';
+import { zufall, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Fläche mit Determinante';
@@ -8,7 +8,13 @@ const vt = (u) => `\\begin{pmatrix} ${u.join(' \\\\ ')} \\end{pmatrix}`;
 const k = (v) => (v < 0 ? `(${v})` : `${v}`);
 const det = (u, v) => u[0] * v[1] - u[1] * v[0];
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'drehsinn', titel: 'Determinante und Drehsinn' },
+  { id: 'flaeche', titel: 'Flächeninhalt' },
+  { id: 'punkte', titel: 'Fläche aus Eckpunkten' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { drehsinn: 'leicht', flaeche: 'mittel', punkte: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     let u, v;
     do { u = [zufall(-4, 5), zufall(-4, 5)]; v = [zufall(-4, 5), zufall(-4, 5)]; } while (det(u, v) === 0);

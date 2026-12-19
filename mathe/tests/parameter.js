@@ -1,8 +1,8 @@
-import { neueAufgabe } from '../js/trainer/parameter-erkennen/index.js';
+import { arten as ARTEN, neueAufgabe } from '../js/trainer/parameter-erkennen/index.js';
 let fehler = 0, n = 0;
 const s = (v) => `(${v})`;
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 400; i++) {
-  const a = neueAufgabe(stufe), g = a.g;
+for (const art of [undefined, ...ARTEN.map((x) => x.id), 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 60 : 400); i++) {
+  const a = neueAufgabe(stufe, art), g = a.g;
   const G = { quadratisch: `(x-${s(g.c)})^2`, kubisch: `(x-${s(g.c)})^3`, wurzel: `sqrt(x-${s(g.c)})`, exp: `${g.b}^x`, sin: `sin(${g.b}*(x-${s(g.c)}))`, log: `log2(x-${s(g.c)})` }[g.klasse];
   const term = `${s(g.a)}*${G}+${s(g.d)}`;
   const antw = { klasse: g.klasse, cd: { c: String(g.c), d: String(g.d) }, a: { a: String(g.a) }, d: { d: String(g.d) }, b: { b: String(g.b) }, c: { c: String(g.c + (g.T || 0) * (Math.random() < 0.5 ? 1 : 0)) }, term: { t: term } };

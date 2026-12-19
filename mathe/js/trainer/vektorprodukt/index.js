@@ -1,6 +1,6 @@
 // Trainer: Vektorprodukt – Berechnung, Probe, Flächen und Spatvolumen
 
-import { wahl, zufall, nichtNull, dezTex } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, dezTex, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Vektorprodukt';
@@ -84,5 +84,13 @@ function schwer() {
   }), [pfeil(a, 'a'), pfeil(b, 'b'), pfeil(c, 'c'), pfeil(kurz(n), 'n', 'n')]);
 }
 
-export const neueAufgabe = (stufe) => (stufe === 'leicht' ? leicht() : stufe === 'schwer' ? schwer() : mittel());
+export const arten = [
+  { id: 'kreuz', titel: 'Vektorprodukt berechnen' },
+  { id: 'parallelogramm', titel: 'Parallelogramm' },
+  { id: 'spat', titel: 'Spatvolumen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { kreuz: 'leicht', parallelogramm: 'mittel', spat: 'schwer' }, stufe));
+  return stufe === 'leicht' ? leicht() : stufe === 'schwer' ? schwer() : mittel();
+}
 void nichtNull;

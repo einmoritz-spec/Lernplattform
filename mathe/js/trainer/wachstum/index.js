@@ -18,7 +18,12 @@ const SZENEN = [
 function dezText(v) { return String(v).replace('.', ','); }
 const zahlTex = (v, n = 2) => dezTex(v, n);
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'wert', titel: 'Funktionsterm und Wert' },
+  { id: 'zeit', titel: 'Zeit berechnen (Logarithmus)' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(['wert', 'zeit']);
   const sz = wahl(SZENEN);
   const a = wahl(sz.a), p = wahl(sz.p);
   const b = +(sz.art === '+' ? 1 + p / 100 : 1 - p / 100).toFixed(4);
@@ -102,7 +107,7 @@ export function neueAufgabe(stufe) {
       zusammenfassung: () => `\\(t \\approx ${zahlTex(tZiel, 2)}\\) ${mehr}`,
     }),
   };
-  const reihe = stufe === 'leicht' ? ['a', 'b', 'term', 'wert'] : ['a', 'b', 'term', 'wert', 'zeit'];
+  const reihe = art === 'wert' ? ['a', 'b', 'term', 'wert'] : art === 'zeit' ? ['a', 'b', 'term', 'zeit'] : stufe === 'leicht' ? ['a', 'b', 'term', 'wert'] : ['a', 'b', 'term', 'wert', 'zeit'];
   return {
     text: sz.text(a.toLocaleString('de-DE'), p),
     tex: null,

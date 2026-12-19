@@ -1,6 +1,6 @@
 // Trainer: Vektorrechnung im Raum (Klasse 10)
 
-import { zufall, zahlWert, zahlGleich, dezTex } from '../gemeinsam.js';
+import { zufall, zahlWert, zahlGleich, dezTex, artZweig } from '../gemeinsam.js';
 
 export const titel = 'Vektorrechnung';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -43,7 +43,13 @@ function vecSchritt(id, titel, frage, soll, name, falsch) {
   };
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'abstand', titel: 'Länge und Mittelpunkt' },
+  { id: 'winkel', titel: 'Dreieck: Skalarprodukt und Winkel' },
+  { id: 'flaeche', titel: 'Dreieck: Flächeninhalt' },
+];
+export function neueAufgabe(stufe, aart) {
+  ({ stufe } = artZweig(aart, { abstand: 'leicht', winkel: 'mittel', flaeche: 'schwer' }, stufe));
   let A, B, C, AB, AC;
   for (;;) {
     A = [zufall(-4, 4), zufall(-4, 4), zufall(-3, 3)];

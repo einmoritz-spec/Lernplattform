@@ -89,4 +89,10 @@ function zweiParameter() {
 }
 
 const VORRAT = { leicht: [zwei], mittel: [() => drei('mittel'), zwei], schwer: [() => drei('schwer'), zweiParameter] };
-export const neueAufgabe = (stufe) => wahl(VORRAT[stufe] || VORRAT.mittel)();
+export const arten = [
+  { id: 'zwei', titel: 'Zwei Vektoren' },
+  { id: 'drei', titel: 'Drei Vektoren' },
+  { id: 'parameter', titel: 'Mit Parameter' },
+];
+const ARTEN = { zwei, drei: () => drei('schwer'), parameter: zweiParameter };
+export const neueAufgabe = (stufe, art) => (ARTEN[art] || (art === 'mix' ? wahl(Object.values(ARTEN)) : wahl(VORRAT[stufe] || VORRAT.mittel)))();

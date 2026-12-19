@@ -1,7 +1,7 @@
 // Trainer: Zufallsgrößen – Verteilung, Erwartungswert, Varianz, Standardabweichung
 
 import { Bruch } from '../../core/bruch.js';
-import { wahl, zufall, mischen, T, zahlWert, dezTex } from '../gemeinsam.js';
+import { wahl, zufall, mischen, T, zahlWert, dezTex, artZweig } from '../gemeinsam.js';
 import { merke } from '../../core/diagnose.js';
 
 export const titel = 'Erwartungswert';
@@ -58,7 +58,13 @@ function szenario(stufe) {
   return { art: 'urne', baum: 'zwei', ohne: true, xs: [B(0), B(1), B(2)], ps, text: `In einer Urne liegen ${r} rote und ${b} blaue Kugeln. Es werden zwei Kugeln ohne Zurücklegen gezogen. \\(X\\) ist die Anzahl der roten Kugeln.` };
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'erwartung', titel: 'Erwartungswert und Streuung' },
+  { id: 'fair', titel: 'Faires Spiel' },
+  { id: 'verteilung', titel: 'Verteilung aufstellen' },
+];
+export function neueAufgabe(stufe, aart) {
+  ({ stufe } = artZweig(aart, { erwartung: 'leicht', fair: 'mittel', verteilung: 'schwer' }, stufe));
   const Sz = szenario(stufe), { xs, ps } = Sz;
   const E = summe(xs.map((x, i) => x.mul(ps[i])));
   const Var = summe(xs.map((x, i) => x.sub(E).mul(x.sub(E)).mul(ps[i])));
