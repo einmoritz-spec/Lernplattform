@@ -82,7 +82,8 @@ function anweisung(b, c, nr) {
   // QR-Code zum Vorlesen ganz rechts, die Sterne davor
   const vq = b.vq && text ? AB.vorleseQr?.(b, c) : null, vqM = AB.vorleseQrMass?.(vq), rechts = c.w - (vqM?.w || 0);
   // Kästchenraster (z. B. Spiegelbilder): der letzte Stern steht genau über der rechtesten Spalte (sternX = deren Mitte)
-  const sR = b.niveau && c.sternX != null && c.sternX > 0 ? Math.min(rechts, c.sternX + d * .34) : rechts;
+  let sR = !b.niveau ? rechts : c.sternX != null && c.sternX > 0 ? Math.min(rechts, c.sternX + d * .34) : c.sternR > 0 ? Math.min(rechts, c.sternR) : rechts;
+  if (rechts - sR > (rechts - xx) * .35) sR = rechts;   // Aufgabenstellung soll nicht unter dem Stern zusammengequetscht werden
   const sternW = b.niveau ? b.niveau * d * .62 + 2 + (rechts - sR) : 0;
   const tw = rechts - xx - sternW, spr = c.doc?.s?.sprache, u = spr && text && AB.anwUebersetzung ? AB.anwUebersetzung(b, spr) : null;
   let t, hU = 0;
@@ -153,6 +154,19 @@ function ueberstand(svg, w) {
   let bb; try { bb = messSvg.getBBox(); } catch { return 0; } finally { messSvg.innerHTML = ""; }
   if (!bb || !bb.width) return 0;
   return Math.max(0, bb.x + bb.width - w) + Math.max(0, -bb.x);
+  });
+}
+/* Rechte Kante eines Bausteins, wenn er eine echte hat (Raster, Tabelle, Zahlenstrahl, Bild …): Formen ohne Text und ohne unsichtbare Klickflächen.
+   Ausgefranster Text (Sachtext, Wortlisten) hat keine Kante – dann null, und der Stern bleibt am rechten Rand. */
+function inhaltKante(svg, w) {
+  if (typeof document === "undefined" || !svg) return null;
+  return gemessen("k", svg, w, () => {
+    messVorbereiten();
+    const kante = s => { messSvg.innerHTML = s; try { const bb = messSvg.getBBox(); return bb && bb.width ? bb.x + bb.width : null; } catch { return null; } finally { messSvg.innerHTML = ""; } };
+    const alle = kante(svg);
+    const formen = kante(svg.replace(/<text[\s\S]*?<\/text>/g, "").replace(/<[a-z]+[^>]*fill-opacity="0"[^>]*\/>/g, "").replace(/<desc[^>]*><\/desc>/g, ""));
+    if (alle == null || formen == null || Math.abs(alle - formen) > 1.5 || alle >= w - 1.5 || alle < w * .5) return null;
+    return alle;
   });
 }
 /* „Erstes als Beispiel ausfüllen“: aus der Lösungsfassung nur den Bereich des ersten Elements übernehmen.
@@ -265,7 +279,7 @@ function rendereInnen(b, c, nr) {
       }
       nBody = AB.txN();
       /* Ausschneidebögen ohne Aufgabentext: kein Kopf (auch kein Symbol allein) */
-      a = def && !(body?.bogen && !String(b.anw || "").trim()) ? AB.mitLesehilfe(lhA, () => anweisung(b, body?.sternX != null ? { ...c, sternX: body.sternX } : c, nr)) : null;
+      a = def && !(body?.bogen && !String(b.anw || "").trim()) ? AB.mitLesehilfe(lhA, () => anweisung(b, body?.sternX != null ? { ...c, sternX: body.sternX } : b.niveau && body?.svg ? { ...c, sternR: inhaltKante(body.svg, c.w) } : c, nr)) : null;
     } finally { tx = AB.txEnde(); }
     // verkleinerte Inhalte: Schriftgröße der Texte für das Bearbeiten mitskalieren
     const sk = body?.autoSk || skFaktor(b); if (sk !== 1 && tx) for (let i = 0; i < nBody; i++) if (tx.info[i]) tx.info[i].size *= sk;
