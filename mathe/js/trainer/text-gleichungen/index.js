@@ -1,6 +1,6 @@
 // Textaufgaben: Gleichungen aufstellen und lösen (Kl. 7/8)
 
-import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -43,4 +43,6 @@ function ungleichung() {
 }
 
 const VORLAGEN = { leicht: [zahlenraetsel, geschwister], mittel: [rechteck, geschwister, treffen, ungleichung], schwer: [treffen, ungleichung, rechteck] };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'zahlen', titel: 'Zahlenrätsel', g: zahlenraetsel }, { id: 'alter', titel: 'Altersaufgaben', g: geschwister }, { id: 'geometrie', titel: 'Geometrie: Rechteck', g: rechteck }, { id: 'bewegung', titel: 'Bewegung und Treffpunkt', g: treffen }, { id: 'ungleichung', titel: 'Ungleichungen im Alltag', g: ungleichung }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

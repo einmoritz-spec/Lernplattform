@@ -51,14 +51,24 @@ const SZENEN = [
   { s: 2, g: () => { const n = zufall(8, 12), k = wahl([3, 4]); return { art: 'oz', n, k, text: `Bei einem Wettbewerb mit ${n} Teilnehmenden werden die ersten ${k} Plätze vergeben.`, frage: 'Wie viele verschiedene Platzierungen der ersten Plätze sind möglich?', p: 'Wie wahrscheinlich ist eine bestimmte Platzierung, wenn alle gleich gute Chancen haben?' }; } },
 ];
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'mz', titel: 'Mit Zurücklegen, Reihenfolge wichtig' },
+  { id: 'oz', titel: 'Ohne Zurücklegen, Reihenfolge wichtig' },
+  { id: 'ou', titel: 'Ohne Zurücklegen, Reihenfolge egal' },
+  { id: 'erkennen', titel: 'Modell erkennen' },
+];
+
+export function neueAufgabe(stufe, aart) {
+  if (aart === 'mix') aart = wahl(arten).id;
   const pool = SZENEN.filter((x) => (stufe === 'leicht' ? x.s === 0 : stufe === 'mittel' ? x.s <= 1 : x.s >= 2));
-  const sz = wahl(pool).g();
+  // eine Szene ziehen; bei fester Art so lange, bis das Modell passt
+  let sz = wahl(pool).g();
+  for (let v = 0; ['mz', 'oz', 'ou'].includes(aart) && sz.art !== aart && v < 200; v++) sz = wahl(v < 100 ? pool : SZENEN).g();
   const { n, k, art } = sz;
   const anz = art === 'mz' ? n ** k : art === 'oz' ? fak(n) / fak(n - k) : binom(n, k);
   const rechnung = art === 'mz' ? `${n}^{${k}}` : art === 'oz' ? (k === n ? `${n}!` : `${Array.from({ length: k }, (_, i) => n - i).join(' \\cdot ')}`) : `\\binom{${n}}{${k}}`;
   const sch = [];
-  if (stufe !== 'leicht') sch.push(A({ id: 'modell', titel: 'Modell erkennen', frage: 'Welches Urnenmodell passt?', optionen: MODELL, soll: art,
+  if ((stufe !== 'leicht' && !['mz', 'oz', 'ou'].includes(aart)) || aart === 'erkennen') sch.push(A({ id: 'modell', titel: 'Modell erkennen', frage: 'Welches Urnenmodell passt?', optionen: MODELL, soll: art,
     tipps: ['Darf sich etwas wiederholen? Spielt die Reihenfolge eine Rolle?'], loesung: MODELL.find((m) => m.id === art).text }));
   sch.push(Z({ id: 'anz', titel: 'Anzahl', frage: sz.frage, felder: [{ label: 'N =', soll: anz }], tol: 0.5,
     tipps: [art === 'mz' ? 'Für jede Stelle gibt es wieder alle Möglichkeiten (Produktregel).' : art === 'oz' ? 'Für jede weitere Stelle gibt es eine Möglichkeit weniger.' : 'Erst geordnet zählen, dann durch die Anzahl der Reihenfolgen \\(k!\\) teilen.'],

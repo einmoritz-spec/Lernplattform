@@ -1,6 +1,6 @@
 // Textaufgaben: quadratische Funktionen (Wurf, Rechteck, Brücke, Gewinn)
 
-import { zahlSchritt as Z, termSchritt as T, stellen, wahl, zufall, zt, zk, kontextGrafik, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, termSchritt as T, stellen, wahl, zufall, zt, zk, kontextGrafik, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -71,4 +71,6 @@ function gewinn() {
 }
 
 const VORLAGEN = { leicht: [wurf, rechteck], mittel: [wurf, rechteck, bruecke, gewinn], schwer: [bruecke, gewinn, wurf] };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'wurf', titel: 'Wurfparabel', g: wurf }, { id: 'flaeche', titel: 'Flächen optimieren', g: rechteck }, { id: 'bruecke', titel: 'Brückenbogen', g: bruecke }, { id: 'gewinn', titel: 'Gewinn', g: gewinn }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

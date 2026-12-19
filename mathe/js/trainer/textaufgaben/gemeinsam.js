@@ -40,3 +40,16 @@ export function ausVorlagen(VORLAGEN, stufe) {
   }
   return a;
 }
+
+// Aufgabenarten = Sachkontexte. KARTE: [{ id, titel, g: (stufe) => vorlage }] (g auch als Liste)
+export function artenAusKarte(KARTE, VORLAGEN, bauen = ausVorlagen) {
+  const arten = KARTE.map(({ id, titel }) => ({ id, titel }));
+  const neueAufgabe = (stufe, art) => {
+    if (art === 'mix') art = wahl(arten).id;
+    const e = KARTE.find((k) => k.id === art);
+    if (!e) return bauen(VORLAGEN, stufe);
+    const g = wahl([].concat(e.g));
+    return bauen({ [stufe]: [() => g(stufe)] }, stufe);
+  };
+  return { arten, neueAufgabe };
+}

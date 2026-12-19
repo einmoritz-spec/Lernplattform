@@ -1,6 +1,6 @@
 // Textaufgaben: lineare Gleichungssysteme aufstellen und lösen
 
-import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -51,4 +51,6 @@ function alter() {
 }
 
 const VORLAGEN = { leicht: [kino, zahlen], mittel: [kino, mischung, zahlen, alter], schwer: [drei, mischung, alter] };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'preise', titel: 'Preise und Eintritt', g: kino }, { id: 'zahlen', titel: 'Zahlenrätsel', g: zahlen }, { id: 'mischung', titel: 'Mischungen', g: mischung }, { id: 'alter', titel: 'Altersaufgaben', g: alter }, { id: 'drei', titel: 'Drei Unbekannte', g: drei }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

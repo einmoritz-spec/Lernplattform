@@ -146,5 +146,23 @@ const VORRAT = {
   mittel: [() => einsetzen(true), () => addieren('einmal'), loesbarkeit, gleichsetzen],
   schwer: [() => addieren('beide'), () => addieren('einmal', true), loesbarkeit, parameter],
 };
-export const neueAufgabe = (stufe) => wahl(VORRAT[stufe] || VORRAT.mittel)();
+export const arten = [
+  { id: 'gleichsetzen', titel: 'Gleichsetzungsverfahren' },
+  { id: 'einsetzen', titel: 'Einsetzungsverfahren' },
+  { id: 'addieren', titel: 'Additionsverfahren' },
+  { id: 'loesbarkeit', titel: 'Anzahl der Lösungen' },
+  { id: 'parameter', titel: 'Gleichungssysteme mit Parameter' },
+];
+const ARTEN = {
+  gleichsetzen: { leicht: [gleichsetzen], mittel: [gleichsetzen], schwer: [gleichsetzen] },
+  einsetzen: { leicht: [() => einsetzen(false)], mittel: [() => einsetzen(true)], schwer: [() => einsetzen(true)] },
+  addieren: { leicht: [() => addieren('direkt')], mittel: [() => addieren('einmal')], schwer: [() => addieren('beide'), () => addieren('einmal', true)] },
+  loesbarkeit: { leicht: [loesbarkeit], mittel: [loesbarkeit], schwer: [loesbarkeit] },
+  parameter: { leicht: [parameter], mittel: [parameter], schwer: [parameter] },
+};
+export const neueAufgabe = (stufe, art) => {
+  if (art === 'mix') art = wahl(arten).id;
+  if (ARTEN[art]) return wahl(ARTEN[art][stufe] || ARTEN[art].mittel)();
+  return wahl(VORRAT[stufe] || VORRAT.mittel)();
+};
 void mischen;

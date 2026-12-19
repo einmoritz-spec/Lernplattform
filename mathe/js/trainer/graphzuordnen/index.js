@@ -23,6 +23,16 @@ const FAM = {
   sin: () => { const a = wahl([1, 2, 3]); return { f: (x) => a * Math.sin(x), tex: `y = ${a === 1 ? '' : a}\\sin(x)`, art: 'sin' }; },
   wurzel: () => { const c = wahl([0, 1, 2, 3]); return { f: (x) => Math.sqrt(x + c), tex: `y = \\sqrt{x${c ? ' + ' + c : ''}}`, art: 'wurzel' }; },
   quadneg: () => { const c = wahl([1, 2, 3]); return { f: (x) => -(x * x) + c, tex: `y = -x^2 + ${c}`, art: 'quad' }; },
+  quadS: () => { const dd = wahl([-2, -1, 1, 2]), e = wahl([-2, -1, 0, 1]), a = wahl([1, 1, -1]); return { f: (x) => a * (x - dd) ** 2 + e, tex: `y = ${a < 0 ? '-' : ''}(x ${vz(-dd)})^2${e ? ' ' + vz(e) : ''}`, art: 'quadS' }; },
+  pot2: () => { const a = wahl([0.5, 1, 2, -1, -0.5]); return { f: (x) => a * x * x, tex: `y = ${koef(a)}x^2`, art: 'quad' }; },
+  pot4: () => { const a = wahl([0.25, 0.5, -0.25]); return { f: (x) => a * x ** 4, tex: `y = ${d(a)}x^4`, art: 'pot4' }; },
+  hyp2: () => { const k = wahl([1, 2, -1, -2]); return { f: (x) => k / (x * x), tex: `y = \\frac{${k}}{x^2}`, art: 'hyp2' }; },
+  expneg: () => { const c = wahl([0, -1, 1, -2]); return { f: (x) => 0.5 ** x + c, tex: `y = \\left(\\tfrac{1}{2}\\right)^x${c ? ' ' + vz(c) : ''}`, art: 'exp' }; },
+  log: () => { const [b, t] = wahl([[2, '\\log_2(x)'], [Math.E, '\\ln(x)'], [3, '\\log_3(x)']]), c = wahl([0, 1, -1]); return { f: (x) => Math.log(x) / Math.log(b) + c, tex: `y = ${t}${c ? ' ' + vz(c) : ''}`, art: 'log' }; },
+  sinA: () => { const a = wahl([2, 3, 0.5]); return { f: (x) => a * Math.sin(x), tex: `y = ${d(a)}\\sin(x)`, art: 'sinv' }; },
+  sinB: () => { const b = wahl([2, 0.5]); return { f: (x) => Math.sin(b * x), tex: `y = \\sin(${d(b)}x)`, art: 'sinv' }; },
+  sinD: () => { const c = wahl([1, -1, 2]); return { f: (x) => Math.sin(x) + c, tex: `y = \\sin(x) ${vz(c)}`, art: 'sinv' }; },
+  sinNeg: () => ({ f: (x) => -Math.sin(x), tex: 'y = -\\sin(x)', art: 'sinv' }),
 };
 
 // Erkennungsmerkmal je Funktionsart für die Rückmeldung
@@ -35,6 +45,11 @@ const FORM = {
   exp: 'eine Kurve ohne Nullstelle am Rand, die sich links bzw. rechts einer waagerechten Linie nähert; die y-Achse schneidet sie bei \\(1 + \\)(Zahl am Ende).',
   sin: 'eine Welle durch den Ursprung; die Zahl vor \\(\\sin\\) ist ihre Höhe.',
   wurzel: 'eine Kurve, die an einem Punkt auf der x-Achse beginnt und nach rechts immer flacher ansteigt.',
+  quadS: 'eine Parabel mit dem Scheitel \\((d \\mid e)\\), wenn die Gleichung \\(y = (x - d)^2 + e\\) lautet – Minus in der Klammer verschiebt nach rechts.',
+  pot4: 'eine U-förmige Kurve wie die Normalparabel, aber um den Ursprung flacher und außen steiler.',
+  hyp2: 'eine Kurve mit zwei Ästen, die beide auf derselben Seite der x-Achse liegen (symmetrisch zur y-Achse), weil \\(x^2\\) im Nenner immer positiv ist.',
+  log: 'eine Kurve, die nur für \\(x > 0\\) existiert, an der y-Achse steil nach unten geht und bei \\(x = 1\\) den Wert der Zahl am Ende hat.',
+  sinv: 'eine Welle; die Zahl vor \\(\\sin\\) ist die Höhe (Amplitude), eine Zahl vor dem \\(x\\) macht die Wellen schmaler oder breiter, eine Zahl am Ende verschiebt die Welle nach oben oder unten.',
 };
 
 // Ein Koordinatensystem von -4 bis 4 mit dem Graphen
@@ -56,11 +71,34 @@ function graph(f, ox, oy, GW) {
   return s + `<path d="${wo()}" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
 }
 
-export function neueAufgabe(stufe) {
-  const fam = stufe === 'leicht' ? ['steigend', 'fallend', 'konst']
-    : stufe === 'mittel' ? mischen(['lin', 'quad', 'hyp', 'cub', 'exp']).slice(0, 4)
+export const arten = [
+  { id: 'geraden', titel: 'Geraden' },
+  { id: 'parabeln', titel: 'Parabeln' },
+  { id: 'potenz', titel: 'Potenzfunktionen und Hyperbeln' },
+  { id: 'explog', titel: 'Exponential-, Logarithmus- und Wurzelfunktionen' },
+  { id: 'sinus', titel: 'Sinusfunktionen' },
+  { id: 'gemischt', titel: 'Verschiedene Funktionsarten' },
+];
+const LISTEN = {
+  geraden: { leicht: ['steigend', 'fallend', 'konst'], mittel: ['lin', 'lin', 'lin', 'konst'], schwer: ['lin', 'lin', 'lin', 'lin'] },
+  parabeln: { leicht: ['pot2', 'quadneg', 'quadS'], mittel: ['quad', 'quadneg', 'quadS', 'quadS'], schwer: ['quadS', 'quadS', 'quadS', 'quad'] },
+  potenz: { leicht: ['pot2', 'cub', 'hyp'], mittel: ['pot2', 'cub', 'hyp', 'hyp2'], schwer: ['pot4', 'pot2', 'hyp', 'hyp2'] },
+  explog: { leicht: ['exp', 'log', 'wurzel'], mittel: ['exp', 'expneg', 'log', 'wurzel'], schwer: ['exp', 'expneg', 'log', 'log'] },
+  sinus: { leicht: ['sinA', 'sinD', 'sinNeg'], mittel: ['sinA', 'sinB', 'sinD', 'sinNeg'], schwer: ['sinA', 'sinB', 'sinD', 'sinNeg'] },
+};
+// Funktionen ziehen, keine zwei gleichen Gleichungen
+function ziehe(fam) {
+  const fs = [];
+  for (const k of fam) { let o, v = 0; do { o = FAM[k](); v++; } while (fs.some((x) => x.tex === o.tex) && v < 30); fs.push(o); }
+  return fs;
+}
+
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(arten).id;
+  const fam = LISTEN[art] ? LISTEN[art][stufe] : stufe === 'leicht' && !art ? ['steigend', 'fallend', 'konst']
+    : stufe === 'mittel' || (art === 'gemischt' && stufe === 'leicht') ? mischen(['lin', 'quad', 'hyp', 'cub', 'exp']).slice(0, art === 'gemischt' && stufe === 'leicht' ? 3 : 4)
       : mischen(['quadneg', 'exp', 'sin', 'wurzel', 'hyp', 'cub']).slice(0, 4);
-  const fs = mischen(fam).map((k) => FAM[k]());
+  const fs = mischen(ziehe(fam));
   const n = fs.length, L = ['A', 'B', 'C', 'D'];
   const GW = n === 4 ? 164 : 176;
   const gap = 18, breite = n * GW + (n - 1) * gap, x0 = (740 - breite) / 2, gy = 34, sy = gy + GW + 14, sh = 50;
@@ -100,9 +138,11 @@ export function neueAufgabe(stufe) {
     loesungWert: soll, zusammenfassung: () => 'Alle Graphen richtig zugeordnet.',
   };
   // zweiter Schritt: Funktionswert an einer Stelle
-  const idx = fs.map((o, i) => i).filter((i) => ['lin', 'quad', 'cub', 'exp', 'konst'].includes(fs[i].art));
+  const idx = fs.map((o, i) => i).filter((i) => ['lin', 'quad', 'cub', 'exp', 'konst', 'quadS', 'pot4', 'hyp', 'hyp2'].includes(fs[i].art));
   const i = wahl(idx.length ? idx : [0]);
-  const x0v = fs[i].art === 'konst' ? wahl([2, 3]) : wahl([2, -2, 3, -1]);
+  const fa = fs[i].art;
+  const x0v = fa === 'konst' ? wahl([2, 3]) : ['log', 'wurzel'].includes(fa) ? wahl([1, 4]) : fa === 'sinv' || fa === 'sin' ? wahl([1, 2]) : wahl([2, -2, 3, -1]);
+  const rund = !Number.isInteger(+fs[i].f(x0v).toFixed(6)) && !['lin', 'quad', 'quadS', 'konst', 'exp', 'cub', 'pot4', 'hyp', 'hyp2'].includes(fa);
   const y0 = fs[i].f(x0v);
   const wert = +y0.toFixed(4);
   // typische Fehlrechnungen; Parameter aus der Funktion zurückgerechnet (keine neuen Zufallsaufrufe)
@@ -114,6 +154,6 @@ export function neueAufgabe(stufe) {
     exp: [[eb * x0v + ec, 'Hier steht \\(x\\) im Exponenten: Rechne \\(b^x\\), nicht \\(b \\cdot x\\).'], [fi(x0v) - ec, 'Die Zahl am Ende gehört zum Funktionswert dazu.'], [-(eb ** Math.abs(x0v)) + ec, x0v < 0 ? 'Ein negativer Exponent macht die Zahl nicht negativ, er bedeutet den Kehrwert: \\(b^{-n} = \\frac{1}{b^n}\\).' : ''], [eb ** Math.abs(x0v) + ec, x0v < 0 ? 'Ein negativer Exponent bedeutet den Kehrwert: \\(b^{-n} = \\frac{1}{b^n}\\).' : '']],
   }[fs[i].art] || [];
   const falsch = kandidaten.filter(([v, h]) => h && Number.isFinite(v) && Math.abs(v - wert) > 0.02).map(([v, h]) => ({ werte: [+v.toFixed(4)], hinweis: h }));
-  const schritt = zahlSchritt({ id: 'wert', titel: 'Funktionswert', frage: `Bestimme für die Funktion von Graph ${L[i]} den Funktionswert an der Stelle \\(x = ${x0v}\\).`, felder: [{ label: `y(${x0v}) =`, soll: wert }], falsch, tipps: [`Setze \\(x = ${x0v}\\) in die Gleichung \\(${fs[i].tex}\\) ein.`, ['quad', 'cub', 'exp'].includes(fs[i].art) ? `Ersetze \\(x\\) durch \\(${x0v}\\)${x0v < 0 ? ' (in Klammern)' : ''}. Rechne zuerst die Potenz, dann den Faktor davor, zuletzt die Zahl am Ende.` : `Ersetze \\(x\\) durch \\(${x0v}\\)${x0v < 0 ? ' (in Klammern)' : ''}. Rechne zuerst das Produkt mit der Zahl vor \\(x\\), dann die Zahl am Ende.`], loesung: `\\(${fs[i].tex}\\) mit \\(x = ${x0v}\\): \\(y = ${d(wert)}\\)` });
-  return folge({ text: stufe === 'leicht' ? 'Drei Graphen und drei Geradengleichungen.' : `${n} Graphen und ${n} Funktionsgleichungen.`, schritte: [zuordnung, schritt] });
+  const schritt = zahlSchritt({ id: 'wert', titel: 'Funktionswert', frage: `Bestimme für die Funktion von Graph ${L[i]} den Funktionswert an der Stelle \\(x = ${x0v}\\)${rund ? (fa === 'sinv' || fa === 'sin' ? ' (Bogenmaß, auf zwei Nachkommastellen)' : ' (auf zwei Nachkommastellen)') : ''}.`, felder: [{ label: `y(${x0v}) ${rund ? '\\approx' : '='}`, soll: wert }], falsch, tipps: [`Setze \\(x = ${x0v}\\) in die Gleichung \\(${fs[i].tex}\\) ein.`, ['quad', 'cub', 'exp'].includes(fs[i].art) ? `Ersetze \\(x\\) durch \\(${x0v}\\)${x0v < 0 ? ' (in Klammern)' : ''}. Rechne zuerst die Potenz, dann den Faktor davor, zuletzt die Zahl am Ende.` : `Ersetze \\(x\\) durch \\(${x0v}\\)${x0v < 0 ? ' (in Klammern)' : ''}. Rechne zuerst das Produkt mit der Zahl vor \\(x\\), dann die Zahl am Ende.`], loesung: `\\(${fs[i].tex}\\) mit \\(x = ${x0v}\\): \\(y = ${d(wert)}\\)` });
+  return folge({ text: n === 3 && fs.every((o) => ['lin', 'konst'].includes(o.art)) ? 'Drei Graphen und drei Geradengleichungen.' : `${n} Graphen und ${n} Funktionsgleichungen.`, schritte: [zuordnung, schritt] });
 }

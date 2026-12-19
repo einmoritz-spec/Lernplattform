@@ -2,7 +2,7 @@
 
 import { einlesen, auswerten, tex } from '../../core/ausdruck.js';
 import { Bruch } from '../../core/bruch.js';
-import { wahl, zufall, nichtNull } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, zahlWert } from '../gemeinsam.js';
 
 export const titel = 'Gleichungen lösen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -82,7 +82,55 @@ function ggt(a, b) { return b ? ggt(b, a % b) : Math.abs(a); }
 
 const istFertig = (z) => (Math.abs(z.L[0] - 1) < 1e-12 && Math.abs(z.L[1]) < 1e-12 && Math.abs(z.R[0]) < 1e-12) || (Math.abs(z.R[0] - 1) < 1e-12 && Math.abs(z.R[1]) < 1e-12 && Math.abs(z.L[0]) < 1e-12);
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'beiderseits', titel: 'x auf beiden Seiten' },
+  { id: 'klammern', titel: 'Gleichungen mit Klammern' },
+  { id: 'brueche', titel: 'Gleichungen mit Brüchen' },
+  { id: 'loesbarkeit', titel: 'Lösbarkeit und Grundbereich' },
+];
+const ARTSTUFE = { beiderseits: 'leicht', klammern: 'mittel', brueche: 'schwer' };
+
+// Gleichungen ohne oder mit unendlich vielen Lösungen, Lösbarkeit im Grundbereich
+function loesbarkeit(stufe) {
+  const typ = wahl(['eine', 'keine', 'unendlich']);
+  const k = nichtNull(2, 5) * (stufe === 'leicht' ? 1 : wahl([1, -1])), m = nichtNull(-6, 6);
+  const v = (z) => (z < 0 ? `- ${Math.abs(z)}` : `+ ${z}`);
+  const Ltex = `${k}(x ${v(m)})`;
+  let Rtex, x0 = null;
+  if (typ === 'unendlich') Rtex = `${k}x ${v(k * m)}`;
+  else if (typ === 'keine') { const dd = nichtNull(-5, 5); Rtex = `${k}x ${v(k * m + dd)}`; }
+  else {
+    const e = nichtNull(-3, 3), c = k + e;
+    x0 = wahl(stufe === 'leicht' ? [-3, -2, -1, 2, 3, 4] : [-3, -2, 2, 3, 0.5, -0.5, 1.5]);
+    const r = k * (x0 + m) - c * x0;
+    Rtex = `${c === 1 ? '' : c === -1 ? '-' : c}x ${v(r)}`;
+    if (!Number.isInteger(r)) return loesbarkeit(stufe);
+  }
+  const ANZ = [{ id: 'eine', text: 'genau eine Lösung' }, { id: 'keine', text: 'keine Lösung' }, { id: 'unendlich', text: 'unendlich viele Lösungen' }];
+  const sch = [
+    { id: 'anz', titel: 'Anzahl der Lösungen', frage: 'Wie viele Lösungen hat die Gleichung? Multipliziere zuerst aus.', _soll: typ, eingabe: { art: 'auswahl', optionen: ANZ },
+      pruefe: (w) => (w === typ ? { ok: true, wert: w } : { ok: false, hinweis: w === 'eine' ? 'Nach dem Ausmultiplizieren fallen die \\(x\\)-Terme weg. Was bleibt übrig – eine wahre oder eine falsche Aussage?' : 'Vergleiche die \\(x\\)-Terme auf beiden Seiten nach dem Ausmultiplizieren.' }),
+      tipps: [`Ausmultiplizieren: \\(${k}(x ${v(m)}) = ${k}x ${v(k * m)}\\)`, 'Gleiche \\(x\\)-Terme auf beiden Seiten → die \\(x\\) fallen weg. Wahre Aussage: unendlich viele Lösungen, falsche Aussage: keine.'],
+      loesung: typ === 'eine' ? `genau eine: \\(x = ${String(x0).replace('.', '{,}')}\\)` : typ === 'keine' ? 'keine Lösung – es bleibt eine falsche Aussage, \\(\\mathbb{L} = \\{\\,\\}\\)' : 'unendlich viele – es bleibt eine wahre Aussage, \\(\\mathbb{L} = \\mathbb{Q}\\)', loesungWert: typ },
+  ];
+  if (typ === 'eine') {
+    sch.push({ id: 'x', titel: 'Lösung', frage: 'Bestimme die Lösung.', _soll: [x0], eingabe: { art: 'felder', felder: [{ name: 'v0', label: 'x =', vorschau: false }] },
+      pruefe: (w) => { const z = zahlWert(w.v0); return Number.isFinite(z) && Math.abs(z - x0) < 1e-9 ? { ok: true } : { ok: false, hinweis: 'Alle \\(x\\)-Terme auf eine Seite, Zahlen auf die andere.' }; },
+      tipps: ['Ausmultiplizieren, dann wie gewohnt umformen.'], loesung: `\\(x = ${String(x0).replace('.', '{,}')}\\)`, loesungWert: true });
+    const inN = Number.isInteger(x0) && x0 > 0;
+    sch.push({ id: 'grund', titel: 'Grundbereich', frage: 'Ist die Gleichung im Grundbereich der natürlichen Zahlen \\(\\mathbb{N}\\) lösbar?', _soll: inN ? 'ja' : 'nein', eingabe: { art: 'auswahl', optionen: [{ id: 'ja', text: 'ja' }, { id: 'nein', text: 'nein' }] },
+      pruefe: (w) => (w === (inN ? 'ja' : 'nein') ? { ok: true, wert: w } : { ok: false, hinweis: 'Natürliche Zahlen sind 0, 1, 2, 3, … – keine negativen Zahlen und keine Brüche.' }),
+      tipps: ['Gehört die Lösung zu \\(\\mathbb{N} = \\{0; 1; 2; \\ldots\\}\\)?'], loesung: inN ? `ja, \\(${x0} \\in \\mathbb{N}\\)` : `nein, \\(${String(x0).replace('.', '{,}')} \\notin \\mathbb{N}\\) – in \\(\\mathbb{N}\\) ist \\(\\mathbb{L} = \\{\\,\\}\\)`, loesungWert: inN ? 'ja' : 'nein' });
+  }
+  const fertig2 = [];
+  return { text: 'Untersuche die Gleichung.', tex: `${Ltex} = ${Rtex}`.replace(/\b1x/g, 'x'), grafik: null, werte: { typ, x0 },
+    naechster() { const st = sch.find((x) => !fertig2.includes(x.id)); if (!st) return null; fertig2.push(st.id); return st; } };
+}
+
+export function neueAufgabe(stufeWahl, art) {
+  if (art === 'mix') art = wahl(arten).id;
+  if (art === 'loesbarkeit') return loesbarkeit(stufeWahl);
+  const stufe = ARTSTUFE[art] || stufeWahl;
   const G = erzeuge(stufe);
   const start = { L: linear(G.L), R: linear(G.R) };
   let aktuell = start, schritt = 0, fertig = false;
@@ -93,7 +141,7 @@ export function neueAufgabe(stufe) {
     const muster = naechsteMuster(aktuell, nr === 0);
     const musterText = `${linText(...muster.L)} = ${linText(...muster.R)}`;
     return {
-      id: `u${nr}`, titel: nr === 0 ? 'Erste Umformung' : `Umformung ${nr + 1}`,
+      id: `u${nr}`, titel: nr === 0 ? 'Erste Umformung' : `Umformung ${nr + 1}`, _antwort: { g: musterText },
       frage: nr === 0 ? 'Schreibe die nächste Zeile der Rechnung. Den Rechenbefehl kannst du hinter einen Strich setzen, z. B. „3x = 12 | :3“.' : 'Nächste Zeile:',
       eingabe: { art: 'felder', felder: [{ name: 'g', label: '', breit: true, platzhalter: 'z. B. 4x + 2 = 10', vorschau: false }] },
       pruefe: (w) => {

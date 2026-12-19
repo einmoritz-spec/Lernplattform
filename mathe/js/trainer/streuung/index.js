@@ -1,7 +1,7 @@
 // Trainer: Häufigkeitsverteilungen – Klassen, Mittelwert, Standardabweichung (Klasse 9)
 
 import { zufall, wahl } from '../gemeinsam.js';
-import { zahlSchritt as Z, folge, z } from '../funktionsklassen/gemeinsam.js';
+import { zahlSchritt as Z, auswahlSchritt as A0, folge, z } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Streuung und Standardabweichung';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -13,7 +13,7 @@ const KONTEXT = [
   { was: 'Weiten im Weitsprung (in dm)', ein: 'dm', a: 28, b: 52 },
 ];
 
-export function neueAufgabe(stufe) {
+function berechnen(stufe) {
   const k = wahl(KONTEXT);
   const n = stufe === 'leicht' ? 5 : stufe === 'mittel' ? 6 : 8;
   let daten;
@@ -34,4 +34,33 @@ export function neueAufgabe(stufe) {
       tipps: [`Intervall \\([${z(+(m - s).toFixed(2))};\\ ${z(+(m + s).toFixed(2))}]\\)`], loesung: `${drin} von ${n} Werten` }));
   }
   return folge({ text: `Gegeben sind die ${k.was}:`, tex: daten.join(';\\ '), schritte: sch, balken: { werte: daten, labels: daten.map((_, i) => String(i + 1)), alleFarbig: true } });
+}
+
+// Zwei Datenreihen mit gleichem Mittelwert: Welche streut stärker?
+function vergleich(stufe) {
+  const n = stufe === 'leicht' ? 5 : 6, m = zufall(10, 20);
+  const reihe = (w) => { const d = Array.from({ length: n - 1 }, () => m + zufall(-w, w)); d.push(m * n - d.reduce((a, b) => a + b, 0)); return d; };
+  const sd = (d) => Math.sqrt(d.reduce((a, x) => a + (x - m) ** 2, 0) / n);
+  let A, Bv; do { A = reihe(2); Bv = reihe(stufe === 'schwer' ? 4 : 6); } while (Math.abs(A[n - 1] - m) > 4 || Math.abs(Bv[n - 1] - m) > 9 || Math.min(...Bv) < 0 || Math.abs(sd(A) - sd(Bv)) < (stufe === 'schwer' ? 0.5 : 1.2));
+  const [eins, zwei] = Math.random() < 0.5 ? [A, Bv] : [Bv, A];
+  const s1 = sd(eins), s2 = sd(zwei), soll = s1 > s2 ? 'A' : 'B';
+  return folge({ text: 'Zwei Klassen schreiben denselben Test. Die Punktzahlen:', tex: [`\\text{Klasse A: } ${eins.join(';\\ ')}`, `\\text{Klasse B: } ${zwei.join(';\\ ')}`], schritte: [
+    Z({ id: 'm', titel: 'Mittelwerte', frage: 'Berechne beide Mittelwerte.', felder: [{ label: '\\bar x_A =', soll: m }, { label: '\\bar x_B =', soll: m }], tipps: ['Summe durch Anzahl – für jede Klasse einzeln.'], loesung: `\\(\\bar x_A = \\bar x_B = ${m}\\)` }),
+    A0({ id: 'wer', titel: 'Einschätzen', frage: 'Die Mittelwerte sind gleich. Welche Klasse hat die stärker streuenden Ergebnisse?', optionen: [{ id: 'A', text: 'Klasse A' }, { id: 'B', text: 'Klasse B' }], soll,
+      tipps: ['Schau, wie weit die Werte vom Mittelwert entfernt liegen.'], loesung: `Klasse ${soll} – ihre Werte liegen weiter vom Mittelwert entfernt.` }),
+    Z({ id: 's', titel: 'Standardabweichungen', frage: 'Bestätige mit den Standardabweichungen (zwei Nachkommastellen).', felder: [{ label: 's_A \\approx', soll: s1 }, { label: 's_B \\approx', soll: s2 }],
+      tipps: ['\\(s = \\sqrt{\\frac{1}{n}\\sum (x_i - \\bar x)^2}\\)'], loesung: `\\(s_A \\approx ${z(+s1.toFixed(2))},\\ s_B \\approx ${z(+s2.toFixed(2))}\\)` }),
+  ] });
+}
+
+export const arten = [
+  { id: 'berechnen', titel: 'Mittelwert, Varianz, Standardabweichung' },
+  { id: 'umgebung', titel: 'Werte in der σ-Umgebung' },
+  { id: 'vergleich', titel: 'Streuung zweier Reihen vergleichen' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(arten).id;
+  if (art === 'vergleich') return vergleich(stufe);
+  if (art === 'umgebung') return berechnen('schwer');
+  return berechnen(art === 'berechnen' && stufe === 'schwer' ? 'mittel' : stufe);
 }

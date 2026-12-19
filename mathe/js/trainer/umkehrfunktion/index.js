@@ -13,8 +13,8 @@ const pl = (d) => (d === 0 ? '' : ` ${d > 0 ? '+' : '-'} ${Math.abs(d)}`);
 
 const ARTEN = { leicht: ['linear', 'linear', 'potenz3'], mittel: ['linear', 'quadratisch', 'exp', 'potenz3'], schwer: ['quadratisch', 'exp', 'log', 'wurzel'] };
 
-export function neueAufgabe(stufe) {
-  const art = wahl(ARTEN[stufe]);
+function umkehr(stufe, typ) {
+  const art = typ || wahl(ARTEN[stufe]);
   let f, fi, tex, texI, plain, D, W, DI, xs, xsI, umstellen;
   if (art === 'linear') {
     const m = wahl([2, 3, -2, 0.5, 4, -1]), n = zufall(-5, 5) || 1;
@@ -75,4 +75,48 @@ export function neueAufgabe(stufe) {
   return folge({ text: 'Bestimme die Umkehrfunktion.', tex,
     grafik: { funktionen: [...g, { f: (x) => x, farbe: '#cbd5e1', gestrichelt: true }], einheiten: { x: 12, y: 10 }, mitte: { x: 1, y: 1 } },
     schritte: sch, grafikNach: (sid) => (sid === 'term' ? { funktionen: [...g, { f: fi, farbe: FARBEN[1] }, { f: (x) => x, farbe: '#cbd5e1', gestrichelt: true }] } : null) });
+}
+
+// ---------- Umkehrfunktion am Graphen ----------
+function graphisch(stufe) {
+  const typ = wahl(stufe === 'leicht' ? ['lin', 'exp'] : ['exp', 'wurzel', 'pot3', 'lin']);
+  const P = {
+    lin: () => { const m = wahl([2, 0.5, 3]), n = wahl([-2, -1, 1, 2]); return { f: (x) => m * x + n, fi: (x) => (x - n) / m, tex: `f(x) = ${fak(m)}x ${n > 0 ? '+' : '-'} ${Math.abs(n)}`, x: wahl([1, 2, -1]) }; },
+    exp: () => { const b = wahl([2, 3]); return { f: (x) => b ** x, fi: (x) => Math.log(x) / Math.log(b), tex: `f(x) = ${b}^x`, x: wahl(b === 2 ? [1, 2, -1] : [1, 2]) }; },
+    wurzel: () => { const c = wahl([0, 1, -1]); return { f: (x) => (x >= c ? Math.sqrt(x - c) : NaN), fi: (x) => (x >= 0 ? x * x + c : NaN), tex: `f(x) = \\sqrt{${xm(c)}}`, x: c + wahl([1, 4]) }; },
+    pot3: () => { const d = wahl([-1, 1, 0]); return { f: (x) => x ** 3 + d, fi: (x) => Math.cbrt(x - d), tex: `f(x) = x^3${pl(d)}`, x: wahl([1, -1]) }; },
+  }[typ]();
+  const { f, fi, tex } = P, x1 = P.x, y1 = f(x1);
+  const SP = [{ id: 'yx', text: 'Spiegelung an der Geraden \\(y = x\\)' }, { id: 'x', text: 'Spiegelung an der \\(x\\)-Achse' }, { id: 'y', text: 'Spiegelung an der \\(y\\)-Achse' }];
+  const x2 = typ === 'exp' ? wahl([1, 2]) : x1 === 1 ? 2 : 1;
+  const y2 = f(x2);
+  const sch = [
+    auswahlSchritt({ id: 'sp', titel: 'Graph der Umkehrfunktion', frage: 'Wie entsteht der Graph von \\(f^{-1}\\) aus dem Graphen von \\(f\\)?', optionen: SP, soll: 'yx',
+      tipps: ['Beim Umkehren werden \\(x\\) und \\(y\\) vertauscht.'], hinweise: { x: 'Die Spiegelung an der \\(x\\)-Achse liefert \\(-f(x)\\), nicht die Umkehrfunktion.', y: 'Die Spiegelung an der \\(y\\)-Achse liefert \\(f(-x)\\).' },
+      loesung: 'Spiegelung an der Winkelhalbierenden \\(y = x\\) – \\(x\\) und \\(y\\) tauschen die Rollen.' }),
+    zahlSchritt({ id: 'pkt', titel: 'Punkt auf dem Graphen von f⁻¹', frage: `Der Punkt \\(P(${z(x1)} \\mid ${z(+y1.toFixed(4))})\\) liegt auf dem Graphen von \\(f\\). Welcher Punkt liegt dann sicher auf dem Graphen von \\(f^{-1}\\)?`,
+      felder: [{ label: 'x =', soll: y1 }, { label: 'y =', soll: x1 }], tipps: ['Koordinaten vertauschen.'], loesung: `\\(P'(${z(+y1.toFixed(4))} \\mid ${z(x1)})\\)`,
+      falsch: [{ werte: [x1, y1], hinweis: 'Das ist noch \\(P\\) selbst – die Koordinaten werden vertauscht.' }, { werte: [x1, -y1], hinweis: 'Das wäre die Spiegelung an der \\(x\\)-Achse.' }] }),
+    zahlSchritt({ id: 'wert', titel: 'Wert der Umkehrfunktion', frage: `Bestimme \\(f^{-1}(${z(+y2.toFixed(4))})\\) ohne den Term der Umkehrfunktion.`, felder: [{ label: `f^{-1}(${z(+y2.toFixed(4))}) =`, soll: x2 }],
+      tipps: [`Gesucht ist das \\(x\\) mit \\(f(x) = ${z(+y2.toFixed(4))}\\).`], loesung: `\\(f(${x2}) = ${z(+y2.toFixed(4))}\\), also \\(f^{-1}(${z(+y2.toFixed(4))}) = ${x2}\\)`,
+      falsch: [{ werte: [+f(y2).toFixed(4)].filter(Number.isFinite), hinweis: 'Das ist \\(f(\\ldots)\\) – gesucht ist umgekehrt das \\(x\\) zu diesem \\(y\\).' }].filter((q) => q.werte.length && Math.abs(q.werte[0] - x2) > 0.02) }),
+  ];
+  const g = [{ f, farbe: FARBEN[0] }, { f: (x) => x, farbe: '#cbd5e1', gestrichelt: true }];
+  return folge({ text: 'Abgebildet ist der Graph von \\(f\\). Arbeite mit der Umkehrfunktion am Graphen.', tex,
+    grafik: { funktionen: g, punkte: [], einheiten: { x: 12, y: 10 }, mitte: { x: 1, y: 1 } }, schritte: sch,
+    grafikNach: (sid) => (sid === 'sp' ? { funktionen: [...g, { f: fi, farbe: FARBEN[1] }] } : sid === 'pkt' ? { punkte: [{ x: x1, y: y1, farbe: FARBEN[0] }, { x: y1, y: x1, farbe: FARBEN[1] }] } : null) });
+}
+
+export const arten = [
+  { id: 'linear', titel: 'Lineare Funktionen' },
+  { id: 'potenz', titel: 'Potenz- und quadratische Funktionen' },
+  { id: 'explog', titel: 'Exponential- und Logarithmusfunktionen' },
+  { id: 'wurzel', titel: 'Wurzelfunktionen' },
+  { id: 'graph', titel: 'Umkehrfunktion am Graphen' },
+];
+const TYPEN = { linear: ['linear'], potenz: ['potenz3', 'quadratisch'], explog: ['exp', 'log'], wurzel: ['wurzel'] };
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(arten).id;
+  if (art === 'graph') return graphisch(stufe);
+  return umkehr(stufe, TYPEN[art] ? wahl(TYPEN[art]) : undefined);
 }

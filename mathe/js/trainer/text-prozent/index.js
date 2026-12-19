@@ -1,6 +1,6 @@
 // Textaufgaben: Prozent- und Zinsrechnung im Alltag
 
-import { zahlSchritt as Z, auswahlSchritt as A, wahl, zufall, zt, zk, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, auswahlSchritt as A, wahl, zufall, zt, zk, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -86,6 +86,39 @@ function zinseszins() {
     ] };
 }
 
+function skonto() {
+  const preis = wahl([800, 1200, 1500, 2400, 3600]), r = wahl([5, 10, 15]), sk = wahl([2, 3]);
+  const nachR = preis * (1 - r / 100), zahl = nachR * (1 - sk / 100), gesamt = 1 - zahl / preis;
+  return { text: `Ein Betrieb kauft eine Maschine für ${preis} €. Der Händler gewährt ${r} % Rabatt. Wer innerhalb von 10 Tagen zahlt, darf vom verbleibenden Betrag noch ${sk} % Skonto abziehen.`,
+    teile: [
+      ein('Nach Rabatt', 'Wie viel kostet die Maschine nach Abzug des Rabatts?', 'P_1 =', nachR, [`\\(${preis} \\cdot ${zt(1 - r / 100)}\\)`], `\\(P_1 = ${preis} \\cdot ${zt(1 - r / 100)} = ${zt(nachR)}\\text{ €}\\)`),
+      ein('Zahlbetrag', 'Welcher Betrag wird bei Zahlung mit Skonto überwiesen?', 'P_2 =', zahl, ['Das Skonto wird vom Preis nach Rabatt berechnet, nicht vom Listenpreis.', `\\(${zt(nachR)} \\cdot ${zt(1 - sk / 100)}\\)`], `\\(P_2 = ${zt(nachR)} \\cdot ${zt(1 - sk / 100)} = ${zt(zahl)}\\text{ €}\\)`, '\\text{ €}',
+        [{ werte: [preis * (1 - (r + sk) / 100)], hinweis: 'Rabatt und Skonto dürfen nicht einfach addiert werden – das Skonto bezieht sich auf den bereits reduzierten Preis.' }]),
+      ein('Gesamtersparnis', 'Wie viel Prozent hat der Betrieb insgesamt gespart? (zwei Nachkommastellen)', 'p \\approx', gesamt * 100, ['Ersparnis durch den ursprünglichen Preis teilen.'], `\\(\\frac{${preis} - ${zt(zahl)}}{${preis}} \\approx ${zt(gesamt * 100)}\\,\\%\\)`, '\\,\\%',
+        [{ werte: [r + sk], hinweis: `Fast: Die Prozente addieren sich nicht genau zu ${r + sk} %, weil das Skonto vom kleineren Betrag berechnet wird.` }]),
+    ] };
+}
+
+function promille() {
+  const art = wahl(['salz', 'gold']);
+  if (art === 'salz') {
+    const m = wahl([2, 5, 10, 20]), pm = wahl([30, 35, 38]);
+    return { text: `Meerwasser enthält etwa ${pm} ‰ Salz (Promille: Tausendstel).`,
+      teile: [
+        ein('Salzmenge', `Wie viel Salz sind in ${m} kg Meerwasser gelöst?`, 'W =', (m * 1000 * pm) / 1000, ['\\(1\\,‰ = \\frac{1}{1000}\\)', `\\(${m}\\,\\text{kg} = ${m * 1000}\\,\\text{g}\\); davon \\(${pm}\\) Tausendstel.`], `\\(W = ${m * 1000} \\cdot \\frac{${pm}}{1000} = ${zt((m * pm))}\\,\\text{g}\\)`, '\\text{ g}',
+          [{ werte: [(m * 1000 * pm) / 100], hinweis: 'Promille sind Tausendstel, nicht Hundertstel.' }]),
+        ein('Wassermenge', 'Wie viel Meerwasser muss man verdunsten lassen, um 1 kg Salz zu gewinnen? (zwei Nachkommastellen)', 'G \\approx', 1000 / pm, ['\\(G = \\frac{W}{p} \\cdot 1000\\)', `\\(G = \\frac{1\\,\\text{kg} \\cdot 1000}{${pm}}\\)`], `\\(G = \\frac{1000}{${pm}} \\approx ${zt(1000 / pm)}\\,\\text{kg}\\)`, '\\text{ kg}'),
+      ] };
+  }
+  const g = wahl([2, 5, 10]), k = wahl([585, 750, 333]);
+  return { text: `Bei Goldschmuck gibt der Stempel den Goldanteil in Promille an. Ein Ring mit dem Stempel „${k}“ enthält ${k} ‰ Gold.`,
+    teile: [
+      ein('Goldanteil', `Wie viel Gramm Gold enthält ein ${g}-g-Ring? (zwei Nachkommastellen)`, 'W \\approx', (g * k) / 1000, ['Promille: durch 1000 teilen.'], `\\(W = ${g} \\cdot \\frac{${k}}{1000} = ${zt((g * k) / 1000)}\\,\\text{g}\\)`, '\\text{ g}',
+        [{ werte: [(g * k) / 100], hinweis: 'Promille sind Tausendstel, nicht Hundertstel.' }]),
+      ein('In Prozent', 'Wie viel Prozent Gold sind das?', 'p =', k / 10, ['\\(10\\,‰ = 1\\,\\%\\)'], `\\(${k}\\,‰ = ${zt(k / 10)}\\,\\%\\)`, '\\,\\%'),
+    ] };
+}
+
 function prozentpunkte() {
   const a = zufall(18, 32), d = wahl([2, 3, 4, 5, 6]), b = a + d;
   return { text: `Bei der Schülersprecherwahl bekam Jonas letztes Jahr ${a} % der Stimmen, dieses Jahr ${b} %.`,
@@ -112,4 +145,6 @@ const VORLAGEN = {
   mittel: [grundwert, hochRunter, zinsen, prozentpunkte, ratenkauf],
   schwer: [zinseszins, hochRunter, prozentpunkte, ratenkauf, grundwert],
 };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'rabatt', titel: 'Rabatt und Skonto', g: [rabatt, skonto] }, { id: 'mwst', titel: 'Mehrwertsteuer', g: mehrwertsteuer }, { id: 'grundwert', titel: 'Grundwert gesucht', g: [grundwert, umfrage] }, { id: 'veraendern', titel: 'Erhöhen und senken', g: hochRunter }, { id: 'zinsen', titel: 'Zinsen', g: [zinsen, ratenkauf] }, { id: 'zinseszins', titel: 'Zinseszins', g: zinseszins }, { id: 'punkte', titel: 'Prozentpunkte', g: prozentpunkte }, { id: 'promille', titel: 'Promille', g: promille }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

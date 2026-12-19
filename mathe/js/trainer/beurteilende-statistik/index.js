@@ -1,6 +1,6 @@
 // Trainer: σ-Umgebungen, Prognose- und Vertrauensintervalle (Qualifikationsphase)
 
-import { wahl, dezTex } from '../gemeinsam.js';
+import { wahl, dezTex, artZweig } from '../gemeinsam.js';
 import { zahlSchritt as Z, auswahlSchritt as A, folge, z } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Beurteilende Statistik';
@@ -16,7 +16,7 @@ const KONTEXT = [
 // typische Fehlwerte, die der richtigen Lösung nicht entsprechen dürfen
 const ohne = (soll, liste, tol = 0.05) => liste.filter((f) => f.werte.some((v, i) => Math.abs(v - soll[i]) > tol));
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const k = wahl(KONTEXT), p = wahl(k.p), n = wahl([100, 200, 400, 500, 1000]);
   const mu = n * p, s = Math.sqrt(n * p * (1 - p)), c = stufe === 'leicht' ? 2 : 1.96;
   const lo = mu - c * s, hi = mu + c * s;
@@ -47,4 +47,15 @@ export function neueAufgabe(stufe) {
   const pmf = (x) => { let l = 0; for (let i = 1; i <= x; i++) l += Math.log(n - x + i) - Math.log(i); return Math.exp(l + x * Math.log(p) + (n - x) * Math.log(1 - p)); };
   return folge({ text: `${k.was} von ${z(p * 100)} %.`, schritte: sch,
     balken: { werte: vert.map(pmf), labels: vert.map(String), markiert: vert.map((x, i) => (x >= lo && x <= hi ? i : -1)).filter((i) => i >= 0) } });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'prognose', titel: 'Erwartungswert und 2σ-Prognoseintervall' },
+  { id: 'beurteilen', titel: 'Stichprobe beurteilen' },
+  { id: 'vertrauen', titel: 'Vertrauensintervall' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { prognose: 'leicht', beurteilen: 'mittel', vertrauen: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

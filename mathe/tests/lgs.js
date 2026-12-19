@@ -1,9 +1,9 @@
-import { neueAufgabe } from '../js/trainer/lgs/index.js';
+import { neueAufgabe, arten } from '../js/trainer/lgs/index.js';
 const W = (r) => ({ a: String(r[0]), b: String(r[1]), c: String(r[2]), d: String(r[3]) });
 let fehler = 0, n = 0;
 const zaehl = { eindeutig: 0, keine: 0, unendlich: 0 };
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 500; i++) {
-  const a = neueAufgabe(stufe), { Z, L, art } = a.werte; zaehl[art]++;
+for (const aart of [undefined, 'mix', ...arten.map((x) => x.id)]) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (aart ? 100 : 500); i++) {
+  const a = neueAufgabe(stufe, aart), { Z, L, art } = a.werte; zaehl[art]++;
   const ctx = { antworten: {} }; let s;
   while ((s = a.naechster(ctx))) {
     n++;

@@ -119,4 +119,12 @@ function mischung() {
 }
 
 const VORRAT = { leicht: [tiere, zahlen, eintritt], mittel: [tarif, muenzen, eintritt, tiere], schwer: [rechteck, boot, mischung, tarif] };
-export const neueAufgabe = (stufe) => wahl(VORRAT[stufe] || VORRAT.mittel)();
+export const arten = [
+  { id: 'tiere', titel: 'Tiere und Beine' }, { id: 'zahlen', titel: 'Zahlenrätsel' }, { id: 'eintritt', titel: 'Eintrittspreise' }, { id: 'tarif', titel: 'Tarife vergleichen' },
+  { id: 'muenzen', titel: 'Münzen' }, { id: 'rechteck', titel: 'Rechteck' }, { id: 'boot', titel: 'Boot und Strömung' }, { id: 'mischung', titel: 'Mischungen' },
+];
+const ARTG = { tiere, zahlen, eintritt, tarif, muenzen, rechteck, boot, mischung };
+export const neueAufgabe = (stufe, art) => {
+  if (art === 'mix') art = wahl(arten).id;
+  return (ARTG[art] || wahl(VORRAT[stufe] || VORRAT.mittel))();
+};

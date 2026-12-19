@@ -1,6 +1,6 @@
 // Trainer: absolute und relative Häufigkeit, Gegenereignis, Schätzen (Klasse 7/8)
 
-import { wahl, zufall } from '../gemeinsam.js';
+import { wahl, zufall, artZweig } from '../gemeinsam.js';
 import { zahlSchritt as Z, auswahlSchritt as A, folge, z } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Häufigkeiten und Wahrscheinlichkeit';
@@ -13,7 +13,7 @@ const VERSUCHE = [
   { was: 'Ein Basketballspieler wirft Freiwürfe', e: 'Treffer', p: [0.6, 0.7, 0.75, 0.8] },
 ];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const v = wahl(VERSUCHE);
   const n = wahl(stufe === 'leicht' ? [20, 50, 100] : [80, 120, 200, 250, 400, 500]);
   const k = Math.round(n * wahl(v.p) + zufall(-3, 3));
@@ -31,4 +31,15 @@ export function neueAufgabe(stufe) {
     optionen: [{ id: 'a', text: 'Bei mehr Versuchen schwankt die relative Häufigkeit weniger und stabilisiert sich.' }, { id: 'b', text: 'Nach vielen Treffern wird ein Treffer unwahrscheinlicher.' }, { id: 'c', text: 'Bei 10 Versuchen ist die relative Häufigkeit genau die Wahrscheinlichkeit.' }], soll: 'a',
     tipps: ['Zufall hat kein Gedächtnis.'], loesung: 'Mit wachsender Versuchszahl stabilisiert sich die relative Häufigkeit (empirisches Gesetz der großen Zahlen).' }));
   return folge({ text: `${v.was}. Bei ${n} Versuchen trat ${k}-mal „${v.e}“ ein.`, schritte: sch, balken: { werte: [k, n - k], labels: [v.e, `nicht ${v.e}`], alleFarbig: true } });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'relativ', titel: 'Relative Häufigkeit und Gegenereignis' },
+  { id: 'prognose', titel: 'Vorhersagen' },
+  { id: 'gesetz', titel: 'Gesetz der großen Zahlen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { relativ: 'leicht', prognose: 'mittel', gesetz: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

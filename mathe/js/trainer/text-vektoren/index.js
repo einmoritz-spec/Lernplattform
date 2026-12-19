@@ -1,6 +1,6 @@
 // Textaufgaben: Vektoren im Raum (Drohne, Flugzeug, Dach, Schatten, Zelt)
 
-import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -126,4 +126,6 @@ function zelt() {
 }
 
 const VORLAGEN = { leicht: [drohne, flugzeug], mittel: [flugzeug, dach, drohne, zelt], schwer: [schatten, zweiFlugzeuge, dach, zelt] };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'drohne', titel: 'Drohnenflug', g: drohne }, { id: 'flugzeug', titel: 'Flugbahnen', g: [flugzeug, zweiFlugzeuge] }, { id: 'dach', titel: 'Dachflächen', g: dach }, { id: 'zelt', titel: 'Zelt', g: zelt }, { id: 'schatten', titel: 'Schatten', g: schatten }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

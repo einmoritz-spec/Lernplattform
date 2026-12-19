@@ -1,6 +1,6 @@
 // Textaufgaben: Exponential-, Sinus- und Potenzfunktionen im Sachkontext
 
-import { zahlSchritt as Z, auswahlSchritt as A, termSchritt as T, stellen, wahl, zufall, zt, r, kontextGrafik, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, auswahlSchritt as A, termSchritt as T, stellen, wahl, zufall, zt, r, kontextGrafik, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -209,4 +209,7 @@ const VORLAGEN = {
   schwer: [() => bakterien(true), () => zerfall(true), () => riesenrad(true), gezeiten, tee],
 };
 
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'wachstum', titel: 'Exponentielles Wachstum', g: (s) => bakterien(s === 'schwer') }, { id: 'zerfall', titel: 'Radioaktiver Zerfall', g: (s) => zerfall(s === 'schwer') }, { id: 'abkuehlung', titel: 'Abkühlung (begrenztes Wachstum)', g: tee }, { id: 'riesenrad', titel: 'Riesenrad (periodisch)', g: (s) => riesenrad(s === 'schwer') }, { id: 'gezeiten', titel: 'Gezeiten (periodisch)', g: gezeiten }, { id: 'fall', titel: 'Freier Fall (Potenzfunktion)', g: fallweg }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;
+export const vorlagenPeriodisch = { leicht: [() => riesenrad(false), gezeiten], mittel: [gezeiten, () => riesenrad(false)], schwer: [() => riesenrad(true), gezeiten] };

@@ -62,7 +62,7 @@ export function spaltenHinweis(r, soll) {
   return `Fast: Nur die Zahl ${wo} stimmt noch nicht${vz ? ' – das Vorzeichen ist falsch' : ''}. Rechne diese Spalte noch einmal.`;
 }
 
-function erzeuge(stufe) {
+function erzeuge(stufe, pEntartet = 0.4) {
   for (;;) {
     const L = [zufall(-4, 4), zufall(-4, 4), zufall(-3, 3)];
     const k = () => (stufe === 'leicht' ? zufall(-3, 3) : zufall(-4, 4));
@@ -72,7 +72,7 @@ function erzeuge(stufe) {
       A = [[nichtNull(-2, 2), k(), k()], [nichtNull(-3, 3), k(), k()], [0, nichtNull(-3, 3), k()]];
     } else A = [[wahl([1, 1, 2, -1]), k(), k()], [nichtNull(-4, 4), k(), k()], [nichtNull(-4, 4), k(), k()]];
     let art = 'eindeutig';
-    if (stufe === 'schwer' && Math.random() < 0.4) {
+    if (stufe === 'schwer' && Math.random() < pEntartet) {
       // III = λ·I + μ·II (+ Störung) → keine oder unendlich viele Lösungen
       const l = nichtNull(-2, 2), m = nichtNull(-2, 2);
       A[2] = A[0].map((v, i) => l * v + m * A[1][i]);
@@ -94,8 +94,17 @@ function erzeuge(stufe) {
   }
 }
 
-export function neueAufgabe(stufe) {
-  const { Z, L, art } = erzeuge(stufe);
+export const arten = [
+  { id: 'stufenform', titel: 'Fast fertige Stufenform' },
+  { id: 'gauss', titel: 'Vollständiges Gauß-Verfahren' },
+  { id: 'loesbar', titel: 'Lösbarkeit untersuchen' },
+];
+const ARTSTUFE = { stufenform: 'leicht', gauss: 'mittel', loesbar: 'schwer' };
+
+export function neueAufgabe(stufeWahl, aart) {
+  if (aart === 'mix') aart = wahl(arten).id;
+  const stufe = ARTSTUFE[aart] || stufeWahl;
+  const { Z, L, art } = erzeuge(stufe, aart === 'loesbar' ? 0.7 : 0.4);
   const namen = ['I', 'II', 'III'];
   const ctx0 = { II: null, III: null, IV: null };
   const fertig = [];

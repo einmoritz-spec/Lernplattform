@@ -1,6 +1,6 @@
 // Textaufgaben: Körper im Alltag (Volumen, Oberfläche)
 
-import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -128,4 +128,6 @@ function dach() {
 }
 
 const VORLAGEN = { leicht: [pool, aquarium, kugel], mittel: [dose, pool, kugel, kegelV], schwer: [zelt, dose, kegelM, dach] };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'quader', titel: 'Quader: Pool und Aquarium', g: [pool, aquarium] }, { id: 'zylinder', titel: 'Zylinder: Dose', g: dose }, { id: 'kegel', titel: 'Kegel', g: [kegelV, kegelM] }, { id: 'pyramide', titel: 'Pyramide: Zelt', g: zelt }, { id: 'prisma', titel: 'Prisma: Dach', g: dach }, { id: 'kugel', titel: 'Kugel', g: kugel }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

@@ -7,8 +7,15 @@ import { z, fak, folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/
 export const titel = 'Wurzel- und Logarithmusfunktionen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 
-export function neueAufgabe(stufe) {
-  const log = stufe === 'leicht' ? Math.random() < 0.3 : Math.random() < 0.55;
+export const arten = [
+  { id: 'wurzel', titel: 'Wurzelfunktionen' },
+  { id: 'log', titel: 'Logarithmusfunktionen' },
+];
+
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(arten).id;
+  const zufallLog = stufe === 'leicht' ? Math.random() < 0.3 : Math.random() < 0.55;
+  const log = art === 'log' ? true : art === 'wurzel' ? false : zufallLog;
   const c = zufall(-3, 3);
   const a = wahl(stufe === 'leicht' ? [1, 2] : [1, 2, -1, 3, 0.5]);
   const b = wahl([2, 10, Math.E]);
