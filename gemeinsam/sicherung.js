@@ -13,6 +13,7 @@
   const FORMAT = 'lernplattform-sicherung';
   const VERSION = 1;
   const SPERRE = 'lernplattform:nur';
+  const SYNC = 'lernplattform:sync'; // Sync-Zugang gehört dem Gerät: nie in Sicherungen oder Links (gemeinsam/sync.js)
   // Fallback, falls der Browser indexedDB.databases() nicht kennt
   const BEKANNTE_DBS = ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder'];
   // Was zu welchem Fach gehört (localStorage-Präfixe, IndexedDB-Datenbanken). „lernplattform:…“ gehört dem Gerät.
@@ -143,7 +144,7 @@
   async function erstellen({ mitDateien = true, fach = '' } = {}) {
     if (fach && !FAECHER[fach]) fach = '';
     const ls = {};
-    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && !k.startsWith(SYNC) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
     const dbs = [];
     for (const name of (await dbNamen()).filter((n) => !fach || FAECHER[fach].dbs.includes(n))) {
       const d = await dbLesen(name).catch(() => null);
@@ -227,12 +228,14 @@
     for (const x of d.indexedDB || []) if (!fach || FAECHER[fach].dbs.includes(x.name)) await dbSchreiben(x);
     // Freigabe „nur ein Fach“ gehört zum Gerät: bleibt, wie sie ist, und kommt nie aus einer Sicherung
     const nur = localStorage.getItem(SPERRE);
+    const geraet = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k?.startsWith(SYNC)) geraet[k] = localStorage.getItem(k); }
     const lsSetzen = () => {
       if (fach) {
         for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k != null && gehoert(fach, k)) localStorage.removeItem(k); }
       } else localStorage.clear();
-      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE || (fach && !gehoert(fach, k))) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
+      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE || k.startsWith(SYNC) || (fach && !gehoert(fach, k))) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
       if (nur) localStorage.setItem(SPERRE, nur);
+      for (const [k, v] of Object.entries(geraet)) localStorage.setItem(k, v);
     };
     lsSetzen();
     // Werkzeuge, die beim Verlassen der Seite noch speichern (Klassen, Planungen), dürfen die Sicherung nicht überschreiben
@@ -315,14 +318,16 @@
     const teilen = kannLink(), fach = bereich(), F = FAECHER[fach], hier = aktuellesFach();
     const schalter = !gesperrt() && hier ? `<div class="lps-zeile"><div class="lps-text"><b>Nur ${esc(FAECHER[hier].name)}</b><small>Andere Fächer bleiben beim Laden unverändert</small></div>
         <label class="lps-schalter"><input type="checkbox" data-lps="nur"${nurFachAn ? ' checked' : ''}><i></i></label></div>` : '';
+    const sync = hier && window.LernplattformSync?.zeile?.(hier) || '';
     box.innerHTML = `<h2>Sichern &amp; Laden</h2>
-      ${schalter}
+      ${sync}${schalter}
       <div class="lps-zeile"><div class="lps-text"><b>${F ? esc(F.name) + ' sichern' : 'Alles sichern'}</b><small>${F ? esc(F.inhalt) : 'Arbeitsblätter, Zettel, Notizen, Klassen, Fortschritt, Einstellungen – alle Fächer'}</small></div>
         <div class="lps-knoepfe">${teilen ? `<button class="lps-k" data-lps="teilen">${IK.teilen}<span>Teilen</span></button>` : ''}<button class="lps-k lps-p" data-lps="sichern">${IK.ab}<span>Sichern</span></button></div></div>
       <div class="lps-zeile lps-pdf" hidden></div>
       <div class="lps-zeile"><div class="lps-text"><b>Sicherung laden</b><small>${F ? `Ersetzt nur die ${esc(F.name)}-Daten auf diesem Gerät` : 'Ersetzt die Daten auf diesem Gerät'}</small></div>
         <div class="lps-knoepfe"><label class="lps-k">${IK.auf}<span>Datei wählen</span><input type="file" accept=".json,.txt,application/json,text/plain" hidden></label></div></div>
       ${meldung ? `<p class="lps-fuss">${meldung}</p>` : ''}`;
+    if (sync) window.LernplattformSync.binden(box);
     box.querySelector('[data-lps="sichern"]').onclick = async (e) => {
       const k = e.currentTarget; k.disabled = true; k.querySelector('span').textContent = 'Wird gesichert …';
       try { const n = await herunterladen({ mitDateien, fach }); zeichnen(`Gesichert · ${gr(n)} · im Download-Ordner`); }
@@ -356,7 +361,7 @@
     schloss: '<svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>',
   };
   const pwFeld = (ph, neu) => `<div class="lps-pw">${IK2.schloss}<input type="password" autocomplete="${neu ? 'new-password' : 'off'}" autocapitalize="off" spellcheck="false" placeholder="${ph}"><button class="lps-auge" type="button" aria-label="Passwort zeigen">${IK2.auge}</button></div>`;
-  const augeBinden = (box) => { const i = box.querySelector('.lps-pw input'); box.querySelector('.lps-auge').onclick = () => { i.type = i.type === 'password' ? 'text' : 'password'; }; return i; };
+  const augeBinden = (box) => { const i = box.querySelector('.lps-pw input[type=password]'); box.querySelector('.lps-auge').onclick = () => { i.type = i.type === 'password' ? 'text' : 'password'; }; return i; };
 
   /* Link-Ansicht: Passwort festlegen → Link entsteht im Hintergrund (Kopieren/Senden laufen dann direkt im Antippen) */
   function linkAnsicht(fach) {
@@ -447,6 +452,9 @@
     };
   }
 
-  window.LernplattformSicherung = { erstellen, herunterladen, lesen, uebersicht, wiederherstellen, dateiGroesse, oeffnen, schliessen, linkErstellen };
+  window.LernplattformSicherung = { erstellen, herunterladen, lesen, uebersicht, wiederherstellen, dateiGroesse, oeffnen, schliessen, linkErstellen,
+    // für gemeinsam/sync.js
+    intern: { FAECHER, gehoert, dbNamen, dbLesen, oeffne, anfrage, kodiere, dekodiere, b64u, vonB64u, strom, esc, gr, IK, IK2, pwFeld, augeBinden, fokus, box: () => ov?.querySelector('.lps-box'), zeichnen: () => zeichnen(), aktuellesFach } };
+  addEventListener('hashchange', () => { if (location.hash.startsWith(LINK)) { empfang = location.hash.slice(LINK.length); history.replaceState(history.state, '', location.pathname + location.search); empfangen(); } });
   if (empfang) { if (document.body) setTimeout(empfangen, 300); else addEventListener('DOMContentLoaded', () => setTimeout(empfangen, 300)); }
 })();
