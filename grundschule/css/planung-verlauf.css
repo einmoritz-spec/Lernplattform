@@ -317,3 +317,16 @@
 /* Prüfpunkte selbst abhaken */
 .zw-p.klick{cursor:pointer}
 .zw-p.klick:hover{filter:brightness(1.08)}
+
+/* Phase nur für einen Jahrgang (gemischte Klasse): gewählter Jahrgang als Chip, die übrigen als zarte Plus-Chips erst beim Überfahren */
+.sv-jg{display:flex;flex-wrap:wrap;gap:3px;margin:4px 0 0 6px}
+.sv-jg button{text-transform:none;letter-spacing:0;display:inline-flex;align-items:center;gap:2px;height:20px;padding:0 6px;border-radius:6px;border:1px dashed var(--linie);background:none;color:var(--hell);font:800 11px Nunito,sans-serif;cursor:pointer;opacity:0;transition:opacity .15s}
+.sv-jg button svg{width:11px;height:11px;stroke-width:2.4}
+.sv-t tr:hover .sv-jg button,.sv-jg button:focus-visible,.sv-jg:focus-within button{opacity:.85}
+.sv-jg button:hover{color:var(--akzent);border-color:var(--akzent);opacity:1}
+.sv-jg button.an{opacity:1;border-style:solid;background:var(--f);border-color:var(--f);color:#fff}
+@media (max-width:700px){
+  .sv-jg{margin:8px 0 0 2px;gap:5px}
+  .sv-jg button{height:28px;padding:0 9px;font-size:12.5px;border-radius:8px;opacity:1}
+}
+@media (hover:none){.sv-jg button{opacity:.85}.sv-jg button.an{opacity:1}}

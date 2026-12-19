@@ -78,7 +78,7 @@
       const m = LIT.kahlert.module.find(x => x.id === id);
       return `<section><h2>${esc(m.titel)}</h2>${m.items.map((it, i) => zeile(i + 1, it)).join("")}<div class="pl-b-q">Kahlert (2022), S. ${esc(m.seite)}</div></section>`;
     }).join("");
-    L().druckeHtml(`<div class="pl-b"><header><b>Beobachtung und Reflexion</b><span>${esc([p.titel || t?.titel || "", p.klasse ? "Klasse " + p.klasse : "", datumDe(p.datum)].filter(Boolean).join(" · "))}</span></header>${teile}</div>`, true);
+    L().druckeHtml(`<div class="pl-b"><header><b>Beobachtung und Reflexion</b><span>${esc([p.titel || t?.titel || "", window.PlanKlassen?.anzeige(p, true) || (p.klasse ? "Klasse " + p.klasse : ""), datumDe(p.datum)].filter(Boolean).join(" · "))}</span></header>${teile}</div>`, true);
   }
 
   /* Für die Übersichts-PDF der Stunde: nur beantwortete Punkte */

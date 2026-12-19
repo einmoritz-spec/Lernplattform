@@ -19,8 +19,12 @@
   const FACH = f => FAECHER.includes(f) ? f : "sachunterricht";
   const PRF = f => LZ.faecher[FACH(f)];
   const MITFAKTOR = f => ["sachunterricht", "schulgarten"].includes(FACH(f));
-  const SUBJ = /^(die kinder|die schülerinnen und schüler|die schüler\*innen|die schüler:innen|die sus|die schüler|der schüler|die schülerin|das kind|jedes kind|einige kinder|alle kinder|sie)\b(\s+(?:können|kann))?\s*/i;
-  const EINZAHL = s => /^(der schüler|die schülerin|das kind|jedes kind)$/i.test(norm(s).replace(/\s+(können|kann)$/i, ""));
+  const SUBJ = /^(die kinder|die schülerinnen und schüler|die schüler\*innen|die schüler:innen|die sus|die schüler|der schüler|die schülerin|das kind|jedes kind|einige kinder|alle kinder|sie)\b(\s+der\s+klasse\s+[1-4]\b)?(\s+(?:können|kann))?\s*/i;
+  /* Jahrgangsgemischte Klasse: „Die Schüler der Klasse 1 können …“ – Zusatz am Satzanfang, nur schlicht angehängt (die Studienseminar-Unterlagen
+     enthalten dazu keine eigene Vorgabe). Plan: plan/JAHRGANG_PLAN.md, Etappe 4. */
+  const KL_ZUSATZ = /\s+der\s+klasse\s+([1-4])\b/i;
+  const ohneKl = s => norm(s).replace(/\s+(können|kann)$/i, "").replace(KL_ZUSATZ, "");
+  const EINZAHL = s => /^(der schüler|die schülerin|das kind|jedes kind)$/i.test(ohneKl(s));
   const PRON = s => !EINZAHL(s) ? "sie" : /^der /i.test(norm(s)) ? "er" : /^die /i.test(norm(s)) ? "sie" : "es";
   /* Modus der Zielformulierung: Studienseminar (Standard) oder Uni (Blumberg); Lehrplanfassung für die Auswahl „Aus dem Lehrplan“ */
   const lsLies = (k, d) => { try { return localStorage.getItem(k) || d; } catch { return d; } };
@@ -65,7 +69,7 @@
     let t = norm(text).replace(/[.!]$/, "");
     const teile = { subj: "Die Kinder", bed: "", mass: "", inhalt: "", op: "", nach: "", indem: "", form: "k" };
     const m = t.match(SUBJ);
-    if (m) { teile.subj = gross(m[1]); t = t.slice(m[0].length); if (!m[2] && !/^sie$/i.test(m[1])) teile.form = "i"; }
+    if (m) { teile.subj = gross(m[1]) + (m[2] || "").replace(/\s+/g, " "); t = t.slice(m[0].length); if (!m[3] && !/^sie$/i.test(m[1])) teile.form = "i"; }
     else if (stich) { teile.subj = ""; teile.form = "s"; } // Hauptziel als Stichpunkt (Studienseminar)
     const i = t.search(/,?\s+indem\s+(sie|er|es)\s+/i);
     if (i >= 0) { teile.indem = t.slice(i).replace(/^,?\s+indem\s+(sie|er|es)\s+/i, ""); t = t.slice(0, i); }
@@ -447,10 +451,12 @@
       const PZ = sem ? SM.platz[fach] || {} : {}; // Platzhalter: wörtliche Teile aus den Seminar-Beispielen
       const lpBed = LP.bed.filter(x => passtStufe(x.stufe, o.klasse));
       const modusSeg = `<span class="pl-seg zw-seg zw-rechts">${["sem", "uni"].map(k => `<button data-modus="${k}" class="${modus() === k ? "an" : ""}" data-tip="${esc(SM.modus[k].tip)}">${esc(SM.modus[k].name)}</button>`).join("")}</span>`;
-      const subjJetzt = norm(teile.subj).replace(/ (können|kann)$/i, "");
+      const subjJetzt = ohneKl(teile.subj), jgAn = (norm(teile.subj).match(KL_ZUSATZ) || [])[1] || "";
+      /* Jahrgang des Ziels (nur bei gemischter Klasse): hängt „der Klasse 1“ an den Satzanfang */
+      const jgL = teile.form === "s" ? [] : (window.PlanKlassen?.stufenVon(o.klasse) || []), jgChips = jgL.length > 1 ? `<div class="zw-chips klein zw-jg"><button class="zw-chip ${jgAn ? "" : "an"}" data-jg="">alle</button>${jgL.map(n => `<button class="zw-chip ${jgAn === String(n) ? "an" : ""}" data-jg="${n}">Kl. ${n}</button>`).join("")}</div>` : "";
       const wer = sem
-        ? `<section class="zw-b"><h4>${haupt ? "Form" : "Wer"}${modusSeg}</h4><div class="zw-chips">${haupt ? `<button class="zw-chip ${teile.form === "s" ? "an" : ""}" data-form="s">Stichpunkt</button>` : ""}${SM.subj.liste.map(x => `<button class="zw-chip ${teile.form !== "s" && subjJetzt === x ? "an" : ""}" data-subj="${esc(x)}">${esc(x)} ${EINZAHL(x) ? "kann" : "können"}</button>`).join("")}</div></section>`
-        : `<section class="zw-b"><h4>Wer${modusSeg}</h4><div class="zw-wer"><div class="zw-chips">${chips(LZ.satzanfang.map(x => [x.replace(/ können$/, ""), x.replace(/ können$/, "")]), teile.subj.replace(/ können$/, ""), "subj")}</div>
+        ? `<section class="zw-b"><h4>${haupt ? "Form" : "Wer"}${modusSeg}</h4><div class="zw-chips">${haupt ? `<button class="zw-chip ${teile.form === "s" ? "an" : ""}" data-form="s">Stichpunkt</button>` : ""}${SM.subj.liste.map(x => `<button class="zw-chip ${teile.form !== "s" && subjJetzt === x ? "an" : ""}" data-subj="${esc(x)}">${esc(x)} ${EINZAHL(x) ? "kann" : "können"}</button>`).join("")}</div>${jgChips}</section>`
+        : `<section class="zw-b"><h4>Wer${modusSeg}</h4><div class="zw-wer"><div class="zw-chips">${chips(LZ.satzanfang.map(x => [x.replace(/ können$/, ""), x.replace(/ können$/, "")]), subjJetzt, "subj")}</div>${jgChips}
           <div class="pl-seg zw-seg zw-form">${["k", "i"].map(k => `<button data-form="${k}" class="${(teile.form || "k") === k ? "an" : ""}" data-tip="${esc(LZ.satzform[k].tip)}">${esc(LZ.satzform[k].name)}</button>`).join("")}</div></div></section>`;
       const ntLink = n => sLink(SM.nt.buch, SM.nt.seite, `${SM.nt.name}: mögliche ${n}`);
       const plusKnopf = (k, b) => `<button class="zw-chip" data-plus="${k}" data-wert="${esc(b)}">${esc(b)}</button>`;
@@ -552,7 +558,7 @@
     });
     const umschalten = (feldName, wert) => { const l = meta[feldName] || []; meta[feldName] = l.includes(wert) ? l.filter(x => x !== wert) : [...l, wert]; };
     el.addEventListener("click", e => {
-      const z = e.target.closest("[data-bsp],[data-subj],[data-form],[data-modus],[data-komp],[data-semalle],[data-lpf],[data-lb],[data-op],[data-opm],[data-plus],[data-fw],[data-dim],[data-ab],[data-kb],[data-pk],[data-leitidee],[data-faktor],[data-dah],[data-lbue],[data-daw],[data-th],[data-qa],[data-diff],[data-lp],[data-qweg],[data-zu],[data-ok],.zw-x,.zw-grund");
+      const z = e.target.closest("[data-bsp],[data-subj],[data-jg],[data-form],[data-modus],[data-komp],[data-semalle],[data-lpf],[data-lb],[data-op],[data-opm],[data-plus],[data-fw],[data-dim],[data-ab],[data-kb],[data-pk],[data-leitidee],[data-faktor],[data-dah],[data-lbue],[data-daw],[data-th],[data-qa],[data-diff],[data-lp],[data-qweg],[data-zu],[data-ok],.zw-x,.zw-grund");
       if (!z) return;
       const d = z.dataset;
       if (z.matches(".zw-x,.zw-grund,[data-zu]")) { zu(); return; }
@@ -560,17 +566,18 @@
       if ("ok" in d) {
         const s = norm(teile.inhalt) || norm(teile.op) || norm(teile.nach) ? satz(teile) : ""; meta.teile = { ...teile };
         try {
-          if (SEM()) { if (teile.form !== "s" && SM.subj.liste.includes(norm(teile.subj))) { const f = JSON.parse(localStorage.getItem("gsp.planung.subjSem") || "{}"); f[fach] = norm(teile.subj); localStorage.setItem("gsp.planung.subjSem", JSON.stringify(f)); } }
-          else { localStorage.setItem("gsp.planung.subj", JSON.stringify(teile.subj)); const f = JSON.parse(localStorage.getItem("gsp.planung.form") || "{}"); f[fach] = teile.form; localStorage.setItem("gsp.planung.form", JSON.stringify(f)); }
+          if (SEM()) { if (teile.form !== "s" && SM.subj.liste.includes(ohneKl(teile.subj))) { const f = JSON.parse(localStorage.getItem("gsp.planung.subjSem") || "{}"); f[fach] = ohneKl(teile.subj); localStorage.setItem("gsp.planung.subjSem", JSON.stringify(f)); } }
+          else { localStorage.setItem("gsp.planung.subj", JSON.stringify(ohneKl(teile.subj))); const f = JSON.parse(localStorage.getItem("gsp.planung.form") || "{}"); f[fach] = teile.form; localStorage.setItem("gsp.planung.form", JSON.stringify(f)); }
         } catch { }
         o.speichern(s, meta); zu(); return;
       }
-      if (d.subj) { teile.subj = d.subj; if (SEM()) teile.form = "k"; }
+      if (d.subj) { teile.subj = d.subj + (norm(teile.subj).match(KL_ZUSATZ) || [""])[0]; if (SEM()) teile.form = "k"; }
+      else if ("jg" in d) teile.subj = ohneKl(teile.subj) + (d.jg ? " der Klasse " + d.jg : "");
       else if (d.form) { teile.form = d.form; if (d.form !== "s" && !norm(teile.subj)) teile.subj = semSubj(); }
       else if (d.modus) {
         lsSetz("gsp.planung.zielmodus", d.modus); const bk = $("[data-bsp]", el); if (bk) { bk.hidden = d.modus !== "sem"; if (bk.hidden) { document.querySelector(".zw-bsp")?.remove(); bk.classList.remove("an"); } }
-        if (d.modus === "sem") { if (teile.form === "i") teile.form = "k"; if (!SM.subj.liste.includes(norm(teile.subj))) teile.subj = semSubj(); }
-        else { if (teile.form === "s") teile.form = "k"; if (EINZAHL(teile.subj) || !norm(teile.subj)) teile.subj = "Die Kinder"; }
+        if (d.modus === "sem") { if (teile.form === "i") teile.form = "k"; if (!SM.subj.liste.includes(ohneKl(teile.subj))) teile.subj = semSubj() + (norm(teile.subj).match(KL_ZUSATZ) || [""])[0]; }
+        else { if (teile.form === "s") teile.form = "k"; if (EINZAHL(teile.subj) || !norm(teile.subj)) teile.subj = "Die Kinder" + (norm(teile.subj).match(KL_ZUSATZ) || [""])[0]; }
       }
       else if (d.komp) { const l = new Set(meta.th || []); const ids = d.komp === "sesoko" ? ["selbst", "sozial"] : [d.komp]; const an = ids.some(x => l.has(x)); ids.forEach(x => an ? l.delete(x) : l.add(x)); meta.th = [...l]; }
       else if (d.semalle) semAlle[d.semalle] = !semAlle[d.semalle];

@@ -63,6 +63,10 @@
   const gemischt = k => jahrgaenge(k).length > 1;
   const halbjahr = (k, d = heute()) => !hjAn() ? null : k?.hj === 1 || k?.hj === 2 ? k.hj : (m => m >= 2 && m <= 7 ? 2 : 1)(+String(d).slice(5, 7));
   const stufeText = (k, d) => { const f = stufeFormat(jahrgaenge(k)); if (!f) return ""; const h = halbjahr(k, d); return "Kl. " + f + (h ? ", " + h + ". Hj" : ""); };
+  /* Klassenanzeige einer Stunde oder Einheit (p.klasse, p.kl): nur bei gemischter Klasse oder eingeschaltetem Halbjahr über stufeText („Kl. 1/2“, „Kl. 1, 1. Hj“),
+     sonst null – dann gilt der bisherige Text. lang: „Klasse 1/2“ statt „Kl. 1/2“. */
+  const anzeige = (p, lang) => { const k = p?.kl && fuer(p.kl), kk = { stufe: p?.klasse || k?.stufe || "", hj: k?.hj };
+    if (!kk.stufe || (!gemischt(kk) && !halbjahr(kk, p?.datum || undefined))) return null; const t = stufeText(kk, p?.datum || undefined); return lang ? t.replace(/^Kl\./, "Klasse") : t; };
   /* Tagesplan des Tafeltools → Stundenplan (Doppelstunde = zwei Stunden) */
   function ausTafel(tk) {
     const a = tk.ablauf || {}, plan = {};
@@ -556,9 +560,10 @@
 
   /* Bezeichnung für Kopfzeilen/Entwürfe: „Klasse 3“ bzw. bei Gruppennamen „Igelgruppe (Kl. 1–3)“ */
   const text = p => { const k = p?.kl && fuer(p.kl), st = p?.klasse || k?.stufe || "";
-    if (k && k.name && !/^\s*(klasse\s*)?[1-4]/i.test(k.name)) return k.name + (st ? ` (Kl. ${st})` : "");
-    return st ? "Klasse " + st : ""; };
-  window.PlanKlassen = { stufenVon, stufeFormat, stufeAus, jahrgaenge, gemischt, halbjahr, stufeText, text, googleLink, kalenderMenue, liste, aktiv, fuer, setze, anlegen, menue, chip, editor, einrichten, importieren, kalender, land, frei, tagesStunden, fachStunden, proWoche,
+    const hj = halbjahr({ hj: k?.hj }, p?.datum || undefined), zu = hj ? `, ${hj}. Hj` : "";
+    if (k && k.name && !/^\s*(klasse\s*)?[1-4]/i.test(k.name)) return k.name + (st ? ` (Kl. ${st}${zu})` : "");
+    return st ? "Klasse " + st + zu : ""; };
+  window.PlanKlassen = { stufenVon, stufeFormat, stufeAus, jahrgaenge, gemischt, halbjahr, stufeText, anzeige, text, googleLink, kalenderMenue, liste, aktiv, fuer, setze, anlegen, menue, chip, editor, einrichten, importieren, kalender, land, frei, tagesStunden, fachStunden, proWoche,
     naechsteFrei, stundenVon, nrVon, gehoert, fachName, istPortal, stundeNeu, kopieIn, verschieben, hinweis, neueStunde, stundenMenue, zeitenVon, versionAm,
     iso, datum, plusTage, montag, kw, kurz, heute, WT, WT_LANG };
   window.PlanWoche = { zeige, setzeWoche: mo => { wocheMo = mo; try { sessionStorage.setItem(LS_WOCHE, mo); } catch { } } };
