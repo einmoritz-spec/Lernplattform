@@ -607,7 +607,7 @@
   }
 
   /* ---------- Export ---------- */
-  const kopfzeile = (p, t) => [t ? (FACHNAME[t.fach] || t.fach) + ": " + t.titel : "", p.klasse ? "Klasse " + p.klasse : "", datumDe(p.datum), `${p.beginn}–${uhr(p.beginn, p.dauer)} (${p.dauer} Min.)`].filter(Boolean).join(" · ");
+  const kopfzeile = (p, t) => [t ? (FACHNAME[t.fach] || t.fach) + ": " + t.titel : "", (window.PlanKlassen?.text(p) || (p.klasse ? "Klasse " + p.klasse : "")), datumDe(p.datum), `${p.beginn}–${uhr(p.beginn, p.dauer)} (${p.dauer} Min.)`].filter(Boolean).join(" · ");
   const tzText = (p, x) => { const m = zielMeta(p); const n = (x.tz || []).map(id => m.findIndex(y => y.id === id) + 1).filter(n => n > 0 && p.ziele[n - 1]).sort((a, b) => a - b); return n.length ? "TZ " + n.join(", ") : ""; };
   const dateiname = s => String(s || "").replace(/[^\p{L}\d ._-]/gu, "").trim();
   const absaetze = s => esc(s).split(/\n{2,}/).map(a => `<p>${a.replace(/\n/g, "<br>")}</p>`).join("");
@@ -676,7 +676,7 @@
     const ref = window.PlanungReflexion?.druckZusammenfassung(p, LIT) || "";
     const kasten = (titel, inhalt) => inhalt ? `<section class="pl-u-k"><h2>${titel}</h2>${inhalt}</section>` : "";
     druckeHtml(`<div class="pl-u" style="--f:var(--${f})">
-      <header class="pl-u-kopf"><div class="pl-u-ober">${esc([FACHNAME[t?.fach] || "", p.klasse ? "Klasse " + p.klasse : "", ei ? "Einheit „" + (ei.titel || themaVon(ei)?.titel || "") + "“ · Stunde " + (ei.stunden.indexOf(p.id) + 1) : ""].filter(Boolean).join(" · "))}</div>
+      <header class="pl-u-kopf"><div class="pl-u-ober">${esc([FACHNAME[t?.fach] || "", (window.PlanKlassen?.text(p) || (p.klasse ? "Klasse " + p.klasse : "")), ei ? "Einheit „" + (ei.titel || themaVon(ei)?.titel || "") + "“ · Stunde " + (ei.stunden.indexOf(p.id) + 1) : ""].filter(Boolean).join(" · "))}</div>
         <h1>${esc(p.titel || t?.titel || "Unterrichtsstunde")}</h1>
         <div class="pl-u-meta">${esc([t && p.titel ? t.titel : "", datumDe(p.datum), `${p.beginn}–${uhr(p.beginn, p.dauer)} Uhr`, p.dauer + " Min."].filter(Boolean).join(" · "))}</div></header>
       <div class="pl-u-zwei">

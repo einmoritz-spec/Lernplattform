@@ -308,7 +308,7 @@
       zentriert("Unterrichtsentwurf", { after: 360 }),
       zentriert(titel, { bold: true, size: 32, after: 240 }),
       ...(t ? [zentriert(`Thema: ${t.titel}${FACHNAME[t.fach] ? " (" + FACHNAME[t.fach] + ")" : ""}`, { after: 720 })] : [zentriert("", { after: 720 })]),
-      ...[name, p.klasse ? "Klasse " + p.klasse : "", p.datum ? datumDe(p.datum).replace(/^\w+\.,\s*/, "") : ""].filter(Boolean).map(s => zentriert(s)),
+      ...[name, (window.PlanKlassen?.text(p) || (p.klasse ? "Klasse " + p.klasse : "")), p.datum ? datumDe(p.datum).replace(/^\w+\.,\s*/, "") : ""].filter(Boolean).map(s => zentriert(s)),
     ];
 
     /* Verlaufsplan im Anhang, A4 quer */
@@ -358,7 +358,7 @@
         ] },
         { properties: { page: { size: { orientation: D.PageOrientation.LANDSCAPE, width: 11906, height: 16838 }, margin: { top: 1134, bottom: 1134, left: 1134, right: 1134 } } }, footers: { default: fuss }, children: [
           new D.Paragraph({ text: "Anhang: Verlaufsplan", heading: D.HeadingLevel.HEADING_1 }),
-          new D.Paragraph({ children: [new D.TextRun({ text: [t ? (FACHNAME[t.fach] || "") + ": " + t.titel : "", p.klasse ? "Klasse " + p.klasse : "", datumDe(p.datum), `${p.beginn}–${uhr(p.beginn, p.dauer)} (${p.dauer} Min.)`].filter(Boolean).join(" · "), size: 22 })], spacing: { after: 160 } }),
+          new D.Paragraph({ children: [new D.TextRun({ text: [t ? (FACHNAME[t.fach] || "") + ": " + t.titel : "", (window.PlanKlassen?.text(p) || (p.klasse ? "Klasse " + p.klasse : "")), datumDe(p.datum), `${p.beginn}–${uhr(p.beginn, p.dauer)} (${p.dauer} Min.)`].filter(Boolean).join(" · "), size: 22 })], spacing: { after: 160 } }),
           tabelle, ...legende,
           ...rasterAnhang(),
         ] },
@@ -507,7 +507,7 @@
       const deckTh = [
         new D.Paragraph({ alignment: D.AlignmentType.CENTER, children: [new D.TextRun({ text: "Unterrichtsentwurf", bold: true, size: 32 })], spacing: { after: 480 } }),
         new D.Table({ columnWidths: [3400, BREIT - 3400], width: { size: BREIT, type: D.WidthType.DXA }, layout: D.TableLayoutType.FIXED, borders: { ...OHNE, insideHorizontal: OHNE.top, insideVertical: OHNE.top }, rows: [
-          fz("Seminarteilnehmer:", name), fz("Ausbildungsschule:", ""), fz("Fach:", t ? FACHNAME[t.fach] || "" : ""), fz("Klasse/Kurs:", p.klasse || ""),
+          fz("Seminarteilnehmer:", name), fz("Ausbildungsschule:", ""), fz("Fach:", t ? FACHNAME[t.fach] || "" : ""), fz("Klasse/Kurs:", window.PlanKlassen?.text(p).replace(/^Klasse /, "") || p.klasse || ""),
           fz("Datum:", p.datum ? datumDe(p.datum).replace(/^\w+\.,\s*/, "") : ""), fz("Raum:", ""), fz("Beginn/Ende:", p.beginn ? `${p.beginn}–${uhr(p.beginn, p.dauer)} Uhr` : ""),
           fz("Zuständiger Fachleiter:", ""), fz("Fachbegleitender Lehrer:", ""), fz("Thema der Unterrichtsstunde:", p.titel || t?.titel || "")] }),
       ];
@@ -529,7 +529,7 @@
             new D.Paragraph({ children: [new D.PageBreak()] }), ...k] },
           { properties: { page: quer }, footers: { default: fussA }, children: [
             h1("6 Unterrichtsverlauf"),
-            new D.Paragraph({ children: [run([t ? (FACHNAME[t.fach] || "") + ": " + (p.titel || t.titel) : p.titel, p.klasse ? "Klasse " + p.klasse : "", datumDe(p.datum)].filter(Boolean).join(" · "), {})], spacing: { after: 120 } }),
+            new D.Paragraph({ children: [run([t ? (FACHNAME[t.fach] || "") + ": " + (p.titel || t.titel) : p.titel, (window.PlanKlassen?.text(p) || (p.klasse ? "Klasse " + p.klasse : "")), datumDe(p.datum)].filter(Boolean).join(" · "), {})], spacing: { after: 120 } }),
             tab(["Zeit", "Artikulation", "Lehrerverhalten / Schülertätigkeit", "Organisatorisches, Bemerkungen, Medien"], verlauf, brV)] },
           { properties: { page: { margin: randA } }, footers: { default: fussA }, children: [
             h1("7 Literaturverzeichnis"), ...(litAbs.length ? litAbs : [leer()]),

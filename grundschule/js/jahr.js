@@ -54,6 +54,9 @@
   }
   const planVon = (e, k, jahr) => { const key = planKey(e, k, jahr); return (S.plaene[key] ||= { name: k.name, t: Date.now(), eintraege: [], termine: {}, kl: k.id }); };
   const stufe = k => k?.stufe || "3";
+  /* alle Stufen der Klasse (Jahrgangsmischung 1–3 → [1, 2, 3]) */
+  const stufen = k => window.PlanKlassen?.stufenVon(stufe(k)) || [+stufe(k)];
+  const fuerStufe = (t, k) => { const l = stufen(k); return !!t.klassen?.some(x => l.includes(+x)); };
   function faecher(e) { return ["mathe", "deutsch", "sachunterricht", ...(e.land === "TH" ? ["schulgarten", "werken"] : [])]; }
   const themen = () => new Map(C.Z.index.map(t => [t.fach + "/" + t.id, t]));
   const titelVon = (x, th = themen()) => th.get(x.thema)?.titel || x.text || "?";
@@ -111,7 +114,7 @@
   /* Lehrplan-Abdeckung je Fach: { alle, da, fehlt } */
   function abdeckung(e, p, f, k, th = themen()) {
     const pl = PORTAL_LAND[e.land]; if (!pl) return null;
-    const kl = +stufe(k), passtStufe = s => !/Grundlagen|Leistungseinsch/.test(s) && (pl !== "lsa" || (kl <= 2 ? /Schuleingang/.test(s) : /3 und 4/.test(s)));
+    const kl = stufen(k), passtStufe = s => !/Grundlagen|Leistungseinsch/.test(s) && (pl !== "lsa" || (kl.some(x => x <= 2) && /Schuleingang/.test(s)) || (kl.some(x => x >= 3) && /3 und 4/.test(s)));
     const an = key => window.Portal?.planAn ? Portal.planAn(pl, key) : !key.includes("~");
     const keys = [...new Set(Object.values(C.Z.knoten).filter(r => r.land === pl && r.fach === f).map(r => r.key))].filter(an);
     const key = keys.find(x => !x.includes("~")) || keys[0];
@@ -171,7 +174,7 @@
     /* Ablage: noch nicht eingeplante Themen des gewählten Fachs, Lehrplan-Lücken */
     const geplant = new Set(p.eintraege.map(x => x.thema));
     const offen = C.Z.index.filter(t => t.fach === mf && !geplant.has(t.fach + "/" + t.id));
-    const eigene = offen.filter(t => t.klassen?.includes(+stufe(k))), andere = offen.filter(t => !t.klassen?.includes(+stufe(k)));
+    const eigene = offen.filter(t => fuerStufe(t, k)), andere = offen.filter(t => !fuerStufe(t, k));
     const themaZeile = t => `<div class="jp-ab-t" data-t="${t.fach}/${t.id}" data-such="${esc(t.titel.toLowerCase())}" style="--f:var(--${t.fach})">${IC.griff}<span>${esc(t.titel)}</span>${(t.lehrplan || []).length ? `<small data-tip="Lehrplanpunkte">${ab[mf] ? (t.lehrplan || []).filter(id => ab[mf].alle.some(([a]) => a === id)).length || "" : ""}</small>` : ""}</div>`;
     const lu = ab[mf]?.fehlt || [];
     const ablage = `<aside class="jp-ablage karte" style="--f:var(--${mf})">
@@ -437,7 +440,7 @@
       const zeichneL = q => {
         q = q.trim().toLowerCase();
         const passt = t => !q || t.titel.toLowerCase().includes(q);
-        const kl = t => t.klassen?.includes(+stufe(k));
+        const kl = t => fuerStufe(t, k);
         $("#jpListe", pp).innerHTML = [["__kl", `Klasse ${stufe(k)}`, liste.filter(t => kl(t) && passt(t))], ...bereiche.map(([b, n]) => [b, n, liste.filter(t => t.bereich === b && passt(t))])]
           .filter(g => g[2].length).map(([b, n, l]) => `<details ${q || b === "__kl" ? "open" : ""}><summary>${esc(n)}<small>${l.length}</small></summary>${l.map(t => `<button class="pl-pop-eintrag" data-t="${t.fach}/${t.id}">${esc(t.titel)}<small>${t.klassen?.length ? "Kl. " + t.klassen.join("/") : ""}</small></button>`).join("")}</details>`).join("") || `<div class="jp-hinweis">Nichts gefunden</div>`;
       };
