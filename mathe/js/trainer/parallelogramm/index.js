@@ -1,11 +1,11 @@
 // Trainer: Flächen von Parallelogramm und Trapez
-import { zufall, wahl } from '../gemeinsam.js';
+import { zufall, wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Parallelogramm und Trapez';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const g = zufall(4, 15), h = zufall(2, 9), b = zufall(3, 10);
     return folge({ text: `Ein Parallelogramm hat die Grundseite \\(g = ${g}\\) cm, die Höhe \\(h = ${h}\\) cm und die schräge Seite \\(b = ${b}\\) cm.`, tex: 'A = g \\cdot h', schritte: [
@@ -35,4 +35,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'm', titel: 'Mittellinie', frage: 'Berechne die Mittellinie in cm.', felder: [{ label: 'm =', soll: (a + c) / 2 }], tipps: ['\\(m = \\frac{a+c}{2}\\)'], loesung: `\\(\\frac{${a}+${c}}{2} = ${(a + c) / 2}\\)` }),
     zahlSchritt({ id: 'h', titel: 'Höhe', frage: 'Wie hoch ist das Trapez in cm?', felder: [{ label: 'h =', soll: hh }], tipps: ['\\(h = A : m\\)'], loesung: `\\(h = ${AA} : ${(a + c) / 2} = ${hh}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'parallelogramm', titel: 'Parallelogramm' },
+  { id: 'trapez', titel: 'Trapez' },
+  { id: 'rueckwaerts', titel: 'Höhe oder Seite gesucht' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { parallelogramm: 'leicht', trapez: 'mittel', rueckwaerts: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

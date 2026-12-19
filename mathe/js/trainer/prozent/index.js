@@ -1,6 +1,6 @@
 // Trainer: Prozent- und Zinsrechnung
 
-import { wahl, zufall, mischen, dezTex } from '../gemeinsam.js';
+import { wahl, zufall, mischen, dezTex, artZweig } from '../gemeinsam.js';
 import { zahlTeil, teilAufgabe } from '../potenzen/gemeinsam.js';
 
 export const titel = 'Prozent und Zinsen';
@@ -31,10 +31,21 @@ const SCHWER = [
   () => { const ps = wahl([2, 3, 4, 5, 6]); const n = Math.log(2) / Math.log(1 + ps / 100); return zahlTeil({ titel: 'Verdopplung', frage: `Nach wie vielen Jahren hat sich ein Guthaben bei ${ps} % Zinseszins verdoppelt? (auf zwei Nachkommastellen)`, tex: 'n', einheit: '\\text{ Jahre}', soll: n, runden: true, tipps: [`\\(${z(1 + ps / 100)}^n = 2 \\Rightarrow n = \\frac{\\ln 2}{\\ln ${z(1 + ps / 100)}}\\)`], loesung: `n = \\frac{\\ln 2}{\\ln ${z(1 + ps / 100)}} \\approx ${z(n)}` }); },
 ];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const vorrat = stufe === 'leicht' ? LEICHT : stufe === 'mittel' ? MITTEL : SCHWER;
   const teile = mischen(vorrat).map((g) => g());
   return teilAufgabe('Löse die Aufgaben (Geldbeträge auf Cent genau).', teile);
 }
 
 export { zufall };
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'grund', titel: 'Grundaufgaben' },
+  { id: 'alltag', titel: 'Rabatt, Mehrwertsteuer, Änderung' },
+  { id: 'zinsen', titel: 'Zinsen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { grund: 'leicht', alltag: 'mittel', zinsen: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
+}

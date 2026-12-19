@@ -1,5 +1,5 @@
 // Trainer: Würfelgebäude – Schrägbild lesen, Würfel zählen, Ansichten und Oberfläche
-import { zufall, wahl, mischen } from '../gemeinsam.js';
+import { zufall, wahl, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Würfelgebäude';
@@ -61,7 +61,7 @@ function ansichtWahl(id, titelText, werte, frage, andere) {
     tipps: ['Zähle für jede Spalte (bzw. Reihe), wie hoch der höchste Turm ist – verdeckte Würfel zählen nicht extra.'], loesung: `Höhen der Säulen von links nach rechts: ${werte.join(', ')}.` });
 }
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const h = gebaeude(2, 3, 2);
     return folge({ text: `Das Schrägbild zeigt ein Gebäude aus gleich großen Würfeln. Es gibt keine Hohlräume.${schraegbild(h)}`, schritte: [
@@ -83,4 +83,15 @@ export function neueAufgabe(stufe) {
     ansichtWahl('s', 'Seitenansicht', seite(h), 'Welches Bild zeigt die Ansicht von rechts? (Links im Bild ist vorne.)', [vorn(h)]),
     zahlSchritt({ id: 'o', titel: 'Oberfläche', frage: 'Das Gebäude wird komplett angestrichen, auch die Unterseite. Wie viele Würfelflächen werden angemalt?', felder: [{ label: '\\text{Flächen} =', soll: oberflaeche(h) }], tipps: ['Alle Würfel haben zusammen \\(6 \\cdot n\\) Flächen. Jede Stelle, an der zwei Würfel zusammenstoßen, verdeckt zwei Flächen.', 'Zähle die Berührstellen: nebeneinander und übereinander.'], loesung: `\\(6 \\cdot ${summe(h)} - 2 \\cdot ${(6 * summe(h) - oberflaeche(h)) / 2} = ${oberflaeche(h)}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'vorderansicht', titel: 'Würfel zählen, Vorderansicht' },
+  { id: 'ansichten', titel: 'Mehrere Ansichten' },
+  { id: 'hoehenplan', titel: 'Höhenplan' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { vorderansicht: 'leicht', ansichten: 'mittel', hoehenplan: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

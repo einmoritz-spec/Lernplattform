@@ -1,6 +1,6 @@
 // Trainer: Kathetensatz und Höhensatz im rechtwinkligen Dreieck
 
-import { wahl, zufall } from '../gemeinsam.js';
+import { wahl, zufall, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { FARBEN } from '../../ui/grafik.js';
 
@@ -24,7 +24,7 @@ function bild(p, q, h, stufeBeschr) {
   };
 }
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     // p = m s², q = m t² → h = m s t (Höhensatz)
     const [s0, t0, m] = wahl([[1, 2, 1], [1, 2, 2], [1, 2, 3], [1, 3, 1], [1, 3, 2], [2, 3, 1], [2, 3, 2], [1, 4, 1], [1, 4, 2], [2, 4, 1], [3, 4, 1], [1, 5, 1], [2, 5, 1], [3, 5, 1], [4, 5, 1], [1, 6, 1], [2, 6, 1], [3, 6, 1]]);
@@ -96,4 +96,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'h', titel: 'Höhe', frage: 'Berechne die Höhe \\(h\\) auf der Hypotenuse.', felder: [{ label: 'h =', soll: h }], tipps: ['Zweiten Abschnitt \\(c - \\text{Abschnitt}\\) bestimmen, dann Höhensatz \\(h^2 = p \\cdot q\\).'], loesung: `\\(h^2 = ${p} \\cdot ${q} = ${p * q} \\Rightarrow h = ${h}\\)` }),
     zahlSchritt({ id: 'k', titel: 'Zweite Kathete', frage: `Berechne die andere Kathete \\(${tausch ? 'a' : 'b'}\\).`, felder: [{ label: `${tausch ? 'a' : 'b'} =`, soll: tausch ? a : b }], tipps: ['Satz des Pythagoras oder Kathetensatz mit dem anderen Abschnitt.'], loesung: `\\(${tausch ? 'a' : 'b'} = ${tausch ? a : b}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'hoehensatz', titel: 'Höhensatz' },
+  { id: 'kathetensatz', titel: 'Kathetensatz' },
+  { id: 'kombiniert', titel: 'Alle Sätze kombiniert' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { hoehensatz: 'leicht', kathetensatz: 'mittel', kombiniert: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

@@ -1,5 +1,5 @@
 // Trainer: Ereignisse verknüpfen – Gegenereignis, und, oder, Additionssatz, Vierfeldertafel
-import { wahl, zufall, mischen } from '../gemeinsam.js';
+import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { B as Br } from '../../core/bruch.js';
 
@@ -20,7 +20,7 @@ function ereignis(N, ohne) {
 }
 const menge = (m) => `\\{${m.join(';\\,')}\\}`;
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const N = stufe === 'leicht' ? 6 : wahl([10, 12, 20]), A = ereignis(N), B = ereignis(N, A.roh);
   const und = A.m.filter((x) => B.m.includes(x)), oder = [...new Set([...A.m, ...B.m])].sort((a, b) => a - b);
   const geg = `\\text{Zufallszahl aus } 1, \\dots, ${N}:\\quad A: \\text{${A.name}},\\quad B: \\text{${B.name}}`;
@@ -48,4 +48,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'k', titel: 'Weder noch', frage: 'Wie groß ist \\(P(\\overline{A} \\cap \\overline{B})\\)?', felder: [{ label: 'P(\\overline{A} \\cap \\overline{B}) =', soll: r(1 - pa - pb + pab), tol: 0.006 }], tipps: ['Alle vier Felder zusammen ergeben 1.'], loesung: `\\(1 - ${f(pa)} - ${f(pb)} + ${f(pab)} = ${f(1 - pa - pb + pab)}\\)` }),
     zahlSchritt({ id: 'o', titel: 'A oder B', frage: 'Wie groß ist \\(P(A \\cup B)\\)?', felder: [{ label: 'P(A \\cup B) =', soll: r(pa + pb - pab), tol: 0.006 }], tipps: ['Additionssatz oder \\(1 - P(\\overline{A} \\cap \\overline{B})\\).'], loesung: `\\(${f(pa + pb - pab)}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'schreibweise', titel: 'Ereignisse beschreiben' },
+  { id: 'addition', titel: 'Additionssatz' },
+  { id: 'vierfeld', titel: 'Vierfeldertafel' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { schreibweise: 'leicht', addition: 'mittel', vierfeld: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

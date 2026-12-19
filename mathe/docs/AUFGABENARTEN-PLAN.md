@@ -10,16 +10,16 @@ Wunsch (Dez. 2026): Pro Übung nicht nur leicht/mittel/schwer desselben Typs, so
   „Nochmal rechnen“ und der Verlauf merken sich die Art (Route `#/ueben/id/stufe/samen/art`).
 - Tests: Jeder Trainer-Test läuft zusätzlich über alle Arten.
 
-## Umgesetzt
-- Extremwertaufgaben: Hoch-/Tiefpunkte, größter/kleinster Wert im Intervall, Optimieren Flächen, Volumen, Gewinn
-- Kurvendiskussion: komplett, Hoch-/Tiefpunkte, Wendepunkte, Monotonie, Symmetrie/Verhalten/Achsenschnittpunkte
-- Ableiten: Potenz-/Summenregel, Wurzeln und Brüche, Sinus/Kosinus/e-Funktion, Produktregel
-- Nullstellen: Nullprodukt, pq/abc, Ausklammern, Substitution, Polynomdivision
-- Tangente: Tangente, mit Normale, mit Schnitt x-Achse
-- Trigonometrie: Seite, Winkel, Sinus-/Kosinussatz
-- Exponentialfunktionen: Eigenschaften, Term aufstellen
+## Umgesetzt (Stand 19. Dez. 2026)
+108 von 162 Übungen haben Aufgabenarten: alle mehrteiligen Übungen der Klassen 11/12, 10, 9, 7/8 und 5/6.
+Neu gebaut (nicht nur freigelegt): Extremwerte (Hoch-/Tiefpunkte, Randwerte, Gewinn), Steckbrief „Parabel durch drei Punkte“.
+Bei Übungen, deren Typen bisher an der Stufe hingen, wählt die Art den Typ (`artZweig` in trainer/gemeinsam.js).
 
-## Nächste Kandidaten (Klasse 10 zuerst)
-Potenzfunktionen, Sinusfunktionen, Wachstum, Quadratische Gleichungen, Parabeln, Lineare Funktionen, Steckbriefaufgaben,
-Flächen (Integral), Stammfunktionen, Binomialverteilung, Vektoren. Jeweils prüfen, welche Teilaufgaben im Buch eigene
-Aufgabentypen sind; vorhandene interne Varianten als Arten freilegen, fehlende Typen neu bauen.
+## Noch ohne Aufgabenarten
+Übungen mit nur einem Aufgabentyp oder gemischten Kurzaufgaben: aufleiten, baumbedingt, baumdiagramm, beurteilende-statistik,
+bruchdezimal, bruchrechnen, dezimal, diagramme, dreisatz, einheiten, expgleichungen, fehlersuche, formeln, ggtkgv, gleichungen,
+graphzuordnen, haeufigkeiten, kenngroessen, kombinatorik, lgs, lgs2, lineare-funktionen, logarithmen, parabelgerade, potenzen,
+potenzfunktionen, rationale, rechenregeln, schnittgerade, sinusfunktionen, strahlensaetze, streuung, teilbarkeit, umkehraufgabe,
+umkehrfunktion, vierecke, winkelbeziehungen, wurzel-log-funktionen, zahlbereiche, zahlenstrahl und alle Textaufgaben.
+Kandidaten für neue Typen: Potenzen/Logarithmen/Exponentialgleichungen (nach Regel), Kombinatorik (nach Modell),
+Potenz-/Sinusfunktionen (Eigenschaften / Werte / Verschieben), Textaufgaben (nach Sachthema).

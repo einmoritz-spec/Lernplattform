@@ -1,5 +1,5 @@
 // Trainer: Umkehrung des Pythagoras, Pythagoras im Raum, Pyramidenhöhe
-import { wahl, zufall } from '../gemeinsam.js';
+import { wahl, zufall, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Pythagoras: Umkehrung und im Raum';
@@ -8,7 +8,7 @@ const r2 = (v) => Math.round(v * 100) / 100;
 const d = (v) => String(r2(v)).replace('.', '{,}');
 const ART = [{ id: 'r', text: 'rechtwinklig' }, { id: 's', text: 'spitzwinklig' }, { id: 'st', text: 'stumpfwinklig' }];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const [p, q, r] = wahl([[3, 4, 5], [5, 12, 13], [6, 8, 10], [8, 15, 17], [7, 24, 25], [9, 12, 15]]), k = wahl([1, 1, 2]);
     const c = r * k + wahl([0, 0, 1, -1]), a = p * k, b = q * k, s = a * a + b * b, cc = c * c, art = cc === s ? 'r' : cc < s ? 's' : 'st';
@@ -30,4 +30,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'h', titel: 'Höhe', frage: 'Wie hoch ist die Pyramide?', felder: [{ label: 'h =', soll: r2(h), tol: 0.011, nach: '\\text{ cm}' }], tipps: ['Dreieck aus \\(h\\), \\(\\tfrac{d}{2}\\) und \\(s\\): \\(h = \\sqrt{s^2 - (\\tfrac{d}{2})^2}\\)'], loesung: `\\(h = \\sqrt{${s * s} - ${a * a / 2}} \\approx ${d(h)}\\) cm` }),
     zahlSchritt({ id: 'v', titel: 'Volumen', frage: 'Wie groß ist das Volumen? (mit gerundetem \\(h\\))', felder: [{ label: 'V =', soll: r2(V), tol: 0.06, nach: '\\text{ cm}^3' }], tipps: ['\\(V = \\frac{1}{3} a^2 h\\)'], loesung: `\\(V = \\frac{1}{3} \\cdot ${a * a} \\cdot ${d(h)} \\approx ${d(V)}\\) cm³` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'umkehrung', titel: 'Ist das Dreieck rechtwinklig?' },
+  { id: 'raum', titel: 'Raumdiagonale' },
+  { id: 'pyramide', titel: 'Pyramidenhöhe und Volumen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { umkehrung: 'leicht', raum: 'mittel', pyramide: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

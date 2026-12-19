@@ -1,7 +1,7 @@
 // Trainer: Terme umformen (zusammenfassen, ausmultiplizieren, ausklammern)
 
 import { Polynom } from '../../core/polynom.js';
-import { wahl, zufall, nichtNull, mischen } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, mischen, artZweig } from '../gemeinsam.js';
 import { formTeil, teilAufgabe } from '../potenzen/gemeinsam.js';
 
 export const titel = 'Terme umformen';
@@ -91,8 +91,19 @@ const SCHWER = [
 ];
 function ggt(a, b) { return b ? ggt(b, a % b) : a; }
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const vorrat = stufe === 'leicht' ? LEICHT : stufe === 'mittel' ? MITTEL : SCHWER;
   const teile = mischen(vorrat).slice(0, 4).map((g) => g());
   return teilAufgabe(stufe === 'schwer' ? 'Klammere aus, faktorisiere oder vereinfache.' : stufe === 'mittel' ? 'Multipliziere aus und fasse zusammen.' : 'Fasse zusammen.', teile);
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'zusammenfassen', titel: 'Zusammenfassen' },
+  { id: 'ausmultiplizieren', titel: 'Ausmultiplizieren' },
+  { id: 'faktorisieren', titel: 'Ausklammern und faktorisieren' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { zusammenfassen: 'leicht', ausmultiplizieren: 'mittel', faktorisieren: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

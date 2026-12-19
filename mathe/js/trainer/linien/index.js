@@ -1,6 +1,6 @@
 // Trainer: Strecke, Gerade, Halbgerade – parallel, senkrecht, Abstand
 import { FARBEN } from '../../ui/grafik.js';
-import { zufall, wahl, mischen } from '../gemeinsam.js';
+import { zufall, wahl, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Strecken, Geraden, Abstand';
@@ -18,7 +18,7 @@ const BEGRIFFE = [
 const PAR = [{ id: 'p', text: 'parallel' }, { id: 's', text: 'senkrecht' }, { id: 'w', text: 'weder noch' }];
 const g = (pts, farbe) => ({ punkte: pts, farbe: FARBEN[farbe], fuellen: false, breite: 2.6 });
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const n = zufall(3, 6);
     return folge({ text: 'Strecke, Halbgerade oder Gerade?', schritte: [
@@ -45,4 +45,15 @@ export function neueAufgabe(stufe) {
       zahlSchritt({ id: 'a', titel: 'Abstand Punkt–Gerade', frage: 'Wie groß ist der Abstand von \\(P\\) zu \\(g\\) (in Kästchen)?', felder: [{ label: 'd(P, g) =', soll: abst }], tipps: ['Der Abstand wird immer senkrecht zur Geraden gemessen – also auf dem kürzesten Weg.'], loesung: `\\(d = |${senk ? Pp[1] : Pp[0]} - ${k < 0 ? `(${k})` : k}| = ${abst}\\)` }),
       zahlSchritt({ id: 'p', titel: 'Abstand paralleler Geraden', frage: 'Wie groß ist der Abstand der Geraden \\(g\\) und \\(h\\)?', felder: [{ label: 'd(g, h) =', soll: Math.abs(k2 - k) }], tipps: ['Parallele Geraden haben überall denselben Abstand.'], loesung: `\\(|${k2} - ${k < 0 ? `(${k})` : k}| = ${Math.abs(k2 - k)}\\)` }),
     ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'begriffe', titel: 'Strecke, Halbgerade, Gerade' },
+  { id: 'lage', titel: 'Parallel oder senkrecht' },
+  { id: 'abstand', titel: 'Abstände' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { begriffe: 'leicht', lage: 'mittel', abstand: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

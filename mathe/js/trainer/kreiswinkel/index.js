@@ -1,6 +1,6 @@
 // Trainer: Winkel am Kreis – Satz des Thales, Umfangs- und Mittelpunktswinkel, Sehnen-Tangenten-Winkel, Sehnenviereck
 
-import { wahl, zufall, mischen } from '../gemeinsam.js';
+import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
 import { auf, plus, minus, strecke, rad, DUNKEL, GRAU } from '../kreis/skizze.js';
 import { kreisAufgabe, gradSchritt } from '../kreis/aufbau.js';
 
@@ -122,5 +122,16 @@ const VORRAT = {
   mittel: [() => thales('mittel'), () => umfang('mittel'), viereck],
   schwer: [kleinerBogen, tangente, viereck],
 };
-export const neueAufgabe = (stufe) => wahl(VORRAT[stufe] || VORRAT.mittel)();
+const neueAufgabeStufe = (stufe) => wahl(VORRAT[stufe] || VORRAT.mittel)();
 void mischen; void minus;
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'thales', titel: 'Thales und Umfangswinkel' },
+  { id: 'sehnen', titel: 'Sehnenviereck, Mittelpunktswinkel' },
+  { id: 'tangente', titel: 'Umfangswinkel und Tangente' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { thales: 'leicht', sehnen: 'mittel', tangente: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
+}

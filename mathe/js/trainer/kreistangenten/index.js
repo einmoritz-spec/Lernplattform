@@ -1,6 +1,6 @@
 // Trainer: Tangenten am Kreis – Berührradius, Tangentenabschnitte, Winkel zwischen zwei Tangenten
 
-import { wahl, zufall } from '../gemeinsam.js';
+import { wahl, zufall, artZweig } from '../gemeinsam.js';
 import { zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { kreisAufgabe, gradSchritt } from '../kreis/aufbau.js';
 import { strecke, plus, minus, zahl, GRAU, DUNKEL, BLAU, ROT, GRUEN } from '../kreis/skizze.js';
@@ -95,4 +95,15 @@ function drachen() {
 }
 
 const VORRAT = { leicht: [() => laenge('leicht')], mittel: [() => laenge('mittel'), zweiWinkel], schwer: [drachen, zweiWinkel] };
-export const neueAufgabe = (stufe) => wahl(VORRAT[stufe] || VORRAT.mittel)();
+const neueAufgabeStufe = (stufe) => wahl(VORRAT[stufe] || VORRAT.mittel)();
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'eine', titel: 'Eine Tangente' },
+  { id: 'zwei', titel: 'Zwei Tangenten von außen' },
+  { id: 'drachen', titel: 'Tangentenabschnitt und Drachenviereck' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { eine: 'leicht', zwei: 'mittel', drachen: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
+}

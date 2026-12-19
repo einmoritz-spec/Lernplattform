@@ -1,6 +1,6 @@
 // Trainer: Binomische Formeln – ausmultiplizieren und faktorisieren
 
-import { wahl, zufall, nichtNull, mischen } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, mischen, artZweig } from '../gemeinsam.js';
 import { formTeil, teilAufgabe } from '../potenzen/gemeinsam.js';
 import { summeTex, summeText } from '../terme/index.js';
 
@@ -41,10 +41,20 @@ const SCHWER = [
   () => { const p = zufall(2, 5), q = zufall(1, 5); return formTeil({ tex: summeTex([[p * p, 'a^2'], [-q * q, 'b^2']]), soll: `(${p}*a+${q}*b)*(${p}*a-${q}*b)`, vars: ['a', 'b'], form: 'produkt', tipps: [`\\(${p * p}a^2 = (${p}a)^2\\)`], loesung: `(${p}a + ${q === 1 ? '' : q}b)(${p}a - ${q === 1 ? '' : q}b)` }); },
 ];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const vorrat = stufe === 'leicht' ? LEICHT : stufe === 'mittel' ? MITTEL : SCHWER;
   const teile = mischen(vorrat).slice(0, 4).map((g) => g());
   return teilAufgabe(stufe === 'schwer' ? 'Schreibe als Produkt (binomische Formeln rückwärts).' : 'Multipliziere mit den binomischen Formeln aus.', teile);
 }
 
 export { nichtNull, wahl };
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'ausmultiplizieren', titel: 'Ausmultiplizieren' },
+  { id: 'rueckwaerts', titel: 'Als Produkt schreiben' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { ausmultiplizieren: 'mittel', rueckwaerts: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
+}

@@ -1,6 +1,6 @@
 // Trainer: Satz des Pythagoras
 
-import { wahl, zufall, zahlWert, dezTex } from '../gemeinsam.js';
+import { wahl, zufall, zahlWert, dezTex, artZweig } from '../gemeinsam.js';
 import { bild } from '../trigonometrie/index.js';
 import { zahlTeil, teilAufgabe } from '../potenzen/gemeinsam.js';
 
@@ -19,7 +19,7 @@ const GLEICHUNGEN = (ges) => [
   { id: 'x', text: `\\(${ges}^2 = a^2 - b^2\\)` },
 ];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'schwer') return sachaufgaben();
   // Dreieck mit rechtem Winkel bei C: Hypotenuse c
   const ganz = Math.random() < 0.5;
@@ -75,4 +75,14 @@ function sachaufgaben() {
   { const a = zufall(3, 8), b = zufall(2, 6), c = zufall(2, 6); const dd = Math.sqrt(a * a + b * b + c * c); teile.push(zahlTeil({ titel: 'Raumdiagonale', frage: `Ein Quader ist ${a} cm lang, ${b} cm breit und ${c} cm hoch. Wie lang ist die Raumdiagonale?`, tex: 'd', einheit: '\\text{ cm}', soll: dd, runden: true, tipps: ['Erst die Diagonale der Grundfläche, dann mit der Höhe noch einmal Pythagoras.', '\\(d = \\sqrt{a^2 + b^2 + c^2}\\)'], loesung: `d = \\sqrt{${a}^2 + ${b}^2 + ${c}^2} \\approx ${dezTex(dd, 2)}\\text{ cm}`, falsch: [{ wert: Math.hypot(a, b), hinweis: 'Das ist nur die Diagonale der Grundfläche.' }] })); }
   { const s = wahl([4, 6, 8, 10]); const h = (s * Math.sqrt(3)) / 2; teile.push(zahlTeil({ titel: 'Gleichseitiges Dreieck', frage: `Wie hoch ist ein gleichseitiges Dreieck mit der Seitenlänge ${s} cm?`, tex: 'h', einheit: '\\text{ cm}', soll: h, runden: true, tipps: ['Die Höhe teilt das Dreieck in zwei rechtwinklige Dreiecke mit Hypotenuse \\(s\\) und Kathete \\(\\frac{s}{2}\\).'], loesung: `h = \\sqrt{${s}^2 - ${s / 2}^2} \\approx ${dezTex(h, 2)}\\text{ cm}` })); }
   return teilAufgabe('Sachaufgaben zum Satz des Pythagoras (Ergebnisse auf zwei Nachkommastellen).', teile);
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'seite', titel: 'Seite berechnen' },
+  { id: 'sach', titel: 'Sachaufgaben' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { seite: 'mittel', sach: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

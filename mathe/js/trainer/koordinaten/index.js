@@ -1,6 +1,6 @@
 // Trainer: Koordinatensystem – Punkte ablesen, Quadranten, Spiegeln, Rechteck ergänzen
 import { FARBEN } from '../../ui/grafik.js';
-import { zufall, wahl, nichtNull } from '../gemeinsam.js';
+import { zufall, wahl, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Koordinatensystem';
@@ -17,7 +17,7 @@ function bild(punkte, polygon) {
 const Q = [{ id: '1', text: 'I (x > 0, y > 0)' }, { id: '2', text: 'II (x < 0, y > 0)' }, { id: '3', text: 'III (x < 0, y < 0)' }, { id: '4', text: 'IV (x > 0, y < 0)' }];
 const quadrant = ([x, y]) => (x > 0 ? (y > 0 ? '1' : '4') : (y > 0 ? '2' : '3'));
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const A = [nichtNull(-6, 6), nichtNull(-6, 6)];
     return folge({ text: 'Lies die Koordinaten des Punktes \\(A\\) ab.', grafik: bild([A]), schritte: [
@@ -40,4 +40,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'u', titel: 'Seitenlängen', frage: 'Wie lang sind \\(\\overline{AB}\\) und \\(\\overline{BC}\\) (in Kästchen)?', felder: [{ label: '|AB| =', soll: a }, { label: '|BC| =', soll: b }], tipps: ['Unterschied der x-Werte bzw. y-Werte.'], loesung: `\\(|AB| = ${a}\\), \\(|BC| = ${b}\\)` }),
     zahlSchritt({ id: 'f', titel: 'Flächeninhalt', frage: 'Berechne den Flächeninhalt (in Kästchen²).', felder: [{ label: 'A =', soll: a * b }], tipps: ['Länge mal Breite.'], loesung: `\\(${a} \\cdot ${b} = ${a * b}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'ablesen', titel: 'Koordinaten ablesen' },
+  { id: 'spiegeln', titel: 'An einer Achse spiegeln' },
+  { id: 'rechteck', titel: 'Rechteck ergänzen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { ablesen: 'leicht', spiegeln: 'mittel', rechteck: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

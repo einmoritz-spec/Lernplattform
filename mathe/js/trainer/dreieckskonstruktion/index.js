@@ -1,6 +1,6 @@
 // Trainer: Dreieckskonstruktion – Konstruierbarkeit, Kongruenzsätze, Winkelsumme
 
-import { wahl, zufall, mischen } from '../gemeinsam.js';
+import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { strecke, DUNKEL, ROT, BLAU } from '../kreis/skizze.js';
 
@@ -16,7 +16,7 @@ function skizze(A, B, C, texte) {
 const A = [0, 0], B = [10, 0], C = [4, 5];
 const MIT = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const satz = wahl(['sss', 'sws', 'wsw']);
     // drei Seiten, die wirklich ein Dreieck ergeben
@@ -38,4 +38,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'g', titel: 'Dritter Winkel', frage: 'Wie groß ist \\(\\gamma\\)?', felder: [{ label: 'γ =', soll: ga, nach: '^\\circ' }], tipps: ['Winkelsumme im Dreieck: \\(180^\\circ\\).'], loesung: `\\(\\gamma = 180^\\circ - ${al}^\\circ - ${be}^\\circ = ${ga}^\\circ\\)` }),
     auswahlSchritt({ id: 'r', titel: 'Reihenfolge', frage: 'Womit beginnt die Konstruktion?', optionen: mischen([{ id: 'c', text: 'Mit der Seite \\(c\\) zeichnen' }, { id: 'w', text: 'Mit dem Winkel \\(\\gamma\\) zeichnen' }, { id: 'k', text: 'Mit einem Kreis um \\(C\\)' }]), soll: 'c', tipps: ['Erst die gegebene Strecke, dann an ihren Enden die Winkel antragen.'], loesung: 'Seite \\(c\\) zeichnen, dann \\(\\alpha\\) in \\(A\\) und \\(\\beta\\) in \\(B\\) antragen. Der Schnittpunkt der Schenkel ist \\(C\\).' }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'kongruenz', titel: 'Welcher Kongruenzsatz?' },
+  { id: 'konstruierbar', titel: 'Ist das Dreieck konstruierbar?' },
+  { id: 'reihenfolge', titel: 'Konstruktionsreihenfolge' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { kongruenz: 'leicht', konstruierbar: 'mittel', reihenfolge: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

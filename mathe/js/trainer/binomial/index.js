@@ -43,11 +43,10 @@ const r4 = (v) => dezTex(v, 4);
 export const arten = [
   { id: 'genau', titel: 'Genau k Treffer' },
   { id: 'kumuliert', titel: 'Höchstens und mindestens' },
-  { id: 'zwischen', titel: 'Zwischen zwei Werten' },
+  { id: 'zwischen', titel: 'Zwischen zwei Werten, Mindestanzahl' },
   { id: 'kenn', titel: 'Erwartungswert und Standardabweichung' },
-  { id: 'mindestn', titel: 'Mindestanzahl an Versuchen' },
 ];
-const REIHEN = { genau: ['gleich'], kumuliert: ['hoechstens', 'mindestens'], zwischen: ['zwischen', 'mindestens'], kenn: ['kenn'], mindestn: ['mindestN'] };
+const REIHEN = { genau: ['gleich'], kumuliert: ['hoechstens', 'mindestens'], zwischen: ['zwischen', 'mindestens', 'mindestN'], kenn: ['kenn'] };
 export function neueAufgabe(stufe, art) {
   if (art === 'mix') art = wahl(Object.keys(REIHEN));
   const sz = wahl(SZENEN);

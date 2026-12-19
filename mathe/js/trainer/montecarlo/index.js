@@ -1,12 +1,12 @@
 // Trainer: Monte-Carlo-Simulation – Zufallspunkte, Hochrechnung, Zufallsziffern
-import { zufall, wahl } from '../gemeinsam.js';
+import { zufall, wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Monte-Carlo-Simulation';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 const dez = (v) => String(+v.toFixed(3)).replace('.', '{,}');
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const n = wahl([50, 100, 200, 250, 500]), k = zufall(Math.ceil(n * 0.15), Math.floor(n * 0.8));
     const pz = (100 * k) / n;
@@ -38,4 +38,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'x', titel: 'Exakter Wert', frage: `Berechne die exakte Wahrscheinlichkeit über das Gegenereignis (in %, auf 1 Stelle gerundet).`, felder: [{ label: 'P =', soll: +exakt.toFixed(1), nach: '%' }], tol: 0.11, tipps: [`Gegenereignis: bei allen ${w} Würfen keine 6.`, `\\(P = 1 - \\left(\\frac{5}{6}\\right)^{${w}}\\)`], loesung: `\\(1 - \\left(\\frac{5}{6}\\right)^{${w}} \\approx ${dez(exakt / 100)} = ${dez(+exakt.toFixed(1))}\\,\\%\\)` }),
     auswahlSchritt({ id: 'g', titel: 'Aussagekraft', frage: 'Wie wird die Schätzung zuverlässiger?', optionen: [{ id: 'a', text: 'mehr Durchgänge simulieren' }, { id: 'b', text: 'weniger Durchgänge simulieren' }, { id: 'c', text: 'nur Treffer zählen' }], soll: 'a', tipps: ['Gesetz der großen Zahlen.'], loesung: 'Je mehr Durchgänge, desto näher liegt die relative Häufigkeit an der Wahrscheinlichkeit.' }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'hochrechnen', titel: 'Hochrechnen' },
+  { id: 'flaeche', titel: 'Flächen schätzen' },
+  { id: 'simulation', titel: 'Simulation auswerten' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { hochrechnen: 'leicht', flaeche: 'mittel', simulation: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

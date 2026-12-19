@@ -1,5 +1,5 @@
 // Trainer: Ungleichungen grafisch – Lösungsmenge am Zahlenstrahl und als Intervall
-import { zufall, wahl, nichtNull, mischen } from '../gemeinsam.js';
+import { zufall, wahl, nichtNull, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt, fak, vz } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Ungleichungen am Zahlenstrahl';
@@ -30,7 +30,7 @@ function bildWahl(op, c, id = 'b') {
     loesung: `${op === '<' || op === '≤' ? 'Nach links' : 'Nach rechts'}, Punkt bei \\(${c}\\) ${op === '≤' || op === '≥' ? 'ausgefüllt' : 'leer'}.` });
 }
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const op = wahl(ALLE), c = zufall(-4, 4);
     return folge({ text: 'Stelle die Lösungsmenge dar.', tex: `x ${OP[op]} ${c}`, schritte: [
@@ -56,4 +56,15 @@ export function neueAufgabe(stufe) {
     bildWahl(soll, x0),
     auswahlSchritt({ id: 'i', titel: 'Als Intervall', frage: 'Gib die Lösungsmenge als Intervall an.', optionen: mischen(ALLE).map((o) => ({ id: o, text: `\\(${intervall(o, x0)}\\)` })), soll, tipps: ['Beim Teilen durch eine negative Zahl dreht sich das Zeichen um.'], loesung: `\\(\\mathbb{L} = ${intervall(soll, x0)}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'darstellen', titel: 'Lösung darstellen' },
+  { id: 'ablesen', titel: 'Vom Zahlenstrahl ablesen' },
+  { id: 'loesen', titel: 'Lösen und darstellen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { darstellen: 'leicht', ablesen: 'mittel', loesen: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

@@ -1,6 +1,6 @@
 // Trainer: Körperberechnung (Volumen und Oberfläche)
 
-import { wahl, zufall, mischen, dezTex } from '../gemeinsam.js';
+import { wahl, zufall, mischen, dezTex, artZweig } from '../gemeinsam.js';
 import { zahlTeil, teilAufgabe } from '../potenzen/gemeinsam.js';
 
 export const titel = 'Körperberechnung';
@@ -31,8 +31,19 @@ const SCHWER = [
   () => { const V0 = wahl([1, 1.5, 2]) * 1000, r = wahl([4, 5, 6]); const h = V0 / (P * r * r); return zahlTeil({ titel: 'Dose – Höhe gesucht', frage: `Eine zylinderförmige Dose mit Radius ${r} cm soll ${V0 / 1000 === 1 ? '1 Liter' : `${String(V0 / 1000).replace('.', ',')} Liter`} fassen. Wie hoch muss sie sein? (1 l = 1000 cm³)`, tex: 'h', einheit: '\\text{ cm}', soll: h, runden: true, tipps: ['\\(V = \\pi r^2 h\\) nach \\(h\\) umstellen.'], loesung: `h = \\frac{${V0}}{\\pi \\cdot ${r}^2} \\approx ${t(h)}\\text{ cm}` }); },
 ];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const vorrat = stufe === 'leicht' ? LEICHT : stufe === 'mittel' ? MITTEL : SCHWER;
   const teile = mischen(vorrat).slice(0, 4).map((g) => g());
   return teilAufgabe('Berechne (gerundet auf zwei Nachkommastellen).', teile);
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'prismen', titel: 'Würfel, Quader, Zylinder' },
+  { id: 'spitz', titel: 'Prisma, Pyramide, Kegel' },
+  { id: 'kugel', titel: 'Kugel, Kegeloberfläche, rückwärts' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { prismen: 'leicht', spitz: 'mittel', kugel: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

@@ -1,6 +1,6 @@
 // Trainer: Symmetrie und Kongruenz
 import { FARBEN } from '../../ui/grafik.js';
-import { zufall, wahl, mischen, nichtNull } from '../gemeinsam.js';
+import { zufall, wahl, mischen, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Symmetrie und Kongruenz';
@@ -45,7 +45,7 @@ function kongruenz() {
   return [`\\(${sk} = ${kurz}\\) cm, \\(${sl} = ${lang}\\) cm und \\(${OPP[sk]} = ${ang}^\\circ\\) (gegenüber der kürzeren Seite)`, 'nein', 'Der Winkel liegt der kürzeren Seite gegenüber – es kann zwei verschiedene Dreiecke geben.'];
 }
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const [f1, f2] = mischen(FIGUREN), [ps] = mischen(PUNKTSYM);
     return folge({ text: 'Wie viele Symmetrieachsen haben die Figuren?', schritte: [
@@ -73,4 +73,15 @@ export function neueAufgabe(stufe) {
     auswahlSchritt({ id: 'k', titel: 'Kongruenzsatz', frage: 'Ist das Dreieck dadurch eindeutig festgelegt? Nach welchem Kongruenzsatz?', optionen: SAETZE, soll: s, tipps: ['SSS, SWS, WSW, SsW – der Großbuchstabe S steht bei SsW für die längere Seite.', 'Bei SWS muss der Winkel zwischen den Seiten liegen.'], loesung: l }),
     auswahlSchritt({ id: 'f', titel: 'Kongruent heißt …', frage: 'Was bedeutet „zwei Figuren sind kongruent“?', optionen: [{ id: 'd', text: 'Sie sind deckungsgleich (gleiche Form und Größe).' }, { id: 'f', text: 'Sie haben nur die gleiche Form.' }, { id: 'u', text: 'Sie haben den gleichen Umfang.' }], soll: 'd', tipps: ['Man kann sie durch Verschieben, Drehen oder Spiegeln aufeinanderlegen.'], loesung: 'Kongruent = deckungsgleich: gleiche Form und gleiche Größe.' }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'achsen', titel: 'Symmetrieachsen' },
+  { id: 'spiegeln', titel: 'Punkte spiegeln' },
+  { id: 'kongruenz', titel: 'Kongruenzsätze' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { achsen: 'leicht', spiegeln: 'mittel', kongruenz: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

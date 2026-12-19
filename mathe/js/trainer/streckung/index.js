@@ -1,7 +1,7 @@
 // Trainer: Zentrische Streckung – Bildpunkte, Streckfaktor, Längen und Flächen
 
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, nichtNull } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Zentrische Streckung';
@@ -29,7 +29,7 @@ function bild(Z, P, k, bildGez) {
 }
 const dreieck = () => { const a = [zufall(1, 3), zufall(1, 3)], b = [a[0] + zufall(2, 3), a[1] + zufall(0, 1)], c = [a[0] + zufall(0, 2), a[1] + zufall(2, 3)]; return [a, b, c]; };
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const Z = [0, 0];
   if (stufe === 'leicht') {
     const k = wahl([2, 3, 0.5, 1.5, -1, -2]), P = dreieck().map(([x, y]) => [x * 2, y * 2]), Q = P.map((p) => p.map((v) => k * v));
@@ -52,4 +52,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'F', titel: 'Fläche', frage: "Wie groß ist der Flächeninhalt \\(A'\\) des Bildes (in cm²)?", felder: [{ label: "A' =", soll: F * k * k }], tipps: ['Flächen werden mit \\(k^2\\) multipliziert – nicht mit \\(k\\)!'], loesung: `\\(A' = ${kz(k)}^2 \\cdot ${F} = ${kz(F * k * k)}\\ \\text{cm}^2\\)`, falsch: [{ werte: [F * k], hinweis: 'Das ist \\(k \\cdot A\\). Bei Flächen gilt der Faktor \\(k^2\\).' }] }),
     zahlSchritt({ id: 'k', titel: 'Rückwärts', frage: `Ein anderes Bild hat den Flächeninhalt \\(${F * k * k * 4}\\ \\text{cm}^2\\). Wie groß war der Streckfaktor \\(k_2\\) von Original zu diesem Bild?`, felder: [{ label: 'k_2 =', soll: 2 * k }], tipps: ["\\(k^2 = A'/A\\), dann die Wurzel ziehen."], loesung: `\\(k_2^2 = \\frac{${F * k * k * 4}}{${F}} = ${kz(4 * k * k)} \\Rightarrow k_2 = ${kz(2 * k)}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'bildpunkte', titel: 'Bildpunkte' },
+  { id: 'vektor', titel: 'Mit Vektoren' },
+  { id: 'laengen', titel: 'Längen und Flächen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { bildpunkte: 'leicht', vektor: 'mittel', laengen: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

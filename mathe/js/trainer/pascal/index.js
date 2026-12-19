@@ -1,5 +1,5 @@
 // Trainer: Pascalsches Dreieck und Binomialkoeffizienten
-import { zufall, wahl, mischen } from '../gemeinsam.js';
+import { zufall, wahl, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Pascalsches Dreieck';
@@ -10,7 +10,7 @@ const eintraege = (r) => r.join('\\;\\; ');
 const pot = (v, e) => (e === 1 ? v : `${v}^{${e}}`);
 const VARIABLEN = [['a', 'b'], ['x', 'y'], ['u', 'v'], ['p', 'q']];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const art = wahl(['naechste', 'luecken', 'luecken']);
     if (art === 'luecken') {
@@ -56,4 +56,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'p', titel: 'Potenz der Zahl', frage: `Berechne \\(${cz}^{${k}}\\).`, felder: [{ label: `${cz}^{${k}} =`, soll: ck }], tipps: [`\\(${pot(v, n - k)}\\) hat die Zahl \\(${c < 0 ? `-${cAbs}` : c}\\) mit Exponent \\(${k}\\).`], falsch: minus && k % 2 === 1 ? [{ werte: [cAbs ** k], hinweis: 'Bei einer ungeraden Hochzahl bleibt das Minus erhalten.' }] : [], loesung: `\\(${cz}^{${k}} = ${ck}\\)` }),
     zahlSchritt({ id: 'k', titel: 'Koeffizient', frage: 'Multipliziere beides.', felder: [{ label: 'K =', soll: gesamt }], tipps: ['\\(\\binom{n}{k} \\cdot c^k\\)'], loesung: `\\(${r[k]} \\cdot ${ck < 0 ? `(${ck})` : ck} = ${gesamt}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'dreieck', titel: 'Pascalsches Dreieck' },
+  { id: 'koeffizient', titel: 'Koeffizient ablesen' },
+  { id: 'binomialkoeffizient', titel: 'Mit Binomialkoeffizient' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { dreieck: 'leicht', koeffizient: 'mittel', binomialkoeffizient: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

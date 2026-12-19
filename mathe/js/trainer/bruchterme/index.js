@@ -1,7 +1,7 @@
 // Trainer: Bruchterme – Definitionsmenge, kürzen, addieren, multiplizieren
 
 import { Polynom } from '../../core/polynom.js';
-import { zufall, nichtNull, mischen } from '../gemeinsam.js';
+import { zufall, nichtNull, mischen, artZweig } from '../gemeinsam.js';
 import { zahlTeil, formTeil, teilAufgabe } from '../potenzen/gemeinsam.js';
 
 export const titel = 'Bruchterme';
@@ -32,7 +32,17 @@ const SCHWER = [
   () => { const k = zufall(2, 5), a = nichtNull(1, 6); return formTeil({ tex: `\\frac{${k}x}{x^2 - ${a * a}} : \\frac{${k}}{${lt(a)}}`, soll: `x/(x-${a})`, form: 'bruch', tipps: ['Mit dem Kehrwert multiplizieren, Nenner faktorisieren, kürzen.'], loesung: `\\frac{x}{${lt(-a)}}` }); },
 ];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const vorrat = stufe === 'leicht' ? LEICHT : stufe === 'mittel' ? MITTEL : SCHWER;
   return teilAufgabe(stufe === 'leicht' ? 'Bestimme die Definitionslücke bzw. kürze.' : 'Vereinfache so weit wie möglich (ein Bruchstrich).', mischen(vorrat).slice(0, 4).map((g) => g()));
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'kuerzen', titel: 'Definitionslücke und Kürzen' },
+  { id: 'vereinfachen', titel: 'Addieren und vereinfachen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { kuerzen: 'leicht', vereinfachen: 'mittel' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

@@ -1,7 +1,7 @@
 // Trainer: Laplace-Wahrscheinlichkeiten
 
 import { Bruch } from '../../core/bruch.js';
-import { wahl, zufall, mischen } from '../gemeinsam.js';
+import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
 import { zahlTeil, teilAufgabe } from '../potenzen/gemeinsam.js';
 
 export const titel = 'Laplace';
@@ -30,7 +30,18 @@ const SCHWER = [
   () => teil('Mindestens eine Sechs', 'Zwei Würfel werden geworfen. Wie wahrscheinlich ist mindestens eine Sechs?', 11, 36, 'Gegenereignis „keine Sechs“: \\(\\frac{25}{36}\\).', [{ wert: 2 / 6, hinweis: 'Der Fall „zwei Sechsen“ wird sonst doppelt gezählt. Nutze das Gegenereignis.' }]),
 ];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const vorrat = stufe === 'leicht' ? LEICHT : stufe === 'mittel' ? MITTEL : SCHWER;
   return teilAufgabe('Gib die Wahrscheinlichkeit als Bruch oder Dezimalzahl an.', mischen(vorrat).slice(0, 3).map((g) => g()));
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'einfach', titel: 'Einfache Laplace-Versuche' },
+  { id: 'gegenereignis', titel: 'Gegenereignis' },
+  { id: 'mehrstufig', titel: 'Mehrere Würfe' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { einfach: 'leicht', gegenereignis: 'mittel', mehrstufig: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

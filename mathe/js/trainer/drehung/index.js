@@ -1,5 +1,5 @@
 // Trainer: Drehung in der Ebene (um den Ursprung und um einen Punkt)
-import { zufall, wahl, nichtNull } from '../gemeinsam.js';
+import { zufall, wahl, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Drehung';
@@ -8,7 +8,7 @@ const P = (n, p) => `${n}(${p[0]}\\mid ${p[1]})`;
 // Drehung um w Grad (gegen den Uhrzeigersinn, w Vielfaches von 90)
 const dreh = ([x, y], w) => { const m = ((w % 360) + 360) % 360; return m === 0 ? [x, y] : m === 90 ? [-y, x] : m === 180 ? [-x, -y] : [y, -x]; };
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const p = [nichtNull(-6, 6), nichtNull(-6, 6)], w = wahl([90, 180, 270]), q = dreh(p, w);
     return folge({ text: `Drehe \\(P\\) um den Ursprung um \\(${w}^\\circ\\) gegen den Uhrzeigersinn.`, tex: P('P', p), schritte: [
@@ -31,4 +31,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'd', titel: 'Vektor drehen', frage: 'Drehe den Vektor um den Ursprung.', felder: [{ label: 'w_1 =', soll: vd[0] }, { label: 'w_2 =', soll: vd[1] }], tipps: ['90°: \\((v_1, v_2) \\to (-v_2, v_1)\\).'], loesung: `\\(\\begin{pmatrix} ${vd[0]} \\\\ ${vd[1]} \\end{pmatrix}\\)` }),
     zahlSchritt({ id: 'q', titel: 'Bildpunkt', frage: 'Addiere den gedrehten Vektor zu \\(Z\\): Koordinaten von \\(P\'\\).', felder: [{ label: "x_{P'} =", soll: q[0] }, { label: "y_{P'} =", soll: q[1] }], tipps: ["\\(P' = Z + \\vec{w}\\)"], loesung: `\\(${P("P'", q)}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'punkt', titel: 'Punkt um den Ursprung' },
+  { id: 'strecke', titel: 'Strecke drehen' },
+  { id: 'zentrum', titel: 'Um ein Zentrum drehen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { punkt: 'leicht', strecke: 'mittel', zentrum: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

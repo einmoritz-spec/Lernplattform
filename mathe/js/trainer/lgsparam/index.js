@@ -1,5 +1,5 @@
 // Trainer: Gleichungssysteme mit Parameter
-import { zufall, wahl, nichtNull } from '../gemeinsam.js';
+import { zufall, wahl, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'LGS mit Parameter';
@@ -8,7 +8,7 @@ const system = (I, II) => `\\begin{aligned} \\text{I}:&\\ ${I} \\\\ \\text{II}:&
 const ART = [{ id: 'e', text: 'genau eine Lösung' }, { id: 'k', text: 'keine Lösung' }, { id: 'u', text: 'unendlich viele Lösungen' }];
 
 const kf = (k) => (k === 1 ? '' : k === -1 ? '-' : k);
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const b = nichtNull(-4, 4), k = nichtNull(-3, 3), c = zufall(1, 7), t0 = k * b;
   if (stufe === 'leicht') {
     const art = wahl(['k', 'u']), e = art === 'u' ? k * c : k * c + nichtNull(-3, 3);
@@ -31,4 +31,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'x', titel: 'x bestimmen', frage: `Berechne \\(x\\) aus I mit \\(y = ${y}\\).`, felder: [{ label: 'x =', soll: x }], tipps: ['Nur I verwenden – hier kommt \\(t\\) nicht vor.'], loesung: `\\(x = ${c} - ${b < 0 ? `(${b})` : b} \\cdot ${y < 0 ? `(${y})` : y} = ${x}\\)` }),
     zahlSchritt({ id: 't', titel: 'Parameter bestimmen', frage: 'Setze \\(x\\) und \\(y\\) in II ein und löse nach \\(t\\).', felder: [{ label: 't =', soll: t }], tipps: [`\\(${k} \\cdot ${x < 0 ? `(${x})` : x} + t \\cdot ${y < 0 ? `(${y})` : y} = ${e}\\)`], loesung: `\\(${k * x} + ${y}t = ${e} \\Rightarrow t = ${t}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'kritisch', titel: 'Wann nicht eindeutig lösbar?' },
+  { id: 'einsetzen', titel: 'Für einen Wert lösen' },
+  { id: 'bestimmen', titel: 'Parameter bestimmen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { kritisch: 'leicht', einsetzen: 'mittel', bestimmen: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

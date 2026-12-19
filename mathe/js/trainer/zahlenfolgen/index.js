@@ -1,12 +1,12 @@
 // Trainer: Zahlenfolgen
-import { zufall, wahl, nichtNull } from '../gemeinsam.js';
+import { zufall, wahl, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Zahlenfolgen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 const liste = (l) => `${l.join(';\\ ')};\\ \\ldots`;
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const a = zufall(-5, 12), d = nichtNull(-6, 9), f = Array.from({ length: 5 }, (_, i) => a + i * d);
     return folge({ text: 'Setze die Zahlenfolge fort.', tex: liste(f), schritte: [
@@ -34,4 +34,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'z', titel: 'Zehntes Glied', frage: 'Berechne \\(a_{10}\\).', felder: [{ label: 'a_{10} =', soll: a + 9 * d }], tipps: ['Gleiche Formel mit \\(n = 10\\).'], loesung: `\\(${a} + 9 \\cdot ${d} = ${a + 9 * d}\\)` }),
     zahlSchritt({ id: 's', titel: 'Summe der ersten 10 Glieder', frage: 'Berechne \\(S_{10}\\) (Gauß: Paare aus erstem und letztem Glied).', felder: [{ label: 'S_{10} =', soll: s10 }], tipps: ['\\(S_n = \\frac{n}{2}(a_1 + a_n)\\)'], loesung: `\\(S_{10} = 5 \\cdot (${a} + ${a + 9 * d}) = ${s10}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'fortsetzen', titel: 'Folge fortsetzen' },
+  { id: 'gesetz', titel: 'Bildungsgesetz finden' },
+  { id: 'arithmetisch', titel: 'Arithmetische Folgen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { fortsetzen: 'leicht', gesetz: 'mittel', arithmetisch: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

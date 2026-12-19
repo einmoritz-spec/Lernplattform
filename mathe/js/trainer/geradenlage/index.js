@@ -1,5 +1,5 @@
 // Trainer: Punkte und Geraden – Punktprobe, parallele und senkrechte Gerade
-import { zufall, wahl, nichtNull } from '../gemeinsam.js';
+import { zufall, wahl, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt, fak, vz } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Punkt und Gerade';
@@ -7,7 +7,7 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const g = (m, b) => `y = ${fak(m)}x${b === 0 ? '' : vz(b)}`;
 const PJ = [{ id: 'j', text: 'ja, \\(P\\) liegt auf \\(g\\)' }, { id: 'n', text: 'nein' }];
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const m = nichtNull(-4, 4), b = zufall(-6, 6), px = zufall(-4, 5), auf = Math.random() < 0.5;
     const yg = m * px + b, py = auf ? yg : yg + nichtNull(-3, 3);
@@ -29,4 +29,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'm', titel: 'Steigung der Senkrechten', frage: 'Welche Steigung hat die Senkrechte?', felder: [{ label: 'm_2 =', soll: mn }], tipps: ['Senkrechte Geraden: \\(m_1 \\cdot m_2 = -1\\).'], loesung: `\\(m_2 = -\\frac{1}{${m}} = ${+mn.toFixed(3)}\\)` }),
     zahlSchritt({ id: 'b', titel: 'y-Achsenabschnitt', frage: 'Setze \\(P\\) ein und bestimme \\(b\\).', felder: [{ label: 'b =', soll: bn }], tipps: [`\\(${py} = ${+mn.toFixed(3)} \\cdot ${px < 0 ? `(${px})` : px} + b\\)`], loesung: `\\(b = ${+bn.toFixed(3)}\\)` }),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'punktprobe', titel: 'Punktprobe' },
+  { id: 'parallele', titel: 'Parallele durch einen Punkt' },
+  { id: 'senkrechte', titel: 'Senkrechte durch einen Punkt' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { punktprobe: 'leicht', parallele: 'mittel', senkrechte: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

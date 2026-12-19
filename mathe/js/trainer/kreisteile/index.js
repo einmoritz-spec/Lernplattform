@@ -1,6 +1,6 @@
 // Trainer: Kreisbogen und Kreisausschnitt – Umfang, Fläche, Bogenlänge, Ausschnittsfläche, Rückwärtsrechnen
 
-import { wahl, zufall, dezTex } from '../gemeinsam.js';
+import { wahl, zufall, dezTex, artZweig } from '../gemeinsam.js';
 import { zahlSchritt, folge } from '../funktionsklassen/gemeinsam.js';
 import { auf, strecke, kreisLinie, bogenLinie, winkel, winkelText, zahl, BLAU, ROT, GRUEN, DUNKEL, GRAU } from '../kreis/skizze.js';
 
@@ -115,5 +115,16 @@ function schwer() {
   });
 }
 
-export const neueAufgabe = (stufe) => (stufe === 'leicht' ? leicht() : stufe === 'schwer' ? schwer() : mittel());
+const neueAufgabeStufe = (stufe) => (stufe === 'leicht' ? leicht() : stufe === 'schwer' ? schwer() : mittel());
 void leer;
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'vorwaerts', titel: 'Bogen und Ausschnitt' },
+  { id: 'umfang', titel: 'Mit Umfang des Ausschnitts' },
+  { id: 'rueckwaerts', titel: 'Radius oder Winkel gesucht' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { vorwaerts: 'leicht', umfang: 'mittel', rueckwaerts: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
+}
