@@ -13,6 +13,7 @@ import { merkeAufgabe, faellige, standDaten, tagNr } from './lernstand.js';
 import { ERKLAERUNGEN as ERKL } from './trainer/erklaerungen.js';
 import { sucheIndex, finde } from './suche.js';
 import { touchHinweise } from './ui/tipp-touch.js';
+import { formelKopieren } from './ui/kopieren.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const SPEICHER = 'mathe:v1';
@@ -476,10 +477,14 @@ function tagText(ms) {
   return d.toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long', ...(d.getFullYear() !== h.getFullYear() ? { year: 'numeric' } : {}) });
 }
 
-async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueckblick = null, fit = null } = {}) {
+async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueckblick = null, fit = null, art: artWahl = null } = {}) {
   const laden = TRAINER[id];
   if (!laden) return start();
   const tr = await laden();
+  // Aufgabenart (nur bei Trainern mit mehreren Arten): „mix“ = alle gemischt
+  const arten = tr.arten || null;
+  let art = arten ? (fit ? 'mix' : artWahl || rueckblick?.art || speicher.arten?.[id] || 'mix') : null;
+  if (arten && art !== 'mix' && !arten.some((a) => a.id === art)) art = 'mix';
   const t = alleThemen().find((x) => x.module.some((m) => m.id === id));
   if (!rueckblick && !fit) { speicher.zuletzt = [id, ...speicher.zuletzt.filter((z) => z !== id)].slice(0, 5); speicher.zuletztZeit[id] = Date.now(); (speicher.stufen ||= {})[id] = stufe; sichern(); }
   const rb = rueckblick;
@@ -495,13 +500,13 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
           <h1>${tr.titel}${rb ? `<span class="rb-status ${statusVon(rb).klasse}">${statusVon(rb).text}</span>` : `<span class="zaehler" id="zaehler"></span>`}</h1>
         </div>
       </div>
-      <div class="ul-mitte">${rb ? `<span class="ul-stufe">${STUFE[stufe]}</span>` : fit ? `<span class="ul-stufe">${t.titel}</span>` : `<div class="segment">${tr.stufen.map((s) => `<a href="#/ueben/${id}/${s}" class="${s === stufe ? 'aktiv' : ''}">${STUFE[s]}</a>`).join('')}</div>`}</div>
+      <div class="ul-mitte">${rb ? `<span class="ul-stufe">${STUFE[stufe]}</span>` : fit ? `<span class="ul-stufe">${t.titel}</span>` : `<div class="segment">${tr.stufen.map((s) => `<a href="#/ueben/${id}/${s}" class="${s === stufe ? 'aktiv' : ''}">${STUFE[s]}</a>`).join('')}</div>`}${rb && art && art !== 'mix' ? `<span class="ul-stufe">${arten.find((a) => a.id === art)?.titel || ''}</span>` : ''}</div>
       <div class="ul-rechts">
         <button class="ul-knopf" id="knopfWie" data-tip="Vorgehen mit Beispiel">${icon('buch')}<span>Anleitung</span></button>
         ${rb ? '' : `<button class="ul-knopf" id="knopfMuster" data-tip="Alle Schritte mit Lösung zeigen">${icon('liste')}<span>Musterlösung</span></button>`}
         <span class="ul-trenner"></span>
         ${rb ? `<a class="ul-knopf" href="#/ueben/${id}/${stufe}">${icon('shuffle')}<span>Neue Aufgabe</span></a>
-        <a class="ul-knopf haupt" href="#/ueben/${id}/${stufe}/${rb.samen}">${icon('nochmal')}<span>Nochmal rechnen</span></a>`
+        <a class="ul-knopf haupt" href="#/ueben/${id}/${stufe}/${rb.samen}${art && art !== 'mix' ? `/${art}` : ''}">${icon('nochmal')}<span>Nochmal rechnen</span></a>`
         : fit ? `<a class="ul-knopf haupt" href="#/fit/${fit.n + 1}">${icon('pfeil')}<span>${fit.n < FIT_N ? 'Weiter' : 'Fertig'}</span></a>` : `<button class="ul-knopf haupt" id="neueAufgabe">${icon('shuffle')}<span>Neue Aufgabe</span></button>`}
         <button class="ul-knopf ul-menue" data-menue aria-label="Werkzeuge" data-tip="Werkzeuge: Taschenrechner, Notizen …">${icon('menue')}</button>
       </div>
@@ -565,7 +570,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       if (rb) return;
       if (!eintrag) {
         const tx = Array.isArray(aufgabe.tex) ? aufgabe.tex.slice(0, 3) : aufgabe.tex || '';
-        eintrag = { eid: neueEid(), art: 'aufgabe', id, stufe, samen, zeit: Date.now(), text: aufgabe.text || '', tex: tx };
+        eintrag = { eid: neueEid(), art: 'aufgabe', id, stufe, samen, zeit: Date.now(), text: aufgabe.text || '', tex: tx, ...(art && art !== 'mix' ? { aart: art } : {}) };
         inVerlauf(eintrag);
       }
       Object.assign(eintrag, { ende: Date.now(), schritte: p.schritte, reihenfolge: p.reihenfolge, muster: p.muster, fertig: p.fertig, tipps: p.tipps, aufgedeckt: p.aufgedeckt });
@@ -580,7 +585,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       grafikPlatz();
     },
     onFertig: ({ ohneHilfe, nurMelden, nochmal, aehnlich }) => {
-      if (nochmal) { const ziel = `#/ueben/${id}/${stufe}/${samen}`; if (location.hash === ziel) zeige(); else location.hash = ziel; return; }
+      if (nochmal) { const ziel = `#/ueben/${id}/${stufe}/${samen}${art && art !== 'mix' ? `/${art}` : ''}`; if (location.hash === ziel) zeige(); else location.hash = ziel; return; }
       if (aehnlich) { location.hash = `#/ueben/${id}/${stufe}`; return; }
       if (nurMelden) {
         const f = (speicher.fortschritt[id] ||= { geloest: 0, ohneHilfe: 0 });
@@ -597,8 +602,20 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
   const neu = async () => {
     samen = ersteRunde && festSamen != null ? festSamen : neuerSamen();
     ersteRunde = false; eintrag = null;
-    aufgabe = aufgabeMitSamen(() => tr.neueAufgabe(stufe), samen);
+    aufgabe = aufgabeMitSamen(() => (arten ? tr.neueAufgabe(stufe, art) : tr.neueAufgabe(stufe)), samen);
     ansichtSchritte.starte(aufgabe, { rueckblick: rb });
+    // Aufgabenart wählen: kleines Auswahlfeld oben in der Aufgabenkarte
+    if (arten && !rb && !fit) {
+      const lab = $('#schritte .aufgabe-label');
+      if (lab) { const kopf = document.createElement('div'); kopf.className = 'aufgabe-kopf'; lab.before(kopf); kopf.append(lab); }
+      $('#schritte .aufgabe-label')?.insertAdjacentHTML('afterend', `<label class="aufgabe-art" data-tip="Aufgabenart wählen">${icon('liste')}<select id="artWahl" aria-label="Aufgabenart"><option value="mix">Alle Aufgabenarten</option>${arten.map((a) => `<option value="${a.id}"${a.id === art ? ' selected' : ''}>${a.titel}</option>`).join('')}</select></label>`);
+      $('#artWahl').addEventListener('change', (e) => {
+        art = e.target.value;
+        (speicher.arten ||= {})[id] = art; sichern();
+        if (festSamen != null) { location.hash = `#/ueben/${id}/${stufe}`; return; }
+        neu();
+      });
+    }
     const gr = aufgabe.grafik;
     $('.ueben-flaeche').classList.toggle('ohne-grafik', !gr && !aufgabe.raum && !aufgabe.balken);
     $('#grafik').hidden = !!(aufgabe.raum || aufgabe.balken); $('#raum').hidden = !aufgabe.raum; $('#balken').hidden = !aufgabe.balken;
@@ -740,7 +757,8 @@ function leseRoute() {
   if (teile[0] === 't' && thema(teile[1])) { const t = thema(teile[1]); return { seite: 'thema', id: t.id, bereich: t.bereich, jahrgang: t.jahrgang }; }
   if (teile[0] === 'ueben') {
     const t = alleThemen().find((x) => x.module.some((m) => m.id === teile[1]));
-    return { seite: 'ueben', id: teile[1], stufe: teile[2] || 'mittel', samen: /^\d+$/.test(teile[3] || '') ? +teile[3] : null, bereich: t?.bereich };
+    const mitSamen = /^\d+$/.test(teile[3] || '');
+    return { seite: 'ueben', id: teile[1], stufe: teile[2] || 'mittel', samen: mitSamen ? +teile[3] : null, art: (mitSamen ? teile[4] : teile[3]) || null, bereich: t?.bereich };
   }
   if (teile[0] === 'fit') return { seite: 'fit', n: +teile[1] || 1 };
   if (teile[0] === 'spick' && thema(teile[1])) return { seite: 'spick', id: teile[1] };
@@ -770,7 +788,7 @@ async function zeigeSeite() {
   if (r.seite === 'start') start();
   if (r.seite === 'bereich') bereichSeite(r.bereich, r.jahrgang);
   if (r.seite === 'thema') themaSeite(r.id);
-  if (r.seite === 'ueben') await uebenSeite(r.id, r.stufe, { samen: r.samen });
+  if (r.seite === 'ueben') await uebenSeite(r.id, r.stufe, { samen: r.samen, art: r.art });
   if (r.seite === 'fit') await fitSeite(r.n);
   if (r.seite === 'spick') spickSeite(r.id);
   if (r.seite === 'verlauf') await verlaufSeite();
@@ -782,7 +800,7 @@ async function zeigeSeite() {
     const e = speicher.verlauf.find((x) => x.eid === r.eid);
     if (!e) location.hash = '#/verlauf';
     else if (e.art === 'arbeit') { letzteSeite = null; location.replace(`#/arbeit/ergebnis/${e.eid}`); return; }
-    else if (e.art === 'aufgabe') await uebenSeite(e.id, e.stufe, { samen: e.samen, rueckblick: e });
+    else if (e.art === 'aufgabe') await uebenSeite(e.id, e.stufe, { samen: e.samen, rueckblick: e, art: e.aart || null });
     else { if (e.art === 'grafik') speicher.grafikZustand = JSON.parse(JSON.stringify(e.zustand)); else speicher.raumZustand = JSON.parse(JSON.stringify(e.zustand)); sichern(); letzteSeite = null; location.replace(`#/werkzeug/${e.art === 'grafik' ? 'grafik' : '3d'}`); return; }
   }
   werkzeugBetreten(r.seite);
@@ -965,3 +983,5 @@ async function init() {
 init().finally(() => window.Laden?.aus());   // Ladebildschirm vom Start (gemeinsam/laden.js)
 
 export { tex, mitFormeln };
+
+formelKopieren(document);

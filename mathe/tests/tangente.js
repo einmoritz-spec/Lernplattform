@@ -1,7 +1,7 @@
-import { neueAufgabe } from '../js/trainer/tangente/index.js';
+import { neueAufgabe, arten as ARTEN } from '../js/trainer/tangente/index.js';
 let fehler = 0, n = 0;
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 400; i++) {
-  const a = neueAufgabe(stufe), w = a.werte;
+for (const art of [undefined, ...(ARTEN || []).map((x) => x.id), 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 60 : 400); i++) {
+  const a = neueAufgabe(stufe, art), w = a.werte;
   const antw = { y0: { y: w.y0.text() }, abl: { a: w.d.toString() }, m: { m: w.m.text() }, n: { n: w.n.text() }, t: { t: `${w.m.text()}*x+(${w.n.text()})` }, normale: { g: `${w.mN.text()}*x+(${w.nN.text()})` }, xs: { x: w.xT.text() } };
   for (const k in antw) for (const f in antw[k]) antw[k][f] = antw[k][f].replace(/−/g, '-');
   const ctx = { antworten: {} }; let s;

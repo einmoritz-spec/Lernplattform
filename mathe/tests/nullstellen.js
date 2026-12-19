@@ -1,10 +1,10 @@
-import { neueAufgabe } from '../js/trainer/nullstellen/index.js';
+import { neueAufgabe, arten as ARTEN } from '../js/trainer/nullstellen/index.js';
 import { Polynom } from '../js/core/polynom.js';
 import { pq } from '../js/core/loesen.js';
 let fehler = 0, n = 0;
 const txt = (z) => z.text().replace(/−/g, '-');
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 600; i++) {
-  const a = neueAufgabe(stufe), p = a.poly, g = a.g;
+for (const art of [undefined, ...(ARTEN || []).map((x) => x.id), 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 60 : 600); i++) {
+  const a = neueAufgabe(stufe, art), p = a.poly, g = a.g;
   const ctx = { antworten: {} }; let s;
   while ((s = a.naechster(ctx))) {
     n++;

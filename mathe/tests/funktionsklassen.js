@@ -3,8 +3,8 @@ import { termPasst } from '../js/trainer/funktionsklassen/gemeinsam.js';
 let fehler = 0, n = 0;
 for (const id of ['potenzfunktionen', 'exponentialfunktionen', 'sinusfunktionen', 'umkehrfunktion', 'wurzel-log-funktionen']) {
   const m = await import(`../js/trainer/${id}/index.js`);
-  for (const s of m.stufen) for (let i = 0; i < 300; i++) {
-    const a = m.neueAufgabe(s); const ctx = { antworten: {} }; let st;
+  for (const art of [undefined, ...(m.arten || []).map((x) => x.id)]) for (const s of m.stufen) for (let i = 0; i < (art ? 80 : 300); i++) {
+    const a = m.neueAufgabe(s, art); const ctx = { antworten: {} }; let st;
     while ((st = a.naechster(ctx))) {
       n++;
       let ant;

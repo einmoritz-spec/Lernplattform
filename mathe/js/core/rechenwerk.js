@@ -138,7 +138,7 @@ export function einlesen(text) {
       const a = summe();
       if (ist(')')) p++; // fehlende schließende Klammer am Ende wird ergänzt
       else if (p < tok.length) throw fehler('Syntaxfehler');
-      return a;
+      return { ...a, klammer: (a.klammer || 0) + 1 }; // selbst gesetzte Klammer bleibt in der Anzeige sichtbar
     }
     throw fehler('Syntaxfehler');
   }
@@ -521,11 +521,17 @@ export function anzeige(res, { bruch = true, mitPi = false } = {}) {
 // ---------- Eingabe als Formel (LaTeX) ----------
 const RANG = { gl: 0, '+': 1, '-': 1, '*': 2, '/': 2, neg: 2, '^': 4 };
 const rangVon = (k) => (k.t === 'bin' ? RANG[k.o] : k.t === 'neg' ? RANG.neg : k.t === 'gl' ? 0 : 9);
-const kl = (k, min) => (rangVon(k) < min ? `\\left(${texVon(k)}\\right)` : texVon(k));
+const kl = (k, min) => (!k.klammer && rangVon(k) < min ? `\\left(${texVon(k)}\\right)` : texVon(k));
 const TRIG = { sin: '\\sin', cos: '\\cos', tan: '\\tan', sinh: '\\sinh', cosh: '\\cosh', tanh: '\\tanh', ln: '\\ln', lg: '\\lg', exp: '\\exp' };
 export const CURSOR = '\\htmlClass{tr-cursor}{\\vphantom{X}}';
 
+const ohneKlammer = (k) => (k.klammer ? { ...k, klammer: k.klammer - 1 } : k);
 export function texVon(k) {
+  let t = texRoh(k);
+  for (let i = 0; i < (k.klammer || 0); i++) t = `\\left(${t}\\right)`;
+  return t;
+}
+function texRoh(k) {
   switch (k.t) {
     case 'zahl': return (k.roh ?? String(k.f)).replace('.', '{,}');
     case 'konst': return k.n === 'pi' ? '\\pi' : '\\mathrm{e}';
@@ -538,10 +544,10 @@ export function texVon(k) {
       const { o, a, b } = k;
       if (o === '+') return `${texVon(a)} + ${kl(b, 1)}`;
       if (o === '-') return `${texVon(a)} - ${kl(b, 2)}`;
-      if (o === '/') return `\\dfrac{${texVon(a)}}{${texVon(b)}}`;
+      if (o === '/') return `\\dfrac{${texVon(ohneKlammer(a))}}{${texVon(ohneKlammer(b))}}`;
       if (o === '^') return `{${kl(a, 9)}}^{${texVon(b)}}`;
       if (o === '*') {
-        const cursor = (x) => x.t === 'var' && x.n === '‸';
+        const cursor = (x) => x.t === 'var' && x.n === '‸' && !x.klammer;
         if (k.still || cursor(a) || cursor(b)) return `${kl(a, 2)}${cursor(a) || cursor(b) ? '' : '\\,'}${kl(b, 3)}`;
         return `${kl(a, 2)} \\times ${kl(b, 3)}`;
       }

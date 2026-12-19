@@ -1,4 +1,5 @@
 import { compile, prettyHTML } from './parser.js';
+import { formelKopieren } from '../../../js/ui/kopieren.js';
 import { derivative, analyze } from './analysis.js';
 import { randomFunction, CATEGORIES, LEVELS } from './random.js';
 import { Plane, COLORS, cachesLeeren } from './graph.js';
@@ -1181,3 +1182,5 @@ if (false) {
   griff.addEventListener('pointerup', ende);
   griff.addEventListener('pointercancel', () => { zug = null; leiste.classList.remove('zieht'); leiste.style.transform = ''; });
 })();
+
+formelKopieren(document);

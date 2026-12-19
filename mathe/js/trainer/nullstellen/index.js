@@ -29,8 +29,23 @@ const TYPEN = {
   schwer: ['division', 'division', 'biquadratisch', 'ausklammern3', 'x2klammer'],
 };
 
-function erzeuge(stufe) {
-  const typ = wahl(TYPEN[stufe]);
+const ART_TYPEN = {
+  nullprodukt: ['produkt'],
+  formel: ['quadratisch'],
+  ausklammern: ['ausklammern2', 'ausklammern3', 'x2klammer'],
+  substitution: ['biquadratisch'],
+  division: ['division'],
+};
+export const arten = [
+  { id: 'nullprodukt', titel: 'Satz vom Nullprodukt' },
+  { id: 'formel', titel: 'Quadratische Gleichungen (pq/abc)' },
+  { id: 'ausklammern', titel: 'Ausklammern' },
+  { id: 'substitution', titel: 'Substitution' },
+  { id: 'division', titel: 'Polynomdivision' },
+];
+
+function erzeuge(stufe, art) {
+  const typ = wahl(ART_TYPEN[art] || TYPEN[stufe]);
   const a = stufe === 'leicht' ? wahl([1, 1, 2, -1]) : wahl([1, 2, -1, 0.5, 3, -2]);
   const ganz = () => nichtNull(-5, 5);
   if (typ === 'produkt') {
@@ -67,7 +82,7 @@ function erzeuge(stufe) {
   }
   if (typ === 'biquadratisch') {
     const z1 = wahl([1, 4, 9]), z2 = wahl([4, 9, 16, -1, -4, 2]);
-    if (z1 === z2) return erzeuge(stufe);
+    if (z1 === z2) return erzeuge(stufe, art);
     return { typ, poly: produktVon(new Polynom([-z1, 0, 1]), new Polynom([-z2, 0, 1])).mal(wahl([1, 1, 2, -1])), methoden: ['substitution'] };
   }
   // division: kubisch mit ganzzahliger Nullstelle, Rest quadratisch
@@ -78,8 +93,9 @@ function erzeuge(stufe) {
   return { typ, poly: produktVon(lin(r0), rest).mal(wahl([1, 1, 2, -1])), methoden: ['division'] };
 }
 
-export function neueAufgabe(stufe) {
-  const g = erzeuge(stufe);
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(Object.keys(ART_TYPEN));
+  const g = erzeuge(stufe, art);
   const p = g.poly;
   const loes = loesePolynom(p).loesungen;
   const fTex = g.tex || p.tex();

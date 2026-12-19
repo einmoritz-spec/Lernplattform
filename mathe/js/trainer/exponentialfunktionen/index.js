@@ -13,7 +13,14 @@ const VERLAUF = [
   { id: 'konstant', text: 'konstant' },
 ];
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'eigenschaften', titel: 'Eigenschaften am Term ablesen' },
+  { id: 'aufstellen', titel: 'Funktionsterm aufstellen' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'eigenschaften') return eigenschaften(stufe);
+  if (art === 'aufstellen') return aufstellen(stufe === 'leicht' ? 'mittel' : stufe);
+  if (art === 'mix') return Math.random() < 0.5 ? eigenschaften(stufe) : aufstellen(stufe === 'leicht' ? 'mittel' : stufe);
   return (stufe === 'leicht' || Math.random() < 0.5) ? eigenschaften(stufe) : aufstellen(stufe);
 }
 
