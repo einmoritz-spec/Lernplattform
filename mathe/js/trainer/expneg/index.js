@@ -1,12 +1,18 @@
 // Trainer: negative Exponenten und wissenschaftliche Schreibweise
-import { zufall, wahl } from '../gemeinsam.js';
+import { zufall, wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Zehnerpotenzen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 const dez = (v) => String(+v.toFixed(4)).replace('.', '{,}');
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'negativ', titel: 'Negative Exponenten' },
+  { id: 'wissenschaftlich', titel: 'Wissenschaftliche Schreibweise' },
+  { id: 'rechnen', titel: 'Rechnen mit Zehnerpotenzen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { negativ: 'leicht', wissenschaftlich: 'mittel', rechnen: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     const a = wahl([2, 3, 4, 5, 10]), n = zufall(2, a === 10 ? 4 : 3), p = wahl([[2, 3], [3, 4], [2, 5], [4, 3]]), m = zufall(2, 3);
     return folge({ text: 'Schreibe ohne negativen Exponenten.', tex: `${a}^{-${n}}\\quad\\text{und}\\quad \\left(\\frac{${p[0]}}{${p[1]}}\\right)^{-${m}}`, schritte: [

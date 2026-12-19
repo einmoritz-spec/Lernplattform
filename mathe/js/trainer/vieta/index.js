@@ -1,5 +1,5 @@
 // Trainer: Satz von Vieta
-import { zufall, nichtNull, mischen } from '../gemeinsam.js';
+import { zufall, nichtNull, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { polyTex, linf } from '../poly.js';
 
@@ -9,7 +9,13 @@ const regel = 'Vieta: Für \\(x^2 + px + q = 0\\) gilt \\(x_1 + x_2 = -p\\) und 
 
 function wurzeln() { let a, b; do { a = nichtNull(-9, 9); b = nichtNull(-9, 9); } while (a === b); return [Math.min(a, b), Math.max(a, b)]; }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'summe', titel: 'Summe und Produkt der Lösungen' },
+  { id: 'aufstellen', titel: 'Gleichung aufstellen, Linearfaktoren' },
+  { id: 'parameter', titel: 'Zweite Lösung und Parameter' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { summe: 'leicht', aufstellen: 'mittel', parameter: 'schwer' }, stufe));
   const [r1, r2] = wurzeln(), p = -(r1 + r2), q = r1 * r2, gl = `${polyTex([1, p, q])} = 0`;
   if (stufe === 'leicht') {
     return folge({ text: 'Löse mit dem Satz von Vieta.', tex: gl, schritte: [

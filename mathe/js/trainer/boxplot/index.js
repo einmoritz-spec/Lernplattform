@@ -1,7 +1,7 @@
 // Trainer: Kenngrößen und Boxplot
 
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, zahlWert, dezTex } from '../gemeinsam.js';
+import { wahl, zufall, zahlWert, dezTex, artZweig } from '../gemeinsam.js';
 
 export const titel = 'Boxplot';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -22,7 +22,13 @@ export function quartile(sortiert) {
   return { q1: median(sortiert.slice(0, h)), q2: median(sortiert), q3: median(sortiert.slice(n % 2 ? h + 1 : h)) };
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'kennwerte', titel: 'Median und Quartile' },
+  { id: 'streuung', titel: 'Mit Spannweite und Quartilsabstand' },
+  { id: 'mittel', titel: 'Boxplot und Mittelwert' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { kennwerte: 'leicht', streuung: 'mittel', mittel: 'schwer' }, stufe));
   const sz = wahl(SZENEN);
   const n = stufe === 'leicht' ? wahl([9, 11]) : stufe === 'mittel' ? wahl([10, 12]) : wahl([13, 15, 16]);
   const daten = Array.from({ length: n }, () => zufall(sz.min, sz.max));

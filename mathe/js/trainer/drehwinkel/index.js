@@ -1,5 +1,5 @@
 // Trainer: Drehung um beliebige Winkel (Drehmatrix mit Sinus und Kosinus)
-import { zufall, wahl, nichtNull } from '../gemeinsam.js';
+import { zufall, wahl, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { FARBEN } from '../../ui/grafik.js';
 
@@ -22,7 +22,13 @@ function bild(Z, P, Q, zeigeQ, g) {
   return { punkte, polygone, funktionen: [], mitte: { x: 0, y: 0 }, einheiten: { x: 2 * m, y: 2 * m } };
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'ursprung', titel: 'Drehung um den Ursprung' },
+  { id: 'kossin', titel: 'Mit Kosinus und Sinus' },
+  { id: 'zentrum', titel: 'Drehung um einen Punkt' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { ursprung: 'leicht', kossin: 'mittel', zentrum: 'schwer' }, stufe));
   const g = wahl([30, 45, 60]);
   const sg = stufe === 'schwer' ? wahl([1, -1]) : 1, w = g * sg;
   const cs = [Math.cos(rad(w)), Math.sin(rad(w))];

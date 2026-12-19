@@ -11,8 +11,8 @@ let fehler = 0, n = 0;
 const frac = (x) => { for (let d = 1; d <= 2000; d++) if (Math.abs(x * d - Math.round(x * d)) < 1e-9) return `${Math.round(x * d)}/${d}`; return String(+x.toFixed(4)).replace('.', ','); };
 const ausTex = (t) => t.replace(/^.*= /, '').replace(/\\\)$/, '').replace(/\^\{(\d+)\}/g, '^$1').replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, '($1)/($2)').replace(/\\left\(|\\right\)/g, '').replace(/\s/g, '');
 const tt = (b) => b.text().replace('−', '-');
-for (const [name, f] of Object.entries({ rat, wur, bt, kr, lp, bd, st, pa, bp })) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 300; i++) {
-  const a = f(stufe), w = a.werte; const ctx = { antworten: {} }; let s, j = 0;
+for (const [name, f] of Object.entries({ rat, wur, bt, kr, lp, bd, st, pa, bp })) for (const art of [undefined, 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 100 : 300); i++) {
+  const a = f(stufe, art), w = a.werte; const ctx = { antworten: {} }; let s, j = 0;
   while ((s = a.naechster(ctx))) {
     n++;
     let antw;

@@ -54,7 +54,14 @@ function rueckwaerts() {
   });
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'ergaenzung', titel: 'Quadratische Ergänzung → Scheitelform' },
+  { id: 'rueckwaerts', titel: 'Scheitelform → Normalform' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = Math.random() < 0.5 ? 'ergaenzung' : 'rueckwaerts';
+  if (art === 'rueckwaerts') return rueckwaerts();
+  if (art === 'ergaenzung') return vorwaerts(stufe);
   if (stufe === 'schwer' && Math.random() < 0.5) return rueckwaerts();
   return vorwaerts(stufe);
 }

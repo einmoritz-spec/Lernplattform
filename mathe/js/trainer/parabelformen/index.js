@@ -1,5 +1,5 @@
 // Trainer: Formen der Parabelgleichung, Parabel durch drei Punkte, Extremwertaufgaben
-import { wahl, zufall, nichtNull } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { polyTex, linf } from '../poly.js';
 import { FARBEN } from '../../ui/grafik.js';
@@ -7,7 +7,13 @@ import { FARBEN } from '../../ui/grafik.js';
 export const titel = 'Parabeln: Formen, drei Punkte, Extremwerte';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'nullstellen', titel: 'Aus Nullstellen: Normalform und Scheitel' },
+  { id: 'dreipunkte', titel: 'Parabel durch drei Punkte' },
+  { id: 'extremwert', titel: 'Größte Fläche (Sachaufgabe)' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { nullstellen: 'leicht', dreipunkte: 'mittel', extremwert: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     const a = wahl([1, 1, 2, -1, -2, 3]); let r1 = nichtNull(-6, 6), r2; do r2 = zufall(-6, 6); while (r2 === r1);
     [r1, r2] = [Math.min(r1, r2), Math.max(r1, r2)];

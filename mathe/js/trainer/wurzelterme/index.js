@@ -1,5 +1,5 @@
 // Trainer: n-te Wurzeln, Nenner rational machen, Heron-Verfahren
-import { wahl, zufall, mischen } from '../gemeinsam.js';
+import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Wurzeln: n-te Wurzel, Nenner rational, Heron';
@@ -9,7 +9,13 @@ const dez = (v) => String(r4(v)).replace('.', '{,}');
 
 const pot = (v, e) => (e === 1 ? v : `${v}^{${e}}`);
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'nwurzel', titel: 'n-te Wurzeln und Potenzen' },
+  { id: 'rational', titel: 'Nenner rational machen' },
+  { id: 'heron', titel: 'Heron-Verfahren' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { nwurzel: 'leicht', rational: 'mittel', heron: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     const [n, b] = wahl([[3, 2], [3, 3], [3, 4], [3, 5], [4, 2], [4, 3], [5, 2], [3, 10], [6, 2], [3, 6], [3, 7], [3, 8], [3, 9], [4, 4], [4, 5], [4, 10], [5, 3], [6, 3], [5, 10], [4, 6]]), a = b ** n;
     const [z, m] = wahl([[2, 3], [3, 4], [1, 5], [2, 5], [3, 2], [1, 2], [1, 3], [5, 2], [2, 7], [3, 5], [4, 3], [5, 3], [1, 4], [7, 2]]), v = wahl(['x', 'x', 'a', 't', 'z']);

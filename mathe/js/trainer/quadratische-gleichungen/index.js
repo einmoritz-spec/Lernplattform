@@ -51,8 +51,17 @@ function pruefeMenge(antwort, loes, extra = () => null) {
   return r;
 }
 
-export function neueAufgabe(stufe) {
-  const { typ, poly, links, rechts } = erzeuge(stufe);
+export const arten = [
+  { id: 'rein', titel: 'Reinquadratisch' },
+  { id: 'ausklammern', titel: 'Ausklammern' },
+  { id: 'normal', titel: 'Normalform (pq-Formel)' },
+  { id: 'allgemein', titel: 'Allgemeine Form (abc-Formel)' },
+  { id: 'umstellen', titel: 'Erst umstellen' },
+  { id: 'biquadratisch', titel: 'Biquadratisch (Substitution)' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = arten[Math.floor(Math.random() * arten.length)].id;
+  const { typ, poly, links, rechts } = erzeuge(stufe, art);
   const p = poly;                         // Gleichung p(x) = 0
   const loes = loesePolynom(p).loesungen;
   const a = p.leit;

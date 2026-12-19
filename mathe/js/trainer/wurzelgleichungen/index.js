@@ -1,5 +1,5 @@
 // Trainer: Wurzelgleichungen – quadrieren, lösen, Probe
-import { zufall, wahl } from '../gemeinsam.js';
+import { zufall, wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { vz, polyTex } from '../poly.js';
 
@@ -8,7 +8,13 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const tipp = 'Wurzel allein stellen, dann beide Seiten quadrieren.';
 const PROBE = [{ id: 'j', text: 'ja, Probe stimmt' }, { id: 'n', text: 'nein, Scheinlösung' }];
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'einfach', titel: 'Wurzel steht schon allein' },
+  { id: 'allein', titel: 'Wurzel erst allein stellen' },
+  { id: 'quadratisch', titel: 'Mit quadratischer Gleichung und Probe' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { einfach: 'leicht', allein: 'mittel', quadratisch: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     const a = zufall(-9, 12), b = zufall(2, 9), x = b * b - a;
     return folge({ text: 'Löse die Wurzelgleichung.', tex: `\\sqrt{x ${vz(a)}} = ${b}`, schritte: [
