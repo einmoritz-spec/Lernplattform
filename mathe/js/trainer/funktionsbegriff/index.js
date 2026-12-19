@@ -1,5 +1,5 @@
 // Trainer: Eigenschaften von Funktionen – Funktionswerte, Definitions- und Wertemenge, Symmetrie
-import { zufall, wahl, nichtNull, mischen } from '../gemeinsam.js';
+import { zufall, wahl, nichtNull, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt, fak, vz } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Eigenschaften von Funktionen';
@@ -8,7 +8,13 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 // typische Fehlwerte, die nicht dem Sollwert entsprechen dürfen
 const nur = (soll, liste) => liste.filter((f) => f.werte.every((v) => Number.isFinite(v)) && f.werte.some((v, i) => Math.abs(v - soll[i]) > 0.02));
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'werte', titel: 'Funktionswerte und Umkehrfrage' },
+  { id: 'mengen', titel: 'Definitions- und Wertemenge' },
+  { id: 'symmetrie', titel: 'Symmetrie' },
+];
+export function neueAufgabe(stufe, aart) {
+  ({ stufe } = artZweig(aart, { werte: 'leicht', mengen: 'mittel', symmetrie: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     const a = nichtNull(-3, 3), b = zufall(-6, 6), p = zufall(-3, 4), q = zufall(1, 4), x0 = zufall(1, 4);
     const f = (x) => a * x * x + b, c = f(x0);

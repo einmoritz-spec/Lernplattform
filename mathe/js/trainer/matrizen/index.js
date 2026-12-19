@@ -1,5 +1,5 @@
 // Trainer: Matrizen – Addition, Multiplikation, Matrix mal Vektor, Inverse
-import { zufall, nichtNull } from '../gemeinsam.js';
+import { zufall, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Matrizen';
@@ -10,7 +10,13 @@ const mul = (A, B) => A.map((r) => B[0].map((_, j) => r.reduce((s, v, k) => s + 
 const felder4 = (C, n = 'c') => [[0, 0], [0, 1], [1, 0], [1, 1]].map(([i, j]) => ({ label: `${n}_{${i + 1}${j + 1}} =`, soll: C[i][j] }));
 const k = (v) => (v < 0 ? `(${v})` : v);
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'addition', titel: 'Vielfaches und Summe' },
+  { id: 'produkt', titel: 'Matrizenprodukt' },
+  { id: 'inverse', titel: 'Determinante und Inverse' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { addition: 'leicht', produkt: 'mittel', inverse: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     const A = zuf(), B = zuf(), r = nichtNull(-3, 3), C = A.map((z, i) => z.map((v, j) => r * v + B[i][j]));
     return folge({ text: 'Berechne die Matrix.', tex: `${r} \\cdot ${M(A)} + ${M(B)}`, schritte: [

@@ -1,5 +1,5 @@
 // Trainer: Strecken teilen – Mittelpunkt, Teilungspunkt, Schwerpunkt
-import { zufall, nichtNull } from '../gemeinsam.js';
+import { zufall, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Strecken teilen';
@@ -7,7 +7,13 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const P = (n, p) => `${n}(${p[0]}\\mid ${p[1]})`;
 const vt = (u) => `\\begin{pmatrix} ${u.join(' \\\\ ')} \\end{pmatrix}`;
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'mitte', titel: 'Mittelpunkt' },
+  { id: 'teilung', titel: 'Teilungspunkt' },
+  { id: 'schwerpunkt', titel: 'Schwerpunkt' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { mitte: 'leicht', teilung: 'mittel', schwerpunkt: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     const A = [zufall(-6, 6), zufall(-6, 6)];
     const B = [A[0] + 2 * nichtNull(-4, 5), A[1] + 2 * zufall(-4, 5)];

@@ -1,5 +1,5 @@
 // Trainer: Beschränktes Wachstum (rekursiv und explizit)
-import { wahl, zufall } from '../gemeinsam.js';
+import { wahl, zufall, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Beschränktes Wachstum';
@@ -11,7 +11,13 @@ const d = (v) => String(r2(v)).replace('.', '{,}');
 const regel = '\\(B(n+1) = B(n) + c\\cdot\\big(S - B(n)\\big)\\) – der Zuwachs ist ein fester Anteil des Restes bis zur Schranke \\(S\\).';
 const KONTEXT = [['Ein Getränk erwärmt sich im Raum', '°C'], ['Eine Pflanze wächst', 'cm'], ['Ein Gerücht verbreitet sich unter Schülern (Anzahl)', '']];
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'rekursiv', titel: 'Schritt für Schritt (rekursiv)' },
+  { id: 'konstante', titel: 'Wachstumskonstante und Grenze' },
+  { id: 'explizit', titel: 'Explizite Formel' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { rekursiv: 'leicht', konstante: 'mittel', explizit: 'schwer' }, stufe));
   const [txt, e] = wahl(KONTEXT), S = wahl([20, 25, 40, 60, 100, 200]), B0 = wahl([0, 2, 4, 5, 10].filter((x) => x < S / 2)), c = wahl([0.1, 0.2, 0.25, 0.3, 0.4, 0.5]);
   const B1 = B0 + c * (S - B0), B2 = B1 + c * (S - B1), ein = e ? `\\text{ ${e}}` : '';
   const geg = `S = ${S},\\quad B(0) = ${B0},\\quad c = ${String(c).replace('.', '{,}')}`;

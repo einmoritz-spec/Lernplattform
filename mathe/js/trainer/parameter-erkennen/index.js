@@ -30,8 +30,8 @@ const STUFEN = {
   schwer: ['quadratisch', 'kubisch', 'exp', 'sin', 'sin', 'log', 'wurzel'],
 };
 
-function erzeuge(stufe) {
-  const k = wahl(STUFEN[stufe]);
+function erzeuge(stufe, art) {
+  const k = ARTKLASSEN[art] ? art : wahl(STUFEN[stufe]);
   const leicht = stufe === 'leicht';
   const c = leicht && Math.random() < 0.5 ? 0 : zufall(-3, 3);
   const d = zufall(-3, 3);
@@ -78,8 +78,11 @@ function erzeuge(stufe) {
   return g;
 }
 
-export function neueAufgabe(stufe) {
-  const g = erzeuge(stufe);
+const ARTKLASSEN = { quadratisch: 'Quadratische Funktionen', kubisch: 'Kubische Funktionen', wurzel: 'Wurzelfunktionen', exp: 'Exponentialfunktionen', log: 'Logarithmusfunktionen', sin: 'Sinusfunktionen' };
+export const arten = Object.entries(ARTKLASSEN).map(([id, titel]) => ({ id, titel }));
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(Object.keys(ARTKLASSEN));
+  const g = erzeuge(stufe, art);
   const k = g.klasse;
   const fertig = [];
   const optionen = Object.entries(KLASSEN).map(([id, v]) => ({ id, text: v.text }));

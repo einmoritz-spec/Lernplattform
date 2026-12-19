@@ -1,5 +1,5 @@
 // Trainer: Gebrochenrationale Funktionen – Definitionslücke, Nullstelle, Asymptoten, hebbare Lücke
-import { zufall, wahl, nichtNull } from '../gemeinsam.js';
+import { zufall, wahl, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt, fak, vz } from '../funktionsklassen/gemeinsam.js';
 import { polyTex } from '../poly.js';
 
@@ -7,7 +7,13 @@ export const titel = 'Gebrochenrationale Funktionen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 const lin = (a, b) => `${fak(a)}x${b === 0 ? '' : vz(b)}`;
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'asymptoten', titel: 'Lücke, Nullstelle, Asymptoten' },
+  { id: 'luecke', titel: 'Hebbare Lücke' },
+  { id: 'schraeg', titel: 'Schräge Asymptote' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { asymptoten: 'leicht', luecke: 'mittel', schraeg: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     let a, b;
     do { a = nichtNull(-5, 5); b = nichtNull(-5, 5); } while (a === b);

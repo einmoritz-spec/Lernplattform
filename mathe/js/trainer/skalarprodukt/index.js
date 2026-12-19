@@ -1,6 +1,6 @@
 // Trainer: Skalarprodukt – Berechnung, Orthogonalität, Winkel, Parameter
 
-import { wahl, zufall, nichtNull, mischen } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Skalarprodukt und Winkel';
@@ -22,7 +22,13 @@ function winkelPaar() {
 const wSchritt = (w) => auswahlSchritt({ id: 'w', titel: 'Winkel', frage: 'Wie groß ist der Winkel \\(\\varphi\\) zwischen den Vektoren?', optionen: WINKEL.map((x) => ({ id: String(x), text: `\\(${x}^\\circ\\)` })), soll: String(w), tipps: ['\\(\\cos\\varphi = \\frac{\\vec{u} \\cdot \\vec{v}}{|\\vec{u}| \\cdot |\\vec{v}|}\\); typische Werte: \\(\\cos 45^\\circ \\approx 0{,}71\\), \\(\\cos 60^\\circ = 0{,}5\\), \\(\\cos 90^\\circ = 0\\).', 'Negatives Skalarprodukt heißt: Der Winkel ist stumpf (über \\(90^\\circ\\)).'], loesung: `\\(\\varphi = ${w}^\\circ\\)` });
 const dotSchritt = (u, v) => zahlSchritt({ id: 'sp', titel: 'Skalarprodukt', frage: 'Berechne \\(\\vec{u} \\cdot \\vec{v}\\).', felder: [{ label: '\\vec{u} \\cdot \\vec{v} =', soll: skalar(u, v) }], tipps: ['Komponentenweise multiplizieren, dann addieren: \\(u_1v_1 + u_2v_2 + u_3v_3\\).', `\\(${rechnung(u, v)}\\)`], loesung: `\\(${rechnung(u, v)} = ${skalar(u, v)}\\)` });
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'winkel', titel: 'Winkel zwischen Vektoren' },
+  { id: 'orthogonal', titel: 'Orthogonalität prüfen' },
+  { id: 'parameter', titel: 'Parameter und rechter Winkel' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { winkel: 'leicht', orthogonal: 'mittel', parameter: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     const orth = Math.random() < 0.5;
     let u = vec(), v = vec();
