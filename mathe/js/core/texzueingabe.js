@@ -30,6 +30,7 @@ export function texZuEingabe(tex) {
     .replace(/\{,\}/g, ',');
   if (/\\(text|mathbb|begin|end|in|notin|Rightarrow|Leftrightarrow|approx|pm|mp|infty|sum|int|lim|vec|overline)(?![a-zA-Z])/.test(s)) return null;
   // Brüche und Wurzeln von innen nach außen auflösen
+  s = s.replace(/\\sqrt\[(\d+)\]\{/g, '\\sqrt{$1;');
   for (let runde = 0; runde < 60; runde++) {
     const m = /\\[dt]?frac\{/.exec(s) || /\\sqrt\{/.exec(s) || /\\log_\{/.exec(s);
     if (!m) break;
@@ -46,7 +47,8 @@ export function texZuEingabe(tex) {
     } else if (m[0].includes('sqrt')) {
       const a = klammerInhalt(s, start + m[0].length - 1);
       if (!a) return null;
-      s = `${s.slice(0, start)}sqrt(${a[0]})${s.slice(a[1])}`;
+      const n = /^(\d+);/.exec(a[0]);
+      s = `${s.slice(0, start)}${n ? `sqrt_${n[1]}(${a[0].slice(n[0].length)})` : `sqrt(${a[0]})`}${s.slice(a[1])}`;
     } else {
       const a = klammerInhalt(s, start + m[0].length - 1);
       if (!a) return null;

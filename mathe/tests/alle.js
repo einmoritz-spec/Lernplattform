@@ -6,6 +6,8 @@ import './loeser2.js';
 import './loeser3.js';
 import './loeser4.js';
 import './loeser5.js';
+import './potenzterm.js';
+import './loeser6.js';
 import './arbeit.js';
 import './neue-trainer.js';
 import './diagnose.js';

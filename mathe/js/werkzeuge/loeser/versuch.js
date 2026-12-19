@@ -7,6 +7,7 @@ import { texZuEingabe } from '../../core/texzueingabe.js';
 import { loeseGleichung, standardZiel } from './gleichung.js';
 import { vereinfache } from './vereinfachen.js';
 import { vereinfacheBruchterm } from './bruchterm.js';
+import { vereinfachePotenzterm, brauchtPotenzterm } from './potenzterm.js';
 import { diagnose } from './fehler.js';
 
 const fast = (a, b) => Math.abs(a - b) < 1e-7 * Math.max(1, Math.abs(a), Math.abs(b));
@@ -97,7 +98,13 @@ export function pruefe(aufgabe, vorher, eingabe, opt = {}) {
     if (pa && pb) gleich = pa.gleich(pb);
     else {
       const vs = [...new Set([...echteVariablen(A), ...echteVariablen(B)])];
-      gleich = [0.37, 1.73, -2.41, 3.9].every((x) => { const env = Object.fromEntries(vs.map((v, i) => [v, x + i * 0.61])); const a = wertZahl(A, env), b = wertZahl(B, env); return (!Number.isFinite(a) && !Number.isFinite(b)) || fast(a, b); });
+      let verglichen = 0;
+      gleich = [0.37, 1.73, -2.41, 3.9, 0.83].every((x) => {
+        const env = Object.fromEntries(vs.map((v, i) => [v, x + i * 0.61])); const a = wertZahl(A, env), b = wertZahl(B, env);
+        if (!Number.isFinite(a) && brauchtPotenzterm(A)) return true; // z. B. √x für negative x nicht definiert
+        verglichen++;
+        return (!Number.isFinite(a) && !Number.isFinite(b)) || fast(a, b);
+      }) && verglichen >= 2;
     }
     if (!gleich) {
       const vs = echteVariablen(A);
@@ -111,6 +118,13 @@ export function pruefe(aufgabe, vorher, eingabe, opt = {}) {
         const ref = vereinfacheBruchterm(A).tex.split('=').map((x) => x.replace(/\s/g, ''));
         fertig = ref.includes(tex(B).replace(/\s/g, ''));
       } catch { fertig = false; }
+    }
+    if (!(pa && pb) && (brauchtPotenzterm(A) || brauchtPotenzterm(B) || nennerMitVariable(A).length)) {
+      try {
+        const ziel = vereinfachePotenzterm(A).ergebnisTex.replace(/\s/g, '');
+        const rb = vereinfachePotenzterm(B);
+        fertig = fertig || tex(B).replace(/\s/g, '') === ziel || (!rb.geaendert && rb.ergebnisTex.replace(/\s/g, '') === ziel);
+      } catch { /* bleibt */ }
     }
     if (pa && pb) { const ziel = tex(ausPoly(pa)); fertig = tex(B) === ziel || (tex(B).replace(/\s/g, '').length <= ziel.replace(/\s/g, '').length && !/\\left\(/.test(tex(B)) && pb.terme.length === pa.terme.length); }
     return { ok: true, fertig, meldung: fertig ? 'Fertig vereinfacht!' : 'Richtig umgeformt.' };
@@ -331,7 +345,11 @@ export function naechsterSchritt(text, opt = {}, aufgabe = null) {
   if (teileT.length === 1) {
     const B = einlesen(teileT[0]);
     aktuellTex = tex(B);
-    if (B.t !== 'gl') schritte = nennerMitVariable(B).length ? vereinfacheBruchterm(B).schritte.slice(1) : vereinfache(B).schritte;
+    if (B.t !== 'gl') {
+      if (brauchtPotenzterm(B)) schritte = vereinfachePotenzterm(B).schritte.slice(1);
+      else if (nennerMitVariable(B).length) { try { schritte = vereinfacheBruchterm(B).schritte.slice(1); } catch { schritte = vereinfachePotenzterm(B).schritte.slice(1); } }
+      else schritte = vereinfache(B).schritte;
+    }
     else { r = loeseGleichung(B, { ...opt, bereich: 'intervall' }); schritte = r.schritte.slice(1); }
   } else if (aufgabe) {
     // mehrere Teilgleichungen: jede einzeln weiterführen

@@ -24,6 +24,7 @@ export const GLEICHUNG_SYMBOLE = [
   { z: '^', t: 'x^{n}', ein: '^' },
   { z: '/', t: '\\tfrac{a}{b}', ein: '/' },
   { z: '√', t: '\\sqrt{\\,}', ein: 'sqrt(' },
+  { z: '∛', t: '\\sqrt[3]{\\,}', ein: 'root(3, ' },
   { z: '(', t: '(', ein: '(' },
   { z: ')', t: ')', ein: ')' },
   { z: '=', t: '=', ein: ' = ' },
