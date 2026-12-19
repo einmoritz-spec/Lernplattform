@@ -24,6 +24,13 @@
 .lps-schalter input:checked+i::after{transform:translateX(17px)}
 .lps-warn{margin:6px 0 14px;color:var(--lps-grau);font-size:13.5px}
 .lps-fuss{margin:8px 0 0;padding-top:12px;border-top:1px solid var(--lps-linie);color:var(--lps-grau);font-size:12.5px}
+.lps-pw{display:flex;align-items:center;gap:8px;height:42px;margin:4px 0 14px;padding:0 6px 0 12px;border-radius:10px;background:var(--lps-f);color:var(--lps-grau)}
+.lps-pw:focus-within{box-shadow:0 0 0 2px var(--lps-a)}
+.lps-pw>svg,.lps-auge svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lps-pw input{flex:1;min-width:0;height:100%;border:0;background:none;font:inherit;font-size:15px;color:var(--lps-ink);outline:none}
+.lps-auge{border:0;background:none;color:inherit;width:32px;height:32px;border-radius:8px;display:grid;place-items:center;cursor:pointer}
+.lps-auge:hover{color:var(--lps-ink)}
+.lps-fehler{margin:-6px 0 12px;color:#c2410c;font-size:13px}
 html.gs-dunkel .lps-schalter i{background:#4a4f57}
 /* Handy: von unten als Blatt, Knöpfe unter den Text */
 @media (max-width:640px){
@@ -33,4 +40,6 @@ html.gs-dunkel .lps-schalter i{background:#4a4f57}
   .lps-zeile .lps-knoepfe{width:100%}
   .lps-zeile .lps-knoepfe .lps-k{flex:1;justify-content:center;height:40px}
   .lps-zeile:has(.lps-schalter) {flex-wrap:nowrap}
+  .lps-ende .lps-k{flex:1;justify-content:center;height:42px}
+  .lps-pw input{font-size:16px}
 }
