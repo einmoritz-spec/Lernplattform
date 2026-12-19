@@ -300,6 +300,12 @@ body.kw-voll .n3 .kw-a-karte svg{width:min(46cqh,22cqw)}
 .kw-a-leer{color:var(--hell);font-size:20px;font-weight:700}
 .kw-a-auftrag{max-width:min(1100px,92%);text-align:center;font:700 clamp(22px,2.6cqw,44px)/1.3 Andika,Nunito,sans-serif;outline:none;padding:6px 16px;border-radius:14px;min-height:1.3em;min-width:8em}
 .kw-a-auftrag:empty::before{content:attr(data-leer);color:var(--hell);font-weight:600}
+.kw-a-titel{max-width:min(1100px,92%);text-align:center;font:800 clamp(18px,2.1cqw,36px)/1.2 Nunito,sans-serif;color:var(--akzent);outline:none;padding:3px 16px;border-radius:12px;min-height:1.2em;min-width:6em}
+.kw-a-titel:empty::before{content:attr(data-leer);color:var(--hell);font-weight:600}
+.kw-a-titel:hover{background:color-mix(in srgb,var(--karte) 60%,transparent)}
+.kw-a-titel:focus{background:var(--karte);box-shadow:0 0 0 2px var(--akzent-hell)}
+body.kw-voll .kw-a-titel:empty::before{opacity:0;transition:opacity .15s}
+body.kw-voll .kw-a-titel:empty:hover::before,body.kw-voll .kw-a-titel:empty:focus::before{opacity:1}
 .kw-a-auftrag:hover{background:color-mix(in srgb,var(--karte) 60%,transparent)}
 .kw-a-auftrag:focus{background:var(--karte);box-shadow:0 0 0 2px var(--akzent-hell)}
 body.kw-voll .kw-a-auftrag:empty{visibility:hidden}
@@ -1229,3 +1235,4 @@ body.kw-stift-an .kw-t-rahmen{display:none}
 .kw-timer.greifbar .kw-t-rahmen>*{pointer-events:auto}
 .kw-timer.greifbar .kw-t-uhr{cursor:move}
 .kw-tm-lage{align-self:flex-start}
+.kw-feld .kw-a-titel{margin-top:clamp(0px,5cqh,34px)}

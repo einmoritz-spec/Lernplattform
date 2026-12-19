@@ -53,7 +53,7 @@
         <div class="pl-meta">
           <button class="pl-thema ${t ? "da" : ""}" id="peThema">${IC.buch}${t ? `<span><small>${esc(FACHNAME[t.fach])}</small>${esc(t.titel)}</span>` : "<span>Thema wählen</span>"}${IC.zu}</button>
           ${t ? "" : `<button class="pl-mchip ${fach ? "" : "leer"}" id="peFach" data-l="Fach"><span>${esc(FACHNAME[fach] || "Fach wählen")}</span>${IC.zu}</button>`}
-          <button class="pl-mchip" id="peKlasse" data-l="Klasse"><span>${esc((e.kl && window.PlanKlassen?.fuer(e.kl)?.name) || (e.klasse ? "Klasse " + e.klasse : "Klasse wählen"))}</span>${IC.zu}</button>
+          <button class="pl-mchip" id="peKlasse" data-l="Klasse"><span>${esc((e.kl && window.PlanKlassen?.fuer(e.kl)?.name) || (e.klasse ? (window.PlanKlassen?.anzeige(e, true) || "Klasse " + e.klasse) : "Klasse wählen"))}</span>${IC.zu}</button>
           ${zr ? `<a class="pl-mchip pe-zr" href="#/gestalten/jahr" data-tip="Aus dem Jahresplan">${IC.tabelle}<span>${esc(zr)}</span></a>` : `<label class="pl-mchip pe-zr-in" data-l="Zeitraum">${IC.tabelle}<input id="peZeit" value="${esc(e.zeitraum)}" placeholder="Zeitraum, z. B. Januar"></label>`}
         </div>
       </div>
@@ -188,7 +188,7 @@
     const kl = X.klafki.fragen.filter(([id]) => e.klafki?.[id]?.text);
     const pv = FAECHER.includes(fach) ? X.perspektiven.liste.filter(([k]) => e.perspektiven?.[k]) : [];
     L().druckeHtml(`<div class="pl-u" style="--f:var(--${fach})">
-      <header class="pl-u-kopf"><div class="pl-u-ober">${esc(["Unterrichtseinheit", FACHNAME[fach] || "", e.klasse ? "Klasse " + e.klasse : "", e.zeitraum].filter(Boolean).join(" · "))}</div><h1>${esc(e.titel || t?.titel || "Unterrichtseinheit")}</h1></header>
+      <header class="pl-u-kopf"><div class="pl-u-ober">${esc(["Unterrichtseinheit", FACHNAME[fach] || "", e.klasse ? (window.PlanKlassen?.anzeige(e, true) || "Klasse " + e.klasse) : "", e.zeitraum].filter(Boolean).join(" · "))}</div><h1>${esc(e.titel || t?.titel || "Unterrichtseinheit")}</h1></header>
       ${st.length ? `<section class="pl-u-k"><h2>Unterrichtseinheit</h2><table class="pl-d-verlauf pl-u-st"><thead><tr><th>Stunde</th><th>Thema und Funktion</th></tr></thead><tbody>${st.map((p, i) => `<tr${e.pruefung === p.id ? ' class="pr"' : ""}><td>${i + 1}. Stunde${p.datum ? "<br>" + esc(kurzDatum(p.datum)) : ""}</td><td>${e.pruefung === p.id ? "<b>" : ""}${esc([p.titel || themaVon(p)?.titel || "", p.funktion].filter(Boolean).join(" – "))}${e.pruefung === p.id ? "</b>" : ""}</td></tr>`).join("")}</tbody></table></section>` : ""}
       ${kl.length ? `<section class="pl-u-k"><h2>Didaktische Reduktion</h2><dl class="pl-u-dl">${kl.map(([id, n]) => `<dt>${esc(n)}</dt><dd>${esc(e.klafki[id].text)}</dd>`).join("")}</dl></section>` : ""}
       ${pv.length ? `<section class="pl-u-k"><h2>Mehrperspektivität</h2><dl class="pl-u-dl">${pv.map(([k, n]) => `<dt>${esc(n)}</dt><dd>${esc(e.perspektiven[k])}</dd>`).join("")}</dl></section>` : ""}
@@ -302,7 +302,7 @@
       }
     };
     L().druckeHtml(`<div class="pl-u" style="--f:var(--${fach})">
-      <header class="pl-u-kopf"><div class="pl-u-ober">${esc(["Unterrichtseinheit", FACHNAME[fach] || "", e.klasse ? "Klasse " + e.klasse : "", e.zeitraum].filter(Boolean).join(" · "))}</div>
+      <header class="pl-u-kopf"><div class="pl-u-ober">${esc(["Unterrichtseinheit", FACHNAME[fach] || "", e.klasse ? (window.PlanKlassen?.anzeige(e, true) || "Klasse " + e.klasse) : "", e.zeitraum].filter(Boolean).join(" · "))}</div>
         <h1>${esc(e.titel || t?.titel || "Unterrichtseinheit")}</h1>
         <div class="pl-u-meta">${esc([t && e.titel ? t.titel : "", stunden.length ? stunden.length + (stunden.length === 1 ? " Stunde" : " Stunden") : ""].filter(Boolean).join(" · "))}</div></header>
       ${G.phasen.map(ph => { const teile = ph.felder.map(f => kasten(f.name, inhalt(f))).join(""); return teile ? `<div class="pl-u-phase"><div class="pl-u-ph">${ph.nr} · ${esc(ph.name)}</div>${teile}</div>` : ""; }).join("")}

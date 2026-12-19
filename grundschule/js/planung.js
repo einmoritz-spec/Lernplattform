@@ -79,13 +79,13 @@
     const karteStunde = p => { const t = themaVon(p), e = einheitVon(p); return `
         <a class="pl-karte" href="#/gestalten/planung/${p.id}" style="--f:var(--${t?.fach || "zs-fm"})">
           <b>${esc(p.titel || t?.titel || "Ohne Titel")}</b>
-          <span>${[t && p.titel ? t.titel : "", p.klasse ? "Kl. " + p.klasse : "", p.dauer + " Min."].filter(Boolean).map(esc).join(" · ")}</span>
+          <span>${[t && p.titel ? t.titel : "", window.PlanKlassen?.anzeige(p) || (p.klasse ? "Kl. " + p.klasse : ""), p.dauer + " Min."].filter(Boolean).map(esc).join(" · ")}</span>
           <small>${esc(datumDe(p.datum))}${e ? ` · <i class="pl-k-einheit">${IC.einheit}${esc(e.titel || themaVon(e)?.titel || "Einheit")}</i>` : ""}${reflektiert(p) ? ` · <i class="pl-k-ref">reflektiert</i>` : ""}</small>
           <span class="pl-karte-k"><button data-kopie="${p.id}" data-tip="Kopie anlegen">${IC.kopie}</button><button data-weg="${p.id}" data-tip="Löschen">${IC.muell}</button></span></a>`; };
     const karteEinheit = e => { const t = themaVon(e), n = (e.stunden || []).filter(fuer).length; return `
         <a class="pl-karte pl-karte-e" href="#/gestalten/planung/${e.id}" style="--f:var(--${t?.fach || e.fach || "sachunterricht"})">
           <b>${esc(e.titel || t?.titel || "Neue Einheit")}</b>
-          <span>${[FACHNAME[t?.fach || e.fach] || "", e.klasse ? "Kl. " + e.klasse : "", n + (n === 1 ? " Stunde" : " Stunden")].filter(Boolean).map(esc).join(" · ")}</span>
+          <span>${[FACHNAME[t?.fach || e.fach] || "", window.PlanKlassen?.anzeige(e) || (e.klasse ? "Kl. " + e.klasse : ""), n + (n === 1 ? " Stunde" : " Stunden")].filter(Boolean).map(esc).join(" · ")}</span>
           <small>${IC.einheit}Einheit${e.zeitraum ? " · " + esc(e.zeitraum) : ""}</small>
           <span class="pl-karte-k"><button data-weg="${e.id}" data-tip="Löschen">${IC.muell}</button></span></a>`; };
     el.innerHTML = `<div class="seite pl-ueber">
@@ -179,7 +179,7 @@
         <div class="pl-meta">
           <button class="pl-thema ${t ? "da" : ""}" id="plThema">${IC.buch}${t ? `<span><small>${esc(FACHNAME[t.fach] || t.fach)}</small>${esc(t.titel)}</span>` : "<span>Thema wählen</span>"}${IC.zu}</button>
           ${t ? "" : `<button class="pl-mchip ${fachP ? "" : "leer"}" id="plFach" data-l="Fach"><span>${esc(FACHNAME[fachP] || "Fach wählen")}</span>${IC.zu}</button>`}
-          <button class="pl-mchip" id="plKlasse" data-l="Klasse"><span>${esc(kl ? kl.name : p.klasse ? "Klasse " + p.klasse : "Klasse wählen")}</span>${IC.zu}</button>
+          <button class="pl-mchip" id="plKlasse" data-l="Klasse"><span>${esc(kl ? kl.name : p.klasse ? (window.PlanKlassen?.anzeige(p, true) || "Klasse " + p.klasse) : "Klasse wählen")}</span>${IC.zu}</button>
           <button class="pl-mchip ${p.datum ? "" : "leer"}" id="plTermin" data-l="Termin">${IC.kal}<span>${esc(terminText)}</span>${IC.zu}</button>
           <button class="pl-mchip" id="plDauer" data-l="Dauer"><span>${p.dauer} Min.</span>${IC.zu}</button>
           ${ei ? `<a class="pl-einheit-chip" href="#/gestalten/planung/${ei.id}" data-tip="Zur Einheit">${IC.einheit}<span><small>Einheit · Stunde ${ei.stunden.indexOf(p.id) + 1} von ${ei.stunden.length}</small>${esc(ei.titel || themaVon(ei)?.titel || "Einheit")}</span></a>` : ""}

@@ -1,6 +1,8 @@
-/* Klassenwerkzeug Gruppen: Paare bis Fünfer oder feste Anzahl, Mischung zufällig / gemischt / ähnlich stark / Helfer-Paare.
+/* Klassenwerkzeug Gruppen: Paare bis Fünfer oder feste Anzahl, Mischung zufällig / gemischt / ähnlich stark / Helfer-Paare / Paten-Paare.
    Regeln („nicht zusammen“, „zusammen“) haben Vorrang, danach die Mischung, dann „nicht wie letztes Mal“.
-   Niveaus sind hier nie sichtbar (die Ansicht ist für die Kinder); eingestellt werden sie in der Klassenliste.
+   Niveaus und Jahrgänge sind hier nie sichtbar (die Ansicht ist für die Kinder); eingestellt werden sie in der Klassenliste.
+   Jahrgänge (nur bei gemischter Klasse mit Jahrgang je Kind, c.j): „Jahrgänge egal / gemischt / gleich“ und Paten-Paare (je ein älteres mit einem
+   jüngeren Kind) – ein schwächerer Term als die Regeln. Plan: plan/JAHRGANG_PLAN.md, Etappe 3.
    Feste Einteilung (Klassenliste): ist sie eingeschaltet, ergibt „Zufällig“ immer genau diese Gruppen – mit derselben
    Animation, nur Reihenfolge der Gruppen und der Namen wechseln, damit es nach Zufall aussieht. */
 (() => {
@@ -8,11 +10,16 @@
   const FARB_NAME = ["Blau", "Rot", "Grün", "Gelb", "Lila", "Türkis", "Rosa", "Oliv", "Orange", "Grau"];
   const TIERE = ["Igel", "Füchse", "Eulen", "Bienen", "Frösche", "Hasen", "Dachse", "Spechte", "Rehe", "Mäuse", "Biber", "Otter"];
   const MISCH = [["zufall", "Zufällig", "ohne Niveaus"], ["gemischt", "Gemischt", "stärkere und schwächere Kinder in jeder Gruppe"],
-    ["aehnlich", "Ähnlich stark", "Kinder mit ähnlichem Niveau zusammen"], ["helfer", "Helfer-Paare", "je ein stärkeres mit einem schwächeren Kind"]];
+    ["aehnlich", "Ähnlich stark", "Kinder mit ähnlichem Niveau zusammen"], ["helfer", "Helfer-Paare", "je ein stärkeres mit einem schwächeren Kind"],
+    ["paten", "Paten-Paare", "je ein älteres mit einem jüngeren Kind"]];
+  const JG = [["egal", "Egal"], ["gemischt", "Gemischt"], ["gleich", "Gleich"]];
   /* Würfel für „Neu bilden“: abgerundetes Quadrat mit fünf Augen */
   const WUERFEL = '<rect x="3.5" y="3.5" width="17" height="17" rx="4.2"/>' + [[8.4, 8.4], [15.6, 8.4], [12, 12], [8.4, 15.6], [15.6, 15.6]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.55" fill="currentColor" stroke="none"/>`).join("");
   let el, warnungen = [], zieh = null;
   const E = () => einst("gruppen", { art: "groesse", groesse: 4, anzahl: 6, rest: "gross", misch: "zufall", spalte: "allg", namen: "nummer", nichtWieder: true });
+  /* Jahrgänge zählen nur bei gemischter Klasse, in der Kinder einen Jahrgang haben; sonst verhält sich alles wie vorher */
+  const jgAktiv = (k = klasse()) => !!k && KL.jahrgaenge(k).length > 1 && (k.kinder || []).some(c => KL.jahrgang(c.j));
+  const effektiv = (e, k) => { const x = { ...e }; if (!jgAktiv(k)) { x.jg = "egal"; if (x.misch === "paten") x.misch = "zufall"; } else if (!["egal", "gemischt", "gleich"].includes(x.jg)) x.jg = "egal"; return x; };
 
   /* ---------- Gruppengrößen ---------- */
   function groessen(n, e) {
@@ -29,6 +36,7 @@
     const idx = new Map(kinder.map((c, i) => [c.id, i]));
     const lv = kinder.map(c => niveau(c, e.spalte));
     const M = lv.reduce((a, b) => a + b, 0) / (lv.length || 1);
+    const jg = kinder.map(c => KL.jahrgang(c.j)), paten = e.misch === "paten";
     const regeln = (k.regeln || []).map(r => [r.typ, idx.get(r.a), idx.get(r.b), r]).filter(r => r[1] != null && r[2] != null);
     // wer war zuletzt zusammen? (letzte Einteilung zählt stark, vorletzte schwach)
     const zuletzt = new Map();
@@ -40,11 +48,22 @@
       for (const [typ, a, b] of regeln) { const gleich = gruppe[a] === gruppe[b]; if (typ === "nein" ? gleich : !gleich) c += 1000; }
       for (const g of gruppen) {
         if (!g.length) continue;
-        const l = g.map(i => lv[i]), m = l.reduce((x, y) => x + y, 0) / l.length;
-        const sd = Math.sqrt(l.reduce((x, y) => x + (y - m) ** 2, 0) / l.length);
-        if (e.misch === "gemischt" || (e.misch === "helfer" && g.length > 2)) c += (m - M) ** 2 * 6 * g.length + Math.max(0, 1.2 - sd) * 3;
-        else if (e.misch === "aehnlich") c += l.reduce((x, y) => x + (y - m) ** 2, 0) * 3;
-        else if (e.misch === "helfer") { const d = Math.max(...l) - Math.min(...l); c += (d - 2) ** 2 * 3; }
+        /* Jahrgänge (Kinder ohne Angabe zählen nicht): „gemischt“ bestraft Gruppen mit nur einem Jahrgang, „gleich“ jedes Kind außerhalb des häufigsten Jahrgangs;
+           Paten-Paare: ein Paar aus demselben Jahrgang kostet mehr als eine einseitige Gruppe */
+        if (e.jg !== "egal" || paten) {
+          const js = g.map(i => jg[i]).filter(Boolean), zaehl = {}; js.forEach(x => { zaehl[x] = (zaehl[x] || 0) + 1; });
+          const viele = Object.keys(zaehl).length, haupt = Math.max(0, ...Object.values(zaehl));
+          if (paten) { if (g.length === 2 ? js.length === 2 && viele === 1 : js.length > 1 && viele === 1) c += g.length === 2 ? 12 : 6 * (js.length - 1); }
+          else if (e.jg === "gemischt") { if (js.length > 1 && viele === 1) c += 6 * (js.length - 1); }
+          else if (e.jg === "gleich") c += 6 * (js.length - haupt);
+        }
+        if (!paten) { // Paten-Paare achten nur auf den Jahrgang
+          const l = g.map(i => lv[i]), m = l.reduce((x, y) => x + y, 0) / l.length;
+          const sd = Math.sqrt(l.reduce((x, y) => x + (y - m) ** 2, 0) / l.length);
+          if (e.misch === "gemischt" || (e.misch === "helfer" && g.length > 2)) c += (m - M) ** 2 * 6 * g.length + Math.max(0, 1.2 - sd) * 3;
+          else if (e.misch === "aehnlich") c += l.reduce((x, y) => x + (y - m) ** 2, 0) * 3;
+          else if (e.misch === "helfer") { const d = Math.max(...l) - Math.min(...l); c += (d - 2) ** 2 * 3; }
+        }
         if (zuletzt.size) for (let i = 0; i < g.length; i++) for (let j = i + 1; j < g.length; j++) {
           const a = Math.min(g[i], g[j]), b = Math.max(g[i], g[j]); c += zuletzt.get(a + "," + b) || 0;
         }
@@ -55,15 +74,17 @@
   const mischen = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   /* Startaufteilung passend zur Mischung, danach Tauschsuche */
   function einteilen(kinder, k, e) {
+    e = effektiv(e, k);
     const gr = groessen(kinder.length, e); if (!gr.length) return { gruppen: [], verletzt: [] };
-    const lv = kinder.map(c => niveau(c, e.spalte));
+    const lv = kinder.map(c => niveau(c, e.spalte)), jgw = kinder.map(c => KL.jahrgang(c.j) || 0);
     const kosten = bewerter(kinder, k, e);
     const start = () => {
       let ord = mischen(kinder.map((_, i) => i));
-      if (e.misch !== "zufall") ord.sort((a, b) => lv[b] - lv[a]); // stabil: Gleichstand bleibt zufällig
+      if (e.misch === "paten") ord.sort((a, b) => jgw[b] - jgw[a]); // ältere zuerst, danach mit jüngeren gepaart
+      else if (e.misch !== "zufall") ord.sort((a, b) => lv[b] - lv[a]); // stabil: Gleichstand bleibt zufällig
       const gruppen = gr.map(() => []);
       if (e.misch === "aehnlich") { let p = 0; gr.forEach((s, gi) => { for (let x = 0; x < s; x++) gruppen[gi].push(ord[p++]); }); }
-      else if (e.misch === "helfer" && gr.every(s => s <= 2)) { const h = Math.ceil(ord.length / 2); gr.forEach((s, gi) => { gruppen[gi].push(ord[gi]); if (s > 1) gruppen[gi].push(ord[gi + h]); }); }
+      else if ((e.misch === "helfer" || e.misch === "paten") && gr.every(s => s <= 2)) { const h = Math.ceil(ord.length / 2); gr.forEach((s, gi) => { gruppen[gi].push(ord[gi]); if (s > 1) gruppen[gi].push(ord[gi + h]); }); }
       else if (e.misch === "zufall") { let p = 0; gr.forEach((s, gi) => { for (let x = 0; x < s; x++) gruppen[gi].push(ord[p++]); }); }
       else { // Schlangen-Verteilung: stark → schwach reihum hin und zurück
         let gi = 0, dir = 1;
@@ -231,12 +252,13 @@
       const d = ev.target.closest("[data-d]"); if (d) { e.anzahl = Math.max(2, Math.min(15, e.anzahl + +d.dataset.d)); speichern(); zeichne(); return; }
       const b = ev.target.closest("button"); if (!b) return;
       if (b.dataset.s === "anz") e.art = "anzahl"; else { e.art = "groesse"; e.groesse = +b.dataset.s; }
-      if (e.misch === "helfer" && !(e.art === "groesse" && e.groesse === 2)) e.misch = "gemischt";
+      if ((e.misch === "helfer" || e.misch === "paten") && !(e.art === "groesse" && e.groesse === 2)) e.misch = "gemischt";
       speichern(); zeichne();
     };
     $("#kwGMehr", el).onclick = ev => KL.pop(ev.currentTarget, `
       <div class="kw-pop-titel">Gruppen</div>
-      <div class="kw-pop-zeile"><span>Mischung</span><div class="kw-seg klein" data-k="misch">${MISCH.filter(([m]) => m !== "helfer" || (e.art === "groesse" && e.groesse === 2)).map(([m, t, tip]) => `<button data-v="${m}" data-tip="${tip}" class="${e.misch === m ? "an" : ""}">${t}</button>`).join("")}</div></div>
+      <div class="kw-pop-zeile"><span>Mischung</span><div class="kw-seg klein" data-k="misch">${MISCH.filter(([m]) => (m !== "helfer" && m !== "paten") || (e.art === "groesse" && e.groesse === 2 && (m !== "paten" || jgAktiv(k)))).map(([m, t, tip]) => `<button data-v="${m}" data-tip="${tip}" class="${e.misch === m ? "an" : ""}">${t}</button>`).join("")}</div></div>
+      ${jgAktiv(k) ? `<div class="kw-pop-zeile"><span>Jahrgänge</span><div class="kw-seg klein" data-k="jg">${JG.map(([m, t]) => `<button data-v="${m}" class="${(E().jg || "egal") === m ? "an" : ""}">${t}</button>`).join("")}</div></div>` : ""}
       <div class="kw-pop-zeile"><span>Rest</span><div class="kw-seg klein" data-k="rest"><button data-v="gross" class="${e.rest === "gross" ? "an" : ""}">größere Gruppen</button><button data-v="klein" class="${e.rest === "klein" ? "an" : ""}">kleinere Gruppen</button></div></div>
       <div class="kw-pop-zeile"><span>Namen</span><div class="kw-seg klein" data-k="namen"><button data-v="nummer" class="${e.namen === "nummer" ? "an" : ""}">Nummern</button><button data-v="farbe" class="${e.namen === "farbe" ? "an" : ""}">Farben</button><button data-v="tier" class="${e.namen === "tier" ? "an" : ""}">Tiere</button></div></div>
       ${spalten.length > 1 ? `<div class="kw-pop-zeile"><span>Niveau nach</span><div class="kw-seg klein" data-k="spalte">${spalten.map(s => `<button data-v="${s.id}" class="${e.spalte === s.id ? "an" : ""}">${esc(s.name)}</button>`).join("")}</div></div>` : ""}

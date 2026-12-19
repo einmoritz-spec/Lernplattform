@@ -156,6 +156,9 @@
     const s = (x.soz || []).map(k => (kurz ? SOZ_KURZ : SOZ_NAME)[k]).filter(Boolean).join(" → ");
     return s && x.ort ? `${s} (${x.ort})` : s || x.ort || "";
   };
+  /* Jahrgänge der Klasse der Stunde (nur bei gemischter Klasse, sonst []) und Phasen „nur für Kl. 1“ (x.jg = ["1"], fehlt = alle) – Plan: plan/JAHRGANG_PLAN.md, Etappe 4 */
+  const jgListe = p => { const PK = window.PlanKlassen, st = p?.klasse || (p?.kl && PK?.fuer(p.kl)?.stufe) || "", l = PK ? PK.stufenVon(st) : []; return l.length > 1 ? l : []; };
+  const jgText = (x, p) => { const l = jgListe(p), a = (x.jg || []).filter(n => l.includes(+n)); return a.length && a.length < l.length ? "nur Kl. " + a.join("/") : ""; };
   const neuePhase = (phase = "", min = 5) => ({ id: L().uid(), phase, min, lehrer: "", kinder: "", soz: [], ort: "", methoden: [], medien: [], kommentar: "", kommentarAp: "" });
 
   /* Tabelle für die Exporte: gleiche Spalten wie im Editor */
@@ -166,7 +169,7 @@
     let z = 0;
     const zeilen = p.phasen.map(x => {
       const von = z; z += +x.min || 0;
-      const w = { zeit: `${uhr(p.beginn, von)}\n${x.min} Min.`, phase: [x.phase, tzText(p, x)].filter(Boolean).join("\n"), lehrer: x.lehrer, kinder: x.kinder,
+      const w = { zeit: `${uhr(p.beginn, von)}\n${x.min} Min.`, phase: [x.phase, tzText(p, x), jgText(x, p)].filter(Boolean).join("\n"), lehrer: x.lehrer, kinder: x.kinder,
         sozial: sozialText(x, sp.kurz), methode: x.methoden.join("\n"), medien: x.medien.map(m => m.name).join("\n"), kommentar: x.kommentar, kommentarAp: x.kommentarAp || "" };
       return sps.map(([k]) => w[k] || "");
     });
@@ -188,14 +191,16 @@
       const von = zeit; zeit += +x.min || 0;
       const tz = p.ziele.some(Boolean) ? `<div class="sv-tz">${p.ziele.map((z, j) => z ? `<button data-tz="${meta[j].id}" class="${(x.tz || []).includes(meta[j].id) ? "an" : ""}" data-tip="Teilziel ${j + 1}">${j + 1}</button>` : "").join("")}</div>` : "";
       const soz = SOZ.map(([k, n, s, t]) => { const pos = x.soz.indexOf(k); return `<button data-soz="${k}" class="${pos >= 0 ? "an" : ""}" data-tip="${esc(t || n)}">${s}${pos >= 0 && x.soz.length > 1 ? `<sup>${pos + 1}</sup>` : ""}</button>`; }).join("");
-      const vorschau = [x.lehrer, x.kinder].filter(Boolean).join(" → "), tags = [sozialText(x, true), ...x.methoden].filter(Boolean);
+      const jgs = jgListe(p), jgx = jgText(x, p);
+      const jg = jgs.length ? `<div class="sv-jg">${[...jgs].sort((a, b) => (x.jg || []).includes(String(b)) - (x.jg || []).includes(String(a))).map(n => { const an = (x.jg || []).includes(String(n)); return `<button data-jg="${n}" class="${an ? "an" : ""}" data-tip="${an ? "Nur für Klasse " + n + " – antippen zum Ändern" : "Phase nur für Klasse " + n}">${an ? "" : IC.plus}Kl. ${n}</button>`; }).join("")}</div>` : "";
+      const vorschau = [x.lehrer, x.kinder].filter(Boolean).join(" → "), tags = [jgx, sozialText(x, true), ...x.methoden].filter(Boolean);
       return `<tr data-i="${i}" data-art="${art(x.phase)}" class="${offen === x.id ? "offen" : ""}">
         <td class="sv-kurz"><button class="sv-kurz-b" data-auf aria-expanded="false"><span class="sv-k-zeit"><b>${uhr(p.beginn, von)}</b><small>${x.min} Min.</small></span>
           <span class="sv-k-mitte"><b>${esc(x.phase || "Phase")}</b>${vorschau ? `<span class="sv-k-text">${esc(vorschau)}</span>` : `<span class="sv-k-text leer">Antippen zum Planen</span>`}${tags.length ? `<span class="sv-k-tags">${tags.map(t => `<i>${esc(t)}</i>`).join("")}</span>` : ""}</span>
           <span class="sv-k-pfeil">${IC.zu}</span></button></td>
         <td class="sv-g"><button class="sv-zieh" data-tip="Ziehen zum Verschieben" aria-label="Verschieben">${IC.griff}</button></td>
         <td class="sv-z"><div class="sv-min"><button class="sv-step" data-step="-1" aria-label="Eine Minute weniger">−</button><input type="number" inputmode="numeric" min="1" max="240" value="${x.min}" data-f="min" aria-label="Minuten"><span>Min.</span><button class="sv-step" data-step="1" aria-label="Eine Minute mehr">+</button></div><small>${uhr(p.beginn, von)}–${uhr(p.beginn, von + (+x.min || 0))}</small></td>
-        <td class="sv-ph"><div contenteditable="plaintext-only" class="sv-ph-n" spellcheck="false" data-f="phase" data-leer="Phase" role="textbox" aria-label="Phase">${esc(x.phase)}</div>${tz}</td>
+        <td class="sv-ph"><div contenteditable="plaintext-only" class="sv-ph-n" spellcheck="false" data-f="phase" data-leer="Phase" role="textbox" aria-label="Phase">${esc(x.phase)}</div>${tz}${jg}</td>
         <td class="sv-lk" data-l="${esc(lk)}"><div contenteditable="plaintext-only" data-f="lehrer" data-leer="${esc(lk)} …">${esc(x.lehrer)}</div>${S2 ? auftragKnopf(x) : ""}</td>
         <td class="sv-ki" data-l="${esc(ki)}"><div contenteditable="plaintext-only" data-f="kinder" data-leer="${esc(ki)} …">${esc(x.kinder)}</div></td>
         <td class="sv-so" data-l="Sozialform" tabindex="0"><button class="sv-soz-k ${x.soz.length || x.ort ? "da" : ""}" data-sozwahl>${x.soz.length || x.ort ? esc(sozialText(x, true)) : `${IC.plus}<span>Sozialform</span>`}</button><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button></td>
@@ -291,6 +296,7 @@
       else if (nimm("methode")) methodeWaehlen(nimm("methode"), x);
       else if (e.target.closest(".sv-m-weg")) { x.methoden.splice(+e.target.closest(".sv-m").dataset.mi, 1); geaendert(true); }
       else if ((b = nimm("tz"))) { const id = b.dataset.tz; x.tz = (x.tz || []).includes(id) ? x.tz.filter(y => y !== id) : [...(x.tz || []), id]; S.aendern(); S.voll(); }
+      else if ((b = nimm("jg"))) { const l = jgListe(p), s2 = new Set((x.jg || []).map(String)); s2.has(b.dataset.jg) ? s2.delete(b.dataset.jg) : s2.add(b.dataset.jg); if (!s2.size || l.every(n => s2.has(String(n)))) delete x.jg; else x.jg = [...s2].sort(); geaendert(true); }
       else if ((b = nimm("auftrag"))) auftragWaehlen(b, x);
       else if (nimm("medium")) L().mediumWaehlen(nimm("medium"), p, x, () => { S.aendern(); S.voll(); });
       else if (e.target.closest(".pl-chip-weg")) { e.preventDefault(); x.medien.splice(+e.target.closest(".pl-chip").dataset.mi, 1); S.aendern(); S.voll(); }

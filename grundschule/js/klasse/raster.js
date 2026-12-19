@@ -86,7 +86,7 @@
     beob?.disconnect(); beob = new ResizeObserver(teilerSetzen); beob.observe($(".kw-ra-raster", el)); requestAnimationFrame(teilerSetzen);
     e.felder.forEach((w, i) => {
       const inhalt = $(`.kw-feld[data-i="${i}"] .kw-feld-inhalt`, el);
-      W[w].zeige(inhalt, { klasse: KL.klasse(), c: null, feld: true, nr: e.felder.slice(0, i).filter(x => x === w).length });
+      W[w].zeige(inhalt, { klasse: KL.klasse(), c: null, feld: true, nr: e.felder.slice(0, i).filter(x => x === w).length, anzahl: e.felder.filter(x => x === w).length });
       offen.push(w);
     });
     /* Fokus: das zuletzt angefasste Feld bekommt Tasten und zeigt seine Bedienung */
@@ -153,7 +153,8 @@
   /* Tafelbilder: die ganze Anordnung samt Inhalt der Felder (Blatt, Thema, Aktivierung …) je Klasse unter einem Namen sichern
      und mit einem Tipp wieder aufrufen. Liegen in einst „tafelbilder“ – gehen beim Teilen „mit Einrichtung“ mit. */
   const TB = () => einst("tafelbilder", { liste: [] });
-  const feldSchluessel = felder => [...new Set(felder.map((w, i) => { const n = felder.slice(0, i).filter(x => x === w).length; return n ? w + (n + 1) : w; }))];
+  const EINST_NAME = { arbeit: "arbeitsform" }; // Werkzeug, dessen Einstellungen unter anderem Namen liegen
+  const feldSchluessel = felder => [...new Set(felder.map((w, i) => { const n = felder.slice(0, i).filter(x => x === w).length, b = EINST_NAME[w] || w; return n ? b + (n + 1) : b; }))];
   const kopie = o => JSON.parse(JSON.stringify(o ?? {}));
   function tbSichern(name) {
     const e = E(), felder = belegung(e), ein = {};

@@ -44,6 +44,13 @@
     const liste = [...(k?.kinder || []).map(c => ({ id: c.id, name: norm(c.name), tafel: true, ...(Number.isInteger(c.j) && c.j >= 1 && c.j <= 4 ? { j: c.j } : {}) })), ...(g.eigene || []).map(c => ({ id: c.id, name: norm(c.name), tafel: false }))];
     return liste.sort((a, b) => a.name.localeCompare(b.name, "de"));
   }
+  /* Kinder nach Jahrgang (Tafeltool-Kinder mit c.j; nur wenn mindestens ein Kind einen hat): [{ j, name, liste }] – Kinder ohne Angabe zuletzt.
+     Plan: plan/JAHRGANG_PLAN.md, Etappe 4. Die Reihenfolge von kinder() bleibt unverändert, damit S1, S2 … gleich bleiben. */
+  function nachJahrgang(ks) {
+    if (!ks.some(c => c.j)) return null;
+    const js = [...new Set(ks.map(c => c.j || 0))].sort((a, b) => (a || 9) - (b || 9));
+    return js.map(j => ({ j, name: j ? "Klasse " + j : "ohne Angabe", liste: ks.filter(c => (c.j || 0) === j) }));
+  }
   const info = (g, id) => (g?.kinder || {})[id] || {};
   /* Kürzel: Anfangsbuchstabe, bei Gleichheit mehr Buchstaben; eigenes Kürzel geht vor */
   /* Datenschutz: in PDF und Entwurf nur der Anfangsbuchstabe des Vornamens („Moritz“ → „M.“) – nie der Name, ohne Ausnahme */
@@ -274,6 +281,8 @@
     const ks = kinder(g), kz = kuerzel(g), ids = new Set(ks.map(c => c.id));
     return {
       gruppe: g ? { name: norm(g.name), anzahl: anzahl(g), mae: +g.mae || 0, felder: felder(LV.lerngruppe, g.f) } : null,
+      /* Kinder je Jahrgang (nur wenn alle Kinder der Tafeltool-Klasse einen haben und es mehrere Jahrgänge gibt) */
+      jg: (() => { const l = nachJahrgang(ks); return l && l.length > 1 && l.every(x => x.j) ? l.map(x => ({ j: x.j, n: x.liste.length })) : []; })(),
       merkmale: (() => { const z = {}, fs = {}; ks.forEach(c => { const i = info(g, c.id); (i.m || []).forEach(k => { if (k === "spf") { const s = norm(i.fs) || ""; fs[s] = (fs[s] || 0) + 1; } else z[k] = (z[k] || 0) + 1; }); }); return { z, fs }; })(),
       blick: Object.entries(v.blick).filter(([id]) => ids.has(id)).map(([id, heute]) => { const i = info(g, id); return { id, name: nameIm(g, id, kz), merk: merkmalKurz(g, id), st: norm(i.st), hi: norm(i.hi), heute: norm(heute) }; }),
       ausgangslage: Object.entries(v.ag).filter(([, a]) => a.e || norm(a.t)).map(([k, a]) => ({ ...a, key: k, eText: ein(a.e) })),
@@ -301,7 +310,7 @@
       h("Lerngruppe", "gruppe");
       if (S.gruppe.anzahl) {
         const mae = S.gruppe.mae && S.gruppe.mae <= S.gruppe.anzahl ? ` (${anz(S.gruppe.mae, "Mädchen", "Mädchen")}, ${anz(S.gruppe.anzahl - S.gruppe.mae, "Junge", "Jungen")})` : "";
-        pa(r(`${S.gruppe.name ? "Die Klasse " + S.gruppe.name : "Die Lerngruppe"} besteht aus ${anz(S.gruppe.anzahl, "Kind", "Kindern").replace(/^ein /, "einem ")}${mae}.`));
+        pa(r(`${S.gruppe.name ? "Die Klasse " + S.gruppe.name : "Die Lerngruppe"} besteht aus ${anz(S.gruppe.anzahl, "Kind", "Kindern").replace(/^ein /, "einem ")}${mae}.${S.jg.length ? ` Nach Jahrgang: ${S.jg.map(x => `${anz(x.n, "Kind", "Kinder")} in Klasse ${x.j}`).join(", ")}.` : ""}`));
       }
       const saetze = [
         ...LV.merkmale.filter(mm => S.merkmale.z[mm.id]).map(mm => { const n = S.merkmale.z[mm.id]; return `${gross(anz(n, "Kind", "Kinder"))} ${mm.satz[n === 1 ? 0 : 1]}`; }),
@@ -394,6 +403,7 @@
     const mit = id => ks.filter(c => (info(g, c.id).m || []).includes(id)), codes = l => l.map(c => kz.get(c.id)).join(", ");
     const situation = [];
     if (S.gruppe?.anzahl) situation.push({ t: `Anzahl der Schüler: ${S.gruppe.anzahl}` });
+    if (S.gruppe?.anzahl && S.jg.length) situation.push({ t: `Schüler nach Jahrgang: ${S.jg.map(x => `Klasse ${x.j}: ${x.n}`).join(", ")}` });
     if (S.gruppe?.mae && S.gruppe.mae <= S.gruppe.anzahl) situation.push({ t: `Verhältnis Mädchen/Jungen: ${S.gruppe.mae}/${S.gruppe.anzahl - S.gruppe.mae}` });
     const vse = mit("vse"); if (vse.length) situation.push({ t: `Schüler mit verlängerter Schuleingangsphase: ${vse.length} (${codes(vse)})` });
     const PAED = ["lrs", "rech", "daz", "konz"], paed = ks.filter(c => (info(g, c.id).m || []).some(m => PAED.includes(m)));
@@ -451,12 +461,14 @@
     const { esc, druckeHtml, datumDe } = L();
     const v = lv(p), g = gruppeVon(p), ks = kinder(g), kz = kuerzel(g);
     const sp = [...v.vw.filter(x => norm(x.t)).map(x => ({ t: norm(x.t), k: "Vorwissen", id: x.id })), ...Object.values(v.vst).filter(x => x.s === "erwartet" && norm(x.t)).map(x => ({ t: norm(x.t), k: "Vorstellung" }))].slice(0, 9);
-    const zeilen = ks.length ? ks.map((c, i) => ({ nr: i + 1, n: nameIm(g, c.id, kz), id: c.id })) : Array.from({ length: Math.min(32, Math.max(8, anzahl(g) || 24)) }, () => ({ n: "" }));
+    const gr = ks.length ? nachJahrgang(ks) : null, nrVon = new Map(ks.map((c, i) => [c.id, i + 1]));
+    const zeilen = gr ? gr.flatMap(x => [{ kopf: x.name }, ...x.liste.map(c => ({ nr: nrVon.get(c.id), n: nameIm(g, c.id, kz), id: c.id }))])
+      : ks.length ? ks.map((c, i) => ({ nr: i + 1, n: nameIm(g, c.id, kz), id: c.id })) : Array.from({ length: Math.min(32, Math.max(8, anzahl(g) || 24)) }, () => ({ n: "" }));
     const n = zeilen.length, zeichen = w => RASTER.find(x => x[0] === w)?.[1] || "";
     druckeHtml(`<div class="lv-bogen">
-      <header><h1>${ks.length && sp.some(s => s.id && Object.keys(v.rast[s.id] || {}).length) ? "Kompetenzraster" : "Lernvoraussetzungen"}</h1><span>${esc([t?.titel || p.titel, g?.name ? "Klasse " + g.name : p.klasse ? "Klasse " + p.klasse : "", datumDe(p.datum)].filter(Boolean).join(" · "))}</span><em>✓ sicher · ~ teilweise · – noch nicht</em></header>
+      <header><h1>${ks.length && sp.some(s => s.id && Object.keys(v.rast[s.id] || {}).length) ? "Kompetenzraster" : "Lernvoraussetzungen"}</h1><span>${esc([t?.titel || p.titel, g?.name ? "Klasse " + g.name : p.klasse ? (window.PlanKlassen?.anzeige(p, true) || "Klasse " + p.klasse) : "", datumDe(p.datum)].filter(Boolean).join(" · "))}</span><em>✓ sicher · ~ teilweise · – noch nicht</em></header>
       <table><thead><tr><th class="nr">Nr.</th><th class="n">Kind</th>${sp.map(s => `<th><small>${s.k}</small>${esc(s.t)}</th>`).join("")}<th class="b">Bemerkung</th></tr></thead>
-      <tbody>${zeilen.map(z => `<tr style="height:${Math.min(12, 158 / n).toFixed(1)}mm"><td class="nr">${z.nr || ""}</td><td class="n">${esc(z.n)}</td>${sp.map(s => `<td class="r">${z.id && s.id ? zeichen(v.rast[s.id]?.[z.id]) : ""}</td>`).join("")}<td class="b"></td></tr>`).join("")}</tbody></table></div>`, false, "Lernvoraussetzungen");
+      <tbody>${zeilen.map(z => `${z.kopf ? `<tr class="jg" style="height:${Math.min(12, 158 / n).toFixed(1)}mm"><td colspan="${sp.length + 3}">${esc(z.kopf)}</td></tr>` : `<tr style="height:${Math.min(12, 158 / n).toFixed(1)}mm"><td class="nr">${z.nr || ""}</td><td class="n">${esc(z.n)}</td>${sp.map(s => `<td class="r">${z.id && s.id ? zeichen(v.rast[s.id]?.[z.id]) : ""}</td>`).join("")}<td class="b"></td></tr>`}`).join("")}</tbody></table></div>`, false, "Lernvoraussetzungen");
   }
 
   /* ================= Werkstatt ================= */
@@ -585,7 +597,7 @@
           <span class="lvx-namen" data-tip="Namen bleiben auf diesem Gerät">${I.schloss}<span>In PDF und Entwurf nur der Anfangsbuchstabe, z. B. „M.“</span></span></div>
         ${!ks.length ? karte("", `<div class="lvx-leer">${I.kinder}<b>Noch keine Kinder</b><p>Verknüpfe die Tafeltool-Klasse – dann sind alle Kinder da. Die Namen bleiben auf diesem Gerät.</p>
             <div class="lvx-leer-k">${TK.map(k => `<button class="pl-knopf" data-gkl2="${k.id}">${I.tafel}${esc(k.name)}<small>${k.kinder.length} Kinder</small></button>`).join("")}</div></div>`) : ""}
-        ${sicht.length ? `<div class="lvx-kinder">${sicht.map(zeile).join("")}</div>` : ks.length ? `<div class="pl-hinweis">${filter === "blick" ? "Tippe auf den Stern, um ein Kind für diese Stunde in den Blick zu nehmen." : "Noch keine Merkmale vergeben."}</div>` : ""}
+        ${sicht.length ? `<div class="lvx-kinder">${(nachJahrgang(sicht) || [{ liste: sicht }]).map(gr => (gr.name ? `<div class="lvx-jg"><b>${esc(gr.name)}</b><small>${gr.liste.length}</small></div>` : "") + gr.liste.map(zeile).join("")).join("")}</div>` : ks.length ? `<div class="pl-hinweis">${filter === "blick" ? "Tippe auf den Stern, um ein Kind für diese Stunde in den Blick zu nehmen." : "Noch keine Merkmale vergeben."}</div>` : ""}
         <div class="lvx-kneu"><input id="lvxKindNeu" placeholder="Kind hinzufügen (Vorname) …"><button class="pl-knopf" data-kidneu>${IC.plus}Kind</button></div>`;
     }
 
@@ -617,7 +629,7 @@
       const rasterHtml = !ks.length ? `<div class="pl-hinweis">Mit Kindern in der Lerngruppe hältst du hier den Lernstand je Kind fest – daraus werden „15 von 22 Kindern …“ und ein Kompetenzraster für den Anhang.</div>`
         : !sp.length ? `<div class="pl-hinweis">Erst Voraussetzungen eintragen – dann entsteht hier das Raster.</div>`
         : `<div class="lvx-rast-w"><table class="lvx-rast"><thead><tr><th class="k">Kind</th>${sp.map((x, j) => `<th><button data-rall="${x.id}" data-tip="${esc(norm(x.t))} · leere Felder auf ✓"><b>${j + 1}</b><span>${esc(norm(x.t))}</span></button></th>`).join("")}</tr></thead>
-          <tbody>${ks.map(c => `<tr><td class="k"><b>${esc(kz.get(c.id))}</b><span>${esc(c.name)}</span></td>${sp.map(x => { const w = v.rast[x.id]?.[c.id] || ""; return `<td><button class="lvx-rz-z ${w}" data-r="${x.id}|${c.id}" aria-label="${esc(c.name)}: ${esc(norm(x.t))}">${RASTER.find(y => y[0] === w)?.[1] || ""}</button></td>`; }).join("")}</tr>`).join("")}</tbody>
+          <tbody>${(nachJahrgang(ks) || [{ liste: ks }]).map(gr => (gr.name ? `<tr class="lvx-jg-z"><td class="k" colspan="${sp.length + 1}">${esc(gr.name)}</td></tr>` : "") + gr.liste.map(c => `<tr><td class="k"><b>${esc(kz.get(c.id))}</b><span>${esc(c.name)}</span></td>${sp.map(x => { const w = v.rast[x.id]?.[c.id] || ""; return `<td><button class="lvx-rz-z ${w}" data-r="${x.id}|${c.id}" aria-label="${esc(c.name)}: ${esc(norm(x.t))}">${RASTER.find(y => y[0] === w)?.[1] || ""}</button></td>`; }).join("")}</tr>`).join("")).join("")}</tbody>
           <tfoot><tr><td class="k">Summe</td>${sp.map(x => { const z = rasterZahl(p, g, x.id); return `<td><span class="s">${z.s}</span><span class="t">${z.t}</span><span class="n">${z.n}</span></td>`; }).join("")}</tr></tfoot></table></div>
           <div class="lvx-rast-l">${RASTER.map(([k, z, n]) => `<span class="${k}"><b>${z}</b>${n}</span>`).join("")}<small>Antippen wechselt · Spaltenkopf füllt leere Felder mit ✓</small></div>`;
       const frage = (key, q, skala = true) => {

@@ -1,6 +1,6 @@
 # Jahrgangsmischung und Halbjahre (Grundschule)
 
-Stand: 19. Dez. 2026 – **Etappe 1–2 umgesetzt (19. Dez. 2026)**; Etappe 3–6 offen. Plan mit Opus, Umsetzung mit Sonnet. Moritz: „Mach so, wie du es für sinnvoll erachtest.“
+Stand: 19. Dez. 2026 – **Etappe 1–4 umgesetzt (19. Dez. 2026)**; Etappe 5–6 offen. Plan mit Opus, Umsetzung mit Sonnet. Moritz: „Mach so, wie du es für sinnvoll erachtest.“
 „(Vorschlag)“ = von Claude festgelegt, Moritz kann es nach dem Bau ändern.
 
 **Umsetzungsnotizen Etappe 1–2:** `doc.s.klasse` bleibt „1“–„4“ (Grundsatz 3). Bei Mischung steht der Bereich im neuen,
@@ -8,6 +8,19 @@ optionalen Feld `doc.s.bereich` („1/2“), `doc.s.klasse` ist dann der kleinst
 `s.jgBereich`, `s.jg` („1“, „2“), Punkte im Kopf abschaltbar über `s.jgMarke === false`. Neue Blätter übernehmen die Klasse der
 Planung nur bei gemischter Klasse oder eingeschaltetem Halbjahr (normale Klasse bleibt wie vorher). Halbjahr-Vorgaben (1.1) nur für
 Päckchen, Zahlenmauer, Rechendreieck, Zahlenstrahl (Zahlenhaus und Geld sind in Kl. 1 schon bis 10).
+
+**Umsetzungsnotizen Etappe 3–4:**
+- Gruppen: `einst("gruppen").jg` = `egal` (Standard, fehlt = egal) | `gemischt` | `gleich`, Mischung `paten`. Zeile „Jahrgänge“ und „Paten-Paare“ nur, wenn
+  `jgAktiv(k)` (gemischte Klasse und mindestens ein Kind mit `c.j`); sonst wirkt `effektiv()` wie vorher. Kosten: `gemischt` +6 je Kind in einer Ein-Jahrgang-Gruppe,
+  `gleich` +6 je Kind außerhalb des häufigsten Jahrgangs, Paten-Paar gleichen Jahrgangs +12 (Regeln +1000, feste Einteilung unverändert vorrangig; Kinder ohne `j` zählen nicht).
+- Aufträge: Werkzeug „Arbeitsform“ ist jetzt `mehrfach` (Einstellungen `arbeitsform`, `arbeitsform2` …), Überschrift `titel` nur sichtbar, wenn zwei Felder da sind oder
+  schon eine gesetzt ist. `feldSchluessel()` in `raster.js` kennt den Namen `arbeitsform` (Tafelbilder sichern/laden jetzt auch die Arbeitsform-Einstellungen).
+- Lernziele: In den Referendariats-Unterlagen (daten/referendariat.json, alle 99 PDFs durchsucht) gibt es **keine** Vorgabe zur Formulierung jahrgangsgemischter Ziele
+  (nur die Fragestellung „Lernausgangslage in der Jahrgangsmischung“ in den Schwerpunkten). Darum nur schlicht „Die Schüler der Klasse 1 können …“ (Zusatz „der Klasse N“ am Satzanfang,
+  steckt im Zieltext, kein eigenes Feld). Chip „alle · Kl. 1 · Kl. 2“ in „Wer“ nur bei gemischter Klasse (`o.klasse`).
+- Verlauf: `phase.jg` = `["1"]` (fehlt = alle), Chips in der Phasenzelle (Plus-Chips erst beim Überfahren), gedruckt als Zeile „nur Kl. 1“ unter dem Phasennamen (`artikulation()`).
+- Lernvoraussetzungen: Kinder mit `c.j` nach Jahrgang gruppiert (Kinderliste, Raster, Bogen-PDF); Zeile „Schüler nach Jahrgang“ im Entwurf nur, wenn alle Kinder einen Jahrgang haben.
+- Klassenanzeige: `PlanKlassen.anzeige(p, lang)` (liefert nur bei gemischter Klasse oder eingeschaltetem Halbjahr einen Text, sonst `null` → alter Text), `PlanKlassen.text(p)` hängt „, 1. Hj“ an.
 
 ## Wozu
 Moritz will auch Klassen wie 1/2 oder 1–3 gut unterrichten können und manchmal halbjahresgenau planen
