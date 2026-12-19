@@ -90,9 +90,10 @@ section{padding:56px 0}
 .bild img{width:100%;height:auto;display:block}
 .bild.handy{display:flex;justify-content:center;gap:24px;padding:20px;background:var(--ak-h)}
 .bild.handy .tel{position:relative;width:min(240px,42%);border-radius:24px;overflow:hidden;border:6px solid #1d2433;line-height:0}
-.pin{position:absolute;transform:translate(-50%,-50%);width:20px;height:20px;border-radius:50%;border:1.5px solid rgba(255,255,255,.75);background:color-mix(in srgb,var(--f,var(--ak)) 45%,transparent);color:#fff;font-weight:800;font-size:11px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);display:grid;place-items:center;line-height:1;padding:0;text-shadow:0 0 3px rgba(0,0,0,.45);transition:transform .15s,background .15s,opacity .15s}
-.pin:hover,.pin.an{transform:translate(-50%,-50%) scale(1.15);background:color-mix(in srgb,var(--f,var(--ak)) 85%,transparent)}
-.pin.an::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--f,var(--ak));animation:puls 1.4s ease-out infinite}
+.pin{position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(110,116,128,.32);color:#fff;font-weight:800;font-size:9px;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.12);display:grid;place-items:center;line-height:1;padding:0;text-shadow:0 0 2px rgba(0,0,0,.5);transition:transform .15s,background .15s}
+.pin:hover{background:rgba(110,116,128,.6)}
+.pin.an{transform:translate(-50%,-50%) scale(1.2);background:var(--f,var(--ak));border-color:#fff;text-shadow:none;box-shadow:0 1px 5px rgba(0,0,0,.25)}
+.pin.an::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--f,var(--ak));animation:puls 1.4s ease-out infinite}
 @keyframes puls{from{opacity:1;transform:scale(.8)}to{opacity:0;transform:scale(1.5)}}
 .unten{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0;border-top:1px solid var(--linie)}
 .pkt{list-style:none;margin:0;padding:10px}
@@ -107,7 +108,7 @@ section{padding:56px 0}
 .geht ul{margin:0;padding-left:18px}.geht li{margin:4px 0;font-size:15px}
 .geht .kbd{margin-top:14px;font-size:14px;color:var(--grau)}
 kbd{font:700 13px Nunito,sans-serif;border:1px solid var(--linie);border-bottom-width:2px;border-radius:6px;padding:1px 7px;background:var(--bg);color:var(--ink)}
-@media(max-width:900px){.rg{grid-template-columns:minmax(0,1fr)}.stat{position:static;flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:6px;scroll-snap-type:x mandatory}.stat h3{display:none}.stat button{flex:none;border:1px solid var(--linie);background:var(--fl);scroll-snap-align:start}.unten{grid-template-columns:minmax(0,1fr)}.geht{border-left:0;border-top:1px solid var(--linie)}.pin{width:18px;height:18px;font-size:10px}}
+@media(max-width:900px){.rg{grid-template-columns:minmax(0,1fr)}.stat{position:static;flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:6px;scroll-snap-type:x mandatory}.stat h3{display:none}.stat button{flex:none;border:1px solid var(--linie);background:var(--fl);scroll-snap-align:start}.unten{grid-template-columns:minmax(0,1fr)}.geht{border-left:0;border-top:1px solid var(--linie)}.pin{width:15px;height:15px;font-size:8.5px}}
 </style>
 <section id="rundgang"><div class="w">
   <h2>Der Rundgang</h2>
