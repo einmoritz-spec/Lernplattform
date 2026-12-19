@@ -46,7 +46,8 @@ export function baue(roh) {
   if (def.grafik) def.grafik = { ...def.grafik, funktionen: fn(def.grafik.funktionen) };
   if (def.grafikNachher) def.grafikNachher = { ...def.grafikNachher, funktionen: fn(def.grafikNachher.funktionen, def.grafik?.funktionen?.length || 0) };
   const buchst = 'abcdefghijklmnop';
-  const mehrere = def.teile.length > 1;
+  // buchstaben: false → Schritte einer einzelnen Buch-Teilaufgabe (z. B. „8a“), dann keine a), b) davor
+  const mehrere = def.teile.length > 1 && def.buchstaben !== false;
   const teile = def.teile.map((t, i) => ({ ...t, id: `t${i}`, titel: mehrere ? `${buchst[i]}) ${t.titel}` : t.titel }));
   const a = folge({ text: def.text, tex: def.tex || null, grafik: def.grafik || null, schritte: teile });
   // Grafik mit der Lösung erst, wenn alle Teile gelöst sind – vorher würde sie verraten, wonach gefragt ist
