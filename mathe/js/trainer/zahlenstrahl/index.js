@@ -1,5 +1,5 @@
 // Trainer: Zahlenstrahl – Brüche, gemischte Zahlen und Dezimalzahlen per Drag & Drop einordnen
-import { zufall, wahl, mischen } from '../gemeinsam.js';
+import { zufall, wahl, mischen, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Zahlenstrahl';
@@ -47,7 +47,7 @@ function ziehen(n, beschr, karten, namen, tippText) {
 }
 const namenFuer = (n, wert) => Object.fromEntries(Array.from({ length: n + 1 }, (_, i) => [`t${i}`, tex(wert(i))]));
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const n = wahl([4, 5, 5, 6, 6, 8, 8]);
     const ks = mischen(Array.from({ length: n - 1 }, (_, i) => i + 1)).slice(0, 3);
@@ -86,4 +86,15 @@ export function neueAufgabe(stufe) {
     zahlSchritt({ id: 'p', titel: 'Teilstück', frage: 'Wie viel Prozent von 1 ist ein Teilstück?', felder: [{ label: '1\\ \\text{Teil} =', soll: 10, nach: '\\%' }], tipps: ['\\(1 = 100\\,\\%\\), geteilt durch 10.'], loesung: '\\(100\\,\\% : 10 = 10\\,\\%\\) – das ist \\(\\frac{1}{10} = 0{,}1\\).' }),
     ziehen(n, beschr, karten, namenFuer(n, (i) => dez(i / 10)), 'Brüche, Dezimalzahlen und Prozent: \\(\\frac{3}{10} = 0{,}3 = 30\\,\\%\\).'),
   ] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'bis1', titel: 'Brüche zwischen 0 und 1' },
+  { id: 'ueber1', titel: 'Brüche größer als 1' },
+  { id: 'zehntel', titel: 'Dezimalzahlen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { bis1: 'leicht', ueber1: 'mittel', zehntel: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

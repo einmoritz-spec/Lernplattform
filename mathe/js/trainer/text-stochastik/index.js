@@ -1,6 +1,6 @@
 // Textaufgaben: Wahrscheinlichkeit, Baumdiagramm, Erwartungswert im Alltag
 
-import { zahlSchritt as Z, auswahlSchritt as A, wahl, zufall, zt, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, auswahlSchritt as A, wahl, zufall, zt, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -65,4 +65,6 @@ function krank() {
 }
 
 const VORLAGEN = { leicht: [tombola, test], mittel: [test, gluecksrad, tombola], schwer: [krank, gluecksrad] };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'tombola', titel: 'Tombola', g: tombola }, { id: 'test', titel: 'Medizinischer Test', g: [test, krank] }, { id: 'gluecksrad', titel: 'Glücksrad', g: gluecksrad }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

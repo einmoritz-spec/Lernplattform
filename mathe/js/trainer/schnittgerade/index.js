@@ -1,7 +1,7 @@
 // Trainer: Schnittgerade zweier Ebenen
 
 import { wahl, zufall, nichtNull, zahlWert } from '../gemeinsam.js';
-import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
+import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Schnittgerade zweier Ebenen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -29,7 +29,7 @@ function mitVielfachen(schritt, r) {
   return schritt;
 }
 
-export function neueAufgabe(stufe) {
+function schnitt(stufe) {
   const kl = stufe === 'leicht' ? 2 : stufe === 'mittel' ? 3 : 4;
   for (;;) {
     const n1 = [nichtNull(-kl, kl), nichtNull(-kl, kl), zufall(-kl, kl)], n2 = [nichtNull(-kl, kl), nichtNull(-kl, kl), zufall(-kl, kl)];
@@ -52,4 +52,34 @@ export function neueAufgabe(stufe) {
       zahlSchritt({ id: 'g', titel: 'Probe', frage: 'Setze den Aufpunkt in \\(E_2\\) ein: Welchen Wert liefert die linke Seite?', felder: [{ label: 'links =', soll: c2 }], tipps: ['\\(A\\) muss beide Gleichungen erfüllen.', `Setze \\(x = ${px}\\), \\(y = ${py}\\), \\(z = 0\\) in die linke Seite von \\(E_2\\) ein: \\(${n2[0]} \\cdot ${kk(px)} + ${kk(n2[1])} \\cdot ${kk(py)} + ${kk(n2[2])} \\cdot 0\\).`], falsch: ohne([{ werte: [c1], hinweis: 'Das ist die rechte Seite von \\(E_1\\). Hier ist die linke Seite von \\(E_2\\) mit dem Aufpunkt gefragt.' }], [c2]), loesung: `\\(g\\colon\\ \\vec{x} = ${vt([px, py, 0])} + t \\cdot ${vt(r)}\\)` }),
     ] });
   }
+}
+
+// Lage zweier Ebenen: parallel, identisch oder schneidend
+function lage(stufe) {
+  const kl = stufe === 'leicht' ? 2 : 3;
+  const n1 = [nichtNull(-kl, kl), nichtNull(-kl, kl), nichtNull(-kl, kl)], c1 = zufall(-6, 6);
+  const typ = wahl(['parallel', 'identisch', 'schneiden', 'schneiden']);
+  const k = wahl([2, -2, 3, -1]);
+  let n2, c2;
+  if (typ === 'schneiden') { do n2 = [nichtNull(-kl, kl), nichtNull(-kl, kl), zufall(-kl, kl)]; while (kreuz(n1, n2).every((x) => x === 0)); c2 = zufall(-6, 6); }
+  else { n2 = n1.map((v) => v * k); c2 = typ === 'identisch' ? c1 * k : c1 * k + nichtNull(-3, 3); }
+  const vielf = typ !== 'schneiden';
+  const LAGE = [{ id: 'schneiden', text: 'Sie schneiden sich in einer Geraden.' }, { id: 'parallel', text: 'Sie sind echt parallel.' }, { id: 'identisch', text: 'Sie sind identisch.' }];
+  return folge({ text: 'Untersuche die Lage der Ebenen \\(E_1\\) und \\(E_2\\) zueinander.', tex: [`E_1\\colon\\ ${ebene(n1, c1)}`, `E_2\\colon\\ ${ebene(n2, c2)}`], schritte: [
+    auswahlSchritt({ id: 'nv', titel: 'Normalenvektoren', frage: 'Sind die Normalenvektoren Vielfache voneinander?', optionen: [{ id: 'ja', text: 'ja' }, { id: 'nein', text: 'nein' }], soll: vielf ? 'ja' : 'nein',
+      tipps: ['Die Koeffizienten vor \\(x, y, z\\) bilden den Normalenvektor.', 'Gibt es eine Zahl \\(k\\) mit \\(\\vec n_2 = k \\cdot \\vec n_1\\)?'],
+      loesung: vielf ? `ja: \\(\\vec n_2 = ${k} \\cdot \\vec n_1\\)` : 'nein – kein gemeinsamer Faktor für alle drei Koordinaten' }),
+    auswahlSchritt({ id: 'lage', titel: 'Lage', frage: 'Wie liegen die Ebenen zueinander?', optionen: LAGE, soll: typ,
+      tipps: [vielf ? `Multipliziere \\(E_1\\) mit \\(${k}\\) und vergleiche die rechte Seite.` : 'Nicht parallele Normalenvektoren bedeuten: Die Ebenen schneiden sich.'],
+      loesung: typ === 'schneiden' ? 'Sie schneiden sich in einer Geraden.' : typ === 'identisch' ? `Identisch: \\(${k} \\cdot (${c1}) = ${c2}\\)` : `Echt parallel: \\(${k} \\cdot (${c1}) = ${c1 * k} \\neq ${c2}\\)` }),
+  ] });
+}
+
+export const arten = [
+  { id: 'schnitt', titel: 'Schnittgerade berechnen' },
+  { id: 'lage', titel: 'Lage zweier Ebenen' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(arten).id;
+  return art === 'lage' ? lage(stufe) : schnitt(stufe);
 }

@@ -19,7 +19,8 @@ for (const [name, f] of Object.entries({ rat, wur, bt, kr, lp, bd, st, pa, bp })
     if (s.id.startsWith('t') && w.teile) {
       const t = w.teile[j++];
       antw = { v: t.art === 'term' ? ausTex(t.loesung) : t.art === 'wurzel' ? t._wurzel : frac(t._wert) };
-    } else if (name === 'st') antw = s.id === 'satz' ? 'r' : { x: w.L[w.gesucht].toFixed(2) };
+    } else if (name === 'st' && !w?.L) antw = s.eingabe.art === 'auswahl' ? s._soll : Object.fromEntries(s._soll.map((v, k) => [`v${k}`, String(+v.toFixed(4)).replace('.', ',')]));
+    else if (name === 'st') antw = s.id === 'satz' ? 'r' : { x: w.L[w.gesucht].toFixed(2) };
     else if (name === 'pa') antw = { s: { x: tt(w.d), y: tt(w.e) }, a: { a: tt(w.a) }, form: { f: `${tt(w.a)}*(x-(${tt(w.d)}))^2+(${tt(w.e)})` }, nst: String(w.nst) }[s.id];
     else if (name === 'bp') antw = { minmax: { a: String(w.mn), b: String(w.mx) }, median: { m: String(w.q2) }, quartile: { a: String(w.q1), b: String(w.q3) }, streu: { a: String(w.mx - w.mn), b: String(w.q3 - w.q1) }, mittel: { m: w.mw.toFixed(2) } }[s.id];
     const r = s.pruefe(antw, ctx);

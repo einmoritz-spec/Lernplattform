@@ -1,5 +1,5 @@
 // Trainer: Baumdiagramm mit bedingten Wahrscheinlichkeiten (Pfadregeln, totale Wahrscheinlichkeit, Umkehrung)
-import { zufall, wahl } from '../gemeinsam.js';
+import { zufall, wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Baumdiagramm mit Bedingung';
@@ -36,7 +36,7 @@ function baum(sz, w, zeig) {
   return { polygone, texte, raster: false, funktionen: [], mitte: { x: 6.5, y: 0 }, einheiten: { x: 17.5, y: 11.5 } };
 }
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const sz = wahl(SZENEN), A = sz.A, B = sz.B;
   const schwer = stufe === 'schwer';
   const pA = schwer ? wahl([0.01, 0.02, 0.05, 0.1]) : wahl([0.1, 0.2, 0.25, 0.3, 0.4, 0.6]);
@@ -73,4 +73,15 @@ export function neueAufgabe(stufe) {
   if (schwer) schritte.push(zahlSchritt({ id: 'neg', titel: 'Negatives Ergebnis', frage: `Man weiß, dass ${sz.wennNB}. Wie wahrscheinlich ist es, dass ${sz.dassNA}?`, felder: [{ label: `P_{${quer(B)}}(${quer(A)}) \\approx`, soll: PnAnB }], tipps: [`Bedingung ist „${quer(B)}“: Nur die Pfade zu \\(${quer(B)}\\) zählen. \\(P_{${quer(B)}}(${quer(A)}) = \\frac{P(${quer(A)} \\cap ${quer(B)})}{P(${quer(B)})}\\)`, `\\(\\frac{${z(pf.nanb)}}{${z(pnB)}}\\) – der Nenner ist \\(1 - P(${B}) = ${z(pnB)}\\).`], loesung: `\\(\\frac{${z(pf.nanb)}}{${z(pnB)}} ${gleich(PnAnB, PnAnB)}\\)`, tol: TOL,
     falsch: ohne([PnAnB], [{ werte: [1 - q2], hinweis: `Das ist \\(P_{${quer(A)}}(${quer(B)})\\) – Bedingung und Ergebnis sind vertauscht. Bedingt ist hier \\(${quer(B)}\\).` }, { werte: [pf.nanb], hinweis: `Noch durch \\(P(${quer(B)})\\) teilen.` }, { werte: [1 - PnAnB], hinweis: `Das ist \\(P_{${quer(B)}}(${A})\\), die Gegenwahrscheinlichkeit. Gesucht ist die Wahrscheinlichkeit für \\(${quer(A)}\\).` }, { werte: [1 - pA], hinweis: `Das ist \\(P(${quer(A)})\\) ohne Zusatzwissen. Mit der Information \\(${quer(B)}\\) ändert sich die Wahrscheinlichkeit.` }, { werte: [pf.nanb / pB], hinweis: `Im Nenner steht \\(P(${quer(B)})\\), nicht \\(P(${B})\\).` }]) }));
   return folge({ text, grafik, schritte, grafikNach: () => baum(sz, w, { ...alles, pfade: true }) });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'pfad', titel: 'Baum vervollständigen und Pfadregeln' },
+  { id: 'umkehrung', titel: 'Totale Wahrscheinlichkeit und Umkehrung' },
+  { id: 'test', titel: 'Tests und negative Ergebnisse' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { pfad: 'leicht', umkehrung: 'mittel', test: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

@@ -18,8 +18,16 @@ const FORMELN = {
 };
 const POOL = { leicht: ['dreieck', 'umfang', 'geschw'], mittel: ['pyramide', 'weg', 'umfang', 'zins', 'dreieck'], schwer: ['trapez', 'zins', 'energie', 'weg'] };
 
-export function neueAufgabe(stufe) {
-  const f = FORMELN[wahl(POOL[stufe])]();
+export const arten = [
+  { id: 'geometrie', titel: 'Geometrie: Flächen und Körper' },
+  { id: 'physik', titel: 'Physik: Bewegung und Energie' },
+  { id: 'geld', titel: 'Geld: Zinsen' },
+];
+const ARTPOOL = { geometrie: { leicht: ['dreieck', 'umfang'], mittel: ['pyramide', 'dreieck', 'umfang'], schwer: ['trapez', 'pyramide'] }, physik: { leicht: ['geschw'], mittel: ['weg', 'geschw'], schwer: ['energie', 'weg'] }, geld: { leicht: ['zins'], mittel: ['zins'], schwer: ['zins'] } };
+
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(arten).id;
+  const f = FORMELN[wahl(ARTPOOL[art] ? ARTPOOL[art][stufe] : POOL[stufe])]();
   const werte = Object.entries(f.gegeben).map(([k, v]) => `${k.replace('s0', 's_0')} = ${v}`).join(',\\quad ');
   const opt = mischen([f.richtig, ...f.falsch]).map((t) => ({ id: t, text: `\\(${t}\\)` }));
   return folge({

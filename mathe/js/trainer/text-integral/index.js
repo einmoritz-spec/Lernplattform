@@ -1,6 +1,6 @@
 // Textaufgaben: Integral als rekonstruierter Bestand
 
-import { zahlSchritt as Z, wahl, zufall, zt, kontextGrafik, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, wahl, zufall, zt, kontextGrafik, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -129,4 +129,6 @@ function abfluss() {
 }
 
 const VORLAGEN = { leicht: [zufluss, weg], mittel: [zufluss, weg, solar, parabel], schwer: [solar, parabel, abfluss, zufluss] };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'zufluss', titel: 'Zufluss und Bestand', g: [zufluss, abfluss] }, { id: 'weg', titel: 'Geschwindigkeit und Weg', g: weg }, { id: 'energie', titel: 'Leistung und Energie', g: solar }, { id: 'flaeche', titel: 'Flächen im Sachkontext', g: parabel }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

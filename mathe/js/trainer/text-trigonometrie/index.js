@@ -1,6 +1,6 @@
 // Textaufgaben: Trigonometrie im Gelände
 
-import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -43,4 +43,6 @@ function leiter() {
 }
 
 const VORLAGEN = { leicht: [leiter, turm], mittel: [turm, rampe, leiter], schwer: [see, rampe, turm] };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'turm', titel: 'Höhe bestimmen', g: turm }, { id: 'steigung', titel: 'Steigung und Rampe', g: rampe }, { id: 'leiter', titel: 'Leiter', g: leiter }, { id: 'entfernung', titel: 'Entfernung über einen See', g: see }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

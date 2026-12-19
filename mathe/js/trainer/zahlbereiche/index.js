@@ -1,6 +1,6 @@
 // Trainer: Zahlbereiche ℕ, ℤ, ℚ, ℝ – kleinster Bereich, Zugehörigkeit, Aussagen
 
-import { wahl, mischen } from '../gemeinsam.js';
+import { wahl, mischen, artZweig } from '../gemeinsam.js';
 import { folge, auswahlSchritt, reihenSchritt } from '../funktionsklassen/gemeinsam.js';
 import { wahrFalschSchritt } from '../formate.js';
 import { BEREICHE, ZAHLBEREICHE_LEER } from './bild.js';
@@ -65,7 +65,7 @@ function auswahl(pool, n) {
   return mischen([...je, ...rest]);
 }
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   if (stufe === 'leicht') {
     const [a, b] = mischen(LEICHT);
     return folge({ text: 'Ordne die Zahlen den Zahlbereichen zu.', tex: null, schritte: [kleinster('k', a), gehoert('g', b), ziehen('z', auswahl(LEICHT, 6))] });
@@ -85,4 +85,15 @@ export function neueAufgabe(stufe) {
       tipps: ['Erst ausrechnen, dann einordnen.'], loesung: `\\(${r[0]} ${r[2].startsWith('\\approx') ? '' : '= '}${r[2]}\\), also \\(${ZEICHEN[r[1]]}\\).` }),
     wahrFalschSchritt({ aussagen: aus.map(([t, w, h]) => ({ tex: `\\(${t}\\)`, wahr: w, hinweis: h })), tipps: [tipp], loesung: aus.map(([t, w]) => `\\(${t}\\): ${w ? 'wahr' : 'falsch'}`).join('; ') }),
     ziehen('z', auswahl([...MITTEL, ...SCHWER], 8))] });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'zuordnen', titel: 'Zahlen zuordnen' },
+  { id: 'rational', titel: 'Rationale Zahlen' },
+  { id: 'genau', titel: 'Rechenergebnisse und Aussagen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { zuordnen: 'leicht', rational: 'mittel', genau: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }

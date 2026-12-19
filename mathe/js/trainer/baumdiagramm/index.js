@@ -21,12 +21,18 @@ const THEMEN = [
 ];
 const cap = (w) => w[0].toUpperCase() + w.slice(1);
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'mit', titel: 'Ziehen mit Zurücklegen' },
+  { id: 'ohne', titel: 'Ziehen ohne Zurücklegen' },
+];
+
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = Math.random() < 0.5 ? 'mit' : 'ohne';
   const r = zufall(2, 7), b = zufall(2, 7), N = r + b;
   const th = wahl(THEMEN);
   const [[c1, a1, k1], [c2, a2, k2]] = th.f;
   const KURZ = { r: k1, b: k2 };
-  const mit = stufe === 'leicht';
+  const mit = art ? art === 'mit' : stufe === 'leicht';
   const p1 = { r: B(r, N), b: B(b, N) };
   const p2 = mit ? { rr: B(r, N), rb: B(b, N), br: B(r, N), bb: B(b, N) } : { rr: B(r - 1, N - 1), rb: B(b, N - 1), br: B(r, N - 1), bb: B(b - 1, N - 1) };
   const pfad = { rr: p1.r.mul(p2.rr), rb: p1.r.mul(p2.rb), br: p1.b.mul(p2.br), bb: p1.b.mul(p2.bb) };

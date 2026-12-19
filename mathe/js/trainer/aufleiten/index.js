@@ -3,14 +3,14 @@
 import { Polynom } from '../../core/polynom.js';
 import { Bruch } from '../../core/bruch.js';
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, nichtNull, mengeTex, pruefeMenge, zahlWert } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, mengeTex, pruefeMenge, zahlWert, artZweig } from '../gemeinsam.js';
 
 export const titel = 'Grafisches Aufleiten';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 
 const stamm = (p) => new Polynom([0, ...p.k.map((c, i) => c.div(i + 1))]);
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const doppelt = stufe === 'schwer' && Math.random() < 0.4;
   const k = wahl([1, -1, 0.5, -0.5]);
   let p, q;
@@ -88,3 +88,14 @@ export function neueAufgabe(stufe) {
 }
 
 export { nichtNull };
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'extrema', titel: 'Extremstellen der Stammfunktion' },
+  { id: 'wende', titel: 'Extrem- und Wendestellen' },
+  { id: 'monotonie', titel: 'Mit Monotonie der Stammfunktion' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { extrema: 'leicht', wende: 'mittel', monotonie: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
+}

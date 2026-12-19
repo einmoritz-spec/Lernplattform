@@ -1,6 +1,6 @@
 // Textaufgaben: lineare Funktionen im Alltag
 
-import { zahlSchritt as Z, termSchritt as T, stellen, wahl, zufall, zt, kontextGrafik, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, termSchritt as T, stellen, wahl, zufall, zt, kontextGrafik, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -59,4 +59,6 @@ function taxi() {
 }
 
 const VORLAGEN = { leicht: [kerze, tank, () => tarif(false)], mittel: [taxi, () => tarif(false), tank, kerze], schwer: [() => tarif(true), taxi] };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'tarif', titel: 'Tarife vergleichen', g: (s) => tarif(s === 'schwer') }, { id: 'kerze', titel: 'Abbrennende Kerze', g: kerze }, { id: 'tank', titel: 'Tank füllen und leeren', g: tank }, { id: 'taxi', titel: 'Taxifahrt', g: taxi }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

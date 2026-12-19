@@ -1,6 +1,6 @@
 // Textaufgaben: Binomialverteilung im Sachkontext
 
-import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, wahl, zufall, zt, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -49,4 +49,6 @@ function strafstoss() {
 }
 
 const VORLAGEN = { leicht: [multipleChoice, qualitaet], mittel: [qualitaet, multipleChoice, strafstoss], schwer: [strafstoss, qualitaet, multipleChoice] };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'mc', titel: 'Multiple-Choice-Test', g: multipleChoice }, { id: 'qualitaet', titel: 'Qualitätskontrolle', g: qualitaet }, { id: 'strafstoss', titel: 'Strafstöße', g: strafstoss }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

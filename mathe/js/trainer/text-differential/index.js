@@ -1,6 +1,6 @@
 // Textaufgaben: Ableitung als momentane Änderungsrate im Sachkontext
 
-import { zahlSchritt as Z, auswahlSchritt as A, wahl, zufall, zt, kontextGrafik, ausVorlagen } from '../textaufgaben/gemeinsam.js';
+import { zahlSchritt as Z, auswahlSchritt as A, wahl, zufall, zt, kontextGrafik, ausVorlagen, artenAusKarte } from '../textaufgaben/gemeinsam.js';
 
 export const titel = 'Textaufgaben';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -56,4 +56,6 @@ function temperatur() {
 }
 
 const VORLAGEN = { leicht: [auto, temperatur], mittel: [temperatur, auto, wasserstand], schwer: [wasserstand, temperatur] };
-export const neueAufgabe = (stufe) => ausVorlagen(VORLAGEN, stufe);
+const KARTE = artenAusKarte([{ id: 'auto', titel: 'Bewegung: Weg und Geschwindigkeit', g: auto }, { id: 'temperatur', titel: 'Temperaturverlauf', g: temperatur }, { id: 'wasserstand', titel: 'Wasserstand', g: wasserstand }], VORLAGEN);
+export const arten = KARTE.arten;
+export const neueAufgabe = KARTE.neueAufgabe;

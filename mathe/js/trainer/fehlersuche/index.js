@@ -121,7 +121,20 @@ function zuordnen(n) {
   });
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'gleichung', titel: 'Fehler in Gleichungen' },
+  { id: 'terme', titel: 'Fehler in Termen und Potenzen' },
+  { id: 'aussagen', titel: 'Wahr oder falsch?' },
+  { id: 'zuordnen', titel: 'Terme und Ergebnisse zuordnen' },
+];
+
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(arten).id;
+  const n = stufe === 'leicht' ? 3 : stufe === 'mittel' ? 4 : 5;
+  if (art === 'gleichung') return aufgabeGleichung(stufe !== 'leicht');
+  if (art === 'terme') return stufe === 'schwer' ? wahl([terme, potenzen])() : terme();
+  if (art === 'aussagen') return aussagen(n);
+  if (art === 'zuordnen') return zuordnen(n);
   if (stufe === 'leicht') return wahl([() => aufgabeGleichung(false), () => aussagen(3), () => zuordnen(3)])();
   if (stufe === 'mittel') return wahl([() => aufgabeGleichung(true), terme, () => aussagen(4), () => zuordnen(4)])();
   return wahl([terme, potenzen, () => aussagen(5), () => zuordnen(5), () => aufgabeGleichung(true)])();

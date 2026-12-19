@@ -12,9 +12,9 @@ const fk = (v) => (v === 1 ? '' : v === -1 ? '-' : String(v));
 const quad = (a, b, c) => `${fk(a)}x^2${b ? ` ${vz(b).replace(/(\d+)/, (m) => (m === '1' ? '' : m))}x` : ''}${c ? ` ${vz(c)}` : ''}`;
 const lin = (m, n) => (m ? `${fk(m)}x${n ? ` ${vz(n)}` : ''}` : `${n}`);
 
-function aufgabe(stufe) {
+function aufgabe(stufe, art) {
   const a = stufe === 'schwer' ? wahl([2, -1, -2, 3]) : wahl([1, 1, -1]);
-  const fall = stufe === 'leicht' ? 'zwei' : wahl(['zwei', 'zwei', 'eins', 'keine']);
+  const fall = art === 'schnitt' ? 'zwei' : art === 'tangente' ? 'eins' : art === 'lage' ? wahl(['zwei', 'eins', 'keine', 'keine']) : stufe === 'leicht' ? 'zwei' : wahl(['zwei', 'zwei', 'eins', 'keine']);
   let x1 = zufall(-4, 3), x2 = fall === 'eins' ? x1 : x1 + zufall(1, 4);
   if (fall === 'zwei' && x1 === x2) x2++;
   // Differenz f - g = a(x - x1)(x - x2) (bei 'keine': a((x - h)^2 + 1))
@@ -39,4 +39,9 @@ function aufgabe(stufe) {
   return folge({ text: 'Bestimme die Schnittpunkte der Parabel \\(f\\) mit der Geraden \\(g\\).', tex: [`f(x) = ${quad(a, b, c)}`, `g(x) = ${lin(m, n)}`], grafik: { funktionen: [{ f, farbe: FARBEN[0] }, { f: g, farbe: FARBEN[1] }], punkte: [], mitte, einheiten: { x: 16, y: 16 } }, schritte, grafikNach: (sid) => (sid === letzte && pkt.length ? { punkte: pkt.map((p) => ({ ...p, farbe: '#111827', r: 5 })) } : null) });
 }
 
-export const neueAufgabe = aufgabe;
+export const arten = [
+  { id: 'schnitt', titel: 'Zwei Schnittpunkte berechnen' },
+  { id: 'lage', titel: 'Lage untersuchen (Diskriminante)' },
+  { id: 'tangente', titel: 'Gerade berührt die Parabel' },
+];
+export const neueAufgabe = (stufe, art) => aufgabe(stufe, art === 'mix' ? wahl(arten).id : art);

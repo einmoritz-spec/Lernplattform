@@ -1,6 +1,6 @@
 // Trainer: Daten erfassen, darstellen und ablesen (Klasse 5/6)
 
-import { wahl, zufall, mischen } from '../gemeinsam.js';
+import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
 import { zahlSchritt as Z, auswahlSchritt as A, folge, z } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Daten darstellen';
@@ -14,7 +14,7 @@ const THEMEN = [
 ];
 const strich = (n) => '|'.repeat(n).replace(/\|\|\|\|\|/g, '卌 ').trim();
 
-export function neueAufgabe(stufe) {
+function neueAufgabeStufe(stufe) {
   const t = wahl(THEMEN);
   const kat = t.kat.slice(0, stufe === 'leicht' ? 4 : t.kat.length);
   const werte = kat.map(() => zufall(1, stufe === 'leicht' ? 9 : 12));
@@ -36,4 +36,15 @@ export function neueAufgabe(stufe) {
   return folge({ text: `Umfrage: ${t.frage}.${tab ? ' Ergebnis als Strichliste:' : ' Das Säulendiagramm zeigt das Ergebnis.'}`,
     tex: tab ? [`\\begin{array}{l|l}${kat.map((k, i) => `\\text{${k}} & \\text{${strich(werte[i])}}`).join('\\\\')}\\end{array}`] : null,
     balken: { werte, labels: kat, alleFarbig: true }, schritte: sch });
+}
+
+// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+export const arten = [
+  { id: 'strichliste', titel: 'Strichliste auswerten' },
+  { id: 'saeulen', titel: 'Säulendiagramm und Anteile' },
+  { id: 'durchschnitt', titel: 'Durchschnitt pro Antwort' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { strichliste: 'leicht', saeulen: 'mittel', durchschnitt: 'schwer' }, stufe));
+  return neueAufgabeStufe(stufe);
 }
