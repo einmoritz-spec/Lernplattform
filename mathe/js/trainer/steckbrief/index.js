@@ -33,7 +33,25 @@ const zeileTex = (z) => {
 };
 const zeileText = (z) => z.map((c, i) => `${c}*${VARS[i]}`).join('+');
 
-function erzeuge(stufe) {
+function dreiPunkte() {
+  for (;;) {
+    const a = wahl([-2, -1, -0.5, 0.5, 1, 2]), b = zufall(-4, 4), c = zufall(-5, 5);
+    const p = new Polynom([c, b, a]);
+    const xs = mischen([-3, -2, -1, 0, 1, 2, 3]).slice(0, 3).sort((u, v) => u - v);
+    const ys = xs.map((x) => p.wert(x));
+    if (ys.some((y) => Math.abs(y) > 12 || !Number.isInteger(y))) continue;
+    const N = ['A', 'B', 'C'];
+    return {
+      g: 2, p,
+      text: `Der Graph einer quadratischen Funktion geht durch die Punkte ${xs.map((x, i) => `\\(${N[i]}\\left(${x} \\mid ${ys[i]}\\right)\\)`).join(', ').replace(/, ([^,]*)$/, ' und $1')}.`,
+      bed: xs.map((x, i) => ({ k: 0, x, w: ys[i], satz: `\\(${N[i]}\\) liegt auf dem Graphen` })),
+      punkte: xs.map((x, i) => ({ x, y: ys[i], label: N[i] })),
+    };
+  }
+}
+
+function erzeuge(stufe, art) {
+  if (art === 'dreipunkte') return dreiPunkte();
   if (stufe === 'leicht') {
     // Parabel mit Scheitelpunkt und weiterem Punkt
     for (;;) {
@@ -110,8 +128,16 @@ const ABL = {
 const TERM_REGEL = 'Setze die Zahlen für \\(a, b, c, \\ldots\\) aus dem Gleichungssystem in den Ansatz ein.';
 const ABL_REGEL = 'Die Buchstaben \\(a, b, c\\) behandelst du wie Zahlen: Potenzregel \\((x^n)\' = n \\cdot x^{n-1}\\), Faktoren bleiben stehen, eine Zahl ohne \\(x\\) fällt weg.';
 
-export function neueAufgabe(stufe) {
-  const A = erzeuge(stufe), { g, p } = A;
+export const arten = [
+  { id: 'dreipunkte', titel: 'Parabel durch drei Punkte' },
+  { id: 'scheitel', titel: 'Parabel mit Scheitelpunkt' },
+  { id: 'extrem', titel: '3. Grades: Extrem- und Wendestelle' },
+  { id: 'wende', titel: '3. Grades: Wendepunkt mit Steigung' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(['dreipunkte', 'scheitel', 'extrem', 'wende']);
+  if (art && art !== 'dreipunkte') stufe = { scheitel: 'leicht', extrem: 'mittel', wende: 'schwer' }[art] || stufe;
+  const A = erzeuge(stufe, art), { g, p } = A;
   const vars = VARS.slice(0, g + 1);
   const koef = vars.map((_, i) => p.koef(g - i));
   const fertig = [];
@@ -191,7 +217,7 @@ export function neueAufgabe(stufe) {
       },
       tipps: [
         A.bed.some((b) => b.k === 0 && b.x === 0) ? `Aus \\(f(0)\\) kennst du \\(${vars[g]}\\) sofort.` : 'Löse eine Gleichung nach einer Variablen auf und setze sie in die anderen ein.',
-        g === 3 ? "Die Bedingung mit \\(f''\\) enthält nur \\(a\\) und \\(b\\)." : "Die Bedingung mit \\(f'\\) enthält nur \\(a\\) und \\(b\\).",
+        !A.bed.some((b) => b.k > 0) ? 'Zieh zwei Gleichungen voneinander ab – dann fällt \\(c\\) weg.' : g === 3 ? "Die Bedingung mit \\(f''\\) enthält nur \\(a\\) und \\(b\\)." : "Die Bedingung mit \\(f'\\) enthält nur \\(a\\) und \\(b\\).",
         'Mach am Ende die Probe: Setze \\(a, b, \\ldots\\) in alle Gleichungen ein.',
       ],
       loesung: `\\(${vars.map((v, i) => `${v} = ${T(koef[i])}`).join(',\\ ')}\\)`, loesungWert: true,
@@ -212,7 +238,7 @@ export function neueAufgabe(stufe) {
     }),
   };
 
-  const reihe = ['grad', 'abl', ...A.bed.map((_, i) => `b${i}`), 'lgs', 'term'];
+  const reihe = ['grad', ...(A.bed.some((b) => b.k > 0) ? ['abl'] : []), ...A.bed.map((_, i) => `b${i}`), 'lgs', 'term'];
   const bild = () => ({
     funktionen: gezeigt.has('term') ? [{ f: (x) => p.wert(x), farbe: FARBEN[0] }] : [],
     punkte: A.punkte.map((q) => ({ ...q, farbe: FARBEN[5] })),

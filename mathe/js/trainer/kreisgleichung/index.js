@@ -2,7 +2,7 @@
 
 import { FARBEN } from '../../ui/grafik.js';
 import { merke } from '../../core/diagnose.js';
-import { wahl, zufall, nichtNull, zahlWert, dezTex, T } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, zahlWert, dezTex, T, artZweig } from '../gemeinsam.js';
 
 export const titel = 'Kreisgleichung';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -20,7 +20,13 @@ const klam = (v, x) => (v === 0 ? x : `${x} ${v < 0 ? '+' : '-'} ${Math.abs(v)}`
 const nahe = (e, s) => { const v = zahlWert(e); return Number.isFinite(v) && Math.abs(v - s) <= 0.006; };
 const kreis = (a, b, r, farbe = FARBEN[0]) => ({ punkte: Array.from({ length: 120 }, (_, i) => [a + r * Math.cos((i / 120) * 2 * Math.PI), b + r * Math.sin((i / 120) * 2 * Math.PI)]), farbe, fuellen: false, breite: 2.6 });
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'ablesen', titel: 'Mittelpunkt und Radius ablesen' },
+  { id: 'ergaenzung', titel: 'Quadratische Ergänzung' },
+  { id: 'lage', titel: 'Lage von Punkt und Gerade' },
+];
+export function neueAufgabe(stufe, aart) {
+  ({ stufe } = artZweig(aart, { ablesen: 'leicht', ergaenzung: 'mittel', lage: 'schwer' }, stufe));
   const a = zufall(-4, 4), b = zufall(-4, 4);
   const r2 = stufe === 'leicht' ? wahl([4, 9, 16, 25, 5, 8, 10]) : wahl([4, 9, 16, 25]);
   const r = Math.sqrt(r2);

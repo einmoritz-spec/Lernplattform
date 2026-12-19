@@ -1,5 +1,5 @@
 // Trainer: Übergänge und Markow-Ketten (zwei Zustände)
-import { wahl } from '../gemeinsam.js';
+import { wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Übergangsmatrizen';
@@ -13,7 +13,13 @@ const SZ = [
   { a: 'F', b: 'B', text: 'Mitglieder eines Vereins wechseln jeden Monat zwischen Fußball (\\(F\\)) und Basketball (\\(B\\)).' },
 ];
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'matrix', titel: 'Übergangsmatrix aufstellen' },
+  { id: 'schritte', titel: 'Verteilung nach Schritten' },
+  { id: 'stabil', titel: 'Stabile Verteilung' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { matrix: 'leicht', schritte: 'mittel', stabil: 'schwer' }, stufe));
   const s = wahl(SZ), p = wahl([0.1, 0.2, 0.3, 0.4]), q = wahl([0.1, 0.2, 0.3, 0.5]);
   // p: Wechsel a→b, q: Wechsel b→a; Spaltenvektor (Anteil a, Anteil b)
   const M = `\\begin{pmatrix} ${z(1 - p)} & ${z(q)} \\\\ ${z(p)} & ${z(1 - q)} \\end{pmatrix}`;

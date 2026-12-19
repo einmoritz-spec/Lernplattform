@@ -34,7 +34,14 @@ const pruefeP = (eingabe, soll, faelle, hinweis, tol = 0.006) => {
   return { ok: false, hinweis };
 };
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'einseitig', titel: 'Höchstens und mindestens' },
+  { id: 'intervall', titel: 'Intervalle und σ-Umgebungen' },
+  { id: 'quantil', titel: 'Grenze gesucht' },
+];
+const REIHEN = { einseitig: ['le', 'ge'], intervall: ['zw', 'sig'], quantil: ['le', 'quantil'] };
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(Object.keys(REIHEN));
   const sz = wahl(SZENEN), mu = wahl(sz.mu), s = wahl(sz.s);
   const a = mu - zufall(1, 4) * Math.round(s / 2), b = mu + zufall(1, 4) * Math.round(s / 2);
   const k = wahl([1, 2]);
@@ -118,7 +125,7 @@ export function neueAufgabe(stufe) {
       loesung: `\\(c = ${mu} + ${dezTex(PhiInv(pz), 3)} \\cdot ${s} \\approx ${dezTex(q, 2)}\\)`, loesungWert: true, zusammenfassung: () => `\\(c \\approx ${dezTex(q, 2)}\\text{ ${sz.e}}\\)`,
     }),
   };
-  const reihe = stufe === 'leicht' ? ['le', 'ge', 'sig'] : stufe === 'mittel' ? ['le', 'zw', 'ge'] : ['zw', 'sig', 'quantil'];
+  const reihe = REIHEN[art] || (stufe === 'leicht' ? ['le', 'ge', 'sig'] : stufe === 'mittel' ? ['le', 'zw', 'ge'] : ['zw', 'sig', 'quantil']);
 
   // Glockenkurve in skalierten Koordinaten
   const sx = 2.4, sy = 26, X = (v) => ((v - mu) / s) * sx, f = (x) => phi(x / sx) * sy;

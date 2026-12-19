@@ -57,8 +57,13 @@ function geradeEbene() {
   }
 }
 
-export function neueAufgabe(stufe) {
-  const typ = stufe === 'leicht' ? 'gg' : stufe === 'mittel' ? 'ge' : wahl(['gg', 'ge']);
+export const arten = [
+  { id: 'gg', titel: 'Gerade und Gerade' },
+  { id: 'ge', titel: 'Gerade und Ebene' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(['gg', 'ge']);
+  const typ = art === 'gg' || art === 'ge' ? art : stufe === 'leicht' ? 'gg' : stufe === 'mittel' ? 'ge' : wahl(['gg', 'ge']);
   return typ === 'gg' ? aufgabeGG(stufe) : aufgabeGE(stufe);
 }
 

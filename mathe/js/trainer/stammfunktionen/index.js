@@ -89,8 +89,17 @@ function summand(art) {
   }
 }
 
-export function neueAufgabe(stufe) {
-  const plan = stufe === 'leicht' ? ['potenz', 'potenz', 'konstante']
+export const arten = [
+  { id: 'potenz', titel: 'Potenzregel' },
+  { id: 'wurzelbruch', titel: 'Wurzeln und Brüche' },
+  { id: 'trigexp', titel: 'Sinus, Kosinus und e-Funktion' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(['potenz', 'wurzelbruch', 'trigexp']);
+  const plan = art === 'potenz' ? wahl([['potenz', 'potenz', 'konstante'], ['potenz', 'potenz', 'potenz', 'konstante'], ['potenz', 'konstante']])
+    : art === 'wurzelbruch' ? wahl([['potenz', 'wurzel', 'konstante'], ['potenz', 'kehr', 'konstante'], ['wurzel', 'kehr'], ['potenz', 'wurzel', 'kehr']])
+      : art === 'trigexp' ? [wahl(['potenz', 'konstante']), ...mischen(['sin', 'cos', 'exp']).slice(0, wahl([1, 2]))]
+        : stufe === 'leicht' ? ['potenz', 'potenz', 'konstante']
     : stufe === 'mittel' ? ['potenz', wahl(['potenz', 'wurzel', 'kehr']), 'konstante']
       : ['potenz', wahl(['sin', 'cos', 'exp']), wahl(['wurzel', 'kehr', 'konstante'])];
   // gleiche Exponenten vermeiden

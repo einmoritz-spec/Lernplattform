@@ -28,10 +28,11 @@ function falsch(s) {
 for (const id of IDS.filter((x) => !process.env.NUR || process.env.NUR.split(',').includes(x))) {
   const mod = await import(`../js/trainer/${id}/index.js`);
   if (!mod.titel || mod.stufen?.length !== 3) melde(id, 'titel/stufen');
-  for (const stufe of mod.stufen) for (let i = 0; i < 250; i++) {
+  if (mod.arten && !mod.arten.every((x) => x.id && x.titel)) melde(id, 'arten');
+  for (const art of [undefined, ...(mod.arten || []).map((x) => x.id), ...(mod.arten ? ['mix'] : [])]) for (const stufe of mod.stufen) for (let i = 0; i < (art ? 40 : 250); i++) {
     const samen = 1000 + i;
-    const a = mitSamen(samen, () => mod.neueAufgabe(stufe));
-    const b = mitSamen(samen, () => mod.neueAufgabe(stufe));
+    const a = mitSamen(samen, () => mod.neueAufgabe(stufe, art));
+    const b = mitSamen(samen, () => mod.neueAufgabe(stufe, art));
     if (JSON.stringify([a.text, a.tex]) !== JSON.stringify([b.text, b.tex])) melde(id, stufe, 'nicht reproduzierbar');
     if (kaputt(a.text) || kaputt(JSON.stringify(a.tex))) melde(id, stufe, 'Text', a.text, a.tex);
     const ctx = { antworten: {}, nr: 0 };

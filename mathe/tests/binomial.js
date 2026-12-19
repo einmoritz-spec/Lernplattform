@@ -1,9 +1,9 @@
-import { neueAufgabe, bin, kum } from '../js/trainer/binomial/index.js';
+import { arten as ARTEN, neueAufgabe, bin, kum } from '../js/trainer/binomial/index.js';
 let fehler = 0, n = 0;
 // Kern gegen bekannte Werte
 if (Math.abs(bin(10, 0.5, 5) - 0.24609375) > 1e-12 || Math.abs(kum(10, 0.5, 10) - 1) > 1e-12) { fehler++; console.log('bin/kum'); }
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 500; i++) {
-  const a = neueAufgabe(stufe), w = a.werte;
+for (const art of [undefined, ...ARTEN.map((x) => x.id), 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 80 : 500); i++) {
+  const a = neueAufgabe(stufe, art), w = a.werte;
   const antw = {
     gleich: { p: bin(w.n, w.p, w.k1).toFixed(4) }, hoechstens: { p: kum(w.n, w.p, w.kLe).toFixed(4) },
     mindestens: { p: (100 * (1 - kum(w.n, w.p, w.kGe - 1))).toFixed(2) + '%' }, zwischen: { p: (kum(w.n, w.p, w.b) - kum(w.n, w.p, w.a - 1)).toFixed(4) },

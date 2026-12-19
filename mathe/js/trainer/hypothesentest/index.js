@@ -1,5 +1,5 @@
 // Trainer: Hypothesentest (einseitig, Binomialverteilung)
-import { zufall, wahl } from '../gemeinsam.js';
+import { zufall, wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { kum, bin } from '../binomial/index.js';
 
@@ -20,7 +20,13 @@ const grenzeLinks = (n, p, a) => { let g = -1; for (let k = 0; k <= n; k++) if (
 // typische Fehlwerte, die der richtigen Lösung nicht entsprechen dürfen
 const ohne = (soll, liste, tol = 0.002) => liste.filter((f) => Math.abs(f.werte[0] - soll) > tol);
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'entscheidung', titel: 'Entscheidung und Fehler 1. Art' },
+  { id: 'ablehnung', titel: 'Ablehnungsbereich bestimmen' },
+  { id: 'fehler2', titel: 'Mit Fehler 2. Art' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { entscheidung: 'leicht', ablehnung: 'mittel', fehler2: 'schwer' }, stufe));
   const s = wahl(SZ), rechts = s.ziel === 'rechts';
   const n = wahl([20, 25, 50, 100]), p = rechts ? wahl([0.1, 0.2, 0.25, 0.3]) : wahl([0.7, 0.75, 0.8, 0.9]), a = 0.05;
   const k = rechts ? grenzeRechts(n, p, a) : grenzeLinks(n, p, a);

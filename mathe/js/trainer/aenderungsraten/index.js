@@ -4,7 +4,7 @@ import { Polynom } from '../../core/polynom.js';
 import { Bruch } from '../../core/bruch.js';
 const P = (l) => new Polynom(l.map((v) => Bruch.ausDezimal(v)));
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, nichtNull, zahlWert, dezTex, T } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, zahlWert, dezTex, T, artZweig } from '../gemeinsam.js';
 import { merke } from '../../core/diagnose.js';
 
 export const titel = 'Änderungsraten';
@@ -13,7 +13,12 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const nahe = (e, s) => { const v = zahlWert(e); return Number.isFinite(v) && Math.abs(v - s) <= 0.006 + Math.abs(s) * 1e-4; };
 const k = (v) => (v < 0 ? `(${v})` : `${v}`);
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'funktion', titel: 'Am Funktionsterm' },
+  { id: 'sachaufgabe', titel: 'Sachaufgabe: Geschwindigkeit' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { funktion: stufe === 'schwer' ? 'mittel' : stufe, sachaufgabe: 'schwer' }, stufe));
   let p, x1, x2, x0, text, einheit = '', name = 'f', vName = 'x', sach = null;
   if (stufe === 'schwer') {
     const v0 = wahl([15, 20, 25]), h0 = wahl([0, 1, 2]);

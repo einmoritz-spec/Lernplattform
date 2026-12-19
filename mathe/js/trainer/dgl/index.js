@@ -1,5 +1,5 @@
 // Trainer: Differentialgleichungen des Wachstums
-import { zufall, wahl } from '../gemeinsam.js';
+import { zufall, wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Differentialgleichungen';
@@ -7,7 +7,13 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const anders = (liste, soll, tol) => liste.filter((e) => e.werte.every((v) => Number.isFinite(v)) && !e.werte.every((v, i) => Math.abs(v - soll[i]) < tol));
 const z = (v, n = 2) => String(+v.toFixed(n)).replace('.', '{,}');
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'wachstum', titel: 'Exponentielles Wachstum' },
+  { id: 'zerfall', titel: 'Zerfall und Halbwertszeit' },
+  { id: 'beschraenkt', titel: 'Beschränktes Wachstum' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { wachstum: 'leicht', zerfall: 'mittel', beschraenkt: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     const k = wahl([0.05, 0.1, 0.2, -0.1, -0.05, 0.15]), c = wahl([50, 100, 200, 500]), t = zufall(2, 10), w = c * Math.exp(k * t);
     return folge({ text: `Eine Größe \\(f(t)\\) erfüllt die Differentialgleichung mit dem Anfangswert \\(f(0) = ${c}\\).`, tex: `f'(t) = ${z(k)} \\cdot f(t)`, schritte: [

@@ -1,6 +1,6 @@
 // Trainer: Vierfeldertafel, Baumdiagramm, bedingte Wahrscheinlichkeit, Unabhängigkeit
 
-import { wahl, zufall, zahlWert, dezTex } from '../gemeinsam.js';
+import { wahl, zufall, zahlWert, dezTex, artZweig } from '../gemeinsam.js';
 import { merke } from '../../core/diagnose.js';
 
 export const titel = 'Vierfeldertafel und Baumdiagramm';
@@ -25,7 +25,13 @@ const pruefeP = (eingabe, soll, faelle, hinweis, tol = 6e-4) => {
 const z = (v) => dezTex(v, 4);
 const quer = (x) => `\\overline{${x}}`;
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'bedingt', titel: 'Tafel und bedingte Wahrscheinlichkeit' },
+  { id: 'bayes', titel: 'Satz von Bayes' },
+  { id: 'unabhaengig', titel: 'Unabhängigkeit prüfen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { bedingt: 'leicht', bayes: 'mittel', unabhaengig: 'schwer' }, stufe));
   const sz = wahl(SZENEN);
   const fertig = [];
   const A = sz.A, B = sz.B;

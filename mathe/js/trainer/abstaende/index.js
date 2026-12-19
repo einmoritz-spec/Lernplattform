@@ -1,6 +1,6 @@
 // Trainer: Abstände im Raum (Punkt–Ebene, Punkt–Gerade, windschiefe Geraden)
 
-import { zahlWert, zahlGleich, dezTex } from '../gemeinsam.js';
+import { zahlWert, zahlGleich, dezTex, artZweig } from '../gemeinsam.js';
 import { merke } from '../../core/diagnose.js';
 import { R, wahl, zufall, zv, zvNicht0, parallel, vTex, pTex, gTex, koordTex, punktFeld, liesPunkt, liesVektor, gleich, pruefeVektor } from '../raum-gemeinsam.js';
 
@@ -14,7 +14,13 @@ const abstFeld = { art: 'felder', felder: [{ name: 'd', label: 'd \\approx', vor
 const kk = (v) => (v < 0 ? `(${v})` : `${v}`);
 const nahe = (e, s) => { const v = zahlWert(e); return Number.isFinite(v) && Math.abs(v - s) <= 0.011; };
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'punktebene', titel: 'Punkt – Ebene' },
+  { id: 'punktgerade', titel: 'Punkt – Gerade' },
+  { id: 'windschief', titel: 'Windschiefe Geraden' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { punktebene: 'leicht', punktgerade: 'mittel', windschief: 'schwer' }, stufe));
   if (stufe === 'leicht') return punktEbene();
   if (stufe === 'mittel') return punktGerade();
   return windschief();

@@ -1,6 +1,6 @@
 // Trainer: Rotationskörper – Volumen bei Rotation um die x-Achse
 import { FARBEN } from '../../ui/grafik.js';
-import { zufall, wahl } from '../gemeinsam.js';
+import { zufall, wahl, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt } from '../funktionsklassen/gemeinsam.js';
 
 export const titel = 'Rotationsvolumen';
@@ -15,7 +15,13 @@ const NICHT_QUADRIERT = 'Du hast \\(f(x)\\) selbst integriert. Für das Volumen 
 const FORMEL = 'V = \\pi \\int_a^b \\big(f(x)\\big)^2\\,dx';
 const graf = (f, a, b, ymax) => { const fi = (x) => (x >= a - 1e-9 && x <= b + 1e-9 ? f(x) : NaN); return { funktionen: [{ f, farbe: '#94a3b8', breite: 1.6 }, { f: fi, farbe: FARBEN[0] }, { f: (x) => -fi(x), farbe: FARBEN[0], gestrichelt: true }], polygone: [{ punkte: [[b, f(b)], [b, -f(b)]], farbe: FARBEN[0], fuellen: false, breite: 2 }], flaechen: [{ f, g: (x) => -f(x), a, b, farbe: FARBEN[0] }], mitte: { x: (a + b) / 2, y: 0 }, einheiten: { x: (b - a) * 1.6 + 2, y: ymax * 2.6 + 2 } }; };
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'grundkoerper', titel: 'Kegel und Zylinder' },
+  { id: 'wurzel', titel: 'Wurzelfunktion' },
+  { id: 'kegelstumpf', titel: 'Kegelstumpf' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { grundkoerper: 'leicht', wurzel: 'mittel', kegelstumpf: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     const variante = wahl(['kegel', 'kegel', 'kegel', 'zylinder', 'zylinder']);
     if (variante === 'zylinder') {

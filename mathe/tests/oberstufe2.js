@@ -4,9 +4,10 @@ import { neueAufgabe as ae } from '../js/trainer/aenderungsraten/index.js';
 import { neueAufgabe as au } from '../js/trainer/aufleiten/index.js';
 let fehler = 0, n = 0;
 if (Math.abs(Phi(1.96) - 0.9750) > 1e-4 || Math.abs(Phi(-1) - 0.1587) > 1e-4) { fehler++; console.log('Phi'); }
-for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < 400; i++) {
+for (const art of [undefined, 'A', 'B', 'C', 'mix']) for (const stufe of ['leicht', 'mittel', 'schwer']) for (let i = 0; i < (art ? 80 : 400); i++) {
   for (const [name, f] of [['nv', nv], ['kg', kg], ['ae', ae], ['au', au]]) {
-    const a = f(stufe), w = a.werte; const ctx = { antworten: {} }; let s;
+    const ARTN = { nv: { A: 'einseitig', B: 'intervall', C: 'quantil' }, kg: { A: 'ablesen', B: 'ergaenzung', C: 'lage' }, ae: { A: 'funktion', B: 'sachaufgabe', C: 'funktion' }, au: {} }[name];
+    const a = f(stufe, art === 'mix' ? 'mix' : ARTN[art]), w = a.werte; const ctx = { antworten: {} }; let s;
     if (name === 'kg' && stufe === 'schwer') { const d = w.dG, r = w.r; const ok = w.art === 'tangente' ? Math.abs(d - r) < 1e-3 : w.art === 'sekante' ? d < r - 1e-3 : d > r + 1e-3; if (!ok) { fehler++; console.log('Lage Gerade', w.art, d, r); } }
     while ((s = a.naechster(ctx))) {
       n++;
