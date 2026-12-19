@@ -92,8 +92,8 @@ section{padding:56px 0}
 .bild.handy .tel{position:relative;width:min(240px,42%);border-radius:24px;overflow:hidden;border:6px solid #1d2433;line-height:0}
 .pin{position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(110,116,128,.32);color:#fff;font-weight:800;font-size:9px;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.12);display:grid;place-items:center;line-height:1;padding:0;text-shadow:0 0 2px rgba(0,0,0,.5);transition:transform .15s,background .15s}
 .pin:hover{background:rgba(110,116,128,.6)}
-.pin.an{transform:translate(-50%,-50%) scale(1.2);background:var(--f,var(--ak));border-color:#fff;text-shadow:none;box-shadow:0 1px 5px rgba(0,0,0,.25)}
-.pin.an::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--f,var(--ak));animation:puls 1.4s ease-out infinite}
+.pin.an{transform:translate(-50%,-50%) scale(1.2);background:color-mix(in srgb,var(--f,var(--ak)) 55%,transparent);border-color:rgba(255,255,255,.75);text-shadow:0 0 2px rgba(0,0,0,.45);box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.pin.an::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid color-mix(in srgb,var(--f,var(--ak)) 60%,transparent);animation:puls 1.4s ease-out infinite}
 @keyframes puls{from{opacity:1;transform:scale(.8)}to{opacity:0;transform:scale(1.5)}}
 .unten{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0;border-top:1px solid var(--linie)}
 .pkt{list-style:none;margin:0;padding:10px}
