@@ -1,7 +1,7 @@
 // Schritt-Aufgaben: Jede Aufgabe besteht aus Schritten, die nacheinander geprüft werden.
 // Ein Trainer liefert eine Aufgabe mit  naechster(ctx) → Schritt | null.
 
-import { baueEingabe } from './eingaben.js';
+import { baueEingabe, leseTeil } from './eingaben.js';
 import { einlesen, tex } from '../core/ausdruck.js';
 import { formel, mitFormeln } from './formel.js';
 import { icon } from './icons.js';
@@ -32,7 +32,10 @@ export function ansatzTipp(loesung) {
 const INDEX = '₁₂₃₄₅₆₇₈₉';
 
 export class SchrittAnsicht {
-  constructor(huelle, { onGrafik, onFertig, onProtokoll, loeserLink = null, erklaerung = null, titel = '', mitLeiste = true } = {}) {
+  constructor(huelle, { onGrafik, onFertig, onProtokoll, loeserLink = null, erklaerung = null, titel = '', mitLeiste = true, wozu = null, frei = null, onModus = null } = {}) {
+    this.wozu = wozu;
+    this.frei = frei;
+    this.onModus = onModus;
     this.loeserLink = loeserLink;
     this.mitLeiste = mitLeiste;
     this.huelle = huelle;
@@ -44,30 +47,57 @@ export class SchrittAnsicht {
   }
 
   // rueckblick: gespeichertes Protokoll – alle Schritte werden mit Lösung und den damaligen Eingaben gezeigt
-  starte(aufgabe, { rueckblick = null } = {}) {
+  // kopie: erzeugt dieselbe Aufgabe noch einmal (gleicher Samen) – für den Lösungsweg-Überblick und „Frei lösen“
+  starte(aufgabe, { rueckblick = null, modus = 'schritte', kopie = null } = {}) {
     this.aufgabe = aufgabe;
     this.ctx = { antworten: {}, tipps: 0, aufgedeckt: 0, nr: 0 };
     this.rueckblick = rueckblick;
     this.muster = !!rueckblick;
     this.prot = { schritte: {}, reihenfolge: [], muster: false, fertig: false };
+    this.weg = kopie ? simuliere(kopie()) : null;
+    this.huelle._ansicht = this;
+    const freiMoeglich = !!(this.frei && this.weg?.length && !rueckblick);
+    this.modus = freiMoeglich && modus === 'frei' ? 'frei' : 'schritte';
+    const modusWahl = freiMoeglich ? `<div class="modus-wahl" role="group" aria-label="Lösungsweise">
+        <button data-m="schritte" class="${this.modus === 'schritte' ? 'an' : ''}" data-tip="Mit Anleitung, Schritt für Schritt">${icon('liste')}<span>Schritt für Schritt</span></button>
+        <button data-m="frei" class="${this.modus === 'frei' ? 'an' : ''}" data-tip="Selbst rechnen, nur die Ergebnisse eingeben">${icon('check')}<span>Frei lösen</span></button></div>` : '';
     this.huelle.innerHTML = `
       <div class="hilfe-leiste"${this.mitLeiste ? '' : ' hidden'}>
         ${this.erklaerung ? `<button class="hilfe-knopf" data-h="wie">${icon('buch')}<span>Anleitung</span></button>` : ''}
         ${rueckblick ? '' : `<button class="hilfe-knopf" data-h="muster">${icon('liste')}<span>Musterlösung</span></button>`}
       </div>
       <div class="aufgabe">
-        <span class="aufgabe-label">Aufgabe</span>
+        <div class="aufgabe-kopf"><span class="aufgabe-label">Aufgabe</span><span class="aufgabe-optionen">${modusWahl}</span></div>
         <div class="aufgabe-text">${mitFormeln(aufgabe.text)}</div>
         ${Array.isArray(aufgabe.tex) ? `<div class="aufgabe-formel mehrere">${aufgabe.tex.map((t) => `<span>${formel(t, { block: true })}</span>`).join('')}</div>` : aufgabe.tex ? `<div class="aufgabe-formel">${formel(aufgabe.tex, { block: true })}</div>` : ''}
       </div>
+      ${this.modus === 'schritte' && this.weg?.length >= 3 && !rueckblick ? `<div class="weg" aria-label="Lösungsweg"><span class="weg-label">Lösungsweg</span><ol>${this.weg.map((w, i) => `<li data-w="${w.s.id}"><span class="weg-nr">${i + 1}</span><span class="weg-t">${w.s.titel}</span></li>`).join('')}</ol></div>` : ''}
       <ol class="schritte"></ol>`;
     this.liste = this.huelle.querySelector('.schritte');
+    this.huelle.querySelector('.modus-wahl')?.addEventListener('click', (e) => {
+      const m = e.target.closest('[data-m]')?.dataset.m;
+      if (m && m !== this.modus) this.onModus?.(m);
+    });
     this.huelle.querySelector('.hilfe-leiste').addEventListener('click', (e) => {
       const h = e.target.closest('[data-h]')?.dataset.h;
       if (h === 'wie') this.zeigeErklaerung();
       if (h === 'muster') this.musterloesung();
     });
-    this.weiter();
+    if (this.modus === 'frei') this.starteFrei(); else this.weiter();
+  }
+
+  // Lösungsweg oben: erledigte Schritte abhaken, aktuellen hervorheben
+  wegMarke(id, zustand) {
+    const li = this.huelle.querySelector(`.weg li[data-w="${CSS.escape(id)}"]`);
+    if (!li) return;
+    if (zustand === 'aktiv') this.huelle.querySelectorAll('.weg li.aktiv').forEach((x) => x.classList.remove('aktiv'));
+    li.classList.remove('aktiv');
+    li.classList.add(zustand);
+  }
+
+  // Text „Wozu dieser Schritt?“
+  wozuText(s) {
+    return this.wozu?.(s.id, (this.weg || []).map((w) => w.s.id)) || '';
   }
 
   // Merkkasten „Anleitung“ als Fenster
@@ -91,6 +121,7 @@ export class SchrittAnsicht {
 
   // Alle restlichen Schritte mit Erklärung aufdecken
   musterloesung() {
+    if (this.modus === 'frei') { this.onModus?.('schritte', { muster: true }); return; }
     if (this.muster) return;
     this.muster = true;
     this.prot.muster = true; this.melde();
@@ -102,8 +133,10 @@ export class SchrittAnsicht {
   // „Warum?“ (gelöster Schritt) zeigt zusätzlich das Vorgehen aus den Tipps.
   erklaerBlock(s, mitErgebnis, aktiv = false, gesehen = []) {
     const teile = [];
+    const wozu = this.wozuText(s);
+    if (wozu) teile.push(`<div class="erklaer-wozu"><span>Wozu dieser Schritt?</span><p>${mitFormeln(wozu)}</p></div>`);
     if (s.erklaerung) teile.push(`<p>${mitFormeln(s.erklaerung)}</p>`);
-    if (!aktiv && s.tipps?.length) teile.push(`<ol>${s.tipps.map((t) => `<li>${mitFormeln(t)}</li>`).join('')}</ol>`);
+    if (!aktiv && s.tipps?.length) teile.push(`<div class="erklaer-thema"><span>So geht’s</span><ol>${s.tipps.map((t) => `<li>${mitFormeln(t)}</li>`).join('')}</ol></div>`);
     const e = this.erklaerung;
     if (e && !s.erklaerung && aktiv) {
       // So geht’s passend zum Schritt: zuerst die Regeln dieses Schritts (ohne schon gezeigte Tipps und ohne „Ansatz“),
@@ -163,6 +196,7 @@ export class SchrittAnsicht {
     const s = this.aufgabe.naechster(this.ctx);
     if (!s) { this.fertig(); return; }
     this.ctx.nr++;
+    this.wegMarke(s.id, 'aktiv');
     this.zeigeSchritt(s);
   }
 
@@ -284,6 +318,7 @@ export class SchrittAnsicht {
 
   abschliessen(li, s, extra, aufgedeckt) {
     li.classList.remove('aktiv');
+    this.wegMarke(s.id, 'fertig');
     const rb = this.rueckblick;
     const rbp = rb?.schritte?.[s.id];
     li.classList.add(rb ? (rbp?.eingabe != null ? (rbp.fehl?.length || rbp.tipps ? 'geloest mit-hilfe' : 'geloest') : 'aufgedeckt') : aufgedeckt ? 'aufgedeckt' : 'geloest');
@@ -313,6 +348,20 @@ export class SchrittAnsicht {
     this.prot.fertig = true; this.melde();
     const { tipps, aufgedeckt } = this.ctx;
     const ohne = !tipps && !aufgedeckt;
+    if (this.modus === 'frei') {
+      const fehl = this.freiTeile.reduce((n, w) => n + this.ps(w.s).fehl.length, 0);
+      const box = document.createElement('div');
+      box.className = 'fertig' + (fehl ? '' : ' perfekt');
+      box.innerHTML = `<span class="fertig-icon">${icon('check')}</span><div class="fertig-text"><b>${fehl ? 'Geschafft – frei gelöst.' : 'Alles auf Anhieb richtig – frei gelöst.'}</b>
+        <span>${fehl ? `${fehl} ${fehl === 1 ? 'Fehlversuch' : 'Fehlversuche'} unterwegs` : 'Ganz ohne Anleitung.'}</span></div>
+        <div class="fertig-knoepfe"><button class="knopf leise" data-a="weg">${icon('liste')}<span>Lösungsweg ansehen</span></button><button class="knopf haupt" data-a="neu"><span>Nächste Aufgabe</span>${icon('pfeil')}</button></div>`;
+      box.querySelector('[data-a="neu"]').onclick = () => this.onFertig?.({ ohneHilfe: true });
+      box.querySelector('[data-a="weg"]').onclick = () => this.onModus?.('schritte', { muster: true, nurAnsehen: true });
+      this.huelle.append(box);
+      setTimeout(() => { box.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); box.querySelector('[data-a="neu"]').focus({ preventScroll: true }); }, 60);
+      this.onFertig?.({ ohneHilfe: true, nurMelden: true });
+      return;
+    }
     const box = document.createElement('div');
     box.className = 'fertig' + (ohne ? ' perfekt' : '');
     box.innerHTML = `<span class="fertig-icon">${icon('check')}</span><div class="fertig-text"><b>${ohne ? 'Geschafft – ganz ohne Hilfe.' : 'Geschafft.'}</b>
@@ -327,3 +376,111 @@ export class SchrittAnsicht {
 }
 
 export const index = (n) => INDEX[n] || String(n + 1);
+
+// Aufgabe einmal mit der Musterlösung durchlaufen: alle Schritte mit dem Stand davor
+export function simuliere(a) {
+  const weg = [];
+  const ctx = { antworten: {}, nr: 0, tipps: 0, aufgedeckt: 0 };
+  try {
+    for (let i = 0; i < 40; i++) {
+      const s = a.naechster(ctx);
+      if (!s) break;
+      ctx.nr++;
+      weg.push({ s, ctx: { ...ctx, antworten: { ...ctx.antworten } } });
+      ctx.antworten[s.id] = s.loesungWert;
+      try { a.nachSchritt?.(s.id, ctx); } catch { /* nur Grafik */ }
+    }
+  } catch { return null; }
+  return weg;
+}
+
+const BUCHST = 'abcdefghijklmnop';
+
+// ---------- Frei lösen: nur die Ergebnisse eingeben ----------
+SchrittAnsicht.prototype.starteFrei = function () {
+  const cfg = this.frei;
+  const alle = cfg.ids === '*';
+  let teile = this.weg.filter((w) => alle || cfg.ids.includes(w.s.id));
+  if (!teile.length) teile = [this.weg.at(-1)];
+  this.freiTeile = teile;
+  const box = document.createElement('div');
+  box.className = 'frei';
+  box.innerHTML = `<div class="frei-kopf"><b>Gesucht</b><span>Rechne auf Papier und gib nur die Ergebnisse ein.</span></div>
+    ${teile.map((w, i) => {
+      const f = cfg.fragen?.[w.s.id] || {};
+      const titel = String(f.titel ?? w.s.titel).replace(/^[a-z]\) /, '');
+      const art = w.s.eingabe.art;
+      const frage = f.frage ?? (['auswahl', 'reihen', 'menge', 'punkte'].includes(art) || alle ? w.s.frage : '');
+      return `<div class="frei-teil" data-i="${i}">
+        <div class="frei-titel"><span class="frei-buchst">${BUCHST[i] || i + 1}</span><span>${titel}</span></div>
+        ${frage ? `<div class="frei-frage">${mitFormeln(frage)}</div>` : ''}
+        <div class="schritt-eingabe"></div>
+        <div class="schritt-rueck" hidden></div>
+      </div>`;
+    }).join('')}
+    <div class="schritt-knoepfe frei-knoepfe">
+      <button class="knopf haupt" data-a="pruefen">${icon('check')}<span>Ergebnisse prüfen</span></button>
+      <span class="neben-knoepfe">
+        <button class="sk" data-a="schritte">${icon('liste')}<span>Hilfe: Schritt für Schritt</span></button>
+      </span>
+    </div>`;
+  this.liste.replaceWith(box);
+  this.liste = box;
+  const teilEls = [...box.querySelectorAll('.frei-teil')];
+  teile.forEach((w, i) => {
+    const el = teilEls[i];
+    el.classList.add('aktiv');
+    w.holen = baueEingabe(w.s, el.querySelector('.schritt-eingabe'), el);
+    el.addEventListener('click', (e) => {
+      const opt = e.target.closest('[data-opt]');
+      if (!opt || !el.classList.contains('aktiv')) return;
+      el.querySelectorAll('[data-opt]').forEach((b) => b.classList.remove('gewaehlt', 'falsch'));
+      opt.classList.add('gewaehlt');
+    });
+  });
+  const pruefen = () => {
+    let leer = 0;
+    teile.forEach((w, i) => {
+      const el = teilEls[i];
+      if (w.ok) return;
+      const rueck = el.querySelector('.schritt-rueck');
+      const ein = el.querySelector('.schritt-eingabe');
+      const antwort = w.s.eingabe.art === 'auswahl' ? leseTeil(w.s.eingabe, ein) : (w.holen?.() ?? leseTeil(w.s.eingabe, ein));
+      if (antwort == null) { leer++; rueck.hidden = false; rueck.className = 'schritt-rueck leer'; rueck.innerHTML = `${icon('minus')}<span>Noch keine Eingabe.</span>`; return; }
+      diagnoseStart();
+      let r;
+      try { r = w.s.pruefe(antwort, { ...w.ctx, antworten: { ...w.ctx.antworten } }); } catch { r = { ok: false }; }
+      const diag = diagnoseEnde();
+      rueck.hidden = false;
+      const p = this.ps(w.s);
+      if (r.ok) {
+        w.ok = true; p.eingabe = antwort;
+        el.classList.remove('aktiv'); el.classList.add('geloest');
+        el.querySelectorAll('input, button.option, .reihe-knoepfe button').forEach((x) => { x.disabled = true; });
+        rueck.className = 'schritt-rueck richtig';
+        rueck.innerHTML = `${icon('check')}<span>Richtig.${r.hinweis ? ` <span class="nebenbei">${mitFormeln(r.hinweis)}</span>` : ''}</span>`;
+      } else {
+        if (p.fehl.length < 6) p.fehl.push(antwort);
+        el._markiere?.(r.falsche || []);
+        rueck.className = 'schritt-rueck falsch';
+        rueck.innerHTML = `${icon('close')}<span>${mitFormeln(diag || r.hinweis || 'Das stimmt noch nicht.')}</span>`;
+        el.classList.remove('wackeln'); void el.offsetWidth; el.classList.add('wackeln');
+      }
+    });
+    this.melde();
+    if (teile.every((w) => w.ok)) {
+      box.querySelector('.frei-knoepfe').remove();
+      // Graph wie nach dem schrittweisen Lösen
+      this.ctx.antworten = {};
+      for (const w of this.weg) { this.ctx.antworten[w.s.id] = w.s.loesungWert; this.onGrafik?.(w.s, this.ctx); }
+      this.fertig();
+    } else if (leer === 0) {
+      box.querySelector('[data-a="schritte"]').classList.add('hervor');
+    }
+  };
+  box.querySelector('[data-a="pruefen"]').addEventListener('click', pruefen);
+  box.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches('input')) { e.preventDefault(); pruefen(); } });
+  box.querySelector('[data-a="schritte"]').addEventListener('click', () => this.onModus?.('schritte'));
+  this.prot.frei = true;
+  setTimeout(() => box.querySelector('input')?.focus({ preventScroll: true }), 60);
+};
