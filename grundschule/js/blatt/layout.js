@@ -81,7 +81,9 @@ function anweisung(b, c, nr) {
   if (nr) { const n = nummer(nr, c, d); svg += xx ? `<g transform="translate(${xx.toFixed(2)} 0)">${n.svg}</g>` : n.svg; nrZone = { t: "nr", x: xx - .5, y: 0, w: n.w - 1, h: d * 1.25 }; xx += n.w; }
   // QR-Code zum Vorlesen ganz rechts, die Sterne davor
   const vq = b.vq && text ? AB.vorleseQr?.(b, c) : null, vqM = AB.vorleseQrMass?.(vq), rechts = c.w - (vqM?.w || 0);
-  const sternW = b.niveau ? b.niveau * d * .62 + 2 : 0;
+  // Kästchenraster (z. B. Spiegelbilder): der letzte Stern steht genau über der rechtesten Spalte (sternX = deren Mitte)
+  const sR = b.niveau && c.sternX != null && c.sternX > 0 ? Math.min(rechts, c.sternX + d * .34) : rechts;
+  const sternW = b.niveau ? b.niveau * d * .62 + 2 + (rechts - sR) : 0;
   const tw = rechts - xx - sternW, spr = c.doc?.s?.sprache, u = spr && text && AB.anwUebersetzung ? AB.anwUebersetzung(b, spr) : null;
   let t, hU = 0;
   // „Nur Übersetzung“ nur, wenn alles übersetzt ist – sonst Deutsch mit dem übersetzten Teil darunter (nichts geht verloren)
@@ -94,7 +96,7 @@ function anweisung(b, c, nr) {
     if (u) { const k = AB.uebersetzungSvg(u, { x0: xx, y0: t.h + d * .02, w: tw, size: c.size * .72, code: spr }); t = { ...t, svg: t.svg + k.svg }; hU = k.h + d * .12; }
   }
   svg += t.svg;
-  for (let i = 0; i < (b.niveau || 0); i++) svg += stern(rechts - (b.niveau - i) * d * .62 + d * .28, d * .55, d * .26, "#e0a400", "#c38b00");
+  for (let i = 0; i < (b.niveau || 0); i++) svg += stern(sR - (b.niveau - i) * d * .62 + d * .28, d * .55, d * .26, "#e0a400", "#c38b00");
   if (vq) svg += AB.vorleseQrSvg(vq, c.w - vq.g, 0);
   const h = Math.max(t.h + hU, d * 1.3, vq ? vq.g + 1 : 0);
   return { h, svg, nrZone, zone: { t: "text", k: "anw", x: xx, y: 0, w: rechts - xx - sternW, h: Math.max(t.h + hU, d * 1.3), size: c.size, lh: 1.3 } };
@@ -206,7 +208,7 @@ const skFaktor = b => { const v = +b.sk; return v > 0 && Math.abs(v - 1) > .005 
 function skaliert(b, c, fn) {
   const sk = skFaktor(b); if (sk === 1) return fn(c);
   const r = fn({ ...c, w: c.w / sk, ...(c.hoehe ? { hoehe: c.hoehe / sk } : {}) }), sc = z => ({ ...z, x: (z.x || 0) * sk, y: (z.y || 0) * sk, w: (z.w || 0) * sk, h: (z.h || 0) * sk });
-  return { ...r, h: r.h * sk, svg: `<g transform="scale(${sk})">${r.svg}</g>`, br: (r.br || []).map(y => y * sk), zonen: (r.zonen || []).map(sc), zieh: r.zieh ? { ...r.zieh, schritt: r.zieh.schritt * sk } : r.zieh };
+  return { ...r, h: r.h * sk, svg: `<g transform="scale(${sk})">${r.svg}</g>`, br: (r.br || []).map(y => y * sk), zonen: (r.zonen || []).map(sc), ...(r.sternX != null ? { sternX: r.sternX * sk } : {}), zieh: r.zieh ? { ...r.zieh, schritt: r.zieh.schritt * sk } : r.zieh };
 }
 function rendere(b, c, nr) { return AB.mitBs(c.fam, () => rendereInnen(b, c, nr)); }
 function rendereInnen(b, c, nr) {
@@ -244,7 +246,7 @@ function rendereInnen(b, c, nr) {
       { // Rest: ohne neues Anordnen exakt passend verkleinern
         const ueber = def ? mitLoes({ ...b, sk: skEff }, body.svg, true) : 0;
         if (ueber >= .8) { const f = c.w / (c.w + ueber); restF = f; const sc = z => ({ ...z, x: (z.x || 0) * f, y: (z.y || 0) * f, w: (z.w || 0) * f, h: (z.h || 0) * f });
-          body = { ...body, h: body.h * f, svg: `<g transform="scale(${r2(f * 1e4) / 1e4})">${body.svg}</g>`, br: (body.br || []).map(y => y * f), zonen: (body.zonen || []).map(sc), autoSk: skEff * f }; }
+          body = { ...body, h: body.h * f, svg: `<g transform="scale(${r2(f * 1e4) / 1e4})">${body.svg}</g>`, br: (body.br || []).map(y => y * f), zonen: (body.zonen || []).map(sc), autoSk: skEff * f, ...(body.sternX != null ? { sternX: body.sternX * f } : {}) }; }
       }
       // erstes Element als Beispiel ausgefüllt (allgemein über die Lösungsfassung)
       if (def && b.bsp && !c.loes && !def.beispiel && body.h) {
@@ -263,7 +265,7 @@ function rendereInnen(b, c, nr) {
       }
       nBody = AB.txN();
       /* Ausschneidebögen ohne Aufgabentext: kein Kopf (auch kein Symbol allein) */
-      a = def && !(body?.bogen && !String(b.anw || "").trim()) ? AB.mitLesehilfe(lhA, () => anweisung(b, c, nr)) : null;
+      a = def && !(body?.bogen && !String(b.anw || "").trim()) ? AB.mitLesehilfe(lhA, () => anweisung(b, body?.sternX != null ? { ...c, sternX: body.sternX } : c, nr)) : null;
     } finally { tx = AB.txEnde(); }
     // verkleinerte Inhalte: Schriftgröße der Texte für das Bearbeiten mitskalieren
     const sk = body?.autoSk || skFaktor(b); if (sk !== 1 && tx) for (let i = 0; i < nBody; i++) if (tx.info[i]) tx.info[i].size *= sk;

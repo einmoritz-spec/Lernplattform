@@ -396,7 +396,7 @@ baustein("schriftlich", {
     });
     const br = []; for (let i = 1; i <= zeilen; i++) br.push(i * rows * k + (i === zeilen ? k : 0));
     svg += `<rect data-bsp="1" x="${k}" y="${k}" width="${(cols - 2) * k}" height="${(rows - 1) * k}" fill="none" stroke="none"/>`;
-    return { h: H, svg, br, zieh: { k: "plusZ", min: 0, max: 40, schritt: k, name: "Zusätzliche Kästchenreihen" } };
+    return { h: H, svg, br, sternX: W - k / 2, zieh: { k: "plusZ", min: 0, max: 40, schritt: k, name: "Zusätzliche Kästchenreihen" } };
   },
 });
 
@@ -1556,7 +1556,7 @@ baustein("punktfeld", {
       const vx = -(d.sx || 1), vy = -(d.sy || 1);
       svg += zug(vx, vy, FARBE.tinte);
       if (c.loes) svg += [[1, 1], [1, -1], [-1, 1], [-1, -1]].filter(([a, b]) => a !== vx || b !== vy).map(([a, b]) => zug(a, b, L)).join("");
-      return { h: H, svg, zieh: { k: "hoehe", min: 2, max: 40, schritt: 2 * k, stufe: 2, genKleiner: true, name: "Höhe (Kästchen)" } };
+      return { h: H, svg, sternX: d.art === "karo" ? ox + W - k / 2 : ox + W, zieh: { k: "hoehe", min: 2, max: 40, schritt: 2 * k, stufe: 2, genKleiner: true, name: "Höhe (Kästchen)" } };
     }
     if (d.achse !== "keine") {
       const ax = ox + Math.floor(bw / 2) * k, ay = Math.floor(d.hoehe / 2) * k, finden = d.modus === "finden";
@@ -1567,7 +1567,7 @@ baustein("punktfeld", {
       svg += zug(false, FARBE.tinte);
       if (finden) svg += zug(true, FARBE.tinte); else if (c.loes) svg += zug(true, L);
     }
-    return { h: H, svg, zieh: { k: "hoehe", min: 2, max: 40, schritt: 2 * k, stufe: 2, genKleiner: true, name: "Höhe (Kästchen)" } };
+    return { h: H, svg, sternX: d.art === "karo" ? ox + W - k / 2 : ox + W, zieh: { k: "hoehe", min: 2, max: 40, schritt: 2 * k, stufe: 2, genKleiner: true, name: "Höhe (Kästchen)" } };
   },
 });
 
