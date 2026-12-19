@@ -1,5 +1,5 @@
 // Trainer: Bruchgleichungen, die auf quadratische Gleichungen führen
-import { zufall, nichtNull } from '../gemeinsam.js';
+import { zufall, nichtNull, artZweig } from '../gemeinsam.js';
 import { folge, zahlSchritt, auswahlSchritt } from '../funktionsklassen/gemeinsam.js';
 import { vz } from '../poly.js';
 
@@ -10,7 +10,13 @@ const bruch = (z, n) => `\\frac{${z}}{${n}}`;
 const MULT = 'Mit dem Nenner multiplizieren, alles auf eine Seite bringen.';
 const term = (a, n, erst) => `${erst ? (a < 0 ? '-' : '') : (a < 0 ? '- ' : '+ ')}${bruch(Math.abs(a), n)}`;
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'x', titel: 'Mit x multiplizieren' },
+  { id: 'nenner', titel: 'Mit dem Nenner multiplizieren' },
+  { id: 'hauptnenner', titel: 'Mit dem Hauptnenner multiplizieren' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { x: 'leicht', nenner: 'mittel', hauptnenner: 'schwer' }, stufe));
   if (stufe === 'leicht') {
     // x + a/x = b
     let r1, r2;

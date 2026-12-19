@@ -69,7 +69,16 @@ function gleichung() {
   });
 }
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'umrechnen', titel: 'Gradmaß und Bogenmaß' },
+  { id: 'exakt', titel: 'Exakte Sinus- und Kosinuswerte' },
+  { id: 'gleichung', titel: 'Beide Lösungen am Kreis' },
+];
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(['umrechnen', 'exakt', 'gleichung']);
+  if (art === 'umrechnen') return umrechnen(stufe === 'leicht' ? 'leicht' : 'mittel');
+  if (art === 'exakt') return exakt();
+  if (art === 'gleichung') return gleichung();
   if (stufe === 'leicht') return umrechnen('leicht');
   if (stufe === 'mittel') return wahl([exakt, exakt, () => umrechnen('mittel')])();
   return wahl([gleichung, exakt])();

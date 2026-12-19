@@ -2,7 +2,7 @@
 
 import { Bruch } from '../../core/bruch.js';
 import { FARBEN } from '../../ui/grafik.js';
-import { wahl, zufall, nichtNull, zahlWert, termGleich, T } from '../gemeinsam.js';
+import { wahl, zufall, nichtNull, zahlWert, termGleich, T, artZweig } from '../gemeinsam.js';
 
 export const titel = 'Parabeln';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -16,7 +16,13 @@ const nTex = (a, b, c) => {
   return g.map(([k, v], i) => `${i ? (k.wert < 0 ? ' - ' : ' + ') : k.wert < 0 ? '-' : ''}${v && k.abs().eq(1) ? '' : k.abs().tex()}${v}`).join('');
 };
 
-export function neueAufgabe(stufe) {
+export const arten = [
+  { id: 'ablesen', titel: 'Scheitel ablesen, Streckfaktor' },
+  { id: 'berechnen', titel: 'Scheitel berechnen' },
+  { id: 'nullstellen', titel: 'Mit Anzahl der Nullstellen' },
+];
+export function neueAufgabe(stufe, art) {
+  ({ stufe } = artZweig(art, { ablesen: 'leicht', berechnen: 'mittel', nullstellen: 'schwer' }, stufe));
   const a = stufe === 'leicht' ? B(wahl([1, -1, 2, -2, 1, -1]), wahl([1, 1, 2])) : stufe === 'mittel' ? B(1) : B(wahl([2, -2, 3, -1, -3]));
   const d = B(nichtNull(-4, 4)), e = B(zufall(-5, 5));
   // Normalform

@@ -16,8 +16,8 @@ const STUFEN = {
   schwer: ['allgemein', 'allgemein', 'biquadratisch', 'umstellen', 'umstellen', 'normal'],
 };
 
-export function erzeuge(stufe = 'mittel') {
-  const typ = wahl(STUFEN[stufe]);
+export function erzeuge(stufe = 'mittel', art = null) {
+  const typ = ['rein', 'ausklammern', 'normal', 'allgemein', 'biquadratisch', 'umstellen'].includes(art) ? art : wahl(STUFEN[stufe]);
   let poly, links = null, rechts = null;
 
   if (typ === 'rein') {
@@ -63,7 +63,7 @@ export function erzeuge(stufe = 'mittel') {
     // x⁴ + px² + q = 0 aus z-Lösungen
     const z1 = wahl([1, 4, 9, 16]);
     const z2 = wahl([4, 9, 16, 25, -1, -4, 0]);
-    if (z1 === z2) return erzeuge(stufe);
+    if (z1 === z2) return erzeuge(stufe, art);
     poly = aus(new Polynom([-z1, 0, 1]), new Polynom([-z2, 0, 1])).mal(wahl([1, 1, 2]));
   } else {
     // umstellen: Lösungen fest, Gleichung „unordentlich“ verteilt
