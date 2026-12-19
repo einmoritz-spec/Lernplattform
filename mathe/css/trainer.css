@@ -321,7 +321,7 @@
 @media (max-width: 520px) { .sk span { display: none; } }
 .rueck-regel { display: block; margin-top: 3px; font-size: 13px; font-weight: 500; opacity: .85; }
 /* Übungsseite: Kopfzeile ausgeblendet – die Aufgabe bekommt den Platz; Menü über ☰ in der Übungsleiste */
-body[data-seite="ueben"] #kopf, body[data-seite="fit"] #kopf { display: none; }
+body[data-seite="ueben"] #kopf, body[data-seite="fit"] #kopf, body[data-seite="nachhilfe-aufgabe"] #kopf { display: none; }
 .ul-menue { width: 36px; padding: 0; justify-content: center; }
 /* Tablet (Touch, ab 700 px): Aufgabe größer und gut lesbar – der Platz ist da, seit die Kopfzeile in Übungen fehlt */
 @media (pointer: coarse) and (min-width: 700px) {

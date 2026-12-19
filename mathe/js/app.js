@@ -731,6 +731,7 @@ if (window.LP_ZURUECK) LP_ZURUECK.eltern = () => {
   if (r.seite === 'spick') return t(r.id) ? `#/t/${r.id}` : '#/';
   if (r.seite === 'rueckblick') return '#/verlauf';
   if (r.seite === 'arbeit' && r.teile.length) return '#/arbeit';
+  if (r.seite === 'nachhilfe' && r.teile.length) return '#/nachhilfe';
   return '#/';
 };
 function leseRoute() {
@@ -745,6 +746,7 @@ function leseRoute() {
   if (teile[0] === 'spick' && thema(teile[1])) return { seite: 'spick', id: teile[1] };
   if (teile[0] === 'arbeit') return { seite: 'arbeit', teile: teile.slice(1) };
   if (teile[0] === 'lernstand') return { seite: 'lernstand' };
+  if (teile[0] === 'nachhilfe') return { seite: 'nachhilfe', teile: teile.slice(1) };
   if (teile[0] === 'stand' && teile[1]) return { seite: 'stand', code: teile[1] };
   if (teile[0] === 'verlauf') return { seite: teile[1] ? 'rueckblick' : 'verlauf', eid: teile[1] };
   if (teile[0] === 'werkzeug' && (teile[1] === 'terme' || teile[1] === 'quadratisch')) teile[1] = 'loeser';
@@ -772,6 +774,7 @@ async function zeigeSeite() {
   if (r.seite === 'fit') await fitSeite(r.n);
   if (r.seite === 'spick') spickSeite(r.id);
   if (r.seite === 'verlauf') await verlaufSeite();
+  if (r.seite === 'nachhilfe') await (await import('./nachhilfe/index.js')).nachhilfeSeite(ansicht, r.teile, { speicher, sichern, flash });
   if (r.seite === 'lernstand') await (await import('./lernstand.js')).lernstandSeite(ansicht, { speicher, flash });
   if (r.seite === 'stand') await (await import('./lernstand.js')).geteilteSeite(ansicht, r.code);
   if (r.seite === 'arbeit') { const m = await import('./arbeit/index.js'); const f = await m.arbeitSeite(ansicht, r.teile, arbeitKtx); aufraeumen = f || null; }

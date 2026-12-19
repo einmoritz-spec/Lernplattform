@@ -9,3 +9,4 @@ import './loeser5.js';
 import './arbeit.js';
 import './neue-trainer.js';
 import './diagnose.js';
+import './nachhilfe.js';

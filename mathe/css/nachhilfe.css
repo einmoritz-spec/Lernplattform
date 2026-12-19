@@ -1,0 +1,21 @@
+/* Nachhilfe: Übersicht der Sammlungen und Aufgabenseite (nutzt sonst das Design von Thema- und Übungsseite) */
+.nachhilfe .nh-kopf { flex-wrap: wrap; row-gap: 2px; }
+.nachhilfe .nh-kopf small { font-size: 12px; font-weight: 600; letter-spacing: 0; text-transform: none; color: #94a3b8; }
+.nachhilfe .nh-nr { font-size: 14px; font-weight: 750; font-variant-numeric: tabular-nums; }
+.nachhilfe .uz-stand.ohne { color: var(--gruen); }
+.nh-leer { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 56px 16px; color: #94a3b8; }
+.nh-leer .ic { width: 34px; height: 34px; }
+.nh-leer b { font-weight: 650; color: var(--grau); }
+
+/* Aufgabenseite */
+.nh-h-nr { display: inline-grid; place-items: center; min-width: 26px; height: 26px; padding: 0 7px; margin-right: 8px; border-radius: 8px; background: color-mix(in srgb, var(--farbe) 14%, #fff); color: var(--farbe); font-size: 14px; font-weight: 750; vertical-align: 2px; }
+.nh-blaettern { display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
+.nh-blaettern a, .nh-blaettern .aus { display: grid; place-items: center; width: 34px; height: 32px; border-radius: 8px; color: var(--text); }
+.nh-blaettern a:hover { background: #fff; box-shadow: 0 1px 3px rgba(15, 23, 42, .12); }
+.nh-blaettern .aus { opacity: .3; }
+.nh-blaettern a:first-child .ic, .nh-blaettern .aus:first-child .ic { transform: rotate(90deg); }
+.nh-blaettern a:last-child .ic, .nh-blaettern .aus:last-child .ic { transform: rotate(-90deg); }
+.nh-blaettern .ic { width: 17px; height: 17px; }
+.nh-zahl { padding: 0 6px; font-size: 13px; font-weight: 650; color: var(--grau); font-variant-numeric: tabular-nums; }
+.nh-bild { margin-top: 12px; display: flex; justify-content: center; }
+.nh-bild svg, .nh-bild img { max-width: min(100%, 460px); height: auto; }

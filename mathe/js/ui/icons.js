@@ -46,6 +46,7 @@ const P = {
   minus: '<path d="M5 12h14"/>',
   reset: '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>',
   chevron: '<path d="m6 9 6 6 6-6"/>',
+  nachhilfe: '<path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H18v15H5.5A1.5 1.5 0 0 0 4 19.5z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H18v-3"/><path d="m8.5 10 2.2 2.2L15 8"/>',
   close: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
   extrema: '<path d="M2 19c2.5-9 6.5-13 9-5s5.5 6 11-10"/><path d="M8.2 6v15" stroke-dasharray="2 2.6"/><circle cx="8.2" cy="8" r="1.8" fill="currentColor"/>',
   monotony: '<path d="m2 17 6-6 4 4 10-10"/><path d="M16 5h6v6"/>',
