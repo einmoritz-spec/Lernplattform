@@ -41,15 +41,15 @@
   function kinder(g) {
     if (!g) return [];
     const k = g.kl ? tafelKlassen().find(x => x.id === g.kl) : null;
-    const liste = [...(k?.kinder || []).map(c => ({ id: c.id, name: norm(c.name), tafel: true, ...(Number.isInteger(c.j) && c.j >= 1 && c.j <= 4 ? { j: c.j } : {}) })), ...(g.eigene || []).map(c => ({ id: c.id, name: norm(c.name), tafel: false }))];
+    const liste = [...(k?.kinder || []).map(c => ({ id: c.id, name: norm(c.name), tafel: true, ...(window.Schuljahr?.jahrgang(c) ? { j: window.Schuljahr.jahrgang(c) } : Number.isInteger(c.j) && c.j >= 1 && c.j <= 4 ? { j: c.j } : {}) })), ...(g.eigene || []).map(c => ({ id: c.id, name: norm(c.name), tafel: false }))];
     return liste.sort((a, b) => a.name.localeCompare(b.name, "de"));
   }
   /* Kinder nach Jahrgang (Tafeltool-Kinder mit c.j; nur wenn mindestens ein Kind einen hat): [{ j, name, liste }] – Kinder ohne Angabe zuletzt.
      Plan: plan/JAHRGANG_PLAN.md, Etappe 4. Die Reihenfolge von kinder() bleibt unverändert, damit S1, S2 … gleich bleiben. */
   function nachJahrgang(ks) {
     if (!ks.some(c => c.j)) return null;
-    const js = [...new Set(ks.map(c => c.j || 0))].sort((a, b) => (a || 9) - (b || 9));
-    return js.map(j => ({ j, name: j ? "Klasse " + j : "ohne Angabe", liste: ks.filter(c => (c.j || 0) === j) }));
+    const js = [...new Set(ks.map(c => c.j || 0))].sort((a, b) => (a === 5 ? 10 : a || 9) - (b === 5 ? 10 : b || 9));
+    return js.map(j => ({ j, name: j === 5 ? "weitere Schule" : j ? "Klasse " + j : "ohne Angabe", liste: ks.filter(c => (c.j || 0) === j) }));
   }
   const info = (g, id) => (g?.kinder || {})[id] || {};
   /* Kürzel: Anfangsbuchstabe, bei Gleichheit mehr Buchstaben; eigenes Kürzel geht vor */
@@ -282,7 +282,7 @@
     return {
       gruppe: g ? { name: norm(g.name), anzahl: anzahl(g), mae: +g.mae || 0, felder: felder(LV.lerngruppe, g.f) } : null,
       /* Kinder je Jahrgang (nur wenn alle Kinder der Tafeltool-Klasse einen haben und es mehrere Jahrgänge gibt) */
-      jg: (() => { const l = nachJahrgang(ks); return l && l.length > 1 && l.every(x => x.j) ? l.map(x => ({ j: x.j, n: x.liste.length })) : []; })(),
+      jg: (() => { const l = (nachJahrgang(ks) || []).filter(x => x.j !== 5); return l.length > 1 && l.every(x => x.j) ? l.map(x => ({ j: x.j, n: x.liste.length })) : []; })(),
       merkmale: (() => { const z = {}, fs = {}; ks.forEach(c => { const i = info(g, c.id); (i.m || []).forEach(k => { if (k === "spf") { const s = norm(i.fs) || ""; fs[s] = (fs[s] || 0) + 1; } else z[k] = (z[k] || 0) + 1; }); }); return { z, fs }; })(),
       blick: Object.entries(v.blick).filter(([id]) => ids.has(id)).map(([id, heute]) => { const i = info(g, id); return { id, name: nameIm(g, id, kz), merk: merkmalKurz(g, id), st: norm(i.st), hi: norm(i.hi), heute: norm(heute) }; }),
       ausgangslage: Object.entries(v.ag).filter(([, a]) => a.e || norm(a.t)).map(([k, a]) => ({ ...a, key: k, eText: ein(a.e) })),
