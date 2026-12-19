@@ -38,7 +38,24 @@
   let D; try { D = { aktiv: null, liste: [], ...JSON.parse(localStorage.getItem(LS)) }; } catch { D = { aktiv: null, liste: [] }; }
   const sichern = () => { try { localStorage.setItem(LS, JSON.stringify(D)); } catch { } };
   const tafelKlassen = () => { try { return JSON.parse(localStorage.getItem("gsp.klassenwerkzeuge") || "{}").klassen || []; } catch { return []; } };
-  const stufeAus = name => (/(?:^|\D)([1-4])(?:\D|$)/.exec(String(name || "")) || [])[1] || "";
+  /* Klassenstufe: "3" oder bei Jahrgangsmischung "1/2", "1–3", "1–4" (immer zusammenhängend) */
+  const stufenVon = s => { const d = (String(s || "").match(/[1-4]/g) || []).map(Number); if (!d.length) return []; const a = Math.min(...d), b = Math.max(...d); return Array.from({ length: b - a + 1 }, (_, i) => a + i); };
+  const stufeFormat = l => !l.length ? "" : l.length === 1 ? String(l[0]) : l.length === 2 ? l.join("/") : l[0] + "–" + l[l.length - 1];
+  const stufeAus = name => { const t = String(name || ""), m = /(?:^|\D)([1-4])\s*(?:[-–/+]|bis)\s*([1-4])(?:\D|$)/.exec(t); if (m) return stufeFormat(stufenVon(m[1] + m[2]));
+    return (/(?:^|\D)([1-4])(?:\D|$)/.exec(t) || [])[1] || ""; };
+  /* Auswahl 1–4 mit Schalter „gemischt“: ohne Mischung genau eine Stufe, mit Mischung ein zusammenhängender Bereich */
+  const stufeHtml = (id, s, misch = stufenVon(s).length > 1) => { const l = stufenVon(s);
+    return `<div class="pl-seg pw-stufen ${misch ? "misch" : ""}" id="${id}">${[1, 2, 3, 4].map(n => `<button data-s="${n}" class="${l.includes(n) ? "an" : ""}${l.includes(n - 1) && l.includes(n) ? " anl" : ""}${l.includes(n + 1) && l.includes(n) ? " anr" : ""}">${n}</button>`).join("")}<i></i><button data-misch class="pw-misch ${misch ? "an" : ""}" data-tip="Jahrgangsmischung, z. B. Klasse 1–3">gemischt</button></div>`; };
+  const stufeKlick = (s, n, misch) => {
+    n = +n; const l = stufenVon(s);
+    if (!misch) return s === String(n) ? "" : String(n);
+    if (!l.length) return String(n);
+    const a = l[0], b = l[l.length - 1], r = (x, y) => stufeFormat(stufenVon(`${x}${y}`));
+    if (!l.includes(n)) return r(Math.min(a, n), Math.max(b, n));
+    if (l.length === 1) return "";
+    return n === a ? r(a + 1, b) : n === b ? r(a, b - 1) : r(a, n);
+  };
+  const stufeMisch = (s, misch) => misch ? s : String(stufenVon(s)[0] || "");
   /* Tagesplan des Tafeltools → Stundenplan (Doppelstunde = zwei Stunden) */
   function ausTafel(tk) {
     const a = tk.ablauf || {}, plan = {};
@@ -192,7 +209,7 @@
       ${D.liste.length ? `<div class="pw-trenn"></div>` : ""}
       ${k ? `<button class="pl-pop-eintrag leise" data-plan>${IC.tabelle}Stundenplan von ${esc(k.name)}</button>` : ""}
       ${tk.length ? `<button class="pl-pop-eintrag leise" data-tafel>${IC.werkz}Aus dem Tafeltool: ${tk.map(t => esc(t.name)).join(", ")}</button>` : ""}
-      <div class="pl-pop-neu"><input id="pwKName" placeholder="Neue Klasse, z. B. 3a" maxlength="30"><button class="pl-knopf haupt" data-neu aria-label="Anlegen">${IC.plus}</button></div>`, pp => {
+      <div class="pl-pop-neu"><input id="pwKName" placeholder="Neue Klasse oder Gruppe, z. B. 3a" maxlength="30"><button class="pl-knopf haupt" data-neu aria-label="Anlegen">${IC.plus}</button></div>`, pp => {
       pp.classList.add("pw-menue");
       const neu = () => { const n = pp.querySelector("#pwKName").value.trim(); if (!n) return pp.querySelector("#pwKName").focus(); pp.remove(); const k2 = anlegen(n); editor(k2, nachher); };
       pp.querySelector("#pwKName").onkeydown = e => { if (e.key === "Enter") neu(); };
@@ -222,6 +239,7 @@
   function editor(k, nachher, am) {
     const { esc, IC, $, $$, pop } = L();
     let v = versionAm(k, am || heute());
+    let misch = stufenVon(k.stufe).length > 1;
     document.querySelector(".zw")?.remove();
     const el = document.createElement("div"); el.className = "zw pw-sp";
     el.innerHTML = `<div class="zw-grund"></div><aside class="zw-feld" role="dialog" aria-label="Stundenplan"><div class="zw-kopf"><b>Stundenplan</b><button class="zw-x" data-tip="Schließen">${IC.weg}</button></div><div class="zw-rumpf"></div>
@@ -232,8 +250,8 @@
       const n = zeilen(v), z = zv(v), tk = k.tafel && tafelKlassen().find(t => t.id === k.tafel), vs = versionen(k), jetzt = versionAm(k);
       const chipV = (x, i) => { const nx = vs[i + 1], haupt = i ? "ab " + lang(x.ab) : (nx && sjBeginn(nx.ab) ? lang(sjBeginn(nx.ab)) : "Bisher");
         return `<button data-v="${i}" class="${x === v ? "an" : ""}"><span>${haupt}</span><small>${x === jetzt ? "aktuell" : nx ? "bis " + lang(plusTage(nx.ab, -1)) : "geplant"}</small></button>`; };
-      rumpf.innerHTML = `<div class="pw-sp-kopf"><label><span>Name</span><input id="pwName" value="${esc(k.name)}" maxlength="30"></label>
-          <label><span>Klassenstufe</span><div class="pl-seg" id="pwStufe">${[1, 2, 3, 4].map(s => `<button data-s="${s}" class="${k.stufe === String(s) ? "an" : ""}">${s}</button>`).join("")}</div></label></div>
+      rumpf.innerHTML = `<div class="pw-sp-kopf"><label><span>Name</span><input id="pwName" value="${esc(k.name)}" maxlength="30" placeholder="z. B. 3a oder Igelgruppe"></label>
+          <label><span>Klassenstufe</span>${stufeHtml("pwStufe", k.stufe, misch)}</label></div>
         <div class="pw-gv">${vs.length > 1 ? `<span class="pw-gv-l">Gültig</span><div class="pl-seg pw-gv-seg">${vs.map(chipV).join("")}</div>` : ""}<button class="pl-klein" data-vneu>${IC.plus}Neuer Plan ab …</button></div>
         <div class="pw-sp-raster" style="--n:${n}">
           <div></div>${WT.map(w => `<b>${w}</b>`).join("")}
@@ -251,7 +269,8 @@
       if (e.target.closest(".zw-grund, .zw-x, [data-ok]")) return zu();
       const w = e.target.closest("[data-weg]");
       if (w) { if (!w.classList.contains("frage")) { w.classList.add("frage"); w.lastChild.textContent = "Wirklich löschen? Planungen bleiben"; return; } D.liste = D.liste.filter(x => x !== k); if (D.aktiv === k.id) D.aktiv = D.liste[0]?.id || null; sichern(); return zu(); }
-      const s = e.target.closest("[data-s]"); if (s) { k.stufe = k.stufe === s.dataset.s ? "" : s.dataset.s; sichern(); zeichne(); return; }
+      if (e.target.closest("[data-misch]")) { misch = !misch; k.stufe = stufeMisch(k.stufe, misch); sichern(); zeichne(); return; }
+      const s = e.target.closest("[data-s]"); if (s) { k.stufe = stufeKlick(k.stufe, s.dataset.s, misch); sichern(); zeichne(); return; }
       const vb = e.target.closest("[data-v]");
       if (vb) { const x = versionen(k)[+vb.dataset.v]; if (x !== v) { v = x; zeichne(); return; } if (x !== k) zeitraum(vb, x); return; }
       if (e.target.closest("[data-vneu]")) return neuerPlan(e.target.closest("[data-vneu]"));
@@ -293,7 +312,7 @@
       });
     };
     el.oninput = e => {
-      if (e.target.id === "pwName") { k.name = e.target.value.trim() || k.name; { const s = stufeAus(k.name); if (s && s !== k.stufe) { k.stufe = s; $$("#pwStufe button", el).forEach(b => b.classList.toggle("an", b.dataset.s === s)); } } sichern(); return; }
+      if (e.target.id === "pwName") { k.name = e.target.value.trim() || k.name; { const s = stufeAus(k.name); if (s && s !== k.stufe) { k.stufe = s; misch = stufenVon(s).length > 1 || misch; $("#pwStufe", el).outerHTML = stufeHtml("pwStufe", k.stufe, misch); } } sichern(); return; }
       const z = e.target.closest("[data-z]"); if (z) { const [i, j] = z.dataset.z.split("|").map(Number); v.zeiten = structuredClone(zv(v)); while (v.zeiten.length <= i) v.zeiten.push(["", ""]); v.zeiten[i][j] = e.target.value; sichern(); }
     };
   }
@@ -304,12 +323,14 @@
     el.innerHTML = `<div class="seite pw-start"><div class="pw-start-k">
       <h2>Für welche Klasse planst du?</h2>
       ${tk.length ? `<button class="pl-knopf haupt" data-tafel>${IC.werkz}Aus dem Tafeltool übernehmen: ${tk.map(t => esc(t.name)).join(", ")}</button><div class="pw-oder">oder</div>` : ""}
-      <div class="pw-start-neu"><input id="pwSName" placeholder="Name, z. B. 3a" maxlength="30"><div class="pl-seg" id="pwSStufe">${[1, 2, 3, 4].map(s => `<button data-s="${s}">${s}</button>`).join("")}</div><button class="pl-knopf ${tk.length ? "" : "haupt"}" data-neu>Anlegen</button></div>
+      <div class="pw-start-neu"><input id="pwSName" placeholder="Name, z. B. 3a oder Igelgruppe" maxlength="30">${stufeHtml("pwSStufe", "")}<button class="pl-knopf ${tk.length ? "" : "haupt"}" data-neu>Anlegen</button></div>
       <a href="#/gestalten/planung/alle" class="pw-start-alle">Alle Planungen ohne Klasse ansehen</a></div></div>`;
-    let stufe = "";
-    el.querySelector("#pwSName").oninput = e => { const s = stufeAus(e.target.value); if (s) { stufe = s; el.querySelectorAll("#pwSStufe button").forEach(b => b.classList.toggle("an", b.dataset.s === stufe)); } };
+    let stufe = "", misch = false;
+    const seg = () => { el.querySelector("#pwSStufe").outerHTML = stufeHtml("pwSStufe", stufe, misch); };
+    el.querySelector("#pwSName").oninput = e => { const s = stufeAus(e.target.value); if (s) { stufe = s; misch = stufenVon(s).length > 1 || misch; seg(); } };
     el.querySelector(".pw-start-k").onclick = e => {
-      const s = e.target.closest("[data-s]"); if (s) { stufe = stufe === s.dataset.s ? "" : s.dataset.s; el.querySelectorAll("#pwSStufe button").forEach(b => b.classList.toggle("an", b.dataset.s === stufe)); }
+      if (e.target.closest("[data-misch]")) { misch = !misch; stufe = stufeMisch(stufe, misch); seg(); return; }
+      const s = e.target.closest("[data-s]"); if (s) { stufe = stufeKlick(stufe, s.dataset.s, misch); seg(); }
       if (e.target.closest("[data-tafel]")) { importieren(); nachher(); }
       if (e.target.closest("[data-neu]")) { const n = el.querySelector("#pwSName").value.trim(); if (!n && !stufe) return el.querySelector("#pwSName").focus(); const k = anlegen(n, stufe); editor(k, nachher); }
     };
@@ -524,7 +545,11 @@
     });
   }
 
-  window.PlanKlassen = { googleLink, kalenderMenue, liste, aktiv, fuer, setze, anlegen, menue, chip, editor, einrichten, importieren, kalender, land, frei, tagesStunden, fachStunden, proWoche,
+  /* Bezeichnung für Kopfzeilen/Entwürfe: „Klasse 3“ bzw. bei Gruppennamen „Igelgruppe (Kl. 1–3)“ */
+  const text = p => { const k = p?.kl && fuer(p.kl), st = p?.klasse || k?.stufe || "";
+    if (k && k.name && !/^\s*(klasse\s*)?[1-4]/i.test(k.name)) return k.name + (st ? ` (Kl. ${st})` : "");
+    return st ? "Klasse " + st : ""; };
+  window.PlanKlassen = { stufenVon, stufeFormat, text, googleLink, kalenderMenue, liste, aktiv, fuer, setze, anlegen, menue, chip, editor, einrichten, importieren, kalender, land, frei, tagesStunden, fachStunden, proWoche,
     naechsteFrei, stundenVon, nrVon, gehoert, fachName, istPortal, stundeNeu, kopieIn, verschieben, hinweis, neueStunde, stundenMenue, zeitenVon, versionAm,
     iso, datum, plusTage, montag, kw, kurz, heute, WT, WT_LANG };
   window.PlanWoche = { zeige, setzeWoche: mo => { wocheMo = mo; try { sessionStorage.setItem(LS_WOCHE, mo); } catch { } } };

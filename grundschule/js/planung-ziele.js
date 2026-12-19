@@ -218,7 +218,9 @@
     return "";
   }
   const stufeAus = t => /Schuleingangsphase und Klassenstufe|Klassenstufe 3\/4 und|gesamte/.test(t) ? "beide" : /Schuleingangsphase/.test(t) ? "sep" : /Klassenstufe/.test(t) ? "k4" : "";
-  const passtStufe = (st, klasse) => !st || st === "beide" || !klasse || (st === "sep" ? +klasse <= 2 : +klasse >= 3);
+  const stufenVon = s => window.PlanKlassen?.stufenVon(s) || ((String(s || "").match(/[1-4]/) || [])[0] ? [+(String(s).match(/[1-4]/)[0])] : []);
+  /* Jahrgangsmischung (z. B. 1–3): passt, wenn eine der Stufen passt */
+  const passtStufe = (st, klasse) => { const l = stufenVon(klasse); return !st || st === "beide" || !l.length || (st === "sep" ? l.some(k => k <= 2) : l.some(k => k >= 3)); };
   function lehrplan(td, C, fach, klasse) {
     const gruppen = [], fw = [], bed = [];
     const alt = lpAlt() && (td?.lehrplan || []).some(id => { const r = C.Z.knoten[id]; return r && r.land === "th" && String(r.key).includes("~"); });

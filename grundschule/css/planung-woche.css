@@ -363,3 +363,11 @@ body.ph-auf{overflow:hidden}
   .sv-t td:is(.sv-lk,.sv-ki,.sv-ko):has(div[contenteditable]:empty):not(:focus-within)::after{opacity:.4}
   .sv-t tr td.sv-mt .pl-plus,.sv-t tr td.sv-me .pl-plus{opacity:.7}
 }
+
+/* Klassenstufe mit Jahrgangsmischung: gewählter Bereich als eine zusammenhängende Fläche */
+.pw-stufen i{width:1px;align-self:stretch;margin:6px 3px;background:var(--linie)}
+.pw-stufen .pw-misch{font-size:12.5px;padding:6px 10px}
+.pw-stufen .pw-misch.an{color:var(--akzent);background:color-mix(in srgb,var(--akzent) 12%,transparent);box-shadow:none}
+.pw-stufen.misch button[data-s].an{box-shadow:none;background:color-mix(in srgb,var(--akzent) 14%,var(--karte))}
+.pw-stufen.misch button[data-s].anl{border-top-left-radius:0;border-bottom-left-radius:0;margin-left:-2px;padding-left:13px}
+.pw-stufen.misch button[data-s].anr{border-top-right-radius:0;border-bottom-right-radius:0}

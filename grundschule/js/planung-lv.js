@@ -745,7 +745,7 @@
     const kindInfo = (id, fn) => gAendern(g => { g.kinder ||= {}; g.kinder[id] ||= {}; fn(g.kinder[id]); });
     const gruppeNeu = (kl) => {
       const k = kl ? tafelKlassen().find(x => x.id === kl) : null;
-      const G = gruppen(), g = { id: uid(), name: k ? k.name.replace(/^klasse\s+/i, "") : "", stufe: +(k?.name.match(/[1-4]/)?.[0]) || +p.klasse || "", anzahl: "", mae: "", f: {}, fk: {}, r: {}, kl: k?.id || "", kinder: {}, eigene: [] };
+      const G = gruppen(), g = { id: uid(), name: k ? k.name.replace(/^klasse\s+/i, "") : "", stufe: +(k?.name.match(/[1-4]/)?.[0]) || +(String(p.klasse || "").match(/[1-4]/)?.[0]) || "", anzahl: "", mae: "", f: {}, fk: {}, r: {}, kl: k?.id || "", kinder: {}, eigene: [] };
       G.push(g); gruppenSichern(G); v.lg = g.id; if (g.stufe) p.klasse = String(g.stufe); sichern(); zeichne(true);
       if (!k) setTimeout(() => $('[data-gk="name"]', el)?.focus(), 50);
     };
