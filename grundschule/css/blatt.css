@@ -883,6 +883,9 @@ body.ab-zieht-hoehe .ab-lgriff::before{display:none}
 .ab-fassung .ab-st{color:#e0a400;font-size:10.5px;letter-spacing:-1px}
 .ab-leiste.k1 .ab-k-linb .ab-k-l{display:none}
 .ab-leiste.k2 .ab-fassung .ab-k-l,.ab-leiste.k2 .ab-k-fass .ab-k-l{display:none}
+/* Jahrgangsblätter: neben den Jahrgangs-Chips nur das Symbol der Fassungen (am Handy mit Beschriftung) */
+.ab-leiste .ab-k-fass.kurz .ab-k-l{display:none}
+.ab-jg button{font-size:12.5px;padding:0 9px}
 .ab-leiste.k3 .ab-k:not(.ab-k-schrift) .ab-k-l{display:none}
 .ab-leiste.k4 .ab-k-schrift .ab-k-l,.ab-leiste.k4 .ab-schalt2 .ab-k-l{display:none}
 .ab-leiste:not(.k4) .ab-k-schrift>svg:first-child{display:none}
@@ -2393,3 +2396,6 @@ body.ab-zieht-rahmen .ab-zone.weg{opacity:0!important}
 .ab-lph-q .quelle[data-tip]::after{top:auto;bottom:calc(100% + 4px);left:0;transform:none}
 .ab-bib .ab-ber>.ab-kat-kopf .ab-lph{margin-left:6px;font-size:8.5px}
 .ab-lph-nw{white-space:nowrap}
+.ab-rahmen.tn.handy.band-auf .ab-leiste .ab-k-fass.kurz .ab-k-l{display:inline}
+.ab-rahmen.tn.handy.band-auf .ab-leiste>.ab-fassung.ab-jg{align-items:center}
+.ab-rahmen.tn.handy.band-auf .ab-leiste>.ab-fassung.ab-jg button{flex:1;justify-content:center}

@@ -69,10 +69,33 @@ AB.KLASSEN = {
   // unterbrechend und nachgestellt. Kl. 3 nur vorangestellt: Praxis.
   rede: K(null, null, { stellung: "vorne" }, { stellung: "gemischt" }),
 };
-/* Voreinstellung für einen Baustein-Typ (nur Felder, die der Baustein wirklich hat) */
-AB.klassenVorgabe = (typ, klasse) => {
-  const v = AB.KLASSEN[typ]?.[klasse]; if (!v) return null;
+/* Halbjahr (nur Kl. 1, nur wo es sicher etwas ändert): Schlüssel "1.1" = Klasse 1, 1. Halbjahr, Zahlenraum bis 10.
+   Das ist Praxis der Lehrwerke („Zahlenraum bis 10 zuerst“), keine Lehrplanvorgabe: Die Lehrpläne setzen Ziele erst am
+   Ende von Kl. 2 (s. o.). Beleg nur für den Zahlenraum selbst: LSA Mathematik, Schuleingangsphase, grundlegende
+   Wissensbestände „additive Zahlzerlegungen im Zahlenraum bis 10“ (LSA S. 16) – die Zuordnung zum 1. Halbjahr bleibt Praxis.
+   Zahlenhaus (Dach 10) und Geld (bis 10 Euro) sind in Kl. 1 ohnehin schon so eingestellt, dort gibt es keinen Eintrag.
+   Ohne Eintrag gilt wie bisher die Vorgabe der Klasse. */
+Object.assign(AB.KLASSEN.paeckchen, { "1.1": { aufbau: "zufall", art: "pm10", bis: "10" } });
+Object.assign(AB.KLASSEN.zahlenmauer, { "1.1": { stufen: 3, max: 10 } });
+Object.assign(AB.KLASSEN.rechendreieck, { "1.1": { max: 10 } });
+Object.assign(AB.KLASSEN.zahlenstrahl, { "1.1": { von: 0, bis: 10, schritt: 1, beschr: 1 } });
+/* Voreinstellung für einen Baustein-Typ (nur Felder, die der Baustein wirklich hat); hj (1 | 2) ist optional */
+AB.klassenVorgabe = (typ, klasse, hj) => {
+  const v = (hj && AB.KLASSEN[typ]?.[`${klasse}.${hj}`]) || AB.KLASSEN[typ]?.[klasse]; if (!v) return null;
   const def = AB.B[typ], erlaubt = new Set([...(def?.f || []).map(f => f.k).filter(Boolean), ...Object.keys(def?.neu?.() || {})]);
   return Object.fromEntries(Object.entries(JSON.parse(JSON.stringify(v))).filter(([k]) => erlaubt.has(k)));
+};
+/* Aktive Klasse der Planung (nur lesen; das Arbeitsblatt lädt die Planung nicht): Bereich bei Mischung, Jahrgang und Halbjahr.
+   Halbjahr nur bei eingeschaltetem „Halbjahr unterscheiden“ (gsp.halbjahr): k.hj von Hand, sonst ab 1. Februar das 2. Hj. */
+AB.halbjahrAn = () => { try { return JSON.parse(localStorage.getItem("gsp.halbjahr")) === true; } catch { return false; } };
+AB.stufenVon = t => { const d = (String(t || "").match(/[1-4]/g) || []).map(Number); if (!d.length) return []; const a = Math.min(...d), b = Math.max(...d); return Array.from({ length: b - a + 1 }, (_, i) => a + i); };
+AB.stufeFormat = l => !l.length ? "" : l.length === 1 ? String(l[0]) : l.length === 2 ? l.join("/") : l[0] + "–" + l[l.length - 1];
+AB.planKlasse = () => {
+  try {
+    const D = JSON.parse(localStorage.getItem("gsp.planung.klassen")) || {}, k = (D.liste || []).find(x => x.id === D.aktiv) || (D.liste || [])[0];
+    if (!k) return null;
+    const l = AB.stufenVon(k.stufe), hj = !AB.halbjahrAn() ? null : k.hj === 1 || k.hj === 2 ? k.hj : (m => m >= 2 && m <= 7 ? 2 : 1)(new Date().getMonth() + 1);
+    return { stufen: l, bereich: l.length > 1 ? AB.stufeFormat(l) : "", klasse: l.length ? String(l[0]) : "", hj };
+  } catch { return null; }
 };
 })();

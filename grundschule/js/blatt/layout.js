@@ -29,6 +29,8 @@ function kopf(doc, w) {
   const kl = +s.klasse || 0, schreib = kl && kl <= 2 ? 10 : 8;
   const fs = Math.min(11.5, Math.max(9.5, c.size * .72)), fo = { fam, size: fs, farbe: "#46515c" }, abst = 7;
   let svg = "", y = 0;
+  /* Jahrgangsblatt (Klassenmischung): dezente Punkte ganz oben rechts, Kl. 1 = ●, Kl. 2 = ●● … (abschaltbar), keine Klassenzahl */
+  if (s.jg && s.jgMarke !== false) for (let i = 0; i < +s.jg; i++) svg += S.kreis(w - 1.1 - i * 3.2, 1.5, 1.05, { fill: "#6b7680", farbe: "#6b7680" });
   if (felder.length) {
     const labels = felder.map(f => txtBreite(f[1] + ":", fo) + 2), frei = w - labels.reduce((a, b) => a + b, 0) - abst * (felder.length - 1);
     const summe = felder.reduce((a, f) => a + f[2], 0), lin = schreib;
@@ -212,7 +214,7 @@ function rendereInnen(b, c, nr) {
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
   const key = JSON.stringify(b) + "|" + c.w + (c.hoehe ? "h" + c.hoehe : "") + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") + (c.doc.s.spracheNur ? "n" : "") : "")
     /* Seitengeometrie (Rand, Blattkopf, Format …): Bausteine, die die Seite füllen, hängen davon ab */
-    + (c.doc?.s ? "|" + [c.doc.s.rand, c.doc.s.kopfAn, c.doc.s.format, c.doc.s.seitenzahl, c.doc.s.loch, c.doc.s.heft, !!c.doc.s.titel, c.doc.s.klasse, JSON.stringify(c.doc.s.kopf || {})].join(",") : "");
+    + (c.doc?.s ? "|" + [c.doc.s.rand, c.doc.s.kopfAn, c.doc.s.format, c.doc.s.seitenzahl, c.doc.s.loch, c.doc.s.heft, !!c.doc.s.titel, c.doc.s.klasse, c.doc.s.jg, c.doc.s.jgMarke, JSON.stringify(c.doc.s.kopf || {})].join(",") : "");
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
   if (def?.nummer) c = { ...c, nr: nr || 0 };

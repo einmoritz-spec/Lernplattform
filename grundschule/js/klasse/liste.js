@@ -35,6 +35,7 @@
         const k = klasseAnlegen(q.name ? `${q.name}` : "Geladene Klasse");
         if (D.klassen.some(x => x !== k && x.name === k.name)) k.name += " (geladen)";
         Object.assign(k, { kinder: q.kinder, spalten: q.spalten?.length ? q.spalten : k.spalten, regeln: q.regeln || [], teams: q.teams || [], fest: q.fest && typeof q.fest === "object" ? q.fest : undefined });
+        k.kinder.forEach(c => { if (KL.jahrgang(c.j)) c.j = KL.jahrgang(c.j); else delete c.j; });
         // ab Version 2 reisen Einstellungen (Ampel, Timer …) und Tagesplan mit
         if (q.einst && typeof q.einst === "object") k.einst = q.einst;
         if (q.ablauf?.vorlagen) k.ablauf = { raster: q.ablauf.raster || k.ablauf.raster, vorlagen: q.ablauf.vorlagen, tage: {}, v2: true };
@@ -57,7 +58,7 @@
       $("#kwKlName", el).focus();
       return;
     }
-    const w = weg(k), sp = k.spalten;
+    const w = weg(k), sp = k.spalten, jg = auge ? KL.jahrgaenge(k) : [], jgAn = jg.length > 1;
     const nameV = new Map(k.kinder.map(c => [c.id, c.name]));
     /* feste Einteilung: Gruppennummer je Kind; zur Auswahl stehen die vergebenen Nummern und eine neue */
     const fg = k.fest?.g || {}, fest = [...new Set(k.kinder.map(c => fg[c.id]).filter(Boolean))].sort((a, b) => a - b).map(g => [g, k.kinder.filter(c => fg[c.id] === g).map(c => c.id)]);
@@ -80,11 +81,11 @@
       <div class="kw-li-raster">
         <section class="kw-li-kinder">
           <table class="${auge ? "" : "gitter"}"><thead><tr><th class="name">${k.kinder.length} Kinder${w.size ? ` · ${w.size} heute nicht da` : ""} <button class="kw-mini" id="kwLiSort" data-tip="Nach Namen sortieren">A–Z</button></th>
-            ${auge ? sp.map(s => `<th class="niv"><button class="kw-li-spalte" data-sp="${s.id}" data-tip="Umbenennen oder entfernen">${esc(s.name)}</button></th>`).join("") + `<th class="niv-plus"><button class="kw-mini" id="kwLiSpNeu" data-tip="Niveau-Spalte hinzufügen, z. B. Mathe">${ic("M12 5v14M5 12h14")}</button></th><th class="gr">Gruppe</th>` : ""}
+            ${auge ? sp.map(s => `<th class="niv"><button class="kw-li-spalte" data-sp="${s.id}" data-tip="Umbenennen oder entfernen">${esc(s.name)}</button></th>`).join("") + `<th class="niv-plus"><button class="kw-mini" id="kwLiSpNeu" data-tip="Niveau-Spalte hinzufügen, z. B. Mathe">${ic("M12 5v14M5 12h14")}</button></th><th class="gr">Gruppe</th>${jgAn ? `<th class="jg">Jahrgang</th>` : ""}` : ""}
             <th class="da">Heute da</th><th></th></tr></thead>
           <tbody>${k.kinder.map(c => `<tr data-id="${c.id}" class="${w.has(c.id) ? "fehlt" : ""}">
             <td class="name"><span contenteditable="plaintext-only" spellcheck="false" data-name>${esc(c.name)}</span></td>
-            ${auge ? sp.map(s => `<td class="niv"><div class="kw-punkte${c.n?.[s.id] == null ? " offen" : ""}" data-sp="${s.id}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" data-tip="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("") + `<td></td><td class="gr"><select data-gr aria-label="Feste Gruppe">${grWahl(c)}</select></td>` : ""}
+            ${auge ? sp.map(s => `<td class="niv"><div class="kw-punkte${c.n?.[s.id] == null ? " offen" : ""}" data-sp="${s.id}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" data-tip="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("") + `<td></td><td class="gr"><select data-gr aria-label="Feste Gruppe">${grWahl(c)}</select></td>${jgAn ? `<td class="jg"><div class="kw-seg klein" data-jg>${jg.map(n => `<button data-j="${n}" class="${c.j === n ? "an" : ""}">${n}</button>`).join("")}</div></td>` : ""}` : ""}
             <td class="da"><label class="kw-schalter" data-tip="Heute da"><input type="checkbox" ${w.has(c.id) ? "" : "checked"} data-da><span></span></label></td>
             <td><button class="kw-mini" data-weg data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></td></tr>`).join("")}</tbody></table>
           <div class="kw-li-hinzu">
@@ -129,6 +130,8 @@
     tb.onclick = e => {
       const tr = e.target.closest("tr"); if (!tr) return;
       const c = k.kinder.find(x => x.id === tr.dataset.id);
+      const jb = e.target.closest("[data-jg] button");
+      if (jb) { const n = +jb.dataset.j; if (c.j === n) delete c.j; else c.j = n; speichern(); zeichne(); return; }
       const p = e.target.closest(".kw-punkte button");
       if (p) { c.n = { ...(c.n || {}), [p.parentElement.dataset.sp]: +p.dataset.v }; speichern(); zeichne(); return; }
       if (e.target.closest("[data-weg]")) { k.kinder = k.kinder.filter(x => x !== c); aufraeumen(k, c.id); speichern(); zeichne(); }

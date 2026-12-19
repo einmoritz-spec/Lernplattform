@@ -52,6 +52,20 @@
   function wegSetzen(id, an, k = klasse()) { const w = weg(k); an ? w.add(id) : w.delete(id); k.weg = { datum: heute(), ids: [...w] }; speichern(); }
   const anwesend = (k = klasse()) => { if (!k) return []; const w = weg(k); return k.kinder.filter(c => !w.has(c.id)); };
   const niveau = (kind, spalte = "allg") => kind.n?.[spalte] ?? kind.n?.allg ?? 3;
+  /* Jahrgang je Kind (optional, nur bei gemischter Klasse): c.j = 1–4, fehlt = nicht angegeben. Nie auf der Tafel sichtbar (wie Niveaus). */
+  const jahrgang = j => Number.isInteger(+j) && +j >= 1 && +j <= 4 && j !== null && j !== "" ? +j : undefined;
+  const bereich = d => { d = d.filter(Boolean); if (!d.length) return []; const a = Math.min(...d), b = Math.max(...d); return Array.from({ length: b - a + 1 }, (_, i) => a + i); };
+  /* Jahrgänge der Klasse: aus der verknüpften Planungs-Klasse (k.tafel), sonst aus dem Namen („1/2“, „1–3“), sonst aus den Jahrgängen der Kinder */
+  function jahrgaenge(k = klasse()) {
+    if (!k) return [];
+    try {
+      const z = (JSON.parse(localStorage.getItem("gsp.planung.klassen")) || {}).liste?.find(x => x.tafel === k.id);
+      if (z?.stufe) return bereich((String(z.stufe).match(/[1-4]/g) || []).map(Number));
+    } catch { }
+    const m = /(?:^|\D)([1-4])\s*(?:[-–/+]|bis)\s*([1-4])(?:\D|$)/.exec(String(k.name || ""));
+    if (m) return bereich([+m[1], +m[2]]);
+    return bereich((k.kinder || []).map(c => jahrgang(c.j)));
+  }
   // immer dasselbe gespeicherte Objekt zurückgeben (fehlende Werte nur ergänzen) – sonst geht z. B. „E().x = !E().x“ ins Leere
   const einst = (werkzeug, std) => { const ort = klasse()?.einst || D.einst, e = ort[werkzeug] ||= {}; for (const k in std) if (!(k in e)) e[k] = std[k]; return e; };
 
@@ -272,7 +286,7 @@
       if (Array.isArray(p.aus)) D.aus = p.aus.filter(x => typeof x === "string").slice(0, 40);
       if (p.ablauf && typeof p.ablauf === "object") k.ablauf = { raster: p.ablauf.raster, vorlagen: p.ablauf.vorlagen || {}, tage: p.ablauf.tage || {}, v2: true };
       if (Array.isArray(p.kinder)) {
-        k.kinder = p.kinder.filter(c => c && c.id && c.name).map(c => ({ id: String(c.id), name: String(c.name).slice(0, 60), n: c.n && typeof c.n === "object" ? c.n : {} }));
+        k.kinder = p.kinder.filter(c => c && c.id && c.name).map(c => ({ id: String(c.id), name: String(c.name).slice(0, 60), n: c.n && typeof c.n === "object" ? c.n : {}, ...(jahrgang(c.j) ? { j: jahrgang(c.j) } : {}) }));
         if (Array.isArray(p.spalten) && p.spalten.length) k.spalten = p.spalten;
         k.regeln = Array.isArray(p.regeln) ? p.regeln : []; k.teams = Array.isArray(p.teams) ? p.teams : [];
         if (p.fest && typeof p.fest === "object" && p.fest.g && typeof p.fest.g === "object") k.fest = { an: !!p.fest.an, g: p.fest.g };
@@ -617,7 +631,7 @@
   const FARBEN = ["#dbe7fc", "#fde1d8", "#d7f0e0", "#fdf0c4", "#e9defb", "#d6eef6", "#fbe0ec", "#e8ecd2", "#f6e3cf", "#dfe4f2"];
   const FARB_RAND = ["#5b8fe6", "#e58466", "#4fae7a", "#d9a92c", "#9473db", "#4aa3c4", "#d9729c", "#8f9a4c", "#c98a4c", "#7182b3"];
 
-  window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, einst,
+  window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, jahrgang, jahrgaenge, einst,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
     get aktiv() { return aktivW; }, sichtbar, zeigbar, ausblenden, get ausgeblendet() { return [...ausListe()]; }, obenNeu: () => oben(), nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, geh, neuLaden, anzeigeZeit,
     liste: () => REIHE.filter(inLeisteZeigen).map(w => ({ w, name: W[w].name, ic: W[w].ic || "M4 4h16v16H4z" })), ICON_EINST, AUGE, AUGE_ZU };

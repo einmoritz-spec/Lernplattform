@@ -517,6 +517,8 @@ body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4cqw,120px)}
 .kw-li-regel .kw-mini{margin-left:auto}
 .kw-li-leer{color:var(--hell);font-size:14px;padding:4px 2px}
 .kw-li-kinder th.gr,.kw-li-kinder td.gr{text-align:center;padding-left:10px;padding-right:10px}
+.kw-li-kinder th.jg,.kw-li-kinder td.jg{text-align:center;padding-left:10px;padding-right:10px}
+.kw-li-kinder td.jg .kw-seg{flex-wrap:nowrap}
 .kw-li-kinder td.gr select{font:700 14px Nunito,sans-serif;color:var(--tinte);background:var(--flaeche);border:0;border-radius:9px;padding:5px 6px;min-width:3.2em;text-align:center}
 .kw-li-fest-t{margin-top:26px!important}
 .kw-li-regeln .kw-pop-schalter{margin:2px 0 10px}

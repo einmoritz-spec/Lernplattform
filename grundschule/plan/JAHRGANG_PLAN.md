@@ -1,7 +1,13 @@
 # Jahrgangsmischung und Halbjahre (Grundschule)
 
-Stand: 19. Dez. 2026 – Plan mit Opus, Umsetzung mit Sonnet. Moritz: „Mach so, wie du es für sinnvoll erachtest.“
+Stand: 19. Dez. 2026 – **Etappe 1–2 umgesetzt (19. Dez. 2026)**; Etappe 3–6 offen. Plan mit Opus, Umsetzung mit Sonnet. Moritz: „Mach so, wie du es für sinnvoll erachtest.“
 „(Vorschlag)“ = von Claude festgelegt, Moritz kann es nach dem Bau ändern.
+
+**Umsetzungsnotizen Etappe 1–2:** `doc.s.klasse` bleibt „1“–„4“ (Grundsatz 3). Bei Mischung steht der Bereich im neuen,
+optionalen Feld `doc.s.bereich` („1/2“), `doc.s.klasse` ist dann der kleinste Jahrgang. Jahrgangsblätter: `s.jgId` (Gruppe),
+`s.jgBereich`, `s.jg` („1“, „2“), Punkte im Kopf abschaltbar über `s.jgMarke === false`. Neue Blätter übernehmen die Klasse der
+Planung nur bei gemischter Klasse oder eingeschaltetem Halbjahr (normale Klasse bleibt wie vorher). Halbjahr-Vorgaben (1.1) nur für
+Päckchen, Zahlenmauer, Rechendreieck, Zahlenstrahl (Zahlenhaus und Geld sind in Kl. 1 schon bis 10).
 
 ## Wozu
 Moritz will auch Klassen wie 1/2 oder 1–3 gut unterrichten können und manchmal halbjahresgenau planen
