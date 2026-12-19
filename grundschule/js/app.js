@@ -1608,6 +1608,9 @@ function faecherZeichnen() {
     <h3>Meine Fächer</h3>${Object.keys(FAECHER).map(f => `<div class="off-zeile${aus.includes(f) ? "" : " an"}">
       <div class="off-text"><b>${esc(fachName(f))}</b>${FAECHER[f].nur ? `<small>nur ${esc(FAECHER[f].nur.map(l => lpName(l)[0]).join(", "))}</small>` : ""}</div>
       <label class="off-schalter"><input type="checkbox" data-fachan="${f}"${aus.includes(f) ? "" : " checked"}${!aus.includes(f) && an.length === 1 ? " disabled" : ""}><i></i></label></div>`).join("")}
+    <h3>Klassen</h3><div class="off-zeile${ls.get("halbjahr", false) === true ? " an" : ""}">
+      <div class="off-text"><b>Halbjahr unterscheiden</b></div>
+      <label class="off-schalter"><input type="checkbox" data-halbjahr${ls.get("halbjahr", false) === true ? " checked" : ""}><i></i></label></div>
     <h3>Tafeltool</h3><div id="ewTafel">${tafelZeilen()}</div>`;
 }
 /* Werkzeuge der oberen Tafeltool-Leiste: per Rechtsklick dort ausgeblendet, hier wieder eingeblendet */
@@ -1642,6 +1645,9 @@ document.addEventListener("change", e => {
   if (!c.checked) aus.push(f);
   const sy = $("#faecherInhalt").scrollTop;
   ls.set("faecherAus", aus); route(); $("#faecher").hidden = false; faecherZeichnen(); $("#faecherInhalt").scrollTop = sy;
+});
+document.addEventListener("change", e => {
+  const c = e.target.closest?.("[data-halbjahr]"); if (c) ls.set("halbjahr", c.checked);
 });
 function offlineAuf() {
   $("#offline").hidden = false;

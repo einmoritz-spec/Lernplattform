@@ -261,6 +261,7 @@ AB.exportWord = async (doc, art) => {
     const k = s.kopf || {};
     const felder = [["name", "Name", 13], ["klasse", "Klasse", 5], ["datum", "Datum", 8], ["nr", "Nr.", 3]].filter(f => k[f[0]]);
     if (s.kopfAn !== false && (s.titel || felder.length)) {
+      if (s.jg && s.jgMarke !== false) kinder.push(new D.Paragraph({ alignment: D.AlignmentType.RIGHT, spacing: { after: 0 }, children: [new D.TextRun({ text: "●".repeat(+s.jg), font: "Arial", size: 12, color: "6B7680" })] }));
       const kfs = Math.round(c0.size * .6 * 2), rand = s.kopfLinie === false ? undefined : { bottom: { style: D.BorderStyle.SINGLE, size: 10, color: "16202B", space: Math.min(31, Math.round(3 + (+s.kopfAbstand || 0) * 2.83)) } };
       if (felder.length) {
         // Felder klein in einer Zeile oben, über die ganze Breite

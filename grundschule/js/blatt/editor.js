@@ -152,7 +152,7 @@ function neuerBaustein(typ) {
   const def = B[typ];
   const b = { id: uid(), typ, br: "1", ...(def.neu ? JSON.parse(JSON.stringify(def.neu())) : {}) };
   // Voreinstellung der Klassenstufe des Blatts (Zahlenraum usw.)
-  const kv = doc?.s?.klasse && AB.klassenVorgabe ? AB.klassenVorgabe(typ, doc.s.klasse) : null;
+  const kv = doc?.s?.klasse && AB.klassenVorgabe ? AB.klassenVorgabe(typ, doc.s.klasse, doc.s.hj) : null;
   if (kv) Object.assign(b, kv);
   if (def.anw !== undefined && b.anw === undefined) b.anw = def.anw;
   if (def.gen) def.gen(b);
@@ -404,7 +404,7 @@ async function zeige(a, teil) {
   geteilt = false; dateiSeite = null;
   // direkt ein neues, leeres Blatt (von der Startseite)
   if (teil?.[0] === "neu" && teil[1]) {
-    const n = ABSpeicher.leer("Arbeitsblatt " + (ABSpeicher.liste().length + 1));
+    const n = ABSpeicher.leer("Arbeitsblatt " + (ABSpeicher.liste().length + 1)); klasseVorschlagen(n, true);
     const d = await ABSpeicher.neu(n); wahl = null; history.replaceState(null, "", "#/arbeitsblatt/" + d.id); teil = [d.id];
   }
   if (teil?.[0] === "alle") dateiSeite = "blaetter";
@@ -686,7 +686,7 @@ function baueBand() {
     <div class="ab-fmt">${fk("b", "Fett (Strg+B)", "<b>F</b>")}${fk("i", "Kursiv (Strg+I)", "<i>K</i>")}${fk("u", "Unterstrichen (Strg+U)", "<u>U</u>")}${fk("m", "Markieren", '<span class="mk">M</span>')}<button class="ab-farbknopf ${aus}" data-band="farbe" data-tip="Schriftfarbe"><span style="--f:${st.farbe || "#16202b"}">A</span></button>${beruehrung() ? `<button class="ab-fk ${mehrModus ? "an" : ""}" data-band="mehrfach" data-tip="Mehrere markieren">${IC.mehrfach}</button>` : ""}</div>
     <span class="ab-trenn"></span>
     ${kn("lineatur", `<span class="ab-k-lin">${linBild(lin)}</span>`, (/^\d$/.test(lin) ? "Lineatur " : "") + esc(LIN_KURZ[lin] || ""), "Lineatur des Blatts", false, "ab-k-linb")}
-    ${(g => kn("klasse", IC.klasse, g?.kl ? `Klasse</span><span class="ab-k-n">${esc(g.kl)}` : s.klasse ? `Klasse</span><span class="ab-k-n">${s.klasse}` : "Klasse", g?.text ? "Für " + g.text : "Klassenstufe und für wen"))(AB.planGruppeDoc?.(doc))}
+    ${(g => kn("klasse", IC.klasse, g?.kl ? `Klasse</span><span class="ab-k-n">${esc(g.kl)}` : s.klasse ? `Klasse</span><span class="ab-k-n">${esc(s.bereich || s.klasse)}` : "Klasse", g?.text ? "Für " + g.text : "Klassenstufe und für wen"))(AB.planGruppeDoc?.(doc))}
     ${kn("blatt", IC.blatt, "Blatt", "Format, Kopf, Rand, Seitenzahlen, Lochrand")}
     ${kn("lesehilfe", IC.lesehilfe, "Lesehilfe" + (s.sprache && AB.SP?.[s.sprache] ? `</span>${AB.flagge(s.sprache)}<span>` : ""), "Silbenbögen, Silben farbig, Vokale, Sprache", lhAktiv(s) || !!s.sprache)}
     <span class="ab-trenn"></span>
@@ -708,11 +708,50 @@ function fassungGeschwister() {
   for (const d of ABSpeicher.liste()) if (d.s?.fassung && (d.s.ordner || "").trim() === o && basisName(d.name) === b) r[d.s.fassung] = d.id;
   return r;
 }
+/* Jahrgangsblätter („Je Jahrgang“): bei Klassenmischung ein Blatt je Jahrgang im selben Ordner – gleiche Mechanik wie die Fassungen.
+   Gruppe: s.jgId (Id des Ausgangsblatts), s.jgBereich („1/2“), s.jg („1“, „2“ …) nur auf dem Blatt je Jahrgang. */
+const jgListe = () => AB.stufenVon(doc.s.jgBereich || doc.s.bereich);
+function jgGeschwister() {
+  const r = {}; if (!doc.s.jgId) return r;
+  for (const d of ABSpeicher.liste()) if (d.s?.jgId === doc.s.jgId && d.s.jg && !d.s.fassung) r[d.s.jg] = d.id;
+  return r;
+}
+function jgHtml() {
+  if (doc.s.bereich && !doc.s.jgId) return `<button class="ab-k ab-k-fass" data-band="jahrgaenge" data-tip="Für jeden Jahrgang ein eigenes Blatt">${IC.klasse}<span class="ab-k-l">Je Jahrgang</span></button>`;
+  if (!doc.s.jgId) return "";
+  const g = jgGeschwister();
+  return `<div class="ab-fassung ab-jg">${jgListe().map(n => `<button data-band="jg:${n}" class="${doc.s.jg === String(n) ? "an" : ""} ${g[n] ? "" : "fehlt"}" data-tip="${doc.s.jg === String(n) ? "Du bearbeitest: Klasse " + n : g[n] ? "Zum Blatt für Klasse " + n : "Blatt für Klasse " + n + " anlegen"}">Kl. ${n}</button>`).join("")}</div>`;
+}
+async function jgAnlegen(liste) {
+  const basis = (doc.name || "Arbeitsblatt").replace(/\s*\(Kl\. [1-4]\)$/, ""), ordner = (doc.s.ordner || "").trim() || basis, g = jgGeschwister();
+  const gruppe = doc.s.jgId || doc.id, bereich = doc.s.jgBereich || doc.s.bereich;
+  let erste = null;
+  for (const v of liste) {
+    if (g[v]) { erste ||= g[v]; continue; }
+    const n = JSON.parse(JSON.stringify(doc)); delete n.id; delete n.quelle;
+    n.name = `${basis} (Kl. ${v})`; Object.assign(n.s, { ordner, jgId: gruppe, jgBereich: bereich, jg: String(v), klasse: String(v) }); delete n.s.bereich; delete n.s.fassung;
+    if (AB.KLASSE_BLATT?.[v]) { Object.assign(n.s, AB.KLASSE_BLATT[v]); AB.setzeLinEigen(n.s); }
+    for (const b of n.bs) {
+      b.id = uid();
+      const kv = AB.klassenVorgabe?.(b.typ, String(v), n.s.hj); if (kv) { Object.assign(b, kv); B[b.typ]?.gen?.(b); }
+    }
+    const d = await ABSpeicher.neu(n); erste ||= d.id;
+  }
+  if (!doc.s.jgId) { Object.assign(doc.s, { jgId: gruppe, jgBereich: bereich }); if (!(doc.s.ordner || "").trim()) doc.s.ordner = ordner; ABSpeicher.speichere(doc); }
+  ABSpeicher.setze(doc.id);
+  return erste;
+}
+async function jgWechseln(v) {
+  const g = jgGeschwister();
+  if (g[v]) { if (g[v] !== doc.id) location.hash = "#/arbeitsblatt/" + g[v]; return; }
+  const id = await jgAnlegen([String(v)]); const n = jgGeschwister()[v] || id; if (n) location.hash = "#/arbeitsblatt/" + n;
+}
 function fassungHtml() {
-  const f = doc.s.fassung;
-  if (!f) return `<button class="ab-k ab-k-fass" data-band="fassungen" data-tip="Leicht, mittel und knifflig als eigene Blätter">${IC.sterne}<span class="ab-k-l">Fassungen</span>${IC.pfeil}</button>`;
+  const f = doc.s.fassung, jg = jgHtml();
+  if (doc.s.bereich && !doc.s.jgId) return jg;
+  if (!f) return jg + `<button class="ab-k ab-k-fass${jg ? " kurz" : ""}" data-band="fassungen" data-tip="Leicht, mittel und knifflig als eigene Blätter">${IC.sterne}<span class="ab-k-l">Fassungen</span>${IC.pfeil}</button>`;
   const g = fassungGeschwister();
-  return `<div class="ab-fassung">${FASS.map(([v, n], i) => `<button data-band="fassung:${v}" class="${f === v ? "an" : ""} ${g[v] ? "" : "fehlt"}" data-tip="${f === v ? "Du bearbeitest: " + n : g[v] ? "Zur Fassung „" + n + "“" : "Fassung „" + n + "“ anlegen"}"><span class="ab-st">${"★".repeat(i + 1)}</span><span class="ab-k-l">${n}</span></button>`).join("")}</div>`;
+  return jg + `<div class="ab-fassung">${FASS.map(([v, n], i) => `<button data-band="fassung:${v}" class="${f === v ? "an" : ""} ${g[v] ? "" : "fehlt"}" data-tip="${f === v ? "Du bearbeitest: " + n : g[v] ? "Zur Fassung „" + n + "“" : "Fassung „" + n + "“ anlegen"}"><span class="ab-st">${"★".repeat(i + 1)}</span><span class="ab-k-l">${n}</span></button>`).join("")}</div>`;
 }
 async function fassungWechseln(v) {
   const g = fassungGeschwister();
@@ -889,6 +928,21 @@ function bandPopup(knopf, key, render, binde, kl = "") {
   bandPop = { pop, key, neu: () => { neu(); $$(`[data-band="${key}"]`).forEach(b => b.classList.add("offen")); }, zu };
   knopf.classList.add("offen");
 }
+/* Klassenstufe des Blatts: 1–4 wie bisher (doc.s.klasse bleibt „1“–„4“); bei gemischter Klasse in der Planung zusätzlich deren Bereich
+   („1/2“, doc.s.bereich – doc.s.klasse ist dann der kleinste Jahrgang); bei eingeschaltetem Halbjahr „1. Hj / 2. Hj“ (doc.s.hj = 1 | 2). */
+function klasseFelder() {
+  const s = doc.s, pk = AB.planKlasse?.(), bereich = s.bereich || pk?.bereich || "";
+  const o = [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"], ...(bereich ? [[bereich, bereich]] : [])];
+  return [{ t: "wahl", k: "klasseWahl", l: "Klassenstufe", o, akt: () => s.bereich || s.klasse || "", std: "" },
+    ...(AB.halbjahrAn?.() || s.hj ? [{ t: "wahl", k: "hjWahl", l: "Halbjahr", o: [["", "–"], ["1", "1. Hj"], ["2", "2. Hj"]], akt: () => s.hj ? String(s.hj) : "", std: "" }] : []),
+    { t: "an", k: "jgMarke", l: "Punkte im Kopf", standard: true, wenn: x => !!x.jg }];
+}
+function klasseSetzen(v) {
+  const s = doc.s, l = AB.stufenVon(v);
+  if (l.length > 1) { s.bereich = v; if (!l.includes(+s.klasse)) { s.klasse = String(l[0]); if (AB.KLASSE_BLATT?.[s.klasse]) { Object.assign(s, AB.KLASSE_BLATT[s.klasse]); AB.setzeLinEigen(s); } } return; }
+  delete s.bereich; s.klasse = v;
+  if (AB.KLASSE_BLATT?.[v]) { Object.assign(s, AB.KLASSE_BLATT[v]); AB.setzeLinEigen(s); }
+}
 /* „Für wen“ (optional): Klasse 3a, differenziert oder ein Kind – nur für Ordnung und Dateinamen, steht nicht auf dem Blatt */
 const FUER_FELDER = [
   { t: "text", k: "fuerKl", l: "Für Klasse (optional)", platzhalter: "z. B. 3a" },
@@ -901,9 +955,9 @@ function bandAktion(a, el) {
   const setzeS = (k, v) => { merken(); s[k] = v; geaendert(true); };
   if (a === "groesse") return bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "zahl", k: "groesse", l: "Schriftgröße (pt)", min: 9, max: 28, step: .5 }], s, "s", "pg")}</div>`, pop => bindeFelder(pop, s, false), "ab-grpop");
   if (a === "klasse") return bandPopup(el, a, () => {
-    const n = s.klasse && AB.klassenVorgabe ? doc.bs.filter(b => AB.klassenVorgabe(b.typ, s.klasse)).length : 0;
-    return `<div class="ab-felder">${felder([{ t: "wahl", k: "klasse", l: "Klassenstufe", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }, ...FUER_FELDER], s, "s", "pk")}
-      ${n ? `<div class="ab-frage"><p>${n === 1 ? "Ein Baustein" : n + " Bausteine"} auf dem Blatt ${n === 1 ? "hat" : "haben"} Vorgaben für Klasse ${s.klasse}. Sollen ${n === 1 ? "er" : "sie"} angepasst werden?</p><button class="knopf ab-fass-los" data-a="klasseAlle">Aufgaben anpassen</button></div>` : ""}</div>`;
+    const n = s.klasse && AB.klassenVorgabe ? doc.bs.filter(b => AB.klassenVorgabe(b.typ, s.klasse, s.hj)).length : 0;
+    return `<div class="ab-felder">${felder([...klasseFelder(), ...FUER_FELDER], s, "s", "pk")}
+      ${n ? `<div class="ab-frage"><p>${n === 1 ? "Ein Baustein" : n + " Bausteine"} auf dem Blatt ${n === 1 ? "hat" : "haben"} Vorgaben für Klasse ${s.klasse}${s.hj ? ", " + s.hj + ". Hj" : ""}. Sollen ${n === 1 ? "er" : "sie"} angepasst werden?</p><button class="knopf ab-fass-los" data-a="klasseAlle">Aufgaben anpassen</button></div>` : ""}</div>`;
   }, pop => bindeFelder(pop, s, false), "ab-klassepop");
   if (a === "blatt") return bandPopup(el, a, () => {
     const F = (l, p) => felder(l, s, "s", p);
@@ -947,6 +1001,8 @@ function bandAktion(a, el) {
       else if (x === "teilen") teilen(); else if (x === "sichern") sichern(); else if (x === "vorlage") blattAlsVorlage();
     }, "ab-exppop");
   if (a.startsWith("fassung:")) return fassungWechseln(a.slice(8));
+  if (a.startsWith("jg:")) return jgWechseln(a.slice(3));
+  if (a === "jahrgaenge") { jgAnlegen(jgListe().map(String)).then(id => { meldung("Blätter je Jahrgang angelegt"); const n = jgGeschwister()[jgListe()[0]] || id; if (n) location.hash = "#/arbeitsblatt/" + n; }); return; }
   if (a === "schrift") bandPopup(el, a, () => Object.entries(FAM_NAME).map(([k, n]) => `<button data-v="${k}" class="${(selBaustein()?.fam || s.schrift) === k ? "an" : ""}" style="font-family:${AB.FAM[k]},Andika;font-weight:400;font-size:17px">${esc(n)}</button>`).join(""),
     pop => pop.onclick = e => { const b = e.target.closest("[data-v]"); if (!b) return; bandPop?.zu(); const bs = selBaustein(); if (bs) { merken(); if (b.dataset.v === s.schrift) delete bs.fam; else bs.fam = b.dataset.v; geaendert(true); } else setzeS("schrift", b.dataset.v); }, "ab-schriftpop");
   else if (a === "farbe") { if (!formatZiele()) return; const st = formatStatus() || {}; bandPopup(el, a, () => `<div class="ab-farbraster">${FARBEN.map(([v, n, c]) => `<button class="${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" style="--f:${c}"><i></i>${n}</button>`).join("")}</div><button class="ab-farb-weg" data-fmtweg>${IC.leeren}Formatierung entfernen</button>`,
@@ -4273,6 +4329,8 @@ function bindeFelder(box, d, istBaustein) {
   /* Aufgabentyp & Co. umgeschaltet: Aufgabenstellung und Forscherfrage passen sich an (AB.anwAbgleich); Texte und Zahlen tippen gehört nicht dazu */
   const mitAbgleich = (el, k) => istBaustein && def?.gen && ziel(el) === d && !["anw", "frageText"].includes(k) && !el.matches?.("input[type=text], input[type=number], textarea, .ab-ce, [data-sl]");
   const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen);
+    if (k === "klasseWahl" && !istBaustein) { klasseSetzen(v); geaendert(true); return; }
+    if (k === "hjWahl" && !istBaustein) { if (v) doc.s.hj = +v; else delete doc.s.hj; geaendert(true); return; }
     const vorher = mitAbgleich(el, k) ? JSON.parse(JSON.stringify(d)) : null;
     if (istBaustein && ziel(el) === d) AB.anwEigenMerken(d, k, v);
     if (k === "teileWahl") { const z = ziel(el); z.teile = v !== "aus"; if (v !== "aus") z.teileArt = v; } else ziel(el)[k] = v;
@@ -4443,7 +4501,7 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "vqAlle") { merken(); let n = 0; for (const x of doc.bs) if (B[x.typ]?.anw !== undefined && (x.anw || "").trim()) { x.vq = true; const W = AB.vorleseWahl(d, doc.s); delete x.vqSpr; delete x.vqArt; x.vqModus = W.wahl; x.vqListe = [...W.liste]; n++; } AB.cacheLeeren?.(); geaendert(true); meldung(n === 1 ? "QR-Code an 1 Aufgabe" : `QR-Codes an ${n} Aufgaben`); }
     else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
     else if (a === "freiweg") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); wahlFrei = null; geaendert(true); }
-    else if (a === "klasseAlle") { merken(); for (const b of doc.bs) { const kv = AB.klassenVorgabe?.(b.typ, doc.s.klasse); if (kv) { Object.assign(b, kv); B[b.typ].gen?.(b); } } geaendert(true); }
+    else if (a === "klasseAlle") { merken(); for (const b of doc.bs) { const kv = AB.klassenVorgabe?.(b.typ, doc.s.klasse, doc.s.hj); if (kv) { Object.assign(b, kv); B[b.typ].gen?.(b); } } geaendert(true); }
     else if (a === "lhKopie") {
       const n = JSON.parse(JSON.stringify(doc)); n.name = (doc.name || "Arbeitsblatt") + " (Lesehilfe)";
       n.s.lh = { ...(doc.s.lh || {}) }; if (!n.s.lh.boegen && !n.s.lh.farbe && !n.s.lh.trenn) n.s.lh.boegen = true;
@@ -4626,7 +4684,7 @@ const kwText = mo => { const do_ = new Date(mo); do_.setDate(do_.getDate() + 3);
 AB.kwDatei = kwText;
 function dateiname(d, art) {
   const s = d.s || {}, wp = (d.bs || []).find(b => b.typ === "wochenplan"), g = AB.planGruppeDoc(d);
-  const kl = AB.klasseCode(g?.kl || s.klasse || ""), extra = [];
+  const kl = AB.klasseCode(g?.kl || s.bereich || s.klasse || ""), extra = [];
   let name;
   if (wp && AB.planWoche) {
     name = [kl, "Wochenplan", kwText(AB.planWoche.montag(wp))].filter(Boolean).join(" ");
@@ -4717,10 +4775,19 @@ async function exportieren(wie, art, seiten) {
 }
 
 /* ---------- Neues Blatt / Vorlagen ---------- */
+/* Klasse der aktiven Planungs-Klasse für ein neues Blatt vorschlagen (nur bei leerer Klasse) – nur bei gemischter Klasse oder
+   eingeschaltetem Halbjahr, eine normale Klasse bleibt wie bisher. Bestehende Blätter werden nie geändert. */
+function klasseVorschlagen(n, mitLineatur) {
+  if (n.s.klasse) return;
+  const pk = AB.planKlasse?.(); if (!pk?.klasse || !(pk.bereich || pk.hj)) return;
+  n.s.klasse = pk.klasse; if (pk.bereich) n.s.bereich = pk.bereich; if (pk.hj) n.s.hj = pk.hj;
+  if (mitLineatur && AB.KLASSE_BLATT?.[n.s.klasse]) { Object.assign(n.s, AB.KLASSE_BLATT[n.s.klasse]); AB.setzeLinEigen(n.s); }
+}
 function vorlageDoc(i) {
   const v = AB.VORLAGEN?.[i];
   const n = ABSpeicher.leer(v ? v.name : "Arbeitsblatt " + (ABSpeicher.liste().length + 1));
-  if (doc?.s?.klasse && !v) { n.s.klasse = doc.s.klasse; if (AB.KLASSE_BLATT?.[n.s.klasse]) Object.assign(n.s, AB.KLASSE_BLATT[n.s.klasse]); }
+  if (doc?.s?.klasse && !v) { n.s.klasse = doc.s.klasse; if (doc.s.bereich) n.s.bereich = doc.s.bereich; if (doc.s.hj) n.s.hj = doc.s.hj; if (AB.KLASSE_BLATT?.[n.s.klasse]) Object.assign(n.s, AB.KLASSE_BLATT[n.s.klasse]); }
+  else klasseVorschlagen(n, !v);
   if (doc?.s?.fuerKl && !v) n.s.fuerKl = doc.s.fuerKl;
   if (v) { Object.assign(n.s, v.s || {}); n.s.titel = v.titel ?? v.name; n.bs = v.bs().map(x => { const bb = { ...neuerBaustein(x.typ), ...x }; if (B[x.typ].gen && !x.ohneGen) B[x.typ].gen(bb); return bb; }); }
   return n;
@@ -5016,7 +5083,7 @@ function browserIn(h) {
     const namen = [...gruppen.keys()].sort((a, b) => !a ? 1 : !b ? -1 : a.localeCompare(b, "de"));
     reihe = namen.flatMap(n => gruppen.get(n).map(d => d.id));
     const karte = d => { const f = fachVon(d); return `<div class="ab-karte ${d.id === doc.id ? "offen" : ""} ${bAuswahl.has(d.id) ? "gewaehlt" : ""}" data-id="${d.id}"><div class="ab-karte-bild" data-vorschau="${d.id}"></div>
-      <div class="ab-karte-text"><b>${esc(d.name || "Arbeitsblatt")}</b><span>${[AB.planGruppeDoc?.(d)?.text || (d.s.klasse ? "Klasse " + d.s.klasse : ""), FACH[f] || (f === "gemischt" ? "Gemischt" : ""), datum(d.geaendert)].filter(Boolean).map(esc).join(" · ")}</span></div>
+      <div class="ab-karte-text"><b>${esc(d.name || "Arbeitsblatt")}</b><span>${[AB.planGruppeDoc?.(d)?.text || (d.s.klasse ? "Klasse " + (d.s.bereich || d.s.klasse) + (d.s.hj ? ", " + d.s.hj + ". Hj" : "") : ""), FACH[f] || (f === "gemischt" ? "Gemischt" : ""), datum(d.geaendert)].filter(Boolean).map(esc).join(" · ")}</span></div>
       <div class="ab-karte-wz"><button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button></div></div>`; };
     $("#abAlleListe").innerHTML = ds.length ? namen.map(n => `${gruppen.size > 1 || n ? `<h3 class="ab-alle-ordner">${esc(n || "Ohne Ordner")}<small>${gruppen.get(n).length}</small></h3>` : ""}<div class="ab-alle-raster">${gruppen.get(n).map(karte).join("")}</div>`).join("")
       : `<div class="ab-alle-leer">Keine Blätter gefunden.</div>`;
@@ -5092,7 +5159,7 @@ function infoIn(h) {
     <div class="ab-info-rechts"><div class="ab-felder">${felder([
       { t: "text", k: "name", l: "Name", ziel: "doc" },
       { t: "text", k: "ordner", l: "Ordner", platzhalter: "z. B. Herbst, Einmaleins …" },
-      { t: "wahl", k: "klasse", l: "Klassenstufe", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }, ...FUER_FELDER], doc.s, "s", "di")}</div>
+      ...klasseFelder(), ...FUER_FELDER], doc.s, "s", "di")}</div>
     <dl class="ab-info-liste"><dt>Erstellt</dt><dd>${datum(doc.erstellt)}</dd><dt>Zuletzt bearbeitet</dt><dd>${datum(doc.geaendert)}</dd><dt>Seiten</dt><dd>${Lx.seiten.length}</dd><dt>Bausteine</dt><dd>${doc.bs.length}</dd></dl>
     <div class="ab-info-knoepfe"><button class="knopf" data-a="leeren">Alle Bausteine entfernen</button><button class="knopf gefahr" data-a="blattWeg">Blatt löschen</button></div></div></div>`;
   bindeFelder(h, doc.s, false);

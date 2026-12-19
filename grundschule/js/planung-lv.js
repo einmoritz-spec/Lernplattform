@@ -41,7 +41,7 @@
   function kinder(g) {
     if (!g) return [];
     const k = g.kl ? tafelKlassen().find(x => x.id === g.kl) : null;
-    const liste = [...(k?.kinder || []).map(c => ({ id: c.id, name: norm(c.name), tafel: true })), ...(g.eigene || []).map(c => ({ id: c.id, name: norm(c.name), tafel: false }))];
+    const liste = [...(k?.kinder || []).map(c => ({ id: c.id, name: norm(c.name), tafel: true, ...(Number.isInteger(c.j) && c.j >= 1 && c.j <= 4 ? { j: c.j } : {}) })), ...(g.eigene || []).map(c => ({ id: c.id, name: norm(c.name), tafel: false }))];
     return liste.sort((a, b) => a.name.localeCompare(b.name, "de"));
   }
   const info = (g, id) => (g?.kinder || {})[id] || {};

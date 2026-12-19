@@ -56,6 +56,13 @@
     return n === a ? r(a + 1, b) : n === b ? r(a, b - 1) : r(a, n);
   };
   const stufeMisch = (s, misch) => misch ? s : String(stufenVon(s)[0] || "");
+  /* Jahrgänge und Halbjahr der Klasse – eine Stelle für alle Werkzeuge. Halbjahr nur bei eingeschaltetem „Halbjahr unterscheiden“ (gsp.halbjahr);
+     k.hj = 1 | 2 legt es von Hand fest, sonst automatisch: 1. Hj ab Schuljahresbeginn, 2. Hj ab dem 1. Februar. */
+  const hjAn = () => { try { return JSON.parse(localStorage.getItem("gsp.halbjahr")) === true; } catch { return false; } };
+  const jahrgaenge = k => stufenVon(k?.stufe);
+  const gemischt = k => jahrgaenge(k).length > 1;
+  const halbjahr = (k, d = heute()) => !hjAn() ? null : k?.hj === 1 || k?.hj === 2 ? k.hj : (m => m >= 2 && m <= 7 ? 2 : 1)(+String(d).slice(5, 7));
+  const stufeText = (k, d) => { const f = stufeFormat(jahrgaenge(k)); if (!f) return ""; const h = halbjahr(k, d); return "Kl. " + f + (h ? ", " + h + ". Hj" : ""); };
   /* Tagesplan des Tafeltools → Stundenplan (Doppelstunde = zwei Stunden) */
   function ausTafel(tk) {
     const a = tk.ablauf || {}, plan = {};
@@ -251,7 +258,8 @@
       const chipV = (x, i) => { const nx = vs[i + 1], haupt = i ? "ab " + lang(x.ab) : (nx && sjBeginn(nx.ab) ? lang(sjBeginn(nx.ab)) : "Bisher");
         return `<button data-v="${i}" class="${x === v ? "an" : ""}"><span>${haupt}</span><small>${x === jetzt ? "aktuell" : nx ? "bis " + lang(plusTage(nx.ab, -1)) : "geplant"}</small></button>`; };
       rumpf.innerHTML = `<div class="pw-sp-kopf"><label><span>Name</span><input id="pwName" value="${esc(k.name)}" maxlength="30" placeholder="z. B. 3a oder Igelgruppe"></label>
-          <label><span>Klassenstufe</span>${stufeHtml("pwStufe", k.stufe, misch)}</label></div>
+          <label><span>Klassenstufe</span>${stufeHtml("pwStufe", k.stufe, misch)}</label>
+          ${hjAn() ? `<label><span>Halbjahr</span><div class="pl-seg pw-hj" id="pwHj">${[["", "auto"], [1, "1. Hj"], [2, "2. Hj"]].map(([w, t]) => `<button data-hj="${w}" class="${(k.hj || "") === w ? "an" : ""}">${t}</button>`).join("")}</div></label>` : ""}</div>
         <div class="pw-gv">${vs.length > 1 ? `<span class="pw-gv-l">Gültig</span><div class="pl-seg pw-gv-seg">${vs.map(chipV).join("")}</div>` : ""}<button class="pl-klein" data-vneu>${IC.plus}Neuer Plan ab …</button></div>
         <div class="pw-sp-raster" style="--n:${n}">
           <div></div>${WT.map(w => `<b>${w}</b>`).join("")}
@@ -271,6 +279,7 @@
       if (w) { if (!w.classList.contains("frage")) { w.classList.add("frage"); w.lastChild.textContent = "Wirklich löschen? Planungen bleiben"; return; } D.liste = D.liste.filter(x => x !== k); if (D.aktiv === k.id) D.aktiv = D.liste[0]?.id || null; sichern(); return zu(); }
       if (e.target.closest("[data-misch]")) { misch = !misch; k.stufe = stufeMisch(k.stufe, misch); sichern(); zeichne(); return; }
       const s = e.target.closest("[data-s]"); if (s) { k.stufe = stufeKlick(k.stufe, s.dataset.s, misch); sichern(); zeichne(); return; }
+      const hb = e.target.closest("[data-hj]"); if (hb) { if (hb.dataset.hj) k.hj = +hb.dataset.hj; else delete k.hj; sichern(); zeichne(); return; }
       const vb = e.target.closest("[data-v]");
       if (vb) { const x = versionen(k)[+vb.dataset.v]; if (x !== v) { v = x; zeichne(); return; } if (x !== k) zeitraum(vb, x); return; }
       if (e.target.closest("[data-vneu]")) return neuerPlan(e.target.closest("[data-vneu]"));
@@ -549,7 +558,7 @@
   const text = p => { const k = p?.kl && fuer(p.kl), st = p?.klasse || k?.stufe || "";
     if (k && k.name && !/^\s*(klasse\s*)?[1-4]/i.test(k.name)) return k.name + (st ? ` (Kl. ${st})` : "");
     return st ? "Klasse " + st : ""; };
-  window.PlanKlassen = { stufenVon, stufeFormat, text, googleLink, kalenderMenue, liste, aktiv, fuer, setze, anlegen, menue, chip, editor, einrichten, importieren, kalender, land, frei, tagesStunden, fachStunden, proWoche,
+  window.PlanKlassen = { stufenVon, stufeFormat, stufeAus, jahrgaenge, gemischt, halbjahr, stufeText, text, googleLink, kalenderMenue, liste, aktiv, fuer, setze, anlegen, menue, chip, editor, einrichten, importieren, kalender, land, frei, tagesStunden, fachStunden, proWoche,
     naechsteFrei, stundenVon, nrVon, gehoert, fachName, istPortal, stundeNeu, kopieIn, verschieben, hinweis, neueStunde, stundenMenue, zeitenVon, versionAm,
     iso, datum, plusTage, montag, kw, kurz, heute, WT, WT_LANG };
   window.PlanWoche = { zeige, setzeWoche: mo => { wocheMo = mo; try { sessionStorage.setItem(LS_WOCHE, mo); } catch { } } };
