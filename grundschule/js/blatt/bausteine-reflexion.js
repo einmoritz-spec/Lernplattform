@@ -7,12 +7,17 @@ const SAETZE = ["Es ist mir leicht gefallen …", "Es ist mir schwer gefallen �
   "Besonders wichtig war …", "Mein Arbeitstempo war …", "Mein Highlight war …", "Daran möchte ich noch arbeiten …", "Darüber möchte ich noch mehr erfahren …", "Bedanken möchte ich mich …",
   "Mein Ziel ist …", "Mein Tipp ist …", "Gut geklappt hat …", "Ich hatte Probleme bei …", "Es hat mich überrascht, dass …", "Ich hatte Zeitprobleme, weil …", "Die Partnerarbeit fand ich …", "Die Gruppenarbeit fand ich …"];
 const FARBEN = { beige: ["#f6ecd9", "#c9b48a"], blau: ["#e1eefb", "#8fb4d9"], weiss: ["none", FARBE.linie] };
+const reflFarbe = f => {
+  if (FARBEN[f]) return FARBEN[f];
+  const kf = AB.kastenFarben?.(f);
+  return kf ? [kf.fill, kf.farbe] : FARBEN.beige;
+};
 baustein("reflexion", {
   name: "Reflexionskarten", kat: "bewertung", ic: "M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z",
   such: "reflexion reflexionskarten satzanfänge karten lernen rückblick selbsteinschätzung feedback ich habe gelernt unterricht2go",
   neu: () => ({ farbe: "beige", sp: 2, hoehe: 32, linien: true, text: "" }),
   f: [
-    { t: "wahl", k: "farbe", l: "Farbe", o: [["beige", "Beige"], ["blau", "Blau"], ["weiss", "Weiß (druckfreundlich)"]] },
+    { t: "farbe", k: "farbe", l: "Farbe", titel: "Kartenfarbe", standard: "beige", standardLabel: "Standard (Beige)", ohne: "weiss", ohneLabel: "Weiß (druckfreundlich)", vorschau: d => reflFarbe(d.farbe)[0] === "none" ? "#ffffff" : reflFarbe(d.farbe)[0], namen: { beige: "Beige", blau: "Blau", weiss: "Weiß" } },
     { t: "zahl", k: "sp", l: "Karten nebeneinander", min: 1, max: 4 },
     { t: "zahl", k: "hoehe", l: "Kartenhöhe (mm)", min: 14, max: 80, step: 2 },
     { t: "an", k: "linien", l: "Schreiblinien" },
@@ -21,7 +26,7 @@ baustein("reflexion", {
   ],
   render(d, c) {
     const liste = (d.text || "").split("\n").map(s => s.trim()).filter(Boolean), leer = Math.max(0, Math.min(24, d.leer || 0)), karten = liste.length ? [...liste, ...Array(leer).fill("")] : leer ? Array(leer).fill("") : SAETZE;
-    const sp = Math.max(1, Math.min(4, d.sp || 2)), cw = c.w / sp, ch = d.hoehe || 32, [fill, rand] = FARBEN[d.farbe] || FARBEN.beige;
+    const sp = Math.max(1, Math.min(4, d.sp || 2)), cw = c.w / sp, ch = d.hoehe || 32, [fill, rand] = reflFarbe(d.farbe);
     let svg = ""; const br = [];
     karten.forEach((t, i) => {
       const x0 = (i % sp) * cw, y0 = Math.floor(i / sp) * ch;

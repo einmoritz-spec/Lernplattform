@@ -97,6 +97,7 @@ async function svgFontStil(svg) {
 void fontStil;
 /* SVG-Ausschnitt (mm) als PNG-Bytes */
 async function svgPng(inhalt, w, h, o = {}) {
+  if (typeof o === "string") o = { bg: o };
   const dp = o.dpmm || 10;   // Pixel je mm
   let svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w * dp}" height="${h * dp}" fill="#16202b" stroke="none">${inhalt}</svg>`;
   const css = await svgFontStil(svg);
@@ -110,7 +111,7 @@ async function svgPng(inhalt, w, h, o = {}) {
     const bild = await new Promise((ok, fehl) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => { console.error("SVG-Bild fehlerhaft: " + svg.slice(0, 300).replace(/base64,[^)]*/g, "…") + " … " + svg.slice(-300)); fehl(new Error("Bild")); }; i.src = url; });
     await new Promise(r => setTimeout(r, 30));
     const c = document.createElement("canvas"); c.width = Math.ceil(w * dp); c.height = Math.ceil(h * dp);
-    const g = c.getContext("2d"); if (!o.durchsichtig) { g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); } g.drawImage(bild, 0, 0, c.width, c.height);
+    const g = c.getContext("2d"); if (!o.durchsichtig) { g.fillStyle = o.bg || "#fff"; g.fillRect(0, 0, c.width, c.height); } g.drawImage(bild, 0, 0, c.width, c.height);
     const foto = !o.durchsichtig && svg.includes("<image");
     const blob = await new Promise(r => c.toBlob(r, foto ? "image/jpeg" : "image/png", .9));
     const data = new Uint8Array(await blob.arrayBuffer()); data.typ = foto ? "jpg" : "png";
@@ -245,14 +246,14 @@ AB.exportWord = async (doc, art) => {
       leer: h => new D.Paragraph({ spacing: { before: 0, after: 0, line: Math.max(20, TW(h)), lineRule: D.LineRuleType.EXACT }, children: [] }),
       /* Grafik als Bild, Texte als bearbeitbare Textfelder darüber (texte: aus textAuszug, dy: Versatz des Ausschnitts) */
       async bildMitText(inhalt, w, h, texte, dy = 0) {
-        const data = await svgPng(inhalt, w, h);
+        const data = await svgPng(inhalt, w, h, s.bg || "#fff");
         const kinder = [new D.ImageRun({ type: data.typ || "png", data, transformation: { width: PX(w), height: PX(h) } })];
         texte.filter(t => t.grund >= dy && t.grund < dy + h + .5).forEach((t, i) => kinder.push(D.ImportedXmlComponent.fromXmlString(textfeldXml(t, dy, i === 0 && !typDa)).root[0]));
         if (texte.length) typDa = true;
         return new D.Paragraph({ alignment: D.AlignmentType.LEFT, keepLines: true, spacing: { before: 0 }, children: kinder });
       },
       async bild(inhalt, w, h, o = {}) {
-        const data = await svgPng(inhalt, w, h);
+        const data = await svgPng(inhalt, w, h, s.bg || "#fff");
         return new D.Paragraph({ alignment: o.align === "mitte" ? D.AlignmentType.CENTER : D.AlignmentType.LEFT, keepLines: true, children: [new D.ImageRun({ type: data.typ || "png", data, transformation: { width: PX(w), height: PX(h) } })] });
       },
     };
@@ -298,7 +299,7 @@ AB.exportWord = async (doc, art) => {
       const runs = [];
       for (const fr of list) {
         const h = fr.w * (fr.ratio || .75);
-        const data = await svgPng(AB.S.bild(fr.src, 0, 0, fr.w, h), fr.w, h);
+        const data = await svgPng(AB.S.bild(fr.src, 0, 0, fr.w, h), fr.w, h, s.bg || "#fff");
         runs.push(new D.ImageRun({ type: data.typ || "png", data, transformation: { width: PX(fr.w), height: PX(h) },
           floating: { horizontalPosition: { relative: D.HorizontalPositionRelativeFrom.PAGE, offset: EMU(fr.x) }, verticalPosition: { relative: D.VerticalPositionRelativeFrom.PAGE, offset: EMU(fr.y) }, wrap: { type: D.TextWrappingType.SQUARE, side: D.TextWrappingSide.BOTH_SIDES }, margins: { left: EMU(2), right: EMU(2) } } }));
       }
@@ -315,7 +316,7 @@ AB.exportWord = async (doc, art) => {
         const kids = [];
         if (a && (t.nr || (b.sym || []).length)) {
           const d0 = c.size * PT, breite = (t.nr ? d0 * 1.12 + 2.2 : 0) + (b.sym || []).length * (d0 * 1.1 + 1.6);
-          const data = await svgPng(`<g transform="translate(.3 .3)">${a.svg}</g>`, breite + 1, d0 * 1.3 + .6);
+          const data = await svgPng(`<g transform="translate(.3 .3)">${a.svg}</g>`, breite + 1, d0 * 1.3 + .6, s.bg || "#fff");
           kids.push(new D.ImageRun({ type: data.typ || "png", data, transformation: { width: PX(breite + 1), height: PX(d0 * 1.3 + .6) } }), new D.TextRun({ text: " " }));
         }
         const u = doc.s.sprache && AB.anwUebersetzung ? AB.anwUebersetzung(b, doc.s.sprache) : null, nur = u && u.voll && !!(doc.s.spracheNur || doc.s.spracheArt === "nur");
@@ -394,8 +395,10 @@ AB.exportWord = async (doc, art) => {
   const abschnitte = [];
   if (art !== "loes") abschnitte.push(...await abschnitt(false));
   if (art !== "blatt") abschnitte.push(...await abschnitt(true));
+  const bgHex = AB.farbeNorm?.(s.bg);
   const dokument = new D.Document({
     creator: "Grundschulportal", title: s.titel || doc.name || "Arbeitsblatt",
+    ...(bgHex && bgHex !== "#FFFFFF" ? { background: { color: hex(bgHex) } } : {}),
     styles: { default: { document: { run: { font: WORD_FONT[AB.FAM[s.schrift]] || "Grundschrift", size: Math.round((s.groesse || 15) * 2) } } } },
     sections: abschnitte,
   });

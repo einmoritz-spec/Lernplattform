@@ -177,7 +177,7 @@ const FIG = {
 };
 
 /* ---------- der Kasten ---------- */
-function kasten(r, c) {
+function kasten(r, c, farbe) {
   const w = c.w, pad = 3, tw = w - 2 * pad, fam = c.fam, sz = c.size * .92, d = sz * PT;
   const band = d * 2.1;
   const titel = AB.satzSprache(`**${r.titel}**`, { w: tw, size: sz, fam, x0: pad, y0: (band - d * 1.15) / 2, lh: 1.2 }, c, { schluessel: r.titel });
@@ -198,7 +198,8 @@ function kasten(r, c) {
     } else bs.forEach(b => { svg += b.zeichne(pad + ein, y, b.w); y += b.h + d * .45; });
   }
   y += pad * .4;
-  const rahmen = S.rect(0, 0, w, y, { fill: HELL, farbe: "none" }) + `<rect x="0" y="0" width="${r2(w)}" height="${r2(Math.max(band, titel.h + 1.6))}" fill="${BAND}"/>`;
+  const kf = farbe ? AB.kastenFarben?.(farbe) : null;
+  const rahmen = S.rect(0, 0, w, y, { fill: kf ? kf.fill : HELL, farbe: "none" }) + `<rect x="0" y="0" width="${r2(w)}" height="${r2(Math.max(band, titel.h + 1.6))}" fill="${kf ? kf.band : BAND}"/>`;
   return { h: y, svg: rahmen + titel.svg + svg };
 }
 AB.mregelKasten = kasten;
@@ -207,8 +208,9 @@ const gruppen = () => { const g = {}; for (const r of Object.values(R)) if (!AB.
 baustein("mregel", {
   name: "Merkkasten", kat: "mathe", nurSammlung: true, ic: "M4 5h16v14H4zM4 9h16M8 13h8M8 16h5",
   neu: () => ({ r: Object.keys(R)[0] || "" }),
-  f: [{ t: "katwahl", k: "r", l: "Regel", get o() { return gruppen(); } }],
-  render(d, c) { const r = R[d.r] || Object.values(R)[0]; return r ? kasten(r, c) : { h: 8, svg: "" }; },
+  f: [{ t: "katwahl", k: "r", l: "Regel", get o() { return gruppen(); } },
+    { t: "farbe", k: "farbe", l: "Kastenfarbe", titel: "Merkkasten-Farbe", standard: "", standardLabel: "Standard", vorschau: () => BAND }],
+  render(d, c) { const r = R[d.r] || Object.values(R)[0]; return r ? kasten(r, c, d.farbe) : { h: 8, svg: "" }; },
 });
 AB.mregelnIn = bereich => Object.values(R).filter(r => r.bereich === bereich && !AB.quelleAus?.(r.q));
 })();

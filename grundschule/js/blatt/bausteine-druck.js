@@ -49,6 +49,11 @@ baustein("wortkarten", {
 
 /* ---------- Merkplakat ---------- */
 const PLAKAT_FARBE = { gelb: ["#e0a400", "#fff6d6"], blau: ["#2d6cdf", "#e8f0fd"], gruen: ["#23935a", "#e6f4ec"], rot: ["#d0453a", "#fdebe8"], lila: ["#7c4ee0", "#f0eafc"], aus: [FARBE.linie, "#ffffff"] };
+const plakatFarbe = f => {
+  if (PLAKAT_FARBE[f]) return PLAKAT_FARBE[f];
+  const kf = AB.kastenFarben?.(f);
+  return kf ? [kf.farbe, kf.fill] : PLAKAT_FARBE.gelb;
+};
 baustein("merkplakat", {
   name: "Merkplakat", kat: "text", ic: "M5 3h14v18H5zM8 7h8M12 10.5v4.5M12 17.5v.01",
   such: "plakat merkplakat merksatz poster a3 regel tafel",
@@ -56,10 +61,10 @@ baustein("merkplakat", {
   f: [{ t: "text", k: "titel", l: "Titel" }, { t: "lang", k: "text", l: "Merksatz", rich: true, zeilen: 4 },
     { t: "lang", k: "beispiel", l: "Beispiele (je Zeile)", zeilen: 3 },
     { t: "wahl", k: "symbol", l: "Symbol", o: [["merken", "Merken"], ["idee", "Idee"], ["denken", "Nachdenken"], ["", "ohne"]] },
-    { t: "wahl", k: "farbe", l: "Farbe", o: [["gelb", "Gelb"], ["blau", "Blau"], ["gruen", "Grün"], ["rot", "Rot"], ["lila", "Lila"], ["aus", "Ohne Farbe"]] },
+    { t: "farbe", k: "farbe", l: "Farbe", titel: "Merkplakat-Farbe", standard: "gelb", standardLabel: "Standard (Gelb)", ohne: "aus", ohneLabel: "Ohne Farbe (Weiß)", vorschau: d => plakatFarbe(d.farbe)[0], namen: { gelb: "Gelb", blau: "Blau", gruen: "Grün", rot: "Rot", lila: "Lila", aus: "Ohne Farbe" } },
     { t: "wahl", k: "hoehe", l: "Höhe", o: [["seite", "Ganze Seite (Plakat)"], ["inhalt", "Nach Inhalt"]] }],
   render(d, c) {
-    const [rand, fill] = PLAKAT_FARBE[d.farbe] || PLAKAT_FARBE.gelb, pad = 10;
+    const [rand, fill] = plakatFarbe(d.farbe), pad = 10;
     const tg = c.size * 3, mg = c.size * 2.1, bg = c.size * 1.5;
     let inhalt = "", y = pad;
     const sym = d.symbol ? 18 : 0;

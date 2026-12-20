@@ -48,15 +48,23 @@ const KASTEN = {
   rahmen: { name: "Rahmen", farbe: FARBE.linie, fill: "none" },
   strich: { name: "Gestrichelt", farbe: FARBE.grau, fill: "none", strich: "1.6 1.2" },
 };
+const kastenStil = d => {
+  const st = KASTEN[d.stil] || KASTEN.merk;
+  const kf = d.farbe ? AB.kastenFarben?.(d.farbe) : null;
+  if (!kf) return { ...st, titelFarbe: st.farbe === FARBE.linie ? FARBE.tinte : st.farbe };
+  const ohne = st.fill === "none";
+  return { ...st, farbe: kf.farbe, fill: ohne ? "none" : kf.fill, titelFarbe: kf.titel };
+};
 baustein("kasten", {
   name: "Merkkasten", kat: "text", ic: "M4 4h16v16H4zM12 8v5.5M12 16.5v.01",
   neu: () => ({ titel: "Merke", text: "Nomen schreibt man **groß**.", stil: "merk", align: "links" }),
   f: [{ t: "text", k: "titel", l: "Titel" }, { t: "lang", k: "text", l: "Text", rich: true, zeilen: 5 },
-    { t: "wahl", k: "stil", l: "Stil", o: Object.entries(KASTEN).map(([k, v]) => [k, v.name]) }, AUSRICHT],
+    { t: "wahl", k: "stil", l: "Stil", o: Object.entries(KASTEN).map(([k, v]) => [k, v.name]) },
+    { t: "farbe", k: "farbe", l: "Farbe", titel: "Merkkasten-Farbe", standard: "", standardLabel: "Stil-Standard", vorschau: d => (KASTEN[d.stil] || KASTEN.merk).farbe }, AUSRICHT],
   render(d, c) {
-    const st = KASTEN[d.stil] || KASTEN.merk, pad = 4, eg = st.ecke ? Math.max(8, c.size * PT * 1.7) : 0, rp = eg ? eg + 3 : 0;
+    const st = kastenStil(d), pad = 4, eg = st.ecke ? Math.max(8, c.size * PT * 1.7) : 0, rp = eg ? eg + 3 : 0;
     let y = pad, svg = "";
-    const bg = st.fill === "none" ? "#fff" : st.fill, tf = st.farbe === FARBE.linie ? FARBE.tinte : st.farbe, zonen = [];
+    const bg = st.fill === "none" ? (AB.farbeNorm?.(c.doc?.s?.bg) || "#fff") : st.fill, tf = st.titelFarbe, zonen = [];
     // Titel und Text in der Blattsprache: übersetzt wird, was ganz im Wörterbuch steht (Merksätze, Tipps, Anleitungen); Geschichten und Wörterlisten bleiben deutsch
     if (d.titel) { const t = AB.kopfSprache(d.titel, [{ t: d.titel, b: true, farbe: tf }], { w: c.w - 2 * pad - rp, size: c.size * 1.05, fam: c.fam, lh: 1.25, x0: pad, y0: y, farbe: tf }, c, { fett: true }); svg += t.svg; zonen.push({ t: "text", k: "titel", plain: true, einzeilig: true, b: true, farbe: tf, bg, x: pad, y, w: c.w - 2 * pad, h: t.h, size: c.size * 1.05, lh: 1.25 }); y += t.h + 1; }
     const s = AB.zeilenSprache(d.text || "", { w: c.w - 2 * pad - rp, size: c.size, fam: c.fam, lh: c.lh, x0: pad, y0: y, align: d.align }, c);
@@ -64,12 +72,12 @@ baustein("kasten", {
     y += s.h + pad;
     if (eg) y = Math.max(y, eg + 5);
     const ecke = eg ? AB.symbol(st.ecke, c.w - eg - 2.5, 2.5, eg, st.farbe) : "";
-    return { h: y, svg: S.rect(.2, .2, c.w - .4, y - .4, { farbe: st.farbe, fill: st.fill, d: st.stil === "rahmen" ? .35 : .5, rx: 2.5, strich: st.strich }) + ecke + svg + s.svg, zonen };
+    return { h: y, svg: S.rect(.2, .2, c.w - .4, y - .4, { farbe: st.farbe, fill: st.fill, d: d.stil === "rahmen" ? .35 : .5, rx: 2.5, strich: st.strich }) + ecke + svg + s.svg, zonen };
   },
   word: (d, c, W) => {
     if (AB.hatZeilenUebersetzung?.([d.titel, d.text], c)) return null;   // mit Übersetzung: wie auf dem Blatt (Bild mit Textfeldern)
-    const st = KASTEN[d.stil] || KASTEN.merk;
-    return [W.kasten([...(d.titel ? [W.p([{ t: d.titel, b: true, farbe: st.farbe }], { size: c.size * 1.05 })] : []), ...W.text(d.text, { align: d.align })], { farbe: st.farbe, fill: st.fill, strich: !!st.strich })];
+    const st = kastenStil(d);
+    return [W.kasten([...(d.titel ? [W.p([{ t: d.titel, b: true, farbe: st.titelFarbe }], { size: c.size * 1.05 })] : []), ...W.text(d.text, { align: d.align })], { farbe: st.farbe, fill: st.fill, strich: !!st.strich })];
   },
 });
 
@@ -156,6 +164,11 @@ const zellText = t => { // [x] = Lücke mit Lösung
 };
 /* Tabelle: Zellen direkt auf dem Blatt bearbeiten (Tab springt weiter), Zeilen passen sich dem Inhalt an */
 const TAB_FARBEN = { grau: ["#eef1f4", "EEF1F4", "#f6f8f9"], blau: ["#e3edfb", "E3EDFB", "#f0f5fd"], gruen: ["#e4f3e9", "E4F3E9", "#f1f9f3"], gelb: ["#fdf3d6", "FDF3D6", "#fef9ea"], rot: ["#fbe6e3", "FBE6E3", "#fdf2f0"] };
+const tabFarbe = f => {
+  if (TAB_FARBEN[f]) return TAB_FARBEN[f];
+  const kf = AB.kastenFarben?.(f);
+  return kf ? [kf.fill, kf.fill.replace("#", "").toUpperCase(), kf.hell] : TAB_FARBEN.grau;
+};
 const tabMass = (b, n, m) => { const Z = (b.zellen || [[""]]).map(r => [...r]); const sp = Math.max(1, m ?? Math.max(...Z.map(r => r.length))), zl = Math.max(1, n ?? Z.length);
   while (Z.length < zl) Z.push([]); Z.length = zl; b.zellen = Z.map(r => { const x = r.slice(0, sp); while (x.length < sp) x.push(""); return x; }); };
 baustein("tabelle", {
@@ -167,7 +180,7 @@ baustein("tabelle", {
     { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 10 },
     { t: "an", k: "kopf", l: "Kopfzeile hervorheben" },
     { t: "an", k: "kopfSp", l: "Erste Spalte hervorheben" },
-    { t: "wahl", k: "farbe", l: "Farbe", o: [["grau", "Grau"], ["blau", "Blau"], ["gruen", "Grün"], ["gelb", "Gelb"], ["rot", "Rot"]], wenn: d => d.kopf || d.kopfSp || d.zebra },
+    { t: "farbe", k: "farbe", l: "Farbe", titel: "Tabellenfarbe", standard: "grau", standardLabel: "Standard (Grau)", vorschau: d => tabFarbe(d.farbe)[0], namen: { grau: "Grau", blau: "Blau", gruen: "Grün", gelb: "Gelb", rot: "Rot" }, wenn: d => d.kopf || d.kopfSp || d.zebra },
     { t: "an", k: "zebra", l: "Zeilen abwechselnd getönt" },
     { t: "wahl", k: "breiten", l: "Spaltenbreite", o: [["gleich", "Gleich breit"], ["inhalt", "Nach Inhalt"]] },
     { t: "wahl", k: "linien", l: "Linien", o: [["alle", "Alle"], ["waag", "Waagerecht"], ["innen", "Nur innen"]] },
@@ -179,7 +192,7 @@ baustein("tabelle", {
     if (!Array.isArray(d.zellen) || !d.zellen.length) d.zellen = [[""]];
     tabMass(d, +d.zl || null, +d.sp || null); d.zl = d.zellen.length; d.sp = d.zellen[0].length;
     const Z = d.zellen, sp = Math.max(...Z.map(r => r.length)), pad = 1.8, size = c.size * .95, d0 = size * PT;
-    const [farbe, , hell] = TAB_FARBEN[d.farbe] || TAB_FARBEN.grau, kopfZ = ri => d.kopf && ri === 0, kopfS = ci => d.kopfSp && ci === 0;
+    const [farbe, , hell] = tabFarbe(d.farbe), kopfZ = ri => d.kopf && ri === 0, kopfS = ci => d.kopfSp && ci === 0;
     const runsVon = (t, ri, ci) => zellText(t ?? "").map(r => r.leer ? { t: c.loes ? r.loes : "", farbe: FARBE.loes } : (kopfZ(ri) || kopfS(ci) ? { ...r, b: true } : r)).filter(r => r.nl || r.t);
     /* Spaltenbreiten: gleich oder nach dem längsten Inhalt (mindestens 12 mm), auf die volle Breite verteilt */
     let bw = Array(sp).fill(c.w / sp);
@@ -221,7 +234,7 @@ baustein("tabelle", {
     return { h: y, svg, zonen, br: zeilenH.map(h => (acc += h)), zieh: { name: "Zeilen", min: 1, max: 60, schritt: Math.max(+d.zh || 0, 9), wert: b => (b.zellen || [[""]]).length, setze: (b, n) => { tabMass(b, n); b.zl = n; } } };
   },
   word: (d, c, W) => {
-    const Z = d.zellen || [[""]], sp = Math.max(...Z.map(r => r.length)), [, wf] = TAB_FARBEN[d.farbe] || TAB_FARBEN.grau;
+    const Z = d.zellen || [[""]], sp = Math.max(...Z.map(r => r.length)), [, wf] = tabFarbe(d.farbe);
     return [W.tab(Z.map((row, ri) => Array.from({ length: sp }, (_, ci) => {
       const kz = d.kopf && ri === 0, ks = d.kopfSp && ci === 0;
       const runs = zellText(row[ci] ?? "").map(r => r.leer ? { t: c.loes ? r.loes : "", farbe: FARBE.loes } : (kz || ks ? { ...r, b: true } : r)).filter(r => r.nl || r.t);

@@ -688,6 +688,7 @@ function baueBand() {
     ${kn("lineatur", `<span class="ab-k-lin">${linBild(lin)}</span>`, (/^\d$/.test(lin) ? "Lineatur " : "") + esc(LIN_KURZ[lin] || ""), "Lineatur des Blatts", false, "ab-k-linb")}
     ${(g => kn("klasse", IC.klasse, g?.kl ? `Klasse</span><span class="ab-k-n">${esc(g.kl)}` : s.klasse ? `Klasse</span><span class="ab-k-n">${esc(s.bereich || s.klasse)}` : "Klasse", g?.text ? "Für " + g.text : "Klassenstufe und für wen"))(AB.planGruppeDoc?.(doc))}
     ${kn("blatt", IC.blatt, "Blatt", "Format, Kopf, Rand, Seitenzahlen, Lochrand")}
+    <button class="ab-k ab-k-bg${s.bg ? " an" : ""}" data-band="hintergrund" data-tip="Hintergrundfarbe des Blatts"><span class="ab-bg-punkt" style="--bg:${esc(s.bg || "#ffffff")}"></span><span class="ab-k-l">Blattfarbe</span>${IC.pfeil}</button>
     ${kn("lesehilfe", IC.lesehilfe, "Lesehilfe" + (s.sprache && AB.SP?.[s.sprache] ? `</span>${AB.flagge(s.sprache)}<span>` : ""), "Silbenbögen, Silben farbig, Vokale, Sprache", lhAktiv(s) || !!s.sprache)}
     <span class="ab-trenn"></span>
     ${fassungHtml()}
@@ -913,14 +914,22 @@ function bandPopup(knopf, key, render, binde, kl = "") {
   const pop = document.createElement("div"); pop.className = "ab-pop ab-bandpop " + kl;
   document.body.appendChild(pop);
   const r = knopf.getBoundingClientRect();
-  const neu = () => { pop.innerHTML = render(); binde?.(pop); };
+  const richten = () => {
+    pop.style.maxHeight = "";
+    pop.style.overflowY = "";
+    const mobilFarbe = innerWidth <= 640 && pop.classList.contains("ab-farbpop");
+    const l = mobilFarbe ? Math.max(8, Math.round((innerWidth - pop.offsetWidth) / 2)) : Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.left));
+    let t = r.bottom + 6;
+    if (t + pop.offsetHeight > innerHeight - 8) t = Math.max(8, innerHeight - pop.offsetHeight - 8);
+    if (tn()) { // Touch: unten kein Platz (Daumenleiste, Feld „Blatt“) → über dem Knopf öffnen, nie aus dem Bildschirm
+      const ph = Math.min(pop.offsetHeight, innerHeight - 16);
+      if (r.bottom + 6 + ph > innerHeight - 8) { pop.style.maxHeight = ph + "px"; pop.style.overflowY = "auto"; t = Math.max(8, Math.min(r.top - 6, innerHeight - 8) - ph); }
+    }
+    pop.style.left = l + "px";
+    pop.style.top = t + "px";
+  };
+  const neu = () => { pop.innerHTML = render(); binde?.(pop, richten); richten(); };
   neu();
-  pop.style.top = r.bottom + 6 + "px";
-  pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.left)) + "px";
-  if (tn()) { // Touch: unten kein Platz (Daumenleiste, Feld „Blatt“) → über dem Knopf öffnen, nie aus dem Bildschirm
-    const ph = Math.min(pop.offsetHeight, innerHeight - 16);
-    if (r.bottom + 6 + ph > innerHeight - 8) { pop.style.maxHeight = ph + "px"; pop.style.overflowY = "auto"; pop.style.top = Math.max(8, Math.min(r.top - 6, innerHeight - 8) - ph) + "px"; }
-  }
   const aussen = e => { if (pop.contains(e.target) || e.target.closest(".ab-pop")) return; popZuletzt = { key, t: Date.now() }; zu(); };
   const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
   const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); if (bandPop?.pop === pop) bandPop = null; $$(`[data-band="${key}"]`).forEach(b => b.classList.remove("offen")); };
@@ -964,7 +973,7 @@ function bandAktion(a, el) {
     return `<div class="ab-felder ab-blattpop-in">
       <section><h5>Format</h5><div class="ab-kacheln">${[["hoch", IC.hochf, "Hochformat"], ["quer", IC.querf, "Querformat"]].map(([v, ic, n]) => `<button data-format="${v}" class="${(s.format || "hoch") === v ? "an" : ""}">${ic}<span>${n}</span></button>`).join("")}</div></section>
       <section><h5>Kopf</h5>${F([{ t: "an", k: "kopfAn", l: "Kopf anzeigen", standard: true }, { t: "text", k: "titel", l: "Überschrift", platzhalter: "Überschrift", wenn: s => s.kopfAn !== false }, { t: "mehr", k: "kopf", wenn: s => s.kopfAn !== false, o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] }, { t: "an", k: "kopfLinie", l: "Trennlinie unter dem Kopf", standard: true, wenn: s => s.kopfAn !== false }], "pbk")}</section>
-      <section><h5>Seite</h5>${F([{ t: "zahl", k: "rand", l: "Seitenrand (mm)", min: 6, max: 30, std: 14 }, { t: "an", k: "nummern", l: "Aufgaben nummerieren", standard: true }], "pbs")}
+      <section><h5>Seite</h5>${F([{ t: "farbe", k: "bg", l: "Blattfarbe", titel: "Blatt-Hintergrund", standard: "", standardLabel: "Ohne Farbe (Weiß)", vorschau: () => "#FFFFFF", kontrastGegen: "#16202B", namen: { "": "Weiß" } }, { t: "zahl", k: "rand", l: "Seitenrand (mm)", min: 6, max: 30, std: 14 }, { t: "an", k: "nummern", l: "Aufgaben nummerieren", standard: true }], "pbs")}
         <div class="ab-f"><label>Seitenzahlen</label><div class="ab-seg" data-sz>${[["", "Aus"], ["l", "Links"], ["m", "Mitte"], ["r", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(v ? s.seitenzahl && (s.szPos || "m") === v : !s.seitenzahl) ? "an" : ""}">${n}</button>`).join("")}</div></div></section>
       <section><h5>Abheften</h5>${F([{ t: "an", k: "loch", l: "Lochrand" }, ...(s.loch ? [{ t: "wahl", k: "lochSeite", l: "Lochung", o: [["links", "Links"], ["oben", "Oben"]], std: "links" }, { t: "zahl", k: "heft", l: "Breite (mm)", min: 18, max: 40, std: 25 }, { t: "an", k: "duplex", l: "Beidseitig drucken" }] : [])], "pbh")}</section></div>`;
   }, pop => { bindeFelder(pop, s, false); pop.onclick = e => {
@@ -1005,8 +1014,44 @@ function bandAktion(a, el) {
   if (a === "jahrgaenge") { jgAnlegen(jgListe().map(String)).then(id => { meldung("Blätter je Jahrgang angelegt"); const n = jgGeschwister()[jgListe()[0]] || id; if (n) location.hash = "#/arbeitsblatt/" + n; }); return; }
   if (a === "schrift") bandPopup(el, a, () => Object.entries(FAM_NAME).map(([k, n]) => `<button data-v="${k}" class="${(selBaustein()?.fam || s.schrift) === k ? "an" : ""}" style="font-family:${AB.FAM[k]},Andika;font-weight:400;font-size:17px">${esc(n)}</button>`).join(""),
     pop => pop.onclick = e => { const b = e.target.closest("[data-v]"); if (!b) return; bandPop?.zu(); const bs = selBaustein(); if (bs) { merken(); if (b.dataset.v === s.schrift) delete bs.fam; else bs.fam = b.dataset.v; geaendert(true); } else setzeS("schrift", b.dataset.v); }, "ab-schriftpop");
-  else if (a === "farbe") { if (!formatZiele()) return; const st = formatStatus() || {}; bandPopup(el, a, () => `<div class="ab-farbraster">${FARBEN.map(([v, n, c]) => `<button class="${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" style="--f:${c}"><i></i>${n}</button>`).join("")}</div><button class="ab-farb-weg" data-fmtweg>${IC.leeren}Formatierung entfernen</button>`,
-    pop => { pop.onmousedown = e => e.preventDefault(); pop.onclick = e => { if (e.target.closest("[data-fmtweg]")) { bandPop?.zu(); formatAnwenden("weg"); return; } const b = e.target.closest("[data-farbe]"); if (!b) return; bandPop?.zu(); formatAnwenden("farbe", b.dataset.farbe); }; }, "ab-farbpop"); }
+  else if (a === "hintergrund") {
+    bandPopup(el, a, () => "", (pop, richten) => {
+      AB.farbPicker(pop, {
+        titel: "Blatt-Hintergrund",
+        wert: s.bg || "#FFFFFF",
+        standard: "",
+        standardLabel: "Ohne Farbe (Weiß)",
+        kontrastGegen: "#16202B",
+        wahl: (val, meta) => {
+          const norm = AB.farbeNorm(val);
+          merken();
+          if (!norm || norm === "#FFFFFF") delete s.bg; else s.bg = norm;
+          geaendert(true);
+          if (!meta?.spalteErsetzt) bandPop?.zu();
+        },
+        geaendert: richten,
+        hinweis: meldung,
+      });
+    }, "ab-farbpop");
+  }
+  else if (a === "farbe") {
+    if (!formatZiele()) return;
+    const st = formatStatus() || {};
+    bandPopup(el, a, () => "", (pop, richten) => {
+      AB.farbPicker(pop, {
+        titel: "Textfarbe",
+        wert: st.farbe || "#16202B",
+        standard: "",
+        standardLabel: "Automatisch",
+        kontrastGegen: s.bg || "#FFFFFF",
+        wahlBehalten: true,
+        extra: { label: "Formatierung entfernen", ic: IC.leeren, klick: () => { bandPop?.zu(); formatAnwenden("weg"); } },
+        wahl: (val, meta) => { if (!meta?.spalteErsetzt) bandPop?.zu(); formatAnwenden("farbe", val); },
+        geaendert: richten,
+        hinweis: meldung,
+      });
+    }, "ab-farbpop");
+  }
   else if (a.startsWith("gr:")) { const b = selBaustein(); if (!b) return; const cur = (s.groesse || 15) * (b.fs || 1), neu = Math.max(6, Math.min(40, cur + (a.endsWith("+") ? .5 : -.5))); merken(); b.fs = Math.round(neu / (s.groesse || 15) * 1000) / 1000; if (Math.abs(b.fs - 1) < .001) delete b.fs; geaendert(true); }
   else if (a === "lineatur") bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "lin", k: "lin", ohneBlatt: true }, { t: "wahl", k: "haus", l: "Schreibhaus am Zeilenanfang", o: [["", "Bei Lineatur 1 und 2"], ["an", "Immer"], ["aus", "Aus"]], std: "" }, { t: "wahl", k: "band", l: "Mittelband", o: [["", "Farbig"], ["aus", "Ohne Farbe"]], std: "" }, ...linMassFelder(doc.s)], doc.s, "s", "lp")}</div>`, pop => bindeFelder(pop, doc.s, false), "ab-linbandpop");
   else if (a === "breite") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "breite" }], A.d, "b", "bb")}</div>`, pop => bindeFelder(pop, A.d, true), "ab-breitepop"); }
@@ -3106,6 +3151,7 @@ function linMassFelder(s) {
 const SEG_MAX = 6;
 const LIVE = new Map(); let liveNr = 0;
 const WAHL = new Map(); let wahlNr = 0;
+const FARBE_FELD = new Map(); let farbeNr = 0;
 /* „Dachzahl (0 = gemischt)“ → Beschriftung + kleiner Hinweis */
 const teileLabel = l => { const m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(l || ""); return m && m[1] && m[2].length > 4 ? [m[1], m[2]] : [l || "", ""]; };
 const liveNeu = (box, d) => $$("[data-live]", box).forEach(el => { const f = LIVE.get(+el.dataset.live); if (f) { el.innerHTML = f(d); el.querySelectorAll("[data-a]").forEach(b => b.onclick = () => box._knopf?.(b)); } });
@@ -3384,6 +3430,15 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
       case "vorlese": AB.qrAltNorm?.(d); return vorleseWahlHtml(d, { baustein: true, label: f.l });
       case "zeilen": return `<div class="ab-f">${AB.zeilenHtml(d, f)}</div>`;
       case "fmtliste": return `<div class="ab-f">${lab}${AB.fmtListeHtml(d.fmt || {}, d.liste || [], { ohne: d.ohne || [] })}</div>`;
+      case "farbe": {
+        const fid = (FARBE_FELD.set(++farbeNr, f), farbeNr);
+        const akt = wert ?? f.standard ?? "";
+        const norm = AB.farbeNorm?.(akt);
+        const istOhne = f.ohne != null && akt === f.ohne;
+        const punktHex = istOhne ? "" : norm || (typeof f.vorschau === "function" ? f.vorschau(d) : f.vorschau) || "#ffffff";
+        const text = f.namen?.[akt] || norm || (akt ? String(akt) : (f.namen?.[""] || "Standard"));
+        return `<div class="ab-f reihe">${lab}<button type="button" class="ab-farbfeld" id="${id}" data-farbfeld="${fid}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.gen ? "data-gen" : ""}><span class="ab-farbfeld-punkt${istOhne ? " ohne" : ""}"${punktHex ? ` style="--f:${esc(punktHex)}"` : ""}></span><span class="ab-farbfeld-text">${esc(text)}</span>${IC.pfeil}</button></div>`;
+      }
       case "info": { const lid = f.live ? (LIVE.set(++liveNr, f.html), liveNr) : 0; return `<div class="ab-f ab-info" ${lid ? `data-live="${lid}"` : ""}>${f.html ? f.html(d) : esc(f.l)}</div>`; }
     }
     return "";
@@ -4082,7 +4137,7 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
   const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue";
   const fk = (c, l, ic) => `<button class="fk ${st[c] ? "an" : ""}" data-fmt="${c}" data-tip="${l}">${ic}</button>`;
   pop.innerHTML = `<div class="ab-km-leiste">${fk("b", "Fett (Strg+B)", "<b>F</b>")}${fk("i", "Kursiv (Strg+I)", "<i>K</i>")}${fk("u", "Unterstrichen (Strg+U)", "<u>U</u>")}${fk("m", "Markieren", '<span class="mk">M</span>')}<span class="ab-km-trenn"></span>
-      ${FARBEN.map(([v, n, c]) => `<button class="ab-km-farbe ${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" data-tip="${n}" style="--f:${c}"></button>`).join("")}</div>
+      ${FARBEN.map(([v, n, c]) => `<button class="ab-km-farbe ${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" data-tip="${n}" style="--f:${c}"></button>`).join("")}<button class="ab-km-farbe-mehr" data-farbe-mehr data-tip="Weitere Farben …"></button></div>
     ${imText ? "" : mehrfach ? `<div class="ab-km-liste"><div class="ab-km-titel">${mehrWas() && !mehr.tx.size ? mehrText() : nMehr + " markiert"}</div>
       <button data-km="weg">${IC.leeren}<span>Formatierung zurücksetzen</span></button><button data-km="alles">${IC.alle}<span>Alles markieren</span><kbd>Strg+A</kbd></button>
       ${mehrWas() && [...doc.bs.filter(x => mehr.bs.has(x.id)), ...mehrTeile().map(([id]) => doc.bs.find(x => x.id === id))].some(x => x && kannWuerfeln(x)) ? `<button data-km="mwuerfel">${IC.wuerfel}<span>Neu würfeln</span><kbd>R</kbd></button>` : ""}
@@ -4102,11 +4157,12 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
   const aussen = e => { if (!pop.contains(e.target)) zu(); };
   const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
-  pop.onmousedown = e => { if (e.target.closest("[data-fmt], [data-farbe]")) e.preventDefault(); };
+  pop.onmousedown = e => { if (e.target.closest("[data-fmt], [data-farbe], [data-farbe-mehr]")) e.preventDefault(); };
   pop.onclick = e => {
-    const f = e.target.closest("[data-fmt]"), fa = e.target.closest("[data-farbe]"), km = e.target.closest("[data-km]")?.dataset.km;
+    const f = e.target.closest("[data-fmt]"), fa = e.target.closest("[data-farbe]"), fm = e.target.closest("[data-farbe-mehr]"), km = e.target.closest("[data-km]")?.dataset.km;
     if (f) { formatAnwenden(f.dataset.fmt); zu(); return; }
     if (fa) { formatAnwenden("farbe", fa.dataset.farbe); zu(); return; }
+    if (fm) { const r = pop.getBoundingClientRect(); zu(); const kn = $('#abBand [data-band="farbe"]'); if (kn) bandAktion("farbe", kn); else bandAktion("farbe", { getBoundingClientRect: () => r, classList: { add() {}, remove() {} } }); return; }
     // Aufgabenformat: Menü bleibt offen, damit man vergleichen kann
     const tf = e.target.closest("[data-teil-k]");
     if (tf) { const A = teilAuswahl(); if (!A) return; const k = tf.dataset.teilK, f = A.felder.find(x => x.f.k === k), o = f?.o.find(([v]) => String(v) === tf.dataset.teilV); if (!o) return; teileFormat(A.teile, k, o[0]); tf.parentElement.querySelectorAll("button").forEach(x => x.classList.toggle("an", x === tf)); return; }
@@ -4414,6 +4470,60 @@ function bindeFelder(box, d, istBaustein) {
   $$("[data-wahl]", box).forEach(bt => bt.onclick = () => {
     const f = WAHL.get(+bt.dataset.wahl); if (!f) return;
     katPopup(bt, [[f.l, f.o.map(([v, n]) => [String(v), n])]], String(ziel(bt)[f.k] ?? f.std ?? ""), v => { const o = f.o.find(x => String(x[0]) === v); setze(bt, f.k, o ? o[0] : v, false, true); }, { flach: true });
+  });
+  $$("[data-farbfeld]", box).forEach(bt => bt.onclick = e => {
+    e.stopPropagation();
+    const f = FARBE_FELD.get(+bt.dataset.farbfeld); if (!f) return;
+    const alt = $(".ab-pop.ab-farbpop[data-feldfarbe]");
+    const gleich = alt && alt.dataset.feldfarbe === bt.dataset.farbfeld;
+    alt?._zu?.();
+    if (gleich) return;
+    const pop = document.createElement("div");
+    pop.className = "ab-pop ab-farbpop";
+    pop.dataset.feldfarbe = bt.dataset.farbfeld;
+    document.body.appendChild(pop);
+    const richten = () => {
+      const r = bt.getBoundingClientRect();
+      const pw = pop.offsetWidth, ph = pop.offsetHeight;
+      // Rechts ausrichten (Seitenleiste liegt rechts), mobil mittig
+      let l = innerWidth <= 640 ? Math.max(8, Math.round((innerWidth - pw) / 2)) : r.right - pw;
+      if (l < 8) l = Math.max(8, Math.min(innerWidth - pw - 8, r.left));
+      let t = r.bottom + 6;
+      if (t + ph > innerHeight - 8) t = Math.max(8, r.top - ph - 6);
+      if (t + ph > innerHeight - 8) t = Math.max(8, innerHeight - ph - 8);
+      pop.style.left = l + "px";
+      pop.style.top = t + "px";
+    };
+    const zu = () => {
+      pop.remove();
+      bt.classList.remove("offen");
+      document.removeEventListener("pointerdown", aussen, true);
+      document.removeEventListener("keydown", taste, true);
+    };
+    pop._zu = zu;
+    const aussen = ev => { if (pop.contains(ev.target) || ev.target === bt || bt.contains(ev.target)) return; zu(); };
+    const taste = ev => { if (ev.key === "Escape") { ev.stopImmediatePropagation(); zu(); } };
+    const z = ziel(bt), akt = z[f.k] ?? f.standard ?? "";
+    AB.farbPicker(pop, {
+      titel: f.titel || f.l || "Farbe",
+      wert: akt,
+      standard: f.standard ?? "",
+      standardLabel: f.standardLabel || "Standard",
+      ohne: f.ohne,
+      ohneLabel: f.ohneLabel,
+      kontrastGegen: f.kontrastGegen,
+      wahl: (val, meta) => {
+        if (!meta?.spalteErsetzt) zu();
+        const v = f.k === "bg" && (!val || AB.farbeNorm(val) === "#FFFFFF") ? "" : val;
+        if (f.k === "bg" && !istBaustein) { merken(); if (v) doc.s.bg = v; else delete doc.s.bg; geaendert(true); bandPop?.neu?.(); return; }
+        setze(bt, f.k, v, false, true);
+      },
+      geaendert: richten,
+      hinweis: meldung,
+    });
+    richten();
+    bt.classList.add("offen");
+    setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
   });
   // Themen für Wortschätze (Suchsel, Kreuzworträtsel)
   $$("[data-themen]", box).forEach(bt => {
@@ -4754,7 +4864,7 @@ function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. me
   $("#abDruckbox")?.remove(); $("#abDruckStil")?.remove();
   const box = document.createElement("div"); box.id = "abDruckbox"; box.innerHTML = svgs.map((s, i) => `<div class="ab-druckseite ${dims[i][0] > dims[i][1] ? "quer" : "hoch"}">${s}</div>`).join("");
   document.body.appendChild(box);
-  const st = document.createElement("style"); st.id = "abDruckStil"; st.textContent = `@page{size:A4;margin:0} @page quer{size:A4 landscape;margin:0} @page hoch{size:A4;margin:0} .ab-druckseite.hoch{page:hoch} .ab-druckseite.quer{page:quer} .ab-druckseite.hoch svg{width:210mm;height:297mm} .ab-druckseite.quer svg{width:297mm;height:210mm}`;
+  const st = document.createElement("style"); st.id = "abDruckStil"; st.textContent = `@page{size:A4;margin:0} @page quer{size:A4 landscape;margin:0} @page hoch{size:A4;margin:0} .ab-druckseite.hoch{page:hoch} .ab-druckseite.quer{page:quer} .ab-druckseite.hoch svg{width:210mm;height:297mm} .ab-druckseite.quer svg{width:297mm;height:210mm} #abDruckbox,#abDruckbox svg{-webkit-print-color-adjust:exact;print-color-adjust:exact}`;
   document.head.appendChild(st);
   document.body.classList.add("ab-druckt");
   const fertig = () => { document.body.classList.remove("ab-druckt"); box.remove(); st.remove(); document.title = titel0; window.removeEventListener("afterprint", fertig); };

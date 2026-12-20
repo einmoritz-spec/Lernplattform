@@ -146,12 +146,14 @@ function regelKasten(r, c, o = {}) {
   const ziele = (dy = 0) => (s, xx, bl, d) => { if (s.ziel && WF[s.ziel]) zonen.push({ t: "umschalt", k: "waAus", v: s.ziel, x: xx - .4, y: bl - d * .9, w: s.w + .8, h: d * 1.2 }); return ""; };
   const pad = 3.2, w = c.w, tw = w - 2 * pad, fam = c.fam, sz = c.size * (o.klein ? .88 : .95);
   const sp = AB.satzSprache || ((t, x) => satz(t, x));
+  const kf = o.farbe ? AB.kastenFarben?.(o.farbe) : null;
+  const randF = kf ? kf.farbe : GELB, fillF = kf ? kf.fill : HELL, titelF = kf ? kf.titel : "#7a5a00";
   let y = pad, svg = "";
-  const t1 = sp(farbLaeufe(r.titel, farbig, false, true), { w: tw, size: sz * 1.05, fam, lh: 1.25, x0: pad, y0: y, farbe: "#7a5a00", nachStueck: ziele() }, c, { schluessel: r.titel }); svg += t1.svg; y += t1.h + sz * PT * .15;
+  const t1 = sp(farbLaeufe(r.titel, farbig, false, true), { w: tw, size: sz * 1.05, fam, lh: 1.25, x0: pad, y0: y, farbe: titelF, nachStueck: ziele() }, c, { schluessel: r.titel }); svg += t1.svg; y += t1.h + sz * PT * .15;
   const t2 = sp(farbLaeufe(r.text, farbig), { w: tw, size: sz, fam, lh: 1.3, x0: pad, y0: y, nachStueck: ziele() }, c, { schluessel: r.text }); svg += t2.svg; y += t2.h;
   if (r.bsp) { y += sz * PT * .3; const t3 = satz(farbLaeufe(r.bsp, farbig, true), { w: tw, size: sz * .95, fam, lh: 1.3, x0: pad, y0: y, nachStueck: ziele() }); svg += t3.svg; y += t3.h; }
   y += pad;
-  return { h: y, svg: S.rect(.2, .2, w - .4, y - .4, { farbe: GELB, fill: HELL, d: .5, rx: 2.5 }) + svg, zonen: farbig === false ? [] : zonen };
+  return { h: y, svg: S.rect(.2, .2, w - .4, y - .4, { farbe: randF, fill: fillF, d: .5, rx: 2.5 }) + svg, zonen: farbig === false ? [] : zonen };
 }
 AB.regelKasten = regelKasten;
 
@@ -161,12 +163,13 @@ const merkPos = b => { if (b.merk == null && b.regel === true) b.merk = "oben"; 
 const NEBEN_D = { satzglieder: d => d.modus === "umstellen" && (d.zl || 1) < 2 ? { ...d, zl: 2 } : d };
 const NEBEN_MIN = 140;  // mm: schmaler als das, lieber über der Aufgabe als eine zu enge Spalte
 AB.merkFeld = typ => [{ t: "wahl", k: "merk", l: "Merkkasten", o: [["", "Aus"], ["oben", "Über der Aufgabe"], ["neben", "Daneben"]], std: "", wenn: d => !!AB.regelFuer(typ, d) },
+  { t: "farbe", k: "merkFarbe", l: "Kastenfarbe", titel: "Merkkasten-Farbe", standard: "", standardLabel: "Standard (Gelb)", vorschau: () => GELB, wenn: d => !!(merkPos(d) && AB.regelFuer(typ, d)) },
   { t: "an", k: "wafarb", l: "Wortarten farbig", wenn: d => !!(merkPos(d) && AB.regelFuer(typ, d)) }];
 
 /* einen gerenderten Baustein um den Merkkasten ergänzen (darüber, 3 mm Abstand – oder rechts daneben) */
 function mitRegel(b, c, r, orig) {
   const pos = merkPos(b), id = pos && AB.regelFuer(b.typ, b); if (!id || !r) return r;
-  const o = { klein: true, farbig: b.wafarb !== false, aus: b.waAus };
+  const o = { klein: true, farbig: b.wafarb !== false, aus: b.waAus, farbe: b.merkFarbe };
   if (pos === "neben" && c.w >= NEBEN_MIN) {
     const gap = 5, kw = Math.round(c.w * .34), mw = c.w - kw - gap, k = regelKasten(R[id], { ...c, w: kw }, o), m = orig({ ...c, w: mw }, NEBEN_D[b.typ]?.(b));
     if (m) { const dx = mw + gap;
@@ -177,8 +180,9 @@ function mitRegel(b, c, r, orig) {
 }
 /* Word: mit Blattsprache wie auf dem Blatt (Bild mit Textfeldern), sonst fehlt dort die Übersetzung */
 const regelUebersetzt = (rg, c) => { const L = AB.blattSprache?.(c); return !!L && [rg.titel, rg.text].some(t => t && AB.uebersetze?.(t, L.code)); };
-const wordKasten = (rg, W, farbig = true) => { const L = l => l.map(({ ziel, ...x }) => x).map(x => x.farbe ? x : { ...x, farbe: x.b ? "#7a5a00" : undefined });
-  return W.kasten([W.p(L(farbLaeufe(rg.titel, farbig, false, true))), W.p(L(farbLaeufe(rg.text, farbig))), W.p(L(farbLaeufe(rg.bsp, farbig, true)))], { farbe: GELB, fill: HELL }); };
+const wordKasten = (rg, W, farbig = true, farbe = "") => { const kf = farbe ? AB.kastenFarben?.(farbe) : null; const titelF = kf ? kf.titel : "#7a5a00";
+  const L = l => l.map(({ ziel, ...x }) => x).map(x => x.farbe ? x : { ...x, farbe: x.b ? titelF : undefined });
+  return W.kasten([W.p(L(farbLaeufe(rg.titel, farbig, false, true))), W.p(L(farbLaeufe(rg.text, farbig))), W.p(L(farbLaeufe(rg.bsp, farbig, true)))], { farbe: kf ? kf.farbe : GELB, fill: kf ? kf.fill : HELL }); };
 
 /* Feld „Merkkasten“ an die Bausteine hängen (vor dem Würfel) */
 for (const typ of Object.keys(ZUORD)) {
@@ -188,7 +192,7 @@ for (const typ of Object.keys(ZUORD)) {
   if (def.neu) { const on = def.neu; def.neu = () => ({ ...on(), wafarb: true }); }
   const orig = def.render;
   def.render = function (d, c) { return mitRegel(d, c, orig.call(this, d, c), (cc, dd) => orig.call(this, dd || d, cc)); };
-  if (def.word) { const ow = def.word; def.word = function (d, c, W) { const id = merkPos(d) && AB.regelFuer(typ, d); if (id && regelUebersetzt(R[id], c)) return null; const out = ow.call(this, d, c, W); return id ? [wordKasten(R[id], W, d.wafarb === false ? false : d.waAus?.length ? d.waAus : true), ...out] : out; }; }
+  if (def.word) { const ow = def.word; def.word = function (d, c, W) { const id = merkPos(d) && AB.regelFuer(typ, d); if (id && regelUebersetzt(R[id], c)) return null; const out = ow.call(this, d, c, W); return id ? [wordKasten(R[id], W, d.wafarb === false ? false : d.waAus?.length ? d.waAus : true, d.merkFarbe), ...out] : out; }; }
 }
 
 /* ---------- Baustein „Regel“ (nur über Sammlungen erreichbar) ---------- */
@@ -196,9 +200,11 @@ const gruppen = () => { const g = {}; for (const r of Object.values(R)) if (!reg
 baustein("regel", {
   name: "Regel", kat: "deutsch", nurSammlung: true, ic: "M4 5h16v14H4zM8 9h8M8 13h6",
   neu: () => ({ regel: "nomen-gross", wafarb: true }),
-  f: [{ t: "katwahl", k: "regel", l: "Regel", get o() { return gruppen(); } }, { t: "an", k: "wafarb", l: "Wortarten farbig" }],
-  render(d, c) { const r = R[d.regel] || Object.values(R)[0]; return regelKasten(r, c, { farbig: d.wafarb !== false, aus: d.waAus }); },
-  word: (d, c, W) => { const rg = R[d.regel] || Object.values(R)[0]; return regelUebersetzt(rg, c) ? null : [wordKasten(rg, W, d.wafarb === false ? false : d.waAus?.length ? d.waAus : true)]; },
+  f: [{ t: "katwahl", k: "regel", l: "Regel", get o() { return gruppen(); } },
+    { t: "farbe", k: "merkFarbe", l: "Kastenfarbe", titel: "Merkkasten-Farbe", standard: "", standardLabel: "Standard (Gelb)", vorschau: () => GELB },
+    { t: "an", k: "wafarb", l: "Wortarten farbig" }],
+  render(d, c) { const r = R[d.regel] || Object.values(R)[0]; return regelKasten(r, c, { farbig: d.wafarb !== false, aus: d.waAus, farbe: d.merkFarbe }); },
+  word: (d, c, W) => { const rg = R[d.regel] || Object.values(R)[0]; return regelUebersetzt(rg, c) ? null : [wordKasten(rg, W, d.wafarb === false ? false : d.waAus?.length ? d.waAus : true, d.merkFarbe)]; },
 });
 
 /* Einträge für die Sammlungen („Regeln“-Ansicht je Bereich) */
