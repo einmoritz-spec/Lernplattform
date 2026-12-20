@@ -370,20 +370,17 @@ async function zeigeThema(fach, id) {
   if (qListe.length) teile.push({ key: "quellen", html: `<div class="apa-liste apa-inline">${qListe.map(q => `<p>${q.html}</p>`).join("")}</div>` });
   const reiter = THEMA_REITER.filter(r => teile.some(s => r[2].includes(s.key)));
   const gemerkt = Z.merk.includes(key);
-  const notiz = ls.get("notiz." + key, "");
   haupt().innerHTML = `
     <div class="thema-kopf" id="themaKopf">
       <div class="tbild">${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}</div>
-      <div><h1>${esc(t.titel)}</h1><div class="kurz">${esc(t.kurz)}</div>
+      <div><h1>${esc(t.titel)}</h1><div class="kurz" title="${esc(t.kurz)}">${esc(t.kurz)}</div>
         <div class="meta">${klChips(t.klassen)}${buchChips(t)}</div></div>
       <div class="aktionen">
         <button data-tip="An die Tafel (t)" id="tafelKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5M10 7.5l4 2-4 2z"/></svg></button>
-        <button data-tip="Notiz" id="notizKnopf" class="${notiz ? "an" : ""}">${ICON.stift}</button>
         <button data-tip="${gemerkt ? "Gemerkt" : "Merken"}" id="merkKnopf" class="${gemerkt ? "an" : ""}">${ICON.merk}</button>
       </div>
       ${reiter.length > 1 ? `<nav class="th-reiter" id="themaReiter">${reiter.map(r => `<a href="#" data-g="${r[0]}">${esc(r[1]).replace(/^(.+ &amp; )/, '<span class="rl">$1</span>')}</a>`).join("")}</nav>` : ""}
     </div>
-    <div class="notiz" id="notiz"><textarea placeholder="Eigene Notizen zu diesem Thema …">${esc(notiz)}</textarea></div>
     <div class="mit-leiste thema-seite ${Z.leisteZu ? "zu" : ""}" id="mitLeiste">
       <nav class="seitenleiste" id="leiste"></nav>
       <div class="inhalt">${teile.map((s, i) => `
@@ -406,9 +403,7 @@ async function zeigeThema(fach, id) {
     i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1);
     speichern(); e.currentTarget.classList.toggle("an", i < 0); e.currentTarget.dataset.tip = i < 0 ? "Gemerkt" : "Merken";
   };
-  $("#notizKnopf").onclick = () => { $("#notiz").classList.toggle("offen"); if ($("#notiz").classList.contains("offen")) $("#notiz textarea").focus(); };
-  if (notiz) $("#notiz").classList.remove("offen");
-  $("#notiz textarea").oninput = e => { ls.set("notiz." + key, e.target.value); $("#notizKnopf").classList.toggle("an", !!e.target.value.trim()); };
+  $(".thema-kopf .kurz").onclick = e => e.currentTarget.classList.toggle("ganz");
   $$('.abschnitt[data-key="versuche"] .text, .abschnitt[data-key="ideen"] .text').forEach(box => {
     if (!box.querySelector("h4")) return;
     const karten = document.createElement("div"); karten.className = "versuch-karten";
