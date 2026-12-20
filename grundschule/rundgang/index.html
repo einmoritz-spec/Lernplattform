@@ -91,7 +91,7 @@ section{padding:56px 0}
 .bild.handy{display:flex;justify-content:center;gap:24px;padding:20px;background:var(--ak-h)}
 .bild.handy .tel{position:relative;width:min(240px,42%);border-radius:24px;overflow:hidden;border:6px solid #1d2433;line-height:0}
 .bild,.bild.handy .tel{container-type:inline-size}
-.pin{--d:clamp(6px,1.05cqw,13px);position:absolute;transform:translate(-50%,-50%);width:var(--d);height:var(--d);border-radius:50%;border:0;background:rgba(90,96,110,.42);color:rgba(255,255,255,.95);font-weight:700;font-size:calc(var(--d)*.56);cursor:pointer;box-shadow:none;display:grid;place-items:center;line-height:1;padding:0;text-shadow:none;transition:transform .15s,background .15s}
+.pin{--d:clamp(6px,1.05cqw,13px);position:absolute;transform:translate(-50%,-50%);width:var(--d);height:var(--d);border-radius:50%;border:0;background:rgba(90,96,110,.42);color:rgba(255,255,255,.95);font-weight:700;font-size:calc(var(--d)*.56);cursor:pointer;box-shadow:none;display:grid;place-items:center;line-height:1;box-sizing:border-box;padding:calc(var(--d)*.06) 0 0;font-variant-numeric:tabular-nums;text-shadow:none;transition:transform .15s,background .15s}
 .bild.handy .tel .pin{--d:clamp(7px,4.2cqw,13px)}
 .pin:hover{background:rgba(110,116,128,.6)}
 .pin.an{transform:translate(-50%,-50%) scale(1.25);background:color-mix(in srgb,var(--f,var(--ak)) 80%,transparent)}
