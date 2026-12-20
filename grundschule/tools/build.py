@@ -1212,6 +1212,7 @@ def baue_buecherregal(themen_ids):
             FEHLER.append(f"Bücherregal „{f[0]}“: Thema „{thema}“ unbekannt")
         if "[[" not in " ".join(notiz):
             FEHLER.append(f"Bücherregal „{f[0]}“: Notiz ohne Beleg")
+        AKTUELL["id"] = thema or "buecherregal"
         regal.append({"titel": f[0], "autor": f[1], "ill": f[2], "jahr": f[3], "art": f[4], "ab": f[5],
                       "thema": thema, "notiz": inline(" ".join(notiz))})
     return regal
