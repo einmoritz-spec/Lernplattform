@@ -97,7 +97,8 @@ async function svgFontStil(svg) {
 void fontStil;
 /* SVG-Ausschnitt (mm) als PNG-Bytes */
 async function svgPng(inhalt, w, h, o = {}) {
-  let svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w * 10}" height="${h * 10}" fill="#16202b" stroke="none">${inhalt}</svg>`;
+  const dp = o.dpmm || 10;   // Pixel je mm
+  let svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w * dp}" height="${h * dp}" fill="#16202b" stroke="none">${inhalt}</svg>`;
   const css = await svgFontStil(svg);
   if (css) svg = svg.replace(">", `><style>${css}</style>`);
   // eingebettete Bilder vorher in Daten-URLs wandeln
@@ -108,7 +109,7 @@ async function svgPng(inhalt, w, h, o = {}) {
   try {
     const bild = await new Promise((ok, fehl) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => { console.error("SVG-Bild fehlerhaft: " + svg.slice(0, 300).replace(/base64,[^)]*/g, "…") + " … " + svg.slice(-300)); fehl(new Error("Bild")); }; i.src = url; });
     await new Promise(r => setTimeout(r, 30));
-    const c = document.createElement("canvas"); c.width = Math.ceil(w * 10); c.height = Math.ceil(h * 10);
+    const c = document.createElement("canvas"); c.width = Math.ceil(w * dp); c.height = Math.ceil(h * dp);
     const g = c.getContext("2d"); if (!o.durchsichtig) { g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); } g.drawImage(bild, 0, 0, c.width, c.height);
     const foto = !o.durchsichtig && svg.includes("<image");
     const blob = await new Promise(r => c.toBlob(r, foto ? "image/jpeg" : "image/png", .9));
@@ -416,7 +417,7 @@ AB.bausteinPng = async teile => {
   const luecke = 3, w = Math.max(...teile.map(t => t.w)), h = teile.reduce((a, t) => a + t.h, 0) + luecke * (teile.length - 1);
   let y = 0;
   const inhalt = teile.map(t => { const g = `<g transform="translate(1 ${(y + 1).toFixed(2)})">${t.svg}</g>`; y += t.h + luecke; return g; }).join("");
-  const data = await svgPng(inhalt, w + 2, h + 2, { durchsichtig: true });
+  const data = await svgPng(inhalt, w + 2, h + 2, { durchsichtig: true, dpmm: 300 / 25.4 });
   return new Blob([data], { type: "image/png" });
 };
 })();
