@@ -4943,6 +4943,23 @@ function kopfAktion(a, schritt = 1) {
   geaendert(true);
 }
 let zwischen = [];
+/* Strg+C / Strg+X: Bausteine zusätzlich als Bild (PNG, durchsichtiger Hintergrund) in die Zwischenablage – zum Einfügen in Word, PowerPoint usw. */
+function kopiereAlsBild(liste) {
+  if (!navigator.clipboard?.write || typeof ClipboardItem === "undefined" || !liste.length) return;
+  const bild = (async () => {
+    await app.ladeSkript("js/blatt/export.js");
+    const L = layout(doc, { loes: false }), c0 = AB.ctxBasis(doc, false), teile = [];
+    for (const b of liste) {
+      if (!AB.B[b.typ] || AB.B[b.typ].umbruch) continue;
+      const st = L.seiten.flatMap(p => p.stuecke).find(x => x.b?.id === b.id), w = st?.w || L.cw;
+      const r = AB.rendere(b, AB.ctxBaustein(c0, b, w), 0);
+      if (r?.h) teile.push({ svg: r.svg, w, h: r.h });
+    }
+    if (!teile.length) throw new Error("kein Bild");
+    return AB.bausteinPng(teile);
+  })();
+  navigator.clipboard.write([new ClipboardItem({ "image/png": bild })]).catch(e => console.warn("Bild-Kopie", e));
+}
 function tasten(e) {
   if (!$("#abEditor")) return;
   if (e.key === "Escape" && $(".ab-pop")) return; // Aufklappfenster schließen sich selbst
@@ -4982,6 +4999,7 @@ function tasten(e) {
     e.preventDefault(); e.stopImmediatePropagation();
     // einzelne Aufgaben: als Baustein nur mit diesen Aufgaben
     zwischen = ids.map(id => { const b = doc.bs[idx(id)], s = !mehr?.bs.has(id) && mehr?.it?.get(id); return JSON.stringify(s ? nurAufgaben(b, s) : b); });
+    if (k === "c" || k === "x") kopiereAlsBild(zwischen.map(j => JSON.parse(j)));
     if (k === "x") { if (mehrWas()) entferneMehr(); else entferne(ids[0]); }
     return;
   }

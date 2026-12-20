@@ -24,12 +24,12 @@ async function b64(url) {
 const pfad = p => new URL(p, location.href).href;
 
 /* ---------- Bilder für PDF/Word in PNG/JPEG wandeln ---------- */
-function rastern(src, wmm, hmm, dpmm = 10) {
+function rastern(src, wmm, hmm, dpmm = 10, durchsichtig = false) {
   return new Promise(ok => {
     const i = new Image(); i.crossOrigin = "anonymous";
     i.onload = () => {
       const c = document.createElement("canvas"); c.width = Math.max(4, Math.round(wmm * dpmm)); c.height = Math.max(4, Math.round(hmm * dpmm));
-      const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height);
+      const g = c.getContext("2d"); if (!durchsichtig) { g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); }
       const r = Math.min(c.width / (i.naturalWidth || c.width), c.height / (i.naturalHeight || c.height));
       const w = (i.naturalWidth || c.width) * r, h = (i.naturalHeight || c.height) * r;
       g.drawImage(i, (c.width - w) / 2, (c.height - h) / 2, w, h);
@@ -96,21 +96,21 @@ async function svgFontStil(svg) {
 }
 void fontStil;
 /* SVG-Ausschnitt (mm) als PNG-Bytes */
-async function svgPng(inhalt, w, h) {
+async function svgPng(inhalt, w, h, o = {}) {
   let svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w * 10}" height="${h * 10}" fill="#16202b" stroke="none">${inhalt}</svg>`;
   const css = await svgFontStil(svg);
   if (css) svg = svg.replace(">", `><style>${css}</style>`);
   // eingebettete Bilder vorher in Daten-URLs wandeln
   const box = document.createElement("div"); box.innerHTML = svg; const el = box.firstElementChild;
-  for (const img of el.querySelectorAll("image")) { const src = img.getAttribute("href"); if (src && !src.startsWith("data:")) { const dd = await rastern(pfad(src), +img.getAttribute("width"), +img.getAttribute("height"), 10); if (dd) img.setAttribute("href", dd); } }
+  for (const img of el.querySelectorAll("image")) { const src = img.getAttribute("href"); if (src && !src.startsWith("data:")) { const dd = await rastern(pfad(src), +img.getAttribute("width"), +img.getAttribute("height"), 10, o.durchsichtig); if (dd) img.setAttribute("href", dd); } }
   svg = new XMLSerializer().serializeToString(el);
   const url = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
   try {
     const bild = await new Promise((ok, fehl) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => { console.error("SVG-Bild fehlerhaft: " + svg.slice(0, 300).replace(/base64,[^)]*/g, "…") + " … " + svg.slice(-300)); fehl(new Error("Bild")); }; i.src = url; });
     await new Promise(r => setTimeout(r, 30));
     const c = document.createElement("canvas"); c.width = Math.ceil(w * 10); c.height = Math.ceil(h * 10);
-    const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(bild, 0, 0, c.width, c.height);
-    const foto = svg.includes("<image");
+    const g = c.getContext("2d"); if (!o.durchsichtig) { g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); } g.drawImage(bild, 0, 0, c.width, c.height);
+    const foto = !o.durchsichtig && svg.includes("<image");
     const blob = await new Promise(r => c.toBlob(r, foto ? "image/jpeg" : "image/png", .9));
     const data = new Uint8Array(await blob.arrayBuffer()); data.typ = foto ? "jpg" : "png";
     return data;
@@ -409,5 +409,14 @@ AB.exportWord = async (doc, art) => {
     }
   } catch (e) { console.warn("Word-Einstellungen", e); }
   return D.Packer.toBlob(dokument);
+};
+
+/* Strg+C auf Bausteinen: Bild (PNG mit durchsichtigem Hintergrund) für Word, PowerPoint, Mail … – teile: [{ svg, w, h }] in mm, untereinander */
+AB.bausteinPng = async teile => {
+  const luecke = 3, w = Math.max(...teile.map(t => t.w)), h = teile.reduce((a, t) => a + t.h, 0) + luecke * (teile.length - 1);
+  let y = 0;
+  const inhalt = teile.map(t => { const g = `<g transform="translate(1 ${(y + 1).toFixed(2)})">${t.svg}</g>`; y += t.h + luecke; return g; }).join("");
+  const data = await svgPng(inhalt, w + 2, h + 2, { durchsichtig: true });
+  return new Blob([data], { type: "image/png" });
 };
 })();
