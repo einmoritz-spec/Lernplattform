@@ -5400,9 +5400,11 @@ async function blaetterLoeschen(ids) {
   if (!await ABFrage.frage({ titel: eins ? "Blatt löschen?" : weg.length + " Blätter löschen?", text: eins ? name : "", merkbar: true })) return false;
   const vorher = new Set(ABSpeicher.liste().map(d => d.id)), offen = doc.id, war = weg.some(d => d.id === offen);
   const kopien = weg.map(d => JSON.parse(JSON.stringify(d)));
+  const imKorb = []; for (const d of weg) { const k = await Papierkorb.hinein("blatt", d.name, { e: d }); if (!k) return false; imKorb.push(k); }
   for (const d of weg) await ABSpeicher.loesche(d.id);
   ABFrage.rueckgaengig(eins ? `„${name}“ gelöscht` : `${weg.length} Blätter gelöscht`, async () => {
     for (const d of kopien) await ABSpeicher.zurueck(d);
+    Papierkorb.vergessen(imKorb);
     // das leere Ersatzblatt (wenn alles gelöscht war) wieder entfernen
     for (const d of [...ABSpeicher.liste()]) if (!vorher.has(d.id) && !kopien.some(k => k.id === d.id) && !d.bs.length && !d.frei?.length) await ABSpeicher.loesche(d.id);
     if (war) { ABSpeicher.setze(offen); location.hash = "#/arbeitsblatt/" + (dateiSeite ? "alle/" + Date.now() : offen); }
@@ -5414,9 +5416,11 @@ async function blaetterLoeschen(ids) {
 async function eigenesWeg(e, titel, danach) {
   if (!await ABFrage.frage({ titel, text: e.name || "", merkbar: true })) return;
   const kopie = JSON.parse(JSON.stringify(e));
+  const korb = await Papierkorb.hinein(e.art === "blatt" ? "vorlage" : "eigen", e.name, { e }); if (!korb) return;
   await ABSpeicher.eigenesLoeschen(e.id); danach();
-  ABFrage.rueckgaengig(`„${e.name || "Ohne Namen"}“ gelöscht`, async () => { await ABSpeicher.eigenesSpeichern(kopie); danach(); });
+  ABFrage.rueckgaengig(`„${e.name || "Ohne Namen"}“ gelöscht`, async () => { await ABSpeicher.eigenesSpeichern(kopie); Papierkorb.vergessen(korb); danach(); });
 }
+addEventListener("papierkorb-geholt", () => { if (dateiSeite) dateiZeigen(dateiSeite); });
 const bAuswahl = new Set();
 let blaetterTaste = null; // Tasten in „Meine Blätter“ (Strg+A, Entf, Esc)
 let bAnsicht = lsGet("abAlle", { sort: "geaendert", klasse: "", fach: "", q: "" });
@@ -5424,13 +5428,14 @@ function browserIn(h) {
   const docs = ABSpeicher.liste();
   const seg = (k, o) => istSchmal() ? `<select data-filterwahl="${k}">${o.map(([v, n]) => `<option value="${v}" ${(bAnsicht[k] || "") === v ? "selected" : ""}>${/^\d$/.test(n) ? "Klasse " + n : n === "Alle Klassen" ? "Klasse" : n === "Alle Fächer" ? "Fach" : n}</option>`).join("")}</select>`
     : `<div class="ab-seg klein" data-filter="${k}">${o.map(([v, n]) => `<button data-v="${v}" class="${(bAnsicht[k] || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
-  h.innerHTML = `<h2>Meine Blätter</h2><div class="ab-alle-leiste">
+  h.innerHTML = `<h2>Meine Blätter</h2><div class="ab-alle-leiste mit-korb">
       <div class="ab-bib-suche">${IC.suche}<input type="search" id="abAlleSuche" placeholder="Blätter suchen" value="${esc(bAnsicht.q || "")}"></div>
       ${seg("klasse", [["", "Alle Klassen"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]])}
       ${seg("fach", [["", "Alle Fächer"], ["mathe", "Mathe"], ["deutsch", "Deutsch"], ["sache", "Sache"], ["gemischt", "Gemischt"]])}
       <select id="abAlleSort"><option value="geaendert">${istSchmal() ? "Zuletzt" : "Zuletzt bearbeitet"}</option><option value="erstellt">${istSchmal() ? "Neueste" : "Neueste zuerst"}</option><option value="name">Name</option><option value="klasse">${istSchmal() ? "Klasse" : "Klassenstufe"}</option></select>
+      <button class="ab-ik" id="abKorb" data-tip="Papierkorb" aria-label="Papierkorb">${IC.muell}</button>
     </div><div id="abAlleListe"></div>`;
-  $("#abAlleSort").value = bAnsicht.sort;
+  $("#abAlleSort").value = bAnsicht.sort; $("#abKorb").onclick = () => Papierkorb.auf();
   const liste = () => {
     const q = (bAnsicht.q || "").toLowerCase();
     let ds = docs.filter(d => (!bAnsicht.klasse || String(d.s.klasse || (AB.planGruppeDoc?.(d)?.kl || "").match(/^\d/)?.[0] || "") === bAnsicht.klasse) && (!bAnsicht.fach || fachVon(d) === bAnsicht.fach)

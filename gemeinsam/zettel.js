@@ -27,7 +27,10 @@
   const liste_ = k => { const v = lsGet(k, []); return Array.isArray(v) ? v : []; };
   let Z = [...liste_(LS).filter(n => !n.fest), ...liste_(LS_FEST)];
   let speicherT = 0;
-  const speichern = (sofort) => { clearTimeout(speicherT); const f = () => { lsSet(LS, Z.filter(n => !n.fest)); lsSet(LS_FEST, Z.filter(n => n.fest)); zaehler(); window.dispatchEvent(new Event("zettel-neu")); }; sofort ? f() : (speicherT = setTimeout(f, 250)); };
+  const speichern = (sofort) => { clearTimeout(speicherT); const f = () => { abl ? abl.sichern() : lsSet(LS, Z.filter(n => !n.fest)); lsSet(LS_FEST, Z.filter(n => n.fest)); zaehler(); window.dispatchEvent(new Event("zettel-neu")); }; sofort ? f() : (speicherT = setTimeout(f, 250)); };
+  /* Grundschule: Änderungen aus anderen Fenstern mischen statt überschreiben (zusammen.js) */
+  const abl = window.Zusammen?.ablage(LS, () => Z.filter(n => !n.fest), () => { zeichne(); zaehler(); seiteNeu(); window.dispatchEvent(new Event("zettel-neu")); }, l => { Z = [...l, ...Z.filter(n => n.fest)]; });
+  window.addEventListener("papierkorb-geholt", () => festNeu());
   /* angeheftete Zettel aus anderen Tabs/Fächern übernehmen */
   const festNeu = () => { Z = [...Z.filter(n => !n.fest), ...liste_(LS_FEST)]; zeichne(); zaehler(); seiteNeu(); };
   window.addEventListener("storage", e => { if (e.key === LS_FEST) festNeu(); });
@@ -635,10 +638,11 @@
     const i = Z.indexOf(n); if (i < 0) return;
     Z.splice(i, 1); speichern(true); zeichne();
     if (!(n.t || "").trim()) return;
+    const korb = window.Papierkorb?.hinein("zettel", Papierkorb.klar(n.t).slice(0, 80), { e: n });
     $(".zt-toast")?.remove(); clearTimeout(toastT);
     const t = document.createElement("div"); t.className = "zt-toast";
     t.innerHTML = `Zettel gelöscht <button>Rückgängig</button>`;
-    $("button", t).onclick = () => { Z.splice(Math.min(i, Z.length), 0, n); speichern(true); zeichne(); t.remove(); seiteNeu(); };
+    $("button", t).onclick = () => { Z.splice(Math.min(i, Z.length), 0, n); speichern(true); zeichne(); t.remove(); seiteNeu(); window.Papierkorb?.vergessen(korb); };
     document.body.append(t); toastT = setTimeout(() => t.remove(), 6000);
     seiteNeu();
   }

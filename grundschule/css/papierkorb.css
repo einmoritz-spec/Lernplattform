@@ -1,0 +1,31 @@
+/* Papierkorb (gemeinsam/papierkorb.js) */
+.info-box.pk-box{width:min(620px,calc(100vw - 32px));max-height:76vh;padding:0;display:flex;flex-direction:column;overflow:hidden}
+.pk-kopf{display:flex;align-items:center;gap:8px;padding:18px 16px 12px 24px}
+.pk-kopf h2{flex:1;margin:0;font-size:20px}
+.pk-box button{font:inherit;border:0;background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:10px}
+.pk-box svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pk-leeren{height:36px;padding:0 12px!important;font-size:13.5px!important;font-weight:600!important;color:var(--grau)!important}
+.pk-leeren.frage{background:#b3261e!important;color:#fff!important}
+.pk-zu,.pk-weg{width:36px;height:36px;color:var(--grau)!important}
+.pk-liste{overflow:auto;padding:0 12px 14px}
+.pk-z{display:flex;align-items:center;gap:12px;padding:9px 4px 9px 12px;border-radius:12px}
+.pk-z+.pk-z{margin-top:2px}
+.pk-z>i{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--akzent) 11%,transparent);color:var(--akzent)}
+.pk-z>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.pk-z b,.pk-z small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pk-z b{font-size:15px;font-weight:650}
+.pk-z small{font-size:12.5px;color:var(--grau)}
+.pk-holen{height:36px;padding:0 12px!important;font-size:13.5px!important;font-weight:600!important;color:var(--akzent)!important;background:color-mix(in srgb,var(--akzent) 10%,transparent)!important}
+.pk-leer{display:flex;flex-direction:column;align-items:center;gap:8px;padding:34px 0 52px;color:var(--grau)}
+.pk-leer svg{width:34px;height:34px;opacity:.55}
+@media (hover:hover){.pk-z:hover{background:color-mix(in srgb,currentColor 4%,transparent)}.pk-zu:hover,.pk-weg:hover,.pk-leeren:not(.frage):hover{background:color-mix(in srgb,currentColor 9%,transparent)}}
+@media (max-width:640px){
+  .info-box.pk-box{width:100%;max-height:86dvh}
+  .pk-kopf{padding:16px 10px 8px 18px}.pk-liste{padding:0 8px calc(14px + env(safe-area-inset-bottom))}
+  .pk-z{gap:10px;padding:8px 0 8px 8px}.pk-z small{white-space:normal}
+  .pk-holen span{display:none}.pk-holen,.pk-weg,.pk-zu{width:42px;height:42px;padding:0!important}
+}
+/* Knopf in „Meine Blätter“ */
+.ab-alle-leiste.mit-korb #abKorb{margin-left:auto}
+.ab-rahmen.schmal .ab-alle-leiste.mit-korb{grid-template-columns:2fr 1fr 1fr 1fr auto}
+.ab-rahmen.handy .ab-alle-leiste.mit-korb{grid-template-columns:repeat(3,1fr) auto}

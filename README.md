@@ -16,6 +16,12 @@ Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kle
 
 **Starten:** GitHub Pages (Settings → Pages → Branch `main`, Ordner `/`).
 
+## Schutz vor Datenverlust
+
+- `gemeinsam/zusammen.js` (Grundschule, vor `sync.js`): mischt zwei Stände Eintrag für Eintrag (Sync und zwei offene Fenster). Neue Werkzeuge mit eigenem localStorage-Schlüssel speichern über `Zusammen.ablage(key, () => daten)` und `.sichern()`, nie mit blindem `setItem` beim Schließen. Schlägt Speichern fehl, zeigt die Speicherwache einen Hinweis und versucht es weiter.
+- `gemeinsam/papierkorb.js`: Gelöschtes bleibt 30 Tage. Neue löschbare Dinge: `Papierkorb.hinein(art, name, { e })` vor dem Löschen und die Art in `ART` eintragen.
+- Prüfen: `node grundschule/tools/test/zusammen_test.js` und `python3 grundschule/tools/test/datenverlust.py` (zwei simulierte Geräte).
+
 ## Sichern & Laden
 
 `gemeinsam/sicherung.js` + `sicherung.css` (in allen Fächern im Menü: Sichern & Laden; gleicher Dialog, Teilen über das Teilen-Menü des Geräts) schreibt alle Daten des Geräts in eine JSON-Datei: komplettes `localStorage` (alle Fächer) und alle IndexedDB-Datenbanken (Arbeitsblätter, eigene Bausteine, hochgeladene PDFs als Base64). Läuft automatisch über alles – neue Speicher-Schlüssel oder Datenbanken müssen nicht eingetragen werden. Laden ersetzt die Daten des Geräts und lädt die Seite neu.

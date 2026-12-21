@@ -36,7 +36,7 @@
 
   /* ---------- Daten ---------- */
   let D; try { D = { aktiv: null, liste: [], ...JSON.parse(localStorage.getItem(LS)) }; } catch { D = { aktiv: null, liste: [] }; }
-  const sichern = () => { try { localStorage.setItem(LS, JSON.stringify(D)); } catch { } };
+  const abl = Zusammen.ablage(LS, () => D), sichern = () => abl.sichern();
   const tafelKlassen = () => { try { return JSON.parse(localStorage.getItem("gsp.klassenwerkzeuge") || "{}").klassen || []; } catch { return []; } };
   /* Klassenstufe: "3" oder bei Jahrgangsmischung "1/2", "1–3", "1–4" (immer zusammenhängend) */
   const stufenVon = s => { const d = (String(s || "").match(/[1-4]/g) || []).map(Number); if (!d.length) return []; const a = Math.min(...d), b = Math.max(...d); return Array.from({ length: b - a + 1 }, (_, i) => a + i); };
@@ -280,7 +280,7 @@
     el.onclick = e => {
       if (e.target.closest(".zw-grund, .zw-x, [data-ok]")) return zu();
       const w = e.target.closest("[data-weg]");
-      if (w) { if (!w.classList.contains("frage")) { w.classList.add("frage"); w.lastChild.textContent = "Wirklich löschen? Planungen bleiben"; return; } D.liste = D.liste.filter(x => x !== k); if (D.aktiv === k.id) D.aktiv = D.liste[0]?.id || null; sichern(); return zu(); }
+      if (w) { if (!w.classList.contains("frage")) { w.classList.add("frage"); w.lastChild.textContent = "Wirklich löschen? Planungen bleiben"; return; } Papierkorb.hinein("klasse", k.name, { e: k }).then(da => { if (!da) return; D.liste = D.liste.filter(x => x.id !== k.id); if (D.aktiv === k.id) D.aktiv = D.liste[0]?.id || null; sichern(); zu(); }); return; }
       if (e.target.closest("[data-misch]")) { misch = !misch; k.stufe = stufeMisch(k.stufe, misch); sichern(); zeichne(); return; }
       const s = e.target.closest("[data-s]"); if (s) { k.stufe = stufeKlick(k.stufe, s.dataset.s, misch); sichern(); zeichne(); return; }
       const hb = e.target.closest("[data-hj]"); if (hb) { if (hb.dataset.hj) k.hj = +hb.dataset.hj; else delete k.hj; sichern(); zeichne(); return; }

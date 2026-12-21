@@ -1537,6 +1537,7 @@ window.addEventListener("message", e => {
       else if (d.tat === "menue") $("#kMenue").click();
       else if (d.tat === "tafel") $("#tafelKnopf")?.click();
       else if (d.tat === "sichern") sichernAuf();
+      else if (d.tat === "papierkorb") Papierkorb.auf();
       else if (d.tat === "hintergrund") window.GSHg?.auf();
     }, d.hash ? 700 : 50);
   }
@@ -2057,6 +2058,8 @@ function binden() {
   window.ladeSkriptWB = ladeSkript;
   $("#kOffline").onclick = offlineAuf;
   $("#kSichern").onclick = sichernAuf;
+  $("#kKorb").onclick = () => Papierkorb.auf();
+  window.addEventListener("papierkorb-geholt", () => { if (!/^#\/arbeitsblatt/.test(location.hash)) route(); });
   $("#kTeilen").onclick = () => window.LernplattformTeilen?.oeffnen({ akzent: "var(--akzent)", flaeche: "var(--flaeche)" });
   $("#kFaecher").onclick = einstellungenAuf;
   $("#suchEingabe").oninput = e => suchen(e.target.value);

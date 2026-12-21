@@ -27,8 +27,9 @@
   const PK = () => window.PlanKlassen, PL = () => window.PL;
 
   let S; try { S = { einst: {}, plaene: {}, ...JSON.parse(localStorage.getItem(LS)) }; } catch { S = { einst: {}, plaene: {} }; }
-  let st = 0; const speichern = () => { clearTimeout(st); st = setTimeout(() => { try { localStorage.setItem(LS, JSON.stringify(S)); } catch { } }, 250); };
-  addEventListener("pagehide", () => { try { localStorage.setItem(LS, JSON.stringify(S)); } catch { } });
+  let st = 0; const speichern = () => { clearTimeout(st); st = setTimeout(() => abl.sichern(), 250); };
+  const abl = Zusammen.ablage(LS, () => S);
+  addEventListener("pagehide", () => abl.sichern());
   let C, K = null, el, gescrollt = false;
 
   function schuljahrJetzt() { const d = new Date(); return d.getMonth() >= 7 ? d.getFullYear() : d.getFullYear() - 1; }

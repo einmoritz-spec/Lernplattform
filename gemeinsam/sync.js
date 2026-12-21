@@ -2,8 +2,9 @@
 // Ablauf: Auf einem Gerät „Einrichten“ mit Sync-Passwort, die anderen Geräte über den Kopplungs-Link (oder QR-Code) + Passwort verbinden.
 // Sicherheit: Alles wird auf dem Gerät verschlüsselt (AES-GCM, Schlüssel per PBKDF2 aus dem Passwort). Der Server
 // (Cloudflare Worker „lernplattform-sync“, Code in sync/worker.js) sieht nur verschlüsselte Blöcke, nie Namen oder Inhalte.
-// Abgleich: Jeder Eintrag (localStorage-Schlüssel, IndexedDB-Datensatz) einzeln, als 3-Wege-Abgleich gegen den zuletzt
-// gemeinsamen Stand – Änderungen auf verschiedenen Geräten an verschiedenen Dingen gehen nie verloren.
+// Abgleich: 3-Wege-Abgleich gegen den zuletzt gemeinsamen Stand (gemeinsam/zusammen.js), Listen wie Stunden, Klassen oder
+// Zettel Eintrag für Eintrag – Änderungen auf verschiedenen Geräten an verschiedenen Dingen gehen nie verloren.
+// Dieselbe Stunde bzw. dasselbe Blatt auf beiden Geräten geändert: die neuere Fassung gilt, die andere liegt im Papierkorb.
 // Automatisch: nach Änderungen (kurz verzögert), beim Öffnen, beim Zurückkehren in die App und alle 60 s.
 // Kommen Änderungen von einem anderen Gerät, lädt die Seite neu – sofort, wenn man gerade nichts tut, sonst per Hinweis.
 // Muss früh geladen werden (vor den App-Skripten), damit es Änderungen bemerkt.
@@ -26,16 +27,16 @@
 
   /* ---------- Änderungen bemerken ---------- */
   const zaehlt = (k) => typeof k === 'string' && k.startsWith('gsp.') && !AUSNAHMEN.includes(k);
-  let still = 0, timer = 0, letzte = 0;
+  let still = 0, timer = 0, letzte = 0, zahl = 0; // zahl: Änderungen seit dem Öffnen
   function geaendert() {
     if (still || !an()) return;
-    lsSet(KO, '1');
+    zahl++; lsSet(KO, '1');
     clearTimeout(timer);
     timer = setTimeout(() => sync('aenderung'), Math.max(PAUSE, MIN_ABSTAND - (Date.now() - letzte)));
   }
   S.setItem = function (k, v) { if (this === window.localStorage && zaehlt(k) && getI.call(this, k) !== String(v)) { const r = setI.call(this, k, v); geaendert(); return r; } return setI.call(this, k, v); };
   S.removeItem = function (k) { if (this === window.localStorage && zaehlt(k) && getI.call(this, k) != null) { const r = remI.call(this, k); geaendert(); return r; } return remI.call(this, k); };
-  const dbsFach = () => window.LernplattformSicherung?.intern.FAECHER[FACH].dbs || ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder'];
+  const dbsFach = () => window.LernplattformSicherung?.intern.FAECHER[FACH].dbs || ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder', 'gsp-papierkorb'];
   if (window.IDBObjectStore) for (const m of ['put', 'add', 'delete', 'clear']) {
     const o = IDBObjectStore.prototype[m];
     IDBObjectStore.prototype[m] = function (...a) { try { if (dbsFach().includes(this.transaction.db.name)) geaendert(); } catch { /* egal */ } return o.apply(this, a); };
@@ -100,8 +101,11 @@
   const h = (v) => v === undefined ? undefined : hash(typeof v === 'string' ? 's' + v : JSON.stringify(v));
   const hashes = (items) => Object.fromEntries(Object.entries(items).map(([k, v]) => [k, h(v)]));
 
-  /* 3-Wege-Abgleich: geändert hat, wer vom gemeinsamen Stand abweicht. Beide geändert → „konflikt“ entscheidet. */
-  function abgleichen(lokal, fern, basis, konflikt) {
+  /* 3-Wege-Abgleich: geändert hat, wer vom gemeinsamen Stand abweicht. Beide geändert → mischen; bei demselben Feld entscheidet „konflikt“.
+     basis: Prüfsummen des gemeinsamen Stands, inhalt: sein Inhalt (nur localStorage; zählt nur, wenn die Prüfsumme passt). */
+  const KORB = 'db:gsp-papierkorb\u0001eintraege\u0001', BLATT = 'db:gsp-arbeitsblatt\u0001';
+  function abgleichen(lokal, fern, basis, konflikt, inhalt = {}) {
+    const korb = {}, verlierer = (art, e) => { if (art === 'zettel' && !(e.t || '').trim()) return; const x = window.Papierkorb?.eintragFassung(art, e); if (x) korb[KORB + JSON.stringify(x.id)] = x; };
     const erg = {}, ids = new Set([...Object.keys(lokal), ...Object.keys(fern)]);
     for (const id of ids) {
       const l = lokal[id], f = fern[id], lh = h(l), fh = h(f), bh = basis[id];
@@ -109,10 +113,15 @@
       if (lh === fh) v = l;
       else if (lh === bh) v = f;           // nur woanders geändert
       else if (fh === bh) v = l;           // nur hier geändert
-      else v = konflikt === 'fern' ? f : l; // beide geändert
+      else if (l === undefined || f === undefined) v = id.startsWith(KORB) ? undefined : l ?? f; // hier gelöscht, dort geändert: behalten
+      else if (id.startsWith('ls:')) v = window.Zusammen.mischenText(id.slice(3), l, f, h(inhalt[id]) === bh ? inhalt[id] : undefined, { vor: konflikt, verlierer });
+      else if (id.startsWith(BLATT)) { // dasselbe Blatt bzw. derselbe Baustein: der neuere Stand gilt
+        const fernNeuer = (+f.geaendert || 0) === (+l.geaendert || 0) ? konflikt === 'fern' : (+f.geaendert || 0) > (+l.geaendert || 0);
+        v = fernNeuer ? f : l; verlierer(id.startsWith(BLATT + 'blaetter') ? 'blatt' : l.art === 'blatt' ? 'vorlage' : 'eigen', fernNeuer ? l : f);
+      } else v = konflikt === 'fern' ? f : l;
       if (v !== undefined) erg[id] = v;
     }
-    return erg;
+    return Object.assign(erg, korb);
   }
 
   /* Ergebnis auf diesem Gerät eintragen */
@@ -125,7 +134,8 @@
     }
     still++;
     try {
-      for (const [k, v] of Object.entries(ls)) lsSet(k, v);
+      // passt etwas nicht mehr in den Speicher: abbrechen, bevor der Stand als gemeinsam gilt (sonst würde der alte Stand später den neuen verdrängen)
+      for (const [k, v] of Object.entries(ls)) { if (v == null) lsSet(k, null); else try { window.Zusammen.setRoh(k, v); } catch { throw Object.assign(new Error('Speicher voll'), { code: 'voll' }); } }
       for (const [name, speicher] of Object.entries(dbs)) {
         const sch = schema?.[name];
         let neu = false;
@@ -154,6 +164,8 @@
     return Object.keys(ls).length + Object.values(dbs).reduce((n, x) => n + Object.values(x).reduce((m, l) => m + l.length, 0), 0);
   }
 
+  const inhaltMerken = (items, basis) => window.Zusammen.basis.schreiben(Object.fromEntries(Object.entries(items).filter(([id, v]) => id.startsWith('ls:') && h(v) === basis[id])));
+
   /* ---------- Ablauf ---------- */
   let laeuft = null, nochmal = false, aktiv = false, wartet = false, zustand = '';
   const setzeZustand = (z) => { zustand = z; dispatchEvent(new Event('lernplattform-sync')); zeilenZustand(); };
@@ -171,12 +183,17 @@
         if (!navigator.onLine) { setzeZustand('offline'); return; }
         setzeZustand('laeuft');
         for (let versuch = 0; versuch < 4; versuch++) {
-          const basis = jget(KB, {}), offen = lsGet(KO) === '1' || beitreten;
+          await window.Papierkorb?.liste(); // legt seine Datenbank an, falls es sie noch nicht gibt
+          await window.ABSpeicher?.fluss?.(); window.Zusammen.alleSichern(); // was die Werkzeuge noch nicht geschrieben haben
+          const basis = jget(KB, {}), inhalt = (await window.Zusammen.basis.lesen()) || null, vorher = zahl, offen = lsGet(KO) === '1' || beitreten;
           const fern = await holen(c, beitreten ? -1 : c.rev ?? -1);
-          if (fern.daten === null && fern.rev === c.rev && !offen) break; // nichts zu tun
+          if (fern.daten === null && fern.rev === c.rev && !offen) { // nichts zu tun – nur beim ersten Mal den gemeinsamen Inhalt merken
+            if (!inhalt) await inhaltMerken((await stand()).items, basis);
+            break;
+          }
           const { items, schema } = await stand();
           const fernItems = fern.daten?.items ?? null;
-          const erg = fernItems ? abgleichen(items, fernItems, basis, beitreten ? 'fern' : 'lokal') : items;
+          const erg = fernItems ? abgleichen(items, fernItems, basis, beitreten ? 'fern' : 'lokal', inhalt || {}) : items;
           const hierAnders = fernItems && Object.keys({ ...items, ...erg }).some((id) => h(items[id]) !== h(erg[id]));
           if (hierAnders && !darfNeuLaden) { wartet = true; hinweis(); setzeZustand('wartet'); return; }
           const neuSchema = { ...(fern.daten?.schema || {}), ...schema };
@@ -188,7 +205,8 @@
             if (rev === null) continue; // jemand war schneller → neu holen und abgleichen
           }
           const n = hierAnders ? await eintragen(items, erg, fern.daten?.schema) : 0;
-          lsSet(KB, JSON.stringify(hashes(erg))); lsSet(K, JSON.stringify({ ...konf(), rev })); lsSet(KO, null);
+          const neuBasis = hashes(erg); await inhaltMerken(erg, neuBasis);
+          lsSet(KB, JSON.stringify(neuBasis)); lsSet(K, JSON.stringify({ ...konf(), rev })); if (n || zahl === vorher) lsSet(KO, null); // inzwischen Neues: bleibt offen
           lsSet(KZ, String(Date.now())); letzte = Date.now(); wartet = false; hinweisWeg();
           if (n) { try { sessionStorage.setItem(K + '.neu', '1'); } catch { /* egal */ } still++; location.reload(); return; }
           break;
@@ -196,6 +214,7 @@
         setzeZustand('ok');
       } catch (x) {
         if (x?.code === 401 || x?.code === 404) { lsSet(K, JSON.stringify({ ...c, fehler: x.code })); setzeZustand('zugang'); }
+        else if (x?.code === 'voll') { setzeZustand('voll'); window.Speicherwache?.fehler('sync', () => sync('voll', { darfNeuLaden: true }).then(() => zustand === 'ok')); }
         else setzeZustand('fehler');
       } finally {
         laeuft = null;
@@ -228,7 +247,7 @@
 
   /* ---------- Zeile und Ansicht im Dialog „Sichern & Laden“ ---------- */
   const seit = () => { const t = +lsGet(KZ); if (!t) return ''; const m = Math.round((Date.now() - t) / 60000); return m < 1 ? 'gerade eben' : m < 60 ? `vor ${m} Min.` : new Date(t).toLocaleString('de-DE', { dateStyle: 'short', timeStyle: 'short' }); };
-  const zustandText = () => !an() ? 'Aus' : konf()?.fehler ? 'Zugang ungültig – neu verbinden' : ({ laeuft: 'Wird abgeglichen …', offline: 'Offline – wird nachgeholt', fehler: 'Server nicht erreichbar – wird nachgeholt', wartet: 'Änderungen von einem anderen Gerät warten' }[zustand] || 'An · abgeglichen ' + (seit() || '–'));
+  const zustandText = () => !an() ? 'Aus' : konf()?.fehler ? 'Zugang ungültig – neu verbinden' : ({ laeuft: 'Wird abgeglichen …', offline: 'Offline – wird nachgeholt', voll: 'Speicher auf diesem Gerät voll', fehler: 'Server nicht erreichbar – wird nachgeholt', wartet: 'Änderungen von einem anderen Gerät warten' }[zustand] || 'An · abgeglichen ' + (seit() || '–'));
   function zeile(hier) {
     if (hier !== FACH) return '';
     css();
@@ -259,7 +278,7 @@
     box.querySelector('[data-lsy="aus"]').onclick = (e) => {
       const k = e.currentTarget;
       if (!k.dataset.sicher) { k.dataset.sicher = '1'; k.querySelector('span').textContent = 'Wirklich beenden?'; return; }
-      for (const x of [K, KB, KO, KZ]) lsSet(x, null); hinweisWeg(); I().zeichnen();
+      for (const x of [K, KB, KO, KZ]) lsSet(x, null); window.Zusammen.basis.leeren(); hinweisWeg(); I().zeichnen();
     };
     box.querySelector('[data-lsy="zurueck"]').onclick = () => I().zeichnen();
   }

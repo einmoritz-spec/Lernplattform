@@ -13,16 +13,16 @@
   let D;
   try { D = { ...leer(), ...(JSON.parse(localStorage.getItem(LS)) || {}) }; } catch { D = leer(); }
   let speicherT = 0;
-  const speichern = sofort => { clearTimeout(speicherT); const f = () => { try { localStorage.setItem(LS, JSON.stringify(D)); } catch { } }; sofort ? f() : (speicherT = setTimeout(f, 200)); };
+  const speichern = sofort => { clearTimeout(speicherT); const f = () => abl.sichern(); sofort ? f() : (speicherT = setTimeout(f, 200)); };
   addEventListener("pagehide", () => speichern(true));
-  /* zweites Fenster (Tafel auf dem zweiten Bildschirm) hat gespeichert: Stand übernehmen, solange hier kein Werkzeug offen ist –
-     sonst würde dieses Fenster beim Schließen den älteren Stand zurückschreiben */
-  function neuLaden() {
-    try { const n = JSON.parse(localStorage.getItem(LS)) || {}; for (const k of Object.keys(D)) delete D[k]; Object.assign(D, leer(), n); } catch { }
-    D.einst ||= {}; D.ablauf ||= leerAblauf();
+  /* zweites Fenster (Tafel auf dem zweiten Bildschirm) hat gespeichert: dessen Stand mit dem eigenen mischen (gemeinsam/zusammen.js) –
+     sonst würde dieses Fenster den älteren Stand zurückschreiben */
+  function ergaenzen() {
+    for (const [k, v] of Object.entries(leer())) D[k] ??= v;
     D.klassen.forEach(k => { k.einst ||= structuredClone(D.einst); k.ablauf ||= structuredClone(D.ablauf); });
   }
-  addEventListener("storage", e => { if (e.key === LS && e.newValue && !aktivW) { clearTimeout(speicherT); neuLaden(); } });
+  const abl = Zusammen.ablage(LS, () => D, ergaenzen);
+  const neuLaden = () => abl.sichern();
 
   /* Alles gilt je Klasse: Einstellungen der Werkzeuge (Ampel, Timer, Gruppen …) und der Tagesplan liegen in der Klasse.
      D.einst / D.ablauf bleiben nur für „noch keine Klasse“ und als Vorlage. Ältere Daten: jede Klasse bekommt einmalig eine Kopie. */

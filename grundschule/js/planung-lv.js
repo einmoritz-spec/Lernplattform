@@ -804,7 +804,9 @@
         const g = gruppeVon(p); if (!g) return;
         const n = L().P.filter(x => x.lv?.lg === g.id).length;
         if (!confirm(`Lerngruppe „${g.name || "ohne Namen"}“ löschen?${n > 1 ? ` Sie ist ${n} Stunden zugeordnet.` : ""} Die Kinder im Tafeltool bleiben erhalten.`)) return;
-        gruppenSichern(gruppen().filter(x => x.id !== g.id)); L().P.forEach(x => { if (x.lv?.lg === g.id) x.lv.lg = ""; }); sichern(); neu(); return;
+        Papierkorb.hinein("lerngruppe", g.name, { e: g, stunden: L().P.filter(x => x.lv?.lg === g.id).map(x => x.id) }).then(da => { if (!da) return;
+          gruppenSichern(gruppen().filter(x => x.id !== g.id)); L().P.forEach(x => { if (x.lv?.lg === g.id) x.lv.lg = ""; }); sichern(); neu(); });
+        return;
       }
       if (d.gstufe) { gAendern(g => { g.stufe = +d.gstufe; }); p.klasse = d.gstufe; sichern(); neu(); return; }
       /* Kinder */

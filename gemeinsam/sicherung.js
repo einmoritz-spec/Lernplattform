@@ -15,12 +15,13 @@
   const SPERRE = 'lernplattform:nur';
   const SYNC = 'lernplattform:sync'; // Sync-Zugang gehört dem Gerät: nie in Sicherungen oder Links (gemeinsam/sync.js)
   // Fallback, falls der Browser indexedDB.databases() nicht kennt
-  const BEKANNTE_DBS = ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder'];
+  const BEKANNTE_DBS = ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder', 'gsp-papierkorb'];
+  const NUR_GERAET = ['lernplattform-sync', 'gsp-vorschau']; // gemeinsamer Stand des Syncs, Vorschaubilder: nie sichern
   // Was zu welchem Fach gehört (localStorage-Präfixe, IndexedDB-Datenbanken). „lernplattform:…“ gehört dem Gerät.
   const FAECHER = {
     mathe: { name: 'Mathe', ls: ['mathe:', 'ableiten:'], dbs: [], inhalt: 'Fortschritt, Verlauf und Einstellungen' },
     englisch: { name: 'Englisch', ls: ['lae.', 'englishApp'], dbs: [], inhalt: 'Fortschritt, Wortliste, Karteikarten, Texte, Einstellungen' },
-    grundschule: { name: 'Grundschule', ls: ['gsp.'], dbs: ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder'], inhalt: 'Arbeitsblätter, Planungen, Zettel, Notizen, Klassen, Einstellungen' },
+    grundschule: { name: 'Grundschule', ls: ['gsp.'], dbs: ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder', 'gsp-papierkorb'], inhalt: 'Arbeitsblätter, Planungen, Zettel, Notizen, Klassen, Einstellungen' },
   };
   const gehoert = (fach, k) => FAECHER[fach]?.ls.some((p) => k.startsWith(p));
   const aktuellesFach = () => {
@@ -79,7 +80,7 @@
   });
 
   async function dbNamen() {
-    try { if (indexedDB.databases) { const l = await indexedDB.databases(); if (l?.length) return [...new Set(l.map((d) => d.name).filter(Boolean))]; } } catch { /* alter Browser */ }
+    try { if (indexedDB.databases) { const l = await indexedDB.databases(); if (l?.length) return [...new Set(l.map((d) => d.name).filter((n) => n && !NUR_GERAET.includes(n)))]; } } catch { /* alter Browser */ }
     return BEKANNTE_DBS;
   }
 
@@ -141,12 +142,12 @@
     return { anzahl: n, bytes };
   }
 
-  async function erstellen({ mitDateien = true, fach = '' } = {}) {
+  async function erstellen({ mitDateien = true, fach = '', mitPapierkorb = true } = {}) {
     if (fach && !FAECHER[fach]) fach = '';
     const ls = {};
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && !k.startsWith(SYNC) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
     const dbs = [];
-    for (const name of (await dbNamen()).filter((n) => !fach || FAECHER[fach].dbs.includes(n))) {
+    for (const name of (await dbNamen()).filter((n) => (!fach || FAECHER[fach].dbs.includes(n)) && (mitPapierkorb || n !== 'gsp-papierkorb'))) {
       const d = await dbLesen(name).catch(() => null);
       if (!d) continue;
       for (const s of d.speicher) for (const e of s.eintraege) { e.w = await kodiere(e.w, mitDateien); if ('k' in e) e.k = await kodiere(e.k, mitDateien); }
@@ -261,7 +262,7 @@
   };
   // Sicherung (ohne hochgeladene PDFs) → gepackt → verschlüsselt → Link
   async function linkErstellen(fach, pw) {
-    const gepackt = await strom(await erstellen({ mitDateien: false, fach }), CompressionStream);
+    const gepackt = await strom(await erstellen({ mitDateien: false, fach, mitPapierkorb: false }), CompressionStream);
     const salz = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
     const geheim = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await schluessel(pw, salz), gepackt));
     const alles = new Uint8Array(28 + geheim.length); alles.set(salz); alles.set(iv, 16); alles.set(geheim, 28);

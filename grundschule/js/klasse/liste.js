@@ -120,8 +120,8 @@
       const ok = () => { k.name = $("#kwPName", p).value.trim() || k.name; speichern(); p.remove(); KL.neu(); };
       $("[data-ok]", p).onclick = ok; $("#kwPName", p).onkeydown = e => { if (e.key === "Enter") ok(); }; $("#kwPName", p).select();
     });
-    $("#kwLiLoesch", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Klasse „${esc(k.name)}“ löschen?</div><div class="kw-pop-text">Alle Namen, Niveaus, Regeln, Teams, Einstellungen und der Tagesplan dieser Klasse werden auf diesem Gerät gelöscht.</div><button class="kw-knopf gefahr" data-ok>${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}Endgültig löschen</button>`, p => {
-      $("[data-ok]", p).onclick = () => { D.klassen = D.klassen.filter(x => x !== k); D.aktiv = D.klassen[0]?.id || null; speichern(); p.remove(); KL.neu(); };
+    $("#kwLiLoesch", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Klasse „${esc(k.name)}“ löschen?</div><div class="kw-pop-text">Alle Namen, Niveaus, Regeln, Teams, Einstellungen und der Tagesplan dieser Klasse kommen für 30 Tage in den Papierkorb (Menü › Papierkorb) und werden dann gelöscht.</div><button class="kw-knopf gefahr" data-ok>${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}Löschen</button>`, p => {
+      $("[data-ok]", p).onclick = () => { Papierkorb.hinein("tafelklasse", k.name, { e: k }).then(da => { if (!da) return; D.klassen = D.klassen.filter(x => x.id !== k.id); D.aktiv = D.klassen[0]?.id || null; speichern(); p.remove(); KL.neu(); }); };
     });
     $("#kwLiSichern", el).onclick = () => sichern(k);
     $("#kwLiLaden", el).onclick = () => $("#kwLiDatei", el).click();

@@ -14,7 +14,7 @@ function oeffnen() {
     r.onsuccess = () => ok(r.result); r.onerror = () => fehl(r.error);
   });
 }
-const tx = (modus, fn, st = ST) => new Promise((ok, fehl) => { const t = db.transaction(st, modus); const s = t.objectStore(st); const r = fn(s); t.oncomplete = () => ok(r?.result); t.onerror = () => fehl(t.error); });
+const tx = (modus, fn, st = ST) => new Promise((ok, fehl) => { const t = db.transaction(st, modus); const s = t.objectStore(st); const r = fn(s); t.oncomplete = () => ok(r?.result); t.onerror = t.onabort = () => fehl(t.error); });
 
 function leer(name = "Arbeitsblatt") {
   return {
@@ -28,6 +28,7 @@ async function init() {
   bereit = (async () => {
     try { db = await oeffnen(); docs = await tx("readonly", s => s.getAll()) || []; eigene = await tx("readonly", s => s.getAll(), EIG) || []; }
     catch { db = null; docs = lsGet("abNotfall", []); eigene = lsGet("abEigene", []); }
+    docs.forEach(d => stand.set(d.id, d.geaendert));
     eigene.sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
     docs.sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
     aktuellId = lsGet("abAktuell", null);
@@ -37,12 +38,6 @@ async function init() {
   return bereit;
 }
 const warte = new Map();
-async function speichereSofort(d) {
-  d.geaendert = Date.now();
-  if (db) await tx("readwrite", s => s.put(d)).catch(() => {});
-  else lsSet("abNotfall", docs);
-  if (window.AB?.layout) vorschauBald(d);
-}
 /* ---------- Vorschau der ersten Seite (für die Startseite): eigene Datenbank „gsp-vorschau“, reiner Zwischenspeicher –
    nicht in Sicherung und Abgleich (gemeinsam/sicherung.js kennt sie nicht), wird jederzeit neu erzeugt.
    Erzeugt wird nach dem Speichern, wenn der Editor ohnehin geladen ist; fehlt eine, erzeugt die Startseite sie im Leerlauf. */
@@ -61,6 +56,31 @@ async function vorschauMerken(d) {
   const svg = vorschauSvg(d), v = { id: d.id, k: d.geaendert || 0, svg };
   await vTx("readwrite", s => s.put(v)); return v;
 }
+/* Schreiben mit Netz: klappt es nicht (Speicher voll), warnt die Speicherwache und versucht es weiter (gemeinsam/zusammen.js) */
+async function schreiben(name, st, holen) {
+  const los = async () => { const w = holen(); if (w) await tx("readwrite", s => s.put(w), st); return true; };
+  try { await los(); window.Speicherwache?.ok(name); return true; } catch { window.Speicherwache?.fehler(name, los); return false; }
+}
+const stand = new Map(); // Blatt → „geaendert“, wie es dieses Fenster zuletzt gelesen oder geschrieben hat
+async function speichereSofort(d) {
+  const war = stand.get(d.id);
+  if (db) { // in einem anderen Fenster geändert? Dann dessen Fassung in den Papierkorb, bevor sie überschrieben wird
+    const da = await tx("readonly", s => s.get(d.id)).catch(() => null);
+    if (da && war !== undefined && da.geaendert !== war) await window.Papierkorb?.fassung("blatt", da);
+  }
+  d.geaendert = Date.now();
+  if (!db) return lsSet("abNotfall", docs);
+  stand.set(d.id, d.geaendert);
+  if (!await schreiben("blatt:" + d.id, ST, () => docs.find(x => x.id === d.id)) && war !== undefined) stand.set(d.id, war);
+  if (window.AB?.layout) vorschauBald(d);
+}
+/* noch wartende Änderungen sofort schreiben (Seite wird verlassen, vor dem Sync) */
+function fluss() {
+  const ids = [...warte.keys()]; ids.forEach(id => clearTimeout(warte.get(id))); warte.clear();
+  return Promise.all(ids.map(id => docs.find(d => d.id === id)).filter(Boolean).map(speichereSofort));
+}
+addEventListener("pagehide", fluss);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") fluss(); });
 function speichere(d) {
   clearTimeout(warte.get(d.id));
   warte.set(d.id, setTimeout(() => { warte.delete(d.id); speichereSofort(d); }, 300));
@@ -69,7 +89,7 @@ const htmlZuText = h => AB.ausHtml(h);
 const aktuell = () => docs.find(d => d.id === aktuellId) || docs[0];
 
 return {
-  init, leer,
+  init, leer, fluss,
   liste: () => docs,
   aktuell,
   holen: id => docs.find(d => d.id === id),
@@ -78,19 +98,20 @@ return {
   speichere,
   /* eigene Vorlagen (art "blatt") und Bausteine (art "baustein") */
   eigene: art => eigene.filter(e => !art || e.art === art),
-  async eigenesSpeichern(e) { e.id ||= uid(); e.erstellt ||= Date.now(); eigene = eigene.filter(x => x.id !== e.id).concat(e); if (db) await tx("readwrite", s => s.put(e), EIG).catch(() => {}); else lsSet("abEigene", eigene); return e; },
+  async eigenesSpeichern(e) { e.id ||= uid(); e.erstellt ||= Date.now(); eigene = eigene.filter(x => x.id !== e.id).concat(e); if (db) await schreiben("eigen:" + e.id, EIG, () => eigene.find(x => x.id === e.id)); else lsSet("abEigene", eigene); return e; },
   async eigenesLoeschen(id) { eigene = eigene.filter(x => x.id !== id); if (db) await tx("readwrite", s => s.delete(id), EIG).catch(() => {}); else lsSet("abEigene", eigene); },
   /* gelöschtes Blatt zurückholen, mit altem Datum */
   async zurueck(d) {
     if (docs.some(x => x.id === d.id)) return;
     docs.push(d); docs.sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
-    if (db) await tx("readwrite", s => s.put(d)).catch(() => {}); else lsSet("abNotfall", docs);
+    if (db) { if (await schreiben("blatt:" + d.id, ST, () => docs.find(x => x.id === d.id))) stand.set(d.id, d.geaendert); } else lsSet("abNotfall", docs);
   },
   /* Vorschau der ersten Seite: { k: Stand (geaendert), svg } oder null */
   vorschau: id => vTx("readonly", s => s.get(id)),
   /* neu erzeugen (braucht den Blatt-Kern: Portal.blattKern()) */
   vorschauErzeugen: d => window.AB?.layout ? vorschauMerken(d) : Promise.resolve(null),
   async loesche(id) {
+    clearTimeout(warte.get(id)); warte.delete(id); stand.delete(id); window.Speicherwache?.ok("blatt:" + id);
     docs = docs.filter(d => d.id !== id);
     vTx("readwrite", s => s.delete(id));
     if (db) await tx("readwrite", s => s.delete(id)).catch(() => {}); else lsSet("abNotfall", docs);

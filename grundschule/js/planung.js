@@ -36,7 +36,9 @@
   const LSE = "gsp.einheiten";
   let E; try { E = JSON.parse(localStorage.getItem(LSE)) || []; } catch { E = []; }
   let speicherT = 0;
-  const allesSichern = () => { try { localStorage.setItem(LS, JSON.stringify(P)); localStorage.setItem(LSE, JSON.stringify(E)); } catch { } };
+  /* Ablage: schreibt nur Geändertes und mischt, was ein anderes Fenster inzwischen gespeichert hat (gemeinsam/zusammen.js) */
+  const ablP = Zusammen.ablage(LS, () => P), ablE = Zusammen.ablage(LSE, () => E);
+  const allesSichern = () => { clearTimeout(speicherT); ablP.sichern(); ablE.sichern(); };
   const speichern = () => { clearTimeout(speicherT); speicherT = setTimeout(allesSichern, 250); };
   addEventListener("pagehide", allesSichern);
   let LIT = null; // daten/planung-literatur.json (GUS-Reflexionsfragen, Kahlert-Module, Klafki)
@@ -104,9 +106,12 @@
         e.preventDefault();
         const kn = w.closest(".pl-karte-k"); if (kn.classList.contains("frage")) {
           const id = w.dataset.weg;
-          if (E.some(x => x.id === id)) { E = E.filter(x => x.id !== id); P.forEach(p => { if (p.einheit === id) p.einheit = ""; }); }
+          const wegE = E.find(x => x.id === id), wegP = wegE ? null : fuer(id);
+          Papierkorb.hinein(wegE ? "einheit" : "stunde", (wegE || wegP).titel || themaVon(wegE || wegP)?.titel, { e: wegE || wegP }).then(da => { if (!da) return;
+          if (wegE) { E = E.filter(x => x.id !== id); P.forEach(p => { if (p.einheit === id) p.einheit = ""; }); }
           else { P = P.filter(p => p.id !== id); E.forEach(x => { x.stunden = (x.stunden || []).filter(s => s !== id); }); }
-          speichern(); uebersicht(el); return;
+          speichern(); uebersicht(el); });
+          return;
         }
         kn.classList.add("frage"); w.dataset.tip = "Wirklich löschen?"; setTimeout(() => kn.classList.remove("frage"), 3000);
       }
