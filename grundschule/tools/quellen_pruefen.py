@@ -48,6 +48,14 @@ for p in sorted((ROOT / "lehrplaene").glob("*.md")):
         if not re.search(rf"^{k}: \S", kopf, re.M):
             fehler.append(f"lehrplaene/{p.name}: Kopfzeile „{k}:“ fehlt")
 
+# Jede Sachinfo braucht mindestens einen Beleg oder die Marke „ohne Beleg“ (Stand 21.12.2026: alle 206 Themen erfüllt)
+for p in sorted((ROOT / "inhalte").glob("*/*.md")):
+    if p.parent.name in ("arten", "klassenleben"):
+        continue
+    m = re.search(r"^## Sachinfo.*?\n(.*?)(?=^## |\Z)", p.read_text(encoding="utf-8"), re.S | re.M)
+    if m and "[[" not in re.sub(r"\[\[(art|mat) [^\]]*\]\]", "", m[1]):
+        fehler.append(f"{p.parent.name}/{p.name}: Sachinfo ganz ohne Beleg und ohne Marke [[ohne Beleg]]")
+
 r = subprocess.run(["node", str(ROOT / "tools" / "test" / "apa_test.js")], capture_output=True, text=True)
 if r.returncode:
     fehler.append("APA-Tests (tools/test/apa_test.js) schlagen fehl:\n" + r.stderr[-800:])

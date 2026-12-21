@@ -6,20 +6,23 @@ kurz: Landkreise, Städte, Harz, Elbe, Börde und Welterbe in Sachsen-Anhalt.
 laender: lsa
 lehrplan: lsa-s34-bundesland, lsa-s34-region, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-lsa.svg
+buch: lsast 1 | lsakk 1 | lpslsa26 24
 schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, Harz, Brocken, Elbe, Saale, Bode, Börde, Altmark, Nationalpark Harz, Biosphärenreservat Mittelelbe, Himmelsscheibe von Nebra, Bauhaus, Landkreise
 ---
 ## Sachinfo
 ### Sachsen-Anhalt im Überblick
-**Sachsen-Anhalt** hat rund **2,1 Millionen Einwohner**. **Landeshauptstadt** ist **Magdeburg** an der Elbe; größte Stadt ist **Halle (Saale)**, beide sind etwa gleich groß. Weitere Städte: Dessau-Roßlau, Wittenberg, Stendal, Halberstadt, Quedlinburg, Naumburg, Merseburg. Nachbarländer: Niedersachsen, Brandenburg, Sachsen, Thüringen.
+**Sachsen-Anhalt** hat rund **2,1 Millionen Einwohner**. **Landeshauptstadt** und größte Stadt ist **Magdeburg** (rund 243 000), danach folgen **Halle (Saale)** (rund 225 000) und Dessau-Roßlau (rund 75 000). [[lsast 1]]
 
-### Landschaft (Naturraumgliederung)
+Magdeburg liegt an der Elbe. Weitere Städte: Wittenberg, Stendal, Halberstadt, Quedlinburg, Naumburg, Merseburg. Nachbarländer: Niedersachsen, Brandenburg, Sachsen, Thüringen. [[ohne Beleg]]
+
+### Landschaft (Naturraumgliederung) [[ohne Beleg]]
 - **Norden:** Tiefland, Altmark (flach, Wälder, Elbniederung)
 - **Mitte:** Magdeburger Börde mit sehr fruchtbaren Böden (Weizen, Zuckerrüben), Elbe
 - **Süden und Westen:** Harz mit dem **Brocken** (1 141 m, höchster Berg), Hügelland mit dem Saale-Unstrut-Gebiet (Weinbau), Fläming
 - **Flüsse:** Elbe, Saale, Mulde, Unstrut, Bode, Havel
 - **Seen:** Süßer und Salziger See, Goitzsche
 
-### Natur und Kultur
+### Natur und Kultur [[ohne Beleg]]
 - **Nationalpark Harz** (Luchs, Brockenbahn) und **Biosphärenreservat Mittelelbe** (Elbebiber, Auenwälder)
 - **Gartenreich Dessau-Wörlitz**
 - **UNESCO-Welterbe:** Quedlinburg, Naumburger Dom, Bauhaus in Dessau, Lutherstätten in Wittenberg und Eisleben
@@ -27,12 +30,16 @@ schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, 
 - Magdeburger Dom, Burg Falkenstein, Hexentanzplatz und Bodetal bei Thale
 
 ### Wappen und Politik
-Das Landeswappen vereint Zeichen der früheren Landesteile, u. a. Adler und den **Bären von Anhalt**; die Landesflagge ist **gelb-schwarz**. Sachsen-Anhalt hat **11 Landkreise** und **3 kreisfreie Städte** (Magdeburg, Halle, Dessau-Roßlau). Der **Landtag** sitzt in Magdeburg. „**Land der Frühaufsteher**“ ist ein bekannter Slogan.
+Das Landeswappen vereint Zeichen der früheren Landesteile, u. a. Adler und den **Bären von Anhalt**; die Landesflagge ist **gelb-schwarz**. [[ohne Beleg]]
+
+Sachsen-Anhalt hat **11 Landkreise** und **3 kreisfreie Städte** (Magdeburg, Halle, Dessau-Roßlau). [[lsakk 1]]
+
+Der **Landtag** sitzt in Magdeburg. „**Land der Frühaufsteher**“ ist ein bekannter Slogan. [[ohne Beleg]]
 
 ### Geschichte
-Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser Otto I., Magdeburg).
+Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser Otto I., Magdeburg). [[ohne Beleg]]
 
-> Der Lehrplan Sachsen-Anhalt nennt ausdrücklich Landkreise, Kreisstädte, Magdeburg, Harz, Nationalpark Harz und Biosphärenreservat Mittelelbe.
+> Der Lehrplan Sachsen-Anhalt nennt ausdrücklich Landkreise, Kreisstädte, Magdeburg, Harz, Nationalpark Harz und Biosphärenreservat Mittelelbe. [[lpslsa26 24]]
 
 ## Bilder
 ![Sachsen-Anhalt mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-lsa.svg)
@@ -66,7 +73,7 @@ Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser 
 - die Landeshauptstadt: Sitz der Landesregierung; in Sachsen-Anhalt ist es Magdeburg [[ohne Beleg]]
 - der Landkreis: Verwaltungseinheit; Sachsen-Anhalt hat 11 Landkreise [[ohne Beleg]]
 - die Kreisstadt: Hauptort eines Landkreises [[ohne Beleg]]
-- die kreisfreie Stadt: Stadt ohne Landkreis; in Sachsen-Anhalt Magdeburg, Halle und Dessau-Roßlau [[ohne Beleg]]
+- die kreisfreie Stadt: Stadt ohne Landkreis; in Sachsen-Anhalt Magdeburg, Halle und Dessau-Roßlau [[lsakk 1]]
 - der Landtag: Parlament des Landes; er sitzt in Magdeburg [[ohne Beleg]]
 - das Landeswappen: vereint Zeichen der früheren Landesteile, u. a. Adler und den Bären von Anhalt [[ohne Beleg]]
 ### Landschaft

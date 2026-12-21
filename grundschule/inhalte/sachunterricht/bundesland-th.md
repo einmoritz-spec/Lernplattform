@@ -6,20 +6,26 @@ kurz: Das grüne Herz Deutschlands: Landkreise, Städte, Flüsse, Thüringer Wal
 laender: th
 lehrplan: th26-s-15, th26-s-17, th15-s-18, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-th.svg
+buch: thheu21 1 | thjb23 1 | thwap 1 | lpsth26 1
 schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
 ---
 ## Sachinfo
 ### Thüringen im Überblick
-**Thüringen** liegt in der **Mitte Deutschlands** und wird wegen seiner Lage und seiner vielen Wälder das **„grüne Herz Deutschlands“** genannt. Es hat rund **2,1 Millionen Einwohner**. **Landeshauptstadt** ist **Erfurt**. Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenburg. Nachbarn: Niedersachsen, Sachsen-Anhalt, Sachsen, Bayern, Hessen.
+**Thüringen** liegt in der **Mitte Deutschlands** und wird wegen seiner Lage und seiner vielen Wälder das **„grüne Herz Deutschlands“** genannt. [[ohne Beleg]]
+
+Es hat rund **2,1 Millionen Einwohner**. **Landeshauptstadt** ist **Erfurt**. [[thheu21 1]]
+
+Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenburg. Nachbarn: Niedersachsen, Sachsen-Anhalt, Sachsen, Bayern, Hessen. [[ohne Beleg]]
 
 ### Landschaft
-- **Thüringer Wald** mit dem **Rennsteig** (berühmter Kammweg und Wanderweg) und dem **Großen Beerberg** (983 m, höchster Berg)
-- Thüringer Schiefergebirge, Rhön, Südharz, Kyffhäuser, Hainich, Saaletal
-- **Thüringer Becken** mit fruchtbaren Böden
-- **Flüsse:** Saale, Werra, Unstrut, Ilm, Gera, Weiße Elster
-- **Stauseen:** Bleiloch, Hohenwarte (Saalekaskade)
+- **Thüringer Wald** mit dem **Rennsteig** (berühmter Kammweg und Wanderweg) [[ohne Beleg]]
+- **Höchster Berg:** Großer Beerberg (983 m) bei Suhl [[thjb23 1]]
+- Thüringer Schiefergebirge, Rhön, Südharz, Kyffhäuser, Hainich, Saaletal [[ohne Beleg]]
+- **Thüringer Becken** mit fruchtbaren Böden [[ohne Beleg]]
+- **Flüsse:** Saale, Werra, Unstrut, Ilm, Gera, Weiße Elster [[ohne Beleg]]
+- **Stauseen:** Bleiloch, Hohenwarte (Saalekaskade) [[ohne Beleg]]
 
-### Natur und Kultur
+### Natur und Kultur [[ohne Beleg]]
 - **Nationalpark Hainich** (alte Buchenwälder, UNESCO-Weltnaturerbe) mit Baumkronenpfad
 - **Wartburg** bei Eisenach (UNESCO): Luther übersetzte hier das Neue Testament
 - **Weimar:** Stadt von Goethe und Schiller, Gründungsort des **Bauhauses**; Zwiebelmarkt
@@ -30,15 +36,17 @@ schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, 
 - **Typisch thüringisch:** Thüringer Klöße und Rostbratwurst, Volksfeste und Weihnachtsmärkte
 
 ### Wappen und Politik
-Wappen: ein rot-weiß gestreifter **Löwe** auf blauem Grund, umgeben von **acht silbernen Sternen** (je Stern ein früheres Gebiet). Thüringen hat **17 Landkreise** und **5 kreisfreie Städte** (Erfurt, Gera, Jena, Suhl, Weimar; Eisenach gehört seit 2021 zum Wartburgkreis). Der **Landtag** sitzt in Erfurt.
+Wappen: ein goldgekrönter, rot-silbern gestreifter **Löwe** auf blauem Grund, umgeben von **acht silbernen Sternen**. Der achte Stern steht für die ehemals preußischen Gebiete, z. B. Erfurt und Schmalkalden. [[thwap 1]]
 
-### Geschichte
+Thüringen hat **17 Landkreise** [[thheu21 1]] und **5 kreisfreie Städte** (Erfurt, Gera, Jena, Suhl, Weimar; Eisenach gehört seit 2021 zum Wartburgkreis). Der **Landtag** sitzt in Erfurt. [[ohne Beleg]]
+
+### Geschichte [[ohne Beleg]]
 Wiedervereinigung 1990: Thüringen wird neu gegründet. Davor: Teil der **DDR** (Bezirke Erfurt, Gera, Suhl).
 
 ### Erinnern
-Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben altersgerecht Erinnerungskultur, möglichst im Gespräch und mit Begleitung.
+Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben altersgerecht Erinnerungskultur, möglichst im Gespräch und mit Begleitung. [[ohne Beleg]]
 
-> In Thüringen heißt das Fach „Heimat- und Sachkunde“ – Heimat ist ausdrücklich Lehrplanthema.
+> In Thüringen heißt das Fach „Heimat- und Sachkunde“ – Heimat ist ausdrücklich Lehrplanthema. [[lpsth26 1]]
 
 ## Bilder
 ![Thüringen mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-th.svg)

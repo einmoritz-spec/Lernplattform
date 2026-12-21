@@ -5,32 +5,35 @@ klassen: 1, 2
 kurz: Als Fußgänger sicher unterwegs: Ampel, Zebrastreifen, Sichtbarkeit und Verkehrszeichen.
 lehrplan: lsa-s12-umgebung, lsa-s12-verkehr, he-s-raum, th26-s-19, th15-s-17, pr-mob, pr-geo-dah2, pr-geo-dah3, pr-ls-geo12, pr-ls-mob, pr-geo-dah1
 bild: sachunterricht/ampel.svg
+buch: dvrkv 1 | vmsfg 1 | dvrsw 1 | dguvsw 1 | stvo13 1
 schlagworte: Schulweg, Verkehrserziehung, Fußgänger, Ampel, Zebrastreifen, Bordsteinkante, links rechts links, Sichtbarkeit, Reflektoren, Verkehrszeichen, Schulbus, Bahnübergang, Ablenkung, Handy
 ---
 ## Sachinfo
-Kinder im Grundschulalter können Geschwindigkeiten und Entfernungen noch nicht sicher einschätzen, ihr Blickfeld ist eingeschränkt, und sie lassen sich leicht ablenken. Deshalb wird der **Schulweg** vorher **mehrfach geübt** – am besten vor Ort mit den Eltern. Sie sollten den sichersten, nicht den kürzesten Weg wählen. Kinder lernen: **Anhalten, Schauen, Hören, Gehen.**
+Geschwindigkeiten können Kinder erst mit etwa zehn bis zwölf Jahren schätzen, und bis etwa 14 Jahre können sie ihre Aufmerksamkeit nicht auf zwei Dinge zugleich richten. [[dvrkv 1]] Jüngere Kinder haben außerdem ein engeres Blickfeld als Erwachsene und sehen seitlich herankommende Fahrzeuge später. [[vmsfg 1]] Deshalb wird der **Schulweg** vorher **mit den Eltern zu Fuß geübt**, bis das Kind ihn sicher allein schafft. [[dvrsw 1]] Sie sollten den sichersten, nicht unbedingt den kürzesten Weg wählen. [[dguvsw 1]]
+
+Kinder lernen: **Anhalten, Schauen, Hören, Gehen.** [[ohne Beleg]]
 
 ### Regeln für Fußgänger
-- Auf dem **Gehweg** gehen, möglichst weit von der Fahrbahn entfernt; gibt es keinen Gehweg, links am Straßenrand gehen
-- An der **Bordsteinkante** stehen bleiben und **links – rechts – links** schauen, bevor man die Straße überquert
-- **Ampel:** bei Grün gehen, auch dann nach links und rechts schauen
-- **Zebrastreifen:** warten, Blickkontakt zum Fahrer
-- **Ohne Ampel:** an einer übersichtlichen Stelle queren; zwischen parkenden Autos nicht hervortreten
-- Am **Bahnübergang** bei Blinklicht und geschlossener Schranke warten
+- Auf dem **Gehweg** gehen. Fehlen Gehweg und Seitenstreifen: innerorts am rechten oder linken Rand, außerorts am linken Rand gehen [[stvo13 1]]
+- An der **Bordsteinkante** stehen bleiben und **links – rechts – links** schauen, bevor man die Straße überquert [[ohne Beleg]]
+- **Ampel:** bei Grün gehen, auch dann nach links und rechts schauen [[ohne Beleg]]
+- **Zebrastreifen:** warten, Blickkontakt zum Fahrer [[ohne Beleg]]
+- **Ohne Ampel:** nur dort queren, wo die Straße gut einsehbar ist [[dvrsw 1]]; nicht zwischen parkenden Autos hervortreten [[ohne Beleg]]
+- Am **Bahnübergang** bei rotem Blinklicht, geschlossener Schranke oder nahendem Zug vor dem Andreaskreuz warten [[stvo13 1]]
 
 ### Sichtbarkeit
-**Helle Kleidung, Reflektoren, Warnweste**, Leuchtstreifen am Ranzen. Dunkle Kleidung ist schlecht sichtbar: Kinder in dunkler Kleidung sieht ein Autofahrer nachts erst aus ca. 25 m, mit Reflektoren aus über 100 m.
+**Helle, auffallende Kleidung** und in der dunklen Jahreszeit **Reflektoren** an Kleidung und Schultasche sorgen dafür, dass Kinder rechtzeitig gesehen werden. [[dguvsw 1]]
 
-### Toter Winkel
+### Toter Winkel [[ohne Beleg]]
 Lkw-Fahrer können Kinder neben und vor dem Fahrzeug nicht sehen. **Nie** direkt neben einem abbiegenden Lkw stehen, **Abstand halten**.
 
-### Ablenkung
-Handy, Kopfhörer, Spielen und Reden lenken ab – im Straßenverkehr ist das gefährlich: Handy und Kopfhörer wegstecken. Kinder sind noch **keine fertigen Verkehrsteilnehmer**: Sie können Sichtverhältnisse und Geschwindigkeiten schwer einschätzen.
+### Ablenkung [[ohne Beleg]]
+Handy, Kopfhörer, Spielen und Reden lenken ab – im Straßenverkehr ist das gefährlich: Handy und Kopfhörer wegstecken.
 
 ### Elterntaxi
-Viele Eltern fahren ihre Kinder mit dem Auto, das **erzeugt Chaos** vor Schule. Besser: **Laufbus**, **Haltestellen** in Entfernung, Fahrgemeinschaften.
+Viele Eltern fahren ihre Kinder mit dem Auto, das sorgt für **Gedränge** vor der Schule. Besser: **Laufbus**, **Haltestellen** in Entfernung, Fahrgemeinschaften. [[ohne Beleg]]
 
-> Der kürzeste Weg ist nicht immer der sicherste. Ein Schulwegplan zeigt sichere Übergänge.
+> Der kürzeste Weg ist nicht immer der sicherste. Ein Schulwegplan zeigt sichere Übergänge. [[dguvsw 1]]
 
 ## Typische Fehler
 - Über die Straße rennen.
@@ -81,7 +84,7 @@ Im abgedunkelten Raum mit Taschenlampe verschiedene Stoffe (dunkel, hell, Reflek
 - der Zebrastreifen: warten, Blickkontakt zum Fahrer [[ohne Beleg]]
 - der Bahnübergang: bei Blinklicht und geschlossener Schranke warten [[ohne Beleg]]
 ### Sichtbarkeit und Gefahren
-- der Reflektor: Mit Reflektoren sieht ein Autofahrer Kinder nachts aus über 100 m, in dunkler Kleidung erst aus ca. 25 m [[ohne Beleg]]
+- der Reflektor: an Kleidung und Schultasche; damit werden Kinder in der dunklen Jahreszeit rechtzeitig gesehen [[dguvsw 1]]
 - die Warnweste: macht Kinder sichtbar, ebenso helle Kleidung und Leuchtstreifen am Ranzen [[ohne Beleg]]
 - der tote Winkel: Lkw-Fahrer können Kinder neben und vor dem Fahrzeug nicht sehen; nie direkt neben einem abbiegenden Lkw stehen [[ohne Beleg]]
 - die Ablenkung: Handy, Kopfhörer, Spielen und Reden lenken im Straßenverkehr gefährlich ab [[ohne Beleg]]

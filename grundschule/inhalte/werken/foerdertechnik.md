@@ -5,23 +5,28 @@ klassen: 3, 4
 kurz: Fördermittel, feste Rolle und Seilwinde, Kran und Bauaufzug bauen, Lasten mit einer Sperrvorrichtung sichern.
 lehrplan: th26-we-10, th26-we-11, th26-we-12, th10-we-21, th10-we-22, th10-we-23, th10-we-24, pr-te-tb2, pr-te-dah2
 bild: werken/kran.svg
+buch: lpwe10 22, 23, 24 | leisr 1 | leigr 1
 laender: th
 schlagworte: Fördertechnik, Fördermittel, Kran, Turmdrehkran, Ausleger, Gegengewicht, Laufkatze, Haken, Seil, Rolle, Umlenkrolle, Seilwinde, Kurbel, Trommel, Bauaufzug, Seilbahn, Sperrrad, Sperrklinke, Sperrvorrichtung, Baustelle, Sicherheit, Flaschenzug
 ---
 ## Sachinfo
 ### Fördermittel
-**Fördermittel** heben, senken, schwenken oder befördern Lasten und Personen in einem begrenzten Bereich: **Kran**, **Seilwinde**, **Bauaufzug**, **Aufzug**, **Seilbahn**, Förderband, Rolltreppe, Gabelstapler. Kinder kennen sie von Baustellen, aus dem Kaufhaus oder dem Skiurlaub.
+**Fördermittel** heben, senken und schwenken Lasten oder transportieren Personen und Güter in einem begrenzten Bereich. [[lpwe10 22]] Als Modelle nennt der Lehrplan 2010 Seilwinde, Bauaufzug, Kran und Seilbahn. [[lpwe10 23]]
+
+Beispiele: **Kran**, **Seilwinde**, **Bauaufzug**, **Aufzug**, **Seilbahn**, Förderband, Rolltreppe, Gabelstapler. Kinder kennen sie von Baustellen, aus dem Kaufhaus oder dem Skiurlaub. [[ohne Beleg]]
 
 ### Rolle und Seil
-Eine **Rolle** ist ein Rad mit einer Rille, in der ein Seil läuft. Eine **feste Rolle** (Umlenkrolle) **ändert die Richtung der Kraft**: Man zieht nach unten, die Last geht nach oben – das ist bequemer, die Kraft bleibt aber gleich groß. Kombiniert man feste und **lose** Rollen zu einem **Flaschenzug**, braucht man weniger Kraft, muss aber mehr Seil ziehen (für Interessierte). Damit das Seil nicht herausspringt, muss es **in der Rille** geführt und **gespannt** sein.
+Eine **Rolle** ist ein Rad mit einer Rille, in der ein Seil läuft. Eine **feste Rolle** (Umlenkrolle) **ändert die Richtung der Kraft**. [[lpwe10 22]] Man zieht nach unten, die Last geht nach oben – das ist bequemer, die Kraft bleibt aber gleich groß. Kombiniert man feste und **lose** Rollen zu einem **Flaschenzug**, braucht man weniger Kraft – bei einer losen und einer festen Rolle nur die Hälfte [[leisr 1]] –, muss aber mehr Seil ziehen. [[leigr 1]] Damit das Seil nicht herausspringt, muss es **in der Rille** geführt und **gespannt** sein. [[ohne Beleg]]
 
-### Seilwinde
+### Seilwinde [[ohne Beleg]]
 Eine **Seilwinde** besteht aus einer **Trommel** (Walze) und einer **Kurbel**. Dreht man die Kurbel, wickelt sich das Seil auf die Trommel und die Last wird gehoben. Je länger die Kurbel, desto leichter lässt sie sich drehen.
 
 ### Sperrvorrichtung
-Lässt man die Kurbel los, würde die Last wieder herunterfallen. Eine **Sperrvorrichtung** verhindert das: Ein **Sperrrad** (Zahnrad mit schrägen Zähnen) sitzt auf der Trommelachse, eine **Sperrklinke** greift in die Zähne. In Hubrichtung rutscht die Klinke über die Zähne („Klack-Klack“), in Gegenrichtung blockiert sie. Zum Absenken wird die Klinke angehoben und die Kurbel festgehalten.
+Lässt man die Kurbel los, würde die Last wieder herunterfallen. Eine **Sperrvorrichtung** sichert die Last. [[lpwe10 23]]
 
-### Der Kran
+Ein **Sperrrad** (Zahnrad mit schrägen Zähnen) sitzt auf der Trommelachse, eine **Sperrklinke** greift in die Zähne. In Hubrichtung rutscht die Klinke über die Zähne („Klack-Klack“), in Gegenrichtung blockiert sie. Zum Absenken wird die Klinke angehoben und die Kurbel festgehalten. [[ohne Beleg]]
+
+### Der Kran [[ohne Beleg]]
 | Baugruppe | Aufgabe |
 |---|---|
 | **Unterbau / Fundament** | steht fest, trägt alles |
@@ -34,9 +39,11 @@ Lässt man die Kurbel los, würde die Last wieder herunterfallen. Eine **Sperrvo
 | **Winde** | wickelt das Seil auf |
 
 ### Sicherheit auf Baustellen
-Baustellen sind keine Spielplätze: nie betreten, **nie unter schwebende Lasten** treten, Absperrungen beachten. Auf Baustellen tragen Arbeiter Helm und Sicherheitsschuhe. Kranführer/in, Maurer/in, Bauarbeiter/in sind Berufe auf der Baustelle (BO).
+Kinder kennen die vielfältigen Gefahren an Kranen und anderen Fördermitteln und richten ihr Verhalten auf Bauplätzen danach aus. [[lpwe10 24]]
 
-### Geschichte
+Baustellen sind keine Spielplätze: nie betreten, **nie unter schwebende Lasten** treten, Absperrungen beachten. Auf Baustellen tragen Arbeiter Helm und Sicherheitsschuhe. Kranführer/in, Maurer/in, Bauarbeiter/in sind Berufe auf der Baustelle (BO). [[ohne Beleg]]
+
+### Geschichte [[ohne Beleg]]
 Schon in der Antike hoben Menschen Lasten mit Seilen und Rollen; die Römer bauten Kräne mit Flaschenzügen, die von Menschen in großen **Treträdern** angetrieben wurden. Im Mittelalter halfen Tretradkräne beim Bau von Domen und Burgen (KB).
 
 ## Typische Fehler

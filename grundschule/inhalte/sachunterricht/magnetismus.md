@@ -5,26 +5,26 @@ klassen: 1, 2
 kurz: Was zieht ein Magnet an? Nord- und Südpol, Magnetkraft durch Stoffe, Kompass.
 lehrplan: lsa-s34-energie, he-s-natur, he-s-technik, th26-s-8, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3
 bild: sachunterricht/magnet.svg
-buch: hart13 9–12
+buch: hart13 9–12 | leiin 1 | leipm 1 | leimf 1 | leiem 1 | leiel 1
 schlagworte: Magnet, magnetisch, Eisen, Nordpol, Südpol, anziehen, abstoßen, Magnetfeld, Kompass, Stabmagnet, Hufeisenmagnet
 ---
 ## Sachinfo
 ### Magnete und ihre Kräfte
-Magnete ziehen **Eisen, Stahl, Nickel und Kobalt** an. Andere Stoffe (Holz, Papier, Kunststoff) und auch andere Metalle wie Aluminium, Kupfer, Gold oder Silber werden **nicht** angezogen – nicht jedes Metall ist magnetisch. Magnete haben zwei **Pole**: **Nordpol** und **Südpol**. **Gleiche Pole stoßen sich ab, ungleiche ziehen sich an.** Die Kraft ist an den Polen am stärksten.
+Magnete ziehen **Eisen, Nickel und Kobalt** an und Gegenstände, die diese Stoffe enthalten, z. B. Stahl. [[leiin 1]] Magnete haben zwei **Pole**: **Nordpol** und **Südpol**. **Gleiche Pole stoßen sich ab, ungleiche ziehen sich an.** [[leipm 1]]
 
-### Magnetkraft wirkt durch Stoffe
+Andere Stoffe (Holz, Papier, Kunststoff) und auch andere Metalle wie Aluminium, Kupfer, Gold oder Silber werden **nicht** angezogen – nicht jedes Metall ist magnetisch. Die Kraft ist an den Polen am stärksten. [[ohne Beleg]]
+
+### Magnetkraft wirkt durch Stoffe [[ohne Beleg]]
 Die Magnetkraft wirkt **durch Papier, Holz, Glas, Wasser und Kunststoff** hindurch, nimmt aber mit dem **Abstand** und der Dicke der Schicht ab; dünne Stoffe lassen sie fast ungemindert durch. Das wird in **Spielen und Technik** genutzt (Magnetlabyrinth, Magnetverschlüsse, Kühlschrankmagnete).
 
 ### Erde und Kompass
-Die **Erde** ist wie ein riesiger Magnet. Die **Kompassnadel** richtet sich nach dem **Magnetfeld der Erde** aus und zeigt nach Norden. Das ist für die Orientierung wichtig (siehe Kompass).
+Die **Erde** ist wie ein riesiger Magnet. Die **Kompassnadel** richtet sich nach dem **Magnetfeld der Erde** aus und zeigt nach Norden. [[leimf 1]] Mehr dazu: [Kompass](#/thema/sachunterricht/kompass).
 
 ### Magnetisieren
-Eisenstücke (Nähnadel, Nagel, Büroklammer) kann man **magnetisieren**, indem man sie mehrfach in **eine Richtung** über einen Magneten streicht. Hitze oder Schläge können den Magnetismus schwächen. **Elektromagnete** entstehen mit Strom und Eisenkern.
+Eisenstücke (Nähnadel, Nagel, Büroklammer) kann man **magnetisieren**, indem man sie mehrfach in **eine Richtung** mit einem Magneten bestreicht. Hitze und Erschütterung schwächen den Magnetismus wieder. [[leiem 1]] **Elektromagnete** sind Spulen, durch die Strom fließt; ein Eisenkern verstärkt ihre Wirkung deutlich, ohne Strom verschwindet sie fast ganz. [[leiel 1]]
 
-### Magnete im Alltag
-Kompass, Lautsprecher, Kühlschrank, Türschließer, Schrottplatz-Kran, Magnetschwebebahn. **Vorsicht:** Magnete von **Handys, Kreditkarten, Herzschrittmachern** fernhalten; kleine Magnete nicht verschlucken (Verletzungsgefahr).
-
-> Magnete von Handys, Bankkarten und Computern fernhalten.
+### Magnete im Alltag [[ohne Beleg]]
+Kompass, Lautsprecher, Kühlschrank, Türschließer, Schrottplatz-Kran, Magnetschwebebahn. **Vorsicht:** Magnete von **Bankkarten, Computern und Herzschrittmachern** fernhalten; kleine Magnete nie in den Mund nehmen – verschluckt sind sie gefährlich.
 
 ## Typische Fehler
 - „Magnete ziehen alle Metalle an.“

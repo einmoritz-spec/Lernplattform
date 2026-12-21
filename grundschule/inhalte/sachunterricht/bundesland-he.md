@@ -6,31 +6,36 @@ kurz: Landkreise, Städte, Flüsse, Mittelgebirge und Besonderheiten Hessens.
 laender: he
 lehrplan: he-s-raum, he-s-zeit, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-he.svg
+buch: khp26 1 | hlt24 1 | tihe20 1 | rpks 1
 schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn, Fulda, Rhön, Wasserkuppe, Vogelsberg, Taunus, Odenwald, Nationalpark Kellerwald-Edersee, Grube Messel, Brüder Grimm, Landkreise
 ---
 ## Sachinfo
 ### Hessen im Überblick
-**Hessen** liegt in der **Mitte Deutschlands** und hat rund **6,3 Millionen Einwohner**. **Landeshauptstadt** ist **Wiesbaden**; die größte Stadt ist **Frankfurt am Main** mit Banken, Börse, Messe und dem größten Flughafen Deutschlands. Weitere Städte: Kassel, Darmstadt, Offenbach, Gießen, Marburg, Fulda. Hessen ist in **drei Regierungsbezirke** (Darmstadt, Gießen, Kassel) gegliedert. Nachbarländer: Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Baden-Württemberg, Bayern, Thüringen.
+**Hessen** liegt in der **Mitte Deutschlands** und hat rund **6,3 Millionen Einwohner**. Nachbarländer sind Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Baden-Württemberg, Bayern und Thüringen. [[khp26 1]] Hessen ist in **drei Regierungsbezirke** (Darmstadt, Gießen, Kassel) gegliedert. [[hlt24 1]]
+
+**Landeshauptstadt** ist **Wiesbaden**; die größte Stadt ist **Frankfurt am Main** mit Banken, Börse, Messe und dem größten Flughafen Deutschlands. Weitere Städte: Kassel, Darmstadt, Offenbach, Gießen, Marburg, Fulda. [[ohne Beleg]]
 
 ### Landschaften und Flüsse
-- **Mittelgebirge:** Rhön, Vogelsberg, Taunus, Spessart, Odenwald, Westerwald, Knüll, Kellerwald
-- **Höchster Berg:** Wasserkuppe (950 m) in der Rhön
-- **Ebenen:** Wetterau, Hessisches Ried
-- **Flüsse:** Main, Rhein, Fulda, Werra, Lahn, Eder, Kinzig
-- **Besonderes:** Rheingau mit Weinbau, Edersee als großer Stausee
+- **Mittelgebirge:** Rhön, Taunus, Vogelsberg [[tihe20 1]], dazu Spessart, Odenwald, Westerwald, Knüll, Kellerwald [[ohne Beleg]]
+- **Höchster Berg:** Wasserkuppe (950 m) in der Rhön [[tihe20 1]]
+- **Ebenen:** Wetterau, Hessisches Ried [[ohne Beleg]]
+- **Flüsse:** Rhein, Main, Weser, Neckar, Fulda, Werra, Lahn, Eder, Diemel, Schwalm [[tihe20 1]]
+- **Besonderes:** Edersee [[tihe20 1]], Rheingau mit Weinbau [[ohne Beleg]]
 
 ### Natur und Kultur
-- **Nationalpark Kellerwald-Edersee** (alte Buchenwälder, UNESCO-Weltnaturerbe)
-- **UNESCO-Welterbe:** Bergpark Wilhelmshöhe in Kassel, Kloster Lorsch, Oberes Mittelrheintal, **Grube Messel** bei Darmstadt (Fossilien)
-- **Römerkastell Saalburg** am Limes
-- **Brüder Grimm:** lebten in Hanau, Kassel und Marburg (Deutsche Märchenstraße, Grimmwelt in Kassel)
-- **Goethe** stammt aus Frankfurt
-- **Typisch hessisch:** Apfelwein, Grüne Soße, Handkäs mit Musik
+- **Nationalpark Kellerwald-Edersee** (alte Buchenwälder, UNESCO-Weltnaturerbe) [[ohne Beleg]]
+- **UNESCO-Welterbe:** Bergpark in Kassel mit Herkules und Löwenburg (seit 2013) [[rpks 1]], Kloster Lorsch, Oberes Mittelrheintal, **Grube Messel** bei Darmstadt (Fossilien) [[ohne Beleg]]
+- **Römerkastell Saalburg** am Limes [[ohne Beleg]]
+- **Brüder Grimm:** lebten in Hanau, Kassel und Marburg (Deutsche Märchenstraße, Grimmwelt in Kassel) [[ohne Beleg]]
+- **Goethe** stammt aus Frankfurt [[ohne Beleg]]
+- **Typisch hessisch:** Apfelwein, Grüne Soße, Handkäs mit Musik [[ohne Beleg]]
 
 ### Wappen und Politik
-Wappen: der **gestreifte (rot-silberne) Löwe** auf blauem Grund. Hessen hat **21 Landkreise** und **5 kreisfreie Städte** (Frankfurt, Wiesbaden, Kassel, Darmstadt, Offenbach). Der **Landtag** in Wiesbaden wird alle fünf Jahre gewählt.
+Hessen hat **21 Landkreise** und **6 kreisfreie Städte** [[khp26 1]]: Frankfurt, Wiesbaden, Kassel, Darmstadt, Offenbach und seit 2026 Hanau. Eine Wahlperiode des **Landtags** in Wiesbaden dauert fünf Jahre (zurzeit 2024–2029). [[hlt24 1]]
 
-### Hessen im Vergleich
+Wappen: der **gestreifte (rot-silberne) Löwe** auf blauem Grund. [[ohne Beleg]]
+
+### Hessen im Vergleich [[ohne Beleg]]
 Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Größe, Hauptstadt, Landschaft.
 
 > Eigene Gemeinde und Landkreis zuerst – dann Schritt für Schritt das ganze Land.
@@ -66,7 +71,7 @@ Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Gr
 - das Bundesland: Teil Deutschlands mit eigener Landesregierung und eigenem Landtag; Hessen liegt in der Mitte Deutschlands [[ohne Beleg]]
 - die Landeshauptstadt: Sitz der Landesregierung; in Hessen ist es Wiesbaden [[ohne Beleg]]
 - der Landkreis: Verwaltungseinheit; Hessen hat 21 Landkreise [[ohne Beleg]]
-- die kreisfreie Stadt: Stadt ohne Landkreis; in Hessen Frankfurt, Wiesbaden, Kassel, Darmstadt und Offenbach [[ohne Beleg]]
+- die kreisfreie Stadt: Stadt ohne Landkreis; in Hessen Frankfurt, Wiesbaden, Kassel, Darmstadt, Offenbach und seit 2026 Hanau [[ohne Beleg]]
 - der Regierungsbezirk: größere Verwaltungseinheit; Hessen hat drei (Darmstadt, Gießen, Kassel) [[ohne Beleg]]
 - der Landtag: Parlament des Landes; er sitzt in Wiesbaden und wird alle fünf Jahre gewählt [[ohne Beleg]]
 - das Wappen: Zeichen des Landes; in Hessen der gestreifte rot-silberne Löwe auf blauem Grund [[ohne Beleg]]

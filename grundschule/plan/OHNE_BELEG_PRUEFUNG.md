@@ -2181,3 +2181,18 @@ Arbeitshilfen: `python3 tools/ohne_beleg.py` (Stand je Fach), `python3 tools/ohn
 - gewaesser.md Sicherheit: Hände waschen nach Wasserkontakt, Rettungsregeln besprechen; Gewässer nur mit Aufsicht erkunden, rutschige Ufer meiden.
 - wasservoegel.md Sicherheit: Ufer nicht betreten.
 - haustiere.md: Leinenpflicht … je nach Bundesland verschieden geregelt.
+
+## Sachinfos ganz ohne Beleg und ohne Marke (21.12.2026)
+
+Bei 32 von 206 Themen hatte die Sachinfo weder eine Quelle noch die Marke „ohne Beleg“ (23 Sachunterricht, 7 Werken, 2 Deutsch). Alle 32 sind bearbeitet:
+belegt mit Lehrplänen (neu: `lpslsa26`, `lpsth26`, `lpsth15`, `prsu13`), Heften, vorhandenen Werken und 70+ neuen Webquellen (DWD, IQWiG, DGUV, bpb, StVO/StVZO, LEIFIphysik, PTB, DPMA, Statistikämter …);
+der Rest ist mit `[[ohne Beleg]]` markiert (nichts gestrichen, weil sonst ganze Abschnitte fehlen würden). `tools/quellen_pruefen.py` meldet den Fall künftig.
+
+Die Webquellen wurden über die Textauszüge der Suche geprüft, nicht auf der ganzen Seite; vollständiger nachgelesen sind nur DGUV 204-008 (bis S. 75) und die StVO (§§ 2–39).
+
+**Inhaltlich berichtigt** (alter Wortlaut in der Git-Geschichte):
+- Erste Hilfe: Schürfwunden in der Schule nicht auswaschen/desinfizieren (vorher: mit Wasser reinigen); große Verbrennungen nicht kühlen (vorher: „nur kühlen“); kleine Verbrennung handwarm, höchstens 10 Min. (BIÖG) – das DRK nennt abweichend kühles Wasser, mindestens 20 Min.; Fragen der Leitstelle nach DGUV.
+- Hessen: 6 statt 5 kreisfreie Städte (Hanau seit 2026). Sachsen-Anhalt: größte Stadt ist Magdeburg, nicht Halle.
+- Skelett: etwa 210 statt 206 Knochen (IQWiG); Knie ist ein Dreh-Scharniergelenk. Pubertät: Beginn etwa 9. bzw. 11. Lebensjahr (IQWiG).
+- Schulweg: Sichtweiten „25 m / über 100 m“ ohne Quelle entfernt; Gehen ohne Gehweg nach § 25 StVO. Fahrrad: Rückstrahler nach § 67 StVZO, Verkehrszeichen nach § 39 StVO.
+- Erfindungen: Goebel als Erfinder der Glühlampe entfernt (widerlegte Legende); Watt hat die Dampfmaschine verbessert, nicht erfunden. Energie: Kernkraftwerke sind abgeschaltet.
