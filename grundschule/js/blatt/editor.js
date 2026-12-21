@@ -4185,6 +4185,7 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
       ${tr || zone != null ? `<button data-km="ganz">${IC.kategorie}<span>Ganzen Baustein markieren</span></button>` : ""}<button data-km="alles">${IC.alle}<span>Alles markieren</span><kbd>Strg+A</kbd></button>
       ${itemZiel ? `<button data-km="item" class="gefahr">${IC.muell}<span>Dieses Element entfernen</span></button><hr>` : ""}
       ${b?.tx && Object.values(b.tx).some(v => v.t != null) ? `<button data-km="texte">${IC.rueck}<span>Geänderte Texte zurücksetzen</span></button>` : ""}
+      ${b?.typ === "bild" && b.frei ? `<hr><div class="ab-km-titel">Bild und Text</div>${[["oben", "Text weicht aus", '<path d="M4 4h16M4 7.5h16M4 20h16"/><rect x="7" y="10.5" width="10" height="6.5" rx="1" fill="currentColor" fill-opacity=".25"/>'], ["vor", "Vor dem Text", '<path d="M4 5h16M4 9h16M4 13h16M4 17h16M4 21h16"/><rect x="7" y="8" width="10" height="8" rx="1" fill="currentColor"/>'], ["hinter", "Hinter dem Text", '<rect x="7" y="8" width="10" height="8" rx="1" fill="currentColor" fill-opacity=".22" stroke="none"/><path d="M4 5h16M4 9h16M4 13h16M4 17h16M4 21h16"/>']].map(([v, n, d]) => `<button data-km-uf="${v}" class="${(b.umfluss || "oben") === v ? "an" : ""}"><svg viewBox="0 0 24 24">${d}</svg><span>${n}</span></button>`).join("")}` : ""}
       <hr><div class="ab-km-ablage">${ablageMenueHtml(null).replace(/data-ab=/g, "data-km-ab=")}</div>
       ${planerZiel(b)?.[0] ? `<hr><button data-km="planer">${IC.kategorie}<span>Im Planer bearbeiten</span><kbd>Doppelklick</kbd></button>` : ""}
       <hr>${document.body.classList.contains("nur-ab") || geteilt ? "" : `<button data-km="tafel">${svgP("M3 4h18v12H3zM8 20l4-4 4 4")}<span>An die Tafel</span></button>`}<button data-km="merken">${IC.sichern}<span>Als eigenen Baustein speichern</span></button><button data-km="kopie">${IC.kopie}<span>Duplizieren</span><kbd>Strg+D</kbd></button><button data-km="hoch">${IC.hoch}<span>Nach oben</span><kbd>Alt+↑</kbd></button><button data-km="runter">${IC.runter}<span>Nach unten</span><kbd>Alt+↓</kbd></button><button data-km="loeschen" class="gefahr">${IC.muell}<span>Löschen</span><kbd>Entf</kbd></button></div>`}`;
@@ -4205,6 +4206,8 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
     // Aufgabenformat: Menü bleibt offen, damit man vergleichen kann
     const tf = e.target.closest("[data-teil-k]");
     if (tf) { const A = teilAuswahl(); if (!A) return; const k = tf.dataset.teilK, f = A.felder.find(x => x.f.k === k), o = f?.o.find(([v]) => String(v) === tf.dataset.teilV); if (!o) return; teileFormat(A.teile, k, o[0]); tf.parentElement.querySelectorAll("button").forEach(x => x.classList.toggle("an", x === tf)); return; }
+    const uf = e.target.closest("[data-km-uf]")?.dataset.kmUf;
+    if (uf && b) { zu(); merken(); if (uf === "oben") delete b.umfluss; else b.umfluss = uf; geaendert(true); return; }
     const kab = e.target.closest("[data-km-ab]")?.dataset.kmAb;
     if (kab) { zu(); const i = b ? idx(b.id) + 1 : null; ablageAusMenue(kab, i < 1 ? null : i); return; }
     if (!km) return; zu();

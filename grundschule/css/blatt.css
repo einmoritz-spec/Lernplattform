@@ -2531,3 +2531,5 @@ body.ab-dunkel .ab-pop.ab-farbpop .ab-fp-oben,body.ab-dunkel .ab-pop.ab-farbpop 
 .ab-seite .ab-bs .ab-rand.ab-reck.ol{left:-5.5px;top:-5.5px;cursor:nwse-resize}.ab-seite .ab-bs .ab-rand.ab-reck.or{right:-5.5px;top:-5.5px;cursor:nesw-resize}
 .ab-seite .ab-bs .ab-rand.ab-reck.ul{left:-5.5px;bottom:-5.5px;cursor:nesw-resize}.ab-seite .ab-bs .ab-rand.ab-reck.ur{right:-5.5px;bottom:-5.5px;cursor:nwse-resize}
 .ab-seite .ab-bs .ab-rand.ab-reck:hover{background:var(--akzent)}
+.ab-km-liste button[data-km-uf].an{color:var(--akzent)}.ab-km-liste button[data-km-uf].an svg{color:var(--akzent)}
+.ab-km-liste button[data-km-uf] svg{fill:none;stroke:currentColor;stroke-width:1.6}
