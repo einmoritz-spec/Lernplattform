@@ -105,6 +105,7 @@ window.GSHg = (() => {
     if (!ebene) { ebene = document.createElement("div"); ebene.id = "hgEbene"; ebene.setAttribute("aria-hidden", "true"); b.prepend(ebene); }
     ebene.style.background = hinter;
     ebene.classList.toggle("foto", !v);
+    ebene.style.setProperty("--hg-korn", v ? String((v.k ?? .35) * .2) : "0");
     const dk = Math.max(0, Math.min(.7, +e.dunkler || 0));
     /* durch Abdunkeln wird es dunkler: grob nachrechnen */
     const ob = ton.oben * (1 - dk) ** 2.2, al = ton.alle * (1 - dk) ** 2.2;
@@ -201,117 +202,156 @@ window.GSHg = (() => {
     if (werk) { werk = null; vorschau = null; anwenden(); zeichnen(); } else zu();
   }, true);
 
-  /* ---------- Verlauf-Werkzeug ---------- */
-  const kopie = v => ({ b: [...v.b], f: v.f.map(x => [...x]) });
+  /* ---------- Verlauf-Werkzeug (wie der Theme-Picker im Zen Browser) ----------
+     Farbkreis mit 1–3 Punkten: Winkel = Farbton, Abstand zur Mitte = Sättigung. Der Hauptpunkt (groß) führt, die anderen
+     folgen einer Harmonie (Komplementär, Benachbart, Dreiklang, Geteilt) oder liegen frei. Helligkeit für alle Farben,
+     Körnung als Drehknopf. Die Anordnung auf der Seite ergibt sich aus den Farben (vier Flecken in den Ecken + Grund).
+     Gespeichert wird der fertige Verlauf (b, f, k) und dazu der Kreis (rad), damit er sich wieder bearbeiten lässt.
+     Voreinstellungen öffnen unverändert; erst die erste Änderung rechnet den Verlauf aus dem Kreis neu. */
+  const kopie = v => ({ b: [...v.b], f: v.f.map(x => [...x]), k: v.k ?? .35, ...(v.rad ? { rad: JSON.parse(JSON.stringify(v.rad)) } : {}) });
+  const HARM = { 1: [["eins", "Einfarbig", []]], 2: [["komplementaer", "Komplementär", [180]], ["benachbart", "Benachbart", [310]], ["frei", "Frei", null]],
+    3: [["benachbart", "Benachbart", [50, 310]], ["dreiklang", "Dreiklang", [120, 240]], ["geteilt", "Geteilt", [150, 210]], ["frei", "Frei", null]] };
+  const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+  const hsl = (h, s, l) => { s /= 100; l /= 100; const k = n => (n + h / 30) % 12, a = s * Math.min(l, 1 - l), f = n => l - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1)));
+    return "#" + [f(0), f(8), f(4)].map(x => Math.round(clamp(x, 0, 1) * 255).toString(16).padStart(2, "0")).join(""); };
+  const zuHsl = c => { const r = parseInt(c.slice(1, 3), 16) / 255, g = parseInt(c.slice(3, 5), 16) / 255, b = parseInt(c.slice(5, 7), 16) / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn;
+    let h = 0; if (d) h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    return [(h * 60 + 360) % 360, d ? d / (1 - Math.abs(2 * l - 1)) * 100 : 0, l * 100]; };
+  const mische = (c1, c2, t = .5) => "#" + [1, 3, 5].map(i => Math.round(parseInt(c1.slice(i, i + 2), 16) * (1 - t) + parseInt(c2.slice(i, i + 2), 16) * t).toString(16).padStart(2, "0")).join("");
+  const dunkler = (c, x) => { const [h, s, l] = zuHsl(c); return hsl(h, s, clamp(l - x, 2, 98)); };
+  /* Farbe eines Punktes: Sättigung aus dem Abstand, Helligkeit aus dem Regler */
+  const farbe = (p, hell) => hsl(p.h, 18 + p.d * 64, clamp(14 + hell * 76 - p.d * 10, 4, 96));
+  /* Kreis → Verlauf */
+  function ausRad(rad) {
+    const c = rad.p.map(p => farbe(p, rad.hell)), n = c.length, E4 = [[8, 10, 62], [92, 8, 58], [76, 98, 66], [8, 96, 62]];
+    const h0 = rad.p[0], dreh = d => farbe({ h: (h0.h + d + 360) % 360, d: h0.d }, rad.hell);
+    const ecken = n === 1 ? [dreh(-18), dreh(18), c[0], dunkler(dreh(32), 8)] : n === 2 ? [c[0], c[1], dunkler(c[0], 6), dunkler(c[1], 8)] : [c[1], c[2], c[0], dunkler(mische(c[0], c[2]), 6)];
+    const mittel = c.reduce((m, x, i) => i ? mische(m, x, 1 / (i + 1)) : x, c[0]);
+    return { b: [mittel, dunkler(mittel, 6)], f: E4.map(([x, y, r], i) => [x, y, r, ecken[i], 1]), k: rad.k ?? .35, rad: JSON.parse(JSON.stringify(rad)) };
+  }
+  /* Verlauf ohne Kreis (Voreinstellung, ältere eigene) → Kreis aus seinen Farben */
+  function radVon(v) {
+    if (v.rad) return JSON.parse(JSON.stringify(v.rad));
+    const fl = [...v.f].sort((a, b) => zuHsl(b[3])[1] - zuHsl(a[3])[1]).slice(0, 3);
+    const p = fl.map(x => { const [h, s] = zuHsl(x[3]); return { h: Math.round(h), d: clamp((s - 18) / 64, .08, 1) }; });
+    const l = fl.reduce((m, x) => m + zuHsl(x[3])[2], 0) / fl.length, dm = p.reduce((m, x) => m + x.d, 0) / p.length;
+    return { p, harm: p.length === 1 ? "eins" : "frei", hell: clamp((l - 14 + dm * 10) / 76, 0, 1), k: v.k ?? .35 };
+  }
+  /* Harmonie anwenden: Nebenpunkte folgen dem Hauptpunkt im selben Abstand */
+  function harmonie(rad) {
+    const e = (HARM[rad.p.length] || []).find(x => x[0] === rad.harm); if (!e || !e[2]) return;
+    e[2].forEach((w, i) => { if (rad.p[i + 1]) { rad.p[i + 1].h = (rad.p[0].h + w) % 360; rad.p[i + 1].d = rad.p[0].d; } });
+  }
   function werkAuf(id) {
     const q = id ? verlauf(id) : verlauf(E().bg) || VOR[0];
-    werk = { v: kopie(q), quelle: id && D.eigene.some(x => x.id === id) ? id : null, name: id ? q.name : "", wahl: q.f.length ? 0 : "o" };
+    werk = { v: kopie(q), quelle: id && D.eigene.some(x => x.id === id) ? id : null, vor: VOR.some(x => x.id === q.id) ? q.id : null, rad: radVon(q), seite: 0 };
+    werk.seite = Math.max(0, Math.floor(VOR.findIndex(x => x.id === werk.vor) / 6));
     vorschau = werk.v; anwenden(); zeichnen();
   }
-  const hsv = (h, s, v) => { const f = n => { const k = (n + h / 60) % 6; return v - v * s * Math.max(0, Math.min(k, 4 - k, 1)); }; return "#" + [f(5), f(3), f(1)].map(x => Math.round(x * 255).toString(16).padStart(2, "0")).join(""); };
-  const zuHsv = h => { const r = parseInt(h.slice(1, 3), 16) / 255, g = parseInt(h.slice(3, 5), 16) / 255, b = parseInt(h.slice(5, 7), 16) / 255;
-    const max = Math.max(r, g, b), d = max - Math.min(r, g, b); let hu = 0; if (d) hu = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
-    return [(hu * 60 + 360) % 360, max ? d / max : 0, max]; };
-  const farbeVon = () => { const w = werk.wahl; return w === "o" ? werk.v.b[0] : w === "u" ? werk.v.b[1] : werk.v.f[w]?.[3]; };
-  const setzeFarbe = c => { const w = werk.wahl; if (w === "o") werk.v.b[0] = c; else if (w === "u") werk.v.b[1] = c; else if (werk.v.f[w]) werk.v.f[w][3] = c; };
+  const neuRechnen = () => { werk.v = ausRad(werk.rad); werk.vor = null; vorschau = werk.v; anwenden(); malen(); };
+  const RK = 118; /* Radius des Farbkreises in px */
+  const lage = p => [RK + Math.cos(p.h * Math.PI / 180) * p.d * RK, RK + Math.sin(p.h * Math.PI / 180) * p.d * RK];
+  const harmName = () => (HARM[werk.rad.p.length] || []).find(x => x[0] === werk.rad.harm)?.[1] || "Frei";
+  const welle = (w, x) => { let d = "M0 14"; for (let i = 0; i < 40; i++) d += ` Q ${i * 10 + 5} ${i % 2 ? 20 : 8} ${i * 10 + 10} 14`; return `<svg viewBox="0 0 400 28" preserveAspectRatio="none"><path d="M${x * 4} 14 H400" stroke="var(--linie)" stroke-width="3" stroke-linecap="round" fill="none"/><path d="${d}" stroke="var(--akzent)" stroke-width="3" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="${x / 100} 1"/></svg>`; };
   function werkZeichnen() {
-    const v = werk.v, w = werk.wahl, fl = typeof w === "number" ? v.f[w] : null, c = farbeVon() || "#888888";
-    panel.innerHTML = `<div class="hg-kopf"><button class="hg-x" data-zurueck aria-label="Zurück">${IC.zurueck}</button><b>${werk.quelle ? "Verlauf bearbeiten" : "Neuer Verlauf"}</b>
+    const L = [...VOR, ...D.eigene.filter(x => x.id !== werk.quelle)], s = werk.seite, seiten = Math.ceil(L.length / 6);
+    panel.innerHTML = `<div class="hg-kopf"><button class="hg-x" data-zurueck aria-label="Zurück">${IC.zurueck}</button><b>${werk.quelle ? "Verlauf bearbeiten" : "Eigener Verlauf"}</b>
         <button class="hg-x" data-wuerfeln data-tip="Würfeln" aria-label="Würfeln">${IC.wuerfel}</button></div>
       <div class="hg-inhalt">
-        <div class="hg-fl" data-flaeche style="background:${css(v)}">${v.f.map((x, i) => `<button class="hg-pkt ${w === i ? "an" : ""}" data-pkt="${i}" style="left:${x[0]}%;top:${x[1]}%;--c:${x[3]}" aria-label="Farbfleck ${i + 1}"></button>`).join("")}</div>
-        <div class="hg-leiste">
-          <button class="hg-grund ${w === "o" ? "an" : ""}" data-grund="o" style="--c:${v.b[0]}"><i></i>Grund oben</button>
-          <button class="hg-grund ${w === "u" ? "an" : ""}" data-grund="u" style="--c:${v.b[1]}"><i></i>unten</button>
-          <button class="hg-plus" data-fleck ${v.f.length >= MAXF ? "disabled" : ""}>${IC.plus}Fleck</button>
+        <div class="hg-rad-feld"><div class="hg-rad" data-rad><svg class="hg-rad-l" viewBox="0 0 ${2 * RK} ${2 * RK}"></svg></div></div>
+        <div class="hg-rad-reihe">
+          <button class="hg-rund" data-weniger aria-label="Farbe weniger">${ic("M5 12h14")}</button>
+          <button class="hg-rund" data-mehr aria-label="Farbe mehr">${IC.plus}</button>
+          <button class="hg-harm" data-harm>${ic('<circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="17" r="2.5"/><circle cx="18" cy="17" r="2.5"/>')}<span></span></button>
+          <div class="hg-knopf-dreh"><div class="hg-dreh" data-korn role="slider" aria-label="Körnung" tabindex="0">${Array.from({ length: 16 }, (_, i) => { const a = (-135 + i * 18) * Math.PI / 180; return `<i style="transform:translate(${(Math.sin(a) * 21 - 1.5).toFixed(1)}px,${(-Math.cos(a) * 21 - 1.5).toFixed(1)}px)"></i>`; }).join("")}<b></b></div><small>Körnung</small></div>
         </div>
-        <div class="hg-farbe">
-          <div class="gsd-flaeche" data-sv style="--h:${Math.round(zuHsv(c)[0])}"><i class="gsd-griff"></i></div>
-          <div class="gsd-ton" data-h><i class="gsd-griff"></i></div>
-          <div class="hg-farbe-fuss"><i class="hg-muster" style="--c:${c}"></i><input class="gsd-hex" maxlength="7" spellcheck="false" value="${c}" aria-label="Farbcode" data-hex>
-            ${fl ? `<button class="hg-x hg-fl-weg" data-fleckweg data-tip="Fleck entfernen" aria-label="Fleck entfernen">${IC.loeschen}</button>` : ""}</div>
+        <div class="hg-welle" data-wellebox><div data-welle></div><i class="hg-welle-g"></i><input type="range" min="0" max="1" step=".01" data-hell aria-label="Helligkeit"></div>
+        <small class="hg-welle-t">Helligkeit</small>
+        <div class="hg-vor">
+          <button class="hg-x" data-seite="-1" ${s ? "" : "disabled"} aria-label="Vorige">${IC.zurueck}</button>
+          <div class="hg-vor-reihe">${L.slice(s * 6, s * 6 + 6).map(v => { const c = [...v.f].sort((a, b) => zuHsl(b[3])[1] - zuHsl(a[3])[1]).map(x => x[3]);
+            return `<button class="hg-vor-p ${werk.vor === v.id ? "an" : ""}" data-vor="${v.id}" style="background:conic-gradient(from 200deg,${c[0]},${c[1]},${c[2] || c[0]},${c[0]})" data-tip="${esc(v.name || "Eigener Verlauf")}" aria-label="${esc(v.name || "Eigener Verlauf")}"></button>`; }).join("")}</div>
+          <button class="hg-x hg-vor-r" data-seite="1" ${s < seiten - 1 ? "" : "disabled"} aria-label="Weitere">${IC.zurueck}</button>
         </div>
-        ${fl ? `<div class="hg-regler"><label><span>Größe</span><input type="range" min="20" max="110" step="1" value="${fl[2]}" data-fw="2"></label>
-          <label><span>Deckkraft</span><input type="range" min=".2" max="1" step=".02" value="${fl[4]}" data-fw="4"></label></div>` : ""}
+        <div class="hg-vor-punkte">${Array.from({ length: seiten }, (_, i) => `<i class="${i === s ? "an" : ""}"></i>`).join("")}</div>
       </div>
       <div class="hg-fuss">${werk.quelle ? `<button class="hg-knopf leise" data-verlaufweg>${IC.loeschen}Löschen</button>` : ""}<span></span>
         <button class="hg-knopf" data-zurueck>Abbrechen</button><button class="hg-knopf haupt" data-sichern>Übernehmen</button></div>`;
-    griffe(); farbziehen(); flaecheBinden();
+    malen(); radBinden(); drehBinden();
   }
-  function griffe() {
-    const c = farbeVon(); if (!c) return; const [h, s, v] = zuHsv(c), sv = $("[data-sv]", panel), hh = $("[data-h]", panel);
-    sv.style.setProperty("--h", Math.round(h)); const g1 = sv.firstElementChild; g1.style.left = s * 100 + "%"; g1.style.top = (1 - v) * 100 + "%"; g1.style.setProperty("--g", c);
-    const g2 = hh.firstElementChild; g2.style.left = h / 3.6 + "%"; g2.style.setProperty("--g", `hsl(${h} 100% 50%)`);
-    const hx = $("[data-hex]", panel); if (document.activeElement !== hx) hx.value = c;
-    $(".hg-muster", panel)?.style.setProperty("--c", c);
+  /* nur nachziehen, was sich ändert (Ziehen bleibt flüssig) */
+  function malen() {
+    if (!panel || !werk) return;
+    const r = werk.rad, rad = $("[data-rad]", panel); if (!rad) return;
+    const ps = r.p.map(lage);
+    $(".hg-rad-l", rad).innerHTML = ps.slice(1).map(q => `<line x1="${ps[0][0]}" y1="${ps[0][1]}" x2="${q[0]}" y2="${q[1]}"/>`).join("");
+    $$(".hg-rp", rad).forEach(x => x.remove());
+    rad.insertAdjacentHTML("beforeend", r.p.map((p, i) => `<i class="hg-rp ${i ? "" : "h"}" data-rp="${i}" style="left:${ps[i][0]}px;top:${ps[i][1]}px;background:${farbe(p, r.hell)}"></i>`).join(""));
+    $("[data-harm] span", panel).textContent = harmName();
+    $("[data-weniger]", panel).disabled = r.p.length <= 1; $("[data-mehr]", panel).disabled = r.p.length >= 3;
+    const hx = $("[data-hell]", panel); if (document.activeElement !== hx) hx.value = r.hell;
+    $("[data-welle]", panel).innerHTML = welle(0, r.hell * 100); $(".hg-welle-g", panel).style.left = r.hell * 100 + "%";
+    const k = r.k ?? .35; $$("[data-korn] i", panel).forEach((x, i) => x.classList.toggle("an", i / 15 <= k + .001 && k > 0));
+    $("[data-korn] b", panel).style.transform = `rotate(${-135 + k * 270}deg)`;
+    $$("[data-vor]", panel).forEach(x => x.classList.toggle("an", x.dataset.vor === werk.vor));
   }
-  /* nach jeder Änderung: Vorschau, Fläche und Punkte nachziehen (ohne alles neu zu bauen – Ziehen bleibt flüssig) */
-  function werkNeu() {
-    const v = werk.v; vorschau = v; anwenden();
-    const fl = $("[data-flaeche]", panel); if (fl) fl.style.background = css(v);
-    $$(".hg-pkt", panel).forEach((p, i) => { const x = v.f[i]; if (!x) return; p.style.left = x[0] + "%"; p.style.top = x[1] + "%"; p.style.setProperty("--c", x[3]); });
-    $$("[data-grund]", panel).forEach(g => g.style.setProperty("--c", v.b[g.dataset.grund === "o" ? 0 : 1]));
-    griffe();
-  }
-  function farbziehen() {
-    let [h, s, v] = zuHsv(farbeVon() || "#888888");
-    const ziehen = (el, setze) => el.addEventListener("pointerdown", e => {
-      e.preventDefault(); el.setPointerCapture(e.pointerId); [h, s, v] = zuHsv(farbeVon());
-      const bewege = ev => { const r = el.getBoundingClientRect(); setze(Math.max(0, Math.min(1, (ev.clientX - r.left) / r.width)), Math.max(0, Math.min(1, (ev.clientY - r.top) / r.height))); setzeFarbe(hsv(h, s, v)); werkNeu(); };
-      bewege(e); el.onpointermove = bewege; el.onpointerup = el.onpointercancel = () => { el.onpointermove = el.onpointerup = el.onpointercancel = null; };
-    });
-    ziehen($("[data-sv]", panel), (x, y) => { s = x; v = 1 - y; });
-    ziehen($("[data-h]", panel), x => { h = Math.min(359.9, x * 360); });
-    const hx = $("[data-hex]", panel);
-    hx.oninput = () => { let t = hx.value.trim(); if (!t.startsWith("#")) t = "#" + t; if (/^#[0-9a-f]{6}$/i.test(t)) { setzeFarbe(t.toLowerCase()); werkNeu(); } };
-    hx.onkeydown = e => { if (e.key === "Enter") hx.blur(); e.stopPropagation(); };
-  }
-  /* Fläche: Punkt ziehen verschiebt den Fleck, Tippen auf freie Stelle setzt einen neuen */
-  function flaecheBinden() {
-    const fl = $("[data-flaeche]", panel);
-    fl.addEventListener("pointerdown", e => {
-      const r = fl.getBoundingClientRect(), pos = ev => [Math.round(Math.max(0, Math.min(100, (ev.clientX - r.left) / r.width * 100))), Math.round(Math.max(0, Math.min(100, (ev.clientY - r.top) / r.height * 100)))];
-      let p = e.target.closest("[data-pkt]");
-      if (!p) { if (werk.v.f.length >= MAXF) return; const [x, y] = pos(e); werk.v.f.push([x, y, 56, naechsteFarbe(), 1]); werk.wahl = werk.v.f.length - 1; werkZeichnen(); vorschau = werk.v; anwenden(); return; }
-      e.preventDefault(); const i = +p.dataset.pkt;
-      if (werk.wahl !== i) { werk.wahl = i; werkZeichnen(); p = $(`[data-pkt="${i}"]`, panel); }
-      const f2 = $("[data-flaeche]", panel); f2.setPointerCapture(e.pointerId); p.classList.add("zieht");
-      f2.onpointermove = ev => { const [x, y] = pos(ev); werk.v.f[i][0] = x; werk.v.f[i][1] = y; werkNeu(); };
-      f2.onpointerup = f2.onpointercancel = () => { f2.onpointermove = f2.onpointerup = f2.onpointercancel = null; p.classList.remove("zieht"); };
+  function radBinden() {
+    const rad = $("[data-rad]", panel);
+    rad.addEventListener("pointerdown", e => {
+      e.preventDefault(); const b = rad.getBoundingClientRect();
+      const pos = ev => { const x = ev.clientX - b.left - RK, y = ev.clientY - b.top - RK; return { h: Math.round((Math.atan2(y, x) * 180 / Math.PI + 360) % 360), d: clamp(Math.hypot(x, y) / RK, 0, 1) }; };
+      const t = e.target.closest("[data-rp]"); let i = t ? +t.dataset.rp : 0;
+      if (i > 0 && werk.rad.harm !== "frei") { if (HARM[werk.rad.p.length].some(x => x[0] === "frei")) werk.rad.harm = "frei"; }
+      const setze = ev => { const q = pos(ev); werk.rad.p[i].h = q.h; werk.rad.p[i].d = Math.max(.04, q.d); if (i === 0) harmonie(werk.rad); neuRechnen(); };
+      rad.setPointerCapture(e.pointerId); setze(e);
+      $(`[data-rp="${i}"]`, rad)?.classList.add("zieht");
+      rad.onpointermove = setze;
+      rad.onpointerup = rad.onpointercancel = () => { rad.onpointermove = rad.onpointerup = rad.onpointercancel = null; $$(".hg-rp", rad).forEach(x => x.classList.remove("zieht")); };
     });
   }
-  /* neue Farbe passend zu den vorhandenen: Farbton etwas weiter gedreht */
-  const naechsteFarbe = () => { const l = werk.v.f.at(-1)?.[3] || werk.v.b[0]; const [h, s, v] = zuHsv(l); return hsv((h + 40) % 360, Math.max(.35, s), Math.max(.6, v)); };
+  /* Körnung: Drehknopf ziehen (hoch/rechts = mehr), Mausrad oder Pfeiltasten */
+  function drehBinden() {
+    const k = $("[data-korn]", panel), setze = x => { werk.rad.k = Math.round(clamp(x, 0, 1) * 15) / 15; if (werk.vor) werk.v.k = werk.rad.k; else werk.v = ausRad(werk.rad); vorschau = werk.v; anwenden(); malen(); };
+    k.addEventListener("pointerdown", e => { e.preventDefault(); k.setPointerCapture(e.pointerId); const x0 = e.clientX, y0 = e.clientY, k0 = werk.rad.k ?? .35;
+      k.onpointermove = ev => setze(k0 + ((ev.clientX - x0) - (ev.clientY - y0)) / 120);
+      k.onpointerup = k.onpointercancel = () => { k.onpointermove = k.onpointerup = k.onpointercancel = null; }; });
+    k.addEventListener("wheel", e => { e.preventDefault(); setze((werk.rad.k ?? .35) + (e.deltaY < 0 || e.deltaX > 0 ? 1 : -1) / 15); }, { passive: false });
+    k.addEventListener("keydown", e => { const d = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); setze((werk.rad.k ?? .35) + d / 15); } });
+  }
   function wuerfeln() {
-    const h0 = Math.random() * 360, hellBg = Math.random() < .35, art = [[0, 30, -30, 60], [0, 40, 180, 210], [0, 120, 240, 60]][Math.floor(Math.random() * 3)];
-    const fa = d => hsv((h0 + d + 360) % 360, hellBg ? .18 + Math.random() * .17 : .45 + Math.random() * .35, hellBg ? .93 + Math.random() * .06 : .62 + Math.random() * .3);
-    const ecken = [[10, 10], [90, 12], [78, 98], [6, 96]];
-    werk.v = { b: [fa(art[0] / 2), fa(art[3] / 2)].map(c => { const [h, s, v] = zuHsv(c); return hsv(h, s * .9, hellBg ? v : v * .82); }),
-      f: ecken.map(([x, y], i) => [x + Math.round(Math.random() * 12 - 6), y + Math.round(Math.random() * 12 - 6), 56 + Math.round(Math.random() * 10), fa(art[i]), 1]) };
-    werk.wahl = 0; werkZeichnen(); werkNeu();
+    const n = 2 + Math.floor(Math.random() * 2), arten = HARM[n].filter(x => x[2]), h = arten[Math.floor(Math.random() * arten.length)];
+    const dk = modus() === "dunkel", hell = dk ? .16 + Math.random() * .22 : Math.random() < .3 ? .8 + Math.random() * .1 : .5 + Math.random() * .16;
+    werk.rad = { p: Array.from({ length: n }, () => ({ h: 0, d: 0 })), harm: h[0], hell, k: werk.rad.k ?? .35 };
+    werk.rad.p[0] = { h: Math.round(Math.random() * 360), d: .45 + Math.random() * .4 }; harmonie(werk.rad); neuRechnen();
   }
   function werkKlick(ev) {
     const t = ev.target;
     if (t.closest("[data-zurueck]")) { werk = null; vorschau = null; anwenden(); zeichnen(); return; }
     if (t.closest("[data-wuerfeln]")) return wuerfeln();
-    const g = t.closest("[data-grund]"); if (g) { werk.wahl = g.dataset.grund; werkZeichnen(); return; }
-    if (t.closest("[data-fleck]")) { if (werk.v.f.length >= MAXF) return; werk.v.f.push([50, 50, 56, naechsteFarbe(), 1]); werk.wahl = werk.v.f.length - 1; werkZeichnen(); werkNeu(); return; }
-    if (t.closest("[data-fleckweg]")) { werk.v.f.splice(werk.wahl, 1); werk.wahl = werk.v.f.length ? Math.max(0, werk.wahl - 1) : "o"; werkZeichnen(); werkNeu(); return; }
+    const r = werk.rad;
+    if (t.closest("[data-mehr]")) { if (r.p.length >= 3) return; r.p.push({ h: (r.p[0].h + 40) % 360, d: r.p[0].d }); r.harm = HARM[r.p.length][0][0]; harmonie(r); return neuRechnen(); }
+    if (t.closest("[data-weniger]")) { if (r.p.length <= 1) return; r.p.pop(); r.harm = HARM[r.p.length][0][0]; harmonie(r); return neuRechnen(); }
+    if (t.closest("[data-harm]")) { const l = HARM[r.p.length]; if (l.length < 2) return; r.harm = l[(l.findIndex(x => x[0] === r.harm) + 1) % l.length][0]; harmonie(r); return neuRechnen(); }
+    const sw = t.closest("[data-seite]"); if (sw) { werk.seite = clamp(werk.seite + +sw.dataset.seite, 0, Math.ceil((VOR.length + D.eigene.length) / 6) - 1); return werkZeichnen(); }
+    const vo = t.closest("[data-vor]"); if (vo) { const v = verlauf(vo.dataset.vor); werk.v = kopie(v); werk.rad = radVon(v); werk.vor = v.id; vorschau = werk.v; anwenden(); return malen(); }
     if (t.closest("[data-verlaufweg]")) {
       const id = werk.quelle; D.eigene = D.eigene.filter(x => x.id !== id);
       for (const m of ["hell", "dunkel"]) if (D[m].bg === id) D[m].bg = STD[m].bg;
       speichern(); werk = null; vorschau = null; anwenden(); zeichnen(); return;
     }
     if (t.closest("[data-sichern]")) {
+      /* unveränderte Voreinstellung: einfach diese wählen */
+      if (werk.vor && !werk.quelle && (werk.v.k ?? .35) === (verlauf(werk.vor).k ?? .35)) { E().bg = werk.vor; speichern(); werk = null; vorschau = null; anwenden(); zeichnen(); return; }
+      const v = { ...kopie(werk.v), rad: JSON.parse(JSON.stringify(werk.rad)) };
       let id = werk.quelle;
-      if (id) Object.assign(D.eigene.find(x => x.id === id), kopie(werk.v));
-      else { id = "e" + Date.now().toString(36); D.eigene.push({ id, name: "", ...kopie(werk.v) }); }
+      if (id) Object.assign(D.eigene.find(x => x.id === id), v);
+      else { id = "e" + Date.now().toString(36); D.eigene.push({ id, name: "", ...v }); }
       E().bg = id; speichern(); werk = null; vorschau = null; anwenden(); zeichnen();
     }
   }
   function werkInput(ev) {
-    const r = ev.target.closest("[data-fw]"); if (!r || typeof werk.wahl !== "number") return;
-    werk.v.f[werk.wahl][+r.dataset.fw] = +r.value; werkNeu();
+    const r = ev.target.closest("[data-hell]"); if (!r) return;
+    werk.rad.hell = +r.value; neuRechnen();
   }
 
   return { auf, zu, anwenden, VOR, css };
