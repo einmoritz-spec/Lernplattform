@@ -2387,3 +2387,12 @@ Stand über alle Sachinfos: 5462 Belege, 272 Marken.
 - Sachsen-Anhalt: „Weizen“; „Auenwälder an der Elbe“. Berufe: Handwerk und Industrie neu erklärt.
 
 Stand über alle Sachinfos: 5544 Belege, 241 Marken.
+
+### Nachtrag zur elften Runde (21.12.2026): tote Links ersetzt
+
+Moritz meldete zwei Fehler. Im Browser nachgesehen: Das Landesportal Sachsen-Anhalt ist umgezogen, alte `fileadmin`-Adressen und Unterseiten sind gelöscht. **WebFetch liefert auch gelöschte Seiten aus dem Zwischenspeicher – neue Adressen deshalb immer live im Browser öffnen, bevor sie eingetragen werden.**
+- `lsalk` (Broschüre 2017, gelöscht) → `lsakr`, `lsagesch` (Landesportal), `lsamal` (Statistisches Landesamt 2019, Versatz 2), `lsawein`. Entfallen, weil nur dort belegt: Zuckerfabrik Klein Wanzleben; Otto I. „912 in Wallhausen geboren“.
+- `lsawb` → `lsawill`; neue Adressen für `lsakk`, `lsawill`, `lsahoh`, `bwvog`, `nileben` (DOI).
+- `draeg21` (NiBiS, gelöscht) → `draeg23` (Aufsatz desselben Autors, Universitätsverlag Kiel 2023, S. 177–193).
+- `iflort` (Nationalatlas, gelöscht) entfällt; -dorf/-hausen wieder „ohne Beleg“.
+- Nicht prüfbar (Server antwortet hier nicht): `lglkar`, `dlrmis`. `draeg23` zeigt automatischen Browsern eine Zugangsprüfung.

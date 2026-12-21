@@ -6,7 +6,7 @@ kurz: Landkreise, Städte, Harz, Elbe, Börde und Welterbe in Sachsen-Anhalt.
 laender: lsa
 lehrplan: lsa-s34-bundesland, lsa-s34-region, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-lsa.svg
-buch: lsast 1 | lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | lsawb 1 | bpbst 1 | lmhim 1 | ltlsaw 1 | lsahoh 1 | ltlsav 1 | lsawein 1 | lsarom 1 | lsawill 1 | lsalk 20–23, 32–35, 48–51, 56–59, 60–63, 16–19, 12–15, 44–47, 24–27, 40–41
+buch: lsast 1 | lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | bpbst 1 | lmhim 1 | ltlsaw 1 | lsahoh 1 | ltlsav 1 | lsawein 1 | lsarom 1 | lsawill 1 | lsamal 16, 22, 30, 34, 36, 12, 12–13 | lsakr 1 | lsagesch 1
 schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, Harz, Brocken, Elbe, Saale, Bode, Börde, Altmark, Nationalpark Harz, Biosphärenreservat Mittelelbe, Himmelsscheibe von Nebra, Bauhaus, Landkreise
 ---
 ## Sachinfo
@@ -15,22 +15,22 @@ schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, 
 
 **Nachbarländer** sind Niedersachsen im Westen, Brandenburg im Osten sowie Sachsen und Thüringen im Süden. [[bpbst 1]]
 
-**Magdeburg** liegt an der Elbe. [[lsawill 1]] Kreisstädte sind z. B. Naumburg [[lsalk 20–23]], Halberstadt [[lsalk 32–35]], Merseburg [[lsalk 48–51]], Stendal [[lsalk 56–59]] und Lutherstadt Wittenberg [[lsalk 60–63]]. Quedlinburg ist Welterbestadt und gilt als „Wiege Deutschlands“. [[lsawill 1]]
+**Magdeburg** liegt an der Elbe. [[lsawill 1]] Kreisstädte sind z. B. Naumburg [[lsamal 16]], Halberstadt [[lsamal 22]], Merseburg [[lsamal 30]], Stendal [[lsamal 34]] und Lutherstadt Wittenberg [[lsamal 36]]. Quedlinburg ist Welterbestadt und gilt als „Wiege Deutschlands“. [[lsawill 1]]
 
 ### Landschaft (Naturraumgliederung)
 - **Norden:** Altmark, teils eben, teils flachwellig, mit der Colbitz-Letzlinger Heide [[lsagm 1]]
-- **Mitte:** Magdeburger Börde mit besonders fruchtbaren Schwarzböden [[lsakk 1]] und einer der größten Zuckerfabriken Deutschlands in Klein Wanzleben [[lsalk 16–19]]
+- **Mitte:** Magdeburger Börde mit besonders fruchtbaren Schwarzböden [[lsakk 1]]
 - **Westen:** Harz mit dem **Brocken** (1 141 m, höchster Berg) [[lsakk 1]]
 - **Osten:** Fläming an der Grenze zu Brandenburg, südlich davon die Dübener Heide [[lsagm 1]]
 - **Süden:** Weinberge in den Tälern von Saale und Unstrut, Teil des nördlichsten Qualitätsweingebiets Deutschlands [[lsawein 1]]
-- **Flüsse:** Elbe (302 km im Land), Saale (179 km), Bode (166 km) [[lsagm 1]], dazu Mulde [[lsalk 12–15]], Unstrut [[lsalk 20–23]] und Havel [[lsalk 56–59]]
-- **Seen:** Süßer See [[lsalk 44–47]], Goitzsche bei Bitterfeld [[lsalk 12–15]] und der Geiseltalsee, einer der größten künstlichen Seen Deutschlands in einem früheren Braunkohlegebiet [[lsawill 1]]
+- **Flüsse:** Elbe (302 km im Land), Saale (179 km), Bode (166 km) [[lsagm 1]], dazu Mulde [[lsamal 12]], Unstrut [[lsamal 16]] und Havel [[lsamal 34]]
+- **Seen:** Arendsee, der größte See des Landes [[lsakk 1]], Goitzsche bei Bitterfeld [[lsamal 12–13]], Süßer See [[lsakr 1]] und der Geiseltalsee, einer der größten künstlichen Seen Deutschlands in einem früheren Braunkohlegebiet [[lsawill 1]]
 
 ### Natur und Kultur
-- **Nationalpark Harz** mit dem Brocken als höchstem Punkt [[nphar 1]] und **Biosphärenreservat Mittelelbe** [[lsawb 1]]
-- **Elbebiber** im Biosphärenreservat Mittelelbe [[lsalk 24–27]]
+- **Nationalpark Harz** mit dem Brocken als höchstem Punkt [[nphar 1]] und **Biosphärenreservat Mittelelbe** [[lsawill 1]]
+- **Biber** in den Wäldern und Auen an der Elbe, z. B. bei Burg [[lsakr 1]]
 - Luchs und Brockenbahn im Harz [[ohne Beleg]]
-- **UNESCO-Welterbe:** Quedlinburg, Naumburger Dom, Bauhaus in Dessau, Gartenreich Dessau-Wörlitz, Luthergedenkstätten in Wittenberg und Eisleben [[lsawb 1]]
+- **UNESCO-Welterbe:** Quedlinburg, Naumburger Dom, Bauhaus in Dessau, Gartenreich Dessau-Wörlitz, Luthergedenkstätten in Wittenberg und Eisleben [[lsawill 1]]
 - **Himmelsscheibe von Nebra:** rund 3 600 Jahre alt, zeigt die älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[lmhim 1]]
 - Magdeburger Dom und **Straße der Romanik**, eine rund 1200 km lange Route auf den Spuren der ottonischen Kaiser [[lsarom 1]]
 - **Harz:** Rappbode-Talsperre mit langer Hängebrücke [[lsawill 1]]; Burg Falkenstein, Hexentanzplatz und Bodetal bei Thale [[ohne Beleg]]
@@ -45,9 +45,9 @@ Der **Landtag** sitzt in Magdeburg. [[ltlsav 1]] „**Land der Frühaufsteher**�
 ### Geschichte
 Sachsen-Anhalt gibt es seit **1990** wieder. Zu DDR-Zeiten war es ab 1952 in die Bezirke Magdeburg und Halle geteilt. [[ltlsaw 1]] 
 
-**Reformation:** Martin Luther wurde in Eisleben geboren und starb dort. [[lsalk 44–47]] In Wittenberg veröffentlichte er 1517 seine 95 Thesen. [[lsalk 60–63]] Auch Magdeburg war ein Zentrum der Reformation. [[lsawill 1]]
+**Reformation:** Martin Luther wurde in Eisleben geboren und starb dort. [[lsawill 1]] In Wittenberg veröffentlichte er am 31. Oktober 1517 seine 95 Thesen und gab damit den Anstoß zur Reformation. [[lsagesch 1]] Auch Magdeburg war ein Zentrum der Reformation. [[lsawill 1]]
 
-**Ottonen:** Kaiser **Otto I.** wurde 912 in Wallhausen geboren [[lsalk 46]]; sein Grab liegt im Magdeburger Dom. [[lsalk 40–41]]
+**Ottonen:** **Otto I.** ließ sich 962 zum Kaiser krönen und gründete 968 das Erzbistum Magdeburg. Nach seinem Tod 973 wurde er im Magdeburger Dom beigesetzt. [[lsagesch 1]]
 
 > Der Lehrplan Sachsen-Anhalt nennt ausdrücklich Landkreise, Kreisstädte, Magdeburg, Harz, Nationalpark Harz und Biosphärenreservat Mittelelbe. [[lpslsa26 24]]
 
@@ -90,13 +90,13 @@ Sachsen-Anhalt gibt es seit **1990** wieder. Zu DDR-Zeiten war es ab 1952 in die
 - die Altmark: Landschaft im Norden, teils eben, teils flachwellig [[lsagm 1]]
 - die Börde: Landschaft mit sehr fruchtbaren Böden; die Magdeburger Börde liegt in der Mitte [[lsakk 1]]
 - der Brocken: höchster Berg Sachsen-Anhalts (1 141 m) im Harz [[lsakk 1]]
-- die Elbe: Fluss, an dem Magdeburg liegt; rund 300 km fließen durch Sachsen-Anhalt [[lsawill 1]]
+- die Elbe: Fluss, an dem Magdeburg liegt; rund 300 km fließen durch Sachsen-Anhalt [[lsakk 1]]
 - die Saale: Fluss, an dem Halle liegt [[lsawill 1]]
-- das Saale-Unstrut-Gebiet: Gegend an Saale und Unstrut; Weinbau gibt es dort seit über 1000 Jahren [[lsalk 20–23]]
+- das Saale-Unstrut-Gebiet: Gegend an Saale und Unstrut; Weinbau gibt es dort seit über 1000 Jahren [[lsawein 1]]
 ### Natur und Kultur
-- das Biosphärenreservat: Schutzgebiet, z. B. Mittelelbe mit dem Elbebiber [[lsalk 24–27]]
+- das Biosphärenreservat: Schutzgebiet, z. B. Mittelelbe [[lsawill 1]]
 - der Nationalpark: Schutzgebiet für Natur; in Sachsen-Anhalt der Nationalpark Harz mit Luchs und Brockenbahn [[ohne Beleg]]
-- das Welterbe: von der UNESCO geschützte Stätte, z. B. Quedlinburg, Naumburger Dom, Bauhaus in Dessau [[lsawb 1]]
+- das Welterbe: von der UNESCO geschützte Stätte, z. B. Quedlinburg, Naumburger Dom, Bauhaus in Dessau [[lsawill 1]]
 - die Himmelsscheibe von Nebra: rund 3 600 Jahre alt, älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[lmhim 1]]
 
 ## Bücher und Medien
