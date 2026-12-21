@@ -5,7 +5,7 @@
 // danach kommt alles sofort aus dem Speicher und wird im Hintergrund aktualisiert.
 const CACHE = 'lernplattform-v1';
 const CACHE_EN = 'lernplattform-englisch';
-const BLEIBT = (x) => x === CACHE || x === CACHE_EN || x.startsWith('lp-off-');
+const BLEIBT = (x) => x === CACHE || x === CACHE_EN || x.startsWith('lp-off-') || x.startsWith('lp-hefte');
 const GEMEINSAM = ['./', 'manifest.webmanifest', 'icon.svg', 'gemeinsam/fachwahl.js', 'gemeinsam/zurueck.js', 'gemeinsam/fachwahl.css', 'gemeinsam/laden.js', 'gemeinsam/teilen.js', 'gemeinsam/teilen.css', 'gemeinsam/zettel.js', 'gemeinsam/zettel.css', 'gemeinsam/tastatur.js', 'gemeinsam/tastatur-belegung.js', 'gemeinsam/tastatur.css'];
 const EN = new URL('englisch/', self.registration.scope).pathname;
 
@@ -21,6 +21,7 @@ async function englischVorladen() {
   await Promise.all(urls.map((u) => cache.add(new Request(u, { cache: 'reload' })).catch(() => {})));
 }
 self.addEventListener('message', (e) => {
+  if (e.data === 'hefte-neu') hefteDaten = null;
   if (e.data === 'englisch-vorladen') e.waitUntil(englischVorladen().catch(() => {}));
   // aus den anderen Fächern: Englisch nur laden, wenn es noch gar nicht gespeichert ist
   if (e.data === 'englisch-vorladen-falls-leer') e.waitUntil(caches.open(CACHE_EN).then((c) => c.keys()).then((k) => (k.length ? null : englischVorladen())).catch(() => {}));
@@ -32,6 +33,9 @@ async function ausVorrat(req) {
   let r = await caches.match(req, { ignoreSearch: true });
   if (!r && url.pathname.endsWith('/')) r = await caches.match(url.origin + url.pathname + 'index.html', { ignoreSearch: true });
   if (!r) return null;
+  return alsBereich(req, r);
+}
+async function alsBereich(req, r) {
   const bereich = req.headers.get('range')?.match(/^bytes=(\d*)-(\d*)$/);
   if (!bereich) return r;
   const blob = await r.blob();
@@ -68,6 +72,37 @@ async function netzZuerst(e) {
   return netz;
 }
 
+/* Geschützte Zeitschrifteninhalte (gemeinsam/hefte.js): Ist das Gerät freigeschaltet, kommen alle Dateien der geschützten
+   Liste vom Cloudflare-Worker „lernplattform-hefte“ statt aus dem öffentlichen Repo. Was schon einmal geladen wurde und laut
+   Liste noch stimmt (Kopfzeile x-sha), kommt sofort aus dem Speicher. */
+const HEFTE_ORDNER = /^grundschule\/(zeitschriften|bilder\/(_v\/)?zeitschriften|daten\/volltext)\//;
+const BASIS_PFAD = new URL(self.registration.scope).pathname;
+let hefteDaten = null;
+const hefte = () => hefteDaten ||= (async () => {
+  const c = await caches.open('lp-hefte-meta'), von = (n) => c.match(new URL('__hefte/' + n, self.registration.scope).href).then((r) => r && r.json());
+  const [z, l] = await Promise.all([von('zugang'), von('liste')]);
+  return z && l ? { ...z, karte: new Map(l.dateien.map((x) => [x[0], x[1]])) } : null;
+})().catch(() => null);
+async function ausHeften(e, pfad, h) {
+  const req = e.request, url = new URL(req.url), adresse = url.origin + url.pathname, sha = h.karte.get(pfad);
+  let da = null;
+  for (const name of ['lp-hefte', 'lp-off-kern', 'lp-off-bilder', 'lp-off-hefte']) {
+    const r = await caches.match(adresse, { cacheName: name, ignoreSearch: true });
+    if (r && r.headers.get('x-sha') === sha) return alsBereich(req, r);
+    da ||= r;
+  }
+  try {
+    const r = await fetch(h.server + '/' + pfad.split('/').map(encodeURIComponent).join('/'), { headers: { Authorization: 'Bearer ' + h.schluessel }, cache: 'no-store' });
+    if (!r.ok) throw new Error(String(r.status));
+    const neu = new Response(r.body, { headers: { 'Content-Type': r.headers.get('Content-Type') || '', 'x-sha': sha } });
+    // PDFs nicht nebenbei behalten; was gemeinsam/offline.js holt (x-vorrat), legt es selbst ab
+    if (!pfad.endsWith('.pdf') && !req.headers.has('x-vorrat')) { const k = neu.clone(); e.waitUntil(caches.open('lp-hefte').then((c) => c.put(adresse, k)).catch(() => {})); }
+    return alsBereich(req, neu);
+  } catch {
+    return da ? alsBereich(req, da) : new Response('', { status: 503 });
+  }
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   const url = new URL(req.url);
@@ -83,6 +118,11 @@ self.addEventListener('fetch', (e) => {
       if (treffer) { e.waitUntil(frisch.catch(() => {})); return treffer; }
       return frisch;
     })());
+    return;
+  }
+  let pfad = ''; try { pfad = decodeURIComponent(url.pathname.slice(BASIS_PFAD.length)); } catch { /* seltsame Adresse */ }
+  if (pfad.startsWith('grundschule/')) {
+    e.respondWith(hefte().then((h) => h && h.karte.has(pfad) ? ausHeften(e, pfad, h) : !h && HEFTE_ORDNER.test(pfad) ? new Response('', { status: 404 }) : netzZuerst(e)));
     return;
   }
   e.respondWith(netzZuerst(e));

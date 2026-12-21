@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Titelseiten der Zeitschriftenhefte für den Zeitschriften-Start.
 
-Liest S. 1 jeder Heft-PDF (Repo „lernplattform-dateien“) und schreibt
+Liest S. 1 jeder Heft-PDF (privates Repo „lernplattform-hefte“) und schreibt
   bilder/zeitschriften/cover/<heft>.webp   Titelseite, 760 px hoch
   bilder/zeitschriften/cover/streifen.webp alle Titelseiten klein nebeneinander (Leiste auf Handy/Tablet)
   daten/cover.json                         {heft: {h: Farbe hell, d: Farbe dunkel, s: 1 = dunkle Schrift auf h, b: 1 = Bild da}}
@@ -12,12 +12,12 @@ Aufruf (im Ordner grundschule/), nach neuen Heften in daten/zeitschriften.json:
   python3 tools/cover_erzeugen.py gm-73=titel.jpg  Titelseite aus einem eigenen Bild nehmen
 Danach: python3 tools/vorschau_erzeugen.py
 """
-import json, math, os, subprocess, sys, tempfile, urllib.request
+import json, math, os, subprocess, sys, tempfile
 from PIL import Image
 
 WURZEL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 ZIEL = os.path.join(WURZEL, "bilder", "zeitschriften", "cover")
-QUELLE = "https://raw.githubusercontent.com/einmoritz-spec/lernplattform-dateien/main/grundschule/"
+QUELLE = os.path.join(os.environ.get("LP_HEFTE") or os.path.join(WURZEL, "..", "..", "lernplattform-hefte"), "dateien", "grundschule")   # privates Repo
 HOCH, KLEIN = 760, (68, 96)
 OHNE_TITELSEITE = {"gm-73"}          # PDF beginnt erst mit dem Inhaltsverzeichnis
 ABDECKEN = {"gd-92": (.41, 0, .59, .03)}   # digitaler Reiter „Inhaltsverzeichnis“ auf dem weißen Kopf
@@ -67,8 +67,7 @@ def farben(L, C, h):
 
 def holen(heft, ziel):
     with tempfile.TemporaryDirectory() as t:
-        pdf = os.path.join(t, "h.pdf")
-        urllib.request.urlretrieve(QUELLE + heft["pdf"], pdf)
+        pdf = os.path.join(QUELLE, heft["pdf"])
         subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-scale-to-y", "1520", "-scale-to-x", "-1", "-png", "-singlefile", pdf, os.path.join(t, "s")], check=True)
         im = Image.open(os.path.join(t, "s.png")).convert("RGB")
         if heft["id"] in ABDECKEN:

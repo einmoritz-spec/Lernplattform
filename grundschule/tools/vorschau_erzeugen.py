@@ -46,7 +46,7 @@ def arbeit(args):
 
 def main():
     dateien = []
-    for d, ds, fs in os.walk(BILDER):
+    for d, ds, fs in os.walk(BILDER, followlinks=True):
         ds[:] = [x for x in ds if x != "_v"]
         for f in fs:
             if f.lower().endswith(ENDUNGEN):
@@ -65,12 +65,12 @@ def main():
     soll = {os.path.splitext(r)[0] + ".webp" for r in mit}
     weg = 0
     if os.path.isdir(VOR):
-        for d, ds, fs in os.walk(VOR, topdown=False):
+        for d, ds, fs in os.walk(VOR, topdown=False, followlinks=True):
             for f in fs:
                 rel = os.path.relpath(os.path.join(d, f), VOR).replace(os.sep, "/")
                 if rel not in soll and rel != "stand.json":
                     os.remove(os.path.join(d, f)); weg += 1
-            if not os.listdir(d) and d != VOR: os.rmdir(d)
+            if d != VOR and not os.path.islink(d) and not os.listdir(d): os.rmdir(d)
     os.makedirs(VOR, exist_ok=True)
     json.dump(neu_stand, open(stand_pfad, "w"), separators=(",", ":"), sort_keys=True)
     # Verzeichnis: Ordner -> Dateinamen (ohne Endung), Originalendung merken

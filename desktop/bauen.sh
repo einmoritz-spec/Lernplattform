@@ -26,6 +26,9 @@ tar -C "$REPO" -cf - \
   --exclude='./mathe/tests' --exclude='./mathe/docs' --exclude='./mathe/package.json' \
   --exclude='./englisch/tools' --exclude='./sw.js' \
   . | tar -C web -xf -
+# Zeitschrifteninhalte aus dem privaten Repo „lernplattform-hefte“ (neben diesem Repo oder LP_HEFTE) – die exe damit nicht weitergeben
+HEFTE="${LP_HEFTE:-$REPO/../lernplattform-hefte}/dateien"
+if [ -d "$HEFTE/grundschule" ]; then cp -r "$HEFTE/grundschule" web/; else echo "Ohne Zeitschriften (lernplattform-hefte fehlt)"; fi
 echo "Inhalte: $(du -sh web | cut -f1)"
 
 # 3) Programm packen (Electron, ohne Installer)
@@ -38,9 +41,9 @@ rm -f "$Q/resources/elevate.exe" "$Q/resources/app-update.yml"   # nicht gebrauc
 # 4) Inhalte neben das Programm legen; die Grundschul-Bilder kommen als eigenes Zip
 #    (jede Datei muss unter 500 MB bleiben, sonst lässt sie sich nicht über den Chat schicken)
 mkdir -p "$Q/resources/web"
-tar -C web --exclude='./grundschule/bilder' -cf - . | tar -C "$Q/resources/web" -xf -
+tar -C web --exclude='./grundschule/bilder' --exclude='./grundschule/zeitschriften/pdf' -cf - . | tar -C "$Q/resources/web" -xf -
 BILDER="dist/Lernplattform-Bilder-$VERSION.zip"
-(cd web && zip -q -0 -r "../$BILDER" grundschule/bilder)
+(cd web && zip -q -0 -r "../$BILDER" grundschule/bilder $([ -d grundschule/zeitschriften/pdf ] && echo grundschule/zeitschriften/pdf))
 
 # 5) Installer mit NSIS (makensis, läuft nativ unter Linux)
 { echo "; automatisch erzeugt (ohne resources/web, das wird als Ganzes entfernt)"
@@ -48,7 +51,7 @@ BILDER="dist/Lernplattform-Bilder-$VERSION.zip"
   (cd "$Q" && find . -mindepth 1 -type d -not -path './resources/web*' | sed 's|^\./||' | sort -r) | while read -r d; do echo "RMDir \"\$INSTDIR\\${d//\//\\}\""; done
 } > dateien_weg.nsh
 echo "File /r \"$Q/*\"" > dateien_rein.nsh
-GROESSE_KB=$(( $(du -sk "$Q" | cut -f1) + $(du -sk web/grundschule/bilder | cut -f1) ))
+GROESSE_KB=$(( $(du -sk "$Q" | cut -f1) + $(du -skc web/grundschule/bilder web/grundschule/zeitschriften/pdf 2>/dev/null | tail -1 | cut -f1) ))
 VI=$(echo "$VERSION" | awk -F. '{printf "%d.%d.%d.0", $1, $2, $3}')
 makensis -V2 -DVERSION="$VERSION" -DVIVERSION="$VI" -DAUSGABE="dist/Lernplattform-Setup-$VERSION.exe" \
   -DBILDERZIP="Lernplattform-Bilder-$VERSION.zip" -DGROESSE_KB=$GROESSE_KB installer.nsi

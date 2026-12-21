@@ -125,6 +125,7 @@ function zaehler() {
 
 /* ---------- Laden ---------- */
 async function laden() {
+  await window.Hefte?.bereit;   // freigeschaltete Zeitschrifteninhalte: erst laden, wenn der Service Worker sie liefern kann
   const [idx, lp] = await Promise.all([fetch("daten/index.json").then(r => r.json()), fetch("daten/lehrplaene.json").then(r => r.json())]);
   Z.index = idx; Z.lp = lp;
   for (const land in lp) for (const key in lp[land]) {
@@ -1108,12 +1109,13 @@ window.belegZiele = belegZiele;
 /* „S. 32–34“ → alle Seitenzahlen des Bereichs */
 const seitenBereich = ref => { const m = String(ref).match(/(\d+)\s*[–-]\s*(\d+)/); if (!m) return [parseInt(ref, 10) || 1]; const a = +m[1], b = Math.min(+m[2], a + 8); const l = []; for (let i = a; i <= b; i++) l.push(i); return l; };
 /* PDF im eingebauten Leser öffnen (fällt sonst auf den Browser zurück) */
-/* Große PDFs (Lesefassungen der Literatur und der Zeitschriften) liegen im Repo „lernplattform-dateien“, damit die Website
+/* Große PDFs (Lesefassungen der Literatur) liegen im Repo „lernplattform-dateien“, damit die Website
    unter GitHubs 1-GB-Grenze bleibt. raw.githubusercontent.com erlaubt das Laden von hier (CORS). */
 const DATEIEN = "https://raw.githubusercontent.com/einmoritz-spec/lernplattform-dateien/main/grundschule/";
-function dateiUrl(p) { return typeof p === "string" && /^(literatur|zeitschriften\/pdf)\//.test(p) ? DATEIEN + p : p; }
+function dateiUrl(p) { return typeof p === "string" && p.startsWith("literatur/") ? DATEIEN + p : p; }
 window.dateiUrl = dateiUrl;
 function pdfZeigen({ datei, url, seiten, titel, angabe, schluessel, el, zitat }) {
+  if (!datei && !Z.hefte.length && /^(zeitschriften\/pdf\/|referendariat\/rathmann-)/.test(url)) { location.hash = "#/zeitschriften"; return; }
   url = dateiUrl(url);
   if (window.PdfLeser) { PdfLeser.oeffne({ datei, url, seite: seiten[0], seiten, titel, angabe, schluessel, zitat, kontext: el ? PdfLeser.kontextVon(el) : "" }); return; }
   window.open((datei ? URL.createObjectURL(datei) : url) + "#page=" + seiten[0], "_blank");
@@ -1521,6 +1523,7 @@ function faecherZeichnen() {
     <h3>Klassen</h3><div class="off-zeile${ls.get("halbjahr", false) === true ? " an" : ""}">
       <div class="off-text"><b>Halbjahr unterscheiden</b></div>
       <label class="off-schalter"><input type="checkbox" data-halbjahr${ls.get("halbjahr", false) === true ? " checked" : ""}><i></i></label></div>
+    ${window.Hefte?.frei() ? `<h3>Zeitschriften</h3><div class="off-zeile an"><div class="off-text"><b>Freigeschaltet</b></div><button class="ew-sperren" data-heftesperren>Sperren</button></div>` : ""}
     <h3>Tafeltool</h3><div id="ewTafel">${tafelZeilen()}</div>`;
 }
 /* Werkzeuge der oberen Tafeltool-Leiste: per Rechtsklick dort ausgeblendet, hier wieder eingeblendet */
@@ -1534,6 +1537,7 @@ document.addEventListener("click", e => {
   const c = e.target.closest?.("[data-kwan]"); if (!c || c.disabled || !window.KL) return;
   KL.ausblenden(c.dataset.kwan, KL.zeigbar(c.dataset.kwan)); $("#ewTafel").innerHTML = tafelZeilen();
 });
+document.addEventListener("click", e => { if (e.target.closest?.("[data-heftesperren]")) Hefte.sperren().then(() => location.reload()); });
 function einstellungenAuf() { $("#landMenue").hidden = true; $("#faecher").hidden = false; faecherZeichnen(); }
 function wahlSetzen(fn) {
   const sy = $("#faecherInhalt").scrollTop;
@@ -1650,8 +1654,23 @@ function zsBlaettern(schritt) {
   if (n) zsZeige(hid, n.seite);
 }
 function zsHeftTitel(h) { return `${esc(h.titel)}<small>${zsHeftName(h)} · ${esc(h.jahr)}</small>`; }
+/* Zeitschrifteninhalte sind geschützt: ohne Code nur dieses Feld (gemeinsam/hefte.js) */
+function hefteSchloss() {
+  unterleiste("");
+  haupt().innerHTML = `<form class="hs"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg><h1>Zeitschriften</h1>
+    <div class="hs-feld"><input type="password" name="code" autocomplete="current-password" placeholder="Code" aria-label="Code" required><button class="hs-auf" aria-label="Freischalten">${ICON.rechts}</button></div><p class="hs-m" role="alert"></p></form>`;
+  const f = $(".hs"), m = $(".hs-m");
+  f.onsubmit = async e => {
+    e.preventDefault(); if (f.classList.contains("laeuft")) return;
+    f.classList.add("laeuft"); m.textContent = "";
+    const x = window.Hefte ? await Hefte.oeffnen(f.code.value) : "In dieser Fassung nicht verfügbar";
+    if (!x) { location.reload(); return; }
+    f.classList.remove("laeuft"); m.textContent = x; f.code.select();
+  };
+}
 async function zeigeZeitschriften(heftId) {
   kopf(""); 
+  if (!Z.hefte.length) { hefteSchloss(); return; }
   const reihen = Object.keys(ZS_KURZ).filter(r => Z.hefte.some(h => h.reihe === r));
   const h = Z.hefte.find(x => x.id === heftId);
   const aktReihe = h ? h.reihe : (reihen.includes(heftId) ? heftId : "");
@@ -1943,6 +1962,7 @@ function binden() {
   $("#kBlatt").onclick = () => location.hash = "#/arbeitsblatt";
   $("#kGalerie").onclick = () => location.hash = "#/galerie";
   $("#kZeitschriften").onclick = () => location.hash = "#/zeitschriften";
+  $("#kZeitschriften").classList.toggle("zu", !Z.hefte.length);
   $("#kReferendariat").onclick = () => location.hash = "#/referendariat";
   const menue = $("#gsMenue"), menueKnopf = $("#kMenue");
   const menueZu = () => { menue.hidden = true; menueKnopf.setAttribute("aria-expanded", "false"); };

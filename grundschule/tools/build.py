@@ -3,7 +3,7 @@
 
 Aufruf:  python3 tools/build.py
 """
-import functools, html, json, re, sys
+import functools, html, json, os, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -1219,6 +1219,9 @@ def baue_buecherregal(themen_ids):
 
 
 def main():
+    if not os.environ.get("LP_BAU"):   # Zeitschrifteninhalte liegen geschützt im Repo „lernplattform-hefte“ → immer beide Fassungen bauen
+        import bauen
+        return bauen.main()
     daten = ROOT / "daten"
     (daten / "themen").mkdir(parents=True, exist_ok=True)
     index = []

@@ -1510,4 +1510,17 @@ h4 .h-q{display:inline-block;margin-left:8px}h4 .h-q .quelle:first-child{margin-
 .pf-pop-inhalt table.tab thead th{position:sticky;top:-6px}
 .pf-pop-inhalt td.pf-tp{white-space:nowrap;letter-spacing:-1px}
 .pf-fuss{font-size:12.5px;color:var(--grau);margin:0 0 10px}
-
+/* Zeitschriften ohne Code (gemeinsam/hefte.js) */
+.hs-zu{display:none}.gs-menue-eintrag.zu .hs-zu{display:block;width:16px;height:16px;margin-left:auto}
+.hs{max-width:320px;margin:clamp(48px,16vh,170px) auto 60px;padding:0 16px;text-align:center}
+.hs>svg{width:44px;height:44px;color:var(--akzent)}
+.hs h1{margin:10px 0 22px;font-size:26px;font-weight:800;color:var(--tinte)}
+.hs-feld{display:flex;gap:6px;padding:5px;border-radius:16px;background:var(--karte);box-shadow:var(--schatten)}
+.hs-feld:focus-within{box-shadow:0 0 0 2px var(--akzent)}
+.hs-feld input{flex:1;min-width:0;height:46px;padding:0 13px;border:0;outline:0;background:none;color:var(--tinte);font:700 17px Nunito,system-ui,sans-serif}
+.hs-feld input::placeholder{color:var(--grau);opacity:1}
+.hs-auf{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--akzent);color:#fff}
+.hs-auf svg{width:22px;height:22px}
+.hs.laeuft .hs-auf{opacity:.5}
+.hs-m{min-height:22px;margin:14px 0 0;font-size:14.5px;font-weight:700;color:var(--grau)}
+.ew-sperren{flex:none;height:36px;padding:0 15px;border-radius:11px;background:var(--flaeche);color:var(--tinte);font-weight:700;font-size:14.5px}

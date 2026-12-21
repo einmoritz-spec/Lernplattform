@@ -12,12 +12,16 @@
     return m && repo ? `${m[1]}/${repo}` : 'einmoritz-spec/Lernplattform';
   })();
   const BAUM_URL = `https://api.github.com/repos/${REPO}/git/trees/main?recursive=1`;
-  // große PDFs (Bücher, Zeitschriften) liegen im Repo „lernplattform-dateien“ und kommen über raw.githubusercontent.com
+  // große PDFs (Bücher) liegen im Repo „lernplattform-dateien“ und kommen über raw.githubusercontent.com
   const DATEI_REPO = 'einmoritz-spec/lernplattform-dateien';
   const DATEI_BAUM = `https://api.github.com/repos/${DATEI_REPO}/git/trees/main?recursive=1`;
   const DATEI_ROH = `https://raw.githubusercontent.com/${DATEI_REPO}/main/`;
-  const DATEI_PFAD = /^grundschule\/(literatur|zeitschriften\/pdf)\//;
+  const DATEI_PFAD = /^grundschule\/literatur\//;
+  // Zeitschrifteninhalte: nur auf freigeschalteten Geräten (gemeinsam/hefte.js), Liste aus dem Speicher; geladen wird über sw.js
+  const hefteListe = async () => { try { const r = await (await caches.open('lp-hefte-meta')).match(new URL('__hefte/liste', BASIS).href); return r ? (await r.json()).dateien.map(([path, sha, size]) => ({ path, sha, size, type: 'blob' })) : []; } catch { return []; } };
+  const gleich = (a, b) => !!a && !!b && (a.startsWith(b) || b.startsWith(a));
   const META = 'lp-off-meta';
+  const HEFT_PDF = /^grundschule\/(zeitschriften\/pdf\/|referendariat\/rathmann-)/;
   const PAUSE = 15 * 60 * 1000; // so oft wird höchstens beim Repo nachgefragt
 
   // große Bildordner nur auf Wunsch; Startbilder und kleine Ordner (Geld, Mathe, Textaufgaben …) gehören zu den Grundlagen
@@ -35,7 +39,7 @@
     } },
     { id: 'bilder', name: 'Bilder', info: 'Fotos, Material und Heftbilder der Grundschule', passt: (p) => GROSSE_BILDER.test(ORIGINAL(p)) },
     { id: 'buecher', name: 'Bücher', info: 'Fachbücher als PDF', passt: (p) => p.startsWith('grundschule/literatur/') && p.endsWith('.pdf') },
-    { id: 'hefte', name: 'Zeitschriften', info: 'Friedrich-Hefte als PDF', passt: (p) => p.startsWith('grundschule/zeitschriften/pdf/') && p.endsWith('.pdf') },
+    { id: 'hefte', name: 'Zeitschriften', info: 'Friedrich-Hefte als PDF', passt: (p) => HEFT_PDF.test(p) },
   ];
   const cacheName = (id) => 'lp-off-' + id;
   const url = (p) => DATEI_PFAD.test(p) ? DATEI_ROH + p : new URL(p, BASIS).href;
@@ -45,6 +49,8 @@
   async function leseMeta(id) {
     const r = await (await caches.open(META)).match(metaKey(id));
     const m = r ? await r.json() : {};
+    if (id === 'hefte' && m.shas && !m.neu) { m.shas = {}; await caches.delete(cacheName(id)); } // früher unter raw.githubusercontent.com abgelegt
+    if (id === 'hefte') m.neu = 1;
     return { an: !!PAKETE.find((x) => x.id === id).auto, shas: {}, anzahl: 0, bytes: 0, ...m };
   }
   async function schreibeMeta(id, m) {
@@ -74,7 +80,8 @@
       const r2 = await fetch(DATEI_BAUM, { cache: 'no-store', headers: { Accept: 'application/vnd.github+json' } });
       if (r2.ok) extra = (await r2.json()).tree.filter((x) => x.type === 'blob' && DATEI_PFAD.test(x.path));
     } catch { /* Dateien-Repo gerade nicht erreichbar */ }
-    return baum = d.tree.filter((x) => x.type === 'blob' && !DATEI_PFAD.test(x.path)).concat(extra);
+    const h = await hefteListe(), hp = new Set(h.map((x) => x.path));
+    return baum = d.tree.filter((x) => x.type === 'blob' && !DATEI_PFAD.test(x.path) && !hp.has(x.path)).concat(extra, h);
   }
 
   /* Fortschritt für die Anzeige */
@@ -91,7 +98,7 @@
     const cache = await caches.open(cacheName(p.id));
     const da = new Set(dateien.map((x) => x.path));
     for (const pf of Object.keys(m.shas)) if (!da.has(pf)) { await cache.delete(url(pf)); delete m.shas[pf]; }
-    const offen = dateien.filter((x) => m.shas[x.path] !== x.sha);
+    const offen = dateien.filter((x) => !gleich(m.shas[x.path], x.sha));
     if (!offen.length) { await schreibeMeta(p.id, m); return; }
     lauf[p.id] = { fertig: dateien.length - offen.length, gesamt: dateien.length };
     melde();
@@ -101,7 +108,7 @@
         if (aus.has(p.id)) return; // inzwischen ausgeschaltet
         const x = offen[i++];
         try {
-          const r = await fetch(url(x.path), { cache: 'no-cache' });
+          const r = await fetch(url(x.path), { cache: 'no-cache', ...(x.sha.length < 40 ? { headers: { 'x-vorrat': '1' } } : {}) }); // kurze Prüfsumme = geschützte Heftdatei
           if (r.ok) {
             const buf = await r.clone().arrayBuffer();
             await cache.put(url(x.path), r);
@@ -143,7 +150,8 @@
   let erstesMal = true;
   async function status() {
     if (erstesMal) { erstesMal = false; if (!(await leseMeta('kern')).anzahl) abgleichen(true); }
-    return Promise.all(PAKETE.map(async (p) => {
+    const frei = !!window.Hefte?.frei();
+    return Promise.all(PAKETE.filter((p) => p.id !== 'hefte' || frei).map(async (p) => {
       const m = await leseMeta(p.id);
       const gespeichert = Object.keys(m.shas).length;
       return { id: p.id, name: p.name, info: p.info, auto: !!p.auto, an: m.an, anzahl: m.anzahl, bytes: m.bytes, gespeichert,

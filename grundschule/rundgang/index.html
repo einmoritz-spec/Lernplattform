@@ -501,6 +501,8 @@ const PL={"start":[[96,56],[230,52],[1040,98],[640,768],[987,789],[1408,98],[260
 let akt=0,pAkt=-1;
 // Stationen
 let gAlt="";
+/* Zeitschriften nur, wenn sie auf diesem Gerät freigeschaltet sind (gemeinsam/hefte.js) */
+{let f;try{f=localStorage.getItem("lernplattform:hefte")}catch{}if(!f){const i=ST.findIndex(s=>s.id==="zeitschriften");if(i>=0)ST.splice(i,1)}}
 $("#stat").innerHTML=ST.map((s,i)=>{const h=s.g!==gAlt?`<h3>${esc(s.g)}</h3>`:"";gAlt=s.g;return h+`<button data-i="${i}" style="--f:${s.f}"><i></i>${esc(s.t)}</button>`}).join("");
 function pins(s){
   if(s.handy){

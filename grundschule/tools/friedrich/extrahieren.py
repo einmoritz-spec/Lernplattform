@@ -14,7 +14,7 @@ from pathlib import Path
 import pymupdf as fitz
 from PIL import Image
 
-BASIS = Path(__file__).resolve().parents[2]          # grundschule/
+from ort import BASIS   # privates Repo „lernplattform-hefte“
 DPI = 200
 
 # ---------------------------------------------------------------- Hilfen

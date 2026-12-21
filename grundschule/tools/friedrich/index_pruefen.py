@@ -3,7 +3,7 @@
 import re, sys, pathlib, warnings
 warnings.filterwarnings("ignore")
 import pymupdf
-BASIS = pathlib.Path(__file__).resolve().parents[2]
+from ort import BASIS   # privates Repo „lernplattform-hefte“
 ART = {"UNTERRICHTSIDEE": "Unterrichtsidee", "UNTERRICHTSIDEEN": "Unterrichtsidee", "GRUNDLAGEN": "Grundlagen",
        "MAGAZIN": "Magazin", "THEMA": "Grundlagen", "PRAXIS": "Unterrichtsidee"}
 
@@ -44,5 +44,5 @@ def main():
         for x in neu:
             art = ART.get(x["kopf"], "Unterrichtsidee")
             zus += f'\n## {x["titel"]} | {x["seite"]} | {art}\nthemen: \n'
-        pathlib.Path(BASIS / "zeitschriften" / f"{hid}.md").write_text(t.rstrip() + "\n" + zus, encoding="utf-8")
+        (BASIS / "zeitschriften" / f"{hid}.md").write_text(t.rstrip() + "\n" + zus, encoding="utf-8")
 main()

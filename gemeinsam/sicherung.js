@@ -29,6 +29,7 @@
     const f = window.LernplattformFachwahl?.fach || location.pathname.split('/').filter(Boolean).find((x) => FAECHER[x]);
     return FAECHER[f] ? f : '';
   };
+  const HEFTE = 'lernplattform:hefte'; // Schlüssel für die Zeitschrifteninhalte: bleibt auf dem Gerät (gemeinsam/hefte.js)
   const gesperrt = () => { try { const f = localStorage.getItem(SPERRE) || ''; return FAECHER[f] ? f : ''; } catch { return ''; } };
 
   /* ---------- Kodieren ---------- */
@@ -146,7 +147,7 @@
   async function erstellen({ mitDateien = true, fach = '', mitPapierkorb = true, link = false } = {}) {
     if (fach && !FAECHER[fach]) fach = '';
     const ls = {};
-    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && !k.startsWith(SYNC) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && k !== HEFTE && !k.startsWith(SYNC) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
     const dbs = [];
     for (const name of (await dbNamen()).filter((n) => (!fach || FAECHER[fach].dbs.includes(n)) && (mitPapierkorb || n !== 'gsp-papierkorb'))) {
       const d = await dbLesen(name).catch(() => null);
@@ -233,12 +234,12 @@
     // Beobachtungen: bleiben, wenn die Sicherung keine enthält oder dieselben (gleiche Schlüsselkennung) – Einträge hier sind dann nie älter
     const kid = (t) => { try { return JSON.parse(t).kid; } catch { return null; } }, hierK = localStorage.getItem(BEOB + 'k'), dortK = d.localStorage[BEOB + 'k'];
     const beobBleibt = !!hierK && (!dortK || kid(hierK) === kid(dortK));
-    const geraet = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k?.startsWith(SYNC) || (k?.startsWith(BEOB) && beobBleibt)) geraet[k] = localStorage.getItem(k); }
+    const geraet = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k === HEFTE || k?.startsWith(SYNC) || (k?.startsWith(BEOB) && beobBleibt)) geraet[k] = localStorage.getItem(k); }
     const lsSetzen = () => {
       if (fach) {
         for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k != null && gehoert(fach, k)) localStorage.removeItem(k); }
       } else localStorage.clear();
-      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE || k.startsWith(SYNC) || (fach && !gehoert(fach, k))) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
+      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE || k === HEFTE || k.startsWith(SYNC) || (fach && !gehoert(fach, k))) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
       if (nur) localStorage.setItem(SPERRE, nur);
       for (const [k, v] of Object.entries(geraet)) localStorage.setItem(k, v);
     };
