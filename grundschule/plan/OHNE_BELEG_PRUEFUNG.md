@@ -2252,3 +2252,13 @@ vor allem mit Perspektivrahmen, Lehrplänen, BMLEH-Fibeln und Heften; Webquellen
 - Fahrzeugbau: „über Rundhölzer gerollt“ und die Ausbreitung nach Indien/China gestrichen (keine zitierfähige Quelle).
 
 **Ältere Quellen, die noch zu prüfen sind:** Planet Wissen (Wolle), wissen.de (Weberei), Stuttgarter Zeitung (Vögel auf Euroscheinen), visit.brussels, dezeen, designingbuildings.co.uk (EU-Gebäude).
+
+### Sechste Runde (21.12.2026): Deutsch
+
+16 Themen mit Bildungsstandards 2022 (neu: `kmkdp22`), Lehrplänen Sachsen-Anhalt und Thüringen, Scheerer-Neumann, Spinner und Heften belegt, alle am Volltext geprüft (keine Websuche).
+Vorlesen: Satz „95 Prozent aller Wörter“ (ohne Quelle) durch eine belegte Aussage aus Fördermagazin 4/2024 ersetzt.
+Mathe: neun Überschriften ohne Inhalt entfernt (darunter stand nur noch ein Merksatz); drei doppelte Merksätze gestrichen, einer belegt.
+
+Stand über alle Sachinfos: 5175 Belege, 356 Marken.
+
+**Noch offen:** Werken (z. B. Kraftwerk, Feilen, Schaltzeichen, Webgeräte), Mathe (z. B. Geodreieck, Körper), Reste in Beschreiben, Brief, Sagen, Märchen-Gattung, Orts- und Lebensgeschichte sowie einzelne Unterrichtstipps.
