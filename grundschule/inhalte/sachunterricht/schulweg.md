@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Als Fußgänger sicher unterwegs: Ampel, Zebrastreifen, Sichtbarkeit und Verkehrszeichen.
 lehrplan: lsa-s12-umgebung, lsa-s12-verkehr, he-s-raum, th26-s-19, th15-s-17, pr-mob, pr-geo-dah2, pr-geo-dah3, pr-ls-geo12, pr-ls-mob, pr-geo-dah1
 bild: sachunterricht/ampel.svg
-buch: dvrkv 1 | vmsfg 1 | dvrsw 1 | dguvsw 1 | stvo13 1
+buch: dvrkv 1 | vmsfg 1 | dvrsw 1 | dguvsw 1 | stvo13 1 | vmssw 1 | adamo 1 | vmsra 1 | adasw 1
 schlagworte: Schulweg, Verkehrserziehung, Fußgänger, Ampel, Zebrastreifen, Bordsteinkante, links rechts links, Sichtbarkeit, Reflektoren, Verkehrszeichen, Schulbus, Bahnübergang, Ablenkung, Handy
 ---
 ## Sachinfo
@@ -15,23 +15,25 @@ Kinder lernen: **Anhalten, Schauen, Hören, Gehen.** [[ohne Beleg]]
 
 ### Regeln für Fußgänger
 - Auf dem **Gehweg** gehen. Fehlen Gehweg und Seitenstreifen: innerorts am rechten oder linken Rand, außerorts am linken Rand gehen [[stvo13 1]]
-- An der **Bordsteinkante** stehen bleiben und **links – rechts – links** schauen, bevor man die Straße überquert [[ohne Beleg]]
+- An der **Bordsteinkante** stehen bleiben und **links – rechts – links** schauen, bevor man die Straße überquert [[vmssw 1]]
 - **Ampel:** bei Grün gehen, auch dann nach links und rechts schauen [[ohne Beleg]]
-- **Zebrastreifen:** warten, Blickkontakt zum Fahrer [[ohne Beleg]]
-- **Ohne Ampel:** nur dort queren, wo die Straße gut einsehbar ist [[dvrsw 1]]; nicht zwischen parkenden Autos hervortreten [[ohne Beleg]]
+- **Zebrastreifen:** warten, bis das Auto angehalten hat, Blickkontakt aufnehmen und zügig gehen [[adamo 1]]
+- **Ohne Ampel:** nur dort queren, wo die Straße gut einsehbar ist [[dvrsw 1]]; nie aus einer Parklücke, hinter Baustellen oder Bäumen direkt auf die Straße laufen [[vmssw 1]]
 - Am **Bahnübergang** bei rotem Blinklicht, geschlossener Schranke oder nahendem Zug vor dem Andreaskreuz warten [[stvo13 1]]
 
 ### Sichtbarkeit
 **Helle, auffallende Kleidung** und in der dunklen Jahreszeit **Reflektoren** an Kleidung und Schultasche sorgen dafür, dass Kinder rechtzeitig gesehen werden. [[dguvsw 1]]
 
-### Toter Winkel [[ohne Beleg]]
-Lkw-Fahrer können Kinder neben und vor dem Fahrzeug nicht sehen. **Nie** direkt neben einem abbiegenden Lkw stehen, **Abstand halten**.
+### Toter Winkel
+Wer rechts neben einem Fahrzeug steht oder fährt, gerät in den „toten Winkel“ und wird nicht gesehen. [[vmsra 1]]
+
+Lkw-Fahrer können Kinder neben und vor dem Fahrzeug nicht sehen. **Nie** direkt neben einem abbiegenden Lkw stehen, **Abstand halten**. [[ohne Beleg]]
 
 ### Ablenkung [[ohne Beleg]]
 Handy, Kopfhörer, Spielen und Reden lenken ab – im Straßenverkehr ist das gefährlich: Handy und Kopfhörer wegstecken.
 
 ### Elterntaxi
-Viele Eltern fahren ihre Kinder mit dem Auto, das sorgt für **Gedränge** vor der Schule. Besser: **Laufbus**, **Haltestellen** in Entfernung, Fahrgemeinschaften. [[ohne Beleg]]
+Viele Eltern fahren ihre Kinder mit dem Auto, das sorgt für **Gedränge** vor der Schule. [[ohne Beleg]] Besser: nach genügend Übung selbst gehen oder in einer Gruppe, z. B. im **„Laufbus“**. [[adasw 1]]
 
 > Der kürzeste Weg ist nicht immer der sicherste. Ein Schulwegplan zeigt sichere Übergänge. [[dguvsw 1]]
 
@@ -75,13 +77,13 @@ Im abgedunkelten Raum mit Taschenlampe verschiedene Stoffe (dunkel, hell, Reflek
 - der Schulweg: wird vorher mehrfach geübt, am besten vor Ort mit den Eltern; gewählt wird der sicherste, nicht der kürzeste Weg [[ohne Beleg]]
 - der Schulwegplan: zeigt sichere Übergänge [[ohne Beleg]]
 - die Gefahrenstelle: Beim Schulwegplan werden Gefahrenstellen markiert [[ohne Beleg]]
-- der Laufbus: besser als das Elterntaxi, das Chaos vor der Schule erzeugt [[ohne Beleg]]
+- der Laufbus: Gruppe von Kindern, die gemeinsam zur Schule geht [[adasw 1]]
 - das Elterntaxi: Viele Eltern fahren ihre Kinder mit dem Auto, das erzeugt Chaos vor der Schule [[ohne Beleg]]
 ### Regeln für Fußgänger
 - der Gehweg: Hier geht man möglichst weit von der Fahrbahn entfernt [[ohne Beleg]]
-- die Bordsteinkante: Hier bleibt man stehen und schaut links – rechts – links, bevor man die Straße überquert [[ohne Beleg]]
+- die Bordsteinkante: Hier bleibt man stehen und schaut links – rechts – links, bevor man die Straße überquert [[vmssw 1]]
 - die Ampel: bei Grün gehen, auch dann nach links und rechts schauen [[ohne Beleg]]
-- der Zebrastreifen: warten, Blickkontakt zum Fahrer [[ohne Beleg]]
+- der Zebrastreifen: warten, bis das Auto angehalten hat, Blickkontakt aufnehmen, zügig gehen [[adamo 1]]
 - der Bahnübergang: bei Blinklicht und geschlossener Schranke warten [[ohne Beleg]]
 ### Sichtbarkeit und Gefahren
 - der Reflektor: an Kleidung und Schultasche; damit werden Kinder in der dunklen Jahreszeit rechtzeitig gesehen [[dguvsw 1]]

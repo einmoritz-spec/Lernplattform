@@ -5,14 +5,14 @@ klassen: 3, 4
 kurz: Knochen, Gelenke und Muskeln – wie wir uns bewegen und warum Bewegung gesund ist.
 lehrplan: lsa-s34-mensch, he-s-natur, th26-s-1, th26-s-5, th15-s-2, pr-nawi-tb4, pr-ges
 bild: sachunterricht/skelett.svg
-buch: iqsk 1 | iqws 1 | iqkn 1 | iqha 1 | iqfu 1 | iqsch 1 | iqkni 1 | iqseh 1 | lef 43, 45
+buch: iqsk 1 | iqws 1 | iqkn 1 | iqha 1 | iqfu 1 | iqsch 1 | iqkni 1 | iqseh 1 | lef 43, 45 | iqge 1 | iqhue 1 | gbbew 1 | iqmu 1
 schlagworte: Skelett, Knochen, Gelenke, Muskeln, Wirbelsäule, Schädel, Rippen, Beuger, Strecker, Bewegung, Haltung, Kugelgelenk, Scharniergelenk, Sitzhaltung
 ---
 ## Sachinfo
 ### Das Skelett
 Das **Skelett** eines Erwachsenen besteht aus **etwa 210 Knochen**; es trägt den Körper und ist zugleich sehr beweglich. [[iqsk 1]] Kinder haben mehr einzelne Knochen: Kreuz- und Steißbein etwa bestehen bei ihnen noch aus mehreren Wirbelknochen, die erst nach und nach zusammenwachsen. [[iqws 1]] Knochen sind **lebendig**: Zellen bauen ständig neues Knochenmaterial auf, und die Knochen wachsen bis gegen Ende der Pubertät in die Länge. [[iqkn 1]]
 
-Das Skelett **stützt** den Körper, **schützt** Organe (Schädel – Gehirn, Rippen – Herz und Lunge, Wirbelsäule – Rückenmark) und ermöglicht zusammen mit den Muskeln **Bewegung**. Im Knochenmark werden **Blutzellen** gebildet. [[ohne Beleg]]
+Das Skelett **stützt** den Körper, **schützt** Organe (Schädel – Gehirn, Rippen – Herz und Lunge, Wirbelsäule – Rückenmark) und ermöglicht zusammen mit den Muskeln **Bewegung**. [[ohne Beleg]] Im roten Knochenmark werden **Blutzellen** gebildet. [[iqkn 1]]
 
 ### Wichtige Teile
 Die **Wirbelsäule** hält den Körper aufrecht und verbindet Kopf, Brustkorb, Becken, Schultern, Arme und Beine. [[iqws 1]] Jede **Hand** hat 27 Knochen, davon 8 Handwurzelknochen [[iqha 1]], jeder **Fuß** 26, davon 7 Fußwurzelknochen. [[iqfu 1]]
@@ -26,12 +26,12 @@ Gelenke sind bewegliche Verbindungen zwischen Knochen:
 - **Drehgelenk** (Hals) [[ohne Beleg]]
 - **Sattelgelenk** (Daumen) [[ohne Beleg]]
 
-**Knorpel** schützt die Knochenenden, **Gelenkschmiere** verringert Reibung, **Bänder** halten Gelenke stabil. [[ohne Beleg]]
+Eine glatte Schicht aus **Knorpel** überzieht die Knochenenden, damit sie wenig aneinander reiben, und verteilt den Druck. [[iqge 1]] Die **Gelenkflüssigkeit** („Gelenkschmiere“) wirkt wie ein Schmiermittel. [[iqhue 1]] **Bänder** halten Gelenke stabil. [[gbbew 1]]
 
 ### Muskeln
 Zieht sich ein Muskel **zusammen**, überträgt die **Sehne** den Zug auf den Knochen – so bewegt sich der Knochen. [[iqseh 1]]
 
-**Beuger und Strecker** arbeiten als **Gegenspieler** (Bizeps beugt den Arm, Trizeps streckt ihn). Muskeln werden durch Training stärker. **Herzmuskel** und **glatte Muskeln** (Darm) arbeiten ohne unseren Willen. [[ohne Beleg]]
+**Beuger und Strecker** arbeiten als **Gegenspieler**: Zum Beugen des Unterarms zieht sich der Bizeps zusammen, während der Trizeps sich entspannt. [[iqmu 1]] Muskeln werden durch Training stärker. **Herzmuskel** und **glatte Muskeln** (Darm) arbeiten ohne unseren Willen. [[ohne Beleg]]
 
 ### Gesund bleiben
 Regelmäßige Bewegung (mindestens 1 Stunde am Tag), **Aufwärmen** und **Dehnen** beim Sport, gute Sitzhaltung und Pausen vom Sitzen, Schultasche richtig tragen (beide Gurte, nahe am Rücken, höchstens ca. 10 bis 12 % des Körpergewichts), **Schutzkleidung** (Helm, Knieschoner). [[ohne Beleg]]
@@ -87,19 +87,19 @@ Mit Fingern am Kniegelenk Kniescheibe, Gelenkspalt und Bewegung spüren; Knie be
 - die Rippe: schützt Herz und Lunge [[ohne Beleg]]
 - der Oberschenkelknochen: der längste und stärkste Knochen [[ohne Beleg]]
 ### Gelenke
-- das Gelenk: bewegliche Verbindung zwischen Knochen [[ohne Beleg]]
+- das Gelenk: bewegliche Verbindung zwischen Knochen [[iqge 1]]
 - das Kugelgelenk: Gelenk, das Bewegung in viele Richtungen erlaubt (Schulter, Hüfte) [[ohne Beleg]]
 - das Scharniergelenk: Gelenk, das sich wie eine Tür bewegt (Ellenbogen, Finger) [[ohne Beleg]]
 - das Drehgelenk: Gelenk am Hals [[ohne Beleg]]
 - das Sattelgelenk: Gelenk am Daumen [[ohne Beleg]]
-- der Knorpel: schützt die Knochenenden [[ohne Beleg]]
-- die Gelenkschmiere: verringert die Reibung im Gelenk [[ohne Beleg]]
-- das Band: hält Gelenke stabil [[ohne Beleg]]
+- der Knorpel: glatte Schicht auf den Knochenenden, damit sie wenig aneinander reiben [[iqge 1]]
+- die Gelenkschmiere: verringert die Reibung im Gelenk [[iqhue 1]]
+- das Band: hält Gelenke stabil [[gbbew 1]]
 ### Muskeln und Bewegung
 - der Muskel: bewegt Knochen durch Zusammenziehen; Muskeln können nur ziehen, nicht drücken [[ohne Beleg]]
 - der Beuger: Muskel, der ein Gelenk beugt (Bizeps beugt den Arm) [[ohne Beleg]]
 - der Strecker: Muskel, der ein Gelenk streckt (Trizeps streckt den Arm) [[ohne Beleg]]
-- der Gegenspieler: Muskeln, die gegensätzlich arbeiten, wie Beuger und Strecker [[ohne Beleg]]
+- der Gegenspieler: Muskeln, die gegensätzlich arbeiten, wie Beuger und Strecker [[iqmu 1]]
 - der Herzmuskel: Muskel, der ohne unseren Willen arbeitet [[ohne Beleg]]
 - die glatten Muskeln: Muskeln, die ohne unseren Willen arbeiten (Darm) [[ohne Beleg]]
 ### Gesund bleiben

@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Grundfaltformen, Falzbein richtig benutzen, Faltarbeiten und Origami.
 lehrplan: th26-we-1, th26-we-2, th10-we-2, pr-te-tb1, pr-te-dah1
 bild: werken/falten.svg
-buch: lpwe10 10 | lpwe26 10
+buch: lpwe10 10 | lpwe26 10 | bsm20 1
 laender: th
 schlagworte: Falten, Falzen, Falzbein, Grundfaltformen, Kante auf Kante, Ecke auf Ecke, Talfalte, Bergfalte, Origami, Faltschachtel, Papierschiff, Laufrichtung, Karton, Rillen
 ---
@@ -21,8 +21,10 @@ In der Schuleingangsphase falten Kinder auf der Basis einfacher Grundfaltformen,
 - Von der Mitte aus zu den Seiten **streichen** und erst dann die Kante scharf falzen.
 - Bei Karton zuerst **rillen**, dann falten; Faltlinie möglichst in **Laufrichtung**.
 
-### Talfalte und Bergfalte [[ohne Beleg]]
-Bei der **Talfalte** liegt der Knick unten wie ein Tal, bei der **Bergfalte** zeigt er nach oben wie ein Bergrücken. In Faltanleitungen werden sie mit unterschiedlichen Linien gezeichnet (Talfalte gestrichelt, Bergfalte Strich-Punkt).
+### Talfalte und Bergfalte
+Bei der **Talfalte** liegt der Knick unten wie ein Tal, bei der **Bergfalte** zeigt er nach oben wie ein Bergrücken. Es ist dieselbe Falte, nur von der anderen Seite betrachtet. [[bsm20 1]]
+
+In Faltanleitungen werden sie mit unterschiedlichen Linien gezeichnet (Talfalte gestrichelt, Bergfalte Strich-Punkt). [[ohne Beleg]]
 
 ### Grundfaltformen [[ohne Beleg]]
 Viele Faltarbeiten beginnen mit einfachen Grundformen: **Buchfaltung** (halbiert zum Rechteck), **Dreieck** (Diagonale), **Drachenform** (zwei Kanten zur Diagonale), **Schrankfaltung** (beide Seiten zur Mitte) und **Doppeldreieck/Doppelquadrat**. Aus ihnen entstehen Schiff, Becher, Hut, Fisch, Hund, Fröbelstern oder Schachteln.

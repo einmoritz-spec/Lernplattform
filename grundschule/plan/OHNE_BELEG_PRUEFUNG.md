@@ -2196,3 +2196,16 @@ Die Webquellen wurden über die Textauszüge der Suche geprüft, nicht auf der g
 - Skelett: etwa 210 statt 206 Knochen (IQWiG); Knie ist ein Dreh-Scharniergelenk. Pubertät: Beginn etwa 9. bzw. 11. Lebensjahr (IQWiG).
 - Schulweg: Sichtweiten „25 m / über 100 m“ ohne Quelle entfernt; Gehen ohne Gehweg nach § 25 StVO. Fahrrad: Rückstrahler nach § 67 StVZO, Verkehrszeichen nach § 39 StVO.
 - Erfindungen: Goebel als Erfinder der Glühlampe entfernt (widerlegte Legende); Watt hat die Dampfmaschine verbessert, nicht erfunden. Energie: Kernkraftwerke sind abgeschaltet.
+
+### Zweite Runde (21.12.2026): weitere Belege für die markierten Stellen
+
+In 21 der 32 Themen Quellen ergänzt (Belege in den 32 Sachinfos: 226 → 305). Die Zahl der Marken sinkt nur von 233 auf 225, weil bisher ganz markierte Absätze und Abschnitte aufgeteilt wurden: Belegtes trägt jetzt die Quelle, die Marke steht nur noch am unbelegten Rest.
+Auch hier gilt: Webquellen über Textauszüge der Suche geprüft, nicht auf der ganzen Seite. DGUV 204-008 zusätzlich S. 80–127 ausgewertet.
+
+**Inhaltlich berichtigt:**
+- Wetter: Cumulus sind Haufen-/Schönwetterwolken, keine „Schäfchenwolken“; Cirrus heißt Federwolke, nicht Schleierwolke (Schleier = Cirrostratus, DWD). Auch im Wortschatz geändert.
+- Sachsen-Anhalt: Landschaften nach Himmelsrichtungen geordnet (Fläming im Osten, Harz im Westen). Hessen: Welterbe Mathildenhöhe Darmstadt ergänzt.  Salziger See gestrichen (seit Ende des 19. Jh. weitgehend trockengelegt; aus dem Gedächtnis, ohne Quelle).
+- Erste Hilfe: Verdacht auf Knochenbruch: beruhigen, nicht bewegen, 112. Schulweg: am Zebrastreifen warten, bis das Auto angehalten hat.
+- Mobbing: „über längere Zeit“, durch eine oder mehrere Personen. Schwangerschaft: 40 Wochen.
+
+**Noch offen:** v. a. Demokratie, Magnetismus, Kompass, Medien, Ortsgeschichte, Lebensgeschichte, Beschreiben, Brief und Werken (Programmieren, Kleisterpapier, Seilwinde/Kran, Getriebe). Danach: 164 Abschnitte ohne Quelle und ohne Marke in 60 anderen Themen.

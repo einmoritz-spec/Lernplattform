@@ -6,7 +6,7 @@ kurz: Landkreise, Städte, Harz, Elbe, Börde und Welterbe in Sachsen-Anhalt.
 laender: lsa
 lehrplan: lsa-s34-bundesland, lsa-s34-region, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-lsa.svg
-buch: lsast 1 | lsakk 1 | lpslsa26 24
+buch: lsast 1 | lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | lsawb 1
 schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, Harz, Brocken, Elbe, Saale, Bode, Börde, Altmark, Nationalpark Harz, Biosphärenreservat Mittelelbe, Himmelsscheibe von Nebra, Bauhaus, Landkreise
 ---
 ## Sachinfo
@@ -15,19 +15,21 @@ schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, 
 
 Magdeburg liegt an der Elbe. Weitere Städte: Wittenberg, Stendal, Halberstadt, Quedlinburg, Naumburg, Merseburg. Nachbarländer: Niedersachsen, Brandenburg, Sachsen, Thüringen. [[ohne Beleg]]
 
-### Landschaft (Naturraumgliederung) [[ohne Beleg]]
-- **Norden:** Tiefland, Altmark (flach, Wälder, Elbniederung)
-- **Mitte:** Magdeburger Börde mit sehr fruchtbaren Böden (Weizen, Zuckerrüben), Elbe
-- **Süden und Westen:** Harz mit dem **Brocken** (1 141 m, höchster Berg), Hügelland mit dem Saale-Unstrut-Gebiet (Weinbau), Fläming
-- **Flüsse:** Elbe, Saale, Mulde, Unstrut, Bode, Havel
-- **Seen:** Süßer und Salziger See, Goitzsche
+### Landschaft (Naturraumgliederung)
+- **Norden:** Altmark, teils eben, teils flachwellig, mit der Colbitz-Letzlinger Heide [[lsagm 1]]
+- **Mitte:** Magdeburger Börde mit besonders fruchtbaren Schwarzböden [[lsakk 1]] (Weizen, Zuckerrüben) [[ohne Beleg]]
+- **Westen:** Harz mit dem **Brocken** (1 141 m, höchster Berg) [[lsakk 1]]
+- **Osten:** Fläming an der Grenze zu Brandenburg, südlich davon die Dübener Heide [[lsagm 1]]
+- **Süden:** Hügelland mit dem Saale-Unstrut-Gebiet (Weinbau) [[ohne Beleg]]
+- **Flüsse:** Elbe (302 km im Land), Saale (179 km), Bode (166 km) [[lsagm 1]], dazu Mulde, Unstrut, Havel [[ohne Beleg]]
+- **Seen:** Süßer See, Goitzsche [[ohne Beleg]]
 
-### Natur und Kultur [[ohne Beleg]]
-- **Nationalpark Harz** (Luchs, Brockenbahn) und **Biosphärenreservat Mittelelbe** (Elbebiber, Auenwälder)
-- **Gartenreich Dessau-Wörlitz**
-- **UNESCO-Welterbe:** Quedlinburg, Naumburger Dom, Bauhaus in Dessau, Lutherstätten in Wittenberg und Eisleben
-- **Himmelsscheibe von Nebra:** rund 3 600 Jahre alt, älteste bekannte konkrete Darstellung des Himmels, im Landesmuseum in Halle
-- Magdeburger Dom, Burg Falkenstein, Hexentanzplatz und Bodetal bei Thale
+### Natur und Kultur
+- **Nationalpark Harz** mit dem Brocken als höchstem Punkt [[nphar 1]] und **Biosphärenreservat Mittelelbe** [[lsawb 1]]
+- Luchs und Brockenbahn im Harz, Elbebiber und Auenwälder an der Elbe [[ohne Beleg]]
+- **UNESCO-Welterbe:** Quedlinburg, Naumburger Dom, Bauhaus in Dessau, Gartenreich Dessau-Wörlitz, Luthergedenkstätten in Wittenberg und Eisleben [[lsawb 1]]
+- **Himmelsscheibe von Nebra:** rund 3 600 Jahre alt, älteste bekannte konkrete Darstellung des Himmels, im Landesmuseum in Halle [[ohne Beleg]]
+- Magdeburger Dom, Burg Falkenstein, Hexentanzplatz und Bodetal bei Thale [[ohne Beleg]]
 
 ### Wappen und Politik
 Das Landeswappen vereint Zeichen der früheren Landesteile, u. a. Adler und den **Bären von Anhalt**; die Landesflagge ist **gelb-schwarz**. [[ohne Beleg]]
@@ -70,8 +72,8 @@ Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser 
 ## Wortschatz
 ### Land und Verwaltung
 - das Bundesland: Teil Deutschlands mit eigener Landesregierung und eigenem Landtag; Sachsen-Anhalt wurde 1990 wiedergegründet [[ohne Beleg]]
-- die Landeshauptstadt: Sitz der Landesregierung; in Sachsen-Anhalt ist es Magdeburg [[ohne Beleg]]
-- der Landkreis: Verwaltungseinheit; Sachsen-Anhalt hat 11 Landkreise [[ohne Beleg]]
+- die Landeshauptstadt: Sitz der Landesregierung; in Sachsen-Anhalt ist es Magdeburg [[lsakk 1]]
+- der Landkreis: Verwaltungseinheit; Sachsen-Anhalt hat 11 Landkreise [[lsakk 1]]
 - die Kreisstadt: Hauptort eines Landkreises [[ohne Beleg]]
 - die kreisfreie Stadt: Stadt ohne Landkreis; in Sachsen-Anhalt Magdeburg, Halle und Dessau-Roßlau [[lsakk 1]]
 - der Landtag: Parlament des Landes; er sitzt in Magdeburg [[ohne Beleg]]
@@ -79,14 +81,14 @@ Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser 
 ### Landschaft
 - die Altmark: flaches Tiefland im Norden mit Wäldern und Elbniederung [[ohne Beleg]]
 - die Börde: Landschaft mit sehr fruchtbaren Böden (Weizen, Zuckerrüben); die Magdeburger Börde liegt in der Mitte [[ohne Beleg]]
-- der Brocken: höchster Berg Sachsen-Anhalts (1 141 m) im Harz [[ohne Beleg]]
+- der Brocken: höchster Berg Sachsen-Anhalts (1 141 m) im Harz [[lsakk 1]]
 - die Elbe: Fluss, an dem Magdeburg liegt [[ohne Beleg]]
 - die Saale: Fluss, an dem Halle liegt [[ohne Beleg]]
 - das Saale-Unstrut-Gebiet: Hügelland mit Weinbau [[ohne Beleg]]
 ### Natur und Kultur
 - das Biosphärenreservat: Schutzgebiet, z. B. Mittelelbe mit Elbebiber und Auenwäldern [[ohne Beleg]]
 - der Nationalpark: Schutzgebiet für Natur; in Sachsen-Anhalt der Nationalpark Harz mit Luchs und Brockenbahn [[ohne Beleg]]
-- das Welterbe: von der UNESCO geschützte Stätte, z. B. Quedlinburg, Naumburger Dom, Bauhaus in Dessau [[ohne Beleg]]
+- das Welterbe: von der UNESCO geschützte Stätte, z. B. Quedlinburg, Naumburger Dom, Bauhaus in Dessau [[lsawb 1]]
 - die Himmelsscheibe von Nebra: rund 3 600 Jahre alt, älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[ohne Beleg]]
 
 ## Bücher und Medien

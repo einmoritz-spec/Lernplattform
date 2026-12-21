@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Fördermittel, feste Rolle und Seilwinde, Kran und Bauaufzug bauen, Lasten mit einer Sperrvorrichtung sichern.
 lehrplan: th26-we-10, th26-we-11, th26-we-12, th10-we-21, th10-we-22, th10-we-23, th10-we-24, pr-te-tb2, pr-te-dah2
 bild: werken/kran.svg
-buch: lpwe10 22, 23, 24 | leisr 1 | leigr 1
+buch: lpwe10 22, 23, 24 | leisr 1 | leigr 1 | dmkt88 1
 laender: th
 schlagworte: Fördertechnik, Fördermittel, Kran, Turmdrehkran, Ausleger, Gegengewicht, Laufkatze, Haken, Seil, Rolle, Umlenkrolle, Seilwinde, Kurbel, Trommel, Bauaufzug, Seilbahn, Sperrrad, Sperrklinke, Sperrvorrichtung, Baustelle, Sicherheit, Flaschenzug
 ---
@@ -43,8 +43,10 @@ Kinder kennen die vielfältigen Gefahren an Kranen und anderen Fördermitteln un
 
 Baustellen sind keine Spielplätze: nie betreten, **nie unter schwebende Lasten** treten, Absperrungen beachten. Auf Baustellen tragen Arbeiter Helm und Sicherheitsschuhe. Kranführer/in, Maurer/in, Bauarbeiter/in sind Berufe auf der Baustelle (BO). [[ohne Beleg]]
 
-### Geschichte [[ohne Beleg]]
-Schon in der Antike hoben Menschen Lasten mit Seilen und Rollen; die Römer bauten Kräne mit Flaschenzügen, die von Menschen in großen **Treträdern** angetrieben wurden. Im Mittelalter halfen Tretradkräne beim Bau von Domen und Burgen (KB).
+### Geschichte
+Schon in der Antike hoben Menschen Lasten mit Seilen und Rollen; die Römer bauten Kräne mit Flaschenzügen, die von Menschen in großen **Treträdern** angetrieben wurden. Im Mittelalter halfen Tretradkräne beim Bau von Domen und Burgen (KB). [[ohne Beleg]]
+
+In mittelalterlichen **Häfen** luden Tretradkräne Schiffe ein und aus. Der Name kommt vom Vogel: Die hohen Ausleger erinnerten an **Kraniche**. [[dmkt88 1]]
 
 ## Typische Fehler
 - Ausleger ohne Gegengewicht – das Modell kippt bei Last.

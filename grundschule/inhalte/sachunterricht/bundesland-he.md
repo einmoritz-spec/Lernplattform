@@ -6,7 +6,7 @@ kurz: Landkreise, Städte, Flüsse, Mittelgebirge und Besonderheiten Hessens.
 laender: he
 lehrplan: he-s-raum, he-s-zeit, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-he.svg
-buch: khp26 1 | hlt24 1 | tihe20 1 | rpks 1
+buch: khp26 1 | hlt24 1 | tihe20 1 | rpks 1 | unjb21 1
 schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn, Fulda, Rhön, Wasserkuppe, Vogelsberg, Taunus, Odenwald, Nationalpark Kellerwald-Edersee, Grube Messel, Brüder Grimm, Landkreise
 ---
 ## Sachinfo
@@ -24,7 +24,7 @@ schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn,
 
 ### Natur und Kultur
 - **Nationalpark Kellerwald-Edersee** (alte Buchenwälder, UNESCO-Weltnaturerbe) [[ohne Beleg]]
-- **UNESCO-Welterbe:** Bergpark in Kassel mit Herkules und Löwenburg (seit 2013) [[rpks 1]], Kloster Lorsch, Oberes Mittelrheintal, **Grube Messel** bei Darmstadt (Fossilien) [[ohne Beleg]]
+- **UNESCO-Welterbe:** Bergpark in Kassel mit Herkules und Löwenburg (seit 2013) [[rpks 1]], Kloster Lorsch, Oberes Mittelrheintal, Mathildenhöhe Darmstadt und die Fossilienfundstätte **Grube Messel** [[unjb21 1]]
 - **Römerkastell Saalburg** am Limes [[ohne Beleg]]
 - **Brüder Grimm:** lebten in Hanau, Kassel und Marburg (Deutsche Märchenstraße, Grimmwelt in Kassel) [[ohne Beleg]]
 - **Goethe** stammt aus Frankfurt [[ohne Beleg]]
@@ -86,9 +86,9 @@ Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Gr
 - die Wetterau: Ebene in Hessen [[ohne Beleg]]
 ### Natur und Kultur
 - das Weltnaturerbe: von der UNESCO geschützte Natur, z. B. die alten Buchenwälder im Nationalpark Kellerwald-Edersee [[ohne Beleg]]
-- das Welterbe: von der UNESCO geschützte Stätte, z. B. Bergpark Wilhelmshöhe, Kloster Lorsch, Oberes Mittelrheintal, Grube Messel [[ohne Beleg]]
+- das Welterbe: von der UNESCO geschützte Stätte, z. B. Bergpark Wilhelmshöhe, Kloster Lorsch, Oberes Mittelrheintal, Grube Messel [[unjb21 1]]
 - der Nationalpark: Schutzgebiet für Natur; in Hessen der Nationalpark Kellerwald-Edersee [[ohne Beleg]]
-- die Grube Messel: Welterbe bei Darmstadt mit Fossilien [[ohne Beleg]]
+- die Grube Messel: Welterbe bei Darmstadt mit Fossilien [[unjb21 1]]
 
 ## Bücher und Medien
 - Hessischer Landtag: Angebote für Schulklassen
