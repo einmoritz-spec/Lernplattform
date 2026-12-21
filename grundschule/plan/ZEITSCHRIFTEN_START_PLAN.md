@@ -17,5 +17,5 @@ Nur C hätte für eine einzelne Reihe viel leeren Platz gelassen, nur A für „
 - Bühne: ab 9 Heften im Kreis, damit am neuesten Heft keine leere Hälfte entsteht. Titelseiten laden erst in der Nähe der Mitte; die Leiste nutzt ein gemeinsames Bild (`streifen.webp`).
 - Dunkler Modus: dunkle Fassung der Coverfarbe.
 
-## Offen
-- Titelseiten fehlen für Grundschule Mathematik 73 (PDF beginnt mit dem Inhaltsverzeichnis) und Praxis Grundschule 4/25 (keine PDF).
+## Titelseiten
+Vollständig (111 von 111). Grundschule Mathematik 73 und Praxis Grundschule 4/25 stammen aus eigenen Bildern statt aus der PDF.
