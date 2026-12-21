@@ -2317,3 +2317,29 @@ Stand über alle Sachinfos: 5309 Belege, 308 Marken.
 
 **Noch offen:** Schaltzeichen-Tabelle (SUPRA und LEIFIphysik zeigen die Symbole nur als Bild), Aufgaben der Kran- und Fahrzeugteile, Sperrrad; Städte, Flüsse und Sehenswürdigkeiten der drei Länder;
 im Sachunterricht u. a. Internet, Müll, Vögel, Wetter, Zähne, Zeit, Skelett, Schwimmen; in Deutsch Beschreiben, Brief, Sagen, Märchen als Gattung, Gedichte.
+
+### Neunte Runde (21.12.2026): Deutsch-Gattungen und Schreibformen, weitere Teile des Sachunterrichts
+
+**Belegt:** Beschreiben, Brief und E-Mail, Fabeln, Sagen, Märchen als Gattung, Gedichte (Vers, Strophe, Reim, Rhythmus, Vortrag), Einzelstellen in Anlaute, Erzählung, Kinderbuch, Lesenlernen, Szenisches Spiel;
+Zähne (Aufbau, Zahnwechsel, KAI), Wetter (Federwolke, Nebel), Müll (Recycling, Meer, Export), Internet (Aufbau, Altersgrenzen, Prüfen), Vögel (Ei, Orientierung), Erde und Sonne (Tag, Jahr, Jahreszeiten, Sonnenfinsternis), Sommerzeit, Thüringen (Flüsse, Stauseen), Sachsen-Anhalt (Wein, Romanik); dazu viele Wortschatz-Zeilen.
+Webquellen nur über Textauszüge der Suche geprüft; Hefte, Lehrpläne und Fachbücher am Volltext. Heft-Themen ergänzt: gm-74 S. 12 `beschreiben`, fm-2024-3 S. 2 `internet`.
+
+**Inhaltlich berichtigt:**
+- Internet: „Viele Messenger sind erst ab 13 bzw. 16 Jahren erlaubt“ → WhatsApp und TikTok ab 13, bis 18 nur mit Zustimmung der Eltern (Internet-ABC; ältere Seiten von klicksafe und bpb nennen für WhatsApp noch 16).
+- Gedichte: Rhythmus „Wechsel von betonten und unbetonten Silben“ (das ist das Metrum) → „entsteht aus Betonung, Tempo und Pausen“.
+- Märchen: Zahlen „3, 7 und 12“ → „3 und 7“.
+- Müll: Reihenfolge „… recyceln – entsorgen“ → fünf Stufen der Abfallhierarchie.
+
+**Gestrichen bzw. gekürzt (alter Wortlaut):**
+- Fabel: „Löwe = mächtig“ als Beispiel; „Aufbau: Ausgangssituation – Rede und Gegenrede – überraschende Lösung – Lehre“ (jetzt Konflikt, Wendepunkt, Lehre nach gd-82), samt der drei Wortschatz-Zeilen.
+- Märchen: Michael Ende als Autor von Kunstmärchen; „Märchen gibt es in allen Kulturen“; „Mut, Angst, Neid, Freundschaft und Gerechtigkeit. Sie können Kindern helfen, eigene Gefühle zu erkennen“.
+- Beschreiben: „(Fundsache, Fundbüro-Zettel, Lieblingsspielzeug, Steckbrief)“; „von oben nach unten oder vom Auffälligen zum Detail“; „markante Punkte“; „Satzanfänge variieren“; Beispieladjektive; „genaue Mengen und Maße“.
+- Brief: „Ein Brief an Oma klingt anders als eine Bewerbung …“; „Textsortenwissen heißt, die Wirkung der Sprache zu steuern“ (samt Wortschatz-Zeile).
+- Gedichte: „gewinnen dabei Sprachgefühl, Wortschatz und Ausdruck“. Kinderbuch: Büchertauschbörsen.
+- Zähne: Eckzähne „festhalten, reißen“; KAI „insgesamt etwa 2–3 Minuten“. Internet: „Datum, Beweisbild“; Kindersuchmaschine Helles Köpfchen (steht weiter in der Linkliste).
+- Müll weltweit: „Müll in Entwicklungsländern, Wegwerfkultur … globale Folgen“. Erde: „In etwa 365 Tagen“. Weltbild: „Thüringen nennt beide im Lehrplan“ (stimmt für den Lehrplan 2015, S. 18; für die Sachinfo entbehrlich).
+
+Stand über alle Sachinfos: 5407 Belege, 280 Marken.
+
+**Noch offen:** Skelett (eine Suche schlug fehl), Definition Klima/Klimawandel, Weltbilder und Raumfahrt, Körperbau der Vögel, Vogelporträts, Sagen in Sachsen-Anhalt, Städte und Sehenswürdigkeiten der drei Länder, Konsum und Werbung, Mediennutzung,
+Wasser, Stoffe, Schwimmen, Magnetismus, Luft, Hebel, Kompass, Karten und weitere Einzelstellen.

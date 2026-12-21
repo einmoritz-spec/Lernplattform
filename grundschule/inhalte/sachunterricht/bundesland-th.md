@@ -6,7 +6,7 @@ kurz: Das grüne Herz Deutschlands: Landkreise, Städte, Flüsse, Thüringer Wal
 laender: th
 lehrplan: th26-s-15, th26-s-17, th15-s-18, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-th.svg
-buch: thheu21 1 | thjb23 1 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1
+buch: thheu21 1 | thjb23 1 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1 | thfluss 1 | rpmit 1 | thhnz 1 | thtals 1 | kydenk 1
 schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
 ---
 ## Sachinfo
@@ -22,8 +22,8 @@ Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenbur
 - **Höchster Berg:** Großer Beerberg (983 m) bei Suhl [[thjb23 1]]
 - Thüringer Schiefergebirge, Rhön, Südharz, Kyffhäuser, Hainich, Saaletal [[ohne Beleg]]
 - **Thüringer Becken** mit fruchtbaren Böden [[ohne Beleg]]
-- **Flüsse:** Saale, Werra, Unstrut, Ilm, Gera, Weiße Elster [[ohne Beleg]]
-- **Stauseen:** Bleiloch, Hohenwarte (Saalekaskade) [[ohne Beleg]]
+- **Flüsse:** Saale (längster Fluss, 196 km im Land), Werra, Unstrut [[thfluss 1]], dazu Ilm, Gera [[rpmit 1]] und Weiße Elster [[thhnz 1]]
+- **Stauseen:** Bleiloch und Hohenwarte stauen die Saale; Bleiloch ist die größte Talsperre Deutschlands [[thtals 1]]
 
 ### Natur und Kultur
 - **Nationalpark Hainich** (alte Buchenwälder, UNESCO-Weltnaturerbe) [[unmpl 1]] mit Baumkronenpfad [[ohne Beleg]]
@@ -31,7 +31,7 @@ Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenbur
 - **Weimar:** Walter Gropius gründete hier 1919 das **Bauhaus** [[bauko 1]]; Stadt von Goethe und Schiller, Gründungsort der Weimarer Republik (1919) [[thkre19 1]]; Zwiebelmarkt [[ohne Beleg]]
 - **Erfurt:** Alte Synagoge, Mikwe (Ritualbad) und Steinernes Haus sind UNESCO-Welterbe [[unerf 1]]; Dom und Severikirche, Krämerbrücke [[ohne Beleg]]
 - **Jena:** Optik und Forschung (Carl Zeiss), Zeiss-Planetarium [[ohne Beleg]]
-- **Kyffhäuser:** Sage von Kaiser Barbarossa [[ohne Beleg]]
+- **Kyffhäuser:** Sage von Kaiser Barbarossa, der im Berg schläft [[kydenk 1]]
 - **Sonneberg:** Deutsches Spielzeugmuseum [[mvtku 1]]
 - **Lauscha:** mundgeblasener Christbaumschmuck aus Glas, seit 2021 immaterielles Kulturerbe [[unlau 1]]
 - **Typisch thüringisch:** Thüringer Klöße und Rostbratwurst, Volksfeste und Weihnachtsmärkte [[ohne Beleg]]

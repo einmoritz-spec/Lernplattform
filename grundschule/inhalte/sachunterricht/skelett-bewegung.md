@@ -80,7 +80,7 @@ Mit Fingern am Kniegelenk Kniescheibe, Gelenkspalt und Bewegung spüren; Knie be
 
 ## Wortschatz
 ### Skelett und Knochen
-- das Skelett: Gesamtheit der Knochen; es stützt den Körper, schützt Organe und ermöglicht zusammen mit den Muskeln Bewegung [[ohne Beleg]] {bild: sachunterricht/skelett.svg}
+- das Skelett: alle Knochen zusammen; es trägt den Körper und ist beweglich [[iqsk 1]] {bild: sachunterricht/skelett.svg}
 - der Knochen: lebendig, wächst, heilt nach einem Bruch und bildet im Mark Blutzellen; ein Erwachsener hat etwa 210 [[ohne Beleg]]
 - der Schädel: schützt das Gehirn [[ohne Beleg]]
 - die Wirbelsäule: hält den Körper aufrecht und verbindet Kopf, Brustkorb, Becken, Schultern, Arme und Beine [[iqws 1]]
@@ -88,7 +88,7 @@ Mit Fingern am Kniegelenk Kniescheibe, Gelenkspalt und Bewegung spüren; Knie be
 - der Oberschenkelknochen: der längste und stärkste Knochen [[ohne Beleg]]
 ### Gelenke
 - das Gelenk: bewegliche Verbindung zwischen Knochen [[iqge 1]]
-- das Kugelgelenk: Gelenk, das Bewegung in viele Richtungen erlaubt (Schulter, Hüfte) [[ohne Beleg]]
+- das Kugelgelenk: Gelenk, das Bewegung in viele Richtungen erlaubt (Schulter, Hüfte) [[iqsch 1]]
 - das Scharniergelenk: Gelenk, das sich wie eine Tür bewegt (Ellenbogen, Finger) [[ohne Beleg]]
 - das Drehgelenk: Gelenk am Hals [[ohne Beleg]]
 - das Sattelgelenk: Gelenk am Daumen [[ohne Beleg]]
@@ -96,9 +96,9 @@ Mit Fingern am Kniegelenk Kniescheibe, Gelenkspalt und Bewegung spüren; Knie be
 - die Gelenkschmiere: verringert die Reibung im Gelenk [[iqhue 1]]
 - das Band: hält Gelenke stabil [[gbbew 1]]
 ### Muskeln und Bewegung
-- der Muskel: bewegt Knochen durch Zusammenziehen; Muskeln können nur ziehen, nicht drücken [[ohne Beleg]]
-- der Beuger: Muskel, der ein Gelenk beugt (Bizeps beugt den Arm) [[ohne Beleg]]
-- der Strecker: Muskel, der ein Gelenk streckt (Trizeps streckt den Arm) [[ohne Beleg]]
+- der Muskel: zieht sich zusammen und bewegt über die Sehne den Knochen [[iqseh 1]]
+- der Beuger: Muskel, der ein Gelenk beugt (Bizeps beugt den Arm) [[iqmu 1]]
+- der Strecker: Muskel, der ein Gelenk streckt (Trizeps streckt den Arm) [[iqmu 1]]
 - der Gegenspieler: Muskeln, die gegensätzlich arbeiten, wie Beuger und Strecker [[iqmu 1]]
 - der Herzmuskel: Muskel, der ohne unseren Willen arbeitet [[ohne Beleg]]
 - die glatten Muskeln: Muskeln, die ohne unseren Willen arbeiten (Darm) [[ohne Beleg]]

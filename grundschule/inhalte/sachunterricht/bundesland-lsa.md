@@ -6,7 +6,7 @@ kurz: Landkreise, Städte, Harz, Elbe, Börde und Welterbe in Sachsen-Anhalt.
 laender: lsa
 lehrplan: lsa-s34-bundesland, lsa-s34-region, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-lsa.svg
-buch: lsast 1 | lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | lsawb 1 | bpbst 1 | lmhim 1 | ltlsaw 1 | lsahoh 1 | ltlsav 1
+buch: lsast 1 | lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | lsawb 1 | bpbst 1 | lmhim 1 | ltlsaw 1 | lsahoh 1 | ltlsav 1 | lsawein 1 | lsarom 1
 schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, Harz, Brocken, Elbe, Saale, Bode, Börde, Altmark, Nationalpark Harz, Biosphärenreservat Mittelelbe, Himmelsscheibe von Nebra, Bauhaus, Landkreise
 ---
 ## Sachinfo
@@ -22,7 +22,7 @@ Magdeburg liegt an der Elbe. Weitere Städte: Wittenberg, Stendal, Halberstadt, 
 - **Mitte:** Magdeburger Börde mit besonders fruchtbaren Schwarzböden [[lsakk 1]] (Weizen, Zuckerrüben) [[ohne Beleg]]
 - **Westen:** Harz mit dem **Brocken** (1 141 m, höchster Berg) [[lsakk 1]]
 - **Osten:** Fläming an der Grenze zu Brandenburg, südlich davon die Dübener Heide [[lsagm 1]]
-- **Süden:** Hügelland mit dem Saale-Unstrut-Gebiet (Weinbau) [[ohne Beleg]]
+- **Süden:** Weinberge in den Tälern von Saale und Unstrut, Teil des nördlichsten Qualitätsweingebiets Deutschlands [[lsawein 1]]
 - **Flüsse:** Elbe (302 km im Land), Saale (179 km), Bode (166 km) [[lsagm 1]], dazu Mulde, Unstrut, Havel [[ohne Beleg]]
 - **Seen:** Süßer See, Goitzsche [[ohne Beleg]]
 
@@ -31,7 +31,8 @@ Magdeburg liegt an der Elbe. Weitere Städte: Wittenberg, Stendal, Halberstadt, 
 - Luchs und Brockenbahn im Harz, Elbebiber und Auenwälder an der Elbe [[ohne Beleg]]
 - **UNESCO-Welterbe:** Quedlinburg, Naumburger Dom, Bauhaus in Dessau, Gartenreich Dessau-Wörlitz, Luthergedenkstätten in Wittenberg und Eisleben [[lsawb 1]]
 - **Himmelsscheibe von Nebra:** rund 3 600 Jahre alt, zeigt die älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[lmhim 1]]
-- Magdeburger Dom, Burg Falkenstein, Hexentanzplatz und Bodetal bei Thale [[ohne Beleg]]
+- Magdeburger Dom und **Straße der Romanik**, eine rund 1200 km lange Route auf den Spuren der ottonischen Kaiser [[lsarom 1]]
+- Burg Falkenstein, Hexentanzplatz und Bodetal bei Thale [[ohne Beleg]]
 
 ### Wappen und Politik
 Im **Landeswappen** stehen der preußische **Adler** und der **Bär** von Anhalt. [[ltlsaw 1]] Die **Landesflagge** ist gelb-schwarz mit dem Wappen in der Mitte. [[lsahoh 1]]
