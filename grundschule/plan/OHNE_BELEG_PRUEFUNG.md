@@ -2229,3 +2229,26 @@ Kein Abschnitt steht mehr ohne Quelle und ohne Marke da. Ausnahme: drei reine Ve
 Stand über alle Sachinfos: 4306 Belege, 392 Marken.
 
 **Inhaltlich berichtigt:** Amsel ist Teilzieher, kein reiner Standvogel (NABU); am Schwanz sitzen Steuer-, keine Schwungfedern; Bienenvolk bis zu 60 000 (NABU); blaues Glas zu Grün; Sigmund Jähn stammt aus dem sächsischen Vogtland (Thüringer Bezug gestrichen, ohne Quelle).
+
+### Fünfte Runde (21.12.2026): nicht zitierfähige Quellen ersetzt, 13 Sachunterrichtsthemen belegt
+
+Belege in allen Sachinfos: 4927 → 5059, Marken 392 → 380 (neu gezählt ohne Materialverweise).
+
+**Ersetzt bzw. entfernt (12 Quellen):** Vorlesungsfolien Uni Hohenheim, Buchrezension zu Haarmann, Planet Wissen (Buchdruck, Eisenbahn),
+Thüringer Tourismus GmbH (3), NABU-Kindergruppe, „Mülltrennung wirkt“ (3), derklassenrat.de.
+Dafür: Waldbaum- und Landfibel, Bienenlexikon, Deutsches Museum, Denkmalpflege in Baden-Württemberg, Landesmuseum Halle, Deutsche Nationalbibliothek,
+Thüringer Landesamt für Statistik, UNESCO-Kommission, Lexikon der Biologie, Umweltbundesamt, Fördermagazin 1/2024. Zwei Adressen berichtigt (DWD, HanisauLand).
+
+**Belegt (13 Themen):** Bäume, Stoffe, Schall, Schwimmen/Sinken, Berufe, Konsum/Werbung, Fotosynthese, Wald, Wiese, Pläne/Karten, Früher/Heute, Klassengemeinschaft, Mein Körper –
+vor allem mit Perspektivrahmen, Lehrplänen, BMLEH-Fibeln und Heften; Webquellen wieder über Textauszüge der Suche geprüft.
+
+**Inhaltlich berichtigt:**
+- Berufe: Bürgergeld → Grundsicherung für Arbeitsuchende (seit 1. Juli 2026, BMAS).
+- Schall: Risiko ab etwa 80 bis 85 Dezibel (IQWiG), vorher „über 85“.
+- Früher/Heute: Schulpflicht in Preußen 1717 nur ein erster Versuch, noch 1794 weit von der Durchsetzung entfernt.
+- Karten: Farben auf physischen Karten zeigen die Höhe; „Grün = Wiese, Wald“ war falsch.
+- Stoffe: Eisen rostet (vorher „manche Metalle“). Wiese: Schichten nach BfN/NABU.
+- Rennsteig 169 km. Dampfmaschine: Watt-Patent 1769, 60 % weniger Brennstoff; Hinweis auf die Eisenbahn ohne neue Quelle gestrichen.
+- Fahrzeugbau: „über Rundhölzer gerollt“ und die Ausbreitung nach Indien/China gestrichen (keine zitierfähige Quelle).
+
+**Ältere Quellen, die noch zu prüfen sind:** Planet Wissen (Wolle), wissen.de (Weberei), Stuttgarter Zeitung (Vögel auf Euroscheinen), visit.brussels, dezeen, designingbuildings.co.uk (EU-Gebäude).

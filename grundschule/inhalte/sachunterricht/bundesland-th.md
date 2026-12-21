@@ -6,7 +6,7 @@ kurz: Das grüne Herz Deutschlands: Landkreise, Städte, Flüsse, Thüringer Wal
 laender: th
 lehrplan: th26-s-15, th26-s-17, th15-s-18, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-th.svg
-buch: thheu21 1 | thjb23 1 | thwap 1 | lpsth26 1 | thren 1 | unmpl 1 | unwar 1 | thabc 1 | unerf 1 | thson 1
+buch: thheu21 1 | thjb23 1 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1
 schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
 ---
 ## Sachinfo
@@ -18,7 +18,7 @@ Es hat rund **2,1 Millionen Einwohner**. **Landeshauptstadt** ist **Erfurt**. [[
 Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenburg. Nachbarn: Niedersachsen, Sachsen-Anhalt, Sachsen, Bayern, Hessen. [[ohne Beleg]]
 
 ### Landschaft
-- **Thüringer Wald** mit dem **Rennsteig**, einem rund 170 km langen Kamm- und Wanderweg [[thren 1]]
+- **Thüringer Wald** mit dem **Rennsteig**, einem 169 km langen Kamm- und Wanderweg [[thkre19 1]]
 - **Höchster Berg:** Großer Beerberg (983 m) bei Suhl [[thjb23 1]]
 - Thüringer Schiefergebirge, Rhön, Südharz, Kyffhäuser, Hainich, Saaletal [[ohne Beleg]]
 - **Thüringer Becken** mit fruchtbaren Böden [[ohne Beleg]]
@@ -28,11 +28,12 @@ Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenbur
 ### Natur und Kultur
 - **Nationalpark Hainich** (alte Buchenwälder, UNESCO-Weltnaturerbe) [[unmpl 1]] mit Baumkronenpfad [[ohne Beleg]]
 - **Wartburg** bei Eisenach (UNESCO): Luther übersetzte hier das Neue Testament [[unwar 1]]
-- **Weimar:** Walter Gropius gründete hier 1919 das **Bauhaus** [[thabc 1]]; Stadt von Goethe und Schiller, Zwiebelmarkt [[ohne Beleg]]
+- **Weimar:** Walter Gropius gründete hier 1919 das **Bauhaus** [[bauko 1]]; Stadt von Goethe und Schiller, Gründungsort der Weimarer Republik (1919) [[thkre19 1]]; Zwiebelmarkt [[ohne Beleg]]
 - **Erfurt:** Alte Synagoge, Mikwe (Ritualbad) und Steinernes Haus sind UNESCO-Welterbe [[unerf 1]]; Dom und Severikirche, Krämerbrücke [[ohne Beleg]]
 - **Jena:** Optik und Forschung (Carl Zeiss), Zeiss-Planetarium [[ohne Beleg]]
 - **Kyffhäuser:** Sage von Kaiser Barbarossa [[ohne Beleg]]
-- Spielzeugstadt **Sonneberg** (Holzspielzeug, Puppen, Spieltiere) [[thson 1]], **Lauscha** (Christbaumschmuck aus Glas) [[thabc 1]]
+- **Sonneberg:** Deutsches Spielzeugmuseum [[mvtku 1]]
+- **Lauscha:** mundgeblasener Christbaumschmuck aus Glas, seit 2021 immaterielles Kulturerbe [[unlau 1]]
 - **Typisch thüringisch:** Thüringer Klöße und Rostbratwurst, Volksfeste und Weihnachtsmärkte [[ohne Beleg]]
 
 ### Wappen und Politik
@@ -85,14 +86,14 @@ Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben 
 - die DDR: Staat, zu dem Thüringen bis 1990 gehörte [[ohne Beleg]]
 ### Landschaft
 - der Thüringer Wald: Mittelgebirge mit dem Großen Beerberg (983 m, höchster Berg) [[ohne Beleg]]
-- der Rennsteig: rund 170 km langer Kamm- und Wanderweg im Thüringer Wald [[thren 1]]
+- der Rennsteig: 169 km langer Kamm- und Wanderweg im Thüringer Wald [[thkre19 1]]
 - das Thüringer Becken: Landschaft mit fruchtbaren Böden [[ohne Beleg]]
 - die Saale: Fluss in Thüringen [[ohne Beleg]]
 - der Stausee: aufgestauter See, z. B. Bleiloch und Hohenwarte (Saalekaskade) [[ohne Beleg]]
 ### Natur und Kultur
 - der Nationalpark Hainich: Schutzgebiet mit alten Buchenwäldern, UNESCO-Weltnaturerbe, mit Baumkronenpfad [[ohne Beleg]]
 - die Wartburg: Burg bei Eisenach (UNESCO), auf der Luther das Neue Testament übersetzte [[unwar 1]]
-- das Bauhaus: 1919 von Walter Gropius in Weimar gegründet [[thabc 1]]
+- das Bauhaus: 1919 von Walter Gropius in Weimar gegründet [[bauko 1]]
 - die Gedenkstätte Buchenwald: erinnert bei Weimar an die NS-Zeit [[ohne Beleg]]
 - die Erinnerungskultur: Erinnern an die Vergangenheit; Kinder erleben sie altersgerecht, im Gespräch und mit Begleitung [[ohne Beleg]]
 

@@ -5,19 +5,19 @@ klassen: 3, 4
 kurz: Mit Licht, Wasser und Luft stellen grüne Pflanzen Zucker her – und geben dabei Sauerstoff ab.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, th15-s-g2, th15-s-6, he-s-natur
 bild: sachunterricht/fotosynthese-karte.svg
-buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1
+buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1 | wb 12, 24–25 | wf 82
 schlagworte: Fotosynthese, Photosynthese, Blattgrün, Chlorophyll, Sauerstoff, Kohlenstoffdioxid, Zucker, Traubenzucker, Stärke, Licht, Blatt, Spaltöffnungen, Wasserpest, Pflanzenernährung, Erzeuger
 ---
 ## Sachinfo
-Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthese** (griechisch *phos* = Licht, *synthesis* = Zusammensetzen; auch *Photosynthese* geschrieben). [[ohne Beleg]]
+Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthese** (auch *Photosynthese*): In den Blättern werden mit Sonnenenergie aus Kohlenstoffdioxid und Wasser Kohlenhydrate. [[wb 12]]
 
 **Wortgleichung:** Wasser + Kohlenstoffdioxid → (mit Licht und Blattgrün) → Zucker + Sauerstoff
 
-- **Wasser** nehmen die Wurzeln aus dem Boden auf; es steigt durch den Stängel bis in die Blätter.
-- **Kohlenstoffdioxid** gelangt aus der Luft durch winzige **Spaltöffnungen** (meist an der Blattunterseite) ins Blatt.
-- **Licht** liefert die Energie. Es wird vom grünen Farbstoff **Blattgrün** (Chlorophyll) aufgefangen.
-- Es entsteht **Zucker** (Traubenzucker). Die Pflanze nutzt ihn zum Leben und Wachsen und baut daraus z. B. **Stärke** (Vorrat in Kartoffel, Getreide) und **Holz**.
-- Dabei wird **Sauerstoff** frei und durch die Spaltöffnungen an die Luft abgegeben.
+- **Wasser** nehmen die Wurzeln auf; weil über die Blätter Wasser verdunstet, wird es bis in die Baumkrone gesaugt. [[wb 12]]
+- **Kohlenstoffdioxid** kommt aus der Luft. [[wb 12]] Auf der Blattunterseite sitzen tausende winzige **Spaltöffnungen**, die sich öffnen und schließen können. [[wb 24–25]]
+- **Licht** liefert die Energie. Eine zentrale Rolle spielt das **Blattgrün** (Chlorophyll), das die Blätter grün färbt. [[wb 24]]
+- Es entstehen **Zucker** und **Stärke**. Der Zucker wandert dorthin, wo die Pflanze wächst; sie baut daraus Blätter, Wurzeln, Früchte und Holz. [[wb 24]]
+- Dabei entsteht außerdem **Sauerstoff**, den wir zum Atmen brauchen. [[wb 25]]
 
 ### Fotosynthese im Schulgarten
 - **Keimling:** Der Nährstoffvorrat im Samen ermöglicht nach der Keimung die Ausbildung von Wurzel, Sprossachse und Blättern, bevor die Pflanze beginnt, sich durch Fotosynthese selbst zu ernähren (**Autotrophie**). → [Pflanzen – Aufbau und Wachstum](#/thema/sachunterricht/pflanzen-wachstum) [[lkb 33]]
@@ -29,8 +29,8 @@ Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthes
 
 ### Warum Fotosynthese für alle wichtig ist
 - Pflanzen sind die **Produzenten**: Sie bauen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf. Konsumenten – auch wer Fleisch isst – sind auf die durch Photosynthese erzeugte organische Substanz direkt oder indirekt angewiesen. [[lkb 133]]
-- Der **Sauerstoff** in der Luft, den Menschen und Tiere atmen, stammt aus der Fotosynthese von Landpflanzen und Algen. Ein großer Teil kommt von winzigen Algen im Meer.
-- Pflanzen **binden Kohlenstoffdioxid** und sind deshalb wichtig für das Klima (Wälder, Moore, Meere).
+- Der **Sauerstoff** in der Luft, den Menschen und Tiere atmen, stammt aus der Fotosynthese von Landpflanzen und Algen. Ein großer Teil kommt von winzigen Algen im Meer. [[ohne Beleg]]
+- Bäume **binden Kohlenstoffdioxid** und lagern den Kohlenstoff im Holz ein: Die Wälder in Deutschland binden so jährlich 44 Millionen Tonnen CO₂. [[wf 82]]
 
 ### Pflanzen atmen auch
 Pflanzen **atmen** auch: Sie nehmen Sauerstoff auf und geben Kohlenstoffdioxid ab. Erst ab einer bestimmten Helligkeit, dem **Lichtkompensationspunkt**, gleicht die Fotosynthese die Atmung aus; bei mehr Licht geben Pflanzen mehr Sauerstoff ab, als sie veratmen. Schattenpflanzen erreichen diesen Punkt schon bei viel weniger Licht als Lichtpflanzen. [[splkp 1]]
@@ -85,14 +85,14 @@ Auf eine frische Kartoffelscheibe einen Tropfen **Iod-Kaliumiodid-Lösung** (Apo
 
 ## Wortschatz
 ### Was die Pflanze braucht und herstellt
-- die Fotosynthese: Grüne Pflanzen stellen ihre Nahrung selbst her: aus Wasser und Kohlenstoffdioxid entstehen mit Licht und Blattgrün Zucker und Sauerstoff [[ohne Beleg]]
-- das Licht: liefert die Energie für die Fotosynthese [[ohne Beleg]]
-- das Blattgrün: grüner Farbstoff (Chlorophyll), der das Licht auffängt [[ohne Beleg]]
-- das Chlorophyll: anderes Wort für Blattgrün [[ohne Beleg]]
+- die Fotosynthese: Grüne Pflanzen stellen ihre Nahrung selbst her: aus Wasser und Kohlenstoffdioxid entstehen mit Licht und Blattgrün Zucker und Sauerstoff [[wb 24]]
+- das Licht: liefert die Energie für die Fotosynthese [[wb 24]]
+- das Blattgrün: grüner Farbstoff (Chlorophyll) in den Blättern, wichtig für die Fotosynthese [[wb 24]]
+- das Chlorophyll: anderes Wort für Blattgrün [[wb 12]]
 - das Kohlenstoffdioxid: Gas aus der Luft, das durch die Spaltöffnungen ins Blatt gelangt [[ohne Beleg]]
-- die Spaltöffnung: winzige Öffnung, meist an der Blattunterseite, durch die Kohlenstoffdioxid ins Blatt kommt und Sauerstoff abgegeben wird [[ohne Beleg]]
-- der Sauerstoff: wird bei der Fotosynthese frei und an die Luft abgegeben [[ohne Beleg]]
-- der Zucker: Traubenzucker, den die Pflanze zum Leben und Wachsen nutzt [[ohne Beleg]]
+- die Spaltöffnung: winzige Öffnung an der Blattunterseite, die sich öffnen und schließen kann [[wb 24]]
+- der Sauerstoff: entsteht bei der Fotosynthese; wir brauchen ihn zum Atmen [[wb 25]]
+- der Zucker: entsteht bei der Fotosynthese; die Pflanze braucht ihn zum Wachsen [[wb 24]]
 - die Stärke: Vorrat in Kartoffel und Getreide, den die Pflanze aus Zucker baut [[ohne Beleg]]
 - die Wortgleichung: Wasser + Kohlenstoffdioxid → (mit Licht und Blattgrün) → Zucker + Sauerstoff [[ohne Beleg]]
 - die Autotrophie: Pflanzen ernähren sich nach der Keimung durch Fotosynthese selbst [[lkb 33]]

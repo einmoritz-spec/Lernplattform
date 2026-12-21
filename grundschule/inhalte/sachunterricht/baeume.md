@@ -5,15 +5,15 @@ klassen: 1, 2, 3, 4
 kurz: Laub- und Nadelbäume erkennen, Blätter und Früchte sammeln, Bäume im Jahreslauf.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-3, th15-s-5, pr-nawi-tb4, pr-nawi-tb5, pr-ls-nawi12
 bild: sachunterricht/baum.svg
-buch: wf 12–43, 31, 80–81 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1
+buch: wf 12–43, 31, 80–81, 8 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81, 7–78 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1
 schlagworte: Laubbaum, Nadelbaum, Strauch, Eiche, Buche, Ahorn, Linde, Kastanie, Fichte, Kiefer, Tanne, Lärche, Blätter, Früchte, Jahreslauf, Herbarium, Baumbestimmung
 ---
 ## Sachinfo
-Ein **Baum** hat einen **Stamm**, der sich oben zur **Krone** verzweigt. Ein **Strauch** hat mehrere gleich starke Triebe direkt am Boden (Haselnuss, Holunder). [[ohne Beleg]]
+Ein **Baum** hat einen **Stamm**, der sich oben zur **Krone** verzweigt. Ein **Strauch** hat mehrere gleich starke Triebe direkt am Boden. [[ohne Beleg]] Haselnuss und Holunder gehören zur Strauchschicht des Waldes. [[wf 8]]
 
-### Laub- und Nadelbäume [[ohne Beleg]]
-- **Laubbäume** haben breite Blätter, die sie meist im Herbst abwerfen: Eiche, Buche, Ahorn, Linde, Birke, Rosskastanie.
-- **Nadelbäume** haben schmale Nadeln und sind meist **immergrün**: Fichte, Kiefer, Tanne. Ausnahme: Die **Lärche** wirft im Herbst ihre Nadeln ab.
+### Laub- und Nadelbäume
+- **Laubbäume** haben Blätter, die sie meist im Herbst abwerfen [[wb 12]]: Eiche, Buche, Ahorn, Linde, Birke, Rosskastanie.
+- **Nadelbäume** haben Nadeln und Zapfen [[wb 38]] und sind meist **immergrün**: Fichte, Kiefer, Tanne. Ausnahme: Als einziger heimischer Nadelbaum wirft die **Lärche** im Winter ihre Nadeln ab. [[wf 39]]
 
 ### Bäume im Jahreslauf [[wb 12–13, 38, 51]]
 Frühling: Knospen und Blüten; Sommer: Laub und Früchte; Herbst: Laubfärbung und Laubfall; Winter: Knospen für das nächste Jahr sind schon da.
@@ -22,13 +22,19 @@ Frühling: Knospen und Blüten; Sommer: Laub und Früchte; Herbst: Laubfärbung 
 - **Knospen** werden schon im Spätsommer angelegt; im Frühjahr pumpt der Baum nur noch Wasser hinein.
 - **Frühblüher** wie Buschwindröschen, Scharbockskraut, Lerchensporn und Bärlauch nutzen das Licht im Buchenwald, bevor sich das Laubdach im Mai schließt; danach ziehen sie sich in ihre Speicherorgane zurück. Mehr bei [Frühblüher](#/thema/sachunterricht/fruehblueher).
 
-### Bäume bestimmen [[ohne Beleg]]
+### Bäume bestimmen
 Zur Bestimmung nutzt man **Blätter, Früchte, Rinde, Knospen und Wuchsform**:
-- **Blattform:** Eiche (gebuchtet), Ahorn (handförmig gelappt), Kastanie (gefingert), Buche (eiförmig, gewellter Rand), Eberesche (gefiedert)
-- **Früchte:** Eichel, Buchecker, Ahorn-„Nasen“, Kastanie, Zapfen
-- **Rinde:** Birke weiß, Buche glatt und grau, Eiche rissig
+- **Eiche:** Blätter mit eingebuchtetem Rand [[wb 23]]; die Früchte heißen Eicheln [[wb 30]]
+- **Buche:** ovale Blätter, glatte silbergraue Rinde [[wf 17]]; die Früchte heißen Bucheckern [[wf 16]]
+- **Ahorn:** Blätter wie eine gespreizte Hand, Früchte wie kleine Propeller [[wf 13]]
+- **Birke:** weiße Rinde [[wf 15]]
+- **Eberesche:** gefiederte Blätter [[wf 21]]
+- **Schwarzerle:** Blätter ohne Spitze [[wf 26]]
+- **Fichte oder Tanne:** Fichtenzapfen hängen, Tannenzapfen stehen [[wf 29]]
+- **Kiefer:** Nadeln paarweise am Zweig [[wf 35]]
+- **Rosskastanie:** gefingerte Blätter [[ohne Beleg]]
 
-Ein **Bestimmungsschlüssel** führt über Ja-Nein-Fragen zum Ergebnis: Hat der Baum Blätter oder Nadeln? Sind die Blätter gelappt, gefingert, gefiedert oder ganzrandig? Das schult genaues Beobachten und logisches Denken.
+Ein **Bestimmungsschlüssel** führt über Ja-Nein-Fragen zum Ergebnis: Hat der Baum Blätter oder Nadeln? Sind die Blätter gelappt, gefingert, gefiedert oder ganzrandig? [[ohne Beleg]]
 
 ### Heimische Bäume im Porträt [[wb 17–18, 51]]
 - **Stieleiche:** gebuchtete Blätter, Eicheln, rissige Rinde; wird bis zu 800 Jahre alt, einzelne Bäume über 1.000 Jahre [[wf 24–25]]; Lebensraum für über 1.000 Tier- und Pflanzenarten [[wf 24–25]].
