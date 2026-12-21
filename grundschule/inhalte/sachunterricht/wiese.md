@@ -16,7 +16,7 @@ Artenreiche Wiesen entwickeln sich nur auf **nährstoffarmen Böden**; auf miner
 Eine Wiese hat **Stockwerke** mit eigenen Bewohnern. Unten ist es relativ feucht und dunkel, oben bei gutem Wetter sonnig und warm: [[hewies 2–3]]
 - **Blütenschicht:** Schmetterlinge, Wildbienen, Hummeln, Schwebfliegen, Käfer [[lnvbr 10–11]]
 - **Blatt- und Streuschicht:** Heuschrecken, Käfer, Blattwanzen, Zikaden [[lnvbr 10–11]]
-- **Bodenschicht** (Wurzelschicht, der „Keller“): Bodentiere und Pilze zersetzen totes Pflanzenmaterial zu Humus [[hewies 2]]
+- **Bodenschicht** (Wurzelschicht, der „Keller“): Bodentiere und Pilze zersetzen totes Pflanzenmaterial zu Humus [[hewies 2–3]]
 
 Auf Äckern, Weiden und Wiesen leben auch **Feldhase, Feldmaus und Feldlerche**. [[laf 30]] Dazu kommen Star und Igel. [[ohne Beleg]]
 
