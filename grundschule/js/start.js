@@ -18,7 +18,7 @@
     merk: ic("M6 3h12v18l-6-4-6 4z"), ordner: ic("M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"),
     tafel: ic('<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20l4-4 4 4M7 9h6M7 12h4"/>'),
     liste: ic("M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"), zettel: ic('<path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/>'), blitz: ic("M13 3L5 13.5h6L10 21l8-10.5h-6z"),
-    druck: ic('<path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/>'), stift: ic("M4 20h4L19 9l-4-4L4 16zM14 6l4 4"), bild: ic('<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15c3-3 5.5-3.5 8-1.5s5 1.5 10-3"/>'), stern: ic("M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"),
+    druck: ic('<path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/>'), stift: ic("M4 20h4L19 9l-4-4L4 16zM14 6l4 4"), bild: ic('<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15c3-3 5.5-3.5 8-1.5s5 1.5 10-3"/>'), baustein: ic('<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/><path d="M16.5 4v7M13 7.5h7"/>'), stern: ic("M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"),
   };
   const FN = { mathe: "Mathe", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
   const WT = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"], WT_L = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
@@ -71,7 +71,7 @@
     const k = PK().aktiv(), ansicht = w.ansicht || "woche";
     const schmal = matchMedia("(max-width:560px)").matches; /* am Handy: Wochentage zum Antippen, darunter die Stunden des Tages */
     const anzeige = ansicht === "woche" && schmal ? "tage" : w.g === "S" && ansicht === "woche" ? "agenda" : ansicht;
-    const rechts = seg([["woche", "Woche"], ["monat", "Monat"], ["agenda", "Agenda"]], ansicht, "ansicht") + (anzeige !== "agenda" ? `<button class="stw-p" data-blaettern="-1" aria-label="Zurück">${IC.links}</button><button class="stw-p" data-blaettern="1" aria-label="Weiter">${IC.rechts}</button>` : "") + (GK().abgelaufen() ? `<button class="stw-p gk-auf" data-gkauf aria-label="Google Kalender aktualisieren">${GK().G}</button>` : "") + `<button class="stw-p" data-kaleinst aria-label="Einstellungen">${IC.mehr}</button>`;
+    const rechts = seg(w.g === "S" && !schmal ? [["agenda", "Agenda"], ["monat", "Monat"]] : [["woche", "Woche"], ["monat", "Monat"], ["agenda", "Agenda"]], anzeige === "tage" ? "woche" : anzeige, "ansicht") + (anzeige !== "agenda" ? `<button class="stw-p" data-blaettern="-1" aria-label="Zurück">${IC.links}</button><button class="stw-p" data-blaettern="1" aria-label="Weiter">${IC.rechts}</button>` : "") + (GK().abgelaufen() ? `<button class="stw-p gk-auf" data-gkauf aria-label="Google Kalender aktualisieren">${GK().G}</button>` : "") + `<button class="stw-p" data-kaleinst aria-label="Einstellungen">${IC.mehr}</button>`;
     if (!k) { box.innerHTML = kopfW("Kalender", rechts) + ohneKlasse(); return; }
     const alle = PK().stundenVon(k), hh = heute(), jm = jetztMin();
     const morgen = (() => { let s = plus(hh, 1); for (let i = 0; i < 30 && PK().frei(s); i++) s = plus(s, 1); return s; })();
@@ -108,7 +108,7 @@
       const mo = plus(montag(hh), 7 * (sitzung.kal || 0)), tage = [0, 1, 2, 3, 4].map(i => plus(mo, i));
       const termin = window.Jahresplan?.termin?.(k, mo) || "";
       GK().bereit(mo, plus(mo, 4), neu);
-      titel = `KW ${PK().kw(mo)}`;
+      titel = `${datum(mo).getMonth() === datum(tage[4]).getMonth() ? datum(mo).getDate() + "." : kurz(mo)}–${datum(tage[4]).getDate()}. ${MON[datum(tage[4]).getMonth()]}${sitzung.kal ? ` · KW ${PK().kw(mo)}` : ""}`;
       inhalt = `${termin ? `<span class="stw-termin">${esc(termin)}</span>` : ""}<div class="stw-woche">${tage.map(s => {
         const fr = PK().frei(s), d = datum(s);
         return `<div class="stw-tag ${s === hh ? "heute" : s < hh ? "vorbei" : ""}" ><button class="stw-tk" data-tag="${s}"><b>${WT[d.getDay()]}</b><span>${d.getDate()}.</span>${s === hh ? "<em>heute</em>" : s === morgen ? "<em class=m>morgen</em>" : ""}</button>
@@ -131,7 +131,7 @@
     } else {
       const erster = PK().frei(hh) ? morgen : hh;
       GK().bereit(hh, morgen, neu);
-      titel = "Agenda";
+      titel = "Kalender";
       inhalt = tag(erster, erster === hh ? `Heute · ${WT[datum(hh).getDay()]} ${kurz(hh)}` : `${WT_L[datum(erster).getDay()]} · ${kurz(erster)}`) + (erster === hh ? tag(morgen, `${morgen === plus(hh, 1) ? "Morgen" : WT_L[datum(morgen).getDay()]} · ${kurz(morgen)}`) : "");
     }
     box.innerHTML = kopfW(titel, rechts) + `<div class="stw-kal ${anzeige}">${inhalt}</div>`;
@@ -189,32 +189,43 @@
       return;
     }
     const t = PL().themaVon(p), f = fachVon(p) || "akzent", nr = PK().nrVon(p, k), b = min(p.beginn) ?? 0;
-    const wann = p.datum === hh ? (b <= jm ? `<em>läuft</em>` : `<em>in ${b - jm < 60 ? (b - jm) + " Min." : Math.round((b - jm) / 6) / 10 + " Std."}</em>`) : `<em>${p.datum === plus(hh, 1) ? "morgen" : WT_L[datum(p.datum).getDay()] + ", " + kurz(p.datum)}</em>`;
-    const ges = p.phasen.reduce((a, x) => a + (+x.min || 0), 0) || 1;
+    const laeuft = p.datum === hh && b <= jm, rest = ende(p) - jm;
+    const wann = p.datum === hh ? `in ${b - jm < 60 ? (b - jm) + " Min." : String(Math.round((b - jm) / 6) / 10).replace(".", ",") + " Std."}` : p.datum === plus(hh, 1) ? "morgen" : WT_L[datum(p.datum).getDay()] + ", " + kurz(p.datum);
+    /* Phasen als Leiste; läuft die Stunde, füllt sie sich, darunter die aktuelle Phase */
+    let seit = 0; const ph = p.phasen.filter(x => +x.min).map(x => { const von = seit; seit += +x.min; return { x, von, voll: laeuft ? Math.max(0, Math.min(100, (jm - b - von) / x.min * 100)) : 0 }; });
+    const akt = laeuft ? ph.find(q => jm - b < q.von + +q.x.min) || ph[ph.length - 1] : null;
+    const dann = l[1] && l[1].datum === p.datum ? l[1] : null;
     const karte = box.closest(".stw"); karte?.classList.add("farbig"); karte?.style.setProperty("--f", `var(--${f})`);
-    box.innerHTML = kopfW("Als Nächstes") + `<div class="stw-nx"><a class="stw-nx-t" href="#/gestalten/planung/${p.id}">${esc(p.titel || t?.titel || "Stunde")}</a>
-      <div class="stw-nx-m">${esc([FN[f] || "", t && p.titel ? t.titel : "", k.name, nr ? nr + ". Stunde" : ""].filter(Boolean).join(" · "))}</div>
-      <div class="stw-nx-ph">${p.phasen.filter(x => +x.min).map(x => `<i style="flex:${x.min}" data-tip="${esc(x.phase)} · ${x.min} Min."></i>`).join("")}</div>
-      <div class="stw-nx-z"><b>${esc(p.beginn || "")}</b>${wann}</div>
-      <div class="stw-kn"><button class="stw-b h" data-halten>${IC.play}An der Tafel halten</button><a class="stw-b" href="#/gestalten/planung/${p.id}">Öffnen</a></div></div>`;
+    box.innerHTML = kopfW(laeuft ? "Jetzt" : "Als Nächstes", `<span class="stw-nx-r">${esc(laeuft ? `${p.beginn}–${PL().uhr(p.beginn, +p.dauer || 45)}` : wann)}</span>`) + `<div class="stw-nx">
+      <div class="stw-nx-z">${laeuft ? `<small>noch</small><b>${rest}</b><small>Min.</small>` : `<b>${esc(p.beginn || "")}</b>${nr ? `<small>${nr}. Stunde</small>` : ""}`}</div>
+      <a class="stw-nx-t" href="#/gestalten/planung/${p.id}">${esc(p.titel || t?.titel || "Stunde")}</a>
+      <div class="stw-nx-m">${esc([FN[f] || "", t && p.titel ? t.titel : "", k.name].filter(Boolean).join(" · "))}</div>
+      ${ph.length ? `<div class="stw-nx-ph">${ph.map(q => `<span style="flex:${q.x.min}" class="${q === akt ? "akt" : ""}" data-tip="${esc(q.x.phase)} · ${q.x.min} Min."><i style="--v:${q.voll}%"></i>${q === akt || q.x.min / seit * (box.clientWidth || 300) > (q.x.phase || "").length * 6.6 + 4 ? `<small>${esc(q.x.phase)}</small>` : ""}</span>`).join("")}</div>` : ""}
+      <div class="stw-kn"><button class="stw-b h" data-halten>${IC.play}An der Tafel halten</button><a class="stw-b" href="#/gestalten/planung/${p.id}">Öffnen</a></div>
+      ${dann ? `<a class="stw-nx-d" href="#/gestalten/planung/${dann.id}"><small>Danach</small><b>${esc(dann.titel || PL().themaVon(dann)?.titel || "Stunde")}</b><small>${esc(dann.beginn || "")}</small></a>` : ""}</div>`;
     box.onclick = async e => { if (!e.target.closest("[data-halten]")) return; if (!window.PlanungHalten) await C.ladeSkript("js/planung-halten.js"); window.PlanungHalten.start(p, t); };
   }
 
   /* Weiterarbeiten: zuletzt bearbeitete Stunden und Blätter, zuletzt angesehene Themen */
   async function weiter(box, w) {
-    const n = w.g === "S" ? 4 : 6;
-    const st = [...PL().P].sort((a, b) => (b.geaendert || 0) - (a.geaendert || 0)).slice(0, 2).map(p => { const t = PL().themaVon(p); return { t: p.geaendert || 0, html: `<a href="#/gestalten/planung/${p.id}" style="--f:var(--${fachVon(p) || "akzent"})"><span class="stw-ic">${IC.kal}</span><span><b>${esc(p.titel || t?.titel || "Stunde")}</b><small>Stunde${p.datum ? " · " + kurz(p.datum) : ""}</small></span></a>` }; });
-    const bl = (window.ABSpeicher?.liste() || []).filter(d => d.bs?.length).sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, 2).map(d => ({ t: d.geoeffnet || d.geaendert || 0, html: `<a href="#/arbeitsblatt/${d.id}" style="--f:var(--akzent)"><span class="stw-ic">${IC.blatt}</span><span><b>${esc(d.name || "Arbeitsblatt")}</b><small>Arbeitsblatt${d.s?.klasse ? " · Kl. " + d.s.klasse : ""}</small></span></a>` }));
-    const th = C.Z.zuletzt.map(key => C.Z.index.find(t => t.fach + "/" + t.id === key)).filter(Boolean).slice(0, n).map(t => ({ t: 0, html: `<a href="#/thema/${t.fach}/${t.id}" style="--f:var(--${t.fach})"><span class="stw-ic bild"><img src="${esc(t.bild)}" alt=""></span><span><b>${esc(t.titel)}</b><small>Thema · ${FN[t.fach] || ""}</small></span></a>` }));
+    const n = w.g === "S" ? 5 : w.g === "M" ? 8 : 9, stapel = S.w.some(x => x.id === "blaetter"); /* Blätter nicht doppelt, wenn der Stapel schon da ist */
+    try { await ABSpeicher.init(); } catch { }
+    const zeile = (href, f, bild, titel, klein, t) => `<a href="${href}" style="--f:var(--${f})">${bild}<span><b>${esc(titel)}</b><small>${esc(klein)}</small></span>${t ? `<time>${esc(vorStd(t).replace("vor ", ""))}</time>` : ""}</a>`;
+    const st = [...PL().P].sort((a, b) => (b.geaendert || 0) - (a.geaendert || 0)).slice(0, stapel ? 3 : 2).map(p => { const t = PL().themaVon(p), f = fachVon(p); return { t: p.geaendert || 0, html: zeile(`#/gestalten/planung/${p.id}`, f || "akzent", `<span class="stw-ic">${IC.kal}</span>`, p.titel || t?.titel || "Stunde", ["Stunde", p.datum ? WT[datum(p.datum).getDay()] + " " + kurz(p.datum) : ""].filter(Boolean).join(" · "), p.geaendert) }; });
+    const docs = stapel ? [] : (window.ABSpeicher?.liste() || []).filter(d => d.bs?.length).sort((a, b) => blattZeit(b) - blattZeit(a)).slice(0, w.g === "S" ? 2 : 3);
+    const bl = docs.map(d => ({ t: blattZeit(d), html: zeile(`#/arbeitsblatt/${d.id}`, "akzent", `<span class="stw-ic blatt"><span class="stw-sp-papier" data-vs="${d.id}"></span></span>`, d.name || "Arbeitsblatt", ["Arbeitsblatt", d.s?.klasse ? "Kl. " + d.s.klasse : ""].filter(Boolean).join(" · "), blattZeit(d)) }));
+    const th = C.Z.zuletzt.map(key => C.Z.index.find(t => t.fach + "/" + t.id === key)).filter(Boolean).slice(0, n).map(t => ({ t: 0, html: zeile(`#/thema/${t.fach}/${t.id}`, t.fach, themaBild(t), t.titel, "Thema · " + (FN[t.fach] || "")) }));
     const l = [...[...st, ...bl].sort((a, b) => b.t - a.t), ...th].slice(0, n);
     box.innerHTML = kopfW("Weiterarbeiten") + (l.length ? `<div class="stw-li">${l.map(x => x.html).join("")}</div>` : `<div class="stw-hin">Noch nichts geöffnet</div>`);
+    if (docs.length) vorschauenFuellen(box, docs);
   }
+  const themaBild = t => `<span class="stw-ic bild"><img src="${esc(window.kleinBild?.(t.bild) || t.bild)}" alt="" class="${/\.svg$/.test(t.bild) ? "" : "foto"}"></span>`;
 
   /* Gerade dran: Themen des Jahresplans in dieser Woche */
   async function dran(box) {
     const k = PK().aktiv(); if (!k) { box.innerHTML = kopfW("Gerade dran") + ohneKlasse(); return; }
     const l = await window.Jahresplan.laufend(k, montag(heute()));
-    box.innerHTML = kopfW("Gerade dran", `<a class="stw-mehr" href="#/gestalten/jahr">Jahresplan${IC.rechts}</a>`) + (l.length ? `<div class="stw-dran">${l.map(x => `<button class="stw-dz" data-lauf="${esc(x.id)}" style="--f:var(--${x.fach});--p:${x.gesamt ? Math.min(100, Math.round(x.stunden.length / x.gesamt * 100)) : 0}%"><span class="f">${FN[x.fach]}${x.einheit ? " · Einheit" : ""}</span><b>${esc(x.titel)}</b>${x.gesamt ? `<small>${x.stunden.length}/${x.gesamt} Std.</small>` : ""}<i></i></button>`).join("")}</div>` : `<a class="stw-leer" href="#/gestalten/jahr">${IC.liste}<span>In dieser Woche ist im Jahresplan nichts eingetragen</span></a>`);
+    box.innerHTML = kopfW("Gerade dran", `<a class="stw-mehr" href="#/gestalten/jahr">Jahresplan${IC.rechts}</a>`) + (l.length ? `<div class="stw-dran">${l.map(x => `<button class="stw-dz" data-lauf="${esc(x.id)}" data-tip="${FN[x.fach]}${x.einheit ? " · Einheit" : ""}" style="--f:var(--${x.fach});--p:${x.gesamt ? Math.min(100, Math.round(x.stunden.length / x.gesamt * 100)) : 0}%">${symbol({ id: x.fach })}<span class="t"><b>${esc(x.titel)}</b>${x.gesamt ? `<span class="z" data-tip="${x.stunden.length} von ${x.gesamt} Stunden geplant"><b>${x.stunden.length}</b>/${x.gesamt}</span><i></i>` : ""}</span></button>`).join("")}</div>` : `<a class="stw-leer" href="#/gestalten/jahr">${IC.liste}<span>In dieser Woche ist im Jahresplan nichts eingetragen</span></a>`);
     box.onclick = e => { const b = e.target.closest("[data-lauf]"); if (b) window.Jahresplan.balkenPop(b, k, b.dataset.lauf, () => dran(box)); };
   }
 
@@ -223,19 +234,22 @@
     const k = PK().aktiv(); if (!k) { box.innerHTML = kopfW("Zu erledigen") + ohneKlasse(); return; }
     const hh = heute(), jm = jetztMin(), alle = PK().stundenVon(k);
     const offen = alle.filter(p => p.datum && p.datum >= plus(hh, -14) && (p.datum < hh || (p.datum === hh && (min(p.beginn) ?? 0) + (+p.dauer || 45) <= jm)) && !PL().reflektiert(p)).sort((a, b) => a.datum.localeCompare(b.datum));
-    const z = [];
-    if (offen.length) z.push(`<a href="#/gestalten/planung/${offen[0].id}"><i class="o"></i><span>${offen.length === 1 ? "1 Stunde reflektieren" : offen.length + " Stunden reflektieren"}<small>${esc([...new Set(offen.map(p => WT[datum(p.datum).getDay()]))].join(", "))}</small></span>${IC.rechts}</a>`);
+    const z = [], tagName = s => s === hh ? "Heute" : s === plus(hh, 1) ? "Morgen" : WT_L[datum(s).getDay()];
+    if (offen.length) z.push(`<div class="stw-tz o"><span><b>Reflektieren</b><small>${offen.length === 1 ? "1 Stunde" : offen.length + " Stunden"}</small></span><div>${offen.slice(-4).map(p => `<a class="stw-ch" href="#/gestalten/planung/${p.id}" style="--f:var(--${fachVon(p) || "akzent"})" data-tip="${esc(p.titel || PL().themaVon(p)?.titel || "Stunde")}">${WT[datum(p.datum).getDay()]} · ${esc(FN[fachVon(p)] || "Stunde")}</a>`).join("")}</div></div>`);
     let s = hh, tage = 0;
     while (tage < 5) {
       if (!PK().frei(s)) {
         const frei = PK().tagesStunden(k, s).filter(x => PK().istPortal(x.fach) && !alle.some(p => p.datum === s && PK().nrVon(p, k) === x.nr) && !(s === hh && min(x.von) <= jm));
-        if (frei.length) z.push(`<button data-tag="${s}"><i></i><span>${s === hh ? "Heute" : s === plus(hh, 1) ? "Morgen" : WT_L[datum(s).getDay()] + ", " + kurz(s)}: ${frei.length === 1 ? "1 Stunde" : frei.length + " Stunden"} ungeplant<small>${esc([...new Set(frei.map(x => PK().fachName(x.fach)))].join(", "))}</small></span>${IC.rechts}</button>`);
+        if (frei.length) z.push(`<div class="stw-tz"><button data-tag="${s}"><b>${tagName(s)}</b><small>${kurz(s)}</small></button><div>${frei.map(x => `<button class="stw-ch leer" data-slot="${s}|${x.nr}" style="--f:var(--${x.fach})" data-tip="${x.nr}. Stunde planen">${IC.plus}${esc(FN[x.fach])}</button>`).join("")}</div></div>`);
         tage++;
       }
       s = plus(s, 1);
     }
-    box.innerHTML = kopfW("Zu erledigen") + (z.length ? `<div class="stw-todo">${z.slice(0, 6).join("")}</div>` : `<div class="stw-hin ok">${IC.haken}Alles erledigt</div>`);
-    box.onclick = e => { const t = e.target.closest("[data-tag]"); if (t) tagPop(t, k, t.dataset.tag, {}); };
+    box.innerHTML = kopfW("Zu erledigen") + (z.length ? `<div class="stw-todo">${z.join("")}</div>` : `<div class="stw-hin ok">${IC.haken}Alles erledigt</div>`);
+    box.onclick = async e => {
+      const sl = e.target.closest("[data-slot]"); if (sl) { const [d, nr] = sl.dataset.slot.split("|"), x = PK().tagesStunden(k, d).find(y => y.nr === +nr); const lauf = (await window.Jahresplan.laufend(k, montag(d))).filter(y => y.fach === x.fach); return PK().neueStunde(sl, k, { datum: d, ...x }, lauf); }
+      const t = e.target.closest("[data-tag]"); if (t) tagPop(t, k, t.dataset.tag, {});
+    };
   }
 
   /* Idee für zwischendurch (Klassenleben) */
@@ -244,18 +258,29 @@
     if (!l.length) { box.innerHTML = kopfW("Idee für zwischendurch") + `<div class="stw-hin">Keine Ideen</div>`; return; }
     const e = l.find(x => x.id === sitzung.idee) || l[Math.floor(Math.random() * l.length)]; sitzung.idee = e.id;
     const kat = kl.kategorien.find(x => x.id === e.kategorie);
-    box.innerHTML = kopfW("Idee für zwischendurch", `<button class="stw-p" data-neu data-tip="Andere Idee">${IC.wuerfel}</button>`) + `<a class="stw-idee" href="#/gestalten/klassenleben/${e.kategorie}/${e.id}"><img src="bilder/gestalten/${e.kategorie}.svg" alt="" style="background:color-mix(in srgb,${kat?.farbe || "#e0901a"} 14%,#fff)"><span><small style="color:${kat?.farbe || "var(--grau)"}">${esc(kat?.name || "")}${e.dauer ? " · " + esc(e.dauer) + " Min." : ""}</small><b>${esc(e.titel)}</b><span>${esc(e.kurz || "")}</span></span></a>`;
-    box.onclick = x => { if (x.target.closest("[data-neu]")) { x.preventDefault(); sitzung.idee = null; idee(box, w); } };
+    const tafel = !!(e.tafel || e.kinder?.length), ziel = `#/gestalten/klassenleben/${e.kategorie}/${e.id}`;
+    box.innerHTML = kopfW("Idee für zwischendurch", `<button class="stw-p" data-neu data-tip="Andere Idee" aria-label="Andere Idee">${IC.wuerfel}</button>`) + `<div class="stw-idee" style="--k:${kat?.farbe || "#e0901a"}"><a class="b" href="${ziel}" tabindex="-1"><img src="bilder/gestalten/${e.kategorie}.svg" alt=""></a><div>
+      <a class="t" href="${ziel}"><small>${esc(kat?.name || "")}</small><b>${esc(e.titel)}</b><span>${esc(e.kurz || "")}</span></a>
+      <div class="stw-kn">${tafel ? `<button class="stw-b" data-tafel>${IC.tafel}An die Tafel</button>` : `<a class="stw-b" href="${ziel}">Öffnen</a>`}${e.dauer ? `<span class="d">${esc(e.dauer)} Min.</span>` : ""}</div></div></div>`;
+    box.onclick = x => {
+      if (x.target.closest("[data-neu]")) { x.preventDefault(); const alt = e.id; do sitzung.idee = l[Math.floor(Math.random() * l.length)].id; while (l.length > 1 && sitzung.idee === alt); idee(box, w); }
+      if (x.target.closest("[data-tafel]")) { try { localStorage.setItem("gsp.kl.zurTafel", e.id); } catch { } location.hash = "#/klasse/aktiv"; }
+    };
   }
 
   /* Bis zu den Ferien */
-  async function ferien(box) {
+  async function ferien(box, w) {
     const K = await window.Jahresplan.kalLaden(), land = PK().land(), hh = heute();
-    const f = (K.laender[land]?.ferien || []).filter(x => x[1] >= hh && !/Schulfreier Tag|beweglich/i.test(x[2])).sort((a, b) => a[0].localeCompare(b[0]))[0];
+    const alleF = (K.laender[land]?.ferien || []).filter(x => !/Schulfreier Tag|beweglich/i.test(x[2])).sort((a, b) => a[0].localeCompare(b[0])), kommt = alleF.filter(x => x[1] >= hh), f = kommt[0];
     if (!f) { box.innerHTML = kopfW("Bis zu den Ferien") + `<div class="stw-hin">Keine Ferien eingetragen</div>`; return; }
     if (f[0] <= hh) { box.innerHTML = kopfW("Ferien") + `<div class="stw-fer"><span class="n">${IC.sonne}</span><span><b>${esc(f[2])}</b><small>bis ${kurz(f[1])}</small></span></div>`; return; }
-    let n = 0; for (let s = hh; s < f[0]; s = plus(s, 1)) if (!PK().frei(s)) n++;
-    box.innerHTML = kopfW("Bis zu den Ferien") + `<div class="stw-fer"><span class="n">${n}</span><span><b>${n === 1 ? "Schultag" : "Schultage"}</b><small>${esc(f[2])} ab ${WT[datum(f[0]).getDay()]} ${kurz(f[0])}</small></span></div>`;
+    const schultage = (a, b) => { let n = 0; for (let s = a; s < b; s = plus(s, 1)) if (!PK().frei(s)) n++; return n; };
+    const n = schultage(hh, f[0]), vor = alleF.filter(x => x[1] < hh).pop();
+    /* Punkte: je Woche seit den letzten Ferien eine Spalte Mo–Fr; vergangene gefüllt, heute hervorgehoben */
+    let punkte = ""; if (vor && (datum(f[0]) - datum(vor[1])) / 864e5 < 190) for (let m = montag(plus(vor[1], 1)); m < f[0]; m = plus(m, 7)) { const t = [0, 1, 2, 3, 4].map(i => plus(m, i)); if (t.every(s => PK().frei(s))) continue; punkte += `<span>${t.map(s => `<i class="${s <= vor[1] || s >= f[0] ? "aus" : PK().frei(s) ? "frei" : s < hh ? "war" : s === hh ? "heute" : ""}"></i>`).join("")}</span>`; }
+    const danach = w.g !== "S" ? kommt.slice(1, 4) : [];
+    box.innerHTML = kopfW("Bis zu den Ferien") + `<div class="stw-fer"><span class="n">${n}</span><span class="t"><b>${n === 1 ? "Schultag" : "Schultage"}</b><small>${esc(f[2])} ab ${WT[datum(f[0]).getDay()]} ${kurz(f[0])}</small></span>${punkte ? `<span class="stw-fp" aria-hidden="true">${punkte}</span>` : ""}
+      ${danach.length ? `<span class="stw-fd">${danach.map(x => `<span><b>${esc(x[2])}</b><small>${kurz(x[0])}–${kurz(x[1])}</small></span>`).join("")}</span>` : ""}</div>`;
   }
 
   /* Arbeitsblätter: die zuletzt bearbeiteten als Stapel mit echter Vorschau der ersten Seite; blättern mit Pfeilen oder Wischen.
@@ -330,11 +355,12 @@
     const Zt = window.Zettel, g = w.g || "S";
     const l = Zt?.alle ? Zt.alle().sort((a, b) => (b.at || 0) - (a.at || 0)) : [];
     const n = g === "S" ? 4 : g === "M" ? 6 : 8;
-    box.innerHTML = kopfW("Zettel", l.length ? `<a class="stw-mehr" href="#/zettel">Alle ${l.length}${IC.rechts}</a>` : "")
+    box.innerHTML = kopfW("Zettel", `<button class="stw-p" data-zneu data-tip="Zettel aufkleben" aria-label="Zettel aufkleben">${IC.plus}</button>` + (l.length ? `<a class="stw-mehr" href="#/zettel">Alle ${l.length}${IC.rechts}</a>` : ""))
       + (l.length ? `<div class="stw-zt">${l.slice(0, n).map(z => `<div class="stw-zk" data-zid="${esc(z.id)}" role="link" tabindex="0"><div class="stw-zk-b" style="--c:${Zt.farbe(z)}"><div class="stw-zk-t">${(z.t || "").trim() ? Zt.ansicht(z) : "<i>leer</i>"}</div></div><small>${esc(z.fest ? "in allen Fächern" : z.wo?.d || z.wo?.g || "")}</small></div>`).join("")}</div>`
         : `<div class="stw-hin">Noch keine Zettel</div>`);
     $$(".stw-zk-t", box).forEach(t => t.classList.toggle("lang", t.scrollHeight > t.clientHeight + 1));
     box.onclick = e => {
+      if (e.target.closest("[data-zneu]")) return Zt.start();
       const cb = e.target.closest(".zt-cb[data-l]"), k = e.target.closest("[data-zid]"); if (!k) return;
       if (cb) { e.stopPropagation(); Zt.abhaken(k.dataset.zid, +cb.dataset.l); return; }
       Zt.springe(k.dataset.zid);
@@ -346,7 +372,7 @@
   /* Schnellstart */
   async function schnell(box, w) {
     const k = (href, f, icon, name, extra = "") => `<a class="stw-sch" ${href ? `href="${href}"` : `role="button" tabindex="0"`} ${extra} style="--f:var(--${f})"><span class="stw-sch-ic">${icon}</span><b>${name}</b></a>`;
-    box.innerHTML = kopfW("Schnellstart") + `<div class="stw-schn">${k("#/arbeitsblatt/neu/leer", "akzent", IC.blatt, "Neues Blatt")}${k("", "sachunterricht", IC.tafel, "Tafel öffnen", "data-tafel")}${k("#/gestalten/planung", "mathe", IC.kal, "Stunde planen")}${k("#/arbeitsblatt/bausteine", "deutsch", IC.such, "Baustein suchen")}</div>`;
+    box.innerHTML = kopfW("Schnellstart") + `<div class="stw-schn">${k("#/arbeitsblatt/neu/leer", "akzent", IC.blatt, "Neues Blatt")}${k("", "sachunterricht", IC.tafel, "Tafel öffnen", "data-tafel")}${k("#/gestalten/planung", "zs-fm", IC.kal, "Stunde planen")}${k("#/arbeitsblatt/bausteine", "werken", IC.baustein, "Baustein suchen")}</div>`;
     box.onclick = e => { if (e.target.closest("[data-tafel]")) document.querySelector("#kKlasse")?.click(); };
     box.onkeydown = e => { if (e.key === "Enter" && e.target.closest?.("[data-tafel]")) document.querySelector("#kKlasse")?.click(); };
   }
@@ -354,7 +380,7 @@
   /* Merkliste */
   async function merk(box, w) {
     const l = C.Z.merk.map(key => C.Z.index.find(t => t.fach + "/" + t.id === key)).filter(Boolean);
-    box.innerHTML = kopfW("Merkliste", l.length ? `<a class="stw-mehr" href="#/merkliste">Alle${IC.rechts}</a>` : "") + (l.length ? `<div class="stw-li">${l.slice(0, w.g === "S" ? 4 : 8).map(t => `<a href="#/thema/${t.fach}/${t.id}" style="--f:var(--${t.fach})"><span class="stw-ic bild"><img src="${esc(t.bild)}" alt=""></span><span><b>${esc(t.titel)}</b><small>${FN[t.fach] || ""}</small></span></a>`).join("")}</div>` : `<div class="stw-hin">Im Thema mit dem Lesezeichen merken</div>`);
+    box.innerHTML = kopfW("Merkliste", l.length ? `<a class="stw-mehr" href="#/merkliste">Alle${IC.rechts}</a>` : "") + (l.length ? `<div class="stw-mk" style="--n:${w.g === "S" ? 2 : l.length < 5 || l.length > 6 && (w.g === "M" || l.length < 9) ? 4 : l.length < 7 ? 3 : 6}">${l.slice(0, w.g === "S" ? 4 : w.g === "M" ? 8 : 12).map(t => `<a href="#/thema/${t.fach}/${t.id}" style="--f:var(--${t.fach})">${themaBild(t)}<b>${esc(t.titel)}</b></a>`).join("")}</div>` : `<div class="stw-hin">Im Thema mit dem Lesezeichen merken</div>`);
   }
 
   /* ---------- Seite ---------- */
@@ -401,6 +427,7 @@
     const fuellen = () => $$(".stw", r).forEach(s => { const w = aktiv[+s.dataset.i]; W[w.id].zeichne($(".stw-in", s), w).catch(e => { $(".stw-in", s).innerHTML = kopfW(W[w.id].name) + `<div class="stw-hin">Konnte nicht geladen werden</div>`; console.error(e); }); });
     (braucht ? planungBereit() : Promise.resolve()).then(fuellen).catch(() => $$(".stw-in", r).forEach(x => { x.innerHTML = `<div class="stw-hin">Die Planung konnte nicht geladen werden</div>`; }));
     if (bearbeiten) bearbBinden(r, aktiv);
+    window.StartRaster?.an(r);
   }
   const hinzu = id => { if (!S.w.some(w => w.id === id)) S.w.push({ id, g: W[id].std }); speichern(); };
   function bearbBinden(r, aktiv) {
@@ -455,7 +482,7 @@
   /* Beim Verlassen der Startseite aufräumen */
   addEventListener("hashchange", () => { if (bearbeiten && location.hash && location.hash !== "#/") { bearbeiten = false; document.body.classList.remove("st-bearb"); $(".st-schub")?.remove(); } });
   /* Minütlich auffrischen (Uhrzeit, „läuft“), wenn die Startseite offen ist */
-  setInterval(() => { if (el?.isConnected && $(".st-seite", el) && !bearbeiten && !document.querySelector(".pl-pop") && document.visibilityState === "visible") $$(".stw", el).forEach(s => { const w = S.w.filter(x => W[x.id])[+s.dataset.i]; if (w && ["kalender", "naechstes", "todo"].includes(w.id) && plan) W[w.id].zeichne($(".stw-in", s), w).catch(() => { }); }); }, 60000);
+  setInterval(() => { if (el?.isConnected && $(".st-seite", el) && !bearbeiten && !document.querySelector(".pl-pop") && document.visibilityState === "visible") $$(".stw", el).forEach(s => { const w = S.w.filter(x => W[x.id])[+s.dataset.i]; if (w && ["kalender", "naechstes", "todo", "ferien"].includes(w.id) && plan) W[w.id].zeichne($(".stw-in", s), w).catch(() => { }); }); }, 60000);
 
   window.Start = { zeige };
 })();
