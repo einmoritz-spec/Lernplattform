@@ -15,6 +15,7 @@ Nur C hätte für eine einzelne Reihe viel leeren Platz gelassen, nur A für „
 - Beitrag → Heft im Leser auf der richtigen Seite, „Details“ → Heftseite mit Kurztexten, Material und Themen. Zurück führt dorthin, wo man war, das Heft ist wieder aufgeklappt.
 - ←/→ nächstes Heft, Esc/Zurück schließt erst das Aufgeklappte, dann die Suche.
 - Bühne: ab 9 Heften im Kreis, damit am neuesten Heft keine leere Hälfte entsteht. Titelseiten laden erst in der Nähe der Mitte; die Leiste nutzt ein gemeinsames Bild (`streifen.webp`).
+- Wischen auf der Bühne: einmal wischen = genau ein Heft, egal wie schnell; schnelles Blättern über die Leiste. Cover, Farbe, Leiste und Inhaltsverzeichnis hängen alle an einer Kommazahl (`pos`) und werden höchstens einmal je Bild gezeichnet; das Ausrollen übernimmt das Tempo des Fingers.
 - Dunkler Modus: dunkle Fassung der Coverfarbe.
 
 ## Titelseiten

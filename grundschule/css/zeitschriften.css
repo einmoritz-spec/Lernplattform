@@ -84,18 +84,21 @@ html.gs-dunkel .zz-t{background:#f2efe8;color:#1e2633}
 .zz .zk{margin:18px 0}
 
 /* ---------- Bühne ---------- */
-.zp-buehne{padding:14px 0 40px;min-height:calc(100dvh - var(--kopf) - var(--unter));background:var(--cf);transition:background .45s}
-.zp-buehne.ohne{background:none}
+.zp-buehne{position:relative;isolation:isolate;padding:14px 0 40px;min-height:calc(100dvh - var(--kopf) - var(--unter));overflow:clip}
+.zb-f{position:absolute;inset:0;z-index:-1;background:var(--fh);will-change:opacity}
+html.gs-dunkel .zb-f{background:var(--fd)}
+.zp-buehne.ohne .zb-f{display:none}
 .zp-buehne .zp-werk{margin:0 var(--rand) 14px;position:relative;z-index:2}
 .zp-buehne .zp-kl{background:var(--karte);box-shadow:var(--schatten)}
 .zp-buehne .zp-kl button.an{background:var(--akzent);color:#fff}
 .zp-buehne .zp-n{color:var(--leise)}
 .zp-buehne.ohne .zp-n{display:none}
-.zb-b{overflow:hidden;padding-bottom:30px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.zb-b{overflow:hidden;padding-bottom:30px;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
 .zb-w{position:relative;height:clamp(230px,min(50svh,94vw),600px);perspective:1300px;outline:0}
-.zb-w .zc{position:absolute;top:0;height:100%;left:50%;border-radius:7px;box-shadow:0 16px 34px -8px rgba(0,0,0,.5);-webkit-user-drag:none}
-.zb-w .zc::before{content:"";position:absolute;inset:0;z-index:1;background:#000;opacity:var(--schatten-c,0);pointer-events:none}
-.zb-s{display:flex;gap:2px;align-items:center;justify-content:center;height:52px;padding:0 var(--rand);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.zb-w .zc{position:absolute;top:0;height:100%;left:50%;border-radius:7px;box-shadow:0 14px 26px -8px rgba(0,0,0,.45);backface-visibility:hidden;will-change:transform}
+.zb-w .zc img{pointer-events:none}
+.zc-nacht{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;will-change:opacity}
+.zb-s{display:flex;gap:2px;align-items:center;justify-content:center;height:52px;padding:0 var(--rand);touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .zb-s button{position:relative;flex:0 1 40px;min-width:0;height:38px;border-radius:3px;overflow:hidden;opacity:.72}
 .zb-s i{position:absolute;left:50%;top:50%;width:34px;height:48px;margin:-24px 0 0 -17px;background:url(../bilder/zeitschriften/cover/streifen.webp) calc(var(--n)*-34px) 0/calc(var(--anzahl)*34px) 48px no-repeat}
 .zb-s button.an{flex:0 0 34px;height:48px;opacity:1;border-radius:4px;box-shadow:0 0 0 2px #fff,0 3px 10px rgba(0,0,0,.4)}
@@ -106,6 +109,8 @@ html.gs-dunkel .zz-t{background:#f2efe8;color:#1e2633}
 @media (max-width:700px){
   .zp-werk{gap:8px}.zp-n{display:none}
   .zp-kl button{min-width:30px}.zp-kl span{padding:0 1px 0 8px}
-  .zb-s>span,.zb-s .fern{display:none}.zb-s{gap:3px}
+  /* Leiste läuft mit: das mittlere Cover gehört immer zum großen */
+  .zb-s{position:relative;overflow:hidden;height:60px;padding:0}.zb-s>span{display:none}
+  .zb-s button,.zb-s button.an{position:absolute;left:50%;top:6px;width:34px;height:48px;margin-left:-17px;border-radius:4px;opacity:1;box-shadow:0 1px 4px rgba(0,0,0,.3);will-change:transform}
   .zi-kopf{flex-wrap:wrap}.zi-a{padding:11px 0;font-size:15px}
 }

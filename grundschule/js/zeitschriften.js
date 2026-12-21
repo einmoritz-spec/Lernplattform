@@ -186,74 +186,128 @@
       blaettern: r => { const z = S.offen && zeilen.find(z => z.k.some(o => o.h.id === S.offen)); if (!z) return false; const l = z.k.filter(o => !gefiltert() || anzahl(o.h) || o.h.id === S.offen), n = l[l.findIndex(o => o.h.id === S.offen) + r]; if (n) { S.offen = n.h.id; klappen(); insBild(z.r, $(".zk", feld)); } return true; } };
   }
 
-  /* ---------- Bühne (Handy, Tablet) ---------- */
+  /* ---------- Bühne (Handy, Tablet) ----------
+     pos = Stelle zwischen den Heften (Kommazahl). Alles Sichtbare – Cover, Farbe, Leiste, Inhaltsverzeichnis – hängt nur an pos
+     und wird höchstens einmal je Bild gezeichnet; so gehen Finger und Ausrollen ohne Bruch ineinander über. */
   function buehneBauen() {
     const feld = $(".zp-feld", wurzel), ordnung = Object.keys(COVER), reihen = Object.keys(KURZ);
-    const wann = h => +h.jahr + (h.heftnr ? (+h.heftnr.split("/")[0] - .5) / (HEFTE_IM_JAHR[h.reihe] || 4) : rang.get(h));
     const rang = new Map(); D.forEach(h => { if (h.heftnr) return; const g = D.filter(x => x.reihe === h.reihe && x.jahr === h.jahr).sort((a, b) => +a.nr - +b.nr), spaet = +h.jahr === Math.min(...D.filter(x => x.reihe === h.reihe).map(x => +x.jahr)) ? Math.max(0, 4 - g.length) : 0; rang.set(h, (g.indexOf(h) + spaet + .5) / Math.max(4, g.length)); });
+    const wann = h => +h.jahr + (h.heftnr ? (+h.heftnr.split("/")[0] - .5) / (HEFTE_IM_JAHR[h.reihe] || 4) : rang.get(h));
     feld.innerHTML = `<div class="zb-b"><div class="zb-w" tabindex="0" role="group" aria-label="Hefte"></div></div><div class="zb-s"></div><div class="zb-i"></div>`;
     const b = $(".zb-b", feld), w = $(".zb-w", feld), str = $(".zb-s", feld), inf = $(".zb-i", feld), rahmen = $(".zp", wurzel);
-    let liste = [], karten = [], knoepfe = [], pos = 0, ziel = 0, akt = -1, lauf = 0, H = 0;
+    rahmen.insertAdjacentHTML("afterbegin", `<i class="zb-f"></i><i class="zb-f"></i>`);
+    const [farbeA, farbeB] = $$(".zb-f", rahmen);
+    let liste = [], karten = [], knoepfe = [], pos = 0, ziel = 0, akt = -1, H = 0, eng = true, bild = 0, fahrt = null, grundA = -1, grundB = -1;
+    const DICHT = 27;                       // Abstand der kleinen Cover in der Handy-Leiste
+    const klemme = (x, a, z) => Math.max(a, Math.min(z, x));
     /* ab 9 Heften läuft die Bühne im Kreis: nach dem neuesten Heft kommt wieder das älteste */
     const ring = () => liste.length > 8, mod = i => ((i % liste.length) + liste.length) % liste.length;
     const abstand = d => ring() ? mod(d + liste.length / 2) - liste.length / 2 : d;
+    const stelle = i => ring() ? mod(i) : klemme(i, 0, liste.length - 1);
+    const schritt = () => H * .708 * (eng ? .85 : .95);   // so weit wandert der Finger für ein Heft
+
     function legen() {
-      const cwB = H * .708, eng = innerWidth < 700;
-      karten.forEach((c, i) => {
-        const d = abstand(i - pos), a = Math.abs(d), s = Math.sign(d), t = Math.min(a, 1);
-        if (a > 7) { if (c.style.display !== "none") c.style.display = "none"; return; }
-        const im = c.querySelector("img[data-src]"); if (im) { im.src = im.dataset.src; im.removeAttribute("data-src"); }
-        c.style.display = ""; c.style.width = cwB + "px"; c.style.marginLeft = -cwB / 2 + "px";
-        c.style.transform = `translateX(${s * (t * cwB * (eng ? .62 : .86) + Math.max(a - 1, 0) * cwB * (eng ? .3 : .47))}px) translateZ(${-t * 170}px) rotateY(${-s * t * 48}deg)`;
-        c.style.zIndex = 100 - Math.round(a * 10); c.style.setProperty("--schatten-c", (t * .2).toFixed(2));
+      const cw = H * .708, [aussen, innen] = eng ? [.3, .32] : [.47, .39];
+      karten.forEach((k, i) => {
+        const d = abstand(i - pos), a = Math.abs(d);
+        if (a < 9 && k.im) { k.im.src = k.im.dataset.src; k.im = null; }
+        if (a > 5.5) { if (k.da) { k.da = false; k.el.style.visibility = "hidden"; } return; }
+        if (!k.da) { k.da = true; k.el.style.visibility = ""; }
+        /* in der Mitte ziehen die Cover schnell auseinander, damit sie sich beim Wechsel nicht durchdringen */
+        const s = Math.sign(d), u = 1 - Math.min(a, 1), weich = 1 - u * u;
+        k.el.style.transform = `translate3d(${(s * cw * (aussen * a + innen * (1 - u * u * u))).toFixed(2)}px,0,${(-170 * weich).toFixed(1)}px) rotateY(${(-s * 48 * weich).toFixed(2)}deg)`;
+        const z = 100 - Math.round(a * 10); if (z !== k.z) k.el.style.zIndex = k.z = z;
+        const o = Math.round(weich * 20) / 100; if (o !== k.o) k.nacht.style.opacity = k.o = o;
       });
-      const n = ring() ? mod(Math.round(pos)) : Math.max(0, Math.min(liste.length - 1, Math.round(pos)));
-      if (n !== akt && liste[n]) {
-        akt = n; const h = liste[n]; S.offen = h.id;
-        rahmen.style.cssText = farbe(h); rahmen.classList.toggle("hell", !!hell(h));
-        inf.innerHTML = verzeichnis(h);
-        knoepfe.forEach((x, i) => { x.classList.toggle("an", i === n); x.classList.toggle("fern", Math.abs(i - n) > 7 + Math.max(0, 7 - n, 7 - (liste.length - 1 - n))); });
-      }
+      /* Farbe: von einem Heft zum nächsten überblenden */
+      const unten = Math.floor(pos), rest = pos - unten, f0 = stelle(unten), f1 = stelle(unten + 1);
+      if (f0 !== grundA) { grundA = f0; farbeA.style.cssText = farbe(liste[f0]); }
+      if (f1 !== grundB) { grundB = f1; farbeB.style.cssText = farbe(liste[f1]); }
+      farbeB.style.opacity = rest.toFixed(3);
+      /* Inhaltsverzeichnis: blendet beim Verlassen aus und beim Ankommen ein, getauscht wird unsichtbar */
+      const nah = Math.round(pos), n = stelle(nah);
+      if (n !== akt && (!fahrt || Math.abs(ziel - pos) < .5)) inhalt(n);
+      inf.style.opacity = n === akt ? klemme(1.15 - Math.abs(pos - nah) * 2.6, 0, 1).toFixed(3) : 0;
+      if (eng) knoepfe.forEach((x, i) => {
+        const d = abstand(i - pos), a = Math.abs(d), da = a < 9; if (!da && !x._da) return; x._da = da; x.style.visibility = da ? "" : "hidden"; if (!da) return;
+        const u = 1 - Math.min(a, 1); x.style.transform = `translate3d(${(d * DICHT + Math.sign(d) * (1 - u * u) * 7).toFixed(2)}px,0,0) scale(${(.72 + .28 * u).toFixed(3)})`; x.style.zIndex = 20 - Math.round(a);
+      });
     }
-    function gang() { pos += (ziel - pos) * .17; if (Math.abs(ziel - pos) < .002 || ruhig.matches) { pos = ziel; lauf = 0; legen(); return; } legen(); lauf = requestAnimationFrame(gang); }
-    const zu = n => {
-      ziel = ring() ? n : Math.max(0, Math.min(liste.length - 1, n));
-      if (Math.abs(ziel - pos) > 9) pos = ziel - Math.sign(ziel - pos) * 6;   // weite Sprünge: nur die letzten Hefte durchlaufen
-      if (!lauf) lauf = requestAnimationFrame(gang);
-    };
-    const zuHeft = i => zu(Math.round(ziel) + Math.round(abstand(i - Math.round(ziel))));
+    function inhalt(n) {
+      akt = n; const h = liste[n]; S.offen = h.id;
+      rahmen.classList.toggle("hell", !!hell(h)); inf.innerHTML = verzeichnis(h);
+      knoepfe.forEach((x, i) => x.classList.toggle("an", i === n));
+    }
+    const zeichnen = () => { bild ||= requestAnimationFrame(takt); };
+    /* Ausrollen: gedämpfte Feder, die mit dem Tempo des Fingers startet und nie über das Ziel hinausschießt; unabhängig von der Bildrate */
+    function takt(jetzt) {
+      bild = 0;
+      if (fahrt) {
+        fahrt.t0 ??= jetzt - 8; const t = (jetzt - fahrt.t0) / 1000, r = (fahrt.a + fahrt.b * t) * Math.exp(-fahrt.w * t);
+        pos = ziel + r; if (Math.abs(r) < .0015 && t > .05 || ruhig.matches) { fahrt = null; ziel = pos = ring() ? mod(ziel) : ziel; }
+      }
+      legen(); if (fahrt) zeichnen();
+    }
+    function zu(n, tempo = 0) {
+      ziel = ring() ? n : klemme(n, 0, liste.length - 1);
+      if (Math.abs(ziel - pos) > 6) pos = ziel - Math.sign(ziel - pos) * 3;   // weite Sprünge: nur die letzten Hefte durchlaufen
+      const a = pos - ziel, w = 13, grenze = w * Math.abs(a);
+      fahrt = { a, b: (a * tempo < 0 ? klemme(tempo, -grenze, grenze) : klemme(tempo, -3, 3)) + w * a, w, t0: null }; zeichnen();
+    }
+    const zuHeft = i => { const r = Math.round(pos); zu(r + Math.round(abstand(i - r))); };
+    function messen() { H = w.clientHeight; eng = innerWidth <= 700; const cw = H * .708; karten.forEach(k => { k.el.style.width = cw + "px"; k.el.style.marginLeft = -cw / 2 + "px"; }); knoepfe.forEach(x => { x.style.cssText = ""; x._da = true; }); }
     function neu() {
-      cancelAnimationFrame(lauf); lauf = 0;
+      cancelAnimationFrame(bild); bild = 0; fahrt = null;
       liste = passend().sort((x, y) => wann(x) - wann(y) || reihen.indexOf(x.reihe) - reihen.indexOf(y.reihe));
-      feld.classList.toggle("leer", !liste.length); rahmen.classList.toggle("ohne", !liste.length);
-      if (!liste.length) { w.innerHTML = str.innerHTML = ""; inf.innerHTML = leer(); karten = knoepfe = []; akt = -1; return; }
-      w.innerHTML = liste.map(h => cover(h, { gross: true, spaeter: true })).join(""); karten = [...w.children];
+      feld.classList.toggle("leer", !liste.length); rahmen.classList.toggle("ohne", !liste.length); akt = grundA = grundB = -1; inf.style.opacity = "";
+      if (!liste.length) { w.innerHTML = str.innerHTML = ""; inf.innerHTML = leer(); karten = knoepfe = []; return; }
+      w.innerHTML = liste.map(h => cover(h, { gross: true, spaeter: true })).join("");
+      karten = [...w.children].map(el => { el.insertAdjacentHTML("beforeend", `<i class="zc-nacht"></i>`); return { el, im: el.querySelector("img[data-src]"), nacht: el.lastElementChild, da: true }; });
       let j = ""; str.innerHTML = liste.map(h => (h.jahr !== j ? `<span>${j = h.jahr}</span>` : "") + `<button tabindex="-1" aria-label="${esc(h.titel)}"><i style="--n:${ordnung.indexOf(h.id)}"></i></button>`).join(""); knoepfe = $$("button", str);
       str.hidden = liste.length < 2; str.style.setProperty("--anzahl", ordnung.length);
-      const i = liste.findIndex(h => h.id === S.offen); akt = -1; pos = ziel = i >= 0 ? i : gefiltert() ? liste.reduce((m, h, k) => anzahl(h) >= anzahl(liste[m]) ? k : m, 0) : liste.length - 1; H = w.clientHeight; legen();
+      const i = liste.findIndex(h => h.id === S.offen); pos = ziel = i >= 0 ? i : gefiltert() ? liste.reduce((m, h, k) => anzahl(h) >= anzahl(liste[m]) ? k : m, 0) : liste.length - 1; messen(); legen();
     }
-    /* wischen, antippen, über die Leiste fahren */
-    let x0 = null, p0 = 0, weg = 0, vx = 0, xL = 0, tL = 0;
-    b.onpointerdown = e => { if (e.button) return; x0 = xL = e.clientX; tL = e.timeStamp; p0 = pos; weg = vx = 0; cancelAnimationFrame(lauf); lauf = 0; };
+
+    /* Wischen auf der Bühne: einmal wischen = ein Heft. Nur wer weiter zieht als anderthalb Hefte, landet beim nächstgelegenen. */
+    let zug = null;
+    const tempo = z => { const l = z.spur, e = l[l.length - 1], a = l.find(p => e.t - p.t < 90) || e; return e.t > a.t && z.zuletzt - e.t < 60 ? (e.x - a.x) / (e.t - a.t) : 0; };
+    b.onpointerdown = e => { if (e.button || zug || !liste.length) return; zug = { id: e.pointerId, x0: e.clientX, start: Math.round(fahrt ? ziel : pos), p0: pos, faehrt: false, spur: [{ x: e.clientX, t: e.timeStamp }] }; if (fahrt) { zug.lief = true; fahrt = null; } };
     b.onpointermove = e => {
-      if (x0 === null) return; const d = e.clientX - x0; weg = Math.max(weg, Math.abs(d)); if (weg < 6) return;
-      if (!b.hasPointerCapture(e.pointerId)) b.setPointerCapture(e.pointerId);
-      const dt = e.timeStamp - tL; if (dt > 0) { vx = .6 * vx + .4 * (e.clientX - xL) / dt; xL = e.clientX; tL = e.timeStamp; }
-      pos = p0 - d / (H * .4); if (!ring()) pos = Math.max(-.3, Math.min(liste.length - .7, pos)); ziel = pos; legen();
+      if (!zug || e.pointerId !== zug.id) return;
+      if (!zug.faehrt) { if (Math.abs(e.clientX - zug.x0) < 5) return; zug.faehrt = true; zug.rest = (zug.x0 - e.clientX) / schritt(); zug.x0 = e.clientX; try { b.setPointerCapture(e.pointerId); } catch { } }   // ohne Ruck losfahren
+      zug.spur.push({ x: e.clientX, t: e.timeStamp }); if (zug.spur.length > 12) zug.spur.shift();
+      let p = zug.p0 - (e.clientX - zug.x0) / schritt();
+      if (!ring()) { const m = liste.length - 1; p = p < 0 ? p * .35 : p > m ? m + (p - m) * .35 : p; }
+      pos = p; zeichnen();
     };
-    const ende = e => {
-      if (x0 === null) return; x0 = null;
-      if (weg >= 6) { const schwung = Math.max(-6, Math.min(6, -vx * 2.4)); zu(Math.abs(schwung) > .5 && Math.round(pos + schwung) === Math.round(p0) ? Math.round(p0) + Math.sign(schwung) : Math.round(pos + schwung)); return; }
-      if (e.type === "pointercancel") { zu(Math.round(pos)); return; }
-      const k = karten.indexOf(document.elementFromPoint(e.clientX, e.clientY)?.closest(".zc"));
-      if (k >= 0 && k !== akt) zuHeft(k); else if (k === akt) $("[data-zsheft]", inf)?.click(); else zu(Math.round(pos));
+    b.onpointerup = b.onpointercancel = e => {
+      if (!zug || e.pointerId !== zug.id) return; const z = zug; zug = null; z.zuletzt = e.timeStamp;
+      if (!z.faehrt) {
+        const k = e.type === "pointerup" && !z.lief ? karten.findIndex(k => k.el === document.elementFromPoint(e.clientX, e.clientY)?.closest(".zc")) : -1;
+        if (k >= 0 && k !== akt) zuHeft(k); else if (k >= 0) $("[data-zsheft]", inf)?.click(); else zu(z.start);
+        return;
+      }
+      const v = -tempo(z) / schritt() * 1000, weg = pos - z.p0 + z.rest;   // Hefte je Sekunde, gezogene Hefte (auch wenn noch ein Ausrollen lief)
+      const n = Math.abs(weg) > 1.5 ? Math.round(pos) : Math.abs(v) > .9 ? (v * weg < 0 ? z.start : z.start + Math.sign(v)) : z.start + (Math.abs(weg) > .28 ? Math.sign(weg) : 0);
+      zu(n, v);
     };
-    b.onpointerup = b.onpointercancel = ende;
-    let zieht = false; const strich = e => { const l = knoepfe.map((k, i) => [k, i]).filter(([k]) => k.offsetWidth); const [, i] = l.reduce((m, [k, i]) => { const r = k.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - e.clientX); return d < m[0] ? [d, i] : m; }, [1e9, -1]); if (i >= 0 && i !== mod(Math.round(ziel))) zuHeft(i); };
-    str.onpointerdown = e => { zieht = true; str.setPointerCapture(e.pointerId); strich(e); }; str.onpointermove = e => { if (zieht && innerWidth >= 700) strich(e); }; str.onpointerup = str.onpointercancel = () => { zieht = false; };
-    let rad = 0; b.onwheel = e => { if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); rad += e.deltaX; if (Math.abs(rad) > 60) { zu(ziel + Math.sign(rad)); rad = 0; } };
+    /* Leiste: am Handy mitziehen (schnelles Blättern), sonst mit dem Finger über alle Hefte fahren */
+    let leiste = null;
+    const daneben = e => { let m = 1e9, n = -1; knoepfe.forEach((k, i) => { const r = k.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - e.clientX); if (d < m) { m = d; n = i; } }); if (n >= 0 && n !== stelle(Math.round(ziel))) zuHeft(n); };
+    str.onpointerdown = e => { if (e.button || leiste || !liste.length) return; leiste = { id: e.pointerId, x0: e.clientX, p0: pos, zieht: false }; if (eng) fahrt = null; else { str.setPointerCapture(e.pointerId); daneben(e); } };
+    str.onpointermove = e => {
+      if (!leiste || e.pointerId !== leiste.id) return; if (!eng) { daneben(e); return; }
+      if (!leiste.zieht) { if (Math.abs(e.clientX - leiste.x0) < 5) return; leiste.zieht = true; leiste.x0 = e.clientX; str.setPointerCapture(e.pointerId); }
+      const p = leiste.p0 - (e.clientX - leiste.x0) / DICHT; pos = ring() ? p : klemme(p, 0, liste.length - 1); zeichnen();
+    };
+    str.onpointerup = str.onpointercancel = e => {
+      if (!leiste || e.pointerId !== leiste.id) return; const l = leiste; leiste = null; if (!eng) return;
+      if (l.zieht || e.type !== "pointerup") zu(Math.round(pos)); else { const r = str.getBoundingClientRect(); zu(Math.round(pos + (e.clientX - r.left - r.width / 2) / DICHT)); }
+    };
+    let rad = 0, radT = 0, sperre = 0;
+    b.onwheel = e => { if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); if (e.timeStamp - radT > 160) rad = 0; radT = e.timeStamp; if (e.timeStamp < sperre) return; rad += e.deltaX; if (Math.abs(rad) > 40) { zu(Math.round(ziel) + Math.sign(rad)); rad = 0; sperre = e.timeStamp + 260; } };
     neu();
-    return { neu, zu: null, breite: () => { H = w.clientHeight; legen(); }, blaettern: r => { if (!liste.length) return false; zu(Math.round(ziel) + r); return true; } };
+    return { neu, zu: null, breite: () => { messen(); legen(); }, blaettern: r => { if (!liste.length) return false; zu(Math.round(ziel) + r); return true; } };
   }
 
   /* ---------- Seite ---------- */
