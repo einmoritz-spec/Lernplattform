@@ -32,7 +32,8 @@ window.GSHg = (() => {
     { id: "salbei", name: "Salbei", b: ["#e4ecd9", "#eae7d6"], f: [[10, 10, 60, "#cfe3c0", 1], [90, 10, 56, "#f2ecc9", 1], [78, 100, 62, "#bcd8c6", 1], [4, 96, 58, "#e6efd3", 1]] },
     { id: "nacht", name: "Nacht", b: ["#1d1730", "#121222"], f: [[14, 14, 56, "#4a2f6e", .9], [88, 20, 54, "#24366e", .9], [70, 100, 62, "#5a2650", .85], [6, 96, 54, "#1d3a55", .8]] },
   ];
-  const STD = { hell: { bg: "abendrot", glas: "frost", blur: 1, dunkler: 0 }, dunkel: { bg: "polar", glas: "rauch", blur: 1, dunkler: 0 } };
+  /* Standard: der schlichte helle bzw. dunkle Hintergrund wie bisher; Verläufe und Foto schaltet man selbst ein, dann mit Frost */
+  const STD = { hell: { bg: "ohne", glas: "frost", blur: 1, dunkler: 0 }, dunkel: { bg: "ohne", glas: "frost", blur: 1, dunkler: 0 } };
   const GLAESER = [["frost", "Frost"], ["klar", "Klar"], ["rauch", "Rauch"]];
 
   /* ---------- Speicher ---------- */
