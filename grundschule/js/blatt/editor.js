@@ -2355,7 +2355,12 @@ function zeichne() {
   fmtZustand(); selbstVerdecktZeigen();
 }
 /* Klickflächen für Texte nur so breit wie der Text selbst (nicht über die ganze Zeile) */
+/* Klickflächen der Textfelder auf die Wörter verkleinern. Erst alles messen, dann alles setzen – abwechselnd lesen und
+   schreiben erzwingt bei jedem Feld ein neues Layout (das hat das Verschieben von Bildern ruckeln lassen).
+   Während gezogen wird, ganz auslassen: nach dem Loslassen wird ohnehin neu gezeichnet. */
 function zonenEngen(box) {
+  if (document.body.classList.contains("ab-zieht") || document.body.classList.contains("ab-zieht-breite")) return;
+  const setzen = [];
   for (const seite of $$(".ab-seite", box)) {
     const zonen = $$(".ab-zone.text:not(.aktiv):not(.voll)", seite); if (!zonen.length) continue;
     const texte = [...seite.querySelectorAll(":scope > svg text")].map(t => t.getBoundingClientRect()).filter(r => r.width > 1);
@@ -2363,10 +2368,11 @@ function zonenEngen(box) {
       const r = z.getBoundingClientRect();
       const drin = texte.filter(t => t.left >= r.left - 2 && t.left < r.right && t.top + t.height / 2 > r.top && t.top + t.height / 2 < r.bottom);
       if (!drin.length) continue;                       // leeres Feld: ganze Breite bleibt anklickbar
-      const rechts = Math.max(...drin.map(t => t.right)), w = Math.min(r.width, Math.max(24, rechts - r.left + 6));
-      z.style.width = w + "px";
+      const rechts = Math.max(...drin.map(t => t.right));
+      setzen.push([z, Math.min(r.width, Math.max(24, rechts - r.left + 6))]);
     }
   }
+  for (const [z, w] of setzen) z.style.width = w + "px";
 }
 /* Werkzeuge am gewählten Baustein: senkrecht neben dem Blatt, damit nichts verdeckt wird; nur wenn dort kein Platz ist, oberhalb */
 function wzSeitlich() {
@@ -2652,14 +2658,18 @@ function textFreiZiehen(ev, id, klick) {
     if (d) { const vor = mi.scrollTop; mi.scrollTop += d; if (mi.scrollTop !== vor) bewegen(letzte); rollt = requestAnimationFrame(rollen); } };
   const beobachten = m => { letzte = m; if (aktiv && !rollt) rollt = requestAnimationFrame(rollen); };
   document.addEventListener("pointermove", beobachten);
+  /* höchstens einmal pro Bildschirmbild neu zeichnen – Maus und Stift melden oft 120–240 Bewegungen pro Sekunde */
+  let offen = null, bild = 0;
+  const bewegenGedrosselt = m => { if (aktiv) m.preventDefault(); offen = m; if (!bild) bild = requestAnimationFrame(() => { bild = 0; const x = offen; offen = null; if (x) bewegen(x); }); };
   const ende = e => {
-    document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
+    document.removeEventListener("pointermove", bewegenGedrosselt); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
     document.removeEventListener("pointermove", beobachten); cancelAnimationFrame(rollt); rollt = 0;
+    cancelAnimationFrame(bild); bild = 0; if (offen && aktiv) bewegen(offen); offen = null;
     linienWeg(); document.body.classList.remove("ab-zieht");
     if (!aktiv) { if (e?.type !== "pointercancel" && Math.hypot(e.clientX - sx, e.clientY - sy) <= 10) klick(); return; }
     geaendert(true);
   };
-  document.addEventListener("pointermove", bewegen); document.addEventListener("pointerup", ende); document.addEventListener("pointercancel", ende);
+  document.addEventListener("pointermove", bewegenGedrosselt); document.addEventListener("pointerup", ende); document.addEventListener("pointercancel", ende);
 }
 function nebenBei(cx, cy, info) {
   for (const el of $$(".ab-bs[data-id]:not(.umbruch):not(.fortsetzung):not(.frei)")) {

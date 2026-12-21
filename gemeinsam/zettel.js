@@ -416,6 +416,10 @@
 
   function zeichne() {
     if (document.body.classList.contains("zt-aus")) { doms.forEach(d => d.hidden = true); return; }
+    if (!Z.length && !doms.size) return;
+    /* Arbeitsblatt: während ein Baustein gezogen wird, nicht nachziehen (das Blatt wird gerade bei jeder Bewegung neu gebaut);
+       nach dem Loslassen wird das Blatt neu gezeichnet und die Zettel ziehen nach */
+    if (document.body.classList.contains("ab-zieht") || document.body.classList.contains("ab-zieht-breite")) { bald(120); return; }
     const deckel = $$(DECKEL), gesehen = new Set();
     let zuBlinken = null;
     const W = document.documentElement.clientWidth, H = window.innerHeight, kanten = deckKanten();
