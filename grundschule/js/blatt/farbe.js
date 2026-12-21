@@ -204,10 +204,7 @@ function farbPicker(container, opts = {}) {
     const cr = kg ? farbKontrast(hex, kg) : null;
     return `<div class="ab-fp-mischer" data-fp-mischer>
       <div class="ab-fp-mkopf">
-        <div>
-          <div class="ab-fp-mtitel">${ers ? `Spalte ${spalteIdx + 1} anpassen` : "Eigene Farbe mischen"}</div>
-          <div class="ab-fp-munter">${ers ? "Ersetzt Basisfarbe & Verlauf dauerhaft" : "Freie Wahl mit HEX / RGB / HSL"}</div>
-        </div>
+        <div class="ab-fp-mtitel">${ers ? `Spalte ${spalteIdx + 1} anpassen` : "Eigene Farbe"}</div>
         <button type="button" class="ab-fp-zu" data-fp-zu title="Zurück zur Palette" aria-label="Zurück zur Palette">✕</button>
       </div>
       <div class="ab-fp-svwrap">
@@ -218,10 +215,7 @@ function farbPicker(container, opts = {}) {
         <div class="ab-fp-livedot" style="background:${hex}"></div>
         <div class="ab-fp-huesp">
           <input type="range" class="ab-fp-hue" min="0" max="359" value="${Math.round(hsv.h)}" aria-label="Farbton">
-          <div class="ab-fp-huelab">
-            <span>Farbton</span>
-            ${cr !== null ? `<span class="ab-fp-cr ${cr >= 4.5 ? "gut" : "schwach"}">Kontrast ${cr.toFixed(1)}:1</span>` : ""}
-          </div>
+          ${cr !== null ? `<div class="ab-fp-cr"${cr >= 4.5 ? " hidden" : ""}>Schwer lesbar</div>` : ""}
         </div>
       </div>
       <div class="ab-fp-code">
@@ -241,7 +235,6 @@ function farbPicker(container, opts = {}) {
           </div>`}
       </div>
       <div class="ab-fp-vorschau">
-        <div class="ab-fp-vlab"><span>Automatischer Verlauf (6 Stufen)</span><span>hell → dunkel</span></div>
         <div class="ab-fp-vleiste" data-fp-vleiste>
           <span style="background:${hex}" title="Basis ${hex}"></span>
           ${ramp.map(c => `<span style="background:${c}" title="${c}"></span>`).join("")}
@@ -257,7 +250,6 @@ function farbPicker(container, opts = {}) {
 
   function zeichne() {
     const angepasst = istAngepasst(design);
-    const istTouch = matchMedia?.("(pointer: coarse)")?.matches;
     container.innerHTML = `<div class="ab-fp-wrap${mischerAuf ? " mit-mischer" : ""}">
       <div class="ab-fp-karte">
         <div class="ab-fp-kopf">
@@ -269,14 +261,14 @@ function farbPicker(container, opts = {}) {
         </div>
         ${opts.ohne != null ? `<div class="ab-fp-ohnezeile"><button type="button" class="ab-fp-ohne${opts.wert === opts.ohne ? " an" : ""}" data-fp-ohne><span class="ab-fp-ohne-ic"></span>${esc(opts.ohneLabel || "Ohne Farbe")}</button></div>` : ""}
         <div class="ab-fp-abschn">
-          <div class="ab-fp-alab"><span>Designfarben</span><em>${istTouch ? "Lang drücken = anpassen" : "Rechtsklick oben = anpassen"}</em></div>
+          <div class="ab-fp-alab"><span>Designfarben</span></div>
           <div class="ab-fp-design">
             ${design.map((base, idx) => {
               const ramp = farbVerlauf(base);
               const istEdit = mischerAuf && modus === "replaceCol" && spalteIdx === idx;
               return `<div class="ab-fp-spalte">
                 <div class="ab-fp-obenwrap">
-                  <button type="button" class="ab-fp-oben${aktiv === base ? " an" : ""}${istEdit ? " edit" : ""}" data-fp-pick="${base}" data-fp-col="${idx}" style="background:${base}" title="Klick: ${base} wählen · Rechtsklick: Spalte ${idx + 1} anpassen"></button>
+                  <button type="button" class="ab-fp-oben${aktiv === base ? " an" : ""}${istEdit ? " edit" : ""}" data-fp-pick="${base}" data-fp-col="${idx}" style="background:${base}" title="${base}"></button>
                   <span class="ab-fp-editpunkt" aria-hidden="true">✎</span>
                 </div>
                 <div class="ab-fp-verlauf">
@@ -387,7 +379,7 @@ function farbPicker(container, opts = {}) {
       for (const k of ["r", "g", "b"]) { const el = container.querySelector(`[data-fp-rgb="${k}"]`); if (el && document.activeElement !== el) el.value = rgb[k]; }
       for (const k of ["h", "s", "l"]) { const el = container.querySelector(`[data-fp-hsl="${k}"]`); if (el && document.activeElement !== el) el.value = hsl[k]; }
       const crEl = container.querySelector(".ab-fp-cr"), kg = farbeNorm(opts.kontrastGegen);
-      if (crEl && kg) { const cr = farbKontrast(hex, kg); crEl.textContent = `Kontrast ${cr.toFixed(1)}:1`; crEl.className = "ab-fp-cr " + (cr >= 4.5 ? "gut" : "schwach"); }
+      if (crEl && kg) crEl.hidden = farbKontrast(hex, kg) >= 4.5;
       const vl = container.querySelector("[data-fp-vleiste]");
       if (vl) vl.innerHTML = `<span style="background:${hex}" title="Basis ${hex}"></span>` + farbVerlauf(hex).map(c => `<span style="background:${c}" title="${c}"></span>`).join("");
     }
