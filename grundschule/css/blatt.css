@@ -2526,3 +2526,4 @@ body.ab-dunkel .ab-pop.ab-farbpop .ab-fp-oben,body.ab-dunkel .ab-pop.ab-farbpop 
 }
 
 .ab-pop .ab-papier{margin:8px 0}
+.ab-km-liste button small.vs{color:var(--hell);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:200px}

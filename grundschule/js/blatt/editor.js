@@ -20,6 +20,7 @@ const IC = {
   augeZu: '<svg viewBox="0 0 24 24"><path d="M3 12s1.4-2.4 4-4.4M10.3 5.2c.6-.1 1.1-.2 1.7-.2 6 0 10 7 10 7s-.9 1.6-2.7 3.4M17.2 17.3C15.7 18.3 14 19 12 19c-6 0-10-7-10-7"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2M3 3l18 18"/></svg>',
   teilen: '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>',
   sichern: '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
+  einfuegen: '<svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>',
   laden: '<svg viewBox="0 0 24 24"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg>',
   pdf: '<svg viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-6h8v6"/></svg>',
   word: '<svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M8.5 12l1.5 6 2-4.5 2 4.5 1.5-6"/></svg>',
@@ -4106,7 +4107,7 @@ function formatAnwenden(cmd, wert) {
 let itemZiel = null;
 function kontextMenue(ev) {
   const bsEl = ev.target.closest(".ab-bs[data-id]"), inl = ev.target.closest(".ab-inline");
-  if (!bsEl && !inl) return;
+  if (!bsEl && !inl) { const se = ev.target.closest(".ab-seite"); if (se && !geteilt && !ev.target.closest("button, .ab-frei")) einfuegeMenue(ev, se); return; }
   ev.preventDefault();
   if (bsEl) {
     const id = bsEl.dataset.id;
@@ -4153,9 +4154,11 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
       ${tr || zone != null ? `<button data-km="ganz">${IC.kategorie}<span>Ganzen Baustein markieren</span></button>` : ""}<button data-km="alles">${IC.alle}<span>Alles markieren</span><kbd>Strg+A</kbd></button>
       ${itemZiel ? `<button data-km="item" class="gefahr">${IC.muell}<span>Dieses Element entfernen</span></button><hr>` : ""}
       ${b?.tx && Object.values(b.tx).some(v => v.t != null) ? `<button data-km="texte">${IC.rueck}<span>Geänderte Texte zurücksetzen</span></button>` : ""}
+      <hr><div class="ab-km-ablage">${ablageMenueHtml(null).replace(/data-ab=/g, "data-km-ab=")}</div>
       ${planerZiel(b)?.[0] ? `<hr><button data-km="planer">${IC.kategorie}<span>Im Planer bearbeiten</span><kbd>Doppelklick</kbd></button>` : ""}
       <hr>${document.body.classList.contains("nur-ab") || geteilt ? "" : `<button data-km="tafel">${svgP("M3 4h18v12H3zM8 20l4-4 4 4")}<span>An die Tafel</span></button>`}<button data-km="merken">${IC.sichern}<span>Als eigenen Baustein speichern</span></button><button data-km="kopie">${IC.kopie}<span>Duplizieren</span><kbd>Strg+D</kbd></button><button data-km="hoch">${IC.hoch}<span>Nach oben</span><kbd>Alt+↑</kbd></button><button data-km="runter">${IC.runter}<span>Nach unten</span><kbd>Alt+↓</kbd></button><button data-km="loeschen" class="gefahr">${IC.muell}<span>Löschen</span><kbd>Entf</kbd></button></div>`}`;
   document.body.appendChild(pop);
+  ablageVorab().then(ab => { const el = pop.querySelector(".ab-km-ablage"); if (ab && el && pop.isConnected) { el.innerHTML = ablageMenueHtml(ab).replace(/data-ab=/g, "data-km-ab="); pop.style.top = Math.max(8, Math.min(innerHeight - pop.offsetHeight - 8, y)) + "px"; } });
   pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, x)) + "px";
   pop.style.top = Math.max(8, Math.min(innerHeight - pop.offsetHeight - 8, y)) + "px";
   const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
@@ -4171,6 +4174,8 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
     // Aufgabenformat: Menü bleibt offen, damit man vergleichen kann
     const tf = e.target.closest("[data-teil-k]");
     if (tf) { const A = teilAuswahl(); if (!A) return; const k = tf.dataset.teilK, f = A.felder.find(x => x.f.k === k), o = f?.o.find(([v]) => String(v) === tf.dataset.teilV); if (!o) return; teileFormat(A.teile, k, o[0]); tf.parentElement.querySelectorAll("button").forEach(x => x.classList.toggle("an", x === tf)); return; }
+    const kab = e.target.closest("[data-km-ab]")?.dataset.kmAb;
+    if (kab) { zu(); const i = b ? idx(b.id) + 1 : null; ablageAusMenue(kab, i < 1 ? null : i); return; }
     if (!km) return; zu();
     const id = b?.id;
     if (km === "bearbeiten" && tr) { const neu = textBei(id, tr.rect.left + tr.rect.width / 2, tr.rect.top + tr.rect.height / 2) || tr; elementDirekt(id, neu); }
@@ -5049,7 +5054,7 @@ function binden() {
     const f = $("#abEig .ab-ce, #abEig textarea, #abEig input[type=text]"); f?.focus(); if (f?.select) f.select(); else if (f) { const r = document.createRange(); r.selectNodeContents(f); getSelection().removeAllRanges(); getSelection().addRange(r); } });
   // auch neben den Seiten (graue Fläche) lässt sich ein Auswahlrechteck aufziehen
   $("#abMitte").addEventListener("pointerdown", e => { if (e.target.id === "abMitte") rahmenZiehen(e, () => { mehrAus(); if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }); });
-  if (!tastenAn) { document.addEventListener("keydown", tasten, true); window.addEventListener("resize", groesse); tastenAn = true; }
+  if (!tastenAn) { document.addEventListener("keydown", tasten, true); document.addEventListener("paste", ablagePaste); window.addEventListener("resize", groesse); tastenAn = true; }
 }
 /* Kopfzeile erscheint nur, wenn die Maus an den oberen Rand geht */
 function kopfAktion(a, schritt = 1) {
@@ -5062,8 +5067,11 @@ function kopfAktion(a, schritt = 1) {
 }
 let zwischen = [];
 /* Strg+C / Strg+X: Bausteine zusätzlich als Bild (PNG, durchsichtiger Hintergrund) in die Zwischenablage – zum Einfügen in Word, PowerPoint usw. */
+let eigenesBild = null; // Maße des eigenen Bausteinbilds in der Zwischenablage, "offen" solange es entsteht, "fehlt" wenn es nicht hineinkam
 function kopiereAlsBild(liste) {
+  eigenesBild = "fehlt";
   if (!navigator.clipboard?.write || typeof ClipboardItem === "undefined" || !liste.length) return;
+  eigenesBild = "offen";
   const bild = (async () => {
     await app.ladeSkript("js/blatt/export.js");
     const L = layout(doc, { loes: false }), c0 = AB.ctxBasis(doc, false), teile = [];
@@ -5076,7 +5084,150 @@ function kopiereAlsBild(liste) {
     if (!teile.length) throw new Error("kein Bild");
     return AB.bausteinPng(teile);
   })();
-  navigator.clipboard.write([new ClipboardItem({ "image/png": bild })]).catch(e => console.warn("Bild-Kopie", e));
+  navigator.clipboard.write([new ClipboardItem({ "image/png": bild })])
+    .then(() => bild).then(bl => createImageBitmap(bl)).then(bm => { eigenesBild = { w: bm.width, h: bm.height }; bm.close?.(); })
+    .catch(e => { eigenesBild = "fehlt"; console.warn("Bild-Kopie", e); });
+}
+
+/* ---------- Einfügen von außen (Strg+V, Rechtsklick): Text als Textbaustein in der Schrift des Blatts, Bilder als Bildbaustein ---------- */
+const htmlText = h => { const d = new DOMParser().parseFromString(h, "text/html"); return d.body?.textContent || ""; };
+function ablageVonEvent(dt) {
+  const bild = [...dt.items || []].find(i => i.kind === "file" && i.type.startsWith("image/"))?.getAsFile() || [...dt.files || []].find(f => f.type.startsWith("image/")) || null;
+  return { text: dt.getData("text/plain") || "", html: dt.getData("text/html") || "", bild };
+}
+async function ablageLesen() {
+  const a = { text: "", html: "", bild: null };
+  for (const it of await navigator.clipboard.read()) for (const t of it.types) {
+    if (t.startsWith("image/") && !a.bild) a.bild = await it.getType(t);
+    else if (t === "text/plain" && !a.text) a.text = await (await it.getType(t)).text();
+    else if (t === "text/html" && !a.html) a.html = await (await it.getType(t)).text();
+  }
+  return a;
+}
+/* was liegt in der Zwischenablage? Word & Co. legen zu Text oft zusätzlich ein Bild ab – dann zählt der Text */
+function ablageArt(a) {
+  const nurBild = a.html && /<img/i.test(a.html) && !htmlText(a.html).trim();
+  if (a.bild && (!a.text.trim() || nurBild)) return "bild";
+  if (a.text.trim()) return "text";
+  return a.bild ? "bild" : "";
+}
+/* liegen noch die eigenen kopierten Bausteine in der Zwischenablage (dort nur als Bild)? */
+async function ablageEigen(a) {
+  if (!zwischen.length) return false;
+  if (eigenesBild === "offen" || eigenesBild === "fehlt") return true;
+  if (!a.bild && !a.text.trim()) return true;
+  if (!a.bild || a.text.trim() || !eigenesBild) return false;
+  try { const bm = await createImageBitmap(a.bild); const gleich = bm.width === eigenesBild.w && bm.height === eigenesBild.h; bm.close?.(); return gleich; } catch { return false; }
+}
+/* Text aus PDFs hat harte Zeilenumbrüche mitten im Absatz: dort zusammenfügen, Gedichte, Listen und kurze Zeilen bleiben */
+function ablageTextOrdnen(t) {
+  t = t.replace(/\r\n?/g, "\n").replace(/\u00a0/g, " ").replace(/\t+/g, " ").replace(/[ \f\v]+$/gm, "").replace(/^\n+|\s+$/g, "").replace(/\n{3,}/g, "\n\n");
+  return t.split("\n\n").map(abs => {
+    const z = abs.split("\n"); if (z.length < 3) return abs;
+    const max = Math.max(...z.map(x => x.length)), voll = z.slice(0, -1).filter(x => x.length >= max * .6).length;
+    if (max < 45 || voll < (z.length - 1) * .75 || z.some(x => /^\s*([•\-–·*]|\d+[.)])\s/.test(x))) return abs;
+    return z.reduce((s, x) => !s ? x.trim() : /[a-zäöüß]-$/.test(s) && /^[a-zäöüß]/.test(x.trim()) ? s.slice(0, -1) + x.trim() : s + " " + x.trim(), "");
+  }).join("\n\n");
+}
+/* Auszeichnungszeichen des Blatts (**, *, __, ==) sollen als Zeichen stehen bleiben */
+const ablageMaskieren = t => t.replace(/\\/g, "\\\\").replace(/\*/g, "\\*").replace(/__/g, "\\_\\_").replace(/==/g, "\\=\\=");
+const blobUrl = bl => new Promise((ok, nein) => { const fr = new FileReader(); fr.onload = () => ok(fr.result); fr.onerror = nein; fr.readAsDataURL(bl); });
+/* Bild in voller Auflösung behalten; nur riesige (über 3000 px) verkleinern, große Fotos ohne Transparenz als JPEG (Qualität 95) */
+async function ablageBild(bl) {
+  const bm = await createImageBitmap(bl), w0 = bm.width, h0 = bm.height, s = Math.min(1, 3000 / Math.max(w0, h0));
+  let src;
+  if (s === 1 && (bl.size < 2e6 || bl.type === "image/jpeg")) src = await blobUrl(bl);
+  else {
+    const c = document.createElement("canvas"); c.width = Math.round(w0 * s); c.height = Math.round(h0 * s);
+    const g = c.getContext("2d"); g.drawImage(bm, 0, 0, c.width, c.height);
+    let durchsichtig = bl.type === "image/gif";
+    if (bl.type === "image/png" || bl.type === "image/webp") { const px = g.getImageData(0, 0, c.width, c.height).data; for (let i = 3; i < px.length; i += 4) if (px[i] < 255) { durchsichtig = true; break; } }
+    src = durchsichtig ? c.toDataURL("image/png") : c.toDataURL("image/jpeg", .95);
+  }
+  bm.close?.();
+  return { src, ratio: h0 / w0, px: w0 };
+}
+/* Breite beim Einfügen: knapp unter Seitenbreite, hohe Bilder so, dass sie gut auf die Seite passen; kleine Bilder nicht über 120 dpi aufblasen */
+function ablageBreite(ratio, px) {
+  const s = doc.s, M = AB.masse(s), cw = M.W - 2 * (s.rand ?? 14), hoch = M.H - 2 * (s.rand ?? 14) - 40;
+  const mm = Math.min(cw * .9, hoch * .8 / ratio, px / 120 * 25.4);
+  return Math.max(10, Math.min(100, Math.round(mm / cw * 100)));
+}
+async function ablageEinfuegen(a, o = {}) {
+  const art = o.art || ablageArt(a);
+  if (!o.art && await ablageEigen(a)) { bausteineEinfuegen(o.index); return; }
+  if (o.index != null) { wahl = null; }
+  const ziel = selBaustein();
+  if (art === "text") {
+    const t = ablageMaskieren(ablageTextOrdnen(a.text || htmlText(a.html)));
+    if (!t.trim()) return meldung("Kein Text in der Zwischenablage");
+    if (ziel?.typ === "text" && !String(ziel.text || "").trim() && !ziel.fest) { merken(); ziel.text = t; geaendert(true); zeigeEig(); return; }
+    const b = neuerBaustein("text"); b.text = t; einfuegen(b, o.index); zeigeEig();
+  } else if (art === "bild") {
+    if (!a.bild) return meldung("Kein Bild in der Zwischenablage");
+    let r; try { r = await ablageBild(a.bild); } catch (e) { console.error(e); return meldung("Bild lässt sich nicht einfügen"); }
+    const breite = ablageBreite(r.ratio, r.px);
+    if (ziel?.typ === "bild" && !ziel.src && !ziel.fest) { merken(); Object.assign(ziel, { src: r.src, ratio: r.ratio, breite }); geaendert(true); zeigeEig(); return; }
+    const b = neuerBaustein("bild"); Object.assign(b, { src: r.src, ratio: r.ratio, breite, align: "mitte" }); einfuegen(b, o.index); zeigeEig();
+  } else if (zwischen.length) bausteineEinfuegen(o.index);
+  else meldung("Die Zwischenablage ist leer");
+}
+function bausteineEinfuegen(index) {
+  const ids = mehrWas() ? doc.bs.filter(b => mehr.bs.has(b.id) || mehr.it?.has(b.id)).map(b => b.id) : wahl ? [wahl] : [];
+  let i = index ?? (ids.length ? Math.max(...ids.map(idx)) + 1 : doc.bs.length);
+  mehr = null; // danach ist nur das Eingefügte gewählt
+  zwischen.forEach(j => { const b = JSON.parse(j); b.id = uid(); delete b.ref; einfuegen(b, i++); });
+}
+function ablagePaste(e) {
+  if (!$("#abEditor") || geteilt || dateiSeite) return;
+  if ($(".ab-bro-bg") || $(".ds") || $(".pv") || $(".overlay:not([hidden])")) return;
+  if (e.target.closest?.("input, textarea, select, [contenteditable]")) return;
+  e.preventDefault();
+  ablageEinfuegen(ablageVonEvent(e.clipboardData));
+}
+/* Stelle unter dem Mauszeiger: hinter den letzten Baustein, der dort darüber beginnt */
+function einfuegeStelle(seiteEl, cy) {
+  const p = L.seiten[+seiteEl.dataset.seite]; if (!p) return doc.bs.length;
+  const ymm = (cy - seiteEl.getBoundingClientRect().top) / k;
+  const st = p.stuecke.filter(x => !x.umbruch && !x.frei);
+  const davor = st.filter(x => x.y <= ymm).pop();
+  if (davor) return idx(davor.b.id) + 1;
+  return st.length ? idx(st[0].b.id) : (p.stuecke.find(x => x.umbruch) ? idx(p.stuecke.find(x => x.umbruch).b.id) : doc.bs.length);
+}
+/* Einfüge-Einträge im Rechtsklick-Menü; ist das Lesen schon erlaubt, nur die passenden mit kurzer Vorschau */
+function ablageMenueHtml(a) {
+  const vs = x => `<small class="vs">${esc(x)}</small>`;
+  const t = a ? ablageTextOrdnen(a.text || "").replace(/\s+/g, " ").trim() : "";
+  const art = a ? ablageArt(a) : "";
+  const eigen = a?._eigen;
+  let h = `<button data-ab="auto">${IC.einfuegen}<span>Einfügen${a && !eigen && art === "bild" ? vs("Bild") : a && !eigen && art === "text" ? vs(t.length > 34 ? t.slice(0, 33) + "…" : t) : eigen ? vs(zwischen.length === 1 ? "Kopierter Baustein" : zwischen.length + " kopierte Bausteine") : ""}</span><kbd>Strg+V</kbd></button>`;
+  if (!a || (a.text.trim() && a.bild)) h += `<button data-ab="text">${IC.text}<span>Nur Text einfügen</span></button><button data-ab="bild">${IC.bild}<span>Als Bild einfügen</span></button>`;
+  if (zwischen.length && !eigen) h += `<button data-ab="eigen">${IC.kopie}<span>Kopierte Bausteine einfügen</span></button>`;
+  return h;
+}
+async function ablageVorab() {
+  try { const p = await navigator.permissions?.query({ name: "clipboard-read" }); if (p?.state !== "granted") return null; const a = await ablageLesen(); a._eigen = await ablageEigen(a); return a; } catch { return null; }
+}
+async function ablageAusMenue(wie, index) {
+  if (wie === "eigen") return bausteineEinfuegen(index);
+  let a; try { a = await ablageLesen(); } catch { return meldung("Mit Strg+V einfügen"); }
+  ablageEinfuegen(a, { index, art: wie === "auto" ? null : wie });
+}
+async function einfuegeMenue(ev, seiteEl) {
+  ev.preventDefault();
+  const x = ev.clientX, y = ev.clientY, index = einfuegeStelle(seiteEl, y);
+  const a = await ablageVorab();
+  $(".ab-pop")?.remove(); bandPop?.zu();
+  const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue";
+  pop.innerHTML = `<div class="ab-km-liste">${ablageMenueHtml(a)}</div>`;
+  document.body.appendChild(pop);
+  pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, x)) + "px";
+  pop.style.top = Math.max(8, Math.min(innerHeight - pop.offsetHeight - 8, y)) + "px";
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
+  const aussen = e => { if (!pop.contains(e.target)) zu(); };
+  const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
+  pop.onclick = e => { const w = e.target.closest("[data-ab]")?.dataset.ab; if (!w) return; zu(); ablageAusMenue(w, index); };
 }
 function tasten(e) {
   if (!$("#abEditor")) return;
@@ -5106,14 +5257,7 @@ function tasten(e) {
   if (strg && !e.altKey && "cxv".includes(e.key.toLowerCase()) && e.key.length === 1) {
     const k = e.key.toLowerCase();
     const ids = mehrWas() ? doc.bs.filter(b => mehr.bs.has(b.id) || mehr.it?.has(b.id)).map(b => b.id) : wahl ? [wahl] : [];
-    if (k === "v") {
-      if (!zwischen.length) return;
-      e.preventDefault(); e.stopImmediatePropagation();
-      let i = ids.length ? Math.max(...ids.map(idx)) + 1 : doc.bs.length;
-      mehr = null; // danach ist nur das Eingefügte gewählt
-      zwischen.forEach(j => { const b = JSON.parse(j); b.id = uid(); delete b.ref; einfuegen(b, i++); });
-      return;
-    }
+    if (k === "v") return; // Einfügen übernimmt das paste-Ereignis (ablagePaste): eigene Bausteine, Text oder Bild von außen
     if (!ids.length) return;
     e.preventDefault(); e.stopImmediatePropagation();
     // einzelne Aufgaben: als Baustein nur mit diesen Aufgaben
