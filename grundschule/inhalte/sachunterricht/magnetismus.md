@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Was zieht ein Magnet an? Nord- und Südpol, Magnetkraft durch Stoffe, Kompass.
 lehrplan: lsa-s34-energie, he-s-natur, he-s-technik, th26-s-8, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3
 bild: sachunterricht/magnet.svg
-buch: hart13 9–12 | leiin 1 | leipm 1 | leimf 1 | leiem 1 | leiel 1 | bauaa 1 | kisiv 1 | herzs 1 | moelmg 1, 32–33, 18, 31, 15, 57, 50
+buch: hart13 9–12 | leiin 1 | leipm 1 | leimf 1 | leiem 1 | leiel 1 | bauaa 1 | kisiv 1 | herzs 1 | moelmg 32–33, 18, 31, 15, 57, 50
 schlagworte: Magnet, magnetisch, Eisen, Nordpol, Südpol, anziehen, abstoßen, Magnetfeld, Kompass, Stabmagnet, Hufeisenmagnet
 ---
 ## Sachinfo

@@ -2396,3 +2396,16 @@ Moritz meldete zwei Fehler. Im Browser nachgesehen: Das Landesportal Sachsen-Anh
 - `draeg21` (NiBiS, gelöscht) → `draeg23` (Aufsatz desselben Autors, Universitätsverlag Kiel 2023, S. 177–193).
 - `iflort` (Nationalatlas, gelöscht) entfällt; -dorf/-hausen wieder „ohne Beleg“.
 - Nicht prüfbar (Server antwortet hier nicht): `lglkar`, `dlrmis`. `draeg23` zeigt automatischen Browsern eine Zugangsprüfung.
+
+### Zweiter Nachtrag (21.12.2026): neun Quellen am Original geprüft
+
+Moritz hat die Dateien hochgeladen. Vollständig im Text nachgesehen und auf genaue Seiten umgestellt: `anlvoe`, `bzgahalt`, `denkakt`, `draeg23`, `dlrmis`, `lglkar`, `lsamal`, `lsawill`, `musham`.
+- **Versatz:** `musham` 2 (vorher falsch 0), `dlrmis` 2, `lsamal` 2, `draeg23` −176, übrige 0. `anlvoe` zählt ab dem Aktionsteil „A 1_1 …“; dort gelten die PDF-Seiten.
+- **Berichtigt:** Der Arendsee ist nicht der größte See des Landes (so das Landesportal), sondern der sechstgrößte; der größte ist der Geiseltalsee mit 1 853 ha. Bode 161 statt 166 km. Beides nach den Tabellen des Statistischen Landesamts (neu: `lsageb`, live geöffnet); `lsamal` S. 13 nennt die Goitzsche ebenfalls als zweitgrößten See.
+- **Neu belegt:** Gefieder, Vogel (Körperbau), naturnahe Gärten (`anlvoe`); Übung der Muskeln, Sitzen unterbrechen (`bzgahalt`); kulturelles Erbe (`denkakt` 22); Hexentanzplatz (`lsamal` 22); Draufsicht, Kompassdose (`lglkar`).
+- **Geändert (alter Wortlaut):** „Durch Training werden Muskeln stärker.“ „Zeugnisse der Vergangenheit, für die Kinder Verantwortung erleben.“ „Kompassdose: Man dreht sie, bis N oben ist.“
+- **Titelangaben berichtigt:** `bzgahalt` „vorbeugen“ statt „vermeiden“; `dlrmis` mit Autorin und Jahr; `lglkar` 4. Aufl. 2024.
+
+**Im Leser der App:** `wodz`, `hesist`, `ubatw`, `moelmg`, `moelkg`, `moelsw` liegen jetzt als Lesefassung im Dateien-Repo.
+
+Stand über alle Sachinfos: 5546 Belege, 241 Marken.
