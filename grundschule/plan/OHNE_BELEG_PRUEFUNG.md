@@ -7,6 +7,9 @@ Nicht als Beleg: Studyflix, Lernhelfer, Blogs, Foren, Arbeitsblatt-Anbieter, Sho
 Gefunden → Beleg statt `[[ohne Beleg]]` (neue Web-Quellen mit `"web": true` und `apa` in `daten/literatur.json`).
 Nicht belegbar → streichen oder auf das Belegbare kürzen; alter Wortlaut steht unten, damit man ihn wiederherstellen kann.
 
+**Regel seit 21.12.2026 (Moritz: „Ja“):** Unbelegte **Sachaussagen** werden nach erfolgloser Suche gestrichen, der alte Wortlaut kommt hierher.
+**Unterrichtstipps** (Vorgehen, Spielideen, Arbeitsregeln) bleiben mit `[[ohne Beleg]]` stehen. Erst suchen, dann streichen.
+
 Reihenfolge: Mathe → Deutsch → Sachunterricht → Schulgarten → Werken. Ausgangsstand: 1.331 Stellen in 135 Dateien
 (Mathe 39 Dateien, Deutsch 23, Sachunterricht 32 + 1 Artdatei, Schulgarten 20, Werken 20).
 
@@ -2262,3 +2265,32 @@ Mathe: neun Überschriften ohne Inhalt entfernt (darunter stand nur noch ein Mer
 Stand über alle Sachinfos: 5175 Belege, 356 Marken.
 
 **Noch offen:** Werken (z. B. Kraftwerk, Feilen, Schaltzeichen, Webgeräte), Mathe (z. B. Geodreieck, Körper), Reste in Beschreiben, Brief, Sagen, Märchen-Gattung, Orts- und Lebensgeschichte sowie einzelne Unterrichtstipps.
+
+### Siebte Runde (21.12.2026): alte Quellen, Werken, Mathe
+
+**Sechs ältere Quellen ersetzt:** Stuttgarter Zeitung, visit.brussels, designingbuildings.co.uk, dezeen, Planet Wissen, wissen.de.
+Dafür: LBV, NABU, „Tiere und Pflanzen am Wasser“, Amt für Veröffentlichungen der EU, EU-Kommission, Rat der EU, BZL, LAVES, LWL, Lexikon der Biologie, Deutsches Museum, LVR-Industriemuseum.
+
+**Belegt:** Kraftwerk, Strom sparen, Weben, Filzen, Feilen, Papierschöpfen (Heft gs-95 am Volltext), Getriebe, Roboterspiel, Programmierumgebungen, Körper, Zuordnungen.
+Webquellen sind über Textauszüge der Suche geprüft (NABU und LBV über die Seite selbst), Hefte und Lehrpläne am Volltext.
+
+**Inhaltlich berichtigt:**
+- Schafschur: Mitte Mai bis Ende Juni (BZL, LAVES), vorher „April bis Mitte Juni“.
+- Berlaymont: „1967 fertig“ → „in den 1960er-Jahren gebaut“ (die EU-Quellen nennen 1967 und 1968).
+
+**Gestrichen (alter Wortlaut):**
+- Geld: „Farben: die vertraute Farbe jedes Scheins bleibt erhalten.“ samt Farbspalte der neuen Scheine (grau, rot, blau, orange, grün, gelb); Berlaymont „kreuzförmig mit vier Flügeln, 14 Stockwerke“.
+- Vögel: „alle sechs Vogelarten brüten auch in Deutschland“; Mauerläufer „im Winter auch tiefere Lagen“; Bienenfresser „zum Beispiel am Kaiserstuhl“; Säbelschnäbler „Wattenmeer …, vor allem an der Nordsee“.
+- Fasern/Filzen: „das geschorene Fell heißt Vlies“; „Die Außenschicht des Wollhaars ist schuppig“.
+- Weben: „Holzrahmen mit Nägeln oder Kerben“; „Schulwebrahmen (z. B. mit Litzenstab …)“.
+- Fahrzeugbau: „Später entstand das leichtere Speichenrad, noch später Räder mit Eisenreifen, Gummi und Luftreifen“ (Luftreifen jetzt nach DPMA); „Das Fahrzeug ist stabil gebaut (Streben, Zweilochverschraubung, Platten)“; Wortschatz Rundholz, Speichenrad.
+- Kraftwerk: „Kühlschranktür schnell schließen“. Holz: „luftgetrocknet oder in Trockenkammern getrocknet, sonst verzieht es sich und schimmelt“.
+- Programmieren: MakeCode („kostenlos im Browser“); „In Thüringen hat die Landesmedienanstalt (TLM) Grundschullehrkräfte im Programmieren mit dem Minicomputer Calliope mini fortgebildet“.
+- Roboterspiel: „Saug- und Mähroboter, Roboterarme in Fabriken, automatische Kassen, Pakete sortierende Anlagen“.
+- Körper: Kegel „1 Kante, 1 Spitze“. Teilbarkeit: Abschnitt „Warum interessant?“ und „Teiler treten immer paarweise auf“.
+- Geodreieck: „Geodreieck richtig nutzen“ (Parallelen und rechte Winkel stehen darunter schon mit Beleg; weggefallen sind Nullpunkt und Winkelmessen).
+
+Stand über alle Sachinfos: 5237 Belege, 331 Marken.
+
+**Noch offen, noch nicht im Netz gesucht:** Falten/Falzen (Faltlinien, Grundformen, Falzbein), Fördertechnik (Seilwinde, Sperrrad, Kran-Tabelle, Treträder), Baugruppen des Fahrzeugs, Flussdiagramm-Symbole, Aussehen der Schaltzeichen, Pyramide.
+Danach Reste in Deutsch und Sachunterricht.

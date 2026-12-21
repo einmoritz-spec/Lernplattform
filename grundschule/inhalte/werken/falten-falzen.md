@@ -5,13 +5,15 @@ klassen: 1, 2, 3, 4
 kurz: Grundfaltformen, Falzbein richtig benutzen, Faltarbeiten und Origami.
 lehrplan: th26-we-1, th26-we-2, th10-we-2, pr-te-tb1, pr-te-dah1
 bild: werken/falten.svg
-buch: lpwe10 10 | lpwe26 10 | bsm20 1
+buch: lpwe10 10 | lpwe26 10 | bsm20 1 | swk 41
 laender: th
 schlagworte: Falten, Falzen, Falzbein, Grundfaltformen, Kante auf Kante, Ecke auf Ecke, Talfalte, Bergfalte, Origami, Faltschachtel, Papierschiff, Laufrichtung, Karton, Rillen
 ---
 ## Sachinfo
 ### Falten und Falzen
 In der Schuleingangsphase falten Kinder auf der Basis einfacher Grundfaltformen, später falten und falzen sie mit dem **Falzbein**. [[lpwe10 10]]
+
+Nach dem Falten macht das **Falzbein** die Kanten scharf. [[swk 41]]
 
 **Falten** heißt, Papier umzulegen, sodass Kante auf Kante oder Ecke auf Ecke liegt. **Falzen** heißt, die Faltkante scharf nachzuziehen. Bei Karton wird die Faltlinie vorher mit dem **Falzbein** entlang eines Lineals **vorgerillt** (eingedrückt), damit der Karton genau und ohne Bruch knickt. [[ohne Beleg]]
 
@@ -70,7 +72,7 @@ Fotokarton einmal längs und einmal quer zur Laufrichtung falten: Welche Falte w
 
 ## Wortschatz
 - falten: Papier umlegen, sodass Kante auf Kante oder Ecke auf Ecke liegt [[ohne Beleg]]
-- falzen: die Faltkante scharf nachziehen [[ohne Beleg]]
+- falzen: die Faltkante scharf nachziehen, z. B. mit dem Falzbein [[swk 41]]
 - rillen: bei Karton die Faltlinie mit dem Falzbein entlang eines Lineals eindrücken, damit der Karton genau und ohne Bruch knickt (vorrillen) [[ohne Beleg]]
 - das Falzbein: flacher Stab aus Knochen, Kunststoff oder Holz mit abgerundeter Spitze zum Rillen und Falzen [[ohne Beleg]]
 - die Laufrichtung: Die Faltlinie liegt bei Karton möglichst in Laufrichtung [[ohne Beleg]]

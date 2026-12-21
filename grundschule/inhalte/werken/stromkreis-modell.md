@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Schaltzeichen und Schaltplan, Leiter und Nichtleiter, Reihen- und Parallelschaltung, Fehlersuche, Licht und Motor einbauen.
 lehrplan: th26-we-13, th26-we-14, th26-we-15, th10-we-25, th10-we-26, th10-we-27, th10-we-28, pr-te-tb4, pr-nawi-tb3
 bild: werken/schaltzeichen.svg
-buch: swk 20, 23–26, 40, 43 | bfstrom 2, 3, 4 | suvast 1 | lpwe10 26
+buch: swk 20, 23–26, 40, 43 | bfstrom 2, 3, 4 | suvast 1 | lpwe10 26, 24 | lpwe26 19, 18 | leizl 1 | leirp 1
 werkzeug: stromkreis
 laender: th
 schlagworte: Stromkreis, Elektrobaukasten, Batterie, Spannungsquelle, Pluspol, Minuspol, Leitung, Kabel, Schalter, Taster, Glühlampe, LED, Motor, Summer, Schaltzeichen, Schaltplan, Leiter, Nichtleiter, Isolator, Reihenschaltung, Parallelschaltung, Funktionsprobe, Fehlersuche, Kurzschluss, Sicherheit
@@ -26,7 +26,8 @@ schlagworte: Stromkreis, Elektrobaukasten, Batterie, Spannungsquelle, Pluspol, M
 ### Der einfache Stromkreis
 Ein Stromkreis besteht aus einer **Energiequelle**, **Leitungen** und einem **Verbraucher** und funktioniert nur, wenn er **geschlossen** ist; ein **Schalter** unterbricht den Stromfluss. [[bfstrom 2, 3]] In der Handreichung wird ausschließlich die **Schülerstromversorgung** genutzt (Flachbatterie oder zentrale Stromversorgung bis 24 Volt). [[swk 20, 23]]
 
-### Schaltzeichen und Schaltplan [[ohne Beleg]]
+### Schaltzeichen und Schaltplan
+Die Kinder kennen die genormten **Symbole** für Spannungsquelle, Leitung, Schalter, Glühlampe und Motor [[lpwe10 24]] und lesen damit den Schaltplan eines einfachen Stromkreises. [[lpwe26 19]] So sehen sie aus: [[ohne Beleg]]
 
 | Bauteil | Schaltzeichen |
 |---|---|
@@ -43,9 +44,11 @@ In der Handreichung wird die Leitfähigkeit verschiedener Materialien mit Leitun
 - **Nichtleiter (Isolatoren):** Kunststoff, Gummi, Holz, Glas, Papier, Stoff, Wolle.
 Kabel bestehen deshalb aus einem **Kupferdraht** (Leiter) mit einer **Kunststoffhülle** (Isolator).
 
-### Reihen- und Parallelschaltung [[ohne Beleg]]
-- **Parallelschaltung:** Jede Lampe hat **ihren eigenen Weg** zur Batterie. Alle leuchten etwa so hell wie eine allein. Fällt eine aus, leuchten die anderen weiter – so sind Lampen im Haus angeschlossen. Die Batterie ist schneller leer.
-(Im Lehrplan 2026 fakultativ.)
+### Reihen- und Parallelschaltung
+- **Reihenschaltung:** Lämpchen hintereinander – sie leuchten schwächer als eines allein [[leizl 1]]; dreht man eins heraus, gehen alle aus. [[leirp 1]]
+- **Parallelschaltung:** Lämpchen nebeneinander – an jedem liegt die gleiche, volle Spannung. [[leirp 1]]
+
+Der Lehrplan 2026 nennt beide Schaltungen zum Erproben (fakultativ). [[lpwe26 18]]
 
 ### Sicherheit
 - Strom aus der **Steckdose** darf nicht für Experimente genutzt werden [[bfstrom 2]] – bereits 230 Volt Wechselspannung können tödlich sein. [[suvast 1]]
@@ -92,8 +95,8 @@ Mit dem Stromkreis werden Werkstücke lebendig (Lehrplan 2010): Beleuchtung in e
 - der Isolator: Kunststoff, Gummi, Holz, Glas, Papier, Stoff und Wolle gehören zu den Nichtleitern; Kabel haben eine Kunststoffhülle als Isolator [[ohne Beleg]]
 - die Leitfähigkeit: wird mit Leitungsdrähten, Glühlampe, Fassung und Flachbatterie getestet [[swk 23]]
 ### Schaltungen
-- die Parallelschaltung: Jede Lampe hat ihren eigenen Weg zur Batterie; fällt eine aus, leuchten die anderen weiter [[ohne Beleg]]
-- die Reihenschaltung: im Lehrplan 2026 fakultativ neben der Parallelschaltung [[ohne Beleg]]
+- die Parallelschaltung: Lämpchen nebeneinander; an jedem liegt die gleiche, volle Spannung [[leirp 1]]
+- die Reihenschaltung: Lämpchen hintereinander; dreht man eins heraus, gehen alle aus [[leirp 1]]
 - der Kurzschluss: Batterie nicht kurzschließen (Pole direkt verbinden); sie wird heiß und kann auslaufen [[ohne Beleg]]
 ### Werkzeuge und Sicherheit
 - die Abisolierzange: dient zur Vorbereitung von Leitungen für die Arbeit am einfachen Stromkreis [[swk 20, 23–24, 40, 43]]

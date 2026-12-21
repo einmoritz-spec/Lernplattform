@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Nass- und Trockenfilzen – wie aus loser Wolle mit Wasser, Seife und Reibung ein fester Stoff wird.
 lehrplan: th26-we-5, th10-we-5, th10-we-6, th10-we-8, pr-te-dah1, pr-nawi-tb1
 bild: werken/filzen.svg
-buch: oot 16, 18, 21, 34, 47–48 | pwwolle 1 | isbfilz 1, 3, 4
+buch: oot 16, 18, 21, 34, 47–48 | isbfilz 1, 3, 4 | lwlfilz 1 | spkraus 1
 laender: th
 schlagworte: Filzen, Nassfilzen, Trockenfilzen, Filznadel, Wolle, Märchenwolle, Kammzug, Schuppen, Seife, warmes Wasser, Walken, Filzkugel, Filzbild, Noppenfolie, schrumpfen
 ---
@@ -35,7 +35,7 @@ Anwendungsbereich: Spiel / Gebrauchsgegenstände; Fächerbindung: Sachunterricht
 Die Ausstattungsempfehlung der Handreichung (Basispaket für 4 Unterrichtsjahre) nennt 16 Holzgriffe für Filznadeln, 4 Packungen Filznadeln in 2 Stärken und 16 Filzunterlagen aus Schaumstoff. [[oot 48]]
 
 ### Warum verfilzt Wolle?
-Die Außenschicht des Wollhaars ist **schuppig**, und das Haar ist **gekräuselt**. Beim Filzen werden die Fasern gewalkt und unter **feuchter Wärme**, **Druck** und **Seife** dicht verschlungen. [[pwwolle 1]]
+**Feuchtigkeit, Wärme und Reibung** verbinden tierische Fasern so fest, dass sie sich nicht mehr entwirren lassen. Meist nimmt man Schafwolle. Filzen gehört zu den **ältesten Textiltechniken**, weil man dafür kaum Hilfsmittel braucht. [[lwlfilz 1]] Wollfasern sind außerdem von Natur aus **gekräuselt**. [[spkraus 1]]
 
 ### Nassfilzen einer Fläche
 1. Wollflocken zupfen und auf die Noppenfolie fallen lassen. [[oot 34]]
@@ -66,12 +66,11 @@ Eine **Filznadel** hat abstehende **Widerhaken**. Die Kinder betrachten sie unte
 
 ## Wortschatz
 - filzen: aus Wolle eine Fläche herstellen; ein Verfahren der Lernaufgabe neben zupfen, drehen und rollen [[oot 34]]
-- schuppig: Die Außenschicht des Wollhaars ist schuppig [[pwwolle 1]]
-- gekräuselt: Das Wollhaar ist gekräuselt [[pwwolle 1]]
-- walken: die Fasern unter feuchter Wärme, Druck und Seife dicht verschlingen; beim Nassfilzen die Matte aufrollen und vor- und zurückrollen [[pwwolle 1]]
+- gekräuselt: Wollfasern sind in alle Richtungen gekräuselt [[spkraus 1]]
+- walken: die Matte beim Nassfilzen aufrollen und vor- und zurückrollen [[ohne Beleg]]
 - die Seifenlauge: heiße Seifenlösung, mit der die Wollfasern besprüht werden [[oot 34]]
 - die Noppenfolie: Unterlage für den Arbeitsplatz, auf die die Wollflocken fallen [[oot 34]]
-- das Nassfilzen: Wollflocken zupfen, mit warmem Seifenwasser beträufeln, reiben, walken und ausspülen [[ohne Beleg]]
+- das Nassfilzen: Wollfasern mit Seife und heißem Wasser reiben, bis eine feste Fläche entsteht [[lwlfilz 1]]
 - die Fingerprobe: Lassen sich keine Fasern mehr abzupfen, ist der Filz fertig [[ohne Beleg]]
 - das Nadelfilzen: Trockenfilzen mit der Filznadel [[oot 47]]
 - die Filznadel: Nadel mit abstehenden Widerhaken [[isbfilz 1, 3, 4]]

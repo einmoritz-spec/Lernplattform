@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Holzgewinnung, Hart- und Weichholz, Sperrholz und andere Holzwerkstoffe, Handelsformen, Holzberufe.
 lehrplan: th26-we-7, th26-we-8, th26-we-9, th10-we-9, th10-we-10, th10-we-11, th10-we-12, pr-nawi-tb1, pr-te-tb2
 bild: werken/baum-brett.svg
-buch: wf 7, 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 76–79, 82–85, 88–89 | oot 16, 18, 22, 26 | bwi22 6 | bnwdarr 1 | urwfho 1
+buch: wf 7, 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 76–79, 82–85, 88–89, 19 | oot 16, 18, 22, 26 | bwi22 6 | bnwdarr 1 | urwfho 1 | wb 38, 20, 39
 laender: th
 schlagworte: Holz, Baum, Wald, Förster, Forstwirt, Sägewerk, Brett, Leiste, Vierkantstab, Rundstab, Kantholz, Vollholz, Hartholz, Weichholz, Nadelholz, Laubholz, Sperrholz, Furnier, Spanplatte, Faserplatte, MDF, Jahresringe, Maserung, Ast, Quellen, Schwinden, Tischler, Zimmerer
 ---
@@ -35,11 +35,12 @@ Durch die Holzernte im Wald haben viele Menschen einen Arbeitsplatz. [[wf 84]]
 
 > Achtung, Lebensgefahr: Für die Holzernte gesperrte Waldflächen dürfen nicht betreten werden! Auch das Klettern und Laufen auf den Holzpoltern ist sehr gefährlich und deshalb verboten! [[wf 84]]
 
-### Im Sägewerk [[ohne Beleg]]
-- Das Holz wird luftgetrocknet oder in Trockenkammern **getrocknet**, sonst verzieht es sich und schimmelt.
-- Es wird gehobelt und als **Schnittholz** verkauft oder zu **Holzwerkstoffen** weiterverarbeitet.
+### Im Sägewerk
+- Computer erfassen und **vermessen** den Stamm; dann wird er so **eingeschnitten**, wie die Kundschaft es wünscht. [[wb 38]]
+- Beim **Trocknen** schrumpft das Holz, bei Nässe quillt es wieder. [[wb 20]]
+- Auch **Reste** werden genutzt: Rinde, Späne und Sägemehl stecken z. B. in Spanplatten. [[wb 39]]
 
-Holzberufe: Forstwirt/in, Förster/in, Holzbearbeitungsmechaniker/in (Sägewerk), **Tischler/in** (Schreiner), **Zimmerer/Zimmerin**, Drechsler/in, Holzbildhauer/in (BO).
+Holzberufe: Tischler/in (Schreiner/in), Zimmerer/Zimmerin, Holzbearbeitungsmechaniker/in, Drechsler/in, Holzbildhauer/in. [[ohne Beleg]]
 
 ### Holz heimischer Bäume [[wf 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]]
 | Baum | Holz und Verwendung (nach der Waldfibel) |
@@ -142,11 +143,11 @@ Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark,
 - die Sägeprobe: Sägezüge zählen [[ohne Beleg]]
 ### Holzwerkstoffe und Handelsformen
 - das Vollholz: Schnittholz aus dem Stamm [[ohne Beleg]]
-- das Schnittholz: im Sägewerk gehobeltes Holz [[ohne Beleg]]
+- das Schnittholz: im Sägewerk zugeschnittenes Holz, z. B. Brett, Bohle, Kantholz oder Latte [[urwfho 1]]
 - das Furniersperrholz: mehrere Lagen Schälfurnier, deren Faserrichtung lagenweise um 90° verdreht ist; für den Werkunterricht gut geeignet [[urwfho 1]]
-- die Spanplatte: Holzwerkstoff aus kleineren, nicht ausgerichteten Spänen [[ohne Beleg]]
+- die Spanplatte: Holzwerkstoff aus kleineren, nicht ausgerichteten Spänen [[urwfho 1]]
 - die OSB-Platte: Holzwerkstoff aus langen, ausgerichteten Spänen; Schnittkanten rau, Splittergefahr hoch [[urwfho 1]]
-- die Holzfaserplatte: Holzwerkstoff aus einzelnen Fasern, z. B. MDF und HDF [[ohne Beleg]]
+- die Holzfaserplatte: Holzwerkstoff aus einzelnen Fasern, z. B. MDF und HDF [[urwfho 1]]
 - das Brett: Schnittholz, 8–40 mm stark und 80–300 mm breit [[urwfho 1]]
 - die Bohle: Schnittholz, mindestens 40 mm stark und breiter als doppelt so stark [[urwfho 1]]
 - das Kantholz: Schnittholz, mindestens 60 mm breit, Höhe mindestens so groß wie die Breite [[urwfho 1]]

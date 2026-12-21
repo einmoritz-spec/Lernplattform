@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Wolle und Baumwolle, vom Fasern zum Faden, Fäden und Stoffe untersuchen, Gewebe, Gestrick und Filz.
 lehrplan: th26-we-4, th26-we-5, th26-we-6, th10-we-5, th10-we-6, th10-we-7, th10-we-8, pr-nawi-tb1, pr-te-tb3, pr-ls-ne
 bild: werken/faden.svg
-buch: oot 11, 16, 18, 20, 22, 38, 40 | pwwolle 1 | wdweb 1
+buch: oot 11, 16, 18, 20, 22, 38, 40, 28 | lavschaf 1 | bzlschaf 1 | spwolle 1 | dmwebs 1 | lvrkett 1 | lwlfilz 1
 laender: th
 schlagworte: Faser, Faden, Garn, Wolle, Schaf, Schur, Kardieren, Spinnen, Baumwolle, Kapsel, Entkörnen, Kunstfaser, Polyester, Gewebe, Gestrick, Filz, Vliesstoff, Kette, Schuss, Reißprobe, Lupe
 ---
@@ -23,14 +23,14 @@ Als beispielhafte Bewertungskriterien nennt die Handreichung „Fäden und Faser
 In der Jahresplanung (Thema „gestalten mit Fasern, Fäden und Bändern – Fadenbild“, 1. Klasse) heißt das Verfahren **trieseln** (- aufdrehen von Schnüren, Garnen,…).
 
 ### Von der Wolle zum Faden
-1. **Schur:** In Deutschland werden die Schafe in der Regel einmal im Jahr geschoren, zwischen April und Mitte Juni; das geschorene Fell heißt **Vlies**. [[pwwolle 1]]
-2. **Waschen:** Schmutz und Wollfett (Lanolin) werden ausgewaschen.
+1. **Schur:** Wollschafe müssen mindestens **einmal im Jahr** geschoren werden [[lavschaf 1]], am besten zwischen Mitte Mai und Ende Juni. So ist die Wolle bis zum Winter wieder dick genug. [[bzlschaf 1]]
+2. **Waschen:** Rohwolle enthält neben den Fasern **Wollfett** (Lanolin), Wollschweiß und Schmutz [[spwolle 1]]; das wird ausgewaschen.
 3. **Kardieren:** Die Fasern werden gekämmt und parallel gelegt (Kammzug, Märchenwolle).
 4. **Spinnen:** Fasern werden gezogen und **verdreht** – durch die Drehung halten sie zusammen. Früher mit der Handspindel oder dem Spinnrad, heute in Spinnereien.
 5. Oft **färben** und mehrere Fäden zu Garn **verzwirnen**.
 
 ### Stoffe unterscheiden
-- **Gewebe:** textile Flächen aus zwei verkreuzten Fadensystemen, die rechtwinklig aufeinandertreffen; das erste heißt **Kette**, das hindurchgeführte **Schuss**. [[wdweb 1]]
+- **Gewebe:** Fäden, die sich **rechtwinklig verkreuzen** [[dmwebs 1]]: längs die **Kette**, quer der **Schuss**. [[lvrkett 1]]
 - **Gestrick / Gewirk:** aus Maschen, dehnbar (T-Shirt, Pullover, Socken).
 - **Textilverbundstoffe:** Fasern ohne Fäden verbunden – **Filz** (verfilzte Wolle) oder **Vliesstoff**.
 Ein grobes, leinenbindiges Gewebe kann man ausfransen, Fäden herausziehen und neue einstopfen – so erkennen Kinder den Aufbau.
@@ -55,9 +55,8 @@ Ein grobes, leinenbindiges Gewebe kann man ausfransen, Fäden herausziehen und n
 
 ## Wortschatz
 ### Von der Wolle zum Faden
-- die Schur: Schafe werden in Deutschland in der Regel einmal im Jahr geschoren, zwischen April und Mitte Juni [[pwwolle 1]]
-- das Vlies: das geschorene Fell des Schafs [[pwwolle 1]]
-- das Lanolin: Wollfett, das beim Waschen ausgewaschen wird [[ohne Beleg]]
+- die Schur: Wollschafe werden mindestens einmal im Jahr geschoren [[lavschaf 1]], am besten zwischen Mitte Mai und Ende Juni [[bzlschaf 1]]
+- das Lanolin: Wollfett; steckt in der Rohwolle [[spwolle 1]]
 - kardieren: die Fasern kämmen und parallel legen [[ohne Beleg]]
 - spinnen: Fasern ziehen und verdrehen; durch die Drehung halten sie zusammen [[ohne Beleg]]
 - die Handspindel: früheres Gerät zum Spinnen [[ohne Beleg]]
@@ -67,9 +66,9 @@ Ein grobes, leinenbindiges Gewebe kann man ausfransen, Fäden herausziehen und n
 - trieseln: Schnüre oder Garne aufdrehen [[oot 11]]
 ### Stoffe und Flächen
 - die textile Fläche: z. B. gewebte oder gestrickte Fläche [[oot 18]]
-- das Gewebe: textile Fläche aus zwei verkreuzten Fadensystemen, die rechtwinklig aufeinandertreffen [[wdweb 1]]
-- die Kette: das erste Fadensystem des Gewebes [[wdweb 1]]
-- der Schuss: das hindurchgeführte Fadensystem des Gewebes [[wdweb 1]]
+- das Gewebe: textile Fläche aus Fäden, die sich rechtwinklig verkreuzen [[dmwebs 1]]
+- die Kette: die Längsfäden des Gewebes [[lvrkett 1]]
+- der Schuss: die Querfäden des Gewebes [[lvrkett 1]]
 - das Gestrick: Fläche aus Maschen, dehnbar [[ohne Beleg]]
-- der Filz: verfilzte Wolle; Fasern ohne Fäden verbunden [[ohne Beleg]]
+- der Filz: durch Feuchtigkeit, Wärme und Reibung verbundene Tierfasern, meist Schafwolle [[lwlfilz 1]]
 - der Vliesstoff: Fasern ohne Fäden verbunden [[ohne Beleg]]

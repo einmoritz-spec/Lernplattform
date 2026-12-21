@@ -21,9 +21,10 @@ Beispielhafte Bewertungskriterien: „Textile Flächen verarbeiten – sticken, 
 ### Ausstattung [[oot 47]]
 Basispaket für 4 Unterrichtsjahre (Werkraum – Reinbereich): Nähnadeln, Sticknadeln und Stopfnadeln in verschiedenen Stärken (je 5 je Schüler/in), 4 Packungen Stecknadeln mit Glaskopf, 10 Scheren für Stoff (dazu optional ein Aufbewahrungsblock), 1 Schere für Stoff und Papier je Schüler/in, 4 Zickzackscheren, 2 Nähmaschinen, 2 Dampfbügeleisen und Bügelbrett. [[oot 48]]
 
-### Faden vorbereiten [[ohne Beleg]]
-1. Ende schräg abschneiden und **einfädeln** (Einfädler hilft).
-2. Am langen Ende einen **Endknoten** machen (Überhandknoten, evtl. doppelt).
+### Faden vorbereiten
+1. Faden auf die passende **Länge** zuschneiden.
+2. **Einfädeln.**
+3. Einen **Endknoten** machen. [[lpwe26 13]]
 
 ### Die Stiche
 Der Lehrplan 2026 nennt für das Verbinden durch Nähen einen einfachen Handstich (**Vorstich**, **Überwendlichstich**, **Steppstich** und/oder **Langettenstich**), fakultativ einfache Stickstiche und das Annähen eines Knopfes. [[lpwe26 13]]
@@ -56,7 +57,7 @@ Fadenanfang und -ende werden sachgemäß **vernäht** bzw. verstochen. [[lpwe26 
 - die Sticknadel: Nadel zum Sticken; in verschiedenen Stärken [[oot 48]]
 - die Stopfnadel: Nadel in verschiedenen Stärken [[oot 48]]
 - die Stecknadel: Nadel mit Glaskopf [[oot 48]]
-- einfädeln: bei einem schräg abgeschnittenen Fadenende; ein Einfädler hilft [[ohne Beleg]]
+- einfädeln: den Faden durch das Nadelöhr ziehen [[lpwe26 13]]
 - der Endknoten: am langen Ende des Fadens, ein Überhandknoten; gehört zum Vorbereiten des Fadens [[lpwe26 13]]
 - der Vorstich: einfacher Handstich zum Verbinden durch Nähen [[lpwe26 13]]
 - der Steppstich: einfacher Handstich zum Verbinden durch Nähen [[lpwe26 13]]

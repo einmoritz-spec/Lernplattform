@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Kette spannen, Schuss einweben, Leinwandbindung, Muster und Verknoten am Webrahmen.
 lehrplan: th26-we-5, th10-we-5, th10-we-6, pr-te-tb2, pr-te-dah1, pr-hist-tb3
 bild: werken/weben.svg
-buch: oot 11, 18, 22, 31, 40, 47 | wdweb 1 | lpwe26 13
+buch: oot 11, 18, 22, 31, 40, 47 | lpwe26 13 | dmwebs 1 | lvrkett 1 | dmjacq 1 | dmtritt 1 | lpwe10 13
 laender: th
 schlagworte: Weben, Webrahmen, Kette, Kettfaden, Schuss, Schussfaden, Webnadel, Webkamm, Leinwandbindung, Stopfweben, Fach, Webstuhl, Muster, Streifen, Kartonwebrahmen
 ---
@@ -17,15 +17,15 @@ Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach
 - **Ausstattung:** Das Basispaket für 4 Unterrichtsjahre nennt 16 Webrahmen und 16 Webnadeln (Werkraum – Reinbereich). [[oot 47]]
 
 ### Wie ein Gewebe entsteht
-Ein **Gewebe** ist eine textile Fläche aus zwei verkreuzten Fadensystemen, die rechtwinklig aufeinandertreffen: [[wdweb 1]]
-- **Kette:** die längs gespannten Fäden auf dem Webrahmen,
-- **Schuss:** der Faden, der quer **über und unter** den Kettfäden durchgeführt wird.
-Die einfachste Bindung ist die **Leinwandbindung**: In einer Reihe geht der Schuss über den 1., unter den 2., über den 3. Kettfaden …, in der nächsten Reihe genau **umgekehrt**.
+Beim **Weben** verkreuzen sich Fäden rechtwinklig nach einer festen Ordnung. [[dmwebs 1]]
+- **Kette:** die Längsfäden,
+- **Schuss:** die Querfäden. [[lvrkett 1]]
 
-### Webgeräte [[ohne Beleg]]
-- **Holzrahmen** mit Nägeln oder Kerben.
-- **Schulwebrahmen** (z. B. mit Litzenstab zur **Fachbildung**: Eine Hälfte der Kettfäden wird angehoben, sodass der Schuss in einem Zug durchgeschoben werden kann).
-Beim **Stopfweben** wird ohne Fachbildung gearbeitet: Der Schuss wird mit der Webnadel Faden für Faden über und unter die Kette „gestopft“ – so wie es der Lehrplan für die Grundschule vorsieht.
+Bei der einfachsten Verkreuzung, der **Leinwandbindung** (Leinenbindung), werden die Kettfäden immer nur abwechselnd gehoben und gesenkt. [[dmjacq 1]] Der Schuss läuft also über den 1., unter den 2., über den 3. Kettfaden, in der nächsten Reihe genau umgekehrt.
+
+### Webgeräte
+- **Webstuhl:** Ein Teil der Kettfäden wird angehoben. So entsteht ein Zwischenraum, das **Fach**, durch das der Schuss in einem Zug geht. [[dmwebs 1]] Am **Trittwebstuhl** hebt und senkt man die Fäden mit den Füßen; ein Webschiffchen trägt das Garn durch das Fach, die Lade schlägt es an. [[dmtritt 1]]
+- **Schulwebrahmen und selbst gebaute Rahmen:** Der Lehrplan 2010 nennt das **Stopfweben** und das Weben ohne Fachbildung. [[lpwe10 13]] Dabei führt man den Schuss mit der Webnadel Faden für Faden über und unter die Kette.
 
 ### Arbeitsschritte
 1. **Kette spannen** – der Lehrplan 2026 nennt (fakultativ) die sachgemäße Schrittfolge Spannen der Kettfäden, Einweben der Schussfäden und Verknoten der Kettfäden. [[lpwe26 13]]
@@ -56,14 +56,14 @@ Station „Papier verbinden/ weben“ der Papierwerkstatt: in ein Quadrat (10 ×
 - **Fordern:** Streifen und Karos planen, Muster auf Karopapier entwerfen, andere Bindungen (zwei über, zwei unter).
 
 ## Wortschatz
-- das Gewebe: textile Fläche aus zwei verkreuzten Fadensystemen, die rechtwinklig aufeinandertreffen [[wdweb 1]]
-- die Kette: die längs gespannten Fäden auf dem Webrahmen [[wdweb 1]]
-- der Schuss: der Faden, der quer über und unter den Kettfäden durchgeführt wird [[wdweb 1]]
+- das Gewebe: textile Fläche aus Fäden, die sich rechtwinklig verkreuzen [[dmwebs 1]]
+- die Kette: die Längsfäden [[lvrkett 1]]
+- der Schuss: die Querfäden [[lvrkett 1]]
 - der Webrahmen: Gerät, auf dem die Kette gespannt wird; z. B. Holzrahmen mit Nägeln oder Kerben oder Schulwebrahmen [[ohne Beleg]]
 - die Webnadel: damit wird der Schuss Faden für Faden über und unter die Kette „gestopft“ [[ohne Beleg]]
-- die Leinwandbindung: die einfachste Bindung; in einer Reihe geht der Schuss über den 1., unter den 2., über den 3. Kettfaden, in der nächsten Reihe genau umgekehrt [[ohne Beleg]]
-- die Fachbildung: Eine Hälfte der Kettfäden wird angehoben, sodass der Schuss in einem Zug durchgeschoben werden kann [[ohne Beleg]]
-- das Stopfweben: Weben ohne Fachbildung; der Schuss wird mit der Webnadel über und unter die Kette gestopft [[ohne Beleg]]
+- die Leinwandbindung: einfachste Verkreuzung; die Kettfäden werden immer abwechselnd gehoben und gesenkt [[dmjacq 1]]
+- die Fachbildung: ein Teil der Kettfäden wird angehoben; durch den Zwischenraum, das Fach, geht der Schuss [[dmwebs 1]]
+- das Stopfweben: Weben ohne Fachbildung [[lpwe10 13]]
 - die Schrittfolge: Spannen der Kettfäden, Einweben der Schussfäden und Verknoten der Kettfäden (fakultativ) [[lpwe26 13]]
 - anschlagen: jede Reihe mit Gabel oder Webkamm nach unten schieben [[ohne Beleg]]
 - der Webkamm: damit wird jede Reihe nach unten geschoben [[ohne Beleg]]

@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Feinsäge mit Sägelade, Laubsäge mit Laubsägetischchen, Raspel und Feile, Schleifpapier und Körnung.
 lehrplan: th26-we-8, th26-we-9, th10-we-10, th10-we-12, pr-te-tb2, pr-ls-te12
 bild: werken/saegen.svg
-buch: swk 22, 28–29, 31, 33, 39–42 | urwffs 1 | urwfls 1 | lihhwz 1, 2, 3
+buch: swk 22, 28–29, 31, 33, 39–42 | urwffs 1 | urwfls 1 | lihhwz 1, 2, 3 | isbholz 1 | isbfeil 1
 laender: th
 schlagworte: Sägen, Feinsäge, Rückensäge, Sägelade, Gehrungslade, Laubsäge, Laubsägeblatt, Laubsägetischchen, Zwinge, Stoß, Zug, Raspel, Feile, Hieb, Schleifen, Schleifpapier, Körnung, Schleifklotz, Faserrichtung, Schraubstock
 ---
@@ -43,9 +43,10 @@ Die **Laubsäge** arbeitet **auf Zug**: Die Sägezähne zeigen nach unten, also 
 - Säge **senkrecht** halten, ohne Druck gleichmäßig auf und ab bewegen; bei Kurven das **Werkstück drehen**, die Säge bleibt an der Stelle und bewegt sich weiter.
 - **Innenausschnitte:** Loch vorbohren, Blatt durchfädeln und erst dann wieder einspannen.
 
-### Raspeln und Feilen [[ohne Beleg]]
-- **Feile:** feine Rillen (**Hiebe**) – glättet Kanten und Rundungen.
-Es gibt sie flach, halbrund, rund und dreikantig. Das Werkstück wird eingespannt, die Raspel oder Feile mit beiden Händen geführt; sie arbeitet **auf Stoß** (beim Vorschieben), beim Zurückziehen anheben.
+### Raspeln und Feilen
+Die **Raspel** trägt viel Material ab und lässt eine raue Fläche zurück, die man mit der **Feile** glättet. [[swk 39]]
+- Das Werkstück **fest einspannen**, sicher stehen und **auf Stoß** arbeiten, also beim Vorschieben. [[isbholz 1]]
+- Eine Hand führt die Feile am Griff (**Heft**), die andere drückt vorn auf das Blatt. Beim **Zurückziehen** nicht drücken. [[isbfeil 1]]
 
 ### Schleifen
 **Schleifpapier** dient zum **Kantenbrechen** und Glätten. Die Form entsteht vorher mit Säge, Raspel und Feile, damit weniger Schleifstaub entsteht. Immer zuerst **grob** (60er/80er **Körnung**), dann **fein** (z. B. 120er) schleifen, mit **Schleifklotz** oder umwickelten Holzabschnitten und nur **in Faserrichtung**. Tische und Boden danach mit einem **Staubsauger** (Klasse M) reinigen. [[lihhwz 3]]

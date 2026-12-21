@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Energieträger, erneuerbare Energien, der Weg des Stroms und Tipps zum Stromsparen.
 lehrplan: th26-we-13, th26-we-14, th26-we-15, th10-we-25, th10-we-26, th10-we-27, th10-we-28, pr-te-tb4, pr-ne
 bild: werken/kraftwerk.svg
-buch: swk 20–24, 26, 45 | ubaee 1 | bmwenetz 1 | suvast 1 | dbstrom 1 | dbsich 1
+buch: swk 20–24, 26, 45 | ubaee 1 | bmwenetz 1 | suvast 1 | dbstrom 1 | dbsich 1 | spenerg 1 | uiuerz 1 | leiee 1 | vzstrom 1 | vzgeld 1
 laender: th
 schlagworte: Energie, Energieträger, Kraftwerk, Generator, Turbine, Kohle, Braunkohle, Erdgas, Erdöl, Windkraft, Windrad, Solarzelle, Photovoltaik, Wasserkraft, Biogas, erneuerbar, Hochspannung, Umspannwerk, Strommast, Trafostation, Hausanschluss, Stromzähler, Steckdose, Stromsparen, Stand-by, LED, Klima
 ---
@@ -28,11 +28,13 @@ Der Anteil der **erneuerbaren Energien** am Bruttostromverbrauch in Deutschland 
 - **fossile Energieträger:** Braunkohle, Steinkohle, Erdgas, Erdöl – sie sind vor Millionen Jahren entstanden, gehen zur Neige und setzen beim Verbrennen **Kohlendioxid** frei, das das Klima erwärmt.
 - **erneuerbare Energien:** **Sonne**, **Wind**, **Wasser**, Biomasse (Holz, Biogas) und Erdwärme – sie stehen immer wieder zur Verfügung und verursachen beim Betrieb kaum Kohlendioxid. In Deutschland stammt heute ein großer Teil des Stroms aus erneuerbaren Quellen, vor allem aus Wind und Sonne.
 
-### Wie ein Kraftwerk Strom erzeugt [[ohne Beleg]]
-- Im **Kohle- oder Gaskraftwerk** wird Wasser zu Dampf erhitzt, der Dampf treibt eine **Turbine** an.
-- Im **Wasserkraftwerk** treibt fließendes Wasser die Turbine.
-- Im **Windrad** drehen die Rotorblätter den Generator.
-- **Solarzellen** (Photovoltaik) wandeln Sonnenlicht direkt in Strom um.
+### Wie ein Kraftwerk Strom erzeugt
+- **Kohle- oder Gaskraftwerk:** Der Brennstoff wird im Kessel verbrannt, mit der Wärme erzeugt man Dampf. [[spenerg 1]] Der **Dampf** treibt eine **Turbine** an. [[uiuerz 1]]
+- **Wasserkraftwerk:** Hier treibt **Wasser** aus Flüssen oder Stauseen die Anlage an. [[uiuerz 1]]
+- **Windenergieanlage:** Der **Wind** treibt sie an. [[uiuerz 1]]
+- **Solarzelle:** Sie wandelt die Strahlung der Sonne **direkt** in elektrische Energie um. [[leiee 1]]
+
+Auch Wind und Wasserkraft gehen auf die Sonne zurück: Sie erwärmt die Erde ungleich, so entsteht Wind. Und sie lässt Wasser verdunsten, das als Regen wieder herabfällt. [[uiuerz 1]]
 
 ### Der Weg des Stroms
 Das **Übertragungsnetz** transportiert den Strom mit **Höchstspannung** (220 oder 380 Kilovolt); über **Umspannwerke** gelangt er in die Verteilnetze (Hoch-, Mittel- und Niederspannung). Das **Niederspannungsnetz** (230 V oder 400 V) dient der Feinverteilung – an ihm sind die privaten Haushalte angeschlossen. [[bmwenetz 1]]
@@ -40,11 +42,11 @@ Das **Übertragungsnetz** transportiert den Strom mit **Höchstspannung** (220 o
 ### Gefahren
 Bereits **230 Volt** Wechselspannung (Netzspannung) können tödlich sein. [[suvast 1]] Durch Bahn-Oberleitungen fließen **15.000 Volt**, das 65-Fache der Steckdose; schon in einem Abstand von 1,5 Metern kann der Strom überspringen. Deshalb nie auf Wagen oder Oberleitungsmasten klettern; auch das Betreten von Bahnanlagen ist verboten. [[dbstrom 1]] Auf Hochspannungsmasten zu steigen ist ebenfalls lebensgefährlich, und Drachen oder Modellflugzeuge darf man nie in der Nähe von Ober- und Hochspannungsleitungen steigen lassen. [[dbsich 1]]
 
-### Strom sparen [[ohne Beleg]]
-- Geräte ganz ausschalten statt **Stand-by** (schaltbare Steckerleiste).
-- **LED-Lampen** statt Glühlampen (brauchen nur einen Bruchteil des Stroms).
-- Kühlschranktür schnell schließen, Wäsche an der Luft trocknen.
-- Ladegeräte nach dem Laden aus der Steckdose ziehen.
+### Strom sparen
+- Geräte ganz ausschalten: Auch im **Stand-by** verbrauchen sie weiter Strom. [[vzstrom 1]] Bequem geht das mit einer schaltbaren Steckerleiste. [[vzgeld 1]]
+- **LED-Lampen** verbrauchen bis zu 90 Prozent weniger Strom als Glüh- und Halogenlampen. [[vzstrom 1]]
+- Licht ausschalten, wenn man es nicht braucht. [[vzstrom 1]]
+- Wäsche an der Luft trocknen; bei Geräten, die man nicht nutzt, den Stecker ziehen. [[vzgeld 1]]
 
 ## Bilder
 ![Der Weg des Stroms vom Kraftwerk bis zur Steckdose](werken/kraftwerk.svg)
@@ -92,9 +94,9 @@ Die Handreichung verknüpft die Lernbereiche „Nutzen von elektrischem Strom“
 - der Schaltplan: wird beim Planen der Wasserkraftanlage angefertigt [[swk 24]]
 - die Schülerstromversorgung: Beim Umgang mit elektrischem Strom wird ausschließlich sie genutzt [[swk 20]]
 ### Kraftwerk und Stromnetz
-- die Turbine: wird im Kohle- oder Gaskraftwerk vom Dampf, im Wasserkraftwerk vom fließenden Wasser angetrieben [[ohne Beleg]]
-- das Windrad: seine Rotorblätter drehen den Generator [[ohne Beleg]]
-- die Solarzelle: wandelt Sonnenlicht direkt in Strom um [[ohne Beleg]]
+- die Turbine: wird im Kraftwerk zum Beispiel von Dampf angetrieben [[uiuerz 1]]
+- das Windrad: auch Windenergieanlage; der Wind treibt sie an [[uiuerz 1]]
+- die Solarzelle: wandelt Sonnenstrahlung direkt in elektrische Energie um [[leiee 1]]
 - das Übertragungsnetz: transportiert den Strom mit Höchstspannung [[bmwenetz 1]]
 - die Höchstspannung: Spannung im Übertragungsnetz, 220 oder 380 Kilovolt [[bmwenetz 1]]
 - das Umspannwerk: dort gelangt der Strom aus dem Übertragungsnetz in die Verteilnetze [[bmwenetz 1]]
@@ -103,5 +105,5 @@ Die Handreichung verknüpft die Lernbereiche „Nutzen von elektrischem Strom“
 - die Netzspannung: Wechselspannung von 230 Volt; sie kann tödlich sein [[suvast 1]]
 - die Oberleitung: Bahn-Oberleitungen führen 15.000 Volt, der Strom kann schon in 1,5 Metern Abstand überspringen [[dbstrom 1]]
 - der Hochspannungsmast: auf ihn zu steigen ist lebensgefährlich [[dbsich 1]]
-- das Stand-by: Geräte ganz ausschalten statt Stand-by, z. B. mit einer schaltbaren Steckerleiste [[ohne Beleg]]
-- die LED-Lampe: braucht nur einen Bruchteil des Stroms einer Glühlampe [[ohne Beleg]]
+- das Stand-by: Bereitschaft; das Gerät verbraucht weiter Strom [[vzstrom 1]]
+- die LED-Lampe: verbraucht bis zu 90 Prozent weniger Strom als eine Glühlampe [[vzstrom 1]]
