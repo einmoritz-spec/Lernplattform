@@ -1537,6 +1537,7 @@ window.addEventListener("message", e => {
       else if (d.tat === "menue") $("#kMenue").click();
       else if (d.tat === "tafel") $("#tafelKnopf")?.click();
       else if (d.tat === "sichern") sichernAuf();
+      else if (d.tat === "hintergrund") window.GSHg?.auf();
     }, d.hash ? 700 : 50);
   }
 });
@@ -2041,6 +2042,7 @@ function binden() {
   const farbPunkt = () => { $("#kFarbe .gsd-menue-punkt").innerHTML = GSD.punkt(GSD.akzent()); };
   farbPunkt(); document.addEventListener("gs-darstellung", farbPunkt);
   $("#kFarbe").onclick = e => { e.stopPropagation(); menueZu(); GSD.farbwahl(menueKnopf); };
+  $("#kHintergrund").onclick = () => window.GSHg?.auf();
   $("#kSuche").onclick = sucheAuf;
   $("#kKlasse").onclick = () => { location.hash = "#/klasse/" + ls.get("klasseZuletzt", "timer"); };
   $("#kInfo").onclick = infoAuf;

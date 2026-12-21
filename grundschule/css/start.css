@@ -266,6 +266,9 @@ body.st-bearb .stw-in{pointer-events:none;user-select:none}
 @keyframes st-schub{from{transform:translateX(24px);opacity:0}}
 body.st-bearb .st-seite{padding-right:340px}
 .st-schub-k{display:flex;align-items:center;justify-content:space-between;padding:0 4px 8px 8px}
+.st-hg-k{display:flex;align-items:center;gap:6px;height:30px;padding:0 10px 0 8px;margin-left:auto;margin-right:4px;border-radius:9px;font-weight:800;font-size:12.5px;color:var(--grau)}
+.st-hg-k:hover{background:var(--flaeche);color:var(--tinte)}
+.st-hg-k svg{width:16px;height:16px}
 .st-schub-k b{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--hell)}
 .st-wi{display:flex;align-items:center;gap:11px;padding:8px;border-radius:11px;cursor:pointer}
 @media (hover:hover){.st-wi:hover{background:var(--flaeche)}}

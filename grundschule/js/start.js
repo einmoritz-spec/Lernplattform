@@ -17,7 +17,7 @@
     weg: ic("M6 6l12 12M18 6L6 18"), mehr: ic('<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>'),
     merk: ic("M6 3h12v18l-6-4-6 4z"), ordner: ic("M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"),
     tafel: ic('<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20l4-4 4 4M7 9h6M7 12h4"/>'),
-    liste: ic("M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"), stern: ic("M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"),
+    liste: ic("M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"), bild: ic('<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15c3-3 5.5-3.5 8-1.5s5 1.5 10-3"/>'), stern: ic("M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"),
   };
   const FN = { mathe: "Mathe", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
   const WT = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"], WT_L = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
@@ -343,6 +343,7 @@
       sb.onchange = e => { const c = e.target.closest("[data-w]"); if (!c) return; if (c.checked) hinzu(c.dataset.w); else { S.w = S.w.filter(w => w.id !== c.dataset.w); speichern(); } raster(); schubNeu(); };
       sb.onclick = e => {
         if (e.target.closest("[data-zu]")) return modus(false);
+        if (e.target.closest("[data-hg]")) { modus(false); window.GSHg?.auf(); return; }
         if (e.target.closest("[data-auf]")) { sb.classList.toggle("offen"); return; }
         const t = e.target.closest("[data-wt]"); if (!t) return; const id = t.dataset.wt;
         if (S.w.some(w => w.id === id)) { S.w = S.w.filter(w => w.id !== id); speichern(); } else hinzu(id);
@@ -359,7 +360,7 @@
     const an = id => S.w.some(w => w.id === id);
     /* Handy/Tablet: Griff zum Aufklappen, schmale Symbolreihe; die volle Liste nur aufgeklappt */
     sb.innerHTML = `<button class="st-schub-griff" data-auf aria-label="Liste auf- oder zuklappen"><i></i></button>
-      <div class="st-schub-k"><b>Widgets</b><button class="stw-x" data-zu aria-label="Fertig">${IC.weg}</button></div>
+      <div class="st-schub-k"><b>Widgets</b><button class="st-hg-k" data-hg>${IC.bild}Hintergrund</button><button class="stw-x" data-zu aria-label="Fertig">${IC.weg}</button></div>
       <div class="st-schub-reihe">${Object.entries(W).map(([id, x]) => `<button class="st-wt ${an(id) ? "an" : ""}" data-wt="${id}" aria-pressed="${an(id)}"><span class="st-wi-ic">${x.icon}</span><span>${esc(x.name)}</span></button>`).join("")}</div>
       ${Object.entries(W).map(([id, x]) => `<label class="st-wi"><span class="st-wi-ic">${x.icon}</span><span><b>${esc(x.name)}</b><small>${esc(x.klein)}</small></span><input type="checkbox" data-w="${id}" ${S.w.some(w => w.id === id) ? "checked" : ""}><i></i></label>`).join("")}`;
   }
