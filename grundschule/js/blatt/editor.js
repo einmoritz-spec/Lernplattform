@@ -971,13 +971,16 @@ function bandAktion(a, el) {
   if (a === "blatt") return bandPopup(el, a, () => {
     const F = (l, p) => felder(l, s, "s", p);
     return `<div class="ab-felder ab-blattpop-in">
-      <section><h5>Format</h5><div class="ab-kacheln">${[["hoch", IC.hochf, "Hochformat"], ["quer", IC.querf, "Querformat"]].map(([v, ic, n]) => `<button data-format="${v}" class="${(s.format || "hoch") === v ? "an" : ""}">${ic}<span>${n}</span></button>`).join("")}</div></section>
+      <section><h5>Format</h5><div class="ab-kacheln">${[["hoch", IC.hochf, "Hochformat"], ["quer", IC.querf, "Querformat"]].map(([v, ic, n]) => `<button data-format="${v}" class="${(s.format || "hoch") === v ? "an" : ""}">${ic}<span>${n}</span></button>`).join("")}</div>
+        <div class="ab-seg ab-papier">${["a2", "a3", "a4", "a5"].map(v => `<button data-papier="${v}" class="${(s.papier || "a4") === v ? "an" : ""}">${v.toUpperCase()}</button>`).join("")}</div>
+        ${s.papier ? F([{ t: "an", k: "mitskal", l: "Inhalt mitskalieren" }], "pbp") : ""}</section>
       <section><h5>Kopf</h5>${F([{ t: "an", k: "kopfAn", l: "Kopf anzeigen", standard: true }, { t: "text", k: "titel", l: "Überschrift", platzhalter: "Überschrift", wenn: s => s.kopfAn !== false }, { t: "mehr", k: "kopf", wenn: s => s.kopfAn !== false, o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] }, { t: "an", k: "kopfLinie", l: "Trennlinie unter dem Kopf", standard: true, wenn: s => s.kopfAn !== false }], "pbk")}</section>
       <section><h5>Seite</h5>${F([{ t: "farbe", k: "bg", l: "Blattfarbe", titel: "Blatt-Hintergrund", standard: "", standardLabel: "Ohne Farbe (Weiß)", vorschau: () => "#FFFFFF", kontrastGegen: "#16202B", namen: { "": "Weiß" } }, { t: "zahl", k: "rand", l: "Seitenrand (mm)", min: 6, max: 30, std: 14 }, { t: "an", k: "nummern", l: "Aufgaben nummerieren", standard: true }], "pbs")}
         <div class="ab-f"><label>Seitenzahlen</label><div class="ab-seg" data-sz>${[["", "Aus"], ["l", "Links"], ["m", "Mitte"], ["r", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(v ? s.seitenzahl && (s.szPos || "m") === v : !s.seitenzahl) ? "an" : ""}">${n}</button>`).join("")}</div></div></section>
       <section><h5>Abheften</h5>${F([{ t: "an", k: "loch", l: "Lochrand" }, ...(s.loch ? [{ t: "wahl", k: "lochSeite", l: "Lochung", o: [["links", "Links"], ["oben", "Oben"]], std: "links" }, { t: "zahl", k: "heft", l: "Breite (mm)", min: 18, max: 40, std: 25 }, { t: "an", k: "duplex", l: "Beidseitig drucken" }] : [])], "pbh")}</section></div>`;
   }, pop => { bindeFelder(pop, s, false); pop.onclick = e => {
     const f = e.target.closest("[data-format]"); if (f) { if ((s.format || "hoch") !== f.dataset.format) setzeS("format", f.dataset.format); return; }
+    const g = e.target.closest("[data-papier]"); if (g) { const v = g.dataset.papier; if ((s.papier || "a4") !== v) { merken(); if (v === "a4") { delete s.papier; delete s.mitskal; } else s.papier = v; geaendert(true); } return; }
     const z = e.target.closest("[data-sz] button"); if (z) { merken(); const v = z.dataset.v; s.seitenzahl = !!v; if (v) s.szPos = v; geaendert(true); }
   }; }, "ab-blattpop");
   if (a === "lesehilfe") return bandPopup(el, a, () => `<div class="ab-lh-vorschau">${lhVorschau()}</div><div class="ab-felder">${felder([
@@ -2367,11 +2370,11 @@ function fmtZustand() {
 /* Maßstab: fester Zoom oder Seitenbreite (rechts immer Platz für die Optionsleiste mitgerechnet, damit das Blatt beim Auswählen nicht springt) */
 const MM_PX = 96 / 25.4, TN_EIG_B = 320; // Breite des Einstellungsfelds am Tablet hoch (wie in blatt.css)
 function kBerechnen() {
-  if (zoom) return zoom * MM_PX;
-  const ed = $("#abEditor"), W = L ? Math.max(L.W, ...L.seiten.map(p => p.W || 0)) : (doc?.s?.format === "quer" ? 297 : 210);
-  if (istSchmal()) return Math.max(1, Math.min(4.3, ((ed?.clientWidth || innerWidth) - (istHandy() ? 20 : 48) - (tn() && !istHandy() && eigAuf && (wahl || wahlFrei) ? TN_EIG_B : 0)) / W));
+  if (zoom) return zoom * MM_PX * (echt && doc ? AB.ausgabeMass(doc.s, [210, 297])[0] / 210 : 1);
+  const ed = $("#abEditor"), W = L ? Math.max(L.W, ...L.seiten.map(p => p.W || 0)) : AB.masse(doc?.s || {}).W;
+  if (istSchmal()) return Math.max(.5, Math.min(4.3, ((ed?.clientWidth || innerWidth) - (istHandy() ? 20 : 48) - (tn() && !istHandy() && eigAuf && (wahl || wahlFrei) ? TN_EIG_B : 0)) / W));
   const frei = (ed?.clientWidth || innerWidth) - (geteilt ? 0 : (bibZu ? 60 : 350) + 300) - (geteilt ? 56 : 100);
-  return Math.max(1.5, Math.min(4.3, frei / W));
+  return Math.max(.8, Math.min(4.3, frei / W));
 }
 /* Lochung und Heftrand nur am Bildschirm andeuten (DIN ISO 838: Lochmitte 12 mm vom Rand, 80 mm Abstand) */
 function lochMarken(p) {
@@ -4841,7 +4844,7 @@ function seitenFuer(art) {
   const dims = [];
   if (art !== "loes") L1.seiten.forEach(p => { out.push(seiteSvg(L1, p, doc, { id: "a" })); dims.push([p.W, p.H]); });
   if (L2) L2.seiten.forEach(p => { dims.push([p.W, p.H]); out.push(seiteSvg(L2, p, doc, { id: "l" }).replace("</svg>", `${AB.txt(p.W - L2.m, L2.m - 4, "Lösung", { fam: AB.FAM[doc.s.schrift] || "GS", size: 9, b: true, farbe: AB.FARBE.loes, anchor: "rechts" })}</svg>`)); });
-  return { svgs: out, dims, W: L1.W, H: L1.H };
+  return { svgs: out, dims: dims.map(d => AB.ausgabeMass(doc.s, d)), W: L1.W, H: L1.H };
 }
 /* „An die Tafel“: Blatt (oder gewählte Aufgabe) im Tafeltool zeigen – Werkzeug Arbeitsblatt der aktiven Klasse (js/klasse/blatt.js liest einst „blatt“) */
 function zurTafel(bausteinId) {
@@ -4866,7 +4869,8 @@ function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. me
   $("#abDruckbox")?.remove(); $("#abDruckStil")?.remove();
   const box = document.createElement("div"); box.id = "abDruckbox"; box.innerHTML = svgs.map((s, i) => `<div class="ab-druckseite ${dims[i][0] > dims[i][1] ? "quer" : "hoch"}">${s}</div>`).join("");
   document.body.appendChild(box);
-  const st = document.createElement("style"); st.id = "abDruckStil"; st.textContent = `@page{size:A4;margin:0} @page quer{size:A4 landscape;margin:0} @page hoch{size:A4;margin:0} .ab-druckseite.hoch{page:hoch} .ab-druckseite.quer{page:quer} .ab-druckseite.hoch svg{width:210mm;height:297mm} .ab-druckseite.quer svg{width:297mm;height:210mm} #abDruckbox,#abDruckbox svg{-webkit-print-color-adjust:exact;print-color-adjust:exact}`;
+  const st = document.createElement("style"); st.id = "abDruckStil"; const [kurz, lang] = [...dims[0] || [210, 297]].sort((x, y) => x - y);
+  st.textContent = `@page{size:${kurz}mm ${lang}mm;margin:0} @page quer{size:${lang}mm ${kurz}mm;margin:0} @page hoch{size:${kurz}mm ${lang}mm;margin:0} .ab-druckseite.hoch{page:hoch} .ab-druckseite.quer{page:quer} .ab-druckseite.hoch svg{width:${kurz}mm;height:${lang}mm} .ab-druckseite.quer svg{width:${lang}mm;height:${kurz}mm} #abDruckbox,#abDruckbox svg{-webkit-print-color-adjust:exact;print-color-adjust:exact}`;
   document.head.appendChild(st);
   document.body.classList.add("ab-druckt");
   const fertig = () => { document.body.classList.remove("ab-druckt"); box.remove(); st.remove(); document.title = titel0; window.removeEventListener("afterprint", fertig); };
@@ -4874,6 +4878,8 @@ function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. me
   setTimeout(() => window.print(), 60);
 }
 async function exportieren(wie, art, seiten) {
+  if (wie === "word" && doc.s.papier === "a2" && !doc.s.mitskal) { meldung("Word kann höchstens 55,8 cm – A2 bitte als PDF"); return; }
+  if (wie === "word" && doc.s.mitskal) { meldung("Mitskalierten Inhalt kann nur PDF oder Drucken"); return; }
   const m = arbeitet(wie === "pdf" ? "PDF wird erstellt …" : "Word-Datei wird erstellt …");
   await new Promise(r => setTimeout(r, 30));
   try {

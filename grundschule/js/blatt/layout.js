@@ -8,7 +8,12 @@ const ABSTAND = 5;
 const bruch = b => Math.max(.12, Math.min(1, +b.bf || BRUCH[b.br] || 1));
 const cache = new Map();
 
-function masse(s) { return s.format === "quer" ? { W: 297, H: 210 } : { W: 210, H: 297 }; }
+/* Papierformate (kurze × lange Seite in mm); ohne s.papier ist es A4 */
+const PAPIER = { a2: [420, 594], a3: [297, 420], a4: [210, 297], a5: [148, 210] };
+/* „Inhalt mitskalieren“ (s.mitskal): Aufbau wie auf A4, erst die Ausgabe (Druck, PDF) ist so groß wie das Papier */
+function masse(s) { const [k, l] = (!s.mitskal && PAPIER[s.papier]) || PAPIER.a4; return s.format === "quer" ? { W: l, H: k } : { W: k, H: l }; }
+/* Größe einer Seite auf dem Papier (mm) zu ihrer Größe im Aufbau */
+function ausgabeMass(s, [w, h]) { if (!s.mitskal || !PAPIER[s.papier]) return [w, h]; const [k, l] = PAPIER[s.papier]; return w > h ? [l, k] : [k, l]; }
 function ctxBasis(doc, loes) {
   const s = doc.s;
   const linK = AB.setzeLinEigen(s);
@@ -228,7 +233,7 @@ function rendere(b, c, nr) { return AB.mitBs(c.fam, () => rendereInnen(b, c, nr)
 function rendereInnen(b, c, nr) {
   if (b.bsp && B[b.typ]?.beispiel) c = { ...c, beispiel: true };
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
-  const key = JSON.stringify(b) + "|" + c.w + (c.hoehe ? "h" + c.hoehe : "") + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") + (c.doc.s.spracheNur ? "n" : "") : "")
+  const key = JSON.stringify(b) + "|" + c.w + (c.doc?.s?.papier || "") + (c.doc?.s?.mitskal ? "s" : "") + (c.hoehe ? "h" + c.hoehe : "") + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") + (c.doc.s.spracheNur ? "n" : "") : "")
     /* Seitengeometrie (Rand, Blattkopf, Format …): Bausteine, die die Seite füllen, hängen davon ab */
     + (c.doc?.s ? "|" + [c.doc.s.rand, c.doc.s.kopfAn, c.doc.s.format, c.doc.s.seitenzahl, c.doc.s.loch, c.doc.s.heft, !!c.doc.s.titel, c.doc.s.klasse, c.doc.s.jg, c.doc.s.jgMarke, c.doc.s.bg || "", JSON.stringify(c.doc.s.kopf || {})].join(",") : "");
   if (cache.has(key)) return cache.get(key);
@@ -430,7 +435,7 @@ function layoutEinfach(doc, o = {}) {
   // Lochrand: zusätzlicher Platz an der Heftkante; beidseitig wandert er auf geraden Seiten auf die Gegenseite
   const heft = s.loch ? Math.max(0, (s.heft ?? 25) - m) : 0, heftOben = s.lochSeite === "oben";
   // Hoch- oder Querformat je Abschnitt: ein Seitenumbruch kann das Format der folgenden Seiten festlegen
-  const geo = fmt => { const { W, H } = masse({ format: fmt }); return { fmt, W, H, cw: W - 2 * m - (heftOben ? 0 : heft), unten: H - m - (s.seitenzahl ? 4 : 0) - (heftOben ? heft : 0) }; };
+  const geo = fmt => { const { W, H } = masse({ ...s, format: fmt }); return { fmt, W, H, cw: W - 2 * m - (heftOben ? 0 : heft), unten: H - m - (s.seitenzahl ? 4 : 0) - (heftOben ? heft : 0) }; };
   const G0 = geo(s.format === "quer" ? "quer" : "hoch"), { W, H, cw, unten } = G0;
   const c0 = { ...ctxBasis(doc, o.loes), editor: !!o.editor };
   const k = kopf(doc, cw);
@@ -601,7 +606,7 @@ function bogen(c, d) {
   /* Format des Abschnitts (ein Seitenumbruch davor kann es festlegen) */
   let fmt = s.format === "quer" ? "quer" : "hoch";
   for (let i = 0; i < idx; i++) if (B[bs[i].typ]?.umbruch && (bs[i].fmt === "hoch" || bs[i].fmt === "quer")) fmt = bs[i].fmt;
-  const M = masse({ format: fmt });
+  const M = masse({ ...s, format: fmt });
   /* Blattkopf stört nur, wenn der Bogen ganz oben auf der ersten Seite beginnt; steht etwas davor, beginnt er auf einer neuen Seite */
   const kopfH = c.doc ? kopf(c.doc, c.w).h : 0, davor = idx > 0 && bs.slice(0, idx).some(x => !x.frei);
   const ok = !!c.doc && !s.loch && (!kopfH || davor) && Math.abs(c.w - (M.W - 2 * m)) < .6 && !String(d?.anw || "").trim();
@@ -677,5 +682,5 @@ function kartenBogenVar(c, d, sp, anzahl, hoehen, zeichne) {
   }
   return { h: y, svg, br, zonen, kante: true };
 }
-Object.assign(AB, { kartenBogenVar, lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+Object.assign(AB, { kartenBogenVar, lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ausgabeMass, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();

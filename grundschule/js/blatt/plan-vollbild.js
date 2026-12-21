@@ -551,7 +551,7 @@ function wochenSeiten(auftraege) {
       const [j, m, t] = k.split("-").map(Number); x.mo = k; x.woche = AB.planWoche.text(new Date(j, m - 1, t));
     }
     const L = AB.layout(c, { loes: false });
-    L.seiten.forEach(p => { out.svgs.push(AB.seiteSvg(L, p, c, { id: "w" + n + "s" + p.nr })); out.dims.push([p.W || L.W, p.H || L.H]); });
+    L.seiten.forEach(p => { out.svgs.push(AB.seiteSvg(L, p, c, { id: "w" + n + "s" + p.nr })); out.dims.push(AB.ausgabeMass(c.s, [p.W || L.W, p.H || L.H])); });
     out.W ||= L.W; out.H ||= L.H;
   });
   return out;

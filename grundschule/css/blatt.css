@@ -2525,3 +2525,4 @@ body.ab-dunkel .ab-pop.ab-farbpop .ab-fp-oben,body.ab-dunkel .ab-pop.ab-farbpop 
   .ab-fp-karte,.ab-fp-mischer{width:min(350px,calc(100vw - 20px))}
 }
 
+.ab-pop .ab-papier{margin:8px 0}

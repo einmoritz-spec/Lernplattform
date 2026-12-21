@@ -53,7 +53,7 @@ AB.exportPdf = async (doc, { svgs, dims, W, H }) => {
   const d = i => dims?.[i] || [W, H];
   await lade(lib("gemeinsam/lib/jspdf.umd.min.js")); await lade(lib("gemeinsam/lib/svg2pdf.umd.min.js"));
   const { jsPDF } = window.jspdf;
-  const pdf = new jsPDF({ unit: "mm", format: "a4", orientation: d(0)[0] > d(0)[1] ? "landscape" : "portrait", compress: true });
+  const pdf = new jsPDF({ unit: "mm", format: d(0), orientation: d(0)[0] > d(0)[1] ? "landscape" : "portrait", compress: true });
   const alle = svgs.join("");
   for (const [fam, stil, datei] of SCHRIFTEN) {
     if (!alle.includes(`font-family="${fam}"`)) continue;
@@ -71,7 +71,7 @@ AB.exportPdf = async (doc, { svgs, dims, W, H }) => {
       // Richtungszeichen nur für die Anzeige im Browser; die PDF-Ausgabe ordnet Arabisch/Persisch selbst
       for (const t of el.querySelectorAll("text")) if (t.textContent.includes("\u061c")) t.textContent = t.textContent.replace(/\u061c/g, "").replace(/^(.*?)([.!:]+)$/, "$2$1");
       const [w, h] = d(i);
-      if (i) pdf.addPage("a4", w > h ? "landscape" : "portrait");
+      if (i) pdf.addPage([w, h], w > h ? "landscape" : "portrait");
       await pdf.svg(el, { x: 0, y: 0, width: w, height: h });
     }
   } finally { box.remove(); }
@@ -167,7 +167,7 @@ AB.exportWord = async (doc, art) => {
   const s = doc.s, m = s.rand ?? 14, heft = s.loch ? Math.max(0, (s.heft ?? 25) - m) : 0, heftOben = s.lochSeite === "oben";
   // Hoch-/Querformat je Abschnitt (Seitenumbruch mit „Folgende Seiten“) → eigener Word-Abschnitt
   let quer, Wp, Hp, cw;
-  const setzeFormat = f => { quer = f === "quer"; Wp = quer ? 297 : 210; Hp = quer ? 210 : 297; cw = Wp - 2 * m - (heftOben ? 0 : heft); };
+  const setzeFormat = f => { quer = f === "quer"; ({ W: Wp, H: Hp } = AB.masse({ format: f, papier: s.papier })); cw = Wp - 2 * m - (heftOben ? 0 : heft); };
   setzeFormat(s.format);
   const TW = mm => Math.round(mm * 56.6929), PX = mm => Math.round(mm / 25.4 * 96), EMU = mm => Math.round(mm * 36000);
   const hex = f => (f || FARBE.tinte).replace("#", "").toUpperCase();
@@ -365,7 +365,7 @@ AB.exportWord = async (doc, art) => {
 
     setzeFormat(s.format);
     const teile = [];
-    const props = () => ({ page: { size: { width: TW(210), height: TW(297), orientation: quer ? D.PageOrientation.LANDSCAPE : D.PageOrientation.PORTRAIT }, margin: { top: TW(m), bottom: TW(m), left: TW(m), right: TW(m), gutter: TW(heft) } } });
+    const props = () => ({ page: { size: { width: TW(AB.masse({ papier: s.papier }).W), height: TW(AB.masse({ papier: s.papier }).H), orientation: quer ? D.PageOrientation.LANDSCAPE : D.PageOrientation.PORTRAIT }, margin: { top: TW(m), bottom: TW(m), left: TW(m), right: TW(m), gutter: TW(heft) } } });
     for (const z of zeilen) {
       if (z.umbruch) {
         const f = z.b?.fmt;
