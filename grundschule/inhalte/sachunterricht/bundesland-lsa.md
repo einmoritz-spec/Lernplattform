@@ -6,14 +6,16 @@ kurz: Landkreise, Städte, Harz, Elbe, Börde und Welterbe in Sachsen-Anhalt.
 laender: lsa
 lehrplan: lsa-s34-bundesland, lsa-s34-region, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-lsa.svg
-buch: lsast 1 | lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | lsawb 1
+buch: lsast 1 | lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | lsawb 1 | bpbst 1 | lmhim 1 | ltlsaw 1 | lsahoh 1 | ltlsav 1
 schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, Harz, Brocken, Elbe, Saale, Bode, Börde, Altmark, Nationalpark Harz, Biosphärenreservat Mittelelbe, Himmelsscheibe von Nebra, Bauhaus, Landkreise
 ---
 ## Sachinfo
 ### Sachsen-Anhalt im Überblick
 **Sachsen-Anhalt** hat rund **2,1 Millionen Einwohner**. **Landeshauptstadt** und größte Stadt ist **Magdeburg** (rund 243 000), danach folgen **Halle (Saale)** (rund 225 000) und Dessau-Roßlau (rund 75 000). [[lsast 1]]
 
-Magdeburg liegt an der Elbe. Weitere Städte: Wittenberg, Stendal, Halberstadt, Quedlinburg, Naumburg, Merseburg. Nachbarländer: Niedersachsen, Brandenburg, Sachsen, Thüringen. [[ohne Beleg]]
+**Nachbarländer** sind Niedersachsen im Westen, Brandenburg im Osten sowie Sachsen und Thüringen im Süden. [[bpbst 1]]
+
+Magdeburg liegt an der Elbe. Weitere Städte: Wittenberg, Stendal, Halberstadt, Quedlinburg, Naumburg, Merseburg. [[ohne Beleg]]
 
 ### Landschaft (Naturraumgliederung)
 - **Norden:** Altmark, teils eben, teils flachwellig, mit der Colbitz-Letzlinger Heide [[lsagm 1]]
@@ -28,18 +30,18 @@ Magdeburg liegt an der Elbe. Weitere Städte: Wittenberg, Stendal, Halberstadt, 
 - **Nationalpark Harz** mit dem Brocken als höchstem Punkt [[nphar 1]] und **Biosphärenreservat Mittelelbe** [[lsawb 1]]
 - Luchs und Brockenbahn im Harz, Elbebiber und Auenwälder an der Elbe [[ohne Beleg]]
 - **UNESCO-Welterbe:** Quedlinburg, Naumburger Dom, Bauhaus in Dessau, Gartenreich Dessau-Wörlitz, Luthergedenkstätten in Wittenberg und Eisleben [[lsawb 1]]
-- **Himmelsscheibe von Nebra:** rund 3 600 Jahre alt, älteste bekannte konkrete Darstellung des Himmels, im Landesmuseum in Halle [[ohne Beleg]]
+- **Himmelsscheibe von Nebra:** rund 3 600 Jahre alt, zeigt die älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[lmhim 1]]
 - Magdeburger Dom, Burg Falkenstein, Hexentanzplatz und Bodetal bei Thale [[ohne Beleg]]
 
 ### Wappen und Politik
-Das Landeswappen vereint Zeichen der früheren Landesteile, u. a. Adler und den **Bären von Anhalt**; die Landesflagge ist **gelb-schwarz**. [[ohne Beleg]]
+Im **Landeswappen** stehen der preußische **Adler** und der **Bär** von Anhalt. [[ltlsaw 1]] Die **Landesflagge** ist gelb-schwarz mit dem Wappen in der Mitte. [[lsahoh 1]]
 
 Sachsen-Anhalt hat **11 Landkreise** und **3 kreisfreie Städte** (Magdeburg, Halle, Dessau-Roßlau). [[lsakk 1]]
 
-Der **Landtag** sitzt in Magdeburg. „**Land der Frühaufsteher**“ ist ein bekannter Slogan. [[ohne Beleg]]
+Der **Landtag** sitzt in Magdeburg. [[ltlsav 1]] „**Land der Frühaufsteher**“ ist ein bekannter Slogan. [[ohne Beleg]]
 
 ### Geschichte
-Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser Otto I., Magdeburg). [[ohne Beleg]]
+Sachsen-Anhalt gibt es seit **1990** wieder. Zu DDR-Zeiten war es ab 1952 in die Bezirke Magdeburg und Halle geteilt. [[ltlsaw 1]] Es ist das Land der **Reformation** (Luther) und der Ottonen (Kaiser Otto I., Magdeburg). [[ohne Beleg]]
 
 > Der Lehrplan Sachsen-Anhalt nennt ausdrücklich Landkreise, Kreisstädte, Magdeburg, Harz, Nationalpark Harz und Biosphärenreservat Mittelelbe. [[lpslsa26 24]]
 
@@ -76,11 +78,11 @@ Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser 
 - der Landkreis: Verwaltungseinheit; Sachsen-Anhalt hat 11 Landkreise [[lsakk 1]]
 - die Kreisstadt: Hauptort eines Landkreises [[ohne Beleg]]
 - die kreisfreie Stadt: Stadt ohne Landkreis; in Sachsen-Anhalt Magdeburg, Halle und Dessau-Roßlau [[lsakk 1]]
-- der Landtag: Parlament des Landes; er sitzt in Magdeburg [[ohne Beleg]]
-- das Landeswappen: vereint Zeichen der früheren Landesteile, u. a. Adler und den Bären von Anhalt [[ohne Beleg]]
+- der Landtag: Parlament des Landes; er sitzt in Magdeburg [[ltlsav 1]]
+- das Landeswappen: Zeichen des Landes, u. a. mit dem preußischen Adler und dem Bären von Anhalt [[ltlsaw 1]]
 ### Landschaft
-- die Altmark: flaches Tiefland im Norden mit Wäldern und Elbniederung [[ohne Beleg]]
-- die Börde: Landschaft mit sehr fruchtbaren Böden (Weizen, Zuckerrüben); die Magdeburger Börde liegt in der Mitte [[ohne Beleg]]
+- die Altmark: Landschaft im Norden, teils eben, teils flachwellig [[lsagm 1]]
+- die Börde: Landschaft mit sehr fruchtbaren Böden; die Magdeburger Börde liegt in der Mitte [[lsakk 1]]
 - der Brocken: höchster Berg Sachsen-Anhalts (1 141 m) im Harz [[lsakk 1]]
 - die Elbe: Fluss, an dem Magdeburg liegt [[ohne Beleg]]
 - die Saale: Fluss, an dem Halle liegt [[ohne Beleg]]
@@ -89,7 +91,7 @@ Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser 
 - das Biosphärenreservat: Schutzgebiet, z. B. Mittelelbe mit Elbebiber und Auenwäldern [[ohne Beleg]]
 - der Nationalpark: Schutzgebiet für Natur; in Sachsen-Anhalt der Nationalpark Harz mit Luchs und Brockenbahn [[ohne Beleg]]
 - das Welterbe: von der UNESCO geschützte Stätte, z. B. Quedlinburg, Naumburger Dom, Bauhaus in Dessau [[lsawb 1]]
-- die Himmelsscheibe von Nebra: rund 3 600 Jahre alt, älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[ohne Beleg]]
+- die Himmelsscheibe von Nebra: rund 3 600 Jahre alt, älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[lmhim 1]]
 
 ## Bücher und Medien
 - Landtag Sachsen-Anhalt: Angebote für Schulen

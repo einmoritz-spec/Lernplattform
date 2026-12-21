@@ -6,14 +6,16 @@ kurz: Landkreise, Städte, Flüsse, Mittelgebirge und Besonderheiten Hessens.
 laender: he
 lehrplan: he-s-raum, he-s-zeit, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-he.svg
-buch: khp26 1 | hlt24 1 | tihe20 1 | rpks 1 | unjb21 1
+buch: khp26 1 | hlt24 1 | tihe20 1 | rpks 1 | unjb21 1 | hehoh 1
 schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn, Fulda, Rhön, Wasserkuppe, Vogelsberg, Taunus, Odenwald, Nationalpark Kellerwald-Edersee, Grube Messel, Brüder Grimm, Landkreise
 ---
 ## Sachinfo
 ### Hessen im Überblick
 **Hessen** liegt in der **Mitte Deutschlands** und hat rund **6,3 Millionen Einwohner**. Nachbarländer sind Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Baden-Württemberg, Bayern und Thüringen. [[khp26 1]] Hessen ist in **drei Regierungsbezirke** (Darmstadt, Gießen, Kassel) gegliedert. [[hlt24 1]]
 
-**Landeshauptstadt** ist **Wiesbaden**; die größte Stadt ist **Frankfurt am Main** mit Banken, Börse, Messe und dem größten Flughafen Deutschlands. Weitere Städte: Kassel, Darmstadt, Offenbach, Gießen, Marburg, Fulda. [[ohne Beleg]]
+**Landeshauptstadt** ist **Wiesbaden**. Die größte Stadt ist **Frankfurt am Main**, danach folgen Wiesbaden, Kassel, Darmstadt und Offenbach. [[hlt24 1]]
+
+Frankfurt hat Banken, Börse, Messe und einen großen Flughafen. Weitere Städte: Gießen, Marburg, Fulda. [[ohne Beleg]]
 
 ### Landschaften und Flüsse
 - **Mittelgebirge:** Rhön, Taunus, Vogelsberg [[tihe20 1]], dazu Spessart, Odenwald, Westerwald, Knüll, Kellerwald [[ohne Beleg]]
@@ -33,7 +35,7 @@ schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn,
 ### Wappen und Politik
 Hessen hat **21 Landkreise** und **6 kreisfreie Städte** [[khp26 1]]: Frankfurt, Wiesbaden, Kassel, Darmstadt, Offenbach und seit 2026 Hanau. Eine Wahlperiode des **Landtags** in Wiesbaden dauert fünf Jahre (zurzeit 2024–2029). [[hlt24 1]]
 
-Wappen: der **gestreifte (rot-silberne) Löwe** auf blauem Grund. [[ohne Beleg]]
+Wappen: ein silbern-rot gestreifter **Löwe** mit goldenen Krallen auf blauem Grund. [[hehoh 1]]
 
 ### Hessen im Vergleich [[ohne Beleg]]
 Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Größe, Hauptstadt, Landschaft.
@@ -69,18 +71,18 @@ Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Gr
 ## Wortschatz
 ### Land und Verwaltung
 - das Bundesland: Teil Deutschlands mit eigener Landesregierung und eigenem Landtag; Hessen liegt in der Mitte Deutschlands [[ohne Beleg]]
-- die Landeshauptstadt: Sitz der Landesregierung; in Hessen ist es Wiesbaden [[ohne Beleg]]
-- der Landkreis: Verwaltungseinheit; Hessen hat 21 Landkreise [[ohne Beleg]]
-- die kreisfreie Stadt: Stadt ohne Landkreis; in Hessen Frankfurt, Wiesbaden, Kassel, Darmstadt, Offenbach und seit 2026 Hanau [[ohne Beleg]]
-- der Regierungsbezirk: größere Verwaltungseinheit; Hessen hat drei (Darmstadt, Gießen, Kassel) [[ohne Beleg]]
-- der Landtag: Parlament des Landes; er sitzt in Wiesbaden und wird alle fünf Jahre gewählt [[ohne Beleg]]
-- das Wappen: Zeichen des Landes; in Hessen der gestreifte rot-silberne Löwe auf blauem Grund [[ohne Beleg]]
+- die Landeshauptstadt: Hauptstadt eines Bundeslandes; in Hessen ist es Wiesbaden [[hlt24 1]]
+- der Landkreis: Verwaltungseinheit; Hessen hat 21 Landkreise [[khp26 1]]
+- die kreisfreie Stadt: Stadt ohne Landkreis; in Hessen Frankfurt, Wiesbaden, Kassel, Darmstadt, Offenbach und seit 2026 Hanau [[khp26 1]]
+- der Regierungsbezirk: größere Verwaltungseinheit; Hessen hat drei (Darmstadt, Gießen, Kassel) [[hlt24 1]]
+- der Landtag: Parlament des Landes; er sitzt in Wiesbaden und wird alle fünf Jahre gewählt [[hlt24 1]]
+- das Wappen: Zeichen des Landes; in Hessen ein silbern-rot gestreifter Löwe auf blauem Grund [[hehoh 1]]
 ### Landschaft
 - das Mittelgebirge: Gebirge, z. B. Rhön, Vogelsberg, Taunus, Spessart, Odenwald, Westerwald, Knüll, Kellerwald [[ohne Beleg]]
-- die Wasserkuppe: höchster Berg Hessens (950 m) in der Rhön [[ohne Beleg]]
-- die Rhön: Mittelgebirge in Hessen mit der Wasserkuppe [[ohne Beleg]]
-- der Main: Fluss in Hessen [[ohne Beleg]]
-- der Rhein: Fluss in Hessen [[ohne Beleg]]
+- die Wasserkuppe: höchster Berg Hessens (950 m) in der Rhön [[tihe20 1]]
+- die Rhön: Mittelgebirge in Hessen mit der Wasserkuppe [[tihe20 1]]
+- der Main: Fluss in Hessen [[tihe20 1]]
+- der Rhein: Fluss in Hessen [[tihe20 1]]
 - der Edersee: großer Stausee in Hessen [[ohne Beleg]]
 - der Rheingau: Landschaft in Hessen mit Weinbau [[ohne Beleg]]
 - die Wetterau: Ebene in Hessen [[ohne Beleg]]

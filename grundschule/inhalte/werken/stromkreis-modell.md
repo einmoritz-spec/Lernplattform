@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Schaltzeichen und Schaltplan, Leiter und Nichtleiter, Reihen- und Parallelschaltung, Fehlersuche, Licht und Motor einbauen.
 lehrplan: th26-we-13, th26-we-14, th26-we-15, th10-we-25, th10-we-26, th10-we-27, th10-we-28, pr-te-tb4, pr-nawi-tb3
 bild: werken/schaltzeichen.svg
-buch: swk 20, 23–26, 40, 43 | bfstrom 2, 3, 4 | suvast 1 | lpwe10 26, 24 | lpwe26 19, 18 | leizl 1 | leirp 1
+buch: swk 20, 23–26, 40, 43 | bfstrom 2, 3, 4 | suvast 1 | lpwe10 26, 24 | lpwe26 19, 18 | leizl 1 | leirp 1 | suprasy 1
 werkzeug: stromkreis
 laender: th
 schlagworte: Stromkreis, Elektrobaukasten, Batterie, Spannungsquelle, Pluspol, Minuspol, Leitung, Kabel, Schalter, Taster, Glühlampe, LED, Motor, Summer, Schaltzeichen, Schaltplan, Leiter, Nichtleiter, Isolator, Reihenschaltung, Parallelschaltung, Funktionsprobe, Fehlersuche, Kurzschluss, Sicherheit
@@ -27,7 +27,7 @@ schlagworte: Stromkreis, Elektrobaukasten, Batterie, Spannungsquelle, Pluspol, M
 Ein Stromkreis besteht aus einer **Energiequelle**, **Leitungen** und einem **Verbraucher** und funktioniert nur, wenn er **geschlossen** ist; ein **Schalter** unterbricht den Stromfluss. [[bfstrom 2, 3]] In der Handreichung wird ausschließlich die **Schülerstromversorgung** genutzt (Flachbatterie oder zentrale Stromversorgung bis 24 Volt). [[swk 20, 23]]
 
 ### Schaltzeichen und Schaltplan
-Die Kinder kennen die genormten **Symbole** für Spannungsquelle, Leitung, Schalter, Glühlampe und Motor [[lpwe10 24]] und lesen damit den Schaltplan eines einfachen Stromkreises. [[lpwe26 19]] So sehen sie aus: [[ohne Beleg]]
+Mit Symbolen lassen sich Schaltungen übersichtlich zeichnen. [[suprasy 1]] Die Kinder kennen die genormten **Symbole** für Spannungsquelle, Leitung, Schalter, Glühlampe und Motor [[lpwe10 24]] und lesen damit den Schaltplan eines einfachen Stromkreises. [[lpwe26 19]] So sehen sie aus: [[ohne Beleg]]
 
 | Bauteil | Schaltzeichen |
 |---|---|

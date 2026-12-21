@@ -6,7 +6,7 @@ kurz: Das grüne Herz Deutschlands: Landkreise, Städte, Flüsse, Thüringer Wal
 laender: th
 lehrplan: th26-s-15, th26-s-17, th15-s-18, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-th.svg
-buch: thheu21 1 | thjb23 1 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1
+buch: thheu21 1 | thjb23 1 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1
 schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
 ---
 ## Sachinfo
@@ -39,7 +39,9 @@ Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenbur
 ### Wappen und Politik
 Wappen: ein goldgekrönter, rot-silbern gestreifter **Löwe** auf blauem Grund, umgeben von **acht silbernen Sternen**. Der achte Stern steht für die ehemals preußischen Gebiete, z. B. Erfurt und Schmalkalden. [[thwap 1]]
 
-Thüringen hat **17 Landkreise** [[thheu21 1]] und **5 kreisfreie Städte** (Erfurt, Gera, Jena, Suhl, Weimar; Eisenach gehört seit 2021 zum Wartburgkreis). Der **Landtag** sitzt in Erfurt. [[ohne Beleg]]
+Thüringen hat **17 Landkreise** [[thheu21 1]] und **5 kreisfreie Städte**: Erfurt, Gera, Jena, Suhl und Weimar. [[thstatk 1]] Eisenach gehört seit Juli 2021 wieder zum Wartburgkreis. [[thstatg 1]]
+
+Der **Landtag** sitzt in Erfurt. [[ohne Beleg]]
 
 ### Geschichte [[ohne Beleg]]
 Wiedervereinigung 1990: Thüringen wird neu gegründet. Davor: Teil der **DDR** (Bezirke Erfurt, Gera, Suhl).
@@ -78,11 +80,11 @@ Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben 
 ## Wortschatz
 ### Land und Verwaltung
 - das Bundesland: Teil Deutschlands mit eigener Landesregierung und eigenem Landtag; Thüringen wurde 1990 neu gegründet [[ohne Beleg]]
-- die Landeshauptstadt: Sitz der Landesregierung; in Thüringen ist es Erfurt [[ohne Beleg]]
-- der Landkreis: Verwaltungseinheit; Thüringen hat 17 Landkreise [[ohne Beleg]]
-- die kreisfreie Stadt: Stadt ohne Landkreis; in Thüringen Erfurt, Gera, Jena, Suhl und Weimar [[ohne Beleg]]
+- die Landeshauptstadt: Hauptstadt eines Bundeslandes; in Thüringen ist es Erfurt [[thheu21 1]]
+- der Landkreis: Verwaltungseinheit; Thüringen hat 17 Landkreise [[thheu21 1]]
+- die kreisfreie Stadt: Stadt ohne Landkreis; in Thüringen Erfurt, Gera, Jena, Suhl und Weimar [[thstatk 1]]
 - der Landtag: Parlament des Landes; er sitzt in Erfurt [[ohne Beleg]]
-- das Wappen: Zeichen des Landes; in Thüringen ein rot-weiß gestreifter Löwe auf blauem Grund mit acht silbernen Sternen [[ohne Beleg]]
+- das Wappen: Zeichen des Landes; in Thüringen ein rot-silbern gestreifter Löwe auf blauem Grund mit acht silbernen Sternen [[thwap 1]]
 - die DDR: Staat, zu dem Thüringen bis 1990 gehörte [[ohne Beleg]]
 ### Landschaft
 - der Thüringer Wald: Mittelgebirge mit dem Großen Beerberg (983 m, höchster Berg) [[ohne Beleg]]
@@ -91,7 +93,7 @@ Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben 
 - die Saale: Fluss in Thüringen [[ohne Beleg]]
 - der Stausee: aufgestauter See, z. B. Bleiloch und Hohenwarte (Saalekaskade) [[ohne Beleg]]
 ### Natur und Kultur
-- der Nationalpark Hainich: Schutzgebiet mit alten Buchenwäldern, UNESCO-Weltnaturerbe, mit Baumkronenpfad [[ohne Beleg]]
+- der Nationalpark Hainich: Schutzgebiet mit alten Buchenwäldern, UNESCO-Weltnaturerbe [[unmpl 1]]
 - die Wartburg: Burg bei Eisenach (UNESCO), auf der Luther das Neue Testament übersetzte [[unwar 1]]
 - das Bauhaus: 1919 von Walter Gropius in Weimar gegründet [[bauko 1]]
 - die Gedenkstätte Buchenwald: erinnert bei Weimar an die NS-Zeit [[ohne Beleg]]

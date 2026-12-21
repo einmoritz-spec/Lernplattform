@@ -2294,3 +2294,26 @@ Stand über alle Sachinfos: 5237 Belege, 331 Marken.
 
 **Noch offen, noch nicht im Netz gesucht:** Falten/Falzen (Faltlinien, Grundformen, Falzbein), Fördertechnik (Seilwinde, Sperrrad, Kran-Tabelle, Treträder), Baugruppen des Fahrzeugs, Flussdiagramm-Symbole, Aussehen der Schaltzeichen, Pyramide.
 Danach Reste in Deutsch und Sachunterricht.
+
+### Achte Runde (21.12.2026): Rest Werken, Pyramide, Teile des Sachunterrichts
+
+**Belegt:** Falten/Falzen (Falzbein, Faltlinien, Origami), Fördertechnik (Seilwinde, Kran, Baustelle, Geschichte), Fahrzeug (Fahrgestell, Deichsel, Achsschenkellenkung), Flussdiagramm, Pyramide,
+Hessen, Sachsen-Anhalt, Thüringen (Wappen, Nachbarländer, Landkreise, Himmelsscheibe), Sinne, Insekten, Energie, Strom, Notrufnummern, Verkehrszeichen; dazu viele Wortschatz-Zeilen derselben Themen.
+Webquellen nur über Textauszüge der Suche geprüft; Fachbücher und Lehrpläne am Volltext.
+
+**Inhaltlich berichtigt:**
+- Faltlinien: „Bergfalte Strich-Punkt“ gilt nicht überall; Spektrum nennt durchgezogen für Berg- und gestrichelt für Talfalten.
+- Sinne: „je nach Einteilung 8 bis über 20“ → „mehr als zehn“ (dasGehirn.info).
+- Energie: „Fast alle Energie auf der Erde stammt ursprünglich von der Sonne“ → drei Quellen der erneuerbaren Energien (LEIFIphysik).
+
+**Gestrichen bzw. gekürzt (alter Wortlaut):**
+- Falten: „Bei Karton wird die Faltlinie vorher mit dem Falzbein entlang eines Lineals vorgerillt“; Falzbein „flacher Stab aus Knochen, Kunststoff oder Holz …, hinterlässt keine Glanzstellen, wenn man ein Blatt Papier dazwischen legt“.
+- Kran-Tabelle: Zeilen Turm, Ausleger, Laufkatze (jetzt im Text), „Seil, Rolle, Haken“; Turm „Streben machen ihn stabil“.
+- Fördertechnik, Geschichte: „Im Mittelalter halfen Tretradkräne beim Bau von Domen und Burgen“ (jetzt Kölner Dom).
+- Sinne: Tasten „Berührung, Druck, Vibration“; „Schmerzsensoren in fast allen Körpergeweben“; Interozeption „Atmung, Harndrang“.
+- Insekten: Libellen als Beispiel für unvollständige Verwandlung. Energie: Kernenergie „Uran“. Hessen: „größter Flughafen Deutschlands“ → „großer Flughafen“.
+
+Stand über alle Sachinfos: 5309 Belege, 308 Marken.
+
+**Noch offen:** Schaltzeichen-Tabelle (SUPRA und LEIFIphysik zeigen die Symbole nur als Bild), Aufgaben der Kran- und Fahrzeugteile, Sperrrad; Städte, Flüsse und Sehenswürdigkeiten der drei Länder;
+im Sachunterricht u. a. Internet, Müll, Vögel, Wetter, Zähne, Zeit, Skelett, Schwimmen; in Deutsch Beschreiben, Brief, Sagen, Märchen als Gattung, Gedichte.

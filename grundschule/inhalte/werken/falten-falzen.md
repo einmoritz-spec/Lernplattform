@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Grundfaltformen, Falzbein richtig benutzen, Faltarbeiten und Origami.
 lehrplan: th26-we-1, th26-we-2, th10-we-2, pr-te-tb1, pr-te-dah1
 bild: werken/falten.svg
-buch: lpwe10 10 | lpwe26 10 | bsm20 1 | swk 41
+buch: lpwe10 10 | lpwe26 10 | bsm20 1 | swk 41 | frfalz 1 | spblech 1 | sporig 1
 laender: th
 schlagworte: Falten, Falzen, Falzbein, Grundfaltformen, Kante auf Kante, Ecke auf Ecke, Talfalte, Bergfalte, Origami, Faltschachtel, Papierschiff, Laufrichtung, Karton, Rillen
 ---
@@ -13,9 +13,9 @@ schlagworte: Falten, Falzen, Falzbein, Grundfaltformen, Kante auf Kante, Ecke au
 ### Falten und Falzen
 In der Schuleingangsphase falten Kinder auf der Basis einfacher Grundfaltformen, später falten und falzen sie mit dem **Falzbein**. [[lpwe10 10]]
 
-Nach dem Falten macht das **Falzbein** die Kanten scharf. [[swk 41]]
+Beim **Falten** legt man Papier um. Beim **Falzen** entsteht die Knickkante mit einem Werkzeug. [[frfalz 1]] Das **Falzbein** macht Kanten in Papier und Pappe scharf. [[swk 41]]
 
-**Falten** heißt, Papier umzulegen, sodass Kante auf Kante oder Ecke auf Ecke liegt. **Falzen** heißt, die Faltkante scharf nachzuziehen. Bei Karton wird die Faltlinie vorher mit dem **Falzbein** entlang eines Lineals **vorgerillt** (eingedrückt), damit der Karton genau und ohne Bruch knickt. [[ohne Beleg]]
+Bei festem Karton geht es nicht ohne: Er würde sonst an der Faltlinie **brechen**. [[frfalz 1]]
 
 ### Grundregeln [[ohne Beleg]]
 - Auf einer **glatten, harten Unterlage** falten.
@@ -26,16 +26,16 @@ Nach dem Falten macht das **Falzbein** die Kanten scharf. [[swk 41]]
 ### Talfalte und Bergfalte
 Bei der **Talfalte** liegt der Knick unten wie ein Tal, bei der **Bergfalte** zeigt er nach oben wie ein Bergrücken. Es ist dieselbe Falte, nur von der anderen Seite betrachtet. [[bsm20 1]]
 
-In Faltanleitungen werden sie mit unterschiedlichen Linien gezeichnet (Talfalte gestrichelt, Bergfalte Strich-Punkt). [[ohne Beleg]]
+In Faltplänen zeigen verschiedene Linien die Richtung, z. B. durchgezogen für Berg- und gestrichelt für Talfalten. [[spblech 1]] Die Zeichen sind nicht überall gleich, deshalb zuerst die Legende lesen. [[ohne Beleg]]
 
 ### Grundfaltformen [[ohne Beleg]]
 Viele Faltarbeiten beginnen mit einfachen Grundformen: **Buchfaltung** (halbiert zum Rechteck), **Dreieck** (Diagonale), **Drachenform** (zwei Kanten zur Diagonale), **Schrankfaltung** (beide Seiten zur Mitte) und **Doppeldreieck/Doppelquadrat**. Aus ihnen entstehen Schiff, Becher, Hut, Fisch, Hund, Fröbelstern oder Schachteln.
 
-### Das Falzbein [[ohne Beleg]]
-Das Falzbein ist ein flacher Stab aus Knochen, Kunststoff oder Holz mit abgerundeter Spitze. Man drückt die Spitze entlang des Stahlmaßstabs auf die Linie (rillen) oder streicht flach über eine Faltkante (falzen). Es hinterlässt keine Glanzstellen, wenn man ein Blatt Papier dazwischen legt.
+### Das Falzbein
+Das Falzbein stammt aus **Druckerei und Buchbinderei**. Zum Falzen legt man die Kanten genau aufeinander, setzt das Falzbein **flach** an und streicht mehrmals kräftig über die Faltlinie. Im Namen steckt „Gebein“, also Knochen. [[frfalz 1]]
 
 ### Origami
-Origami ist die japanische Kunst, aus einem quadratischen Blatt ohne Schneiden und Kleben Figuren zu falten. Im Lehrplan 2026 ist sie ein Beispiel für historische und interkulturelle Anknüpfung. [[lpwe26 10]]
+**Origami** ist die japanische Kunst des Papierfaltens. Man braucht nur ein quadratisches Blatt und keine Hilfsmittel, alles entsteht durch Falten. [[sporig 1]] Im Lehrplan 2026 ist sie ein Beispiel für historische und interkulturelle Anknüpfung. [[lpwe26 10]]
 
  Faltarbeiten fördern Genauigkeit, Raumvorstellung und die Mathematik (Symmetrie, Flächen halbieren). [[ohne Beleg]]
 
@@ -71,15 +71,15 @@ Fotokarton einmal längs und einmal quer zur Laufrichtung falten: Welche Falte w
 - **Fordern:** Fröbelstern, Faltschachtel mit Deckel, eigene Anleitung.
 
 ## Wortschatz
-- falten: Papier umlegen, sodass Kante auf Kante oder Ecke auf Ecke liegt [[ohne Beleg]]
-- falzen: die Faltkante scharf nachziehen, z. B. mit dem Falzbein [[swk 41]]
+- falten: Papier umlegen und knicken [[ohne Beleg]]
+- falzen: eine Knickkante mit einem Werkzeug erzeugen, z. B. mit dem Falzbein [[frfalz 1]]
 - rillen: bei Karton die Faltlinie mit dem Falzbein entlang eines Lineals eindrücken, damit der Karton genau und ohne Bruch knickt (vorrillen) [[ohne Beleg]]
-- das Falzbein: flacher Stab aus Knochen, Kunststoff oder Holz mit abgerundeter Spitze zum Rillen und Falzen [[ohne Beleg]]
+- das Falzbein: Werkzeug, mit dem man Faltkanten scharf macht [[swk 41]]
 - die Laufrichtung: Die Faltlinie liegt bei Karton möglichst in Laufrichtung [[ohne Beleg]]
-- die Talfalte: der Knick liegt unten wie ein Tal; in Anleitungen gestrichelt gezeichnet [[ohne Beleg]]
-- die Bergfalte: der Knick zeigt nach oben wie ein Bergrücken; in Anleitungen mit Strich-Punkt gezeichnet [[ohne Beleg]]
+- die Talfalte: der Knick liegt unten wie ein Tal [[bsm20 1]]
+- die Bergfalte: der Knick zeigt nach oben wie ein Bergrücken [[bsm20 1]]
 - die Grundfaltform: einfache Form, mit der viele Faltarbeiten beginnen [[ohne Beleg]]
 - die Buchfaltung: Grundform; das Blatt wird halbiert zum Rechteck [[ohne Beleg]]
 - die Schrankfaltung: Grundform; beide Seiten werden zur Mitte gefaltet [[ohne Beleg]]
 - die Drachenform: Grundform; zwei Kanten werden zur Diagonale gefaltet [[ohne Beleg]]
-- das Origami: japanische Kunst, aus einem quadratischen Blatt ohne Schneiden und Kleben Figuren zu falten [[ohne Beleg]]
+- das Origami: japanische Kunst, aus einem quadratischen Blatt nur durch Falten Figuren zu machen [[sporig 1]]
