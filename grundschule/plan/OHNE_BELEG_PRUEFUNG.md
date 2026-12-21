@@ -2409,3 +2409,21 @@ Moritz hat die Dateien hochgeladen. Vollständig im Text nachgesehen und auf gen
 **Im Leser der App:** `wodz`, `hesist`, `ubatw`, `moelmg`, `moelkg`, `moelsw` liegen jetzt als Lesefassung im Dateien-Repo.
 
 Stand über alle Sachinfos: 5546 Belege, 241 Marken.
+
+## Linkprüfung (21.12.2026)
+
+Neun weitere PDFs liegen im Datei-Repo und öffnen im eingebauten Leser: anlvoe, denkakt, bzgahalt, musham, lsamal, lsawill, lglkar, dlrmis, draeg23.
+
+Live im Browser geöffnet: fast alle PDFs außerhalb von dzlm.de (ca. 170), dazu Stichproben. **Nicht geprüft:** ca. 185 PDFs auf dzlm.de (Stichprobe von 9 in Ordnung), 3 PDFs auf shop.bioeg.de, ca. 430 Webseiten. Dafür: `python3 tools/links_pruefen.py` am eigenen Rechner.
+
+Unklar (Sperre oder keine Antwort, nicht als tot gewertet): shop.duden.de (2), verwaltungsportal.hessen.de, zobodat.at, bmv.de Verkehrs-ABC, dlr.de ErdeMond_07 und UnserSonnensystem_08, ptb.de mst06, kinderundjugendmedien.de.
+
+| Tote Quelle | Ersatz |
+|---|---|
+| selter04, dmkt77, dmkt88, kmbwte, lio | gleiche Quelle, neue Adresse; kmbwte jetzt seitengenau (S. 1–3 am Original gelesen) |
+| nlpgez | Faltblatt „Phänomen Gezeiten“ (Ausgabe 2025) |
+| nabbr | lnvbr, S. 10–11. Alt: „Blütenschicht: Schmetterlinge, Wildbienen, Schwebfliegen, Käfer, Honigbienen“ – Honigbienen stehen dort nicht, dafür Hummeln |
+| nabbox | anlsch |
+| lbsmae | lhmae |
+| lbsvor | lhvor, lfbbes. Alt: „richtige Reihenfolge mit Wörtern wie zuerst, dann, danach, anschließend“; „keine Gefühle, keine eigene Meinung“ |
+| lbslyr | lhged, lhrhy. Alt: „meist kurz … sagt viel mit wenigen Worten“; „Rhythmus: entsteht aus Betonung, Tempo und Pausen“ |
