@@ -2366,3 +2366,24 @@ Kleinere Schriften: Kartenlesen (LVermGeo Rheinland-Pfalz, LGL Baden-Württember
 - Hessen: Weltnaturerbe „alte“ Buchenwälder → Buchenwälder.
 
 Stand über alle Sachinfos: 5462 Belege, 272 Marken.
+
+### Elfte Runde (21.12.2026): Zitate der zehnten Runde am Original, dazu Sachsen-Anhalt, Skelett, Vögel, Ort, Erfindungen
+
+**Am Volltext geprüft (PDFs von Moritz):** `moelsw`, `moelkg`, `moelmg`, `hesist`, `ubatw`, `wodz`. 37 Seitenlinks auf Zielseite und Inhalt geprüft. Namen, Titel, Umfang und Seitenversatz nachgetragen (`moelkg` +2; `moelmg` und `hesist` mit `seitenkarte`, weil Leerblätter bzw. Doppelseiten).
+**Berichtigt:** Wasserhärte S. 6 → S. 8, 50. Offene Punkte der zehnten Runde sind damit erledigt.
+**Entfallen:** `suplu`, `msluft`, `skfluft` – die Aussagen zur Luft trägt jetzt allein `wodz` (S. 10, 33–34).
+
+**Neue Quellen (nur über Textauszüge der Suche bzw. des Abrufs geprüft):** `anlvoe`, `bwvog`, `bzgahalt`, `gvske`, `gvgel`, `gvmus`, `lsalk`, `lsawill`, `denkakt`, `draeg21`, `iflort`, `nileben`, `musham`, `goeerf`, `goetel`, `bpbhw`, `bpbind`. Bei `lsalk` ist die Umrechnung auf PDF-Doppelseiten angenommen, bei `denkakt`, `draeg21`, `musham` der Versatz 0 – am Original nachsehen.
+
+**Geändert bzw. gestrichen (alter Wortlaut):**
+- Skelett: Ranzen „höchstens ca. 10 bis 12 %“ → 10 % (BZgA). Drehgelenk „(Hals)“ → zwischen Elle und Speiche. Oberschenkelknochen „der längste und stärkste“ → der größte. Wortschatz Knochen: „ein Erwachsener hat etwa 210“ (steht weiter in der Sachinfo).
+- Hebel: „Gebt mir einen festen Punkt, und ich hebe die Welt aus den Angeln.“ → Archimedes und die schweren Steine.
+- Magnetismus: „Gold oder Silber“; „durch Papier, Holz, Glas, Wasser …“; Türschließer.
+- Luft: aufgeblasener Ballon auf der Balkenwaage → Fußball leer und aufgepumpt; „Drachen“; Rauchen als Ursache (Wortschatz).
+- Kompass: „flach halten“, „Kompassdose drehen, bis N oben ist“ (Sachinfo).
+- Schwimmen: „Kork“, „Stein oder Glas“ als Beispiele; Wortschatz „Ein als Boot geformter Knetklumpen …“.
+- Vögel: „Insektensterben“ als Ursache (Sachinfo), „ohne Salz, sauber“ beim Winterfutter; „Vögel leben fast überall: Wald, Garten, Stadt, Gewässer“.
+- Früher und heute: „spielten gemeinsam auf der Straße“, „Kreisel“. Ortsgeschichte: Endung „-rode“; „Erhalten ist oft teuer, aber wertvoll“; „z. B. an Verfolgte der NS-Zeit“ (Sachinfo).
+- Sachsen-Anhalt: „Weizen“; „Auenwälder an der Elbe“. Berufe: Handwerk und Industrie neu erklärt.
+
+Stand über alle Sachinfos: 5544 Belege, 241 Marken.
