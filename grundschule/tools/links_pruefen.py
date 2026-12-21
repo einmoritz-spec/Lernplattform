@@ -5,7 +5,7 @@
   python3 tools/links_pruefen.py pikas nabu   nur Adressen, die eines der Wörter enthalten
 
 Bericht: links_bericht.txt (nicht einchecken). Rückgabewert 1, wenn Links tot sind."""
-import collections, json, os, re, ssl, sys, time, urllib.error, urllib.request
+import collections, http.client, json, os, re, ssl, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from threading import Lock
 from urllib.parse import quote, urlsplit
@@ -32,6 +32,8 @@ def pruefen(u):
             try:
                 with urllib.request.urlopen(urllib.request.Request(ziel, headers=KOPF), timeout=30) as r:
                     art = r.headers.get("Content-Type", ""); text = r.read(60000)
+                    if urlsplit(r.url).path in ("", "/") and urlsplit(ziel).path not in ("", "/") and not urlsplit(r.url).query:
+                        return "ansehen", "leitet auf die Startseite um: " + r.url[:90]
                     if "html" in art:
                         titel = re.search(rb"<title[^>]*>(.*?)</title>", text, re.S | re.I)
                         h1 = re.search(rb"<h1[^>]*>(.*?)</h1>", text, re.S | re.I)
@@ -42,7 +44,7 @@ def pruefen(u):
             except urllib.error.HTTPError as e:
                 if e.code in (404, 410): return "tot", f"HTTP {e.code}"
                 if e.code < 500 or versuch == 2: return "ansehen", f"HTTP {e.code}"
-            except (urllib.error.URLError, ssl.SSLError, OSError, ValueError) as e:
+            except (urllib.error.URLError, ssl.SSLError, OSError, ValueError, http.client.HTTPException) as e:
                 if versuch == 2: return "ansehen", str(getattr(e, "reason", e))[:90]
             time.sleep(2)
 
@@ -50,7 +52,7 @@ def main():
     orte = adressen(); woerter = [w.lower() for w in sys.argv[1:]]
     liste = sorted(u for u in orte if not woerter or any(w in u.lower() for w in woerter))
     erg = {}
-    with ThreadPoolExecutor(16) as pool:
+    with ThreadPoolExecutor(64) as pool:
         for n, (u, e) in enumerate(zip(liste, pool.map(pruefen, liste)), 1):
             erg[u] = e; print(f"\r{n}/{len(liste)}", end="", flush=True)
     zeilen = []
