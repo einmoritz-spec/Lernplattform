@@ -41,6 +41,25 @@ async function speichereSofort(d) {
   d.geaendert = Date.now();
   if (db) await tx("readwrite", s => s.put(d)).catch(() => {});
   else lsSet("abNotfall", docs);
+  if (window.AB?.layout) vorschauBald(d);
+}
+/* ---------- Vorschau der ersten Seite (für die Startseite): eigene Datenbank „gsp-vorschau“, reiner Zwischenspeicher –
+   nicht in Sicherung und Abgleich (gemeinsam/sicherung.js kennt sie nicht), wird jederzeit neu erzeugt.
+   Erzeugt wird nach dem Speichern, wenn der Editor ohnehin geladen ist; fehlt eine, erzeugt die Startseite sie im Leerlauf. */
+let vdb = null;
+const vOeffnen = () => vdb ||= new Promise(ok => { try { const r = indexedDB.open("gsp-vorschau", 1); r.onupgradeneeded = () => r.result.createObjectStore("seite1", { keyPath: "id" }); r.onsuccess = () => ok(r.result); r.onerror = () => ok(null); } catch { ok(null); } });
+const vTx = async (modus, fn) => { const v = await vOeffnen(); if (!v) return null; return new Promise(ok => { const t = v.transaction("seite1", modus), r = fn(t.objectStore("seite1")); t.oncomplete = () => ok(r?.result ?? null); t.onerror = t.onabort = () => ok(null); }); };
+function vorschauSvg(d) {
+  try { const L = AB.layout(d, { loes: false }); return L.seiten.length ? AB.seiteSvg(L, L.seiten[0], d, { id: "sv" + d.id.replace(/\W/g, "") }) : ""; } catch (e) { console.warn(e); return ""; }
+}
+const vWarte = new Map();
+function vorschauBald(d) {
+  clearTimeout(vWarte.get(d.id));
+  vWarte.set(d.id, setTimeout(() => { vWarte.delete(d.id); const los = () => { if (docs.includes(d)) vorschauMerken(d); }; window.requestIdleCallback ? requestIdleCallback(los, { timeout: 4000 }) : los(); }, 1500));
+}
+async function vorschauMerken(d) {
+  const svg = vorschauSvg(d), v = { id: d.id, k: d.geaendert || 0, svg };
+  await vTx("readwrite", s => s.put(v)); return v;
 }
 function speichere(d) {
   clearTimeout(warte.get(d.id));
@@ -67,8 +86,13 @@ return {
     docs.push(d); docs.sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
     if (db) await tx("readwrite", s => s.put(d)).catch(() => {}); else lsSet("abNotfall", docs);
   },
+  /* Vorschau der ersten Seite: { k: Stand (geaendert), svg } oder null */
+  vorschau: id => vTx("readonly", s => s.get(id)),
+  /* neu erzeugen (braucht den Blatt-Kern: Portal.blattKern()) */
+  vorschauErzeugen: d => window.AB?.layout ? vorschauMerken(d) : Promise.resolve(null),
   async loesche(id) {
     docs = docs.filter(d => d.id !== id);
+    vTx("readwrite", s => s.delete(id));
     if (db) await tx("readwrite", s => s.delete(id)).catch(() => {}); else lsSet("abNotfall", docs);
     if (!docs.length) await this.neu();
     if (aktuellId === id) this.setze(docs[docs.length - 1].id);

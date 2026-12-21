@@ -27,7 +27,7 @@
   const liste_ = k => { const v = lsGet(k, []); return Array.isArray(v) ? v : []; };
   let Z = [...liste_(LS).filter(n => !n.fest), ...liste_(LS_FEST)];
   let speicherT = 0;
-  const speichern = (sofort) => { clearTimeout(speicherT); const f = () => { lsSet(LS, Z.filter(n => !n.fest)); lsSet(LS_FEST, Z.filter(n => n.fest)); zaehler(); }; sofort ? f() : (speicherT = setTimeout(f, 250)); };
+  const speichern = (sofort) => { clearTimeout(speicherT); const f = () => { lsSet(LS, Z.filter(n => !n.fest)); lsSet(LS_FEST, Z.filter(n => n.fest)); zaehler(); window.dispatchEvent(new Event("zettel-neu")); }; sofort ? f() : (speicherT = setTimeout(f, 250)); };
   /* angeheftete Zettel aus anderen Tabs/Fächern übernehmen */
   const festNeu = () => { Z = [...Z.filter(n => !n.fest), ...liste_(LS_FEST)]; zeichne(); zaehler(); seiteNeu(); };
   window.addEventListener("storage", e => { if (e.key === LS_FEST) festNeu(); });
@@ -781,6 +781,9 @@
   window.addEventListener("hashchange", ovZu);
   document.addEventListener("click", e => { if (e.target.closest?.("[data-zettel-liste]")) { e.preventDefault(); setTimeout(sammlung); } });
 
-  window.Zettel = { seite, sammlung, zaehler, neu, start: setzenAn, anzahl: () => Z.length, ICON: IC_ZETTEL, LISTE: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>' };
+  /* für das Startseiten-Widget (grundschule/js/start.js): Liste, Ansicht, Abhaken, Hinspringen; Änderungen melden „zettel-neu“ */
+  window.Zettel = { seite, sammlung, zaehler, neu, start: setzenAn, anzahl: () => Z.length,
+    alle: () => Z.slice(), farbe: n => FARBEN[n.c || 0], ansicht: n => ansichtHtml(n.t, true),
+    abhaken: (id, i) => { const n = Z.find(x => x.id === id); if (n) abhaken(n, i); }, springe: id => springe(Z.find(x => x.id === id)), ICON: IC_ZETTEL, LISTE: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>' };
   zaehler(); bald(600);
 })();

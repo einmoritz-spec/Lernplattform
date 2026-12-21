@@ -425,10 +425,13 @@ async function zeige(a, teil) {
     const n = ABSpeicher.leer("Arbeitsblatt " + (ABSpeicher.liste().length + 1)); klasseVorschlagen(n, true);
     const d = await ABSpeicher.neu(n); wahl = null; history.replaceState(null, "", "#/arbeitsblatt/" + d.id); teil = [d.id];
   }
+  /* von der Startseite: „#/arbeitsblatt/bausteine“ öffnet das aktuelle Blatt mit dem Baustein-Browser, „#/arbeitsblatt/<id>/drucken“ das Blatt mit „Drucken“ */
+  let browserNach = false;
+  if (teil?.[0] === "bausteine") { browserNach = true; teil = [ABSpeicher.aktuell()?.id]; history.replaceState(null, "", "#/arbeitsblatt/" + teil[0]); }
   if (teil?.[0] === "alle") dateiSeite = "blaetter";
   else if (teil?.[0] === "neu") dateiSeite = "neu";
   else if (teil?.[0] === "teilen" && teil[1]) { await teilenOeffnen(teil[1]); geteilt = true; }
-  else if (teil?.[0] && ABSpeicher.holen(teil[0])) ABSpeicher.setze(teil[0]);
+  else if (teil?.[0] && ABSpeicher.holen(teil[0])) { ABSpeicher.setze(teil[0]); if (teil[1] === "drucken") { dateiSeite = "drucken"; history.replaceState(null, "", "#/arbeitsblatt/" + teil[0]); } }
   doc = ABSpeicher.aktuell();
   migrieren(doc);
   try { await AB.sprachenBereit(doc); } catch (err) { console.error(err); }
@@ -457,6 +460,7 @@ async function zeige(a, teil) {
   binden();
   if (window.ResizeObserver) new ResizeObserver(() => a4Knopf()).observe($("#abMitte"));
   if (dateiSeite) dateiZeigen(dateiSeite);
+  if (browserNach) setTimeout(bausteinBrowser);
   if (planerNach && planerNach.doc === doc.id) { const p = planerNach; planerNach = null; const b = doc.bs.find(x => x.typ === p.typ); if (b) setTimeout(() => planerOeffnen(b.id, p.ansicht)); }
 }
 let planerNach = null;

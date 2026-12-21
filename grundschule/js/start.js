@@ -1,6 +1,6 @@
 /* Startseite: ohne Widgets Datum, Suche und Fächer als Symbole mittig; mit Widgets das Raster und die Fächer als schwebende Leiste unten.
    Widgets: Kalender (Woche, Monat, Agenda), Als Nächstes, Weiterarbeiten, Gerade dran, Zu erledigen, Idee für zwischendurch,
-   Bis zu den Ferien, Arbeitsblätter, Merkliste. Größe S/M/L (4/8/12 Spalten), Reihenfolge per Ziehen, Einstellungen je Widget
+   Bis zu den Ferien, Arbeitsblätter (Stapel), Zettel, Schnellstart, Merkliste. Größe S/M/L (4/8/12 Spalten), Reihenfolge per Ziehen, Einstellungen je Widget
    (z. B. Kalender-Ansicht) werden gemerkt: localStorage „gsp.start“. Daten aus Stunden- und Jahresplanung (js/planung*.js, jahr.js). */
 (() => {
   const LS = "gsp.start";
@@ -17,7 +17,8 @@
     weg: ic("M6 6l12 12M18 6L6 18"), mehr: ic('<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>'),
     merk: ic("M6 3h12v18l-6-4-6 4z"), ordner: ic("M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"),
     tafel: ic('<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20l4-4 4 4M7 9h6M7 12h4"/>'),
-    liste: ic("M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"), bild: ic('<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15c3-3 5.5-3.5 8-1.5s5 1.5 10-3"/>'), stern: ic("M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"),
+    liste: ic("M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"), zettel: ic('<path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/>'), blitz: ic("M13 3L5 13.5h6L10 21l8-10.5h-6z"),
+    druck: ic('<path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/>'), stift: ic("M4 20h4L19 9l-4-4L4 16zM14 6l4 4"), bild: ic('<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15c3-3 5.5-3.5 8-1.5s5 1.5 10-3"/>'), stern: ic("M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"),
   };
   const FN = { mathe: "Mathe", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
   const WT = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"], WT_L = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
@@ -55,7 +56,9 @@
     todo: { name: "Zu erledigen", klein: "Reflexionen, ungeplante Stunden", icon: IC.haken, std: "S", planung: true, zeichne: todo },
     idee: { name: "Idee für zwischendurch", klein: "aus dem Klassenleben", icon: IC.wuerfel, std: "S", zeichne: idee },
     ferien: { name: "Bis zu den Ferien", klein: "Schultage bis zu den nächsten Ferien", icon: IC.sonne, std: "S", planung: true, zeichne: ferien },
-    blaetter: { name: "Arbeitsblätter", klein: "neues Blatt, zuletzt bearbeitet", icon: IC.ordner, std: "S", zeichne: blaetter },
+    blaetter: { name: "Arbeitsblätter", klein: "zuletzt bearbeitet, als Stapel", icon: IC.ordner, std: "S", zeichne: blaetter },
+    zettel: { name: "Zettel", klein: "deine Zettel mit Herkunft", icon: IC.zettel, std: "S", zeichne: zettel },
+    schnell: { name: "Schnellstart", klein: "Blatt, Tafel, Stunde, Baustein", icon: IC.blitz, std: "S", zeichne: schnell },
     merk: { name: "Merkliste", klein: "gemerkte Themen", icon: IC.merk, std: "S", zeichne: merk },
   };
   const kopfW = (titel, rechts = "") => `<div class="stw-k"><h3>${titel}</h3>${rechts ? `<div class="stw-r">${rechts}</div>` : ""}</div>`;
@@ -255,12 +258,97 @@
     box.innerHTML = kopfW("Bis zu den Ferien") + `<div class="stw-fer"><span class="n">${n}</span><span><b>${n === 1 ? "Schultag" : "Schultage"}</b><small>${esc(f[2])} ab ${WT[datum(f[0]).getDay()]} ${kurz(f[0])}</small></span></div>`;
   }
 
-  /* Arbeitsblätter */
+  /* Arbeitsblätter: die zuletzt bearbeiteten als Stapel mit echter Vorschau der ersten Seite; blättern mit Pfeilen oder Wischen.
+     M/L: daneben alle als kleine Blätter zum Auswählen. Vorschauen kommen aus ABSpeicher.vorschau (eigene Datenbank);
+     fehlt eine oder ist sie veraltet, wird sie im Leerlauf mit dem Blatt-Kern erzeugt. */
+  const vsCache = new Map(); // id → { k, svg }
+  const vorStd = t => { const m = Math.max(0, Math.round((Date.now() - t) / 6e4)); if (m < 1) return "gerade eben"; if (m < 60) return `vor ${m} Min.`; const h = Math.round(m / 60); if (h < 24) return `vor ${h} Std.`; const d = Math.round(h / 24); return d === 1 ? "gestern" : d < 31 ? `vor ${d} Tagen` : kurz(iso(new Date(t))); };
+  const blattZeit = d => d.geoeffnet || d.geaendert || 0;
+  async function vorschauenFuellen(box, docs) {
+    const fehlt = [];
+    const setze = (id, svg) => $$(`[data-vs="${id}"]`, box).forEach(x => { x.innerHTML = svg; x.classList.add("da"); });
+    for (const d of docs) {
+      let v = vsCache.get(d.id);
+      if (!v) { try { v = await ABSpeicher.vorschau(d.id); } catch { v = null; } if (v) vsCache.set(d.id, v); }
+      if (v?.svg) setze(d.id, v.svg);
+      if (!v || v.k !== (d.geaendert || 0)) fehlt.push(d);
+    }
+    if (!fehlt.length || !window.Portal?.blattKern) return;
+    const los = async () => {
+      try { await window.Portal.blattKern(); } catch { return; }
+      for (const d of fehlt) { if (!box.isConnected) return; const v = await ABSpeicher.vorschauErzeugen(d); if (v) { vsCache.set(d.id, v); setze(d.id, v.svg); } await new Promise(r => setTimeout(r, 30)); }
+    };
+    window.requestIdleCallback ? requestIdleCallback(los, { timeout: 3000 }) : setTimeout(los, 600);
+  }
   async function blaetter(box, w) {
-    const docs = (window.ABSpeicher?.liste() || []).filter(d => d.bs?.length).sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, w.g === "S" ? 2 : 4);
-    box.innerHTML = kopfW("Arbeitsblätter") + `<div class="stw-ab"><a href="#/arbeitsblatt/neu/leer" class="stw-ab-bild"><img src="bilder/start-arbeitsblatt.svg" alt=""></a>
-      <div class="stw-kn"><a class="stw-b h" href="#/arbeitsblatt/neu/leer">${IC.plus}Neues Blatt</a><a class="stw-b" href="#/arbeitsblatt/alle">Meine Blätter</a></div></div>
-      ${docs.length ? `<div class="stw-li">${docs.map(d => `<a href="#/arbeitsblatt/${d.id}" style="--f:var(--akzent)"><span class="stw-ic">${IC.blatt}</span><span><b>${esc(d.name || "Arbeitsblatt")}</b><small>${d.bs.length} ${d.bs.length === 1 ? "Aufgabe" : "Aufgaben"}</small></span></a>`).join("")}</div>` : ""}`;
+    try { await ABSpeicher.init(); } catch { }
+    const g = w.g || "S", docs = (window.ABSpeicher?.liste() || []).filter(d => d.bs?.length).sort((a, b) => blattZeit(b) - blattZeit(a)).slice(0, g === "S" ? 5 : g === "M" ? 10 : 14);
+    const kopf = kopfW("Arbeitsblätter", `<a class="stw-p" href="#/arbeitsblatt/neu/leer" data-tip="Neues Blatt" aria-label="Neues Blatt">${IC.plus}</a><a class="stw-mehr" href="#/arbeitsblatt/alle">Alle${IC.rechts}</a>`);
+    if (!docs.length) { box.innerHTML = kopf + `<a class="stw-sp-neu" href="#/arbeitsblatt/neu/leer"><span class="stw-sp-papier leer">${IC.plus}</span><b>Neues Blatt</b></a>`; return; }
+    const n = docs.length;
+    let cur = Math.min(sitzung.blatt || 0, n - 1);
+    const leer = d => `<span class="stw-sp-ph"><b>${esc(d.name || "Arbeitsblatt")}</b><i></i><i></i><i class="k"></i><i></i><i class="k"></i></span>`;
+    const papier = (d, cls = "") => `<span class="stw-sp-papier ${cls}" data-vs="${d.id}">${leer(d)}</span>`;
+    box.innerHTML = kopf + `<div class="stw-sp">
+      <div class="stw-sp-links">
+        <div class="stw-sp-fl" tabindex="0" aria-label="Arbeitsblätter, mit Pfeiltasten blättern">${docs.map((d, i) => `<a class="stw-sp-blatt" data-i="${i}" href="#/arbeitsblatt/${d.id}" draggable="false">${papier(d)}</a>`).join("")}
+          ${n > 1 ? `<button class="stw-sp-pf l" data-sp="-1" aria-label="Vorheriges Blatt">${IC.links}</button><button class="stw-sp-pf r" data-sp="1" aria-label="Nächstes Blatt">${IC.rechts}</button>` : ""}</div>
+        <div class="stw-sp-t"><b></b><small></small></div>
+        ${n > 1 ? `<div class="stw-sp-pkt">${docs.map((d, i) => `<button data-wahl="${i}" aria-label="${esc(d.name || "Arbeitsblatt")}"></button>`).join("")}</div>` : ""}
+        <div class="stw-kn stw-sp-kn"><a class="stw-b h" data-weiter>${IC.stift}Weiter</a><a class="stw-b" data-drucken>${IC.druck}Drucken</a></div>
+      </div>
+      ${g !== "S" ? `<div class="stw-sp-alle">${docs.map((d, i) => `<button class="stw-sp-mini" data-wahl="${i}">${papier(d, "kopf")}<b>${esc(d.name || "Arbeitsblatt")}</b><small>${esc(vorStd(blattZeit(d)))}</small></button>`).join("")}</div>` : ""}
+    </div>`;
+    const stellen = () => {
+      sitzung.blatt = cur; const d = docs[cur];
+      $$(".stw-sp-blatt", box).forEach(a => { const p = (+a.dataset.i - cur + n) % n; a.dataset.pos = p < 3 ? (p === 2 && n === 2 ? 1 : p) : 3; a.tabIndex = p ? -1 : 0; });
+      $(".stw-sp-t b", box).textContent = d.name || "Arbeitsblatt";
+      $(".stw-sp-t small", box).textContent = [vorStd(blattZeit(d)), d.s?.klasse ? "Kl. " + d.s.klasse : ""].filter(Boolean).join(" · ");
+      $$("[data-wahl]", box).forEach(b => b.classList.toggle("an", +b.dataset.wahl === cur));
+      $("[data-weiter]", box).href = "#/arbeitsblatt/" + d.id; $("[data-drucken]", box).href = "#/arbeitsblatt/" + d.id + "/drucken";
+    };
+    const geh = x => { cur = (cur + x + n) % n; stellen(); };
+    stellen();
+    box.onclick = e => {
+      const sp = e.target.closest("[data-sp]"); if (sp) { e.preventDefault(); return geh(+sp.dataset.sp); }
+      const wa = e.target.closest("[data-wahl]"); if (wa) { cur = +wa.dataset.wahl; return stellen(); }
+      const bl = e.target.closest(".stw-sp-blatt"); if (bl && bl.dataset.pos !== "0") { e.preventDefault(); cur = +bl.dataset.i; stellen(); }
+    };
+    const fl = $(".stw-sp-fl", box);
+    fl.onkeydown = e => { if (e.key === "ArrowRight") { e.preventDefault(); geh(1); } if (e.key === "ArrowLeft") { e.preventDefault(); geh(-1); } };
+    /* Wischen (Touch und Stift); ein Wisch öffnet das Blatt nicht */
+    let x0 = null, gewischt = false;
+    fl.onpointerdown = e => { if (e.pointerType === "mouse") return; x0 = e.clientX; gewischt = false; };
+    fl.onpointerup = e => { if (x0 == null) return; const dx = e.clientX - x0; x0 = null; if (Math.abs(dx) > 36 && n > 1) { gewischt = true; geh(dx < 0 ? 1 : -1); } };
+    fl.onpointercancel = () => { x0 = null; };
+    fl.addEventListener("click", e => { if (gewischt) { e.preventDefault(); e.stopPropagation(); gewischt = false; } }, true);
+    vorschauenFuellen(box, docs);
+  }
+
+  /* Zettel: die zuletzt geklebten, Kästchen abhakbar, Klick springt zur Stelle */
+  async function zettel(box, w) {
+    const Zt = window.Zettel, g = w.g || "S";
+    const l = Zt?.alle ? Zt.alle().sort((a, b) => (b.at || 0) - (a.at || 0)) : [];
+    const n = g === "S" ? 4 : g === "M" ? 6 : 8;
+    box.innerHTML = kopfW("Zettel", l.length ? `<a class="stw-mehr" href="#/zettel">Alle ${l.length}${IC.rechts}</a>` : "")
+      + (l.length ? `<div class="stw-zt">${l.slice(0, n).map(z => `<div class="stw-zk" data-zid="${esc(z.id)}" role="link" tabindex="0"><div class="stw-zk-b" style="--c:${Zt.farbe(z)}"><div class="stw-zk-t">${(z.t || "").trim() ? Zt.ansicht(z) : "<i>leer</i>"}</div></div><small>${esc(z.fest ? "in allen Fächern" : z.wo?.d || z.wo?.g || "")}</small></div>`).join("")}</div>`
+        : `<div class="stw-hin">Noch keine Zettel</div>`);
+    $$(".stw-zk-t", box).forEach(t => t.classList.toggle("lang", t.scrollHeight > t.clientHeight + 1));
+    box.onclick = e => {
+      const cb = e.target.closest(".zt-cb[data-l]"), k = e.target.closest("[data-zid]"); if (!k) return;
+      if (cb) { e.stopPropagation(); Zt.abhaken(k.dataset.zid, +cb.dataset.l); return; }
+      Zt.springe(k.dataset.zid);
+    };
+    box.onkeydown = e => { const k = e.target.closest?.("[data-zid]"); if (k && e.key === "Enter") Zt.springe(k.dataset.zid); };
+  }
+  { let t = 0; addEventListener("zettel-neu", () => { clearTimeout(t); t = setTimeout(() => { if (!el?.isConnected || bearbeiten) return; $$('.stw[data-id="zettel"]', el).forEach(s => { const w = S.w.filter(x => W[x.id])[+s.dataset.i]; if (w) zettel($(".stw-in", s), w); }); }, 250); }); }
+
+  /* Schnellstart */
+  async function schnell(box, w) {
+    const k = (href, f, icon, name, extra = "") => `<a class="stw-sch" ${href ? `href="${href}"` : `role="button" tabindex="0"`} ${extra} style="--f:var(--${f})"><span class="stw-sch-ic">${icon}</span><b>${name}</b></a>`;
+    box.innerHTML = kopfW("Schnellstart") + `<div class="stw-schn">${k("#/arbeitsblatt/neu/leer", "akzent", IC.blatt, "Neues Blatt")}${k("", "sachunterricht", IC.tafel, "Tafel öffnen", "data-tafel")}${k("#/gestalten/planung", "mathe", IC.kal, "Stunde planen")}${k("#/arbeitsblatt/bausteine", "deutsch", IC.such, "Baustein suchen")}</div>`;
+    box.onclick = e => { if (e.target.closest("[data-tafel]")) document.querySelector("#kKlasse")?.click(); };
+    box.onkeydown = e => { if (e.key === "Enter" && e.target.closest?.("[data-tafel]")) document.querySelector("#kKlasse")?.click(); };
   }
 
   /* Merkliste */
