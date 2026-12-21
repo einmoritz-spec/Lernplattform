@@ -5079,6 +5079,7 @@ function tasten(e) {
   const strg = e.ctrlKey || e.metaKey;
   if (strg && e.key.toLowerCase() === "p") { e.preventDefault(); e.stopImmediatePropagation(); drucken("blatt"); return; }
   if (geteilt) return;
+  if (dateiSeite === "blaetter" && blaetterTaste?.(e)) { e.preventDefault(); e.stopImmediatePropagation(); return; }
   if (dateiSeite) { if (e.key === "Escape" && !imFeld) { e.preventDefault(); e.stopImmediatePropagation(); dateiZu(); } return; }
   if (strg && !imFeld && (e.key.toLowerCase() === "z" && !e.shiftKey)) { e.preventDefault(); e.stopImmediatePropagation(); rueck(); return; }
   if (strg && !imFeld && (e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey))) { e.preventDefault(); e.stopImmediatePropagation(); vor(); return; }
@@ -5182,12 +5183,13 @@ function dateiZeigen(seite) {
   else if (seite === "export" || seite === "drucken") ausgabeIn(inh, seite);
 }
 function dateiZu() {
-  dateiSeite = null;
+  dateiSeite = null; bAuswahl.clear();
   const box = $("#abDatei"); if (box) { box.hidden = true; box.innerHTML = ""; }
   if (/^#\/arbeitsblatt\/(alle|neu)/.test(location.hash)) { history.replaceState(null, "", "#/arbeitsblatt/" + doc.id); doc.geoeffnet = Date.now(); ABSpeicher.speichere(doc); }
   baueKopf(); zeigeEig(); planeRender();
 }
 const bAuswahl = new Set();
+let blaetterTaste = null; // Tasten in „Meine Blätter“ (Strg+A, Entf, Esc)
 let bAnsicht = lsGet("abAlle", { sort: "geaendert", klasse: "", fach: "", q: "" });
 function browserIn(h) {
   const docs = ABSpeicher.liste();
@@ -5210,6 +5212,7 @@ function browserIn(h) {
     const gruppen = new Map(); for (const d of ds) { const o = (d.s.ordner || "").trim(); if (!gruppen.has(o)) gruppen.set(o, []); gruppen.get(o).push(d); }
     const namen = [...gruppen.keys()].sort((a, b) => !a ? 1 : !b ? -1 : a.localeCompare(b, "de"));
     reihe = namen.flatMap(n => gruppen.get(n).map(d => d.id));
+    for (const id of bAuswahl) if (!reihe.includes(id)) bAuswahl.delete(id); // Ausgefiltertes ist nicht mehr markiert
     const karte = d => { const f = fachVon(d); return `<div class="ab-karte ${d.id === doc.id ? "offen" : ""} ${bAuswahl.has(d.id) ? "gewaehlt" : ""}" data-id="${d.id}"><div class="ab-karte-bild" data-vorschau="${d.id}"></div>
       <div class="ab-karte-text"><b>${esc(d.name || "Arbeitsblatt")}</b><span>${[AB.planGruppeDoc?.(d)?.text || (d.s.klasse ? "Klasse " + (d.s.bereich || d.s.klasse) + (d.s.hj ? ", " + d.s.hj + ". Hj" : "") : ""), FACH[f] || (f === "gemischt" ? "Gemischt" : ""), datum(d.geaendert)].filter(Boolean).map(esc).join(" · ")}</span></div>
       <div class="ab-karte-wz"><button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button></div></div>`; };
@@ -5220,28 +5223,40 @@ function browserIn(h) {
     $$("[data-vorschau]", h).forEach(el => io.observe(el));
     auswahlLeiste();
   };
-  /* Mehrfachauswahl wie im Explorer: Strg/⌘ einzeln, Umschalt einen Bereich */
+  /* Mehrfachauswahl wie im Explorer: Strg/⌘ einzeln, Umschalt einen Bereich, Strg+A alle */
   let reihe = [], anker = null;
+  const markiere = () => { $$(".ab-karte[data-id]", h).forEach(x => x.classList.toggle("gewaehlt", bAuswahl.has(x.dataset.id))); auswahlLeiste(); };
+  const wahlAktion = async w => {
+    if (w === "zu") { bAuswahl.clear(); markiere(); return; }
+    const ids = reihe.filter(id => bAuswahl.has(id));
+    if (w === "weg") {
+      if (!confirm(`${ids.length === 1 ? "Das Blatt" : ids.length + " Blätter"} wirklich löschen? Das lässt sich nicht rückgängig machen.`)) return;
+      const war = ids.includes(doc.id); for (const id of ids) await ABSpeicher.loesche(id); bAuswahl.clear();
+      if (war) location.hash = "#/arbeitsblatt/alle/" + Date.now(); else browserIn(h); return;
+    }
+    if (w === "kopie") { for (const id of ids) { const d = ABSpeicher.holen(id); if (!d) continue; const n = JSON.parse(JSON.stringify(d)); n.name = (d.name || "Arbeitsblatt") + " (Kopie)"; await ABSpeicher.neu(n); } ABSpeicher.setze(doc.id); bAuswahl.clear(); browserIn(h); }
+  };
   const auswahlLeiste = () => {
     let l = $("#abAlleWahl");
     if (!bAuswahl.size) { l?.remove(); return; }
     if (!l) { l = document.createElement("div"); l.id = "abAlleWahl"; l.className = "ab-alle-wahl"; h.appendChild(l); }
     l.innerHTML = `<b>${bAuswahl.size} ausgewählt</b><button data-w="kopie">${IC.kopie}<span>Duplizieren</span></button><button data-w="weg">${IC.muell}<span>Löschen</span></button><button data-w="zu" class="ab-ik klein" data-tip="Auswahl aufheben (Esc)">${IC.zu}</button>`;
-    l.onclick = async e => {
-      const w = e.target.closest("[data-w]")?.dataset.w; if (!w) return;
-      if (w === "zu") { bAuswahl.clear(); liste(); return; }
-      const ids = reihe.filter(id => bAuswahl.has(id));
-      if (w === "weg") {
-        if (!confirm(`${ids.length === 1 ? "Das Blatt" : ids.length + " Blätter"} wirklich löschen? Das lässt sich nicht rückgängig machen.`)) return;
-        const war = ids.includes(doc.id); for (const id of ids) await ABSpeicher.loesche(id); bAuswahl.clear();
-        if (war) location.hash = "#/arbeitsblatt/alle/" + Date.now(); else browserIn(h); return;
-      }
-      if (w === "kopie") { for (const id of ids) { const d = ABSpeicher.holen(id); if (!d) continue; const n = JSON.parse(JSON.stringify(d)); n.name = (d.name || "Arbeitsblatt") + " (Kopie)"; await ABSpeicher.neu(n); } ABSpeicher.setze(doc.id); bAuswahl.clear(); browserIn(h); }
-    };
+    l.onclick = e => { const w = e.target.closest("[data-w]")?.dataset.w; if (w) wahlAktion(w); };
+  };
+  blaetterTaste = e => {
+    if (e.target.matches?.("input, textarea, [contenteditable]") && !(e.target.id === "abAlleSuche" && !e.target.value)) return false; // beim Tippen gilt Strg+A dem Text
+    if ((e.ctrlKey || e.metaKey) && !e.altKey && e.key.toLowerCase() === "a") { reihe.forEach(id => bAuswahl.add(id)); markiere(); return true; }
+    if (!bAuswahl.size) return false;
+    if (e.key === "Escape") { wahlAktion("zu"); return true; }
+    if (e.key === "Delete") { if (!e.repeat) wahlAktion("weg"); return true; }
+    return false;
   };
   liste();
-  h.onkeydown = e => { if (e.key === "Escape" && bAuswahl.size) { e.stopPropagation(); bAuswahl.clear(); liste(); } };
   if (!h.hasAttribute("tabindex")) h.setAttribute("tabindex", "-1");
+  // Umschalt-/Strg-Klick darf keinen Text blau markieren
+  $("#abAlleListe").onmousedown = e => { if (e.shiftKey || e.ctrlKey || e.metaKey) e.preventDefault(); };
+  // Klick neben die Karten hebt die Markierung auf
+  h.onclick = e => { if (bAuswahl.size && !e.ctrlKey && !e.metaKey && !e.shiftKey && e.target.isConnected && !e.target.closest(".ab-karte, .ab-alle-wahl, .ab-alle-leiste")) wahlAktion("zu"); };
   const merke = () => lsSet("abAlle", bAnsicht);
   $("#abAlleSuche").oninput = e => { bAnsicht.q = e.target.value; merke(); liste(); };
   $("#abAlleSort").onchange = e => { bAnsicht.sort = e.target.value; merke(); liste(); };
@@ -5252,11 +5267,12 @@ function browserIn(h) {
     const d = ABSpeicher.holen(k.dataset.id), a = e.target.closest("[data-a]")?.dataset.a;
     if (!a && (e.ctrlKey || e.metaKey || e.shiftKey)) {
       e.preventDefault(); h.focus({ preventScroll: true });
-      if (e.shiftKey && anker && reihe.includes(anker)) { const i = reihe.indexOf(anker), j = reihe.indexOf(d.id); if (!(e.ctrlKey || e.metaKey)) bAuswahl.clear(); reihe.slice(Math.min(i, j), Math.max(i, j) + 1).forEach(id => bAuswahl.add(id)); }
+      if (e.shiftKey && !reihe.includes(anker)) anker = reihe[0];
+      if (e.shiftKey) { const i = reihe.indexOf(anker), j = reihe.indexOf(d.id); if (!(e.ctrlKey || e.metaKey)) bAuswahl.clear(); reihe.slice(Math.min(i, j), Math.max(i, j) + 1).forEach(id => bAuswahl.add(id)); }
       else { bAuswahl.has(d.id) ? bAuswahl.delete(d.id) : bAuswahl.add(d.id); anker = d.id; }
-      $$(".ab-karte[data-id]", h).forEach(x => x.classList.toggle("gewaehlt", bAuswahl.has(x.dataset.id))); auswahlLeiste(); return;
+      markiere(); return;
     }
-    if (!a && bAuswahl.size) { bAuswahl.clear(); }
+    if (!a && bAuswahl.size) { bAuswahl.clear(); markiere(); }
     if (a === "weg") { if (confirm(`„${d.name}“ wirklich löschen? Das lässt sich nicht rückgängig machen.`)) { const war = d.id === doc.id; await ABSpeicher.loesche(d.id); if (war) location.hash = "#/arbeitsblatt/alle/" + Date.now(); else browserIn(h); } return; }
     if (a === "kopie") { const n = JSON.parse(JSON.stringify(d)); n.name = (d.name || "Arbeitsblatt") + " (Kopie)"; await ABSpeicher.neu(n); ABSpeicher.setze(doc.id); browserIn(h); return; }
     if (d.id === doc.id) dateiZu(); else location.hash = "#/arbeitsblatt/" + d.id;
