@@ -149,6 +149,8 @@ function merkeZuletzt(hex) {
 
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
+const PIPETTE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 9-8 8v3h3l8-8"/><path d="m11 6 7 7"/><path d="m14 9 3.3-4.8a2 2 0 0 1 2.8 2.8L15.3 10"/></svg>`;
+
 /* ---------- Clean Studio Farb-Picker (Variante A) ----------
    Mountet die komplette Palette + aufklappbaren 2D-Mischer in ein Container-Element.
    opts:
@@ -288,9 +290,12 @@ function farbPicker(container, opts = {}) {
           <div class="ab-fp-zuletzt" title="Zuletzt genutzt">
             ${zuletzt.slice(0, 5).map(c => `<button type="button" class="ab-fp-zul${aktiv === c ? " an" : ""}" data-fp-pick="${c}" style="background:${c}" title="Zuletzt: ${c}"></button>`).join("")}
           </div>
-          <button type="button" class="ab-fp-weitere${mischerAuf && modus === "single" ? " an" : ""}" data-fp-weitere>
-            <span class="ab-fp-regenbogen"></span>Weitere Farben…
-          </button>
+          <div class="ab-fp-knoepfe">
+            ${window.EyeDropper ? `<button type="button" class="ab-fp-pipette" data-fp-pipette title="Pipette" aria-label="Farbe vom Bildschirm aufnehmen">${PIPETTE}</button>` : ""}
+            <button type="button" class="ab-fp-weitere${mischerAuf && modus === "single" ? " an" : ""}" data-fp-weitere>
+              <span class="ab-fp-regenbogen"></span>Mehr
+            </button>
+          </div>
         </div>
         ${opts.extra ? `<button type="button" class="ab-fp-extra" data-fp-extra>${opts.extra.ic || ""}<span>${esc(opts.extra.label)}</span></button>` : ""}
       </div>
@@ -341,6 +346,14 @@ function farbPicker(container, opts = {}) {
     if (weitereBtn) weitereBtn.onclick = () => {
       if (mischerAuf && modus === "single") { mischerAuf = false; zeichne(); opts.geaendert?.(); return; }
       oeffneMischer(aktiv || "#3B7DDD", "single", null);
+    };
+
+    const pipette = container.querySelector("[data-fp-pipette]");
+    if (pipette) pipette.onclick = async () => {
+      try {
+        const { sRGBHex } = await new window.EyeDropper().open();
+        waehle(sRGBHex, true);
+      } catch {} // mit Esc abgebrochen
     };
 
     const extraBtn = container.querySelector("[data-fp-extra]");

@@ -2466,7 +2466,11 @@ body.ab-dunkel .ab-bg-punkt{border-color:rgba(255,255,255,.28)}
 .ab-pop.ab-farbpop .ab-fp-zul{display:block;width:19px;height:19px;padding:0;border-radius:50%;border:1px solid rgba(15,23,42,.18);transition:transform .12s ease;cursor:pointer;flex:none}
 .ab-pop.ab-farbpop .ab-fp-zul:hover{transform:scale(1.14)}
 
-.ab-pop.ab-farbpop .ab-fp-weitere{display:inline-flex;align-items:center;gap:6px;width:auto;padding:5px 10px;border-radius:10px;border:1px solid var(--linie);background:var(--flaeche);color:var(--tinte);font-size:12px;font-weight:700;cursor:pointer;transition:border-color .12s,background .12s}
+.ab-pop.ab-farbpop .ab-fp-weitere{display:inline-flex;align-items:center;gap:5px;width:auto;height:28px;padding:0 9px;border-radius:9px;border:1px solid var(--linie);background:var(--flaeche);color:var(--tinte);font-size:11.5px;font-weight:700;cursor:pointer;transition:border-color .12s,background .12s}
+.ab-fp-knoepfe{display:flex;align-items:center;gap:6px}
+.ab-pop.ab-farbpop .ab-fp-pipette{display:grid;place-items:center;width:28px;height:28px;padding:0;border-radius:9px;border:1px solid var(--linie);background:var(--flaeche);color:var(--tinte);cursor:pointer}
+.ab-pop.ab-farbpop .ab-fp-pipette:hover{border-color:var(--akzent);background:var(--akzent-hell);color:var(--akzent)}
+.ab-pop.ab-farbpop .ab-fp-pipette svg{width:15px;height:15px}
 .ab-pop.ab-farbpop .ab-fp-weitere:hover,.ab-pop.ab-farbpop .ab-fp-weitere.an{border-color:var(--akzent);background:var(--akzent-hell);color:var(--akzent)}
 .ab-fp-regenbogen{width:13px;height:13px;border-radius:50%;background:conic-gradient(#ef4444,#f59e0b,#22c55e,#06b6d4,#3b82f6,#8b5cf6,#ef4444);flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
 
