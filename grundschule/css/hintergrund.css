@@ -19,7 +19,6 @@ body.hg #kopf{background:transparent;transition:transform .25s,background .2s,bo
 body.hg #kopf .logo,body.hg #kopf .m-fach,body.hg .land-knopf,body.hg .knoepfe{--tinte:var(--hg-kt);--grau:var(--hg-kt2);--flaeche:var(--hg-khover)}
 body.hg:not(.hg-oben-hell) #kopf .logo span{text-shadow:0 1px 10px rgba(0,0,0,.22)}
 /* gescrollt: Kopfzeile wird selbst zu Glas */
-body.hg.hg-scroll #kopf{background:var(--g-grund);-webkit-backdrop-filter:blur(calc(24px * var(--hg-blur,1))) saturate(1.5);backdrop-filter:blur(calc(24px * var(--hg-blur,1))) saturate(1.5);box-shadow:0 1px 0 var(--g-rand)}
 body.hg.hg-scroll{--hg-kt:var(--g-t);--hg-kt2:var(--g-t2);--hg-khover:var(--g-hover)}
 body.hg.hg-scroll #kopf .logo span{text-shadow:none}
 body.hg .st-kopf h1{color:var(--hg-kt)}
@@ -184,3 +183,33 @@ body.hg-offen .st-dock{left:calc(50% - 180px)}
 body.hg #kopf .fw-knopf{color:var(--hg-kt2)}
 body.hg #kopf .fw-knopf:hover,body.hg #kopf .fw-knopf.offen{background:var(--hg-khover);color:var(--hg-kt)}
 body.hg #kopf .m-fach.ohne,body.hg #kopf .m-fach{color:var(--hg-kt)}
+
+/* ---------- Kopfzeile mit Hintergrund: Logo frei, Knöpfe als Glas-Gruppe, Menü als runder Glasknopf ---------- */
+body.hg #mFach{display:none!important}                          /* Fächer stehen auf der Startseite ohnehin groß da */
+body.hg .knoepfe{isolation:isolate;align-items:center;gap:2px;padding:0 4px;margin-left:auto;
+  --tinte:var(--g-t);--grau:var(--g-t2);--flaeche:var(--g-hover)}
+body.hg .knoepfe::before{content:"";position:absolute;z-index:-1;left:0;top:50%;height:48px;margin-top:-24px;right:56px;border-radius:24px;
+  background:var(--g-grund);-webkit-backdrop-filter:blur(calc(var(--g-blur) * var(--hg-blur,1))) saturate(var(--g-sat));backdrop-filter:blur(calc(var(--g-blur) * var(--hg-blur,1))) saturate(var(--g-sat));
+  box-shadow:0 0 0 1px var(--g-rand),var(--g-schatten),var(--g-innen)}
+body.hg .knoepfe>button,body.hg .knoepfe>a{flex:none}
+body.hg .knoepfe>button{width:40px;height:40px;border-radius:20px}
+body.hg #kMenue{width:48px;height:48px;border-radius:50%;margin-left:12px;margin-right:-4px;
+  background:var(--g-grund);-webkit-backdrop-filter:blur(calc(var(--g-blur) * var(--hg-blur,1))) saturate(var(--g-sat));backdrop-filter:blur(calc(var(--g-blur) * var(--hg-blur,1))) saturate(var(--g-sat));
+  box-shadow:0 0 0 1px var(--g-rand),var(--g-schatten),var(--g-innen)}
+body.hg #kMenue:hover{filter:brightness(1.06)}
+/* Arbeitsblatt: Symbol mit Zahl wie ein App-Abzeichen statt farbiger Kapsel */
+body.hg #blattChip{width:40px;height:40px;margin:0;padding:0;border-radius:20px;background:none;display:grid;place-items:center;color:var(--tinte);gap:0}
+body.hg #blattChip[hidden]{display:none}
+body.hg #blattChip:hover{background:var(--flaeche)}
+body.hg #blattChip svg{width:21px;height:21px}
+body.hg #blattChip span{display:none}
+body.hg #blattChip b{position:absolute;top:3px;right:1px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;font-size:10.5px;line-height:1}
+/* Logo: frei auf dem Hintergrund; beim Scrollen bekommt es (mit Name und Land) selbst Glas */
+body.hg.hg-scroll #kopf{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important}
+body.hg .logo-wahl{border-radius:24px;transition:background .2s,box-shadow .2s}
+body.hg.hg-scroll .logo-wahl{padding:4px 8px 4px 4px;margin-left:-4px;background:var(--g-grund);-webkit-backdrop-filter:blur(calc(var(--g-blur) * var(--hg-blur,1))) saturate(var(--g-sat));backdrop-filter:blur(calc(var(--g-blur) * var(--hg-blur,1))) saturate(var(--g-sat));box-shadow:0 0 0 1px var(--g-rand),var(--g-schatten),var(--g-innen)}
+body.hg.hg-scroll{--hg-kt:var(--g-t);--hg-kt2:var(--g-t2);--hg-khover:var(--g-hover)}
+@media (max-width:900px){
+  body.hg .kopf-zeile{min-height:60px}
+  body.hg .fw-marke svg{width:38px;height:38px}
+}

@@ -68,8 +68,9 @@ window.GSHg = (() => {
   function helligkeit(zeichne) {
     const c = document.createElement("canvas"); c.width = 64; c.height = 40; const g = c.getContext("2d"); zeichne(g, 64, 40);
     const d = g.getImageData(0, 0, 64, 40).data, L = (i) => { const f = x => { x /= 255; return x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }; return .2126 * f(d[i]) + .7152 * f(d[i + 1]) + .0722 * f(d[i + 2]); };
-    let o = 0, no = 0, a = 0; for (let y = 0; y < 40; y++) for (let x = 0; x < 64; x++) { const l = L((y * 64 + x) * 4); a += l; if (y < 12) { o += l; no++; } }
-    return { oben: o / no, alle: a / 2560 };
+    let o = 0, no = 0, a = 0; const rgb = [0, 0, 0];
+    for (let y = 0; y < 40; y++) for (let x = 0; x < 64; x++) { const i = (y * 64 + x) * 4, l = L(i); a += l; if (y < 12) { o += l; no++; } if (y < 2) for (let c = 0; c < 3; c++) rgb[c] += d[i + c]; }
+    return { oben: o / no, alle: a / 2560, rand: rgb.map(v => v / 128) }; /* rand: Farbe ganz oben (für die Statusleiste am Handy) */
   }
   const tonCache = new Map();
   function tonVerlauf(v) {
@@ -101,7 +102,9 @@ window.GSHg = (() => {
       else v = verlauf(STD[modus()].bg); /* Foto liegt nur auf dem Gerät, auf dem es gewählt wurde */ }
     if (v) { ton = tonVerlauf(v); hinter = css(v); }
     const an = start && !!hinter;
-    if (!an) { b.classList.remove(...KL); b.style.removeProperty("--hg-blur"); b.style.removeProperty("--hg-dunkler"); if (ebene) ebene.style.background = ""; return; }
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (!an) { b.classList.remove(...KL); b.style.removeProperty("--hg-blur"); b.style.removeProperty("--hg-dunkler"); if (ebene) ebene.style.background = "";
+      if (meta) meta.content = window.GSD?.istDunkel() ? "#1b1d20" : "#faf8f4"; return; }
     if (!ebene) { ebene = document.createElement("div"); ebene.id = "hgEbene"; ebene.setAttribute("aria-hidden", "true"); b.prepend(ebene); }
     ebene.style.background = hinter;
     ebene.classList.toggle("foto", !v);
@@ -110,6 +113,8 @@ window.GSHg = (() => {
     /* durch Abdunkeln wird es dunkler: grob nachrechnen */
     const ob = ton.oben * (1 - dk) ** 2.2, al = ton.alle * (1 - dk) ** 2.2;
     const tonHell = al > .5, obenHell = ob > .5;
+    /* Statusleiste (Handy, installierte App) in der Farbe des oberen Randes statt eines dunklen Streifens */
+    if (meta && ton.rand) meta.content = "#" + ton.rand.map(c => Math.round(c * (1 - dk)).toString(16).padStart(2, "0")).join("");
     const glasHell = e.glas === "frost" || (e.glas === "klar" && tonHell);
     b.classList.remove(...KL);
     b.classList.add("hg", "hg-" + e.glas, tonHell ? "hg-ton-hell" : "hg-ton-dunkel", glasHell ? "hg-glas-hell" : "hg-glas-dunkel");
