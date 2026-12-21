@@ -35,7 +35,7 @@ Durch die Holzernte im Wald haben viele Menschen einen Arbeitsplatz. [[wf 84]]
 
 > Achtung, Lebensgefahr: Für die Holzernte gesperrte Waldflächen dürfen nicht betreten werden! Auch das Klettern und Laufen auf den Holzpoltern ist sehr gefährlich und deshalb verboten! [[wf 84]]
 
-### Im Sägewerk
+### Im Sägewerk [[ohne Beleg]]
 - Das Holz wird luftgetrocknet oder in Trockenkammern **getrocknet**, sonst verzieht es sich und schimmelt.
 - Es wird gehobelt und als **Schnittholz** verkauft oder zu **Holzwerkstoffen** weiterverarbeitet.
 

@@ -74,7 +74,7 @@ Der Lehrplan 2026 unterscheidet zwei Arten von Kriterien: [[lpwe26 21–22]]
 - Individuelle Umsetzungsideen, Arbeits- und Sozialverhalten sowie kooperative Arbeit werden berücksichtigt.
 - **Selbst- und Fremdeinschätzung** gehören dazu.
 
-### Formen
+### Formen [[ohne Beleg]]
 - **Einschätzbogen** mit Smileys oder Sternen zu 3–4 Kriterien, erst selbst, dann Lehrkraft.
 - **Zwei Sterne und ein Wunsch:** zwei Dinge loben, einen Verbesserungsvorschlag machen.
 - **Lerntagebuch / Fotodokumentation** des Arbeitsprozesses (MB).

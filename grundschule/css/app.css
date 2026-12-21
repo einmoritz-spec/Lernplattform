@@ -89,7 +89,13 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 .unterleiste a:hover,.unterleiste button.ul:hover{color:var(--tinte)}
 .unterleiste .aktiv{color:var(--akzent)!important;font-weight:800}
 .unterleiste .aktiv::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--akzent)}
-.unterleiste .rechts{margin-left:auto;display:flex;align-items:center;gap:6px}
+.unterleiste .rechts{margin-left:auto;display:flex;align-items:center;gap:6px;flex:none}
+.unterleiste.knapp{padding:0 14px;gap:0}
+.unterleiste.knapp a{padding:0 7px;font-size:14px}
+.unterleiste.knapp .aktiv::after{left:6px;right:6px}
+.unterleiste.knapp .klassen>span{display:none}
+.unterleiste.umbruch{height:auto;min-height:var(--unter);flex-wrap:wrap}
+.unterleiste.umbruch a,.unterleiste.umbruch .rechts{min-height:42px}
 .klassen{display:flex;align-items:center;gap:4px}
 .klassen button{width:30px;height:26px;border-radius:7px;font-size:13px;font-weight:800;color:var(--grau);background:rgba(255,255,255,.55)}
 .klassen button:hover{color:var(--tinte)}
@@ -1115,6 +1121,8 @@ h4 .quelle+.quelle{margin-left:5px}
 
 .quelle[data-tip]{position:relative}
 .quelle[data-tip]::after{white-space:pre;text-align:left;line-height:1.4;font-weight:600;font-size:12px;color:var(--tinte);background:var(--karte,#fff);border:1px solid rgba(0,0,0,.08);box-shadow:0 3px 12px rgba(0,0,0,.12);padding:5px 9px;border-radius:7px;z-index:50;transition-delay:.15s}
+/* Unsichtbare Blasen würden die Seite breiter machen als das Fenster */
+[data-tip].quelle:not(:hover):not(:focus-visible)::after{content:none}
 h4 .quelle[data-tip]::after{left:0;transform:none}
 .quellen-oben .quelle[data-tip]::after{left:auto;right:0;transform:none}
 .beleg-hl{background:color-mix(in srgb,var(--akzent) 13%,transparent);border-radius:6px;box-shadow:0 0 0 4px color-mix(in srgb,var(--akzent) 13%,transparent);transition:background .15s}

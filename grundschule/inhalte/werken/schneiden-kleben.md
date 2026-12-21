@@ -30,7 +30,7 @@ Beim Mittelalterspiel der Handreichung sind Cutter und Kreisschneider Werkzeuge 
 ### Die Schere
 Bei Scheren die **Vorspannung** regelmäßig kontrollieren; Scheren nicht als Schraubendreher verwenden, Reparaturen nur durch Fachleute. [[guvpap 9–10]]
 
-### Schneidtechniken
+### Schneidtechniken [[ohne Beleg]]
 - **Kurvenförmiger Riss:** Die Schere bleibt fast an derselben Stelle, das **Papier wird gedreht**.
 - **Zacken:** an jeder Ecke Schere herausziehen und von der anderen Seite neu ansetzen.
 - **Innenformen:** mit der Scherenspitze einstechen (Lehrkraft vorbohren) oder vom Rand einschneiden.

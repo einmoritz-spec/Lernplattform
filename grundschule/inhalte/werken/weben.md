@@ -22,7 +22,7 @@ Ein **Gewebe** ist eine textile Fläche aus zwei verkreuzten Fadensystemen, die 
 - **Schuss:** der Faden, der quer **über und unter** den Kettfäden durchgeführt wird.
 Die einfachste Bindung ist die **Leinwandbindung**: In einer Reihe geht der Schuss über den 1., unter den 2., über den 3. Kettfaden …, in der nächsten Reihe genau **umgekehrt**.
 
-### Webgeräte
+### Webgeräte [[ohne Beleg]]
 - **Holzrahmen** mit Nägeln oder Kerben.
 - **Schulwebrahmen** (z. B. mit Litzenstab zur **Fachbildung**: Eine Hälfte der Kettfäden wird angehoben, sodass der Schuss in einem Zug durchgeschoben werden kann).
 Beim **Stopfweben** wird ohne Fachbildung gearbeitet: Der Schuss wird mit der Webnadel Faden für Faden über und unter die Kette „gestopft“ – so wie es der Lehrplan für die Grundschule vorsieht.

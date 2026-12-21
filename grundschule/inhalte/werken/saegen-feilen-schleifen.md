@@ -43,7 +43,7 @@ Die **Laubsäge** arbeitet **auf Zug**: Die Sägezähne zeigen nach unten, also 
 - Säge **senkrecht** halten, ohne Druck gleichmäßig auf und ab bewegen; bei Kurven das **Werkstück drehen**, die Säge bleibt an der Stelle und bewegt sich weiter.
 - **Innenausschnitte:** Loch vorbohren, Blatt durchfädeln und erst dann wieder einspannen.
 
-### Raspeln und Feilen
+### Raspeln und Feilen [[ohne Beleg]]
 - **Feile:** feine Rillen (**Hiebe**) – glättet Kanten und Rundungen.
 Es gibt sie flach, halbrund, rund und dreikantig. Das Werkstück wird eingespannt, die Raspel oder Feile mit beiden Händen geführt; sie arbeitet **auf Stoß** (beim Vorschieben), beim Zurückziehen anheben.
 

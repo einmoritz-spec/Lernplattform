@@ -5,17 +5,21 @@ klassen: 1, 2
 kurz: Was zieht ein Magnet an? Nord- und Südpol, Magnetkraft durch Stoffe, Kompass.
 lehrplan: lsa-s34-energie, he-s-natur, he-s-technik, th26-s-8, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3
 bild: sachunterricht/magnet.svg
-buch: hart13 9–12 | leiin 1 | leipm 1 | leimf 1 | leiem 1 | leiel 1
+buch: hart13 9–12 | leiin 1 | leipm 1 | leimf 1 | leiem 1 | leiel 1 | bauaa 1 | kisiv 1 | herzs 1
 schlagworte: Magnet, magnetisch, Eisen, Nordpol, Südpol, anziehen, abstoßen, Magnetfeld, Kompass, Stabmagnet, Hufeisenmagnet
 ---
 ## Sachinfo
 ### Magnete und ihre Kräfte
 Magnete ziehen **Eisen, Nickel und Kobalt** an und Gegenstände, die diese Stoffe enthalten, z. B. Stahl. [[leiin 1]] Magnete haben zwei **Pole**: **Nordpol** und **Südpol**. **Gleiche Pole stoßen sich ab, ungleiche ziehen sich an.** [[leipm 1]]
 
-Andere Stoffe (Holz, Papier, Kunststoff) und auch andere Metalle wie Aluminium, Kupfer, Gold oder Silber werden **nicht** angezogen – nicht jedes Metall ist magnetisch. Die Kraft ist an den Polen am stärksten. [[ohne Beleg]]
+An den Polen ist die Wirkung am größten. [[hart13 11–12]]
 
-### Magnetkraft wirkt durch Stoffe [[ohne Beleg]]
-Die Magnetkraft wirkt **durch Papier, Holz, Glas, Wasser und Kunststoff** hindurch, nimmt aber mit dem **Abstand** und der Dicke der Schicht ab; dünne Stoffe lassen sie fast ungemindert durch. Das wird in **Spielen und Technik** genutzt (Magnetlabyrinth, Magnetverschlüsse, Kühlschrankmagnete).
+Andere Stoffe (Holz, Papier, Kunststoff) und auch andere Metalle wie Aluminium, Kupfer, Gold oder Silber werden **nicht** angezogen – nicht jedes Metall ist magnetisch. [[ohne Beleg]]
+
+### Magnetkraft wirkt durch Stoffe
+Die Magnetkraft wirkt **durch Papier, Holz, Glas, Wasser und Kunststoff** hindurch, nimmt aber mit dem **Abstand** und der Dicke der Schicht ab; dünne Stoffe lassen sie fast ungemindert durch. Das wird in **Spielen und Technik** genutzt (Magnetlabyrinth, Magnetverschlüsse, Kühlschrankmagnete). [[ohne Beleg]]
+
+Eine **Eisenplatte** dagegen schirmt die Wirkung ab; sie wird dabei selbst angezogen. [[leiin 1]]
 
 ### Erde und Kompass
 Die **Erde** ist wie ein riesiger Magnet. Die **Kompassnadel** richtet sich nach dem **Magnetfeld der Erde** aus und zeigt nach Norden. [[leimf 1]] Mehr dazu: [Kompass](#/thema/sachunterricht/kompass).
@@ -23,8 +27,12 @@ Die **Erde** ist wie ein riesiger Magnet. Die **Kompassnadel** richtet sich nach
 ### Magnetisieren
 Eisenstücke (Nähnadel, Nagel, Büroklammer) kann man **magnetisieren**, indem man sie mehrfach in **eine Richtung** mit einem Magneten bestreicht. Hitze und Erschütterung schwächen den Magnetismus wieder. [[leiem 1]] **Elektromagnete** sind Spulen, durch die Strom fließt; ein Eisenkern verstärkt ihre Wirkung deutlich, ohne Strom verschwindet sie fast ganz. [[leiel 1]]
 
-### Magnete im Alltag [[ohne Beleg]]
-Kompass, Lautsprecher, Kühlschrank, Türschließer, Schrottplatz-Kran, Magnetschwebebahn. **Vorsicht:** Magnete von **Bankkarten, Computern und Herzschrittmachern** fernhalten; kleine Magnete nie in den Mund nehmen – verschluckt sind sie gefährlich.
+### Magnete im Alltag
+Kompass, Lautsprecher, Kühlschrank, Türschließer, Schrottplatz-Kran, Magnetschwebebahn. Magnete von **Bankkarten und Computern** fernhalten. [[ohne Beleg]]
+
+**Vorsicht bei kleinen, starken Magneten:** Verschluckt ein Kind zwei davon oder einen Magneten und etwas aus Metall, können sie sich im Körper anziehen und schwer bis tödlich verletzen. [[bauaa 1]] Hat ein Kind einen Magneten verschluckt: **immer Notruf 112**. [[kisiv 1]]
+
+Starke Magnete, auch Handys mit Magneten zum Laden, nicht direkt auf einen **Herzschrittmacher** legen. [[herzs 1]]
 
 ## Typische Fehler
 - „Magnete ziehen alle Metalle an.“
@@ -77,25 +85,25 @@ Magnet in verschiedener Entfernung zur Büroklammer: Wann zieht er an? Abstand m
 
 ## Wortschatz
 ### Magnete und ihre Kräfte
-- der Magnet: Körper, der Eisen, Stahl, Nickel und Kobalt anzieht [[ohne Beleg]]
+- der Magnet: Körper, der Eisen, Stahl, Nickel und Kobalt anzieht [[leiin 1]]
 - der Dauermagnet: Magnet, der seine Wirkung behält; er kann auch Gegenstände wie eine Schere magnetisieren [[hart13 9]]
 - der Stabmagnet: Magnet in Stabform, bei dem die Wirkung an den Polen am größten ist [[hart13 11–12]]
 - der Hufeisenmagnet: Magnet in Hufeisenform, bei dem die Wirkung an den Polen am größten ist [[hart13 11–12]]
 - der Pol: Stelle am Magneten, an der die Kraft am stärksten ist [[hart13 11–12]]
-- der Nordpol: einer der zwei Pole eines Magneten [[ohne Beleg]]
-- der Südpol: einer der zwei Pole eines Magneten [[ohne Beleg]]
-- anziehen: ungleiche Pole ziehen sich an [[ohne Beleg]]
-- abstoßen: gleiche Pole stoßen sich ab [[ohne Beleg]]
+- der Nordpol: einer der zwei Pole eines Magneten [[leipm 1]]
+- der Südpol: einer der zwei Pole eines Magneten [[leipm 1]]
+- anziehen: ungleiche Pole ziehen sich an [[leipm 1]]
+- abstoßen: gleiche Pole stoßen sich ab [[leipm 1]]
 - magnetisch: von einem Magneten angezogen, z. B. Eisen, Stahl, Nickel und Kobalt; nicht jedes Metall ist magnetisch [[ohne Beleg]]
 - das Eisen: magnetischer Stoff; auch ein Eisenstab wird vom Magneten angezogen [[hart13 10–11]]
 - die Magnetkraft: Kraft des Magneten; sie wirkt durch Papier, Holz, Glas, Wasser und Kunststoff hindurch und nimmt mit dem Abstand ab [[ohne Beleg]]
 - der Eisenspan: kleines Eisenteilchen, mit dem die Wirkung des Magneten sichtbar gemacht werden kann [[hart13 11–12]]
 ### Magnetisieren
 - magnetisieren: Eisenstücke zum Magneten machen, indem man mehrfach in eine Richtung mit einem Dauermagneten über sie streicht [[hart13 9]]
-- der Elektromagnet: Magnet, der mit Strom und Eisenkern entsteht [[ohne Beleg]]
+- der Elektromagnet: Magnet, der mit Strom und Eisenkern entsteht [[leiel 1]]
 ### Erde und Kompass
-- das Magnetfeld der Erde: die Erde ist wie ein riesiger Magnet [[ohne Beleg]]
-- der Kompass: Gerät mit Magnetnadel, die sich nach dem Magnetfeld der Erde ausrichtet und nach Norden zeigt [[ohne Beleg]]
+- das Magnetfeld der Erde: umgibt die Erde; die Kompassnadel richtet sich danach aus [[leimf 1]]
+- der Kompass: Gerät mit Magnetnadel, die sich nach dem Magnetfeld der Erde ausrichtet und nach Norden zeigt [[leimf 1]]
 - die Kompassnadel: magnetisierte Nadel, die nach Norden zeigt [[ohne Beleg]]
 
 ## Bücher und Medien

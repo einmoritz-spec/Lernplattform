@@ -12,7 +12,7 @@ schlagworte: Wiese, Gräser, Löwenzahn, Gänseblümchen, Klee, Margerite, Insek
 ### Lebensraum Wiese
 Artenreiche Wiesen entwickeln sich nur auf **nährstoffarmen Böden**; auf mineralstoffreichem Boden dominieren Löwenzahn und Gräser. [[lkb 78]] Ohne Eingriffe des Menschen stünde am Ende der natürlichen Entwicklung (Sukzession) in Mitteleuropa ein Wald. [[lkb 133]] Auf einer artenreichen Wiese wachsen Pflanzen wie Flockenblume, Schafgarbe oder Wilde Möhre; Insekten finden dort fast das ganze Jahr über Nahrung – vorausgesetzt, es wird selten und nicht alles auf einmal gemäht. [[bfp 15]]
 
-### Stockwerke der Wiese
+### Stockwerke der Wiese [[ohne Beleg]]
 - **Kraut- und Grasschicht:** Heuschrecken, Käfer, Ameisen, Spinnen
 - **Blütenschicht:** Bienen, Hummeln, Schmetterlinge, Schwebfliegen
 

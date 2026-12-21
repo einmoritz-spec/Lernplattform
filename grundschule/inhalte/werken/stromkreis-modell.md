@@ -26,7 +26,7 @@ schlagworte: Stromkreis, Elektrobaukasten, Batterie, Spannungsquelle, Pluspol, M
 ### Der einfache Stromkreis
 Ein Stromkreis besteht aus einer **Energiequelle**, **Leitungen** und einem **Verbraucher** und funktioniert nur, wenn er **geschlossen** ist; ein **Schalter** unterbricht den Stromfluss. [[bfstrom 2, 3]] In der Handreichung wird ausschließlich die **Schülerstromversorgung** genutzt (Flachbatterie oder zentrale Stromversorgung bis 24 Volt). [[swk 20, 23]]
 
-### Schaltzeichen und Schaltplan
+### Schaltzeichen und Schaltplan [[ohne Beleg]]
 
 | Bauteil | Schaltzeichen |
 |---|---|
@@ -43,7 +43,7 @@ In der Handreichung wird die Leitfähigkeit verschiedener Materialien mit Leitun
 - **Nichtleiter (Isolatoren):** Kunststoff, Gummi, Holz, Glas, Papier, Stoff, Wolle.
 Kabel bestehen deshalb aus einem **Kupferdraht** (Leiter) mit einer **Kunststoffhülle** (Isolator).
 
-### Reihen- und Parallelschaltung
+### Reihen- und Parallelschaltung [[ohne Beleg]]
 - **Parallelschaltung:** Jede Lampe hat **ihren eigenen Weg** zur Batterie. Alle leuchten etwa so hell wie eine allein. Fällt eine aus, leuchten die anderen weiter – so sind Lampen im Haus angeschlossen. Die Batterie ist schneller leer.
 (Im Lehrplan 2026 fakultativ.)
 

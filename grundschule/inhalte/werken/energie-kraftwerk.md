@@ -28,7 +28,7 @@ Der Anteil der **erneuerbaren Energien** am Bruttostromverbrauch in Deutschland 
 - **fossile Energieträger:** Braunkohle, Steinkohle, Erdgas, Erdöl – sie sind vor Millionen Jahren entstanden, gehen zur Neige und setzen beim Verbrennen **Kohlendioxid** frei, das das Klima erwärmt.
 - **erneuerbare Energien:** **Sonne**, **Wind**, **Wasser**, Biomasse (Holz, Biogas) und Erdwärme – sie stehen immer wieder zur Verfügung und verursachen beim Betrieb kaum Kohlendioxid. In Deutschland stammt heute ein großer Teil des Stroms aus erneuerbaren Quellen, vor allem aus Wind und Sonne.
 
-### Wie ein Kraftwerk Strom erzeugt
+### Wie ein Kraftwerk Strom erzeugt [[ohne Beleg]]
 - Im **Kohle- oder Gaskraftwerk** wird Wasser zu Dampf erhitzt, der Dampf treibt eine **Turbine** an.
 - Im **Wasserkraftwerk** treibt fließendes Wasser die Turbine.
 - Im **Windrad** drehen die Rotorblätter den Generator.
@@ -40,7 +40,7 @@ Das **Übertragungsnetz** transportiert den Strom mit **Höchstspannung** (220 o
 ### Gefahren
 Bereits **230 Volt** Wechselspannung (Netzspannung) können tödlich sein. [[suvast 1]] Durch Bahn-Oberleitungen fließen **15.000 Volt**, das 65-Fache der Steckdose; schon in einem Abstand von 1,5 Metern kann der Strom überspringen. Deshalb nie auf Wagen oder Oberleitungsmasten klettern; auch das Betreten von Bahnanlagen ist verboten. [[dbstrom 1]] Auf Hochspannungsmasten zu steigen ist ebenfalls lebensgefährlich, und Drachen oder Modellflugzeuge darf man nie in der Nähe von Ober- und Hochspannungsleitungen steigen lassen. [[dbsich 1]]
 
-### Strom sparen
+### Strom sparen [[ohne Beleg]]
 - Geräte ganz ausschalten statt **Stand-by** (schaltbare Steckerleiste).
 - **LED-Lampen** statt Glühlampen (brauchen nur einen Bruchteil des Stroms).
 - Kühlschranktür schnell schließen, Wäsche an der Luft trocknen.

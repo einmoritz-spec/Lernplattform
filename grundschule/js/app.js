@@ -167,7 +167,17 @@ function kopf(fach) {
     return `<button data-land="${k}" class="${k === Z.land ? "aktiv" : ""}">${esc(v[0])}${k === "alle" ? "" : `<small>${esc(v[1])}</small>`}</button>`; }).join("")
     + `<button class="lm-wahl" data-einstellungen>${ICON.zahnrad}Länder und Lehrpläne</button>`;
 }
-function unterleiste(html, kl = "") { const u = $("#unterleiste"); u.innerHTML = html || ""; u.classList.toggle("eng", kl === "eng"); window.Mobil?.unterleiste(u); }
+function unterleiste(html, kl = "") { const u = $("#unterleiste"); u.innerHTML = html || ""; u.classList.toggle("eng", kl === "eng"); window.Mobil?.unterleiste(u); ulPassen(); }
+/* Passt die Leiste nicht in die Fensterbreite, wird sie erst knapper gesetzt, dann umbrochen – die Klassenknöpfe bleiben immer sichtbar */
+function ulPassen() {
+  const u = $("#unterleiste"); if (!u) return;
+  u.classList.remove("knapp", "umbruch");
+  const zuBreit = () => u.scrollWidth > u.clientWidth;
+  if (zuBreit()) u.classList.add("knapp");
+  if (zuBreit()) u.classList.add("umbruch");
+}
+addEventListener("resize", ulPassen);
+document.fonts?.ready.then(ulPassen);
 function klassenWahl() {
   return `<div class="rechts klassen"><span>Klasse</span>${[1, 2, 3, 4].map(k =>
     `<button data-klasse="${k}" class="${Z.klassen.has(k) ? "an" : ""}">${k}</button>`).join("")}</div>`;

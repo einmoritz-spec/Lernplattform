@@ -2208,4 +2208,24 @@ Auch hier gilt: Webquellen über Textauszüge der Suche geprüft, nicht auf der 
 - Erste Hilfe: Verdacht auf Knochenbruch: beruhigen, nicht bewegen, 112. Schulweg: am Zebrastreifen warten, bis das Auto angehalten hat.
 - Mobbing: „über längere Zeit“, durch eine oder mehrere Personen. Schwangerschaft: 40 Wochen.
 
-**Noch offen:** v. a. Demokratie, Magnetismus, Kompass, Medien, Ortsgeschichte, Lebensgeschichte, Beschreiben, Brief und Werken (Programmieren, Kleisterpapier, Seilwinde/Kran, Getriebe). Danach: 164 Abschnitte ohne Quelle und ohne Marke in 60 anderen Themen.
+**Noch offen (Stand Runde 2):** v. a. Demokratie, Magnetismus, Kompass, Medien, Ortsgeschichte, Lebensgeschichte, Beschreiben, Brief und Werken (Programmieren, Kleisterpapier, Seilwinde/Kran, Getriebe). Danach: 164 Abschnitte ohne Quelle und ohne Marke in 60 anderen Themen.
+
+### Dritte Runde (21.12.2026): Demokratie, Magnetismus, Kompass, Medien
+
+Belege in den 32 Sachinfos: 305 → 332, Marken 225 → 221. Webquellen wieder über Textauszüge der Suche geprüft.
+
+**Inhaltlich berichtigt/ergänzt:**
+- Magnetismus: Verschluckte Magnete – Gefahr genau benannt (zwei Magnete oder Magnet + Metall) und Notruf ergänzt; Herzschrittmacher nach Herzstiftung (nicht direkt auflegen); Eisen schirmt ab.
+- Medien: Altersfreigaben sind keine pädagogische Empfehlung; Bildschirmpause beim Essen und eine Stunde vor dem Schlafen.
+- Demokratie: Wahlalter 16 mit Thüringen und Sachsen-Anhalt (Kommunalwahl, Stand 2021); DDR als Diktatur und friedliche Revolution ausgeführt.
+- Kompass: Polarstern über den Großen Wagen finden; Einnorden mit Anlegekante.
+
+### Vierte Runde (21.12.2026): 164 Abschnitte ohne Quelle und ohne Marke in 60 Themen
+
+Kein Abschnitt steht mehr ohne Quelle und ohne Marke da. Ausnahme: drei reine Verweis-Abschnitte (Deutschland, Gewässer, Comics/Bilderbücher).
+- **Mit Quellen bearbeitet (8 Themen):** Sonnensystem, Insekten/Bienen, Vögel, Zähne, Wasser, Internet, Körper/Sinne, Müll.
+- **Nur markiert, Quellensuche steht aus (52 Themen):** alle übrigen; `[[ohne Beleg]]` an der Abschnittsüberschrift.
+
+Stand über alle Sachinfos: 4306 Belege, 392 Marken.
+
+**Inhaltlich berichtigt:** Amsel ist Teilzieher, kein reiner Standvogel (NABU); am Schwanz sitzen Steuer-, keine Schwungfedern; Bienenvolk bis zu 60 000 (NABU); blaues Glas zu Grün; Sigmund Jähn stammt aus dem sächsischen Vogtland (Thüringer Bezug gestrichen, ohne Quelle).

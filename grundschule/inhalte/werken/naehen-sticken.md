@@ -21,7 +21,7 @@ Beispielhafte Bewertungskriterien: „Textile Flächen verarbeiten – sticken, 
 ### Ausstattung [[oot 47]]
 Basispaket für 4 Unterrichtsjahre (Werkraum – Reinbereich): Nähnadeln, Sticknadeln und Stopfnadeln in verschiedenen Stärken (je 5 je Schüler/in), 4 Packungen Stecknadeln mit Glaskopf, 10 Scheren für Stoff (dazu optional ein Aufbewahrungsblock), 1 Schere für Stoff und Papier je Schüler/in, 4 Zickzackscheren, 2 Nähmaschinen, 2 Dampfbügeleisen und Bügelbrett. [[oot 48]]
 
-### Faden vorbereiten
+### Faden vorbereiten [[ohne Beleg]]
 1. Ende schräg abschneiden und **einfädeln** (Einfädler hilft).
 2. Am langen Ende einen **Endknoten** machen (Überhandknoten, evtl. doppelt).
 

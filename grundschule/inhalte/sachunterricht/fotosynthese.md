@@ -9,7 +9,7 @@ buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1
 schlagworte: Fotosynthese, Photosynthese, Blattgrün, Chlorophyll, Sauerstoff, Kohlenstoffdioxid, Zucker, Traubenzucker, Stärke, Licht, Blatt, Spaltöffnungen, Wasserpest, Pflanzenernährung, Erzeuger
 ---
 ## Sachinfo
-Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthese** (griechisch *phos* = Licht, *synthesis* = Zusammensetzen; auch *Photosynthese* geschrieben).
+Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthese** (griechisch *phos* = Licht, *synthesis* = Zusammensetzen; auch *Photosynthese* geschrieben). [[ohne Beleg]]
 
 **Wortgleichung:** Wasser + Kohlenstoffdioxid → (mit Licht und Blattgrün) → Zucker + Sauerstoff
 

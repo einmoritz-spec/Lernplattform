@@ -9,9 +9,9 @@ buch: wf 12–43, 31, 80–81 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62
 schlagworte: Laubbaum, Nadelbaum, Strauch, Eiche, Buche, Ahorn, Linde, Kastanie, Fichte, Kiefer, Tanne, Lärche, Blätter, Früchte, Jahreslauf, Herbarium, Baumbestimmung
 ---
 ## Sachinfo
-Ein **Baum** hat einen **Stamm**, der sich oben zur **Krone** verzweigt. Ein **Strauch** hat mehrere gleich starke Triebe direkt am Boden (Haselnuss, Holunder).
+Ein **Baum** hat einen **Stamm**, der sich oben zur **Krone** verzweigt. Ein **Strauch** hat mehrere gleich starke Triebe direkt am Boden (Haselnuss, Holunder). [[ohne Beleg]]
 
-### Laub- und Nadelbäume
+### Laub- und Nadelbäume [[ohne Beleg]]
 - **Laubbäume** haben breite Blätter, die sie meist im Herbst abwerfen: Eiche, Buche, Ahorn, Linde, Birke, Rosskastanie.
 - **Nadelbäume** haben schmale Nadeln und sind meist **immergrün**: Fichte, Kiefer, Tanne. Ausnahme: Die **Lärche** wirft im Herbst ihre Nadeln ab.
 
@@ -22,7 +22,7 @@ Frühling: Knospen und Blüten; Sommer: Laub und Früchte; Herbst: Laubfärbung 
 - **Knospen** werden schon im Spätsommer angelegt; im Frühjahr pumpt der Baum nur noch Wasser hinein.
 - **Frühblüher** wie Buschwindröschen, Scharbockskraut, Lerchensporn und Bärlauch nutzen das Licht im Buchenwald, bevor sich das Laubdach im Mai schließt; danach ziehen sie sich in ihre Speicherorgane zurück. Mehr bei [Frühblüher](#/thema/sachunterricht/fruehblueher).
 
-### Bäume bestimmen
+### Bäume bestimmen [[ohne Beleg]]
 Zur Bestimmung nutzt man **Blätter, Früchte, Rinde, Knospen und Wuchsform**:
 - **Blattform:** Eiche (gebuchtet), Ahorn (handförmig gelappt), Kastanie (gefingert), Buche (eiförmig, gewellter Rand), Eberesche (gefiedert)
 - **Früchte:** Eichel, Buchecker, Ahorn-„Nasen“, Kastanie, Zapfen
