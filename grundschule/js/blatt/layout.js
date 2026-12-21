@@ -439,6 +439,16 @@ function layoutEinfach(doc, o = {}) {
   const G0 = geo(s.format === "quer" ? "quer" : "hoch"), { W, H, cw, unten } = G0;
   const c0 = { ...ctxBasis(doc, o.loes), editor: !!o.editor };
   const k = kopf(doc, cw);
+  /* Lage und Größe eines frei liegenden Bausteins auf seiner Seite */
+  const freiGeo = (b, p, dx) => {
+    const x = Math.max(-20, Math.min(p.W - 10, b.frei.x != null ? +b.frei.x : m + dx)), y = Math.max(0, Math.min(p.H - 5, b.frei.y != null ? +b.frei.y : m));
+    const wMax = Math.max(b.typ === "bild" ? 8 : 20, Math.min(b.fw || p.cw, b.typ === "bild" ? 999 : p.W - x - 3));
+    let r = rendere(b, ctxBaustein(c0, b, wMax), 0);
+    // so breit wie der Text, höchstens bis zum Seitenrand
+    const w = b.fw ? wMax : Math.max(12, Math.min(wMax, (r.nw || wMax) + .6));
+    if (w < wMax - .01) r = rendere(b, ctxBaustein(c0, b, w), 0);
+    return { x, y, w, r };
+  };
   // Zeilen bilden
   const zeilen = [], freie = []; let zeile = null, summe = 0, nr = 0, G = G0;
   for (const b of doc.bs) {
@@ -497,35 +507,64 @@ function layoutEinfach(doc, o = {}) {
   const oben = i => m + (i === 0 && k.h ? k.h + 5 : 0);
   let y = oben(0);
   const setze = (t, off, h) => seite.stuecke.push({ b: t.b, x: m + t.x, y, w: t.w, off, h, ganz: t.r.h, r: t.r, nr: t.nr, sp: seite });
-  for (const z of zeilen) {
-    if (z.umbruch) { seite.stuecke.push({ b: z.b, x: m, y, w: seite.cw, off: 0, h: 0, ganz: 0, r: { svg: "" }, umbruch: true }); seite = neueSeite(z.G, z.b.id); y = oben(seite.nr); continue; }
-    /* Ausschneidebögen füllen die ganze Seite bis zum Rand; ihre Seiten bekommen keine Seitenzahl */
-    const unten = seite.unten + (s.seitenzahl && z.teile.some(t => t.r.bogen) ? 4 : 0);
-    if (z.h === 0 && z.teile.every(t => !t.r.h)) { z.teile.forEach(t => setze(t, 0, 0)); continue; }
-    if (y + z.h <= unten + .01) { z.teile.forEach(t => setze(t, 0, t.r.h)); y += z.h + ABSTAND; continue; }
-    // Zusammenhängende Bausteine (Tafeln, Tabellen-Grafiken, Rätsel …) nie über eine Seite teilen: lieber auf der nächsten Seite beginnen.
-    // Nur Text-artige Bausteine mit unabhängigen Abschnitten dürfen umbrechen – oder wenn der Baustein größer als eine ganze Seite ist.
-    const ganzePassen = z.h <= unten - oben(seite.nr + 1) + .01;
-    if (ganzePassen && y > oben(seite.nr) + .01 && !(z.teile.length === 1 && TEILBAR.has(z.teile[0].b.typ))) { seite = neueSeite(); y = oben(seite.nr); z.teile.forEach(t => setze(t, 0, t.r.h)); seite.stuecke.slice(-z.teile.length).forEach(st => st.neuSeite = true); y += z.h + ABSTAND; continue; }
-    if (z.teile.length === 1 && z.teile[0].r.br.length) {
-      const t = z.teile[0]; let off = 0;
-      while (true) {
-        const rest = t.r.h - off;
-        if (y + rest <= unten + .01) { setze(t, off, rest); y += rest + ABSTAND; break; }
-        const platz = unten - y;
-        const bruch = [...t.r.br].reverse().find(p => p > off + Math.max(8, t.r.kopfH + 4) && p - off <= platz && p < t.r.h - 1);
-        if (bruch == null) {
-          if (y > oben(seite.nr) + .01) { seite = neueSeite(); y = oben(seite.nr); continue; }
-          const h = Math.min(rest, unten - y); setze(t, off, h); off += h; seite = neueSeite(); y = oben(seite.nr); if (off >= t.r.h - .01) break; continue;
-        }
-        setze(t, off, bruch - off); off = bruch; seite = neueSeite(); y = oben(seite.nr);
-      }
-      continue;
+  /* Frei liegende Bilder (Umbruch „Oben und unten“, Standard) halten ihren Streifen frei: der Inhalt rückt darunter weiter */
+  const heftVon = nr => { const vorn = !s.duplex || nr % 2 === 0; return { dx: !heftOben && vorn ? heft : 0, dy: heftOben && vorn ? heft : 0 }; };
+  const hindCache = new Map();
+  const hind = p => {
+    if (!freie.length) return [];
+    if (hindCache.has(p.nr)) return hindCache.get(p.nr);
+    const { dx, dy } = heftVon(p.nr), o = [];
+    for (const b of freie) {
+      if (b.typ !== "bild" || (b.umfluss || "oben") !== "oben" || (+b.frei.seite || 0) !== p.nr) continue;
+      const g = freiGeo(b, p, dx);
+      if (g.x + g.w <= m + dx || g.x >= m + dx + p.cw) continue;   // ganz im Seitenrand: stört nicht
+      o.push({ y1: g.y - dy - 3, y2: g.y + g.r.h - dy + 4 });
     }
-    if (y > oben(seite.nr) + .01) { seite = neueSeite(); y = oben(seite.nr); }
-    z.teile.forEach(t => setze(t, 0, Math.min(t.r.h, unten - y)));
-    y += Math.min(z.h, unten - y) + ABSTAND;
+    o.sort((a, b) => a.y1 - b.y1); hindCache.set(p.nr, o); return o;
+  };
+  const frei = yy => { for (let w = true, n = 0; w && n < 50; n++) { w = false; for (const o of hind(seite)) if (yy >= o.y1 - .01 && yy < o.y2) { yy = o.y2; w = true; } } return yy; };
+  const bandEnde = (yy, unten) => Math.min(unten, ...hind(seite).filter(o => o.y1 > yy + .01).map(o => o.y1));
+  /* nächste freie Fläche: unter dem nächsten Bild derselben Seite, sonst neue Seite */
+  const weiter = unten => { const e = bandEnde(y, unten); if (e < unten - .01) { y = frei(e); if (y < unten - 8) return false; } seite = neueSeite(); y = frei(oben(seite.nr)); return true; };
+  const amAnfang = unten => y <= oben(seite.nr) + .01 && bandEnde(y, unten) >= unten - .01;
+  y = frei(y);
+  for (const z of zeilen) {
+    if (z.umbruch) { seite.stuecke.push({ b: z.b, x: m, y, w: seite.cw, off: 0, h: 0, ganz: 0, r: { svg: "" }, umbruch: true }); seite = neueSeite(z.G, z.b.id); y = frei(oben(seite.nr)); continue; }
+    /* Ausschneidebögen füllen die ganze Seite bis zum Rand; ihre Seiten bekommen keine Seitenzahl */
+    const untenV = () => seite.unten + (s.seitenzahl && z.teile.some(t => t.r.bogen) ? 4 : 0);
+    if (z.h === 0 && z.teile.every(t => !t.r.h)) { z.teile.forEach(t => setze(t, 0, 0)); continue; }
+    y = frei(y);
+    const teilbar = z.teile.length === 1 && z.teile[0].r.br.length;
+    let neu = false;
+    for (let n = 0; ; n++) {
+      const unten = untenV(), ende = n > 400 ? unten : bandEnde(y, unten);
+      if (y + z.h <= ende + .01) { z.teile.forEach(t => setze(t, 0, t.r.h)); if (neu) seite.stuecke.slice(-z.teile.length).forEach(st => st.neuSeite = true); y += z.h + ABSTAND; break; }
+      // Zusammenhängende Bausteine (Tafeln, Tabellen-Grafiken, Rätsel …) nie über eine Seite teilen: lieber auf der nächsten Seite beginnen.
+      // Nur Text-artige Bausteine mit unabhängigen Abschnitten dürfen umbrechen – oder wenn der Baustein größer als eine ganze Seite ist.
+      const ganzePassen = z.h <= unten - oben(seite.nr + 1) + .01;
+      if (n < 400 && ganzePassen && !amAnfang(unten) && !(z.teile.length === 1 && TEILBAR.has(z.teile[0].b.typ))) { neu = weiter(unten) || neu; continue; }
+      if (teilbar) {
+        const t = z.teile[0]; let off = 0;
+        for (let q = 0; ; q++) {
+          const unten = untenV(), ende = q > 400 ? unten : bandEnde(y, unten), rest = t.r.h - off;
+          if (y + rest <= ende + .01) { setze(t, off, rest); y += rest + ABSTAND; break; }
+          const platz = ende - y;
+          const bruch = [...t.r.br].reverse().find(p => p > off + Math.max(8, t.r.kopfH + 4) && p - off <= platz && p < t.r.h - 1);
+          if (bruch == null) {
+            if (q < 400 && !amAnfang(unten)) { weiter(unten); continue; }
+            const h = Math.min(rest, ende - y); setze(t, off, h); off += h; weiter(unten); if (off >= t.r.h - .01) break; continue;
+          }
+          setze(t, off, bruch - off); off = bruch; weiter(unten);
+        }
+        break;
+      }
+      if (n < 400 && !amAnfang(unten)) { neu = weiter(unten) || neu; continue; }
+      z.teile.forEach(t => setze(t, 0, Math.min(t.r.h, ende - y)));
+      y += Math.min(z.h, ende - y) + ABSTAND; break;
+    }
   }
+  // Seiten mit frei liegenden Elementen bleiben, auch wenn der Ablauf früher endet
+  const maxS = Math.max(-1, ...freie.map(b => +b.frei.seite || 0)); while (seiten.length <= maxS) seite = neueSeite();
   // Seiten an die Heftkante schieben
   for (const p of seiten) {
     const vorn = !s.duplex || p.nr % 2 === 0;
@@ -534,14 +573,8 @@ function layoutEinfach(doc, o = {}) {
     for (const st of p.stuecke) { st.x += p.dx; st.y += p.dy; }
   }
   for (const b of freie) {
-    const p = seiten[Math.max(0, Math.min(seiten.length - 1, b.frei.seite || 0))], x0 = m + (p.dx || 0);
-    const x = Math.max(0, Math.min(p.W - 10, +b.frei.x || x0)), y = Math.max(0, Math.min(p.H - 5, +b.frei.y || m));
-    const wMax = Math.max(20, Math.min(b.fw || p.cw, p.W - x - 3));
-    let r = rendere(b, ctxBaustein(c0, b, wMax), 0);
-    // so breit wie der Text, höchstens bis zum Seitenrand
-    const w = b.fw ? wMax : Math.max(12, Math.min(wMax, (r.nw || wMax) + .6));
-    if (w < wMax - .01) r = rendere(b, ctxBaustein(c0, b, w), 0);
-    p.stuecke.push({ b, x, y, w, off: 0, h: r.h, ganz: r.h, r, nr: 0, sp: p, frei: true });
+    const p = seiten[Math.max(0, Math.min(seiten.length - 1, b.frei.seite || 0))], g = freiGeo(b, p, p.dx || 0);
+    p.stuecke.push({ b, x: g.x, y: g.y, w: g.w, off: 0, h: g.r.h, ganz: g.r.h, r: g.r, nr: 0, sp: p, frei: true });
   }
   return { W, H, m, cw, kopf: k, seiten, unten, heft, heftMass: s.loch ? Math.max(m, s.heft ?? 25) : 0 };
 }
@@ -551,7 +584,8 @@ function seiteSvg(L0, p, doc, o = {}) {
   const L = { ...L0, W: p.W || L0.W, H: p.H || L0.H, cw: p.cw || L0.cw };
   let svg = "", defs = "";
   if ((p.orig ?? p.nr) === 0 && L.kopf.h) svg += `<g transform="translate(${L.m + (p.dx || 0)} ${L.m + (p.dy || 0)})">${L.kopf.svg}</g>`;
-  p.stuecke.forEach((st, i) => {
+  const hinten = st => st.frei && st.b.umfluss === "hinter";
+  [...p.stuecke.map((st, i) => [st, i]).filter(([st]) => hinten(st)), ...p.stuecke.map((st, i) => [st, i]).filter(([st]) => !hinten(st))].forEach(([st, i]) => {
     if (!st.h && !st.r.svg) return;
     if (st.off === 0 && st.h >= st.ganz - .01) svg += `<g${o.id === "e" ? ` data-b="${st.b.id}"` : ""} transform="translate(${r2(st.x)} ${r2(st.y)})">${st.r.svg}</g>`;
     else {

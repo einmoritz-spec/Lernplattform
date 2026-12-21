@@ -2527,3 +2527,7 @@ body.ab-dunkel .ab-pop.ab-farbpop .ab-fp-oben,body.ab-dunkel .ab-pop.ab-farbpop 
 
 .ab-pop .ab-papier{margin:8px 0}
 .ab-km-liste button small.vs{color:var(--hell);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:200px}
+.ab-seite .ab-bs .ab-rand.ab-reck{top:auto;bottom:auto;left:auto;right:auto;width:11px;height:11px;max-height:none;transform:none;border-radius:50%;border-width:1.5px;z-index:5}
+.ab-seite .ab-bs .ab-rand.ab-reck.ol{left:-5.5px;top:-5.5px;cursor:nwse-resize}.ab-seite .ab-bs .ab-rand.ab-reck.or{right:-5.5px;top:-5.5px;cursor:nesw-resize}
+.ab-seite .ab-bs .ab-rand.ab-reck.ul{left:-5.5px;bottom:-5.5px;cursor:nesw-resize}.ab-seite .ab-bs .ab-rand.ab-reck.ur{right:-5.5px;bottom:-5.5px;cursor:nwse-resize}
+.ab-seite .ab-bs .ab-rand.ab-reck:hover{background:var(--akzent)}

@@ -254,6 +254,8 @@ function einfuegen(b, index) {
   if (index == null) { const i = doc.bs.findIndex(x => x.id === wahl); index = i < 0 ? doc.bs.length : i + 1; }
   if (pz?.neuSeite) { doc.bs.splice(index, 0, neuerBaustein("umbruch")); index++; }
   doc.bs.splice(index, 0, b); wahl = b.id; wahlFrei = null;
+  // Bilder liegen frei auf der Seite (überall hin verschiebbar); nur bewusst neben eine Aufgabe gesetzt bleiben sie im Ablauf
+  if (b.typ === "bild" && !b.frei && !pz?.neben && !(pz && pz.bf < .999)) zuFrei(b);
   kopfFuerBogen(b);
   geaendert(true);
   requestAnimationFrame(() => requestAnimationFrame(() => $(`.ab-bs[data-id="${b.id}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" })));
@@ -394,7 +396,22 @@ function entferneMehr() {
   for (const [b, s] of teile) if (!b.fest) aufgabenRaus(b, s); // vor dem Neuzeichnen: Lage auf dem Blatt wird noch gebraucht
   doc.bs = doc.bs.filter(b => !mehr.bs.has(b.id) || b.fest); if (mehr.bs.has(wahl)) wahl = null; mehr = null; textZiel = null; geaendert(true); zeigeEig();
 }
-function dupliziere(id) { const i = idx(id); if (i < 0) return; const b = JSON.parse(JSON.stringify(doc.bs[i])); b.id = uid(); delete b.ref; einfuegen(b, i + 1); }
+function dupliziere(id) { const i = idx(id); if (i < 0) return; const b = JSON.parse(JSON.stringify(doc.bs[i])); b.id = uid(); delete b.ref; versetzt(b); einfuegen(b, i + 1); }
+/* Kopie eines frei liegenden Elements leicht versetzt, damit sie nicht genau auf dem Original liegt */
+function versetzt(b) { if (b.frei) b.frei = { ...b.frei, x: +b.frei.x + 5, y: +b.frei.y + 5 }; }
+/* Baustein an seiner jetzigen Stelle aus dem Ablauf lösen (Bilder: so breit wie das Bild selbst) */
+function zuFrei(b) {
+  const Lx = layout(doc, { loes: false, editor: true });
+  for (const p of Lx.seiten) {
+    const st = p.stuecke.find(s => s.b.id === b.id && !s.off); if (!st) continue;
+    if (b.typ === "bild") {
+      const iw = st.w * Math.min(100, b.breite || 60) / 100, ix = st.x + (b.align === "links" ? 0 : b.align === "rechts" ? st.w - iw : (st.w - iw) / 2);
+      b.frei = { seite: p.orig ?? p.nr, x: Math.round(ix * 100) / 100, y: Math.round(st.y * 100) / 100 }; b.fw = Math.round(iw * 10) / 10; b.breite = 100;
+      delete b.bf; delete b.pos; delete b.sk; delete b.nz; b.br = "1";
+    } else b.frei = { seite: p.orig ?? p.nr, x: st.x, y: st.y };
+    return st;
+  }
+}
 function entferne(id) { const i = idx(id); if (i < 0) return; if (doc.bs[i].fest) { meldung("Gesperrt – zum Löschen erst entsperren"); return; } merken(); doc.bs.splice(i, 1); wahl = doc.bs[Math.min(i, doc.bs.length - 1)]?.id || null; geaendert(true); }
 
 /* ---------- Grundgerüst ---------- */
@@ -623,7 +640,7 @@ function auswahlFelder() {
   if (AB.formatNeuer?.(b)) vorne.unshift({ t: "knopf", a: "fmtNeu", l: "Auf neue Fassung aktualisieren" });
   const hinten = def.umbruch ? [] : [{ t: "breite" }];
   if (def.anw !== undefined && (def.anw !== "" || b.anw)) hinten.push({ t: "anw" });
-  if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
+  if (b.typ === "bild" && !b.frei) hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (b.frei) hinten.push({ t: "knopf", a: "ablauf", l: "Zurück in den Ablauf" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
   if (b.herkunft) hinten.push({ t: "an", k: "herkunftAus", l: "Ohne Quellenangabe" });
@@ -639,6 +656,9 @@ function auswahlFelder() {
   }
   // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
   if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${b.id}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
+  if (b.typ === "bild" && b.frei) return { d: b, istB: true, titel: def.name, def, alle: [{ t: "bild", k: "src" }, { t: "zahl", k: "fw", l: "Breite (mm)", min: 8, max: 400 },
+    { t: "wahl", k: "umfluss", l: "Text", o: [["oben", "Oben und unten"], ["vor", "Vor dem Text"], ["hinter", "Hinter dem Text"]], std: "oben" },
+    { t: "text", k: "unter", l: "Bildunterschrift" }, { t: "an", k: "rahmen", l: "Rahmen" }, { t: "knopf", a: "ablauf", l: "In den Textfluss setzen" }] };
   return { d: b, istB: true, titel: def.name, def, alle: [...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten] };
 }
 /* Teilaufgaben a), b), c) nur anbieten, wenn der Baustein mehrere Teile hat und die Buchstaben sauber daneben passen */
@@ -2314,13 +2334,13 @@ function zeichne() {
   const seitlich = wzSeitlich();
   const L0 = L;
   box.innerHTML = L0.seiten.map(p => { const L = seiteL(p); return `<div class="ab-seite ${p.fmt === "quer" ? "quer" : "hoch"}" data-seite="${p.nr}" style="width:${L.W * k}px;height:${L.H * k}px">${seiteSvg(L0, p, doc, { id: "e" })}${formatKnopf(p)}
-    ${lochMarken(p)}<div class="ab-treffer">${p.nr === 0 && !geteilt ? `<div class="ab-kopfrand" style="left:0;top:0;width:100%;height:${pct(Math.max(6, L.m + p.dy), L.H)}"></div>` : ""}${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m + p.dx, L.W)};top:${pct(L.m + p.dy, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt && beruehrung() ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${p.stuecke.map(st => {
+    ${lochMarken(p)}<div class="ab-treffer">${p.nr === 0 && !geteilt ? `<div class="ab-kopfrand" style="left:0;top:0;width:100%;height:${pct(Math.max(6, L.m + p.dy), L.H)}"></div>` : ""}${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m + p.dx, L.W)};top:${pct(L.m + p.dy, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt && beruehrung() ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${[...p.stuecke].sort((a, b) => (b.frei && b.b.umfluss === "hinter") - (a.frei && a.b.umfluss === "hinter")).map(st => {
       const def = B[st.b.typ];
       const h = st.umbruch ? 0 : Math.max(st.h, 4);
       return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""} ${st.frei ? "frei" : ""}" data-id="${st.b.id}" data-typ="${st.b.typ}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
         ${!st.umbruch && !geteilt ? zonenHtml(st) : ""}
         ${!geteilt && !st.off && def?.warnung?.(st.b) ? `<span class="ab-bs-warn">${esc(def.warnung(st.b))}</span>` : ""}
-        ${st.b.id === wahl && !st.umbruch && !geteilt ? (st.frei ? `<span class="ab-rand links" data-rand="l"></span><span class="ab-rand rechts" data-rand="r"></span>` : griffe(st.b)) : ""}
+        ${st.b.id === wahl && !st.umbruch && !geteilt ? (st.frei ? (st.b.typ === "bild" ? ["ol", "or", "ul", "ur"].map(e => `<span class="ab-rand ab-reck ${e}" data-rand="${e[1]}"${e[0] === "o" ? " data-oben" : ""}></span>`).join("") : `<span class="ab-rand links" data-rand="l"></span><span class="ab-rand rechts" data-rand="r"></span>`) : griffe(st.b)) : ""}
         ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && st.off + st.h >= st.ganz - .01 ? `<span class="ab-unten" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && !st.off ? `<span class="ab-oben" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !st.off && !geteilt ? wzHtml(st, seitlich) : ""}</div>`;
@@ -2446,7 +2466,7 @@ function minBruch(b) {
   if (minCache.size > 300) minCache.clear();
   minCache.set(key, f); return f;
 }
-function randZiehen(ev, id, seite) {
+function randZiehen(ev, id, seite, oben) {
   ev.preventDefault(); ev.stopPropagation();
   const b = doc.bs.find(x => x.id === id); if (!b) return;
   const bsEl = ev.target.closest(".ab-bs"), seiteEl = ev.target.closest(".ab-seite");
@@ -2454,10 +2474,11 @@ function randZiehen(ev, id, seite) {
   const links = (r.left - sr.left) / mm + 1.5, rechts = (r.right - sr.left) / mm - 1.5, mitte = (links + rechts) / 2;
   if (b.frei) {
     const st = L.seiten.flatMap(p => p.stuecke).find(s => s.b.id === id); if (!st) return;
-    const l0 = st.x, r0 = st.x + st.w; merken(); document.body.classList.add("ab-zieht-breite");
+    const l0 = st.x, r0 = st.x + st.w, bild = b.typ === "bild", unten0 = st.y + (b.fw || st.w) * (b.ratio || .75); merken(); document.body.classList.add("ab-zieht-breite");
     const mvF = m => { const x = (m.clientX - sr.left) / mm;
-      if (seite === "r") b.fw = Math.round(Math.max(15, Math.min(P.W - l0 - 3, x - l0)) * 10) / 10;
-      else { const nx = Math.max(0, Math.min(r0 - 15, x)); b.fw = Math.round((r0 - nx) * 10) / 10; b.frei = { ...b.frei, x: Math.round(nx * 100) / 100 }; }
+      if (seite === "r") b.fw = Math.round(Math.max(bild ? 8 : 15, Math.min(bild ? 999 : P.W - l0 - 3, x - l0)) * 10) / 10;
+      else { const nx = Math.max(bild ? -20 : 0, Math.min(r0 - (bild ? 8 : 15), x)); b.fw = Math.round((r0 - nx) * 10) / 10; b.frei = { ...b.frei, x: Math.round(nx * 100) / 100 }; }
+      if (bild && oben) b.frei = { ...b.frei, y: Math.round(Math.max(0, unten0 - b.fw * (b.ratio || .75)) * 100) / 100 };   // obere Ecke: die Unterkante bleibt stehen
       planeRender(); };
     const upF = () => { document.removeEventListener("pointermove", mvF); document.removeEventListener("pointerup", upF); document.body.classList.remove("ab-zieht-breite"); geaendert(true); };
     document.addEventListener("pointermove", mvF); document.addEventListener("pointerup", upF); return;
@@ -2592,23 +2613,25 @@ function textFreiZiehen(ev, id, klick) {
       : { left: r.left - mr.left + m.scrollLeft + "px", top: r.top - mr.top + m.scrollTop + wert * k + "px", width: r.width + "px" });
     m.appendChild(l); linien.push(l);
   };
-  const gx = Math.min((sx - bsR.left) / k, 12), gy = (sy - bsR.top) / k;
+  const istBild = b.typ === "bild";
+  let gx = istBild ? (sx - bsR.left) / k - 1.5 : Math.min((sx - bsR.left) / k, 12), gy = (sy - bsR.top) / k - (istBild ? 1.5 : 0);
   const bewegen = m => {
     if (!aktiv) {
       if (Math.hypot(m.clientX - sx, m.clientY - sy) < 6 || m.pointerType === "touch") return;
       aktiv = true; merken(); inlineZu(); document.body.classList.add("ab-zieht");
       const st0 = stVon();
-      if (!b.frei && st0) b.frei = { seite: L.seiten.find(p => p.stuecke.includes(st0))?.nr || 0, x: st0.x, y: st0.y };
+      if (!b.frei && st0 && istBild) { zuFrei(b); gx -= b.frei.x - st0.x; }
+      else if (!b.frei && st0) b.frei = { seite: L.seiten.find(p => p.stuecke.includes(st0))?.nr || 0, x: st0.x, y: st0.y };
       if (wahl !== id) { wahl = id; wahlFrei = null; zeigeEig(); }
     }
     m.preventDefault();
     const sEl = document.elementsFromPoint(m.clientX, m.clientY).map(x => x.closest?.(".ab-seite")).find(Boolean); if (!sEl) return;
     const p = L.seiten[+sEl.dataset.seite]; if (!p || p.lhTeil) return;
-    const r = sEl.getBoundingClientRect(), st = stVon(), w = st?.w || 40, h = st?.h || 8, RAST = 9 / k;
+    const r = sEl.getBoundingClientRect(), st = stVon(), w = istBild ? b.fw || st?.w || 40 : st?.w || 40, h = istBild && b.fw ? b.fw * (b.ratio || .75) : st?.h || 8, RAST = 9 / k;
     let x = (m.clientX - r.left) / k - gx, y = (m.clientY - r.top) / k - gy;
     // Rastpunkte: Seitenrand und Kanten der Aufgaben; über einer Aufgabe im Abstand der Aufgabenstellung, darunter im Bausteinabstand
     const Lp = seiteL(p), x0 = Lp.m + (p.dx || 0), y0 = Lp.m + (p.dy || 0) + (p.nr === 0 && L.kopf.h ? L.kopf.h + 5 : 0);
-    const xs = [[x0, x0], [x0 + Lp.cw - w, x0 + Lp.cw]], ys = [[y0, y0]];
+    const xs = [[x0, x0], [x0 + Lp.cw - w, x0 + Lp.cw], ...(istBild ? [[x0 + (Lp.cw - w) / 2, x0 + Lp.cw / 2]] : [])], ys = [[y0, y0]];
     for (const s of p.stuecke) {
       if (s.frei || s.umbruch || !s.h || s.b.id === id) continue;
       xs.push([s.x, s.x], [s.x + s.w - w, s.x + s.w]);
@@ -2622,8 +2645,16 @@ function textFreiZiehen(ev, id, klick) {
     zeichne();
     linienWeg(); if (bx) linie(sEl.isConnected ? sEl : $(`.ab-seite[data-seite="${p.nr}"]`), true, bx.lin); if (by) linie(sEl.isConnected ? sEl : $(`.ab-seite[data-seite="${p.nr}"]`), false, by.lin);
   };
+  /* am oberen/unteren Rand der Arbeitsfläche mitscrollen, damit man auf andere Seiten ziehen kann */
+  let letzte = null, rollt = 0;
+  const rollen = () => { rollt = 0; if (!aktiv || !letzte) return; const mi = $("#abMitte"), r = mi.getBoundingClientRect(), y = letzte.clientY;
+    const d = y < r.top + 50 ? -Math.min(24, (r.top + 50 - y) / 2) : y > r.bottom - 50 ? Math.min(24, (y - r.bottom + 50) / 2) : 0;
+    if (d) { const vor = mi.scrollTop; mi.scrollTop += d; if (mi.scrollTop !== vor) bewegen(letzte); rollt = requestAnimationFrame(rollen); } };
+  const beobachten = m => { letzte = m; if (aktiv && !rollt) rollt = requestAnimationFrame(rollen); };
+  document.addEventListener("pointermove", beobachten);
   const ende = e => {
     document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
+    document.removeEventListener("pointermove", beobachten); cancelAnimationFrame(rollt); rollt = 0;
     linienWeg(); document.body.classList.remove("ab-zieht");
     if (!aktiv) { if (e?.type !== "pointercancel" && Math.hypot(e.clientX - sx, e.clientY - sy) <= 10) klick(); return; }
     geaendert(true);
@@ -4611,13 +4642,12 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "bgWeg") { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = null; geaendert(true); }
     else if (a === "galerie") galerie(r => { merken(); Object.assign(d, r); geaendert(true); });
     else if (a === "blattWeg") { if (await blaetterLoeschen([doc.id])) location.hash = "#/arbeitsblatt/" + ABSpeicher.aktuell().id; }
-    else if (a === "freiMachen") {
-      merken(); const st = L.seiten.flatMap(p => p.stuecke.map(s => ({ ...s, seite: p.nr }))).find(s => s.b.id === d.id);
-      const w = st ? st.w * (d.breite || 60) / 100 : 80;
-      const f = { id: uid(), src: d.src, ratio: d.ratio, w, x: st ? st.x + (st.w - w) / 2 : 30, y: st ? st.y : 40, seite: st ? st.seite : 0, rahmen: d.rahmen };
-      doc.frei.push(f); doc.bs.splice(idx(d.id), 1); wahl = null; wahlFrei = f.id; geaendert(true);
+    else if (a === "freiMachen") { merken(); zuFrei(d); geaendert(true); }
+    else if (a === "ablauf") {
+      merken();
+      if (d.typ === "bild" && d.fw) { const cw = AB.masse(doc.s).W - 2 * (doc.s.rand ?? 14); d.breite = Math.max(10, Math.min(100, Math.round(d.fw / cw * 100))); d.align = "mitte"; delete d.umfluss; }
+      delete d.frei; delete d.fw; geaendert(true);
     }
-    else if (a === "ablauf") { merken(); delete d.frei; delete d.fw; geaendert(true); }
     else if (a === "vqAlle") { merken(); let n = 0; for (const x of doc.bs) if (B[x.typ]?.anw !== undefined && (x.anw || "").trim()) { x.vq = true; const W = AB.vorleseWahl(d, doc.s); delete x.vqSpr; delete x.vqArt; x.vqModus = W.wahl; x.vqListe = [...W.liste]; n++; } AB.cacheLeeren?.(); geaendert(true); meldung(n === 1 ? "QR-Code an 1 Aufgabe" : `QR-Codes an ${n} Aufgaben`); }
     else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
     else if (a === "freiweg") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); wahlFrei = null; geaendert(true); }
@@ -4975,7 +5005,7 @@ function binden() {
     const ecke = e.target.closest(".ab-ecke");
     if (ecke) { eckeZiehen(e, ecke.closest(".ab-bs").dataset.id, ecke.dataset.ecke); return; }
     const rand = e.target.closest(".ab-rand");
-    if (rand) { randZiehen(e, rand.closest(".ab-bs").dataset.id, rand.dataset.rand); return; }
+    if (rand) { randZiehen(e, rand.closest(".ab-bs").dataset.id, rand.dataset.rand, rand.hasAttribute("data-oben")); return; }
     // Klick oben aufs Blatt (Rand über dem Kopf, auch wenn der Kopf aus ist): Kopf-Einstellungen
     if (e.target.closest(".ab-kopfrand") && e.button === 0) { e.preventDefault(); if (wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } return; }
     if (e.target.closest(".ab-kopfwahl")) { if (!e.target.closest(".ab-bs-wz")) { if (wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } if (document.activeElement?.closest?.("#abEig, #abBand")) document.activeElement.blur(); setTimeout(() => feldFokus("titel", true)); } return; }
@@ -5023,7 +5053,7 @@ function binden() {
         if (zi >= 0) zoneOeffnen(id, zi, pt);
       };
       const bb = doc.bs.find(x => x.id === id);
-      if (bb?.typ === "text" && !bb.fest && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand") && !(tn() && e.pointerType === "touch")) textFreiZiehen(e, id, klick);
+      if ((bb?.typ === "text" || bb?.typ === "bild") && !bb.fest && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand") && !(tn() && e.pointerType === "touch")) textFreiZiehen(e, id, klick);
       else if (B[bb?.typ]?.lasso && e.pointerType !== "touch" && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand, .ab-zone.weg")) rahmenZiehen(e, klick);
       else ziehStart(e, { id, klick });
       return;
@@ -5176,7 +5206,7 @@ function bausteineEinfuegen(index) {
   const ids = mehrWas() ? doc.bs.filter(b => mehr.bs.has(b.id) || mehr.it?.has(b.id)).map(b => b.id) : wahl ? [wahl] : [];
   let i = index ?? (ids.length ? Math.max(...ids.map(idx)) + 1 : doc.bs.length);
   mehr = null; // danach ist nur das Eingefügte gewählt
-  zwischen.forEach(j => { const b = JSON.parse(j); b.id = uid(); delete b.ref; einfuegen(b, i++); });
+  zwischen.forEach(j => { const b = JSON.parse(j); b.id = uid(); delete b.ref; versetzt(b); einfuegen(b, i++); });
 }
 function ablagePaste(e) {
   if (!$("#abEditor") || geteilt || dateiSeite) return;
@@ -5280,6 +5310,12 @@ function tasten(e) {
     $(`.ab-bs[data-id="${wahl}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" }); return;
   }
   if (strg && e.key.toLowerCase() === "d" && wahl) { e.preventDefault(); e.stopImmediatePropagation(); dupliziere(wahl); return; }
+  { const fb = selBaustein(); if (fb?.frei && !fb.fest && !strg && !e.altKey && ["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.key) && !mehrWas()) {
+    e.preventDefault(); e.stopImmediatePropagation();
+    const d = e.shiftKey ? 5 : 1, dx = e.key === "ArrowLeft" ? -d : e.key === "ArrowRight" ? d : 0, dy = e.key === "ArrowUp" ? -d : e.key === "ArrowDown" ? d : 0;
+    if (!e.repeat) merken();
+    fb.frei = { ...fb.frei, x: Math.round((+fb.frei.x + dx) * 100) / 100, y: Math.round(Math.max(0, +fb.frei.y + dy) * 100) / 100 }; geaendert(false); return;
+  } }
   if ((e.key === "ArrowUp" || e.key === "ArrowDown") && !strg) {
     e.preventDefault(); e.stopImmediatePropagation();
     const d = e.key === "ArrowUp" ? -1 : 1;
