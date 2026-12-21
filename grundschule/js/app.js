@@ -1660,13 +1660,11 @@ async function zeigeZeitschriften(heftId) {
     return `<a href="#/zeitschriften/${r}" class="ul-l ${r === aktReihe ? "aktiv" : ""}">${esc(n)}</a>`;
   }).join(""));
   if (!h) {
-    const zeigen = aktReihe ? [aktReihe] : reihen;
-    haupt().innerHTML = `<div class="seite">${zeigen.map(r => {
-      const hs = Z.hefte.filter(x => x.reihe === r).slice().reverse();
-      return `<div class="bereich-titel"><h2>${esc(hs[0].reihenname)}</h2><span class="n">${hs.length} Hefte</span></div>
-        <div class="zs-hefte">${hs.map(x => `<a class="zs-heftkachel" href="#/zeitschriften/${x.id}" style="--zs:var(--zs-${x.reihe})">
-          <span class="nr">${esc(x.heftnr || x.nr)}</span><b>${esc(x.titel)}</b><small>${esc(x.jahr)} · ${x.artikel.filter(a => a.art === "Unterrichtsidee" || a.art === "Leistung & Beurteilung").length} Unterrichtsideen</small></a>`).join("")}</div>`;
-    }).join("")}</div>`;
+    /* Startseite mit den Titelseiten: Bühne (Handy, Tablet), Zeitstrahl und Cover-Wand (größere Bildschirme) */
+    try { await Promise.all([cssLaden("css/zeitschriften.css"), ladeSkript("js/zeitschriften.js")]); }
+    catch { haupt().innerHTML = `<div class="seite leer">Die Zeitschriften konnten nicht geladen werden.</div>`; return; }
+    const themen = new Map(Z.index.map(t => [t.id, t.titel]));
+    await ZSStart.zeige(haupt(), { hefte: Z.hefte, reihe: aktReihe, themen: t => t.startsWith("didaktik:") ? ZS_DIDAKTIK[t.slice(9)] || "" : themen.get(t) || "" });
     return;
   }
   const hs = Z.hefte.filter(x => x.reihe === h.reihe).slice().reverse();
@@ -1831,7 +1829,7 @@ function eltern() {
   if (p[0] === "gestalten" && p[3]) return `#/gestalten/${p[1]}/${p[2]}`;
   if (p[0] === "gestalten" && p[2]) return `#/gestalten/${p[1]}`;
   if (p[0] === "gestalten" && p[1] && p[1] !== "klassenleben") return "#/gestalten";
-  if (p[0] === "zeitschriften" && p[1]) { const h = Z.hefte.find(x => x.id === p[1]); return h ? `#/zeitschriften/${h.reihe}` : "#/zeitschriften"; }
+  if (p[0] === "zeitschriften" && p[1]) { const h = Z.hefte.find(x => x.id === p[1]); return h ? window.ZSStart?.adresse || `#/zeitschriften/${h.reihe}` : "#/zeitschriften"; }
   return "#/";
 }
 /* Geteilte Arbeitsblätter: Empfänger bleiben im Arbeitsblatt-Tool (für diesen Tab), der Rest des Portals ist nicht erreichbar */

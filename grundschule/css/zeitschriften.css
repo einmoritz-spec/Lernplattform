@@ -1,0 +1,111 @@
+/* Startseite der Zeitschriften (js/zeitschriften.js): Bühne, Zeitstrahl, Cover-Wand */
+.zp{--rand:clamp(14px,2.8vw,48px);padding:20px var(--rand) 60px}
+.zp-werk{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.zp-such{flex:0 1 400px;min-width:0;display:flex;align-items:center;gap:9px;height:42px;padding:0 13px;border-radius:12px;background:var(--karte);box-shadow:var(--schatten);color:var(--tinte)}
+.zp-such svg{width:18px;height:18px;color:var(--hell);flex:none;display:block}
+.zp-such input{flex:1;min-width:0;border:0;outline:0;padding:0;background:none;font:600 16px Nunito,system-ui,sans-serif;color:inherit}
+.zp-such input::placeholder{color:var(--grau);opacity:1}
+.zp-such:focus-within{box-shadow:0 0 0 2px var(--akzent)}
+.zp-weg{flex:none;width:30px;height:30px;margin-right:-7px;display:grid;place-items:center}
+.zp-kl{display:flex;align-items:center;padding:3px;border-radius:11px;background:var(--flaeche);flex:none}
+.zp-kl span{padding:0 4px 0 9px;font-size:13px;font-weight:700;color:var(--grau)}
+.zp-kl button{min-width:34px;height:36px;border-radius:8px;font-size:14.5px;font-weight:700;color:var(--grau)}
+.zp-kl button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(30,38,51,.14)}
+.zp-n{margin-left:auto;font-size:13.5px;font-weight:700;color:var(--grau);white-space:nowrap}
+.zp-leer{margin:60px 0;text-align:center;font-weight:700;color:var(--grau)}
+.zp :focus-visible{outline:2.5px solid var(--akzent);outline-offset:3px}
+.zp-such input:focus-visible{outline:0}
+
+/* ---------- Titelseite ---------- */
+.zc{position:relative;display:block;aspect-ratio:.708;border-radius:5px;overflow:hidden;container-type:inline-size;background:var(--zs);color:#fff;box-shadow:0 0 0 .5px rgba(30,38,51,.18),0 1px 2px rgba(30,38,51,.16),0 7px 16px -5px rgba(30,38,51,.3)}
+.zc img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:top;display:block}
+.zc::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.28),rgba(0,0,0,.1) 1.6%,rgba(255,255,255,.12) 3.4%,transparent 7%);pointer-events:none}
+.zc-e{position:absolute;inset:7cqw 9cqw;display:flex;flex-direction:column;text-align:left;font-weight:800;line-height:1.1}
+.zc-e small{font-size:9.5cqw!important;font-weight:700;opacity:.85;line-height:1.15;color:inherit!important;margin:0!important}
+.zc-e em{font-style:normal;font-size:32cqw;letter-spacing:-.04em;margin:5cqw 0 auto}
+.zc-e b{font-size:11.5cqw!important;line-height:1.12!important;margin:0!important;hyphens:auto;overflow-wrap:anywhere;white-space:normal!important}
+
+/* ---------- Inhaltsverzeichnis in der Farbe der Titelseite ---------- */
+.zi,.zp-buehne{--cf:var(--fh);--schrift:#fff;--leise:rgba(255,255,255,.76);--strich:rgba(255,255,255,.2);--knopf:#fff;--knopf-s:#1e2633}
+.zi.hell,.zp-buehne.hell{--schrift:#1e2633;--leise:rgba(30,38,51,.72);--strich:rgba(30,38,51,.16);--knopf:#1e2633;--knopf-s:#fff}
+html.gs-dunkel .zi,html.gs-dunkel .zp-buehne{--cf:var(--fd);--schrift:#fff;--leise:rgba(255,255,255,.72);--strich:rgba(255,255,255,.17);--knopf:#fff;--knopf-s:#1e2633}
+.zi{background:var(--cf);color:var(--schrift)}
+.zi-kopf{display:flex;align-items:flex-start;justify-content:space-between;gap:12px 18px;margin-bottom:16px;color:var(--schrift)}
+.zi-kopf h2{margin:0;font-size:clamp(21px,2vw,28px);line-height:1.15;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+.zi-kopf p{margin:4px 0 0;font-size:14px;font-weight:700;color:var(--leise)}
+.zi-knoepfe{display:flex;gap:8px;flex:none}
+.zi-knopf{display:grid;place-items:center;height:42px;padding:0 17px;border-radius:21px;background:var(--knopf);color:var(--knopf-s);font-weight:800;font-size:14.5px;text-decoration:none;white-space:nowrap}
+.zi-knopf.leise{background:none;color:var(--schrift);box-shadow:inset 0 0 0 1.5px var(--strich)}
+.zi-knopf.leise:hover{box-shadow:inset 0 0 0 1.5px var(--leise)}
+.zi-liste{columns:4 260px;column-gap:34px;color:var(--schrift)}
+.zi-liste h3{font-size:12.5px;line-height:1.4;font-weight:800;color:var(--leise);margin:14px 0 5px;break-after:avoid}
+.zi-liste h3:first-child{margin-top:0}
+.zi-a{display:flex;gap:12px;align-items:baseline;width:100%;text-align:left;padding:8px 0;border-top:1px solid var(--strich);font-size:14.5px;line-height:1.3;font-weight:700;break-inside:avoid}
+.zi-a span{flex:1;min-width:0;overflow-wrap:break-word;hyphens:auto}
+.zi-a small{flex:none;font-size:12.5px;font-weight:700;color:var(--leise);font-variant-numeric:tabular-nums}
+@media (hover:hover){.zi-a:hover span{text-decoration:underline;text-underline-offset:3px}}
+.zi-liste.sucht .zi-a:not(.tr){opacity:.5}
+.zp .zi :focus-visible,.zp-buehne .zb-i :focus-visible{outline-color:currentColor}
+
+/* aufgeklappt unter Zeile oder Reihe */
+.zk{grid-column:1/-1;position:relative;z-index:60;display:grid;grid-template-columns:1fr auto;gap:36px;padding:26px 30px;border-radius:16px}
+.zk>div{min-width:0}
+.zk::before{content:"";position:absolute;left:var(--px,50%);top:-12px;width:26px;height:13px;margin-left:-13px;background:var(--cf);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.zk>.zc{width:158px;align-self:start;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+
+/* ---------- Cover-Wand ---------- */
+.zw{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(140px,10.6vw,210px),1fr));gap:26px 22px;align-items:start}
+.zw-h{position:relative;display:block;min-width:0;text-align:left}
+.zw-h .zc{transition:transform .22s cubic-bezier(.2,.8,.3,1.2)}
+@media (hover:hover){.zw-h:hover .zc{transform:translateY(-5px)}}
+.zw-h>b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:10px;font-size:14px;line-height:1.25;font-weight:800}
+.zw-h>small{display:block;margin-top:2px;font-size:12.5px;line-height:1.3;color:var(--grau);font-weight:700}
+.zw-n{position:absolute;right:-7px;top:-8px;z-index:3;min-width:25px;height:25px;padding:0 7px;border-radius:13px;background:var(--akzent);color:#fff;font-style:normal;font-size:13px;line-height:1;font-weight:800;display:grid;place-items:center;box-shadow:0 0 0 2.5px var(--papier)}
+
+/* ---------- Zeitstrahl ---------- */
+.zz{--nb:158px;position:relative}
+.zz-j{position:relative;height:26px;margin-left:var(--nb)}
+.zz-j span{position:absolute;padding-left:6px;font-size:14px;line-height:24px;font-weight:800;color:var(--grau)}
+.zz-j span:not(.l){padding-left:0}
+.zz-j .l{height:24px;border-left:1px solid var(--linie)}
+.zz-r{position:relative;display:grid;grid-template-columns:var(--nb) minmax(0,1fr);height:var(--zh);transition:opacity .2s}
+.zz-name{align-self:center;padding-right:18px;font-size:15px;line-height:1.2;font-weight:800;color:var(--zs);text-decoration:none}
+.zz-name:hover{text-decoration:underline;text-underline-offset:3px}
+.zz-name small{display:block;font-size:12.5px;color:var(--hell);font-weight:700}
+.zz-r.ohne .zz-name{opacity:.45}
+.zz-z{position:relative;border-bottom:1px solid var(--linie);cursor:pointer}
+.zz-h{position:absolute;bottom:0;left:0;width:var(--cw);transform-origin:50% 100%}
+.zz-h .zc{border-radius:4px;transition:filter .2s,opacity .2s}
+.zz-h.weg .zc{filter:grayscale(1);opacity:.2}
+.zz-h.offen .zc{box-shadow:0 0 0 2.5px var(--papier),0 0 0 5px var(--zs)}
+.zz-t{position:absolute;z-index:400;max-width:340px;padding:8px 13px;border-radius:11px;background:#1e2633;color:#fff;font-size:14.5px;font-weight:800;line-height:1.25;width:max-content;pointer-events:none;transform:translateX(-50%);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+html.gs-dunkel .zz-t{background:#f2efe8;color:#1e2633}
+.zz-t small{display:block;font-size:12px;font-weight:700;opacity:.75}
+.zz .zk{margin:18px 0}
+
+/* ---------- Bühne ---------- */
+.zp-buehne{padding:14px 0 40px;min-height:calc(100dvh - var(--kopf) - var(--unter));background:var(--cf);transition:background .45s}
+.zp-buehne.ohne{background:none}
+.zp-buehne .zp-werk{margin:0 var(--rand) 14px;position:relative;z-index:2}
+.zp-buehne .zp-kl{background:var(--karte);box-shadow:var(--schatten)}
+.zp-buehne .zp-kl button.an{background:var(--akzent);color:#fff}
+.zp-buehne .zp-n{color:var(--leise)}
+.zp-buehne.ohne .zp-n{display:none}
+.zb-b{overflow:hidden;padding-bottom:30px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.zb-w{position:relative;height:clamp(230px,min(50svh,94vw),600px);perspective:1300px;outline:0}
+.zb-w .zc{position:absolute;top:0;height:100%;left:50%;border-radius:7px;box-shadow:0 16px 34px -8px rgba(0,0,0,.5);-webkit-user-drag:none}
+.zb-w .zc::before{content:"";position:absolute;inset:0;z-index:1;background:#000;opacity:var(--schatten-c,0);pointer-events:none}
+.zb-s{display:flex;gap:2px;align-items:center;justify-content:center;height:52px;padding:0 var(--rand);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.zb-s button{position:relative;flex:0 1 40px;min-width:0;height:38px;border-radius:3px;overflow:hidden;opacity:.72}
+.zb-s i{position:absolute;left:50%;top:50%;width:34px;height:48px;margin:-24px 0 0 -17px;background:url(../bilder/zeitschriften/cover/streifen.webp) calc(var(--n)*-34px) 0/calc(var(--anzahl)*34px) 48px no-repeat}
+.zb-s button.an{flex:0 0 34px;height:48px;opacity:1;border-radius:4px;box-shadow:0 0 0 2px #fff,0 3px 10px rgba(0,0,0,.4)}
+.zb-s span{flex:none;font-size:12px;font-weight:800;color:var(--leise);padding:0 4px 0 6px}
+.zb-i{padding:20px var(--rand) 0}
+.leer .zb-b,.leer .zb-s{display:none}
+@media (min-width:701px){.zp-buehne{padding-top:18px}.zp-buehne .zp-werk{margin-bottom:20px}}
+@media (max-width:700px){
+  .zp-werk{gap:8px}.zp-n{display:none}
+  .zp-kl button{min-width:30px}.zp-kl span{padding:0 1px 0 8px}
+  .zb-s>span,.zb-s .fern{display:none}.zb-s{gap:3px}
+  .zi-kopf{flex-wrap:wrap}.zi-a{padding:11px 0;font-size:15px}
+}

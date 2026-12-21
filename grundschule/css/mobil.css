@@ -10,7 +10,6 @@
 .lehrplan-bezug{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
 #werkzeuge{grid-template-columns:repeat(auto-fit,minmax(min(100%,540px),1fr))}
 .zs-raster{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
-.zs-hefte{grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}
 .gs-raster{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
 .rezept-raster{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
 .werkzeug{max-width:100%;overflow-x:auto}
@@ -68,7 +67,7 @@
   .aufgabe .ankreuz{width:34px;height:34px;right:4px;top:4px}
   .aufgabe .loes-knopf{padding:6px 0}
   .vk-fuss button{width:38px;height:38px}
-  .karte:hover,.zs-karte:hover,.zs-heftkachel:hover{transform:none}
+  .karte:hover,.zs-karte:hover{transform:none}
 }
 
 /* ---------- Tablet (und Handy) ---------- */
