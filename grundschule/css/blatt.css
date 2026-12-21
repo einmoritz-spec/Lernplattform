@@ -2533,3 +2533,20 @@ body.ab-dunkel .ab-pop.ab-farbpop .ab-fp-oben,body.ab-dunkel .ab-pop.ab-farbpop 
 .ab-seite .ab-bs .ab-rand.ab-reck:hover{background:var(--akzent)}
 .ab-km-liste button[data-km-uf].an{color:var(--akzent)}.ab-km-liste button[data-km-uf].an svg{color:var(--akzent)}
 .ab-km-liste button[data-km-uf] svg{fill:none;stroke:currentColor;stroke-width:1.6}
+/* eigener Baustein, aus der Portal-Suche geöffnet */
+.ab-bib-el.ab-gesucht{outline:2.5px solid var(--akzent);outline-offset:-1px}
+/* Baustein-Browser am Handy: Vollbild, Fächer und Bereiche als wischbare Leisten, zwei Karten nebeneinander */
+@media (max-width:640px){
+  .ab-bro-bg{padding:0}.ab-bro{width:100%;height:100%;border-radius:0;padding-top:env(safe-area-inset-top)}
+  .ab-bro-kopf{padding:8px 8px 8px 16px}.ab-bro-kopf input{min-width:0}
+  .ab-bro-kopf [data-bro="designer"]{font-size:0;gap:0;width:42px;height:42px;padding:0;justify-content:center;flex:none}
+  .ab-bro-k{flex-direction:column}
+  .ab-bro-nav{width:auto;flex-direction:row;border-right:0;border-bottom:1px solid var(--linie);padding:8px 12px;gap:4px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+  .ab-bro-nav button{flex:none;height:38px;padding:0 11px;white-space:nowrap}
+  .ab-bro-nav i{border-top:0;border-left:1px solid var(--linie);margin:6px 4px}
+  .ab-bro-in{padding:10px 12px calc(24px + env(safe-area-inset-bottom))}
+  .ab-bro-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -12px 10px;padding:0 12px}
+  .ab-bro-chips button{flex:none;height:34px;padding:0 12px;font-size:13px;white-space:nowrap}
+  .ab-bro-gitter{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.ab-bro-nav::-webkit-scrollbar,.ab-bro-chips::-webkit-scrollbar{display:none}

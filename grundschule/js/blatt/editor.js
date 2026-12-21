@@ -2286,7 +2286,13 @@ function bausteinListe() {
   return out;
 }
 function bausteinZeigen(k) {
-  if (k.startsWith("eigen:")) { bibFach = "eigene"; if (bibZu) bibUmschalten(false); baueBib(); return; }
+  if (k.startsWith("eigen:")) {
+    if (bibFach !== "eigene") fachWaehlen("eigene");
+    if (istSchmal() ? !bibAuf : bibZu) bibUmschalten(true);
+    const el = $(`#abBib [data-eigen="${CSS.escape(k.slice(6))}"]`);
+    if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("ab-gesucht"); setTimeout(() => el.classList.remove("ab-gesucht"), 2600); }
+    return;
+  }
   bausteinBrowser(k);
 }
 function bausteinBrowser(ziel) {
@@ -2351,6 +2357,7 @@ function bausteinBrowser(ziel) {
   if (zielRec) {
     const s = JSON.stringify([zielRec.typ, zielRec.preset, zielRec.vor, zielRec.samml]);
     const kt = $$(".ab-bro-karte", raster).find(x => { const r = JSON.parse(x.dataset.rec); return JSON.stringify([r.typ, r.preset, r.vor, r.samml]) === s; });
+    [$(`[data-bf="${CSS.escape(fach)}"]`, ov), $(".ab-bro-chips .an", ov)].forEach(x => x?.scrollIntoView({ block: "nearest", inline: "center" })); // Leisten am Handy
     if (kt) { kt.classList.add("ziel"); inEl.scrollTop += kt.getBoundingClientRect().top - inEl.getBoundingClientRect().top - Math.max(20, (inEl.clientHeight - kt.offsetHeight) / 2); }
     return;
   }

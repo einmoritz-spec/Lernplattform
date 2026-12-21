@@ -78,7 +78,7 @@ window.Suche = (() => {
       ...[...P].sort((a, b) => String(b.datum || "").localeCompare(String(a.datum || ""))).map(p => { const t = thema(p.thema), f = t?.fach || p.fach;
         const tx = ohneHtml([p.grobziel, p.kinderziel, ...(p.ziele || []), p.notizen, p.material, ...(p.phasen || []).flatMap(x => [x.phase, x.lehrer, x.kinder, ...(x.methoden || []), ...(x.medien || []).map(m => m.name || m)]), p.sachanalyse].filter(Boolean).join(" · "));
         return feld({ href: "#/gestalten/planung/" + p.id, b: p.titel || t?.titel || "Ohne Titel", roh: tx, k: ["Stunde", datumKurz(p.datum), kl(p), p.titel && t ? t.titel : fn(f)].filter(Boolean).join(" · "), ic: IC.kal, f: fachFarbe(f) }, (p.titel || "") + " " + (t?.titel || ""), tx + " " + fn(f)); }),
-      ...E.map(e => { const t = thema(e.thema), f = t?.fach || e.fach; return feld({ href: "#/gestalten/planung/" + e.id, b: e.titel || t?.titel || "Einheit", roh: "", k: ["Einheit", kl(e), (e.stunden || []).length + " Stunden"].filter(Boolean).join(" · "), ic: IC.einheit, f: fachFarbe(f) }, (e.titel || "") + " " + (t?.titel || ""), "einheit " + fn(f)); })];
+      ...E.map(e => { const t = thema(e.thema), f = t?.fach || e.fach; return feld({ href: "#/gestalten/planung/" + e.id, b: e.titel || t?.titel || "Einheit", roh: "", k: ["Einheit", kl(e), (e.stunden || []).length + ((e.stunden || []).length === 1 ? " Stunde" : " Stunden")].filter(Boolean).join(" · "), ic: IC.einheit, f: fachFarbe(f) }, (e.titel || "") + " " + (t?.titel || ""), "einheit " + fn(f)); })];
     const zt = (window.Zettel?.suchListe?.() || []).map(z => { const t = ohneHtml(z.text), z1 = t.slice(0, 70); return feld({ zettel: z.id, b: z1 + (t.length > 70 ? " …" : ""), roh: t.length > 70 ? t : "", k: z.wo || "Zettel", ic: "", f: z.farbe }, z1, t + " " + z.wo); });
     const nt = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (!k?.startsWith("gsp.notiz.")) continue; const v = ohneHtml(lies(k, "")), t = thema(k.slice(10)); if (v && t) nt.push(feld({ href: "#/thema/" + themaKey(t), b: v.slice(0, 70) + (v.length > 70 ? " …" : ""), roh: v.length > 70 ? v : "", k: "Notiz zu " + t.titel, ic: IC.notiz, f: fachFarbe(t.fach) }, v.slice(0, 70), v + " " + t.titel)); }
     Q.zettel = [...zt, ...nt];
@@ -91,9 +91,11 @@ window.Suche = (() => {
       if (!bs) return;
       const nam = lies("gsp.abNamen", {}) || {}, z = lies("gsp.abBausteine", {}) || {}, aus = new Set([...(z.aus || []), ...(z.weg || [])]);
       l = [...bs.l.filter(e => !(e.k.startsWith("t:") && aus.has(e.k.slice(2)))).map(e => ({ ...e, ic: bs.ic[e.ic], n: nam[e.k] || e.n, s: nam[e.k] ? e.n + " " + (e.s || "") : e.s })),
-        ...(window.ABSpeicher?.eigene?.("baustein") || []).map(e => ({ k: "eigen:" + e.id, n: e.name, f: "eigene", b: "Meine Bausteine", ic: "" }))];
+        ...(window.ABSpeicher?.eigene?.("baustein") || []).map(e => ({ k: "eigen:" + e.id, n: e.name, f: "eigene", b: "Meine Bausteine", ic: "" })),
+        ...(window.ABSpeicher?.eigene?.("format") || []).filter(e => !e.aus).map(e => ({ k: "r:" + ["eigen", "", JSON.stringify({ fmtId: e.id }), ""].join("|"), n: e.name || "Ohne Namen", f: e.fach || "text", b: e.bereich || "Eigene Formate", kl: e.kl || "", s: "eigenes format", ic: "" }))];
     }
-    Q.bausteine = l.filter(e => !BFACH[e.f]?.[1] || fachAn(BFACH[e.f][1])).map(e => { const [fn, fach] = BFACH[e.f] || [""]; return feld({ href: "#/arbeitsblatt?baustein=" + encodeURIComponent(e.k), b: e.n, v: (e.v || []).map(x => [x, glatt(x)]), k: [fn, e.b !== fn && e.b, e.kl && "Kl. " + e.kl].filter(Boolean).join(" · "), ic: e.ic || "M5 5h14v14H5z", f: fachFarbe(fach) }, e.n, [e.s, e.b, fn, ...(e.v || [])].join(" ")); });
+    l = [...l, ...(window.ABSpeicher?.eigene?.("blatt") || []).map(e => ({ k: "", href: "#/arbeitsblatt/neu", n: e.name || "Vorlage", f: "eigene", b: "Eigene Vorlage", s: "vorlage", ic: IC.blatt }))];
+    Q.bausteine = l.filter(e => !BFACH[e.f]?.[1] || fachAn(BFACH[e.f][1])).map(e => { const [fn, fach] = BFACH[e.f] || [""]; return feld({ href: e.href || "#/arbeitsblatt?baustein=" + encodeURIComponent(e.k), b: e.n, v: (e.v || []).map(x => [x, glatt(x)]), k: [fn, e.b !== fn && e.b, e.kl && "Kl. " + e.kl].filter(Boolean).join(" · "), ic: e.ic || "M5 5h14v14H5z", f: fachFarbe(fach) }, e.n, [e.s, e.b, fn, ...(e.v || [])].join(" ")); });
   }
   const themen = () => Q.themen ||= Z.index.map(t => feld({ t }, t.titel, t.text));
   const lehrplan = () => Q.lehrplan ||= Object.values(Z.knoten).map(r => feld({ r }, r.k.titel, r.text));

@@ -108,7 +108,7 @@ Unterleiste **Klassenleben · Didaktik**. Klassenleben: Kategorien für Rituale,
 
 ## Suche
 
-`js/suche.js`, `css/suche.css` (Taste f): Themen, eigene Arbeitsblätter (samt Text der Bausteine), Planungen, Zettel und Notizen, Bausteine, Klassenleben, Arten, Lehrplan, Zeitschriften, Werkzeuge und Seiten. Umlaute werden als ae/oe/ue verglichen. Das Baustein-Verzeichnis `daten/bausteine-suche.json` erzeugt `python3 tools/bausteine_index.py` – **nach neuen oder umbenannten Bausteinen laufen lassen**. Treffer öffnen `#/arbeitsblatt?baustein=…` (Baustein-Browser an der Stelle, eingefügt wird erst beim Antippen). Neue Werkzeuge und Seiten in die Liste `SEITEN` eintragen.
+`js/suche.js`, `css/suche.css` (Taste f): Themen, eigene Arbeitsblätter (samt Text der Bausteine), Planungen, Zettel und Notizen, Bausteine, Klassenleben, Arten, Lehrplan, Zeitschriften, Werkzeuge und Seiten. Umlaute werden als ae/oe/ue verglichen. Das Baustein-Verzeichnis `daten/bausteine-suche.json` erzeugt `python3 tools/bausteine_index.py` – **nach neuen oder umbenannten Bausteinen laufen lassen**. Treffer öffnen `#/arbeitsblatt?baustein=…` (Baustein-Browser an der Stelle, eingefügt wird erst beim Antippen). Neue Werkzeuge und Seiten in die Liste `SEITEN` eintragen. Prüfen: `python3 tools/bausteine_index.py --pruefen` und `python3 tools/test/suche_pruefen.py`.
 
 ## Beobachtungen
 
