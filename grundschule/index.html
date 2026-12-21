@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="css/app.css">
 <link rel="stylesheet" href="css/bildschirm.css">
 <link rel="stylesheet" href="css/blatt.css">
+<link rel="stylesheet" href="css/suche.css">
 <link rel="stylesheet" href="css/frage.css">
 <link rel="stylesheet" href="css/bildbrowser.css">
 <link rel="stylesheet" href="css/wortbrowser.css">
@@ -114,7 +115,8 @@ const q=matchMedia("(orientation: landscape)").matches,w=q?Math.max(screen.width
 <div class="overlay" id="spielDetail" hidden><div class="zs-detail sp-detail" id="spielInhalt"></div></div>
 <div class="overlay" id="suche" hidden>
   <div class="such-box">
-    <div class="such-feld"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="suchEingabe" type="search" placeholder="Thema, Begriff, Aufgabe …" autocomplete="off"></div>
+    <div class="such-feld"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="suchEingabe" type="search" placeholder="Thema, Baustein, Arbeitsblatt, Zettel …" autocomplete="off"></div>
+    <div class="su-chips" id="suchChips" hidden></div>
     <div class="such-treffer" id="suchTreffer"></div>
   </div>
 </div>
@@ -154,6 +156,7 @@ const q=matchMedia("(orientation: landscape)").matches,w=q?Math.max(screen.width
 <script src="js/gkal.js"></script>
 <script src="js/start.js"></script>
 <script src="js/wortbrowser.js"></script>
+<script src="js/suche.js"></script>
 <script src="js/app.js"></script>
 <script src="js/pdfleser.js"></script>
 <script src="js/artenbrowser.js"></script>

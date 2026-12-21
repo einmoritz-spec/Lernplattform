@@ -99,7 +99,6 @@ html.gs-dunkel .wz-gut{background:#1f3328}
 html.gs-dunkel .wz-falsch{background:#3d2626}
 html.gs-dunkel .mauer input,html.gs-dunkel .mauer span{background:#3a3226;border-color:#7a6a52;color:var(--tinte)}
 html.gs-dunkel .wa-satz button{background:var(--karte)}
-html.gs-dunkel .such-treffer mark{background:#5a4f1c}
 html.gs-dunkel .off-schalter i{background:#4a4f57}
 html.gs-dunkel .ohnebeleg{background:#3a3222;color:#d9b068}
 html.gs-dunkel .lit{border-top-color:var(--linie)}

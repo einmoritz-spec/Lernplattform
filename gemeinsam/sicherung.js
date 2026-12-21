@@ -14,6 +14,7 @@
   const VERSION = 1;
   const SPERRE = 'lernplattform:nur';
   const SYNC = 'lernplattform:sync'; // Sync-Zugang gehört dem Gerät: nie in Sicherungen oder Links (gemeinsam/sync.js)
+  const BEOB = 'gsp.beob.'; // Beobachtungen zu Kindern (Grundschule): in der Datei nur verschlüsselt, in Links gar nicht
   // Fallback, falls der Browser indexedDB.databases() nicht kennt
   const BEKANNTE_DBS = ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder', 'gsp-papierkorb'];
   const NUR_GERAET = ['lernplattform-sync', 'gsp-vorschau']; // gemeinsamer Stand des Syncs, Vorschaubilder: nie sichern
@@ -142,10 +143,10 @@
     return { anzahl: n, bytes };
   }
 
-  async function erstellen({ mitDateien = true, fach = '', mitPapierkorb = true } = {}) {
+  async function erstellen({ mitDateien = true, fach = '', mitPapierkorb = true, link = false } = {}) {
     if (fach && !FAECHER[fach]) fach = '';
     const ls = {};
-    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && !k.startsWith(SYNC) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && !k.startsWith(SYNC) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
     const dbs = [];
     for (const name of (await dbNamen()).filter((n) => (!fach || FAECHER[fach].dbs.includes(n)) && (mitPapierkorb || n !== 'gsp-papierkorb'))) {
       const d = await dbLesen(name).catch(() => null);
@@ -229,7 +230,10 @@
     for (const x of d.indexedDB || []) if (!fach || FAECHER[fach].dbs.includes(x.name)) await dbSchreiben(x);
     // Freigabe „nur ein Fach“ gehört zum Gerät: bleibt, wie sie ist, und kommt nie aus einer Sicherung
     const nur = localStorage.getItem(SPERRE);
-    const geraet = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k?.startsWith(SYNC)) geraet[k] = localStorage.getItem(k); }
+    // Beobachtungen: bleiben, wenn die Sicherung keine enthält oder dieselben (gleiche Schlüsselkennung) – Einträge hier sind dann nie älter
+    const kid = (t) => { try { return JSON.parse(t).kid; } catch { return null; } }, hierK = localStorage.getItem(BEOB + 'k'), dortK = d.localStorage[BEOB + 'k'];
+    const beobBleibt = !!hierK && (!dortK || kid(hierK) === kid(dortK));
+    const geraet = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k?.startsWith(SYNC) || (k?.startsWith(BEOB) && beobBleibt)) geraet[k] = localStorage.getItem(k); }
     const lsSetzen = () => {
       if (fach) {
         for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k != null && gehoert(fach, k)) localStorage.removeItem(k); }
@@ -262,7 +266,7 @@
   };
   // Sicherung (ohne hochgeladene PDFs) → gepackt → verschlüsselt → Link
   async function linkErstellen(fach, pw) {
-    const gepackt = await strom(await erstellen({ mitDateien: false, fach, mitPapierkorb: false }), CompressionStream);
+    const gepackt = await strom(await erstellen({ mitDateien: false, fach, mitPapierkorb: false, link: true }), CompressionStream);
     const salz = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
     const geheim = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await schluessel(pw, salz), gepackt));
     const alles = new Uint8Array(28 + geheim.length); alles.set(salz); alles.set(iv, 16); alles.set(geheim, 28);

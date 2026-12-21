@@ -785,8 +785,10 @@
   window.addEventListener("hashchange", ovZu);
   document.addEventListener("click", e => { if (e.target.closest?.("[data-zettel-liste]")) { e.preventDefault(); setTimeout(sammlung); } });
 
+  /* für die Portal-Suche: Text, Herkunft, Farbe */
+  const suchListe = () => Z.filter(n => (n.t || "").trim()).map(n => ({ id: n.id, text: ansichtHtml(n.t, false).replace(/<(br|\/div|\/li|\/p)[^>]*>/g, " "), farbe: FARBEN[n.c || 0], wo: n.fest ? "Am Bildschirm angeheftet" : [n.wo?.g, n.wo?.d].filter(Boolean).join(" · ") }));
   /* für das Startseiten-Widget (grundschule/js/start.js): Liste, Ansicht, Abhaken, Hinspringen; Änderungen melden „zettel-neu“ */
-  window.Zettel = { seite, sammlung, zaehler, neu, start: setzenAn, anzahl: () => Z.length,
+  window.Zettel = { suchListe, seite, sammlung, zaehler, neu, start: setzenAn, anzahl: () => Z.length,
     alle: () => Z.slice(), farbe: n => FARBEN[n.c || 0], ansicht: n => ansichtHtml(n.t, true),
     abhaken: (id, i) => { const n = Z.find(x => x.id === id); if (n) abhaken(n, i); }, springe: id => springe(Z.find(x => x.id === id)), ICON: IC_ZETTEL, LISTE: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>' };
   zaehler(); bald(600);

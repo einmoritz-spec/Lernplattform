@@ -102,7 +102,19 @@ Unterleiste **Klassenleben · Didaktik**. Klassenleben: Kategorien für Rituale,
 
 ## Klassenwerkzeuge und Tafelansicht
 
-`js/klasse/` (kern, timer, laut, arbeitsform, ablauf, ziehen, gruppen, liste) mit `css/klasse.css`, geladen beim ersten Aufruf von `#/klasse/<werkzeug>` (Knopf in der Kopfzeile, Taste k). Klassenlisten, Niveaus und Regeln liegen nur im localStorage des Geräts (`gsp.klassenwerkzeuge`). Aufbau jedes Werkzeugs: Bühne + Steuerleiste unten. Tagesplan: Tagesband (Stunden nummeriert, Pausen gestreift, Breite nach Dauer) und groß Jetzt/Danach; Stunden nehmen ihre Zeiten aus den Klingelzeiten, Pausen füllen die Lücke; bearbeitbar für heute oder je Wochentag. Arbeitsform-Bilder: `js/klasse/arbeitsform-bilder.js`. Vollbild (Knopf oder Taste v, Esc beendet): echte Fullscreen-API, wo vorhanden, sonst trotzdem ohne Portal-Kopf (iPhone); Leisten und Mauszeiger blenden sich nach 3,5 s Ruhe aus, ein laufender Timer bleibt oben rechts sichtbar. Niveaus erscheinen nur nach Klick aufs Auge, sonst gar nicht. Tafelansicht eines Themas: `js/tafel.js`, `css/tafel.css` (Taste t).
+`js/klasse/` (kern, timer, laut, arbeitsform, ablauf, ziehen, gruppen, sitzplan, liste …) mit `css/klasse.css`, geladen beim ersten Aufruf von `#/klasse/<werkzeug>` (Knopf in der Kopfzeile, Taste k). Klassenlisten, Niveaus und Regeln liegen nur im localStorage des Geräts (`gsp.klassenwerkzeuge`). Aufbau jedes Werkzeugs: Bühne + Steuerleiste unten. Tagesplan: Tagesband (Stunden nummeriert, Pausen gestreift, Breite nach Dauer) und groß Jetzt/Danach; Stunden nehmen ihre Zeiten aus den Klingelzeiten, Pausen füllen die Lücke; bearbeitbar für heute oder je Wochentag. Arbeitsform-Bilder: `js/klasse/arbeitsform-bilder.js`. Vollbild (Knopf oder Taste v, Esc beendet): echte Fullscreen-API, wo vorhanden, sonst trotzdem ohne Portal-Kopf (iPhone); Leisten und Mauszeiger blenden sich nach 3,5 s Ruhe aus, ein laufender Timer bleibt oben rechts sichtbar. Niveaus erscheinen nur nach Klick aufs Auge, sonst gar nicht. Tafelansicht eines Themas: `js/tafel.js`, `css/tafel.css` (Taste t).
+
+**Sitzplan** (`js/klasse/sitzplan.js`, `css/sitzplan.css`): je Klasse mehrere Pläne in `k.sitz` (Tische mit Art, Ort, Drehung; `wer` = Platz → Kind; `fest` = festgehaltene Kinder). Der Raum ist schematisch, Namen stehen immer aufrecht. Vorlagen richten sich nach der Kinderzahl, „Setzen“ beachtet die Regeln der Klassenliste und meidet alte Nachbarn. Druck A4 quer, voreingestellt mit Anfangsbuchstaben. Beim Teilen ohne Namen reisen nur die Tische mit.
+
+## Suche
+
+`js/suche.js`, `css/suche.css` (Taste f): Themen, eigene Arbeitsblätter (samt Text der Bausteine), Planungen, Zettel und Notizen, Bausteine, Klassenleben, Arten, Lehrplan, Zeitschriften, Werkzeuge und Seiten. Umlaute werden als ae/oe/ue verglichen. Das Baustein-Verzeichnis `daten/bausteine-suche.json` erzeugt `python3 tools/bausteine_index.py` – **nach neuen oder umbenannten Bausteinen laufen lassen**. Treffer öffnen `#/arbeitsblatt?baustein=…` (Baustein-Browser an der Stelle, eingefügt wird erst beim Antippen). Neue Werkzeuge und Seiten in die Liste `SEITEN` eintragen.
+
+## Beobachtungen
+
+`js/beobachtung/` (tresor, seite), `css/beobachtung.css`, Druck `css/beobachtung-druck.css`; Unterricht gestalten › Beobachtungen. Klassenübersicht, Verlauf je Kind übers Schuljahr, Erfassen für ein Kind oder die ganze Klasse, Zusammenstellung für Gespräch und Zeugnis (nur Anfangsbuchstabe, Namen im Text ebenso). Der Lernstand je Kind aus den Lernvoraussetzungen geplanter Stunden (`p.lv.rast`) wird mit angezeigt, aber nicht kopiert.
+
+Datenschutz: Jeder Eintrag liegt einzeln mit AES-GCM verschlüsselt unter `gsp.beob.e.<id>`, der Schlüssel dazu mit dem Passwort verschlossen unter `gsp.beob.k` (PBKDF2). Kein Weg zurück ohne Passwort. `gsp.beob.*` ist vom Sync (`gemeinsam/sync.js`) und von Teilen-Links (`gemeinsam/sicherung.js`) ausgenommen und erscheint nie in der Suche oder an der Tafel – das muss so bleiben. Sperrt nach 10 Minuten Ruhe und beim Öffnen der Tafel. Aufs andere Gerät: verschlüsselte Datei.
 
 ## Arbeitsblatt-Editor
 

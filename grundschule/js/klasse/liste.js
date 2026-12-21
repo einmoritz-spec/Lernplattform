@@ -9,6 +9,7 @@
     k.regeln = k.regeln.filter(r => r.a !== id && r.b !== id);
     if (k.fest?.g) delete k.fest.g[id];
     k.gezogen = k.gezogen.filter(x => x !== id);
+    KL.sitz?.kindWeg(k, id);
     if (k.aktuell) k.aktuell.gruppen = k.aktuell.gruppen.map(g => g.filter(x => x !== id)).filter(g => g.length);
     (k.teams || []).forEach(t => t.gruppen = t.gruppen.map(g => g.filter(x => x !== id)).filter(g => g.length));
   }
@@ -23,7 +24,7 @@
   /* nach dem Aufrücken: wer nicht mehr zum Bereich der Klasse passt (nur gemischte Klasse, nur dezent; nichts wird umgestellt) */
   const jgHinweis = (c, jg) => { const j = KL.jahrgang(c); return !j || jg.includes(j) ? "" : j === 5 ? `<i class="kw-jg-aus" data-tip="Weitere Schule – nur von Hand entfernen">weiter</i>` : `<i class="kw-jg-aus" data-tip="Jahrgang ${j} – gehört nicht mehr zum Bereich dieser Klasse">${j}</i>`; };
   function sichern(k) {
-    const daten = { art: "klassenliste", version: 2, klasse: { name: k.name, kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [], fest: k.fest || null, einst: k.einst || {}, ablauf: { raster: k.ablauf?.raster, vorlagen: k.ablauf?.vorlagen || {} } } };
+    const daten = { art: "klassenliste", version: 2, klasse: { name: k.name, kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [], fest: k.fest || null, sitz: k.sitz || null, einst: k.einst || {}, ablauf: { raster: k.ablauf?.raster, vorlagen: k.ablauf?.vorlagen || {} } } };
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([JSON.stringify(daten, null, 1)], { type: "application/json" }));
     a.download = `Klasse ${k.name}.json`.replace(/[^\p{L}\d ._-]/gu, ""); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
@@ -38,6 +39,7 @@
         if (D.klassen.some(x => x !== k && x.name === k.name)) k.name += " (geladen)";
         Object.assign(k, { kinder: q.kinder, spalten: q.spalten?.length ? q.spalten : k.spalten, regeln: q.regeln || [], teams: q.teams || [], fest: q.fest && typeof q.fest === "object" ? q.fest : undefined });
         k.kinder.forEach(c => Schuljahr.bereinige(c));
+        const sitz = KL.sitzPruefen(q.sitz); if (sitz) k.sitz = sitz;
         // ab Version 2 reisen Einstellungen (Ampel, Timer …) und Tagesplan mit
         if (q.einst && typeof q.einst === "object") k.einst = q.einst;
         if (q.ablauf?.vorlagen) k.ablauf = { raster: q.ablauf.raster || k.ablauf.raster, vorlagen: q.ablauf.vorlagen, tage: {}, v2: true };
@@ -120,7 +122,7 @@
       const ok = () => { k.name = $("#kwPName", p).value.trim() || k.name; speichern(); p.remove(); KL.neu(); };
       $("[data-ok]", p).onclick = ok; $("#kwPName", p).onkeydown = e => { if (e.key === "Enter") ok(); }; $("#kwPName", p).select();
     });
-    $("#kwLiLoesch", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Klasse „${esc(k.name)}“ löschen?</div><div class="kw-pop-text">Alle Namen, Niveaus, Regeln, Teams, Einstellungen und der Tagesplan dieser Klasse kommen für 30 Tage in den Papierkorb (Menü › Papierkorb) und werden dann gelöscht.</div><button class="kw-knopf gefahr" data-ok>${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}Löschen</button>`, p => {
+    $("#kwLiLoesch", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Klasse „${esc(k.name)}“ löschen?</div><div class="kw-pop-text">Alle Namen, Niveaus, Regeln, Teams, Sitzpläne, Einstellungen und der Tagesplan dieser Klasse kommen für 30 Tage in den Papierkorb (Menü › Papierkorb) und werden dann gelöscht.</div><button class="kw-knopf gefahr" data-ok>${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}Löschen</button>`, p => {
       $("[data-ok]", p).onclick = () => { Papierkorb.hinein("tafelklasse", k.name, { e: k }).then(da => { if (!da) return; D.klassen = D.klassen.filter(x => x.id !== k.id); D.aktiv = D.klassen[0]?.id || null; speichern(); p.remove(); KL.neu(); }); };
     });
     $("#kwLiSichern", el).onclick = () => sichern(k);

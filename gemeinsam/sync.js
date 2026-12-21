@@ -26,7 +26,7 @@
   const an = () => !!konf()?.raum;
 
   /* ---------- Änderungen bemerken ---------- */
-  const zaehlt = (k) => typeof k === 'string' && k.startsWith('gsp.') && !AUSNAHMEN.includes(k);
+  const zaehlt = (k) => typeof k === 'string' && k.startsWith('gsp.') && !k.startsWith('gsp.beob.') && !AUSNAHMEN.includes(k); // Beobachtungen zu Kindern bleiben auf dem Gerät (js/beobachtung/tresor.js)
   let still = 0, timer = 0, letzte = 0, zahl = 0; // zahl: Änderungen seit dem Öffnen
   function geaendert() {
     if (still || !an()) return;

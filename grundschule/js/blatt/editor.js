@@ -461,6 +461,9 @@ async function zeige(a, teil) {
   if (window.ResizeObserver) new ResizeObserver(() => a4Knopf()).observe($("#abMitte"));
   if (dateiSeite) dateiZeigen(dateiSeite);
   if (browserNach) setTimeout(bausteinBrowser);
+  /* aus der Portal-Suche: #/arbeitsblatt?baustein=<Eintrag> öffnet den Baustein-Browser an dieser Stelle (eingefügt wird erst beim Antippen) */
+  const bz = /[?&]baustein=([^&]+)/.exec(location.hash);
+  if (bz && !geteilt) { history.replaceState(history.state, "", "#/arbeitsblatt"); setTimeout(() => bausteinZeigen(decodeURIComponent(bz[1]))); }
   if (planerNach && planerNach.doc === doc.id) { const p = planerNach; planerNach = null; const b = doc.bs.find(x => x.typ === p.typ); if (b) setTimeout(() => planerOeffnen(b.id, p.ansicht)); }
 }
 let planerNach = null;
@@ -2263,12 +2266,36 @@ function vorschauSvg(r, w) {
   } catch (err) { console.warn(err); }
   bsVorschauCache.set(key, s); return s;
 }
-function bausteinBrowser() {
+/* Einträge eines Bereichs als einheitliche Datensätze (Baustein-Browser, Portal-Suche) */
+const recsVon = b => b.items.map(it => it.gr && it.r ? (r => ({ ...r, name: it.gr + ": " + r.name, such: (it.gr + " " + (it.gr0 || "") + " " + (r.such || r.name)).toLowerCase() }))(recBro(it.r)) : it.r ? recBro(it.r) : (d => d.liste ? { typ: d.typ, vor: JSON.stringify(d.liste.vor), name: d.liste.name, ic: d.ic, such: (d.liste.name + " " + d.name + " " + (d.such || "")).toLowerCase() } : { typ: d.typ, name: d.name, ic: d.ic, such: (d.name + " " + (d.such || "")).toLowerCase() })(it.d));
+/* Verzeichnis aller Bausteine für die Portal-Suche (tools/bausteine_index.py schreibt es nach daten/bausteine-suche.json;
+   ist der Editor schon geladen, nimmt die Suche diese Liste direkt – mit eigenen Namen und ohne ausgeblendete Bausteine) */
+function bausteinListe() {
+  const text = h => String(h ?? "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(), out = [];
+  for (const f of bibDaten()) {
+    if (f.eigene) { for (const e of f.eigene) out.push({ k: "eigen:" + e.id, n: e.name, f: "eigene", b: f.name, ic: B[e.typ]?.ic || "" }); continue; }
+    for (const b of f.bereiche) recsVon(b).forEach((r, i) => {
+      const it = b.items[i], d = it.d, v = d && !d.liste ? varianten(d) : null, name = text(r.name);
+      const e = { k: it.k, n: name, f: f.key, b: b.name || f.name, ic: r.ic || B[r.typ]?.ic || "" }, kl = r.kl || B[r.typ]?.klasse;
+      if (kl) e.kl = kl; if (r.n) e.z = r.n;
+      const wv = v ? [...new Set(v.gruppen.flatMap(g => g[1].map(o => text(o[1]))))].filter(x => x && x !== name) : []; if (wv.length) e.v = wv;
+      const da = new Set(name.toLowerCase().split(/\s+/)), s = [...new Set(text(r.such || d?.such || "").toLowerCase().split(/\s+/))].filter(w => w.length > 2 && !da.has(w)).join(" "); if (s) e.s = s;
+      out.push(e);
+    });
+  }
+  return out;
+}
+function bausteinZeigen(k) {
+  if (k.startsWith("eigen:")) { bibFach = "eigene"; if (bibZu) bibUmschalten(false); baueBib(); return; }
+  bausteinBrowser(k);
+}
+function bausteinBrowser(ziel) {
   $(".ab-bro-bg")?.remove();
   const daten = bibDaten().filter(f => !f.eigene);
   const w = AB.masse(doc?.s || {}).W - 2 * (doc?.s?.rand ?? 14);
-  const recsVon = b => b.items.map(it => it.gr && it.r ? (r => ({ ...r, name: it.gr + ": " + r.name, such: (it.gr + " " + (it.gr0 || "") + " " + (r.such || r.name)).toLowerCase() }))(recBro(it.r)) : it.r ? recBro(it.r) : (d => d.liste ? { typ: d.typ, vor: JSON.stringify(d.liste.vor), name: d.liste.name, ic: d.ic, such: (d.liste.name + " " + d.name + " " + (d.such || "")).toLowerCase() } : { typ: d.typ, name: d.name, ic: d.ic, such: (d.name + " " + (d.such || "")).toLowerCase() })(it.d));
   let fach = ["fav", "zul"].includes(bibFach) || !daten.some(f => f.key === bibFach) ? (daten.find(f => f.key === "mathe") || daten[0]).key : bibFach, ber = null, q = "";
+  let zielRec = null;
+  if (typeof ziel === "string") for (const f of daten) for (const b of f.bereiche) { const i = b.items.findIndex(it => it.k === ziel); if (i >= 0 && !zielRec) { zielRec = recsVon(b)[i]; fach = f.key; ber = f.bereiche.filter(x => x.name).length > 1 ? b.name || null : null; } }
   const ov = document.createElement("div"); ov.className = "ab-bro-bg";
   const navKn = (k, name, n, ic) => `<button data-bf="${esc(k)}">${svgP(ic)}<span>${esc(name)}</span>${n != null ? `<small>${n}</small>` : ""}</button>`;
   ov.innerHTML = `<div class="ab-bro"><div class="ab-bro-kopf">${IC.suche}<input type="search" placeholder="Baustein suchen"><button class="knopf leise" data-bro="designer">${svgP(RAIL_EXTRA.designer[1])}Eigenes Format gestalten</button><button class="ab-ik" data-bro="zu" data-tip="Schließen (Esc)">${IC.zu}</button></div>
@@ -2321,6 +2348,12 @@ function bausteinBrowser() {
     ziehStart(e, { neu: r.typ, preset: r.preset, vor: r.vor, klick: zu });
   };
   zeige();
+  if (zielRec) {
+    const s = JSON.stringify([zielRec.typ, zielRec.preset, zielRec.vor, zielRec.samml]);
+    const kt = $$(".ab-bro-karte", raster).find(x => { const r = JSON.parse(x.dataset.rec); return JSON.stringify([r.typ, r.preset, r.vor, r.samml]) === s; });
+    if (kt) { kt.classList.add("ziel"); inEl.scrollTop += kt.getBoundingClientRect().top - inEl.getBoundingClientRect().top - Math.max(20, (inEl.clientHeight - kt.offsetHeight) / 2); }
+    return;
+  }
   if (!beruehrung()) inp.focus({ preventScroll: true });
 }
 
@@ -5556,7 +5589,7 @@ function ausgabeIn(h, seite) {
   h.onclick = e => { const b = e.target.closest(".ab-ausgabe"); if (!b) return; const { wie, art } = b.dataset; if (wie === "druck") drucken(art); else exportieren(wie, art); };
 }
 return { zeige, weg, neuZeichnen: () => { try { zeichne(); } catch (err) { console.error(err); } },
-  dateiZeigen, galerie, formatOeffnen, bibNeu: () => { bsVorschauCache?.clear?.(); baueBib(); },
+  dateiZeigen, galerie, formatOeffnen, bausteinListe, bibNeu: () => { bsVorschauCache?.clear?.(); baueBib(); },
   bereicheVon: fach => (UNTER[fach] || []).map(u => u[0]),
   waehle: id => { if (!doc?.bs.some(b => b.id === id)) return; wahl = id; wahlFrei = null; zeichne(); zeigeEig(); } };
 })();

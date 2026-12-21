@@ -1,0 +1,104 @@
+/* Sitzplan (js/klasse/sitzplan.js): alle Maße in Raum-Einheiten × --u */
+.kw-sitz{gap:clamp(8px,1.6cqh,18px)}
+.kw-sitz .kw-buehne{min-height:0;position:relative;display:block}
+.kw-s-flaeche{position:absolute;inset:0;overflow:auto;display:flex;scrollbar-width:none}
+.kw-s-flaeche::-webkit-scrollbar{display:none}
+.kw-s-raum{position:relative;flex:none;margin:auto;font-family:Andika,Nunito,sans-serif;font-weight:700}
+.kw-sitz.stellen .kw-s-raum{border-radius:18px;background:radial-gradient(circle,color-mix(in srgb,var(--tinte) 13%,transparent) 1px,transparent 1.2px) 0 0/calc(var(--u)*5) calc(var(--u)*5);box-shadow:0 0 0 1px var(--linie)}
+.kw-s-tafel,.kw-s-tisch{position:absolute;left:calc((var(--x) - var(--x0))*var(--u));top:calc((var(--y) - var(--y0))*var(--u))}
+.kw-s-tafel{width:calc(48*var(--u));height:calc(4*var(--u));border-radius:calc(1.2*var(--u));background:#3d5348;color:#f4f6f2;display:grid;place-items:center;font-size:calc(2.5*var(--u));line-height:1;letter-spacing:.04em}
+/* Tisch: eine Fläche, die Namen stehen an ihren Plätzen; Stühle als kleine Bögen dahinter */
+.kw-s-tisch{width:calc(var(--b)*var(--u));height:calc(var(--h)*var(--u));display:grid;grid-template-columns:repeat(var(--sp),1fr);grid-template-rows:repeat(var(--z),1fr);isolation:isolate}
+.kw-s-tisch::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:calc(1.7*var(--u));background:var(--karte);box-shadow:0 calc(.25*var(--u)) calc(1.1*var(--u)) rgba(30,38,51,.11),0 0 0 1px color-mix(in srgb,var(--tinte) 9%,transparent);transition:box-shadow .15s}
+.kw-s-platz{position:relative;min-width:0;display:grid;place-items:center}
+.kw-s-platz::before{content:"";position:absolute;z-index:-2;border-radius:calc(1*var(--u));background:color-mix(in srgb,var(--tinte) 17%,var(--papier,#faf9f6))}
+.kw-s-platz[data-st=u]::before,.kw-s-platz[data-st=o]::before{left:27%;right:27%;height:calc(2.7*var(--u))}
+.kw-s-platz[data-st=u]::before{bottom:calc(-1.75*var(--u))}
+.kw-s-platz[data-st=o]::before{top:calc(-1.75*var(--u))}
+.kw-s-platz[data-st=l]::before,.kw-s-platz[data-st=r]::before{top:20%;bottom:20%;width:calc(2.7*var(--u))}
+.kw-s-platz[data-st=l]::before{left:calc(-1.75*var(--u))}
+.kw-s-platz[data-st=r]::before{right:calc(-1.75*var(--u))}
+.kw-s-tisch.a-k::before{border-radius:calc(4.4*var(--u));inset:calc(.7*var(--u)) calc(.5*var(--u))}
+.kw-s-tisch.a-p{place-items:center;color:var(--hell);font-size:calc(2.8*var(--u))}
+.kw-s-tisch.a-p::before{background:var(--flaeche);box-shadow:0 0 0 1px var(--linie)}
+.kw-s-name{position:relative;font-size:var(--fs,20px);line-height:1.15;color:var(--tinte);white-space:nowrap;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;border-radius:calc(1.3*var(--u,8px))}
+.kw-s-platz .kw-s-name{position:absolute;inset:calc(.75*var(--u));display:grid;place-items:center;transition:background .15s}
+.kw-s-platz .kw-s-name:hover{background:color-mix(in srgb,var(--akzent) 7%,transparent)}
+.kw-s-name.gew{background:var(--akzent-hell)!important;color:var(--akzent);box-shadow:0 0 0 2px var(--akzent)}
+.kw-s-name.fehlt{opacity:.32}
+.kw-s-name.unterwegs{opacity:.2}
+.kw-s-name.fliegt{z-index:5;pointer-events:none}
+.kw-s-tisch:has(.fliegt){z-index:4}
+.kw-s-fest{position:absolute;right:0;top:0;width:calc(2.6*var(--u));height:calc(2.6*var(--u));min-width:11px;min-height:11px;color:var(--hell);transition:opacity .4s}
+.kw-s-fest svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+body.kw-ruhig .kw-s-fest{opacity:0}
+/* freie Plätze zeigen sich, sobald ein Kind gewählt ist oder gezogen wird */
+.kw-s-platz::after{content:"";position:absolute;inset:calc(.75*var(--u));border-radius:calc(1.3*var(--u));pointer-events:none;transition:background .15s}
+.kw-sitz.zieht .kw-s-platz:not(.voll)::after,.kw-sitz:not(.stellen):has(.gew) .kw-s-platz:not(.voll)::after{background:color-mix(in srgb,var(--akzent) 7%,transparent)}
+.kw-s-platz.ziel::after{background:color-mix(in srgb,var(--akzent) 14%,transparent)!important;box-shadow:0 0 0 2px var(--akzent)}
+.kw-s-geist{position:fixed;z-index:120;pointer-events:none;transform:translate(-50%,-50%);font-family:Andika,Nunito,sans-serif;font-weight:700;line-height:1.15;padding:.35em .7em;border-radius:12px;background:var(--karte);color:var(--akzent);box-shadow:0 12px 32px rgba(30,38,51,.28),0 0 0 2px var(--akzent);white-space:nowrap}
+
+/* Kinder ohne Platz */
+.kw-s-ablage{flex:none;align-self:center;display:flex;flex-wrap:wrap;justify-content:center;gap:7px;max-width:min(1500px,100%);max-height:min(24cqh,190px);overflow:auto;padding:3px;box-sizing:border-box;--fs:clamp(16px,1.35cqw,24px);--u:8px;font-family:Andika,Nunito,sans-serif;font-weight:700}
+.kw-s-ablage[hidden]{display:none}
+.kw-s-ablage .kw-s-name{padding:.28em .72em;border-radius:11px;background:var(--karte);box-shadow:0 1px 3px rgba(30,38,51,.12)}
+.kw-s-warn{flex:none;align-self:center;font:700 14px Nunito,sans-serif;color:var(--grau)}
+
+/* Tische stellen */
+.kw-sitz.stellen .kw-s-tisch{cursor:grab;touch-action:none}
+.kw-sitz.stellen .kw-s-name{pointer-events:none;color:var(--hell)}
+.kw-s-tisch.gew{z-index:3}
+.kw-s-tisch.gew::before{box-shadow:0 0 0 2.5px var(--akzent),0 6px 20px rgba(30,38,51,.16)}
+.kw-s-tisch.zieht{cursor:grabbing;z-index:6}
+.kw-s-leiste{position:absolute;z-index:10;display:flex;gap:2px;padding:4px;border-radius:14px;background:var(--karte);box-shadow:0 8px 26px rgba(30,38,51,.2),0 0 0 1px var(--linie);animation:kwPop .14s ease-out}
+.kw-s-leiste[hidden]{display:none}
+.kw-s-leiste button{position:relative;width:40px;height:40px;border:0;border-radius:10px;background:none;color:var(--grau);display:grid;place-items:center;cursor:pointer}
+.kw-s-leiste button:hover{background:var(--flaeche);color:var(--tinte)}
+.kw-s-leiste button.an{background:var(--akzent-hell);color:var(--akzent)}
+.kw-s-leiste svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kw-s-neu .kw-rund svg{width:26px;height:26px;stroke-width:1.5}
+.kw-s-plan{max-width:200px}
+.kw-s-plan span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.3}
+.kw-s-plan svg{width:15px!important;height:15px!important;flex:none}
+
+/* Vorlagen: Auswahl beim ersten Mal und im Popover */
+.kw-s-start{display:flex!important;flex-direction:column;justify-content:center;align-items:center;gap:clamp(18px,4cqh,44px)}
+.kw-s-start h2{margin:0;font:800 clamp(22px,2.6cqw,40px)/1.2 Nunito,sans-serif;text-align:center}
+.kw-s-vorlagen{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kw-s-start .kw-s-vorlagen{gap:clamp(10px,1.6cqw,26px);width:min(1100px,100%)}
+.kw-s-vorlagen button{border:0;cursor:pointer;border-radius:16px;background:var(--flaeche);padding:10px 10px 9px;display:flex;flex-direction:column;align-items:center;gap:7px;font:700 13.5px Nunito,sans-serif;color:var(--tinte);transition:box-shadow .15s}
+.kw-s-start .kw-s-vorlagen button{background:var(--karte);box-shadow:0 1px 4px rgba(30,38,51,.09);border-radius:22px;padding:clamp(12px,1.6cqw,24px);gap:clamp(8px,1.2cqw,16px);font-size:clamp(14px,1.35cqw,20px)}
+.kw-s-vorlagen button:hover{box-shadow:0 0 0 2px var(--akzent)}
+.kw-s-mini{width:100%;display:block}
+.kw-s-mini rect{stroke:none;fill:color-mix(in srgb,var(--akzent) 26%,var(--karte))}
+.kw-s-mini .t{fill:#3d5348}
+.kw-pop.kw-s-vpop{width:min(520px,calc(100vw - 16px));max-width:none;box-sizing:border-box}
+.kw-pop.kw-s-ppop{width:290px;gap:8px}
+.kw-s-pe .kw-s-mini{width:58px;flex:none}
+.kw-s-pk{border-top:1px solid var(--linie);padding-top:6px}
+.kw-s-pe.kw-kw-eintrag{display:flex;align-items:center;gap:11px;padding:7px 9px;height:auto}
+.kw-s-pe.kw-kw-eintrag b{flex:1;min-width:0;text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kw-s-pe.kw-kw-eintrag .kw-s-mini{fill:none;height:auto}
+
+@media (max-width:600px){
+  .kw-seite>.kw-sitz .kw-s-flaeche{inset:0 calc(-1*clamp(14px,3cqw,44px))} /* Plan läuft bis an den Bildschirmrand */
+  .kw-seite>.kw-sitz .kw-s-raum{margin-inline:14px}
+  .kw-seite>.kw-sitz .kw-s-raum::after{content:"";position:absolute;left:100%;width:14px;height:1px}
+  .kw-s-start .kw-s-vorlagen,.kw-s-vpop .kw-s-vorlagen{grid-template-columns:repeat(2,1fr)}
+  .kw-sitz .kw-s-ablage{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;max-width:100%;scrollbar-width:none;touch-action:pan-x}
+  .kw-sitz .kw-s-ablage .kw-s-name{touch-action:pan-x;flex:none}
+  .kw-sitz .kw-knopf.gross svg{display:none}
+  .kw-sitz .kw-dock{flex-wrap:nowrap;gap:6px}
+  .kw-sitz.stellen .kw-dock{flex-wrap:wrap}
+  .kw-s-plan{max-width:112px;padding:0 10px}
+  .kw-sitz .kw-dock .kw-rund{width:40px;height:40px}
+}
+.kw-feld .kw-s-vorlagen{gap:8px}
+.kw-feld .kw-s-start h2{font-size:clamp(15px,3.4cqmin,26px)}
+.kw-feld .kw-s-start .kw-s-vorlagen button{padding:clamp(6px,1.8cqmin,16px);font-size:clamp(11px,2.6cqmin,17px)}
+html.gs-dunkel .kw-s-tafel{background:#4d675a}
+html.gs-dunkel .kw-s-mini .t{fill:#5d7a6b}
+html.gs-dunkel .kw-s-tisch::before{box-shadow:0 2px 8px rgba(0,0,0,.35),0 0 0 1px var(--linie)}
+html.gs-dunkel .kw-s-tisch.gew::before{box-shadow:0 0 0 2.5px var(--akzent)}
+html.gs-dunkel .kw-s-platz::before{background:color-mix(in srgb,var(--tinte) 24%,#1b1d20)}
+@media (prefers-reduced-motion:reduce){.kw-s-leiste{animation:none}}

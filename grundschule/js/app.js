@@ -1376,109 +1376,8 @@ function lupe(src, titel, t) {
   $("#lupe").hidden = false;
 }
 
-/* ---------- Suche ---------- */
-const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss");
-let suchAuswahl = 0;
-function sucheAuf() {
-  $("#suche").hidden = false; const i = $("#suchEingabe"); i.value = ""; suchen(""); i.focus();
-  if (!Z.kl) klassenleben().then(() => { if (!$("#suche").hidden && i.value) suchen(i.value); });
-  if (!Z.arten && window.Artenbrowser) { Z.arten = []; Artenbrowser.suchListe().then(l => { Z.arten = l; if (!$("#suche").hidden && i.value) suchen(i.value); }).catch(() => {}); }
-  if (!Z.vsuche) { Z.vsuche = {}; fetch("daten/volltext/suche.json").then(r => r.json()).then(d => {
-    for (const k in d) Z.vsuche[k] = { roh: d[k], n: norm(d[k]) };
-    if (!$("#suche").hidden && i.value) suchen(i.value);
-  }).catch(() => {}); }
-}
-function suchen(q) {
-  const box = $("#suchTreffer"), w = norm(q).split(/\s+/).filter(Boolean);
-  let erg = [];
-  if (!w.length) erg = Z.zuletzt.map(k => Z.index.find(t => themaKey(t) === k)).filter(Boolean).slice(0, 8).map(t => ({ t, s: 0 }));
-  else for (const t of Z.index) {
-    if (!passtLand(t)) continue;
-    const ti = norm(t.titel), tx = norm(t.text);
-    let s = 0, ok = true;
-    for (const x of w) { if (ti.includes(x)) s += 10; else if (tx.includes(x)) s += 1 + Math.min(4, tx.split(x).length - 1) * .3; else { ok = false; break; } }
-    if (ok) erg.push({ t, s });
-  }
-  erg.sort((a, b) => b.s - a.s); erg = erg.slice(0, 30);
-  const lpErg = [];
-  if (w.length) for (const id in Z.knoten) {
-    const r = Z.knoten[id];
-    if (Z.land !== "alle" && r.land !== Z.land && !RAHMEN[r.land]) continue;
-    if (!planAn(r.land, r.key)) continue;
-    if (r.fach && FAECHER[r.fach] && !fachAn(r.fach)) continue;
-    const ti = norm(r.k.titel), tx = norm(r.text);
-    let s = 0, ok = true;
-    for (const x of w) { if (ti.includes(x)) s += 5; else if (tx.includes(x)) s += 1; else { ok = false; break; } }
-    if (ok) lpErg.push({ r, s });
-  }
-  lpErg.sort((a, b) => b.s - a.s);
-  suchAuswahl = 0;
-  const auszug = t => {
-    if (!w.length) return esc(t.kurz);
-    const tx = t.text, n = norm(tx), p = n.indexOf(w[0]);
-    if (p < 0 || norm(t.titel).includes(w[0])) return esc(t.kurz);
-    let s = esc(tx.slice(Math.max(0, p - 50), p + 90));
-    for (const x of w) s = s.replace(new RegExp("(" + x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>");
-    return "… " + s + " …";
-  };
-  box.innerHTML = erg.length ? erg.map(({ t }, i) => `<a href="#/thema/${t.fach}/${t.id}" class="${i === 0 ? "sel" : ""}">
-    <span class="f" style="background:var(--${t.fach})"></span><img src="${esc(t.bild)}" alt=""><span><b>${esc(t.titel)}</b><small>${auszug(t)}</small></span></a>`).join("")
-    : "";
-  if (lpErg.length) box.innerHTML += `<div class="such-tr">Lehrplan</div>` + lpErg.slice(0, 12).map(({ r }) => {
-    const n = norm(r.text), p = n.indexOf(w[0]);
-    let a = esc(r.text.slice(Math.max(0, p - 40), p + 90));
-    for (const x of w) a = a.replace(new RegExp("(" + x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>");
-    return `<a href="#/lehrplan/${r.key}/${r.land}/${r.k.id}" class="lp-tr"><span class="f" style="background:var(--${r.fach})"></span><span class="lk">${lpName(r.land)[1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span><span><b>${esc(r.k.titel)}</b><small>${esc(r.stufe)} · ${esc(r.bereich)} · … ${a} …</small></span></a>`;
-  }).join("");
-  if (w.length && Z.arten?.length) {
-    const arErg = [];
-    for (const x of Z.arten) {
-      const n = norm([x.a.name, ...x.a.alias].join(" ")), l = norm(x.a.latein);
-      let s = 0, ok = true;
-      for (const y of w) { if (n.startsWith(y)) s += 6; else if (n.includes(y)) s += 4; else if (l.includes(y)) s += 1; else { ok = false; break; } }
-      if (ok) arErg.push({ ...x, s: s + (x.a.kern ? .5 : 0) });
-    }
-    arErg.sort((x, y) => y.s - x.s);
-    if (arErg.length) box.innerHTML += `<div class="such-tr">Arten</div>` + arErg.slice(0, 10).map(({ a, thema }) =>
-      `<a href="#/thema/sachunterricht/${thema}?art=${encodeURIComponent(a.id)}" class="lp-tr ar-tr"><span class="f" style="background:var(--sachunterricht)"></span>${a.bilder[0] ? `<img src="${esc(a.bilder[0].src)}" alt="">` : ""}<span><b>${esc(a.name)}</b><small>${esc([a.latein, a.gruppe, a.untergruppe].filter(Boolean).join(" · "))}</small></span></a>`).join("");
-  }
-  if (w.length && Z.kl?.eintraege?.length) {   // Klassenleben: Spiele, Rituale, Bewegungspausen …
-    const klErg = [];
-    for (const e of Z.kl.eintraege) {
-      const ti = norm(e.titel), tx = norm(e.kurz + " " + e.unter + " " + (e.kinder || []).join(" ") + " " + (e.teile || []).map(t => t.titel).join(" "));
-      let s = 0, ok = true;
-      for (const x of w) { if (ti.includes(x)) s += 5; else if (tx.includes(x)) s += 1; else { ok = false; break; } }
-      if (ok) klErg.push({ e, s });
-    }
-    klErg.sort((a, b) => b.s - a.s);
-    if (klErg.length) box.insertAdjacentHTML(klErg[0].s >= 5 * w.length ? "afterbegin" : "beforeend", `<div class="such-tr">Klassenleben</div>` + klErg.slice(0, 8).map(({ e }) => {
-      const k = Z.kl.kategorien.find(x => x.id === e.kategorie);
-      return `<a href="${e.sammlung ? `#/thema/${e.sammlung}?abschnitt=exkursion` : `#/gestalten/klassenleben/${e.kategorie}/${e.id}`}" class="lp-tr"><span class="f" style="background:${k?.farbe || "var(--zs-fm)"}"></span><span><b>${esc(e.titel)}</b><small>${esc(k?.name || "")} · ${esc(e.unter)} · ${esc(e.kurz)}</small></span></a>`;
-    }).join(""));
-    $$("a", box).forEach((a, i) => a.classList.toggle("sel", i === 0));
-  }
-  if (w.length) {
-    const zsErg = [];
-    for (const h of Z.hefte) for (const a of h.artikel) {
-      const ti = norm(a.titel), tx = norm(a.text + " " + a.material + " " + h.titel), v = Z.vsuche?.[`${h.id}|${a.seite}`];
-      let s = 0, ok = true, imText = null;
-      for (const x of w) {
-        if (ti.includes(x)) s += 5; else if (tx.includes(x)) s += 1;
-        else if (v && v.n.includes(x)) { s += .4; imText ??= x; } else { ok = false; break; }
-      }
-      if (ok) zsErg.push({ a, s: s + (a.art === "Unterrichtsidee" ? .5 : 0), v: imText && v, x: imText });
-    }
-    zsErg.sort((x, y) => y.s - x.s);
-    const stelle = (v, x) => {
-      const p = v.n.indexOf(x); let t = esc(v.roh.slice(Math.max(0, p - 50), p + 90));
-      for (const y of w) t = t.replace(new RegExp("(" + y.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>");
-      return "… " + t + " …";
-    };
-    if (zsErg.length) box.innerHTML += `<div class="such-tr">Zeitschriften</div>` + zsErg.slice(0, 12).map(({ a, v, x }) =>
-      `<a href="#" data-zs="${a.heft.id}|${a.seite}" class="lp-tr"><span class="f" style="background:var(--zs-${a.heft.reihe})"></span><span class="lk">${zsHeftName(a.heft)}</span><span><b>${esc(a.titel)}</b><small>${esc(a.art)}${a.klassen ? " · " + zsKlasse(a) : ""} · ${v ? stelle(v, x) : a.text.replace(/<[^>]+>/g, "").slice(0, 110) + "…"}</small></span></a>`).join("");
-  }
-  if (!box.innerHTML) box.innerHTML = `<div class="nix">${w.length ? "Nichts gefunden." : ""}</div>`;
-}
+/* ---------- Suche: js/suche.js ---------- */
+const sucheAuf = () => Suche.auf();
 
 /* ---------- Info ---------- */
 function infoAuf() {
@@ -1809,14 +1708,18 @@ async function klassenleben() {
 }
 async function zeigeGestalten(teil, schluessel, eintrag) {
   if (teil && ZS_DIDAKTIK[teil]) { location.replace("#/gestalten/didaktik/" + teil); return; }   // alte Links
-  const bereich = ["didaktik", "planung", "jahr"].includes(teil) ? teil : "klassenleben";
+  const bereich = ["didaktik", "planung", "jahr", "beobachtungen"].includes(teil) ? teil : "klassenleben";
   kopf("gestalten");
-  unterleiste((NUR_PLANUNG ? [["planung", "Stundenplanung"]] : [["klassenleben", "Klassenleben"], ["didaktik", "Didaktik"], ["planung", "Stundenplanung"], ["jahr", "Jahresplan"]]).map(([k, n]) =>
+  unterleiste((NUR_PLANUNG ? [["planung", "Stundenplanung"]] : [["klassenleben", "Klassenleben"], ["didaktik", "Didaktik"], ["planung", "Stundenplanung"], ["jahr", "Jahresplan"], ["beobachtungen", "Beobachtungen"]]).map(([k, n]) =>
     `<a href="#/gestalten/${k}" class="ul-l ${bereich === k ? "aktiv" : ""}">${n}</a>`).join(""));
   if (bereich === "didaktik") return zeigeDidaktik(schluessel);
   if (bereich === "planung" || bereich === "jahr") {
     try { await planungLaden(); } catch { haupt().innerHTML = `<div class="seite leer">Die Planung konnte nicht geladen werden.</div>`; return; }
     return bereich === "jahr" ? Jahresplan.zeige(haupt(), { Z, LAENDER, FAECHER }) : Planung.zeige(haupt(), schluessel, { Z, LAENDER, thema, daten: schluessel === "teilen" ? eintrag : "" });
+  }
+  if (bereich === "beobachtungen") {
+    try { await Promise.all([planungLaden(), cssLaden("css/beobachtung.css"), ladeSkript("js/beobachtung/tresor.js"), ladeSkript("js/beobachtung/seite.js")]); } catch { haupt().innerHTML = `<div class="seite leer">Die Beobachtungen konnten nicht geladen werden.</div>`; return; }
+    return Beobachtungen.zeige(haupt(), schluessel, eintrag, { Z, LAENDER, fachAn });
   }
   const kl = await klassenleben();
   const kat = kl.kategorien.find(k => k.id === schluessel);
@@ -1875,7 +1778,7 @@ addEventListener("hashchange", e => {
   const alt = new URL(e.oldURL).hash, neu = location.hash;
   if (/^#\/klasse/.test(neu) && !/^#\/klasse/.test(alt)) try { sessionStorage.setItem("gsp.kwZurueck", alt || "#/"); } catch { }
 });
-const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "aktiv", "blatt", "thema", "bild", "raster", "liste", "stift"];
+const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "thema", "bild", "raster", "liste", "stift"];
 /* Stylesheet einhängen und warten, bis es da ist (sonst blitzt das Werkzeug kurz ohne Gestaltung auf) */
 function cssLaden(href) {
   const da = document.querySelector(`link[href="${href}"]`);
@@ -1889,7 +1792,7 @@ function klasseVorbereiten(lader) {
   if (lader) klasseFortschritt = lader;
   return klasseLaden ||= (async () => {
     let n = 0; klasseFortschritt?.setze(.05);
-    await Promise.all([window.Schuljahr?.laden(), cssLaden("css/klasse.css"), ...KLASSE_DATEIEN.map(d => ladeSkript(`js/klasse/${d}.js`).then(() => klasseFortschritt?.setze(.05 + ++n / KLASSE_DATEIEN.length * .9)))]);
+    await Promise.all([window.Schuljahr?.laden(), cssLaden("css/klasse.css"), cssLaden("css/sitzplan.css"), ...KLASSE_DATEIEN.map(d => ladeSkript(`js/klasse/${d}.js`).then(() => klasseFortschritt?.setze(.05 + ++n / KLASSE_DATEIEN.length * .9)))]);
   })().catch(e => { klasseLaden = null; throw e; }).finally(() => { klasseFortschritt = null; });
 }
 async function zeigeKlasse(werkzeug) {
@@ -2062,16 +1965,7 @@ function binden() {
   window.addEventListener("papierkorb-geholt", () => { if (!/^#\/arbeitsblatt/.test(location.hash)) route(); });
   $("#kTeilen").onclick = () => window.LernplattformTeilen?.oeffnen({ akzent: "var(--akzent)", flaeche: "var(--flaeche)" });
   $("#kFaecher").onclick = einstellungenAuf;
-  $("#suchEingabe").oninput = e => suchen(e.target.value);
-  $("#suchEingabe").onkeydown = e => {
-    const as = $$("#suchTreffer a");
-    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-      e.preventDefault(); suchAuswahl = Math.max(0, Math.min(as.length - 1, suchAuswahl + (e.key === "ArrowDown" ? 1 : -1)));
-      as.forEach((a, i) => a.classList.toggle("sel", i === suchAuswahl)); as[suchAuswahl]?.scrollIntoView({ block: "nearest" });
-    }
-    if (e.key === "Enter" && as[suchAuswahl]) { location.hash = as[suchAuswahl].getAttribute("href"); $("#suche").hidden = true; }
-  };
-  $("#suchTreffer").onclick = () => $("#suche").hidden = true;
+  Suche.binden({ Z, FAECHER, RAHMEN, themaKey, passtLand, planAn, fachAn, lpName, zsHeftName, zsKlasse, klassenleben });
   $$(".overlay").forEach(o => o.addEventListener("click", e => { if (e.target === o || o.id === "lupe" && !e.target.closest("a")) o.hidden = true; }));
 
   document.addEventListener("keydown", e => {

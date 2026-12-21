@@ -273,8 +273,18 @@
     const a = k.ablauf || {}, t = a.tage?.[heute()];
     const p = { v: 1, name: k.name, einst: k.einst || {}, ablauf: { raster: a.raster, vorlagen: a.vorlagen || {}, tage: t ? { [heute()]: t } : {}, v2: true } };
     if (ausListe().length) p.aus = [...ausListe()];
+    /* Sitzplan: ohne Namen nur die Tische, mit Klasse auch, wer wo sitzt */
+    if (k.sitz?.plaene?.length) p.sitz = { aktiv: k.sitz.aktiv, plaene: k.sitz.plaene.map(q => ({ id: q.id, name: q.name, tische: q.tische, ...(art === "klasse" ? { wer: q.wer, fest: q.fest } : {}) })) };
     if (art === "klasse") Object.assign(p, { kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [], fest: k.fest || null, weg: k.weg });
     return p;
+  }
+  /* Sitzpläne aus einem Link oder einer Datei: nur bekannte Felder */
+  function sitzPruefen(s) {
+    if (!s || !Array.isArray(s.plaene)) return null;
+    const plaene = s.plaene.filter(q => q && Array.isArray(q.tische)).slice(0, 30).map(q => ({ id: String(q.id || uid()), name: String(q.name || "Sitzplan").slice(0, 30),
+      tische: q.tische.filter(t => t && /^[ezvskp]$/.test(t.a) && isFinite(t.x) && isFinite(t.y)).slice(0, 80).map(t => ({ id: String(t.id).replace(/[^\w-]/g, ""), a: t.a, x: +t.x, y: +t.y, r: [90, 180, 270].includes(t.r) ? t.r : 0 })),
+      wer: q.wer && typeof q.wer === "object" ? Object.fromEntries(Object.entries(q.wer).map(([a, b]) => [String(a), String(b)])) : {}, fest: Array.isArray(q.fest) ? q.fest.map(String) : [] }));
+    return plaene.length ? { aktiv: String(s.aktiv || plaene[0].id), plaene } : null;
   }
   /* übernommen wird immer als neue Klasse – vorhandene werden nie überschrieben */
   async function uebernehmen(text) {
@@ -289,6 +299,7 @@
       if (p.einst && typeof p.einst === "object") k.einst = p.einst;
       if (Array.isArray(p.aus)) D.aus = p.aus.filter(x => typeof x === "string").slice(0, 40);
       if (p.ablauf && typeof p.ablauf === "object") k.ablauf = { raster: p.ablauf.raster, vorlagen: p.ablauf.vorlagen || {}, tage: p.ablauf.tage || {}, v2: true };
+      if (sitzPruefen(p.sitz)) k.sitz = sitzPruefen(p.sitz);
       if (Array.isArray(p.kinder)) {
         k.kinder = p.kinder.filter(c => c && c.id && c.name).map(c => ({ id: String(c.id), name: String(c.name).slice(0, 60), n: c.n && typeof c.n === "object" ? c.n : {}, ...(jgNorm(c.j) ? { j: jgNorm(c.j), ...(window.Schuljahr.gueltig(c.js) ? { js: c.js } : {}) } : {}) }));
         if (Array.isArray(p.spalten) && p.spalten.length) k.spalten = p.spalten;
@@ -321,7 +332,7 @@
         <div class="kw-te-links">
           <div class="kw-te-wahl">
             <button data-a="tool"><b>Nur das Tafeltool</b><small>leer</small></button>
-            ${k ? `<button data-a="einr"><b>Mit Einrichtung</b><small>Einstellungen, Tagesplan, Anordnung · ohne Namen</small></button>
+            ${k ? `<button data-a="einr"><b>Mit Einrichtung</b><small>Einstellungen, Tagesplan, Tische · ohne Namen</small></button>
             ${kannKrypto() ? `<button data-a="klasse"><b>Mit ${/^klasse\b/i.test(k.name) ? "" : "Klasse "}${esc(k.name)}</b><small>alles, auch die ${k.kinder.length} Namen · verschlüsselt</small></button>` : ""}` : ""}
           </div>
           <div class="kw-pw" data-pwzeile hidden><input type="password" id="kwTePw" autocomplete="new-password" autocapitalize="off" spellcheck="false" placeholder="Passwort festlegen (mind. 6 Zeichen)">
@@ -635,7 +646,7 @@
   const FARBEN = ["#dbe7fc", "#fde1d8", "#d7f0e0", "#fdf0c4", "#e9defb", "#d6eef6", "#fbe0ec", "#e8ecd2", "#f6e3cf", "#dfe4f2"];
   const FARB_RAND = ["#5b8fe6", "#e58466", "#4fae7a", "#d9a92c", "#9473db", "#4aa3c4", "#d9729c", "#8f9a4c", "#c98a4c", "#7182b3"];
 
-  window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, jahrgang, jgZaehlt, jgNorm, jahrgaenge, einst,
+  window.KL = { sitzPruefen, D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, jahrgang, jgZaehlt, jgNorm, jahrgaenge, einst,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
     get aktiv() { return aktivW; }, sichtbar, zeigbar, ausblenden, get ausgeblendet() { return [...ausListe()]; }, obenNeu: () => oben(), nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, geh, neuLaden, anzeigeZeit,
     liste: () => REIHE.filter(inLeisteZeigen).map(w => ({ w, name: W[w].name, ic: W[w].ic || "M4 4h16v16H4z" })), ICON_EINST, AUGE, AUGE_ZU };

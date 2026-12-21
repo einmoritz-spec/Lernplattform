@@ -64,7 +64,7 @@ section{padding:56px 0}
   <div><b style="color:var(--deutsch)">166</b><span>Arbeitsblatt-Bausteine</span></div>
   <div><b style="color:var(--su)">109</b><span>Zeitschriftenhefte</span></div>
   <div><b style="color:var(--gest)">86</b><span>Ideen im Klassenleben</span></div>
-  <div><b style="color:var(--werken)">12</b><span>Klassenwerkzeuge</span></div>
+  <div><b style="color:var(--werken)">13</b><span>Klassenwerkzeuge</span></div>
   <div><b style="color:var(--sg)">5</b><span>Lehrplanquellen</span></div>
 </div></div>
 
@@ -204,7 +204,7 @@ const ST=[
 {g:"Orientierung",id:"start",ziel:"#/",f:"var(--mathe)",t:"Startseite",weg:"Logo antippen",img:"start",p:[
  [96,28,"Logo und Fachwechsel","Ein Klick aufs Logo führt immer zur Startseite zurück, über den kleinen Pfeil daneben wechselt man zu Mathe oder Englisch der Lernplattform."],
  [230,28,"Bundesland","Hessen, Thüringen, Sachsen-Anhalt oder alle. Das Land bestimmt, welche Themen, Lehrplanbezüge und Fächer (Schulgarten, Werken nur Thüringen) erscheinen."],
- [1040,98,"Suche","Sucht in allen Themen, Lehrplänen, Arten und Klassenleben-Ideen. Überall auch mit f erreichbar."],
+ [1040,98,"Suche","Findet Themen, Bausteine, eigene Arbeitsblätter, Planungen und Zettel, Lehrplan, Klassenleben und Zeitschriften. Überall auch mit f erreichbar."],
  [640,838,"Fächer","Mathematik, Deutsch, Sachunterricht, Schulgarten, Werken und Unterricht gestalten als Leiste am unteren Rand; der Name erscheint beim Überfahren. Ohne Widgets stehen die Fächer groß in der Mitte unter Datum und Suche."],
  [938,838,"Arbeitsblätter","Meine Blätter und ein neues Blatt."],
  [1344,98,"Anpassen","Widgets ein- und ausschalten, am Griff verschieben und in drei Größen (S, M, L) stellen. Alles bleibt gespeichert. Ohne Widgets führt „Widgets hinzufügen“ hierher – daneben die Schnellzugriffe Neues Arbeitsblatt, Tafel öffnen und Stunde planen."],
@@ -268,9 +268,13 @@ const ST=[
  [805,180,"Bilder aus den Quellen","Nur Bilder aus Büchern, Fibeln und Duden. Ein Tipp zeigt das Bild groß mit Namen, Tippen ins Bild zoomt heran."]],
  geht:["Bilder besprechen, mit ← / → blättern","Liegt im Tafeltool und lässt sich dort mit Timer o. Ä. anordnen"],k:"t öffnet das Thema im Tafeltool, Esc geht zurück"},
 {g:"Inhalte",id:"suche",ziel:"|suche",f:"var(--mathe)",t:"Suche",weg:"Taste f oder Lupe",img:"suche",p:[
- [720,138,"Suchfeld","Sofort lostippen – gesucht wird im Volltext aller Themen."],
- [740,250,"Treffer mit Fundstelle","Gruppiert nach Art (Themen, Klassenleben, Lehrplan, Arten) und mit hervorgehobenem Suchwort im Satz."]],
- geht:["Mit ↑ / ↓ und Enter ganz ohne Maus","Findet auch Tier- und Pflanzenarten und Lehrplanstellen"],k:"f öffnet, Esc schließt"},
+ [720,138,"Suchfeld","Sofort lostippen – ein Thema, ein Baustein, ein eigenes Blatt oder ein Wort aus einem Zettel."],
+ [700,196,"Bereiche","„Alles“ zeigt je Bereich die besten Treffer. Ein Chip (oder Tab) zeigt nur diesen Bereich, dann alle Treffer."],
+ [560,284,"Thema","Öffnet die Themenseite; steht das Wort im Text, ist die Stelle markiert."],
+ [560,447,"Eigenes","Arbeitsblätter, Stunden, Einheiten, Zettel und Notizen. Ein Zettel führt an die Stelle, an der er klebt."],
+ [600,628,"Bausteine","Öffnet den Baustein-Browser an dieser Stelle – eingefügt wird erst, wenn man die Karte antippt."],
+ [1048,587,"Alle zeigen","Steht eine Zahl daneben, gibt es mehr Treffer in diesem Bereich."]],
+ geht:["Mit ↑ / ↓ und Enter ganz ohne Maus, Tab wechselt den Bereich","Findet auch Werkzeuge und Seiten, z. B. „Sitzplan“ oder „Merkliste“","Tier- und Pflanzenarten, Lehrplanstellen und der Volltext der Zeitschriften","Beobachtungen zu Kindern erscheinen hier nie"],k:"f öffnet, Esc schließt"},
 {g:"Inhalte",id:"menue",ziel:"#/mathe|menue",f:"var(--mathe)",t:"Menü",weg:"☰ oben rechts",img:"menue",p:[
  [1400,122,"Arbeitsblatt, Merkliste, Notizen","Der Editor mit allen Blättern und die gemerkten Themen und Ideen. „Notizen“ zeigt alle Zettel gesammelt mit Herkunft, das Symbol rechts daneben heftet eine neue Notiz an (n)."],
  [1400,300,"Nachschlagen","Lehrpläne von Hessen, Thüringen, Sachsen-Anhalt mit Perspektivrahmen und KMK-Bildungsstandards, der Wortschatz aller Themen mit den Grammatik-Fachbegriffen, alle Friedrich-Hefte, alle Bilder der App und die Unterlagen fürs Referendariat."],
@@ -324,6 +328,15 @@ const ST=[
  [1050,338,"Termine","Elternabend, Wandertag … direkt in die Woche schreiben."],
  [1381,148,"Drucken","Den Plan auf A4 quer bringen."]],
  geht:["Stunden je Thema kommen aus dem Stundenplan der Klasse, Ferien und Feiertage abgezogen","Gemischte Klasse: in der Themenauswahl steht bei Themen, die im Vorjahr eingeplant waren, ein kleines „Vorjahr“","Punkte im Balken: geplante und noch freie Stunden","Sachunterricht und Schulgarten: im Balken „Einheit anlegen“ – passende Stunden kommen mit","In der Ablage unten: Lehrplan-Lücken mit passendem Thema","Glühbirne oben rechts (standardmäßig aus): kleine Hinweise auf Jahreskreis und Feste im jeweiligen Monat","Am Handy: ein Fach zur Zeit; Antippen öffnet Dauer und Beginn"]},
+{g:"Unterricht gestalten",id:"beobachtungen",ziel:"#/gestalten/beobachtungen",f:"var(--gest)",t:"Beobachtungen",weg:"Unterricht gestalten › Beobachtungen",img:"beobachtungen",p:[
+ [518,320,"Verlauf","Das Schuljahr auf einen Blick, eine Zeile je Fach bzw. Kompetenz. Kreis leer: noch nicht, halb: teilweise, voll: sicher; kleiner Punkt: Notiz. Gleiche Themen sind verbunden, Ferien getönt. Antippen springt zum Eintrag."],
+ [381,148,"Zeitraum","Ganzes Schuljahr oder ein Halbjahr."],
+ [220,483,"Bereiche filtern","Einen oder mehrere Bereiche zeigen."],
+ [518,598,"Einträge","Mit Kalenderzeichen: Lernstand aus einer geplanten Stunde (Lernvoraussetzungen) – kommt von selbst dazu. Eigene Einträge lassen sich ändern und löschen."],
+ [1210,390,"Neue Beobachtung","Bereich, Thema, Stand und Text. Schon benutzte Themen werden vorgeschlagen, dann hängt der Verlauf zusammen."],
+ [1231,148,"Für Gespräch und Zeugnis","Alles nach Bereichen geordnet, Zeilen ausblendbar, zum Drucken oder Kopieren – immer nur mit Anfangsbuchstabe."],
+ [1380,148,"Sperren","Schließt sofort. Nach 10 Minuten ohne Bedienung und beim Öffnen der Tafel sperrt es sich von selbst."]],
+ geht:["Übersicht der Klasse: je Kind und Bereich die letzten Stände; „Zuletzt“ sortiert nach den Kindern, zu denen lange nichts notiert ist","„Ganze Klasse“: ein Thema, für jedes Kind ein Tipp","Mit eigenem Passwort verschlüsselt, nur auf diesem Gerät: nicht im Sync, nicht in geteilten Links, nicht in der Suche","⋯ › Auf ein anderes Gerät mitnehmen: verschlüsselte Datei","⋯ › Schuljahr löschen, wenn die Einträge nicht mehr gebraucht werden"]},
 {g:"Unterricht gestalten",id:"woche",ziel:"#/gestalten/planung",f:"var(--gest)",t:"Meine Woche",weg:"Unterricht gestalten › Stundenplanung",img:"planung_woche",p:[
  [75,148,"Klasse","Klassen samt Stundenplan kommen aus dem Tafeltool; weitere im Menü."],
  [193,148,"Woche","‹ › oder ←/→ blättern."],
@@ -424,7 +437,7 @@ const ST=[
  [92,494,"Exportieren und Drucken","Auch von hier aus."]],
  geht:["Mehrere markieren: Strg+Klick einzeln, Umschalt+Klick einen Bereich, Strg+A alle; Entf löscht, Esc hebt auf","Baustein-Verzeichnis: ausgeblendete Bausteine wieder einblenden, ganze Bücher an- und ausschalten"]},
 {g:"Werkzeuge",id:"klasse",ziel:"#/klasse/timer",f:"var(--su)",t:"Klassenwerkzeuge",weg:"Taste k oder Tafelknopf oben",img:"kl_timer",p:[
- [724,36,"Werkzeugleiste","Timer, Lautstärke, Arbeitsform, Tagesplan, Namen ziehen, Gruppen, Aktivierung, Arbeitsblatt, Thema, Bild, Anordnung, Klassenliste."],
+ [724,36,"Werkzeugleiste","Timer, Lautstärke, Arbeitsform, Tagesplan, Namen ziehen, Gruppen, Sitzplan, Aktivierung, Arbeitsblatt, Thema, Bild, Anordnung, Klassenliste."],
  [1317,36,"Stift, Teilen, Anordnen, Schließen","Auf der Tafel zeichnen, nur das Tafeltool teilen, mehrere Werkzeuge nebeneinander."],
  [600,290,"Uhr füllt sich","Die helle Fläche ist die eingestellte Zeit, die Farbe füllt sie auf. Vor dem Start am Zeigerende ziehen; Rechtsklick ändert das Aussehen."],
  [1316,514,"Zeit","Zählt hoch, darunter die Dauer und das Ende als Uhrzeit. Vor dem Start antippen und eine Zeit eintippen."],
@@ -433,6 +446,16 @@ const ST=[
  [1054,844,"Start und Pause","Bei anderen Werkzeugen bleibt die Zeit als kleine Uhr oben links sichtbar."],
  [1274,844,"Einstellungen","Anzeige (Uhr, Uhr + Zeit, Zeit, Rand), Hochzählen oder Ablaufen, Form, Farbe, Bilder für währenddessen und danach, Gong."]],
  geht:["Klassen anlegen – alles Klassenspezifische wird je Klasse gespeichert","Stoppuhr zählt volle Minuten als Zahl in der Mitte des Zifferblatts","Klassendaten bleiben nur auf dem Gerät, geteilte Links mit Klasse nur mit Passwort","Gruppen mit kurzer Animation einteilen","Tafeltool teilen per Link oder QR-Code – nur das Werkzeug, mit Einrichtung oder mit Klasse (dann mit Passwort)","Werkzeuge oben per Rechtsklick ausblenden, in den Einstellungen wieder einblenden","Zweiter Bildschirm (Laptop per HDMI, Tablet mit DeX): Tafel dort im Vollbild, hier die normale App mit kleinem Steuerfenster – Live-Bild antippen bedient die Tafel, „An die Tafel“ landet dort","Gruppen bei gemischter Klasse: Jahrgang je Kind in der Klassenliste, dann „Jahrgänge“ egal · gemischt · gleich und „Paten-Paare“; die Jahrgänge bleiben auf der Tafel unsichtbar","Mehrere Arbeitsform-Felder nebeneinander (z. B. je Jahrgang) mit eigener Überschrift"],k:"v Vollbild, Esc bzw. Zurück schließt; Leisten verschwinden nach 3,5 s Ruhe"},
+{g:"Werkzeuge",id:"sitzplan",ziel:"#/klasse/sitzplan",f:"var(--su)",t:"Sitzplan",weg:"Klassenwerkzeuge › Sitzplan",img:"sitzplan",p:[
+ [720,100,"Tafel","Zeigt, wo vorn ist."],
+ [482,357,"Kind","Ziehen setzt es um, auf einem anderen Kind tauschen beide. Oder antippen und dann den Platz antippen."],
+ [482,430,"Festhalten","Die Nadel hält den Platz beim Neusetzen fest, das Kreuz nimmt das Kind vom Platz."],
+ [553,844,"Pläne","Mehrere Pläne je Klasse, z. B. Reihen und Gruppentische: umbenennen, kopieren, löschen."],
+ [702,844,"Setzen","Setzt zufällig – mit den Regeln der Klassenliste („nicht mit“, „mit“) und möglichst neuen Nachbarn. Sitzen schon Kinder, fragt es vorher nach."],
+ [817,844,"Tische stellen","Vorlage wählen oder Tische selbst schieben, drehen (r), verdoppeln und entfernen; sie rasten aneinander ein."],
+ [869,844,"Blick vom Pult","Dreht den Plan um – so, wie man die Klasse von vorn sieht."],
+ [921,844,"Drucken","A4 quer, mit Anfangsbuchstaben oder Vornamen."]],
+ geht:["Beim ersten Mal eine Vorlage wählen: Reihen, Einzeltische, Vierer- und Sechsergruppen, U-Form, Sitzkreis – passend zur Kinderzahl","Strg+Z macht jeden Schritt rückgängig","Wer heute fehlt, ist blass","Auch als Feld in der Anordnung","Beim Teilen „Mit Einrichtung“ reisen nur die Tische mit, keine Namen"]},
 {g:"Werkzeuge",id:"anordnung",ziel:"#/klasse/raster",f:"var(--su)",t:"Anordnung",weg:"Klassenwerkzeuge › Anordnung",img:"kl_raster",p:[
  [340,30,"Werkzeug je Feld","Jedes Feld zeigt ein eigenes Werkzeug, hier Arbeitsform und Timer."],
  [432,30,"Feld vergrößern","Ein Feld kurz auf ganze Größe holen."],
@@ -472,7 +495,7 @@ const ST=[
  geht:["Zettel erscheinen eingeklappt als Ohr","„S.“-Links öffnen im eingebauten PDF-Leser","Menü › Desktop-Ansicht schaltet die große Ansicht ein"]}
 ];
 const IMG={w:1440,h:900};
-const PL={"start":[[96,60],[206,52],[1040,98],[630,828],[1004,838],[1344,148],[260,180],[1234,214],[1134,215],[1296,242],[720,540],[1271,56],[1313,56],[1355,56],[1397,56]],"hintergrund":[[1302,131],[1254,130],[1294,269],[1233,311],[1214,417],[1294,417],[1349,508]],"fach":[[776,28],[400,120],[1320,120],[202,286],[168,463]],"thema":[[740,140],[246,335],[175,521],[536,370],[1297,179],[1339,179],[1381,179],[900,642]],"pdfleser":[[168,16],[1196,327],[240,362],[568,556],[1263,38],[1340,86]],"ausprobieren":[[545,438],[1117,444],[553,798]],"aufgaben":[[420,401],[616,507],[582,507]],"tafel":[[20,46],[1294,110],[805,110]],"suche":[[720,138],[740,192]],"menue":[[1400,122],[1400,300],[1400,501],[1400,617],[1400,659],[1400,817]],"lehrplan":[[101,78],[1056,133],[1259,121],[1345,121],[274,260],[240,381]],"lehrplanbereich":[[112,137],[1058,121],[838,170],[699,367],[1270,533],[1308,858]],"klassenleben":[[152,330],[540,260],[1382,268],[456,407]],"idee":[[480,256],[211,359],[1000,342],[1006,606],[1020,132]],"didaktik":[[120,136],[208,245],[161,223]],"jahr":[[75,116],[170,116],[284,188],[577,300],[579,379],[1293,238],[150,338],[1050,298],[1421,148]],"woche":[[75,200],[193,120],[510,234],[844,373],[1264,290],[1304,792],[206,852]],"einheit":[[1243,186],[96,246],[300,415],[1140,267],[757,293],[720,722],[1420,148]],"lernziele":[[1370,144],[1351,224],[1280,226],[1402,612],[460,448],[476,676],[540,318]],"verlauf":[[174,201],[133,520],[840,190],[826,324],[980,336],[1246,80],[1340,80],[338,344],[458,142],[1090,336]],"lernvoraussetzungen":[[180,150],[180,216],[388,379],[1289,102]],"reflexion":[[961,190],[829,245],[1326,291],[378,687],[540,756],[1119,416],[1333,188]],"halten":[[720,48],[720,300],[736,495],[720,733],[720,859],[1309,35]],"editor":[[149,13],[266,120],[500,102],[690,102],[790,102],[930,102],[1345,79],[60,300],[210,260],[771,320],[1300,373],[1270,818],[80,850]],"bausteine":[[180,120],[68,168],[196,300]],"vorlesen":[[929,275],[1120,557],[1292,604],[1238,756],[1420,738],[1342,790],[552,840]],"blaetter":[[140,132],[900,74],[1320,70],[380,400],[147,382],[92,546]],"klasse":[[724,106],[1317,106],[604,290],[1316,514],[1110,28],[615,792],[1054,790],[1274,790]],"anordnung":[[340,80],[432,80],[365,814],[1080,450]],"zeitschriften":[[450,120],[218,220]],"referendariat":[[345,121],[264,241],[424,306],[880,217]],"galerie":[[160,150],[430,84],[360,211],[1348,84]],"sichern":[[893,170],[888,278],[804,296],[903,296],[884,475]],"handy":[[32.05,5.98],[37.05,5.92],[23.97,5.98],[50.0,59.95],[81.03,60.49],[82.05,18.48]]};
+const PL={"start":[[96,56],[230,52],[1040,98],[640,768],[987,789],[1408,98],[260,180],[1200,214],[1175,218],[1296,256],[720,540],[1271,58],[1313,58],[1355,58],[1397,58]],"hintergrund":[[1302,131],[1254,130],[1294,269],[1233,311],[1214,417],[1294,417],[1349,508]],"fach":[[776,28],[400,120],[1320,120],[202,286],[168,463]],"thema":[[740,140],[246,335],[175,521],[536,370],[1297,179],[1339,179],[1381,179],[900,642]],"pdfleser":[[168,16],[1196,327],[240,362],[568,556],[1263,38],[1340,86]],"ausprobieren":[[545,438],[1117,444],[553,798]],"aufgaben":[[420,401],[616,507],[582,507]],"tafel":[[20,46],[1294,110],[805,110]],"suche":[[720,138],[700,150],[560,242],[560,429],[600,612],[1048,613]],"menue":[[1400,122],[1400,300],[1400,501],[1400,617],[1400,659],[1400,817]],"lehrplan":[[101,78],[1056,133],[1259,121],[1345,121],[274,260],[240,381]],"lehrplanbereich":[[112,137],[1058,121],[838,170],[699,367],[1270,533],[1308,858]],"klassenleben":[[152,330],[540,260],[1382,268],[456,407]],"idee":[[480,256],[211,359],[1000,342],[1006,606],[1020,132]],"didaktik":[[120,136],[208,245],[161,223]],"jahr":[[75,116],[170,116],[284,188],[577,300],[579,379],[1293,238],[150,338],[1050,298],[1421,148]],"beobachtungen":[[518,310],[381,120],[220,511],[518,598],[1210,344],[1231,208],[1420,148]],"woche":[[75,200],[193,120],[510,234],[844,373],[1264,290],[1304,792],[206,852]],"einheit":[[1243,186],[96,246],[300,415],[1140,267],[757,293],[720,722],[1420,148]],"lernziele":[[1370,144],[1351,224],[1280,226],[1402,612],[460,448],[476,676],[540,318]],"verlauf":[[174,201],[133,520],[840,190],[826,324],[980,336],[1246,80],[1340,80],[338,344],[458,142],[1090,336]],"lernvoraussetzungen":[[180,150],[180,216],[388,379],[1289,102]],"reflexion":[[961,190],[829,245],[1326,291],[378,687],[540,756],[1119,416],[1333,188]],"halten":[[720,48],[720,300],[736,495],[720,733],[720,859],[1309,35]],"editor":[[149,13],[266,120],[500,102],[690,102],[790,102],[930,102],[1345,79],[60,300],[210,260],[771,320],[1300,373],[1270,818],[80,850]],"bausteine":[[180,120],[68,168],[196,300]],"vorlesen":[[929,275],[1120,557],[1292,604],[1238,756],[1420,738],[1342,790],[552,840]],"blaetter":[[140,132],[900,74],[1320,70],[380,400],[147,382],[92,546]],"klasse":[[724,106],[1317,106],[604,290],[1316,514],[1110,28],[615,792],[1054,790],[1274,790]],"sitzplan":[[720,140],[552,357],[552,430],[553,788],[702,788],[817,788],[869,788],[921,788]],"anordnung":[[340,80],[432,80],[365,814],[1080,450]],"zeitschriften":[[450,120],[218,220]],"referendariat":[[345,121],[264,241],[424,306],[880,217]],"galerie":[[160,150],[430,84],[360,211],[1348,84]],"sichern":[[893,170],[888,278],[804,296],[903,296],[884,475]],"handy":[[32.05,5.98],[37.05,5.92],[23.97,5.98],[50.0,59.95],[81.03,60.49],[82.05,18.48]]};
 let akt=0,pAkt=-1;
 // Stationen
 let gAlt="";
@@ -575,6 +598,7 @@ const W=[
  ["Halbjahr unterscheiden","Menü › Einstellungen › Halbjahr unterscheiden","menue"],
  ["Eigenen Baustein entwerfen","Editor › Designer (unten in der Fächerleiste)","editor"],
  ["Einen Baustein schnell finden","Editor › Baustein suchen über der Liste","bausteine"],
+ ["Ein eigenes Blatt oder einen Zettel suchen","f, dann ein Wort daraus eintippen","suche"],
  ["Alte Blätter wiederfinden","Editor › Blatt ▾ › Meine Blätter, filtern nach Klasse und Fach","blaetter"],
  ["Ein Blatt weitergeben","Meine Blätter › Link teilen oder Als Datei sichern","blaetter"],
  ["Etwas an der Tafel zeigen","t auf der Themenseite oder „An der Tafel zeigen“ bei Ideen","tafel"],
@@ -585,6 +609,8 @@ const W=[
  ["Gruppen bilden","k › Gruppen; vorher Klassenliste anlegen","klasse"],
  ["Gruppen nach Jahrgang, Paten-Paare","k › Gruppen › Jahrgänge bzw. Mischung › Paten-Paare (gemischte Klasse)","klasse"],
  ["Jahrgang rückt nach den Sommerferien von selbst auf","Klassenliste › Niveaus und Gruppen zeigen › Jahrgang (gemischte Klasse); von Hand ändern jederzeit","klasse"],
+ ["Einen Sitzplan machen","k › Sitzplan, Vorlage wählen, Setzen","sitzplan"],
+ ["Kinder umsetzen","k › Sitzplan, Namen auf einen anderen Platz ziehen","sitzplan"],
  ["Ein Kind zufällig drannehmen","k › Namen ziehen","klasse"],
  ["Lautstärke anzeigen","k › Lautstärke","klasse"],
  ["Tagesplan zeigen","k › Tagesplan, Plan je Wochentag","klasse"],
@@ -592,6 +618,9 @@ const W=[
  ["Eine Bewegungspause","Unterricht gestalten › Klassenleben › Bewegung und Entspannung","klassenleben"],
  ["Ein Ritual oder eine Begrüßung","Unterricht gestalten › Klassenleben","klassenleben"],
  ["Didaktik nachlesen (DaZ, Diagnose …)","Unterricht gestalten › Didaktik","didaktik"],
+ ["Beobachtungen zu einem Kind notieren","Unterricht gestalten › Beobachtungen › Kind","beobachtungen"],
+ ["Ein Elterngespräch vorbereiten","Beobachtungen › Kind › Für Gespräch und Zeugnis","beobachtungen"],
+ ["Den Lernstand übers Jahr sehen","Unterricht gestalten › Beobachtungen › Kind","beobachtungen"],
  ["Das Schuljahr planen","Unterricht gestalten › Jahresplan","jahr"],
  ["Die Woche überblicken","Unterricht gestalten › Stundenplanung","woche"],
  ["Eine einzelne Stunde planen","Stundenplanung › leere Stunde antippen oder „Neue Stunde“","woche"],

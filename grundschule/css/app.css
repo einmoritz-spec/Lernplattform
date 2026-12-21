@@ -453,8 +453,6 @@ html.gs-dunkel .lp-zi p,html.gs-dunkel .lp-zi ul{color:#c9ced5}
 .lp-unter a.aktiv{color:var(--akzent) !important}
 .lp-unter .uk{font-weight:800;color:var(--grau)}
 .lp-unter a.aktiv .uk{color:var(--akzent)}
-.such-tr{font-size:11.5px;font-weight:800;color:var(--hell);letter-spacing:.06em;text-transform:uppercase;padding:12px 14px 4px}
-#suchTreffer a.lp-tr .lk{flex:none;font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px;background:var(--flaeche);color:var(--grau);align-self:flex-start;margin-top:2px}
 .baum{font-size:14px}
 .baum .st{font-size:11.5px;font-weight:800;color:var(--hell);letter-spacing:.06em;text-transform:uppercase;margin:14px 0 4px 12px}
 .baum .st:first-child,.baum .aufklapp+.st{margin-top:0}
@@ -471,15 +469,6 @@ html.gs-dunkel .lp-zi p,html.gs-dunkel .lp-zi ul{color:#c9ced5}
 .such-feld{display:flex;align-items:center;gap:12px;padding:0 20px;height:62px;border-bottom:1px solid var(--linie)}
 .such-feld svg{width:22px;height:22px;color:var(--hell)}
 .such-feld input{flex:1;border:0;outline:0;font:600 20px Nunito;background:none}
-.such-treffer{max-height:60vh;overflow:auto;padding:6px}
-.such-treffer a{display:flex;gap:12px;align-items:center;padding:8px 12px;border-radius:10px;text-decoration:none}
-.such-treffer a.sel,.such-treffer a:hover{background:var(--flaeche)}
-.such-treffer img{width:40px;height:40px;object-fit:contain;flex:none}
-.such-treffer b{display:block;font-size:15px}
-.such-treffer small{color:var(--grau);font-size:13px;display:block;line-height:1.35}
-.such-treffer .f{width:8px;height:8px;border-radius:50%;flex:none}
-.such-treffer mark{background:#fff3b0;color:inherit;border-radius:3px}
-.such-treffer .nix{padding:24px;color:var(--hell);text-align:center}
 .info-box{width:640px;background:var(--karte);border-radius:18px;padding:26px 30px;box-shadow:0 30px 80px rgba(0,0,0,.25);font-size:14.5px;max-height:76vh;overflow:auto}
 .info-box h2{margin:0 0 10px;font-size:20px}
 .info-box h3{font-size:14px;margin:18px 0 6px;color:var(--grau)}
@@ -1052,7 +1041,6 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-dfuss .arb-blatt.an{background:var(--akzent-hell);color:var(--arb-g)}
 .arb-pos{margin-left:auto;font-size:12px;color:var(--hell);font-weight:700}
 .arb-vor,.arb-nach{padding:5px!important}
-.ar-tr img{width:46px;height:30px;object-fit:cover;border-radius:4px;flex:none}
 .arb-hoch{display:block;position:relative;height:290px;overflow:hidden;background:#e9e6df}
 .arb-hoch .hg{position:absolute;inset:-15%;width:130%!important;height:130%;object-fit:cover;filter:blur(14px) saturate(.85) brightness(1.05);opacity:.85}
 .arb-hoch .vg{position:relative;height:100%!important;width:100%!important;object-fit:contain}

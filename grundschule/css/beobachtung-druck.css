@@ -1,0 +1,27 @@
+/* Druck der Zusammenstellung (js/beobachtung/seite.js): A4, Rand 0 mit eigenem Abstand – so druckt der Browser keine Kopf- und Fußzeile */
+@font-face{font-family:Nunito;font-weight:400;src:url(../fonts/nunito-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:700;src:url(../fonts/nunito-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;src:url(../fonts/nunito-latin-800-normal.woff2) format("woff2")}
+@page{size:A4 portrait;margin:0}
+:root{--mathe:#2d6cdf;--deutsch:#c8402b;--sachunterricht:#1f8350;--schulgarten:#6d7e18;--werken:#a35a23;--zs-fm:#7c4fc0;--grau:#555}
+html,body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:400 11pt/1.45 Nunito,sans-serif;color:#111}
+body>table{width:100%;border-collapse:collapse}
+body>table td{padding:0 20mm}
+body>table>thead td{height:16mm}body>table>tfoot td{height:16mm}
+h1{margin:0;font-size:19pt;font-weight:800;line-height:1.2}
+h1 span{margin-left:4mm;font-size:12pt;font-weight:700;color:#555}
+header p{margin:1mm 0 0;color:#555}
+section{margin-top:7mm}
+h2{margin:0 0 1.5mm;font-size:12.5pt;font-weight:800;color:var(--f);break-after:avoid}
+ul{list-style:none;margin:0;padding:0}
+ul.tx{margin-top:1.5mm}
+li{padding:1.2mm 0;break-inside:avoid}
+.st li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 6mm;border-bottom:.2mm solid #ddd}
+.v{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 2mm;font-size:10pt;color:#333}
+.v>span{display:inline-flex;align-items:center;gap:1.4mm}
+.pf{font-style:normal;color:#888}
+time{color:#777;font-size:9.5pt;white-space:nowrap}
+.ohne-d time{display:none}
+.bo-k{width:3.4mm;height:3.4mm;color:var(--f)}
+.bo-k .r{fill:none;stroke:currentColor;stroke-width:1.7}.bo-k .f{fill:currentColor}

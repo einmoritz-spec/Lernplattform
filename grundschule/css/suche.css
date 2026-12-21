@@ -1,0 +1,43 @@
+/* Portal-Suche (js/suche.js): Chips je Bereich, Zeilen mit einheitlicher Kachel links */
+#suche .such-box{display:flex;flex-direction:column;max-height:76vh}
+#suche .such-feld{flex:none}
+.su-chips{flex:none;display:flex;gap:6px;overflow-x:auto;padding:10px 14px;border-bottom:1px solid var(--linie);scrollbar-width:none}
+.su-chips[hidden]{display:none}
+.su-chips::-webkit-scrollbar{display:none}
+.su-chips button{flex:none;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:0;border-radius:16px;background:var(--flaeche);color:var(--grau);font:700 13.5px Nunito,sans-serif;cursor:pointer;white-space:nowrap}
+.su-chips button:hover{color:var(--tinte)}
+.su-chips button.an{background:var(--akzent-hell);color:var(--akzent)}
+.su-chips i{font-style:normal;font-weight:700;font-size:12px;opacity:.7}
+.such-treffer{flex:1;min-height:0;overflow:auto;padding:6px 6px 10px;overscroll-behavior:contain}
+.su-gr{display:flex;align-items:center;width:100%;box-sizing:border-box;border:0;background:none;padding:14px 12px 5px;font:800 13px Nunito,sans-serif;color:var(--grau);text-align:left;cursor:pointer}
+.su-gr:first-child{padding-top:8px}
+.su-gr:disabled,div.su-gr{cursor:default}
+.su-gr span{margin-left:auto;display:inline-flex;align-items:center;gap:2px;font-weight:700;color:var(--hell)}
+.su-gr:not(:disabled):hover span{color:var(--akzent)}
+.su-gr svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.such-treffer a{display:flex;gap:12px;align-items:center;padding:7px 12px;border-radius:10px;text-decoration:none;color:inherit}
+.such-treffer a.sel{background:var(--flaeche)}
+.such-treffer a:hover{background:color-mix(in srgb,var(--flaeche) 70%,transparent)}
+.such-treffer a.sel:hover{background:var(--flaeche)}
+.su-t{flex:1;min-width:0}
+.su-t b{display:block;font-size:15px;line-height:1.3}
+.su-t small{color:var(--grau);font-size:13px;line-height:1.46;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.such-treffer mark{background:#fff3b0;color:inherit;border-radius:3px}
+.such-treffer .nix{padding:28px;color:var(--hell);text-align:center}
+.su-k{flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;overflow:hidden;background:color-mix(in srgb,var(--f,var(--grau)) 11%,var(--karte));color:var(--f)}
+.su-k svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.su-k.bild{background:none}
+.su-k.bild img{width:100%;height:100%;object-fit:contain}
+.su-k.foto{background:var(--flaeche)}
+.su-k.foto img{width:100%;height:100%;object-fit:cover}
+.su-k.kurz{font-size:11.5px;font-weight:800;line-height:1.15;text-align:center}
+.su-k.zettel{width:30px;height:30px;margin:5px;border-radius:3px 3px 9px 3px;background:var(--f);box-shadow:0 1px 3px rgba(30,38,51,.18)}
+@media (max-width:760px){
+  #suche .such-box{max-height:none}
+  .su-chips{padding:10px 12px}
+  .su-chips button{height:36px;padding:0 13px}
+  .such-treffer a{padding:9px 8px}
+}
+html.gs-dunkel .such-treffer mark{background:#5a4f1c}
+/* Baustein-Browser, aus der Suche geöffnet: die gesuchte Karte hervorheben */
+.ab-bro-karte.ziel{border-color:var(--akzent);box-shadow:0 0 0 3px var(--akzent-hell)}
