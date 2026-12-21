@@ -1,0 +1,26 @@
+/* Rückfrage und „Rückgängig“-Hinweis im Arbeitsblatt-Tool */
+.ab-frage{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:20px;background:rgba(16,22,32,.42);backdrop-filter:blur(2px);animation:ab-frage-da .12s ease-out}
+.ab-frage-box{width:min(350px,100%);max-height:100%;overflow:auto;background:var(--karte,#fff);color:var(--tinte,#1e2633);border-radius:18px;padding:22px 22px 18px;box-shadow:0 24px 60px rgba(0,0,0,.28);text-align:center;animation:ab-frage-box .16s ease-out}
+.ab-frage-ic{display:grid;place-items:center;width:46px;height:46px;margin:0 auto 12px;border-radius:50%;background:color-mix(in srgb,#d64545 13%,transparent);color:#d64545}
+.ab-frage-ic svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ab-frage h3{margin:0;font-size:18px;font-weight:800;overflow-wrap:anywhere}
+.ab-frage p{margin:6px 0 0;font-size:14px;line-height:1.45;color:var(--grau,#6b7280);overflow-wrap:anywhere}
+.ab-frage-merk{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;font-size:13.5px;color:var(--grau,#6b7280);cursor:pointer;user-select:none}
+.ab-frage-merk input{width:17px;height:17px;margin:0;accent-color:var(--akzent,#2d6cdf);cursor:pointer}
+.ab-frage-knoepfe{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.ab-frage-knoepfe button{height:42px;border:0;border-radius:11px;font:inherit;font-size:14.5px;font-weight:800;cursor:pointer}
+.ab-frage-knoepfe .nein{background:var(--flaeche,#f2efe8);color:var(--tinte,#1e2633)}
+.ab-frage-knoepfe .ja{background:var(--akzent,#2d6cdf);color:#fff}
+.ab-frage-ic~.ab-frage-knoepfe .ja{background:#d64545}
+.ab-frage-knoepfe button:hover{filter:brightness(.95)}
+.ab-frage-knoepfe button:focus-visible{outline:2.5px solid var(--tinte,#1e2633);outline-offset:2px}
+body.ab-dunkel .ab-frage-box{background:#2e3237;color:#e4e7eb}
+body.ab-dunkel .ab-frage-knoepfe .nein{background:#41464d;color:#e4e7eb}
+.ab-meldung.ab-undo{display:flex;align-items:center;gap:14px;padding:6px 6px 6px 18px;white-space:nowrap;max-width:calc(100vw - 24px)}
+.ab-undo span{overflow:hidden;text-overflow:ellipsis}
+.ab-undo button{border:0;border-radius:8px;padding:7px 12px;background:rgba(255,255,255,.16);color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.ab-undo button:hover{background:rgba(255,255,255,.26)}
+.ab-wieder-fragen{display:block;margin:26px auto 0;border:0;background:none;font:inherit;font-size:13px;color:var(--grau,#6b7280);text-decoration:underline;cursor:pointer}
+@keyframes ab-frage-da{from{opacity:0}}
+@keyframes ab-frage-box{from{transform:translateY(8px) scale(.97)}}
+@media (prefers-reduced-motion:reduce){.ab-frage,.ab-frage-box{animation:none}}

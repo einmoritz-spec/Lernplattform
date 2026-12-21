@@ -61,6 +61,12 @@ return {
   eigene: art => eigene.filter(e => !art || e.art === art),
   async eigenesSpeichern(e) { e.id ||= uid(); e.erstellt ||= Date.now(); eigene = eigene.filter(x => x.id !== e.id).concat(e); if (db) await tx("readwrite", s => s.put(e), EIG).catch(() => {}); else lsSet("abEigene", eigene); return e; },
   async eigenesLoeschen(id) { eigene = eigene.filter(x => x.id !== id); if (db) await tx("readwrite", s => s.delete(id), EIG).catch(() => {}); else lsSet("abEigene", eigene); },
+  /* gelöschtes Blatt zurückholen, mit altem Datum */
+  async zurueck(d) {
+    if (docs.some(x => x.id === d.id)) return;
+    docs.push(d); docs.sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
+    if (db) await tx("readwrite", s => s.put(d)).catch(() => {}); else lsSet("abNotfall", docs);
+  },
   async loesche(id) {
     docs = docs.filter(d => d.id !== id);
     if (db) await tx("readwrite", s => s.delete(id)).catch(() => {}); else lsSet("abNotfall", docs);

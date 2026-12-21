@@ -294,12 +294,12 @@ function inhaltBinden() {
     const s0 = F.spalten.find(x => x.k === el.dataset.spart); if (!s0) return;
     merken(); s0.art = el.value; inhaltZeichnen(); alles();
   });
-  box.addEventListener("click", e => {
+  box.addEventListener("click", async e => {
     const ue = e.target.closest("[data-uebernehmen]"); if (ue) return uebernahmeZeigen(ue);
     if (e.target.closest("[data-spneu]")) { merken(); let nr = F.spalten.length + 1; while (F.spalten.some(x => x.l === "Spalte " + nr)) nr++; F.spalten.push({ k: neuerSchluessel(), l: "Spalte " + nr, art: "text" }); inhaltZeichnen(); alles(); return; }
     const w = e.target.closest("[data-spweg]"); if (!w) return;
     const s0 = F.spalten.find(x => x.k === w.dataset.spweg); if (!s0) return;
-    if (spalteBenutzt(s0) && !confirm(`Die Spalte „${s0.l}“ wird von Teilen der Karte benutzt. Trotzdem löschen?`)) return;
+    if (spalteBenutzt(s0) && !await ABFrage.frage({ titel: `Spalte „${s0.l}“ löschen?`, text: "Sie wird von Teilen der Karte benutzt." })) return;
     merken();
     for (const t of F.teile) {
       if (t.art === "text") t.text = String(t.text || "").split("[" + s0.l + "]").join(s0.l);
@@ -460,7 +460,7 @@ function leisteStart(e) {
 
 /* ---------- Tasten ---------- */
 function taste(e) {
-  if (!wurzel) return;
+  if (!wurzel || $(".ab-frage")) return; // die Rückfrage hat eigene Tasten
   const imFeld = e.target.closest?.("input, textarea, select, [contenteditable]");
   const strg = e.ctrlKey || e.metaKey, k = e.key.toLowerCase();
   if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation();
@@ -616,7 +616,7 @@ function oeffnenRest(fmt) {
 }
 function schliessen(ohneFrage) {
   if (!wurzel) return;
-  if (!ohneFrage && dirty && !confirm("Ungespeicherte Änderungen verwerfen?")) return;
+  if (!ohneFrage && dirty) { ABFrage.frage({ titel: "Änderungen verwerfen?", text: "Sie sind noch nicht gespeichert.", ja: "Verwerfen" }).then(ok => { if (ok) schliessen(true); }); return; }
   groesseRO?.disconnect(); window.removeEventListener("keydown", taste, true); removeEventListener("resize", klassenSetzen);
   document.removeEventListener("pointermove", zugBewegen); document.removeEventListener("pointerup", zugEnde); zug = null;
   wurzel.remove(); wurzel = null; F = null;

@@ -1254,7 +1254,7 @@ function formateIn(h) {
     const b = e.target.closest("[data-bbfmt]"), id = e.target.closest(".ab-bbk")?.dataset.fmt, f = id && AB.formatHolen(id); if (!b || !f) return;
     const a = b.dataset.bbfmt;
     if (a === "edit") return formatOeffnen(f);
-    if (a === "weg") { if (!confirm(`„${f.name}“ endgültig löschen? Bereits benutzte Blätter bleiben unverändert.`)) return; await ABSpeicher.eigenesLoeschen(id); }
+    if (a === "weg") return eigenesWeg(f, "Format endgültig löschen?", () => { bsVorschauCache?.clear?.(); const sy = h.scrollTop; formateIn(h); baueBib(); h.scrollTop = sy; });
     else await ABSpeicher.eigenesSpeichern({ ...f, aus: a === "aus" || undefined });
     if (a === "an") delete AB.formatHolen(id).aus;
     bsVorschauCache?.clear?.(); const sy = h.scrollTop; formateIn(h); baueBib(); h.scrollTop = sy;
@@ -1278,14 +1278,16 @@ function bausteineIn(h) {
     ${gruppen.length ? gruppen.map(([k, nm, ds]) => `<section class="ab-bb-gruppe"><h3>${nm}<span>${ds.length}</span></h3><div class="ab-bb-raster">${ds.map(karte).join("")}</div></section>`).join("") : `<p class="ab-bb-leer">Nichts gefunden.</p>`}`;
   const neu = () => { const sy = h.scrollTop; bausteineIn(h); baueBib(); h.scrollTop = sy; };
   $("#abBbSuche", h).oninput = e => { bbQ = e.target.value; const pos = e.target.selectionStart; bausteineIn(h); const i = $("#abBbSuche", h); i.focus(); i.setSelectionRange(pos, pos); };
-  h.onclick = e => {
+  h.onclick = async e => {
     const an = e.target.closest("[data-bbans] button"); if (an) { bbAns = an.dataset.v; return bausteineIn(h); }
     const f = e.target.closest("[data-bbf] button"); if (f) { bbF = f.dataset.v; return bausteineIn(h); }
     if (e.target.closest("[data-bb-alle]")) { bbZ.aus = []; bbSpeichern(); AB.sammlungLeeren?.(); return neu(); }
     const b = e.target.closest("[data-bb]"), t = e.target.closest(".ab-bbk")?.dataset.typ; if (!t) return;
     if (!b) return bbVorschau(t);
-    if (b.dataset.bb === "weg" && !confirm(`„${B[t].name}“ endgültig löschen? Bereits benutzte Blätter bleiben unverändert.`)) return;
-    bbSetze(t, b.dataset.bb); neu();
+    const was = b.dataset.bb;
+    if (was === "weg" && !await ABFrage.frage({ titel: "Baustein endgültig löschen?", text: B[t].name + " – benutzte Blätter bleiben unverändert.", merkbar: true })) return;
+    bbSetze(t, was); neu();
+    if (was === "weg") ABFrage.rueckgaengig(`„${B[t].name}“ gelöscht`, () => { bbSetze(t, "aus"); neu(); });
   };
 }
 let bbQ = "", bbF = "alle";
@@ -1955,7 +1957,7 @@ function baueBib() {
     if (Date.now() - geistKlick < 600) return; // nachlaufender Klick nach dem Einfügen per Finger
     if (e.target.closest("[data-ordnen]")) { ordnenModus(!bibOrdnen); return; }
     const oa = e.target.closest("[data-ord]");
-    if (oa) { if (oa.dataset.ord === "fertig") ordnenModus(false); else if (confirm("Eigene Reihenfolge von Fächern, Bereichen und Bausteinen zurücksetzen?")) { lsSet("abOrdnung", null); baueBib(); meldung("Reihenfolge zurückgesetzt"); } return; }
+    if (oa) { if (oa.dataset.ord === "fertig") ordnenModus(false); else ABFrage.frage({ titel: "Reihenfolge zurücksetzen?", text: "Fächer, Bereiche und Bausteine", ja: "Zurücksetzen" }).then(ok => { if (ok) { lsSet("abOrdnung", null); baueBib(); meldung("Reihenfolge zurückgesetzt"); } }); return; }
     const r = e.target.closest("[data-rail]"); if (r) { if (bibOrdnen && r.dataset.rail === bibFach) return; fachWaehlen(r.dataset.rail); return; }
     if (e.target.closest("[data-browser]")) { bausteinBrowser(); return; }
     if (e.target.closest("[data-designer]")) { formatOeffnen(null); return; }
@@ -1964,7 +1966,7 @@ function baueBib() {
     if (kk) { if (!kk.parentElement.matches(".ab-fach")) { katKlapp(kk.closest(".ab-kat"), bibOffen); requestAnimationFrame(() => bibBreiten()); } return; }
     if (e.target.closest(".ab-zuklapp")) bibUmschalten();
     const w = e.target.closest("[data-eigenweg]");
-    if (w) { const eg = ABSpeicher.eigene().find(x => x.id === w.dataset.eigenweg); if (eg && confirm(`„${eg.name}“ aus „Meine Bausteine“ entfernen?`)) ABSpeicher.eigenesLoeschen(eg.id).then(baueBib); }
+    if (w) { const eg = ABSpeicher.eigene().find(x => x.id === w.dataset.eigenweg); if (eg) eigenesWeg(eg, "Aus „Meine Bausteine“ entfernen?", baueBib); }
   };
   $$("[data-sympop]", bib).forEach(el => el.onclick = e => { e.stopPropagation(); symbolWahl(el); });
   bibElAn(bib);
@@ -4600,7 +4602,7 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "bgGalerie") galerie(r => { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = r; geaendert(true); });
     else if (a === "bgWeg") { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = null; geaendert(true); }
     else if (a === "galerie") galerie(r => { merken(); Object.assign(d, r); geaendert(true); });
-    else if (a === "blattWeg") { if (confirm(`„${doc.name}“ wirklich löschen? Das lässt sich nicht rückgängig machen.`)) { await ABSpeicher.loesche(doc.id); location.hash = "#/arbeitsblatt/" + ABSpeicher.aktuell().id; } }
+    else if (a === "blattWeg") { if (await blaetterLoeschen([doc.id])) location.hash = "#/arbeitsblatt/" + ABSpeicher.aktuell().id; }
     else if (a === "freiMachen") {
       merken(); const st = L.seiten.flatMap(p => p.stuecke.map(s => ({ ...s, seite: p.nr }))).find(s => s.b.id === d.id);
       const w = st ? st.w * (d.breite || 60) / 100 : 80;
@@ -5188,6 +5190,30 @@ function dateiZu() {
   if (/^#\/arbeitsblatt\/(alle|neu)/.test(location.hash)) { history.replaceState(null, "", "#/arbeitsblatt/" + doc.id); doc.geoeffnet = Date.now(); ABSpeicher.speichere(doc); }
   baueKopf(); zeigeEig(); planeRender();
 }
+/* Blätter löschen: eigene Rückfrage, danach lässt sich alles zurückholen. false = abgebrochen, sonst { war: offenes Blatt war dabei } */
+async function blaetterLoeschen(ids) {
+  const weg = ids.map(id => ABSpeicher.holen(id)).filter(Boolean); if (!weg.length) return false;
+  const name = weg[0].name || "Arbeitsblatt", eins = weg.length === 1;
+  if (!await ABFrage.frage({ titel: eins ? "Blatt löschen?" : weg.length + " Blätter löschen?", text: eins ? name : "", merkbar: true })) return false;
+  const vorher = new Set(ABSpeicher.liste().map(d => d.id)), offen = doc.id, war = weg.some(d => d.id === offen);
+  const kopien = weg.map(d => JSON.parse(JSON.stringify(d)));
+  for (const d of weg) await ABSpeicher.loesche(d.id);
+  ABFrage.rueckgaengig(eins ? `„${name}“ gelöscht` : `${weg.length} Blätter gelöscht`, async () => {
+    for (const d of kopien) await ABSpeicher.zurueck(d);
+    // das leere Ersatzblatt (wenn alles gelöscht war) wieder entfernen
+    for (const d of [...ABSpeicher.liste()]) if (!vorher.has(d.id) && !kopien.some(k => k.id === d.id) && !d.bs.length && !d.frei?.length) await ABSpeicher.loesche(d.id);
+    if (war) { ABSpeicher.setze(offen); location.hash = "#/arbeitsblatt/" + (dateiSeite ? "alle/" + Date.now() : offen); }
+    else if (dateiSeite) dateiZeigen(dateiSeite);
+  });
+  return { war };
+}
+/* Vorlagen, eigene Formate und eigene Bausteine */
+async function eigenesWeg(e, titel, danach) {
+  if (!await ABFrage.frage({ titel, text: e.name || "", merkbar: true })) return;
+  const kopie = JSON.parse(JSON.stringify(e));
+  await ABSpeicher.eigenesLoeschen(e.id); danach();
+  ABFrage.rueckgaengig(`„${e.name || "Ohne Namen"}“ gelöscht`, async () => { await ABSpeicher.eigenesSpeichern(kopie); danach(); });
+}
 const bAuswahl = new Set();
 let blaetterTaste = null; // Tasten in „Meine Blätter“ (Strg+A, Entf, Esc)
 let bAnsicht = lsGet("abAlle", { sort: "geaendert", klasse: "", fach: "", q: "" });
@@ -5218,6 +5244,7 @@ function browserIn(h) {
       <div class="ab-karte-wz"><button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button></div></div>`; };
     $("#abAlleListe").innerHTML = ds.length ? namen.map(n => `${gruppen.size > 1 || n ? `<h3 class="ab-alle-ordner">${esc(n || "Ohne Ordner")}<small>${gruppen.get(n).length}</small></h3>` : ""}<div class="ab-alle-raster">${gruppen.get(n).map(karte).join("")}</div>`).join("")
       : `<div class="ab-alle-leer">Keine Blätter gefunden.</div>`;
+    if (ABFrage.ohne()) { const w = document.createElement("button"); w.className = "ab-wieder-fragen"; w.textContent = "Vor dem Löschen wieder fragen"; w.onclick = () => { ABFrage.setzeOhne(false); w.remove(); }; $("#abAlleListe").appendChild(w); }
     // Vorschauen erst zeichnen, wenn sie sichtbar werden
     const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const d = ABSpeicher.holen(e.target.dataset.vorschau); if (d) { migrieren(d); e.target.innerHTML = vorschau(d); } }), { root: h, rootMargin: "200px" });
     $$("[data-vorschau]", h).forEach(el => io.observe(el));
@@ -5230,9 +5257,8 @@ function browserIn(h) {
     if (w === "zu") { bAuswahl.clear(); markiere(); return; }
     const ids = reihe.filter(id => bAuswahl.has(id));
     if (w === "weg") {
-      if (!confirm(`${ids.length === 1 ? "Das Blatt" : ids.length + " Blätter"} wirklich löschen? Das lässt sich nicht rückgängig machen.`)) return;
-      const war = ids.includes(doc.id); for (const id of ids) await ABSpeicher.loesche(id); bAuswahl.clear();
-      if (war) location.hash = "#/arbeitsblatt/alle/" + Date.now(); else browserIn(h); return;
+      const r = await blaetterLoeschen(ids); if (!r) return; bAuswahl.clear();
+      if (r.war) location.hash = "#/arbeitsblatt/alle/" + Date.now(); else browserIn(h); return;
     }
     if (w === "kopie") { for (const id of ids) { const d = ABSpeicher.holen(id); if (!d) continue; const n = JSON.parse(JSON.stringify(d)); n.name = (d.name || "Arbeitsblatt") + " (Kopie)"; await ABSpeicher.neu(n); } ABSpeicher.setze(doc.id); bAuswahl.clear(); browserIn(h); }
   };
@@ -5244,6 +5270,7 @@ function browserIn(h) {
     l.onclick = e => { const w = e.target.closest("[data-w]")?.dataset.w; if (w) wahlAktion(w); };
   };
   blaetterTaste = e => {
+    if ((e.ctrlKey || e.metaKey) && !e.shiftKey && e.key.toLowerCase() === "z" && $(".ab-undo button") && !(e.target.matches?.("input, textarea") && e.target.value)) { $(".ab-undo button").click(); return true; }
     if (e.target.matches?.("input, textarea, [contenteditable]") && !(e.target.id === "abAlleSuche" && !e.target.value)) return false; // beim Tippen gilt Strg+A dem Text
     if ((e.ctrlKey || e.metaKey) && !e.altKey && e.key.toLowerCase() === "a") { reihe.forEach(id => bAuswahl.add(id)); markiere(); return true; }
     if (!bAuswahl.size) return false;
@@ -5273,7 +5300,7 @@ function browserIn(h) {
       markiere(); return;
     }
     if (!a && bAuswahl.size) { bAuswahl.clear(); markiere(); }
-    if (a === "weg") { if (confirm(`„${d.name}“ wirklich löschen? Das lässt sich nicht rückgängig machen.`)) { const war = d.id === doc.id; await ABSpeicher.loesche(d.id); if (war) location.hash = "#/arbeitsblatt/alle/" + Date.now(); else browserIn(h); } return; }
+    if (a === "weg") { const r = await blaetterLoeschen([d.id]); if (r) { if (r.war) location.hash = "#/arbeitsblatt/alle/" + Date.now(); else browserIn(h); } return; }
     if (a === "kopie") { const n = JSON.parse(JSON.stringify(d)); n.name = (d.name || "Arbeitsblatt") + " (Kopie)"; await ABSpeicher.neu(n); ABSpeicher.setze(doc.id); browserIn(h); return; }
     if (d.id === doc.id) dateiZu(); else location.hash = "#/arbeitsblatt/" + d.id;
   };
@@ -5290,7 +5317,7 @@ function neuIn(h) {
     const m = e.target.closest(".ab-karte[data-mv]");
     if (m) {
       const v = mv.find(x => x.id === m.dataset.mv); if (!v) return;
-      if (e.target.closest('[data-a="mvweg"]')) { if (confirm(`Vorlage „${v.name}“ löschen?`)) { await ABSpeicher.eigenesLoeschen(v.id); neuIn(h); } return; }
+      if (e.target.closest('[data-a="mvweg"]')) { await eigenesWeg(v, "Vorlage löschen?", () => { if (dateiSeite === "neu") dateiZeigen("neu"); }); return; }
       const n = JSON.parse(JSON.stringify(v.daten)); n.name = v.name; n.frei ||= []; for (const b of n.bs) b.id = uid();
       const d = await ABSpeicher.neu(n); wahl = null; location.hash = "#/arbeitsblatt/" + d.id; return;
     }
@@ -5307,7 +5334,11 @@ function infoIn(h) {
     <dl class="ab-info-liste"><dt>Erstellt</dt><dd>${datum(doc.erstellt)}</dd><dt>Zuletzt bearbeitet</dt><dd>${datum(doc.geaendert)}</dd><dt>Seiten</dt><dd>${Lx.seiten.length}</dd><dt>Bausteine</dt><dd>${doc.bs.length}</dd></dl>
     <div class="ab-info-knoepfe"><button class="knopf" data-a="leeren">Alle Bausteine entfernen</button><button class="knopf gefahr" data-a="blattWeg">Blatt löschen</button></div></div></div>`;
   bindeFelder(h, doc.s, false);
-  $('[data-a="leeren"]', h).onclick = () => { if (doc.bs.length && confirm("Alle Bausteine von diesem Blatt entfernen?")) { merken(); doc.bs = []; doc.frei = []; wahl = null; geaendert(true); infoIn(h); } };
+  $('[data-a="leeren"]', h).onclick = async () => {
+    if (!doc.bs.length || !await ABFrage.frage({ titel: "Alle Bausteine entfernen?", text: doc.name || "", ja: "Entfernen", icon: true, merkbar: true })) return;
+    const id = doc.id; merken(); doc.bs = []; doc.frei = []; wahl = null; geaendert(true); infoIn(h);
+    ABFrage.rueckgaengig("Bausteine entfernt", () => { if (doc.id !== id) return; rueck(); if (dateiSeite === "info") dateiZeigen("info"); });
+  };
 }
 function ausgabeIn(h, seite) {
   const arten = [["blatt", "Arbeitsblatt", "Nur die Aufgaben"], ["beide", "Mit Lösungsblatt", "Aufgaben und dahinter die Lösungen"], ["loes", "Nur Lösungen", "Zum Kontrollieren"]];
