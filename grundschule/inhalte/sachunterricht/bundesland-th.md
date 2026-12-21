@@ -6,7 +6,7 @@ kurz: Das grüne Herz Deutschlands: Landkreise, Städte, Flüsse, Thüringer Wal
 laender: th
 lehrplan: th26-s-15, th26-s-17, th15-s-18, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-th.svg
-buch: thheu21 1 | thjb23 1 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1 | thfluss 1 | rpmit 1 | thhnz 1 | thtals 1 | kydenk 1
+buch: thheu21 1 | thjb23 1 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1 | thfluss 1 | rpmit 1 | thhnz 1 | thtals 1 | kydenk 1 | thmh26 1
 schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
 ---
 ## Sachinfo
@@ -29,8 +29,8 @@ Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenbur
 - **Nationalpark Hainich** (alte Buchenwälder, UNESCO-Weltnaturerbe) [[unmpl 1]] mit Baumkronenpfad [[ohne Beleg]]
 - **Wartburg** bei Eisenach (UNESCO): Luther übersetzte hier das Neue Testament [[unwar 1]]
 - **Weimar:** Walter Gropius gründete hier 1919 das **Bauhaus** [[bauko 1]]; Stadt von Goethe und Schiller, Gründungsort der Weimarer Republik (1919) [[thkre19 1]]; Zwiebelmarkt [[ohne Beleg]]
-- **Erfurt:** Alte Synagoge, Mikwe (Ritualbad) und Steinernes Haus sind UNESCO-Welterbe [[unerf 1]]; Dom und Severikirche, Krämerbrücke [[ohne Beleg]]
-- **Jena:** Optik und Forschung (Carl Zeiss), Zeiss-Planetarium [[ohne Beleg]]
+- **Erfurt:** Alte Synagoge, Mikwe (Ritualbad) und Steinernes Haus sind UNESCO-Welterbe [[unerf 1]]; **Krämerbrücke** (120 m lang) [[thkre19 1]]; Dom und Severikirche [[ohne Beleg]]
+- **Jena:** Optik, Carl Zeiss [[thmh26 1]]; Zeiss-Planetarium [[ohne Beleg]]
 - **Kyffhäuser:** Sage von Kaiser Barbarossa, der im Berg schläft [[kydenk 1]]
 - **Sonneberg:** Deutsches Spielzeugmuseum [[mvtku 1]]
 - **Lauscha:** mundgeblasener Christbaumschmuck aus Glas, seit 2021 immaterielles Kulturerbe [[unlau 1]]
@@ -90,8 +90,8 @@ Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben 
 - der Thüringer Wald: Mittelgebirge mit dem Großen Beerberg (983 m, höchster Berg) [[ohne Beleg]]
 - der Rennsteig: 169 km langer Kamm- und Wanderweg im Thüringer Wald [[thkre19 1]]
 - das Thüringer Becken: Landschaft mit fruchtbaren Böden [[ohne Beleg]]
-- die Saale: Fluss in Thüringen [[ohne Beleg]]
-- der Stausee: aufgestauter See, z. B. Bleiloch und Hohenwarte (Saalekaskade) [[ohne Beleg]]
+- die Saale: längster Fluss in Thüringen (196 km im Land) [[thfluss 1]]
+- der Stausee: aufgestauter See, z. B. Bleiloch und Hohenwarte [[thtals 1]]
 ### Natur und Kultur
 - der Nationalpark Hainich: Schutzgebiet mit alten Buchenwäldern, UNESCO-Weltnaturerbe [[unmpl 1]]
 - die Wartburg: Burg bei Eisenach (UNESCO), auf der Luther das Neue Testament übersetzte [[unwar 1]]

@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Gräser, Wiesenblumen, Insekten und Kleintiere – die Wiese als Lebensgemeinschaft.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/wiese.svg
-buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | bfnwi 1 | nabbr 1
+buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | bfnwi 1 | nabbr 1 | laf 30
 schlagworte: Wiese, Gräser, Löwenzahn, Gänseblümchen, Klee, Margerite, Insekten, Heuschrecke, Schmetterling, Regenwurm, Mähen, Blühwiese, Becherlupe
 ---
 ## Sachinfo
@@ -18,7 +18,7 @@ Eine Wiese hat **Stockwerke** mit eigenem Kleinklima und eigenen Bewohnern: [[bf
 - **Blatt- und Streuschicht:** Heuschrecken, Käfer, Blattwanzen, Zikaden [[nabbr 1]]; dicht am Boden ist es meist feucht, schattig und windstill [[bfnwi 1]]
 - **Bodenschicht** („Keller“): Bodenlebewesen verarbeiten Pflanzen- und Tierreste zu Humus [[bfnwi 1]]
 
-Auch Vögel (Feldlerche, Star) und Säugetiere (Feldhase, Maus, Igel) nutzen die Wiese. [[ohne Beleg]]
+Auf Äckern, Weiden und Wiesen leben auch **Feldhase, Feldmaus und Feldlerche**. [[laf 30]] Dazu kommen Star und Igel. [[ohne Beleg]]
 
 ### Bedeutung und Gefährdung
 **Vom Rasen zur Blumenwiese:** Es genügt nicht, das häufige Mähen einzustellen – der Boden muss „ausgemagert“ werden, etwa durch konsequente, zweimal pro Jahr stattfindende Mahd, bei der das Heu entfernt wird. Auch dann kann es mehr als 10 Jahre dauern, bis sich die Artenvielfalt merklich erhöht. [[lkb 78]]

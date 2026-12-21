@@ -6,7 +6,7 @@ kurz: Landkreise, Städte, Flüsse, Mittelgebirge und Besonderheiten Hessens.
 laender: he
 lehrplan: he-s-raum, he-s-zeit, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-he.svg
-buch: khp26 1 | hlt24 1 | tihe20 1 | rpks 1 | unjb21 1 | hehoh 1
+buch: khp26 1 | hlt24 1 | tihe20 1 | rpks 1 | unjb21 1 | hehoh 1 | hesist 17, 8, 45, 47, 53, 41
 schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn, Fulda, Rhön, Wasserkuppe, Vogelsberg, Taunus, Odenwald, Nationalpark Kellerwald-Edersee, Grube Messel, Brüder Grimm, Landkreise
 ---
 ## Sachinfo
@@ -15,21 +15,23 @@ schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn,
 
 **Landeshauptstadt** ist **Wiesbaden**. Die größte Stadt ist **Frankfurt am Main**, danach folgen Wiesbaden, Kassel, Darmstadt und Offenbach. [[hlt24 1]]
 
-Frankfurt hat Banken, Börse, Messe und einen großen Flughafen. Weitere Städte: Gießen, Marburg, Fulda. [[ohne Beleg]]
+**Frankfurt** hat über 200 Banken, Börse, Messe und einen großen Flughafen [[hesist 17]]; dort sitzt auch die Europäische Zentralbank. [[hesist 8]]
+
+Weitere Städte: Gießen, Marburg, Fulda. [[ohne Beleg]]
 
 ### Landschaften und Flüsse
-- **Mittelgebirge:** Rhön, Taunus, Vogelsberg [[tihe20 1]], dazu Spessart, Odenwald, Westerwald, Knüll, Kellerwald [[ohne Beleg]]
+- **Mittelgebirge:** Rhön, Taunus, Vogelsberg [[tihe20 1]], dazu Spessart, Odenwald [[hesist 45, 47]] und Kellerwald [[hesist 47]], Westerwald und Knüll [[ohne Beleg]]
 - **Höchster Berg:** Wasserkuppe (950 m) in der Rhön [[tihe20 1]]
 - **Ebenen:** Wetterau, Hessisches Ried [[ohne Beleg]]
 - **Flüsse:** Rhein, Main, Weser, Neckar, Fulda, Werra, Lahn, Eder, Diemel, Schwalm [[tihe20 1]]
-- **Besonderes:** Edersee [[tihe20 1]], Rheingau mit Weinbau [[ohne Beleg]]
+- **Besonderes:** Edersee [[tihe20 1]], Rheingau mit Weinbau [[hesist 45, 47]]
 
 ### Natur und Kultur
-- **Nationalpark Kellerwald-Edersee** (alte Buchenwälder, UNESCO-Weltnaturerbe) [[ohne Beleg]]
+- **Nationalpark Kellerwald-Edersee** mit Buchenwäldern [[hesist 47]], UNESCO-Welterbe [[hesist 53]]
 - **UNESCO-Welterbe:** Bergpark in Kassel mit Herkules und Löwenburg (seit 2013) [[rpks 1]], Kloster Lorsch, Oberes Mittelrheintal, Mathildenhöhe Darmstadt und die Fossilienfundstätte **Grube Messel** [[unjb21 1]]
-- **Römerkastell Saalburg** am Limes [[ohne Beleg]]
-- **Brüder Grimm:** lebten in Hanau, Kassel und Marburg (Deutsche Märchenstraße, Grimmwelt in Kassel) [[ohne Beleg]]
-- **Goethe** stammt aus Frankfurt [[ohne Beleg]]
+- **Römerkastell Saalburg** [[hesist 41]]; der römische **Limes** ist UNESCO-Welterbe [[hesist 53]]
+- **Brüder Grimm:** in Hanau geboren, lebten einige Jahre in Kassel [[hesist 41]], auch in Marburg (Deutsche Märchenstraße, Grimmwelt in Kassel) [[ohne Beleg]]
+- **Goethe** wurde 1749 in Frankfurt geboren [[hesist 41]]
 - **Typisch hessisch:** Apfelwein, Grüne Soße, Handkäs mit Musik [[ohne Beleg]]
 
 ### Wappen und Politik
@@ -84,12 +86,12 @@ Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Gr
 - der Main: Fluss in Hessen [[tihe20 1]]
 - der Rhein: Fluss in Hessen [[tihe20 1]]
 - der Edersee: großer Stausee in Hessen [[ohne Beleg]]
-- der Rheingau: Landschaft in Hessen mit Weinbau [[ohne Beleg]]
+- der Rheingau: Landschaft in Hessen mit Weinbau [[hesist 45, 47]]
 - die Wetterau: Ebene in Hessen [[ohne Beleg]]
 ### Natur und Kultur
 - das Weltnaturerbe: von der UNESCO geschützte Natur, z. B. die alten Buchenwälder im Nationalpark Kellerwald-Edersee [[ohne Beleg]]
 - das Welterbe: von der UNESCO geschützte Stätte, z. B. Bergpark Wilhelmshöhe, Kloster Lorsch, Oberes Mittelrheintal, Grube Messel [[unjb21 1]]
-- der Nationalpark: Schutzgebiet für Natur; in Hessen der Nationalpark Kellerwald-Edersee [[ohne Beleg]]
+- der Nationalpark: Schutzgebiet für Natur; in Hessen der Nationalpark Kellerwald-Edersee [[hesist 47]]
 - die Grube Messel: Welterbe bei Darmstadt mit Fossilien [[unjb21 1]]
 
 ## Bücher und Medien

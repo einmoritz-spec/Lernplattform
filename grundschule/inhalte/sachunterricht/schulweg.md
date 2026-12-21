@@ -11,7 +11,7 @@ schlagworte: Schulweg, Verkehrserziehung, Fußgänger, Ampel, Zebrastreifen, Bor
 ## Sachinfo
 Geschwindigkeiten können Kinder erst mit etwa zehn bis zwölf Jahren schätzen, und bis etwa 14 Jahre können sie ihre Aufmerksamkeit nicht auf zwei Dinge zugleich richten. [[dvrkv 1]] Jüngere Kinder haben außerdem ein engeres Blickfeld als Erwachsene und sehen seitlich herankommende Fahrzeuge später. [[vmsfg 1]] Deshalb wird der **Schulweg** vorher **mit den Eltern zu Fuß geübt**, bis das Kind ihn sicher allein schafft. [[dvrsw 1]] Sie sollten den sichersten, nicht unbedingt den kürzesten Weg wählen. [[dguvsw 1]]
 
-Kinder lernen: **Anhalten, Schauen, Hören, Gehen.** [[ohne Beleg]]
+Kinder lernen: **Anhalten, Schauen, Hören, Gehen.** [[ohne Beleg]] Vor dem Überqueren bleiben sie stehen, schauen zuerst nach links und dann mehrmals in beide Richtungen. [[dvrkv 1]]
 
 ### Regeln für Fußgänger
 - Auf dem **Gehweg** gehen. Fehlen Gehweg und Seitenstreifen: innerorts am rechten oder linken Rand, außerorts am linken Rand gehen [[stvo13 1]]
@@ -29,8 +29,8 @@ Wer rechts neben einem Fahrzeug steht oder fährt, gerät in den „toten Winkel
 
 Lkw-Fahrer können Kinder neben und vor dem Fahrzeug nicht sehen. **Nie** direkt neben einem abbiegenden Lkw stehen, **Abstand halten**. [[ohne Beleg]]
 
-### Ablenkung [[ohne Beleg]]
-Handy, Kopfhörer, Spielen und Reden lenken ab – im Straßenverkehr ist das gefährlich: Handy und Kopfhörer wegstecken.
+### Ablenkung
+Kinder lassen sich leicht ablenken, z. B. durch Freunde, Tagträume und beim Spielen. [[dvrkv 1]] Handy und Kopfhörer im Straßenverkehr wegstecken. [[ohne Beleg]]
 
 ### Elterntaxi
 Viele Eltern fahren ihre Kinder mit dem Auto, das sorgt für **Gedränge** vor der Schule. [[ohne Beleg]] Besser: nach genügend Übung selbst gehen oder in einer Gruppe, z. B. im **„Laufbus“**. [[adasw 1]]

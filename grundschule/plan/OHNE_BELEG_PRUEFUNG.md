@@ -2343,3 +2343,26 @@ Stand über alle Sachinfos: 5407 Belege, 280 Marken.
 
 **Noch offen:** Skelett (eine Suche schlug fehl), Definition Klima/Klimawandel, Weltbilder und Raumfahrt, Körperbau der Vögel, Vogelporträts, Sagen in Sachsen-Anhalt, Städte und Sehenswürdigkeiten der drei Länder, Konsum und Werbung, Mediennutzung,
 Wasser, Stoffe, Schwimmen, Magnetismus, Luft, Hebel, Kompass, Karten und weitere Einzelstellen.
+
+### Zehnte Runde (21.12.2026): große Werke für ganze Themen im Sachunterricht
+
+**Neue zusammenhängende Quellen:** Spiralcurricula der Deutschen Telekom Stiftung zu Schwimmen und Sinken (2017), Kräfte und Gleichgewicht (2021) und Magnetismus (2020); „Hessen ist …“ (Hessische Landesregierung 2022); UBA „Rund um das Trinkwasser“ jetzt mit Seitenzahlen.
+Kleinere Schriften: Kartenlesen (LVermGeo Rheinland-Pfalz, LGL Baden-Württemberg), Luft (SUPRA, SINUS/Wodzinski, Uni Münster KoViU, Stiftung Kinder forschen), DLR „Unser Sonnensystem“, Statistisches Monatsheft Thüringen 7/2026. Mehr genutzt: `bpbep`, `dvrkv`, `uiukw`, `gvs`, `tpw`, `laf`.
+
+**Belegt:** Schwimmen und Sinken, Hebel, Magnetismus, Luft, Wasser, Kompass, Karten, Konsum und Werbung, Demokratie, Wetter und Klima, Energie, Weltbilder und Raumfahrt, Schulweg, Wiese, Hessen, Thüringen (Teile).
+
+**Noch am Original nachzusehen:** Die Online-PDFs lassen sich in der Arbeitsumgebung nicht laden. Offen sind deshalb:
+- ob gedruckte Seite und PDF-Seite übereinstimmen (`versatz` steht überall auf 0) bei `moelsw`, `moelkg`, `hesist`, `ubatw`;
+- genauer Titel der Handreichung `wodz`; Vornamen der Autorinnen und Autoren der drei Spiralcurricula (im Verzeichnis steht vorerst die Stiftung);
+- Seitenzahlen zu `moelmg` (vorerst ohne Seite).
+
+**Geändert bzw. gekürzt (alter Wortlaut):**
+- Schwimmen, Wortschatz: „Ein als Boot geformter Knetklumpen schwimmt …“ bleibt markiert; „Metall, Stein und Glas sinken (als Klumpen)“ → über die Dichte erklärt.
+- Hebel: „Alle erleichtern … spart aber keine Energie“ (Wortschatz) → „weniger Kraft, dafür ein längerer Weg“.
+- Demokratie, Wortschatz Diktatur: „in der Menschen ihre Meinung nicht frei sagen dürfen“ → „keine freien Wahlen, keine Meinungsfreiheit“.
+- Wetter: „über viele Jahre (Jahrzehnte)“ → „mindestens 30 Jahre“.
+- Energie: „Stoßlüften statt Kipp-Fenster“ → „kurz lüften“.
+- Konsum: Grundbedürfnisse „Sicherheit, Gesundheit, Zuneigung“ → Liste aus „Geld verstehen“ S. 7. Schulweg: „Reden“ als Ablenkung.
+- Hessen: Weltnaturerbe „alte“ Buchenwälder → Buchenwälder.
+
+Stand über alle Sachinfos: 5462 Belege, 272 Marken.

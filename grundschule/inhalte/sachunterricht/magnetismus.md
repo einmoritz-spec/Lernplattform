@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Was zieht ein Magnet an? Nord- und Südpol, Magnetkraft durch Stoffe, Kompass.
 lehrplan: lsa-s34-energie, he-s-natur, he-s-technik, th26-s-8, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3
 bild: sachunterricht/magnet.svg
-buch: hart13 9–12 | leiin 1 | leipm 1 | leimf 1 | leiem 1 | leiel 1 | bauaa 1 | kisiv 1 | herzs 1
+buch: hart13 9–12 | leiin 1 | leipm 1 | leimf 1 | leiem 1 | leiel 1 | bauaa 1 | kisiv 1 | herzs 1 | moelmg 1
 schlagworte: Magnet, magnetisch, Eisen, Nordpol, Südpol, anziehen, abstoßen, Magnetfeld, Kompass, Stabmagnet, Hufeisenmagnet
 ---
 ## Sachinfo
@@ -17,7 +17,7 @@ An den Polen ist die Wirkung am größten. [[hart13 11–12]]
 Andere Stoffe (Holz, Papier, Kunststoff) und auch andere Metalle wie Aluminium, Kupfer, Gold oder Silber werden **nicht** angezogen – nicht jedes Metall ist magnetisch. [[ohne Beleg]]
 
 ### Magnetkraft wirkt durch Stoffe
-Die Magnetkraft wirkt **durch Papier, Holz, Glas, Wasser und Kunststoff** hindurch, nimmt aber mit dem **Abstand** und der Dicke der Schicht ab; dünne Stoffe lassen sie fast ungemindert durch. Das wird in **Spielen und Technik** genutzt (Magnetlabyrinth, Magnetverschlüsse, Kühlschrankmagnete). [[ohne Beleg]]
+Magnete wirken schon **aus der Entfernung**. Durch Stoffe, die sich nicht magnetisieren lassen, wirken sie fast ungehindert hindurch [[moelmg 1]], z. B. durch **Papier, Holz, Glas, Wasser und Kunststoff**. Mit dem **Abstand** und der Dicke der Schicht nimmt die Kraft ab. Das wird in **Spielen und Technik** genutzt (Magnetlabyrinth, Magnetverschlüsse, Kühlschrankmagnete). [[ohne Beleg]]
 
 Eine **Eisenplatte** dagegen schirmt die Wirkung ab; sie wird dabei selbst angezogen. [[leiin 1]]
 
@@ -28,7 +28,7 @@ Die **Erde** ist wie ein riesiger Magnet. Die **Kompassnadel** richtet sich nach
 Eisenstücke (Nähnadel, Nagel, Büroklammer) kann man **magnetisieren**, indem man sie mehrfach in **eine Richtung** mit einem Magneten bestreicht. Hitze und Erschütterung schwächen den Magnetismus wieder. [[leiem 1]] **Elektromagnete** sind Spulen, durch die Strom fließt; ein Eisenkern verstärkt ihre Wirkung deutlich, ohne Strom verschwindet sie fast ganz. [[leiel 1]]
 
 ### Magnete im Alltag
-Kompass, Lautsprecher, Kühlschrank, Türschließer, Schrottplatz-Kran, Magnetschwebebahn. Magnete von **Bankkarten und Computern** fernhalten. [[ohne Beleg]]
+Kompass, Lautsprecher, Elektromotor, Generator, Magnetschwebebahn und medizinische Geräte (MRT). [[moelmg 1]] Auch Kühlschrank, Türschließer und Schrottplatz-Kran. Magnete von **Bankkarten und Computern** fernhalten. [[ohne Beleg]]
 
 **Vorsicht bei kleinen, starken Magneten:** Verschluckt ein Kind zwei davon oder einen Magneten und etwas aus Metall, können sie sich im Körper anziehen und schwer bis tödlich verletzen. [[bauaa 1]] Hat ein Kind einen Magneten verschluckt: **immer Notruf 112**. [[kisiv 1]]
 
@@ -94,9 +94,9 @@ Magnet in verschiedener Entfernung zur Büroklammer: Wann zieht er an? Abstand m
 - der Südpol: einer der zwei Pole eines Magneten [[leipm 1]]
 - anziehen: ungleiche Pole ziehen sich an [[leipm 1]]
 - abstoßen: gleiche Pole stoßen sich ab [[leipm 1]]
-- magnetisch: von einem Magneten angezogen, z. B. Eisen, Stahl, Nickel und Kobalt; nicht jedes Metall ist magnetisch [[ohne Beleg]]
+- magnetisch: wird von einem Magneten angezogen, z. B. Eisen, Nickel und Kobalt [[leiin 1]]
 - das Eisen: magnetischer Stoff; auch ein Eisenstab wird vom Magneten angezogen [[hart13 10–11]]
-- die Magnetkraft: Kraft des Magneten; sie wirkt durch Papier, Holz, Glas, Wasser und Kunststoff hindurch und nimmt mit dem Abstand ab [[ohne Beleg]]
+- die Magnetkraft: Kraft des Magneten; sie wirkt auch aus der Entfernung und durch viele Stoffe hindurch [[moelmg 1]]
 - der Eisenspan: kleines Eisenteilchen, mit dem die Wirkung des Magneten sichtbar gemacht werden kann [[hart13 11–12]]
 ### Magnetisieren
 - magnetisieren: Eisenstücke zum Magneten machen, indem man mehrfach in eine Richtung mit einem Dauermagneten über sie streicht [[hart13 9]]
