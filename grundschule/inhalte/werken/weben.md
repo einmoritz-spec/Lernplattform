@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Kette spannen, Schuss einweben, Leinwandbindung, Muster und Verknoten am Webrahmen.
 lehrplan: th26-we-5, th10-we-5, th10-we-6, pr-te-tb2, pr-te-dah1, pr-hist-tb3
 bild: werken/weben.svg
-buch: oot 11, 18, 22, 31, 40, 47 | lpwe26 13 | dmwebs 1 | lvrkett 1 | dmjacq 1 | dmtritt 1 | lpwe10 13
+buch: oot 11, 18, 22, 31, 40, 47 | lpwe26 13 | dmwebs 1 | braunsd 1 | dmjacq 1 | dmtritt 1 | lpwe10 13
 laender: th
 schlagworte: Weben, Webrahmen, Kette, Kettfaden, Schuss, Schussfaden, Webnadel, Webkamm, Leinwandbindung, Stopfweben, Fach, Webstuhl, Muster, Streifen, Kartonwebrahmen
 ---
@@ -19,7 +19,7 @@ Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach
 ### Wie ein Gewebe entsteht
 Beim **Weben** verkreuzen sich Fäden rechtwinklig nach einer festen Ordnung. [[dmwebs 1]]
 - **Kette:** die Längsfäden,
-- **Schuss:** die Querfäden. [[lvrkett 1]]
+- **Schuss:** die Querfäden. [[braunsd 1]]
 
 Bei der einfachsten Verkreuzung, der **Leinwandbindung** (Leinenbindung), werden die Kettfäden immer nur abwechselnd gehoben und gesenkt. [[dmjacq 1]] Der Schuss läuft also über den 1., unter den 2., über den 3. Kettfaden, in der nächsten Reihe genau umgekehrt.
 
@@ -57,8 +57,8 @@ Station „Papier verbinden/ weben“ der Papierwerkstatt: in ein Quadrat (10 ×
 
 ## Wortschatz
 - das Gewebe: textile Fläche aus Fäden, die sich rechtwinklig verkreuzen [[dmwebs 1]]
-- die Kette: die Längsfäden [[lvrkett 1]]
-- der Schuss: die Querfäden [[lvrkett 1]]
+- die Kette: die Längsfäden [[braunsd 1]]
+- der Schuss: die Querfäden [[braunsd 1]]
 - der Webrahmen: Gerät, auf dem die Kette gespannt wird; z. B. Holzrahmen mit Nägeln oder Kerben oder Schulwebrahmen [[ohne Beleg]]
 - die Webnadel: damit wird der Schuss Faden für Faden über und unter die Kette „gestopft“ [[ohne Beleg]]
 - die Leinwandbindung: einfachste Verkreuzung; die Kettfäden werden immer abwechselnd gehoben und gesenkt [[dmjacq 1]]

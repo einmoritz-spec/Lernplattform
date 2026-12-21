@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Gräser, Wiesenblumen, Insekten und Kleintiere – die Wiese als Lebensgemeinschaft.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/wiese.svg
-buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | bfnwi 1 | lnvbr 10–11 | laf 30
+buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | hewies 2–3 | lnvbr 10–11 | laf 30
 schlagworte: Wiese, Gräser, Löwenzahn, Gänseblümchen, Klee, Margerite, Insekten, Heuschrecke, Schmetterling, Regenwurm, Mähen, Blühwiese, Becherlupe
 ---
 ## Sachinfo
@@ -13,10 +13,10 @@ schlagworte: Wiese, Gräser, Löwenzahn, Gänseblümchen, Klee, Margerite, Insek
 Artenreiche Wiesen entwickeln sich nur auf **nährstoffarmen Böden**; auf mineralstoffreichem Boden dominieren Löwenzahn und Gräser. [[lkb 78]] Ohne Eingriffe des Menschen stünde am Ende der natürlichen Entwicklung (Sukzession) in Mitteleuropa ein Wald. [[lkb 133]] Auf einer artenreichen Wiese wachsen Pflanzen wie Flockenblume, Schafgarbe oder Wilde Möhre; Insekten finden dort fast das ganze Jahr über Nahrung – vorausgesetzt, es wird selten und nicht alles auf einmal gemäht. [[bfp 15]]
 
 ### Stockwerke der Wiese
-Eine Wiese hat **Stockwerke** mit eigenem Kleinklima und eigenen Bewohnern: [[bfnwi 1]]
+Eine Wiese hat **Stockwerke** mit eigenen Bewohnern. Unten ist es relativ feucht und dunkel, oben bei gutem Wetter sonnig und warm: [[hewies 2–3]]
 - **Blütenschicht:** Schmetterlinge, Wildbienen, Hummeln, Schwebfliegen, Käfer [[lnvbr 10–11]]
-- **Blatt- und Streuschicht:** Heuschrecken, Käfer, Blattwanzen, Zikaden [[lnvbr 10–11]]; dicht am Boden ist es meist feucht, schattig und windstill [[bfnwi 1]]
-- **Bodenschicht** („Keller“): Bodenlebewesen verarbeiten Pflanzen- und Tierreste zu Humus [[bfnwi 1]]
+- **Blatt- und Streuschicht:** Heuschrecken, Käfer, Blattwanzen, Zikaden [[lnvbr 10–11]]
+- **Bodenschicht** (Wurzelschicht, der „Keller“): Bodentiere und Pilze zersetzen totes Pflanzenmaterial zu Humus [[hewies 2]]
 
 Auf Äckern, Weiden und Wiesen leben auch **Feldhase, Feldmaus und Feldlerche**. [[laf 30]] Dazu kommen Star und Igel. [[ohne Beleg]]
 

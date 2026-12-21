@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Wolle und Baumwolle, vom Fasern zum Faden, Fäden und Stoffe untersuchen, Gewebe, Gestrick und Filz.
 lehrplan: th26-we-4, th26-we-5, th26-we-6, th10-we-5, th10-we-6, th10-we-7, th10-we-8, pr-nawi-tb1, pr-te-tb3, pr-ls-ne
 bild: werken/faden.svg
-buch: oot 11, 16, 18, 20, 22, 38, 40, 28 | lavschaf 1 | bzlschaf 1 | spwolle 1 | dmwebs 1 | lvrkett 1 | lwlfilz 1
+buch: oot 11, 16, 18, 20, 22, 38, 40, 28 | lavschaf 1 | bzlschaf 1 | spwolle 1 | dmwebs 1 | braunsd 1 | lwlfilz 1
 laender: th
 schlagworte: Faser, Faden, Garn, Wolle, Schaf, Schur, Kardieren, Spinnen, Baumwolle, Kapsel, Entkörnen, Kunstfaser, Polyester, Gewebe, Gestrick, Filz, Vliesstoff, Kette, Schuss, Reißprobe, Lupe
 ---
@@ -30,7 +30,7 @@ In der Jahresplanung (Thema „gestalten mit Fasern, Fäden und Bändern – Fad
 5. Oft **färben** und mehrere Fäden zu Garn **verzwirnen**.
 
 ### Stoffe unterscheiden
-- **Gewebe:** Fäden, die sich **rechtwinklig verkreuzen** [[dmwebs 1]]: längs die **Kette**, quer der **Schuss**. [[lvrkett 1]]
+- **Gewebe:** Fäden, die sich **rechtwinklig verkreuzen** [[dmwebs 1]]: längs die **Kette**, quer der **Schuss**. [[braunsd 1]]
 - **Gestrick / Gewirk:** aus Maschen, dehnbar (T-Shirt, Pullover, Socken).
 - **Textilverbundstoffe:** Fasern ohne Fäden verbunden – **Filz** (verfilzte Wolle) oder **Vliesstoff**.
 Ein grobes, leinenbindiges Gewebe kann man ausfransen, Fäden herausziehen und neue einstopfen – so erkennen Kinder den Aufbau.
@@ -67,8 +67,8 @@ Ein grobes, leinenbindiges Gewebe kann man ausfransen, Fäden herausziehen und n
 ### Stoffe und Flächen
 - die textile Fläche: z. B. gewebte oder gestrickte Fläche [[oot 18]]
 - das Gewebe: textile Fläche aus Fäden, die sich rechtwinklig verkreuzen [[dmwebs 1]]
-- die Kette: die Längsfäden des Gewebes [[lvrkett 1]]
-- der Schuss: die Querfäden des Gewebes [[lvrkett 1]]
+- die Kette: die Längsfäden des Gewebes [[braunsd 1]]
+- der Schuss: die Querfäden des Gewebes [[braunsd 1]]
 - das Gestrick: Fläche aus Maschen, dehnbar [[ohne Beleg]]
 - der Filz: durch Feuchtigkeit, Wärme und Reibung verbundene Tierfasern, meist Schafwolle [[lwlfilz 1]]
 - der Vliesstoff: Fasern ohne Fäden verbunden [[ohne Beleg]]
