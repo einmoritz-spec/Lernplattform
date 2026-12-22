@@ -23888,5 +23888,284 @@
       "verlag": "Auer",
       "ohneJahr": true
     }
+  },
+  {
+    "id": "hardy18",
+    "kurz": "Hardy & Meschede: Vorstellungen",
+    "titel": "Schülervorstellungen – lern- und entwicklungspsychologische Grundlagen",
+    "autoren": "Hardy, I.; Meschede, N.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 14,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Hardy, I.",
+        "Meschede, N."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Kübler, M.",
+          "Kalcsics, K.",
+          "Bietenhard, S.",
+          "Engeli, E."
+        ],
+        "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+        "seiten": "21–34"
+      }
+    }
+  },
+  {
+    "id": "hartinger18",
+    "kurz": "Hartinger & Murmann: Vorstellungen erschließen",
+    "titel": "Schülervorstellungen erschließen – Methoden, Analyse, Diagnose",
+    "autoren": "Hartinger, A.; Murmann, L.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 12,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Hartinger, A.",
+        "Murmann, L."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Kübler, M.",
+          "Kalcsics, K.",
+          "Bietenhard, S.",
+          "Engeli, E."
+        ],
+        "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+        "seiten": "51–62"
+      }
+    }
+  },
+  {
+    "id": "schrenk18",
+    "kurz": "Schrenk & Baisch: Pflanzen und Tiere",
+    "titel": "Tiere, Pflanzen und Lebensräume erkunden und erhalten – Schülervorstellungen",
+    "autoren": "Schrenk, M.; Baisch, P.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 18,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Schrenk, M.",
+        "Baisch, P."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Kübler, M.",
+          "Kalcsics, K.",
+          "Bietenhard, S.",
+          "Engeli, E."
+        ],
+        "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+        "seiten": "85–102"
+      }
+    }
+  },
+  {
+    "id": "boeschl18",
+    "kurz": "Böschl u. a.: Sinne, Optik, Akustik",
+    "titel": "Phänomene der lebenden und nicht lebenden Natur erforschen: Sinne, Optik, Akustik – Schülervorstellungen",
+    "autoren": "Böschl, F.; Ottlinger, T.; Lange-Schubert, K.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 18,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Böschl, F.",
+        "Ottlinger, T.",
+        "Lange-Schubert, K."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Kübler, M.",
+          "Kalcsics, K.",
+          "Bietenhard, S.",
+          "Engeli, E."
+        ],
+        "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+        "seiten": "121–138"
+      }
+    }
+  },
+  {
+    "id": "schubert18",
+    "kurz": "Schubert: Vorstellungen Wetter",
+    "titel": "Schülervorstellungen zu naturwissenschaftlich-geographischen Phänomenen und Themen",
+    "autoren": "Schubert, J. C.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 18,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Schubert, J. C."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Kübler, M.",
+          "Kalcsics, K.",
+          "Bietenhard, S.",
+          "Engeli, E."
+        ],
+        "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+        "seiten": "139–156"
+      }
+    }
+  },
+  {
+    "id": "larsen16",
+    "kurz": "Larsen: Physiologie der Atmung",
+    "titel": "Physiologie der Atmung",
+    "autoren": "Larsen, R.",
+    "verlag": "Springer",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7531425/",
+    "apa": {
+      "autoren": [
+        "Larsen, R."
+      ],
+      "verlag": "Springer",
+      "in": {
+        "titel": "Anästhesie und Intensivmedizin für die Fachpflege",
+        "seiten": "696–708"
+      },
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7531425/"
+    },
+    "web": true
+  },
+  {
+    "id": "lmukerze",
+    "kurz": "LMU: Kerze unter dem Glas",
+    "titel": "Der Prozess der Elementarisierung am Beispiel-Experiment „Die Kerze unter dem Glas“",
+    "autoren": "Riggenmann, T.; Weber, C.; Karlitschek, I.",
+    "verlag": "LMU München",
+    "jahr": "2018",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.idl.lehrerbildung-at-lmu.mzl.uni-muenchen.de/fachdidaktiken/chemie/downloads/asuva_03_ele.pdf",
+    "apa": {
+      "autoren": [
+        "Riggenmann, T.",
+        "Weber, C.",
+        "Karlitschek, I."
+      ],
+      "verlag": "LMU München",
+      "url": "https://www.idl.lehrerbildung-at-lmu.mzl.uni-muenchen.de/fachdidaktiken/chemie/downloads/asuva_03_ele.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "dwdbft",
+    "kurz": "DWD: Beaufort-Skala",
+    "titel": "Beaufort-Skala",
+    "autoren": "",
+    "verlag": "Deutscher Wetterdienst",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwd.de/DE/service/lexikon/begriffe/B/Beaufort-Skala.html",
+    "apa": {
+      "org": "Deutscher Wetterdienst",
+      "ohneJahr": true,
+      "url": "https://www.dwd.de/DE/service/lexikon/begriffe/B/Beaufort-Skala.html"
+    },
+    "web": true
+  },
+  {
+    "id": "ubaco2",
+    "kurz": "UBA: Treibhausgas-Konzentrationen",
+    "titel": "Atmosphärische Treibhausgas-Konzentrationen",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/klima/atmosphaerische-treibhausgas-konzentrationen",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/klima/atmosphaerische-treibhausgas-konzentrationen"
+    },
+    "web": true
+  },
+  {
+    "id": "ubafs",
+    "kurz": "UBA: Feinstaub verringern",
+    "titel": "Was kann jede*r Einzelne zur Verringerung der Feinstaubbelastung beitragen?",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/service/uba-fragen/was-kann-jeder-einzelne-zur-verringerung-der",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "ohneJahr": true,
+      "url": "https://www.umweltbundesamt.de/service/uba-fragen/was-kann-jeder-einzelne-zur-verringerung-der"
+    },
+    "web": true
   }
 ]
