@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Überhandknoten und Schleife, Kordel drehen, Dreier-Zopf flechten, Bilder aus Fäden legen.
 lehrplan: th26-we-5, th10-we-6, pr-te-dah1
 bild: werken/knoten.svg
-buch: oot 11–12, 16, 18, 21, 28, 38, 40 | lpwe10 14 | lpwe26 13
+buch: oot 11–12, 16, 18, 21, 28, 38, 40 | lpwe10 14 | lpwe26 13 | webbri 1 | fhnwfl 1
 laender: th
 schlagworte: Knoten, Überhandknoten, Schuhbindeknoten, Schleife, Kordel, drehen, Flechten, Dreier-Zopf, Fadenlegen, Freundschaftsband, Schlüsselanhänger, Wolle, Feinmotorik
 ---
@@ -37,6 +37,19 @@ So wird eine **Kordel** gedreht:
 3. Faden gespannt halten, in der **Mitte** fassen und beide Enden zusammenführen.
 4. Mitte loslassen: Der Faden dreht sich **von selbst** zu einer Kordel. Enden verknoten.
 
+### Dreier-Zopf flechten
+Beim **Flechten** werden Stränge aus biegsamem Material ineinandergeschlungen. Anders als beim **Weben** treffen die Fäden dabei nicht rechtwinklig aufeinander. In der Grundform braucht man kein Werkzeug. [[fhnwfl 1]]
+
+So entsteht ein **Zopf aus drei Strängen**: [[webbri 1]]
+1. Drei Stränge, z. B. verschiedenfarbige Stoffbänder, auf gleicher Höhe nebeneinanderlegen.
+2. Die Stränge oben zusammenknoten.
+3. **Abwechselnd** den linken und den rechten **äußeren Strang zur Mitte** legen.
+4. Das Ende wieder verknoten.
+
+Zu zweit geht es leichter: Ein Kind hält die Stränge oberhalb des Knotens fest, das andere flicht. [[webbri 1]]
+
+Geflochten werden nicht nur Haare, sondern z. B. auch Körbe, Matten, Seile, Schnüre, Ledergürtel und Hefezöpfe. Das Flechten gilt als eines der ältesten Handwerke: Schon Umhang und Schuhe von „Ötzi“ waren teilweise geflochten. [[fhnwfl 1]]
+
 ### Fadenlegen
 Beim Fadenlegen werden Fäden geschnitten, gelegt und geklebt: [[lpwe26 13]]
 - **freies Fadenlegen:** Umrisse von Figuren oder grafischen Formen (Spirale, Welle) mit einem Faden nachlegen.
@@ -52,6 +65,9 @@ Auf festem Karton mit Bastelkleber arbeiten; Fäden nicht spannen, sondern aufle
 - **Schnur drehen, fädeln – Fädelspiele** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten): Material Filz, Woll- und Garnreste, Holzperlen, Klettband; Werkzeug Schere, Nadel, Lochzange; Verfahren umformen (fädeln, drehen). Entwickeln: Motorik kontrollieren und steuern; Herstellen: Materialien verarbeiten und richtig entsorgen. [[oot 11]]
 - **Wickeln – Herz** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten): Fäden und Fasern erkunden, wickeln, Schnur drehen; Material Wolle, Karton, Holzleisten (Rahmen), Klebstoff; Werkzeug Schere; Verfahren wickeln, Schnur drehen. [[oot 12]]
 - **Fadenbild** (Jahresplanung 1. Klasse, 2 Unterrichtseinheiten): Material Filz, Wolle, Klebstoff; Werkzeug Schere; Verfahren trieseln (- aufdrehen von Schnüren, Garnen,…); dazu Werkraumordnung und Sicherheitsbestimmungen einhalten. [[oot 11]]
+
+### Aus „Gestalten für das Schulhaus“
+- **Flechtkasper** (Kl. 1–2): Drei etwa 1 m lange, 10 cm breite Stoffbänder in drei Farben werden oben verknotet, zum Körper geflochten und unten wieder verknotet. Der Kopf aus Tonpapier kommt um den oberen Knoten und wird mit einer Schleife aus Stoffband befestigt. Für Kinder, die noch nicht flechten können, hilft eine Bildfolge. [[webbri 1]]
 
 ## Spiele und Methoden
 - **Knoten-Staffel:** Wer knüpft am schnellsten fünf Überhandknoten?
@@ -71,8 +87,8 @@ Auf festem Karton mit Bastelkleber arbeiten; Fäden nicht spannen, sondern aufle
 - die Kordel: durch Drehen eines Fadens hergestellte Schnur; das Drehen gehört im Lehrplan 2026 zu den verbindlichen Fertigungsverfahren [[lpwe26 13]]
 - drehen: einen Faden in eine Richtung verdrehen, bis er sich zu kringeln beginnt [[lpwe26 13]]
 - wickeln: Verfahren der 1. Schulstufe [[oot 16, 38]]
-- flechten: ein Verfahren der 2. Schulstufe [[oot 18, 19, 40]]
-- der Dreier-Zopf: Das Flechten eines Dreier-Zopfes ist im Lehrplan 2026 fakultativ [[lpwe26 13]]
+- flechten: Stränge aus biegsamem Material ineinanderschlingen [[fhnwfl 1]]
+- der Dreier-Zopf: Zopf aus drei Strängen; abwechselnd wird der linke und der rechte äußere Strang zur Mitte gelegt [[webbri 1]]
 - das Fadenlegen: Schneiden, Legen und Kleben von Fäden; im Lehrplan 2026 fakultativ [[lpwe26 13]]
 - das freie Fadenlegen: Umrisse von Figuren oder grafischen Formen mit einem Faden nachlegen [[lpwe26 13]]
 - das flächenfüllende Fadenlegen: eine Fläche Reihe an Reihe oder spiralförmig mit Fäden füllen [[lpwe26 13]]

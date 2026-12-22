@@ -24796,5 +24796,50 @@
       "url": "https://www.wirtschaftsforum.de/tipps/darum-gehoert-kein-komma-hinter-mit-freundlichen-gruessen"
     },
     "web": true
+  },
+  {
+    "id": "fhnwfl",
+    "kurz": "PH FHNW: Flechten",
+    "titel": "Flechten (Unterrichtsmaterialien „Verbindungstechnik in der Primarstufe“)",
+    "autoren": "Schumann, S.",
+    "verlag": "Pädagogische Hochschule FHNW",
+    "jahr": "2017",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://fhnw.ch/plattformen/verbindungstechnik-primarschule/wp-content/uploads/sites/112/2020/02/Flechten.pdf",
+    "apa": {
+      "autoren": [
+        "Schumann, S."
+      ],
+      "verlag": "Pädagogische Hochschule FHNW",
+      "url": "https://fhnw.ch/plattformen/verbindungstechnik-primarschule/wp-content/uploads/sites/112/2020/02/Flechten.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "webbri",
+    "kurz": "Webersberger & Brindl: Gestalten für das Schulhaus 1/2",
+    "titel": "Gestalten für das Schulhaus – mehr als Basteln 1/2",
+    "autoren": "Webersberger, A., Brindl, S.",
+    "verlag": "Auer",
+    "jahr": "2018",
+    "isbn": "978-3-403-07786-2",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.netzwerk-lernen.de/downloads/vorschau/NWL/2018/1/NWL162412018_vorschau.pdf",
+    "apa": {
+      "autoren": [
+        "Webersberger, A.",
+        "Brindl, S."
+      ],
+      "verlag": "Auer",
+      "url": "https://www.netzwerk-lernen.de/downloads/vorschau/NWL/2018/1/NWL162412018_vorschau.pdf"
+    },
+    "web": true
   }
 ]
