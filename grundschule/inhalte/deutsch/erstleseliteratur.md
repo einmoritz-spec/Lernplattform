@@ -65,7 +65,7 @@ Conrady prüft Erstlesetexte in drei Bereichen. Seine Hinweise helfen auch, wenn
 
 Die Zahlen zum Schriftbild sind Conradys Empfehlung von 1998 für Kinder um sieben Jahre.
 
-**Zeilen nach Sinn umbrechen:** Der Zeilenwechsel kann in die Irre führen. Steht in der ersten Zeile nur *Tim hat dem Hund*, bleibt offen, was passiert. *Tim hat dem Hund / einen Ball geworfen.* gibt jeder Zeile einen Sinn. Das Gegenmodell richtet Zeilen nach der Satzmelodie und lässt kleine Wörter am Zeilenende stehen. Conrady hält das eher bei Texten für Erwachsene für sinnvoll, die lesen lernen. [[conrady98 10–11]]
+**Zeilen nach Sinn umbrechen:** Der Zeilenwechsel kann in die Irre führen. Bei *Der Hund beißt Tim / nicht.* versteht das Kind zuerst das Gegenteil. Besser ist *Der Hund / beißt Tim nicht.* Das Gegenmodell richtet Zeilen nach der Satzmelodie und lässt kleine Wörter am Zeilenende stehen. Conrady hält das eher bei Texten für Erwachsene für sinnvoll, die lesen lernen. [[conrady98 10–11]]
 
 ### Literarisch lernen von Anfang an [[spin06ll 7, 16]]
 Literarisches Lernen ist nicht erst Sache höherer Klassen, sondern beginnt in der Grundschule und wird durch Vorlesesituationen schon vor der Schule vorbereitet. Wer vorliest, fördert implizites literarisches Lernen – etwa durch Tempo und Pausen, die Vorstellungen entstehen lassen.
