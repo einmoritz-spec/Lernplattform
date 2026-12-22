@@ -2427,3 +2427,23 @@ Unklar (Sperre oder keine Antwort, nicht als tot gewertet): shop.duden.de (2), v
 | lbsmae | lhmae |
 | lbsvor | lhvor, lfbbes. Alt: „richtige Reihenfolge mit Wörtern wie zuerst, dann, danach, anschließend“; „keine Gefühle, keine eigene Meinung“ |
 | lbslyr | lhged, lhrhy. Alt: „meist kurz … sagt viel mit wenigen Worten“; „Rhythmus: entsteht aus Betonung, Tempo und Pausen“ |
+
+### Vollständiger Lauf (22.12.2026, tools/links_pruefen.py einmalig über GitHub Actions)
+
+798 Adressen: 749 in Ordnung, 5 tot, 44 vom Skript nicht klärbar. Damit sind auch dzlm.de, bioeg.de und alle Webseiten geprüft.
+
+| Weg | Ersatz |
+|---|---|
+| gubma | pwbuch |
+| dpmafr | spfahr |
+| lvrkett | braunsd |
+| unsom15 | unnsom |
+| duhiiii | duhvier (gleiches Museum) |
+| bfnwi (Domain abgeschaltet) | hewies S. 2–3. Alt: „eigenes Kleinklima“; „dicht am Boden ist es meist feucht, schattig und windstill“ – „windstill“ ist nicht belegt, gestrichen |
+| nabins (NABU-Neubau: Zugriff nicht erlaubt) | lhins |
+| gsv13 (die-grundschrift.de nicht erreichbar) | PDF liegt im Repo, nur die Adresse im Literaturverzeichnis entfernt |
+
+Im Browser nachgesehen und in Ordnung: giprim, thbwipm, bwi22, brgg, goetel, goeerf, dbswo.
+Zurzeit nicht erreichbar, Quelle bleibt: csubin (Universität sperrt bis Anfang Januar 2027), maaaeg (Server aus, zusätzlich mactaeg).
+Von hier nicht prüfbar (Server antwortet nicht oder lehnt ab): gesetze-im-internet.de, base.bund.de, bmi.bund.de, bmv.de, ptb.de, herzstiftung.de, schleswig-holstein.de, schulportal-thueringen.de, shop.duden.de, zobodat.at, friedrich-verlag.de, doi.org (peschel02), hls-dhs-dss.ch, baunetzwissen.de, consilium.europa.eu, op.europa.eu.
+

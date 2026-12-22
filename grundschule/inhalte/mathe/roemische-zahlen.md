@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Zahlen der Römer, Ägypter und das Zweiersystem – Stellenwertsysteme im Vergleich.
 lehrplan: lsa-m34-zahl, he-m-zahl, th10-m-2, kmk-m-zo1
 bild: mathe/roemisch.svg
-buch: adfrz 1 | maaaeg 1 | hemmerz 1 | duhiiii 1 | csubin 1
+buch: adfrz 1 | mactaeg 1 | maaaeg 1 | hemmerz 1 | duhvier 1 | csubin 1
 schlagworte: römische Zahlen, Abakus, Rechnen auf Linien, Adam Ries, I V X L C D M, ägyptische Zahlen, Binärsystem, Zweiersystem, Stellenwert, Zahlschrift
 ---
 ## Sachinfo
@@ -17,7 +17,7 @@ Zeichen: **I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000**. Die römi
 
 Die Zeichen stehen von links nach rechts nach absteigendem Wert, ihre Werte werden **addiert** (III = 3, XVI = 16). I, X und C dürfen dem nächst- oder übernächstgrößeren Zeichen **vorangestellt** werden, dann wird ihr Wert **abgezogen** (IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900). Nie folgen mehr als drei gleiche Zeichen aufeinander; nur M darf beliebig oft stehen. [[hemmerz 1]]
 
-Auf Zifferblättern steht oft **IIII** statt IV: IIII war lange die übliche Schreibweise der Vier, entspricht dem Zählen (1 + 1 + 1 + 1) und lässt sich nicht mit VI verwechseln. [[duhiiii 1]]
+Auf Zifferblättern steht oft **IIII** statt IV: IIII war lange die übliche Schreibweise der Vier, entspricht dem Zählen (1 + 1 + 1 + 1) und lässt sich nicht mit VI verwechseln. [[duhvier 1]]
 
 Die elementarsten Berechnungen mit römischen Ziffern sind mühsam. Die komplizierte Handhabung macht das römische System als Medium für Berechnungen praktisch unbrauchbar. Deswegen werden Rechnungen am **Abakus** ausgeführt. [[adfrz 1]]
 
@@ -34,7 +34,7 @@ Der Abakus, das Rechenbrett, erleichtert besonders beim Fehlen einer positionell
 Beim **Rechnen auf Linien** werden Linien auf eine Unterlage gezeichnet. Auf der ersten Linie liegen die Einer-Rechensteine, auf der nächsten die Zehner usw. Die Zwischenräume bedeuten fünf Einheiten der unteren Linie: 5 Rechensteine der Einerlinie sind durch 1 Rechenstein im Zwischenraum zwischen Einer- und Zehnerlinie zu ersetzen. **Adam Ries** wird mit seinen Rechenbüchern (z. B. „Rechnung auf der Linien und Federn“) durch besonders anschauliche Darstellungen populär. [[adfrz 1]]
 
 ### Ägyptische Zahlen
-Für 1, 10, 100, 1000 … gab es eigene Bildzeichen (Strich, Bügel, Seil, Lotusblüte). Ein Zeichen wird ein- bis neunmal **wiederholt**, die Zeichen stehen nach absteigendem Wert – ein **Additionssystem** ohne Stellenwert. [[maaaeg 1]]
+Für 1, 10, 100, 1000 … gab es eigene Bildzeichen (Strich, Bügel, Seil, Lotusblüte). Ein Zeichen wird ein- bis neunmal **wiederholt**, die Zeichen stehen nach absteigendem Wert – ein **Additionssystem** ohne Stellenwert. [[mactaeg 1]] [[maaaeg 1]]
 
 ### Das Zweiersystem
 
@@ -43,7 +43,7 @@ Computer stellen Daten im **Binärsystem** mit nur zwei Ziffern (0 und 1) dar. J
 > Römische Zahlen findest du heute noch auf Uhren, Gebäuden und in Buchkapiteln.
 
 ## Typische Fehler
-- IIII statt IV (auf Uhren ist IIII allerdings üblich). [[hemmerz 1]] [[duhiiii 1]]
+- IIII statt IV (auf Uhren ist IIII allerdings üblich). [[hemmerz 1]] [[duhvier 1]]
 - IC für 99 (richtig: XCIX) – I darf nur vor V und X stehen. [[hemmerz 1]]
 
 ## Bilder
