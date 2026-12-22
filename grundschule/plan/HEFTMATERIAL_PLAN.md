@@ -42,3 +42,9 @@ Fertig: Sachunterricht 85–90 und 107–112 „nur Material“ (12 Hefte, 61 Kn
 Fertig: HTW Praxis „nur Material“ (18 Hefte 2021–2024, 81 Knöpfe, 99 Dateien, neue Reihe `htw`, Werken). Es fehlen dem Nutzer 3/2021, 3/2023 (kein Material vorhanden); Word-Datei Leporello weggelassen.
 Fertig: Grundschulmagazin 1–3/2021 „nur Material“ (33 Knöpfe, 135 Dateien, mit Sonderbeilage Kunst in 2/21). Word-only nach PDF gewandelt; Faltbuch M2 und Einladung M4 (3/21) weggelassen (Layout zerfällt).
 Fertig: Grundschulzeitschrift Jahreshefte 1/2025 und 2/2026 (neue Reihe `gsz`), bildung+ lernen 2025 und Ratgeber Referendariat (neue Reihe `bp`, Ratgeber zusätzlich im Referendariat unter „Vorbereitungsdienst“, nur mit Code). Heft-PDFs in R2; ohne Material-Dateien.
+
+## Nächste Runde (Vorschlag vom 22.12.2026, wartet auf Okay von Moritz)
+1. Fördermagazin: Material zu den 20 vorhandenen Heften 4/2021–3/2026; neue Hefte 2/2021 (1497003) und 4/2026 (1497025) mit PDF und Material; 1/2021 (1497002) und 3/2021 (1497004) „nur Material“. Zusammen 24 Hefte, 122 Beiträge mit Material. ZIP „Page breaks“ und „Narrative Handlungslogik“ gehören beide zu 3/2021.
+2. Grundschulzeitschrift: 18 Heft-PDFs Nr. 329–341, 343, 345–348 (Okt. 2021–Dez. 2024); 321 und 327 „nur Material“. Fehlen: 342, 344, Material zu den 18 Heften.
+3. bildung+ 2026: lernen 1/2026, spezial 1/2026 und 2/2026, postdigital 1/2026.
+Offen: korrigierter Beitrag Malkreuz-Forscher (Grundschulmagazin 2/2021, S. 16–22), Datei legt Moritz in den Ordner.
