@@ -2,6 +2,7 @@
 
 Ein Stück Text reicht jeweils bis zu seinem Beleg. Stützt nur ein Heft das Stück, fällt es weg; steht direkt daneben ein
 Buch als Beleg, bleibt der Text und nur der Heft-Beleg verschwindet. Im Zweifel wird mehr entfernt, nicht weniger.
+Geschütztes aus anderen Werken trägt die Marke [[privat]] (privates()).
 Benutzt von tools/bauen.py für die öffentliche Fassung.
 """
 import re
@@ -130,6 +131,72 @@ def trennen(text):
             if j == len(zeilen) or (zeilen[j].startswith("#") and len(zeilen[j]) - len(zeilen[j].lstrip("#")) <= ebene):
                 del zeilen[i:j]; weiter = True; break
     return kopf + re.sub(r"\n{3,}", "\n\n", "\n".join(zeilen)).rstrip() + "\n"
+
+
+# ---------- Geschütztes ohne Heft-Beleg (eigene Literatur, plan/HEFTE_GESCHUETZT_PLAN.md) ----------
+PRIVAT = "[[privat]]"
+MAT = re.compile(r"\s*\[\[mat ([^\]]+)\]\]")
+
+
+def ohne_marke(text):
+    """Vollständige Fassung: nur die Marke [[privat]] verschwindet."""
+    return re.sub(r"[ \t]*\[\[privat\]\]", "", text)
+
+
+def privates(text, bild_privat=lambda k: False, mat_privat=lambda k: False):
+    """Öffentliche Fassung: → (Text ohne Geschütztes, Liste der entfernten Stücke).
+    [[privat]] gilt für den Absatz, Listenpunkt oder die Tabellenzeile, hinter einer Überschrift für den ganzen Abschnitt, in der
+    ersten Zeile eines :::Blocks für den ganzen Block, in einem Klassenleben-Eintrag (## …) für den Eintrag.
+    Bilder und Material-Seiten aus dem geschützten Ordner fallen auch ohne Marke weg."""
+    m = re.match(r"---\n.*?\n---\n", text, re.S)
+    kopf, z = (m.group(0), text[m.end():].split("\n")) if m else ("", text.split("\n"))
+    if PRIVAT in kopf:
+        raise ValueError("[[privat]] im Kopf der Datei ist nicht möglich")
+    aus, weg, i = [], [], 0
+    ebene = lambda s: len(s) - len(s.lstrip("#"))
+    punkt = re.compile(r"\s*(?:[-*]|\d+\.)\s")
+    neu_an = lambda s: not s.strip() or s.startswith(("#", ":::", "![", "|")) or punkt.match(s)
+    while i < len(z):
+        s = z[i]
+        if s.startswith("#") and PRIVAT in s:
+            j = i + 1
+            while j < len(z) and not (z[j].startswith("#") and ebene(z[j]) <= ebene(s)): j += 1
+        elif re.match(r":::\w", s) and PRIVAT in s:
+            j = i + 1
+            while j < len(z) and z[j].strip() != ":::": j += 1
+            j += 1
+        elif s.startswith("![") and (b := re.search(r"\]\(([^)\s]+)", s)) and bild_privat(b[1]):
+            j = i + 1
+        elif not s.strip() or s.startswith(("#", ":::")):
+            aus.append(s); i += 1; continue
+        else:   # Absatz, Listenpunkt (mit Fortsetzungszeilen) oder Tabellenzeile
+            j = i + 1
+            while j < len(z) and not neu_an(z[j]): j += 1
+            if PRIVAT not in "\n".join(z[i:j]):
+                aus.extend(z[i:j]); i = j; continue
+        weg.append("\n".join(z[i:j])); i = j
+    t = "\n".join(aus)
+    t = MAT.sub(lambda m: "" if mat_privat(m[1].strip()) else m[0], t)
+    # leer gewordene Überschriften streichen
+    zeilen, weiter = t.split("\n"), bool(weg)
+    while weiter:
+        weiter = False
+        for i, s in enumerate(zeilen):
+            if not s.startswith("##"): continue
+            j = i + 1
+            while j < len(zeilen) and not zeilen[j].strip(): j += 1
+            if j == len(zeilen) or (zeilen[j].startswith("#") and ebene(zeilen[j]) <= ebene(s)):
+                del zeilen[i:j]; weiter = True; break
+    return kopf + "\n".join(zeilen), weg
+
+
+_wort = re.compile(r"[a-zäöüß0-9]+")
+
+
+def folgen(t, n=8):
+    """alle Wortfolgen der Länge n – damit findet bauen.py geschützte Sätze, die trotzdem in der öffentlichen Fassung stehen"""
+    t = re.sub(r"\[\[[^\]]*\]\]|\\u[0-9a-f]{4}|\\[nt]|<[^>]*>", " ", t)
+    w = _wort.findall(t.lower()); return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
 
 
 def klassenleben(text):

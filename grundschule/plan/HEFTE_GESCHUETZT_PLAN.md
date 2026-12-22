@@ -15,3 +15,14 @@ Auftrag 21. Dez. 2026: keine Verschlüsselung, nur die Zeitschriften (nicht die 
 - Eingerichtet, live und von Moritz auf seinen Geräten getestet.
 - Heft-PDFs aus `lernplattform-dateien` und alle Heftinhalte aus dem Verlauf beider öffentlicher Repos entfernt. Alte Klone nicht mehr verwenden, sondern neu klonen – sonst kommt der alte Verlauf zurück.
 - Beide öffentliche Repos am 22. Dez. 2026 neu angelegt; die alten liegen privat als `Lernplattform-alt` und `Lernplattform-Dateien-Alt`.
+
+## Eigene Literatur (seit 22. Dez. 2026)
+Verlagswerke, Aufsätze und Scans in `lernplattform-privat/dateien/grundschule/buecher/`, nur mit Code lesbar.
+- **Zitierfähige Werke** stehen in `daten/literatur.json` mit `"pdf": "buecher/….pdf"`, `"reihe": "eigene"`, `"gruppe"`. Belege wie immer `[[kürzel S]]`. Unter Info → Literatur → „Eigene Literatur“ erscheinen sie nur mit Code; die übrigen Einträge kommen aus `buecher/liste.json` (gleiche PDF = nicht doppelt).
+- **Mehrere PDFs, ein Werk:** `"teile": [{ "bis": 77, "pdf": …, "versatz" oder "seitenkarte": … }]`, `bis` = letzte gedruckte Seite des Teils.
+- **Ohne Code** bleibt „S.“ stehen, ist aber nicht klickbar.
+- **Marke `[[privat]]`** für wörtlich Übernommenes und alles, was nur mit Code erscheinen darf: am Ende eines Absatzes, Listenpunkts oder einer Tabellenzeile; hinter einer Überschrift für den ganzen Abschnitt; in der ersten Zeile eines `:::`-Blocks für den Block; hinter `## Eintrag {#id}` im Klassenleben für den Eintrag. Nur in Dateien unter `quellen/` (sonst bricht der Bau ab), nie im Kopf der Datei.
+- **Bilder und Material-Seiten** aus dem privaten Ordner fallen in der öffentlichen Fassung ohne Marke weg. Titelbild eines Themas (`bild:`) nie ein geschütztes. `tools/fachbuch/material_seite.py` legt Seiten dieser Werke von selbst privat ab (`quellen/grundschule/material.json`).
+- **Gegenprobe:** `tools/bauen.py` bricht ab, wenn acht Wörter am Stück aus einem geschützten Text in der öffentlichen Fassung stehen.
+- **Bausteine** mit geschütztem Inhalt: Skript nach `quellen/grundschule/js/`, im öffentlichen Repo eine leere Fassung unter gleichem Namen (wie `js/blatt/praxis-grundschule.js`).
+- **Scans** vor dem Ablegen: `tools/pdf_lesefassung.py`, dann `tools/pdf_textebene.py` (aufrichten, durchsuchbar machen).

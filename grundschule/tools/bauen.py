@@ -24,6 +24,9 @@ QUELLEN, DATEIEN = PRIVAT / "quellen" / "grundschule", PRIVAT / "dateien"
 ZS = "zeitschriften"
 ERZEUGT_JS = ["js/blatt/steckbrief-daten.js", "js/blatt/klassenleben-karten.js"]
 # weitere geschützte Bilder (z. B. bilder/praxis/m01.webp) liegen in dateien/, geschützte Fassungen von Skripten in quellen/…/js/
+PRIV_MAT = QUELLEN / "material.json"        # Material-Seiten aus geschützten Werken, kommen nur in die vollständige Fassung
+EIGENE = [b["id"] for b in json.loads((GS / "daten" / "literatur.json").read_text(encoding="utf-8")) if str(b.get("pdf") or (b.get("teile") or [{}])[0].get("pdf")).startswith("buecher/")]
+ENTFERNT = {}                                # Datei → geschützte Stücke, die in der öffentlichen Fassung fehlen müssen
 PRIV_JS = [p.relative_to(QUELLEN).as_posix() for p in (QUELLEN / "js").rglob("*.js")]
 
 
@@ -63,9 +66,15 @@ def arbeitsordner(ziel, voll):
     verlinken(GS / "bilder", g / "bilder", {"_v", ZS}); verlinken(GS / "bilder" / "_v", g / "bilder" / "_v", {ZS, "stand.json"})
     shutil.copytree(GS / "inhalte", g / "inhalte")
     (g / ZS).mkdir()
+    mat = json.loads(PRIV_MAT.read_text(encoding="utf-8")) if PRIV_MAT.exists() else {}
+    if voll and mat:
+        m = g / "daten" / "material.json"; m.write_text(json.dumps({**json.loads(m.read_text(encoding="utf-8")), **mat}, ensure_ascii=False, indent=1), encoding="utf-8")
     for p in sorted((QUELLEN / "inhalte").rglob("*.md")):
         rel = p.relative_to(QUELLEN); t = p.read_text(encoding="utf-8"); (g / rel).parent.mkdir(parents=True, exist_ok=True)
-        if not voll:
+        if voll: t = trenner.ohne_marke(t)
+        else:
+            t, weg = trenner.privates(t, geschuetzt, mat.__contains__)
+            if weg: ENTFERNT[rel.as_posix()] = weg
             t = (trenner.klassenleben if rel.parts[1] == "klassenleben" else trenner.buecherregal if rel.name == "buecherregal.md" else trenner.trennen)(t)
         (g / rel).write_text(t, encoding="utf-8")
     if voll:
@@ -125,6 +134,9 @@ def main():
     falsch = [str(p.relative_to(GS)) for p in (GS / "inhalte").rglob("*.md") if trenner.HAT_HEFT.search(p.read_text(encoding="utf-8")) or re.search(rf"(?m)^quelle:.*(?<![\w-]){trenner.HEFT}\s", p.read_text(encoding="utf-8"))]
     if falsch:
         sys.exit("Diese Dateien enthalten Heft-Belege und gehören nach lernplattform-privat/quellen/grundschule/:\n  " + "\n  ".join(falsch))
+    falsch = [str(p.relative_to(GS)) for p in (GS / "inhalte").rglob("*.md") if trenner.PRIVAT in (t := p.read_text(encoding="utf-8")) or any(geschuetzt(b) for b in re.findall(r"!\[[^\]]*\]\(([^)\s]+)", t))]
+    if falsch:
+        sys.exit("Diese Dateien enthalten Geschütztes ([[privat]] oder geschützte Bilder) und gehören nach lernplattform-privat/quellen/grundschule/:\n  " + "\n  ".join(falsch))
     doppelt = [str(p.relative_to(QUELLEN)) for p in (QUELLEN / "inhalte").rglob("*.md") if (GS / p.relative_to(QUELLEN)).exists()]
     if doppelt:
         sys.exit("Diese Dateien gibt es in beiden Repos (gültig ist nur die im privaten):\n  " + "\n  ".join(doppelt))
@@ -136,6 +148,18 @@ def main():
         print("Öffentliche Fassung"); f2 = lauf(oeff, "tools/build.py")
         for g, ohne in ((voll, False), (oeff, True)):
             (g / "daten" / "vorschau.js").write_text(vorschau(ohne), encoding="utf-8")
+        # „S.“ aus eigener Literatur ist ohne Code nur eine Angabe: Hinweis „öffnet das PDF …“ weglassen
+        if EIGENE:
+            hinweis = re.compile(r'(data-buch=\\?"(?:' + "|".join(EIGENE) + r')\|[^>]*?)\\nöffnet das PDF auf S\. \d+')
+            for p in (oeff / "daten").rglob("*.json"):
+                alt = p.read_text(encoding="utf-8"); neu = hinweis.sub(r"\1", alt)
+                if neu != alt: p.write_text(neu, encoding="utf-8")
+        # Gegenprobe: kein geschützter Satz (8 Wörter am Stück) in der öffentlichen Fassung
+        if ENTFERNT:
+            offen = set().union(*(trenner.folgen(p.read_text(encoding="utf-8")) for p in [*(oeff / "daten").rglob("*.json"), *(oeff / r for r in ERZEUGT_JS)] if p.name not in ("lehrplaene.json", "bilder.json")))
+            treffer = [f"{d}: „… {f} …“" for d, l in ENTFERNT.items() for s in l for f in list(trenner.folgen(s) & offen)[:1]]
+            if treffer: sys.exit("Geschützter Text steht auch in der öffentlichen Fassung – [[privat]] ergänzen oder umformulieren:\n  " + "\n  ".join(treffer[:20]))
+            print(f"   {sum(map(len, ENTFERNT.values()))} geschützte Stücke aus {len(ENTFERNT)} Dateien herausgenommen")
         rel = lambda g: {p.relative_to(g).as_posix() for p in (g / "daten").rglob("*") if p.is_file()} | set(ERZEUGT_JS) | set(PRIV_JS)
         a, b = rel(voll), rel(oeff)
         rest = [r for r in b if r.endswith((".json", ".js")) and re.search(rf'data-buch=\\?"{trenner.HEFT}\|', (oeff / r).read_text(encoding="utf-8"))]

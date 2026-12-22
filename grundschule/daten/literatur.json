@@ -21535,5 +21535,2007 @@
         "seiten": "177–193"
       }
     }
+  },
+  {
+    "id": "kintsch",
+    "kurz": "Klassenkiste Schall",
+    "titel": "Die KiNT-Boxen – Kinder lernen Naturwissenschaft und Technik. Klassenkisten für den Sachunterricht. Paket 3: Schall – was ist das?",
+    "autoren": "Jonen, A.; Nachtigäller, I.; Baumann, S.; Möller, K.",
+    "verlag": "Spectra-Verlag",
+    "jahr": "2008",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 47,
+    "versatz": 0,
+    "drive": "",
+    "teile": [
+      {
+        "bis": 29,
+        "pdf": "buecher/schall-sachinformationen-fuer-lehrkraefte-s-11-29.pdf",
+        "versatz": -10
+      },
+      {
+        "bis": 142,
+        "pdf": "buecher/schall-aufgaben-zur-lernstandsdiagnostik.pdf",
+        "seitenkarte": {
+          "119": 2,
+          "120": 1,
+          "121": 3,
+          "122": 4,
+          "123": 5,
+          "124": 6,
+          "125": 8,
+          "126": 7,
+          "127": 9,
+          "128": 10,
+          "129": 11,
+          "130": 12,
+          "141": 13,
+          "142": 14
+        }
+      },
+      {
+        "bis": 181,
+        "pdf": "buecher/schall-versuche-und-stationskarten-box-1.pdf",
+        "seitenkarte": {
+          "166": 2,
+          "167": 4,
+          "168": 11,
+          "169": 12,
+          "170": 14,
+          "171": 5,
+          "173": 9,
+          "174": 3,
+          "175": 13,
+          "176": 8,
+          "178": 10,
+          "180": 6,
+          "181": 7
+        }
+      }
+    ],
+    "pdf": "buecher/schall-sachinformationen-fuer-lehrkraefte-s-11-29.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Jonen, A.",
+        "Nachtigäller, I.",
+        "Baumann, S.",
+        "Möller, K."
+      ],
+      "verlag": "Spectra-Verlag"
+    }
+  },
+  {
+    "id": "adamina18",
+    "kurz": "Adamina u. a.: Vorstellungen",
+    "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+    "autoren": "Adamina, M.; Kübler, M.; Kalcsics, K.; Bietenhard, S.; Engeli, E. (Hrsg.)",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 330,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Adamina, M.",
+        "Kübler, M.",
+        "Kalcsics, K.",
+        "Bietenhard, S.",
+        "Engeli, E."
+      ],
+      "hrsg": true,
+      "verlag": "Verlag Julius Klinkhardt"
+    }
+  },
+  {
+    "id": "wulfm20",
+    "kurz": "Wulfmeyer: BNE",
+    "titel": "Bildung für nachhaltige Entwicklung im Sachunterricht. Grundlagen und Praxisbeispiele",
+    "autoren": "Wulfmeyer, M. (Hrsg.)",
+    "verlag": "Schneider Verlag Hohengehren",
+    "jahr": "2020",
+    "isbn": "978-3-8340-2017-8",
+    "fach": "sachunterricht",
+    "seiten": 211,
+    "versatz": 9,
+    "drive": "",
+    "pdf": "buecher/wulfmeyer-2020-bne-im-sachunterricht.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Wulfmeyer, M."
+      ],
+      "hrsg": true,
+      "verlag": "Schneider Verlag Hohengehren"
+    }
+  },
+  {
+    "id": "taenzer14",
+    "kurz": "Tänzer u. a.: Zeit",
+    "titel": "Sachunterricht vielperspektivisch planen. Unterrichtsvorschläge zum Inhaltsbereich „Zeit“",
+    "autoren": "Tänzer, S.; Schomaker, C.; Heran-Dörr, E. (Hrsg.)",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2014",
+    "isbn": "978-3-7815-1964-0",
+    "fach": "sachunterricht",
+    "seiten": 94,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/taenzer-et-al-2014-sachunterricht-vielperspektivisch-planen-zeit.pdf",
+    "seitenkarte": {
+      "8": 6,
+      "9": 6,
+      "10": 7,
+      "11": 7,
+      "12": 8,
+      "13": 8,
+      "14": 9,
+      "15": 9,
+      "16": 10,
+      "17": 10,
+      "18": 11,
+      "19": 11,
+      "20": 12,
+      "21": 12,
+      "22": 13,
+      "23": 13,
+      "24": 14,
+      "25": 14,
+      "26": 15,
+      "27": 15,
+      "28": 16,
+      "29": 16,
+      "30": 17,
+      "31": 17,
+      "32": 18,
+      "33": 18,
+      "34": 19,
+      "35": 19,
+      "36": 20,
+      "37": 20,
+      "38": 21,
+      "39": 21,
+      "40": 22,
+      "41": 22,
+      "42": 23,
+      "43": 23,
+      "44": 24,
+      "45": 24,
+      "46": 25,
+      "47": 25,
+      "48": 26,
+      "49": 26,
+      "50": 27,
+      "51": 27,
+      "52": 28,
+      "53": 28,
+      "54": 29,
+      "55": 29,
+      "56": 30,
+      "57": 30,
+      "58": 31,
+      "59": 31,
+      "60": 32,
+      "61": 32,
+      "62": 33,
+      "63": 33,
+      "64": 34,
+      "65": 34,
+      "66": 35,
+      "67": 35,
+      "68": 36,
+      "69": 36,
+      "70": 37,
+      "71": 37,
+      "72": 38,
+      "73": 38,
+      "74": 39,
+      "75": 39,
+      "76": 40,
+      "77": 40,
+      "78": 41,
+      "79": 41,
+      "80": 42,
+      "81": 42,
+      "82": 43,
+      "83": 43,
+      "84": 44,
+      "85": 44,
+      "86": 45,
+      "87": 45,
+      "88": 46,
+      "89": 46,
+      "90": 47,
+      "91": 47,
+      "92": 48,
+      "93": 48,
+      "94": 49,
+      "95": 49,
+      "96": 50,
+      "97": 50,
+      "98": 51,
+      "99": 51,
+      "100": 52,
+      "101": 52,
+      "102": 53,
+      "103": 53,
+      "104": 54,
+      "105": 54,
+      "106": 55,
+      "107": 55,
+      "108": 56,
+      "109": 56,
+      "110": 57,
+      "111": 57,
+      "112": 58,
+      "113": 58,
+      "114": 59,
+      "115": 59,
+      "116": 60,
+      "117": 60,
+      "118": 61,
+      "119": 61,
+      "120": 62,
+      "121": 62,
+      "122": 63,
+      "123": 63,
+      "124": 64,
+      "125": 64,
+      "126": 65,
+      "127": 65,
+      "128": 66,
+      "129": 66,
+      "130": 67,
+      "131": 67,
+      "132": 68,
+      "133": 68,
+      "134": 69,
+      "135": 69,
+      "136": 70,
+      "137": 70,
+      "138": 71,
+      "139": 71,
+      "140": 72,
+      "141": 72,
+      "142": 73,
+      "143": 73,
+      "144": 74,
+      "145": 74,
+      "146": 75,
+      "147": 75,
+      "148": 76,
+      "149": 76,
+      "150": 77,
+      "151": 77,
+      "152": 78,
+      "153": 78,
+      "154": 79,
+      "155": 79,
+      "156": 80,
+      "157": 80,
+      "158": 81,
+      "159": 81,
+      "160": 82,
+      "161": 82,
+      "162": 83,
+      "163": 83,
+      "164": 84,
+      "165": 84,
+      "166": 85,
+      "167": 85,
+      "168": 86,
+      "169": 86,
+      "170": 87,
+      "171": 87,
+      "172": 88,
+      "173": 88,
+      "174": 89,
+      "175": 89,
+      "176": 90,
+      "177": 90,
+      "178": 91,
+      "179": 91,
+      "180": 92,
+      "181": 92,
+      "182": 93,
+      "183": 93
+    },
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Tänzer, S.",
+        "Schomaker, C.",
+        "Heran-Dörr, E."
+      ],
+      "hrsg": true,
+      "verlag": "Verlag Julius Klinkhardt"
+    }
+  },
+  {
+    "id": "krautter16",
+    "kurz": "Krautter: Unser Ort",
+    "titel": "Unser Ort verändert sich – Erkundung und Analyse stadtgeographischer Prozesse",
+    "autoren": "Krautter, Y.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 10,
+    "versatz": -117,
+    "drive": "",
+    "pdf": "buecher/krautter-2016-unser-ort-veraendert-sich-s-118-127.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Krautter, Y."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Hemmer, M.",
+          "Schubert, J. C."
+        ],
+        "titel": "Die geographische Perspektive konkret",
+        "seiten": "118–127"
+      }
+    }
+  },
+  {
+    "id": "langesch16",
+    "kurz": "Lange-Schubert u. a.: Wasserkreislauf",
+    "titel": "Wasser-Boden-Wechselwirkungen: Durch Beobachten, Untersuchen und Modellieren über den Wasserkreislauf lernen",
+    "autoren": "Lange-Schubert, K.; Schubert, J. C.; Böschl, F.; Forbes, C. T.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 15,
+    "versatz": -28,
+    "drive": "",
+    "pdf": "buecher/lange-schubert-et-al-2016-wasserkreislauf-s-29-43.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Lange-Schubert, K.",
+        "Schubert, J. C.",
+        "Böschl, F.",
+        "Forbes, C. T."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Hemmer, M.",
+          "Schubert, J. C."
+        ],
+        "titel": "Die geographische Perspektive konkret",
+        "seiten": "29–43"
+      }
+    }
+  },
+  {
+    "id": "spitta16",
+    "kurz": "Spitta: Schatzkarten",
+    "titel": "Mit Schülerinnen und Schülern Stadtteilpläne und (Schatz-)Karten erstellen",
+    "autoren": "Spitta, P.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/spitta-2016-schatzkarten-erstellen-s-197-200.pdf",
+    "seitenkarte": {
+      "197": 1,
+      "198": 2,
+      "199": 2,
+      "200": 3
+    },
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Spitta, P."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Hemmer, M.",
+          "Schubert, J. C."
+        ],
+        "titel": "Die geographische Perspektive konkret",
+        "seiten": "187–200"
+      }
+    }
+  },
+  {
+    "id": "langesch17",
+    "kurz": "Lange-Schubert u. a.: Methoden",
+    "titel": "Naturwissenschaftliche Methoden aneignen und anwenden – Untersuchungen durchführen und wissenschaftliche Modelle nutzen am Beispiel Aggregatzustände und ihre Übergänge",
+    "autoren": "Lange-Schubert, K.; Böschl, F.; Hartinger, A.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2017",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 14,
+    "versatz": -24,
+    "drive": "",
+    "pdf": "buecher/lange-schubert-et-al-2017-naturwissenschaftliche-methoden-s-25-38.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Lange-Schubert, K.",
+        "Böschl, F.",
+        "Hartinger, A."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Giest, H."
+        ],
+        "titel": "Die naturwissenschaftliche Perspektive konkret",
+        "seiten": "25–38"
+      }
+    }
+  },
+  {
+    "id": "lange14",
+    "kurz": "Lange u. a.: Modellieren",
+    "titel": "Forschen heißt auch modellieren! Wie kann Modellieren im Sachunterricht gefördert werden?",
+    "autoren": "Lange, K.; Forbes, C.; Helm, K.; Hartinger, A.",
+    "verlag": "Grundschulunterricht Sachunterricht",
+    "jahr": "2014",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/lange-et-al-2014-forschen-heisst-auch-modellieren-s-16-20.pdf",
+    "seitenkarte": {
+      "17": 1,
+      "18": 2,
+      "19": 2,
+      "20": 4
+    },
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Lange, K.",
+        "Forbes, C.",
+        "Helm, K.",
+        "Hartinger, A."
+      ],
+      "zs": {
+        "name": "Grundschulunterricht Sachunterricht",
+        "heft": "4",
+        "seiten": "17–20"
+      }
+    }
+  },
+  {
+    "id": "kleickm12",
+    "kurz": "Kleickmann: Kognitiv aktivieren",
+    "titel": "Kognitiv aktivieren und inhaltlich strukturieren im naturwissenschaftlichen Sachunterricht",
+    "autoren": "Kleickmann, T.",
+    "verlag": "IPN – Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik",
+    "jahr": "2012",
+    "isbn": "978-3-89088-215-4",
+    "fach": "sachunterricht",
+    "seiten": 17,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/kleickmann-2012-kognitiv-aktivieren-und-inhaltlich-strukturieren.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Kleickmann, T."
+      ],
+      "verlag": "IPN – Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik",
+      "zusatz": "Handreichungen des Programms SINUS an Grundschulen"
+    }
+  },
+  {
+    "id": "poetting13",
+    "kurz": "Pötting & Eissing: Ernährungserziehung",
+    "titel": "Ernährungserziehung in der Grundschule. Kompetenzen und ihre Evaluation",
+    "autoren": "Pötting, G.; Eissing, G.",
+    "verlag": "Prävention und Gesundheitsförderung",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 7,
+    "versatz": -238,
+    "drive": "",
+    "pdf": "buecher/poetting-und-eissing-2013-ernaehrungserziehung-in-der-grundschule.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Pötting, G.",
+        "Eissing, G."
+      ],
+      "zs": {
+        "name": "Prävention und Gesundheitsförderung",
+        "jg": "8",
+        "heft": "4",
+        "seiten": "240–245"
+      },
+      "url": "https://doi.org/10.1007/s11553-013-0401-6"
+    }
+  },
+  {
+    "id": "huetterm98",
+    "kurz": "Hüttermann: Kartenlesen",
+    "titel": "Kartenlesen – (k)eine Kunst",
+    "autoren": "Hüttermann, A.",
+    "verlag": "Oldenbourg",
+    "jahr": "1998",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "teile": [
+      {
+        "bis": 19,
+        "pdf": "buecher/huettermann-1998-grundrissdarstellung-s-19-20.pdf",
+        "seitenkarte": {
+          "19": 1
+        }
+      },
+      {
+        "bis": 20,
+        "pdf": "buecher/huettermann-1998-verkleinerung-und-massstaeblichkeit-s-20.pdf",
+        "seitenkarte": {
+          "20": 1
+        }
+      },
+      {
+        "bis": 33,
+        "pdf": "buecher/huettermann-1998-orientiertheit-s-32-33.pdf",
+        "seitenkarte": {
+          "32": 1,
+          "33": 1
+        }
+      },
+      {
+        "bis": 53,
+        "pdf": "buecher/huettermann-1998-eigene-karten-und-heimatatlas-s-52-53.pdf",
+        "seitenkarte": {
+          "52": 1,
+          "53": 1
+        }
+      }
+    ],
+    "pdf": "buecher/huettermann-1998-grundrissdarstellung-s-19-20.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Hüttermann, A."
+      ],
+      "verlag": "Oldenbourg"
+    }
+  },
+  {
+    "id": "tklammt16",
+    "kurz": "Tänzer & Klammt: Enten auf der Gera",
+    "titel": "„Warum schwimmen Enten auf der Gera?“ Kinderfragen als Ausgangspunkt der partizipativen Unterrichtsplanung",
+    "autoren": "Tänzer, S.; Klammt, J.",
+    "verlag": "Grundschulunterricht Sachunterricht",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 5,
+    "versatz": -17,
+    "drive": "",
+    "pdf": "buecher/taenzer-und-klammt-2016-warum-schwimmen-enten-auf-der-gera-s-18-22.pdf",
+    "reihe": "eigene",
+    "gruppe": "Stundenplanung",
+    "apa": {
+      "autoren": [
+        "Tänzer, S.",
+        "Klammt, J."
+      ],
+      "zs": {
+        "name": "Grundschulunterricht Sachunterricht",
+        "heft": "4",
+        "seiten": "18–22"
+      }
+    }
+  },
+  {
+    "id": "fuchs22",
+    "kurz": "Fuchs: Schulgarten ohne Hindernisse",
+    "titel": "Schulgarten ohne Hindernisse: planen, machen, erleben!",
+    "autoren": "Fuchs, N.",
+    "verlag": "Koordinierungsstelle für Umweltbildung Marzahn-Hellersdorf",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 28,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/fuchs-2022-schulgarten-ohne-hindernisse.pdf",
+    "reihe": "eigene",
+    "gruppe": "Schulgarten",
+    "apa": {
+      "autoren": [
+        "Fuchs, N."
+      ],
+      "verlag": "Koordinierungsstelle für Umweltbildung Marzahn-Hellersdorf"
+    }
+  },
+  {
+    "id": "bartn16",
+    "kurz": "Bartnitzky: Grundschrift",
+    "titel": "Grundschrift – wie es dazu kam und warum sie schriftdidaktisch nötig ist",
+    "autoren": "Bartnitzky, H.",
+    "verlag": "Grundschulverband",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 28,
+    "versatz": -10,
+    "drive": "",
+    "pdf": "buecher/bartnitzky-2016-grundschrift-entstehung-und-begruendung-s-12-38.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Bartnitzky, H."
+      ],
+      "verlag": "Grundschulverband",
+      "in": {
+        "hrsg": [
+          "Bartnitzky, H.",
+          "Brinkmann, E.",
+          "Fruhen-Witzke, A.",
+          "Hecker, U.",
+          "Kindler, L.",
+          "van der Donk, B."
+        ],
+        "titel": "Grundschrift. Kinder entwickeln ihre Handschrift",
+        "seiten": "12–38"
+      },
+      "url": "https://doi.org/10.25656/01:17691"
+    }
+  },
+  {
+    "id": "bruegelm16",
+    "kurz": "Brügelmann: Schreiben mit der Hand",
+    "titel": "Empirische Studien zum Schreiben mit der Hand",
+    "autoren": "Brügelmann, H.",
+    "verlag": "Grundschulverband",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 21,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/bruegelmann-2016-empirische-studien-zum-schreiben-mit-der-hand-s-55-69.pdf",
+    "seitenkarte": {
+      "55": 2,
+      "56": 3,
+      "57": 4,
+      "58": 5,
+      "59": 6,
+      "60": 7,
+      "61": 8,
+      "62": 9,
+      "63": 10,
+      "64": 11,
+      "65": 12,
+      "66": 13,
+      "67": 14,
+      "68": 15,
+      "69": 16,
+      "264": 17,
+      "265": 18,
+      "266": 19,
+      "267": 20,
+      "268": 21
+    },
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Brügelmann, H."
+      ],
+      "verlag": "Grundschulverband",
+      "in": {
+        "hrsg": [
+          "Bartnitzky, H.",
+          "Brinkmann, E.",
+          "Fruhen-Witzke, A.",
+          "Hecker, U.",
+          "Kindler, L.",
+          "van der Donk, B."
+        ],
+        "titel": "Grundschrift. Kinder entwickeln ihre Handschrift",
+        "seiten": "55–69"
+      },
+      "url": "https://doi.org/10.25656/01:17692"
+    }
+  },
+  {
+    "id": "topsch05",
+    "kurz": "Topsch: Anfangsschriften",
+    "titel": "Grundkompetenz Schriftspracherwerb",
+    "autoren": "Topsch, W.",
+    "verlag": "Beltz",
+    "jahr": "2005",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/topsch-2005-anfangsschriften-kap-6-s-112-129.pdf",
+    "seitenkarte": {
+      "112": 1,
+      "113": 1,
+      "114": 2,
+      "115": 2,
+      "116": 3,
+      "117": 3,
+      "118": 4,
+      "119": 4,
+      "120": 5,
+      "121": 5,
+      "122": 6,
+      "123": 6,
+      "124": 7,
+      "125": 7,
+      "126": 8,
+      "127": 8,
+      "128": 9,
+      "129": 9
+    },
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Topsch, W."
+      ],
+      "verlag": "Beltz"
+    }
+  },
+  {
+    "id": "tost13",
+    "kurz": "Tost: Schulausgangsschrift",
+    "titel": "Gestaltungsprinzipien der Schulausgangsschrift. Ästhetische Kompetenz beim Schreiben entwickeln",
+    "autoren": "Tost, R.",
+    "verlag": "Die Grundschulzeitschrift",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 5,
+    "versatz": -22,
+    "drive": "",
+    "pdf": "buecher/tost-2013-gestaltungsprinzipien-der-schulausgangsschrift.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Tost, R."
+      ],
+      "zs": {
+        "name": "Die Grundschulzeitschrift",
+        "jg": "27",
+        "heft": "265/266",
+        "seiten": "24–27"
+      },
+      "url": "https://doi.org/10.25656/01:9001"
+    }
+  },
+  {
+    "id": "conrady98",
+    "kurz": "Conrady: Texte für Leseanfänger",
+    "titel": "Einfach ist nicht trivial. Anmerkungen zur Qualität von Texten für Leseanfänger",
+    "autoren": "Conrady, P.",
+    "verlag": "Juventa",
+    "jahr": "1998",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 12,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/conrady-1998-einfach-ist-nicht-trivial-texte-fuer-leseanfaenger-s-5-12.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Conrady, P."
+      ],
+      "verlag": "Juventa",
+      "in": {
+        "hrsg": [
+          "Dahrendorf, M."
+        ],
+        "titel": "Literatur für Einsteiger. Leseförderung durch Erstleseliteratur",
+        "seiten": "5–12"
+      },
+      "url": "https://doi.org/10.25656/01:21920"
+    }
+  },
+  {
+    "id": "eder17",
+    "kurz": "Eder u. a.: Neunauge",
+    "titel": "Neunauge – von der Lust am Bild zur Bildung der Sprache. Einführung in den Umgang mit textfreien Bilderbüchern in der Praxis",
+    "autoren": "Eder, K.; Seewald, K.; Wildeisen, S.",
+    "verlag": "Landesinstitut für Schule und Medien Berlin-Brandenburg",
+    "jahr": "2017",
+    "isbn": "978-3-944541-32-7",
+    "fach": "deutsch",
+    "seiten": 54,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "buecher/eder-et-al-2017-neunauge-textfreie-bilderbuecher-in-der-praxis.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "lizenz": "CC BY 3.0 DE, soweit nicht abweichend gekennzeichnet",
+    "apa": {
+      "autoren": [
+        "Eder, K.",
+        "Seewald, K.",
+        "Wildeisen, S."
+      ],
+      "verlag": "Landesinstitut für Schule und Medien Berlin-Brandenburg"
+    }
+  },
+  {
+    "id": "krollg19",
+    "kurz": "Kroll-Gabriel: Textsorte Brief",
+    "titel": "Textsorte Brief für die Grundschule. Einladung, Postkarte, E-Mail & Co. planen, schreiben, überarbeiten und präsentieren",
+    "autoren": "Kroll-Gabriel, S.",
+    "verlag": "Auer",
+    "jahr": "2019",
+    "isbn": "978-3-403-07298-0",
+    "fach": "deutsch",
+    "seiten": 18,
+    "versatz": 0,
+    "drive": "",
+    "teile": [
+      {
+        "bis": 60,
+        "pdf": "buecher/e-mails-und-persoenliche-briefe-unterrichtsmaterial-kl-2-4.pdf",
+        "versatz": -45
+      },
+      {
+        "bis": 73,
+        "pdf": "buecher/foermliche-briefe-und-argumentieren-unterrichtsmaterial-kl-2-4.pdf",
+        "versatz": -66
+      }
+    ],
+    "pdf": "buecher/e-mails-und-persoenliche-briefe-unterrichtsmaterial-kl-2-4.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Kroll-Gabriel, S."
+      ],
+      "verlag": "Auer",
+      "auflage": "2. Aufl."
+    }
+  },
+  {
+    "id": "corvacho21",
+    "kurz": "Corvacho del Toro: Nominalphrase",
+    "titel": "Die Großschreibung von Nomen über die Nominalphrase lernen",
+    "autoren": "Corvacho del Toro, I.",
+    "verlag": "Lernen und Lernstörungen",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": -181,
+    "drive": "",
+    "pdf": "buecher/corvacho-del-toro-2021-grossschreibung-von-nomen-ueber-die-nominalphra.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Corvacho del Toro, I."
+      ],
+      "zs": {
+        "name": "Lernen und Lernstörungen",
+        "jg": "10",
+        "heft": "3",
+        "seiten": "182"
+      },
+      "url": "https://doi.org/10.1024/2235-0977/a000343"
+    }
+  },
+  {
+    "id": "roeber15",
+    "kurz": "Röber: Großschreibung",
+    "titel": "Konzepte des Erwerbs der Groß-/Kleinschreibung",
+    "autoren": "Röber, C.",
+    "verlag": "Schneider Verlag Hohengehren",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 17,
+    "versatz": 0,
+    "drive": "",
+    "teile": [
+      {
+        "bis": 303,
+        "pdf": "buecher/roeber-2015-konzepte-des-erwerbs-der-gross-und-kleinschreibung-s-296-3.pdf",
+        "versatz": -295
+      },
+      {
+        "bis": 315,
+        "pdf": "buecher/roeber-2015-konzepte-des-erwerbs-der-gross-und-kleinschreibung-s-307-3.pdf",
+        "versatz": -306
+      }
+    ],
+    "pdf": "buecher/roeber-2015-konzepte-des-erwerbs-der-gross-und-kleinschreibung-s-296-3.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Röber, C."
+      ],
+      "verlag": "Schneider Verlag Hohengehren",
+      "in": {
+        "hrsg": [
+          "Röber, C.",
+          "Olfert, H."
+        ],
+        "titel": "Schriftsprach- und Orthographieerwerb: Erstlesen, Erstschreiben",
+        "seiten": ""
+      }
+    }
+  },
+  {
+    "id": "betzdroll20",
+    "kurz": "Betzel & Droll: Orthographie",
+    "titel": "Orthographie. Schriftstruktur und Rechtschreibdidaktik",
+    "autoren": "Betzel, D.; Droll, H.",
+    "verlag": "Ferdinand Schöningh",
+    "jahr": "2020",
+    "isbn": "978-3-8252-5329-5",
+    "fach": "deutsch",
+    "seiten": 193,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/betzel-und-droll-2020-orthographie-schriftstruktur-und-rechtschreibdid.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Betzel, D.",
+        "Droll, H."
+      ],
+      "verlag": "Ferdinand Schöningh"
+    }
+  },
+  {
+    "id": "funke21",
+    "kurz": "Funke: Üben",
+    "titel": "Üben und Rechtschreiblernen: Selbstverständliches im Selbstverständnis des Faches",
+    "autoren": "Funke, R.",
+    "verlag": "Didaktik Deutsch",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 21,
+    "versatz": -54,
+    "drive": "",
+    "pdf": "buecher/funke-2021-ueben-und-rechtschreiblernen.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Funke, R."
+      ],
+      "zs": {
+        "name": "Didaktik Deutsch",
+        "jg": "26",
+        "heft": "50",
+        "seiten": "60–75"
+      },
+      "url": "https://doi.org/10.25656/01:22958"
+    }
+  },
+  {
+    "id": "gutzmann14",
+    "kurz": "LISUM: Grundwortschatz sichern",
+    "titel": "Grundwortschatz sichern – Kompetenzen im Rechtschreiben fördern. Rechtschreibstrategien und -regeln nutzen. Praxismaterial",
+    "autoren": "Gutzmann, M.",
+    "verlag": "Landesinstitut für Schule und Medien Berlin-Brandenburg",
+    "jahr": "2014",
+    "isbn": "978-3-944541-16-7",
+    "fach": "deutsch",
+    "seiten": 60,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "buecher/grundwortschatz-sichern-wortkarten-und-sortieraufgaben.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Gutzmann, M."
+      ],
+      "verlag": "Landesinstitut für Schule und Medien Berlin-Brandenburg"
+    }
+  },
+  {
+    "id": "kleinschm13",
+    "kurz": "LISUM: Wortschatz entdecken",
+    "titel": "Mit Kindern den Wortschatz entdecken. Handreichung zum (Grund-)Wortschatzlernen",
+    "autoren": "Kleinschmidt-Bräutigam, M.",
+    "verlag": "Landesinstitut für Schule und Medien Berlin-Brandenburg",
+    "jahr": "2013",
+    "isbn": "978-3-944541-05-1",
+    "fach": "deutsch",
+    "seiten": 74,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/kleinschmidt-braeutigam-2013-mit-kindern-den-wortschatz-entdecken.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "lizenz": "CC BY-ND 3.0 DE",
+    "apa": {
+      "autoren": [
+        "Kleinschmidt-Bräutigam, M."
+      ],
+      "verlag": "Landesinstitut für Schule und Medien Berlin-Brandenburg"
+    }
+  },
+  {
+    "id": "mueller14",
+    "kurz": "Müller: Herausforderung Rechtschreiben",
+    "titel": "Herausforderung Rechtschreiben. Über Schreibungen nachdenken und sprechen",
+    "autoren": "Müller, A.",
+    "verlag": "Praxis Deutsch",
+    "jahr": "2014",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 10,
+    "versatz": -3,
+    "drive": "",
+    "pdf": "buecher/mueller-2014-herausforderung-rechtschreiben.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Müller, A."
+      ],
+      "zs": {
+        "name": "Praxis Deutsch",
+        "heft": "248",
+        "seiten": "4–13"
+      }
+    }
+  },
+  {
+    "id": "naumann08",
+    "kurz": "Naumann: Rechtschreibkompetenz",
+    "titel": "Zur Rechtschreibkompetenz und ihrer Entwicklung",
+    "autoren": "Naumann, C. L.",
+    "verlag": "Beltz",
+    "jahr": "2008",
+    "isbn": "978-3-407-25477-1",
+    "fach": "deutsch",
+    "seiten": 32,
+    "versatz": -127,
+    "drive": "",
+    "pdf": "buecher/naumann-2008-rechtschreibkompetenz-und-ihre-entwicklung-s-134-159.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Naumann, C. L."
+      ],
+      "verlag": "Beltz",
+      "in": {
+        "hrsg": [
+          "Bremerich-Vos, A.",
+          "Granzer, D.",
+          "Köller, O."
+        ],
+        "titel": "Lernstandsbestimmung im Fach Deutsch. Gute Aufgaben für den Unterricht",
+        "seiten": "134–159"
+      }
+    }
+  },
+  {
+    "id": "guenther86",
+    "kurz": "Günther: Stufenmodell",
+    "titel": "Ein Stufenmodell der Entwicklung kindlicher Lese- und Schreibstrategien",
+    "autoren": "Günther, K. B.",
+    "verlag": "Faude",
+    "jahr": "1986",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 23,
+    "versatz": -31,
+    "drive": "",
+    "pdf": "buecher/guenther-1986-stufenmodell-der-lese-und-schreibstrategien-s-32-54.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Günther, K. B."
+      ],
+      "verlag": "Faude",
+      "in": {
+        "hrsg": [
+          "Brügelmann, H."
+        ],
+        "titel": "ABC und Schriftsprache: Rätsel für Kinder, Lehrer und Forscher",
+        "seiten": "32–54"
+      }
+    }
+  },
+  {
+    "id": "schruender13",
+    "kurz": "Schründer-Lenzen: Schriftspracherwerb",
+    "titel": "Schriftspracherwerb",
+    "autoren": "Schründer-Lenzen, A.",
+    "verlag": "Springer VS",
+    "jahr": "2013",
+    "isbn": "978-3-531-17944-5",
+    "fach": "deutsch",
+    "seiten": 303,
+    "versatz": 0,
+    "drive": "",
+    "teile": [
+      {
+        "bis": 77,
+        "pdf": "buecher/schruender-lenzen-2013-schriftspracherwerb-teil-1-von-4.pdf",
+        "seitenkarte": {
+          "5": 5,
+          "6": 6,
+          "7": 7,
+          "8": 8,
+          "9": 9,
+          "10": 10,
+          "11": 11,
+          "12": 12,
+          "13": 13,
+          "15": 14,
+          "16": 15,
+          "17": 16,
+          "18": 17,
+          "19": 18,
+          "20": 19,
+          "21": 20,
+          "22": 21,
+          "23": 22,
+          "24": 23,
+          "25": 24,
+          "26": 25,
+          "27": 26,
+          "28": 27,
+          "29": 28,
+          "30": 29,
+          "31": 30,
+          "32": 31,
+          "33": 32,
+          "34": 33,
+          "35": 34,
+          "36": 35,
+          "37": 36,
+          "38": 37,
+          "39": 38,
+          "41": 39,
+          "42": 40,
+          "43": 41,
+          "44": 42,
+          "45": 43,
+          "46": 44,
+          "47": 45,
+          "48": 46,
+          "49": 47,
+          "50": 48,
+          "51": 49,
+          "52": 50,
+          "53": 51,
+          "54": 52,
+          "55": 53,
+          "56": 54,
+          "57": 55,
+          "58": 56,
+          "59": 57,
+          "60": 58,
+          "61": 59,
+          "62": 60,
+          "63": 61,
+          "64": 62,
+          "65": 63,
+          "66": 64,
+          "67": 65,
+          "68": 66,
+          "69": 67,
+          "70": 68,
+          "71": 69,
+          "72": 70,
+          "73": 71,
+          "74": 72,
+          "75": 73,
+          "76": 74,
+          "77": 75
+        }
+      },
+      {
+        "bis": 156,
+        "pdf": "buecher/schruender-lenzen-2013-schriftspracherwerb-teil-2-von-4.pdf",
+        "seitenkarte": {
+          "79": 1,
+          "80": 2,
+          "81": 3,
+          "82": 4,
+          "83": 5,
+          "84": 6,
+          "85": 7,
+          "86": 8,
+          "87": 9,
+          "88": 10,
+          "89": 11,
+          "90": 12,
+          "91": 13,
+          "92": 14,
+          "93": 15,
+          "94": 16,
+          "95": 17,
+          "96": 18,
+          "97": 19,
+          "98": 20,
+          "99": 21,
+          "100": 22,
+          "101": 23,
+          "102": 24,
+          "103": 25,
+          "104": 26,
+          "105": 27,
+          "106": 28,
+          "107": 29,
+          "108": 30,
+          "109": 31,
+          "110": 32,
+          "111": 33,
+          "112": 34,
+          "113": 35,
+          "114": 36,
+          "115": 37,
+          "116": 38,
+          "117": 39,
+          "119": 40,
+          "120": 41,
+          "121": 42,
+          "122": 43,
+          "123": 44,
+          "124": 45,
+          "125": 46,
+          "126": 47,
+          "127": 48,
+          "128": 49,
+          "129": 50,
+          "130": 51,
+          "131": 52,
+          "132": 53,
+          "133": 54,
+          "134": 55,
+          "135": 56,
+          "136": 57,
+          "137": 58,
+          "138": 59,
+          "139": 60,
+          "140": 61,
+          "141": 62,
+          "142": 63,
+          "143": 64,
+          "144": 65,
+          "145": 66,
+          "147": 67,
+          "148": 68,
+          "149": 69,
+          "150": 70,
+          "151": 71,
+          "152": 72,
+          "153": 73,
+          "154": 74,
+          "155": 75,
+          "156": 76
+        }
+      },
+      {
+        "bis": 233,
+        "pdf": "buecher/schruender-lenzen-2013-schriftspracherwerb-teil-3-von-4.pdf",
+        "seitenkarte": {
+          "157": 1,
+          "158": 2,
+          "159": 3,
+          "160": 4,
+          "161": 5,
+          "162": 6,
+          "163": 7,
+          "164": 8,
+          "165": 9,
+          "166": 10,
+          "167": 11,
+          "168": 12,
+          "169": 13,
+          "170": 14,
+          "171": 15,
+          "172": 16,
+          "173": 17,
+          "174": 18,
+          "175": 19,
+          "176": 20,
+          "177": 21,
+          "178": 22,
+          "179": 23,
+          "180": 24,
+          "181": 25,
+          "182": 26,
+          "183": 27,
+          "184": 28,
+          "185": 29,
+          "186": 30,
+          "187": 31,
+          "188": 32,
+          "189": 33,
+          "190": 34,
+          "191": 35,
+          "192": 36,
+          "193": 37,
+          "194": 38,
+          "195": 39,
+          "196": 40,
+          "197": 41,
+          "198": 42,
+          "199": 43,
+          "200": 44,
+          "201": 45,
+          "202": 46,
+          "203": 47,
+          "204": 48,
+          "205": 49,
+          "206": 50,
+          "207": 51,
+          "208": 52,
+          "209": 53,
+          "210": 54,
+          "211": 55,
+          "212": 56,
+          "213": 57,
+          "214": 58,
+          "215": 59,
+          "216": 60,
+          "217": 61,
+          "218": 62,
+          "219": 63,
+          "220": 64,
+          "221": 65,
+          "222": 66,
+          "223": 67,
+          "224": 68,
+          "225": 69,
+          "226": 70,
+          "227": 71,
+          "228": 72,
+          "229": 73,
+          "230": 74,
+          "231": 75,
+          "233": 76
+        }
+      },
+      {
+        "bis": 309,
+        "pdf": "buecher/schruender-lenzen-2013-schriftspracherwerb-teil-4-von-4.pdf",
+        "versatz": -233
+      }
+    ],
+    "pdf": "buecher/schruender-lenzen-2013-schriftspracherwerb-teil-1-von-4.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Schründer-Lenzen, A."
+      ],
+      "verlag": "Springer VS",
+      "auflage": "4. Aufl.",
+      "url": "https://doi.org/10.1007/978-3-531-18947-5"
+    }
+  },
+  {
+    "id": "valsas20",
+    "kurz": "Valtin & Sasse: Schriftspracherwerb",
+    "titel": "Schriftspracherwerb",
+    "autoren": "Valtin, R.; Sasse, A.",
+    "verlag": "Kohlhammer",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 13,
+    "versatz": -196,
+    "drive": "",
+    "pdf": "buecher/valtin-und-sasse-2020-schriftspracherwerb-kap-13.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Valtin, R.",
+        "Sasse, A."
+      ],
+      "verlag": "Kohlhammer",
+      "in": {
+        "hrsg": [
+          "Heimlich, U.",
+          "Wember, F. B."
+        ],
+        "titel": "Didaktik des Unterrichts bei Lernschwierigkeiten. Ein Handbuch für Studium und Praxis",
+        "seiten": "197–209"
+      }
+    }
+  },
+  {
+    "id": "senbjs05",
+    "kurz": "Phonologische Bewusstheit (Berlin)",
+    "titel": "Phonologische Bewusstheit. Materialien zum Sprachlernen",
+    "autoren": "",
+    "verlag": "Senatsverwaltung für Bildung, Jugend und Sport Berlin",
+    "jahr": "2005",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 30,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "buecher/phonologische-bewusstheit-uebungen-und-spiele-zum-sprachlernen.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "org": "Senatsverwaltung für Bildung, Jugend und Sport Berlin"
+    }
+  },
+  {
+    "id": "bredth21",
+    "kurz": "Bredthauer u. a.: Mehrsprachig",
+    "titel": "Mehrsprachige Unterrichtselemente",
+    "autoren": "Bredthauer, S.; Kaleta, M.; Triulzi, M.",
+    "verlag": "Mercator-Institut für Sprachförderung und Deutsch als Zweitsprache",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/bredthauer-et-al-2021-mehrsprachige-unterrichtselemente.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Bredthauer, S.",
+        "Kaleta, M.",
+        "Triulzi, M."
+      ],
+      "verlag": "Mercator-Institut für Sprachförderung und Deutsch als Zweitsprache",
+      "zusatz": "Basiswissen sprachliche Bildung"
+    }
+  },
+  {
+    "id": "woerfel18",
+    "kurz": "Woerfel & Giesau: Sprachsensibel",
+    "titel": "Sprachsensibler Unterricht",
+    "autoren": "Woerfel, T.; Giesau, M.",
+    "verlag": "Mercator-Institut für Sprachförderung und Deutsch als Zweitsprache",
+    "jahr": "2018",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/woerfel-und-giesau-2018-sprachsensibler-unterricht.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Woerfel, T.",
+        "Giesau, M."
+      ],
+      "verlag": "Mercator-Institut für Sprachförderung und Deutsch als Zweitsprache",
+      "zusatz": "Basiswissen sprachliche Bildung"
+    }
+  },
+  {
+    "id": "gantefort20",
+    "kurz": "Gantefort & Maahs: Translanguaging",
+    "titel": "Translanguaging. Mehrsprachige Kompetenzen von Lernenden im Unterricht aktivieren und wertschätzen",
+    "autoren": "Gantefort, C.; Maahs, I.-M.",
+    "verlag": "ProDaZ, Universität Duisburg-Essen",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 12,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/gantefort-und-maahs-2020-translanguaging.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Gantefort, C.",
+        "Maahs, I.-M."
+      ],
+      "verlag": "ProDaZ, Universität Duisburg-Essen",
+      "url": "https://www.uni-due.de/imperia/md/content/prodaz/gantefort_maahs_translanguaging.pdf"
+    }
+  },
+  {
+    "id": "kniffka10",
+    "kurz": "Kniffka: Scaffolding",
+    "titel": "Scaffolding",
+    "autoren": "Kniffka, G.",
+    "verlag": "ProDaZ, Universität Duisburg-Essen",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/kniffka-2010-scaffolding.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Kniffka, G."
+      ],
+      "verlag": "ProDaZ, Universität Duisburg-Essen",
+      "url": "https://www.uni-due.de/imperia/md/content/prodaz/scaffolding.pdf"
+    }
+  },
+  {
+    "id": "siemsym1",
+    "kurz": "Siemens Stiftung: Sachinformation",
+    "titel": "Symmetrie – was ist das?",
+    "autoren": "",
+    "verlag": "Siemens Stiftung",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/symmetrie-sachinformation-was-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Mathematik",
+    "lizenz": "CC BY-SA 4.0 International",
+    "apa": {
+      "org": "Siemens Stiftung"
+    }
+  },
+  {
+    "id": "siemsym2",
+    "kurz": "Siemens Stiftung: Burg",
+    "titel": "Wir bauen eine symmetrische Burg",
+    "autoren": "",
+    "verlag": "Siemens Stiftung",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/symmetrie-wir-bauen-eine-symmetrische-burg.pdf",
+    "reihe": "eigene",
+    "gruppe": "Mathematik",
+    "lizenz": "CC BY-SA 4.0 International",
+    "apa": {
+      "org": "Siemens Stiftung"
+    }
+  },
+  {
+    "id": "siemsym3",
+    "kurz": "Siemens Stiftung: Schubsymmetrie",
+    "titel": "Schubsymmetrie – Symmetrie durch Verschieben von Mustern",
+    "autoren": "",
+    "verlag": "Siemens Stiftung",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/symmetrie-schubsymmetrie-arbeitsblatt.pdf",
+    "reihe": "eigene",
+    "gruppe": "Mathematik",
+    "lizenz": "CC BY-SA 4.0 International",
+    "apa": {
+      "org": "Siemens Stiftung"
+    }
+  },
+  {
+    "id": "siemsym4",
+    "kurz": "Siemens Stiftung: Basteleien",
+    "titel": "Basteleien mit Schubsymmetrie",
+    "autoren": "",
+    "verlag": "Siemens Stiftung",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 11,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/symmetrie-basteleien-mit-schubsymmetrie.pdf",
+    "reihe": "eigene",
+    "gruppe": "Mathematik",
+    "lizenz": "CC BY-SA 4.0 International",
+    "apa": {
+      "org": "Siemens Stiftung"
+    }
+  },
+  {
+    "id": "siemsym5",
+    "kurz": "Siemens Stiftung: Geobrett",
+    "titel": "Symmetrieübungen mit dem Geobrett",
+    "autoren": "",
+    "verlag": "Siemens Stiftung",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/symmetrie-uebungen-mit-dem-geobrett-mit-loesung.pdf",
+    "reihe": "eigene",
+    "gruppe": "Mathematik",
+    "lizenz": "CC BY-SA 4.0 International",
+    "apa": {
+      "org": "Siemens Stiftung"
+    }
+  },
+  {
+    "id": "kounin06",
+    "kurz": "Kounin: Klassenführung",
+    "titel": "Techniken der Klassenführung",
+    "autoren": "Kounin, J. S.",
+    "verlag": "Waxmann",
+    "jahr": "2006",
+    "isbn": "",
+    "fach": "gestalten",
+    "seiten": 36,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/kounin-2006-techniken-der-klassenfuehrung-s-64-167.pdf",
+    "seitenkarte": {
+      "64": 2,
+      "65": 2,
+      "66": 3,
+      "67": 3,
+      "68": 4,
+      "69": 4,
+      "70": 5,
+      "71": 5,
+      "72": 6,
+      "73": 6,
+      "74": 7,
+      "75": 7,
+      "76": 8,
+      "77": 8,
+      "78": 9,
+      "79": 9,
+      "80": 10,
+      "81": 10,
+      "82": 11,
+      "83": 11,
+      "84": 12,
+      "85": 12,
+      "86": 13,
+      "87": 13,
+      "88": 14,
+      "89": 14,
+      "90": 15,
+      "91": 15,
+      "92": 16,
+      "93": 16,
+      "94": 17,
+      "95": 17,
+      "96": 18,
+      "97": 18,
+      "98": 19,
+      "99": 19,
+      "100": 20,
+      "101": 20,
+      "102": 21,
+      "103": 21,
+      "104": 22,
+      "105": 22,
+      "106": 23,
+      "107": 23,
+      "108": 24,
+      "109": 24,
+      "110": 25,
+      "111": 25,
+      "112": 26,
+      "113": 26,
+      "114": 27,
+      "115": 27,
+      "116": 28,
+      "117": 28,
+      "118": 29,
+      "119": 29,
+      "120": 30,
+      "121": 30,
+      "122": 31,
+      "123": 31,
+      "124": 32,
+      "125": 32,
+      "126": 33,
+      "127": 33,
+      "128": 34,
+      "129": 34,
+      "130": 35,
+      "131": 35,
+      "166": 36,
+      "167": 36
+    },
+    "reihe": "eigene",
+    "gruppe": "Klassenleben",
+    "apa": {
+      "autoren": [
+        "Kounin, J. S."
+      ],
+      "verlag": "Waxmann",
+      "zusatz": "Standardwerke aus Psychologie und Pädagogik: Reprints, Bd. 3"
+    }
+  },
+  {
+    "id": "blaseio15",
+    "kurz": "Blaseio: Methoden 1x1",
+    "titel": "Das schnelle Methoden 1x1",
+    "autoren": "Blaseio, B.",
+    "verlag": "Cornelsen",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 20,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/blaseio-2015-das-schnelle-methoden-1x1-auszug.pdf",
+    "seitenkarte": {
+      "10": 18,
+      "14": 19,
+      "18": 9,
+      "22": 11,
+      "26": 12,
+      "30": 13,
+      "46": 14,
+      "50": 1,
+      "54": 15,
+      "58": 16,
+      "62": 17,
+      "66": 10,
+      "70": 2,
+      "74": 3,
+      "78": 4,
+      "82": 8,
+      "89": 7,
+      "97": 5,
+      "101": 6
+    },
+    "reihe": "eigene",
+    "gruppe": "Stundenplanung",
+    "apa": {
+      "autoren": [
+        "Blaseio, B."
+      ],
+      "verlag": "Cornelsen"
+    }
+  },
+  {
+    "id": "fauth18",
+    "kurz": "Fauth & Leuders: Kognitive Aktivierung",
+    "titel": "Kognitive Aktivierung im Unterricht",
+    "autoren": "Fauth, B.; Leuders, T.",
+    "verlag": "Landesinstitut für Schulentwicklung",
+    "jahr": "2018",
+    "isbn": "978-3-944346-28-1",
+    "fach": "gestalten",
+    "seiten": 20,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "buecher/fauth-und-leuders-2018-kognitive-aktivierung-im-unterricht.pdf",
+    "reihe": "eigene",
+    "gruppe": "Stundenplanung",
+    "apa": {
+      "autoren": [
+        "Fauth, B.",
+        "Leuders, T."
+      ],
+      "verlag": "Landesinstitut für Schulentwicklung",
+      "zusatz": "Wirksamer Unterricht, Bd. 2"
+    }
+  },
+  {
+    "id": "gebsim12",
+    "kurz": "Gebauer & Simon: Inklusiver SU",
+    "titel": "Inklusiver Sachunterricht konkret: Chancen, Grenzen, Perspektiven",
+    "autoren": "Gebauer, M.; Simon, T.",
+    "verlag": "Zeitschrift für Inklusion",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 20,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/gebauer-und-simon-2012-inklusiver-sachunterricht-konkret.pdf",
+    "reihe": "eigene",
+    "gruppe": "Stundenplanung",
+    "apa": {
+      "autoren": [
+        "Gebauer, M.",
+        "Simon, T."
+      ],
+      "zs": {
+        "name": "Zeitschrift für Inklusion"
+      }
+    }
+  },
+  {
+    "id": "kahlheim12",
+    "kurz": "Kahlert & Heimlich: Netze",
+    "titel": "Inklusionsdidaktische Netze – Konturen eines Unterrichts für alle (dargestellt am Beispiel des Sachunterrichts)",
+    "autoren": "Kahlert, J.; Heimlich, U.",
+    "verlag": "Kohlhammer",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 21,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/kahlert-und-heimlich-2012-inklusionsdidaktische-netze-s-153-190.pdf",
+    "seitenkarte": {
+      "152": 2,
+      "153": 2,
+      "154": 3,
+      "155": 3,
+      "156": 4,
+      "157": 4,
+      "158": 5,
+      "159": 5,
+      "160": 6,
+      "161": 6,
+      "162": 7,
+      "163": 7,
+      "164": 8,
+      "165": 8,
+      "166": 9,
+      "167": 9,
+      "168": 10,
+      "169": 10,
+      "170": 11,
+      "171": 11,
+      "172": 12,
+      "173": 12,
+      "174": 13,
+      "175": 13,
+      "176": 14,
+      "177": 14,
+      "178": 15,
+      "179": 15,
+      "180": 16,
+      "181": 16,
+      "182": 17,
+      "183": 17,
+      "184": 18,
+      "185": 18,
+      "186": 19,
+      "187": 19,
+      "188": 20,
+      "189": 20,
+      "190": 21,
+      "191": 21
+    },
+    "reihe": "eigene",
+    "gruppe": "Stundenplanung",
+    "apa": {
+      "autoren": [
+        "Kahlert, J.",
+        "Heimlich, U."
+      ],
+      "verlag": "Kohlhammer",
+      "in": {
+        "hrsg": [
+          "Heimlich, U.",
+          "Kahlert, J."
+        ],
+        "titel": "Inklusion in Schule und Unterricht. Wege zur Bildung für alle",
+        "seiten": "153–190"
+      }
+    }
+  },
+  {
+    "id": "popp17",
+    "kurz": "Popp u. a.: Förderpläne",
+    "titel": "Förderpläne entwickeln und umsetzen",
+    "autoren": "Popp, K.; Melzer, C.; Methner, A.",
+    "verlag": "Ernst Reinhardt Verlag",
+    "jahr": "2017",
+    "isbn": "978-3-497-02698-2",
+    "fach": "gestalten",
+    "seiten": 209,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/popp-et-al-2017-foerderplaene-entwickeln-und-umsetzen.pdf",
+    "reihe": "eigene",
+    "gruppe": "Stundenplanung",
+    "apa": {
+      "autoren": [
+        "Popp, K.",
+        "Melzer, C.",
+        "Methner, A."
+      ],
+      "verlag": "Ernst Reinhardt Verlag",
+      "auflage": "3., überarb. Aufl."
+    }
+  },
+  {
+    "id": "rautsch08",
+    "kurz": "Rauterberg & Scholz: Lehrort",
+    "titel": "Besuch am außerschulischen Lehrort – ein didaktischer Mehrwert?",
+    "autoren": "Rauterberg, M.; Scholz, G.",
+    "verlag": "Grundschulverband",
+    "jahr": "2008",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/rauterberg-und-scholz-2008-ausserschulischer-lehrort-s-86-98.pdf",
+    "seitenkarte": {
+      "86": 3,
+      "87": 3,
+      "88": 4,
+      "89": 4,
+      "90": 5,
+      "91": 5,
+      "92": 6,
+      "93": 6,
+      "94": 7,
+      "95": 7,
+      "96": 8,
+      "97": 8,
+      "98": 9,
+      "99": 9
+    },
+    "reihe": "eigene",
+    "gruppe": "Stundenplanung",
+    "apa": {
+      "autoren": [
+        "Rauterberg, M.",
+        "Scholz, G."
+      ],
+      "verlag": "Grundschulverband",
+      "in": {
+        "hrsg": [
+          "Burk, K.",
+          "Rauterberg, M.",
+          "Schonknecht, G."
+        ],
+        "titel": "Schule außerhalb der Schule. Lehren und Lernen an außerschulischen Orten",
+        "seiten": "86–98"
+      }
+    }
   }
 ]

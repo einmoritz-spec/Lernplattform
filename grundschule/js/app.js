@@ -138,7 +138,14 @@ async function laden() {
   try { Z.mat = await fetch("daten/material.json").then(r => r.json()); } catch { Z.mat = {}; }
   try { Z.lit = await fetch("daten/literatur.json").then(r => r.json()); } catch { Z.lit = []; }
   /* Eigene Literatur liegt nur im geschützten Repo: Liste und PDFs gibt es erst mit Code */
-  if (window.Hefte?.frei()) try { Z.lit.push(...await fetch("buecher/liste.json").then(r => r.ok ? r.json() : [])); } catch { }
+  if (window.Hefte?.frei()) try {   // was schon mit Kürzel in literatur.json steht, nicht doppelt zeigen
+    const da = new Set(Z.lit.flatMap(b => b.teile ? b.teile.map(x => x.pdf) : [b.pdf]));
+    Z.lit.push(...(await fetch("buecher/liste.json").then(r => r.ok ? r.json() : [])).filter(b => !da.has(b.pdf)));
+  } catch { }
+  else {   // ohne Code bleibt „S.“ eine reine Angabe
+    const zu = Z.lit.filter(nurMitCode).map(b => `[data-buch^="${b.id}|"]`).join(",");
+    if (zu) document.head.insertAdjacentHTML("beforeend", `<style>:is(.quelle,.im-buch):is(${zu}){cursor:default;text-decoration:none!important}</style>`);
+  }
   try { Z.hefte = await fetch("daten/zeitschriften.json").then(r => r.json()); } catch { Z.hefte = []; }
   for (const h of Z.hefte) for (const a of h.artikel) { a.heft = h; for (const t of a.themen) (Z.zsThema[t] ||= []).push(a); }
   /* Fach-Extrabereich „Fachdidaktik“: Beiträge eines Fachs ohne einzelnes Thema (Ziel fd:<fach> oder Fachzeitschrift ohne Fachthema) */
@@ -1125,21 +1132,28 @@ function pdfZeigen({ datei, url, seiten, titel, angabe, schluessel, el, zitat })
 /* Zettel-Sammlung: PDF über seinen Schlüssel wieder öffnen */
 window.pdfNachSchluessel = (sch, seite) => {
   const [art, rest] = [sch.split(":")[0], sch.slice(sch.indexOf(":") + 1)];
-  if (art === "buch") { const b = buchFinde(rest); if (!b) return false; buchOeffne(rest, null, null, seite); return true; }
+  if (art === "buch") { const b = buchFinde(rest.split("#")[0]); if (!b) return false; buchOeffne(rest, null, null, seite); return true; }
   if (art === "lp") { const [l, f] = rest.split("|"); oeffneSeite(l, f, String(seite)); return true; }
   if (art === "heft") { zsOeffne(rest, null, null, seite); return true; }
   return false;
 };
 
 /* Fachliteratur: Bücher lokal hinterlegen, S.-Links öffnen die Stelle */
+/* Eigene Literatur (buecher/…) gibt es nur mit Code */
+const nurMitCode = b => (b.teile?.[0].pdf || b.pdf || "").startsWith("buecher/");
 const buchFinde = id => (Z.lit || []).find(b => b.id === id);
 /* Seitenkarte: Auszüge/Leseproben mit Lücken („S. 235“ → PDF-Seite 92); bei Bereichen zählt die erste Seite */
 function buchSeite(b, ref) { const z = parseInt(ref, 10) || 1; const n = b.material?.[ref] ?? b.seitenkarte?.[ref] ?? b.seitenkarte?.[z] ?? (z + (b.versatz || 0)); return Math.max(1, n); }
+/* Werk aus mehreren PDFs (teile: [{ bis, pdf, versatz, seitenkarte }], bis = letzte gedruckte Seite): den Teil mit der Seite nehmen */
+const buchTeil = (b, ref) => { if (!b.teile) return b; const z = parseInt(ref, 10) || 1; return { ...b, ...(b.teile.find(t => z <= t.bis) || b.teile[b.teile.length - 1]) }; };
 async function buchOeffne(id, ref, el, pdfSeite) {
   /* Heft-Beleg im Thema ([[gsm-2024-1 9]] → data-buch="gsm-2024-1|9"): Heft im Leser auf der gedruckten Seite */
   if (!buchFinde(id) && Z.hefte?.some(h => h.id === id)) { zsOeffne(id, parseInt(ref, 10) || 1, el); return; }
-  const b = buchFinde(id); if (!b) return;
+  const [werk, teil] = id.split("#");   // Zettel in einem mehrteiligen Werk: „sle#2“
+  const w = buchFinde(werk); if (!w) return;
+  if (nurMitCode(w) && !window.Hefte?.frei()) return;
   ref = ref || "";
+  const b = teil ? { ...w, ...w.teile[+teil] } : buchTeil(w, ref);
   if (!pdfSeite && (id === "lkbm" || ref.includes(":")) && Z.mat?.[ref]) { matBlatt(ref); return; }
   // Seiten des Bereichs („S. 32–34“) in PDF-Seiten umrechnen; Material-Nummern bleiben einzeln
   // der Link trägt nur die erste Seite, der Bereich steht im Linktext („S. 32–33“)
@@ -1148,7 +1162,7 @@ async function buchOeffne(id, ref, el, pdfSeite) {
   // Zitat kopieren: PDF-Seite → gedruckte Seitenzahl
   const druckSeite = n => { const k = b.seitenkarte && Object.keys(b.seitenkarte).find(x => b.seitenkarte[x] === n && /^\d+$/.test(x)); return k ? +k : n - (b.versatz || 0); };
   const zitat = n => ({ k: APA.kurzBuch(b), seite: druckSeite(n) });
-  const o = { seiten, titel: b.titel, angabe: ref && !b.ohneZitat ? (b.material?.[ref] != null ? ref : "S. " + bereich) : "", schluessel: "buch:" + id, el, zitat: b.ohneZitat ? false : zitat };
+  const o = { seiten, titel: b.titel, angabe: ref && !b.ohneZitat ? (b.material?.[ref] != null ? ref : "S. " + bereich) : "", schluessel: "buch:" + werk + (w.teile ? "#" + (teil || w.teile.findIndex(t => t.pdf === b.pdf)) : ""), el, zitat: b.ohneZitat ? false : zitat };
   const datei = await pdfHole("buch", id);
   if (datei) { pdfZeigen({ ...o, datei }); return; }
   if (b.web) { window.open(b.pdf, "_blank", "noopener"); return; }
@@ -1232,13 +1246,13 @@ function literaturHtml() {
     <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`;
   const REIHEN_LIT = { bmleh: "Broschüren des Bundeslandwirtschaftsministeriums", bzfe: "Bundeszentrum für Ernährung (BZfE)", pikas: "PIKAS (DZLM) – Handreichungen, Sachinfos und Unterrichtsseiten", dzlm: "DZLM – Mahiko und primakom" };
   return `<h3 id="literatur">Literatur</h3>` + l.filter(b => !REIHEN_LIT[b.reihe] && b.reihe !== "ref" && b.reihe !== "eigene").map(zeile).join("")
-    + Object.entries(REIHEN_LIT).map(([r, n]) => { const g = l.filter(b => b.reihe === r); return g.length ? `<h4 class="lit-reihe">${n}</h4>` + g.map(zeile).join("") : ""; }).join("") + eigeneHtml(l.filter(b => b.reihe === "eigene"), zeile);
+    + Object.entries(REIHEN_LIT).map(([r, n]) => { const g = l.filter(b => b.reihe === r); return g.length ? `<h4 class="lit-reihe">${n}</h4>` + g.map(zeile).join("") : ""; }).join("") + (window.Hefte?.frei() ? eigeneHtml(l.filter(b => b.reihe === "eigene"), zeile) : "");
 }
 /* Eigene Literatur: je Bereich zugeklappt, Suche über alles */
 function eigeneHtml(l, zeile) {
   if (!l.length) return "";
   return `<h4 class="lit-reihe">Eigene Literatur</h4><input type="search" class="lit-suche" placeholder="Suchen" aria-label="Eigene Literatur durchsuchen">`
-    + [...new Set(l.map(b => b.gruppe))].map(g => { const x = l.filter(b => b.gruppe === g); return `<details class="lit-gruppe"><summary>${esc(g)}<span>${x.length}</span></summary>${x.map(zeile).join("")}</details>`; }).join("");
+    + [...new Set(l.map(b => b.gruppe))].sort((a, b) => a.localeCompare(b, "de")).map(g => { const x = l.filter(b => b.gruppe === g).sort((a, b) => a.titel.replace(/^„/, "").localeCompare(b.titel.replace(/^„/, ""), "de")); return `<details class="lit-gruppe"><summary>${esc(g)}<span>${x.length}</span></summary>${x.map(zeile).join("")}</details>`; }).join("");
 }
 function literaturBinden() {
   const suche = $("#infoInhalt .lit-suche");
