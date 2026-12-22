@@ -57,7 +57,8 @@
     const c = await caches.open(META);
     if (!(await c.match(an('zugang')))) { await c.put(an('zugang'), json({ schluessel: s, server: server() })); melden(); }   // Browserspeicher wurde geleert
     if (!(await c.match(an('liste')))) await liste(s).catch(() => { });
-    else setTimeout(() => liste(s).catch(() => { }), 3000);
+    // neue Inhalte gleich bei diesem Start zeigen; bei langsamem Netz nicht warten (dann ab dem nächsten Start)
+    else await Promise.race([liste(s).catch(() => { }), new Promise((ok) => setTimeout(ok, 1500))]);
   })();
   window.Hefte = { frei: () => !!lies(), oeffnen, sperren, bereit };
 })();

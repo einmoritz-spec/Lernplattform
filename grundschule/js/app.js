@@ -1333,7 +1333,8 @@ let skriptKette = Promise.resolve();
 function ladeSkript(src) {
   if (geladen[src]) return geladen[src];
   /* immer beim Server nachfragen, damit nie alte und neue Dateien gemischt werden (Browser-Zwischenspeicher); Ausführung bleibt in Reihenfolge */
-  const hol = fetch(src, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(src); return r.blob(); }).catch(() => null);
+  /* erst wenn die Freischaltung steht (gemeinsam/hefte.js), sonst kommen die leeren öffentlichen Fassungen, z. B. ohne Stationen */
+  const hol = Promise.resolve(window.Hefte?.bereit).catch(() => { }).then(() => fetch(src, { cache: "no-cache" })).then(r => { if (!r.ok) throw new Error(src); return r.blob(); }).catch(() => null);
   const p = skriptKette = skriptKette.then(() => hol).then(bl => new Promise((ok, fehl) => {
     const u = bl ? URL.createObjectURL(new Blob([bl], { type: "text/javascript" })) : src, el = document.createElement("script");
     el.src = u; el.async = false;
