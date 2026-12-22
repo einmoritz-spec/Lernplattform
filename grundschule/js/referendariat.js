@@ -44,12 +44,16 @@
     const gruppen = k => { const m = new Map(); D.eintraege.filter(e => e.kat === k && e.gruppe).forEach(e => m.set(e.gruppe, [...(m.get(e.gruppe) || []), e])); return [...m]; };
     const gruppeHtml = ([name, es]) => `<div class="rf-zeile rf-gruppe"><span class="rf-i">${SVG.dok}</span><div class="rf-t"><b>${esc(name)}</b>
       <div class="rf-chips">${es.map(e => `<a href="#" data-buch="ref-${esc(e.id)}|1" data-tip="${esc(e.seiten)} S.">${esc(e.kurz)}</a>`).join("")}</div></div></div>`;
+    /* Ratgeber aus der Zeitschriftensammlung (nur mit Code geladen) stehen beim Vorbereitungsdienst */
+    const rat = (window.Portal?.hefte() || []).filter(h => h.reihe === "bp" && /referendar/i.test(h.titel));
+    const ratZeile = h => `<div class="rf-zeile"><a class="rf-z" href="#/zeitschriften/${esc(h.id)}"><span class="rf-i">${SVG.dok}</span><span class="rf-t"><b>${esc(h.titel)}</b><small>bildung+ · ${esc(h.jahr)}</small></span></a></div>`;
     haupt.innerHTML = `<div class="seite rf-seite">${kats.map(k => {
-      const es = inKat(k.id), gr = gruppen(k.id); if (!es.length && !gr.length) return "";
+      const es = inKat(k.id), gr = gruppen(k.id); const rz = k.id === "vd" ? rat : [];
+      if (!es.length && !gr.length && !rz.length) return "";
       const hinweis = D.hinweise?.[k.id], links = D.links?.[k.id] || [];
-      return `<section class="rf-kat" id="rf-${k.id}"><div class="bereich-titel"><h2>${esc(k.name)}</h2><span class="n">${es.length + gr.reduce((n, g) => n + g[1].length, 0)}</span></div>
+      return `<section class="rf-kat" id="rf-${k.id}"><div class="bereich-titel"><h2>${esc(k.name)}</h2><span class="n">${es.length + rz.length + gr.reduce((n, g) => n + g[1].length, 0)}</span></div>
         ${hinweis || links.length ? `<p class="rf-hinweis">${esc(hinweis || "")}${links.map(l => ` <a href="${esc(l.url)}" target="_blank" rel="noopener">${SVG.link}${esc(l.text)}</a>`).join("")}</p>` : ""}
-        <div class="rf-liste">${es.map(zeile).join("")}${gr.map(gruppeHtml).join("")}</div></section>`;
+        <div class="rf-liste">${rz.map(ratZeile).join("")}${es.map(zeile).join("")}${gr.map(gruppeHtml).join("")}</div></section>`;
     }).join("")}</div>`;
   }
 

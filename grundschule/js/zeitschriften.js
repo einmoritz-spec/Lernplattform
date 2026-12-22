@@ -8,7 +8,7 @@
   "use strict";
   const $ = (s, el) => el.querySelector(s), $$ = (s, el) => [...el.querySelectorAll(s)];
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const KURZ = { gm: "Mathematik", gd: "Deutsch", gs: "Sachunterricht", fm: "Fördermagazin", gsm: "Grundschulmagazin", kk: "KreativKlasse", htw: "HTW Praxis", pg: "Praxis Grundschule" };
+  const KURZ = { gm: "Mathematik", gd: "Deutsch", gs: "Sachunterricht", fm: "Fördermagazin", gsm: "Grundschulmagazin", kk: "KreativKlasse", htw: "HTW Praxis", pg: "Praxis Grundschule", gsz: "Grundschulzeitschrift", bp: "bildung+" };
   const HEFTE_IM_JAHR = { gsm: 6, kk: 6, htw: 6 };   // sonst 4
   const ARTEN = [["Unterrichtsidee", "Unterrichtsideen"], ["Leistung & Beurteilung"], ["Grundlagen", "Zur Sache"], ["Knobelei"], ["Magazin"], ["Eltern"], ["Material"]];
   const LUPE = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>', KREUZ = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg>';
@@ -44,7 +44,8 @@
   const anzahl = h => treffer.get(h)?.size || 0;
 
   /* ---------- Bausteine ---------- */
-  const nummer = h => h.heftnr ? `${h.heftnr.split("/")[0]}/${h.jahr}` : `${h.nr} · ${h.jahr}`;
+  const folge = h => /^\d+\//.test(h.heftnr || "") ? parseInt(h.heftnr, 10) : 0;   // Nummer im Jahr aus „2/26“; „Ref“ o. Ä. hat keine
+  const nummer = h => folge(h) ? `${folge(h)}/${h.jahr}` : `${h.heftnr || h.nr} · ${h.jahr}`;
   const farbe = h => { const c = COVER[h.id] || { h: "#5a6b7d", d: "#3a4654" }; return `--fh:${c.h};--fd:${c.d}`; };
   const hell = h => COVER[h.id]?.s ? "hell" : "";
   const ersatz = h => `<span class="zc-e"><small>${esc(h.reihenname)}</small><em>${esc(h.heftnr || h.nr)}</em><b lang="de">${esc(h.titel)}</b></span>`;
@@ -82,7 +83,7 @@
   /* ---------- Cover-Wand (eine Reihe) ---------- */
   function wand() {
     const feld = $(".zp-feld", wurzel); let liste = [];
-    const zuletzt = h => +h.jahr * 1000 + +(h.heftnr ? h.heftnr.split("/")[0] : h.nr);
+    const zuletzt = h => +h.jahr * 1000 + (folge(h) || +h.nr || 0);
     function neu(animiert) {
       liste = passend().sort((a, b) => anzahl(b) - anzahl(a) || zuletzt(b) - zuletzt(a));
       if (liste.length === 1 && !S.offen) S.offen = liste[0].id;
@@ -113,7 +114,7 @@
       const voll = HEFTE_IM_JAHR[r] || 4, hs = D.filter(h => h.reihe === r), erstes = Math.min(...hs.map(h => +h.jahr));
       hs.forEach(h => {
         const g = hs.filter(x => x.jahr === h.jahr).sort((a, b) => +a.nr - +b.nr);
-        const n = h.heftnr ? +h.heftnr.split("/")[0] : g.indexOf(h) + 1 + (+h.jahr === erstes ? Math.max(0, voll - g.length) : 0);
+        const n = folge(h) || g.indexOf(h) + 1 + (+h.jahr === erstes ? Math.max(0, voll - g.length) : 0);
         zeit.set(h, +h.jahr + (n - .5) / Math.max(voll, g.length));
       });
     });
@@ -197,8 +198,8 @@
      und wird höchstens einmal je Bild gezeichnet; so gehen Finger und Ausrollen ohne Bruch ineinander über. */
   function buehneBauen() {
     const feld = $(".zp-feld", wurzel), ordnung = Object.keys(COVER), reihen = Object.keys(KURZ);
-    const rang = new Map(); D.forEach(h => { if (h.heftnr) return; const g = D.filter(x => x.reihe === h.reihe && x.jahr === h.jahr).sort((a, b) => +a.nr - +b.nr), spaet = +h.jahr === Math.min(...D.filter(x => x.reihe === h.reihe).map(x => +x.jahr)) ? Math.max(0, 4 - g.length) : 0; rang.set(h, (g.indexOf(h) + spaet + .5) / Math.max(4, g.length)); });
-    const wann = h => +h.jahr + (h.heftnr ? (+h.heftnr.split("/")[0] - .5) / (HEFTE_IM_JAHR[h.reihe] || 4) : rang.get(h));
+    const rang = new Map(); D.forEach(h => { if (folge(h)) return; const g = D.filter(x => x.reihe === h.reihe && x.jahr === h.jahr).sort((a, b) => +a.nr - +b.nr), spaet = +h.jahr === Math.min(...D.filter(x => x.reihe === h.reihe).map(x => +x.jahr)) ? Math.max(0, 4 - g.length) : 0; rang.set(h, (g.indexOf(h) + spaet + .5) / Math.max(4, g.length)); });
+    const wann = h => +h.jahr + (folge(h) ? (folge(h) - .5) / (HEFTE_IM_JAHR[h.reihe] || 4) : rang.get(h));
     feld.innerHTML = `<div class="zb-b"><div class="zb-w" tabindex="0" role="group" aria-label="Hefte"></div></div><div class="zb-s"></div><div class="zb-i"></div>`;
     const b = $(".zb-b", feld), w = $(".zb-w", feld), str = $(".zb-s", feld), inf = $(".zb-i", feld), rahmen = $(".zp", wurzel);
     rahmen.insertAdjacentHTML("afterbegin", `<i class="zb-f"></i><i class="zb-f"></i>`);

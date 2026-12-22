@@ -39,7 +39,7 @@ LIT = {b["id"]: b for b in json.loads((ROOT / "daten" / "literatur.json").read_t
 def _hefte():
     """Zeitschriftenhefte (gsm-2024-6 …) als Quelle: id → „Grundschulmagazin 6/24“."""
     namen = {"gsm": "Grundschulmagazin", "gm": "Grundschule Mathematik", "gd": "Grundschule Deutsch",
-             "gs": "Grundschule Sachunterricht", "fm": "Fördermagazin Grundschule", "pg": "Praxis Grundschule", "kk": "KreativKlasse", "htw": "HTW Praxis"}
+             "gs": "Grundschule Sachunterricht", "fm": "Fördermagazin Grundschule", "pg": "Praxis Grundschule", "kk": "KreativKlasse", "htw": "HTW Praxis", "gsz": "Die Grundschulzeitschrift", "bp": "bildung+"}
     out = {}
     for f in (ROOT / "zeitschriften").glob("*.md"):
         kopf = f.read_text(encoding="utf-8").split("\n---", 1)[0]
