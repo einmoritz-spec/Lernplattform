@@ -37,3 +37,4 @@ Nach jedem Einbau alle Positionen ansehen (Ausschnitt je Knopf), nicht nur zähl
 Heft-PDF mit `klein.pdf` nach `../lernplattform-material/<heft>/heft.pdf`, in `zeitschriften/<heft>.md` `pdf: material/<heft>/heft.pdf`. Titelseite: Seite 1 als PNG rendern und `bauen.py --bilder <heft>=<png>`.
 Fertig: Grundschulmagazin 4–6/2026 (Material nur 4/2026, dort inkl. Sonderheft Sport; das KI-Plakat 006_M2 ist draußen).
 Fertig: KreativKlasse 1/2024–6/2026 (14 Hefte, 65 Knöpfe, 113 Dateien, rund 410 MB). Draußen: KI-Blätter (Spinnennetz-Geschichte und -Anleitungen, Seifenblasen-Plakat und -Führerschein) und das Fingerstricken-Video (440 MB, zu groß zum Übertragen; die PDF-Anleitungen sind drin).
+Fertig: Mathematik 49–69 „nur Material“ (21 Hefte, 168 Knöpfe, Cover aus dem Friedrich-Shop). Jahr: 49–51 = 2016, dann je 4 Hefte pro Jahr bis 69 = 2021.
