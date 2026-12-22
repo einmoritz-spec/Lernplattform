@@ -24313,6 +24313,145 @@
     }
   },
   {
+    "id": "bietenhard18",
+    "kurz": "Bietenhard u. a.: Körper und Gesundheit",
+    "titel": "Befinden und sich kennen: Glück, Gesundheit, Körper",
+    "autoren": "Bietenhard, S.; Gafner Knopf, A.-M.; Jaun-Holderegger, B.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 22,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Bietenhard, S.",
+        "Gafner Knopf, A.-M.",
+        "Jaun-Holderegger, B."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Kübler, M.",
+          "Kalcsics, K.",
+          "Bietenhard, S.",
+          "Engeli, E."
+        ],
+        "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+        "seiten": "63–84"
+      }
+    }
+  },
+  {
+    "id": "hadenfeldt18",
+    "kurz": "Hadenfeldt u. a.: Stoffe, Energie, Bewegung",
+    "titel": "Stoffe, Energie und Bewegungen beschreiben, untersuchen und nutzen – Schülervorstellungen",
+    "autoren": "Hadenfeldt, J. C.; Neumann, I.; Neumann, K.; Steffensky, M.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 18,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Hadenfeldt, J. C.",
+        "Neumann, I.",
+        "Neumann, K.",
+        "Steffensky, M."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Kübler, M.",
+          "Kalcsics, K.",
+          "Bietenhard, S.",
+          "Engeli, E."
+        ],
+        "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+        "seiten": "103–120"
+      }
+    }
+  },
+  {
+    "id": "moeller18",
+    "kurz": "Möller & Wyssen: Technik verstehen",
+    "titel": "Technische Entwicklungen und Umsetzungen erschließen – und dabei Schülervorstellungen berücksichtigen",
+    "autoren": "Möller, K.; Wyssen, H.-P.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 18,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Möller, K.",
+        "Wyssen, H.-P."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Kübler, M.",
+          "Kalcsics, K.",
+          "Bietenhard, S.",
+          "Engeli, E."
+        ],
+        "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+        "seiten": "157–174"
+      }
+    }
+  },
+  {
+    "id": "gafner18",
+    "kurz": "Gafner Knopf & Wulfmeyer: Wirtschaft und Arbeit",
+    "titel": "Schülerinnen- und Schülervorstellungen zu Wirtschaft, Arbeit, Produktion und Konsum",
+    "autoren": "Gafner Knopf, A.-M.; Wulfmeyer, M.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 20,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Gafner Knopf, A.-M.",
+        "Wulfmeyer, M."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Kübler, M.",
+          "Kalcsics, K.",
+          "Bietenhard, S.",
+          "Engeli, E."
+        ],
+        "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+        "seiten": "175–194"
+      }
+    }
+  },
+  {
     "id": "daengeli18",
     "kurz": "Dängeli & Kalcsics: Politische Vorstellungen",
     "titel": "Politische Vorstellungen von Primarschülerinnen und -schülern zu ausgewählten Lerngegenständen",

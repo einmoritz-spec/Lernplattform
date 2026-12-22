@@ -1148,7 +1148,12 @@ function buchSeite(b, ref) { const z = parseInt(ref, 10) || 1; const n = b.mater
 const buchTeil = (b, ref) => { if (!b.teile) return b; const z = parseInt(ref, 10) || 1; return { ...b, ...(b.teile.find(t => z <= t.bis) || b.teile[b.teile.length - 1]) }; };
 async function buchOeffne(id, ref, el, pdfSeite) {
   /* Heft-Beleg im Thema ([[gsm-2024-1 9]] → data-buch="gsm-2024-1|9"): Heft im Leser auf der gedruckten Seite */
-  if (!buchFinde(id) && Z.hefte?.some(h => h.id === id)) { zsOeffne(id, parseInt(ref, 10) || 1, el); return; }
+  const heft = !buchFinde(id) && Z.hefte?.find(h => h.id === id);
+  if (heft) {
+    const s = parseInt(ref, 10) || 1;
+    if (heft.nur) zsMaterial(id, Math.max(...heft.artikel.map(a => a.seite).filter(x => x <= s)), el); else zsOeffne(id, s, el);
+    return;
+  }
   const [werk, teil] = id.split("#");   // Zettel in einem mehrteiligen Werk: „sle#2“
   const w = buchFinde(werk); if (!w) return;
   if (nurMitCode(w) && !window.Hefte?.frei()) return;
@@ -1219,7 +1224,9 @@ function themaQuellen(t, id, abschnitte, aufgaben, lpRefs) {
   for (const m of texte.matchAll(/data-(?:art|werk)=\\"([a-z]+)[-\\"]/g)) buecher.add(m[1]);
   const e = [];
   for (const b of buecher) { const w = buchFinde(b); if (w) e.push(APA.buch(w)); }
-  for (const a of Z.zsThema[id] || []) if (!a.heft.nur) e.push(APA.artikel(a, a.heft));
+  // Hefte, von denen nur das Begleitmaterial da ist: nur, wenn im Thema daraus belegt
+  const belegt = a => [...texte.matchAll(new RegExp(`data-buch=\\\\"${a.heft.id}\\|(\\d+)`, "g"))].some(m => +m[1] >= a.seite && +m[1] <= a.bis);
+  for (const a of Z.zsThema[id] || []) if (!a.heft.nur || belegt(a)) e.push(APA.artikel(a, a.heft));
   const plaene = new Set();
   for (const r of lpRefs) if (!plaene.has(r.plan)) { plaene.add(r.plan); if (r.plan.apa_hrsg) e.push(APA.lehrplan(r.plan)); }
   return APA.verzeichnis(e);

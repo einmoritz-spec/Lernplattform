@@ -72,7 +72,7 @@ def _hefte():
         for block in re.split(r"^## ", rest, flags=re.M)[1:]:
             zeilen = block.strip().split("\n"); teile = [x.strip() for x in zeilen[0].split("|")]
             them = next((liste(z[7:]) for z in zeilen if z.startswith("themen:")), [])
-            art.append({"titel": teile[0], "seite": int(teile[1]), "themen": them})
+            art.append({"titel": teile[0], "seite": int(teile[1]), "themen": them, "autor": next((z[6:].strip() for z in zeilen if z.startswith("autor:")), "")})
         art.sort(key=lambda a: a["seite"])
         out[pfad.stem] = {"kopf": kopf, "artikel": art}
     return out
@@ -92,7 +92,10 @@ def heft_quelle(m):
     if AKTUELL.get("id") and AKTUELL["id"] not in a["themen"]:
         FEHLER.append(f"{AKTUELL['id']}: [[{hid} {ref}]] – Beitrag „{a['titel'][:40]}“ ist dem Thema nicht zugeordnet (themen:)")
     k = h["kopf"]; reihe = REIHEN.get(k.get("reihe", ""), ("Heft",))[0]
-    tip = f"{reihe} {k.get('heftnr') or k.get('nr', '')} · S. {ref}\n„{a['titel']}“\nöffnet das Heft auf S. {s}"
+    nur = bool(k.get("nur"))      # nur das Begleitmaterial vorhanden: S. = erste Seite des Beitrags, öffnet die Blätter
+    if nur and not a.get("autor"):
+        FEHLER.append(f"{AKTUELL.get('id', '?')}: [[{hid} {ref}]] – „{a['titel'][:40]}“ braucht als Beleg eine Zeile „autor:“ (APA)")
+    tip = f"{reihe} {k.get('heftnr') or k.get('nr', '')} · S. {ref}\n„{a['titel']}“\n" + ("öffnet das Material zum Beitrag" if nur else f"öffnet das Heft auf S. {s}")
     return f'<a class="quelle" href="#" data-buch="{hid}|{s}" data-tip="{html.escape(tip)}">S. {ref}</a>'
 
 

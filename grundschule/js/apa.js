@@ -110,7 +110,7 @@
   /* Zeitschriftenbeitrag (Heft aus zeitschriften.json) */
   function artikel(a, h) {
     const ps = personen(a.autor);
-    const t = punkt(titel(a.titel, a.ut));
+    const t = punkt(titel(a.titel, a.ut) + (h.nur ? " [Begleitmaterial]" : ""));
     const nr = h.heftnr ? String(h.heftnr).split("/")[0] : h.nr;   // „4/21“ → 4
     const s = a.druck ? seiten(a.druck) : (a.bis && a.bis > a.seite ? `${a.seite}–${a.bis}` : String(a.seite));
     const quelle = [kursiv(h.reihenname), { html: `, <span class="apa-nw">(${esc(nr)}), ${esc(s)}.</span>`, text: `, (${nr}), ${s}.` }];
