@@ -24376,5 +24376,112 @@
       "url": "https://doc.arcgis.com/de/allsource/1.3/production/north-arrows.htm"
     },
     "web": true
+  },
+  {
+    "id": "dlrsalz",
+    "kurz": "DLR: Salzgehalt von Wasser",
+    "titel": "Der Salzgehalt von Wasser. Lernmodul Auftrieb",
+    "autoren": "",
+    "verlag": "DLR",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dlr.de/de/next/schule-und-ausbildung/lernmodule/auftrieb/die-sache-mit-der-dichte/der-salzgehalt-von-wasser",
+    "apa": {
+      "org": "DLR",
+      "url": "https://www.dlr.de/de/next/schule-und-ausbildung/lernmodule/auftrieb/die-sache-mit-der-dichte/der-salzgehalt-von-wasser",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "rpbwei",
+    "kurz": "Regierungspräsidien BW: Eiertest",
+    "titel": "Eiertest",
+    "autoren": "",
+    "verlag": "Regierungspräsidien Baden-Württemberg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://rp.baden-wuerttemberg.de/themen/lebensmittel/seiten/eiertest/",
+    "apa": {
+      "org": "Regierungspräsidien Baden-Württemberg",
+      "url": "https://rp.baden-wuerttemberg.de/themen/lebensmittel/seiten/eiertest/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "schieente",
+    "kurz": "Schie: Ente und Riesenseerose",
+    "titel": "Biologische Grundlagen zur Ente und der Riesenseerose",
+    "autoren": "",
+    "verlag": "Pädagogische Hochschule Weingarten",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.ph-weingarten.de/media/9470/download/Biologische%20Grundlagen%20zur%20Ente%20und%20der%20Riesenseerose.pdf",
+    "apa": {
+      "org": "Pädagogische Hochschule Weingarten",
+      "url": "https://www.ph-weingarten.de/media/9470/download/Biologische%20Grundlagen%20zur%20Ente%20und%20der%20Riesenseerose.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dlrgbade",
+    "kurz": "DLRG: Baderegeln",
+    "titel": "Baderegeln",
+    "autoren": "",
+    "verlag": "Deutsche Lebens-Rettungs-Gesellschaft",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://zeitz.dlrg.de/fileadmin/groups/20040020/Flyer/DLRG_Flyer_Baderegeln.pdf",
+    "apa": {
+      "org": "Deutsche Lebens-Rettungs-Gesellschaft",
+      "url": "https://zeitz.dlrg.de/fileadmin/groups/20040020/Flyer/DLRG_Flyer_Baderegeln.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "niemzs03",
+    "kurz": "Niemz & Sonderegger 2003: Rohdichte von Holz",
+    "titel": "Untersuchungen zur Korrelation ausgewählter Holzeigenschaften untereinander und mit der Rohdichte unter Verwendung von 103 Holzarten",
+    "autoren": "Niemz, P.; Sonderegger, W.",
+    "verlag": "Schweizerische Zeitschrift für Forstwesen",
+    "jahr": "2003",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://meridian.allenpress.com/szf/article-pdf/154/12/489/1964928/szf_2003_0489.pdf",
+    "apa": {
+      "url": "https://meridian.allenpress.com/szf/article-pdf/154/12/489/1964928/szf_2003_0489.pdf",
+      "autoren": [
+        "Niemz, P.",
+        "Sonderegger, W."
+      ],
+      "zs": {
+        "name": "Schweizerische Zeitschrift für Forstwesen",
+        "heft": "12",
+        "seiten": "489–493"
+      }
+    },
+    "web": true
   }
 ]

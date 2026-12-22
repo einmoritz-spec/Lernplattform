@@ -75,6 +75,8 @@ const DENK = {
   dose: { frage: "Woher kommen die Tropfen an der kalten Dose?", a: ["Die Dose ist nicht dicht.", "Das Wasser kommt oben aus der Öffnung.", "Das Wasser kommt aus der Luft.", "Das Wasser kommt aus den Wolken."], r: 2 },
   pfuetze: { frage: "Wo ist die Pfütze hin?", a: ["Das Wasser ist einfach weg.", "Der Boden hat alles aufgesaugt.", "Die Sonne hat es getrunken.", "Ein Teil ist jetzt unsichtbar in der Luft."], r: 3 },
   regen: { frage: "Wann regnet es?", a: ["Wenn eine Wolke aufplatzt.", "Wenn zwei Wolken zusammenstoßen.", "Wenn die Tropfen in der Wolke zu schwer zum Schweben werden.", "Wenn die Wolke schwarz ist."], r: 2 },
+  /* Schiff: Vorstellungen nach Möller und Wyssen 2017 (S. 35); in halber Breite nur vier Aussagen (kurz) */
+  schiff: { frage: "Warum schwimmt ein großes Schiff aus Eisen?", a: ["Der Motor hält es oben.", "Es ist vorne spitz.", "Der Kapitän lenkt es gut.", "Es ist Luft darin.", "Es drückt viel Wasser weg.", "Es ist so groß."], r: 4, kurz: [0, 1, 3, 4] },
 };
 const ICH = "Ich denke:", WEIL = "weil";
 const kopf = (x, y, i) => kr(x, y, 4.6, { d: .55, fill: "#fff" }) + kr(x - 1.6, y - .6, .45, { fill: G }) + kr(x + 1.6, y - .6, .45, { fill: G }) + pf(`M${r2(x-1.6)} ${r2(y+1.7)} q1.6 1.4 3.2 0`) +
@@ -90,19 +92,19 @@ const dbListe = d => d.thema === "eigene"
   : DENK[d.thema] || DENK.wind;
 const DB_ANW = "Lest, was die Kinder sagen. Was denkst du?";
 baustein("denkblasen", {
-  name: "Was denkt ihr?", kat: "sache", versteckt: true, ohneBeispiel: true, such: "concept cartoon sprechblasen vorstellungen meinungen vermuten diskutieren wind luft strohhalm glas wasser dose pfütze regen wolke verdunsten",
+  name: "Was denkt ihr?", kat: "sache", versteckt: true, ohneBeispiel: true, such: "concept cartoon sprechblasen vorstellungen meinungen vermuten diskutieren wind luft strohhalm glas wasser dose pfütze regen wolke verdunsten schiff schwimmen",
   ic: "M4 5h16v10H10l-4 4v-4H4zM8 10h.01M12 10h.01M16 10h.01",
   neu: () => ({ anw: DB_ANW, sym: ["sprechen", "schreiben"], thema: "wind", frage: "Warum fliegt der Drachen?", aussagen: "Der Wind trägt ihn.\nDie Schnur hält ihn oben.\nEr ist leichter als Luft.\nDie Sonne zieht ihn hoch.", richtig: 1, zeilen: true }),
   anw: DB_ANW,
   f: [
-    { t: "wahl", k: "thema", l: "Frage", o: [["wind", "Wind"], ["glas", "Leeres Glas"], ["halm", "Strohhalm"], ["dose", "Kalte Dose"], ["pfuetze", "Pfütze"], ["regen", "Regen"], ["eigene", "Eigene"]], std: "wind" },
+    { t: "wahl", k: "thema", l: "Frage", o: [["wind", "Wind"], ["glas", "Leeres Glas"], ["halm", "Strohhalm"], ["dose", "Kalte Dose"], ["pfuetze", "Pfütze"], ["regen", "Regen"], ["schiff", "Schiff"], ["eigene", "Eigene"]], std: "wind" },
     { t: "text", k: "frage", l: "Eigene Frage", wenn: d => d.thema === "eigene" },
     { t: "lang", k: "aussagen", l: "Je Zeile eine Aussage (höchstens sechs)", zeilen: 6, wenn: d => d.thema === "eigene" },
     { t: "zahl", k: "richtig", l: "Richtige Aussage in der Lösung (0 = keine)", min: 0, max: 6, wenn: d => d.thema === "eigene" },
     { t: "an", k: "zeilen", l: "Zeilen zum Antworten", standard: true },
   ],
   render(d, c) {
-    const D = dbListe(d), halb = c.w < 120, knapp = halb && !!AB.blattSprache(c), br = [];   // halbe Breite mit Lesehilfe: enger, damit nichts unten abgeschnitten wird
+    const D0 = dbListe(d), halb = c.w < 120, D = halb && D0.kurz ? { frage: D0.frage, a: D0.kurz.map(i => D0.a[i]), r: D0.kurz.indexOf(D0.r) } : D0, knapp = halb && !!AB.blattSprache(c), br = [];   // halbe Breite mit Lesehilfe: enger, damit nichts unten abgeschnitten wird
     const q = satzT(c, D.frage, 4, 3.5, c.w - 8, { size: c.size * 1.2, align: "mitte" });
     const qh = Math.max(15, q.h + 7);
     let s = re(.3, .3, c.w - .6, qh, { rx: 4, d: .7 }) + q.svg, y = qh + 7; br.push(y - 3);

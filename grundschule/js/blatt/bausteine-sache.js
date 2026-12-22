@@ -16,7 +16,7 @@ const chip = (x, y, t, f, o) => { const w = txtBreite(t, o) + 5; return { svg: S
 const VERSUCHE = {
   schwimmen: { name: "Schwimmen und Sinken", frage: "Welche Dinge schwimmen, welche sinken?", material: ["Wanne mit Wasser", "Korken", "Löffel aus Metall", "Knete", "Glasmurmel", "Holzklotz", "Apfel", "Stein"],
     spalten: ["schwimmt", "sinkt"], dinge: [["Korken", 0], ["Löffel aus Metall", 1], ["Knete als Kugel", 1], ["Knete als Boot", 0], ["Glasmurmel", 1], ["Holzklotz", 0], ["Apfel", 0], ["Stein", 1]],
-    woerter: ["schwimmen", "sinken", "schwer", "leicht", "Material", "Form", "Holz", "Metall"], ergebnis: "Ob etwas schwimmt, hängt vom Material und von der Form ab. Knete sinkt als Kugel, als Boot schwimmt sie." },
+    woerter: ["schwimmen", "sinken", "schwer", "leicht", "Material", "Form", "Holz", "Metall"], ergebnis: "Bei vollen Dingen zählt das Material. Knete sinkt als Kugel, als Boot schwimmt sie." },
   magnet: { name: "Was zieht ein Magnet an?", frage: "Welche Dinge zieht ein Magnet an?", material: ["Magnet", "Büroklammer", "Nagel aus Eisen", "Alufolie", "Holzstück", "Plastiklöffel", "Papier", "Kupferdraht", "Glasmurmel"],
     spalten: ["wird angezogen", "nicht"], dinge: [["Büroklammer", 0], ["Nagel aus Eisen", 0], ["Alufolie", 1], ["Holzstück", 1], ["Plastiklöffel", 1], ["Papier", 1], ["Kupferdraht", 1], ["Glasmurmel", 1]],
     woerter: ["Magnet", "anziehen", "Eisen", "Metall", "Kraft", "Pol"], ergebnis: "Ein Magnet zieht Dinge aus Eisen an. Nicht jedes Metall wird angezogen: Aluminium und Kupfer zum Beispiel nicht." },
