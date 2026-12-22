@@ -11,6 +11,8 @@ const T = (t, o, c) => AB.satzSprache ? AB.satzSprache(t, o, c) : satz(t, o);
 const SW = "#111", TRENN = "#b9bec3", L = FARBE.loes;
 const st = id => ALLE().find(s => s.id === id);
 const liste = d => { const l = (d.karten || []).filter(st).sort((a, b) => st(a).nr - st(b).nr); return l.length ? l : [ALLE()[0].id]; };
+/* Stationen ohne Bild je Versuch gibt es nur mit großem Bild */
+const mitHilfen = s => s.versuche.every(v => v.bild);
 /* Bild einer Station: Zeichnung mit eigenen Maßen { b, h, svg } auf die Breite w */
 const bild = (B, x, y, w) => `<g transform="translate(${r2(x)} ${r2(y)}) scale(${Math.round(w / B.b * 1e4) / 1e4})">${B.svg}</g>`;
 const sym = (pfade, x, y, g, d = 2.1) => `<g transform="translate(${r2(x)} ${r2(y)}) scale(${Math.round(g / 24 * 1e4) / 1e4})" fill="none" stroke="${SW}" stroke-width="${d}" stroke-linecap="round" stroke-linejoin="round">${pfade}</g>`;
@@ -26,7 +28,7 @@ AB.festeTexte = [...(AB.festeTexte || []), "Ihr braucht:", "Du brauchst:", ...Ob
 /* Karte in gedachter Größe B × H (mm, Hochformat); die Schrift wird so groß, wie es passt */
 const B = 194;
 function karte(d, c, s, nr, H, klein) {
-  const fam = d.schrift === "blatt" ? c.fam : "Andika", hilfen = d.ansicht !== "gross", rand = 11, iw = B - 2 * rand;
+  const fam = d.schrift === "blatt" ? c.fam : "Andika", hilfen = d.ansicht !== "gross" && mitHilfen(s), rand = 11, iw = B - 2 * rand;
   /* Rahmen mit Reitern */
   let kopf = S.rect(.5, 6, B - 1, H - 6.5, { farbe: SW, d: .75, rx: 7 });
   const o0 = { fam, ohneHilfe: true }, nrT = String(nr), wS = txtBreite("Station", { ...o0, size: 18, b: true }), wN = txtBreite(nrT, { ...o0, size: 40, b: true }), wR = wS + wN + 16;
@@ -79,7 +81,7 @@ baustein("stationen", {
   neu: () => ({ anw: "", karten: [ALLE()[0].id], ansicht: "hilfen", groesse: "ganz", fuellen: true, extra: false, nr: 1, schrift: "andika", quelle: true }),
   f: [
     { t: "eigen", k: "karten", l: "Stationen", wenn: () => ALLE().length > 1, html: d => { const an = new Set(liste(d)); return `<div class="ab-seg mehr raster" style="--sp:1" data-mehrliste="karten">${ALLE().map(s => `<button data-v="${s.id}" class="${an.has(s.id) ? "an" : ""}">${s.name}</button>`).join("")}</div>`; } },
-    { t: "wahl", k: "ansicht", l: "Fassung", o: [["hilfen", "Bildhilfen"], ["gross", "Großes Bild"]] },
+    { t: "wahl", k: "ansicht", l: "Fassung", o: [["hilfen", "Bildhilfen"], ["gross", "Großes Bild"]], wenn: d => liste(d).some(id => mitHilfen(st(id))) },
     { t: "wahl", k: "groesse", l: "Größe", o: [["ganz", "Ganze Seite"], ["halb", "Halbe Seite"]], gen: true },
     { t: "an", k: "fuellen", l: "Seite mit Kopien füllen", standard: true, wenn: d => d.groesse === "halb" },
     /* Versuche mit extra: true sind Zusatzversuche und nur auf Wunsch dabei */
