@@ -21,7 +21,7 @@ const SYM = {
   tausch: '<path d="M7 10h14l-4 -4M17 14h-14l4 4"/>',
 };
 const SOZ = { allein: "allein", partner: "zu zweit" };
-AB.festeTexte = [...(AB.festeTexte || []), "Ihr braucht:", "Du brauchst:", ...Object.values(SOZ), ...ALLE().flatMap(s => [s.name, s.braucht, s.ende, ...s.versuche.flatMap(v => [...v.tun, v.frage, v.zusatz])]).filter(Boolean).map(t => t.replace(/\*\*/g, ""))];
+AB.festeTexte = [...(AB.festeTexte || []), "Ihr braucht:", "Du brauchst:", ...Object.values(SOZ), ...ALLE().flatMap(s => [s.name, s.braucht, s.brauchtExtra, s.ende, ...s.versuche.flatMap(v => [...v.tun, v.frage, v.zusatz])]).filter(Boolean).map(t => t.replace(/\*\*/g, ""))];
 
 /* Karte in gedachter Größe B × H (mm, Hochformat); die Schrift wird so groß, wie es passt */
 const B = 194;
@@ -40,7 +40,7 @@ function karte(d, c, s, nr, H, klein) {
     const e = fs * PT, o = { fam, size: fs, farbe: SW, lh: 1.4 };
     let y = yT, svg = "";
     if (!hilfen && s.bild) { const bw = klein ? 66 : 76, bh = bw * s.bild.h / s.bild.b; y += 2.5; svg += bild(s.bild, (B - bw) / 2, y, bw); y += bh + 1; }
-    const m = T(`**${s.sozial === "allein" ? "Du brauchst:" : "Ihr braucht:"}** ${s.braucht}`, { ...o, w: iw, x0: rand, y0: y + 1.5, align: "mitte" }, c); svg += m.svg; y += m.h + 4.5;
+    const m = T(`**${s.sozial === "allein" ? "Du brauchst:" : "Ihr braucht:"}** ${d.extra && s.brauchtExtra || s.braucht}`, { ...o, w: iw, x0: rand, y0: y + 1.5, align: "mitte" }, c); svg += m.svg; y += m.h + 4.5;
     const unten = H - fuss - 3, r = 5, xT = rand + 2 * r + 5, fw = 77;
     /* Versuche: erst messen, dann den freien Platz gleichmäßig verteilen */
     const block = (texte, w, op) => { let yy = 0, sv = ""; texte.forEach((t, i) => { if (i) yy += e * .3; const q = T(t, { ...o, ...op, w, x0: 0, y0: yy }, c); sv += q.svg; yy += q.h; }); return { svg: sv, h: yy }; };

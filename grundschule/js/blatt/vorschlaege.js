@@ -115,7 +115,7 @@ const SPEZIAL = {
   "sachunterricht/schwimmen-sinken": [["forscherbogen", { versuch: "schwimmen" }]],
   "sachunterricht/magnetismus": [["forscherbogen", { versuch: "magnet" }]],
   "sachunterricht/luft": [["forscherbogen", { versuch: "luft" }]],
-  "sachunterricht/schall": [["stationen", { karten: ["schall-handtrommel"], nr: 1 }, "Die Handtrommel"], ["stationen", { karten: ["schall-lineal"], nr: 2 }, "Das Lineal"], ["ohrbild", {}], ["schallweg", { n: 7 }], ["wasschwingt", { modus: "verbinden" }, "Verbinden"], ["wasschwingt", { modus: "tabelle", n: 8 }, "Ankreuzen"], ["gewitter", { modus: "km" }, "Kilometer ausrechnen"], ["gewitter", { modus: "beides" }, "Tabelle ergänzen"]],
+  "sachunterricht/schall": [["stationen", { karten: ["schall-handtrommel"], nr: 1 }, "Die Handtrommel"], ["stationen", { karten: ["schall-lineal"], nr: 2 }, "Das Lineal"], ["stationen", { karten: ["schall-gummigitarre"], nr: 3 }, "Die Gummigitarre"], ["ohrbild", {}], ["schallweg", { n: 7 }], ["wasschwingt", { modus: "verbinden" }, "Verbinden"], ["wasschwingt", { modus: "tabelle", n: 8 }, "Ankreuzen"], ["gewitter", { modus: "km" }, "Kilometer ausrechnen"], ["gewitter", { modus: "beides" }, "Tabelle ergänzen"]],
   "sachunterricht/stoffe": [["forscherbogen", { versuch: "loesen" }]],
   "sachunterricht/pflanzen-wachstum": [["forscherbogen", { versuch: "keimen" }], ["steckbrief", { art: "pflanze" }]],
   "sachunterricht/fruehblueher": [["steckbrief", { art: "pflanze" }]], "sachunterricht/nutzpflanzen": [["steckbrief", { art: "pflanze" }]],
