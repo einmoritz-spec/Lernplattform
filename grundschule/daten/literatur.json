@@ -23696,5 +23696,197 @@
       "url": "https://www.bpb.de/themen/holocaust/erinnerungsorte/503174/stolpersteine/"
     },
     "web": true
+  },
+  {
+    "id": "valt97",
+    "kurz": "Valtin: Stufen",
+    "titel": "Stufen des Lesen- und Schreibenlernens. Schriftspracherwerb als Entwicklungsprozeß",
+    "autoren": "Valtin, R.",
+    "verlag": "Beltz",
+    "jahr": "1997",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 13,
+    "versatz": -75,
+    "drive": "",
+    "pdf": "buecher/valtin-1997-stufen-des-lesen-und-schreibenlernens-s-76-88.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Valtin, R."
+      ],
+      "verlag": "Beltz",
+      "in": {
+        "hrsg": [
+          "Haarmann, D."
+        ],
+        "titel": "Handbuch Grundschule",
+        "seiten": "76–88"
+      }
+    }
+  },
+  {
+    "id": "scheer17",
+    "kurz": "Scheerer-Neumann: Stufenmodelle",
+    "titel": "Anmerkungen zu Stufenmodellen des Schriftspracherwerbs",
+    "autoren": "Scheerer-Neumann, G.",
+    "verlag": "Stauffenburg",
+    "jahr": "2017",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 13,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/scheerer-neumann-2017-anmerkungen-zu-stufenmodellen-des-schriftsprache.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Scheerer-Neumann, G."
+      ],
+      "verlag": "Stauffenburg",
+      "in": {
+        "hrsg": [
+          "Siekmann, K.",
+          "Corvacho del Toro, I.",
+          "Hoffmann-Erz, R."
+        ],
+        "titel": "Schriftsprachliche Kompetenzen in Theorie und Praxis. Festschrift für Günther Thomé",
+        "seiten": "73–85"
+      }
+    },
+    "seitenkarte": {
+      "72": 1,
+      "73": 1,
+      "74": 2,
+      "75": 2,
+      "76": 3,
+      "77": 3,
+      "78": 4,
+      "79": 4,
+      "80": 5,
+      "81": 5,
+      "82": 6,
+      "83": 6,
+      "84": 7,
+      "85": 7
+    }
+  },
+  {
+    "id": "schnitzler13",
+    "kurz": "Schnitzler: Phonologische Bewusstheit",
+    "titel": "Phonologische Bewusstheit und Schriftspracherwerb am Schulanfang und in der Schuleingangsphase",
+    "autoren": "Schnitzler, C. D.",
+    "verlag": "Urban & Fischer",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 22,
+    "versatz": -1,
+    "drive": "",
+    "pdf": "buecher/schnitzler-2013-phonologische-bewusstheit-und-schriftspracherwerb-kap-.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Schnitzler, C. D."
+      ],
+      "verlag": "Urban & Fischer",
+      "in": {
+        "hrsg": [
+          "Ringmann, S.",
+          "Siegmüller, J."
+        ],
+        "titel": "Handbuch Spracherwerb und Sprachentwicklungsstörungen. Schuleingangsphase",
+        "seiten": "3–24"
+      }
+    }
+  },
+  {
+    "id": "kuespert",
+    "kurz": "Küspert & Schneider: Hören, lauschen, lernen",
+    "titel": "Hören, lauschen, lernen. Sprachspiele für Kinder im Vorschulalter. Würzburger Trainingsprogramm zur Vorbereitung auf den Erwerb der Schriftsprache",
+    "autoren": "Küspert, P.; Schneider, W.",
+    "verlag": "Vandenhoeck & Ruprecht",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 57,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/phonologische-bewusstheit-sprachspiele-hoeren-lauschen-lernen-vorschul.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Küspert, P.",
+        "Schneider, W."
+      ],
+      "verlag": "Vandenhoeck & Ruprecht",
+      "ohneJahr": true
+    },
+    "seitenkarte": {
+      "21": 20,
+      "22": 21,
+      "23": 22,
+      "24": 23,
+      "25": 24,
+      "26": 25,
+      "27": 26,
+      "28": 27,
+      "29": 28,
+      "30": 29,
+      "32": 30,
+      "33": 31,
+      "34": 32,
+      "35": 33,
+      "36": 34,
+      "37": 35,
+      "38": 36,
+      "39": 37,
+      "40": 38,
+      "41": 39,
+      "42": 40,
+      "43": 41,
+      "44": 42,
+      "45": 43,
+      "46": 44,
+      "47": 45,
+      "48": 46,
+      "49": 47,
+      "50": 48,
+      "51": 49,
+      "52": 50,
+      "53": 51,
+      "54": 52,
+      "55": 53,
+      "56": 54,
+      "57": 55
+    }
+  },
+  {
+    "id": "forster",
+    "kurz": "Forster & Martschinke: Hexe Susi",
+    "titel": "Leichter lesen und schreiben lernen mit der Hexe Susi. Übungen und Spiele zur Förderung der phonologischen Bewusstheit (Band 2)",
+    "autoren": "Forster, M.; Martschinke, S.",
+    "verlag": "Auer",
+    "jahr": "",
+    "isbn": "978-3-403-33483-5",
+    "fach": "deutsch",
+    "seiten": 151,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "buecher/phonologische-bewusstheit-uebungen-und-spiele-mit-der-hexe-susi-band-2.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Forster, M.",
+        "Martschinke, S."
+      ],
+      "verlag": "Auer",
+      "ohneJahr": true
+    }
   }
 ]

@@ -1554,7 +1554,7 @@ const UNTER = {
   ],
   deutsch: [
     ["Sprechen und Zuhören", []],
-    ["Lesen und Schreiben lernen", ["silbenraetsel", "anlaut", "silben", "reime", "buchstabensalat"]],
+    ["Lesen und Schreiben lernen", ["lautelegen", "lautwo", "zauberwort", "silbenraetsel", "anlaut", "silben", "reime", "buchstabensalat"]],
     ["Texte schreiben", ["umschreiben", "schreibplan", "bildergeschichte", "comic"]],
     ["Rechtschreiben", ["woerterschlange", "umrisse", "rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
     ["Lesen", ["geheimschrift", "lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],

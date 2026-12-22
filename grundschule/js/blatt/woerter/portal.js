@@ -1,6 +1,28 @@
 /* Wortschatz: Fachwörter zu den Themen des Portals (für Kreuzworträtsel, Suchsel usw.)
    Je Thema „p-<Themen-ID>“; Hinweise kindgerecht, das Wort selbst kommt im Hinweis nicht vor. */
 AB.wortThemen("Deutsch – Fachwörter", [
+{ id: "p-anlaute", name: "Laute und Buchstaben", w: `
+Laut = das hörst du, wenn jemand spricht
+Buchstabe = den schreibst du, zum Beispiel ein M
+Anlaut = steht ganz vorne im Wort
+Silbe = ein Stück vom Wort beim Klatschen
+Vokal = zum Beispiel a, e oder i
+Reim = klingt am Ende gleich
+Alphabet = alle Buchstaben der Reihe nach
+Wort = daraus besteht ein Satz
+Ohr = damit hörst du genau hin
+Mund = damit sprichst du` },
+{ id: "p-lesen-lernen", name: "Lesen lernen", w: `
+Buch = hat viele Seiten
+Seite = die blätterst du um
+Wort = steht zwischen zwei Lücken
+Satz = endet oft mit einem Punkt
+Punkt = steht am Ende und ist ganz klein
+Text = mehrere Sätze hintereinander
+Geschichte = hat Anfang und Ende
+Bild = zeigt, wovon erzählt wird
+Zeile = darin stehen Wörter nebeneinander
+Silbe = ein Teil von einem Wort` },
 { id: "p-adjektive", name: "Adjektive", w: `
 Adjektiv = Wiewort, sagt, wie etwas ist
 groß = Gegenteil von klein

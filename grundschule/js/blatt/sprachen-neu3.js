@@ -215,3 +215,13 @@ Zeichnet auch Straßen und Wege.|Draw streets and paths too.|Намалюйте 
 Erfindet eine Legende.|Make up a map key.|Придумайте легенду.|ابتكروا مفتاحًا للخريطة.|Bir lejant oluşturun.|Придумайте легенду.|یک راهنمای نقشه بسازید.|Wymyślcie legendę.|Inventați o legendă.|د نقشې لارښود جوړ کړئ.|کلیلێکی نەخشە دابنێن.|Kilîta nexşeyê çêbikin.|نقشے کی علامتیں بنائیں۔
 Beispiel|Example|Приклад|مثال|Örnek|Пример|نمونه|Przykład|Exemplu|بېلګه|نموونە|Mînak|مثال
 `;
+/* Anfangsunterricht (bausteine-laute.js) */
+AB.UEB_NEU += `
+Sprich langsam.|Speak slowly.|Говори повільно.|تكلّم ببطء.|Yavaşça söyle.|Говори медленно.|آهسته بگو.|Mów powoli.|Vorbește rar.|ورو ووایه.|بە هێواشی بیڵێ.|Hêdî bibêje.|آہستہ بولو۔
+Lege für jeden Laut einen Stein.|Put down a counter for every sound.|Поклади камінчик для кожного звука.|ضع حجرًا لكل صوت.|Her ses için bir taş koy.|Положи камешек на каждый звук.|برای هر صدا یک سنگ بگذار.|Połóż kamyk na każdą głoskę.|Pune câte o piatră pentru fiecare sunet.|د هر غږ لپاره یوه ډبره کېږده.|بۆ هەر دەنگێک بەردێک دابنێ.|Ji bo her dengekî kevirekî deyne.|ہر آواز کے لیے ایک پتھر رکھو۔
+Schreibe dann die Buchstaben.|Then write the letters.|Потім напиши букви.|ثم اكتب الحروف.|Sonra harfleri yaz.|Потом напиши буквы.|سپس حرف‌ها را بنویس.|Potem napisz litery.|Apoi scrie literele.|بیا توري ولیکه.|پاشان پیتەکان بنووسە.|Paşê tîpan binivîse.|پھر حروف لکھو۔
+Wo hörst du den Laut?|Where do you hear the sound?|Де ти чуєш цей звук?|أين تسمع الصوت؟|Sesi nerede duyuyorsun?|Где ты слышишь этот звук?|صدا را کجا می‌شنوی؟|Gdzie słyszysz tę głoskę?|Unde auzi sunetul?|غږ چیرته اورې؟|لە کوێ دەنگەکە دەبیستیت؟|Tu deng li ku dibihîzî?|تم آواز کہاں سنتے ہو؟
+Kreuze den Wagen an.|Put a cross on the carriage.|Постав хрестик на вагоні.|ضع علامة على العربة.|Vagonu işaretle.|Отметь вагон крестиком.|روی واگن ضربدر بزن.|Zaznacz wagon krzyżykiem.|Bifează vagonul.|په واګون نښه ولګوه.|نیشانە لەسەر فارگۆنەکە بکە.|Li ser vagonê xaçekê deyne.|ڈبے پر نشان لگاؤ۔
+Zaubere ein neues Wort.|Magic up a new word.|Начаклуй нове слово.|اصنع بالسحر كلمة جديدة.|Sihirle yeni bir kelime yap.|Наколдуй новое слово.|با جادو یک کلمهٔ تازه بساز.|Wyczaruj nowe słowo.|Creează prin magie un cuvânt nou.|په جادو یو نوی لفظ جوړ کړه.|بە جادوو وشەیەکی نوێ دروست بکە.|Bi sêrbaziyê peyveke nû çêke.|جادو سے ایک نیا لفظ بناؤ۔
+Schreibe es auf.|Write it down.|Запиши його.|اكتبها.|Onu yaz.|Запиши его.|آن را بنویس.|Zapisz je.|Scrie-l.|ویې لیکه.|بینووسە.|Wê binivîse.|اسے لکھو۔
+`;
