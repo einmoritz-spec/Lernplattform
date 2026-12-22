@@ -1289,6 +1289,7 @@ html:has(.th-reiter){scroll-padding-top:calc(var(--kopf) + var(--unter) + var(--
 .si-b.breit .si-rand{float:right;clear:right;width:min(46%,560px);margin:4px 0 14px 34px}
 .si-b.breit table.si-rand{width:min(46%,560px)}
 .si-b.breit figure.si-rand img{max-width:100%;height:auto}
+.si-b figure.bild:not(.gross):has(>img[src$=".webp"]){max-width:720px}
 .si-b.breit ul.si-zweier{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
 
 /* Typische Fehler als Karten */
