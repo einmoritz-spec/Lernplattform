@@ -56,7 +56,7 @@
   const klappe = h => `<div class="zk zi ${hell(h)}" data-klappe="${h.id}" style="${farbe(h)}"><div>${verzeichnis(h)}</div>${cover(h, { gross: true })}</div>`;
   const leer = () => `<p class="zp-leer">Nichts gefunden</p>`;
 
-  const werkzeug = () => `<div class="zp-werk"><label class="zp-such">${LUPE}<input type="text" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="Thema oder Beitrag" aria-label="Thema oder Beitrag" value="${esc(S.q)}"><button class="zp-weg" aria-label="Suche leeren" ${S.q ? "" : "hidden"}>${KREUZ}</button></label>
+  const werkzeug = () => `<div class="zp-werk"><label class="zp-such">${LUPE}<input type="text" enterkeyhint="search" autocomplete="off" spellcheck="false" aria-label="Thema oder Beitrag" value="${esc(S.q)}"><button class="zp-weg" aria-label="Suche leeren" ${S.q ? "" : "hidden"}>${KREUZ}</button></label>
     <div class="zp-kl" role="group" aria-label="Klasse"><span>Kl.</span>${[1, 2, 3, 4].map(k => `<button data-zkl="${k}" class="${S.kl === k ? "an" : ""}" aria-pressed="${S.kl === k}" aria-label="Klasse ${k}">${k}</button>`).join("")}</div><span class="zp-n" aria-live="polite"></span></div>`;
   function zaehlen() {
     const n = $(".zp-n", wurzel), l = passend(); if (!n) return;
