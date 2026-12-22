@@ -87,6 +87,12 @@ AB.quelle({ id: "kintsch", cover: "Schall – was ist das?", fach: "sachunterric
   typen: ["schallweg", "wasschwingt", "gewitter", ...["ohrbild", "stationen"].filter(t => AB.B[t])],
   kapitel: { schallweg: "Wie wir hören · S. 15–16", wasschwingt: "Wie entstehen Töne? · S. 12", gewitter: "Braucht Schall Zeit? · S. 16–17", ohrbild: "Das menschliche Ohr · S. 15", stationen: "Stationskarten · S. 166–181" } });
 
+AB.quelle({ id: "taenzer14", cover: "Zeit", fach: "sachunterricht", farbe: "#8a5a2b", kurz: "Unterrichtsvorschläge zum Inhaltsbereich „Zeit“", titel: "Sachunterricht vielperspektivisch planen. Unterrichtsvorschläge zum Inhaltsbereich „Zeit“",
+  autoren: "Sandra Tänzer, Claudia Schomaker, Eva Heran-Dörr (Hrsg.)", verlag: "Klinkhardt", jahr: "2014",
+  text: "Planungsbuch zum Thema Zeit. Daraus stammen die Bausteine unter Sachunterricht → Zeit erleben und messen; die Zeichnungen sind eigene.",
+  typen: ["zeitschaetzen", "meintag", "uhrerfinden"], bildsaetze: ["uhren"],
+  kapitel: { zeitschaetzen: "Messgeräte der Zeit · S. 151, 154", meintag: "Umgang mit Zeit · S. 62, 97, 102", uhrerfinden: "Messgeräte der Zeit · S. 152–156", uhren: "Messgeräte der Zeit · S. 139–144" } });
+
 AB.quelle({ id: "khm", bild: "bilder/buecher/khm.webp", cover: "Märchen, Fabeln & Sagen", fach: "deutsch", farbe: "#6b4a9a", kurz: "Lernwerkstatt Märchen, Fabeln & Sagen (Kohl)", titel: "Lernwerkstatt Märchen, Fabeln & Sagen",
   autoren: "Frank Heitmann", verlag: "Kohl-Verlag", jahr: "2008", pdf: "literatur/deutsch/khm.pdf",
   text: "Aus dem Rate- und Paarungsspiel „Wer wird Märchen(rätsel)könig?“ stammt der Baustein „Märchenrätsel“: 36 Inhaltskarten mit den passenden Titelkarten (Anfangsbuchstaben, ganzer Titel oder beides) als Ausschneidebogen – Texte wörtlich, Druckfehler der Vorlage berichtigt. Außerdem die Fabel „Der Löwe und die Maus“ als Vorlage im Baustein „Geschichte ordnen“ (S. 33).",

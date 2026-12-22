@@ -23559,5 +23559,67 @@
         "seiten": "86–98"
       }
     }
+  },
+  {
+    "id": "metaskal",
+    "kurz": "METAS: Schaltjahre",
+    "titel": "Schaltjahre – der gregorianische Kalender",
+    "autoren": "",
+    "verlag": "Eidgenössisches Institut für Metrologie METAS",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bj.admin.ch/dam/metas/de/data/fachbereiche/zeit_und_frequenz/gregorianischer-kalender-d.pdf.download.pdf/gregorianischer-kalender-d.pdf",
+    "apa": {
+      "org": "Eidgenössisches Institut für Metrologie METAS",
+      "url": "https://www.bj.admin.ch/dam/metas/de/data/fachbereiche/zeit_und_frequenz/gregorianischer-kalender-d.pdf.download.pdf/gregorianischer-kalender-d.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "nrwik26",
+    "kurz": "Interreligiöser Kalender 2026",
+    "titel": "Interreligiöser Kalender 2026",
+    "autoren": "",
+    "verlag": "Ministerium für Kinder, Jugend, Familie, Gleichstellung, Flucht und Integration des Landes Nordrhein-Westfalen",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.mkjfgfi.nrw/system/files/media/document/file/ik-2026-monatsansichten_0.pdf",
+    "apa": {
+      "org": "Ministerium für Kinder, Jugend, Familie, Gleichstellung, Flucht und Integration des Landes Nordrhein-Westfalen",
+      "url": "https://www.mkjfgfi.nrw/system/files/media/document/file/ik-2026-monatsansichten_0.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "webkal",
+    "kurz": "Weber: Jahreszeiten & Kalender",
+    "titel": "Lernstationen Jahreszeiten & Kalender (Leseprobe)",
+    "autoren": "Weber, N.",
+    "verlag": "Persen Verlag",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://lesejury.de/media/samples/282/9783403501282_leseprobe.pdf",
+    "apa": {
+      "autoren": [
+        "Weber, N."
+      ],
+      "verlag": "Persen Verlag",
+      "url": "https://lesejury.de/media/samples/282/9783403501282_leseprobe.pdf",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]

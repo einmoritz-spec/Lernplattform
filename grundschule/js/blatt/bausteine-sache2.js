@@ -133,6 +133,8 @@ const GRUPPEN = {
   // BZfE: Clevere Durstlöscher, S. 2; Milchforscher, Modul „Was gehört in den Kühlschrank?“
   durst: { name: "Durstlöscher – kein Durstlöscher", spalten: ["guter Durstlöscher", "kein Durstlöscher"], items: [["Leitungswasser", 0], ["Mineralwasser", 0], ["ungesüßter Kräutertee", 0], ["ungesüßter Früchtetee", 0], ["Saftschorle 1 : 3", 0], ["Limonade", 1], ["gesüßter Eistee", 1], ["Fruchtsaftgetränk", 1], ["Fruchtsaft", 1], ["Milch", 1]] },
   kuehl: { name: "In den Kühlschrank – nicht in den Kühlschrank", spalten: ["in den Kühlschrank", "nicht in den Kühlschrank"], items: [["Joghurt", 0], ["frische Milch", 0], ["Frischkäse", 0], ["Käse", 0], ["geöffnete H-Milch", 0], ["ungeöffnete H-Milch", 1], ["ungeöffnete H-Sahne", 1]] },
+  // Tänzer u. a. (2014), S. 109, 122: wiederkehrende und einmalige Veränderungen
+  zyklisch: { name: "Kehrt wieder – nur einmal", spalten: ["kehrt immer wieder", "geschieht nur einmal"], items: [["Tag und Nacht", 0], ["Jahreszeiten", 0], ["Wochentage", 0], ["Vollmond", 0], ["Ebbe und Flut", 0], ["eine Kerze brennt ab", 1], ["ein Mensch wird älter", 1], ["mein erster Schultag", 1], ["mein erster Zahn fällt aus", 1], ["meine Geburt", 1]] },
   eigen: { name: "Eigene Gruppen", spalten: [], items: [] },
 };
 function gruppeVon(d) {
@@ -144,7 +146,7 @@ function gruppeVon(d) {
   return GRUPPEN[d.vorlage] || GRUPPEN.schwimmt;
 }
 baustein("gruppen", {
-  name: "In Gruppen sortieren", kat: "sache", such: "sortieren gruppen zuordnen schwimmt sinkt magnet müll trennen stoffe lebendig kategorien",
+  name: "In Gruppen sortieren", kat: "sache", such: "sortieren gruppen zuordnen schwimmt sinkt magnet zeit wiederkehrend einmalig müll trennen stoffe lebendig kategorien",
   ic: "M3 5h7v7H3zM14 5h7v7h-7zM3 14h7v6H3zM14 14h7v6h-7z",
   neu: () => ({ anw: "Sortiere in die richtigen Gruppen.", vorlage: "schwimmt", modus: "karten", n: 8, items: [], eigenSpalten: "", eigenItems: "" }),
   f: [{ t: "wahl", k: "vorlage", l: "Thema", o: Object.entries(GRUPPEN).map(([k, v]) => [k, v.name]), gen: true },
