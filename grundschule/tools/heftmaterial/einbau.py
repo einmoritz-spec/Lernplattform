@@ -19,7 +19,10 @@ import klein
 GS = Path(__file__).resolve().parents[2]
 PRIVAT = Path(os.environ.get("LP_HEFTE") or GS.parent.parent / "lernplattform-privat")
 ABLAGE = Path(os.environ.get("LP_MATERIAL") or GS.parent.parent / "lernplattform-material")
-KOPF = re.compile(r"^(MATERIAL ZUM DOWNLOAD|DOWNLOAD(-?MATERIAL)?)$", re.I)
+KOPF = re.compile(r"^(MATERIAL ZUM DOWNLOAD|Material zum Download|DOWNLOAD(-?MATERIAL)?|Download(-?[Mm]aterial)?)$")   # Schreibweise zählt: „material zum Download“ steht nur in der Werbung
+# wo der Knopf sonst hingehört, der Reihe nach: eigene Download-Zeile, Materialkasten am Rand, einzelnes Wort
+ANKER = [KOPF, re.compile(r"^(M )?(ZUM DOWNLOAD|DL ZUM DOWNLOAD)$"), re.compile(r"^(M )?MATERIAL(PAKET|BEILAGE)$"), re.compile(r"^(M )?MATERIAL$|^Download:$"),
+         re.compile(r"^der Zeitschrift\.$")]   # „mathe spezial“: Lösung steht in der digitalen Ausgabe
 TON, FILM = (".mp3", ".m4a", ".webm", ".wav"), (".mp4", ".mov")
 norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")).strip()
 
@@ -56,13 +59,19 @@ def beitraege(heft):
     return int(v[1]) if v else 0, sorted((int(m[2]), m[1].strip()) for m in re.finditer(r"(?m)^## (.+?) \| (\d+) \|", t))
 
 
+def heftpdf(heft):
+    """Heft-PDF: im privaten Repo, bei neueren Heften nur im Speicher (Ablage <heft>/heft.pdf)"""
+    p = PRIVAT / "dateien/grundschule/zeitschriften/pdf" / f"{heft}.pdf"
+    return p if p.exists() else ABLAGE / heft / "heft.pdf"
+
+
 def kaesten(heft, versatz, artikel):
     """Kasten je Beitrag: Platz neben der Überschrift und Titel zu M1, M2 …"""
-    out, pdf = {}, PRIVAT / "dateien/grundschule/zeitschriften/pdf" / f"{heft}.pdf"
+    out, pdf = {}, heftpdf(heft)
     if not pdf.exists(): return out      # Heft, von dem nur das Material da ist (zeitschriften/<heft>.md mit „nur: material“)
     d = fz.open(pdf)
     for i, p in enumerate(d):
-        if i < 6: continue
+        if i < 3: continue                  # Titel, Werbung, Inhalt
         zeilen = [(fz.Rect(l["bbox"]), re.sub(r"[\s\x00-\x1f]+", " ", "".join(s["text"] for s in l["spans"])).strip()) for b in p.get_text("dict")["blocks"] for l in b.get("lines", [])]
         for r, t in zeilen:
             if not KOPF.match(t): continue
@@ -83,15 +92,15 @@ def kaesten(heft, versatz, artikel):
 
 
 def ohne_kasten(heft, versatz, seite, bis):
-    """Beitrag ohne Kasten „Material zum Download“: Platz neben „MATERIAL“ oder „Download:“, sonst freie Stelle oben auf der ersten Seite"""
-    pdf = PRIVAT / "dateien/grundschule/zeitschriften/pdf" / f"{heft}.pdf"
+    """Beitrag ohne Titelliste im Kasten: Platz neben der Download-Zeile oder dem Materialkasten, sonst freie Stelle oben auf der ersten Seite"""
+    pdf = heftpdf(heft)
     if not pdf.exists(): return None
     d = fz.open(pdf); aus = lambda i, r: [i + 1, *(round(v, 4) for v in (r.x0 / d[i].rect.width, r.y0 / d[i].rect.height, r.x1 / d[i].rect.width, r.y1 / d[i].rect.height))]
-    for i in range(seite + versatz - 1, min(bis + versatz - 1, len(d))):
-        for b in d[i].get_text("dict")["blocks"]:
-            for l in b.get("lines", []):
-                t = re.sub(r"\s+", " ", "".join(x["text"] for x in l["spans"])).strip()
-                if l["dir"][0] > .9 and l["bbox"][1] > 60 and re.match(r"^(MATERIAL|Download:)$", t): return aus(i, fz.Rect(l["bbox"]))
+    zeilen = [(i, fz.Rect(l["bbox"]), re.sub(r"[\s\x00-\x1f]+", " ", "".join(x["text"] for x in l["spans"])).strip())
+              for i in range(seite + versatz - 1, min(bis + versatz - 1, len(d))) for b in d[i].get_text("dict")["blocks"] for l in b.get("lines", []) if l["dir"][0] > .9 and l["bbox"][1] > 60]
+    for muster in ANKER:
+        for i, r, t in zeilen:
+            if muster.match(t): return aus(i, r + (0, 6, 0, 6) if t == "der Zeitschrift." else r)   # dort etwas tiefer, sonst deckt der Knopf die Zeile darüber
     i = seite + versatz - 1; p = d[i]; m = p.get_pixmap(dpi=72, colorspace=fz.csGRAY); im = Image.frombytes("L", (m.width, m.height), m.samples)
     gut = None
     for y in range(18, 300, 3):
@@ -100,7 +109,7 @@ def ohne_kasten(heft, versatz, seite, bis):
             if hi - lo < 14 and lo > 120:
                 w = abs(y - 62) + (im.width - 74 - x) * .35
                 if gut is None or w < gut[0]: gut = (w, x, y)
-    if not gut: return None
+    if not gut: return [seite + versatz, .86, .035, .9, .055]   # nirgends frei: oben rechts am Rand
     _, x, y = gut; return aus(i, fz.Rect(x - 40, y + 2, x - 2, y + 18))
 
 

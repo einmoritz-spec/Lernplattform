@@ -68,6 +68,9 @@ def farben(L, C, h):
 def holen(heft, ziel):
     with tempfile.TemporaryDirectory() as t:
         pdf = os.path.join(QUELLE, heft["pdf"])
+        if heft["pdf"].startswith("material/"):   # Heft-PDF liegt nur im Speicher, hier die lokale Ablage
+            pdf = os.path.join(os.environ.get("LP_MATERIAL") or os.path.join(WURZEL, "..", "..", "lernplattform-material"), heft["pdf"][9:])
+            if not os.path.exists(pdf): return
         subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-scale-to-y", "1520", "-scale-to-x", "-1", "-png", "-singlefile", pdf, os.path.join(t, "s")], check=True)
         im = Image.open(os.path.join(t, "s.png")).convert("RGB")
         if heft["id"] in ABDECKEN:
