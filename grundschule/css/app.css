@@ -790,6 +790,10 @@ body.ab-modus .blatt-chip{display:none}
 .lit{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:8px 0;border-top:1px solid #0001}
 .lit small{display:block;color:var(--grau);font-size:12px;margin-top:2px}
 .lit .knopf{white-space:nowrap;flex:none}
+.lit[hidden]{display:none}
+.lit-suche{width:100%;box-sizing:border-box;margin:6px 0 4px;padding:8px 10px;border:1px solid #0002;border-radius:8px;font:inherit;background:transparent;color:inherit}
+.lit-gruppe summary{cursor:pointer;padding:8px 0;border-top:1px solid #0001;font-weight:600}
+.lit-gruppe summary span{margin-left:6px;color:var(--grau);font-weight:400}
 h4 .quelle{font-size:.62em;margin-left:8px;font-weight:600}
 .versuch .mat-blatt{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font:inherit;font-size:12.5px;font-weight:700;color:var(--akzent);background:var(--akzent-hell);border:0;border-radius:999px;padding:5px 12px;cursor:pointer}
 .versuch .mat-blatt svg{width:14px;height:14px}

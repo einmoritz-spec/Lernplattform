@@ -75,7 +75,7 @@ async function netzZuerst(e) {
 /* Geschützte Zeitschrifteninhalte (gemeinsam/hefte.js): Ist das Gerät freigeschaltet, kommen alle Dateien der geschützten
    Liste vom Cloudflare-Worker „lernplattform-privat“ statt aus dem öffentlichen Repo. Was schon einmal geladen wurde und laut
    Liste noch stimmt (Kopfzeile x-sha), kommt sofort aus dem Speicher. */
-const HEFTE_ORDNER = /^grundschule\/(zeitschriften|bilder\/(_v\/)?zeitschriften|daten\/volltext)\//;
+const HEFTE_ORDNER = /^grundschule\/(zeitschriften|bilder\/(_v\/)?zeitschriften|daten\/volltext|buecher)\//;
 const BASIS_PFAD = new URL(self.registration.scope).pathname;
 let hefteDaten = null;
 const hefte = () => hefteDaten ||= (async () => {

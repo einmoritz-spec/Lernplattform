@@ -473,6 +473,7 @@
       }
     } else if (st.wahl?.id) { const m = marken(st.sch).find(x => x.id === st.wahl.id); if (m) { text = m.t; seiten = [m.s]; } }
     text = text.trim(); if (!text) return "";
+    if (st.zitat === false) return "„" + text + "“";   // Auszug ohne geprüfte Seitenzählung: keine S.-Angabe erfinden
     seiten.sort((a, b) => a - b);
     const info = seiten.map(n => st.zitat?.(n)).filter(Boolean);
     const k = info[0]?.k || { wer: st.titel, jahr: "o. J." };

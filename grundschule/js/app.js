@@ -137,6 +137,8 @@ async function laden() {
   for (const t of idx) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
   try { Z.mat = await fetch("daten/material.json").then(r => r.json()); } catch { Z.mat = {}; }
   try { Z.lit = await fetch("daten/literatur.json").then(r => r.json()); } catch { Z.lit = []; }
+  /* Eigene Literatur liegt nur im geschützten Repo: Liste und PDFs gibt es erst mit Code */
+  if (window.Hefte?.frei()) try { Z.lit.push(...await fetch("buecher/liste.json").then(r => r.ok ? r.json() : [])); } catch { }
   try { Z.hefte = await fetch("daten/zeitschriften.json").then(r => r.json()); } catch { Z.hefte = []; }
   for (const h of Z.hefte) for (const a of h.artikel) { a.heft = h; for (const t of a.themen) (Z.zsThema[t] ||= []).push(a); }
   /* Fach-Extrabereich „Fachdidaktik“: Beiträge eines Fachs ohne einzelnes Thema (Ziel fd:<fach> oder Fachzeitschrift ohne Fachthema) */
@@ -1146,7 +1148,7 @@ async function buchOeffne(id, ref, el, pdfSeite) {
   // Zitat kopieren: PDF-Seite → gedruckte Seitenzahl
   const druckSeite = n => { const k = b.seitenkarte && Object.keys(b.seitenkarte).find(x => b.seitenkarte[x] === n && /^\d+$/.test(x)); return k ? +k : n - (b.versatz || 0); };
   const zitat = n => ({ k: APA.kurzBuch(b), seite: druckSeite(n) });
-  const o = { seiten, titel: b.titel, angabe: ref ? (b.material?.[ref] != null ? ref : "S. " + bereich) : "", schluessel: "buch:" + id, el, zitat };
+  const o = { seiten, titel: b.titel, angabe: ref && !b.ohneZitat ? (b.material?.[ref] != null ? ref : "S. " + bereich) : "", schluessel: "buch:" + id, el, zitat: b.ohneZitat ? false : zitat };
   const datei = await pdfHole("buch", id);
   if (datei) { pdfZeigen({ ...o, datei }); return; }
   if (b.web) { window.open(b.pdf, "_blank", "noopener"); return; }
@@ -1229,10 +1231,25 @@ function literaturHtml() {
     : `<div class="lit"><div><b>${esc(b.titel)}</b><small>${b.autoren ? esc(b.autoren) + " · " : ""}${esc(b.verlag)} ${esc(b.jahr)}${b.isbn ? " · ISBN " + esc(b.isbn) : ""}</small></div>
     <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`;
   const REIHEN_LIT = { bmleh: "Broschüren des Bundeslandwirtschaftsministeriums", bzfe: "Bundeszentrum für Ernährung (BZfE)", pikas: "PIKAS (DZLM) – Handreichungen, Sachinfos und Unterrichtsseiten", dzlm: "DZLM – Mahiko und primakom" };
-  return `<h3 id="literatur">Literatur</h3>` + l.filter(b => !REIHEN_LIT[b.reihe] && b.reihe !== "ref").map(zeile).join("")
-    + Object.entries(REIHEN_LIT).map(([r, n]) => { const g = l.filter(b => b.reihe === r); return g.length ? `<h4 class="lit-reihe">${n}</h4>` + g.map(zeile).join("") : ""; }).join("");
+  return `<h3 id="literatur">Literatur</h3>` + l.filter(b => !REIHEN_LIT[b.reihe] && b.reihe !== "ref" && b.reihe !== "eigene").map(zeile).join("")
+    + Object.entries(REIHEN_LIT).map(([r, n]) => { const g = l.filter(b => b.reihe === r); return g.length ? `<h4 class="lit-reihe">${n}</h4>` + g.map(zeile).join("") : ""; }).join("") + eigeneHtml(l.filter(b => b.reihe === "eigene"), zeile);
+}
+/* Eigene Literatur: je Bereich zugeklappt, Suche über alles */
+function eigeneHtml(l, zeile) {
+  if (!l.length) return "";
+  return `<h4 class="lit-reihe">Eigene Literatur</h4><input type="search" class="lit-suche" placeholder="Suchen" aria-label="Eigene Literatur durchsuchen">`
+    + [...new Set(l.map(b => b.gruppe))].map(g => { const x = l.filter(b => b.gruppe === g); return `<details class="lit-gruppe"><summary>${esc(g)}<span>${x.length}</span></summary>${x.map(zeile).join("")}</details>`; }).join("");
 }
 function literaturBinden() {
+  const suche = $("#infoInhalt .lit-suche");
+  if (suche) suche.oninput = () => {
+    const w = suche.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    $$("#infoInhalt .lit-gruppe").forEach(d => {
+      let n = 0;
+      $$(".lit", d).forEach(z => { const t = z.textContent.toLowerCase(); z.hidden = !w.every(x => t.includes(x)); if (!z.hidden) n++; });
+      d.hidden = !n; d.open = !!w.length; $("summary span", d).textContent = n;
+    });
+  };
   $$("#infoInhalt [data-litpdf]").forEach(k => {
     pdfHat("buch", k.dataset.litpdf).then(h => { if (h) { k.textContent = "Buch hinterlegt – ersetzen"; k.classList.add("an"); } });
     k.onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern("buch", k.dataset.litpdf, f.files[0]); k.textContent = "Buch hinterlegt – ersetzen"; k.classList.add("an"); } f.value = ""; }; f.click(); };

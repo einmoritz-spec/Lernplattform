@@ -101,7 +101,7 @@ html.gs-dunkel .mauer input,html.gs-dunkel .mauer span{background:#3a3226;border
 html.gs-dunkel .wa-satz button{background:var(--karte)}
 html.gs-dunkel .off-schalter i{background:#4a4f57}
 html.gs-dunkel .ohnebeleg{background:#3a3222;color:#d9b068}
-html.gs-dunkel .lit{border-top-color:var(--linie)}
+html.gs-dunkel .lit,html.gs-dunkel .lit-gruppe summary,html.gs-dunkel .lit-suche{border-color:var(--linie)}
 html.gs-dunkel .vk-bild{background:#d9dde2}
 html.gs-dunkel .vk-bild::after{background:linear-gradient(rgba(217,221,226,0),#d9dde2)}
 html.gs-dunkel .steck-klein,html.gs-dunkel .oku-gross,html.gs-dunkel .oku-k{background:#d9dde2}
