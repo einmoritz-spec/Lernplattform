@@ -38,6 +38,9 @@ link: https://… | Linktext         optional
 ### Geändert         was gegenüber der Vorlage geändert wurde (klein unten in der Detailkarte)
 ```
 
+## Wissen für die Lehrkraft (`art: wissen`)
+Texte wie „Alles im Blick“ (Klassenführung) sind keine Aktivität: `art: wissen` in den Kopf, dann nur `unter`, `kurz` und `quelle` nötig. Karte und Detailansicht zeigen weder Dauer noch Sozialform, der Eintrag fehlt in Tafeltool, Startseiten-Ideen und Stundenplanung. Links stehen „Was die Forschung zeigt“, „Darauf kommt es an“ und „Beispiel“, rechts alles andere. Kleine Tabellen gehen mit `| links | rechts |` (erste Zeile = Kopf). Belege im Text: `[[kounin06 90–92]]`, auch Hefte (`[[gsm-2025-6 40]]`).
+
 ## Sammel-Eintrag (Spiele, die in einem Thema stehen)
 Spiele, die fachlich in ein Thema gehören (z. B. die sechs Spiele der Waldexkursion im Thema Lebensraum Wald, Abschnitt „Exkursion“), stehen im Klassenleben nur **einmal gesammelt** als schlanker Verweis – nicht jedes einzeln:
 ```
@@ -68,6 +71,9 @@ Die Karte zeigt Titel, Satz und kleine Bilder (`bilder/_v/<fach>/exkursion/<id>.
 | `pferderennen` | Bildkarten (eigene Symbole) und Rennen mit Tempo |
 | `klatsch-yoga` | Stufen 1–4; Kind A oben, Kind B unten im Wechsel; Zahl = Sprechblase, Bewegung = Bild mit Wort; Takt läuft mit (Bild bewegt sich); Tauschkarten: Bewegung je Zahl wählbar |
 | `zehner` | Zähler fürs Zehner-Hüpfen |
+| `regenschauer` | Folge mit Regenstärke (1–4 Tropfen) und Bewegung, am Ende Sonne |
+| `der-reihe-nach` | Zufallsrufer: Wonach stellt sich die Klasse auf? mit Anfang und Ende der Reihe |
+| `platsch` | Vers Kind für Kind, Zahl der Beine verdeckt (antippen löst auf) |
 | `dobble` | Countdown 3–2–1 |
 | `sonnengruss`, `kopf-schultern` | Folgen zum Blättern (Sonnengruß mit Automatik) |
 

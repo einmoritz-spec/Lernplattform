@@ -29,7 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 QUELLE = ROOT / "inhalte" / "klassenleben"
 ZIEL = ROOT / "daten" / "klassenleben.json"
-FELDER = {"sammlung", "unter", "auch", "kurz", "dauer", "klassen", "sozialform", "bewegung", "platz", "material", "wirkung", "quelle", "tafel", "link", "blatt"}
+FELDER = {"art", "sammlung", "unter", "auch", "kurz", "dauer", "klassen", "sozialform", "bewegung", "platz", "material", "wirkung", "quelle", "tafel", "link", "blatt"}
 WERTE = {"bewegung": {"ruhig", "mittel", "viel"}, "platz": {"wenig", "mittel", "viel"},
          "wirkung": {"aktivierend", "konzentrierend", "beruhigend"}}
 SONDER = {"Für die Kinder": "kinder", "ABC": "abc", "Geändert": "geaendert"}
@@ -50,6 +50,7 @@ def _hefte():
 
 
 HEFTE = _hefte()
+LINK_SVG = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>'
 BLATT = None     # Suche nach einem Blatt im Begleitmaterial (build.py blatt_finden)
 MAT = json.loads((ROOT / "daten" / "material.json").read_text(encoding="utf-8"))
 
@@ -61,12 +62,13 @@ def verweise(t):
         if not w: return m.group(0)
         return f'<a class="kl-mat" href="#" data-buch="{k.split(":")[0]}|{k}" data-tip="Originalseite öffnen – drucken oder als PDF speichern">{html.escape(w["titel"])}</a>'
     def lit(m):
-        b = LIT.get(m.group(1))
+        b = LIT.get(m.group(1)) or ({"id": m.group(1), "kurz": HEFTE[m.group(1)]} if m.group(1) in HEFTE else None)   # Buch oder Zeitschriftenheft
         if not b: return m.group(0)
-        return f'<a class="kl-s" href="#" data-buch="{b["id"]}|{m.group(2)}" data-tip="{html.escape(b["kurz"])}, S. {m.group(2)} öffnen">S. {m.group(2)}</a>'
+        if b.get("web"): return f'<a class="kl-s kl-web" href="#" data-buch="{b["id"]}|1" data-tip="{html.escape(b["kurz"])}">{LINK_SVG}</a>'   # Webseite: Link-Symbol statt „S. 1“
+        return f'<a class="kl-s" href="#" data-buch="{b["id"]}|{m.group(2)}" data-tip="{html.escape(b["kurz"])}, S. {m.group(2)}">S. {m.group(2)}</a>'
     t = re.sub(r"\[([^\]\[]+)\]\((#/[^)\s]+)\)", r'<a href="\2">\1</a>', t)  # interne Links [Text](#/…)
     t = re.sub(r"\[\[mat ([a-z0-9]+:[0-9.]+)\]\]", mat, t)
-    return re.sub(r"\[\[([a-z0-9]+) ([0-9–-]+)\]\]", lit, t)
+    return re.sub(r"\[\[([a-z0-9-]+) ([0-9–-]+)\]\]", lit, t)
 
 
 def inline(t):
@@ -79,6 +81,9 @@ def inline(t):
 def block(zeilen):
     """Absätze, nummerierte und einfache Listen."""
     out, liste = [], None
+    if zeilen and zeilen[0].startswith("|"):   # kleine Tabelle, erste Zeile = Kopf
+        r = [[inline(c.strip()) for c in z.strip().strip("|").split("|")] for z in zeilen if z.startswith("|")]
+        return '<table class="kl-tab"><tr>' + "".join(f"<th>{c}</th>" for c in r[0]) + "</tr>" + "".join("<tr>" + "".join(f"<td>{c}</td>" for c in x) + "</tr>" for x in r[1:]) + "</table>"
     for z in zeilen:
         m_ol, m_ul = re.match(r"\d+\.\s+(.*)", z), re.match(r"[-•]\s+(.*)", z)
         art = "ol" if m_ol else "ul" if m_ul else None
@@ -160,6 +165,12 @@ def lies(datei, kat, kategorien, fehler):
                 e["geaendert"] = block(zeilen)
             else:
                 e["abschnitte"].append({"titel": name, "html": block(zeilen)})
+        if e.get("art") == "wissen":   # Wissen für die Lehrkraft: ohne Dauer, Sozialform und Bewegung
+            for f in ("unter", "kurz", "quelle"):
+                if not e.get(f): fehler.append(f"{e['id']}: Feld „{f}“ fehlt")
+            if e.get("unter") not in unter_ok[kat]: fehler.append(f"{e['id']}: Unterbereich „{e.get('unter')}“ fehlt in {kat}")
+            e.update({"dmin": 0, "dmax": 0, "ohneMaterial": True, "wirkung": "konzentrierend", "auch": e.get("auch", [])})
+            eintraege.append(e); return
         for f in ("unter", "kurz", "dauer", "klassen", "sozialform", "bewegung", "platz", "material", "wirkung", "quelle"):
             if not e.get(f): fehler.append(f"{e['id']}: Feld „{f}“ fehlt")
         for f, ok in WERTE.items():

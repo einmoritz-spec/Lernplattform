@@ -27,7 +27,7 @@ tafel: fruchtsalat
 
 ### Varianten
 - **Lernwörter:** Statt Früchten Wortarten, Zahlen (gerade/ungerade) oder Tiergruppen.
-- Nicht auf den Platz direkt neben sich wechseln.
+- Mindestens zwei Plätze weiter wechseln.
 
 ### Tipps
 - Gehen statt rennen. Stühle stabil stellen und Taschen vorher aus dem Kreis räumen.
@@ -93,6 +93,7 @@ quelle: f4f A10
 - Wirst du angetippt? Dann zeig sie.
 
 ### Varianten
+- **Zwei gegeneinander:** Zwei Kinder kommen von draußen und decken abwechselnd auf. Ein gefundenes Paar stellt sich hinter das Kind, das es gefunden hat.
 - Statt Bewegungen: Geräusche oder Reimwörter (Haus – Maus).
 
 ### Wozu
@@ -243,6 +244,9 @@ tafel: blind
 - **Linke Schulter:** nach links.
 - **Rücken:** geradeaus.
 - **Beide Schultern:** Stopp!
+
+### Varianten
+- **Hand auf Hand:** Beide gehen nebeneinander. Das führende Kind hält die Handfläche nach oben, das andere legt seine Hand nur darauf.
 
 ### Tipps
 - Langsam gehen. Wer lenkt, ist für das andere Kind verantwortlich und hält es bei Hindernissen an.
@@ -823,3 +827,805 @@ quelle: khm 18
 
 ### Wozu
 - Genau zuhören, Inhalte und Sprache prüfen
+
+## Name und Bewegung {#name-und-bewegung}
+unter: Kennenlernspiele
+kurz: Jedes Kind sagt seinen Namen und macht eine Bewegung dazu – bald reicht die Bewegung, und alle wissen den Namen.
+dauer: 10
+klassen: 1–4
+sozialform: Plenum (Stehkreis)
+bewegung: mittel
+platz: mittel
+material: –
+wirkung: aktivierend
+quelle: eigene Spielesammlung „Kennenlernen und Bewegung“
+
+### So geht's
+1. Alle stehen im Kreis. Ein Kind sagt seinen Namen und macht eine kleine Bewegung dazu, z. B. winken.
+2. Alle sprechen den Namen nach und machen die Bewegung mit. Dann ist das nächste Kind dran.
+3. Zweite Runde: noch einmal genauso, etwas schneller.
+4. Dritte Runde: Das Kind macht nur noch die Bewegung, die anderen rufen den Namen.
+
+### Für die Kinder
+- Sag deinen Namen und mach eine Bewegung dazu.
+- Alle machen dich nach.
+- Später zeigst du nur noch die Bewegung. Wer weiß deinen Namen?
+
+### Varianten
+- **Bewegungskette (ab Klasse 2):** Jedes Kind wiederholt die Bewegungen vor ihm und hängt seine eigene an. Wer nicht weiterweiß, bekommt Hilfe von allen.
+- **Lustiger Nachname:** Zum Vornamen einen Nachnamen mit demselben Anfangslaut erfinden, z. B. „Mondschein“ oder „Marmelade“ zu einem Namen mit M.
+
+### Tipps
+- In großen Klassen zwei Kreise bilden.
+
+### Wozu
+- Namen lernen, ohne dass jemand allein sprechen muss
+
+## Alle, die wie ich … {#alle-die-wie-ich}
+unter: Kennenlernspiele
+auch: spiele/Bewegungsspiele
+kurz: Wer etwas mit dem Kind in der Mitte gemeinsam hat, wechselt den Platz.
+dauer: 10
+klassen: 1–4
+sozialform: Plenum (Stuhlkreis)
+bewegung: viel
+platz: mittel
+material: Stühle (einer weniger als Kinder)
+wirkung: aktivierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Alle sitzen im Stuhlkreis, ein Kind steht in der Mitte.
+2. Es sagt etwas, das auf es selbst zutrifft: „Alle, die wie ich gern Pizza essen!“
+3. Alle, für die das auch stimmt, tauschen die Plätze. Das Kind aus der Mitte sucht sich ebenfalls einen Platz.
+4. Wer übrig bleibt, macht weiter.
+
+### Für die Kinder
+- Sag: **„Alle, die wie ich …“**
+- Stimmt es für dich? Dann wechsle den Platz.
+- Kein Platz frei? Dann bist du dran.
+
+### Varianten
+- **Schon mal:** „Ich habe schon einmal in einem Zelt geschlafen. Wer auch?“
+
+### Tipps
+- Vorher Beispiele sammeln, die niemanden bloßstellen: Lieblingsessen, Hobbys, Tiere, Farben. Urlaub, Familie und Aussehen bleiben draußen.
+- Gehen statt rennen.
+
+### Wozu
+- Gemeinsamkeiten entdecken, auch mit Kindern, mit denen man sonst wenig zu tun hat
+
+## Zweiertisch, Vierertisch {#zweiertisch}
+unter: Kennenlernspiele
+auch: gruppen/Partner finden
+kurz: Auf Zuruf treffen sich die Kinder zu zweit, zu viert, zu acht und sprechen jedes Mal über eine neue Frage.
+dauer: 10
+klassen: 2–4
+sozialform: Gruppenarbeit (frei im Raum)
+bewegung: mittel
+platz: viel
+material: –
+wirkung: aktivierend
+quelle: eigene Spielesammlung „Kennenlernen und Bewegung“
+
+### So geht's
+1. Die Klasse ist Gast in einem Restaurant, die Lehrkraft ist die Bedienung. Alle gehen umher.
+2. Ruf: „Zweiertische!“ Je zwei Kinder treffen sich, begrüßen sich und sprechen über die erste Frage.
+3. Ruf: „Vierertische!“ Zwei Paare gehen zusammen und bekommen eine neue Frage.
+4. Zum Schluss „Achtertische!“ mit der letzten Frage.
+
+### Für die Kinder
+- Geh durch den Raum und hör auf den Ruf.
+- **Zweiertisch:** Trefft euch zu zweit. **Vierertisch:** zu viert.
+- Begrüßt euch und sprecht über die Frage.
+
+### Varianten
+- **Gemeinsames finden:** Jede Runde sucht etwas, das auf alle am Tisch zutrifft.
+
+### Tipps
+- Gute Fragen: Was isst du am liebsten? Was kannst du gut? Welches Tier wärst du gern? Was möchtest du einmal ausprobieren?
+- Bleibt ein Kind übrig, wird es ein Dreiertisch.
+
+### Wozu
+- sich kennenlernen und ins Erzählen kommen
+
+## Der Reihe nach {#der-reihe-nach}
+unter: Kennenlernspiele
+auch: gruppen/Gruppen losen
+kurz: Die Klasse stellt sich ohne Hilfe in einer Reihe auf: nach Geburtstag, Vorname oder Schulweg.
+dauer: 5–10
+klassen: 1–4
+sozialform: Plenum (in einer Reihe)
+bewegung: mittel
+platz: viel
+material: –
+wirkung: aktivierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+tafel: der-reihe-nach
+
+### So geht's
+1. Die Lehrkraft zeigt, wo die Reihe anfängt und wo sie aufhört.
+2. Sie nennt die Ordnung, z. B. „nach Geburtstag, Januar zuerst“.
+3. Die Kinder fragen sich gegenseitig und stellen sich auf.
+4. Zur Kontrolle sagt jedes Kind der Reihe nach seinen Geburtstag.
+
+### Für die Kinder
+- Fragt euch gegenseitig.
+- Stellt euch in der richtigen Reihenfolge auf.
+- Prüft gemeinsam: Stimmt die Reihe?
+
+### Varianten
+- **Ohne Worte:** nur mit Zeichen und Fingern.
+- **Gruppen bilden:** Die fertige Reihe abschneiden, z. B. immer vier Kinder nebeneinander.
+
+### Tipps
+- Nicht nach Körpergröße oder Kleidung ordnen, das vergleicht die Kinder.
+
+### Wozu
+- miteinander reden und sich einigen
+- Monate, Alphabet und Längen anwenden
+
+## Decke wenden {#decke-wenden}
+unter: Kooperationsspiele
+kurz: Eine Gruppe steht auf einer Decke und dreht sie um, ohne dass jemand den Boden berührt.
+dauer: 10–15
+klassen: 2–4
+sozialform: Gruppenarbeit
+bewegung: mittel
+platz: viel
+material: je Gruppe eine feste Decke oder Plane
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Vier bis sechs Kinder stellen sich auf eine Decke. Es sollte etwa die Hälfte der Decke frei bleiben.
+2. Die Gruppe berät, wie sie vorgehen will.
+3. Sie wendet die Decke, bis alle auf der anderen Seite stehen. Niemand tritt auf den Boden.
+4. Berührt ein Fuß den Boden, beginnt die Gruppe neu.
+5. Danach erzählen die Gruppen: Was hat geholfen?
+
+### Für die Kinder
+- Alle stehen auf der Decke.
+- Dreht die Decke um. Niemand berührt den Boden.
+- Sprecht zuerst ab, wie ihr es macht.
+
+### Varianten
+- **Leichter:** weniger Kinder oder eine größere Decke. **Schwerer:** ohne Worte.
+
+### Tipps
+- Feste Schuhe oder barfuß, auf Socken rutscht man. Niemand wird getragen oder auf die Schultern genommen.
+- Dünne Rettungsdecken reißen schnell und sind glatt.
+
+### Wozu
+- gemeinsam planen und aufeinander achten
+
+### Geändert
+- Kein Wettkampf zwischen den Gruppen, damit niemand drängelt.
+
+## Gemeinsam bis 20 {#gemeinsam-bis-20}
+unter: Kooperationsspiele
+auch: ruhe/Konzentrationsspiele
+kurz: Die Klasse zählt bis 20, aber niemand weiß, wer die nächste Zahl sagt.
+dauer: 5
+klassen: 2–4
+sozialform: Plenum (im Kreis)
+bewegung: ruhig
+platz: wenig
+material: –
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Alle stehen oder sitzen im Kreis. Irgendein Kind sagt „eins“.
+2. Ein anderes Kind sagt „zwei“ und so weiter. Es gibt keine Reihenfolge und keine Absprache.
+3. Sprechen zwei Kinder gleichzeitig, beginnt die Klasse wieder bei eins.
+
+### Für die Kinder
+- Zählt zusammen bis 20.
+- Immer nur **ein** Kind spricht.
+- Zwei auf einmal? Dann fangt ihr von vorn an.
+
+### Varianten
+- Mit 10 anfangen und sich steigern.
+- Rückwärts, in Zweierschritten oder mit dem Abc.
+
+### Tipps
+- Den Rekord der Klasse notieren und an einem anderen Tag überbieten.
+
+### Wozu
+- ruhig werden und aufeinander achten
+
+## Haus, Baum, Hund {#haus-baum-hund}
+unter: Kooperationsspiele
+kurz: Zwei Kinder halten einen Stift und zeichnen zusammen, ohne zu sprechen.
+dauer: 5–10
+klassen: 1–4
+sozialform: Partnerarbeit
+bewegung: ruhig
+platz: wenig
+material: je Paar ein Blatt und ein dicker Stift
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Zwei Kinder sitzen nebeneinander und fassen gemeinsam einen Stift an.
+2. Sie zeichnen ohne zu sprechen ein Haus, einen Baum und einen Hund.
+3. Danach reden sie darüber: Wer hat geführt? Wann ging es leicht? Was war schwer?
+
+### Für die Kinder
+- Haltet den Stift zu zweit.
+- Zeichnet ein Haus, einen Baum und einen Hund.
+- Dabei wird nicht gesprochen.
+
+### Varianten
+- Danach ein zweites Bild, bei dem gesprochen werden darf. Was ist anders?
+
+### Wozu
+- führen und nachgeben
+- Gesprächsanlass über Zusammenarbeit
+
+## Den Weg klatschen {#weg-klatschen}
+unter: Kooperationsspiele
+kurz: Ein Kind sucht einen unbekannten Weg durch den Raum, das Klatschen der Klasse führt es.
+dauer: 10
+klassen: 1–4
+sozialform: Plenum
+bewegung: mittel
+platz: mittel
+material: –
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Ein Kind geht vor die Tür.
+2. Ein anderes Kind geht einen kurzen Weg durch den Raum. Alle merken ihn sich.
+3. Das Kind von draußen kommt herein und sucht den Weg. Geht es richtig, klatscht die Klasse. Geht es falsch, wird es still.
+4. Am Ziel gibt es Applaus.
+
+### Für die Kinder
+- Merkt euch den Weg genau.
+- **Richtiger Weg:** Klatscht.
+- **Falscher Weg:** Werdet still.
+
+### Varianten
+- Je näher am Weg, desto lauter klatschen.
+
+### Tipps
+- Kurz anfangen: vom Stuhl zur Tafel mit einer Kurve.
+
+### Wozu
+- sich gemeinsam etwas merken und einem Kind helfen
+
+## Der unsichtbare Ball {#unsichtbarer-ball}
+unter: Kooperationsspiele
+kurz: Ein Ball, den es nicht gibt, wandert durch den Kreis und wird schwer, heiß oder winzig.
+dauer: 5–10
+klassen: 1–4
+sozialform: Plenum (Stehkreis)
+bewegung: mittel
+platz: mittel
+material: –
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Die Lehrkraft formt mit den Händen einen unsichtbaren Ball und gibt ihn weiter.
+2. Das nächste Kind nimmt ihn genau so an, wie er kommt: groß, schwer oder heiß.
+3. Dann verwandelt es den Ball und gibt ihn weiter. Gesprochen wird nicht.
+
+### Für die Kinder
+- Nimm den Ball so, wie er kommt.
+- Verwandle ihn: heiß, schwer, winzig, zappelig …
+- Dabei wird nicht gesprochen.
+
+### Varianten
+- Nach der Runde raten: Was war der Ball bei dir?
+
+### Wozu
+- genau hinschauen und sich ohne Worte ausdrücken
+
+## Schützt die Maus! {#schuetzt-die-maus}
+unter: Kooperationsspiele
+auch: spiele/Bewegungsspiele
+kurz: Eine Katze fängt Mäuse. Eine davon müssen alle beschützen, aber die Katze weiß nicht, welche.
+dauer: 10
+klassen: 1–4
+sozialform: Plenum
+bewegung: viel
+platz: viel
+material: –
+wirkung: aktivierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Ein Kind ist die Katze und geht kurz weg.
+2. Die anderen sind Mäuse. Sie bestimmen leise eine Maus, die sie beschützen.
+3. Die Katze kommt zurück und fängt durch Antippen. Wer gefangen ist, geht an den Rand.
+4. Bleibt die beschützte Maus bis zuletzt übrig, gewinnen die Mäuse. Fängt die Katze sie vorher, gewinnt die Katze.
+
+### Für die Kinder
+- Beschützt eure Maus, aber verratet sie nicht.
+- Die Katze tippt dich an? Geh an den Rand.
+- Bleibt eure Maus als Letzte übrig, habt ihr gewonnen.
+
+### Varianten
+- **Ohne Ausscheiden:** Wer gefangen ist, macht drei Hampelmänner und spielt weiter. Nach zwei Minuten rät die Katze, wer beschützt wurde.
+
+### Tipps
+- Turnhalle oder Schulhof. Schützen heißt, sich dazwischenzustellen. Festhalten und Schubsen sind nicht erlaubt.
+
+### Wozu
+- gemeinsam eine List ausdenken
+
+### Geändert
+- In der Vorlage heißt es „schwache Maus“. Hier wird einfach eine Maus beschützt, damit niemand als schwach gilt.
+
+## Wer fehlt? {#wer-fehlt}
+unter: Kurzspiele
+auch: ruhe/Konzentrationsspiele
+kurz: Ein Kind versteckt sich unter einem Tuch. Wer von draußen kommt, muss herausfinden, wer fehlt.
+dauer: 5–10
+klassen: 1–3
+sozialform: Plenum (im Kreis)
+bewegung: ruhig
+platz: mittel
+material: großes Tuch
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Alle sitzen im Kreis und schauen sich um. Ein Kind geht vor die Tür.
+2. Ein anderes Kind versteckt sich unter dem Tuch. Die übrigen tauschen die Plätze.
+3. Das Kind von draußen kommt herein und sagt, wer fehlt.
+
+### Für die Kinder
+- Schau dir den Kreis gut an.
+- Wer ist unter dem Tuch?
+
+### Tipps
+- Das Tuch nur locker überlegen. Wer das nicht mag, versteckt sich hinter der Tafel.
+- Weiß das Kind es nicht, gibt die Klasse Hinweise: „Es mag Fußball.“
+
+### Wozu
+- einander wahrnehmen, gut am Schuljahresanfang
+
+## Gruppenfoto {#gruppenfoto}
+unter: Kurzspiele
+auch: ruhe/Konzentrationsspiele
+kurz: Eine Gruppe stellt sich fürs Foto auf und verändert dann heimlich etwas. Was ist anders?
+dauer: 5–10
+klassen: 1–4
+sozialform: Gruppenarbeit
+bewegung: ruhig
+platz: mittel
+material: –
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Vier bis fünf Kinder bilden eine Gruppe. Ein Kind ist der Fotograf.
+2. Die anderen stellen sich auf und bleiben still stehen. Der Fotograf prägt sich das Bild ein.
+3. Er dreht sich um. Die Gruppe verändert drei Dinge: Plätze tauschen, Arme verschränken, eine Brille abnehmen.
+4. Der Fotograf dreht sich zurück und nennt die Unterschiede. Dann wird gewechselt.
+
+### Für die Kinder
+- Stellt euch auf wie für ein Foto.
+- Der Fotograf schaut genau hin und dreht sich um.
+- Verändert **drei** Dinge. Findet er sie?
+
+### Wozu
+- genau hinschauen und beschreiben
+
+## Wer macht es vor? {#wer-macht-es-vor}
+unter: Kurzspiele
+auch: ruhe/Konzentrationsspiele
+kurz: Alle machen dieselbe Bewegung. Nur ein Kind gibt sie vor, und ein anderes muss es finden.
+dauer: 5–10
+klassen: 1–4
+sozialform: Plenum (im Kreis)
+bewegung: mittel
+platz: mittel
+material: –
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Ein Kind geht vor die Tür. Die anderen einigen sich, wer die Bewegungen vormacht.
+2. Das Kind kommt herein und stellt sich in die Mitte.
+3. Das Kind, das vormacht, wechselt immer wieder die Bewegung. Alle machen sie sofort nach.
+4. Das Kind in der Mitte hat drei Versuche.
+
+### Für die Kinder
+- Mach die Bewegung sofort nach.
+- Schau nicht dauernd zu dem Kind, das vormacht.
+
+### Tipps
+- Die Bewegung wechseln, wenn das Kind in der Mitte gerade wegschaut.
+
+### Wozu
+- beobachten und schnell reagieren
+
+### Geändert
+- Titel geändert (Vorlage: „Oberaffe“).
+
+## Mein Stein {#mein-stein}
+unter: Kurzspiele
+auch: ruhe/Stilleübungen
+kurz: Jedes Kind lernt einen Stein mit den Händen kennen und findet ihn hinter dem Rücken wieder.
+dauer: 10
+klassen: 1–4
+sozialform: Plenum (Sitzkreis)
+bewegung: ruhig
+platz: mittel
+material: Korb mit Steinen, einer für jedes Kind
+wirkung: beruhigend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Jedes Kind nimmt sich einen Stein und fühlt: Ist er glatt, rau, kantig, schwer?
+2. Alle legen die Steine zurück, sie werden gemischt.
+3. Die Steine wandern hinter dem Rücken von Hand zu Hand.
+4. Wer seinen Stein erkennt, behält ihn und gibt die anderen weiter.
+
+### Für die Kinder
+- Fühle deinen Stein ganz genau.
+- Gib die Steine hinter dem Rücken weiter.
+- Erkennst du deinen Stein? Behalte ihn.
+
+### Tipps
+- Acht bis zehn Kinder je Kreis, sonst wird die Runde lang.
+
+### Wozu
+- tasten und in Ruhe bei einer Sache bleiben
+- Wortschatz: glatt, rau, kantig, rund
+
+## Das Schweinchen flieht {#schweinchen-flieht}
+unter: Kurzspiele
+kurz: „Oink“ und „Brumm“ jagen sich durch den Kreis. Holt das Auto das Schweinchen ein?
+dauer: 5
+klassen: 1–4
+sozialform: Plenum (Stehkreis)
+bewegung: ruhig
+platz: mittel
+material: –
+wirkung: aktivierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Alle stehen im Kreis. Das Schweinchen wandert als „Oink“ von Kind zu Kind.
+2. Ist es ein paar Kinder weit gekommen, startet das Auto mit „Brumm“ hinterher.
+3. Wer dran ist, schaut das Nachbarkind an und gibt den Laut weiter.
+4. Holt das Auto das Schweinchen ein, beginnt eine neue Runde.
+
+### Für die Kinder
+- Gib den Laut an dein Nachbarkind weiter.
+- **Oink:** Das Schweinchen läuft weg.
+- **Brumm:** Das Auto fährt hinterher.
+
+### Varianten
+- **Richtungswechsel:** Wer den Laut zurückgibt, dreht die Richtung um.
+
+### Wozu
+- schnell reagieren und zusammen lachen
+
+## Labyrinth {#labyrinth}
+unter: Bewegungsspiele
+auch: spiele/Kooperationsspiele
+kurz: Die halbe Klasse erstarrt zu einem Labyrinth, die andere Hälfte klettert hindurch, ohne jemanden zu berühren.
+dauer: 10–15
+klassen: 1–4
+sozialform: Plenum (zwei Hälften)
+bewegung: viel
+platz: viel
+material: –
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Bewegungsspiele“
+
+### So geht's
+1. Eingang, Ausgang und Richtung festlegen.
+2. Die eine Hälfte verteilt sich und bildet mit Armen und Beinen Tore, Brücken und Hindernisse. Auf ein Zeichen erstarrt sie.
+3. Die andere Hälfte steigt, krabbelt und schlüpft hindurch, ohne jemanden zu berühren.
+4. Sind alle durch, löst ein Zeichen das Labyrinth auf. Dann wird getauscht.
+
+### Für die Kinder
+- **Labyrinth:** Bau mit deinem Körper ein Tor oder eine Brücke. Bleib ganz still.
+- **Kletterer:** Geh hindurch, ohne jemanden zu berühren.
+
+### Varianten
+- Wer jemanden berührt, wird selbst Teil des Labyrinths.
+- Das Labyrinth bewegt sich in Zeitlupe.
+
+### Tipps
+- Haltungen wählen, die man zwei Minuten aushält. Niemand steigt über Köpfe oder tritt auf Hände.
+
+### Wozu
+- den eigenen Körper beherrschen
+- still halten und Rücksicht nehmen
+
+### Geändert
+- Text neu geschrieben, Sicherheitsregeln ergänzt.
+
+## Regenschauer {#regenschauer}
+unter: Bewegungsspiele
+auch: ruhe/Übergänge
+kurz: Ein Schauer zieht durch den Kreis: Erst tröpfelt es, dann prasselt es, und am Ende scheint die Sonne.
+dauer: 5
+klassen: 1–4
+sozialform: Plenum (Stehkreis)
+bewegung: mittel
+platz: mittel
+material: –
+wirkung: beruhigend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+tafel: regenschauer
+
+### So geht's
+1. Alle stehen im Kreis. Die Lehrkraft beginnt mit der ersten Bewegung.
+2. Jedes Kind macht sie erst, wenn sein **rechtes Nachbarkind** sie macht. So läuft das Geräusch durch den Kreis.
+3. Kommt die Bewegung wieder bei der Lehrkraft an, beginnt sie mit der nächsten.
+4. Reihenfolge: schnipsen, auf die Schultern klopfen, auf die Oberschenkel klopfen, dazu stampfen. Dann alles rückwärts, bis nur noch einzelne Tropfen fallen.
+5. Zum Schluss gehen die Arme hoch: Die Sonne kommt heraus.
+
+### Für die Kinder
+- Schau nur zu deinem **rechten** Nachbarkind.
+- Mach nach, was es macht. Erst dann, nicht vorher.
+- Hör zu, wie der Regen stärker und leiser wird.
+
+### Varianten
+- **Am Platz:** Alle machen gleichzeitig mit, die Tafel zeigt die Bewegung.
+
+### Tipps
+- Wer noch nicht schnipsen kann, reibt die Hände.
+
+### Wozu
+- von laut zu leise kommen, gut vor einer ruhigen Phase
+
+## Spiegelbild {#spiegelbild}
+unter: Bewegungsspiele
+auch: bewegung/Bewegungspausen
+kurz: Zwei Kinder stehen sich gegenüber. Eines bewegt sich langsam, das andere ist sein Spiegelbild.
+dauer: 5
+klassen: 1–4
+sozialform: Partnerarbeit
+bewegung: mittel
+platz: wenig
+material: –
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Zwei Kinder stellen sich gegenüber auf.
+2. Ein Kind bewegt sich langsam: Arme, Kopf, Gesicht.
+3. Das andere macht alles wie ein Spiegel mit. Hebt das eine den rechten Arm, hebt das andere den linken.
+4. Nach einer Minute wird getauscht.
+
+### Für die Kinder
+- Stellt euch gegenüber auf.
+- Ein Kind bewegt sich ganz langsam.
+- Das andere Kind ist der Spiegel.
+
+### Varianten
+- Zum Thema [Symmetrie](#/thema/mathe/symmetrie): Wo verläuft die Spiegelachse?
+
+### Wozu
+- genau beobachten und sich aufeinander einstellen
+- Spiegelung am eigenen Körper erleben
+
+## Was machst du denn da? {#was-machst-du-da}
+unter: Bewegungsspiele
+kurz: Ein Kind spielt Zähneputzen und behauptet: „Ich fahre Fahrrad!“ Das muss das nächste Kind nun vorspielen.
+dauer: 5–10
+klassen: 2–4
+sozialform: Plenum (Stehkreis)
+bewegung: mittel
+platz: mittel
+material: –
+wirkung: aktivierend
+quelle: eigene Spielesammlung „Kennenlernen und Bewegung“
+
+### So geht's
+1. Ein Kind spielt eine Tätigkeit vor, z. B. Zähne putzen.
+2. Das Nachbarkind fragt: „Was machst du denn da?“
+3. Das erste Kind antwortet mit etwas ganz anderem: „Ich fahre Fahrrad!“
+4. Nun spielt das Nachbarkind Fahrradfahren. Das nächste Kind fragt.
+
+### Für die Kinder
+- Spiel eine Tätigkeit vor.
+- Jemand fragt: **„Was machst du denn da?“** Sag etwas ganz anderes.
+- Das nächste Kind spielt, was du gesagt hast.
+
+### Tipps
+- Für den Anfang Tätigkeiten sammeln und an die Tafel schreiben.
+
+### Wozu
+- umdenken und Tätigkeitswörter gebrauchen
+
+## Silbenchor {#silbenchor}
+unter: Lernspiele Deutsch
+kurz: Jede Gruppe ruft eine Silbe, alle gleichzeitig. Welches Wort steckt darin?
+dauer: 5–10
+klassen: 1–4
+sozialform: Plenum (Gruppen)
+bewegung: ruhig
+platz: wenig
+material: –
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Ein Kind geht vor die Tür. Die Klasse wählt ein Wort und schwingt es in Silben, z. B. To-ma-ten-sa-lat.
+2. Jede Gruppe bekommt eine Silbe.
+3. Das Kind kommt herein. Auf ein Zeichen rufen alle Gruppen gleichzeitig ihre Silbe.
+4. Es geht von Gruppe zu Gruppe, hört hin und setzt das Wort zusammen.
+
+### Für die Kinder
+- Merk dir die Silbe deiner Gruppe.
+- Ruft beim Zeichen alle zusammen.
+- Welches Wort ist es?
+
+### Varianten
+- **Klasse 1:** zwei Silben (Ha-se). **Klasse 3 und 4:** lange zusammengesetzte Nomen (Schul-ran-zen, Re-gen-bo-gen-fisch).
+
+### Wozu
+- Silben heraushören und verbinden
+
+## Ich fliege zum Mond {#ich-fliege-zum-mond}
+unter: Lernspiele Deutsch
+kurz: Was darf mit in die Rakete? Die Regel ist geheim, die Kinder finden sie durch Ausprobieren heraus.
+dauer: 5–10
+klassen: 2–4
+sozialform: Plenum (im Kreis)
+bewegung: ruhig
+platz: wenig
+material: –
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Die Lehrkraft denkt sich eine Regel aus, z. B. „alles, was Räder hat“, und sagt: „Ich fliege zum Mond und nehme ein Auto mit.“
+2. Reihum schlagen die Kinder etwas vor. Die Lehrkraft sagt nur: „Das darf mit“ oder „Das bleibt hier“.
+3. Wer die Regel kennt, verrät sie nicht, sondern nennt weitere passende Dinge.
+4. Zum Schluss wird die Regel gemeinsam formuliert.
+
+### Für die Kinder
+- Sag: „Ich fliege zum Mond und nehme … mit.“
+- Darf es mit oder bleibt es hier?
+- Finde die geheime Regel. Verrate sie nicht!
+
+### Varianten
+- **Oberbegriffe:** Obst, Möbel, Werkzeug.
+- **Wortarten und Laute:** Nomen mit „der“, Wörter mit A am Anfang.
+- **Mathematik:** gerade Zahlen, Vielfache von 5.
+
+### Wozu
+- Merkmale vergleichen und Oberbegriffe finden
+
+## Die Nachricht reist {#nachricht-reist}
+unter: Lernspiele Deutsch
+kurz: Eine kurze Nachricht wird fünfmal weitererzählt. Was kommt am Ende an?
+dauer: 15
+klassen: 3–4
+sozialform: Plenum
+bewegung: ruhig
+platz: wenig
+material: kurzer Text mit vielen Einzelheiten
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Fünf Kinder gehen vor die Tür. Die Klasse hört den Text und notiert Stichwörter: Wer? Was? Wann? Wo?
+2. Das erste Kind kommt herein und hört den Text einmal.
+3. Es erzählt ihn dem zweiten Kind weiter, das zweite dem dritten und so fort.
+4. Die Klasse hakt ab, was noch da ist, und notiert, was verloren geht oder neu dazukommt.
+5. Am Ende wird der Text noch einmal vorgelesen und verglichen.
+
+### Für die Kinder
+- Hör gut zu und erzähl weiter, was du behalten hast.
+- Alle anderen hören zu: Was fehlt? Was ist neu?
+
+### Varianten
+- **Mit Bild:** Ein Bild beschreiben, das nächste Kind zeichnet nach der Beschreibung.
+
+### Tipps
+- Vorher sagen: Vergessen ist normal, genau darum geht es.
+
+### Wozu
+- zuhören und Wichtiges weitergeben
+- erleben, wie Gerüchte entstehen
+
+## Platsch! {#platsch}
+unter: Lernspiele Mathematik
+kurz: Ein Kind springt mit zwei Beinen ins Wasser, zwei Kinder mit vier Beinen … Der Vers wandert durch den Kreis und wird immer länger.
+dauer: 5–10
+klassen: 1–3
+sozialform: Plenum (Stehkreis)
+bewegung: mittel
+platz: mittel
+material: –
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+tafel: platsch
+
+### So geht's
+1. Alle stehen im Kreis. Jedes Kind sagt reihum einen Teil des Verses: „Ein Kind“ – „mit zwei Beinen“ – „springt ins Wasser“ – „platsch!“
+2. Dann geht es mit zwei Kindern weiter: „Zwei Kinder“ – „mit vier Beinen“ – „springen ins Wasser“ – „platsch!“ – „platsch!“
+3. Es platscht so oft, wie Kinder springen.
+4. Wer „platsch!“ sagt, setzt sich hin. Die anderen machen weiter, bis alle sitzen.
+
+### Für die Kinder
+- Sag den nächsten Teil vom Vers.
+- So viele Kinder, so oft **platsch!**
+- Du sagst „platsch!“? Dann setz dich.
+
+### Varianten
+- **Ohne Hinsetzen:** Bei „platsch!“ hüpft das Kind einmal und bleibt im Spiel.
+- **Andere Tiere:** Frösche mit vier Beinen, Käfer mit sechs, Spinnen mit acht.
+
+### Wozu
+- Zweierreihe sprechen und Verdoppeln üben
+
+## Münzen fühlen {#muenzen-fuehlen}
+unter: Lernspiele Mathematik
+kurz: Münzen wandern hinter dem Rücken durch den Kreis. Wie viel Geld war es zusammen?
+dauer: 10
+klassen: 2–4
+sozialform: Gruppenarbeit (Sitzkreis)
+bewegung: ruhig
+platz: mittel
+material: je Gruppe einige echte Münzen
+wirkung: konzentrierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Sechs bis acht Kinder sitzen im Kreis. Ein Kind hat drei bis fünf Münzen.
+2. Es gibt sie einzeln hinter dem Rücken weiter. Niemand spricht, niemand schaut.
+3. Jedes Kind fühlt den Wert und rechnet im Kopf dazu.
+4. Ist die letzte Münze herum, schreibt jedes Kind seine Summe auf. Dann wird gemeinsam nachgezählt.
+
+### Für die Kinder
+- Fühle die Münze hinter dem Rücken.
+- Merk dir den Wert und rechne dazu.
+- Schreib am Ende die Summe auf.
+
+### Varianten
+- **Leichter:** nur zwei Sorten, z. B. 10 ct und 1 €.
+
+### Tipps
+- Vorher die Münzen vergleichen: Größe, Dicke und Rand fühlen sich verschieden an.
+- Echte Münzen nehmen, Spielgeld fühlt sich anders an. Danach Hände waschen.
+
+### Wozu
+- Münzen kennen und im Kopf addieren
+
+## Zahlenlauf {#zahlenlauf}
+unter: Lernspiele Mathematik
+auch: spiele/Bewegungsspiele
+kurz: Die Ziffern 0 bis 9 liegen verstreut am Boden. Wer läuft das Datum von heute?
+dauer: 10
+klassen: 1–4
+sozialform: Partnerarbeit
+bewegung: viel
+platz: viel
+material: Ziffernkarten 0 bis 9 oder Kreide
+wirkung: aktivierend
+quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
+
+### So geht's
+1. Die Ziffern 0 bis 9 liegen verteilt auf dem Boden.
+2. Ein Kind läuft eine Zahl ab, Ziffer für Ziffer. Kommt eine Ziffer zweimal hintereinander, hüpft es auf der Stelle.
+3. Das Partnerkind schreibt mit und sagt, welche Zahl es war.
+4. Dann wird getauscht.
+
+### Für die Kinder
+- Lauf eine Zahl ab, Ziffer für Ziffer.
+- Das andere Kind schreibt sie auf.
+- Vergleicht: Ist es dieselbe Zahl?
+
+### Varianten
+- Von 0 bis 9 und zurück, das Datum von heute, der eigene Geburtstag, das Ergebnis einer Aufgabe.
+
+### Tipps
+- Mehrere Ziffernfelder auslegen, damit niemand lange wartet. Karten festkleben oder draußen Kreide nehmen.
+
+### Wozu
+- Zahlen in Ziffern zerlegen und richtig aufschreiben

@@ -2366,7 +2366,12 @@ body.ab-zieht-rahmen .ab-zone.weg{opacity:0!important}
 .ab-wspiele span{padding:0 3px 2px}
 .ab-wspiele b{position:absolute;top:7px;left:7px;min-width:18px;height:18px;border-radius:9px;background:var(--akzent);color:#fff;font-size:11px;display:grid;place-items:center}
 /* Spielanleitung (Klassenleben): Spiele als Chips, gruppiert nach Unterbereich */
-.ab-klsp-gr small{display:block;margin:6px 0 3px;font-size:11px;color:var(--grau)}
+.ab-klsp-such{width:100%;box-sizing:border-box;height:32px;margin:0 0 4px;padding:0 10px;border:1px solid var(--linie);border-radius:9px;background:var(--karte);color:inherit;font:inherit;font-size:13px}
+.ab-klsp-wahl details{border-bottom:1px solid var(--linie)}
+.ab-klsp-wahl summary{display:flex;justify-content:space-between;align-items:center;padding:7px 2px;cursor:pointer;font-size:13px;font-weight:700;list-style:none}
+.ab-klsp-wahl summary::-webkit-details-marker{display:none}
+.ab-klsp-wahl summary small{font-weight:600;font-size:11.5px;color:var(--grau)}.ab-klsp-wahl summary small b{color:var(--akzent)}
+.ab-klsp-wahl .ab-klsp{padding:2px 0 10px}.ab-klsp button[hidden]{display:none}
 .ab-klsp{display:flex;flex-wrap:wrap;gap:5px}
 .ab-klsp button{padding:3px 9px;border:1px solid var(--linie);border-radius:999px;background:var(--karte);font-size:12px;color:inherit;opacity:.6}
 .ab-klsp button.an{opacity:1;border-color:var(--akzent);box-shadow:inset 0 0 0 1px var(--akzent)}

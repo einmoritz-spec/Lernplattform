@@ -144,7 +144,7 @@ async function laden() {
   } catch { }
   else {   // ohne Code bleibt „S.“ eine reine Angabe
     const zu = Z.lit.filter(nurMitCode).map(b => `[data-buch^="${b.id}|"]`).join(",");
-    if (zu) document.head.insertAdjacentHTML("beforeend", `<style>:is(.quelle,.im-buch):is(${zu}){cursor:default;text-decoration:none!important}</style>`);
+    if (zu) document.head.insertAdjacentHTML("beforeend", `<style>:is(.quelle,.im-buch,.kl-s):is(${zu}){cursor:default;text-decoration:none!important}</style>`);
   }
   try { Z.hefte = await fetch("daten/zeitschriften.json").then(r => r.json()); } catch { Z.hefte = []; }
   for (const h of Z.hefte) for (const a of h.artikel) { a.heft = h; for (const t of a.themen) (Z.zsThema[t] ||= []).push(a); }

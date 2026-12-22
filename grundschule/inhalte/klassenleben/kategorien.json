@@ -9,7 +9,7 @@
     {"id": "gruppen", "name": "Gruppen bilden", "farbe": "#a0742c", "unter": ["Partner finden", "Gruppen losen", "Feste Teams"]},
     {"id": "kooperativ", "name": "Kooperative Lernformen", "farbe": "#23935a", "unter": ["Think-Pair-Share", "Kugellager", "Gruppenpuzzle", "Lerntempoduett", "Galeriegang", "Placemat", "Mathekonferenz", "Gruppenarbeit"]},
     {"id": "abschluss", "name": "Stundenabschluss und Feedback", "farbe": "#e0761a", "unter": ["Blitzlicht", "Daumenprobe", "Zielscheibe", "Exit-Ticket", "Lerntagebuch"]},
-    {"id": "klassenfuehrung", "name": "Klassenführung", "farbe": "#3a5fc0", "unter": ["Klassenregeln", "Unterrichtsstörungen", "Verstärkersysteme", "Klassenrat", "Streitschlichtung"]},
+    {"id": "klassenfuehrung", "name": "Klassenführung", "farbe": "#3a5fc0", "unter": ["Unterricht im Fluss halten", "Klassenregeln", "Unterrichtsstörungen", "Verstärkersysteme", "Klassenrat", "Streitschlichtung"]},
     {"id": "jahreskreis", "name": "Jahreskreis und Feste", "farbe": "#9a4ec9", "unter": ["Herbst", "Winter", "Frühling", "Sommer", "Schulfeste"]},
     {"id": "vertretung", "name": "Vertretungsstunden", "farbe": "#c2412d", "unter": ["5-Minuten-Füller", "Ganze Stunden", "Material ohne Vorbereitung"]}
   ]

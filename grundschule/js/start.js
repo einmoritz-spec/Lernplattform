@@ -254,7 +254,7 @@
 
   /* Idee für zwischendurch (Klassenleben) */
   async function idee(box, w) {
-    const kl = await C.klassenleben(); const l = kl.eintraege.filter(e => !e.sammlung && (!w.kat || e.kategorie === w.kat));
+    const kl = await C.klassenleben(); const l = kl.eintraege.filter(e => !e.sammlung && e.art !== "wissen" && (!w.kat || e.kategorie === w.kat));
     if (!l.length) { box.innerHTML = kopfW("Idee für zwischendurch") + `<div class="stw-hin">Keine Ideen</div>`; return; }
     const e = l.find(x => x.id === sitzung.idee) || l[Math.floor(Math.random() * l.length)]; sitzung.idee = e.id;
     const kat = kl.kategorien.find(x => x.id === e.kategorie);

@@ -256,3 +256,19 @@
 .klt-lieder button:hover{background:color-mix(in srgb,currentColor 8%,transparent)}
 .klt-lied{position:absolute;inset:8vh 3vw 10vh;display:flex;justify-content:center;align-items:center}
 .klt-lied img{max-height:100%;max-width:92%;object-fit:contain;background:#fff;border-radius:6px;box-shadow:0 4px 22px rgba(0,0,0,.12)}
+
+.klt-regen{text-align:center;font-family:Andika,Nunito,sans-serif}
+.klt-regen .tropfen{display:flex;justify-content:center;gap:.35em;height:1em;margin-bottom:.35em}
+.klt-regen .tropfen i{color:color-mix(in srgb,#2d6cdf 16%,transparent)}.klt-regen .tropfen i.an{color:#2d6cdf}.klt-regen .tropfen i.so{color:#f0a500}
+.klt-regen .tropfen svg{height:1em;width:auto}.klt-regen .so svg{height:1.2em}
+.klt-regen .bild{display:flex;justify-content:center;gap:.8em}.klt-regen .bild svg{width:4.4em;height:4.4em}
+.klt-regen h2{margin:.25em 0 0;font:800 1em/1.1 Nunito,sans-serif}.klt-regen p{margin:.15em 0 0;font-size:.62em;color:var(--grau)}
+.klt-rufwort.reihe{font-size:clamp(34px,min(9vw,15vh),124px)}
+.klt-reihe{display:flex;align-items:center;justify-content:center;gap:2vw;margin-top:7vh;font:700 clamp(22px,3.4vw,60px)/1 Andika,Nunito,sans-serif}
+.klt-reihe span{display:flex;align-items:center;gap:1.1vw}.klt-reihe span i{width:clamp(9px,1.7vw,30px);aspect-ratio:1;border-radius:50%;background:var(--w)}
+.klt-platsch{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4vh;font-family:Andika,Nunito,sans-serif}
+.klt-platsch .kinder{display:flex;justify-content:center}.klt-platsch .kinder svg{--g:min(24vh,20vw,calc(86vw / var(--n)));width:var(--g);height:var(--g)}
+.klt-platsch .vers{display:flex;flex-direction:column;align-items:center;gap:.22em;font-size:clamp(22px,min(7.6vw,7.4vh),84px);line-height:1.15}
+.klt-platsch .vers button{font:800 1em Nunito,sans-serif;color:var(--w);background:var(--karte);border:.06em dashed var(--w);border-radius:.25em;padding:0 .4em;cursor:pointer}.klt-platsch .vers button.auf{border-style:solid;border-color:transparent;background:none;padding:0}
+.klt-platsch .pl{display:flex;flex-wrap:wrap;justify-content:center;gap:.2em .6em;font:800 clamp(18px,min(5vw,4.4vh),50px)/1.1 Nunito,sans-serif;color:#2d6cdf;max-width:88vw}
+@media (orientation:portrait){.klt-reihe{gap:4vw;font-size:6vw}.klt-reihe span i{width:3vw}.klt-reihe span i:nth-child(n+6){display:none}}

@@ -409,6 +409,42 @@
     return M;
   }
 
+  /* ---------- Regenschauer: Bewegungen mit Regenstärke ---------- */
+  const TROPFEN = '<svg viewBox="0 0 24 30"><path d="M12 2C17 10 21 14 21 19.5A9 9 0 0 1 3 19.5C3 14 7 10 12 2z" fill="currentColor"/></svg>';
+  function regenFolgen() {
+    const F = KLFig.F, g = (d, w = 8) => `<path d="${d}" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`, ak = d => `<path class="klf-a" d="${d}" stroke-width="4" stroke-linecap="round" fill="none"/>`;
+    const steh = (beine, zusatz = "") => `<svg class="klf" viewBox="0 0 100 100"><circle cx="50" cy="15" r="8.5" fill="currentColor"/>${g("M50 29V60") + g("M43 35L30 47L39 63") + g("M57 35L70 47L61 63") + g(beine) + ak("M30 62l-8-3M30 70l-8 3M70 62l8-3M70 70l8 3") + zusatz}</svg>`;
+    const schulter = `<svg class="klf" viewBox="0 0 100 100"><circle cx="50" cy="15" r="8.5" fill="currentColor"/>${g("M50 29V60") + g("M45 60L43 92M55 60L57 92") + g("M45 40L24 50L38 31", 7) + g("M55 40L76 50L62 31", 7) + ak("M31 27l-6-6M37 23l-3-8M69 27l6-6M63 23l3-8")}</svg>`;
+    const klopf = steh("M45 60L43 92M55 60L57 92"), stampf = steh("M45 60L43 92M55 60L66 70L65 84", ak("M56 93h20"));
+    const st = [["Es tröpfelt.", "schnipsen", [F.schnipsen]], ["Es regnet.", "auf die Schultern klopfen", [schulter]], ["Es regnet stark.", "auf die Oberschenkel klopfen", [klopf]], ["Es schüttet!", "klopfen und stampfen", [stampf]]];
+    const folge = [0, 1, 2, 3, 2, 1, 0];
+    return [...folge.map(i => `<div class="klt-regen"><div class="tropfen">${[0, 1, 2, 3].map(k => `<i class="${k <= i ? "an" : ""}">${TROPFEN}</i>`).join("")}</div><div class="bild">${st[i][2].join("")}</div><h2>${st[i][0]}</h2><p>${st[i][1]}</p></div>`),
+      `<div class="klt-regen sonne"><div class="tropfen"><i class="so">${SONNE}</i></div><div class="bild">${F.ziel}</div><h2>Die Sonne scheint.</h2><p>Arme hoch</p></div>`];
+  }
+
+  /* ---------- Der Reihe nach ---------- */
+  const REIHEN = [["Geburtstag", "Januar", "Dezember"], ["Vorname", "A", "Z"], ["Schulweg", "kurz", "lang"], ["Buchstaben im Vornamen", "wenige", "viele"], ["Heute aufgestanden", "früh", "spät"], ["Tag des Geburtstags", "1.", "31."]];
+  const reihe = alt => { const r = ohneWdh(REIHEN, alt?.r); return { r, sprich: `${r[0]}. Von ${r[1]} bis ${r[2]}.`, html: `<div class="klt-rufwort reihe">${esc(r[0])}</div><div class="klt-reihe"><b>${esc(r[1])}</b><span>${"<i></i>".repeat(9)}</span><b>${esc(r[2])}</b></div>` }; };
+
+  /* ---------- Platsch! ---------- */
+  function platschModus() {
+    let n = 1, auf = false;
+    const Z = ["", "Ein", "Zwei", "Drei", "Vier", "Fünf", "Sechs", "Sieben", "Acht", "Neun", "Zehn"], B = ["", "zwei", "vier", "sechs", "acht", "zehn", "zwölf", "vierzehn", "sechzehn", "achtzehn", "zwanzig"];
+    const M = {
+      pfeile: true,
+      steuer: () => `<button class="klt-chip" data-vonvorn>Von vorn</button><button class="knopf primaer klt-naechst" data-naechst>${I.weiter}Ein Kind mehr</button>`,
+      zeige(b) {
+        b.innerHTML = `<div class="klt-platsch"><div class="kinder" style="--n:${n}">${`<i>${KLFig.F.abc.D}</i>`.repeat(n)}</div>
+          <div class="vers"><span>${Z[n]} ${n > 1 ? "Kinder" : "Kind"}</span><span>mit <button data-beine class="${auf ? "auf" : ""}">${auf ? B[n] : "?"}</button> Beinen</span><span>${n > 1 ? "springen" : "springt"} ins Wasser</span></div>
+          <div class="pl">${"<b>platsch!</b>".repeat(n)}</div></div>`;
+      },
+      weiter(b, d = 1) { if (n + d < 1 || n + d > 10) return; n += d; auf = false; M.zeige(b); },
+      klick(ev, b) { if (ev.target.closest("[data-beine]")) { auf = !auf; M.zeige(b); return true; } if (ev.target.closest("[data-vonvorn]")) { n = 1; auf = false; M.zeige(b); return true; } },
+      taste(k, b) { if (k === " ") { if (auf) M.weiter(b); else { auf = true; M.zeige(b); } return true; } },
+    };
+    return M;
+  }
+
   /* ---------- Reiter je Eintrag ---------- */
   function modi(e) {
     const m = [];
@@ -423,6 +459,9 @@
       "abc": ["ABC", abcModus],
       "pferderennen": ["Rennen", pferdModus],
       "klatsch-yoga": ["Stufen", klatschModus],
+      "regenschauer": ["Regen", () => folien(regenFolgen(), { auto: 8 })],
+      "der-reihe-nach": ["Rufer", () => rufer(reihe, { takte: [60, 90, 120], takt: 90 })],
+      "platsch": ["Vers", platschModus],
       "zehner": ["Zähler", zehnerModus],
       "liederbuch": ["Lieder", liederModus],
       "dobble": ["Countdown", () => countdownModus("Aufdecken!")],

@@ -43,6 +43,7 @@
   }
   function karte(e, katId) {
     if (e.sammlung) return sammelKarte(e);
+    if (e.art === "wissen") return `<a class="kl-k kl-wissen" href="#/gestalten/klassenleben/${katId}/${e.id}" data-eintrag="${e.id}"><div class="kl-k-kopf"><h4>${esc(e.titel)}</h4></div><p>${esc(e.kurz)}</p></a>`;
     return `<a class="kl-k w-${e.wirkung}" href="#/gestalten/klassenleben/${katId}/${e.id}" data-eintrag="${e.id}">
       <div class="kl-k-kopf"><h4>${esc(e.titel)}</h4>${pegel(e)}</div>
       <p>${esc(e.kurz)}</p>
@@ -98,7 +99,7 @@
     const zsGr = kat.unter.map(u => [u, zs.filter(([zu]) => zu === u).map(x => x[1])]).filter(([, l]) => l.length);
     ziel.innerHTML = `
       <div class="kl-kopf"><img src="bilder/gestalten/${kat.id}.svg" alt=""><h1>${esc(kat.name)}</h1></div>
-      ${alle.length ? filterLeiste(sichtbar.length) : ""}
+      ${alle.some(e => e.art !== "wissen") ? filterLeiste(sichtbar.length) : ""}
       ${gruppenHtml(mit.filter(([, l]) => l.length), kat)}
       ${alle.length && !sichtbar.length ? `<div class="kl-nichts">Keine Idee passt zu diesen Filtern. <button class="kl-chip" data-zuruecksetzen>Filter aus</button></div>` : ""}
       ${zsGr.length ? `<section class="kl-zs"><h2>Aus den Zeitschriften</h2>${zsGr.map(([u, l]) => `<h3 class="gs-gruppe">${esc(u)}</h3>${window.Portal.zsKarten(l)}`).join("")}</section>` : ""}
@@ -131,7 +132,7 @@
     const q = e.quelle || {};
     if (q.werk) return `<span>Quelle: fit4future Bewegungspausen, Karte ${q.karte.startsWith("A") ? "Aktivierung" : "Entspannung"} ${q.karte.slice(1)}</span>
       <a class="kl-s" href="#" data-buch="${q.werk}|${q.seite}" data-tip="Originalkarte öffnen (S. ${q.seite} im Kartenset)">S. ${q.seite}</a>`;
-    if (q.liste) return `<span>Quelle:</span> ${q.liste.map(w => w.blatt !== undefined ? `<span>${esc(w.text)}</span> <a class="kl-s" href="#" data-buch="${w.werk}|${esc(w.seite)}" data-tip="${w.blatt ? `öffnet das Blatt „${esc(w.blatt)}“` : "öffnet die Liste aller Blätter"}">Material</a>` : `<span>${esc(w.text)}</span> <a class="kl-s" href="#" data-buch="${w.werk}|${w.seite.split(/[,–-]/)[0].trim()}" data-tip="${esc(w.text)}, S. ${esc(w.seite)} öffnen">S. ${esc(w.seite)}</a>`).join("<span> · </span>")}`;
+    if (q.liste) return `<span>Quelle:</span> ${q.liste.map(w => w.blatt !== undefined ? `<span>${esc(w.text)}</span> <a class="kl-s" href="#" data-buch="${w.werk}|${esc(w.seite)}" data-tip="${w.blatt ? `öffnet das Blatt „${esc(w.blatt)}“` : "öffnet die Liste aller Blätter"}">Material</a>` : `<span>${esc(w.text)}</span> <a class="kl-s" href="#" data-buch="${w.werk}|${w.seite.split(/[,–-]/)[0].trim()}" data-tip="${esc(w.text)}, S. ${esc(w.seite)}">S. ${esc(w.seite)}</a>`).join("<span> · </span>")}`;
     return `<span>Quelle: ${esc(q.text)}</span>`;
   }
   function abschnitt(a) {
@@ -150,8 +151,9 @@
         <button class="kl-tafelknopf" data-tafel>${IC.tafel}An der Tafel zeigen</button>
         ${e.kategorie === "spiele" || (e.auch || []).some(a => a[0] === "spiele") ? `<button class="kl-tafelknopf kl-blatt" data-baustein='${JSON.stringify({ typ: "klspiel", d: { spiele: [e.id] } })}'>${IC.blatt}Anleitung aufs Arbeitsblatt</button>` : ""}
         ${e.blatt ? `<button class="kl-tafelknopf kl-blatt" data-baustein='${JSON.stringify({ typ: e.blatt, d: {} })}'>${IC.blatt}Karten aufs Arbeitsblatt</button>` : ""}</section>` : "")
-      + ["Wozu", "Grenzen"].filter(t => ab[t]).map(t => abschnitt(ab[t])).join("")
-      + e.abschnitte.filter(a => !["So geht's", "Varianten", "Tipps", "Druckvorlagen", "Wozu", "Grenzen"].includes(a.titel)).map(abschnitt).join("");
+      + ["Wozu", "Grenzen"].filter(t => e.art !== "wissen" && ab[t]).map(t => abschnitt(ab[t])).join("")
+      + e.abschnitte.filter(a => e.art !== "wissen" && !["So geht's", "Varianten", "Tipps", "Druckvorlagen", "Wozu", "Grenzen"].includes(a.titel)).map(abschnitt).join("");
+    const wissenL = ["Was die Forschung zeigt", "Darauf kommt es an", "Beispiel"], wl = e.abschnitte.filter(a => wissenL.includes(a.titel)).map(abschnitt).join(""), wr = e.abschnitte.filter(a => !wissenL.includes(a.titel)).map(abschnitt).join("");
     const abc = e.abc ? `<section class="kl-ab kl-abc-liste"><h3>Das ABC</h3><div>${e.abc.map(([b, t], i) => `<span class="c${i % 5}"><b>${b}</b>${esc(t)}</span>`).join("")}</div></section>` : "";
     const el = document.createElement("div");
     el.className = "kl-pop"; el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true"); el.setAttribute("aria-label", e.titel);
@@ -165,16 +167,16 @@
           <button class="kl-rund" data-zu data-tip="Schließen (Esc)" aria-label="Schließen">${IC.zu}</button>
         </div>
       </header>
-      <dl class="kl-fakten">
+      ${e.art === "wissen" ? "" : `<dl class="kl-fakten">
         <div><dt>${IC.uhr}Dauer</dt><dd>${minuten(e)}</dd></div>
         <div><dt>${IC.klasse}Klasse</dt><dd>${esc(e.klassen)}</dd></div>
         <div><dt>${IC.leute}Sozialform</dt><dd>${esc(e.sozialform)}</dd></div>
         <div><dt>${pegel(e, true)}Bewegung</dt><dd>${esc(e.bewegung)} · ${WIRKUNG[e.wirkung]}</dd></div>
         <div><dt>${IC.raum}Platz</dt><dd>${esc(e.platz)}</dd></div>
         <div class="${e.ohneMaterial ? "" : "mat"}"><dt>${IC.kiste}Material</dt><dd>${e.ohneMaterial ? "keins" : esc(e.material)}</dd></div>
-      </dl>
+      </dl>`}
       ${e.link ? `<a class="kl-extern" href="${esc(e.link.url)}" target="_blank" rel="noopener">${IC.extern}${esc(e.link.text)}</a>` : ""}
-      <div class="kl-spalten"><div>${links}</div><div>${rechts}</div></div>
+      <div class="kl-spalten">${e.art === "wissen" ? `<div>${wl}</div><div>${wr}</div>` : `<div>${links}</div><div>${rechts}</div>`}</div>
       ${abc}
       <footer class="kl-box-fuss">${quelleHtml(e)}${e.geaendert ? `<details><summary>Gegenüber der Vorlage geändert</summary>${e.geaendert}</details>` : ""}</footer>
     </article>`;

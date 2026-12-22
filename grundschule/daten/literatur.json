@@ -25223,5 +25223,28 @@
       "url": "https://www.stadt-koeln.de/leben-in-koeln/klima-umwelt-tiere/umweltbildung/die-schulgartenplanung"
     },
     "web": true
+  },
+  {
+    "id": "kjaervik24",
+    "kurz": "Kjærvik und Bushman 2024: Was gegen Wut hilft",
+    "titel": "A meta-analytic review of anger management activities that increase or decrease arousal: What fuels or douses rage?",
+    "autoren": "Kjærvik, S. L., Bushman, B. J.",
+    "verlag": "Clinical Psychology Review",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "gestalten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.1016/j.cpr.2024.102414",
+    "web": true,
+    "apa": {
+      "autoren": [
+        "Kjærvik, S. L.",
+        "Bushman, B. J."
+      ],
+      "verlag": "Clinical Psychology Review, 109, 102414",
+      "url": "https://doi.org/10.1016/j.cpr.2024.102414"
+    }
   }
 ]

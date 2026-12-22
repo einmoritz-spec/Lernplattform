@@ -40,6 +40,17 @@ function kartenSvg(d, c, k, w, h) {
   }
   return "";
 }
+/* Auswahl: Kategorien zugeklappt, Suche über alle Spiele; Zustand bleibt beim Neuzeichnen der Seitenleiste */
+const offen = new Set(); let such = "";
+const klein = t => String(t).toLowerCase(), passt = k => !such || klein(k.titel + " " + k.unter).includes(klein(such));
+document.addEventListener("input", e => {
+  const f = e.target.closest?.(".ab-klsp-such"); if (!f) return;
+  such = f.value.trim();
+  f.parentElement.querySelectorAll("details").forEach(d => { let n = 0;
+    d.querySelectorAll("[data-id]").forEach(b => { b.hidden = !passt(karte(b.dataset.id)); n += !b.hidden; });
+    d.hidden = !n; d.open = such ? n > 0 : offen.has(d.dataset.u); });
+});
+document.addEventListener("click", e => { const d = e.target.closest?.(".ab-klsp-wahl summary")?.parentElement; if (d && !such) offen[d.open ? "delete" : "add"](d.dataset.u); });
 baustein("klspiel", {
   blatt: () => AB.BOGEN_BLATT(),
   name: "Spielanleitung", kat: "material", ohneBeispiel: true, neu: true,
@@ -49,7 +60,8 @@ baustein("klspiel", {
   f: [
     { t: "eigen", k: "spiele", l: "Spiele", html: d => { const an = liste(d), gr = new Map();
       for (const k of K()) { if (!gr.has(k.unter)) gr.set(k.unter, []); gr.get(k.unter).push(k); }
-      return [...gr].map(([u, l]) => `<div class="ab-klsp-gr"><small>${esc(u)}</small><div class="ab-klsp">${l.map(k => `<button class="${an.includes(k.id) ? "an" : ""}" data-a="spiel" data-id="${k.id}">${esc(k.titel)}</button>`).join("")}</div></div>`).join(""); } },
+      return `<div class="ab-klsp-wahl"><input type="search" class="ab-klsp-such" placeholder="Suchen …" autocomplete="off" spellcheck="false" value="${esc(such)}">${[...gr].map(([u, l]) => { const n = l.filter(k => an.includes(k.id)).length, da = l.filter(passt).length;
+        return `<details data-u="${esc(u)}"${such ? (da ? " open" : " hidden") : offen.has(u) ? " open" : ""}><summary>${esc(u)}<small>${n ? `<b>${n}</b> / ` : ""}${l.length}</small></summary><div class="ab-klsp">${l.map(k => `<button class="${an.includes(k.id) ? "an" : ""}" data-a="spiel" data-id="${k.id}"${passt(k) ? "" : " hidden"}>${esc(k.titel)}</button>`).join("")}</div></details>`; }).join("")}</div>`; } },
     { t: "wahl", k: "groesse", l: "Größe", o: [["ganz", "Ganze Seite"], ["halb", "Halbe Seite"], ["viertel", "Viertel"]] },
     { t: "an", k: "fuellen", l: "Seite mit Kopien füllen", standard: true, wenn: d => d.groesse !== "ganz" },
     { t: "an", k: "farbig", l: "Farbig", standard: true },
