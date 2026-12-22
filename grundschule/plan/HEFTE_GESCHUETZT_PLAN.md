@@ -12,6 +12,6 @@ Auftrag 21. Dez. 2026: keine Verschlüsselung, nur die Zeitschriften (nicht die 
 
 ## Reihenfolge
 1. [x] Trennen, Worker, Portal; mit Code Seite für Seite gleich wie vorher (59 Seiten verglichen)
-2. [ ] Moritz: privates Repo anlegen, in Cloudflare verbinden, Code festlegen
-3. [ ] Branch `hefte-geschuetzt` nach main, Moritz testet Handy, Tablet, PC
+2. [x] Moritz: privates Repo anlegen, in Cloudflare verbinden, Code festlegen
+3. [x] Auf main (22. Dez. 2026); [ ] Moritz testet Handy, Tablet, PC
 4. [ ] Erst nach seiner Freigabe: Heft-PDFs aus `lernplattform-dateien` löschen, Verlauf beider öffentlicher Repos bereinigen
