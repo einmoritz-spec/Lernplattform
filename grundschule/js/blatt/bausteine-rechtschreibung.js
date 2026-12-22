@@ -36,7 +36,7 @@ const haken = (x, y) => pf(`M${r2(x + 1)} ${r2(y + 3)} l1.700 2 l3.300 -4.500`, 
    ===================================================================== */
 const VOK = /[aeiouäöüyAEIOUÄÖÜ]/;
 const zimmer = s => { let a = 0; while (a < s.length && !VOK.test(s[a])) a++; let b = a; while (b < s.length && VOK.test(s[b])) b++; return [s.slice(0, a), s.slice(a, b), s.slice(b)]; };
-const WH = { lang: { name: "Hüte und Hütte", w: "Ha-se\nTan-te\nHü-te\nHüt-te\nRo-sen\nRol-len", l: "Zum Beispiel: Ist das Zimmer leer, klingt der Selbstlaut lang. Ist es besetzt, klingt er kurz." }, ie: { name: "Biene und Birne", w: "Bie-ne\nBir-ne\nZie-ge\nHil-fe\nFlie-gen\nFin-ger", l: "Zum Beispiel: Ist das Zimmer leer, steht ie. Ist es besetzt, steht i." } };
+const WH = { lang: { name: "Hüte und Hütte", bsp: ["Na-se", "Lam-pe"], w: "Ha-se\nTan-te\nHü-te\nHüt-te\nRo-sen\nRol-len", l: "Zum Beispiel: Ist das Zimmer leer, klingt der Selbstlaut lang. Ist es besetzt, klingt er kurz." }, ie: { name: "Biene und Birne", bsp: ["Wie-se", "Kin-der"], w: "Bie-ne\nBir-ne\nZie-ge\nHil-fe\nFlie-gen\nFin-ger", l: "Zum Beispiel: Ist das Zimmer leer, steht ie. Ist es besetzt, steht i." } };
 const WH_ANW = "Schreibe die Wörter in die Häuser.", WHF = ["Bei welchen Wörtern bleibt das dritte Zimmer im Haus leer?", "Lies die Wörter laut. Was fällt dir auf?"];
 function haus(c, x, y, b, w, loes) {
   const h = b * 1.360, gh = b * 1.140, yg = y + h - gh; let s = pf(`M${r2(x - b * .18)} ${r2(y)} L${r2(x + b * 1.500)} ${r2(y - b)} L${r2(x + b * 3.180)} ${r2(y)}`, { d: .7 }) + re(x, y, b * 3, h, { rx: 0, d: .7 }) + re(x + b * 3, yg, b * 3, gh, { rx: 0, d: .7 });
@@ -52,7 +52,9 @@ baustein("worthaus", {
   f: [{ t: "wahl", k: "satz", l: "Wörter", o: [["lang", WH.lang.name], ["ie", WH.ie.name], ["eigen", "Eigene Wörter"]], std: "lang" }, { t: "lang", k: "text", l: "Wörter mit Trennstrich (Ha-se)", zeilen: 6, wenn: d => d.satz === "eigen" }],
   render(d, c) {
     const halb = c.w < 120, P = WH[d.satz], wt = zeilen(P ? P.w : d.text).map(q => q.split("-")).filter(q => q.length === 2).slice(0, halb ? 4 : 8), br = [], W = wt.map(q => [...zimmer(q[0]), ...zimmer(q[1])]);
-    const bs = halb ? 6 : 10; let s = haus(c, bs * .3, bs + 1, bs, ["l", "e", "", "b", "e", "n"]) + haus(c, c.w / 2 + bs * .8, bs + 1, bs, ["h", "e", "l", "f", "e", "n"]), y = bs * 2.500 + 5;
+    const bs = halb ? 6 : 10; let s = "", y = bs * 2.500 + 5;
+    /* zwei fertige Beispiele: Wort steht ganz über der Garage, darunter in den Zimmern */
+    (P || WH.lang).bsp.forEach((t, i) => { const q = t.split("-"), hx = i ? c.w / 2 + bs * .3 : bs * .3; s += haus(c, hx, bs + 1, bs, [...zimmer(q[0]), ...zimmer(q[1])]) + TX(c, hx + bs * 3.500, bs * .9 - .5, q.join(""), { size: c.size * (halb ? 1 : 1.200) }); });
     /* Wortspeicher */
     let x = 5, yy = y + 9; const g0 = halb ? 7 : 11; let bank = "";
     for (const q of wt) { const t = q.join(""), b = mm(c, t); if (x > 5 && x + b > c.w - 4) { x = 5; yy += 9; } bank += TX(c, x, yy, t); x += b + g0; }
