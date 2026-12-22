@@ -11198,6 +11198,220 @@
     "web": true
   },
   {
+    "id": "adabr",
+    "kurz": "AdA: Brötchen",
+    "titel": "Brötchen / Semmel",
+    "autoren": "Elspaß, S.; Möller, R.",
+    "verlag": "Atlas zur deutschen Alltagssprache",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.atlas-alltagssprache.de/brotchen/",
+    "apa": {
+      "autoren": [
+        "Elspaß, S.",
+        "Möller, R."
+      ],
+      "verlag": "Atlas zur deutschen Alltagssprache",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.atlas-alltagssprache.de/brotchen/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "adapf",
+    "kurz": "AdA: Berliner/Krapfen",
+    "titel": "Berliner / Krapfen",
+    "autoren": "Elspaß, S.; Möller, R.",
+    "verlag": "Atlas zur deutschen Alltagssprache",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.atlas-alltagssprache.de/runde-4/f03/",
+    "apa": {
+      "autoren": [
+        "Elspaß, S.",
+        "Möller, R."
+      ],
+      "verlag": "Atlas zur deutschen Alltagssprache",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.atlas-alltagssprache.de/runde-4/f03/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "adamoe",
+    "kurz": "AdA: Möhre/Karotte",
+    "titel": "Möhre / Karotte",
+    "autoren": "Elspaß, S.; Möller, R.",
+    "verlag": "Atlas zur deutschen Alltagssprache",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.atlas-alltagssprache.de/mohre/",
+    "apa": {
+      "autoren": [
+        "Elspaß, S.",
+        "Möller, R."
+      ],
+      "verlag": "Atlas zur deutschen Alltagssprache",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.atlas-alltagssprache.de/mohre/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "adaka",
+    "kurz": "AdA: Endstück des Brotes",
+    "titel": "Anfangs- oder Endstück des Brotes",
+    "autoren": "Elspaß, S.; Möller, R.",
+    "verlag": "Atlas zur deutschen Alltagssprache",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.atlas-alltagssprache.de/r10-f3h/",
+    "apa": {
+      "autoren": [
+        "Elspaß, S.",
+        "Möller, R."
+      ],
+      "verlag": "Atlas zur deutschen Alltagssprache",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.atlas-alltagssprache.de/r10-f3h/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "wals138",
+    "kurz": "Dahl: Tea (WALS)",
+    "titel": "Tea",
+    "autoren": "Dahl, Ö.",
+    "verlag": "The World Atlas of Language Structures Online",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://wals.info/chapter/138",
+    "apa": {
+      "autoren": [
+        "Dahl, Ö."
+      ],
+      "verlag": "The World Atlas of Language Structures Online",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://wals.info/chapter/138"
+    },
+    "web": true
+  },
+  {
+    "id": "jurtee",
+    "kurz": "Jurafsky: Tea",
+    "titel": "Tea",
+    "autoren": "Jurafsky, D.",
+    "verlag": "Encyclopedia of Chinese Language and Linguistics, Brill",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://web.stanford.edu/~jurafsky/pubs/tea.pdf",
+    "apa": {
+      "autoren": [
+        "Jurafsky, D."
+      ],
+      "verlag": "Encyclopedia of Chinese Language and Linguistics, Brill",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://web.stanford.edu/~jurafsky/pubs/tea.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "duotier",
+    "kurz": "Duolingo: Tierlaute",
+    "titel": "Animal sounds in different languages",
+    "autoren": "",
+    "verlag": "Duolingo",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://blog.duolingo.com/animal-sounds-in-different-languages",
+    "apa": {
+      "org": "Duolingo",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://blog.duolingo.com/animal-sounds-in-different-languages",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "jaegtu",
+    "kurz": "Jäger & Marinica: Thüringische Dialekte",
+    "titel": "Syntax thüringischer Dialekte: Ergebnisse einer Pilotstudie",
+    "autoren": "Jäger, A.; Marinica, C.",
+    "verlag": "SaRDiS 2023, Universität des Saarlandes",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.sardis.uni-saarland.de/abstracts/jaeger23.pdf",
+    "apa": {
+      "autoren": [
+        "Jäger, A.",
+        "Marinica, C."
+      ],
+      "verlag": "SaRDiS 2023, Universität des Saarlandes",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.sardis.uni-saarland.de/abstracts/jaeger23.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "idgsdgs",
+    "kurz": "IDGS Hamburg: DGS",
+    "titel": "Deutsche Gebärdensprache (DGS)",
+    "autoren": "Zienert, H.",
+    "verlag": "Institut für Deutsche Gebärdensprache, Universität Hamburg",
+    "jahr": "2008",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.idgs.uni-hamburg.de/taubwissen/sprache-kultur/dgs.html",
+    "apa": {
+      "autoren": [
+        "Zienert, H."
+      ],
+      "verlag": "Institut für Deutsche Gebärdensprache, Universität Hamburg",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.idgs.uni-hamburg.de/taubwissen/sprache-kultur/dgs.html"
+    },
+    "web": true
+  },
+  {
     "id": "ovgund",
     "kurz": "OVGU Magdeburg: Niederdeutsch in Sachsen-Anhalt",
     "titel": "Wie steht es um Nedderdütsch in Sassen-Anholt? (Pressemitteilung Nr. 94/2023)",
