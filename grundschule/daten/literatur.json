@@ -24296,5 +24296,85 @@
       "url": "https://www.zfk.de/wasser-abwasser/wasser/thueringen-talsperren-gut-gefuellt"
     },
     "web": true
+  },
+  {
+    "id": "spekthoehe",
+    "kurz": "Spektrum: Höhenschichten",
+    "titel": "Höhenschichten. Lexikon der Kartographie und Geomatik",
+    "autoren": "",
+    "verlag": "Spektrum.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/kartographie-geomatik/hoehenschichten/2208",
+    "apa": {
+      "org": "Spektrum.de",
+      "ohneJahr": true,
+      "url": "https://www.spektrum.de/lexikon/kartographie-geomatik/hoehenschichten/2208"
+    },
+    "web": true
+  },
+  {
+    "id": "spektsuch",
+    "kurz": "Spektrum: Suchnetz",
+    "titel": "Suchnetz. Lexikon der Kartographie und Geomatik",
+    "autoren": "",
+    "verlag": "Spektrum.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/kartographie-geomatik/suchnetz/4762",
+    "apa": {
+      "org": "Spektrum.de",
+      "ohneJahr": true,
+      "url": "https://www.spektrum.de/lexikon/kartographie-geomatik/suchnetz/4762"
+    },
+    "web": true
+  },
+  {
+    "id": "spektvogel",
+    "kurz": "Spektrum: Vogelschaukarte",
+    "titel": "Vogelschaukarte. Lexikon der Geowissenschaften",
+    "autoren": "",
+    "verlag": "Spektrum.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/geowissenschaften/vogelschaukarte/17710",
+    "apa": {
+      "org": "Spektrum.de",
+      "ohneJahr": true,
+      "url": "https://www.spektrum.de/lexikon/geowissenschaften/vogelschaukarte/17710"
+    },
+    "web": true
+  },
+  {
+    "id": "esrinord",
+    "kurz": "Esri: Nordpfeile",
+    "titel": "Nordpfeile",
+    "autoren": "",
+    "verlag": "Esri",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doc.arcgis.com/de/allsource/1.3/production/north-arrows.htm",
+    "apa": {
+      "org": "Esri",
+      "ohneJahr": true,
+      "url": "https://doc.arcgis.com/de/allsource/1.3/production/north-arrows.htm"
+    },
+    "web": true
   }
 ]
