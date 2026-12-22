@@ -90,7 +90,7 @@ baustein("stationen", {
     { t: "an", k: "extra", l: "Zusatzversuch", wenn: d => liste(d).some(id => st(id).versuche.some(v => v.extra)) },
     { t: "zahl", k: "nr", l: "Nummer", min: 1, max: 30, step: 1 },
     { t: "wahl", k: "schrift", l: "Schrift", o: [["andika", "Andika"], ["blatt", "Wie das Blatt"]] },
-    { t: "an", k: "quelle", l: "Quelle angeben", standard: true },
+    { t: "an", k: "quelle", l: "Quelle angeben", standard: true, wenn: d => liste(d).some(id => st(id).quelle) },
   ],
   gen(d) { d.karten = liste(d); },
   render(d, c) {

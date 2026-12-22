@@ -21537,6 +21537,28 @@
     }
   },
   {
+    "id": "tmwk",
+    "kurz": "Technik kinderleicht",
+    "titel": "Technik kinderleicht! Winterliche Klänge",
+    "autoren": "",
+    "verlag": "Technisches Museum Wien",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "seitenkarte": {
+      "76": 1
+    },
+    "drive": "",
+    "pdf": "https://www.technischesmuseum.at/jart/prj3/tmw/data/uploads/Experimente/Winter/winterliche%20Kl%C3%A4nge.pdf",
+    "apa": {
+      "org": "Technisches Museum Wien",
+      "ohneJahr": true,
+      "url": "https://www.technischesmuseum.at/jart/prj3/tmw/data/uploads/Experimente/Winter/winterliche%20Kl%C3%A4nge.pdf"
+    }
+  },
+  {
     "id": "kintsch",
     "kurz": "Klassenkiste Schall",
     "titel": "Die KiNT-Boxen – Kinder lernen Naturwissenschaft und Technik. Klassenkisten für den Sachunterricht. Paket 3: Schall – was ist das?",

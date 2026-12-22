@@ -132,17 +132,20 @@ const gemessen = (art, svg, w, fn) => {
   if (sicher) { if (MESS.size > 600) MESS.clear(); MESS.set(key, r); }
   return r;
 };
-/* laufen Texte ineinander? (z. B. Spaltenköpfe, die zu schmal sind) – Werte in mm */
-function ueberlappt(svg) {
+/* laufen Texte ineinander? (z. B. Spaltenköpfe, die zu schmal sind) – Werte in mm.
+   br = Seitenumbrüche: Texte auf verschiedenen Seiten können sich nicht berühren (Quellenzeile unten, große Nummer oben auf der nächsten Karte) */
+function ueberlappt(svg, br = []) {
   if (typeof document === "undefined" || !svg) return false;
-  return gemessen("u", svg, 0, () => {
+  return gemessen("u", svg, br.join(), () => {
   messVorbereiten();
   messSvg.setAttribute("viewBox", "0 0 100 100"); messSvg.setAttribute("width", "1000"); messSvg.setAttribute("height", "1000");
   messSvg.innerHTML = svg;
   try {
+    const oben = messSvg.getBoundingClientRect().top / 10, seite = q => { const y = (q.o + q.u) / 2 - oben; let n = 0; while (n < br.length && br[n] <= y) n++; return n; };
     const T = [...messSvg.querySelectorAll("text")].map(el => { const q = el.getBoundingClientRect(); return { t: el.textContent, l: q.left / 10, r: q.right / 10, o: q.top / 10, u: q.bottom / 10 }; }).filter(q => q.t.trim().length > 1 && q.r - q.l > .8);
     for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) {
-      const a = T[i], b = T[j], ix = Math.min(a.r, b.r) - Math.max(a.l, b.l), iy = Math.min(a.u, b.u) - Math.max(a.o, b.o);
+      const a = T[i], b = T[j]; if (br.length && seite(a) !== seite(b)) continue;
+      const ix = Math.min(a.r, b.r) - Math.max(a.l, b.l), iy = Math.min(a.u, b.u) - Math.max(a.o, b.o);
       if (iy < Math.min(a.u - a.o, b.u - b.o) * .5) continue;
       if (Math.abs(a.l - b.l) < .3 && Math.abs(a.o - b.o) < .3) continue; // bewusst übereinander (Lösung o. Ä.)
       if (ix > Math.max(.8, .25 * Math.min(a.r - a.l, b.r - b.l))) return true;
@@ -250,7 +253,7 @@ function rendereInnen(b, c, nr) {
       // Sicherheitsnetz: ragt der Inhalt über die Breite hinaus, für eine passende größere Breite anordnen und verkleinern
       let skEff = skFaktor(b);
       // Aufgaben- und Lösungsfassung gleich behandeln: immer auch die jeweils andere Fassung messen
-      const mitLoes = (bb, sv, nurRand) => { if (!def) return 0; let u = ueberstand(sv, c.w); if (!nurRand && u < .8 && (zh || ueberlappt(sv))) u = c.w * .1; try { const andere = AB.txPause(() => AB.mitLesehilfe(lhB, () => skaliert(bb, { ...c, loes: !c.loes }, cc => def.render(JSON.parse(JSON.stringify(bb)), cc)))); u = Math.max(u, ueberstand(andere.svg, c.w)); } catch {} return u; };
+      const mitLoes = (bb, sv, nurRand) => { if (!def) return 0; let u = ueberstand(sv, c.w); if (!nurRand && u < .8 && (zh || ueberlappt(sv, body.br))) u = c.w * .1; try { const andere = AB.txPause(() => AB.mitLesehilfe(lhB, () => skaliert(bb, { ...c, loes: !c.loes }, cc => def.render(JSON.parse(JSON.stringify(bb)), cc)))); u = Math.max(u, ueberstand(andere.svg, c.w)); } catch {} return u; };
       for (let n = 0; def && n < 6; n++) {
         const ueber = mitLoes(n ? { ...b, sk: skEff } : b, body.svg); if (ueber < .8) break;
         skEff = skEff * c.w / (c.w + ueber);
@@ -261,7 +264,7 @@ function rendereInnen(b, c, nr) {
         zh = AB.zerhackt() > z0;
         body.autoSk = skEff;
       }
-      eng = !!def && (zh || ueberlappt(body.svg));
+      eng = !!def && (zh || ueberlappt(body.svg, body.br));
       { // Rest: ohne neues Anordnen exakt passend verkleinern
         const ueber = def ? mitLoes({ ...b, sk: skEff }, body.svg, true) : 0;
         if (ueber >= .8) { const f = c.w / (c.w + ueber); restF = f; const sc = z => ({ ...z, x: (z.x || 0) * f, y: (z.y || 0) * f, w: (z.w || 0) * f, h: (z.h || 0) * f });
