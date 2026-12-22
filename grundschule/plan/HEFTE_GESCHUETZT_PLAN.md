@@ -13,4 +13,4 @@ Auftrag 21. Dez. 2026: keine Verschlüsselung, nur die Zeitschriften (nicht die 
 ## Stand 22. Dez. 2026
 - Eingerichtet, live und von Moritz auf seinen Geräten getestet.
 - Heft-PDFs aus `lernplattform-dateien` und alle Heftinhalte aus dem Verlauf beider öffentlicher Repos entfernt. Alte Klone nicht mehr verwenden, sondern neu klonen – sonst kommt der alte Verlauf zurück.
-- Offen: Pull Request 1 enthält noch alte Heftdateien (nur der GitHub-Support kann ihn entfernen, oder das Repo neu anlegen).
+- Beide öffentliche Repos am 22. Dez. 2026 neu angelegt; die alten liegen privat als `Lernplattform-alt` und `Lernplattform-Dateien-Alt`.
