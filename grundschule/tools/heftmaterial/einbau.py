@@ -23,7 +23,7 @@ TON, FILM = (".mp3", ".m4a", ".webm", ".wav"), (".mp4", ".mov")
 norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")).strip()
 
 
-WEG = re.compile(r"^(name|datum|arbeitsblatt|kopiervorlage|material|infoblatt|info|inhalt|übersicht|vorlage|bildkarten?|wortkarten?|karteikarte.*|lösung(en)?|checkliste|gedicht|text|lesetext|tipp|m ?\d+\w?|\d+|.*©.*|.*friedrich verlag.*|.*grundschule deutsch.*|.*zum beitrag.*|https?:.*)[: _]*$", re.I)
+WEG = re.compile(r"^(name|datum|arbeitsblatt|kopiervorlage|material|infoblatt|info|inhalt|übersicht|vorlage|bildkarten?|wortkarten?|karteikarte.*|lösung(en)?|checkliste|gedicht|text|lesetext|tipp|m ?\d+\w?|\d+|.*©.*|.*friedrich verlag.*|.*grundschule (deutsch|mathematik|sachunterricht).*|.*zum beitrag.*|https?:.*)[: _]*$", re.I)
 
 
 def sauber(t):
@@ -69,8 +69,10 @@ def kaesten(heft, versatz, artikel):
             if s is None or s in out: continue
             unter, y = {}, r.y1; akt = None
             for q, z in sorted(((q, z) for q, z in zeilen if q.y0 >= r.y1 - 2 and abs(q.x0 - r.x0) < 40 and q.y1 < r.y1 + 330), key=lambda x: (round(x[0].y0), x[0].x0)):
-                if q.y0 - y > 26 or re.match(r"^(M )?MATERIAL(BEILAGE|PAKET)", z): break
+                if q.y0 - y > 26 or re.match(r"^(M )?MATERIAL(BEILAGE|PAKET)", z) or re.match(r"(?i)^(zusätzlich|weitere materialien)", z): break
                 y = max(y, q.y1); m = re.match(r"^M ?(\d+)(?:\s*[–-]\s*M? ?(\d+))?\s*[:|]?\s*(.*)$", z)
+                if not m and heft.startswith("gm"):      # Mathematik zählt ohne „M“: nur fortlaufende Nummern gelten
+                    n = re.match(r"^(\d{1,2})(?:\s*[–-]\s*(\d{1,2}))?\s+(\D.*)$", z); m = n if n and (akt is None or int(n[1]) > int(akt)) else None
                 if m:
                     akt = m[1]; unter[akt] = [m[3].strip(), m[2]]
                 elif akt and len(z) > 1 and not re.match(r"^(WORD|PDF|AUDIO)\b", z): unter[akt][0] = (unter[akt][0] + " " + z).strip()
@@ -105,7 +107,8 @@ def zerlegen(name):
     """18785-004_GSD73_Klassenlektuere_M1.pdf → (4, „1“, „a“, Rest)"""
     stamm = unicodedata.normalize("NFC", Path(name).stem)
     g = re.match(r"^\d+-(\d+)_", stamm); rest = re.sub(r"^\d+-\d+_", "", stamm); rest = re.sub(r"^(20\d\d_)?GS[DMS]?[_-]?\d{2,3}[_-]?(20\d\d_?)?", "", rest, flags=re.I)
-    m = re.search(r"(?:^|_)M(\d+(?:-\d+)?)([a-z]?)(?=_|$|\.)", rest, re.I)
+    rest = re.sub(r"^\d\d(-\d\d)?_", "", rest)      # Mathematik: Seiten des Beitrags im Namen, z. B. 12-15_
+    m = re.search(r"(?:^|_)M_?(\d+(?:-\d+)?)([a-z]?)(?=_|$|\.)", rest, re.I)
     return int(g[1]) if g else 0, re.sub(r"\b0+(?=\d)", "", m[1]) if m else "", m[2].lower() if m else "", (rest[:m.start()] + "_" + rest[m.end():] if m else rest).strip("_")
 
 
@@ -117,6 +120,7 @@ def main(heft, ordner):
     gruppen, gesehen = {}, set()
     for p in list(dateien):      # inhaltsgleiche Dateien nur einmal
         h = hashlib.md5(p.read_bytes()).hexdigest()
+        if heft.startswith("gm"): h = (zerlegen(p.name)[0], h)      # dasselbe Blatt in zwei Beiträgen bleibt in beiden
         if h in gesehen: dateien.remove(p); print("    doppelt:", p.name)
         gesehen.add(h)
     for p in dateien: gruppen.setdefault(zerlegen(p.name)[0], []).append(p)
@@ -128,6 +132,11 @@ def main(heft, ordner):
         if wort:      # Teil einer Gruppe gehört zu einem anderen Beitrag
             teil = [p for p in gruppen[g] if wort in p.name]; gruppen[g] = [p for p in gruppen[g] if p not in teil]; g = 900 + n; gruppen[g] = teil
         wohin[g] = s
+    # sonst über die Seitenzahl im Dateinamen (GSM_080_12-15_M01 → Beitrag ab S. 12)
+    for g, ps in gruppen.items():
+        for p in ps:
+            m = re.search(r"GSM?[_-]?\d{2,3}[_-](\d\d)(?:-\d\d)?_", p.name)
+            if g not in wohin and m and (a := max((a for a, _ in artikel if a <= int(m[1])), default=None)) is not None: wohin[g] = a
     # sonst über die Fußzeile „Zum Beitrag …“
     for g, ps in gruppen.items():
         if g in wohin: continue
@@ -172,6 +181,14 @@ def main(heft, ordner):
             if neu not in namen and von and zusatz and (v := re.search(r"(anspruchsvoll|mittel|leicht)", rest)): t += f" ({v[1]})"
             e["m"].append([f"M{nr.replace('-', '–')}{zusatz}" if nr else "", t, neu, seiten, z.stat().st_size]); vorher += p.stat().st_size; nachher += z.stat().st_size
             if stufe and stufe != "klein": print(f"    {stufe}: {p.name}")
+    if heft.startswith("gm"):      # Mathematik nummeriert oft durch: was der Kasten nennt, aber bei einem anderen Beitrag liegt, auch hier zeigen
+        for a, k in kasten.items():
+            for n in k.get("titel", {}):
+                if str(a) not in aus or any(re.match(rf"M{n}[a-z]?$", m[0]) for m in aus[str(a)]["m"]): continue
+                da = {m[2]: m for b in aus.values() for m in b["m"] if m[0] == f"M{n}"}
+                if len(da) == 1: aus[str(a)]["m"].extend(da.values())
+    for a, e in sorted(aus.items(), key=lambda x: int(x[0])):
+        a = int(a); k = kasten.get(a, {})
         e["m"].sort(key=lambda m: (not m[0], int(re.search(r"\d+", m[0])[0]) if m[0] else 0))   # M1, M2 … M10 zuerst, dann Karten, Bilder, Ton ohne Nummer
         fehlt = [f"M{n}" for n, x in k.get("titel", {}).items() if not any(re.match(rf"M{n}[a-z]?$", m[0]) for m in e["m"])]
         print(f"  S. {a} {titel_zu[a][:46]:46} {len(e['m'])} Dateien{'' if k or not kasten else ', kein Kasten im Heft'}{', im Kasten, aber keine Datei: ' + ', '.join(fehlt) if fehlt else ''}")
