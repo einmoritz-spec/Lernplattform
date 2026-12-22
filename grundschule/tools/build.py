@@ -1197,7 +1197,7 @@ def baue_zeitschriften(themen_ids):
                 d = a.pop("druck", "-"); a["bis"] = int(re.findall(r"\d+", d)[-1]) if d != "-" else a["seite"]
                 if d == "-": a["os"] = 1      # ohne Seitenangabe
         hefte.append(heft)
-    hefte.sort(key=lambda h: (list(REIHEN).index(h["reihe"]), str(h["jahr"]), h["id"]))
+    hefte.sort(key=lambda h: (list(REIHEN).index(h["reihe"]), str(h["jahr"]), [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", h["id"])]))
     return hefte
 
 

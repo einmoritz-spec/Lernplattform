@@ -49,5 +49,7 @@ Fertig: bildung+ 2026 (spezial 1 und 2, postdigital 1, lernen 1; reine Werbebeit
 
 Fertig: Grundschulzeitschrift 342 (Angst) und 344 (BNE); Material zu Mathematik 84.
 
+Fertig: Material zu Mathematik 91 und Sachunterricht 97 (dort auch der reine Download-Beitrag „112“; Präsentation als PDF, ihre Tonspuren einzeln als Audio).
+
 ## Es fehlt noch (besorgt Moritz)
-Material zu Mathematik 91 und Sachunterricht 97 (beide Hefte sind drin) · Material zu Grundschulzeitschrift 329–348, falls es welches gibt · Material zu Grundschulmagazin 4/2021–3/2026, 5 und 6/2026
+Material zu Grundschulmagazin 4/2021–3/2026, 5 und 6/2026 · Material zu Grundschulzeitschrift 329–348, falls es welches gibt
