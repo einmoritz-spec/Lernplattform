@@ -81,6 +81,12 @@ AB.quelle({ id: "tpw", bild: "bilder/buecher/tpw.webp", cover: "Am Wasser", fach
   kapitel: { werlebtwo: "Artporträts · S. 56–301", aufbaubild: "Umschlagklappen · S. 321–322", pflanzenzonen: "Pflanzenzonen · S. 15–16", flusslauf: "Fließgewässer · S. 24–31", nager: "Säugetiere · S. 56–61",
     "gw-teich": "Artporträts", "gw-voegel-see": "S. 64–119", "gw-insekten": "S. 210–235", "gw-fische-bach": "S. 130–143", "gw-strand": "S. 156–209, 298–301", "gw-ufer": "S. 244–295", "gw-saeuger": "S. 56–63", "gw-amphibien": "S. 120–129" } });
 
+AB.quelle({ id: "kintsch", cover: "Schall – was ist das?", fach: "sachunterricht", farbe: "#3b6ea8", kurz: "KiNT-Box „Schall – was ist das?“", titel: "Die KiNT-Boxen, Paket 3: Schall – was ist das?",
+  autoren: "Angela Jonen, Inka Nachtigäller, Stefanie Baumann, Kornelia Möller", verlag: "Spectra-Verlag", jahr: "2008",
+  text: "Klassenkiste zum Thema Schall. Aus den Sachinformationen stammen die Bausteine unter Sachunterricht → Schall und Hören.",
+  typen: ["schallweg", "wasschwingt", "gewitter", ...(AB.B.ohrbild ? ["ohrbild"] : [])],
+  kapitel: { schallweg: "Wie wir hören · S. 15–16", wasschwingt: "Wie entstehen Töne? · S. 12", gewitter: "Braucht Schall Zeit? · S. 16–17", ohrbild: "Das menschliche Ohr · S. 15" } });
+
 AB.quelle({ id: "khm", bild: "bilder/buecher/khm.webp", cover: "Märchen, Fabeln & Sagen", fach: "deutsch", farbe: "#6b4a9a", kurz: "Lernwerkstatt Märchen, Fabeln & Sagen (Kohl)", titel: "Lernwerkstatt Märchen, Fabeln & Sagen",
   autoren: "Frank Heitmann", verlag: "Kohl-Verlag", jahr: "2008", pdf: "literatur/deutsch/khm.pdf",
   text: "Aus dem Rate- und Paarungsspiel „Wer wird Märchen(rätsel)könig?“ stammt der Baustein „Märchenrätsel“: 36 Inhaltskarten mit den passenden Titelkarten (Anfangsbuchstaben, ganzer Titel oder beides) als Ausschneidebogen – Texte wörtlich, Druckfehler der Vorlage berichtigt. Außerdem die Fabel „Der Löwe und die Maus“ als Vorlage im Baustein „Geschichte ordnen“ (S. 33).",

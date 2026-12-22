@@ -115,6 +115,7 @@ const SPEZIAL = {
   "sachunterricht/schwimmen-sinken": [["forscherbogen", { versuch: "schwimmen" }]],
   "sachunterricht/magnetismus": [["forscherbogen", { versuch: "magnet" }]],
   "sachunterricht/luft": [["forscherbogen", { versuch: "luft" }]],
+  "sachunterricht/schall": [["ohrbild", {}], ["schallweg", { n: 7 }], ["wasschwingt", { modus: "verbinden" }, "Verbinden"], ["wasschwingt", { modus: "tabelle", n: 8 }, "Ankreuzen"], ["gewitter", { modus: "km" }, "Kilometer ausrechnen"], ["gewitter", { modus: "beides" }, "Tabelle ergänzen"]],
   "sachunterricht/stoffe": [["forscherbogen", { versuch: "loesen" }]],
   "sachunterricht/pflanzen-wachstum": [["forscherbogen", { versuch: "keimen" }], ["steckbrief", { art: "pflanze" }]],
   "sachunterricht/fruehblueher": [["steckbrief", { art: "pflanze" }]], "sachunterricht/nutzpflanzen": [["steckbrief", { art: "pflanze" }]],
@@ -150,6 +151,8 @@ const SPEZIAL = {
 };
 
 const ohneHtml = h => AB.ausHtml ? AB.ausHtml(String(h || "")).replace(/\*\*|__|==/g, "").replace(/\*/g, "") : String(h || "").replace(/<[^>]+>/g, "");
+/* Seitenbelege („S. 21“) und „ohne Beleg“ gehören nicht in Rätsel und Zuordnungen */
+const ohneBeleg = h => String(h || "").replace(/<a[^>]*class="quelle[^>]*>[\s\S]*?<\/a>/g, "").replace(/<span[^>]*class="ohnebeleg[^>]*>[^<]*<\/span>/g, "").trim();
 const einWort = w => /^[A-Za-zÄÖÜäöüß]{3,15}$/.test(w);
 const kurzHinweis = h => { h = ohneHtml(h).replace(/\s+/g, " ").trim(); const s = h.split(/[;.(]/)[0].trim(); return (s.length > 6 ? s : h).slice(0, 70); };
 
@@ -158,7 +161,7 @@ function vorschlaege(t) {
   const name = typ => B[typ]?.name || typ;
   const buchAus = (typ, d) => AB.typBuchAus?.(typ) || d?.satz && AB.bildsatzAus?.(d.satz, AB.bildsaetze?.[d.satz]) || /^(textaufgabe|wissen|fit)$/.test(typ) && (d.aufgabe || d.karte || d.test) && d.aufgabe !== "eigen" && AB.quelleAus?.("dta");
   const add = (typ, d = {}, unter = "") => { if (B[typ] && !buchAus(typ, d)) out.push({ typ, d, unter }); };
-  const ws = (t.wortschatz || []).map(w => ({ w: ohneHtml(w.wort).replace(/\s*\(.*?\)\s*/g, " ").replace(/^(der|die|das)\s+/i, "").trim(), h: kurzHinweis(w.erkl) })).filter(p => p.w && p.h);
+  const ws = (t.wortschatz || []).map(w => ({ w: ohneHtml(w.wort).replace(/\s*\(.*?\)\s*/g, " ").replace(/^(der|die|das)\s+/i, "").trim(), h: kurzHinweis(ohneBeleg(w.erkl)) })).filter(p => p.w && p.h);
   const fach = ws.filter(p => einWort(p.w) && AB.wNorm(p.w) !== AB.wNorm(p.h));
   let themen = (WORTTHEMEN[key] || []).filter(id => AB.WORT.themen[id]);
   if (!themen.length && AB.WORT.themen["p-" + t.id]) themen = ["p-" + t.id];

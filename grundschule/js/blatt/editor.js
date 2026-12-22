@@ -1586,7 +1586,7 @@ const LERNBEREICHE = {
   sache: [
     ["Arbeitsweisen", ["Untersuchen und Forschen", "Ordnen und Darstellen"]],
     ["Lebewesen und Lebensräume", ["Ernährung", "Lebensraum Wald", "Am und im Wasser", "Tiere und Pflanzen am und im Wasser"]],
-    ["Natur und Technik", ["Müll trennen, vermeiden und recyceln"]],
+    ["Natur und Technik", ["Schall und Hören", "Müll trennen, vermeiden und recyceln"]],
     ["Raum und Zeit", ["Karten und Zeitleisten"]],
     ["Individuum und Gesellschaft", ["Zusammen leben"]],
   ],
