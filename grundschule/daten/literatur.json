@@ -25246,5 +25246,2616 @@
       "verlag": "Clinical Psychology Review, 109, 102414",
       "url": "https://doi.org/10.1016/j.cpr.2024.102414"
     }
+  },
+  {
+    "id": "lisumpl4",
+    "kurz": "LISUM: Planungshilfe Mathematik Jahrgang 4",
+    "titel": "Planungshilfe für einen kompetenzorientierten Mathematikunterricht – Jahrgangsstufe 4",
+    "autoren": "",
+    "verlag": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 43,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/faecher/naturwissenschaften/mathematik/Planungshilfen_kompetenzorientierter_Unterricht/Grundschule/Jahrgangsstufe_4_Planungshilfe_fuer_den_MU_Graf.pdf",
+    "apa": {
+      "org": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+      "jahr": "2024",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/faecher/naturwissenschaften/mathematik/Planungshilfen_kompetenzorientierter_Unterricht/Grundschule/Jahrgangsstufe_4_Planungshilfe_fuer_den_MU_Graf.pdf"
+    }
+  },
+  {
+    "id": "lisumgm",
+    "kurz": "LISUM: Größen und Messen – Didaktischer Kommentar",
+    "titel": "Materialien zur Diagnose und Förderung im Mathematikunterricht, Leitidee Größen und Messen: Didaktischer Kommentar",
+    "autoren": "Kortenkamp; Kuzle",
+    "verlag": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 12,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Materialien_zum_Themenfeld2_Groessen_und_Messen/Ma_MzDuF_L2_GM__Didaktischer_Kommentar_2023-05.pdf",
+    "apa": {
+      "org": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+      "ohneJahr": true,
+      "zusatz": "Didaktischer Kommentar von Kortenkamp und Kuzle; abgerufen am 22.12.2026",
+      "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Materialien_zum_Themenfeld2_Groessen_und_Messen/Ma_MzDuF_L2_GM__Didaktischer_Kommentar_2023-05.pdf"
+    }
+  },
+  {
+    "id": "mskfl",
+    "kurz": "Mathe sicher können S1 B (Längen- und Flächeneinheiten)",
+    "titel": "S1 B – Vorstellungen von Beziehungen zwischen Längen- und Flächeneinheiten",
+    "autoren": "Mosandl, C.; Nührenbörger, M.",
+    "verlag": "Mathe sicher können (DZLM)",
+    "jahr": "2017",
+    "isbn": "978-3-06-001035-6",
+    "fach": "mathe",
+    "seiten": 16,
+    "versatz": -16,
+    "drive": "",
+    "pdf": "https://mathe-sicher-koennen.dzlm.de/mskfiles/uploads/docs/MSK_BausteinS1B_L_Beziehungen_zwischen_Laengen_und_Flaecheneinheiten.pdf",
+    "apa": {
+      "autoren": [
+        "Mosandl, C.",
+        "Nührenbörger, M."
+      ],
+      "jahr": "2017",
+      "zusatz": "In S. Prediger, C. Selter, S. Hußmann & M. Nührenbörger (Hrsg.), Mathe sicher können – Handreichungen Sachrechnen (Auszug); abgerufen am 22.12.2026",
+      "url": "https://mathe-sicher-koennen.dzlm.de/mskfiles/uploads/docs/MSK_BausteinS1B_L_Beziehungen_zwischen_Laengen_und_Flaecheneinheiten.pdf"
+    }
+  },
+  {
+    "id": "assm24",
+    "kurz": "Aßmus & Fritzlar 2024: Flächeninhalte vergleichen",
+    "titel": "Wie vergleichen Grundschüler*innen Flächeninhalte von Vielecken? – eine Interviewstudie",
+    "autoren": "Aßmus, D.; Fritzlar, T.",
+    "verlag": "Beiträge zum Mathematikunterricht 2024",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 4,
+    "versatz": -548,
+    "drive": "",
+    "pdf": "https://eldorado.tu-dortmund.de/server/api/core/bitstreams/591ff5de-576e-451f-884c-a3e8cedf0755/content",
+    "apa": {
+      "autoren": [
+        "Aßmus, D.",
+        "Fritzlar, T."
+      ],
+      "jahr": "2024",
+      "zusatz": "Beiträge zum Mathematikunterricht 2024, S. 549–552; abgerufen am 22.12.2026",
+      "url": "https://eldorado.tu-dortmund.de/server/api/core/bitstreams/591ff5de-576e-451f-884c-a3e8cedf0755/content"
+    }
+  },
+  {
+    "id": "leiatom",
+    "kurz": "LEIFI: Atomare Vorstellungen",
+    "titel": "Atomare Vorstellungen der Elektrizität",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/atomare-vorstellungen-der-elektrizitaet",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/atomare-vorstellungen-der-elektrizitaet"
+    },
+    "web": true
+  },
+  {
+    "id": "leikreis",
+    "kurz": "LEIFI: Stromkreise und Größen",
+    "titel": "Elektrische Stromkreise und ihre Größen",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen/grundwissen/elektrische-stromkreise-und-ihre-groessen",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen/grundwissen/elektrische-stromkreise-und-ihre-groessen"
+    },
+    "web": true
+  },
+  {
+    "id": "leisst",
+    "kurz": "LEIFI: Stromstärke",
+    "titel": "Elektrische Stromstärke und die Einheit Ampere",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen/elektrische-stromstaerke",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen/elektrische-stromstaerke"
+    },
+    "web": true
+  },
+  {
+    "id": "leiwid",
+    "kurz": "LEIFI: Widerstand",
+    "titel": "Elektrischer Widerstand und die Einheit Ohm",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen/grundwissen/elektrischer-widerstand-und-die-einheit-ohm",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen/grundwissen/elektrischer-widerstand-und-die-einheit-ohm"
+    },
+    "web": true
+  },
+  {
+    "id": "leimod",
+    "kurz": "LEIFI: Stromkreismodelle",
+    "titel": "Stromkreismodelle",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/stromkreismodelle",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/stromkreismodelle"
+    },
+    "web": true
+  },
+  {
+    "id": "leiglf",
+    "kurz": "LEIFI: Funktionsweise Glühlampe",
+    "titel": "Aufbau und Funktionsweise einer Glühlampe",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektrizitaetslehre/stromwirkungen/aufgabe/funktionsweise-einer-gluehlampe",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/stromwirkungen/aufgabe/funktionsweise-einer-gluehlampe"
+    },
+    "web": true
+  },
+  {
+    "id": "leigla",
+    "kurz": "LEIFI: Glühlampe",
+    "titel": "Glühlampe",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/ausblick/gluehlampe",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/ausblick/gluehlampe"
+    },
+    "web": true
+  },
+  {
+    "id": "leiele",
+    "kurz": "LEIFI: Stromkreiselemente",
+    "titel": "Stromkreiselemente",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/stromkreiselemente",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/stromkreiselemente"
+    },
+    "web": true
+  },
+  {
+    "id": "leifrag",
+    "kurz": "LEIFI: Fragen zum Stromkreis",
+    "titel": "Fragenallerlei zu einfachen Stromkreisen",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/aufgabe/fragenallerlei-zu-einfachen-stromkreisen",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/aufgabe/fragenallerlei-zu-einfachen-stromkreisen"
+    },
+    "web": true
+  },
+  {
+    "id": "leikurz",
+    "kurz": "LEIFI: Kurzschluss",
+    "titel": "Kurzschluss",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/versuche/kurzschluss",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/versuche/kurzschluss"
+    },
+    "web": true
+  },
+  {
+    "id": "leiheim",
+    "kurz": "LEIFI: Heimversuche Stromkreis",
+    "titel": "Einfache Stromkreise (Heimversuche)",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/versuche/heimversuche-zu-einfachen-stromkreisen",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/versuche/heimversuche-zu-einfachen-stromkreisen"
+    },
+    "web": true
+  },
+  {
+    "id": "leikabel",
+    "kurz": "LEIFI: Stromkabel",
+    "titel": "Stromkabel",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/ausblick/stromkabel",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/ausblick/stromkabel"
+    },
+    "web": true
+  },
+  {
+    "id": "leiled",
+    "kurz": "LEIFI: Leuchtdioden",
+    "titel": "Leuchtdioden (LED) - Einführung",
+    "autoren": "",
+    "verlag": "LEIFIphysik",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.leifiphysik.de/elektronik/halbleiterdiode/grundwissen/leuchtdioden-led-einfuehrung",
+    "apa": {
+      "org": "LEIFIphysik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.leifiphysik.de/elektronik/halbleiterdiode/grundwissen/leuchtdioden-led-einfuehrung"
+    },
+    "web": true
+  },
+  {
+    "id": "scilu",
+    "kurz": "science.lu: Materialien Strom",
+    "titel": "Welche Materialien leiten Strom?",
+    "autoren": "",
+    "verlag": "SCRIPT/science.lu",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.science.lu/sites/default/files/2024-03/Materialien%20Strom_2023kurz.pdf",
+    "apa": {
+      "org": "SCRIPT/science.lu",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.science.lu/sites/default/files/2024-03/Materialien%20Strom_2023kurz.pdf"
+    }
+  },
+  {
+    "id": "fauled",
+    "kurz": "FAU: LED-Taschenlampe",
+    "titel": "Wir bauen eine LED-Taschenlampe!",
+    "autoren": "Kurin, T.; Gabsteiger, J.; Fiedler, K.; Rex, A.",
+    "verlag": "FAU Erlangen-Nürnberg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 13,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.eei.tf.fau.de/files/2025/10/LED-Taschenlampe-Anleitung-v02.pdf",
+    "apa": {
+      "autoren": [
+        "Kurin, T.",
+        "Gabsteiger, J.",
+        "Fiedler, K.",
+        "Rex, A."
+      ],
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.eei.tf.fau.de/files/2025/10/LED-Taschenlampe-Anleitung-v02.pdf"
+    }
+  },
+  {
+    "id": "haifoe",
+    "kurz": "Haider/Fölling-Albers 2020",
+    "titel": "Auswirkungen von Analogiemodellen auf den Aufbau konzeptuellen Wissens im Sachunterricht der Grundschule – Beispiel Stromkreis",
+    "autoren": "Haider, M.; Fölling-Albers, M.",
+    "verlag": "Unterrichtswissenschaft 48, 469–491",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 23,
+    "versatz": -468,
+    "drive": "",
+    "pdf": "https://epub.uni-regensburg.de/44665/1/Haider-F%C3%B6lling-Albers2020_Article_AuswirkungenVonAnalogiemodelle.pdf",
+    "apa": {
+      "autoren": [
+        "Haider, M.",
+        "Fölling-Albers, M."
+      ],
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://epub.uni-regensburg.de/44665/1/Haider-F%C3%B6lling-Albers2020_Article_AuswirkungenVonAnalogiemodelle.pdf"
+    }
+  },
+  {
+    "id": "appenz",
+    "kurz": "Appenzeller 2025",
+    "titel": "Strom als Unterrichtsthema der Grundschule",
+    "autoren": "Appenzeller, S.",
+    "verlag": "technik-education (tedu) 5(2), 38–44",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 8,
+    "versatz": -36,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2026/36070/pdf/tedu_2025_2_Appenzeller_Strom_als_Unterrichtsthema.pdf",
+    "apa": {
+      "autoren": [
+        "Appenzeller, S."
+      ],
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2026/36070/pdf/tedu_2025_2_Appenzeller_Strom_als_Unterrichtsthema.pdf"
+    }
+  },
+  {
+    "id": "bfrknopf",
+    "kurz": "BfR: Knopfzellen",
+    "titel": "Gefährliche Verätzungen im Hals: Fragen und Antworten zu Knopfzellen",
+    "autoren": "",
+    "verlag": "Bundesinstitut für Risikobewertung",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bfr.bund.de/fragen-und-antworten/thema/gefaehrliche-veraetzungen-im-hals-fragen-und-antworten-zu-knopfzellen/",
+    "apa": {
+      "org": "Bundesinstitut für Risikobewertung",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/gefaehrliche-veraetzungen-im-hals-fragen-und-antworten-zu-knopfzellen/"
+    },
+    "web": true
+  },
+  {
+    "id": "vdekind",
+    "kurz": "VDE: Kinder und Elektrizität",
+    "titel": "Kinder und Elektrizität",
+    "autoren": "",
+    "verlag": "VDE",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.vde.com/topics-de/verbraucherschutz/kinder-und-elektrizitaet",
+    "apa": {
+      "org": "VDE",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.vde.com/topics-de/verbraucherschutz/kinder-und-elektrizitaet"
+    },
+    "web": true
+  },
+  {
+    "id": "bioegstrom",
+    "kurz": "BIÖG: Stromunfall",
+    "titel": "Erste Hilfe bei einem Stromunfall",
+    "autoren": "",
+    "verlag": "Bundesinstitut für Öffentliche Gesundheit",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/alltagstipps/sicher-im-alltag/bei-stromunfaellen/",
+    "apa": {
+      "org": "Bundesinstitut für Öffentliche Gesundheit",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/alltagstipps/sicher-im-alltag/bei-stromunfaellen/"
+    },
+    "web": true
+  },
+  {
+    "id": "drkstrom",
+    "kurz": "DRK: Stromschlag",
+    "titel": "Stromschlag",
+    "autoren": "",
+    "verlag": "Deutsches Rotes Kreuz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/stromschlag/",
+    "apa": {
+      "org": "Deutsches Rotes Kreuz",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/stromschlag/"
+    },
+    "web": true
+  },
+  {
+    "id": "nbwstrom",
+    "kurz": "Netze BW: Abstand zu Leitungen",
+    "titel": "Netze BW erinnert an Sicherheitsregeln: Ausreichend Abstand zu Stromleitungen halten!",
+    "autoren": "",
+    "verlag": "Netze BW",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.netze-bw.de/news/stromleitungen-sicherheitsregeln",
+    "apa": {
+      "org": "Netze BW",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.netze-bw.de/news/stromleitungen-sicherheitsregeln"
+    },
+    "web": true
+  },
+  {
+    "id": "dshbro",
+    "kurz": "DSH: Sicher mit Strom",
+    "titel": "Damit Sie nicht der Schlag trifft – Sicher umgehen mit Strom und elektrischen Geräten",
+    "autoren": "",
+    "verlag": "Aktion Das Sichere Haus & GDV",
+    "jahr": "2018",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 36,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://das-sichere-haus.de/fileadmin/user_data/Broschueren/Haushalt/aktion-dsh-broschuere-strom-2018.pdf",
+    "apa": {
+      "org": "Aktion Das Sichere Haus & GDV",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://das-sichere-haus.de/fileadmin/user_data/Broschueren/Haushalt/aktion-dsh-broschuere-strom-2018.pdf"
+    }
+  },
+  {
+    "id": "dshweb",
+    "kurz": "DSH: Umgang mit Strom",
+    "titel": "Sicherer Umgang mit Strom",
+    "autoren": "",
+    "verlag": "Aktion Das Sichere Haus",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://das-sichere-haus.de/haeuslicher-unfall/ein-sicheres-haus-fuer-all-seine-bewohner/stromunfall-vermeiden/sicherer-umgang-mit-strom",
+    "apa": {
+      "org": "Aktion Das Sichere Haus",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://das-sichere-haus.de/haeuslicher-unfall/ein-sicheres-haus-fuer-all-seine-bewohner/stromunfall-vermeiden/sicherer-umgang-mit-strom"
+    },
+    "web": true
+  },
+  {
+    "id": "isbsz",
+    "kurz": "ISB: Schaltzeichen",
+    "titel": "Schaltzeichen für Physik an bayerischen Realschulen",
+    "autoren": "",
+    "verlag": "Staatsinstitut für Schulqualität und Bildungsforschung (ISB)",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.isb.bayern.de/fileadmin/user_upload/Realschule/Mathematik/Formelsammlung_Realschule/schaltzeichen_physik_2019.pdf",
+    "apa": {
+      "org": "Staatsinstitut für Schulqualität und Bildungsforschung (ISB)",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.isb.bayern.de/fileadmin/user_upload/Realschule/Mathematik/Formelsammlung_Realschule/schaltzeichen_physik_2019.pdf"
+    }
+  },
+  {
+    "id": "nawistrom",
+    "kurz": "NaWiT AS: Elektrizität",
+    "titel": "Zur Sache",
+    "autoren": "",
+    "verlag": "Universität zu Köln",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://nawitas.uni-koeln.de/unterricht/bs-3-4/elektrizitaetreihen-klasse-3-4/elektrizitaet-mit-gluehlampe-klasse-3-4/zur-sache",
+    "apa": {
+      "org": "Universität zu Köln",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://nawitas.uni-koeln.de/unterricht/bs-3-4/elektrizitaetreihen-klasse-3-4/elektrizitaet-mit-gluehlampe-klasse-3-4/zur-sache"
+    },
+    "web": true
+  },
+  {
+    "id": "nawiein",
+    "kurz": "NaWiT AS: Glühlampe leuchtet",
+    "titel": "1.2 Wir bringen eine Glühlampe zum Leuchten",
+    "autoren": "",
+    "verlag": "Universität zu Köln",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://nawitas.uni-koeln.de/unterricht/bs-3-4/elektrizitaetreihen-klasse-3-4/elektrizitaet-mit-gluehlampe-klasse-3-4/unterrichtsanregungen/1-grundlagen-der-elektrizitaet-ein-museum-entsteht/12-wir-bringen-eine-gluehlampe-zum-leuchten",
+    "apa": {
+      "org": "Universität zu Köln",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://nawitas.uni-koeln.de/unterricht/bs-3-4/elektrizitaetreihen-klasse-3-4/elektrizitaet-mit-gluehlampe-klasse-3-4/unterrichtsanregungen/1-grundlagen-der-elektrizitaet-ein-museum-entsteht/12-wir-bringen-eine-gluehlampe-zum-leuchten"
+    },
+    "web": true
+  },
+  {
+    "id": "skfschalt",
+    "kurz": "SKf: Was macht ein Schalter?",
+    "titel": "Was macht ein Schalter?",
+    "autoren": "",
+    "verlag": "Stiftung Haus der kleinen Forscher",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.stiftung-kinder-forschen.de/uploads/tx_hdkfexp/06_EK_strom06_Was_macht_ein_Schalter.pdf",
+    "apa": {
+      "org": "Stiftung Haus der kleinen Forscher",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.stiftung-kinder-forschen.de/uploads/tx_hdkfexp/06_EK_strom06_Was_macht_ein_Schalter.pdf"
+    }
+  },
+  {
+    "id": "skfspur",
+    "kurz": "SKf: Stromspürnasen",
+    "titel": "Stromspürnasen",
+    "autoren": "",
+    "verlag": "Stiftung Haus der kleinen Forscher",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.stiftung-kinder-forschen.de/fileadmin/Ext/Experimente/04_EK_strom04_Stromspuernasen.pdf",
+    "apa": {
+      "org": "Stiftung Haus der kleinen Forscher",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.stiftung-kinder-forschen.de/fileadmin/Ext/Experimente/04_EK_strom04_Stromspuernasen.pdf"
+    }
+  },
+  {
+    "id": "skfwerk",
+    "kurz": "SKf: Stromwerkstatt-Leitfaden",
+    "titel": "Grundschul-App „Potz Blitz! Meine Stromwerkstatt“ – Leitfaden zur Unterrichtsbegleitung",
+    "autoren": "",
+    "verlag": "Stiftung Kinder forschen",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 28,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://meine-stromwerkstatt.de/assets/Leitfaden_zur_Unterrichtsbegleitung.pdf",
+    "apa": {
+      "org": "Stiftung Kinder forschen",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://meine-stromwerkstatt.de/assets/Leitfaden_zur_Unterrichtsbegleitung.pdf"
+    }
+  },
+  {
+    "id": "hlgem",
+    "kurz": "HanisauLand: Gemeinde",
+    "titel": "Gemeinde (Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung, HanisauLand",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/g/gemeinde.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung, HanisauLand",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/g/gemeinde.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbfw",
+    "kurz": "Das junge Politik-Lexikon: Feuerwehr",
+    "titel": "Feuerwehr – Das junge Politik-Lexikon (HanisauLand)",
+    "autoren": "Schneider, G.; Toyka-Seid, C.",
+    "verlag": "Bundeszentrale für politische Bildung, Bonn",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320285/feuerwehr/",
+    "apa": {
+      "autoren": [
+        "Schneider, G.",
+        "Toyka-Seid, C."
+      ],
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320285/feuerwehr/"
+    },
+    "web": true
+  },
+  {
+    "id": "dfvst",
+    "kurz": "DFV: Feuerwehr-Statistik",
+    "titel": "Statistik der Feuerwehren: Mitglieder, Anzahl und Einsätze (Daten bis 2022)",
+    "autoren": "",
+    "verlag": "Deutscher Feuerwehrverband",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.feuerwehrverband.de/app/uploads/2025/11/251103_Statistik-Webseite.pdf",
+    "apa": {
+      "org": "Deutscher Feuerwehrverband",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.feuerwehrverband.de/app/uploads/2025/11/251103_Statistik-Webseite.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "djfself",
+    "kurz": "DJF: Selbstdarstellung",
+    "titel": "Selbstdarstellung: Deutsch",
+    "autoren": "",
+    "verlag": "Deutsche Jugendfeuerwehr",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://jugendfeuerwehr.de/die-djf/verbandsinfo/selbstdarstellung",
+    "apa": {
+      "org": "Deutsche Jugendfeuerwehr",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://jugendfeuerwehr.de/die-djf/verbandsinfo/selbstdarstellung",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "djfwir",
+    "kurz": "DJF: Wir über uns",
+    "titel": "Wir über uns",
+    "autoren": "",
+    "verlag": "Deutsche Jugendfeuerwehr",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://jugendfeuerwehr.de/die-djf/wir-ueber-uns/",
+    "apa": {
+      "org": "Deutsche Jugendfeuerwehr",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://jugendfeuerwehr.de/die-djf/wir-ueber-uns/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "djfls",
+    "kurz": "DJF: Was ist die Jugendfeuerwehr? (Leichte Sprache)",
+    "titel": "Was ist die Jugendfeuerwehr?",
+    "autoren": "",
+    "verlag": "Deutsche Jugendfeuerwehr",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://bildung.jugendfeuerwehr.de/home/leichte-sprache/was-ist-die-jugendfeuerwehr/",
+    "apa": {
+      "org": "Deutsche Jugendfeuerwehr",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://bildung.jugendfeuerwehr.de/home/leichte-sprache/was-ist-die-jugendfeuerwehr/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlpol",
+    "kurz": "HanisauLand: Polizei",
+    "titel": "Polizei (Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung, HanisauLand",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/p/polizei.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung, HanisauLand",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/p/polizei.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlbpol",
+    "kurz": "HanisauLand: Bundespolizei",
+    "titel": "Bundespolizei (Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung, HanisauLand",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/b/bundespolizei.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung, HanisauLand",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/b/bundespolizei.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "drkrd",
+    "kurz": "DRK: Rettungsdienst",
+    "titel": "DRK-Rettungsdienst",
+    "autoren": "",
+    "verlag": "Deutsches Rotes Kreuz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.drk.de/hilfe-in-deutschland/bevoelkerungsschutz/rettungsdienst/",
+    "apa": {
+      "org": "Deutsches Rotes Kreuz",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.drk.de/hilfe-in-deutschland/bevoelkerungsschutz/rettungsdienst/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "thwba",
+    "kurz": "THW: Bundesanstalt",
+    "titel": "THW – Bundesanstalt",
+    "autoren": "",
+    "verlag": "Bundesanstalt Technisches Hilfswerk",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.thw.de/DE/THW/Organisation/Bundesanstalt/bundesanstalt_node.html",
+    "apa": {
+      "org": "Bundesanstalt Technisches Hilfswerk",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.thw.de/DE/THW/Organisation/Bundesanstalt/bundesanstalt_node.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "thwj25",
+    "kurz": "THW: Jahr 2025",
+    "titel": "Jahr2025",
+    "autoren": "",
+    "verlag": "Bundesanstalt Technisches Hilfswerk",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://story.thw.de/jahr2025",
+    "apa": {
+      "org": "Bundesanstalt Technisches Hilfswerk",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://story.thw.de/jahr2025",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dlrglb",
+    "kurz": "DLRG: Leitbild",
+    "titel": "Unser Leitbild",
+    "autoren": "",
+    "verlag": "Deutsche Lebens-Rettungs-Gesellschaft",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dlrg.de/informieren/die-dlrg/leitbild/",
+    "apa": {
+      "org": "Deutsche Lebens-Rettungs-Gesellschaft",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.dlrg.de/informieren/die-dlrg/leitbild/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bbkbs",
+    "kurz": "BBK: Bevölkerungsschutzsystem",
+    "titel": "Wie funktioniert der deutsche Bevölkerungsschutz?",
+    "autoren": "",
+    "verlag": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bbk.bund.de/DE/Das-BBK/Das-BBK-stellt-sich-vor/Das-deutsche-Bevoelkerungsschutzsystem/das-deutsche-bevoelkerungsschutzsystem_node.html",
+    "apa": {
+      "org": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bbk.bund.de/DE/Das-BBK/Das-BBK-stellt-sich-vor/Das-deutsche-Bevoelkerungsschutzsystem/das-deutsche-bevoelkerungsschutzsystem_node.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlkat",
+    "kurz": "HanisauLand: Katastrophenschutz",
+    "titel": "Katastrophenschutz (Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung, HanisauLand",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/k/katastrophenschutz.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung, HanisauLand",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/k/katastrophenschutz.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bbksir",
+    "kurz": "BBK: Sirenen",
+    "titel": "Sirenen",
+    "autoren": "",
+    "verlag": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Sirenen/sirenen_node.html",
+    "apa": {
+      "org": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Sirenen/sirenen_node.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bbkweg",
+    "kurz": "BBK: Warnwege",
+    "titel": "Auf welchen Wegen wird gewarnt?",
+    "autoren": "",
+    "verlag": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Bundesweiter-Warntag/Wie-wird-gewarnt/wie-wird-gewarnt_node.html",
+    "apa": {
+      "org": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Bundesweiter-Warntag/Wie-wird-gewarnt/wie-wird-gewarnt_node.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bbknina",
+    "kurz": "BBK: Warn-App NINA",
+    "titel": "Warn-App NINA",
+    "autoren": "",
+    "verlag": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/warn-app-nina_node.html",
+    "apa": {
+      "org": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/warn-app-nina_node.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bbkwt",
+    "kurz": "BBK: Bundesweiter Warntag",
+    "titel": "Bundesweiter Warntag",
+    "autoren": "",
+    "verlag": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Bundesweiter-Warntag/bundesweiter-warntag_node.html",
+    "apa": {
+      "org": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Bundesweiter-Warntag/bundesweiter-warntag_node.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bbkwt26",
+    "kurz": "BBK: Warntag 2026",
+    "titel": "Bundesweiter Warntag 2026: Bund, Länder und Kommunen testen Warnsysteme am 10. September",
+    "autoren": "",
+    "verlag": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-03-warntag-ankuendigung.html",
+    "apa": {
+      "org": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-03-warntag-ankuendigung.html"
+    },
+    "web": true
+  },
+  {
+    "id": "hlehr",
+    "kurz": "HanisauLand: Ehrenamt",
+    "titel": "Ehrenamt (Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung, HanisauLand",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/e/ehrenamt.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung, HanisauLand",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/e/ehrenamt.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlja",
+    "kurz": "HanisauLand: Jugendamt",
+    "titel": "Jugendamt (Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung, HanisauLand",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/j/jugendamt.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung, HanisauLand",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/j/jugendamt.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "sgbacht",
+    "kurz": "SGB VIII (§§ 8, 13a)",
+    "titel": "Sozialgesetzbuch (SGB) – Achtes Buch (VIII) – Kinder- und Jugendhilfe",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz und für Verbraucherschutz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/sgb_8/BJNR111630990.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz und für Verbraucherschutz",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/BJNR111630990.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "sgbacht42",
+    "kurz": "§ 42 SGB VIII",
+    "titel": "§ 42 SGB 8 Inobhutnahme von Kindern und Jugendlichen",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz und für Verbraucherschutz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/sgb_8/__42.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz und für Verbraucherschutz",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/__42.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dksbue",
+    "kurz": "Kinderschutzbund: Über uns",
+    "titel": "Über uns – Der Kinderschutzbund",
+    "autoren": "",
+    "verlag": "Der Kinderschutzbund Bundesverband",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://kinderschutzbund.de/ueber-uns/",
+    "apa": {
+      "org": "Der Kinderschutzbund Bundesverband",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://kinderschutzbund.de/ueber-uns/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "htsm",
+    "kurz": "BMBFSFJ: Hilfsangebote bei sexualisierter Gewalt",
+    "titel": "Hilfs- und Beratungsangebote für Betroffene, Angehörige und Fachkräfte",
+    "autoren": "",
+    "verlag": "Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/kinder-und-jugend/kinder-und-jugendschutz/schutz-vor-sexualisierter-gewalt/hilfs-und-beratungsangebote/hilfs-und-beratungsangebote-fuer-betroffene-angehoerige-und-fachkraefte-127338",
+    "apa": {
+      "org": "Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/kinder-und-jugend/kinder-und-jugendschutz/schutz-vor-sexualisierter-gewalt/hilfs-und-beratungsangebote/hilfs-und-beratungsangebote-fuer-betroffene-angehoerige-und-fachkraefte-127338",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "tudgeo",
+    "kurz": "Tatsachen über Deutschland: Geografie",
+    "titel": "Germany: Geography and Climate",
+    "autoren": "",
+    "verlag": "Tatsachen über Deutschland",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/geography-climate",
+    "apa": {
+      "org": "Tatsachen über Deutschland",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/geography-climate",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "tudland",
+    "kurz": "Tatsachen über Deutschland: Landschaften",
+    "titel": "Germany: diversity, cities, countryside, society, food",
+    "autoren": "",
+    "verlag": "Tatsachen über Deutschland",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/land-diversity",
+    "apa": {
+      "org": "Tatsachen über Deutschland",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/land-diversity",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dsfl",
+    "kurz": "Destatis: Bodenfläche 2025",
+    "titel": "Bodenfläche insgesamt nach Nutzungsarten in Deutschland",
+    "autoren": "",
+    "verlag": "Statistisches Bundesamt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Flaechennutzung/Tabellen/bodenflaeche-insgesamt.html",
+    "apa": {
+      "org": "Statistisches Bundesamt",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Flaechennutzung/Tabellen/bodenflaeche-insgesamt.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dsbev",
+    "kurz": "Destatis: Bevölkerung 2025",
+    "titel": "Bevölkerung Deutschlands sinkt im Jahr 2025 um 0,1 %",
+    "autoren": "",
+    "verlag": "Statistisches Bundesamt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_203_124.html",
+    "apa": {
+      "org": "Statistisches Bundesamt",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_203_124.html"
+    },
+    "web": true
+  },
+  {
+    "id": "bfngl",
+    "kurz": "BfN: Naturräumliche Haupteinheiten",
+    "titel": "Biogeografische Regionen und naturräumliche Haupteinheiten Deutschlands",
+    "autoren": "",
+    "verlag": "Bundesamt für Naturschutz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bfn.de/sites/default/files/2021-06/Naturraeumliche_Haupteinheiten_in_Deutschland_Biogeografische_Regionen_Web.pdf",
+    "apa": {
+      "org": "Bundesamt für Naturschutz",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bfn.de/sites/default/files/2021-06/Naturraeumliche_Haupteinheiten_in_Deutschland_Biogeografische_Regionen_Web.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlld",
+    "kurz": "HanisauLand: Länderdossier Deutschland",
+    "titel": "Deutschland (Länderdossier)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung, HanisauLand",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/spezial/politik/laenderdossier/laenderdossier-alphabetisch/laender-d/laenderdossier-land-deutschland",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung, HanisauLand",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.hanisauland.de/wissen/spezial/politik/laenderdossier/laenderdossier-alphabetisch/laender-d/laenderdossier-land-deutschland",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dsflu",
+    "kurz": "Destatis: Flüsse",
+    "titel": "Geografie: Schiffbare Flüsse",
+    "autoren": "",
+    "verlag": "Statistisches Bundesamt",
+    "jahr": "2007",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.destatis.de/DE/Themen/Laender-Regionen/Tabellen/schiffbare-fluesse.html",
+    "apa": {
+      "org": "Statistisches Bundesamt",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Tabellen/schiffbare-fluesse.html"
+    },
+    "web": true
+  },
+  {
+    "id": "dsberg",
+    "kurz": "Destatis: Bodenerhebungen",
+    "titel": "Geografie: Bodenerhebungen",
+    "autoren": "",
+    "verlag": "Statistisches Bundesamt",
+    "jahr": "2007",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.destatis.de/DE/Themen/Laender-Regionen/Tabellen/bodenerhebungen.html",
+    "apa": {
+      "org": "Statistisches Bundesamt",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Tabellen/bodenerhebungen.html"
+    },
+    "web": true
+  },
+  {
+    "id": "ubafl",
+    "kurz": "UBA: Rivers",
+    "titel": "Rivers",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/en/topics/water/rivers",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.umweltbundesamt.de/en/topics/water/rivers",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "sbbber",
+    "kurz": "Amt für Statistik Berlin-Brandenburg: Bevölkerung 2025",
+    "titel": "Berlins Bevölkerungszahl erreicht 3,7 Millionen",
+    "autoren": "",
+    "verlag": "Amt für Statistik Berlin-Brandenburg",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.statistik-berlin-brandenburg.de/presse/2026/73-bevoelkerungsfortschreibung-2025-berlin/",
+    "apa": {
+      "org": "Amt für Statistik Berlin-Brandenburg",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.statistik-berlin-brandenburg.de/presse/2026/73-bevoelkerungsfortschreibung-2025-berlin/"
+    },
+    "web": true
+  },
+  {
+    "id": "snhh",
+    "kurz": "Statistikamt Nord: Hamburg 2025",
+    "titel": "Bevölkerung in Hamburg 2025",
+    "autoren": "",
+    "verlag": "Statistisches Amt für Hamburg und Schleswig-Holstein",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.statistik-nord.de/presse-veroeffentlichungen/presseinformationen/dokumentenansicht/bevoelkerung-in-hamburg-2025-67900",
+    "apa": {
+      "org": "Statistisches Amt für Hamburg und Schleswig-Holstein",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.statistik-nord.de/presse-veroeffentlichungen/presseinformationen/dokumentenansicht/bevoelkerung-in-hamburg-2025-67900"
+    },
+    "web": true
+  },
+  {
+    "id": "itnrwol",
+    "kurz": "IT.NRW: Einwohnerzahlen im Vergleich",
+    "titel": "Olympiabewerbung 2036 bis 2044: Region „KölnRheinRuhr“ mit höchster Bevölkerungszahl vor Berlin, Hamburg und München",
+    "autoren": "",
+    "verlag": "Information und Technik Nordrhein-Westfalen",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.it.nrw/olympiabewerbung-2036-bis-2044-region-koelnrheinruhr-mit-hoechster-bevoelkerungszahl-vor-berlin",
+    "apa": {
+      "org": "Information und Technik Nordrhein-Westfalen",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.it.nrw/olympiabewerbung-2036-bis-2044-region-koelnrheinruhr-mit-hoechster-bevoelkerungszahl-vor-berlin",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "btvo",
+    "kurz": "Bundestag: Verfassungsorgane",
+    "titel": "Verfassungsorgane",
+    "autoren": "",
+    "verlag": "Deutscher Bundestag",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bundestag.de/services/glossar/glossar/V/verf_organe-247332",
+    "apa": {
+      "org": "Deutscher Bundestag",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bundestag.de/services/glossar/glossar/V/verf_organe-247332",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlvfo",
+    "kurz": "HanisauLand: Verfassungsorgan",
+    "titel": "Verfassungsorgan (Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung, HanisauLand",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/v/verfassungsorgan.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung, HanisauLand",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/v/verfassungsorgan.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlbvg",
+    "kurz": "HanisauLand: Bundesverfassungsgericht",
+    "titel": "Bundesverfassungsgericht (Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung, HanisauLand",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/b/bundesverfassungsgericht.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung, HanisauLand",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/b/bundesverfassungsgericht.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "gg22",
+    "kurz": "Art. 22 GG",
+    "titel": "Art 22 GG (Grundgesetz für die Bundesrepublik Deutschland)",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz und für Verbraucherschutz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/gg/art_22.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz und für Verbraucherschutz",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.gesetze-im-internet.de/gg/art_22.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "einigv2",
+    "kurz": "Art. 2 Einigungsvertrag",
+    "titel": "Art 2 EinigVtr (Einigungsvertrag)",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz und für Verbraucherschutz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/einigvtr/art_2.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz und für Verbraucherschutz",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.gesetze-im-internet.de/einigvtr/art_2.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bregh",
+    "kurz": "Bundesregierung: Nationalhymne",
+    "titel": "Nationalhymne der Bundesrepublik Deutschland",
+    "autoren": "",
+    "verlag": "Presse- und Informationsamt der Bundesregierung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bundesregierung.de/breg-de/schwerpunkte/nationalhymne-deutschland-461412",
+    "apa": {
+      "org": "Presse- und Informationsamt der Bundesregierung",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/nationalhymne-deutschland-461412",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbtd",
+    "kurz": "Das junge Politik-Lexikon: Teilung Deutschlands",
+    "titel": "Teilung Deutschlands – Das junge Politik-Lexikon (HanisauLand)",
+    "autoren": "Schneider, G.; Toyka-Seid, C.",
+    "verlag": "Bundeszentrale für politische Bildung, Bonn",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321238/teilung-deutschlands/",
+    "apa": {
+      "autoren": [
+        "Schneider, G.",
+        "Toyka-Seid, C."
+      ],
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321238/teilung-deutschlands/"
+    },
+    "web": true
+  },
+  {
+    "id": "hennes22",
+    "kurz": "Hennes & Becker-Mrotzek: Schreiben in und mit digitalen Medien",
+    "titel": "Schreiben in und mit digitalen Medien (Basiswissen sprachliche Bildung)",
+    "autoren": "Ann-Kathrin Hennes, Michael Becker-Mrotzek (unter Mitarbeit von Zoé Dede Ahern)",
+    "verlag": "Mercator-Institut für Sprachförderung und Deutsch als Zweitsprache",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://mercator-institut.uni-koeln.de/sites/mercator/user_upload/PDF/05_Publikationen_und_Material/2211120_Basiswissen_Schreiben_inundmit_digitalenMedien.pdf",
+    "apa": {
+      "autoren": [
+        "Hennes, A.-K.",
+        "Becker-Mrotzek, M."
+      ],
+      "zusatz": "Mercator-Institut, abgerufen am 22.12.2026",
+      "url": "https://mercator-institut.uni-koeln.de/sites/mercator/user_upload/PDF/05_Publikationen_und_Material/2211120_Basiswissen_Schreiben_inundmit_digitalenMedien.pdf"
+    }
+  },
+  {
+    "id": "goergen23",
+    "kurz": "Görgen-Rein & Michels: Faktencheck Lesen und Schreiben digital",
+    "titel": "Lesen und Schreiben lernen in der digitalisierten Gesellschaft",
+    "autoren": "Ruth Görgen-Rein, Vera Michels",
+    "verlag": "Mercator-Institut für Sprachförderung und Deutsch als Zweitsprache",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 22,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://mercator-institut.uni-koeln.de/sites/mercator/user_upload/PDF/05_Publikationen_und_Material/Faktencheck_Lesen_und_Schreiben_lernen_in_der_digitalisiertenGesellschaft.pdf",
+    "apa": {
+      "autoren": [
+        "Görgen-Rein, R.",
+        "Michels, V."
+      ],
+      "zusatz": "Mercator-Institut, abgerufen am 22.12.2026",
+      "url": "https://mercator-institut.uni-koeln.de/sites/mercator/user_upload/PDF/05_Publikationen_und_Material/Faktencheck_Lesen_und_Schreiben_lernen_in_der_digitalisiertenGesellschaft.pdf"
+    }
+  },
+  {
+    "id": "swkllm24",
+    "kurz": "SWK: Impulspapier Large Language Models",
+    "titel": "Large Language Models und ihre Potenziale im Bildungssystem. Impulspapier der Ständigen Wissenschaftlichen Kommission der Kultusministerkonferenz",
+    "autoren": "",
+    "verlag": "Ständige Wissenschaftliche Kommission der Kultusministerkonferenz",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 32,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://swk-bildung.org/content/uploads/2024/02/SWK-2024-Impulspapier_LargeLanguageModels.pdf",
+    "apa": {
+      "org": "Ständige Wissenschaftliche Kommission der Kultusministerkonferenz",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://swk-bildung.org/content/uploads/2024/02/SWK-2024-Impulspapier_LargeLanguageModels.pdf"
+    }
+  },
+  {
+    "id": "phfhnwrs",
+    "kurz": "PH FHNW: Rechtschreibung überprüfen",
+    "titel": "Rechtschreibung überprüfen",
+    "autoren": "",
+    "verlag": "Schreibberatung der Pädagogischen Hochschule FHNW",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.schreiben.zentrumlesen.ch/rechtschreibung_ueberpruefen.cfm",
+    "apa": {
+      "org": "Schreibberatung der Pädagogischen Hochschule FHNW",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.schreiben.zentrumlesen.ch/rechtschreibung_ueberpruefen.cfm"
+    },
+    "web": true
+  },
+  {
+    "id": "dudauto",
+    "kurz": "Duden: Autokorrektur",
+    "titel": "Autokorrektur",
+    "autoren": "",
+    "verlag": "Duden",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.duden.de/rechtschreibung/Autokorrektur",
+    "apa": {
+      "org": "Duden",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.duden.de/rechtschreibung/Autokorrektur"
+    },
+    "web": true
+  },
+  {
+    "id": "openaieu",
+    "kurz": "OpenAI: Europe Terms of Use",
+    "titel": "Europe Terms of Use",
+    "autoren": "",
+    "verlag": "OpenAI",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://openai.com/policies/eu-terms-of-use/",
+    "apa": {
+      "org": "OpenAI",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://openai.com/policies/eu-terms-of-use/"
+    },
+    "web": true
+  },
+  {
+    "id": "urhg2",
+    "kurz": "§ 2 UrhG",
+    "titel": "§ 2 UrhG Geschützte Werke",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/urhg/__2.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.gesetze-im-internet.de/urhg/__2.html"
+    },
+    "web": true
+  },
+  {
+    "id": "urhg13",
+    "kurz": "§ 13 UrhG",
+    "titel": "§ 13 UrhG Anerkennung der Urheberschaft",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/urhg/__13.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.gesetze-im-internet.de/urhg/__13.html"
+    },
+    "web": true
+  },
+  {
+    "id": "rlpwerke",
+    "kurz": "Bildungsserver RLP: Veröffentlichung von Werken",
+    "titel": "Veröffentlichung von Werken",
+    "autoren": "",
+    "verlag": "Bildungsserver Rheinland-Pfalz",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://bildung.rlp.de/schulemedienrecht/themen/veroeffentlichung-von-werken",
+    "apa": {
+      "org": "Bildungsserver Rheinland-Pfalz",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://bildung.rlp.de/schulemedienrecht/themen/veroeffentlichung-von-werken"
+    },
+    "web": true
+  },
+  {
+    "id": "nrwds",
+    "kurz": "Schulministerium NRW: Fragen zum Datenschutz",
+    "titel": "Fragen und Antworten zum Datenschutz | Bildungsportal NRW",
+    "autoren": "",
+    "verlag": "Ministerium für Schule und Bildung NRW",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.schulministerium.nrw/fragen-und-antworten-zum-datenschutz",
+    "apa": {
+      "org": "Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.schulministerium.nrw/fragen-und-antworten-zum-datenschutz"
+    },
+    "web": true
+  },
+  {
+    "id": "mkrnrw",
+    "kurz": "Medienkompetenzrahmen NRW",
+    "titel": "Medienkompetenzrahmen NRW",
+    "autoren": "",
+    "verlag": "Medienberatung NRW",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://medienkompetenzrahmen.nrw/fileadmin/pdf/LVR_ZMB_MKR_Rahmen_A4_2020_03_Final.pdf",
+    "apa": {
+      "org": "Medienberatung NRW",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://medienkompetenzrahmen.nrw/fileadmin/pdf/LVR_ZMB_MKR_Rahmen_A4_2020_03_Final.pdf"
+    }
+  },
+  {
+    "id": "calab",
+    "kurz": "Calliope: Arbeitsheft",
+    "titel": "Calliope mini Arbeitsheft",
+    "autoren": "",
+    "verlag": "Calliope gGmbH",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://calliope.cc/assets/unterrichtsmaterial/calliope_arbeitsheft.pdf",
+    "lizenz": "CC BY 4.0 · Calliope gGmbH",
+    "apa": {
+      "autoren": [
+        "Futterlieb, F.",
+        "Pascotto, A.",
+        "Alraun, J."
+      ],
+      "zusatz": "Calliope gGmbH, abgerufen am 22.12.2026",
+      "url": "https://calliope.cc/assets/unterrichtsmaterial/calliope_arbeitsheft.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "caldoc",
+    "kurz": "Calliope: Bauteile",
+    "titel": "Hardware Parts",
+    "autoren": "",
+    "verlag": "Calliope",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://docs.calliope.cc/en/tech/hardware/bauteile",
+    "apa": {
+      "org": "Calliope",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://docs.calliope.cc/en/tech/hardware/bauteile",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "calfaq",
+    "kurz": "Calliope: Häufige Fragen",
+    "titel": "FAQ",
+    "autoren": "",
+    "verlag": "Calliope",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://calliope.cc/en/faq",
+    "apa": {
+      "org": "Calliope",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://calliope.cc/en/faq",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "calco",
+    "kurz": "Calliope: Editoren",
+    "titel": "Grundlagen (Coding)",
+    "autoren": "",
+    "verlag": "Calliope",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://calliope.cc/en/coding/grundlagen",
+    "apa": {
+      "org": "Calliope",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://calliope.cc/en/coding/grundlagen",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "calsz",
+    "kurz": "Calliope: Schrittzähler",
+    "titel": "Schrittzähler (MakeCode)",
+    "autoren": "",
+    "verlag": "Calliope",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://calliope.cc/media/pages/dateien/zu-hause-lernen/b829197756-1585729749/schrittzahler_makecode.pdf",
+    "apa": {
+      "org": "Calliope",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://calliope.cc/media/pages/dateien/zu-hause-lernen/b829197756-1585729749/schrittzahler_makecode.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "oberta",
+    "kurz": "Open Roberta Lab",
+    "titel": "Learning to program intuitively in the Open Roberta Lab",
+    "autoren": "",
+    "verlag": "Fraunhofer IAIS",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://roberta-home.de/en/lab",
+    "apa": {
+      "org": "Fraunhofer IAIS",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://roberta-home.de/en/lab",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "obertads",
+    "kurz": "Open Roberta Lab: Datenschutz",
+    "titel": "Data Protection Information for the Open Roberta Lab",
+    "autoren": "",
+    "verlag": "Fraunhofer IAIS",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.roberta-home.de/index.php?L=1&id=137",
+    "apa": {
+      "org": "Fraunhofer IAIS",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.roberta-home.de/index.php?L=1&id=137",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bbfb3",
+    "kurz": "Berlin: Fachbrief Programmieren",
+    "titel": "Fachbrief Nr. 3 Grundschule Sachunterricht/Naturwissenschaften 5/6: Programmieren",
+    "autoren": "",
+    "verlag": "Senatsverwaltung für Bildung, Jugend und Familie Berlin",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/fachbriefe_berlin/grundschule/Fachbrief_Naturwissenschaften_Grundschule_03_Programmieren.pdf",
+    "apa": {
+      "org": "Senatsverwaltung für Bildung, Jugend und Familie Berlin",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/fachbriefe_berlin/grundschule/Fachbrief_Naturwissenschaften_Grundschule_03_Programmieren.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "mdiss",
+    "kurz": "Michaeli 2020: Debugging",
+    "titel": "Debugging im Informatikunterricht",
+    "autoren": "Michaeli, T.",
+    "verlag": "Freie Universität Berlin",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://refubium.fu-berlin.de/bitstream/handle/fub188/29061/diss_Michaeli.pdf",
+    "apa": {
+      "autoren": [
+        "Michaeli, T."
+      ],
+      "zusatz": "Dissertation, Freie Universität Berlin",
+      "url": "https://refubium.fu-berlin.de/bitstream/handle/fub188/29061/diss_Michaeli.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "mdbg",
+    "kurz": "Michaeli 2021: Debugging mit Plan",
+    "titel": "Debugging mit Plan! Endlich Schluss mit der Turnschuhdidaktik (Vortragsfolien)",
+    "autoren": "Michaeli, T.",
+    "verlag": "computingeducation.de",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://computingeducation.de/81a6ed32ca4dc4e6666132aed5967192/ws_debugging_250321.pdf",
+    "apa": {
+      "autoren": [
+        "Michaeli, T."
+      ],
+      "zusatz": "Vortragsfolien, abgerufen am 22.12.2026",
+      "url": "https://computingeducation.de/81a6ed32ca4dc4e6666132aed5967192/ws_debugging_250321.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "hsecal",
+    "kurz": "Hildebrandt u. a. 2025: Calliope mini",
+    "titel": "Mit dem Calliope mini Informatik entdecken: Einführung in das algorithmische Problemlösen",
+    "autoren": "Hildebrandt, C. u. a.",
+    "verlag": "Kompetenzverbund lernen:digital",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://hse-heidelberg.de/sites/default/files/documents/Unterrichtsbeispiel_HSE_MINT-ProNeD_CalliopeMini_2025.pdf",
+    "apa": {
+      "autoren": [
+        "Hildebrandt, C.",
+        "Matzner, M.",
+        "Jung, P.",
+        "Braun, J.",
+        "Nebelung, L.",
+        "Eller, A."
+      ],
+      "zusatz": "Kompetenzverbund lernen:digital",
+      "url": "https://hse-heidelberg.de/sites/default/files/documents/Unterrichtsbeispiel_HSE_MINT-ProNeD_CalliopeMini_2025.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "icer25",
+    "kurz": "Kunz u. a. 2025: Preconceptions",
+    "titel": "Unplugged, Scratch, and Python: Tracing Primary Students' Preconceptions of Programming Structures",
+    "autoren": "Kunz, K. u. a.",
+    "verlag": "ACM (ICER 2025)",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://icer2025.acm.org/details/icer-2025-papers/24/Unplugged-Scratch-and-Python-Tracing-Primary-Students-Preconceptions-of-Programmi",
+    "apa": {
+      "autoren": [
+        "Kunz, K.",
+        "Wenzel, T.",
+        "Wacker, J.",
+        "Tsarava, K."
+      ],
+      "zusatz": "Zusammenfassung des Konferenzbeitrags, ICER 2025",
+      "url": "https://icer2025.acm.org/details/icer-2025-papers/24/Unplugged-Scratch-and-Python-Tracing-Primary-Students-Preconceptions-of-Programmi"
+    },
+    "web": true
+  },
+  {
+    "id": "tueprog",
+    "kurz": "Uni Tübingen: Wie Kinder Code verstehen",
+    "titel": "Wie Kinder Code verstehen – und was Hasel damit zu tun hat",
+    "autoren": "",
+    "verlag": "Universität Tübingen, LEAD Graduate School",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://uni-tuebingen.de/forschung/forschungsschwerpunkte/lead-graduate-school-research-network/lead/aktuelles/newsfullview/article/wie-kinder-code-verstehen-und-was-hasel-damit-zu-tun-hat/",
+    "apa": {
+      "org": "Universität Tübingen",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://uni-tuebingen.de/forschung/forschungsschwerpunkte/lead-graduate-school-research-network/lead/aktuelles/newsfullview/article/wie-kinder-code-verstehen-und-was-hasel-damit-zu-tun-hat/"
+    },
+    "web": true
+  },
+  {
+    "id": "evidokunz",
+    "kurz": "Kunz 2025: Programmierverständnis",
+    "titel": "Informatik in der Grundschule: So fördern Lehrkräfte ein korrektes Programmierverständnis",
+    "autoren": "Kunz, K.",
+    "verlag": "evido (Akademie für Innovative Bildung)",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://evido-magazin.de/artikel/informatik-in-der-grundschule-so-foerdern-lehrkraefte-ein-korrektes-programmierverstaendnis",
+    "apa": {
+      "autoren": [
+        "Kunz, K."
+      ],
+      "zusatz": "evido, abgerufen am 22.12.2026",
+      "url": "https://evido-magazin.de/artikel/informatik-in-der-grundschule-so-foerdern-lehrkraefte-ein-korrektes-programmierverstaendnis"
+    },
+    "web": true
+  },
+  {
+    "id": "iabcds",
+    "kurz": "Internet-ABC: Datenschutz",
+    "titel": "Lernmodul: Datenschutz",
+    "autoren": "",
+    "verlag": "Internet-ABC",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.internet-abc.de/lernmodul-datenschutz/",
+    "apa": {
+      "org": "Internet-ABC",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.internet-abc.de/lernmodul-datenschutz/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "lfdni",
+    "kurz": "LfD Niedersachsen: Lernplattformen",
+    "titel": "Eckpunkte für den datenschutzkonformen Einsatz von digitalen Lernplattformen in den niedersächsischen Schulen",
+    "autoren": "",
+    "verlag": "Die Landesbeauftragte für den Datenschutz Niedersachsen",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://lfd.niedersachsen.de/download/185537",
+    "apa": {
+      "org": "Die Landesbeauftragte für den Datenschutz Niedersachsen",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://lfd.niedersachsen.de/download/185537"
+    },
+    "web": true
+  },
+  {
+    "id": "csukr",
+    "kurz": "CS Unplugged: Rescue Mission",
+    "titel": "Kidbots: Rescue Mission",
+    "autoren": "",
+    "verlag": "CS Unplugged",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.csunplugged.org/en/topics/kidbots/rescue-mission/",
+    "apa": {
+      "org": "CS Unplugged",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.csunplugged.org/en/topics/kidbots/rescue-mission/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "skfrob",
+    "kurz": "Stiftung Kinder forschen: Einmal Roboter sein",
+    "titel": "Einmal Roboter sein",
+    "autoren": "",
+    "verlag": "Stiftung Kinder forschen",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.stiftung-kinder-forschen.de/praxisanregungen/experimente-fuer-kinder/experiment/einmal-roboter-sein/",
+    "apa": {
+      "org": "Stiftung Kinder forschen",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.stiftung-kinder-forschen.de/praxisanregungen/experimente-fuer-kinder/experiment/einmal-roboter-sein/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "skfabf",
+    "kurz": "Stiftung Kinder forschen: Abfolgen erkunden",
+    "titel": "Eins nach dem anderen: Abfolgen erkunden",
+    "autoren": "",
+    "verlag": "Stiftung Kinder forschen",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://stiftung-kinder-forschen.de/de/praxisanregungen/experimente-fuer-kinder/exp/eins-nach-dem-anderen-abfolgen-erkunden",
+    "apa": {
+      "org": "Stiftung Kinder forschen",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://stiftung-kinder-forschen.de/de/praxisanregungen/experimente-fuer-kinder/exp/eins-nach-dem-anderen-abfolgen-erkunden",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ttsbee",
+    "kurz": "TTS: Bee-Bot-Anleitung",
+    "titel": "Getting started with Bee-Bot",
+    "autoren": "",
+    "verlag": "TTS Group",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://blog.tts-group.co.uk/wp-content/uploads/2025/01/Bee-Bot-Teacher-User-Guide.pdf",
+    "apa": {
+      "org": "TTS Group",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://blog.tts-group.co.uk/wp-content/uploads/2025/01/Bee-Bot-Teacher-User-Guide.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "wwubee",
+    "kurz": "Best 2021: Programmieren mit dem Bee-Bot",
+    "titel": "Unterrichtsbaustein: Programmieren lernen mit dem Bee-Bot",
+    "autoren": "Best, A.",
+    "verlag": "Universität Münster, Didaktik der Informatik",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.uni-muenster.de/imperia/md/content/grundschulinformatik/unterrichtsbausteine/unterrichtsbaustein_-_programmieren_lernen_mit_dem_bee-bot.pdf",
+    "apa": {
+      "autoren": [
+        "Best, A."
+      ],
+      "zusatz": "Universität Münster",
+      "url": "https://www.uni-muenster.de/imperia/md/content/grundschulinformatik/unterrichtsbausteine/unterrichtsbaustein_-_programmieren_lernen_mit_dem_bee-bot.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "wwumuell",
+    "kurz": "Uni Münster: Blue-Bot und Müllprofis",
+    "titel": "Der Blue-Bot und seine Müllprofis",
+    "autoren": "Borgscheiper, A. u. a.",
+    "verlag": "Universität Münster",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://uni-muenster.de/Lernroboter/um/08_info.pdf",
+    "apa": {
+      "autoren": [
+        "Borgscheiper, A.",
+        "Bulirsch, E. S.",
+        "Greving, M.",
+        "Weißenberg, K."
+      ],
+      "zusatz": "Universität Münster, abgerufen am 22.12.2026",
+      "url": "https://uni-muenster.de/Lernroboter/um/08_info.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dtmrob",
+    "kurz": "Technikmuseum 2026: Roboter programmieren",
+    "titel": "Digitale Bildung ganzheitlich in der Kita – Roboter programmieren",
+    "autoren": "",
+    "verlag": "Stiftung Deutsches Technikmuseum Berlin",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://technikmuseum.berlin/fileadmin/user_upload/technikmuseum/Download/Bildung/Kids-Digilab/dtm_digilab_roboter_programmieren_kita.pdf",
+    "apa": {
+      "org": "Stiftung Deutsches Technikmuseum Berlin",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://technikmuseum.berlin/fileadmin/user_upload/technikmuseum/Download/Bildung/Kids-Digilab/dtm_digilab_roboter_programmieren_kita.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "aadgsanl",
+    "kurz": "AADG: /z/ im Anlaut",
+    "titel": "/z/ im (Wort-)Anlaut in singt, sinkt, Sirup und Saison (Atlas zur Aussprache des deutschen Gebrauchsstandards, AADG)",
+    "autoren": "Kleiner",
+    "verlag": "Leibniz-Institut für Deutsche Sprache",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://prowiki.ids-mannheim.de/bin/view/AADG/SimAnlaut",
+    "apa": {
+      "autoren": [
+        "Kleiner, S."
+      ],
+      "zusatz": "Atlas zur Aussprache des deutschen Gebrauchsstandards (AADG), unter Mitarbeit von R. Knöbl; Leibniz-Institut für Deutsche Sprache; abgerufen am 22.12.2026",
+      "url": "https://prowiki.ids-mannheim.de/bin/view/AADG/SimAnlaut"
+    },
+    "web": true
+  },
+  {
+    "id": "bwrsr",
+    "kurz": "KM Baden-Württemberg: Rechtschreibrahmen",
+    "titel": "Rechtschreibrahmen für die Klassen 1 bis 10 (aktualisiert auf der Grundlage des Regelwerks 2024)",
+    "autoren": "",
+    "verlag": "Ministerium für Kultus, Jugend und Sport Baden-Württemberg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Publikationen/Grundschule/2025_Rechtschreibrahmen_aktualisiert.pdf",
+    "apa": {
+      "org": "Ministerium für Kultus, Jugend und Sport Baden-Württemberg",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Publikationen/Grundschule/2025_Rechtschreibrahmen_aktualisiert.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "gramsverd",
+    "kurz": "Amtliches Regelwerk: s-Laute (§§ 2–5)",
+    "titel": "Amtliches Regelwerk, §§ 2–5: Kurze Vokale und Verdopplung (grammis)",
+    "autoren": "",
+    "verlag": "Leibniz-Institut für Deutsche Sprache",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://grammis.ids-mannheim.de/rechtschreibung/6173",
+    "apa": {
+      "org": "Leibniz-Institut für Deutsche Sprache",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://grammis.ids-mannheim.de/rechtschreibung/6173",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "grampunkt",
+    "kurz": "Amtliches Regelwerk: Satzschlusszeichen (§§ 67–69)",
+    "titel": "Amtliches Regelwerk, §§ 67–69: Kennzeichnung des Schlusses von Ganzsätzen (grammis)",
+    "autoren": "",
+    "verlag": "Leibniz-Institut für Deutsche Sprache",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://grammis.ids-mannheim.de/rechtschreibung/6200",
+    "apa": {
+      "org": "Leibniz-Institut für Deutsche Sprache",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://grammis.ids-mannheim.de/rechtschreibung/6200",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "gramreih",
+    "kurz": "Amtliches Regelwerk: Komma bei Reihungen (§§ 70–71)",
+    "titel": "Amtliches Regelwerk, §§ 70–71: Komma bei gleichrangigen Teilen (grammis)",
+    "autoren": "",
+    "verlag": "Leibniz-Institut für Deutsche Sprache",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://grammis.ids-mannheim.de/rechtschreibung/6201",
+    "apa": {
+      "org": "Leibniz-Institut für Deutsche Sprache",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://grammis.ids-mannheim.de/rechtschreibung/6201",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "gramzus",
+    "kurz": "Amtliches Regelwerk: Komma bei Zusätzen (§ 72)",
+    "titel": "Amtliches Regelwerk, § 72: Komma bei Zusätzen und Anreden (grammis)",
+    "autoren": "",
+    "verlag": "Leibniz-Institut für Deutsche Sprache",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://grammis.ids-mannheim.de/rechtschreibung/6202",
+    "apa": {
+      "org": "Leibniz-Institut für Deutsche Sprache",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://grammis.ids-mannheim.de/rechtschreibung/6202",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "gramneb",
+    "kurz": "Amtliches Regelwerk: Komma bei Nebensätzen (§ 73)",
+    "titel": "Amtliches Regelwerk, § 73: Komma bei Nebensätzen und Infinitivgruppen (grammis)",
+    "autoren": "",
+    "verlag": "Leibniz-Institut für Deutsche Sprache",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://grammis.ids-mannheim.de/rechtschreibung/6203",
+    "apa": {
+      "org": "Leibniz-Institut für Deutsche Sprache",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://grammis.ids-mannheim.de/rechtschreibung/6203",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "gramanf",
+    "kurz": "Amtliches Regelwerk: Anführungszeichen (§ 79)",
+    "titel": "Amtliches Regelwerk, § 79: Anführungszeichen und weitere Satzzeichen (grammis)",
+    "autoren": "",
+    "verlag": "Leibniz-Institut für Deutsche Sprache",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://grammis.ids-mannheim.de/rechtschreibung/6211",
+    "apa": {
+      "org": "Leibniz-Institut für Deutsche Sprache",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://grammis.ids-mannheim.de/rechtschreibung/6211",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "gramintk",
+    "kurz": "grammis: Satztypen und Grenztonmuster",
+    "titel": "Satztypen und Grenztonmuster (grammis, Systematische Grammatik)",
+    "autoren": "",
+    "verlag": "Leibniz-Institut für Deutsche Sprache",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://grammis.ids-mannheim.de/systematische-grammatik/2340",
+    "apa": {
+      "org": "Leibniz-Institut für Deutsche Sprache",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2340",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "rdraend",
+    "kurz": "Rat für deutsche Rechtschreibung: Änderungen 2024",
+    "titel": "Aktualisiertes Amtliches Regelwerk der deutschen Rechtschreibung 2024 (Überblick über die Änderungen)",
+    "autoren": "",
+    "verlag": "Rat für deutsche Rechtschreibung",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 10,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.rechtschreibrat.com/DOX/RfdR_Amtliches-Regelwerk_2024_UeberblickAenderungen.pdf",
+    "apa": {
+      "org": "Rat für deutsche Rechtschreibung",
+      "url": "https://www.rechtschreibrat.com/DOX/RfdR_Amtliches-Regelwerk_2024_UeberblickAenderungen.pdf"
+    }
+  },
+  {
+    "id": "sappok",
+    "kurz": "Sappok & Naumann: Kommabrille",
+    "titel": "Die ‚Kommabrille‘ – historische, psycholinguistische und didaktische Perspektiven",
+    "autoren": "Sappok, Naumann",
+    "verlag": "Universität zu Köln",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://philtypo3.uni-koeln.de/sites/idslII/Lehrende/Sappok/sappok-naumann-kommabrille.pdf",
+    "apa": {
+      "autoren": [
+        "Sappok, C.",
+        "Naumann, C. L."
+      ],
+      "zusatz": "Universität zu Köln, abgerufen am 22.12.2026",
+      "url": "https://philtypo3.uni-koeln.de/sites/idslII/Lehrende/Sappok/sappok-naumann-kommabrille.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "frankei",
+    "kurz": "Franke 2010: Interpunktionserwerb",
+    "titel": "Interpunktionserwerb in der Grundschule. Eine Längsstudie (Masterarbeit)",
+    "autoren": "Franke",
+    "verlag": "Universität Oldenburg",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://uol.de/fileadmin/user_upload/germanistik/personen/nanna.fuhrhop/Franke_Interpunktionserwerb_in_der_Grundschule.pdf",
+    "apa": {
+      "autoren": [
+        "Franke, M."
+      ],
+      "zusatz": "Masterarbeit, Universität Oldenburg, abgerufen am 22.12.2026",
+      "url": "https://uol.de/fileadmin/user_upload/germanistik/personen/nanna.fuhrhop/Franke_Interpunktionserwerb_in_der_Grundschule.pdf"
+    },
+    "web": true
   }
 ]

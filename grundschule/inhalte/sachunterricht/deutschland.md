@@ -2,13 +2,50 @@
 titel: Deutschland und seine Bundesländer
 bereich: raum
 klassen: 3, 4
-kurz: 16 Bundesländer mit ihren Landeshauptstädten, Bund und Länder, große Flüsse auf der Deutschlandkarte.
+kurz: Lage, Landschaften, Flüsse und Städte, die 16 Bundesländer, Staat und Symbole, Teilung und Einheit.
 lehrplan: th26-s-15, th26-s-17, th15-s-15, th15-s-18, lsa-s34-bundesland, he-s-raum
 bild: sachunterricht/bundesland.svg
-buch: hdk 1–2 | bpbbl 1 | bpbfs 1 | mat hdk:1, hdk:2
+buch: hdk 1–2 | bpbbl 1 | bpbfs 1 | mat hdk:1, hdk:2 | tudgeo 1 | tudland 1 | dsfl 1 | dsbev 1 | bfngl 1 | hlld 1 | dsflu 1 | ubafl 1 | dsberg 1 | sbbber 1 | snhh 1 | itnrwol 1 | btvo 1 | hlvfo 1 | hlbvg 1 | gg22 1 | bregh 1 | einigv2 1 | bpbtd 1 | hlddr 1 | spekthoehe 1 | schubert18 140, 148, 149–153 | daengeli18 260
 schlagworte: Deutschland, Bundesrepublik, Bundesland, Bundesländer, Landeshauptstadt, Hauptstadt, Berlin, Stadtstaat, Freistaat, Föderalismus, Bundesrat, Rhein, Elbe, Donau, Deutschlandkarte
 ---
 ## Sachinfo
+### Lage und Größe
+Deutschland liegt mitten in Europa. Im Norden hat es Küsten an **Nordsee** und **Ostsee**, im Süden reicht es an die **Alpen**. Es hat neun **Nachbarländer**: Dänemark, Polen, Tschechien, Österreich, die Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande. [[tudgeo 1]]
+
+Die Fläche beträgt 357 683 km² (Ende 2025). [[dsfl 1]] Zum Jahresende 2025 lebten rund 83,5 Millionen Menschen in Deutschland. [[dsbev 1]] Von Norden nach Süden misst das Land 876 km, von Westen nach Osten 640 km. [[tudland 1]]
+
+### Großlandschaften
+Von der Küste bis zu den Alpen lassen sich fünf Großlandschaften unterscheiden: [[bfngl 1]] [[tudland 1]]
+- **Norddeutsches Tiefland** mit den Küsten
+- **Mittelgebirge**
+- **Südwestdeutsches Mittelgebirgs- und Stufenland**
+- **Alpenvorland**
+- **Alpen**
+
+Der Norden ist flach und hat Inseln in Nord- und Ostsee, im Süden liegen mit den Alpen hohe Berge. [[hlld 1]]
+
+### Flüsse
+Große Flüsse mit ihrer Länge innerhalb Deutschlands (nach Destatis, Stand 2007): [[dsflu 1]]
+- **Rhein:** 865 km
+- **Elbe:** 700 km
+- **Donau:** 647 km
+- **Main:** 524 km
+- **Weser:** 440 km
+- **Saale:** 427 km
+
+Rhein, Ems, Weser und Elbe münden in die Nordsee, die Oder fließt in die Ostsee. Die Donau und ihre Nebenflüsse entwässern zum Schwarzen Meer. [[ubafl 1]]
+
+### Berge und Mittelgebirge
+Der höchste Berg Deutschlands ist die **Zugspitze** (2 962 m) im Wettersteingebirge in den Alpen. Bekannte Berge der **Mittelgebirge** sind niedriger: [[dsberg 1]]
+- **Feldberg** (Schwarzwald): 1 493 m
+- **Großer Arber** (Bayerischer Wald): 1 456 m
+- **Fichtelberg** (Erzgebirge): 1 215 m
+- **Brocken** (Harz): 1 142 m
+- **Wasserkuppe** (Rhön): 950 m
+
+### Größte Städte
+Die größte Stadt ist **Berlin** mit rund 3,7 Millionen Menschen (Ende 2025). [[sbbber 1]] Es folgen **Hamburg** mit knapp 1,9 Millionen (Ende 2025) [[snhh 1]], **München** mit etwa 1,5 Millionen und **Köln** mit etwa einer Million (Stand 2024). [[itnrwol 1]] Insgesamt haben 80 Städte mehr als 100 000 Einwohnerinnen und Einwohner. [[tudland 1]]
+
 ### Die 16 Bundesländer und ihre Landeshauptstädte [[hdk 1]]
 - **Baden-Württemberg:** Stuttgart
 - **Bayern:** München
@@ -34,16 +71,49 @@ Deutschland ist ein **Bundesstaat**: 16 Länder, die **Bundesländer**, bilden z
 
 Bund und Länder teilen sich die Aufgaben, das Grundgesetz legt fest, wer wofür zuständig ist: Der Bund kümmert sich z. B. um die Außenpolitik, die Länder z. B. um Schulen und die Polizei. Über den **Bundesrat** wirken die Länder an der Politik des Bundes mit. Diese Aufteilung der Macht heißt **Föderalismus** (von lateinisch *foedus* „Bündnis“).
 
+### Hauptstadt und Verfassungsorgane
+**Berlin** ist die Hauptstadt der Bundesrepublik. [[gg22 1]] **Verfassungsorgane** sind die obersten Einrichtungen des Staates, die das Grundgesetz vorsieht. [[hlvfo 1]] Dazu zählen der Bundestag, der Bundesrat, der Bundespräsident, die Bundesregierung, die Bundesversammlung, der Gemeinsame Ausschuss und das Bundesverfassungsgericht. [[btvo 1]]
+
+Der **Bundestag** beschließt Gesetze, wählt die Bundeskanzlerin oder den Bundeskanzler und kontrolliert die Regierung. Die **Bundespräsidentin** oder der **Bundespräsident** ist das Staatsoberhaupt. [[hlvfo 1]] Das **Bundesverfassungsgericht** in Karlsruhe ist das oberste Gericht und prüft, ob Gesetze gegen das Grundgesetz verstoßen. [[hlbvg 1]] Mehr zu Wahlen und Gewaltenteilung steht bei [Demokratie](#/thema/sachunterricht/demokratie).
+
+### Flagge, Hymne, Nationalfeiertag
+Die Bundesflagge ist **schwarz-rot-gold**. [[gg22 1]] Nationalhymne ist die **dritte Strophe** des „Lieds der Deutschen“; den Text schrieb August Heinrich Hoffmann von Fallersleben 1841, die Melodie stammt von Joseph Haydn. [[bregh 1]] Nationalfeiertag ist der **3. Oktober**, der Tag der Deutschen Einheit; dass er gesetzlicher Feiertag ist, legt der Einigungsvertrag fest. [[einigv2 1]]
+
+### Teilung und Einheit
+Nach dem Zweiten Weltkrieg teilten die Siegermächte Deutschland 1945 in vier **Besatzungszonen**. 1949 entstanden zwei Staaten: die Bundesrepublik Deutschland mit der Hauptstadt Bonn und in der sowjetisch verwalteten Zone die **DDR** mit Ost-Berlin als Hauptstadt. 1961 wurde die **Berliner Mauer** gebaut, im November 1989 fiel sie. Seit dem **3. Oktober 1990** ist Deutschland wiedervereinigt. [[bpbtd 1]] Die DDR bestand von 1949 bis 1990 und war eine Diktatur ohne freie Wahlen. [[hlddr 1]]
+
+### Auf der Karte lesen
+Auf physischen Karten zeigen die Farben die Höhe: Grün steht für Tiefland, Gelb und Braun für Hügelland und Gebirge, Blau für Meeresflächen. [[spekthoehe 1]] Mehr zu Legende, Maßstab und Kartenarten steht bei [Pläne und Karten](#/thema/sachunterricht/plaene-karten).
+
+### Was Kinder mitbringen
+Die Vorstellungen davon, wie die Erde aussieht, gehen weit auseinander: In einer kleinen Studie in Deutschland (17 Kinder, Klasse 1) reichten sie von einer Fläche bis zur Kugel mit Ozeanen und Kontinenten oder einzelnen Ländern. [[schubert18 140]] Berge zeichnen Kinder sehr häufig steil und spitz, sie können sich aber auch andere Formen vorstellen; wie Gebirge entstehen, kann die Mehrheit nicht erklären (Studie in Großbritannien, 7 bis 11 Jahre). [[schubert18 148]]
+
+Als Flüsse gelten vielen nur große, gewundene Gewässer, die eher auf dem Land fließen; kleine Bäche oder verbaute und verschmutzte Flüsse werden nicht dazugezählt. Als Ursache des Fließens nennen die meisten den Wind, nur wenige das Gefälle, und einige glauben, Flüsse fließen vom Meer ins Land (Studie in England, 31 Kinder der Klasse 5). [[schubert18 149–150]] Die meisten solchen Studien sind älter, und nur wenige stammen aus dem deutschsprachigen Raum. [[schubert18 153]]
+
+Auch das Land als Ganzes kann eine Rolle spielen: Manche Grundschulkinder halten Streit zwischen Parteien für unnötig, ein Kind begründete das damit, dass doch alle das Beste für Deutschland wollten. Deutschland erscheint dabei als große Einheit, für die es nur eine gute Lösung gibt. [[daengeli18 260]]
+
 ### Das eigene Bundesland
 Mehr zum eigenen Bundesland: [Thüringen](#/thema/sachunterricht/bundesland-th), [Hessen](#/thema/sachunterricht/bundesland-he), [Sachsen-Anhalt](#/thema/sachunterricht/bundesland-lsa); zu Karten: [Pläne und Karten](#/thema/sachunterricht/plaene-karten).
 
 ## Typische Fehler
 - Hauptstadt (Berlin) und Landeshauptstadt werden verwechselt.
 - Bundesland und Stadt werden gleichgesetzt – bei den Stadtstaaten Berlin, Hamburg und Bremen stimmt beides.
+- Als Grund für das Fließen wird häufiger der Wind als das Gefälle genannt, und manche Kinder glauben, Flüsse fließen vom Meer ins Land. [[schubert18 150]]
+- Nur große Flüsse in der Landschaft gelten als Flüsse, Bäche und verbaute Flussläufe nicht. [[schubert18 149]]
+- Grün auf der physischen Karte wird als Wiese oder Wald verstanden; es steht für Tiefland. [[spekthoehe 1]]
 
 ## Unterrichtsideen
 - **Deutschlandplakat:** Auf dem Plakat das eigene Bundesland, die Landeshauptstadt und die Flüsse in der Nähe suchen; Bilder und Personen den Ländern zuordnen (Wo steht der Kölner Dom?). [[mat hdk:1]]
 - **Herzlich willkommen:** Die Rückseite begrüßt in mehreren Sprachen (u. a. Deutsch, Englisch, Arabisch, Ukrainisch, Russisch); Kinder tragen Namen, Ort und Bundesland ein – gut für neue Kinder in der Klasse. [[mat hdk:2]]
+- **Zeichnen, vergleichen, überarbeiten:** Die Kinder zeichnen zuerst ihre Vorstellung, vergleichen die Bilder, leiten Fragen ab, untersuchen die Sache und überarbeiten am Ende die Zeichnung, sodass der Lernfortschritt sichtbar wird (im Buch am Beispiel Boden). [[schubert18 152]] Das lässt sich auf den Weg eines Flusses übertragen. [[ohne Beleg]]
+- **Von der Küste zu den Alpen:** Fotos von Küste, Tiefland, Mittelgebirge und Alpen ordnen die Kinder auf der physischen Deutschlandkarte zu und beschreiben, wie sich die Farben ändern. [[ohne Beleg]]
+- **Berge im Vergleich:** Die Höhen von Zugspitze, Feldberg, Brocken und einem Berg der eigenen Gegend als Streifen im gleichen Maßstab schneiden und nebeneinanderkleben. [[ohne Beleg]]
+- **Zeitleiste Teilung und Einheit:** Bilder und Jahreszahlen (1949, 1961, 1989, 1990) ordnen und Erwachsene befragen, was sie davon erlebt oder gehört haben. [[ohne Beleg]]
+
+## Differenzierung
+- **Hilfen:** beschriftete Umrisskarte, Bildkarten zu den Landschaften, Wortkarten zu Flüssen und Städten.
+- **Fördern:** die Lage des eigenen Bundeslandes, die Hauptstadt, Nord- und Ostsee und die Alpen auf der Karte finden.
+- **Fordern:** Flussläufe von der Quelle bis zum Meer im Atlas verfolgen, Flächen und Einwohnerzahlen von Bundesländern vergleichen.
 
 ## Wortschatz
 - die Bundesrepublik: Zusammenschluss der 16 Bundesländer [[bpbbl 1]]
@@ -57,6 +127,13 @@ Mehr zum eigenen Bundesland: [Thüringen](#/thema/sachunterricht/bundesland-th),
 - der Bundesrat: Einrichtung, über die die Länder an der Politik des Bundes mitwirken [[bpbbl 1]]
 - der Föderalismus: Aufteilung der Macht zwischen Bund und Ländern (von lateinisch foedus „Bündnis“) [[bpbbl 1]]
 - die Außenpolitik: Aufgabe des Bundes [[bpbbl 1]]
+- das Nachbarland: Land mit gemeinsamer Grenze; Deutschland hat neun [[tudgeo 1]]
+- die Großlandschaft: großes Gebiet mit ähnlicher Landschaft, z. B. Tiefland oder Alpen [[bfngl 1]]
+- das Tiefland: flaches, niedrig gelegenes Land, auf der physischen Karte grün [[spekthoehe 1]]
+- das Verfassungsorgan: oberste Einrichtung des Staates, die das Grundgesetz vorsieht, z. B. der Bundestag [[btvo 1]]
+- die Nationalhymne: Lied eines Staates, in Deutschland die dritte Strophe des „Lieds der Deutschen“ [[bregh 1]]
+- der Nationalfeiertag: in Deutschland der 3. Oktober [[einigv2 1]]
+- die Wiedervereinigung: Zusammenschluss der beiden deutschen Staaten am 3. Oktober 1990 [[bpbtd 1]]
 
 ## Bücher und Medien
 - HanisauLand – Politik für Kinder (Bundeszentrale für politische Bildung): Lexikon und Spezial „Bundesländer/Föderalismus“
