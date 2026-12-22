@@ -24313,6 +24313,40 @@
     }
   },
   {
+    "id": "daengeli18",
+    "kurz": "Dängeli & Kalcsics: Politische Vorstellungen",
+    "titel": "Politische Vorstellungen von Primarschülerinnen und -schülern zu ausgewählten Lerngegenständen",
+    "autoren": "Dängeli, M.; Kalcsics, K.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 16,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Dängeli, M.",
+        "Kalcsics, K."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Kübler, M.",
+          "Kalcsics, K.",
+          "Bietenhard, S.",
+          "Engeli, E."
+        ],
+        "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+        "seiten": "253–268"
+      }
+    }
+  },
+  {
     "id": "larsen16",
     "kurz": "Larsen: Physiologie der Atmung",
     "titel": "Physiologie der Atmung",
