@@ -44,7 +44,8 @@ Fertig: Grundschulmagazin 1–3/2021 „nur Material“ (33 Knöpfe, 135 Dateien
 Fertig: Grundschulzeitschrift Jahreshefte 1/2025 und 2/2026 (neue Reihe `gsz`), bildung+ lernen 2025 und Ratgeber Referendariat (neue Reihe `bp`, Ratgeber zusätzlich im Referendariat unter „Vorbereitungsdienst“, nur mit Code). Heft-PDFs in R2; ohne Material-Dateien.
 Fertig: Fördermagazin 1/2021–4/2026 (24 Hefte, 122 Knöpfe, 489 Dateien, 142 MB; 1/2021 und 3/2021 „nur Material“). Kasten „Material“ bzw. ab 2/2023 „MATERIALÜBERSICHT“ (`KOPF_FM`, `titel_fm`). Draußen: Matrix M2 aus 4/2025 (ChatGPT-Inhalt), EPUB aus 3/2025. Lesetheater 3/2024: Einzelsprecher je Leseteil als ZIP.
 Fertig: Malkreuz-Forscher (Grundschulmagazin 2/2021, S. 16–18) in korrigierter Fassung beim Beitrag.
+Fertig: Grundschulzeitschrift 329–341, 343, 345–348 (18 Heft-PDFs in R2, 239 Beiträge; Nummer im Zeitstrahl: 331 = Februar 2022, 6 Hefte im Jahr) und 321, 327 „nur Material“. Fehlen: 342, 344, Material zu den 18 Heften (falls vorhanden).
+Fertig: bildung+ 2026 (spezial 1 und 2, postdigital 1, lernen 1; reine Werbebeiträge nicht aufgelistet).
 
-## Nächste Runde (von Moritz bestätigt, 22.12.2026)
-2. Grundschulzeitschrift: 18 Heft-PDFs Nr. 329–341, 343, 345–348 (Okt. 2021–Dez. 2024); 321 und 327 „nur Material“. Fehlen: 342, 344, Material zu den 18 Heften.
-3. bildung+ 2026: lernen 1/2026, spezial 1/2026 und 2/2026, postdigital 1/2026.
+## Es fehlt noch (besorgt Moritz)
+Grundschulzeitschrift 342, 344 und Material zu 329–348 · Mathematik 84, 91 · Sachunterricht 97 · Material zu Grundschulmagazin 4/2021–3/2026, 5 und 6/2026

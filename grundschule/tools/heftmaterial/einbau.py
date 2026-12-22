@@ -139,7 +139,7 @@ def zerlegen(name):
     """18785-004_GSD73_Klassenlektuere_M1.pdf → (4, „1“, „a“, Rest)"""
     stamm = unicodedata.normalize("NFC", Path(name).stem)
     g = re.match(r"^\d+[-_](\d+)_", stamm); rest = re.sub(r"^\d+[-_]\d+_", "", stamm)
-    rest = re.sub(r"^KK_\d{1,3}_20\d\d_(DLM(_|$))?", "", rest); rest = re.sub(r"_DLM(?=_|$)", "", rest); rest = re.sub(r"^(20\d\d_)?GS(MAG|SU|[DMS])?[_-]?\d{2,3}[_-]?(20\d\d_?)?", "", rest, flags=re.I)
+    rest = re.sub(r"^KK_\d{1,3}_20\d\d_(DLM(_|$))?", "", rest); rest = re.sub(r"_DLM(?=_|$)", "", rest); rest = re.sub(r"^(20\d\d_)?GS(MAG|SU|[DMSZ])?[_-]?\d{2,3}[_-]?(20\d\d_?)?", "", rest, flags=re.I)
     rest = re.sub(r"^(FGS_)?(\d-(20)?\d\d|\d{3})_", "", rest) if stamm.startswith("1497") else rest
     rest = re.sub(r"^\d\d(-\d\d)?_", "", rest)      # Mathematik: Seiten des Beitrags im Namen, z. B. 12-15_
     m = re.search(r"(?:^|_)M_?(\d+(?:-\d+)?)([a-z]?)(?=_|$|\.)", rest, re.I)
