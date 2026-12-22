@@ -27,7 +27,7 @@ TON, FILM = (".mp3", ".m4a", ".webm", ".wav"), (".mp4", ".mov")
 norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")).strip()
 
 
-WEG = re.compile(r"^(name|datum|arbeitsblatt|kopiervorlage|material|infoblatt|info|inhalt|übersicht|vorlage|bildkarten?|wortkarten?|karteikarte.*|lösung(en)?|checkliste|gedicht|text|lesetext|tipp|m ?\d+\w?|\d+|.*©.*|.*friedrich verlag.*|.*grundschule (deutsch|mathematik|sachunterricht).*|.*zum beitrag.*|https?:.*)[: _]*$", re.I)
+WEG = re.compile(r"^(name|datum|arbeitsblatt|kopiervorlage|material|infoblatt|info|inhalt|übersicht|vorlage|bildkarten?|wortkarten?|karteikarte.*|lösung(en)?|checkliste|gedicht|text|lesetext|tipp|m ?\d+\w?|\d+|.*©.*|.*friedrich verlag.*|.*grundschul(e (deutsch|mathematik|sachunterricht)|magazin).*|.*zum beitrag.*|https?:.*)[: _]*$", re.I)
 
 
 def sauber(t):
@@ -74,7 +74,7 @@ def kaesten(heft, versatz, artikel):
         if i < 3: continue                  # Titel, Werbung, Inhalt
         zeilen = [(fz.Rect(l["bbox"]), re.sub(r"[\s\x00-\x1f]+", " ", "".join(s["text"] for s in l["spans"])).strip()) for b in p.get_text("dict")["blocks"] for l in b.get("lines", [])]
         for r, t in zeilen:
-            if not KOPF.match(t): continue
+            if not (KOPF.match(t) or heft.startswith("gsm") and t == "MATERIAL"): continue   # Grundschulmagazin: Kasten heißt nur „MATERIAL“
             s = max((a for a, _ in artikel if a <= i + 1 - versatz), default=None)
             if s is None or s in out: continue
             unter, y = {}, r.y1; akt = None
@@ -85,7 +85,7 @@ def kaesten(heft, versatz, artikel):
                     n = re.match(r"^(\d{1,2})(?:\s*[–-]\s*(\d{1,2}))?\s+(\D.*)$", z); m = n if n and (akt is None or int(n[1]) > int(akt)) else None
                 if m:
                     akt = m[1]; unter[akt] = [m[3].strip(), m[2]]
-                elif akt and len(z) > 1 and not re.match(r"^(WORD|PDF|AUDIO)\b", z): unter[akt][0] = (unter[akt][0] + " " + z).strip()
+                elif akt and len(z) > 1 and not re.match(r"^(WORD|PDF|AUDIO|Nur im Download)\b", z): unter[akt][0] = (unter[akt][0] + " " + z).strip()
             out[s] = {"kasten": [i + 1, *(round(v, 4) for v in (r.x0 / p.rect.width, r.y0 / p.rect.height, r.x1 / p.rect.width, r.y1 / p.rect.height))], "titel": unter}
     for k in out.values(): k["titel"] = {n: [sauber(x[0]), x[1]] for n, x in k["titel"].items()}
     return out
@@ -116,7 +116,7 @@ def ohne_kasten(heft, versatz, seite, bis):
 def zerlegen(name):
     """18785-004_GSD73_Klassenlektuere_M1.pdf → (4, „1“, „a“, Rest)"""
     stamm = unicodedata.normalize("NFC", Path(name).stem)
-    g = re.match(r"^\d+-(\d+)_", stamm); rest = re.sub(r"^\d+-\d+_", "", stamm); rest = re.sub(r"^(20\d\d_)?GS(SU|[DMS])?[_-]?\d{2,3}[_-]?(20\d\d_?)?", "", rest, flags=re.I)
+    g = re.match(r"^\d+-(\d+)_", stamm); rest = re.sub(r"^\d+-\d+_", "", stamm); rest = re.sub(r"^(20\d\d_)?GS(MAG|SU|[DMS])?[_-]?\d{2,3}[_-]?(20\d\d_?)?", "", rest, flags=re.I)
     rest = re.sub(r"^\d\d(-\d\d)?_", "", rest)      # Mathematik: Seiten des Beitrags im Namen, z. B. 12-15_
     m = re.search(r"(?:^|_)M_?(\d+(?:-\d+)?)([a-z]?)(?=_|$|\.)", rest, re.I)
     return int(g[1]) if g else 0, re.sub(r"\b0+(?=\d)", "", m[1]) if m else "", m[2].lower() if m else "", (rest[:m.start()] + "_" + rest[m.end():] if m else rest).strip("_")

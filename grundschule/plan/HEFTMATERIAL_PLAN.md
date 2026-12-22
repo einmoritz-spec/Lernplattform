@@ -27,3 +27,11 @@ Stand 22. Dez. 2026 · fertig: Grundschule Deutsch 48–92 komplett (45 Hefte, 1
 - Liefert der Verlag noch: Mathematik 84 und 91, Sachunterricht 97, Kreativ Klasse 6|2025 und 5|2026, Fördermagazin, Grundschulmagazin 4/2021–3/2026
 - Reihenfolge (von Moritz bestätigt): Kreativ Klasse und Grundschulmagazin 4–6|2026 → alle „nur Material“ (Mathematik 49–69, Sachunterricht 85–90 und 107–112, HTW, drei ältere Grundschulmagazin-Themen) → Jahreshefte Grundschulzeitschrift, Ratgeber „Studium, Unterricht, Berufsstart“ (in den Referendariat-Bereich), bildung+ lernen 2025
 - Dateien liegen auf seinem PC unter `Downloads\Friedrich Verlag`
+
+## Knöpfe im Heft (Regel, 22.12.2026)
+Der Knopf steht immer am Materialkasten, nie irgendwo auf freier Fläche, solange es einen Kasten gibt. `einbau.py` sucht der Reihe nach: „Material zum Download“/„DOWNLOAD“ → „ZUM DOWNLOAD“ → „MATERIALPAKET“ → „MATERIAL“/„Download:“ → „der Zeitschrift.“ (mathe spezial). Erst wenn nichts da ist: freie Stelle auf der ersten Beitragsseite.
+Nach jedem Einbau alle Positionen ansehen (Ausschnitt je Knopf), nicht nur zählen.
+
+## Neue Hefte mit Heft-PDF nur im Speicher
+Heft-PDF mit `klein.pdf` nach `../lernplattform-material/<heft>/heft.pdf`, in `zeitschriften/<heft>.md` `pdf: material/<heft>/heft.pdf`. Titelseite: Seite 1 als PNG rendern und `bauen.py --bilder <heft>=<png>`.
+Fertig: Grundschulmagazin 4–6/2026 (Material nur 4/2026, dort inkl. Sonderheft Sport; das KI-Plakat 006_M2 ist draußen).
