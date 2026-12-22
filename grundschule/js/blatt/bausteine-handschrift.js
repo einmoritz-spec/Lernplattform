@@ -71,16 +71,43 @@ baustein("absetzen", {
 
 /* =====================================================================
    2. Gleicher Schwung – Buchstaben nach der Bewegung ordnen oder üben
-   Zeichen im Feld 28 × 30, Punkt = Start
+   Schreibweg wie in Schreiblehrgängen: breiter Buchstabe, Startpunkt, je Richtungswechsel ein nummerierter Pfeil.
+   Maße: Grundlinie y = 0, Mittelband 20, Formen nach der Grundschrift. k = Körper, s = Schritte [Weg, Ziffer x, y, Zwischenpfeil nach oben]
    ===================================================================== */
-const SCHWUNG = {
-  o: pf("M21 7 C17 1 5 3 5 15 C5 27 21 28 22 15 C22 11 21.500 9 21 7", { d: .9 }) + pf("M8.800 9.700 l-3 .6 -.9 -3", { d: .9 }) + kr(21, 7, 1.300, { fill: G }),
-  n: pf("M5 4 V26 V15 Q7 7 14 7 T22 15 V26", { d: .9 }) + pf("M19.700 23.500 l2.300 2.700 2.300 -2.700", { d: .9 }) + kr(5, 4, 1.300, { fill: G }),
-  v: pf("M3 5 L9 26 L15 5 L21 26 L26 8", { d: .9 }) + pf("M23.300 10 l2.900 -2.400 1.500 3.300", { d: .9 }) + kr(3, 5, 1.300, { fill: G }),
+const WEG = {
+  o: { b: 23.500, k: "M14 -18 C8 -19.500 3.500 -15 3.500 -9.500 C3.500 -4.500 7 -2 11.500 -2 C16.500 -2 20 -6 20 -10.500 C20 -15 17.500 -17.500 14 -18", s: [["M12.500 -18 C7.500 -18.500 3.500 -14.500 3.500 -9.500 C3.500 -4.500 7 -2 11.500 -2 C16.500 -2 20 -6 20 -10.500 C20 -13 19.200 -14.800 18 -16", 14.500, -22]] },
+  a: { b: 28, k: "M18.500 -16 C15 -19.500 3.500 -18.500 3.500 -8.500 C3.500 -3.500 6.500 -2 9 -2 C14 -2 18.500 -7 18.500 -16 V-6.500 C18.500 -1.500 22 -1 25.500 -4.500", s: [["M17 -17 C13 -19 3.500 -17.500 3.500 -8.500 C3.500 -3.500 6.500 -2 9 -2 C12.500 -2 16.300 -6 16.900 -12.500", 17, -22], ["M20 -15.500 L20 -6.500 C20 -2 22.500 -1.800 25.300 -4.300", 23, -13]] },
+  d: { b: 28, h: 1, k: "M18.500 -16 C15 -19.500 3.500 -18.500 3.500 -8.500 C3.500 -3.500 6.500 -2 9 -2 C14 -2 18.500 -7 18.500 -16 V-32 V-6.500 C18.500 -1.500 22 -1 25.500 -4.500", st: [17, -17], s: [["M15.500 -17.500 C11.500 -18.500 3.500 -17 3.500 -8.500 C3.500 -3.500 6.500 -2 9 -2 C12 -2 15.300 -4.500 16.700 -9", 9, -22], ["M17 -11.500 L17 -30.500", 13.500, -27], ["M20 -30.500 L20 -6.500 C20 -2 22.500 -1.800 25.300 -4.300", 24, -27]] },
+  g: { b: 23, u: 1, k: "M18.500 -16 C15 -19.500 3.500 -18.500 3.500 -8.500 C3.500 -3.500 6.500 -2 9 -2 C14 -2 18.500 -7 18.500 -16 V3 C18.500 10.500 9.500 13 4 8", s: [["M17 -17 C13 -19 3.500 -17.500 3.500 -8.500 C3.500 -3.500 6.500 -2 9 -2 C12.500 -2 16.300 -6 16.900 -12.500", 17, -22], ["M20 -15.500 L20 3 C20 10.500 9.500 12.500 4.500 8.300", 23, -13]] },
+  c: { b: 23, k: "M18.500 -16.500 C14 -20 3.500 -18.500 3.500 -9 C3.500 -1 12.500 .5 20 -5", s: [["M17 -17.200 C12.500 -19 3.500 -17.500 3.500 -9 C3.500 -1 12.500 .3 19.300 -4.500", 19, -22]] },
+  n: { b: 26, k: "M4 -18 V-2 V-9 C5 -14 9 -18 12.500 -18 C16 -18 16.500 -14.500 16.500 -11 V-6.500 C16.500 -1.500 20 -1 23.500 -4.500", s: [["M2.500 -15.500 L2.500 -1.800", -1, -11], ["M5.500 -1.800 L5.500 -8.500 C6.300 -13 9 -18 12.500 -18 C13.500 -18 14.500 -17.600 15.200 -16.700", 9.800, -4, [5.500, -10]], ["M16.500 -14 L16.500 -6.500 C16.500 -1.700 20 -1.300 23.300 -4.300", 20.500, -13]] },
+  h: { b: 26, h: 1, k: "M4 -32 V-2 V-9 C5 -14 9 -18 12.500 -18 C16 -18 16.500 -14.500 16.500 -11 V-6.500 C16.500 -1.500 20 -1 23.500 -4.500", s: [["M2.500 -29.500 L2.500 -1.800", -1, -24], ["M5.500 -1.800 L5.500 -8.500 C6.300 -13 9 -18 12.500 -18 C13.500 -18 14.500 -17.600 15.200 -16.700", 9.800, -4, [5.500, -10]], ["M16.500 -14 L16.500 -6.500 C16.500 -1.700 20 -1.300 23.300 -4.300", 20.500, -13]] },
+  m: { b: 39.500, k: "M4 -18 V-2 V-9 C5 -14 9 -18 12.500 -18 C16 -18 17 -15 17 -11 V-2 V-9 C18 -14 22 -18 25.500 -18 C29 -18 30 -14.500 30 -11 V-6.500 C30 -1.500 33.500 -1 37 -4.500", s: [["M2.500 -15.500 L2.500 -1.800", -1, -11], ["M5.500 -1.800 L5.500 -8.500 C6.300 -13 9 -18 12.500 -18 C13.500 -18 14.300 -17.600 15 -16.700", 9.800, -4, [5.500, -10]], ["M15.500 -14 L15.500 -1.800", 12, -11], ["M18.500 -1.800 L18.500 -8.500 C19.300 -13 22 -18 25.500 -18 C26.500 -18 27.700 -17.600 28.500 -16.700", 23, -4, [18.500, -10]], ["M30 -14 L30 -6.500 C30 -1.700 33.500 -1.300 36.800 -4.300", 34, -13]] },
+  r: { b: 19, k: "M4 -18 V-2 V-9 C5 -14 10 -19.500 16 -16.500", s: [["M2.500 -15.500 L2.500 -1.800", -1, -11], ["M5.500 -1.800 L5.500 -8.500 C6.300 -13 10 -18.800 15.700 -16.700", 9.800, -4, [5.500, -10]]] },
+  v: { b: 23, k: "M3 -18 L11.500 -2 L20 -18", s: [["M3.600 -16 L10.600 -3", 2, -8], ["M12.500 -4 L19.300 -16.700", 20, -8]] },
+  w: { b: 33, k: "M3 -18 L9.500 -2 L16.500 -18 L23.500 -2 L30 -18", s: [["M3.500 -16 L8.800 -3.200", 1.500, -8], ["M10.300 -4 L15.600 -16", 9.500, -14.500], ["M17.300 -16 L22.500 -4", 16.500, -5], ["M24.300 -4 L29.500 -16.700", 31, -8]] },
+  V: { b: 28, h: 1, k: "M3 -32 L14 -2 L25 -32", s: [["M3.600 -30 L13.200 -3.800", 2, -16], ["M14.900 -4.500 L24.400 -30.500", 26, -16]] },
+  W: { b: 43, h: 1, k: "M3 -32 L12 -2 L21.500 -32 L31 -2 L40 -32", s: [["M3.500 -30 L11.200 -4", 2, -16], ["M12.900 -5 L20.700 -29.500", 12.300, -24], ["M22.200 -29.500 L30.100 -5", 21.500, -10], ["M31.900 -4.500 L39.500 -30.500", 41.500, -16]] },
 };
+/* z = Breite je Einheit in mm; nur = blasser Buchstabe zum Nachspuren ohne Pfeile */
+function weg(c, t, x, y, z, nur) {
+  const W = WEG[t], [sx, sy] = W.st || W.k.match(/-?[\d.]+/g).slice(0, 2).map(Number), P = (u, v) => [x + u * z, y + v * z];
+  let s = pf(W.k, { d: 5.600, farbe: nur ? "#eceff2" : "#d9dfe5" });
+  if (nur) return g(x, y, z, s);
+  const d = Math.max(.55, .42 / z), ps = Math.max(2, 1.350 / z);
+  const spitze = (u, v, a) => { const e = f => `${r2(u - ps * Math.cos(a + f))} ${r2(v - ps * Math.sin(a + f))}`; return pf(`M${e(.62)} L${u} ${v} L${e(-.62)}`, { d }); };
+  for (const [w, , , hoch] of W.s) {
+    const q = w.match(/-?[\d.]+/g).map(Number), [x1, y1, x2, y2] = q.slice(-4);
+    s += pf(w, { d }) + spitze(x2, y2, Math.atan2(y2 - y1, x2 - x1)) + (hoch ? spitze(...hoch, -Math.PI / 2) : "");
+  }
+  s = g(x, y, z, s) + kr(...P(sx, sy), Math.max(.8, 1.500 * z), { fill: G, d: 0 });
+  const gr = Math.max(.52, Math.min(.8, z * .95));
+  if (W.s.length > 1) W.s.forEach(([, nx, ny], i) => { const [px, py] = P(nx, ny); s += TX(c, px, py + 1.100 * gr / .6, String(i + 1), { anchor: "mitte", size: c.size * gr }); });
+  return s;
+}
 const GRUPPE = { o: ["a", "c", "d", "g", "o"], n: ["h", "m", "n", "r"], v: ["v", "w"] }, UEBEN = { o: ["a", "d", "g", "c"], n: ["n", "m", "h", "r"], v: ["v", "w", "V", "W"] };
-const KARTEN = "a h v c n w d m g r o".split(" "), SW_ANW = "Welche Buchstaben haben den gleichen Schwung? Sortiere.", SU_ANW = "Übe mit Schwung.";
-const SW = ["Findest du noch mehr Buchstaben? Schreibe sie dazu.", "Der Punkt zeigt, wo du anfängst.", "Welcher Buchstabe ist dir am besten gelungen? Kreise ihn ein."];
+const ZEIG = { o: "o", n: "n", v: "w" }, KARTEN = "a h v c n w d m g r o".split(" "), SW_ANW = "Welche Buchstaben haben den gleichen Schwung? Sortiere.", SU_ANW = "Übe mit Schwung.";
+const SW = ["Findest du noch mehr Buchstaben? Schreibe sie dazu.", "Der Punkt zeigt, wo du anfängst. Folge den Zahlen.", "Welcher Buchstabe ist dir am besten gelungen? Kreise ihn ein."];
 baustein("schwungsort", {
   name: "Gleicher Schwung", kat: "deutsch", versteckt: true, ohneBeispiel: true, such: "handschrift buchstaben bewegung bewegungsgruppen schwung sortieren üben schreibrichtung startpunkt",
   ic: "M9 5a4 6 0 1 0 1 7M14 5v12M14 10q3-4 6 0v7",
@@ -93,10 +120,10 @@ baustein("schwungsort", {
       const sp = halb ? 6 : 11, kw = (c.w + 2) / sp;
       KARTEN.forEach((t, i) => { const x = (i % sp) * kw, yy = Math.floor(i / sp) * 16; s += re(x + .3, yy + .3, kw - 2.600, 14, { rx: 2.500 }) + TX(c, x + kw / 2 - 1, yy + 10, t, { anchor: "mitte", size: c.size * 1.400 }); });
       y = Math.ceil(KARTEN.length / sp) * 16 + 5;
-      const bw = (c.w + 3) / 3, k = halb ? .72 : 1, kh = halb ? 26 : 36, zh = 15;
+      const bw = (c.w + 3) / 3, k = halb ? .6 : 1.200, kh = halb ? 24 : 40, zh = 15;
       Object.keys(GRUPPE).forEach((q, i) => {
         const x = i * bw, b = bw - 3.500, sp2 = halb ? 11 : 20;
-        s += re(x + .3, y, b, kh + zh * 4 + 6, { rx: 3, d: .6 }) + g(x + b / 2 - 14 * k, y + (kh - 30 * k) / 2, k, SCHWUNG[q]) + pf(`M${r2(x + .3)} ${r2(y + kh)} h${r2(b)}`, { d: .4, farbe: "#777" });
+        s += re(x + .3, y, b, kh + zh * 4 + 6, { rx: 3, d: .6 }) + weg(c, ZEIG[q], x + (b - WEG[ZEIG[q]].b * k) / 2, y + kh / 2 + 9.500 * k, k) + pf(`M${r2(x + .3)} ${r2(y + kh)} h${r2(b)}`, { d: .4, farbe: "#777" });
         for (let j = 1; j <= 4; j++) s += li(x + (halb ? 3 : 6), y + kh + zh * j, x + b - (halb ? 3 : 6));
         if (c.loes) GRUPPE[q].forEach((t, j) => s += R(c, x + (halb ? 5 : 12) + (j % 2) * sp2, y + kh - 1 + zh * (1 + (j >> 1)), t, { size: c.size * 1.300 }));
         if (c.loes) ({ o: ["e", "q"], n: ["b", "p"] }[q] || []).forEach((t, j) => s += TX(c, x + (halb ? 5 : 12) + j * sp2, y + kh - 1 + zh * 4, t, { size: c.size * 1.300, farbe: L }));
@@ -104,10 +131,15 @@ baustein("schwungsort", {
       y += kh + zh * 4 + 10; const t = satzT(c, SW[0], 0, y, c.w); s += t.svg;
       return { h: y + t.h, svg: s, br: [Math.ceil(KARTEN.length / sp) * 16 + 2] };
     }
-    const q = SCHWUNG[d.gruppe] ? d.gruppe : "o", br = [];
-    const t = satzT(c, SW[1], 34, 9, c.w - 34); s += g(0, 0, 1, SCHWUNG[q]) + t.svg; y = Math.max(32, t.h + 10);
-    s += re(.3, y, c.w - .6, 30, { rx: 3 }) + g(5, y + 3, .8, SCHWUNG[q]) + `<g opacity=".3">${g(33, y + 3, .8, SCHWUNG[q])}</g>`; y += 36; br.push(y - 2);
-    for (const b of UEBEN[q]) { const gr = c.size * 1.900, m = mm(c, b, 1.900); s += li(0, y + 15.300, c.w) + TX(c, 3, y + 15, b, { size: gr }) + TX(c, 3 + m + 6, y + 15, b, { size: gr, farbe: "#b6bcc4" }); y += 24; br.push(y); }
+    const q = UEBEN[d.gruppe] ? d.gruppe : "o", br = [], Z = ZEIG[q], kb = WEG[Z].b * 1.150;
+    const t = satzT(c, SW[1], 0, 0, c.w); s += t.svg; y = t.h + 4;
+    s += re(.3, y, c.w - .6, 34, { rx: 3 }) + weg(c, Z, 5, y + 29, 1.150) + weg(c, Z, 5 + kb + 4, y + 29, 1.150, true); y += 38; br.push(y - 2);
+    const m = .75, sp = Math.max(...UEBEN[q].map(b => WEG[b].b)) * m + 5;
+    for (const b of UEBEN[q]) {
+      const W = WEG[b], gy = y + (W.h ? 26.500 : 17.500);
+      s += weg(c, b, 2.800, gy, m) + li(sp, gy, c.w) + TX(c, sp + 2, gy - .3, b, { size: c.size * 1.900, farbe: "#b6bcc4" });
+      y = gy + (W.u ? 11.500 : 4); br.push(y);
+    }
     const e = satzT(c, SW[2], 0, y + 3, c.w); s += e.svg;
     return { h: y + 3 + e.h, svg: s, br };
   },
