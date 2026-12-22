@@ -8,10 +8,11 @@ Beiträgen zu (Fußzeile „Zum Beitrag …“, sonst Reihenfolge). Ergebnis:
   lernplattform-privat/quellen/grundschule/heftmaterial/<heft>.json    Liste, von Hand nachbessern erlaubt – Titel bleiben beim nächsten Lauf stehen
   <Ablage>/<heft>/…                                                    fertige Dateien fürs Hochladen (LP_MATERIAL oder neben den Repos: lernplattform-material)
 """
-import json, os, re, sys, unicodedata
+import hashlib, json, os, re, sys, unicodedata
 from difflib import SequenceMatcher
 from pathlib import Path
 import pymupdf as fz
+from PIL import Image
 import klein
 
 GS = Path(__file__).resolve().parents[2]
@@ -22,15 +23,43 @@ TON, FILM = (".mp3", ".m4a", ".webm", ".wav"), (".mp4", ".mov")
 norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")).strip()
 
 
+WEG = re.compile(r"^(name|datum|arbeitsblatt|kopiervorlage|material|infoblatt|info|inhalt|übersicht|vorlage|bildkarten?|wortkarten?|karteikarte.*|lösung(en)?|checkliste|gedicht|text|lesetext|tipp|m ?\d+\w?|\d+|.*©.*|.*friedrich verlag.*|.*grundschule deutsch.*|.*zum beitrag.*|https?:.*)[: _]*$", re.I)
+
+
+def sauber(t):
+    """Trennstellen und Anhängsel aus dem Satz des Hefts entfernen"""
+    t = re.sub(r"\u00ad\s?", "", t); t = re.sub(r"(\w)- (?!und\b|oder\b|bzw|&|/)(\w)", lambda m: m[1] + ("-" if m[2].isupper() else "") + m[2], t)
+    t = re.split(r" (?=Materialbeilage|MATERIALBEILAGE|Das Material wurde|Material Forscherkarten|[A-ZÄÖÜ]{3,} [A-ZÄÖÜ]{3,})", t)[0]
+    return re.sub(r"\s+", " ", t).strip(" :;,")
+
+
+def ueberschrift(pfad):
+    """Größte Überschrift auf der ersten Seite eines Blatts"""
+    z = []
+    for b in fz.open(pfad)[0].get_text("dict")["blocks"]:
+        for l in b.get("lines", []):
+            s = re.sub(r"[\s\x00-\x1f]+", " ", "".join(x["text"] for x in l["spans"])).strip()
+            if l["dir"][0] > .9 and len(re.sub(r"\W", "", s)) > 2 and not WEG.match(s): z.append((round(max(x["size"] for x in l["spans"]), 1), l["bbox"][1], s))
+    if not z: return ""
+    g = max(x[0] for x in z); reihe = sorted((y, s) for q, y, s in z if q >= g - .6); out, vor = [], None
+    for y, s in reihe:
+        if vor is not None and y - vor > g * 1.9: break
+        out.append(s); vor = y
+    s = sauber(" ".join(out)); s = s.capitalize() if s.isupper() else s
+    return s if 3 < len(s) <= 90 else ""
+
+
 def beitraege(heft):
     t = (PRIVAT / "quellen/grundschule/zeitschriften" / f"{heft}.md").read_text(encoding="utf-8")
-    return int(re.search(r"(?m)^versatz: (-?\d+)", t)[1]), sorted((int(m[2]), m[1].strip()) for m in re.finditer(r"(?m)^## (.+?) \| (\d+) \|", t))
+    v = re.search(r"(?m)^versatz: (-?\d+)", t)
+    return int(v[1]) if v else 0, sorted((int(m[2]), m[1].strip()) for m in re.finditer(r"(?m)^## (.+?) \| (\d+) \|", t))
 
 
 def kaesten(heft, versatz, artikel):
     """Kasten je Beitrag: Platz neben der Überschrift und Titel zu M1, M2 …"""
-    out = {}
-    d = fz.open(PRIVAT / "dateien/grundschule/zeitschriften/pdf" / f"{heft}.pdf")
+    out, pdf = {}, PRIVAT / "dateien/grundschule/zeitschriften/pdf" / f"{heft}.pdf"
+    if not pdf.exists(): return out      # Heft, von dem nur das Material da ist (zeitschriften/<heft>.md mit „nur: material“)
+    d = fz.open(pdf)
     for i, p in enumerate(d):
         if i < 6: continue
         zeilen = [(fz.Rect(l["bbox"]), re.sub(r"[\s\x00-\x1f]+", " ", "".join(s["text"] for s in l["spans"])).strip()) for b in p.get_text("dict")["blocks"] for l in b.get("lines", [])]
@@ -46,25 +75,62 @@ def kaesten(heft, versatz, artikel):
                     akt = m[1]; unter[akt] = [m[3].strip(), m[2]]
                 elif akt and len(z) > 1 and not re.match(r"^(WORD|PDF|AUDIO)\b", z): unter[akt][0] = (unter[akt][0] + " " + z).strip()
             out[s] = {"kasten": [i + 1, *(round(v, 4) for v in (r.x0 / p.rect.width, r.y0 / p.rect.height, r.x1 / p.rect.width, r.y1 / p.rect.height))], "titel": unter}
+    for k in out.values(): k["titel"] = {n: [sauber(x[0]), x[1]] for n, x in k["titel"].items()}
     return out
+
+
+def ohne_kasten(heft, versatz, seite, bis):
+    """Beitrag ohne Kasten „Material zum Download“: Platz neben „MATERIAL“ oder „Download:“, sonst freie Stelle oben auf der ersten Seite"""
+    pdf = PRIVAT / "dateien/grundschule/zeitschriften/pdf" / f"{heft}.pdf"
+    if not pdf.exists(): return None
+    d = fz.open(pdf); aus = lambda i, r: [i + 1, *(round(v, 4) for v in (r.x0 / d[i].rect.width, r.y0 / d[i].rect.height, r.x1 / d[i].rect.width, r.y1 / d[i].rect.height))]
+    for i in range(seite + versatz - 1, min(bis + versatz - 1, len(d))):
+        for b in d[i].get_text("dict")["blocks"]:
+            for l in b.get("lines", []):
+                t = re.sub(r"\s+", " ", "".join(x["text"] for x in l["spans"])).strip()
+                if l["dir"][0] > .9 and l["bbox"][1] > 60 and re.match(r"^(MATERIAL|Download:)$", t): return aus(i, fz.Rect(l["bbox"]))
+    i = seite + versatz - 1; p = d[i]; m = p.get_pixmap(dpi=72, colorspace=fz.csGRAY); im = Image.frombytes("L", (m.width, m.height), m.samples)
+    gut = None
+    for y in range(18, 300, 3):
+        for x in range(int(im.width * .45), im.width - 74, 5):
+            lo, hi = im.crop((x, y, x + 58, y + 20)).getextrema()
+            if hi - lo < 14 and lo > 120:
+                w = abs(y - 62) + (im.width - 74 - x) * .35
+                if gut is None or w < gut[0]: gut = (w, x, y)
+    if not gut: return None
+    _, x, y = gut; return aus(i, fz.Rect(x - 40, y + 2, x - 2, y + 18))
 
 
 def zerlegen(name):
     """18785-004_GSD73_Klassenlektuere_M1.pdf → (4, „1“, „a“, Rest)"""
     stamm = unicodedata.normalize("NFC", Path(name).stem)
     g = re.match(r"^\d+-(\d+)_", stamm); rest = re.sub(r"^\d+-\d+_", "", stamm); rest = re.sub(r"^(20\d\d_)?GS[DMS]?[_-]?\d{2,3}[_-]?(20\d\d_?)?", "", rest, flags=re.I)
-    m = re.search(r"(?:^|_)M(\d+)([a-z]?)(?=_|$|\.)", rest, re.I)
-    return int(g[1]) if g else 0, str(int(m[1])) if m else "", m[2].lower() if m else "", (rest[:m.start()] + "_" + rest[m.end():] if m else rest).strip("_")
+    m = re.search(r"(?:^|_)M(\d+(?:-\d+)?)([a-z]?)(?=_|$|\.)", rest, re.I)
+    return int(g[1]) if g else 0, re.sub(r"\b0+(?=\d)", "", m[1]) if m else "", m[2].lower() if m else "", (rest[:m.start()] + "_" + rest[m.end():] if m else rest).strip("_")
 
 
 def main(heft, ordner):
     versatz, artikel = beitraege(heft); kasten = kaesten(heft, versatz, artikel); titel_zu = dict(artikel)
-    dateien = sorted(p for p in Path(ordner).iterdir() if p.suffix.lower() in (".pdf", ".zip", *TON, *FILM))
-    gruppen = {}
+    aus = PRIVAT / "quellen/grundschule/heftmaterial/auslassen.txt"      # Dateinamen, die draußen bleiben (z. B. Videos mit erkennbaren Kindern)
+    raus = {z.split("#")[0].strip() for z in aus.read_text(encoding="utf-8").splitlines()} if aus.exists() else set()
+    dateien = sorted(p for p in Path(ordner).iterdir() if p.suffix.lower() in (".pdf", ".zip", *TON, *FILM) and p.name not in raus and p.stat().st_size)
+    gruppen, gesehen = {}, set()
+    for p in list(dateien):      # inhaltsgleiche Dateien nur einmal
+        h = hashlib.md5(p.read_bytes()).hexdigest()
+        if h in gesehen: dateien.remove(p); print("    doppelt:", p.name)
+        gesehen.add(h)
     for p in dateien: gruppen.setdefault(zerlegen(p.name)[0], []).append(p)
-    # Zuordnung über die Fußzeile „Zum Beitrag …“
+    fest = PRIVAT / "quellen/grundschule/heftmaterial/zuordnung.json"      # von Hand: { "<heft>": { "<Gruppe>": <S. des Beitrags>, "<Gruppe>/<Wort im Dateinamen>": <S.> } }
     wohin = {}
+    for n, (g, s) in enumerate((json.loads(fest.read_text(encoding="utf-8")).get(heft, {}) if fest.exists() else {}).items()):
+        g, _, wort = g.partition("/"); g = int(g)
+        if g not in gruppen: continue
+        if wort:      # Teil einer Gruppe gehört zu einem anderen Beitrag
+            teil = [p for p in gruppen[g] if wort in p.name]; gruppen[g] = [p for p in gruppen[g] if p not in teil]; g = 900 + n; gruppen[g] = teil
+        wohin[g] = s
+    # sonst über die Fußzeile „Zum Beitrag …“
     for g, ps in gruppen.items():
+        if g in wohin: continue
         punkte = {}
         for p in ps:
             if p.suffix.lower() != ".pdf": continue
@@ -88,10 +154,11 @@ def main(heft, ordner):
     namen = {m[2]: m[1] for b in alt.values() for m in b["m"]}
     ziel = ABLAGE / heft; ziel.mkdir(parents=True, exist_ok=True); aus = {}; vorher = nachher = 0
     for g, a in sorted(wohin.items(), key=lambda x: (x[1], x[0])):
-        k = kasten.get(a, {}); e = aus.setdefault(str(a), {**({"kasten": k["kasten"]} if k else {}), "m": []})
+        k = kasten.get(a, {}); platz = k.get("kasten") or ohne_kasten(heft, versatz, a, min((x for x, _ in artikel if x > a), default=a + 4))
+        e = aus.setdefault(str(a), {**({"kasten": platz} if platz else {}), "m": []})
         for p in gruppen[g]:
             _, nr, zusatz, rest = zerlegen(p.name); endung = p.suffix.lower()
-            neu = re.sub(r"-+", "-", norm(f"{g:03} {'m' + nr + zusatz if nr else ''} {rest}").replace(" ", "-")) + (".m4a" if endung in TON else ".mp4" if endung in FILM else endung)
+            neu = re.sub(r"-+", "-", norm(f"{zerlegen(p.name)[0]:03} {'m' + nr + zusatz if nr else ''} {rest}").replace(" ", "-")) + (".m4a" if endung in TON else ".mp4" if endung in FILM else endung)
             z, seiten, stufe = ziel / neu, 0, ""
             if not z.exists() or z.stat().st_mtime < p.stat().st_mtime or endung == ".pdf":
                 if endung == ".pdf":
@@ -100,13 +167,14 @@ def main(heft, ordner):
                 elif endung in TON: klein.ton(p, z)
                 elif endung in FILM: klein.video(p, z)
                 else: klein.bildzip(p, z, lambda n: re.sub(r"^\d+-\d+_", "", re.sub(r"GS[DM]?_?\d+_", "", n)).replace("_", " "))
-            von = k.get("titel", {}).get(nr); t = namen.get(neu) or (von[0] if von else "") or rest.replace("_", " ").replace("-", " ")
+            if "-" in nr and (vb := [k["titel"][str(n)][0] for n in range(int(nr.split("-")[0]), int(nr.split("-")[1]) + 1) if str(n) in k.get("titel", {})]): k["titel"][nr] = [vb[0] + " u. a." if len(vb) > 1 else vb[0], None]
+            von = k.get("titel", {}).get(nr); t = namen.get(neu) or (von[0] if von else "") or (ueberschrift(p) if endung == ".pdf" else "") or rest.replace("_", " ").replace("-", " ")
             if neu not in namen and von and zusatz and (v := re.search(r"(anspruchsvoll|mittel|leicht)", rest)): t += f" ({v[1]})"
-            e["m"].append([f"M{nr}{zusatz}" if nr else "", t, neu, seiten, z.stat().st_size]); vorher += p.stat().st_size; nachher += z.stat().st_size
+            e["m"].append([f"M{nr.replace('-', '–')}{zusatz}" if nr else "", t, neu, seiten, z.stat().st_size]); vorher += p.stat().st_size; nachher += z.stat().st_size
             if stufe and stufe != "klein": print(f"    {stufe}: {p.name}")
-        e["m"].sort(key=lambda m: not m[0])   # M1, M2 … zuerst, dann Karten, Bilder, Ton ohne Nummer
+        e["m"].sort(key=lambda m: (not m[0], int(re.search(r"\d+", m[0])[0]) if m[0] else 0))   # M1, M2 … M10 zuerst, dann Karten, Bilder, Ton ohne Nummer
         fehlt = [f"M{n}" for n, x in k.get("titel", {}).items() if not any(re.match(rf"M{n}[a-z]?$", m[0]) for m in e["m"])]
-        print(f"  S. {a} {titel_zu[a][:46]:46} {len(e['m'])} Dateien{'' if k else ', kein Kasten im Heft'}{', im Kasten, aber keine Datei: ' + ', '.join(fehlt) if fehlt else ''}")
+        print(f"  S. {a} {titel_zu[a][:46]:46} {len(e['m'])} Dateien{'' if k or not kasten else ', kein Kasten im Heft'}{', im Kasten, aber keine Datei: ' + ', '.join(fehlt) if fehlt else ''}")
     for a in sorted(set(kasten) - set(wohin.values())): print(f"  ! S. {a} {titel_zu[a][:46]}: Kasten im Heft, aber kein Material")
     zieldatei.parent.mkdir(exist_ok=True); zieldatei.write_text("{\n" + ",\n".join(f' "{a}": {{' + (f'"kasten": {json.dumps(b["kasten"])}, ' if "kasten" in b else "") + '"m": [\n   ' + ",\n   ".join(json.dumps(m, ensure_ascii=False) for m in b["m"]) + "]}" for a, b in aus.items()) + "\n}\n", encoding="utf-8")
     print(f"{heft}: {sum(len(b['m']) for b in aus.values())} Dateien, {vorher / 1e6:.0f} → {nachher / 1e6:.1f} MB")

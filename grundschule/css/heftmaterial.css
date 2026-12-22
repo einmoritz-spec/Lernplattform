@@ -33,4 +33,5 @@
 .hm-knopf:not(.imheft):is(:hover,.an){background:color-mix(in srgb,var(--akzent) 19%,transparent);filter:none}
 .zs-z-meta:has(.hm-knopf){display:flex;align-items:center;gap:12px}
 .zs-z-kopf:has(.hm-knopf){align-items:center}
+.zs-z-s{min-width:66px;text-align:right}
 @media print{.hm-knopf,.hm-liste{display:none}}

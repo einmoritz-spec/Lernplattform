@@ -10,7 +10,7 @@
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const KURZ = { gm: "Mathematik", gd: "Deutsch", gs: "Sachunterricht", fm: "Fördermagazin", gsm: "Grundschulmagazin", pg: "Praxis Grundschule" };
   const HEFTE_IM_JAHR = { gsm: 6 };   // sonst 4
-  const ARTEN = [["Unterrichtsidee", "Unterrichtsideen"], ["Leistung & Beurteilung"], ["Grundlagen", "Zur Sache"], ["Knobelei"], ["Magazin"], ["Eltern"]];
+  const ARTEN = [["Unterrichtsidee", "Unterrichtsideen"], ["Leistung & Beurteilung"], ["Grundlagen", "Zur Sache"], ["Knobelei"], ["Magazin"], ["Eltern"], ["Material"]];
   const LUPE = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>', KREUZ = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg>';
   const PFAD = "bilder/zeitschriften/cover/";
   const ruhig = matchMedia("(prefers-reduced-motion: reduce)");
@@ -51,8 +51,8 @@
   const bild = (h, gross) => gross ? PFAD + h.id + ".webp" : window.kleinBild(PFAD + h.id + ".webp");
   const cover = (h, { gross = false, spaeter = false } = {}) => `<span class="zc" style="--zs:var(--zs-${h.reihe})">${ersatz(h)}${COVER[h.id]?.b ? `<img ${spaeter ? "data-src" : "src"}="${bild(h, gross)}" alt="" draggable="false" decoding="async" onerror="this.remove()">` : ""}</span>`;
   const verzeichnis = h => `<div class="zi-kopf"><div><h2>${esc(h.titel)}</h2><p>${esc(h.reihenname)} ${esc(nummer(h))}</p></div>
-      <div class="zi-knoepfe"><a class="zi-knopf leise" href="#/zeitschriften/${h.id}">Details</a><button class="zi-knopf" data-zsheft="${h.id}|1">Heft öffnen</button></div></div>
-    <div class="zi-liste ${gefiltert() ? "sucht" : ""}">${ARTEN.map(([art, name]) => [name || art, h.artikel.filter(a => a.art === art)]).filter(g => g[1].length).map(([name, l]) => `<h3>${esc(name)}</h3>${l.map(a => `<button class="zi-a ${treffer.get(h)?.has(a) ? "tr" : ""}" data-zs="${h.id}|${a.seite}"><span lang="de">${esc(a.titel)}</span>${a.klassen ? `<small>Kl. ${esc(a.klassen.replace(/\s*[–-]\s*/, "–"))}</small>` : ""}<small>S. ${a.seite}</small></button>`).join("")}`).join("")}</div>`;
+      <div class="zi-knoepfe"><a class="zi-knopf leise" href="#/zeitschriften/${h.id}">Details</a>${h.nur ? "" : `<button class="zi-knopf" data-zsheft="${h.id}|1">Heft öffnen</button>`}</div></div>
+    <div class="zi-liste ${gefiltert() ? "sucht" : ""}">${ARTEN.map(([art, name]) => [name || art, h.artikel.filter(a => a.art === art)]).filter(g => g[1].length).map(([name, l]) => `<h3>${esc(name)}</h3>${l.map(a => `<button class="zi-a ${treffer.get(h)?.has(a) ? "tr" : ""}" data-zs="${h.id}|${a.seite}"><span lang="de">${esc(a.titel)}</span>${a.klassen ? `<small>Kl. ${esc(a.klassen.replace(/\s*[–-]\s*/, "–"))}</small>` : ""}${a.os ? "" : `<small>S. ${a.seite}</small>`}</button>`).join("")}`).join("")}</div>`;
   const klappe = h => `<div class="zk zi ${hell(h)}" data-klappe="${h.id}" style="${farbe(h)}"><div>${verzeichnis(h)}</div>${cover(h, { gross: true })}</div>`;
   const leer = () => `<p class="zp-leer">Nichts gefunden</p>`;
 
@@ -117,14 +117,20 @@
         zeit.set(h, +h.jahr + (n - .5) / Math.max(voll, g.length));
       });
     });
-    const T0 = Math.min(...zeit.values()), T1 = Math.max(...zeit.values());
+    const ganze = D.filter(h => !h.nur).map(h => zeit.get(h)), T0 = Math.min(...ganze), T1 = Math.max(...ganze);
+    /* Hefte, von denen nur das Material da ist (älter als die Zeitachse): eigene Zeile unter ihrer Reihe, gleichmäßig verteilt */
+    const zeilenVon = reihen.flatMap(r => {
+      const nach = l => l.sort((a, b) => zeit.get(a) - zeit.get(b)), voll = nach(D.filter(h => h.reihe === r && !h.nur)), nur = nach(D.filter(h => h.reihe === r && h.nur));
+      nur.forEach((h, i) => zeit.set(h, T0 + (nur.length > 1 ? i / (nur.length - 1) : 0) * (T1 - T0)));
+      return [[r, voll, voll.length], [r, nur, `Material ${nur[0]?.jahr}–${nur.at(-1)?.jahr}`]].filter(z => z[1].length);
+    });
     let zeilen = [], tip, strahl, cw = 0, hoch = 0, lauf = 0;
     const GROSS = 2.15;
     const breite = () => zeilen[0].el.clientWidth, bx = t => cw / 2 + (t - T0) / (T1 - T0) * (breite() - cw);
 
     function bauen() {
-      hoch = Math.round(Math.max(98, Math.min(176, (innerHeight - 262) / reihen.length))); cw = (hoch - 20) * .708;
-      feld.innerHTML = `<div class="zz" style="--zh:${hoch}px;--cw:${cw}px"><div class="zz-j"></div>${reihen.map(r => { const hs = D.filter(h => h.reihe === r).sort((a, b) => zeit.get(a) - zeit.get(b)); return `<div class="zz-r" data-r="${r}" style="--zs:var(--zs-${r})"><a class="zz-name" href="#/zeitschriften/${r}">${esc(hs[0].reihenname)}<small>${hs.length}</small></a><div class="zz-z">${hs.map(h => `<button class="zz-h" data-h="${h.id}" aria-label="${esc(h.titel)}, ${esc(KURZ[r])} ${esc(nummer(h))}">${cover(h)}</button>`).join("")}</div></div>`; }).join("")}<div class="zz-t" hidden></div></div>`;
+      hoch = Math.round(Math.max(98, Math.min(176, (innerHeight - 262) / zeilenVon.length))); cw = (hoch - 20) * .708;
+      feld.innerHTML = `<div class="zz" style="--zh:${hoch}px;--cw:${cw}px"><div class="zz-j"></div>${zeilenVon.map(([r, hs, klein]) => { return `<div class="zz-r" data-r="${r}" style="--zs:var(--zs-${r})"><a class="zz-name" href="#/zeitschriften/${r}">${esc(hs[0].reihenname)}<small>${klein}</small></a><div class="zz-z">${hs.map(h => `<button class="zz-h" data-h="${h.id}" aria-label="${esc(h.titel)}, ${esc(KURZ[r])} ${esc(nummer(h))}">${cover(h)}</button>`).join("")}</div></div>`; }).join("")}<div class="zz-t" hidden></div></div>`;
       strahl = $(".zz", feld); tip = $(".zz-t", feld);
       zeilen = $$(".zz-r", feld).map(r => { const el = $(".zz-z", r); return { r, el, k: $$(".zz-h", el).map(b => ({ b, h: D.find(h => h.id === b.dataset.h) })), kraft: 0, ziel: 0, f: 0, n: null }; });
       const jahre = []; for (let j = Math.ceil(T0); j <= T1; j++) jahre.push(j);

@@ -1147,6 +1147,8 @@ def baue_zeitschriften(themen_ids):
                 "drive": kopf.get("drive", ""), "versatz": int(kopf.get("versatz", "0") or 0), "artikel": []}
         if kopf.get("pdf"):      # mitgelieferte Lesefassung (Grundschulmagazin)
             heft["pdf"] = kopf["pdf"]
+        if kopf.get("nur"):      # nur das Begleitmaterial vorhanden, kein Heft-PDF: je Beitrag Bezeichnung, Seiten („druck: -“ = unbekannt) und Themen
+            heft["nur"] = 1
         for block in re.split(r"^## ", rest, flags=re.M)[1:]:
             zeilen = block.strip().split("\n")
             teile = [t.strip() for t in zeilen[0].split("|")]
@@ -1154,7 +1156,7 @@ def baue_zeitschriften(themen_ids):
                 FEHLER.append(f"{pfad.name}: Kopfzeile „{zeilen[0][:40]}“ unvollständig"); continue
             a = {"titel": teile[0], "seite": int(teile[1]), "art": teile[2], "klassen": teile[3] if len(teile) > 3 else "",
                  "themen": [], "material": "", "text": ""}
-            if a["art"] not in ARTEN:
+            if a["art"] not in ({"Material"} if heft.get("nur") else ARTEN):
                 FEHLER.append(f"{pfad.name}: unbekannte Art „{a['art']}“")
             text = []
             for z in zeilen[1:]:
@@ -1186,6 +1188,9 @@ def baue_zeitschriften(themen_ids):
         for i, a in enumerate(heft["artikel"]):
             nach = [s for s in seiten if s > a["seite"]]
             a["bis"] = (min(nach) - 1) if nach else (a["seite"] if a["art"] in ("Knobelei", "Eltern") else a["seite"] + 1)
+            if heft.get("nur"):
+                d = a.pop("druck", "-"); a["bis"] = int(re.findall(r"\d+", d)[-1]) if d != "-" else a["seite"]
+                if d == "-": a["os"] = 1      # ohne Seitenangabe
         hefte.append(heft)
     hefte.sort(key=lambda h: (list(REIHEN).index(h["reihe"]), str(h["jahr"]), h["id"]))
     return hefte
@@ -1309,15 +1314,18 @@ def main():
                     a["autor"] = vt["autor"]
                 if vt.get("untertitel"):
                     a["ut"] = vt["untertitel"]
-            if not a.get("autor"):
+            if not a.get("autor") and not h.get("nur"):
                 FEHLER.append(f"{h['id']} S. {a['seite']} „{a['titel'][:30]}“: Autor:in fehlt (für APA; „autor: -“ wenn ohne)")
     # Begleitmaterial (tools/heftmaterial/einbau.py): Liste je Heft und Anzahl je Beitrag für den Knopf
-    for p in sorted((ROOT / "heftmaterial").glob("*.json")):
+    for p in sorted(p for p in (ROOT / "heftmaterial").glob("*.json") if p.stem != "zuordnung"):
         l, h = json.loads(p.read_text(encoding="utf-8")), next((h for h in hefte if h["id"] == p.stem), None)
         if not h: FEHLER.append(f"heftmaterial/{p.name}: Heft fehlt"); continue
         for s in l:
             if not any(str(a["seite"]) == s for a in h["artikel"]): FEHLER.append(f"heftmaterial/{p.name}: kein Beitrag auf S. {s}")
         h["mat"] = {s: len(b["m"]) for s, b in l.items()}
+        if h.get("nur"):      # Titel der Blätter als Kurztext, damit die Suche sie findet
+            for a in h["artikel"]:
+                a["text"] = html.escape(" · ".join(dict.fromkeys(m[1] for m in l.get(str(a["seite"]), {}).get("m", []) if not re.match(r"Track|.*\(Ton\)$|(Hörtext|Aufnahme) \d", m[1]))), quote=False)
         (daten / "heftmaterial").mkdir(exist_ok=True); (daten / "heftmaterial" / p.name).write_text(json.dumps(l, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (daten / "zeitschriften.json").write_text(json.dumps(hefte, ensure_ascii=False), encoding="utf-8")
     print("Hefte:", len(hefte), "Artikel:", sum(len(h["artikel"]) for h in hefte))

@@ -1,6 +1,6 @@
 """Material-Dateien verkleinern, ohne beim Druck sichtbar zu verlieren.
 
-  PDF    Bilder über 330 dpi auf 300 dpi und als RGB-JPEG, Druckerei-Farbprofile, Metadaten und ungenutzte Schriftzeichen weg,
+  PDF    Bilder (auch verlustfrei gespeicherte Fotos) über 330 dpi auf 300 dpi und als RGB-JPEG, Druckerei-Farbprofile, Metadaten und ungenutzte Schriftzeichen weg,
          Druckrand (Schnittmarken) ausgeblendet. Danach wird jede Seite mit dem Original verglichen; weicht sie ab, gilt die
          vorsichtigere Stufe (ohne Bilder anzufassen) und zuletzt das Original.
   Ton    AAC 96 kBit/s (nur, wenn es kleiner wird) · Video H.264, höchstens 540 Zeilen · ZIP mit Bildern: PNG höchstens 1200 px
@@ -29,11 +29,12 @@ def bilder(d):
                 dpi[i["xref"]] = min(dpi.get(i["xref"], 9e9), max(i["width"] / b.width, i["height"] / b.height) * 72)
     for x, q in dpi.items():
         k = lambda n: d.xref_get_key(x, n)
-        if k("Filter")[1] not in ("/DCTDecode", "[/DCTDecode]") or k("Decode")[0] != "null" or k("Mask")[0] != "null": continue
+        roh = len(d.xref_stream_raw(x))
+        jpeg, foto = k("Filter")[1] in ("/DCTDecode", "[/DCTDecode]"), k("Filter")[1] in ("/FlateDecode", "[/FlateDecode]") and k("BitsPerComponent")[1] == "8" and roh > 500000   # Fotos ohne Verlust gespeichert: bis 14 MB je Bild
+        if not (jpeg or foto) or k("Decode")[0] != "null" or k("Mask")[0] != "null": continue
         if not EINFACH.match(farbraum(d, x)): continue          # Sonderfarben, Farbtabellen: nicht anfassen
         sm = k("SMask")
         if sm[0] == "xref" and d.xref_get_key(int(sm[1].split()[0]), "Matte")[0] != "null": continue
-        roh = len(d.xref_stream_raw(x))
         if roh < 60000: continue
         pm = fz.Pixmap(d, x)
         if pm.alpha: pm = fz.Pixmap(pm, 0)

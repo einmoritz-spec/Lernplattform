@@ -126,5 +126,5 @@
     e.preventDefault(); e.stopPropagation(); const [id, s] = k.dataset.hm.split("|"); oeffnen(k, id, s, null);
   }, true);
 
-  window.HeftMaterial = { knopfHtml, anbringen, zu };
+  window.HeftMaterial = { knopfHtml, anbringen, oeffnen, zu };
 })();

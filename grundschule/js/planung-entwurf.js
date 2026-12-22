@@ -288,7 +288,7 @@
     if (t) {
       for (const r of td?.buch || t.buch || []) if (Q.lit(r.id)) Q.vormerken("b:" + r.id, { art: "buch", b: Q.lit(r.id) });
       for (const m of JSON.stringify(td?.abschnitte || []).matchAll(/data-buch=\\"([^|\\"]+)/g)) if (Q.lit(m[1])) Q.vormerken("b:" + m[1], { art: "buch", b: Q.lit(m[1]) });
-      for (const a of C.Z.zsThema?.[t.id] || []) Q.vormerken("z:" + a.heft.id + a.titel, { art: "zs", a });
+      for (const a of C.Z.zsThema?.[t.id] || []) if (!a.heft.nur) Q.vormerken("z:" + a.heft.id + a.titel, { art: "zs", a });
       for (const r of refs) if (r.plan?.apa_hrsg) Q.vormerken("l:" + r.land + "/" + r.key, { art: "lp", p: r.plan });
       const th = C.Z.lp?.th?.[t.fach]; if (th?.apa_hrsg) Q.vormerken("l:th/" + t.fach, { art: "lp", p: th });
       if (["sachunterricht", "schulgarten"].includes(t.fach) && C.Z.lp?.pr?.sachunterricht?.apa_hrsg) Q.vormerken("l:pr/sachunterricht", { art: "lp", p: C.Z.lp.pr.sachunterricht });

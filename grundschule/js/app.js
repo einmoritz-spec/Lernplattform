@@ -1219,7 +1219,7 @@ function themaQuellen(t, id, abschnitte, aufgaben, lpRefs) {
   for (const m of texte.matchAll(/data-(?:art|werk)=\\"([a-z]+)[-\\"]/g)) buecher.add(m[1]);
   const e = [];
   for (const b of buecher) { const w = buchFinde(b); if (w) e.push(APA.buch(w)); }
-  for (const a of Z.zsThema[id] || []) e.push(APA.artikel(a, a.heft));
+  for (const a of Z.zsThema[id] || []) if (!a.heft.nur) e.push(APA.artikel(a, a.heft));
   const plaene = new Set();
   for (const r of lpRefs) if (!plaene.has(r.plan)) { plaene.add(r.plan); if (r.plan.apa_hrsg) e.push(APA.lehrplan(r.plan)); }
   return APA.verzeichnis(e);
@@ -1608,18 +1608,18 @@ function sichernAuf() { window.LernplattformSicherung?.oeffnen({ akzent: "var(--
 
 /* ---------- Zeitschriften ---------- */
 const ZS_KURZ = { gm: "GM", gd: "GD", gs: "GS", fm: "FM", gsm: "GSM", pg: "PG" };
-const ZS_ART_REIHE = ["Unterrichtsidee", "Leistung & Beurteilung", "Grundlagen", "Knobelei", "Magazin", "Eltern"];
+const ZS_ART_REIHE = ["Unterrichtsidee", "Leistung & Beurteilung", "Grundlagen", "Knobelei", "Magazin", "Eltern", "Material"];
 const ZS_DIDAKTIK = { sichern: "Sichern", lernstrategien: "Lernstrategien", digital: "Digitale Medien", sprache: "Sprache im Fach",
   kooperativ: "Kooperatives Lernen", darstellungen: "Darstellungen", methoden: "Methoden", bilderbuch: "Bilderbücher",
   bewegung: "Bewegung", ausserschulisch: "Außerschulisch", spiele: "Spiele", differenzierung: "Differenzierung",
   diagnose: "Diagnose", daz: "DaZ", ki: "KI", bne: "BNE", gespraech: "Gespräche", uebergaenge: "Übergänge", inklusion: "Inklusion",
   schulrecht: "Schulrecht und Kinderschutz", elternarbeit: "Elternarbeit", begabung: "Begabung" };
 const zsHeftName = h => `${ZS_KURZ[h.reihe]} ${h.heftnr || h.nr}`;
-const zsSeiten = a => a.bis > a.seite ? `S. ${a.seite}–${a.bis}` : `S. ${a.seite}`;
+const zsSeiten = a => a.os ? "" : a.bis > a.seite ? `S. ${a.seite}–${a.bis}` : `S. ${a.seite}`;
 const zsKlasse = a => a.klassen ? `Kl. ${a.klassen.replace(/\s*[–-]\s*/, "–")}` : "";
 const zsSort = (x, y) => ZS_ART_REIHE.indexOf(x.art) - ZS_ART_REIHE.indexOf(y.art) || String(y.heft.jahr).localeCompare(String(x.heft.jahr)) || x.seite - y.seite;
 function zsKarte(a) {
-  const klein = a.art === "Eltern" || a.art === "Knobelei";
+  const klein = a.art === "Eltern" || a.art === "Knobelei" || a.art === "Material";
   return `<button class="zs-karte ${klein ? "klein" : ""}" data-zs="${a.heft.id}|${a.seite}" style="--zs:var(--zs-${a.heft.reihe})">
     <span class="zs-kopf"><span class="zs-heft">${zsHeftName(a.heft)}<small>${esc(a.heft.jahr)}</small></span><span class="zs-art">${esc(a.art)}</span></span>
     <b>${esc(a.titel)}</b>${klein ? "" : `<span class="zs-txt">${a.text}</span>`}
@@ -1627,7 +1627,7 @@ function zsKarte(a) {
 }
 function zsKarten(liste) {
   const l = [...liste].sort(zsSort);
-  const haupt = l.filter(a => a.art !== "Eltern" && a.art !== "Knobelei"), rest = l.filter(a => !haupt.includes(a));
+  const haupt = l.filter(a => a.art !== "Eltern" && a.art !== "Knobelei" && a.art !== "Material"), rest = l.filter(a => !haupt.includes(a));
   return `<div class="zs-raster">${haupt.map(zsKarte).join("")}</div>${rest.length ? `<div class="zs-raster klein">${rest.map(zsKarte).join("")}</div>` : ""}`;
 }
 function zsFinde(heftId, seite) {
@@ -1648,6 +1648,17 @@ async function zsOeffne(heftId, seite, el, pdfSeite) {
   if (datei) { pdfZeigen({ datei, seiten: [pdfSeite || ((+seite || 1) + h.versatz)], titel: h.titel || h.name || "Heft", angabe: seite ? "S. " + seite : "", schluessel: "heft:" + h.id, el, zitat, material }); return; }
   if (h.pdf) { pdfZeigen({ url: h.pdf, seiten: [pdfSeite || ((+seite || 1) + h.versatz)], titel: h.titel, angabe: seite ? "S. " + seite : "", schluessel: "heft:" + h.id, el, zitat, material }); return; }
   if (h.drive) window.open(`https://drive.google.com/file/d/${h.drive}/view`, "_blank", "noopener");
+}
+/* Hefte, von denen nur das Begleitmaterial da ist: Klick auf den Beitrag öffnet gleich die Materialliste – aus der Suche heraus auf der Heftseite */
+function zsMaterial(heftId, seite, el) {
+  el = el?.querySelector(".hm-knopf") || el;
+  if (el && el.getClientRects().length && !el.closest("#suche")) { HeftMaterial.oeffnen(el, heftId, seite); return; }
+  Z.matAuf = heftId + "|" + seite;
+  if (location.hash === "#/zeitschriften/" + heftId) zsMatAuf(); else location.hash = "#/zeitschriften/" + heftId;
+}
+function zsMatAuf() {
+  const k = Z.matAuf && $(`.zs-zeile[data-zs="${Z.matAuf}"]`); Z.matAuf = null; if (!k) return;
+  k.scrollIntoView({ block: "center" }); const b = $(".hm-knopf", k); setTimeout(() => HeftMaterial.oeffnen(b, ...b.dataset.hm.split("|")), 60);
 }
 window.heftBeitrag = (id, seite) => zsFinde(id, seite)?.titel;
 async function zsZeige(heftId, seite) {
@@ -1726,12 +1737,12 @@ async function zeigeZeitschriften(heftId) {
       <nav class="seitenleiste baum zs-baum" id="leiste" style="--lt:28px"></nav>
       <div class="inhalt">
         <div class="zs-h-kopf" style="--zs:var(--zs-${h.reihe})"><span class="nr">${esc(h.heftnr || h.nr)}</span>
-          <div><h1>${esc(h.titel)}</h1><div class="zs-h-sub">${esc(h.reihenname)} · ${esc(h.jahr)}</div></div>
-          <div class="rechts">${h.pdf ? "" : `<button class="knopf" id="heftPdf" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "Heft-PDF lokal hinterlegen"}">${hatPdf ? ICON.haken + "PDF hinterlegt" : ICON.hoch + "PDF hinterlegen"}</button>`}
-          <button class="knopf" data-zsheft="${h.id}|1">Heft öffnen</button></div></div>
-        ${gruppen.map(([art, as]) => `<section class="zs-gruppe" id="g-${art.replace(/\W/g, "")}"><h3>${esc(art === "Unterrichtsidee" ? "Unterrichtsideen" : art === "Grundlagen" ? "Zur Sache" : art)}</h3>
+          <div><h1>${esc(h.titel)}</h1><div class="zs-h-sub">${esc(h.reihenname)} · ${esc(h.jahr)}${h.nur ? " · nur Material" : ""}</div></div>
+          ${h.nur ? "" : `<div class="rechts">${h.pdf ? "" : `<button class="knopf" id="heftPdf" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "Heft-PDF lokal hinterlegen"}">${hatPdf ? ICON.haken + "PDF hinterlegt" : ICON.hoch + "PDF hinterlegen"}</button>`}
+          <button class="knopf" data-zsheft="${h.id}|1">Heft öffnen</button></div>`}</div>
+        ${gruppen.map(([art, as]) => `<section class="zs-gruppe" id="g-${art.replace(/\W/g, "")}">${h.nur ? "" : `<h3>${esc(art === "Unterrichtsidee" ? "Unterrichtsideen" : art === "Grundlagen" ? "Zur Sache" : art)}</h3>`}
           ${as.map(a => `<div class="zs-zeile" data-zs="${h.id}|${a.seite}"><div class="zs-z-kopf"><b>${esc(a.titel)}</b>
-            <span class="zs-z-meta">${h.mat?.[a.seite] ? HeftMaterial.knopfHtml(h.id, a.seite, h.mat[a.seite], true) : ""}${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}<a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a></span></div>
+            <span class="zs-z-meta">${h.mat?.[a.seite] ? HeftMaterial.knopfHtml(h.id, a.seite, h.mat[a.seite], true) : ""}${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}${h.nur ? `<span class="zs-z-s">${zsSeiten(a)}</span>` : `<a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a>`}</span></div>
             <p>${a.text}</p>${a.material ? `<div class="zs-d-mat">${ICON.blatt}<span>${esc(a.material)}</span></div>` : ""}<div class="zs-d-themen">${zsThemenChips(a)}</div></div>`).join("")}</section>`).join("")}
       </div></div>`;
   const leiste = $("#leiste");
@@ -1742,6 +1753,7 @@ async function zeigeZeitschriften(heftId) {
   leiste.onclick = ev => { if (ev.target.closest(".zuklapp, .aufklapp")) { const w = $("#mitLeiste"); Z.leisteZu = !w.classList.contains("zu"); w.classList.toggle("zu", Z.leisteZu); ls.set("leisteZu", Z.leisteZu); } };
   $(".eintrag.aktiv", leiste)?.scrollIntoView({ block: "nearest" });
   if ($("#heftPdf")) $("#heftPdf").onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern("heft", h.id, f.files[0]); zeigeZeitschriften(h.id); } f.value = ""; }; f.click(); };
+  if (Z.matAuf) zsMatAuf();
 }
 
 
@@ -1977,7 +1989,8 @@ function binden() {
     const zs = e.target.closest("[data-zs]");
     if (zs && (!e.target.closest("a") || e.target.closest("a").dataset.zs)) { $("#suche").hidden = true; e.preventDefault(); const [hid, sei] = zs.dataset.zs.split("|");
       /* Hefte mit mitgelieferter Lesefassung (Grundschulmagazin): direkt im Leser auf der Seite des Beitrags öffnen */
-      if (Z.hefte.find(x => x.id === hid)?.pdf) zsOeffne(hid, sei, zs); else zsZeige(hid, sei); return; }
+      if (Z.hefte.find(x => x.id === hid)?.nur) zsMaterial(hid, sei, zs);
+      else if (Z.hefte.find(x => x.id === hid)?.pdf) zsOeffne(hid, sei, zs); else zsZeige(hid, sei); return; }
     const mb = e.target.closest("[data-matblatt]");
     if (mb) { e.preventDefault(); e.stopPropagation(); matBlatt(mb.dataset.matblatt); return; }
     const cg = e.target.closest("[data-chipgruppe]");
