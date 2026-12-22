@@ -6,8 +6,8 @@ klassen: 1, 2
 kurz: Bücher für die ersten Schritte beim Selberlesen – Textmodelle, Lesestufen und Kriterien für eine gute Auswahl.
 lehrplan: lsa-d12-erschliessen, lsa-d12-textwissen, he-d-lese-erwartung, he-d-rezipieren, th26-d-mediennutzen, th10-d-6, kmk-d-tm2, kmk-d-tm3
 bild: deutsch/erstleseliteratur.svg
-buch: nefzer15 24–30
-schlagworte: Erstlesebuch, Erstleseliteratur, Leseanfänger, Lesestufe, Leselernstufe, Vignettentext, Mischtext, Bildergeschichte, sinnbezogener Flattersatz, Wörterliste, Gebrauchsliteratur, Schriftspracherwerb, Selberlesen
+buch: nefzer15 24–30 | conrady98 5–11
+schlagworte: Erstlesebuch, Erstleseliteratur, Leseanfänger, Lesestufe, Leselernstufe, Vignettentext, Mischtext, Bildergeschichte, sinnbezogener Flattersatz, Wörterliste, Gebrauchsliteratur, Schriftspracherwerb, Selberlesen, Schriftgröße, Zeilenabstand, Flattersatz, Stolperstelle, Conrady
 ---
 ## Sachinfo
 ### Eine Gattung, viele Gesichter [[nefzer15 24–25]]
@@ -21,6 +21,9 @@ Kein Erstlesebuch gleicht dem anderen. Das liegt zuerst daran, dass Lesenlernen 
 | 4 | Schrift folgt Regeln (orthografische Regelhaftigkeit): größere Einheiten, Wörter werden automatisch erkannt. | **Bildergeschichte** und **Geschichte** (einzeln oder als Serie, unterschiedlich anspruchsvoll) und Mischtext mit vielen Sätzen. |
 
 Fast alle Erstlese-Textmodelle sind für die Phasen 3 und 4 entwickelt. Wer das passende Buch sucht, ordnet es deshalb zuerst einer Phase zu und misst es daran, was das Kind kann und lernen soll. [[nefzer15 25]]
+
+### Einfach heißt angemessen [[conrady98 6]]
+Texte für Leseanfänger wirken nur aus der Sicht geübter Erwachsener einfach. Conrady nennt sie lieber **dem Kind angemessen**: Sie nehmen Rücksicht darauf, was Kinder schon wahrnehmen und lernen können. Von Begriffen wie „Brückenliteratur“ und „Durchgangsliteratur“ hält er wenig, weil sie das Buch nur als Übergang behandeln, das danach überflüssig ist. Ein Erstlesebuch soll schon jetzt gern gelesen werden, nicht erst auf „richtige“ Bücher vorbereiten. [[conrady98 5]]
 
 ### Gebrauchsliteratur als Gütezeichen [[nefzer15 26]]
 Erstleseliteratur muss **didaktischen und literarischen** Ansprüchen zugleich genügen – deshalb wird sie oft abwertend „Gebrauchsliteratur“ genannt. Nefzer dreht das um: Ihre klare Funktion ist es, Kinder beim Schriftspracherwerb zu unterstützen. Empfehlenswert sind darum nur Erstlesebücher, die diese Funktion erfüllen **und** gern gelesen werden; ein Buch, das das Lesenlernen nicht unterstützt, „tut nur so“. Jedes Erstlesebuch ist Teamarbeit von Autorin, Illustrator und Lektorat – gut ist es nur, wenn alle ihre Sache gut machen.
@@ -45,21 +48,48 @@ Für die Einzelanalyse gibt es bereits einen Kriterienkatalog von Peter Conrady;
 - **Muster und Wiederholung:** Ein Muster wird gebildet, wiederholt, abgewandelt oder gesteigert – wer das schon Erlesene wiedererkennt, liest mit Lust weiter. Reihungen, Reime und Wiederholungen erleichtern das erste Lesen. [[nefzer15 27]]
 - **Spiel mit Klischees:** Wenn eine Figur bewusst gegen gängige Erwartungen gezeichnet wird, entsteht Komik – auch hier ist literarisches Lernen schon möglich (nach Maria Lypp). [[nefzer15 27]]
 - **Wortschatz:** Wörter aus dem Wortschatz der Leseanfänger. Stolperstellen sind lange oder ungewohnte Komposita, umgangssprachliche Verkürzungen und Substantivierungen; einzelne Fachwörter zum Thema können dagegen motivieren. [[nefzer15 27–28]]
-- **Satzbau:** kurze Sätze mit einfacher Ordnung; aneinandergereihte Haupt- und Nebensätze statt Schachtelsätze – überschaubar, aber nicht monoton. [[nefzer15 28]]
+- **Satzbau:** kurze Sätze mit einfacher Ordnung; aneinandergereihte Haupt- und Nebensätze statt Schachtelsätze – überschaubar, aber nicht monoton. [[nefzer15 28]] Gewollte Wiederholung kann trotzdem gut sein: In *Ben liebt Anna* beginnt Peter Härtling Satz um Satz mit „Dann“ und macht so spürbar, wie Ben die Hausaufgaben hinausschiebt. [[conrady98 9]]
 - **Kreative Wörter:** Ausrufe, Interjektionen, Lautmalerei, einfache witzige Komposita und Wortneuschöpfungen zeigen besonders in Phase 3, dass Sprache Spaß macht. Gliederung in Einzelwörter oder Silben hilft – und wird zum Stilmittel, wenn eine Figur so spricht, etwa ein Roboter. [[nefzer15 28]]
 - **Sinnbezogener Flattersatz:** Jede Zeile beginnt links und enthält nur, was inhaltlich eng zusammengehört. Das unterstützt die begrenzte Blickspanne beim Lesen; bei manchen jüngeren Verlagen fehlt er. [[nefzer15 28–29]]
 - **Illustrationen:** gliedern die Seite, lockern auf, bestätigen oder korrigieren Leseerwartungen und können vorausdeuten, Leerstellen füllen und Gefühle verstärken. [[nefzer15 29]]
 - **Vignetten und Wörterliste:** Die Bildchen sollen eindeutig sein (Pfeile helfen bei Details). Die Wörterliste gehört ans Buchende, muss vollständig sein und die Wortform aus dem Text zeigen; alphabetisch geordnet stehen Einzahl und Mehrzahl beieinander. [[nefzer15 29–30]]
+
+### Einen Text prüfen: Inhalt, Sprache, Schriftbild
+Conrady prüft Erstlesetexte in drei Bereichen. Seine Hinweise helfen auch, wenn du selbst Texte für deine Klasse schreibst. [[conrady98 6–11]]
+
+| Bereich | Das hilft beim Lesen | Das bremst |
+|---|---|---|
+| **Inhalt** [[conrady98 6–8]] | Kinder können an eigene Erfahrungen anknüpfen; die Sache stimmt, auch in fantastischen Geschichten; klar, wer die Hauptfigur ist | Nebenfiguren, die nur angedeutet werden; Bilder, die nicht zum Text passen; Klischees, die für die Handlung keine Rolle spielen |
+| **Sprache** [[conrady98 8–9]] | klare Wortstellung; ein Satz trägt nur, was für die Stelle wichtig ist | lange Zusätze vor dem Nomen, zusammengesetzte Wörter, Substantivierungen, abstrakte Nomen, Zeitsprünge, Wechsel der Perspektive |
+| **Schriftbild** [[conrady98 9–11]] | 14 bis 16 Punkt; Abstand zwischen den Zeilen knapp die Hälfte der Schriftgröße; Zeilen links bündig, ohne Worttrennung; jede Zeile ein Sinnschritt | sehr große Schrift, weil dann nur ein bis zwei Buchstaben auf einen Blick zu sehen sind; zu kleine Schrift, weil sich Buchstaben schlecht unterscheiden lassen |
+
+Die Zahlen zum Schriftbild sind Conradys Empfehlung von 1998 für Kinder um sieben Jahre.
+
+**Zeilen nach Sinn umbrechen:** Der Zeilenwechsel kann in die Irre führen. Steht in der ersten Zeile nur *Tim hat dem Hund*, bleibt offen, was passiert. *Tim hat dem Hund / einen Ball geworfen.* gibt jeder Zeile einen Sinn. Das Gegenmodell richtet Zeilen nach der Satzmelodie und lässt kleine Wörter am Zeilenende stehen. Conrady hält das eher bei Texten für Erwachsene für sinnvoll, die lesen lernen. [[conrady98 10–11]]
 
 ### Literarisch lernen von Anfang an [[spin06ll 7, 16]]
 Literarisches Lernen ist nicht erst Sache höherer Klassen, sondern beginnt in der Grundschule und wird durch Vorlesesituationen schon vor der Schule vorbereitet. Wer vorliest, fördert implizites literarisches Lernen – etwa durch Tempo und Pausen, die Vorstellungen entstehen lassen.
 
 ## Typische Fehler
 - Ein Buch wird nach dem Aufdruck „ab 6“ oder „1. Lesestufe“ ausgewählt, ohne Text und Textmodell anzusehen. [[nefzer15 25–26]]
+- Besonders große Schrift gilt als besonders leicht. Dann sieht das Kind aber nur ein bis zwei Buchstaben auf einmal. [[conrady98 9]]
+- Wörter werden am Zeilenende getrennt. Die Teile ergeben allein keinen Sinn oder einen falschen, etwa *Kin-der*. [[conrady98 10]]
 - Die Aufgaben im Buch werden wichtiger als die Geschichte. [[nefzer15 26]]
 
 ## Bilder
 ![Erstlesebuch](deutsch/erstleseliteratur.svg)
+
+## Unterrichtsideen
+Fertige Unterrichtsbeispiele zu Erstlesebüchern, Sacherstlesebüchern und Erstlesecomics stehen unter [Lesen lernen](#/thema/deutsch/lesen-lernen) und [Comics](#/thema/deutsch/comics).
+
+### Weitere Ideen
+- **Texte der Klasse als Lesestoff:** Diktierte oder selbst geschriebene Geschichten der Kinder in Sinnzeilen und mit 14 bis 16 Punkt abtippen und als kleines Buch in die Leseecke stellen. Das Schriftbild folgt Conrady. [[conrady98 9–11]]
+- **Buch-Sprechstunde:** Kinder prüfen neue Erstlesebücher für die Leseecke: Worum geht es? Passt das Bild zum Text? Wo bin ich hängen geblieben? Wem würde ich es empfehlen? [[ohne Beleg]]
+
+## Differenzierung
+- **Hilfen:** Bücher nach Phase und Textmodell anbieten statt nach Klasse; beim Vignettentext und Mischtext zu zweit oder mit Erwachsenen lesen. [[nefzer15 24–26]]
+- **Fördern:** Texte in Sinnzeilen umbrechen, schwierige Zusammensetzungen und lange Zusätze ersetzen. [[conrady98 8–11]]
+- **Fordern:** längere Geschichten und Reihen für Phase 4; Kinder schreiben selbst einen Text für die Jüngeren und achten auf Wörter, Sätze und Zeilen. [[ohne Beleg]]
 
 ## Wortschatz
 ### Textmodelle und Phasen
@@ -83,6 +113,8 @@ Literarisches Lernen ist nicht erst Sache höherer Klassen, sondern beginnt in d
 - die Lautmalerei: gehört zu den kreativen Wörtern, die besonders in Phase 3 zeigen, dass Sprache Spaß macht [[nefzer15 28]]
 - die Interjektion: Ausruf, gehört zu den kreativen Wörtern [[nefzer15 28]]
 - der sinnbezogene Flattersatz: Jede Zeile beginnt links und enthält nur, was inhaltlich eng zusammengehört; unterstützt die begrenzte Blickspanne beim Lesen [[nefzer15 28–29]]
+- der Flattersatz: Die Zeilen beginnen links bündig und enden rechts verschieden lang, ohne Worttrennung [[conrady98 10]]
+- die Stolperstelle: Wort oder Satzbau, an dem Lesen und Verstehen ins Stocken geraten, z. B. lange Zusätze vor dem Nomen oder Zeitsprünge [[conrady98 8]]
 - die Illustration: gliedert die Seite, lockert auf, bestätigt oder korrigiert Leseerwartungen und kann vorausdeuten, Leerstellen füllen und Gefühle verstärken [[nefzer15 29]]
 - die Vignette: Bildchen, das ein Wort ersetzt; sie soll eindeutig sein (Pfeile helfen bei Details) [[nefzer15 29–30]]
 - die Wörterliste: gehört ans Buchende, muss vollständig sein und die Wortform aus dem Text zeigen; alphabetisch geordnet stehen Einzahl und Mehrzahl beieinander [[nefzer15 29–30]]

@@ -6,8 +6,8 @@ klassen: 1, 2, 3, 4
 kurz: Wie Bild und Text gemeinsam erzählen – Bilderbücher genau ansehen, besprechen und analysieren.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, lsa-d12-textwissen, he-d-textformen, he-d-rezipieren, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/bilderbuch.svg
-buch: staiger22 3–23 | thi 217–229 | spin10 219–220
-schlagworte: Bilderbuch, Bild-Text-Beziehung, multimodal, Sachbilderbuch, textloses Bilderbuch, Wimmelbuch, Spielbilderbuch, Problembilderbuch, Lyrik-Bilderbuch, monoszenisch, pluriszenisch, kontrapunktisch, Bilderbuchanalyse, Bilderbuchkino, Visual Literacy
+buch: staiger22 3–23 | thi 217–229 | spin10 219–220 | eder17 9–47
+schlagworte: Bilderbuch, Bild-Text-Beziehung, multimodal, Sachbilderbuch, textloses Bilderbuch, Wimmelbuch, Spielbilderbuch, Problembilderbuch, Lyrik-Bilderbuch, monoszenisch, pluriszenisch, kontrapunktisch, Bilderbuchanalyse, Bilderbuchkino, Visual Literacy, textfreies Bilderbuch, wortloses Bilderbuch, Simultanbild, Bildfolge, Kamishibai, Lupe, Detailkärtchen, korrektives Feedback
 ---
 ## Sachinfo
 ### Medium statt Gattung [[staiger22 3–4]]
@@ -27,7 +27,7 @@ Lange galt das Bilderbuch als eigene kinderliterarische Gattung. Das trägt aber
 ### Arten von Bilderbüchern [[thi 222–223]]
 - **Erzählendes Bilderbuch:** greift Fragen, Themen und Probleme der kindlichen Lebenswelt in fiktionaler Form auf – fantastisch oder realistisch; zu den realistischen zählen **Problembilderbücher** über soziale Konflikte und Tabuthemen wie Krieg, Tod, Armut oder Sexualität. Gerade im erzählenden Bilderbuch mischen sich realistische und fantastische Ebenen auffallend oft.
 - **Sachbilderbuch:** veranschaulicht mit Bild und Text vor allem Themen aus Natur, Technik und Umwelt. Die Grenzen sind unscharf – es gibt subjektiv erzählte Sachbilderbücher und erzählende Bücher mit Lernanteilen.
-- **Textloses Bilderbuch:** erzählt allein mit Bildern und enthält oft erzählende und sachliche Anteile zugleich.
+- **Textloses Bilderbuch** (auch textfrei): kommt ohne erzählenden Text aus und enthält oft erzählende und sachliche Anteile zugleich. Ausführlich weiter unten.
 - **Spielbilderbuch:** Malbücher, Verwandlungs- und Bewegungsbilderbücher, Pop-up-Bücher – zum Aufklappen, Drehen und Ziehen; Vorläufer sind die Ziehbilderbücher von Lothar Meggendorfer.
 
 ### Bild und Text – wie sie zusammenspielen [[staiger22 16–17]]
@@ -49,14 +49,32 @@ Thiele unterscheidet drei Grundformen [[thi 224–226]]:
 - **Kontrapunktisch:** Die eigentliche Botschaft entsteht im Zusammenprall – in *Als Mama noch ein braves Mädchen war* behauptet der Text, die Erzählerin sei als Kind brav gewesen, die Bilder zeigen das Gegenteil.
 
 ### Erzählen in Bildern [[staiger22 18–22]]
-- **Ein Bild, eine oder mehrere Szenen:** Ein **monoszenisches** Bild zeigt einen Moment, ein **pluriszenisches** mehrere Szenen in einem Bild. [[thi 223]]
-- **Bildfolgen:** Enge Bildfolgen zeigen einen Ablauf Schritt für Schritt, weite Bildfolgen springen in der Zeit – dann wird das einzelne Bild oft erst mit dem Text verständlich.
+- **Ein Bild, eine oder mehrere Szenen:** Ein **monoszenisches** Bild zeigt einen Moment, ein **pluriszenisches** mehrere Szenen in einem Bild. [[thi 223]] Beim **Simultanbild** gehören die Szenen zeitlich zusammen: Dieselbe Figur ist in verschiedenen Momenten mehrfach zu sehen. [[eder17 11]]
+- **Bildfolgen:** Enge Bildfolgen zeigen einen Ablauf Schritt für Schritt, weite Bildfolgen springen in der Zeit. In Büchern mit Text wird das einzelne Bild dann oft erst durch den Text verständlich. Es geht aber auch ohne: Bildromane für Erwachsene erzählen ganze Lebensgeschichten nur in Bildern, zwischen denen Jahre liegen können. [[eder17 12]]
 - **Umblättern:** Der Seitenwechsel erzeugt Spannung („Wie geht es weiter?“) oder trennt Szenen wie ein Theatervorhang.
 - **Zeit:** Ein Einzelbild hat keine Zeitform. Reihenfolge, Dauer und Wiederholung von Ereignissen übernimmt deshalb meist der Text.
 - **Wer sieht?** Bilderbuchbilder zeigen eine Szene meist im Überblick, kaum einmal aus den Augen einer Figur – selbst dann nicht, wenn der Text von einer Ich-Erzählerin erzählt wird.
 - **Raum mit Bedeutung:** Orte können Kulisse sein, Figuren charakterisieren oder mit Werten aufgeladen sein, etwa der Wald als Ort der Gefahr.
 - **Möglich oder unmöglich:** Eine Geschichte kann im Rahmen unseres Wirklichkeitsverständnisses möglich sein (Realistik) oder nicht (Fantastik).
 - **Ablauf:** Meist reihen sich die Ereignisse einfach aneinander; manche Bilderbücher erzählen mehrsträngig oder mit Zeitsprüngen, Rückblenden und Erinnerungsbildern. [[thi 223–224, 226]]
+
+### Textfreie Bilderbücher [[eder17 9–13]]
+Ein textfreies Bilderbuch erzählt oder zeigt etwas, ohne dass ein Erzähltext dazugehört. Ganz ohne Wörter ist es meist nicht: Der **Titel** gibt oft einen wichtigen Hinweis, und im Bild können Geräuschwörter oder Schilder stehen, etwa „Bus“ an einer Haltestelle. Nicht jedes erzählt eine Geschichte. Manche Bücher benennen nur Dinge oder reihen einzelne Bilder. [[eder17 9–10]]
+
+**So wird aus Bildern eine Geschichte:** Von Bild zu Bild muss sich etwas verändern, und etwas muss gleich bleiben, zum Beispiel eine Figur. Was dazwischen geschieht, ergänzen die Betrachtenden aus dem, was sie sehen und was sie über die Welt wissen. [[eder17 11–12]]
+
+- **Bildgeschichte:** Jedes Bild zeigt eine Szene, Seite für Seite oder in Panels wie im Comic. Große Bilder laden zum Verweilen ein, viele kleine geben Tempo. [[eder17 12]]
+- **Wimmelbuch:** Viele gleich wichtige Szenen füllen das Bild. Manche Figuren lassen sich über mehrere Seiten verfolgen, bei anderen Büchern geht es nur ums Suchen. [[eder17 12]]
+
+**Bilder werden anders gelesen als Texte.** Schrift wird Stück für Stück entziffert, ein Bild zeigt alles auf einmal, und eine feste Reihenfolge gibt es nicht. Auf den **ersten Blick** erkennen Kinder, was da ist. Der **zweite Blick** ist langsamer und fragt genauer nach. Auf ihn zielen textfreie Bilderbücher. [[eder17 10]] Jedes Kind steigt dabei anders ein: Eines sucht zuerst nach Menschen, ein anderes folgt einer auffälligen Farbe. [[eder17 20–21]]
+
+### Gemeinsam erzählen ohne Text [[eder17 16–20]]
+- **Auf Augenhöhe:** Kein Text legt fest, was stimmt. Erwachsene wissen nicht mehr als die Kinder, und jede Deutung lässt sich am Bild überprüfen. [[eder17 17]] Beliebig wird es trotzdem nicht, denn die Bilder geben Hinweise vor. [[eder17 20]]
+- **In jeder Sprache:** Jedes Kind kann mit seinen Mitteln mitreden, auch mit einem einzelnen Wort, einem Geräusch oder in der Familiensprache. Das passt gut zu mehrsprachigen Klassen ([Sprachvielfalt](#/thema/deutsch/sprachvielfalt)). [[eder17 16, 18]]
+- **Unfertiges zulassen:** „Vielleicht …“, „Ich glaub …“, „Das sieht aus, als ob …“ sind die passende Sprache für den ersten Blick. Ausformuliert wird später. [[eder17 19]]
+- **Moderieren statt vorlesen:** offene Fragen stellen, Ideen aufgreifen und verbinden, auf Übersehenes hinweisen. Nicht abfragen und keine Geschichte vorgeben. [[eder17 20]]
+- **Korrektives Feedback:** Einen falschen Satz greifst du richtig auf und erzählst weiter, ohne zu unterbrechen. Kind: „Die Drache ist böse.“ Lehrkraft: „Ja, der Drache ist wirklich böse!“ [[eder17 18]]
+- **Wiederkommen:** Dasselbe Buch mehrmals ansehen, damit Kinder an Bilder und Wörter anknüpfen können. [[eder17 20]]
 
 ### Ein Bilderbuch analysieren: sechs Dimensionen [[staiger22 6–11]]
 Staigers Modell betrachtet ein Bilderbuch in sechs eng verbundenen Dimensionen. Die Kategorien sind als **Werkzeugkasten** gedacht, nicht als Checkliste: Eine klare Fragestellung entscheidet, welche Werkzeuge gebraucht werden. [[staiger22 8]]
@@ -92,15 +110,40 @@ Ein Beispiel für das Zusammenspiel: Eine Figur wird durch Mimik, Gestik und Kle
 ## Typische Fehler
 - Ein Bilderbuch gilt als „leichte“ Lektüre für Kleine, weil es viele Bilder hat – das unterschätzt Kinder und Medium. [[staiger22 5]]
 - Die Analyse wird als Checkliste abgearbeitet, statt einer Fragestellung zu folgen. [[staiger22 8]]
+- Beim textfreien Bilderbuch wird nach der „richtigen“ Geschichte gefragt. Dann raten Kinder, was die Lehrkraft hören will, statt zu schauen und zu erzählen. [[eder17 20, 23]]
+- Textfreie Bilderbücher dienen nur als Vorlage zum Aufsatzschreiben. Sie sind aber eine eigene Kunstform. [[eder17 7]]
 
 ## Bilder
 ![Bilderbuch](deutsch/bilderbuch.svg)
 
 ## Unterrichtsideen
+### Textfreie Bilderbücher
+Kleine Bücher müssen für alle gut zu sehen sein: Seiten vergrößern, im **Kamishibai** (Erzähltheater mit Bildkarten) zeigen oder unter die Dokumentenkamera legen. [[eder17 23]]
+- **Schlüsselbild:** Mit ein oder zwei wichtigen Bildern beginnen: Was ist passiert? Was war vorher? Wie geht es weiter? Vermutungen notieren, das Buch ansehen, dann vergleichen. [[eder17 26]]
+- **Denkblasen füllen:** Kinder schreiben oder diktieren auf Klebezettel, was Figuren denken oder sagen, in jeder Sprache. Dazu passt der Baustein „Was denken sie?“ [[eder17 25]]
+- **So oder so:** Dieselbe Geschichte erst aus der Sicht der einen, dann der anderen Figur erzählen, gern an verschiedenen Tagen. [[eder17 26]]
+- **Eine Figur begleiten:** Jedes Kind wählt eine Figur, verfolgt sie von Seite zu Seite und gibt ihr eine Stimme. Gut für Wimmelbücher. [[eder17 25, 29–30]]
+- **Wörter sammeln:** Reihum nennt jedes Kind ein Wort zum Bild, auch in anderen Sprachen. Aus dem Vorrat entsteht später eine gemeinsame Geschichte. [[eder17 24]]
+- **Wie geht es weiter?** Eine Figur aus dem Buch erlebt gezeichnet oder geschrieben ein neues Abenteuer. [[eder17 27]]
+- **Nachspielen:** Szenen als Pantomime, Standbild, Dialog oder kurzer Film. [[eder17 26]]
+
 ### Weitere Ideen
 - **Bild und Text vergleichen:** Bei einem Bilderbuch erst nur die Bilder, dann nur den Text betrachten – was erzählt das Bild, was der Text? Erzählen sie dasselbe oder etwas anderes? [[thi 224–226]]
 - **Bilderbuch spielen:** Szenen als Standbild, Rollen-, Figuren- oder Schattenspiel umsetzen ([Szenisches Spiel](#/thema/deutsch/szenisches-spiel)). [[thi 228]]
 - **Bilderbuchkino zu Märchenillustrationen** (Kl. 3–4): Ausgewählte Bilder ohne Titel an die Tafel, die Kinder erfinden ihre eigene Geschichte, ordnen danach alle Bilder und tauschen ihre Entdeckungen aus – ausführlich unter [Märchen](#/thema/deutsch/maerchen). [[richter05 127–130]]
+
+## Spiele und Methoden
+- **Detailkärtchen:** Jedes Kind bekommt einen Bildausschnitt und beschreibt ihn. Beim Ansehen des Buches meldet es sich mit einem vereinbarten Wort, sobald sein Ausschnitt auftaucht. [[eder17 25]]
+- **Lupe:** Mit einem Ausschnittsucher aus Pappe Suchaufträge lösen oder ein Detail beschreiben, das die anderen finden. [[eder17 26, 33–34]]
+- **Richtige Reihenfolge:** Kopierte Seiten ordnen und die eigene Fassung erzählen. Zwei Gruppen dürfen zu verschiedenen Lösungen kommen. [[eder17 25]]
+- **Zwei passen:** Merkspiel aus doppelt kopierten Bildausschnitten, besonders aus Wimmelbüchern. [[eder17 27]]
+- **Wer findet mehr?** Gruppen sammeln zum selben Bild Nomen, Verben oder Adjektive. [[eder17 27]]
+- **Wie klingt denn das?** Zu den Bildern Geräusche und Wörter finden. [[eder17 27]]
+
+## Differenzierung
+- **Hilfen:** Wörter, Geräusche und Gesten zählen als Beitrag; Wortsammlung sichtbar lassen; diktieren statt schreiben. [[eder17 18–19, 24]]
+- **Fördern:** Bücher mit enger Bildfolge und einer klaren Hauptfigur, weil zwischen den Bildern wenig Zeit vergeht. [[eder17 12]]
+- **Fordern:** mehrsträngige Wimmelbücher mit Vor- und Zurückblättern, weite Zeitsprünge, Wechsel der Erzählperspektive. [[eder17 12, 26]]
 
 ## Wortschatz
 ### Das Bilderbuch als Medium
@@ -118,7 +161,9 @@ Ein Beispiel für das Zusammenspiel: Eine Figur wird durch Mimik, Gestik und Kle
 - das erzählende Bilderbuch: greift Fragen, Themen und Probleme der kindlichen Lebenswelt in fiktionaler Form auf – fantastisch oder realistisch [[thi 222–223]]
 - das Problembilderbuch: realistisches erzählendes Bilderbuch über soziale Konflikte und Tabuthemen wie Krieg, Tod, Armut oder Sexualität [[thi 222–223]]
 - das Sachbilderbuch: veranschaulicht mit Bild und Text vor allem Themen aus Natur, Technik und Umwelt [[thi 222–223]]
-- das textlose Bilderbuch: erzählt allein mit Bildern [[thi 222–223]]
+- das textlose (textfreie) Bilderbuch: kommt ohne erzählenden Text aus; Titel und einzelne Wörter im Bild sind möglich [[eder17 9–10]]
+- das Wimmelbuch: Viele gleich wichtige Szenen füllen das Bild [[eder17 12]]
+- das Kamishibai: japanisches Erzähltheater, das eine Handlung auf großen Bildern in einem Bühnenrahmen zeigt [[eder17 23]]
 - das Spielbilderbuch: Malbücher, Verwandlungs- und Bewegungsbilderbücher, Pop-up-Bücher – zum Aufklappen, Drehen und Ziehen [[thi 222–223]]
 - das Lyrik-Bilderbuch: ein einzelnes Gedicht wird über Doppelseiten verteilt und vom Bild gedeutet [[zoehrer21 20–21]]
 ### Bild und Text
@@ -132,8 +177,9 @@ Ein Beispiel für das Zusammenspiel: Eine Figur wird durch Mimik, Gestik und Kle
 ### Erzählen in Bildern
 - monoszenisch: ein Bild zeigt einen Moment [[thi 223]]
 - pluriszenisch: ein Bild zeigt mehrere Szenen in einem Bild [[thi 223]]
+- das Simultanbild: zeigt dieselbe Figur in verschiedenen Momenten gleichzeitig in einem Bild [[eder17 11]]
 - die enge Bildfolge: zeigt einen Ablauf Schritt für Schritt [[staiger22 18–22]]
-- die weite Bildfolge: springt in der Zeit – dann wird das einzelne Bild oft erst mit dem Text verständlich [[staiger22 18–22]]
+- die weite Bildfolge: springt in der Zeit, manchmal um Jahre [[eder17 12]]
 - das Umblättern: Der Seitenwechsel erzeugt Spannung („Wie geht es weiter?“) oder trennt Szenen wie ein Theatervorhang [[staiger22 18–22]]
 - die Realistik: Eine Geschichte ist im Rahmen unseres Wirklichkeitsverständnisses möglich [[staiger22 18–22]]
 - die Fantastik: Eine Geschichte ist im Rahmen unseres Wirklichkeitsverständnisses nicht möglich [[staiger22 18–22]]
@@ -146,3 +192,15 @@ Ein Beispiel für das Zusammenspiel: Eine Figur wird durch Mimik, Gestik und Kle
 - narrativ: Was wird erzählt (Thema, Motive, Handlung, Figuren, Raum, Zeit)? Wie wird erzählt (Perspektive, Bildfolgen, Umblättern)? [[staiger22 6–11]]
 - kontextuell: Bezüge zu anderen Texten und Gattungen, zu anderen Medien, zu Werk und Leben der Künstler:innen [[staiger22 6–11]]
 
+## Bücher und Medien
+### Textfreie Bilderbücher zum Erzählen
+- *Camping* (Eilika Mühlenberg) – Wimmelgeschichte um ein fliegendes Gummikrokodil, gut zum Begleiten einzelner Figuren [[eder17 29]]
+- *Der faule Freund* (Ronan Badel) – ein schlafendes Faultier reist durch immer neue Gefahren [[eder17 31]]
+- *Eine Geschichte ohne Ende* (Marcelo Pimentel) – das Ende führt zurück zum Anfang, nur in Schwarz und Rot auf Karton [[eder17 33]]
+- *Hieronymus* (Thé Tjong-Khing) – märchenhafte Reise durch die Bilderwelt von Hieronymus Bosch, viele Handlungsstränge [[eder17 35]]
+- *Das kunterbunte Monsterbuch* (Alice Hoogstad) – gezeichnete Monster bringen Farbe in eine schwarz-weiße Stadt [[eder17 37]]
+- *Lass mich frei!* (Patrick George) – durch Umblättern einer Folie kommen gefangene Tiere frei [[eder17 39]]
+- *Rotkäppchen* (Adolfo Serra) – das Märchen in wenigen Farben, der Wolf ist überall [[eder17 41]]
+- *Strandgut* (David Wiesner) – eine angespülte Kamera zeigt Bilder im Bild aus vielen Zeiten [[eder17 43]]
+- *Die TintenSpinner* (Anne-Caroline Pandolfo) – Krake und Spinne verständigen sich mit Tinte und Fäden [[eder17 45]]
+- *Überall Blumen* (JonArno Lawson, Sydney Smith) – ein Mädchen verschenkt Blumen, und die Stadt wird bunt [[eder17 47]]
