@@ -2550,3 +2550,16 @@ body.ab-dunkel .ab-pop.ab-farbpop .ab-fp-oben,body.ab-dunkel .ab-pop.ab-farbpop 
   .ab-bro-gitter{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 .ab-bro-nav::-webkit-scrollbar,.ab-bro-chips::-webkit-scrollbar{display:none}
+/* Angaben direkt auf dem Blatt ändern (Reiter der Stationskarten): kleines Menü bzw. Zahl */
+.ab-zone.wahl,.ab-zone.zahl{cursor:pointer;border-radius:10px}
+.ab-bs:hover .ab-zone.wahl:hover,.ab-bs:hover .ab-zone.zahl:hover{box-shadow:0 0 0 2px var(--akzent)}
+.ab-bs:hover .ab-zone.wahl:hover{background:color-mix(in srgb,var(--akzent) 9%,transparent)}
+.ab-zpop{min-width:0}
+.ab-zpop button{display:flex;align-items:center;gap:10px;min-height:38px;white-space:nowrap}
+.ab-zpop button svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ab-zpop button.an{background:var(--akzent-hell);color:var(--akzent)}
+.ab-zpop.zahl{display:flex;align-items:center;gap:2px}
+.ab-zpop.zahl button{width:38px;height:38px;padding:0;justify-content:center;font-size:20px}
+.ab-zpop.zahl input{width:52px;height:38px;padding:0;border:0;border-radius:8px;background:var(--flaeche);color:var(--tinte);font:800 19px Nunito,sans-serif;text-align:center;outline:0}
+.ab-zpop.zahl input:focus{box-shadow:0 0 0 2px var(--akzent)}
+.ab-satz-haken{font:800 12px Nunito,sans-serif;color:#fff}

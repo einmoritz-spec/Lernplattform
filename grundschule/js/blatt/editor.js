@@ -1762,7 +1762,7 @@ function bibExtraNeu() {
 function bibDaten() {
   let out = []; const tf = themenFaecher();
   const thBer = (fk, f) => f.themen.map(t => ({ name: t.themaName, id: `f:${fk}/${t.thema}`,
-    recs: t.eintraege.map((e, i) => AB.themenEintragAus?.(e) ? null : ({ typ: e.typ, preset: `${fk}|${t.thema}|${i}`, name: e.name, ic: e.ic || B[e.typ]?.ic, such: (e.name + " " + (e.such || "") + " " + f.name + " " + t.themaName).toLowerCase() })).filter(Boolean) })).filter(b => b.recs.length);
+    recs: t.eintraege.map((e, i) => e.nurSammlung || AB.themenEintragAus?.(e) ? null : ({ typ: e.typ, preset: `${fk}|${t.thema}|${i}`, name: e.name, ic: e.ic || B[e.typ]?.ic, such: (e.name + " " + (e.such || "") + " " + f.name + " " + t.themaName).toLowerCase() })).filter(Boolean) })).filter(b => b.recs.length);
   const eg = ABSpeicher.eigene("baustein");
   if (eg.length) out.push({ key: "eigene", name: "Meine Bausteine", eigene: eg, bereiche: [] });
   for (const [k, n] of KAT) {
@@ -2156,6 +2156,16 @@ function blattVorschau(x) {
     return vorschau(t, key);
   } catch (e) { console.warn(e); return ""; }
 }
+/* Vorschau einer Stationskarte: ganze Karte ohne Nummer (die steht am Haken und läuft durch) */
+function stVorschau(x) {
+  const key = "st:" + x.id; if (bsVorschauCache.has(key)) return bsVorschauCache.get(key);
+  let s = "";
+  try {
+    const c = AB.ctxBaustein(AB.ctxBasis(doc), neuerBaustein("stationen"), 194), zeichne = () => B.stationen.vorschauKarte(x.id, c), svg = AB.txPause ? AB.txPause(zeichne) : zeichne();
+    s = `<svg viewBox="-6 -24 206 304" preserveAspectRatio="xMidYMid meet" fill="#16202b" stroke="none">${svg}</svg>`;
+  } catch (err) { console.warn(err); }
+  bsVorschauCache.set(key, s); return s;
+}
 function sammlungPopup(cfg, o = {}) {
   $(".ab-satz-bg")?.remove();
   const w = AB.masse(doc?.s || {}).W - 2 * (doc?.s?.rand ?? 14);
@@ -2181,21 +2191,24 @@ function sammlungPopup(cfg, o = {}) {
     <div class="ab-satz-filter"></div><div class="ab-satz-inhalt"></div>
     <div class="ab-satz-fuss"><button class="ab-satz-alle" data-sa="alle"></button><span></span><button class="knopf" data-sa="mischen" hidden data-tip="Zufällige Aufgaben mit den gewählten Filtern">${IC.wuerfel}Mischen</button><button class="knopf haupt" data-sa="ein"></button></div></div>`;
   const optEl = $(".ab-satz-opt", ov), filterEl = $(".ab-satz-filter", ov), inhalt = $(".ab-satz-inhalt", ov), inp = $(".ab-satz-suche input", ov);
-  const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; io.unobserve(en.target); const x = sicht().find(y => y.id === en.target.dataset.vs); if (x) en.target.innerHTML = x.bs ? blattVorschau(x) : vorschauSvg({ typ: x.typ, vor: JSON.stringify(x.d) }, x.typ === "regel" ? Math.round(w * .62) : w); }), { root: inhalt, rootMargin: "300px" });
+  const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; io.unobserve(en.target); const x = sicht().find(y => y.id === en.target.dataset.vs); if (x) en.target.innerHTML = cfg.stationen ? stVorschau(x) : x.bs ? blattVorschau(x) : vorschauSvg({ typ: x.typ, vor: JSON.stringify(x.d) }, x.typ === "regel" ? Math.round(w * .62) : w); }), { root: inhalt, rootMargin: "300px" });
   const gruppen = () => cfg.ansichten[ans].gruppen.filter(g => (!chip || g.name === chip) && (q || klPasst(g.kl, kl)))
     .map(g => ({ ...g, items: g.items.filter(x => (!st || !x.sterne || String(x.sterne) === st) && (q ? (x.such + " " + g.name.toLowerCase()).includes(q) : klPasst(x.kl, kl))) })).filter(g => g.items.length);
   const sicht = () => gruppen().flatMap(g => g.items);
   const bildVon = x => { const e = cfg.ref && AB.materialSatz(x.d.blatt); return AB.materialBild(e ? AB.materialBlatt(e, x.d.seite, rv, rf) : x.id); };
   const karte = x => `<button class="ab-satz-k${gew.has(x.id) ? " an" : ""}${x.tag === "Wissen" ? " zeile" : ""}" data-id="${esc(x.id)}">${x.typ === "material"
       ? `<span class="ab-satz-bild" style="aspect-ratio:1/${x.r}"><img src="${bildVon(x)}" alt="" loading="lazy" draggable="false"></span>`
-      : `<span class="ab-satz-bild vs${x.bs ? " seite" : ""}" data-vs="${esc(x.id)}"></span>`}<i class="ab-satz-haken"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>${x.tag ? `<em class="ab-satz-tag ${esc(x.tag.toLowerCase().replace(/[^a-zäöü]/g, ""))}">${esc(x.tag)}</em>` : ""}${kls.length > 1 ? klName(x.name, x.kl) : esc(x.name)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</button>`;
+      : `<span class="ab-satz-bild vs${x.bs || cfg.stationen ? " seite" : ""}" data-vs="${esc(x.id)}"></span>`}<i class="ab-satz-haken"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>${x.tag ? `<em class="ab-satz-tag ${esc(x.tag.toLowerCase().replace(/[^a-zäöü]/g, ""))}">${esc(x.tag)}</em>` : ""}${kls.length > 1 ? klName(x.name, x.kl) : esc(x.name)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</button>`;
   const fuss = () => {
+    // Stationen: am Haken steht die Nummer, die die Station auf dem Blatt bekommt
+    if (cfg.stationen) { const g = alleItems().filter(x => gew.has(x.id)), n0 = B.stationen.buendeln([], doc.bs).nr;
+      $$(".ab-satz-k", inhalt).forEach(el => { const i = g.findIndex(x => x.id === el.dataset.id); el.querySelector(".ab-satz-haken").textContent = i < 0 ? "" : n0 + i; }); }
     const n = gew.size, vis = sicht(), alle = vis.length && vis.every(x => gew.has(x.id)), mat = alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "material" || x.bs);
     const al = $('[data-sa="alle"]', ov), weg = alle || (!cfg.vorwahl && n > 0 && vis.length > 12);
-    al.textContent = weg ? (cfg.vorwahl ? "Keine auswählen" : "Auswahl aufheben") : "Alle auswählen"; al.dataset.weg = weg ? "1" : ""; al.hidden = !vis.length || (!weg && !cfg.vorwahl && vis.length > 12);
+    al.textContent = weg ? (cfg.vorwahl ? "Keine auswählen" : "Auswahl aufheben") : "Alle auswählen"; al.dataset.weg = weg ? "1" : ""; al.hidden = !vis.length || (!weg && !cfg.vorwahl && !cfg.stationen && vis.length > 12);
     const mi = $('[data-sa="mischen"]', ov); if (mi) mi.hidden = !cfg.ansichten[ans]?.sterne || !AB.kurzaufgabenMischen;
     const kn = $('[data-sa="ein"]', ov); kn.disabled = !n; const kaAlle = n > 1 && alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "kurzaufgaben");
-    kn.innerHTML = IC.plus + (kaAlle ? `${n} Aufgaben als eine Übung einfügen` : n ? `${n} ${mat ? (n === 1 ? "Blatt" : "Blätter") : n === 1 ? "Baustein" : "Bausteine"} einfügen` : "Einfügen");
+    kn.innerHTML = IC.plus + (cfg.stationen && n ? `${n} ${n === 1 ? "Station" : "Stationen"} einfügen` : kaAlle ? `${n} Aufgaben als eine Übung einfügen` : n ? `${n} ${mat ? (n === 1 ? "Blatt" : "Blätter") : n === 1 ? "Baustein" : "Bausteine"} einfügen` : "Einfügen");
   };
   const zeigeInhalt = () => {
     const gs = gruppen();
@@ -2223,6 +2236,9 @@ function sammlungPopup(cfg, o = {}) {
     // Kurzaufgaben: mehrere gewählte als EINE Übung untereinander (a, b, c …)
     const ka = teile.filter(x => x.typ === "kurzaufgaben");
     if (ka.length > 1) { const i0 = teile.indexOf(ka[0]); teile.splice(0, teile.length, ...teile.filter(x => x.typ !== "kurzaufgaben")); teile.splice(Math.min(i0, teile.length), 0, { typ: "kurzaufgaben", d: { ...ka[0].d, ids: ka.flatMap(x => x.d.ids) } }); }
+    // Stationen: alle gewählten in einem Baustein, fortlaufend nummeriert
+    if (cfg.stationen) { teile.splice(0, teile.length, { typ: "stationen", d: B.stationen.buendeln(teile.map(x => x.d), doc.bs) });
+      if (doc.name === "Arbeitsblatt" && (doc.s.titel || "Arbeitsblatt") === "Arbeitsblatt") doc.name = doc.s.titel = cfg.bereich; }
     const bs = teile.map(x => { const b = neuerBaustein(x.typ); Object.assign(b, JSON.parse(JSON.stringify(x.d)), cfg.ref ? { rv, rf } : {}); B[x.typ].gen?.(b); return b; });
     const leer = !doc.bs.some(b => !B[b.typ]?.umbruch);
     if (mehr && platzZiel) platzZiel.nachbar = null;
@@ -3609,8 +3625,37 @@ function zoneOeffnen(id, zi, pt) {
   else if (f.z.t === "text") textDirekt(b, f.z, zi);
   else if (f.z.t === "feld") feldFokus(f.z.k, true);   // nur zeigen, nicht hineinschreiben – Entf löscht dann den Baustein
   else if (f.z.t === "nr") nrPop(pt);
+  else if (f.z.t === "wahl" || f.z.t === "zahl") zonenPop(id, zi, f.z);
   else if (f.z.t === "klick" || f.z.t === "weg") { merken(); f.z.klick(b); geaendert(true); }
   else if (f.z.t === "umschalt") { merken(); const l = new Set(b[f.z.k] || []); l.has(f.z.v) ? l.delete(f.z.v) : l.add(f.z.v); b[f.z.k] = [...l]; geaendert(true); }
+}
+/* Klick auf eine Angabe direkt auf dem Blatt (z. B. Reiter einer Stationskarte): kleines Menü bzw. Zahl zum Ändern.
+   zone: { t: "wahl", wert, o: [[wert, name, symbolpfade]], setze(b, v) } oder { t: "zahl", name, wert, min, max, setze(b, v) } */
+function zonenPop(id, zi, z) {
+  $(".ab-pop")?.remove();
+  const zEl = $(`.ab-bs[data-id="${CSS.escape(id)}"] .ab-zone[data-zi="${zi}"]`); if (!zEl) return;
+  const r = zEl.getBoundingClientRect(), pop = document.createElement("div"), zahl = z.t === "zahl"; pop.className = "ab-pop ab-zpop" + (zahl ? " zahl" : "");
+  pop.innerHTML = zahl ? `<button data-d="-1" aria-label="weniger">−</button><input type="text" inputmode="numeric" maxlength="2" value="${z.wert}" aria-label="${esc(z.name || "Zahl")}"><button data-d="1" aria-label="mehr">+</button>`
+    : z.o.map(([v, n, ic]) => `<button data-v="${esc(v)}" class="${v === z.wert ? "an" : ""}">${ic ? `<svg viewBox="0 0 24 24">${ic}</svg>` : ""}<span>${esc(n)}</span></button>`).join("");
+  document.body.appendChild(pop);
+  const w = pop.offsetWidth, h = pop.offsetHeight;
+  pop.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + "px";
+  pop.style.top = (r.bottom + 6 + h < innerHeight - 8 ? r.bottom + 6 : Math.max(8, r.top - h - 6)) + "px";
+  let akt = z.wert;
+  const setze = v => { if (v === akt) return; const b = doc.bs.find(x => x.id === id); if (!b) return; akt = v; merken(); z.setze(b, v); geaendert(true); zeigeEig(); };
+  const inp = $("input", pop), ausFeld = () => { if (!inp) return; const v = parseInt(inp.value, 10); if (v) setze(Math.max(z.min, Math.min(z.max, v))); };
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
+  const aussen = e => { if (!pop.contains(e.target)) { ausFeld(); zu(); } };
+  const taste = e => {
+    if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); zu(); }
+    else if (e.key === "Enter" && inp) { e.preventDefault(); e.stopImmediatePropagation(); ausFeld(); zu(); }
+    else if (inp && (e.key === "ArrowUp" || e.key === "ArrowDown")) { e.preventDefault(); e.stopImmediatePropagation(); schritt(e.key === "ArrowUp" ? 1 : -1); }
+  };
+  const schritt = d => { const v = Math.max(z.min, Math.min(z.max, (parseInt(inp.value, 10) || akt) + d)); inp.value = v; setze(v); };
+  pop.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; if (zahl) schritt(+bt.dataset.d); else { setze(bt.dataset.v); zu(); } };
+  // am Touchgerät bleibt die Tastatur zu, bis man das Feld selbst antippt
+  if (inp) { inp.oninput = () => { inp.value = inp.value.replace(/\D/g, ""); }; if (!beruehrung()) { inp.focus(); inp.select(); } }
+  setTimeout(() => { if (!pop.isConnected) return; document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
 }
 /* Klick auf eine Aufgabennummer: Darstellung der Nummern für das ganze Blatt wählen */
 function nrPop(pt) {

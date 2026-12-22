@@ -106,12 +106,21 @@ function mSammlung(id, bereich, bl, mrg) {
       ...(mrg.length ? [{ name: "Regeln", gruppen: grNamen.map(g => ({ name: g, items: mrg.filter(r => r.gruppe === g).map(regel) })).filter(g => g.items.length) }] : [])].map(a => ({ ...a, gruppen: a.gruppen.filter(g => g.items.length) })).filter(a => a.gruppen.length) };
 }
 
+/* ---------- Stationen eines Themas (AB.STATIONEN): eine Zeile, im Pop-up beliebig viele wählen; Nummern laufen automatisch durch ---------- */
+const stFrei = () => AB.bausteinAus?.("stationen") || AB.typBuchAus?.("stationen") || !AB.B.stationen ? [] : AB.STATIONEN || [];
+function stSammlung(id) {
+  const [fach, thema] = id.slice(3).split("/"), l = stFrei().filter(s => s.fach === fach && s.thema === thema).sort((a, b) => a.nr - b.nr), t = (AB.themenBausteine || []).find(x => x.fach === fach && x.thema === thema);
+  if (!l.length || !t) return null;
+  return { id, name: "Stationen", fach, bereich: t.themaName, kl: "", quelle: "", n: l.length, themen: l.map(s => s.name.replace(/^(Der|Die|Das) /, "")).join(", "), stationen: true,
+    ansichten: [{ name: "", gruppen: [{ name: "", items: l.map(s => ({ id: s.id, name: s.name, typ: "stationen", d: { karten: [s.id], nr: 1 }, such: ("station " + s.name + " " + (s.such || "")).toLowerCase() })) }] }] };
+}
+
 const cache = new Map();
 AB.sammlungLeeren = () => cache.clear();
 AB.sammlung = id => {
   if (id === "ta:rechnen") id = "ta:sachrechnen"; // alte Favoriten: „Zahlenrätsel und Anzahlen“ steht seit 16. Dez. 2026 unter Sachrechnen
   if (cache.has(id)) return cache.get(id);
-  const c = id.startsWith("ta:") ? (TA.find(x => x.id === id) && !AB.quelleAus?.("dta") ? taSammlung(TA.find(x => x.id === id)) : null) : id.startsWith("kv:") ? kvSammlung(id) : id.startsWith("ab:") ? abSammlung(id) : null;
+  const c = id.startsWith("ta:") ? (TA.find(x => x.id === id) && !AB.quelleAus?.("dta") ? taSammlung(TA.find(x => x.id === id)) : null) : id.startsWith("kv:") ? kvSammlung(id) : id.startsWith("ab:") ? abSammlung(id) : id.startsWith("st:") ? stSammlung(id) : null;
   if (c) c.such = (c.name + " " + c.themen + " " + c.ansichten.flatMap(a => a.gruppen.flatMap(g => g.items.map(x => x.name + " " + (x.sub || "") + " " + (x.tag || "")))).join(" ")).toLowerCase();
   cache.set(id, c); return c;
 };
@@ -127,6 +136,7 @@ AB.bibExtra = fach => {
   for (const b of [...new Set([...(AB.BWGS || []).map(x => x.bereich), ...(fach === "deutsch" ? Object.values(AB.REGELN || {}).map(r => r.bereich) : [])])]) if (AB.sammlung("ab:" + fach + "/" + b)) zu(b).zeilen.push({ art: "sammlung", id: "ab:" + fach + "/" + b });
   if (fach === "material") for (const b of [...new Set((AB.BWGS_KLASSE || []).map(x => x.bereich))]) if (AB.sammlung("ab:material/" + b)) zu(b).zeilen.push({ art: "sammlung", id: "ab:material/" + b });
   if (fach === "bewertung" && AB.BWGS_TESTS?.length && AB.sammlung("ab:bewertung/Tests")) zu("Tests").zeilen.push({ art: "sammlung", id: "ab:bewertung/Tests" });
+  if (fach === "sache") for (const th of [...new Set(stFrei().filter(s => s.fach === "sachunterricht").map(s => s.thema))]) { const c = AB.sammlung("st:sachunterricht/" + th); if (c) zu(c.bereich).zeilen.push({ art: "sammlung", id: c.id }); }
   if (fach === "mathe") for (const t of TA) if (AB.sammlung(t.id)) zu(t.bereich).zeilen.push({ art: "sammlung", id: t.id });
   if (fach === "mathe") for (const b of [...new Set((AB.DRE || []).map(x => x.bereich))]) if (AB.sammlung("ab:mathe/" + b)) zu(b).zeilen.push({ art: "sammlung", id: "ab:mathe/" + b });
   for (const [k, es] of kvGruppen()) { if (!k.startsWith(fach + "/")) continue;

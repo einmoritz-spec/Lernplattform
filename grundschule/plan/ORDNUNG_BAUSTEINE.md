@@ -17,6 +17,8 @@ Neues Material kommt **in die vorhandene Sammlung des Bereichs** (neue Gruppe = 
 
 In Themen-Fächern (SU, SG) ist der Bereich schon das Thema; dort stehen die Einträge direkt (Sätze aus mehreren Blättern als ein Eintrag mit Stapel-Symbol).
 
+Ausnahme **Stationen** (Stand 22. Dez. 2026): Alle Stationskarten eines Themas (`AB.STATIONEN`) stehen als eine Zeile „Stationen“ beim Thema (`st:fach/thema`, entsteht automatisch). Im Pop-up wählt man beliebig viele; sie kommen als ein Baustein mit fortlaufenden Nummern aufs Blatt, hinter schon vorhandenen Stationen wird weitergezählt. Nummer und Sozialform lassen sich direkt auf der Karte anklicken (Zonen `zahl` und `wahl`, `zonenPop` in `js/blatt/editor.js`).
+
 ## Aussehen der Bausteinliste (Stand 15. Dez. 2026)
 - Bereiche standardmäßig zugeklappt; Klick auf die Überschrift klappt auf/zu; der zuletzt genutzte Bereich ist beim nächsten Mal offen; die Suche klappt alle Bereiche mit Treffern auf.
 - Einträge in zwei Spalten ohne Symbole, einzeilig; zu lange Namen am Ende des Bereichs über die volle Breite.
