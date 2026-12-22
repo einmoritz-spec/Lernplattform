@@ -8,8 +8,8 @@
   "use strict";
   const $ = (s, el) => el.querySelector(s), $$ = (s, el) => [...el.querySelectorAll(s)];
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const KURZ = { gm: "Mathematik", gd: "Deutsch", gs: "Sachunterricht", fm: "Fördermagazin", gsm: "Grundschulmagazin", pg: "Praxis Grundschule" };
-  const HEFTE_IM_JAHR = { gsm: 6 };   // sonst 4
+  const KURZ = { gm: "Mathematik", gd: "Deutsch", gs: "Sachunterricht", fm: "Fördermagazin", gsm: "Grundschulmagazin", kk: "KreativKlasse", pg: "Praxis Grundschule" };
+  const HEFTE_IM_JAHR = { gsm: 6, kk: 6 };   // sonst 4
   const ARTEN = [["Unterrichtsidee", "Unterrichtsideen"], ["Leistung & Beurteilung"], ["Grundlagen", "Zur Sache"], ["Knobelei"], ["Magazin"], ["Eltern"], ["Material"]];
   const LUPE = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>', KREUZ = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg>';
   const PFAD = "bilder/zeitschriften/cover/";

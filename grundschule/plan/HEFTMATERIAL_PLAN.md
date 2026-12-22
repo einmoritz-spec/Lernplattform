@@ -25,13 +25,15 @@ Stand 22. Dez. 2026 · fertig: Grundschule Deutsch 48–92 komplett (45 Hefte, 1
 ## Offen
 - Heft 75: dänische Tonaufnahme ist beim Verlag leer · Heft 58: Video zur Vorgangsbeschreibung (463 MB) zu groß zum Übertragen
 - Liefert der Verlag noch: Mathematik 84 und 91, Sachunterricht 97, Kreativ Klasse 6|2025 und 5|2026, Fördermagazin, Grundschulmagazin 4/2021–3/2026
-- Reihenfolge (von Moritz bestätigt): Kreativ Klasse und Grundschulmagazin 4–6|2026 → alle „nur Material“ (Mathematik 49–69, Sachunterricht 85–90 und 107–112, HTW, drei ältere Grundschulmagazin-Themen) → Jahreshefte Grundschulzeitschrift, Ratgeber „Studium, Unterricht, Berufsstart“ (in den Referendariat-Bereich), bildung+ lernen 2025
+- Reihenfolge (von Moritz bestätigt): alle „nur Material“ (Mathematik 49–69, Sachunterricht 85–90 und 107–112, HTW, drei ältere Grundschulmagazin-Themen) → Jahreshefte Grundschulzeitschrift, Ratgeber „Studium, Unterricht, Berufsstart“ (in den Referendariat-Bereich), bildung+ lernen 2025
 - Dateien liegen auf seinem PC unter `Downloads\Friedrich Verlag`
 
 ## Knöpfe im Heft (Regel, 22.12.2026)
 Der Knopf steht immer am Materialkasten, nie irgendwo auf freier Fläche, solange es einen Kasten gibt. `einbau.py` sucht der Reihe nach: „Material zum Download“/„DOWNLOAD“ → „ZUM DOWNLOAD“ → „MATERIALPAKET“ → „MATERIAL“/„Download:“ → „der Zeitschrift.“ (mathe spezial). Erst wenn nichts da ist: freie Stelle auf der ersten Beitragsseite.
+KreativKlasse hat eigene Anker (`ANKER_KK`): „Material zum Download:“ im Kreis → „Download zu diesem Beitrag“ → „Zusatzmaterial“ → „Material und Werkzeuge“ im Steckbrief.
 Nach jedem Einbau alle Positionen ansehen (Ausschnitt je Knopf), nicht nur zählen.
 
 ## Neue Hefte mit Heft-PDF nur im Speicher
 Heft-PDF mit `klein.pdf` nach `../lernplattform-material/<heft>/heft.pdf`, in `zeitschriften/<heft>.md` `pdf: material/<heft>/heft.pdf`. Titelseite: Seite 1 als PNG rendern und `bauen.py --bilder <heft>=<png>`.
 Fertig: Grundschulmagazin 4–6/2026 (Material nur 4/2026, dort inkl. Sonderheft Sport; das KI-Plakat 006_M2 ist draußen).
+Fertig: KreativKlasse 1/2024–6/2026 (14 Hefte, 65 Knöpfe, 113 Dateien, rund 410 MB). Draußen: KI-Blätter (Spinnennetz-Geschichte und -Anleitungen, Seifenblasen-Plakat und -Führerschein) und das Fingerstricken-Video (440 MB, zu groß zum Übertragen; die PDF-Anleitungen sind drin).

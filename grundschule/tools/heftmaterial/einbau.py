@@ -23,11 +23,12 @@ KOPF = re.compile(r"^(MATERIAL ZUM DOWNLOAD|Material zum Download|DOWNLOAD(-?MAT
 # wo der Knopf sonst hingehört, der Reihe nach: eigene Download-Zeile, Materialkasten am Rand, einzelnes Wort
 ANKER = [KOPF, re.compile(r"^(M )?(ZUM DOWNLOAD|DL ZUM DOWNLOAD)$"), re.compile(r"^(M )?MATERIAL(PAKET|BEILAGE)$"), re.compile(r"^(M )?MATERIAL$|^Download:$"),
          re.compile(r"^der Zeitschrift\.$")]   # „mathe spezial“: Lösung steht in der digitalen Ausgabe
+ANKER_KK = [re.compile(r"^((Material|Beitrag) zum )?Download:$|^zum Download:$"), re.compile(r"^Download zu diesem Beitrag$"), re.compile(r"^Zusatzmaterial:?$"), re.compile(r"^Material und Werkzeuge?$")]   # KreativKlasse: Kreis am Rand, Kasten mit Code, sonst „Material und Werkzeuge“ im Steckbrief
 TON, FILM = (".mp3", ".m4a", ".webm", ".wav"), (".mp4", ".mov")
 norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")).strip()
 
 
-WEG = re.compile(r"^(name|datum|arbeitsblatt|kopiervorlage|material|infoblatt|info|inhalt|übersicht|vorlage|bildkarten?|wortkarten?|karteikarte.*|lösung(en)?|checkliste|gedicht|text|lesetext|tipp|m ?\d+\w?|\d+|.*©.*|.*friedrich verlag.*|.*grundschul(e (deutsch|mathematik|sachunterricht)|magazin).*|.*zum beitrag.*|https?:.*)[: _]*$", re.I)
+WEG = re.compile(r"^(name|datum|arbeitsblatt|kopiervorlage|material|infoblatt|info|inhalt|übersicht|vorlage|bildkarten?|wortkarten?|karteikarte.*|lösung(en)?|checkliste|gedicht|text|lesetext|tipp|m ?\d+\w?|\d+|.*©.*|.*friedrich verlag.*|.*grundschul(e (deutsch|mathematik|sachunterricht)|magazin).*|.*zum beitrag.*|arbeitsblatt *(\||werken|kreativ|gesund|methoden|technik).*|werken & gestalten|kreativ gestalten|https?:.*)[: _]*$", re.I)
 
 
 def sauber(t):
@@ -68,7 +69,7 @@ def heftpdf(heft):
 def kaesten(heft, versatz, artikel):
     """Kasten je Beitrag: Platz neben der Überschrift und Titel zu M1, M2 …"""
     out, pdf = {}, heftpdf(heft)
-    if not pdf.exists(): return out      # Heft, von dem nur das Material da ist (zeitschriften/<heft>.md mit „nur: material“)
+    if not pdf.exists() or heft.startswith("kk"): return out      # KreativKlasse: Kästen ohne Titelliste → ohne_kasten; sonst: Heft, von dem nur das Material da ist (zeitschriften/<heft>.md mit „nur: material“)
     d = fz.open(pdf)
     for i, p in enumerate(d):
         if i < 3: continue                  # Titel, Werbung, Inhalt
@@ -97,8 +98,8 @@ def ohne_kasten(heft, versatz, seite, bis):
     if not pdf.exists(): return None
     d = fz.open(pdf); aus = lambda i, r: [i + 1, *(round(v, 4) for v in (r.x0 / d[i].rect.width, r.y0 / d[i].rect.height, r.x1 / d[i].rect.width, r.y1 / d[i].rect.height))]
     zeilen = [(i, fz.Rect(l["bbox"]), re.sub(r"[\s\x00-\x1f]+", " ", "".join(x["text"] for x in l["spans"])).strip())
-              for i in range(seite + versatz - 1, min(bis + versatz - 1, len(d))) for b in d[i].get_text("dict")["blocks"] for l in b.get("lines", []) if l["dir"][0] > .9 and l["bbox"][1] > 60]
-    for muster in ANKER:
+              for i in range(seite + versatz - 1, min(bis + versatz - 1, len(d))) for b in d[i].get_text("dict")["blocks"] for l in b.get("lines", []) if l["dir"][0] > .9 and l["bbox"][1] > 60 and (not heft.startswith("kk") or l["spans"][0]["size"] >= 8)]
+    for muster in (ANKER_KK if heft.startswith("kk") else ANKER):
         for i, r, t in zeilen:
             if muster.match(t): return aus(i, r + (0, 6, 0, 6) if t == "der Zeitschrift." else r)   # dort etwas tiefer, sonst deckt der Knopf die Zeile darüber
     i = seite + versatz - 1; p = d[i]; m = p.get_pixmap(dpi=72, colorspace=fz.csGRAY); im = Image.frombytes("L", (m.width, m.height), m.samples)
@@ -116,7 +117,8 @@ def ohne_kasten(heft, versatz, seite, bis):
 def zerlegen(name):
     """18785-004_GSD73_Klassenlektuere_M1.pdf → (4, „1“, „a“, Rest)"""
     stamm = unicodedata.normalize("NFC", Path(name).stem)
-    g = re.match(r"^\d+-(\d+)_", stamm); rest = re.sub(r"^\d+-\d+_", "", stamm); rest = re.sub(r"^(20\d\d_)?GS(MAG|SU|[DMS])?[_-]?\d{2,3}[_-]?(20\d\d_?)?", "", rest, flags=re.I)
+    g = re.match(r"^\d+[-_](\d+)_", stamm); rest = re.sub(r"^\d+[-_]\d+_", "", stamm)
+    rest = re.sub(r"^KK_\d{1,3}_20\d\d_(DLM(_|$))?", "", rest); rest = re.sub(r"_DLM(?=_|$)", "", rest); rest = re.sub(r"^(20\d\d_)?GS(MAG|SU|[DMS])?[_-]?\d{2,3}[_-]?(20\d\d_?)?", "", rest, flags=re.I)
     rest = re.sub(r"^\d\d(-\d\d)?_", "", rest)      # Mathematik: Seiten des Beitrags im Namen, z. B. 12-15_
     m = re.search(r"(?:^|_)M_?(\d+(?:-\d+)?)([a-z]?)(?=_|$|\.)", rest, re.I)
     return int(g[1]) if g else 0, re.sub(r"\b0+(?=\d)", "", m[1]) if m else "", m[2].lower() if m else "", (rest[:m.start()] + "_" + rest[m.end():] if m else rest).strip("_")

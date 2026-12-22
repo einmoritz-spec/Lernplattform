@@ -7,7 +7,7 @@ Benutzt von tools/bauen.py für die öffentliche Fassung.
 """
 import re
 
-HEFT = r"(?:gm|gd|gs|fm|gsm|pg)-(?:\d{4}-)?\d+"
+HEFT = r"(?:gm|gd|gs|fm|gsm|pg|kk)-(?:\d{4}-)?\d+"
 BELEG = re.compile(r"\[\[([^\]]+)\]\]")
 FOLGE = re.compile(r"\s*\[\[[^\]]+\]\](?:[\s,;]*\[\[[^\]]+\]\])*[.,;:]?")
 IST_HEFT = re.compile(rf"^{HEFT}\s")
