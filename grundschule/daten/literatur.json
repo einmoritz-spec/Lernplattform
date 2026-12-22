@@ -24907,5 +24907,67 @@
       "url": "https://publikationen.sachsen.de/bdb/artikel/13822/documents/16282"
     },
     "web": true
+  },
+  {
+    "id": "srfschnee",
+    "kurz": "SRF Einstein: Schneeflocken",
+    "titel": "Einstein Online – Schneeflocken – die Welt der himmlischen Kristalle",
+    "autoren": "",
+    "verlag": "Schweizer Radio und Fernsehen",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.srf.ch/sendungen/einstein/einstein-online-schneeflocken-die-welt-der-himmlischen-kristalle",
+    "apa": {
+      "org": "Schweizer Radio und Fernsehen",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.srf.ch/sendungen/einstein/einstein-online-schneeflocken-die-welt-der-himmlischen-kristalle"
+    },
+    "web": true
+  },
+  {
+    "id": "unescocdm",
+    "kurz": "UNESCO: Castel del Monte",
+    "titel": "Castel del Monte",
+    "autoren": "",
+    "verlag": "UNESCO World Heritage Centre",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://whc.unesco.org/en/list/398",
+    "apa": {
+      "org": "UNESCO World Heritage Centre",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://whc.unesco.org/en/list/398"
+    },
+    "web": true
+  },
+  {
+    "id": "phstschnee",
+    "kurz": "PH Steiermark: Schneekristall falten",
+    "titel": "Schneekristall. Faltanleitung",
+    "autoren": "",
+    "verlag": "Pädagogische Hochschule Steiermark",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.phst.at/fileadmin/Redakteure/Dokumente/ZIDAs/hochschullernwerkstaetten/projekte/weihnachtsvorlesung_2022/Faltanleitung_Schneekristall.pdf",
+    "apa": {
+      "org": "Pädagogische Hochschule Steiermark",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.phst.at/fileadmin/Redakteure/Dokumente/ZIDAs/hochschullernwerkstaetten/projekte/weihnachtsvorlesung_2022/Faltanleitung_Schneekristall.pdf"
+    },
+    "web": true
   }
 ]

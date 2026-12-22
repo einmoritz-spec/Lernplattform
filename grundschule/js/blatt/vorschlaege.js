@@ -60,8 +60,8 @@ const SPEZIAL = {
   "mathe/kombinatorik": [["sachaufgabe", { modus: "loesen" }]],
   "mathe/wuerfelgebaeude": [["wuerfelbau", { modus: "bauplan" }], ["wuerfelbau", { modus: "zaehlen" }, "Würfel zählen"]],
   "mathe/muster-folgen": [["muster", { modus: "formen" }], ["muster", { modus: "zahlen" }, "Zahlenfolgen"], ["muster", { modus: "wachsend" }, "Wachsende Muster"]],
-  "mathe/symmetrie": [["punktfeld", { achse: "senkrecht", modus: "spiegeln" }], ["punktfeld", { achse: "senkrecht", modus: "finden" }, "Achse finden"]],
-  "mathe/vergroessern-parkette": [["punktfeld", { achse: "keine" }, "Karoraster"]],
+  "mathe/symmetrie": [["punktfeld", { achse: "senkrecht", modus: "spiegeln" }], ["punktfeld", { achse: "senkrecht", modus: "finden" }, "Achse finden"], ...(AB.SYMMETRIE ? [["symgeo", {}], ["symburg", {}], ["symband", {}]] : [])],
+  "mathe/vergroessern-parkette": [["punktfeld", { achse: "keine" }, "Karoraster"], ...(AB.SYMMETRIE ? [["symband", {}], ["symthron", {}]] : [])],
   "mathe/geodreieck-zirkel": [["punktfeld", { achse: "zwei" }, "Zwei Achsen"]],
   "mathe/umfang-flaeche": [["punktfeld", { achse: "keine" }, "Karoraster"]],
   "mathe/teilbarkeit": [["hundertertafel", { modus: "reihe", reihe: 3 }, "Reihe anmalen"], ["hundertertafel", { modus: "muster", mart: "vielfache", reihe: 5 }, "Muster"]],
@@ -242,9 +242,10 @@ function vorschauSvg(b, doc) {
     "mathe/hohlmasse": ["m72", "m73", "m74", "m75"],
     "mathe/zeit-uhr": ["m76", "m77", "m78", "m79"],
   };
+  for (const [k, ids] of Object.entries(AB.JOJO?.themen || {})) MT[k] = [...(MT[k] || []), ...ids]; // Jo-Jo Mathe 3, nur mit Code
   const NAME = id => (AB.MATERIAL || []).find(m => m[0] === id);
   for (const [k, ids] of Object.entries(MT)) {
-    SPEZIAL[k] = [...(SPEZIAL[k] || []), ...ids.filter(NAME).map(id => ["material", { blatt: id }, (NAME(id) || [])[2] ? "Material: " + NAME(id)[2] : "Materialblatt"])];
+    SPEZIAL[k] = [...(SPEZIAL[k] || []), ...ids.filter(NAME).map(id => ["material", { blatt: id }, (NAME(id) || [])[2] ? "Material: " + (/^j\d/.test(id) ? NAME(id)[2].replace(/: Stufe \d$/, " (3 Stufen)") : NAME(id)[2]) : "Materialblatt"])];
   }
 }
 /* Textaufgaben (Duden) als echte Bausteine auf den Themenseiten */

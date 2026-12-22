@@ -27,6 +27,7 @@ AB.ohneSeite = ohneSeite;
     "Nachhaltig von Anfang an": { fach: "sache", bereich: "Müll und Umwelt", neu: true, kl: "1", quelle: PG },
     "Lineal-Vorlage": { fach: "mathe", bereich: "Größen und Messen", thema: "Längen", quelle: "GG Verlag" },
     "Reflexionskarten": { fach: "bewertung", bereich: "", name: "Reflexionskarten (Bildkarten)", quelle: "unterricht2go" },
+    ...(AB.JOJO?.ort || {}), // nur mit Code: jojo-mathe.js
   };
   /* Duden „Textaufgaben 4. Klasse“: Originalseiten gehören zu den Textaufgaben in Mathe (Kapitel wie bei AB.TEXTAUFGABEN) */
   const TA_KAP = { "Lösungshilfen": "Lösungshilfen", "ohne Größen": "Zahlenrätsel und Anzahlen", "mit Geld": "Geld", "mit Längen": "Längen", "mit Gewichten": "Gewichte",

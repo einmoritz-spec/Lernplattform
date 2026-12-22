@@ -1521,7 +1521,7 @@ function kopfMenue(ev, key, span) {
 /* ---------- Bibliothek ---------- */
 /* Bausteine nach Fach → Thema (AB.themenBausteine), z. B. Schulgarten → Gartengeräte */
 /* Themen-Bausteine der Fächer Mathe und Deutsch: Thema → Bereich der Bausteinliste */
-const THEMEN_IN_FACH = { deutsch: { "lesen-lernen": "Lesen" }, mathe: {} };
+const THEMEN_IN_FACH = { deutsch: { "lesen-lernen": "Lesen" }, mathe: { symmetrie: "Raum und Form" } };
 function themenFaecher() {
   const f = new Map();
   for (const t of AB.themenBausteine || []) { if (!f.has(t.fach)) f.set(t.fach, { name: t.fachName, themen: [] }); f.get(t.fach).themen.push(t); }

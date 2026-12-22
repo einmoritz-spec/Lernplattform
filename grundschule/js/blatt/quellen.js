@@ -180,5 +180,11 @@ AB.quelle({ id: "dre", standardAus: true, bild: "bilder/buecher/dre.webp", cover
   blaetter: () => AB.DRE || [], samml: g => "ab:mathe/" + g.split(" · ")[0],
   inhalt: [{ name: "Vorwort und Lerntipps (S. 8–13)", grund: "für Eltern und Kinder – kein Arbeitsblatt" }, { name: "Lösungen (S. 140–159)", grund: "stecken in den Lösungsblättern der Bausteine" }] });
 
+if (AB.JOJO) AB.quelle(AB.JOJO.quelle); // Jo-Jo Mathe 3, nur mit Code: jojo-mathe.js
+if (AB.SYMMETRIE) AB.quelle({ id: "siemsym", cover: "Symmetrie", fach: "mathe", farbe: "#2f7f8f", kurz: "Symmetrie (Siemens Stiftung)", titel: "Symmetrie: Schubsymmetrie, Geobrett und Burg",
+  autoren: "", verlag: "Siemens Stiftung", jahr: "2015",
+  text: "Arbeitsblätter zum Verschieben, Drehen und Spiegeln (CC BY-SA 4.0), für das Arbeitsblatt bearbeitet. Stehen in Mathe unter Raum und Form.",
+  typen: ["symgeo", "symband", "symthron", "symburg"],
+  kapitel: { symgeo: "Symmetrieübungen mit dem Geobrett · S. 1–7", symband: "Schubsymmetrie · S. 3, 5–6", symthron: "Schubsymmetrie · S. 2, 4–6", symburg: "Wir bauen eine symmetrische Burg · S. 1–5" } });
 if (AB.PG) AB.quelle(AB.PG.quelle); // Praxis Grundschule 4/2025, nur mit Code: praxis-grundschule.js
 })();
