@@ -47,5 +47,7 @@ Fertig: Malkreuz-Forscher (Grundschulmagazin 2/2021, S. 16–18) in korrigierter
 Fertig: Grundschulzeitschrift 329–341, 343, 345–348 (18 Heft-PDFs in R2, 239 Beiträge; Nummer im Zeitstrahl: 331 = Februar 2022, 6 Hefte im Jahr) und 321, 327 „nur Material“. Fehlen: 342, 344, Material zu den 18 Heften (falls vorhanden).
 Fertig: bildung+ 2026 (spezial 1 und 2, postdigital 1, lernen 1; reine Werbebeiträge nicht aufgelistet).
 
+Fertig: Grundschulzeitschrift 342 (Angst) und 344 (BNE); Material zu Mathematik 84.
+
 ## Es fehlt noch (besorgt Moritz)
-Grundschulzeitschrift 342, 344 und Material zu 329–348 · Mathematik 84, 91 · Sachunterricht 97 · Material zu Grundschulmagazin 4/2021–3/2026, 5 und 6/2026
+Material zu Mathematik 91 und Sachunterricht 97 (beide Hefte sind drin) · Material zu Grundschulzeitschrift 329–348, falls es welches gibt · Material zu Grundschulmagazin 4/2021–3/2026, 5 und 6/2026
