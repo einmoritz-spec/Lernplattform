@@ -6,8 +6,8 @@ kurz: Pflanzgefäße von XS bis XL, Hochbeete, Kartoffeln im Eimer, Kübelpflanz
 lehrplan: th26-sg-2, th26-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/gemuesebeet.svg
 laender: th
-buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5 | gaf 29, 37, 42–43, 51 | risu 47–48
-schlagworte: Urban Gardening, Pflanzgefäße, Hochbeet, Kistengarten, Kübelpflanzen, Kartoffel im Eimer, Autoreifen, Pflanzquadrate, Square Gardening, Container, Gießen, Bewässerung, Staunässe, Drainage, Fensterbank, Gurke, Radieschen, Mini-Hochbeet
+buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5 | gaf 29, 37, 42–43, 51 | risu 47–48 | fuchs22 10–12
+schlagworte: Urban Gardening, Pflanzgefäße, Hochbeet, Kistengarten, Kübelpflanzen, Kartoffel im Eimer, Autoreifen, Pflanzquadrate, Square Gardening, Container, Gießen, Bewässerung, Staunässe, Drainage, Fensterbank, Gurke, Radieschen, Mini-Hochbeet, Tischbeet, Rollibeet, Rollstuhl, unterfahrbar
 ---
 ## Sachinfo
 ### Gärtnern ohne Garten [[lkb 69]]
@@ -46,6 +46,14 @@ Hochbeete sind die **größten Elemente (XL)** für das Gärtnern ohne Garten un
 - Beim Abbau im Kompost entstehen **Pflanzennährstoffe, Kohlenstoffdioxid und Wärme**, alle drei fördern das Wachstum. Der Platz wird doppelt genutzt: Unten entsteht aus Pflanzenabfällen Komposterde, oben wachsen die Pflanzen besonders gut.
 - **Preiswertes Palettenbeet:** 6 Europaletten werden so bearbeitet, dass es keine Abstände mehr zwischen den Brettern der Oberseite gibt (Nägel mit dem Nageleisen ziehen und Bretter ohne Abstand neu annageln oder Lücken mit Leisten schließen), und an den Ecken sowie mit Lochband zusammengeschraubt. Innenmaße 2,4 m × 0,9 m, Höhe 80 cm. Oben schließen rundum Bretter ab.
 - Hochbeete lassen sich gut mit Schülern bauen. [[mat 2.4]]
+
+### Beete für Kinder im Rollstuhl [[fuchs22 12]]
+An einem gewöhnlichen Hochbeet sitzt man im Rollstuhl nur seitlich. Bequemer sind Beete, unter die man mit den Knien fahren kann:
+| Beet | Vorteil | Was wächst gut |
+|---|---|---|
+| Tischbeet | von allen Seiten unterfahrbar | wenig Erde, deshalb Pflanzen mit flachen Wurzeln: Salat, Kresse, Spinat, Radieschen |
+| Rollibeet mit T- oder trichterförmigem Querschnitt | unterfahrbar und in der Mitte tiefe Erde bis zum Boden | am Rand Flachwurzler, in der Mitte auch Möhren und Tomaten |
+Hohe Pflanzen wie Mais, Bohnen und Tomaten stehen besser im tiefen Beet oder im Boden. Hochbeete trocknen je nach Bauart schneller aus und müssen häufiger gegossen werden. [[fuchs22 10–11]] Ob Höhe und Beinfreiheit passen, probiert man am besten vor dem Bau mit dem Kind aus. [[ohne Beleg]]
 
 ### Mini-Hochbeet und Pflanzquadrate [[mat 2.4]] [[mat 2.5]]
 Wenn für einen richtigen Garten kein Platz ist, baut man ein **Mini-Hochbeet** aus Brettern und Vierkanthölzern. Beim **Beet wie ein Schachbrett** teilt man die Fläche mit Schnur in Felder von 25 cm Kantenlänge: Ein Mini-Hochbeet von 50 cm hat **4 Felder**, ein Beet von 1 m Kantenlänge hat **16 Felder**.
@@ -158,6 +166,7 @@ Ein Beet in Felder teilen, einzeichnen, was in jedem Feld wächst, und ausrechne
 - das Pflanzgefäß: Pflanzgefäße in jeder Form und Größe lassen sich bepflanzen, zum Beispiel eine Radieschenkiste [[mat 2.3]]
 - die Kübelpflanze: stammt aus wärmeren Regionen, in denen Frost die Ausnahme ist; muss bei uns frostfrei, aber hell überwintern [[lkb 73]]
 - das Hochbeet: das größte Element (XL) für das Gärtnern ohne Garten; kann auf versiegelten Flächen stehen und ist auch für Menschen im Rollstuhl gut zugänglich {bild: schulgarten/ohnegarten/hochbeet.webp} [[lkb 70–72]]
+- das Tischbeet: Beet auf Beinen mit wenig Erde, mit dem Rollstuhl von allen Seiten unterfahrbar [[fuchs22 12]]
 - das Mini-Hochbeet: für den Fall, dass für einen richtigen Garten kein Platz ist; aus Brettern und Vierkanthölzern gebaut [[mat 2.4]]
 - das Pflanzquadrat: Beim Beet wie ein Schachbrett teilt man die Fläche mit Schnur in Felder von 25 cm Kantenlänge [[mat 2.5]]
 - das Palettenbeet: 6 Europaletten, ohne Abstände zwischen den Brettern der Oberseite, an den Ecken und mit Lochband zusammengeschraubt [[lkb 70–72]]

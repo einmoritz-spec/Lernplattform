@@ -24969,5 +24969,86 @@
       "url": "https://www.phst.at/fileadmin/Redakteure/Dokumente/ZIDAs/hochschullernwerkstaetten/projekte/weihnachtsvorlesung_2022/Faltanleitung_Schneekristall.pdf"
     },
     "web": true
+  },
+  {
+    "id": "dguvbar",
+    "kurz": "DGUV: Barrierefreie Gehwege",
+    "titel": "Barrierefreie Arbeitsgestaltung – Teil 2: Grundsätzliche Anforderungen. Kapitel 3.2 Gehwege und Verkehrsflächen im Außenbereich (DGUV Information 215-112)",
+    "autoren": "",
+    "verlag": "Deutsche Gesetzliche Unfallversicherung (DGUV)",
+    "jahr": "2017",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://sifa.dguv.de/medien/barrierefrei/anforderungen/bau_gestaltung/grundstueck/gehwege/kapitel3-2.pdf",
+    "apa": {
+      "org": "Deutsche Gesetzliche Unfallversicherung (DGUV)",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://sifa.dguv.de/medien/barrierefrei/anforderungen/bau_gestaltung/grundstueck/gehwege/kapitel3-2.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "koelnhb",
+    "kurz": "Stadt Köln: Schulgarten-Hochbeet",
+    "titel": "Das Schulgarten-Hochbeet",
+    "autoren": "",
+    "verlag": "Stadt Köln",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.stadt-koeln.de/leben-in-koeln/klima-umwelt-tiere/umweltbildung/das-schulgarten-hochbeet",
+    "apa": {
+      "org": "Stadt Köln",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.stadt-koeln.de/leben-in-koeln/klima-umwelt-tiere/umweltbildung/das-schulgarten-hochbeet"
+    },
+    "web": true
+  },
+  {
+    "id": "bgg4",
+    "kurz": "BGG § 4: Barrierefreiheit",
+    "titel": "Behindertengleichstellungsgesetz (BGG), § 4 Barrierefreiheit",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/bgg/__4.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.gesetze-im-internet.de/bgg/__4.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "koelnsgp",
+    "kurz": "Stadt Köln: Schulgartenplanung",
+    "titel": "Die Schulgartenplanung",
+    "autoren": "",
+    "verlag": "Stadt Köln",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.stadt-koeln.de/leben-in-koeln/klima-umwelt-tiere/umweltbildung/die-schulgartenplanung",
+    "apa": {
+      "org": "Stadt Köln",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.stadt-koeln.de/leben-in-koeln/klima-umwelt-tiere/umweltbildung/die-schulgartenplanung"
+    },
+    "web": true
   }
 ]
