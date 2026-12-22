@@ -22561,6 +22561,45 @@
     }
   },
   {
+    "id": "betzel15",
+    "kurz": "Betzel: Satzinterne Großschreibung",
+    "titel": "Zum weiterführenden Erwerb der satzinternen Großschreibung. Eine leistungsgruppendifferenzierte Längsschnittstudie in der Sekundarstufe I",
+    "autoren": "Betzel, D.",
+    "verlag": "Schneider Verlag Hohengehren",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 15,
+    "versatz": -31,
+    "drive": "",
+    "pdf": "buecher/betzel-2015-erwerb-der-satzinternen-grossschreibung-kap-2-4-s-32-47.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
+    "apa": {
+      "autoren": [
+        "Betzel, D."
+      ],
+      "verlag": "Schneider Verlag Hohengehren"
+    },
+    "seitenkarte": {
+      "32": 1,
+      "33": 2,
+      "34": 3,
+      "35": 4,
+      "36": 5,
+      "37": 6,
+      "38": 7,
+      "39": 8,
+      "40": 9,
+      "41": 10,
+      "42": 11,
+      "43": 12,
+      "45": 13,
+      "46": 14,
+      "47": 15
+    }
+  },
+  {
     "id": "betzdroll20",
     "kurz": "Betzel & Droll: Orthographie",
     "titel": "Orthographie. Schriftstruktur und Rechtschreibdidaktik",

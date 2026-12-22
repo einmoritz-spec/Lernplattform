@@ -13,7 +13,7 @@ schlagworte: s-Laute, ß, ss, stimmhaft, stimmlos, Eszett, das, dass, Verlänger
 Konsonanten unterscheidet man unter anderem in **stimmhaft/weich** und **stimmlos/hart** (*d/t, b/p, g/k, s/ß*): Die Stimmhaftigkeit spürt man am **vibrierenden Kehlkopf**; zugleich entweicht aus dem Mund weniger Luft. Im Flüstern sind alle Konsonanten stimmlos. [[hgr 54]]
 
 ### ss nach kurzem Vokal [[ssf 19]] [[hgr 9, 48]]
-Nach einem kurz gesprochenen Vokal folgen mindestens zwei Konsonanten. Hört man nur ein zischendes s, wird es **verdoppelt**: **ss** gehört zu den Doppelkonsonanten (*ll, mm, nn, pp, rr, ss, tt*). [[ssf 26]]
+Nach einem kurz gesprochenen Vokal folgen meist mindestens zwei Konsonanten. Hört man nur ein zischendes s, wird es **verdoppelt**: **ss** gehört zu den Doppelkonsonanten (*ll, mm, nn, pp, rr, ss, tt*). [[ssf 26]]
 
 Beispiele aus dem Grundwortschatz NRW: *aufpassen, besser, bisschen, essen, fressen, frisst, isst, Klasse, lässt, lassen, Messer, müssen, muss, passieren, Schloss, Schluss, Tasse, vergessen, vergisst, vermissen, Wasser, wissen* [[hgr 49]]
 

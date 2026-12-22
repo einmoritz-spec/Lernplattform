@@ -42,7 +42,7 @@ AB.ohneWortartMarken = ohneMarken;
 
 /* id: { titel, text, bsp, bereich, gruppe, q, s } – Titel, Text und Beispiele wörtlich aus dem Buch (ganze Sätze, nur ausgewählt, nie umformuliert) */
 const R = AB.REGELN = {
-  "nomen-gross": { titel: "Nomen / Substantiv", text: "Wörter, die mit einem großen Anfangsbuchstaben geschrieben werden, sind Nomen. Mit Nomen bezeichnet man Lebewesen, Pflanzen und Gegenstände. Mit Nomen bezeichnet man auch etwas Nichtgegenständliches.",
+  "nomen-gross": { titel: "Nomen / Substantiv", text: "Nomen werden großgeschrieben. Mit Nomen bezeichnet man Lebewesen, Pflanzen und Gegenstände. Mit Nomen bezeichnet man auch etwas Nichtgegenständliches.",
     bsp: "{Ar|die} {N|Spinne}, {Ar|das} {N|Buch}, {N|Berlin}, {Ar|die} {N|Freude}, {Ar|der} {N|Traum}", bereich: "Sprache untersuchen", gruppe: "Nomen", q: "gsg", s: "8–9" },
   "nomen-artikel": { titel: "Genus (Geschlecht des Nomens)", text: "Jedes Nomen hat ein Genus. Das Geschlecht des Nomens ist entweder männlich, weiblich oder sächlich. Man erkennt es an seinem Artikel (Begleiter).",
     bsp: "{Ar|der} {N|Kater}, {Ar|die} {N|Kiste}, {Ar|das} {N|Bild}", bereich: "Sprache untersuchen", gruppe: "Nomen", q: "gsg", s: "10" },
@@ -98,7 +98,7 @@ const R = AB.REGELN = {
     bsp: "Das Eichhörnchen | sammelt | im Herbst | viele Nüsse. → Im Herbst | sammelt | das Eichhörnchen | viele Nüsse.", bereich: "Sprache untersuchen", gruppe: "Satzglieder", q: "gsg", s: "85, 88" },
   "satz-fragen": { titel: "Satzglieder", text: "Das Prädikat gibt Antworten auf die Fragen: Was tut jemand? Was geschieht? Nach dem Subjekt fragt man mit wer oder was.",
     bsp: "Wen fragt er? → seine Freundin Lisa. Wem leiht Lisa die Säge? → ihrem Freund.", bereich: "Sprache untersuchen", gruppe: "Satzglieder", q: "gsg", s: "87, 90, 93, 102–103" },
-  "wortarten": { titel: "Wortarten", text: "Wörter, die mit einem großen Anfangsbuchstaben geschrieben werden, sind Nomen. Mit Verben kann man ausdrücken, was jemand tut oder was geschieht oder in welchem Zustand sich jemand oder etwas befindet. Adjektive sagen, wie etwas ist.",
+  "wortarten": { titel: "Wortarten", text: "Nomen werden großgeschrieben. Mit Verben kann man ausdrücken, was jemand tut oder was geschieht oder in welchem Zustand sich jemand oder etwas befindet. Adjektive sagen, wie etwas ist.",
     bsp: "{Ar|das} {A|spannende} {N|Buch}, {Ar|der} {A|dicke} {N|Hund}; {V|graben}, {V|regnen}, {V|schlafen}", bereich: "Sprache untersuchen", gruppe: "Wortarten", q: "gsg", s: "8, 26, 34" },
   /* Rechtschreiben und Nachschlagen: „So schreibe ich fehlerfrei“ (ssf) und „Das Grundschulwörterbuch“ (gwb), Wortlaut der Bücher (Ich-/Du-Form wie dort) */
   "strat-nachdenken": { titel: "Nachdenken", text: "Nachdenken und Knobeln helfen mir, wenn ich nicht genau weiß, wie ein Wort geschrieben wird. Ich schaue mir das Problem an und entscheide dann.",
