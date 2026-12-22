@@ -10,12 +10,6 @@ laender: th
 schlagworte: Papier, Karton, Pappe, Papiersorten, Grammatur, g/m², Papierherstellung, Zellstoff, Holzschliff, Altpapier, Recycling, Laufrichtung, Saugfähigkeit, Reißfestigkeit, Lichtdurchlässigkeit, Klangprobe, Biegeprobe, Blauer Engel
 ---
 ## Sachinfo
-### Papier und Karton erkunden (Technik und Design, Österreich)
-Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe.
-- **1. Schulstufe – Papier erkunden:** „Die Welt ist voller Papier – Papiervielfalt“, „Vom Baum zum Papier – einfache Experimente mit Papier“. Literaturhinweis: Forscherheft Papier (www.papiermachtschule.at). [[oot 16]] Bewertungskriterien: „einfache Faltarbeit (Werkstoff Papier)“, „Schneiden, kleben“. [[oot 38]]
-- **2. Schulstufe – Papier erkunden:** z.B. Welche Papiersorten gibt es? Papier falten, knüllen, reißen und beobachten, einfache Experimente mit Papier. Bewertungskriterien: „Werkstoff Papier erkunden“, „reißen, schneiden, kleben, drucken“. [[oot 18, 40]]
-- **3. Schulstufe – Karton materialgerecht verarbeiten:** z.B. Verschiedene Fertigungstechniken wie schneiden, kleben, falten und kaschieren kennenlernen. Bewertungskriterien: „Werkstoff Karton erkunden“, „Kleben, falten, kaschieren, …“. [[oot 20, 42]]
-
 ### Vom Baum zum Papier
 1. Rohstoff ist vorrangig **Holz**, seltener Stroh, bei besonderen Festigkeitsanforderungen Lumpen; auch **Altpapier** wird verwendet. [[guvpap 4]]
 2. Daraus entsteht **Holzschliff** (Holz wird an Schleifsteinen zerfasert) oder **Zellstoff** (Hackschnitzel werden mit Chemikalien gekocht, bis nur die Fasern übrig bleiben). Heute ist **Altpapier** der wichtigste Rohstoff in Deutschland.
@@ -103,3 +97,10 @@ Die verschiedenen Papierquadrate auf Fotokarton (50 × 70 cm) zu einer Collage a
 - die Prickelnadel: Werkzeug zum Lochen von Papier [[oot 30–31]]
 - das Locheisen: Werkzeug zum Lochen von Papier [[oot 30–31]]
 - die Lochzange: Werkzeug zum Lochen von Papier [[oot 30–31]]
+
+## Ziele und Vorgaben
+### Papier und Karton erkunden (Technik und Design, Österreich)
+Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe.
+- **1. Schulstufe – Papier erkunden:** „Die Welt ist voller Papier – Papiervielfalt“, „Vom Baum zum Papier – einfache Experimente mit Papier“. Literaturhinweis: Forscherheft Papier (www.papiermachtschule.at). [[oot 16]] Bewertungskriterien: „einfache Faltarbeit (Werkstoff Papier)“, „Schneiden, kleben“. [[oot 38]]
+- **2. Schulstufe – Papier erkunden:** z.B. Welche Papiersorten gibt es? Papier falten, knüllen, reißen und beobachten, einfache Experimente mit Papier. Bewertungskriterien: „Werkstoff Papier erkunden“, „reißen, schneiden, kleben, drucken“. [[oot 18, 40]]
+- **3. Schulstufe – Karton materialgerecht verarbeiten:** z.B. Verschiedene Fertigungstechniken wie schneiden, kleben, falten und kaschieren kennenlernen. Bewertungskriterien: „Werkstoff Karton erkunden“, „Kleben, falten, kaschieren, …“. [[oot 20, 42]]

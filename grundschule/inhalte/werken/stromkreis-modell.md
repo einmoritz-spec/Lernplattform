@@ -48,8 +48,6 @@ Kabel bestehen deshalb aus einem **Kupferdraht** (Leiter) mit einer **Kunststoff
 - **Reihenschaltung:** Lämpchen hintereinander – sie leuchten schwächer als eines allein [[leizl 1]]; dreht man eins heraus, gehen alle aus. [[leirp 1]]
 - **Parallelschaltung:** Lämpchen nebeneinander – an jedem liegt die gleiche, volle Spannung. [[leirp 1]]
 
-Der Lehrplan 2026 nennt beide Schaltungen zum Erproben (fakultativ). [[lpwe26 18]]
-
 ### Sicherheit
 - Strom aus der **Steckdose** darf nicht für Experimente genutzt werden [[bfstrom 2]] – bereits 230 Volt Wechselspannung können tödlich sein. [[suvast 1]]
 - Batterie **nicht kurzschließen** (Pole direkt verbinden): Sie wird heiß und kann auslaufen.
@@ -57,7 +55,7 @@ Der Lehrplan 2026 nennt beide Schaltungen zum Erproben (fakultativ). [[lpwe26 18
 - Abstand zu Oberleitungen der Bahn und zu Hochspannungsleitungen (Drachen steigen lassen nur auf freien Wiesen).
 
 ### Strom im Werkstück
-Mit dem Stromkreis werden Werkstücke lebendig (Lehrplan 2010): Beleuchtung in einer Puppenstube, Gespensterburg oder Schatztruhe, Laterne, Frage-Antwort-Spiel mit Signallampe, **Heißer Draht** (Geschicklichkeitsspiel), Motor an Seilwinde oder Kran. [[lpwe10 26]]
+Mit dem Stromkreis werden Werkstücke lebendig: Beleuchtung in einer Puppenstube, Gespensterburg oder Schatztruhe, Laterne, Frage-Antwort-Spiel mit Signallampe, **Heißer Draht** (Geschicklichkeitsspiel), Motor an Seilwinde oder Kran. [[lpwe10 26]]
 
 ## Bilder
 ![Schaltzeichen](werken/schaltzeichen.svg)

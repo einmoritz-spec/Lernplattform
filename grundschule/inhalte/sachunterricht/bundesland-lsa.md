@@ -49,8 +49,6 @@ Sachsen-Anhalt gibt es seit **1990** wieder. Zu DDR-Zeiten war es ab 1952 in die
 
 **Ottonen:** **Otto I.** ließ sich 962 zum Kaiser krönen und gründete 968 das Erzbistum Magdeburg. Nach seinem Tod 973 wurde er im Magdeburger Dom beigesetzt. [[lsagesch 1]]
 
-> Der Lehrplan Sachsen-Anhalt nennt ausdrücklich Landkreise, Kreisstädte, Magdeburg, Harz, Nationalpark Harz und Biosphärenreservat Mittelelbe. [[lpslsa26 24]]
-
 ## Bilder
 ![Sachsen-Anhalt mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-lsa.svg)
 

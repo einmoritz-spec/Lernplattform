@@ -10,14 +10,6 @@ laender: th
 schlagworte: Nähen, Sticken, Nadel, Faden, einfädeln, Einfädler, Endknoten, Vorstich, Steppstich, Überwendlichstich, Langettenstich, Kreuzstich, Knopf, Applikation, Stecknadel, Heften, Schnittmuster, Schablone, Filz, Aida, Stramin, Vernähen
 ---
 ## Sachinfo
-### Nähen und Sticken im Fach Technik und Design (Österreich)
-Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe.
-- **2. Schulstufe:** mit jeweils geeigneten Materialien u. a. handnähen. Unterschiedliche Verfahren unter Anleitung anwenden z.B. … Umgang mit Nadel und Faden, … Hantieren mit der Schere auf Papier und Stoff. [[oot 18, 19]]
-- **3. Schulstufe:** u. a. sticken/nähen; Zierstiche u. Nutzstiche anwenden, Stoffteile miteinander verbinden (nähen). [[oot 20, 21]]
-- **4. Schulstufe – Textile Flächen verarbeiten:** Stoffe durch Bedrucken oder Färben gestalten (Schablonendruck, Batik, Stempeldruck, …). Stoffe durch Sticken verändern u. gestalten. Hand- u. Nähmaschinennähte unterscheiden. Körper entwickeln (individuelle Schnittform für Flächen, Hüllen, ...). Mit jeweils geeigneten Materialien u. a. applizieren, bügeln, nähen mit der Nähmaschine, sticken. [[oot 22]]
-
-Beispielhafte Bewertungskriterien: „Textile Flächen verarbeiten – sticken, nähen, färben, ...“ (3. Schulstufe) sowie „Applizieren, sticken, nähen (auch) mit der Nähmaschine“ und „Färben, bedrucken, „Körper“ entwickeln (Schnittmuster)“ (4. Schulstufe). [[oot 42, 44]]
-
 ### Ausstattung [[oot 47]]
 Basispaket für 4 Unterrichtsjahre (Werkraum – Reinbereich): Nähnadeln, Sticknadeln und Stopfnadeln in verschiedenen Stärken (je 5 je Schüler/in), 4 Packungen Stecknadeln mit Glaskopf, 10 Scheren für Stoff (dazu optional ein Aufbewahrungsblock), 1 Schere für Stoff und Papier je Schüler/in, 4 Zickzackscheren, 2 Nähmaschinen, 2 Dampfbügeleisen und Bügelbrett. [[oot 48]]
 
@@ -27,7 +19,7 @@ Basispaket für 4 Unterrichtsjahre (Werkraum – Reinbereich): Nähnadeln, Stick
 3. Einen **Endknoten** machen. [[lpwe26 13]]
 
 ### Die Stiche
-Der Lehrplan 2026 nennt für das Verbinden durch Nähen einen einfachen Handstich (**Vorstich**, **Überwendlichstich**, **Steppstich** und/oder **Langettenstich**), fakultativ einfache Stickstiche und das Annähen eines Knopfes. [[lpwe26 13]]
+Zum Verbinden durch Nähen eignet sich ein einfacher Handstich: **Vorstich**, **Überwendlichstich**, **Steppstich** oder **Langettenstich**. Dazu kommen einfache Stickstiche und das Annähen eines Knopfes. [[lpwe26 13]]
 
 ### Fadenende sichern
 Fadenanfang und -ende werden sachgemäß **vernäht** bzw. verstochen. [[lpwe26 13]]
@@ -71,3 +63,12 @@ Fadenanfang und -ende werden sachgemäß **vernäht** bzw. verstochen. [[lpwe26 
 - applizieren: Verfahren der 4. Schulstufe, neben bügeln, nähen mit der Nähmaschine und sticken [[oot 22]]
 - die Nähmaschine: zum Nähen; Hand- und Nähmaschinennähte werden unterschieden [[oot 22]]
 - das Schnittmuster: individuelle Schnittform für Flächen und Hüllen [[oot 44]]
+
+## Ziele und Vorgaben
+### Nähen und Sticken im Fach Technik und Design (Österreich)
+Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe.
+- **2. Schulstufe:** mit jeweils geeigneten Materialien u. a. handnähen. Unterschiedliche Verfahren unter Anleitung anwenden z.B. … Umgang mit Nadel und Faden, … Hantieren mit der Schere auf Papier und Stoff. [[oot 18, 19]]
+- **3. Schulstufe:** u. a. sticken/nähen; Zierstiche u. Nutzstiche anwenden, Stoffteile miteinander verbinden (nähen). [[oot 20, 21]]
+- **4. Schulstufe – Textile Flächen verarbeiten:** Stoffe durch Bedrucken oder Färben gestalten (Schablonendruck, Batik, Stempeldruck, …). Stoffe durch Sticken verändern u. gestalten. Hand- u. Nähmaschinennähte unterscheiden. Körper entwickeln (individuelle Schnittform für Flächen, Hüllen, ...). Mit jeweils geeigneten Materialien u. a. applizieren, bügeln, nähen mit der Nähmaschine, sticken. [[oot 22]]
+
+Beispielhafte Bewertungskriterien: „Textile Flächen verarbeiten – sticken, nähen, färben, ...“ (3. Schulstufe) sowie „Applizieren, sticken, nähen (auch) mit der Nähmaschine“ und „Färben, bedrucken, „Körper“ entwickeln (Schnittmuster)“ (4. Schulstufe). [[oot 42, 44]]

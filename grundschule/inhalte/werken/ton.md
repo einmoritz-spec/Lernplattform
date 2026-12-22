@@ -132,12 +132,6 @@ Die Schmelztemperaturen für den Glattbrand müssen den Angaben auf der Glasurve
 
 Nach dem Glattbrand können die fertig glasierten Teile dem Ofen entnommen werden und bedürfen normalerweise keiner weiteren Nacharbeit. Die Glasur kann jedoch Lücken enthalten, die durch Aufbringen neuer Glasurmasse und nochmaliges Brennen geschlossen werden können. Aufliegende „Tränen“ oder „Glasurtropfen“ können durch Schleifen auf einer langsam laufenden Schleifscheibe unter Zusatz von Wasser glattgeschliffen werden und müssen danach noch einmal gebrannt werden. Sollte ein Teil an einem Nachbarstück oder am Boden festgeschmolzen sein, muss die Trennung mechanisch erfolgen, wobei zumeist die Stücke zu Bruch gehen. Die entstehenden Kanten können **messerscharf** sein und erfordern allergrößte Vorsicht. Das Tragen von **schnittfesten Handschuhen** ist dringend auch beim abschließenden Entschärfen der scharfen Kanten auf der Schleifscheibe zu empfehlen. [[dgk 20]]
 
-### Ton im Fach Technik und Design (Österreich) [[oot 18, 20, 40, 42]]
-Die Handreichung aus Oberösterreich ist für das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule) geschrieben; „Schulstufe“ entspricht der Klassenstufe.
-- **2. Schulstufe, Keramische Massen erkunden:** die Rohware Ton durch Betrachten und Fühlen erkunden, Plattentechnik und Daumenschalentechnik anwenden.
-- **3. Schulstufe, Keramische Massen materialgerecht verarbeiten:** z.B. gestalten und formen von Ton.
-- **Beispielhafte Bewertungskriterien:** 2. Schulstufe „Keramische Massen erkunden“ und „Plattentechnik, Daumenschalentechnik“; 3. Schulstufe „Keramische Massen verarbeiten“.
-
 ## Typische Fehler
 ### Aus dem Handbuch
 - Den Ton in einem großen Schritt aufweiten: Dies sollte in vielen kleinen Schritten geschehen, da bei größeren Umformungsgraden und mit zunehmender Verformung der Werkstoff rissig wird. [[dgk 11]]
@@ -219,3 +213,10 @@ Die Handreichung aus Oberösterreich ist für das österreichische Pflichtfach *
 - DGUV Information 213-041 „Keramik – Ein Handbuch für Lehrkräfte“ ([PDF bei publikationen.dguv.de](https://publikationen.dguv.de/widgets/pdf/download/article/1398))
 - [kidsnet.at – Ton](https://www.kidsnet.at/Sachunterricht/ton.htm): kindgerechte Informationen zum Werkmaterial Ton
 - Kinder in Bewegung gGmbH: [Ideenheft „Alles was rollt“ (PDF, dji.de)](https://www.dji.de/fileadmin/user_upload/bibs/384_9854_alles_was_rollt.pdf)
+
+## Ziele und Vorgaben
+### Ton im Fach Technik und Design (Österreich) [[oot 18, 20, 40, 42]]
+Die Handreichung aus Oberösterreich ist für das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule) geschrieben; „Schulstufe“ entspricht der Klassenstufe.
+- **2. Schulstufe, Keramische Massen erkunden:** die Rohware Ton durch Betrachten und Fühlen erkunden, Plattentechnik und Daumenschalentechnik anwenden.
+- **3. Schulstufe, Keramische Massen materialgerecht verarbeiten:** z.B. gestalten und formen von Ton.
+- **Beispielhafte Bewertungskriterien:** 2. Schulstufe „Keramische Massen erkunden“ und „Plattentechnik, Daumenschalentechnik“; 3. Schulstufe „Keramische Massen verarbeiten“.

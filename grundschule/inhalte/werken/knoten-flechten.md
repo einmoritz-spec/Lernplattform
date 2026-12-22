@@ -10,12 +10,6 @@ laender: th
 schlagworte: Knoten, Überhandknoten, Schuhbindeknoten, Schleife, Kordel, drehen, Flechten, Dreier-Zopf, Fadenlegen, Freundschaftsband, Schlüsselanhänger, Wolle, Feinmotorik
 ---
 ## Sachinfo
-### Knoten, Schnur drehen, wickeln, flechten (Technik und Design, Österreich)
-Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe.
-- **1. Schulstufe:** Mit jeweils geeigneten Materialien u. a. knoten, Schnur drehen, wickeln. Beispielhafte Bewertungskriterien: „eine Schnur drehen“, „wickeln, einen Knoten binden“. [[oot 16, 38]]
-- **2. Schulstufe:** u. a. flechten, Masche bilden, weben; Bewertungskriterium „weben, flechten“. Unterschiedliche Verfahren unter Anleitung anwenden z.B. Fingerstricken, stricken mit der Strickgabel, häkeln: Fingerhäkeln oder mit der Häkelnadel, Umgang mit Nadel und Faden, Luftmaschen … [[oot 18, 19, 40]]
-- **3. Schulstufe:** z. B. Filzen, Knüpfen u. Flechten, Maschen bilden mit: Strickliesel, Strickbrett, Stricknadel, Häkelnadel. [[oot 21]]
-
 ### Lernaufgabe „Wassergeist trifft Feuerball“ [[oot 28]]
 Anwendungsbereich: Spiele; Fächerbindung: Bewegung und Sport. Entwickeln: Fasern und Fäden erkunden (Wolle zerlegen, trieseln), Kleinmotorik kontrollieren und steuern, mit den jeweils geeigneten Materialien: messen und über Körpermaße vergleichen, schneiden, knoten, Schnur drehen, Fingerstricken … Herstellen: eigene Werkstücke erarbeiten; Materialien verarbeiten, nachhaltig einsetzen und richtig entsorgen.
 
@@ -33,21 +27,18 @@ Anwendungsbereich: Spiele; Fächerbindung: Bewegung und Sport. Entwickeln: Faser
 Reflektieren: eigene Arbeiten präsentieren; Erprobung im Sportunterricht; darüber sprechen, welche anderen Textilien außer dem Ball im Sportunterricht eine Rolle spielen: Schwungtuch, Seile, Netze, Bänder, Tücher, Matten, Trampolin.
 
 ### Knoten
-- **Überhandknoten (einfacher Knoten):** Der Lehrplan 2010 nennt ihn zum Anbinden oder Festknoten und – mit zwei Fäden – zur Fadenverlängerung [[lpwe10 14]]; im Lehrplan 2026 gehört der Endknoten zum Vorbereiten des Fadens beim Nähen. [[lpwe26 13]]
+- **Überhandknoten (einfacher Knoten):** Er dient zum Anbinden oder Festknoten und – mit zwei Fäden – zur Fadenverlängerung [[lpwe10 14]]; der Endknoten gehört zum Vorbereiten des Fadens beim Nähen. [[lpwe26 13]]
 - **Schuhbindeknoten:** erst ein einfacher Knoten, dann eine **Schlaufe** mit einem Ende legen, das andere Ende herumführen und als zweite Schlaufe durch die Öffnung ziehen; beide Schlaufen fest ziehen. Er hält und lässt sich am Ende leicht wieder lösen; als Schmuck heißt er **Schleife**.
 
 ### Kordel drehen
-Das **Drehen einer Kordel** gehört im Lehrplan 2026 zu den verbindlichen Fertigungsverfahren: [[lpwe26 13]]
+So wird eine **Kordel** gedreht:
 1. Einen Faden (oder mehrere) etwa dreimal so lang wie die gewünschte Kordel abschneiden und die Enden verknoten.
 2. Ein Kind hält ein Ende fest (oder es wird an einen Haken gehängt), das andere Kind steckt einen Bleistift in die Schlaufe und **dreht** in eine Richtung, bis der Faden sich zu kringeln beginnt.
 3. Faden gespannt halten, in der **Mitte** fassen und beide Enden zusammenführen.
 4. Mitte loslassen: Der Faden dreht sich **von selbst** zu einer Kordel. Enden verknoten.
 
-### Dreier-Zopf flechten
-Das **Flechten eines Dreier-Zopfes** ist im Lehrplan 2026 fakultativ. [[lpwe26 13]]
-
 ### Fadenlegen
-Der Lehrplan 2026 nennt (fakultativ) das Schneiden, Legen und Kleben von Fäden beim freien oder flächenfüllenden Fadenlegen: [[lpwe26 13]]
+Beim Fadenlegen werden Fäden geschnitten, gelegt und geklebt: [[lpwe26 13]]
 - **freies Fadenlegen:** Umrisse von Figuren oder grafischen Formen (Spirale, Welle) mit einem Faden nachlegen.
 - **flächenfüllendes (gebundenes) Fadenlegen:** eine Fläche Reihe an Reihe oder spiralförmig mit Fäden füllen – es entstehen Bilder.
 Auf festem Karton mit Bastelkleber arbeiten; Fäden nicht spannen, sondern auflegen.
@@ -88,3 +79,10 @@ Auf festem Karton mit Bastelkleber arbeiten; Fäden nicht spannen, sondern aufle
 - trieseln: Schnüre oder Garne aufdrehen [[oot 11]]
 - zwirnen: Verfahren der Lernaufgabe „Wassergeist trifft Feuerball“ [[oot 28]]
 - das Fingerstricken: Verfahren der 2. Schulstufe; in der Lernaufgabe wird mit den Fingern gestrickt [[oot 18, 19, 40]]
+
+## Ziele und Vorgaben
+### Knoten, Schnur drehen, wickeln, flechten (Technik und Design, Österreich)
+Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe.
+- **1. Schulstufe:** Mit jeweils geeigneten Materialien u. a. knoten, Schnur drehen, wickeln. Beispielhafte Bewertungskriterien: „eine Schnur drehen“, „wickeln, einen Knoten binden“. [[oot 16, 38]]
+- **2. Schulstufe:** u. a. flechten, Masche bilden, weben; Bewertungskriterium „weben, flechten“. Unterschiedliche Verfahren unter Anleitung anwenden z.B. Fingerstricken, stricken mit der Strickgabel, häkeln: Fingerhäkeln oder mit der Häkelnadel, Umgang mit Nadel und Faden, Luftmaschen … [[oot 18, 19, 40]]
+- **3. Schulstufe:** z. B. Filzen, Knüpfen u. Flechten, Maschen bilden mit: Strickliesel, Strickbrett, Stricknadel, Häkelnadel. [[oot 21]]

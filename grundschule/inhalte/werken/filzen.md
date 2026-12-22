@@ -10,12 +10,6 @@ laender: th
 schlagworte: Filzen, Nassfilzen, Trockenfilzen, Filznadel, Wolle, Märchenwolle, Kammzug, Schuppen, Seife, warmes Wasser, Walken, Filzkugel, Filzbild, Noppenfolie, schrumpfen
 ---
 ## Sachinfo
-### Filzen im Fach Technik und Design (Österreich)
-Die Handreichung aus Oberösterreich ist für das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule) geschrieben; „Schulstufe“ entspricht der Klassenstufe.
-- **1. Schulstufe, Fäden und Fasern erkunden:** Unterschiede zwischen Materialien durch Betrachten und Fühlen erkennen und erkunden z.B. Wie fühlt sich Wolle an? Wie sieht sie aus? Wie riecht sie? Wie entsteht aus Wolle ein Faden? Literaturhinweis: Schulbuch „Filzen – neue Ideen für das textile Gestalten“, Geschichte „Vom Schaf, das seine Wolle verlor“. [[oot 16]]
-- **2. Schulstufe, Fäden erkunden:** Materialien durch Betrachten und Fühlen erkunden z.B. Vom Schaf zur Wolle. [[oot 18]]
-- **3. Schulstufe, Verfahren und Materialien für Werkstücke richtig auswählen und nachhaltig einsetzen:** Werkstücke gemeinsam planen. Grundfertigkeiten und Techniken müssen rezeptiv eingeübt werden, um diese in offenen Aufgabenstellungen selbständig anwenden und ausführen zu können. z. B. Filzen, Knüpfen u. Flechten, Maschen bilden … Wichtig: Werkstücke ausprobieren und didaktische Umsetzung überlegen. Vorgegebene Sicherheitsbestimmung einhalten. [[oot 21]]
-
 ### Lernaufgabe „Vom Schaf, das seine Wolle verlor“ – Filzen einer kleinen Decke [[oot 34]]
 Anwendungsbereich: Spiel / Gebrauchsgegenstände; Fächerbindung: Sachunterricht. Kompetenzbereiche: Fasern und Fäden erkunden (Entwickeln); Werkstücke gemeinsam erarbeiten, Materialien verarbeiten und nachhaltig einsetzen, Herstellen von einfachen Flächen durch Filzen (Herstellen); Eigene Arbeiten präsentieren, Fachsprache verwenden (Reflektieren).
 
@@ -76,3 +70,10 @@ Eine **Filznadel** hat abstehende **Widerhaken**. Die Kinder betrachten sie unte
 - die Filznadel: Nadel mit abstehenden Widerhaken [[isbfilz 1, 3, 4]]
 - der Widerhaken: abstehende Spitze der Filznadel; Unfallgefahr [[isbfilz 1, 3, 4]]
 - die Filzunterlage: Unterlage aus Schaumstoff beim Nadelfilzen [[oot 48]]
+
+## Ziele und Vorgaben
+### Filzen im Fach Technik und Design (Österreich)
+Die Handreichung aus Oberösterreich ist für das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule) geschrieben; „Schulstufe“ entspricht der Klassenstufe.
+- **1. Schulstufe, Fäden und Fasern erkunden:** Unterschiede zwischen Materialien durch Betrachten und Fühlen erkennen und erkunden z.B. Wie fühlt sich Wolle an? Wie sieht sie aus? Wie riecht sie? Wie entsteht aus Wolle ein Faden? Literaturhinweis: Schulbuch „Filzen – neue Ideen für das textile Gestalten“, Geschichte „Vom Schaf, das seine Wolle verlor“. [[oot 16]]
+- **2. Schulstufe, Fäden erkunden:** Materialien durch Betrachten und Fühlen erkunden z.B. Vom Schaf zur Wolle. [[oot 18]]
+- **3. Schulstufe, Verfahren und Materialien für Werkstücke richtig auswählen und nachhaltig einsetzen:** Werkstücke gemeinsam planen. Grundfertigkeiten und Techniken müssen rezeptiv eingeübt werden, um diese in offenen Aufgabenstellungen selbständig anwenden und ausführen zu können. z. B. Filzen, Knüpfen u. Flechten, Maschen bilden … Wichtig: Werkstücke ausprobieren und didaktische Umsetzung überlegen. Vorgegebene Sicherheitsbestimmung einhalten. [[oot 21]]

@@ -11,7 +11,7 @@ schlagworte: Buchbinden, Buchbinderei, Pappe beziehen, Bezugspapier, Einschlag, 
 ---
 ## Sachinfo
 ### Ein gebundenes Buch herstellen – didaktischer Wert [[upb 1]]
-Die Anleitung von Alina Koschitzki (Universität Potsdam, Grundschulpädagogik Sachunterricht) bezieht sich auf den Rahmenlehrplan Sachunterricht Berlin/Brandenburg (2015, Themenbereich „Rad – Was haben Menschen noch so alles erfunden?“) und den Perspektivrahmen Sachunterricht (GDSU 2013); die Unterrichtseinheit legt besonderen Fokus auf die technische Perspektive, vor allem den Bereich „Technik nutzen“. Beim Buchbinden erlernen die Schülerinnen und Schüler grundlegende Fertigkeiten im Umgang mit Werkzeugen und Materialien, um ein eigenes Buch herzustellen. Durch Tätigkeiten wie Falten, Schneiden, Nähen und Kleben trainieren sie ihre Feinmotorik sowie die Hand-Augen-Koordination. Dabei lernen sie den sachgerechten Umgang mit Werkzeugen wie Schere und Nähnadel sowie mit Materialien wie Pappe, Papier, Leim und Zwirngarn.
+Beim Buchbinden erlernen die Schülerinnen und Schüler grundlegende Fertigkeiten im Umgang mit Werkzeugen und Materialien, um ein eigenes Buch herzustellen. Durch Tätigkeiten wie Falten, Schneiden, Nähen und Kleben trainieren sie ihre Feinmotorik sowie die Hand-Augen-Koordination. Dabei lernen sie den sachgerechten Umgang mit Werkzeugen wie Schere und Nähnadel sowie mit Materialien wie Pappe, Papier, Leim und Zwirngarn.
 
 Die Schülerinnen und Schüler setzen sich mit verschiedenen Buchbindetechniken auseinander und vergleichen traditionelle mit modernen Fertigungsmethoden. Im Bereich „Technik bewerten“ reflektieren die Schülerinnen und Schüler die Vor- und Nachteile handgefertigter Bücher im Vergleich zu digitalen Medien wie z.B. eBook-Readern. Das Binden eines Buches ist sowohl eine technische als auch eine kreative Herausforderung. Die Schülerinnen und Schüler erleben, wie aus Geduld und Präzision ein funktionales Produkt entsteht, was ihr Selbstbewusstsein stärkt und ihre Umsetzungsideen fördert.
 
@@ -95,7 +95,7 @@ Für das Lesezeichen wird die Wolle, je nach Stärke, mehrlagig übereinandergel
 Das selbst gebundene Buch ist nun fertig und kann für den jeweiligen Zweck genutzt werden. Die Fotos aller Arbeitsschritte (Abb. 1–69) stehen in der Anleitung.
 
 ### Pappe beziehen
-Beim **Beziehen** wird eine Pappe mit Papier (z. B. Kleisterpapier) überzogen; der Lehrplan 2026 nennt fakultativ für Klassenstufe 4, die Arbeitsschritte zum Beziehen von Pappe sachgerecht auszuführen. [[lpwe26 11]] In der Buchbinde-Anleitung wird das Dekorpapier mit einem Rand von ca. 2 cm für den Umschlag zugeschnitten, die Eckenlinien etwa im 45°-Winkel mit ca. 3 mm Abstand zur Ecke; das Papier wird eingeleimt, von innen nach außen glattgestrichen, und die Randstreifen werden umgeschlagen. [[upb 8]] Die Laufrichtung muss bei Büchern parallel zum Buchrücken liegen, sonst wird der Buchblock durch die Leimfeuchte wellig. [[guvpap 5]] Weitere Grundregeln:
+Beim **Beziehen** wird eine Pappe mit Papier (z. B. Kleisterpapier) überzogen. In der Buchbinde-Anleitung wird das Dekorpapier mit einem Rand von ca. 2 cm für den Umschlag zugeschnitten, die Eckenlinien etwa im 45°-Winkel mit ca. 3 mm Abstand zur Ecke; das Papier wird eingeleimt, von innen nach außen glattgestrichen, und die Randstreifen werden umgeschlagen. [[upb 8]] Die Laufrichtung muss bei Büchern parallel zum Buchrücken liegen, sonst wird der Buchblock durch die Leimfeuchte wellig. [[guvpap 5]] Weitere Grundregeln:
 - Das Bezugspapier ist an allen Seiten etwa **1,5–2 cm größer** als die Pappe (**Einschlag**).
 - **Laufrichtung** von Pappe und Papier gleich (parallel zum späteren Rücken), sonst wölbt sich die Pappe.
 - Das **Papier** (nicht die Pappe) wird gleichmäßig mit Kleister oder verdünntem Weißleim eingestrichen.
@@ -104,13 +104,13 @@ Beim **Beziehen** wird eine Pappe mit Papier (z. B. Kleisterpapier) überzogen; 
 - Innenseite mit einem **Spiegelpapier** gegenkaschieren, damit sich die Pappe nicht verzieht; unter Gewicht trocknen.
 
 ### Gelenkverbindung mit Buchbinderleinen
-Der Lehrplan 2026 nennt fakultativ für Klassenstufe 4, eine **Gelenkverbindung mittels Buchbinderleinen** sachgerecht herzustellen. [[lpwe26 11]] In der Buchbinde-Anleitung werden Buchrücken und beide Buchdeckel mit etwa 3–5 mm Abstand zueinander auf das Leinen gelegt. [[upb 6]] Zwischen den Pappen bleibt ein Abstand (**Gelenk**, mindestens zwei- bis dreimal die Pappenstärke bzw. die Rückenbreite), damit sich die Mappe schließen lässt. Das Leinen wird mit Weißleim eingestrichen, die Pappen werden aufgelegt, das Leinen wird umgeschlagen und innen mit einem zweiten Streifen abgedeckt.
+Eine **Gelenkverbindung** lässt sich mit Buchbinderleinen herstellen. [[lpwe26 11]] In der Buchbinde-Anleitung werden Buchrücken und beide Buchdeckel mit etwa 3–5 mm Abstand zueinander auf das Leinen gelegt. [[upb 6]] Zwischen den Pappen bleibt ein Abstand (**Gelenk**, mindestens zwei- bis dreimal die Pappenstärke bzw. die Rückenbreite), damit sich die Mappe schließen lässt. Das Leinen wird mit Weißleim eingestrichen, die Pappen werden aufgelegt, das Leinen wird umgeschlagen und innen mit einem zweiten Streifen abgedeckt.
 
 ### Leinenecken
-**Leinenecken** sachgerecht kleben nennt der Lehrplan 2026 fakultativ für Klassenstufe 4. [[lpwe26 11]] Ein Leinenquadrat wird diagonal aufgeklebt, die Spitze abgeschnitten und die Seiten werden wie beim Beziehen eingeschlagen. Danach wird das Bezugspapier so zugeschnitten, dass es die Ecken etwas überlappt.
+Für **Leinenecken** wird ein Leinenquadrat diagonal aufgeklebt, die Spitze abgeschnitten und die Seiten werden wie beim Beziehen eingeschlagen. Danach wird das Bezugspapier so zugeschnitten, dass es die Ecken etwas überlappt.
 
 ### Werkzeuge
-Der Lehrplan 2026 nennt als Werkzeuge Stahlmaßstab, Falzbein, Schere und Handhebelschere [[lpwe26 10]]; die Werkzeuge der Buchbinde-Anleitung stehen oben in der Tabelle.
+Werkzeuge der Papierverarbeitung sind Stahlmaßstab, Falzbein, Schere und Handhebelschere [[lpwe26 10]]; die Werkzeuge der Buchbinde-Anleitung stehen oben in der Tabelle.
 
 ## Bilder
 ![Mappe mit Leinengelenk und Leinenecken](werken/buchbinden.svg)
@@ -162,3 +162,7 @@ Der Lehrplan 2026 nennt als Werkzeuge Stahlmaßstab, Falzbein, Schere und Handhe
 - die Gelenkverbindung: Verbindung von Buchrücken und Buchdeckeln mit Buchbinderleinen [[lpwe26 11]]
 - das Gelenk: Abstand zwischen den Pappen, damit sich die Mappe schließen lässt [[ohne Beleg]]
 - die Leinenecken: Ein Leinenquadrat wird diagonal aufgeklebt, die Spitze abgeschnitten und die Seiten werden eingeschlagen [[ohne Beleg]]
+
+## Ziele und Vorgaben
+### Bezug der Anleitung [[upb 1]]
+Die Anleitung von Alina Koschitzki (Universität Potsdam, Grundschulpädagogik Sachunterricht) bezieht sich auf den Rahmenlehrplan Sachunterricht Berlin/Brandenburg (2015, Themenbereich „Rad – Was haben Menschen noch so alles erfunden?“) und den Perspektivrahmen Sachunterricht (GDSU 2013); die Unterrichtseinheit legt besonderen Fokus auf die technische Perspektive, vor allem den Bereich „Technik nutzen“.

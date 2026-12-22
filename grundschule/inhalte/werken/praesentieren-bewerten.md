@@ -56,7 +56,7 @@ Die Handreichung bietet je Schulstufe eine Klassenliste („Name der Schülerin/
 Die Kinder **präsentieren** ihre Werkergebnisse, betrachten sie **vergleichend** und wertschätzen kreative Ausdrucksformen. [[lpwe26 11]]
 
 ### Kriterien
-Der Lehrplan 2026 unterscheidet zwei Arten von Kriterien: [[lpwe26 21–22]]
+Es gibt zwei Arten von Kriterien: [[lpwe26 21–22]]
 
 | Prozessbezogen (Wie wurde gearbeitet?) | Produktbezogen (Wie ist das Ergebnis?) |
 |---|---|

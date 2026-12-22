@@ -10,15 +10,6 @@ laender: th
 schlagworte: Faser, Faden, Garn, Wolle, Schaf, Schur, Kardieren, Spinnen, Baumwolle, Kapsel, Entkörnen, Kunstfaser, Polyester, Gewebe, Gestrick, Filz, Vliesstoff, Kette, Schuss, Reißprobe, Lupe
 ---
 ## Sachinfo
-### Fäden und Fasern erkunden (Technik und Design, Österreich)
-Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe. [[oot 16]]
-- **1. Schulstufe – Fäden und Fasern erkunden:** Unterschiede zwischen Materialien durch Betrachten und Fühlen erkennen und erkunden z.B. Wie fühlt sich Wolle an? Wie sieht sie aus? Wie riecht sie? Wie entsteht aus Wolle ein Faden? Literaturhinweis: Schulbuch „Filzen – neue Ideen für das textile Gestalten“, Geschichte „vom Schaf das seine Wolle verlor“. [[oot 16]]
-- **2. Schulstufe – Fäden erkunden:** Materialien durch Betrachten und Fühlen erkunden z.B. Vom Schaf zur Wolle. **Textile Flächen erkunden:** z.B. gewebte, gestrickte Flächen. Stoffe aus Wolle, Baumwolle, Seide … erkunden. [[oot 18]]
-- **3. Schulstufe – Fäden materialgerecht verarbeiten:** Materialien werkstoffgerecht nach Anleitung be- und verarbeiten z. B. Grundlegendes über die Gewinnung und Verarbeitung textiler Rohstoffe tierischer und pflanzlicher Herkunft erarbeiten (Schafwolle, Baumwolle, Seide). Außerdem: textile Flächen materialgerecht verarbeiten; Tätigkeiten u. a. färben, Maschen bilden, reservieren, sticken/nähen. [[oot 20]]
-- **4. Schulstufe – Fäden verarbeiten:** verschiedene Materialien mit Hilfe werkstoffgerecht be- und verarbeiten. **Textile Flächen verarbeiten:** Stoffe durch Bedrucken oder Färben gestalten (Schablonendruck, Batik, Stempeldruck, …), Stoffe durch Sticken verändern u. gestalten, mit verschiedenen Materialien weben, Hand- u. Nähmaschinennähte unterscheiden, Körper entwickeln (individuelle Schnittform für Flächen, Hüllen, …). [[oot 22]]
-
-Als beispielhafte Bewertungskriterien nennt die Handreichung „Fäden und Fasern erkennen (Wolle, …)“ (1. und 2. Schulstufe) und „gewebte, gestrickte Flächen erkennen“ (2. Schulstufe) [[oot 38, 40]].
-
 ### Trieseln [[oot 11]]
 In der Jahresplanung (Thema „gestalten mit Fasern, Fäden und Bändern – Fadenbild“, 1. Klasse) heißt das Verfahren **trieseln** (- aufdrehen von Schnüren, Garnen,…).
 
@@ -72,3 +63,13 @@ Ein grobes, leinenbindiges Gewebe kann man ausfransen, Fäden herausziehen und n
 - das Gestrick: Fläche aus Maschen, dehnbar [[ohne Beleg]]
 - der Filz: durch Feuchtigkeit, Wärme und Reibung verbundene Tierfasern, meist Schafwolle [[lwlfilz 1]]
 - der Vliesstoff: Fasern ohne Fäden verbunden [[ohne Beleg]]
+
+## Ziele und Vorgaben
+### Fäden und Fasern erkunden (Technik und Design, Österreich)
+Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe. [[oot 16]]
+- **1. Schulstufe – Fäden und Fasern erkunden:** Unterschiede zwischen Materialien durch Betrachten und Fühlen erkennen und erkunden z.B. Wie fühlt sich Wolle an? Wie sieht sie aus? Wie riecht sie? Wie entsteht aus Wolle ein Faden? Literaturhinweis: Schulbuch „Filzen – neue Ideen für das textile Gestalten“, Geschichte „vom Schaf das seine Wolle verlor“. [[oot 16]]
+- **2. Schulstufe – Fäden erkunden:** Materialien durch Betrachten und Fühlen erkunden z.B. Vom Schaf zur Wolle. **Textile Flächen erkunden:** z.B. gewebte, gestrickte Flächen. Stoffe aus Wolle, Baumwolle, Seide … erkunden. [[oot 18]]
+- **3. Schulstufe – Fäden materialgerecht verarbeiten:** Materialien werkstoffgerecht nach Anleitung be- und verarbeiten z. B. Grundlegendes über die Gewinnung und Verarbeitung textiler Rohstoffe tierischer und pflanzlicher Herkunft erarbeiten (Schafwolle, Baumwolle, Seide). Außerdem: textile Flächen materialgerecht verarbeiten; Tätigkeiten u. a. färben, Maschen bilden, reservieren, sticken/nähen. [[oot 20]]
+- **4. Schulstufe – Fäden verarbeiten:** verschiedene Materialien mit Hilfe werkstoffgerecht be- und verarbeiten. **Textile Flächen verarbeiten:** Stoffe durch Bedrucken oder Färben gestalten (Schablonendruck, Batik, Stempeldruck, …), Stoffe durch Sticken verändern u. gestalten, mit verschiedenen Materialien weben, Hand- u. Nähmaschinennähte unterscheiden, Körper entwickeln (individuelle Schnittform für Flächen, Hüllen, …). [[oot 22]]
+
+Als beispielhafte Bewertungskriterien nennt die Handreichung „Fäden und Fasern erkennen (Wolle, …)“ (1. und 2. Schulstufe) und „gewebte, gestrickte Flächen erkennen“ (2. Schulstufe) [[oot 38, 40]].

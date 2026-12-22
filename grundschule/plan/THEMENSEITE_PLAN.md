@@ -8,7 +8,7 @@ Moritz hat aus drei Mockups Variante A gewählt: **Reiter nach Planungsschritt**
 | Sachanalyse | Sachinfo, Steckbriefe, Pflanzenlexikon, Typische Fehler, Wortschatz, Bilder |
 | Unterricht | Ausprobieren, Unterrichtsideen, Versuche, Exkursion, Rezepte, Spiele und Methoden, Differenzierung |
 | Aufgaben & Material | Aufgaben, Aus Zeitschriften, Bücher und Medien |
-| Einordnung | Lehrplan (nach Ländern nebeneinander), Perspektivrahmen, Bildungsstandards, Quellen (APA, mit „Kopieren“) |
+| Einordnung | Lehrplan (nach Ländern nebeneinander), Perspektivrahmen, Bildungsstandards, Ziele und Vorgaben, Quellen (APA, mit „Kopieren“) |
 
 - Definiert in `THEMA_REITER` (js/app.js). Neue Abschnittsarten dort einem Reiter zuordnen.
 - Leere Reiter erscheinen nicht. Die Seitenleiste zeigt nur die Abschnitte des gewählten Reiters.

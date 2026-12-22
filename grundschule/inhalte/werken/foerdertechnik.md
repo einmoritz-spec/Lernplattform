@@ -11,7 +11,7 @@ schlagworte: Fördertechnik, Fördermittel, Kran, Turmdrehkran, Ausleger, Gegeng
 ---
 ## Sachinfo
 ### Fördermittel
-**Fördermittel** heben, senken und schwenken Lasten oder transportieren Personen und Güter in einem begrenzten Bereich. [[lpwe10 22]] Als Modelle nennt der Lehrplan 2010 Seilwinde, Bauaufzug, Kran und Seilbahn. [[lpwe10 23]]
+**Fördermittel** heben, senken und schwenken Lasten oder transportieren Personen und Güter in einem begrenzten Bereich. [[lpwe10 22]] Modelle sind z. B. Seilwinde, Bauaufzug, Kran und Seilbahn. [[lpwe10 23]]
 
 Kinder kennen auch Aufzug, Förderband, Rolltreppe und Gabelstapler. [[ohne Beleg]]
 

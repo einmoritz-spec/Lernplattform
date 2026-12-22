@@ -35,7 +35,7 @@ Viele Faltarbeiten beginnen mit einfachen Grundformen: **Buchfaltung** (halbiert
 Das Falzbein stammt aus **Druckerei und Buchbinderei**. Zum Falzen legt man die Kanten genau aufeinander, setzt das Falzbein **flach** an und streicht mehrmals kräftig über die Faltlinie. Im Namen steckt „Gebein“, also Knochen. [[frfalz 1]]
 
 ### Origami
-**Origami** ist die japanische Kunst des Papierfaltens. Man braucht nur ein quadratisches Blatt und keine Hilfsmittel, alles entsteht durch Falten. [[sporig 1]] Im Lehrplan 2026 ist sie ein Beispiel für historische und interkulturelle Anknüpfung. [[lpwe26 10]]
+**Origami** ist die japanische Kunst des Papierfaltens. Man braucht nur ein quadratisches Blatt und keine Hilfsmittel, alles entsteht durch Falten. [[sporig 1]]
 
  Faltarbeiten fördern Genauigkeit, Raumvorstellung und die Mathematik (Symmetrie, Flächen halbieren). [[ohne Beleg]]
 

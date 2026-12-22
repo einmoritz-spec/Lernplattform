@@ -71,12 +71,6 @@ Vom **Verwendungszweck** ausgehend wählen die Kinder geeignetes Material aus un
 ### Die Orientierungshilfen
 In der Schuleingangsphase nutzen die Kinder Orientierungshilfen (**Original**, **Methodische Reihe** – auch digital, **Piktogramme**, **technische Skizze**) bei der Arbeitsausführung. [[lpwe26 11]] In Klassenstufe 4 nutzen sie technische Skizzen, **Stücklisten**, **Arbeitsablaufpläne** und Methodische Reihen bei der Ausführung des Arbeitsprozesses zur Information und **Selbstkontrolle**. [[lpwe26 14]]
 
-### Technische Skizze
-Eine einfache technische Skizze lesen nennt der Lehrplan 2026 für die Schuleingangsphase [[lpwe26 11]] und für Klassenstufe 4. [[lpwe26 14]]
-
-### Stückliste
-Eine einfache Stückliste nutzen nennt der Lehrplan 2026 fakultativ für Klassenstufe 4. [[lpwe26 14]]
-
 ## Bilder
 ![Methodische Reihe: ein Papierschiff in vier Schritten](werken/methodische-reihe.svg)
 ![Technische Skizze mit Maßen](werken/skizze.svg)

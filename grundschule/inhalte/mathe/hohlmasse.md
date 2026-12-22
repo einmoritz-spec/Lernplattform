@@ -14,12 +14,6 @@ Hohlmaße beschreiben, **wie viel in ein Gefäß hineinpasst**. Die Einheiten si
 ### Hohlmaße und Einheitswürfel [[pkepkgv 1]]
 Da Rauminhalte in der Regel in der Grundschule noch nicht als zusammengesetzte Größen behandelt werden, beschränkt man sich auf die Hohlmaße (ml, l usw.). Problematisch ist dieser Größenbereich vor allem im Hinblick auf seine Messgeräte, da viele Messbecher trichterförmig und daher die Skalen nicht proportional sind. Also ist es naheliegender, Gegenstände als Stützpunkte zu thematisieren, die von ihrer Form her eher für gedankliche Vergleiche geeignet sind, beispielsweise das Dienes-Material: Mit einer Kantenlänge von 10 cm hat der 1000er-Würfel einen Rauminhalt von 1000 cm³ und fasst somit einen Liter. Der tausendste Teil dieses Würfels, also ein 1er-Würfel, entspricht somit 1 ml. Diese Größen können über Eintauchexperimente im Unterricht thematisiert werden.
 
-### Volumen als Größe
-In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Das Kind ist in der Lage, … [[pkdwgroessen 1]]
-- eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen). [[pkdwmessen 1]]
-- eine Maßeinheit systematisch in feinere und gröbere Maßeinheiten zu zerlegen. [[pkdwmessen 1]]
-- umgewandelte Größen mit Rückgriff auf Größenvorstellungen auf Plausibilität zu prüfen. [[pkdwrechnen 1]]
-
 ### Stützpunktvorstellungen durch Experimente [[pkdkdsup2 1]] [[pkdkdsvol 1–2]]
 Damit die Kinder die „Kann das stimmen?“-Aufgaben zum Thema Wasserverbrauch bearbeiten können, ist es wichtig, dass Stützpunktvorstellungen aufgebaut bzw. erweitert werden. Dazu werden von den Kindern in 4 bis 8 Gruppen kleine Experimente zum Thema Wasser durchgeführt. Ihre Vermutungen und Ergebnisse sollen sie auf dem Ergebnisblatt festhalten. [[mat pkdkdsexp:1]] Die Fragen lauten zum Beispiel: Wie viele gefüllte Becher passen in einen Messbecher? Wie viele gefüllte Messbecher passen in einen Eimer? Wie lange dauert es, bis ein Eimer mit Wasser gefüllt ist? Wie viele gefüllte kleine Flaschen passen in eine große Flasche?
 
@@ -79,3 +73,10 @@ Im Größenbereich Volumen lässt sich das Prinzip des Messens mit Messbechern a
 
 ## Bücher und Medien
 - PIKAS: „Kann das stimmen?“ – Einheit 2: Wir rechnen rund um den Wasserverbrauch (pikas.dzlm.de)
+
+## Ziele und Vorgaben
+### Volumen als Größe
+In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Das Kind ist in der Lage, … [[pkdwgroessen 1]]
+- eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen). [[pkdwmessen 1]]
+- eine Maßeinheit systematisch in feinere und gröbere Maßeinheiten zu zerlegen. [[pkdwmessen 1]]
+- umgewandelte Größen mit Rückgriff auf Größenvorstellungen auf Plausibilität zu prüfen. [[pkdwrechnen 1]]

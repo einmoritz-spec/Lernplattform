@@ -10,12 +10,6 @@ laender: th
 schlagworte: Weben, Webrahmen, Kette, Kettfaden, Schuss, Schussfaden, Webnadel, Webkamm, Leinwandbindung, Stopfweben, Fach, Webstuhl, Muster, Streifen, Kartonwebrahmen
 ---
 ## Sachinfo
-### Weben im Fach Technik und Design (Österreich)
-Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe.
-- **2. Schulstufe:** textile Flächen erkunden z.B. gewebte, gestrickte Flächen; mit jeweils geeigneten Materialien u. a. flechten und weben. Beispielhafte Bewertungskriterien: „gewebte, gestrickte Flächen erkennen“, „weben, flechten“. [[oot 18, 40]]
-- **4. Schulstufe – Textile Flächen verarbeiten:** mit verschiedenen Materialien weben. [[oot 22]]
-- **Ausstattung:** Das Basispaket für 4 Unterrichtsjahre nennt 16 Webrahmen und 16 Webnadeln (Werkraum – Reinbereich). [[oot 47]]
-
 ### Wie ein Gewebe entsteht
 Beim **Weben** verkreuzen sich Fäden rechtwinklig nach einer festen Ordnung. [[dmwebs 1]]
 - **Kette:** die Längsfäden,
@@ -25,10 +19,10 @@ Bei der einfachsten Verkreuzung, der **Leinwandbindung** (Leinenbindung), werden
 
 ### Webgeräte
 - **Webstuhl:** Ein Teil der Kettfäden wird angehoben. So entsteht ein Zwischenraum, das **Fach**, durch das der Schuss in einem Zug geht. [[dmwebs 1]] Am **Trittwebstuhl** hebt und senkt man die Fäden mit den Füßen; ein Webschiffchen trägt das Garn durch das Fach, die Lade schlägt es an. [[dmtritt 1]]
-- **Schulwebrahmen und selbst gebaute Rahmen:** Der Lehrplan 2010 nennt das **Stopfweben** und das Weben ohne Fachbildung. [[lpwe10 13]] Dabei führt man den Schuss mit der Webnadel Faden für Faden über und unter die Kette.
+- **Schulwebrahmen und selbst gebaute Rahmen:** Sie eignen sich zum **Stopfweben**, dem Weben ohne Fachbildung. [[lpwe10 13]] Dabei führt man den Schuss mit der Webnadel Faden für Faden über und unter die Kette.
 
 ### Arbeitsschritte
-1. **Kette spannen** – der Lehrplan 2026 nennt (fakultativ) die sachgemäße Schrittfolge Spannen der Kettfäden, Einweben der Schussfäden und Verknoten der Kettfäden. [[lpwe26 13]]
+1. **Kette spannen:** Zuerst werden die Kettfäden gespannt, dann die Schussfäden eingewebt und zuletzt die Kettfäden verknotet. [[lpwe26 13]]
 2. **Schuss einweben:** Webnadel abwechselnd über und unter die Kettfäden führen, den Faden **im Bogen** liegen lassen (nicht straff ziehen, sonst zieht sich das Gewebe an den Seiten zusammen – „Sanduhr“).
 3. **Anschlagen:** jede Reihe mit Gabel oder Webkamm nach unten schieben.
 4. **Farbwechsel:** Fadenenden 2–3 cm überlappen und mit einweben.
@@ -69,3 +63,10 @@ Station „Papier verbinden/ weben“ der Papierwerkstatt: in ein Quadrat (10 ×
 - der Webkamm: damit wird jede Reihe nach unten geschoben [[ohne Beleg]]
 - im Bogen: Der Schussfaden wird nicht straff gezogen, sonst zieht sich das Gewebe an den Seiten zusammen [[ohne Beleg]]
 - verknoten: je zwei Kettfäden miteinander verknoten (Fransen) oder vernähen [[ohne Beleg]]
+
+## Ziele und Vorgaben
+### Weben im Fach Technik und Design (Österreich)
+Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe.
+- **2. Schulstufe:** textile Flächen erkunden z.B. gewebte, gestrickte Flächen; mit jeweils geeigneten Materialien u. a. flechten und weben. Beispielhafte Bewertungskriterien: „gewebte, gestrickte Flächen erkennen“, „weben, flechten“. [[oot 18, 40]]
+- **4. Schulstufe – Textile Flächen verarbeiten:** mit verschiedenen Materialien weben. [[oot 22]]
+- **Ausstattung:** Das Basispaket für 4 Unterrichtsjahre nennt 16 Webrahmen und 16 Webnadeln (Werkraum – Reinbereich). [[oot 47]]

@@ -49,8 +49,6 @@ Wiedervereinigung 1990: Thüringen wird neu gegründet. Davor: Teil der **DDR** 
 ### Erinnern
 Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben altersgerecht Erinnerungskultur, möglichst im Gespräch und mit Begleitung. [[ohne Beleg]]
 
-> In Thüringen heißt das Fach „Heimat- und Sachkunde“ – Heimat ist ausdrücklich Lehrplanthema. [[lpsth26 1]]
-
 ## Bilder
 ![Thüringen mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-th.svg)
 
@@ -102,3 +100,7 @@ Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben 
 ## Bücher und Medien
 - Thüringer Landtag: Angebote für Kinder
 - Nationalpark Hainich: Umweltbildung
+
+## Ziele und Vorgaben
+### Heimat im Lehrplan
+In Thüringen heißt das Fach „Heimat- und Sachkunde“ – Heimat ist ausdrücklich Lehrplanthema. [[lpsth26 1]]

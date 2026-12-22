@@ -25,6 +25,7 @@ ABSCHNITTE = {
     "differenzierung": "Differenzierung",
     "wortschatz": "Wortschatz",
     "medien": "Bücher und Medien",
+    "ziele": "Ziele und Vorgaben",
 }
 TITEL_ZU_KEY = {v.lower(): k for k, v in ABSCHNITTE.items()}
 TITEL_ZU_KEY.update({"typische fehlvorstellungen": "fehler", "experimente": "versuche"})
