@@ -78,6 +78,27 @@ def _hefte():
     return out
 
 
+@functools.lru_cache(maxsize=None)
+def _blaetter(hid):
+    """Begleitmaterial eines Hefts: {"16": [[Nr., Titel, Datei, Seiten, Bytes], …]}"""
+    p = ROOT / "heftmaterial" / f"{hid}.json"
+    return {s: b["m"] for s, b in json.loads(p.read_text(encoding="utf-8")).items()} if p.exists() else {}
+
+
+def blatt_finden(hid, ref):
+    """„16:gluehlampe“ / „16:kartei#5“ / „16:*“ → (S. des Beitrags, Datei oder „*“, PDF-Seite, Titel) oder Fehlertext."""
+    m = re.fullmatch(r"(\d+):([\w-]+|\*)(?:#(\d+))?", ref)
+    if not m: return "Material-Beleg braucht das Blatt: [[gs-110 16:gluehlampe]], mit PDF-Seite 16:gluehlampe#2, alle Blätter 16:*"
+    s, wort, seite = m.group(1), m.group(2), int(m.group(3) or 1)
+    l = _blaetter(hid).get(s)
+    if not l: return f"kein Material zu einem Beitrag auf S. {s}"
+    if wort == "*": return s, "*", 1, ""
+    t = [b for b in l if wort in b[2]]
+    if len(t) != 1: return f"„{wort}“ passt auf {len(t)} Blätter"
+    if seite > (t[0][3] or 1): return f"„{t[0][1]}“ hat nur {t[0][3]} S."
+    return s, t[0][2], seite, t[0][1]
+
+
 def heft_quelle(m):
     """[[gsm-2024-1 9]] / [[gsm-2024-1 9–10]] = gedruckte Seite eines Zeitschriftenhefts. Öffnet das Heft im Leser
     (js/app.js buchOeffne → zsOeffne); der Beitrag muss dem Thema zugeordnet sein (themen:), damit er unter „Quellen“ steht."""
@@ -92,10 +113,17 @@ def heft_quelle(m):
     if AKTUELL.get("id") and AKTUELL["id"] not in a["themen"]:
         FEHLER.append(f"{AKTUELL['id']}: [[{hid} {ref}]] – Beitrag „{a['titel'][:40]}“ ist dem Thema nicht zugeordnet (themen:)")
     k = h["kopf"]; reihe = REIHEN.get(k.get("reihe", ""), ("Heft",))[0]
-    nur = bool(k.get("nur"))      # nur das Begleitmaterial vorhanden: S. = erste Seite des Beitrags, öffnet die Blätter
+    nur = bool(k.get("nur"))      # nur das Begleitmaterial vorhanden: Beleg ist ein Blatt daraus, [[gs-110 16:gluehlampe]]
     if nur and not a.get("autor"):
         FEHLER.append(f"{AKTUELL.get('id', '?')}: [[{hid} {ref}]] – „{a['titel'][:40]}“ braucht als Beleg eine Zeile „autor:“ (APA)")
-    tip = f"{reihe} {k.get('heftnr') or k.get('nr', '')} · S. {ref}\n„{a['titel']}“\n" + ("öffnet das Material zum Beitrag" if nur else f"öffnet das Heft auf S. {s}")
+    if nur:
+        b = blatt_finden(hid, ref)
+        if isinstance(b, str):
+            FEHLER.append(f"{AKTUELL.get('id', '?')}: [[{hid} {ref}]] – {b}"); return ""
+        seite, datei, pdf, titel = b
+        tip = f"{reihe} {k.get('heftnr') or k.get('nr', '')}, Material zu „{a['titel']}“\n" + (f"öffnet das Blatt „{titel.strip('„“”')}“" if titel else "öffnet die Liste aller Blätter")
+        return f'<a class="quelle" href="#" data-buch="{hid}|{seite}:{datei}{f"#{pdf}" if pdf > 1 else ""}" data-tip="{html.escape(tip)}">Material</a>'
+    tip = f"{reihe} {k.get('heftnr') or k.get('nr', '')} · S. {ref}\n„{a['titel']}“\nöffnet das Heft auf S. {s}"
     return f'<a class="quelle" href="#" data-buch="{hid}|{s}" data-tip="{html.escape(tip)}">S. {ref}</a>'
 
 
@@ -362,7 +390,7 @@ def belege_oben(out):
             continue
         def schluessel(a):
             m = QUELLE_RE.search(a); w, r = m.group(1), m.group(2)
-            z = re.match(r"\d+", r.split(":")[-1])
+            z = re.match(r"\d+", r if HEFT_ID.match(w) else r.split(":")[-1])
             return (bool(HEFT_ID.match(w)), w, int(z.group(0)) if z else 0)   # Bücher vor Zeitschriftenheften
         refs = " ".join(a.replace('<a class="quelle', f'<a data-ziele="{" ".join(gesammelt[a])}" class="quelle', 1)
                         for a in sorted(gesammelt, key=schluessel))
@@ -379,7 +407,7 @@ def belege_oben(out):
         if len(anker) < 2:
             continue
         def sk(m):
-            z = re.match(r"\d+", m.group(2).split(":")[-1])
+            z = re.match(r"\d+", m.group(2) if HEFT_ID.match(m.group(1)) else m.group(2).split(":")[-1])
             return (bool(HEFT_ID.match(m.group(1))), m.group(1), int(z.group(0)) if z else 0)
         rumpf = A_RE.sub("", h)[:-5]
         # in einer Gruppe: passt sie nicht mehr hinter den Titel, rutscht sie geschlossen in die nächste Zeile
@@ -389,7 +417,7 @@ def belege_oben(out):
     # mehrere Seitenangaben desselben Werks hintereinander: „S. 154, 156–157, 160“ statt „S. 154 S. 156–157 S. 160“
     for i, h in enumerate(out):
         if 'class="quelle' in h:
-            out[i] = WERK_FOLGE_RE.sub(werk_folge, h)
+            out[i] = MATERIAL_FOLGE_RE.sub(material_folge, WERK_FOLGE_RE.sub(werk_folge, h))
 
 
 AUSGEGLICHEN_TAG = re.compile(r"<(/?)([a-zA-Z][a-zA-Z0-9]*)\b[^>]*?(/?)>")
@@ -412,6 +440,16 @@ def ausgeglichen(seg):
 
 WERK_A = r'<a (?:data-ziele="[^"]*" )?class="quelle" href="#" data-buch="([^"|]+)\|[^"]*"[^>]*>S\. [^<]*</a>'
 WERK_FOLGE_RE = re.compile(r"(?:" + WERK_A.replace("([^\"|]+)", "[^\"|]+") + r")(?:\s*" + WERK_A.replace("([^\"|]+)", "[^\"|]+") + r")+")
+
+
+MATERIAL_A = r'<a (?:data-ziele="[^"]*" )?class="quelle" href="#" data-buch="[^"]*"[^>]*>Material</a>'
+MATERIAL_FOLGE_RE = re.compile(MATERIAL_A + r"(?:\s*" + MATERIAL_A + r")+")
+
+
+def material_folge(m):
+    """Mehrere Blätter hintereinander: „Material 1 · 2 · 3“."""
+    a = re.findall(r"<a [^>]*>Material</a>", m.group(0))
+    return a[0].replace(">Material<", ">Material 1<") + "".join(x.replace('class="quelle"', 'class="quelle q-f"').replace(">Material<", f">{i}<") for i, x in enumerate(a[1:], 2))
 
 
 def werk_folge(m):
@@ -1040,7 +1078,10 @@ def baue_thema(pfad, fach):
         thema["buch"] = buchRefs(kopf["buch"])
     # Zeitschriftenhefte, aus denen das Thema belegt ist ([[gsm-2022-5 7]]), als Chips neben den Büchern
     hb = {}
+    material = set()     # Hefte, von denen es nur das Begleitmaterial gibt
     for hid, seiten in re.findall(r"\[\[((?:" + "|".join(REIHEN) + r")(?:-\d{4})?-\d+)\s+([^\]]+)\]\]", rumpf):
+        if _hefte().get(hid, {}).get("kopf", {}).get("nur"):
+            material.add(hid); hb.setdefault(hid, set()).add(int(seiten.split(":")[0])); continue
         for s in re.split(r"\s*,\s*", seiten.strip()):
             z = [int(x) for x in re.findall(r"\d+", s)]
             if z: hb.setdefault(hid, set()).update(range(z[0], (z[1] if len(z) > 1 else z[0]) + 1))
@@ -1055,7 +1096,7 @@ def baue_thema(pfad, fach):
             return ", ".join(out)
         thema.setdefault("buch", [])
         for hid in sorted(hb, key=lambda h: [int(x) for x in h.split("-")[1:]]):
-            thema["buch"].append({"id": hid, "text": bereiche(hb[hid]), "ref": str(min(hb[hid])), "mat": False, "heft": True})
+            thema["buch"].append({"id": hid, "text": "Material" if hid in material else bereiche(hb[hid]), "ref": "*" if hid in material else str(min(hb[hid])), "mat": hid in material, "heft": True})
     text = " ".join([thema["titel"], thema["kurz"], kopf.get("schlagworte", "")] + volltext
                     + [w["wort"] for w in wortschatz])
     meta = {k: thema[k] for k in ("id", "fach", "titel", "bereich", "klassen", "kurz", "lehrplan", "bild", "laender")}
@@ -1342,6 +1383,7 @@ def main():
     print("Themen:", zahl, "Aufgaben:", sum(t["n"] for t in index))
     sys.path.insert(0, str(ROOT / "tools"))
     import klassenleben   # Unterricht gestalten › Klassenleben (inhalte/klassenleben/*.md)
+    klassenleben.BLATT = blatt_finden
     FEHLER.extend(klassenleben.main())
     for f in FEHLER:
         print("  !", f)

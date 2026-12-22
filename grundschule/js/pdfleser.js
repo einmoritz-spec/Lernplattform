@@ -268,7 +268,7 @@
     const doppel = gross && (st.doc?.numPages || 1) > 1 && st.breite * 2 + 16 <= platz;
     st.doppel = doppel;
     st.lauf.style.setProperty("--b", st.breite + "px");
-    st.lauf.classList.toggle("doppel", doppel);
+    st.lauf.classList.toggle("doppel", doppel); st.lauf.classList.toggle("blaetter", !!st.o.blaetter);   // Arbeitsblätter: Seite 1 links, nicht wie im Heft rechts
   }
 
   // nach Zoom/Größenänderung: alte Bilder bleiben (skaliert) stehen, bis die neuen fertig sind
@@ -545,7 +545,7 @@
     let best = kand[0] ? +kand[0].dataset.n : 1, top = -Infinity; for (const s of kand) { const t = s.getBoundingClientRect().top; if (t <= mitte) { if (t > top + 1) { best = +s.dataset.n; top = t; } } else break; }
     return best;
   }
-  function nrZeigen(st) { const n = aktuelleSeite(st); if (n === st.letzteNr) return; st.letzteNr = n; const r = st.doppel && n > 1 && n < st.doc.numPages ? `${n}–${n + 1}` : n; st.el.querySelector(".pdl-nr").textContent = `${r} / ${st.doc.numPages}`; }
+  function nrZeigen(st) { const n = aktuelleSeite(st); if (n === st.letzteNr) return; st.letzteNr = n; const r = st.doppel && (n > 1 || st.o.blaetter) && n < st.doc.numPages ? `${n}–${n + 1}` : n; st.el.querySelector(".pdl-nr").textContent = `${r} / ${st.doc.numPages}`; }
   function springe(st, n) { n = Math.max(1, Math.min(st.doc?.numPages || 1, n)); st.seitenEl[n - 1]?.scrollIntoView({ block: "start", behavior: "smooth" }); }
 
   function zoome(st, f, ev) {

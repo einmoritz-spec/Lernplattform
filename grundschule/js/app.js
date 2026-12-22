@@ -1151,7 +1151,10 @@ async function buchOeffne(id, ref, el, pdfSeite) {
   const heft = !buchFinde(id) && Z.hefte?.find(h => h.id === id);
   if (heft) {
     const s = parseInt(ref, 10) || 1;
-    if (heft.nur) zsMaterial(id, Math.max(...heft.artikel.map(a => a.seite).filter(x => x <= s)), el); else zsOeffne(id, s, el);
+    /* nur Begleitmaterial vorhanden: „gs-110|16:<Datei>#2“ = Blatt, „16:*“ = Liste der Blätter, „*“ (Chip) = Heftseite mit allen Beiträgen */
+    if (!heft.nur) zsOeffne(id, s, el);
+    else if (ref === "*") location.hash = "#/zeitschriften/" + id;
+    else { const [, datei, seite] = /:([^#]*)#?(\d*)$/.exec(ref) || []; if (datei && datei !== "*") HeftMaterial.blatt(id, s, datei, +seite || 1); else zsMaterial(id, s, el); }
     return;
   }
   const [werk, teil] = id.split("#");   // Zettel in einem mehrteiligen Werk: „sle#2“

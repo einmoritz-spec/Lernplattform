@@ -650,7 +650,7 @@
     function vstHtml() {
       const eigen = Object.entries(v.vst).filter(([k]) => k.startsWith("e:"));
       return karte("Vorstellungen und typische Fehler", `
-        ${VS.map(x => { const s = v.vst[x.key]?.s; return `<div class="lv-vs ${s || ""}"><p>${esc(x.t)}${x.b ? ` <a class="pl-s" href="#" data-buch="${esc(x.b.id)}|${esc(x.b.seite)}" data-tip="${esc((C.Z.lit || []).find(b => b.id === x.b.id)?.kurz || "Quelle")}">S. ${esc(x.b.seite)}</a>` : ""}</p>${seg(LV.vorstellung, s, "vst", x.key)}</div>${s ? folgen("vst:" + x.key) : ""}`; }).join("")}
+        ${VS.map(x => { const s = v.vst[x.key]?.s; return `<div class="lv-vs ${s || ""}"><p>${esc(x.t)}${x.b ? ` <a class="pl-s" href="#" data-buch="${esc(x.b.id)}|${esc(x.b.seite)}" data-tip="${esc((C.Z.lit || []).find(b => b.id === x.b.id)?.kurz || "Quelle")}">${/^\d+:/.test(x.b.seite) && !(C.Z.lit || []).some(b => b.id === x.b.id) ? "Material" : "S. " + esc(x.b.seite)}</a>` : ""}</p>${seg(LV.vorstellung, s, "vst", x.key)}</div>${s ? folgen("vst:" + x.key) : ""}`; }).join("")}
         ${eigen.map(([k, x]) => `<div class="lv-vs eigen ${x.s || ""}">${feld("vste", k, x.t, "Eigene Beobachtung …")}${seg(LV.vorstellung, x.s, "vst", k)}<button class="lvx-x" data-vstweg="${k}" data-tip="Entfernen">${IC.weg}</button></div>${folgen("vst:" + k)}`).join("")}
         ${!VS.length && !eigen.length ? `<div class="pl-hinweis">${t ? "Im Thema sind keine typischen Fehler hinterlegt." : "Kommt mit dem Thema."}</div>` : ""}
         <button class="pl-klein" data-vstneu>${IC.plus}Eigene Beobachtung</button>`, sLink("tlgus", LV.vorstellungHinweis.seite, LV.vorstellungHinweis.t));

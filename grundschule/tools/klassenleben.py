@@ -50,6 +50,7 @@ def _hefte():
 
 
 HEFTE = _hefte()
+BLATT = None     # Suche nach einem Blatt im Begleitmaterial (build.py blatt_finden)
 MAT = json.loads((ROOT / "daten" / "material.json").read_text(encoding="utf-8"))
 
 
@@ -110,6 +111,11 @@ def quelle(text, fehler, eid):
     teile = [x.strip() for x in text.split(";") if x.strip()]
     liste = []
     for t in teile:
+        m = re.fullmatch(r"([a-z0-9-]+) (\d+:\S+)", t)
+        if m and m.group(1) in HEFTE:      # Blatt aus dem Begleitmaterial: „gsm-2021-3 49:ablauf“
+            b = BLATT(m.group(1), m.group(2)) if BLATT else "Blatt nicht prüfbar"
+            if isinstance(b, str): fehler.append(f"{eid}: {t} – {b}"); continue
+            liste.append({"werk": m.group(1), "seite": f"{b[0]}:{b[1]}" + (f"#{b[2]}" if b[2] > 1 else ""), "blatt": b[3], "text": HEFTE[m.group(1)]}); continue
         m = re.fullmatch(r"([a-z0-9-]+) ([0-9][0-9–, -]*)", t)
         if m and m.group(1) in HEFTE:   # Zeitschriftenheft: „S.“-Link öffnet das Heft im Leser
             liste.append({"werk": m.group(1), "seite": m.group(2).strip(), "text": HEFTE[m.group(1)]}); continue

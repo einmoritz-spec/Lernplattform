@@ -82,7 +82,7 @@
         const a = art(m[2]);
         if (a === "m4a") return hoeren(id, m, z.querySelector("[data-t=ton]"));
         if (a === "mp4") return film(url(id, m[2]), m[1]);
-        if (a === "pdf") { zu(); window.PdfLeser.oeffne({ url: new URL(url(id, m[2]), document.baseURI).href, titel: name(m), dateiname: name(m) + ".pdf", schluessel: `material:${id}/${m[2]}`, danach: zurueck }); }
+        if (a === "pdf") { zu(); ansehen(id, m, 1, zurueck); }
         return;
       }
       if (k.classList.contains("laeuft")) return;
@@ -126,5 +126,9 @@
     e.preventDefault(); e.stopPropagation(); const [id, s] = k.dataset.hm.split("|"); oeffnen(k, id, s, null);
   }, true);
 
-  window.HeftMaterial = { knopfHtml, anbringen, oeffnen, zu };
+  /* ein einzelnes Blatt im Leser (Beleg im Thema) */
+  const ansehen = (id, m, seite, danach) => window.PdfLeser.oeffne({ url: new URL(url(id, m[2]), document.baseURI).href, seite, blaetter: true, titel: name(m), dateiname: name(m) + ".pdf", schluessel: `material:${id}/${m[2]}`, danach });
+  async function blatt(id, beitrag, datei, seite) { zu(); const m = (await liste(id))[beitrag]?.m.find(m => m[2] === datei); if (m) ansehen(id, m, seite); }
+
+  window.HeftMaterial = { knopfHtml, anbringen, oeffnen, blatt, zu };
 })();

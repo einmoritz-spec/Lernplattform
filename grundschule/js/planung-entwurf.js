@@ -64,9 +64,9 @@
       const h = (C.Z.hefte || []).find(x => x.id === id), s = parseInt(seite, 10); if (!h || !s) return "";
       const a = h.artikel.filter(x => x.seite <= s).sort((x, y) => y.seite - x.seite)[0]; if (!a) return "";
       const key = "z:" + h.id + "/" + a.seite; werke.set(key, { art: "zs", a: Object.assign(a, { heft: a.heft || h }) }); genutzt.add(key);
-      const k = S.kurzArtikel(a, h);
-      if (din) return S.beleg(k, String(s));
-      return `(${k.wer}, ${k.jahr}, S. ${s})`;
+      const k = S.kurzArtikel(a, h), nr = h.nur ? "" : String(s);   // Begleitmaterial hat keine Heftseite
+      if (din) return S.beleg(k, nr);
+      return `(${k.wer}, ${k.jahr}${nr ? ", S. " + nr : ""})`;
     };
     const buch = (id, seite) => {
       const b = lit(id); if (!b) return heftBeleg(id, seite);

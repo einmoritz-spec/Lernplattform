@@ -16,7 +16,7 @@ html.pdl-auf{overflow:hidden}
 .pdl-fl{flex:1;overflow:auto;background:#e9e7e3;outline:none;overscroll-behavior:contain;touch-action:pan-x pan-y;will-change:scroll-position}
 .pdl-lauf{width:var(--b);margin:0 auto;padding:20px 0 40px;display:flex;flex-direction:column;gap:14px;min-width:min-content}
 .pdl-lauf.doppel{width:calc(var(--b) * 2 + 16px);display:grid;grid-template-columns:var(--b) var(--b);gap:16px}
-.pdl-lauf.doppel .pdl-seite:first-child{grid-column:2}
+.pdl-lauf.doppel:not(.blaetter) .pdl-seite:first-child{grid-column:2}
 .pdl-seite{position:relative;width:var(--b);aspect-ratio:1/var(--v);background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12);content-visibility:auto;contain-intrinsic-size:auto var(--b) auto calc(var(--b) * var(--v))}
 .pdl-seite canvas{display:block;width:100%;height:100%}
 .pdl-laden{height:100%;display:grid;place-items:center}

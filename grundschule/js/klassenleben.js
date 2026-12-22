@@ -131,7 +131,7 @@
     const q = e.quelle || {};
     if (q.werk) return `<span>Quelle: fit4future Bewegungspausen, Karte ${q.karte.startsWith("A") ? "Aktivierung" : "Entspannung"} ${q.karte.slice(1)}</span>
       <a class="kl-s" href="#" data-buch="${q.werk}|${q.seite}" data-tip="Originalkarte öffnen (S. ${q.seite} im Kartenset)">S. ${q.seite}</a>`;
-    if (q.liste) return `<span>Quelle:</span> ${q.liste.map(w => `<span>${esc(w.text)}</span> <a class="kl-s" href="#" data-buch="${w.werk}|${w.seite.split(/[,–-]/)[0].trim()}" data-tip="${esc(w.text)}, S. ${esc(w.seite)} öffnen">S. ${esc(w.seite)}</a>`).join("<span> · </span>")}`;
+    if (q.liste) return `<span>Quelle:</span> ${q.liste.map(w => w.blatt !== undefined ? `<span>${esc(w.text)}</span> <a class="kl-s" href="#" data-buch="${w.werk}|${esc(w.seite)}" data-tip="${w.blatt ? `öffnet das Blatt „${esc(w.blatt)}“` : "öffnet die Liste aller Blätter"}">Material</a>` : `<span>${esc(w.text)}</span> <a class="kl-s" href="#" data-buch="${w.werk}|${w.seite.split(/[,–-]/)[0].trim()}" data-tip="${esc(w.text)}, S. ${esc(w.seite)} öffnen">S. ${esc(w.seite)}</a>`).join("<span> · </span>")}`;
     return `<span>Quelle: ${esc(q.text)}</span>`;
   }
   function abschnitt(a) {
