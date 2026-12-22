@@ -24,6 +24,7 @@ KOPF = re.compile(r"^(MATERIAL ZUM DOWNLOAD|Material zum Download|DOWNLOAD(-?MAT
 ANKER = [KOPF, re.compile(r"^(M )?(ZUM DOWNLOAD|DL ZUM DOWNLOAD)$"), re.compile(r"^(M )?MATERIAL(PAKET|BEILAGE)$"), re.compile(r"^(M )?MATERIAL$|^Download:$"),
          re.compile(r"^der Zeitschrift\.$")]   # „mathe spezial“: Lösung steht in der digitalen Ausgabe
 ANKER_KK = [re.compile(r"^((Material|Beitrag) zum )?Download:$|^zum Download:$"), re.compile(r"^Download zu diesem Beitrag$"), re.compile(r"^Zusatzmaterial:?$"), re.compile(r"^Material und Werkzeuge?$")]   # KreativKlasse: Kreis am Rand, Kasten mit Code, sonst „Material und Werkzeuge“ im Steckbrief
+KOPF_FM = re.compile(r"^(Material|MATERIALÜBERSICHT)$")      # Fördermagazin: grüner Kasten am Rand, ab 2/2023 „MATERIALÜBERSICHT“ in der Leiste „Auf einen Blick“
 TON, FILM = (".mp3", ".m4a", ".webm", ".wav"), (".mp4", ".mov")
 norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")).strip()
 
@@ -66,6 +67,25 @@ def heftpdf(heft):
     return p if p.exists() else ABLAGE / heft / "heft.pdf"
 
 
+def titel_fm(kopf, zeilen):
+    """Fördermagazin: Titelliste unter dem Kopf, auf linken Seiten rechtsbündig; „M2a + b“ gilt für beide"""
+    unter, y, akt = {}, kopf.y1, []
+    for q, z in sorted(((q, z) for q, z in zeilen if q.y0 >= kopf.y1 - 2 and (abs(q.x0 - kopf.x0) < 32 or abs(q.x1 - kopf.x1) < 12)), key=lambda x: (round(x[0].y0), x[0].x0)):
+        if q.y0 - y > 34: break
+        y = max(y, q.y1); z = re.sub(r"^[•·▪■–\s]+", "", z)
+        m = re.match(r"^M ?(\d+)([a-z]?)(?:(?: ?(?:\+|–|-|/|,|und|bis) ?M? ?(\d*)([a-z]?))(?=[\s:]))?\s*[:|]?\s*(.*)$", z)
+        if m:
+            akt = [m[1] + m[2]]
+            if m[3]: akt += [str(n) + m[4] for n in range(int(m[1]) + 1, int(m[3]) + 1)]
+            elif m[4]: akt += [m[1] + chr(c) for c in range(ord(m[2] or "a") + 1, ord(m[4]) + 1)]
+            for k in akt: unter[k] = [m[5].strip(), None]
+        elif akt and not re.match(r"(?i)^(im heft|zum download|©|foto|abb)", z):
+            for k in akt: unter[k][0] = (unter[k][0] + " " + z).strip()
+        elif re.match(r"(?i)^(im heft|zum download)", z): akt = []
+    for k in unter.values(): k[0] = re.sub(r"\s*\((S\. ?[^)]*|nur digital|digital|(nur )?als Download verfügbar|Download)\)", "", k[0])
+    return unter
+
+
 def kaesten(heft, versatz, artikel):
     """Kasten je Beitrag: Platz neben der Überschrift und Titel zu M1, M2 …"""
     out, pdf = {}, heftpdf(heft)
@@ -73,11 +93,12 @@ def kaesten(heft, versatz, artikel):
     d = fz.open(pdf)
     for i, p in enumerate(d):
         if i < 3: continue                  # Titel, Werbung, Inhalt
-        zeilen = [(fz.Rect(l["bbox"]), re.sub(r"[\s\x00-\x1f]+", " ", "".join(s["text"] for s in l["spans"])).strip()) for b in p.get_text("dict")["blocks"] for l in b.get("lines", [])]
+        zeilen = [(fz.Rect(l["bbox"]), re.sub(r"[\s\x00-\x1f]+", " ", "".join(s["text"] for s in l["spans"])).strip()) for b in p.get_text("dict")["blocks"] for l in b.get("lines", []) if l["dir"][0] > .9]
         for r, t in zeilen:
-            if not (KOPF.match(t) or heft.startswith("gsm") and t == "MATERIAL"): continue   # Grundschulmagazin: Kasten heißt nur „MATERIAL“
+            if not (KOPF_FM.match(t) if heft.startswith("fm") else KOPF.match(t) or heft.startswith("gsm") and t == "MATERIAL"): continue   # Grundschulmagazin: Kasten heißt nur „MATERIAL“
             s = max((a for a, _ in artikel if a <= i + 1 - versatz), default=None)
             if s is None or s in out: continue
+            if heft.startswith("fm"): out[s] = {"kasten": [i + 1, *(round(v, 4) for v in (r.x0 / p.rect.width, r.y0 / p.rect.height, r.x1 / p.rect.width, r.y1 / p.rect.height))], "titel": titel_fm(r, zeilen)}; continue
             unter, y = {}, r.y1; akt = None
             for q, z in sorted(((q, z) for q, z in zeilen if q.y0 >= r.y1 - 2 and abs(q.x0 - r.x0) < 40 and q.y1 < r.y1 + 330), key=lambda x: (round(x[0].y0), x[0].x0)):
                 if q.y0 - y > 26 or re.match(r"^(M )?MATERIAL(BEILAGE|PAKET)", z) or re.match(r"(?i)^(zusätzlich|weitere materialien)", z): break
@@ -119,6 +140,7 @@ def zerlegen(name):
     stamm = unicodedata.normalize("NFC", Path(name).stem)
     g = re.match(r"^\d+[-_](\d+)_", stamm); rest = re.sub(r"^\d+[-_]\d+_", "", stamm)
     rest = re.sub(r"^KK_\d{1,3}_20\d\d_(DLM(_|$))?", "", rest); rest = re.sub(r"_DLM(?=_|$)", "", rest); rest = re.sub(r"^(20\d\d_)?GS(MAG|SU|[DMS])?[_-]?\d{2,3}[_-]?(20\d\d_?)?", "", rest, flags=re.I)
+    rest = re.sub(r"^(FGS_)?(\d-(20)?\d\d|\d{3})_", "", rest) if stamm.startswith("1497") else rest
     rest = re.sub(r"^\d\d(-\d\d)?_", "", rest)      # Mathematik: Seiten des Beitrags im Namen, z. B. 12-15_
     m = re.search(r"(?:^|_)M_?(\d+(?:-\d+)?)([a-z]?)(?=_|$|\.)", rest, re.I)
     return int(g[1]) if g else 0, re.sub(r"\b0+(?=\d)", "", m[1]) if m else "", m[2].lower() if m else "", (rest[:m.start()] + "_" + rest[m.end():] if m else rest).strip("_")
@@ -132,7 +154,7 @@ def main(heft, ordner):
     gruppen, gesehen = {}, set()
     for p in list(dateien):      # inhaltsgleiche Dateien nur einmal
         h = hashlib.md5(p.read_bytes()).hexdigest()
-        if heft.startswith("gm"): h = (zerlegen(p.name)[0], h)      # dasselbe Blatt in zwei Beiträgen bleibt in beiden
+        if heft.startswith(("gm", "fm")): h = (zerlegen(p.name)[0], h)      # dasselbe Blatt in zwei Beiträgen bleibt in beiden
         if h in gesehen: dateien.remove(p); print("    doppelt:", p.name)
         gesehen.add(h)
     for p in dateien: gruppen.setdefault(zerlegen(p.name)[0], []).append(p)
@@ -156,6 +178,11 @@ def main(heft, ordner):
             for p in ps:
                 if p.suffix.lower() == ".pdf" and (m := re.search(r"[Zz]um Beitrag:?\s*S\. ?(\d+)", re.sub(r"\s+", " ", " ".join(q.get_text() for q in fz.open(p))))): zahl[int(m[1])] += 1
             if zahl and (a := max((a for a, _ in artikel if a <= zahl.most_common(1)[0][0] + 1), default=None)) is not None: wohin[g] = a
+    if heft.startswith("fm"):      # Fördermagazin: Seiten im Dateinamen (FGS_4-21_08-12_M1), sonst Beiträge mit Kasten der Reihe nach
+        for g, ps in gruppen.items():
+            if g not in wohin and (m := re.search(r"_FGS_(?:\d-\d\d|\d{3})_(\d\d)-\d\d_", ps[0].name)) and (a := max((a for a, _ in artikel if a <= int(m[1]) + 1), default=None)) is not None: wohin[g] = a
+        offen, mit = [g for g in sorted(gruppen) if g not in wohin], [a for a in sorted(kasten) if a not in wohin.values()]
+        if len(offen) == len(mit): wohin.update(zip(offen, mit))
     # sonst über die Fußzeile „Zum Beitrag …“
     for g, ps in gruppen.items():
         if g in wohin: continue
@@ -196,7 +223,7 @@ def main(heft, ordner):
                 elif endung in FILM: klein.video(p, z)
                 else: klein.bildzip(p, z, lambda n: re.sub(r"^\d+-\d+_", "", re.sub(r"GS[DM]?_?\d+_", "", n)).replace("_", " "))
             if "-" in nr and (vb := [k["titel"][str(n)][0] for n in range(int(nr.split("-")[0]), int(nr.split("-")[1]) + 1) if str(n) in k.get("titel", {})]): k["titel"][nr] = [vb[0] + " u. a." if len(vb) > 1 else vb[0], None]
-            von = k.get("titel", {}).get(nr); t = namen.get(neu) or (von[0] if von else "") or (ueberschrift(p) if endung == ".pdf" else "") or rest.replace("_", " ").replace("-", " ")
+            von = k.get("titel", {}).get(nr + zusatz) or k.get("titel", {}).get(nr); t = namen.get(neu) or (von[0] if von else "") or (ueberschrift(p) if endung == ".pdf" else "") or rest.replace("_", " ").replace("-", " ")
             if neu not in namen and von and zusatz and (v := re.search(r"(anspruchsvoll|mittel|leicht)", rest)): t += f" ({v[1]})"
             e["m"].append([f"M{nr.replace('-', '–')}{zusatz}" if nr else "", t, neu, seiten, z.stat().st_size]); vorher += p.stat().st_size; nachher += z.stat().st_size
             if stufe and stufe != "klein": print(f"    {stufe}: {p.name}")
