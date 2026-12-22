@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Mit Licht, Wasser und Luft stellen grüne Pflanzen Zucker her – und geben dabei Sauerstoff ab.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, th15-s-g2, th15-s-6, he-s-natur
 bild: sachunterricht/fotosynthese-karte.svg
-buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1 | wb 12, 24–25 | wf 82
+buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1 | wb 12, 24–25 | wf 82 | schrenk18 96
 schlagworte: Fotosynthese, Photosynthese, Blattgrün, Chlorophyll, Sauerstoff, Kohlenstoffdioxid, Zucker, Traubenzucker, Stärke, Licht, Blatt, Spaltöffnungen, Wasserpest, Pflanzenernährung, Erzeuger
 ---
 ## Sachinfo
@@ -40,10 +40,13 @@ Pflanzen, die im Dunkeln wachsen, **vergeilen** (Etiolement): Ihre Sprossabschni
 
 > Im **Herbst** bauen Laubbäume das Blattgrün ab und holen wertvolle Stoffe zurück in den Baum. Dann werden gelbe und orange Farbstoffe sichtbar, die vorher vom Grün überdeckt waren.
 
+### Was Kinder mitbringen
+Manche Kinder ahnen, dass Pflanzen und besonders Bäume mit ihren Blättern das Sonnenlicht auf eine Weise nutzen, die Tieren und Menschen fehlt. Daran lässt sich anknüpfen. Die Vorstellung, dass grüne Pflanzen Lichtenergie in chemische Energie umwandeln, haben Grundschulkinder dagegen nicht. Eine größere Studie (Bertsch 2008) zeigt, dass Grundschulkinder am Pflanzenstoffwechsel mit guten Ergebnissen arbeiten können; die energetische Seite blieb dabei wegen ihrer fachlichen Schwierigkeit außen vor. [[schrenk18 96]]
+
 ## Typische Fehler
-- „Pflanzen holen ihre Nahrung aus der Erde.“ (Aus dem Boden kommen Wasser und Mineralstoffe. Ihre Nahrung, den Zucker, stellen Pflanzen selbst her.)
+- „Pflanzen holen ihre Nahrung aus der Erde.“ (Aus dem Boden kommen Wasser und Mineralstoffe. Ihre Nahrung, den Zucker, stellen Pflanzen selbst her.) Grundschulkinder nehmen an, die Wurzeln saugten die Nahrung aus dem Boden; Abbildungen im Unterrichtsmaterial verstärken diese Fehlvorstellung häufig. [[schrenk18 96]]
 - „Pflanzen atmen umgekehrt wie wir: Sie atmen Kohlenstoffdioxid ein und Sauerstoff aus.“ (Pflanzen atmen auch Sauerstoff. Kohlenstoffdioxid nehmen sie für die Fotosynthese auf.)
-- „Pflanzen machen Sauerstoff, damit wir atmen können.“ (Der Sauerstoff entsteht nebenbei. Die Pflanze stellt Zucker für sich selbst her.)
+- „Pflanzen machen Sauerstoff, damit wir atmen können.“ Manche Kinder halten die Laubblätter für eine Art Filter, der Schadstoffe aus der Luft holt. An einen Gasaustausch denken sie dabei nicht, die Pflanze sorgt in ihren Augen „für uns“ für saubere Luft. [[schrenk18 96]] (Der Sauerstoff entsteht nebenbei. Die Pflanze stellt Zucker für sich selbst her.)
 - „Pflanzen brauchen Licht nur zum Wärmen.“ (Licht ist die Energiequelle für die Fotosynthese.)
 
 ## Bilder

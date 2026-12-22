@@ -208,6 +208,7 @@ def klassenleben(text):
             rest = [q for q in re.split(r"\s*;\s*", m.group(1)) if not re.match(HEFT, q)]
             if not rest: continue
             t = t[:m.start()] + "quelle: " + "; ".join(rest) + t[m.end():]
+        t = "".join(z for z in t.splitlines(True) if not (_refs(z) and all(IST_HEFT.match(r) for r in _refs(z))))
         aus.append(t)
     return "".join(aus)
 

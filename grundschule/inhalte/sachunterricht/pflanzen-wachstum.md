@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Wurzel, Stängel, Blatt, Blüte – und was Pflanzen zum Wachsen brauchen.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-5, th15-s-6, he-s-dokumentieren, he-s-erkunden, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2, pr-ls-nawi12
 bild: sachunterricht/keimling.svg
-buch: lkb 21, 32–36, 62, 133 | splgo 1 | skblu 1
+buch: lkb 21, 32–36, 62, 133 | splgo 1 | skblu 1 | schrenk18 95–97
 schlagworte: Pflanze, Fotosynthese, Photosynthese, Wurzel, Stängel, Blatt, Blüte, Samen, keimen, Keimversuch, Kresse, Bohne, Wasser, Licht, Wärme, Wachstumsprotokoll
 ---
 ## Sachinfo
@@ -44,7 +44,10 @@ Kinder zeichnen und beschriften Pflanzen und erkennen, wie die Teile zusammenarb
 > Kresse keimt in 1–2 Tagen, Bohnen in etwa einer Woche – ideal für die Schule.
 
 ## Typische Fehler
-- „Pflanzen fressen Erde.“ (Die Erde liefert Wasser und Mineralstoffe, die Nahrung bildet die Pflanze selbst.)
+- „Pflanzen fressen Erde.“ (Die Erde liefert Wasser und Mineralstoffe, die Nahrung bildet die Pflanze selbst.) Grundschulkinder nehmen an, die Pflanze sauge ihre Nahrung über die Wurzeln aus dem Boden; Abbildungen im Unterrichtsmaterial verstärken das oft. [[schrenk18 96]]
+- Häufig meinen Kinder, die Pflanze nehme Wasser über die Blätter oder andere Teile auf, weil sie von oben gegossen wird. Dass Wasser verdunstet, ist ihnen nicht bewusst, weil man das nicht direkt sieht. [[schrenk18 95]]
+- Manchmal nennen Kinder Pflanzen „tote Lebewesen“ und trauen ihnen kaum Aktivität oder Stoffwechsel zu. [[schrenk18 95]]
+- Den meisten fällt es schwer, die Entwicklung einer Pflanze als Kreislauf zu verstehen. In einer Studie ordneten 136 Erstklässlerinnen und Erstklässler echte Pflanzen in verschiedenen Wachstumsstadien; das richtige Ordnen hing sehr deutlich damit zusammen, ob ein Kind schon selbst ausgesät hatte. Zur Herkunft der Samen wussten viele nur zu sagen, dass man sie im Laden kaufen kann. [[schrenk18 96–97]]
 - Beim Versuch werden mehrere Bedingungen gleichzeitig verändert.
 
 ## Bilder

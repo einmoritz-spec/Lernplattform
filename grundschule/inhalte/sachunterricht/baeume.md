@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Laub- und Nadelbäume erkennen, Blätter und Früchte sammeln, Bäume im Jahreslauf.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-3, th15-s-5, pr-nawi-tb4, pr-nawi-tb5, pr-ls-nawi12
 bild: sachunterricht/baum.svg
-buch: wf 12–43, 31, 80–81, 8 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81, 7–78 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1
+buch: wf 12–43, 31, 80–81, 8 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81, 7–78 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1 | schrenk18 89, 94, 96
 schlagworte: Laubbaum, Nadelbaum, Strauch, Eiche, Buche, Ahorn, Linde, Kastanie, Fichte, Kiefer, Tanne, Lärche, Blätter, Früchte, Jahreslauf, Herbarium, Baumbestimmung
 ---
 ## Sachinfo
@@ -78,6 +78,9 @@ Ob Fichte, Kiefer, Buche oder Eiche: Dürre und Hitze erschweren die Wasserverso
 Die Broschüren nennen noch die Fichte als häufigsten Baum (Bundeswaldinventur 2012). Nach der Bundeswaldinventur 2022 ist es inzwischen die Kiefer (22 % des Holzbodens), vor Fichte (21 %), Buche (17 %) und Eiche (12 %) [[bwi22 6]]; die Fichte hat seit 2012 rund 460.000 Hektar verloren. [[thbwipm 1]]
 
 > Merkhilfe Fichte/Tanne: „Die Fichte sticht, die Tanne nicht.“ Fichtenzapfen hängen, Tannenzapfen stehen.
+
+### Was Kinder mitbringen
+Auffällig ist, dass Kinder Menschliches auf Bäume übertragen. Sie setzen den Stamm mit den Beinen, Harz mit Blut oder Tränen und Blätter mit Haaren gleich und trauen Bäumen Gefühle wie Angst oder Schmerz und eigene Absichten zu. Solche Deutungen können auch dabei helfen, schwierige Vorgänge zu verstehen. [[schrenk18 96]]
 
 ## Steckbriefe
 
@@ -273,6 +276,8 @@ Text: Tannenzapfen wachsen aufrecht am Zweig.
 ## Typische Fehler
 - Alle Nadelbäume werden „Tannenbaum“ genannt.
 - Kastanien (Rosskastanie) werden für essbar gehalten.
+- Bäume rechnen Kinder oft nicht zu den Pflanzen, ebenso Getreide und Moose; bei jüngeren prägen vor allem Garten- und Schnittblumen das Bild von „Pflanze“ (Untersuchung in Klasse 2 und 6 von 1974). Eine Wiederholung 2007 bestätigte das, dabei galten Bäume allerdings eher als Pflanzen. [[schrenk18 94]]
+- Bäume werden seltener für lebendig gehalten als krautige Pflanzen: In einer Studie mit Bildkarten in Israel (Klasse 3 bis 9) lag die Einstufung als lebendig bei Bäumen bei 78 %, bei krautigen Pflanzen bei 86 %. [[schrenk18 89]]
 
 ## Bilder
 ![Laub- und Nadelbaum](sachunterricht/baum.svg)

@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Knochen, Gelenke und Muskeln – wie wir uns bewegen und warum Bewegung gesund ist.
 lehrplan: lsa-s34-mensch, he-s-natur, th26-s-1, th26-s-5, th15-s-2, pr-nawi-tb4, pr-ges
 bild: sachunterricht/skelett.svg
-buch: iqsk 1 | iqws 1 | iqkn 1 | iqha 1 | iqfu 1 | iqsch 1 | iqkni 1 | iqseh 1 | lef 43, 45 | iqge 1 | iqhue 1 | gbbew 1 | iqmu 1 | bzgahalt 3, 3–4, 4, 5, 7, 9, 17 | gvmus 1 | gvske 1 | gvgel 1
+buch: iqsk 1 | iqws 1 | iqkn 1 | iqha 1 | iqfu 1 | iqsch 1 | iqkni 1 | iqseh 1 | lef 43, 45 | iqge 1 | iqhue 1 | gbbew 1 | iqmu 1 | bzgahalt 3, 3–4, 4, 5, 7, 9, 17 | gvmus 1 | gvske 1 | gvgel 1 | bietenhard18 74
 schlagworte: Skelett, Knochen, Gelenke, Muskeln, Wirbelsäule, Schädel, Rippen, Beuger, Strecker, Bewegung, Haltung, Kugelgelenk, Scharniergelenk, Sitzhaltung
 ---
 ## Sachinfo
@@ -48,6 +48,11 @@ Nur durch Übung bleiben Muskeln stark; schon wenige Übungen am Tag helfen. [[b
 Außerdem wichtig: sich jeden Tag bewegen und langes Sitzen unterbrechen [[bzgahalt 17]], beim Sport aufwärmen, Helm und Knieschoner tragen. [[ohne Beleg]]
 
 Das **Calcium** in Milch und Käse sorgt für stabile Knochen und Zähne. [[lef 43, 45]]
+
+### Was Kinder mitbringen
+Schon Siebenjährige wissen viel über Strukturen in ihrem Körper. Bei offenen Zeichenaufgaben („Zeichne, was in dir drinnen ist!“) stellten Kinder am häufigsten das Verdauungssystem dar (22 %), dann die Atmung (18 %) und das Skelett (12 %); das Muskelsystem kam auf 0 % (Reiss und Tunnicliffe 2002). [[bietenhard18 74]]
+
+In einer Studie in den nordischen Ländern mit 6- bis 8-Jährigen zeichneten die meisten Kinder Knochen als einfache Linien oder Kreise. Die nächste Stufe, „Hundeknochen“, die irgendwo im Körper verteilt sind, erreichten etwa 8 %. War ein Knochen richtig eingezeichnet, dann meist der Schädel. [[bietenhard18 76–77]]
 
 ## Typische Fehler
 - Muskeln würden „drücken“ – sie können nur ziehen.
