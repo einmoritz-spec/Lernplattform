@@ -82,7 +82,7 @@ const SPEZIAL = {
   "deutsch/woerterbuch": [["woerterbuch", { modus: "abc" }, "Nach dem Abc ordnen, Seite finden"], ["woerterbuch", { modus: "grundform" }, "Grundform und Seite finden"], ["woerterbuch", { modus: "haupt" }, "Unter welchem Haupteintrag?"], ["woerterbuch", { modus: "zerlegen" }, "Wort zerlegen"], ["woerterbuch", { modus: "anfang" }, "Schwieriger Anfang"]],
   "deutsch/anlaute": [["lautelegen", {}, "Laute legen"], ["lautwo", {}, "Wo hörst du den Laut?"], ["anlaut", { modus: "anlaut" }, "Anlaut finden"], ["anlaut", { modus: "woerter" }, "Wörter lesen"]],
   "deutsch/lesen-lernen": [["zauberwort", {}, "Zauberwörter"], ["anlaut", { modus: "woerter" }, "Wörter lesen"], ["silben", {}]],
-  "deutsch/handschrift": [["linien", { z: 6 }]],
+  "deutsch/handschrift": [["absetzen", {}, "Wo hebst du den Stift?"], ["schwungsort", {}, "Gleicher Schwung: sortieren"], ["schwungsort", { art: "ueben", gruppe: "o", anw: "Übe mit Schwung." }, "Gleicher Schwung: üben"], ["linienwahl", {}, "Wo schreibst du am besten?"], ["schriftcheck", {}, "Schau auf deine Schrift"], ["schriftcheck", { art: "zeit" }, "Schnell und gut lesbar"], ["linien", { z: 6 }]],
   "deutsch/sachtexte": [["lesetext", { text: "maulwurf" }]], "deutsch/lesestrategien": [["lesetext", { text: "igel" }]],
   "deutsch/kinderbuch": [["steckbrief", { art: "buch" }], ["lesetext", { text: "neu" }], ["bewertung", { thema: "buch", form: "check" }, "Checkliste Buchvorstellung"], ["bewertung", { thema: "buch", form: "klasse" }, "Bewertung Buchvorstellung (Klasse)"]],
   "deutsch/maerchen": [["lesetext", { text: "hase" }], ["maerchenraetsel", {}, "Märchenrätsel: Inhalt und Titel"]], "deutsch/fabeln-sagen": [["lesetext", { text: "hase" }]],
