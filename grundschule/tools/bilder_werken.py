@@ -571,35 +571,6 @@ def wolle_baumwolle():
 bild("wolle-baumwolle", wolle_baumwolle())
 
 
-def knoten():
-    o = ""
-    # Überhandknoten
-    o += P("M14 70 C40 70 50 40 66 50 C80 60 60 84 50 70 C42 58 70 52 100 64", "none", INK, 7) + P("M14 70 C40 70 50 40 66 50 C80 60 60 84 50 70 C42 58 70 52 100 64", "none", "#f6c445", 4)
-    o += lab("Überhandknoten", 58, 102, 11)
-    # Kordel
-    o += G(gedreht(0, 0, 90, "#2d6cdf", 12, 9), 112, 60) + lab("Kordel", 156, 104, 11)
-    # Zopf
-    farben = ["#e2513b", "#23935a", "#f6c445"]
-    z = ""
-    for k in range(7):
-        y = 20 + k * 14
-        f = farben[k % 3]
-        if k % 2 == 0:
-            z += P(f"M-10 {y} Q0 {y+4} 10 {y+12}", "none", INK, 9) + P(f"M-10 {y} Q0 {y+4} 10 {y+12}", "none", f, 6)
-        else:
-            z += P(f"M10 {y} Q0 {y+4} -10 {y+12}", "none", INK, 9) + P(f"M10 {y} Q0 {y+4} -10 {y+12}", "none", f, 6)
-    o += G(z, 252, 10) + lab("Dreier-Zopf", 252, 140, 11)
-    # Fadenlegen
-    sp = "M0 0 " + " ".join(f"L{(1+k*.55)*math.cos(k*.45):.1f} {(1+k*.55)*math.sin(k*.45):.1f}" for k in range(38))
-    o += R(40, 150, 150, 40, "#ffffff", 6, INK, 1.6)
-    o += G(P(sp, "none", "#8b5cf6", 2.6), 72, 170) + G(P("M0 0 q8 -12 16 0 t16 0 t16 0 t16 0", "none", "#e2513b", 2.6), 104, 172)
-    o += lab("Fadenlegen", 115, 144, 11)
-    return o
-
-
-bild("knoten", knoten())
-
-
 def filzen():
     o = ""
     # Wollhaar mit Schuppen

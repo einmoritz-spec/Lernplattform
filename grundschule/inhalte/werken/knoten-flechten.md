@@ -4,7 +4,7 @@ bereich: textil
 klassen: 1, 2
 kurz: Überhandknoten und Schleife, Kordel drehen, Dreier-Zopf flechten, Bilder aus Fäden legen.
 lehrplan: th26-we-5, th10-we-6, pr-te-dah1
-bild: werken/knoten.svg
+bild: werken/ueberhandknoten-zeichnung.webp
 buch: oot 11–12, 16, 18, 21, 28, 38, 40 | lpwe10 14 | lpwe26 13 | webbri 1 | fhnwfl 1
 laender: th
 schlagworte: Knoten, Überhandknoten, Schuhbindeknoten, Schleife, Kordel, drehen, Flechten, Dreier-Zopf, Fadenlegen, Freundschaftsband, Schlüsselanhänger, Wolle, Feinmotorik
@@ -27,6 +27,8 @@ Anwendungsbereich: Spiele; Fächerbindung: Bewegung und Sport. Entwickeln: Faser
 Reflektieren: eigene Arbeiten präsentieren; Erprobung im Sportunterricht; darüber sprechen, welche anderen Textilien außer dem Ball im Sportunterricht eine Rolle spielen: Schwungtuch, Seile, Netze, Bänder, Tücher, Matten, Trampolin.
 
 ### Knoten
+![Überhandknoten (Foto: Parkis, Wikimedia Commons, CC BY-SA 3.0, Ausschnitt)](werken/ueberhandknoten-foto.webp)
+
 - **Überhandknoten (einfacher Knoten):** Er dient zum Anbinden oder Festknoten und – mit zwei Fäden – zur Fadenverlängerung [[lpwe10 14]]; der Endknoten gehört zum Vorbereiten des Fadens beim Nähen. [[lpwe26 13]]
 - **Schuhbindeknoten:** erst ein einfacher Knoten, dann eine **Schlaufe** mit einem Ende legen, das andere Ende herumführen und als zweite Schlaufe durch die Öffnung ziehen; beide Schlaufen fest ziehen. Er hält und lässt sich am Ende leicht wieder lösen; als Schmuck heißt er **Schleife**.
 
@@ -46,6 +48,8 @@ So entsteht ein **Zopf aus drei Strängen**: [[webbri 1]]
 3. **Abwechselnd** den linken und den rechten **äußeren Strang zur Mitte** legen.
 4. Das Ende wieder verknoten.
 
+![Dreier-Zopf Schritt für Schritt (Zeichnung: Stilfehler, Wikimedia Commons, CC BY-SA 3.0){ganz}](werken/zopf-zeichnung.webp)
+
 Zu zweit geht es leichter: Ein Kind hält die Stränge oberhalb des Knotens fest, das andere flicht. [[webbri 1]]
 
 Geflochten werden nicht nur Haare, sondern z. B. auch Körbe, Matten, Seile, Schnüre, Ledergürtel und Hefezöpfe. Das Flechten gilt als eines der ältesten Handwerke: Schon Umhang und Schuhe von „Ötzi“ waren teilweise geflochten. [[fhnwfl 1]]
@@ -57,7 +61,10 @@ Beim Fadenlegen werden Fäden geschnitten, gelegt und geklebt: [[lpwe26 13]]
 Auf festem Karton mit Bastelkleber arbeiten; Fäden nicht spannen, sondern auflegen.
 
 ## Bilder
-![Überhandknoten, Kordel und Dreier-Zopf](werken/knoten.svg)
+![Überhandknoten, gezeichnet (Zeichnung: Buz11, Wikimedia Commons, CC BY-SA 4.0, bearbeitet)](werken/ueberhandknoten-zeichnung.webp)
+![Dreier-Zopf in sieben Schritten (Foto: Chris 73, Wikimedia Commons, CC BY-SA 3.0)](werken/zopf-foto.webp)
+![Gedrehte Kordel](werken/kordel.svg)
+![Freies Fadenlegen: Welle und Spirale](werken/fadenlegen.svg)
 
 ## Unterrichtsideen
 ### Aus der Handreichung

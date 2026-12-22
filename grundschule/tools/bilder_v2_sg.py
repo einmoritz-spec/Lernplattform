@@ -356,38 +356,6 @@ def wolle_baumwolle():
     return o
 
 
-@bild("werken/knoten", 240, 160)
-def knoten():
-    o = ""
-    # Überhandknoten
-    k = "M10 60 C30 60 44 58 56 48 C68 36 58 22 48 30 C38 38 46 56 62 62 C78 68 92 62 104 62"
-    o += P(k, "none", INK, 8) + P(k, "none", GELB, 4.6)
-    o += T("Überhandknoten", 57, 92, 11, TXT, "middle", 800)
-    # Kordel (verdreht)
-    for i in range(8):
-        x = 136 + i * 11
-        o += P(f"M{x} 66 C{x + 4} 54 {x + 8} 54 {x + 11} 66", "none", INK, 7) + P(f"M{x} 66 C{x + 4} 54 {x + 8} 54 {x + 11} 66", "none", BLAU, 3.8)
-        o += P(f"M{x} 54 C{x + 4} 66 {x + 8} 66 {x + 11} 54", "none", INK, 7) + P(f"M{x} 54 C{x + 4} 66 {x + 8} 66 {x + 11} 54", "none", "#7fa7e6", 3.8)
-    o += T("Kordel", 180, 92, 11, TXT, "middle", 800)
-    # Dreier-Zopf
-    zopf = ""
-    for i in range(6):
-        y = 108 + i * 8
-        for j, f in enumerate([ROT, GELB, GRUEN]):
-            if (i + j) % 3 == 0:
-                zopf += P(f"M{24 + j * 0} {y}", "none", f, 0)
-    for i in range(7):
-        x = 20 + i * 12
-        f = [ROT, GELB, GRUEN][i % 3]
-        zopf += G(form(d_ell(0, 0, 8, 5), f, sh=False, sw=1.8), x, 126 + (4 if i % 2 else -4), 1, 30 if i % 2 else -30)
-    o += zopf + T("Dreier-Zopf", 57, 152, 11, TXT, "middle", 800)
-    # Fadenlegen
-    sp = "M180 126 m-14 0 a14 14 0 1 1 28 0 a10 10 0 1 1 -20 0 a6 6 0 1 1 12 0"
-    o += form(d_rr(136, 106, 88, 38, 6), "#ffffff", sh=False, sw=2.2) + P("M150 126 C154 116 158 116 162 126 S170 136 174 126", "none", ROT, 3) + P("M184 126 a10 10 0 1 1 20 0 a6 6 0 1 1 -12 0", "none", LILA, 3)
-    o += T("Fadenlegen", 180, 158, 11, TXT, "middle", 800)
-    return o
-
-
 @bild("werken/kran", 300, 200)
 def kran():
     o = schatten(150, 188, 110, 6)
