@@ -10,7 +10,7 @@ const { txt, txtBreite, satz, S, FARBE, PT, r2, baustein } = AB;
 const T = (t, o, c) => AB.satzSprache ? AB.satzSprache(t, o, c) : satz(t, o);
 const SW = "#111", TRENN = "#b9bec3", L = FARBE.loes;
 const st = id => ALLE().find(s => s.id === id);
-const liste = d => { const l = (d.karten || []).filter(st); return l.length ? l : [ALLE()[0].id]; };
+const liste = d => { const l = (d.karten || []).filter(st).sort((a, b) => st(a).nr - st(b).nr); return l.length ? l : [ALLE()[0].id]; };
 /* Bild einer Station: Zeichnung mit eigenen Maßen { b, h, svg } auf die Breite w */
 const bild = (B, x, y, w) => `<g transform="translate(${r2(x)} ${r2(y)}) scale(${Math.round(w / B.b * 1e4) / 1e4})">${B.svg}</g>`;
 const sym = (pfade, x, y, g, d = 2.1) => `<g transform="translate(${r2(x)} ${r2(y)}) scale(${Math.round(g / 24 * 1e4) / 1e4})" fill="none" stroke="${SW}" stroke-width="${d}" stroke-linecap="round" stroke-linejoin="round">${pfade}</g>`;
@@ -44,7 +44,7 @@ function karte(d, c, s, nr, H, klein) {
     const unten = H - fuss - 3, r = 5, xT = rand + 2 * r + 5, fw = 77;
     /* Versuche: erst messen, dann den freien Platz gleichmäßig verteilen */
     const block = (texte, w, op) => { let yy = 0, sv = ""; texte.forEach((t, i) => { if (i) yy += e * .3; const q = T(t, { ...o, ...op, w, x0: 0, y0: yy }, c); sv += q.svg; yy += q.h; }); return { svg: sv, h: yy }; };
-    const zeilen = s.versuche.map(v => {
+    const zeilen = s.versuche.filter(v => !v.extra || d.extra).map(v => {
       const pad = e * .75, wF = hilfen ? iw - 2 * r - 5 - 66 : fw, wi = wF - 2 * pad;
       const f = block([...v.frage.split("\n").map(t => `**${t}**`), ...(v.zusatz ? [v.zusatz] : [])], wi), ant = c.loes && v.loes ? T(v.loes, { ...o, size: fs * .85, farbe: L, w: wi, x0: 0, y0: f.h + e * .2 }, c) : null;
       const fh = f.h + (ant ? ant.h + e * .2 : 0) + 2 * pad * .7, fsvg = `<g transform="translate(${r2(pad)} ${r2(pad * .7)})">${f.svg}${ant ? ant.svg : ""}</g>`;
@@ -76,24 +76,29 @@ baustein("stationen", {
   ic: "M5 3h14v18H5zM5 8h14M9 12h6M9 16h6",
   /* halbe Seite: Blatt quer, damit zwei Karten aufrecht nebeneinander stehen */
   blatt: b => ({ ...AB.BOGEN_BLATT(), format: b.groesse === "halb" ? "quer" : "hoch" }), blattFolgt: true,
-  neu: () => ({ anw: "", karten: [ALLE()[0].id], ansicht: "hilfen", groesse: "ganz", fuellen: true, nr: 1, schrift: "andika", quelle: true }),
+  neu: () => ({ anw: "", karten: [ALLE()[0].id], ansicht: "hilfen", groesse: "ganz", fuellen: true, extra: false, nr: 1, schrift: "andika", quelle: true }),
   f: [
     { t: "eigen", k: "karten", l: "Stationen", wenn: () => ALLE().length > 1, html: d => { const an = new Set(liste(d)); return `<div class="ab-seg mehr raster" style="--sp:1" data-mehrliste="karten">${ALLE().map(s => `<button data-v="${s.id}" class="${an.has(s.id) ? "an" : ""}">${s.name}</button>`).join("")}</div>`; } },
     { t: "wahl", k: "ansicht", l: "Fassung", o: [["hilfen", "Bildhilfen"], ["gross", "Großes Bild"]] },
     { t: "wahl", k: "groesse", l: "Größe", o: [["ganz", "Ganze Seite"], ["halb", "Halbe Seite"]], gen: true },
     { t: "an", k: "fuellen", l: "Seite mit Kopien füllen", standard: true, wenn: d => d.groesse === "halb" },
+    /* Versuche mit extra: true sind Zusatzversuche und nur auf Wunsch dabei */
+    { t: "an", k: "extra", l: "Zusatzversuch", wenn: d => liste(d).some(id => st(id).versuche.some(v => v.extra)) },
     { t: "zahl", k: "nr", l: "Nummer", min: 1, max: 30, step: 1 },
     { t: "wahl", k: "schrift", l: "Schrift", o: [["andika", "Andika"], ["blatt", "Wie das Blatt"]] },
     { t: "an", k: "quelle", l: "Quelle angeben", standard: true },
   ],
   gen(d) { d.karten = liste(d); },
   render(d, c) {
-    const l = liste(d), halb = d.groesse === "halb", quer = AB.bogen(c, d).W > AB.bogen(c, d).H;
+    const l = liste(d), erste = st(l[0]).nr || 1;
+    /* andere Auswahl: Nummern wieder wie vorgesehen (jede Station behält ihre eigene) */
+    if (d._karten !== l.join()) { if (d._karten != null) d.nr = erste; d._karten = l.join(); }
+    const halb = d.groesse === "halb", quer = AB.bogen(c, d).W > AB.bogen(c, d).H;
     const sp = halb && quer ? 2 : 1, zeilen = halb && !quer ? 2 : 1, n = halb && d.fuellen !== false ? Math.ceil(l.length / 2) * 2 : l.length;
     return AB.kartenBogen(c, d, sp, zeilen, n, (i, w, h) => {
       const j = i % l.length, s = st(l[j]), q = d.quelle !== false && s.quelle ? 3.6 : 0;
       /* liegt der Kasten quer, wird die Karte gedreht – geschnitten wird genauso */
-      const dreh = w > h, bw = dreh ? h : w, bh = (dreh ? w : h) - q, k = bw / B, karteSvg = karte(d, c, s, (+d.nr || 1) + j, bh / k, halb);
+      const dreh = w > h, bw = dreh ? h : w, bh = (dreh ? w : h) - q, k = bw / B, karteSvg = karte(d, c, s, (+d.nr || erste) + (s.nr || 1) - erste, bh / k, halb);
       const innen = `<g transform="scale(${Math.round(k * 1e5) / 1e5})">${karteSvg}</g>` + (q ? txt(1, bh + q - .4, "Nach: " + s.quelle, { fam: d.schrift === "blatt" ? c.fam : "Andika", size: 6.5, farbe: FARBE.grau, ohneHilfe: true }) : "");
       return dreh ? `<g transform="translate(${r2(w)} 0) rotate(90)">${innen}</g>` : innen;
     });

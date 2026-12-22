@@ -4479,7 +4479,7 @@ function planerOeffnen(id, ansicht) {
 function bindeFelder(box, d, istBaustein) {
   const def = istBaustein && !wahlFrei ? B[d.typ] : null;
   const ziel = el => el.dataset.ziel === "doc" ? doc : d;
-  const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) { delete d.buch; def.gen(d); if (def.blattFolgt) kopfFuerBogen(d); } };
+  const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) { delete d.buch; def.gen(d); if (def.blattFolgt) { kopfFuerBogen(d); setTimeout(() => zeigeEig()); } } };
   /* Aufgabentyp & Co. umgeschaltet: Aufgabenstellung und Forscherfrage passen sich an (AB.anwAbgleich); Texte und Zahlen tippen gehört nicht dazu */
   const mitAbgleich = (el, k) => istBaustein && def?.gen && ziel(el) === d && !["anw", "frageText"].includes(k) && !el.matches?.("input[type=text], input[type=number], textarea, .ab-ce, [data-sl]");
   const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen);
