@@ -43,7 +43,7 @@ function karte(d, c, s, nr, H, klein) {
   for (let fs = hilfen ? 17.5 : einer ? 19 : 16; fs >= 9; fs -= .5) {
     const e = fs * PT, o = { fam, size: fs, farbe: SW, lh: 1.4 };
     let y = yT, svg = "";
-    if (!hilfen && s.bild) { const bw = Math.min(einer ? 140 : klein ? 66 : 76, (einer ? 104 : klein ? 56 : 66) * s.bild.b / s.bild.h), bh = bw * s.bild.h / s.bild.b; y += 2.5; svg += bild(s.bild, (B - bw) / 2, y, bw); y += bh + 1; }
+    if (!hilfen && s.bild) { const bw = Math.min((einer ? 140 : klein ? 66 : 76) * (s.bild.breit || 1), (einer ? 104 : klein ? 56 : 66) * s.bild.b / s.bild.h), bh = bw * s.bild.h / s.bild.b; y += 2.5; svg += bild(s.bild, (B - bw) / 2, y, bw); y += bh + 1; }
     const m = T(`**${s.sozial === "allein" ? "Du brauchst:" : "Ihr braucht:"}** ${d.extra && s.brauchtExtra || s.braucht}`, { ...o, w: iw, x0: rand, y0: y + 1.5, align: "mitte" }, c); svg += m.svg; y += m.h + 4.5;
     const unten = H - fuss - 3, r = 5, vorn = einer ? 0 : 2 * r + 5, xT = rand + vorn, fw = 77;
     /* Versuche: erst messen, dann den freien Platz gleichmäßig verteilen */
