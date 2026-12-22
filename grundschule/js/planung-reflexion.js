@@ -12,7 +12,7 @@
   }
   const label = it => typeof it === "string" ? it : it.t;
   /* Kriterienkataloge aus planung-literatur.json (Meyer, Helmke, Peschel …): je { titel, kurzname, tip, quelle, seite, linkTitel, beleg, items } */
-  const KATALOGE = ["meyer", "helmke", "peschel"];
+  const KATALOGE = ["meyer", "helmke", "peschel", "fauth"];
   const katalog = (LIT, id) => KATALOGE.includes(id) ? LIT[id] : null;
   const stufeText = (it, v) => `Stufe ${v}${it.stufen?.[v] ? " – " + it.stufen[v] : ""}`;
 

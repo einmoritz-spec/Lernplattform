@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Gräser, Wiesenblumen, Insekten und Kleintiere – die Wiese als Lebensgemeinschaft.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/wiese.svg
-buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | hewies 2–3 | lnvbr 10–11 | laf 30
+buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | hewies 2–3 | lnvbr 10–11 | laf 30 | blaseio15 82
 schlagworte: Wiese, Gräser, Löwenzahn, Gänseblümchen, Klee, Margerite, Insekten, Heuschrecke, Schmetterling, Regenwurm, Mähen, Blühwiese, Becherlupe
 ---
 ## Sachinfo
@@ -69,6 +69,7 @@ Mit Kescher über die Wiese streifen (10 Züge), Tiere in Becherlupen betrachten
 - **Heuschrecken-Konzert:** Zirp-Geräusche hören.
 - **Wiesen-Panorama:** Gemeinsames Bild mit Stockwerken.
 - **Wiesen-Experten:** Kinder bereiten Kurzvorträge zu einer Tier- oder Pflanzenart vor.
+- **Sachzeichnen:** Eine Wiesenpflanze genau zeichnen und beschriften, mit Einzelheiten wie der Blütenform. Pflanzen gehen leichter als Tiere, weil sie stillhalten. [[blaseio15 82]]
 
 ## Spiele und Methoden
 - **Wiesenrätsel:** Wer bin ich? (Tiere und Pflanzen)

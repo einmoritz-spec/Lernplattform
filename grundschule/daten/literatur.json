@@ -23680,7 +23680,7 @@
     "kurz": "Gebauer & Simon: Inklusiver SU",
     "titel": "Inklusiver Sachunterricht konkret: Chancen, Grenzen, Perspektiven",
     "autoren": "Gebauer, M.; Simon, T.",
-    "verlag": "Zeitschrift für Inklusion",
+    "verlag": "widerstreit-sachunterricht.de",
     "jahr": "2012",
     "isbn": "",
     "fach": "sachunterricht",
@@ -23696,8 +23696,10 @@
         "Simon, T."
       ],
       "zs": {
-        "name": "Zeitschrift für Inklusion"
-      }
+        "name": "widerstreit-sachunterricht",
+    "heft": "18"
+   },
+   "url": "https://www.widerstreit-sachunterricht.de"
     }
   },
   {
@@ -23839,7 +23841,7 @@
         "hrsg": [
           "Burk, K.",
           "Rauterberg, M.",
-          "Schonknecht, G."
+          "Schönknecht, G."
         ],
         "titel": "Schule außerhalb der Schule. Lehren und Lernen an außerschulischen Orten",
         "seiten": "86–98"

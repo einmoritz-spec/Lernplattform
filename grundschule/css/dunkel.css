@@ -153,3 +153,7 @@ html.gs-dunkel .wbl-seg button.an{background:var(--linie);box-shadow:0 0 0 1px r
 html.gs-dunkel .wbl-oeffnen{color:var(--tinte)}
 html.gs-dunkel .wbl-weg{color:var(--grau)}
 html.gs-dunkel .wbl-weg:hover{color:var(--tinte);background:var(--karte)}
+html.gs-dunkel .dg-k{background:var(--karte);box-shadow:0 1px 3px rgba(0,0,0,.4)}
+html.gs-dunkel .dg-gr{background:transparent;box-shadow:none}
+html.gs-dunkel :is(.dg-gr,.dg-m){border-top-color:rgba(255,255,255,.12)}
+html.gs-dunkel .dg-such{background:transparent;border-color:rgba(255,255,255,.2)}

@@ -861,5 +861,49 @@
         ]
       }
     ]
+  },
+  "fauth": {
+    "quelle": "fauth18",
+    "seite": "9–13",
+    "titel": "Kognitive Aktivierung",
+    "kurzname": "Aktivierung",
+    "tip": "Kognitive Aktivierung (Fauth und Leuders)",
+    "linkTitel": "Fauth und Leuders: Kognitive Aktivierung im Unterricht",
+    "beleg": "Fauth und Leuders (2018)",
+    "grundlage": "Merkmale kognitiver Aktivierung",
+    "items": [
+      {
+        "t": "Die Aufgaben knüpften an Erfahrungen und Verständnis der Kinder an",
+        "art": "skala"
+      },
+      {
+        "t": "Die Kinder mussten nachdenken, statt ein Schema abzuarbeiten",
+        "art": "skala"
+      },
+      {
+        "t": "Es gab mehrere Wege oder Lösungen",
+        "art": "skala"
+      },
+      {
+        "t": "Die Kinder haben in eigenen Worten erklärt und begründet",
+        "art": "skala"
+      },
+      {
+        "t": "Im Gespräch standen Ansichten einander gegenüber",
+        "art": "skala"
+      },
+      {
+        "t": "Mit Vorstellungen und Schwierigkeiten der Kinder habe ich weitergearbeitet",
+        "art": "skala"
+      },
+      {
+        "t": "Ich habe zwischendurch geprüft, was verstanden ist",
+        "art": "skala"
+      },
+      {
+        "t": "Bei schweren Aufgaben blieb kein Kind allein",
+        "art": "skala"
+      }
+    ]
   }
 }

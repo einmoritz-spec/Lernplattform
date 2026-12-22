@@ -1385,6 +1385,9 @@ def main():
     import klassenleben   # Unterricht gestalten › Klassenleben (inhalte/klassenleben/*.md)
     klassenleben.BLATT = blatt_finden
     FEHLER.extend(klassenleben.main())
+    import didaktik   # Grundlagen im Bereich Didaktik (inhalte/didaktik/*.md)
+    ABSCHNITT_KEY[0] = None
+    didaktik.main(ROOT, md, inline, frontmatter, AKTUELL, FEHLER)
     for f in FEHLER:
         print("  !", f)
     # Bilderindex für den Bildbrowser (Galerie, Bild einfügen) gleich mit erneuern
