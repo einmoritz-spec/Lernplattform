@@ -1762,7 +1762,7 @@ function bibExtraNeu() {
 function bibDaten() {
   let out = []; const tf = themenFaecher();
   const thBer = (fk, f) => f.themen.map(t => ({ name: t.themaName, id: `f:${fk}/${t.thema}`,
-    recs: t.eintraege.map((e, i) => AB.themenEintragAus?.(e) ? null : ({ typ: e.typ, preset: `${fk}|${t.thema}|${i}`, name: e.name, ic: e.ic || B[e.typ]?.ic, such: (e.name + " " + f.name + " " + t.themaName).toLowerCase() })).filter(Boolean) })).filter(b => b.recs.length);
+    recs: t.eintraege.map((e, i) => AB.themenEintragAus?.(e) ? null : ({ typ: e.typ, preset: `${fk}|${t.thema}|${i}`, name: e.name, ic: e.ic || B[e.typ]?.ic, such: (e.name + " " + (e.such || "") + " " + f.name + " " + t.themaName).toLowerCase() })).filter(Boolean) })).filter(b => b.recs.length);
   const eg = ABSpeicher.eigene("baustein");
   if (eg.length) out.push({ key: "eigene", name: "Meine Bausteine", eigene: eg, bereiche: [] });
   for (const [k, n] of KAT) {

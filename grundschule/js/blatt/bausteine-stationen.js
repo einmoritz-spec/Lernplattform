@@ -111,7 +111,7 @@ baustein("stationen", {
 /* Editor: beim jeweiligen Thema */
 AB.themenBausteine ||= [];
 for (const s of ALLE()) {
-  const e = { name: "Station: " + s.name.replace(/^(Der|Die|Das) /, ""), typ: "stationen", ic: AB.B.stationen.ic, d: { karten: [s.id], nr: s.nr || 1 } };
+  const e = { name: "Station: " + s.name.replace(/^(Der|Die|Das) /, ""), such: s.such, typ: "stationen", ic: AB.B.stationen.ic, d: { karten: [s.id], nr: s.nr || 1 } };
   const t = AB.themenBausteine.find(t => t.fach === s.fach && t.thema === s.thema);
   if (t) t.eintraege.push(e);
 }
