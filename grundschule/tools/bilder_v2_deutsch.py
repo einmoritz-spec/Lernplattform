@@ -284,10 +284,11 @@ def elfchen():
 @bild("deutsch/brief", 240, 160)
 def brief():
     o = schatten(120, 146, 96, 5)
+    # Vorderseite: Absender oben links, Briefmarke oben rechts, Empfänger unten rechts (Lasche ist hinten)
     o += form(d_rr(26, 32, 188, 110, 8), "#ffffff", "#eef2f7", dx=-3, dy=-3, sw=2.6,
-              innen=P("M26 32 L120 96 L214 32", "none", "#cbd5e1", 2.4) + T("Liebe Oma,", 42, 128, 13, "#6b7280", "start", 700))
-    o += P("M26 32 L120 96 L214 32", "none", INK, 2.6)
-    o += form(d_rr(178, 42, 24, 30, 3), ROT, sw=2, innen=L(184, 52, 196, 52, "#fff", 2) + L(184, 60, 196, 60, "#fff", 2))
+              innen="".join(T(t, 38, 50 + i * 10, 8, "#6b7280", "start", 700) for i, t in enumerate(["Mia Berger", "Lindenweg 4", "99084 Erfurt"]))
+              + "".join(T(t, 112, 100 + i * 14, 11.5, TXT, "start", 700) for i, t in enumerate(["Rosa Berger", "Gartenstraße 12", "04109 Leipzig"])))
+    o += form(d_rr(176, 42, 26, 32, 2), ROT, sw=2, innen=L(183, 53, 195, 53, "#fff", 2) + L(183, 61, 195, 61, "#fff", 2))
     return o
 
 

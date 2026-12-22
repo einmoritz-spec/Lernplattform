@@ -24483,5 +24483,65 @@
       }
     },
     "web": true
+  },
+  {
+    "id": "dpumschl",
+    "kurz": "Deutsche Post: Briefumschlag beschriften",
+    "titel": "Briefumschlag richtig adressieren",
+    "autoren": "",
+    "verlag": "Deutsche Post",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.deutschepost.de/de/b/briefumschlag-richtig-beschriften.html",
+    "apa": {
+      "org": "Deutsche Post",
+      "ohneJahr": true,
+      "url": "https://www.deutschepost.de/de/b/briefumschlag-richtig-beschriften.html"
+    },
+    "web": true
+  },
+  {
+    "id": "dpgrund",
+    "kurz": "Post und Schule: Wie schreibe ich einen Brief?",
+    "titel": "Wie schreibe ich einen Brief? (Post und Schule, Grundschule)",
+    "autoren": "",
+    "verlag": "Deutsche Post",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.deutschepost.de/dam/jcr:80e75cb4-cf9a-4c8f-b002-37624e570aec/DP_Post_Schule_Downloadpaket_Grundschule_RZ_06.pdf",
+    "apa": {
+      "org": "Deutsche Post",
+      "ohneJahr": true,
+      "url": "https://www.deutschepost.de/dam/jcr:80e75cb4-cf9a-4c8f-b002-37624e570aec/DP_Post_Schule_Downloadpaket_Grundschule_RZ_06.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "wfgruss",
+    "kurz": "Wirtschaftsforum: Kein Komma nach der Grußformel",
+    "titel": "Darum gehört kein Komma hinter „Mit freundlichen Grüßen“",
+    "autoren": "",
+    "verlag": "Wirtschaftsforum",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.wirtschaftsforum.de/tipps/darum-gehoert-kein-komma-hinter-mit-freundlichen-gruessen",
+    "apa": {
+      "org": "Wirtschaftsforum",
+      "ohneJahr": true,
+      "url": "https://www.wirtschaftsforum.de/tipps/darum-gehoert-kein-komma-hinter-mit-freundlichen-gruessen"
+    },
+    "web": true
   }
 ]
