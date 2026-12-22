@@ -1,0 +1,865 @@
+{
+  "gus": {
+    "quelle": "tlgus",
+    "modell_seite": "53",
+    "anlaesse": [
+      "Interesse und Betroffenheit der Schüler*innen",
+      "Lehrpläne und andere curriculare Vorgaben",
+      "Fachdidaktische Erkenntnisse, Modelle & Konzeptionen",
+      "Akute Anlässe lebensweltlicher Relevanz"
+    ],
+    "klafki": {
+      "seite": "138",
+      "einleitung": "Die Güte der auszuwählenden Sachen und Sachverhalte ließe sich dann unterrichtsnah, beispielsweise im Sinne von Klafkis Grundfragen der Didaktischen Analyse (1963/1970), sachunterrichtsdidaktisch konkret ermitteln und begründen:",
+      "fragen": [
+        {
+          "id": "gegenwart",
+          "name": "Gegenwartsbedeutung",
+          "t": "Sind sie für Kinder im Hier und Jetzt lebensweltlich bedeutsam (Gegenwartsbedeutung), ebenso für ihr zukünftiges Verhalten?"
+        },
+        {
+          "id": "zukunft",
+          "name": "Zukunftsbedeutung",
+          "t": "Sind sie und das daran Gelernte und Verstandene anschlussfähig für das weitere schulische Lernen (Zukunftsbedeutung)?"
+        },
+        {
+          "id": "struktur",
+          "name": "Sachstruktur",
+          "t": "Sind sie darin und darüber hinaus bildungsrelevant: für Sach- und Weltverstehen sowie Sach- und Welthandeln strukturgebend (Sachstruktur)?"
+        },
+        {
+          "id": "exemplar",
+          "name": "Exemplarität",
+          "t": "Sind sie qualitativ exemplarisch, sowohl in den Sachen und Sachverhalten elementar (zeigen am Konkreten das Besondere und Allgemeine der Sachen und Sachverhalte) als auch in dem Sach- und Weltverhältnis fundamental (lassen am Besonderen der Sache das Allgemeine erkennbar, einsichtig und bildendend wirksam werden) (Exemplarität)?"
+        },
+        {
+          "id": "zugang",
+          "name": "Zugänglichkeit",
+          "t": "Und sind sie unterrichtlich auf vielfältige Weise zugänglich sowie in der inhaltlichen Ausgestaltung ergiebig (Zugänglichkeit)?"
+        }
+      ]
+    },
+    "phasen": [
+      {
+        "nr": 1,
+        "name": "Sachauslese – Sachklärung",
+        "seite": "54",
+        "boxen": [
+          9
+        ],
+        "felder": [
+          {
+            "id": "anlass",
+            "name": "Anlass der Auswahl",
+            "art": "anlass",
+            "seite": "54"
+          },
+          {
+            "id": "sachauslese",
+            "name": "Sachauslese",
+            "seite": "129",
+            "kap": 9
+          },
+          {
+            "id": "klafki",
+            "name": "Grundfragen der Didaktischen Analyse",
+            "art": "klafki",
+            "seite": "138"
+          },
+          {
+            "id": "sachklaerung",
+            "name": "Sachklärung",
+            "seite": "129",
+            "kap": 9,
+            "art": "sach"
+          }
+        ]
+      },
+      {
+        "nr": 2,
+        "name": "Inhaltsthematischer Intentionskomplex",
+        "seite": "54",
+        "boxen": [
+          10,
+          11,
+          12
+        ],
+        "felder": [
+          {
+            "id": "bildungsinhalte",
+            "name": "Bildungsinhalte und Bildungsziele bestimmen",
+            "seite": "141",
+            "kap": 10
+          },
+          {
+            "id": "kompetenzen",
+            "name": "Kompetenzen festlegen",
+            "seite": "161",
+            "kap": 11,
+            "art": "kompetenzen"
+          },
+          {
+            "id": "zielebenen",
+            "name": "Ziele festlegen",
+            "art": "zielebenen",
+            "seite": "172",
+            "kap": 11
+          },
+          {
+            "id": "lernziele",
+            "name": "Lernziele formulieren",
+            "seite": "161",
+            "kap": 11,
+            "art": "liste"
+          },
+          {
+            "id": "themen",
+            "name": "Unterrichtsthemen entwerfen",
+            "seite": "181",
+            "kap": 12
+          }
+        ]
+      },
+      {
+        "nr": 3,
+        "name": "Methodischer Organisationskomplex",
+        "seite": "54",
+        "boxen": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "felder": [
+          {
+            "id": "methoden",
+            "name": "Unterrichtsmethoden ermitteln",
+            "seite": "197",
+            "kap": 13
+          },
+          {
+            "id": "orgziele",
+            "name": "Methoden- & Organisationsziele festlegen",
+            "seite": "197",
+            "kap": 13
+          },
+          {
+            "id": "medien",
+            "name": "Medien auswählen und einbinden",
+            "seite": "215",
+            "kap": 14
+          },
+          {
+            "id": "situationen",
+            "name": "Unterrichtssituationen antizipieren und gestalten",
+            "seite": "227",
+            "kap": 15
+          },
+          {
+            "id": "lernaufgaben",
+            "name": "Lernaufgaben konstruieren",
+            "seite": "241",
+            "kap": 16,
+            "art": "liste"
+          }
+        ]
+      },
+      {
+        "nr": 4,
+        "name": "Verbindliche Struktur der Unterrichtseinheit",
+        "seite": "54",
+        "boxen": [],
+        "felder": [
+          {
+            "id": "artikulation",
+            "name": "Artikulation festlegen",
+            "seite": "54",
+            "art": "stunden"
+          }
+        ]
+      },
+      {
+        "nr": 5,
+        "name": "Evaluativer Reflexions- und Bewertungskomplex",
+        "seite": "55",
+        "boxen": [
+          17
+        ],
+        "felder": [
+          {
+            "id": "momente",
+            "name": "Momente evaluativer Aufmerksamkeit",
+            "seite": "263",
+            "kap": 17
+          },
+          {
+            "id": "beobachtung",
+            "name": "Beobachtungsschwerpunkte",
+            "art": "module",
+            "quelle": "kahlert",
+            "seite": "272"
+          },
+          {
+            "id": "leistung",
+            "name": "Maßnahmen der Leistungsfeststellung und -bewertung",
+            "seite": "263",
+            "kap": 17
+          }
+        ]
+      }
+    ],
+    "boxen": [
+      {
+        "titel": "Sachen auslesen und klären",
+        "seite": 139,
+        "kinder": [
+          "Inwiefern können die Schüler*innen die Sachen und Sachverhalte mit eigenen Erfahrungen verbinden? Kommen sie in ihrer Lebenswelt vor? Worin liegt für sie persönlich die Bedeutsamkeit dieser Sachen gegenwärtig und/oder zukünftig?",
+          "Welche Vorstellungen und welches Wissen haben die Schüler*innen bereits zu den Sachen: zu deren Existenz und Bedeutung, Begriffen und Konzepten, Wirkungen und Wert?",
+          "Welche Motivation, welche Interessen bringt die Schüler*innen in Bezug auf diese Sachen und Sachverhalte mit?",
+          "Können die Schüler*innen achtsam und eigenverantwortlich mit den Sachen umgehen?"
+        ],
+        "sache": [
+          "Sind die Sachen und Sachverhalte konstitutiv für das Verständnis, wie die Welt beschaffen ist, und das Wissen darüber sach- und zeitgemäß?",
+          "Sind sie lebensweltlich relevant, typisch und zugänglich? Sind sie real (also nicht fiktiv oder spekulativ), originär vorhanden und phänomenal wahrnehmbar?",
+          "Ist ihre existenzielle Einmaligkeit und Qualität, Organisation und Geschichte (Herkunft), Wirkung und Bedeutung medial darstellbar?",
+          "Erfordern sie Achtsamkeit und einen verantwortlichen Umgang?"
+        ],
+        "dinge": [
+          "Welche Dinge und Materialien sind als Gegenstände der Sachen und Sachverhalte geeignet? Welche Vorstellungen zu den Sachen erzeugen sie? Inwiefern verweist deren Gestaltung und Handhabung auf die Sachen?",
+          "Welche Eigenschaften der Dinge und Materialien können den Blick und das Verständnis der Sachen und Sachverhalte beeinträchtigen, überspielen, verhindern?",
+          "Inwiefern können die Dinge und Materialien selbst bildungsrelevanten werden?",
+          "Was ist beim Umgang mit den Dingen und Materialien bezüglich Sicherheit, Werterhalt, Pflege und Kosten zu beachten?"
+        ],
+        "ich": [
+          "Kann ich die (Auslese und Klärung der) Sachen und Sachverhalte mit eigenen Erfahrungen verbinden? Wo lagen mit Blick auf meine Erfahrungen Probleme/Herausforderungen/Irritationen, die ich bei meinen Entscheidungen beachten sollte?",
+          "Habe ich die bestmögliche Auswahl der zu behandelnden Sachen getroffen hinsichtlich ihrer lebensweltlichen Relevanz und potentiellen Bildungswirkung? Woran erkenne ich das?",
+          "Verbinde ich hinreichend umfangreiche theoretische Kenntnisse und Phänomenvorstellungen, um die Sachen zu verstehen und sachgemäß mit ihnen umzugehen?",
+          "Worin liegt für mich persönlich deren Bedeutsamkeit gegenwärtig und zukünftig?"
+        ],
+        "kap": 9
+      },
+      {
+        "titel": "Bildungsinhalte bestimmen",
+        "seite": 159,
+        "kinder": [
+          "Inwiefern können die Schüler*innen die Bildungsinhalte mit eigenen Erfahrungen verbinden? Kommen sie in ihrer Lebenswelt vor? Worin liegt für sie persönlich die Bedeutsamkeit dieser Inhalte gegenwärtig und/oder zukünftig?",
+          "Welche Vorstellungen haben die Schüler*innen zu den Phänomenen, zu den Begriffen und Konzepten? Welche weiteren Vorstellungen über die fachliche Bedeutung hinaus können für die Schüler*innen bildungsrelevant sein?",
+          "Welche Motivation, welche Interessen bringt die Schüler*innen in Bezug auf diese Bildungsinhalte mit?",
+          "Was müssen die Schüler*innen denken, wissen, kennen, als Erfahrung bereits gemacht haben, um sich die Inhalte zu erschließen?"
+        ],
+        "sache": [
+          "Sind die Bildungs- und Lerninhalte konstitutiv für das Verständnis, wie die Welt und die (jeweils ausgelesenen) Sachen und Sachverhalte in ihr beschaffen sind?",
+          "Sind sie lebensweltlich relevant, typisch und zugänglich? Sind sie realitätshaltig und lassen sich phänomenal erschließen?",
+          "Sind die Bildungsinhalte exemplarisch, im Idealfall paradigmatisch? Lassen sie das Allgemeine am Besonderen wie die Einmaligkeit der Sachen und Sachverhalte erkennen und würdigen?",
+          "Ermöglichen sie fundamentale Einsichten und Erkenntnisse bezüglich der eigenen Person und für zukünftiges individuelles wie gemeinschaftlich verantwortetes Handeln?"
+        ],
+        "dinge": [
+          "Welche unterschiedlichen Materialien sind für die Erschließung und das Verständnis der Bildungs- und Lerninhalte geeignet?",
+          "Welche Dinge können exemplarische Beispiele, Modelle oder Werkzeuge für die Bildungs- und Lerninhalte sein?",
+          "Kann das Material selbst Bildungsinhalte generieren?",
+          "Wie konstituieren die Materialien die Inhalte (mit)? Welche Wirkungen und Nebenwirkungen üben sie auf die Inhalte aus (Fokussierungen, Limitierungen, Ablenkungen)?"
+        ],
+        "ich": [
+          "Kann ich die (Bestimmung der) Bildungsinhalte mit eigenen Erfahrungen verbinden? Wo lagen mit Blick auf meine Erfahrungen Probleme/Herausforderungen/Irritationen in der Bestimmung der Bildungsinhalte, die ich bei meinen Entscheidungen beachten soll?",
+          "Welche individuellen Vorstellungen, Überzeugungen und Werthaltungen, welche theoretischen Kenntnisse – Wissen über Konzepte, Modelle, Theorien – verbinde ich mit diesen Bildungsinhalten? Welche haben mir (besonders) geholfen, diese sachunterrichtsdidaktisch zu durchdringen?",
+          "Welche Emotionen kann ich in Bezug auf diesen Bildungsinhalt bei mir identifizieren? Finde ich sie interessant, gut zu erfassen, möchte ich mich mit ihnen beschäftigen? Behindern oder beflügeln sie mich?",
+          "Wo liegen mit Blick auf meine Erfahrungen, Vorstellungen, Überzeugungen und Theoriekenntnisse Probleme/Herausforderungen/Irritationen im Umgang mit den Bildungsinhalten, die ich bei meinen Entscheidungen beachten sollte?"
+        ],
+        "kap": 10
+      },
+      {
+        "titel": "Ziele festlegen und formulieren",
+        "seite": 179,
+        "kinder": [
+          "Sind die Lernziele so festgelegt und formuliert, dass alle Schüler*innen entsprechend ihrer individuellen Lernvoraussetzungen sie erreichen können und individuelle Lernfortschritte erleben?",
+          "Inwieweit sind die Schüler*innen an der Zielfestlegung und -formulierung beteiligt, sodass es schülerintendierte Lernziele, d. h. tatsächlich eigene Lernziele der Schüler*innen sind?",
+          "Inwiefern tragen die festgelegten und formulierten Ziele zum individuellen Weiterlernen der Schüler*innen bei?"
+        ],
+        "sache": [
+          "Beziehen sich die Lernziele auf den ausgewiesenen Bildungsinhalt und die Kompetenz(en) im Sinne des inhaltsthematischen Komplexes?",
+          "Sind die Lernziele sachangemessen formuliert?",
+          "Bauen die zu erreichenden Lernziele dem Bildungsinhalt entsprechend aufeinander auf?",
+          "Passen meine Lernziele zur übergeordneten Kompetenz, dem Bildungsziel?",
+          "Führen die Lernziele zum Verstehen des Bildungsinhalts?"
+        ],
+        "dinge": [
+          "Wie sind das Verhältnis und die Passung von Lernziel und Material?",
+          "Sind die Materialien zur Zielerreichung ‚gemacht‘ bzw. hergerichtet?",
+          "Soll das Material selbst als Lernziel fungieren?",
+          "Welche ‚Aufgabe‘ hat das Material im Rahmen der Lernzielerreichung?",
+          "Ist die Zielerreichung hinreichend auf das vorhandene Material abgestimmt?"
+        ],
+        "ich": [
+          "Ist meine gewählte Form der Lernzielfestlegung (zielgleich/zieldifferent) den Lernvoraussetzungen/der Heterogenität meiner Lerngruppe gegenüber angemessen ausgewählt?",
+          "Habe ich die überfachlichen Lernziele im Sinne einer multikriterialen Zielerreichung hinreichend berücksichtigt, sodass sie das weiterführende Lernen der Schüler*innen fördern?",
+          "Sind meine Zielformulierungen eindeutig und konkret, aber gleichzeitig nicht zu eng und kleinschrittig?",
+          "An welchen Stellen/Entscheidungspunkten hatte ich Probleme, stellten sich mir besondere Herausforderungen, die ich beachten und in mein künftiges Handeln einbeziehen sollte?"
+        ],
+        "kap": 11
+      },
+      {
+        "titel": "Unterrichtsthemen entwerfen",
+        "seite": 195,
+        "kinder": [
+          "Hat dieses Unterrichtsthema im Leben der Schüler*innen bereits eine sinnstiftende und sinnkonstituierende Rolle gespielt? In welchen Zusammenhängen konnten sie zu diesem Unterrichtsthema Erfahrungen sammeln?",
+          "Inwiefern kann dieses Unterrichtsthema zur Auseinandersetzung motivieren?",
+          "Inwiefern knüpft diese Unterrichtsthema an die Interessen, Erfahrungen, Vorkenntnisse, Vorstellungen, Lebenswelten der Schüler*innen an?",
+          "Was müssen Schüler*innen denken, wissen, kennen, als Erfahrung bereits gemacht haben, um die fachliche Bedeutung des Unterrichtsthemas zu erschließen?"
+        ],
+        "sache": [
+          "Berücksichtigt das Unterrichtsthema die Anforderungen der Bildungsinhalte und Bildungsziele, die Erwartungen der Lernziele und Kompetenzen sowie die lebensweltliche und individuelle Relevanz für Schüler*innen und deren Interessen?",
+          "Ist das Unterrichtsthema exemplarisch, im Idealfall paradigmatisch (theoriebestimmt)?",
+          "Lässt das Unterrichtsthema die Einmaligkeit der Sachen und Sachverhalte erkennen und würdigen.",
+          "Ist das Unterrichtsthema lebensweltlich repräsentiert und typisch?",
+          "Ist das Unterrichtsthema realitätshaltig und lässt sich phänomenal erschließen?"
+        ],
+        "dinge": [
+          "Wie ist das Verhältnis von Unterrichtsthema und Material?",
+          "Kann das Material selbst das Unterrichtsthema sein?",
+          "Soll das Material ein exemplarisches Beispiel, Modell oder Werkzeug für das eigentliche Unterrichtsthema bereitstellen?",
+          "Welche unterschiedlichsten Materialien lassen sich für das Unterrichtsthema rekrutieren?",
+          "Wie konstituiert das Material das Unterrichtsthema (mit)?",
+          "Wie richtet die Auswahl der Materialien das Unterrichtsthema aus (Fokussierungen, Limitierungen, Übergänge zu anderen Themen)?"
+        ],
+        "ich": [
+          "Kann ich das (Entwerfen dieses) Unterrichtsthemas und der thematischen Struktur dieser Unterrichtsreihe mit eigenen Erfahrungen verbinden? Wo lagen mit Blick auf meine Erfahrungen Probleme/Herausforderungen/Irritationen, die ich bei meinen Entscheidungen beachten sollte?",
+          "Wird dieses Unterrichtsthema den Kriterien guter Unterrichtsthemen gerecht, um für die Schüler*innen und für mich Aufmerksamkeit zu wecken, Themenbewusstsein zu erzeugen und uns zur Auseinandersetzung mit diesem Unterrichtsthema zu stimulieren?",
+          "Ist die thematische Struktur der Unterrichtseinheit aus Sicht der Sache und des Lernstandes der Kinder logisch aufgebaut?",
+          "Welche Vorstellungen und Überzeugungen leiten den Entwurf dieses Unterrichtsthemas und der Reihenstruktur? Warum finde ich bestimmte Formulierungen/logische Anordnungen geeigneter als andere?"
+        ],
+        "kap": 12
+      },
+      {
+        "titel": "Unterrichtsmethoden ermitteln",
+        "seite": 213,
+        "kinder": [
+          "Welche Kenntnisse und Erfahrungen zu den ausgewählten Unterrichtsmethoden bringen die Schüler*innen bereits mit?",
+          "Inwiefern müssen einzelne Schüler*innen in der Umsetzung der Methoden unterstützt werden (visuell, auditiv, in der technischen Umsetzung, in der Planung der Arbeitstätigkeiten, in der Arbeit mit anderen Schüler*innen)?",
+          "Inwiefern entspricht die Lernumgebung, räumliche Gestaltung den Bedingungen zur Anwendung der gewählten Methoden?"
+        ],
+        "sache": [
+          "Entsprechen die ausgewählten Unterrichtsmethoden den ausgewiesenen Lernzielen und Kompetenzen im Sinne des inhaltsthematischen Intentionskomplexes? Zeigen sie (exemplarisch) das Einmalige und das Allgemeine der Sachen? Sind sie sachgemäß?",
+          "Helfen sie den Schüler*innen, die Sachen und Sachverhalte zielbezogen zu erfahren und zu erleben, selbst zu erkennen, sich vorzustellen, zu verstehen, sachgemäß und verantwortlich zu verwenden? Fördern sie die Entwicklung metakognitive Prozesse?",
+          "Welche bildungsrelevanten Wirkungen werden von ihnen erwartet?",
+          "Wird zwischen Methoden des Lernens, Lehrens und der Unterrichtsorganisation differenziert und deren Wechselwirkung beachtet?"
+        ],
+        "dinge": [
+          "Welche Materialien erfordern die ausgewählten Unterrichtsmethoden? Welche Alternativen sind geeignet?",
+          "Wie voraussetzungsreich ist das Material? Welches (Vor-)Wissen und Können ist für die methodische Verwendung nötig?",
+          "Kann das Material selbst Methodisches anregen oder generieren? Ist es multi- oder monofunktional entworfen?",
+          "Welche Wirkungen und Nebenwirkungen üben die Materialien auf die Methoden aus (Fokussierungen, Limitierungen, Ablenkungen)?"
+        ],
+        "ich": [
+          "Kann ich die (Auswahl der) Unterrichtsmethoden mit eigenen Erfahrungen verbinden? Wo lagen mit Blick auf meine Erfahrungen Probleme/Herausforderungen/Irritationen, die ich bei meinen Entscheidungen beachten sollte?",
+          "Wie fühle ich mich im Umgang mit diesen Methoden? Fühle ich mich sicher und kompetent? Bin ich motiviert, diese Methoden anzuwenden?",
+          "Habe ich ausreichende theoretische (fachdidaktische) Kenntnisse über diese Unterrichtsmethoden?",
+          "Welche Vorstellungen und Überzeugungen leiten mein unterrichtsmethodisches Handeln und beeinflussen mich in der Wahl der Methode? Warum finde ich die eine Methode geeignet und andere weniger geeignet für meinen Unterricht?"
+        ],
+        "kap": 13
+      },
+      {
+        "titel": "Medien auswählen und einbinden",
+        "seite": 225,
+        "kinder": [
+          "Haben die Schüler*innen einen lebensweltlichen und motivationalen Bezug zu dem gewählte Medium?",
+          "Wie voraussetzungsreich ist das Medium? Sind die Schüler*innen mit den Konventionen, Darstellungsformen und Kommunikationsweisen des Mediums vertraut?",
+          "Tritt aus kindlicher Perspektive das Medium hinter seinen Inhalt oder der Inhalt hinter sein Medium zurück?",
+          "Was könnte – aus Perspektive der Kinder – mit den Medien alles in den Blick geraten und dabei jenseits der eigenen Intentionen liegen?"
+        ],
+        "sache": [
+          "Bietet das konkrete Medium Potenziale, authentische Fragen und Repräsentationen im Sinne der Sache zu erzeugen?",
+          "Wie tragen Medien dazu bei, die Ziele zu erreichen und ggf. zu erweitern?",
+          "Ist das Medium hinreichend verlässlich um eine Struktur zu stiften und hinreichend offen um spontane Explorationen zuzulassen?"
+        ],
+        "dinge": [
+          "Welches Design und Zusammenspiel braucht es, damit Dinge in ihrer unterrichtlichen Einbindung zu Medien werden?",
+          "Welche Trennungen und Schnittfelder von symbolischen und materiellen Anteilen machen das Mediale aus?",
+          "(Wie) orientiert sich das Medium an ausgewählten Aspekten der soziomateriellen Lebenswelt für eine Vermittlung im Klassenraum?",
+          "Wie produziert das Medium unterrichtliche (ggf. ebenfalls materielle) Ergebnisse?"
+        ],
+        "ich": [
+          "Kann ich die (Auswahl und Einbindung der) Unterrichtsmedien mit eigenen Erfahrungen verbinden? Wo lagen mit Blick auf meine Erfahrungen Probleme/Herausforderungen/Irritationen, die ich bei meinen Entscheidungen beachten sollte?",
+          "Inwieweit lasse ich mich bei der Medienwahl durch persönliche Präferenzen, Vorlieben und Vorbehalte leiten? Welche intuitiven Überträge und Rückschlüsse sind ggf. problematisch?",
+          "Habe ich ausreichende theoretische (fachliche und mediendidaktische) Kenntnisse über diese Unterrichtsmedien?",
+          "Ist das Medium eher ein Werkzeug für mich und stellt als solches Leitplanken für die Streckenführung meiner Stunde bereit? Oder ist es stärker ein Werkzeug für die Schüler*innen und hilft ihnen, ein im Unterricht geöffnetes Areal eigenaktiv zu erschließen?"
+        ],
+        "kap": 14
+      },
+      {
+        "titel": "Unterrichtssituationen antizipieren und gestalten",
+        "seite": 239,
+        "kinder": [
+          "In welcher Weise werden Schüler*innen in die Gestaltung der Unterrichtssituationen miteinbezogen? Welche Rolle(n) übernehmen sie hier?",
+          "Welche Erfahrungen und Kenntnisse haben Schüler*innen, Unterrichtssituationen mit zu gestalten? Welche Herausforderungen und Aufgaben bestimmen spezifische Rollen? Inwiefern können sich Schüler*innen hier gegenseitig unterstützen?",
+          "Inwiefern unterstützt die Gestaltung der Lernumgebung, dass Schüler*innen Unterrichtssituationen planen und mitgestalten (Gibt es Regeln, Rituale, spezifische Unterstützungssysteme wie z. B. Helfersysteme)?"
+        ],
+        "sache": [
+          "Welche Unterrichtssituationen werden sachsystematisch gegliedert und sequenziert? Worauf wird besonders geachtet?",
+          {
+            "t": "Wie tragen sie dazu bei, dass Schüler*innen",
+            "unter": [
+              "die thematisierten Sachen und Sachverhalte erfahren und erleben, gedanklich vorstellen, einordnen, verstehen, bewerten und darstellen?",
+              "ihre Wahrnehmungen, Vorstellungen, Erkenntnisse und Handlungen erklärend mitteilen und zwischen Wahrgenommenem und Hinzugedachtem unterscheiden?",
+              "über ihr Verhältnis zu Sachen und Sachverhalten reflektieren und philosophieren, sich untereinander verständigen und gemeinsam Perspektiven aushandeln?"
+            ]
+          },
+          "Werden sachbezogene Entscheidungen mit den Schüler*innen thematisiert? Welche werden von ihnen, welche mit ihnen gemeinsam oder individuell getroffen? Inwiefern wird dabei der Anspruch der Sache berücksichtigt?"
+        ],
+        "dinge": [
+          "Wie sollen die Materialien an der Unterrichtssituation partizipieren?",
+          "Welcher Gestalt ist ihre Rolle im Verlauf der Situationen? Wie sollen und könnten Materialien agieren oder bedient werden? Wie verlagert sich Aktivität und Passivität im Dreieck Kind-Lehrer*-Dinge?",
+          "Wie tragen die Materialien dazu bei, die Situation im Klassenzimmer zu einer Unterrichtssituation zu machen – oder zu etwas Anderem?",
+          "Soll der Fluss der Situation durch die Materialien möglichst reibungslos laufen oder sollen die Materialien bewusst zu (sinnierenden) Unterbrechungen führen (problembasiertes Lernen usw. – siehe Unterrichtsmethoden)?",
+          "Wie sind die Materialien im räumlichen und zeitlichen Kontext des Unterrichts eingebunden? Auf welche Kooperationen sind die Materialien angewiesen? Von welchen Arrangements profitieren sie?"
+        ],
+        "ich": [
+          "Kann ich die (Antizipation und Ausgestaltung der) Unterrichtsprozessstruktur in einzelnen Unterrichtssituationen mit eigenen Erfahrungen verbinden? Wo lagen diesbezügliche Probleme/Herausforderungen/Irritationen, die ich bei meinen Entscheidungen beachten sollte?",
+          "Welche Gefühle leiten die Artikulation meines Unterrichts und wie beeinflussen sie diese? Fühle ich mich sicher/unsicher in Situationen, die vorunterrichtlich nur bedingt zu planen sind und Freiräume für die Mitbestimmung der Kinder lassen?",
+          "Habe ich ausreichende theoretische (fachdidaktische) Kenntnisse für einen stimmigen Aufbau von Unterrichtssituationen?",
+          "Welche individuellen Vorstellungen leiten die Verlaufsplanung meines Unterrichts? Halte ich bestimmte Unterrichtssituationen für besonders wichtig, andere nicht? Was ist mir in Bezug auf die Verteilung von Lehr- und Schüler*innentätigkeiten wichtig, wenn ich den Unterrichtsverlauf plane?"
+        ],
+        "kap": 15
+      },
+      {
+        "titel": "Lernaufgaben konstruieren",
+        "seite": 261,
+        "kinder": [
+          "Sind die Lernaufgaben im Unterricht so konzipiert, dass alle Schüler*innen mit einer Aufgabe umgehen oder gibt es binnendifferenzierende Lernmaterialien und welche Differenzkriterien (kognitive Fähigkeiten, motorische Fähigkeiten, Interessen, Motivationen, kulturelle, geschlechtsspezifische Hintergründe…) werden angewandt, um Differenzierungsebenen zu schaffen?",
+          "In welcher Form, welchen Formen können Schüler*innen ihre Ergebnisse dokumentieren?",
+          "In welcher Weise werden Ergebnisse im Klassenplenum besprochen? Wie kommen hier unterschiedliche Lernvoraussetzungen zum Tragen?"
+        ],
+        "sache": [
+          "Beziehen sich die Lernaufgaben auf die ausgewiesenen Lernziele und Kompetenzen im Sinne des inhaltsthematischen Komplexes?",
+          "Sind prototypische oder exemplarische Aufgaben für die intendierten Kompetenzen oder Lernziele vorgesehen?",
+          "Differenzieren, komplettieren oder erweitern sie die unterrichtsmethodischen Ausführungen und Angebote?",
+          "Beziehen sie sich inhaltsthematisch auf spezifische Verfahren und Methoden?",
+          "Sind sie Etappen von aufbauenden oder entwickelnden Aufgabenfolgen?"
+        ],
+        "dinge": [
+          "Wie ist das Verhältnis und die Passung von Lernaufgabe und Material?",
+          "Sind die Materialien eigens für eine bestimmte (gekoppelte) Aufgabe „gemacht“ bzw. hergerichtet?",
+          "Soll das Material selbst als Lernaufgabe fungieren?",
+          "Welche „Aufgabe“ hat das Material im Rahmen der Lernaufgabe?",
+          "Ist der Grad der Offenheit von Aufgaben mit dem zugehörigen Material abgestimmt?"
+        ],
+        "ich": [
+          "Kann ich die (Auswahl bzw. Konstruktion der) Lernaufgaben mit eigenen Erfahrungen verbinden? Wo lagen diesbezügliche Probleme/Herausforderungen/Irritationen, die ich bei meinen Entscheidungen beachten sollte?",
+          "Werden meine Lernaufgaben Kriterien guter Lernaufgaben gerecht, regen sie fachspezifische Lernprozesse aller Kinder an und unterstützen sie den Erwerb und die Entwicklung von Kompetenzen statt von trägem Wissen? Woran erkenne ich das?",
+          "Habe ich Formate der Differenzierung in den Unterricht eingebettet, die allen Schüler*innen ermöglichen, die fachlichen Anforderungen ausgehend von ihrem individuellen Lernvermögen zu bearbeiten?",
+          "Welche Vorstellungen und Überzeugungen leiten meine Auswahl und Konstruktion von Lernaufgaben? Warum finde ich die eine Aufgabe geeignet und andere weniger geeignet für meinen Unterricht?"
+        ],
+        "kap": 16
+      },
+      {
+        "titel": "Sachunterricht auswerten, Leistungen feststellen und bewerten",
+        "seite": 281,
+        "kinder": [
+          "Werden Schüler*innen in die Auswertung des Unterrichts mit einbezogen?",
+          "Ist die Rückmeldung an die Schüler*innen über ihre Leistung so formuliert, dass sie wissen, was sie warum und wie an ihrer Leistung verbessern können?",
+          "Werden die Schüler*innen in die Festlegung der Bewertungskriterien und in die Leistungsbewertung miteinbezogen?"
+        ],
+        "sache": [
+          "Hat die Lehrperson den sachlichen Gehalt des behandelten Unterrichtsgegenstandes wirklich durchdrungen?",
+          "Konnte die Sache als Unterrichtsgegenstand für die Schüler*innen zugänglich werden?",
+          "Konnten die beabsichtigten Bildungsziele erreicht werden?"
+        ],
+        "dinge": [
+          "Welche Beziehungen haben die Schüler*innen zum Material zu Beginn des Unterrichts bereits gehabt oder während des Unterrichts aufgebaut bzw. verändert?",
+          "Haben die Materialien ihre Zwecke und Aufgaben erfüllt, die ihnen in der Planung zugesprochen wurden? Haben sich die erwarteten Potentiale der eingesetzten Materialien erfüllt? In wie fern ja, in wie fern nein? Haben sich evtl. unerwartete Potentiale gezeigt?",
+          "Werden Unterrichtsmaterialien bei der Leistungsfeststellung genutzt?"
+        ],
+        "ich": [
+          "Bin ich offen dafür, meine eigenen Entscheidungen der Unterrichtsplanung und mich als im Unterricht agierende Person im Rückblick in Frage zu stellen bzw. von anderen Personen (Schüler*innen, Kolleg*innen, Ausbilder*innen, Eltern) in Frage stellen zu lassen?",
+          "Welche Form der Auseinandersetzung mit meinen eigenen Leistungen wünsche ich mir eigentlich und warum? Was empfinde ich selbst als hilfreich? Kann ich das auf die Schüler*innen übertragen? Oder ist es für sie vielleicht ganz anders?",
+          "Berücksichtige ich bei der Leistungsfeststellung und -bewertung ein pädagogisches Leistungsverständnis und vielfältige Kompetenzbereiche des Sachunterrichts?"
+        ],
+        "kap": 17
+      }
+    ]
+  },
+  "kahlert": {
+    "quelle": "kahlert",
+    "hinweis_seite": "277",
+    "module": [
+      {
+        "id": "A",
+        "name": "Lernvoraussetzungen",
+        "titel": "A. Lernvoraussetzungen",
+        "seite": "273",
+        "items": [
+          "Die Schüler brachten folgendes Vorwissen/folgende Erfahrungen in den Unterricht ein …",
+          "Hinweise darauf sehe ich in Äußerungen und/oder Verhaltensweisen wie …",
+          {
+            "t": "Das Vorwissen und die Erfahrungen der Schüler zum Unterrichtsgegenstand waren recht einheitlich",
+            "art": "skala"
+          },
+          "Dafür habe ich folgende Hinweise …",
+          {
+            "t": "Erwartet hatte ich folgendes Vorwissen/folgende Erfahrungen …",
+            "aus": "lernvoraussetzungen"
+          },
+          "Überrascht war ich von …",
+          {
+            "t": "Das Vorwissen stammt vermutlich aus folgenden Quellen …",
+            "zusatz": "(ggf. Rückseite einbeziehen)"
+          },
+          "Dafür habe ich folgende Hinweise …",
+          "So könnte ich das Vorwissen stärker aktivieren …"
+        ]
+      },
+      {
+        "id": "B",
+        "name": "Interesse",
+        "titel": "B. Interesse",
+        "seite": "274",
+        "items": [
+          {
+            "t": "Interesse am Unterrichtsgegenstand war bei den meisten Schülern bemerkbar",
+            "art": "skala"
+          },
+          "Dafür habe ich folgende Hinweise …",
+          "Interesse am Unterrichtsgegenstand entwickelte sich vermutlich, weil …",
+          "Meine Vermutung stütze ich auf folgende Äußerungen/Verhaltensweisen der Schüler …",
+          "Das Interesse der Schüler war gering. Vermutlich weil …",
+          "Für meine Vermutung habe ich folgende Hinweise …",
+          "Um das Interesse stärker zu stimulieren, wäre es sinnvoll …"
+        ]
+      },
+      {
+        "id": "C",
+        "name": "Tätigkeitsleitende Aufgaben",
+        "titel": "C. Tätigkeitsleitende Aufgaben",
+        "seite": "274",
+        "items": [
+          {
+            "t": "Aus der Begegnung mit dem Unterrichtsgegenstand entwickelten sich für die Schüler einsichtige/sinnvolle Aufgaben",
+            "art": "janein"
+          },
+          "Dafür habe ich folgende Hinweise …",
+          "Diese tätigkeitsleitenden Aufgaben entwickelten sich durch …",
+          "Folgende Hinweise lassen vermuten, dass Schüler die Aufgabe(n) nicht einsichtig/sinnvoll fanden …",
+          "Für wie viele Schüler trifft das vermutlich (grob geschätzt) zu ?",
+          "Falls die Aufgaben nicht allen Schülern hinreichend einsichtig geworden sind, dann lag das vermutlich an …",
+          "Dafür habe ich folgende Hinweise…",
+          "So hätte ich Schülern die Aufgabe(n) hinreichend einsichtig machen können …"
+        ]
+      },
+      {
+        "id": "D",
+        "name": "Aktivierung der Schüler",
+        "titel": "D. Qualität des Lernens: Aktivierung der Schüler",
+        "seite": "275",
+        "items": [
+          "Die weitere Vorgehensweise zur Bearbeitung der Aufgabe(n) entwickelte sich vor allem durch …",
+          "Folgende Vorschläge von Schülern konnten nicht umgesetzt werden …",
+          "Dies hatte folgende Gründe…",
+          "Die Schüler eigneten sich neues Wissen/neue Fähigkeiten an/festigten erworbenes Wissen/Fähigkeiten, indem sie …",
+          "Die unter (4) genannten Erarbeitungsformen schienen mir aus folgenden Gründen sinnvoll …",
+          "Im Nachhinein fallen mir folgende weitere Möglichkeiten ein, die Schüler zu aktivieren …"
+        ]
+      },
+      {
+        "id": "E",
+        "name": "Lernintensive Ereignisse",
+        "titel": "E. Qualität des Lernens: lernintensive Ereignisse",
+        "seite": "275",
+        "items": [
+          "Folgende Schülertätigkeiten/-äußerungen haben mir gezeigt, dass die Schüler Lernfortschritte machen …",
+          "Diese Äußerungen zeigen, dass die Schüler …",
+          "Folgende Äußerungen/Verhaltensweisen der Schülerinnen/Schüler halte ich für bemerkenswert …",
+          "Bemerkenswert sind diese Äußerungen/Verhaltensweisen meines Erachtens, weil …",
+          "Folgende Äußerungen/Verhaltensweisen der Schülerinnen/Schüler haben mich überrascht …",
+          "Im Nachhinein fallen mir weitere Möglichkeiten zur Schaffung/Nutzung lernintensiver Ereignisse ein …"
+        ]
+      },
+      {
+        "id": "F",
+        "name": "Schwierigkeiten",
+        "titel": "F. Qualität des Lernens: Schwierigkeiten",
+        "seite": "276",
+        "items": [
+          "Folgende Schwierigkeiten für die Schüler sind mir aufgefallen …",
+          "Diese Schwierigkeiten sind meines Erachtens auf folgende Ursachen zurückzuführen …",
+          "Folgende Schwierigkeiten waren vermutlich für den Lernprozess förderlich …",
+          "Hinweise dafür sind …",
+          "Folgende Schwierigkeiten haben vermutlich den Lernprozess eher behindert …",
+          "Hinweise dafür sind …",
+          "Folgende Hilfestellungen hätte ich geben können …"
+        ]
+      },
+      {
+        "id": "G",
+        "name": "Wahrnehmbarer Ertrag",
+        "titel": "G. Wahrnehmbarer Ertrag des Unterrichts für die Schüler",
+        "seite": "276",
+        "ziele": true,
+        "items": [
+          "Die Unterrichtsstunde führte zu folgenden wahrnehmbaren Ergebnissen…",
+          "Wahrnehmbar wurden diese Ergebnisse durch …",
+          {
+            "t": "Die meisten Schüler haben diese Ergebnisse vermutlich auch wahrgenommen",
+            "art": "skala"
+          },
+          "Hinweise dafür sind …",
+          {
+            "t": "Wenn Schüler diese Ergebnisse nicht wahrgenommen haben, lag das vermutlich an …",
+            "zusatz": "(ggf. Rückseite einbeziehen)"
+          },
+          "So hätte ich die Ergebnisse deutlicher machen können …"
+        ]
+      },
+      {
+        "id": "H",
+        "name": "Ertrag des Unterrichts",
+        "titel": "H. Ertrag des Unterrichts",
+        "seite": "277",
+        "ziele": true,
+        "items": [
+          "In der Unterrichtsstunde haben Schülerinnen und Schüler vermutlich Folgendes gelernt …",
+          "Hinweise dafür sind …",
+          {
+            "t": "Die meisten Schüler haben dies vermutlich gelernt",
+            "art": "skala"
+          },
+          "Meine Vermutung stütze ich auf …",
+          "Der Ertrag des Unterrichts wurde beeinträchtigt durch …",
+          "Um den Lernertrag zu verbessern würde ich das nächste Mal …"
+        ]
+      }
+    ]
+  },
+  "kurz": {
+    "quelle": "tlgus",
+    "seite": "271",
+    "items": [
+      {
+        "t": "Was ist im Unterricht gut/nicht gut gelungen/verlaufen?",
+        "zusatz": "(subjektive Wahrnehmung der unterrichtenden Person)"
+      },
+      {
+        "t": "Woran lässt sich das möglichst konkret festmachen?",
+        "zusatz": "(Suche nach Indizien)"
+      },
+      {
+        "t": "Warum ist dieser Moment gut/nicht gut verlaufen?",
+        "zusatz": "(Ursachensuche und Anknüpfen an ggf. vorhandene Theorien)"
+      },
+      {
+        "t": "Was sollte aufgrund der Ursachen für weitere Planungen übernommen werden/ggf. verändert werden?",
+        "zusatz": "(Konsequenzen für zukünftigen Unterricht)"
+      }
+    ]
+  },
+  "seminar": {
+    "quelle": "ref-reflexion-auswertung",
+    "seite": "1",
+    "titel": "Reflexion (Studienseminar)",
+    "dauer": "Reflexionsdauer: 10 – 15 Min.",
+    "items": [
+      {
+        "t": "Allgemeiner Eindruck zum Verlauf der Stunde",
+        "zusatz": "(2 – 3 Sätze)"
+      },
+      {
+        "t": "Hauptanliegen / Schwerpunkt der Stunde benennen: An welchem Lernziel wurde gearbeitet? Haben alle Schüler die Möglichkeit gehabt, daran zu arbeiten?"
+      },
+      {
+        "t": "Lernziele einzeln benennen, Erfüllung einzeln begründen: In welcher Qualität wurde das einzelne Lernziel erfüllt?",
+        "zusatz": "(An welchem Lernziel wurde nicht gearbeitet? Warum nicht? Auch Arbeitsergebnisse der Schüler auswerten.)"
+      },
+      {
+        "t": "Beobachtungen: Welche Beobachtungen wurden bei einzelnen Schülern bzw. Schülergruppen gemacht?"
+      },
+      {
+        "t": "Ursachen: Warum haben einzelne Schüler bzw. Schülergruppen etwas nicht gekonnt oder sich so verhalten?"
+      },
+      {
+        "t": "Alternativen und Schlussfolgerungen: Was muss ich generell anders machen oder neu bedenken?",
+        "zusatz": "(nur aufzeigen, wenn etwas nicht ganz optimal gelungen ist)"
+      },
+      {
+        "t": "Abweichungen: Welche Abweichungen von der Planung gibt es? Weshalb erfolgte die Entscheidung, von der Planung abzuweichen?"
+      },
+      {
+        "t": "Fazit: Ist das Hauptanliegen der Stunde (dennoch) erfüllt worden? Welche Erkenntnisse konnte ich heute für mich gewinnen? Welche Ziele werde ich mir zukünftig setzen?",
+        "zusatz": "(2 – 3 zusammenfassende Schlusssätze)"
+      }
+    ],
+    "ziele": true
+  },
+  "meyer": {
+    "quelle": "meyer04",
+    "seite": "17–18",
+    "titel": "Zehn Merkmale guten Unterrichts",
+    "items": [
+      {
+        "t": "Klare Strukturierung des Unterrichts",
+        "zusatz": "(Prozess-, Ziel- und Inhaltsklarheit; Rollenklarheit, Absprache von Regeln, Ritualen und Freiräumen)",
+        "art": "skala"
+      },
+      {
+        "t": "Hoher Anteil echter Lernzeit",
+        "zusatz": "(durch gutes Zeitmanagement, Pünktlichkeit; Auslagerung von Organisationskram; Rhythmisierung des Tagesablaufs)",
+        "art": "skala"
+      },
+      {
+        "t": "Lernförderliches Klima",
+        "zusatz": "(durch gegenseitigen Respekt, verlässlich eingehaltene Regeln, Verantwortungsübernahme, Gerechtigkeit und Fürsorge)",
+        "art": "skala"
+      },
+      {
+        "t": "Inhaltliche Klarheit",
+        "zusatz": "(durch Verständlichkeit der Aufgabenstellung, Plausibilität des thematischen Gangs, Klarheit und Verbindlichkeit der Ergebnissicherung)",
+        "art": "skala"
+      },
+      {
+        "t": "Sinnstiftendes Kommunizieren",
+        "zusatz": "(durch Planungsbeteiligung, Gesprächskultur, Sinnkonferenzen, Lerntagebücher und Schülerfeedback)",
+        "art": "skala"
+      },
+      {
+        "t": "Methodenvielfalt",
+        "zusatz": "(Reichtum an Inszenierungstechniken; Vielfalt der Handlungsmuster; Variabilität der Verlaufsformen und Ausbalancierung der methodischen Großformen)",
+        "art": "skala"
+      },
+      {
+        "t": "Individuelles Fördern",
+        "zusatz": "(durch Freiräume, Geduld und Zeit; durch innere Differenzierung und Integration; durch individuelle Lernstandsanalysen und abgestimmte Förderpläne; besondere Förderung von Schülern aus Risikogruppen)",
+        "art": "skala"
+      },
+      {
+        "t": "Intelligentes Üben",
+        "zusatz": "(durch Bewusstmachen von Lernstrategien, passgenaue Übungsaufträge, gezielte Hilfestellungen und „übefreundliche“ Rahmenbedingungen)",
+        "art": "skala"
+      },
+      {
+        "t": "Transparente Leistungserwartungen",
+        "zusatz": "(durch ein an den Richtlinien oder Bildungsstandards orientiertes, dem Leistungsvermögen der Schülerinnen und Schüler entsprechendes Lernangebot und zügige förderorientierte Rückmeldungen zum Lernfortschritt)",
+        "art": "skala"
+      },
+      {
+        "t": "Vorbereitete Umgebung",
+        "zusatz": "(durch gute Ordnung, funktionale Einrichtung und brauchbares Lernwerkzeug)",
+        "art": "skala"
+      }
+    ],
+    "kurzname": "Meyer",
+    "tip": "Zehn Merkmale guten Unterrichts (Meyer)",
+    "linkTitel": "Meyer: Was ist guter Unterricht? – Zehn Merkmale (Kriterienmix)",
+    "beleg": "Meyer (2004)",
+    "grundlage": "Zehn Merkmale guten Unterrichts"
+  },
+  "helmke": {
+    "quelle": "helmke07",
+    "seite": "8–10",
+    "titel": "Zehn Merkmale der Unterrichtsqualität",
+    "kurzname": "Helmke",
+    "tip": "Fachübergreifende Merkmale der Unterrichtsqualität (Helmke)",
+    "linkTitel": "Helmke: Was wissen wir über guten Unterricht? – fachübergreifende Merkmale der Unterrichtsqualität",
+    "beleg": "Helmke (2007)",
+    "grundlage": "Fachübergreifende Merkmale der Unterrichtsqualität",
+    "items": [
+      {
+        "t": "Klassenführung",
+        "zusatz": "(Regeln früh festlegen und konsequent umsetzen, Lernzeit nicht vergeuden, wirksam mit Störungen umgehen)",
+        "art": "skala"
+      },
+      {
+        "t": "Lernförderliches Klima",
+        "zusatz": "(Fehler als Lernchance, gegenseitige Unterstützung, entspannte Atmosphäre, Kinder ausreden lassen und ernst nehmen)",
+        "art": "skala"
+      },
+      {
+        "t": "Motivierung",
+        "zusatz": "(hohe Leistungserwartungen, Interesse weckende Inhalte, Nutzen des Stoffs zeigen, Begeisterung der Lehrkraft)",
+        "art": "skala"
+      },
+      {
+        "t": "Klarheit und Strukturiertheit",
+        "zusatz": "(Ziele und Überblick voranstellen, zusammenfassen, verständliche Aufgabenstellungen und Beispiele, Vorwissen aktivieren)",
+        "art": "skala"
+      },
+      {
+        "t": "Schülerorientierung",
+        "zusatz": "(Kinder fühlen sich persönlich ernst genommen; Lehrkraft ist ansprechbar und interessiert sich für Stärken und Schwächen)",
+        "art": "skala"
+      },
+      {
+        "t": "Aktivierung",
+        "zusatz": "(eigene Lösungswege und Meinungen, zum Nachdenken anregende Fragen, Begründungen einfordern, möglichst alle beteiligen)",
+        "art": "skala"
+      },
+      {
+        "t": "Sicherung",
+        "zusatz": "(ausreichend und intelligent üben, wiederholen, vertiefen – mit Transfer, nicht mechanisch)",
+        "art": "skala"
+      },
+      {
+        "t": "Wirkungsorientierung",
+        "zusatz": "(Rückmeldungen der Kinder einholen, Lernergebnisse zur Standortbestimmung nutzen, Neues ausprobieren)",
+        "art": "skala"
+      },
+      {
+        "t": "Passung / Umgang mit Heterogenität",
+        "zusatz": "(Aufgaben und Themen an unterschiedliche Kinder anpassen; Tempo zwischen Unter- und Überforderung)",
+        "art": "skala"
+      },
+      {
+        "t": "Methodenvielfalt",
+        "zusatz": "(weder Methodeneinfalt noch zu viel Wechsel; gute Umsetzung der gewählten Lehr-Lern-Formen)",
+        "art": "skala"
+      }
+    ]
+  },
+  "peschel": {
+    "quelle": "peschel02",
+    "seite": "165–166",
+    "titel": "Grade der Öffnung",
+    "kurzname": "Offenheit",
+    "tip": "Grade der Öffnung einer Unterrichtssequenz (Peschel)",
+    "linkTitel": "Peschel: Raster zur Beurteilung des Grades der Öffnung einzelner Unterrichtssequenzen",
+    "beleg": "Peschel (2002)",
+    "grundlage": "Raster zur Beurteilung der Offenheit von Unterrichtssequenzen",
+    "items": [
+      {
+        "t": "Organisatorische Offenheit",
+        "zusatz": "(Wie weit können die Kinder die Rahmenbedingungen ihrer Arbeit selbst bestimmen?)",
+        "art": "stufe",
+        "stufen": [
+          "feste, ganz konkrete Aufgabenvorgabe",
+          "Öffnung nur in kleinen Bereichen: z. B. Reihenfolge innerhalb einer Aufgabe, Nachbarn fragen, Flur als Arbeitsort",
+          "Reihenfolge vorgegebener Aufgaben selbst festlegen; Sozialform und Ort eingeschränkt wählbar",
+          "Arbeitsvorhaben stunden- oder phasenweise planen; Mitbestimmung bei Sozialform und Ort",
+          "Arbeitsvorhaben längerfristig planen; Sozialform und Ort selbst bestimmen",
+          "Zeit, Ort und Partner dauerhaft ganz frei – langfristige eigene Arbeitsvorhaben"
+        ]
+      },
+      {
+        "t": "Methodische Offenheit",
+        "zusatz": "(Wie weit können die Kinder ihrem eigenen Lernweg folgen?)",
+        "art": "stufe",
+        "stufen": [
+          "feste Aufgaben, Lösung wie vorher an der Tafel geübt",
+          "eigener Zugang nur minimal: zwischen vorgegebenen Verfahren üben",
+          "eigener Zugang in Teilbereichen mit engen Vorgaben: eines der geübten Verfahren wählen",
+          "eigener Zugang in bestimmten Teilbereichen: z. B. ein beliebiges Anschauungsmittel nutzen",
+          "eigener Zugang in größeren Teilbereichen: Aufgabe auf eigene Art lösen, danach Wege vergleichen",
+          "eigene Zugangsweisen auf ganz unterschiedlichen Niveaus nebeneinander; freier Ausdruck ist grundlegend"
+        ]
+      },
+      {
+        "t": "Inhaltliche Offenheit",
+        "zusatz": "(Wie weit können die Kinder ihre Lerninhalte selbst bestimmen?)",
+        "art": "stufe",
+        "stufen": [
+          "feste Aufgabenvorgabe",
+          "festes Thema mit Überangebot: aus vorbereiteten Aufgaben wählen oder das Thema leicht verändern",
+          "Teilthemen eines vorgegebenen Oberthemas wählen und selbst umsetzen",
+          "Rahmenthema vorgegeben, Unterthemen und Umsetzung frei",
+          "innerhalb eines Fachs frei: alle forschen, das Thema bestimmt jedes Kind selbst",
+          "überfachliche eigene Arbeitsvorhaben"
+        ]
+      }
+    ]
+  }
+}

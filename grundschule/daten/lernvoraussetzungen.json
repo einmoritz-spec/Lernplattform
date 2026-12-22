@@ -1,0 +1,772 @@
+{
+  "quelle": "Schomaker (2020): Bedingungen und Voraussetzungen von Schüler*innen. In Tänzer et al., Kap. 6; Lehrplan Thüringen 2026 (Leitfragen zur Lernausgangslage je Lernbereich)",
+  "lerngruppe": [
+    {
+      "id": "zus",
+      "name": "Zusammensetzung und Erfahrungshintergrund",
+      "ph": "Alter, Herkunft, Lebenswelt, Vorerfahrungen …",
+      "seite": "85",
+      "tip": "Erfahrungshintergrund nach sozialer, kultureller, nationaler Identität (Altrichter & Hauser 2007)"
+    },
+    {
+      "id": "sprache",
+      "name": "Sprache",
+      "ph": "Deutsch als Zweitsprache, Sprachstand, Fachwortschatz …",
+      "seite": "85",
+      "tip": "Sprache als Dimension der Lernvoraussetzungen"
+    },
+    {
+      "id": "foerder",
+      "name": "Förderbedarf und Unterstützung",
+      "ph": "Förderschwerpunkte, Begleitung, Nachteilsausgleich …",
+      "seite": "87",
+      "tip": "Seitz 2008: Das Geflecht von Lernvoraussetzungen ist in der konkreten Lerngruppe weit komplexer"
+    },
+    {
+      "id": "arbeit",
+      "name": "Arbeitshaltung und Lerntempo",
+      "ph": "Durchhaltevermögen, Ausdauer, Arbeits- und Lerntempo …",
+      "seite": "85",
+      "tip": "Arbeitshaltungen, Arbeits- und Lerntempo, Ausdauer (Altrichter & Hauser 2007)"
+    },
+    {
+      "id": "methode",
+      "name": "Arbeitstechniken und Lernstrategien",
+      "ph": "Vertraute Arbeitstechniken, Umgang mit Lernmaterial …",
+      "seite": "86",
+      "tip": "Kognitive und metakognitive Lernstrategien (Kunter & Trautwein 2018)"
+    },
+    {
+      "id": "sozial",
+      "name": "Sozialverhalten und Klassenklima",
+      "ph": "Gesprächsregeln, Zusammenarbeit, vertraute Sozialformen …",
+      "seite": "81",
+      "tip": "Klassenkontext: leistungsfreundliches oder -feindliches Klima, personelle Zusammensetzung (Helmke 2017)"
+    },
+    {
+      "id": "motiv",
+      "name": "Motivation und Interessen",
+      "ph": "Interessen, Einstellung zum Fach, Fähigkeitsüberzeugungen …",
+      "seite": "86",
+      "tip": "Bereichsspezifisches Interesse und individuelle Fähigkeitsüberzeugungen"
+    }
+  ],
+  "rahmen": [
+    {
+      "id": "raum",
+      "name": "Raum und Sitzordnung",
+      "ph": "Klassenraum, Sitzordnung, Kreis, Schulgarten …"
+    },
+    {
+      "id": "ausstattung",
+      "name": "Ausstattung",
+      "ph": "Tafel, Beamer, Tablets, Lupen …"
+    },
+    {
+      "id": "alltag",
+      "name": "Schulalltag",
+      "ph": "Rituale, Pausen, Doppelstunden …"
+    }
+  ],
+  "fragen": {
+    "seite": "88",
+    "nach": "Hesse & Latzko 2011, 99f.",
+    "liste": [
+      "Wie genau sind die Vorstellungen über das Vorwissen der einzelnen Schüler in einem Fach, wenn eine neue Stoffeinheit begonnen wird?",
+      "Ist der zuvor vermittelte Stoff auch bei der Mehrzahl der Kinder im Langzeitgedächtnis angekommen und kann somit zum Verstehen der neuen Lerninhalte herangezogen werden?",
+      "Welches sind die bevorzugten Lernstrategien von Schülern, wenn im Zuge des Lernen Lernens neue Strategien angeboten und vermittelt werden sollen, um das Lernen der Schüler zu optimieren?",
+      "Wie ist die Lern- und Leistungsmotivation der Schüler, wenn deren Lernmotivation befördert werden soll bzw. wird registriert, was die Lernmotivation behindert?"
+    ],
+    "zugang": "Zugangsmöglichkeiten zum Thema, Interessen, individuelle Ressourcen und Vorerfahrungen (vgl. Rank & Scholz 2017)"
+  },
+  "einschaetzung": [
+    [
+      "hoch",
+      "ausgeprägt",
+      "In der Klasse überwiegend ausgeprägt"
+    ],
+    [
+      "gemischt",
+      "unterschiedlich",
+      "In der Klasse unterschiedlich ausgeprägt"
+    ],
+    [
+      "gering",
+      "gering",
+      "In der Klasse bislang wenig ausgeprägt"
+    ]
+  ],
+  "stand": [
+    [
+      "sicher",
+      "sicher",
+      "Darauf kann ich aufbauen"
+    ],
+    [
+      "unsicher",
+      "unsicher",
+      "Bei einem Teil der Kinder noch unsicher"
+    ],
+    [
+      "neu",
+      "neu",
+      "Wird in der Stunde erst angebahnt"
+    ]
+  ],
+  "vorstellung": [
+    [
+      "erwartet",
+      "erwartet",
+      "Rechne ich in der Klasse"
+    ],
+    [
+      "beobachtet",
+      "beobachtet",
+      "Habe ich in der Klasse schon gesehen oder gehört"
+    ]
+  ],
+  "vorstellungHinweis": {
+    "seite": "89",
+    "t": "Phasen einplanen, in denen die Kinder ihre Vorstellungen äußern: erklärungswürdige Phänomene, Konzeptdialoge, Aufgaben zum Ordnen und Sortieren"
+  },
+  "erheben": {
+    "seite": "88",
+    "liste": [
+      {
+        "id": "gespraech",
+        "name": "Unterrichtsgespräch",
+        "tip": "Anlass: Gegenstand, Bild, Skulptur, Dilemmageschichte, kontroverse These"
+      },
+      {
+        "id": "konzept",
+        "name": "Konzeptdialog",
+        "tip": "Verschiedene Kindervorstellungen zum Phänomen gegenüberstellen und Stellung nehmen lassen (S. 89 f.)"
+      },
+      {
+        "id": "ordnen",
+        "name": "Ordnen und Sortieren",
+        "tip": "Aufgaben zum Ordnen und Sortieren (Hartinger & Murmann, S. 90)"
+      },
+      {
+        "id": "befragung",
+        "name": "Schriftliche Befragung"
+      },
+      {
+        "id": "zeichnung",
+        "name": "Zeichnung mit Erläuterung",
+        "tip": "Zeichnungen, die von Kindern erläutert werden"
+      },
+      {
+        "id": "ereignis",
+        "name": "Situatives Ereignis"
+      },
+      {
+        "id": "handlung",
+        "name": "Konkrete Handlung"
+      },
+      {
+        "id": "rollenspiel",
+        "name": "Rollenspiel"
+      },
+      {
+        "id": "gegenstand",
+        "name": "Fragen zu einem Gegenstand"
+      },
+      {
+        "id": "beobachtung",
+        "name": "Beobachtung",
+        "tip": "Beobachtungen in unterschiedlichen Situationen"
+      }
+    ]
+  },
+  "ich": {
+    "seite": "100",
+    "ph": "Was bringe ich mit – fachlich, fachdidaktisch, in der Klassenführung? Wo bin ich noch unsicher?",
+    "anfaenge": [
+      [
+        "Fachlich",
+        "Fachlich habe ich mich vorbereitet durch "
+      ],
+      [
+        "Fachdidaktisch",
+        "Fachdidaktisch orientiere ich mich an "
+      ],
+      [
+        "Diagnose",
+        "Den Lernstand der Kinder kenne ich aus "
+      ],
+      [
+        "Klassenführung",
+        "In der Klassenführung achte ich besonders auf "
+      ],
+      [
+        "Klasse",
+        "Ich unterrichte die Klasse seit "
+      ],
+      [
+        "Unsicher",
+        "Unsicher bin ich noch bei "
+      ]
+    ]
+  },
+  "sozialform": {
+    "Partnerarbeit": "mit einem Partner zusammenarbeiten",
+    "Gruppenarbeit": "in Gruppen zusammenarbeiten",
+    "Stationenlernen": "selbstständig an Stationen arbeiten",
+    "Sitzkreis": "Gesprächsregeln im Sitzkreis einhalten",
+    "Unterrichtsgespräch": "Gesprächsregeln im Unterrichtsgespräch einhalten",
+    "Kreisgespräch": "Gesprächsregeln im Kreisgespräch einhalten",
+    "Think-Pair-Share": "erst allein nachdenken, dann mit einem Partner austauschen",
+    "Gruppenpuzzle": "als Experte etwas erarbeiten und anderen erklären"
+  },
+  "merkmale": [
+    {
+      "id": "daz",
+      "name": "Deutsch als Zweitsprache",
+      "kurz": "DaZ",
+      "satz": [
+        "lernt Deutsch als Zweitsprache",
+        "lernen Deutsch als Zweitsprache"
+      ]
+    },
+    {
+      "id": "lrs",
+      "name": "Schwierigkeiten im Lesen und Rechtschreiben",
+      "kurz": "Lesen/Schreiben",
+      "satz": [
+        "hat besondere Schwierigkeiten im Lesen und Rechtschreiben",
+        "haben besondere Schwierigkeiten im Lesen und Rechtschreiben"
+      ]
+    },
+    {
+      "id": "rech",
+      "name": "Schwierigkeiten im Rechnen",
+      "kurz": "Rechnen",
+      "satz": [
+        "hat besondere Schwierigkeiten im Rechnen",
+        "haben besondere Schwierigkeiten im Rechnen"
+      ]
+    },
+    {
+      "id": "spf",
+      "name": "Sonderpädagogischer Förderbedarf",
+      "kurz": "Förderbedarf",
+      "satz": [
+        "hat sonderpädagogischen Förderbedarf",
+        "haben sonderpädagogischen Förderbedarf"
+      ]
+    },
+    {
+      "id": "vse",
+      "name": "Verlängerte Schuleingangsphase",
+      "kurz": "verl. Schuleingangsphase",
+      "satz": [
+        "ist in der verlängerten Schuleingangsphase",
+        "sind in der verlängerten Schuleingangsphase"
+      ]
+    },
+    {
+      "id": "konz",
+      "name": "Aufmerksamkeit und Konzentration",
+      "kurz": "Konzentration",
+      "satz": [
+        "braucht Unterstützung bei Aufmerksamkeit und Konzentration",
+        "brauchen Unterstützung bei Aufmerksamkeit und Konzentration"
+      ]
+    },
+    {
+      "id": "stark",
+      "name": "Besonders leistungsstark",
+      "kurz": "leistungsstark",
+      "satz": [
+        "ist im Fach besonders leistungsstark",
+        "sind im Fach besonders leistungsstark"
+      ]
+    },
+    {
+      "id": "neu",
+      "name": "Neu in der Klasse",
+      "kurz": "neu",
+      "satz": [
+        "ist neu in der Klasse",
+        "sind neu in der Klasse"
+      ]
+    },
+    {
+      "id": "begl",
+      "name": "Schulbegleitung",
+      "kurz": "Begleitung",
+      "satz": [
+        "wird von einer Schulbegleitung unterstützt",
+        "werden von einer Schulbegleitung unterstützt"
+      ]
+    }
+  ],
+  "foerderschwerpunkte": [
+    "Lernen",
+    "Sprache",
+    "emotionale und soziale Entwicklung",
+    "geistige Entwicklung",
+    "körperliche und motorische Entwicklung",
+    "Hören",
+    "Sehen"
+  ],
+  "foerderQuelle": "Förderschwerpunkte nach KMK",
+  "arten": [
+    [
+      "diff",
+      "Differenzierung"
+    ],
+    [
+      "sprache",
+      "Sprache"
+    ],
+    [
+      "material",
+      "Material und Medien"
+    ],
+    [
+      "methode",
+      "Methode und Sozialform"
+    ],
+    [
+      "orga",
+      "Organisation"
+    ]
+  ],
+  "folgen": {
+    "daz": [
+      [
+        "Wortspeicher mit den Fachbegriffen (Wort und Bild) an der Tafel",
+        "sprache"
+      ],
+      [
+        "Satzanfänge als Sprachhilfe für das Gespräch",
+        "sprache"
+      ]
+    ],
+    "lrs": [
+      [
+        "Arbeitsaufträge zusätzlich vorlesen",
+        "material"
+      ],
+      [
+        "Texte in größerer Schrift mit Silbenbögen",
+        "material"
+      ]
+    ],
+    "rech": [
+      [
+        "Anschauungsmaterial zum Handeln bereitstellen",
+        "material"
+      ]
+    ],
+    "spf": [
+      [
+        "Aufgaben in der Menge angepasst, mit Anschauungsmaterial",
+        "diff"
+      ]
+    ],
+    "konz": [
+      [
+        "Sitzplatz mit wenig Ablenkung, Arbeitsauftrag in kleinen Schritten",
+        "orga"
+      ]
+    ],
+    "stark": [
+      [
+        "Weiterführende Forscherfrage für Kinder, die früher fertig sind",
+        "diff"
+      ]
+    ],
+    "begl": [
+      [
+        "Aufgaben der Schulbegleitung in der Stunde absprechen",
+        "orga"
+      ]
+    ],
+    "unsicher": [
+      [
+        "Im Einstieg wiederholen: {t}",
+        "methode"
+      ],
+      [
+        "Hilfekarten zu: {t}",
+        "diff"
+      ],
+      [
+        "Gestufte Hilfen, die nach und nach zurückgenommen werden",
+        "diff"
+      ]
+    ],
+    "neu": [
+      [
+        "Schrittweise einführen und am Beispiel zeigen: {t}",
+        "methode"
+      ]
+    ],
+    "vst": [
+      [
+        "Erklärungswürdiges Phänomen als Anlass, Vorstellungen zu äußern",
+        "methode"
+      ],
+      [
+        "Verschiedene Vorstellungen gegenüberstellen und begründen lassen",
+        "methode"
+      ],
+      [
+        "Neue Erklärung so anbieten, dass sie einleuchtet und sich am Beispiel bewährt",
+        "methode"
+      ]
+    ]
+  },
+  "vstFolgeSeite": "89",
+  "vornamen": [
+    "Aaron",
+    "Ada",
+    "Adam",
+    "Adrian",
+    "Ahmad",
+    "Ahmed",
+    "Alexander",
+    "Alexandra",
+    "Aleyna",
+    "Ali",
+    "Alicia",
+    "Alina",
+    "Amelie",
+    "Amira",
+    "Amy",
+    "Ana",
+    "Andreas",
+    "Anja",
+    "Anna",
+    "Anne",
+    "Anni",
+    "Annika",
+    "Anton",
+    "Antonia",
+    "Arthur",
+    "Aylin",
+    "Ayşe",
+    "Ben",
+    "Benedikt",
+    "Benjamin",
+    "Bennet",
+    "Berit",
+    "Bianca",
+    "Carl",
+    "Carla",
+    "Carlotta",
+    "Carolin",
+    "Caroline",
+    "Charlotte",
+    "Chiara",
+    "Christian",
+    "Clara",
+    "Clemens",
+    "Constantin",
+    "Daniel",
+    "David",
+    "Deniz",
+    "Dennis",
+    "Dominik",
+    "Ecrin",
+    "Elena",
+    "Eleni",
+    "Elias",
+    "Elif",
+    "Elisa",
+    "Elisabeth",
+    "Ella",
+    "Emil",
+    "Emilia",
+    "Emilie",
+    "Emily",
+    "Emir",
+    "Emma",
+    "Eric",
+    "Erik",
+    "Ermin",
+    "Eva",
+    "Fabian",
+    "Felicitas",
+    "Felix",
+    "Fiete",
+    "Finja",
+    "Finn",
+    "Finnja",
+    "Florian",
+    "Frederik",
+    "Frida",
+    "Frieda",
+    "Friedrich",
+    "Fritz",
+    "Gabriel",
+    "Greta",
+    "Hamza",
+    "Hanna",
+    "Hannah",
+    "Hannes",
+    "Helena",
+    "Henri",
+    "Henrik",
+    "Henry",
+    "Hugo",
+    "Ibrahim",
+    "Ida",
+    "Ilias",
+    "Ilyas",
+    "Isabel",
+    "Isabella",
+    "Jakob",
+    "Jan",
+    "Jana",
+    "Janne",
+    "Jannik",
+    "Jannis",
+    "Jasmin",
+    "Jasper",
+    "Jette",
+    "Johann",
+    "Johanna",
+    "Johannes",
+    "Jonah",
+    "Jonas",
+    "Jonathan",
+    "Josefine",
+    "Joshua",
+    "Jule",
+    "Julia",
+    "Julian",
+    "Juliane",
+    "Julius",
+    "Justus",
+    "Karim",
+    "Karl",
+    "Karla",
+    "Karolina",
+    "Katharina",
+    "Kevin",
+    "Kian",
+    "Kira",
+    "Klara",
+    "Konrad",
+    "Konstantin",
+    "Lara",
+    "Lars",
+    "Laura",
+    "Laurin",
+    "Lea",
+    "Leah",
+    "Leander",
+    "Lena",
+    "Leni",
+    "Lenja",
+    "Lennard",
+    "Lennart",
+    "Lenny",
+    "Leo",
+    "Leon",
+    "Leona",
+    "Leonard",
+    "Leonie",
+    "Leopold",
+    "Levi",
+    "Levin",
+    "Liam",
+    "Lian",
+    "Lilli",
+    "Lilly",
+    "Lina",
+    "Linda",
+    "Linus",
+    "Lisa",
+    "Lotta",
+    "Lotte",
+    "Louis",
+    "Louisa",
+    "Luca",
+    "Lucas",
+    "Luis",
+    "Luisa",
+    "Luise",
+    "Luka",
+    "Lukas",
+    "Luna",
+    "Lya",
+    "Maja",
+    "Malia",
+    "Malte",
+    "Mara",
+    "Marc",
+    "Marek",
+    "Maria",
+    "Mariam",
+    "Marie",
+    "Marika",
+    "Marius",
+    "Marlene",
+    "Marlon",
+    "Martha",
+    "Marvin",
+    "Mathilda",
+    "Mats",
+    "Matteo",
+    "Matthias",
+    "Mattis",
+    "Max",
+    "Maxim",
+    "Maximilian",
+    "Maya",
+    "Merle",
+    "Mia",
+    "Michael",
+    "Mika",
+    "Mila",
+    "Milan",
+    "Milena",
+    "Mina",
+    "Mira",
+    "Mohamed",
+    "Mohammed",
+    "Moritz",
+    "Muhammad",
+    "Nadine",
+    "Natalie",
+    "Nele",
+    "Nelly",
+    "Nick",
+    "Nico",
+    "Niklas",
+    "Nils",
+    "Noah",
+    "Noel",
+    "Nora",
+    "Ole",
+    "Olivia",
+    "Oskar",
+    "Paul",
+    "Paula",
+    "Pauline",
+    "Pepe",
+    "Peter",
+    "Philipp",
+    "Pia",
+    "Rafael",
+    "Raphael",
+    "Rebecca",
+    "Robin",
+    "Romy",
+    "Ronja",
+    "Ruben",
+    "Sam",
+    "Samuel",
+    "Sara",
+    "Sarah",
+    "Sebastian",
+    "Selin",
+    "Simon",
+    "Sofia",
+    "Sofie",
+    "Sophia",
+    "Sophie",
+    "Stefan",
+    "Stella",
+    "Svenja",
+    "Thea",
+    "Theo",
+    "Theodor",
+    "Thomas",
+    "Tilda",
+    "Till",
+    "Tim",
+    "Timo",
+    "Tobias",
+    "Tom",
+    "Tomas",
+    "Toni",
+    "Valentin",
+    "Valentina",
+    "Viktor",
+    "Vincent",
+    "Yara",
+    "Yasmin",
+    "Yusuf",
+    "Zeynep",
+    "Zoe",
+    "Zoé",
+    "Erdinc",
+    "Emre",
+    "Mehmet",
+    "Ayse",
+    "Fatima",
+    "Omar",
+    "Leyla",
+    "Amir",
+    "Berat",
+    "Burak",
+    "Defne",
+    "Eymen",
+    "Hira",
+    "Kerem",
+    "Mustafa",
+    "Nour",
+    "Yasin",
+    "Yusra",
+    "Malak",
+    "Aaliyah",
+    "Jakub",
+    "Oliwia",
+    "Zofia",
+    "Daria",
+    "Anastasia",
+    "Nikita",
+    "Artem",
+    "Sofiia",
+    "Bogdan",
+    "Taras",
+    "Dmytro"
+  ],
+  "vornamenAusnahmen": [
+    "Kalte Sophie",
+    "Kalten Sophie",
+    "Sankt Martin",
+    "St. Martin",
+    "Max und Moritz",
+    "Hans im Glück",
+    "Hänsel und Gretel",
+    "Peter und der Wolf",
+    "Maria und Josef",
+    "Josef und Maria",
+    "heilige Maria",
+    "Jungfrau Maria"
+  ],
+  "kompetenz": {
+    "liste": [
+      [
+        "sach",
+        "Sach",
+        "Sachkompetenz"
+      ],
+      [
+        "methode",
+        "Methode",
+        "Methodenkompetenz"
+      ],
+      [
+        "selbst",
+        "Selbst/Sozial",
+        "Selbst- und Sozialkompetenz"
+      ]
+    ],
+    "ref": [
+      "ref-entwurf-anforderungen",
+      "1"
+    ],
+    "beispiel": [
+      "ref-ma-lernvoraussetzungen-beispiel",
+      "4"
+    ]
+  }
+}
