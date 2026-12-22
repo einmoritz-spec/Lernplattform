@@ -41,14 +41,7 @@ AB.ohneSeite = ohneSeite;
     m = n.match(/^(.*\D)\s+(\d+)$/); return m ? [m[1], "Blatt " + m[2]] : [n, null]; };
   /* Kurz, was auf dem Blatt ist (aus den Blättern selbst): bei „Blatt n“ ersetzt es die Nummer, sonst steht es klein darunter */
   const INHALT = {
-    m08: "Anleitung; Turm ertasten → nachbauen, malen", m09: "Ertasten → Zahl; Turm sehen → finden, malen, Zahl",
-    m10: "Klopfen hören → Turm, Bild, Zahl; Punktbild → Turm", m11: "Punktbild → malen, Zahl; Ziffer → Turm, Punktbild",
-    m12: "Ziffer vorlesen; Zahl hören → Turm, Bild, Zahl",
-    m14: "I, U, N, M, E, Ei, Eu, D, O, A", m15: "Ä/Ö/Ü, R, S, L, T, H, C, Ch/Sch, B", m16: "K, W, F, P, Sp, G, J, Z, V, Qu, X, Y/ß",
-    m18: "sprechen, zuhören, schreiben, lesen, malen …",
-    m19: "verbinden, ankreuzen, unterstreichen, kleben …",
-    m25: "Apfelrest, Joghurtbecher, Karton, Socke …",
-    m26: "Plastiktüte, Milchtüte, Tasse, Zeitung …",
+    ...(AB.PG?.inhalt || {}),
     m45: "Beispiel Kino · Einkaufstüten, Stühle", m46: "Stuhlreihen, Brötchen, Erlebnisbad",
     m48: "Beispiel Klassenfahrt · Sparschwein", m49: "Marionettentheater, Reifen, Bäume",
     m50: "Beispiel Museumsschiff · Laptops", m51: "Slacklines, Bilderrahmen, Sportwagen",
@@ -109,7 +102,7 @@ AB.ohneSeite = ohneSeite;
   baustein("material", {
     name: "Materialblatt", kat: "material", nurSammlung: true, ic: "M5 3h14v18H5zM8 8h8M8 12h8M8 16h5",
     such: "material kopiervorlage praxis grundschule duden textaufgaben lineal meterlineal das bin ich zählprinzipien schrifterwerb müll mülltagebuch bingo memory sprechen tätigkeitskarten kennenlernspiele sitzpositionen elternbrief meisenfutter selbsteinschätzung beobachtung dokumentation kindermeilen wasser sparen reflexionskarten",
-    neu: () => ({ blatt: MAT[0]?.[0] || "m01", breite: 100 }),
+    neu: () => ({ blatt: MAT[0]?.[0] || "m38", breite: 100 }),
     f: [{ t: "katwahl", k: "blatt", l: "Materialblatt", o: () => { const g = new Map(), FN = { mathe: "Mathe", deutsch: "Deutsch", sache: "Sachunterricht", bewertung: "Bewerten", material: "Klasse" };
         AB.materialEintraege().forEach(e => { const o = e.ort, n = FN[o.fach] + (o.ta ? " · Textaufgaben: " + o.ta : o.thema || o.bereich ? " · " + (o.thema || o.bereich) : ""); if (!g.has(n)) g.set(n, []); g.get(n).push([e.key, e.name]); });
         const R = Object.values(FN); return [...g].sort((x, y) => R.findIndex(n => x[0].startsWith(n)) - R.findIndex(n => y[0].startsWith(n))); } },

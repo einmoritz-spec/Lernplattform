@@ -162,8 +162,5 @@ AB.quelle({ id: "dre", standardAus: true, bild: "bilder/buecher/dre.webp", cover
   blaetter: () => AB.DRE || [], samml: g => "ab:mathe/" + g.split(" · ")[0],
   inhalt: [{ name: "Vorwort und Lerntipps (S. 8–13)", grund: "für Eltern und Kinder – kein Arbeitsblatt" }, { name: "Lösungen (S. 140–159)", grund: "stecken in den Lösungsblättern der Bausteine" }] });
 
-AB.quelle({ id: "pg", bild: "bilder/buecher/pg.webp", cover: "Praxis Grund­schule", fach: "material", farbe: "#6b4fa3", kurz: "Praxis Grundschule 4/2025", titel: "Praxis Grundschule 4/2025",
-  autoren: "", verlag: "Westermann", jahr: "2025",
-  text: "Zeitschriftenheft mit Kopiervorlagen zum Schulanfang: Schulstart, Zählprinzipien, Schrifterwerb, Sprechen ohne Sprache und Nachhaltigkeit.",
-  material: ["Praxis Grundschule 4/2025"], bildsaetze: ["sitzpositionen", "muell"] });
+if (AB.PG) AB.quelle(AB.PG.quelle); // Praxis Grundschule 4/2025, nur mit Code: praxis-grundschule.js
 })();

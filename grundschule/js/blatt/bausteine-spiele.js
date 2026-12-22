@@ -24,16 +24,7 @@ const quelle = (s, it, zwei) => s.ordner + (zwei ? it.f2 : it.f) + (s.endung ?? 
    Die kaputte Socke aus dem Material fehlt: Kleidung gehört in keine dieser Tonnen. */
 const MUELL_ORDNER = "bilder/sachunterricht/muell/";
 const TONNEN = { gelb: "Gelbe Tonne", papier: "Papiertonne", bio: "Biotonne", rest: "Restmüll" };
-if (AB.bildsatz) AB.bildsatz("muell", {
-  name: "Müll", kat: "Sachunterricht", thema: "sachunterricht/muell", ordner: MUELL_ORDNER, endung: ".webp", quelle: "Praxis Grundschule 4/2025, M1 (Westermann)",
-  items: [
-    ["apfelrest", "Apfelrest", "der", "bio"], ["bananenschale", "Bananenschale", "die", "bio"], ["moehrenschalen", "Möhrenschalen", "die", "bio"], ["keks", "Keks", "der", "bio"],
-    ["joghurtbecher", "Joghurtbecher", "der", "gelb"], ["bonbonpapier", "Bonbonpapier", "das", "gelb"], ["plastiktuete", "Plastiktüte", "die", "gelb"], ["milchkarton", "Milchtüte", "die", "gelb"],
-    ["saftkarton", "Saftpackung", "die", "gelb"], ["shampooflasche", "Shampooflasche", "die", "gelb"],
-    ["pappkarton", "Karton", "der", "papier"], ["zeitung", "Zeitung", "die", "papier"], ["papierknaeuel", "Papierknäuel", "das", "papier"], ["klopapierrolle", "Klopapierrolle", "die", "papier"],
-    ["taschentuch", "Taschentuch", "das", "rest"], ["tasse", "Tasse", "die", "rest"], ["filzstift", "Filzstift", "der", "rest"],
-  ].map(([f, w, a, t]) => ({ f, w, a, t })),
-});
+if (AB.PG && AB.bildsatz) AB.bildsatz("muell", AB.PG.muell); // nur mit Code: praxis-grundschule.js
 const istMuell = d => d.paare === "muell";
 const tonneBild = (d, t) => MUELL_ORDNER + "tonne-" + (t === "bio" ? "bio-" + (d.bio === "gruen" ? "gruen" : "braun") : t) + ".webp";
 /* Reihenfolge so, dass nie zwei Teile derselben Tonne aufeinanderfolgen – sonst stünde auf einem Stein die Tonne neben ihrem eigenen Müll */
@@ -227,7 +218,7 @@ baustein("domino", {
     text: "3 + 4 = 7\n8 + 5 = 13\n9 − 6 = 3\n2 · 6 = 12\n15 − 7 = 8\n4 · 5 = 20" }),
   anw: "",
   blatt: () => AB.BOGEN_BLATT(6),
-  f: felder({ paareL: "Steine", nL: "Anzahl Steine", mehrPaare: [["muell", "Müll – Mülltonne"]], textL: "Steine (Aufgabe = Antwort) – die Antwort beginnt den nächsten Stein", extra: [{ t: "wahl", k: "form", l: "Form", o: [["ring", "Ring"], ["start", "Mit Start und Ziel"]], std: "ring" }, { t: "an", k: "gemischt", l: "Steine gemischt anordnen", standard: true }, { t: "zahl", k: "gr", l: "Kartenhöhe (mm)", min: 16, max: 40, step: 2 }] }),
+  f: felder({ paareL: "Steine", nL: "Anzahl Steine", mehrPaare: AB.PG ? [["muell", "Müll – Mülltonne"]] : [], textL: "Steine (Aufgabe = Antwort) – die Antwort beginnt den nächsten Stein", extra: [{ t: "wahl", k: "form", l: "Form", o: [["ring", "Ring"], ["start", "Mit Start und Ziel"]], std: "ring" }, { t: "an", k: "gemischt", l: "Steine gemischt anordnen", standard: true }, { t: "zahl", k: "gr", l: "Kartenhöhe (mm)", min: 16, max: 40, step: 2 }] }),
   gen: erzeuge,
   render(d, c) {
     if (!d.p) erzeuge(d);
@@ -259,6 +250,6 @@ baustein("domino", {
 });
 /* Themenseite Müll: Domino direkt in der Bausteinliste */
 AB.themenBausteine ||= [];
-AB.themenBausteine.push({ fach: "sachunterricht", fachName: "Sachunterricht", thema: "muell", themaName: "Müll trennen, vermeiden und recyceln",
+if (AB.PG) AB.themenBausteine.push({ fach: "sachunterricht", fachName: "Sachunterricht", thema: "muell", themaName: "Müll trennen, vermeiden und recyceln",
   eintraege: [{ name: "Müll-Domino: Welche Tonne?", typ: "domino", ic: "M2 8h20v8H2zM12 8v8M5 10h4l-.5 5h-3zM15 11h4", d: { paare: "muell", n: 10, gr: 30 } }] });
 })();

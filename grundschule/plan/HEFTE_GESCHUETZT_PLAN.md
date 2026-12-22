@@ -8,7 +8,8 @@ Auftrag 21. Dez. 2026: keine Verschlüsselung, nur die Zeitschriften (nicht die 
 - **Portal**: `gemeinsam/hefte.js` (Code → Schlüssel), `sw.js` (gleiche Adressen, Inhalt vom Worker), `gemeinsam/offline.js` (Paket Zeitschriften), Codefeld in `js/app.js` (`hefteSchloss`), Sperren unter Einstellungen.
 - **Bauen**: `tools/bauen.py` (beide Fassungen), `tools/hefte_trennen.py` (nimmt Textstücke heraus, die nur mit einem Heft belegt sind; steht ein Buch daneben, bleibt der Text ohne Heft-Beleg).
 - Ebenfalls geschützt: Friedrich-Artikel `odersky18`, `spin06ll`, `ohlsen17` (`zeitschriften/pdf/artikel/`) und `referendariat/rathmann-…pdf`.
-- Offen gelassen: Materialblätter aus Praxis Grundschule 4/2025 (Westermann) im Arbeitsblatt-Editor (`bilder/praxis/`).
+- Praxis Grundschule 4/2025 (Westermann) im Arbeitsblatt-Editor ebenfalls geschützt (22. Dez. 2026): `js/blatt/praxis-grundschule.js` und die zugehörigen Bilder.
+- Weitere geschützte Bilder: einfach unter gleichem Pfad nach `lernplattform-privat/dateien/grundschule/bilder/` legen; `tools/bauen.py` blendet sie nur in die vollständige Fassung ein.
 
 ## Stand 22. Dez. 2026
 - Eingerichtet, live und von Moritz auf seinen Geräten getestet.

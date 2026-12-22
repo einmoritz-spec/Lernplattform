@@ -166,6 +166,8 @@ Bereich „Bewertung und Checklisten“ → „Bewertungsbogen“: Buchvorstellu
 
 ## Praxis Grundschule 4/2025
 
+**Nur mit Code:** Heft, 37 Materialblätter (`m01`–`m37`), Symbole für Sitzpositionen, Müllbilder und Quelleneintrag liegen im privaten Repo – Bilder unter `dateien/grundschule/bilder/`, Daten in `quellen/grundschule/js/blatt/praxis-grundschule.js` (hier steht unter diesem Namen eine leere Datei; Code fragt `AB.PG` ab).
+
 Heft „Anfangsunterricht“ als Reihe `pg` (`zeitschriften/pg-2025-4.md`, `versatz: -1`). Die 37 Materialblätter (Das bin ich, Zählprinzipien, Schrifterwerb, Ohne Sprache sprechen, Nachhaltig, Zauberhafter Schulstart) liegen als WebP in `bilder/praxis/`, Liste in `js/blatt/material-daten.js`. Im Arbeitsblatt-Tool: Bereich „Materialblätter“ → Baustein „Materialblatt“ (ganze Seite, Breite einstellbar, quer/hoch); außerdem als Vorschläge auf den passenden Themenseiten. Plan: `plan/PRAXIS_GS_PLAN.md`.
 Textaufgaben aus dem Duden-Heft „Textaufgaben 4. Klasse“ (75 Aufgaben aus Üben und Abschlusstest, Daten in `js/blatt/textaufgaben-daten.js`, Illustrationen als WebP in `bilder/textaufgaben/`): Baustein „Textaufgabe“ im Bereich Mathematik – echter Text, Karo-/Linien-/Pfeilbild-Rechenfeld, Antwortzeile, Lösung bei „Lösungen“; Text, Nummer und Rechenfeld änderbar, auch eigene Aufgaben.
 Außerdem 21 „Wissen“-Karten (Baustein „Wissen-Karte“: Erklärung, Beispielaufgabe, Rechenweg, Antwort) und 8 „Bist du fit?“-Tests (Baustein „Bist du fit?“: Text, Ankreuzfragen, Zuordnung, Rechenfelder, Antwortzeilen, Lösung) aus demselben Heft, Daten in `js/blatt/textaufgaben-wissen.js`; Pfeilbild-Rechenfeld mit einstellbarer Kästchenzahl.

@@ -134,11 +134,20 @@ def js_daten(datei, name):
     return json.JSONDecoder().raw_decode(txt[m.end():])[0]
 
 
+def pg_block(txt):
+    """Bildersätze aus Praxis Grundschule 4/2025 einsetzen (stehen nur in der vollständigen Fassung in praxis-grundschule.js)"""
+    pg = (BLATT / "praxis-grundschule.js").read_text(encoding="utf-8")
+    def ein(m):
+        b = re.search(r"\n" + m[1] + r": (\{.*?\n\}),\n", pg, re.S)
+        return f'AB.bildsatz("{m[1]}", {b[1]})' if b else m[0]
+    return re.sub(r'AB\.bildsatz\("(\w+)", AB\.PG\.\1\)', ein, txt)
+
+
 def steckbriefe():
     gruppe("steck", "Steckbriefe & Bildersätze", sort=20)
     # Bildersätze aus den Baustein-Dateien (AB.bildsatz("id", { name, ordner, items: [{ f, w }] }))
     for p in sorted(BLATT.glob("bausteine-*.js")):
-        txt = p.read_text(encoding="utf-8")
+        txt = pg_block(p.read_text(encoding="utf-8"))
         for m in re.finditer(r'AB\.bildsatz\("([\w-]+)",\s*\{\s*name:\s*"([^"]+)",\s*ordner:\s*"([^"]+)"(.*?)\n\s*\]\s*,?\s*\n?\s*\}\s*\)', txt, re.S):
             sid, name, ordner, rest = m.groups()
             g = gruppe(f"s/satz/{sid}", name, "steck")
@@ -211,6 +220,10 @@ def material():
         prax = js_daten("material-daten.js", "AB.MATERIAL")
     except Exception:
         prax = []
+    try:   # nur in der vollständigen Fassung
+        prax = js_daten("praxis-grundschule.js", "AB.PG_MATERIAL") + prax
+    except Exception:
+        pass
     if prax:
         g0 = gruppe("m/praxis", "Praxis Grundschule & weitere Vorlagen", "mat")
         for mid, grp, name, *_ in prax:

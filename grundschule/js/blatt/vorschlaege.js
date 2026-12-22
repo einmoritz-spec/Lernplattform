@@ -233,7 +233,7 @@ function vorschauSvg(b, doc) {
   };
   const NAME = id => (AB.MATERIAL || []).find(m => m[0] === id);
   for (const [k, ids] of Object.entries(MT)) {
-    SPEZIAL[k] = [...(SPEZIAL[k] || []), ...ids.map(id => ["material", { blatt: id }, (NAME(id) || [])[2] ? "Material: " + NAME(id)[2] : "Materialblatt"])];
+    SPEZIAL[k] = [...(SPEZIAL[k] || []), ...ids.filter(NAME).map(id => ["material", { blatt: id }, (NAME(id) || [])[2] ? "Material: " + NAME(id)[2] : "Materialblatt"])];
   }
 }
 /* Textaufgaben (Duden) als echte Bausteine auf den Themenseiten */

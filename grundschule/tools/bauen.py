@@ -23,6 +23,8 @@ PRIVAT = Path(os.environ.get("LP_HEFTE") or GS.parent.parent / "lernplattform-pr
 QUELLEN, DATEIEN = PRIVAT / "quellen" / "grundschule", PRIVAT / "dateien"
 ZS = "zeitschriften"
 ERZEUGT_JS = ["js/blatt/steckbrief-daten.js", "js/blatt/klassenleben-karten.js"]
+# weitere geschützte Bilder (z. B. bilder/praxis/m01.webp) liegen in dateien/, geschützte Fassungen von Skripten in quellen/…/js/
+PRIV_JS = [p.relative_to(QUELLEN).as_posix() for p in (QUELLEN / "js").rglob("*.js")]
 
 
 def verlinken(von, nach, ohne=()):
@@ -30,6 +32,23 @@ def verlinken(von, nach, ohne=()):
     for x in von.iterdir():
         if x.name not in ohne and not (nach / x.name).exists():
             (nach / x.name).symlink_to(x)
+
+
+def einblenden(von, nach):
+    """Geschützte Einzeldateien zu den öffentlichen dazulegen (Ordner, die nur verlinkt sind, werden dafür echte Ordner)."""
+    for x in sorted(von.iterdir()):
+        z = nach / x.name
+        if not z.exists():
+            z.symlink_to(x)
+        elif x.is_dir() and x.name != ZS:
+            if z.is_symlink():
+                alt = z.resolve(); z.unlink(); verlinken(alt, z)
+            einblenden(x, z)
+
+
+def geschuetzt(k):
+    """Bild (Pfad unter bilder/) gehört zu den geschützten"""
+    return k.startswith(ZS + "/") or (DATEIEN / "grundschule" / "bilder" / k).exists()
 
 
 def arbeitsordner(ziel, voll):
@@ -54,6 +73,8 @@ def arbeitsordner(ziel, voll):
         for o in ("bilder", "bilder/_v"):
             (DATEIEN / "grundschule" / o / ZS).mkdir(parents=True, exist_ok=True)
             (g / o / ZS).symlink_to(DATEIEN / "grundschule" / o / ZS)
+        einblenden(DATEIEN / "grundschule" / "bilder", g / "bilder")
+        for r in PRIV_JS: shutil.copy(QUELLEN / r, g / r)
         c = DATEIEN / "grundschule" / "daten" / "cover.json"
         if c.exists(): shutil.copy(c, g / "daten" / "cover.json")
     else:
@@ -78,12 +99,12 @@ def stand(g_voll, bilder):
         lauf(g_voll, "tools/cover_erzeugen.py", *[k + "=" + os.path.abspath(v) for k, _, v in (a.partition("=") for a in sys.argv[1:]) if v]); lauf(g_voll, "tools/vorschau_erzeugen.py")
         alles = json.loads(ziel.read_text())
         js = lambda d: json.dumps(d, separators=(",", ":"), sort_keys=True)
-        s_oef.write_text(js({k: v for k, v in alles.items() if not k.startswith(ZS + "/")}))
-        s_priv.write_text(js({k: v for k, v in alles.items() if k.startswith(ZS + "/")}))
+        s_oef.write_text(js({k: v for k, v in alles.items() if not geschuetzt(k)}))
+        s_priv.write_text(js({k: v for k, v in alles.items() if geschuetzt(k)}))
     def vorschau(ohne_hefte):
         d = {}
         for k in sorted(alles):
-            if ohne_hefte and k.startswith(ZS + "/"): continue
+            if ohne_hefte and geschuetzt(k): continue
             o, _, n = k.rpartition("/"); d.setdefault(o, []).append(n)
         return "/* automatisch erzeugt: tools/bauen.py – Bilder, zu denen es unter bilder/_v/ eine kleine Vorschau gibt */\nwindow.VORSCHAU_DATEN=" + json.dumps({o: "|".join(n) for o, n in d.items()}, ensure_ascii=False, separators=(",", ":")) + ";\n"
     return vorschau
@@ -115,7 +136,7 @@ def main():
         print("Öffentliche Fassung"); f2 = lauf(oeff, "tools/build.py")
         for g, ohne in ((voll, False), (oeff, True)):
             (g / "daten" / "vorschau.js").write_text(vorschau(ohne), encoding="utf-8")
-        rel = lambda g: {p.relative_to(g).as_posix() for p in (g / "daten").rglob("*") if p.is_file()} | set(ERZEUGT_JS)
+        rel = lambda g: {p.relative_to(g).as_posix() for p in (g / "daten").rglob("*") if p.is_file()} | set(ERZEUGT_JS) | set(PRIV_JS)
         a, b = rel(voll), rel(oeff)
         rest = [r for r in b if r.endswith((".json", ".js")) and re.search(rf'data-buch=\\?"{trenner.HEFT}\|', (oeff / r).read_text(encoding="utf-8"))]
         if rest: sys.exit("In der öffentlichen Fassung stehen noch Heft-Belege: " + ", ".join(rest[:8]))
