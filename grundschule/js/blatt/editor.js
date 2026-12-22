@@ -1586,7 +1586,7 @@ const LERNBEREICHE = {
   sache: [
     ["Arbeitsweisen", ["Untersuchen und Forschen", "Ordnen und Darstellen"]],
     ["Lebewesen und Lebensräume", ["Ernährung", "Lebensraum Wald", "Am und im Wasser", "Tiere und Pflanzen am und im Wasser"]],
-    ["Natur und Technik", ["Schall und Hören", "Müll trennen, vermeiden und recyceln"]],
+    ["Natur und Technik", ["Luft", "Wasser", "Schwimmen und Sinken", "Schall und Hören", "Müll trennen, vermeiden und recyceln"]],
     ["Raum und Zeit", ["Zeit erleben und messen", "Karten und Zeitleisten"]],
     ["Individuum und Gesellschaft", ["Zusammen leben"]],
   ],
@@ -2174,7 +2174,7 @@ function sammlungPopup(cfg, o = {}) {
   if (q) ans = Math.max(0, cfg.ansichten.findIndex(a => a.gruppen.some(g => g.items.some(x => (x.such + " " + g.name.toLowerCase()).includes(q)))));
   if (o.ans) ans = Math.max(0, cfg.ansichten.findIndex(a => a.name === o.ans));
   const alleItems = () => cfg.ansichten.flatMap(a => a.gruppen.flatMap(g => g.items));
-  const gew = new Set(cfg.vorwahl ? alleItems().map(x => x.id) : []);
+  const gew = new Set(cfg.vorwahl ? alleItems().map(x => x.id) : cfg.gewaehlt || []);
   const KLR = ["1/2", "1", "2", "2/3", "3", "4", "2–4"];
   const kls = [...new Set(cfg.ansichten.flatMap(a => a.gruppen.flatMap(g => [g.kl, ...g.items.map(x => x.kl)]).filter(Boolean)))].sort((a, b) => KLR.indexOf(a) - KLR.indexOf(b));
   /* „1/2“ passt zu Blattklasse 1 und 2 */
@@ -2201,14 +2201,14 @@ function sammlungPopup(cfg, o = {}) {
       : `<span class="ab-satz-bild vs${x.bs || cfg.stationen ? " seite" : ""}" data-vs="${esc(x.id)}"></span>`}<i class="ab-satz-haken"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>${x.tag ? `<em class="ab-satz-tag ${esc(x.tag.toLowerCase().replace(/[^a-zäöü]/g, ""))}">${esc(x.tag)}</em>` : ""}${kls.length > 1 ? klName(x.name, x.kl) : esc(x.name)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</button>`;
   const fuss = () => {
     // Stationen: am Haken steht die Nummer, die die Station auf dem Blatt bekommt
-    if (cfg.stationen) { const g = alleItems().filter(x => gew.has(x.id)), n0 = B.stationen.buendeln([], doc.bs).nr;
+    if (cfg.stationen) { const g = alleItems().filter(x => gew.has(x.id)), n0 = cfg.ersetze ? +cfg.ersetze.nr || 1 : B.stationen.buendeln([], doc.bs).nr;
       $$(".ab-satz-k", inhalt).forEach(el => { const i = g.findIndex(x => x.id === el.dataset.id); el.querySelector(".ab-satz-haken").textContent = i < 0 ? "" : n0 + i; }); }
     const n = gew.size, vis = sicht(), alle = vis.length && vis.every(x => gew.has(x.id)), mat = alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "material" || x.bs);
     const al = $('[data-sa="alle"]', ov), weg = alle || (!cfg.vorwahl && n > 0 && vis.length > 12);
     al.textContent = weg ? (cfg.vorwahl ? "Keine auswählen" : "Auswahl aufheben") : "Alle auswählen"; al.dataset.weg = weg ? "1" : ""; al.hidden = !vis.length || (!weg && !cfg.vorwahl && !cfg.stationen && vis.length > 12);
     const mi = $('[data-sa="mischen"]', ov); if (mi) mi.hidden = !cfg.ansichten[ans]?.sterne || !AB.kurzaufgabenMischen;
     const kn = $('[data-sa="ein"]', ov); kn.disabled = !n; const kaAlle = n > 1 && alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "kurzaufgaben");
-    kn.innerHTML = IC.plus + (cfg.stationen && n ? `${n} ${n === 1 ? "Station" : "Stationen"} einfügen` : kaAlle ? `${n} Aufgaben als eine Übung einfügen` : n ? `${n} ${mat ? (n === 1 ? "Blatt" : "Blätter") : n === 1 ? "Baustein" : "Bausteine"} einfügen` : "Einfügen");
+    kn.innerHTML = cfg.ersetze ? "Übernehmen" : IC.plus + (cfg.stationen && n ? `${n} ${n === 1 ? "Station" : "Stationen"} einfügen` : kaAlle ? `${n} Aufgaben als eine Übung einfügen` : n ? `${n} ${mat ? (n === 1 ? "Blatt" : "Blätter") : n === 1 ? "Baustein" : "Bausteine"} einfügen` : "Einfügen");
   };
   const zeigeInhalt = () => {
     const gs = gruppen();
@@ -2229,6 +2229,8 @@ function sammlungPopup(cfg, o = {}) {
   const ein = nur => {
     const sel = nur ? [nur] : alleItems().filter((x, i, l) => gew.has(x.id) && l.findIndex(y => y.id === x.id) === i); if (!sel.length) return;
     zu(); if (cfg.ref) { lsSet("abRefVar", rv); lsSet("abRefFarbe", rf); }
+    // Auswahl eines vorhandenen Stationen-Bausteins ändern (Karten aus anderen Themen bleiben)
+    if (cfg.ersetze) { const b = doc.bs.find(x => x.id === cfg.ersetze.id); if (b) { const da = new Set(alleItems().map(x => x.id)); merken(); b.karten = [...b.karten.filter(id => !da.has(id)), ...sel.map(x => x.id)]; B[b.typ].gen(b); geaendert(true); zeigeEig(); } return; }
     if (cfg.zul) zuletztMerken({ neu: cfg.zul.typ, rec: cfg.zul });
     // fertige Blätter (mehrere Bausteine): alle Aufgaben einzeln, eigene Nummern, nicht mit Nachbarn zusammenführen
     // Quellenangabe nur einmal je Blatt (an der letzten Aufgabe)
@@ -4750,6 +4752,7 @@ function bindeFelder(box, d, istBaustein) {
       if (d.typ === "bild" && d.fw) { const cw = AB.masse(doc.s).W - 2 * (doc.s.rand ?? 14); d.breite = Math.max(10, Math.min(100, Math.round(d.fw / cw * 100))); d.align = "mitte"; delete d.umfluss; }
       delete d.frei; delete d.fw; geaendert(true);
     }
+    else if (a === "stationenWahl") { const c = AB.sammlung(B.stationen.thema(d)); if (c) sammlungPopup({ ...c, gewaehlt: d.karten, ersetze: d }); }
     else if (a === "vqAlle") { merken(); let n = 0; for (const x of doc.bs) if (B[x.typ]?.anw !== undefined && (x.anw || "").trim()) { x.vq = true; const W = AB.vorleseWahl(d, doc.s); delete x.vqSpr; delete x.vqArt; x.vqModus = W.wahl; x.vqListe = [...W.liste]; n++; } AB.cacheLeeren?.(); geaendert(true); meldung(n === 1 ? "QR-Code an 1 Aufgabe" : `QR-Codes an ${n} Aufgaben`); }
     else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
     else if (a === "freiweg") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); wahlFrei = null; geaendert(true); }

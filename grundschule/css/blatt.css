@@ -2563,3 +2563,9 @@ body.ab-dunkel .ab-pop.ab-farbpop .ab-fp-oben,body.ab-dunkel .ab-pop.ab-farbpop 
 .ab-zpop.zahl input{width:52px;height:38px;padding:0;border:0;border-radius:8px;background:var(--flaeche);color:var(--tinte);font:800 19px Nunito,sans-serif;text-align:center;outline:0}
 .ab-zpop.zahl input:focus{box-shadow:0 0 0 2px var(--akzent)}
 .ab-satz-haken{font:800 12px Nunito,sans-serif;color:#fff}
+.ab-stliste{display:flex;flex-direction:column;gap:2px}
+.ab-stliste>div{display:flex;align-items:center;gap:9px;min-height:32px;padding:0 2px 0 8px;border-radius:8px;font-size:13px;font-weight:600}
+.ab-stliste>div:hover{background:var(--flaeche)}
+.ab-stliste i{flex:none;min-width:18px;font-style:normal;font-weight:800;color:var(--akzent);text-align:right}
+.ab-stliste span{flex:1;min-width:0;overflow-wrap:break-word}
+.ab-stliste .knopf{margin-top:6px;justify-content:center}

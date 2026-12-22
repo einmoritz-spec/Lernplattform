@@ -178,6 +178,9 @@ function vorschlaege(t) {
   }
   // 2. Fachspezifische Bausteine
   for (const [typ, d, unter] of SPEZIAL[key] || []) add(typ, d, unter || "");
+  // 2a. Stationen (nur mit Code): je Gruppe ein Eintrag mit allen Karten; Themen mit eigenen Einträgen in SPEZIAL ausgenommen
+  if (!SPEZIAL[key]?.some(s => s[0] === "stationen")) { const l = (AB.STATIONEN || []).filter(s => s.fach === t.fach && s.thema === t.id);
+    for (const g of new Set(l.map(s => s.gruppe))) add("stationen", { karten: l.filter(s => s.gruppe === g).map(s => s.id), nr: 1 }, g); }
   // 2b. Fertige Duden-Arbeitsblätter zum Thema (mehrere Bausteine je Karte; höchstens 6, damit es nicht überladen wird)
   if (t.fach === "deutsch") for (const x of (AB.BWGS || []).filter(x => x.thema === t.id && !x.test && typeof x.nr === "number" && !AB.quelleAus?.(x.q || "bwgs")).slice(0, 6))
     out.push({ typ: x.aufgaben[0].typ, d: x.aufgaben[0].d, unter: "Duden-Arbeitsblatt · Kl. " + x.klasse, titel: x.titel, bs: x.aufgaben, bwgs: x.nr });

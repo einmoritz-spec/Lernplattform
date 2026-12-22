@@ -108,11 +108,14 @@ function mSammlung(id, bereich, bl, mrg) {
 
 /* ---------- Stationen eines Themas (AB.STATIONEN): eine Zeile, im Pop-up beliebig viele wählen; Nummern laufen automatisch durch ---------- */
 const stFrei = () => AB.bausteinAus?.("stationen") || AB.typBuchAus?.("stationen") || !AB.B.stationen ? [] : AB.STATIONEN || [];
+/* Themen ohne eigene Themen-Bausteine: Name des Bereichs in der Bausteinliste */
+const ST_NAME = { "sachunterricht/luft": "Luft", "sachunterricht/schwimmen-sinken": "Schwimmen und Sinken", "sachunterricht/wasser": "Wasser" };
 function stSammlung(id) {
-  const [fach, thema] = id.slice(3).split("/"), l = stFrei().filter(s => s.fach === fach && s.thema === thema).sort((a, b) => a.nr - b.nr), t = (AB.themenBausteine || []).find(x => x.fach === fach && x.thema === thema);
-  if (!l.length || !t) return null;
-  return { id, name: "Stationen", fach, bereich: t.themaName, kl: "", quelle: "", n: l.length, themen: l.map(s => s.name.replace(/^(Der|Die|Das) /, "")).join(", "), stationen: true,
-    ansichten: [{ name: "", gruppen: [{ name: "", items: l.map(s => ({ id: s.id, name: s.name, typ: "stationen", d: { karten: [s.id], nr: 1 }, such: ("station " + s.name + " " + (s.such || "")).toLowerCase() })) }] }] };
+  const [fach, thema] = id.slice(3).split("/"), l = stFrei().filter(s => s.fach === fach && s.thema === thema).sort((a, b) => a.nr - b.nr), t = (AB.themenBausteine || []).find(x => x.fach === fach && x.thema === thema),
+      bereich = t?.themaName || ST_NAME[fach + "/" + thema], gr = [...new Set(l.map(s => s.gruppe || ""))];
+  if (!l.length || !bereich) return null;
+  return { id, name: "Stationen", fach, bereich, kl: "", quelle: "", n: l.length, themen: gr.length > 1 ? gr.join(", ") : l.map(s => s.name.replace(/^(Der|Die|Das) /, "")).join(", "), stationen: true,
+    ansichten: [{ name: "", gruppen: gr.map(g => ({ name: g, items: l.filter(s => (s.gruppe || "") === g).map(s => ({ id: s.id, name: s.name, typ: "stationen", d: { karten: [s.id], nr: 1 }, such: ("station " + s.name + " " + (s.such || "")).toLowerCase() })) })) }] };
 }
 
 const cache = new Map();

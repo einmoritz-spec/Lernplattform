@@ -10,7 +10,7 @@ const { txt, txtBreite, satz, S, FARBE, PT, r2, baustein } = AB;
 const T = (t, o, c) => AB.satzSprache ? AB.satzSprache(t, o, c) : satz(t, o);
 const SW = "#111", TRENN = "#b9bec3", L = FARBE.loes;
 const st = id => ALLE().find(s => s.id === id);
-const liste = d => { const l = (d.karten || []).filter(st).sort((a, b) => st(a).nr - st(b).nr); return l.length ? l : [ALLE()[0].id]; };
+const liste = d => { const l = (d.karten || []).filter(st).sort((a, b) => ALLE().indexOf(st(a)) - ALLE().indexOf(st(b))); return l.length ? l : [ALLE()[0].id]; };
 /* Stationen ohne Bild je Versuch gibt es nur mit großem Bild, Stationen ohne großes Bild nur mit Bildhilfen */
 const mitHilfen = s => s.versuche.every(v => v.bild);
 /* Bild einer Station: Zeichnung mit eigenen Maßen { b, h, svg } auf die Breite w */
@@ -36,7 +36,7 @@ const nrSetzen = (d, id, v) => {
   l.forEach((x, i) => { if (n[x] === (+d.nr || 1) + i) delete n[x]; });
   if (Object.keys(n).length) d.nrn = n; else delete d.nrn;
 };
-AB.festeTexte = [...(AB.festeTexte || []), "Ihr braucht:", "Du brauchst:", ...Object.values(SOZ), ...ALLE().flatMap(s => [s.name, s.braucht, s.brauchtExtra, s.ende, ...s.versuche.flatMap(v => [...v.tun, v.frage, v.zusatz])]).filter(Boolean).map(t => t.replace(/\*\*/g, ""))];
+AB.festeTexte = [...(AB.festeTexte || []), "Ihr braucht:", "Du brauchst:", ...Object.values(SOZ), ...ALLE().flatMap(s => [s.name, s.braucht, s.brauchtExtra, s.ende, s.achtung && "Achtung: " + s.achtung, ...s.versuche.flatMap(v => [...v.tun, v.frage, v.zusatz])]).filter(Boolean).map(t => t.replace(/\*\*/g, ""))];
 
 /* Karte in gedachter Größe B × H (mm, Hochformat); die Schrift wird so groß, wie es passt. Die Reiter „Station“ und Sozialform sind auf dem Blatt anklickbar (zonen) */
 const B = 194;
@@ -55,11 +55,14 @@ function karte(d, c, s, nr, H, klein) {
   /* nur ein Versuch: ohne Nummer, dafür ein größeres Bild */
   const dabei = s.versuche.filter(v => !v.extra || d.extra), einer = dabei.length === 1;
   const yT = 20.5 + tt.h, ende = soz === "allein" ? "" : s.ende, fuss = ende ? 15 : 3;
-  for (let fs = hilfen ? 17.5 : einer ? 19 : 16; fs >= 9; fs -= .5) {
+  /* bildAuto: Bild so groß, dass wenig Text keine leere Karte ergibt */
+  const gross = !hilfen && s.bildAuto ? [1.8, 1.65, 1.5, 1.35, 1.2, 1.1, 1] : [1];
+  for (let fs = hilfen ? 17.5 : einer ? 19 : 16; fs >= 9; fs -= .5) for (const bf of gross) {
     const e = fs * PT, o = { fam, size: fs, farbe: SW, lh: 1.4 };
     let y = yT, svg = "";
-    if (!hilfen && s.bild) { const bw = Math.min((einer ? 140 : klein ? 66 : 76) * (s.bild.breit || 1), (einer ? 104 : klein ? 56 : 66) * s.bild.b / s.bild.h), bh = bw * s.bild.h / s.bild.b; y += 2.5; svg += bild(s.bild, (B - bw) / 2, y, bw); y += bh + 1; }
+    if (!hilfen && s.bild) { const bw = Math.min((einer ? 140 : klein ? 66 : 76) * (s.bild.breit || 1) * bf, (einer ? 104 : klein ? 56 : 66) * Math.min(bf, einer ? 1.15 : 1.5) * s.bild.b / s.bild.h, iw * .84), bh = bw * s.bild.h / s.bild.b; y += 2.5; svg += bild(s.bild, (B - bw) / 2, y, bw); y += bh + 1; }
     const m = T(`**${soz === "allein" ? "Du brauchst:" : "Ihr braucht:"}** ${d.extra && s.brauchtExtra || s.braucht}`, { ...o, w: iw, x0: rand, y0: y + 1.5, align: "mitte" }, c); svg += m.svg; y += m.h + 4.5;
+    if (s.achtung) { const w = T(`**Achtung:** ${s.achtung}`, { ...o, w: iw, x0: rand, y0: y - 2.5, align: "mitte" }, c); svg += w.svg; y += w.h; }
     const unten = H - fuss - 3, r = 5, vorn = einer ? 0 : 2 * r + 5, xT = rand + vorn, fw = 77;
     /* Versuche: erst messen, dann den freien Platz gleichmäßig verteilen */
     const block = (texte, w, op) => { let yy = 0, sv = ""; texte.forEach((t, i) => { if (i) yy += e * .3; const q = T(t, { ...o, ...op, w, x0: 0, y0: yy }, c); sv += q.svg; yy += q.h; }); return { svg: sv, h: yy }; };
@@ -76,7 +79,7 @@ function karte(d, c, s, nr, H, klein) {
         return `<g transform="translate(${r2(xT)} ${r2((hh - t.h) / 2)})">${t.svg}</g><path d="M${r2(x + 4)} ${r2(yf)}H${r2(x + fw - 4)}a4 4 0 0 1 4 4V${r2(yf + fh - 4)}a4 4 0 0 1 -4 4H${r2(x + 4)}a4 4 0 0 1 -4 -4V${r2(Math.min(ym + 2.6, yf + fh - 4))}L${r2(x - 3)} ${r2(ym)}L${r2(x)} ${r2(Math.max(ym - 2.6, yf + 4))}V${r2(yf + 4)}a4 4 0 0 1 4 -4Z" fill="#fff" stroke="${SW}" stroke-width=".6" stroke-linejoin="round"/><g transform="translate(${r2(x)} ${r2(yf)})">${fsvg}</g>`; } };
     });
     const luft = 5, ges = zeilen.reduce((a, z) => a + z.h + luft, 0), frei = unten - y - ges;
-    if (frei < 0 && fs > 9) continue;
+    if (frei < (bf > 1 ? 9 * zeilen.length : 0) && (fs > 9 || bf > 1)) continue;
     svg += S.linie(rand, y, B - rand, y, { farbe: SW, d: .5 });
     zeilen.forEach((z, i) => {
       const hh = z.h + luft + Math.max(0, frei) / zeilen.length;
@@ -97,7 +100,7 @@ baustein("stationen", {
   blatt: b => ({ ...AB.BOGEN_BLATT(), format: b.groesse === "halb" ? "quer" : "hoch" }), blattFolgt: true,
   neu: () => ({ anw: "", karten: [ALLE()[0].id], ansicht: "hilfen", groesse: "ganz", fuellen: true, extra: false, nr: 1, schrift: "andika", quelle: true }),
   f: [
-    { t: "eigen", k: "karten", l: "Stationen", wenn: () => ALLE().length > 1, html: d => { const an = new Set(liste(d)); return `<div class="ab-seg mehr raster" style="--sp:1" data-mehrliste="karten">${ALLE().map(s => `<button data-v="${s.id}" class="${an.has(s.id) ? "an" : ""}">${s.name}</button>`).join("")}</div>`; } },
+    { t: "eigen", k: "karten", l: "Stationen", html: d => { const l = liste(d); return `<div class="ab-stliste">${l.map((id, j) => `<div><i>${nrVon(d, l, j)}</i><span>${st(id).name}</span>${l.length > 1 ? `<button class="ab-ik klein" data-a="stWeg" data-id="${id}" data-tip="Entfernen"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>` : ""}</div>`).join("")}<button class="knopf" data-a="stationenWahl">Stationen auswählen</button></div>`; } },
     { t: "wahl", k: "ansicht", l: "Fassung", o: [["hilfen", "Bildhilfen"], ["gross", "Großes Bild"]], wenn: d => liste(d).some(id => mitHilfen(st(id)) && st(id).bild) },
     { t: "wahl", k: "groesse", l: "Größe", o: [["ganz", "Ganze Seite"], ["halb", "Halbe Seite"]], gen: true },
     { t: "an", k: "fuellen", l: "Seite mit Kopien füllen", standard: true, wenn: d => d.groesse === "halb" },
@@ -112,7 +115,8 @@ baustein("stationen", {
   gen(d) { d.karten = liste(d); },
   /* einzelne Karte ohne Nummer für die Auswahl im Pop-up (194 × 274) */
   vorschauKarte: (id, c) => karte({ karten: [id], ansicht: "hilfen", ohneNr: true }, c, st(id), 1, 274).svg,
-  aktion: { soz(d, ds) { sozSetzen(d, liste(d), ds.v); } },
+  thema: d => { const s = st(liste(d)[0]); return `st:${s.fach}/${s.thema}`; },
+  aktion: { stWeg(d, ds) { d.karten = liste(d).filter(x => x !== ds.id); }, soz(d, ds) { sozSetzen(d, liste(d), ds.v); } },
   /* mehrere im Pop-up gewählte Stationen: ein Baustein, Nummern fortlaufend (hinter den Stationen, die schon auf dem Blatt sind) */
   buendeln: (ds, bs) => ({ karten: ds.flatMap(d => d.karten), nr: 1 + Math.max(0, ...bs.filter(b => b.typ === "stationen").flatMap(b => { const l = liste(b); return l.map((_, j) => nrVon(b, l, j)); })) }),
   render(d, c) {
