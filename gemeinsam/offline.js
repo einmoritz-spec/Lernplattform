@@ -37,7 +37,7 @@
       if (p.startsWith('grundschule/')) return p === 'grundschule/index.html' || p === 'grundschule/manifest.webmanifest' || /^grundschule\/(css|js|fonts|daten|rundgang|icons)\//.test(p);
       return false;
     } },
-    { id: 'bilder', name: 'Bilder', info: 'Fotos, Material und Heftbilder der Grundschule', passt: (p) => GROSSE_BILDER.test(ORIGINAL(p)) },
+    { id: 'bilder', name: 'Bilder', info: 'Fotos und Material der Grundschule', passt: (p) => GROSSE_BILDER.test(ORIGINAL(p)) },
     { id: 'buecher', name: 'Bücher', info: 'Fachbücher als PDF', passt: (p) => p.startsWith('grundschule/literatur/') && p.endsWith('.pdf') },
     { id: 'hefte', name: 'Zeitschriften', info: 'Friedrich-Hefte als PDF', passt: (p) => HEFT_PDF.test(p) },
   ];

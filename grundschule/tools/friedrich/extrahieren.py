@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Friedrich-Heft (PDF) → ein Markdown je Beitrag + Bilder.
+"""Friedrich-Heft (PDF) → ein Markdown je Beitrag.
 
 Aufruf:  python3 extrahieren.py <heft-id> <pdf> [--debug]
 
 Liest Beitragsgrenzen aus zeitschriften/<heft-id>.md (Seite, bis, versatz).
-Schreibt zeitschriften/volltext/<heft-id>/<seite>.md und
-bilder/zeitschriften/<heft-id>/*.webp.
+Schreibt zeitschriften/volltext/<heft-id>/<seite>.md;
+keine Heftbilder mehr (seit 22. Dez. 2026, sie stehen in der Heft-PDF).
 
 Der Text wird nur übernommen (Silbentrennung entfernt), nie umformuliert.
 """
-import re, sys, io, json, math
+import re, sys, io, json, math, tempfile
 from pathlib import Path
 import pymupdf as fitz
 from PIL import Image
@@ -873,7 +873,7 @@ def main():
         print(f"Seitenversatz {vers} → {beste} (Titel stehen dort: {treffer(beste)} gegen {treffer(vers)})")
         vers = beste
     ziel = BASIS / "zeitschriften" / "volltext" / hid
-    bilder = BASIS / "bilder" / "zeitschriften" / hid
+    bilder = Path(tempfile.mkdtemp(prefix="heftbilder-"))     # Heftbilder werden nicht mehr abgelegt (stehen in der PDF)
     ziel.mkdir(parents=True, exist_ok=True); bilder.mkdir(parents=True, exist_ok=True)
     log = []
     for a in artikel:

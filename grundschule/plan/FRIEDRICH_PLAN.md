@@ -1,5 +1,7 @@
 # Friedrich-Hefte vollständig in der App
 
+> **Seit 22. Dez. 2026:** Einzelne Heftbilder gibt es nicht mehr (Entscheidung von Moritz) – sie stehen in den Heft-PDFs, Beiträge öffnen direkt das Heft. Es bleiben Titelseiten, PDFs und Hefttexte (Suche). Angaben zu `bilder/zeitschriften/<heft-id>/` und zur Galerie unten gelten nicht mehr.
+
 Stand 12. Dez. 2026 · 78 Hefte (GM 21, GD 21, GS 16, FM 20), 799 Beiträge.
 Bisher je Beitrag nur Zusammenfassung, Material, Themen (`daten/zeitschriften.json`, Quelle `zeitschriften/*.md`).
 

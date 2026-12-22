@@ -1,6 +1,8 @@
 """Volltext-Markdown der Friedrich-Hefte → JSON mit fertigem HTML für das Artikel-Pop-up.
 
 zeitschriften/volltext/<heft>/<seite>.md  →  daten/volltext/<heft>/<seite>.json
+Heftbilder gibt es nicht mehr einzeln (22. Dez. 2026), sie stehen in den Heft-PDFs. Fehlt eine Bilddatei, entfällt die Abbildung;
+die Bildunterschrift bleibt in der Suche.
 """
 import html, json, re
 from pathlib import Path
@@ -90,7 +92,7 @@ def baue(text, bildordner, url):
     while zeilen and re.match(r"^(untertitel|autor): ", zeilen[0]):
         k, v = zeilen.pop(0).split(": ", 1)
         kopf[k] = v
-    out, bilder, liste, i = [], [], [], 0
+    out, bilder, liste, legenden, i = [], [], [], [], 0
 
     def bilder_zu():
         if bilder:
@@ -105,7 +107,10 @@ def baue(text, bildordner, url):
             liste_zu(); i += 1; continue
         m = re.match(r"^!\[(.*)\]\((.+)\)$", z)
         if m:
-            liste_zu(); bilder.append((m.group(1), m.group(2))); i += 1; continue
+            liste_zu(); i += 1
+            if (bildordner / m.group(2)).exists(): bilder.append((m.group(1), m.group(2)))
+            elif m.group(1): legenden.append(m.group(1))
+            continue
         bilder_zu()
         if z.startswith(":::"):
             liste_zu()
@@ -136,7 +141,7 @@ def baue(text, bildordner, url):
         out = [x for x in out if x not in steck]
         pos = 1 if out and out[0].startswith('<p class="vt-einl"') else 0
         out[pos:pos] = steck
-    return {"untertitel": kopf.get("untertitel", ""), "autor": kopf.get("autor", ""), "html": "\n".join(out)}
+    return {"untertitel": kopf.get("untertitel", ""), "autor": kopf.get("autor", ""), "html": "\n".join(out), "legenden": legenden}
 
 
 def alle(root):
@@ -154,9 +159,10 @@ def alle(root):
         url = f"bilder/zeitschriften/{heft.name}/"
         for datei in heft.glob("*.md"):
             daten = baue(datei.read_text(encoding="utf-8"), bildordner, url)
+            legenden = " ".join(daten.pop("legenden"))
             (ziel / heft.name / f"{datei.stem}.json").write_text(json.dumps(daten, ensure_ascii=False), encoding="utf-8")
             vorhanden.setdefault(heft.name, set()).add(int(datei.stem))
-            text = re.sub(r"<[^>]+>", " ", daten["html"])
+            text = re.sub(r"<[^>]+>", " ", daten["html"]) + " " + legenden.replace("*", "")
             suche[f"{heft.name}|{datei.stem}"] = re.sub(r"\s+", " ", html.unescape(text)).strip()
     (ziel / "suche.json").write_text(json.dumps(suche, ensure_ascii=False), encoding="utf-8")
     return vorhanden
