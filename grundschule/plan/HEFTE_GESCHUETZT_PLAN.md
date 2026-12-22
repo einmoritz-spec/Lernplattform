@@ -10,8 +10,7 @@ Auftrag 21. Dez. 2026: keine Verschlüsselung, nur die Zeitschriften (nicht die 
 - Ebenfalls geschützt: Friedrich-Artikel `odersky18`, `spin06ll`, `ohlsen17` (`zeitschriften/pdf/artikel/`) und `referendariat/rathmann-…pdf`.
 - Offen gelassen: Materialblätter aus Praxis Grundschule 4/2025 (Westermann) im Arbeitsblatt-Editor (`bilder/praxis/`).
 
-## Reihenfolge
-1. [x] Trennen, Worker, Portal; mit Code Seite für Seite gleich wie vorher (59 Seiten verglichen)
-2. [x] Moritz: privates Repo anlegen, in Cloudflare verbinden, Code festlegen
-3. [x] Auf main (22. Dez. 2026); [ ] Moritz testet Handy, Tablet, PC
-4. [ ] Erst nach seiner Freigabe: Heft-PDFs aus `lernplattform-dateien` löschen, Verlauf beider öffentlicher Repos bereinigen
+## Stand 22. Dez. 2026
+- Eingerichtet, live und von Moritz auf seinen Geräten getestet.
+- Heft-PDFs aus `lernplattform-dateien` und alle Heftinhalte aus dem Verlauf beider öffentlicher Repos entfernt. Alte Klone nicht mehr verwenden, sondern neu klonen – sonst kommt der alte Verlauf zurück.
+- Offen: Pull Request 1 enthält noch alte Heftdateien (nur der GitHub-Support kann ihn entfernen, oder das Repo neu anlegen).
