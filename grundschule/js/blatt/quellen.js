@@ -93,6 +93,12 @@ AB.quelle({ id: "taenzer14", cover: "Zeit", fach: "sachunterricht", farbe: "#8a5
   typen: ["zeitschaetzen", "meintag", "uhrerfinden"], bildsaetze: ["uhren"],
   kapitel: { zeitschaetzen: "Messgeräte der Zeit · S. 151, 154", meintag: "Umgang mit Zeit · S. 62, 97, 102", uhrerfinden: "Messgeräte der Zeit · S. 152–156", uhren: "Messgeräte der Zeit · S. 139–144" } });
 
+AB.quelle({ id: "krautter16", cover: "Unser Ort", fach: "sachunterricht", farbe: "#4a6b52", kurz: "Unser Ort verändert sich", titel: "Unser Ort verändert sich – Erkundung und Analyse stadtgeographischer Prozesse",
+  autoren: "Yvonne Krautter", verlag: "Klinkhardt", jahr: "2016",
+  text: "Kapitel aus „Die geographische Perspektive konkret“ (S. 118–127). Daraus stammen die Aufgabenformate der Bausteine unter Sachunterricht → Unser Ort verändert sich; die Zeichnungen sind eigene.",
+  typen: ["ortspuren", "ortstrasse", "fruehheute", "viertelplanen"],
+  kapitel: { ortspuren: "Spurensuche · S. 121", fruehheute: "Bildpaare · S. 122", ortstrasse: "Geschäfte kartieren · S. 124", viertelplanen: "Stadtviertel planen · S. 125–126" } });
+
 AB.quelle({ id: "khm", bild: "bilder/buecher/khm.webp", cover: "Märchen, Fabeln & Sagen", fach: "deutsch", farbe: "#6b4a9a", kurz: "Lernwerkstatt Märchen, Fabeln & Sagen (Kohl)", titel: "Lernwerkstatt Märchen, Fabeln & Sagen",
   autoren: "Frank Heitmann", verlag: "Kohl-Verlag", jahr: "2008", pdf: "literatur/deutsch/khm.pdf",
   text: "Aus dem Rate- und Paarungsspiel „Wer wird Märchen(rätsel)könig?“ stammt der Baustein „Märchenrätsel“: 36 Inhaltskarten mit den passenden Titelkarten (Anfangsbuchstaben, ganzer Titel oder beides) als Ausschneidebogen – Texte wörtlich, Druckfehler der Vorlage berichtigt. Außerdem die Fabel „Der Löwe und die Maus“ als Vorlage im Baustein „Geschichte ordnen“ (S. 33).",

@@ -21657,6 +21657,39 @@
     }
   },
   {
+    "id": "kuebler18",
+    "kurz": "Kübler: Historisches Denken",
+    "titel": "Zeit, Dauer und Wandel verstehen – Geschichte und Geschichten unterscheiden – Historisches Denken bei 4- bis 11-jährigen Kindern",
+    "autoren": "Kübler, M.",
+    "verlag": "Verlag Julius Klinkhardt",
+    "jahr": "2018",
+    "isbn": "978-3-7815-2257-2",
+    "fach": "sachunterricht",
+    "seiten": 330,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/adamina-et-al-2018-wie-ich-mir-das-denke-und-vorstelle.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Kübler, M."
+      ],
+      "verlag": "Verlag Julius Klinkhardt",
+      "in": {
+        "hrsg": [
+          "Adamina, M.",
+          "Kübler, M.",
+          "Kalcsics, K.",
+          "Bietenhard, S.",
+          "Engeli, E."
+        ],
+        "titel": "„Wie ich mir das denke und vorstelle …“. Vorstellungen von Schülerinnen und Schülern zu Lerngegenständen des Sachunterrichts und des Fachbereichs Natur, Mensch, Gesellschaft",
+        "seiten": "231–252"
+      }
+    }
+  },
+  {
     "id": "wulfm20",
     "kurz": "Wulfmeyer: BNE",
     "titel": "Bildung für nachhaltige Entwicklung im Sachunterricht. Grundlagen und Praxisbeispiele",
@@ -23619,6 +23652,48 @@
       "verlag": "Persen Verlag",
       "url": "https://lesejury.de/media/samples/282/9783403501282_leseprobe.pdf",
       "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "nat23",
+    "kurz": "Brogiato & Hanewinkel: Ortsnamen",
+    "titel": "Was Ortsnamen uns erzählen können",
+    "autoren": "Brogiato, H. P.; Hanewinkel, C.",
+    "verlag": "Nationalatlas aktuell (Leibniz-Institut für Länderkunde)",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://aktuell.nationalatlas.de/wp-content/uploads/23_05_Ortsnamen.pdf",
+    "apa": {
+      "autoren": [
+        "Brogiato, H. P.",
+        "Hanewinkel, C."
+      ],
+      "verlag": "Nationalatlas aktuell, 17(5). Leibniz-Institut für Länderkunde",
+      "url": "https://aktuell.nationalatlas.de/wp-content/uploads/23_05_Ortsnamen.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "bpbstolp",
+    "kurz": "bpb: Stolpersteine",
+    "titel": "Stolpersteine",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/themen/holocaust/erinnerungsorte/503174/stolpersteine/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/themen/holocaust/erinnerungsorte/503174/stolpersteine/"
     },
     "web": true
   }
