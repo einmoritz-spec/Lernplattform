@@ -9,6 +9,7 @@ Beiträgen zu (Fußzeile „Zum Beitrag …“, sonst Reihenfolge). Ergebnis:
   <Ablage>/<heft>/…                                                    fertige Dateien fürs Hochladen (LP_MATERIAL oder neben den Repos: lernplattform-material)
 """
 import hashlib, json, os, re, sys, unicodedata
+from collections import Counter
 from difflib import SequenceMatcher
 from pathlib import Path
 import pymupdf as fz
@@ -106,7 +107,7 @@ def ohne_kasten(heft, versatz, seite, bis):
 def zerlegen(name):
     """18785-004_GSD73_Klassenlektuere_M1.pdf → (4, „1“, „a“, Rest)"""
     stamm = unicodedata.normalize("NFC", Path(name).stem)
-    g = re.match(r"^\d+-(\d+)_", stamm); rest = re.sub(r"^\d+-\d+_", "", stamm); rest = re.sub(r"^(20\d\d_)?GS[DMS]?[_-]?\d{2,3}[_-]?(20\d\d_?)?", "", rest, flags=re.I)
+    g = re.match(r"^\d+-(\d+)_", stamm); rest = re.sub(r"^\d+-\d+_", "", stamm); rest = re.sub(r"^(20\d\d_)?GS(SU|[DMS])?[_-]?\d{2,3}[_-]?(20\d\d_?)?", "", rest, flags=re.I)
     rest = re.sub(r"^\d\d(-\d\d)?_", "", rest)      # Mathematik: Seiten des Beitrags im Namen, z. B. 12-15_
     m = re.search(r"(?:^|_)M_?(\d+(?:-\d+)?)([a-z]?)(?=_|$|\.)", rest, re.I)
     return int(g[1]) if g else 0, re.sub(r"\b0+(?=\d)", "", m[1]) if m else "", m[2].lower() if m else "", (rest[:m.start()] + "_" + rest[m.end():] if m else rest).strip("_")
@@ -137,6 +138,13 @@ def main(heft, ordner):
         for p in ps:
             m = re.search(r"GSM?[_-]?\d{2,3}[_-](\d\d)(?:-\d\d)?_", p.name)
             if g not in wohin and m and (a := max((a for a, _ in artikel if a <= int(m[1])), default=None)) is not None: wohin[g] = a
+    if heft.startswith("gs"):      # Sachunterricht: „Zum Beitrag S. 04–12“ – die Mehrheit der Blätter einer Gruppe zählt (einzelne Fußzeilen sind falsch)
+        for g, ps in gruppen.items():
+            if g in wohin: continue
+            zahl = Counter()
+            for p in ps:
+                if p.suffix.lower() == ".pdf" and (m := re.search(r"[Zz]um Beitrag:?\s*S\. ?(\d+)", re.sub(r"\s+", " ", " ".join(q.get_text() for q in fz.open(p))))): zahl[int(m[1])] += 1
+            if zahl and (a := max((a for a, _ in artikel if a <= zahl.most_common(1)[0][0] + 1), default=None)) is not None: wohin[g] = a
     # sonst über die Fußzeile „Zum Beitrag …“
     for g, ps in gruppen.items():
         if g in wohin: continue

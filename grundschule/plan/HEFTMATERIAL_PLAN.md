@@ -1,6 +1,6 @@
 # Begleitmaterial der Zeitschriften
 
-Stand 22. Dez. 2026 · fertig: Grundschule Deutsch 48–92 komplett (45 Hefte, 1133 Dateien, 728 MB) · Grundschule Mathematik 70–90 ohne 84 (20 Hefte, 536 Dateien, ca. 195 MB).
+Stand 22. Dez. 2026 · fertig: Grundschule Deutsch 48–92 komplett (45 Hefte, 1133 Dateien, 728 MB) · Grundschule Mathematik 70–90 ohne 84 (20 Hefte, 536 Dateien, ca. 195 MB) · Grundschule Sachunterricht 91–106 ohne 97 (15 Hefte, 242 Dateien, ca. 350 MB).
 
 ## Entscheidungen
 - Nur PDF (kein Word), Ton, kurze Erklärvideos und Bildpakete. Unterrichtsvideos mit erkennbaren Kindern bleiben draußen.
@@ -25,5 +25,5 @@ Stand 22. Dez. 2026 · fertig: Grundschule Deutsch 48–92 komplett (45 Hefte, 1
 ## Offen
 - Heft 75: dänische Tonaufnahme ist beim Verlag leer · Heft 58: Video zur Vorgangsbeschreibung (463 MB) zu groß zum Übertragen
 - Liefert der Verlag noch: Mathematik 84 und 91, Sachunterricht 97, Kreativ Klasse 6|2025 und 5|2026, Fördermagazin, Grundschulmagazin 4/2021–3/2026
-- Reihenfolge (von Moritz bestätigt): Sachunterricht 91–106 → Kreativ Klasse und Grundschulmagazin 4–6|2026 → alle „nur Material“ (Mathematik 49–69, Sachunterricht 85–90 und 107–112, HTW, drei ältere Grundschulmagazin-Themen) → Jahreshefte Grundschulzeitschrift, Ratgeber „Studium, Unterricht, Berufsstart“ (in den Referendariat-Bereich), bildung+ lernen 2025
+- Reihenfolge (von Moritz bestätigt): Kreativ Klasse und Grundschulmagazin 4–6|2026 → alle „nur Material“ (Mathematik 49–69, Sachunterricht 85–90 und 107–112, HTW, drei ältere Grundschulmagazin-Themen) → Jahreshefte Grundschulzeitschrift, Ratgeber „Studium, Unterricht, Berufsstart“ (in den Referendariat-Bereich), bildung+ lernen 2025
 - Dateien liegen auf seinem PC unter `Downloads\Friedrich Verlag`
