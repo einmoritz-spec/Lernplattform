@@ -14,7 +14,7 @@ from pathlib import Path
 import pymupdf as fitz
 from PIL import Image
 
-from ort import BASIS   # privates Repo „lernplattform-hefte“
+from ort import BASIS   # privates Repo „lernplattform-privat“
 DPI = 200
 
 # ---------------------------------------------------------------- Hilfen

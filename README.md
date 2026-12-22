@@ -57,5 +57,5 @@ Samsung Internet zeigt zum Installieren ein Symbol in der Adresszeile, sonst Men
 
 - `sw.js` beantwortet Anfragen erst aus dem Netz (nach 7 s oder ohne Netz aus dem Vorrat); Englisch wie bisher aus dem eigenen Vorrat.
 - `gemeinsam/offline.js` (in allen drei Fächern eingebunden) legt den Vorrat an. Die Dateiliste kommt aus der GitHub-API (`git/trees/main`), geladen wird nur, was sich geändert hat (Git-Prüfsumme). Keine Liste von Hand pflegen.
-- Zeitschrifteninhalte: `gemeinsam/hefte.js` schaltet ein Gerät mit dem Code frei, `sw.js` holt die Dateien der geschützten Liste dann vom Cloudflare-Worker „lernplattform-hefte“ (privates Repo gleichen Namens). Paket **Zeitschriften** nur auf freigeschalteten Geräten.
+- Zeitschrifteninhalte: `gemeinsam/hefte.js` schaltet ein Gerät mit dem Code frei, `sw.js` holt die Dateien der geschützten Liste dann vom Cloudflare-Worker „lernplattform-privat“ (privates Repo gleichen Namens). Paket **Zeitschriften** nur auf freigeschalteten Geräten.
 - Pakete: **Grundlagen** automatisch (Mathe, Grundschule mit Arbeitsblatt-Editor, Daten, Schriften, kleine Bildordner), **Bilder** (`grundschule/bilder/` material, zeitschriften, sachunterricht, schulgarten, praxis) und **Bücher** (`grundschule/literatur/*.pdf`) nur per Schalter unter Grundschule → Menü → Offline. Neue große Bildordner in `GROSSE_BILDER` eintragen.

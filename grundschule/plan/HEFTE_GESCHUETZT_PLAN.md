@@ -3,8 +3,8 @@
 Auftrag 21. Dez. 2026: keine Verschlüsselung, nur die Zeitschriften (nicht die Bücher), mit Code alles wie bisher.
 
 ## Aufbau
-- **Privates Repo `lernplattform-hefte`**: `quellen/` (Hefttexte, Themen mit Heft-Belegen), `dateien/` (PDFs, Bilder, vollständige Daten, `liste.json`), `worker.js`.
-- **Cloudflare-Worker `lernplattform-hefte`** (https://lernplattform-hefte.einmoritz.workers.dev, statische Dateien, kostenlos, kein R2): gibt nur mit Schlüssel etwas heraus. Der Code steht als Secret `ZUGANGSCODE` nur in Cloudflare, mindestens 8 Zeichen; 10 Versuche je Minute. Neuer Code = alle Geräte neu freischalten.
+- **Privates Repo `lernplattform-privat`**: `quellen/` (Hefttexte, Themen mit Heft-Belegen), `dateien/` (PDFs, Bilder, vollständige Daten, `liste.json`), `worker.js`.
+- **Cloudflare-Worker `lernplattform-privat`** (https://lernplattform-privat.einmoritz.workers.dev, statische Dateien, kostenlos, kein R2): gibt nur mit Schlüssel etwas heraus. Der Code steht als Secret `ZUGANGSCODE` nur in Cloudflare, mindestens 8 Zeichen; 10 Versuche je Minute. Neuer Code = alle Geräte neu freischalten.
 - **Portal**: `gemeinsam/hefte.js` (Code → Schlüssel), `sw.js` (gleiche Adressen, Inhalt vom Worker), `gemeinsam/offline.js` (Paket Zeitschriften), Codefeld in `js/app.js` (`hefteSchloss`), Sperren unter Einstellungen.
 - **Bauen**: `tools/bauen.py` (beide Fassungen), `tools/hefte_trennen.py` (nimmt Textstücke heraus, die nur mit einem Heft belegt sind; steht ein Buch daneben, bleibt der Text ohne Heft-Beleg).
 - Ebenfalls geschützt: Friedrich-Artikel `odersky18`, `spin06ll`, `ohlsen17` (`zeitschriften/pdf/artikel/`) und `referendariat/rathmann-…pdf`.

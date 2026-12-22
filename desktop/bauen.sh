@@ -26,9 +26,9 @@ tar -C "$REPO" -cf - \
   --exclude='./mathe/tests' --exclude='./mathe/docs' --exclude='./mathe/package.json' \
   --exclude='./englisch/tools' --exclude='./sw.js' \
   . | tar -C web -xf -
-# Zeitschrifteninhalte aus dem privaten Repo „lernplattform-hefte“ (neben diesem Repo oder LP_HEFTE) – die exe damit nicht weitergeben
-HEFTE="${LP_HEFTE:-$REPO/../lernplattform-hefte}/dateien"
-if [ -d "$HEFTE/grundschule" ]; then cp -r "$HEFTE/grundschule" web/; else echo "Ohne Zeitschriften (lernplattform-hefte fehlt)"; fi
+# Zeitschrifteninhalte aus dem privaten Repo „lernplattform-privat“ (neben diesem Repo oder LP_HEFTE) – die exe damit nicht weitergeben
+HEFTE="${LP_HEFTE:-$REPO/../lernplattform-privat}/dateien"
+if [ -d "$HEFTE/grundschule" ]; then cp -r "$HEFTE/grundschule" web/; else echo "Ohne Zeitschriften (lernplattform-privat fehlt)"; fi
 echo "Inhalte: $(du -sh web | cut -f1)"
 
 # 3) Programm packen (Electron, ohne Installer)

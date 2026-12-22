@@ -3,7 +3,7 @@
 import re, sys, pathlib, warnings
 warnings.filterwarnings("ignore")
 import pymupdf
-from ort import BASIS   # privates Repo „lernplattform-hefte“
+from ort import BASIS   # privates Repo „lernplattform-privat“
 ART = {"UNTERRICHTSIDEE": "Unterrichtsidee", "UNTERRICHTSIDEEN": "Unterrichtsidee", "GRUNDLAGEN": "Grundlagen",
        "MAGAZIN": "Magazin", "THEMA": "Grundlagen", "PRAXIS": "Unterrichtsidee"}
 

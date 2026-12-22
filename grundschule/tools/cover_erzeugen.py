@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Titelseiten der Zeitschriftenhefte für den Zeitschriften-Start.
 
-Liest S. 1 jeder Heft-PDF (privates Repo „lernplattform-hefte“) und schreibt
+Liest S. 1 jeder Heft-PDF (privates Repo „lernplattform-privat“) und schreibt
   bilder/zeitschriften/cover/<heft>.webp   Titelseite, 760 px hoch
   bilder/zeitschriften/cover/streifen.webp alle Titelseiten klein nebeneinander (Leiste auf Handy/Tablet)
   daten/cover.json                         {heft: {h: Farbe hell, d: Farbe dunkel, s: 1 = dunkle Schrift auf h, b: 1 = Bild da}}
@@ -17,7 +17,7 @@ from PIL import Image
 
 WURZEL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 ZIEL = os.path.join(WURZEL, "bilder", "zeitschriften", "cover")
-QUELLE = os.path.join(os.environ.get("LP_HEFTE") or os.path.join(WURZEL, "..", "..", "lernplattform-hefte"), "dateien", "grundschule")   # privates Repo
+QUELLE = os.path.join(os.environ.get("LP_HEFTE") or os.path.join(WURZEL, "..", "..", "lernplattform-privat"), "dateien", "grundschule")   # privates Repo
 HOCH, KLEIN = 760, (68, 96)
 OHNE_TITELSEITE = {"gm-73"}          # PDF beginnt erst mit dem Inhaltsverzeichnis
 ABDECKEN = {"gd-92": (.41, 0, .59, .03)}   # digitaler Reiter „Inhaltsverzeichnis“ auf dem weißen Kopf

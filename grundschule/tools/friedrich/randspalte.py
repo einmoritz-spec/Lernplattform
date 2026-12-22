@@ -10,7 +10,7 @@ Der Text wird nur umgestellt, nie umformuliert."""
 import re, sys
 from pathlib import Path
 
-from ort import BASIS   # privates Repo „lernplattform-hefte“
+from ort import BASIS   # privates Repo „lernplattform-privat“
 
 
 def bloecke(t):

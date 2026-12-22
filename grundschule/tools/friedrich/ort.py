@@ -1,8 +1,8 @@
-"""Ablageorte der Heftinhalte im privaten Repo „lernplattform-hefte“ (neben diesem Repo oder LP_HEFTE)."""
+"""Ablageorte der Heftinhalte im privaten Repo „lernplattform-privat“ (neben diesem Repo oder LP_HEFTE)."""
 import os
 from pathlib import Path
 
-PRIVAT = Path(os.environ.get("LP_HEFTE") or Path(__file__).resolve().parents[4] / "lernplattform-hefte")
+PRIVAT = Path(os.environ.get("LP_HEFTE") or Path(__file__).resolve().parents[4] / "lernplattform-privat")
 
 
 class Ort:

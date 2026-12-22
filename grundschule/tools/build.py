@@ -1219,7 +1219,7 @@ def baue_buecherregal(themen_ids):
 
 
 def main():
-    if not os.environ.get("LP_BAU"):   # Zeitschrifteninhalte liegen geschützt im Repo „lernplattform-hefte“ → immer beide Fassungen bauen
+    if not os.environ.get("LP_BAU"):   # Zeitschrifteninhalte liegen geschützt im Repo „lernplattform-privat“ → immer beide Fassungen bauen
         import bauen
         return bauen.main()
     daten = ROOT / "daten"

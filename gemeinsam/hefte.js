@@ -1,8 +1,8 @@
-// Freischalten der geschützten Zeitschrifteninhalte (Repo „lernplattform-hefte“, Cloudflare-Worker).
+// Freischalten der geschützten Zeitschrifteninhalte (Repo „lernplattform-privat“, Cloudflare-Worker).
 // Nach Eingabe des Codes merkt sich das Gerät einen Schlüssel. Der Service Worker (sw.js) holt damit alle Dateien aus der
 // geschützten Liste von dort – für die Seite sind es dieselben Adressen wie immer. Ohne Schlüssel gilt die öffentliche Fassung.
 (() => {
-  const SERVER = 'https://lernplattform-hefte.einmoritz.workers.dev', K = 'lernplattform:hefte', META = 'lp-hefte-meta';
+  const SERVER = 'https://lernplattform-privat.einmoritz.workers.dev', K = 'lernplattform:hefte', META = 'lp-hefte-meta';
   const BASIS = new URL('../', document.currentScript.src), an = (n) => new URL('__hefte/' + n, BASIS).href;
   const server = () => { try { return (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && localStorage.getItem('lernplattform:hefte-server')) || SERVER; } catch { return SERVER; } };
   const lies = () => { try { return localStorage.getItem(K); } catch { return null; } };

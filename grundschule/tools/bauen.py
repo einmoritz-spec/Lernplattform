@@ -2,9 +2,9 @@
 """Baut das Grundschulportal in zwei Fassungen (Plan: plan/HEFTE_GESCHUETZT_PLAN.md):
 
   öffentlich   → dieses Repo (GitHub Pages), ohne Inhalte aus den Zeitschriften
-  vollständig  → Repo „lernplattform-hefte“ (privat), ausgeliefert nur mit Code über den Cloudflare-Worker
+  vollständig  → Repo „lernplattform-privat“ (privat), ausgeliefert nur mit Code über den Cloudflare-Worker
 
-Quellen: inhalte/ hier + lernplattform-hefte/quellen/grundschule/ (Themen mit Heft-Belegen, zeitschriften/*.md).
+Quellen: inhalte/ hier + lernplattform-privat/quellen/grundschule/ (Themen mit Heft-Belegen, zeitschriften/*.md).
 Im privaten Repo landen unter dateien/ nur die Dateien, die sich von der öffentlichen Fassung unterscheiden, und liste.json.
 
 Aufruf (im Ordner grundschule/):
@@ -19,7 +19,7 @@ GS = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(GS / "tools"))
 import hefte_trennen as trenner
 
-PRIVAT = Path(os.environ.get("LP_HEFTE") or GS.parent.parent / "lernplattform-hefte")
+PRIVAT = Path(os.environ.get("LP_HEFTE") or GS.parent.parent / "lernplattform-privat")
 QUELLEN, DATEIEN = PRIVAT / "quellen" / "grundschule", PRIVAT / "dateien"
 ZS = "zeitschriften"
 ERZEUGT_JS = ["js/blatt/steckbrief-daten.js", "js/blatt/klassenleben-karten.js"]
@@ -100,10 +100,10 @@ def schreiben(ziel, b):
 
 def main():
     if not (QUELLEN / ZS).is_dir():
-        sys.exit(f"Das private Repo „lernplattform-hefte“ fehlt (gesucht: {PRIVAT}).\nBitte einmoritz-spec/lernplattform-hefte neben dieses Repo klonen (oder LP_HEFTE setzen), sonst gehen Heftinhalte verloren.")
+        sys.exit(f"Das private Repo „lernplattform-privat“ fehlt (gesucht: {PRIVAT}).\nBitte einmoritz-spec/lernplattform-privat neben dieses Repo klonen (oder LP_HEFTE setzen), sonst gehen Heftinhalte verloren.")
     falsch = [str(p.relative_to(GS)) for p in (GS / "inhalte").rglob("*.md") if trenner.HAT_HEFT.search(p.read_text(encoding="utf-8")) or re.search(rf"(?m)^quelle:.*(?<![\w-]){trenner.HEFT}\s", p.read_text(encoding="utf-8"))]
     if falsch:
-        sys.exit("Diese Dateien enthalten Heft-Belege und gehören nach lernplattform-hefte/quellen/grundschule/:\n  " + "\n  ".join(falsch))
+        sys.exit("Diese Dateien enthalten Heft-Belege und gehören nach lernplattform-privat/quellen/grundschule/:\n  " + "\n  ".join(falsch))
     doppelt = [str(p.relative_to(QUELLEN)) for p in (QUELLEN / "inhalte").rglob("*.md") if (GS / p.relative_to(QUELLEN)).exists()]
     if doppelt:
         sys.exit("Diese Dateien gibt es in beiden Repos (gültig ist nur die im privaten):\n  " + "\n  ".join(doppelt))
