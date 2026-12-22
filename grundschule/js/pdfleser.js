@@ -121,12 +121,12 @@
     document.body.appendChild(el); document.documentElement.classList.add("pdl-auf");
     const fl = el.querySelector(".pdl-fl");
     const sch = st_sch(o);
-    const st = offen = { el, fl, url, sch, titel: o.titel || "", zitat: o.zitat, blob: !!o.datei, zoom: 1, seitenEl: [], doc: null, beobachter: null, markiert: false, texte: new Map(), treffer: [], ti: -1 };
+    const st = offen = { el, fl, url, sch, o, titel: o.titel || "", zitat: o.zitat, blob: !!o.datei, zoom: 1, seitenEl: [], doc: null, beobachter: null, markiert: false, texte: new Map(), treffer: [], ti: -1 };
 
     el.addEventListener("click", e => {
-      if (e.target === el) return schliessen();
+      if (e.target === el) return zurueck(st);
       const a = e.target.closest("[data-a]")?.dataset.a; if (!a) return;
-      if (a === "zu") schliessen();
+      if (a === "zu") zurueck(st);
       else if (a === "plus" || a === "minus") zoome(st, a === "plus" ? 1.2 : 1 / 1.2);
       else if (a === "extern") window.open(url + "#page=" + (aktuelleSeite(st) || seiten[0]), "_blank", "noopener");
       else if (a === "druck") drucken(url);
@@ -151,7 +151,7 @@
       if (tippt) return;
       if ((e.ctrlKey || e.metaKey) && !e.altKey && /^[zy]$/i.test(e.key)) { e.preventDefault(); e.stopImmediatePropagation(); const vor = e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey); zurueckSetzen(st, vor ? "vor" : "zurueck", vor ? "zurueck" : "vor"); return; }
       if ((e.key === "Delete" || e.key === "Backspace") && st.wahl?.id) { e.preventDefault(); e.stopImmediatePropagation(); entfernen(st, st.wahl.id); wahlZu(st); return; }
-      if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if (!el.querySelector(".pdl-wahl").hidden) return wahlZu(st); if (!el.querySelector(".pdl-such").hidden) return sucheZu(st); schliessen(); }
+      if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if (window.HeftMaterial?.zu()) return; if (!el.querySelector(".pdl-wahl").hidden) return wahlZu(st); if (!el.querySelector(".pdl-such").hidden) return sucheZu(st); zurueck(st); }
       else if (e.key === "ArrowRight" || e.key === "ArrowLeft" || e.key === "PageDown" || e.key === "PageUp") { e.preventDefault(); e.stopImmediatePropagation(); springe(st, aktuelleSeite(st) + (/Right|Down/.test(e.key) ? 1 : -1) * (st.doppel ? 2 : 1)); }
       else if ((e.key === "+" || e.key === "-") && !e.ctrlKey) { e.preventDefault(); zoome(st, e.key === "+" ? 1.2 : 1 / 1.2); }
     };
@@ -177,6 +177,8 @@
     }
     if (offen !== st) return;
     await aufbauen(st, Math.min(seiten[0], st.doc.numPages));
+    // Begleitmaterial der Zeitschriften (js/heftmaterial.js): Knöpfe neben „Material zum Download“
+    if (o.material) window.HeftMaterial?.anbringen(st, o.material, s => oeffne({ ...o, seiten: [s], kontext: "" }));
     // ältere Markierungen auf der rechten Doppelseite hingen an der linken Seite: umhängen
     const alle = marken(st.sch); let geaendert = false;
     for (const m of alle) if (m.r.length && m.r.every(q => q[0] >= 0.98) && m.s < st.doc.numPages) { const d = 1 + 16 / st.breite; m.r = m.r.map(([x, y, w, h]) => [+(x - d).toFixed(5), y, w, h]); m.s++; geaendert = true; }
@@ -592,13 +594,36 @@
     if (m) { const fr = st.fl.getBoundingClientRect(), mr = m.getBoundingClientRect(); if (mr.top < fr.top + 20 || mr.bottom > fr.bottom - 20) st.fl.scrollBy({ top: mr.top - fr.top - Math.min(fr.height * 0.25, 160), behavior: "smooth" }); }
   }
 
+  /* Browser ohne eingebaute PDF-Anzeige (Android): Seiten als Bilder drucken, Blattformat wie in der PDF */
+  async function druckenAlsBilder(url) {
+    const doc = await (await pdfjs()).getDocument({ url, standardFontDataUrl: LIB + "standard_fonts/", isEvalSupported: false }).promise, bilder = [];
+    let mass = null;
+    for (let n = 1; n <= doc.numPages; n++) {
+      const page = await doc.getPage(n), v = page.getViewport({ scale: 1 }), vp = page.getViewport({ scale: Math.min(200 / 72, 2400 / Math.max(v.width, v.height)) }); mass ||= v;
+      const c = document.createElement("canvas"); c.width = Math.floor(vp.width); c.height = Math.floor(vp.height);
+      await page.render({ canvasContext: c.getContext("2d", { alpha: false }), viewport: vp }).promise;
+      bilder.push(await new Promise(ok => c.toBlob(b => ok(URL.createObjectURL(b)), "image/jpeg", .92))); c.width = c.height = 0;
+    }
+    doc.destroy();
+    const f = document.createElement("iframe"); f.className = "pdl-druck"; document.body.appendChild(f);
+    const d = f.contentDocument; d.open();
+    d.write(`<style>@page{size:${mass.width}pt ${mass.height}pt;margin:0}html,body{margin:0}div{width:100vw;height:100vh;display:grid;place-items:center;break-after:page;overflow:hidden}div:last-child{break-after:auto}img{max-width:100%;max-height:100%}</style>` + bilder.map(b => `<div><img src="${b}"></div>`).join("")); d.close();
+    await Promise.all([...d.images].map(i => i.decode().catch(() => { })));
+    f.contentWindow.focus(); f.contentWindow.print();
+    setTimeout(() => { f.remove(); bilder.forEach(b => URL.revokeObjectURL(b)); }, 60000);
+  }
   function drucken(url) {
+    if (navigator.pdfViewerEnabled === false) return druckenAlsBilder(url).catch(() => window.open(url, "_blank"));
     const f = document.createElement("iframe"); f.className = "pdl-druck"; f.src = url;
     f.onload = () => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch { window.open(url, "_blank"); } setTimeout(() => f.remove(), 60000); };
     document.body.appendChild(f);
   }
 
+  /* aus dem Heft geöffnetes Material: Schließen führt zurück ins Heft */
+  function zurueck(st) { if (st.o.danach) st.o.danach(); else schliessen(); }
+
   function schliessen(behalten) {
+    window.HeftMaterial?.zu();
     const st = offen; if (!st) return; offen = null;
     if (st.verlauf && !behalten && history.state?.pdl) { zurueckIgnorieren++; history.back(); }
     window.removeEventListener("keydown", st.taste, true); st.aufraeumen?.();
@@ -611,7 +636,8 @@
   let zurueckIgnorieren = 0;
   addEventListener("popstate", () => {
     if (zurueckIgnorieren) { zurueckIgnorieren--; return; }
-    if (offen?.verlauf) { offen.verlauf = false; schliessen(); }
+    if (offen?.verlauf && window.HeftMaterial?.zu()) { history.pushState({ ...(history.state || {}), pdl: 1 }, ""); return; }   // erst die Materialliste schließen
+    if (offen?.verlauf) { offen.verlauf = false; zurueck(offen); }
   });
   // Esc immer zuerst beim Leser (vor später angemeldeten Seiten-Tasten)
   window.addEventListener("keydown", e => { if (offen && e.key === "Escape") offen.taste(e); }, true);
@@ -627,5 +653,5 @@
     return teile.join(" ").replace(/\bS\.\s*[\d–-]+/g, " ").slice(0, 15000);
   }
 
-  window.PdfLeser = { oeffne, oeffneZettel, schliessen, kontextVon, vorladen: () => { pdfjs().catch(() => { }); cssLaden(); }, _test: { zeilenAus, bewerte, flaechen, woerter } };
+  window.PdfLeser = { oeffne, drucken, oeffneZettel, schliessen, kontextVon, vorladen: () => { pdfjs().catch(() => { }); cssLaden(); }, _test: { zeilenAus, bewerte, flaechen, woerter } };
 })();

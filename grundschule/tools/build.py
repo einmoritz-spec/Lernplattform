@@ -1311,6 +1311,14 @@ def main():
                     a["ut"] = vt["untertitel"]
             if not a.get("autor"):
                 FEHLER.append(f"{h['id']} S. {a['seite']} „{a['titel'][:30]}“: Autor:in fehlt (für APA; „autor: -“ wenn ohne)")
+    # Begleitmaterial (tools/heftmaterial/einbau.py): Liste je Heft und Anzahl je Beitrag für den Knopf
+    for p in sorted((ROOT / "heftmaterial").glob("*.json")):
+        l, h = json.loads(p.read_text(encoding="utf-8")), next((h for h in hefte if h["id"] == p.stem), None)
+        if not h: FEHLER.append(f"heftmaterial/{p.name}: Heft fehlt"); continue
+        for s in l:
+            if not any(str(a["seite"]) == s for a in h["artikel"]): FEHLER.append(f"heftmaterial/{p.name}: kein Beitrag auf S. {s}")
+        h["mat"] = {s: len(b["m"]) for s, b in l.items()}
+        (daten / "heftmaterial").mkdir(exist_ok=True); (daten / "heftmaterial" / p.name).write_text(json.dumps(l, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (daten / "zeitschriften.json").write_text(json.dumps(hefte, ensure_ascii=False), encoding="utf-8")
     print("Hefte:", len(hefte), "Artikel:", sum(len(h["artikel"]) for h in hefte))
     (daten / "lehrplaene.json").write_text(json.dumps(lehrplaene, ensure_ascii=False), encoding="utf-8")

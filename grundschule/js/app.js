@@ -1123,10 +1123,10 @@ const seitenBereich = ref => { const m = String(ref).match(/(\d+)\s*[–-]\s*(\d
 const DATEIEN = "https://raw.githubusercontent.com/einmoritz-spec/lernplattform-dateien/main/grundschule/";
 function dateiUrl(p) { return typeof p === "string" && p.startsWith("literatur/") ? DATEIEN + p : p; }
 window.dateiUrl = dateiUrl;
-function pdfZeigen({ datei, url, seiten, titel, angabe, schluessel, el, zitat }) {
+function pdfZeigen({ datei, url, seiten, titel, angabe, schluessel, el, zitat, material }) {
   if (!datei && !Z.hefte.length && /^(zeitschriften\/pdf\/|referendariat\/rathmann-)/.test(url)) { location.hash = "#/zeitschriften"; return; }
   url = dateiUrl(url);
-  if (window.PdfLeser) { PdfLeser.oeffne({ datei, url, seite: seiten[0], seiten, titel, angabe, schluessel, zitat, kontext: el ? PdfLeser.kontextVon(el) : "" }); return; }
+  if (window.PdfLeser) { PdfLeser.oeffne({ datei, url, seite: seiten[0], seiten, titel, angabe, schluessel, zitat, material, kontext: el ? PdfLeser.kontextVon(el) : "" }); return; }
   window.open((datei ? URL.createObjectURL(datei) : url) + "#page=" + seiten[0], "_blank");
 }
 /* Zettel-Sammlung: PDF über seinen Schlüssel wieder öffnen */
@@ -1643,12 +1643,13 @@ function zsThemenChips(a, ohne) {
 }
 async function zsOeffne(heftId, seite, el, pdfSeite) {
   const h = Z.hefte.find(x => x.id === heftId); if (!h) return;
-  const datei = await pdfHole("heft", h.id);
+  const datei = await pdfHole("heft", h.id), material = h.mat ? h.id : "";
   const zitat = n => { const s = n - (h.versatz || 0), a = h.artikel.filter(x => x.seite <= s).sort((x, y) => y.seite - x.seite)[0]; return a ? { k: APA.kurzArtikel(a, h), seite: s } : null; };
-  if (datei) { pdfZeigen({ datei, seiten: [pdfSeite || ((+seite || 1) + h.versatz)], titel: h.titel || h.name || "Heft", angabe: seite ? "S. " + seite : "", schluessel: "heft:" + h.id, el, zitat }); return; }
-  if (h.pdf) { pdfZeigen({ url: h.pdf, seiten: [pdfSeite || ((+seite || 1) + h.versatz)], titel: h.titel, angabe: seite ? "S. " + seite : "", schluessel: "heft:" + h.id, el, zitat }); return; }
+  if (datei) { pdfZeigen({ datei, seiten: [pdfSeite || ((+seite || 1) + h.versatz)], titel: h.titel || h.name || "Heft", angabe: seite ? "S. " + seite : "", schluessel: "heft:" + h.id, el, zitat, material }); return; }
+  if (h.pdf) { pdfZeigen({ url: h.pdf, seiten: [pdfSeite || ((+seite || 1) + h.versatz)], titel: h.titel, angabe: seite ? "S. " + seite : "", schluessel: "heft:" + h.id, el, zitat, material }); return; }
   if (h.drive) window.open(`https://drive.google.com/file/d/${h.drive}/view`, "_blank", "noopener");
 }
+window.heftBeitrag = (id, seite) => zsFinde(id, seite)?.titel;
 async function zsZeige(heftId, seite) {
   const a = zsFinde(heftId, seite); if (!a) return;
   const h = a.heft, thema = (location.hash.match(/^#\/thema\/[^/]+\/([^/]+)/) || [])[1];
@@ -1730,7 +1731,7 @@ async function zeigeZeitschriften(heftId) {
           <button class="knopf" data-zsheft="${h.id}|1">Heft öffnen</button></div></div>
         ${gruppen.map(([art, as]) => `<section class="zs-gruppe" id="g-${art.replace(/\W/g, "")}"><h3>${esc(art === "Unterrichtsidee" ? "Unterrichtsideen" : art === "Grundlagen" ? "Zur Sache" : art)}</h3>
           ${as.map(a => `<div class="zs-zeile" data-zs="${h.id}|${a.seite}"><div class="zs-z-kopf"><b>${esc(a.titel)}</b>
-            <span class="zs-z-meta">${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}<a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a></span></div>
+            <span class="zs-z-meta">${h.mat?.[a.seite] ? HeftMaterial.knopfHtml(h.id, a.seite, h.mat[a.seite], true) : ""}${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}<a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a></span></div>
             <p>${a.text}</p>${a.material ? `<div class="zs-d-mat">${ICON.blatt}<span>${esc(a.material)}</span></div>` : ""}<div class="zs-d-themen">${zsThemenChips(a)}</div></div>`).join("")}</section>`).join("")}
       </div></div>`;
   const leiste = $("#leiste");

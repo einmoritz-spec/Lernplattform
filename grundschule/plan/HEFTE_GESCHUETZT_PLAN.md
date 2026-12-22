@@ -26,3 +26,4 @@ Verlagswerke, Aufsätze und Scans in `lernplattform-privat/dateien/grundschule/b
 - **Gegenprobe:** `tools/bauen.py` bricht ab, wenn acht Wörter am Stück aus einem geschützten Text in der öffentlichen Fassung stehen.
 - **Bausteine** mit geschütztem Inhalt: Skript nach `quellen/grundschule/js/`, im öffentlichen Repo eine leere Fassung unter gleichem Namen (wie `js/blatt/praxis-grundschule.js`).
 - **Scans** vor dem Ablegen: `tools/pdf_lesefassung.py`, dann `tools/pdf_textebene.py` (aufrichten, durchsuchbar machen).
+- **Begleitmaterial** der Zeitschriften liegt in Cloudflare R2, ausgeliefert über denselben Worker, nur mit Code: `plan/HEFTMATERIAL_PLAN.md`.

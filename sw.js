@@ -75,7 +75,7 @@ async function netzZuerst(e) {
 /* Geschützte Zeitschrifteninhalte (gemeinsam/hefte.js): Ist das Gerät freigeschaltet, kommen alle Dateien der geschützten
    Liste vom Cloudflare-Worker „lernplattform-privat“ statt aus dem öffentlichen Repo. Was schon einmal geladen wurde und laut
    Liste noch stimmt (Kopfzeile x-sha), kommt sofort aus dem Speicher. */
-const HEFTE_ORDNER = /^grundschule\/(zeitschriften|bilder\/(_v\/)?zeitschriften|daten\/volltext|buecher)\//;
+const HEFTE_ORDNER = /^grundschule\/(zeitschriften|bilder\/(_v\/)?zeitschriften|daten\/volltext|daten\/heftmaterial|buecher)\//;
 const BASIS_PFAD = new URL(self.registration.scope).pathname;
 let hefteDaten = null;
 const hefte = () => hefteDaten ||= (async () => {
@@ -103,6 +103,13 @@ async function ausHeften(e, pfad, h) {
   }
 }
 
+/* Begleitmaterial der Zeitschriften (Cloudflare R2, grundschule/material/…): nur auf freigeschalteten Geräten, direkt vom Worker */
+async function ausMaterial(req, pfad, h) {
+  if (!h) return new Response('', { status: 404 });
+  const kopf = { Authorization: 'Bearer ' + h.schluessel }; if (req.headers.has('range')) kopf.Range = req.headers.get('range');
+  return fetch(h.server + '/' + pfad.split('/').map(encodeURIComponent).join('/'), { headers: kopf, cache: 'no-store' }).catch(() => new Response('', { status: 503 }));
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   const url = new URL(req.url);
@@ -121,6 +128,7 @@ self.addEventListener('fetch', (e) => {
     return;
   }
   let pfad = ''; try { pfad = decodeURIComponent(url.pathname.slice(BASIS_PFAD.length)); } catch { /* seltsame Adresse */ }
+  if (pfad.startsWith('grundschule/material/')) { e.respondWith(hefte().then((h) => ausMaterial(req, pfad, h))); return; }
   if (pfad.startsWith('grundschule/')) {
     e.respondWith(hefte().then((h) => h && h.karte.has(pfad) ? ausHeften(e, pfad, h) : !h && HEFTE_ORDNER.test(pfad) ? new Response('', { status: 404 }) : netzZuerst(e)));
     return;

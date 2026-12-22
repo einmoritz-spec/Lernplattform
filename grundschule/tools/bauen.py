@@ -61,7 +61,7 @@ def arbeitsordner(ziel, voll):
     verlinken(GS.parent, ziel, {"grundschule", ".git"})
     for o in ("tools", "daten", "js"):
         shutil.copytree(GS / o, g / o, ignore=shutil.ignore_patterns("__pycache__"))
-    for alt in ("themen", "volltext"):
+    for alt in ("themen", "volltext", "heftmaterial"):
         shutil.rmtree(g / "daten" / alt, ignore_errors=True)
     verlinken(GS / "bilder", g / "bilder", {"_v", ZS}); verlinken(GS / "bilder" / "_v", g / "bilder" / "_v", {ZS, "stand.json"})
     shutil.copytree(GS / "inhalte", g / "inhalte")
@@ -83,6 +83,7 @@ def arbeitsordner(ziel, voll):
             (DATEIEN / "grundschule" / o / ZS).mkdir(parents=True, exist_ok=True)
             (g / o / ZS).symlink_to(DATEIEN / "grundschule" / o / ZS)
         einblenden(DATEIEN / "grundschule" / "bilder", g / "bilder")
+        if (QUELLEN / "heftmaterial").is_dir(): (g / "heftmaterial").symlink_to(QUELLEN / "heftmaterial")
         for r in PRIV_JS: shutil.copy(QUELLEN / r, g / r)
         c = DATEIEN / "grundschule" / "daten" / "cover.json"
         if c.exists(): shutil.copy(c, g / "daten" / "cover.json")
