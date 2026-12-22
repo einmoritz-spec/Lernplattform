@@ -109,19 +109,19 @@ So ging es hin und her, immer wieder. Am Ende war der Hase so erschöpft, dass e
   { n: 3, typ: "offen", f: "Hat der Igel fair gewonnen? Was meinst du? Begründe deine Meinung.", a: "" },
 ] },
 { id: "wasser", titel: "Das Wasser ist immer unterwegs", art: "Sachtext", klasse: "4", text: `
-Das Wasser auf der Erde ist ständig unterwegs. Wenn die Sonne scheint, erwärmt sie das Wasser in Meeren, Seen und Flüssen. Ein Teil davon verdunstet: Es wird zu unsichtbarem Wasserdampf und steigt mit der warmen Luft nach oben.
+Das Wasser auf der Erde ist ständig unterwegs. Wenn die Sonne scheint, erwärmt sie das Wasser in Meeren, Seen und Flüssen. Auch auf dem Boden und auf Pflanzen liegt Wasser. Ein Teil davon verdunstet: Es wird zu unsichtbarem Wasserdampf und steigt mit der warmen Luft nach oben.
 
 Hoch oben ist die Luft kalt. Der Wasserdampf kühlt ab, und es bilden sich winzige Wassertröpfchen. Viele Tröpfchen zusammen sehen wir als Wolke.
 
 Werden die Tröpfchen größer und schwerer, fallen sie als Regen auf die Erde. Ist es sehr kalt, fällt Schnee.
 
-Ein Teil des Regenwassers versickert im Boden und wird zu Grundwasser. Ein anderer Teil fließt in Bäche und Flüsse und schließlich wieder ins Meer. Dort beginnt alles von vorn. Weil das Wasser immer wieder denselben Weg geht, spricht man vom Wasserkreislauf.`, fragen: [
+Ein Teil des Regenwassers versickert im Boden und wird zu Grundwasser. Ein anderer Teil fließt in Bäche und Flüsse und schließlich wieder ins Meer. Das Wasser nimmt also verschiedene Wege. Weil es dabei immer wieder von vorn beginnt, spricht man vom Wasserkreislauf.`, fragen: [
   { n: 1, typ: "offen", f: "Was passiert mit dem Wasser, wenn die Sonne es erwärmt?", a: "Ein Teil verdunstet und wird zu Wasserdampf." },
   { n: 1, typ: "mc", f: "Woraus besteht eine Wolke?", o: ["aus vielen winzigen Wassertröpfchen", "aus Rauch", "aus Staub"], a: 0 },
   { n: 1, typ: "rf", f: "Wenn es sehr kalt ist, fällt Schnee.", a: true },
   { n: 2, typ: "rf", f: "Wasserdampf kann man gut sehen.", a: false },
   { n: 2, typ: "offen", f: "Was geschieht mit dem Regenwasser, das im Boden versickert?", a: "Es wird zu Grundwasser." },
-  { n: 2, typ: "offen", f: "Warum spricht man von einem Wasserkreislauf?", a: "Weil das Wasser immer wieder denselben Weg geht." },
+  { n: 2, typ: "offen", f: "Warum spricht man von einem Wasserkreislauf?", a: "Weil das Wasser auf verschiedenen Wegen immer wieder von vorn beginnt." },
   { n: 3, typ: "offen", f: "Warum darf man kein Öl oder Gift in den Boden kippen? Nutze den Text für deine Begründung.", a: "Es versickert ins Grundwasser und gelangt so in den Wasserkreislauf." },
 ] },
 ];

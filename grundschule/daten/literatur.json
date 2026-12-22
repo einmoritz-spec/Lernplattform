@@ -24167,5 +24167,134 @@
       "url": "https://www.umweltbundesamt.de/service/uba-fragen/was-kann-jeder-einzelne-zur-verringerung-der"
     },
     "web": true
+  },
+  {
+    "id": "rieckm20",
+    "kurz": "Rieckmann: BNE Wasser",
+    "titel": "Bildung für nachhaltige Entwicklung zum Thema „Verfügbarkeit und nachhaltige Nutzung von Wasser“",
+    "autoren": "Rieckmann, M.",
+    "verlag": "Schneider Verlag Hohengehren",
+    "jahr": "2020",
+    "isbn": "978-3-8340-2017-8",
+    "fach": "sachunterricht",
+    "seiten": 10,
+    "versatz": 9,
+    "drive": "",
+    "pdf": "buecher/wulfmeyer-2020-bne-im-sachunterricht.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Rieckmann, M."
+      ],
+      "verlag": "Schneider Verlag Hohengehren",
+      "in": {
+        "hrsg": [
+          "Wulfmeyer, M."
+        ],
+        "titel": "Bildung für nachhaltige Entwicklung im Sachunterricht. Grundlagen und Praxisbeispiele",
+        "seiten": "105–114"
+      }
+    }
+  },
+  {
+    "id": "spektns",
+    "kurz": "Spektrum: Niederschlagsbildung",
+    "titel": "Niederschlagsbildung. Lexikon der Geowissenschaften",
+    "autoren": "",
+    "verlag": "Spektrum.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/geowissenschaften/niederschlagsbildung/11187",
+    "apa": {
+      "org": "Spektrum.de",
+      "ohneJahr": true,
+      "url": "https://www.spektrum.de/lexikon/geowissenschaften/niederschlagsbildung/11187"
+    },
+    "web": true
+  },
+  {
+    "id": "spektkap",
+    "kurz": "Spektrum: Kapillarität",
+    "titel": "Kapillarität. Lexikon der Geowissenschaften",
+    "autoren": "",
+    "verlag": "Spektrum.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/geowissenschaften/kapillaritaet/8066",
+    "apa": {
+      "org": "Spektrum.de",
+      "ohneJahr": true,
+      "url": "https://www.spektrum.de/lexikon/geowissenschaften/kapillaritaet/8066"
+    },
+    "web": true
+  },
+  {
+    "id": "ubaabw",
+    "kurz": "UBA: Abwasser",
+    "titel": "Abwasser",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/themen/wasser/abwasser",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "ohneJahr": true,
+      "url": "https://www.umweltbundesamt.de/themen/wasser/abwasser"
+    },
+    "web": true
+  },
+  {
+    "id": "ufzrap",
+    "kurz": "UFZ: Rappbodetalsperre",
+    "titel": "Waldverlust und Wasserqualität der Rappbodetalsperre",
+    "autoren": "",
+    "verlag": "Helmholtz-Zentrum für Umweltforschung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://idw-online.de/de/news800978",
+    "apa": {
+      "org": "Helmholtz-Zentrum für Umweltforschung",
+      "ohneJahr": true,
+      "url": "https://idw-online.de/de/news800978"
+    },
+    "web": true
+  },
+  {
+    "id": "zfkohra",
+    "kurz": "ZfK: Talsperren in Thüringen",
+    "titel": "Thüringen: Talsperren gut gefüllt",
+    "autoren": "",
+    "verlag": "Zeitung für kommunale Wirtschaft",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.zfk.de/wasser-abwasser/wasser/thueringen-talsperren-gut-gefuellt",
+    "apa": {
+      "org": "Zeitung für kommunale Wirtschaft",
+      "ohneJahr": true,
+      "url": "https://www.zfk.de/wasser-abwasser/wasser/thueringen-talsperren-gut-gefuellt"
+    },
+    "web": true
   }
 ]

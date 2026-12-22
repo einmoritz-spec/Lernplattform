@@ -852,6 +852,15 @@ def regen(x, y, n=4, f="#3f86d6", dx=12):
     return "".join(form(f"M{x + i * dx} {y + (i % 2) * 8} c-3 6 -5 9 -5 12 a5 5 0 0 0 10 0 c0 -3 -2 -6 -5 -12 Z", f, sh=False, sw=1.8) for i in range(n))
 
 
+def verdunstung_land(x, y, k=1):
+    """Baum mit zwei Verdunstungspfeilen (Verdunstung auch vom Land und von Pflanzen)."""
+    o = L(x, y, x, y + 31 * k, "#7a5537", 5 * k) + kreis(x, y, 16 * k, "#3f9b5b", "#35864d", hl=False, sw=2.2 * k)
+    for wx, wy in ((x - 12 * k, y - 25 * k), (x + 14 * k, y - 19 * k)):
+        o += P(f"M{wx} {wy} c{-8 * k} {-13 * k} {8 * k} {-23 * k} 0 {-36 * k}", "none", "#f08a3c", 3 * k)
+        o += P(f"M{wx - 6 * k} {wy - 30 * k} L{wx} {wy - 38 * k} L{wx + 6 * k} {wy - 30 * k}", "none", "#f08a3c", 3 * k)
+    return o
+
+
 @bild("sachunterricht/wasserkreislauf-gross", 600, 380)
 def wasserkreislauf_gross():
     o = form(d_rr(0, 0, 600, 380, 18), "#eaf4fd", sh=False, st=None)
@@ -876,6 +885,8 @@ def wasserkreislauf_gross():
     o += wolke(176, 108, .9)
     o += wolke(420, 62, 1.15, "#dfe7f0", "#c9d4e1")
     o += regen(396, 98, 5, "#3f86d6", 13)
+    o += regen(184, 134, 3, "#3f86d6", 15)          # Regen auch über dem Meer
+    o += verdunstung_land(550, 265)
     # Pfeile
     for x in (70, 110, 150):
         o += P(f"M{x} 266 C{x - 8} 250 {x + 8} 238 {x} 222 C{x - 8} 206 {x + 4} 196 {x} 182", "none", "#f08a3c", 3)
@@ -886,6 +897,8 @@ def wasserkreislauf_gross():
     o += pfeil(300, 352, 250, 352, "#2d6cdf", 2.6, 7)
     # Beschriftungen
     o += T_("Verdunsten", 110, 170, 16, "#c2410c")
+    o += T_("Verdunsten", 592, 190, 14, "#c2410c", "end")
+    o += T_("Niederschlag", 232, 160, 14, "#1e40af", "start")
     o += T_("Kondensieren", 176, 72, 16, "#1e40af")
     o += T_("Wind", 290, 70, 15, "#475569")
     o += T_("Niederschlag", 470, 132, 16, "#1e40af", "start")
@@ -903,7 +916,12 @@ def wasserkreislauf():
     inner += form("M124 200 L124 158 C150 140 180 90 220 62 L250 86 L262 74 L300 110 L300 200 Z", "#8fd19e", "#6fbf82", dx=-3, dy=0, st=None)
     inner += P("M220 62 L232 74 L222 72 L214 80 L210 72 Z", "#ffffff", None)
     inner += P("M240 100 C220 130 190 150 130 166", "none", "#4f9fe0", 6) + P("M240 100 C220 130 190 150 130 166", "none", "#7fbbec", 2.5)
+    inner += P("M126 171 L300 171 L300 200 L126 200 Z", "#d7c3a0", None)          # Boden
+    inner += P("M126 186 C180 182 240 190 300 184 L300 200 L126 200 Z", "#8fc1ea", None)  # Grundwasser
     o += clip(d_rr(0, 0, 300, 200, 18), inner)
+    o += pfeil(238, 173, 238, 185, "#8a6a4a", 2, 5) + pfeil(192, 194, 158, 194, "#2d6cdf", 2, 5)
+    o += regen(106, 86, 3, "#3f86d6", 9)
+    o += verdunstung_land(276, 140, .55)
     o += sonne(40, 40, 16, 8)
     o += wolke(98, 70, .55)
     o += wolke(224, 32, .62, "#dfe7f0", "#c9d4e1") + regen(210, 52, 4, "#3f86d6", 10)

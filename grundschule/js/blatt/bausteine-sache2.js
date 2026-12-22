@@ -190,7 +190,7 @@ baustein("gruppen", {
    Kreislauf
    ===================================================================== */
 const KREIS = {
-  wasser: { name: "Wasserkreislauf", st: ["Wasser verdunstet", "Wolken entstehen", "Es regnet oder schneit", "Wasser fließt in Bäche und Meere"] },
+  wasser: { name: "Wasserkreislauf", st: ["Wasser verdunstet", "Wolken entstehen", "Es regnet oder schneit", "Wasser versickert im Boden", "Wasser fließt in Bäche und Meere"] },
   pflanze: { name: "Leben einer Pflanze", st: ["Samen", "Keimling", "junge Pflanze", "blühende Pflanze", "Frucht mit Samen"] },
   schmetterling: { name: "Schmetterling", st: ["Ei", "Raupe", "Puppe", "Schmetterling"] },
   marienkaefer: { name: "Marienkäfer", st: ["Eier", "Larve", "Puppe", "Käfer"] },
@@ -228,9 +228,9 @@ function farbVerlauf(fam, n) {
 }
 Object.assign(AB, { farbVerlauf, FARBFAMILIEN: FAMILIEN });
 /* gerader Pfeil von Kasten a nach Kasten b (Mittelpunkte, halbe Maße), an den Kastenrändern gekürzt */
-function kastenPfeil(a, b, hw, hh, m = 2, farbe = PFEIL) {
-  const dx = b[0] - a[0], dy = b[1] - a[1], aus = () => Math.min(Math.abs(dx) > 1e-6 ? (hw + m) / Math.abs(dx) : 1e9, Math.abs(dy) > 1e-6 ? (hh + m) / Math.abs(dy) : 1e9);
-  const t1 = aus(), t2 = 1 - aus(); if (t2 - t1 < .02) return "";
+function kastenPfeil(a, b, hw, hh, m = 2, farbe = PFEIL, hw2 = hw, hh2 = hh) {   // hw2/hh2: Halbmaße des Zielkastens, wenn er anders groß ist
+  const dx = b[0] - a[0], dy = b[1] - a[1], aus = (w, h) => Math.min(Math.abs(dx) > 1e-6 ? (w + m) / Math.abs(dx) : 1e9, Math.abs(dy) > 1e-6 ? (h + m) / Math.abs(dy) : 1e9);
+  const t1 = aus(hw, hh), t2 = 1 - aus(hw2, hh2); if (t2 - t1 < .02) return "";
   const p1 = [a[0] + dx * t1, a[1] + dy * t1], p2 = [a[0] + dx * t2, a[1] + dy * t2], ang = Math.atan2(dy, dx), s2 = 2;
   return S.linie(p1[0], p1[1], p2[0], p2[1], { farbe, d: .5 }) + S.pfad(`M${r2(p2[0] - s2 * Math.cos(ang - .5))} ${r2(p2[1] - s2 * Math.sin(ang - .5))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] - s2 * Math.cos(ang + .5))} ${r2(p2[1] - s2 * Math.sin(ang + .5))}`, { farbe, d: .5 });
 }
@@ -439,7 +439,7 @@ baustein("kreislauf", {
       }
     } else {
       P = P0;
-      for (let i = 0; i < n; i++) { const j = (i + 1) % n; svg += kastenPfeil(P[i], P[j], Math.max(BW[i], BW[j]) / 2, Math.max(hI(i), hI(j)) / 2, 1.4, pfeilF); }
+      for (let i = 0; i < n; i++) { const j = (i + 1) % n; svg += kastenPfeil(P[i], P[j], BW[i] / 2, hI(i) / 2, 1.4, pfeilF, BW[j] / 2, hI(j) / 2); }
     }
     /* Kästen: abgerundet, Rand etwas kräftiger als die Füllung, darin eine (bzw. zwei) Schreibzeilen */
     for (let i = 0; i < n; i++) {

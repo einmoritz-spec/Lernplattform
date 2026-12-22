@@ -71,6 +71,10 @@ const DENK = {
   wind: { frage: "Woher kommt der Wind?", a: ["Die Bäume wackeln und machen den Wind.", "Die Wolken bringen den Wind mit.", "Die Sonne wärmt die Erde ungleich. Dann strömt die Luft.", "Das Meer macht den Wind mit seinen Wellen."], r: 2 },
   glas: { frage: "Was ist in dem Glas?", a: ["Nichts. Das Glas ist leer.", "Da ist Luft drin.", "Luft ist doch nichts.", "Wenn man das Glas umdreht, fällt die Luft heraus."], r: 1 },
   halm: { frage: "Warum steigt der Saft im Halm?", a: ["Ich ziehe den Saft mit dem Mund hoch.", "Der leere Raum im Halm zieht den Saft an.", "Die Luft außen drückt auf den Saft und schiebt ihn hoch.", "Der Halm saugt den Saft selbst auf."], r: 2 },
+  /* Wasser: Vorstellungen nach Lange-Schubert u. a. 2017 (S. 30) und Schubert 2018 (S. 146–147) */
+  dose: { frage: "Woher kommen die Tropfen an der kalten Dose?", a: ["Die Dose ist nicht dicht.", "Das Wasser kommt oben aus der Öffnung.", "Das Wasser kommt aus der Luft.", "Das Wasser kommt aus den Wolken."], r: 2 },
+  pfuetze: { frage: "Wo ist die Pfütze hin?", a: ["Das Wasser ist einfach weg.", "Der Boden hat alles aufgesaugt.", "Die Sonne hat es getrunken.", "Ein Teil ist jetzt unsichtbar in der Luft."], r: 3 },
+  regen: { frage: "Wann regnet es?", a: ["Wenn eine Wolke aufplatzt.", "Wenn zwei Wolken zusammenstoßen.", "Wenn die Tropfen in der Wolke zu schwer zum Schweben werden.", "Wenn die Wolke schwarz ist."], r: 2 },
 };
 const ICH = "Ich denke:", WEIL = "weil";
 const kopf = (x, y, i) => kr(x, y, 4.6, { d: .55, fill: "#fff" }) + kr(x - 1.6, y - .6, .45, { fill: G }) + kr(x + 1.6, y - .6, .45, { fill: G }) + pf(`M${r2(x-1.6)} ${r2(y+1.7)} q1.6 1.4 3.2 0`) +
@@ -86,19 +90,19 @@ const dbListe = d => d.thema === "eigene"
   : DENK[d.thema] || DENK.wind;
 const DB_ANW = "Lest, was die Kinder sagen. Was denkst du?";
 baustein("denkblasen", {
-  name: "Was denkt ihr?", kat: "sache", versteckt: true, ohneBeispiel: true, such: "concept cartoon sprechblasen vorstellungen meinungen vermuten diskutieren wind luft strohhalm glas",
+  name: "Was denkt ihr?", kat: "sache", versteckt: true, ohneBeispiel: true, such: "concept cartoon sprechblasen vorstellungen meinungen vermuten diskutieren wind luft strohhalm glas wasser dose pfütze regen wolke verdunsten",
   ic: "M4 5h16v10H10l-4 4v-4H4zM8 10h.01M12 10h.01M16 10h.01",
   neu: () => ({ anw: DB_ANW, sym: ["sprechen", "schreiben"], thema: "wind", frage: "Warum fliegt der Drachen?", aussagen: "Der Wind trägt ihn.\nDie Schnur hält ihn oben.\nEr ist leichter als Luft.\nDie Sonne zieht ihn hoch.", richtig: 1, zeilen: true }),
   anw: DB_ANW,
   f: [
-    { t: "wahl", k: "thema", l: "Frage", o: [["wind", "Wind"], ["glas", "Leeres Glas"], ["halm", "Strohhalm"], ["eigene", "Eigene"]], std: "wind" },
+    { t: "wahl", k: "thema", l: "Frage", o: [["wind", "Wind"], ["glas", "Leeres Glas"], ["halm", "Strohhalm"], ["dose", "Kalte Dose"], ["pfuetze", "Pfütze"], ["regen", "Regen"], ["eigene", "Eigene"]], std: "wind" },
     { t: "text", k: "frage", l: "Eigene Frage", wenn: d => d.thema === "eigene" },
     { t: "lang", k: "aussagen", l: "Je Zeile eine Aussage (höchstens sechs)", zeilen: 6, wenn: d => d.thema === "eigene" },
     { t: "zahl", k: "richtig", l: "Richtige Aussage in der Lösung (0 = keine)", min: 0, max: 6, wenn: d => d.thema === "eigene" },
     { t: "an", k: "zeilen", l: "Zeilen zum Antworten", standard: true },
   ],
   render(d, c) {
-    const D = dbListe(d), halb = c.w < 120, br = [];
+    const D = dbListe(d), halb = c.w < 120, knapp = halb && !!AB.blattSprache(c), br = [];   // halbe Breite mit Lesehilfe: enger, damit nichts unten abgeschnitten wird
     const q = satzT(c, D.frage, 4, 3.5, c.w - 8, { size: c.size * 1.2, align: "mitte" });
     const qh = Math.max(15, q.h + 7);
     let s = re(.3, .3, c.w - .6, qh, { rx: 4, d: .7 }) + q.svg, y = qh + 7; br.push(y - 3);
@@ -113,14 +117,14 @@ baustein("denkblasen", {
         s += kopf(p.links ? p.bx - 11 : p.bx + bw + 11, y + 11, p.n) + blase(p.bx, y, bw, h, p.links, p.mark ? L : G) + p.t.svg;
         if (p.mark) s += pf(`M${r2(p.bx + bw - 9)} ${r2(y + 1)} l3 3 6 -7`, { d: 1.2, farbe: L });
       }
-      y += h + 9; br.push(y - 4.5);
+      y += h + (knapp ? 5 : 9); br.push(y - (knapp ? 2.5 : 4.5));
     }
     if (d.zeilen !== false) {
       for (const wort of [ICH, WEIL]) {
         const t = satzT(c, wort, 0, y, halb ? c.w : 40), eng = halb, lx = eng ? 0 : Math.max(14, txtBreite(wort, { fam: c.fam, size: c.size }) + 4), base = y + fsz(c) * 1.05;
         s += t.svg; const unten = eng ? y + t.h + 8 : Math.max(base + 1, y + t.h);
-        s += S.linie(lx, unten, c.w, unten, { d: .3 }) + S.linie(0, unten + 11, c.w, unten + 11, { d: .3 });
-        y = unten + 11 + 5; br.push(y - 2);
+        s += S.linie(lx, unten, c.w, unten, { d: .3 }) + (knapp ? "" : S.linie(0, unten + 11, c.w, unten + 11, { d: .3 }));
+        y = unten + (knapp ? 4 : 11 + 5); br.push(y - 2);
       }
     }
     return { h: y - 2, svg: s, br };
