@@ -29,23 +29,24 @@ TON, FILM = (".mp3", ".m4a", ".webm", ".wav"), (".mp4", ".mov")
 norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")).strip()
 
 
-WEG = re.compile(r"^(name|datum|arbeitsblatt|kopiervorlage|material|infoblatt|info|inhalt|übersicht|vorlage|bildkarten?|wortkarten?|karteikarte.*|lösung(en)?|checkliste|gedicht|text|lesetext|tipp|m ?\d+\w?|\d+|.*©.*|.*friedrich verlag.*|.*grundschul(e (deutsch|mathematik|sachunterricht)|magazin).*|.*zum beitrag.*|arbeitsblatt *(\||werken|kreativ|gesund|methoden|technik).*|werken & gestalten|kreativ gestalten|https?:.*)[: _]*$", re.I)
+WEG = re.compile(r"^(name|datum|arbeitsblatt|kopiervorlage|material|infoblatt|info|inhalt|übersicht|vorlage|bildkarten?|wortkarten?|karteikarte.*|lösung(en)?|checkliste|gedicht|text|lesetext|tipp|m ?\d+\w?|\d+|.*©.*|.*friedrich verlag.*|.*grundschul(e (deutsch|mathematik|sachunterricht)|magazin).*|.*zum beitrag.*|arbeitsblatt *(\||werken|kreativ|gesund|methoden|technik).*|werken & gestalten|deutsch als zweitsprache|material kompakt|digitale medien in der grundschule|sonderheft (kunst|musik|sport)|kreativ gestalten|https?:.*)[: _]*$", re.I)
 
 
 def sauber(t):
     """Trennstellen und Anhängsel aus dem Satz des Hefts entfernen"""
     t = re.sub(r"\u00ad\s?", "", t); t = re.sub(r"(\w)- (?!und\b|oder\b|bzw|&|/)(\w)", lambda m: m[1] + ("-" if m[2].isupper() else "") + m[2], t)
     t = re.split(r" (?=Materialbeilage|MATERIALBEILAGE|Das Material wurde|Material Forscherkarten|[A-ZÄÖÜ]{3,} [A-ZÄÖÜ]{3,})", t)[0]
-    return re.sub(r"\s+", " ", t).strip(" :;,")
+    t = re.split(r" (?:(?:Neu: )?Wahlweise in versch|NUR IM DOWNLOAD|Bitte beachten:|Alle Arbeitsblätter stehen|D Alle Downloads|Zum Kapitel \d+ des Hörspiels|Würfelnetze: http|Story-Mapping als|4-PHASEN-MODELL|„Ich fühlte mich)", re.sub(r"\s+", " ", t))[0]      # Hinweise und Fließtext unter der Titelliste
+    return re.sub(r" D$", "", t.strip()).strip(" :;,")      # „D“ = nur als Download
 
 
-def ueberschrift(pfad):
+def ueberschrift(pfad, heft_titel=""):
     """Größte Überschrift auf der ersten Seite eines Blatts"""
     z = []
     for b in fz.open(pfad)[0].get_text("dict")["blocks"]:
         for l in b.get("lines", []):
             s = re.sub(r"[\s\x00-\x1f]+", " ", "".join(x["text"] for x in l["spans"])).strip()
-            if l["dir"][0] > .9 and len(re.sub(r"\W", "", s)) > 2 and not WEG.match(s): z.append((round(max(x["size"] for x in l["spans"]), 1), l["bbox"][1], s))
+            if l["dir"][0] > .9 and len(re.sub(r"\W", "", s)) > 2 and not WEG.match(s) and norm(s) != norm(heft_titel): z.append((round(max(x["size"] for x in l["spans"]), 1), l["bbox"][1], s))
     if not z: return ""
     g = max(x[0] for x in z); reihe = sorted((y, s) for q, y, s in z if q >= g - .6); out, vor = [], None
     for y, s in reihe:
@@ -95,14 +96,20 @@ def kaesten(heft, versatz, artikel):
         if i < 3: continue                  # Titel, Werbung, Inhalt
         zeilen = [(fz.Rect(l["bbox"]), re.sub(r"[\s\x00-\x1f]+", " ", "".join(s["text"] for s in l["spans"])).strip()) for b in p.get_text("dict")["blocks"] for l in b.get("lines", []) if l["dir"][0] > .9]
         for r, t in zeilen:
+            if heft.startswith("gsm") and re.match(r"^(zu )?diesem Beitrag$", t): t = "MATERIAL"      # Hefte 2021: „Die Materialien zu diesem Beitrag“ am Rand
             if not (KOPF_FM.match(t) if heft.startswith("fm") else KOPF.match(t) or heft.startswith("gsm") and t == "MATERIAL"): continue   # Grundschulmagazin: Kasten heißt nur „MATERIAL“
             s = max((a for a, _ in artikel if a <= i + 1 - versatz), default=None)
             if s is None or s in out: continue
             if heft.startswith("fm"): out[s] = {"kasten": [i + 1, *(round(v, 4) for v in (r.x0 / p.rect.width, r.y0 / p.rect.height, r.x1 / p.rect.width, r.y1 / p.rect.height))], "titel": titel_fm(r, zeilen)}; continue
             unter, y = {}, r.y1; akt = None
             for q, z in sorted(((q, z) for q, z in zeilen if q.y0 >= r.y1 - 2 and abs(q.x0 - r.x0) < 40 and q.y1 < r.y1 + 330), key=lambda x: (round(x[0].y0), x[0].x0)):
-                if q.y0 - y > 26 or re.match(r"^(M )?MATERIAL(BEILAGE|PAKET)", z) or re.match(r"(?i)^(zusätzlich|weitere materialien)", z): break
-                y = max(y, q.y1); m = re.match(r"^M ?(\d+)(?:\s*[–-]\s*M? ?(\d+))?\s*[:|]?\s*(.*)$", z)
+                if q.y0 - y > 26 or re.match(r"^(M )?MATERIAL(BEILAGE|PAKET)|^D Alle Downloads", z) or re.match(r"(?i)^(zusätzlich|weitere materialien)", z): break
+                y = max(y, q.y1)
+                if heft.startswith("gsm") and (b := re.match(r"^M ?(\d+) ?([a-z])(?: ?[–/+,-] ?\d*([a-z]))? (\S.*)$", z)):      # „M1a …“, „M4a–d …“
+                    akt = b[1] + b[2]; unter[akt] = [b[4].strip(), None]
+                    for c in range(ord(b[2]) + 1, ord(b[3] or b[2]) + 1): unter[b[1] + chr(c)] = unter[akt]
+                    continue
+                m = re.match(r"^M ?(\d+)(?:\s*[–-]\s*M? ?(\d+))?\s*[:|]?\s*(.*)$", z)
                 if not m and heft.startswith("gm"):      # Mathematik zählt ohne „M“: nur fortlaufende Nummern gelten
                     n = re.match(r"^(\d{1,2})(?:\s*[–-]\s*(\d{1,2}))?\s+(\D.*)$", z); m = n if n and (akt is None or int(n[1]) > int(akt)) else None
                 if m:
@@ -147,6 +154,7 @@ def zerlegen(name):
 
 
 def main(heft, ordner):
+    ht = re.search(r"(?m)^titel: (.+)$", (PRIVAT / "quellen/grundschule/zeitschriften" / f"{heft}.md").read_text(encoding="utf-8")); ht = ht[1] if ht else ""
     versatz, artikel = beitraege(heft); kasten = kaesten(heft, versatz, artikel); titel_zu = dict(artikel)
     aus = PRIVAT / "quellen/grundschule/heftmaterial/auslassen.txt"      # Dateinamen, die draußen bleiben (z. B. Videos mit erkennbaren Kindern)
     raus = {z.split("#")[0].strip() for z in aus.read_text(encoding="utf-8").splitlines()} if aus.exists() else set()
@@ -223,9 +231,11 @@ def main(heft, ordner):
                 elif endung in FILM: klein.video(p, z)
                 else: klein.bildzip(p, z, lambda n: re.sub(r"^\d+-\d+_", "", re.sub(r"GS[DM]?_?\d+_", "", n)).replace("_", " "))
             if "-" in nr and (vb := [k["titel"][str(n)][0] for n in range(int(nr.split("-")[0]), int(nr.split("-")[1]) + 1) if str(n) in k.get("titel", {})]): k["titel"][nr] = [vb[0] + " u. a." if len(vb) > 1 else vb[0], None]
-            von = k.get("titel", {}).get(nr + zusatz) or k.get("titel", {}).get(nr); t = namen.get(neu) or (von[0] if von else "") or (ueberschrift(p) if endung == ".pdf" else "") or rest.replace("_", " ").replace("-", " ")
+            von = k.get("titel", {}).get(nr + zusatz) or k.get("titel", {}).get(nr); t = namen.get(neu) or (von[0] if von else "") or (ueberschrift(p, ht) if endung == ".pdf" else "") or re.sub(r"^SH_(Kunst|Musik|Sport)_|_(GEMA|GVL)(?=_|$)", "", rest).replace("_", " ").replace("-", " ").strip()
             if neu not in namen and von and zusatz and (v := re.search(r"(anspruchsvoll|mittel|leicht)", rest)): t += f" ({v[1]})"
-            e["m"].append([f"M{nr.replace('-', '–')}{zusatz}" if nr else "", t, neu, seiten, z.stat().st_size]); vorher += p.stat().st_size; nachher += z.stat().st_size
+            if neu not in namen and heft.startswith("gsm") and (v := re.search(r"KL ?(\d)_(\d)", rest, re.I)): t += f" (Kl. {v[1]}/{v[2]})"
+            beilage = heft.startswith("gsm") and titel_zu[a].startswith("Sonderheft")      # mehrere Beiträge, jeder zählt ab M1
+            e["m"].append(["" if beilage else f"M{nr.replace('-', '–')}{zusatz}" if nr else "", t, neu, seiten, z.stat().st_size]); vorher += p.stat().st_size; nachher += z.stat().st_size
             if stufe and stufe != "klein": print(f"    {stufe}: {p.name}")
     if heft.startswith("gm"):      # Mathematik nummeriert oft durch: was der Kasten nennt, aber bei einem anderen Beitrag liegt, auch hier zeigen
         for a, k in kasten.items():

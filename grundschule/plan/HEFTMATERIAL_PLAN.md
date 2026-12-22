@@ -51,5 +51,7 @@ Fertig: Grundschulzeitschrift 342 (Angst) und 344 (BNE); Material zu Mathematik 
 
 Fertig: Material zu Mathematik 91 und Sachunterricht 97 (dort auch der reine Download-Beitrag „112“; Präsentation als PDF, ihre Tonspuren einzeln als Audio).
 
+Fertig: Material zu Grundschulmagazin 4/2021–3/2026, 5 und 6/2026 (32 Hefte, rund 1.200 Dateien, 670 MB; Sonderhefte Kunst/Musik/Sport hängen am Eintrag „Sonderheft“ auf S. 1). Draußen: 3/2026 Gruppe 004 M1, M3, M4 (Tierdarstellungen mit KI) und ein Video in 6/2022 (junge Person erkennbar).
+
 ## Es fehlt noch (besorgt Moritz)
-Material zu Grundschulmagazin 4/2021–3/2026, 5 und 6/2026 · Material zu Grundschulzeitschrift 329–348, falls es welches gibt
+Material zu Grundschulzeitschrift 329–348, falls es welches gibt
