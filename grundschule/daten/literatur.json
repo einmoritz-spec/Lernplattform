@@ -24841,5 +24841,71 @@
       "url": "https://www.netzwerk-lernen.de/downloads/vorschau/NWL/2018/1/NWL162412018_vorschau.pdf"
     },
     "web": true
+  },
+  {
+    "id": "vznrwsalz",
+    "kurz": "Verbraucherzentrale NRW: Salz in Kindersnacks",
+    "titel": "Zu viel Salz in Kinder-Knabbersnacks",
+    "autoren": "",
+    "verlag": "Verbraucherzentrale NRW",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.verbraucherzentrale.nrw/pressemitteilungen/zu-viel-salz-in-kinderknabbersnacks-121551",
+    "apa": {
+      "org": "Verbraucherzentrale NRW",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.verbraucherzentrale.nrw/pressemitteilungen/zu-viel-salz-in-kinderknabbersnacks-121551"
+    },
+    "web": true
+  },
+  {
+    "id": "bzfexp",
+    "kurz": "BZfE: Kinderleichte Experimente",
+    "titel": "Kinderleichte Experimente",
+    "autoren": "Brüggemann, I.",
+    "verlag": "Bundesanstalt für Landwirtschaft und Ernährung",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.ble-medienservice.de/simpledownloadable/freedownload/link/hash/179ba4d8bd85622bc140d91398717089/",
+    "apa": {
+      "autoren": [
+        "Brüggemann, I."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://www.ble-medienservice.de/simpledownloadable/freedownload/link/hash/179ba4d8bd85622bc140d91398717089/"
+    },
+    "web": true
+  },
+  {
+    "id": "wilcke06",
+    "kurz": "Wilcke: Reifebestimmung von Kernobst",
+    "titel": "Reifebestimmung von Kernobst",
+    "autoren": "Wilcke, C.",
+    "verlag": "Sächsische Landesanstalt für Landwirtschaft",
+    "jahr": "2006",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://publikationen.sachsen.de/bdb/artikel/13822/documents/16282",
+    "apa": {
+      "autoren": [
+        "Wilcke, C."
+      ],
+      "verlag": "Sächsische Landesanstalt für Landwirtschaft",
+      "zusatz": "abgerufen am 22.12.2026",
+      "url": "https://publikationen.sachsen.de/bdb/artikel/13822/documents/16282"
+    },
+    "web": true
   }
 ]

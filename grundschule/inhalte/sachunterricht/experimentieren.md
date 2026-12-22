@@ -5,8 +5,8 @@ klassen: 1, 2, 3, 4
 kurz: Fragen stellen, vermuten, prüfen, beobachten, erklären – wie Kinder naturwissenschaftlich arbeiten und wie Lernumgebungen dafür aussehen.
 lehrplan: pr-nawi-dah1, pr-nawi-dah2, pr-nawi-dah3, pr-nawi-dah5, he-s-erkunden, he-s-g2, lsa-s-g15, lsa-s-g11, th15-s-3, th15-s-13
 bild: sachunterricht/experimentieren.svg
-buch: hart13 3–14 | gryg08 31–35 | sodkoe11 21–32 | leuch17 42–51
-schlagworte: Experiment, Versuch, Explorieren, Laborieren, Forscherauftrag, Vermutung, Hypothese, Evidenz, Variablenkontrolle, Phänomenkreis, Lernumgebung, Scientific Literacy, Nature of Science, naturwissenschaftliche Grundbildung, Denk- und Arbeitsweisen
+buch: hart13 3–14 | gryg08 31–35 | sodkoe11 21–32 | leuch17 42–51 | kleickm12 3–14 | langesch17 26–35
+schlagworte: Experiment, Versuch, Explorieren, Laborieren, Forscherauftrag, Vermutung, Hypothese, Evidenz, Variablenkontrolle, Phänomenkreis, Lernumgebung, Scientific Literacy, Nature of Science, naturwissenschaftliche Grundbildung, Denk- und Arbeitsweisen, kognitive Aktivierung, inhaltliche Strukturierung, Sequenzierung, Modell, Modellieren, Gegenbeispiel, Fehlvorstellung
 ---
 ## Sachinfo
 ### Naturwissenschaftliche Grundbildung
@@ -64,6 +64,33 @@ In der Piaget-Tradition galt wissenschaftliches Denken als erst in der Jugend er
 - **Folgerungen der Autorinnen:** Ab Kl. 1 können Kinder ihre Annahmen grundsätzlich prüfbar machen, ab Kl. 3 erkennt die Mehrheit Widersprüche zwischen Vermutung und Befund. Eine sehr plausible eigene Vermutung als widerlegbar zu sehen, fällt aber auch Erwachsenen schwer. Sind Belege einfach zu gewinnen und ist die Hypothese klar prüfbar, schlagen auch jüngere Kinder einen Test vor. Die Unterschiede zwischen einzelnen Kindern sind groß – jeweils etwa 40 % beantworteten mindestens eine Testfrage falsch – und zeigen sich früh und stabil. [[sodkoe11 31–32]]
 - **Förderung:** Zuerst sichern, dass Kinder Vermutungen über den Zusammenhang zweier Größen aufstellen und beurteilen können, ob Ergebnisse dazu passen; dann schrittweise weitere Einflussgrößen einbeziehen. Bildlich (oder grafisch) dargestellte Ergebnisse halfen in einer Studie (Koerber u. a. 2011), Vorüberzeugungen zu überwinden, das Vorstellen alternativer Erklärungen dagegen nicht. Eine wissenschaftstheoretisch ausgerichtete Unterrichtseinheit in Kl. 4 erwies sich als wirksam (Grygier 2008). [[sodkoe11 32]]
 
+### Geistig aktiv, nicht nur beschäftigt [[kleickm12 3–14]]
+Kleickmann beschreibt einen Stationslauf zum Thema Wasser: Kinder prüfen, was schwimmt, lösen Salz auf, föhnen die Tafel trocken und bauen eine kleine Kläranlage. Alle arbeiten eifrig. Die Stationen verbindet aber nur das Wort „Wasser“, denn Auftrieb, Lösen und Verdunsten sind ganz verschiedene Inhalte. Ob die Kinder etwas davon verstehen, bleibt offen. [[kleickm12 3–4]] „Lernen ist aktiv“ wird oft als „praktisch tätig sein“ missverstanden. Gemeint ist die geistige Auseinandersetzung mit der Sache. [[kleickm12 7]]
+
+Ob in Gruppen oder an Stationen gearbeitet wird, sagt deshalb wenig darüber, wie viel Kinder lernen. Wichtiger sind zwei Merkmale, die man nicht auf den ersten Blick sieht: [[kleickm12 6]]
+- **Kognitiv aktivieren:** Aufgaben, Fragen und Gespräche fordern die Kinder zum Nachdenken heraus.
+- **Inhaltlich strukturieren:** Die Sache wird so gegliedert und vereinfacht, dass die Kinder sie verstehen können.
+
+Beides muss sich die Waage halten. Eine zu schwierige Frage überfordert. Wird sie in zu viele kleine Schritte zerlegt, bleibt nichts mehr zum Nachdenken. [[kleickm12 8]]
+
+| | Zum Denken anregen | Ordnung in die Sache bringen |
+|---|---|---|
+| **Vor dem Unterricht** [[kleickm12 11–12]] | Fragen wählen, die sich nicht mit einem einzigen Schritt beantworten lassen; an Erfahrungen und Interessen anknüpfen | festlegen, was die Kinder am Ende verstanden haben sollen; Teilfragen in eine sinnvolle Reihenfolge bringen; typische Verständnishürden kennen |
+| **Im Unterricht** [[kleickm12 13–14]] | auf Widersprüche und offene Fragen hinweisen; Kinder miteinander diskutieren lassen; nach Gegenbeispielen suchen; Gelerntes auf neue Fälle anwenden | Ziel und Vorgehen offenlegen; wichtige Beiträge und richtige Teile einer Erklärung hervorheben; zwischendurch zusammenfassen; Fachbegriffe erst benutzen, wenn klar ist, was sie bedeuten |
+
+**Die Reihenfolge zählt:** In einer Studie zu „Wie kommt es, dass ein schweres Metallschiff schwimmen kann?“ kam zuerst die Verdrängung und danach der Auftrieb an die Reihe, und das Gespräch wurde geordnet geführt. Diese Klassen verstanden Schwimmen und Sinken danach nachweislich besser als Klassen ohne solche Hilfen. Ein halbes Jahr später griffen die Kinder aus den anderen Klassen wieder stärker auf ihre alten Vorstellungen zurück. [[kleickm12 10]]
+
+### Mit Modellen arbeiten [[langesch17 26–35]]
+Ein **Modell** stellt etwas vereinfacht dar, um einen Zusammenhang zu zeigen, zu erklären oder vorherzusagen. Es ist nie eine genaue Kopie. Es muss zu den Beobachtungen passen und kann sich ändern, wenn neue dazukommen. Zu einem Phänomen kann es mehrere brauchbare Modelle geben. [[langesch17 26–27]] Modelle können auch zeigen, was man nicht sieht, zum Beispiel Wasser in der Luft. [[langesch17 32, 34]]
+
+Im Unterricht verbinden Modelle das Ausprobieren mit dem Nachdenken: [[langesch17 32–35]]
+1. Ein Phänomen beobachten und die eigene Erklärung aufzeichnen.
+2. Mit der Zeichnung vermuten, was im Versuch passiert. Der Versuch beginnt erst, wenn alle ihre Vermutung aufgeschrieben und besprochen haben.
+3. Die Beobachtung mit der Zeichnung vergleichen und die Zeichnung überarbeiten.
+4. Zeichnungen vergleichen, die besten Merkmale zu einem gemeinsamen Modell verbinden und damit ein neues Phänomen erklären.
+
+Erprobt ist das in Klasse 4, möglich ist es auch schon am Ende von Klasse 3. [[langesch17 31]] Die Kinder brauchen dabei Unterstützung und Zeit, über das Vorgehen selbst zu sprechen. [[langesch17 29–30]] Ein ausgearbeitetes Beispiel steht unter [Wasser](#/thema/sachunterricht/wasser).
+
 ### Lernumgebungen zum Experimentieren
 Viele Praxisvorschläge enthalten nur Experimente mit Anleitung und Erklärung; wie sie eingebettet werden, bleibt Aufgabe der Lehrkraft. Hartinger u. a. übertragen dafür die Idee der substanziellen Lernumgebung aus der Mathematik (z. B. mathe2000, Zahlenbuch): Natürliche Differenzierung entsteht nicht durch verschiedene Aufgaben, sondern durch ein offeneres Aufgabenformat mit einer fachlichen Grundidee, an dem Kinder mit unterschiedlichem Vorwissen, unterschiedlichen Vorerfahrungen und Zugangsweisen auf ihrem Niveau arbeiten. Eigenständiges Arbeiten und das Gespräch über die Aufgaben gehören fest dazu. [[hart13 3–4]]
 
@@ -76,16 +103,21 @@ Die Vorschläge stammen aus dem bayerischen Modellversuch GribS und wurden posit
 - **Maßnahmen:** Begründungen einfordern; Widersprüche herausstellen; Übertragungen auf andere Phänomene oder Erklärungen anregen; Überprüfung durch weitere Versuche anregen; das Erkennen von Zusammenhängen und Regeln anregen; Ideen hervorheben; dafür sorgen, dass das Gespräch beim Thema bleibt. [[hart13 13–14]]
 - **Impulse:** „Was ist gleich, was ist anders?“ · „Gilt das hier auch?“ · „Wer bringt es auf den Punkt?“ Sichtbare Versuchsaufbauten erleichtern das Erinnern und Verdeutlichen. [[hart13 14]]
 
+Kleickmann rät der Lehrkraft zu einer aktiveren Rolle: Fachlich wichtige Beiträge und richtige Teile einer Erklärung hebt sie hervor, weil sie im Gespräch sonst leicht untergehen. Denkschritte, die Kinder selbst gehen können, nimmt sie ihnen aber nicht ab. [[kleickm12 13, 15]] Hartinger u. a. warnen vor allem davor, das zu früh zu tun. [[hart13 13]]
+
 ## Typische Fehler
 - Die Lehrkraft nennt schnell die „richtige“ Erklärung oder hebt passende Antworten hervor – dann äußern die Kinder ihre anderen Erklärungen meist nicht mehr, obwohl gerade sie viel Lernpotenzial bieten; auf Dauer sehen Kinder keinen Grund mehr, eigene Erklärungen zu entwickeln. [[hart13 13]]
 - Schüleräußerungen werden früh in richtig und falsch eingeteilt, statt sie als Vermutungen zu behandeln, die sich bewähren müssen. [[hart13 13]]
 - Versuche werden nach Anleitung „kochrezeptartig“ abgearbeitet. [[hart13 8]]
 - Ergebnisse, die nicht zur eigenen Vorstellung passen, werden übersehen oder zurechtgebogen – beim Schwimmen und Sinken etwa, um die Vorstellung „schwere Dinge sinken“ zu retten. [[sodkoe11 22]]
 - Mehrere Bedingungen werden gleichzeitig verändert, sodass das Ergebnis nichts aussagt. [[leuch17 48–49]]
+- Alle sind beschäftigt, also wird gelernt. Entscheidend ist, ob die Kinder über die Sache nachdenken. [[kleickm12 7]]
+- Vergleiche bleiben an der Oberfläche: Die Tropfen am kalten Glas gelten als dasselbe wie Schweiß auf der Haut. [[kleickm12 13]]
+- Ein Modell wird für eine verkleinerte Kopie der Wirklichkeit gehalten. Das zeigen Studien auch noch bei älteren Lernenden. [[langesch17 29]]
 
 ## Unterrichtsideen
 ### Aus SINUS (Hartinger u. a.)
-- **Versteck hinter der Litfaßsäule** (Experiment): Kann man sich hinter einer Litfaßsäule vor dem Wind verstecken? Die Kinder können die Idee entwickeln, das im Kleinen mit Becher, Fön und Kerze nachzubauen. [[hart13 5]]
+- **Versteck hinter der Litfaßsäule** (Experiment): Kann man sich hinter einer Litfaßsäule vor dem Wind verstecken? Die Kinder können die Idee entwickeln, das im Kleinen mit Becher, Föhn und Kerze nachzubauen. [[hart13 5]]
 - **Die magnetische Schere** (Phänomenbegegnung): Kleine Nägel bleiben an einer „ganz normalen“ Schere hängen – sie wurde vorher mit einem Dauermagneten mehrmals in gleicher Richtung bestrichen. [[hart13 9]]
 - **Papierkügelchen in der Flasche** (Phänomenbegegnung): Wer kräftig auf ein Papierkügelchen im Hals einer liegenden leeren Flasche pustet, bekommt es meist ins Gesicht statt in die Flasche. Vereinfacht: In der Flasche ist schon Luft; pustet man hinein, entsteht Überdruck, und Luft strömt wieder heraus. Genauer muss man den geringeren statischen Druck an der Engstelle des Flaschenhalses berücksichtigen (Bernoulli). [[hart13 9]]
 - **Das Ei in der Milchflasche** (Versuch, Lufterwärmung): Die Luft in einer Flasche mit breiter Öffnung erhitzen (heißes Wasser oder brennendes Streichholz), ein hartgekochtes Ei als Deckel aufsetzen – beim Abkühlen wird es hineingedrückt, nicht „eingesaugt“, weil der Luftdruck außen dann höher ist als innen. Heraus bekommt man es, indem man die Flasche im Kühlschrank abkühlt, umdreht und z. B. mit dem Föhn erwärmt. [[hart13 6]]
@@ -97,12 +129,19 @@ Die Vorschläge stammen aus dem bayerischen Modellversuch GribS und wurden posit
 - **Magnetische Wirkung des Stroms** (Laborieren): Kinder finden den Nachweis kaum allein, weil normale Batterien keine sichtbare Anziehung erzeugen. Hinweis: einen Kompass nutzen und den Draht ohne Strom parallel zur Kompassnadel legen, dann den Stromkreis schließen. [[hart13 7]]
 - **Stromkreis verändern:** Einen einfachen Stromkreis verändern und prüfen, ob sich das Leuchten ändert – längerer Draht, zweites Lämpchen hintereinander oder mit eigenen Drähten, zweite Batterie. [[hart13 13]]
 
+### Denken anregen (nach Kleickmann)
+- **Stimmt das immer?** Einen Satz wie „Holz schwimmt“ prüfen und Gegenbeispiele suchen. Manche Holzarten gehen unter, es muss also noch auf etwas anderes ankommen. [[kleickm12 14]]
+- **Was steckt in der Kiste?** (Stromkreis): Die Leitungen sind in einer Schachtel verborgen. Die Kinder finden heraus, was womit verbunden ist. [[kleickm12 11–12]]
+- **Fairer Versuch:** Die Lehrkraft macht zuerst vor, wie man nur eine Sache verändert und alles andere gleich lässt, zum Beispiel beim Vergleich, ob das Gewicht oder die Größe bestimmt, wie viel Wasser verdrängt wird. Danach planen die Kinder Schritt für Schritt selbst. [[kleickm12 14]]
+- **Rückblick:** Was haben wir herausgefunden? Wie haben wir es herausgefunden? Was fehlt noch? [[kleickm12 14]]
+
 ### Forscherfragen nach Sodian und Koerber
 - **Kannst du es beweisen?** (ab Kl. 1, Gespräch oder Forscherheft): Zu einem Alltagsphänomen (Warum sind manche Kinder öfter erkältet?) zuerst die eigene Erklärung nennen lassen. Dann fragen: Wie könntest du jemandem zeigen, dass du recht hast? Was müsste dabei herauskommen? Könnte auch etwas herauskommen, das zeigt, dass du nicht recht hast? Zum Schluss ein Bildergebnis besprechen, das der Erklärung widerspricht (je fünf warm und leicht angezogene Kinder, in beiden Gruppen bekommt eines Schnupfen). [[sodkoe11 25–26]]
 
 ## Differenzierung
 - **Natürliche Differenzierung:** Offene Forscheraufträge erlauben verschiedene Zugänge und Niveaus. [[hart13 4]]
 - **Hilfen:** Kindern, die auch nach längerem Überlegen keinen Weg finden, Ideen oder Material anbieten. [[hart13 11]]
+- **Unsichere Kinder:** Gerade Kinder mit ungünstigen Voraussetzungen erleben sich beim Experimentieren als hilflos und können die Lerngelegenheit dann nicht nutzen. [[langesch17 29]] Vormachen, gemeinsam planen und die Hilfe nach und nach zurücknehmen. [[kleickm12 14]]
 - **Laborieren:** angeleitetes Vorgehen, wenn Kinder eine Frage noch nicht selbst bearbeiten können oder der Weg des Experimentierens gezeigt werden soll. [[hart13 6]]
 - **Bilder statt Zahlen:** Ergebnisse bildlich darstellen, damit Kinder sie mit ihrer Vermutung vergleichen können. [[sodkoe11 32]]
 
@@ -116,6 +155,9 @@ Die Vorschläge stammen aus dem bayerischen Modellversuch GribS und wurden posit
 - der Forscherauftrag: Auftrag ohne Anleitung, mit dem Kinder selbstständig erarbeiten [[hart13 11–13]]
 - der Phänomenkreis: verschiedene Versuche mit gleicher Erklärung [[hart13 11–13]]
 - die Phänomenbegegnung: erste Phase: Vorwissen aktivieren, vorläufige Erklärungen finden [[hart13 9–11]]
+- die kognitive Aktivierung: Unterricht fordert Kinder zum Nachdenken heraus, nicht nur zum Tun [[kleickm12 7]]
+- die inhaltliche Strukturierung: die Sache so gliedern und vereinfachen, dass Kinder sie verstehen können [[kleickm12 8]]
+- die Sequenzierung: Teilfragen in eine Reihenfolge bringen, die sich am Verstehen der Kinder orientiert [[kleickm12 10]]
 - die Lernumgebung: offene Aufgaben mit natürlicher Differenzierung, aus der Mathematik übertragen [[hart13 4]]
 ### Denken und Prüfen
 - die Frage: das, was Kinder herausfinden wollen [[hart13 5]]
@@ -125,6 +167,8 @@ Die Vorschläge stammen aus dem bayerischen Modellversuch GribS und wurden posit
 - die Prüfidee: ab Klasse 1 meist „eine Bedingung verändern und beobachten“ [[sodkoe11 28–29]]
 - die Variablenkontrolle: zwischen zwei Durchgängen nur eine Bedingung ändern [[leuch17 48–49]]
 - die Erklärung: Kinder entwickeln und vertreten eigene Erklärungen zu zweit, in der Gruppe und im Plenum [[hart13 13]]
+- das Gegenbeispiel: Fall, der zeigt, dass eine Aussage nicht immer gilt [[kleickm12 14]]
+- das Modell: vereinfachte Darstellung, die etwas zeigt, erklärt oder vorhersagt; nie eine genaue Kopie [[langesch17 26–27]]
 - der Widerspruch: Ergebnis, das nicht zur Vermutung passt; ab Klasse 3 erkennt die Mehrheit ihn [[sodkoe11 31]]
 ### Grundbildung
 - die Scientific Literacy: naturwissenschaftliche Grundbildung; Teil der Allgemeinbildung für die Orientierung im Alltag [[gryg08 31–32]]
