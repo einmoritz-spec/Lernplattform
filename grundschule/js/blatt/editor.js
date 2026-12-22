@@ -679,7 +679,7 @@ function teileMoeglich(b) {
 /* Gibt es eine Lösung, die als Beispiel dienen kann? (Lösungsfassung zeichnet etwas in Lösungsfarbe) */
 const bspCache = new Map();
 function hatBeispiel(b) {
-  const def = B[b.typ]; if (!def || def.umbruch) return false; if (def.beispiel) return true;
+  const def = B[b.typ]; if (!def || def.umbruch || def.ohneBeispiel) return false; if (def.beispiel) return true;
   const { bsp, id, ...rest } = b, key = JSON.stringify(rest);
   if (!bspCache.has(key)) { let ja = false; try { const Lx = layout({ ...doc, bs: [{ ...rest, id: "bsp" }], frei: [] }, { loes: true }); ja = Lx.seiten.some(p => p.stuecke.some(st => ((st.r.svg || "").toLowerCase().includes(AB.FARBE.loes.toLowerCase()) || (st.r.svg || "").includes("data-loes")))); } catch {} if (bspCache.size > 200) bspCache.clear(); bspCache.set(key, ja); }
   return bspCache.get(key);
@@ -4479,7 +4479,7 @@ function planerOeffnen(id, ansicht) {
 function bindeFelder(box, d, istBaustein) {
   const def = istBaustein && !wahlFrei ? B[d.typ] : null;
   const ziel = el => el.dataset.ziel === "doc" ? doc : d;
-  const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) { delete d.buch; def.gen(d); } };
+  const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) { delete d.buch; def.gen(d); if (def.blattFolgt) kopfFuerBogen(d); } };
   /* Aufgabentyp & Co. umgeschaltet: Aufgabenstellung und Forscherfrage passen sich an (AB.anwAbgleich); Texte und Zahlen tippen gehört nicht dazu */
   const mitAbgleich = (el, k) => istBaustein && def?.gen && ziel(el) === d && !["anw", "frageText"].includes(k) && !el.matches?.("input[type=text], input[type=number], textarea, .ab-ce, [data-sl]");
   const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen);

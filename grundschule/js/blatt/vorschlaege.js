@@ -115,7 +115,7 @@ const SPEZIAL = {
   "sachunterricht/schwimmen-sinken": [["forscherbogen", { versuch: "schwimmen" }]],
   "sachunterricht/magnetismus": [["forscherbogen", { versuch: "magnet" }]],
   "sachunterricht/luft": [["forscherbogen", { versuch: "luft" }]],
-  "sachunterricht/schall": [["ohrbild", {}], ["schallweg", { n: 7 }], ["wasschwingt", { modus: "verbinden" }, "Verbinden"], ["wasschwingt", { modus: "tabelle", n: 8 }, "Ankreuzen"], ["gewitter", { modus: "km" }, "Kilometer ausrechnen"], ["gewitter", { modus: "beides" }, "Tabelle ergänzen"]],
+  "sachunterricht/schall": [["stationen", { karten: ["schall-handtrommel"], nr: 1 }, "Die Handtrommel"], ["ohrbild", {}], ["schallweg", { n: 7 }], ["wasschwingt", { modus: "verbinden" }, "Verbinden"], ["wasschwingt", { modus: "tabelle", n: 8 }, "Ankreuzen"], ["gewitter", { modus: "km" }, "Kilometer ausrechnen"], ["gewitter", { modus: "beides" }, "Tabelle ergänzen"]],
   "sachunterricht/stoffe": [["forscherbogen", { versuch: "loesen" }]],
   "sachunterricht/pflanzen-wachstum": [["forscherbogen", { versuch: "keimen" }], ["steckbrief", { art: "pflanze" }]],
   "sachunterricht/fruehblueher": [["steckbrief", { art: "pflanze" }]], "sachunterricht/nutzpflanzen": [["steckbrief", { art: "pflanze" }]],
@@ -213,7 +213,7 @@ function vorschauSvg(b, doc) {
   /* mehrere Bausteine (fertiges Arbeitsblatt): untereinander, mit kleinem Abstand */
   if (Array.isArray(b)) { let h = 0, svg = ""; b.forEach(x => { const r = AB.rendere(x, { ...AB.ctxBasis(doc, false), w }, 1); svg += `<g transform="translate(0 ${h})">${r.svg}</g>`; h += r.h + 6; });
     return { h, w, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 ${w + 4} ${h + 4}" style="fill:#16202b;stroke:none;stroke-width:0">${svg}</svg>` }; }
-  const r = AB.rendere(b, { ...AB.ctxBasis(doc, false), w }, 1);
+  const r = AB.rendere(b, { ...AB.ctxBasis(doc, false), w }, B[b.typ]?.nummer || String(b.anw || "").trim() ? 1 : 0); // wie im Layout: Karten und Bögen ohne Aufgabenstellung bekommen keine Nummer
   return { h: r.h, w, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 ${w + 4} ${r.h + 4}" style="fill:#16202b;stroke:none;stroke-width:0">${r.svg}</svg>` };
 }
 /* Materialblätter (Praxis Grundschule 4/2025) als Vorschläge auf den Themenseiten */

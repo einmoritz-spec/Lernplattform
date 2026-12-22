@@ -84,8 +84,8 @@ AB.quelle({ id: "tpw", bild: "bilder/buecher/tpw.webp", cover: "Am Wasser", fach
 AB.quelle({ id: "kintsch", cover: "Schall – was ist das?", fach: "sachunterricht", farbe: "#3b6ea8", kurz: "KiNT-Box „Schall – was ist das?“", titel: "Die KiNT-Boxen, Paket 3: Schall – was ist das?",
   autoren: "Angela Jonen, Inka Nachtigäller, Stefanie Baumann, Kornelia Möller", verlag: "Spectra-Verlag", jahr: "2008",
   text: "Klassenkiste zum Thema Schall. Aus den Sachinformationen stammen die Bausteine unter Sachunterricht → Schall und Hören.",
-  typen: ["schallweg", "wasschwingt", "gewitter", ...(AB.B.ohrbild ? ["ohrbild"] : [])],
-  kapitel: { schallweg: "Wie wir hören · S. 15–16", wasschwingt: "Wie entstehen Töne? · S. 12", gewitter: "Braucht Schall Zeit? · S. 16–17", ohrbild: "Das menschliche Ohr · S. 15" } });
+  typen: ["schallweg", "wasschwingt", "gewitter", ...["ohrbild", "stationen"].filter(t => AB.B[t])],
+  kapitel: { schallweg: "Wie wir hören · S. 15–16", wasschwingt: "Wie entstehen Töne? · S. 12", gewitter: "Braucht Schall Zeit? · S. 16–17", ohrbild: "Das menschliche Ohr · S. 15", stationen: "Stationskarten · S. 166–181" } });
 
 AB.quelle({ id: "khm", bild: "bilder/buecher/khm.webp", cover: "Märchen, Fabeln & Sagen", fach: "deutsch", farbe: "#6b4a9a", kurz: "Lernwerkstatt Märchen, Fabeln & Sagen (Kohl)", titel: "Lernwerkstatt Märchen, Fabeln & Sagen",
   autoren: "Frank Heitmann", verlag: "Kohl-Verlag", jahr: "2008", pdf: "literatur/deutsch/khm.pdf",
