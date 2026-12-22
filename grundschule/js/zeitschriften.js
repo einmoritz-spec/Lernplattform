@@ -118,11 +118,11 @@
       });
     });
     const ganze = D.filter(h => !h.nur).map(h => zeit.get(h)), T0 = Math.min(...ganze), T1 = Math.max(...ganze);
-    /* Hefte, von denen nur das Material da ist (älter als die Zeitachse): eigene Zeile unter ihrer Reihe, gleichmäßig verteilt */
+    /* Hefte, von denen nur das Material da ist (älter als die Zeitachse): eigene Zeile unter ihrer Reihe, von links gleichmäßig */
     const zeilenVon = reihen.flatMap(r => {
       const nach = l => l.sort((a, b) => zeit.get(a) - zeit.get(b)), voll = nach(D.filter(h => h.reihe === r && !h.nur)), nur = nach(D.filter(h => h.reihe === r && h.nur));
-      nur.forEach((h, i) => zeit.set(h, T0 + (nur.length > 1 ? i / (nur.length - 1) : 0) * (T1 - T0)));
-      return [[r, voll, voll.length], [r, nur, `Material ${nur[0]?.jahr}–${nur.at(-1)?.jahr}`]].filter(z => z[1].length);
+      nur.forEach((h, i) => zeit.set(h, T0 + i / Math.max(nur.length - 1, 11) * (T1 - T0)));   // wenige Hefte links zusammen statt weit auseinander
+      return [[r, voll, voll.length], [r, nur, `Material ${[...new Set([nur[0]?.jahr, nur.at(-1)?.jahr])].join("–")}`]].filter(z => z[1].length);
     });
     let zeilen = [], tip, strahl, cw = 0, hoch = 0, lauf = 0;
     const GROSS = 2.15;
