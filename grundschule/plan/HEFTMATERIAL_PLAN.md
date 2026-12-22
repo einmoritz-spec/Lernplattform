@@ -1,6 +1,6 @@
 # Begleitmaterial der Zeitschriften
 
-Stand 22. Dez. 2026 · fertig: Grundschule Deutsch 48–92 komplett (45 Hefte, 1133 Dateien, 728 MB).
+Stand 22. Dez. 2026 · fertig: Grundschule Deutsch 48–92 komplett (45 Hefte, 1133 Dateien, 728 MB) · Grundschule Mathematik 70–90 ohne 84 (20 Hefte, 536 Dateien, ca. 195 MB).
 
 ## Entscheidungen
 - Nur PDF (kein Word), Ton, kurze Erklärvideos und Bildpakete. Unterrichtsvideos mit erkennbaren Kindern bleiben draußen.
@@ -9,6 +9,9 @@ Stand 22. Dez. 2026 · fertig: Grundschule Deutsch 48–92 komplett (45 Hefte, 1
 - Knopf im Heft neben „Material zum Download“ (Variante A: Liste klappt auf), außerdem auf der Heftseite beim Beitrag. Beiträge ohne Kasten: Knopf oben rechts auf der ersten Seite (`ohne_kasten`).
 - Ältere Hefte ohne PDF (48–70) als „nur Material“: eigene Zeile im Zeitstrahl, Klick auf den Beitrag öffnet die Liste, bei den passenden Themen und in der Suche, nicht im Literaturverzeichnis.
 - Nicht massenhaft in Bausteine umwandeln; lohnende Kandidaten erst als Liste zeigen.
+
+- Neue Heft-PDFs (noch nicht in `dateien/`) kommen ebenfalls nach R2 (von Moritz bestätigt, Dez. 2026), nicht mehr ins private Repo.
+- Mathematik: Seiten im Dateinamen (`12-15_`) bestimmen den Beitrag; Kästen zählen ohne „M“, teils durch das ganze Heft.
 
 ## Neues Heft einbauen
 1. ZIP in einen eigenen Ordner entpacken.
@@ -21,4 +24,6 @@ Stand 22. Dez. 2026 · fertig: Grundschule Deutsch 48–92 komplett (45 Hefte, 1
 
 ## Offen
 - Heft 75: dänische Tonaufnahme ist beim Verlag leer · Heft 58: Video zur Vorgangsbeschreibung (463 MB) zu groß zum Übertragen
-- Grundschule Mathematik, Sachunterricht, Fördermagazin, Grundschulmagazin, Grundschulzeitschrift
+- Liefert der Verlag noch: Mathematik 84 und 91, Sachunterricht 97, Kreativ Klasse 6|2025 und 5|2026, Fördermagazin, Grundschulmagazin 4/2021–3/2026
+- Reihenfolge (von Moritz bestätigt): Sachunterricht 91–106 → Kreativ Klasse und Grundschulmagazin 4–6|2026 → alle „nur Material“ (Mathematik 49–69, Sachunterricht 85–90 und 107–112, HTW, drei ältere Grundschulmagazin-Themen) → Jahreshefte Grundschulzeitschrift, Ratgeber „Studium, Unterricht, Berufsstart“ (in den Referendariat-Bereich), bildung+ lernen 2025
+- Dateien liegen auf seinem PC unter `Downloads\Friedrich Verlag`
