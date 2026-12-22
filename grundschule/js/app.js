@@ -150,7 +150,7 @@ async function laden() {
   for (const h of Z.hefte) for (const a of h.artikel) { a.heft = h; for (const t of a.themen) (Z.zsThema[t] ||= []).push(a); }
   /* Fach-Extrabereich „Fachdidaktik“: Beiträge eines Fachs ohne einzelnes Thema (Ziel fd:<fach> oder Fachzeitschrift ohne Fachthema) */
   Z.zsFach = {};
-  const REIHE_FACH = { gm: "mathe", gd: "deutsch", gs: "sachunterricht", kk: "werken" }, themaFach = new Map(Z.index.map(t => [t.id, t.fach]));
+  const REIHE_FACH = { gm: "mathe", gd: "deutsch", gs: "sachunterricht", kk: "werken", htw: "werken" }, themaFach = new Map(Z.index.map(t => [t.id, t.fach]));
   for (const h of Z.hefte) for (const a of h.artikel) {
     const ziele = (a.ziele || []).filter(z => z.startsWith("fd:")).map(z => z.slice(3));
     const ohneThema = !a.themen.some(t => themaFach.has(t)) && a.art !== "Eltern" && a.art !== "Knobelei";
@@ -255,7 +255,7 @@ async function zeigeLiteratur() {
 /* ---------- Karten ---------- */
 const BUCH_SVG = `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>`;
 const LINK_SVG = `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>`;
-const CHIP_GRUPPEN = { pikas: "PIKAS", bundesbank: "Bundesbank", dzlm: "DZLM", gsm: "Grundschulmagazin", gm: "Grundschule Mathematik", gd: "Grundschule Deutsch", gs: "Grundschule Sachunterricht", fm: "Fördermagazin Grundschule", pg: "Praxis Grundschule", kk: "KreativKlasse" };
+const CHIP_GRUPPEN = { pikas: "PIKAS", bundesbank: "Bundesbank", dzlm: "DZLM", gsm: "Grundschulmagazin", gm: "Grundschule Mathematik", gd: "Grundschule Deutsch", gs: "Grundschule Sachunterricht", fm: "Fördermagazin Grundschule", pg: "Praxis Grundschule", kk: "KreativKlasse", htw: "HTW Praxis" };
 /* Zeitschriftenheft als „Buch“ für die Chips im Themenkopf (r.heft): öffnet das Heft im Leser */
 function heftAlsBuch(id) {
   const h = Z.hefte?.find(x => x.id === id);
@@ -1607,7 +1607,7 @@ document.addEventListener("change", e => {
 function sichernAuf() { window.LernplattformSicherung?.oeffnen({ akzent: "var(--akzent)", flaeche: "var(--flaeche)" }); }
 
 /* ---------- Zeitschriften ---------- */
-const ZS_KURZ = { gm: "GM", gd: "GD", gs: "GS", fm: "FM", gsm: "GSM", pg: "PG", kk: "KK" };
+const ZS_KURZ = { gm: "GM", gd: "GD", gs: "GS", fm: "FM", gsm: "GSM", pg: "PG", kk: "KK", htw: "HTW" };
 const ZS_ART_REIHE = ["Unterrichtsidee", "Leistung & Beurteilung", "Grundlagen", "Knobelei", "Magazin", "Eltern", "Material"];
 const ZS_DIDAKTIK = { sichern: "Sichern", lernstrategien: "Lernstrategien", digital: "Digitale Medien", sprache: "Sprache im Fach",
   kooperativ: "Kooperatives Lernen", darstellungen: "Darstellungen", methoden: "Methoden", bilderbuch: "Bilderbücher",

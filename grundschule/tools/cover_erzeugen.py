@@ -21,7 +21,7 @@ QUELLE = os.path.join(os.environ.get("LP_HEFTE") or os.path.join(WURZEL, "..", "
 HOCH, KLEIN = 760, (68, 96)
 OHNE_TITELSEITE = {"gm-73"}          # PDF beginnt erst mit dem Inhaltsverzeichnis
 ABDECKEN = {"gd-92": (.41, 0, .59, .03)}   # digitaler Reiter „Inhaltsverzeichnis“ auf dem weißen Kopf
-ERSATZ = {"gm": (.5, .17, 262), "gd": (.5, .17, 30), "gs": (.5, .12, 155), "fm": (.5, .15, 300), "gsm": (.5, .12, 70), "pg": (.5, .03, 250), "kk": (.55, .15, 355)}
+ERSATZ = {"gm": (.5, .17, 262), "gd": (.5, .17, 30), "gs": (.5, .12, 155), "fm": (.5, .15, 300), "gsm": (.5, .12, 70), "pg": (.5, .03, 250), "kk": (.55, .15, 355), "htw": (.5, .09, 75)}
 
 
 def oklch(rgb):

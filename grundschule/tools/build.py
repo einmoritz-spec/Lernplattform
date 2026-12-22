@@ -251,7 +251,7 @@ TEXT_TEILE = ("<p>", "<ul>", "<ol>", '<div class="merke">', '<table class="tab">
 
 
 BELEG_NR = [0]
-HEFT_ID = re.compile(r"^(?:" + "|".join(["gsm", "gm", "gd", "gs", "fm", "pg", "kk"]) + r")(?:-\d{4})?-\d+$")   # Zeitschriftenheft (gsm-2024-1, gm-81) statt Buch-Kürzel
+HEFT_ID = re.compile(r"^(?:" + "|".join(["gsm", "gm", "gd", "gs", "fm", "pg", "kk", "htw"]) + r")(?:-\d{4})?-\d+$")   # Zeitschriftenheft (gsm-2024-1, gm-81) statt Buch-Kürzel
 LI_RE = re.compile(r"<li>(.*?)</li>", re.S)
 
 
@@ -1131,6 +1131,7 @@ REIHEN = {
     "pg": ("Praxis Grundschule", "fach"),
     "gsm": ("Grundschulmagazin", "fach"),
     "kk": ("KreativKlasse", "werken"),
+    "htw": ("HTW Praxis", "werken"),
 }
 ARTEN = {"Grundlagen", "Unterrichtsidee", "Leistung & Beurteilung", "Eltern", "Knobelei", "Magazin"}
 

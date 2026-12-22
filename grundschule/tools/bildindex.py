@@ -178,7 +178,7 @@ def zeitschriften():
     reihen = {}
     for h in hefte:
         reihen.setdefault(h["reihe"], h.get("reihenname") or h["reihe"])
-    ordnung = ["gm", "gd", "gs", "fm", "gsm", "kk"]
+    ordnung = ["gm", "gd", "gs", "fm", "gsm", "kk", "htw"]
     for r, n in reihen.items():
         gruppe(f"z/{r}", n, "zs", ordnung.index(r) if r in ordnung else 9)
     for h in hefte:
