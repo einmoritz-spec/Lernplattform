@@ -1,0 +1,555 @@
+{
+ "thema": "schulgarten/gartengeraete",
+ "titel": "Zinken nach unten! Wir machen den Geräte-Führerschein",
+ "kurz": "Die Kinder benennen Gartengeräte, üben sicheres Tragen und Ablegen und beweisen ihr Können beim Geräte-Führerschein.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Gartengeräte benennen und sachgerecht mit ihnen umgehen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Gartengeräte und Werkzeuge benennen und sachgerecht mit ihnen umgehen"
+   }
+  },
+  "kinderziel": "Heute lernen wir die Gartengeräte kennen und machen einen Führerschein, damit sich niemand verletzt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den echten Geräten",
+     "mass": "richtig",
+     "inhalt": "die Gartengeräte",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "quelle": {
+     "id": "th26-sg-4",
+     "t": "Gartengeräte und Werkzeuge benennen und sachgerecht mit ihnen umgehen"
+    },
+    "diff": {
+     "an": true,
+     "basis": "drei Geräte: Pflanzschaufel, Harke und Gießkanne, mit Bildkarten",
+     "erw": "alle Geräte mit Artikel, dazu Spaten und Grabegabel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Führerschein-Strecke",
+     "mass": "sicher",
+     "inhalt": "ein Gartengerät",
+     "op": "tragen und ablegen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "quelle": {
+     "id": "th26-sg-4",
+     "t": "Regeln des Arbeitsschutzes nennen und einhalten (v. a. rücksichtsvoller Umgang mit Gartengeräten und Werkzeugen)"
+    },
+    "diff": {
+     "an": true,
+     "basis": "drei Geräte nach dem Vormachen, mit Satzhilfe „Spitzen nach unten“",
+     "erw": "auch Spaten oder Grabegabel und dabei ein anderes Kind anleiten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der Harke",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Zinken nie nach oben liegen dürfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Sonst tritt …“",
+     "erw": "mit einem zweiten Beispiel für ein anderes Gerät"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu einer Gartenarbeit",
+     "mass": "passend",
+     "inhalt": "ein Gerät",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zu den Arbeiten gießen, Pflanzen setzen und Erde glatt machen mit Bildern",
+     "erw": "zu eigenen Arbeiten und mit einer Begründung für die Wahl"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt alle sitzen. Legt eine Harke mit den Zinken nach oben quer in den Kreis. Ein Tuch deckt daneben weitere Geräte zu. Wartet.\nFragt: „Was fällt dir auf?“\nZeigt langsam mit dem Fuß, ohne zu treten: „Was passiert, wenn jemand hier drauftritt?“\nDreht die Harke um.\nSagt: „Damit im Garten niemand verletzt wird, machen wir heute den Geräte-Führerschein.“",
+    "kinder": "Betrachten die Harke und vermuten.\nSagen zum Beispiel „Die Zacken sind spitz“ oder „Der Stiel kommt hoch“.\nRaten, was unter dem Tuch liegt, und sind gespannt auf den Führerschein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Harke"
+     },
+     {
+      "typ": "frei",
+      "name": "Tuch mit weiteren Geräten"
+     }
+    ],
+    "kommentar": "Die gefährlich liegende Harke zeigt sofort, wozu es Regeln braucht. Die Kinder benennen die Gefahr selbst, niemand tritt wirklich darauf."
+   },
+   {
+    "phase": "Geräte kennenlernen",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Holt nacheinander die Geräte unter dem Tuch hervor und lässt raten: „Wie heißt das? Was macht man damit?“\nSpricht den Namen mit Artikel vor und legt die Bildkarte dazu: die Pflanzschaufel, der Handrechen, die Harke, die Gießkanne, der Spaten, die Grabegabel.\nMacht jede Arbeit stumm vor: graben, gießen, harken. Fragt: „Welches Gerät brauche ich?“",
+    "kinder": "Raten die Namen und sprechen sie nach.\nOrdnen die Bildkarten den Geräten zu.\nRaten die vorgemachte Arbeit und zeigen auf das passende Gerät.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pflanzschaufel, Handrechen, Harke, kleine Gießkanne, Spaten, Grabegabel"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten mit Gerätenamen"
+     }
+    ],
+    "kommentar": "Name, Bild und echtes Gerät werden verbunden, das hilft auch Kindern, die noch nicht sicher lesen. Kleine Geräte stehen zuerst im Mittelpunkt, weil sie für Anfänger besonders geeignet sind [[lkb 29–31]]."
+   },
+   {
+    "phase": "Tragen und Ablegen",
+    "min": 15,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Geht mit der Klasse nach draußen auf eine freie Fläche.\nMacht vor und spricht mit: „Ich halte die Spitzen nach unten. Ich schaue, wo jemand steht. Ich lege das Gerät mit den Zinken nach unten ab.“\nZeigt, dass der Spaten nicht zum Hebeln da ist, sondern nur wenig Erde nimmt.\nMacht einmal absichtlich etwas falsch und fragt: „Was war nicht sicher?“",
+    "kinder": "Sprechen die Regel nach und machen die Bewegungen mit leeren Händen mit.\nFinden den Fehler, zum Beispiel „Die Harke liegt falsch herum“.\nProben zu zweit mit Handrechen oder Pflanzschaufel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Harke, Handrechen, Pflanzschaufel, Spaten"
+     },
+     {
+      "typ": "frei",
+      "name": "freie Fläche draußen oder Turnhalle"
+     }
+    ],
+    "kommentar": "Die Kinder lernen die Regel durch Sehen, Sprechen und Tun. Der absichtliche Fehler schärft den Blick. Zum Hebeln ist der Spaten nicht gebaut, dabei kann er zerbrechen [[lkb 31]]."
+   },
+   {
+    "phase": "Führerschein-Strecke",
+    "min": 22,
+    "soz": [
+     "ga",
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Teilt die Klasse in zwei Gruppen: Eine Gruppe fährt die Strecke, die andere übt am Tisch mit den Bildkarten. Nach elf Minuten wird getauscht.\nStellt die Strecke mit drei Haltepunkten auf: Name sagen, Gerät tragen, sicher ablegen.\nStempelt auf dem Führerschein ab, wenn es gelingt. Fragt: „Wofür nimmst du das?“\nBricht sofort ab, wenn ein Gerät gefährlich gehalten wird, und lässt wiederholen.",
+    "kinder": "Gehen die Strecke einzeln, nennen den Gerätenamen, tragen es um die Hütchen und legen es richtig ab.\nSagen: „Das brauche ich zum …“.\nDie Wartegruppe ordnet Bildkarten und Gerätenamen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "drei Sätze Geräte, Hütchen, Stempel"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten mit Gerätenamen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Im Wechsel reichen die Geräte und die Lehrkraft behält alle im Blick [[lkb 139]]. Das eigene Tun und das Abstempeln machen das Können sichtbar.",
+    "auftrag": [
+     "10 Minuten je Gruppe",
+     "Geh die Führerschein-Strecke: Name sagen, tragen, ablegen.",
+     "Einzeln, die andere Gruppe übt am Tisch.",
+     "Regel „Spitzen nach unten“, ein Kind aus der Klasse macht vor",
+     "Fertig, wenn alle Geräte abgestempelt sind.",
+     "Die Lehrkraft stempelt.",
+     "Führerschein-Karte"
+    ]
+   },
+   {
+    "phase": "Geräte pflegen",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt, wie man Erde mit der Bürste abstreift und das Gerät an seinen Platz hängt.\nErklärt: „Nasse Handschuhe müssen erst trocknen.“\nSagt: „Jedes Gerät hat einen Platz mit Bild und Wort.“",
+    "kinder": "Bürsten ein Gerät sauber und bringen es zum Platz mit dem passenden Bild.\nRäumen Handschuhe zum Trocknen auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bürsten, Handfeger, Aufhänger mit Wort und Bild, Handschuhe"
+     }
+    ],
+    "kommentar": "Aufräumen gehört zum sicheren Arbeiten. Wort und Bild am Platz helfen, dass Ordnung auch bei großen Gruppen hält [[lkb 32]]."
+   },
+   {
+    "phase": "Übung",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Liest die Aufgaben vor und zeigt die Sterne.\nHilft beim Lesen und erinnert: „Bei der Harke: Zinken nach unten.“",
+    "kinder": "Verbinden Bild und Wort und, wenn sie fertig sind, die Arbeit zum Gerät.\nMalen die Harke sicher liegend.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Übung sichert Namen und Verwendung und hält die Regel als Bild fest. Die Sternaufgaben sind für Kinder, die schon sicher lesen.",
+    "auftrag": [
+     "10 Minuten",
+     "Verbinde die Bilder mit den Wörtern. Male die Harke sicher.",
+     "Allein, dann mit dem Nachbarkind",
+     "Bildkarten, Wortkarten an der Tafel",
+     "Fertig, wenn verbunden und gemalt ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Geräte im Garten“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die Harke wieder mit den Zinken nach oben in den Kreis. Fragt: „Was sagst du jetzt?“\nLässt ein Kind die Harke richtig hinlegen und begründen.\nFragt mit Daumenprobe: „Ich weiß, wie ich ein Gerät sicher trage.“",
+    "kinder": "Erklären: „Die Zinken gehören nach unten, sonst tritt jemand darauf und der Stiel trifft den Kopf.“\nLegen die Harke richtig hin.\nZeigen den Daumen und nennen ein Gerät, das sie jetzt kennen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Harke"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Stunde endet, wo sie begonnen hat. Die Begründung zeigt, ob die Regel verstanden und nicht nur nachgesprochen wurde."
+   }
+  ],
+  "material": "Für die Strecke drei Sätze: Pflanzschaufel, Handrechen, Harke, kleine Gießkanne, Spaten, Grabegabel (kindgerecht)\nHütchen für die Strecke, Stempel, Bürsten und Handfeger, Handschuhe, Aufhänger mit Wort und Bild\nFür die Lehrkraft: Tuch, Bildkarten mit Gerätenamen (groß und klein), Timer\nJe Kind: Blatt „Geräte im Garten“ und Führerschein-Karte",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Regel trägt die Stunde: Spitzen und Zinken zeigen nach unten, beim Tragen und beim Ablegen.\n– Namen und Verwendung werden an echten Geräten gelernt, nicht nur an Bildern.\n\nDifferenzierung\n– Basis: drei Geräte (Pflanzschaufel, Harke, Gießkanne), Bildkarten mit Namen, Satzhilfe „Spitzen nach unten“, auf dem Blatt nur Verbinden (beim Handrechen mit Bildkarte) und Malen.\n– Erweitert: Spaten und Grabegabel dazu, Gerät nach der Arbeit auswählen, einem anderen Kind die Regel zeigen, Sternaufgabe.\n– Sprache: Jedes Gerät mit Artikel und Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Pflege wird auf das Abstreifen der Erde verkürzt, die Sternaufgabe entfällt.\n\nSicherheit\n– Geräte erst nach der Einweisung benutzen, bis dahin liegen sie unter dem Tuch.\n– Bei der Harke im Kreis bleiben alle sitzen, danach wird sie sofort umgedreht.\n– Auf stabile Schuhe und robuste Kleidung achten, keine Flipflops [[lkb 22]].\n– Vorher eine Gefährdungsbeurteilung machen [[lkb 22]] und defekte Geräte aussortieren.\n– Beim Tragen Abstand halten, nicht laufen. Große Geräte wie Mäher bleiben bei eingewiesenen Erwachsenen [[lkb 22]].\n– Erste-Hilfe-Material bereithalten.",
+  "sachanalyse": "Sicher arbeiten\n– Werkzeuge werden so benutzt, befördert und abgelegt, dass sie niemanden verletzen [[lkb 22]]\n– Eine liegen gelassene Harke, auf die jemand tritt, schlägt mit dem Stiel an den Kopf [[lkb 22]]\n– Handgeräte wie Gartenschere, Messer, Hammer und Spaten stehen bei Unfällen in Gartenberufen an der Spitze [[lkb 22]]\n– Stabile Schuhe und robuste Kleidung sind nötig, Flipflops gehören nicht in den Garten [[lkb 22]]\nDie passenden Geräte\n– Für die Auswahl zählen Alter der Kinder, Größe der Pflanzflächen und Art der Arbeit [[lkb 29–31]]\n– Kleingeräte wie Handhacke und Handgrubber eignen sich für Anfänger, größere Beete brauchen später Geräte mit Stiel [[lkb 29–31]]\n– Der Rechen, auch Harke, bereitet das Beet vor und krümelt den Boden fein [[lkb 30]]\n– Die Pflanzschaufel dient zum Pflanzen in gut gelockertem Boden [[lkb 30]]\n– Grundschulkinder brauchen wegen des Gewichts kleine Gießkannen mit etwa 2,5 bis 5 Litern [[lkb 31]]\nBenutzen und pflegen\n– Der Gebrauch der Geräte wird mit den Kindern erarbeitet und geübt [[lkb 31]]\n– Beim Hebeln sind schon viele Spaten zerbrochen, darum wird nur wenig Erde bewegt [[lkb 31]]\n– Geräte werden nach Gebrauch gründlich gereinigt, Aufhänger mit Wort und Bild halten die Ordnung [[lkb 32]]",
+  "lernvoraussetzungen": "Die Kinder kennen einzelne Geräte aus dem Alltag, etwa die Gießkanne oder die Schaufel aus dem Sandkasten. Die Namen der Gartengeräte und das sichere Arbeiten damit sind für viele neu. Kurze Aufträge werden vorgelesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einem Vormachen folgen und die Bewegung nachmachen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Bilder und Wörter zuordnen, auch mit Vorlesehilfe",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Abstand halten und auf andere achten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen Grund mit „weil“ oder „sonst“ nennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Gerät darf man einfach irgendwo ablegen."
+    },
+    {
+     "t": "Die Harke liegt mit den Zinken nach oben, wer darauf tritt, bekommt den Stiel an den Kopf.",
+     "b": [
+      "lkb",
+      "22"
+     ]
+    },
+    {
+     "t": "Mit dem Spaten kann man kräftig hebeln.",
+     "b": [
+      "lkb",
+      "31"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Geräte für die Basis, Spaten und Grabegabel für die Schnellen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe „Wofür braucht man das?“ nur für Kinder, die schon lesen",
+     "art": "diff"
+    },
+    {
+     "t": "Gerätenamen mit Artikel und Bild aufhängen und gemeinsam sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zwei Gruppen im Wechsel und eine zweite erwachsene Aufsicht, wenn möglich",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den echten Geräten richtig die Gartengeräte benennen.",
+   "Die Schülerinnen und Schüler können auf der Führerschein-Strecke sicher ein Gartengerät tragen und ablegen.",
+   "Die Schülerinnen und Schüler können am Beispiel der Harke mit eigenen Worten begründen, warum die Zinken nie nach oben liegen dürfen.",
+   "Die Schülerinnen und Schüler können zu einer Gartenarbeit passend ein Gerät auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Geräte im Garten",
+   "s": {
+    "titel": "Geräte im Garten",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "bildwort",
+     "anw": "Verbinde das Bild mit dem Wort.",
+     "sym": [
+      "verbinden"
+     ],
+     "satz": "gartengeraete",
+     "modus": "verbinden",
+     "n": 4,
+     "items": [
+      "pflanzschaufel",
+      "handrechen",
+      "harke",
+      "giesskanne"
+     ],
+     "gr": 22
+    },
+    {
+     "typ": "bildwort",
+     "anw": "Wofür braucht man das? Verbinde.",
+     "sym": [
+      "verbinden"
+     ],
+     "satz": "gartengeraete",
+     "modus": "wofuer",
+     "n": 3,
+     "items": [
+      "harke",
+      "giesskanne",
+      "pflanzschaufel"
+     ],
+     "gr": 18,
+     "niveau": 3,
+     "name": false
+    },
+    {
+     "typ": "tabelle",
+     "anw": "Male: So liegt die Harke sicher.",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 32
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Geräte-Führerschein",
+   "s": {
+    "titel": "Mein Geräte-Führerschein",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Meine Regel",
+     "text": "Spitzen und Zinken zeigen **nach unten**.",
+     "stil": "merk"
+    },
+    {
+     "typ": "tabelle",
+     "anw": "Hier kommt dein Stempel hin.",
+     "zellen": [
+      [
+       "Gerät",
+       "Name",
+       "tragen",
+       "ablegen"
+      ],
+      [
+       "Pflanzschaufel",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Handrechen",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Harke",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Gießkanne",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Spaten ★★",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Grabegabel ★★",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 16,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum dürfen die Zinken nicht nach oben liegen?",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Jemand tritt darauf und bekommt den Stiel an den Kopf."
+    }
+   ]
+  }
+ ]
+}

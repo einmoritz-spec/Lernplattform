@@ -1,0 +1,614 @@
+{
+ "thema": "werken/planen-orientierungshilfen",
+ "titel": "Erst der Plan, dann der Klebestift: Unser Namensaufsteller",
+ "kurz": "Die Kinder lesen Skizze und Stückliste, ordnen Schrittkarten zu einem Arbeitsablaufplan und bauen danach ihren Namensaufsteller mit Selbstkontrolle.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen Arbeitsplan zunächst mit Hilfe, dann zunehmend selbstständig ordnen",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "einen Arbeitsplan zunächst mit Hilfe, dann zunehmend selbstständig ordnen:"
+   }
+  },
+  "kinderziel": "Heute plane ich zuerst und baue dann meinen Namensaufsteller Schritt für Schritt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der technischen Skizze und der Stückliste",
+     "mass": "richtig",
+     "inhalt": "die Teile und Maße des Namensaufstellers",
+     "op": "ablesen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit farbig umrandeten Maßen und dem Original zum Vergleichen",
+     "erw": "mit der Berechnung eines längeren Streifens für 10 cm breite Seiten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Schrittkarten",
+     "mass": "sachlogisch",
+     "inhalt": "die Arbeitsschritte mit den passenden Arbeitsmitteln",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten, die in zwei Stapel (vor und nach dem Schneiden) vorsortiert sind",
+     "erw": "mit einer Begründung, welche Schritte sich tauschen lassen"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "einen Arbeitsplan zunächst mit Hilfe, dann zunehmend selbstständig ordnen:"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem eigenen Arbeitsablaufplan",
+     "mass": "Schritt für Schritt",
+     "inhalt": "einen Namensaufsteller",
+     "op": "fertigen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Original in Reichweite, der Schablone mit Kerben und Abhaken nach jedem Schritt",
+     "erw": "mit selbstständigem Prüfen nach jedem Schritt und einem verzierten Namensschild"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "Orientierungshilfen (Original, Methodische Reihe – auch digital, Piktogramme, technische Skizze) bei der Arbeitsausführung nutzen."
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel des Anrisses",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Reihenfolge im Arbeitsplan wichtig ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Wenn ich zuerst …, dann …“",
+     "erw": "mit dem Vergleich zweier Reihenfolgen und ihrer Folgen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Stellt zwei Namensaufsteller in die Mitte: einen sauber gefertigten und einen, der schief steht (Lasche vor dem Falzen geklebt).\nWartet und fragt: „Was fällt euch auf? Was könnte beim zweiten schiefgegangen sein?“\nSammelt die Vermutungen und lenkt auf die Frage: „Was braucht man, damit es beim nächsten Mal klappt?“\nNennt das Ziel: „Heute plant ihr zuerst und baut dann euren eigenen Namensaufsteller.“",
+    "kinder": "Vergleichen die beiden Aufsteller und beschreiben, zum Beispiel „Der eine wackelt“ oder „Die Ecken passen nicht“.\nVermuten: „Da wurde die Reihenfolge vertauscht“ oder „Nicht genau gemessen“.\nNennen Hilfen: „Eine Anleitung“, „Ein Muster“, „Ein Plan“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Namensaufsteller (einer sauber, einer schief)"
+     }
+    ],
+    "kommentar": "Der schiefe Aufsteller macht erlebbar, warum ein Plan nötig ist. Die Kinder begründen den Zweck der Planungsunterlagen selbst, statt ihn erklärt zu bekommen."
+   },
+   {
+    "phase": "Erkundung der Unterlagen",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt die Planungsunterlagen aus und zeigt daneben das Original.\nFragt: „Was zeigt dir die Skizze? Was steht in der Stückliste?“ Erklärt die gestrichelte Linie als Falzlinie.\nLegt die Skizze und das Original nebeneinander und lässt eine Seite mit dem Stahlmaßstab nachmessen (9 cm).\nAchtet darauf, dass Kinder mm und cm nicht verwechseln.",
+    "kinder": "Lesen Skizze und Stückliste und lösen die Aufgaben mit den Sternen nach Wahl.\nZeigen am Original: „Hier sind die 90 mm, das sind 9 cm.“\nVergleichen ihre Antworten mit dem Nachbarkind und sagen: „Die Stückliste nennt die Teile.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Originalaufsteller, Stahlmaßstab"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/planen-orientierungshilfen?abschnitt=bilder",
+      "name": "Methodische Reihe und technische Skizze aus der App"
+     }
+    ],
+    "kommentar": "Skizze, Stückliste und Original sind drei Orientierungshilfen mit verschiedenen Aufgaben. Das Nachmessen am Original verbindet die Zahl auf dem Papier mit der Länge in der Hand.",
+    "auftrag": [
+     "10 Minuten",
+     "Lest Skizze und Stückliste und löst die Aufgaben.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Original in der Mitte, Lineal mit mm",
+     "Fertig, wenn mindestens Aufgabe 1 und 2 gelöst sind.",
+     "Vergleicht zu zweit.",
+     "Blatt „Planungsunterlagen“"
+    ]
+   },
+   {
+    "phase": "Planungsphase",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt je Paar die Schrittkarten aus und sagt: „Was macht ihr zuerst? Legt die Karten so hin, dass am Ende ein Aufsteller steht.“\nBespricht danach eine Reihe an der Tafel und fragt: „Darf man erst schneiden und dann prüfen?“\nLässt die Kinder den Ablaufplan ausfüllen und zu jedem Schritt das Arbeitsmittel eintragen.\nKontrolliert vor dem Start jeden Plan kurz und gibt erst dann das Material aus.",
+    "kinder": "Schneiden die Karten aus, legen sie und begründen: „Erst anreißen, dann ausschneiden, sonst sieht man die Linie nicht mehr.“\nÜbertragen die Reihenfolge in den Arbeitsablaufplan und schreiben Arbeitsmittel dazu.\nSchnelle Paare überlegen, welche Schritte man tauschen darf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Scheren für die Schrittkarten"
+     }
+    ],
+    "kommentar": "Das Legen mit Karten erlaubt Umstellen ohne Radieren. Erst wenn die Reihe liegt, wird geschrieben. Vertauschte Schritte sind hier ein häufiger Fehler, den die Kinder vor dem Bauen noch beheben können.",
+    "auftrag": [
+     "15 Minuten",
+     "Ordnet die Schrittkarten und schreibt euren Arbeitsablaufplan.",
+     "Zu zweit mit einem gemeinsamen Kartensatz",
+     "Original, Stückliste, Wörter zu den Arbeitsmitteln",
+     "Fertig, wenn acht Schritte mit Arbeitsmitteln im Plan stehen.",
+     "Die Lehrkraft schaut auf den Plan, bevor ihr Material holt.",
+     "Schrittkarten und Arbeitsablaufplan"
+    ]
+   },
+   {
+    "phase": "Fertigung",
+    "min": 32,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jedem Kind Fotokarton, Schablone, Falzbein, Schere und Klebestift.\nImpuls: „Lies den nächsten Schritt in deinem Plan, führe ihn aus und hake ihn ab.“\nGeht herum und fragt: „Bei welchem Schritt bist du? Was brauchst du als Nächstes?“\nHilft beim Falzen am Lineal, ohne das Werkstück zu übernehmen.",
+    "kinder": "Richten den Platz ein und legen nur die Arbeitsmittel bereit, die im Plan stehen.\nReißen mit der Schablone an, prüfen den Anriss, schneiden aus, falzen, kleben den Namen auf und schließen die Lasche.\nHaken nach jedem Schritt ab und helfen dem Nachbarkind mit Worten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Fotokarton, Schablonen 290 × 100 mm mit Kerben bei 90, 180 und 270 mm, Falzbein, Schere, Klebestift, Namensschilder"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Der eigene Plan führt durch die Arbeit und wird zur Selbstkontrolle. So fragen die Kinder seltener die Lehrkraft, weil sie nachsehen können.",
+    "auftrag": [
+     "30 Minuten",
+     "Baut den Aufsteller nach eurem Plan und hakt jeden Schritt ab.",
+     "Jedes Kind baut selbst, das Nachbarkind hilft mit Worten.",
+     "Original, Skizze, Plan, Schablone mit Kerben",
+     "Fertig, wenn alle acht Schritte abgehakt sind.",
+     "Standprobe: Der Aufsteller steht allein.",
+     "Namensaufsteller nach Plan"
+    ]
+   },
+   {
+    "phase": "Prüfen und Präsentieren",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt jeden Aufsteller neben den Plan auf den Tisch stellen.\nImpuls: „Steht er? Sind die Seiten gleich breit? Hat der Plan dabei geholfen?“\nBittet zwei Kinder, einen Schritt zu nennen, bei dem sie nachgesehen haben.",
+    "kinder": "Stellen die Aufsteller auf und prüfen beim Nachbarkind, ob er steht.\nSagen zum Beispiel: „Ich habe beim Falzen in die Skizze geschaut“ oder „Ich habe einen Schritt vergessen und im Plan gefunden“.\nRäumen den Platz auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fertige Aufsteller und Pläne"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die Werkstücke werden nach festen Merkmalen angesehen. Die Frage nach dem Plan lenkt den Blick von „schön“ auf den Arbeitsweg."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt noch einmal den schiefen Aufsteller und fragt: „Welchen Rat gebt ihr dem Kind?“\nMalt eine Zielscheibe an die Tafel: „Wie gut hat euch euer Plan geholfen?“\nGibt Ausblick: „Beim nächsten Mal schreibt ihr zu eurem Werkstück selbst eine Stückliste.“",
+    "kinder": "Antworten mit dem Satzmuster „Wenn ich zuerst …, dann …“.\nKleben ihren Punkt auf die Zielscheibe und füllen die Sterne auf dem Plan aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "schiefer Aufsteller, Zielscheibe an der Tafel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Der Rat an ein anderes Kind zeigt, ob die Einsicht in die Reihenfolge angekommen ist. Die Zielscheibe liefert der Lehrkraft eine schnelle Einschätzung für die nächste Planung."
+   }
+  ],
+  "material": "Für jedes Kind: ein Streifen Fotokarton (mindestens A4), ein Namensschild (80 × 30 mm), Schere, Falzbein, Klebestift, Lineal, Bleistift, Planungsunterlagen, Schrittkarten (je Paar), Arbeitsablaufplan\nJe Tischgruppe: ein Original, Schablonen 290 × 100 mm mit Kerben bei 90, 180 und 270 mm, Stahlmaßstab\nFür die Lehrkraft: zwei Aufsteller für den Einstieg (sauber und schief), große Schrittkarten für die Tafel, Zielscheibe\nVorher bauen: Den Aufsteller selbst nach dem Plan herstellen und das Material prüfen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht der Arbeitsablaufplan als Hilfe: erst ordnen, dann bauen und abhaken. Messen und Anreißen mit dem Stahlmaßstab ist Thema einer eigenen Stunde, darum wird mit der Schablone angerissen.\n– Die Lösung der Schrittfolge steht auf dem Lösungsblatt zum Arbeitsablaufplan. Namen aufkleben und Lasche kleben darf ein Kind mit Begründung tauschen.\n\nDifferenzierung\n– Basis: Karten in zwei Stapel vorsortiert, Original in Reichweite, Schablone mit Kerben, Nachbarkind liest vor.\n– Erweitert: längeren Streifen berechnen, tauschbare Schritte begründen, eigene Stückliste für ein zweites Stück.\n– Sprache: die Wörter Stückliste, Arbeitsschritt, anreißen und falzen mit Gegenstand zeigen.\n\nSicherheit\n– Die Schere liegt beim Falzen und Kleben geschlossen auf dem Tisch und wird mit dem Griff voran weitergegeben.\n– Das Falzbein liegt flach, wenn es nicht gebraucht wird.\n\nWenn die Zeit knapp wird\n– Die Namensschilder vorbereitet ausgeben und den Galeriegang durch eine Runde in der Tischgruppe ersetzen.",
+  "sachanalyse": "Planen beim Fertigen\n– Zur Fertigung gehören Planungsunterlagen wie Skizzen, Zeichnungen und Stücklisten sowie ein technologischer Ablaufplan, nach dem sorgfältig gearbeitet wird [[swk 37]]\n– Bei der Fertigung steht das präzise Herstellen oder Zusammenfügen bestimmter Teile mit Hilfe einer detaillierten Anleitung im Vordergrund [[swk 5]]\n– In Klasse 3 werden Stücklisten und Skizzen gelesen, Werkstoffe und Werkzeuge ausgewählt und ein Arbeitsablaufplan erstellt [[swk 20]]\nStückliste und Ablaufplan\n– Die Stückliste nennt Anzahl, Material, Benennung und Maße der Teile, der Ablaufplan die Arbeitsschritte mit den Arbeitsmitteln [[swk 22]]\n– Werden Schritte vertauscht, etwa Lackieren vor dem Leimen, zeigt der Arbeitsablaufplan die richtige Reihenfolge [[swk 22]]\n– Vor dem Fertigen stehen Material prüfen, messen und anreißen [[swk 22]]\nOrientierungshilfen\n– In der Schuleingangsphase nutzen die Kinder Original, Methodische Reihe (auch digital), Piktogramme und technische Skizze bei der Arbeitsausführung [[lpwe26 11]]\n– In Klassenstufe 4 nutzen sie Skizzen, Stücklisten, Ablaufpläne und Methodische Reihen zur Information und Selbstkontrolle [[lpwe26 14]]\n– Der Arbeitsplan wird zunächst mit Hilfe, dann zunehmend selbstständig geordnet, auch mit Bildsymbolen [[lpwe26 11]]",
+  "lernvoraussetzungen": "Die Kinder haben schon nach Anleitung gebastelt, mit Schere und Klebestift gearbeitet und Längen in cm und mm gelesen. Stückliste und Arbeitsablaufplan sind für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längenangaben in mm und cm lesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Bildfolge der Reihe nach legen und erklären",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Schere, Falzbein und Klebestift sicher benutzen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind eine Reihenfolge absprechen und begründen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Man kann sofort anfangen zu bauen, der Plan hilft nur, wenn man nicht weiterweiß.",
+     "b": [
+      "swk",
+      "22"
+     ]
+    },
+    {
+     "t": "Stückliste und Arbeitsplan sind dasselbe.",
+     "b": [
+      "swk",
+      "22"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "vorsortierte Karten und Original für Kinder bereitstellen, die mehr Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzaufgabe zum längeren Streifen für schnelle Kinder anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Bild an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material erst nach der Kontrolle des Plans austeilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können anhand der technischen Skizze und der Stückliste richtig die Teile und Maße des Namensaufstellers ablesen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Schrittkarten sachlogisch die Arbeitsschritte mit den passenden Arbeitsmitteln ordnen.",
+   "Die Schülerinnen und Schüler können nach dem eigenen Arbeitsablaufplan Schritt für Schritt einen Namensaufsteller fertigen.",
+   "Die Schülerinnen und Schüler können am Beispiel des Anrisses mit eigenen Worten begründen, warum die Reihenfolge im Arbeitsplan wichtig ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Planungsunterlagen: Namensaufsteller",
+   "s": {
+    "titel": "Mein Namensaufsteller: die Planungsunterlagen",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20460%20170%22%20width%3D%22460%22%20height%3D%22170%22%3E%3Cpolygon%20points%3D%2260%2C150%20130%2C30%20200%2C150%22%20fill%3D%22%23f4d999%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpolygon%20points%3D%22130%2C30%20330%2C30%20400%2C150%20200%2C150%22%20fill%3D%22%23fff7dd%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%22200%22%20y1%3D%22150%22%20x2%3D%22130%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Crect%20x%3D%22218%22%20y%3D%2272%22%20width%3D%22148%22%20height%3D%2238%22%20rx%3D%224%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22%20%2F%3E%3Ctext%20x%3D%22292%22%20y%3D%2298%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2226%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EMia%3C%2Ftext%3E%3Cline%20x1%3D%2240%22%20y1%3D%22152%22%20x2%3D%22420%22%20y2%3D%22152%22%20stroke%3D%22%239aa3b2%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20%2F%3E%3C%2Fsvg%3E",
+     "ratio": 0.3696,
+     "breite": 40,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20610%20320%22%20width%3D%22610%22%20height%3D%22320%22%3E%3Crect%20x%3D%2240%22%20y%3D%2270%22%20width%3D%22493.0%22%20height%3D%22170.0%22%20rx%3D%220%22%20fill%3D%22%23fff7dd%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20%2F%3E%3Crect%20x%3D%22499.0%22%20y%3D%2270%22%20width%3D%2234.0%22%20height%3D%22170.0%22%20rx%3D%220%22%20fill%3D%22%23f4d999%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20%2F%3E%3Cline%20x1%3D%22193.0%22%20y1%3D%2270%22%20x2%3D%22193.0%22%20y2%3D%22240.0%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-dasharray%3D%2210%206%22%2F%3E%3Cline%20x1%3D%22346.0%22%20y1%3D%2270%22%20x2%3D%22346.0%22%20y2%3D%22240.0%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-dasharray%3D%2210%206%22%2F%3E%3Cline%20x1%3D%22499.0%22%20y1%3D%2270%22%20x2%3D%22499.0%22%20y2%3D%22240.0%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-dasharray%3D%2210%206%22%2F%3E%3Cline%20x1%3D%2240.0%22%20y1%3D%2252%22%20x2%3D%22193.0%22%20y2%3D%2252%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2240.0%22%20y1%3D%2242%22%20x2%3D%2240.0%22%20y2%3D%2266%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22193.0%22%20y1%3D%2242%22%20x2%3D%22193.0%22%20y2%3D%2266%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22116.5%22%20y%3D%2245%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231b4fb3%22%3E90%3C%2Ftext%3E%3Cline%20x1%3D%22193.0%22%20y1%3D%2252%22%20x2%3D%22346.0%22%20y2%3D%2252%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22193.0%22%20y1%3D%2242%22%20x2%3D%22193.0%22%20y2%3D%2266%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22346.0%22%20y1%3D%2242%22%20x2%3D%22346.0%22%20y2%3D%2266%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22269.5%22%20y%3D%2245%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231b4fb3%22%3E90%3C%2Ftext%3E%3Cline%20x1%3D%22346.0%22%20y1%3D%2252%22%20x2%3D%22499.0%22%20y2%3D%2252%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22346.0%22%20y1%3D%2242%22%20x2%3D%22346.0%22%20y2%3D%2266%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22499.0%22%20y1%3D%2242%22%20x2%3D%22499.0%22%20y2%3D%2266%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22422.5%22%20y%3D%2245%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231b4fb3%22%3E90%3C%2Ftext%3E%3Cline%20x1%3D%22499.0%22%20y1%3D%2252%22%20x2%3D%22533.0%22%20y2%3D%2252%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22499.0%22%20y1%3D%2242%22%20x2%3D%22499.0%22%20y2%3D%2266%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22533.0%22%20y1%3D%2242%22%20x2%3D%22533.0%22%20y2%3D%2266%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22516.0%22%20y%3D%2245%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231b4fb3%22%3E20%3C%2Ftext%3E%3Cline%20x1%3D%2240%22%20y1%3D%22260.0%22%20x2%3D%22533.0%22%20y2%3D%22260.0%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2240%22%20y1%3D%22246.0%22%20x2%3D%2240%22%20y2%3D%22270.0%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22533.0%22%20y1%3D%22246.0%22%20x2%3D%22533.0%22%20y2%3D%22270.0%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22286.5%22%20y%3D%22282.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231b4fb3%22%3E290%3C%2Ftext%3E%3Cline%20x1%3D%22551.0%22%20y1%3D%2270%22%20x2%3D%22551.0%22%20y2%3D%22240.0%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22537.0%22%20y1%3D%2270%22%20x2%3D%22559.0%22%20y2%3D%2270%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22537.0%22%20y1%3D%22240.0%22%20x2%3D%22559.0%22%20y2%3D%22240.0%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22579.0%22%20y%3D%22161.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231b4fb3%22%3E100%3C%2Ftext%3E%3Ctext%20x%3D%22116.5%22%20y%3D%22155.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%3ESeite%201%3C%2Ftext%3E%3Ctext%20x%3D%22269.5%22%20y%3D%22155.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%3ESeite%202%3C%2Ftext%3E%3Ctext%20x%3D%22422.5%22%20y%3D%22155.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%3ESeite%203%3C%2Ftext%3E%3Cg%20transform%3D%22rotate%28-90%20516.0%20155.0%29%22%3E%3Ctext%20x%3D%22516.0%22%20y%3D%22160.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%231e2633%22%3EKleben%3C%2Ftext%3E%3C%2Fg%3E%3Ctext%20x%3D%22286.5%22%20y%3D%22310.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%3EMa%C3%9Fe%20in%20mm.%20Gestrichelt%3A%20falzen.%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "ratio": 0.5246,
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Nr.",
+       "Anzahl",
+       "Material",
+       "Benennung",
+       "Maße in mm"
+      ],
+      [
+       "1",
+       "1",
+       "Fotokarton",
+       "Streifen",
+       "290 × 100"
+      ],
+      [
+       "2",
+       "1",
+       "Papier",
+       "Namensschild",
+       "80 × 30"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 9
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Teile brauchst du laut Stückliste?",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "2 Teile: den Streifen und das Namensschild."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie breit wird jede Seite des Dreiecks?",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "90 mm, das sind 9 cm."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Jede Seite soll 10 cm breit sein. Wie lang muss der Streifen dann sein?",
+     "niveau": 3,
+     "z": 1,
+     "loesung": "3 · 100 mm + 20 mm = 320 mm"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Schrittkarten zum Ausschneiden",
+   "s": {
+    "titel": "Schrittkarten: In welcher Reihenfolge?",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "So geht es",
+     "text": "Schneidet die Karten aus. Legt sie in der richtigen Reihenfolge auf den Tisch. Erst danach schreibt ihr den Plan.",
+     "stil": "tipp"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20450%22%20width%3D%22600%22%20height%3D%22450%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%22298%22%20height%3D%22110%22%20rx%3D%220%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%236b7280%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%227%205%22%2F%3E%3Cg%20transform%3D%22translate%2818%2028%29%22%3E%3Cpolygon%20points%3D%220%2C50%2048%2C20%2096%2C50%22%20fill%3D%22%23f4d999%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%3Crect%20x%3D%2236%22%20y%3D%220%22%20width%3D%2226%22%20height%3D%2222%22%20rx%3D%226%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Cline%20x1%3D%2248%22%20y1%3D%2222%22%20x2%3D%2248%22%20y2%3D%2222%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M70%208q14%204%2014%2016%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cpolygon%20points%3D%2278%2C20%2090%2C20%2084%2C32%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22135%22%20y%3D%2263%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ELinien%20falzen%3C%2Ftext%3E%3Crect%20x%3D%22301%22%20y%3D%221%22%20width%3D%22298%22%20height%3D%22110%22%20rx%3D%220%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%236b7280%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%227%205%22%2F%3E%3Cg%20transform%3D%22translate%28318%2028%29%22%3E%3Crect%20x%3D%220%22%20y%3D%2230%22%20width%3D%2290%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23dbe2ee%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Cline%20x1%3D%228%22%20y1%3D%2230%22%20x2%3D%228%22%20y2%3D%2238%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2218%22%20y1%3D%2230%22%20x2%3D%2218%22%20y2%3D%2238%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2228%22%20y1%3D%2230%22%20x2%3D%2228%22%20y2%3D%2238%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2238%22%20y1%3D%2230%22%20x2%3D%2238%22%20y2%3D%2238%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2248%22%20y1%3D%2230%22%20x2%3D%2248%22%20y2%3D%2238%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2258%22%20y1%3D%2230%22%20x2%3D%2258%22%20y2%3D%2238%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2268%22%20y1%3D%2230%22%20x2%3D%2268%22%20y2%3D%2238%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2278%22%20y1%3D%2230%22%20x2%3D%2278%22%20y2%3D%2238%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2288%22%20y1%3D%2230%22%20x2%3D%2288%22%20y2%3D%2238%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2270%22%20cy%3D%2218%22%20r%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%224%22%2F%3E%3Cline%20x1%3D%2278%22%20y1%3D%2227%22%20x2%3D%2290%22%20y2%3D%2240%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22435%22%20y%3D%2263%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EMaterial%20pr%C3%BCfen%3C%2Ftext%3E%3Crect%20x%3D%221%22%20y%3D%22113%22%20width%3D%22298%22%20height%3D%22110%22%20rx%3D%220%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%236b7280%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%227%205%22%2F%3E%3Cg%20transform%3D%22translate%2818%20140%29%22%3E%3Crect%20x%3D%2234%22%20y%3D%2216%22%20width%3D%2228%22%20height%3D%2240%22%20rx%3D%225%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Crect%20x%3D%2238%22%20y%3D%226%22%20width%3D%2220%22%20height%3D%2212%22%20rx%3D%223%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Crect%20x%3D%2242%22%20y%3D%220%22%20width%3D%2212%22%20height%3D%228%22%20rx%3D%222%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%229%22%20fill%3D%22%23fff%22%3EKleber%3C%2Ftext%3E%3C%2Fg%3E%3Ctext%20x%3D%22135%22%20y%3D%22175%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ELasche%20kleben%3C%2Ftext%3E%3Crect%20x%3D%22301%22%20y%3D%22113%22%20width%3D%22298%22%20height%3D%22110%22%20rx%3D%220%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%236b7280%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%227%205%22%2F%3E%3Cg%20transform%3D%22translate%28318%20140%29%22%3E%3Crect%20x%3D%220%22%20y%3D%2222%22%20width%3D%2280%22%20height%3D%2234%22%20rx%3D%220%22%20fill%3D%22%23f4d999%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%2222%22%20x2%3D%2230%22%20y2%3D%2256%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2256%22%20y1%3D%2222%22%20x2%3D%2256%22%20y2%3D%2256%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M66%208l9%2010%2018-20%22%20fill%3D%22none%22%20stroke%3D%22%2322a35a%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22435%22%20y%3D%22175%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EAnriss%20pr%C3%BCfen%3C%2Ftext%3E%3Crect%20x%3D%221%22%20y%3D%22225%22%20width%3D%22298%22%20height%3D%22110%22%20rx%3D%220%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%236b7280%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%227%205%22%2F%3E%3Cg%20transform%3D%22translate%2818%20252%29%22%3E%3Cpolygon%20points%3D%2220%2C48%2048%2C4%2076%2C48%22%20fill%3D%22%23f4d999%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%2250%22%20x2%3D%2296%22%20y2%3D%2250%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M80%2012l6%208%2012-16%22%20fill%3D%22none%22%20stroke%3D%22%2322a35a%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22135%22%20y%3D%22287%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EStandprobe%3C%2Ftext%3E%3Crect%20x%3D%22301%22%20y%3D%22225%22%20width%3D%22298%22%20height%3D%22110%22%20rx%3D%220%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%236b7280%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%227%205%22%2F%3E%3Cg%20transform%3D%22translate%28318%20252%29%22%3E%3Crect%20x%3D%220%22%20y%3D%2222%22%20width%3D%2280%22%20height%3D%2234%22%20rx%3D%220%22%20fill%3D%22%23f4d999%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Crect%20x%3D%228%22%20y%3D%2229%22%20width%3D%2256%22%20height%3D%2220%22%20rx%3D%220%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cpolygon%20points%3D%2262%2C30%2090%2C2%2098%2C10%2070%2C38%22%20fill%3D%22%23f2b824%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpolygon%20points%3D%2262%2C30%2070%2C38%2056%2C44%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22435%22%20y%3D%22274%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Emit%20Schablone%3C%2Ftext%3E%3Ctext%20x%3D%22435%22%20y%3D%22300%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eanrei%C3%9Fen%3C%2Ftext%3E%3Crect%20x%3D%221%22%20y%3D%22337%22%20width%3D%22298%22%20height%3D%22110%22%20rx%3D%220%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%236b7280%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%227%205%22%2F%3E%3Cg%20transform%3D%22translate%2818%20364%29%22%3E%3Crect%20x%3D%220%22%20y%3D%228%22%20width%3D%2296%22%20height%3D%2242%22%20rx%3D%224%22%20fill%3D%22%23fff7dd%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2218%22%20width%3D%2268%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22%20%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2235%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EMia%3C%2Ftext%3E%3C%2Fg%3E%3Ctext%20x%3D%22135%22%20y%3D%22386%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ENamen%3C%2Ftext%3E%3Ctext%20x%3D%22135%22%20y%3D%22412%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eaufkleben%3C%2Ftext%3E%3Crect%20x%3D%22301%22%20y%3D%22337%22%20width%3D%22298%22%20height%3D%22110%22%20rx%3D%220%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%236b7280%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%227%205%22%2F%3E%3Cg%20transform%3D%22translate%28318%20364%29%22%3E%3Cline%20x1%3D%220%22%20y1%3D%2244%22%20x2%3D%2296%22%20y2%3D%2244%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-dasharray%3D%226%205%22%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%228%22%20x2%3D%2280%22%20y2%3D%2244%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2230%22%20y1%3D%2244%22%20x2%3D%2280%22%20y2%3D%228%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%228%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2246%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22435%22%20y%3D%22399%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eausschneiden%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "ratio": 0.75,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Mein Arbeitsablaufplan",
+   "s": {
+    "titel": "Mein Arbeitsablaufplan",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Arbeitsmittel",
+     "text": "Stahlmaßstab, Schablone, Bleistift, Schere, Falzbein, Lineal, Klebestift, Tisch",
+     "stil": "info"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Nr.",
+       "Arbeitsschritt",
+       "Arbeitsmittel",
+       "erledigt"
+      ],
+      [
+       "1",
+       "[Material prüfen]",
+       "[Stahlmaßstab]",
+       ""
+      ],
+      [
+       "2",
+       "[anreißen]",
+       "[Schablone, Bleistift]",
+       ""
+      ],
+      [
+       "3",
+       "[Anriss prüfen]",
+       "[Schablone]",
+       ""
+      ],
+      [
+       "4",
+       "[ausschneiden]",
+       "[Schere]",
+       ""
+      ],
+      [
+       "5",
+       "[falzen]",
+       "[Falzbein, Lineal]",
+       ""
+      ],
+      [
+       "6",
+       "[Namen aufkleben]",
+       "[Klebestift]",
+       ""
+      ],
+      [
+       "7",
+       "[Lasche kleben]",
+       "[Klebestift]",
+       ""
+      ],
+      [
+       "8",
+       "[Standprobe]",
+       "[Tisch]",
+       ""
+      ]
+     ],
+     "zl": 9,
+     "sp": 4,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 13
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum prüfst du den Anriss, bevor du schneidest?",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Ein falscher Strich kann noch weggemacht werden. Nach dem Schnitt geht das nicht mehr."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche zwei Schritte könnte man tauschen? Begründe.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: Namen aufkleben und Lasche kleben. Flach klebt das Schild aber leichter."
+    },
+    {
+     "typ": "selbst",
+     "text": "So gut hat mir mein Plan geholfen:",
+     "art": "sterne"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "thema": "schulgarten/gartenjahr-klima",
+ "titel": "Ist jetzt wirklich Frühling? Die Pflanzen verraten es",
+ "kurz": "Die Kinder ordnen Naturzeichen und Gartenarbeiten den Jahreszeiten zu und lernen, im Garten an Pflanzen abzulesen, wie weit das Jahr ist.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Jahreszeitliche Veränderungen im Garten an Pflanzen ablesen und dokumentieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "Naturvorgänge im Schulgarten beobachten und jahreszeitliche Veränderungen erkennen, benennen und dokumentieren (Gartentagebuch)"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie der Garten uns sagt, welche Jahreszeit ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum Kalenderblatt mit Schnee",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Vermutung zum Frühlingsbeginn im Garten",
+     "op": "äußern"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich denke, es ist noch nicht Frühling, weil …“",
+     "erw": "mit einem Beispiel, woran man den Frühling draußen merkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Zeichenkarten",
+     "mass": "richtig",
+     "inhalt": "Naturzeichen den vier Jahreszeiten",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Karten, je eine pro Jahreszeit, und den Jahreszeitenfarben",
+     "erw": "mit allen acht Karten in der richtigen Reihenfolge im Jahr"
+    },
+    "quelle": {
+     "id": "th26-sg-8",
+     "t": "Naturvorgänge im Schulgarten beobachten und jahreszeitliche Veränderungen erkennen, benennen und dokumentieren (Gartentagebuch)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Arbeitskarten",
+     "mass": "passend",
+     "inhalt": "zu jeder Jahreszeit eine Gartenarbeit",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Arbeitskarten zum Anlegen",
+     "erw": "mit einer Begründung, warum die Arbeit zu dieser Zeit passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der Haselblüte",
+     "mass": "in ein bis zwei Sätzen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Gärtnerin auf die Pflanzen schaut und nicht nur in den Kalender"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Im Garten sehe ich …, dann weiß ich …“",
+     "erw": "mit der Erklärung, warum die Natur in jedem Jahr und an jedem Ort anders beginnen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein Kalenderblatt „März, 20. Frühlingsanfang“ und ein Foto oder Bild von einem verschneiten Garten in die Mitte.\nWartet, dann fragt: „Ist jetzt Frühling?“\nSchreibt die Forscherfrage an: Woran merkt der Garten, welche Jahreszeit ist?",
+    "kinder": "Vergleichen Kalender und Bild und sagen, was nicht zusammenpasst.\nVermuten, zum Beispiel „Nein, es liegt noch Schnee“ oder „Ja, der Kalender sagt es“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kalenderblatt März mit „Frühlingsanfang“"
+     },
+     {
+      "typ": "frei",
+      "name": "Bild von einem verschneiten Garten"
+     }
+    ],
+    "kommentar": "Der Widerspruch macht neugierig. Die Natur richtet sich nicht nach dem Datum, sondern zeigt selbst, wie weit sie ist [[lkb 147]]."
+   },
+   {
+    "phase": "Zeichen sortieren",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt, was Zeigerpflanzen sind: Pflanzen, an denen man die Jahreszeit ablesen kann. Zeigt an der Hasel ein Beispiel.\nVerteilt je Gruppe die Zeichenkarten, die Arbeitskarten und vier Jahreszeitenfelder.\nGeht herum und fragt: „Woher weißt du, dass das zum Frühling gehört?“",
+    "kinder": "Legen die Zeichenkarten in die vier Jahreszeitenfelder und ordnen sie im Jahr.\nLegen zu jedem Feld eine Arbeitskarte, zum Beispiel „Salat säen“ zum Frühling.\nBegründen in der Gruppe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: vier Felder Frühling, Sommer, Herbst, Winter"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Karten werden gemeinsam bewegt, so kann jede Zuordnung besprochen werden. Vorfrühling, Erstfrühling und Vollfrühling werden in dieser Klasse zu „Frühling“ zusammengefasst.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt die Zeichen in die Jahreszeiten und dazu je eine Gartenarbeit.",
+     "In der Vierergruppe",
+     "Jahreszeitenfelder, Wörter auf den Karten, Frage nachfragen",
+     "Fertig, wenn alle Karten liegen.",
+     "Vergleicht mit der Nachbargruppe.",
+     "Zeichen- und Arbeitskarten"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt mit den Kindern an der Tafel die Jahresuhr: vier Felder im Kreis.\nLässt Gruppen ihre Zeichen nennen und fragt beim Winter: „Gibt es im Winter nichts zu tun?“\nSammelt Arbeiten wie planen, Samen sortieren und Geräte pflegen.",
+    "kinder": "Ordnen die Zeichen in die Jahresuhr und lesen die Arbeiten vor.\nNennen Winterarbeiten und ergänzen ihre Karten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Jahresuhr an der Tafel"
+     }
+    ],
+    "kommentar": "Die Jahresuhr macht sichtbar, dass sich das Gartenjahr wiederholt. Die Frage zum Winter prüft die Vorstellung, dann gebe es nichts zu tun [[lkbm 6.1]]."
+   },
+   {
+    "phase": "Übung",
+    "min": 6,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Erklärt das Ankreuzblatt und die Aufgaben mit Sternen und lässt wählen.\nHilft beim Lesen.",
+    "kinder": "Kreuzen zu jedem Zeichen die Jahreszeit an und lösen eine Sternaufgabe.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Jedes Kind prüft allein, was in der Gruppe gemeinsam gelegt wurde. Die Sternaufgaben übertragen die Idee auf neue Fälle.",
+    "auftrag": [
+     "5 Minuten",
+     "Kreuze an, zu welcher Jahreszeit das Zeichen gehört.",
+     "Allein, dann mit dem Nachbarkind",
+     "Jahresuhr an der Tafel",
+     "Fertig, wenn alle Zeilen ein Kreuz haben.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Unsere Garten-Jahresuhr“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt wieder das Kalenderblatt und das Schneebild und fragt: „Was würde die Gärtnerin jetzt tun?“\nLässt mit dem Daumen einschätzen: „Ich kann an einer Pflanze sehen, welche Jahreszeit ist.“\nVerabredet das Gartentagebuch: Wir schauen jede Woche nach Hasel und Forsythie.",
+    "kinder": "Antworten in einem Satz, zum Beispiel „Sie schaut, ob die Hasel blüht“.\nSchätzen sich mit dem Daumen ein.\nSagen, welche Pflanze sie beobachten möchten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Kalenderblatt März"
+     }
+    ],
+    "kommentar": "Die Anfangsfrage wird beantwortet. Das Tagebuch führt die Beobachtung über das Jahr weiter und gibt dem Gelernten einen echten Zweck."
+   }
+  ],
+  "material": "Für jede Vierergruppe: ausgeschnittene Zeichen- und Arbeitskarten, vier Felder mit Frühling, Sommer, Herbst und Winter\nFür jedes Kind: Blatt „Unsere Garten-Jahresuhr“, Bleistift, Buntstifte\nFür die Lehrkraft: Kalenderblatt März mit Frühlingsanfang, Bild eines verschneiten Gartens, große Jahresuhr an der Tafel, Gartentagebuch, Timer\nVorher: Karten ausschneiden und in Umschläge legen, eine Hasel oder Forsythie im Schulumfeld suchen",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Im Garten kann man an Pflanzen ablesen, welche Jahreszeit ist. Das Datum allein genügt nicht. Wetter messen und Wasser sparen sind eigene Stunden.\n– Die Jahreszeiten werden für Klasse 2 zu vier Feldern zusammengefasst, die genaueren zehn Abschnitte folgen später.\n\nDifferenzierung\n– Basis: vier Karten legen, Arbeitskarten anlegen, Satzanfänge, Blatt ankreuzen mit Vorlesehilfe.\n– Erweitert: alle acht Karten in die richtige Reihenfolge legen, Sternaufgaben zwei und drei, Eisheilige als Zusatzgespräch: Pflanze nie vor der Kalten Sophie.\n– Sprache: Die Wörter Hasel, Forsythie, Holunder, blühen, reif, kahl mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Arbeitskarten erst in der Sicherung zuordnen und nur eine Sternaufgabe lösen.\n\nSicherheit\n– Beim Beobachten im Schulgarten nichts pflücken oder essen.",
+  "sachanalyse": "Jahreslauf im Garten\n– Die Jahreszeiten entstehen, weil die Erde eine Kreisbahn um die Sonne beschreibt und um ihre geneigte Achse rotiert [[lkb 159]]\n– Nach einem Umlauf beginnt ein neues Jahr mit Frühling, Sommer, Herbst und Winter und wiederkehrenden Tätigkeiten im Garten [[lkb 159]]\n– Im Winter gibt es im Garten zu tun: Man plant, sortiert Saatgut, pflegt Geräte und baut Nisthilfen [[lkbm 6.1]]\nZeigerpflanzen\n– Phänologische Jahreszeiten lassen sich an Zeigerpflanzen ablesen: Haselblüte für den Vorfrühling, Forsythie für den Erstfrühling, Apfelblüte für den Vollfrühling [[lkbm 6.1]]\n– Holunderblüte zeigt den Frühsommer, reife Frühäpfel den Spätsommer, reife Kastanien und bunte Blätter den Vollherbst [[lkbm 6.1]]\n– Winter ist, wenn alle Bäume und Sträucher das Laub verloren haben [[lkbm 6.1]]\n– Die phänologischen Jahreszeiten können erheblich von den kalendarischen abweichen und treten im Gebirge später ein, oft um Wochen [[lkb 147]]\nArbeiten im Garten\n– Die Blüte bestimmter Wildpflanzen dient als Zeitgeber für die Gartenarbeit [[lkbm 6.1]] [[lkb 147]]\n– Nach den Eisheiligen ab Mitte Mai kommen frostempfindliche Pflanzen ins Freie, Merksatz: Pflanze nie vor der Kalten Sophie [[lkbm 6.1]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Namen der vier Jahreszeiten und einzelne Beobachtungen aus der Natur. Dass Pflanzen wie eine Uhr zeigen können, wie weit das Jahr ist, ist für viele neu. Arbeiten in kleinen Gruppen mit Karten ist bekannt, kurze Wörter werden gelesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die vier Jahreszeiten benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Wortgruppen auf Karten lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander sprechen und begründen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im Winter gibt es im Garten nichts zu tun.",
+     "b": [
+      "lkbm",
+      "6.1"
+     ]
+    },
+    {
+     "t": "Der Frühling beginnt überall am gleichen Tag, weil es so im Kalender steht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zuerst vier Karten, dann alle acht anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten mit Bildern zu Hasel, Forsythie und Holunder an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorher ausschneiden und in Umschläge legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum Kalenderblatt mit Schnee mit eigenen Worten eine Vermutung zum Frühlingsbeginn im Garten äußern.",
+   "Die Schülerinnen und Schüler können mit den Zeichenkarten richtig Naturzeichen den vier Jahreszeiten zuordnen.",
+   "Die Schülerinnen und Schüler können mit den Arbeitskarten passend zu jeder Jahreszeit eine Gartenarbeit benennen.",
+   "Die Schülerinnen und Schüler können am Beispiel der Haselblüte in ein bis zwei Sätzen erklären, warum die Gärtnerin auf die Pflanzen schaut und nicht nur in den Kalender."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zeichen- und Arbeitskarten",
+   "s": {
+    "titel": "Zeichen- und Arbeitskarten",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "typ": "wortkarten",
+     "woerter": "Die Hasel blüht\nDie Forsythie blüht\nDer Apfelbaum blüht\nDer Holunder blüht\nFrühe Äpfel sind reif\nDie Eicheln sind reif\nDie Blätter werden bunt\nAlle Bäume sind kahl",
+     "art": "karte",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 1.3
+    },
+    {
+     "typ": "wortkarten",
+     "woerter": "Salat säen\ngießen und ernten\nLaub aufschichten\nSamen sortieren",
+     "art": "karte",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 1.3
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unsere Garten-Jahresuhr",
+   "s": {
+    "titel": "Unsere Garten-Jahresuhr",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "gruppen",
+     "anw": "Zu welcher Jahreszeit gehört das Zeichen? Kreuze an.",
+     "vorlage": "eigen",
+     "modus": "tabelle",
+     "n": 6,
+     "eigenSpalten": "Frühling, Sommer, Herbst, Winter",
+     "eigenItems": "Die Hasel blüht = 1\nDer Apfelbaum blüht = 1\nDer Holunder blüht = 2\nFrühe Äpfel sind reif = 2\nDie Blätter werden bunt = 3\nAlle Bäume sind kahl = 4",
+     "items": [
+      [
+       "Der Holunder blüht",
+       1
+      ],
+      [
+       "Die Hasel blüht",
+       0
+      ],
+      [
+       "Alle Bäume sind kahl",
+       3
+      ],
+      [
+       "Der Apfelbaum blüht",
+       0
+      ],
+      [
+       "Die Blätter werden bunt",
+       2
+      ],
+      [
+       "Frühe Äpfel sind reif",
+       1
+      ]
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male oder schreibe: Was macht die Gärtnerin im Frühling?",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "Zum Beispiel: Salat säen"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Hasel blüht noch nicht. Ist es im Garten schon Frühling? Warum?",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "Nein, erst mit der Haselblüte."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "In den Bergen blühen die Pflanzen später. Was bedeutet das für die Gärtnerin?",
+     "niveau": 3,
+     "z": 1,
+     "loesung": "Sie beginnt später."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Unser Gartentagebuch",
+   "s": {
+    "titel": "Unser Gartentagebuch",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schaut jede Woche nach. Schreibt oder malt, was ihr seht."
+    },
+    {
+     "typ": "tabelle",
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "breiten": "gleich",
+     "align": "mitte",
+     "zh": 26,
+     "farbe": "gruen",
+     "zellen": [
+      [
+       "Datum",
+       "Das sehe ich an Hasel oder Forsythie",
+       "Das tun wir"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

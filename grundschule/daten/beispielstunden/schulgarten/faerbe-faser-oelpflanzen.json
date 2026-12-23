@@ -1,0 +1,417 @@
+{
+ "thema": "schulgarten/faerbe-faser-oelpflanzen",
+ "titel": "Wo steckt Öl drin? Der Fettfleck verrät es",
+ "kurz": "Die Kinder prüfen Sonnenblumenkerne, Leinsamen, Apfel und Gurke mit der Fettfleckprobe und rechnen, wie viel Öl Kerne liefern.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Weg vom Anbau bis zur Verarbeitung ausgewählter Kulturpflanzen beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th10-sg-2",
+    "t": "den Weg vom Anbau bis zur Verarbeitung ausgewählter Kulturpflanzen beschreiben und ausführen"
+   }
+  },
+  "kinderziel": "Heute prüfen wir, in welchen Samen Öl steckt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Fettfleckprobe",
+     "mass": "sorgfältig",
+     "inhalt": "vier Proben",
+     "op": "untersuchen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der bebilderten Anleitung und zwei Proben je Kind",
+     "erw": "mit allen vier Proben und einem selbst gewählten Wassertropfen als Vergleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Trocknen",
+     "mass": "genau",
+     "inhalt": "den Unterschied zwischen Fettfleck und Wasserfleck",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „bleibt“, „verschwindet“, „durchscheinend“",
+     "erw": "mit einer Begründung, warum man bis nach dem Trocknen wartet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der Sonnenblumenkerne",
+     "mass": "rechnerisch richtig",
+     "inhalt": "die Ölmenge aus einer Kernmenge",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Zuordnung 5 kg zu höchstens 1 l und dem Beispiel 10 kg",
+     "erw": "mit der Kernmenge für einen halben Liter Öl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Bildkarten",
+     "mass": "sachlich richtig",
+     "inhalt": "den Weg einer Ölpflanze vom Beet zum Öl",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten Sonnenblume, Lein, Raps",
+     "erw": "mit zwei weiteren Ölpflanzen und dem Grund, warum die Ölgewinnung aufwendig ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt eine Flasche Öl, eine Schale Sonnenblumenkerne und eine Schale Leinsamen in die Mitte.\nFragt: „Was haben diese drei Dinge miteinander zu tun?“\nSammelt Ideen und zeigt das Bild vom blühenden Lein.\nFragt: „Wie kann man prüfen, ob in einem Samen Öl steckt?“",
+    "kinder": "Betrachten die Dinge und vermuten: „Aus den Kernen wird Öl gemacht.“\nNennen Ölpflanzen, die sie kennen.\nÜberlegen eine Prüfmöglichkeit, zum Beispiel reiben und schauen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Flasche Öl, Schalen mit Sonnenblumenkernen und Leinsamen"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten Sonnenblume, Saat-Lein, Raps"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Dinge aus dem Alltag führen direkt zur Forscherfrage. Die Kinder dürfen das Prüfverfahren selbst mitdenken."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt: Probe auf das Papier legen, mit einem Löffel quetschen und kräftig verreiben, dann die Probe wegnehmen.\nErklärt: „Ein Wassertropfen kommt als Vergleich daneben. Wir prüfen erst nach dem Trocknen noch einmal.“\nFragt: „Was vermutest du beim Apfel?“\nAchtet darauf, dass jede Probe ein eigenes Feld bekommt.",
+    "kinder": "Vermuten, welche Proben einen Fettfleck hinterlassen, und kreuzen an.\nQuetschen Sonnenblumenkerne, Leinsamen, Apfelstück und Gurke in die Felder.\nTropfen Wasser daneben.\nHalten das Papier nach dem Trocknen gegen das Fenster und tragen ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Prüfpapier (Küchenkrepp oder Schreibpapier), Löffel, die vier Proben, Pipette mit Wasser"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Vergleich mit Wasser zeigt, dass nicht jeder nasse Fleck ein Fettfleck ist. Die Trockenzeit wird mit Vermuten und Zeichnen genutzt.",
+    "auftrag": [
+     "12 Minuten",
+     "Prüft vier Proben mit der Fettfleckprobe.",
+     "Zu zweit",
+     "Anleitung an der Tafel, Vormachen",
+     "Fertig, wenn alle Felder belegt sind.",
+     "Blatt gegen das Licht halten und mit dem Nachbarpaar vergleichen.",
+     "Prüfblatt Fettfleckprobe"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Lässt zwei Paare ihre Papiere zeigen und fragt: „Welcher Fleck ist geblieben?“\nHält fest: „Ein Fettfleck zeigt, dass Öl enthalten ist.“\nNennt: „Aus 5 kg Sonnenblumenkernen gibt es höchstens 1 Liter Öl.“ Lässt rechnen.\nFragt, warum man in der Schule wenig Öl selbst gewinnt.\nFragt: „Welche Ölpflanzen könnten im Schulgarten wachsen?“ und zeigt die Bildkarten; für schnelle Kinder auch Saflor und Olive.",
+    "kinder": "Zeigen die Papiere: „Beim Apfel ist der Fleck verschwunden, beim Kern ist er geblieben.“\nRechnen: „Aus 10 kg höchstens 2 Liter.“\nAntworten: „Man braucht eine gute Presse, und es kommt wenig heraus.“\nNennen Ölpflanzen: Sonnenblume, Lein, Raps, auch Saflor und Olive im Kübel.\nBeschreiben den Weg: Beet, Samen ernten, pressen, Öl.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Papiere der Paare, Fensterlicht"
+     }
+    ],
+    "kommentar": "Die Rechnung zeigt, warum Ölpflanzen in großen Mengen angebaut werden müssen. So verbindet sich der Versuch mit dem Weg vom Beet zum Öl.",
+    "auftrag": [
+     "8 Minuten",
+     "Rechne die Ölmenge aus und beschreibe deinen Fleck.",
+     "Allein",
+     "Merksatz an der Tafel",
+     "Fertig, wenn die erste Sternaufgabe gelöst ist.",
+     "Zu zweit vergleichen",
+     "Blatt „Vom Beet zum Öl“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Wie prüfst du, ob etwas Öl enthält?“\nLässt mit dem Daumen einschätzen: „Ich kann die Fettfleckprobe erklären.“\nFragt, was die Kinder im nächsten Gartenjahr anbauen würden.",
+    "kinder": "Erklären in zwei Sätzen.\nSchätzen sich ein.\nNennen zum Beispiel „Sonnenblumen“ oder „Lein“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Flasche Öl vom Einstieg"
+     }
+    ],
+    "kommentar": "Die Erklärung in eigenen Worten sichert die Methode. Der Blick auf das nächste Jahr gibt der Stunde eine Fortsetzung im Schulgarten."
+   }
+  ],
+  "material": "Je Paar: Prüfpapier, Teelöffel, etwa 10 Sonnenblumenkerne, 1 Teelöffel Leinsamen, je ein kleines Stück Apfel und Gurke, Pipette, Wasser\nFür die Lehrkraft: Flasche Öl, Schalen mit Kernen und Samen, Bild vom blühenden Lein, Bildkarten Sonnenblume, Saat-Lein, Raps (selbst beschriftet oder aus Fotos), Timer\nVorher ausprobieren: Wie schnell trocknen die Wasserflecken, und zeigen Kerne und Leinsamen auf dem gewählten Papier einen deutlichen Fleck",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein bleibender, durchscheinender Fleck zeigt Öl. Wasserflecken verschwinden beim Trocknen.\n– Die Stunde beschränkt sich auf Ölpflanzen. Färben und Fasern folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: zwei Proben, Wörter zum Ankreuzen, Rechnung mit 10 kg.\n– Erweitert: alle vier Proben, Begründung zur Trockenzeit, halber Liter Öl, zwei weitere Ölpflanzen.\n– Sprache: Fettfleck, trocknen, durchscheinend, Presse mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Apfel und Gurke nur als Lehrerversuch zeigen.\n\nSicherheit\n– Nussallergien erfragen und keine Nüsse verwenden. Proben nicht essen, weil sie auf dem Papier liegen.\n– Hände waschen und Tische wischen.",
+  "sachanalyse": "Ölpflanzen\n– Samen oder Früchte vieler Kulturpflanzen werden zur Ölproduktion verwendet, zum Beispiel Saat-Lein, Sonnenblume, Raps, Saflor, Walnuss und Olive [[lkb 107]]\n– Im Schulgarten können Beete mit Saat-Lein, Raps, Saflor und Sonnenblumen angelegt werden [[lkb 107]]\n– Oliven lassen sich im Kübel kultivieren [[lkb 107]]\n– Die Färberdistel (Saflor) heißt wissenschaftlich Carthamus tinctorius [[lkb 106]]\nVom Samen zum Öl\n– Die Ölgewinnung ist in der Regel sehr aufwändig und erfordert hochwertige Pressen [[lkb 107]]\n– Die Ausbeute ist eher gering: 5 kg Sonnenblumenkerne ergeben höchstens einen Liter Öl [[lkb 107]]\nNachweis\n– Der Ölgehalt von Früchten oder Samen lässt sich mit einer einfachen Fettfleckprobe nachweisen [[lkb 107]]\n– Früchte oder Samen quetschen und auf Papier verreiben, ein Fettfleck zeigt enthaltenes Öl [[lkb 107]]\n– Saat-Lein eignet sich im Schulgarten in erster Linie als Blickfang, denn die Fasern sind schwierig zu verarbeiten [[lkb 106–107]]",
+  "lernvoraussetzungen": "Die Kinder kennen Speiseöl aus der Küche und einige Samen. Sie können vermuten, beobachten und mit Kilogramm und Liter einfach rechnen. Die Fettfleckprobe ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung aufschreiben oder ankreuzen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Kilogramm und Liter als Größen kennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sorgfältig und zu zweit arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Aus Sonnenblumenkernen gewinnt man viel Öl.",
+     "b": [
+      "lkb",
+      "107"
+     ]
+    },
+    {
+     "t": "Jeder nasse Fleck auf dem Papier ist ein Fettfleck."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bebilderte Anleitung und zwei Proben für Kinder, die mehr Zeit brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Halber Liter Öl und weitere Ölpflanzen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Fettfleck, durchscheinend, Presse mit Bild aushängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Proben in Schälchen vorbereiten, Trockenzeit vorher testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit der Fettfleckprobe sorgfältig vier Proben untersuchen.",
+   "Die Schülerinnen und Schüler können nach dem Trocknen genau den Unterschied zwischen Fettfleck und Wasserfleck beschreiben.",
+   "Die Schülerinnen und Schüler können am Beispiel der Sonnenblumenkerne rechnerisch richtig die Ölmenge aus einer Kernmenge berechnen.",
+   "Die Schülerinnen und Schüler können anhand der Bildkarten sachlich richtig den Weg einer Ölpflanze vom Beet zum Öl beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Prüfblatt: Fettfleckprobe",
+   "s": {
+    "titel": "Die Fettfleckprobe",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Quetsche jede Probe in ihr Feld und verreibe sie. Prüfe nach dem Trocknen noch einmal."
+    },
+    {
+     "typ": "tabelle",
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 32,
+     "align": "mitte",
+     "farbe": "gelb",
+     "zellen": [
+      [
+       "Probe",
+       "Ich vermute: Öl?",
+       "Mein Fleck (hier reiben)",
+       "Nach dem Trocknen"
+      ],
+      [
+       "Sonnenblumenkerne",
+       "ja / nein",
+       "",
+       "[Fleck bleibt]"
+      ],
+      [
+       "Leinsamen",
+       "ja / nein",
+       "",
+       "[Fleck bleibt]"
+      ],
+      [
+       "Apfel",
+       "ja / nein",
+       "",
+       "[verschwunden]"
+      ],
+      [
+       "Gurke",
+       "ja / nein",
+       "",
+       "[verschwunden]"
+      ],
+      [
+       "Wasser",
+       "ja / nein",
+       "",
+       "[verschwunden]"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Vom Beet zum Öl",
+   "s": {
+    "titel": "Vom Beet zum Öl",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "bilder/schulgarten/faerbe/saat-lein-blueten.webp",
+     "ratio": 0.6,
+     "breite": 45,
+     "align": "mitte",
+     "unter": "Blühender Saat-Lein"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Merke",
+     "stil": "merk",
+     "text": "Aus 5 kg Sonnenblumenkernen gibt es höchstens 1 Liter Öl."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viel Öl gibt es höchstens aus 10 kg Kernen? Rechne.",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "10 kg sind 2-mal 5 kg. Es gibt höchstens 2 Liter Öl."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Beschreibe: Woran erkennst du den Fettfleck?",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Er bleibt nach dem Trocknen und ist durchscheinend."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Profis: Wie viele Kilogramm Kerne braucht man mindestens für einen halben Liter Öl?",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Man braucht mindestens 2 kg 500 g."
+    }
+   ]
+  }
+ ]
+}

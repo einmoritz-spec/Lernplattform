@@ -1,0 +1,692 @@
+{
+ "thema": "schulgarten/gemueseanbau",
+ "titel": "Wer darf neben die Tomate? Wir planen ein Mischkulturbeet",
+ "kurz": "Die Kinder prüfen auf der Nachschlagekarte, welches Gemüse zur Tomate passt, und legen ein Beet von 1 m² mit Pflanzkarten aus.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Anbauplanung unter Beachtung von Mischkultur erstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "eine Anbauplanung unter Beachtung von Mischkultur und Fruchtfolge erstellen"
+   }
+  },
+  "kinderziel": "Heute planen wir ein Beet, in dem sich die Nachbarn gut vertragen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Nachschlagekarte",
+     "mass": "richtig",
+     "inhalt": "gute und schlechte Nachbarn der Tomate",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der farbig markierten Zeile „Tomate“",
+     "erw": "mit dem Vergleich einer weiteren Zeile, zum Beispiel Gurke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Pflanzkarten",
+     "mass": "passend zum Abstand",
+     "inhalt": "ein Beet von 1 m² als Mischkultur",
+     "op": "planen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Kopfsalat- oder Kohlrabireihen, bei denen 100 cm durch 25 cm geteilt wird",
+     "erw": "mit Möhren, Radieschen oder Buschbohnen und Tagetes zwischen den Tomaten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Zentimeterabstand auf der Karte",
+     "mass": "rechnerisch richtig",
+     "inhalt": "die Zahl der Pflanzen in einer Reihe",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Rechenbild 100 cm : 25 cm und dem Maßband am Boden",
+     "erw": "mit Abständen, bei denen ein Rest bleibt, und mit der Gesamtzahl im Beet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Beetplan",
+     "mass": "mit Belegen aus der Nachschlagekarte",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die gewählten Nachbarn zur Tomate passen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Neben die Tomate passt …, weil …“",
+     "erw": "mit einem weiteren Vorteil der Mischkultur, etwa Flachwurzler und Tiefwurzler"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Legt ein Quadrat aus Schnur (1 m mal 1 m) in die Mitte, darin die Karte „Tomate“. Legt daneben die Karte „Kartoffel“ und wartet.\nFragt: „Würdet ihr die beiden nebeneinander pflanzen?“\nSammelt Vermutungen und Gründe an der Tafel, ohne zu bewerten.\nSagt: „Gärtner haben lange beobachtet, wer sich gut verträgt. Das prüfen wir heute und planen ein eigenes Beet.“",
+    "kinder": "Betrachten das Beetquadrat und nennen Ideen, zum Beispiel „Die brauchen beide viel Platz“ oder „Das sind beides Gemüse, das passt“.\nZeigen mit Daumen hoch oder runter, ob die beiden Nachbarn werden sollen.\nHören die Frage der Stunde.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schnurquadrat 1 m mal 1 m"
+     },
+     {
+      "typ": "frei",
+      "name": "große Karten „Tomate“ und „Kartoffel“"
+     }
+    ],
+    "kommentar": "Die Kartoffel gilt als schlechte Nachbarin der Tomate. Die offene Frage erzeugt einen Grund, die Nachschlagekarte zu lesen, statt nach Gefühl zu entscheiden."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die Nachschlagekarte und liest vor: „Zeile Tomate, Spalte schlechte Nachbarn: Hier steht die Kartoffel.“\nKlärt den Begriff Mischkultur: Verschiedene Gemüse wachsen im selben Beet nebeneinander.\nLässt die Paare das Blatt „Wer darf neben die Tomate?“ bearbeiten.\nZeigt ein Bild der Tagetes: „Diese Blume steht bei den guten Nachbarn. Sie schützt die Tomate vor Fadenwürmern an den Wurzeln.“",
+    "kinder": "Suchen die Zeile Tomate und lesen beide Spalten.\nKreuzen bei jedem Paar an.\nVergleichen mit dem Nachbarpaar und schlagen bei Unterschieden gemeinsam nach.\nSprechen nach: „Mischkultur heißt, verschiedene Pflanzen stehen zusammen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Das Nachschlagen wird zuerst an einer Zeile geübt. So ist die Technik gesichert, bevor die Gruppen beim Planen mehrere Dinge gleichzeitig beachten müssen.",
+    "auftrag": [
+     "8 Minuten",
+     "Schlagt nach und kreuzt an: gute oder schlechte Nachbarn?",
+     "Zu zweit",
+     "Nachschlagekarte, Zeile Tomate",
+     "Fertig, wenn alle acht Paare angekreuzt sind. Dann die Sternaufgaben.",
+     "Vergleicht mit dem Nachbarpaar.",
+     "Blatt „Wer darf neben die Tomate?“ und Nachschlagekarte"
+    ]
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt am Schnurquadrat die drei Reihen: oben, Mitte, unten. In die Mitte kommen die Tomaten.\nRechnet eine Reihe vor: „Die Tomaten brauchen 50 cm Abstand. 100 cm : 50 cm = 2. In die Mitte passen 2 Tomaten.“\nVerteilt Pflanzkarten, Nachschlagekarte und Beetplan und gibt jeder Gruppe ein Quadrat.\nFragt an den Tischen: „Wo steht das auf der Karte?“ und „Wie oft passt der Abstand in 100 cm?“",
+    "kinder": "Sortieren die Pflanzkarten in „darf neben die Tomate“ und „darf nicht“.\nWählen für die obere und die untere Reihe je eine gute Nachbarin.\nRechnen, wie viele Pflanzen in jede Reihe passen, und legen kleine Steine oder Knöpfe als Pflanzen hin.\nTragen den Plan in das Planungsblatt ein und schreiben eine Begründung.\nSchnelle Gruppen setzen Tagetes ein und rechnen mit Rest.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b4"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein Schnurquadrat oder Kreppband 1 m mal 1 m, Maßband, Knöpfe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das echte Quadrat macht 1 m² erfahrbar und zeigt, wie eng Möhren und wie weit Tomaten stehen. Die Rollen (nachschlagen, rechnen, legen, schreiben) verteilen die Arbeit.",
+    "auftrag": [
+     "24 Minuten",
+     "Plant ein Beet mit Tomaten in der Mitte und zwei guten Nachbarinnen.",
+     "In der Vierergruppe, jedes Kind hat eine Aufgabe.",
+     "Nachschlagekarte, Pflanzkarten, Rechenbeispiel 100 cm : 50 cm = 2",
+     "Fertig, wenn jede Reihe eine Pflanze, eine Zahl und eine Begründung hat.",
+     "Prüft jede Nachbarin noch einmal auf der Karte.",
+     "Beetplan auf dem Schnurquadrat und auf dem Planungsblatt"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Tomate!“ (groß strecken), „Möhre!“ (klein in die Hocke), „Gute Nachbarn!“ (zu zweit die Hände geben).",
+    "kinder": "Bewegen sich passend zum Wort und finden beim letzten Ruf schnell ein Nachbarkind.",
+    "medien": [],
+    "kommentar": "Die Pause lockert nach der konzentrierten Gruppenarbeit und wiederholt das Wort Nachbarn."
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 15,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt die Gruppen die Schnurbeete der anderen besuchen. Gibt den Prüfauftrag: „Schlagt eine Nachbarin nach. Steht sie bei den guten Nachbarn?“\nBittet zwei Gruppen um Vorstellung und fragt: „Warum habt ihr gerade diese Pflanze gewählt?“\nFragt: „Eine Gruppe möchte Gurken setzen. Was sagt die Karte?“",
+    "kinder": "Gehen mit dem Planungsblatt von Beet zu Beet und prüfen eine Nachbarin.\nGeben Rückmeldung: „Gut gewählt, denn …“ oder „Schau noch einmal nach, denn …“.\nStellen ihre Beete vor und antworten: „Gurken sind schlechte Nachbarn, die Gurke steht bei den schlechten Nachbarn.“\nÄndern ihren Plan, wenn die Prüfung einen Fehler zeigt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b4"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Prüfung durch andere macht die Nachschlagekarte zum gemeinsamen Maßstab. Wer begründen muss, merkt schnell, ob er geraten hat."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Entwickelt das Tafelbild: „Gute Nachbarn vertragen sich. Schlechte Nachbarn stören sich.“\nFragt: „Was könnte gut daran sein, wenn verschiedene Pflanzen im Beet stehen?“\nGibt Bilder dazu: tiefe und flache Wurzeln, hohe und niedrige Pflanzen, Tagetes.\nNennt, dass die Angaben nicht für jeden Garten gleich gelten: „Gärtner beobachten ihr Beet.“",
+    "kinder": "Sagen den Merksatz in eigenen Worten.\nNennen Vorteile, zum Beispiel „Die Wurzeln holen Wasser aus verschiedenen Tiefen“ oder „Die Pflanzen beschatten den Boden“.\nNehmen die Vermutung vom Anfang auf: Kartoffel und Tomate sind schlechte Nachbarn.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit Wurzelskizze"
+     },
+     {
+      "typ": "thema",
+      "ref": "schulgarten/gemueseanbau?abschnitt=ideen",
+      "name": "Unterrichtsideen: Beetplan und Pflegeplan"
+     }
+    ],
+    "kommentar": "Die Vorteile werden aus den Fragen der Kinder gesammelt, nicht vorher vorgetragen. Der Hinweis auf das Beobachten hält die Angaben als Erfahrungswissen fest, nicht als Naturgesetz."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die Karten Tomate und Kartoffel wieder hin und fragt: „Was antwortest du jetzt?“\nLässt mit dem Daumen einschätzen: „Ich kann eine gute Nachbarin auf der Karte finden.“\nFragt: „Was müssten wir vor dem Pflanzen noch klären?“ Weist auf den Pflegeplan mit Gießen und Jäten und auf die Ferien hin.",
+    "kinder": "Antworten in einem Satz: „Nein, die vertragen sich nicht.“\nSchätzen sich ein.\nNennen zum Beispiel „Wer gießt in den Ferien?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Karten „Tomate“ und „Kartoffel“"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Impuls zeigt den Zuwachs. Die Frage nach der Pflege verbindet den Plan mit dem echten Schulgarten."
+   }
+  ],
+  "material": "Für jede Vierergruppe: Schnurquadrat oder Kreppband (1 m mal 1 m), Maßband, etwa 40 Knöpfe oder Steine, ein Satz Pflanzkarten, Nachschlagekarte, Planungsblatt\nFür jedes Kind: Blatt mit den Nachbarpaaren, Lineal\nFür die Lehrkraft: große Karten Tomate und Kartoffel, Bild der Tagetes, Skizze Flach- und Tiefwurzler, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Vor dem Pflanzen prüft man, ob die Nachbarn sich vertragen. Das Rechnen mit Abständen dient dem Plan. Die Fruchtfolge ist eine eigene Stunde.\n– Die Schnurquadrate brauchen Platz. Am besten draußen oder in der Aula auslegen.\n\nDifferenzierung\n– Basis: Zeile Tomate farbig markieren, Abstände 25 cm (Kopfsalat, Kohlrabi), Satzanfang zum Begründen.\n– Erweitert: Abstände mit Rest (Radieschen 3 cm), Tagetes einsetzen, zweite Zeile der Nachschlagekarte prüfen, weiterer Vorteil der Mischkultur.\n– Sprache: Die Wörter Mischkultur, Reihe, Abstand, Nachbar hängen mit Skizze an der Tafel.\n\nWenn die Zeit knapp wird\n– Den Galeriegang auf ein Nachbarbeet je Gruppe beschränken, die Vorteile nur nennen lassen.\n\nSicherheit\n– Schnüre flach und gut sichtbar legen, damit niemand stolpert.",
+  "sachanalyse": "Mischkultur\n– Im Schulgarten wird die Mischkultur vorher genau geplant, idealerweise stellen die Nachbarn unterschiedliche Ansprüche an den Boden [[lkb 40]]\n– Flach- und Tiefwurzler holen Wasser und Mineralstoffe aus verschiedenen Bodenschichten [[lkb 40]]\n– Unterschiedliche Wuchshöhen beschatten den Boden und schaffen ein günstiges Kleinklima [[lkb 40]]\n– Tagetes schützen Tomaten vor Nematoden an den Wurzeln [[lkb 40]]\nGute und schlechte Nachbarn\n– Manche Pflanzen fördern oder hemmen sich im Wachstum, die Angaben gelten aber nicht für jeden Standort gleich [[lkb 40]]\n– Gute Nachbarn der Tomate sind zum Beispiel Kopfsalat, Möhren, Radieschen, Kohlrabi und Tagetes [[lkb 42–43]]\n– Schlechte Nachbarn der Tomate sind Erbsen, Fenchel, Gurken und Kartoffeln [[lkb 42–43]]\nPlatz und Planung\n– Für Grundschulkinder reicht eine Beetfläche von 1 m² [[lkb 37]]\n– Reihen erleichtern Überblick, Bearbeiten und Ernten, am besten verlaufen sie von Nord nach Süd [[lkb 37]]\n– Richtwerte für den Abstand in der Reihe: Tomaten 50 cm, Kopfsalat und Kohlrabi 25 cm, Rote Bete 10 cm, Möhren 4 cm, Radieschen 3 cm [[lkb 44]]\n– Vor der ersten Aussaat wird geplant: gleichzeitig oder nacheinander, gute Nachbarn, Düngen, Ernte vor oder nach den Ferien [[lkb 41]]\n– Jüngere Kinder bekommen fertige Pläne zur Auswahl, erfahrene Gärtner planen selbst und prüfen anhand der Tabellen [[lkb 41]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Gemüsearten aus dem Garten oder der Küche. Sie können eine Tabelle mit Zeilen und Spalten lesen und mit Zentimetern rechnen. Dass Pflanzen als Nachbarn verschieden gut zusammenpassen, ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Tabelle mit Zeilen und Spalten lesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Zentimeter und Meter umrechnen und einfach teilen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen übernehmen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jedes Gemüse passt zu jedem, Hauptsache genug Wasser."
+    },
+    {
+     "t": "Je mehr Pflanzen im Beet stehen, desto mehr wird geerntet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeile „Tomate“ markieren und Pflanzkarten mit großen Zahlen anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Möhren, Radieschen, Tagetes und Rest-Aufgaben für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Neben die Tomate passt …, weil …“ aushängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Schnurquadrate vorher auslegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Hilfe der Nachschlagekarte richtig gute und schlechte Nachbarn der Tomate bestimmen.",
+   "Die Schülerinnen und Schüler können mit den Pflanzkarten passend zum Abstand ein Beet von 1 m² als Mischkultur planen.",
+   "Die Schülerinnen und Schüler können mit dem Zentimeterabstand auf der Karte rechnerisch richtig die Zahl der Pflanzen in einer Reihe berechnen.",
+   "Die Schülerinnen und Schüler können am eigenen Beetplan mit Belegen aus der Nachschlagekarte begründen, warum die gewählten Nachbarn zur Tomate passen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Nachschlagekarte: Gute und schlechte Nachbarn",
+   "s": {
+    "titel": "Wer passt zu wem?",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**So liest du:** Suche links deine Pflanze. Lies dann, wer ein guter und wer ein schlechter Nachbar ist."
+    },
+    {
+     "typ": "tabelle",
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "breiten": "inhalt",
+     "zh": 22,
+     "farbe": "gruen",
+     "zellen": [
+      [
+       "Pflanze",
+       "Gute Nachbarn",
+       "Schlechte Nachbarn"
+      ],
+      [
+       "Tomate",
+       "Buschbohne, Kopfsalat, Knoblauch, Kohlrabi, Möhre, Petersilie, Radieschen, Rote Bete, Spinat, Tagetes",
+       "Erbse, Fenchel, Gurke, Kartoffel"
+      ],
+      [
+       "Gurke",
+       "Bohne, Erbse, Fenchel, Kopfsalat, Lauch, Zwiebel",
+       "Radieschen, Tomate"
+      ],
+      [
+       "Kopfsalat",
+       "Bohne, Erbse, Kohlrabi, Möhre, Radieschen, Tomate",
+       "Petersilie, Sellerie"
+      ]
+     ]
+    },
+    {
+     "typ": "kasten",
+     "titel": "Mischkultur",
+     "stil": "info",
+     "text": "Verschiedene Gemüse wachsen zusammen in einem Beet."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Gute oder schlechte Nachbarn?",
+   "s": {
+    "titel": "Wer darf neben die Tomate?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "gemuese",
+     "anw": "Kreuze an: Sind das gute oder schlechte Nachbarn? Schau auf der Karte nach.",
+     "sym": [
+      "ankreuzen"
+     ],
+     "modus": "paare",
+     "n": 8,
+     "items": [
+      "Tomaten",
+      "Kopfsalat",
+      "Erbsen",
+      "Möhren",
+      "Kartoffeln",
+      "Radieschen",
+      "Gurken",
+      "Fenchel",
+      "Kohlrabi"
+     ],
+     "fest": true,
+     "mix": [
+      0.1134020618556701,
+      0.4948453608247423,
+      0.8762886597938144,
+      0.25773195876288657,
+      0.6391752577319587,
+      0.020618556701030927,
+      0.4020618556701031,
+      0.7835051546391752,
+      0.16494845360824742,
+      0.5463917525773195,
+      0.9278350515463918,
+      0.30927835051546393,
+      0.6907216494845361,
+      0.07216494845360824,
+      0.4536082474226804,
+      0.8350515463917526,
+      0.21649484536082475,
+      0.5979381443298969,
+      0.979381443298969,
+      0.36082474226804123,
+      0.7422680412371134,
+      0.12371134020618557,
+      0.5051546391752577,
+      0.8865979381443299,
+      0.26804123711340205,
+      0.6494845360824743,
+      0.030927835051546393,
+      0.41237113402061853,
+      0.7938144329896907,
+      0.17525773195876287,
+      0.5567010309278351,
+      0.9381443298969072,
+      0.31958762886597936,
+      0.7010309278350515,
+      0.08247422680412371,
+      0.4639175257731959,
+      0.845360824742268,
+      0.2268041237113402,
+      0.6082474226804123,
+      0.9896907216494846,
+      0.3711340206185567,
+      0.7525773195876289,
+      0.13402061855670103,
+      0.5154639175257731,
+      0.8969072164948454,
+      0.27835051546391754,
+      0.6597938144329897,
+      0.041237113402061855,
+      0.422680412371134,
+      0.8041237113402062,
+      0.18556701030927836,
+      0.5670103092783505,
+      0.9484536082474226,
+      0.32989690721649484,
+      0.711340206185567,
+      0.09278350515463918,
+      0.4742268041237113,
+      0.8556701030927835,
+      0.23711340206185566,
+      0.6185567010309279
+     ],
+     "paarListe": [
+      [
+       "Tomaten",
+       "Kopfsalat",
+       "g"
+      ],
+      [
+       "Tomaten",
+       "Erbsen",
+       "r"
+      ],
+      [
+       "Tomaten",
+       "Möhren",
+       "g"
+      ],
+      [
+       "Tomaten",
+       "Kartoffeln",
+       "r"
+      ],
+      [
+       "Tomaten",
+       "Radieschen",
+       "g"
+      ],
+      [
+       "Tomaten",
+       "Gurken",
+       "r"
+      ],
+      [
+       "Tomaten",
+       "Fenchel",
+       "r"
+      ],
+      [
+       "Tomaten",
+       "Kohlrabi",
+       "g"
+      ]
+     ],
+     "_items": [
+      "Tomaten",
+      "Kopfsalat",
+      "Erbsen",
+      "Möhren",
+      "Kartoffeln",
+      "Radieschen",
+      "Gurken",
+      "Fenchel",
+      "Kohlrabi"
+     ],
+     "_n": 8
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Nenne zwei Nachbarn der Gurke, die nicht passen.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Radieschen und Tomate."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Profis: Warum ist es gut, wenn Pflanzen mit tiefen und mit flachen Wurzeln in einem Beet stehen?",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Sie holen Wasser und Nährstoffe aus verschiedenen Bodenschichten."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Pflanzkarten zum Ausschneiden",
+   "s": {
+    "titel": "Pflanzkarten",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schneide die Karten aus. Die Zahl ist der Abstand in der Reihe."
+    },
+    {
+     "typ": "wortkarten",
+     "woerter": "Tomate: 50 cm\nKopfsalat: 25 cm\nKohlrabi: 25 cm\nRote Bete: 10 cm\nSpinat: 5 cm\nBuschbohne: 5 cm\nMöhre: 4 cm\nRadieschen: 3 cm\nGurke: 30 cm\nKartoffel: 30 cm\nErbse: 5 cm\nTagetes: zwischen die Tomaten",
+     "art": "karte",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 1.8
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "name": "Unser Beetplan",
+   "s": {
+    "titel": "Unser Mischkulturbeet (1 m mal 1 m)",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "In jede Reihe passen 100 cm. Teile 100 cm durch den Abstand."
+    },
+    {
+     "typ": "tabelle",
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 16,
+     "align": "mitte",
+     "farbe": "gruen",
+     "zellen": [
+      [
+       "Reihe",
+       "Pflanze",
+       "Abstand in cm",
+       "So viele Pflanzen"
+      ],
+      [
+       "oben",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Mitte",
+       "Tomate",
+       "50",
+       "[2]"
+      ],
+      [
+       "unten",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Pflanzen stehen in eurem ganzen Beet? Rechne.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Beispiel mit zweimal Kopfsalat: 4 + 2 + 4 = 10 Pflanzen."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Begründet eure Wahl: Neben die Tomate passt …, weil …",
+     "niveau": 1,
+     "z": 3,
+     "loesung": "Neben die Tomate passt der Kopfsalat, weil er bei den guten Nachbarn der Tomate steht."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Profis: Ihr pflanzt Radieschen. Wie viele passen in eine Reihe? Was bleibt übrig?",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "100 cm : 3 cm = 33 Rest 1. Es passen 33 Radieschen, 1 cm bleibt übrig."
+    }
+   ]
+  }
+ ]
+}

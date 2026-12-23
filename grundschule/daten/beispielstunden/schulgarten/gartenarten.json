@@ -1,0 +1,422 @@
+{
+ "thema": "schulgarten/gartenarten",
+ "titel": "Fünf Gärten, viele Gründe: Wozu ist ein Garten da?",
+ "kurz": "Die Kinder untersuchen fünf Gartenbilder und begründen mit dem, was sie sehen, wofür Menschen diese Gärten nutzen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Unterschiedliche Gartenarten und deren Funktionen benennen",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-sg-2",
+    "t": "unterschiedliche Gartenarten (z. B. Kleingarten, Gemeinschaftsgarten, Park) und deren Funktionen benennen (z. B. Ertrag, Zierde, Lebens- und Erholungsraum)"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welche Gärten es gibt und wofür Menschen sie nutzen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der fünf Gartenbilder",
+     "mass": "richtig",
+     "inhalt": "mehrere Gartenarten",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den vorgedruckten Namen drei Gärten auf den Bildern zeigen und nennen",
+     "erw": "alle fünf Gärten nennen und zwei Unterschiede beschreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Gartentabelle",
+     "mass": "passend zum Bild",
+     "inhalt": "jedem Garten mindestens einen Zweck",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "quelle": {
+     "id": "th26-sg-2",
+     "t": "unterschiedliche Gartenarten (z. B. Kleingarten, Gemeinschaftsgarten, Park) und deren Funktionen benennen (z. B. Ertrag, Zierde, Lebens- und Erholungsraum)"
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit Ankreuzen und dem Wortspeicher zu drei Gärten",
+     "erw": "mit Ankreuzen und eigenen Notizen zu allen fünf Gärten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel eines Gartens",
+     "mass": "mit Bezug auf etwas Sichtbares",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "wofür dieser Garten genutzt wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mündlich mit dem Satzmuster „Ich sehe …, darum kann man hier …“",
+     "erw": "schriftlich, auch für einen Menschen, der einen passenden Garten sucht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch über den eigenen Schulgarten",
+     "mass": "in einem ganzen Satz",
+     "inhalt": "einen eigenen Wunsch für den Schulgarten",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Im Schulgarten möchte ich …“",
+     "erw": "mit einer Begründung und dem Gedanken, wessen Wunsch auch Platz braucht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Stellt einen Korb in die Mitte: ein Radieschen oder eine Tomate, ein Sitzkissen, ein Blumenstrauß, eine Lupe. Wartet.\nSagt: „Alles in diesem Korb hat mit einem Garten zu tun.“\nFragt: „Was macht man dort damit?“\nFragt weiter: „Wo hast du schon einmal einen Garten gesehen, vielleicht auch auf einem Balkon oder im Park?“\nSchreibt die Forscherfrage an: Wozu ist ein Garten da?",
+    "kinder": "Schauen und vermuten.\nNennen Tätigkeiten, zum Beispiel „ernten“, „ausruhen“, „Blumen anschauen“, „Tiere beobachten“.\nErzählen von Gärten, Balkonen oder Parks, die sie kennen.\nLesen die Frage gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Korb mit Radieschen oder Tomate, Sitzkissen, Blumenstrauß, Lupe"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Die vier Dinge stehen für vier Zwecke und geben allen Kindern Wörter. Auch Kinder ohne eigenen Garten können von Balkon, Fensterbank oder Park erzählen [[lkb 163]]."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Zeigt das erste Bild groß und denkt laut: „Ich sehe ein Haus und einen Rasen. Hier kann man ausruhen. Darum mache ich ein Kreuz bei ausruhen.“\nErklärt: „Ein Garten darf mehrere Kreuze bekommen. Ihr braucht immer etwas, das ihr seht.“\nLiest die Namen der Gärten gemeinsam vor und klärt „Gemeinschaftsgarten“: Viele Menschen gärtnern zusammen.\nGeht herum und fragt: „Woran siehst du das?“\nGibt schnellen Paaren die Sternaufgaben.",
+    "kinder": "Betrachten die Bilder zu zweit.\nSchreiben ein bis drei Dinge auf, die sie sehen.\nKreuzen an, wofür der Garten da ist, und sagen dem Partnerkind den Satz „Ich sehe …, darum kann man hier …“.\nLösen eine Sternaufgabe, wenn die Tabelle voll ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder begründen den Zweck mit dem Bild. So wird aus Raten ein Schließen. Mehrere Kreuze sind erlaubt, so wie auch Schulgärten in der Praxis meist Mischformen sind [[lkb 11]].",
+    "auftrag": [
+     "15 Minuten",
+     "Schaut die fünf Gärten an, schreibt auf, was ihr seht, und kreuzt an, wofür der Garten da ist.",
+     "Mit dem Partnerkind",
+     "Wortspeicher auf dem Blatt, Satzmuster an der Tafel",
+     "Fertig, wenn jeder Garten mindestens ein Kreuz und ein Wort hat.",
+     "Sagt euch gegenseitig: Ich sehe …, darum …",
+     "Blatt „Fünf Gärten“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Ruft zu jedem Bild ein Paar auf: „Wofür ist dieser Garten da? Woran seht ihr das?“\nLegt zu jedem Zweck eine Symbolkarte: Korb (ernten), Liegestuhl (ausruhen), Blume (anschauen).\nFragt: „Welcher Garten hat die meisten Kreuze?“ Lässt Unterschiede stehen, wenn die Begründung passt.\nZeigt den eigenen Schulgarten oder ein Foto davon und fragt: „Was kann unser Schulgarten, was die anderen Gärten nicht so sehr tun?“\nErgänzt die Karte Buch (lernen) und sammelt Wünsche: „Was möchtest du im Schulgarten tun?“",
+    "kinder": "Stellen ihre Begründung vor, zum Beispiel „Ich sehe Kisten mit Gemüse, darum kann man hier ernten“.\nStimmen zu oder ergänzen mit „Ich sehe noch …“.\nEntdecken, dass ein Schulgarten auch zum Lernen und Forschen da ist.\nNennen einen Wunsch: „Im Schulgarten möchte ich Erdbeeren naschen und Käfer suchen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Symbolkarten Korb, Liegestuhl, Blume, Buch"
+     },
+     {
+      "typ": "frei",
+      "name": "die beiden Gartenbilder groß"
+     },
+     {
+      "typ": "frei",
+      "name": "Foto des eigenen Schulgartens oder Schulgeländes"
+     }
+    ],
+    "kommentar": "Die vier Symbolkarten ordnen die Ergebnisse, ohne neue Fachwörter zu verlangen. Der Schritt zum Schulgarten verbindet die Gartenarten mit der eigenen Lebenswelt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt wieder den Korb und fragt: „Wozu ist ein Garten da?“\nLegt eine Situation vor: „Herr Sommer möchte nach der Arbeit auf einer Wiese unter einem Baum sitzen. Welcher Garten passt, und warum?“\nLässt mit dem Daumen einschätzen: „Ich kann begründen, wofür ein Garten da ist.“",
+    "kinder": "Antworten in einem Satz.\nSchlagen den Schrebergarten vor und begründen: „Ich sehe den Rasen und den Baum, darum kann man dort ausruhen.“\nSchätzen sich mit dem Daumen ein und nennen einen Garten, den sie gern besuchen würden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Korb vom Einstieg"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der neue Fall zeigt, ob die Kinder den Zweck eines Gartens auch ohne Kreuzchen begründen können. Die Daumenprobe gibt Hinweise für die nächste Stunde am Schulgelände."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Fünf Gärten“, Bleistift\nFür die Lehrkraft: Korb mit Radieschen oder Tomate, Sitzkissen, Blumenstrauß, Lupe\nSymbolkarten Korb, Liegestuhl, Blume, Buch, die Gartenbilder groß an der Tafel oder am Beamer, Foto des eigenen Schulgartens, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Menschen nutzen Gärten für Verschiedenes, und man kann am Garten sehen, wofür. Ein Garten kann mehrere Zwecke haben.\n– Die Lage und die Planung des eigenen Schulgartens sind Thema der Nachbarstunden.\n– Die Kreuze haben keine einzige richtige Lösung. Gültig ist, was sich am Bild begründen lässt.\n– Erwartete Einträge: 1 Haus, Rasen, Baum, Blumen (ausruhen, anschauen). 2 Kisten mit Gemüse und Kräutern (ernten). 3 Dach, Bäume (ausruhen, anschauen). 4 Steine, Kräuter (ernten, anschauen). 5 Zaun, viele Blumen (anschauen).\n\nDifferenzierung\n– Basis: drei Gärten bearbeiten, Wörter aus dem Wortspeicher abschreiben oder nur ankreuzen, mündlich mit Satzmuster begründen, Sternaufgabe mit einem Stern.\n– Erweitert: alle fünf Gärten, eigene Wörter, Sternaufgaben mit zwei und drei Sternen.\n– Sprache: Die Gartennamen hängen mit Bildausschnitt an der Tafel.\n– Kinder ohne eigenen Garten: Balkon, Fensterbank und Park zählen ausdrücklich.\n\nWenn die Zeit knapp wird\n– In der Erarbeitung reichen die Gärten 1, 2 und 5. Die Sternaufgaben entfallen.",
+  "sachanalyse": "Was ein Schulgarten sein kann\n– Im Buch heißt „Schulgarten“ auch das naturnah gestaltete Schulgelände, das Schüler mitgestalten und nutzen, im engeren Sinn ein abgegrenzter Bereich zum Gärtnern [[lkb 11]]\n– In der Praxis gibt es meist Mischformen, die je nach Lage, Klima und Zielen verschieden sind, kein Schulgarten gleicht dem anderen [[lkb 11]]\n– Fehlt Platz auf dem Gelände, helfen an manchen städtischen Schulen Zentralschulgärten oder Flächen von Vereinen, Gemeinden oder Privatpersonen [[lkb 11]]\nWozu ein Garten dient\n– Gartentypen der Gartenfibel: Schrebergarten und Nutzgarten, Gemeinschaftsgarten und Urban Gardening, Kräutergarten, Balkon- und Dachgarten, Haus- und Bauerngarten [[gaf 6–8]]\n– Erholungsraum: ein Garten mit lauschigen Winkeln, Sitzplätzen und Spielmöglichkeiten [[lkb 14]]\n– Erfahrungsraum: Lernen gründet auf Erfahrungen, und Kinder haben immer weniger Gelegenheit zu echten Naturerfahrungen [[lkb 14]]\n– Lehrgarten: Pflanzen und viele Tiere lassen sich unversehrt mit allen Sinnen erfahren [[lkb 15]]\n– Arbeitsgarten: Wer Beete bearbeitet, lernt die Bedürfnisse der Pflanzen kennen, die Ernte steht nicht im Vordergrund [[lkb 15]]\n– Ertragsgarten: Gartenprodukte werden idealerweise in Schulküche oder Mensa verwendet [[lkb 16–17]]\n– Lebensraum: Schulbiotope sind zum Beispiel Schulteich, Kräuterspirale, Insektenhotel, Hecke und Totholzstapel [[lkb 17]]",
+  "lernvoraussetzungen": "Die Kinder kennen Gärten, Balkone oder Parks aus eigener Erfahrung, aber sehr unterschiedlich gut. Dass Gärten ganz verschiedenen Zwecken dienen und ein Garten mehrere haben kann, ist für viele neu. Einfache Tabellen zum Ankreuzen sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Bild betrachten und Gesehenes benennen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in einer Tabelle Zeile und Spalte finden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit „weil“ oder „darum“ einen Satz bilden",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einem Partnerkind zuhören und abwechselnd sprechen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Schulgarten ist nur ein Gemüsegarten.",
+     "b": [
+      "lkb",
+      "11–18"
+     ]
+    },
+    {
+     "t": "Jeder Garten hat genau einen Zweck."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortspeicher und vorgedruckte Gartennamen anbieten, weniger Gärten für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Fallbeispielen für schnelle Paare bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Ich sehe …, darum kann man hier …“ sichtbar anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Gartenbilder zusätzlich groß zeigen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können anhand der fünf Gartenbilder richtig mehrere Gartenarten benennen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Gartentabelle passend zum Bild jedem Garten mindestens einen Zweck zuordnen.",
+   "Die Schülerinnen und Schüler können am Beispiel eines Gartens mit Bezug auf etwas Sichtbares begründen, wofür dieser Garten genutzt wird.",
+   "Die Schülerinnen und Schüler können im Gespräch über den eigenen Schulgarten in einem ganzen Satz einen eigenen Wunsch für den Schulgarten formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fünf Gärten",
+   "s": {
+    "titel": "Wozu ist der Garten da?",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "bilder/schulgarten/fibel/gartentypen-1.webp",
+     "ratio": 1.249,
+     "breite": 96,
+     "bf": 0.5,
+     "align": "mitte",
+     "unter": "oben Garten 1, unten Garten 2"
+    },
+    {
+     "typ": "bild",
+     "src": "bilder/schulgarten/fibel/gartentypen-2.webp",
+     "ratio": 1.356,
+     "breite": 89,
+     "bf": 0.5,
+     "align": "mitte",
+     "unter": "oben 3, Mitte 4, unten 5"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Garten",
+       "Das sehe ich",
+       "ernten",
+       "ausruhen",
+       "anschauen"
+      ],
+      [
+       "1 Schrebergarten",
+       "",
+       "☐",
+       "☐",
+       "☐"
+      ],
+      [
+       "2 Gemeinschaftsgarten",
+       "",
+       "☐",
+       "☐",
+       "☐"
+      ],
+      [
+       "3 Dachgarten",
+       "",
+       "☐",
+       "☐",
+       "☐"
+      ],
+      [
+       "4 Kräutergarten",
+       "",
+       "☐",
+       "☐",
+       "☐"
+      ],
+      [
+       "5 Bauerngarten",
+       "",
+       "☐",
+       "☐",
+       "☐"
+      ]
+     ],
+     "zl": 6,
+     "sp": 5,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "anw": "Was siehst du? Wofür ist der Garten da? Kreuze an."
+    },
+    {
+     "typ": "kasten",
+     "titel": "Wörter",
+     "text": "das Haus, der Rasen, der Baum, die Kisten, der Zaun, das Dach, die Blumen, die Kräuter, die Steine",
+     "stil": "tipp"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Familie Aydin hat keinen Garten. Sie will mit anderen Gemüse ziehen. Welcher Garten passt?",
+     "niveau": 1,
+     "z": 3,
+     "loesung": "Der Gemeinschaftsgarten, Garten 2."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welchen Garten möchtest du haben? Schreibe mit „weil“.",
+     "niveau": 2,
+     "z": 5,
+     "loesung": "Zum Beispiel: Ich möchte den Bauerngarten, weil dort viele bunte Blumen wachsen."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was kann ein Schulgarten noch, außer ernten und ausruhen?",
+     "niveau": 3,
+     "z": 4,
+     "loesung": "Zum Beispiel: Man kann dort Pflanzen und Tiere erforschen und lernen."
+    }
+   ]
+  }
+ ]
+}

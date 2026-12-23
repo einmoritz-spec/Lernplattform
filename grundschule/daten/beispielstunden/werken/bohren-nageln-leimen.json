@@ -1,0 +1,588 @@
+{
+ "thema": "werken/bohren-nageln-leimen",
+ "titel": "Gerade rein und es hält: Wir nageln einen Untersetzer",
+ "kurz": "Die Kinder finden heraus, wann ein Nagel gut sitzt, üben am Probeholz und fügen nach Skizze und Stückliste einen Untersetzer mit Holzleim und acht Nägeln.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Zwei Holzteile aus Weichholz durch Leimen und Nageln sachgerecht und sicher verbinden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-8",
+    "t": "das Nageln und/oder Schrauben"
+   }
+  },
+  "kinderziel": "Heute nagle ich so, dass der Nagel gerade sitzt, das Holz ganz bleibt und mein Untersetzer hält.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand eines Schnittbildes mit drei Nägeln",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die passende Nagellänge für zwei Leisten",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Nagel … passt, weil …“ und echten Nägeln zum Danebenhalten",
+     "erw": "mit einer Begründung auch für die beiden unpassenden Nägel und die Dicke der Leisten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Probeholz",
+     "mass": "sachgerecht und sicher",
+     "inhalt": "zwei Nägel gerade",
+     "op": "einschlagen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Nagelhalter aus Pappe und vorgestochenem Loch",
+     "erw": "mit freiem Halten des Nagels und dem Herausziehen eines krummen Nagels mit der Kneifzange"
+    },
+    "quelle": {
+     "id": "th26-we-8",
+     "t": "das Nageln und/oder Schrauben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Skizze und Stückliste",
+     "mass": "weitgehend selbstständig",
+     "inhalt": "die Teile eines Untersetzers mit Holzleim und Nägeln",
+     "op": "fügen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit angezeichneten und vorgestochenen Nagelpunkten und festem Partnerkind",
+     "erw": "mit selbst angerissenen Nagelpunkten nach der Skizze"
+    },
+    "quelle": {
+     "id": "th26-we-8",
+     "t": "das Kleben von Holzverbindungen mit Holzleim ausführen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Prüfkarte",
+     "mass": "nach festen Prüfpunkten",
+     "inhalt": "den eigenen Untersetzer",
+     "op": "beurteilen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Ankreuzen der Prüfpunkte und einem mündlichen Tipp",
+     "erw": "mit einer schriftlichen Begründung, wie ein Fehler entstanden ist und wie man ihn vermeidet"
+    },
+    "quelle": {
+     "id": "th26-we-8",
+     "t": "auf der Grundlage produkt- und prozessbezogener Kriterien das gefertigte Werkprodukt und den Arbeitsprozess reflektieren"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt drei vorbereitete Stücke in die Mitte: eine gespaltene Leiste, eine Verbindung mit unten herausstehender Nagelspitze und eine saubere Verbindung. Wartet.\nFragt: „Welches Stück würdest du in dein Zimmer legen? Was ist bei den anderen passiert?“\nZeigt den fertigen Untersetzer und nennt das Ziel.",
+    "kinder": "Beschreiben die Stücke, zum Beispiel „Das Holz ist gerissen“ oder „Da piekt der Nagel durch“.\nVermuten Gründe: „Der Nagel war zu lang“, „Zu nah am Rand“.\nWiederholen das Ziel mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Probestücke (gespalten, Spitze steht heraus, sauber)"
+     },
+     {
+      "typ": "frei",
+      "name": "fertiger Untersetzer als Muster"
+     }
+    ],
+    "kommentar": "Die Fehlerstücke liefern die Gütekriterien aus der Sache selbst: Kinder sehen, warum Länge und Platz des Nagels nicht gleichgültig sind."
+   },
+   {
+    "phase": "Erarbeitung der Nagelregeln",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt Blatt „Nagelprofi“ und je Paar eine Deckleiste, eine Unterleiste und Nägel in 16, 30 und 50 mm.\nFragt: „Welcher Nagel hält beide Leisten fest und piekt nicht?“\nSichert: Ein Drittel oben, zwei Drittel unten, Kopf bündig.\nMacht langsam vor und spricht mit: Hammer weit hinten halten, Nagel unten festhalten, erst leicht klopfen, dann die Hand weg und kräftiger schlagen.",
+    "kinder": "Halten die Nägel außen an die aufeinandergelegten Leisten und vergleichen.\nKreuzen auf dem Blatt an und begründen: „Nagel B passt, weil er beide Leisten hält und unten nicht herausschaut.“\nSehen beim Vormachen zu und sprechen die Schritte mit.\nBringen die Schritte auf dem Blatt in die richtige Reihenfolge.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Deckleiste 10 mm, Unterleiste 24 mm, Nägel 16, 30 und 50 mm"
+     },
+     {
+      "typ": "frei",
+      "name": "Hammer, Nagel und Probeholz zum Vormachen"
+     }
+    ],
+    "kommentar": "Erst am echten Material entscheiden, dann die Regel nennen. Das Mitsprechen beim Vormachen gibt den Kindern eine innere Anleitung für die eigenen Schläge.",
+    "auftrag": [
+     "6 Minuten",
+     "Haltet die drei Nägel an die Leisten, kreuzt an und nummeriert die Schritte.",
+     "Mit dem Nachbarkind",
+     "Echte Nägel und Leisten, Satzanfang an der Tafel",
+     "Fertig, wenn ein Nagel angekreuzt ist und alle Schritte eine Zahl haben.",
+     "Gemeinsam im Kreis und durch das Vormachen",
+     "Blatt „Nagelprofi“, Aufgaben 1 bis 3"
+    ]
+   },
+   {
+    "phase": "Übung am Probeholz",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt Werkzeug aus und wiederholt die Regeln: Hammer nur am Platz heben, Abstand zum Nachbarn, Werkstück auf der Unterlage.\nBeobachtet die Handhaltung und hilft gezielt: „Schau auf den Nagelkopf, nicht auf den Hammer.“\nZeigt bei Bedarf den Nagelhalter aus Pappe und das Herausziehen mit der Kneifzange.",
+    "kinder": "Schlagen zwei Nägel in ihr Probeholz, mindestens eine Armlänge vom Nachbarn entfernt.\nPrüfen zu zweit: Sitzt der Nagel gerade? Ist der Kopf bündig? Ist das Holz ganz?\nHolen die Lehrkraft, bevor sie mit dem Untersetzer beginnen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind: Probeholz (Fichte oder Kiefer), 4 Nägel 30 mm, Hammer, Unterlage"
+     },
+     {
+      "typ": "frei",
+      "name": "Kneifzange, eingeschnittene Pappstreifen, Vorstecher bei der Lehrkraft"
+     }
+    ],
+    "kommentar": "Die ersten Schläge gelingen selten gerade. Am Probeholz kostet ein Fehler nichts, und jedes Kind erreicht eine sichere Haltung, bevor das Werkstück beginnt.",
+    "auftrag": [
+     "10 Minuten",
+     "Schlage zwei Nägel gerade ein.",
+     "Allein, das Nachbarkind prüft",
+     "Nagelhalter aus Pappe, vorgestochenes Loch",
+     "Fertig, wenn zwei Nägel gerade und bündig sitzen.",
+     "Prüfe mit dem Nachbarkind und zeige dein Probeholz.",
+     "Probeholz und Hammer"
+    ]
+   },
+   {
+    "phase": "Planung",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt das Muster und verteilt Blatt „Mein Untersetzer“.\nFragt: „Welche Teile brauchst du? Wie viele davon?“\nLässt an der Skizze klären, warum die Nägel abwechselnd weiter außen und weiter innen sitzen.\nLegt mit den Kindern den Ablauf fest: Teile legen, Nagelpunkte anzeichnen, Leim auftragen, nageln, prüfen.",
+    "kinder": "Lesen die Skizze und füllen die Stückliste aus: 4 Deckleisten, 2 Unterleisten, 8 Nägel.\nErklären: „Wenn alle Nägel in einer Linie sitzen, kann das Holz spalten.“\nNennen die Arbeitsschritte in der richtigen Reihenfolge.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "ablauf",
+      "name": "Arbeitsablauf an der Tafel"
+     }
+    ],
+    "kommentar": "Skizze und Stückliste verlagern das Nachdenken vor das Werkzeug. Danach können die Kinder selbstständig arbeiten und sich selbst kontrollieren."
+   },
+   {
+    "phase": "Fertigung",
+    "min": 30,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt Material nach Stückliste aus.\nBegleitet die Paare: erst alles trocken auflegen lassen, dann wenig Leim auf die Unterleisten, Deckleisten ausrichten, die beiden äußeren Leisten zuerst nageln.\nSticht für Basis-Paare die Löcher vor und prüft vor dem ersten Nagel die Lage.\nRuft fünf Minuten vor Schluss zum Aufräumen auf.",
+    "kinder": "Holen ihre Teile, legen den Untersetzer trocken auf und zeichnen die acht Nagelpunkte an.\nTragen Holzleim auf, legen die Deckleisten mit 2 cm Abstand auf und nageln; ein Kind hält und prüft, das andere schlägt, beim nächsten Untersetzer wird getauscht.\nRäumen Werkzeug an seinen Platz und fegen den Tisch ab.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind: 4 Deckleisten (18 cm × 3 cm × 1 cm), 2 Unterleisten (18 cm × 4,8 cm × 2,4 cm), 8 Nägel 30 mm"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Hammer, Unterlage, Lineal, Bleistift, Holzleim, feuchter Lappen"
+     },
+     {
+      "typ": "frei",
+      "name": "Vorstecher und Nagelbohrer bei der Lehrkraft"
+     }
+    ],
+    "kommentar": "Der Leim verhindert, dass sich die Leisten um den einzelnen Nagel drehen, der Nagel hält sofort und ersetzt die Zwinge. Nur ein Kind des Paares hämmert, so bleibt es ruhig und sicher.",
+    "auftrag": [
+     "30 Minuten",
+     "Baut nacheinander beide Untersetzer nach der Skizze.",
+     "Zu zweit: ein Kind nagelt, ein Kind hält und prüft",
+     "Skizze, Stückliste, Ablauf an der Tafel, angezeichnete Punkte",
+     "Fertig, wenn bei jedem Untersetzer acht Nägel bündig sitzen und nichts wackelt.",
+     "Prüftabelle auf dem Blatt „Mein Untersetzer“",
+     "Untersetzer aus sechs Leisten"
+    ]
+   },
+   {
+    "phase": "Kontrolle",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Selbstkontrolle",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bittet, die Prüfkarte auszufüllen, und fragt: „Wo hat es gut geklappt, wo nicht? Woran lag es?“\nHilft, Fehler zu reparieren: krummen Nagel ziehen und neu setzen.",
+    "kinder": "Prüfen ihren Untersetzer an den Prüfpunkten, kreuzen an und zeigen dem Partnerkind eine gelungene Stelle.\nSchreiben oder sagen einen Tipp für das nächste Nageln.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Kneifzange"
+     }
+    ],
+    "kommentar": "Die Prüfpunkte machen die Qualität sichtbar, ohne die Kinder untereinander zu vergleichen. Fehler werden als behebbar erlebt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt einen Untersetzer und die Fehlerstücke vom Anfang nebeneinander.\nFragt: „Welchen Rat gibst du jemandem, der zum ersten Mal nagelt?“\nLässt mit dem Daumen einschätzen: „Ich kann einen Nagel gerade einschlagen.“\nStellt kurz in Aussicht, die Untersetzer später zu schleifen und zu schützen.",
+    "kinder": "Stellen ihre Untersetzer in den Kreis.\nNennen einen Rat, zum Beispiel „Erst leicht klopfen“ oder „Nicht zu nah am Rand“.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fertige Untersetzer"
+     },
+     {
+      "typ": "frei",
+      "name": "Fehlerstücke vom Einstieg"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die Fehlerstücke zeigt, dass die Kinder deren Ursachen jetzt benennen können. Die Daumenprobe zeigt, wer noch einmal am Probeholz üben sollte."
+   }
+  ],
+  "material": "Für jedes Kind: 4 Deckleisten aus Fichte oder Kiefer (18 cm × 3 cm × 1 cm), 2 Unterleisten (18 cm × 4,8 cm × 2,4 cm), 8 Nägel 30 mm und 4 Nägel für das Probeholz, ein Probeholz, Blätter „Nagelprofi“ und „Mein Untersetzer“\nFür jedes Paar: Hammer, Unterlage, Lineal, Bleistift, Holzleim, feuchter Lappen, zum Entscheiden Deckleiste, Unterleiste und Nägel in 16, 30 und 50 mm\nFür die Lehrkraft: Muster, drei Probestücke für den Einstieg, Kneifzange, Vorstecher, Nagelbohrer, eingeschnittene Pappstreifen, Timer\nVorher ausprobieren: Einen Untersetzer mit genau diesem Holz und diesen Nägeln bauen und prüfen, dass keine Spitze heraussteht.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: einen Nagel passend wählen, an die richtige Stelle setzen und gerade einschlagen. Der Holzleim unterstützt die Verbindung, Bohren und Schrauben folgen in eigenen Stunden.\n– Zwei Untersetzer je Paar sind vorgesehen, damit jedes Kind einmal hämmert und einmal hält.\n\nDifferenzierung\n– Basis: Nagelhalter aus Pappe, vorgestochene Löcher, angezeichnete Punkte, nur die beiden äußeren Deckleisten selbst nageln.\n– Erweitert: Nagelpunkte selbst anreißen, Löcher mit dem Nagelbohrer vorbereiten und vergleichen, ob das Holz weniger spaltet.\n– Sprache: Hammer, Nagel, Kopf, Spitze, bündig, spalten und Unterlage mit Gegenstand oder Bild zeigen.\n\nSicherheit\n– Vor der Stunde Werkraumregeln wiederholen; Abstand zum Nachbarkind, der Hammer bleibt am Arbeitsplatz.\n– Den Hammer weit hinten halten, den Nagel unten festhalten, erst leicht schlagen.\n– Vorstecher nur unter Aufsicht und nach eigener Belehrung; nie mit dem Hammer auf den Vorstecher schlagen.\n– Nägel in einer Schale ausgeben, nie in den Mund nehmen; lange Haare zusammenbinden.\n– Holzleim nach Herstellerangaben verwenden.\n\nWenn die Zeit knapp wird\n– Jedes Paar baut nur einen Untersetzer und wechselt nach jedem zweiten Nagel; der zweite folgt in der nächsten Stunde.",
+  "sachanalyse": "Nageln\n– Die Nagellänge richtet sich nach der Materialstärke: etwa ein Drittel des Nagels sitzt im oberen und zwei Drittel im unteren Werkstück, der Kopf schließt bündig ab [[urwfha]]\n– Zum Rand des Werkstücks hält man etwa fünfmal den Nageldurchmesser Abstand [[urwfha]]\n– Der Hammer wird weit am Stielende gehalten, der Nagel unten festgehalten und zuerst nur leicht geschlagen [[hhholz]]\n– Kleine Nägel lassen sich mit einem eingeschnittenen Pappstreifen halten [[hhholz]]\nLeimen und Spannen\n– Geleimte kleine Teile werden mit Leim- oder Klemmzwingen gespannt, bis der Kleber abgebunden hat [[lihhwz]]\nVorbohren und andere Verbindungen\n– Der Vorstecher wird zuerst flach angesetzt, dann senkrecht gestellt und kräftig gedrückt, ohne Hammerschläge [[lihhwz]]\n– Beim Nagelbohrer liegt das Werkstück auf einer Unterlage, die das Ausreißen verringert, und wird nie mit der anderen Hand gehalten [[lihhwz]]\n– Beim Schrauben muss der Schraubendreher zur Schraube passen, beim Eindrehen wird nicht zusätzlich gedrückt [[lihhwz]]\n– Der Vorstecher bereitet größere Bohrungen vor und verlangt Aufsicht und eine eigene Belehrung [[swk 39–43]]\n– Die Tischbohrmaschine ist in der Handreichung ein Arbeitsmittel für Lehrende [[swk 28, 43]]",
+  "lernvoraussetzungen": "Die Kinder kennen Hammer und Nagel aus dem Alltag und haben mit dem Lineal gemessen. Die Werkraumregeln sind besprochen. Das gezielte Nageln, das Lesen einer einfachen Skizze und eine Stückliste sind für viele neu und werden in der Stunde angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen in Zentimetern mit dem Lineal abmessen und anzeichnen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "die Werkraumregeln beim Umgang mit Werkzeug einhalten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "sich mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je länger der Nagel, desto besser hält er."
+    },
+    {
+     "t": "Ein Nagel geht am besten mit sehr kräftigen Schlägen von Anfang an hinein."
+    },
+    {
+     "t": "Es ist egal, an welcher Stelle der Nagel sitzt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nagelhalter, vorgestochene Löcher und angezeichnete Punkte für Kinder mit feinmotorischen Schwierigkeiten bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Anreißen nach Skizze und Vorbohren mit dem Nagelbohrer als Zusatz für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Werkzeugwörter mit Gegenstand und Wortkarte an die Tafel bringen",
+     "art": "sprache"
+    },
+    {
+     "t": "Leisten und Nägel vorher zuschneiden, abzählen und je Paar in einer Kiste bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können anhand eines Schnittbildes mit drei Nägeln mit eigenen Worten die passende Nagellänge für zwei Leisten begründen.",
+   "Die Schülerinnen und Schüler können am Probeholz sachgerecht und sicher zwei Nägel gerade einschlagen.",
+   "Die Schülerinnen und Schüler können mit Skizze und Stückliste weitgehend selbstständig die Teile eines Untersetzers mit Holzleim und Nägeln fügen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Prüfkarte nach festen Prüfpunkten den eigenen Untersetzer beurteilen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Nagelprofi",
+   "s": {
+    "titel": "Nagelprofi: Welcher Nagel passt?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20252%22%20width%3D%22560%22%20height%3D%22252%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%2210%22%20y%3D%2260%22%20width%3D%22160%22%20height%3D%2230%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2290%22%20width%3D%22160%22%20height%3D%2272%22%20rx%3D%220%22%20fill%3D%22%23dfa96a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2290%22%20y1%3D%2260%22%20x2%3D%2290%22%20y2%3D%22100%22%20stroke%3D%22%235b6472%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpolygon%20points%3D%2286.5%2C99%2093.5%2C99%2090%2C108%22%20fill%3D%22%235b6472%22/%3E%3Crect%20x%3D%2276%22%20y%3D%2254%22%20width%3D%2228%22%20height%3D%228%22%20rx%3D%222%22%20fill%3D%22%235b6472%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%22244%22%20text-anchor%3D%22middle%22%20font-size%3D%2226%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ENagel%20A%3C/text%3E%3Crect%20x%3D%22200%22%20y%3D%2260%22%20width%3D%22160%22%20height%3D%2230%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22200%22%20y%3D%2290%22%20width%3D%22160%22%20height%3D%2272%22%20rx%3D%220%22%20fill%3D%22%23dfa96a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22280%22%20y1%3D%2260%22%20x2%3D%22280%22%20y2%3D%22142%22%20stroke%3D%22%235b6472%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpolygon%20points%3D%22276.5%2C141%20283.5%2C141%20280%2C150%22%20fill%3D%22%235b6472%22/%3E%3Crect%20x%3D%22266%22%20y%3D%2254%22%20width%3D%2228%22%20height%3D%228%22%20rx%3D%222%22%20fill%3D%22%235b6472%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22280%22%20y%3D%22244%22%20text-anchor%3D%22middle%22%20font-size%3D%2226%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ENagel%20B%3C/text%3E%3Crect%20x%3D%22390%22%20y%3D%2260%22%20width%3D%22160%22%20height%3D%2230%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22390%22%20y%3D%2290%22%20width%3D%22160%22%20height%3D%2272%22%20rx%3D%220%22%20fill%3D%22%23dfa96a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22470%22%20y1%3D%2260%22%20x2%3D%22470%22%20y2%3D%22202%22%20stroke%3D%22%235b6472%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpolygon%20points%3D%22466.5%2C201%20473.5%2C201%20470%2C210%22%20fill%3D%22%235b6472%22/%3E%3Crect%20x%3D%22456%22%20y%3D%2254%22%20width%3D%2228%22%20height%3D%228%22%20rx%3D%222%22%20fill%3D%22%235b6472%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22470%22%20y%3D%22244%22%20text-anchor%3D%22middle%22%20font-size%3D%2226%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ENagel%20C%3C/text%3E%3Cline%20x1%3D%2210%22%20y1%3D%22162%22%20x2%3D%22550%22%20y2%3D%22162%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E",
+     "ratio": 0.45,
+     "breite": 78,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Oben liegt die dünne Deckleiste, unten die dicke Unterleiste. Die Nägel sind eingeschlagen."
+    },
+    {
+     "typ": "auswahl",
+     "anw": "Kreuze an.",
+     "text": "Welcher Nagel passt?\n- Nagel A\n+ Nagel B\n- Nagel C",
+     "nebeneinander": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum passt dieser Nagel? Schreibe einen Satz.",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "Er hält beide Leisten, sein Kopf ist bündig und die Spitze schaut unten nicht heraus."
+    },
+    {
+     "typ": "ordnen",
+     "anw": "Nummeriere die Schritte beim Nageln.",
+     "geschichte": "eigen",
+     "text": "Ich lege das Holz auf die Unterlage.\nIch halte den Nagel unten fest.\nIch klopfe zuerst nur leicht.\nSteht der Nagel, nehme ich die Hand weg.\nIch schlage kräftiger, bis der Kopf bündig ist."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zum Weiterdenken: Was ist bei Nagel A und was bei Nagel C falsch?",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "A ist zu kurz und hält in der unteren Leiste kaum. C ist zu lang und die Spitze steht unten heraus."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Untersetzer",
+   "s": {
+    "titel": "Mein Untersetzer",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20800%20450%22%20width%3D%22800%22%20height%3D%22450%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%2260%22%20y%3D%2230%22%20width%3D%22360%22%20height%3D%2260%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2260%22%20y%3D%22130%22%20width%3D%22360%22%20height%3D%2260%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2260%22%20y%3D%22230%22%20width%3D%22360%22%20height%3D%2260%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2260%22%20y%3D%22330%22%20width%3D%22360%22%20height%3D%2260%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2260%22%20y%3D%2230%22%20width%3D%2296%22%20height%3D%22360%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2210%207%22/%3E%3Crect%20x%3D%22324%22%20y%3D%2230%22%20width%3D%2296%22%20height%3D%22360%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2210%207%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2260%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%2260%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22160%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22360%22%20cy%3D%22160%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%22260%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22260%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22360%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22360%22%20cy%3D%22360%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Cline%20x1%3D%2260%22%20y1%3D%22410%22%20x2%3D%22420%22%20y2%3D%22410%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2260%22%20y1%3D%22400%22%20x2%3D%2260%22%20y2%3D%22420%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22420%22%20y1%3D%22400%22%20x2%3D%22420%22%20y2%3D%22420%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22240%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%3E18%20cm%3C/text%3E%3Cline%20x1%3D%22440%22%20y1%3D%2230%22%20x2%3D%22440%22%20y2%3D%2290%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22430%22%20y1%3D%2230%22%20x2%3D%22450%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22430%22%20y1%3D%2290%22%20x2%3D%22450%22%20y2%3D%2290%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22456%22%20y%3D%2268%22%20text-anchor%3D%22start%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%3E3%20cm%3C/text%3E%3Cline%20x1%3D%22440%22%20y1%3D%2290%22%20x2%3D%22440%22%20y2%3D%22130%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22430%22%20y1%3D%22130%22%20x2%3D%22450%22%20y2%3D%22130%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22456%22%20y%3D%22118%22%20text-anchor%3D%22start%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%3E2%20cm%3C/text%3E%3Ctext%20x%3D%22540%22%20y%3D%2260%22%20text-anchor%3D%22start%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ESkizze%20von%20oben%3C/text%3E%3Crect%20x%3D%22540%22%20y%3D%22100%22%20width%3D%2260%22%20height%3D%2230%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22616%22%20y%3D%22125%22%20text-anchor%3D%22start%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3EDeckleiste%3C/text%3E%3Crect%20x%3D%22540%22%20y%3D%22160%22%20width%3D%2260%22%20height%3D%2230%22%20rx%3D%220%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22616%22%20y%3D%22185%22%20text-anchor%3D%22start%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3EUnterleiste%3C/text%3E%3Ctext%20x%3D%22616%22%20y%3D%22218%22%20text-anchor%3D%22start%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3E%28darunter%29%3C/text%3E%3Ccircle%20cx%3D%22570%22%20cy%3D%22262%22%20r%3D%228%22%20fill%3D%22%231e2633%22/%3E%3Ctext%20x%3D%22616%22%20y%3D%22272%22%20text-anchor%3D%22start%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3ENagel%3C/text%3E%3C/svg%3E",
+     "ratio": 0.5625,
+     "breite": 58,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Teil (lies die Skizze)",
+       "Maße",
+       "Anzahl"
+      ],
+      [
+       "Deckleiste",
+       "18 cm lang, 3 cm breit, 1 cm dick",
+       "[4]"
+      ],
+      [
+       "Unterleiste",
+       "18 cm lang, 4,8 cm breit, 2,4 cm dick",
+       "[2]"
+      ],
+      [
+       "Nagel",
+       "3 cm lang",
+       "[8]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 6
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Prüfe deinen Untersetzer",
+       "ja",
+       "noch nicht"
+      ],
+      [
+       "Alle Nagelköpfe sind bündig.",
+       "",
+       ""
+      ],
+      [
+       "Unten schaut keine Spitze heraus.",
+       "",
+       ""
+      ],
+      [
+       "Kein Holz ist gespalten.",
+       "",
+       ""
+      ],
+      [
+       "Keine Leiste wackelt.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 6
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe einen Tipp für das nächste Nageln.",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "Zum Beispiel: Erst leicht klopfen und auf den Nagelkopf schauen."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zum Weiterdenken: Warum sitzen die Nägel nicht alle in einer geraden Linie?",
+     "niveau": 3,
+     "z": 1,
+     "loesung": "In einer Linie spaltet das Holz leichter."
+    },
+    {
+     "typ": "selbst",
+     "text": "So sicher kann ich jetzt nageln:",
+     "art": "sterne"
+    }
+   ]
+  }
+ ]
+}

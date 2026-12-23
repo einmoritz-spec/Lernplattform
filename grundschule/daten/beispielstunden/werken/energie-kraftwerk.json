@@ -1,0 +1,428 @@
+{
+ "thema": "werken/energie-kraftwerk",
+ "titel": "Aus der Steckdose? Der lange Weg des Stroms",
+ "kurz": "Die Kinder erzeugen durch Drehen Strom, legen mit Karten den Weg vom Kraftwerk ins Haus und ordnen Anlagen ihrem Antrieb zu.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Den Weg der Elektroenergie vom Kraftwerk bis zum Verbraucher beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-14",
+    "t": "den Weg der Elektroenergie vom Kraftwerk bis zum Verbraucher"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welchen Weg der Strom bis zu unserer Steckdose geht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Modell mit Motor und Lämpchen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass durch Drehen Strom entsteht"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern drehen, Motor und leuchten",
+     "erw": "mit dem Vergleich zum Wasserrad im Kraftwerk"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den fünf Wegkarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Weg des Stroms vom Kraftwerk bis zum Haus",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit der Tippkarte und vorgegebener erster Karte",
+     "erw": "mit einer eigenen Erklärung zu jeder Station"
+    },
+    "quelle": {
+     "id": "th26-we-14",
+     "t": "den Weg der Elektroenergie vom Kraftwerk bis zum Verbraucher"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Beschreibungen auf dem Arbeitsblatt",
+     "mass": "richtig",
+     "inhalt": "vier Stromanlagen ihrem Antrieb",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den Antrieben Wasser und Wind zuerst",
+     "erw": "mit einer Erklärung, wie Wind oder Regen mit der Sonne zusammenhängen"
+    },
+    "quelle": {
+     "id": "th26-we-14",
+     "t": "wichtige Energieträger nennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der gelegten Wegkarten",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der Satz „Der Strom kommt aus der Steckdose“ noch nicht alles erklärt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Strom kommt aus der Steckdose, aber vorher …“",
+     "erw": "mit dem Weg in eigenen Worten und einem Vergleich von zwei Antrieben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt ein Ladekabel mit Stecker in die Kreismitte, ohne es einzustecken, und wartet.\nFragt: „Woher kommt der Strom, der das Tablet lädt?“\nLässt die Kinder auf einen Zettel zeichnen, was sie hinter der Wand vermuten. Sammelt die Zettel an der Tafel.\nSchreibt die Forscherfrage an: Woher kommt der Strom?\nStellt klar: An der echten Steckdose wird nie etwas untersucht, 230 Volt können tödlich sein.",
+    "kinder": "Äußern Vermutungen, zum Beispiel „Aus der Steckdose“ oder „Aus einem Kraftwerk“.\nZeichnen ihre Vorstellung und erklären zwei Bilder.\nWiederholen die Regel für die Steckdose.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ladekabel mit Stecker (nicht eingesteckt)"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel und Stifte, Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Die Zeichnungen holen die Vorstellung hervor, dass der Strom in der Wand beginnt. Sie bleiben hängen, damit die Kinder sie am Ende selbst verbessern können."
+   },
+   {
+    "phase": "Erkundung",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt einen kleinen Motor mit Lämpchen (LED) an den beiden Anschlüssen. Keine Batterie.\nFragt: „Kann die Lampe ohne Batterie leuchten? Was müsste passieren?“\nDreht die Welle schnell an und lässt einige Kinder selbst drehen.\nFragt: „Was macht den Strom?“ Führt das Wort Generator ein.\nSchlägt die Brücke: Im Kraftwerk dreht sich auch etwas, nur viel größer.",
+    "kinder": "Vermuten und beobachten: Die LED leuchtet beim Drehen.\nDrehen reihum die Welle.\nErklären: „Wenn man dreht, entsteht Strom.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kleiner Gleichstrommotor mit Low-Current-LED (vorher ausprobieren)"
+     },
+     {
+      "typ": "frei",
+      "name": "Ersatz: Kurbeltaschenlampe"
+     }
+    ],
+    "kommentar": "Die Kinder erleben, dass eine Bewegung Strom erzeugen kann. Ohne diese Erfahrung bleibt das Kraftwerk ein leeres Wort auf einer Karte."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt je Paar das Wegkartenblatt und zwei Scheren.\nLiest die fünf Karten einmal laut vor und klärt Höchstspannung als „sehr hohe Spannung für weite Wege“.\nGeht herum und fragt: „Wo war der Strom vorher? Warum liegt diese Karte dort?“\nZeigt danach den Weg auf dem Bild „Der Weg des Stroms“ zum Vergleich.",
+    "kinder": "Schneiden die Karten aus und legen den Weg vom Kraftwerk bis zum Haus.\nErklären einander jede Station mit einem Satz.\nVergleichen ihre Reihe mit dem Bild und tauschen bei Bedarf Karten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Bild „Der Weg des Stroms“ von der Themenseite der App"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/energie-kraftwerk?abschnitt=spiele",
+      "name": "Weg-des-Stroms-Kette"
+     }
+    ],
+    "kommentar": "Die Karten lassen sich verschieben. So können die Kinder ihre Reihenfolge ändern, ohne einen Fehler zu radieren, und müssen jede Entscheidung dem Partner erklären.",
+    "auftrag": [
+     "10 Minuten",
+     "Schneidet aus, legt den Weg und erklärt jede Karte.",
+     "Zu zweit",
+     "Tippkarte auf dem Blatt, Bild an der Tafel zum Schluss",
+     "Fertig, wenn alle fünf Karten liegen und jede erklärt ist.",
+     "Vergleicht mit dem Bild „Der Weg des Stroms“.",
+     "Wegkarten: Vom Kraftwerk ins Haus"
+    ]
+   },
+   {
+    "phase": "Vertiefung",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Im Kraftwerk dreht sich etwas. Was kann es antreiben?“\nZeigt an der Tafel das Wort Turbine mit einem einfachen Rad.\nLässt das Arbeitsblatt bearbeiten: Lückentext und Verbinden.",
+    "kinder": "Nennen Wind, Wasser und Dampf.\nFüllen den Lückentext aus und verbinden die Anlagen mit ihrem Antrieb.\nSchnelle Kinder bearbeiten die Sternaufgaben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Der Lückentext sichert die Reihenfolge, das Verbinden ergänzt die Energiequellen. Die Solarzelle ist bewusst dabei, weil bei ihr nichts gedreht wird und die Kinder genau hinschauen müssen.",
+    "auftrag": [
+     "7 Minuten",
+     "Setze die Wörter ein und verbinde die Anlagen mit ihrem Antrieb.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Wortspeicher, Wegkarten auf dem Tisch",
+     "Fertig, wenn alle Lücken voll und alle Linien gezogen sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Woher kommt der Strom?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hängt eine Zeichnung vom Anfang an die Tafel und fragt: „Was würdest du jetzt dazuzeichnen?“\nLässt den Satz „Der Strom kommt aus der Steckdose, aber vorher …“ beenden.\nDaumenprobe: „Ich kann den Weg des Stroms erklären.“\nGibt den Ausblick: „Nächstes Mal schauen wir, welche Energiequellen nie ausgehen.“",
+    "kinder": "Ergänzen Kraftwerk, Leitungen und Umspannwerk an der Zeichnung.\nBeenden den Satz, zum Beispiel „… war er im Kraftwerk und in den Leitungen“.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zeichnungen vom Einstieg"
+     }
+    ],
+    "kommentar": "Die eigene erste Zeichnung zu verbessern zeigt den Lernzuwachs ohne Test. Die Daumenprobe zeigt, wer den Weg noch einmal mit den Karten legen sollte."
+   }
+  ],
+  "material": "Für die Lehrkraft: Ladekabel mit Stecker (nicht eingesteckt), kleiner Gleichstrommotor mit Low-Current-LED oder Kurbeltaschenlampe, großes Bild „Der Weg des Stroms“ von der Themenseite der App, Zettel für die Vermutungen\nFür jedes Paar: Wegkartenblatt, zwei Scheren, Umschlag für die Karten\nFür jedes Kind: Blatt „Woher kommt der Strom?“, Stifte\nVorher ausprobieren: Leuchtet die LED beim Drehen der Motorwelle? Polung prüfen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Gedanke zählt: Der Strom wird erzeugt und dann durch Leitungen gebracht. Die Steckdose ist nur das Ende des Weges.\n– Stromsparen und die Vor- und Nachteile der Energiequellen folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: erste Karte vorgeben, Tippkarte, Satzanfang in der Reflexion, nur die ersten zwei Antriebe verbinden.\n– Erweitert: jede Station mit eigenen Worten erklären, Sternaufgaben zum Zusammenhang von Sonne, Wind und Regen.\n– Sprache: Kraftwerk, Umspannwerk, Leitung und Turbine mit Bild an die Tafel hängen.\n\nSicherheit\n– Nie an Steckdosen, Kabeln aus der Wand oder Geräten mit Netzstecker experimentieren. In der Stunde bleibt alles ohne Netzstrom.\n– Die Erzeugung mit dem Motor ist ungefährlich, die Finger bleiben von der drehenden Welle weg.\n\nWenn die Zeit knapp wird\n– Die Lehrkraft zeigt den Motor selbst ohne Mitdrehen der Kinder, die Sternaufgaben werden zur Zusatzaufgabe der nächsten Stunde.",
+  "sachanalyse": "Der Weg des Stroms\n– Höchstspannung (220 oder 380 Kilovolt) bringt den Strom im Übertragungsnetz weit, über Umspannwerke kommt er in die Verteilnetze [[bmwenetz]]\n– Private Haushalte hängen am Niederspannungsnetz mit 230 oder 400 Volt [[bmwenetz]]\nWie im Kraftwerk Strom entsteht\n– Im Kohle- oder Gaskraftwerk wird mit der Verbrennungswärme Dampf erzeugt [[spenerg]]\n– Der Dampf treibt eine Turbine an [[uiuerz]]\n– Wasserkraftwerke werden vom Wasser aus Flüssen oder Stauseen angetrieben, Windanlagen vom Wind [[uiuerz]]\n– Eine Solarzelle wandelt Sonnenstrahlung direkt in elektrische Energie um [[leiee]]\n– Wind und Wasserkraft gehen auf die Sonne zurück, die ungleich erwärmt und Wasser verdunsten lässt [[uiuerz]]\nVom Motor zum Generator\n– In der Wasserkraftanlage der Handreichung dient ein Motor als Generator, angeschlossen ist eine Low-Current-LED [[swk 26]]\nSicherheit\n– Schon 230 Volt Netzspannung können tödlich sein [[suvast]]",
+  "lernvoraussetzungen": "Die Kinder kennen Stecker, Steckdose und Batterie aus dem Alltag. Dass Strom erzeugt wird und durch ein Leitungsnetz kommt, ist vielen neu. Schneiden und Zuordnen nach Anleitung sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit der Schere Karten ausschneiden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit eine Reihenfolge aushandeln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Wörter wie Strom, Stecker und Kabel sicher verwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Strom kommt aus der Steckdose.",
+     "b": [
+      "bmwenetz"
+     ]
+    },
+    {
+     "t": "Alle Kraftwerke brauchen Feuer.",
+     "b": [
+      "uiuerz"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tippkarte und vorgegebene erste Karte für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben zu Sonne, Wind und Regen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Bild an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Motor und LED vor der Stunde testen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Modell mit Motor und Lämpchen mit eigenen Worten beschreiben, dass durch Drehen Strom entsteht.",
+   "Die Schülerinnen und Schüler können mit den fünf Wegkarten in der richtigen Reihenfolge den Weg des Stroms vom Kraftwerk bis zum Haus legen.",
+   "Die Schülerinnen und Schüler können anhand der Beschreibungen auf dem Arbeitsblatt richtig vier Stromanlagen ihrem Antrieb zuordnen.",
+   "Die Schülerinnen und Schüler können am Beispiel der gelegten Wegkarten nachvollziehbar begründen, warum der Satz „Der Strom kommt aus der Steckdose“ noch nicht alles erklärt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wegkarten: Vom Kraftwerk ins Haus",
+   "s": {
+    "titel": "Der Weg des Stroms",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schneidet die fünf Karten aus. Legt den Weg des Stroms. Womit fängt er an?",
+     "niveau": 1,
+     "z": 0,
+     "loesung": "Kraftwerk, Höchstspannungsleitung, Umspannwerk, Leitungen im Ort, Haus"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20412%22%20width%3D%22600%22%20height%3D%22412%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22290%22%20height%3D%22128%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cg%20transform%3D%22translate%2816%2C14%29%22%3E%3Crect%20x%3D%2280%22%20y%3D%2230%22%20width%3D%22100%22%20height%3D%2242%22%20rx%3D%223%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2295%22%20y1%3D%2230%22%20x2%3D%2295%22%20y2%3D%226%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%2210%22%20r%3D%225%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22113%22%20y1%3D%2230%22%20x2%3D%22113%22%20y2%3D%226%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22113%22%20cy%3D%2210%22%20r%3D%225%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22131%22%20y1%3D%2230%22%20x2%3D%22131%22%20y2%3D%226%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22131%22%20cy%3D%2210%22%20r%3D%225%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22149%22%20y1%3D%2230%22%20x2%3D%22149%22%20y2%3D%226%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22149%22%20cy%3D%2210%22%20r%3D%225%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22167%22%20y1%3D%2230%22%20x2%3D%22167%22%20y2%3D%226%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22167%22%20cy%3D%2210%22%20r%3D%225%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Ctext%20x%3D%22147%22%20y%3D%22104%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Edas%20Umspannwerk%3C/text%3E%3Ctext%20x%3D%22147%22%20y%3D%22122%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EHier%20wird%20die%20Spannung%20ge%C3%A4ndert.%3C/text%3E%3Crect%20x%3D%22308%22%20y%3D%222%22%20width%3D%22290%22%20height%3D%22128%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cg%20transform%3D%22translate%28322%2C14%29%22%3E%3Crect%20x%3D%2280%22%20y%3D%2232%22%20width%3D%22100%22%20height%3D%2240%22%20rx%3D%222%22%20fill%3D%22%23fff7ed%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M70%2034%20L130%202%20L190%2034%20Z%22%20fill%3D%22%23e0523a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%2294%22%20y%3D%2244%22%20width%3D%2224%22%20height%3D%2228%22%20rx%3D%221%22%20fill%3D%22%23c98a4b%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22138%22%20y%3D%2242%22%20width%3D%2230%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23fde68a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22147%22%20cy%3D%2255%22%20r%3D%223%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22159%22%20cy%3D%2255%22%20r%3D%223%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Ctext%20x%3D%22453%22%20y%3D%22104%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Edas%20Haus%3C/text%3E%3Ctext%20x%3D%22453%22%20y%3D%22122%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EHier%20steckt%20die%20Steckdose%20in%20der%20Wand.%3C/text%3E%3Crect%20x%3D%222%22%20y%3D%22142%22%20width%3D%22290%22%20height%3D%22128%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cg%20transform%3D%22translate%2816%2C154%29%22%3E%3Cpath%20d%3D%22M108%2072%20L130%202%20L152%2072%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22102%22%20y1%3D%2216%22%20x2%3D%22158%22%20y2%3D%2216%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22106%22%20y1%3D%2232%22%20x2%3D%22154%22%20y2%3D%2232%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22117%22%20y1%3D%2244%22%20x2%3D%22145%22%20y2%3D%2262%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22143%22%20y1%3D%2244%22%20x2%3D%22115%22%20y2%3D%2262%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M10%2024%20Q55%2046%20102%2016%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M158%2016%20Q205%2046%20252%2024%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%22147%22%20y%3D%22244%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Edie%20H%C3%B6chstspannungsleitung%3C/text%3E%3Ctext%20x%3D%22147%22%20y%3D%22262%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3ESie%20bringt%20den%20Strom%20sehr%20weit.%3C/text%3E%3Crect%20x%3D%22308%22%20y%3D%22142%22%20width%3D%22290%22%20height%3D%22128%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cg%20transform%3D%22translate%28322%2C154%29%22%3E%3Crect%20x%3D%2270%22%20y%3D%2230%22%20width%3D%22110%22%20height%3D%2242%22%20rx%3D%223%22%20fill%3D%22%2394a3b8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M95%2030%20L101%202%20H119%20L125%2030%22%20fill%3D%22%23cbd5e1%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M145%2030%20V8%20H162%20V30%22%20fill%3D%22%23cbd5e1%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M110%200%20q10%20-10%204%20-16%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%22453%22%20y%3D%22244%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Edas%20Kraftwerk%3C/text%3E%3Ctext%20x%3D%22453%22%20y%3D%22262%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EHier%20wird%20der%20Strom%20erzeugt.%3C/text%3E%3Crect%20x%3D%22155%22%20y%3D%22282%22%20width%3D%22290%22%20height%3D%22128%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cg%20transform%3D%22translate%28169%2C294%29%22%3E%3Cline%20x1%3D%2250%22%20y1%3D%2272%22%20x2%3D%2250%22%20y2%3D%2214%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2236%22%20y1%3D%2220%22%20x2%3D%2264%22%20y2%3D%2220%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22130%22%20y1%3D%2272%22%20x2%3D%22130%22%20y2%3D%2214%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22116%22%20y1%3D%2220%22%20x2%3D%22144%22%20y2%3D%2220%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22210%22%20y1%3D%2272%22%20x2%3D%22210%22%20y2%3D%2214%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22196%22%20y1%3D%2220%22%20x2%3D%22224%22%20y2%3D%2220%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M50%2020%20Q90%2038%20130%2020%20Q170%2038%20210%2020%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%22300%22%20y%3D%22384%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Edie%20Leitungen%20im%20Ort%3C/text%3E%3Ctext%20x%3D%22300%22%20y%3D%22402%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3ESie%20verteilen%20den%20Strom%20zu%20den%20H%C3%A4usern.%3C/text%3E%3C/svg%3E",
+     "ratio": 0.6867,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "kasten",
+     "titel": "Tippkarte",
+     "text": "Frage dich bei jeder Karte: Wo ist der Strom **vorher** gewesen?\nDas Umspannwerk liegt zwischen den Leitungen für weite Wege und den Leitungen im Ort.",
+     "stil": "tipp"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Woher kommt der Strom?",
+   "s": {
+    "titel": "Woher kommt der Strom?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "lueckentext",
+     "anw": "Setze die passenden Wörter ein.",
+     "text": "Der Strom wird im [Kraftwerk] erzeugt. Die [Höchstspannungsleitung] bringt ihn weit. Im [Umspannwerk] wird die Spannung geändert. Die Leitungen im [Ort] führen ihn zu den Häusern. Bei uns kommt er aus der [Steckdose].",
+     "speicher": true,
+     "reihe": [
+      3,
+      0,
+      4,
+      2,
+      1
+     ]
+    },
+    {
+     "typ": "zuordnen",
+     "anw": "Was treibt die Anlage an? Verbinde.",
+     "text": "das Kohlekraftwerk = Dampf treibt eine Turbine an.\ndas Wasserkraftwerk = Wasser aus Flüssen oder Stauseen treibt sie an.\ndie Windenergieanlage = Der Wind treibt sie an.\ndie Solarzelle = Sie wandelt Sonnenstrahlen direkt um.",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ben sagt: „Der Strom kommt aus der Steckdose.“ Was antwortest du ihm?",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Er kommt dort heraus, aber er wird im Kraftwerk erzeugt und durch viele Leitungen ins Haus gebracht."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wind und Regen gehen auf die Sonne zurück. Erkläre eines von beiden.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Die Sonne erwärmt die Erde ungleich, so entsteht Wind. Oder: Die Sonne lässt Wasser verdunsten, das als Regen wieder fällt."
+    }
+   ]
+  }
+ ]
+}

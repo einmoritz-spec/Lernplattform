@@ -1,0 +1,577 @@
+{
+ "thema": "werken/ton",
+ "titel": "Drück und dreh: Aus einer Kugel wird eine Schale",
+ "kurz": "Die Kinder erkunden Ton mit den Händen, sehen, warum er reißt, und formen in kleinen Schritten ihre eigene Daumenschale.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Den Werkstoff Ton erkunden und daraus eine Daumenschale formen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-g2",
+    "t": "Erkunden und Erproben von Werkmaterialien,"
+   }
+  },
+  "kinderziel": "Heute forme ich aus einer Kugel Ton meine eigene Schale, ohne dass sie reißt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Drücken, Kneten und Rollen",
+     "mass": "mit passenden Wörtern",
+     "inhalt": "den Werkstoff Ton",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern weich, kühl, feucht zum Einkreisen",
+     "erw": "mit einem Vergleich von frischem und angetrocknetem Ton"
+    },
+    "quelle": {
+     "id": "th26-we-g2",
+     "t": "Erkunden und Erproben von Werkmaterialien,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vormachen",
+     "mass": "in vielen kleinen Schritten",
+     "inhalt": "aus einer Tonkugel eine Daumenschale",
+     "op": "formen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit einer vorgerollten Kugel und der Bildfolge",
+     "erw": "mit gleich dickem Rand und einem eingedrückten Muster"
+    },
+    "quelle": {
+     "id": "th26-we-g2",
+     "t": "Ausführen von Werkaufgaben,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vergleich zweier Tonschalen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man Ton nur langsam und mit feuchten Fingern drückt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf die Schalen A und B und einem mündlichen Satz",
+     "erw": "mit einem geschriebenen Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Prüfkarte",
+     "mass": "an drei Merkmalen",
+     "inhalt": "die eigene Schale",
+     "op": "prüfen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Ankreuzen zusammen mit einem Partnerkind",
+     "erw": "mit einem Verbesserungsvorschlag für die nächste Schale"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Arbeiten mit Ton",
+     "mass": "sorgfältig",
+     "inhalt": "den eigenen Platz und die Hände",
+     "op": "säubern"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Bildplan zum Aufräumen und festem Helferdienst",
+     "erw": "mit dem Verschließen des Tons in feuchte Tücher als Zusatzdienst"
+    },
+    "quelle": {
+     "id": "th26-we-g3",
+     "t": "auf Ordnung und Sauberkeit am Arbeitsplatz achten,"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt reihum in einen Stoffbeutel greifen, in dem ein Klumpen Ton in einer offenen Tüte liegt: „Fühle, aber verrate nichts.“\nFragt: „Wie fühlt es sich an? Sage nur ein Wort.“ Hängt Wortkarten weich, kühl, feucht, schwer dazu.\nDeckt den Ton auf, zeigt daneben eine gebrannte Schale und sagt: „Aus so einem Klumpen wurde diese Schale. Heute formt jeder eine eigene.“",
+    "kinder": "Fühlen mit geschlossenen Augen.\nNennen Wörter wie weich, kalt, nass, glitschig.\nVermuten den Stoff und vergleichen Klumpen und Schale.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stoffbeutel mit Ton in offener Tüte"
+     },
+     {
+      "typ": "frei",
+      "name": "gebrannte Tonschale"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarten mit Bild"
+     }
+    ],
+    "kommentar": "Ton wird zuerst mit den Händen erlebt, nicht erklärt. Die gebrannte Schale gibt ein klares Ziel, ohne die Form bis ins Kleinste vorzugeben."
+   },
+   {
+    "phase": "Erkundung",
+    "min": 14,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Gibt jedem Kind einen kleinen Klumpen: „Drücke, rolle, klopfe. Was kann der Ton?“\nGibt schnellen Kindern ein angetrocknetes Stück zum Vergleichen.\nStoppt nach fünf Minuten und drückt selbst einen Klumpen mit trockenen Händen auf einmal breit, sodass er am Rand reißt.\nFormt daneben mit feuchten Fingern in kleinen Schritten und fragt: „Was habe ich anders gemacht?“\nZeigt das Bild mit den Schalen A und B.",
+    "kinder": "Probieren frei aus und sagen, was geht: rollen, platt drücken, Löcher bohren, wieder zusammenkneten.\nBeschreiben: „Der eine hat Risse.“\nErklären: „Langsam drücken und nasse Finger, dann bricht er nicht.“\nZeigen auf die bessere Schale und begründen die Wahl.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind ein kleiner Klumpen Ton auf einer Unterlage, ein Schälchen Wasser für zwei Kinder"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Freies Erproben stillt zuerst die Neugier. Der sichtbare Riss zeigt dann, warum es kleine Schritte braucht: Bei starker Verformung auf einmal wird der Werkstoff rissig [[dgk 11]]."
+   },
+   {
+    "phase": "Planungsphase",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht die vier Schritte langsam vor und lässt die Kinder in der Luft mitmachen.\nHängt die vier Bilder an die Tafel und fragt: „Was kommt zuerst? Was danach?“\nZeigt den Platz: Unterlage, Ton, Wasser, Tuch. Essen und Trinken stehen weg.",
+    "kinder": "Machen die Bewegungen mit: rollen, Daumen rein, drücken und drehen, streichen.\nOrdnen die Bilder und sprechen zu jedem ein Wort.\nRichten den Platz ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "ablauf",
+      "name": "Ablauf: rollen, Daumen rein, drücken und drehen, glatt streichen"
+     }
+    ],
+    "kommentar": "Wer eine Bewegung gleich mitmacht, merkt sie sich leichter. Die Bilder bleiben als Gedächtnisstütze an der Tafel."
+   },
+   {
+    "phase": "Arbeitsphase",
+    "min": 30,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt jedem Kind eine Portion Ton aus, etwa so groß wie eine Orange.\nGeht herum, fragt: „Ist deine Wand überall gleich dick? Spürst du eine dünne Stelle?“\nZeigt bei Bedarf den Griff am eigenen Klumpen, nicht am Werk des Kindes.\nHilft bei Rissen: mit feuchtem Finger zustreichen oder neu zur Kugel formen.\nGibt schnellen Kindern ein Stäbchen für ein Muster und ritzt mit jedem Kind den Namen in den Boden.",
+    "kinder": "Rollen eine Kugel, drücken den Daumen in die Mitte und weiten die Schale Stück für Stück.\nBefeuchten die Finger, wenn der Ton trocken wird.\nStreichen die Oberfläche glatt und prüfen den Rand mit den Fingern.\nSchnelle Kinder drücken ein Muster ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind eine Portion Ton, Unterlage, Wasserschälchen, Schwämmchen, Modellierstäbchen"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/ton?abschnitt=ideen",
+      "name": "Ideen zum Werken mit Ton"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind arbeitet an seiner eigenen Schale. Die lange, ruhige Arbeitszeit erlaubt, einen misslungenen Versuch neu zu kneten, ohne unter Druck zu geraten.",
+    "auftrag": [
+     "28 Minuten",
+     "Forme aus deiner Kugel eine Daumenschale.",
+     "Allein, das Nachbarkind darf zeigen",
+     "Bildfolge an der Tafel und auf dem Blatt",
+     "Fertig, wenn die Schale steht, keine Risse hat und dein Name im Boden ist.",
+     "Fühle den Rand mit Daumen und Finger.",
+     "Daumenschale aus Ton"
+    ]
+   },
+   {
+    "phase": "Aufräumphase",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Verteilt die Dienste mit Bildkarten: Ton einpacken, Unterlagen nass wischen, Wasser wegbringen.\nErinnert: „Ton wischen wir nass auf, wir kehren nicht.“\nLässt das Waschwasser in einen Eimer geben und die Hände waschen und eincremen.",
+    "kinder": "Stellen die Schalen auf das Trockenbrett.\nErledigen ihren Dienst, wischen feucht und packen den Rest in feuchte Tücher und luftdicht ein.\nWaschen die Hände erst im Eimer, dann am Becken, und cremen sie ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bildkarten für die Dienste"
+     },
+     {
+      "typ": "frei",
+      "name": "Eimer mit Wasser, feuchte Lappen, luftdichte Kiste, Hautcreme"
+     },
+     {
+      "typ": "frei",
+      "name": "Trockenbrett an einem Platz ohne Zugluft"
+     }
+    ],
+    "kommentar": "Das Aufräumen ist Teil der Werkaufgabe. Nasses Wischen hält den Staub gering [[nepsi]], Creme schützt die Haut, die der Ton stark entfettet [[dgk 10]].",
+    "auftrag": [
+     "6 Minuten",
+     "Erledige deinen Dienst und wasche deine Hände.",
+     "In der Tischgruppe",
+     "Bildkarten für die Dienste",
+     "Fertig, wenn der Tisch feucht gewischt ist.",
+     "Die Gruppe schaut gemeinsam auf den Tisch.",
+     "Aufräumdienst"
+    ]
+   },
+   {
+    "phase": "Präsentation",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Partnerkontrolle",
+     "Galeriegang"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt die drei Merkmale vor: ohne Risse, Rand gleich dick, steht fest.\nBittet, zuerst die eigene Schale zu prüfen und dann die des Nachbarkindes zu loben: „Mir gefällt …, weil …“\nLädt zu einem leisen Rundgang zum Trockenbrett ein.",
+    "kinder": "Prüfen die eigene Schale und kreuzen auf der Prüfkarte an.\nLoben eine Schale mit Grund.\nBetrachten die Vielfalt der Formen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Schalen auf dem Trockenbrett"
+     }
+    ],
+    "kommentar": "Die Merkmale richten den Blick auf das Handwerk. Keine Schale muss aussehen wie die andere."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal A und B und fragt: „Was rätst du einem Kind, dessen Schale reißt?“\nFragt: „Ist deine Schale jetzt fertig wie die vom Anfang?“ und erklärt, dass sie tagelang trocknen und erst im Ofen fest werden kann.\nLässt einen Smiley ankreuzen.",
+    "kinder": "Geben Tipps: „kleine Schritte“, „nasse Finger“.\nVermuten, was beim Trocknen passiert: „Sie wird hell und hart.“\nSchätzen ihre Arbeit mit einem Smiley ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "gebrannte Tonschale"
+     }
+    ],
+    "kommentar": "Der Rat an ein anderes Kind sichert die Begründung in eigenen Worten. Der Blick auf Trocknen und Brennen erklärt, warum die Schale noch nicht benutzt werden darf."
+   }
+  ],
+  "material": "Für jedes Kind: Portion Ton (etwa wie eine Orange) und ein kleiner Probierklumpen (dazu einige angetrocknete Stücke zum Vergleichen), wasserfeste Unterlage, Modellierstäbchen, Bildfolge und Prüfkarte\nFür je zwei Kinder: Wasserschälchen, Schwämmchen\nFür die Lehrkraft: Stoffbeutel mit Ton in einer Tüte, gebrannte Tonschale, Wortkarten mit Bild, vier große Schrittbilder, Bildkarten für die Dienste\nZum Aufräumen: Eimer, Lappen, luftdichte Kiste, feuchte Tücher, Hautcreme, Trockenbrett\nVorher ausprobieren: Ist der Ton weich genug? Gibt es eine Möglichkeit zum Brennen? Ton mit möglichst geringen Gefahrenhinweisen wählen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Stunde übt eine einzige Technik, die Daumenschale: kleine Schritte, feuchte Finger, drehen nach jedem Druck.\n– Aufbaukeramik und Glasieren folgen später. Die Schalen trocknen einige Tage langsam und ohne Zugluft, gebrannt wird nur im geeigneten Ofen durch Erwachsene.\n\nDifferenzierung\n– Basis: vorgerollte Kugel, Partnerkind zeigt, Wörter einkreisen und Ankreuzen statt Schreiben.\n– Erweitert: Muster mit dem Stäbchen, Rand besonders gleichmäßig, Vergleich mit angetrocknetem Ton, Satz mit „weil“.\n– Sprache: Wortkarten weich, kühl, feucht, Riss und Rand mit Bild und zum Fühlen.\n– Wahrnehmung: Kinder, die Ton ungern anfassen, beginnen mit Werkzeug oder dünnen Handschuhen.\n\nSicherheit\n– Ton und Werkzeug kommen nicht in den Mund, am Werkplatz wird nicht gegessen und getrunken.\n– Verschüttetes sofort beseitigen und nass putzen, nicht trocken kehren.\n– Nasser Ton ist glatt: Den Boden gleich wischen.\n– Nach der Arbeit Hände waschen und eincremen. Kinder mit offenen Stellen an den Händen tragen Handschuhe.\n\nWenn die Zeit knapp wird\n– Die Präsentation nur in der Tischgruppe durchführen.\n– Das Muster weglassen.",
+  "sachanalyse": "Formen der Daumenschale\n– Ein handlicher Klumpen wird in der Handfläche mit dem Daumen eingedrückt und nach und nach schalenförmig aufgeweitet [[dgk 11]]\n– Das geschieht in vielen kleinen Schritten, denn bei starker Verformung wird der Werkstoff rissig; die Hände bleiben etwas feucht [[dgk 11]]\n– Nach der Formung wird mit nassen Fingern oder Schwämmchen geglättet, Verzierungen gelingen mit Stäbchen oder Formstempeln [[dgk 11]]\n\nDer Werkstoff\n– Lehm ist Ton, der mit Sand oder Kies angereichert ist; die Plättchengestalt der kleinsten Teile bestimmt seine Bildsamkeit [[dgk 7]]\n– Wasser umgibt die Plättchen wie eine Haut, dann lassen sie sich leicht verschieben und halten doch zusammen [[dgk 7]]\n– Ton wird feucht gehalten, in luftdichten Behältern und mit feuchten Tüchern umwickelt [[dgk 9]]\n\nTrocknen und Brennen\n– Die Grünlinge trocknen in einem warmen, zugfrei gelüfteten Raum; einseitige Zugluft verursacht Risse [[dgk 16]]\n– Noch feuchte Rohlinge dürfen auf keinen Fall in den Ofen [[dgk 16]]\n– Im Rohbrand werden die trockenen Formlinge bei etwa 900 °C verfestigt [[dgk 17]]\n\nGesundheit und Ordnung\n– Ton entfettet die Haut relativ stark, nach der Arbeit ist eine Hautcreme zu verwenden [[dgk 10]]\n– Verschüttetes Material sofort beseitigen und nass oder mit Staubsauger reinigen, nicht trocken kehren [[nepsi]]\n– In Fachräumen wird nicht gegessen und getrunken, nach der Arbeit werden bei Bedarf die Hände gewaschen [[kmbwte 2, 3]]",
+  "lernvoraussetzungen": "Die Kinder haben mit Knete oder Sand gespielt und können eine Kugel zwischen den Händen rollen. Kurze Sätze können die meisten lesen, Bilder und Vormachen stützen die Anleitung. Das Arbeiten mit Ton ist für manche neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Kugel mit beiden Händen rollen",
+     "tz": [
+      2
+     ],
+     "kb": "sach"
+    },
+    {
+     "t": "eine Bildfolge von links nach rechts lesen",
+     "tz": [
+      2
+     ],
+     "kb": "methode"
+    },
+    {
+     "t": "Eigenschaften mit einfachen Wörtern benennen",
+     "tz": [
+      1,
+      3
+     ],
+     "kb": "methode"
+    },
+    {
+     "t": "einen Dienst zuverlässig erledigen",
+     "tz": [
+      5
+     ],
+     "kb": "selbst"
+    }
+   ],
+   "vst": [
+    {
+     "t": "Man muss fest und schnell drücken, dann wird die Schale schnell fertig. Dabei reißt der Ton."
+    },
+    {
+     "t": "Die geformte Schale ist sofort fertig und kann benutzt werden."
+    },
+    {
+     "t": "Trockene Hände sind sauberer und deshalb besser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgerollte Kugeln und Partnerzeigen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Musterauftrag mit Stäbchen für schnelle Kinder bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten mit Bild und Fühlprobe einführen und mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Portionen vorher abschneiden und Unterlagen auslegen",
+     "art": "material"
+    },
+    {
+     "t": "Dienste mit Bildkarten vor der Arbeit festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Drücken, Kneten und Rollen mit passenden Wörtern den Werkstoff Ton beschreiben.",
+   "Die Schülerinnen und Schüler können nach dem Vormachen in vielen kleinen Schritten aus einer Tonkugel eine Daumenschale formen.",
+   "Die Schülerinnen und Schüler können nach dem Vergleich zweier Tonschalen mit eigenen Worten begründen, warum man Ton nur langsam und mit feuchten Fingern drückt.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Prüfkarte an drei Merkmalen die eigene Schale prüfen.",
+   "Die Schülerinnen und Schüler können beim Arbeiten mit Ton sorgfältig den eigenen Platz und die Hände säubern."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bildfolge: Meine Daumenschale",
+   "s": {
+    "titel": "Meine Daumenschale",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20720%20205%22%20width%3D%22720%22%20height%3D%22205%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cpath%20d%3D%22M12%20128%20Q85%20158%20158%20128%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M12%20128%20Q85%20158%20158%20128%22%20fill%3D%22none%22%20stroke%3D%22%23f3c9a4%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ccircle%20cx%3D%2285%22%20cy%3D%2295%22%20r%3D%2244%22%20fill%3D%22%23c9754a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20/%3E%3Cpath%20d%3D%22M22%2075%20q-10%2020%200%2040%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M148%2075%20q10%2020%200%2040%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2216%22%20y%3D%2221%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E1%3C/text%3E%3Ctext%20x%3D%2285%22%20y%3D%22190%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Erollen%3C/text%3E%3Cpath%20d%3D%22M218%20100%20C218%2070%20240%2058%20252%2066%20Q265%20100%20278%2066%20C290%2058%20312%2070%20312%20100%20C312%20140%20218%20140%20218%20100%20Z%22%20fill%3D%22%23c9754a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cline%20x1%3D%22288%22%20y1%3D%2214%22%20x2%3D%22266%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2228%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22288%22%20y1%3D%2214%22%20x2%3D%22266%22%20y2%3D%2274%22%20stroke%3D%22%23f3c9a4%22%20stroke-width%3D%2224%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22196%22%20cy%3D%2216%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22196%22%20y%3D%2221%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E2%3C/text%3E%3Ctext%20x%3D%22265%22%20y%3D%22190%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EDaumen%20rein%3C/text%3E%3Cpath%20d%3D%22M390%2070%20L408%2070%20Q410%20112%20445%20112%20Q480%20112%20482%2070%20L500%2070%20Q498%20138%20445%20138%20Q392%20138%20390%2070%20Z%22%20fill%3D%22%23c9754a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cline%20x1%3D%22452%22%20y1%3D%2218%22%20x2%3D%22432%22%20y2%3D%2292%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2224%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22452%22%20y1%3D%2218%22%20x2%3D%22432%22%20y2%3D%2292%22%20stroke%3D%22%23f3c9a4%22%20stroke-width%3D%2220%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22525%22%20y1%3D%2270%22%20x2%3D%22500%22%20y2%3D%22104%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22525%22%20y1%3D%2270%22%20x2%3D%22500%22%20y2%3D%22104%22%20stroke%3D%22%23f3c9a4%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20/%3E%3Cpath%20d%3D%22M400%2045%20q-18%20-30%2025%20-34%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M416%204%20l11%207%20l-10%209%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22376%22%20cy%3D%2216%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22376%22%20y%3D%2221%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E3%3C/text%3E%3Ctext%20x%3D%22445%22%20y%3D%22190%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Edr%C3%BCcken%2C%20drehen%3C/text%3E%3Cpath%20d%3D%22M570%2070%20L588%2070%20Q590%20112%20625%20112%20Q660%20112%20662%2070%20L680%2070%20Q678%20138%20625%20138%20Q572%20138%20570%2070%20Z%22%20fill%3D%22%23c9754a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cline%20x1%3D%22702%22%20y1%3D%2224%22%20x2%3D%22670%22%20y2%3D%2266%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22702%22%20y1%3D%2224%22%20x2%3D%22670%22%20y2%3D%2266%22%20stroke%3D%22%23f3c9a4%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20/%3E%3Cpath%20d%3D%22M580%2028%20q-14%2020%200%2028%20q14%20-8%200%20-28%20Z%22%20fill%3D%22%237db4f0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22556%22%20cy%3D%2216%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22556%22%20y%3D%2221%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E4%3C/text%3E%3Ctext%20x%3D%22625%22%20y%3D%22190%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eglatt%20streichen%3C/text%3E%3C/svg%3E",
+     "ratio": 0.2847,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "kasten",
+     "titel": "So reißt nichts",
+     "text": "Mach deine Finger ein wenig **nass**.\nDrücke nur ein **kleines** Stück.\n**Drehe** die Schale und drücke wieder.",
+     "stil": "tipp"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male deine fertige Schale.",
+     "loesung": "Eigenes Bild der Schale.",
+     "niveau": 0,
+     "z": 0
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20300%22%20width%3D%22600%22%20height%3D%22300%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22596%22%20height%3D%22296%22%20rx%3D%2210%22%20fill%3D%22%23fff%22%20stroke%3D%22%239aa4b2%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22/%3E%3C/svg%3E",
+     "ratio": 0.5,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Prüfkarte: Meine Schale",
+   "s": {
+    "titel": "Meine Tonschale",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20380%20110%22%20width%3D%22380%22%20height%3D%22110%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cpath%20d%3D%22M40%2015%20L58%2015%20Q60%2057%2095%2057%20Q130%2057%20132%2015%20L150%2015%20Q148%2083%2095%2083%20Q42%2083%2040%2015%20Z%22%20fill%3D%22%23c9754a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M47%2015%20l8%2016%20l-9%2010%20l10%2016%20M141%2015%20l-7%2014%20l8%2010%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M230%2015%20L248%2015%20Q250%2057%20285%2057%20Q320%2057%20322%2015%20L340%2015%20Q338%2083%20285%2083%20Q232%2083%20230%2015%20Z%22%20fill%3D%22%23c9754a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%2295%22%20y%3D%22108%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3Ctext%20x%3D%22285%22%20y%3D%22108%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3C/svg%3E",
+     "ratio": 0.2895,
+     "breite": 62,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Kreise die gut geformte Schale ein: A oder B?"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Kreise ein, wie sich Ton anfühlt: weich, hart, kühl, heiß, feucht, trocken",
+     "loesung": "weich, kühl, feucht",
+     "niveau": 1,
+     "z": 0
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum drückst du langsam und mit nassen Fingern?",
+     "loesung": "Die gute Schale ist B. So reißt der Ton nicht.",
+     "niveau": 2,
+     "z": 1
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Meine Schale",
+       "ja",
+       "noch nicht"
+      ],
+      [
+       "Sie hat keine Risse.",
+       "",
+       ""
+      ],
+      [
+       "Der Rand ist gleich dick.",
+       "",
+       ""
+      ],
+      [
+       "Sie steht fest.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 10
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Nächstes Mal will ich …",
+     "loesung": "Zum Beispiel: den Rand gleich dick drücken.",
+     "niveau": 3,
+     "z": 1
+    },
+    {
+     "typ": "selbst",
+     "text": "Meine Arbeit:",
+     "art": "smileys"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,527 @@
+{
+ "thema": "werken/motor-getriebe",
+ "titel": "Zu schnell! Unser Karussell braucht ein Getriebe",
+ "kurz": "Die Kinder messen mit Scheiben und Gummiring, wie die Größe die Drehzahl ändert, und bauen ein langsames Karussell.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Bedeutung und Funktionsweise von Getrieben erkunden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-14",
+    "t": "die Bedeutung und Funktionsweise von Getrieben erkunden"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie ich ein Karussell mit Scheiben langsam machen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Modell mit Motor und Scheiben",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Unterschied zwischen direktem und indirektem Antrieb",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern Motorwelle, Scheibe und Riemen und dem Bild auf dem Blatt",
+     "erw": "mit einem eigenen Beispiel aus dem Alltag für jeden Antrieb"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Modell aus zwei Scheiben und einem Gummiring",
+     "mass": "durch genaues Zählen",
+     "inhalt": "den Zusammenhang zwischen Scheibengröße und Drehzahl",
+     "op": "ermitteln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit festem Aufbau, Klebepunkt und vorgegebener Tabelle",
+     "erw": "mit Aufbau C als Kontrolle und einer Vorhersage vorab"
+    },
+    "quelle": {
+     "id": "th26-we-14",
+     "t": "die Bedeutung und Funktionsweise von Getrieben erkunden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den gemessenen Werten",
+     "mass": "passend zum Auftrag „langsam“",
+     "inhalt": "die Scheiben für ein Karussell",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bild, welche Scheibe wohin kommt",
+     "erw": "mit einem Vorschlag, wie das Karussell noch langsamer wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Karussell-Modell",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ihre Wahl der Scheiben das Karussell langsam macht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir nehmen die … Scheibe am Karussell, weil …“",
+     "erw": "mit dem Vergleich zum direkten Antrieb und zur Drehzahl 20 und 10"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe mit festen Rollen",
+     "mass": "verlässlich",
+     "inhalt": "das Drehen, Zählen und Aufschreiben",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit der Rolle Dreher und Rollenkarte",
+     "erw": "mit dem Tausch aller Rollen und einer Regel zum genauen Zählen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt eine runde Pappscheibe direkt auf die Motorwelle, stellt kleine Figuren darauf und schaltet den Motor ein. Die Figuren fliegen weg.\nFragt: „Was passiert? Was müsste anders sein?“\nSammelt: Das Karussell dreht zu schnell. Schreibt die Forscherfrage an: Wie wird unser Karussell langsam?\nFührt die Wörter Motorwelle, Arbeitsorgan und direkter Antrieb am Modell ein.",
+    "kinder": "Beobachten und beschreiben: „Viel zu schnell“, „Die Figuren fallen runter“.\nSchlagen Ideen vor: schwächere Batterie, größere Scheibe, Bremse, Rad dazwischen.\nZeigen mit Gesten, wie die Bewegung weitergeht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Motor mit Batterie, Pappscheibe mit Figuren"
+     }
+    ],
+    "kommentar": "Das zu schnelle Karussell schafft ein echtes Problem. Die Gesten helfen Kindern, räumliche Ideen zu zeigen, für die ihnen noch die Wörter fehlen [[moeller18 159]]."
+   },
+   {
+    "phase": "Planung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt zwei Scheiben auf einem Brett, verbunden mit einem Gummiring. Benennt Antriebsscheibe, Abtriebsscheibe und Treibriemen. Sagt: „Das ist ein indirekter Antrieb.“\nFragt: „Wenn ich die gelbe Scheibe einmal drehe, was macht die blaue?“\nLässt zu den Aufbauten A, B und C vermuten und hält die Vermutungen fest.\nKlärt Rollen: Dreher, Zähler, Schreiber. Zeigt den Klebepunkt als Zählmarke.",
+    "kinder": "Benennen die Teile am Modell.\nVermuten, zum Beispiel „Die große dreht langsamer“ oder „Die große dreht schneller, weil sie größer ist“.\nWählen eine Rolle und wiederholen die Aufgabe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Modell mit zwei Scheiben, Gummiring und Klebepunkt"
+     }
+    ],
+    "kommentar": "Die Vermutung „Das große Rad ist schneller“ kommt häufig. Sie bleibt an der Tafel stehen, damit die Kinder sie am Modell selbst prüfen."
+   },
+   {
+    "phase": "Arbeitsphase Versuch",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Gibt jeder Gruppe ein Brett mit zwei Achsen, Scheiben (4 cm und 8 cm), Gummiring und Klebepunkten.\nGeht herum und fragt: „Wie oft habt ihr gedreht? Wo steht der Klebepunkt, wenn eine Runde vorbei ist?“\nPrüft die Riemenspannung: „Rutscht der Gummiring?“\nSchnelle Gruppen bauen den Riemen gekreuzt und beschreiben, was sich an der Drehrichtung ändert.",
+    "kinder": "Bauen A, B und C nacheinander auf.\nEin Kind dreht langsam und gleichmäßig, eines zählt die blauen Runden, eines trägt ein.\nFüllen Tabelle und Lückentext aus und wechseln die Rollen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Brett mit zwei Achsen, zwei Pappscheiben je Größe (4 cm und 8 cm), Gummiringe, Klebepunkte"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/motor-getriebe?abschnitt=versuche",
+      "name": "Drehzahl und Riemenscheibe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Gedreht wird mit der Hand, weil die Kinder so Runden zählen können. Mit Motor ginge das zu schnell. Die festen Zahlen 10, 5 und 10 machen das Verhältnis ablesbar, ohne zu rechnen.",
+    "auftrag": [
+     "25 Minuten",
+     "Baut A, B und C, dreht an der gelben Scheibe und zählt die Runden der blauen.",
+     "In der Gruppe mit Dreher, Zähler und Schreiber",
+     "Bild auf dem Blatt, Klebepunkt als Marke, fertiger Aufbau am Lehrertisch",
+     "Fertig, wenn Tabelle und Lückentext ausgefüllt sind.",
+     "Vergleicht eure Werte mit der Nachbargruppe.",
+     "Forscherblatt „Wer dreht schneller?“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt zwei Gruppen ihre Werte vorstellen und trägt sie in eine Tabelle an der Tafel ein.\nFragt: „Was habt ihr herausgefunden? Stimmt eure Vermutung?“\nHält den Merksatz fest: Ist die Abtriebsscheibe doppelt so groß, dreht sie sich nur halb so oft.\nZeigt das Bild Riemengetriebe aus der App zum Vergleich.",
+    "kinder": "Nennen ihre Werte und begründen Unterschiede, zum Beispiel „Unser Riemen ist gerutscht“.\nFormulieren den Merksatz in eigenen Worten und vergleichen mit ihrer Vermutung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafeltabelle mit Aufbau A, B, C"
+     },
+     {
+      "typ": "frei",
+      "name": "Bild „Riemengetriebe: offen und gekreuzt“ von der Themenseite der App"
+     }
+    ],
+    "kommentar": "Die gemeinsame Tabelle macht Messfehler sichtbar und sichert die Regel an drei Fällen. Erst jetzt wird der Merksatz formuliert."
+   },
+   {
+    "phase": "Anwendung",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4,
+     5
+    ],
+    "lehrer": "Gibt jeder Gruppe zusätzlich einen Motor mit Batterie und eine Pappscheibe für das Karussell.\nAuftrag: „Plant zuerst auf dem Blatt, dann baut ihr euer langsames Karussell.“\nFragt: „Welche Scheibe sitzt auf der Motorwelle? Wo braucht ihr eine Abdeckung?“\nLässt den Motor erst nach der Kontrolle von Riemen und Abdeckung einschalten.\nSchnelle Gruppen überlegen eine zweite Übersetzung.",
+    "kinder": "Kreuzen und schreiben die Planung auf das Blatt.\nMontieren: kleine Scheibe auf die Motorwelle, große an die Karussellachse, Gummiring spannen.\nBauen eine Abdeckung aus Karton um Riemen und Scheiben.\nTesten und setzen die Figuren auf. Passt es nicht, ändern sie etwas und testen erneut.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Motor mit Batterie (4,5 V), Brett mit Lager für die Karussellachse, kleine und große Scheibe, Gummiringe, Karton, Figuren"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/motor-getriebe?abschnitt=ideen",
+      "name": "Ideen: Karussell mit Riemengetriebe"
+     }
+    ],
+    "kommentar": "Jetzt wenden die Kinder die Regel an, um ein Problem zu lösen. Die Abdeckung gehört zum Modell, weil drehende Teile Haare und Finger erfassen können.",
+    "auftrag": [
+     "22 Minuten",
+     "Plant auf dem Blatt, baut das Karussell, testet und verbessert.",
+     "In der Gruppe mit neuen Rollen",
+     "Werte vom Forscherblatt, Bild mit den zwei Antrieben",
+     "Fertig, wenn die Figuren beim Drehen stehen bleiben und eine Abdeckung sitzt.",
+     "Lehrkraft prüft Riemen und Abdeckung vor dem Einschalten.",
+     "Blatt „Unser Karussell soll langsam fahren“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt ein Karussell vorführen und fragt: „Warum fährt es jetzt langsam?“\nFragt: „Was würdest du ändern, damit es schneller fährt?“\nDaumenprobe: „Ich kann erklären, warum die große Scheibe langsamer dreht.“\nGibt den Ausblick: Auch beim Fahrrad helfen große und kleine Räder, die Kraft zu verändern.",
+    "kinder": "Erklären mit dem Satzanfang „Weil die Abtriebsscheibe …“.\nSchlagen vor: kleinere Scheibe ans Karussell oder größere auf den Motor.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein fertiges Karussell einer Gruppe"
+     }
+    ],
+    "kommentar": "Die Umkehrfrage prüft, ob die Regel verstanden ist und nicht nur auswendig gelernt wurde. Die Daumenprobe zeigt, wer den Zusammenhang noch einmal am Modell braucht."
+   }
+  ],
+  "material": "Für die Lehrkraft: Motor mit Batterie, Pappscheibe mit Figuren, großes Modell mit zwei Scheiben, Gummiring und Klebepunkt, Tafeltabelle, Bild „Riemengetriebe“ von der Themenseite der App\nFür jede Gruppe (Versuch): Brett mit zwei Achsen, Pappscheiben 4 cm und 8 cm (je zwei), Gummiringe, Klebepunkte, Forscherblatt\nFür jede Gruppe (Karussell): Motor, Batterie 4,5 V, Brett mit Lager für die Karussellachse, kleine und große Scheibe, Karton für die Abdeckung, Schere, Klebeband, Figuren, Planungsblatt\nVorher ausprobieren: Scheiben mit Loch passend zur Achse, Gummiring nicht zu locker, Zählung A, B und C selbst durchführen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Regel steht im Mittelpunkt: Die größere Abtriebsscheibe dreht sich langsamer. Zahnräder, Kette und Umpolen folgen in späteren Stunden.\n– Erst mit der Hand messen, dann mit dem Motor anwenden.\n\nDifferenzierung\n– Basis: fertige Aufbauten mit Klebepunkt, Musteraufbau am Lehrertisch, nur A und B messen, Karussell nach Bild montieren.\n– Erweitert: Riemen kreuzen und Drehrichtung beschreiben, zweite Übersetzung entwerfen, Vorhersage vor jeder Messung.\n– Sprache: Antriebsscheibe, Abtriebsscheibe, Riemen und Drehzahl mit Bild an die Tafel hängen.\n– Rollen: Dreher, Zähler und Schreiber wechseln, so findet jedes Kind eine passende Aufgabe.\n\nSicherheit\n– Finger, lange Haare und Schmuck fern von drehenden Teilen halten. Vor dem Einschalten Abdeckung prüfen.\n– Nur Batterien verwenden, nie Netzstrom. Den Motor zum Ändern ausschalten.\n– Gummiringe nicht auf Personen spannen.\n\nWenn die Zeit knapp wird\n– Aufbau C weglassen und den Motor mit fertigen Scheiben als Lehrerversuch zeigen.",
+  "sachanalyse": "Riemengetriebe\n– Auf der Antriebswelle am Motor und auf der Abtriebswelle sitzt je eine Riemenscheibe [[lpwe10 25]]\n– Je kleiner der Durchmesser eines Rades, desto größer seine Drehzahl, ein doppelt so großes Rad dreht sich nur halb so oft [[leizahn]]\n– In einem Versuch ermitteln die Kinder, wie die Drehzahl vom Scheibendurchmesser abhängt [[lpwe10 26]]\nDirekter und indirekter Antrieb\n– Beim direkten Antrieb sitzt das Arbeitsorgan auf der Motorwelle und dreht so schnell wie der Motor [[lpwe10 25]]\n– Beim indirekten Antrieb liegt ein Getriebe dazwischen, das Drehzahl, Kraft und Drehrichtung ändern kann [[lpwe10 25]]\n– Ein Elektromotor wandelt elektrische Energie in Bewegung um [[leies]]\nDas Modell\n– Zum Modell gehören ein stabiles Gestell, ein funktionsgerecht befestigter Motor und eine Schutzvorrichtung um drehende Teile [[lpwe10 25]]\nVorstellungen der Kinder\n– Zeichnungen und Gesten helfen Kindern, räumliche Anordnungen auszudrücken, weil Namen der Bauteile fehlen [[moeller18 159]]",
+  "lernvoraussetzungen": "Die Kinder kennen Batterie, Motor und das Prinzip des geschlossenen Stromkreises. Sie zählen sicher und arbeiten in Gruppen. Getriebe sind ihnen vom Fahrrad bekannt, die Begriffe sind neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Umdrehungen an einer Markierung zählen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Motor an eine Batterie anschließen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe feste Rollen einhalten",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das große Rad dreht sich schneller, weil es größer ist."
+    },
+    {
+     "t": "Ist der Riemen locker, läuft er trotzdem. Er rutscht aber durch."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fertige Aufbauten, Klebepunkt und Musteraufbau für Gruppen mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Gekreuzter Riemen und zweite Übersetzung für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Modellteil zeigen und nachsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Scheiben, Gummiringe und Motoren vorher testen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Modell mit Motor und Scheiben mit eigenen Worten den Unterschied zwischen direktem und indirektem Antrieb beschreiben.",
+   "Die Schülerinnen und Schüler können mit dem Modell aus zwei Scheiben und einem Gummiring durch genaues Zählen den Zusammenhang zwischen Scheibengröße und Drehzahl ermitteln.",
+   "Die Schülerinnen und Schüler können mit den gemessenen Werten passend zum Auftrag „langsam“ die Scheiben für ein Karussell auswählen.",
+   "Die Schülerinnen und Schüler können am eigenen Karussell-Modell nachvollziehbar begründen, warum ihre Wahl der Scheiben das Karussell langsam macht.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit festen Rollen verlässlich das Drehen, Zählen und Aufschreiben übernehmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Zwei Scheiben, ein Riemen",
+   "s": {
+    "titel": "Wer dreht schneller?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20150%22%20width%3D%22600%22%20height%3D%22150%22%3E%3Cline%20x1%3D%2234.8%22%20y1%3D%2262.3%22%20x2%3D%22131.5%22%20y2%3D%2244.6%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2234.8%22%20y1%3D%2297.7%22%20x2%3D%22131.5%22%20y2%3D%22115.4%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2280%22%20r%3D%2218%22%20fill%3D%22%23f6c445%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22138%22%20cy%3D%2280%22%20r%3D%2236%22%20fill%3D%22%237db2ea%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22138%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%2222%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3Ctext%20x%3D%2238%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAntrieb%3C/text%3E%3Ctext%20x%3D%22138%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAbtrieb%3C/text%3E%3Cline%20x1%3D%22248.5%22%20y1%3D%2244.6%22%20x2%3D%22345.2%22%20y2%3D%2262.3%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22248.5%22%20y1%3D%22115.4%22%20x2%3D%22345.2%22%20y2%3D%2297.7%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22242%22%20cy%3D%2280%22%20r%3D%2236%22%20fill%3D%22%23f6c445%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22242%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22342%22%20cy%3D%2280%22%20r%3D%2218%22%20fill%3D%22%237db2ea%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22342%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22218%22%20y%3D%2222%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3Ctext%20x%3D%22242%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAntrieb%3C/text%3E%3Ctext%20x%3D%22342%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAbtrieb%3C/text%3E%3Cline%20x1%3D%22442.0%22%20y1%3D%2253.0%22%20x2%3D%22542.0%22%20y2%3D%2253.0%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22442.0%22%20y1%3D%22107.0%22%20x2%3D%22542.0%22%20y2%3D%22107.0%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22442%22%20cy%3D%2280%22%20r%3D%2227%22%20fill%3D%22%23f6c445%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22442%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22542%22%20cy%3D%2280%22%20r%3D%2227%22%20fill%3D%22%237db2ea%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22542%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22418%22%20y%3D%2222%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EC%3C/text%3E%3Ctext%20x%3D%22442%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAntrieb%3C/text%3E%3Ctext%20x%3D%22542%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAbtrieb%3C/text%3E%3C/svg%3E",
+     "ratio": 0.25,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Gelb ist der Antrieb, hier drehst du. Blau ist der Abtrieb. Die große Scheibe ist doppelt so groß wie die kleine."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vermute: Bei welchem Aufbau dreht sich die blaue Scheibe am langsamsten?",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "Bei Aufbau A, denn die blaue Scheibe ist größer als die gelbe."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Aufbau",
+       "Gelb dreht sich",
+       "Blau dreht sich",
+       "Blau ist …"
+      ],
+      [
+       "A: klein treibt groß",
+       "10-mal",
+       "[5-mal]",
+       "[langsamer]"
+      ],
+      [
+       "B: groß treibt klein",
+       "5-mal",
+       "[10-mal]",
+       "[schneller]"
+      ],
+      [
+       "C: gleich groß",
+       "10-mal",
+       "[10-mal]",
+       "[gleich schnell]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 11
+    },
+    {
+     "typ": "lueckentext",
+     "anw": "Setze ein.",
+     "text": "Ist die blaue Scheibe größer als die gelbe, dreht sie sich [langsamer]. Ist sie kleiner, dreht sie sich [schneller]. Sind beide gleich groß, drehen sie sich [gleich] oft.",
+     "speicher": true,
+     "reihe": [
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Der Riemen rutscht durch, und du zählst zu wenige Umdrehungen. Was änderst du?",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "Ich spanne den Riemen straffer, zum Beispiel mit einem engeren Gummiring."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Karussell: Planen und Prüfen",
+   "s": {
+    "titel": "Unser Karussell soll langsam fahren",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "bilder/werken/antrieb.svg",
+     "ratio": 0.6667,
+     "breite": 44,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welcher Antrieb passt zum Karussell? Begründe.",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "Der indirekte Antrieb, weil die große Scheibe am Karussell die Drehung langsamer macht."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Scheibe kommt auf den Motor, welche ans Karussell?",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "Die kleine Scheibe kommt auf die Motorwelle, die große ans Karussell."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das Karussellrad ist doppelt so groß wie das Rad am Motor. Der Motor dreht sich 20-mal. Wie oft dreht sich das Karussell?",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "10-mal, denn ein doppelt so großes Rad dreht sich nur halb so oft."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wo braucht dein Karussell eine Abdeckung? Zeichne oder schreibe.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Um den Riemen und die Scheiben, damit keine Haare und Finger erfasst werden."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Du willst es noch langsamer haben. Schreibe eine Idee auf.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel eine noch größere Scheibe am Karussell oder eine zweite Übersetzung mit kleiner und großer Scheibe."
+    }
+   ]
+  }
+ ]
+}

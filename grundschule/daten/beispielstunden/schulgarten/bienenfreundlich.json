@@ -1,0 +1,538 @@
+{
+ "thema": "schulgarten/bienenfreundlich",
+ "titel": "Ist der Tisch für die Bienen das ganze Jahr gedeckt?",
+ "kurz": "Die Kinder finden im Blühkalender eine Lücke im Garten und planen ein Beet, das Bienen vom Frühling bis zum Herbst Futter gibt.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Phänomene im Jahreslauf benennen und gärtnerische Maßnahmen für den Schulgarten ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "pflanzliche und tierische Phänomene im Jahreslauf erkennen, benennen und gärtnerische Maßnahmen für den Schulgarten ableiten (phänologischer Kalender)"
+   }
+  },
+  "kinderziel": "Heute planen wir ein Beet, in dem die Bienen von März bis Oktober etwas finden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Blühzeiten",
+     "mass": "genau",
+     "inhalt": "die Monate, in denen eine Pflanze blüht, in den Blühkalender",
+     "op": "eintragen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Pflanzen und dem Abzählen der Monate mit dem Finger",
+     "erw": "mit allen Pflanzen und eigenem Nachschlagen im Pflanzenlexikon"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des ausgefüllten Kalenders",
+     "mass": "richtig",
+     "inhalt": "die Monate ohne Blüten im alten Garten",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „Hier blüht nichts“ und dem Zeigen auf die leeren Spalten",
+     "erw": "mit den Monaten und einer Vermutung, was die Bienen dann tun"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Planung eines neuen Beetes",
+     "mass": "begründet",
+     "inhalt": "Pflanzen, die die Blühlücke schließen,",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Pflanzen, sodass von Juni bis Oktober immer etwas blüht",
+     "erw": "mit vier Pflanzen, sodass von Juni bis Oktober mindestens zwei Pflanzen blühen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel des Apfelbaums",
+     "mass": "fachlich richtig",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum blühende Pflanzen vom Frühling bis zum Herbst auch für uns wichtig sind"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückentext und den vorgegebenen Wörtern",
+     "erw": "mit der Frage nach gefüllten Blüten und dem eigenen Schulgarten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erzählt: „Im April summt es laut im Schulgarten. Im Sommer ist es dort plötzlich still.“\nFragt: „Woran kann das liegen?“\nSammelt Vermutungen und schreibt die Forscherfrage an: Ist der Tisch für die Bienen vom Frühling bis zum Herbst gedeckt?",
+    "kinder": "Vermuten, zum Beispiel „Die Bienen sind weggeflogen“ oder „Es blüht nichts mehr“.\nErklären das Bild vom gedeckten Tisch: Blüten geben den Bienen Futter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Der Widerspruch zwischen Summen und Stille macht die Frage nach der Jahreszeit sichtbar. Das Bild vom gedeckten Tisch gibt allen einen einfachen Zugang."
+   },
+   {
+    "phase": "Alten Garten prüfen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt am Kalender mit einer Pflanze, wie man die Monate anmalt.\nTeilt das Blühkalender-Blatt aus und fragt: „In welchen Monaten findet eine Biene in diesem Garten nichts?“",
+    "kinder": "Lesen die Blühzeit jeder Pflanze, malen die Monate aus und prüfen mit dem Nachbarkind.\nStellen fest, dass ab Juni nichts mehr blüht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Am vorgegebenen Garten lernen alle das Ablesen und Eintragen, bevor sie selbst planen. Die leeren Spalten zeigen die Lücke ohne Worte.",
+    "auftrag": [
+     "8 Minuten",
+     "Male die Blühmonate an und finde die Monate ohne Futter.",
+     "Zu zweit",
+     "Ein vorgemachtes Beispiel, Blühzeit steht neben jeder Pflanze",
+     "Fertig, wenn drei Pflanzen eingetragen sind und die Antwort dasteht.",
+     "Vergleicht eure Kalender.",
+     "Blühkalender, Teil 1"
+    ]
+   },
+   {
+    "phase": "Neues Beet planen",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Recherche"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Sagt: „Ihr dürft dem Garten neue Pflanzen schenken. Schließt die Lücke.“\nLegt das Pflanzenlexikon der App für schnelle Gruppen bereit.\nFragt beim Rundgang: „Welcher Monat hat noch zu wenig?“ und „Warum gerade diese Pflanze?“",
+    "kinder": "Lesen die Blühzeiten auf der Liste und wählen Pflanzen aus.\nTragen die Pflanzen ein, malen die Monate an und prüfen Spalte für Spalte.\nBegründen ihre Wahl, zum Beispiel „Die Aster blüht noch im Oktober“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "thema",
+      "ref": "schulgarten/bienenfreundlich?abschnitt=lexikon",
+      "name": "Pflanzenlexikon mit Blühzeiten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Gruppe trifft eine echte Entscheidung mit Bedingung. Mehrere Lösungen sind richtig, deshalb begründen die Kinder ihre Wahl. Die Stufung über zwei oder vier Pflanzen lässt alle zu einem Ergebnis kommen.",
+    "auftrag": [
+     "11 Minuten",
+     "Wählt Pflanzen, die die Lücke schließen, und tragt sie in den Kalender ein.",
+     "In der Tischgruppe",
+     "Pflanzenliste auf dem Blatt, Pflanzenlexikon der App",
+     "Fertig, wenn von Juni bis Oktober jeder Monat eine Farbe hat.",
+     "Prüft jede Monatsspalte mit dem Finger.",
+     "Blühkalender, Teil 2"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt zwei Gruppen ihr Beet vorstellen und fragt: „Welcher Monat ist jetzt gedeckt?“\nFragt: „Und was haben wir davon, wenn die Bienen Futter finden?“\nErklärt: Bienen tragen Pollen von Blüte zu Blüte, nur so tragen Apfelbäume Früchte.",
+    "kinder": "Stellen Pflanzen und Monate vor und begründen die Wahl.\nAntworten: „Die Bienen bestäuben, dann gibt es Äpfel.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Kalender der Gruppen, Tafel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Erst die Vorstellung der Beete zeigt verschiedene Lösungen. Die Frage nach dem Nutzen verknüpft die Planung mit der Bestäubung."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt das Blatt mit den Abschlussaufgaben aus und gibt 4 Minuten Zeit.\nFragt danach: „Ist der Tisch für die Bienen in unserem Schulgarten gedeckt?“\nLässt mit dem Daumen einschätzen: „Ich kann ein Beet so planen, dass immer etwas blüht.“",
+    "kinder": "Lösen die Aufgaben mit ihrem gewählten Stern und lesen eine Antwort vor.\nÜberlegen, was im Schulgarten blüht, und schätzen sich ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen sich selbst und übertragen das Gelernte auf den eigenen Garten. Die Daumenprobe zeigt, wer beim nächsten Planen noch Hilfe braucht."
+   }
+  ],
+  "material": "Je Kind: Blühkalender und Abschlussblatt, ein gelber Buntstift\nFür die Gruppen: Pflanzenlexikon der App auf einem Tablet oder ausgedruckt, Timer\nFür die Lehrkraft: Tafel mit der Forscherfrage, ein Kalender zum Vormachen\nArbeitsblätter: Blühkalender, „Bienen-Profis“",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Bienen brauchen Blüten vom Frühling bis in den Herbst. Ein Garten, der nur im Frühling blüht, hat eine Lücke.\n– Die Blühzeiten stammen aus dem Pflanzenlexikon der App und können je nach Wetter und Sorte etwas abweichen.\n– Wenn möglich, kurz in den Schulgarten schauen: Was blüht gerade?\n\nDifferenzierung\n– Basis: zwei Pflanzen wählen, Monate mit dem Finger abzählen, Lückentext.\n– Erweitert: vier Pflanzen wählen und zwei Blüten je Monat erreichen, im Lexikon nachschlagen, Aufgabe zu gefüllten Blüten.\n– Sprache: Die Wörter blühen, Blühzeit, Monat, Nektar, Pollen und bestäuben hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Das Ausmalen im alten Garten gemeinsam an der Tafel erledigen, die Abschlussaufgaben werden zur Hausaufgabe.\n\nSicherheit\n– Beim Gang in den Garten Allergien gegen Bienengift vorher abfragen. Bienen nicht anfassen und nicht wegschlagen.",
+  "sachanalyse": "Warum Bienen Blüten brauchen\n– Bienen und andere Bestäuber sammeln Pollen und Nektar für sich und ihren Nachwuchs [[bfp 18]]\n– Wer vom Frühjahr bis in den Herbst blühende Pflanzen und Nistplätze anbietet, hilft Bienen und anderen Insekten [[bfp 3]]\n– Ein Staudenbeet mit Wildem Majoran, Chrysanthemen und Astern bietet vom Frühjahr bis in den Herbst Pollen und Nektar [[bfp 15]]\n– Kapuzinerkresse und Thymian versorgen Insekten sogar bis Oktober mit Nektar und Pollen [[bfp 13]]\nBestäubung und unsere Ernte\n– Auf der Suche nach Nektar bleiben Pollen an den Insekten hängen und wandern zur nächsten Blüte [[bfp 10]]\n– Obstbäume und viele Kulturpflanzen tragen nur so Früchte [[bfp 10]]\n– Rund 80 % aller Pflanzenarten, die uns Nahrung liefern, sind auf die Bestäubung durch Bienen und Insekten angewiesen [[bfp 10]]\nBedrohung und Hilfe\n– Etwa die Hälfte der heimischen Wildbienenarten ist bedroht, weil vielerorts blühende Flächen fehlen und Pflanzenschutzmittel schaden [[bfp 10]]\n– Für Bienen eignen sich nur ungefüllte oder halbgefüllte Sorten, zum Beispiel bei Rose, Dahlie und Ringelblume [[bfp 25, 38, 39]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Monate und Jahreszeiten und haben schon Bienen an Blüten beobachtet. Einen Kalender mit Spalten zu lesen wird in dieser Stunde angeleitet. Dass Pflanzen zu verschiedenen Zeiten blühen, ist vielen aus dem Garten bekannt, ohne dass sie es geplant betrachtet haben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Monate von März bis Oktober in der Reihenfolge kennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Tabelle Zeilen und Spalten verfolgen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Entscheidung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "sich in der Gruppe einigen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bienen finden das ganze Jahr irgendwo Blüten."
+    },
+    {
+     "t": "Je mehr Blütenblätter eine Blume hat, desto besser ist sie für Bienen.",
+     "b": [
+      "bfp",
+      "25, 38, 39"
+     ]
+    },
+    {
+     "t": "Alle Bienen leben in einem Stock und machen Honig."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei statt vier Pflanzen für Kinder, die mehr Zeit brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Pflanzenlexikon und Zwei-Blüten-Ziel für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Monatsnamen als Wortkarten an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Ein Kalender zum Vormachen an der Tafel und gelbe Stifte bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Hilfe der Blühzeiten genau die Monate, in denen eine Pflanze blüht, in den Blühkalender eintragen.",
+   "Die Schülerinnen und Schüler können mit Hilfe des ausgefüllten Kalenders richtig die Monate ohne Blüten im alten Garten bestimmen.",
+   "Die Schülerinnen und Schüler können bei der Planung eines neuen Beetes begründet Pflanzen, die die Blühlücke schließen, auswählen.",
+   "Die Schülerinnen und Schüler können am Beispiel des Apfelbaums fachlich richtig begründen, warum blühende Pflanzen vom Frühling bis zum Herbst auch für uns wichtig sind."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Blühkalender",
+   "s": {
+    "titel": "Unser Blühkalender",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**1. Der alte Garten:** Male die Monate an, in denen die Pflanze blüht."
+    },
+    {
+     "typ": "tabelle",
+     "zl": 4,
+     "sp": 9,
+     "kopf": true,
+     "kopfSp": false,
+     "breiten": "inhalt",
+     "align": "mitte",
+     "zh": 9,
+     "farbe": "gruen",
+     "zellen": [
+      [
+       "Pflanze und Blühzeit",
+       "Mär",
+       "Apr",
+       "Mai",
+       "Jun",
+       "Jul",
+       "Aug",
+       "Sep",
+       "Okt"
+      ],
+      [
+       "Krokus: März bis April",
+       "[●]",
+       "[●]",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Weide: März bis Mai",
+       "[●]",
+       "[●]",
+       "[●]",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Apfel: April bis Mai",
+       "",
+       "[●]",
+       "[●]",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "In welchen Monaten finden die Bienen hier nichts?",
+     "z": 1,
+     "loesung": "Von Juni bis Oktober blüht hier nichts."
+    },
+    {
+     "typ": "kasten",
+     "titel": "Pflanzen für das neue Beet",
+     "text": "Klee: Mai bis September\nTaubnessel: April bis Juni\nLavendel: Juli bis September\nSonnenblume: Juli bis September\nKapuzinerkresse: Juli bis Oktober\nAster: August bis November",
+     "stil": "info"
+    },
+    {
+     "typ": "text",
+     "text": "**2. Das neue Beet:** Wählt Pflanzen aus und malt die Blühmonate an.\n★ 2 Pflanzen: Jeden Monat von Juni bis Oktober blüht etwas.\n★★ 4 Pflanzen: Jeden dieser Monate blühen zwei."
+    },
+    {
+     "typ": "tabelle",
+     "zl": 5,
+     "sp": 9,
+     "kopf": true,
+     "kopfSp": false,
+     "breiten": "inhalt",
+     "align": "mitte",
+     "zh": 9,
+     "farbe": "gruen",
+     "zellen": [
+      [
+       "Meine neue Pflanze",
+       "Mär",
+       "Apr",
+       "Mai",
+       "Jun",
+       "Jul",
+       "Aug",
+       "Sep",
+       "Okt"
+      ],
+      [
+       "[Klee]",
+       "",
+       "",
+       "[●]",
+       "[●]",
+       "[●]",
+       "[●]",
+       "[●]",
+       ""
+      ],
+      [
+       "[Kapuzinerkresse]",
+       "",
+       "",
+       "",
+       "",
+       "[●]",
+       "[●]",
+       "[●]",
+       "[●]"
+      ],
+      [
+       "[Aster]",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "[●]",
+       "[●]",
+       "[●]"
+      ],
+      [
+       "[Taubnessel]",
+       "",
+       "[●]",
+       "[●]",
+       "[●]",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Bienen-Profis",
+   "s": {
+    "titel": "Bienen-Profis",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "lueckentext",
+     "anw": "Setze ein.",
+     "text": "Die Biene sammelt [Nektar] und Pollen. Dabei bringt sie Pollen von Blüte zu [Blüte]. Nur so tragen Apfelbäume [Früchte]. Deshalb soll im Garten von März bis [Oktober] etwas blühen.",
+     "speicher": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was passiert mit den Bienen, wenn im Sommer nichts mehr blüht?",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "Sie finden kein Futter."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum hat der Mensch etwas davon, wenn die Bienen genug Futter finden? Erkläre am Apfelbaum.",
+     "niveau": 2,
+     "z": 3,
+     "loesung": "Bienen bestäuben die Apfelblüten. Nur dann wachsen Äpfel."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Oma möchte eine Dahlie mit ganz vielen Blütenblättern. Was rätst du ihr? Begründe.",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Eine ungefüllte oder halbgefüllte Dahlie wählen. Nur solche Sorten eignen sich für Bienen."
+    }
+   ]
+  }
+ ]
+}

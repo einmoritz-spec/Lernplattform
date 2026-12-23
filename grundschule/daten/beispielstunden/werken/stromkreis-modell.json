@@ -1,0 +1,598 @@
+{
+ "thema": "werken/stromkreis-modell",
+ "titel": "Dunkle Schatztruhe: Wer findet den Fehler im Stromkreis?",
+ "kurz": "Die Kinder lesen einen Schaltplan, bauen danach einen Stromkreis und finden an vier Stationen mit einem festen Prüfweg versteckte Fehler.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen einfachen Stromkreis nach Schaltplan aufbauen, seine Funktion prüfen und Fehler selbstständig finden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-14",
+    "t": "die Funktionsprobe durchführen und Fehler selbstständig finden sowie korrigieren,"
+   }
+  },
+  "kinderziel": "Heute lese ich einen Schaltplan, baue danach und finde Fehler, wenn die Lampe dunkel bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Schaltplan der Schatztruhe",
+     "mass": "mit den richtigen Fachwörtern",
+     "inhalt": "die Schaltzeichen und Bauteile eines einfachen Stromkreises",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit der Schaltzeichen-Karte am Platz",
+     "erw": "mit einem selbst gezeichneten Schaltplan für zwei Lampen"
+    },
+    "quelle": {
+     "id": "th26-we-14",
+     "t": "den Schaltplan eines einfachen Stromkreises unter Verwendung standardisierter Schaltzeichen (Spannungsquelle, Schalter, Leitungen, Glühlampe/LED, Motor) lesen,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in Partnerarbeit nach dem Schaltplan",
+     "mass": "planvoll",
+     "inhalt": "einen Stromkreis mit Schalter und Lampe",
+     "op": "aufbauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Steckbausteinen aus dem Elektrobaukasten und Schritt-für-Schritt-Rollen",
+     "erw": "mit Kabeln und Klemmen und einer zweiten Lampe, deren Wirkung beschrieben wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Fehlerstationen",
+     "mass": "mit einem festen Prüfweg",
+     "inhalt": "den Fehler im Stromkreis",
+     "op": "finden und beheben"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit der Prüfweg-Karte zum Abhaken und einem Vergleichsaufbau",
+     "erw": "mit einer schriftlichen Erklärung, warum der Fehler den Kreis unterbricht"
+    },
+    "quelle": {
+     "id": "th26-we-14",
+     "t": "die Funktionsprobe durchführen und Fehler selbstständig finden sowie korrigieren,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Bildern von Stromkreisen",
+     "mass": "mit dem Wort „geschlossen“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Lampe leuchtet oder dunkel bleibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Nachfahren des Weges mit dem Finger und Ankreuzen",
+     "erw": "mit je einem Satz, wie man den Kreis schließen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Experimentieren",
+     "mass": "sicher",
+     "inhalt": "die Regeln zum Umgang mit elektrischem Strom",
+     "op": "nennen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den beiden Bildkarten Batterie ja und Steckdose nein",
+     "erw": "mit einer Begründung zum Kurzschluss"
+    },
+    "quelle": {
+     "id": "th26-we-15",
+     "t": "ein sicherheitsbewusstes Verhalten im Hinblick auf die Vermeidung von Gefahren zeigen,"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Stellt eine Schatztruhe aus Karton auf, in der eine Lampe eingebaut ist. Öffnet sie: Die Lampe bleibt dunkel.\nFragt: „Alle Teile sind drin. Woran könnte es liegen?“ Schreibt die Vermutungen an.\nKlärt die Regeln: „Wir arbeiten nur mit der Flachbatterie, nie mit der Steckdose. Die beiden Pole verbinden wir nie direkt.“\nNennt das Ziel: „Ihr werdet Fehlersucher und lest dafür einen Bauplan für Strom.“",
+    "kinder": "Vermuten: „Batterie leer“, „ein Kabel ist ab“, „die Lampe ist kaputt“.\nWiederholen die beiden Regeln und sagen, was passieren kann.\nLegen die Hände weg, bis der Auftrag kommt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schatztruhe aus Karton mit Flachbatterie, Schalter und dunkler Lampe"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten Batterie und Steckdose"
+     }
+    ],
+    "kommentar": "Die dunkle Truhe schafft ein echtes Problem. Viele Ursachen sind denkbar, deshalb braucht es gleich einen geordneten Weg der Suche."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die Truhe von innen und zeichnet daneben den Schaltplan an die Tafel.\nFragt: „Welches Zeichen gehört zu welchem Teil? Warum zeichnet man nicht die ganze Truhe?“\nLässt ein Kind den Weg vom Pluspol bis zum Minuspol auf dem Plan nachfahren.",
+    "kinder": "Ordnen Teil und Zeichen zu und beschriften die Schaltzeichen.\nErklären: „Mit Zeichen geht es schneller, und alle können den Plan lesen.“\nNummern auf dem Plan zuordnen und den Weg mit dem Finger verfolgen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/stromkreis-modell?abschnitt=spiele",
+      "name": "Schaltzeichen-Memory"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit Schaltplan"
+     }
+    ],
+    "kommentar": "Der Vergleich von echtem Aufbau und Plan zeigt, was ein Schaltzeichen leistet: Es bildet die Verbindung ab und nicht das Aussehen."
+   },
+   {
+    "phase": "Aufbauphase",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt je Paar eine Materialschale und erinnert an die Rollen: Ein Kind liest den Plan, das andere steckt.\nFragt beim Herumgehen: „Wo bist du auf dem Plan? Was fehlt noch bis zum Minuspol?“\nLässt jedes Paar den Schalter prüfen: offen und geschlossen.\nGibt schnellen Paaren eine zweite Lampe und fragt, was sich ändert.",
+    "kinder": "Bauen den Stromkreis nach dem Plan und tauschen nach der Hälfte die Rollen.\nSchließen den Schalter und prüfen, ob die Lampe leuchtet.\nBeschreiben, was der Schalter bewirkt.\nSchnelle Paare hängen die zweite Lampe dahinter und vergleichen die Helligkeit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Flachbatterie, Lampe mit Fassung, Schalter, Kabel mit Klemmen oder Elektrobaukasten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst ein funktionierender Kreis, dann die Fehlersuche: Wer den richtigen Aufbau selbst erlebt hat, erkennt die Abweichung später leichter.",
+    "auftrag": [
+     "18 Minuten",
+     "Baut den Stromkreis nach dem Schaltplan und prüft den Schalter.",
+     "Zu zweit, Planleser und Bauer tauschen",
+     "Schaltzeichen-Karte, Elektrobaukasten",
+     "Fertig, wenn die Lampe nur bei geschlossenem Schalter leuchtet.",
+     "Fahrt den Plan und euren Aufbau mit dem Finger nach.",
+     "Stromkreis mit Schalter und Lampe"
+    ]
+   },
+   {
+    "phase": "Fehlersuche",
+    "min": 24,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Versuch"
+    ],
+    "tz": [
+     3,
+     4,
+     5
+    ],
+    "lehrer": "Stellt vier Stationen A bis D mit je einem Fehler vor. An jeder Station steht derselbe Schaltplan.\nZeigt den Prüfweg: Schalter zu, Lampe fest, Kabel an blankem Metall, Weg von Pol zu Pol, Batterie tauschen.\nFragt bei Raten: „Was hast du schon ausgeschlossen? Was prüfst du als Nächstes?“\nAchtet darauf, dass nur an einer Stelle geändert und danach wieder geprüft wird.",
+    "kinder": "Gehen zu zweit von Station zu Station und suchen den Fehler in der Reihenfolge des Prüfwegs.\nHalten den Fehler und die Reparatur im Protokoll fest und bauen den Fehler wieder ein.\nKreuzen an, welche der gezeichneten Lampen leuchten, und begründen.\nSchnelle Paare erklären, warum ihr Fehler den Kreis unterbricht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "vier Stationen: Kabel an der Batterie gelöst, Lämpchen locker in der Fassung, Klemme auf der Kunststoffhülle, leere Batterie"
+     },
+     {
+      "typ": "frei",
+      "name": "Ersatzbatterien, Ersatzlampen, Prüfweg-Karten"
+     }
+    ],
+    "kommentar": "Die Fehler sind typisch und ungefährlich. Der feste Prüfweg ersetzt das Probieren auf gut Glück durch ein planvolles Vorgehen.",
+    "auftrag": [
+     "22 Minuten",
+     "Findet an jeder Station den Fehler, behebt ihn und baut ihn wieder ein.",
+     "Zu zweit, Wechsel auf das Signal",
+     "Prüfweg-Karte, Schaltplan, Vergleichsaufbau",
+     "Fertig, wenn bei allen vier Stationen Fehler und Reparatur stehen.",
+     "Die Lampe leuchtet nach eurer Reparatur.",
+     "Fehlerprotokoll A bis D"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt je Station ein Paar den Fehler zeigen und fragt: „Was haben alle Fehler gemeinsam?“\nErgänzt im Tafelbild: „Die Lampe leuchtet nur, wenn der Stromkreis geschlossen ist.“\nFragt: „Warum half die Kunststoffhülle nicht beim Leiten?“",
+    "kinder": "Nennen Fehler und Reparatur.\nErkennen das Gemeinsame: „Immer war der Weg an einer Stelle offen oder die Batterie hatte keine Energie.“\nErklären: „Kunststoff leitet nicht, nur das Metall innen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit Prüfweg und Merksatz"
+     }
+    ],
+    "kommentar": "Die vier Einzelfälle werden zu einer Regel gebündelt. Das Bild vom verbrauchten Strom wird dabei nicht verwendet, sondern der geschlossene Weg betont."
+   },
+   {
+    "phase": "Anwendung",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Kehrt zur Truhe zurück und lässt die Kinder den Fehler mit dem Prüfweg finden.\nStellt die Aufgabe: „Zeichne den Plan so, dass die Lampe in deiner Truhe leuchtet. Wer mag, plant zwei Lampen.“",
+    "kinder": "Finden und beheben den Fehler an der Truhe.\nZeichnen einen Schaltplan mit Schaltzeichen und vergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Schatztruhe vom Einstieg"
+     }
+    ],
+    "kommentar": "Die Truhe löst das Anfangsproblem und gibt dem eigenen Schaltplan einen Zweck.",
+    "auftrag": [
+     "7 Minuten",
+     "Zeichne deinen Schaltplan für die Truhe.",
+     "Allein, danach zu zweit",
+     "Schaltzeichen-Karte",
+     "Fertig, wenn der Weg von Pol zu Pol geschlossen ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Schaltplan für die Schatztruhe"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Fragt: „Welcher Schritt im Prüfweg hat dir am meisten geholfen?“\nFragt: „Welche Regel gilt zu Hause mit Strom?“\nDaumenprobe: „Ich kann einen Fehler im Stromkreis finden.“",
+    "kinder": "Nennen den hilfreichsten Schritt mit Grund.\nNennen Regeln: nie an die Steckdose, keine kaputten Kabel.\nSchätzen sich ein und kreuzen die Sterne an.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Am Ende steht das Vorgehen, nicht das einzelne Ergebnis. Die Sicherheitsregel wird auf den Alltag übertragen."
+   }
+  ],
+  "material": "Für jedes Paar: Flachbatterie (4,5 Volt), passende Glühlampe mit Fassung, Schalter, drei Kabel mit Krokodilklemmen oder Elektrobaukasten, Schaltzeichen-Karte, zweite Lampe für schnelle Paare\nFür die Stationen A bis D: je ein fertiger Stromkreis mit einem Fehler (Kabel gelöst, Lampe locker, Klemme auf der Kunststoffhülle, leere Batterie), Prüfweg-Karten, Ersatzteile\nFür die Lehrkraft: Schatztruhe aus Karton mit eingebauter Lampe und einem Fehler, Bildkarten Batterie und Steckdose, Tafelbild\nVorher ausprobieren: Jede Station testen, leere Batterie markieren, Lampen auf die Batteriespannung abstimmen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Stunde setzt den einfachen Stromkreis voraus und geht einen Schritt weiter: Plan lesen und planvoll Fehler suchen.\n– Parallel- und Reihenschaltung sowie Leiter und Nichtleiter werden nur gestreift und bekommen eigene Stunden.\n\nDifferenzierung\n– Basis: Elektrobaukasten, Schaltzeichen-Karte, Prüfweg-Karte zum Abhaken, Ankreuzen statt Schreiben.\n– Erweitert: zweite Lampe beobachten, eigener Schaltplan mit zwei Lampen, Erklärungen zum Fehler schreiben.\n– Sprache: Satzanfang „Der Fehler ist …, weil …“ und Wortkarten geschlossen, offen, Pol, Leitung.\n– Sozial: Planleser und Bauer tauschen, an den Stationen sagt jedes Kind eine Vermutung.\n\nSicherheit\n– Ausschließlich Flachbatterien nutzen, niemals Strom aus der Steckdose.\n– Die Pole nie direkt mit einem Kabel verbinden. Wird etwas warm, sofort eine Klemme lösen und Bescheid sagen.\n– Beschädigte Kabel aussortieren, Batterien nach der Stunde getrennt lagern, damit die Pole sich nicht berühren.\n\nWenn die Zeit knapp wird\n– Nur drei Stationen anbieten.\n– Die Zeichnung in der Anwendung als Hausaufgabe geben.",
+  "sachanalyse": "Stromkreis und Schaltplan\n– Ein Stromkreis besteht aus Energiequelle, Leitungen und Verbraucher und funktioniert nur geschlossen; ein Schalter unterbricht den Stromfluss [[bfstrom]]\n– Die Kinder kennen die genormten Symbole für Spannungsquelle, Leitung, Schalter, Glühlampe und Motor [[lpwe10 24]]\n– Damit lesen sie den Schaltplan eines einfachen Stromkreises [[lpwe26 19]]\n– Kabel bestehen aus Kupferdraht mit Kunststoffhülle: Innen leitet das Metall, außen isoliert die Hülle [[scilu 4]]\n\nTypische Fehler und Vorstellungen\n– Viele Kinder verbinden Lampe und Batterie nur mit einer Leitung und halten eine dunkle Lampe für defekt [[moeller18 165]]\n– Das Lämpchen muss an beiden Kontakten angeschlossen sein: ein Pol am Fußkontakt, der andere am Sockel [[leifrag]]\n– Der Strom wird in der Lampe nicht verbraucht: Die Elektronen laufen im Kreis, übertragen wird Energie [[haifoe 473]]\n\nSicherheit\n– Für Experimente darf kein Strom aus der Steckdose genutzt werden [[bfstrom]]\n– Bereits 230 Volt Wechselspannung können tödlich sein [[suvast]]\n– Die Batterie nicht kurzschließen: Sie kann sich stark erhitzen, sogar explodieren, der Draht kann durchbrennen [[scilu 1]]\n– Genutzt wird nur die Schülerstromversorgung mit Flachbatterie oder zentral bis 24 Volt [[swk 20, 23]]",
+  "lernvoraussetzungen": "Die Kinder haben schon mit Batterie, Lampe und Draht gearbeitet und wissen, dass die Lampe an zwei Stellen angeschlossen sein muss. Schaltzeichen haben manche bereits gesehen. Das systematische Suchen von Fehlern ist neu und wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Lampe mit Batterie und Kabeln zum Leuchten bringen",
+     "tz": [
+      2,
+      4
+     ],
+     "kb": "sach"
+    },
+    {
+     "t": "einer Zeichnung Schritt für Schritt folgen",
+     "tz": [
+      1,
+      2
+     ],
+     "kb": "methode"
+    },
+    {
+     "t": "Vermutungen nacheinander prüfen, ohne alles zugleich zu ändern",
+     "tz": [
+      3
+     ],
+     "kb": "methode"
+    },
+    {
+     "t": "Regeln zum sicheren Arbeiten einhalten",
+     "tz": [
+      5
+     ],
+     "kb": "selbst"
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Leitung von der Batterie zur Lampe genügt. Bleibt sie dunkel, ist die Lampe kaputt.",
+     "b": [
+      "moeller18",
+      "165"
+     ]
+    },
+    {
+     "t": "Die Lampe leuchtet, weil über zwei Kabel von beiden Seiten Strom kommt.",
+     "b": [
+      "moeller18",
+      "166"
+     ]
+    },
+    {
+     "t": "Der Strom wird in der Lampe verbraucht.",
+     "b": [
+      "haifoe",
+      "473"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Elektrobaukasten und Prüfweg-Karte zum Abhaken für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Lampe und Erklärauftrag für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten geschlossen, offen, Pol und Leitung mit Zeichnung sichtbar machen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen vorher bauen, testen und nach jeder Gruppe kontrollieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Schaltplan der Schatztruhe mit den richtigen Fachwörtern die Schaltzeichen und Bauteile eines einfachen Stromkreises benennen.",
+   "Die Schülerinnen und Schüler können in Partnerarbeit nach dem Schaltplan planvoll einen Stromkreis mit Schalter und Lampe aufbauen.",
+   "Die Schülerinnen und Schüler können an den Fehlerstationen mit einem festen Prüfweg den Fehler im Stromkreis finden und beheben.",
+   "Die Schülerinnen und Schüler können an Bildern von Stromkreisen mit dem Wort „geschlossen“ begründen, warum eine Lampe leuchtet oder dunkel bleibt.",
+   "Die Schülerinnen und Schüler können vor dem Experimentieren sicher die Regeln zum Umgang mit elektrischem Strom nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bauplan für den Strom",
+   "s": {
+    "titel": "Bauplan für den Strom",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "stromkreis",
+     "anw": "Wie heißen die Schaltzeichen? Schreibe die Namen auf.",
+     "modus": "zeichen"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20380%20205%22%20width%3D%22380%22%20height%3D%22205%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cline%20x1%3D%2260%22%20y1%3D%2240%22%20x2%3D%22150%22%20y2%3D%2240%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2240%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22150%22%20y1%3D%2240%22%20x2%3D%22188%22%20y2%3D%2218%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22195%22%20cy%3D%2240%22%20r%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22199%22%20y1%3D%2240%22%20x2%3D%22300%22%20y2%3D%2240%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22300%22%20y1%3D%2240%22%20x2%3D%22300%22%20y2%3D%2282%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22100%22%20r%3D%2218%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22287.3%22%20y1%3D%2287.3%22%20x2%3D%22312.7%22%20y2%3D%22112.7%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22287.3%22%20y1%3D%22112.7%22%20x2%3D%22312.7%22%20y2%3D%2287.3%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22300%22%20y1%3D%22118%22%20x2%3D%22300%22%20y2%3D%22170%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22300%22%20y1%3D%22170%22%20x2%3D%2260%22%20y2%3D%22170%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2260%22%20y1%3D%22170%22%20x2%3D%2260%22%20y2%3D%22112%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2260%22%20y1%3D%2240%22%20x2%3D%2260%22%20y2%3D%2296%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2238%22%20y1%3D%2296%22%20x2%3D%2282%22%20y2%3D%2296%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2248%22%20y1%3D%22112%22%20x2%3D%2272%22%20y2%3D%22112%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Ctext%20x%3D%2228%22%20y%3D%2292%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3E%2B%3C/text%3E%3Ctext%20x%3D%2228%22%20y%3D%22124%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3E%E2%88%92%3C/text%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%22142%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2217%22%20y%3D%22147%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E1%3C/text%3E%3Ccircle%20cx%3D%22172%22%20cy%3D%2270%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22172%22%20y%3D%2275%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E2%3C/text%3E%3Ccircle%20cx%3D%22348%22%20cy%3D%22100%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22348%22%20y%3D%22105%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E3%3C/text%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%22191%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22180%22%20y%3D%22196%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E4%3C/text%3E%3C/svg%3E",
+     "ratio": 0.5395,
+     "breite": 50,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Der Schaltplan der Schatztruhe"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Bauteile stecken hinter den Nummern 1 bis 4?",
+     "loesung": "1 Batterie, 2 Schalter, 3 Lampe, 4 Leitung",
+     "niveau": 1,
+     "z": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Leuchtet die Lampe so, wie der Plan gezeichnet ist? Begründe.",
+     "loesung": "Nein. Der Schalter ist offen, der Kreis ist nicht geschlossen.",
+     "niveau": 2,
+     "z": 1
+    },
+    {
+     "typ": "stromkreis",
+     "anw": "Zeichne deinen Schaltplan, bei dem die Lampe leuchtet. Für Profis: zwei Lampen.",
+     "modus": "zeichnen",
+     "hoch": 40
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Fehler-Detektive",
+   "s": {
+    "titel": "Fehler-Detektive",
+    "groesse": 12,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Prüfweg",
+     "text": "Schalter zu? Lampe fest? Metall blank? Weg von Pol zu Pol? Batterie tauschen.",
+     "stil": "tipp"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Station",
+       "Das ist falsch:",
+       "So habe ich es repariert:"
+      ],
+      [
+       "A",
+       "",
+       ""
+      ],
+      [
+       "B",
+       "",
+       ""
+      ],
+      [
+       "C",
+       "",
+       ""
+      ],
+      [
+       "D",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 6
+    },
+    {
+     "typ": "stromkreis",
+     "anw": "Leuchtet die Lampe? Kreuze an.",
+     "modus": "leuchtet",
+     "n": 4,
+     "items": [
+      {
+       "schalter": "zu"
+      },
+      {
+       "schalter": "offen"
+      },
+      {
+       "schalter": "zu",
+       "luecke": true
+      },
+      {
+       "schalter": "keiner"
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erkläre für b) oder c), was du ändern musst.",
+     "loesung": "b: Den Schalter schließen. c: Die Lücke mit einer Leitung schließen.",
+     "niveau": 2,
+     "z": 1
+    },
+    {
+     "typ": "selbst",
+     "text": "Fehler finden:",
+     "art": "sterne"
+    }
+   ]
+  }
+ ]
+}

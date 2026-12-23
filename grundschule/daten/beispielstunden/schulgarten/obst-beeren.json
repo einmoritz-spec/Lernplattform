@@ -1,0 +1,427 @@
+{
+ "thema": "schulgarten/obst-beeren",
+ "titel": "Ist die Erdbeere eine Beere? Wir schauen genau hin",
+ "kurz": "Die Kinder untersuchen Johannisbeere, Tomate, Himbeere und Erdbeere mit der Lupe und ordnen sie nach dem Bau ihrer Kerne.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einheimische Pflanzen nach ausgewählten Merkmalen von Bau und Funktion ordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th10-sg-2",
+    "t": "einheimische Pflanzen nach ausgewählten Merkmalen von Bau und Funktion ordnen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welche Früchte echte Beeren sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Lupe",
+     "mass": "genau",
+     "inhalt": "die Lage der Kerne bei vier Früchten",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „innen“, „außen“, „viele Früchtchen“",
+     "erw": "mit einer beschrifteten Zeichnung einer Frucht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Merkkarte",
+     "mass": "richtig",
+     "inhalt": "Früchte aus dem Garten den drei Gruppen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier untersuchten Früchten und der Merkkarte mit Bildbeispiel",
+     "erw": "mit sechs weiteren Früchten, darunter Gurke, Kürbis und Hagebutte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der Erdbeere",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Erdbeere für Biologen keine Beere ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Erdbeere ist keine Beere, weil …“",
+     "erw": "mit einem Vergleich zur Himbeere"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Daumenprobe"
+    ],
+    "tz": [],
+    "lehrer": "Legt eine Erdbeere, eine Johannisbeere und eine Tomate auf ein Tuch und die Karte „Beere?“ daneben.\nFragt: „Welche davon ist eine Beere?“\nLässt mit dem Daumen abstimmen und hält die Zahlen an der Tafel fest.\nSagt: „Biologen schauen dafür ins Innere. Das machen wir auch.“",
+    "kinder": "Stimmen ab. Meist gilt die Erdbeere als Beere und die Tomate nicht.\nNennen ihre Gründe, zum Beispiel „Die ist klein und rot“.\nVermuten, worauf Biologen achten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Erdbeere, Johannisbeere, Tomate (frisch oder aufgetaut), Tuch, Karte „Beere?“"
+     }
+    ],
+    "kommentar": "Die Abstimmung macht die Alltagsvorstellung „klein und rot heißt Beere“ sichtbar. Sie wird später an den Früchten geprüft."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt, wie man eine Frucht auf dem Brettchen mit dem Kindermesser halbiert und mit der Lupe ansieht.\nFragt bei jeder Frucht: „Wo sind die Kerne? Innen oder außen?“\nZeigt an der Himbeere die vielen kleinen Früchtchen.\nLässt die Gruppe auf der Merkkarte nachschauen.",
+    "kinder": "Schneiden Johannisbeere und Tomate auf, zählen grob die Kerne und zeichnen.\nBetrachten die Himbeere und finden viele kleine Teile, jedes mit Kern.\nUntersuchen die Erdbeere und entdecken die Nüsschen außen.\nTragen alles in das Forscherblatt ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Brettchen, Kindermesser, Lupe, je eine Johannisbeere, Tomate, Himbeere und Erdbeere"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder sehen die Unterschiede an echten Früchten. Die Reihenfolge von der deutlichen Beere zur überraschenden Erdbeere steigert die Schwierigkeit.",
+    "auftrag": [
+     "15 Minuten",
+     "Untersucht vier Früchte und tragt ein, wo die Kerne sind.",
+     "Zu zweit",
+     "Lupe, Merkkarte, Wörter innen, außen, viele Früchtchen",
+     "Fertig, wenn alle vier Zeilen ausgefüllt sind.",
+     "Vergleicht mit dem Nachbarpaar.",
+     "Forscherblatt „Schau hinein“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 11,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Entwickelt das Tafelbild mit drei Spalten: Beere, Sammelsteinfrucht, Sammelnussfrucht.\nLässt die Früchte dort ablegen und fragt: „Warum liegt die Erdbeere nicht bei den Beeren?“\nLässt danach das Sortierblatt bearbeiten.",
+    "kinder": "Legen die Früchte in die Spalten und erklären: „Die Erdbeere hat viele Nüsschen außen.“\nOrdnen weitere Früchte zu und wundern sich über Gurke und Kürbis.\nSchreiben die Begründung zur Erdbeere.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit drei Spalten und Fruchtkarten"
+     }
+    ],
+    "kommentar": "Das Ordnen nach dem Bau statt nach Aussehen ist der Kern der Stunde. Gurke und Kürbis zeigen, dass die Alltagssprache und die Biologie verschieden ordnen.",
+    "auftrag": [
+     "6 Minuten",
+     "Kreuze die Gruppe an und begründe, warum die Erdbeere keine Beere ist.",
+     "Allein",
+     "Merkkarte und Tafelbild",
+     "Fertig, wenn alle Früchte angekreuzt sind.",
+     "Mit dem Nachbarkind vergleichen",
+     "Blatt „Sortiere die Früchte“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt wieder die drei Früchte und wiederholt die Abstimmung.\nFragt: „Was hat dich überrascht?“\nLässt einschätzen: „Ich kann erklären, warum die Erdbeere keine Beere ist.“",
+    "kinder": "Stimmen erneut ab und vergleichen mit den Zahlen vom Anfang.\nNennen Überraschungen: „Die Tomate ist eine Beere!“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Früchte vom Einstieg, Zahlen an der Tafel"
+     }
+    ],
+    "kommentar": "Der Vergleich der zwei Abstimmungen zeigt den Lernzuwachs für die ganze Klasse."
+   }
+  ],
+  "material": "Je Paar: eine Johannisbeere, eine Tomate, eine Himbeere, eine Erdbeere (tiefgekühlt und aufgetaut geht auch), Brettchen, Kindermesser, Lupe\nFür die Lehrkraft: Früchte zum Zeigen, Tuch, Karte „Beere?“, Fruchtkarten, Timer\nMerkkarte je Paar, Forscherblatt und Sortierblatt je Kind",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder ordnen nach dem Bau, nicht nach Größe und Farbe.\n– Die Fachwörter Sammelsteinfrucht und Sammelnussfrucht werden mit Bildern gestützt. Sie müssen nicht auswendig gelernt werden.\n\nDifferenzierung\n– Basis: vier Früchte, Merkkarte, Satzanfang, Wörter innen und außen.\n– Erweitert: Zeichnung beschriften, sechs weitere Früchte zuordnen, Erdbeere mit Himbeere vergleichen.\n– Sprache: Kern, Nüsschen, innen, außen an der Tafel mit Skizze.\n\nWenn die Zeit knapp wird\n– Im Sortierblatt nur die ersten vier Früchte bearbeiten.\n\nSicherheit\n– Nur stumpfe Kindermesser, sitzend auf dem Brettchen schneiden.\n– Allergien vorher erfragen. Die untersuchten Früchte werden nicht gegessen.",
+  "sachanalyse": "Was eine Beere ist\n– Alltagssprachlich sind Beeren kleine, saftige, meist intensiv gefärbte Früchte mit kleinen Kernen [[lkb 102]]\n– Für Biologen sind Beeren saftige oder luftgefüllte Früchte mit mehreren Samen aus einem Fruchtknoten [[lkb 102]]\n– Heidelbeere, Johannisbeere, Stachelbeere und Weinbeere sind auch für Biologen Beeren [[lkb 102]]\n– Auch Bananen, Melonen, Gurken, Tomaten, Zucchini und Kürbis zählen Biologen zu den Beeren [[lkb 102]]\nWas nur so heißt\n– Himbeere und Brombeere sind aus vielen Steinfrüchten zusammengesetzt, also Sammelsteinfrüchte [[lkb 102]]\n– Die kleinen Kerne auf der Erdbeere sind viele Nussfrüchte, die Erdbeere ist eine Sammelnussfrucht [[lkb 102]]\n– Auch die Hagebutte ist eine Sammelnussfrucht [[lkb 102]]\n– Die Erdbeere gehört zu den Rosengewächsen und ähnelt der Hagebutte mehr als der Johannisbeere [[gaf 23]]\nBeeren im Garten\n– Beerenobst ist bei Kindern beliebt und enthält viel mehr Vitamin C als Äpfel und Birnen [[lkb 101–102]]",
+  "lernvoraussetzungen": "Die Kinder kennen viele Früchte vom Essen. Sie können mit der Lupe beobachten und mit einem Kindermesser vorsichtig schneiden. Die Fachwörter zur Fruchtform sind neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit der Lupe genau beobachten und zeichnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Früchte aus dem Alltag benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit einem Kindermesser sicher schneiden",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Erdbeere ist eine Beere.",
+     "b": [
+      "lkb",
+      "102"
+     ]
+    },
+    {
+     "t": "Tomate und Gurke sind keine Beeren, weil sie Gemüse sind."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Merkkarte mit Bildbeispiel und Satzanfang für Kinder, die mehr Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Sechs weitere Früchte zum Zuordnen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Kern, Nüsschen, innen, außen mit Skizze aushängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Früchte rechtzeitig auftauen und portionieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit der Lupe genau die Lage der Kerne bei vier Früchten beschreiben.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Merkkarte richtig Früchte aus dem Garten den drei Gruppen zuordnen.",
+   "Die Schülerinnen und Schüler können am Beispiel der Erdbeere mit eigenen Worten begründen, warum die Erdbeere für Biologen keine Beere ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Schau hinein",
+   "s": {
+    "titel": "Schau hinein!",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schneide auf oder schau mit der Lupe. Wo sind die Kerne?"
+    },
+    {
+     "typ": "tabelle",
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 30,
+     "align": "mitte",
+     "farbe": "rot",
+     "zellen": [
+      [
+       "Frucht",
+       "So sieht sie innen aus (zeichne)",
+       "Wo sind die Kerne?",
+       "Gruppe"
+      ],
+      [
+       "Johannisbeere",
+       "",
+       "[innen]",
+       "[Beere]"
+      ],
+      [
+       "Tomate",
+       "",
+       "[innen]",
+       "[Beere]"
+      ],
+      [
+       "Himbeere",
+       "",
+       "[in vielen Früchtchen]",
+       "[Sammelsteinfrucht]"
+      ],
+      [
+       "Erdbeere",
+       "",
+       "[außen]",
+       "[Sammelnussfrucht]"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Merkkarte: Drei Gruppen",
+   "s": {
+    "titel": "Merkkarte",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Beere",
+     "stil": "merk",
+     "text": "Saftig, mit mehreren Samen innen, aus einem Fruchtknoten.\nBeispiel: Johannisbeere"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Sammelsteinfrucht",
+     "stil": "info",
+     "text": "Viele kleine Steinfrüchte sitzen zusammen.\nBeispiel: Himbeere"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Sammelnussfrucht",
+     "stil": "tipp",
+     "text": "Viele kleine Nüsschen sitzen außen auf der Frucht.\nBeispiel: Erdbeere"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Sortiere die Früchte",
+   "s": {
+    "titel": "Sortiere die Früchte",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "gruppen",
+     "anw": "Kreuze an: Zu welcher Gruppe gehört die Frucht?",
+     "vorlage": "eigen",
+     "modus": "tabelle",
+     "eigenSpalten": "Beere, Sammelsteinfrucht, Sammelnussfrucht",
+     "eigenItems": "Heidelbeere = 1\nStachelbeere = 1\nGurke = 1\nKürbis = 1\nBrombeere = 2\nHagebutte = 3",
+     "items": [
+      [
+       "Heidelbeere",
+       0
+      ],
+      [
+       "Gurke",
+       0
+      ],
+      [
+       "Brombeere",
+       1
+      ],
+      [
+       "Stachelbeere",
+       0
+      ],
+      [
+       "Hagebutte",
+       2
+      ],
+      [
+       "Kürbis",
+       0
+      ]
+     ],
+     "n": 6
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Erdbeere ist keine Beere, weil …",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "… ihre Kerne viele kleine Nüsschen sind und außen sitzen."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Profis: Vergleiche Erdbeere und Himbeere.",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Beide bestehen aus vielen kleinen Früchten. Bei der Erdbeere sind es Nüsschen außen, bei der Himbeere kleine Steinfrüchte."
+    }
+   ]
+  }
+ ]
+}

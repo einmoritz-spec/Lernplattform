@@ -1,0 +1,462 @@
+{
+ "thema": "werken/werkraum-sicherheit",
+ "titel": "Spitze nach unten! So wandert Werkzeug sicher von Hand zu Hand",
+ "kurz": "Die Kinder üben, eine Schere sicher zu tragen, zu übergeben und zurückzulegen, und erwerben auf einem Werkzeugweg ihren ersten Werkzeug-Führerschein.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Arbeitsregeln und sicherheitsrelevante Maßnahmen beim Umgang mit Werkzeugen beachten",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-3",
+    "t": "Arbeitsregeln und sicherheitsrelevante Maßnahmen beim Umgang mit Werkzeugen beachten (BO),"
+   }
+  },
+  "kinderziel": "Heute lerne ich, wie ich eine Schere sicher trage, weitergebe und weglege.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der Handpuppe Pauli",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "was beim Tragen und Übergeben einer Schere gefährlich ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen an der Puppe und einem Wort, zum Beispiel „Spitze“",
+     "erw": "mit einem Satz, was passieren kann und was Pauli besser macht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Werkzeugweg",
+     "mass": "nach den drei Regeln",
+     "inhalt": "eine geschlossene Schere",
+     "op": "tragen, übergeben und zurücklegen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Vormachen, Bildkarten am Weg und zuerst nur mit dem Partnerkind am Tisch",
+     "erw": "mit einem zweiten Werkzeug (Bleistift) und einer Übergabe an ein anderes Paar"
+    },
+    "quelle": {
+     "id": "th26-we-3",
+     "t": "Arbeitsregeln und sicherheitsrelevante Maßnahmen beim Umgang mit Werkzeugen beachten (BO),"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Werkzeug-Führerscheins",
+     "mass": "genau",
+     "inhalt": "den Werkzeugweg des Partnerkindes",
+     "op": "überprüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Ankreuzen der Kreise nach jedem Teil des Weges",
+     "erw": "mit einem freundlichen Tipp, der die passende Regel nennt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Kommt mit der Handpuppe Pauli, die eine geschlossene Schere mit der Spitze nach vorn hält und eilig durch den Kreis läuft. Hält dabei großen Abstand zu den Kindern und sagt nichts.\nBleibt stehen und fragt: „Was habt ihr gesehen? Was könnte passieren?“\nLässt Pauli die Schere mit der Spitze zuerst an eine zweite Puppe geben und fragt: „Wo fasst die andere Puppe an?“\nNennt das Ziel: „Heute machst du den Werkzeug-Führerschein.“",
+    "kinder": "Beobachten still und äußern dann, zum Beispiel „Er rennt“ oder „Die Spitze zeigt nach vorn“.\nVermuten: „Er kann jemanden stechen.“\nZeigen an der Puppe, wo man die Schere nicht anfassen will.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handpuppe Pauli und eine zweite Puppe"
+     },
+     {
+      "typ": "frei",
+      "name": "eine Kinderschere, geschlossen"
+     }
+    ],
+    "kommentar": "Der Fehler wird an einer Puppe gezeigt, nicht an einem Kind. So bleibt niemand bloßgestellt, und die Kinder finden die Gefahr selbst, bevor eine Regel genannt wird."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt nacheinander die drei Bilder der Regeln in die Mitte (Spitze nach unten, Griff voran, zurück an den Platz) und liest jede Regel laut vor.\nMacht jede Regel langsam vor und spricht dazu: „Ich schließe die Schere. Ich fasse sie so, dass die Spitze nach unten zeigt. Ich gehe.“\nFragt: „Was ist anders als bei Pauli?“ Lässt ein Kind Pauli verbessern.\nFührt die Wörter Spitze, Griff und Werkzeugplatz mit Gegenstand ein.",
+    "kinder": "Sprechen jede Regel nach und machen die Bewegung mit der leeren Hand mit.\nVergleichen: „Jetzt zeigt die Spitze nach unten“, „Der Griff zeigt zum anderen.“\nEin Kind führt Pauli und zeigt den sicheren Weg.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "drei große Regelbilder"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/werkraum-sicherheit?abschnitt=bilder",
+      "name": "Piktogramme zum sicheren Arbeiten aus der App"
+     },
+     {
+      "typ": "frei",
+      "name": "Schere, Werkzeugplatz (markiertes Kästchen)"
+     }
+    ],
+    "kommentar": "Drei Regeln sind für Klasse 1 eine überschaubare Menge. Bild, Vormachen und Sprechen zugleich helfen auch Kindern, die noch nicht lesen. Die Kinder bewegen die Hand schon vor der Übung mit."
+   },
+   {
+    "phase": "Übung",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt den Werkzeugweg mit drei Stellen: 1 Schere vom Werkzeugplatz holen und tragen, 2 am Tisch dem Partnerkind geben, 3 zurück an den Platz legen.\nSagt: „Ein Kind geht den Weg, das andere schaut genau und kreuzt an. Dann tauscht ihr.“\nSchickt höchstens drei Paare gleichzeitig auf den Weg und achtet auf Abstand. Wartende Paare spielen Werkzeug-Pantomime ohne Werkzeug.\nFragt beim Zuschauen: „Wohin zeigt die Spitze gerade? Wo fasst du an?“",
+    "kinder": "Gehen den Weg langsam, halten die geschlossene Schere mit der Spitze nach unten und übergeben mit dem Griff voran.\nDas Partnerkind schaut zu, macht ein Kreuz in den Kreis „Partner“ und gibt einen Tipp.\nTauschen die Rollen. Schnelle Paare gehen den Weg mit einem Bleistift und üben die Übergabe an ein anderes Paar.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar eine Kinderschere mit stumpfer Spitze, Klebebandstreifen als Weg"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/werkraum-sicherheit?abschnitt=spiele",
+      "name": "Werkzeug-Pantomime aus der App"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Sicheres Verhalten ist eine Handlung und wird nur durch Tun sicher. Das Zuschauen mit drei festen Prüfpunkten lässt jedes Kind die Regeln ein zweites Mal anwenden. Wenige Paare unterwegs halten den Raum überschaubar.",
+    "auftrag": [
+     "12 Minuten",
+     "Geht den Werkzeugweg und kontrolliert euch.",
+     "Zu zweit: Ein Kind geht, eines schaut zu.",
+     "Regelbilder am Weg, Lehrkraft am Übergabetisch",
+     "Fertig, wenn beide Kinder den Weg einmal gegangen sind.",
+     "Das Partnerkind kreuzt im Führerschein an.",
+     "Werkzeugweg mit Schere"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 6,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus und liest die Arbeitsaufträge vor: „Ist das sicher oder gefährlich? Kreise ein Gesicht ein.“\nZeigt, wo die Kinder die Lösung vergleichen können, und hilft beim Lesen der Zeichen.",
+    "kinder": "Sehen sich die vier Bilder an und kreisen je ein Gesicht ein.\nSchnellere Kinder malen Bild B richtig oder schreiben, warum D gefährlich ist.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Bilder prüfen, ob die Kinder die Regeln auch dann erkennen, wenn sie nicht selbst handeln. Bild D lenkt den Blick auf das Ablegen, das leicht vergessen wird.",
+    "auftrag": [
+     "5 Minuten",
+     "Schau jedes Bild an und kreise ein Gesicht ein.",
+     "Allein, dann mit dem Nachbarkind vergleichen",
+     "Regelbilder an der Tafel",
+     "Fertig, wenn bei allen vier Bildern ein Gesicht eingekreist ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Sicher oder gefährlich?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Holt Pauli noch einmal und lässt ihn absichtlich einen Fehler machen. Fragt: „Welche Regel fehlt? Was sagst du Pauli?“\nDaumenprobe: „Ich weiß, wie ich eine Schere weitergebe.“\nÜberreicht jedem Kind den Führerschein und kündigt an: „Beim nächsten Werken richtet ihr euren Arbeitsplatz ein.“",
+    "kinder": "Nennen die fehlende Regel, zum Beispiel „Griff voran!“, und verbessern Pauli.\nSchätzen sich mit dem Daumen ein und nennen eine Regel, die ihnen schon gut gelingt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handpuppe Pauli"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Kinder wenden die Regeln auf einen neuen Fehler an und sagen sie in eigenen Worten. Die Daumenprobe zeigt, wer beim nächsten Werken noch eine Erinnerung braucht."
+   }
+  ],
+  "material": "Für jedes Paar: eine Kinderschere mit stumpfer Spitze, ein spitzer Bleistift für schnelle Paare, Werkzeug-Führerschein (je Kind), Blatt „Sicher oder gefährlich?“ (je Kind)\nFür die Lehrkraft: zwei Handpuppen, drei große Regelbilder, Klebeband für den Weg, Kästchen als Werkzeugplatz\nVorher vorbereiten: Werkzeugweg mit genügend Abstand kleben, Scheren zählen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht nur der Weg des Werkzeugs: tragen, übergeben, zurücklegen. Arbeitsplatz einrichten, Einspannen und Maschinen folgen in späteren Stunden.\n– Die Werkraumordnung wird nicht vorgelesen. Drei Regeln werden gehandelt, so prägen sie sich bei Schulanfängern besser ein.\n\nDifferenzierung\n– Basis: Zeigen statt Sprechen, Weg zuerst am Tisch mit dem Partnerkind, Regelbilder in Reichweite, Ankreuzen statt Schreiben.\n– Erweitert: zweites Werkzeug, Übergabe an ein anderes Paar, eigene Regel malen oder schreiben.\n– Sprache: Spitze, Griff, Schere und Platz mit echtem Gegenstand zeigen.\n\nSicherheit\n– Nur Kinderscheren mit stumpfer Spitze verwenden, vor und nach der Stunde zählen.\n– Auf dem Weg wird gegangen, höchstens drei Paare gleichzeitig, die Lehrkraft steht am Übergabetisch.\n– Vorstecher, Cutter und Maschinen bleiben weggeschlossen.\n\nWenn die Zeit knapp wird\n– Das Blatt „Sicher oder gefährlich?“ auf Aufgabe 1 kürzen und die Malaufgabe später nachholen.",
+  "sachanalyse": "Sicher mit Werkzeugen umgehen\n– Spitze und scharfe Werkzeuge werden mit der Spitze nach unten getragen und mit dem Griff voran übergeben [[kmbwte 3]]\n– Vor dem Arbeitsbeginn braucht es Bewegungsfreiheit am Werkplatz und Werkzeuge in ordnungsgemäßem Zustand [[swk 36]]\n– Beschädigte Werkzeuge, Mängel und andere Gefahren werden sofort gemeldet [[swk 36]]\n– Nach der Arbeit werden Werkzeuge gereinigt und an festgelegten Orten gelagert, danach wäscht man sich die Hände [[swk 36]]\nBelehrung und Werkraumordnung\n– Die Lernenden werden regelmäßig aktenkundig belehrt, in jedem Werkraum muss eine Werkraumordnung aushängen [[swk 35]]\n– Eine Werkraumordnung schafft Klarheit für das sichere Arbeiten im praktischen Unterricht [[oot 33]]\n– Zu Beginn jedes Halbjahres wird unterwiesen: Löscheinrichtungen, Fluchtwege, Verbandkasten und Notfalltelefon sind den Kindern bekannt [[kmbwte 1, 2]]\nRahmen für die Grundschule\n– Bis einschließlich Jahrgangsstufe 4 dürfen Kinder nur Tätigkeiten mit geringer Gefährdung verrichten [[risu]]\n– Der Vorstecher erfordert Aufsicht und Extrabelehrung [[swk 41–43]]\nWenn doch etwas passiert\n– Kleinere Unfälle werden mit Grund, Hergang und Art der Verletzung in einem Verbandbuch festgehalten [[ukbdok]]",
+  "lernvoraussetzungen": "Die Kinder haben in der Schule und zu Hause schon eine Schere benutzt. Feste Regeln zum Tragen und Übergeben sind noch nicht geübt, und viele können noch nicht sicher lesen. Regeln werden deshalb mit Bildern und Handlungen eingeführt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Schere öffnen und schließen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen kurzen Weg nach Vormachen nachgehen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einem Partnerkind zuschauen und freundlich etwas sagen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "die Wörter vorn, hinten, oben und unten verstehen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Spitze Werkzeuge kann man mit der Spitze nach vorn tragen, man passt ja auf.",
+     "b": [
+      "kmbwte",
+      "3"
+     ]
+    },
+    {
+     "t": "Beim Weitergeben ist es egal, an welchem Ende man anfasst."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Weg erst am Tisch üben lassen und Regelbilder neben die Stationen legen",
+     "art": "diff"
+    },
+    {
+     "t": "Schnelle Paare mit Bleistift und eigener Regel fordern",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter am Gegenstand zeigen und nachsprechen lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Scheren abgezählt austeilen und einsammeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Beispiel der Handpuppe Pauli mit eigenen Worten beschreiben, was beim Tragen und Übergeben einer Schere gefährlich ist.",
+   "Die Schülerinnen und Schüler können auf dem Werkzeugweg nach den drei Regeln eine geschlossene Schere tragen, übergeben und zurücklegen.",
+   "Die Schülerinnen und Schüler können mit Hilfe des Werkzeug-Führerscheins genau den Werkzeugweg des Partnerkindes überprüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Werkzeug-Führerschein",
+   "s": {
+    "titel": "Mein Werkzeug-Führerschein",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20150%22%20width%3D%22520%22%20height%3D%22150%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22516%22%20height%3D%22146%22%20rx%3D%2212%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2228%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2228%22%20y%3D%2235%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E1%3C%2Ftext%3E%3Cg%20transform%3D%22translate%2852%206%29%20scale%280.92%29%22%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2234%22%20r%3D%2217%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M38%2031Q55%204%2072%2031Q55%2022%2038%2031Z%22%20fill%3D%22%236b4423%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2249%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%2261%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M49%2043q6%204%2012%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M35%20112L39%2062Q55%2050%2071%2062L75%20112Z%22%20fill%3D%22%237fb2f0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2246%22%20y1%3D%22112%22%20x2%3D%2246%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2264%22%20y1%3D%22112%22%20x2%3D%2264%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2268%22%20y1%3D%2266%22%20x2%3D%2292%22%20y2%3D%2286%22%20stroke%3D%22%23f4c59a%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2292%22%20cy%3D%2286%22%20r%3D%226%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Cg%20transform%3D%22translate%2894%2084%29%20rotate%2890%29%22%3E%3Cpolygon%20points%3D%220%2C-5%2052%2C-1.5%2052%2C1.5%200%2C5%22%20fill%3D%22%23c3ccda%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%22-10%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%222%22%20cy%3D%220%22%20r%3D%222.5%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Ctext%20x%3D%22230%22%20y%3D%2262%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ESpitze%3C%2Ftext%3E%3Ctext%20x%3D%22230%22%20y%3D%2290%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Enach%20unten%3C%2Ftext%3E%3Ccircle%20cx%3D%22418%22%20cy%3D%22116%22%20r%3D%2219%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22418%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3Eich%3C%2Ftext%3E%3Ccircle%20cx%3D%22480%22%20cy%3D%22116%22%20r%3D%2219%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22480%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EPartner%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "ratio": 0.2885,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20150%22%20width%3D%22520%22%20height%3D%22150%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22516%22%20height%3D%22146%22%20rx%3D%2212%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2228%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2228%22%20y%3D%2235%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E2%3C%2Ftext%3E%3Cg%20transform%3D%22translate%2852%206%29%20scale%280.92%29%22%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2234%22%20r%3D%2217%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M11%2031Q28%204%2045%2031Q28%2022%2011%2031Z%22%20fill%3D%22%236b4423%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%2234%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M22%2043q6%204%2012%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M8%20112L12%2062Q28%2050%2044%2062L48%20112Z%22%20fill%3D%22%23f3b552%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2219%22%20y1%3D%22112%22%20x2%3D%2219%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2237%22%20y1%3D%22112%22%20x2%3D%2237%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2234%22%20r%3D%2217%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M115%2031Q132%204%20149%2031Q132%2022%20115%2031Z%22%20fill%3D%22%23c97b2a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22126%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22138%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M126%2043q6%204%2012%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M112%20112L116%2062Q132%2050%20148%2062L152%20112Z%22%20fill%3D%22%238ccf7e%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22123%22%20y1%3D%22112%22%20x2%3D%22123%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22141%22%20y1%3D%22112%22%20x2%3D%22141%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2240%22%20y1%3D%2266%22%20x2%3D%2262%22%20y2%3D%2272%22%20stroke%3D%22%23f4c59a%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2272%22%20r%3D%226%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Cline%20x1%3D%22120%22%20y1%3D%2266%22%20x2%3D%22100%22%20y2%3D%2272%22%20stroke%3D%22%23f4c59a%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2272%22%20r%3D%226%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Cg%20transform%3D%22translate%2888%2070%29%20rotate%28180%29%22%3E%3Cpolygon%20points%3D%220%2C-5%2052%2C-1.5%2052%2C1.5%200%2C5%22%20fill%3D%22%23c3ccda%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%22-10%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%222%22%20cy%3D%220%22%20r%3D%222.5%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Ctext%20x%3D%22230%22%20y%3D%2262%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EGriff%3C%2Ftext%3E%3Ctext%20x%3D%22230%22%20y%3D%2290%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Evoran%3C%2Ftext%3E%3Ccircle%20cx%3D%22418%22%20cy%3D%22116%22%20r%3D%2219%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22418%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3Eich%3C%2Ftext%3E%3Ccircle%20cx%3D%22480%22%20cy%3D%22116%22%20r%3D%2219%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22480%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EPartner%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "ratio": 0.2885,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20150%22%20width%3D%22520%22%20height%3D%22150%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22516%22%20height%3D%22146%22%20rx%3D%2212%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2228%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2228%22%20y%3D%2235%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E3%3C%2Ftext%3E%3Cg%20transform%3D%22translate%2852%206%29%20scale%280.92%29%22%3E%3Crect%20x%3D%2210%22%20y%3D%2270%22%20width%3D%22140%22%20height%3D%2212%22%20rx%3D%220%22%20fill%3D%22%23dba465%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Cline%20x1%3D%2225%22%20y1%3D%2282%22%20x2%3D%2225%22%20y2%3D%22140%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22135%22%20y1%3D%2282%22%20x2%3D%22135%22%20y2%3D%22140%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Crect%20x%3D%2255%22%20y%3D%2226%22%20width%3D%2250%22%20height%3D%2244%22%20rx%3D%226%22%20fill%3D%22%23eef1f6%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Cg%20transform%3D%22translate%2880%2046%29%20rotate%2890%29%22%3E%3Cpolygon%20points%3D%220%2C-5%2052%2C-1.5%2052%2C1.5%200%2C5%22%20fill%3D%22%23c3ccda%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%22-10%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%222%22%20cy%3D%220%22%20r%3D%222.5%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2280%22%20y%3D%2220%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2211%22%20fill%3D%22%231e2633%22%3EPlatz%20der%20Schere%3C%2Ftext%3E%3C%2Fg%3E%3Ctext%20x%3D%22230%22%20y%3D%2262%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EZur%C3%BCck%20an%3C%2Ftext%3E%3Ctext%20x%3D%22230%22%20y%3D%2290%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eden%20Platz%3C%2Ftext%3E%3Ccircle%20cx%3D%22418%22%20cy%3D%22116%22%20r%3D%2219%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22418%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3Eich%3C%2Ftext%3E%3Ccircle%20cx%3D%22480%22%20cy%3D%22116%22%20r%3D%2219%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22480%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EPartner%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "ratio": 0.2885,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male: So räumst du sicher auf.",
+     "niveau": 2,
+     "z": 0,
+     "loesung": "Zum Beispiel: Die Schere ist zu und liegt an ihrem Platz."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%2090%22%20width%3D%22520%22%20height%3D%2290%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22514%22%20height%3D%2284%22%20rx%3D%2210%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%239aa3b2%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22%2F%3E%3C%2Fsvg%3E",
+     "ratio": 0.1731,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male oder schreibe eine eigene Regel.",
+     "niveau": 3,
+     "z": 0,
+     "loesung": "Zum Beispiel: Mit der Schere gehe ich und renne nicht."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%2080%22%20width%3D%22520%22%20height%3D%2280%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22514%22%20height%3D%2274%22%20rx%3D%2210%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%239aa3b2%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22%2F%3E%3C%2Fsvg%3E",
+     "ratio": 0.1538,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Sicher oder gefährlich?",
+   "s": {
+    "titel": "Sicher oder gefährlich?",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20380%22%20width%3D%22520%22%20height%3D%22380%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22254%22%20height%3D%22184%22%20rx%3D%2212%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2228%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2222%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EA%3C%2Ftext%3E%3Cg%20transform%3D%22translate%2845%2018%29%22%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2234%22%20r%3D%2217%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M38%2031Q55%204%2072%2031Q55%2022%2038%2031Z%22%20fill%3D%22%236b4423%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2249%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%2261%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M49%2043q6%204%2012%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M35%20112L39%2062Q55%2050%2071%2062L75%20112Z%22%20fill%3D%22%237fb2f0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2246%22%20y1%3D%22112%22%20x2%3D%2246%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2264%22%20y1%3D%22112%22%20x2%3D%2264%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2268%22%20y1%3D%2266%22%20x2%3D%2292%22%20y2%3D%2286%22%20stroke%3D%22%23f4c59a%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2292%22%20cy%3D%2286%22%20r%3D%226%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Cg%20transform%3D%22translate%2894%2084%29%20rotate%2890%29%22%3E%3Cpolygon%20points%3D%220%2C-5%2052%2C-1.5%2052%2C1.5%200%2C5%22%20fill%3D%22%23c3ccda%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%22-10%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%222%22%20cy%3D%220%22%20r%3D%222.5%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%22164%22%20r%3D%2215%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22175%22%20cy%3D%22160%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22185%22%20cy%3D%22160%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M173%20168q7%207%2014%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22225%22%20cy%3D%22164%22%20r%3D%2215%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%22160%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22230%22%20cy%3D%22160%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M218%20173q7%20-7%2014%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Crect%20x%3D%22263%22%20y%3D%223%22%20width%3D%22254%22%20height%3D%22184%22%20rx%3D%2212%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Ctext%20x%3D%22282%22%20y%3D%2228%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2222%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EB%3C%2Ftext%3E%3Cg%20transform%3D%22translate%28305%2018%29%22%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2234%22%20r%3D%2217%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M11%2031Q28%204%2045%2031Q28%2022%2011%2031Z%22%20fill%3D%22%236b4423%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%2234%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M22%2043q6%204%2012%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M8%20112L12%2062Q28%2050%2044%2062L48%20112Z%22%20fill%3D%22%23f3b552%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2219%22%20y1%3D%22112%22%20x2%3D%2219%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2237%22%20y1%3D%22112%22%20x2%3D%2237%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2234%22%20r%3D%2217%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M115%2031Q132%204%20149%2031Q132%2022%20115%2031Z%22%20fill%3D%22%23c97b2a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22126%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22138%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M126%2043q6%204%2012%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M112%20112L116%2062Q132%2050%20148%2062L152%20112Z%22%20fill%3D%22%238ccf7e%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22123%22%20y1%3D%22112%22%20x2%3D%22123%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22141%22%20y1%3D%22112%22%20x2%3D%22141%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2240%22%20y1%3D%2266%22%20x2%3D%2262%22%20y2%3D%2272%22%20stroke%3D%22%23f4c59a%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2272%22%20r%3D%226%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Cline%20x1%3D%22120%22%20y1%3D%2266%22%20x2%3D%22100%22%20y2%3D%2272%22%20stroke%3D%22%23f4c59a%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2272%22%20r%3D%226%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Cg%20transform%3D%22translate%2874%2070%29%20rotate%280%29%22%3E%3Cpolygon%20points%3D%220%2C-5%2052%2C-1.5%2052%2C1.5%200%2C5%22%20fill%3D%22%23c3ccda%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%22-10%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%222%22%20cy%3D%220%22%20r%3D%222.5%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Ccircle%20cx%3D%22440%22%20cy%3D%22164%22%20r%3D%2215%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22435%22%20cy%3D%22160%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22445%22%20cy%3D%22160%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M433%20168q7%207%2014%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22485%22%20cy%3D%22164%22%20r%3D%2215%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22480%22%20cy%3D%22160%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22490%22%20cy%3D%22160%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M478%20173q7%20-7%2014%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Crect%20x%3D%223%22%20y%3D%22193%22%20width%3D%22254%22%20height%3D%22184%22%20rx%3D%2212%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%22218%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2222%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EC%3C%2Ftext%3E%3Cg%20transform%3D%22translate%2845%20208%29%22%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2234%22%20r%3D%2217%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M11%2031Q28%204%2045%2031Q28%2022%2011%2031Z%22%20fill%3D%22%236b4423%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%2234%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M22%2043q6%204%2012%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M8%20112L12%2062Q28%2050%2044%2062L48%20112Z%22%20fill%3D%22%23f3b552%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2219%22%20y1%3D%22112%22%20x2%3D%2219%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2237%22%20y1%3D%22112%22%20x2%3D%2237%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2234%22%20r%3D%2217%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M115%2031Q132%204%20149%2031Q132%2022%20115%2031Z%22%20fill%3D%22%23c97b2a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22126%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22138%22%20cy%3D%2236%22%20r%3D%221.8%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M126%2043q6%204%2012%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M112%20112L116%2062Q132%2050%20148%2062L152%20112Z%22%20fill%3D%22%238ccf7e%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22123%22%20y1%3D%22112%22%20x2%3D%22123%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22141%22%20y1%3D%22112%22%20x2%3D%22141%22%20y2%3D%22142%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2240%22%20y1%3D%2266%22%20x2%3D%2262%22%20y2%3D%2272%22%20stroke%3D%22%23f4c59a%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2272%22%20r%3D%226%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Cline%20x1%3D%22120%22%20y1%3D%2266%22%20x2%3D%22100%22%20y2%3D%2272%22%20stroke%3D%22%23f4c59a%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2272%22%20r%3D%226%22%20fill%3D%22%23f4c59a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Cg%20transform%3D%22translate%2888%2070%29%20rotate%28180%29%22%3E%3Cpolygon%20points%3D%220%2C-5%2052%2C-1.5%2052%2C1.5%200%2C5%22%20fill%3D%22%23c3ccda%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%22-10%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%222%22%20cy%3D%220%22%20r%3D%222.5%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%22354%22%20r%3D%2215%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22175%22%20cy%3D%22350%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22185%22%20cy%3D%22350%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M173%20358q7%207%2014%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22225%22%20cy%3D%22354%22%20r%3D%2215%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%22350%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22230%22%20cy%3D%22350%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M218%20363q7%20-7%2014%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Crect%20x%3D%22263%22%20y%3D%22193%22%20width%3D%22254%22%20height%3D%22184%22%20rx%3D%2212%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Ctext%20x%3D%22282%22%20y%3D%22218%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2222%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ED%3C%2Ftext%3E%3Cg%20transform%3D%22translate%28305%20208%29%22%3E%3Crect%20x%3D%2210%22%20y%3D%2270%22%20width%3D%22140%22%20height%3D%2212%22%20rx%3D%220%22%20fill%3D%22%23dba465%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Cline%20x1%3D%2225%22%20y1%3D%2282%22%20x2%3D%2225%22%20y2%3D%22140%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22135%22%20y1%3D%2282%22%20x2%3D%22135%22%20y2%3D%22140%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cg%20transform%3D%22translate%28138%2066%29%20rotate%280%29%22%3E%3Cpolygon%20points%3D%220%2C-5%2052%2C-1.5%2052%2C1.5%200%2C5%22%20fill%3D%22%23c3ccda%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%22-10%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%22-12%22%20cy%3D%2210%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%222%22%20cy%3D%220%22%20r%3D%222.5%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M170%2076q6%2016%200%2030%22%20fill%3D%22none%22%20stroke%3D%22%238a93a3%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%22440%22%20cy%3D%22354%22%20r%3D%2215%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22435%22%20cy%3D%22350%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22445%22%20cy%3D%22350%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M433%20358q7%207%2014%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3Ccircle%20cx%3D%22485%22%20cy%3D%22354%22%20r%3D%2215%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22480%22%20cy%3D%22350%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22490%22%20cy%3D%22350%22%20r%3D%221.7%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M478%20363q7%20-7%2014%200%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20%2F%3E%3C%2Fsvg%3E",
+     "ratio": 0.7308,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Kreise bei jedem Bild ein Gesicht ein.",
+     "niveau": 1,
+     "z": 0,
+     "loesung": "Sicher: A und C. Gefährlich: B und D."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male Bild B so, dass es sicher ist.",
+     "niveau": 2,
+     "z": 0,
+     "loesung": "Der Griff zeigt zum anderen Kind."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20120%22%20width%3D%22520%22%20height%3D%22120%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22514%22%20height%3D%22114%22%20rx%3D%2210%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%239aa3b2%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22%2F%3E%3C%2Fsvg%3E",
+     "ratio": 0.2308,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum ist D gefährlich? Schreibe.",
+     "niveau": 3,
+     "z": 1,
+     "loesung": "Die Schere kann herunterfallen."
+    }
+   ]
+  }
+ ]
+}

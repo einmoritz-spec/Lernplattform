@@ -1,0 +1,546 @@
+{
+ "thema": "werken/praesentieren-bewerten",
+ "titel": "„Schön!“ hilft nicht: Zwei Sterne und ein Wunsch",
+ "kurz": "Die Kinder prüfen ihre Stiftehalter an vereinbarten Punkten, geben beim Museumsrundgang hilfreiche Rückmeldungen und planen eine Verbesserung.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das eigene Werkstück und den Arbeitsweg nach vereinbarten Kriterien reflektieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "auf der Grundlage produkt- und prozessbezogener Kriterien das gefertigte Werkprodukt und den Arbeitsprozess reflektieren"
+   }
+  },
+  "kinderziel": "Heute sage ich so, was gelungen ist, dass es einem anderen Kind wirklich hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand von Beispielsätzen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "hilfreiche von wenig hilfreichen Rückmeldungen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Sätzen zur Auswahl und vorgelesenen Beispielen",
+     "erw": "mit einem selbst umgeschriebenen Satz, der aus „Schön!“ eine hilfreiche Rückmeldung macht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Prüfpunkte",
+     "mass": "ehrlich",
+     "inhalt": "den eigenen Stiftehalter und den eigenen Arbeitsweg",
+     "op": "einschätzen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Ankreuzen und dem Satzanfang „Schwierig war …“",
+     "erw": "mit einem eigenen Prüfpunkt und dem Vorschlag für die nächste Arbeit"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "auf der Grundlage produkt- und prozessbezogener Kriterien das gefertigte Werkprodukt und den Arbeitsprozess reflektieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Museumsrundgang",
+     "mass": "mit den vereinbarten Kriterien",
+     "inhalt": "einem anderen Kind zwei Sterne und einen Wunsch",
+     "op": "geben"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen auf der Karte und ein bis zwei Kriterien",
+     "erw": "mit einer Begründung zu jedem Stern und einem Wunsch, der sich gleich umsetzen lässt"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "ihre Werkergebnisse präsentieren und diese vergleichend betrachten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der erhaltenen Karten",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine Verbesserung für den eigenen Stiftehalter",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Auswählen eines Wunsches und dem Satz „Ich will … ändern.“",
+     "erw": "mit den nötigen Arbeitsschritten, Werkzeugen und Material"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt den eigenen Stiftehalter aus Karton in die Mitte, mit einer offenen Kante. Zeigt nacheinander zwei Karten: „Schön!“ und „Blöd!“\nFragt: „Ich habe den Stiftehalter gebaut. Was kann ich mit diesen Sätzen anfangen?“\nSammelt Antworten und nennt das Ziel: „Heute geben wir Rückmeldungen, die einem Kind wirklich helfen.“",
+    "kinder": "Betrachten den Stiftehalter und äußern sich, zum Beispiel „Ich weiß nicht, was schön ist“ oder „Bei Blöd wäre ich traurig“.\nStellen fest: Beide Sätze sagen nicht, was gut ist und was man ändern kann.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stiftehalter aus Karton mit einer offenen Kante"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarten „Schön!“ und „Blöd!“"
+     }
+    ],
+    "kommentar": "Am fremden Werkstück lässt sich ohne Kränkung über Mängel sprechen. Die Kinder merken selbst, dass ein Urteil ohne Grund nicht weiterhilft."
+   },
+   {
+    "phase": "Kriterien klären",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt die vier Prüfpunkte an die Tafel, die vor dem Bauen vereinbart wurden: Er steht fest. Die Kanten sind dicht geklebt. Alle Teile sind dran. Die Stifte passen hinein.\nErinnert an die Frage zum Arbeitsweg: „Was war schwierig und wie hast du es gelöst?“\nLässt die Beispielsätze auf dem Blatt prüfen: „Welcher Satz hilft dem Kind weiter? Warum?“\nMacht am eigenen Stiftehalter vor: ein Stern (gut und woran man es sieht), ein Wunsch (was man tun kann).",
+    "kinder": "Ordnen die Prüfpunkte: Drei Punkte schauen auf das Ergebnis, die Frage nach dem Arbeitsweg auf die Arbeit.\nKreuzen zuerst allein an, vergleichen mit dem Nachbarkind und begründen: „Der Satz hilft, weil er sagt, wo.“\nSchreiben zum Stiftehalter der Lehrkraft einen Stern und einen Wunsch (Aufgabe 3) und lesen einige vor. Wer früh fertig ist, macht aus „Schön!“ einen Satz, der hilft.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den vier Prüfpunkten und den Satzanfängen"
+     }
+    ],
+    "kommentar": "Die Kriterien sind vorher bekannt und in Kindersprache formuliert. Das Üben an Beispielsätzen und am Lehrerwerkstück ist die Probe, bevor es um die Werkstücke der Kinder geht.",
+    "auftrag": [
+     "4 Minuten",
+     "Kreuzt an, welche Sätze helfen, und begründet einen davon.",
+     "Erst allein, dann zu zweit",
+     "Prüfpunkte an der Tafel",
+     "Fertig, wenn bei jeder Frage ein Kreuz steht und ihr einen Grund nennen könnt.",
+     "Vergleicht mit dem Nachbarpaar.",
+     "Blatt „Welche Rückmeldung hilft?“"
+    ]
+   },
+   {
+    "phase": "Selbsteinschätzung",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Impuls: „Prüfe zuerst selbst. Halte deinen Stiftehalter in der Hand, rüttle vorsichtig und stecke Stifte hinein.“\nGeht herum, fragt: „Woran siehst du das?“\nBittet darum, das Museumsschild neben das eigene Werkstück zu legen.",
+    "kinder": "Prüfen den eigenen Stiftehalter an den Prüfpunkten, kreuzen an und schreiben zum Arbeitsweg.\nSchreiben ihren Namen auf das Museumsschild und legen es neben das Werkstück.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "fertige Stiftehalter aus Karton, einige Stifte"
+     }
+    ],
+    "kommentar": "Wer zuerst selbst geprüft hat, kann Rückmeldungen vergleichen und ist weniger vom Urteil anderer abhängig. Der Arbeitsweg zählt neben dem Ergebnis.",
+    "auftrag": [
+     "6 Minuten",
+     "Prüft euren Stiftehalter und füllt das Museumsschild aus.",
+     "Allein",
+     "Prüfpunkte an der Tafel, Satzanfang „Schwierig war …“",
+     "Fertig, wenn alle Punkte angekreuzt sind und beim Arbeitsweg ein Satz steht.",
+     "Probiere jeden Punkt am Werkstück aus.",
+     "Museumsschild mit Prüfpunkten"
+    ]
+   },
+   {
+    "phase": "Museumsrundgang",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt die Klasse in Tandems ein. Die eine Hälfte bleibt als Museumsführerin oder Museumsführer beim Werkstück, die andere besucht. Nach 5 Minuten wird getauscht.\nErinnert an die Regel: „Erst schauen und anfassen nur mit Erlaubnis. Zwei Sterne, ein Wunsch.“\nHört zu, hilft mit Satzanfängen und lobt genaue Sätze.",
+    "kinder": "Stellen ihr Werkstück in zwei Sätzen vor: „Das ist mein Stiftehalter. Schwierig war …“\nBesuchende prüfen mit den Augen und den Fingern, füllen eine Karte mit zwei Sternen und einem Wunsch aus und lesen sie vor.\nBedanken sich und legen die Karte zum Werkstück.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/praesentieren-bewerten?abschnitt=spiele",
+      "name": "Museumsrundgang und zwei Sterne, ein Wunsch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind wird gehört und bekommt eine schriftliche Rückmeldung. Die Rolle als Museumsführerin oder Museumsführer macht das Vorstellen zu einer echten Aufgabe.",
+    "auftrag": [
+     "2 Runden zu je 5 Minuten",
+     "Führt durch euer Werkstück oder besucht ein anderes und füllt eine Karte aus.",
+     "Zu zweit, dann Rollentausch",
+     "Satzanfänge auf der Karte, Prüfpunkte an der Tafel",
+     "Fertig, wenn die Karte zwei Sterne und einen Wunsch hat.",
+     "Lest die Karte dem Kind vor, das sein Werkstück zeigt.",
+     "Karte „Zwei Sterne und ein Wunsch“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welcher Satz auf deiner Karte hilft dir am meisten? Was willst du ändern?“\nFragt weiter: „Stimmt die Rückmeldung mit deiner eigenen Einschätzung überein?“\nDaumenprobe: „Ich kann eine Rückmeldung geben, die hilft.“\nNennt den Ausblick: Beim nächsten Mal verbessert jedes Kind eine Sache.",
+    "kinder": "Lesen ihren Wunsch vor und schreiben ihren Plan unten auf das Museumsschild, zum Beispiel „Ich will die linke Kante nachkleben“.\nVergleichen mit dem eigenen Kreuz und zeigen die Daumenprobe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "die Karten zu den Werkstücken"
+     }
+    ],
+    "kommentar": "Die Rückmeldung wird erst durch einen eigenen Plan wirksam. Die Frage nach Übereinstimmung verbindet Selbsteinschätzung und Fremdeinschätzung."
+   }
+  ],
+  "material": "Von jedem Kind ein fertiger Stiftehalter aus Karton aus der letzten Werkstunde, einige Stifte zum Ausprobieren\nFür die Lehrkraft: eigener Stiftehalter mit einer offenen Kante, Wortkarten „Schön!“ und „Blöd!“, Tafel mit Prüfpunkten und Satzanfängen\nJe Kind: Blatt „Welche Rückmeldung hilft?“, Museumsschild, je eine Rückmeldekarte pro Besuch (das Blatt ergibt zwei Karten), Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Eine hilfreiche Rückmeldung nennt, was man sieht, und sagt, was man tun kann.\n– Die Prüfpunkte wurden schon vor dem Bauen vereinbart. Sonst wird nachträglich nach unbekannten Maßstäben geurteilt.\n– Bewertet wird nicht mit Noten. Die Stunde übt die Selbsteinschätzung und die Fremdeinschätzung.\n\nDifferenzierung\n– Basis: zwei Sätze zur Auswahl, Satzanfänge, nur die Prüfpunkte „steht fest“ und „dicht geklebt“.\n– Erweitert: eigenen Prüfpunkt ergänzen, jeden Stern begründen, Arbeitsschritte für die Verbesserung aufschreiben.\n– Sprache: die Wörter Stern, Wunsch, dicht, Kante und Arbeitsweg mit Bild oder Gegenstand zeigen.\n– Wer nicht vorstellen möchte, zeigt auf die Stellen und liest nur die Karte vor oder lässt sie vorlesen.\n\nSicherheit\n– Werkstücke nur mit Erlaubnis anfassen und beim Rundgang langsam gehen.\n\nWenn die Zeit knapp wird\n– Nur eine Besuchsrunde mit je zwei Kindern, den Plan als Satz mündlich nennen.",
+  "sachanalyse": "Kriterien\n– Es gibt prozessbezogene Kriterien (wie gearbeitet wurde) und produktbezogene Kriterien (wie das Ergebnis ist) [[lpwe26 21–22]]\n– Prozessbezogen sind zum Beispiel die eingehaltene Reihenfolge der Schritte, sicheres und sachgerechtes Arbeiten und Ordnung am Arbeitsplatz [[lpwe26 21–22]]\n– Produktbezogen sind zum Beispiel Genauigkeit und Vollständigkeit [[lpwe26 21–22]]\n\nAblauf der Auswertung\n– Bewertungskriterien werden schon vor dem Fertigen festgelegt [[swk 7, 11, 15, 20, 27]]\n– Danach wird das Produkt erprobt und präsentiert, und es wird gefragt, wo Schwierigkeiten lagen und wie sie gelöst wurden [[swk 7, 11, 15, 20, 27]]\n– In Klasse 3 gehört auch das Optimieren des Produktes zur Auswertung [[swk 7, 11, 15, 20, 27]]\n\nPräsentieren und Würdigen\n– Die Kinder präsentieren ihre Werkergebnisse, betrachten sie vergleichend und wertschätzen kreative Ausdrucksformen [[lpwe26 11]]\n– Die Leistungseinschätzung im Werken ist fördernd und ermutigend [[lpwe26 21]]\n– Leistungsdruck, Zeitdruck, Kritik und Spott bremsen Lernen und Kreativität [[oot 35]]\n– In der 3. Schulstufe werden Ergebnisse gemeinsam geprüft, beschrieben und bewertet, dabei werden Fachausdrücke verwendet [[oot 23]]",
+  "lernvoraussetzungen": "Die Kinder haben in der letzten Werkstunde einen Stiftehalter aus Karton gebaut und vorher gemeinsam Prüfpunkte vereinbart. Sie haben schon Arbeiten gezeigt, eine begründete Rückmeldung wird in dieser Stunde angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein fertiges eigenes Werkstück und die vorher vereinbarten Prüfpunkte",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen und schreiben",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einem anderen Kind zuhören und ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur das fertige Werkstück zählt, nicht wie gearbeitet wurde.",
+     "b": [
+      "swk",
+      "7, 11, 15, 20, 27"
+     ]
+    },
+    {
+     "t": "„Schön“ oder „gefällt mir“ ist schon eine gute Rückmeldung."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge und höchstens zwei Prüfpunkte für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Eigenen Prüfpunkt und Begründung als Zusatz für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Gesprächsregel „erst das Gelungene, dann der Wunsch“ sichtbar aufhängen",
+     "art": "methode"
+    },
+    {
+     "t": "Tandems vorher festlegen, damit jedes Werkstück besucht wird",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können anhand von Beispielsätzen mit eigenen Worten hilfreiche von wenig hilfreichen Rückmeldungen unterscheiden.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Prüfpunkte ehrlich den eigenen Stiftehalter und den eigenen Arbeitsweg einschätzen.",
+   "Die Schülerinnen und Schüler können beim Museumsrundgang mit den vereinbarten Kriterien einem anderen Kind zwei Sterne und einen Wunsch geben.",
+   "Die Schülerinnen und Schüler können anhand der erhaltenen Karten nachvollziehbar eine Verbesserung für den eigenen Stiftehalter planen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Welche Rückmeldung hilft?",
+   "s": {
+    "titel": "Welche Rückmeldung hilft?",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Zwei Sterne und ein Wunsch",
+     "text": "**Stern:** Das ist gelungen, und daran sehe ich es.\n**Wunsch:** Das kannst du noch tun.",
+     "stil": "tipp"
+    },
+    {
+     "typ": "auswahl",
+     "anw": "Welcher Satz hilft dem Kind weiter? Kreuze an.",
+     "nebeneinander": false,
+     "text": "Zum Stiftehalter:\n- Schön!\n+ Er steht fest, er wackelt nicht.\nZu den Kanten:\n+ Klebe die linke Kante noch einmal, dort ist ein Spalt.\n- Das sieht komisch aus.\nZum Arbeiten:\n- Du warst halt langsam.\n+ Dein Arbeitsplatz war aufgeräumt, du hast alles schnell gefunden."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mache aus „Schön!“ einen Satz, der hilft.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: Deine Farben sind kräftig, und alle Kanten sind dicht geklebt."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schau den Stiftehalter vorne an. Schreibe einen Stern und einen Wunsch.",
+     "niveau": 2,
+     "z": 4,
+     "loesung": "Zum Beispiel: Stern: Er steht fest, er wackelt nicht. Wunsch: Klebe die offene Kante noch einmal und drücke sie an."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Museumsschild",
+   "s": {
+    "titel": "Mein Museumsschild",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Werkstück:** Stiftehalter\n**Gebaut von:**",
+     "gr": "gross"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "So ist mein Stiftehalter",
+       "ja",
+       "noch nicht"
+      ],
+      [
+       "Er steht fest.",
+       "",
+       ""
+      ],
+      [
+       "Die Kanten sind dicht geklebt.",
+       "",
+       ""
+      ],
+      [
+       "Alle Teile sind dran.",
+       "",
+       ""
+      ],
+      [
+       "Die Stifte passen hinein.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 10
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mein Arbeitsweg: Schwierig war … Ich habe es so gelöst: …",
+     "niveau": 1,
+     "z": 3,
+     "loesung": "Zum Beispiel: Schwierig war die Ecke. Ich habe sie mit dem Finger lange angedrückt."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe einen eigenen Prüfpunkt auf und prüfe ihn.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: Die Verzierung hält fest. Geprüft: ja."
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Nach dem Rundgang: Ich will … ändern. Dafür brauche ich …",
+     "niveau": 2,
+     "z": 3,
+     "loesung": "Zum Beispiel: Ich will die linke Kante nachkleben. Dafür brauche ich Kleber und 1 Minute Zeit zum Andrücken."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Rückmeldekarten: Zwei Sterne und ein Wunsch",
+   "s": {
+    "titel": "Zwei Sterne und ein Wunsch",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Für:",
+       "Von:"
+      ]
+     ],
+     "zl": 1,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "★ Gelungen ist …, das sehe ich an …"
+      ],
+      [
+       "★ Gut finde ich auch …, weil …"
+      ],
+      [
+       "Mein Wunsch: Du könntest …"
+      ]
+     ],
+     "zl": 3,
+     "sp": 1,
+     "kopf": false,
+     "zh": 27,
+     "senk": "oben"
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Für:",
+       "Von:"
+      ]
+     ],
+     "zl": 1,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "★ Gelungen ist …, das sehe ich an …"
+      ],
+      [
+       "★ Gut finde ich auch …, weil …"
+      ],
+      [
+       "Mein Wunsch: Du könntest …"
+      ]
+     ],
+     "zl": 3,
+     "sp": 1,
+     "kopf": false,
+     "zh": 27,
+     "senk": "oben"
+    }
+   ]
+  }
+ ]
+}

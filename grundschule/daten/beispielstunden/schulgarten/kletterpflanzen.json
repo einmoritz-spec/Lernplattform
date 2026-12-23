@@ -1,0 +1,403 @@
+{
+ "thema": "schulgarten/kletterpflanzen",
+ "titel": "Ohne Hände nach oben: Womit hält sich die Pflanze fest?",
+ "kurz": "Die Kinder erforschen an Fotos und mit Bewegungen, wie Pflanzen klettern, und wählen für jede die passende Kletterhilfe.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gartenelemente mit Kletterpflanzen begründet planen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-2",
+    "t": "gemeinsam geplante Gartenelemente bauen und pflegen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, womit sich Kletterpflanzen festhalten und welche Kletterhilfe sie brauchen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Fotos",
+     "mass": "richtig",
+     "inhalt": "die Kletterorgane von vier Pflanzen",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher und dem Merkkasten zum Vergleichen",
+     "erw": "mit der Zuordnung zu Winder, Ranker, Haftkletterer oder Spreizklimmer"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem eigenen Körper",
+     "mass": "anschaulich",
+     "inhalt": "vier Arten des Festhaltens",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vormachen der Lehrkraft und dem Mitmachen in der Gruppe",
+     "erw": "mit einem eigenen Erklärsatz zu jeder Bewegung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel von vier Kletterpflanzen",
+     "mass": "begründet",
+     "inhalt": "eine passende Kletterhilfe",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern der Kletterhilfen und dem Satzanfang „Die Pflanze braucht …, weil sie …“",
+     "erw": "mit einer Planung für eine Wand der eigenen Schule samt Begründung"
+    },
+    "quelle": {
+     "id": "th26-sg-2",
+     "t": "gemeinsam geplante Gartenelemente bauen und pflegen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Zeigt das Foto von Hopfen, der an Drähten eine Wand hinaufwächst.\nFragt: „Die Pflanze hat keine Hände und keine Leiter. Wie kommt sie nach oben?“\nSammelt Vermutungen und schreibt die Forscherfrage an: Womit hält sich eine Kletterpflanze fest?\nFragt nach: „Warum will sie überhaupt nach oben?“",
+    "kinder": "Beschreiben das Foto und vermuten: „Sie wickelt sich um etwas“, „Sie klebt fest“.\nÜberlegen, dass oben mehr Licht ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Foto: Hopfen an der Wand (Bilder der App)"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Das Foto lädt zum Vermuten ein und lässt das Vorwissen sichtbar werden. Kletterpflanzen sind „Lichtjäger“ und nutzen Stützen, statt selbst einen dicken Stamm zu bauen [[lkb 107]]."
+   },
+   {
+    "phase": "Erforschen",
+    "min": 17,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt die vier Arten an der Tafel vor: Winder, Ranker, Haftkletterer, Spreizklimmer, und macht jede Bewegung mit dem Arm vor.\nZeigt für die Winder das Foto vom Blauregen an einer Stange.\nGibt jeder Gruppe das Blatt mit den vier Fotos. Fragt: „Womit hält sich diese Pflanze fest? Woran erkennst du das?“\nLässt am Ende die Gruppen die Bewegung zu ihrem Foto zeigen.",
+    "kinder": "Erklären am Blauregen: „Er wickelt sich um die Stange.“\nAhmen die vier Bewegungen nach: den Arm um einen Stab wickeln, den Finger einrollen, die Handfläche ankleben, mit krummen Fingern einhaken.\nBetrachten die Fotos, lesen die Erklärungen und tragen die Namen der Kletterorgane ein.\nZeigen und erklären einer anderen Gruppe ihr Foto.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Foto: Blauregen an einer Stange (Bilder der App)"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein runder Stab oder Besenstiel"
+     }
+    ],
+    "kommentar": "Die Bewegungen verbinden das neue Wort mit dem Körper. Am Foto suchen die Kinder das Organ, das das Festhalten möglich macht [[lkb 108]].",
+    "auftrag": [
+     "12 Minuten",
+     "Lies die Erklärungen, schau die Fotos an und schreibe das Kletterorgan darunter.",
+     "In der Vierergruppe",
+     "Wortspeicher auf dem Blatt, die vorgemachten Bewegungen",
+     "Fertig, wenn unter jedem Foto ein Wort steht.",
+     "Vergleicht mit einer anderen Gruppe.",
+     "Blatt „Womit hält sie sich fest?“"
+    ]
+   },
+   {
+    "phase": "Anwenden",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt: „Unsere Schule bekommt vier Kletterpflanzen. Jede braucht die richtige Kletterhilfe.“\nZeigt am Stab, am Draht, an einer Mauer und an einem Gerüst, was gemeint ist.\nBittet: „Wählt und sagt, warum.“",
+    "kinder": "Kreuzen für jede Pflanze eine Kletterhilfe an und begründen dem Partnerkind: „Die Erbse braucht Draht, weil sie mit Ranken greift.“\nLösen eine Sternaufgabe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Stab, Draht, ein Stück Gitter als Gerüst"
+     }
+    ],
+    "kommentar": "Jetzt wird aus dem Benennen ein Entscheiden: Die Art des Festhaltens bestimmt, welche Stütze die Pflanze braucht.",
+    "auftrag": [
+     "9 Minuten",
+     "Kreuze die passende Kletterhilfe an und löse eine Sternaufgabe.",
+     "Allein, dann mit dem Partnerkind",
+     "Blatt „Womit hält sie sich fest?“ und die Kletterhilfen vorne",
+     "Fertig, wenn vier Kreuze gesetzt sind und eine Sternaufgabe gelöst ist.",
+     "Begründet einander eure Wahl.",
+     "Blatt „Die richtige Kletterhilfe“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt wieder das Foto vom Hopfen und fragt: „Womit hält sich eine Kletterpflanze fest?“\nLässt mit dem Daumen einschätzen: „Ich kann sagen, welche Kletterhilfe eine Pflanze braucht.“\nGibt einen Ausblick: „Draußen suchen wir nach Kletterpflanzen am Zaun.“",
+    "kinder": "Antworten mit einem Beispiel: „Die Kletterrose hakt sich mit Stacheln ein und braucht ein Gerüst.“\nSchätzen sich ein und nennen eine offene Frage.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Foto vom Hopfen an der Wand"
+     }
+    ],
+    "kommentar": "Die Rückkehr zur Forscherfrage zeigt den Lernzuwachs. Die Daumenprobe zeigt, wer am echten Zaun noch Hilfe braucht."
+   }
+  ],
+  "material": "Für jede Vierergruppe: Blatt „Womit hält sie sich fest?“, ein runder Stab\nFür jedes Kind: Blatt „Die richtige Kletterhilfe“\nFür die Lehrkraft: großes Foto von Hopfen an der Wand und vom Blauregen an einer Stange, Stab, Draht, ein Stück Gitter als Gerüst\nWenn möglich: eine echte Ranke, Efeu oder ein Stück Stangenbohne zum Ansehen (nur ansehen, nicht in den Mund)",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Jede Kletterpflanze hält sich auf ihre Art fest und braucht deshalb die passende Kletterhilfe.\n– Der Spaltenkletterer (Zimbelkraut) wird höchstens erwähnt, damit die vier Arten klar bleiben.\n– Ranke und Winden unterscheiden: Gurke und Kürbis greifen mit Ranken, die Stangenbohne windet sich.\n\nDifferenzierung\n– Basis: Wortspeicher, Merkkasten zum Vergleichen, Satzanfang „Die Pflanze braucht …, weil sie …“.\n– Erweitert: Organ einer der vier Arten zuordnen, Sternaufgaben 2 und 3, Plan für eine Wand der Schule.\n– Sprache: Winder, Ranker, Haftkletterer, Spreizklimmer und Kletterhilfe hängen mit Zeichen an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Gruppen zeigen nur eine Bewegung, in der Anwendung reicht Sternaufgabe 1.\n\nSicherheit\n– Pflanzenteile nicht in den Mund nehmen, nach dem Anfassen Hände waschen. Vorsicht an den Stacheln der Kletterrose.\n– Efeu und andere Pflanzen auf dem Schulgelände vorher auf Giftigkeit prüfen.",
+  "sachanalyse": "Warum Pflanzen klettern\n– Kletterpflanzen erobern senkrechte Strukturen und sind sehr effektive „Lichtjäger“ [[lkb 107]]\n– Sie nutzen verschiedene Kletterstrategien und wachsen meist sehr schnell [[lkb 107]]\n– Weil sie vorhandene Stützen nutzen, bauen sie viel weniger Festigungsgewebe auf als Gehölze [[lkb 107]]\nStrategien und Beispiele\n– Winder und Schlinger sind zum Beispiel Stangenbohne, Hopfen und Blauregen [[lkb 110]]\n– Blattranker und Blattstielranker sind zum Beispiel Erbse, Duftwicke und Waldrebe [[lkb 110]]\n– Haftkletterer sind zum Beispiel Efeu, Jungfernrebe und Kletterhortensie [[lkb 110]]\n– Spreizklimmer wie Kletterrose und Brombeere klettern an einem Gerüst [[lkb 110]]\nKletterorgane\n– Efeu und Kletterhortensie haben Haftwurzeln, die Jungfernrebe Haftscheiben, die Kletterrose Stacheln [[lkb 108]]\n– Die Stangenbohne braucht eine Stange, die Erbse ein Seil oder einen Draht [[lkb 110]]\n– Eine Kürbisranke rollt sich etwa 10 Minuten nach einer Berührung mit dem Finger ein [[lkb 108]]",
+  "lernvoraussetzungen": "Die Kinder haben schon Pflanzen an Zäunen, Wänden oder Stangen gesehen. Dass Pflanzen auf unterschiedliche Weise klettern und bestimmte Organe dafür haben, ist für viele neu. Arbeiten mit Fotos in der Gruppe und ein kurzes Lesen von Erklärungen sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Pflanzenteile wie Stängel, Blatt und Wurzel benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Erklärungen lesen und Fotos genau ansehen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander sprechen und Bewegungen vormachen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Kletterpflanzen klettern auf dieselbe Weise.",
+     "b": [
+      "lkb",
+      "110"
+     ]
+    },
+    {
+     "t": "Kletterpflanzen kleben sich alle irgendwie an die Wand."
+    },
+    {
+     "t": "Eine Kletterpflanze braucht keine Hilfe, sie schafft den Weg allein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfang und Wortspeicher bereitstellen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzauftrag Wand der eigenen Schule für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die vier Wörter mit Bewegungszeichen an der Tafel sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Stäbe und Gitter vorher bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können anhand der Fotos richtig die Kletterorgane von vier Pflanzen benennen.",
+   "Die Schülerinnen und Schüler können mit dem eigenen Körper anschaulich vier Arten des Festhaltens darstellen.",
+   "Die Schülerinnen und Schüler können am Beispiel von vier Kletterpflanzen begründet eine passende Kletterhilfe auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Womit hält sie sich fest? Fotos und Erklärungen",
+   "s": {
+    "titel": "Womit hält sie sich fest?",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Vier Arten zu klettern",
+     "stil": "info",
+     "text": "**Winder** wickeln sich mit dem Stängel um eine Stütze.\n**Ranker** greifen mit dünnen Ranken zu.\n**Haftkletterer** halten sich mit Haftwurzeln oder Haftscheiben an der Wand fest.\n**Spreizklimmer** haken sich mit Stacheln ein."
+    },
+    {
+     "typ": "klettern",
+     "modus": "bild",
+     "anw": "Schreibe unter jedes Foto, womit sich die Pflanze festhält.",
+     "items": [
+      "Waldrebe",
+      "Kletterrose",
+      "Jungfernrebe",
+      "Kletterhortensie"
+     ],
+     "n": 4,
+     "pro": 2,
+     "speicher": true,
+     "fest": true
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Die richtige Kletterhilfe",
+   "s": {
+    "titel": "Die richtige Kletterhilfe",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "breiten": "inhalt",
+     "align": "mitte",
+     "zh": 11,
+     "farbe": "gruen",
+     "zellen": [
+      [
+       "Pflanze und so klettert sie",
+       "Stange",
+       "Draht",
+       "Gerüst",
+       "Mauer"
+      ],
+      [
+       "Stangenbohne (Winder)",
+       "[x]",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Erbse (Ranker)",
+       "",
+       "[x]",
+       "",
+       ""
+      ],
+      [
+       "Kletterrose (Spreizklimmer)",
+       "",
+       "",
+       "[x]",
+       ""
+      ],
+      [
+       "Efeu (Haftkletterer)",
+       "",
+       "",
+       "",
+       "[x]"
+      ]
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wähle eine Pflanze aus der Tabelle. Begründe, warum ihre Kletterhilfe passt.",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "Die Erbse braucht Draht, weil sie mit Ranken dünne Dinge greift."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ben will eine Stangenbohne an einer glatten Wand ziehen. Was fehlt ihr? Erkläre.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Sie braucht eine Stange zum Umwickeln. An der glatten Wand findet sie nichts zum Festhalten."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Plane für eine Wand oder einen Zaun an unserer Schule: Welche Kletterpflanze? Welche Kletterhilfe? Warum?",
+     "niveau": 3,
+     "z": 4,
+     "loesung": "Zum Beispiel: Erbsen am Zaun, sie greifen mit ihren Ranken in die Latten. Jede begründete Lösung zählt."
+    }
+   ]
+  }
+ ]
+}
