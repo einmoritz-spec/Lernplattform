@@ -6,7 +6,7 @@ kurz: Mit Pflanzen färben, Fasern aus Brennnesseln gewinnen und Öl aus Samen: 
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb5, pr-ne
 bild: schulgarten/faerben.svg
 laender: th
-buch: lkb 105–107 | mat 4.27 | risu 30–31 | dmanilin 1 | ubafaser 41, 65, 65–66 | ubaklh 23
+buch: lkb 105–107 | mat 4.27 | risu 30–31 | spbeizen 1 | spfarbst 1 | dmanilin 1 | ubafaser 41, 65, 65–66 | ubaklh 23
 schlagworte: Färbepflanzen, Naturfarben, Färben, Beizen, Flotte, Färberröte, Krapp, Saflor, Färberwaid, Färbergarten, Faserpflanzen, Brennnessel, Fasernessel, Saat-Lein, Ölpflanzen, Sonnenblume, Raps, Olive, Fettfleckprobe, Wolle, Baumwolle
 ---
 ## Sachinfo
@@ -31,7 +31,7 @@ Bei vielen Färbepflanzen geben die deutschen und die wissenschaftlichen Namen e
 | Färber-Ginster | Genista tinctoria |
 | Färber-Hundskamille | Anthemis tinctoria |
 | Färber-Distel (Saflor) | Carthamus tinctorius |
-| Färber-Scharte | Serrulata tinctoria |
+| Färber-Scharte | Serratula tinctoria |
 | Färber-Resede (Färber-Wau) | Reseda luteola |
 | Färber-Knöterich | Persicaria tinctoria |
 | Färber-Meier | Asperula tinctoria |
@@ -42,7 +42,10 @@ Baumwolle, Wolle und Seide eignen sich unterschiedlich gut zum Färben.
 - **Wolle und Seide** sind Fasern tierischen Ursprungs und aus **Eiweiß** aufgebaut.
 - In der Regel werden Stoffe vor dem Färben **vorbehandelt (gebeizt)**, damit die Färbung von Dauer ist.
 
-- Nach dem Teil der Pflanze unterscheidet man **Samenfasern** wie Baumwolle und **Bastfasern** wie Flachs, Hanf und Nessel. [[ubafaser 41, 65]]
+### Was beim Beizen und Küpen geschieht
+Beim **Beizen** wird die Faser mit der Lösung eines Metallsalzes getränkt, zum Beispiel eines Aluminium- oder Eisensalzes. Daraus entstehen auf der Faser fein verteilte Metallhydroxide. Farbstoffe mit passenden Atomgruppen (etwa OH- oder COOH-Gruppen) binden an das Metall und bilden unlösliche, farbige **Komplexverbindungen**, sogenannte **Farblacke**. [[spfarbst 1]] Weil sich der Farbstoff nicht mehr in Wasser löst, hält die Färbung. Die Farbe hängt auch vom Metall ab: **Alizarin**, ein Farbstoff aus der Krappwurzel, färbt mit Aluminium rot, mit Eisen violett. [[spbeizen 1]] [[spfarbst 1]]
+
+Der blaue Farbstoff **Indigo** wird anders aufgebracht, in der **Küpenfärbung**. Er ist wasserunlöslich. Ein Reduktionsmittel verwandelt ihn in eine lösliche, fast farblose Form, mit der die Faser getränkt wird. An der Luft oxidiert diese wieder zum unlöslichen Farbstoff, der nun in der Faser festsitzt. [[spfarbst 1]]
 
 ### Ein einfaches Färbeverfahren [[lkb 106]]
 Zum Färben von **100 g Stoff** werden etwa **400 g Pflanzenteile** benötigt.
@@ -60,7 +63,7 @@ Der Essener Künstler Peter Reichenbach gründete 2006 die Initiative **„seven
 - Die Färbergärten sind ein leicht durchführbares Modellprojekt zur **Partizipation**, wie sie die Bildung für nachhaltige Entwicklung fordert.
 
 ### Faserpflanzen
-Die meisten heute genutzten Faserpflanzen wie Baumwolle können **bei uns nicht angebaut** werden. [[lkb 106]]
+Nach dem Teil der Pflanze unterscheidet man **Samenfasern** wie Baumwolle und **Bastfasern** wie Flachs, Hanf und Nessel. [[ubafaser 41, 65]] Die meisten heute genutzten Faserpflanzen wie Baumwolle können **bei uns nicht angebaut** werden. [[lkb 106]]
 - **Hanf** scheidet im Schulgarten aus gesetzlichen Gründen aus, obwohl er als Faserhanf landwirtschaftlich angebaut wird. [[lkb 106]]
 - **Saat-Lein** (Linum usitatissimum) hat in letzter Zeit wieder an Bedeutung gewonnen. Er ist aber schwierig zu verarbeiten und eignet sich im Schulgarten in erster Linie als **Blickfang**. [[lkb 106–107]]
 - Im schulischen Bereich kann die **Große Brennnessel** (Urtica dioica) für die Fasergewinnung verwendet werden. Aus einer besonderen Zuchtform, der **Fasernessel**, wird noch heute Nesselgewebe hergestellt. [[mat 4.27]]

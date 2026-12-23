@@ -6,7 +6,7 @@ kurz: Küchenkräuter anbauen, Kräuterspirale und Kräuterturm bauen, Düfte er
 lehrplan: th26-sg-4, th26-sg-6, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/kraeuter.svg
 laender: th
-buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.14 | gaf 24–29, 38–39 | bfrgp 1 | nbthym 1 | nbgift 1 | tpw 276
+buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.14 | gaf 24–29, 38–39 | bfrgp 1 | nbthym 1 | nbgift 1 | tpw 276 | nabubarl 1 | nabuheid 1 | wf 47 | dguvpfl 12, 34, 39, 64, 67
 schlagworte: Kräuter, Schnittlauch, Petersilie, Pfefferminze, Zitronenmelisse, Thymian, Salbei, Rosmarin, Lavendel, Basilikum, Dill, Pesto, ätherisches Öl, Öldrüsen, Kräuterspirale, Kräuterturm, Mittelmeerkräuter, Wildpflanzen, Unkraut, Zeigerpflanzen, Giersch, Vogelmiere, Bärlauch, Giftpflanzen, Duft, Tee
 ---
 ## Sachinfo
@@ -187,9 +187,25 @@ Die Gefahr, sich an Pflanzen zu vergiften, sollte man **weder über- noch unters
 - Bei Vergiftungen gilt es vor allem Ruhe zu bewahren: Es darf weder mit Salzwasser Erbrechen herbeigeführt, noch Milch zum Trinken verabreicht werden, denn Milch ermöglicht erst die Aufnahme von fettlöslichen Giften! Nach Augen- oder Hautkontakt wird die betroffene Stelle mit reichlich Wasser abgespült. Die Telefonnummer der nächsten Giftnotrufzentrale vorab notieren.
 - Für die Beratung wichtig: Wer (Alter, Gewicht), was (genauer Name von Giftstoff bzw. Pflanze), wann (genauer Zeitpunkt), welche Menge (genau oder höchstens mögliche Menge), was wurde unternommen, wie geht es dem Kind, Rückrufnummer. Pflanzenporträts und Vergiftungserscheinungen beschreibt z. B. der „Taschenatlas Giftpflanzen“.
 
+- Die Unfallversicherung stuft Pflanzen nach ihrer Gefährlichkeit ein: Stark giftige Arten der höchsten Stufe, zum Beispiel Seidelbast, Tollkirsche, Fingerhut und Herbstzeitlose, dürfen an Grundschulen nicht verwendet werden. [[dguvpfl 12, 34, 39, 64, 67]] Die Empfehlung, nicht alle giftigen Pflanzen zu entfernen, gilt also nicht für diese Arten.
 - **Wovon die Giftwirkung abhängt:** von Dosis, Pflanzenteil, Reifegrad, Standort, Jahreszeit und Zubereitung sowie von Alter und körperlicher Verfassung des Menschen. Grüne Tomaten sind gifthaltig, reife nicht; Gartenbohnen und Vogelbeeren sind roh unverträglich, gekocht dagegen genießbar. [[nbgift 1]]
 - **Besonders gefährlich für Kinder** sind nach Einschätzung von Giftfachleuten nur wenige Arten: Goldregen, Pfaffenhütchen, Stechpalme und Seidelbast. Ihre auffälligen Früchte verleiten zum Naschen, und schon kleinere Mengen können Vergiftungen hervorrufen. [[nbgift 1]]
-- **Doldenblütler** (Apiaceae) stellen viele Küchenkräuter wie Dill, Petersilie und Kerbel [[lkb 94–95]], zu ihnen gehört aber auch der tödlich giftige Wasserschierling, der nach Sellerie riecht. [[tpw 276]]
+- **Doldenblütler** (Apiaceae) stellen viele Küchenkräuter wie Dill, Petersilie und Kerbel [[lkb 94–95]], zu ihnen gehört aber auch der Wasserschierling. Er wächst in Sumpfwiesen und an den Ufern von Gewässern, riecht nach Sellerie und ist so giftig, dass schon wenige Gramm tödlich sein können. [[tpw 276]]
+
+### Bärlauch und seine giftigen Doppelgänger
+Bärlauch wird vor allem mit **Maiglöckchen** und **Herbstzeitlose** verwechselt; beide sind giftig. Das Maiglöckchen kann an denselben Standorten wachsen. [[nabubarl 1]]
+
+| Merkmal | Bärlauch | Maiglöckchen | Herbstzeitlose |
+|---|---|---|---|
+| Geruch zerriebener Blätter | intensiv nach Knoblauch | geruchlos | geruchlos |
+| Blattunterseite | matt | glänzend | |
+| Blattbeschaffenheit | dünn, weniger fest | recht fest | |
+| Austrieb | Blattstiele kommen einzeln aus dem Boden | zwei oder mehr Blätter, von einem Hüllblatt zusammengefasst | |
+
+[[nabubarl 1]] Sammeln sollte nur, wer Bärlauch auch ohne Blüten sicher erkennt. Treten nach dem Essen Beschwerden wie Übelkeit oder Durchfall auf, ist sofort ärztliche Hilfe nötig. [[nabubarl 1]]
+
+### Fuchsbandwurm beim Sammeln
+Die Eier des **Fuchsbandwurms** gelangen mit dem Kot infizierter Tiere, vor allem von Füchsen, aber auch von Mardern und Hunden, ins Freie. Kommt der Mensch damit in Berührung, ist eine Infektion mit schweren gesundheitlichen Folgen möglich. Bei bodennah wachsenden Waldbeeren lässt sich eine Verunreinigung nicht ausschließen. [[wf 47]] Dass Eier an wilden Heidelbeeren haften, halten Forscher allerdings inzwischen für unwahrscheinlich. Sicher abgetötet werden die Eier durch Erhitzen, sie sterben bei etwa 70 °C. Einfrieren überstehen sie. [[nabuheid 1]] Gründliches Waschen wird empfohlen [[wf 47]], ersetzt das Erhitzen aber nicht.
 
 ### Bloß keine Zeit verlieren! [[gaf 24]]
 Manche Pflanzen sehen nicht nur schön aus, sie können auch extrem giftig sein. Daher ist Vorsicht geboten. Im Fall einer Vergiftung muss sofort gehandelt werden: Entweder eine Giftinformationszentrale in der Nähe oder einen ärztlichen Notdienst rufen. Wer von einer giftigen Frucht genascht hat, sollte Ruhe bewahren und als Erstes restliche Pflanzenteile aus dem Mund entfernen. Die Reste oder zusätzliche Pflanzenteile sollten mit zur ärztlichen Untersuchung genommen werden, insbesondere wenn die Pflanze unbekannt ist. Weitere Informationen und die App „Vergiftungsunfälle bei Kindern“ zum Download gibt es beim Bundesinstitut für Risikobewertung. [[gaf 25]]

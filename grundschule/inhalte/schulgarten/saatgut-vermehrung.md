@@ -6,7 +6,7 @@ kurz: Samen ernten und aufbewahren, Sorten, Stecklinge, Ableger, Ausläufer, Tei
 lehrplan: th26-sg-4, th26-sg-6, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/samentuete.svg
 laender: th
-buch: lkb 50–58 | mat 1.13, 2.2, 5.5 | gaf 13, 49
+buch: lkb 50–58 | mat 1.13, 2.2, 5.5 | gaf 13, 49 | boese20 50 | bsaamat 1
 schlagworte: Saatgut, Samen ernten, Samentüte, samenfest, F1-Hybride, Steckling, Steckholz, Absenker, Ableger, Ausläufer, Teilung, Okulieren, Veredlung, Bestäubung, Befruchtung, Sortenvielfalt, generativ, vegetativ
 ---
 ## Sachinfo
@@ -16,7 +16,7 @@ Schon Erstklässler haben dazu Vorstellungen: Viele sagen, man müsse eine neue 
 - **Vegetativ (ohne Samen):** Aus Ausläufern, Ablegern, Stecklingen oder anderen Teilen wachsen durch Zellteilung und Wachstum **genetisch identische Klone**. Das zeigen Quecke und Giersch (aus kleinsten unterirdischen Rhizomen), Erdbeeren, Kartoffeln, Knoblauch und Blumenzwiebeln.
 
 ### Bestäubung und Befruchtung
-Eine Population bleibt anpassungsfähig, wenn sie **genetisch vielfältig** ist. Dafür tauschen Pflanzen Erbinformation aus. Weil sie im Boden verankert sind, brauchen sie **fremde Hilfe**: Tiere (z. B. Bienen) oder der Wind tragen die **Pollenkörner** mit den männlichen Geschlechtszellen von Blüte zu Blüte, wo sie auf der klebrigen **Narbe** haften (**Bestäubung**). Selbstbestäubung ist selten. [[lkb 50]]
+Eine Population bleibt anpassungsfähig, wenn sie **genetisch vielfältig** ist. Dafür tauschen Pflanzen Erbinformation aus. Weil sie im Boden verankert sind, brauchen sie **fremde Hilfe**: Tiere (z. B. Bienen) oder der Wind tragen die **Pollenkörner** mit den männlichen Geschlechtszellen von Blüte zu Blüte, wo sie auf der klebrigen **Narbe** haften (**Bestäubung**). [[lkb 50]] Daneben gibt es **Selbstbestäubung**, bei der der eigene Pollen auf die Narbe gelangt. Sie ist nicht bei allen Pflanzen die Ausnahme: Die Tomate zum Beispiel hat zwittrige Blüten und bestäubt sich selbst. [[boese20 50]]
 - Durch den **Pollenschlauch** wandern zwei Spermakerne zur Samenanlage. Der eine verschmilzt mit dem Zellkern der **Eizelle**, das ist die **Befruchtung**; sie kombiniert die Gene neu. Das Pflanzenkind trägt die Anlagen **beider Eltern** und unterscheidet sich von ihnen. [[lkb 50]]
 - Der zweite Spermakern bildet mit zwei weiteren Zellen den sekundären Endospermkern, aus dem ein **Nährgewebe** hervorgeht. Bei den Bedecktsamern heißt das **doppelte Befruchtung**. [[lkb 50]]
 - In der **Frucht** entstehen ein oder viele **Samen**. Jeder Same enthält einen **Embryo**, einen **Nährstoffvorrat** und eine **Samenschale** aus den Hüllen der Samenanlage. [[lkb 51]]
@@ -28,8 +28,8 @@ Am Beispiel des Senfs, einer einjährigen Pflanze: **Samen → Keimung → Keimp
 
 ### Nutzpflanzen und Sorten [[lkb 51–52]]
 Der **Klippenkohl** an der Atlantikküste ist die Urform aller Kohlsorten: Kohlrabi, Brokkoli und Rosenkohl wurden aus ihm gezüchtet. Schon die ersten sesshaften Bauern lasen vermutlich die Pflanzen mit erwünschten Eigenschaften aus, ließen sie blühen, säten die Samen wieder aus und wählten erneut aus. Schon die Römer kannten verschiedene Kohlsorten. Durch mehrfache Auslese, z. B. von Kohl mit besonders fleischigem Stängel, entstand eine Sorte ähnlich dem heutigen Kohlrabi, die in der Region besonders gut wuchs – eine **Landsorte**. Vermehrt man sie untereinander, entstehen wieder Pflanzen mit den Sorteneigenschaften: Die Sorte ist **samenfest**.
-- Seit der industriellen Revolution gibt es professionelle **Saatgutzüchtung**: Betriebe und staatliche Einrichtungen produzieren hochwertige Zuchtsorten mit definierten Eigenschaften. Heute braucht jede Sorte eine **Zulassung** (Sortenliste des Bundessortenamtes bzw. der EU-Behörde).
-- Nicht mehr zugelassenes Saat- und Pflanzgut darf nach dem Saatgutverkehrsgesetz **nicht mehr gehandelt** werden. Das betrifft fast alle alten Sorten und Landsorten, sie verschwinden weitgehend aus dem kommerziellen Anbau.
+- Seit der industriellen Revolution gibt es professionelle **Saatgutzüchtung**: Betriebe und staatliche Einrichtungen produzieren hochwertige Zuchtsorten mit definierten Eigenschaften. Heute muss jede Sorte für die landwirtschaftliche Produktion eine **Zulassung** besitzen (Sortenliste des Bundessortenamtes bzw. der EU-Behörde).
+- Saat- und Pflanzgut von Sorten, die von der Liste genommen wurden, darf nach dem Saatgutverkehrsgesetz nicht mehr gehandelt werden, sodass viele alte Sorten aus dem kommerziellen Anbau verschwinden. [[lkb 52]] Ein vollständiges Handelsverbot für alte Sorten besteht jedoch nicht: Für **Erhaltungssorten** und **Amateursorten** gibt es erleichterte Zulassungen. Amateursorten sind Gemüsesorten ohne eigentlichen Wert für den kommerziellen Anbau, die für den Anbau unter besonderen Bedingungen gezüchtet werden. Sie dürfen weniger einheitlich sein, ihr Saatgut wird in kleinen Packungen abgegeben, und anders als bei Erhaltungssorten ist die Menge nicht begrenzt. [[bsaamat 1]]
 - Zur Erhaltung der Sortenvielfalt tragen Vereine bei, z. B. VEN, VERN und ProSpecieRara. Der Schulgarten kann zur **Verbraucherbildung und Bildung für nachhaltige Entwicklung** beitragen, indem er samenfeste Sorten anbaut, vermehrt und weitergibt.
 
 ### F1-Saatgut [[lkb 52]]
@@ -42,7 +42,7 @@ Kinder ernten gern, auch Samen. Das Verpacken in selbst gemachte Samentüten fö
 - **Checkliste:** Von jeder Art nur **eine Sorte** anbauen (sonst entstehen nicht definierte Kreuzungen) · nur **samenfeste** Sorten, keine F1-Hybriden · Früchte **ausreifen** lassen · fast trockene Früchte (Schoten, Hülsen, Fruchtstände) luftig auf einer flachen Schale ausbreiten · aus saftigen Früchten (Tomate, Gurke) die Samen im **Sieb waschen** und trocknen · trockene Samen in Tüten verpacken · mindestens mit **Erntejahr und Sorte** beschriften · **kühl, trocken und tiersicher** aufbewahren.
 - **Bewährt** haben sich Gemüse und Kräuter: Erbsen (Kleine Rheinländerin), Feuerbohnen, Gartenbohnen (Saxa), Basilikum, Petersilie, Dill, Kürbis (Hokkaido), Flaschenkürbis, Rosenkohl, Zuckermais (Bantam-Mais), Getreide. Bei den Zierpflanzen: Sonnenblume, Kornblume, Schmuckkörbchen, Jungfer im Grünen, Tagetes, Pfirsichblättrige Glockenblume, Akelei, Bartnelke.
 
-**Vorsicht bei Kürbisgewächsen:** Der giftige Bitterstoff Cucurbitacin ist aus Zucchini, Gurken und Kürbissen herausgezüchtet worden, kann aber durch Rückmutationen und Rückkreuzungen, etwa mit Zierkürbissen, wieder auftreten. Deshalb sollte man bei ihnen nur handelsübliches Saatgut verwenden. [[gaf 15]] Die oben genannte Bewährung des Kürbisses für die eigene Samenernte [[lkb 52]] gilt damit nur mit diesem Vorbehalt.
+**Vorsicht bei Kürbisgewächsen:** Der giftige Bitterstoff Cucurbitacin ist aus Zucchini, Gurken und Kürbissen herausgezüchtet worden, kann aber durch Rückmutationen und Rückkreuzungen, etwa mit Zierkürbissen, wieder auftreten. Deshalb sollte man bei ihnen nur handelsübliches Saatgut verwenden. Schmecken Zucchini, Gurken oder Kürbisse bitter, ist Vorsicht geboten; mögliche Vergiftungszeichen sind Speichelfluss, Durchfall und Erbrechen. [[gaf 15]] Die oben genannte Bewährung des Kürbisses für die eigene Samenernte [[lkb 52]] gilt damit nur mit diesem Vorbehalt.
 
 ### Keimfähigkeit prüfen [[lkb 53]]
 Gekauftes Saatgut steckt oft in einer **Keimschutzpackung**; sie verhindert den Gasaustausch, deshalb bleibt der Same länger keimfähig. Das aufgedruckte Haltbarkeitsdatum führt dazu, dass Samen weggeworfen werden, die noch Jahre später gekeimt hätten. In seltenen Fällen keimen sie schon vorher nicht mehr. Die **Keimprobe** macht man am besten **zwei Wochen vor der Aussaat** (siehe Aussaat und Keimung).
@@ -178,7 +178,7 @@ Hängt die Bewurzelung von Stecklingen vom Substrat ab? [[lkb 149]] Gleiche Trie
 - der Same: enthält einen Embryo, einen Nährstoffvorrat und eine Samenschale aus den Hüllen der Samenanlage [[lkb 51]]
 - die Keimwurzel: Bei der Keimung nimmt der Same Wasser auf, die Keimwurzel durchbricht die Samenschale [[lkb 51]]
 - der Entwicklungszyklus: Samen, Keimung, Keimpflanze, Pflanze, Blüte, Frucht mit Samen [[lkb 51]]
-- die Sorte: Heute braucht jede Sorte eine Zulassung (Sortenliste des Bundessortenamtes bzw. der EU-Behörde) [[lkb 51–52]]
+- die Sorte: Für die landwirtschaftliche Produktion muss jede Sorte zugelassen sein (Sortenliste des Bundessortenamtes bzw. der EU-Behörde) [[lkb 51–52]]
 - die Saatgutzüchtung: Seit der industriellen Revolution produzieren Betriebe und staatliche Einrichtungen hochwertige Zuchtsorten mit definierten Eigenschaften [[lkb 51–52]]
 - samenfest: Für die eigene Saatgutgewinnung nur samenfeste Sorten, keine F1-Hybriden [[lkb 52]]
 - die Keimschutzpackung: verhindert den Gasaustausch, deshalb bleibt der Same länger keimfähig [[lkb 53]]

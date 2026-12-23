@@ -61,17 +61,13 @@ Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Mo
 - **Weiteres:** Garten für die Sinne mit Barfußpfad, Duft- und Tastbeeten; Feuerstelle und Kommunikationsinsel; Regenwasser-Sammelbehälter und Tröpfchenbewässerung; Trinkwasserleitung abstellbar und frostsicher zu entleeren; Wege mit wassergebundenem Belag, auch rollstuhlgeeignet.
 
 ### Welcher Gartentyp soll es sein? [[gaf 6–8]]
-Die Gartenfibel zeigt auf einer Doppelseite diese Gartentypen: **Schrebergarten & Nutzgarten**, **Gemeinschaftsgarten & Urban Gardening**, **Kräutergarten**, **Balkongarten & Dachgarten** sowie **Hausgarten & Bauerngarten**.
+Die Gartenfibel zeigt auf einer Doppelseite diese Gartentypen: **Schrebergarten & Nutzgarten**, **Gemeinschaftsgarten & Urban Gardening**, **Kräutergarten**, **Balkongarten & Dachgarten** sowie **Hausgarten & Bauerngarten**. [[gaf 6–7]]
 
-Nach dem Zweck lassen sich zwei Grundformen unterscheiden: Im **Nutzgarten** werden Obst und Gemüse angebaut, der **Ziergarten** lädt zu Muße und Entspannung ein. [[lkb 177]]
+Nach dem Zweck unterscheidet man zum Beispiel den **Nutzgarten**, in dem Obst und Gemüse angebaut werden, vom **Ziergarten**, der zu Muße und Entspannung einlädt. [[lkb 177]] Ob als Nutzgarten oder als Ruheoase: Nach Angabe der Gartenfibel besitzen rund 35 Millionen Menschen in Deutschland einen eigenen Garten. [[gaf 8]]
 
-Ein **Kleingarten**, auch Schrebergarten genannt, ist rechtlich genau bestimmt. Nach dem Bundeskleingartengesetz dient er der nicht erwerbsmäßigen gärtnerischen Nutzung, vor allem dem Anbau von Gartenerzeugnissen für den Eigenbedarf und der Erholung. Er liegt in einer Anlage mit mehreren Einzelgärten und gemeinschaftlichen Einrichtungen wie Wegen, Spielflächen oder Vereinshäusern. Ein Garten, den der Eigentümer auf seinem eigenen Grundstück nutzt, ist deshalb kein Kleingarten. [[bkleing 1]]
+Ein **Kleingarten**, umgangssprachlich Schrebergarten, ist rechtlich genau bestimmt. Nach dem Bundeskleingartengesetz dient er der nicht erwerbsmäßigen gärtnerischen Nutzung, vor allem dem Anbau von Gartenerzeugnissen für den Eigenbedarf, und der Erholung. Er liegt in einer Anlage mit mehreren Einzelgärten und gemeinschaftlichen Einrichtungen wie Wegen, Spielflächen oder Vereinshäusern. Ein Garten, den der Eigentümer selbst auf seinem Grundstück nutzt, ist deshalb kein Kleingarten. [[bkleing 1]]
 
-Gärten sind zugleich **Kulturleistungen**: An einem Bauerngarten, einem Ziergarten oder einem Schrebergarten lässt sich ablesen, welches Verhältnis Menschen zur Natur haben. [[lkb 177]]
-
-Egal ob als Nutzgarten oder doch lieber als Ruheoase – rund 35 Millionen Menschen besitzen hierzulande einen eigenen Garten. [[gaf 8]]
-
-Ökologisch betrachtet ist ein Garten ein **Mosaik aus kleinen Lebensräumen** wie offenem Boden, Wiese, Beeten, Hecken, Totholz, Kompost und Wasserstellen. Von dieser Vielfalt hängt ab, wie artenreich er ist. Naturnahe Gärten sind außerdem **Trittsteinbiotope**: kleine Lebensräume, die Tieren und Pflanzen als Zwischenstationen helfen, Entfernungen zwischen größeren Lebensräumen zu überbrücken. [[nabugart 1]]
+Gärten sind zugleich **Kulturleistungen**: Am Bauerngarten, am Ziergarten oder am Schrebergarten lässt sich ablesen, welches Verhältnis Menschen zur Natur haben. [[lkb 177]] Ökologisch betrachtet ist ein Garten ein **Mosaik aus kleinen Lebensräumen** wie offenem Boden, Wiese, Beeten, Hecken, Totholz, Kompost und Wasserstellen. Von dieser Vielfalt hängt ab, wie artenreich er ist. Naturnahe Gärten wirken außerdem als **Trittsteinbiotope**, also als kleine Lebensräume, die Tieren und Pflanzen als Zwischenstationen helfen, Entfernungen zwischen größeren Lebensräumen zu überbrücken. [[nabugart 1]]
 
 ## Typische Fehler
 - Ein Schulgarten sei nur ein Gemüsegarten. Er kann auch Erholungsraum, Lehrgarten, Lebensraum und Ertragsgarten sein. [[lkb 11–18]]

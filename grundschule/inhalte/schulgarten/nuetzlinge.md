@@ -6,7 +6,7 @@ kurz: Biologischer Pflanzenschutz, Nützlinge fördern, Wildbienen, Insekten erf
 lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/nuetzlinge.svg
 laender: th
-buch: lkb 64–67, 120–127 | mat 3.1, 3.2, 3.3, 3.4, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 5.5 | gaf 52–61, 66–79 | lflsf 1 | jkinutz 1 | nabunutz 1 | nabumk 1 | ubaips 1 | ubabiene 1 | nabuins 1 | bfp 17 | nabunist 1
+buch: lkb 64–67, 120–127 | mat 3.1, 3.2, 3.3, 3.4, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 5.5 | gaf 52–61, 66–79 | lflsf 1 | jkinutz 1 | nabunutz 1 | nabumk 1 | ubaips 1 | ubabiene 1 | nabuins 1 | bfp 17 | nabunist 1 | bnatsg44 1
 schlagworte: Nützlinge, Schädlinge, biologischer Pflanzenschutz, Marienkäfer, Blattlaus, Florfliege, Ohrwurm, Spinnen, Wildbienen, Nisthilfe, Insektenhotel, Ameisenlöwe, Kescher, Barberfalle, Neozoen, Honigbiene, Artenschutz, Strukturvielfalt, Blühstreifen, Biotop, Totholz, Nistkasten, Gleichgewicht
 ---
 ## Sachinfo
@@ -47,7 +47,7 @@ Biologischer Pflanzenschutz ist im ökologischen Schulgarten die erste Wahl gege
 - **Florfliegenkästen** mit Holzwolle bieten Unterschlupf und Winterquartier. Die Larven fressen Blattläuse („Blattlauslöwen“).
 - **Ohrwürmer** fressen viele Kleininsekten an Obstbäumen und nehmen mit Holzwolle gefüllte, umgekehrt in die Bäume gehängte **Blumentöpfe** an.
 - **Vogelnistkästen** bieten insektenfressenden Singvögeln Nist- und Schlafplätze. Gegen Parasiten werden sie einmal jährlich kontrolliert und gereinigt.
-- Weitere Einrichtungen: Hornissenkasten, hohle Pflanzenstängel in einer Blechdose, Ziegel-Nisthilfe, kombinierte Wildbienennisthilfen („Wildbienenhotel“).
+- Weitere Einrichtungen: Hornissenkasten, hohle Pflanzenstängel in einer Blechdose, Ziegel-Nisthilfe, kombinierte Wildbienennisthilfen („Wildbienenhotel“). Bei Ziegeln kommt es auf die Bauform an: Loch- und Hohlziegel werden nicht besiedelt, die Löcher von Strangfalzziegeln dagegen gern. [[nabunist 1]]
 
 ### Weitere Standards im ökologischen Schulgarten [[lkb 67]]
 - naturschutzverträgliche Substrate
@@ -65,7 +65,7 @@ Tiere werden oft in **Nützlinge oder Schädlinge** eingeteilt. Das ist **einsei
 An regengeschützten, sandigen Stellen sieht man oft **Trichter** im Boden. Bei längerem Beobachten sieht man: Fällt ein Insekt hinein, rutscht der Sand nach und aus der Trichtermitte wird weiterer Sand nach ihm geworfen. Am Trichtergrund wird es von **Zangen** ergriffen und ausgesaugt. Dort sitzt vergraben die Larve der **Ameisenjungfer**, der **Ameisenlöwe**. Nach der Mahlzeit schleudert er die leere Hülle des Opfers nach außen. Solche Beobachtungen sind in vielen Gärten möglich, wenn man die Spuren deuten kann. Besonders lohnend sind auch **bodenbrütende Wildbienen und Wespen**: Nestbau, Eintragen der Beute und die bei kolonielebenden Arten häufigen Parasiten bieten Ansätze für kleine Studien.
 
 ### Der Marienkäfer im Jahreslauf [[nabumk 1]]
-In Deutschland leben rund 80 Marienkäferarten. Die gelben Eier werden im Frühjahr an Zweigen oder Blattunterseiten abgelegt, nach etwa einer Woche schlüpfen die Larven. Sie häuten sich mehrmals und verpuppen sich nach einigen Wochen; die frisch geschlüpften Käfer sind zunächst ganz gelb und färben sich beim Aushärten der Flügeldecken aus. Bei Gefahr scheiden sie ein gelbliches, für Ameisen giftiges Sekret aus, mit dem sie die Ameisen abwehren, die ihre Blattläuse verteidigen. Den Winter überstehen die Käfer in **Winterstarre**, oft zu Hunderten in Laubhaufen, Baumstümpfen oder Mauerspalten; Glycerin und Zucker im Körper wirken als Frostschutz.
+In Deutschland leben rund 80 Marienkäferarten. Die gelben Eier werden im Frühjahr an Zweigen oder Blattunterseiten abgelegt, nach etwa einer Woche schlüpfen die Larven. Sie häuten sich mehrmals und verpuppen sich nach einigen Wochen; die frisch geschlüpften Käfer sind zunächst ganz gelb und färben sich beim Aushärten der Flügeldecken aus. Bei Gefahr scheiden sie ein gelbliches, für Ameisen giftiges Sekret aus, mit dem sie die Ameisen abwehren, die ihre Blattläuse verteidigen. Den Winter überstehen die Käfer in **Winterstarre**, oft in Ansammlungen von mehr als hundert Tieren, in Laubhaufen, Baumstümpfen oder Mauerspalten; Glycerin und Zucker im Körper wirken als Frostschutz.
 
 ### Insekten fangen und untersuchen [[lkb 121]]
 Viele Tiere leben versteckt und sind gut getarnt. Deshalb braucht man im Garten eine **Grundausstattung** an Fanggeräten und Untersuchungshilfen.
@@ -77,13 +77,12 @@ Viele Tiere leben versteckt und sind gut getarnt. Deshalb braucht man im Garten 
 | nachtaktive Insekten | **Lichtfalle** |
 | Insekten mit speziellen Nahrungsansprüchen | **Köder** |
 
-Beim Fangen gilt das Artenschutzrecht: Alle Wildbienenarten sind nach der Bundesartenschutzverordnung **besonders geschützt**. Sie dürfen nicht gefangen, verletzt oder getötet und ihre Nester nicht zerstört werden. [[ubabiene 1]]
+Beim Fangen gilt das Artenschutzrecht: Alle Wildbienenarten sind nach der Bundesartenschutzverordnung **besonders geschützt**. Sie dürfen nicht gefangen, verletzt oder getötet und ihre Nester nicht zerstört werden. [[ubabiene 1]] Das Fang- und Tötungsverbot des Bundesnaturschutzgesetzes gilt für alle wild lebenden Tiere besonders geschützter Arten, also nicht nur für Bienen; vor dem Fangen, auch mit Falle oder zum Markieren, muss deshalb der Schutzstatus bekannt sein. [[bnatsg44 1]]
 
 ### Neue Tiere im Garten
 Viele Nutz- und Zierpflanzen stammen aus anderen Regionen, deshalb findet man auch neu eingewanderte Tiere. Ein Beispiel ist die **Kirschessigfliege** aus Ostasien. Sie wurde erst im Spätsommer 2011 in Deutschland nachgewiesen und verursachte schon 2014 große Ernteeinbußen. Zu Beginn einer Besiedlung kommt es oft zu einer **Massenentwicklung**, weil Parasiten und Krankheiten noch fehlen. Mit der Klimaerwärmung können immer mehr wärmeliebende Arten aus dem Mittelmeergebiet einwandern. [[lkb 122]]
 - Tiere, die erst durch den Menschen bei uns eingeführt oder eingeschleppt wurden, heißen **Neozoen**. Der Fachbegriff gilt für Arten, die seit 1492 mit Hilfe des Menschen in ein neues Gebiet gelangt sind und dort neue Populationen aufgebaut haben. [[lkb 123]]
 - Häufige Neozoen im Garten: **Asiatischer Marienkäfer**, **Büffelzikade**, **Kartoffelkäfer**. [[lkb 124]]
-
 - Der **Asiatische Marienkäfer** (Harlekin, *Harmonia axyridis*) wurde zur biologischen Schädlingsbekämpfung gezüchtet, gelangte ins Freie und ist mancherorts häufiger als die einheimischen Arten. Er frisst neben Blattläusen auch die Larven anderer Marienkäfer. [[nabumk 1]] Der NABU rät vom Aussetzen gekaufter Nützlinge im Garten ab, weil es oft gebietsfremde Arten sind. [[nabunutz 1]] In großen Gewächshäusern und Spezialkulturen werden gekaufte Nützlinge dagegen seit vielen Jahren eingesetzt. [[jkinutz 1]]
 
 ### Sprachecke: Gartentiere [[lkb 124]]
@@ -107,12 +106,10 @@ Vor wenigen Jahrzehnten galt Bienenhaltung an Schulen als exotisch; durch die Di
 - Themen: Körperbau der Insekten, Entwicklung, Verhalten, Soziobiologie, Bestäubung und Co-Evolution von Pflanzen und Insekten, Genetik, Parasitismus, Honig und seine Inhaltsstoffe, Wabenbau und Wachs, Haltung und Pflege bis zur Schulimkerei (oft fächerübergreifend oder als Schülerfirma). Versuche: Beobachtungen am Stock, Farbdressuren, Bestäubungsversuche an Obstbäumen, z. B. durch insektendichtes Verpacken blühender Zweige. [[lkb 126]] [[mat 5.5]]
 
 ### Garten als Refugium: Artenschutz [[lkb 126]]
-Schulgärten sind besonders in Städten wichtig für die **biologische Vielfalt** und bieten Raum für Erfahrungen mit Lebewesen und praktizierten Naturschutz. Eine kleinräumige Gliederung sorgt für vielfältige Wechselwirkungen, z. B. zwischen Nutzpflanzenbeeten und Biotopen. Biotope im Garten sind **Lebensräume aus zweiter Hand**: Ersatzhabitate für Tiere und Pflanzen, deren natürlicher Lebensraum durch die Siedlungstätigkeit des Menschen oft verloren ging.
+Schulgärten sind besonders in Städten wichtig für die **biologische Vielfalt** und bieten Raum für Erfahrungen mit Lebewesen und praktizierten Naturschutz. Eine kleinräumige Gliederung sorgt für vielfältige Wechselwirkungen, z. B. zwischen Nutzpflanzenbeeten und Biotopen. Biotope im Garten sind **Lebensräume aus zweiter Hand**: Ersatzhabitate für Tiere und Pflanzen, deren natürlicher Lebensraum durch die Siedlungstätigkeit des Menschen oft verloren ging. [[lkb 126]] Wie dringlich der Schutz ist, zeigt die **Krefelder Studie**: An über 60 Standorten in Schutzgebieten wurden seit 1989 über 27 Jahre Fluginsekten in Zeltfallen (Malaisefallen) gefangen. Ihre Biomasse ging um mehr als 75 Prozent zurück. Klimadaten und Veränderungen der Biotope erklärten den größten Teil des Verlustes nicht; den Einfluss der Pestizide aus der umliegenden Landwirtschaft konnte die Studie mangels Daten nicht berücksichtigen. [[nabuins 1]]
 - Tiere brauchen **alle** zu ihrer Lebensweise passenden Strukturen: Nahrung, Nist- und Rückzugsmöglichkeiten für ungünstige Zeiten. **Fehlt eine Komponente, bleiben die Tiere aus.** Gerade gefährdete Tiere wie Reptilien, Amphibien oder Wildbienen haben spezielle Ansprüche.
 - Das **Umfeld** des Gartens muss mitgedacht werden: Ein Amphibiengewässer für wandernde Arten wie Erdkröte oder Grasfrosch auf einem Gelände, das rundum von viel befahrenen Straßen umgeben ist, ergibt wenig Sinn. Grenzt die Schule an Grünflächen, kann ein Teich zur **Biotopvernetzung** beitragen.
 - Nisthilfen für Fledermäuse, Vögel und Insekten helfen nur, wenn das Umfeld Nahrung und Lebensraum bietet – Vogelnistkästen in völlig versiegelter Innenstadt versprechen wenig Erfolg. Ein Schulgelände kann Teil eines Vogelreviers sein oder als Trittstein zwei Biotope verbinden; bei genug Strukturvielfalt wird ein Schulgarten zur Initialzelle für Lebensraum in dicht besiedelten Gebieten.
-
-- Wie dringlich der Schutz ist, zeigt die **Krefelder Studie**: In den untersuchten Schutzgebieten ging die Biomasse der Fluginsekten in 27 Jahren um mehr als 75 Prozent zurück. [[nabuins 1]]
 
 ### Maßnahmen für den Artenschutz [[lkb 126–127]]
 - Strukturvielfalt in allen Bereichen erhöhen
@@ -138,7 +135,7 @@ Im halb zersetzten Komposthaufen und im Waldboden mit Herbstlaub leben viele Tie
 Eine Nisthilfe aus **Hartholz** (Klotz ca. 30 × 15 × 10 cm oder Baumscheibe 8–10 cm dick) wird mit **Bohrern von 2 bis 10 mm** angebohrt, damit viele Wildbienenarten einziehen. Die Gänge dürfen das Holz **nicht durchstoßen**. Danach klopft man Späne und Bohrmehl heraus und hängt die Nisthilfe **sonnig und wackelfrei** auf. Dabei tragen alle Schutzbrille und Schutzhandschuhe.
 - Nisthilfen nützen nur Wildbienen, die in Hohlräumen nisten; etwa drei Viertel der Arten nisten im Boden. [[bfp 17]] Günstig sind entrindetes Hartholz, am besten ins **Längsholz** gebohrt, weil so weniger Risse entstehen, mit 3 bis 8 mm weiten, glatten Gängen. Ungeeignet sind Glasröhrchen, in denen die Brut verpilzen kann, und Loch- oder Hohlziegel, die nicht besiedelt werden. Markhaltige Stängel stellt man senkrecht auf, nicht waagerecht gebündelt. [[nabunist 1]]
 - Ein **Wildbienenhaus** vereint Nisthilfen aus verschiedenen Materialien: Bambusstäbe, Riedgras, angebohrte Holzklötze, Tonziegel, Lehm, Löss. Die Teile sitzen fest, der Standort ist geschützt. [[mat 3.8]]
-- In der **Beobachtungskiste** erlauben Glasröhren Einblicke in die Kinderstube der Wildbienen. Die Kiste muss außer zum Beobachten immer geschlossen sein und darf nicht überhitzen. Glas nur mit Hilfe eines Erwachsenen schneiden. [[mat 3.9]]
+- In der **Beobachtungskiste** erlauben Glasröhren Einblicke in die Kinderstube der Wildbienen. Die Kiste muss außer zum Beobachten immer geschlossen sein und darf nicht überhitzen. Glas nur mit Hilfe eines Erwachsenen schneiden. [[mat 3.9]] Fachlich ist von Glasröhrchen abzuraten: Glas lässt keinen Wasserdampf durch, die Brut kann verpilzen, und weil die Bienen die Röhrchen trotzdem annehmen, werden diese häufig zur Todesfalle. [[nabunist 1]]
 - Beobachtungsfragen am Nest: Wie viele Arten? Welche Art bevorzugt welchen Röhrendurchmesser? Wie lange dauert eine Brutröhre? Welches Material wird eingetragen? Gibt es Parasiten am Eingang? Wildbienen am Nest zu beobachten ist ungefährlich, **solange man sie nicht anfasst**. [[mat 3.10]]
 - Größere Wildbienen kann man mit einem **Zeichenrohr** und Farbpunkten markieren (nur im Schatten, kurz gefangen halten, Flügel nicht verschmieren). [[mat 3.11]] Dafür müsste man die Tiere fangen, was bei den besonders geschützten Wildbienen nicht erlaubt ist. [[ubabiene 1]]
 - Wildbienen lassen sich **dressieren**: Mit Dressurhölzern und Masken in verschiedenen Farben und Formen prüft man, was sie unterscheiden können. [[mat 3.12]]
@@ -476,9 +473,9 @@ Ein Moospolster einen Tag umgekehrt in eine Petrischale mit Wasser legen, dann d
 - das Neozoon: Tiere, die seit 1492 mit Hilfe des Menschen in ein neues Gebiet gelangt sind und dort neue Populationen aufgebaut haben [[lkb 123]]
 - die Kirschessigfliege: aus Ostasien; erst im Spätsommer 2011 in Deutschland nachgewiesen [[lkb 122]]
 ### Nisthilfen und Beobachten
-- die Nisthilfe: aus Hartholz, mit Bohrern von 2 bis 10 mm angebohrt; die Gänge dürfen das Holz nicht durchstoßen [[mat 3.7]]
+- die Nisthilfe: zum Beispiel aus Hartholz mit glatten, 3 bis 8 mm weiten Gängen [[nabunist 1]]; die Gänge dürfen das Holz nicht durchstoßen [[mat 3.7]]
 - das Wildbienenhaus: vereint Nisthilfen aus verschiedenen Materialien: Bambusstäbe, Riedgras, angebohrte Holzklötze, Tonziegel, Lehm, Löss [[mat 3.8]]
-- die Beobachtungskiste: Glasröhren erlauben Einblicke in die Kinderstube der Wildbienen [[mat 3.9]]
+- die Beobachtungskiste: Glasröhren erlauben Einblicke in die Kinderstube der Wildbienen [[mat 3.9]]; in Glas kann die Brut aber verpilzen [[nabunist 1]]
 - der Nistkasten: bietet insektenfressenden Singvögeln Nist- und Schlafplätze; wird einmal jährlich kontrolliert und gereinigt [[lkb 66–67]]
 - der Insektenkescher: aus Aluband, Besenstiel, Schlauchschelle und einem Beutel aus Gardinenstoff [[mat 3.4]]
 - der Exhaustor: damit saugt man Tiere ein und überführt sie in Beobachtungsgläser oder Dosenlupen [[mat 3.2]]

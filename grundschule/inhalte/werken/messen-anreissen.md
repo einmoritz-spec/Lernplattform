@@ -12,7 +12,7 @@ schlagworte: Messen, Anreißen, Anzeichnen, Schablone, Stahlmaßstab, Lineal, Ge
 ---
 ## Sachinfo
 ### Messen, Anreißen, Prüfen
-**Messen** heißt, etwas nach seiner Größe zu bestimmen. [[dwmessen 1]] Voraussetzung jeder Messung ist eine festgelegte **Maßeinheit**. Längeneinheiten waren jahrhundertelang von Land zu Land und von Herrscher zu Herrscher verschieden, was vor allem den Handel behinderte. Erst im Zuge der Französischen Revolution entstand ein einheitliches Maßsystem mit dem **Urmeter**. Heute ist der **Meter** die Strecke, die Licht im Vakuum in 1/299 792 458 Sekunde zurücklegt; seit 2019 werden alle Basiseinheiten des Internationalen Einheitensystems (SI) von Naturkonstanten abgeleitet. [[dmmass 1]]
+**Messen** heißt, etwas nach seiner Größe zu bestimmen. [[dwmessen 1]] Voraussetzung jeder Messung ist eine festgelegte **Maßeinheit**. Längeneinheiten waren jahrhundertelang von Land zu Land und von Herrscher zu Herrscher verschieden, was vor allem den Handel behinderte. Erst im Zuge der Französischen Revolution entstand ein einheitliches Maßsystem mit dem **Urmeter**; als internationaler Standard wurden seine Einheiten allerdings erst fast 200 Jahre später anerkannt. Heute ist der **Meter** die Strecke, die Licht im Vakuum in 1/299 792 458 Sekunde zurücklegt; seit 2019 werden alle Basiseinheiten des Internationalen Einheitensystems (SI) von Naturkonstanten abgeleitet. [[dmmass 1]]
 
 Beim **Anreißen** werden Linien und Maße auf das Werkstück übertragen, das bearbeitet werden soll. Dafür gibt es unter anderem die **Reißnadel**, eine Stahlnadel mit gehärteter Spitze. [[dwreissn 1]] **Prüfen** kann maßlich geschehen, also durch Messen, oder nichtmaßlich, zum Beispiel durch Betrachten und Betasten. [[lpwe10 17]]
 

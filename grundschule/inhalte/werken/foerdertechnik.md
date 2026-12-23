@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Fördermittel, feste Rolle und Seilwinde, Kran und Bauaufzug bauen, Lasten mit einer Sperrvorrichtung sichern.
 lehrplan: th26-we-10, th26-we-11, th26-we-12, th10-we-21, th10-we-22, th10-we-23, th10-we-24, pr-te-tb2, pr-te-dah2
 bild: werken/kran.svg
-buch: lpwe10 22, 23, 24 | leisr 1 | leigr 1 | dmkt88 1 | leiwinde 1 | leiwell 1 | dguvtk 1 | bgkatz 1 | dguvpr 1 | ukbau 1 | bglast 1 | dguvabr 1 | tsele 1 | dmtret 1 | lvrrk 1 | domkz 1 | domge 1 | vdikran 8, 12, 13, 15, 16, 18, 19 | tuvkran 1 | wdsperr 1 | moelkg 23, 36, 49, 216 | dguvkf 6, 8 | leiflasch 1 | dguv53 26–28, 39 | prsu13 130 | leidm 1
+buch: lpwe10 22, 23, 24 | leisr 1 | leigr 1 | dmkt88 1 | leiwinde 1 | leiwell 1 | dguvtk 1 | bgkatz 1 | dguvpr 1 | ukbau 1 | bglast 1 | dguvabr 1 | tsele 1 | dmtret 1 | lvrrk 1 | domkz 1 | domge 1 | vdikran 8, 12, 13, 15, 16, 18, 19 | tuvkran 1 | wdsperr 1 | moelkg 23, 36, 49, 214, 216 | dguvkf 6, 8 | leiflasch 1 | dguv53 26–28, 39 | prsu13 69, 130 | leidm 1
 laender: th
 schlagworte: Fördertechnik, Fördermittel, Kran, Turmdrehkran, Ausleger, Gegengewicht, Laufkatze, Haken, Seil, Rolle, Umlenkrolle, Seilwinde, Kurbel, Trommel, Bauaufzug, Seilbahn, Sperrrad, Sperrklinke, Sperrvorrichtung, Baustelle, Sicherheit, Flaschenzug, Kranführer, Streben, Dreieck, Abstützung, Ballast
 ---
@@ -18,7 +18,7 @@ schlagworte: Fördertechnik, Fördermittel, Kran, Turmdrehkran, Ausleger, Gegeng
 ### Rolle und Seil
 Eine **Rolle** ist ein Rad mit einer Rille, in der ein Seil läuft. Eine **feste Rolle** (Umlenkrolle) **ändert die Richtung der Kraft**. [[lpwe10 22]] Man zieht nach unten, die Last geht nach oben – das ist bequemer, die Kraft bleibt aber gleich groß. Kombiniert man feste und **lose** Rollen zu einem **Flaschenzug**, braucht man weniger Kraft – bei einer losen und einer festen Rolle nur die Hälfte [[leisr 1]] –, muss aber mehr Seil ziehen. [[leigr 1]]
 
-Allgemein gilt für den Flaschenzug: Je mehr Seilstücke die Last tragen, desto kleiner ist die Zugkraft. Bei n tragenden Seilstücken muss man dafür das n-Fache der Hubhöhe an Seil ziehen. Das Produkt aus Zugkraft und Zugstrecke ist so groß wie das Produkt aus Lastkraft und Hubhöhe: Gespart wird Kraft, nicht Arbeit. [[leiflasch 1]]
+Allgemein gilt für den Flaschenzug: Je mehr Seilstücke die Last tragen, desto kleiner ist die Zugkraft. Bei n tragenden Seilstücken muss man dafür das n-Fache der Hubhöhe an Seil ziehen. Das Produkt aus Zugkraft und Zugstrecke ist beim idealen Flaschenzug, ohne Reibung und Rollengewicht, so groß wie das Produkt aus Lastkraft und Hubhöhe. [[leiflasch 1]] Gespart wird also Kraft, nicht Arbeit. [[moelkg 214]]
 
 ### Seilwinde
 Dreht man die **Kurbel**, wickelt sich das Seil auf eine Rolle, die **Trommel**, und hebt die Last. [[leiwinde 1]] Kurbel und Trommel bilden ein **Wellrad** und wirken wie ein Hebel: Je **länger** die Kurbel, desto **weniger Kraft** braucht man. [[leiwell 1]]
@@ -39,16 +39,16 @@ Was diese Teile tun:
 |---|---|
 | **Abstützung** | vergrößert die Standfläche [[moelkg 36]] |
 | **Drehkranz** | lässt den Kran rundherum schwenken [[tuvkran 1]] |
-| **Gegengewicht (Ballast)** | zusätzliche Masse, die die Standfestigkeit erhöht [[moelkg 23]] |
+| **Gegengewicht (Ballast)** | hält als angebrachtes Gewicht den Kran im Gleichgewicht [[prsu13 69]] |
 | **Winde** | ihre Trommel wickelt das Seil auf [[leiwinde 1]] |
 | **Laufkatze** | wird am Ausleger ausgefahren und verändert so, wie weit außen die Last hängt [[dguv53 27]] |
 
 **Warum so viele Dreiecke?** Die Streben eines Fachwerks, wie man es auch am Kran findet, sind schräg eingesetzt. Eine dreieckige Verstrebung ist deutlich belastbarer als eine rechteckige. Weil die Flächen zwischen den Streben offen sind, hat ein Fachwerk wenig Eigengewicht. [[prsu13 130]]
 
 ### Warum ein Kran nicht umkippt
-Eine Last am Ausleger wirkt wie an einem Hebel. Das **Drehmoment** ist das Produkt aus Hebelarm und Kraft. [[leidm 1]] Beim Kran heißt es **Lastmoment**: Je nach Stellung des Auslegers darf die Last unterschiedlich groß sein. [[dguv53 27]] Die Momente, die den Kran stehen lassen (**Standmomente**), und die Momente, die ihn kippen wollen (**Kippmomente**), werden deshalb miteinander verglichen. [[dguv53 28]] Standfest ist ein Körper umso mehr, je tiefer sein **Schwerpunkt** liegt und je näher dieser über der Mitte der Auflagefläche ist. [[moelkg 216]] Gewicht unten, eine breite Standfläche und Stützen erhöhen die Standfestigkeit. [[moelkg 36]] Mehr zum Hebelgesetz unter [Hebel](#/thema/sachunterricht/hebel).
+Eine Last am Ausleger wirkt wie an einem Hebel. Das **Drehmoment** ist das Produkt aus Hebelarm und Kraft. [[leidm 1]] Ein zweiseitiger Hebel ist im Gleichgewicht, wenn Kraft mal Kraftarm und Last mal Lastarm gleich groß sind. [[moelkg 214]] Beim Kran heißt das Moment der Last **Lastmoment**: Je nach Stellung des Auslegers darf die Last unterschiedlich groß sein. [[dguv53 27]] Standfest ist ein Körper umso mehr, je tiefer sein **Schwerpunkt** liegt und je näher dieser über der Mitte der Auflagefläche ist. [[moelkg 216]] Gewicht unten, eine breite Standfläche und Stützen erhöhen die Standfestigkeit. [[moelkg 36]] Mehr zum Hebelgesetz unter [Hebel](#/thema/sachunterricht/hebel).
 
-Krane, die ortsveränderlich oder fahrbar sind und die Last an einem Ausleger tragen, brauchen in der Regel einen **Lastmomentbegrenzer**. Er verhindert, dass das zulässige Lastmoment überschritten wird, indem er zum Beispiel das weitere Ausfahren der Laufkatze stoppt. Bewegungen, die das Lastmoment verringern, bleiben möglich. [[dguv53 26–28]] Auch **Wind** begrenzt den Betrieb: Spätestens bei der für den Kran kritischen Windgeschwindigkeit wird er durch die Windsicherung festgelegt. [[dguv53 39]]
+Krane, die ortsveränderlich oder fahrbar sind und die Last an einem Ausleger tragen, brauchen in der Regel einen **Lastmomentbegrenzer**. Er verhindert, dass das zulässige Lastmoment überschritten wird, indem er zum Beispiel das weitere Ausfahren der Laufkatze stoppt. Bewegungen, die das Lastmoment verringern, bleiben möglich. [[dguv53 26–28]] Keiner ist unter anderem dann vorgeschrieben, wenn die Summe der Momente, die den Kran stehen lassen (**Standmomente**), mindestens dreimal so groß ist wie die Summe der Momente, die ihn kippen wollen (**Kippmomente**). [[dguv53 28]] Auch **Wind** begrenzt den Betrieb: Spätestens bei der für den Kran kritischen Windgeschwindigkeit wird er durch die Windsicherung festgelegt. [[dguv53 39]]
 
 ### Sicherheit auf Baustellen
 Kinder kennen die vielfältigen Gefahren an Kranen und anderen Fördermitteln und richten ihr Verhalten auf Bauplätzen danach aus. [[lpwe10 24]]
@@ -122,7 +122,7 @@ Einen Zollstock zum Rechteck biegen und eindrücken: Es verschiebt sich. Mit ein
 - die Abstützung: vergrößert die Standfläche, sodass der Kran sicherer steht [[moelkg 36]]
 - der Turm: fast senkrechter Teil des Krans [[dguvtk 1]]
 - der Ausleger: der lange Arm des Krans [[dguvtk 1]]
-- das Gegengewicht: auch Ballast; zusätzliche Masse, die die Standfestigkeit erhöht [[moelkg 23]]
+- das Gegengewicht: auch Ballast; schweres Gewicht, das den Kran im Gleichgewicht hält [[prsu13 69]]
 - der Drehkranz: lässt den Kran rundherum schwenken [[tuvkran 1]]
 - die Laufkatze: bewegliches Teil am Ausleger, trägt das Hubseil [[bgkatz 1]]
 - der Haken

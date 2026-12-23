@@ -25,7 +25,7 @@ Für Unterricht, der auf Authentizität und Anschauung setzt, für naturwissensc
 ### Große und kleine Obstbäume
 Bei der Anlage fragt man zuerst: Wann kann ich mit einem nennenswerten Ertrag rechnen? [[lkb 98]]
 - **Spindelbüsche** sind bis 3 m hohe Obstbäume auf **schwach wachsenden Unterlagen**, die in ihrer Form an eine Spindel erinnern. Erste Erträge kommen 2 bis 3 Jahre nach der Pflanzung. Im Erwerbsobstbau und im kleinen Hausgarten spielen sie die wichtigste Rolle. [[lkb 98]]
-- **Hochstämme** stehen auf **stark wachsenden Unterlagen**. Die erste, bescheidene Ernte kommt frühestens nach 10 Jahren, bis dahin gibt es höchstens einen Apfel zum Kosten. Sie werden bevorzugt auf einer Obstwiese gepflanzt. [[lkb 97–98]]
+- **Hochstämme** stehen auf **stark wachsenden Unterlagen**. Die erste, bescheidene Ernte kommt frühestens nach 10 Jahren, bis dahin gibt es höchstens einen Apfel zum Kosten. Sie werden bevorzugt auf einer Obstwiese gepflanzt. [[lkb 97–98]] Der NABU gibt an, dass die Ertragsphase in der Regel ab dem 7. bis 12. Standjahr beginnt. [[nbobsts 1]]
 - Im Erwerbsobstbau haben sich trotz des höheren Pflegeaufwands kleinwüchsige Bäume durchgesetzt; weil Sorten „Moden“ unterliegen, ist ihre kurze Lebensdauer eher ein Vorteil. [[lkb 98]]
 - Für die ersten Schritte im Schulgarten („Fangen Sie klein und überschaubar an“) empfiehlt das Buch ein **Bäumchen auf schwach wachsender Unterlage**: Es blüht eventuell schon ein Jahr nach der Pflanzung und ist für Beobachtungen leicht zugänglich. Für kleinere Kirschbäume (Pflanzabstand ab 4 m) wird die Unterlage GiSelA 5 empfohlen, Ertrag nach etwa 5 Jahren. [[lkb 98]]
 
@@ -76,9 +76,9 @@ Pflanzzeit ist in der Regel der **Herbst**. Die Bäume bilden vor dem Austrieb i
 ### Obstbäume schneiden
 Nach dem Pflanzschnitt wird die Krone in den nächsten Jahren aufgebaut: vor jedem Laubaustrieb ein **Erziehungsschnitt**, später ein **Ertragsschnitt**. Gute Anleitungen gibt es in Fachbüchern, oder man sucht fachmännische Unterstützung. [[lkb 100]]
 
-**Warum schneiden?** Licht und Luft sollen jede Stelle der Krone erreichen: Feuchtigkeit trocknet dann schneller ab und die Früchte reifen gut. Ein guter Kronenaufbau lässt den Baum die Früchte tragen, ohne zu brechen; Bruchstellen wären Eintrittspforten für Pilze, Bakterien und Viren. [[nbgehoel 1]] Unterbleibt beim jungen Hochstamm der Schnitt, trägt er unter Umständen früher, kümmert aber im Wachstum und vergreist vorzeitig. Bewährt hat sich die **Pyramidenkrone** aus der Stammverlängerung und vier bis fünf Leitästen, an denen Seitenäste und Fruchtholz sitzen. [[nbobsts 1]] Kirschen schneidet man nach der Ernte. [[nbgehoel 1]]
+**Warum schneiden?** Licht und Luft sollen jede Stelle der Krone erreichen: Feuchtigkeit trocknet dann schneller ab und die Früchte reifen gut. Ein guter Kronenaufbau lässt den Baum die Früchte tragen, ohne zu brechen; Bruchstellen wären Eintrittspforten für Pilze, Bakterien und Viren. [[nbgehoel 1]] Unterbleibt beim jungen Hochstamm der Schnitt, trägt er unter Umständen früher, kümmert aber im Wachstum und vergreist vorzeitig. Bewährt hat sich die **Pyramidenkrone** aus der Stammverlängerung und vier bis fünf Leitästen, an denen Seitenäste und Fruchtholz sitzen. [[nbobsts 1]]
 
-Geschnitten wird im Spätwinter oder Vorfrühling bei Temperaturen über 4 °C. [[mat 4.17]]
+Geschnitten wird im Spätwinter oder Vorfrühling bei Temperaturen über 4 °C. [[mat 4.17]] Der NABU nennt als traditionelle Zeit auch den Herbst, jeweils bei frostfreiem Wetter; Kirschen schneidet man nach der Ernte. [[nbgehoel 1]]
 - Beim Schnitt muss man in die Zukunft schauen: An waagerechten oder leicht aufwärts wachsenden einjährigen Zweigen entstehen Kurztriebe, an deren Enden sich ab Sommer die Blütenknospen für das nächste Frühjahr bilden. Bis dort Äpfel hängen, dauert es etwa 1½ Jahre. [[mat 4.17]]
 - Einjährige Zweige sind am dünnsten, haben hellere Rinde und eine Endknospe. Zweijährige sind dicker und dunkler. Am Übergang zum nächsten Jahrgang sitzen „Ringelchen“, die Narben der Knospenschuppen. [[mat 4.17]]
 - **Einkürzen:** etwa 2 mm über einer Knospe, leicht schräg von der Knospe abfallend. [[mat 4.17]]
@@ -111,7 +111,7 @@ Obst enthält Vitamine, Mineralstoffe, Ballaststoffe, sekundäre Pflanzenstoffe 
 Alltagssprachlich sind Beeren kleine, saftige, meist intensiv gefärbte Früchte mit kleinen Kernen. Für Biologen sind **Beeren** saftige oder luftgefüllte Früchte mit mehreren Samen, die aus einem Fruchtknoten hervorgegangen sind.
 - Heidelbeere, Johannisbeere, Stachelbeere und Weinbeere sind Beeren, auch für Biologen.
 - **Himbeere und Brombeere** sind aus vielen Steinfrüchten zusammengesetzt, also „Sammelsteinfrüchte“.
-- Die kleinen Kerne auf der **Erdbeere** sind viele kleine Nussfrüchte auf einer fleischig verdickten Blütenstandsachse: „Sammelnussfrüchte“, genauso wie die Hagebutte.
+- Die kleinen Kerne auf der **Erdbeere** sind viele kleine Nussfrüchte auf einer fleischig verdickten Blütenstandsachse: „Sammelnussfrüchte“, genauso wie die Hagebutte. Weil nicht allein der Fruchtknoten die Frucht bildet, spricht man auch von einer **Scheinfrucht**; die Erdbeere gehört wie die Hagebutte zu den Rosengewächsen. [[gaf 23]]
 - Dafür zählen Biologen Bananen, Melonen, Gurken, Tomaten, Zucchini und Kürbis zu den Beeren. Kürbis nennt man wegen der harten Schale „Panzerbeere“.
 
 ### Erdbeeren [[lkb 102–103]]
@@ -140,7 +140,6 @@ Die Beeren reifen etwa zum Johannistag (24. Juni) – das gilt für frühe Sorte
 ### Beeren des Gartens
 Beerenobst ist gesund, recht einfach in der Pflege und selbst in kleinen Gärten findet sich leicht noch eine freie Ecke – kein Wunder, dass es bei Hobbygärtnerinnen und -gärtnern so beliebt ist. [[gaf 22]]
 
-**Und was ist mit der Erdbeere?** Eine der beliebtesten Beeren ist die Erdbeere. Doch aus botanischer Sicht ist sie gar keine Beere, sondern zählt zu den sogenannten **Sammelnussfrüchten**. Die kleinen gelben Punkte der Erdbeere sind die wirklichen Einzelfrüchte. Es handelt sich um kleine Nüsschen, die die Samen der Erdbeere bilden und mit der sie sich fortpflanzen kann. Das rote Fruchtfleisch der Erdbeere dient lediglich zur Verbreitung der Samen. Fachleute nennen so etwas eine **Scheinfrucht**. Um es noch verwirrender zu machen: Erdbeeren gehören zur Familie der Rosengewächse. Somit haben sie viel mehr Ähnlichkeit mit Hagebutten als etwa mit einer Johannisbeere, deren Frucht sich aus einem einzigen Fruchtknoten bildet. [[gaf 23]]
 
 ### Erst weiß, später braun: Echter Mehltau [[gaf 21]]
 Echter Mehltau trübt regelmäßig die Freude an Gemüse, Obst und Co. Zu erkennen ist die Pilzkrankheit als weißer, später bräunlicher Belag, der auch die Früchte der Johannisbeere angreift. Als Sofortmaßnahme empfiehlt sich: Pflanze zurückschneiden. Die befallenen Teile aber nicht auf dem Kompost entsorgen, damit die Erreger nicht im Garten bleiben. Offiziell gelistete Pflanzenstärkungsmittel helfen außerdem unterstützend und vorbeugend gegen pilzliche Schaderreger. Beim Kauf von neuen Pflanzen am besten gleich auf mehltauresistente Sorten achten.
@@ -157,7 +156,7 @@ Ein ordentlicher Obstbaum sollte in keinem Garten fehlen. [[gaf 36]]
 - In den Streuobstbeständen Deutschlands kommen über 6.000 Tier-, Pflanzen- und Pilzarten vor, darunter Steinkauz, Wendehals und Grünspecht. Höhlen und Totholz alter Bäume, verschiedene Altersstufen und extensiv genutzte Wiesen schaffen viele Kleinlebensräume. [[nbstreu 1]]
 - Sie bewahren alte Obstsorten und damit genetische Vielfalt, die auch für die Anpassung an den Klimawandel wichtig ist. [[nbstreu 1]]
 - Seit den 1950er Jahren ist ihre Fläche in Deutschland um über 80 Prozent zurückgegangen, unter anderem durch Bebauung; heute sind es schätzungsweise 250.000 bis 300.000 Hektar. [[nbstreu 1]]
-- Das Bundesnaturschutzgesetz zählt Streuobstwiesen zu den gesetzlich geschützten Biotopen (§ 30). [[bfnbiot 1]] Der NABU kritisiert, dass eine 2021 eingeführte Klausel den Ländern Abweichungen erlaubt. [[nbstreu 1]]
+- Das Bundesnaturschutzgesetz zählt Streuobstwiesen seit der Gesetzesänderung von 2022 zu den gesetzlich geschützten Biotopen (§ 30). [[bfnbiot 1]] Der NABU kritisiert, dass eine 2021 eingeführte Klausel den Ländern Abweichungen erlaubt. [[nbstreu 1]]
 
 ## Steckbriefe
 :::steckbrief Johannisbeere [[gaf 20–21]]

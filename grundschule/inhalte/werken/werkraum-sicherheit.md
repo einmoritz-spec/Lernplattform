@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Werkraumordnung, Arbeitsplatz einrichten, Werkzeuge sicher tragen und benutzen, aufräumen.
 lehrplan: th26-we-g3, th26-we-3, th26-we-6, th26-we-9, th26-we-12, th26-we-15, th10-we-g1, th10-we-g3, pr-te-dah3, pr-te-tb2, pr-ls-te12
 bild: werken/werkraum.svg
-buch: swk 20, 23, 28, 30–31, 35–36, 40–43 | oot 6, 17, 19, 21, 23, 33, 47–50 | risu 1, 11, 14, 30, 46 | kmbwte 1, 2, 3 | dguvbo 1 | ukbdok 1 | sgbsieben 1 | dguvholz 1 | dguvwr 1
+buch: swk 20, 23, 28, 30–31, 35–36, 40–43 | oot 6, 17, 19, 21, 23, 33, 47–50 | risu 1, 11, 14, 30, 46 | kmbwte 1, 2, 3 | dguvbo 1 | ukbdok 1 | sgbsieben 1 | dguvholz 1 | dguvwr 1 | dg209001 12–14 | dg209044 23 | dgwerkst 44
 laender: th
 schlagworte: Werkraum, Werkraumordnung, Sicherheit, Arbeitsschutz, Unfall, Schutzbrille, Haare, Schmuck, Arbeitsplatz, Aufräumen, Erste Hilfe, Werkzeugwand, Einweisung
 ---
@@ -18,7 +18,7 @@ Es sei darauf hingewiesen, dass die vorgegebenen Sicherheitsbestimmungen der Deu
 Die Handreichung (2013) verweist auf die KMK-Richtlinien zur Sicherheit im Unterricht in der Fassung von 2003. Aktuell ist die **Richtlinie zur Sicherheit im Unterricht (RiSU)** in der Fassung vom 21.09.2023 [[risu 1]]; zu einzelnen ihrer Vorgaben sind unterschiedliche Positionierungen in den Ländern nicht auszuschließen, Ergänzungen der Länder dürfen die Empfehlungen aber nicht konterkarieren. [[risu 11]] Bis einschließlich Jahrgangsstufe 4 dürfen Schülerinnen und Schüler nur Tätigkeiten mit geringer Gefährdung verrichten. [[risu 30]]
 
 ### Gefährdung und Schutz
-Eine **Gefährdungsbeurteilung** ist die „systematische Ermittlung und Bewertung relevanter Gefährdungen“, um Maßnahmen für Sicherheit und Gesundheit festzulegen. [[risu 12]] Für die Maßnahmen gilt das **STOP-Prinzip**, zugleich ihre Rangfolge: erst **Substitution** (Gefahr ersetzen), dann **technische**, dann **organisatorische** und zuletzt **personenbezogene** Maßnahmen wie Schutzausrüstung. [[risu 13]] Schülerinnen und Schüler sind während des Schulbesuchs gesetzlich unfallversichert. [[sgbsieben 1]]
+Eine **Gefährdungsbeurteilung** ist die „systematische Ermittlung und Bewertung relevanter Gefährdungen“, um Maßnahmen für Sicherheit und Gesundheit festzulegen. [[risu 12]] Für die Maßnahmen gilt das **STOP-Prinzip**, zugleich ihre Rangfolge: erst **Substitution** (Gefahr ersetzen), dann **technische**, dann **organisatorische** und zuletzt **personenbezogene** Maßnahmen wie Schutzausrüstung. [[risu 13]] [[dg209044 23]] Schülerinnen und Schüler sind während des Schulbesuchs gesetzlich unfallversichert. [[sgbsieben 1]]
 
 ### Die Werkraumordnung [[swk 36]]
 Die Werkraumordnung der Handreichung stammt vom Plakat „Die Werkraumordnung“ der Deutschen Gesetzlichen Unfallversicherung (DGUV).
@@ -88,13 +88,14 @@ Lange Haare, Kordeln und lockerer Schmuck dürfen sich nicht in Maschinen verfan
 
 **Holzstaub** ist mehr als Schmutz: Er kann Brände und Explosionen verursachen und Allergien auslösen, die Feinstäube einiger Hölzer sind als krebserzeugend eingestuft. Deshalb wird möglichst exakt gesägt und geraspelt, damit wenig geschliffen werden muss; Staub wird nicht weggeblasen und Schleifpapier nicht ausgeklopft, und Fegen mit dem Besen ist verboten. [[dguvholz 1]]
 
-An der Bohrmaschine gilt: **Schutzbrille** tragen, anliegende Kleidung tragen und lange Haare zusammenbinden, **keine Handschuhe** und keine Accessoires tragen, einen Bohrfutterschutz nutzen; Bohrspäne nur bei **stillstehender Bohrspindel mit einem Staubsauger** entfernen. [[dguvbo 1]]
+An der Bohrmaschine gilt: **Schutzbrille** tragen, anliegende Kleidung tragen und lange Haare zusammenbinden, **keine Handschuhe** und keine Accessoires tragen, einen Bohrfutterschutz nutzen; Bohrspäne nur bei **stillstehender Bohrspindel mit einem Staubsauger** entfernen. [[dguvbo 1]] Handschuhe gehören generell nicht an rotierende Teile. [[dgwerkst 44]]
 
 ### Der Werkraum als Lernort
 Die Geräte zur Brandbekämpfung und Ersten Hilfe (funktionstüchtiger Feuerlöscher, Löschsand, **Verbandkästen**) müssen griffbereit zur Verfügung stehen und regelmäßig überprüft werden. [[risu 14]] Die Kinder kennen die Löscheinrichtungen, die Fluchtwege und den Standort von Verbandkasten und Notfalltelefon; unterwiesen wird zu Beginn jedes Halbjahres. [[kmbwte 1, 2]]
 
 ### Sicher mit Werkzeugen umgehen
 - Spitze und scharfe Werkzeuge **mit der Spitze nach unten** tragen und **mit dem Griff voran** übergeben. [[kmbwte 3]]
+- Beim Schneiden mit Messern immer **vom Körper weg** schneiden: Gleitet die Klinge bei viel Kraft aus dem Material, rutscht sie leicht ab oder fährt unkontrolliert weiter. Mit scharfen Klingen arbeiten; stumpfe Messer können noch gefährlicher sein, weil man mehr Kraft braucht. [[dg209001 12, 14]] Messer werden nie in der Hosentasche getragen. [[dg209001 13]]
 - Material und Werkstücke zur Bearbeitung **sorgfältig einspannen**. [[dguvwr 1]] Beim Bohren wird das Werkstück gegen Mitdrehen gesichert, zum Beispiel im Maschinenschraubstock. [[dguvbo 1]]
 - Vor Arbeitsbeginn den Zustand der Werkzeuge prüfen und Schäden sofort der Lehrkraft melden. [[dguvwr 1]]
 - Werkzeuge nach Gebrauch gereinigt an ihren Platz zurücklegen. [[oot 33]]
@@ -105,6 +106,7 @@ Bei kleineren Unfällen reicht es aus, Grund, Hergang und Art der Verletzungen i
 ## Typische Fehler
 - Beim Bohren schützten Handschuhe. An der Bohrmaschine sind sie verboten, lange Haare werden zusammengebunden. [[dguvbo 1]]
 - Holzstaub wird weggepustet oder gefegt. Er wird aufgesaugt. [[risu 46]]
+- Mit dem Messer wird zum Körper hin geschnitten. Geschnitten wird immer vom Körper weg. [[dg209001 12]]
 - Werkzeuge werden mit der Spitze nach vorn getragen. Die Spitze zeigt nach unten, übergeben wird mit dem Griff voran. [[kmbwte 3]]
 - Das Werkstück wird mit der Hand gehalten statt sorgfältig eingespannt. [[swk 36]]
 - Beschädigtes Werkzeug wird still zurückgelegt. Mängel werden sofort gemeldet. [[swk 36]]

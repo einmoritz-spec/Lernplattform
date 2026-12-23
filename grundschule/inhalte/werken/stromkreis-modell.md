@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Schaltzeichen und Schaltplan, Leiter und Nichtleiter, Reihen- und Parallelschaltung, Fehlersuche, Licht und Motor einbauen.
 lehrplan: th26-we-13, th26-we-14, th26-we-15, th10-we-25, th10-we-26, th10-we-27, th10-we-28, pr-te-tb4, pr-nawi-tb3
 bild: werken/schaltzeichen.svg
-buch: swk 20, 23–26, 40, 43 | bfstrom 2, 3, 4 | suvast 1 | lpwe10 26, 24 | lpwe26 19, 18 | leizl 1 | leirp 1 | suprasy 1 | moeller18 165–166 | isbsz 1 | leimod 1 | haifoe 473 | leifrag 1 | fauled 5 | leikabel 1 | scilu 1, 3–4 | nawiein 1 | dshweb 1 | vdekind 1 | nbwstrom 1 | leiatom 1 | leikreis 1 | leisst 1 | leiwid 1 | leiundod 1 | leiled 1 | leikurz 1
+buch: swk 20, 23–26, 40, 43 | bfstrom 2, 3, 4 | suvast 1 | lpwe10 26, 24 | lpwe26 19, 18 | leizl 1 | leirp 1 | suprasy 1 | moeller18 165–166 | isbsz 1 | leimod 1 | haifoe 473 | leifrag 1 | fauled 5 | leikabel 1 | scilu 1, 3–4 | nawiein 1 | dshweb 1 | vdekind 1 | nbwstrom 1 | leiatom 1 | leikreis 1 | leisst 1 | leiwid 1 | leiundod 1 | leiled 1 | leikurz 1 | ubaenhh 37
 werkzeug: stromkreis
 laender: th
 schlagworte: Stromkreis, Elektrobaukasten, Batterie, Spannungsquelle, Pluspol, Minuspol, Leitung, Kabel, Schalter, Taster, Glühlampe, LED, Motor, Summer, Schaltzeichen, Schaltplan, Leiter, Nichtleiter, Isolator, Reihenschaltung, Parallelschaltung, Funktionsprobe, Fehlersuche, Kurzschluss, Sicherheit
@@ -15,12 +15,14 @@ schlagworte: Stromkreis, Elektrobaukasten, Batterie, Spannungsquelle, Pluspol, M
 Ein Stromkreis besteht aus einer **Energiequelle**, **Leitungen** und einem **Verbraucher** und funktioniert nur, wenn er **geschlossen** ist; ein **Schalter** unterbricht den Stromfluss. [[bfstrom 2, 3]] In der Handreichung wird ausschließlich die **Schülerstromversorgung** genutzt (Flachbatterie oder zentrale Stromversorgung bis 24 Volt). [[swk 20, 23]]
 
 ### Was im Stromkreis passiert
-In Metallen gibt jedes Atom im Mittel ein Elektron ab. Diese **freien Elektronen** können sich zwischen den ortsfesten, positiv geladenen **Atomrümpfen** bewegen. Schließt man den Leiter an die Pole einer Stromquelle an, bewegen sie sich in Richtung Pluspol, und der Minuspol liefert Elektronen nach. In **Isolatoren** sind die Elektronen dagegen an ihr Atom gebunden. [[leiatom 1]]
+In Metallen geben die Atome Elektronen ab. Diese **freien Elektronen** können sich zwischen den ortsfesten, positiv geladenen **Atomrümpfen** bewegen. Schließt man den Leiter an die Pole einer Stromquelle an, bewegen sie sich in Richtung Pluspol, und der Minuspol liefert Elektronen nach. In **Isolatoren** sind die Elektronen dagegen an ihr Atom gebunden. [[leiatom 1]]
 
 Drei Größen beschreiben den Stromkreis:
 - **Spannung** (Volt): kennzeichnet die „Stärke“ der Quelle und ist die Ursache für den Strom. [[leikreis 1]]
 - **Stromstärke** (Ampere): die elektrische Ladung, die je Sekunde durch den Leiterquerschnitt fließt. [[leisst 1]]
 - **Widerstand** (Ohm): Lässt ein Stromkreis bei gleicher Spannung den kleineren Strom zu, hat er den größeren Widerstand. [[leiwid 1]]
+
+Aus Spannung und Stromstärke ergibt sich die **Leistung** eines elektrischen Geräts, also die je Zeit umgesetzte Energie: Watt = Volt × Ampere. [[ubaenhh 37]]
 
 Die **technische Stromrichtung** ist vom Plus- zum Minuspol festgelegt. Die Elektronen bewegen sich in Gegenrichtung, vom Minus- zum Pluspol. [[leisst 1]]
 

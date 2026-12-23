@@ -5,15 +5,15 @@ klassen: 3, 4
 kurz: Holzgewinnung, Hart- und Weichholz, Sperrholz und andere Holzwerkstoffe, Handelsformen, Holzberufe.
 lehrplan: th26-we-7, th26-we-8, th26-we-9, th10-we-9, th10-we-10, th10-we-11, th10-we-12, pr-nawi-tb1, pr-te-tb2
 bild: werken/baum-brett.svg
-buch: wf 7, 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 76–79, 82–85, 88–89, 19 | oot 16, 18, 22, 26 | bwi22 6 | bnwdarr 1 | urwfho 1 | wb 38, 20, 39 | dwholz 1 | ubapilz 1 | dwkern 1 | ubathg 1 | dg209044 30 | ubaein 13–14, 14, 11 | dwfurn 1 | dwsperr 1
+buch: wf 7, 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 76–79, 82–85, 88–89, 19 | oot 16, 18, 22, 26 | bwi22 6 | bnwdarr 1 | urwfho 1 | wb 38, 20, 39 | dwholz 1 | ubapilz 1 | dwkern 1 | ubathg 1 | dg209044 30 | ubaein 13–14, 14, 11 | dwfurn 1 | dwsperr 1 | dwsplint 1 | ubaspan 1
 laender: th
 schlagworte: Holz, Baum, Wald, Förster, Forstwirt, Sägewerk, Brett, Leiste, Vierkantstab, Rundstab, Kantholz, Vollholz, Hartholz, Weichholz, Nadelholz, Laubholz, Sperrholz, Furnier, Spanplatte, Faserplatte, MDF, Jahresringe, Maserung, Ast, Quellen, Schwinden, Tischler, Zimmerer
 ---
 ## Sachinfo
 ### Was Holz ist und wie ein Stamm aufgebaut ist
-**Holz** ist das Gewebe, das bei Bäumen und Sträuchern unter der Rinde liegt. Seine Zellen haben harte, verdickte Wände, die vor allem aus **Zellulose** und **Lignin** bestehen. [[dwholz 1]] Daneben enthält Holz **Hemizellulose**. [[ubapilz 1]] Lignin wirkt wie ein natürlicher Klebstoff: Es verklebt die Holzfasern miteinander und verleiht dem Holz Härte und Festigkeit. Macht heißer Wasserdampf das Lignin weich, lässt sich Holz biegen, und nach dem Abkühlen behält es die neue Form. [[wb 21]]
+**Holz** ist das Gewebe, das bei Bäumen und Sträuchern unter der Rinde liegt. Seine Zellen haben harte, verdickte Wände, die vor allem aus **Zellulose** und **Lignin** bestehen. [[dwholz 1]] Daneben enthält Holz **Hemizellulose**. [[ubapilz 1]] Lignin wirkt wie ein natürlicher Klebstoff: Es verklebt die Holzfasern miteinander und verleiht dem Holz Härte und Festigkeit. Macht heißer Wasserdampf das Lignin weich, lässt sich zum Beispiel Buchenholz biegen, und nach dem Abkühlen behält es die neue Form. [[wb 21]]
 
-Außen umgibt die **Borke** den Stamm. Sie besteht vor allem aus Korkzellen, ist wasserdicht und schützt den Holzkörper vor Pilzen, Bakterien und Insekten. [[wb 63]] Unter der Rinde liegt das **Kambium**, das Wachstumsgewebe des Baumes. [[wb 9]] Das innere, sehr harte und dunkel gefärbte Holz heißt **Kernholz**, zum Beispiel bei der Eiche. [[dwkern 1]]
+Außen umgibt die **Borke** den Stamm. Sie besteht vor allem aus Korkzellen, ist wasserdicht und schützt den Holzkörper vor Pilzen, Bakterien und Insekten. [[wb 63]] Unter der Rinde liegt das **Kambium**, das Wachstumsgewebe des Baumes. [[wb 9]] Das innere, sehr harte und dunkel gefärbte Holz heißt **Kernholz**, zum Beispiel bei der Eiche. [[dwkern 1]] Das weichere Holz zwischen Kernholz und Kambium heißt **Splintholz**. [[dwsplint 1]]
 
 ### Holz ist ein wichtiger Rohstoff
 Der Mensch hat den Wald schon immer genutzt. Sein Holz ist als Baumaterial und Brennstoff unverzichtbar, auch heute noch. Wir nutzen Holz, um Wärme zu erzeugen und um Häuser, Brücken, Werkzeuge, Möbel und Musikinstrumente zu bauen. Wir alle nutzen täglich Holz, oft sogar, ohne uns dessen bewusst zu sein: Aus Holzfasern wird zum Beispiel Papier gemacht. Zeitungen, Bücher, Brötchentüten, Küchenrollen und Toilettenpapier entstehen daraus. [[wf 78]] Holz ist außerdem seit sehr langer Zeit ein Werkstoff: Schon vor 400.000 Jahren benutzten Jäger Wurfspeere aus Fichtenholz. [[wb 39]]
@@ -97,7 +97,7 @@ Unterhalb des Fasersättigungspunkts (bei den meisten Holzarten um 30 % Holzfeuc
 - **OSB-Platte:** besteht aus langen, ausgerichteten Spänen. [[urwfho 1]]
 - **Holzfaserplatten** (MDF, HDF): Feine Holzfasern werden zu einer gleichmäßigen Platte verpresst. [[ubaein 14]]
 
-Aus Holzwerkstoffen kann **Formaldehyd** in die Raumluft gelangen, ein Stoff, der Augen und Schleimhäute reizt; auch reines Holz gibt geringe Mengen ab. In Deutschland dürfen nur Holzwerkstoffplatten verkauft werden, die unter festgelegten Prüfbedingungen höchstens 0,1 ppm (Teile auf eine Million) erreichen (Stand April 2024). [[ubaein 11]]
+Aus Holzwerkstoffen kann **Formaldehyd** in die Raumluft gelangen, ein Stoff, der Augen und Schleimhäute reizt; auch reines Holz gibt geringe Mengen ab. [[ubaein 11]] Holzwerkstoffe und Möbel daraus dürfen nicht in den Verkehr gebracht werden, wenn sie in einer Prüfkammer unter festgelegten Bedingungen mehr als 62 µg Formaldehyd je Kubikmeter Luft (0,05 ppm, Teile auf eine Million) abgeben; ab Sommer 2026 ist dafür eine europäische Verordnung maßgeblich (Stand April 2026). [[ubaspan 1]]
 
 Für den Werkunterricht sind vor allem Schnittholz und Furniersperrholz von Bedeutung; OSB-Platten eignen sich weniger, weil ihre Schnittkanten sehr rau sind und die Splittergefahr hoch ist. [[urwfho 1]]
 
