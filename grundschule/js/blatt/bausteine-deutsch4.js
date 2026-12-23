@@ -240,6 +240,7 @@ const SAETZE = ["Mo spielt im [auf] Wald.", "Er entdeckt eine [wo] seltsame Tür
   "Eine kleine Fee flattert hin und [Blüte] her.", "Zwei Sonnenblumen singen ein schönes [spricht] Lied.", "[Wald] Mo entdeckt ein Einhorn auf einer Wiese.", "Das Einhorn frisst saftiges Gras [warum].",
   "Das Horn des Einhorns ist [fliegen] gedreht.", "Mo schaut in [zwei] den Himmel und staunt.", "Ein Pferd mit Flügeln fliegt auf ihn zu [Wesen].", "So ein Wesen nennt man [unter] Pegasus.",
   "Das geflügelte [ein] Pferd lächelt Mo an.", "Es fragt, ob Mo mit ihm fliegen möchte [Wunderwald].", "Mo nickt [auf] und steigt auf den Rücken des Pegasus.", "Beide [immer] sausen über den Wunderwald und lachen."];
+AB.stolperMo = { saetze: SAETZE, herkunft: "Das Förderheft Lesen 3 (Mildenberger), S. 63" };   // Satzauswahl „Mo im Wunderwald“ in „Stolperwörter“
 AB.themenBausteine.push({ fach: "deutsch", fachName: "Deutsch", thema: "lesen-lernen", themaName: "Lesen lernen", eintraege: [
   { name: "Blitzlesen: In jedem Satz ist ein Wort zu viel (Mo im Wunderwald)", typ: "markieren", ic: AB.B.markieren?.ic,
     d: { anw: "In jedem Satz ist ein Wort zu viel. Streiche es.", art: "streichen", text: SAETZE.join("\n"), herkunft: "Das Förderheft Lesen 3 (Mildenberger), S. 63" } },

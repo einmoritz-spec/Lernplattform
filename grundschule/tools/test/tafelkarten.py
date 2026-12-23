@@ -2,7 +2,7 @@
 bei 1366×768, 1920×1080, Tablet hochkant und Handy. Meldet Inhalt, der über sein Feld hinausragt, und Fehler in der Konsole.
 Plan: plan/TAFELTOOL_PLAN.md, Abschnitt 6. Vor jedem Push mit neuen Tafelkarten laufen lassen.
 
-Aufruf (Server im Wurzelordner des Repos):  python3 -m http.server 8765  &  python3 grundschule/tools/test/tafelkarten.py [--bilder ordner]
+Aufruf (Server im Wurzelordner des Repos):  python3 -m http.server 8765  &  python3 grundschule/tools/test/tafelkarten.py [--bilder ordner] [--nur 1366|1920|tablet|handy]
 """
 import asyncio, sys, json
 from playwright.async_api import async_playwright
@@ -50,10 +50,12 @@ PRUEF = """() => {
 
 async def main():
     bilder = sys.argv[sys.argv.index("--bilder") + 1] if "--bilder" in sys.argv else None
+    nur = sys.argv[sys.argv.index("--nur") + 1] if "--nur" in sys.argv else None
     meldungen, n = [], 0
     async with async_playwright() as p:
         b = await p.chromium.launch()
         for gname, (w, h, touch) in GROESSEN.items():
+            if nur and gname != nur: continue
             c = await b.new_context(viewport={"width": w, "height": h}, has_touch=touch, is_mobile=gname == "handy")
             pg = await c.new_page(); konsole = []
             pg.on("pageerror", lambda e: konsole.append(str(e)))

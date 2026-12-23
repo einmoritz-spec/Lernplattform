@@ -115,7 +115,7 @@ function lueckenVon(w, art, seed) {
 function gitter(n, w, zw, gap, sp) {
   // automatisch: Spalten gleichmäßig verteilen (6 bei Platz für 4 → 3 + 3), ohne zusätzliche Zeile
   if (!+sp) { const spMax = Math.max(1, Math.min(n, Math.floor((w + gap) / (zw + gap)))); sp = AB.gleichVerteilt(n, spMax); }
-  else sp = +sp;
+  else sp = Math.max(1, Math.min(+sp, Math.floor((w + gap) / (Math.min(zw, w) + gap)))); // nie mehr, als nebeneinander passt
   const cw = (w - (sp - 1) * gap) / sp;
   return { sp, zw: cw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (cw + gap) + AB.restVersatz(n, sp, i, cw + gap), z: Math.floor(i / sp) }) };
 }

@@ -1007,7 +1007,7 @@ const EIGEN_TITEL = { zeitformen: "Eigene Verben und Sätze", rede: "Eigene Sät
   zahlenstrahl: "Eigene Zahlen", hundertertafel: "Eigene Zahlen", stellenwert: "Eigene Zahlen", uhr: "Eigene Uhrzeiten", geld: "Eigene Beträge", rechenschlange: "Eigene Rechenschlangen",
   einmaleins: "Eigene Aufgaben", zerlegen: "Eigene Zerlegungen", vergleichen: "Eigene Zahlen", ueberschlag: "Eigene Aufgaben", roemisch: "Eigene Zahlen" };
 function mitEigenen(def, typ) {
-  const E = { ...def.eigen, titel: def.eigen.titel || EIGEN_TITEL[typ] || "Eigene Einträge" }, modusK = E.modusK || "modus", std = def.neu ? def.neu()[modusK] : undefined, ohne = new Set(E.ohne || ["n"]);
+  const E = { ...def.eigen, titel: def.eigen.titel || EIGEN_TITEL[typ] || "Eigene Einträge", modi: def.eigen.modi || (def.eigen.felder.every(fd => fd.modi) ? def.eigen.felder.flatMap(fd => fd.modi) : undefined) }, modusK = E.modusK || "modus", std = def.neu ? def.neu()[modusK] : undefined, ohne = new Set(E.ohne || ["n"]);
   const modus = d => d[modusK] || std, an = d => !!d.eigenAn && (!E.modi || E.modi.includes(modus(d))), aktiv = (fd, d) => !fd.modi || fd.modi.includes(modus(d));
   const verb = f => (ohne.has(f.k) || (f.t === "wuerfel" && !E.mischt)) ? { ...f, wenn: d => !an(d) && (!f.wenn || f.wenn(d)) } : f;
   const neuF = [{ t: "an", k: "eigenAn", l: E.titel, gen: true, wenn: E.modi ? d => E.modi.includes(modus(d)) : undefined },

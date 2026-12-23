@@ -489,7 +489,7 @@ baustein("pflanzenzonen", {
   neu: () => ({ anw: PZ_ANW[0], sym: ["schreiben"], zonen: true, pflanzen: false, speicher: true, n: 6, items: [], fest: false, zeige: "beides", quelle: true, lin: "4" }),
   anw: PZ_ANW[0],
   f: [
-    { t: "an", k: "zonen", l: "Zonen beschriften", gen: true },
+    { t: "an", k: "zonen", l: "Zonen beschriften", gen: true, wenn: d => d.pflanzen },
     { t: "an", k: "speicher", l: "Wortspeicher", wenn: d => d.zonen !== false },
     { t: "an", k: "pflanzen", l: "Pflanzen zuordnen", gen: true },
     { t: "wahl", k: "zeige", l: "Pflanzen", o: [["beides", "Foto und Name"], ["wort", "Nur Name"]], wenn: d => d.pflanzen },
