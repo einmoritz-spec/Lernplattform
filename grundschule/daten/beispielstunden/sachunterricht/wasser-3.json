@@ -305,8 +305,8 @@
     "kommentar": "Der Vergleich mit der Vermutung zeigt, dass sich Irren lohnt. Der liegen gelassene Block hält die Neugier für später wach."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): Tablett mit 4 Eisblöcken, 1 Teller (Luft), 2 Schalen für je etwa 0,5 Liter (kalt, lauwarm), 2 Handtücher, 4 Steine\nLehrkraft: Thermoskanne mit handwarmem Wasser, kaltes Leitungswasser, Gong, 1 Vorführblock und 1 Ersatz, Becher für das Gefrierfach\nJe Kind: gefaltetes A4-Blatt mit drei Feldern, Buntstifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eis ist festes Wasser. Durch Wärme wird es wieder flüssig.\n– Kreislauf, Verdunsten und Regen kommen heute nicht vor.\nErwartetes Ergebnis\n– Lauwarm zuerst, kaltes Wasser später, die Luft zuletzt. Wo die Hände landen, zeigt der Probelauf.\nDifferenzierung\n– Basis: zeigen statt begründen, Fühlwörter als Hilfe, drei Bilder mit Hilfsrahmen.\n– Erweitert: „weil“-Satz, Beschriftung, Vermutung zum Gefrierfach.\n– Alle halten den Hand-Block und zeichnen.\nSicherheit\n– Kein heißes Wasser. Nichts in den Mund, Figuren zählen. Hände nach dem Versuch abtrocknen und wärmen.\n– Wer friert, gibt den Block sofort weiter. Verschüttetes Wasser sofort wischen.\nWenn die Zeit knapp wird\n– Nur zwei Bilder zeichnen (vorher und nachher), das Gefrierfach besprechen.",
+  "material": "Je Gruppe (6 Gruppen): Tablett mit 4 Eisblöcken, 1 Teller (Luft), 2 Schalen für je etwa 0,5 Liter (kalt, lauwarm), 2 Handtücher, 4 Steine\nLehrkraft: Thermoskanne mit handwarmem Wasser, kaltes Leitungswasser, Gong, 1 Vorführblock und 1 Ersatz, Becher für das Gefrierfach\nJe Kind: gefaltetes A4-Blatt mit drei Feldern, Buntstifte\nFür die Reserve: 24 Eiswürfel in der Kühltasche, 12 Teller",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Bilder zeichnen (vorher und nachher), das Gefrierfach mündlich.\n– Blöcke zu hart: 10 Minuten vor der Stunde aus dem Gefrierfach nehmen, damit sie außen antauen.\nErwartetes Ergebnis\n– Lauwarm zuerst, kaltes Wasser später, die Luft zuletzt. Wo die Hände landen, zeigt der Probelauf.\nSicherheit\n– Kein heißes Wasser. Nichts in den Mund, Figuren zählen.\n– Wer friert, gibt den Block sofort weiter. Verschüttetes Wasser sofort wischen.",
   "sachanalyse": "Eis und Wasser\n– Eis, Wasser und Wasserdampf sind Wasser in drei Zuständen: fest, flüssig, gasförmig [[tpw 8]]\n– Vom festen zum flüssigen Zustand heißt der Übergang Schmelzen, zurück Gefrieren [[spwag]]\n– Wasser gefriert bei 0 °C [[spwab]]\n– Gleich viel Wasser braucht als Eis mehr Platz als flüssig [[leiaw]]\n– Ein Stück Eis ist leichter als ein gleich großes Stück Wasser und schwimmt darum [[leiaw]]\nWas Kinder mitbringen\n– Manche Kinder meinen, Eis schwimme, weil es Luft enthält [[leiaw]]\n– Verschwindet Wasser, meinen manche, jemand habe es weggeholt, statt an eine Zustandsänderung zu denken [[langesch17 30]]\nWasser zum Staunen\n– Am dichtesten ist Wasser bei 4 °C, darum liegen im Winter kälteres Wasser und Eis oben im See [[tpw 8]]",
   "lernvoraussetzungen": "Die Kinder kennen Eiswürfel und Schnee und wissen, dass Eis kalt ist. Vermuten und Beobachten wird angeleitet. Lesen ist nicht nötig, Zeichnen gelingt.",
   "lv": {
@@ -505,7 +505,46 @@
     "art": "text",
     "text": "Wer ist zuerst frei?\n\nLuft          Platz __\nKaltes Wasser          Platz __\nLauwarmes Wasser          Platz __\nHände          Platz __\n\nEis  +  Wärme  =  Wasser"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eis-Wettlauf im Becher",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar zwei gleich große Eiswürfel auf einem Teller: „Einer bleibt liegen. Den anderen dürft ihr schneller zu Wasser machen. Ohne Werkzeug, ohne Klopfen.“\nFragt nach zwei Minuten: „Was hast du gemacht? Woher kam die Wärme?“",
+   "kinder": "Hauchen, reiben oder umschließen den Würfel und vergleichen ihn mit dem liegenden.\nSagen: „Meine Hand ist warm. Darum ist mein Eis kleiner.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 2 Eiswürfel auf einem Teller, 1 Handtuch"
+    }
+   ],
+   "kommentar": "Die Kinder wenden an, was sie am Block gesehen haben, und erzeugen die Wärme selbst. Der liegende Würfel ist der Vergleich. Lohnt sich, wenn die Tiere früh frei sind. Bleibt die Reserve ungenutzt, fehlt für das Stundenziel nichts."
+  },
+  "dida": {
+   "gegenwart": "Eis kennen die Kinder vom Getränk, von der Pfütze im Winter und aus dem Gefrierfach. Dass es verschwindet und Wasser zurückbleibt, haben alle schon gesehen, aber kaum jemand hat gezielt darauf geachtet.",
+   "zukunft": "Fest und flüssig sind die ersten beiden Zustandsformen. Auf dieser Erfahrung bauen später das Verdunsten, der Wasserkreislauf und das Wetter auf. Auch das Vermuten und Vergleichen wird in jedem weiteren Versuch gebraucht.",
+   "struktur": "Ein Stoff bleibt derselbe, auch wenn er anders aussieht und sich anders anfühlt. Ursache der Veränderung ist die Wärme. Diese Beziehung von Ursache und Wirkung ordnet alle vier Wege: Wo mehr Wärme an das Eis kommt, schmilzt es schneller.",
+   "exemplar": "Der Eisblock steht für alle Stoffe, die beim Erwärmen flüssig werden, etwa Schokolade oder Wachs. Wasser eignet sich als Beispiel besonders, weil die Kinder den Übergang in wenigen Minuten sehen, fühlen und im Gefrierfach umkehren können.",
+   "zugang": "Das eingefrorene Tier gibt dem Schmelzen einen Zweck. Alle Kinder kommen über Fühlen und Schauen hinein, auch ohne Lesen und Schreiben. Die Frage nach dem schnellsten Weg lässt sich mit einem Stein auf einem Bild beantworten.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass Veränderungen in der Natur einen Grund haben, den man herausfinden kann. Die Kinder erleben sich als Menschen, die eine Vermutung wagen, sie prüfen und sie ohne Beschämung ändern dürfen.",
+   "reduktion": "Ausgewählt ist nur der Übergang von fest zu flüssig. Verdunsten, Wasserdampf und die Temperatur in Grad bleiben weg, weil sie in Klasse 1 unsichtbar oder nur Zahlen wären. Statt „Schmelzpunkt“ heißt es „wird warm und schmilzt“. Der Weg zurück wird mit dem Becher im Gefrierfach nur angebahnt.",
+   "lernaufgabe": "„Holt das Tier aus dem Eis, ohne zu klopfen und zu werfen. Welcher Weg ist der schnellste?“ Die Aufgabe hat ein klares Ziel, aber keinen vorgegebenen Grund. Das Verbot von Gewalt lenkt auf Wärme, und erst der Vergleich der vier Blöcke führt zur Erklärung.",
+   "methodik": "Die Vermutung liegt als Stein auf dem Bild, bevor Wasser eingegossen wird. So kann später niemand sein Ergebnis anpassen. Vier gleiche Blöcke starten gleichzeitig, das macht den Vergleich fair. In Vierergruppen wandert der Hand-Block, damit jedes Kind handelt und die Finger nicht zu kalt werden. Gezeichnet wird erst nach dem Versuch, weil die Bilder dann eine echte Erinnerung ordnen.",
+   "diff": "Alle vermuten, beobachten und zeichnen. Basis: Vermutung durch Zeigen, Fühlwörter als Karten, Faltblatt mit Hilfsrahmen und Bildzeichen. Erweitert: Satz mit „weil“, leeres Faltblatt mit Beschriftung, Vermutung zum Gefrierfach. Entschieden wird am Tisch: Wer beim Zeichnen nach einer Minute noch nicht begonnen hat, bekommt den Hilfsrahmen.",
+   "schwierig": "Die Blöcke schmelzen zu langsam: handwarmes Wasser nachgießen, den Luft-Block als offene Frage für nach der Pause stehen lassen. Kinder spielen mit den Tieren: Figuren nach dem Befreien auf die Tischmitte stellen. Ein Kind sagt „Das Eis ist weg“: die Schale zeigen und fragen, was jetzt darin ist.",
+   "momente": "Beim Vermuten: Legt das Kind den Stein begründet oder nach der Mehrheit? Beim Gong: Beschreibt es, was sich am Block ändert? Beim Zeichnen: Ist im dritten Bild Wasser zu sehen oder nur das freie Tier? Dieses Bild zeigt am deutlichsten, ob der Übergang verstanden ist."
+  }
  },
  "blaetter": []
 }
