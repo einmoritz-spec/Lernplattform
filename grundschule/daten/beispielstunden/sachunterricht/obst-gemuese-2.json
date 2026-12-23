@@ -409,7 +409,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stück",
@@ -445,56 +444,59 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 17,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Der Apfel wird braun, weil …",
      "loesung": "… beim Schneiden Zellen kaputtgehen und Stoffe im Apfel auf den Sauerstoff der Luft treffen.",
      "niveau": 1,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum blieb ein Stück heller als das andere? Denke an die Luft und an die Sorte.",
      "loesung": "Zum Beispiel: Die Folie hält die Luft ab. Manche Sorten werden nur sehr langsam braun.",
      "niveau": 2,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Der Apfel von innen: Zeige mit Strichen und schreibe an: Stiel, Kern, Kerngehäuse, Fruchtfleisch, Schale, Blütenrest.",
      "loesung": "Stiel oben, Kerne in der Mitte, Kerngehäuse um die Kerne, Fruchtfleisch außen herum, Schale ganz außen, Blütenrest unten.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/obst-gemuese/apfel-innen.webp",
+     "ratio": 0.75,
      "breite": 68,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne den Apfel quer durchgeschnitten. Wie viele Kammern hat er?",
      "loesung": "Fünf Kammern, sie liegen wie ein Stern.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -507,15 +509,16 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Tipp für die Brotdose (schreibe oder zeichne):",
      "loesung": "Zum Beispiel: Träufle ein bisschen Zitronensaft auf die Schnittfläche.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

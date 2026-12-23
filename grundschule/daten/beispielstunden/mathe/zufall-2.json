@@ -405,40 +405,39 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die Bestellung deiner Gruppe ab.",
      "loesung": "",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male jedes Feld aus: rot, blau oder gelb. Passt dein Rad zur Bestellung?",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2247%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2297.00%22%20y2%3D%2250.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2283.23%22%20y2%3D%2283.23%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2250.00%22%20y2%3D%2297.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2216.77%22%20y2%3D%2283.23%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%223.00%22%20y2%3D%2250.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2216.77%22%20y2%3D%2216.77%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2250.00%22%20y2%3D%223.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2283.23%22%20y2%3D%2216.77%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%221.8%22%20fill%3D%22%231d2733%22/%3E%3C/svg%3E",
      "ratio": 1,
      "breite": 30,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Dreht das Gruppenrad 40-mal. Mache für jeden Dreh einen Strich.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Farbe",
@@ -474,28 +473,29 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 8,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche: Welche Farbe kam oft? Wie viele Felder hat sie?",
      "loesung": "Die Farben mit vielen Feldern kommen meist oft. Die Zahlen sind bei jeder Gruppe anders.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Kannst du sagen, welche Farbe beim nächsten Dreh kommt? Begründe.",
      "loesung": "Nein, außer alle Felder haben dieselbe Farbe. Viele Felder heißen nur: Diese Farbe hat die größere Chance.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

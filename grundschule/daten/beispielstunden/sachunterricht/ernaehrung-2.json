@@ -406,7 +406,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Getränk",
@@ -432,22 +431,29 @@
      "zl": 5,
      "sp": 2,
      "kopf": false,
-     "kopfSp": true,
+     "zh": 22,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 22
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Satz für die Besucher: In dieser Flasche stecken …",
      "loesung": "Beispiel: In dieser Flasche stecken 25 Würfel Zucker, obwohl kein Zucker zugesetzt wurde.",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Warum heißt „100 Prozent Frucht“ nicht „ohne Zucker“?",
      "loesung": "Das Obst bringt seinen eigenen Zucker mit.",
      "niveau": 3,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -461,11 +467,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schreibe zu jedem Getränk die Zahl der Würfel auf. Kreise ein, was dich überrascht."
+     "text": "Schreibe zu jedem Getränk die Zahl der Würfel auf. Kreise ein, was dich überrascht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Getränk",
@@ -503,22 +511,29 @@
      "zl": 8,
      "sp": 2,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 14,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 14
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Schorle-Krug: Wie viele Würfel Zucker sind in 100 ml Apfelsaft?",
      "loesung": "3 Würfel (9 g)",
      "niveau": 1,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bei Durst nehme ich …, weil …",
      "loesung": "Beispiel: Bei Durst nehme ich Wasser, weil darin kein Zucker ist.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

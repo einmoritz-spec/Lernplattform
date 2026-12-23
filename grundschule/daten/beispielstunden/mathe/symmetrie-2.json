@@ -397,20 +397,25 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Drehprobe:** Pause den Umriss ab. Halte die Bleistiftspitze auf den roten Punkt und drehe. Wie oft passt es in einer Runde?"
+     "text": "**Drehprobe:** Pause den Umriss ab. Halte die Bleistiftspitze auf den roten Punkt und drehe. Wie oft passt es in einer Runde?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='720' viewBox='0 0 600 720'%3E%3Crect x='0' y='0' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='12' y='34' font-family='sans-serif' font-size='28' font-weight='bold'%3EA%3C/text%3E%3Cg transform='translate(150 122)'%3E%3Cg transform='rotate(0)'%3E%3Cpath d='M0 0 L0 -100 L56 -56 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(90)'%3E%3Cpath d='M0 0 L0 -100 L56 -56 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(180)'%3E%3Cpath d='M0 0 L0 -100 L56 -56 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(270)'%3E%3Cpath d='M0 0 L0 -100 L56 -56 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3Crect x='300' y='0' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='312' y='34' font-family='sans-serif' font-size='28' font-weight='bold'%3EB%3C/text%3E%3Cg transform='translate(450 122)'%3E%3Cpath d='M0 -50 C30 -110 110 -105 105 -55 C102 -20 50 -5 0 -5 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M0 -50 C-30 -110 -110 -105 -105 -55 C-102 -20 -50 -5 0 -5 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M0 0 C40 0 80 25 65 60 C50 90 10 70 0 35 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M0 0 C-40 0 -80 25 -65 60 C-50 90 -10 70 0 35 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M-7 -55 Q0 -68 7 -55 L7 55 Q0 68 -7 55 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M-3 -62 L-25 -95 M3 -62 L25 -95' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3Crect x='0' y='240' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='12' y='274' font-family='sans-serif' font-size='28' font-weight='bold'%3EC%3C/text%3E%3Cg transform='translate(150 362)'%3E%3Cg transform='rotate(0)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(60)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(120)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(180)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(240)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(300)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3Crect x='300' y='240' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='312' y='274' font-family='sans-serif' font-size='28' font-weight='bold'%3ED%3C/text%3E%3Cg transform='translate(450 362)'%3E%3Cg transform='rotate(0)'%3E%3Cpath d='M0 0 C48 -22 68 -80 10 -105 C2 -70 -8 -35 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(120)'%3E%3Cpath d='M0 0 C48 -22 68 -80 10 -105 C2 -70 -8 -35 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(240)'%3E%3Cpath d='M0 0 C48 -22 68 -80 10 -105 C2 -70 -8 -35 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3Crect x='0' y='480' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='12' y='514' font-family='sans-serif' font-size='28' font-weight='bold'%3EE%3C/text%3E%3Cg transform='translate(150 602)'%3E%3Cpath d='M-75 -10 L0 -80 L75 -10 L75 85 L-75 85 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M-55 -29 L-55 -75 L-33 -75 L-33 -49' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M20 85 L20 30 L55 30 L55 85' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3Crect x='300' y='480' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='312' y='514' font-family='sans-serif' font-size='28' font-weight='bold'%3EF%3C/text%3E%3Cg transform='translate(450 602)'%3E%3Cg transform='rotate(0)'%3E%3Cpath d='M0 0 C-20 -28 -68 -52 -50 -86 C-36 -110 -8 -102 0 -80 C8 -102 36 -110 50 -86 C68 -52 20 -28 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(120)'%3E%3Cpath d='M0 0 C-20 -28 -68 -52 -50 -86 C-36 -110 -8 -102 0 -80 C8 -102 36 -110 50 -86 C68 -52 20 -28 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(240)'%3E%3Cpath d='M0 0 C-20 -28 -68 -52 -50 -86 C-36 -110 -8 -102 0 -80 C8 -102 36 -110 50 -86 C68 -52 20 -28 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 1.2,
-     "breite": 82
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Figur",
@@ -458,22 +463,28 @@
      "zl": 7,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 10,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "kasten",
      "titel": "Gruppen",
      "text": "drehen · spiegeln · beides · keins. Drehen zählt nur, wenn die Figur **mindestens 2 mal** passt.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "ueberschrift",
-     "text": "Prüfausweis für mein Windrad"
+     "text": "Prüfausweis für mein Windrad",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "passt in einer Runde",
@@ -490,20 +501,27 @@
      "sp": 3,
      "kopf": true,
      "zh": 12,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist dein Windrad trotzdem regelmäßig? Beschreibe: Beim Drehen … Beim Falten …",
      "loesung": "Beim Drehen sieht es nach jeder Vierteldrehung wieder genauso aus. Beim Falten liegen die Flügel aber nicht aufeinander.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Zeichne eine eigene Figur, die genau 3 mal oder 6 mal passt. Hat sie eine Spiegelachse?",
      "loesung": "Zum Beispiel ein Stern mit 6 gleichen Zacken (mit Achsen) oder 3 gleiche schiefe Fähnchen (ohne Achse).",
      "niveau": 3,
-     "z": 5
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -516,16 +534,20 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es",
      "text": "1. Male alle vier Flügel gleich an.\n2. Schneide das Quadrat aus.\n3. Schneide die gestrichelten Linien ein, nicht weiter.\n4. Stich durch die fünf schwarzen Punkte.\n5. Biege jede Ecke mit Punkt zur Mitte. Nicht knicken!\n6. Stecke die Klammer durch alle Löcher und den Strohhalm.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Crect x='2' y='2' width='396' height='396' fill='none' stroke='%23111111' stroke-width='3'/%3E%3Cg transform='rotate(0 200 200)'%3E%3Cpath d='M2 2 L132 132' stroke='%23111111' stroke-width='3' stroke-dasharray='11 8' fill='none'/%3E%3Ccircle cx='48' cy='20' r='8' fill='%23111111'/%3E%3C/g%3E%3Cg transform='rotate(90 200 200)'%3E%3Cpath d='M2 2 L132 132' stroke='%23111111' stroke-width='3' stroke-dasharray='11 8' fill='none'/%3E%3Ccircle cx='48' cy='20' r='8' fill='%23111111'/%3E%3C/g%3E%3Cg transform='rotate(180 200 200)'%3E%3Cpath d='M2 2 L132 132' stroke='%23111111' stroke-width='3' stroke-dasharray='11 8' fill='none'/%3E%3Ccircle cx='48' cy='20' r='8' fill='%23111111'/%3E%3C/g%3E%3Cg transform='rotate(270 200 200)'%3E%3Cpath d='M2 2 L132 132' stroke='%23111111' stroke-width='3' stroke-dasharray='11 8' fill='none'/%3E%3Ccircle cx='48' cy='20' r='8' fill='%23111111'/%3E%3C/g%3E%3Ccircle cx='200' cy='200' r='8' fill='%23111111'/%3E%3C/svg%3E",
      "ratio": 1,
-     "breite": 72
+     "breite": 72,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   }

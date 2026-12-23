@@ -381,11 +381,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Team **Grün** nutzt Biber, Bisam und Nutria. Team **Gold** nutzt alle fünf Tiere. **Nicht notiert** heißt: Das steht nicht in der Akte."
+     "text": "Team **Grün** nutzt Biber, Bisam und Nutria. Team **Gold** nutzt alle fünf Tiere. **Nicht notiert** heißt: Das steht nicht in der Akte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Tier",
@@ -433,21 +435,27 @@
      "zl": 6,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 16,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 16
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "kasten",
      "titel": "Spuren der Wasserspitzmaus",
      "text": "Angefressene Schneckenschalen und Fischgräten am Ufer.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Wann sie wach sind",
      "text": "Biber, Bisam und Fischotter vor allem in der Dämmerung und nachts, Nutria am Tag. Die Wasserspitzmaus muss alle 2 bis 4 Stunden jagen.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -461,11 +469,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Wer passt zum Indiz? Wer scheidet aus und warum?"
+     "text": "Wer passt zum Indiz? Wer scheidet aus und warum?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Indiz",
@@ -501,30 +511,37 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 17,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 17
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Wer wohnt in der Höhle? Begründe mit zwei Indizien.",
      "loesung": "Der Bisam, weil man beim Schwimmen den ganzen Rücken sah (1) und der Schwanz seitlich zusammengedrückt war (2). Auch der Eingang unter Wasser passt (3).",
      "niveau": 1,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wer war außerdem am Ufer? Woran erkennst du das?",
      "loesung": "Der Fischotter: Er frisst große Fische an Land, und die Spur zeigt einen spitz zulaufenden Schwanz.",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum beweisen die Schneckenschalen allein nichts?",
      "loesung": "Sie können von der Wasserspitzmaus stammen oder vom Bisam, der im Winter auch Schnecken frisst.",
      "niveau": 2,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

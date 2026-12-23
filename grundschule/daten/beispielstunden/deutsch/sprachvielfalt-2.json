@@ -468,11 +468,18 @@
    },
    "bs": [
     {
-     "typ": "regionalwort",
-     "anw": "Wie heißt das? Helles Gebäck, gefülltes Gebäck, Gemüse, Brotende."
+     "anw": "Wie heißt das? Helles Gebäck, gefülltes Gebäck, Gemüse, Brotende.",
+     "sym": [
+      "schreiben",
+      "sprechen"
+     ],
+     "br": true,
+     "pf": true,
+     "mo": true,
+     "ka": true,
+     "typ": "regionalwort"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wer? (kein Name)",
@@ -490,7 +497,12 @@
      "zl": 3,
      "sp": 2,
      "kopf": true,
-     "zh": 11
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

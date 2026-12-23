@@ -407,14 +407,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So wird getestet",
      "text": "Halm an die Tischkante halten, Faden hängt frei.\nDasselbe Kind pustet aus einer Handspanne Abstand.\nMit 2 Klammern beginnen, immer 2 dazu.\nÄndert nur **eine** Sache!",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Test",
@@ -440,15 +439,15 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 16,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "lueckentext",
      "anw": "Der Weg der Energie: Setze die Wörter ein.",
      "text": "Die bewegte [Luft] dreht die [Flügel]. Die Flügel drehen die [Achse]. Die Achse wickelt den [Faden] auf und hebt die [Klammern]. Eine große Windkraftanlage erzeugt stattdessen [Strom].",
      "speicher": true,
@@ -461,15 +460,20 @@
       4,
       2
      ],
-     "extra": false
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Erfinder: Was habt ihr geändert, und warum könnte das helfen?",
      "loesung": "Zum Beispiel: Wir haben ein größeres Windrad gebaut, weil es mehr Wind auffängt. Ob es mehr schafft, zeigt der Test.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

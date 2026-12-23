@@ -422,86 +422,86 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Lesepate:** Bild zeigen. Aufschauen. Warten.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vorher (Titelbild): Was glaubst du, …?",
      "loesung": "Was glaubst du, wem der Stiefel gehört?",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mittendrin, Seite …: Wie fühlt sich …? Was würdest du …?",
      "loesung": "Wie fühlt sich Timo jetzt?",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nachher: Wie könnte …?",
      "loesung": "Wie könnte es mit dem Fuchs weitergehen?",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Antwortet das Kind, sage ich: …",
      "loesung": "Ja, ein Fuchs. Warum ist er wohl so leise?",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "text",
      "text": "**Lesepate:** Bild zeigen. Aufschauen. Warten.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vorher (Titelbild): Was glaubst du, …?",
      "loesung": "Was glaubst du, wem der Stiefel gehört?",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mittendrin, Seite …: Wie fühlt sich …? Was würdest du …?",
      "loesung": "Wie fühlt sich Timo jetzt?",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nachher: Wie könnte …?",
      "loesung": "Wie könnte es mit dem Fuchs weitergehen?",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Antwortet das Kind, sage ich: …",
      "loesung": "Ja, ein Fuchs. Warum ist er wohl so leise?",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

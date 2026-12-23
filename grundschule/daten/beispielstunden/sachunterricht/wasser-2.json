@@ -390,13 +390,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So messen wir fair",
      "text": "Kreidekreis malen · 1 Becher bis zum Strich · aus Kniehöhe langsam in den Kreis gießen · Uhr starten · höchstens 2 Minuten warten",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stelle",
@@ -437,32 +437,44 @@
      "zl": 5,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 13
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "text",
-     "text": "**grün:** weg in weniger als 1 Minute · **gelb:** weg in 1 bis 2 Minuten · **rot:** nach 2 Minuten noch da oder weggeflossen"
+     "text": "**grün:** weg in weniger als 1 Minute · **gelb:** weg in 1 bis 2 Minuten · **rot:** nach 2 Minuten noch da oder weggeflossen",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Am schnellsten verschwand das Wasser hier. Am längsten blieb es hier.",
      "loesung": "Beispiel: im Sand am schnellsten, auf dem Asphalt am längsten.",
      "niveau": 1,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Gieße auf dem Rasen oder im Sand ein zweites Mal an dieselbe Stelle. Vergleiche die Zeiten. Erkläre.",
      "loesung": "Beispiel: Beim zweiten Mal dauerte es länger, weil der Boden schon nass war.",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Vorschlag: Hier könnte der Hof mehr Wasser schlucken. Weil …",
      "loesung": "Beispiel: Ein Beet am Zaun statt Asphalt, weil dort niemand Ball spielt.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

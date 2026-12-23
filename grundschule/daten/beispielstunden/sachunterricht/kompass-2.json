@@ -366,11 +366,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schaue nie in die Sonne. Trage nach jeder Messung ein."
+     "text": "Schaue nie in die Sonne. Trage nach jeder Messung ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Uhrzeit",
@@ -406,23 +408,30 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 9
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Am kürzesten war der Schatten um … Uhr. Er zeigte nach …",
      "loesung": "Beispiel Sommerzeit: um 13 Uhr. Er zeigte nach Norden.",
      "niveau": 1,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne eure Schattenuhr von oben und schreibe N, O, S und W dazu.",
      "loesung": "Stab in der Mitte, oben N, rechts O, unten S, links W.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -435,20 +444,24 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Hilft die Schattenuhr auch bei Wolken? Begründe.",
      "loesung": "Nein, ohne Sonne gibt es keinen Schatten.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo liegt der Schatten eine Stunde nach der letzten Messung? Begründe.",
      "loesung": "Weiter im Osten und länger: Die Sonne wandert nach Westen und sinkt.",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

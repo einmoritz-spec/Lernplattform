@@ -446,39 +446,39 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es",
+     "text": "Schneidet die Karten aus. Legt Gründe links und Einwände rechts. Eigene Ideen kommen auf die leeren Karten.",
      "stil": "info",
      "align": "links",
-     "text": "Schneidet die Karten aus. Legt Gründe links und Einwände rechts. Eigene Ideen kommen auf die leeren Karten."
+     "typ": "kasten"
     },
     {
-     "typ": "ueberschrift",
      "text": "Gründe für die Lesenacht",
      "stufe": "3",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "wortkarten",
+     "woerter": "Wir lesen länger und üben dabei.\nJedes Kind stellt ein Lieblingsbuch vor.\nWir lernen uns als Klasse besser kennen.\nVorlesen am Abend macht Lust auf Bücher.\nWir dürfen dann lange aufbleiben.\nDie anderen Klassen werden neidisch.\nUnser Grund: ______\nUnser Grund: ______",
      "art": "karte",
      "proZeile": 2,
      "artikel": false,
      "groesse": 1.2,
-     "woerter": "Wir lesen länger und üben dabei.\nJedes Kind stellt ein Lieblingsbuch vor.\nWir lernen uns als Klasse besser kennen.\nVorlesen am Abend macht Lust auf Bücher.\nWir dürfen dann lange aufbleiben.\nDie anderen Klassen werden neidisch.\nUnser Grund: ______\nUnser Grund: ______"
+     "typ": "wortkarten"
     },
     {
-     "typ": "ueberschrift",
      "text": "Einwände",
      "stufe": "3",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "wortkarten",
+     "woerter": "Wer passt in der Nacht auf?\nDas wird bestimmt zu laut.\nAm nächsten Tag sind alle müde.\nWer räumt danach auf?",
      "art": "karte",
      "proZeile": 2,
      "artikel": false,
      "groesse": 1.2,
-     "woerter": "Wer passt in der Nacht auf?\nDas wird bestimmt zu laut.\nAm nächsten Tag sind alle müde.\nWer räumt danach auf?"
+     "typ": "wortkarten"
     }
    ]
   },
@@ -492,60 +492,67 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Ort und Datum (rechts):",
-     "z": 1,
      "loesung": "Gera, den 14. März",
-     "niveau": 0
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Anrede: Sehr geehrte Frau … / Sehr geehrter Herr …",
-     "z": 1,
      "loesung": "Sehr geehrte Frau Berger,",
-     "niveau": 0
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "wir bitten Sie um …",
+     "niveau": 0,
      "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "wir bitten Sie um …",
      "loesung": "wir bitten Sie um eine Lesenacht in unserer Schule.",
-     "niveau": 0
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das ist uns wichtig, weil …",
-     "z": 2,
      "loesung": "Das ist uns wichtig, weil wir dabei länger lesen und üben.",
-     "niveau": 0
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Außerdem …, weil …",
-     "z": 2,
      "loesung": "Außerdem macht es Freude, weil jedes Kind sein Lieblingsbuch vorstellt.",
-     "niveau": 0
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Vielleicht denken Sie: … Aber …",
+     "niveau": 0,
      "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Vielleicht denken Sie: … Aber …",
      "loesung": "Vielleicht denken Sie: Wer passt auf? Aber wir fragen Eltern, ob sie helfen.",
-     "niveau": 0
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bitte antworten Sie uns … Gruß und Name:",
-     "z": 3,
      "loesung": "Bitte antworten Sie uns bis Freitag.\nMit freundlichen Grüßen\nAlex",
-     "niveau": 0
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Prüfe vor der Konferenz",
+     "text": "☐ Ort, Datum, Anrede und Gruß stehen da.\n☐ Sie, Ihnen und Ihr sind großgeschrieben.\n☐ Zwei Gründe mit „weil“ und eine Antwort auf einen Einwand.",
      "stil": "strich",
      "align": "links",
-     "text": "☐ Ort, Datum, Anrede und Gruß stehen da.\n☐ Sie, Ihnen und Ihr sind großgeschrieben.\n☐ Zwei Gründe mit „weil“ und eine Antwort auf einen Einwand."
+     "typ": "kasten"
     }
    ]
   },
@@ -559,25 +566,26 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Das gehört in deinen Brief",
+     "text": "Ort und Datum · Anrede · deine Bitte · zwei Gründe · ein Einwand und deine Antwort · ein Angebot, falls die Antwort Nein ist („Wäre es möglich, …?“) · Schlusssatz · Gruß · Name",
      "stil": "tipp",
      "align": "links",
-     "text": "Ort und Datum · Anrede · deine Bitte · zwei Gründe · ein Einwand und deine Antwort · ein Angebot, falls die Antwort Nein ist („Wäre es möglich, …?“) · Schlusssatz · Gruß · Name"
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deinen Brief. Überlege: Welcher Grund überzeugt am meisten? Er kommt zuerst.",
-     "z": 15,
+     "loesung": "Gera, den 14. März\nSehr geehrte Frau Berger,\nwir bitten Sie um eine Lesenacht, weil wir dabei lange am Stück lesen können. Außerdem lernen wir uns besser kennen. Vielleicht befürchten Sie, dass es zu laut wird. Dafür haben wir Regeln für eine Ruhezeit. Wäre es sonst möglich, dass wir nur bis 20 Uhr lesen? Bitte antworten Sie uns.\nMit freundlichen Grüßen\nKim",
      "niveau": 0,
-     "loesung": "Gera, den 14. März\nSehr geehrte Frau Berger,\nwir bitten Sie um eine Lesenacht, weil wir dabei lange am Stück lesen können. Außerdem lernen wir uns besser kennen. Vielleicht befürchten Sie, dass es zu laut wird. Dafür haben wir Regeln für eine Ruhezeit. Wäre es sonst möglich, dass wir nur bis 20 Uhr lesen? Bitte antworten Sie uns.\nMit freundlichen Grüßen\nKim"
+     "z": 15,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Prüfe vor der Konferenz",
+     "text": "☐ Ort, Datum, Anrede und Gruß stehen da.\n☐ Sie, Ihnen und Ihr sind großgeschrieben.\n☐ Zwei Gründe mit „weil“ und eine Antwort auf einen Einwand.",
      "stil": "strich",
      "align": "links",
-     "text": "☐ Ort, Datum, Anrede und Gruß stehen da.\n☐ Sie, Ihnen und Ihr sind großgeschrieben.\n☐ Zwei Gründe mit „weil“ und eine Antwort auf einen Einwand."
+     "typ": "kasten"
     }
    ]
   }

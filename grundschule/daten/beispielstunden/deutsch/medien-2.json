@@ -484,7 +484,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Szene Nummer",
@@ -504,10 +503,14 @@
      "zl": 2,
      "sp": 5,
      "kopf": true,
-     "zh": 10
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Das passiert",
@@ -544,13 +547,20 @@
      "sp": 4,
      "kopf": true,
      "zh": 28,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nach dem Hörtest: Diese Stelle ändern wir so:",
      "loesung": "Zum Beispiel: Vor dem Donner machen wir eine Pause.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

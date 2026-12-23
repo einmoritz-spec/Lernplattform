@@ -456,11 +456,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Sucht je einen Satz** für jede Zeile und nennt euren Grund."
+     "text": "**Sucht je einen Satz** für jede Zeile und nennt euren Grund.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Das ist …",
@@ -486,16 +488,22 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 13,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 13
-    },
-    {
-     "typ": "text",
-     "text": "**Sage und Fabel:** Trage ein."
-    },
-    {
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Sage und Fabel:** Trage ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "Frage",
@@ -521,17 +529,21 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 13,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 13
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde eine eigene Sage zu einem Stein oder Baum bei euch. Unterstreiche den wahren Kern.",
      "loesung": "Beispiel: An unserer Schule steht eine alte Linde. Man erzählt, ein Riese habe sie als Spazierstock vergessen. Wahrer Kern: die Linde.",
      "niveau": 2,
      "z": 7,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

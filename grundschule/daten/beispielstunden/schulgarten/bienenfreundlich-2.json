@@ -434,103 +434,103 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/landwirtschaft/honigbiene.webp",
+     "ratio": 0.72,
      "breite": 17,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Karte A: Honigbiene (★★)",
      "text": "– Ich habe einen braungrauen Pelz. Mein Hinterleib ist hell und dunkel geringelt.\n– Ich bin eine Biene. Ich lebe in einem großen Staat, der mehrere Jahre besteht.\n– Ich bin ein Nutztier. Aus Nektar machen wir Honig als Wintervorrat.\n– Wir reichen den Nektar von Rüssel zu Rüssel weiter.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/erdhummel.webp",
+     "ratio": 0.72,
      "breite": 17,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Karte A: Erdhummel (★★)",
      "text": "– Ich bin auch eine Biene, und zwar eine Wildbiene.\n– Unsere Königin gründet einen Staat. Er besteht nur ein Jahr.\n– Ich besuche ganz verschiedene Blüten.\n– Ich bringe Blüten zum Zittern. So fällt der Pollen heraus, zum Beispiel bei Tomaten.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/graue-sandbiene.webp",
+     "ratio": 0.72,
      "breite": 17,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Karte B: Graue Sandbiene (★)",
      "text": "– Ich bin eine Wildbiene.\n– Ich grabe mein Nest in den Boden.\n– Ich wohne allein. Oft liegen viele Nester nah beieinander.\n– Sandbienen tragen den Pollen in Haarbürsten an den Hinterbeinen.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/gehoernte-mauerbiene.webp",
+     "ratio": 0.72,
      "breite": 17,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Karte C: Gehörnte Mauerbiene (★)",
      "text": "– Ich bin eine Wildbiene.\n– Ich niste in Löchern: in Mauerritzen oder hohlen Stängeln.\n– Meine Kinderzimmer baue ich mit Mörtel, zum Beispiel aus Lehm.\n– In jedes Zimmer lege ich Pollen und ein Ei. Dann mache ich es zu.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/wespe.webp",
+     "ratio": 0.72,
      "breite": 17,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Karte D: Wespe (★★)",
      "text": "– Ich bin keine Biene. Ich bin gelb und schwarz und habe vier Flügel.\n– Ich lebe in einem Staat.\n– Ich jage auch Insekten. Bienen fressen nur Pollen und Nektar.\n– Mein Stachel hat keinen Widerhaken. Ich kann öfter stechen.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/schwebfliege.webp",
+     "ratio": 0.72,
      "breite": 17,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Karte D: Schwebfliege (★★)",
      "text": "– Ich bin keine Biene und keine Wespe. Ich bin eine Fliege.\n– Ich habe nur zwei Flügel.\n– Ich kann in der Luft auf der Stelle stehen.\n– Manche von uns sehen aus wie Wespen, Bienen oder Hummeln.\n– Ich fresse Pollen und Nektar und bestäube dabei Blüten.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -544,68 +544,70 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Welche sind Bienen?** Trage am Ende Namen und ja oder nein ein."
+     "text": "**Welche sind Bienen?** Trage am Ende Namen und ja oder nein ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/wespe.webp",
+     "ratio": 0.72,
      "breite": 28,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": "Bild 1"
+     "unter": "Bild 1",
+     "typ": "bild"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/erdhummel.webp",
+     "ratio": 0.72,
      "breite": 28,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": "Bild 2"
+     "unter": "Bild 2",
+     "typ": "bild"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/schwebfliege.webp",
+     "ratio": 0.72,
      "breite": 28,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": "Bild 3"
+     "unter": "Bild 3",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/graue-sandbiene.webp",
+     "ratio": 0.72,
      "breite": 28,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": "Bild 4"
+     "unter": "Bild 4",
+     "typ": "bild"
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/landwirtschaft/honigbiene.webp",
+     "ratio": 0.72,
      "breite": 28,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": "Bild 5"
+     "unter": "Bild 5",
+     "typ": "bild"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/gehoernte-mauerbiene.webp",
+     "ratio": 0.72,
      "breite": 28,
      "align": "mitte",
-     "ratio": 0.72,
      "rahmen": false,
-     "unter": "Bild 6"
+     "unter": "Bild 6",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Bild",
@@ -647,8 +649,11 @@
      "sp": 3,
      "kopf": true,
      "zh": 9,
+     "align": "links",
      "breiten": "inhalt",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -662,35 +667,35 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So schreibst du ein Rätsel",
      "text": "– Schreibe drei Hinweise. Der schwerste kommt zuerst.\n– Verrate den Namen nicht. Schreibe die Lösung auf die Rückseite.\n– Die Farbe allein reicht nicht: Manche Tiere sehen sich ähnlich.\nSatzanfänge: Ich habe … · Ich wohne … · Ich lebe … · Ich kann … · Ich fresse …",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Rätsel 1: Wer bin ich?",
      "loesung": "Beispiel: Ich grabe mein Nest in den Boden. Ich habe Haarbürsten an den Hinterbeinen. Ich bin grau behaart. (Sandbiene)",
      "niveau": 0,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Rätsel 2 (Karte A und D): Wer bin ich?",
      "loesung": "Beispiel: Ich kann auf der Stelle fliegen. Ich habe nur zwei Flügel. Ich sehe aus wie eine Wespe. (Schwebfliege)",
      "niveau": 0,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Profi-Frage: Ein Tier ist gelb und schwarz. Woran prüfst du, ob es eine Schwebfliege oder eine Wespe ist?",
      "loesung": "Ich achte auf die Flügel: Die Schwebfliege hat zwei, die Wespe vier. Die Schwebfliege kann außerdem auf der Stelle schweben.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

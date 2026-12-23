@@ -16,11 +16,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Gruppe: ………   Unser Schutz: ……………………………   (N = Niedrigwasser, S = Sturmflut)"
+     "text": "Gruppe: ………   Unser Schutz: ……………………………   (N = Niedrigwasser, S = Sturmflut)",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Vor dem Test von der Seite:",
@@ -30,11 +32,15 @@
      "zl": 1,
      "sp": 2,
      "kopf": false,
-     "senk": "oben",
-     "zh": 58
+     "zh": 58,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Messen und beobachten",
@@ -65,29 +71,37 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 8
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Vor dem 2. Test ändern wir genau eine Sache, nämlich …",
      "loesung": "Beispiel: Wir machen die Seite zum Meer flacher.",
+     "niveau": 1,
      "z": 1,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Bauweise: Eine Stärke ist … Eine Schwäche ist …",
      "loesung": "Beispiel flacher Deich: Stärke ist, dass die Wellen auslaufen können. Schwäche ist, dass er viel Platz braucht. Es zählt, was die Gruppe beobachtet hat.",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist eine Sturmflut bei Vollmond oder Neumond besonders gefährlich?",
      "loesung": "Sonne, Erde und Mond stehen dann in einer Linie. Das Hochwasser steigt besonders hoch, und der Sturm drückt noch mehr Wasser an die Küste.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

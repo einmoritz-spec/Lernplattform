@@ -400,18 +400,21 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Mika bekommt jede Woche **5 €** (★ **5,50 €**). Verteile zuerst, decke dann die Karte auf. Trage am Ende der Woche ein, was in jeder Dose liegt."
+     "text": "Mika bekommt jede Woche **5 €** (★ **5,50 €**). Verteile zuerst, decke dann die Karte auf. Trage am Ende der Woche ein, was in jeder Dose liegt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Sparziel, sein Preis und unsere Schätzung (nach wie vielen Wochen reicht es?):",
      "loesung": "Beispiel: Experimentierkasten, 16 €, nach 4 Wochen.",
+     "niveau": 0,
      "z": 1,
-     "niveau": 0
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Woche",
@@ -452,12 +455,15 @@
      "zl": 5,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 13,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 13
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "zahlenstrahl",
      "anw": "Sparleiste: Schreibe nach jeder Woche die Wochenzahl an den Stand von „Später“.",
      "von": 0,
      "bis": 26,
@@ -465,22 +471,31 @@
      "beschr": 2,
      "anzahl": 0,
      "modus": "eintrag",
+     "typ": "zahlenstrahl",
      "eigenAn": true,
-     "eigStrahl": ""
+     "eigStrahl": "",
+     "marken": [
+      3,
+      11,
+      21,
+      25
+     ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Bedürfnis und ein Wunsch aus unserem Spiel, jeweils mit Grund:",
      "loesung": "Beispiel: Der Stift war ein Bedürfnis, weil ich ihn für die Schule brauche. Das Eis war ein Wunsch, weil ich auch ohne Eis mitgehen kann.",
+     "niveau": 0,
      "z": 3,
-     "niveau": 0
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nächstes Mal machen wir … anders, weil …",
      "loesung": "Beispiel: Nächstes Mal legen wir in jeder Woche zuerst 3 € auf Später, weil der Kasten sonst nicht reicht.",
+     "niveau": 0,
      "z": 2,
-     "niveau": 0
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -494,46 +509,53 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Karte 1: Eisdiele",
      "text": "Deine Freunde gehen Eis essen. Eine Kugel kostet **2 €** (★ 1,80 €). Kaufst du eine oder gehst du ohne Eis mit?",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Karte 2: Stift weg",
      "text": "Dein Stift für die Schule ist weg. Ein neuer kostet **2 €** (★ 1,70 €). Du musst ihn kaufen.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Karte 3: Oma",
      "text": "Oma schenkt dir **3 €**. In welche Dosen legst du sie?",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Karte 4: Geburtstag",
      "text": "Deine Freundin hat Geburtstag. Ein gekauftes Geschenk kostet **4 €** (★ 3,50 €). Selbst gemacht kostet es nichts. Was tust du?",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Unsere Sparziele (eins wählen)",
      "text": "A Federballspiel: **9 €**\nB Lenkdrachen: **12 €**\nC Experimentierkasten: **16 €** (★ 18,90 €)",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "★ Ratenkarte",
      "text": "Fahrrad-Tacho: heute mitnehmen und später in **4 Raten zu je 3 €** bezahlen. Wie viel kostet er? Darf Mika das allein abschließen?",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "★ Hinweis zum Nachlesen (erst nach deiner Antwort)",
      "text": "Mit Taschengeld darf ein Kind kaufen, was es sofort ganz bezahlt. Für Ratenkäufe braucht es die Zustimmung der Eltern.",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

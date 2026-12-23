@@ -375,19 +375,20 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Sendeplan (1 Minute)",
      "text": "1. „Hier ist …, ich spreche mit …“\n2. Eine Frage zur Arbeit\n3. Die Panne und die Lösung zeigen\n4. Eine Frage zum Ergebnis\n5. „Danke für das Gespräch!“",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Fragekarten",
      "text": "★ Wie hast du angefangen? Antwort: „Zuerst habe ich …“\n★ Was war schwierig? Antwort: „Schwierig war …“\n★ Was ist gut gelungen? Antwort: „Gut gelungen ist …, weil …“\n★★★ Für Chefreporter: Hake nach („Wie genau?“) und fasse zusammen: „Du hast also … Erfüllt ist: …“",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Meine Frage",
@@ -413,15 +414,21 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 17,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 17
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Vorsatz für das nächste Werkstück, mit Grund:",
      "loesung": "Beispiel: Beim nächsten Mal lege ich zuerst alles bereit, weil ich lange den Leim gesucht habe.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -376,87 +376,91 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Karte 1: Wie wachsen sie? ★",
      "text": "Bohnen, Erbsen und Linsen gehören zu den **Hülsenfrüchten**. Die Erbse wächst an einer Kletterpflanze. Ihre Samen sitzen in einer Hülse. Bei der Erbse isst man die Hülse nicht mit, außer bei Zuckererbsen. Im Schulgarten wachsen gut: Buschbohnen, dicke Bohnen, Erbsen und Stangenbohnen.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Karte 2: Was steckt drin? ★★",
      "text": "Hülsenfrüchte liefern viel **Eiweiß** und machen satt. Sie sind gut für die Gesundheit. In vielen Ländern isst man sie jeden Tag. Fachleute für Ernährung raten: mindestens einmal in der Woche, gern öfter.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Karte 3: Wie bereitet man sie zu? ★",
      "text": "Getrocknete Hülsenfrüchte muss man immer **kochen**. Viele muss man vorher **einweichen**. Aus der Dose oder dem Glas kann man sie gleich essen. Rohe Bohnen enthalten einen Giftstoff. Beim Kochen wird er zerstört.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Karte 4: Warum gut fürs Klima? ★★",
      "text": "Hülsenfrüchte schaden dem **Klima** meist viel weniger als Fleisch, Milch oder Eier. Besonders viel hilft es, wenn man sie statt Fleisch isst. Trotzdem essen die meisten Menschen in Deutschland zu wenig davon.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Klappe 1: So wachsen sie. Schreibe zwei Sätze.",
      "loesung": "Erbsen wachsen an einer Kletterpflanze. Ihre Samen sitzen in einer Hülse.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "aufgabe",
      "anw": "Klappe 2: Das steckt drin. Schreibe, warum sie gesund sind.",
      "loesung": "Sie liefern viel Eiweiß, machen satt und sind gut für die Gesundheit.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "aufgabe",
      "anw": "Klappe 3: So bereite ich sie zu. Denke an Tüte und Glas.",
      "loesung": "Getrocknete muss ich kochen, viele vorher einweichen. Aus dem Glas kann ich sie gleich essen.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "aufgabe",
      "anw": "Klappe 4: Gut fürs Klima, weil …",
      "loesung": "Sie schaden dem Klima meist viel weniger als Fleisch, besonders wenn sie Fleisch ersetzen.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "wortkarten",
      "woerter": "Linse, Erbse, Kidneybohne, Kichererbse, dicke Bohne",
      "art": "karte",
      "proZeile": 3,
      "artikel": false,
-     "groesse": 1.3
+     "groesse": 1.3,
+     "typ": "wortkarten"
     }
    ]
   }

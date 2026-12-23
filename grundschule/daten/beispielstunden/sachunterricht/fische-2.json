@@ -419,53 +419,62 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schau genau hin. Kreise ein, was dir auffällt."
+     "text": "Schau genau hin. Kreise ein, was dir auffällt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/tpw/fische/scholle.webp",
      "ratio": 0.42,
      "breite": 55,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Fisch A"
+     "unter": "Fisch A",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fisch A lebt … Sein Futter …",
      "loesung": "Beispiel: am Meeresboden, er liegt flach. (Scholle)",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/tpw/fische/barbe.webp",
      "ratio": 0.42,
      "breite": 55,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Fisch B"
+     "unter": "Fisch B",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fisch B lebt … Sein Futter …",
      "loesung": "Beispiel: Er sucht sein Futter am Boden. (Barbe)",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/tpw/fische/hecht.webp",
      "ratio": 0.42,
      "breite": 55,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Fisch C"
+     "unter": "Fisch C",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fisch C lebt … Sein Futter …",
      "loesung": "Beispiel: Er lauert und schnappt zu. (Hecht)",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -479,51 +488,63 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Name unseres Fisches:",
      "loesung": "frei",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "So ist sein Körper geformt, weil …",
      "loesung": "Beispiel: lang und schlank, weil er in der Strömung eines Flusses schwimmt.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sein Maul zeigt nach …, weil …",
      "loesung": "Beispiel: unten, weil er am Boden sucht.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das hat er noch (Barteln, Flossen, Augen), weil …",
      "loesung": "Beispiel: Barteln unten am Maul, weil er dicht über dem Boden sucht.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Lauerjäger wartet. Ein Dauerschwimmer schwimmt immer. Was braucht unser Fisch? Erkläre.",
      "loesung": "Beispiel: Er wartet nicht und schwimmt nicht ohne Pause. Er sucht am Boden und braucht dafür das Maul unten.",
      "niveau": 3,
-     "z": 5
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "**Bauteile:** Schneidet aus, was euer Fisch braucht. Ihr dürft auch selbst zeichnen."
+     "text": "**Bauteile:** Schneidet aus, was euer Fisch braucht. Ihr dürft auch selbst zeichnen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22760%22%20height%3D%22940%22%20viewBox%3D%220%200%20760%20940%22%20font-family%3D%22sans-serif%22%20font-size%3D%2220%22%20fill%3D%22white%22%20stroke%3D%22black%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2210%22%20y%3D%2228%22%20fill%3D%22black%22%20stroke%3D%22none%22%3ER%C3%BCmpfe%3C/text%3E%3Cpath%20d%3D%22M20%20140%20Q140%2040%20300%20130%20L360%2085%20L352%20140%20L360%20195%20L300%20150%20Q140%20240%2020%20140%20Z%22/%3E%3Ctext%20x%3D%22110%22%20y%3D%22250%22%20fill%3D%22black%22%20stroke%3D%22none%22%3Elang%20und%20spitz%20zulaufend%3C/text%3E%3Cpath%20d%3D%22M430%20140%20Q540%20-10%20660%20120%20L740%2075%20L728%20140%20L740%20205%20L660%20160%20Q540%20290%20430%20140%20Z%22/%3E%3Ctext%20x%3D%22510%22%20y%3D%22260%22%20fill%3D%22black%22%20stroke%3D%22none%22%3Ehoch%3C/text%3E%3Cpath%20d%3D%22M20%20340%20Q20%20290%20110%20290%20L260%20315%20L350%20290%20L340%20340%20L350%20390%20L260%20365%20L110%20390%20Q20%20390%2020%20340%20Z%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%22425%22%20fill%3D%22black%22%20stroke%3D%22none%22%3Evorn%20dick%2C%20wie%20eine%20Walze%3C/text%3E%3Cellipse%20cx%3D%22560%22%20cy%3D%22345%22%20rx%3D%22130%22%20ry%3D%2275%22/%3E%3Cpath%20d%3D%22M688%20345%20L745%20305%20L738%20345%20L745%20385%20Z%22/%3E%3Ctext%20x%3D%22540%22%20y%3D%22450%22%20fill%3D%22black%22%20stroke%3D%22none%22%3Eganz%20flach%3C/text%3E%3Ctext%20x%3D%2210%22%20y%3D%22500%22%20fill%3D%22black%22%20stroke%3D%22none%22%3EM%C3%A4uler%3C/text%3E%3Cg%20transform%3D%22translate%2830%20520%29%22%3E%3Cpath%20d%3D%22M0%2060%20L70%2045%20L50%200%20L40%2030%20Z%22/%3E%3C/g%3E%3Ctext%20x%3D%2230%22%20y%3D%22615%22%20fill%3D%22black%22%20stroke%3D%22none%22%3Enach%20oben%3C/text%3E%3Cg%20transform%3D%22translate%28220%20520%29%22%3E%3Cpath%20d%3D%22M0%2030%20L80%200%20L62%2030%20L80%2060%20Z%22/%3E%3C/g%3E%3Ctext%20x%3D%22220%22%20y%3D%22615%22%20fill%3D%22black%22%20stroke%3D%22none%22%3Enach%20vorn%3C/text%3E%3Cg%20transform%3D%22translate%28410%20520%29%22%3E%3Cpath%20d%3D%22M0%200%20L70%2015%20L50%2060%20L40%2030%20Z%22/%3E%3C/g%3E%3Ctext%20x%3D%22410%22%20y%3D%22615%22%20fill%3D%22black%22%20stroke%3D%22none%22%3Enach%20unten%3C/text%3E%3Cg%20transform%3D%22translate%28600%20520%29%22%3E%3Cpath%20d%3D%22M0%2030%20L120%200%20L80%2030%20L120%2060%20Z%22/%3E%3C/g%3E%3Ctext%20x%3D%22600%22%20y%3D%22615%22%20fill%3D%22black%22%20stroke%3D%22none%22%3Ebreit%20und%20gro%C3%9F%3C/text%3E%3Ctext%20x%3D%2210%22%20y%3D%22665%22%20fill%3D%22black%22%20stroke%3D%22none%22%3EBarteln%3C/text%3E%3Cpath%20d%3D%22M30%20685%20q25%2030%205%2075%20q-4%208%20-10%200%20q18%20-40%20-8%20-68%20Z%22/%3E%3Cpath%20d%3D%22M120%20685%20q25%2030%205%2075%20q-4%208%20-10%200%20q18%20-40%20-8%20-68%20Z%22/%3E%3Cpath%20d%3D%22M210%20685%20q25%2030%205%2075%20q-4%208%20-10%200%20q18%20-40%20-8%20-68%20Z%22/%3E%3Ctext%20x%3D%22330%22%20y%3D%22665%22%20fill%3D%22black%22%20stroke%3D%22none%22%3EAugen%3C/text%3E%3Ccircle%20cx%3D%22350%22%20cy%3D%22715%22%20r%3D%2220%22/%3E%3Ccircle%20cx%3D%22354%22%20cy%3D%22715%22%20r%3D%227%22%20fill%3D%22black%22/%3E%3Ccircle%20cx%3D%22400%22%20cy%3D%22715%22%20r%3D%2220%22/%3E%3Ccircle%20cx%3D%22404%22%20cy%3D%22715%22%20r%3D%227%22%20fill%3D%22black%22/%3E%3Ccircle%20cx%3D%22470%22%20cy%3D%22715%22%20r%3D%2220%22/%3E%3Ccircle%20cx%3D%22474%22%20cy%3D%22715%22%20r%3D%227%22%20fill%3D%22black%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22715%22%20r%3D%2220%22/%3E%3Ccircle%20cx%3D%22524%22%20cy%3D%22715%22%20r%3D%227%22%20fill%3D%22black%22/%3E%3Ctext%20x%3D%2210%22%20y%3D%22810%22%20fill%3D%22black%22%20stroke%3D%22none%22%3EFlossen%3C/text%3E%3Cpath%20d%3D%22M30%20900%20Q60%20820%20140%20830%20L120%20900%20Z%22/%3E%3Cpath%20d%3D%22M170%20900%20Q200%20820%20280%20830%20L260%20900%20Z%22/%3E%3Cpath%20d%3D%22M310%20900%20Q340%20820%20420%20830%20L400%20900%20Z%22/%3E%3Cpath%20d%3D%22M470%20860%20L570%20825%20L540%20865%20L570%20905%20Z%22/%3E%3Cpath%20d%3D%22M610%20860%20L710%20825%20L680%20865%20L710%20905%20Z%22/%3E%3C/svg%3E",
      "ratio": 1.237,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     }
    ]
   }

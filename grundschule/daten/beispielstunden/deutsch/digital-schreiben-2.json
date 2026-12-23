@@ -421,21 +421,20 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es am Gerät",
+     "text": "1 Speichern unter „Aushang Gruppe … Fassung …“.\n2 Wort oder Zeile markieren, dann Größe oder **F** (fett) wählen.\n3 Neuer Absatz: vor den Satz klicken und Enter drücken.\n4 Falsch? Drücke „Rückgängig“.\n5 Speichern, drucken, testen.",
      "stil": "tipp",
      "align": "links",
-     "text": "1 Speichern unter „Aushang Gruppe … Fassung …“.\n2 Wort oder Zeile markieren, dann Größe oder **F** (fett) wählen.\n3 Neuer Absatz: vor den Satz klicken und Enter drücken.\n4 Falsch? Drücke „Rückgängig“.\n5 Speichern, drucken, testen."
+     "typ": "kasten"
     },
     {
-     "typ": "text",
      "text": "Testkind: Stelle dich an die Linie. Schau **fünf Sekunden**. Sage: Was? Wann? Wo?",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Fassung",
@@ -481,23 +480,24 @@
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "senk": "mitte"
     },
     {
-     "typ": "aufgabe",
      "anw": "Am meisten half …, weil das Testkind dann …",
      "loesung": "Zum Beispiel: Am meisten half das große Datum, weil das Testkind dann wusste, wann der Tausch ist.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine Regel, die für jeden Aushang gilt.",
      "loesung": "Zum Beispiel: Das Wichtigste steht groß in einer eigenen Zeile.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

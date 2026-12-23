@@ -324,55 +324,55 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%2032%22%20width=%22360%22%20height=%2232%22%20font-family=%22Arial,sans-serif%22%3E%3Crect%20x=%222%22%20y=%222%22%20width=%2228%22%20height=%2228%22%20rx=%224%22%20fill=%22%231d8a4a%22/%3E%3Cpath%20d=%22M7%2016h13M16%209l8%207-8%207%22%20stroke=%22%23fff%22%20stroke-width=%223%22%20fill=%22none%22/%3E%3Ctext%20x=%2234%22%20y=%2220%22%20font-size=%2211%22%20fill=%22%231e2633%22%3EFluchtweg%3C/text%3E%3Crect%20x=%2288%22%20y=%222%22%20width=%2228%22%20height=%2228%22%20rx=%224%22%20fill=%22%231d8a4a%22/%3E%3Cpath%20d=%22M102%208v16M94%2016h16%22%20stroke=%22%23fff%22%20stroke-width=%225%22/%3E%3Ctext%20x=%22120%22%20y=%2220%22%20font-size=%2211%22%20fill=%22%231e2633%22%3EVerbandkasten%3C/text%3E%3Crect%20x=%22200%22%20y=%222%22%20width=%2228%22%20height=%2228%22%20rx=%224%22%20fill=%22%23c4352a%22/%3E%3Crect%20x=%22209%22%20y=%2212%22%20width=%2210%22%20height=%2214%22%20rx=%223%22%20fill=%22%23fff%22/%3E%3Cpath%20d=%22M214%2012v-4h7%22%20stroke=%22%23fff%22%20stroke-width=%222.4%22%20fill=%22none%22/%3E%3Ctext%20x=%22232%22%20y=%2220%22%20font-size=%2211%22%20fill=%22%231e2633%22%3EL%C3%B6scher%3C/text%3E%3Crect%20x=%22276%22%20y=%222%22%20width=%2228%22%20height=%2228%22%20rx=%224%22%20fill=%22%231d8a4a%22/%3E%3Cpath%20d=%22M283%2010q0%2014%2014%2013l1-4-5-2-2%202q-3-1-5-5l2-2-2-4z%22%20fill=%22%23fff%22/%3E%3Ctext%20x=%22308%22%20y=%2220%22%20font-size=%2211%22%20fill=%22%231e2633%22%3ETelefon%3C/text%3E%3C/svg%3E",
      "ratio": 0.0889,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%20170%22%20width=%22360%22%20height=%22170%22%20font-family=%22Arial,sans-serif%22%3E%3Crect%20x=%222%22%20y=%222%22%20width=%22356%22%20height=%22166%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%222.5%22/%3E%3Ctext%20x=%22180%22%20y=%2218%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%236b7280%22%3EUnser%20Werkraum%20von%20oben%3C/text%3E%3C/svg%3E",
      "ratio": 0.4722,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne oder klebe die vier Zeichen dorthin, wo die Dinge wirklich sind. Male den Fluchtweg bis zur Tür.",
      "loesung": "Je nach Raum: Die Zeichen stehen an den echten Plätzen, der Weg führt zur Tür.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%2052%22%20width=%22360%22%20height=%2252%22%20font-family=%22Arial,sans-serif%22%3E%3Crect%20x=%2262%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%2279%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E1%3C/text%3E%3Crect%20x=%22102%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%22119%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E2%3C/text%3E%3Crect%20x=%22142%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%22159%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E3%3C/text%3E%3Crect%20x=%22182%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%22199%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E4%3C/text%3E%3Crect%20x=%22222%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%22239%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E5%3C/text%3E%3Crect%20x=%22262%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%22279%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E6%3C/text%3E%3C/svg%3E",
      "ratio": 0.1444,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe den Buchstaben jeder Station in das Kästchen mit ihrer Nummer. Wie heißt das Wort?",
      "loesung": "SICHER",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde eine eigene Rätselkarte mit drei Antworten. Schreibe auf, warum die richtige Antwort richtig ist.",
      "loesung": "Zum Beispiel: Was tun mit dem Werkzeug nach der Arbeit? Reinigen und an seinen Platz legen, damit das nächste Kind es findet und niemand hineingreift.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -385,55 +385,55 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Station 1: Der Weg nach draußen",
      "text": "Bleibt im Raum. Zeigt mit dem Arm vom grünen Zeichen bis zur Tür.\nWas stimmt für den Fluchtweg?\nA  Abends dürfen Kisten darauf stehen.\nS  Er bleibt immer frei, auch wenn wir nur kurz arbeiten.\nO  Er ist nur für Erwachsene.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Station 2: Die Helfer im Raum",
      "text": "Findet Verbandkasten, Feuerlöscher und Notfalltelefon. Nur anschauen.\nWann muss man wissen, wo sie sind?\nU  Erst, wenn etwas passiert ist.\nI  Schon vorher.\nN  Nur die Lehrkraft muss es wissen.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Station 3: Fehlersuche",
      "text": "Schaut das Bild an. Was ist hier gefährlich? Zeigt jede Stelle.\nWie viele Fehler findet ihr?\nT  zwei\nC  drei\nL  fünf",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%20160%22%20width=%22360%22%20height=%22160%22%20font-family=%22Arial,sans-serif%22%3E%3Crect%20x=%222%22%20y=%222%22%20width=%22356%22%20height=%22156%22%20fill=%22%23fff%22%20stroke=%22%23c3c9d1%22/%3E%3Cline%20x1=%222%22%20y1=%22135%22%20x2=%22358%22%20y2=%22135%22%20stroke=%22%231e2633%22%20stroke-width=%222%22/%3E%3Crect%20x=%22130%22%20y=%2270%22%20width=%22130%22%20height=%228%22%20fill=%22%23d9a066%22%20stroke=%22%231e2633%22/%3E%3Crect%20x=%22138%22%20y=%2278%22%20width=%227%22%20height=%2257%22%20fill=%22%23d9a066%22%20stroke=%22%231e2633%22/%3E%3Crect%20x=%22245%22%20y=%2278%22%20width=%227%22%20height=%2257%22%20fill=%22%23d9a066%22%20stroke=%22%231e2633%22/%3E%3Cg%20stroke=%22%231e2633%22%20stroke-width=%223%22%20fill=%22none%22%3E%3Cpath%20d=%22M243%2066L292%2058M243%2062L292%2076%22/%3E%3Ccircle%20cx=%22236%22%20cy=%2268%22%20r=%226%22/%3E%3Ccircle%20cx=%22236%22%20cy=%2257%22%20r=%226%22/%3E%3C/g%3E%3Crect%20x=%22150%22%20y=%2255%22%20width=%2238%22%20height=%2215%22%20rx=%226%22%20fill=%22%239ecbff%22%20stroke=%22%231e2633%22/%3E%3Crect%20x=%22188%22%20y=%2259%22%20width=%229%22%20height=%227%22%20fill=%22%239ecbff%22%20stroke=%22%231e2633%22/%3E%3Cpath%20d=%22M198%2066q6%208%2014%204q10%200%204%205h-22z%22%20fill=%22%232d6cdf%22/%3E%3Crect%20x=%2222%22%20y=%2230%22%20width=%2256%22%20height=%22105%22%20fill=%22%23eef1f5%22%20stroke=%22%231e2633%22%20stroke-width=%222%22/%3E%3Crect%20x=%2230%22%20y=%228%22%20width=%2240%22%20height=%2217%22%20fill=%22%231d8a4a%22/%3E%3Cpath%20d=%22M38%2017h20M52%2011l8%206-8%206%22%20stroke=%22%23fff%22%20stroke-width=%223%22%20fill=%22none%22/%3E%3Crect%20x=%2238%22%20y=%22103%22%20width=%2240%22%20height=%2234%22%20rx=%229%22%20fill=%22%23e4572e%22%20stroke=%22%231e2633%22%20stroke-width=%222%22/%3E%3Crect%20x=%2246%22%20y=%22118%22%20width=%2224%22%20height=%2214%22%20rx=%223%22%20fill=%22%23f6b26b%22%20stroke=%22%231e2633%22/%3E%3Cpath%20d=%22M48%20103q10-14%2020%200%22%20fill=%22none%22%20stroke=%22%231e2633%22%20stroke-width=%223%22/%3E%3C/svg%3E",
      "ratio": 0.4444,
      "breite": 62,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Station 4: Richtig angezogen",
      "text": "Wer darf so an die Arbeit?\nB  Lange offene Haare und weite Ärmel.\nH  Eng anliegende Kleidung, Haare zusammengebunden, Schal und Kette abgelegt.\nM  Schal um den Hals, damit man nicht friert.\nPrüft danach euer Nachbarkind.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Station 5: Staub und Späne",
      "text": "Auf der Werkbank liegen feiner Holzstaub und grobe Späne.\nWas ist richtig?\nP  Den Staub wegpusten.\nE  Den Staub aufsaugen, nur Späne und grobe Stücke kehren.\nK  Alles mit dem Besen kehren.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Station 6: Ein Splitter",
      "text": "Kim hat sich beim Schleifen einen Splitter eingezogen.\nWas macht Kim zuerst?\nA  Still weiterarbeiten.\nR  Sofort der Lehrkraft Bescheid sagen.\nD  Das Nachbarkind zieht ihn heraus.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

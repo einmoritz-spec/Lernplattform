@@ -391,7 +391,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "jung (gerade gepflanzt)",
@@ -406,10 +405,10 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "gruen"
+     "farbe": "gruen",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -424,14 +423,15 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "gruen"
+     "farbe": "gruen",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "Jede Runde",
      "text": "1. Fällen   2. Alle rutschen ein Feld weiter   3. Pflanzen (nur Spiel 2)",
      "stil": "tipp",
-     "align": "mitte"
+     "align": "mitte",
+     "typ": "kasten"
     }
    ]
   },
@@ -445,7 +445,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Spiel 1: Runde",
@@ -471,23 +470,23 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist der Wald in Spiel 1 leer geworden?",
      "loesung": "Es wurde mehr gefällt, als nachgewachsen ist. Niemand hat gepflanzt.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Spiel 2: Runde",
@@ -517,28 +516,29 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Försterregel. Wir pflanzen neu, weil …",
      "loesung": "Zum Beispiel: Wir fällen nur so viele alte Bäume, wie nachwachsen, und pflanzen neu, weil ein Baum sehr lange braucht.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du fällst in jeder Runde 4 Bäume und pflanzt nur 2. Was passiert? Rechne oder erkläre.",
      "loesung": "Der Wald wird kleiner: 10, dann 8, dann 6 Bäume. In Runde 4 gibt es nur noch 2 alte.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

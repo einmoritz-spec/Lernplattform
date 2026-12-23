@@ -367,11 +367,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Räder nur schieben, niemals aufsteigen. Schreibt **ja** (in Ordnung) oder **nein** (fehlt oder kaputt)."
+     "text": "Räder nur schieben, niemals aufsteigen. Schreibt **ja** (in Ordnung) oder **nein** (fehlt oder kaputt).",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Bauteil",
@@ -437,15 +439,21 @@
      "zl": 10,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 15,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 15
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Das muss repariert werden (Rad und Bauteil):",
      "loesung": "Beispiel: Rad A: Klingel und weißer Rückstrahler vorn. Rad B: eine Bremse und die Speichenstrahler.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -459,11 +467,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Helmprüfung** bei meinem Partnerkind: Kreuze an, wenn es stimmt. Stimmt etwas nicht, stellt es zusammen ein."
+     "text": "**Helmprüfung** bei meinem Partnerkind: Kreuze an, wenn es stimmt. Stimmt etwas nicht, stellt es zusammen ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Das prüfe ich",
@@ -485,36 +495,44 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
+     "zh": 11,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 11
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Mangel, den ich gesehen habe, und die Gefahr. Am Rad fehlt …, darum …",
      "loesung": "Beispiel: Am Rad A fehlt die Klingel, darum kann ich andere nicht warnen.",
      "niveau": 1,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Noch ein Mangel und seine Gefahr:",
      "loesung": "Beispiel: Am Rad C ist das Rücklicht kaputt, darum sieht man mich von hinten im Dunkeln schlecht.",
      "niveau": 2,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welcher Mangel muss zuerst repariert werden? Begründe.",
      "loesung": "Beispiel: Zuerst die Bremse, weil ich sonst nicht rechtzeitig anhalten kann.",
      "niveau": 1,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum leuchtet ein Rad vorn weiß und hinten rot? Überlege.",
      "loesung": "Beispiel: So sehen die anderen, ob das Rad auf sie zukommt oder von ihnen wegfährt.",
      "niveau": 3,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

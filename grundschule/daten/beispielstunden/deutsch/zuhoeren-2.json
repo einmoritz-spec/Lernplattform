@@ -376,55 +376,55 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male, **wo** du etwas hörst.",
      "loesung": "Jede Karte ist anders.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20575%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22305%22%20r%3D%22265%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22305%22%20r%3D%22140%22%20stroke%3D%22%23bbb%22%20stroke-dasharray%3D%228%208%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22292%22%20r%3D%2220%22/%3E%3Cpath%20d%3D%22M270%20342%20Q300%20298%20330%20342%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%22372%22%20font-size%3D%2222%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3Eich%3C/text%3E%3Cpath%20d%3D%22M300%2036%20L300%206%20M288%2018%20L300%204%20L312%2018%22/%3E%3Ctext%20x%3D%22355%22%20y%3D%2224%22%20font-size%3D%2222%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3Evorne%3C/text%3E%3C/svg%3E",
      "ratio": 0.958,
      "breite": 58,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Diese Bilder helfen. Kreise ein, was du gehört hast.",
      "loesung": "Je nach Ort.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20112%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20transform%3D%22translate%280%2C0%29%22%3E%3Cellipse%20cx%3D%2245%22%20cy%3D%2245%22%20rx%3D%2224%22%20ry%3D%2217%22/%3E%3Ccircle%20cx%3D%2268%22%20cy%3D%2230%22%20r%3D%2211%22/%3E%3Cpath%20d%3D%22M78%2030%20L92%2033%20L78%2037%20M22%2042%20L6%2032%20M22%2050%20L6%2056%20M40%2061%20L38%2074%20M52%2061%20L54%2074%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3EVogel%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28100%2C0%29%22%3E%3Cpath%20d%3D%22M10%2058%20L10%2042%20L26%2040%20L36%2022%20L68%2022%20L82%2040%20L92%2044%20L92%2058%20Z%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2260%22%20r%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2274%22%20cy%3D%2260%22%20r%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3EAuto%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28200%2C0%29%22%3E%3Ccircle%20cx%3D%2236%22%20cy%3D%2242%22%20r%3D%2228%22/%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2234%22%20r%3D%222%22/%3E%3Ccircle%20cx%3D%2246%22%20cy%3D%2234%22%20r%3D%222%22/%3E%3Cellipse%20cx%3D%2237%22%20cy%3D%2253%22%20rx%3D%229%22%20ry%3D%227%22/%3E%3Cpath%20d%3D%22M72%2030%20Q80%2042%2072%2056%20M84%2022%20Q96%2042%2084%2064%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3EStimme%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28300%2C0%29%22%3E%3Cpath%20d%3D%22M8%2028%20L62%2028%20Q78%2028%2076%2016%20Q72%208%2064%2014%20M8%2044%20L80%2044%20Q94%2046%2090%2058%20Q84%2068%2076%2060%20M8%2060%20L52%2060%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3EWind%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28400%2C0%29%22%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2250%22%20rx%3D%2212%22%20ry%3D%2220%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2220%22%20r%3D%225%22/%3E%3Cellipse%20cx%3D%2268%22%20cy%3D%2238%22%20rx%3D%2212%22%20ry%3D%2220%22/%3E%3Ccircle%20cx%3D%2268%22%20cy%3D%228%22%20r%3D%225%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3ESchritte%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28500%2C0%29%22%3E%3Cpath%20d%3D%22M22%2062%20Q30%2056%2030%2036%20Q32%2014%2050%2014%20Q68%2014%2070%2036%20Q70%2056%2078%2062%20Z%20M50%2014%20L50%206%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2270%22%20r%3D%226%22/%3E%3Cpath%20d%3D%22M14%2030%20L4%2024%20M86%2030%20L96%2024%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3EKlingel%3C/text%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.187,
      "breite": 86,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was kam zuerst, dann, zuletzt? Male.",
      "loesung": "Eigene Folge.",
      "niveau": 3,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20112%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2240%22%20y%3D%226%22%20width%3D%22150%22%20height%3D%22100%22%20rx%3D%2210%22/%3E%3Ctext%20x%3D%2256%22%20y%3D%2232%22%20font-size%3D%2222%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22230%22%20y%3D%226%22%20width%3D%22150%22%20height%3D%22100%22%20rx%3D%2210%22/%3E%3Ctext%20x%3D%22246%22%20y%3D%2232%22%20font-size%3D%2222%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22420%22%20y%3D%226%22%20width%3D%22150%22%20height%3D%22100%22%20rx%3D%2210%22/%3E%3Ctext%20x%3D%22436%22%20y%3D%2232%22%20font-size%3D%2222%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3C/svg%3E",
      "ratio": 0.187,
      "breite": 66,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     }
    ]
   }

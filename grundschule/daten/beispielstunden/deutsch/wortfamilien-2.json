@@ -393,7 +393,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Augen",
@@ -417,16 +416,22 @@
      "zl": 3,
      "sp": 4,
      "kopf": true,
-     "breiten": "gleich",
      "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "text",
-     "text": "Handzeichen: **ver** Finger im Kreis (anders, daneben) · **zer** Hände auseinander (in Stücke) · **ent** Hand zieht weg (weg). Das passt oft, nicht immer."
+     "text": "Handzeichen: **ver** Finger im Kreis (anders, daneben) · **zer** Hände auseinander (in Stücke) · **ent** Hand zieht weg (weg). Das passt oft, nicht immer.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unser Wort",
@@ -462,14 +467,20 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
+     "zh": 17,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 17
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lexikon der Wörter, die es (noch) nicht gibt: Schreibe dein erfundenes Wort, was es bedeutet, und zeichne es daneben.",
      "loesung": "Beispiel: zerkommen (Verb): so ankommen, dass alle Sachen durcheinander sind. „Ich zerkomme oft, wenn ich renne.“",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -483,7 +494,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Augen",
@@ -516,18 +526,22 @@
      "zl": 3,
      "sp": 7,
      "kopf": true,
-     "breiten": "inhalt",
      "zh": 0,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "kasten",
      "titel": "Weiterbauen mit Nachsilben",
      "text": "**-ung** macht oft ein Nomen: erfinden, die Erfindung\n**-lich** und **-bar** machen oft ein Adjektiv: zerbrechlich, bezahlbar",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unser Wort",
@@ -558,20 +572,28 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
+     "zh": 17,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 17
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Baue ein Wort mit Nachsilbe und schreibe die Wortart dazu.",
      "loesung": "Beispiele: die Entstehung (Nomen), verkäuflich (Adjektiv)",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lexikon der Wörter, die es (noch) nicht gibt: Schreibe dein erfundenes Wort, was es bedeutet, und zeichne es daneben.",
      "loesung": "Beispiel: zerkommen (Verb): so ankommen, dass alle Sachen durcheinander sind. „Ich zerkomme oft, wenn ich renne.“",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

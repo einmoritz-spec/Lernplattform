@@ -341,42 +341,42 @@
    },
    "bs": [
     {
-     "typ": "auswahl",
      "anw": "Könnte das passieren? Kreuze an.",
      "text": "Ein Kind findet eine Münze.\n+ ja\n- nein\nEin Löffel singt ein Lied.\n- ja\n+ nein\nEine Oma lernt schwimmen.\n+ ja\n- nein\nEin Bus fährt zum Mond.\n- ja\n+ nein",
-     "nebeneinander": true
+     "nebeneinander": true,
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Buch heißt:",
      "loesung": "Titel des gewählten Buches",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das kenne ich:",
      "loesung": "Zum Beispiel: Ich habe auch Angst vor dem ersten Schultag.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das ist mir fremd:",
      "loesung": "Zum Beispiel: Ich bin noch nie umgezogen.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mache den Satz möglich: Ein Hund liest in der Schule laut vor.",
      "loesung": "Zum Beispiel: Ein Kind liest in der Schule seinem Hund laut vor.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

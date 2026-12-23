@@ -429,8 +429,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Fülle aus. Die kleine Einheit steht in Klammern.",
      "zellen": [
       [
        "Das Ganze",
@@ -471,44 +469,46 @@
      "zl": 5,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
      "zh": 13,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Fülle aus. Die kleine Einheit steht in Klammern.",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Zeile ist der Ausreißer? Warum?",
      "loesung": "Die Stunde. Sie hat 60 kleine Teile, nicht 100 oder 1000. Darum sind ¾ Stunde nur 45 Minuten.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tilo sagt: „¾ m sind 45 cm.“ Antworte ihm.",
      "loesung": "Nein. 1 m sind 100 cm. Ein Viertel sind 25 cm, drei Viertel sind 75 cm.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist mehr: ½ l oder ¾ l? ½ kg oder ¼ kg? Schreibe die kleine Einheit dazu.",
      "loesung": "¾ l ist mehr: 750 ml und 500 ml. ½ kg ist mehr: 500 g und 250 g.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist mehr: ¾ m oder ⅘ m? ¼ Stunde oder ⅓ Stunde? Beweise es.",
      "loesung": "⅘ m ist mehr: 80 cm und 75 cm. ⅓ Stunde ist mehr: 20 min und 15 min.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

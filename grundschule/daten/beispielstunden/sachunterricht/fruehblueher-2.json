@@ -363,7 +363,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Pflanze 1 heißt:",
@@ -377,14 +376,21 @@
      "zl": 2,
      "sp": 2,
      "kopf": true,
-     "zh": 12
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "Zeichne, was du siehst."
+     "text": "Zeichne, was du siehst.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -394,14 +400,21 @@
      "zl": 1,
      "sp": 2,
      "kopf": false,
-     "zh": 48
+     "zh": 48,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "Ich sehe:"
+     "text": "Ich sehe:",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "☐ nur Blätter\n☐ Knospe\n☐ Blüte",
@@ -411,14 +424,21 @@
      "zl": 1,
      "sp": 2,
      "kopf": false,
-     "zh": 0
+     "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "Sie steht:"
+     "text": "Sie steht:",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "☐ unter einem Baum\n☐ unter einem Strauch\n☐ im Freien",
@@ -428,14 +448,20 @@
      "zl": 1,
      "sp": 2,
      "kopf": false,
-     "zh": 0
+     "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche: unter einem Baum und im Freien. Was fällt dir auf?",
+     "loesung": "Zum Beispiel: Unter dem kahlen Baum blühen schon Blumen. Es kommt noch viel Licht hin.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Unter dem kahlen Baum blühen schon Blumen. Es kommt noch viel Licht hin."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

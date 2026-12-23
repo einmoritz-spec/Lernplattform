@@ -370,7 +370,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Mein Fundzettel",
@@ -397,25 +396,40 @@
      "sp": 2,
      "kopf": true,
      "zh": 16,
+     "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze sein, seine, ihr, ihre oder Ihr ein.",
      "text": "Der Schal gehört Emil. Das ist [sein] Schal.\nDie Mütze gehört Emil. Das ist [seine] Mütze.\nDas Buch gehört Frieda. Das ist [ihr] Buch.\nDie Tasche gehört Frieda. Das ist [ihre] Tasche.\n„Guten Tag, Frau Sommer! Ist das [Ihr] Schirm?“\n„Herr Aydin, ist das [Ihre] Jacke?“",
      "speicher": true,
      "laenge": "gleich",
+     "reihe": [
+      3,
+      1,
+      0,
+      5,
+      2,
+      4
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
      "niveau": 1
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die Sätze fertig.\na) Mir ist warm mit … Handschuhen. (ich)\nb) Ist das dein Schal? Ja, das ist …\nc) Ist das Ihre Brille? Ja, das ist …",
      "loesung": "a) Mir ist warm mit meinen Handschuhen.\nb) Ja, das ist meiner.\nc) Ja, das ist meine.",
      "niveau": 3,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

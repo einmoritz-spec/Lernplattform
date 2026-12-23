@@ -432,30 +432,30 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%2026%22%20width=%22360%22%20height=%2226%22%20font-family=%22Arial,sans-serif%22%3E%3Cg%20font-size=%2210%22%20fill=%22%231e2633%22%3E%3Cline%20x1=%224%22%20y1=%2214%22%20x2=%2230%22%20y2=%2214%22%20stroke=%22%231e2633%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2235%22%20y=%2218%22%3ERand%3C/text%3E%3Cline%20x1=%2274%22%20y1=%2214%22%20x2=%22102%22%20y2=%2214%22%20stroke=%22%232d6cdf%22%20stroke-width=%223%22%20stroke-dasharray=%227%204%22/%3E%3Ctext%20x=%22107%22%20y=%2218%22%3ETalfalte%3C/text%3E%3Cline%20x1=%22160%22%20y1=%2214%22%20x2=%22188%22%20y2=%2214%22%20stroke=%22%23d1492e%22%20stroke-width=%223%22/%3E%3Ctext%20x=%22193%22%20y=%2218%22%3EBergfalte%3C/text%3E%3Cpath%20d=%22M252%2020%20Q266%200%20280%2016%22%20fill=%22none%22%20stroke=%22%231e2633%22%20stroke-width=%221.6%22/%3E%3Cpath%20d=%22M283%2020%20L274%2016%20L281%2011%20Z%22/%3E%3Ctext%20x=%22288%22%20y=%2218%22%3Ehierhin%20falten%3C/text%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.0722,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%20308%22%20width=%22360%22%20height=%22308%22%20font-family=%22Arial,sans-serif%22%3E%3Crect%20x=%222%22%20y=%222%22%20width=%22176%22%20height=%22150%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Crect%20x=%2237.0%22%20y=%2230%22%20width=%22106%22%20height=%22106%22%20fill=%22none%22%20stroke=%22%23c3c9d1%22%20stroke-width=%221%22%20stroke-dasharray=%221.5%204%22/%3E%3Ccircle%20cx=%2216%22%20cy=%2216%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%2216%22%20y=%2220%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E1%3C/text%3E%3Ctext%20x=%2230%22%20y=%2220%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%201%3C/text%3E%3Crect%20x=%22182%22%20y=%222%22%20width=%22176%22%20height=%22150%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Crect%20x=%22217.0%22%20y=%2230%22%20width=%22106%22%20height=%22106%22%20fill=%22none%22%20stroke=%22%23c3c9d1%22%20stroke-width=%221%22%20stroke-dasharray=%221.5%204%22/%3E%3Ccircle%20cx=%22196%22%20cy=%2216%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%22196%22%20y=%2220%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E2%3C/text%3E%3Ctext%20x=%22210%22%20y=%2220%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%202%3C/text%3E%3Crect%20x=%222%22%20y=%22156%22%20width=%22176%22%20height=%22150%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Crect%20x=%2237.0%22%20y=%22184%22%20width=%22106%22%20height=%22106%22%20fill=%22none%22%20stroke=%22%23c3c9d1%22%20stroke-width=%221%22%20stroke-dasharray=%221.5%204%22/%3E%3Ccircle%20cx=%2216%22%20cy=%22170%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%2216%22%20y=%22174%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E3%3C/text%3E%3Ctext%20x=%2230%22%20y=%22174%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%203%3C/text%3E%3Crect%20x=%22182%22%20y=%22156%22%20width=%22176%22%20height=%22150%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%22196%22%20cy=%22170%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%22196%22%20y=%22174%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E4%3C/text%3E%3Ctext%20x=%22210%22%20y=%22174%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESo%20sieht%20es%20fertig%20aus%3C/text%3E%3C/svg%3E",
      "ratio": 0.8556,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Testpaar: Bei welchem Schritt habt ihr gezögert oder falsch gefaltet? Schreibt die Nummer und warum.",
      "loesung": "Zum Beispiel: Schritt 2, weil man nicht sieht, ob die Ecke nach vorn oder nach hinten kommt.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -469,30 +469,30 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%2026%22%20width=%22360%22%20height=%2226%22%20font-family=%22Arial,sans-serif%22%3E%3Cg%20font-size=%2210%22%20fill=%22%231e2633%22%3E%3Cline%20x1=%224%22%20y1=%2214%22%20x2=%2230%22%20y2=%2214%22%20stroke=%22%231e2633%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2235%22%20y=%2218%22%3ERand%3C/text%3E%3Cline%20x1=%2274%22%20y1=%2214%22%20x2=%22102%22%20y2=%2214%22%20stroke=%22%232d6cdf%22%20stroke-width=%223%22%20stroke-dasharray=%227%204%22/%3E%3Ctext%20x=%22107%22%20y=%2218%22%3ETalfalte%3C/text%3E%3Cline%20x1=%22160%22%20y1=%2214%22%20x2=%22188%22%20y2=%2214%22%20stroke=%22%23d1492e%22%20stroke-width=%223%22/%3E%3Ctext%20x=%22193%22%20y=%2218%22%3EBergfalte%3C/text%3E%3Cpath%20d=%22M252%2020%20Q266%200%20280%2016%22%20fill=%22none%22%20stroke=%22%231e2633%22%20stroke-width=%221.6%22/%3E%3Cpath%20d=%22M283%2020%20L274%2016%20L281%2011%20Z%22/%3E%3Ctext%20x=%22288%22%20y=%2218%22%3Ehierhin%20falten%3C/text%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.0722,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%20348%22%20width=%22360%22%20height=%22348%22%20font-family=%22Arial,sans-serif%22%3E%3Crect%20x=%222%22%20y=%222%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%2216%22%20cy=%2216%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%2216%22%20y=%2220%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E1%3C/text%3E%3Ctext%20x=%2230%22%20y=%2220%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%3C/text%3E%3Crect%20x=%22182%22%20y=%222%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%22196%22%20cy=%2216%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%22196%22%20y=%2220%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E2%3C/text%3E%3Ctext%20x=%22210%22%20y=%2220%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%3C/text%3E%3Crect%20x=%222%22%20y=%22118%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%2216%22%20cy=%22132%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%2216%22%20y=%22136%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E3%3C/text%3E%3Ctext%20x=%2230%22%20y=%22136%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%3C/text%3E%3Crect%20x=%22182%22%20y=%22118%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%22196%22%20cy=%22132%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%22196%22%20y=%22136%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E4%3C/text%3E%3Ctext%20x=%22210%22%20y=%22136%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%3C/text%3E%3Crect%20x=%222%22%20y=%22234%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%2216%22%20cy=%22248%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%2216%22%20y=%22252%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E5%3C/text%3E%3Ctext%20x=%2230%22%20y=%22252%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%3C/text%3E%3Crect%20x=%22182%22%20y=%22234%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%22196%22%20cy=%22248%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%22196%22%20y=%22252%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E6%3C/text%3E%3Ctext%20x=%22210%22%20y=%22252%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESo%20sieht%20es%20fertig%20aus%3C/text%3E%3C/svg%3E",
      "ratio": 0.9667,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Testpaar: Bei welchem Schritt habt ihr gezögert oder falsch gefaltet? Schreibt die Nummer und warum.",
      "loesung": "Zum Beispiel: Schritt 4, weil zwei Lagen da sind und der Pfeil nicht zeigt, welche gemeint ist.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

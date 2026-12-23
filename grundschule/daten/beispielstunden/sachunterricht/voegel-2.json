@@ -377,13 +377,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So gibst du die Ampelfarbe",
      "text": "Kreuze an, was stimmt. **0 Kreuze:** grün. **1 Kreuz:** gelb. **2 oder 3 Kreuze:** rot.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Fenster Nr.",
@@ -435,23 +435,24 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser gefährlichstes Fenster ist Nummer … Schreibe, warum.",
      "loesung": "Beispiel: Nummer 4, weil sich die Hecke darin spiegelt und Sträucher davor stehen.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Jemand klebt nur eine Greifvogel-Figur auf. Warum reicht das nicht?",
      "loesung": "Eine einzelne Figur nützt nichts. Daneben ist die Scheibe noch frei und spiegelt weiter. Streifen auf der ganzen Scheibe helfen.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -344,35 +344,43 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Der Fall",
      "text": "Zwei Karten, gleicher Karton, gleiches Papier, gleicher Kleister. Eine ist glatt, eine ist **wellig**. Was versteckt sich im Papier?",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Spur 1, Reißprobe: Reißt einen Bogen vom roten Punkt nach unten und einen quer. Wie sehen die beiden Risse aus?",
      "loesung": "Beispiel: Ein Riss ist fast gerade, der andere ist zackig. Der gerade Riss zeigt die Laufrichtung.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Spur 2, Nassprobe: Legt das Quadrat auf das nasse Tuch. Was passiert? Zeigt die Rolle in die gleiche Richtung wie der gerade Riss?",
      "loesung": "Das Quadrat rollt sich ein. Die Rolle liegt in der gleichen Richtung wie der gerade Riss, also in Laufrichtung.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fall gelöst! Die Karte ist wellig, weil … (Benutze das Wort Laufrichtung.)",
      "loesung": "Die Karte ist wellig, weil Papier und Karton mit gekreuzter Laufrichtung aufeinandergeklebt wurden. Das nasse Papier wollte sich quer zur Laufrichtung dehnen.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Experten: Du klebst Papier auf eine neue Klappkarte. Wie legst du die Laufrichtung von Karton und Papier? Zeichne eine Karte mit Falz und Pfeilen und schreibe einen Satz.",
      "loesung": "Beide Pfeile zeigen in die gleiche Richtung, und zwar entlang der Falzlinie, so wie beim Buch parallel zum Rücken.",
      "niveau": 3,
-     "z": 4
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

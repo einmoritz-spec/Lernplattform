@@ -111,7 +111,7 @@
   }
 
   /* ---------- Darstellung ---------- */
-  const zeitband = ph => { const g = ph.reduce((a, x) => a + x[1], 0) || 1; return `<span class="pb-band" aria-hidden="true">${ph.map(([n, m]) => `<i style="flex:${m / g};background:${FARBEN[artVon(n)]}"></i>`).join("")}</span>`; };
+  const zeitband = ph => { const g = ph.reduce((a, x) => a + x[1], 0) || 1; return `<span class="pb-band" aria-hidden="true">${ph.map(([n, m], i) => { const a = artVon(n); return `<i style="flex:${m / g};background:${FARBEN[a !== "sonst" ? a : i ? "erarbeitung" : "einstieg"]}"></i>`; }).join("")}</span>`; };
   const artVon = n => window.PlanungVerlauf?.art(n) || (/einstieg|hinführ|ziel|motiv|vorphase|aktivier/i.test(n) ? "einstieg" : /reflexion|abschluss|ausblick/i.test(n) ? "reflexion" : /sicher|präsent|auswert/i.test(n) ? "sicherung" : /übung|transfer|anwend/i.test(n) ? "uebung" : /pause|beweg/i.test(n) ? "bewegung" : "erarbeitung");
   const escH = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const adresse = id => `#/gestalten/planung/beispiele/${id}`;

@@ -413,13 +413,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Meine Vermutung: So viele Pflanzensorten wachsen auf 1 Quadratmeter. Im Rasen: … In der ungemähten Ecke: …",
      "loesung": "Beispiel: Im Rasen 3, in der Ecke 10.",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unser Quadrat",
@@ -465,31 +466,39 @@
      "zl": 8,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Lege deine Blätter in Häufchen: rund, schmal, gezackt. Wie viele sind es jeweils?",
      "loesung": "Je nach Sammlung, zum Beispiel: rund 2, schmal 1, gezackt 3.",
      "niveau": 1,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche: Auf welcher Fläche sind mehr Sorten? Schreibe einen Satz.",
      "loesung": "Beispiel: In der ungemähten Ecke sind mehr Sorten als im Rasen.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schon fertig? Zeichne dein auffälligstes Blatt genau.",
      "loesung": "Eigene Zeichnung mit Form und Rand.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -498,38 +507,48 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 38
+     "zh": 38,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "kasten",
      "titel": "So wird aus Rasen eine Blumenwiese",
      "text": "Nicht mehr zu mähen reicht nicht. Im Boden sind noch viele Mineralstoffe. Dann wachsen vor allem Löwenzahn und Gräser. Viele verschiedene Blumen wachsen nur auf magerem Boden. Deshalb mäht man zweimal im Jahr und räumt das Heu weg. Es kann mehr als 10 Jahre dauern.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum muss das Heu weg? Erkläre mit dem Kasten.",
      "loesung": "Mit dem Heu werden Mineralstoffe weggenommen. Der Boden wird magerer, und darauf können mehr Sorten wachsen.",
      "niveau": 3,
-     "z": 4
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Mähvorschlag: Wo mähen wir oft, wo selten? Begründe mit weil.",
      "loesung": "Beispiel: Auf der Spielfläche mähen wir oft, weil wir dort laufen. Am Zaun mähen wir zweimal im Jahr und räumen das Heu weg, weil dort mehr Arten leben sollen.",
-     "z": 5
+     "niveau": 0,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne euren Plan. Male oft gemähte und selten gemähte Flächen verschieden an.",
      "loesung": "Zum Beispiel: Spielfläche und Weg oft, die Ecke am Zaun selten.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -538,7 +557,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 38
+     "zh": 38,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

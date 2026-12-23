@@ -421,22 +421,25 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='270' viewBox='0 0 520 270'%3E%3Cpath d='M205 45 L225 115 L295 115 L315 45' stroke='%23111111' stroke-width='3' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M216 85 L223 111 L297 111 L304 85 Z' fill='%23bfe0ff'/%3E%3Cpath d='M175 95 L215 95 M305 95 L345 95' stroke='%23111111' stroke-width='3' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M190 95 L198 250 L322 250 L330 95' stroke='%23111111' stroke-width='3' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M197 222 L198 248 L322 248 L323 222 Z' fill='%23bfe0ff'/%3E%3Ccircle cx='260' cy='130' r='4' fill='%233a8fd8'/%3E%3Ccircle cx='260' cy='160' r='4' fill='%233a8fd8'/%3E%3Cpath d='M300 225 L340 225' stroke='%23d00000' stroke-width='2' fill='none'/%3E%3Cpath d='M300 208 L340 208' stroke='%23d00000' stroke-width='2' fill='none'/%3E%3Ctext x='20' y='40' font-family='sans-serif' font-size='18'%3EBecher mit Loch%3C/text%3E%3Cpath d='M165 36 L205 55' stroke='%23111111' stroke-width='2' fill='none'/%3E%3Ctext x='20' y='100' font-family='sans-serif' font-size='18'%3EPappe%3C/text%3E%3Cpath d='M85 95 L175 95' stroke='%23111111' stroke-width='2' fill='none'/%3E%3Ctext x='372' y='215' font-family='sans-serif' font-size='18'%3EStriche:%3C/text%3E%3Ctext x='372' y='238' font-family='sans-serif' font-size='18'%3E1 Minute, 2 %E2%80%A6%3C/text%3E%3Cpath d='M368 216 L342 220' stroke='%23111111' stroke-width='2' fill='none'/%3E%3Ctext x='20' y='235' font-family='sans-serif' font-size='18'%3Eklarer Becher%3C/text%3E%3Cpath d='M140 230 L194 230' stroke='%23111111' stroke-width='2' fill='none'/%3E%3C/svg%3E",
      "ratio": 0.519,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "So baut ihr",
      "text": "1. Stellt den klaren Becher auf das Tablett und klebt den Papierstreifen an.\n2. Legt die Pappe darauf und hängt den Becher mit Loch hinein.\n3. Gießt immer bis zum roten Füllstrich.\n4. Zieht nach jeder Minute einen Strich und schreibt die Zahl dazu.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Auftrag",
@@ -472,27 +475,35 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
+     "zh": 15,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 15
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "So kannst du antworten",
      "text": "unter 1 Minute · zwischen 1 und 2 Minuten · mehr als 2 Minuten",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Striche sitzen anders als bei der Nachbargruppe, weil …",
      "loesung": "Zum Beispiel: … unser Loch und unser unterer Becher anders sind. Jede Uhr braucht eigene Striche.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Wie baut ihr eine Uhr, die langsamer läuft?",
      "loesung": "Zum Beispiel: ein kleineres Loch in den Becher stechen lassen und neue Striche machen.",
      "niveau": 3,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

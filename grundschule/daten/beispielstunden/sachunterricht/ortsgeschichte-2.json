@@ -353,29 +353,36 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Unser Gast: ……………………   Unser Thema: ……………………\nMeine Aufgabe (kreise ein): fragen · nachfragen · notieren · Zeit"
+     "text": "Unser Gast: ……………………   Unser Thema: ……………………\nMeine Aufgabe (kreise ein): fragen · nachfragen · notieren · Zeit",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "kasten",
      "titel": "So fragst du offen",
      "text": "Wie war das, als Sie …?  ·  Erzählen Sie uns von …  ·  Was war anders als heute?\nNachfragen: Wann ungefähr war das?  ·  Wo genau war das?  ·  Können Sie ein Beispiel nennen?",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere erste Frage:",
      "loesung": "Beispiel: Wie war das, als Sie hier eingekauft haben?",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere zweite Frage:",
      "loesung": "Beispiel: Erzählen Sie uns, was heute an dieser Stelle anders ist.",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -397,23 +404,29 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 13,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 13
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Male, was der Gast erzählt hat. Schreibe ein Wort dazu.",
      "loesung": "Beispiel: ein kleiner Laden mit Theke, darunter „Bäcker“",
      "niveau": 1,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche eine Aussage mit Bild, Plan oder Chronik. Passt es, passt es nicht, oder sieht man es nicht?",
      "loesung": "Beispiel: „Hier war ein Laden.“ Das alte Bild zeigt ein Schaufenster. Passt.",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

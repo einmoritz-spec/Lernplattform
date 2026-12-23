@@ -459,11 +459,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Zwei Baumformen**"
+     "text": "**Zwei Baumformen**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -515,15 +517,20 @@
      "sp": 3,
      "kopf": true,
      "zh": 9,
+     "align": "links",
      "breiten": "inhalt",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**Fünf Sorten**   ☀ Ernte in den Sommerferien   ✔ wenig krank"
+     "text": "**Fünf Sorten**   ☀ Ernte in den Sommerferien   ✔ wenig krank",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Sorte",
@@ -572,12 +579,18 @@
      "sp": 5,
      "kopf": true,
      "zh": 10,
+     "align": "links",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "Pilot ist eine weitere Apfelsorte. Wir tun so, als stünde kein anderer Apfelbaum in der Nähe."
+     "text": "Pilot ist eine weitere Apfelsorte. Wir tun so, als stünde kein anderer Apfelbaum in der Nähe.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   },
@@ -591,15 +604,20 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Auftrag Nummer:** ........   **Kundschaft:** ..............................................."
+     "text": "**Auftrag Nummer:** ........   **Kundschaft:** ...............................................",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
-     "text": "**Unsere Empfehlung**"
+     "text": "**Unsere Empfehlung**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Baumform",
@@ -618,23 +636,28 @@
      "sp": 2,
      "kopf": false,
      "zh": 11,
+     "align": "links",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wir empfehlen das, weil …",
      "loesung": "Beispiel zu Auftrag 1: Die Spindel braucht wenig Platz und trägt bald. Topaz wird im September reif und ist wenig krank. Rubinola spendet den Pollen.",
      "niveau": 0,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "**Die Kundschaft prüft und hakt ab:**"
+     "text": "**Die Kundschaft prüft und hakt ab:**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Platz",
@@ -653,16 +676,19 @@
      "sp": 4,
      "kopf": true,
      "zh": 12,
+     "align": "links",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Profi: Ihr pflanzt heute. Was bringt euch in 10 Jahren die Spindel, was der Hochstamm?",
      "loesung": "Die Spindel trägt dann schon viele Jahre und wird etwa 25 Jahre alt. Der Hochstamm beginnt erst zu tragen, wird aber über 80 Jahre alt.",
      "niveau": 3,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -676,46 +702,46 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "1 Familie Yildiz (★)",
      "text": "Wir haben wenig Platz: nur zwei kleine Felder. Wir wollen bald ernten, und zwar im September. Wir wollen nicht spritzen.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "2 Hort Sonnenschein (★)",
      "text": "Unser Platz ist klein. Wir ernten im Oktober und wollen die Äpfel noch im Januar essen.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "3 Herr Nowak (★★)",
      "text": "Ich habe eine große Wiese. Meine Enkelin soll noch als Oma Äpfel von diesem Baum essen. Ich will Saft pressen und warte gern. Ernte nicht in den Sommerferien.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "4 Schule am Park (★★)",
      "text": "Die Kinder sollen vom Boden aus pflücken und bald ernten. Niemand ist in den Sommerferien da. Die Äpfel sollen bis Januar schmecken.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "5 Frau Schmidt (★)",
      "text": "Ich bin den ganzen Sommer zu Hause und möchte schon im Juli Äpfel essen. Mein Platz ist klein.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "6 Dorfverein (★★)",
      "text": "Wir pflanzen einen Jahrgangsbaum auf unsere große Wiese. Er soll über 80 Jahre stehen. Geerntet wird beim Fest im Oktober.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

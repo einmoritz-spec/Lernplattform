@@ -402,64 +402,74 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Profi Beule",
+     "text": "1. Frage: Wie geht es dir?\n2. Wickle das Kühlpack in ein Tuch.\n3. Halte es sanft an die Stelle.\n4. Sag einem Erwachsenen Bescheid.\n**Prüft:** Gefragt? Tuch dazwischen? Bescheid gesagt?",
      "stil": "rahmen",
-     "text": "1. Frage: Wie geht es dir?\n2. Wickle das Kühlpack in ein Tuch.\n3. Halte es sanft an die Stelle.\n4. Sag einem Erwachsenen Bescheid.\n**Prüft:** Gefragt? Tuch dazwischen? Bescheid gesagt?"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Profi Brandfinger (kleine Verbrennung)",
+     "text": "1. Frage: Wie geht es dir?\n2. Halte den Finger in handwarmes Wasser, nicht eiskalt, nie Eis.\n3. Höchstens zehn Minuten.\n4. Sag einem Erwachsenen Bescheid.\n**Große Verbrennung:** nicht kühlen, sofort 112!\n**Prüft:** Handwarm? Kein Eis? Bescheid gesagt?",
      "stil": "rahmen",
-     "text": "1. Frage: Wie geht es dir?\n2. Halte den Finger in handwarmes Wasser, nicht eiskalt, nie Eis.\n3. Höchstens zehn Minuten.\n4. Sag einem Erwachsenen Bescheid.\n**Große Verbrennung:** nicht kühlen, sofort 112!\n**Prüft:** Handwarm? Kein Eis? Bescheid gesagt?"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Profi Insektenstich",
+     "text": "1. Frage: Wie geht es dir? Wo hat es gestochen?\n2. Arm, Bein: Kühlpack mit Tuch auflegen.\n3. Sag einem Erwachsenen Bescheid.\n**Mund oder Rachen:** sofort 112! Eis lutschen lassen, Hals außen kühlen.\n**Prüft:** Nach der Stelle gefragt? Tuch dazwischen? Weißt du, wann die 112 kommt?",
      "stil": "rahmen",
-     "text": "1. Frage: Wie geht es dir? Wo hat es gestochen?\n2. Arm, Bein: Kühlpack mit Tuch auflegen.\n3. Sag einem Erwachsenen Bescheid.\n**Mund oder Rachen:** sofort 112! Eis lutschen lassen, Hals außen kühlen.\n**Prüft:** Nach der Stelle gefragt? Tuch dazwischen? Weißt du, wann die 112 kommt?"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Profi Seitenlage",
+     "text": "**Nur wenn die Person nicht antwortet, aber normal atmet.** Rufe: Hilfe! Ein Kind holt Erwachsene und ruft 112.\n1. Knie dich neben die Person.\n2. Lege den Arm auf deiner Seite angewinkelt nach oben, Handfläche nach oben.\n3. Nimm ihre andere Hand. Lege den Handrücken an ihre Wange auf deiner Seite und halte ihn fest.\n4. Fasse das Bein auf der anderen Seite am Knie und stelle es auf.\n5. Ziehe am Knie die Person zu dir herüber.\n6. Lege das obere Bein angewinkelt vor den Körper.\n7. Kopf sanft nach hinten, Mund leicht öffnen und nach unten.\n8. Zudecken und immer auf die Atmung achten.\n**Prüft:** Liegt die Person stabil auf der Seite? Ist der Mund offen und unten? Zugedeckt und beobachtet?",
      "stil": "rahmen",
-     "text": "**Nur wenn die Person nicht antwortet, aber normal atmet.** Rufe: Hilfe! Ein Kind holt Erwachsene und ruft 112.\n1. Knie dich neben die Person.\n2. Lege den Arm auf deiner Seite angewinkelt nach oben, Handfläche nach oben.\n3. Nimm ihre andere Hand. Lege den Handrücken an ihre Wange auf deiner Seite und halte ihn fest.\n4. Fasse das Bein auf der anderen Seite am Knie und stelle es auf.\n5. Ziehe am Knie die Person zu dir herüber.\n6. Lege das obere Bein angewinkelt vor den Körper.\n7. Kopf sanft nach hinten, Mund leicht öffnen und nach unten.\n8. Zudecken und immer auf die Atmung achten.\n**Prüft:** Liegt die Person stabil auf der Seite? Ist der Mund offen und unten? Zugedeckt und beobachtet?"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Fall 1",
+     "text": "Tarek stößt mit der Stirn an die Tischkante. Er weint und redet mit dir.",
      "stil": "strich",
-     "text": "Tarek stößt mit der Stirn an die Tischkante. Er weint und redet mit dir."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Fall 2",
+     "text": "Mila hat ein heißes Blech angefasst. Eine Fingerspitze ist rot.",
      "stil": "strich",
-     "text": "Mila hat ein heißes Blech angefasst. Eine Fingerspitze ist rot."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Fall 3",
+     "text": "Eine Wespe sticht Jonas in den Arm. Er schimpft und zeigt die Stelle.",
      "stil": "strich",
-     "text": "Eine Wespe sticht Jonas in den Arm. Er schimpft und zeigt die Stelle."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Fall 4",
+     "text": "Eine Wespe war im Saftglas. Ayla wird in den Mund gestochen.",
      "stil": "strich",
-     "text": "Eine Wespe war im Saftglas. Ayla wird in den Mund gestochen."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Fall 5",
+     "text": "Lea liegt im Flur. Sie antwortet nicht, aber sie atmet normal.",
      "stil": "strich",
-     "text": "Lea liegt im Flur. Sie antwortet nicht, aber sie atmet normal."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Fall 6",
+     "text": "Heißer Tee läuft Ben über Brust, Bauch und Arm.",
      "stil": "strich",
-     "text": "Heißer Tee läuft Ben über Brust, Bauch und Arm."
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -473,34 +483,56 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Zuerst immer:** Ich spreche die Person an und frage: Wie geht es dir?"
+     "text": "**Zuerst immer:** Ich spreche die Person an und frage: Wie geht es dir?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze die passenden Wörter ein.",
+     "text": "Beule: Ich wickle das Kühlpack in ein [Tuch] und lege es auf. Finger leicht verbrannt: Ich halte ihn in [handwarmes] Wasser, höchstens [zehn] Minuten. Stich am Arm: Ich [kühle] die Stelle. Stich im Mund: Ich rufe sofort die [112]. Große Verbrennung: Ich kühle [nicht] und rufe die 112. Die Person antwortet nicht, atmet aber normal: stabile [Seitenlage], zudecken, 112 rufen.",
      "speicher": true,
      "laenge": "gleich",
-     "text": "Beule: Ich wickle das Kühlpack in ein [Tuch] und lege es auf. Finger leicht verbrannt: Ich halte ihn in [handwarmes] Wasser, höchstens [zehn] Minuten. Stich am Arm: Ich [kühle] die Stelle. Stich im Mund: Ich rufe sofort die [112]. Große Verbrennung: Ich kühle [nicht] und rufe die 112. Die Person antwortet nicht, atmet aber normal: stabile [Seitenlage], zudecken, 112 rufen."
+     "reihe": [
+      0,
+      2,
+      3,
+      6,
+      4,
+      5,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Diese Hilfe kann ich vormachen:",
      "loesung": "Beispiel: Ich kann eine Beule kühlen.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Einen Erwachsenen hole ich, weil …",
      "loesung": "Beispiel: … ich nicht alles allein entscheiden muss und Hilfe gebraucht wird.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Warum kühlt man eine große Verbrennung nicht?",
      "loesung": "Weil der Körper dabei auskühlen kann.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

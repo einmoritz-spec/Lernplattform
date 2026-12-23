@@ -394,18 +394,20 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Merke",
      "text": "1 mm Regen = 1 Liter Wasser auf 1 m².\n10 Liter sind eine Gießkanne. Wir rechnen so, als käme alles Wasser vom Dach in der Tonne an.",
      "stil": "merk",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "text",
-     "text": "**Rechne die Dächer.**"
+     "text": "**Rechne die Dächer.**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Dach (Fläche)",
@@ -448,32 +450,35 @@
      "sp": 4,
      "kopf": true,
      "zh": 9,
+     "align": "links",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Drei Dächer bringen gleich viel Wasser. Welche sind es, und warum?",
      "loesung": "6 m² mit 10 mm, 12 m² mit 5 mm und 15 m² mit 4 mm bringen je 60 Liter. Je größer das Dach, desto weniger Regen braucht es für gleich viele Liter.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Profi: Unser Dach hat 8 m². Die Tonne ist leer und fasst 200 Liter. Im Monat fallen nacheinander 5 mm, 12 mm, 3 mm und 10 mm Regen, niemand gießt. Passt alles in die Tonne?",
      "loesung": "5 + 12 + 3 + 10 = 30 mm. 30 mal 8 = 240 Liter. Nein, 40 Liter laufen über.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Profi: Danach ist die Tonne voll. Wir gießen 6 Mal je 3 Kannen. Reicht das Wasser ohne neuen Regen?",
      "loesung": "6 mal 3 = 18 Kannen = 180 Liter. Ja, 20 Liter bleiben übrig.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

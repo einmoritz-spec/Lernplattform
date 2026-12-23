@@ -369,14 +369,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Punkte",
      "text": "**2** = ja   **1** = teils   **0** = nein\nZeichne zu jeder Frage deinen Beweis.",
      "stil": "info",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüffrage",
@@ -402,28 +401,29 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 27,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Punkte hat euer Ort zusammen? Begründe.",
      "loesung": "Zum Beispiel: Wir haben 4 Punkte, weil man sicher hinkommt und viele etwas finden, aber eine Bank im Schatten fehlt.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Denke an ein Kind im Rollstuhl oder an ein Kleinkind: Was ist hier schwierig? Was würde helfen?",
      "loesung": "Zum Beispiel: Die Stufe zur Wiese ist für den Rollstuhl zu hoch. Eine Rampe würde helfen.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -437,47 +437,46 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Wir schlagen vor, …",
      "loesung": "… eine zweite Bank in den Schatten zu stellen.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "… weil …",
      "loesung": "… man sich sonst in der Sonne nicht gut ausruhen kann.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Entscheiden kann das …",
      "loesung": "… die Schulleitung.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nützt der Vorschlag auch anderen Kindern? Wem?",
      "loesung": "Zum Beispiel: Auch kleine Kinder und Kinder, die nicht rennen wollen, haben einen Platz.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "So soll es aussehen. Zeichne.",
      "loesung": "Zum Beispiel: eine Bank unter einem Baum.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -490,7 +489,8 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

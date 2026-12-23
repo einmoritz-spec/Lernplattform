@@ -394,7 +394,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Sorte",
@@ -436,16 +435,22 @@
      "zl": 6,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 9,
-     "breiten": "gleich"
-    },
-    {
-     "typ": "text",
-     "text": "**Säulenbild:** Male von unten für jedes Ding ein Kästchen an. Bei mehr als 12 Dingen gilt ein Kästchen für 2, bei mehr als 24 ein Kästchen für 5."
-    },
-    {
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Säulenbild:** Male von unten für jedes Ding ein Kästchen an. Bei mehr als 12 Dingen gilt ein Kästchen für 2, bei mehr als 24 ein Kästchen für 5.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "",
@@ -544,50 +549,53 @@
      "kopf": false,
      "zh": 6,
      "align": "mitte",
-     "breiten": "gleich"
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Am häufigsten ist … Am schwersten ist …",
      "loesung": "Hängt von eurer Sammlung ab, zum Beispiel: Am häufigsten sind Folien. Am schwersten sind die Trinkpäckchen.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum muss das Häufigste nicht das Schwerste sein?",
      "loesung": "Es kommt darauf an, wie viele es sind und wie schwer jedes Ding ist. Wenige schwere Dinge können mehr wiegen als viele leichte.",
      "niveau": 2,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Versuch für eine Woche. Das können alle, weil …",
      "loesung": "Zum Beispiel: Wir bringen eine Dose statt Folie mit. Das können alle, weil fast jeder eine Dose nehmen kann.",
      "niveau": 2,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Häufigste Sorte heute: … Stück. In einer Woche: … Stück.",
      "loesung": "Die Zahlen aus eurer Zählung.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male: So sieht unsere Pause mit weniger Müll aus.",
      "loesung": "Zum Beispiel eine Brotdose und eine Trinkflasche.",
      "niveau": 1,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

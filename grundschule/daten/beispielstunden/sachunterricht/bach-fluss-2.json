@@ -383,14 +383,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Trage ein, was ihr beim Gießen gemessen habt.",
-     "z": 0,
      "loesung": "",
-     "niveau": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unser Versuch",
@@ -411,15 +411,15 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze die Wörter ein.",
      "text": "Bei Hochwasser braucht ein Fluss [Platz]. In der [Aue] bleibt ein Teil des Wassers eine Weile stehen. Dann fließt es [langsam] weiter. So sind die Orte weiter [unten] besser geschützt.",
      "speicher": true,
@@ -429,21 +429,29 @@
       0,
       3,
       1
-     ]
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Weidenbrück liegt unten am Fluss. Nach starkem Regen steht Wasser in den Kellern. Welchen Vorschlag empfiehlst du? Schreibe, warum, und nenne etwas aus deinem Versuch.\nA: Die Wiese oberhalb vom Dorf darf wieder überschwemmt werden.\nB: Der Fluss oberhalb wird gerade gezogen.\nC: Die Keller werden nach jedem Hochwasser leer gepumpt.",
-     "z": 4,
      "loesung": "Ich empfehle A, weil die Wiese Wasser zurückhält und nach und nach abgibt. Im Versuch kam das Wasser mit Aue später beim Dorf an.",
-     "niveau": 1
+     "niveau": 1,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Fluss steht ein Wehr. Warum ist das für wandernde Fische ein Problem? Wie kann eine Fischtreppe helfen?",
-     "z": 3,
      "loesung": "Das Wehr versperrt den Weg zu den Laichplätzen. Über eine Fischtreppe können manche Fische daran vorbeischwimmen.",
-     "niveau": 3
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

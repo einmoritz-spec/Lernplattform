@@ -406,13 +406,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Regeln für den Luchs",
+     "text": "Er geht nur auf Wald und auf Plättchen, Seite an Seite, nie schräg.\n**Brücke:** nur auf die Autobahn, der Luchs geht gerade hinüber.\n**Baumstreifen:** nur auf ein Feld. Auf Häuser darf nichts.",
      "stil": "merk",
-     "text": "Er geht nur auf Wald und auf Plättchen, Seite an Seite, nie schräg.\n**Brücke:** nur auf die Autobahn, der Luchs geht gerade hinüber.\n**Baumstreifen:** nur auf ein Feld. Auf Häuser darf nichts."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -472,38 +472,45 @@
      "zl": 6,
      "sp": 7,
      "kopf": true,
-     "kopfSp": true,
-     "breiten": "gleich",
+     "zh": 14,
      "align": "mitte",
-     "zh": 14
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Verbinde den Westwald mit dem Südwald. Nimm so wenige Plättchen wie möglich. Auf welche Felder legst du sie?",
      "loesung": "Brücke auf C4, Baumstreifen auf D4",
      "niveau": 1,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Jetzt soll der Luchs auch in den Nordwald kommen. Was legst du dazu?",
      "loesung": "Ein Baumstreifen auf F3",
      "niveau": 2,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Öffne den Umschlag „Neue Häuser“. Finde einen neuen Weg zum Nordwald.",
      "loesung": "Baumstreifen auf E3 und E2, zusammen 4 Plättchen",
      "niveau": 3,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum nützt eine Brücke auf C1 nichts? Schreibe auch den Merksatz von der Tafel auf.",
      "loesung": "Hinter C1 stehen Häuser. Eine Verbindung nützt nur, wenn auf beiden Seiten der Weg weitergeht.",
      "niveau": 0,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

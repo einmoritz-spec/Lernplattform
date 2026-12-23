@@ -353,11 +353,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Nur schauen, nichts anfassen!** Für jeden Fund ein Strich. Schreibt dazu, wo er ist."
+     "text": "**Nur schauen, nichts anfassen!** Für jeden Fund ein Strich. Schreibt dazu, wo er ist.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Das suchen wir",
@@ -426,22 +428,29 @@
      "zl": 9,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 15,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 15
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Stelle und wer dort etwas ändern kann:",
      "loesung": "Beispiel: Licht in der leeren Garderobe. Wir Kinder schalten es aus.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sparberatung: Bringt unser Vorschlag viel oder wenig? Ist er leicht oder schwer? Begründe.",
-     "niveau": 3,
      "loesung": "Beispiel: Er bringt viel, weil das Licht oft stundenlang an ist. Er ist leicht, weil ein Handgriff reicht.",
-     "z": 3
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

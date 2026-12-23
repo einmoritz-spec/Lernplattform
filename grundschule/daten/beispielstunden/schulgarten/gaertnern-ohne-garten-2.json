@@ -406,11 +406,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Teil 1:** Schätze zuerst, dann miss mit Sand."
+     "text": "**Teil 1:** Schätze zuerst, dann miss mit Sand.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gefäß (Buchstabe)",
@@ -435,14 +437,20 @@
      "sp": 4,
      "kopf": true,
      "zh": 13,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**Teil 2:** Die Größen der Gefäße"
+     "text": "**Teil 2:** Die Größen der Gefäße",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Größe",
@@ -478,49 +486,64 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Mörtelkübel: Wie viele Eimer mit je 10 Litern passen hinein? Wie viele Liter sind das? Welche Größe ist es?",
      "loesung": "4 Eimer, das sind 40 Liter, Größe M",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo wohnt der Kürbis? Schreibe die Größe und die Liter auf.",
      "loesung": "Größe L, 100 bis 500 Liter",
+     "niveau": 1,
      "z": 2,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "**Teil 3:** Wer passt in unser Gefäß?"
+     "text": "**Teil 3:** Wer passt in unser Gefäß?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Schild: Gefäß, Größe, Liter und Pflanze.",
      "loesung": "Beispiel: Eimer D, Größe S, 10 Liter, 1 Kopfsalat",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nenne zwei Pflanzungen für dieselbe Größe. Welche wählst du und warum?",
      "loesung": "Beispiel: In S passen 10 Radieschen oder 1 Paprika. Ich nehme Radieschen, weil sie nach etwa einem Monat fertig sind.",
+     "niveau": 2,
      "z": 3,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "**Teil 4:** Unser Gießplan"
+     "text": "**Teil 4:** Unser Gießplan",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wann?",
@@ -546,15 +569,21 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 17
+     "zh": 17,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Feigenbaum im 70-Liter-Kübel braucht an einem heißen Tag rund 10 Liter. Wie viele Liter sind das an 5 heißen Tagen?",
      "loesung": "5 · 10 Liter = 50 Liter",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

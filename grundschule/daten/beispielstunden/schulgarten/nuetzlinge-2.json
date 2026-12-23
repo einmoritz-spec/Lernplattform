@@ -430,11 +430,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Start:** N = Nützling, S = Schädling.  **Ende:** N, S oder **?** = kommt darauf an."
+     "text": "**Start:** N = Nützling, S = Schädling.  **Ende:** N, S oder **?** = kommt darauf an.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Tier",
@@ -468,27 +470,36 @@
      "zl": 4,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 20,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 20
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "kasten",
      "titel": "Wörter zum Abschreiben",
      "text": "stört · klebt · saugt Saft · schützt Läuse · jagt Insekten · wälzt Boden um · trägt Samen · Futter für Käfer",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Urteil: Ein Wort allein reicht für die … nicht. Sie nützt, weil … Sie stört, weil …",
      "loesung": "Beispiel: Für die Wespe reicht ein Wort nicht. Sie nützt, weil sie Insekten jagt. Sie stört, weil sie an unseren Kuchen will.",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Gartenregel:",
      "loesung": "Beispiel: Wir decken das Essen ab und spritzen kein Gift.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

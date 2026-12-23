@@ -8,7 +8,7 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
 const WURZEL = path.resolve(__dirname, "../.."), DATEN = path.join(WURZEL, "daten/beispielstunden");
 const BASIS = process.env.BASIS || "http://localhost:8765/grundschule/index.html";
 const lies = f => JSON.parse(fs.readFileSync(f, "utf8"));
-const themen = () => fs.existsSync(DATEN) ? fs.readdirSync(DATEN).sort().flatMap(f => fs.readdirSync(path.join(DATEN, f)).filter(x => x.endsWith(".json")).sort().map(x => `${f}/${x.slice(0, -5)}`)) : [];
+const themen = () => fs.existsSync(DATEN) ? fs.readdirSync(DATEN).sort().flatMap(f => fs.readdirSync(path.join(DATEN, f)).filter(x => x.endsWith(".json")).map(x => x.slice(0, -5)).sort().map(x => `${f}/${x}`)) : [];
 
 async function seite() {
   const br = await chromium.launch(), c = await br.newContext({ viewport: { width: 1300, height: 950 }, serviceWorkers: "block", locale: "de-DE", timezoneId: "Europe/Berlin" }), g = await c.newPage(), fehler = [];

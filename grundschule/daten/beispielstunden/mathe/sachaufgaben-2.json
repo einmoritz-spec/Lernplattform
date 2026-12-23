@@ -421,17 +421,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unsere Meldung (in einem Satz):",
      "loesung": "Beispiel A: 1000 Blatt Papier sind höher als unser Tisch.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "**Das brauchen wir.** Schreibt bei Woher: **gemessen**, **geschätzt** oder **Karte**."
+     "text": "**Das brauchen wir.** Schreibt bei Woher: **gemessen**, **geschätzt** oder **Karte**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Was?",
@@ -462,29 +466,43 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 11
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Überschlag (mit gerundeten Zahlen):",
      "loesung": "Beispiel A: 500 Blatt sind etwa 5 cm hoch. 1000 Blatt sind etwa 10 cm. Der Tisch ist etwa 70 cm hoch.",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Urteil (kreist ein):  stimmt  ·  stimmt nicht  ·  kommt darauf an",
      "loesung": "Beispiel A: stimmt nicht",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "**Unser Sendetext:** „Behauptet wird: … Wir haben angenommen: … Wir haben gerechnet: … Darum sagen wir: …“"
+     "text": "**Unser Sendetext:** „Behauptet wird: … Wir haben angenommen: … Wir haben gerechnet: … Darum sagen wir: …“",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Nachfrage an uns und unsere Antwort:",
      "loesung": "Beispiel: „Und wenn der Stapel fest gepresst ist?“ Dann ist er eher noch niedriger.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -497,40 +515,46 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Meldung A",
      "text": "**1000 Blatt Kopierpapier sind aufeinander höher als unser Tisch.**\nDas dürft ihr nutzen: Ein Paket hat 500 Blatt. Messt das Paket und den Tisch.",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Meldung B",
      "text": "**Ein Kind putzt in einem Jahr mehr als 10 Stunden lang Zähne.**\nDas dürft ihr nutzen: 2-mal am Tag, jedes Mal etwa 2 Minuten. 1 Jahr = 365 Tage. 1 Stunde = 60 Minuten.",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Meldung C",
      "text": "**Dein Herz schlägt an einem Tag mehr als 50 000-mal.**\nDas dürft ihr nutzen: Fühlt den Puls am Handgelenk und zählt eine Minute lang.",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Meldung D",
      "text": "**Fassen sich alle Kinder unserer Klasse mit ausgestreckten Armen an den Händen, reicht die Kette zweimal rund um unser Klassenzimmer.**\nDas dürft ihr nutzen: Ihr habt ein Maßband. Denkt an alle Kinder der Klasse.",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Meldung E",
      "text": "**Unsere Klasse verbraucht in einem Schuljahr mehr als 10 000 Blatt Papier.**\nDas dürft ihr nutzen: Ein Schuljahr hat etwa 190 Schultage. Prüft zwei Annahmen: wenig und viel Papier.",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Meldung F",
      "text": "**In vier Grundschuljahren verbringt ein Kind zusammen mehr als ein ganzes Jahr in der Schule, Tag und Nacht gerechnet.**\nDas dürft ihr nutzen: 24 Kinder in der Klasse. 2 Pausen am Tag. 15 Minuten Schulweg. Etwa 190 Schultage im Jahr. Prüft: kurzer und langer Schultag.",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

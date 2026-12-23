@@ -441,22 +441,21 @@
    },
    "bs": [
     {
-     "typ": "text",
+     "text": "Am Freitag durfte Amira zum ersten Mal Krümel, das Meerschweinchen der Klasse, mit nach Hause nehmen. „Bei mir passiert ihm nichts“, versprach sie ihrem Freund Jonte.\n\nAm Nachmittag fütterte sie Krümel mit Haferflocken. Da klingelte das Telefon. Amira rannte in die Küche. Als sie zurückkam, stand die Käfigtür offen. Der Käfig war leer.\n\n„Krümel?“, flüsterte sie. Unter dem Sofa war er nicht. Hinter dem Schrank war er auch nicht. Auf dem Teppich lagen ein paar Haferflocken. Sie führten in den Flur. Dort stand Papas alter Wanderrucksack. Ihr kleiner Bruder Milo saß daneben und schaute schnell weg.\n\nIn diesem Moment drehte sich der Schlüssel in der Haustür. Mama kam heim.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
-     "text": "Am Freitag durfte Amira zum ersten Mal Krümel, das Meerschweinchen der Klasse, mit nach Hause nehmen. „Bei mir passiert ihm nichts“, versprach sie ihrem Freund Jonte.\n\nAm Nachmittag fütterte sie Krümel mit Haferflocken. Da klingelte das Telefon. Amira rannte in die Küche. Als sie zurückkam, stand die Käfigtür offen. Der Käfig war leer.\n\n„Krümel?“, flüsterte sie. Unter dem Sofa war er nicht. Hinter dem Schrank war er auch nicht. Auf dem Teppich lagen ein paar Haferflocken. Sie führten in den Flur. Dort stand Papas alter Wanderrucksack. Ihr kleiner Bruder Milo saß daneben und schaute schnell weg.\n\nIn diesem Moment drehte sich der Schlüssel in der Haustür. Mama kam heim."
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "**Fadenplan:** Schreibe zu jedem Faden eine Idee in Stichwörtern.",
      "loesung": "Eigene Ideen. Beispiel: Krümel sitzt im Rucksack. Milo wollte mit ihm wandern. Amira erzählt Mama alles und ist erleichtert.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Faden",
@@ -487,18 +486,18 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "**Mein Schluss:** Schreibe weiter. Knote alle drei Fäden fest. Beginne nach dem Satz „Mama kam heim.“",
      "loesung": "Beispiel: Amira kniete sich zu Milo. „Weißt du, wo Krümel ist?“, fragte sie leise. Milo zeigte auf den Rucksack. „Ich wollte mit ihm wandern gehen“, flüsterte er. Dort knabberte Krümel Haferflocken. Dann erzählte Amira Mama alles. Sie war erleichtert.",
      "niveau": 0,
      "z": 26,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schluss-Prüfstelle: Das sagt meine Gruppe",
@@ -528,7 +527,8 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

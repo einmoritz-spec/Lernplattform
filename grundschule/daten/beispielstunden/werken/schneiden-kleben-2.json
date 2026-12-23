@@ -433,20 +433,19 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**KS** = Klebestift · **BK** = Bastelkleber · **WL** = Weißleim · **KL** = Kleister",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "ueberschrift",
      "text": "Vermute: Welchen Kleber nimmst du?",
      "stufe": "3",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Das klebe ich",
@@ -477,27 +476,28 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 9,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "zh": 9
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "ueberschrift",
      "text": "Schnabelprobe: Kreise ein, wie gut der Kleber hält.",
      "stufe": "3",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "text",
      "text": "Wir prüfen Paar (A, B, C oder D): ______",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Kleber",
@@ -528,27 +528,29 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 10,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "zh": 10
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Euer Rat: Für … nehmen wir …, weil …",
      "loesung": "Zum Beispiel: Für Holz auf Holz nehmen wir Weißleim, weil die Probe beim Aufziehen zu geblieben ist.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum wird Papier wellig, wenn du viel flüssigen Kleber nimmst? Was rätst du?",
      "loesung": "Flüssiger Kleber bringt Feuchtigkeit ins Papier, darum wellt es sich. Sparsam auftragen oder den Klebestift nehmen.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -561,39 +563,39 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So klebst du an jeder Station",
      "text": "1. Miss am ersten Streifen 3 cm ab und mache einen Strich.\n2. Trage deinen Kleber nur bis zum Strich auf. (Station C: auf die Pappe)\n3. Lege den zweiten Streifen genau darauf.\n4. Drücke fest und zähle bis 20.\n5. Schreibe Buchstabe, Kürzel und Namen darauf.\n6. Lege die Probe auf deine Trockenpappe.",
      "stil": "merk",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "So viel Kleber",
      "text": "**KS** einmal dünn darüberstreichen\n**BK** wenige kleine Punkte\n**WL** dünn mit dem Pinsel\n**KL** dünn mit dem Pinsel",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Stern: Du bist schon fertig?",
      "text": "Klebe noch eine Probe mit **viel** Kleber. Schreibe „viel“ darauf. Was ist anders?",
      "stil": "idee",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Vor dem Wechsel",
      "text": "Deckel zu. Pinsel zurück in den Napf. Tisch abwischen.",
      "stil": "strich",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Testkarte: Die Schnabelprobe",
      "text": "1. **Schütteln:** Schüttle die Probe zehnmal.\n2. **Becher:** Halte oben fest. Unten hängt der Becher. Lege 20 Steine hinein.\n3. **Aufziehen:** Ziehe beide Enden langsam auseinander.\n\n**fest:** bleibt zu oder das Material reißt\n**mittel:** hält den Becher, geht aber auf\n**los:** geht beim Schütteln oder am Becher auf",
      "stil": "merk",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

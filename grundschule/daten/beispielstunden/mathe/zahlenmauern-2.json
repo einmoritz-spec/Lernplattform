@@ -346,11 +346,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Erfinderpaar:** Schreibt fünf Aufgaben mit Ergebnis. **Eine** passt nicht zum Muster. Sie ist trotzdem richtig gerechnet."
+     "text": "**Erfinderpaar:** Schreibt fünf Aufgaben mit Ergebnis. **Eine** passt nicht zum Muster. Sie ist trotzdem richtig gerechnet.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -380,34 +382,48 @@
      "zl": 6,
      "sp": 2,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 13,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 13
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "text",
-     "text": "**Finderpaar:** Welche Aufgabe stört? Schreibt sie neu, so dass sie passt. Wie heißt die Regel?"
+     "text": "**Finderpaar:** Welche Aufgabe stört? Schreibt sie neu, so dass sie passt. Wie heißt die Regel?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Störenfried Nummer … So passt er:",
      "loesung": "Beispiel: Nummer 4. So passt er: 53 + 14 = 67",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Regel (wird … größer, bleibt gleich, wird kleiner):",
      "loesung": "Beispiel: Die erste Zahl wird immer um 10 größer, die zweite bleibt gleich. Darum wird das Ergebnis um 10 größer.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
+     "art": "linie",
      "typ": "linie"
     },
     {
-     "typ": "aufgabe",
      "anw": "Geheim, vor dem Tauschen nach hinten falten: Unser Störenfried und unsere Regel",
      "loesung": "Beispiel: Nummer 4, erste Zahl immer 10 mehr",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

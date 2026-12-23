@@ -431,11 +431,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Von oben gezeichnet:** Startmatte mit Pfeil, zwei Dinge auf dem Weg, ✗ beim Schatz."
+     "text": "**Von oben gezeichnet:** Startmatte mit Pfeil, zwei Dinge auf dem Weg, ✗ beim Schatz.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -444,17 +446,23 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 175
+     "zh": 175,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
-     "text": "Unser Weg"
+     "text": "Unser Weg",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -490,26 +498,35 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
+     "zh": 17,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 17
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "Wörter",
      "text": "links · rechts · Schritte · bis zur Bank · zum Baum · zum Tor · zur Matte · zuerst · danach · zuletzt",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das haben wir nach der Suche geändert:",
      "loesung": "Beispiel: Bei Schritt 2 heißt es jetzt „nach links“, so wie der Geher steht.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Schreibt den Rückweg auf, ohne ihn zu gehen.",
      "loesung": "Beispiel: Dreh dich zweimal nach links. Geh 3 Schritte, dreh dich nach links. Geh 5 Schritte, dreh dich nach rechts. Geh 8 Schritte.",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

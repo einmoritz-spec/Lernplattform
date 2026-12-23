@@ -398,11 +398,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Notiere zu jeder Antwort **ein Wort** oder male ein kleines Bild."
+     "text": "Notiere zu jeder Antwort **ein Wort** oder male ein kleines Bild.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Frage",
@@ -443,20 +445,21 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 23,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche: Was ist in beiden Berufen gleich, was ist verschieden?",
      "loesung": "Offen, je nach Gästen. Zum Beispiel: Beide arbeiten mit anderen zusammen. Nur ein Gast braucht Werkzeug zum Reparieren.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

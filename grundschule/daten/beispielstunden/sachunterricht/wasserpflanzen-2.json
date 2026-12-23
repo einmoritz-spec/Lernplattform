@@ -314,11 +314,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Mein Wettschein:** Platz 1: …………… Platz 2: …………… Platz 3: ……………"
+     "text": "**Mein Wettschein:** Platz 1: …………… Platz 2: …………… Platz 3: ……………",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stoff",
@@ -352,20 +354,24 @@
      "zl": 4,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 9,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 9
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20270%22%20width%3D%22600%22%20height%3D%22270%22%3E%3Crect%20x%3D%220%22%20y%3D%22175%22%20width%3D%22600%22%20height%3D%2295%22%20fill%3D%22%236b4a2f%22/%3E%3Crect%20x%3D%220%22%20y%3D%22150%22%20width%3D%22600%22%20height%3D%2228%22%20fill%3D%22%238a5a2b%22%20opacity%3D%22.75%22/%3E%3Cpath%20d%3D%22M5%20175%20Q110%2040%20215%20175%20Z%22%20fill%3D%22%237a5a36%22/%3E%3Cpath%20d%3D%22M5%20175%20Q110%2040%20215%20175%20Q110%2080%205%20175%20Z%22%20fill%3D%22%238fb04a%22%20stroke%3D%22%234d6b25%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M70%20126%20l0%20-26%20m0%208%20l-9%20-8%20m9%208%20l9%20-8%22%20stroke%3D%22%23a8432f%22%20stroke-width%3D%224%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M100%20116%20l0%20-26%20m0%208%20l-9%20-8%20m9%208%20l9%20-8%22%20stroke%3D%22%23a8432f%22%20stroke-width%3D%224%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M132%20120%20l0%20-26%20m0%208%20l-9%20-8%20m9%208%20l9%20-8%22%20stroke%3D%22%23a8432f%22%20stroke-width%3D%224%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M158%20134%20l0%20-26%20m0%208%20l-9%20-8%20m9%208%20l9%20-8%22%20stroke%3D%22%23a8432f%22%20stroke-width%3D%224%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M345%20175%20Q450%2040%20555%20175%20Z%22%20fill%3D%22%237a5a36%22/%3E%3Cpath%20d%3D%22M345%20175%20Q450%2040%20555%20175%20Q450%2080%20345%20175%20Z%22%20fill%3D%22%238fb04a%22%20stroke%3D%22%234d6b25%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M410%20126%20l0%20-26%20m0%208%20l-9%20-8%20m9%208%20l9%20-8%22%20stroke%3D%22%23a8432f%22%20stroke-width%3D%224%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M440%20116%20l0%20-26%20m0%208%20l-9%20-8%20m9%208%20l9%20-8%22%20stroke%3D%22%23a8432f%22%20stroke-width%3D%224%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M472%20120%20l0%20-26%20m0%208%20l-9%20-8%20m9%208%20l9%20-8%22%20stroke%3D%22%23a8432f%22%20stroke-width%3D%224%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M498%20134%20l0%20-26%20m0%208%20l-9%20-8%20m9%208%20l9%20-8%22%20stroke%3D%22%23a8432f%22%20stroke-width%3D%224%22%20fill%3D%22none%22/%3E%3Cline%20x1%3D%2230%22%20y1%3D%2245%22%20x2%3D%2260%22%20y2%3D%22135%22%20stroke%3D%22%23111%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2245%22%20r%3D%2220%22%20fill%3D%22%23fff%22%20stroke%3D%22%23111%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%2230%22%20y%3D%2253%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3E1%3C/text%3E%3Cline%20x1%3D%22195%22%20y1%3D%2235%22%20x2%3D%22128%22%20y2%3D%2295%22%20stroke%3D%22%23111%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22195%22%20cy%3D%2235%22%20r%3D%2220%22%20fill%3D%22%23fff%22%20stroke%3D%22%23111%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22195%22%20y%3D%2243%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3E2%3C/text%3E%3Cline%20x1%3D%22280%22%20y1%3D%2270%22%20x2%3D%22280%22%20y2%3D%22162%22%20stroke%3D%22%23111%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22280%22%20cy%3D%2270%22%20r%3D%2220%22%20fill%3D%22%23fff%22%20stroke%3D%22%23111%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22280%22%20y%3D%2278%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3E3%3C/text%3E%3Cline%20x1%3D%22330%22%20y1%3D%22235%22%20x2%3D%22300%22%20y2%3D%22215%22%20stroke%3D%22%23111%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22235%22%20r%3D%2220%22%20fill%3D%22%23fff%22%20stroke%3D%22%23111%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22330%22%20y%3D%22243%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3E4%3C/text%3E%3C/svg%3E",
      "ratio": 0.45,
      "breite": 72,
      "align": "mitte",
-     "unter": "Ein Hochmoor von der Seite"
+     "rahmen": false,
+     "unter": "Ein Hochmoor von der Seite",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1",
@@ -383,24 +389,35 @@
      "zl": 2,
      "sp": 4,
      "kopf": true,
+     "zh": 8,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 8
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "Wörter: Schlenke · Torf · Bulte · Torfmoos"
+     "text": "Wörter: Schlenke · Torf · Bulte · Torfmoos",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das ist besonders am Torfmoos: …",
      "loesung": "Es kann sehr viel Wasser speichern (bis zum 20-Fachen) und bildet Torf.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Hochmoor leben wenige Wasserorganismen, weil …",
      "loesung": "… das Wasser sauer und nährstoffarm ist und die Temperatur stark schwankt.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

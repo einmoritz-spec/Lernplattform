@@ -350,63 +350,63 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Anruf A",
      "text": "**Sag sofort:** In unserem Garten läuft ein Igel. Es ist Herbst. Soll ich ihn mitnehmen?\n**Sag nur, wenn gefragt:** Er ist schön rund. Er läuft flink und sucht Futter.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Anruf B",
      "text": "**Sag sofort:** Vor unserer Tür liegt ein Igel. Es ist kalt. Was soll ich tun?\n**Sag nur, wenn gefragt:** Er ist sehr dünn. Er wackelt und sieht krank aus.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Anruf C",
      "text": "**Sag sofort:** Wir fahren Ski. Hinter den Bäumen steht ein Reh. Darf ich hinfahren?\n**Sag nur, wenn gefragt:** Das Reh steht still. Es ist nicht verletzt. Es ist abseits der Piste.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Anruf D",
      "text": "**Sag sofort:** Im Garten liegt ein großer Laubhaufen. Papa will ihn wegräumen.\n**Sag nur, wenn gefragt:** Es ist Spätherbst. Der Haufen stört nicht. Vielleicht wohnt dort ein Tier.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "kasten",
      "titel": "Anruf E",
      "text": "**Sag sofort:** An unserem Fenster sitzen Vögel. Es liegt Schnee. Kann ich etwas tun?\n**Sag nur, wenn gefragt:** Es sind Spatzen und Amseln. Sie suchen Futter.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Anruf F",
      "text": "**Sag sofort:** An unserem Schuppen ist ein Wespennest. Was sollen wir machen?\n**Sag nur, wenn gefragt:** Es ist Sommer. Die Wespen fliegen ein und aus. Das Nest ist direkt über der Tür und muss weg.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Hilfekarte für das Beratungstelefon",
      "text": "**Frage:** Wie sieht das Tier aus? Was tut es? Wo und wann ist es?\n**Rate:** Lass es in Ruhe, weil …\nRuf mit einem Erwachsenen Fachleute an, weil …\nDu kannst selbst helfen: …",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Für Profis: Widersprich!",
      "text": "„Ich will ihn aber mitnehmen!“\n„Das Reh freut sich bestimmt über Besuch!“\n„Der Haufen sieht unordentlich aus!“",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

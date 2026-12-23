@@ -360,58 +360,58 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Die Patientenakte",
      "text": "Tarek soll **14 · 23** rechnen.\nEr schreibt: 10 · 20 = 200 und 4 · 3 = 12, zusammen 212.",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erster Blick: Kann 212 stimmen? Rechne zum Vergleich 10 · 23.",
      "loesung": "Nein. 10 · 23 = 230. Schon 10 mal die 23 ist mehr als 212, und Tarek braucht 14 mal die 23.",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Untersuchung: Klebt die vier Teile mit etwas Abstand auf oder zeichnet die Skizze hierher. Schreibt zu jedem Teil die Malaufgabe. Kreist die vergessenen Teile rot ein.",
      "loesung": "10 · 20 = 200, 10 · 3 = 30, 4 · 20 = 80, 4 · 3 = 12. Vergessen: 10 · 3 und 4 · 20.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "abstand",
-     "h": 130
+     "h": 130,
+     "typ": "abstand"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Befund: Was hat Tarek vergessen? Wie viel fehlt ihm?",
      "loesung": "Er hat 10 · 3 = 30 und 4 · 20 = 80 vergessen. Es fehlen 110. Richtig: 200 + 30 + 80 + 12 = 322.",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Rat an Tarek: Was soll er beim nächsten Mal tun?",
      "loesung": "Zum Beispiel: Zeichne ein Rechteck. Jeder Teil der ersten Zahl muss mit jedem Teil der zweiten Zahl malgenommen werden.",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nachkontrolle, allein: Rechne 13 · 24. Zeichne zuerst eine Skizze mit vier Teilen.",
      "loesung": "10 · 20 = 200, 10 · 4 = 40, 3 · 20 = 60, 3 · 4 = 12, zusammen 312.",
      "niveau": 0,
      "z": 14,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -425,53 +425,53 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Übungsfeld 12 · 13: Schreibe in jedes der vier Teile die Malaufgabe. Rechne alles zusammen.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 320 290%22 width=%22320%22 height=%22290%22 font-family=%22sans-serif%22 font-size=%2222%22%3E%3Crect x=%2250%22 y=%2240%22 width=%22260%22 height=%22240%22 fill=%22%23fff%22/%3E%3Cpath d=%22M50 40v240M70 40v240M90 40v240M110 40v240M130 40v240M150 40v240M170 40v240M190 40v240M210 40v240M230 40v240M250 40v240M270 40v240M290 40v240M310 40v240M50 40h260M50 60h260M50 80h260M50 100h260M50 120h260M50 140h260M50 160h260M50 180h260M50 200h260M50 220h260M50 240h260M50 260h260M50 280h260%22 stroke=%22%23999%22 fill=%22none%22/%3E%3Crect x=%2250%22 y=%2240%22 width=%22260%22 height=%22240%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%224%22/%3E%3Cline x1=%22250%22 y1=%2240%22 x2=%22250%22 y2=%22280%22 stroke=%22%23000%22 stroke-width=%225%22/%3E%3Cline x1=%2250%22 y1=%22240%22 x2=%22310%22 y2=%22240%22 stroke=%22%23000%22 stroke-width=%225%22/%3E%3Ctext x=%22150.0%22 y=%2228%22 text-anchor=%22middle%22%3E10%3C/text%3E%3Ctext x=%22280.0%22 y=%2228%22 text-anchor=%22middle%22%3E3%3C/text%3E%3Ctext x=%2222%22 y=%22148.0%22 text-anchor=%22middle%22%3E10%3C/text%3E%3Ctext x=%2222%22 y=%22268.0%22 text-anchor=%22middle%22%3E2%3C/text%3E%3C/svg%3E",
      "ratio": 0.906,
      "breite": 30,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zusammen:",
      "loesung": "10 · 10 = 100, 10 · 3 = 30, 2 · 10 = 20, 2 · 3 = 6, zusammen 156.",
      "niveau": 0,
      "z": 1,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tareks Feld 14 · 23: Schneidet es aus. Zerschneidet es dann an den zwei dicken Linien.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 520 330%22 width=%22520%22 height=%22330%22 font-family=%22sans-serif%22 font-size=%2222%22%3E%3Crect x=%2250%22 y=%2240%22 width=%22460%22 height=%22280%22 fill=%22%23fff%22/%3E%3Cpath d=%22M50 40v280M70 40v280M90 40v280M110 40v280M130 40v280M150 40v280M170 40v280M190 40v280M210 40v280M230 40v280M250 40v280M270 40v280M290 40v280M310 40v280M330 40v280M350 40v280M370 40v280M390 40v280M410 40v280M430 40v280M450 40v280M470 40v280M490 40v280M510 40v280M50 40h460M50 60h460M50 80h460M50 100h460M50 120h460M50 140h460M50 160h460M50 180h460M50 200h460M50 220h460M50 240h460M50 260h460M50 280h460M50 300h460M50 320h460%22 stroke=%22%23999%22 fill=%22none%22/%3E%3Crect x=%2250%22 y=%2240%22 width=%22460%22 height=%22280%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%224%22/%3E%3Cline x1=%22450%22 y1=%2240%22 x2=%22450%22 y2=%22320%22 stroke=%22%23000%22 stroke-width=%225%22/%3E%3Cline x1=%2250%22 y1=%22240%22 x2=%22510%22 y2=%22240%22 stroke=%22%23000%22 stroke-width=%225%22/%3E%3Ctext x=%22250.0%22 y=%2228%22 text-anchor=%22middle%22%3E20%3C/text%3E%3Ctext x=%22480.0%22 y=%2228%22 text-anchor=%22middle%22%3E3%3C/text%3E%3Ctext x=%2222%22 y=%22148.0%22 text-anchor=%22middle%22%3E10%3C/text%3E%3Ctext x=%2222%22 y=%22288.0%22 text-anchor=%22middle%22%3E4%3C/text%3E%3C/svg%3E",
      "ratio": 0.635,
      "breite": 68,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "So kann der Befund beginnen",
      "text": "Tarek hat die Teile … und … vergessen.\nDiese Teile gehören dazu, weil …\nBeim nächsten Mal soll er …",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

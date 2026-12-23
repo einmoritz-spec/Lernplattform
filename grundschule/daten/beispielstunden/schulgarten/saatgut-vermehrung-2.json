@@ -336,46 +336,53 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Station Nass: Tomate",
      "text": "1. Samen mit dem Löffel ins Sieb holen.\n2. Unter Wasser reiben, bis der Schleim weg ist.\n3. Auf den Teller streichen, Schild dazu.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Station Trocken: Bohne, Sonnenblume, Tagetes",
      "text": "1. Hülse aufbrechen oder Kopf zerreiben.\n2. Samen von Resten trennen.\n3. Jede Art in ein eigenes Schälchen.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Station Tüte: Falten",
      "text": "1. Quadrat Ecke auf Ecke zum Dreieck falten.\n2. Rechte und linke untere Ecke zur anderen Seite falten.\n3. Vordere Spitze oben in die Tasche stecken.\n4. Erst beschriften, dann füllen und zukleben.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Auf die Tüte gehört",
      "text": "Art · Sorte · Erntejahr",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe auf, was auf deine Tüte kommt: Art, Sorte und Erntejahr.",
      "loesung": "Beispiel: Gartenbohne, Saxa, dieses Jahr",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne einen Samen, den du gewonnen hast, und schreibe den Namen der Pflanze dazu.",
      "loesung": "Zum Beispiel ein Bohnensamen mit dem Wort Bohne",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Tüte",
@@ -416,30 +423,37 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 12,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum lohnt es sich nicht, Samen aus einer F1-Tomate zu sammeln?",
      "loesung": "Die neuen Pflanzen haben andere Eigenschaften als die Mutterpflanze.",
+     "niveau": 1,
      "z": 3,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum baut man im Saatgutbeet von jeder Art nur eine Sorte an?",
      "loesung": "Sonst entstehen Kreuzungen zwischen den Sorten.",
+     "niveau": 2,
      "z": 3,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie bewahrst du deine Tüte auf?",
      "loesung": "kühl, trocken und vor Tieren sicher",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

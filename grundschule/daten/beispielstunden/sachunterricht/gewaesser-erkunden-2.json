@@ -423,31 +423,39 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Platz Nummer: ........   Kreise ein, was du siehst. Mache daneben für jedes Tier einen Strich."
+     "text": "Platz Nummer: ........   Kreise ein, was du siehst. Mache daneben für jedes Tier einen Strich.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "begriffskarten",
      "karten": "Stockente | | bilder/sachunterricht/tpw/voegel/stockente-a.webp\nBlässhuhn | | bilder/sachunterricht/gewaesser/blaesshuhn.webp\nGraureiher | | bilder/sachunterricht/gewaesser/graureiher.webp\nLibelle | | bilder/sachunterricht/gewaesser/koenigslibelle.webp\nFrosch | | bilder/sachunterricht/tpw/amphibien/kleiner-wasserfrosch.webp\nWasserläufer | | bilder/sachunterricht/gewaesser/wasserlaeufer.webp\nSeerose | | bilder/sachunterricht/tpw/pflanzen/weisse-seerose.webp\nSchwertlilie | | bilder/sachunterricht/tpw/pflanzen/sumpf-schwertlilie.webp\nHöckerschwan | | bilder/sachunterricht/tpw/voegel/hoeckerschwan.webp\nSchnecke | | bilder/sachunterricht/tpw/wirbellose/spitzschlammschnecke.webp\nSchilf | | bilder/sachunterricht/tpw/pflanzen/schilfrohr.webp\netwas anderes | | ",
      "inhalt": "wortbild",
      "proSeite": "16",
      "artikel": false,
      "schnitt": false,
-     "quelle": false
+     "quelle": false,
+     "typ": "begriffskarten"
     },
     {
-     "typ": "text",
-     "text": "**Blütenfarben** (kreise ein): weiß · gelb · rosa · rot · violett · blau · andere"
+     "text": "**Blütenfarben** (kreise ein): weiß · gelb · rosa · rot · violett · blau · andere",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "**Ein Tier**, das ich genau angesehen habe:"
+     "text": "**Ein Tier**, das ich genau angesehen habe:",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -460,14 +468,17 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**Eine Pflanze**, die ich genau angesehen habe:"
+     "text": "**Eine Pflanze**, die ich genau angesehen habe:",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -480,7 +491,8 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -494,11 +506,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Platz Nummer: ........   Wetter: ................................"
+     "text": "Platz Nummer: ........   Wetter: ................................",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Uhrzeit",
@@ -544,18 +558,24 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**Blütenfarben** (kreise ein): weiß · gelb · rosa · rot · violett · blau · andere"
+     "text": "**Blütenfarben** (kreise ein): weiß · gelb · rosa · rot · violett · blau · andere",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
-     "text": "**Meine Skizze**"
+     "text": "**Meine Skizze**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -568,15 +588,16 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum muss man öfter herkommen, um Veränderungen zu sehen?",
      "loesung": "Nur wenn ich Aufzeichnungen von verschiedenen Besuchen vergleiche, merke ich, was neu ist oder fehlt.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

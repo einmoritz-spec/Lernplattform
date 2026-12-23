@@ -419,11 +419,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Ja-oder-Nein-Fragen:** Mache für jede Antwort einen Strich."
+     "text": "**Ja-oder-Nein-Fragen:** Mache für jede Antwort einen Strich.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Frage",
@@ -454,15 +456,21 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
+     "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**Offene Fragen:** Schreibe Stichworte."
+     "text": "**Offene Fragen:** Schreibe Stichworte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Frage",
@@ -488,14 +496,20 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 16
+     "zh": 16,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 3,
      "anw": "Passt ein Wunsch nicht zu dem, was möglich ist? Schreibe einen Satz.",
      "loesung": "Beispiel: Viele wünschen ein großes Beet, aber in den Ferien kann nur selten jemand gießen.",
-     "z": 3
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

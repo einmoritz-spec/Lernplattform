@@ -449,26 +449,26 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Fassung A",
      "text": "Igel hatte ein wunder-\nschönes Segelboot. Als die\nEnte, die am Ufer stand,\nfragte, ob sie mit-\nfahren dürfe, sagte er, dass\nsie einsteigen solle. Auch\ndie Maus fragte und durfte\ndann auch noch mit.",
      "stil": "strich",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Fassung B",
      "text": "Igel hat ein Boot.\nDie Ente fragt:\n„Darf ich mit?“\nIgel ruft: „Ja, komm!“\nDie Maus fragt:\n„Darf ich mit?“\nIgel ruft: „Ja, komm!“",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lest reihum. Welche Fassung ist leichter? Schreibt zwei Gründe auf.",
      "loesung": "B: Die Sätze sind kurz. Jede Zeile gehört zusammen. Kein Wort ist getrennt. Die Frage kommt wieder.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -482,18 +482,18 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es",
      "text": "Schreibe einen Satz in eine Zeile.\nSprich ihn leise. Wo gehört er zusammen?\nSchneide dort. Klebe die Teile untereinander.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linien",
      "z": 8,
      "lin": "2",
      "modus": "leer",
-     "text": ""
+     "text": "",
+     "typ": "linien"
     }
    ]
   }

@@ -430,25 +430,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Tuwörter",
+     "text": "gibt · legt · schneidet · streut · verstreicht · wäscht",
      "stil": "strich",
      "align": "mitte",
-     "text": "gibt · legt · schneidet · streut · verstreicht · wäscht"
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Setze in jede Zeile das passende Tuwort ein.",
+     "loesung": "",
+     "niveau": 1,
      "z": 0,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "sp": 3,
-     "zl": 7,
-     "kopf": true,
-     "breiten": "inhalt",
-     "zh": 12,
      "zellen": [
       [
        "Satzanfang",
@@ -485,19 +481,31 @@
        "[gibt]",
        "man zwei Löffel Quark auf das Brot."
       ]
-     ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schneide die Zeilen aus und ordne sie. Schreibe dann vorne den Satzanfang hin.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Satzanfänge",
+     "text": "Zuerst · Danach · Dann · Nun · Anschließend · Zum Schluss",
      "stil": "strich",
      "align": "mitte",
-     "text": "Zuerst · Danach · Dann · Nun · Anschließend · Zum Schluss"
+     "typ": "kasten"
     }
    ]
   },
@@ -510,18 +518,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe in jede Zeile einen Schritt. Fange mit dem Tuwort an, zum Beispiel: wäscht man …",
+     "loesung": "",
+     "niveau": 2,
      "z": 0,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "sp": 2,
-     "zl": 7,
-     "kopf": true,
-     "breiten": "inhalt",
-     "zh": 14,
      "zellen": [
       [
        "Satzanfang",
@@ -551,27 +555,39 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 7,
+     "sp": 2,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schneide die Zeilen aus, ordne sie und schreibe vorne den Satzanfang hin.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Satzanfänge",
+     "text": "Zuerst · Danach · Dann · Nun · Anschließend · Zum Schluss",
      "stil": "strich",
      "align": "mitte",
-     "text": "Zuerst · Danach · Dann · Nun · Anschließend · Zum Schluss"
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Schreibe einen Satz mit „bevor“ oder „nachdem“.",
+     "loesung": "Bevor man streut, verstreicht man den Quark.",
+     "niveau": 3,
      "z": 2,
      "lin": "2",
-     "niveau": 3,
-     "loesung": "Bevor man streut, verstreicht man den Quark."
+     "typ": "aufgabe"
     }
    ]
   }

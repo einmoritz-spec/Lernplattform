@@ -378,11 +378,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Auftrag:** Der beladene Wagen muss die Stufe hinauf. Vor der Stufe ist nur **60 cm** Platz."
+     "text": "**Auftrag:** Der beladene Wagen muss die Stufe hinauf. Vor der Stufe ist nur **60 cm** Platz.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Rampe",
@@ -416,42 +418,45 @@
      "zl": 4,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "align": "mitte",
-     "breiten": "gleich"
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe: Je länger die Rampe, desto …",
      "loesung": "Je länger die Rampe, desto weniger Kraft brauche ich und desto länger ist der Weg.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Gutachten: Welche Rampe soll der Bäcker nehmen? Begründe mit Platz und Kraft.",
      "loesung": "Die mittlere Rampe. Sie passt bis zum Strich und man braucht weniger Kraft als bei der kurzen.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was bekommt man bei einer flachen Rampe nicht geschenkt?",
      "loesung": "Den Weg: Er ist länger. Man spart Kraft, aber keine Arbeit.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Zeichne oder beschreibe eine Rampe mit Kehre, die flach ist und bis zum Strich passt.",
      "loesung": "Zwei Stücke zu 50 cm nebeneinander, dazwischen ein Podest auf halber Höhe (7,5 cm). Der Weg ist 100 cm lang.",
      "niveau": 3,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

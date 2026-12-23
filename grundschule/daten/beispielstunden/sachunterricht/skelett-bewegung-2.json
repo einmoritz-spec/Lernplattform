@@ -395,11 +395,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Die Grenze:** Höchstens **10 %** des Körpergewichts. Rechne: Körpergewicht durch 10."
+     "text": "**Die Grenze:** Höchstens **10 %** des Körpergewichts. Rechne: Körpergewicht durch 10.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Waage",
@@ -425,11 +427,15 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 7
+     "zh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfpunkt",
@@ -475,23 +481,29 @@
      "zl": 8,
      "sp": 3,
      "kopf": true,
+     "zh": 6,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 6
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Vorsatz: Ab morgen …, weil …",
      "loesung": "Beispiel: Ab morgen packe ich abends nach dem Stundenplan, weil mein Rücken dann nichts Unnötiges trägt.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20220%20220%22%20width%3D%22440%22%20height%3D%22440%22%20font-family%3D%22Arial%2C%20sans-serif%22%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22110%22%20r%3D%22104%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%228%206%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22110%22%20r%3D%2290%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%225%22/%3E%3Ctext%20x%3D%22110%22%20y%3D%2270%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3ERanzen%3C/text%3E%3Ctext%20x%3D%22110%22%20y%3D%22102%22%20font-size%3D%2230%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3EGEPR%C3%9CFT%3C/text%3E%3Ctext%20x%3D%22110%22%20y%3D%22138%22%20font-size%3D%2217%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3EN%C3%A4chste%20Pr%C3%BCfung%3A%3C/text%3E%3Cline%20x1%3D%2255%22%20y1%3D%22166%22%20x2%3D%22165%22%20y2%3D%22166%22%20stroke%3D%22%23222%22%20stroke-width%3D%221.5%22/%3E%3C/svg%3E",
      "ratio": 1,
      "breite": 20,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -505,11 +517,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Rechenbeispiel: Kim wiegt **34 kg**. Heute sind **Mathe** und **Deutsch**. In der Pause gibt es Frühstück."
+     "text": "Rechenbeispiel: Kim wiegt **34 kg**. Heute sind **Mathe** und **Deutsch**. In der Pause gibt es Frühstück.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ding",
@@ -560,36 +574,45 @@
      "zl": 9,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 7
+     "zh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viel darf Kims Ranzen höchstens wiegen? Gib Gramm an.",
      "loesung": "34 kg durch 10 sind 3 kg 400 g, also 3400 g.",
      "niveau": 1,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viel wiegt alles zusammen?",
      "loesung": "1200 + 300 + 400 + 600 + 700 + 600 + 500 + 400 = 4700 g",
      "niveau": 2,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lass Atlas und Album weg. Wie viel Gramm sind noch zu viel?",
      "loesung": "4700 g − 900 g = 3800 g. Das sind 400 g zu viel.",
      "niveau": 2,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde eine Lösung für Kim. Rechne nach. Trinken muss Kim können!",
      "loesung": "Beispiel: Das Deutschbuch bleibt in der Schule: 3800 g − 600 g = 3200 g. Das passt.",
      "niveau": 3,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

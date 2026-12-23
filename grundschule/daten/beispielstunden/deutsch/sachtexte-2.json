@@ -400,11 +400,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Lies jeden Schritt. Welches Bild passt? Schreibe den Buchstaben. Dann falte."
+     "text": "Lies jeden Schritt. Welches Bild passt? Schreibe den Buchstaben. Dann falte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schritt",
@@ -440,20 +442,29 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
+     "zh": 0,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 0
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMzAwIj48c3R5bGU+LnB7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjIuMjtzdHJva2UtbGluZWpvaW46cm91bmR9LmR7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjI7c3Ryb2tlLWRhc2hhcnJheTo2IDR9Lnd7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjEuNH10ZXh0e2ZvbnQ6Ym9sZCAyMnB4IEFyaWFsfXJlY3R7ZmlsbDpub25lO3N0cm9rZTojOTk5fTwvc3R5bGU+PHJlY3QgeD0iMTIiIHk9IjMiIHdpZHRoPSIyMDYiIGhlaWdodD0iMTQ0IiByeD0iOCIvPjx0ZXh0IHg9IjIyIiB5PSIyNyI+QTwvdGV4dD48cG9seWdvbiBwb2ludHM9IjMzLDExMiAxOTcsMTEyIDE1Niw3MSA3NCw3MSIgZmlsbD0iI2ZmZTNiMCIgY2xhc3M9InAiLz48cG9seWdvbiBwb2ludHM9Ijc0LDcxIDE1Niw3MSAxMTUsMTEyIiBmaWxsPSIjZmZmM2RjIiBjbGFzcz0icCIvPjxsaW5lIHgxPSIxMTUiIHkxPSIxMTIiIHgyPSI2MyIgeTI9IjgyIiBjbGFzcz0iZCIvPjxwYXRoIGQ9Ik0zNyAxMDhRMzMgNTAgNzIgNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFkNWZiZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBvbHlnb24gcG9pbnRzPSI3Miw0MiA2MSwzOSA2Myw0OSIgZmlsbD0iIzFkNWZiZiIvPjxyZWN0IHg9IjIyNyIgeT0iMyIgd2lkdGg9IjIwNiIgaGVpZ2h0PSIxNDQiIHJ4PSI4Ii8+PHRleHQgeD0iMjM3IiB5PSIyNyI+QjwvdGV4dD48cG9seWdvbiBwb2ludHM9IjI3Miw3NiAzMzAsMTggMzg4LDc2IDMzMCwxMzQiIGZpbGw9IiNmZmUzYjAiIGNsYXNzPSJwIi8+PGxpbmUgeDE9IjI3MiIgeTE9Ijc2IiB4Mj0iMzg4IiB5Mj0iNzYiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTMzMCAxMjhRMzcxIDc2IDMzMyAyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ1ZmJmIiBzdHJva2Utd2lkdGg9IjMiLz48cG9seWdvbiBwb2ludHM9IjMzMywyNyAzMzUsMzggMzQzLDMyIiBmaWxsPSIjMWQ1ZmJmIi8+PHJlY3QgeD0iNDQyIiB5PSIzIiB3aWR0aD0iMjA2IiBoZWlnaHQ9IjE0NCIgcng9IjgiLz48dGV4dCB4PSI0NTIiIHk9IjI3Ij5DPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iNTQ1LDExMiA0OTMsODIgNTA0LDQxIDUyMSw3MSA1NjksNzEgNTg2LDQxIDU5Nyw4MiIgZmlsbD0iI2ZmZTNiMCIgY2xhc3M9InAiLz48Y2lyY2xlIGN4PSI1MjciIGN5PSI4NCIgcj0iNSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjU2MyIgY3k9Ijg0IiByPSI1IiBmaWxsPSIjMjIyIi8+PHBvbHlnb24gcG9pbnRzPSI1MzksOTUgNTUxLDk1IDU0NSwxMDEiIGZpbGw9IiNlODgiIGNsYXNzPSJwIi8+PGxpbmUgeDE9IjUzNyIgeTE9IjEwMSIgeDI9IjUxMSIgeTI9Ijk2IiBjbGFzcz0idyIvPjxsaW5lIHgxPSI1MzciIHkxPSIxMDEiIHgyPSI1MTEiIHkyPSIxMDEiIGNsYXNzPSJ3Ii8+PGxpbmUgeDE9IjUzNyIgeTE9IjEwMSIgeDI9IjUxMSIgeTI9IjEwNyIgY2xhc3M9InciLz48bGluZSB4MT0iNTUzIiB5MT0iMTAxIiB4Mj0iNTc5IiB5Mj0iOTYiIGNsYXNzPSJ3Ii8+PGxpbmUgeDE9IjU1MyIgeTE9IjEwMSIgeDI9IjU3OSIgeTI9IjEwMSIgY2xhc3M9InciLz48bGluZSB4MT0iNTUzIiB5MT0iMTAxIiB4Mj0iNTc5IiB5Mj0iMTA3IiBjbGFzcz0idyIvPjxyZWN0IHg9IjExOSIgeT0iMTUzIiB3aWR0aD0iMjA2IiBoZWlnaHQ9IjE0NCIgcng9IjgiLz48dGV4dCB4PSIxMjkiIHk9IjE3NyI+RDwvdGV4dD48cG9seWdvbiBwb2ludHM9IjE0MCwyNjIgMzA0LDI2MiAyMjIsMTgwIiBmaWxsPSIjZmZlM2IwIiBjbGFzcz0icCIvPjxsaW5lIHgxPSIxODEiIHkxPSIyMjEiIHgyPSIyNjMiIHkyPSIyMjEiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTIyMiAxODJRMjY3IDIxMyAyMjYgMjU3IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDVmYmYiIHN0cm9rZS13aWR0aD0iMyIvPjxwb2x5Z29uIHBvaW50cz0iMjI2LDI1NyAyMzYsMjUzIDIyOSwyNDYiIGZpbGw9IiMxZDVmYmYiLz48cmVjdCB4PSIzMzUiIHk9IjE1MyIgd2lkdGg9IjIwNiIgaGVpZ2h0PSIxNDQiIHJ4PSI4Ii8+PHRleHQgeD0iMzQ1IiB5PSIxNzciPkU8L3RleHQ+PHBvbHlnb24gcG9pbnRzPSI0MzgsMjYyIDUyMCwyNjIgNDc5LDIyMSAzOTcsMjIxIDM4NiwyMzIiIGZpbGw9IiNmZmUzYjAiIGNsYXNzPSJwIi8+PHBvbHlnb24gcG9pbnRzPSIzOTcsMjIxIDQ3OSwyMjEgNDM4LDI2MiIgZmlsbD0iI2ZmZjNkYyIgY2xhc3M9InAiLz48cG9seWdvbiBwb2ludHM9IjQzOCwyNjIgMzk3LDE5MSAzODYsMjMyIiBmaWxsPSIjZmZmM2RjIiBjbGFzcz0icCIvPjxsaW5lIHgxPSI0MzgiIHkxPSIyNjIiIHgyPSI0OTAiIHkyPSIyMzIiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTUxNiAyNThRNTIwIDIwMCA0ODEgMTkyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDVmYmYiIHN0cm9rZS13aWR0aD0iMyIvPjxwb2x5Z29uIHBvaW50cz0iNDgxLDE5MiA0OTAsMTk5IDQ5MiwxODkiIGZpbGw9IiMxZDVmYmYiLz48L3N2Zz4=",
      "ratio": 0.45454545454545453,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen Tipp: Achtung bei Schritt … !",
      "loesung": "Beispiel: Achtung bei Schritt 3! Fang den Knick genau in der Mitte an, sonst wird ein Ohr zu klein.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -467,11 +478,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Knicke zuerst die Bilder nach hinten. Schreibe 1 bis 5 vor die Schritte. Prüfe dann mit den Bildern und falte."
+     "text": "Knicke zuerst die Bilder nach hinten. Schreibe 1 bis 5 vor die Schritte. Prüfe dann mit den Bildern und falte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -501,20 +514,29 @@
      "zl": 6,
      "sp": 2,
      "kopf": true,
+     "zh": 0,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 0
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMzAwIj48c3R5bGU+LnB7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjIuMjtzdHJva2UtbGluZWpvaW46cm91bmR9LmR7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjI7c3Ryb2tlLWRhc2hhcnJheTo2IDR9Lnd7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjEuNH10ZXh0e2ZvbnQ6Ym9sZCAyMnB4IEFyaWFsfXJlY3R7ZmlsbDpub25lO3N0cm9rZTojOTk5fTwvc3R5bGU+PHJlY3QgeD0iMTIiIHk9IjMiIHdpZHRoPSIyMDYiIGhlaWdodD0iMTQ0IiByeD0iOCIvPjx0ZXh0IHg9IjIyIiB5PSIyNyI+QTwvdGV4dD48cG9seWdvbiBwb2ludHM9IjMzLDExMiAxOTcsMTEyIDE1Niw3MSA3NCw3MSIgZmlsbD0iI2ZmZTNiMCIgY2xhc3M9InAiLz48cG9seWdvbiBwb2ludHM9Ijc0LDcxIDE1Niw3MSAxMTUsMTEyIiBmaWxsPSIjZmZmM2RjIiBjbGFzcz0icCIvPjxsaW5lIHgxPSIxMTUiIHkxPSIxMTIiIHgyPSI2MyIgeTI9IjgyIiBjbGFzcz0iZCIvPjxwYXRoIGQ9Ik0zNyAxMDhRMzMgNTAgNzIgNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFkNWZiZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBvbHlnb24gcG9pbnRzPSI3Miw0MiA2MSwzOSA2Myw0OSIgZmlsbD0iIzFkNWZiZiIvPjxyZWN0IHg9IjIyNyIgeT0iMyIgd2lkdGg9IjIwNiIgaGVpZ2h0PSIxNDQiIHJ4PSI4Ii8+PHRleHQgeD0iMjM3IiB5PSIyNyI+QjwvdGV4dD48cG9seWdvbiBwb2ludHM9IjI3Miw3NiAzMzAsMTggMzg4LDc2IDMzMCwxMzQiIGZpbGw9IiNmZmUzYjAiIGNsYXNzPSJwIi8+PGxpbmUgeDE9IjI3MiIgeTE9Ijc2IiB4Mj0iMzg4IiB5Mj0iNzYiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTMzMCAxMjhRMzcxIDc2IDMzMyAyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ1ZmJmIiBzdHJva2Utd2lkdGg9IjMiLz48cG9seWdvbiBwb2ludHM9IjMzMywyNyAzMzUsMzggMzQzLDMyIiBmaWxsPSIjMWQ1ZmJmIi8+PHJlY3QgeD0iNDQyIiB5PSIzIiB3aWR0aD0iMjA2IiBoZWlnaHQ9IjE0NCIgcng9IjgiLz48dGV4dCB4PSI0NTIiIHk9IjI3Ij5DPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iNTQ1LDExMiA0OTMsODIgNTA0LDQxIDUyMSw3MSA1NjksNzEgNTg2LDQxIDU5Nyw4MiIgZmlsbD0iI2ZmZTNiMCIgY2xhc3M9InAiLz48Y2lyY2xlIGN4PSI1MjciIGN5PSI4NCIgcj0iNSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjU2MyIgY3k9Ijg0IiByPSI1IiBmaWxsPSIjMjIyIi8+PHBvbHlnb24gcG9pbnRzPSI1MzksOTUgNTUxLDk1IDU0NSwxMDEiIGZpbGw9IiNlODgiIGNsYXNzPSJwIi8+PGxpbmUgeDE9IjUzNyIgeTE9IjEwMSIgeDI9IjUxMSIgeTI9Ijk2IiBjbGFzcz0idyIvPjxsaW5lIHgxPSI1MzciIHkxPSIxMDEiIHgyPSI1MTEiIHkyPSIxMDEiIGNsYXNzPSJ3Ii8+PGxpbmUgeDE9IjUzNyIgeTE9IjEwMSIgeDI9IjUxMSIgeTI9IjEwNyIgY2xhc3M9InciLz48bGluZSB4MT0iNTUzIiB5MT0iMTAxIiB4Mj0iNTc5IiB5Mj0iOTYiIGNsYXNzPSJ3Ii8+PGxpbmUgeDE9IjU1MyIgeTE9IjEwMSIgeDI9IjU3OSIgeTI9IjEwMSIgY2xhc3M9InciLz48bGluZSB4MT0iNTUzIiB5MT0iMTAxIiB4Mj0iNTc5IiB5Mj0iMTA3IiBjbGFzcz0idyIvPjxyZWN0IHg9IjExOSIgeT0iMTUzIiB3aWR0aD0iMjA2IiBoZWlnaHQ9IjE0NCIgcng9IjgiLz48dGV4dCB4PSIxMjkiIHk9IjE3NyI+RDwvdGV4dD48cG9seWdvbiBwb2ludHM9IjE0MCwyNjIgMzA0LDI2MiAyMjIsMTgwIiBmaWxsPSIjZmZlM2IwIiBjbGFzcz0icCIvPjxsaW5lIHgxPSIxODEiIHkxPSIyMjEiIHgyPSIyNjMiIHkyPSIyMjEiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTIyMiAxODJRMjY3IDIxMyAyMjYgMjU3IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDVmYmYiIHN0cm9rZS13aWR0aD0iMyIvPjxwb2x5Z29uIHBvaW50cz0iMjI2LDI1NyAyMzYsMjUzIDIyOSwyNDYiIGZpbGw9IiMxZDVmYmYiLz48cmVjdCB4PSIzMzUiIHk9IjE1MyIgd2lkdGg9IjIwNiIgaGVpZ2h0PSIxNDQiIHJ4PSI4Ii8+PHRleHQgeD0iMzQ1IiB5PSIxNzciPkU8L3RleHQ+PHBvbHlnb24gcG9pbnRzPSI0MzgsMjYyIDUyMCwyNjIgNDc5LDIyMSAzOTcsMjIxIDM4NiwyMzIiIGZpbGw9IiNmZmUzYjAiIGNsYXNzPSJwIi8+PHBvbHlnb24gcG9pbnRzPSIzOTcsMjIxIDQ3OSwyMjEgNDM4LDI2MiIgZmlsbD0iI2ZmZjNkYyIgY2xhc3M9InAiLz48cG9seWdvbiBwb2ludHM9IjQzOCwyNjIgMzk3LDE5MSAzODYsMjMyIiBmaWxsPSIjZmZmM2RjIiBjbGFzcz0icCIvPjxsaW5lIHgxPSI0MzgiIHkxPSIyNjIiIHgyPSI0OTAiIHkyPSIyMzIiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTUxNiAyNThRNTIwIDIwMCA0ODEgMTkyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDVmYmYiIHN0cm9rZS13aWR0aD0iMyIvPjxwb2x5Z29uIHBvaW50cz0iNDgxLDE5MiA0OTAsMTk5IDQ5MiwxODkiIGZpbGw9IiMxZDVmYmYiLz48L3N2Zz4=",
      "ratio": 0.45454545454545453,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen Tipp: Achtung bei Schritt … !",
      "loesung": "Beispiel: Achtung bei Schritt 3! Fang den Knick genau in der Mitte an, sonst wird ein Ohr zu klein.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

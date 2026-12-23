@@ -389,70 +389,77 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Brief 1",
      "text": "Liebe Redaktion, seit ein paar Wochen habe ich Pickel auf der Stirn. Ich ziehe die Mütze ganz tief ins Gesicht. Geht das je wieder weg? Dein „Sternschnuppe“\n**Faktenkarte:** In der Pubertät bekommen fast alle irgendwann Pickel. Botenstoffe im Körper steuern die Veränderungen.\n**Tipp:** Sanft waschen. Stören sie sehr oder tun sie weh, hilft die Kinderarztpraxis.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Brief 2",
      "text": "Liebe Redaktion, nach dem Sport rieche ich auf einmal ganz anders. Früher war das nicht so. Stimmt etwas nicht mit mir? Dein „Turnbeutel“\n**Faktenkarte:** Schweißgeruch gehört zur Pubertät, bei Mädchen und bei Jungen.\n**Tipp:** Viele duschen jetzt öfter und benutzen ein Deo. Frische Kleidung hilft auch.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Brief 3",
      "text": "Liebe Redaktion, meine große Schwester hat ihre Regel. Ich bin ein Mädchen und habe Angst, dass es mich in der Schule erwischt. Wann kommt das? Dein „Wolkenfuchs“\n**Faktenkarte:** Die erste Regelblutung kommt bei den meisten zwischen 11 und 15 Jahren. Die Pubertät läuft bei jedem verschieden schnell.\n**Tipp:** Frag jemanden, dem du vertraust, nach Binden. Pack eine in den Ranzen.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Brief 4",
      "text": "Liebe Redaktion, beim Vorlesen ist meine Stimme plötzlich nach oben gehüpft. Alle haben gelacht. Ich will gar nichts mehr sagen. Dein „Brummbär“\n**Faktenkarte:** Bei Jungen kommt in der Pubertät der Stimmbruch. Der Körper verändert sich und wird erwachsen.\n**Tipp:** Das ist normal. Sag ruhig: „Meine Stimme wird gerade anders.“",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Brief 5",
      "text": "Liebe Redaktion, gestern habe ich wegen einer Kleinigkeit die Tür geknallt und danach geweint. Ich weiß selbst nicht, warum. Dein „Gewitterkopf“\n**Faktenkarte:** In der Pubertät fahren die Gefühle auf und ab. Plötzliche Ausbrüche gehören dazu.\n**Tipp:** Erst durchatmen, später darüber reden und dich entschuldigen.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Brief 6, mit zwei Sorgen",
      "text": "Liebe Redaktion, meine Brust wächst, und ich schäme mich beim Umziehen. Zu Hause schreie ich dann meinen Bruder an. Bin ich noch normal? Dein „Kieselstein“\n**Faktenkarte:** Bei Mädchen wächst in der Pubertät die Brust, der Beginn ist verschieden. Gefühle fahren auf und ab. Viele fragen sich, ob an ihrem Körper alles normal ist.\n**Tipp:** Bitte um einen Platz zum Umziehen, der dir angenehm ist.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Satzanfänge (ausschneiden)",
      "text": "Es ist normal, dass …\nBei vielen Kindern …\nDu kannst …\nDu darfst fragen: zum Beispiel …\nDu bist nicht allein, denn …",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -466,33 +473,44 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Unsere Antwort auf Brief Nummer … von …** (schreibt beides in die Zeile)"
+     "text": "**Unsere Antwort auf Brief Nummer … von …** (schreibt beides in die Zeile)",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "linien",
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
     },
     {
-     "typ": "aufgabe",
      "anw": "Liebe oder lieber …! **Das passiert gerade:**",
      "loesung": "Beispiel für Brief 2: Lieber Turnbeutel! In der Pubertät verändert sich der Körper. Dann riecht Schweiß stärker. Das geht vielen so.",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "**Das kannst du tun:**",
      "loesung": "Du kannst nach dem Sport duschen, ein Deo benutzen und ein frisches T-Shirt anziehen.",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "**Hier kannst du fragen:**",
      "loesung": "Du kannst deine Eltern, deine Lehrerin oder die Kinderarztpraxis fragen. Die „Nummer gegen Kummer“ hört auch zu.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüffragen der anderen Gruppe",
@@ -518,9 +536,13 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 11,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 11
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     }
    ]
   }

@@ -426,71 +426,71 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/igel.webp",
      "ratio": 0.627,
      "breite": 22,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Igel",
      "text": "Im Herbst frisst der Igel sehr viel. So bekommt er eine dicke Schicht aus Fett. Wenn es richtig kalt wird, sucht er sich einen warmen Platz unter Laub. Dort rollt er sich zu einer Kugel ein. Er hält Winterschlaf. Das kann bis zu fünf Monate dauern.\n\n**Wähle 5 Wörter:** Herbst · Fett · Laub · Kugel · Winterschlaf · Monate · Platz · viel",
      "stil": "strich",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/wald/eichhoernchen.webp",
      "ratio": 0.941,
      "breite": 18,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Eichhörnchen",
      "text": "Im Herbst sammelt das Eichhörnchen Nüsse. Es versteckt sie als Vorrat. Im Winter schläft es viel in seinem runden Nest. Das Nest heißt Kobel. Bekommt es Hunger, wacht es auf und holt Futter aus einem Versteck. Das nennt man Winterruhe.\n\n**Wähle 5 Wörter:** Nüsse · Vorrat · Kobel · Hunger · Winterruhe · Herbst · Nest · Versteck",
      "stil": "strich",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/grasfrosch.webp",
      "ratio": 0.728,
      "breite": 20,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Frosch",
      "text": "Wird es draußen kalt, wird auch der Körper des Frosches kalt. Er verbringt den Winter im Schlamm. Dort bewegt er sich nicht. Sein Herz schlägt ganz langsam. Er atmet nur noch sehr wenig. Er sieht fast aus wie tot, lebt aber. Das nennt man Winterstarre.\n\n**Wähle 5 Wörter:** kalt · Schlamm · Herz · atmet · Winterstarre · draußen · Körper · tot",
      "stil": "strich",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/wald/rotfuchs.webp",
      "ratio": 0.639,
      "breite": 24,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Fuchs",
      "text": "Der Fuchs bleibt auch im Winter wach. Ein dichtes Winterfell hält ihn warm. In der Dämmerung sucht er Futter. Er hört sogar Mäuse unter dem Schnee. Dann springt er hoch in die Luft und landet genau auf der Maus. Das heißt Mäusesprung.\n\n**Wähle 5 Wörter:** wach · Winterfell · Dämmerung · Mäuse · Mäusesprung · Futter · Schnee · Luft",
      "stil": "strich",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -504,103 +504,103 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/igel.webp",
      "ratio": 0.627,
      "breite": 22,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Igel",
      "text": "Im Herbst ist der Igel ständig auf Futtersuche. Er frisst Regenwürmer, Spinnen und Käfer. So bekommt er eine dicke Fettschicht, die gut gegen Kälte schützt. Wenn es dauerhaft kälter als 6 Grad ist, beginnt der Winterschlaf. Vorher sucht er sich einen Schlafplatz, zum Beispiel unter einem Laubhaufen. Er rollt sich zu einer Kugel ein. Alles im Körper läuft nun ganz sparsam. Wird er gestört und wacht auf, kostet das viel Kraft.",
      "stil": "strich",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe **3 Wörter** auf Kärtchen. Finde eine **Überschrift**.",
      "loesung": "Eigene Überschrift zum Text.",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/wald/eichhoernchen.webp",
      "ratio": 0.941,
      "breite": 18,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Eichhörnchen",
      "text": "Im Herbst sammelt das Eichhörnchen fleißig Vorräte und vergräbt sie. Forscher vermuten, dass es bis zu 10.000 Nüsse versteckt. Sein Nest heißt Kobel. Er sitzt hoch oben in einer Astgabel und ist etwas größer als ein Fußball. Er hat mindestens zwei Eingänge. So kann das Tier vor Feinden fliehen. Im Winter verschläft es den größten Teil des Tages. Hat es Hunger, holt es Futter. Das heißt Winterruhe. Aus vergessenen Nüssen wachsen neue Bäume.",
      "stil": "strich",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe **3 Wörter** auf Kärtchen. Finde eine **Überschrift**.",
      "loesung": "Eigene Überschrift zum Text.",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/grasfrosch.webp",
      "ratio": 0.728,
      "breite": 20,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Frosch",
      "text": "Der Frosch ist ein wechselwarmes Tier. Sein Körper wird so warm oder kalt wie die Umgebung. Im Winter fällt er in eine Winterstarre. Er verbringt die Zeit geschützt vor Frost im Schlamm. Atmung und Herzschlag sind ganz stark heruntergefahren. Er braucht kaum Energie. Man könnte ihn für tot halten. Manche wechselwarmen Tiere haben sogar eine Art Frostschutzmittel im Blut. Auch Kröten und Eidechsen halten Winterstarre.",
      "stil": "strich",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe **3 Wörter** auf Kärtchen. Finde eine **Überschrift**.",
      "loesung": "Eigene Überschrift zum Text.",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/wald/rotfuchs.webp",
      "ratio": 0.639,
      "breite": 24,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Fuchs",
      "text": "Der Fuchs ist auch im kalten Winter aktiv. Sein dichtes Winterfell hilft ihm, die tiefen Temperaturen auszuhalten. Am Tag bleibt er oft im Schutz von Hecken am Waldrand. In der Abenddämmerung geht er auf Nahrungssuche. Er hört sogar die Geräusche, die Mäuse unter dem Schnee machen. Dann schleicht er sich leise heran, springt hoch in die Luft und landet mit den Vorderpfoten genau auf der Maus. Das nennt man Mäusesprung.",
      "stil": "strich",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe **3 Wörter** auf Kärtchen. Finde eine **Überschrift**.",
      "loesung": "Eigene Überschrift zum Text.",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

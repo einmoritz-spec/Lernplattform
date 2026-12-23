@@ -385,63 +385,71 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Karte Klima · Dein Zeichen: Wärmflasche",
      "text": "Tomaten brauchen Wärme.\nBei uns im Freien sind sie etwa von Mitte Juli bis in den Herbst reif.\nIm Winter brauchen sie hier ein warmes Gewächshaus. Das **Heizen** belastet das Klima.\nCO₂ ist ein Gas. Zu viel davon erwärmt die Erde.\n**1 Kilogramm Tomaten** aus dem geheizten Gewächshaus: **mehr als 9 Kilogramm CO₂**.\nAus dem Freiland: nur **35 Gramm**.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "★ Profistreifen Klima",
      "text": "Vergleiche Gewächshaus und Freiland.\nBio-Tomaten aus dem geheizten Gewächshaus sind fürs Klima kaum besser. Warum reicht „bio“ allein nicht?\nMit Sonne oder Wind geheizt, ist ein Gewächshaus fast so gut wie Freiland.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Karte Wasser · Dein Zeichen: Wasserflasche",
      "text": "Tomaten brauchen viel Wasser.\nFür **1 Kilogramm Tomaten** sind es im Durchschnitt **88 Liter**. Das sind fast 9 volle Zehn-Liter-Eimer.\nViele Tomaten kommen aus den Niederlanden und aus Spanien.\nIn der Gegend **Almería** in Spanien ist es trocken. Das Wasser tief im Boden ist dort stark gesunken.\nGewächshäuser und Folien bedecken dort so viel Platz wie etwa 50 000 Fußballfelder. Man sagt: **Plastikmeer**.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "★ Profistreifen Wasser",
      "text": "Was ist schwierig, wenn viel Wasser aus einer trockenen Gegend kommt?\nWas schützt Bio? Hilft Bio auch dem Klima? Frag später das Klima-Kind.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "kasten",
      "titel": "Karte Ernte · Dein Zeichen: Arbeitshandschuh",
      "text": "Tomaten müssen **geerntet** werden.\nDabei helfen viele **Saisonkräfte**. Sie arbeiten nur in der Erntezeit.\nViele bekommen wenig Geld.\nManche wohnen in einfachen Unterkünften ohne Wasser und Strom.\nAnbauen ist auch riskant: Frost, Nässe, Hagel oder Sturm können die Ernte bedrohen.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "★ Profistreifen Ernte",
      "text": "Was wäre für die Erntehelfer gerecht? Schreibe zwei Ideen auf.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Karte Was kann ich tun? · Dein Zeichen: Einkaufszettel",
      "text": "Im Winter kannst du auf frische Tomaten **verzichten**.\nIm Sommer kannst du auf der Packung nachsehen: **Woher** kommt die Tomate?\n**Regional** heißt: in deiner Nähe geerntet. Frag im Laden oder auf dem Markt.\n**Bio** schützt Böden und das Wasser im Boden.\nAlles auf einmal geht oft nicht. Jeder kleine Schritt zählt.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "★ Profistreifen Handeln",
      "text": "Du möchtest im Winter etwas Frisches. Von hier gibt es gelagerte Äpfel und Birnen. Bananen kommen mit dem Schiff.\nStelle einen Winter-Einkauf zusammen und begründe ihn.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

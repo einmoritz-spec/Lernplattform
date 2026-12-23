@@ -372,12 +372,12 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "fließen, er floss, der Fluss, das Floß, gießen, er goss, der Guss, die Gießkanne, beißen, er biss, der Biss, gebissen, wissen, er weiß, er wusste, gewusst, reißen, er riss, der Riss, gerissen, genießen, er genoss, der Genuss, sie genießt",
      "art": "karte",
      "proZeile": 4,
      "artikel": false,
-     "groesse": 2
+     "groesse": 2,
+     "typ": "wortkarten"
     }
    ]
   },
@@ -391,8 +391,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Schreibe eure vier Wörter auf und prüfe den Selbstlaut.",
      "zellen": [
       [
        "Wort",
@@ -427,32 +425,45 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Schreibe eure vier Wörter auf und prüfe den Selbstlaut."
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Regel: Wann schreiben wir ß, wann ss?",
      "loesung": "Nach kurzem Selbstlaut ss, nach langem Selbstlaut oder Zwielaut ß. Ändert sich der Selbstlaut, wechselt die Schreibung.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze ss oder ß ein.",
      "text": "Heute schlie[ß]t Mila die Tür. Gestern schlo[ss] sie auch das Fenster. Ben i[ss]t einen Apfel. Gestern a[ß] er eine Birne. Die Katze bei[ß]t nicht. Der Hund hat in den Schuh gebi[ss]en.",
      "speicher": false,
      "laenge": "gleich",
-     "reihe": [],
-     "extra": false
+     "reihe": [
+      0,
+      4,
+      5,
+      2,
+      3,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: „er aß“. Mit welcher Form verlängerst du? Begründe.",
      "loesung": "Mit „sie aßen“, denn es ist dieselbe Zeit. Das a ist lang, darum ß.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

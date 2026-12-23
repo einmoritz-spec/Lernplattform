@@ -401,11 +401,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Lupe:** Zeichne, was du siehst.  **Ziehen:** Schreibe kaum oder stark.  **Rand:** Was löst sich?  **Bauart:** Gewebe, Gestrick oder Verbundstoff."
+     "text": "**Lupe:** Zeichne, was du siehst.  **Ziehen:** Schreibe kaum oder stark.  **Rand:** Was löst sich?  **Bauart:** Gewebe, Gestrick oder Verbundstoff.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stoff",
@@ -451,22 +453,29 @@
      "zl": 5,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 21,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 21
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Kreise ein: **Turnhose** oder **Einkaufsbeutel**. Welche Bauart nimmst du? Begründe mit einem Test.",
      "loesung": "Zum Beispiel: Für die Turnhose nehme ich Gestrick, weil es sich beim Ziehen stark dehnt. Für den Beutel nehme ich Gewebe, weil es sich kaum dehnt.",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für schnelle Detektive: Ziehe das Geschirrtuch längs, quer und schräg. Wo gibt es am meisten nach?",
      "loesung": "Schräg gibt das Gewebe am meisten nach (am eigenen Stoff prüfen).",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

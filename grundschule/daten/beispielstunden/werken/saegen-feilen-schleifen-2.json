@@ -440,6 +440,10 @@
       1
      ],
      "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
      "typ": "lueckentext"
     },
     {
@@ -493,6 +497,8 @@
      "sp": 1,
      "kopf": false,
      "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle"

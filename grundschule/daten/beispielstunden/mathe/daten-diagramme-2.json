@@ -422,38 +422,52 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Die Klasse 4b hat abgestimmt: Wohin geht der Ausflug?"
+     "text": "Die Klasse 4b hat abgestimmt: Wohin geht der Ausflug?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 420' font-family='Arial, sans-serif'%3E%3Crect x='4' y='4' width='286' height='412' fill='none' stroke='%23222' stroke-width='3'/%3E%3Ctext x='147' y='36' font-size='22' text-anchor='middle' font-weight='bold'%3EZoo schl%C3%A4gt Burg%3C/text%3E%3Ctext x='147' y='64' font-size='22' text-anchor='middle' font-weight='bold'%3Ehaushoch%21%3C/text%3E%3Cpath d='M48 370H278' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ctext x='40' y='376' font-size='17' text-anchor='end'%3E10%3C/text%3E%3Cpath d='M48 304H278' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ctext x='40' y='310' font-size='17' text-anchor='end'%3E11%3C/text%3E%3Cpath d='M48 238H278' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ctext x='40' y='244' font-size='17' text-anchor='end'%3E12%3C/text%3E%3Cpath d='M48 172H278' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ctext x='40' y='178' font-size='17' text-anchor='end'%3E13%3C/text%3E%3Cpath d='M48 106H278' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ctext x='40' y='112' font-size='17' text-anchor='end'%3E14%3C/text%3E%3Cpath d='M90 370V172h60V370zM190 370V304h60V370z' fill='%23888'/%3E%3Cpath d='M48 90V370H278' stroke='%23222' stroke-width='2' fill='none'/%3E%3Ctext x='120' y='394' font-size='18' text-anchor='middle'%3EZoo%3C/text%3E%3Ctext x='220' y='394' font-size='18' text-anchor='middle'%3EBurg%3C/text%3E%3Ctext x='495' y='30' font-size='17' text-anchor='middle' font-weight='bold'%3EDieselben Zahlen, Achse ab 0%3C/text%3E%3Cpath d='M360 370H640M360 348H640M360 326H640M360 304H640M360 282H640M360 260H640M360 238H640M360 216H640M360 194H640M360 172H640M360 150H640M360 128H640M360 106H640M360 84H640M360 62H640M360 62V370M388 62V370M416 62V370M444 62V370M472 62V370M500 62V370M528 62V370M556 62V370M584 62V370M612 62V370M640 62V370' stroke='%23bbb' stroke-width='1' fill='none'/%3E%3Cpath d='M360 50V370H646' stroke='%23222' stroke-width='2' fill='none'/%3E%3Ctext x='352' y='375' font-size='13' text-anchor='end'%3E0%3C/text%3E%3Ctext x='352' y='353' font-size='13' text-anchor='end'%3E1%3C/text%3E%3Ctext x='352' y='331' font-size='13' text-anchor='end'%3E2%3C/text%3E%3Ctext x='352' y='309' font-size='13' text-anchor='end'%3E3%3C/text%3E%3Ctext x='352' y='287' font-size='13' text-anchor='end'%3E4%3C/text%3E%3Ctext x='352' y='265' font-size='13' text-anchor='end'%3E5%3C/text%3E%3Ctext x='352' y='243' font-size='13' text-anchor='end'%3E6%3C/text%3E%3Ctext x='352' y='221' font-size='13' text-anchor='end'%3E7%3C/text%3E%3Ctext x='352' y='199' font-size='13' text-anchor='end'%3E8%3C/text%3E%3Ctext x='352' y='177' font-size='13' text-anchor='end'%3E9%3C/text%3E%3Ctext x='352' y='155' font-size='13' text-anchor='end'%3E10%3C/text%3E%3Ctext x='352' y='133' font-size='13' text-anchor='end'%3E11%3C/text%3E%3Ctext x='352' y='111' font-size='13' text-anchor='end'%3E12%3C/text%3E%3Ctext x='352' y='89' font-size='13' text-anchor='end'%3E13%3C/text%3E%3Ctext x='352' y='67' font-size='13' text-anchor='end'%3E14%3C/text%3E%3Ctext x='430' y='394' font-size='18' text-anchor='middle'%3EZoo%3C/text%3E%3Ctext x='570' y='394' font-size='18' text-anchor='middle'%3EBurg%3C/text%3E%3C/svg%3E",
      "ratio": 0.6364,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lies am Plakat ab: Wie viele Stimmen hat der Zoo, wie viele die Burg?",
      "loesung": "Zoo 13 Stimmen, Burg 11 Stimmen",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne rechts beide Säulen. Ein Kästchen ist 1 Stimme.",
      "loesung": "Säule Zoo 13 Kästchen hoch, Säule Burg 11 Kästchen hoch",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Um wie viele Stimmen liegt der Zoo vorn?",
      "loesung": "13 − 11 = 2. Der Zoo hat 2 Stimmen mehr.",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist auf beiden Bildern gleich? Was sieht anders aus?",
      "loesung": "Gleich sind die Zahlen 13 und 11. Auf dem Plakat ist die Zoo-Säule dreimal so hoch, bei Achse ab 0 sind beide fast gleich hoch.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -467,39 +481,55 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Ehrlich:** Die Achse beginnt bei 0. **Ein Kästchen sind 2.** Schreibt die Zahlen an die Striche."
+     "text": "**Ehrlich:** Die Achse beginnt bei 0. **Ein Kästchen sind 2.** Schreibt die Zahlen an die Striche.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 750' font-family='Arial, sans-serif'%3E%3Cpath d='M120 710H560M120 682H560M120 654H560M120 626H560M120 598H560M120 570H560M120 542H560M120 514H560M120 486H560M120 458H560M120 430H560M120 402H560M120 374H560M120 346H560M120 318H560M120 290H560M120 262H560M120 234H560M120 206H560M120 178H560M120 150H560M120 122H560M120 94H560M120 66H560M120 38H560M120 10H560M120 10V710M160 10V710M200 10V710M240 10V710M280 10V710M320 10V710M360 10V710M400 10V710M440 10V710M480 10V710M520 10V710M560 10V710' stroke='%23aaa' stroke-width='1' fill='none'/%3E%3Cpath d='M120 0V710H570' stroke='%23222' stroke-width='2' fill='none'/%3E%3Cpath d='M70 710h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 682h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 654h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 626h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 598h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 570h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 542h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 514h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 486h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 458h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 430h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 402h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 374h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 346h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 318h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 290h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 262h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 234h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 206h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 178h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 150h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 122h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 94h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 66h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 38h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 10h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Ctext x='240' y='738' font-size='16' text-anchor='middle'%3ES%C3%A4ule 1:%3C/text%3E%3Ctext x='440' y='738' font-size='16' text-anchor='middle'%3ES%C3%A4ule 2:%3C/text%3E%3C/svg%3E",
      "ratio": 1.1364,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "**Trickreich:** Die Achse beginnt nicht bei 0. **Ein Kästchen ist 1.** Schreibt die Zahlen an die Striche."
+     "text": "**Trickreich:** Die Achse beginnt nicht bei 0. **Ein Kästchen ist 1.** Schreibt die Zahlen an die Striche.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 450' font-family='Arial, sans-serif'%3E%3Cpath d='M120 410H560M120 370H560M120 330H560M120 290H560M120 250H560M120 210H560M120 170H560M120 130H560M120 90H560M120 50H560M120 10H560M120 10V410M160 10V410M200 10V410M240 10V410M280 10V410M320 10V410M360 10V410M400 10V410M440 10V410M480 10V410M520 10V410M560 10V410' stroke='%23aaa' stroke-width='1' fill='none'/%3E%3Cpath d='M120 0V410H570' stroke='%23222' stroke-width='2' fill='none'/%3E%3Cpath d='M70 410h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 370h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 330h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 290h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 250h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 210h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 170h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 130h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 90h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 50h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 10h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Ctext x='240' y='438' font-size='16' text-anchor='middle'%3ES%C3%A4ule 1:%3C/text%3E%3Ctext x='440' y='438' font-size='16' text-anchor='middle'%3ES%C3%A4ule 2:%3C/text%3E%3C/svg%3E",
      "ratio": 0.6818,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Werbe-Schlagzeile:",
      "loesung": "Beispiel Karte A: Apfelsaft haut Kirschsaft um!",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Trick (diesen Teil nach hinten falten):",
      "loesung": "Beispiel: Unsere Achse beginnt erst bei 19.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }
