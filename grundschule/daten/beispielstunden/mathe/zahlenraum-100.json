@@ -278,7 +278,7 @@
      3
     ],
     "lehrer": "Stellt das Übungsblatt vor. Kinder, die noch unsicher sind, dürfen Bündel zum Legen nutzen. Berät bei den Sternaufgaben und hört beim Vorlesen der Zahlen genau hin.",
-    "kinder": "Schreiben zu den Punktbildern die Zahl und tragen Zahlen in die Stellenwerttafel ein. Lesen sich die Zahlen vor und kontrollieren gegenseitig.\nLösen eine Aufgabe mit Stern.",
+    "kinder": "Schreiben zu den Punktbildern die Zahl und tragen Zahlen in die Stellenwerttafel ein. Lesen sich die Zahlen vor und kontrollieren gegenseitig.\nLösen danach Aufgabe 3 oder 4.",
     "medien": [
      {
       "typ": "blatt",
@@ -292,10 +292,10 @@
     "kommentar": "Das Legen bleibt erlaubt, bis die Kinder die Stellen sicher lesen. Das Vorlesen prüft Schreibweise und Sprechweise zugleich.",
     "auftrag": [
      "12 Minuten",
-     "Löse die Aufgaben zu Zehnern und Einern und wähle danach eine Sternaufgabe.",
+     "Löse Aufgabe 1 und 2 und wähle danach Aufgabe 3 oder 4.",
      "Zuerst allein, dann liest ihr euch zu zweit die Zahlen vor.",
      "Stäbchenbündel, Merksatz an der Tafel",
-     "Fertig, wenn die ersten beiden Aufgaben ausgefüllt sind und eine Sternaufgabe gelöst ist.",
+     "Fertig, wenn Aufgabe 1 und 2 ausgefüllt sind und Aufgabe 3 oder 4 gelöst ist.",
      "Vergleiche mit deinem Nachbarkind.",
      "Blatt „Zehner und Einer“"
     ]
@@ -316,7 +316,7 @@
      3
     ],
     "lehrer": "Zeigt wieder das Glas mit den Stäbchen, jetzt 6 Bündel und 3 einzelne: „Wie lange brauchst du jetzt zum Zählen?“\nGibt jedem Kind den Zettel mit der Aufgabe: „Zeichne 35 und 53 mit Strichen und Punkten.“\nLässt die Kinder reihum einen Satz sagen: „Gebündelt habe ich …“",
-    "kinder": "Nennen ihren Zählweg: „Zehn, zwanzig, dreißig … sechzig, einundsechzig.“\nZeichnen 35 und 53 und beschreiben den Unterschied.\nSagen, was beim Bündeln geholfen hat.",
+    "kinder": "Nennen ihren Zählweg: „Zehn, zwanzig, dreißig … sechzig, einundsechzig, zweiundsechzig, dreiundsechzig.“\nZeichnen 35 und 53 und beschreiben den Unterschied.\nSagen, was beim Bündeln geholfen hat.",
     "medien": [
      {
       "typ": "frei",
@@ -330,7 +330,7 @@
     "kommentar": "Die Zeichnung zu 35 und 53 zeigt für jedes Kind, ob es die Stellen unterscheidet. Die Zettel entscheiden, wer in der nächsten Stunde noch mit Material arbeitet."
    }
   ],
-  "material": "Für die Mitte: Glas mit 63 Holzstäbchen, Zehnerschablone, Gummiringe\nFür jede Tischgruppe: ein Säckchen mit 34, 47, 52 oder 60 Holzstäbchen (zum Tauschen), Gummiringe, Zehnerschablone, Blatt „Bündeln und aufschreiben“\nFür die Übung: Blatt „Zehner und Einer“\nFür die Tafel: Blatt „Tafelkarten“ ausdrucken, große Stellenwerttafel\nFür die Reflexion: kleine Zettel\nAußerdem: Timer\nRollenkarten mit Bild: Bündeln, Nachzählen, Aufschreiben",
+  "material": "Für die Mitte: Glas mit 63 Holzstäbchen, Zehnerschablone, Gummiringe\nFür jede Tischgruppe: ein Säckchen mit 34, 47, 52 oder 60 Holzstäbchen, beschriftet mit A, B, C und D in dieser Reihenfolge (zum Tauschen), Gummiringe, Zehnerschablone, Blatt „Bündeln und aufschreiben“\nFür die Übung: Blatt „Zehner und Einer“\nFür die Tafel: Blatt „Tafelkarten“ ausdrucken, große Stellenwerttafel\nFür die Reflexion: kleine Zettel\nAußerdem: Timer\nRollenkarten mit Bild: Bündeln, Nachzählen, Aufschreiben",
   "notizen": "Didaktischer Schwerpunkt\n– Zehn Einer sind ein Zehner. Wie viele Zehner und wie viele Einer es sind, sagt die Schreibweise der Zahl.\n– Die Kinder bündeln selbst und sprechen über das Bündeln, bevor sie nur noch Ziffern schreiben.\n\nDifferenzierung\n– Basis: Zehnerschablone, kleinste Menge, Rollenkarten, Schreibweise 3 Z und 4 E, Bündel zum Nachlegen.\n– Erweitert: Menge 60 mit Vorhersage, Zahlwort und Zerlegung, eigene vertauschte Zahlenpaare, Sternaufgaben auf dem Übungsblatt.\n– Sprache: Wörter Zehner, Einer, bündeln mit Bild an der Tafel; Zahlen in zwei Schritten sprechen (vierzig und sieben).\n\nSicherheit\n– Holzstäbchen ohne Splitter verwenden, Gummiringe werden nicht geschossen.\n\nWenn die Zeit knapp wird\n– Jede Gruppe bündelt nur ein Säckchen, die Sternaufgaben entfallen oder werden zur Einstiegsaufgabe der nächsten Stunde.",
   "sachanalyse": "Die Idee des Zehnersystems\n– Mit den zehn Ziffern 0 bis 9 lassen sich beliebig große Zahlen darstellen; drei Ideen sind zentral: fortgesetzte Bündelung, Stellenwert und Zahlenwert [[pkarsv 30]]\n– Zehn gleiche Einheiten werden zu einem neuen Bündel zusammengefasst, bis keines mehr voll wird [[pkarsv 30]]\n– Die Stelle einer Ziffer bestimmt ihren Stellenwert, die Ziffer selbst nennt die Anzahl der Bündel [[pkarsv 30]]\n– Eine Zahl lässt sich verschieden zerlegen, zum Beispiel ist 24 dasselbe wie 20 und 4 oder 2 Zehner und 4 Einer [[pkarsv 30]]\nBündeln im Unterricht\n– Bündeln und Entbündeln werden am Material handelnd erarbeitet; über die Handlung muss gemeinsam nachgedacht und gesprochen werden [[pkabk 9]]\n– Die Notation führt von „6 Zehner 3 Einer“ über 6Z 3E und die Stellentafel zur Zahl 63 [[padbenz21 77–78]]\n– Anfangs sind auch Zweier-, Dreier- oder Sechserbündel möglich, die Zehnerbündelung rückt später in den Mittelpunkt [[padbenz21 75–76]]\nSprechen und Schreiben\n– Bei zweistelligen Zahlwörtern wird im Deutschen die Einerstelle zuerst gesprochen, außer bei reinen Zehnerzahlen, elf und zwölf [[padbenz21 82]]\n– Ein typischer Fehler ist das Vertauschen von Zehnern und Einern, etwa 43 als „vierunddreißig“ [[padbenz21 82]]\n– Besonders betroffen sind Kinder, deren Herkunftssprache keine Inversion kennt [[padbenz21 82–83]]\nArbeitsmittel\n– Die Stellentafel lässt sich über die ganze Schulzeit nutzen, mit Plättchen können Zahlen gelegt und verändert werden [[padbenz21 78–82]]\n– Darstellungen werden vernetzt und verglichen: Warum passt das, was ist gleich, was verschieden [[pkarsv 32]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 100 weiter und legen Mengen bis 20 mit Zehnern und Einern. Sie schreiben Ziffern und kennen Mengen bis 100 aus dem Alltag. Dass eine Ziffer je nach Stelle zehnmal so viel bedeutet, ist für viele noch nicht gesichert.",

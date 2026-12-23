@@ -142,7 +142,7 @@
      2,
      3
     ],
-    "lehrer": "Zeichnet das Silbenhaus mit drei Zimmern und eine Garage: „In das Haus kommt die starke Silbe, in die Garage die schwache.“\nTrägt Na-se und Hüt-te ein und fragt: „Wo ist der Selbstlaut? Bleibt das dritte Zimmer leer?“\nLässt die Kinder „Hü“ und „Hüt“ sprechen und dabei den Mund beobachten: „Ist er weit oder eng, gespannt oder locker?“\nHält fest: „Ist das dritte Zimmer besetzt, klingt der Selbstlaut kurz. Hörst du nur einen Mitlaut danach, zieht er in beide Häuser.“",
+    "lehrer": "Zeichnet das Silbenhaus mit drei Zimmern und eine Garage: „In das Haus kommt die starke Silbe, in die Garage die schwache.“\nTrägt Na-se und Hüt-te ein und fragt: „Wo ist der Selbstlaut? Bleibt das dritte Zimmer leer?“\nLässt die Kinder „Hü“ und „Hüt“ sprechen und dabei den Mund beobachten: „Ist er weit oder eng, gespannt oder locker?“\nHält fest: „Ist das dritte Zimmer besetzt, klingt der Selbstlaut kurz. Hörst du nach dem kurzen Selbstlaut nur einen Mitlaut, steht er in Haus und Garage.“",
     "kinder": "Legen Buchstabenkarten in die Zimmer und lesen mit.\nSpüren mit der Hand am Kinn, wie sich der Mund bei Hü und Hüt unterscheidet.\nSagen: „Bei Hü bleibt das Zimmer leer.“ und „Bei Hüt steht ein t drin.“\nErklären, warum das t in Hüt-te in beide Silben gehört.",
     "medien": [
      {
@@ -351,13 +351,14 @@
     },
     {
      "anw": "Finde ein eigenes Paar wie Hüte und Hütte.",
-     "loesung": "Zum Beispiel: Miete und Mitte.",
+     "loesung": "Zum Beispiel: raten und Ratten.",
      "niveau": 3,
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
+     "anw": "Fülle die Tabelle aus.",
      "zellen": [
       [
        "Wort",

@@ -63,7 +63,7 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit dem Satzanfang „Das Ergebnis bleibt gleich, weil …“",
+     "basis": "mit dem Satzanfang „Ich darf tauschen, weil …“",
      "erw": "mit einer Begründung, die für alle Plusaufgaben gilt, nicht nur für 5 und 3"
     }
    },
@@ -237,7 +237,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt 2 + 17 und fragt: „Womit fängst du an?“\nStellt das Blatt „Geschickt tauschen“ vor. Die Kinder wählen, mit wie vielen Sternen sie beginnen, alle starten mit einem Stern.\nBerät Kinder, die weiterzählen: „Nimm die große Zahl zuerst.“",
+    "lehrer": "Zeigt 2 + 17 und fragt: „Womit fängst du an?“\nStellt das Blatt „Geschickt tauschen“ vor. Sagt: „Alle beginnen bei einem Stern. Wer fertig ist, macht bei zwei und drei Sternen weiter.“\nBerät Kinder, die weiterzählen: „Nimm die große Zahl zuerst.“",
     "kinder": "Antworten: „Mit der 17, dann sind es nur noch 2.“\nLösen die Aufgaben und kreisen ein, was sie getauscht haben.\nVergleichen eine Aufgabe mit dem Nachbarkind und erklären ihren Trick.",
     "medien": [
      {
@@ -294,7 +294,7 @@
   ],
   "material": "Handpuppe Tilo, Karten „ja“, „nein“, „nicht immer“, Namensschilder\nPappstreifen mit 5 roten und 3 blauen Plättchen, große Magnetplättchen\nJe Paar: etwa 20 Plättchen in zwei Farben und ein leerer Pappstreifen\nJe Kind: Forscherblatt „Tilo prüfen“, Blatt „Geschickt tauschen“\nFür die Tafel: Merkplakat ausdrucken, Timer",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Beim Plusrechnen darf man tauschen, weil keine Anzahl verändert wird. Beim Minusrechnen geht das nicht.\n– Das Wort Kommutativgesetz wird nicht von den Kindern verlangt.\n\nDifferenzierung\n– Basis: fertiger Streifen zum Drehen, Plättchen, Satzanfang, Aufgaben mit einem Stern.\n– Erweitert: eigene Zahlen bis 100, drei Zahlen geschickt verbinden, Tauschen beim Malrechnen prüfen.\n– Sprache: Die Satzmuster „Ich darf tauschen, weil …“ und „Ich darf nicht tauschen, weil …“ hängen an der Tafel.\n– Kinder, die unsicher zählen, arbeiten mit Zehnerstreifen und legen die Plättchen in Fünfern.\n\nWenn die Zeit knapp wird\n– In der Übungsphase reichen die Aufgaben mit einem Stern. Die Reflexion bleibt.",
-  "sachanalyse": "Aufgabenbeziehungen nutzen\n– Kinder nutzen Beziehungen zwischen Aufgaben, das ist Voraussetzung für Ableitungs- und Rechenstrategien [[pkabk 8]]\n– Die Rechengesetze lassen sich verwenden, ohne sie allgemein formulieren zu können [[pkarsv 28]]\n– Die Gesetze durchziehen über das Einspluseins hinaus den gesamten Rechenunterricht [[pkarsv 40]]\nTauschen und Verbinden\n– Beim Addieren dürfen die Summanden vertauscht werden, ohne dass sich das Ergebnis ändert, zum Beispiel 9 + 2 und 2 + 9 [[pkarsv 28]]\n– Die Summanden einer mehrgliedrigen Plusaufgabe dürfen beliebig verbunden werden, zum Beispiel (6 + 8) + 2 und 6 + (8 + 2) [[pkarsv 28]]\n– Auch die Faktoren einer Malaufgabe dürfen vertauscht werden, zum Beispiel 8 · 2 und 2 · 8 [[pkarsv 28]]\nGrenzen des Tauschens\n– Beim Subtrahieren und Dividieren gilt das Tauschen nicht, zum Beispiel ist 7 − 3 ungleich 3 − 7 [[pkarsv 28]]\n– Kinder übertragen das Tauschen häufig auf das Minusrechnen und müssen inhaltlich verstehen, warum es dort nicht geht, statt es auswendig zu lernen [[pkepkov]]\nDarstellen und Entdecken\n– Eine Darstellung verändern und fragen „Was ändert sich, wenn …“ lenkt den Blick auf Beziehungen [[pkarsv 29]]",
+  "sachanalyse": "Aufgabenbeziehungen nutzen\n– Kinder nutzen Beziehungen zwischen Aufgaben, das ist Voraussetzung für Ableitungs- und Rechenstrategien [[pkabk 8]]\n– Die Rechengesetze lassen sich verwenden, ohne sie in allgemeiner Form zu kennen [[pkarsv 28]]\n– Die Gesetze durchziehen über das Einspluseins hinaus den gesamten Rechenunterricht [[pkarsv 40]]\nTauschen und Verbinden\n– Beim Addieren dürfen die Summanden vertauscht werden, ohne dass sich das Ergebnis ändert, zum Beispiel 9 + 2 und 2 + 9 [[pkarsv 28]]\n– Die Summanden einer mehrgliedrigen Plusaufgabe dürfen beliebig verbunden werden, zum Beispiel (6 + 8) + 2 und 6 + (8 + 2) [[pkarsv 28]]\n– Auch die Faktoren einer Malaufgabe dürfen vertauscht werden, zum Beispiel 8 · 2 und 2 · 8 [[pkarsv 28]]\nGrenzen des Tauschens\n– Beim Subtrahieren und Dividieren gilt das Tauschen nicht, zum Beispiel ist 7 − 3 ungleich 3 − 7 [[pkarsv 28]]\n– Kinder übertragen das Tauschen häufig auf das Minusrechnen und müssen inhaltlich verstehen, warum es dort nicht geht, statt es auswendig zu lernen [[pkepkov]]\nDarstellen und Entdecken\n– Eine Darstellung verändern und fragen „Was ändert sich, wenn …“ lenkt den Blick auf Beziehungen [[pkarsv 29]]",
   "lernvoraussetzungen": "Die Kinder lösen Plus- und Minusaufgaben bis 20 sicher und kennen Plättchen als Rechenmaterial. Manche haben beim Üben schon bemerkt, dass zwei Aufgaben dasselbe Ergebnis haben. Neu ist, die Behauptung zu prüfen und zu begründen, auch für das Minusrechnen.",
   "lv": {
    "vw": [
@@ -487,7 +487,7 @@
      ]
     },
     {
-     "anw": "Welche zwei Zahlen ergeben zusammen einen Zehner? Rechne sie zuerst.",
+     "anw": "Welche zwei Zahlen ergeben zusammen einen vollen Zehner? Rechne sie zuerst.",
      "aufbau": "zufall",
      "art": "plus20",
      "n": 12,

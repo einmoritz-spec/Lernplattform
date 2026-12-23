@@ -480,7 +480,7 @@
      "items": [
       600,
       800,
-      900
+      1000
      ]
     },
     {
@@ -522,7 +522,7 @@
      "zl": 2,
      "sp": 2,
      "kopf": true,
-     "zh": 14,
+     "zh": 20,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",

@@ -212,7 +212,7 @@
      3,
      4
     ],
-    "lehrer": "Bespricht mit einer Lupe die Bestimmungskarte oben auf dem Blatt und zeigt ein Beispiel: „Der Rand hat Buchten und daran sitzen Eicheln. Das ist die Eiche.“\nGeht herum, lässt Kinder ihre Merkmale nennen und gibt Basishilfen.\nFragt: „Was hat dir bei diesem Blatt geholfen?“",
+    "lehrer": "Bespricht mit einer Lupe die Bestimmungskarte oben auf dem Blatt und zeigt ein Beispiel: „Das Blatt hat runde Buchten und am Zweig sitzen Eicheln. Das ist die Eiche.“\nGeht herum, lässt Kinder ihre Merkmale nennen und gibt Basishilfen.\nFragt: „Was hat dir bei diesem Blatt geholfen?“",
     "kinder": "Bestimmen die sechs Blätter auf dem Bogen und schreiben die Namen.\nVergleichen mit dem Nachbarkind und suchen unter den eigenen Funden einen passenden Baum.",
     "medien": [
      {
@@ -315,8 +315,8 @@
      4,
      5
     ],
-    "lehrer": "Lässt die Rubbelbilder auslegen und die Namen verdecken.\nBittet die Kinder, zu einem fremden Bild den Baum zu nennen, und zeigt dann den Nadelzweig: „Laubbaum oder Nadelbaum?“\nErgänzt an der Tafel: Laubbaum hat Blätter, Nadelbaum hat Nadeln und Zapfen.",
-    "kinder": "Gehen herum, raten die Bäume zu fremden Bildern und decken auf.\nBegründen ihre Antwort mit einem Merkmal.",
+    "lehrer": "Lässt die Rubbelbilder auslegen und die Namen verdecken.\nBittet die Kinder, zu einem fremden Bild den Baum zu nennen, und zeigt dann den Nadelzweig: „Laubbaum oder Nadelbaum?“\nErgänzt an der Tafel: Laubbaum hat Blätter, Nadelbaum hat Nadeln und Zapfen.\nFragt die Schnellen: „Die Lärche wirft im Herbst ihre Nadeln ab. Ist sie trotzdem ein Nadelbaum?“",
+    "kinder": "Gehen herum, raten die Bäume zu fremden Bildern und decken auf.\nBegründen ihre Antwort mit einem Merkmal.\nÜberlegen zur Lärche: „Sie hat Nadeln, also ist sie ein Nadelbaum.“",
     "medien": [
      {
       "typ": "frei",
@@ -355,7 +355,7 @@
     "kommentar": "Die Rückkehr zur Detektivfrage zeigt den Weg von der Vermutung zum Merkmal. Der Ausblick verbindet mit dem Jahreslauf."
    }
   ],
-  "material": "Für jedes Zweierteam: Sammelbeutel, Tuch zum Sortieren, Lupe\nFür jedes Kind: Blatt „Blatt-Detektive“, Blatt „Mein Baumblatt“, Wachsmalkreide ohne Papierhülle\nFür die Lehrkraft: Fühlsack, Eichenblatt und Eichel, Fichtenzweig, gepresste Blätter als Vorrat, Tafel\nVorher prüfen: Welche Bäume stehen auf dem Schulgelände? Fehlende Blätter vorher sammeln und pressen.",
+  "material": "Für jedes Zweierteam: Sammelbeutel, Tuch zum Sortieren, Lupe, Bildkarten als Suchauftrag (Blatt, Nadelzweig, Frucht)\nFür jedes Kind: Blatt „Blatt-Detektive“, Blatt „Mein Baumblatt“, Wachsmalkreide ohne Papierhülle\nFür die Lehrkraft: Fühlsack, Eichenblatt und Eichel, Fichtenzweig, gepresste Blätter als Vorrat, Tafel, Timer\nVorher prüfen: Welche Bäume stehen auf dem Schulgelände? Fehlende Blätter vorher sammeln und pressen.",
   "notizen": "Didaktischer Schwerpunkt\n– Die Kinder nehmen eine Fertigkeit mit: ein Baum lässt sich an sichtbaren Merkmalen bestimmen. Sechs Bäume genügen, weitere folgen über das Jahr.\n– Die Stunde passt in den Herbst. Zu anderen Zeiten ersetzen gepresste Blätter das Sammeln.\n\nDifferenzierung\n– Basis: drei Bäume (Eiche, Ahorn, Fichte), Sortiergruppen vorgegeben, Wörter an der Tafel.\n– Erweitert: alle sechs Bäume, Sortieren nach zwei Merkmalen, Sonderfall Lärche.\n– Sprache: Die Wörter Rand, Buchten, Zacken, Nadel, Zapfen hängen mit Zeichnung an der Tafel.\n\nSicherheit\n– Nichts in den Mund nehmen. Eibe, Goldregen und Rosskastanie sind giftig.\n– Nach dem Draußensein Hände waschen und auf Zecken achten.\n\nWenn die Zeit knapp wird\n– Statt Galeriegang zeigen zwei Kinder ihr Rubbelbild.\n– Die Sternaufgabe auf dem zweiten Blatt entfällt.",
   "sachanalyse": "Bäume bestimmen\n– Eichenblätter haben einen eingebuchteten Rand [[wb 23]]\n– Die Früchte der Eiche heißen Eicheln [[wb 30]]\n– Die Buche hat ovale Blätter und eine glatte silbergraue Rinde [[wf 17]]\n– Die Früchte der Buche heißen Bucheckern [[wf 16]]\n– Ahornblätter sehen aus wie eine gespreizte Hand, die Früchte wie kleine Propeller [[wf 13]]\n– Die Birke erkennt man an der weißen Rinde [[wf 15]]\n– Kiefernnadeln stehen paarweise am Zweig [[wf 35]]\n– Fichtenzapfen hängen, Tannenzapfen stehen [[wf 29]]\n\nLaubbäume und Nadelbäume\n– Laubbäume haben Blätter, die sie meist im Herbst abwerfen [[wb 12]]\n– Nadelbäume haben Nadeln und Zapfen [[wb 38]]\n– Nadelbäume sind meist immergrün, nur die Lärche wirft als einziger heimischer Nadelbaum im Winter ihre Nadeln ab [[wf 39]]\n\nSträucher\n– Haselnuss und Holunder gehören zur Strauchschicht des Waldes [[wf 8]]",
   "lernvoraussetzungen": "Die Kinder kennen Bäume aus ihrer Umgebung und wissen, dass sie Blätter oder Nadeln tragen. Namen einzelner Arten sind unterschiedlich geläufig. Sammeln und Sortieren sind vertraut, das Bestimmen mit einer Merkmalskarte wird in dieser Stunde angeleitet.",

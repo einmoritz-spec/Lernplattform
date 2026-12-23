@@ -440,15 +440,15 @@
      "niveau": 1
     },
     {
-     "anw": "Zeichne zwei Rechtecke mit je 12 Kästchen Flächeninhalt. Wie lang ist jeweils der Umfang?",
-     "loesung": "Zum Beispiel 6 und 2: Umfang 16. 4 und 3: Umfang 14. 12 und 1: Umfang 26.",
+     "anw": "Zeichne zwei verschiedene Rechtecke mit je 12 Kästchen Flächeninhalt ins Karofeld darunter. Wie lang ist jeweils der Umfang?",
+     "loesung": "Zum Beispiel 6 und 2: Umfang 16 Kästchenlängen. 4 und 3: Umfang 14. 12 und 1: Umfang 26.",
      "niveau": 2,
      "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Hier ist Platz für deine Rechtecke.",
+     "anw": "",
      "art": "karo",
      "breite": 30,
      "hoehe": 10,
@@ -459,7 +459,6 @@
      "motiv": "",
      "stufe": "mittel",
      "typ": "punktfeld",
-     "niveau": 2,
      "motivName": "",
      "figur": []
     },

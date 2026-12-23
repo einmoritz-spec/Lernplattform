@@ -47,8 +47,8 @@
     "kb": "Sprache und Sprachgebrauch untersuchen",
     "diff": {
      "an": true,
-     "basis": "mit einem Wortspeicher und farbigen Pfeilen zum Bezugswort",
-     "erw": "mit den Fällen ihn und ihm und dem Vergleich mit ihr"
+     "basis": "mit den Pronomen auf dem Plakat und farbigen Pfeilen zum Bezugswort",
+     "erw": "mit den Formen ihn und ihr und dem Vergleich mit ihm"
     }
    },
    {
@@ -196,7 +196,7 @@
      3,
      4
     ],
-    "lehrer": "Teilt das Blatt aus: erst allein, dann zu zweit prüfen.\nHilft mit der Frage „Welches Nomen ersetzt du gerade?“\nSchlägt bei Bedarf vor, ein Nomen wieder hinzuschreiben.",
+    "lehrer": "Teilt das Blatt aus: erst allein, dann zu zweit prüfen.\nMarkiert für die Basisgruppe in zwei Sätzen der Geschichte die Wiederholungen. Hilft mit der Frage „Welches Nomen ersetzt du gerade?“\nSchlägt bei Bedarf vor, ein Nomen wieder hinzuschreiben.",
     "kinder": "Setzen Pronomen ein, klären unklare Sätze und überarbeiten die Geschichte vom Hund.\nLesen den Text dem Partnerkind vor. Das Partnerkind fragt: „Wer ist gemeint?“",
     "medien": [
      {
@@ -220,7 +220,7 @@
      "Setze Pronomen ein und überarbeite die Geschichte.",
      "Zuerst allein, dann zu zweit",
      "Pronomen auf dem Plakat",
-     "Fertig, wenn Aufgabe 1 und 2 gelöst sind.",
+     "Fertig, wenn Aufgabe 1 und 2 gelöst und bei Aufgabe 3 mindestens zwei Sätze überarbeitet sind.",
      "Dein Partnerkind sagt, wer mit jedem Pronomen gemeint ist.",
      "Blatt „Wer ist er?“"
     ]
@@ -257,7 +257,7 @@
    }
   ],
   "material": "Je Kind: Blatt „Wer ist er?“, Stift, kleiner Zettel\nFür die Lehrkraft: Brille, Ball, Figurenkärtchen Tim und Paul, Plakat mit er, sie, es, ihn, ihm, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Pronomen vermeiden Wiederholungen, aber nur, wenn das Bezugswort klar ist.\n– Demonstrativ- und Relativpronomen sind nicht Thema dieser Stunde.\n\nDifferenzierung\n– Basis: Wortspeicher, Pfeile, zwei Sätze zum Überarbeiten.\n– Erweitert: Possessivpronomen, ganzer Text und eigener unklarer Satz.\n– Sprache: Kinder mit Deutsch als Zweitsprache markieren das Nomen farbig nach Geschlecht (der, die, das).\n\nWenn die Zeit knapp wird\n– Die Geschichte wird zu zweit nur zur Hälfte überarbeitet.",
+  "notizen": "Didaktischer Schwerpunkt\n– Pronomen vermeiden Wiederholungen, aber nur, wenn das Bezugswort klar ist.\n– Demonstrativ- und Relativpronomen sind nicht Thema dieser Stunde.\n\nDifferenzierung\n– Basis: Pronomen auf dem Plakat, Pfeile, zwei Sätze zum Überarbeiten.\n– Erweitert: Possessivpronomen, ganzer Text und eigener unklarer Satz.\n– Sprache: Kinder mit Deutsch als Zweitsprache markieren das Nomen farbig nach Geschlecht (der, die, das).\n\nWenn die Zeit knapp wird\n– Die Geschichte wird zu zweit nur zur Hälfte überarbeitet.",
   "sachanalyse": "Personalpronomen\n– ich, du, er, sie, es, wir, ihr, sie stehen für Personen, die sprechen, angesprochen werden oder über die gesprochen wird [[gsg 50–53]]\n– Das Personalpronomen richtet sich in Zahl, Geschlecht und Fall nach dem Wort, das es ersetzt [[gsg 50–53]]\n– er, sie, es, wir, sie ersetzen schon genannte Nomen [[gsg 50–53]]\n– Im 3. und 4. Fall heißen die Formen zum Beispiel ihm, ihr, ihn, sie, es [[gsg 50–53]]\n\nPossessivpronomen\n– Possessivpronomen wie mein, dein, sein, ihr zeigen, wem etwas oder zu wem jemand gehört [[gsg 54]]\n– Jedem Personalpronomen kann ein Possessivpronomen zugeordnet werden, zum Beispiel sie zu ihr [[gsg 55]]\n– Als Begleiter richtet sich das Possessivpronomen nach dem Nomen und wird gebeugt [[gsg 56]]\n\nSchreibung\n– Das höfliche Sie und Ihr werden großgeschrieben, du und ihr klein, in Briefen darf man sie großschreiben [[rdrreg]]",
   "lernvoraussetzungen": "Die Kinder unterscheiden Nomen mit Artikel und kennen Personalpronomen wie er, sie, es aus Sätzen. Das gezielte Überarbeiten eigener Texte wird angeleitet.",
   "lv": {
@@ -354,7 +354,7 @@
     },
     {
      "anw": "„Tim nimmt Pauls Ball. Er freut sich.“ Wer könnte gemeint sein? Schreibe den zweiten Satz so, dass es klar ist.",
-     "loesung": "Gemeint sein kann Tim oder Paul. Klar ist: Tim freut sich.",
+     "loesung": "Gemeint sein kann Tim oder Paul. Klar ist zum Beispiel: Tim freut sich.",
      "niveau": 2,
      "z": 2,
      "lin": "",

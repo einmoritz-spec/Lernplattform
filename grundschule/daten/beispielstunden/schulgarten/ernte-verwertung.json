@@ -248,7 +248,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt je Gruppe zehn getrocknete Ringe vom Vortag und zehn frisch geschnittene Ringe mit einer Küchenwaage bereit. Hat das frische Gewicht der Vortagsprobe auf ein Schild geschrieben.\nFragt: „Was ist beim Trocknen anders geworden? Woher kommt der Unterschied?“",
+    "lehrer": "Stellt je Gruppe zehn getrocknete Ringe vom Vortag und zehn frisch geschnittene Ringe mit einer Küchenwaage bereit. Legt ein Schild dazu, auf dem steht, was diese zehn trockenen Ringe gestern frisch gewogen haben.\nFragt: „Was ist beim Trocknen anders geworden? Woher kommt der Unterschied?“",
     "kinder": "Wiegen beide Sorten und lesen das Gewicht ab.\nDrücken, biegen und betrachten die Ringe und tragen ihre Beobachtungen in die Tabelle ein.\nLesen das Schild mit dem Anfangsgewicht der Vortagsprobe und rechnen aus, wie viel weniger sie jetzt wiegt.",
     "medien": [
      {
@@ -290,7 +290,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Was ist beim Trocknen aus dem Apfel herausgegangen? Warum stört das die Pilze?“\nEntwickelt das Tafelbild: frischer Apfel mit viel Wasser, Pilze und Bakterien fühlen sich wohl. Trockener Ring mit wenig Wasser, sie haben keine Chance.\nErgänzt: Erst wenn deutlich weniger als die Hälfte Wasser ist, haben Pilze und Bakterien keine Chance. Zeigt eine dicht schließende Dose und erklärt, warum sie nötig ist.\nNimmt die Vermutungen vom Anfang auf.",
+    "lehrer": "Fragt: „Was ist beim Trocknen aus dem Apfel herausgegangen? Warum stört das die Pilze?“\nEntwickelt das Tafelbild: frischer Apfel mit viel Wasser, Pilze und Bakterien fühlen sich wohl. Trockener Ring mit wenig Wasser, sie haben keine Chance.\nErgänzt: Erst wenn deutlich weniger als die Hälfte Wasser ist, haben Pilze und Bakterien keine Chance. Trocken gelagert halten die Ringe mindestens ein Jahr. Zeigt eine dicht schließende Dose und erklärt, warum sie nötig ist.\nNimmt die Vermutungen vom Anfang auf.",
     "kinder": "Berichten ihre Messwerte und erklären: „Beim Trocknen geht Wasser heraus. Ohne genug Wasser können Pilze nicht wachsen.“\nVervollständigen den Merksatz im Lückentext.\nPrüfen, ob ihre Vermutung gestimmt hat.",
     "medien": [
      {
@@ -319,7 +319,7 @@
     "tz": [
      5
     ],
-    "lehrer": "Erklärt: „Nicht jede Ernte wird getrocknet. Viele Früchte und Knollen lagern wir.“\nStellt das Blatt mit den Aufgaben vor und lässt die Sternaufgaben wählen.",
+    "lehrer": "Erklärt: „Nicht jede Ernte wird getrocknet. Viele Früchte und Knollen lagern wir.“\nErklärt kurz: „Gelagert wird nur Unverletztes und Ungewaschenes, Faules steckt das Gute an. Im Licht werden Kartoffeln grün und giftig.“\nStellt das Blatt mit den Aufgaben vor und lässt die Sternaufgaben wählen.",
     "kinder": "Schreiben zu jedem Gemüse die Lagerung auf.\nLösen mindestens eine Sternaufgabe und erklären sie dem Nachbarkind.",
     "medien": [
      {
@@ -364,8 +364,8 @@
     "kommentar": "Die Rückkehr zum Korb zeigt, dass die Kinder jetzt begründet entscheiden können. Die Daumenprobe gibt Hinweise, wer die Erklärung noch einmal am Ring braucht."
    }
   ],
-  "material": "Je Vierergruppe: 3 bis 4 Äpfel (auch mit kleinen Faulstellen), Sparschäler, Apfelausstecher, Küchenmesser, Schneidebrett, Schälchen mit Zitronensaft, Backpapier und Blech, Küchenwaage, 10 am Vortag getrocknete Ringe, 10 frisch geschnittene Ringe, Schild mit dem Anfangsgewicht der Vortagsprobe\nFür die Lehrkraft: Korb mit Äpfeln, Kalenderblatt „Februar“, Backofen mit Heißluft, Topflappen, Holzlöffel, dicht schließende Dose, Timer\nAm Vortag: eine Probe wiegen, Gewicht notieren, bei 80 °C etwa 90 Minuten dörren und in einer Dose aufbewahren\nArbeitsblätter: Schrittblatt, Forscherblatt, „Wohin mit der Ernte?“",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Beim Trocknen verliert das Erntegut Wasser, dann haben Pilze und Bakterien keine Chance.\n– Lagern und Haltbarmachen werden unterschieden. Gelagert wird Unverletztes, angeschlagene Äpfel werden verarbeitet.\n– Der Backofen braucht etwa 90 Minuten. Die eigenen Ringe werden nach der Stunde fertig und später probiert.\n\nDifferenzierung\n– Basis: vorgeschälter Apfel, Apfelausstecher, Hilfe beim Schneiden, Wörter zum Beschreiben, Lückentext mit Wortspeicher.\n– Erweitert: Ringe ohne Zitronensaft zum Farbvergleich, Gewichtsverlust berechnen, Sternaufgaben zwei und drei.\n– Sprache: Die Wörter frisch, trocknen, dörren, saftig, kross, haltbar, der Pilz und die Bakterien hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Jede Gruppe schneidet nur zwei Äpfel, die Übung wird in der nächsten Stunde nachgeholt.\n\nSicherheit\n– Vorher Allergien und Unverträglichkeiten abfragen.\n– Lange Haare zurückbinden, Hände waschen, saubere Bretter und Messer verwenden.\n– Messer nur sitzend am Brett, mit Krallengriff, beim Weitergeben Spitze nach unten.\n– Nur die Lehrkraft bedient den Backofen und zieht Bleche mit Topflappen heraus.\n– Angefaulte oder verschimmelte Teile großzügig entfernen, stark verschimmelte Äpfel wegwerfen.",
+  "material": "Je Vierergruppe: 3 bis 4 Äpfel (auch mit kleinen Faulstellen), Sparschäler, Apfelausstecher, Küchenmesser, Schneidebrett, Schälchen mit Zitronensaft, Backpapier und Blech, Küchenwaage, 10 am Vortag getrocknete Ringe, 10 frisch geschnittene Ringe, Schild mit dem Anfangsgewicht der Vortagsprobe\nFür die Lehrkraft: Korb mit Äpfeln, Kalenderblatt „Februar“, Backofen mit Heißluft, Topflappen, Holzlöffel, dicht schließende Dose, Timer\nAm Vortag: je Gruppe zehn frische Ringe wiegen, das Gewicht auf ein Schild schreiben, die Ringe bei 80 °C etwa 90 Minuten dörren und in Dosen aufbewahren\nArbeitsblätter: Schrittblatt, Forscherblatt, „Wohin mit der Ernte?“",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Beim Trocknen verliert das Erntegut Wasser, dann haben Pilze und Bakterien keine Chance.\n– Lagern und Haltbarmachen werden unterschieden. Gelagert wird Unverletztes, angeschlagene Äpfel werden verarbeitet.\n– Der Backofen braucht etwa 90 Minuten. Die eigenen Ringe werden nach der Stunde fertig und später probiert.\n\nDifferenzierung\n– Basis: vorgeschälter Apfel, Apfelausstecher, Hilfe beim Schneiden, Wörter zum Beschreiben, Lückentext mit Wortspeicher.\n– Erweitert: Ringe ohne Zitronensaft zum Farbvergleich, Gewichtsverlust berechnen, Sternaufgaben zwei und drei.\n– Sprache: Die Wörter frisch, trocknen, dörren, saftig, kross, haltbar, der Pilz und die Bakterien hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Jede Gruppe schneidet nur zwei Äpfel, die Übung wird in der nächsten Stunde nachgeholt.\n\nSicherheit\n– Vorher Allergien und Unverträglichkeiten abfragen.\n– Lange Haare zurückbinden, Hände waschen, saubere Bretter und Messer verwenden.\n– Messer nur sitzend am Brett, mit Krallengriff, beim Weitergeben Spitze nach unten.\n– Nur die Lehrkraft bedient den Backofen und zieht Bleche mit Topflappen heraus.\n– Kleine Faulstellen großzügig ausschneiden. Äpfel mit Schimmel werden nicht verarbeitet, sondern weggeworfen.",
   "sachanalyse": "Haltbar durch Trocknen\n– Überschüsse und Äpfel mit kleinen Faulstellen, die man großzügig ausschneidet, werden zu Apfelringen [[lkbm 4.18]]\n– Trocken gelagert sind Apfelringe mindestens ein Jahr haltbar [[lkbm 4.18]]\n– Erst bei einem Wassergehalt deutlich unter 50 % haben Pilze und Bakterien keine Chance [[lkbm 4.18]]\n– Die fertigen Ringe sollen fest und kross sein und kommen wegen Vorratsschädlingen wie Mehlmotten in dicht schließende Dosen oder Gläser [[lkbm 4.18]]\n– Etwa 5 mm dicke Ringe werden in Zitronensaft getaucht und bei 80 °C Heißluft etwa 90 Minuten gedörrt, die Ofentür bleibt einen Spalt offen [[lkbm 4.18]]\nLagern\n– Gelagert wird nur unverletztes, einwandfreies Gemüse, faulige Stücke werden sofort aussortiert [[lkb 50]]\n– Kartoffeln lagern dunkel, sonst werden sie grün und durch Solanin giftig [[lkb 50]]\n– Wurzelgemüse überwintert in Eimern mit feuchtem Sand an einem kühlen, frostfreien Ort [[lkb 49]]\n– Soll Gemüse gelagert werden, wäscht man es nicht, weil Verletzungen leicht zu Fäulnis führen [[lkb 48]]\n– Feldsalat, Pastinaken, Lauch und Rosenkohl sind winterhart und bleiben im Beet [[lkb 49]]\nErnten und sauber arbeiten\n– Obst und Gemüse erntet man am besten direkt vor dem Verzehr oder der Zubereitung, durch Lagerung verlieren sie Qualität [[lkb 47]]\n– Vor dem Verarbeiten Hände gründlich waschen, mit Brett und Messer arbeiten und den Krallengriff nutzen [[mfj 16]]",
   "lernvoraussetzungen": "Die Kinder kennen Äpfel und Vorräte aus dem Alltag, etwa aus dem Kühlschrank oder dem Keller. Dass Lebensmittel durch Pilze und Bakterien verderben, ist für viele nur als „schlecht werden“ bekannt. Das Arbeiten mit Messer und Brett wurde im Schulgarten oder Sachunterricht geübt, das Ablesen einer Küchenwaage ist bekannt.",
   "lv": {
@@ -538,7 +538,7 @@
    },
    "bs": [
     {
-     "anw": "Ich vermute: Der getrocknete Ring hält länger, weil …",
+     "anw": "Warum hält der getrocknete Ring länger? Beginne so: Ich vermute, dass …",
      "loesung": "Ich vermute, dass der getrocknete Ring länger hält, weil er kaum noch Wasser hat und Pilze dann nicht wachsen.",
      "niveau": 0,
      "z": 2,
@@ -570,7 +570,7 @@
       [
        "Haltbarkeit",
        "[nur kurz]",
-       "[mindestens ein Jahr]"
+       "[lange]"
       ]
      ],
      "zl": 5,

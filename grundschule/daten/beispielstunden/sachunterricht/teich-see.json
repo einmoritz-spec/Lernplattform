@@ -163,14 +163,14 @@
     ],
     "ort": "Tischgruppen",
     "methoden": [
-     "Gruppenpuzzle"
+     "Textarbeit"
     ],
     "tz": [
      1,
      2,
      4
     ],
-    "lehrer": "Teilt vier Gruppen ein und gibt jeder eine Forscherkarte. Stellt den Auftrag vor.\nBegleitet und fragt nach: „Wie tief ist es bei euch? Wer könnte sich zwischen euren Pflanzen verstecken?“\nGibt schnellen Gruppen den Zusatzauftrag, den Nachbargürtel zu vergleichen.",
+    "lehrer": "Teilt Vierergruppen ein und gibt jeder eine Forscherkarte. Bei mehr als vier Gruppen kommt eine Karte doppelt vor. Stellt den Auftrag vor.\nBegleitet und fragt nach: „Wie tief ist es bei euch? Wer könnte sich zwischen euren Pflanzen verstecken?“\nGibt schnellen Gruppen den Zusatzauftrag, den Nachbargürtel zu vergleichen.",
     "kinder": "Lesen ihre Forscherkarte, betrachten das Foto und klären Wörter.\nMalen ihre Pflanzen auf große Papierstreifen und schreiben die Wassertiefe dazu.\nÜben zwei Sätze, mit denen sie ihren Gürtel vorstellen.",
     "medien": [
      {
@@ -317,7 +317,7 @@
     "kommentar": "Die Kinder messen ihren Lernzuwachs an den eigenen Vermutungen. Die Daumenprobe zeigt, wer in der nächsten Stunde noch das Profil braucht."
    }
   ],
-  "material": "Forscherkarten (einmal ausschneiden), für jede Gruppe große Papierstreifen und Filzstifte\nblaue und braune Tücher, ein Seil, Wortkarten Ufer, freies Wasser, Tiefe und mit den vier Gürtelnamen\nFoto eines Sees mit Schilfufer, Arbeitsblatt für jedes Kind, Timer",
+  "material": "Forscherkarten (ausschneiden, eine je Gruppe), Streifen mit den Satzanfängen „Hier wachsen …“, „Das Wasser ist …“, „Dort wachsen keine Pflanzen, weil …“ und „Die Fische brauchen die Pflanzen, weil …“, Fragekarte „Wie tief? Wer versteckt sich hier?“, für jede Gruppe große Papierstreifen und Filzstifte\nblaue und braune Tücher, ein Seil, Wortkarten Ufer, freies Wasser, Tiefe und mit den vier Gürtelnamen\nFoto eines Sees mit Schilfufer, Arbeitsblatt für jedes Kind, Timer",
   "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Die Pflanzen wachsen in Gürteln nach der Wassertiefe, und ohne Licht wächst nichts. Temperaturschichten und Jahreslauf folgen in einer eigenen Stunde.\n– Unterseeische Wiesen gibt es nur in klaren, nährstoffarmen Seen. Das wird ausdrücklich gesagt.\n\nDifferenzierung\n– Basis: Foto, Satzanfänge, Wortspeicher und das begehbare Seeprofil.\n– Erweitert: Vergleich mit dem Nachbargürtel, Schwarzerle und Weide an Land, Sternaufgabe zum Stausee.\n– Sprache: Die schwierigen Wörter Röhricht und Schwimmblatt stehen mit Bild an der Tafel.\n– In der Gruppe gibt es vier Aufgaben: lesen, malen, schreiben, vorstellen.\n\nWenn die Zeit knapp wird\n– In der Übung reichen die Zeichnung und die Ankreuzaufgabe, die Sternaufgaben folgen in der nächsten Stunde.\n\nSicherheit\n– Bei einem Besuch am Gewässer nur flache Ufer wählen und Kinder nie unbeaufsichtigt ans Wasser lassen.",
   "sachanalyse": "Pflanzengürtel vom Land zum Wasser\n– Am Rand nährstoffreicher Seen und Weiher folgen vom Land zum freien Wasser oft mehrere Pflanzengürtel aufeinander [[tpw 15]]\n– Landwärts stehen Schwarzerlen im Bruchwald, zum Ufer hin Faulbäume und Weiden [[tpw 15–16]]\n– Den Röhrichtgürtel beherrscht das Schilf, zum Land hin mit Rohrkolben und Wasserdost, zum See hin bis 1 bis 2 m Wassertiefe [[tpw 15–16]]\n– In ruhigen Buchten folgt die Schwimmblattzone mit Seerosen, Teichrosen und Seekanne; in kleinen Teichen kann sie fast alles bedecken [[tpw 15–16]]\n– Ganz untergetaucht wachsen Laichkräuter, Hornblatt und Tausendblatt bis in 4 bis 8 m Tiefe [[tpw 15–16]]\n– Armleuchteralgen bilden „Unterwasserwiesen“ nur in klaren, nährstoffarmen Seen mit großer Sichttiefe [[tpw 15–16]]\n\nLicht und Tiefe\n– Die Uferzone reicht vom Rand bis zu den Unterwasserwiesen, hier wachsen Pflanzen und leben die meisten Tiere [[tpw 12–13]]\n– Die Tiefenzone ist lichtlos, dort ist kein pflanzliches Leben mehr möglich [[tpw 12–13]]\n– Photosynthese gibt es nur in der oberen, vom Licht erreichten Wasserschicht; dort entsteht die Nahrung für die anderen Wasserlebewesen [[tpw 13]]\n– In flachen Gewässern dringt das Licht bis zum Boden, oft ist der ganze Untergrund bewachsen [[tpw 17]]\n\nBeziehungen zu den Tieren\n– In der Zone der Seerosen und Unterwasserpflanzen suchen manche Fische Schutz und Laichplätze [[gwf 73]]\n– Wasserpflanzen geben im Licht Sauerstoff ab [[tpw 13]] [[tpw 17]]\n– Abgestorbene Tiere und Pflanzen sinken in die Tiefenzone und sind dort Nahrung für Würmer und Larven [[gwf 72–73]]\n– Stauseen haben starke Wasserspiegelschwankungen und deshalb meist keinen Schilfgürtel [[tpw 21]]",
   "lernvoraussetzungen": "Die Kinder kennen Teiche und Seen aus dem Alltag und unterscheiden stehende von fließenden Gewässern. Sie wissen, dass Pflanzen Licht zum Wachsen brauchen. Arbeiten in der Gruppe mit verteilten Aufgaben sind bekannt, das Lesen eines Querschnitts wird angeleitet.",
@@ -392,7 +392,7 @@
    },
    "bs": [
     {
-     "karten": "der Röhrichtgürtel | Hier steht vor allem Schilf, dazu Rohrkolben. Er reicht bis in 1 bis 2 Meter Wassertiefe. | bilder/sachunterricht/tpw/pflanzen/schilfrohr.webp | Foto: Thomas Gretler\ndie Schwimmblattzone | Seerosen und Teichrosen wachsen in ruhigen Buchten. Ihre Blätter schwimmen. Fische finden Schutz. | bilder/sachunterricht/tpw/pflanzen/weisse-seerose.webp | Foto: Thomas Gretler\nder Unterwasserpflanzengürtel | Tausendblatt und Hornblatt wachsen ganz unter Wasser. Der Gürtel reicht 4 bis 8 Meter tief. | bilder/sachunterricht/tpw/pflanzen/quirlblaettriges-tausendblatt.webp | Foto: Frieder Sauer/Frank Hecker\ndie Unterseeischen Wiesen | Armleuchteralgen wachsen am tiefsten. Das geht nur in klaren Seen mit wenig Nährstoffen. | bilder/sachunterricht/tpw/pflanzen/armleuchteralge.webp | Foto: Frank Hecker",
+     "karten": "der Röhrichtgürtel | Hier steht vor allem Schilf, dazu Rohrkolben. Er reicht bis in 1 bis 2 Meter Wassertiefe. | bilder/sachunterricht/tpw/pflanzen/schilfrohr.webp | Foto: Thomas Gretler\ndie Schwimmblattzone | Seerosen, Teichrosen und Seekanne wachsen in ruhigen Buchten. Ihre Blätter schwimmen. Fische finden Schutz. | bilder/sachunterricht/tpw/pflanzen/weisse-seerose.webp | Foto: Thomas Gretler\nder Unterwasserpflanzengürtel | Tausendblatt und Hornblatt wachsen ganz unter Wasser. Der Gürtel reicht 4 bis 8 Meter tief. | bilder/sachunterricht/tpw/pflanzen/quirlblaettriges-tausendblatt.webp | Foto: Frieder Sauer/Frank Hecker\ndie Unterseeischen Wiesen | Armleuchteralgen wachsen am tiefsten. Das geht nur in klaren Seen mit wenig Nährstoffen. | bilder/sachunterricht/tpw/pflanzen/armleuchteralge.webp | Foto: Frank Hecker",
      "inhalt": "alles",
      "proSeite": "4",
      "artikel": false,

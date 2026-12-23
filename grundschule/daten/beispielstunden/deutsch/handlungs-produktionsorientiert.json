@@ -296,7 +296,7 @@
      3
     ],
     "lehrer": "Erklärt: „Ein innerer Monolog ist, was jemand in seinem Kopf spricht. Schreibe als Ben auf der Bank.“\nZeigt die Satzanfänge und die Prüftabelle: „Damit prüft ihr später.“\nHilft bei Stockungen mit der Frage: „Was denkt Ben, wenn Murat danebenschießt?“",
-    "kinder": "Schreiben mindestens fünf Sätze in der Ich-Form und nutzen bei Bedarf die Satzanfänge. Schnelle schreiben Jules Sicht.",
+    "kinder": "Schreiben mindestens fünf Sätze (mit Hilfe mindestens drei) in der Ich-Form und nutzen bei Bedarf die Satzanfänge. Schnelle schreiben Jules Sicht.",
     "medien": [
      {
       "typ": "blatt",
@@ -319,7 +319,7 @@
      "Schreibe, was Ben auf der Bank denkt und fühlt.",
      "Allein",
      "Satzanfänge, deine Gedanken vom zweiten Blatt",
-     "Fertig, wenn du fünf Sätze geschrieben hast.",
+     "Fertig, wenn du fünf Sätze, mit Hilfe drei, geschrieben hast.",
      "Prüfe deinen Text mit der Tabelle.",
      "Blatt „Ben auf der Bank“"
     ]
@@ -562,7 +562,7 @@
      "typ": "kasten"
     },
     {
-     "anw": "Du bist Ben und sitzt auf der Bank. Was denkst und fühlst du? Schreibe mindestens fünf Sätze in der Ich-Form.",
+     "anw": "Du bist Ben und sitzt auf der Bank. Was denkst und fühlst du? Schreibe mindestens fünf Sätze in der Ich-Form. Mit Hilfe reichen drei.",
      "loesung": "Zum Beispiel: Ich sitze hier und tue so, als wäre mir alles egal. Am liebsten würde ich mitspielen. Hoffentlich guckt niemand auf meinen Schuh. Als Murat danebengeschossen hat, bin ich fast losgerannt. Wenn Jule fragt, weiß ich nicht, was ich sagen soll.",
      "niveau": 1,
      "z": 8,

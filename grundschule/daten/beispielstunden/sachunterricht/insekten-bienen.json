@@ -53,7 +53,7 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit dem Ankreuzen und Ausmalen der Farben in der Tabelle",
+     "basis": "mit dem Ankreuzen der Farben in der Tabelle",
      "erw": "mit ganzen Sätzen und der Reihenfolge der Besuche"
     }
    },
@@ -145,7 +145,7 @@
      2
     ],
     "lehrer": "Verteilt Auftragskarten: „Du bist eine Biene. Du willst nur Nektar. Hole den Glasstein aus der gelben Blüte, dann aus der blauen.“ Vom Staub sagt die Lehrkraft nichts.\nBeobachtet, erinnert: „Erst in die Tabelle schauen und ankreuzen, dann der nächste Besuch.“\nFragt leise nach: „Was siehst du jetzt in der blauen Blüte?“",
-    "kinder": "Schreiben eine Vermutung auf.\nFühren nacheinander mit der Pfeifenputzer-Biene den Besuch in der gelben und dann in der blauen Blüte durch.\nSchauen mit der Lupe in Blüte und Biene und tragen die Farben in die Tabelle ein.\nWechseln die Rollen Biene, Beobachter, Schreiber und wiederholen den Flug.",
+    "kinder": "Schreiben eine Vermutung auf.\nFühren nacheinander mit der Pfeifenputzer-Biene den Besuch in der gelben und dann in der blauen Blüte durch.\nSchauen mit der Lupe in Blüte und Biene und tragen die Farben in die Tabelle ein.\nWechseln die Rollen Biene, Beobachter, Schreiber und wiederholen den Flug. Schnelle Gruppen nehmen eine dritte, rote Blüte dazu und vermuten vorher.",
     "medien": [
      {
       "typ": "blatt",
@@ -166,7 +166,7 @@
      "12 Minuten",
      "Vermutet, spielt die Biene und tragt nach jedem Besuch ein, was ihr seht.",
      "Zu dritt: Biene, Beobachterin oder Beobachter, Schreiber",
-     "Auftragskarte, Farbkästchen in der Tabelle",
+     "Auftragskarte, Ankreuzkästchen in der Tabelle",
      "Fertig, wenn alle drei Zeilen der Tabelle ausgefüllt sind.",
      "Vergleicht eure Tabelle mit einer anderen Gruppe.",
      "Forscherbogen „Die Biene im Versuch“"
@@ -267,8 +267,8 @@
     "kommentar": "Der Rückblick macht den Lernweg sichtbar. Die letzte Frage führt behutsam zum Insektenschutz, ohne Vorhersagen zu versprechen."
    }
   ],
-  "material": "Für jede Dreiergruppe: Tablett, 2 Becher mit Papierblüte, gelber und blauer Kreidestaub, 2 Glassteine (Nektar), Pfeifenputzer-Biene, Lupe, Auftragskarte, Bildkarten zu den drei Schritten, Forscherbogen „Die Biene im Versuch“\nFür jedes Kind: Blatt „So wandert der Pollen“\nFür die Lehrkraft: Apfel, zwei Vorführblüten, Tafel, Wortkarten Blüte, Pollen, Nektar, Narbe, bestäuben mit Bild\nVorher ausprobieren: Der Kreidestaub muss am Pfeifenputzer haften. Alternative mit echter Blüte: Pollen mit dem Wattestäbchen übertragen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern ist eine einzige Einsicht: Die Biene sucht Nahrung. Die Bestäubung geschieht dabei nebenbei.\n– Körperbau und Bienenvolk gehören in andere Stunden. Die Honigbiene steht hier für viele Bestäuber.\n– Angst vor Insekten kann bei harmlosen Tieren vorkommen [[schrenk18 93]]. Deshalb wird zuerst mit dem Modell gearbeitet.\n\nDifferenzierung\n– Basis: Bildkarten zu den Schritten, Farbkästchen statt Sätze, Wortkasten, feste Rolle.\n– Erweitert: dritte Blüte, Grenzen des Modells nennen, Sternaufgaben zur Wiese ohne Bienen.\n– Sprache: Die Wörter Blüte, Pollen, Nektar, Narbe und bestäuben hängen mit Bild an der Tafel.\n\nSicherheit\n– Kreidestaub nicht pusten und danach Hände waschen. Bei einem Unterrichtsgang zu echten Bienen Allergien gegen Bienen- und Wespengift vorher klären und Notfallmedikamente mitnehmen.\n\nWenn die Zeit knapp wird\n– Nur ein Flug je Gruppe, die Sternaufgabe wird Hausaufgabe.",
+  "material": "Für jede Dreiergruppe: Tablett, 2 Becher mit Papierblüte, gelber und blauer Kreidestaub, 2 Glassteine (Nektar), Pfeifenputzer-Biene, Lupe, Auftragskarte, Bildkarten zu den drei Schritten, Forscherbogen „Die Biene im Versuch“\nFür jedes Kind: Blatt „So wandert der Pollen“\nFür die Lehrkraft: Apfel, zwei Vorführblüten, Tafel, Wortkarten Blüte, Pollen, Nektar, Narbe, bestäuben mit Bild\nFür schnelle Gruppen: dritter Becher mit Papierblüte und rotem Kreidestaub\nErwartetes Ergebnis nach dem ersten Flug: gelbe Blüte bleibt gelb, in der blauen Blüte liegt Blau und Gelb, die Biene trägt Gelb und Blau.\nVorher ausprobieren: Der Kreidestaub muss am Pfeifenputzer haften. Alternative mit echter Blüte: Pollen mit dem Wattestäbchen übertragen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern ist eine einzige Einsicht: Die Biene sucht Nahrung. Die Bestäubung geschieht dabei nebenbei.\n– Körperbau und Bienenvolk gehören in andere Stunden. Die Honigbiene steht hier für viele Bestäuber.\n– Angst vor Insekten kann bei harmlosen Tieren vorkommen [[schrenk18 93]]. Deshalb wird zuerst mit dem Modell gearbeitet.\n\nDifferenzierung\n– Basis: Bildkarten zu den Schritten, Ankreuzkästchen statt Sätze, Wortkasten, feste Rolle.\n– Erweitert: dritte Blüte, Grenzen des Modells nennen, Sternaufgaben zur Wiese ohne Bienen.\n– Sprache: Die Wörter Blüte, Pollen, Nektar, Narbe und bestäuben hängen mit Bild an der Tafel.\n\nSicherheit\n– Kreidestaub nicht pusten und danach Hände waschen. Bei einem Unterrichtsgang zu echten Bienen Allergien gegen Bienen- und Wespengift vorher klären und Notfallmedikamente mitnehmen.\n\nWenn die Zeit knapp wird\n– Nur ein Flug je Gruppe, die Sternaufgabe wird Hausaufgabe.",
   "sachanalyse": "Bestäubung\n– Bestäubung heißt: Pollen gelangt auf die Narbe einer Blüte derselben Pflanzenart, durch Wind oder durch Tiere [[dibbe]]\n– Beim Blütenbesuch bleibt Pollen am Körper hängen, Reste davon bestäuben die nächste Blüte [[bfp 19]]\n– Bienen sammeln Nektar und Pollen, um sich und ihren Nachwuchs zu ernähren [[bfp 18]]\n– Den Nektar saugen Bestäuber mit dem Rüssel vom Blütenboden auf, bei Honigbienen gelangt er in den Honigmagen [[bfp 18]]\n– Aus dem Nektar machen Honigbienen Honig als Vorrat für den Winter [[bfp 19]]\nWer bestäubt und warum das zählt\n– Neben Honigbienen gibt es in Deutschland fast 600 Wildbienenarten, die meisten leben allein [[bfp 4]]\n– Auch Hummeln, Schwebfliegen, Schmetterlinge und manche Käfer bestäuben [[bfp 4]]\n– Rund 80 Prozent der Pflanzenarten, die uns Nahrung liefern, sind auf Bestäubung durch Insekten angewiesen [[bfp 10]]\n– Ohne Bestäuber gäbe es viel weniger Obst, Gemüse und Raps [[bfp 3]]\n– Etwa die Hälfte der heimischen Wildbienenarten ist bedroht, es fehlen Blühflächen und Pflanzenschutzmittel setzen ihnen zu [[bfp 10]]\nTier und Vorstellungen\n– Insekten haben sechs Beine, drei Körperabschnitte, Fühler und meist zwei bis vier Flügel [[lhins]]\n– Noch Kinder in Klasse 5 meinen, Bienen bestäubten Blüten mit Absicht [[kater20 80]]\n– Drittklässlerinnen und Drittklässler halten harmlose Tiere wie Schwebfliegen nicht selten für sehr gefährlich [[schrenk18 93]]",
   "lernvoraussetzungen": "Die Kinder haben Bienen und Blüten schon beobachtet und wissen, dass Honig von Bienen kommt. Den Zusammenhang zwischen Blütenbesuch und Früchten kennen die meisten noch nicht sicher. Das Arbeiten mit Rollen in kleinen Gruppen und das Ankreuzen in Tabellen sind geübt.",
   "lv": {
@@ -372,22 +372,22 @@
       [
        "Schau genau nach",
        "vorher",
-       "nachher (welche Farbe?)"
+       "nachher (kreuze an)"
       ],
       [
        "Blüte 1 (gelb)",
        "gelb",
-       ""
+       "☐ gelb   ☐ blau"
       ],
       [
        "Blüte 2 (blau)",
        "blau",
-       ""
+       "☐ gelb   ☐ blau"
       ],
       [
        "Pfeifenputzer-Biene",
        "keine",
-       ""
+       "☐ gelb   ☐ blau"
       ]
      ],
      "zl": 4,

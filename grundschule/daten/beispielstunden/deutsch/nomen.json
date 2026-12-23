@@ -114,7 +114,7 @@
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
      "bed": "mit der Begleiterprobe",
-     "mass": "an einem Beispielsatz",
+     "mass": "an einem Beispielwort",
      "inhalt": "",
      "op": "begründen",
      "nach": "ob ein Wort ein Nomen ist"
@@ -173,7 +173,7 @@
      1,
      3
     ],
-    "lehrer": "Gibt jedem Paar vier Klebezettel in den Begleiterfarben und erklärt: ein Ding, ein Zettel, Wort groß schreiben.\nGeht herum und fragt: „Welcher Begleiter passt? Kannst du es anfassen?“",
+    "lehrer": "Gibt jedem Paar Klebezettel in allen drei Begleiterfarben und erklärt: vier Dinge, für jedes Ding ein Zettel in der passenden Farbe, Wort groß schreiben.\nGeht herum und fragt: „Welcher Begleiter passt? Kannst du es anfassen?“",
     "kinder": "Suchen Dinge, sprechen „die Tür“ und schreiben das Wort mit Begleiter auf den Zettel, etwa „das Fenster“.\nKleben die Zettel an die Dinge und prüfen beim Nachbarpaar.",
     "medien": [
      {
@@ -190,7 +190,7 @@
     "kommentarAp": "Bewegung durch den Raum hält die Kinder wach und lässt sie zu zweit reden. Jedes Paar findet Erfolge.",
     "auftrag": [
      "12 Minuten",
-     "Sucht Dinge im Raum, sprecht sie mit Begleiter und klebt die passende Karte daran.",
+     "Sucht Dinge im Raum, sprecht sie mit Begleiter und klebt einen Zettel in der passenden Farbe daran.",
      "Zu zweit",
      "Wortkarten, Farbpunkte, Plakat mit Bildern",
      "Fertig, wenn ihr vier Dinge beklebt habt.",
@@ -213,8 +213,8 @@
      2,
      5
     ],
-    "lehrer": "Lässt die Zettel in die Reifen kleben und fragt: „Welcher Reifen ist am vollsten?“\nZeigt Karten mit laufen, schön, Freude und fragt: „Nomen oder nicht? Probiert den Begleiter.“\nHält fest: Nomen haben einen Begleiter und werden großgeschrieben.",
-    "kinder": "Sortieren die Zettel und zählen.\nSprechen die Probe: „das laufen“ klingt nicht, „die Freude“ passt.\nBegründen: „Freude kann ich nicht anfassen, aber ich kann die davorsetzen.“",
+    "lehrer": "Lässt die Zettel von den Dingen holen und in die Reifen legen. Fragt: „Welcher Reifen ist am vollsten?“\nZeigt Karten mit laufen, schön, Freude und fragt: „Nomen oder nicht? Probiert den Begleiter.“\nSagt ein Kind „das Laufen“, bestätigt: „Das gibt es, dann ist es als Nomen gebraucht. In ‚ich will laufen‘ ist laufen kein Nomen.“\nHält fest: Nomen haben einen Begleiter und werden großgeschrieben.",
+    "kinder": "Sortieren die Zettel und zählen.\nSprechen die Probe: „der schön, die schön, das schön“ klingt nicht, „die Freude“ passt.\nBegründen: „Freude kann ich nicht anfassen, aber ich kann die davorsetzen.“",
     "medien": [
      {
       "typ": "frei",
@@ -291,7 +291,7 @@
     "kommentarAp": "Kurz und ruhig zum Abschluss: Jedes Kind darf zeigen, wie sicher es sich fühlt, ohne vor allen sprechen zu müssen."
    }
   ],
-  "material": "Ball, Buch, Schere, drei Reifen, Karten der (blau), die (rot), das (grün)\nJe Paar vier Klebezettel in drei Farben und ein Stift\nWortkarten laufen, schön, Freude, Baum, springen\nFür jedes Kind: Blatt „Nomen-Detektive“, für schnelle Kinder Blatt „Nomen-Profis“\nTimer, Tafel mit Merksatz",
+  "material": "Ball, Buch, Schere, drei Reifen, Karten der (blau), die (rot), das (grün)\nJe Paar Klebezettel in Blau, Rot und Grün und ein Stift\nFarbpunkte an einigen Gegenständen, Plakat mit Bildern und Begleiterfarben, Bildkarten mit Farbpunkt des Begleiters\nWortkarten laufen, schön, Freude, Baum, springen\nFür jedes Kind: Blatt „Nomen-Detektive“, für schnelle Kinder Blatt „Nomen-Profis“\nTimer, Tafel mit Merksatz",
   "notizen": "Didaktischer Schwerpunkt\n– Die Kinder nehmen mit: Vor ein Nomen kann ich der, die oder das setzen, und ich schreibe es groß.\n– Die Fälle und die Wortbausteine am Wortende bleiben für spätere Stunden.\n\nDifferenzierung\n– Basis: Farbpunkte, Partnerkind spricht vor, Wortspeicher zum Abschreiben, Mehrzahl zuerst mündlich, Bildkarten.\n– Erweitert: unbestimmter Artikel, zusammengesetzte Nomen, Nomen für Gefühle, Mehrzahlen nach Endung und Umlaut ordnen.\n– Sprache: Kinder mit anderer Erstsprache sprechen Begleiter und Nomen immer zusammen; die Artikel fehlen in manchen Sprachen.\n\nWenn die Zeit knapp wird\n– In der Übung reicht das erste Blatt, die Sternaufgaben folgen am nächsten Tag.",
   "sachanalyse": "Was Nomen sind\n– Nomen werden großgeschrieben, aber nicht jedes großgeschriebene Wort ist ein Nomen [[gsg 9]]\n– Konkreta benennen Sichtbares, Hörbares oder Anfassbares, zum Beispiel Lebewesen, Pflanzen und Gegenstände [[gsg 9]]\n– Abstrakta wie die Freude und die Wut sind schwerer zu erkennen, weil man sie nicht anfassen kann [[gsg 9]]\nBegleiter und Geschlecht\n– Jedes Nomen ist männlich, weiblich oder sächlich, man erkennt es am Artikel [[gsg 10]]\n– Für die meisten Nomen gibt es keine Regel für das Geschlecht [[gsg 11]]\n– Der bestimmte Artikel meint eine bestimmte Sache, der unbestimmte eine noch nicht genauer bekannte [[gsg 21]]\n– Beim zusammengesetzten Nomen bestimmt das Grundwort am Ende das Geschlecht [[gsg 13]]\nEinzahl und Mehrzahl\n– Der Numerus zeigt, ob etwas einmal oder mehrmals vorkommt [[gsg 14]]\n– Die Mehrzahl wird mit Endungen, Umlauten oder beidem gebildet [[gsg 16]]\n– Manche Nomen ändern sich in der Mehrzahl nicht und sind nur am Artikel zu erkennen [[gsg 17]]\n– Einige Nomen haben keine Mehrzahl, etwa Sammelnamen, Abstrakta und Stoffnamen [[gsg 15]]",
   "lernvoraussetzungen": "Die Kinder können Wörter lautgetreu schreiben, Dinge aus ihrer Umgebung benennen und zu zweit arbeiten. Begleiter verwenden sie im Sprechen, bewusst als Nomen-Merkmal ist er für viele neu, Kinder mit anderer Erstsprache unsicher.",
@@ -369,7 +369,7 @@
    "Die Schülerinnen und Schüler können mit den Klebezetteln in drei Reifen nach dem Artikel der, die oder das die gesammelten Nomen ordnen.",
    "Die Schülerinnen und Schüler können beim Beschriften auf dem Blatt mit großem Anfangsbuchstaben die Nomen schreiben.",
    "Die Schülerinnen und Schüler können zu sechs Bildwörtern richtig die Einzahl und die Mehrzahl bilden.",
-   "Die Schülerinnen und Schüler können mit der Begleiterprobe an einem Beispielsatz begründen, ob ein Wort ein Nomen ist."
+   "Die Schülerinnen und Schüler können mit der Begleiterprobe an einem Beispielwort begründen, ob ein Wort ein Nomen ist."
   ]
  },
  "blaetter": [

@@ -559,7 +559,7 @@
      "typ": "kasten"
     },
     {
-     "titel": "Zutatenlisten",
+     "titel": "Zutatenlisten (Übungsbeispiele)",
      "text": "**Brot A** (sehr dunkel): Weizenmehl, Wasser, Sonnenblumenkerne, Gerstenmalzextrakt, Hefe, Salz. Vollkorn: 0 % vom Getreide\n**Brot B** (braun, ganz fein): Roggenvollkornmehl, Weizenvollkornmehl, Wasser, Hefe, Salz. Vollkorn: 100 % vom Getreide\n**Brot C** (hell, mit Körnern): Weizenmehl, Weizenvollkornmehl, Wasser, Haferflocken, Leinsamen, Hefe, Salz. Vollkorn: 30 % vom Getreide",
      "stil": "rahmen",
      "align": "links",
@@ -600,7 +600,7 @@
     },
     {
      "anw": "Welches Brot ist ein Vollkornbrot? Woran erkennst du das?",
-     "loesung": "Brot B. 100 % vom Getreide sind Vollkorn, das sind mehr als 90 %.",
+     "loesung": "A 0 %, nein. B 100 %, ja. C 30 %, nein. Also Brot B.",
      "niveau": 1,
      "z": 1,
      "lin": "",

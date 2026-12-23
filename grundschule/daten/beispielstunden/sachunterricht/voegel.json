@@ -196,8 +196,8 @@
      2,
      3
     ],
-    "lehrer": "Erklärt die Regeln: Jede Runde dauert 20 Sekunden, das Futter wandert nur mit dem Werkzeug in den Becher, jedes Kind nimmt ein anderes Werkzeug.\nStartet die Runden mit dem Timer und hilft beim Zählen.\nFragt: „Welches Werkzeug hat bei den Körnern gut geklappt, welches gar nicht?“",
-    "kinder": "Probieren jedes Werkzeug an Reiskörnern, Gummiwürmern und Futter im Wasser.\nZählen die Stücke im Becher und tragen die Zahlen in die Tabelle ein.",
+    "lehrer": "Erklärt die Regeln: Jede Runde dauert 20 Sekunden, das Futter wandert nur mit dem Werkzeug in den Becher, jedes Kind hat ein Werkzeug und einen Becher. Je Futterart gibt es eine Runde, alle vier holen gleichzeitig.\nStartet die Runden mit dem Timer und hilft beim Zählen.\nFragt: „Welches Werkzeug hat bei den Körnern gut geklappt, welches gar nicht?“",
+    "kinder": "Holen mit ihrem Werkzeug Reiskörner, Gummiwürmer und Futter aus dem Wasser.\nZählen die Stücke im Becher, sagen ihre Zahl an und tragen alle vier Zahlen in die Tabelle ein.",
     "medien": [
      {
       "typ": "blatt",
@@ -220,7 +220,7 @@
     "kommentar": "Feste Zeit und gleiche Regeln machen die Ergebnisse vergleichbar. Kein Werkzeug kann alles gut, und genau das führt zur Einsicht.",
     "auftrag": [
      "20 Minuten",
-     "Holt mit jedem Werkzeug 20 Sekunden lang Futter in den Becher und zählt.",
+     "Holt mit eurem Werkzeug 20 Sekunden lang Futter in den Becher und zählt.",
      "In der Tischgruppe, jedes Kind hat ein Werkzeug",
      "Regeln an der Tafel, Bildkarte zur Reihenfolge",
      "Fertig, wenn die Tabelle voll ist.",
@@ -334,7 +334,7 @@
       "name": "Werkzeuge aus dem Einstieg"
      }
     ],
-    "kommentar": "Die Frage nach den Grenzen schützt vor der Vorstellung, der Schnabel sei nur eine Pinzette. Er baut Nester, pflegt das Gefieder und verteidigt."
+    "kommentar": "Die Frage nach den Grenzen schützt vor der Vorstellung, der Schnabel sei nur eine Pinzette. Ein echter Schnabel baut auch Nester, pflegt das Gefieder und dient der Verteidigung."
    }
   ],
   "material": "Für jede Tischgruppe: Pinzette, Zange, Löffel, kleines Sieb, vier Becher, eine Bildkarte zur Reihenfolge der Schritte, eine Schale mit Reiskörnern, eine Schale mit Gummiwürmern unter Papierschnipseln, eine flache Schüssel mit Wasser und schwimmenden Korkstückchen, Lappen\nFür jedes Kind: Forscherbogen „Welcher Schnabel passt?“, Blatt „Schnabel und Futter“\nFür die Lehrkraft: Bild eines Rotkehlchens, Timer, Beamer für die Schnabelbilder der App\nVorher ausprobieren: Wie gut lassen sich die Körner in 20 Sekunden greifen?",
@@ -430,7 +430,7 @@
      "typ": "aufgabe"
     },
     {
-     "text": "Jede Runde dauert 20 Sekunden. Zähle die Stücke in deinem Becher.",
+     "text": "Jede Runde dauert 20 Sekunden. Zählt die Stücke in jedem Becher und tragt alle Zahlen ein.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,

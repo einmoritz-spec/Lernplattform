@@ -125,7 +125,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Stellt Lina vor, ein erfundenes Kind, und liest ihren Nachmittag laut vor.\nZeigt am ersten Eintrag: „Beim Mittagessen läuft das Tablet. Das sind 30 Minuten.“\nLiest die drei Regeln vor und fragt am Ende: „Wo hält Lina eine Regel nicht ein?“",
+    "lehrer": "Stellt Lina vor, ein erfundenes Kind, und liest ihren Nachmittag laut vor.\nZeigt am ersten Eintrag: „Beim Mittagessen läuft das Tablet. Von 14.00 bis 14.30 Uhr sind das 30 Minuten.“\nErklärt: „Jede Zeile geht bis zur nächsten Uhrzeit, außer es steht eine andere Endzeit da.“\nLiest die drei Regeln vor und fragt am Ende: „Wo hält Lina eine Regel nicht ein?“",
     "kinder": "Markieren alle Zeiten mit Bildschirm und schreiben die Minuten auf, dann rechnen sie zusammen: 150 Minuten.\nVergleichen mit dem Nachbarkind.\nFinden Stellen, an denen eine Regel nicht passt: beim Essen, lange am Tag, kurz vor dem Schlafen.",
     "medien": [
      {
@@ -332,7 +332,7 @@
       ],
       [
        "17.00",
-       "Spiel am Handy",
+       "Spiel am Handy bis 17.30 Uhr",
        ""
       ],
       [

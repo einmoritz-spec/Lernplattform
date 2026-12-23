@@ -64,7 +64,7 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit 100-Gramm-Stücken und der Stationsschild mit den nummerierten Schritten",
+     "basis": "mit 100-Gramm-Stücken und dem Stationsschild mit den nummerierten Schritten",
      "erw": "mit verschiedenen Gewichtsstücken und der Summe in Gramm"
     },
     "quelle": {
@@ -731,8 +731,8 @@
      "niveau": 2
     },
     {
-     "anw": "Ein Schwein wiegt 350 kg, eine Kuh 600 kg. Passen beide auf eine Waage, die 1 t trägt? Rechne und erkläre.",
-     "loesung": "350 kg + 600 kg = 950 kg. 1 t sind 1000 kg. 950 kg sind weniger, die beiden passen auf die Waage.",
+     "anw": "Ein leerer Rucksack wiegt 650 g. Hinein kommt ein Buch mit 400 g. Ist der Rucksack jetzt schwerer als 1 kg? Rechne und erkläre.",
+     "loesung": "650 g + 400 g = 1050 g. 1 kg sind 1000 g. 1050 g sind mehr, der Rucksack ist schwerer als 1 kg.",
      "niveau": 3,
      "z": 3,
      "lin": "",

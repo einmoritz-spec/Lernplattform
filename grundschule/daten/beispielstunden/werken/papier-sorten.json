@@ -35,7 +35,7 @@
     "daw": "erkunden",
     "diff": {
      "an": true,
-     "basis": "mit den Proben A, B und C und den Wörtern raschelt, dumpf, klopft, biegt, federt und knickt",
+     "basis": "mit den Proben A, B und C und den Wörtern raschelt, dumpf, klopft, biegt, federt und steif",
      "erw": "mit allen sechs Proben und der Wellpappe längs und quer"
     },
     "quelle": {
@@ -146,8 +146,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Lässt die Kinder die Augen schließen und bewegt nacheinander Zeitungspapier, Tonkarton und Graupappe neben dem Ohr: „Was hörst du? Raschelt es hell, klingt es dumpf oder klopft es?“\nMacht die Biegeprobe vor: vorsichtig biegen, loslassen, beobachten.\nHängt die Wortkarten raschelt, dumpf, klopft, biegt, federt und knickt mit Zeichen an die Tafel.",
-    "kinder": "Hören mit geschlossenen Augen und benennen den Klang.\nSprechen die Wörter nach und zeigen mit den Händen: biegen, zurückfedern, knicken.",
+    "lehrer": "Lässt die Kinder die Augen schließen und bewegt nacheinander Zeitungspapier, Tonkarton und Graupappe neben dem Ohr: „Was hörst du? Raschelt es hell, klingt es dumpf oder klopft es?“\nMacht die Biegeprobe vor: vorsichtig biegen, loslassen, beobachten.\nHängt die Wortkarten raschelt, dumpf, klopft, biegt, federt und steif mit Zeichen an die Tafel.",
+    "kinder": "Hören mit geschlossenen Augen und benennen den Klang.\nSprechen die Wörter nach und zeigen mit den Händen: biegen, zurückfedern, steif bleiben.",
     "medien": [
      {
       "typ": "frei",
@@ -334,9 +334,9 @@
     "kommentar": "Die Rückkehr zum Problem vom Anfang zeigt, dass die Kinder es jetzt lösen können. Die Daumenprobe zeigt, wer noch üben muss."
    }
   ],
-  "material": "Je Tischgruppe eine Schachtel mit den Proben A Zeitungspapier, B Tonkarton, C Graupappe, D Kopierpapier, E Postkarte, F dicke Buchbinderpappe (alle etwa postkartengroß, mit Buchstaben, ohne Namen), G ein Stück Wellpappe\nJe Kind: je ein Streifen Papier, Karton und Pappe (10 cm × 20 cm), Falzbein, Bleistift, Lineal, Stifte, Forschertabelle und Blatt „Was nehme ich wofür?“\nFür die Lehrkraft: Namensschild aus Seidenpapier, Pappstück, drei Ablagen mit Schildern, Wortkarten raschelt, dumpf, klopft, biegt, federt, knickt\nVorher ausprobieren: Klingen und biegen sich die Proben deutlich verschieden?",
+  "material": "Je Tischgruppe eine Schachtel mit den Proben A Zeitungspapier, B Tonkarton, C Graupappe, D Kopierpapier, E Postkarte, F dicke Buchbinderpappe (alle etwa postkartengroß, mit Buchstaben, ohne Namen), G ein Stück Wellpappe\nJe Kind: je ein Streifen Papier, Karton und Pappe (10 cm × 20 cm), Falzbein, Bleistift, Lineal, Stifte, Forschertabelle und Blatt „Was nehme ich wofür?“\nFür die Lehrkraft: Namensschild aus Seidenpapier, Pappstück, drei Ablagen mit Schildern, Wortkarten raschelt, dumpf, klopft, biegt, federt, steif\nVorher ausprobieren: Klingen und biegen sich die Proben deutlich verschieden?",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: Papier, Karton und Pappe sind verschieden schwer und dick, und darum passt nicht jedes zu jedem Zweck.\n– Die Herstellung aus Holz und die Laufrichtung sind nicht Inhalt dieser Stunde.\n\nDifferenzierung\n– Basis: nur die Proben A, B und C, Wortkarten mit Zeichen, Ankreuzen oder Zeigen statt Schreiben, vorgezeichnete Faltlinie.\n– Erweitert: Wellpappe längs und quer biegen, begründen, warum die Postkarte Karton ist, Faltlinie selbst messen.\n– Sprache: die sechs Prüfwörter bleiben mit Bewegung sichtbar.\n– Motorik: Wer schwer falzt, bekommt eine rutschfeste Unterlage und Hilfe beim Halten.\n\nSicherheit\n– Das Falzbein liegt flach auf dem Tisch und wird nicht auf andere gerichtet.\n– Proben nicht an die Ohren stecken, sondern nur daneben bewegen.\n\nWenn die Zeit knapp wird\n– Nur die Proben A bis C und E prüfen lassen, die Verzierung weglassen.",
-  "sachanalyse": "Papier, Karton und Pappe\n– Unterschieden wird nach dem Gewicht je Fläche, dem Flächengewicht in Gramm pro Quadratmeter [[guvpap]]\n– Bis etwa 150 g/m² heißt ein Erzeugnis Papier, zwischen 150 und 600 g/m² Karton, darüber Pappe [[guvpap]]\n– Papier, Karton und Pappe werden oft gleichgesetzt, obwohl sie sich im Gewicht je Fläche unterscheiden [[guvpap]]\n\nRohstoff\n– Rohstoff ist vorrangig Holz, seltener Stroh, bei besonderen Festigkeitsanforderungen auch Lumpen, außerdem wird Altpapier verwendet [[guvpap]]\n– Bei jedem Recycling werden die Fasern kürzer, deshalb braucht der Kreislauf immer auch frische Fasern [[lwfpap]]\n\nLaufrichtung\n– Auf den Sieben der Papiermaschine richten sich die Fasern in Laufrichtung aus, deshalb verhält sich Maschinenpapier längs anders als quer [[guvpap]]\n– Wird Papier auf einer Seite befeuchtet, dehnt es sich stark quer zur Laufrichtung [[guvpap]]\n\nErkunden im Unterricht\n– Papierarten werden geschnitten, gerissen und geknüllt, und die Eigenschaften werden beschrieben [[oot 30–31]]\n– Für die 2. Schulstufe: Papiersorten benennen, Papier falten, knüllen, reißen und dabei beobachten [[oot 18, 40]]",
+  "sachanalyse": "Papier, Karton und Pappe\n– Unterschieden wird nach dem Gewicht je Fläche, dem Flächengewicht in Gramm pro Quadratmeter [[guvpap]]\n– Bis etwa 150 g/m² heißt ein Erzeugnis Papier, zwischen 150 und 600 g/m² Karton, darüber Pappe [[guvpap]]\n– Papier, Karton und Pappe werden gleichgesetzt, obwohl sie sich im Gewicht je Fläche unterscheiden [[guvpap]]\n\nRohstoff\n– Rohstoff ist vorrangig Holz, seltener Stroh, bei besonderen Festigkeitsanforderungen auch Lumpen, außerdem wird Altpapier verwendet [[guvpap]]\n– Bei jedem Recycling werden die Fasern kürzer, deshalb braucht der Kreislauf immer auch frische Fasern [[lwfpap]]\n\nLaufrichtung\n– Auf den Sieben der Papiermaschine richten sich die Fasern in Laufrichtung aus, deshalb verhält sich Maschinenpapier längs anders als quer [[guvpap]]\n– Wird Papier auf einer Seite befeuchtet, dehnt es sich stark quer zur Laufrichtung [[guvpap]]\n\nErkunden im Unterricht\n– Papierarten werden geschnitten, gerissen und geknüllt, und die Eigenschaften werden beschrieben [[oot 30–31]]\n– Für die 2. Schulstufe: Papiersorten benennen, Papier falten, knüllen, reißen und dabei beobachten [[oot 18, 40]]",
   "lernvoraussetzungen": "Die Kinder kennen Papier aus dem Alltag und haben schon geschnitten und gefaltet. Die Begriffe Karton und Pappe verwenden manche nur ungefähr. Das Prüfen mit Ohr und Händen und das Festhalten in einer Tabelle werden angeleitet.",
   "lv": {
    "vw": [
@@ -422,7 +422,7 @@
    "bs": [
     {
      "titel": "So prüfst du",
-     "text": "**Ohr:** Bewege die Probe neben dem Ohr. Raschelt sie, klingt sie dumpf oder klopft sie?\n**Hände:** Biege vorsichtig. Biegt sie sich leicht, federt sie oder knickt sie?",
+     "text": "**Ohr:** Bewege die Probe neben dem Ohr. Raschelt sie, klingt sie dumpf oder klopft sie?\n**Hände:** Biege vorsichtig. Biegt sie sich leicht, federt sie oder bleibt sie steif?",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
@@ -450,7 +450,7 @@
       [
        "C",
        "[klopft]",
-       "[knickt]",
+       "[steif]",
        "[Pappe]"
       ],
       [
@@ -468,7 +468,7 @@
       [
        "F",
        "[klopft]",
-       "[knickt]",
+       "[steif]",
        "[Pappe]"
       ]
      ],

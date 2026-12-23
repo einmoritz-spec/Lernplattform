@@ -144,7 +144,7 @@
      3
     ],
     "lehrer": "Erzählt kurz zu jedem Tier: Der Igel frisst im Herbst viel und schläft dann unter dem Laub. Das Eichhörnchen ruht im Kobel, wacht manchmal auf und frisst seine Vorräte. Der Fuchs bleibt wach und hat ein dichtes Winterfell.\nLegt drei Matten mit den Wörtern „schläft“, „ruht“, „ist wach“ aus und für schnelle Paare eine vierte mit „erstarrt“.\nSagt zu den weiteren Karten je einen Satz: Der Dachs ruht. Reh, Wildschwein und Amsel sind wach. Die Kröte erstarrt.\nVerteilt die Karten und fragt: „Zu welcher Matte gehört euer Tier? Warum?“",
-    "kinder": "Hören zu und ordnen dann in Partnerarbeit ihre Bildkarten den drei Matten zu.\nBegründen, zum Beispiel „Der Fuchs ist wach, weil er auch im Winter jagt“.",
+    "kinder": "Hören zu und legen dann in Partnerarbeit ihre Bildkarten vor sich in Reihen, so wie die Matten heißen. Zur Kontrolle legt jedes Paar eine Karte auf die passende Matte.\nBegründen, zum Beispiel „Der Fuchs ist wach, weil er auch im Winter jagt“.",
     "medien": [
      {
       "typ": "blatt",
@@ -162,10 +162,10 @@
     "kommentar": "Die Geschichte gibt jedem Tier ein Bild. Die Karten machen das Ordnen zum Handeln und zeigen sofort, wo ein Kind noch unsicher ist.",
     "auftrag": [
      "8 Minuten",
-     "Legt eure Tierkarten auf die passende Matte.",
+     "Legt eure Tierkarten in Reihen, so wie die Matten heißen.",
      "Zu zweit",
      "Bildkarten, die Erzählung, Bewegungen",
-     "Fertig, wenn alle Karten auf einer Matte liegen.",
+     "Fertig, wenn Igel, Eichhörnchen und Fuchs richtig liegen. Schnelle legen alle acht Karten.",
      "Die Klasse schaut gemeinsam auf die Matten.",
      "Bildkarten „Tiere im Winter“"
     ]
@@ -184,7 +184,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Erklärt die Bewegungen: schläft heißt hinhocken und zusammenrollen, ruht heißt mit beiden Händen graben, wach heißt auf der Stelle laufen.\nGibt den Takt mit einer Rassel und ruft bei Stille ein Tier.\nRuft zuletzt die Erdkröte: Sie erstarrt und bleibt stehen.",
+    "lehrer": "Erklärt die Bewegungen: schläft heißt hinhocken und zusammenrollen, ruht heißt hinsetzen, Augen zu und ab und zu aufwachen und knabbern, wach heißt auf der Stelle laufen.\nGibt den Takt mit einer Rassel und ruft bei Stille ein Tier.\nRuft zuletzt die Erdkröte: Sie erstarrt und bleibt stehen.",
     "kinder": "Laufen zum Rascheln, stoppen bei Stille und zeigen die Bewegung zum genannten Tier.\nRufen sich nach einigen Runden selbst Tiere zu.",
     "medien": [
      {

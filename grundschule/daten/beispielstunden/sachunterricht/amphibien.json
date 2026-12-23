@@ -22,7 +22,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "anhand des Fotos vom Froschlaich",
+     "bed": "anhand einer Zeichnung vom Froschlaich",
      "mass": "mit eigenen Worten",
      "inhalt": "eine Vermutung zur Entwicklung der Eier",
      "op": "formulieren"
@@ -117,13 +117,13 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt das Foto vom Grasfroschlaich und wartet.\nFragt: „Was ist das? Was wird daraus?“\nSammelt Vermutungen an der Tafel und schreibt die Forscherfrage dazu: Wie wird aus einem Ei ein Frosch?",
-    "kinder": "Beschreiben das Foto, zum Beispiel „Viele kleine Kugeln im Wasser“.\nVermuten: „Da kommen Frösche raus“ oder „Erst Kaulquappen“.\nLesen die Forscherfrage gemeinsam.",
+    "lehrer": "Zeigt das Foto vom Laichplatz der Grasfrösche, zeichnet daneben groß einen Laichballen an die Tafel (viele Kugeln mit dunklem Punkt) und wartet.\nFragt: „Was ist das? Was wird daraus?“\nSammelt Vermutungen an der Tafel und schreibt die Forscherfrage dazu: Wie wird aus einem Ei ein Frosch?",
+    "kinder": "Beschreiben Foto und Zeichnung, zum Beispiel „Viele Frösche im Wasser“ und „Viele Kugeln mit Punkten“.\nVermuten: „Da kommen Frösche raus“ oder „Erst Kaulquappen“.\nLesen die Forscherfrage gemeinsam.",
     "medien": [
      {
       "typ": "thema",
       "ref": "sachunterricht/teich-see?abschnitt=bilder",
-      "name": "Foto vom Grasfroschlaich (Bilder zum Thema Teich und See)"
+      "name": "Foto „Grasfrösche am Laichplatz“ (Bilder zum Thema Teich und See)"
      },
      {
       "typ": "frei",
@@ -191,7 +191,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Erklärt das Froschhüpfen: Jede Ansage bekommt eine Bewegung. Laich heißt eingerollt hocken, Kaulquappe heißt mit den Händen als Schwanz wedeln, Hinterbeine, Vorderbeine, Jungfrosch hüpft an Land.\nRuft die Stationen zuerst in der richtigen Reihenfolge, dann mit Fehlern, die die Kinder bemerken sollen.",
+    "lehrer": "Erklärt das Froschhüpfen: Jede Ansage bekommt eine Bewegung. Laich heißt eingerollt hocken, Kaulquappe heißt mit den Händen als Schwanz wedeln, bei Hinterbeinen mit den Beinen strampeln, bei Vorderbeinen die Arme nach vorn strecken, Jungfrosch macht einen kleinen Hüpfer an Land, Frosch hockt breit da und quakt.\nRuft die Stationen zuerst in der richtigen Reihenfolge, dann mit Fehlern, die die Kinder bemerken sollen.",
     "kinder": "Stellen die Stationen nacheinander dar.\nRufen „Stopp“, wenn die Reihenfolge nicht stimmt, und nennen die richtige Station.",
     "medien": [
      {
@@ -231,14 +231,14 @@
     "kommentar": "Der Vergleich mit den Vermutungen macht das Neue bewusst. Der Schutz wird aus der Lebensweise begründet."
    }
   ],
-  "material": "Für die Klasse: Foto vom Grasfroschlaich aus dem Thema Teich und See, Tafel, freie Fläche, Wortkarten oder Bildkarten der sechs Stationen, Timer\nFür jedes Kind: Blatt A (Stationen in einer Liste nummerieren) oder Blatt B (Kreislauf beschriften)\nKein Laich und keine Kaulquappen aus der Natur entnehmen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Verwandlung: Aus einem Wassertier mit Kiemen und Schwanz wird ein Tier mit Lunge und Beinen, das an Land leben kann.\n– Kröten, Molche und Salamander bleiben für Folgestunden.\n\nDifferenzierung\n– Basis (Blatt A): Stationen in einer Liste nummerieren, Wörter zum Einsetzen in der Tabelle, Partnerkind als Vorbild im Spiel.\n– Erweitert (Blatt B): Kreislauf selbst beschriften, Begründung zu Wasser und Land, eigene Ansagen im Spiel.\n– Sprache: Laich, Kaulquappe, Kiemen und Lunge werden mit Foto und Bewegung eingeführt.\n\nWenn die Zeit knapp wird\n– Das Spiel wird auf eine Runde gekürzt, die Frage nach Wasser und Land wandert in die Reflexion.",
+  "material": "Für die Klasse: Foto „Grasfrösche am Laichplatz“ aus dem Thema Teich und See, Tafel mit Zeichnung eines Laichballens, freie Fläche, Wortkarten oder Bildkarten der sechs Stationen, Timer\nFür jedes Kind: Blatt A (Stationen in einer Liste nummerieren) oder Blatt B (Kreislauf beschriften)\nKein Laich und keine Kaulquappen aus der Natur entnehmen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Verwandlung: Aus einem Wassertier mit Kiemen und Schwanz wird ein Tier mit Lunge und Beinen, das an Land leben kann.\n– Kröten, Molche und Salamander bleiben für Folgestunden.\n\nDifferenzierung\n– Basis (Blatt A): Stationen in einer Liste nummerieren, Wörter zum Einsetzen in der Tabelle, Partnerkind als Vorbild im Spiel.\n– Erweitert (Blatt B): Kreislauf selbst beschriften, Begründung zu Wasser und Land, eigene Ansagen im Spiel.\n– Sprache: Laich, Kaulquappe, Kiemen und Lunge werden mit Tafelzeichnung und Bewegung eingeführt.\n\nWenn die Zeit knapp wird\n– Das Spiel wird auf eine Runde gekürzt, die Frage nach Wasser und Land wandert in die Reflexion.",
   "sachanalyse": "Vom Laich zum Frosch\n– Aus den Eiern im Wasser schlüpft die Kaulquappe mit Kiemen und Schwanz, sie lebt im Wasser [[anlkaul]]\n– Zuerst wachsen die Hinterbeine, dann die Vorderbeine [[anlkaul]]\n– Der Jungfrosch atmet mit der Lunge und geht an Land [[anlkaul]]\n– Beim Grasfrosch schlüpfen die Kaulquappen nach 3 bis 4 Wochen aus bis zu 4000 Eiern, nach weiteren 2 bis 3 Monaten werden kleine Frösche daraus [[tpw 126–127]]\n– Die meisten Amphibien verbringen die erste Lebensphase im Wasser [[gwf 89]]\nLaich bei verschiedenen Amphibien\n– Grasfrösche legen Laichballen mit 1000 bis 4000 Eiern [[tpw 126–129]]\n– Erdkröten legen mehrere 1000 Eier in meterlangen Schnüren an Wasserpflanzen [[tpw 124–127]]\n– Molche wickeln jedes Ei einzeln in Unterwasserpflanzen ein [[tpw 122–123]]\nSchutz\n– Alle heimischen Amphibien stehen unter Naturschutz [[tpw 48]] [[tpw 120–129]]\n– Viele Arten leben nur zur Laichzeit am Wasser und den Rest des Jahres an Land [[tpw 48]] [[tpw 120–129]]\n– Laich wird nie aus der Natur entnommen [[gwf 89]]",
   "lernvoraussetzungen": "Frösche und manchmal auch Kaulquappen sind den meisten Kindern bekannt. Dass Kaulquappen Kiemen haben und sich zu Fröschen umwandeln, ist vielen nicht klar. Einen kurzen Sachtext zu lesen und Stationen zu ordnen ist in dieser Klasse bekannt, braucht aber bei einigen Unterstützung.",
   "lv": {
    "vw": [
     {
-     "t": "eine Vermutung zu einem Foto äußern",
+     "t": "eine Vermutung zu einem Bild äußern",
      "kb": "methode",
      "tz": [
       1
@@ -297,7 +297,7 @@
    "erT": ""
   },
   "ziele": [
-   "Der Schüler kann anhand des Fotos vom Froschlaich mit eigenen Worten eine Vermutung zur Entwicklung der Eier formulieren.",
+   "Der Schüler kann anhand einer Zeichnung vom Froschlaich mit eigenen Worten eine Vermutung zur Entwicklung der Eier formulieren.",
    "Der Schüler kann mit Hilfe des Infotextes in der richtigen Reihenfolge die Stationen vom Laich zum Frosch ordnen.",
    "Der Schüler kann mit Hilfe einer Vergleichstabelle sachlich richtig die Lebensweise von Kaulquappe und Frosch vergleichen.",
    "Der Schüler kann im Bewegungsspiel passend zur Ansage die Verwandlung der Kaulquappe darstellen."

@@ -184,7 +184,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Macht die Schritte einmal langsam vor und hängt die Bildkarten dazu auf.\nTeilt jedem Kind eine vorbereitete Tüte mit Löchern aus und bittet: „Zeig mir zuerst deine Löcher.“\nHilft beim Einfüllen und fragt: „Wie tief kommt der Samen? So tief wie dein halber Fingernagel, etwa 1 Zentimeter.“",
+    "lehrer": "Macht die Schritte einmal langsam vor und hängt die Bildkarten dazu auf.\nTeilt jedem Kind eine vorbereitete Tüte mit Löchern aus und bittet: „Zeig mir zuerst deine Löcher.“\nHilft beim Einfüllen und fragt: „Wie tief kommt der Samen? Etwa so tief, wie dein Fingernagel lang ist, rund 1 Zentimeter.“",
     "kinder": "Prüfen die Löcher im Boden.\nFüllen eine Handvoll Holzhäcksel ein, dann Erde bis kurz unter den Rand, und drücken sie leicht an.\nStecken drei Radieschensamen etwa 1 cm tief und decken sie zu.\nGießen über der Schale, bis unten Wasser herausläuft.\nSchreiben oder malen ihren Namen auf das Schild.",
     "medien": [
      {
@@ -447,8 +447,8 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Es hat geregnet. Musst du trotzdem gießen? Sag, warum.",
-     "loesung": "Ja, vielleicht. In die kleine Tüte fällt wenig Regen.",
+     "anw": "Deine Tüte steht draußen. Es hat geregnet. Musst du trotzdem nachfühlen? Sag, warum.",
+     "loesung": "Ja. In die kleine Tüte fällt wenig Regen.",
      "niveau": 3,
      "z": 1,
      "lin": "",

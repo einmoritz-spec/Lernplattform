@@ -120,12 +120,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt ohne Worte eine magnetisierte Nadel oder einen Eisenstab drehbar auf eine Nadelspitze in einer Knetkugel. Wartet, bis er zur Ruhe kommt, stößt ihn an und wartet wieder.\nFragt: „Was fällt euch auf? Ist das Zufall?“\nHält Vermutungen an der Tafel fest und zeigt dann einen Kompass: „In dieser Dose steckt genau so eine Nadel. Heute lernen wir, sie zu lesen.“",
+    "lehrer": "Legt ohne Worte eine magnetisierte Nadel oder einen magnetisierten Eisenstab drehbar auf eine Nadelspitze in einer Knetkugel. Wartet, bis er zur Ruhe kommt, stößt ihn an und wartet wieder.\nFragt: „Was fällt euch auf? Ist das Zufall?“\nHält Vermutungen an der Tafel fest und zeigt dann einen Kompass: „In dieser Dose steckt genau so eine Nadel. Heute lernen wir, sie zu lesen.“",
     "kinder": "Beobachten still, dann äußern sie, zum Beispiel „Er zeigt wieder zum Fenster“ oder „Das ist ein Magnet“.\nVermuten, ob der Stab beim nächsten Mal wieder gleich stehen bleibt, und prüfen mit.\nBenennen den Kompass und erzählen, woher sie ihn kennen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "magnetisierte Nadel oder Eisenstab auf einer Nadelspitze in einer Knetkugel"
+      "name": "magnetisierte Nadel oder magnetisierter Eisenstab auf einer Nadelspitze in einer Knetkugel"
      },
      {
       "typ": "frei",
@@ -192,7 +192,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Sammelt die Beobachtungen und macht das Einnorden langsam in drei Schritten vor: flach halten, weg von Eisen, Dose drehen, bis die markierte Spitze der Nadel über dem N steht.\nZeigt die Windrose und führt den Merkspruch „Nie ohne Seife waschen“ im Uhrzeigersinn ein.\nLässt das Blatt „So lese ich den Kompass“ bearbeiten.",
+    "lehrer": "Sammelt die Beobachtungen und macht das Einnorden langsam in drei Schritten vor: flach halten, weg von Eisen, Dose drehen, bis die markierte Spitze der Nadel über dem N steht.\nZeigt die Windrose, führt den Merkspruch „Nie ohne Seife waschen“ im Uhrzeigersinn ein und benennt die Richtungen dazwischen. Wer noch unsicher ist, beschriftet nur Osten, Süden und Westen.\nLässt das Blatt „So lese ich den Kompass“ bearbeiten.",
     "kinder": "Sprechen die drei Schritte mit und machen sie mit dem Kompass nach.\nZeigen mit ausgestrecktem Arm nach Norden, Osten, Süden und Westen.\nBeschriften die Windrose und füllen den Lückentext aus. Wer fertig ist, löst die Sternaufgabe.",
     "medien": [
      {
@@ -262,7 +262,7 @@
      "In Dreiergruppen mit den Aufgaben Halten, Prüfen, Schreiben, reihum tauschen",
      "Schrittekarte mit den drei Schritten",
      "Fertig, wenn in allen vier Richtungen etwas steht.",
-     "Ein zweites Kind norden den Kompass neu ein und prüft eine Richtung.",
+     "Ein zweites Kind nordet den Kompass neu ein und prüft eine Richtung.",
      "Blatt „Kompass-Rallye“"
     ]
    },
@@ -357,8 +357,8 @@
     "kommentar": "Die Frage vom Anfang wird mit dem neuen Wissen beantwortet. Die Daumenprobe zeigt, wer beim nächsten Gang ins Gelände noch Begleitung beim Einnorden braucht."
    }
   ],
-  "material": "Für jedes Paar oder jede Gruppe: ein Kompass, Magnet, Schere, Schreibbrett\nFür den Einstieg: magnetisierte Nadel oder Eisenstab, Nadelspitze in einer Knetkugel\nFür draußen: Kreide oder Hütchen, Blatt „Kompass-Rallye“ je Gruppe\nFür die Übung: vier Schilder N, O, S, W\nVorher: Standorte ohne Metallzäune, Gullydeckel und Fahrradständer suchen und alle Kompasse vergleichen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: den Kompass einnorden und Richtungen ablesen. Karten einnorden und Sonnenstand folgen in eigenen Stunden.\n– Die Erklärung bleibt bei „Die Erde wirkt wie ein Magnet“ [[moelmg 51, 54]].\n\nDifferenzierung\n– Basis: Schrittekarte, vier Haupthimmelsrichtungen, Wortspeicher, große Ziele.\n– Erweitert: acht Richtungen, Richtungsrätsel, Ergebnisse überprüfen.\n– Sprache: Die Satzmuster „Im Norden sehe ich …“ und „Die Turnhalle liegt im Osten“ hängen an der Tafel.\n– Teamrollen Halten, Prüfen, Schreiben geben jedem Kind eine Aufgabe.\n\nWenn die Zeit knapp wird\n– Die Übung entfällt oder wird als Ritual an den nächsten Tagen gespielt.\n\nSicherheit\n– Draußen klare Grenzen und ein Rückrufsignal vereinbaren, Gruppen nicht allein lassen.\n– Nie direkt in die Sonne schauen.\n– Nadeln für den Einstieg handhabt nur die Lehrkraft.\n\nBei Regen\n– Die Rallye im Schulhaus durchführen, Standorte weit weg von Heizkörpern und Metallschränken wählen.",
+  "material": "Für jedes Paar oder jede Gruppe: ein Kompass, Magnet, Schere, Schreibbrett\nFür den Einstieg: magnetisierte Nadel oder magnetisierter Eisenstab, Nadelspitze in einer Knetkugel, ein gut sichtbarer Kompass\nFür draußen: Kreide oder Hütchen, Blatt „Kompass-Rallye“ je Gruppe\nFür die Übung: vier Schilder N, O, S, W\nFür die Tafel: große Windrose, Schrittekarte mit den drei Schritten, Merkspruch, Wortkarten Standort und Eisen, Satzmuster\nFür jedes Kind: Blatt „So lese ich den Kompass“\nAußerdem: zwei Stühle und ein Gegenstand zum Nachstellen, Timer\nVorher: Standorte ohne Metallzäune, Gullydeckel und Fahrradständer suchen und alle Kompasse vergleichen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: den Kompass einnorden und Richtungen ablesen. Karten einnorden und Sonnenstand folgen in eigenen Stunden.\n– Die Erklärung bleibt bei „Die Erde wirkt wie ein Magnet“ [[moelmg 51, 54]].\n\nDifferenzierung\n– Basis: Schrittekarte, vier Haupthimmelsrichtungen, Wortspeicher, große Ziele.\n– Erweitert: acht Richtungen, Richtungsrätsel, Ergebnisse überprüfen.\n– Sprache: Die Satzmuster „Im Norden sehe ich …“ und „Die Turnhalle liegt im Osten“ hängen an der Tafel.\n– Teamrollen Halten, Prüfen, Schreiben geben jedem Kind eine Aufgabe.\n\nWenn die Zeit knapp wird\n– Die Übung entfällt oder wird als Ritual an den nächsten Tagen gespielt.\n\nSicherheit\n– Draußen klare Grenzen und ein Rückrufsignal vereinbaren, Gruppen nicht allein lassen.\n– Nie direkt in die Sonne schauen.\n– Nur schwache Magnete verwenden, starke Supermagnete gehören nicht in Kinderhände und können die Kompassnadel umpolen.\n– Nadeln für den Einstieg handhabt nur die Lehrkraft.\n\nBei Regen\n– Die Rallye im Schulhaus durchführen, Standorte weit weg von Heizkörpern und Metallschränken wählen.",
   "sachanalyse": "Himmelsrichtungen\n– Die vier Haupthimmelsrichtungen sind Norden, Osten, Süden und Westen, Merkspruch im Uhrzeigersinn: Nie Ohne Seife Waschen [[wissob]]\n– Dazwischen liegen Nordosten, Südosten, Südwesten und Nordwesten, ablesbar auf der Windrose unter der Nadel [[moelmg 50]]\n\nWarum die Nadel nach Norden zeigt\n– Die Erde ist von einem Magnetfeld umgeben, nach dem sich eine Magnetnadel ausrichtet [[leimf]]\n– Ungleiche Pole ziehen sich an, im Norden liegt deshalb der magnetische Südpol; in der Grundschule genügt: Die Erde wirkt wie ein Magnet [[moelmg 51, 54]]\n– Magnetischer und geografischer Pol liegen nicht an derselben Stelle, die Abweichung der Nadel heißt Missweisung [[moelmg 51]]\n\nHandhabung des Kompasses\n– Den Kompass drehen, bis die nach Norden zeigende Nadelspitze über dem N steht, dann die anderen Richtungen ablesen [[moelmg 50]]\n– Eisenteile und andere Magnete in der Nähe lenken die Nadel ab [[moelmg 55]]\n– Der Kompass mit schwimmender Nadel wurde in China schon vor etwa 2000 Jahren erfunden [[moelmg 50]]\n\nWeitere Orientierungshilfen\n– Die Sonne geht im Osten auf, steht in Deutschland mittags im Süden und geht im Westen unter [[rlpkar]]\n– Nachts zeigt der Polarstern den Norden, man findet ihn über den Großen Wagen [[hdast]]",
   "lernvoraussetzungen": "Die Kinder kennen Lagewörter wie rechts, links, vor und hinter und können Wege auf dem Schulgelände beschreiben. Manche haben schon einen Kompass gesehen, das Einnorden ist meist neu. Erfahrungen mit Magneten sind hilfreich, aber nicht nötig.",
   "lv": {
@@ -490,7 +490,7 @@
      "zellen": [
       [
        "Unser Standort",
-       "Wir sind"
+       "Unsere Namen"
       ],
       [
        "",

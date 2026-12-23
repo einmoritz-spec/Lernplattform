@@ -109,7 +109,7 @@
      "Unterrichtsgespräch"
     ],
     "tz": [],
-    "lehrer": "Legt ein verschlossenes Döschen mit zerriebener Minze in die Mitte, zeigt nichts.\nLässt reihum riechen und fragt: „Was ist das? Woran denkst du?“\nZeigt dann den Minzetopf: „Hier kommt der Duft her.“\nKündigt an: „Heute werdet ihr Kräuter-Detektive.“",
+    "lehrer": "Legt ein verschlossenes Döschen mit zerriebener Minze in die Mitte, zeigt nichts.\nÖffnet es, lässt reihum riechen und fragt: „Was ist das? Woran denkst du?“\nZeigt dann den Minzetopf: „Hier kommt der Duft her.“\nKündigt an: „Heute werdet ihr Kräuter-Detektive.“",
     "kinder": "Riechen mit geschlossenen Augen und beschreiben, zum Beispiel „wie Kaugummi“, „frisch“.\nVermuten den Namen.\nSehen die Pflanze und freuen sich auf die Spurensuche.",
     "medien": [
      {
@@ -199,10 +199,10 @@
      "27 Minuten",
      "Arbeitet an drei Stationen: riechen, schauen und zeichnen, benennen.",
      "In Dreiergruppen, beim Riechen zu zweit",
-     "Stationskarten mit Bildern, Wortspeicher",
+     "Stationskarten, Wortspeicher",
      "Fertig, wenn jede Station bearbeitet ist.",
      "Döschen umdrehen und den Namen auf dem Boden lesen",
-     "Forscherheft und Bilderblatt"
+     "Kräuterblatt und Bilderblatt"
     ]
    },
    {
@@ -307,7 +307,7 @@
     "kommentar": "Am Ende zeigt sich für jedes Kind, welche Kräuter noch eine Wiederholung brauchen."
    }
   ],
-  "material": "Je vier Töpfe Pfefferminze, Salbei, Rosmarin, Thymian (für Erweitert zusätzlich Lavendel)\nVerschlossene Döschen mit zerriebenen Blättern, unten mit Namen beschriftet, Lupen, Namensschilder mit Bild, Bildkarten der Kräuter\nStationskarten, Forscherheft, Bilderblatt, Timer, Smiley-Karten\nAlternativ ohne Beet: vier Töpfe ohne Schilder auf dem Schulhof",
+  "material": "Je vier Töpfe Pfefferminze, Salbei, Rosmarin, Thymian (für Erweitert zusätzlich Lavendel)\nVerschlossene Döschen mit zerriebenen Blättern, unten mit Nummer und Namen beschriftet, Lupen, Namensschilder mit Bild, Bildkarten der Kräuter\nStationskarten, Kräuterblatt, Bilderblatt, Timer, Smiley-Karten, ein unbekanntes Blatt in einer Tüte\nAlternativ ohne Beet: vier Töpfe ohne Schilder auf dem Schulhof",
   "notizen": "Didaktischer Schwerpunkt\n– Vier Kräuter sicher an Blatt und Duft erkennen. Mehr Kräuter wären für Klasse 2 zu viel.\n– Die Regel „Nur schauen, nicht kauen“ steht am Anfang und am Ende. In dieser Stunde wird nichts gegessen.\n\nDifferenzierung\n– Basis: drei Kräuter, Bildkarten, Wörter zum Einkreisen.\n– Erweitert: fünftes Kraut Lavendel, zwei Kräuter vergleichen, Begründung beim Wiederfinden.\n– Sprache: Die Wörter Blatt, schmal, rund, weich, würzig, frisch hängen mit Skizze an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Station Bild und Name wird in die nächste Stunde verschoben.\n\nSicherheit\n– Vorher Allergien erfragen. Nichts kosten, Hände nach den Stationen waschen.\n– Nur Kräuter verwenden, die ungespritzt sind und sicher bestimmt wurden.",
   "sachanalyse": "Küchenkräuter\n– Im Alltag und im Garten meint man mit Kräutern Pflanzen, die man nutzt [[lkb 92]]\n– Rosmarin, Thymian, Salbei und Lavendel sind Zwergsträucher [[lkb 92]]\n– Kräuter eignen sich für Schulgartenanfänger und für erste Erfahrungen mit biologischer Vielfalt [[lkb 91–92]]\nDuft und Blatt\n– Viele Küchenkräuter stammen aus den Ländern rund um das Mittelmeer und verströmen an heißen Tagen einen intensiven Duft [[lkbm 4.8]]\n– Jedes Mittelmeerkraut duftet anders, daran kann man es erkennen [[lkbm 4.8]]\n– Auf der Blattunterseite sitzen Öldrüsen, die ätherische Öle bilden und abgeben [[lkbm 4.12]]\n– Pfefferminze ist wohl aus Wasserminze, Rossminze und Rundblättriger Minze entstanden [[lkbm 4.9]]\n– Jede Minze duftet, schmeckt und sieht etwas anders aus [[lkbm 4.9]]\nSicherheit\n– Alle giftigen Pflanzen aus dem Schulgarten zu entfernen ist wenig sinnvoll, die Kinder sollen sie kennenlernen [[lkb 115–116]]\n– Man isst nur, was man sicher kennt, sonst gilt: nur schauen, nicht kauen [[lkb 115–116]]",
   "lernvoraussetzungen": "Die Kinder haben schon Kräuter in der Küche oder im Garten gesehen. Die Namen sind vielen nicht sicher. An Stationen in kleinen Gruppen zu arbeiten, ist bekannt oder wird kurz erklärt.",
@@ -586,7 +586,7 @@
     },
     {
      "titel": "Station 2: Schauen und zeichnen",
-     "text": "1. Nimm ein Blatt und die Lupe.\n2. Zeichne das Blatt in dein Heft.\n3. Kreise ein, was passt.",
+     "text": "1. Nimm ein Blatt und die Lupe.\n2. Zeichne das Blatt in die Tabelle.\n3. Kreise ein, was passt.",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"

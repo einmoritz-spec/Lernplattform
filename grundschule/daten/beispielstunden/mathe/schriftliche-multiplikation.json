@@ -64,7 +64,7 @@
     "diff": {
      "an": true,
      "basis": "mit zwei Farben für die Zehnerzeile und die Einerzeile",
-     "erw": "mit allen vier Teilprodukten in vier Farben"
+     "erw": "mit der Erklärung, welche zwei Felder des Malkreuzes in jeder Zeile der Rechnung stecken"
     }
    },
    {
@@ -333,7 +333,7 @@
       "name": "Tafel mit der Fehlerrechnung zu 23 mal 14"
      }
     ],
-    "kommentar": "Nicht stellengerecht notierte Teilergebnisse sind ein häufiger Fehler [[pkbmsk8a 155]]. Der Überschlag deckt ihn auf, ohne alles neu zu rechnen."
+    "kommentar": "Nicht stellengerecht notierte Teilergebnisse sind ein typischer Fehler [[pkbmsk8a 155]]. Der Überschlag deckt ihn auf, ohne alles neu zu rechnen."
    },
    {
     "phase": "Reflexion",
@@ -362,7 +362,7 @@
     "kommentar": "Das Ticket zeigt, wer das Versetzen verstanden hat. Die Frage nach dem besten Weg erinnert daran, dass das Verfahren nur eine Rechenmethode unter mehreren ist [[pkbhsm 1]]."
    }
   ],
-  "material": "Je Kind: Forscherblatt, Übungsblatt mit Sternstufen, zwei Farbstifte, kleiner Zettel für das Exit-Ticket\nFür die Tafel: Bild oder Skizze der Stuhlreihen, farbige Kreiden, Fehlerrechnung zu 23 mal 14",
+  "material": "Je Kind: Forscherblatt, Übungsblatt mit Sternstufen, zwei Farbstifte, kleiner Zettel für das Exit-Ticket\nFür die Tafel: Bild oder Skizze der Stuhlreihen, farbige Kreiden, Fehlerrechnung zu 23 mal 14, für schnelle Kinder Ziffernkarten 1 bis 4",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die schriftliche Rechnung enthält dieselben Teilprodukte wie das Malkreuz, nur stellengerecht und kürzer notiert.\n– Die Kinder rechnen erst im Malkreuz und vergleichen dann, die Regel wird nicht vorweg erklärt.\n\nDifferenzierung\n– Basis: Ein-Stern-Aufgaben ohne Übertrag, zuerst Malkreuz, dann untereinander.\n– Erweitert: Nullen im Faktor, dreistellige erste Faktoren, Ziffernkarten-Aufgabe zum größten Produkt.\n– Sprache: Wortspeicher mit Faktor, Teilergebnis, Zehnerstelle, Einerstelle.\n\nWenn die Zeit knapp wird\n– Die Bewegungspause bleibt, die Ziffernkarten-Aufgabe wird Zusatz für zu Hause.\n– Die Reflexion mit Exit-Ticket bleibt.",
   "sachanalyse": "Das Verfahren\n– Die Faktoren stehen nebeneinander, jede Ziffer des zweiten Faktors wird mit jeder Ziffer des ersten multipliziert [[pkbsr 5]]\n– Begonnen wird mit dem größten Stellenwert des zweiten Faktors, die Teilprodukte stehen stellengerecht darunter [[pkbsr 5]]\n– Gerechnet wird nur im kleinen Einmaleins [[pkbsr 5]]\nMalkreuz und schriftliche Rechnung\n– Beim halbschriftlichen Rechnen stehen die Teilaufgaben als ganze Zahlen im Malkreuz, schriftlich wird ziffernweise notiert [[pkbsr 5]]\n– Beim Vergleich klären sich Fragen wie: Warum kann man die Nullen weglassen, und warum schreibt man die Produkte versetzt? [[pkbmsk8a 153]]\n– Beide Rechnungen nebeneinander mit gleichen Farben für gleiche Teilprodukte zeigen die Verbindung [[pkbmsk8a 153]]\nBesonderheiten und Üben\n– Die Multiplikation ist komplexer als Plus und Minus, weil die Verrechnung der Stellenwerte nicht sichtbar bleibt [[pkbmsk8a 153]]\n– Zur Kontrolle rechnet man dieselbe Aufgabe mit Malkreuz und schriftlich [[pkbmsk8a 153]]\n– Geübt wird erst ohne, dann mit Übertrag, dann mit Null im Faktor [[pkbmsk8a 154]]\nTypische Fehler\n– Stellenwerte werden beim Notieren der Teilergebnisse vertauscht [[pkbmsk8a 155]]\n– Überträge werden vergessen oder nicht verrechnet [[pkbmsk8a 156]]",
   "lernvoraussetzungen": "Die Kinder beherrschen das kleine Einmaleins, das Multiplizieren mit Zehnerzahlen, das halbschriftliche Malkreuz und die schriftliche Addition.",

@@ -158,7 +158,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Gefühlskarten: froh, stolz, erschrocken, traurig, wütend, erleichtert"
+      "name": "Gefühlskarten: froh, stolz, aufgeregt, erschrocken, traurig, wütend, erleichtert"
      }
     ],
     "kommentar": "Die Kinder erleben zuerst am eigenen Körper, dass man Gefühle ohne Worte zeigen kann. Die Frage „Woran siehst du das?“ lenkt den Blick auf Gesicht und Körper.",
@@ -356,8 +356,8 @@
     "kommentarAp": "Die Kinder loben etwas Konkretes. Das stärkt das Vertrauen, vor anderen zu spielen."
    }
   ],
-  "material": "Für jede Gruppe: eine Szenenkarte (Blatt „Szenenkarten“, zerschnitten), für jedes Kind ein Rollenblatt „Meine Figur“\nFür die Lehrkraft: Geschichte „Der rote Drachen“ (steht im Verlauf), Gefühlskarten froh, stolz, erschrocken, traurig, wütend, erleichtert, ein Stuhl für das Rolleninterview, Timer\nOptional: ein roter Papierdrachen oder ein rotes Tuch als Requisite, ein Besen ohne spitze Teile\nVorher: freien Platz für die Gruppen schaffen und die Regeln an die Tafel schreiben",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: ein Gefühl mit Gesicht und Körper sichtbar machen und in der Rolle aussprechen.\n– Das Standbild braucht keinen auswendig gelernten Text und keine Aufführungserfahrung.\n\nDifferenzierung\n– Basis: Gefühlskarten, Satzanfang „Ich bin …“, feste Figurenrolle mit Vormachen, Gefühle durch Zeigen benennen.\n– Erweitert: Begründung mit „weil“, Regie führen, Antworten im Rolleninterview.\n– Sprache: Die Gefühlswörter hängen mit Gesichtsbild an der Tafel.\n– Kinder, die nicht vor der Klasse spielen möchten, führen Regie oder geben das Signal „Foto“.\n\nWenn die Zeit knapp wird\n– Die Vertiefung mit dem heißen Stuhl entfällt. Die Frage nach Toms Wunsch wird in der Reflexion gestellt.\n\nSicherheit\n– Vor dem Berühren fragen, keine Stühle oder Tische besteigen, den Besen nicht über Köpfe schwingen.",
+  "material": "Für jede Gruppe: eine Szenenkarte (Blatt „Szenenkarten“, zerschnitten), für jedes Kind ein Rollenblatt „Meine Figur“\nFür die Lehrkraft: Geschichte „Der rote Drachen“ (steht im Verlauf), Gefühlskarten froh, stolz, aufgeregt, erschrocken, traurig, wütend, erleichtert, ein Stuhl für das Rolleninterview, Timer\nOptional: ein roter Papierdrachen oder ein rotes Tuch als Requisite, ein Besen ohne spitze Teile\nVorher: freien Platz für die Gruppen schaffen und die Regeln an die Tafel schreiben",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: ein Gefühl mit Gesicht und Körper sichtbar machen und in der Rolle aussprechen.\n– Das Standbild braucht keinen auswendig gelernten Text und keine Aufführungserfahrung.\n\nDifferenzierung\n– Basis: Gefühlskarten, Satzanfang „Ich bin …“, feste Figurenrolle mit Vormachen, Gefühle durch Zeigen benennen.\n– Erweitert: Begründung mit „weil“, Regie führen, Antworten im Rolleninterview.\n– Sprache: Die Gefühlswörter hängen mit Gesichtsbild an der Tafel.\n– Kinder, die nicht vor der Klasse spielen möchten, führen Regie oder geben das Signal „Foto“.\n– Bei mehr als vier Gruppen spielen zwei Gruppen dieselbe Szene. Wer keine Figur hat, stellt den Drachen oder den Baum dar.\n\nWenn die Zeit knapp wird\n– Die Vertiefung mit dem heißen Stuhl entfällt. Die Frage nach Toms Wunsch wird in der Reflexion gestellt.\n\nSicherheit\n– Vor dem Berühren fragen, keine Stühle oder Tische besteigen, den Besen nicht über Köpfe schwingen.",
   "sachanalyse": "Das Standbild\n– Beim Standbild hat ein unsichtbarer Fotograf an einer Textstelle ein Foto gemacht, das stumm nachgestellt wird [[spin10 231–235]]\n– Danach sagen die Figuren in einem Satz, was sie gerade denken [[spin10 231–235]]\n– Ein Weg zum Standbild: Ein Kind formt als Regisseur die anderen wortlos wie Schaufensterpuppen [[spin10 231–235]]\n– Standbilder eignen sich als Ratespiel zu Szenen und als Bildfolge der wichtigsten Stationen [[spin10 231–235]]\n\nSzenisches Spiel als Zugang zum Text\n– Darstellendes Spiel zielt auf eine Aufführung, die szenische Interpretation dient dem tieferen Verstehen eines Textes, die Grenze ist fließend [[spin10 230]]\n– Standbild und Improvisation, szenische Lesung, Hörspiel und Videoclip sind Formen szenischen Sprechens und Spielens [[kmkdp22 13]]\n– Beim Rolleninterview wird eine Figur befragt, zum Beispiel auf dem heißen Stuhl im Sitzkreis [[spin10 231–235]]\n– Beim Hilfs-Ich treten andere hinter die Figur und sprechen ihre Gedanken aus [[spin10 231–235]]\n– Sprechweisen im Chor auszuprobieren baut gerade in unteren Klassen Hemmungen ab [[spin10 231–235]]\n\nRolle der Lehrkraft und Unterstützung\n– Die Lehrkraft organisiert, stellt Aufgaben und sorgt für das Nachdenken danach, sie inszeniert nicht mit fertiger Idee [[spin10 236]]\n– Kinder mit wenig sprachlichem Selbstvertrauen erhalten angemessene Bewährungssituationen im Team, zum Beispiel beim Theaterspiel [[sks 57]]\n– Pantomime arbeitet ohne Worte mit Gestik und Mimik und trainiert auch den Blickkontakt [[sks 73]]",
   "lernvoraussetzungen": "Die Kinder kennen Gefühlswörter wie froh, traurig und wütend aus dem Alltag und haben Erfahrung mit Vorlesegeschichten. Standbilder und das Sprechen in einer Rolle sind für viele neu. Vor anderen zu spielen kostet manche Kinder Überwindung.",
   "lv": {
@@ -463,7 +463,7 @@
    "bs": [
     {
      "titel": "Gefühlswörter",
-     "text": "froh, stolz, aufgeregt, erschrocken, traurig, erleichtert",
+     "text": "froh, stolz, aufgeregt, erschrocken, traurig, wütend, erleichtert",
      "stil": "strich",
      "align": "links",
      "typ": "kasten"

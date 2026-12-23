@@ -160,7 +160,7 @@
       "name": "Schätzen und Messen aus der App"
      }
     ],
-    "kommentar": "Die häufigste Fehlvorstellung beim Messen wird zuerst bearbeitet, bevor sie im Holz Folgen hat. Schon das Ablesen am Blatt trainiert mm-Genauigkeit.",
+    "kommentar": "Eine typische Fehlvorstellung beim Messen wird zuerst bearbeitet, bevor sie im Holz Folgen hat. Schon das Ablesen am Blatt trainiert mm-Genauigkeit.",
     "auftrag": [
      "12 Minuten",
      "Lest die Pfeile ab und löst Emils Fall.",
@@ -295,7 +295,7 @@
      2,
      4
     ],
-    "lehrer": "Zeigt den schiefen Stein vom Anfang und fragt: „Welchen Fehler würdest du zuerst suchen?“\nDaumenprobe: „Ich kann vom Nullpunkt aus genau messen.“\nSammelt die Leisten mit Namen ein: „Beim nächsten Mal sägen wir die Steine an deinen roten Linien.“",
+    "lehrer": "Zeigt den schiefen Stein vom Anfang und fragt: „Welchen Fehler würdest du zuerst suchen?“\nDaumenprobe: „Ich kann vom Nullpunkt aus genau messen.“\nSammelt die Leisten mit Namen ein: „Beim nächsten Mal sägen wir die Steine an deinen Trennlinien.“",
     "kinder": "Nennen Prüfschritte, zum Beispiel „Null anlegen“, „dicken Schenkel anlegen“, „an zwei Kanten zeichnen“.\nSchätzen sich mit dem Daumen ein und nennen eine Stelle, an der sie genauer werden wollen.",
     "medien": [
      {
@@ -306,7 +306,7 @@
     "kommentar": "Die Rückkehr zum Stein vom Anfang bündelt die Gütekriterien. Die Daumenprobe zeigt, wer vor dem Sägen noch eine Kontrolle braucht."
    }
   ],
-  "material": "Für jedes Kind: eine gehobelte Holzleiste 200 × 40 × 10 mm, Stahlmaßstab, Anschlagwinkel, gespitzter Bleistift, Radiergummi, Arbeitsblätter „Messfehler-Detektive“ und „Anreißplan“\nJe Tisch: Schraubzwinge oder rutschfeste Unterlage\nFür die Lehrkraft: zwei Dominosteine (genau und fehlerhaft), eine Leiste zum Vormachen\nVorher prüfen: Die Leisten haben ein rechtwinkliges Ende, sonst wird das Ende nicht zur Bezugskante.",
+  "material": "Für jedes Kind: eine gehobelte Holzleiste 200 × 40 × 10 mm, Stahlmaßstab, Anschlagwinkel, gespitzter Bleistift, Radiergummi, Arbeitsblätter „Messfehler-Detektive“ und „Anreißplan“\nJe Tisch: Schraubzwinge oder rutschfeste Unterlage\nFür die Lehrkraft: zwei Dominosteine (genau und fehlerhaft), eine Leiste zum Vormachen\nVorher prüfen: Die Leisten haben ein rechtwinkliges Ende, sonst wird das Ende nicht zur Bezugskante. Bei manchen Stahlmaßstäben liegt die Null genau am Anfang; den Fall „Emil“ dann mit einem Lineal zeigen, bei dem vor der Null noch ein Rand ist.\nFür die Basis: Leisten mit vorgezeichneter Bezugskante, Stahlmaßstäbe mit farbig markierter Null, Kärtchen „40 mm = 4 cm, 80 mm = 8 cm“",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit steht im Mittelpunkt: vom Nullpunkt aus messen und rechtwinklig anreißen. Gesägt wird erst in der nächsten Stunde.\n– Die Leisten werden so angerissen, dass die Steine an beiden Enden entstehen. Damit zählt bei jeder Linie wieder eine Bezugskante.\n\nDifferenzierung\n– Basis: Null farbig markiert, Maße in ganzen cm (40 mm ist 4 cm, 80 mm ist 8 cm), vorgezeichnete Bezugskante.\n– Erweitert: Mittellinien auf beiden Seiten, Abweichung in mm angeben, Rest berechnen.\n– Sprache: Null, Bezugskante, Anschlagwinkel und Anriss mit echtem Gegenstand zeigen.\n\nSicherheit\n– Stahlmaßstab und Anschlagwinkel liegen flach auf dem Tisch und werden nicht zum Spielen genutzt.\n– Der Bleistift wird mit der Spitze nach unten weitergegeben.\n– Die Leisten sind gehobelt und splitterfrei.\n\nWenn die Zeit knapp wird\n– Nur einen Stein anreißen und die Partnerprüfung auf die Trennlinie beschränken.",
   "sachanalyse": "Mess- und Prüfwerkzeuge\n– Der Stahlmaßstab dient zum Messen und Anreißen, der Anschlagwinkel zum Prüfen und Anreißen der Winkel und der Bezugskante, der Flachwinkel zum Prüfen der Winkligkeit [[swk 39, 43]]\n– In den Ablaufplänen der Handreichung stehen Messen und Anreißen immer am Anfang: erst Material prüfen, dann Länge messen und anreißen [[swk 22, 31, 33]]\n– In Klassenstufe 4 wird mit Stahlmaßstab und Geodreieck in mm geprüft, gemessen und angerissen, in der Schuleingangsphase unter Anleitung in cm [[lpwe26 11]]\nSo misst und reißt man an\n– Das Lineal wird sorgfältig am Nullpunkt angelegt [[lihhwz]]\n– Nach Markierungsstrichen wird der dicke Schenkel des Anschlagwinkels an die Holzkante gesetzt, bis zum Strich verschoben und eine durchgehende Linie gezogen [[lihhwz]]\n– Beim Ablängen wird an mindestens zwei Kanten angezeichnet, damit der Schnitt gerade wird [[lihhwz]]\n– Der Anschlagwinkel muss mit dem dicken Schenkel fest an der Holzkante sitzen [[lihhwz]]\nPrüfen\n– Maßlich prüft man durch Messen mit dem Stahlmaßstab [[lpwe10 10]]\n– Beim Wasserrad der Handreichung wird nach dem Messen und Anreißen der Anriss mit einer Schablone geprüft, bevor gesägt wird [[swk 22]]",
   "lernvoraussetzungen": "Die Kinder kennen das Lineal und die Einheiten cm und mm aus dem Mathematikunterricht. Mit Stahlmaßstab und Anschlagwinkel am Holz haben viele noch nicht gearbeitet. Das sichere Tragen und Ablegen von Werkzeugen ist vereinbart.",

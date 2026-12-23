@@ -72,7 +72,7 @@
     "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
     "diff": {
      "an": true,
-     "basis": "mit den drei im Text markierten Wörtern und erneutem Hören der Stelle",
+     "basis": "mit den drei Wörtern an der Tafel und erneutem Hören der Stelle",
      "erw": "mit einer eigenen Ergänzung, die zum Text passt"
     }
    },
@@ -201,12 +201,12 @@
      }
     ],
     "kommentar": "Beim Malen müssen die Kinder entscheiden, wie etwas aussieht. So wird die Vorstellung genauer. Die drei Vorgaben binden das freie Bild an den Text.",
-    "kommentarAp": "Malen lässt jedem Kind sein eigenes Tempo. Wer schnell ist, findet in der dritten Aufgabe eine neue Frage statt mehr vom Gleichen.",
+    "kommentarAp": "Malen lässt jedem Kind sein eigenes Tempo. Wer schnell ist, findet in der dritten Aufgabe eine neue Herausforderung statt mehr vom Gleichen.",
     "auftrag": [
      "14 Minuten",
      "Lies den Text, male dein Kopfkino und schreibe dazu.",
      "Allein",
-     "Markierte Wörter an der Tafel, Lehrkraft liest auf Wunsch noch einmal vor",
+     "Die drei Wörter an der Tafel, Lehrkraft liest auf Wunsch noch einmal vor",
      "Fertig, wenn Schrank, Türspalt und grüne Punkte im Bild sind.",
      "Zeig mit dem Finger im Text, wo die drei Dinge stehen.",
      "Blatt „Mein Kopfkino“"
@@ -266,7 +266,7 @@
      3,
      4
     ],
-    "lehrer": "Hängt zwei Bilder von Kindern auf, die sich deutlich unterscheiden, und fragt: „Dürfen beide so aussehen?“\nZeigt ein selbst gemaltes Bild mit blauem Schrank: „Und dieses?“\nSchreibt an die Tafel: Der Text gibt etwas vor. Den Rest male ich dazu.\nFragt zum Schluss: „Ich kann sagen, was im Text steht und was ich dazudenke.“",
+    "lehrer": "Hängt zwei Bilder von Kindern auf, die sich deutlich unterscheiden, und fragt: „Dürfen beide so aussehen?“\nZeigt ein selbst gemaltes Bild mit blauem Schrank: „Und dieses?“\nSchreibt an die Tafel: Der Text gibt etwas vor. Den Rest male ich dazu.\nLässt zum Schluss mit dem Daumen einschätzen: „Ich kann sagen, was im Text steht und was ich dazudenke.“",
     "kinder": "Entscheiden und begründen, zum Beispiel „Die Katzenfarbe steht nicht da, also geht beides.“ oder „Der Schrank muss braun sein.“\nWiederholen den Satz an der Tafel in eigenen Worten.\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
@@ -286,8 +286,8 @@
     "kommentarAp": "Die eigenen Bilder stehen im Mittelpunkt, das macht stolz. Die Daumenprobe zeigt schnell, wer beim nächsten Vorlesen noch Unterstützung braucht."
    }
   ],
-  "material": "Für jedes Kind: Blatt „Mein Kopfkino“, Blatt „Steht das da?“, Buntstifte und ein gelber Stift\nFür die Lehrkraft: Pappkarton, Geschichte „Der Schrank im Treppenhaus“ (eigens für diese Stunde geschrieben), vorbereitetes Bild mit blauem Schrank, Timer\nTafel: die Wörter Schrank, Türspalt, Punkte, die Satzanfänge „Ich sehe …“ und „Ich höre …“, Merksatz",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Aspekt literarischen Lernens steht im Mittelpunkt: beim Hören Vorstellungen entwickeln und sie am Text überprüfen.\n– Die Geschichte lässt bewusst offen, welches Tier im Schrank sitzt und wie es aussieht.\n\nDifferenzierung\n– Basis: Geschichte zweimal hören, Satzanfänge, drei markierte Wörter, Bild statt Schreiben, Partnerkind beim zweiten Blatt.\n– Erweitert: Geräusche aufschreiben, eigene Ergänzung mit Begründung, Zeilennummer als Beleg, beide Bilder begründen.\n– Sprache: Spalt, leuchten und maunzen werden beim zweiten Vorlesen mit einer Geste gezeigt.\n– Kinder, die sich im Dunkeln unwohl fühlen, dürfen die Augen offen lassen und auf den Boden schauen.\n\nWenn die Zeit knapp wird\n– Vom zweiten Blatt nur die fünf Sätze bearbeiten, die Sternfragen mündlich in der Reflexion besprechen.",
+  "material": "Für jedes Kind: Blatt „Mein Kopfkino“, Blatt „Steht das da?“, Buntstifte und ein gelber Stift\nFür die Lehrkraft: Pappkarton, Geschichte „Der Schrank im Treppenhaus“ (eigens für diese Stunde geschrieben), vorbereitetes Bild mit blauem Schrank, Werkzeuge der App: Timer, Kinder ziehen\nTafel: die Wörter Schrank, Türspalt, Punkte, die Satzanfänge „Ich sehe …“ und „Ich höre …“, Merksatz",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Aspekt literarischen Lernens steht im Mittelpunkt: beim Hören Vorstellungen entwickeln und sie am Text überprüfen.\n– Die Geschichte lässt bewusst offen, welches Tier im Schrank sitzt und wie es aussieht.\n\nDifferenzierung\n– Basis: Geschichte zweimal hören, Satzanfänge, drei Wörter an der Tafel, Bild statt Schreiben, Partnerkind beim zweiten Blatt.\n– Erweitert: Geräusche aufschreiben, eigene Ergänzung mit Begründung, Zeilennummer als Beleg, beide Bilder begründen.\n– Sprache: Spalt, leuchten und maunzen werden beim zweiten Vorlesen mit einer Geste gezeigt.\n– Kinder, die sich im Dunkeln unwohl fühlen, dürfen die Augen offen lassen und auf den Boden schauen.\n\nWenn die Zeit knapp wird\n– Vom zweiten Blatt nur die fünf Sätze bearbeiten, die Sternfragen mündlich in der Reflexion besprechen.",
   "sachanalyse": "Vorstellungen beim Lesen und Hören\n– Literarische Texte regen dazu an, sich Räume, Figuren, Geräusche und Stimmungen mit allen Sinnen vorzustellen [[spin06ll 8]]\n– Das Vorstellen ist nicht beliebig, sondern entfaltet, was im Text angelegt ist [[spin06ll 8]]\n– Kinder neigen dazu, den Text mit eigenen Alltagserfahrungen gleichzusetzen [[spin06ll 8]]\n– Ziel ist, die intensive Vorstellungsbildung zu erhalten und zunehmend genauer und textnäher zu machen [[spin06ll 8]]\n– Kreativ-produktive Verfahren unterstützen das besonders [[spin06ll 8]]\nLiterarisches Lernen\n– Gemeint sind Lernprozesse, die sich auf fiktionale, poetische Texte beziehen [[spin06ll 6–7]]\n– Dazu gehören Hören und Sehen, Kinder begegnen Literatur schon vor dem Lesenlernen [[spin06ll 6–7]]\n– Es geht weniger um die „richtige“ Deutung als um Fähigkeiten, die beim nächsten Text wieder helfen [[spin06ll 7]]\n– Es beginnt in der Grundschule und wird durch Vorlesen vor der Schule vorbereitet [[spin06ll 7]]\nBeteiligung und Vorlesen\n– Persönliches Angesprochensein und Aufmerksamkeit für den Text steigern sich gegenseitig [[spin06ll 8–9]]\n– Fragen nach Intimem verbieten sich [[spin06ll 8–9]]\n– Beim Vorlesen lassen Tempo und Pausen Vorstellungen entstehen [[spin06ll 16]]",
   "lernvoraussetzungen": "Die Kinder kennen das Vorlesen und können einer kurzen Geschichte folgen. Sie lesen einfache Sätze selbst. Dass man zwischen dem Text und den eigenen Bildern unterscheiden kann, ist neu.",
   "lv": {

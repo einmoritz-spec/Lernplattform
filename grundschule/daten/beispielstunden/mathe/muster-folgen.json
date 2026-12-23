@@ -279,7 +279,7 @@
   ],
   "material": "Sitzkreis: große Plättchen in Rot und Blau, drei Schnüre\nJe Paar: Plättchen oder Perlen in drei Farben, Buntstifte\nJedes Kind: Blatt „Muster weitermalen“, ein Streifen von der Knobelleine (Blatt 3, ausschneiden)\nFür schnelle Kinder: Blatt „Musterdetektive“\nFür die Präsentation: Schnur und Wäscheklammern als Knobelleine",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: In einem Muster wiederholt sich ein Stück. Dieses Grundmuster suchen die Kinder beim Klatschen, Legen und Malen.\n– Schreiben ist kaum nötig, gesprochen und gezeigt wird mit Körper, Plättchen und Farben.\n\nDifferenzierung\n– Basis: Muster aus zwei Zeichen, Schnur um das Grundmuster, Plättchen statt Stift.\n– Erweitert: Muster aus drei Zeichen, Fehler suchen, ein schweres Muster für die Knobelleine erfinden.\n– Sprache: Die Wörter Muster, Grundmuster und „wiederholt sich“ werden mit Geste vorgesprochen.\n\nWenn die Zeit knapp wird\n– Die Knobelleine zeigt nur drei Streifen, die übrigen werden in der nächsten Stunde geknobelt.\n– Das Blatt „Musterdetektive“ kann entfallen.",
-  "sachanalyse": "Was ein Muster ist\n– Ein Muster ist fortsetzbar, weil sich eine eindeutige Anordnung wiederholt, außerdem gehört das Erkennen von Gesetzmäßigkeiten dazu [[pkedform 3, 5, 8]]\n– Eine Sequenz ist die immer wiederkehrende Abfolge in einem Muster [[pkedform 3]] [[pkedform 5]]\n– Muster sind nicht beliebige Anordnungen von Farben und Formen [[pkedform 4]]\n– Mathematik lässt sich als Wissenschaft von den Mustern sehen, also von Ordnungen, Strukturen und Regelmäßigkeiten [[selter04 12–13]]\nWas die Kinder dabei tun\n– Im Unterricht kommen Muster sehen, beschreiben, erfinden, untersuchen, fortsetzen und abwandeln dazu [[selter04 14]]\n– Kinder sollen einzelne Sequenzen erkennen, sie markieren und das Muster fortsetzen [[pkedform 3]] [[pkedform 5]]\n– In der Muster-Werkstatt legen Kinder Muster aus verschiedenen Materialien, die Partnerin oder der Partner legt weiter [[pkbmw 3]]\n– Kinder erfinden ein leichtes und ein schwieriges Muster und bestimmen so selbst den Schwierigkeitsgrad [[pkbmw 3]]\n– Zum Abschluss erfindet jedes Kind eine Folge für die Knobelleine, die anderen setzen sie fort [[pkbmwsm pkbmwsm:1]]\nTypische Schwierigkeit\n– Muster werden als beliebige Anordnung gesehen, die wiederkehrende Sequenz wird nicht erkannt [[pkedform 4]]",
+  "sachanalyse": "Was ein Muster ist\n– Ein Muster ist fortsetzbar, weil sich eine eindeutige Anordnung wiederholt, außerdem gehört das Erkennen von Gesetzmäßigkeiten dazu [[pkedform 4]]\n– Eine Sequenz ist die immer wiederkehrende Abfolge in einem Muster [[pkedform 5]]\n– Muster sind nicht beliebige Anordnungen von Farben und Formen [[pkedform 4]]\n– Mathematik lässt sich als Wissenschaft von den Mustern sehen, also von Ordnungen, Strukturen und Regelmäßigkeiten [[selter04 12–13]]\nWas die Kinder dabei tun\n– Im Unterricht kommen Muster sehen, beschreiben, erfinden, untersuchen, fortsetzen und abwandeln dazu [[selter04 14]]\n– Kinder sollen einzelne Sequenzen erkennen, sie markieren und das Muster fortsetzen [[pkedform 3]] [[pkedform 5]]\n– In der Muster-Werkstatt legen Kinder Muster aus verschiedenen Materialien, die Partnerin oder der Partner legt weiter [[pkbmw 3]]\n– Kinder erfinden ein leichtes und ein schwieriges Muster und bestimmen so selbst den Schwierigkeitsgrad [[pkbmw 3]]\n– Zum Abschluss erfindet jedes Kind eine Folge für die Knobelleine, die anderen setzen sie fort [[pkbmwsm pkbmwsm:1]]\nTypische Schwierigkeit\n– Muster werden als beliebige Anordnung gesehen, die wiederkehrende Sequenz wird nicht erkannt [[pkedform 4]]",
   "lernvoraussetzungen": "Die Kinder kennen die Farben Rot, Blau, Gelb und Grün und die Formen Kreis, Dreieck und Viereck aus dem Alltag. Sie können bis 10 zählen. Lesen ist für die Aufgaben noch nicht nötig, die Aufträge werden vorgelesen.",
   "lv": {
    "vw": [
@@ -497,7 +497,7 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Male nur das Stück, das sich wiederholt: aus Reihe 1, 2 und 3.",
+     "anw": "Male nur das Stück, das sich wiederholt: aus den drei Reihen von Aufgabe 1.",
      "niveau": 1,
      "kopfSp": true
     }
@@ -563,7 +563,7 @@
      "niveau": 2
     },
     {
-     "anw": "Welches Zeichen muss dort stehen? Male es auf die Linie.",
+     "anw": "Welches Zeichen muss dort stehen? Male für jede Reihe ein Zeichen auf die Linie.",
      "loesung": "Reihe 1: ■ an Platz 6. Reihe 2: ▲ an Platz 8. Reihe 3: ■ an Platz 7.",
      "niveau": 2,
      "z": 1,

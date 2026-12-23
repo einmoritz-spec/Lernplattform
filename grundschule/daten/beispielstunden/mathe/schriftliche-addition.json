@@ -250,8 +250,8 @@
      3,
      4
     ],
-    "lehrer": "Stellt das Blatt „Rechne schriftlich“ vor: Alle beginnen mit einem Stern, danach wählen.\nErinnert: „Stellengerecht schreiben, mit den Einern beginnen.“\nSetzt sich zu Kindern, die noch Material brauchen, und lässt sie laut sprechen.\nAchtet auf die Fehlersuche und fragt: „Was sagt dein Überschlag?“",
-    "kinder": "Rechnen die Aufgaben auf Kästchenpapier und sprechen die Schritte leise mit.\nVergleichen mit dem Nachbarkind und klären Unterschiede am Material.\nPrüfen Bens Rechnung 241 + 582 mit einem Überschlag und berichtigen sie.",
+    "lehrer": "Stellt das Blatt „Rechne schriftlich“ vor: Alle beginnen mit einem Stern, danach wählen.\nErinnert: „Stellengerecht schreiben, mit den Einern beginnen.“\nSetzt sich zu Kindern, die noch Material brauchen, und lässt sie laut sprechen.\nAchtet auf die Fehlersuche und fragt: „Was sagt dein Überschlag?“\nWer fertig ist, erfindet eine Rechnung mit Fehler für ein anderes Kind.",
+    "kinder": "Rechnen die Aufgaben auf Kästchenpapier und sprechen die Schritte leise mit.\nVergleichen mit dem Nachbarkind und klären Unterschiede am Material.\nPrüfen Bens Rechnung 241 + 582 mit einem Überschlag und berichtigen sie.\nSchnelle Kinder schreiben eine eigene Fehleraufgabe auf die Rückseite und tauschen sie.",
     "medien": [
      {
       "typ": "blatt",
@@ -267,7 +267,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Sterne steigern die Überträge von einem zu zwei und zu drei Summanden. Die Fehlersuche greift den häufigsten Fehler auf, den vergessenen Übertrag [[pkbmsk7a 138]].",
+    "kommentar": "Die Sterne steigern die Überträge von einem zu zwei und zu drei Summanden. Die Fehlersuche greift einen typischen Fehler auf, den vergessenen Übertrag [[pkbmsk7a 138]].",
     "auftrag": [
      "27 Minuten",
      "Rechne schriftlich und prüfe die Rechnung von Ben.",

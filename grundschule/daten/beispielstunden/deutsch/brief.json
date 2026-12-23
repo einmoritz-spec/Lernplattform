@@ -126,8 +126,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Öffnet einen Umschlag und liest vor: „Hi Frau Berger! Komm mal zu uns in die Klasse. Tschüssi, Ben“. Fragt: „Ben ist acht Jahre alt. Frau Berger ist die Schulleiterin. Was würdet ihr ändern?“\nLiest denselben Satz an einen Freund gerichtet vor und fragt: „Und jetzt?“\nSammelt an der Tafel: An wen? Warum? Wie spreche ich die Person an?\nNennt das Ziel.",
-    "kinder": "Hören zu und sagen: „Zur Schulleiterin sagt man Sie“ oder „Mit Tschüssi schreibt man nur Freunden“.\nStellen fest, dass derselbe Satz an Ben passt, an Frau Berger nicht.\nLesen das Ziel.",
+    "lehrer": "Öffnet einen Umschlag und liest vor: „Hi Frau Roth! Komm mal zu uns in die Klasse. Tschüssi, Ben“. Fragt: „Ben ist acht Jahre alt. Frau Roth ist die Schulleiterin. Was würdet ihr ändern?“\nLiest denselben Satz an einen Freund gerichtet vor und fragt: „Und jetzt?“\nSammelt an der Tafel: An wen? Warum? Wie spreche ich die Person an?\nNennt das Ziel.",
+    "kinder": "Hören zu und sagen: „Zur Schulleiterin sagt man Sie“ oder „Mit Tschüssi schreibt man nur Freunden“.\nStellen fest, dass derselbe Satz an Ben passt, an Frau Roth nicht.\nLesen das Ziel.",
     "medien": [
      {
       "typ": "frei",
@@ -339,7 +339,7 @@
      4
     ],
     "lehrer": "Fragt: „An wen hast du geschrieben? Welche Anrede hast du gewählt und warum?“\nZeigt den Beispielbrief vom Anfang und fragt: „Wie würdet ihr ihn jetzt schreiben?“\nLässt mit dem Daumen einschätzen: „Ich weiß, wie mein Brief aufgebaut ist.“\nKündigt an: In der nächsten Stunde kommen die ersten Antworten an.",
-    "kinder": "Berichten und begründen ihre Anrede.\nSchlagen für den Anfangsbrief vor: „Sehr geehrte Frau Berger, … Mit freundlichen Grüßen, Ben“.\nSchätzen sich ein.",
+    "kinder": "Berichten und begründen ihre Anrede.\nSchlagen für den Anfangsbrief vor: „Sehr geehrte Frau Roth, … Mit freundlichen Grüßen, Ben“.\nSchätzen sich ein.",
     "medien": [
      {
       "typ": "frei",
@@ -501,7 +501,7 @@
     },
     {
      "titel": "Prüfe deinen Brief",
-     "text": "☐ Ort und Datum stehen oben rechts.\n☐ Nach der Anrede steht ein Komma, dann geht es klein weiter.\n☐ du oder Sie passt zur Person.\n☐ Nach dem Gruß steht kein Komma, darunter mein Name.",
+     "text": "☐ Ort und Datum stehen oben rechts.\n☐ Nach der Anrede steht ein Komma, dann geht es klein weiter.\n☐ Meine Anrede (du oder Sie) passt zur Person.\n☐ Nach dem Gruß steht kein Komma, darunter mein Name.",
      "stil": "strich",
      "align": "links",
      "typ": "kasten"

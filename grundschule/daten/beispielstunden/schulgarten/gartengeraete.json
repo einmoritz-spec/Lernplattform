@@ -235,7 +235,7 @@
      "Geh die Führerschein-Strecke: Name sagen, tragen, ablegen.",
      "Einzeln, die andere Gruppe übt am Tisch.",
      "Regel „Spitzen nach unten“, ein Kind aus der Klasse macht vor",
-     "Fertig, wenn alle Geräte abgestempelt sind.",
+     "Fertig, wenn deine Geräte abgestempelt sind.",
      "Die Lehrkraft stempelt.",
      "Führerschein-Karte"
     ]
@@ -331,7 +331,7 @@
    }
   ],
   "material": "Für die Strecke drei Sätze: Pflanzschaufel, Handrechen, Harke, kleine Gießkanne, Spaten, Grabegabel (kindgerecht)\nHütchen für die Strecke, Stempel, Bürsten und Handfeger, Handschuhe, Aufhänger mit Wort und Bild\nFür die Lehrkraft: Tuch, Bildkarten mit Gerätenamen (groß und klein), Timer\nJe Kind: Blatt „Geräte im Garten“ und Führerschein-Karte",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Regel trägt die Stunde: Spitzen und Zinken zeigen nach unten, beim Tragen und beim Ablegen.\n– Namen und Verwendung werden an echten Geräten gelernt, nicht nur an Bildern.\n\nDifferenzierung\n– Basis: drei Geräte (Pflanzschaufel, Harke, Gießkanne), Bildkarten mit Namen, Satzhilfe „Spitzen nach unten“, auf dem Blatt nur Verbinden (beim Handrechen mit Bildkarte) und Malen.\n– Erweitert: Spaten und Grabegabel dazu, Gerät nach der Arbeit auswählen, einem anderen Kind die Regel zeigen, Sternaufgabe.\n– Sprache: Jedes Gerät mit Artikel und Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Pflege wird auf das Abstreifen der Erde verkürzt, die Sternaufgabe entfällt.\n\nSicherheit\n– Geräte erst nach der Einweisung benutzen, bis dahin liegen sie unter dem Tuch.\n– Bei der Harke im Kreis bleiben alle sitzen, danach wird sie sofort umgedreht.\n– Auf stabile Schuhe und robuste Kleidung achten, keine Flipflops [[lkb 22]].\n– Vorher eine Gefährdungsbeurteilung machen [[lkb 22]] und defekte Geräte aussortieren.\n– Beim Tragen Abstand halten, nicht laufen. Große Geräte wie Mäher bleiben bei eingewiesenen Erwachsenen [[lkb 22]].\n– Erste-Hilfe-Material bereithalten.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Regel trägt die Stunde: Spitzen und Zinken zeigen nach unten, beim Tragen und beim Ablegen.\n– Namen und Verwendung werden an echten Geräten gelernt, nicht nur an Bildern.\n\nDifferenzierung\n– Basis: drei Geräte (Pflanzschaufel, Harke, Gießkanne), Bildkarten mit Namen, Satzhilfe „Spitzen nach unten“, auf dem Blatt nur Verbinden (beim Handrechen mit Bildkarte) und Malen.\n– Erweitert: Spaten und Grabegabel dazu, Gerät nach der Arbeit auswählen, einem anderen Kind die Regel zeigen, Sternaufgabe.\n– Sprache: Jedes Gerät mit Artikel und Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Das Stempeln geht schneller mit einer zweiten erwachsenen Person. Fehlende Stempel werden in der nächsten Gartenstunde nachgeholt.\n– Die Pflege wird auf das Abstreifen der Erde verkürzt, die Sternaufgabe entfällt.\n\nSicherheit\n– Geräte erst nach der Einweisung benutzen, bis dahin liegen sie unter dem Tuch.\n– Bei der Harke im Kreis bleiben alle sitzen, danach wird sie sofort umgedreht.\n– Auf stabile Schuhe und robuste Kleidung achten, keine Flipflops [[lkb 22]].\n– Vorher eine Gefährdungsbeurteilung machen [[lkb 22]] und defekte Geräte aussortieren.\n– Beim Tragen Abstand halten, nicht laufen. Große Geräte wie Mäher bleiben bei eingewiesenen Erwachsenen [[lkb 22]].\n– Erste-Hilfe-Material bereithalten.",
   "sachanalyse": "Sicher arbeiten\n– Werkzeuge werden so benutzt, befördert und abgelegt, dass sie niemanden verletzen [[lkb 22]]\n– Eine liegen gelassene Harke, auf die jemand tritt, schlägt mit dem Stiel an den Kopf [[lkb 22]]\n– Handgeräte wie Gartenschere, Messer, Hammer und Spaten stehen bei Unfällen in Gartenberufen an der Spitze [[lkb 22]]\n– Stabile Schuhe und robuste Kleidung sind nötig, Flipflops gehören nicht in den Garten [[lkb 22]]\nDie passenden Geräte\n– Für die Auswahl zählen Alter der Kinder, Größe der Pflanzflächen und Art der Arbeit [[lkb 29–31]]\n– Kleingeräte wie Handhacke und Handgrubber eignen sich für Anfänger, größere Beete brauchen später Geräte mit Stiel [[lkb 29–31]]\n– Der Rechen, auch Harke, bereitet das Beet vor und krümelt den Boden fein [[lkb 30]]\n– Die Pflanzschaufel dient zum Pflanzen in gut gelockertem Boden [[lkb 30]]\n– Grundschulkinder brauchen wegen des Gewichts kleine Gießkannen mit etwa 2,5 bis 5 Litern [[lkb 31]]\nBenutzen und pflegen\n– Der Gebrauch der Geräte wird mit den Kindern erarbeitet und geübt [[lkb 31]]\n– Beim Hebeln sind schon viele Spaten zerbrochen, darum wird nur wenig Erde bewegt [[lkb 31]]\n– Geräte werden nach Gebrauch gründlich gereinigt, Aufhänger mit Wort und Bild halten die Ordnung [[lkb 32]]",
   "lernvoraussetzungen": "Die Kinder kennen einzelne Geräte aus dem Alltag, etwa die Gießkanne oder die Schaufel aus dem Sandkasten. Die Namen der Gartengeräte und das sichere Arbeiten damit sind für viele neu. Kurze Aufträge werden vorgelesen.",
   "lv": {
@@ -372,7 +372,7 @@
      "t": "Ein Gerät darf man einfach irgendwo ablegen."
     },
     {
-     "t": "Die Harke liegt mit den Zinken nach oben, wer darauf tritt, bekommt den Stiel an den Kopf.",
+     "t": "Es ist egal, wie herum die Harke auf dem Boden liegt.",
      "b": [
       "lkb",
       "22"

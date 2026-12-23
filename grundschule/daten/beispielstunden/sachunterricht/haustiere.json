@@ -34,7 +34,7 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit farbig markierten Zeilen und nur den drei wichtigen Angaben der Familie",
+     "basis": "mit den farbig markierten Zeilen der Familie A",
      "erw": "mit allen Angaben der Familie und einer weiteren Zeile nach eigener Wahl"
     }
    },
@@ -115,7 +115,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt eine selbst geschriebene Anzeige: „Süße Welpen, günstig und sofort!“\nFragt: „Würdet ihr hier zugreifen? Was würdet ihr vorher wissen wollen?“\nSammelt die Fragen an der Tafel und stellt die Leitfrage: Welches Tier passt zu welcher Familie?",
+    "lehrer": "Zeigt eine selbst geschriebene Anzeige: „Süße Welpen, günstig und sofort!“\nFragt: „Würdet ihr hier zugreifen? Was würdet ihr vorher wissen wollen?“\nSagt: „Niemand muss zu Hause ein Tier haben, um mitzureden.“\nSammelt die Fragen an der Tafel und stellt die Leitfrage: Welches Tier passt zu welcher Familie?",
     "kinder": "Äußern sich zur Anzeige und nennen Fragen, zum Beispiel „Wer geht mit dem Hund raus?“\nHören, dass nicht alle zu Hause ein Tier haben müssen, um mitzureden.",
     "medien": [
      {
@@ -145,7 +145,7 @@
      2,
      4
     ],
-    "lehrer": "Erklärt die Tabelle an einer Zeile: „Lest bei eurer Familie nur die Zeilen, die zu ihr passen.“\nVerteilt die Familienkarten A, B und C und berät die Gruppen.\nFragt bei C: „Was ist euch für diese Familie am wichtigsten und warum?“",
+    "lehrer": "Erklärt die Tabelle an einer Zeile: „Lest bei eurer Familie nur die Zeilen, die zu ihr passen.“\nTeilt jeder Gruppe Familie A, B oder C zu und berät die Gruppen. Gibt Basisgruppen Familie A mit farbig markierten Zeilen und die Bildkarten „Zeit“ und „Geld“.\nFragt bei C: „Was ist euch für diese Familie am wichtigsten und warum?“",
     "kinder": "Markieren in der Tabelle die passenden Zeilen, streichen ungeeignete Tiere und wählen aus.\nSchreiben die Empfehlung mit Gründen auf das zweite Blatt.",
     "medien": [
      {
@@ -224,7 +224,7 @@
     "kommentar": "Die Anzeige wird neu bewertet und macht den Lernzuwachs hörbar. Der Geschenkgedanke ist in der Weihnachts- und Osterzeit besonders wichtig."
    }
   ],
-  "material": "Für jede Gruppe: Blatt „Welches Tier passt?“, Blatt „Unsere Empfehlung“, zwei Buntstifte\nFür die Lehrkraft: Anzeige „Süße Welpen, günstig und sofort“, die drei Familienkarten groß an der Tafel",
+  "material": "Für jede Gruppe: Blatt „Welches Tier passt?“, Blatt „Unsere Empfehlung“, zwei Buntstifte\nFür die Lehrkraft: Anzeige „Süße Welpen, günstig und sofort“, die drei Familienkarten groß an der Tafel\nFür Basisgruppen: Blatt „Welches Tier passt?“ mit farbig markierten Zeilen der Familie A, Bildkarten „Zeit“ (Uhr) und „Geld“ (Münzen)",
   "notizen": "Didaktischer Schwerpunkt\n– Die Kinder entscheiden nach Bedürfnissen und Möglichkeiten statt nach Vorliebe. Körpersprache von Hund und Katze gehört in eine eigene Stunde.\n– Die Tabelle stammt aus der Haustierfibel und ist eine Orientierung, keine Regel für jedes Tier.\n– Nicht alle Kinder haben oder dürfen ein Haustier, manche haben Angst oder Allergien. Niemand muss vom eigenen Zuhause erzählen.\n\nDifferenzierung\n– Basis: Familie A, markierte Zeilen, Satzanfang.\n– Erweitert: Familie C ohne perfekte Lösung, Gegenargumente, weitere Fragen vor der Anschaffung.\n– Sprache: Die Wörter gut, mittel und nein werden vorab an einer Zeile erklärt.\n\nWenn die Zeit knapp wird\n– Nur Familie A und C vorstellen.",
   "sachanalyse": "Entscheidung für ein Haustier\n– Ein Haustier tut gut, bedeutet aber immer Verantwortung, darum klärt die Familie vorher Alltag, Zuständigkeit und Pflege [[htf 3]]\n– Drei Fragen helfen bei der Wahl: Was will ich mit dem Tier tun, wie viel Zeit und wie viel Geld haben wir [[htf 10–11]]\n– Zum Toben eignet sich laut Fibel nur der Hund, für eine halbe Stunde am Tag nur der Fisch [[htf 10–11]]\n– Je nach Alter, Rasse und Charakter kann ein Tier mehr Zeit und Geld brauchen [[htf 10–11]]\n\nBedürfnisse der Tiere\n– Kaninchen, Meerschweinchen, Ratten, Degus und Farbmäuse sind gesellig und leben zu zweit oder in Gruppen [[htf 7]] [[htf 13]] [[htf 17]]\n– Ein Hund braucht täglich Spaziergänge und lebt 12 bis 16 Jahre [[htp 1]]\n– Bei Wohnungskatzen sollte mindestens sechs Stunden am Tag ein Mensch da sein, am besten leben sie zu zweit [[htf 45]] [[htp 2]]\n– Nachtaktive Tiere wie Hamster schlafen, wenn Kinder wach sind, und passen eher zu Erwachsenen [[htf 15]] [[htf 17]]\n– Fische dürfen nur so viel bekommen, wie sie in zwei bis drei Minuten fressen [[htf 33]] [[htf 35]] [[htf 37]] [[htf 39]]\n\nVor der Anschaffung\n– Hinter Angeboten wie „süße Welpen, günstig und sofort“ stecken manchmal Kriminelle, man besucht den Anbieter zuerst [[htf 23]] [[htf 31]]\n– Kleintiere und Katzen können im Urlaub Nachbarn versorgen, Hunde kommen oft mit [[htf 7]]",
   "lernvoraussetzungen": "Die Kinder haben eigene Erfahrungen mit Tieren oder kennen Tiere aus ihrem Umfeld und Medien. Sie können eine einfache Tabelle lesen. Das Abwägen mehrerer Kriterien gleichzeitig ist für viele neu und wird an den Familienkarten angeleitet.",
@@ -447,7 +447,7 @@
     },
     {
      "anw": "Wir empfehlen dieses Tier, weil … Schreibt zwei Gründe auf.",
-     "loesung": "A: Maus oder Fisch, denn sie haben in allen passenden Zeilen „gut“. B: Hund, denn nur er passt zum Toben. C: Meerschweinchen oder Katze. Beide haben aber Zeilen mit „mittel“.",
+     "loesung": "A: Maus oder Fisch, denn sie haben in allen passenden Zeilen „gut“. B: Hund, denn nur er passt zum Toben. C: Meerschweinchen oder Katze. Beide haben Zeilen mit „mittel“, für die Katze ist zu selten jemand da.",
      "niveau": 0,
      "z": 4,
      "lin": "",

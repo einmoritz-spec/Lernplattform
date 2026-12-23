@@ -403,10 +403,10 @@
      "t": "Eine Kurbel hält von allein, man muss sie nur gut festdrehen."
     },
     {
-     "t": "Die Klinke sperrt an jedem Zahnrad in beide Richtungen. Entscheidend ist aber die schräge Zahnform."
+     "t": "Die Klinke sperrt an jedem Zahnrad gleich, die Zahnform ist egal."
     },
     {
-     "t": "Die Klinke kann beliebig herum angebaut werden. Falsch herum lässt sich die Last nicht heben."
+     "t": "Die Klinke kann beliebig herum angebaut werden."
     }
    ],
    "kons": [

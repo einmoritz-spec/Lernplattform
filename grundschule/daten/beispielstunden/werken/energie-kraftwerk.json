@@ -406,7 +406,7 @@
      "typ": "lueckentext"
     },
     {
-     "anw": "Was treibt die Anlage an? Verbinde.",
+     "anw": "Wie arbeitet die Anlage? Verbinde.",
      "text": "das Kohlekraftwerk = Dampf treibt eine Turbine an.\ndas Wasserkraftwerk = Wasser aus Flüssen oder Stauseen treibt sie an.\ndie Windenergieanlage = Der Wind treibt sie an.\ndie Solarzelle = Sie wandelt Sonnenstrahlen direkt um.",
      "reihe": [
       2,

@@ -154,7 +154,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt je Tisch Becher, Buch und Klotz bereit und erklärt: „Erst zeichnest du, wie es von oben aussieht. Dann beugst du dich darüber und prüfst.“\nHält am Ende ein Haus und einen Tisch aus Klötzen hoch und lässt von oben beschreiben.\nFragt: „Was sieht man von oben nicht mehr?“",
+    "lehrer": "Legt je Tisch Becher, kleines Spielhaus, Stuhlmodell und Spielbaum bereit, stellt einen aufgespannten Schirm an den Lehrtisch und erklärt: „Erst zeichnest du, wie es von oben aussieht. Dann beugst du dich darüber und prüfst.“\nHält am Ende ein Haus und einen Tisch aus Klötzen hoch und lässt von oben beschreiben.\nFragt: „Was sieht man von oben nicht mehr?“",
     "kinder": "Zeichnen die Ansichten von oben in die leeren Felder.\nBeugen sich über die Gegenstände, vergleichen und verbessern.\nNennen: Die Beine vom Tisch sieht man von oben nicht.",
     "medien": [
      {
@@ -163,7 +163,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Tisch: Becher, Bauklotz, kleines Spielhaus, Stuhlmodell"
+      "name": "je Tisch: Becher, kleines Spielhaus, Stuhlmodell, Spielbaum; ein Schirm"
      }
     ],
     "kommentar": "Erst zeichnen, dann wirklich von oben schauen: So prüfen die Kinder ihre Vorstellung selbst. Die Versuchsidee stammt aus dem Thema „Von oben sehen“.",
@@ -201,7 +201,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar: acht Bauklötze verschiedener Form, ein Blatt A3, Stifte"
+      "name": "je Paar: acht Bauklötze verschiedener Form, Stifte, Blatt „Unser Plan“ auf A3"
      },
      {
       "typ": "thema",
@@ -320,7 +320,7 @@
     "kommentar": "Der Vergleich sichert die Kernidee und zeigt, wer Grundriss und Seitenansicht noch verwechselt."
    }
   ],
-  "material": "Je Paar: acht Bauklötze (Quader, Würfel, Zylinder), ein Spielbaum, ein Blatt A3, Bleistift, Buntstifte\nJe Tisch: Becher, Buch, kleines Spielhaus, Stuhlmodell\nFür die Lehrkraft: großes Blatt, zwei Klötze, Dose, Tasse\nBlatt b1 und b3 für jedes Kind, Blatt b2 auf A3 vergrößert je Paar\nVorher ausprobieren: Die Klötze sollen beim Umfahren nicht wegrutschen; Holzklötze sind besser als Schaumstoff.",
+  "material": "Je Paar: acht Bauklötze (Quader, Würfel, Zylinder), Bleistift, Buntstifte\nJe Tisch: Becher, kleines Spielhaus, Stuhlmodell, Spielbaum; dazu ein Schirm zum Nachschauen\nFür die Lehrkraft: großes Blatt, zwei Klötze, Dose, Tasse\nBlätter „Von oben gesehen“ und „Welcher Plan passt?“ für jedes Kind, Blatt „Unser Plan“ auf A3 vergrößert je Paar\nVorher ausprobieren: Die Klötze sollen beim Umfahren nicht wegrutschen; Holzklötze sind besser als Schaumstoff.",
   "notizen": "Didaktischer Schwerpunkt\n– Der Kern ist die Draufsicht: Ein Plan zeigt die Grundflächen von oben. Maßstab und Himmelsrichtungen folgen später.\n– Zeichen und Zeichenerklärung entstehen aus dem Bedarf, dass andere den Plan verstehen müssen.\n\nDifferenzierung\n– Basis: weniger Klötze, fertige Zeichen zum Auswählen, echte Dinge zum Darüberbeugen und zum Nachbauen.\n– Erweitert: fünf und mehr Dinge, eigene Zeichen mit Erklärung, Wege zwischen den Häusern, Erklärung zu den falschen Plänen.\n– Sprache: Die Wörter links, rechts, vorne, hinten, über, unter, neben hängen mit Bild an der Tafel.\n– Sozial: Jedes Kind wechselt zwischen Festhalten und Umfahren.\n\nWenn die Zeit knapp wird\n– Das Blatt „Welcher Plan passt?“ wird Einstieg der nächsten Stunde.",
   "sachanalyse": "Draufsicht und Grundriss\n– Umfährt man Klötze auf dem Papier darunter, wird aus dem Raum ein Grundriss [[huetterm98 19]]\n– Zeichnen Kinder ohne Vorgaben, mischen sie je nach Alter Grundriss und Seitenansicht: die Grundfläche eher von oben, das Aufgestellte eher von der Seite [[huetterm98 19]]\n– Seitenansichten verdecken, was dahinter liegt, und zeigen nur eine Seite [[huetterm98 19]]\n– Die Vogelschaukarte ist vom Grundriss zu unterscheiden: Sie zeigt das Gelände auf einer schrägen Bildebene [[spektvogel]]\n\nPlan und Karte\n– Eine Karte ist ein Modell aus Zeichen: Sie zeigt einen Teil der Erde verkleinert und vereinfacht [[spkar]]\n– Titel, Legende und Maßstab sind neben dem Kartenbild die wichtigsten Teile; die Legende erklärt die Zeichen [[spleg]]\n– Kinder lernen Karten schrittweise lesen, vom Schulzimmer über das Schulgelände bis zum Wohnviertel [[adaraum18 206]]\n– Kinder zeichnen den Plan eines bekannten Raums, etwa des Schulhofs oder des Wohnviertels [[lpslsa26 24]]\n\nWas Kinder mitbringen\n– Den Blick von oben können sich viele gut vorstellen, ihn zu zeichnen fällt schwerer [[adaraum18 202]]\n– In einem unbekannten Raum orientiert man sich zuerst an Landmarken, mit Erfahrung kommen Wege und nach und nach ein Überblick dazu [[adaraum18 199]]\n– Dass eine Karte verkleinert ist, verstehen Kinder leicht, etwa von Spielautos her [[huetterm98 20]]",
   "lernvoraussetzungen": "Die Kinder kennen Lagewörter wie neben, vor und hinter aus dem Alltag und haben mit Bauklötzen gebaut. Umfahren und Zeichnen mit dem Stift gelingt den meisten. Den Blick von oben als Zeichenregel kennen sie noch nicht.",
@@ -508,7 +508,7 @@
     },
     {
      "anw": "Was ist bei den anderen Plänen falsch?",
-     "loesung": "Bei A sieht man die Dose von der Seite. Bei C sind links und rechts vertauscht.",
+     "loesung": "Bei A ist der runde Klotz von der Seite gezeichnet. Bei C sind links und rechts vertauscht.",
      "niveau": 3,
      "z": 3,
      "lin": "4",

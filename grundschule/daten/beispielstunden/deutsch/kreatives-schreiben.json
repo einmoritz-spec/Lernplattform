@@ -1,0 +1,442 @@
+{
+ "thema": "deutsch/kreatives-schreiben",
+ "titel": "Welcher Satz darf dreimal klingen? Unser Ding-Rondell",
+ "kurz": "Die Kinder untersuchen einen Gegenstand aus der Wundertüte, entdecken den Bauplan des Rondells und schreiben ihr eigenes Gedicht mit einem wiederkehrenden Satz.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Zu einem Schreibanlass erste eigene Schreibideen entwickeln",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "erste eigene Schreibideen entwickeln"
+   }
+  },
+  "grobziel2": "Sätze umstellen und sprachliche Wirkungen entdecken",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Sätze umstellen und sprachliche Wirkungen entdecken"
+   }
+  },
+  "kinderziel": "Heute machen wir aus einem kleinen Ding ein Gedicht, in dem ein Satz dreimal klingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe eines Gegenstands aus der Wundertüte",
+     "mass": "in eigenen Wörtern",
+     "inhalt": "mindestens drei Sinneseindrücke zu ihrem Gegenstand",
+     "op": "notieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher und mindestens zwei Sinnen",
+     "erw": "mit allen Sinnen und einem eigenen Gedanken zum Gegenstand"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Umstellen der Satzstreifen",
+     "mass": "an einem Beispiel",
+     "inhalt": "die Wirkung der wiederkehrenden ersten Zeile",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Satz klingt …“ und durch Mitsprechen der Wiederholung",
+     "erw": "mit einer Begründung, warum eine andere Reihenfolge anders wirkt"
+    },
+    "quelle": {
+     "id": "th26-d-experimentieren",
+     "t": "Sätze umstellen und sprachliche Wirkungen entdecken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe ihrer gesammelten Wörter",
+     "mass": "nach dem Bauplan mit drei gleichen Zeilen",
+     "inhalt": "ein eigenes Rondell",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen und höchstens vier Wörtern je Zeile",
+     "erw": "mit einer selbst begründeten Schlusszeile, die überrascht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: die Wundertüte",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt einen zugebundenen Stoffbeutel in die Mitte und wartet. Lässt ein Kind blind hineinfassen.\nFragt: „Was fühlst du? Sag noch nicht, was es ist.“\nHolt den Stein heraus und fragt: „Was kannst du noch über ihn herausfinden?“\nSagt das Ziel: „Heute wird aus so einem Ding ein Gedicht.“",
+    "kinder": "Fühlen nacheinander und beschreiben, zum Beispiel „kalt“, „glatt“, „schwer“.\nRaten den Gegenstand erst danach.\nNennen weitere Wege: ansehen, daran riechen, damit klopfen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wundertüte (Stoffbeutel) mit Stein, Feder, Muschel, Kastanie, Zapfen und altem Schlüssel"
+     }
+    ],
+    "kommentar": "Der Gegenstand in der Hand liefert Wörter, die nicht erfunden werden müssen. Auch Kinder mit wenig Ideen haben so sofort etwas zu sagen.",
+    "kommentarAp": "Das Geheimnis im Beutel weckt Neugier. Jede Wahrnehmung ist richtig, niemand kann sich blamieren."
+   },
+   {
+    "phase": "Sammelphase: mit allen Sinnen",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Schreiben"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt jedes Kind einen Gegenstand ziehen und gibt das Blatt „Mein Ding“ aus.\nSagt: „Untersuche dein Ding. Schreibe in jede Zeile ein oder zwei Wörter.“\nFragt bei Stockungen: „Wie klingt es, wenn du es auf den Tisch legst? Woran erinnert es dich?“",
+    "kinder": "Sehen, fühlen, hören und riechen am Gegenstand.\nSchreiben Wörter in die Tabelle, zum Beispiel „braun, glänzt“ oder „leise, weich“.\nZeigen dem Partnerkind ein Wort am Gegenstand.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "für jedes Kind ein kleiner Gegenstand aus der Wundertüte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst sammeln, dann schreiben: Beim Gedicht können die Kinder auf ihre Wörter zurückgreifen und müssen nicht gleichzeitig suchen und bauen. Wörter genügen, Sätze entstehen später.",
+    "kommentarAp": "Jedes Kind hat sein eigenes Ding und arbeitet im eigenen Tempo. Das Zeigen am Gegenstand gibt ein erstes, kleines Publikum.",
+    "auftrag": [
+     "8 Minuten",
+     "Untersuche dein Ding und sammle Wörter.",
+     "Zuerst allein, dann zeigst du deinem Partnerkind ein Wort.",
+     "Wortspeicher unter der Tabelle",
+     "Fertig, wenn mindestens drei Zeilen gefüllt sind.",
+     "Dein Partnerkind prüft ein Wort am Ding.",
+     "Blatt „Mein Ding“"
+    ]
+   },
+   {
+    "phase": "Entdeckungsphase: der Bauplan",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest das Stein-Rondell vor: „Mein Stein ist kalt. Er ist grau. Er hat einen weißen Streifen. Mein Stein ist kalt. Er liegt schwer in der Hand. Er klackt auf dem Tisch. Mein Stein ist kalt. Jetzt wärme ich ihn.“\nHängt die acht Zeilen als Satzstreifen auf und fragt: „Was fällt euren Ohren auf?“\nNummeriert mit den Kindern und markiert die Zeilen 1, 4 und 7.\nVertauscht zwei andere Streifen, liest neu und fragt: „Was ändert sich? Was bleibt?“\nSetzt statt „Mein Stein ist kalt.“ den Satz „Er ist grau.“ an die drei Stellen und fragt: „Welcher Satz darf bei dir dreimal klingen?“",
+    "kinder": "Hören zu und sprechen den wiederkehrenden Satz leise mit.\nStellen fest: „Ein Satz kommt dreimal.“\nVergleichen die Fassungen, zum Beispiel „Jetzt ist das Grau wichtig“ oder „Der Schluss ist anders“.\nSagen, dass der wiederholte Satz besonders im Ohr bleibt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "acht Satzstreifen mit dem Stein-Rondell, Magnete"
+     }
+    ],
+    "kommentar": "Die Kinder entdecken den Bauplan mit den Ohren, statt ihn erklärt zu bekommen. Das Umstellen zeigt, dass die Reihenfolge und die Wiederholung die Wirkung verändern. Daraus folgt die wichtigste Entscheidung beim eigenen Gedicht: Welcher Satz ist mir so wichtig, dass er wiederkommt?",
+    "kommentarAp": "Mitsprechen und Umhängen beteiligen alle. Die Kinder erleben Sprache als etwas, mit dem man spielen darf."
+   },
+   {
+    "phase": "Schreibphase",
+    "min": 13,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt das Blatt „Mein Rondell“ aus und zeigt: „Zuerst deinen Lieblingssatz in Zeile 1, 4 und 7. Dann die anderen Zeilen.“\nSagt: „Es muss sich nicht reimen. Wenn du ein Wort nicht schreiben kannst, schreibe, wie du es hörst.“\nSpielt leise ruhige Musik und hilft einzelnen Kindern beim Auswählen: „Lies mir deine Wörter vor. Welches gefällt dir am besten?“",
+    "kinder": "Wählen aus ihren Wörtern und bilden kurze Sätze.\nSchreiben den Lieblingssatz dreimal und ergänzen die übrigen Zeilen.\nLesen ihr Rondell flüsternd und finden eine Überschrift.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeiger"
+     }
+    ],
+    "kommentar": "Die feste Form begrenzt die Aufgabe: Fünf verschiedene Sätze genügen, drei Zeilen sind schon bekannt. Rechtschreibung wird jetzt nicht korrigiert, damit die Idee Vorrang hat [[wag14]].",
+    "kommentarAp": "Ruhe und Musik schaffen eine Schreibstimmung. Wer fertig ist, schmückt das Blatt mit der Form des Gegenstands.",
+    "auftrag": [
+     "13 Minuten",
+     "Schreibe dein Rondell. Zeile 1, 4 und 7 sind gleich.",
+     "Allein",
+     "Blatt „Mein Ding“, Satzanfänge oben auf dem Blatt",
+     "Fertig, wenn alle acht Zeilen und die Überschrift dastehen.",
+     "Lies flüsternd: Hörst du deinen Satz dreimal?",
+     "Blatt „Mein Rondell“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt einen „Dichterstuhl“ auf. Sagt: „Wer mag, liest vor. Den wiederkehrenden Satz sprechen wir beim letzten Mal alle mit.“\nFragt nach jedem Gedicht: „Welches Bild hattest du im Kopf?“\nFragt zum Schluss: „Warum hast du gerade diesen Satz dreimal genommen?“\nSammelt die Gedichte für eine Wand mit den Gegenständen.",
+    "kinder": "Lesen freiwillig vor und legen ihr Ding vor sich.\nSprechen die letzte Wiederholung mit und nennen, was sie gesehen oder gefühlt haben.\nBegründen ihre Wahl, zum Beispiel „Weil meine Feder wirklich so leicht ist“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stuhl als Dichterstuhl, Gegenstände aus der Wundertüte"
+     }
+    ],
+    "kommentar": "Die Rückmeldung richtet sich auf die Wirkung, nicht auf Fehler. Die Frage nach dem Lieblingssatz macht die Entscheidung bewusst, um die es in dieser Stunde ging.",
+    "kommentarAp": "Vorlesen ist freiwillig [[wag14]]. Die Wand würdigt alle Texte, auch die nicht vorgelesenen. Benotet wird nicht."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Hilfe eines Gegenstands aus der Wundertüte in eigenen Wörtern mindestens drei Sinneseindrücke zu ihrem Gegenstand notieren.",
+   "Die Schülerinnen und Schüler können beim Umstellen der Satzstreifen an einem Beispiel die Wirkung der wiederkehrenden ersten Zeile beschreiben.",
+   "Die Schülerinnen und Schüler können mit Hilfe ihrer gesammelten Wörter nach dem Bauplan mit drei gleichen Zeilen ein eigenes Rondell schreiben."
+  ],
+  "material": "Für jedes Kind: Blatt „Mein Ding“, Blatt „Mein Rondell“, ein kleiner Gegenstand (Stein, Feder, Muschel, Kastanie, Zapfen, alter Schlüssel)\nFür die Klasse: Stoffbeutel als Wundertüte, acht Satzstreifen mit dem Stein-Rondell, Magnete, ein Stuhl als Dichterstuhl, leise Instrumentalmusik\nWerkzeuge der App: Timer und Lautstärke-Anzeiger\nVorher: Satzstreifen schreiben, Gegenstände ohne scharfe Kanten auswählen",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: In einem Gedicht darf ein Satz wiederkommen, und dadurch wird er wichtig.\n– Das Rondell hat hier acht Zeilen. Die erste Zeile kehrt als vierte und siebte wieder. Reimen muss es sich nicht.\n\nDifferenzierung\n– Basis: Wortspeicher, Satzanfänge, sehr kurze Sätze. Die Lehrkraft schreibt auf Wunsch den Lieblingssatz vor, das Kind schreibt ihn zweimal ab.\n– Erweitert: eine Schlusszeile, die überrascht, und ein gemaltes Bild mit einem selbst erfundenen Wort.\n– Sprache: Gegenstand und Wort liegen zusammen. Wörter dürfen zuerst gesagt oder gezeigt werden.\n\nWenn die Zeit knapp wird\n– Beim Bauplan entfällt das Austauschen des wiederholten Satzes. Unfertige Rondelle werden in der nächsten freien Schreibzeit beendet.\n\nSicherheit\n– Nur saubere Gegenstände ohne scharfe Kanten verwenden. Kleine Teile bleiben auf dem Tisch.",
+  "sachanalyse": "Schreiben als Spiel mit Sprache\n– Beim Schreiben gehen Kinder kreativ und gestaltend mit Sprache um [[kmkdp22 13]]\n– Texte, Bilder oder Musik können zum Schreiben anregen [[kmkdp22 15]]\nRegeln und Würdigung\n– Beim kreativen Schreiben bleiben Rechtschreib- und Grammatikregeln zunächst außen vor [[wag14]]\n– Die entstandenen Texte werden nicht benotet [[wag14]]\n– Sie werden durch eine angemessene Präsentation gewürdigt [[wag14]]\n– Ob ein Kind seinen Text vorliest, entscheidet es selbst [[wag14]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Sätze aufschreiben, auch wenn die Rechtschreibung noch unsicher ist. Sie kennen Wörter für Farben und Eigenschaften und können im Sitzkreis zuhören. Eine feste Gedichtform mit Wiederholung ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Satz aufschreiben",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Wörter für Eigenschaften mündlich verwenden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "beim Vorlesen genau zuhören",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Zeit lang ruhig allein arbeiten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Gedicht muss sich reimen."
+    },
+    {
+     "t": "Zweimal dasselbe zu schreiben ist ein Fehler."
+    },
+    {
+     "t": "Beim Aufschreiben muss gleich alles richtig geschrieben sein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortspeicher und Satzanfänge auf den Blättern anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Überraschende Schlusszeile und erfundene Wörter für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Eigenschaftswörter am Gegenstand zeigen und mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gegenstände vorab abzählen und nach der Stunde einsammeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Ding",
+   "s": {
+    "titel": "Mein Ding",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Untersuche dein Ding. Schreibe in jede Zeile ein oder zwei Wörter.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "So prüfe ich",
+       "Meine Wörter"
+      ],
+      [
+       "Ich **sehe** …",
+       ""
+      ],
+      [
+       "Ich **fühle** …",
+       ""
+      ],
+      [
+       "Ich **höre** …",
+       ""
+      ],
+      [
+       "Ich **rieche** …",
+       ""
+      ],
+      [
+       "Ich **denke** an …",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 17,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "senk": "oben",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "Wortspeicher",
+     "text": "braun · grau · weiß · spitz · rund · glatt · rau\nhart · weich · leicht · schwer · kalt · warm\nleise · laut · es klackt · es raschelt",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Für Schnelle: Male dein Ding und schreibe ein besonders schönes Wort dazu.",
+     "loesung": "Zum Beispiel: ein gemalter Zapfen mit dem Wort „knisterbraun“.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Rondell",
+   "s": {
+    "titel": "Mein Rondell",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "titel": "So baust du dein Rondell",
+     "text": "Zeile **1**, **4** und **7** sind derselbe Satz.\nSo kannst du anfangen: **Mein … ist …** · **Er / Sie / Es ist …** · **Ich …**",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe dein Rondell. Beginne mit deinem Lieblingssatz.",
+     "art": "rondell",
+     "kehr": "",
+     "thema": "",
+     "wort": "HERBST",
+     "zeilen": 8,
+     "hilfen": true,
+     "lupe": [],
+     "wortspeicher": "",
+     "beispiel": "Der Stein\nMein Stein ist kalt.\nEr ist grau.\nEr hat einen weißen Streifen.\nMein Stein ist kalt.\nEr liegt schwer in der Hand.\nEr klackt auf dem Tisch.\nMein Stein ist kalt.\nJetzt wärme ich ihn.",
+     "lin": "2",
+     "typ": "schreibplan"
+    }
+   ]
+  }
+ ]
+}

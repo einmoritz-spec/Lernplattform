@@ -170,12 +170,12 @@
     "tz": [
      3
     ],
-    "lehrer": "Füllt ein schmales, durchsichtiges Gefäß halb voll und klebt einen Streifen an den Wasserstand.\nFragt: „Was passiert mit dem Wasser, wenn ich die Kugel hineinlege?“ Legt die Kugel aus 200 g Knete an einem Faden hinein und markiert den neuen Stand.\nSagt: „Die Kugel braucht Platz. Sie drückt Wasser weg, und das Wasser steigt.“",
+    "lehrer": "Füllt ein durchsichtiges Gefäß, möglichst schmal, aber breit genug für das Boot, halb voll und klebt einen Streifen an den Wasserstand.\nFragt: „Was passiert mit dem Wasser, wenn ich die Kugel hineinlege?“ Legt die Kugel aus 200 g Knete an einem Faden hinein und markiert den neuen Stand.\nSagt: „Die Kugel braucht Platz. Sie drückt Wasser weg, und das Wasser steigt.“",
     "kinder": "Vermuten erst allein, dann zu zweit.\nBeobachten den höheren Wasserstand und beschreiben ihn mit „Die Kugel drückt Wasser weg“.\nÜberlegen, was beim Boot passieren könnte.",
     "medien": [
      {
       "typ": "frei",
-      "name": "schmales durchsichtiges Gefäß, Klebestreifen, Kugel aus 200 g Knete am Faden"
+      "name": "durchsichtiges Gefäß, in das das Boot passt, Klebestreifen, Kugel aus 200 g Knete am Faden"
      }
     ],
     "kommentar": "Zuerst wird die Verdrängung sichtbar, erst danach geht es um das Schwimmen: Diese Reihenfolge hilft nachweislich beim Verstehen [[kleickm12 10]]."
@@ -267,7 +267,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt den Lückentext und die beiden Sternaufgaben vor und zeigt für die Sternaufgabe mit drei Sternen eine dickwandige Porzellandose mit Deckel, die sinkt.\nLässt die Aufgabe nach eigener Wahl bearbeiten.",
+    "lehrer": "Stellt den Lückentext und die drei Sternaufgaben vor und zeigt für die Sternaufgabe mit drei Sternen eine dickwandige Porzellandose mit Deckel, die sinkt.\nLässt die Aufgabe nach eigener Wahl bearbeiten.",
     "kinder": "Füllen den Lückentext aus und wählen eine Sternaufgabe.\nVergleichen ihre Antwort mit dem Nachbarkind.",
     "medien": [
      {
@@ -316,7 +316,7 @@
     "kommentar": "Der Vergleich mit der ersten Wahl macht den Lernweg sichtbar. Wer noch bei Motor oder Luft bleibt, bekommt in der nächsten Stunde einen eigenen Versuch."
    }
   ],
-  "material": "Für die Lehrkraft: Wanne, schmales durchsichtiges Gefäß, Klebestreifen in zwei Farben, 200 g Knete (erst Kugel, dann Boot), Faden, Porzellandose mit Deckel, Bild eines Schiffs\nFür jede Tischgruppe: Wanne mit Wasser, gleich viel Knete (etwa 100 g), 30 Murmeln, Handtuch, Rollenkarten\nBlätter: „Warum schwimmt das Schiff?“, „Unser Boot aus Knete“ und „Warum schwimmt das Boot?“ je Kind\nVorher ausprobieren: Die Kugel sinkt, das Boot schwimmt, und der Wasserstand steigt beim Boot sichtbar höher.",
+  "material": "Für die Lehrkraft: Wanne, durchsichtiges Gefäß (möglichst schmal, aber breit genug für das Boot), Klebestreifen in zwei Farben, 200 g Knete (erst Kugel, dann Boot), Faden, Porzellandose mit Deckel, Bild eines Schiffs\nFür jede Tischgruppe: Wanne mit Wasser, gleich viel Knete (etwa 100 g), 30 Murmeln, Handtuch, Rollenkarten\nBlätter: „Warum schwimmt das Schiff?“, „Unser Boot aus Knete“ und „Warum schwimmt das Boot?“ je Kind\nVorher ausprobieren: Die Kugel sinkt, das Boot schwimmt, und der Wasserstand steigt beim Boot sichtbar höher.",
   "notizen": "Didaktischer Schwerpunkt\n– Ein einziger Gedanke: Das Boot drückt mehr Wasser weg als die Kugel. Material, Dichte und Auftriebskraft sind eigene Stunden.\n– Die Verdrängung kommt vor dem Schwimmen [[kleickm12 10]].\n– Die Kinder sagen „Wasser wegdrücken“ statt „leichter“ oder „Luft“.\n\nDifferenzierung\n– Basis: Bootsbild, Tippkarte, Rollenkarten, Lückentext mit Wortspeicher.\n– Erweitert: Voraussagen vor dem Bauen, Aufgaben mit zwei und drei Sternen, Porzellandose.\n– Sprache: Wasserstand, höher, wegdrücken, sinken und schwimmen hängen mit Bild an der Tafel.\n\nSicherheit\n– Wasser auf dem Boden sofort aufwischen, Rutschgefahr; Handtücher bereitlegen.\n– Murmeln nicht in den Mund nehmen.\n\nWenn die Zeit knapp wird\n– Zwei statt drei Boote bauen; die Porzellandose in die nächste Stunde verlegen.",
   "sachanalyse": "Verdrängung und Auftrieb\n– Ein eingetauchter Gegenstand verdrängt Wasser und wird nach oben gedrückt [[leiau]]\n– Die Auftriebskraft ist so groß wie die Gewichtskraft des verdrängten Wassers, das besagt das Gesetz des Archimedes [[leiau]]\n– Wie viel Wasser verdrängt wird, hängt vom Volumen des eingetauchten Teils ab, nicht vom Gewicht [[moelsw 21]]\n– Ein Schiff aus Metall verdrängt mehr Wasser als ein gleich schwerer Metallwürfel [[moelsw 22]]\nForm, Boot und Schiff\n– Eine Kugel aus Knete sinkt, zum Boot geformt schwimmt sie, obwohl sie gleich schwer geblieben ist [[moelsw 25]]\n– Ein Boot schwimmt, wenn das verdrängte Wasser so schwer ist wie das Boot [[moelsw 25]]\n– Ein Stahlschiff schwimmt, weil es hohl ist und im Mittel leichter als gleich viel Wasser [[leist]]\n– Ein Schiff sinkt so tief ein, bis das verdrängte Wasser so schwer ist wie das Schiff [[leist]]\n– Ein Quader aus Stahl geht dagegen unter [[leist]]\nWas Kinder mitbringen\n– Viele Kinder nehmen an, dass schwere Körper mehr Wasser verdrängen als leichte [[moelsw 21]]\n– Beim Eisenschiff nennen sie Kapitän, Motor, spitze Form oder Luft; die Erklärung mit der Luft hält sich am längsten [[moelsw 35]]\n– Eine dickwandige Porzellandose mit Deckel enthält Luft und sinkt trotzdem [[moelsw 35]]\n– Widersprechende Ergebnisse passen Kinder oft an ihre Vorstellung an, statt sie aufzugeben [[sodkoe11 22]]",
   "lernvoraussetzungen": "Die Kinder haben Erfahrungen mit Schwimmen und Sinken in der Badewanne und kennen die Wörter schwimmen und sinken. Dass ein Gegenstand Wasser wegdrückt, ist vielen nicht bewusst. Arbeiten in Gruppen mit Wasser kennen sie aus früheren Versuchen.",

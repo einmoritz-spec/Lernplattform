@@ -25,7 +25,7 @@
      "subj": "Der Schüler",
      "bed": "mit den vier Brillenkarten",
      "mass": "richtig",
-     "inhalt": "die drei Bereiche der Nachhaltigkeit und die Menschen später",
+     "inhalt": "die vier Blickwinkel Umwelt, Wirtschaft, Menschen heute und Menschen später",
      "op": "beschreiben"
     },
     "th": [
@@ -370,7 +370,7 @@
    "erT": ""
   },
   "ziele": [
-   "Der Schüler kann mit den vier Brillenkarten richtig die drei Bereiche der Nachhaltigkeit und die Menschen später beschreiben.",
+   "Der Schüler kann mit den vier Brillenkarten richtig die vier Blickwinkel Umwelt, Wirtschaft, Menschen heute und Menschen später beschreiben.",
    "Der Schüler kann aus der Sicht der eigenen Brille nachvollziehbar Vorteile und Probleme der drei Pläne vergleichen.",
    "Der Schüler kann im Gemeinderat begründet eine eigene Position zur Zukunft der Wiese formulieren.",
    "Der Schüler kann am gewählten Plan ehrlich einen Zielkonflikt benennen."
@@ -485,7 +485,7 @@
     },
     {
      "anw": "Begründe mit mindestens zwei Brillen.",
-     "loesung": "Umwelt: Obstbäume geben Futter für Insekten. Menschen später: Der Boden wird nicht zugebaut.",
+     "loesung": "Umwelt: Obstbäume geben Futter für Insekten. Menschen später: Die Obstbäume tragen auch in vielen Jahren noch Früchte.",
      "niveau": 2,
      "z": 4,
      "lin": "",

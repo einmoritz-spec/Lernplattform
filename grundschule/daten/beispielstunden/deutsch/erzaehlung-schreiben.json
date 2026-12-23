@@ -127,7 +127,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt eine Taschenlampe in die Mitte und erzählt Fassung A, schnell und ohne Pause: „Die Kellertür war offen. Ich ging hinunter. Da war eine Katze. Dann ging ich wieder hoch.“\nErzählt danach Fassung B, langsam und leise: „Die Kellertür stand einen Spalt offen. Ich nahm die Taschenlampe. Stufe für Stufe schlich ich hinunter. Da! Ein Kratzen. Ist das ein Einbrecher?, dachte ich. Mein Herz klopfte bis zum Hals. „Ist da jemand?“, flüsterte ich. Hinter der Kiste bewegte sich etwas. Dann sah ich zwei grüne Augen. Es war nur Minka, die Katze der Nachbarn.“\nFragt: „Beide Male passiert dasselbe. Warum hält man bei der zweiten Geschichte den Atem an?“\nSchreibt das Kinderziel an die Tafel.",
+    "lehrer": "Stellt eine Taschenlampe in die Mitte und erzählt Fassung A, schnell und ohne Pause: „Die Kellertür war offen. Ich ging hinunter. Da war eine Katze. Dann ging ich wieder hoch.“\nErzählt danach Fassung B, langsam und leise: „Die Kellertür stand einen Spalt offen. Ich nahm die Taschenlampe. Stufe für Stufe schlich ich hinunter. Da! Ein Kratzen. Ist das ein Einbrecher?, dachte ich. Mein Herz klopfte bis zum Hals. ‚Ist da jemand?‘, flüsterte ich. Hinter der Kiste bewegte sich etwas. Dann sah ich zwei grüne Augen. Es war nur Minka, die Katze der Nachbarn.“\nFragt: „Beide Male passiert dasselbe. Warum hält man bei der zweiten Geschichte den Atem an?“\nSchreibt das Kinderziel an die Tafel.",
     "kinder": "Hören zu und vergleichen die beiden Fassungen.\nNennen Mittel, zum Beispiel „Sie hat langsam erzählt“, „Man hört das Kratzen“, „Das Herz klopft“, „Jemand flüstert etwas“.\nLesen das Ziel vor.",
     "medien": [
      {
@@ -246,7 +246,7 @@
      3
     ],
     "lehrer": "Gibt das Schreibblatt aus und zeigt die Zeitlupen-Karte: „An der Stelle mit dem Höhepunkt wird die Uhr langsam.“\nSchaltet Ruhe ein und legt den Lautstärke-Anzeiger auf Flüstern.\nBietet Kindern mit wenig Schreiberfahrung an, ihren Anfang zuerst an einem Ruhetisch zu erzählen. Fragt einzeln: „Was hörst du dort unten?“",
-    "kinder": "Schreiben die Geschichte nach ihrem Plan im Präteritum.\nBauen beim Höhepunkt mindestens drei Zeitlupen-Fragen ein.\nMarkieren unsichere Wörter mit einem Punkt und schreiben weiter.",
+    "kinder": "Schreiben die Geschichte nach ihrem Plan im Präteritum.\nSchreiben am Höhepunkt mindestens fünf Sätze (mit Hilfe mindestens drei) und bauen mindestens drei Zeitlupen-Fragen ein.\nMarkieren unsichere Wörter mit einem Punkt und schreiben weiter.",
     "medien": [
      {
       "typ": "blatt",
@@ -271,7 +271,7 @@
     "kommentarAp": "Ein ruhiger Raum und der Ruhetisch ermöglichen jedem Kind, im eigenen Tempo zu arbeiten. Kurze Rückfragen ermutigen, ohne die Idee zu übernehmen.",
     "auftrag": [
      "28 Minuten",
-     "Schreibe deine Geschichte nach dem Plan. Am Höhepunkt: Zeitlupe.",
+     "Schreibe deine Geschichte nach dem Plan. Am Höhepunkt: Zeitlupe mit mindestens fünf Sätzen, mit Hilfe mindestens drei.",
      "Allein, ein Partnerkind hilft nur bei Fragen leise",
      "Zeitlupen-Karte, Satzanfänge und Wortspeicher auf dem Blatt",
      "Fertig, wenn Einleitung, Höhepunkt, Schluss und Überschrift dastehen.",

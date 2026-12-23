@@ -253,7 +253,7 @@
      4
     ],
     "lehrer": "Zeigt: „Die kleinen Winkel ausschneiden, dann in die große Figur legen. Keine Lücken, nichts übereinander.“\nFragt an den Tischen: „Wie viele passen? Wie habt ihr sie gedreht?“\nGibt bei Schwierigkeiten den ersten Winkel vor.\nRegt schnelle Paare an, mit zwei Winkeln ein Rechteck zu legen und ein Parkett zu zeichnen.",
-    "kinder": "Schneiden je vier Winkel aus und legen sie in die große Figur.\nDrehen die Winkel, bis alles bedeckt ist, und zählen: vier Stück.\nSchreiben auf, wie viele passen, und vergleichen mit der Vermutung.\nSchnelle Paare legen ein Parkett aus Rechtecken und zeichnen es.",
+    "kinder": "Schneiden die Winkel aus und legen sie in die große Figur.\nDrehen die Winkel, bis alles bedeckt ist, und zählen: vier Stück, zwei Winkel bleiben übrig.\nSchreiben auf, wie viele passen, und vergleichen mit der Vermutung.\nSchnelle Paare legen ein Parkett aus Rechtecken und zeichnen es.",
     "medien": [
      {
       "typ": "blatt",
@@ -528,7 +528,7 @@
    },
    "bs": [
     {
-     "anw": "Schneide die vier kleinen Winkel aus und lege die große Figur damit aus.",
+     "anw": "Schneide die kleinen Winkel aus und lege die große Figur damit aus. Es dürfen Winkel übrig bleiben.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -536,7 +536,7 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%20142%22%20width%3D%22720%22%20height%3D%22568%22%3E%3Cpolygon%20points%3D%2250%2C6%2090%2C6%2090%2C46%20130%2C46%20130%2C86%2050%2C86%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cpolygon%20points%3D%223%2C98%2023%2C98%2023%2C118%2043%2C118%2043%2C138%203%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3Cpolygon%20points%3D%2247%2C98%2067%2C98%2067%2C118%2087%2C118%2087%2C138%2047%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3Cpolygon%20points%3D%2291%2C98%20111%2C98%20111%2C118%20131%2C118%20131%2C138%2091%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3Cpolygon%20points%3D%22135%2C98%20155%2C98%20155%2C118%20175%2C118%20175%2C138%20135%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%20142%22%20width%3D%22720%22%20height%3D%22568%22%3E%3Cpolygon%20points%3D%2250%2C6%2090%2C6%2090%2C46%20130%2C46%20130%2C86%2050%2C86%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cpolygon%20points%3D%223%2C98%2023%2C98%2023%2C118%2043%2C118%2043%2C138%203%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3Cpolygon%20points%3D%2247%2C98%2067%2C98%2067%2C118%2087%2C118%2087%2C138%2047%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3Cpolygon%20points%3D%2291%2C98%20111%2C98%20111%2C118%20131%2C118%20131%2C138%2091%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3Cpolygon%20points%3D%22135%2C98%20155%2C98%20155%2C118%20175%2C118%20175%2C138%20135%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3Cpolygon%20points%3D%223%2C26%2023%2C26%2023%2C46%2043%2C46%2043%2C66%203%2C66%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3Cpolygon%20points%3D%22137%2C26%20157%2C26%20157%2C46%20177%2C46%20177%2C66%20137%2C66%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3C/svg%3E",
      "ratio": 0.7889,
      "breite": 100,
      "align": "mitte",
@@ -545,7 +545,7 @@
      "typ": "bild"
     },
     {
-     "anw": "So viele kleine Winkel passen hinein. Die Fläche ist … mal so groß, weil …",
+     "anw": "Wie viele kleine Winkel passen hinein? Schreibe: Die Fläche ist … mal so groß, weil …",
      "loesung": "4 kleine Winkel passen hinein. Die Fläche ist viermal so groß, weil aus jedem Kästchen vier Kästchen werden.",
      "niveau": 2,
      "z": 2,

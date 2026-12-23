@@ -108,7 +108,7 @@
     "diff": {
      "an": true,
      "basis": "mit den Fragen mit einem Stern",
-     "erw": "mit den Fragen mit drei Sternen zum Grundwasser"
+     "erw": "mit der Frage mit drei Sternen und einer eigenen Frage"
     }
    },
    {
@@ -202,8 +202,7 @@
     ],
     "ort": "Tischgruppen",
     "methoden": [
-     "Textarbeit",
-     "Gruppenpuzzle"
+     "Textarbeit"
     ],
     "tz": [
      2,
@@ -235,7 +234,7 @@
       "name": "Gruppen bilden"
      }
     ],
-    "kommentar": "Feste Aufgaben und Reihenfolge sorgen dafür, dass jedes Kind aktiv ist und alle vier Strategien übt [[lsb 44, 45]].",
+    "kommentar": "Feste Aufgaben und Reihenfolge sorgen dafür, dass jedes Kind aktiv ist. In jedem Abschnitt kommen alle vier Strategien vor, und jedes Kind übt bei drei Abschnitten drei davon selbst [[lsb 44, 45]].",
     "kommentarAp": "Jede Person hat eine klare Aufgabe, deshalb muss niemand um Gehör kämpfen. Die Gruppenleitung achtet auf Reihenfolge und Ruhe.",
     "auftrag": [
      "28 Minuten",
@@ -281,7 +280,7 @@
      4
     ],
     "lehrer": "Erklärt: „Antwortet allein und schreibt bei jeder Antwort die Zeile dazu, wo ihr sie gefunden habt.“\nZeigt, wie eine Zeilennummer notiert wird.\nPrüft die Stellen: Frage 1 in Zeile 3 und 4, Frage 2 in Zeile 5 und 6, Frage 3 in Zeile 8, Frage 4 in Zeile 3, Frage 5 in Zeile 9, Frage 6 in Zeile 11 und 12, Frage 7 in Zeile 9.\nBegleitet Kinder, die Zeit brauchen, liest gemeinsam den passenden Abschnitt und fragt: „In welcher Zeile steht es?“",
-    "kinder": "Beantworten die Fragen und notieren die Zeile.\nVergleichen mit dem Partnerkind und zeigen die Stelle im Text.\nSchnelle Kinder lösen die Aufgaben mit drei Sternen und stellen eine eigene Frage.",
+    "kinder": "Beantworten die Fragen und notieren die Zeile.\nVergleichen mit dem Partnerkind und zeigen die Stelle im Text.\nSchnelle Kinder lösen die Frage mit drei Sternen und stellen eine eigene Frage.",
     "medien": [
      {
       "typ": "blatt",
@@ -332,7 +331,7 @@
    }
   ],
   "material": "Für jedes Kind: Fragenblatt „Das Wasser ist immer unterwegs“ (Text mit Fragen), Bleistift\nFür jede Gruppe: ein Satz Strategiekarten (ausgeschnitten), ein Gruppenprotokoll\nFür die Lehrkraft: Tafel für Vermutungen, Zielscheibe, Klebepunkte, Schlüsselwörter zu den Abschnitten 2 bis 4 für die Tafel\nAus dem Thema der App: Lesepilot mit lautem Denken (Unterrichtsideen)\nWerkzeuge der App: Timer, Gruppen bilden",
-  "notizen": "Didaktischer Schwerpunkt\n– Neu ist nicht der Inhalt, sondern das Vorgehen: Die vier Strategien werden einmal vorgemacht und dann sofort angewendet.\n– Den Lesefluss vorher prüfen: Wer noch sehr stockend liest, braucht zuerst Leseflüssigkeit [[lsb 5]].\n– Die Strategien in späteren Stunden wiederholen, etwa beim Sachunterricht.\n\nDifferenzierung\n– Basis: Lesetandem in der Gruppe, Satzanfänge auf den Karten, zwei Schlüsselwörter je Abschnitt vorgegeben, Fragen mit einem Stern.\n– Erweitert: eigene Fragen stellen, Fragen mit drei Sternen, die Gruppe leiten.\n– Sprache: Höchstens fünf Wörter vorab erklären, je Wort ein Bild oder eine Geste an die Tafel.\n\nWenn die Zeit knapp wird\n– Die Gruppe liest nur die Abschnitte 2 und 3, die Fragen mit drei Sternen entfallen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Neu ist nicht der Inhalt, sondern das Vorgehen: Die vier Strategien werden einmal vorgemacht und dann sofort angewendet.\n– Den Lesefluss vorher prüfen: Wer noch sehr stockend liest, braucht zuerst Leseflüssigkeit [[lsb 5]].\n– Die Strategien in späteren Stunden wiederholen, etwa beim Sachunterricht.\n\nDifferenzierung\n– Basis: Lesetandem in der Gruppe, Satzanfänge auf den Karten, zwei Schlüsselwörter je Abschnitt vorgegeben, Fragen mit einem Stern.\n– Erweitert: eigene Fragen stellen, die Frage mit drei Sternen, die Gruppe leiten.\n– Sprache: Höchstens fünf Wörter vorab erklären, je Wort ein Bild oder eine Geste an die Tafel.\n\nWenn die Zeit knapp wird\n– Die Gruppe liest nur die Abschnitte 2 und 3, die Frage mit drei Sternen entfällt.",
   "sachanalyse": "Strategien vor, während und nach dem Lesen\n– Lesestrategien sind mentale Werkzeuge, mit denen Verstehensleistungen vor, während und nach dem Lesen unterstützt werden [[lsb 11]]\n– Vor dem Lesen äußern Kinder anhand von Bild oder Überschrift erste Vermutungen [[lsb 11]]\n– Nach dem Lesen wird der Inhalt zusammengefasst, reflektiert und bewertet [[lsb 11]]\n– Strategien müssen systematisch erarbeitet und angewendet werden, auch ihr Nutzen wird reflektiert [[lsb 11]]\nReziprokes Lesen\n– Reziprokes Lesen ist eine kooperative Methode, die das Leseverständnis mit bestimmten Strategien fördert [[lsb 44]]\n– Die vier Strategien sind Vorhersagen, Fragen stellen, Unklarheiten klären und Zusammenfassen [[lsb 44, 45]]\n– Die Klasse erarbeitet die Strategien zuerst gemeinsam, dann arbeiten kleine Gruppen mit wandernden Rollenkärtchen [[lsb 44, 45]]\nVoraussetzungen und Sprache\n– Wer flüssig liest, profitiert von Lesestrategien, sonst sollte zuerst die Leseflüssigkeit gefördert werden [[lsb 5]]\n– Sind zu viele Wörter unbekannt, ist ein Text nur eingeschränkt zu verstehen, höchstens fünf Wörter werden schriftlich erklärt [[lsb 6]]\n– Lautes Denken der Lehrkraft zeigt, wie ein Text mit Strategien erschlossen wird [[lsb 12]]\n– Kinder mit Deutsch als Zweitsprache brauchen ausdrücklich vermittelte Strategien und Wortschatzarbeit [[hellm12 28–29]]",
   "lernvoraussetzungen": "Die Kinder lesen altersgemäße Sachtexte weitgehend flüssig, können in Gruppen arbeiten und haben schon einmal Fragen zu Texten beantwortet. Die vier Strategien sind neu.",
   "lv": {

@@ -349,7 +349,7 @@
    },
    "bs": [
     {
-     "text": "Kreise jedes Ding in seiner Farbe ein.\nHolz braun · Metall grau · Glas blau\nPapier gelb · Wolle rot",
+     "text": "Kreise jedes Ding in der Farbe seines Materials ein.\nHolz braun · Metall grau · Glas blau\nPapier gelb · Wolle rot",
      "align": "links",
      "gr": "gross",
      "zeilenNr": false,
@@ -485,9 +485,14 @@
        "Plastik",
        "",
        ""
+      ],
+      [
+       "Wolle",
+       "",
+       ""
       ]
      ],
-     "zl": 6,
+     "zl": 7,
      "sp": 3,
      "kopf": true,
      "zh": 24,

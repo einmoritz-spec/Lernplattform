@@ -42,7 +42,7 @@
     "diff": {
      "an": true,
      "basis": "mit Aufgaben mit plus 9 und dem Hunderterfeld zum Zeigen",
-     "erw": "mit Aufgaben mit plus 29 und plus 39"
+     "erw": "mit Aufgaben mit plus 29 und eigenen Aufgaben mit plus 39"
     }
    },
    {
@@ -275,7 +275,7 @@
    }
   ],
   "material": "Je Kind: Blatt „Fast ein Zehner“\nJe Tisch: Hunderterfeld, Plättchen\nFür die Tafel: Blatt „Tafelkarten“ ausdrucken (Aufgabenkarten und Merksatz), Timer\nFür schnelle Kinder: Sternaufgaben auf demselben Blatt",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder lernen eine Strategie gründlich: zuerst mehr als nötig springen, dann den Unterschied zurückgehen.\n– Wichtiger als das Rechnen vieler Aufgaben ist die Begründung der Korrektur.\n\nDifferenzierung\n– Basis: plus 9, Hunderterfeld, vorgegebener Rechenstrich, Satzanfang.\n– Erweitert: plus 29 und plus 39, Minusaufgabe mit Hilfsaufgabe, eigene Aufgaben erfinden.\n– Sprache: Die Wörter Sprung, zurück, zu viel und leichtere Aufgabe hängen mit Pfeilzeichnung an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Mathekonferenz findet zu zweit statt. Die Reflexion bleibt.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder lernen eine Strategie gründlich: zuerst mehr als nötig springen, dann den Unterschied zurückgehen.\n– Wichtiger als das Rechnen vieler Aufgaben ist die Begründung der Korrektur.\n\nDifferenzierung\n– Basis: plus 9, Hunderterfeld, vorgegebener Rechenstrich, Satzanfang.\n– Erweitert: plus 29, eigene Aufgaben mit plus 39, Minusaufgabe mit Hilfsaufgabe, eigene Aufgaben erfinden.\n– Sprache: Die Wörter Sprung, zurück, zu viel und leichtere Aufgabe hängen mit Pfeilzeichnung an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Mathekonferenz findet zu zweit statt. Die Reflexion bleibt.",
   "sachanalyse": "Die Hilfsaufgabe im Hunderterraum\n– Bei der Hilfsaufgabe wird zuerst eine leichtere Aufgabe gerechnet und das Ergebnis im zweiten Schritt korrigiert [[pkahah 1]]\n– Beispiel 38 + 13: Zuerst 40 + 13 = 53, dann 53 − 2 = 51 [[pkarsv 40]]\n– Zum Zahlenblick gehört die Entscheidung, ob eine Strategie zu den Zahlen passt, etwa 98 addieren, aber nicht 73 [[pkarsv 42]]\nVoraussetzungen und Verstehen\n– Nicht zählende Strategien brauchen auswendig gewusste Aufgaben, Operations- und Stellenwertverständnis und den Aufgabenblick [[pkarsv 42]]\n– Auswendiglernen ohne Verständnis funktioniert im Hunderterraum nicht, weil es zu viele Aufgaben gibt [[pkarsv 42]]\n– Zählendes Rechnen über den Anfang der Klasse 2 hinaus ist ein Merkmal von Kindern mit Schwierigkeiten und erschwert das Sehen von Zahlstrukturen [[pkarsv 40]]\nWege im Unterricht\n– Nicht jedes Kind muss jede Aufgabe auf allen Wegen rechnen, es wählt seinen Weg [[pkabk 13]]\n– Die Lehrkraft wählt Aufgaben, bei denen ein Summand nah am nächsten Zehner liegt, und die Kinder benennen ihren Weg [[pkahap 2]]\n– Pro Stunde wird höchstens eine Strategie neu erarbeitet, sie bekommt einen gemeinsam vereinbarten Namen [[pkahas pkahas:1]]\nTypische Fehler\n– Bei der Hilfsaufgabe fehlt die Korrektur oder sie ist falsch, oder das Endergebnis wird nicht notiert [[pkahsh 4–5]]",
   "lernvoraussetzungen": "Die Kinder kennen den Hunderterraum, addieren volle Zehner und rechnen Aufgaben ohne Übergang sicher. Sie haben den Rechenstrich schon einmal gesehen. Dass man beim Addieren zuerst mehr rechnen und dann korrigieren kann, ist für viele neu.",
   "lv": {

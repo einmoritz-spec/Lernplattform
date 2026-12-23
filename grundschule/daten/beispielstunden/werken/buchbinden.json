@@ -37,7 +37,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Satzanfang „Ohne Spalt …, mit Spalt …“ und dem Zeigen am Modell",
-     "erw": "mit einer Regel, wie breit der Rücken zu einem dickeren Inhalt sein muss"
+     "erw": "mit einer Regel, dass der Rücken mindestens so breit sein muss, wie der Inhalt dick ist"
     }
    },
    {
@@ -358,7 +358,7 @@
     "kommentar": "Der Ratschlag verlangt die Begründung in eigenen Worten. Die Frage nach der Schwierigkeit zeigt, dass auch der Arbeitsweg zählt."
    }
   ],
-  "material": "Je Kind: zwei Pappdeckel (160 mm × 230 mm, etwa 2 mm) und ein Rückenstreifen (15 mm × 230 mm), mit der Handhebelschere vorgeschnitten, Buchbinderleinen (etwa 15 cm × 28 cm), Stahlmaßstab, Geodreieck, Bleistift, Schere, Pinsel, Falzbein, alte Zeitung, Blätter 1 und 2\nJe Paar: zwei Pappstücke (5 cm × 8 cm), Rückenstreifen (15 mm × 8 cm), Malerkrepp, Blätterstapel etwa 1 cm, Lappen, Abstandsstreifen 5 mm\nZum Leimen: Holzleim und Wasser im Verhältnis 3:2 in verschließbaren Gläsern, schwere Bücher zum Beschweren\nFür die Lehrkraft: zwei Mappen für den Einstieg, A5-Blätter, großes Leinen zum Vormachen, Schablonen\nVorher: die Modelle A, B und C und eine Mappe selbst bauen. Die Laufrichtung der Pappen soll parallel zum Rücken liegen.",
+  "material": "Je Kind: zwei Pappdeckel (160 mm × 230 mm, etwa 2 mm) und ein Rückenstreifen (15 mm × 230 mm), mit der Handhebelschere vorgeschnitten, Buchbinderleinen (etwa 15 cm × 28 cm), Stahlmaßstab, Geodreieck, Bleistift, Schere, Pinsel, Falzbein, alte Zeitung, Blätter 1 und 2, für Schnelle Leinenreste für die Leinenecken\nJe Paar: zwei Pappstücke (5 cm × 8 cm), Rückenstreifen (15 mm × 8 cm), Malerkrepp, Blätterstapel etwa 1 cm, Lappen, Abstandsstreifen 5 mm\nZum Leimen: Holzleim und Wasser im Verhältnis 3:2 in verschließbaren Gläsern, schwere Bücher zum Beschweren\nFür die Lehrkraft: zwei Mappen für den Einstieg, A5-Blätter, großes Leinen zum Vormachen, Schablonen\nVorher: die Modelle A, B und C und eine Mappe selbst bauen. Die Laufrichtung der Pappen soll parallel zum Rücken liegen.",
   "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Ein Spalt zwischen den steifen Teilen macht das Leinen zum Gelenk.\n– Das Beziehen der Deckel und die Fadenheftung folgen in weiteren Stunden. Ein ganzes Buch braucht viel mehr Zeit.\n\nDifferenzierung\n– Basis: Schablone zum Nachziehen, Abstandsstreifen für die 5 mm, Partnerkind hält fest.\n– Erweitert: Leinenecken (Leinenquadrat schräg über die Ecke kleben, Spitze abschneiden, Seiten einschlagen) oder eine Mappe mit 20 mm breitem Rücken planen.\n– Sprache: Deckel, Rücken, Gelenk, anreißen und einschlagen am Modell zeigen.\n\nSicherheit\n– Die Schere liegt geschlossen am Platz. Die Handhebelschere benutzt nur die Lehrkraft, sie bleibt gesichert.\n– Zeitung unterlegen, Leimgläser nach Gebrauch verschließen, Hände nach dem Leimen waschen.\n\nWenn die Zeit knapp wird\n– Die Leinenstreifen vorschneiden lassen, dann entfällt das Zuschneiden. Der Innenstreifen kann in der nächsten Stunde geklebt werden, solange der Außenstreifen beschwert trocknet.",
   "sachanalyse": "Die Gelenkverbindung\n– Eine Gelenkverbindung lässt sich mit Buchbinderleinen herstellen [[lpwe26 11]]\n– Buchrücken und beide Buchdeckel werden mit etwa 3–5 mm Abstand zueinander auf das Leinen gelegt [[upb 6]]\n– Die drei Teile werden mit einem Stift umrandet, damit sie beim Leimen genau platziert werden [[upb 7]]\n\nLeimen und Einschlagen\n– Der Leim wird aus Holzleim und Wasser im Verhältnis 3:2 angemischt [[upb 7]]\n– Das Leinen wird bis zu den Kanten gleichmäßig eingeleimt, die Teile werden aufgelegt, oben und unten wird umgeschlagen und angedrückt [[upb 7]]\n– Zwischen Gewebe und Pappe dürfen keine Luftblasen bleiben [[upb 7]]\n\nGenauigkeit\n– Vor dem Ausschneiden wird geprüft, ob der Umriss rechte Winkel hat [[upb 6]]\n– Die Laufrichtung muss bei Büchern parallel zum Buchrücken liegen, sonst wird der Buchblock durch die Leimfeuchte wellig [[guvpap]]\n\nArbeitsmittel und Bildung\n– Werkzeuge der Papierverarbeitung sind Stahlmaßstab, Falzbein, Schere und Handhebelschere [[lpwe26 10]]\n– Vorab werden die Sicherheitshinweise vermittelt [[upb 1]]\n– Beim Buchbinden üben die Kinder Feinmotorik und Hand-Augen-Koordination [[upb 1]]",
   "lernvoraussetzungen": "Die Kinder messen mit dem Lineal in Millimetern und haben schon Papier und Karton geklebt. Das Buchbinderleinen und das Arbeiten mit verdünntem Holzleim sind für viele neu. Eine Zeichnung mit Maßangaben wird gemeinsam gelesen.",
@@ -547,8 +547,8 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Deine Mappe soll 20 mm dicke Blätter fassen. Wie breit wird dein Rücken, wie breit dein Leinen?",
-     "loesung": "Rücken 20 mm. Leinen 20 + 5 + 20 + 5 + 20 = 70 mm.",
+     "anw": "Deine Mappe bekommt einen 20 mm breiten Rücken. Wie breit muss dein Leinen sein? Rechne.",
+     "loesung": "Leinen: 20 + 5 + 20 + 5 + 20 = 70 mm.",
      "niveau": 3,
      "z": 2,
      "lin": "",

@@ -348,7 +348,7 @@
     "kommentar": "Der Kontrollgang verbindet die Stunde mit dem Gartenjahr. Die Daumenprobe zeigt, wer in der nächsten Stunde noch einmal die Bilder braucht."
    }
   ],
-  "material": "Ein Zweig oder Blatt mit Blattläusen, weißes Tuch, Lupen, leere Flasche mit Schild „Gift“ als Zeichen\nJe Gruppe: eine ausgeschnittene Läusejäger-Karte, ein Blumentopf aus Ton mit Loch, Holzwolle, Schnur, ein Stöckchen als Knebel\nFür das Spiel: Kreide oder Seil, zwei Mützen oder Tücher\nFür die Lehrkraft: fertiger Ohrwurmtopf, Bildkarten der Läusejäger für die Tafel, Timer\nArbeitsblätter: Läusejäger-Karten, Forscherblatt, Bauanleitung mit Sternaufgaben",
+  "material": "Ein Zweig oder Blatt mit Blattläusen, weißes Tuch, Lupen, leere Flasche mit Schild „Gift“ als Zeichen\nJe Gruppe: eine ausgeschnittene Läusejäger-Karte, ein Blumentopf aus Ton mit Loch, Holzwolle, Schnur, ein Stöckchen als Knebel\nFür das Spiel: Kreide oder Seil, zwei Mützen oder Tücher\nFür die Lehrkraft: fertiger Ohrwurmtopf, Bildkarten der Läusejäger für die Tafel, Timer\nArbeitsblätter: Läusejäger-Karten, Forscherblatt, Bauanleitung mit Sternaufgaben, dazu die Steckbriefe aus dem Thema der App",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Tiere, die Blattläuse fressen, helfen dem Garten. Wir können ihnen ein Zuhause geben, statt Gift zu spritzen.\n– Die Kinder erleben die Räuber-Beute-Beziehung im Spiel als Veränderung der Zahl der Läuse.\n– Der Ohrwurm frisst auch süßes Obst und zarte Pflänzchen. Das kann bei Rückfragen ehrlich gesagt werden.\n\nDifferenzierung\n– Basis: Bilder und Namenswörter zum Abschreiben, Lückentext mit Wortspeicher, zwei Tiere nennen.\n– Erweitert: alle fünf Tiere nennen, Sternaufgaben zum Gift und zu den Marienkäfern ohne Läuse.\n– Sprache: Die Wörter Blattlaus, Larve, fressen, Jäger und Versteck hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Das Spiel nur einmal mit Jägern spielen oder den Ohrwurmtopf am Nachmittag aufhängen.\n\nSicherheit\n– Tiere nicht anfassen, Läuse und Zweige nur anschauen.\n– Vor dem Gang in den Garten Allergien gegen Insektenstiche abfragen.\n– Die Flasche mit dem Schild „Gift“ ist leer und bleibt bei der Lehrkraft.\n– Beim Aufhängen nicht auf Bäume klettern, die Lehrkraft hängt hoch auf.",
   "sachanalyse": "Blattläuse und ihre Feinde\n– Blattläuse sind wohl die häufigsten und lästigsten Pflanzenschädlinge, in Europa gibt es etwa 800 Arten [[gaf 76]]\n– Gegen Blattläuse helfen Schlupfwespen, Schwebfliegen, Marienkäfer und Florfliegen [[gaf 76]]\n– Ein einziger Marienkäfer vertilgt pro Tag durchschnittlich 50 Blattläuse [[gaf 77]]\n– Ameisen melken den süßen Honigtau der Blattläuse und schützen sie dafür vor Fressfeinden [[gaf 77]]\nNützlinge fördern statt Gift\n– Biologischer Pflanzenschutz ist im ökologischen Schulgarten die erste Wahl gegen Schädlinge [[lkb 66–67]]\n– Die Larven der Florfliegen fressen Blattläuse und heißen Blattlauslöwen, Florfliegenkästen bieten ihnen Unterschlupf [[lkb 66–67]]\n– Ohrwürmer fressen viele Kleininsekten an Obstbäumen und nehmen mit Holzwolle gefüllte, umgekehrt in die Bäume gehängte Blumentöpfe an [[lkb 66–67]]\n– Biozide schädigen auch Nützlinge wie räuberische Arten und Bestäuber [[lkb 64–65]]\nEinordnung\n– Die Einteilung in Nützlinge und Schädlinge ist einseitig: Ohne Blattläuse gibt es keine Marienkäfer [[lkb 121]]\n– Ein Marienkäfer mit wenigen Punkten ist nicht jünger als einer mit vielen [[lkb 125]]",
   "lernvoraussetzungen": "Die Kinder kennen aus dem Garten oder von zu Hause Marienkäfer und andere kleine Tiere. Dass viele Tiere Blattläuse fressen und dass man ihnen helfen kann, ist für die meisten neu. Kurze Sätze lesen sie mit Unterstützung, Regeln für die Arbeit im Garten sind bekannt.",
@@ -463,7 +463,7 @@
     },
     {
      "titel": "Florfliege",
-     "text": "Meine Kinder heißen Larven. Sie saugen Läuse aus.",
+     "text": "Meine Larven heißen Blattlauslöwen. Sie fressen Läuse.",
      "stil": "rahmen",
      "align": "links",
      "typ": "kasten"
@@ -498,7 +498,7 @@
     },
     {
      "titel": "Schlupfwespe",
-     "text": "Ich lege mein Kind in die Laus. Es frisst die Laus von innen.",
+     "text": "Ich lege mein Ei in die Laus. Meine Larve frisst die Laus von innen.",
      "stil": "rahmen",
      "align": "links",
      "typ": "kasten"
@@ -677,7 +677,7 @@
     {
      "nr": 1,
      "titel": "Ein Versteck für Ohrwürmer",
-     "auftrag": "1. Stopft Holzwolle fest in den Topf.\n2. Die Lehrkraft zieht die Schnur durch das Loch.\n3. Dreht den Topf um. Die Öffnung zeigt nach unten.\n4. Hängt ihn in einen Obstbaum.\n5. Schaut nach zwei Wochen vorsichtig nach.",
+     "auftrag": "1. Stopft Holzwolle fest in den Topf.\n2. Die Lehrkraft zieht die Schnur mit dem Stöckchen durch das Loch.\n3. Dreht den Topf um. Die Öffnung zeigt nach unten.\n4. Hängt ihn in einen Obstbaum.\n5. Schaut nach zwei Wochen vorsichtig nach.",
      "material": "Blumentopf, Holzwolle, Schnur, Stöckchen",
      "sozial": "gruppe",
      "zeit": 18,

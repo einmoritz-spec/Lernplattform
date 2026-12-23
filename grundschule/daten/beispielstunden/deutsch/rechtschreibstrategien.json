@@ -314,13 +314,13 @@
     {
      "anw": "Verlängere. Setze den Buchstaben ein.",
      "modus": "verlaengern",
-     "text": "Hund = Hunde\nBerg = Berge\nZelt = Zelte\nKorb = Körbe\nWald = Wälder\nZug = Züge",
+     "text": "Hun[d] = Hunde\nBer[g] = Berge\nZel[t] = Zelte\nKor[b] = Körbe\nWal[d] = Wälder\nZu[g] = Züge",
      "n": 6,
      "sp": 2,
      "zeilen": 3,
      "wafarb": true,
      "typ": "rechtschreibung",
-     "beweis": true,
+     "beweis": false,
      "form": "nomen",
      "reihe": [
       0,
@@ -329,7 +329,8 @@
       3,
       4,
       5
-     ]
+     ],
+     "hinweis": true
     },
     {
      "anw": "Finde ein eigenes Wort. Verlängere es.",
@@ -360,21 +361,22 @@
      "typ": "wortzerlegen"
     },
     {
-     "anw": "Verlängere. Setze den Buchstaben ein.",
+     "anw": "Schreibe die Grundform auf. Setze den Buchstaben ein.",
      "modus": "verlaengern",
      "text": "er fra[g]t = fragen\nsie zei[g]t = zeigen\ndu schie[b]st = schieben",
      "n": 3,
-     "sp": 2,
+     "sp": 1,
      "zeilen": 3,
      "wafarb": true,
      "typ": "rechtschreibung",
      "form": "verb",
-     "beweis": true,
+     "beweis": false,
      "reihe": [
       0,
       1,
       2
-     ]
+     ],
+     "hinweis": true
     }
    ]
   }

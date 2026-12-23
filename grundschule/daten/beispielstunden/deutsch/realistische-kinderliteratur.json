@@ -185,7 +185,7 @@
    },
    {
     "phase": "Gesprächsphase",
-    "min": 11,
+    "min": 10,
     "soz": [
      "kl"
     ],
@@ -215,7 +215,7 @@
    },
    {
     "phase": "Anschlussphase",
-    "min": 12,
+    "min": 11,
     "soz": [
      "ea"
     ],
@@ -243,7 +243,7 @@
     "kommentar": "Erst die eigene Haltung, dann die Figur: Der Wechsel macht den Unterschied zwischen Ich und Paul bewusst. Das Schreiben in der Ich-Form führt in seine Innensicht [[spin10 194]].",
     "kommentarAp": "Leises Schreiben gibt Raum für Kinder, die im Gespräch wenig sagten. Die Wahlaufgaben sind freiwillige Erweiterungen.",
     "auftrag": [
-     "12 Minuten",
+     "11 Minuten",
      "Begründe deine Haltung und schreibe als Paul in dein Tagebuch.",
      "Allein",
      "Satzanfang „Heute habe ich …“ und Gefühlswörter an der Tafel",
@@ -254,7 +254,7 @@
    },
    {
     "phase": "Reflexion",
-    "min": 5,
+    "min": 7,
     "soz": [
      "kl"
     ],
@@ -277,7 +277,7 @@
     "kommentarAp": "Kein Kind muss vorlesen. Der freiwillige Satz schützt persönliche Gedanken."
    }
   ],
-  "material": "Blatt „Die Ausrede“ mit Zeilennummern und Fragen, Blatt „In Pauls Haut“\nEine Einladungskarte für den Einstieg\nEine Linie aus Kreppband mit den Schildern „genauso“ und „ganz anders“\nTafel mit den Spalten „Ich“ und „Paul“ und den Wörtern beschämt, traurig, unsicher",
+  "material": "Blatt „Die Ausrede“ mit Zeilennummern und Fragen, Blatt „In Pauls Haut“\nEine Einladungskarte für den Einstieg\nEine Linie aus Kreppband mit den Schildern „genauso“ und „ganz anders“\nTafel mit den Spalten „Ich“ und „Paul“ und den Wörtern beschämt, traurig, unsicher\nWerkzeuge der App: Timer, Lautstärke-Ampel",
   "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht, eine Figur aus ihren Gründen zu verstehen und davon die eigene Meinung zu unterscheiden.\n– Die Geschichte „Die Ausrede“ ist eigens für die Stunde geschrieben. Sie endet offen.\n– Geldsorgen können Kinder der Klasse selbst betreffen. Niemand wird nach eigenen Erfahrungen gefragt, und die Figur wird nicht bewertet.\n\nDifferenzierung\n– Basis: Text wird in einer Lesegruppe ein zweites Mal gelesen, Satzanfänge, Gefühlswörter, kürzerer Tagebucheintrag.\n– Erweitert: Zwei Belegstellen, Lenas Sicht schreiben, auf Beiträge anderer eingehen.\n– Sprache: Ausrede, beschämt, Monatsende und dabeigehabt werden vor dem Lesen kurz erklärt.\n\nWenn die Zeit knapp wird\n– Die Aufgabe zu „Könnte das passieren?“ wird mündlich in der Reflexion besprochen.",
   "sachanalyse": "Was ist realistisch?\n– Realistisch heißt bei Literatur: Das Erzählte lässt sich mit unserem Verständnis von Wirklichkeit vereinbaren [[kruse12 4]]\n– Fantastische Literatur führt in Welten, in denen Unmögliches möglich wird [[kruse12 4]]\n– Realistische Literatur erfasst die äußere Wirklichkeit und auch Gedanken, Gefühle und Träume [[kruse12 4]]\n– Beim realistischen Kinderroman gibt es unter anderem problemorientierte, psychologische und (tragi-)komische Spielarten [[kruse12 4–5]]\n\nWas Kinder dabei lernen\n– Kinder erkennen Vertrautes wieder und können sich auch im Fremden erkennen [[kruse12 5–6]]\n– Die Perspektive einer Figur lässt sich leichter übernehmen, weil ihre Motive aus der kindlichen Gefühls- und Erfahrungswelt stammen [[kruse12 6–7]]\n– Neben Identifikation erzeugt auch Abgrenzung persönliches Angesprochensein, daraus entstehen Fragen wie „Hätte ich das auch gemacht?“ [[kruse12 6–7]]\n– Jede Figur bleibt ein anderes Subjekt, Literatur führt so über das eigene Ich hinaus [[kruse12 6–7]]\n\nIm Unterricht beachten\n– Wird nur das Thema behandelt, bleibt viel von der Wirkung der Bücher ungenutzt [[kruse12 5]]\n– Kinder ordnen dem Text oft eigene Alltagserfahrungen zu, statt genau hinzusehen [[spin06ll 5]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Erzählungen sinnverstehend und haben Erfahrung mit Gesprächen über Texte. Gründe aus Andeutungen zu erschließen und Figur und eigene Meinung zu trennen, gelingt noch nicht allen.",

@@ -71,7 +71,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit Kreuzen in der vorbereiteten Tabelle",
+     "basis": "mit Kreuz oder Strich in der vorbereiteten Tabelle, ob Wurzeln zu sehen sind",
      "erw": "mit Zeichnung der Wurzeln und einem Vergleich beider Gefäße"
     }
    },
@@ -550,7 +550,7 @@
    },
    "bs": [
     {
-     "anw": "Ich vermute: Wie bekommt man aus Salbei neue Pflanzen ohne Samen?",
+     "anw": "Wie bekommt man aus Salbei neue Pflanzen ohne Samen? Vermute.",
      "loesung": "Ich vermute, dass man eine Triebspitze abschneiden und in feuchten Sand stecken kann.",
      "niveau": 0,
      "z": 2,
@@ -558,7 +558,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Ich vermute: Wo wachsen die Wurzeln besser, im Wasser oder im feuchten Sand? Warum?",
+     "anw": "Wo wachsen die Wurzeln besser, im Wasser oder im feuchten Sand? Vermute und begründe.",
      "loesung": "Ich vermute, dass … (eigene Vermutung mit Begründung)",
      "niveau": 0,
      "z": 2,

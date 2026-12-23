@@ -1,0 +1,542 @@
+{
+ "thema": "werken/naehen-sticken",
+ "titel": "Die Naht rutscht! Vorstich und Steppstich in der Raffprobe",
+ "kurz": "Die Kinder nähen zwei Nähte, prüfen mit der Raffprobe, welche rutscht, und wählen begründet den passenden Stich.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen einfachen Handstich zum Verbinden anwenden und den Fadenanfang und das Fadenende sachgemäß sichern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "einen einfachen Handstich (Vorstich, Überwendlichstich, Steppstich und/oder Langettenstich) anwenden"
+   }
+  },
+  "kinderziel": "Heute nähe ich zwei Stiche und finde heraus, welcher besser hält.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Nahtproben",
+     "mass": "genau",
+     "inhalt": "den Verlauf des Fadens beim Vorstich und beim Steppstich",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen an der Zeichnung und den Wörtern „vorwärts“ und „zurück“",
+     "erw": "mit der Vorder- und der Rückseite und einer Vorhersage für die Raffprobe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Nähkarte",
+     "mass": "sachgerecht",
+     "inhalt": "den Faden zuschneiden, einfädeln und mit einem Endknoten",
+     "op": "vorbereiten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit Einfädler, Nadel mit großem Öhr und vorbereitetem Knoten",
+     "erw": "ohne Karte und als Hilfekind für die Tischgruppe"
+    },
+    "quelle": {
+     "id": "th26-we-5",
+     "t": "den Faden vorbereiten (auf Länge zuschneiden, einfädeln und Endknoten ausführen)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf zwei Lagen Baumwollstoff",
+     "mass": "an den markierten Punkten",
+     "inhalt": "eine Naht im Vorstich und eine im Steppstich",
+     "op": "nähen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "auf Stickkarton mit vorgestochenen Löchern und dicker Wolle",
+     "erw": "ohne aufgezeichnete Punkte mit gleich langen Stichen"
+    },
+    "quelle": {
+     "id": "th26-we-5",
+     "t": "einen einfachen Handstich (Vorstich, Überwendlichstich, Steppstich und/oder Langettenstich) anwenden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Ergebnis der Raffprobe",
+     "mass": "begründet",
+     "inhalt": "für zwei Nähaufgaben den passenden Stich",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Bildkarten (heften, Reissäckchen) und dem Satz „Der Stich hält, weil …“",
+     "erw": "auch für eine selbst erfundene Nähaufgabe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Zeigt ein Säckchen mit Linsen, das an einer Seite nur mit weiten Vorstichen und ohne gesicherten Faden zugenäht ist.\nSchiebt den Stoff langsam am Faden zusammen, bis eine Lücke aufgeht und Linsen in eine Schale fallen.\nFragt: „Der Faden ist nicht gerissen. Was ist passiert?“\nSchreibt die Frage der Stunde an: Welcher Stich hält, und welcher darf rutschen?",
+    "kinder": "Beobachten und beschreiben: „Der Stoff rutscht auf dem Faden.“\nVermuten: „Die Stiche sind zu groß“, „Am Ende fehlt ein Knoten“.\nErzählen, was zu Hause oder in der Schule schon genäht wurde.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vorbereitetes Säckchen mit Linsen, Schale"
+     }
+    ],
+    "kommentar": "Das rutschende Säckchen ist ein echtes Problem, das der Vorstich nicht löst. Die Kinder haben damit einen Grund, zwei Stiche zu vergleichen, statt nur einen nachzumachen."
+   },
+   {
+    "phase": "Planungsphase",
+    "min": 15,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Näht an einer großen Pappe mit Löchern und dicker Schnur erst drei Vorstiche, dann drei Steppstiche.\nFragt nach jedem Stich: „Geht die Nadel vorwärts oder zurück?“\nMacht vor: Faden etwa eine Armlänge abschneiden, einfädeln, Endknoten am langen Ende.\nLässt an der Zeichnung der Nähkarte beide Wege mit dem Finger nachfahren.",
+    "kinder": "Sagen den Weg an: „Hoch bei 2, zurück und runter bei 1.“\nVergleichen: Vorne zeigt der Steppstich eine durchgehende Linie, der Vorstich hat Lücken.\nFahren die Wege mit dem Finger nach und vermuten, welche Naht rutscht.\nWiederholen die drei Schritte zum Vorbereiten des Fadens.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "große Pappe mit Löchern, dicke Schnur, stumpfe große Nadel"
+     }
+    ],
+    "kommentar": "Am großen Modell sind Vorder- und Rückseite sichtbar. Der Steppstich wird als Weg mit Rückschritt gesprochen, weil genau dieser Rückschritt beim Nähen oft vergessen wird.",
+    "auftrag": [
+     "6 Minuten",
+     "Fahrt beide Wege nach und vermutet, welche Naht rutscht.",
+     "Zu zweit",
+     "Nähkarte und Pappmodell",
+     "Fertig, wenn jedes Kind beide Wege angesagt hat.",
+     "Das Partnerkind zeigt mit, ob Punkt und Richtung stimmen.",
+     "Nähkarte"
+    ]
+   },
+   {
+    "phase": "Arbeitsphase",
+    "min": 35,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt Nadeln abgezählt aus und erinnert an das Nadelkissen.\nHilft beim Einfädeln und beim Knoten und zeigt bei Bedarf noch einmal am Modell.\nFragt: „Wo kommt deine Nadel als Nächstes heraus?“\nSagt an: Das Fadenende bleibt vorerst lose hängen, erst kommt die Probe.",
+    "kinder": "Schneiden den Faden zu, fädeln ein und machen den Endknoten.\nNähen Naht A im Vorstich und Naht B im Steppstich durch beide Lagen.\nLassen am Ende jeder Naht ein Stück Faden hängen.\nLassen das Nachbarkind die Stichfolge prüfen und bessern aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind: zwei Lagen Baumwollstoff mit zwei Punktreihen, Stickgarn, Nadel mit großem Öhr, Schere, Nadelkissen, Stecknadeln"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beide Nähte liegen nebeneinander auf demselben Stoff, so bleibt außer dem Stich alles gleich. Die Punkte entlasten beim Abschätzen der Stichlänge, damit die Aufmerksamkeit dem Weg des Fadens gilt.",
+    "auftrag": [
+     "35 Minuten",
+     "Bereite den Faden vor und nähe Naht A und Naht B.",
+     "Jedes Kind näht selbst, das Nachbarkind prüft",
+     "Nähkarte, Einfädler, Pappmodell",
+     "Fertig, wenn beide Nähte bis Punkt 8 reichen.",
+     "Zeige dem Nachbarkind Vorder- und Rückseite.",
+     "Nahtprobe mit zwei Stichen"
+    ]
+   },
+   {
+    "phase": "Prüfphase",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Macht die Raffprobe vor: Fadenende festhalten und den Stoff sanft in Richtung Knoten schieben.\nFragt: „Welcher Stoff lässt sich zusammenschieben? Warum?“\nZeigt danach das Verstechen: zwei kleine Stiche auf der Rückseite an derselben Stelle, Faden durch die Schlinge ziehen, abschneiden.",
+    "kinder": "Schieben beide Nähte und tragen ins Protokoll ein.\nErklären: „Beim Steppstich liegt der Faden auch zurück, der Stoff kann schlecht rutschen.“\nVerstechen beide Fadenenden auf der Rückseite.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "die eigenen Nahtproben"
+     }
+    ],
+    "kommentar": "Die Probe macht den Unterschied mit den Händen spürbar. Erst danach wird verstochen, denn ein gesichertes Ende ließe den Vorstich nicht mehr gut rutschen.",
+    "auftrag": [
+     "12 Minuten",
+     "Mache die Raffprobe, trage ein und verstich die Enden.",
+     "Zu zweit, jedes Kind am eigenen Stoff",
+     "Vorgemachte Probe, Nähkarte",
+     "Fertig, wenn das Protokoll ausgefüllt ist und beide Enden fest sind.",
+     "Das Nachbarkind zieht leicht am Ende.",
+     "Protokoll Raffprobe"
+    ]
+   },
+   {
+    "phase": "Anwendungsphase",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt zwei Aufgaben vor: ein Reissäckchen zunähen und zwei Stoffteile vorläufig zusammenheften.\nFragt: „Welchen Stich nimmst du und warum?“",
+    "kinder": "Wählen je einen Stich und schreiben die Begründung.\nVergleichen mit dem Nachbarkind und nennen den Satz „Ich nehme …, weil …“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Säckchen vom Einstieg, zwei mit Stecknadeln zusammengesteckte Stoffteile"
+     }
+    ],
+    "kommentar": "Die Übertragung zeigt, dass es keinen besten Stich gibt, sondern einen passenden. Auch das leichte Herausziehen kann ein Vorteil sein, nämlich beim Heften.",
+    "auftrag": [
+     "8 Minuten",
+     "Wähle für beide Aufgaben einen Stich und begründe.",
+     "Erst allein, dann zu zweit",
+     "Protokoll und eigene Nahtprobe",
+     "Fertig, wenn beide Begründungen stehen.",
+     "Vergleicht eure Begründungen.",
+     "Stichwahl"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt wieder das Säckchen: „Wie nähen wir es so, dass nichts mehr rieselt?“\nDaumenprobe: „Ich kann den Steppstich allein nähen.“\nFragt nach dem schwierigsten Moment und sammelt Tipps der Kinder.",
+    "kinder": "Antworten: „Im Steppstich mit kleinen Stichen und mit verstochenen Enden.“\nSchätzen sich mit dem Daumen ein.\nGeben Tipps, zum Beispiel „Nach jedem Stich erst den nächsten Punkt suchen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Säckchen vom Einstieg"
+     }
+    ],
+    "kommentar": "Die Antwort führt Stichwahl und Verstechen zusammen. Die Tipps der Kinder und die Daumenprobe zeigen, wer beim nächsten Nähen noch Begleitung braucht."
+   }
+  ],
+  "material": "Für jedes Kind: zwei Lagen fester Baumwollstoff (etwa 12 × 8 cm) mit zwei Reihen aus je acht Punkten im Abstand von 1 cm, Stickgarn, Nadel mit großem Öhr, Stecknadeln mit Glaskopf, Nähkarte und Protokoll\nFür jede Tischgruppe: Stoffscheren, Nadelkissen, Einfädler\nAls Hilfe: Stickkarton mit vorgestochenen Löchern, dicke Wolle\nFür die Lehrkraft: Säckchen mit Linsen (eine Seite weit mit Vorstich und ohne gesicherten Faden genäht), Schale, große Pappe mit Löchern, dicke Schnur, stumpfe große Nadel, zwei zusammengesteckte Stoffteile\nVorher ausprobieren: Rutscht der gewählte Stoff auf dem Vorstich deutlich und auf dem Steppstich kaum?",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht der Rückschritt beim Steppstich: Er schließt die Lücken und bremst das Rutschen. Der Stich wird nach dem Zweck gewählt.\n– Sticken, Knopf und Applikation folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: Stickkarton mit vorgestochenen Löchern, dicke Wolle, Einfädler, vorbereiteter Knoten, bei Bedarf zuerst nur Vorstich.\n– Erweitert: gleich lange Stiche ohne Punkte, beide Stiche auf einem eigenen kleinen Motiv kombinieren.\n– Sprache: Die Wörter vorne, hinten, vorwärts, zurück und verstechen hängen mit Zeichnung an der Tafel.\n\nSicherheit\n– Nadeln abgezählt ausgeben, nur im Stoff oder im Nadelkissen ablegen und am Ende nachzählen.\n– Beim Nähen sitzen bleiben, Faden nicht zum Nachbarkind hin ausziehen. Scheren geschlossen weiterreichen.\n\nWenn die Zeit knapp wird\n– Jede Naht nur bis Punkt 6 nähen und die eigene Nähaufgabe weglassen.",
+  "sachanalyse": "Faden vorbereiten und sichern\n– Vor dem Nähen wird der Faden auf passende Länge zugeschnitten, eingefädelt und mit einem Endknoten versehen [[lpwe26 13]]\n– Fadenanfang und Fadenende werden sachgemäß vernäht oder verstochen [[lpwe26 13]]\nStiche und ihr Zweck\n– Zum Verbinden durch Nähen eignet sich ein einfacher Handstich wie Vorstich, Überwendlichstich, Steppstich oder Langettenstich [[lpwe26 13]]\n– Dazu kommen einfache Stickstiche und das Annähen eines Knopfes [[lpwe26 13]]\n– Die österreichische Handreichung nennt für die 3. Schulstufe, Zierstiche und Nutzstiche anzuwenden und Stoffteile durch Nähen zu verbinden [[oot 20, 21]]\n– Für die 4. Schulstufe nennt sie, Handnähte und Nähmaschinennähte zu unterscheiden [[oot 22]]\nWerkzeug\n– Zur Grundausstattung gehören Nähnadeln, Sticknadeln und Stopfnadeln in verschiedenen Stärken [[oot 48]]\n– Auch Stecknadeln mit Glaskopf gehören dazu [[oot 48]]",
+  "lernvoraussetzungen": "Die Kinder können Knoten binden und mit der Schere Stoff oder Faden schneiden. Das Nähen mit spitzer Nadel und der Rückschritt beim Steppstich sind für die meisten neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Überhandknoten binden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vorne und hinten, vorwärts und zurück am Werkstück unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Zeichnung mit nummerierten Punkten lesen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sorgsam mit Nadel und Schere umgehen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Knoten am Anfang reicht, das Ende hält von selbst."
+    },
+    {
+     "t": "Größere Stiche sind besser, weil man schneller fertig ist."
+    },
+    {
+     "t": "Beim Steppstich sticht man einfach wie beim Vorstich weiter, nur enger."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Stickkarton mit Löchern, dicke Wolle und Einfädler für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Nähen ohne Punkte und eigene Nähaufgabe für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Komm bei … nach vorne, stich bei … zurück“ sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stoffstücke mit Punktreihen vorbereiten und Nadeln abzählen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an zwei Nahtproben genau den Verlauf des Fadens beim Vorstich und beim Steppstich vergleichen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Nähkarte sachgerecht den Faden zuschneiden, einfädeln und mit einem Endknoten vorbereiten.",
+   "Die Schülerinnen und Schüler können auf zwei Lagen Baumwollstoff an den markierten Punkten eine Naht im Vorstich und eine im Steppstich nähen.",
+   "Die Schülerinnen und Schüler können mit dem Ergebnis der Raffprobe begründet für zwei Nähaufgaben den passenden Stich auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Nähkarte: Vorstich und Steppstich",
+   "s": {
+    "titel": "Meine Nähkarte",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "titel": "Faden vorbereiten",
+     "text": "1. Schneide den Faden etwa eine Armlänge lang ab.\n2. Fädle ihn durch das Nadelöhr.\n3. Mache am langen Ende einen Endknoten.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20720%20330%22%20width%3D%22720%22%20height%3D%22330%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Ctext%20x%3D%2210%22%20y%3D%2277%22%20font-size%3D%2224%22%20font-weight%3D%22bold%22%20fill%3D%22%23222%22%3EVorstich%3C/text%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%2270%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22104%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E1%3C/text%3E%3Ccircle%20cx%3D%22270%22%20cy%3D%2270%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%22104%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E2%3C/text%3E%3Ccircle%20cx%3D%22340%22%20cy%3D%2270%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22340%22%20y%3D%22104%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E3%3C/text%3E%3Ccircle%20cx%3D%22410%22%20cy%3D%2270%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22410%22%20y%3D%22104%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E4%3C/text%3E%3Ccircle%20cx%3D%22480%22%20cy%3D%2270%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22480%22%20y%3D%22104%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E5%3C/text%3E%3Ccircle%20cx%3D%22550%22%20cy%3D%2270%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22550%22%20y%3D%22104%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E6%3C/text%3E%3Ccircle%20cx%3D%22620%22%20cy%3D%2270%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22620%22%20y%3D%22104%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E7%3C/text%3E%3Ccircle%20cx%3D%22690%22%20cy%3D%2270%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22690%22%20y%3D%22104%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E8%3C/text%3E%3Cline%20x1%3D%22209%22%20y1%3D%2270%22%20x2%3D%22261%22%20y2%3D%2270%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22349%22%20y1%3D%2270%22%20x2%3D%22401%22%20y2%3D%2270%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22489%22%20y1%3D%2270%22%20x2%3D%22541%22%20y2%3D%2270%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22629%22%20y1%3D%2270%22%20x2%3D%22681%22%20y2%3D%2270%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M270%2062%20Q305.0%2028%20340%2062%22%20fill%3D%22none%22%20stroke%3D%22%23666%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%227%206%22/%3E%3Cpath%20d%3D%22M410%2062%20Q445.0%2028%20480%2062%22%20fill%3D%22none%22%20stroke%3D%22%23666%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%227%206%22/%3E%3Cpath%20d%3D%22M550%2062%20Q585.0%2028%20620%2062%22%20fill%3D%22none%22%20stroke%3D%22%23666%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%227%206%22/%3E%3Ctext%20x%3D%2210%22%20y%3D%22207%22%20font-size%3D%2224%22%20font-weight%3D%22bold%22%20fill%3D%22%23222%22%3ESteppstich%3C/text%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%22234%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E1%3C/text%3E%3Ccircle%20cx%3D%22270%22%20cy%3D%22200%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%22234%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E2%3C/text%3E%3Ccircle%20cx%3D%22340%22%20cy%3D%22200%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22340%22%20y%3D%22234%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E3%3C/text%3E%3Ccircle%20cx%3D%22410%22%20cy%3D%22200%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22410%22%20y%3D%22234%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E4%3C/text%3E%3Ccircle%20cx%3D%22480%22%20cy%3D%22200%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22480%22%20y%3D%22234%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E5%3C/text%3E%3Ccircle%20cx%3D%22550%22%20cy%3D%22200%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22550%22%20y%3D%22234%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E6%3C/text%3E%3Ccircle%20cx%3D%22620%22%20cy%3D%22200%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22620%22%20y%3D%22234%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E7%3C/text%3E%3Ccircle%20cx%3D%22690%22%20cy%3D%22200%22%20r%3D%226%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%22690%22%20y%3D%22234%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3E8%3C/text%3E%3Cline%20x1%3D%22209%22%20y1%3D%22200%22%20x2%3D%22261%22%20y2%3D%22200%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22279%22%20y1%3D%22200%22%20x2%3D%22331%22%20y2%3D%22200%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22349%22%20y1%3D%22200%22%20x2%3D%22401%22%20y2%3D%22200%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22419%22%20y1%3D%22200%22%20x2%3D%22471%22%20y2%3D%22200%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22489%22%20y1%3D%22200%22%20x2%3D%22541%22%20y2%3D%22200%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22559%22%20y1%3D%22200%22%20x2%3D%22611%22%20y2%3D%22200%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22629%22%20y1%3D%22200%22%20x2%3D%22681%22%20y2%3D%22200%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M200%20192%20Q270.0%20148%20340%20192%22%20fill%3D%22none%22%20stroke%3D%22%23666%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%227%206%22/%3E%3Cpath%20d%3D%22M270%20192%20Q340.0%20124%20410%20192%22%20fill%3D%22none%22%20stroke%3D%22%23666%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%227%206%22/%3E%3Cpath%20d%3D%22M340%20192%20Q410.0%20148%20480%20192%22%20fill%3D%22none%22%20stroke%3D%22%23666%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%227%206%22/%3E%3Cpath%20d%3D%22M410%20192%20Q480.0%20124%20550%20192%22%20fill%3D%22none%22%20stroke%3D%22%23666%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%227%206%22/%3E%3Cpath%20d%3D%22M480%20192%20Q550.0%20148%20620%20192%22%20fill%3D%22none%22%20stroke%3D%22%23666%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%227%206%22/%3E%3Cpath%20d%3D%22M550%20192%20Q620.0%20124%20690%20192%22%20fill%3D%22none%22%20stroke%3D%22%23666%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%227%206%22/%3E%3Cline%20x1%3D%22200%22%20y1%3D%22285%22%20x2%3D%22260%22%20y2%3D%22285%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%227%22/%3E%3Ctext%20x%3D%22272%22%20y%3D%22292%22%20font-size%3D%2222%22%20fill%3D%22%23222%22%3EFaden%20vorne%3C/text%3E%3Cline%20x1%3D%22450%22%20y1%3D%22285%22%20x2%3D%22510%22%20y2%3D%22285%22%20stroke%3D%22%23666%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%227%206%22/%3E%3Ctext%20x%3D%22522%22%20y%3D%22292%22%20font-size%3D%2222%22%20fill%3D%22%23222%22%3EFaden%20hinten%3C/text%3E%3C/svg%3E",
+     "ratio": 0.4583,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "So läuft der Faden. Er beginnt immer von hinten.",
+     "typ": "bild"
+    },
+    {
+     "titel": "Naht A: Vorstich",
+     "text": "Komm bei 1 nach vorne. Stich bei 2 nach hinten. Komm bei 3 wieder nach vorne. So geht es weiter bis 8.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Naht B: Steppstich",
+     "text": "Komm bei 2 nach vorne. Stich **zurück** bei 1 nach hinten. Komm bei 3 nach vorne. Stich zurück bei 2 nach hinten. Weiter so bis 8.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Verstechen (erst nach der Probe)",
+     "text": "Mache auf der Rückseite zwei kleine Stiche an derselben Stelle. Ziehe die Nadel durch die Schlinge und schneide den Faden ab.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Protokoll: Raffprobe und Stichwahl",
+   "s": {
+    "titel": "Die Raffprobe",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Halte das lose Fadenende fest und schiebe den Stoff zum Knoten. Schau auch auf die Vorderseite. Trage ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ich prüfe",
+       "Vorstich",
+       "Steppstich"
+      ],
+      [
+       "Die Linie auf der Vorderseite hat Lücken.",
+       "[ja]",
+       "[nein]"
+      ],
+      [
+       "Der Stoff lässt sich leicht zusammenschieben.",
+       "[ja]",
+       "[nein]"
+      ],
+      [
+       "Ich brauche viel Faden.",
+       "[nein]",
+       "[ja]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Setze die Wörter ein.",
+     "text": "Beim [Vorstich] läuft die Nadel immer vorwärts. Beim [Steppstich] sticht sie bei jedem Stich [zurück]. Darum liegt der Stoff [fest].",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Du willst ein Reissäckchen zunähen. Welchen Stich nimmst du? Begründe.",
+     "loesung": "Den Steppstich. Er hat vorne keine Lücken und der Stoff rutscht kaum auf dem Faden.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Du willst zwei Stoffteile nur kurz zusammenheften und den Faden später wieder herausziehen. Welchen Stich nimmst du? Begründe.",
+     "loesung": "Den Vorstich. Er ist schnell genäht und der Faden lässt sich leicht wieder herausziehen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde eine eigene Nähaufgabe. Welcher Stich passt?",
+     "loesung": "Eigene Lösung, zum Beispiel: Einen Saum raffen, dafür passt der Vorstich.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So gut konnte ich nähen:",
+     "art": "sterne",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

@@ -324,7 +324,7 @@
    },
    "bs": [
     {
-     "karten": "die Sonne | Solarzellen machen aus Sonnenlicht Strom.\nder Wind | Er dreht Windkraftanlagen, die Strom erzeugen.\ndas Wasser | Es treibt Wasserkraftwerke an, zum Beispiel an Talsperren.\ndie Biomasse | Nachwachsende Stoffe wie Holz liefern Wärme.\ndie Erdwärme | Wärme aus dem Inneren der Erde.\ndie Kohle | Sie wird in Kraftwerken verbrannt und wächst nicht nach.\ndas Erdöl | Es wird verbrannt und ist nicht unendlich da.\ndas Erdgas | Es wird verbrannt, zum Beispiel zum Heizen.",
+     "karten": "die Sonne | Solarzellen machen aus Sonnenlicht Strom.\nder Wind | Er dreht Windkraftanlagen, die Strom erzeugen.\ndas Wasser | Es treibt Wasserkraftwerke an, zum Beispiel an Talsperren.\ndie Biomasse | Nachwachsende Stoffe wie Holz liefern Wärme.\ndie Erdwärme | Wärme aus dem Inneren der Erde.\ndie Kohle | Sie wird in Kraftwerken verbrannt und wächst nicht nach.\ndas Erdöl | Es wird verbrannt und ist nicht unendlich da.\ndas Erdgas | Es wird verbrannt, zum Beispiel zum Heizen, und wächst nicht nach.",
      "inhalt": "worterkl",
      "proSeite": "8",
      "artikel": false,

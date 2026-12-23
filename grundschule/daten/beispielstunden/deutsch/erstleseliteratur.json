@@ -229,7 +229,7 @@
      "9 Minuten",
      "Lest mit zwei Rollen vor und tauscht.",
      "Zu zweit",
-     "Antwortsatz steht im Text, Wörter für neue Fragen in Aufgabe 2",
+     "Antwortsatz steht im Text, Wörter für neue Fragen auf den Bildkarten und in Aufgabe 2 der Fassung ohne Bilder",
      "Fertig, wenn beide einmal gefragt und geantwortet haben.",
      "Das Partnerkind nickt, wenn die Frage zu hören war.",
      "Blatt „Mein Lesebuch“"
@@ -250,7 +250,7 @@
      2,
      3
     ],
-    "lehrer": "Fragt: „Was hat dir beim Lesen geholfen?“\nHält die Antworten an der Tafel fest: „Sätze, die wiederkommen. Bilder. Der Finger.“\nLässt mit dem Daumen zeigen: „Ich habe ein ganzes Buch gelesen.“\nKündigt an, dass die Lesebücher in die Leseecke kommen oder mit nach Hause gehen.",
+    "lehrer": "Fragt: „Was hat dir beim Lesen geholfen?“\nHält die Antworten an der Tafel fest: „Sätze, die wiederkommen. Bilder. Der Finger.“\nLässt mit dem Daumen zeigen: „Ich habe ein ganzes Buch gelesen.“\nLässt jedes Kind sein Blatt in einen gefalteten bunten Einband legen: „Das ist dein Buch.“\nKündigt an, dass die Lesebücher in die Leseecke kommen oder mit nach Hause gehen.",
     "kinder": "Nennen eine Hilfe, zum Beispiel „Nein, nein, nein kam immer wieder.“\nZeigen den Daumen und lesen auf Wunsch eine Lieblingszeile vor.",
     "medien": [
      {
@@ -266,7 +266,7 @@
     "kommentarAp": "Der Stolz auf ein ganzes Buch wird sichtbar gemacht. Keiner wird nach Tempo verglichen."
    }
   ],
-  "material": "Blatt „Mein Lesebuch“ in zwei Fassungen: mit Bildern im Satz und als ganzer Text\nBildkarten zu Haus, Tasche, Kiste, Ball, Baum und Katze, ausgeschnitten und groß an die Tafel\nEin Katzenbild oder Stofftier für den Einstieg\nBuntstifte in Gelb, Bleistifte",
+  "material": "Blatt „Mein Lesebuch“ in zwei Fassungen: mit Bildern im Satz und als ganzer Text\nBildkarten zu Haus, Tasche, Kiste, Ball, Baum und Katze, ausgeschnitten und groß an die Tafel\nEin Katzenbild oder Stofftier für den Einstieg\nBuntstifte in Gelb, Bleistifte\nJe Kind ein buntes Blatt, in der Mitte gefaltet, als Bucheinband",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Erfahrung steht im Mittelpunkt: Ein wiederkehrendes Satzmuster hilft, einen ganzen Text selbst zu lesen.\n– Der Text ist eigens für die Stunde geschrieben: Präsens, kurze Sinnzeilen, vertraute Wörter, ein Muster mit Schlusswendung.\n\nDifferenzierung\n– Basis: Fassung mit Bildern statt Nomen, Lesefinger, gemeinsames Lesen der ersten Zeilen am Tisch, beim Vorlesen nur die Antwort.\n– Erweitert: Fassung ohne Bilder, Frage und Antwort unterstreichen, eine neue Seite schreiben.\n– Sprache: Die Präpositionen im, in der und am werden beim Legen der Bildkarten gesprochen und gezeigt.\n– Die Fassungen werden verteilt, ohne sie als leicht oder schwer zu benennen.\n\nWenn die Zeit knapp wird\n– Die neue Seite wird nur mündlich erfunden, das Schreiben folgt in der nächsten Stunde.",
   "sachanalyse": "Lesenlernen und Textmodelle\n– Lesenlernen läuft in vier Phasen, in jeder brauchen Kinder ein anderes, passendes Buch [[nefzer15 24–25]]\n– In der Phase des Lautbezugs erlesen Kinder Wörter und Sätze über die Buchstaben-Laut-Zuordnung, meist ab Klasse 1 [[nefzer15 24–25]]\n– Vignettentexte zum Selberlesen ersetzen häufige Nomen durch kleine Bilder [[nefzer15 24–25]]\n– Ein Buch wird zuerst einer Phase zugeordnet und daran gemessen, was das Kind kann und lernen soll [[nefzer15 25]]\n\nWas das Lesen erleichtert\n– Muster und Wiederholung helfen: Wer schon Erlesenes wiedererkennt, liest mit Lust weiter [[nefzer15 27]]\n– Präsens ist leichter als Präteritum, weil Zeitsprünge entfallen [[nefzer15 27]]\n– Stolperstellen sind lange oder ungewohnte zusammengesetzte Wörter und Substantivierungen [[nefzer15 27–28]]\n– Kurze Sätze mit einfacher Ordnung sind überschaubar [[nefzer15 28]]\n– Sinnbezogener Flattersatz unterstützt die begrenzte Blickspanne beim Lesen [[nefzer15 28–29]]\n– Vignetten sollen eindeutig sein [[nefzer15 29–30]]\n\nSchriftbild und Zweck\n– Conrady empfiehlt 14 bis 16 Punkt, linksbündige Zeilen ohne Worttrennung und jede Zeile als Sinnschritt [[conrady98 9–11]]\n– Ein Erstlesebuch soll schon jetzt gern gelesen werden und nicht erst auf spätere Bücher vorbereiten [[conrady98 5]]\n– Leser kann nur werden, wer lesen lernt, und bleiben nur, wer sich für das Gelesene begeistert [[nefzer15 30]]",
   "lernvoraussetzungen": "Die Kinder kennen die meisten Buchstaben des Textes und können kurze Wörter lautierend erlesen. Einige lesen noch mit Bildhilfe, andere schon ganze Zeilen. Partnerarbeit im Flüsterton ist bekannt.",

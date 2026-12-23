@@ -316,7 +316,7 @@
     },
     {
      "anw": "Was wird verkauft? Für wen ist die Anzeige?",
-     "loesung": "Verkauft wird ein Frühstücksessen mit Sternen. Die Anzeige ist für Kinder.",
+     "loesung": "Verkauft werden Knusper-Sterne, also etwas zum Essen. Die Anzeige ist für Kinder.",
      "niveau": 1,
      "z": 2,
      "lin": "",
@@ -344,16 +344,16 @@
        "Das soll ich denken oder wollen"
       ],
       [
-       "",
-       ""
+       "[Zeitdruck]",
+       "[Schnell kaufen!]"
       ],
       [
-       "",
-       ""
+       "[Sammeln]",
+       "[Alle 12 haben!]"
       ],
       [
-       "★★",
-       ""
+       "★★ [Versprechen]",
+       "[Ich werde stark.]"
       ]
      ],
      "zl": 4,

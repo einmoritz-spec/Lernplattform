@@ -137,7 +137,7 @@
      3
     ],
     "lehrer": "Stellt einen Würfel aus sechs Steckquadraten in die Mitte, öffnet ihn langsam und legt ihn flach hin. Wartet.\nLegt daneben sechs Quadrate als Rechteck aus zwei Reihen mit je drei Quadraten.\nFragt: „Aus beiden soll ein Würfel werden. Was vermutet ihr?“\nLässt ein Kind das Rechteck falten und hält die Forscherfrage an der Tafel fest: Welche sechs Quadrate lassen sich zu einem Würfel falten?",
-    "kinder": "Beschreiben den aufgeklappten Würfel, zum Beispiel: „Das sind sechs Quadrate, die aneinanderhängen.“\nZeigen mit dem Daumen, ob das Rechteck ein Würfel wird, und begründen kurz.\nBeobachten beim Falten: Zwei Flächen liegen übereinander, eine Seite bleibt offen.\nLesen die Forscherfrage und übernehmen den Begriff Würfelnetz.",
+    "kinder": "Beschreiben den aufgeklappten Würfel, zum Beispiel: „Das sind sechs Quadrate, die aneinanderhängen.“\nZeigen mit dem Daumen, ob das Rechteck ein Würfel wird, und begründen kurz.\nBeobachten beim Falten: Die Quadrate kommen sich in die Quere, Flächen liegen übereinander und Seiten bleiben offen.\nLesen die Forscherfrage und übernehmen den Begriff Würfelnetz.",
     "medien": [
      {
       "typ": "frei",
@@ -145,7 +145,7 @@
      },
      {
       "typ": "frei",
-      "name": "sechs lose Quadrate für das Rechteck"
+      "name": "sechs zum Rechteck verklebte Quadrate"
      },
      {
       "typ": "frei",
@@ -321,7 +321,7 @@
     "kommentar": "Das neue Netz zeigt, ob die Kinder das Kriterium anwenden oder nur bekannte Bilder wiederfinden. Die Daumenprobe gibt ein Bild für die Folgestunde."
    }
   ],
-  "material": "Für jedes Paar: sechs Pappquadrate mit 5 cm Kantenlänge, Klebestreifen, Schere, Karopapier mit großen Kästchen, Briefumschlag\nFür die Lehrkraft: Würfel aus Steckquadraten, sechs lose Quadrate, großes Netz aus Tonpapier mit beweglichem Quadrat, Magnete\nArbeitsblätter: „Unsere Würfelnetze“ und „Würfelnetz oder nicht?“\nVorher ausprobieren: Die Pappquadrate müssen sich mit Klebestreifen leicht falten lassen.",
+  "material": "Für jedes Paar: sechs Pappquadrate mit 5 cm Kantenlänge, Klebestreifen, Schere, Karopapier mit großen Kästchen, Briefumschlag\nFür die Lehrkraft: Würfel aus Steckquadraten, sechs mit Klebestreifen zum Rechteck verbundene Quadrate, großes Netz aus Tonpapier mit beweglichem Quadrat, Magnete\nArbeitsblätter: „Unsere Würfelnetze“ und „Würfelnetz oder nicht?“\nVorher ausprobieren: Die Pappquadrate müssen sich mit Klebestreifen leicht falten lassen.",
   "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Ob sechs Quadrate ein Würfelnetz sind, entscheidet das Falten. Es darf keine Fläche doppelt liegen und keine fehlen.\n– Alle elf Netze zu finden und zu begründen, dass es keine weiteren gibt, ist Stoff der Folgestunde.\n– Erst handeln, dann im Kopf falten.\n\nDifferenzierung\n– Basis: Tippkarte mit der Viererreihe, Pappquadrate zum Legen beim Prüfen, Satzanfänge.\n– Erweitert: alle Netze suchen und nach Ähnlichkeiten ordnen, gegenüberliegende Flächen finden, ein falsches Netz reparieren.\n– Sprache: Wörter Fläche, Kante, falten, gegenüber, doppelt mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– In der Mathekonferenz heftet jede Gruppe nur ein Netz an, die Sternaufgabe zu den gegenüberliegenden Flächen entfällt.\n\nSicherheit\n– Scheren mit runder Spitze, am Platz benutzen und nicht damit herumlaufen.",
   "sachanalyse": "Was ein Würfelnetz ist\n– Würfelnetze gehören zu den Hexominos: Sechs Quadrate hängen zusammen und lassen sich zu einem Würfel falten [[pkcwnb 1–2]]\n– Zählt man durch Drehen oder Spiegeln ineinander überführbare Netze als gleich, gibt es elf Würfelnetze [[pkcwnb 1–2]]\n\nFinden und Prüfen\n– Netze entstehen durch Aufschneiden, durch Abrollen und Umfahren eines Würfels oder durch Zusammensetzen und Falten von Quadraten [[pkcinz 249]]\n– Handlungen in beide Richtungen, vom Würfel zum Netz und zurück, stützen den Begriff besonders [[pkcinz 249]]\n– Wer weiß, dass es sechs Flächen sind und nur bestimmte Anordnungen passen, kann Fehlversuche verringern [[pkcwnu1 2]]\n– Vier Quadrate in einer Reihe bilden beim Falten einen Mantel, an jeder Seite fehlt dann noch eine Fläche [[pkcinz 251]]\n\nVorstellung und Schwierigkeiten\n– Raumvorstellung heißt, in Gedanken mit geometrischen Objekten zu handeln, sie entwickelt sich zwischen sieben und dreizehn Jahren besonders stark [[pkcwnb 1]]\n– Netze werden oft auswendig gewusst statt im Kopf gefaltet und dann in ungewohnter Lage nicht erkannt [[pkcinz 252–254]]\n– Gedrehte und gespiegelte Netze halten Kinder für verschieden, das sollte zunächst gelten dürfen [[pkcwnu1 5–6]]\n– Material und zeichnerische Forschermittel helfen, Gedanken beim Falten zu beschreiben [[pkcwnu2 3]]",
   "lernvoraussetzungen": "Die Kinder kennen den Würfel und seine quadratischen Flächen. Sie können schneiden und kleben und zeichnen auf Kästchenpapier. Netze von Körpern sind für sie neu, der Begriff Würfelnetz wird in der Stunde eingeführt.",

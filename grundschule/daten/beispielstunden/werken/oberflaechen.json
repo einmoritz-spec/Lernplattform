@@ -173,8 +173,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt Pipetten, Wasser und kalten Früchtetee aus und vergibt Ämter: Tropfen, Zeit, Protokoll, Wischen.\nLässt nach 5 Minuten die Beobachtung eintragen, dann abwischen und wieder schauen.\nStellt während des Wartens die Sternaufgabe.",
-    "kinder": "Geben auf jedes Brettchen drei Tropfen, stellen den Timer auf 5 Minuten und beobachten.\nWischen ab und prüfen, ob ein Fleck bleibt.\nTragen in die Tabelle ein und bearbeiten Aufgabe 2.",
+    "lehrer": "Teilt Pipetten und kalten roten Früchtetee aus (mit Tee sieht man Flecken gut) und vergibt Ämter: Tropfen, Zeit, Protokoll, Wischen.\nLässt nach 5 Minuten die Beobachtung eintragen, dann abwischen und wieder schauen.\nStellt während des Wartens die Sternaufgabe.",
+    "kinder": "Geben auf jedes Brettchen drei Tropfen Tee, stellen den Timer auf 5 Minuten und beobachten.\nWischen ab und prüfen, ob ein Fleck bleibt.\nTragen in die Tabelle ein und bearbeiten Aufgabe 2.",
     "medien": [
      {
       "typ": "blatt",
@@ -428,15 +428,15 @@
     {
      "src": "bilder/werken/oberflaechen.svg",
      "ratio": 0.6667,
-     "breite": 56,
+     "breite": 46,
      "align": "mitte",
      "rahmen": false,
-     "unter": "",
+     "unter": "Holz kann auch farbig beschichtet sein. Du testest heute vier Brettchen, ohne Lasur.",
      "typ": "bild"
     },
     {
      "titel": "So testest du fair",
-     "text": "Gleiches Holz, drei Tropfen auf jedes Brettchen, 5 Minuten warten, dann abwischen.",
+     "text": "Gleiches Holz, drei Tropfen Früchtetee auf jedes Brettchen, 5 Minuten warten, dann abwischen.",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
@@ -504,7 +504,7 @@
      "anw": "Was kann der Test nicht zeigen? Nenne eine Frage, die noch offen ist.",
      "loesung": "Zum Beispiel: Er zeigt nicht, wie lange die Schicht hält, wenn man sie oft wäscht.",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

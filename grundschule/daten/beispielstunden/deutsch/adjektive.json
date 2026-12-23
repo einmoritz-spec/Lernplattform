@@ -66,7 +66,7 @@
     "kb": "Sprache und Sprachgebrauch untersuchen",
     "diff": {
      "an": true,
-     "basis": "mit den regelmäßigen Formen lang, weit, schwer und den Wortkarten der Treppe",
+     "basis": "mit den Formen von lang, weit und schwer und den Wortkarten der Treppe",
      "erw": "mit den besonderen Formen hoch, gut und viel"
     },
     "quelle": {
@@ -131,7 +131,7 @@
      1,
      3
     ],
-    "lehrer": "Legt zwei fast gleich lange und einen kurzen Stift in die Mitte und wartet.\nFragt: „Was kann man über die Stifte sagen?“\nHält Sätze wie „Der ist groß.“ fest und fragt: „Ist er auch groß neben dem Lineal?“\nStellt die Forscherfrage: Wie vergleicht man genau?",
+    "lehrer": "Legt zwei gleich lange und einen kurzen Stift in die Mitte und wartet.\nFragt: „Was kann man über die Stifte sagen?“\nHält Sätze wie „Der ist groß.“ fest und fragt: „Ist er auch groß neben dem Lineal?“\nStellt die Forscherfrage: Wie vergleicht man genau?",
     "kinder": "Beschreiben die Stifte und legen sie aneinander.\nMerken, dass „groß“ allein wenig sagt, und bilden erste Vergleiche wie „Der ist länger.“",
     "medien": [
      {
@@ -202,7 +202,7 @@
      },
      {
       "typ": "frei",
-      "name": "Stationen: Stifte und Lineale, Maßband mit Absprunglinie, drei Taschen mit verschieden vielen Büchern, drei Sätze Pappbecher"
+      "name": "Stationen: Stifte und Lineale, Maßband mit Absprunglinie, drei Taschen mit Büchern (zwei gleich schwer), drei Sätze Pappbecher"
      }
     ],
     "kommentar": "Die Kinder erzeugen die Vergleiche selbst, bevor sie sie aufschreiben. Die vierte Station führt auf die besondere Form höher. Bewegung ist eingebaut, deshalb ist keine eigene Pause nötig.",
@@ -314,8 +314,8 @@
     "kommentarAp": "Die Rückkehr zum Anfang gibt der Stunde einen runden Abschluss."
    }
   ],
-  "material": "Station 1: drei verschieden lange Stifte, zwei Lineale\nStation 2: Maßband, Klebestreifen als Absprunglinie, Kreide\nStation 3: drei gleiche Taschen mit verschieden vielen Büchern\nStation 4: Pappbecher für drei Türme\nAußerdem: Wortkarten für die Treppe, Plakat mit den Satzmustern, Timer, je Kind Forscherblatt und Übungsblatt",
-  "notizen": "Didaktischer Schwerpunkt\n– Vergleiche brauchen die passende Form und das passende Vergleichswort: so … wie, …er als, am …sten.\n\nDifferenzierung\n– Basis: Satzmuster, regelmäßige Formen, Rollen mit klarem Auftrag.\n– Erweitert: besondere Formen hoch, gut, viel und eine eigene Vergleichsfrage.\n– Sprache: Die Endung -er wird beim Sprechen betont.\n\nSicherheit\n– Beim Standweitsprung eine freie, rutschfeste Fläche und nur ein Kind springt.\n– Die Taschen bleiben leicht genug zum Anheben.\n\nWenn die Zeit knapp wird\n– Station 4 wird gemeinsam in der Sicherung gezeigt, in der Übung entfällt die Sternaufgabe.",
+  "material": "Station 1: drei Stifte (zwei davon gleich lang), zwei Lineale\nStation 2: Maßband, Klebestreifen als Absprunglinie, Kreide\nStation 3: drei gleiche Taschen mit Büchern (zwei gleich schwer, eine schwerer)\nStation 4: Pappbecher für drei Türme\nEinstieg: zwei gleich lange und ein kurzer Stift, ein Lineal\nAußerdem: Wortkarten für die Treppe, Plakat mit den Satzmustern, Timer, je Kind Forscherblatt und Übungsblatt",
+  "notizen": "Didaktischer Schwerpunkt\n– Vergleiche brauchen die passende Form und das passende Vergleichswort: so … wie, …er als, am …sten.\n\nDifferenzierung\n– Basis: Satzmuster, die Formen von lang, weit und schwer, Rollen mit klarem Auftrag.\n– Erweitert: besondere Formen hoch, gut, viel und eine eigene Vergleichsfrage.\n– Sprache: Die Endung -er wird beim Sprechen betont.\n\nSicherheit\n– Beim Standweitsprung eine freie, rutschfeste Fläche und nur ein Kind springt.\n– Die Taschen bleiben leicht genug zum Anheben.\n\nWenn die Zeit knapp wird\n– Station 4 wird gemeinsam in der Sicherung gezeigt, in der Übung entfällt die Aufgabe mit drei Sternen.",
   "sachanalyse": "Was Adjektive leisten\n– Adjektive sagen, wie etwas ist, und man verwendet sie, um zu verdeutlichen, zu unterscheiden und zu bewerten [[gsg 26]]\n– Adjektive kann man steigern, um Unterschiede auszudrücken [[gsg 30]]\n– Es gibt Grundstufe (Positiv), 1. Vergleichsstufe (Komparativ) und 2. Vergleichsstufe (Superlativ) [[gsg 30]]\n\nBildung der Vergleichsstufen\n– Die 1. Stufe wird mit -er, die 2. Stufe mit -st gebildet [[gsg 32]]\n– Manche Adjektive wechseln den Vokal, zum Beispiel stark, stärker [[gsg 32]]\n– Besondere Formen haben hoch, gut und viel [[gsg 33]]\n– Manche Adjektive wie tot, quadratisch oder viele Farben werden meist nicht gesteigert [[gsg 33]]\n\nVergleichen und Beugen\n– Beim direkten Vergleich nutzt man so … wie, als und am [[gsg 32]]\n– Vor dem Nomen wird das gesteigerte Adjektiv gebeugt, beim Verb bleibt es unverändert: Tom rennt schneller [[gsg 31]]",
   "lernvoraussetzungen": "Die Kinder kennen das Adjektiv als Wiewort und haben mit Lineal und Maßband schon gemessen. In Alltagssprache vergleichen sie bereits, oft noch ungenau.",
   "lv": {

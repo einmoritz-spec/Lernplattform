@@ -185,7 +185,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt den Kasten mit den Testwörtern: „Setze eines davor. Passt es zu dem Wort, dann schreibst du groß.“ Macht ein Beispiel: „Wir haben großes Glück.“\nTeilt Blatt 2 (fünf Sätze) oder Blatt 3 (sieben Sätze) aus.\nHilft gezielt, wenn ein Kind das Testwort auf das falsche Wort bezieht.",
+    "lehrer": "Zeigt den Kasten mit den Testwörtern: „Setze eines davor. Passt es zu dem Wort, dann schreibst du groß.“ Macht ein Beispiel: „Ich habe großen Hunger.“\nTeilt Blatt 2 (fünf Sätze) oder Blatt 3 (sieben Sätze) aus.\nHilft gezielt, wenn ein Kind das Testwort auf das falsche Wort bezieht.",
     "kinder": "Sprechen zu jedem unterstrichenen Wort die Probe laut und kreuzen an.\nSchreiben das Wort richtig auf.\nVergleichen mit dem Partnerkind und begründen Unterschiede.",
     "medien": [
      {
@@ -235,7 +235,7 @@
     "kommentarAp": "Alle bekommen eine Stimme, auch wer nicht sprechen möchte, mit dem Daumen."
    }
   ],
-  "material": "Wortkarten „die“, „kleine“, „freche“, „Katze“ für die Tafel, zwei Satzstreifen („Mia hat angst.“ und „Mia hat Angst.“)\nFür jedes Kind: Blatt 1 „Treppengedichte bauen“ und Blatt 2 „Groß oder klein?“ oder Blatt 3 „Testwort-Profis“\nWerkzeug der App: Timer",
+  "material": "Wortkarten „die“, „kleine“, „freche“, „Katze“ für die Tafel, zwei Satzstreifen („Mia hat angst.“ und „Mia hat Angst.“)\nAdjektivkarten mit den Wörtern aus dem Wortkasten für Kinder, die die Treppe lieber legen\nFür jedes Kind: Blatt 1 „Treppengedichte bauen“ und Blatt 2 „Groß oder klein?“ oder Blatt 3 „Testwort-Profis“\nWerkzeug der App: Timer",
   "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Einsicht, dass man die Großschreibung an der erweiterbaren Wortgruppe prüfen kann, auch bei Gefühlen.\n– Satzanfänge und Namen werden nicht erneut behandelt.\n\nDifferenzierung\n– Basis: Wortkasten mit Adjektiven, Treppen zu zweit, Blatt 2 mit fünf Sätzen.\n– Erweitert: eigene Adjektive, Blatt 3 mit sieben Sätzen, eine Nominalisierung und ein eigener Satz.\n– Sprache: Die Adjektive vorher mit Gesten klären. Kinder mit wenig Deutsch dürfen die Treppe mit den Karten legen.\n\nWenn die Zeit knapp wird\n– Auf Blatt 1 genügen die Treppen für Angst und Freude, der Merksatz entsteht mündlich.",
   "sachanalyse": "Die satzinterne Großschreibung\n– Sie ist das auffälligste Kennzeichen der deutschen Schrift gegenüber anderen Alphabetschriften und ein Fehlerschwerpunkt, Satzanfang und Eigennamen fallen leichter [[hgr 10]]\n– Nomen werden großgeschrieben, aber nicht jedes großgeschriebene Wort ist ein Nomen [[roeber15 296]]\n– Abstrakta benennen etwas, was man fühlt, denkt oder sich vorstellt, zum Beispiel die Freude und das Glück [[gsg 9]]\n\nProben\n– Erweiterungsprobe: Lässt sich vor ein Wort ein Attribut setzen, wird es großgeschrieben, zum Beispiel großes Glück [[hgr 11]]\n– Testwörter wie groß oder schön verändern sich vor einem Nomen, sonst bleiben sie unverändert [[betzdroll20 99]]\n– Treppengedichte erweitern eine Wortgruppe Stufe um Stufe, das großgeschriebene Wort bleibt am Ende [[betzdroll20 97–98]]\n– Die Proben haben Grenzen, etwa bei des Weiteren oder im Allgemeinen [[betzdroll20 22, 162]]\n\nLernen\n– Konkreta schreiben die meisten später richtig, Abstrakta und Nominalisierungen bleiben bei Schwächeren lange fehleranfällig [[betzdroll20 96]]\n– Erst wenn Kinder durch Erkundungen orientiert sind, helfen grammatische Proben, und es sollten Konkreta, Abstrakta, Satzanfänge und Namen vorkommen [[hgr 21]]\n– Eine selbst zurechtgelegte Regel lautet: Groß schreibt man, wenn man der, die oder das davorsetzen kann [[mann10 17]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Satzanfänge, Namen und viele Nomen großgeschrieben werden, und kennen Artikel und Adjektive aus dem Unterricht. Die Probe mit einem vorangestellten Wort ist für die meisten neu.",
@@ -370,7 +370,7 @@
     },
     {
      "anw": "Ergänze den Merksatz: Ein Wort schreibe ich groß, wenn …",
-     "loesung": "… ich davor ein passendes Wort setzen kann und das Wort am Ende bleibt, zum Beispiel die große Angst.",
+     "loesung": "… ich große, großer, großes oder großen davorsetzen kann, zum Beispiel die große Angst.",
      "niveau": 1,
      "z": 2,
      "lin": "",

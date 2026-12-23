@@ -330,9 +330,13 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt die drei Merkmale vor: ohne Risse, Rand gleich dick, steht fest.\nBittet, zuerst die eigene Schale zu prüfen und dann die des Nachbarkindes zu loben: „Mir gefällt …, weil …“\nLädt zu einem leisen Rundgang zum Trockenbrett ein.",
-    "kinder": "Prüfen die eigene Schale und kreuzen auf der Prüfkarte an.\nLoben eine Schale mit Grund.\nBetrachten die Vielfalt der Formen.",
+    "lehrer": "Stellt die drei Merkmale vor: ohne Risse, Rand gleich dick, steht fest.\nBittet, zuerst die eigene Schale zu prüfen und dann die des Nachbarkindes zu loben: „Mir gefällt …, weil …“\nLädt zu einem leisen Rundgang zum Trockenbrett ein.\nWer fertig ist, malt seine Schale auf das Blatt „Meine Daumenschale“.",
+    "kinder": "Prüfen die eigene Schale und kreuzen auf der Prüfkarte an.\nLoben eine Schale mit Grund.\nBetrachten die Vielfalt der Formen.\nMalen ihre Schale.",
     "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
      {
       "typ": "blatt",
       "ref": "b2"
@@ -375,7 +379,7 @@
     "kommentar": "Der Rat an ein anderes Kind sichert die Begründung in eigenen Worten. Der Blick auf Trocknen und Brennen erklärt, warum die Schale noch nicht benutzt werden darf."
    }
   ],
-  "material": "Für jedes Kind: Portion Ton (etwa wie eine Orange) und ein kleiner Probierklumpen (dazu einige angetrocknete Stücke zum Vergleichen), wasserfeste Unterlage, Modellierstäbchen, Bildfolge und Prüfkarte\nFür je zwei Kinder: Wasserschälchen, Schwämmchen\nFür die Lehrkraft: Stoffbeutel mit Ton in einer Tüte, gebrannte Tonschale, Wortkarten mit Bild, vier große Schrittbilder, Bildkarten für die Dienste\nZum Aufräumen: Eimer, Lappen, luftdichte Kiste, feuchte Tücher, Hautcreme, Trockenbrett\nVorher ausprobieren: Ist der Ton weich genug? Gibt es eine Möglichkeit zum Brennen? Ton mit möglichst geringen Gefahrenhinweisen wählen.",
+  "material": "Für jedes Kind: Portion Ton (etwa wie eine Orange) und ein kleiner Probierklumpen (dazu einige angetrocknete Stücke zum Vergleichen), wasserfeste Unterlage, Modellierstäbchen, Bildfolge und Prüfkarte; bei Bedarf dünne Handschuhe\nFür je zwei Kinder: Wasserschälchen, Schwämmchen\nFür die Lehrkraft: Stoffbeutel mit Ton in einer Tüte, gebrannte Tonschale, Wortkarten mit Bild, vier große Schrittbilder, Bildkarten für die Dienste\nZum Aufräumen: Eimer, Lappen, luftdichte Kiste, feuchte Tücher, Hautcreme, Trockenbrett\nVorher ausprobieren: Ist der Ton weich genug? Gibt es eine Möglichkeit zum Brennen? Ton mit möglichst geringen Gefahrenhinweisen wählen.",
   "notizen": "Didaktischer Schwerpunkt\n– Die Stunde übt eine einzige Technik, die Daumenschale: kleine Schritte, feuchte Finger, drehen nach jedem Druck.\n– Aufbaukeramik und Glasieren folgen später. Die Schalen trocknen einige Tage langsam und ohne Zugluft, gebrannt wird nur im geeigneten Ofen durch Erwachsene.\n\nDifferenzierung\n– Basis: vorgerollte Kugel, Partnerkind zeigt, Wörter einkreisen und Ankreuzen statt Schreiben.\n– Erweitert: Muster mit dem Stäbchen, Rand besonders gleichmäßig, Vergleich mit angetrocknetem Ton, Satz mit „weil“.\n– Sprache: Wortkarten weich, kühl, feucht, Riss und Rand mit Bild und zum Fühlen.\n– Wahrnehmung: Kinder, die Ton ungern anfassen, beginnen mit Werkzeug oder dünnen Handschuhen.\n\nSicherheit\n– Ton und Werkzeug kommen nicht in den Mund, am Werkplatz wird nicht gegessen und getrunken.\n– Verschüttetes sofort beseitigen und nass putzen, nicht trocken kehren.\n– Nasser Ton ist glatt: Den Boden gleich wischen.\n– Nach der Arbeit Hände waschen und eincremen. Kinder mit offenen Stellen an den Händen tragen Handschuhe.\n\nWenn die Zeit knapp wird\n– Die Präsentation nur in der Tischgruppe durchführen.\n– Das Muster weglassen.",
   "sachanalyse": "Formen der Daumenschale\n– Ein handlicher Klumpen wird in der Handfläche mit dem Daumen eingedrückt und nach und nach schalenförmig aufgeweitet [[dgk 11]]\n– Das geschieht in vielen kleinen Schritten, denn bei starker Verformung wird der Werkstoff rissig; die Hände bleiben etwas feucht [[dgk 11]]\n– Nach der Formung wird mit nassen Fingern oder Schwämmchen geglättet, Verzierungen gelingen mit Stäbchen oder Formstempeln [[dgk 11]]\n\nDer Werkstoff\n– Lehm ist Ton, der mit Sand oder Kies angereichert ist; die Plättchengestalt der kleinsten Teile bestimmt seine Bildsamkeit [[dgk 7]]\n– Wasser umgibt die Plättchen wie eine Haut, dann lassen sie sich leicht verschieben und halten doch zusammen [[dgk 7]]\n– Ton wird feucht gehalten, in luftdichten Behältern und mit feuchten Tüchern umwickelt [[dgk 9]]\n\nTrocknen und Brennen\n– Die Grünlinge trocknen in einem warmen, zugfrei gelüfteten Raum; einseitige Zugluft verursacht Risse [[dgk 16]]\n– Noch feuchte Rohlinge dürfen auf keinen Fall in den Ofen [[dgk 16]]\n– Im Rohbrand werden die trockenen Formlinge bei etwa 900 °C verfestigt [[dgk 17]]\n\nGesundheit und Ordnung\n– Ton entfettet die Haut relativ stark, nach der Arbeit ist eine Hautcreme zu verwenden [[dgk 10]]\n– Verschüttetes Material sofort beseitigen und nass oder mit Staubsauger reinigen, nicht trocken kehren [[nepsi]]\n– In Fachräumen wird nicht gegessen und getrunken, nach der Arbeit werden bei Bedarf die Hände gewaschen [[kmbwte 2, 3]]",
   "lernvoraussetzungen": "Die Kinder haben mit Knete oder Sand gespielt und können eine Kugel zwischen den Händen rollen. Kurze Sätze können die meisten lesen, Bilder und Vormachen stützen die Anleitung. Das Arbeiten mit Ton ist für manche neu.",
@@ -527,7 +531,7 @@
     },
     {
      "anw": "Warum drückst du langsam und mit nassen Fingern?",
-     "loesung": "Die gute Schale ist B. So reißt der Ton nicht.",
+     "loesung": "Damit der Ton nicht reißt. So gelingt B.",
      "niveau": 2,
      "z": 1,
      "lin": "",

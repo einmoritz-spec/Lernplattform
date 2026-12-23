@@ -403,27 +403,31 @@
      "zellen": [
       [
        "Glas",
-       "1. Messung (Sekunden)",
-       "2. Messung (Sekunden)"
+       "1. Messung (s)",
+       "2. Messung (s)",
+       "3. Messung (s) ★★"
       ],
       [
        "klein",
+       "",
        "",
        ""
       ],
       [
        "mittel",
        "",
+       "",
        ""
       ],
       [
        "groß",
        "",
+       "",
        ""
       ]
      ],
      "zl": 4,
-     "sp": 3,
+     "sp": 4,
      "kopf": true,
      "zh": 11,
      "align": "links",

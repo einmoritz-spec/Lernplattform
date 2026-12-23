@@ -79,9 +79,10 @@
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
      "bed": "zu einem vorgegebenen Satz",
-     "mass": "passend zur Aufgabe",
+     "mass": "eigenständig",
      "inhalt": "ein Bild",
-     "op": "gestalten"
+     "op": "gestalten",
+     "nach": ", das mehr erzählt als der Satz"
     },
     "th": [
      "sach",
@@ -179,7 +180,7 @@
      "18 Minuten",
      "Lest die Sätze, schaut die Bilder genau an und schreibt, was sie zeigen.",
      "Zu zweit, abwechselnd lesen und zeigen",
-     "Frage „Woran siehst du das?“, Wörter Bett, Schrank, Ball, Socke an der Tafel",
+     "Frage „Woran siehst du das?“, Wörter Zimmer, Bett, Schrank, Spielsachen, ordentlich an der Tafel",
      "Fertig, wenn zu allen drei Seiten etwas steht.",
      "Vergleicht mit einem anderen Paar und zeigt die Stellen im Bild.",
      "Blatt „Tom räumt auf“"
@@ -196,7 +197,7 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Sagt Sätze an und die Bewegung dazu verkehrt: „Ich sitze ganz still“, dabei hüpfen. Fordert die Kinder auf, den Satz zu sagen und das Gegenteil zu tun.",
+    "lehrer": "Sagt Sätze an und macht dazu die verkehrte Bewegung: sagt „Ich sitze ganz still“ und hüpft dabei. Fordert die Kinder auf, den Satz zu sagen und das Gegenteil zu tun.",
     "kinder": "Sprechen den Satz nach und bewegen sich dabei anders, zum Beispiel „Ich schlafe“ und dabei winken.",
     "medien": [],
     "kommentar": "Die Pause spielt den Kern mit dem Körper: Gesagtes und Gezeigtes können auseinandergehen.",
@@ -380,7 +381,7 @@
   "ziele": [
    "Die Schülerinnen und Schüler können anhand der drei Buchseiten „Tom räumt auf“ in eigenen Worten die Aussagen von Text und Bild vergleichen.",
    "Die Schülerinnen und Schüler können mit Hilfe des Bildes genau Einzelheiten, die der Text nicht erzählt, benennen.",
-   "Die Schülerinnen und Schüler können zu einem vorgegebenen Satz passend zur Aufgabe ein Bild gestalten.",
+   "Die Schülerinnen und Schüler können zu einem vorgegebenen Satz eigenständig ein Bild gestalten, das mehr erzählt als der Satz.",
    "Die Schülerinnen und Schüler können in der Ratepräsentation aufmerksam und begründet das Bild eines anderen Kindes beschreiben."
   ]
  },
@@ -436,7 +437,7 @@
     },
     {
      "anw": "Was zeigt das Bild? Schreibe.",
-     "loesung": "Ball, Auto und Socke schauen unter dem Bett hervor.",
+     "loesung": "Die Sachen sind nur versteckt, unter dem Bett und im Schrank.",
      "niveau": 1,
      "z": 1,
      "lin": "",

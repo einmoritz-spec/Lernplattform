@@ -95,7 +95,7 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "mit den Satzanfängen „Berlin ist die Hauptstadt von …“ und „Erfurt ist die Hauptstadt von …“",
+     "basis": "mit den Satzanfängen „Berlin ist die Hauptstadt von …“ und „Erfurt ist die Landeshauptstadt von …“",
      "erw": "mit einem eigenen Beispiel für ein anderes Bundesland"
     }
    }
@@ -172,7 +172,7 @@
      "Findet die Länder und Städte auf dem Plakat und füllt das Aufgabenblatt aus.",
      "Zu zweit, abwechselnd suchen und schreiben",
      "Legende unten rechts auf dem Plakat",
-     "Fertig, wenn Lückentext und Stadtstaaten ausgefüllt sind.",
+     "Fertig, wenn die Aufgaben 1 bis 3 ausgefüllt sind.",
      "Vergleicht mit dem Paar neben euch.",
      "Plakat und Blatt „Unterwegs auf dem Deutschlandplakat“"
     ]
@@ -234,12 +234,12 @@
       "ref": "b1"
      }
     ],
-    "kommentar": "Das Ticket zeigt, ob die beiden Begriffe sicher getrennt werden. Lageaufgaben werden mehrmals wiederholt, weil das nachweislich hilft [[adaerde18 224–225]]."
+    "kommentar": "Das Ticket zeigt, ob die beiden Begriffe sicher getrennt werden. Lageaufgaben werden mehrmals wiederholt, weil das in einer Studie geholfen hat [[adaerde18 224–225]]."
    }
   ],
   "material": "Seil für den Umriss, zwei Schilder „Norden“ und „Süden“, große Deutschlandkarte\nJe Paar: das Plakat (Blatt „Deutschlandplakat“, möglichst in Farbe) und das Aufgabenblatt\nJe Kind: ein Exit-Ticket",
   "notizen": "Didaktischer Schwerpunkt\n– Zwei Begriffe sicher trennen: Hauptstadt und Landeshauptstadt. Alle 16 Länder auswendig zu wissen ist in dieser Stunde nicht das Ziel.\n– Großlandschaften, Flüsse und Geschichte folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: Lückentext mit sechs vorgegebenen Ländern, Partnerkind, Legende auf dem Plakat.\n– Erweitert: Stadtstaaten begründen, weitere Länder mit Nachbarn suchen.\n– Sprache: Die Wörter Bundesland, Landeshauptstadt, Hauptstadt und Stadtstaat mit Beispiel an die Tafel hängen.\n– Zugewanderte Kinder dürfen einen Ort aus einem anderen Land nennen und zeigen, wo er ungefähr liegt.\n\nWenn die Zeit knapp wird\n– Die Sternaufgaben werden zur Wochenplanaufgabe.\n– Das Exit-Ticket wird mündlich beantwortet.",
-  "sachanalyse": "Die 16 Länder\n– Deutschland ist ein Bundesstaat: 16 Bundesländer bilden zusammen die Bundesrepublik [[bpbbl]]\n– Berlin, Hamburg und Bremen sind Stadtstaaten, also Stadt und Land zugleich [[bpbbl]]\n– Jedes Bundesland hat eine Landeshauptstadt, zum Beispiel Erfurt in Thüringen und Wiesbaden in Hessen [[hdk 1]]\n\nHauptstadt und Städte\n– Berlin ist die Hauptstadt der Bundesrepublik [[gg22]]\n– Berlin ist mit rund 3,7 Millionen Menschen (Ende 2025) auch die größte Stadt [[sbbber]]\n\nLage in Europa\n– Deutschland liegt mitten in Europa, mit Küsten an Nord- und Ostsee im Norden und den Alpen im Süden [[tudgeo]]\n– Es hat neun Nachbarländer, darunter Polen, Österreich, Frankreich und die Niederlande [[tudgeo]]\n\nVorstellungen der Kinder\n– Vom eigenen Land haben Kinder oft einzelne Ortsinseln im Kopf, die wenig verbunden sind [[adaerde18 224]]\n– Lage und Entfernungen werden besser, wenn solche Aufgaben mehrmals gelöst werden [[adaerde18 224–225]]",
+  "sachanalyse": "Die 16 Länder\n– Deutschland ist ein Bundesstaat: 16 Bundesländer bilden zusammen die Bundesrepublik [[bpbbl]]\n– Berlin, Hamburg und Bremen sind Stadtstaaten, also Stadt und Land zugleich [[bpbbl]]\n– Jedes Bundesland hat eine Landeshauptstadt, zum Beispiel Erfurt in Thüringen und Wiesbaden in Hessen [[hdk 1]]\n\nHauptstadt und Städte\n– Berlin ist die Hauptstadt der Bundesrepublik [[gg22]]\n– Berlin ist mit rund 3,7 Millionen Menschen (Ende 2025) auch die größte Stadt [[sbbber]]\n\nLage in Europa\n– Deutschland liegt mitten in Europa, mit Küsten an Nord- und Ostsee im Norden und den Alpen im Süden [[tudgeo]]\n– Es hat neun Nachbarländer, darunter Polen, Österreich, Frankreich und die Niederlande [[tudgeo]]\n\nVorstellungen der Kinder\n– Vom eigenen Land haben Kinder oft einzelne Ortsinseln im Kopf, die wenig verbunden sind [[adaerde18 224]]\n– Aufgaben zu Lage und Entfernungen in Europa fielen Kindern schwer, nach dem Unterricht wurden sie deutlich besser, vor allem durch mehrmaliges Lösen [[adaerde18 224–225]]",
   "lernvoraussetzungen": "Die Kinder kennen die Himmelsrichtungen und haben schon mit Karten gearbeitet. Ihr Wissen über Deutschland stammt oft aus Reisen und von Verwandten und ist sehr unterschiedlich. Eine Legende lesen zu können hilft.",
   "lv": {
    "vw": [

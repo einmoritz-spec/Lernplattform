@@ -95,7 +95,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "große Bildkarte „Mia“ (vergrößert von den Kinderkarten)"
+      "name": "große Namenskarte „Mia“ (vergrößert von den Kinderkarten)"
      },
      {
       "typ": "frei",
@@ -106,7 +106,7 @@
    },
    {
     "phase": "Erarbeitung",
-    "min": 17,
+    "min": 15,
     "soz": [
      "ga"
     ],
@@ -138,7 +138,7 @@
     ],
     "kommentar": "Die erfundenen Kinder erlauben eine ehrliche Prüfung, ohne dass jemand aus der Klasse als Vertreter einer Gruppe herhalten muss. Das Sortieren macht sichtbar, dass einige passende Beispiele noch nichts über alle sagen.",
     "auftrag": [
-     "12 Minuten",
+     "10 Minuten",
      "Legt zu jedem Satz die Karten in zwei Haufen und schreibt die Namen auf.",
      "In der Tischgruppe, abwechselnd liest jedes Kind eine Karte vor.",
      "Kinderkarten, Beispiel am ersten Satz",
@@ -149,7 +149,7 @@
    },
    {
     "phase": "Anwendung",
-    "min": 11,
+    "min": 13,
     "soz": [
      "pa",
      "kl"
@@ -163,8 +163,8 @@
      2,
      3
     ],
-    "lehrer": "Fragt: „Warum stimmt der erste Satz nicht?“ und hält fest: Ein Kind, das anders ist, reicht. Wir sagen „manche“ statt „alle“.\nSpielt mit einer Handpuppe vor: „Lea, du bist ein Mädchen. Fahrräder reparieren kannst du nicht.“\nFragt: „Was kann Lea oder ein anderes Kind darauf sagen?“",
-    "kinder": "Begründen mit Jonas oder Emil, warum „alle Jungen“ nicht stimmt.\nÜben mit dem Nachbarkind eine Antwort, zum Beispiel „Das weißt du doch nicht. Frag sie erst!“\nZwei Paare spielen ihre Antwort vor.",
+    "lehrer": "Fragt: „Warum stimmt der erste Satz nicht?“ und hält fest: Ein Kind, das anders ist, reicht. Wir sagen „manche“ statt „alle“.\nSpielt mit einer Handpuppe vor: „Lea, du bist ein Mädchen. Fahrräder reparieren kannst du nicht.“\nFragt: „Was kann Lea oder ein anderes Kind darauf sagen?“\nLässt nach dem Vorspielen jedes Kind eine Aufgabe mit Sternen wählen.",
+    "kinder": "Begründen mit Jonas oder Emil, warum „alle Jungen“ nicht stimmt.\nÜben mit dem Nachbarkind eine Antwort, zum Beispiel „Das weißt du doch nicht. Frag sie erst!“\nZwei Paare spielen ihre Antwort vor.\nBearbeiten danach eine Aufgabe mit Sternen.",
     "medien": [
      {
       "typ": "frei",
@@ -181,13 +181,13 @@
     ],
     "kommentar": "Aus der Prüfung wird Handeln: Ein Vorurteil kann jemanden ausschließen, und eine kurze, ruhige Antwort hilft. Die Puppe schützt die Kinder, weil niemand selbst angesprochen wird.",
     "auftrag": [
-     "6 Minuten",
+     "8 Minuten",
      "Spielt die Szene und antwortet so, dass Lea mitmachen kann.",
      "Zu zweit",
      "Satzkarten an der Tafel",
-     "Fertig, wenn jedes Kind einmal geantwortet hat.",
+     "Fertig, wenn jedes Kind einmal geantwortet und eine Sternaufgabe gelöst hat.",
      "Zwei Paare spielen vor, die Klasse sagt, was freundlich war.",
-     "Rollenspiel und die Aufgaben mit Sternen"
+     "Rollenspiel, danach eine Aufgabe mit Sternen"
     ]
    },
    {
@@ -205,18 +205,18 @@
      2,
      3
     ],
-    "lehrer": "Zeigt wieder die Karte „Mia“ und fragt: „Wie findest du heraus, was ein Kind gern macht?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum „alle“ oft nicht stimmt.“\nBeendet mit der Frage: „Gibt es einen „Alle“-Satz, den du ab heute prüfen willst?“",
+    "lehrer": "Zeigt wieder die Karte „Mia“ und fragt: „Wie findest du heraus, was ein Kind gern macht?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum ‚alle‘ oft nicht stimmt.“\nBeendet mit der Frage: „Gibt es einen ‚Alle‘-Satz, den du ab heute prüfen willst?“",
     "kinder": "Antworten in einem Satz, zum Beispiel „Ich frage das Kind.“\nSchätzen sich ein und nennen einen Satz, den sie prüfen wollen, wenn sie möchten.",
     "medien": [
      {
       "typ": "frei",
-      "name": "große Bildkarte „Mia“"
+      "name": "große Namenskarte „Mia“"
      }
     ],
     "kommentar": "Der Rückgriff auf das Rätsel schließt den Bogen. Die freiwillige letzte Frage überträgt die Einsicht auf den Alltag, ohne Kinder zu Persönlichem zu drängen."
    }
   ],
-  "material": "Für jede Tischgruppe: ausgeschnittene Kinderkarten und das Blatt „Stimmt das wirklich?“ für jedes Kind\nFür die Lehrkraft: große Bildkarte „Mia“, Handpuppe, Satzkarten, drei Sätze auf Streifen, Timer\nVorher: Karten auf festes Papier drucken und prüfen, ob ein Name in der Klasse vorkommt, dann den Namen ändern.",
+  "material": "Für jede Tischgruppe: ausgeschnittene Kinderkarten und das Blatt „Stimmt das wirklich?“ für jedes Kind\nFür die Lehrkraft: große Namenskarte „Mia“, Handpuppe, Satzkarten, drei Sätze auf Streifen, Timer\nVorher: Karten auf festes Papier drucken und prüfen, ob ein Name in der Klasse vorkommt, dann den Namen ändern.",
   "notizen": "Didaktischer Schwerpunkt\n– Eine einzige Einsicht: Ein „Alle“-Satz über eine Gruppe stimmt nicht, wenn auch nur ein Kind anders ist. Was jemand mag oder kann, erfährt man durch Fragen.\n– Die Kinderkarten sind erfunden. Kein Kind der Klasse wird nach seiner Gruppe befragt, Beiträge über eigene Erlebnisse sind freiwillig.\n\nDifferenzierung\n– Basis: ein Satz mit vier Jungen-Karten (Ben, Jonas, Paul, Emil), Satzanfang „Das stimmt nicht, denn …“, Satzkarten im Rollenspiel.\n– Erweitert: alle drei Sätze, eigener „Alle“-Satz mit Prüfweg, eigene Antwort mit Einladung zum Mitmachen.\n– Sprache: Die Wörter alle, manche, niemand, Vorurteil hängen mit Beispiel an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Gruppen prüfen nur die ersten beiden Sätze, der Brillen-Satz wird gemeinsam geprüft.",
   "sachanalyse": "Vorurteile und Stereotype\n– Vorurteile sind vorschnelle, feste Urteile über Menschen ohne Prüfung, nur weil sie zu einer Gruppe gehören [[hlvor]]\n– Kinder lernen, Vorurteile in Medien und im Alltag zu erkennen [[lpsth26 33]]\n– Dazu gehört, eigene Vorurteile und feste Wahrnehmungsmuster zu prüfen [[lpslsa26 28]]\n– Stereotype ordnen viele Eindrücke und sind nicht einfach falsch, problematisch werden sie, wenn sie zu Vorurteilen erstarren [[adaerde18 217]]\n– Empfohlen wird, sie offenzulegen: Woher kommt das Bild, wer zeigt es so, was fehlt [[adaerde18 217]]\n\nVerschieden und gleichberechtigt\n– Menschen unterscheiden sich zum Beispiel in Aussehen, Sprache, Herkunft, Religion, Familie, Fähigkeiten und Interessen [[lpslsa26 28]]\n– Vor dem Gesetz sind alle Menschen gleich [[gg3]]\n– Niemand darf wegen seiner Behinderung benachteiligt werden [[gg3]]\n\nWenn aus Urteilen Ausgrenzung wird\n– Bei Mobbing wird jemand über längere Zeit schikaniert, ausgegrenzt oder verletzt [[hlmob]]\n– Kinder erproben, wie man Ausgrenzung vorbeugt und eingreift [[lpslsa26 28]]",
   "lernvoraussetzungen": "Die Kinder kennen aus dem Alltag Sätze wie „Jungen machen das so“. Sie können kurze Sätze lesen, Karten sortieren und in einer Gruppe abwechselnd vorlesen. Über Ausgrenzung wurde nicht unbedingt schon gesprochen, die Stunde braucht deshalb eine wertschätzende Gesprächsregel.",

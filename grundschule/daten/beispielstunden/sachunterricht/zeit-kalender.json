@@ -35,7 +35,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Zählen in ruhigem Takt als Hilfe",
-     "erw": "mit einer zweiten Runde ohne Zählen und dem Vergleich beider Schätzungen"
+     "erw": "mit der Angabe, ob die eigene Schätzung zu früh oder zu spät war und um wie viel ungefähr"
     }
    },
    {
@@ -115,7 +115,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt eine Sanduhr verdeckt in die Mitte und sagt: „Schließt die Augen. Hebt leise die Hand, wenn ihr meint, dass eine Minute vorbei ist.“\nStoppt mit der Stoppuhr mit und merkt sich, wann die Hände hochgehen.\nÖffnet die Runde: „Waren alle gleich? Was glaubt ihr, woran liegt das?“",
+    "lehrer": "Stellt eine Sanduhr verdeckt in die Mitte und sagt: „Schließt die Augen. Hebt leise die Hand, wenn ihr meint, dass eine Minute vorbei ist.“\nSagt: „Wer möchte, zählt leise in ruhigem Takt mit.“\nStoppt mit der Stoppuhr mit und merkt sich, wann die Hände hochgehen.\nÖffnet die Runde: „Waren alle gleich? Was glaubt ihr, woran liegt das?“",
     "kinder": "Sitzen still mit geschlossenen Augen und heben die Hand.\nStaunen über die Unterschiede und äußern Vermutungen, zum Beispiel „Ich habe zu schnell gezählt“ oder „Mir war langweilig“.",
     "medien": [
      {
@@ -140,7 +140,7 @@
      2
     ],
     "lehrer": "Schreibt die Forscherfrage an: Ist eine Minute immer gleich lang?\nErklärt die zwei Runden mit der Sanduhr: erst still warten und nichts tun, dann ein Bild malen. Nach jeder Runde legt das Kind kurze oder lange Stöckchen zu seinem Gefühl.\nFragt nach: „Wann war die Minute länger? Was zeigt die Sanduhr?“",
-    "kinder": "Drehen die Sanduhr, warten still und legen oder zeichnen danach ein kurzes oder langes Stöckchen.\nMalen in der zweiten Runde und tragen ein.\nVergleichen mit dem Partnerkind: Das Gefühl kann verschieden sein, die Sanduhr läuft beide Male gleich.",
+    "kinder": "Drehen die Sanduhr, warten still und legen oder zeichnen danach ein kurzes oder langes Stöckchen.\nMalen in der zweiten Runde und tragen ein.\nVergleichen mit dem Partnerkind: Das Gefühl kann verschieden sein, die Sanduhr läuft beide Male gleich.\nSchreiben den Satz zu Aufgabe 2. Wer schnell ist, löst Aufgabe 3 oder 4.",
     "medien": [
      {
       "typ": "blatt",
@@ -161,7 +161,7 @@
      "Dreht die Sanduhr, erst still warten, dann malen. Zeichnet nach jeder Runde euer Stöckchen.",
      "Zu zweit mit dem Partnerkind",
      "Sanduhr, Stöckchen, Wortkarten „länger“, „kürzer“, „gleich“",
-     "Fertig, wenn beide Runden auf dem Blatt stehen.",
+     "Fertig, wenn beide Runden auf dem Blatt stehen und Aufgabe 2 gelöst ist. Schnelle lösen Aufgabe 3 oder 4.",
      "Vergleicht eure Stöckchen und erklärt euch den Unterschied.",
      "Blatt „Eine Minute: lang oder kurz?“"
     ]
@@ -189,7 +189,7 @@
       "name": "Tafelbild: gemessene Zeit und gefühlte Zeit mit zwei Bildern"
      }
     ],
-    "kommentar": "Die Unterscheidung von gemessener, erlebter und vereinbarter Zeit [[taenzer14 44, 48]] wird in Kindersprache aufgebaut. Ganz bewusst wird sie vielen Kindern erst bis zum Ende von Klasse 4 [[taenzer14 58]], darum bleibt es beim Erleben und Vergleichen."
+    "kommentar": "Die Unterscheidung von gemessener, erlebter und vereinbarter Zeit [[taenzer14 44, 48]] wird in Kindersprache aufgebaut. Bewusst wird Kindern der Unterschied bis zum Ende von Klasse 4 [[taenzer14 58]], darum bleibt es beim Erleben und Vergleichen."
    },
    {
     "phase": "Übung",
@@ -258,9 +258,9 @@
     "kommentar": "Die Sanduhr vom Anfang schließt den Bogen. Kinder, die von zu Hause erzählen, entscheiden selbst, was sie sagen."
    }
   ],
-  "material": "Für die Lehrkraft: Stoppuhr, verdeckte Sanduhr für eine Minute, Tafelbild\nFür jedes Paar: Sanduhr für eine Minute, Stoppuhr mit großer Anzeige, kurze und lange Stöckchen, Zeichenblatt und Buntstifte\nFür jedes Kind: Blatt „Eine Minute: lang oder kurz?“ und Blatt „Schätzen und messen“\nVorher prüfen, ob alle Sanduhren ungefähr eine Minute laufen.",
+  "material": "Für die Lehrkraft: Stoppuhr, verdeckte Sanduhr für eine Minute, Tafelbild, Wortkarten „länger“, „kürzer“, „gleich“, Streifen mit dem Satzanfang „Wir brauchen die Uhr, damit …“\nFür jedes Paar: Sanduhr für eine Minute, Stoppuhr mit großer Anzeige, kurze und lange Stöckchen, Zeichenblatt und Buntstifte\nFür jedes Kind: Blatt „Eine Minute: lang oder kurz?“ und Blatt „Schätzen und messen“\nVorher prüfen, ob alle Sanduhren ungefähr eine Minute laufen.",
   "notizen": "Didaktischer Schwerpunkt\n– Kern ist ein Erlebnis: Die Minute auf der Sanduhr bleibt gleich, das Gefühl ändert sich. Uhr lesen gehört nicht in diese Stunde.\n– Die gemeinsame Zeit wird als Vereinbarung sichtbar, ohne Pünktlichkeit als Tadel zu verwenden.\n\nDifferenzierung\n– Basis: Wortkarten „länger“, „kürzer“, „gleich“, Stöckchen statt Schreiben, Satzanfang zum Erklären, zwei Tätigkeiten messen.\n– Erweitert: Begründung zum Unterschied, eigene Tätigkeit messen, Aufgabe mit zwei Sternen.\n– Die Kinder dürfen Stöckchen zeichnen oder legen.\n– Sprache: Wörter Sekunde, Minute, Sanduhr, Stoppuhr mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Übung mit der Stoppuhr wird zur Hausaufgabe oder zum Einstieg der nächsten Stunde.",
-  "sachanalyse": "Zeit wahrnehmen und erleben\n– Für Zeit haben wir kein eigenes Sinnesorgan, wir brauchen Hilfen wie Linie, Kreis, Zeichen und Symbole [[taenzer14 11]]\n– Dass Zeit vergeht, merken wir nur daran, dass sich etwas verändert [[taenzer14 164]]\n– Ein spannender Film vergeht wie im Flug, Warten dauert lange; Stützpunkte wie Zähneputzen, große Pause oder Schulstunde helfen [[pkepkgv]]\n– In der Erinnerung wirkt ein Tag voller Erlebnisse lang, langweilige Zeit schrumpft zusammen [[taenzer14 11–12, 46]]\nGemessene, erlebte und vereinbarte Zeit\n– Man unterscheidet gemessene Zeit, erlebte Zeit und vereinbarte Zeit, nach der sich alle richten, etwa Schulbeginn oder Fahrpläne [[taenzer14 44, 48]]\n– Wer etwas gemeinsam machen will, muss sich auf eine Zeit einigen und sich daran halten [[taenzer14 14]]\n– Sekunde, Minute, Stunde und Woche haben Menschen festgelegt [[taenzer14 164]]\n– Sekunde, Minute, Stunde: 60 Sekunden sind 1 Minute, 60 Minuten 1 Stunde [[pkddomzeit 1–2]]\n– Zeit kann man mit Sanduhr, Stoppuhr und Wecker messen [[taenzer14 144, 152]]\nWas Kinder mitbringen\n– Wie weit ein Kind ist, hängt mehr von seinen Erfahrungen als vom Alter ab [[taenzer14 33]]\n– Mit 7 und 8 Jahren schätzten Kinder in einer Studie Dauern bis zu einer Stunde schon ziemlich genau [[taenzer14 32]]\n– Erst bis zum Ende von Klasse 4 wird Kindern bewusst, dass gemessene und erlebte Zeit nicht dasselbe sind [[taenzer14 58]]",
+  "sachanalyse": "Zeit wahrnehmen und erleben\n– Für Zeit haben wir kein eigenes Sinnesorgan, wir brauchen Hilfen wie Linie, Kreis, Zeichen und Symbole [[taenzer14 11]]\n– Dass Zeit vergeht, merken wir nur daran, dass sich etwas verändert [[taenzer14 164]]\n– Ein spannender Film vergeht wie im Flug, Warten dauert lange; Stützpunkte wie Zähneputzen, große Pause oder Schulstunde helfen [[pkepkgv]]\n– In der Erinnerung wirkt ein Tag voller Erlebnisse lang, langweilige Zeit schrumpft zusammen [[taenzer14 11–12, 46]]\nGemessene, erlebte und vereinbarte Zeit\n– Man unterscheidet gemessene Zeit, erlebte Zeit und vereinbarte Zeit, nach der sich alle richten, etwa Schulbeginn oder Fahrpläne [[taenzer14 44, 48]]\n– Wer etwas gemeinsam machen will, muss sich auf eine Zeit einigen und sich daran halten [[taenzer14 14]]\n– Sekunde, Minute, Stunde und Woche haben Menschen festgelegt [[taenzer14 164]]\n– Sekunde, Minute, Stunde: 60 Sekunden sind 1 Minute, 60 Minuten 1 Stunde [[pkddomzeit 1–2]]\n– Zeit kann man mit Sanduhr, Stoppuhr und Wecker messen [[taenzer14 144, 152]]\nWas Kinder mitbringen\n– Wie weit ein Kind ist, hängt mehr von seinen Erfahrungen als vom Alter ab [[taenzer14 33]]\n– Mit 7 und 8 Jahren schätzten Kinder in einer Studie Dauern bis zu einer Stunde schon ziemlich genau [[taenzer14 32]]\n– Bis zum Ende von Klasse 4 wird Kindern bewusst, dass gemessene und erlebte Zeit nicht dasselbe sind [[taenzer14 58]]",
   "lernvoraussetzungen": "Die Kinder kennen Wörter wie schnell, langsam, lange und kurz aus dem Alltag. Sie haben Uhren gesehen und wissen, dass man mit ihnen Zeit angibt. Zahlen bis 100 lesen sie sicher. Partnerarbeit mit kurzen Aufträgen ist geübt.",
   "lv": {
    "vw": [

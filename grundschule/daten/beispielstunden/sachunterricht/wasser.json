@@ -282,7 +282,7 @@
      "Zeichne dein neues Modell und prüfe das Modell deines Partners.",
      "Allein, dann zu zweit",
      "Prüfliste auf dem Bogen, Pfeil- und Wortkarten",
-     "Fertig, wenn alle angekreuzten Sätze stimmen.",
+     "Fertig, wenn alle fünf Sätze geprüft sind und eine Stelle verbessert ist.",
      "Dein Partner kreuzt an und gibt einen Tipp.",
      "Modellbogen, Feld 2 mit Prüfliste"
     ]
@@ -322,9 +322,9 @@
      "Beschrifte den Kreislauf und löse eine Aufgabe mit Stern.",
      "Allein, Nachfragen beim Nachbarkind",
      "Wortspeicher auf dem Blatt, Klassenmodell an der Tafel",
-     "Fertig, wenn alle fünf Kästchen beschriftet sind.",
+     "Fertig, wenn alle fünf Kästchen beschriftet sind und eine Sternaufgabe gelöst ist.",
      "Vergleiche mit dem Klassenmodell.",
-     "Blatt „Der Weg des Wassers“, Aufgaben 2 bis 5, davon eine Sternaufgabe"
+     "Blatt „Der Weg des Wassers“, Aufgabe 2 und eine der Sternaufgaben 3 bis 5"
     ]
    },
    {
@@ -352,7 +352,7 @@
     "kommentar": "Die Rückkehr zum verschwundenen Fleck schließt den Kreis. Die Änderung am eigenen Modell macht den Lernzuwachs für jedes Kind greifbar."
    }
   ],
-  "material": "Für jede Tischgruppe: tiefe Schüssel, warmes (nicht kochendes) Wasser, Frischhaltefolie, Gummiband, Eiswürfel, Handtuch\nFür die Tafel: Schwamm, Kreide, Wortkarten (verdunsten, kondensieren, Wolke, Regen, versickern, Grundwasser, Fluss, Meer), Pfeilkarten und fünf Bildkarten (Sonne, Wolke, Regen, Boden, Meer)\nFür die Lehrkraft: Wasserkocher oder warmes Leitungswasser, Timer\nBlätter: Modellbogen „Mein Modell“ und „Der Weg des Wassers“ je Kind\nVorher ausprobieren: Wie warm das Wasser sein muss, damit die Folie in wenigen Minuten beschlägt.",
+  "material": "Für jede Tischgruppe: tiefe Schüssel, warmes (nicht kochendes) Wasser, Frischhaltefolie, Gummiband, Eiswürfel, Handtuch\nFür die Tafel: Schwamm, Kreide, Streifen mit den Satzanfängen „Ich sehe …“ und „Die Tropfen hängen …“, Wortkarten (verdunsten, kondensieren, Wolke, Regen, versickern, Grundwasser, Fluss, Meer), Pfeilkarten und fünf Bildkarten (Sonne, Wolke, Regen, Boden, Meer)\nFür die Lehrkraft: Wasserkocher oder warmes Leitungswasser, Timer\nBlätter: Modellbogen „Mein Modell“ und „Der Weg des Wassers“ je Kind\nVorher ausprobieren: Wie warm das Wasser sein muss, damit die Folie in wenigen Minuten beschlägt.",
   "notizen": "Didaktischer Schwerpunkt\n– Das Kind arbeitet an seiner eigenen Vorstellung: erst zeichnen, dann Versuch, dann überarbeiten [[lange14 17–20]].\n– Das Wort „Dampf“ wird sauber verwendet: Wasserdampf sieht man nicht [[langesch17 29]].\n– Zustandsformen werden vorausgesetzt und hier angewendet; Trinkwasser und Wassersparen folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: Bildkarten, Pfeil- und Wortkarten zum Auflegen, Satzanfänge, Aufgabe mit einem Stern.\n– Erweitert: Erklärsätze an den Pfeilen, Grundwasser, zweiter Weg des Tropfens, Aufgaben mit zwei und drei Sternen.\n– Sprache: Die Fachwörter hängen mit kleinem Bild an der Tafel.\n\nSicherheit\n– Nur die Lehrkraft gießt warmes Wasser ein, kein kochendes Wasser auf den Tischen.\n– Wasser auf dem Boden sofort aufwischen, Rutschgefahr.\n\nWenn die Zeit knapp wird\n– In der Sicherung nur zwei Modelle zeigen; die Sternaufgabe wird zur Hausaufgabe.",
   "sachanalyse": "Wasser in drei Zuständen\n– Wasser kommt fest als Eis, flüssig als Wasser und gasförmig als Wasserdampf in der Luft vor [[tpw 8]]\n– Wasserdampf ist unsichtbar; der „Dampf“ über dem Kochtopf besteht schon wieder aus feinen flüssigen Tröpfchen [[langesch17 29]]\n– Trifft Wasserdampf auf etwas Kaltes, wird er wieder flüssig, darum beschlagen eine kalte Dose oder die Brille [[langesch17 32–34]]\n– Wie schnell Wasser verdunstet, hängt auch von der Feuchte der Luft und der Größe der Wasseroberfläche ab [[langesch17 28]]\nWege im Kreislauf\n– Der größere Teil des Wassers verdunstet vom Meer, und auch der meiste Niederschlag fällt wieder ins Meer [[langesch16 30]]\n– Die Sonne liefert die Energie zum Verdunsten, durch die Schwerkraft fällt, fließt und versickert das Wasser [[langesch16 31]]\n– Ein Teil des Wassers nimmt sehr lange nicht am Kreislauf teil, zum Beispiel das Wasser in Gletschern [[langesch16 31]]\n– Steigende Luft kühlt ab, der Wasserdampf kondensiert zu Wolken, Nebel oder Tau [[tpw 5–6]]\n– Wolkentröpfchen fallen erst als Niederschlag, wenn sie so groß und schwer sind, dass der Aufwind sie nicht mehr trägt [[spektns]]\nVom Regen zum Grundwasser\n– Regen versickert oder fließt ab; versiegelte Flächen und tonreiche Böden lassen wenig Wasser hinein [[langesch16 31]]\n– Grundwasser füllt die Poren im Untergrund vollständig aus und tritt als Quelle aus oder fließt in Flüsse [[langesch16 31–32]]\n– Menschen greifen in den Kreislauf ein: Auf versiegelten Flächen versickert weniger und mehr fließt ab [[langesch16 32]]\n– Rund 70 % unseres Trinkwassers sind Grund- und Quellwasser [[ubatw 8–9]]",
   "lernvoraussetzungen": "Die Kinder kennen Eis, Wasser und Wasserdampf als Zustände aus früheren Stunden oder dem Alltag und haben Pfützen trocknen sehen. Einfache Versuche in der Gruppe sind ihnen vertraut. Ein Modell selbst zu zeichnen und zu verändern, ist für viele neu und wird angeleitet.",

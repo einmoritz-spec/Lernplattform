@@ -130,7 +130,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Erzählt frei und lebhaft: „Gestern habe ich im Garten gearbeitet. Ich habe Laub gerecht. Dann ist ein Igel gekommen. Er hat sich im Laub versteckt.“\nLiest danach von einem Blatt wie aus einem Buch: „Gestern arbeitete ich im Garten. Ich rechte Laub. Dann kam ein Igel. Er versteckte sich im Laub.“\nFragt: „Dieselbe Geschichte. Was war anders?“",
+    "lehrer": "Erzählt frei und lebhaft: „Gestern habe ich im Garten gearbeitet. Ich habe Laub gerecht. Dann ist ein Igel gekommen. Er hat im Laub geschlafen.“\nLiest danach von einem Blatt wie aus einem Buch: „Gestern arbeitete ich im Garten. Ich rechte Laub. Dann kam ein Igel. Er schlief im Laub.“\nFragt: „Dieselbe Geschichte. Was war anders?“",
     "kinder": "Hören beide Fassungen.\nBeschreiben den Unterschied mit eigenen Worten, zum Beispiel „Beim ersten Mal hast du immer habe gesagt.“ oder „Das zweite klang wie ein Buch.“",
     "medien": [
      {
@@ -160,7 +160,7 @@
      1,
      4
     ],
-    "lehrer": "Legt vier Streifenpaare an die Tafel: „habe gearbeitet“ und „arbeitete“, „habe gerecht“ und „rechte“, „ist gekommen“ und „kam“, „hat sich versteckt“ und „versteckte sich“.\nFragt: „Wie viele Teile hat die Verbform links? Wie viele rechts?“\nBenennt: Perfekt (zwei Teile, mit haben oder sein) und Präteritum (rechts).\nFragt: „Wann benutzt man was?“ und sammelt Vermutungen. Bestätigt: Beim Erzählen nehmen wir meist das Perfekt, in geschriebenen Geschichten steht oft das Präteritum.",
+    "lehrer": "Legt vier Streifenpaare an die Tafel: „habe gearbeitet“ und „arbeitete“, „habe gerecht“ und „rechte“, „ist gekommen“ und „kam“, „hat geschlafen“ und „schlief“.\nFragt: „Wie viele Teile hat die Verbform links? Wie viele rechts?“\nBenennt: Perfekt (zwei Teile, mit haben oder sein) und Präteritum (rechts).\nFragt: „Wann benutzt man was?“ und sammelt Vermutungen. Bestätigt: Beim Erzählen nehmen wir meist das Perfekt, in geschriebenen Geschichten steht oft das Präteritum.",
     "kinder": "Ordnen die Streifen paarweise zu.\nRahmen haben und ist ein und zählen die Teile.\nVermuten: „Wenn man redet, sagt man die linke.“ und „In Märchen steht es war.“",
     "medien": [
      {
@@ -208,8 +208,8 @@
       "name": "Verbstreifen an der Tafel als Hilfe"
      }
     ],
-    "kommentar": "Im Interview entsteht das Perfekt von allein. Das Umschreiben verlangt, die Form bewusst zu wechseln. Die Sternaufgabe macht aus dem Gesprochenen einen geschriebenen Text.",
-    "kommentarAp": "Das Partnerkind ist als Zuhörer wichtig. Die Sterne erlauben eine Wahl nach eigener Sicherheit.",
+    "kommentar": "Im Interview entsteht das Perfekt von allein. Das Umschreiben verlangt, die Form bewusst zu wechseln. Aufgabe 3 macht aus dem Gesprochenen einen geschriebenen Text.",
+    "kommentarAp": "Das Partnerkind ist als Zuhörer wichtig. Die Sterne an den Aufgaben erlauben eine Wahl nach eigener Sicherheit.",
     "auftrag": [
      "19 Minuten",
      "Befragt euch und schreibt dann Erzähltes im Präteritum auf.",
@@ -248,7 +248,7 @@
    }
   ],
   "material": "Für jedes Kind: Blatt „Erzählt und aufgeschrieben“, Stift\nFür die Lehrkraft: aufgeschriebene Fassung der Gartengeschichte, acht Verbstreifen, Magnete, Timer, Foto oder Stofftier Igel",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht ein Zusammenhang: dieselbe vergangene Handlung, zwei Zeitformen mit verschiedener Verwendung.\n– Futur und Passiv sind nicht Thema dieser Stunde.\n\nDifferenzierung\n– Basis: Verbpaare verbinden, Verbstreifen und Satzanfänge „Ich habe …“, „Ich bin …“.\n– Erweitert: eigenes Erlebnis mit unregelmäßigen Verben im Präteritum aufschreiben.\n– Sprache: Kinder mit Deutsch als Zweitsprache bekommen die Formen von haben und sein an der Tafel.\n\nWenn die Zeit knapp wird\n– Das Interview wird auf eine Frage je Kind gekürzt, die Sternaufgabe zur Hausaufgabe.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht ein Zusammenhang: dieselbe vergangene Handlung, zwei Zeitformen mit verschiedener Verwendung.\n– Futur und Passiv sind nicht Thema dieser Stunde.\n\nDifferenzierung\n– Basis: Verbpaare verbinden, Verbstreifen und Satzanfänge „Ich habe …“, „Ich bin …“.\n– Erweitert: eigenes Erlebnis mit unregelmäßigen Verben im Präteritum aufschreiben.\n– Sprache: Kinder mit Deutsch als Zweitsprache bekommen die Formen von haben und sein an der Tafel.\n\nWenn die Zeit knapp wird\n– Das Interview wird auf eine Frage je Kind gekürzt, Aufgabe 3 zur Hausaufgabe.",
   "sachanalyse": "Zeitformen der Vergangenheit\n– Das Perfekt wird meistens verwendet, wenn man über Vergangenes spricht, man nennt es auch Sprechvergangenheit [[gsg 45]]\n– Das Präteritum drückt Vergangenes aus und steht vor allem in Märchen, Geschichten und Erzählungen (Erzählzeit) [[gsg 43]]\n– Die Zeitstufe früher kann man mit „ich malte“ oder „ich habe gemalt“ ausdrücken [[gsg 40]]\n\nBildung der Formen\n– Das Perfekt ist eine zusammengesetzte Zeitform mit den Hilfsverben haben oder sein [[gsg 46]]\n– Verben der Bewegung oder Veränderung bilden das Perfekt mit sein, zum Beispiel laufen, rennen, fallen [[gsg 46]]\n– Regelmäßige Verben bilden das Präteritum aus Wortstamm und den Endungen -te, -test, -te, -ten, -tet, -ten [[gsg 44]]\n– Unregelmäßige Verben verändern sich im Präteritum stark, zum Beispiel kommen: er kam, lesen: sie las [[gsg 44]]\n\nGrundlagen zum Verb\n– Verben bestehen aus mindestens Wortstamm und Endung, im Wörterbuch steht die Grundform [[gsg 35]]\n– Das Verb verändert seine Form danach, wer etwas tut und wann es geschieht (Konjugation) [[gsg 35]]",
   "lernvoraussetzungen": "Die Kinder kennen das Verb als Tunwort, die Grundform und die Personalformen im Präsens. Sie erzählen im Alltag bereits im Perfekt, ohne die Form zu benennen.",
   "lv": {
@@ -347,7 +347,7 @@
     },
     {
      "anw": "Nora erzählt. Schreibe ihre Sätze im Präteritum auf, so wie in einem Buch.",
-     "text": "Ich habe einen Turm gebaut. = Ich baute einen Turm.\nMein Bruder hat gelacht. = Mein Bruder lachte.\nDann sind wir in den Garten gerannt. = Dann rannten wir in den Garten.\nDort haben wir gespielt. = Dort spielten wir.",
+     "text": "Ich habe einen Turm gebaut. = Ich baute einen Turm.\nMein Bruder hat gelacht. = Mein Bruder lachte.\nDann sind wir in den Garten gelaufen. = Dann liefen wir in den Garten.\nDort haben wir gespielt. = Dort spielten wir.",
      "zeilen": 1,
      "nummern": true,
      "lin": "",

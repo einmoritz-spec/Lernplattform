@@ -259,7 +259,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt die Bildfelder auf Blatt 3 und den Wortkasten: „Zwei Kinder finden eine Katze. Was sagen sie?“\nErinnert: erst Sprechblasen füllen, dann als Text mit Begleitsätzen abschreiben.\nUnterstützt mit dem Satzbaustein „… fragt: „…?““",
+    "lehrer": "Zeigt die Bildfelder auf Blatt 3 und den Wortkasten: „Zwei Kinder finden eine Katze. Was sagt das eine, was denkt das andere?“ Erklärt: Gedachtes steht im Text auch in Redezeichen, im Begleitsatz steht dann „denkt“.\nErinnert: erst Sprechblasen füllen, dann als Text mit Begleitsätzen abschreiben.\nUnterstützt mit dem Satzbaustein „… fragt: „…?““",
     "kinder": "Zeichnen zwei Szenen und schreiben Sprechblasen.\nSchreiben das Gespräch als Text mit Redezeichen.\nLesen ihren Text leise und prüfen die Zeichen.",
     "medien": [
      {
@@ -268,7 +268,7 @@
      },
      {
       "typ": "frei",
-      "name": "Wortkasten mit Verben: fragt, ruft, sagt, antwortet, flüstert"
+      "name": "Wortkasten mit Verben: fragt, ruft, sagt, antwortet, flüstert, denkt"
      }
     ],
     "kommentar": "Die Kinder wechseln von der Sprechblase zur wörtlichen Rede und verwenden die Zeichen im eigenen Text.",
@@ -544,7 +544,7 @@
    "bs": [
     {
      "titel": "Wortkasten",
-     "text": "fragt · ruft · sagt · antwortet · flüstert · meint · jubelt",
+     "text": "fragt · ruft · sagt · antwortet · flüstert · meint · denkt",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"

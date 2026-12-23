@@ -196,7 +196,7 @@
      2
     ],
     "lehrer": "Erklärt Steckbrief und Lesekiste und gibt als Richtwert zehn Minuten für den Steckbrief.\nBittet: „Suche zu jedem Ding die Seite im Buch.“ Geht herum und fragt: „Warum gerade dieses Ding?“\nLässt kurz einen Probedurchlauf mit dem Nachbarkind machen.",
-    "kinder": "Füllen den Steckbrief aus, schreiben Verlag, Illustration und Schauplätze bei Bedarf auf die Rückseite und blättern dafür im Buch zurück.\nWählen drei Dinge, malen sie und begründen sie mit Seitenzahl.\nWer fertig ist, beantwortet die Zusatzaufgaben und übt eine Vorlesestelle.",
+    "kinder": "Füllen den Steckbrief aus, schreiben Verlag, Illustration und Schauplätze bei Bedarf auf die Rückseite und blättern dafür im Buch zurück.\nWählen drei Dinge, malen sie und begründen sie mit Seitenzahl.\nMalen jedes Ding noch einmal auf einen kleinen Zettel und legen die Zettel in ihre Lesekiste.\nWer fertig ist, beantwortet die Zusatzaufgaben und übt eine Vorlesestelle.",
     "medien": [
      {
       "typ": "blatt",
@@ -286,7 +286,7 @@
      "In Vierergruppen, reihum",
      "Redeplan und Zuhörbogen, jedes Kind bewertet das Kind rechts neben sich",
      "Fertig, wenn alle vorgestellt und eine Rückmeldung bekommen haben.",
-     "Der Zuhörbogen wird dem vorstellenden Kind gegeben.",
+     "Wenn alle vorgestellt haben, bekommt jedes Kind den Zuhörbogen über sein Buch.",
      "Blatt „Vorstellen und zuhören“"
     ]
    },
@@ -321,7 +321,7 @@
     "kommentarAp": "Bücher, die andere empfehlen, werden interessant. So wächst Lust auf mehr."
    }
   ],
-  "material": "Kiste mit drei Gegenständen aus einem Buch, das die Lehrkraft vorher gelesen hat, und das Buch dazu\nJedes Kind bringt ein Buch mit, das es vor der Stunde gelesen oder angelesen hat, oder wählt eines aus der Klassenbücherei\nSteckbrief „Mein Buch“, Blatt „Drei Dinge aus meinem Buch“ und Blatt „Vorstellen und zuhören“\nWer möchte, sammelt die echten Dinge zu Hause in einem Schuhkarton",
+  "material": "Kiste mit drei Gegenständen aus einem Buch, das die Lehrkraft vorher gelesen hat, und das Buch dazu\nJedes Kind bringt ein Buch mit, das es vor der Stunde gelesen oder angelesen hat, oder wählt eines aus der Klassenbücherei\nJe Kind ein Schuhkarton oder großer Briefumschlag als Lesekiste und drei kleine Zettel\nSteckbrief „Mein Buch“, Blatt „Drei Dinge aus meinem Buch“ und Blatt „Vorstellen und zuhören“\nWer möchte, sammelt die echten Dinge zu Hause in einem Schuhkarton",
   "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: ein Buch begründet und ohne Ende vorstellen.\n– Die Kinder wählen ihr Buch selbst. Das Buch muss vor der Stunde gelesen oder angelesen sein, deshalb wird es eine Woche vorher angekündigt.\n\nDifferenzierung\n– Basis: Bilderbuch oder Erstlesebuch, zwei Dinge statt drei, Satzanfänge und Redeplan in fester Reihenfolge.\n– Erweitert: Figur und Gefühl zum Ding, frei sprechen, eine Vorlesestelle mit Betonung üben.\n– Sprache: Die Wörter Titel, Autorin, Figur, Ort, Handlung, Seite stehen mit Beispiel an der Tafel.\n– Kinder ohne eigenes Buch wählen aus der Klassenbücherei, niemand muss etwas von zu Hause mitbringen.\n\nWenn die Zeit knapp wird\n– Gruppen aus drei Kindern bilden oder die Vorlesestelle weglassen. Die restlichen Vorstellungen folgen in der Lesestunde.",
   "sachanalyse": "Kinder lesen und wählen\n– Kinder lesen gemeinsam oder wählen selbst ein Buch, begründen die Wahl und stellen es vor [[kmkdp22 18–19]]\n– Der Unterricht soll Freude, Interesse und Bereitschaft wecken, sich mit Texten zu beschäftigen [[lpdth26 26]]\n– Kinder wählen Bücher nach Interessen und Vorlieben aus [[kmkdp22 18]]\n– Ab Klasse 3 kommen Buchwissen wie Verlag, Kapitel, Illustration und Klappentext hinzu [[lpdlsa26 29]]\n\nEin Buch vorstellen\n– Die Buchpräsentation zielt darauf, sich intensiver auf ein Buch einzulassen und anschaulich zu sprechen und vorzulesen [[spin10 201]]\n– Kinder können in Gruppen ein gemeinsam gewähltes Buch vorstellen, etwa mit szenischem Vorlesen, ohne dass der Aufwand ausufert [[spin10 201]]\n– Für eine Lesekiste werden Gegenstände aus der Geschichte ausgewählt, das Auswählen regt zum Nachdenken über den Text an [[spin10 229]]\n– Deutungen werden mit Textstellen belegt und im literarischen Gespräch ausgetauscht [[kmkdp22 19]]\n\nLesekultur\n– Leseanimation wirkt nur mit echten Büchern, nicht nur mit Lesebuch und Kopien [[spin10 192]]\n– Lesemotivation, Leseumfeld und Austausch prägen, wie gut Kinder lesen lernen [[lpdth26 23]]",
   "lernvoraussetzungen": "Die Kinder haben Erfahrung mit selbst gewählten Büchern und kurzen Gesprächen darüber. Einen Steckbrief haben sie meist schon ausgefüllt. Ein Buch begründet vorzustellen und dabei eine Stelle zu belegen, ist noch nicht sicher.",

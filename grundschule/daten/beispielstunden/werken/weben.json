@@ -1,0 +1,600 @@
+{
+ "thema": "werken/weben",
+ "titel": "Drüber, drunter, anders herum: Was hält unser Gewebe?",
+ "kurz": "Die Kinder prüfen im Menschengewebe, warum jede Reihe anders laufen muss, planen ihre Reihen und weben auf einem Papprahmen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Eine textile Fläche weben und dabei die sachgemäße Schrittfolge einhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "eine textile Fläche weben und dabei die sachgemäße Schrittfolge einhalten"
+   }
+  },
+  "kinderziel": "Heute webe ich selbst Stoff und kann erklären, warum die Fäden halten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Menschengewebe",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Weg des Schusses in zwei Reihen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen am Seil und den Wörtern „vorne“ und „hinten“",
+     "erw": "mit den Fachwörtern Kette und Schuss und einer Vorhersage für die dritte Reihe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Webplans",
+     "mass": "folgerichtig",
+     "inhalt": "für die nächsten Reihen „über“ oder „unter“",
+     "op": "festlegen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "für die Reihen 2 und 3 mit Nachlegen an zwei Papierstreifen",
+     "erw": "auch für die Bindung zwei über, zwei unter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Papprahmen mit Webnadel und Wolle",
+     "mass": "sachgerecht",
+     "inhalt": "die Kette spannen und den Schuss in Leinwandbindung",
+     "op": "einweben"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit dicker Wolle in einer Farbe und sieben Kettfäden",
+     "erw": "mit selbst geplanten Farbstreifen"
+    },
+    "quelle": {
+     "id": "th26-we-5",
+     "t": "eine textile Fläche weben und dabei die sachgemäße Schrittfolge einhalten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Gewebe",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum jede Reihe das Gegenteil der Reihe davor sein muss"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückentext und Zeigen an einem Kettfaden",
+     "erw": "an einer selbst gefundenen oder gestellten Fehlerstelle mit Reparaturvorschlag"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt ein grobes Stoffstück (Rupfen oder Leinen) und zwei Lupen in die Mitte und wartet.\nZieht langsam einen Faden aus dem ausgefransten Rand und fragt: „Was siehst du?“\nFragt weiter: „Der Stoff ist nicht geklebt und nicht geknotet. Warum fällt er nicht auseinander?“\nHält die Vermutungen an der Tafel fest und nennt das Ziel: „Heute webst du selbst ein Stück Stoff und findest heraus, was die Fäden hält.“",
+    "kinder": "Betrachten den Stoff mit der Lupe und befühlen ihn.\nBeschreiben: „Da sind Fäden längs und quer.“\nVermuten, zum Beispiel „Die Fäden sind verhakt“ oder „Die gehen immer drüber und drunter“.\nWiederholen die Frage der Stunde in eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "grobes Stoffstück mit ausgefranstem Rand, Lupen"
+     }
+    ],
+    "kommentar": "Der echte Stoff stellt eine Frage, die man nicht mit einem Blick beantworten kann. Die Kinder sehen die beiden Fadenrichtungen, bevor die Fachwörter Kette und Schuss fallen."
+   },
+   {
+    "phase": "Erkundung",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Stellt fünf Kinder mit etwas Abstand als Kette nebeneinander. Ein Schuss-Kind bekommt ein langes Seil und geht vor dem ersten, hinter dem zweiten, vor dem dritten Kind entlang.\nFragt: „Geh jetzt zurück. Wo läufst du bei jedem Kind?“ Lässt die zweite Reihe zuerst absichtlich genau wie die erste legen.\nGibt den Prüfauftrag: „Kette, mache vorsichtig einen Schritt nach vorn oder hinten. Wer kommt heraus?“\nLässt die zweite Reihe umgekehrt legen und wiederholt die Probe. Fragt: „Was ist jetzt anders?“\nBenennt: Die Kinder sind die Kette, das Seil ist der Schuss.",
+    "kinder": "Beobachten den ersten Weg und sprechen mit: „vorne, hinten, vorne“.\nMerken bei gleichen Reihen: Jedes Kind kommt auf der freien Seite heraus, die Seile liegen nur übereinander.\nLegen die zweite Reihe umgekehrt. Bei jedem Kind liegt nun ein Seil vorne und eines hinten.\nErklären: „Jetzt sind wir eingesperrt. Die Seile halten uns fest.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei lange Seile in verschiedenen Farben"
+     }
+    ],
+    "kommentar": "Die falsche Reihe wird bewusst ausprobiert. Erst der Vergleich zeigt, weshalb der Wechsel nötig ist und nicht bloß eine Vorschrift. Die Bewegung macht die Regel für alle sichtbar.",
+    "auftrag": [
+     "10 Minuten",
+     "Webt das Seil durch die Kette und prüft beide Arten.",
+     "Fünf Kinder als Kette, ein Schuss-Kind, alle anderen beobachten",
+     "Wörter „vorne“ und „hinten“ an der Tafel",
+     "Fertig, wenn gleiche und umgekehrte Reihen geprüft sind.",
+     "Die Kette probiert, aus den Seilen zu treten.",
+     "Menschengewebe mit zwei Seilen"
+    ]
+   },
+   {
+    "phase": "Planungsphase",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Überträgt das Menschengewebe auf den Webplan: „Ein Kettfaden ist eine Spalte, eine Reihe ist ein Gang mit dem Schuss.“\nZeigt die erste, ausgefüllte Reihe und fragt: „Was muss in Reihe 2 beim ersten Kettfaden stehen?“\nKlärt die Schrittfolge an der Tafel: Kette spannen, Schuss einweben, Kettfäden verknoten.",
+    "kinder": "Lesen Reihe 1 mit dem Finger: über, unter, über, unter, über.\nFüllen die Reihen 2 bis 4 aus und vergleichen mit dem Nachbarkind.\nNennen: „Reihe 3 ist wieder wie Reihe 1.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "ablauf",
+      "name": "Ablauf: spannen, einweben, verknoten"
+     }
+    ],
+    "kommentar": "Der Plan trennt das Denken vom Hantieren: Die Regel steht, bevor die Hände mit Nadel und Faden beschäftigt sind. Reihe 3 zeigt die Wiederholung und entlastet beim späteren Weben.",
+    "auftrag": [
+     "8 Minuten",
+     "Trage für jede Reihe „über“ oder „unter“ ein.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Reihe 1 ist vorgegeben, Papierstreifen zum Nachlegen",
+     "Fertig, wenn alle Felder ausgefüllt sind.",
+     "Vergleiche Spalte für Spalte mit dem Nachbarkind.",
+     "Webplan"
+    ]
+   },
+   {
+    "phase": "Arbeitsphase",
+    "min": 37,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht an einem großen Papprahmen vor: Faden festkleben, durch die erste Kerbe, nach unten in die Kerbe, neben der nächsten Kerbe zurück, bis neun Kettfäden gespannt sind.\nZeigt das Einweben mit der Webnadel: „Lass den Faden in einem Bogen liegen. Erst dann schiebst du ihn mit der Gabel nach unten.“\nGeht herum, lässt laut mitsprechen und fragt: „Was war bei diesem Kettfaden in der Reihe davor?“\nZeigt nach etwa 20 Minuten den Farbwechsel: Die Fadenenden überlappen ein kurzes Stück.",
+    "kinder": "Spannen neun Kettfäden und zählen nach. Das Nachbarkind hält den Rahmen.\nWeben Reihe für Reihe über und unter und drücken jede Reihe an.\nSuchen bei Unsicherheit die Regel auf dem Webplan.\nLösen Fehler selbst: bis zur Fehlerstelle zurückziehen und neu weben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind: Papprahmen mit je neun Kerben oben und unten, Kettgarn, dicke Wolle in zwei Farben, stumpfe Webnadel, Gabel, Klebeband"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die längste Zeit gehört dem eigenen Tun. Neun Kettfäden sind in der Zeit zu spannen und ergeben schnell ein sichtbares Stück. Zurückziehen und neu weben macht Fehler zu etwas, das man reparieren kann.",
+    "auftrag": [
+     "30 Minuten",
+     "Spanne die Kette und webe in Leinwandbindung.",
+     "Jedes Kind am eigenen Rahmen, das Nachbarkind hilft beim Halten",
+     "Webplan, Vorführrahmen, breitere Stoffstreifen",
+     "Fertig, wenn mindestens acht Reihen dicht liegen. Dann webst du weiter.",
+     "Prüfe nach jeder zweiten Reihe an einem Kettfaden den Wechsel.",
+     "Gewebe auf dem Papprahmen"
+    ]
+   },
+   {
+    "phase": "Prüfphase",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt den Prüfauftrag: „Fahre mit dem Finger an einem Kettfaden hoch. Der Schuss liegt abwechselnd oben und unten.“\nBietet den Satzanfang an: „Jede Reihe muss anders herum sein, weil …“\nSammelt eine Fehlerstelle ein, wenn ein Kind sie zeigen möchte.",
+    "kinder": "Prüfen das eigene Gewebe und danach das des Nachbarkindes.\nKreuzen die Prüfkarte an und füllen den Lückentext aus.\nLösen die Aufgabe zur Fehlerreihe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Der Finger am Kettfaden ist eine Probe, die die Kinder ohne Lehrkraft durchführen können. Die Begründung am eigenen Werkstück verbindet Handeln und Erklären.",
+    "auftrag": [
+     "8 Minuten",
+     "Prüfe das Gewebe und erkläre den Wechsel.",
+     "Zu zweit",
+     "Prüfkarte und Wortspeicher",
+     "Fertig, wenn alles angekreuzt und der Text voll ist.",
+     "Das Nachbarkind prüft einen zweiten Kettfaden.",
+     "Prüfkarte „Mein Gewebe“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal das Stoffstück vom Anfang: „Was hält die Fäden?“\nDaumenprobe: „Ich kann erklären, warum die Reihen verschieden sein müssen.“\nZeigt an einem fertigen Rahmen, wie in der nächsten Stunde je zwei Kettfäden verknotet werden.",
+    "kinder": "Antworten: „Jeder Faden liegt einmal oben und einmal unten, so halten sie sich fest.“\nSchätzen sich mit dem Daumen ein.\nZeigen ihr Gewebe und erzählen, was schwierig war.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stoffstück vom Einstieg, ein fertig gewebter Rahmen"
+     }
+    ],
+    "kommentar": "Die Frage vom Anfang wird mit der eigenen Erfahrung beantwortet. Der Ausblick erklärt, dass das Werkstück noch nicht fertig ist, und nimmt den Zeitdruck."
+   }
+  ],
+  "material": "Für jedes Kind: Papprahmen (etwa 12 × 16 cm) mit je neun Kerben oben und unten, festes Kettgarn, dicke Wolle in zwei Farben, stumpfe Webnadel, Gabel zum Anschlagen, Klebeband, Webplan und Prüfkarte\nFür die Klasse: zwei lange Seile in verschiedenen Farben, grobes Stoffstück mit ausgefranstem Rand, Lupen, Scheren, breitere Stoffstreifen und Papierstreifen als Hilfe\nFür die Lehrkraft: großer Vorführrahmen, ein fertig gewebter Rahmen für den Ausblick\nVorher: Kerben einschneiden und selbst ausprobieren, wie lange Spannen und acht Reihen dauern.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: In der Leinwandbindung läuft jede Reihe genau umgekehrt. Nur dann halten sich Kette und Schuss gegenseitig.\n– Das Verknoten folgt in der nächsten Stunde, damit heute genug Zeit zum Weben bleibt.\n\nDifferenzierung\n– Basis: dicke Wolle in einer Farbe, sieben Kettfäden (zwei Kerben bleiben frei), Stoffstreifen oder Papierweben.\n– Erweitert: Farbstreifen planen, die Bindung zwei über und zwei unter auf dem Webplan und auf dem Rahmen.\n\nSicherheit\n– Nur stumpfe Webnadeln verwenden und die Nadel beim Weiterreichen in den Stoff oder in die Schale legen.\n– Seile beim Menschengewebe nicht um den Hals legen und nicht ruckartig ziehen. Scheren bleiben am Platz liegen.\n\nWenn die Zeit knapp wird\n– Die Kette vorab spannen lassen oder vorbereitete Rahmen ausgeben. Die Bindung zwei über, zwei unter entfällt.",
+  "sachanalyse": "Das Gewebe\n– Beim Weben verkreuzen sich Fäden rechtwinklig nach einer festen Ordnung [[dmwebs]]\n– Die Längsfäden heißen Kette, die Querfäden Schuss [[braunsd]]\n– In der Leinwandbindung, der einfachsten Verkreuzung, werden die Kettfäden immer abwechselnd gehoben und gesenkt [[dmjacq]]\nWebgeräte\n– Auf Schulwebrahmen und selbst gebauten Rahmen wird ohne Fachbildung gewebt, die Webnadel führt den Schuss Faden für Faden über und unter die Kette [[lpwe10 13]]\n– Am Webstuhl wird ein Teil der Kettfäden angehoben, durch den entstehenden Zwischenraum, das Fach, geht der Schuss in einem Zug [[dmwebs]]\n– Beim Trittwebstuhl hebt und senkt man die Fäden mit den Füßen, ein Schiffchen trägt das Garn und die Lade schlägt es an [[dmtritt]]\nArbeitsschritte und Einstieg ins Weben\n– Zuerst wird die Kette gespannt, dann der Schuss eingewebt und zuletzt die Kette verknotet [[lpwe26 13]]\n– Auch mit Papier lässt sich weben: Papierstreifen werden in ein eingeschnittenes Quadrat eingewebt [[oot 31]]",
+  "lernvoraussetzungen": "Die Kinder kennen Stoffe aus dem Alltag und haben mit Fäden schon geknotet. Die Verkreuzung von Kette und Schuss und das Arbeiten am Webrahmen sind neu. Schere und stumpfe Nadel können sie mit Hinweisen handhaben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "über und unter, vorne und hinten sicher unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Tabelle zeilenweise ausfüllen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Faden durch eine Kerbe führen und straff halten",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einen Fehler annehmen und geduldig neu beginnen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Stoff hält, weil die Fäden verklebt sind."
+    },
+    {
+     "t": "Jede Reihe beginnt gleich, nämlich drüber."
+    },
+    {
+     "t": "Je fester man den Schuss zieht, desto besser wird das Gewebe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Dicke Wolle, weniger Kettfäden und Stoffstreifen als Hilfe anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Bindung zwei über, zwei unter und Farbstreifen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Kette, Schuss, über und unter mit Bild an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Papprahmen vorbereiten und Material je Tischgruppe in einer Schale ausgeben",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Menschengewebe mit eigenen Worten den Weg des Schusses in zwei Reihen beschreiben.",
+   "Die Schülerinnen und Schüler können mit Hilfe des Webplans folgerichtig für die nächsten Reihen „über“ oder „unter“ festlegen.",
+   "Die Schülerinnen und Schüler können auf dem Papprahmen mit Webnadel und Wolle sachgerecht die Kette spannen und den Schuss in Leinwandbindung einweben.",
+   "Die Schülerinnen und Schüler können am eigenen Gewebe nachvollziehbar begründen, warum jede Reihe das Gegenteil der Reihe davor sein muss."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Webplan: über und unter",
+   "s": {
+    "titel": "Mein Webplan",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "bilder/werken/weben.svg",
+     "ratio": 0.75,
+     "breite": 36,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Die Kette läuft längs, der Schuss quer.",
+     "typ": "bild"
+    },
+    {
+     "anw": "Trage „über“ oder „unter“ ein. Jede Reihe ist das Gegenteil der Reihe davor.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Reihe",
+       "Kettfaden 1",
+       "Kettfaden 2",
+       "Kettfaden 3",
+       "Kettfaden 4",
+       "Kettfaden 5"
+      ],
+      [
+       "1",
+       "über",
+       "unter",
+       "über",
+       "unter",
+       "über"
+      ],
+      [
+       "2",
+       "[unter]",
+       "[über]",
+       "[unter]",
+       "[über]",
+       "[unter]"
+      ],
+      [
+       "3",
+       "[über]",
+       "[unter]",
+       "[über]",
+       "[unter]",
+       "[über]"
+      ],
+      [
+       "4",
+       "[unter]",
+       "[über]",
+       "[unter]",
+       "[über]",
+       "[unter]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 6,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Probiere eine andere Bindung: zwei über, zwei unter. Trage zwei Reihen ein. Reihe 2 ist wieder das Gegenteil.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Reihe",
+       "Kettfaden 1",
+       "Kettfaden 2",
+       "Kettfaden 3",
+       "Kettfaden 4",
+       "Kettfaden 5"
+      ],
+      [
+       "1",
+       "[über]",
+       "[über]",
+       "[unter]",
+       "[unter]",
+       "[über]"
+      ],
+      [
+       "2",
+       "[unter]",
+       "[unter]",
+       "[über]",
+       "[über]",
+       "[unter]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 6,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "So gehst du vor",
+     "text": "1. Kette spannen: neun Kettfäden.\n2. Schuss einweben: Lege den Faden im Bogen und schiebe ihn dann nach unten.\n3. Kettfäden verknoten: Das machen wir in der nächsten Stunde.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Prüfkarte: Mein Gewebe",
+   "s": {
+    "titel": "Mein Gewebe",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Prüfe dein Gewebe",
+       "ja",
+       "noch nicht"
+      ],
+      [
+       "An jedem Kettfaden liegt der Schuss abwechselnd oben und unten.",
+       "",
+       ""
+      ],
+      [
+       "Die Reihen liegen dicht zusammen.",
+       "",
+       ""
+      ],
+      [
+       "Die Seiten sind gerade und nicht eingezogen.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Setze die Wörter ein.",
+     "text": "Die Längsfäden heißen [Kette]. Der Querfaden heißt [Schuss]. In der nächsten Reihe läuft er genau [umgekehrt]. So liegt jeder Kettfaden einmal [vorne] und einmal hinten. Darum hält das Gewebe.",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "In Reihe 1 steht: über, unter, über, unter, über. Mia webt in Reihe 2: unter, über, über, über, unter. Welcher Kettfaden ist falsch? Was muss Mia tun?",
+     "loesung": "Kettfaden 3 ist falsch. Dort muss der Schuss unter dem Faden liegen. Mia zieht den Faden bis dahin zurück und webt neu.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stell dir vor: Alle Reihen sind gleich gewebt. Was passiert mit dem Gewebe? Erkläre.",
+     "loesung": "An jedem Kettfaden liegen alle Schussfäden auf derselben Seite. Sie können zusammenrutschen. Es entsteht kein festes Gewebe.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So gut ist mein Werkstück gelungen:",
+     "art": "sterne",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

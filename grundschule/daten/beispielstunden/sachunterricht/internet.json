@@ -117,7 +117,7 @@
      3
     ],
     "lehrer": "Erklärt die vier Regeln am Kasten und zählt bei „bello“ laut die Zeichen.\nVerteilt das Prüfblatt und fragt nach einigen Minuten: „Welches Passwort besteht alle Regeln und ist trotzdem schlecht?“",
-    "kinder": "Zählen die Zeichen, kreuzen an oder schreiben ja und nein und vergleichen zu zweit.\nBemerken, dass „Passwort123!“ alle Regeln erfüllt und dennoch leicht zu raten ist.",
+    "kinder": "Zählen die Zeichen, schreiben ja oder nein und vergleichen zu zweit.\nBemerken, dass „Passwort123!“ alle Regeln erfüllt und dennoch leicht zu raten ist.",
     "medien": [
      {
       "typ": "blatt",
@@ -132,7 +132,7 @@
     "kommentar": "Die Prüfliste gibt eine klare Regel an die Hand. Das Fallen-Beispiel verhindert, dass die Kinder die Liste mechanisch für ausreichend halten.",
     "auftrag": [
      "10 Minuten",
-     "Prüft jedes Passwort mit den Regeln und kreuzt an.",
+     "Prüft jedes Passwort mit den Regeln und schreibt ja oder nein.",
      "Erst allein, dann zu zweit",
      "Regelkasten auf dem Blatt",
      "Fertig, wenn jede Zeile ausgefüllt ist.",

@@ -140,7 +140,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Bildet vier Expertengruppen und gibt jeder ihre Forscherkarte und Material für das Modell.\nSagt: „Lest die Karte, baut das Modell und übt einen Erklärsatz. Jedes Kind muss ihn später allein sagen können.“\nGeht herum, liest bei Bedarf vor und fragt: „Wo ist in eurem Modell die Luft?“\nGibt schnellen Gruppen den Zusatz: „Was würde passieren, wenn eine dicke Schicht auf dem Wasser läge?“",
+    "lehrer": "Bildet vier Expertengruppen und gibt jeder ihre Forscherkarte und Material für das Modell.\nSagt: „Lest die Karte, baut jeder ein kleines Modell und übt einen Erklärsatz. Jedes Kind muss ihn später allein sagen können.“\nGeht herum, liest bei Bedarf vor und fragt: „Wo ist in eurem Modell die Luft?“\nGibt schnellen Gruppen den Zusatz: „Was würde passieren, wenn eine dicke Schicht auf dem Wasser läge?“",
     "kinder": "Lesen die Forscherkarte, klären unbekannte Wörter und bauen mit Knete, Halm, Becher oder Papierstreifen ihr Modell.\nÜben den Erklärsatz: „Mein Tier bekommt Luft, indem …“",
     "medien": [
      {
@@ -164,7 +164,7 @@
     "kommentar": "Jede Gruppe wird für genau eine Atemweise verantwortlich. Das Modell zwingt dazu, das Gelesene räumlich zu klären: Wo ist das Wasser, wo ist die Luft?",
     "auftrag": [
      "25 Minuten",
-     "Lest eure Forscherkarte, baut das Modell und übt einen Erklärsatz.",
+     "Lest eure Forscherkarte, baut jeder ein Modell und übt einen Erklärsatz.",
      "In der Expertengruppe",
      "Bild auf der Karte, Satzanfang „Mein Tier bekommt Luft, indem …“",
      "Fertig, wenn jedes Kind den Satz am Modell sagen kann.",
@@ -300,7 +300,7 @@
     "kommentar": "Die Ausgangsfrage schließt den Bogen. Die Daumenprobe zeigt, wer beim nächsten Mal am Modell nacharbeiten sollte."
    }
   ],
-  "material": "Forscherkarten (Blatt 1) und Tabelle (Blatt 2) im Klassensatz\nJe Expertengruppe: Schüssel mit Wasser, Knete, Handtuch\nGruppe 2: Trinkhalme; Gruppe 3: durchsichtiger Becher; Gruppe 4: Papierstreifen und Schere\nFür die Lehrkraft: großes Foto vom Gelbrandkäfer, vier Bildkarten zum Anheften (Ausdrucke der Fotos aus Blatt 1), Lösungskarte (Lösung von Blatt 2)",
+  "material": "Forscherkarten (Blatt 1) und Tabelle (Blatt 2) im Klassensatz\nJe Tisch eine Schüssel mit Wasser und ein Handtuch (auch für die gemischten Gruppen), Knete für jedes Kind\nJe Kind in Gruppe 2 ein Trinkhalm, in Gruppe 3 ein durchsichtiger Becher, in Gruppe 4 Papierstreifen und Schere\nFür die Lehrkraft: großes Foto vom Gelbrandkäfer, vier Bildkarten zum Anheften (Ausdrucke der Fotos aus Blatt 1), Lösungskarte (Lösung von Blatt 2)",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Frage trägt die Stunde: Muss das Tier zum Atmen nach oben? Daran werden vier Atemweisen geordnet. Artennamen sind nur Mittel dazu.\n– Die Modelle zeigen nur, wo Luft und Wasser sind. Sie erklären nicht, wie Kiemen oder Haut Sauerstoff aufnehmen, das bleibt offen.\n\nDifferenzierung\n– Expertenkarten nach Lesestärke verteilen: Gruppe 1 und 2 sind kürzer und anschaulicher, Gruppe 3 und 4 verlangen mehr.\n– Basis: Vorlesehilfe, Satzanfang, Wörterspeicher und die erste Sternaufgabe.\n– Erweitert: Vergleich zweier Tiere und Übertragung auf die beiden Schnecken.\n\nSicherheit\n– Keine lebenden Tiere in den Unterricht holen. Trinkhalme gehören nur ins Modell, niemand trinkt oder bläst hinein.\n– Verschüttetes Wasser sofort aufwischen.\n\nWenn die Zeit knapp wird\n– Die Sternaufgaben werden zum Einstieg der nächsten Stunde. Das Tafelbild mit der Wasserlinie bleibt in jedem Fall.",
   "sachanalyse": "Atmen unter Wasser\n– Wasserbewohner holen Sauerstoff sehr verschieden; viele Wasserinsekten durchstoßen regelmäßig die Wasserhaut, um den Luftvorrat zu erneuern [[tpw 15]]\n– Gelbrandkäfer und seine Larve hängen sich mit dem Hinterende an die Oberfläche, um Luft zu holen [[tpw 210–241]]\n– Stabwanze und Wasserskorpion haben am Hinterleib ein Atemrohr [[tpw 210–241]]\n– Die Wasserspinne holt Luft von der Oberfläche und baut mit Netzen luftgefüllte Taucherglocken, sie ist dabei silbrig umhüllt [[tpw 210–241]]\n– Eintagsfliegenlarven haben 7 Paar Kiemenblättchen am Rücken des Hinterleibs [[tpw 210–241]]\n– Lungenschnecken wie die Gemeine Tellerschnecke müssen regelmäßig an die Wasseroberfläche kommen [[tpw 170–173]]\n– Die Flussnapfschnecke atmet nur über die Haut [[tpw 170–173]]\nDie Wasseroberfläche\n– Die Oberflächenspannung bildet eine dünne, elastische Haut, die Wasserläufer trägt und Mückenlarven hält [[tpw 7]]\n– Steinfliegenlarven der Gattung Isoperla kommen laut Buch nur in sauberen, sauerstoffreichen Fließgewässern vor [[tpw 222–223]]\nBeobachten und schützen\n– Tiere mit Sieb oder Kescher in eine flache weiße Schale mit Wasser setzen, kurz im Schatten beobachten und am Fangort freilassen [[tpw 47–49]]\n– Alle heimischen Libellenarten stehen unter Naturschutz [[tpw 48]]\n– Rückenschwimmer, Schwimmwanze und Wasserskorpion können stechen [[tpw 224–227]]",
   "lernvoraussetzungen": "Die Kinder kennen den Teich als Lebensraum aus dem Alltag und wissen, dass Menschen unter Wasser nicht lange die Luft anhalten können. Viele nehmen an, dass alle Wassertiere wie Fische mit Kiemen atmen. Die Methode Gruppenpuzzle sollte schon einmal angeleitet worden sein.",
@@ -438,7 +438,7 @@
     },
     {
      "titel": "Das steht im Forscherbuch",
-     "text": "Die Wasserspinne holt Luft von der Wasseroberfläche. Unter Wasser spinnt sie ein Netz und füllt es mit Luft. Das ist ihre **Taucherglocke**. Im Wasser glänzt ihre Lufthülle silbrig.\n\n**Baut ein Modell:** Ein Becher, ein Stück Knete, eine Schüssel mit Wasser. Drückt den Becher mit der Öffnung nach unten ins Wasser.",
+     "text": "Die Wasserspinne holt Luft von der Wasseroberfläche. Unter Wasser spinnt sie ein Netz und füllt es mit Luft. Das ist ihre **Taucherglocke**. Im Wasser glänzt ihre Lufthülle silbrig.\n\n**Baut ein Modell:** Ein Becher, ein Stück Knete, eine Schüssel mit Wasser. Klebt die Knet-Spinne innen an den Becherboden. Drückt den Becher mit der Öffnung nach unten ins Wasser.",
      "stil": "info",
      "align": "links",
      "typ": "kasten"

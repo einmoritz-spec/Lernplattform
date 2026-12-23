@@ -280,8 +280,8 @@
    }
   ],
   "material": "Je Kind: 4 Würfel (Rot, Blau, Gelb, Grün), Armband für die linke Hand, Blatt „Wo liegt was?“\nJe Paar: Bauplankarten ausgeschnitten, ein zweiter roter und ein zweiter grüner Würfel, ein Buch als Sichtschutz\nFür die Lehrkraft: Kiste, zwei Teddys, Wortkarten ausgedruckt, Formenplättchen\nTimer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: genau sagen, wo etwas ist, mit links neben, rechts neben, über, unter und zwischen.\n– Die Kinder handeln zuerst selbst, dann beschreiben sie, dann erst arbeiten sie mit einem Bild.\n– Perspektivwechsel wird nur angebahnt.\n\nDifferenzierung\n– Basis: Karten mit einem Stern (drei Würfel in einer Reihe), Armband, Satzmuster.\n– Erweitert: Karten mit zwei und drei Sternen (Würfel übereinander), eigene Bauten beschreiben, gegenübersitzen.\n– Sprache: Jedes Lagewort hängt mit einer kleinen Skizze an der Tafel, die Farbwörter haben Farbpunkte.\n\nWenn die Zeit knapp wird\n– Die Übung wird in die nächste Stunde verschoben, das Spiel und die Reflexion bleiben.",
-  "sachanalyse": "Lagebeziehungen beschreiben\n– Lagebeziehungen müssen verstanden und auch sprachlich ausgedrückt werden: auf, unter, links neben, rechts neben, vor, hinter, zwischen [[pkckbes 6]]\n– „Daneben“ reicht oft nicht, es muss gesagt werden, links oder rechts neben welchem Gegenstand [[pkckbes 6]]\n– Die Präpositionen werden mit Handlungen verknüpft und durch Bilder und farbige Würfel verdeutlicht [[pkckbes 6]]\n– Beim Nachbauen nach Beschreibung werden Gesamtzahl, erster Würfel und Reihenfolge oft vergessen [[pkckbes 4]]\nRaumvorstellung\n– Zur Raumvorstellung gehören Raumwahrnehmung, Raumvorstellung und räumliches Denken [[pkcgag 14]]\n– Die räumliche Orientierung ist die Fähigkeit, sich selbst gedanklich richtig in eine Situation einzuordnen und sich im Raum zurechtzufinden [[pkcsom 2]]\n– Räumliche Beziehungen wie darüber und darunter werden bei unbewegten Objekten vorgestellt und beschrieben, die Person steht außerhalb [[pkcsom 2]]\n– Zwischen 7 und 13 Jahren entwickelt sich die Raumvorstellung besonders stark [[pkcsom 1]]\nIdeen für den Unterricht\n– Kinder nehmen ihre eigene Lage im Raum wahr und verändern sie nach Anweisung [[pkcwrv]]",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: genau sagen, wo etwas ist, mit links neben, rechts neben, über, unter und zwischen.\n– Die Kinder handeln zuerst selbst, dann beschreiben sie, dann erst arbeiten sie mit einem Bild.\n– Perspektivwechsel wird nur angebahnt.\n\nDifferenzierung\n– Basis: Karten mit einem Stern (drei Würfel in einer Reihe), Armband, Satzmuster.\n– Erweitert: Karten mit zwei und drei Sternen (Würfel übereinander), eigene Bauten beschreiben, gegenübersitzen.\n– Sprache: Jedes Lagewort hängt mit einer kleinen Skizze an der Tafel, die Farbwörter bekommen an der Tafel Farbpunkte.\n\nWenn die Zeit knapp wird\n– Die Übung wird in die nächste Stunde verschoben, das Spiel und die Reflexion bleiben.",
+  "sachanalyse": "Lagebeziehungen beschreiben\n– Lagebeziehungen müssen verstanden und auch sprachlich ausgedrückt werden: auf, unter, links neben, rechts neben, vor, hinter, zwischen [[pkckbes 6]]\n– „Daneben“ reicht oft nicht, es muss gesagt werden, links oder rechts neben welchem Gegenstand [[pkckbes 6]]\n– Die Präpositionen werden mit Handlungen verknüpft und durch Bilder und farbige Würfel verdeutlicht [[pkckbes 6]]\n– Bauanleitungen sind unvollständig, wenn Gesamtzahl, Platz des ersten Würfels oder die Reihenfolge fehlen [[pkckbes 4]]\nRaumvorstellung\n– Das räumliche Vorstellungsvermögen umfasst Raumwahrnehmung, Raumvorstellung und räumliches Denken [[pkcgag 14]]\n– Die räumliche Orientierung ist die Fähigkeit, sich selbst gedanklich richtig in eine Situation einzuordnen und sich im Raum zurechtzufinden [[pkcsom 2]]\n– Räumliche Beziehungen wie darüber und darunter werden bei unbewegten Objekten vorgestellt und beschrieben, die Person steht außerhalb [[pkcsom 2]]\n– Zwischen 7 und 13 Jahren entwickelt sich die Raumvorstellung besonders stark [[pkcsom 1]]\nIdeen für den Unterricht\n– Kinder nehmen ihre eigene Lage im Raum wahr und verändern sie nach Anweisung [[pkcwrv]]",
   "lernvoraussetzungen": "Die Kinder kennen die Farbwörter und die Formen Kreis, Quadrat, Dreieck und Stern und verwenden oben und unten im Alltag. Links und rechts sind bei vielen noch unsicher. Lange Sätze lesen sie noch nicht selbst.",
   "lv": {
    "vw": [
@@ -399,7 +399,7 @@
    },
    "bs": [
     {
-     "woerter": "links neben, rechts neben, zwischen, über, unter, der rote Würfel, der blaue Würfel, der gelbe Würfel",
+     "woerter": "links neben, rechts neben, zwischen, über, unter, der rote Würfel, der blaue Würfel, der gelbe Würfel, der grüne Würfel",
      "art": "karte",
      "proZeile": 2,
      "artikel": false,
@@ -490,10 +490,10 @@
      "niveau": 2
     },
     {
-     "anw": "Male: ein Quadrat, links neben ihm ein Dreieck, über ihm einen Kreis.",
+     "anw": "Male ein Quadrat. Male links neben das Quadrat ein Dreieck und über das Quadrat einen Kreis.",
      "loesung": "Dreieck links neben dem Quadrat, Kreis über dem Quadrat.",
      "niveau": 3,
-     "z": 3,
+     "z": 4,
      "lin": "k7",
      "typ": "aufgabe"
     }

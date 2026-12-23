@@ -96,7 +96,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit Größenangaben als Bruch",
+     "bed": "mit Hilfe der Stellenwerttafel und eines Meterstreifens",
      "mass": "richtig",
      "inhalt": "halbe und dreiviertel Meter in Zentimeter und Kommaschreibweise",
      "op": "übertragen"
@@ -111,7 +111,7 @@
     "diff": {
      "an": true,
      "basis": "mit ½ m und einem gefalteten Meterstreifen",
-     "erw": "mit ¼ m, ¾ m und einem Vergleich mit 0,7 m und 72 cm"
+     "erw": "mit ¾ m, dem Vergleich mit 72 cm und der Prüfung von Leas Behauptung auf dem Blatt „Weiterdenken“"
     },
     "quelle": {
      "id": "th26-m-11",
@@ -262,7 +262,7 @@
      1,
      3
     ],
-    "lehrer": "Gibt die Frage auf den Ticket aus: „Was ist länger: 2,5 m oder 2 m 45 cm? Begründe mit der Tafel.“\nSammelt die Tickets ein und lässt zwei Kinder ihre Begründung vorlesen.\nGreift die Abstimmung vom Anfang auf: „Was sagst du jetzt zu Mia und Paul?“",
+    "lehrer": "Gibt die Frage auf dem Ticket aus: „Was ist länger: 2,5 m oder 2 m 45 cm? Begründe mit der Tafel.“\nSammelt die Tickets ein und lässt zwei Kinder ihre Begründung vorlesen.\nGreift die Abstimmung vom Anfang auf: „Was sagst du jetzt zu Mia und Paul?“",
     "kinder": "Schreiben ihre Antwort, zum Beispiel „2,5 m, weil es 250 cm sind und 2 m 45 cm sind 245 cm.“\nVergleichen mit ihrer ersten Vermutung und erklären: „Mia ist 3,07 m gesprungen.“",
     "medien": [
      {
@@ -358,7 +358,7 @@
    "Der Schüler kann mit Hilfe der Stellenwerttafel richtig Längen in Kommaschreibweise in Meter, Dezimeter und Zentimeter zerlegen.",
    "Der Schüler kann mit dem Maßband genau zwei Längen auf dem Boden ablegen und vergleichen.",
    "Der Schüler kann am Beispiel von 3 m 7 cm und 3,7 m mit eigenen Worten begründen, warum beide Längen nicht gleich sind.",
-   "Der Schüler kann mit Größenangaben als Bruch richtig halbe und dreiviertel Meter in Zentimeter und Kommaschreibweise übertragen."
+   "Der Schüler kann mit Hilfe der Stellenwerttafel und eines Meterstreifens richtig halbe und dreiviertel Meter in Zentimeter und Kommaschreibweise übertragen."
   ]
  },
  "blaetter": [

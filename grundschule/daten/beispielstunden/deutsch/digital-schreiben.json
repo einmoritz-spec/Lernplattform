@@ -153,7 +153,7 @@
      2,
      3
     ],
-    "lehrer": "Zeigt kurz am Beamer: Datei öffnen, auf ein markiertes Wort tippen oder mit rechts klicken, Vorschläge ansehen, rückgängig machen, speichern unter eigenem Namen.\nGibt je Paar die Datei mit dem Prüftext und Blatt 1. Sagt: „Schreibt zuerst auf, was markiert ist. Danach sucht ihr selbst weiter.“\nWechselt nach der Hälfte die Rollen: Wer tippt, liest jetzt vor.",
+    "lehrer": "Zeigt kurz am Beamer: Datei öffnen, auf ein markiertes Wort tippen oder mit rechts klicken, Vorschläge ansehen, rückgängig machen, speichern unter eigenem Namen.\nGibt je Paar die Datei mit dem Prüftext und Blatt 1, dazu Blatt 2 mit der Schrittliste. Sagt: „Schreibt zuerst auf, was markiert ist. Danach sucht ihr selbst weiter.“\nWechselt nach der Hälfte die Rollen: Wer tippt, liest jetzt vor.\nSucht ein Paar lange, verrät die Zeile, in der noch ein Fehler steckt.\nWer fertig ist, setzt die Überschrift fett, ändert die Schriftgröße und speichert noch einmal.",
     "kinder": "Öffnen die Datei, speichern sie unter dem eigenen Namen und prüfen den Text.\nNotieren in der Tabelle, ob das Programm das Wort markiert hat und wie es richtig heißt.\nLesen den Text laut und finden Fehler, die nicht markiert sind, zum Beispiel „Mehr“ oder „viel“.",
     "medien": [
      {
@@ -237,8 +237,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Teilt Blatt 2 aus und bittet um zwei Sätze: wann man dem Programm traut und wann man selbst lesen muss.\nLässt mit dem Daumen einschätzen: „Ich prüfe jeden Vorschlag, bevor ich ihn annehme.“\nErinnert daran, die Datei zu schließen.",
-    "kinder": "Schreiben ihre Sätze und schätzen sich ein.\nNennen, wobei sie dem Programm nicht mehr blind vertrauen.",
+    "lehrer": "Bittet, auf Blatt 2 die Aufgaben 1 und 2 zu bearbeiten: warum man selbst lesen muss und ob ein markierter Name falsch ist. Aufgabe 3 ist für schnelle Kinder.\nLässt mit dem Daumen einschätzen: „Ich prüfe jeden Vorschlag, bevor ich ihn annehme.“\nErinnert daran, die Datei zu schließen.",
+    "kinder": "Schreiben ihre Antworten und schätzen sich ein.\nNennen, wobei sie dem Programm nicht mehr blind vertrauen.",
     "medien": [
      {
       "typ": "blatt",
@@ -251,7 +251,7 @@
   ],
   "material": "Je Paar: Tablet oder Computer mit Textverarbeitung, die Prüfdatei „Am Mehr“ (Text von Blatt 1 abtippen und als Kopie bereitstellen)\nFür jedes Kind: Blatt „Prüfe die Prüfung“ und Blatt „Mein Prüftipp“\nFür die Lehrkraft: Beamer, Werkzeuge Ablauf und Timer\nVorher unbedingt am eingesetzten Gerät testen, welche Fehler die Prüfung markiert, und die Sprache Deutsch einstellen. Ohne Geräte lässt sich Blatt 1 auch mit Stift bearbeiten.",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Prüfung hilft, aber sie ersetzt das Lesen nicht. Markiert heißt nicht falsch, unmarkiert heißt nicht richtig.\n– Keine KI-Textwerkzeuge in dieser Stunde, es geht um die Rechtschreibprüfung.\n\nDifferenzierung\n– Basis: Schrittliste, Partnerrollen, Hinweis auf die Zeile mit dem Fehler, Satzanfang für die Reflexion.\n– Erweitert: Überschrift gestalten, eigenen Fallensatz schreiben, den die Prüfung nicht findet, Namen im Text erklären.\n– Sprache: Die Wörter markieren, Vorschlag, rückgängig und speichern hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Gestalten entfällt. Die Auswertung bespricht nur Mehr, viel und den Namen.",
-  "sachanalyse": "Schreiben am Gerät\n– Kinder lernen kopieren, einfügen, löschen, umstellen, rückgängig machen und speichern [[lpdlsa26 26]]\n– Zur Textverarbeitung gehört, Dateien sicher zu speichern, wiederzufinden und geordnet aufzubewahren [[mkrnrw 1]]\n– Am Gerät lassen sich Texte ohne sichtbare Spuren löschen, einfügen und umstellen [[hennes22 1–2]]\nWas die Rechtschreibprüfung kann\n– Eine einfache Prüfung vergleicht Buchstabenfolgen mit Wortlisten und findet vor allem Tippfehler [[phfhnwrs]]\n– Ein falsches Wort, das in der Liste steht, bleibt unbemerkt, richtige Namen werden oft markiert [[phfhnwrs]]\n– Groß- und Kleinschreibung, Getrennt- und Zusammenschreibung und Kommas erkennt sie kaum [[phfhnwrs]]\n– Vorschläge werden geprüft und nicht blind übernommen, der Text wird zusätzlich selbst kontrolliert [[phfhnwrs]]\nEinordnung\n– Richtig genutzt kann die Prüfung für Rechtschreibung sensibilisieren und beim Verbessern helfen [[goergen23 15]]\n– Wörterbuch und digitale Rechtschreibhilfe sind Hilfen, die Kinder nutzen lernen [[kmkdp22 14]]\n– In Klasse 4 kommt die Rechtschreibprüfung dazu [[lpdth26 21]]\n– Das wiederholte Anhören des eigenen Textes kann helfen, Schreibfehler zu finden [[hennes22 2]]",
+  "sachanalyse": "Schreiben am Gerät\n– Kinder lernen kopieren, einfügen, löschen, umstellen, rückgängig machen und speichern [[lpdlsa26 26]]\n– Zur Textverarbeitung gehört, Dateien sicher zu speichern, wiederzufinden und geordnet aufzubewahren [[mkrnrw 1]]\n– Am Gerät lassen sich Texte ohne sichtbare Spuren löschen, einfügen und umstellen [[hennes22 1–2]]\nWas die Rechtschreibprüfung kann\n– Eine einfache Prüfung vergleicht Buchstabenfolgen mit Wortlisten und findet vor allem Tippfehler [[phfhnwrs]]\n– Ein falsches Wort, das in der Liste steht, bleibt unbemerkt, richtige Namen werden oft markiert [[phfhnwrs]]\n– Groß- und Kleinschreibung, Getrennt- und Zusammenschreibung und Kommas erkennt sie kaum [[phfhnwrs]]\n– Vorschläge werden geprüft und nicht blind übernommen, der Text wird zusätzlich selbst kontrolliert [[phfhnwrs]]\nEinordnung\n– Richtig genutzt kann die Prüfung für Rechtschreibung sensibilisieren und beim Verbessern helfen [[hennes22 2]]\n– Wörterbuch und digitale Rechtschreibhilfe sind Hilfen, die Kinder nutzen lernen [[kmkdp22 14]]\n– In Klasse 4 kommt die Rechtschreibprüfung dazu [[lpdth26 21]]\n– Das wiederholte Anhören des eigenen Textes kann helfen, Schreibfehler zu finden [[goergen23 15]]",
   "lernvoraussetzungen": "Die Kinder können ein Gerät starten, Buchstaben tippen und ein Wort löschen. Die Rechtschreibprüfung kennen viele von zu Hause, ihre Grenzen sind für die meisten neu.",
   "lv": {
    "vw": [
@@ -400,7 +400,7 @@
    "bs": [
     {
      "titel": "So geht es am Gerät",
-     "text": "1 Öffne „Am Mehr“. Tippe oder klicke mit rechts auf ein markiertes Wort.\n2 Lies alle Vorschläge. Entscheide selbst.\n3 Falsch gewählt? Drücke „Rückgängig“.\n4 Lies den ganzen Text noch einmal.\n5 Speichere unter deinem Namen.",
+     "text": "1 Öffne „Am Mehr“ und speichere unter deinem Namen.\n2 Tippe oder klicke mit rechts auf ein markiertes Wort.\n3 Lies alle Vorschläge. Entscheide selbst.\n4 Falsch gewählt? Drücke „Rückgängig“.\n5 Lies den ganzen Text noch einmal und speichere.",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"

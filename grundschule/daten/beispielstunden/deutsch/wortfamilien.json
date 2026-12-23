@@ -188,7 +188,7 @@
      2,
      4
     ],
-    "lehrer": "Gibt jedem Paar die zerschnittenen Karten: „Baut zwei Familien. Was nicht passt, kommt zur Seite.“\nFragt: „Woran habt ihr das erkannt?“\nGibt schnellen Paaren die Karte „die Fähre“: „Was ist hier anders?“",
+    "lehrer": "Gibt jedem Paar die zerschnittenen Karten: „Baut zwei Familien. Was nicht passt, kommt zur Seite.“\nHängt als Stütze die Bildkarten Auto (fahren) und Ball (spielen) an die Tafel.\nFragt: „Woran habt ihr das erkannt?“\nGibt schnellen Paaren die Karte „die Fähre“: „Was ist hier anders?“",
     "kinder": "Lesen die Karten, legen die Familien fahr und spiel.\nPrüfen Fahne und Spiegel und legen sie zur Seite.\nSchnelle Paare besprechen Fähre: Der Stamm hat ein ä.",
     "medien": [
      {
@@ -242,7 +242,7 @@
      "Kreise den Stamm ein und baue neue Wörter.",
      "Allein",
      "Plakat mit dem Familienhaus, Tipp beim Nachbarkind",
-     "Fertig, wenn die erste und zweite Aufgabe gelöst sind.",
+     "Fertig, wenn Aufgabe 1 gelöst ist und du zwei neue Wörter gebaut hast.",
      "Zeige deine Wörter der Lehrkraft oder einem Kind.",
      "Blatt „Wortstamm-Forscher“"
     ]
@@ -274,7 +274,7 @@
     "kommentarAp": "Jedes Kind darf ein Wort beitragen."
    }
   ],
-  "material": "Je Paar: ein Satz ausgeschnittene Familienkarten (Blatt „Familienkarten“)\nJe Kind: Blatt „Wortstamm-Forscher“, Stift\nFür die Lehrkraft: vier große Wortkarten, Plakat mit Familienhaus, Timer",
+  "material": "Je Paar: ein Satz ausgeschnittene Familienkarten (Blatt „Familienkarten“), die Karte „die Fähre“ zunächst zurückhalten\nZwei Bildkarten als Familienköpfe: Auto und Ball\nJe Kind: Blatt „Wortstamm-Forscher“, Stift\nFür die Lehrkraft: vier große Wortkarten, Plakat mit Familienhaus, Timer",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Wortfamilie erkennt man an Wortstamm und Bedeutung, nicht allein am ähnlichen Klang.\n\nDifferenzierung\n– Basis: Karten mit häufigen Wörtern, Muster an der Tafel, eine Familie.\n– Erweitert: Karte „die Fähre“, eigene Wörter und Sätze.\n– Sprache: Wörter mit Gegenständen oder Gesten erklären, zum Beispiel die Fähre als Schiff.\n\nWenn die Zeit knapp wird\n– In der Übung reicht der Stamm, die Bauaufgabe wird Hausaufgabe.",
   "sachanalyse": "Die Wortfamilie\n– Eine Wortfamilie besteht aus Wörtern verschiedener Wortarten, die verwandt sind und den gleichen Wortstamm haben [[gsg 73]]\n– Zu spielen gehören zum Beispiel der Spieler, das Spielzeug, verspielt und spielerisch [[gsg 73]]\n\nNeue Wörter in der Familie\n– Neue Wörter entstehen durch Zusammensetzung, Ableitung und Wortkürzung [[gsg 72]]\n– Bei Zusammensetzungen werden selbstständige Wörter verbunden [[gsg 74]]\n– Bei der Ableitung steht der Wortstamm im Mittelpunkt [[gsg 78]]\n– Präfixe sind vorangestellte Bausteine, die nicht alleine stehen können [[gsg 78]]\n\nWenn sich der Stamm verändert\n– Beim Ableiten kann sich der Vokal im Stamm ändern, zum Beispiel graben, die Grube [[gsg 82]]\n– Präfixe bei Verben sind zum Beispiel er-, ver-, zer-, ent- und be- [[gsg 79]]",
   "lernvoraussetzungen": "Die Kinder können kurze Wörter lesen und kennen Selbstlaute. Den Begriff Wortstamm lernen viele erst in dieser Stunde bewusst.",
@@ -310,7 +310,7 @@
      "t": "Der Stamm wird nur am Wortanfang gesucht."
     },
     {
-     "t": "Vorsilben werden mit ver und fer verwechselt."
+     "t": "Die Vorsilbe ver wird mit f geschrieben (fer)."
     }
    ],
    "kons": [

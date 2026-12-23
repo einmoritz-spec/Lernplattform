@@ -302,7 +302,7 @@
      4
     ],
     "lehrer": "Stellt die Aufgaben vor und berät. Fragt bei der Bootsaufgabe: „Was passiert mit den Kindern, die übrig sind?“\nLässt ein Kind erklären, warum man hier eins mehr braucht.",
-    "kinder": "Rechnen die Aufgaben mit Rest und prüfen sie mit der Probe.\nBearbeiten die Sternaufgaben: den Fehler finden und die Bootsfrage beantworten.\nVergleichen zu zweit.",
+    "kinder": "Rechnen die Aufgaben mit Rest und prüfen sie mit der Probe.\nBearbeiten die schwereren Aufgaben: Mias Fehler finden und die Bootsfrage beantworten.\nVergleichen zu zweit.",
     "medien": [
      {
       "typ": "blatt",
@@ -319,7 +319,7 @@
      "Rechne die Aufgaben mit Rest und prüfe sie.",
      "Zuerst allein, dann mit dem Nachbarkind",
      "Plättchen, Merksatz an der Tafel",
-     "Fertig, wenn die Aufgaben ohne Stern und eine Sternaufgabe gelöst sind.",
+     "Fertig, wenn Aufgabe 1 und mindestens eine weitere Aufgabe gelöst sind.",
      "Probe mit der Malaufgabe, dann mit dem Nachbarkind vergleichen.",
      "Blatt „Teilen mit Rest“"
     ]
@@ -350,8 +350,8 @@
     "kommentar": "Die falsche Lösung zeigt, ob die Kinder die Regel anwenden. Wer noch unsicher ist, arbeitet in der nächsten Stunde erneut mit Plättchen."
    }
   ],
-  "material": "Je Paar: Forscherblatt „Die Reste untersuchen“, etwa 30 Plättchen\nJe Kind: Blatt „Teilen mit Rest“\nFür die Tafel: Blatt „Tafelkarten“ ausdrucken, Magnetplättchen\nAußerdem: freie Fläche, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Der Rest ist immer kleiner als die Zahl, durch die geteilt wird.\n– Aufteilen (Vierergruppen) steht im Mittelpunkt, das Verteilen folgt in einer eigenen Stunde.\n\nDifferenzierung\n– Basis: Gruppenfelder, Satzanfang, Legen bei jeder Aufgabe.\n– Erweitert: Teilen durch 5, Reste beim Teilen durch 7 vorhersagen, eigene Rechengeschichte.\n– Sprache: Wörter Gruppe, übrig, Rest mit Bild an der Tafel.\n\nSicherheit\n– Vor dem Gruppenspiel Stühle und Ranzen zur Seite stellen, im Raum wird gegangen und nicht gerannt. Niemand wird zurückgewiesen, Übrige zählen ausdrücklich mit.\n\nWenn die Zeit knapp wird\n– Die Übung wird auf die Aufgaben ohne Stern gekürzt, die Bootsaufgabe kommt in die nächste Stunde.",
+  "material": "Je Paar: Forscherblatt „Die Reste untersuchen“, etwa 30 Plättchen\nJe Kind: Blatt „Teilen mit Rest“\nFür die Tafel: Blatt „Tafelkarten“ ausdrucken, Magnetplättchen\nAußerdem: freie Fläche, Timer\nFür die Basis: ein Blatt mit gezeichneten Feldern für Vierergruppen, ein Bild von Kindern und Booten\nZwei Rollenkärtchen je Paar („Ich lege“, „Ich schreibe“)",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Der Rest ist immer kleiner als die Zahl, durch die geteilt wird.\n– Aufteilen (Vierergruppen) steht im Mittelpunkt, das Verteilen folgt in einer eigenen Stunde.\n\nDifferenzierung\n– Basis: Gruppenfelder, Satzanfang, Legen bei jeder Aufgabe.\n– Erweitert: Teilen durch 5, Reste beim Teilen durch 7 vorhersagen, eigene Rechengeschichte.\n– Sprache: Wörter Gruppe, übrig, Rest mit Bild an der Tafel.\n\nSicherheit\n– Vor dem Gruppenspiel Stühle und Ranzen zur Seite stellen, im Raum wird gegangen und nicht gerannt. Niemand wird zurückgewiesen, Übrige zählen ausdrücklich mit.\n\nWenn die Zeit knapp wird\n– Die Übung wird auf die Aufgaben 1 und 2 gekürzt, die Bootsaufgabe kommt in die nächste Stunde.",
   "sachanalyse": "Grundvorstellungen\n– Beim Aufteilen ist die Gruppengröße bekannt und die Anzahl der Gruppen gesucht, beim Verteilen umgekehrt [[pkarsv 24]]\n– Aufteil- und Verteilhandlungen führen die Kinder selbst aus, in Alltagssituationen und mit gleichartigem Material [[pka1d1 1]]\nTeilen mit Rest\n– Aus dem Alltag kennen Kinder Mengen, die sich nicht ohne Rest verteilen lassen, etwa 14 Äpfel auf 3 Kinder [[pkemhdvw]]\n– Der Rest wird mit R und der übrigen Menge notiert, zum Beispiel R2 [[pkemhdvw]]\n– Die Division mit Rest bereitet ein Verständnis von Brüchen und Dezimalzahlen vor [[pkemhdvw]]\n– Gerecht heißt, dass alle gleich viele erhalten; Plättchen eignen sich, weil sie gleichwertig sind [[pkemhdvw]]\nBeziehungen zu anderen Rechenarten\n– Die Multiplikation ist die Umkehroperation der Division und hilft beim Lösen [[pkarsv 28]]\n– 24 : 8 lässt sich über die Umkehraufgabe, wiederholtes Subtrahieren oder Addieren lösen [[pka1d1 1]]\n– Das Kommutativgesetz gilt nicht für die Division [[pkarsv 28]]\n– Wiederholte Addition und Subtraktion sind fehleranfällig und bei großen Zahlen unpraktisch [[pkarsv 28]]\n– Nach ausreichendem Handeln löst man sich schrittweise vom Material [[pka1d1 2]]",
   "lernvoraussetzungen": "Die Kinder kennen das Teilen ohne Rest als Aufteilen und viele Einmaleinsaufgaben. Sie können Plättchen abzählen und in Gruppen ordnen. Dass etwas übrig bleiben darf und wie groß der Rest höchstens ist, wird in dieser Stunde erarbeitet.",
   "lv": {

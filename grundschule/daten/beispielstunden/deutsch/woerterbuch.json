@@ -49,7 +49,7 @@
     "diff": {
      "an": true,
      "basis": "mit der Abc-Leiste und dem Finger unter den Buchstaben",
-     "erw": "mit Wörtern, bei denen erst der dritte oder vierte Buchstabe entscheidet"
+     "erw": "mit den Wörtern Blut, Bluse und Blume, bei denen erst der vierte Buchstabe entscheidet"
     }
    },
    {
@@ -305,7 +305,7 @@
     "kommentarAp": "Alle zeigen ihre Einschätzung gleichzeitig, niemand wird einzeln bewertet."
    }
   ],
-  "material": "Je Paar ein Duden Grundschulwörterbuch (die Seitenzahlen auf den Blättern gelten dafür), sonst Lösungen ohne Seitenzahlen verwenden\nWortkarten „Baum“, „Blatt“, „Blitz“, Suchplakat, Abc-Leiste, Lesezeichen, Zielscheibe, Klebepunkte, Lösungsblätter an der Kontrollstation\nBlätter „Führerschein“ Teil 1, Teil 2 und Profistation\nWerkzeug der App: Timer",
+  "material": "Je Paar ein Duden „Das Grundschulwörterbuch“ (Ausgabe 2012; die Seitenzahlen auf den Blättern gelten dafür), sonst Lösungen ohne Seitenzahlen verwenden\nWortkarten „Baum“, „Blatt“, „Blitz“, Suchplakat, Abc-Leiste, Lesezeichen, Zielscheibe, Klebepunkte, Lösungsblätter an der Kontrollstation\nBlätter „Führerschein“ Teil 1, Teil 2 und Profistation\nWerkzeug der App: Timer",
   "notizen": "Didaktischer Schwerpunkt\n– Vor dem Blättern steht die Suchform: Einzahl, Grundform, Grundstufe, Wortteile.\n– Das Abc wird nur als Werkzeug wiederholt, nicht neu eingeführt.\n\nDifferenzierung\n– Basis: Stationen 1 bis 4, Abc-Leiste, Lesezeichen, Tandem mit festen Rollen.\n– Erweitert: Profistation mit schwierigem Wortanfang und Haupteintrag.\n– Sprache: Die Verbformen an der Tafel mit „heute“ und „gestern“ sprechen.\n\nWenn die Zeit knapp wird\n– Station 4 wird zur Hausaufgabe oder zum Einstieg der nächsten Stunde.\n– Die Bewegungspause auf drei Minuten kürzen.",
   "sachanalyse": "Warum nachschlagen\n– Nachschlagen hilft, wenn man unsicher ist, wie ein Wort geschrieben wird [[ssf 44]]\n– Mit den Strategien lassen sich viele Wörter herleiten, ganz ohne Wörterbuch kommt man aber nicht aus [[gwb 4]]\n– Nachschlagen ist die vierte der fünf Rechtschreibstrategien [[gwb 204]]\n\nSo schlägt man nach\n– Man achtet erst auf den Anfangsbuchstaben, dann auf den zweiten und dritten, Haupteinträge sind fett, Nebeneinträge gehören zur gleichen Wortfamilie [[gwb 5–7]]\n– Nomen sucht man in der Einzahl, Verben in der Grundform, Adjektive in der Grundstufe [[gwb 5–7]]\n– Zusammengesetzte Wörter zerlegt man und sucht beide Teile [[gwb 5–7]]\n– Umlaute werden wie Vokale in das Alphabet eingeordnet [[gwb 5–7]]\n– Ein schwieriger Anfang kann an verschiedenen Stellen stehen, etwa Vogel bei V und Clown bei C [[gwb 5–7]]\n\nZeichen und Übung\n– Ein Strich im Wörterbuch zeigt, wie ein Wort getrennt werden kann [[gwb 3]]\n– Im Wörterbuch sind die Wörter alphabetisch geordnet, wer das Abc gut kennt, schlägt leichter nach [[ssf 46]]\n– Schwierige Wörter schlägt man immer wieder nach und prüft, ob sie richtig geschrieben sind [[ssf 58]]",
   "lernvoraussetzungen": "Die Kinder können das Abc aufsagen und Wörter nach dem ersten Buchstaben ordnen. Sie kennen Einzahl und Mehrzahl und die Grundform einfacher Verben. Das Suchen mit dem zweiten und dritten Buchstaben ist noch unsicher.",
@@ -401,24 +401,24 @@
       [
        "Brot",
        "Brot",
+       31
+      ],
+      [
+       "Baum",
+       "Baum",
        21
       ],
       [
-       "Baum",
-       "Baum",
-       28
-      ],
-      [
        "Blume",
        "Blume",
-       28
-      ],
-      [
-       "Blatt",
-       "Blatt",
        29
       ],
       [
+       "Blatt",
+       "Blatt",
+       28
+      ],
+      [
        "Bruder",
        "Bruder",
        31
@@ -426,7 +426,7 @@
       [
        "Blitz",
        "Blitz",
-       31
+       28
       ]
      ],
      "seiten": [],
@@ -652,6 +652,14 @@
     {
      "anw": "Unter welchem fett gedruckten Wort findest du „gefährlich“? Schreibe auch die Seite auf.",
      "loesung": "Unter „Gefahr“, Seite 60.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ordne nach dem Abc: Blut, Bluse, Blume. Welcher Buchstabe entscheidet?",
+     "loesung": "Blume, Bluse, Blut. Der vierte Buchstabe entscheidet.",
      "niveau": 3,
      "z": 2,
      "lin": "",

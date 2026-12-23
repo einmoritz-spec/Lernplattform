@@ -760,38 +760,12 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Probe: Rechne mal. Kommt wieder die erste Zahl aus Aufgabe 1 heraus?",
-     "aufbau": "zufall",
-     "op": "·",
-     "n": 3,
-     "stellen": 3,
-     "summanden": 2,
-     "zweistellig": false,
-     "mitRest": false,
-     "frage": false,
-     "fz": 2,
-     "typ": "schriftlich",
+     "anw": "Probe: Rechne jedes Ergebnis aus Aufgabe 1 mal die Zahl, durch die du geteilt hast. Kommt wieder die erste Zahl heraus?",
+     "loesung": "234 · 4 = 936, 242 · 3 = 726, 142 · 6 = 852",
      "niveau": 1,
-     "items": [
-      {
-       "zs": [
-        234,
-        4
-       ]
-      },
-      {
-       "zs": [
-        242,
-        3
-       ]
-      },
-      {
-       "zs": [
-        142,
-        6
-       ]
-      }
-     ]
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "anw": "Erfinde eine eigene Geteiltaufgabe mit einer Null im Ergebnis. Rechne sie schriftlich.",

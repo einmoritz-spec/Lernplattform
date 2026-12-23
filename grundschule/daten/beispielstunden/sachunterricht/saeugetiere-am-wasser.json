@@ -115,7 +115,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt das Biberfoto und eine Zeichnung der Biberburg in die Mitte. Der Eingang der Burg liegt im Trockenen.\nErzählt knapp: „Bibers Burg hat ihren Eingang immer unter Wasser. Im Modell ist er trocken.“ Fragt: „Was könnte der Biber tun?“\nSammelt die Ideen ohne Wertung an der Tafel und notiert die Forscherfrage: Warum baut der Biber einen Damm?",
+    "lehrer": "Legt das Biberfoto und eine Zeichnung der Biberburg in die Mitte. Der Eingang der Burg liegt im Trockenen.\nErzählt knapp: „Der Eingang der Biberburg liegt unter Wasser. Im Modell ist er trocken.“ Fragt: „Was könnte der Biber tun?“\nSammelt die Ideen ohne Wertung an der Tafel und notiert die Forscherfrage: Warum baut der Biber einen Damm?",
     "kinder": "Betrachten Foto und Zeichnung und beschreiben, was sie sehen.\nÜberlegen erst allein, dann zu zweit, und nennen Ideen wie „Er holt Wasser“ oder „Er staut den Bach“.\nSprechen die Forscherfrage gemeinsam mit.",
     "medien": [
      {
@@ -186,8 +186,8 @@
      2,
      3
     ],
-    "lehrer": "Gibt das Material aus und erklärt die Regel: Wasser wird nur am oberen Ende langsam eingegossen.\nGeht zu den Gruppen und fragt: „Wo fließt das Wasser noch durch? Was kannst du verändern?“\nRuft nach etwa 20 Minuten den Stopp zum Messen aus: Wie hoch steht das Wasser vor dem Damm, wie hoch dahinter?\nFragt schnelle Gruppen: „Schafft ihr es auch mit weniger Material?“",
-    "kinder": "Bauen den Damm aus Steinen, Stöcken und Lehm quer in die Wanne.\nGießen Wasser ein, beobachten den Eingang der Burg und dichten undichte Stellen ab.\nMessen den Wasserstand mit dem Lineal und tragen ihre Beobachtung auf den Forscherbogen ein.",
+    "lehrer": "Gibt das Material aus und erklärt die Regel: Wasser wird nur am oberen Ende langsam eingegossen.\nLässt zuerst ohne Damm etwas Wasser eingießen und den Wasserstand an der Burg messen.\nGeht zu den Gruppen und fragt: „Wo fließt das Wasser noch durch? Was kannst du verändern?“\nRuft nach etwa 20 Minuten den Stopp zum Messen aus: Wie hoch stand das Wasser an der Burg ohne Damm, wie hoch steht es jetzt?\nFragt schnelle Gruppen: „Schafft ihr es auch mit weniger Material?“",
+    "kinder": "Gießen zuerst ohne Damm etwas Wasser ein und messen den Wasserstand an der Burg.\nBauen den Damm aus Steinen, Stöcken und Lehm quer in die Wanne unterhalb der Burg.\nGießen Wasser ein, beobachten den Eingang der Burg und dichten undichte Stellen ab.\nMessen den Wasserstand mit dem Lineal und tragen ihre Beobachtung auf den Forscherbogen ein.",
     "medien": [
      {
       "typ": "blatt",

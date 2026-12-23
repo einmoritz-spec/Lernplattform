@@ -185,7 +185,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt die Anleitung groß und macht die fünf Schritte vor: zupfen, Kugel formen, in Seifenwasser tauchen, sanft rollen, prüfen.\nBetont: „Zuerst streicheln, erst später fest drücken.“\nFragt: „Warum wohl erst sanft?“\nKlärt den Arbeitsplatz: Handtuch unten, Seifenwasser an der Seite, Ärmel hochschieben.",
+    "lehrer": "Zeigt die Anleitung groß und macht die sechs Schritte vor: zupfen, Kugel formen, in Seifenwasser tauchen, sanft rollen, prüfen, ausspülen.\nBetont: „Zuerst streicheln, erst später fest drücken.“\nFragt: „Warum wohl erst sanft?“\nKlärt den Arbeitsplatz: Handtuch unten, Seifenwasser an der Seite, Ärmel hochschieben.",
     "kinder": "Zeigen die Handbewegung in der Luft: locker rollen, später drücken.\nVermuten: „Sonst gibt es Falten und Löcher.“\nRichten ihren Platz ein und legen Flocken dünn übereinander bereit.",
     "medien": [
      {
@@ -199,7 +199,7 @@
      {
       "typ": "werkz",
       "ref": "ablauf",
-      "name": "Ablauf der fünf Filzschritte"
+      "name": "Ablauf der sechs Filzschritte"
      }
     ],
     "kommentar": "Das Vormachen zeigt die Druckstärke, die sich nicht gut beschreiben lässt. Die Begründung für das sanfte Anfangen beugt dem häufigsten Fehler vor: zu früh fest drücken."

@@ -42,7 +42,7 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit Gebäuden, die nur in einer Reihe stehen, und der Bauunterlage direkt unter dem Plan",
+     "basis": "mit den kleinen Gebäuden aus Aufgabe 1 auf dem Blatt „Nach Plan bauen“, die höchstens zwei Reihen haben",
      "erw": "mit dem Gebäude mit drei Reihen und dem Voraussagen der Würfelzahl vor dem Bauen"
     },
     "quelle": {
@@ -116,7 +116,7 @@
     "diff": {
      "an": true,
      "basis": "indem er den versteckten Würfel am gedrehten Gebäude zeigt",
-     "erw": "mit zwei Bauplänen, die im Bild gleich aussehen, und einer Erklärung"
+     "erw": "mit der Erklärung, warum zu einem gezeichneten Gebäude zwei verschiedene Baupläne passen können"
     }
    }
   ],
@@ -141,7 +141,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Drehteller, 7 große Würfel, Bauunterlage"
+      "name": "Drehteller, 13 große Würfel, Bauunterlage"
      },
      {
       "typ": "frei",
@@ -194,7 +194,7 @@
      "Baut nach Plan, schreibt Baupläne und spielt Architekt und Baumeister.",
      "Zu zweit, die Rollen werden getauscht",
      "Würfel und Bauunterlage, Gebäude zum Nachbauen, Sichtschutz",
-     "Fertig, wenn bei beiden Blättern Aufgabe 1 gelöst ist und jedes Kind einmal Architekt war. Die Sternaufgaben sind für alle mit Zeit.",
+     "Fertig, wenn bei beiden Blättern Aufgabe 1 gelöst ist und jedes Kind einmal Architekt war. Die Aufgaben 2 und 3 sind für alle, die noch Zeit haben.",
      "Gebäude vom Architekten und Baumeister nebeneinander stellen und vergleichen",
      "Baublatt, Bauplanblatt und Würfel"
     ]
@@ -253,8 +253,8 @@
     "kommentar": "Das Gespräch über Fehler macht die Schwierigkeit sichtbar, dass die Zahlen im Plan übereinander stehen, die Würfel aber hintereinander liegen [[pkckbau 4]]."
    }
   ],
-  "material": "Für die Lehrkraft: Drehteller, 7 große Würfel, Bauunterlage, ein zweites Gebäude für die Reflexion, Timer\nJe Paar: 20 Holzwürfel gleicher Größe, Bauunterlage mit 3 mal 3 Feldern (Gitter in Würfelgröße), Sichtschutz, Papier für eigene Baupläne\nJe Kind: Baublatt, Bauplanblatt, Forscherblatt",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Zahl im Kästchen sagt, wie viele Würfel dort übereinander stehen. So wird auch ein verdeckter Würfel sichtbar.\n– Die Kinder bauen selbst, schreiben Pläne für ein anderes Kind und prüfen am Ergebnis.\n– Seitenansichten und Schrägbilder zeichnen gehören in spätere Stunden.\n\nDifferenzierung\n– Basis: Gebäude in einer Reihe, Nachbauen beim Planschreiben, höchstens sechs Würfel.\n– Erweitert: Gebäude mit drei Reihen, eigene Gebäude aus zehn Würfeln, zwei passende Pläne erklären.\n– Sprache: Die Wörter Bauplan, übereinander, hintereinander, verdeckt hängen mit Zeichnung an der Tafel.\n– Partnerkinder mit unterschiedlichem Stand wechseln sich mit Architekt und Baumeister ab.\n\nWenn die Zeit knapp wird\n– Architekt und Baumeister wird nur einmal gespielt. Die Frage mit zwei Bauplänen bleibt.",
+  "material": "Für die Lehrkraft: Drehteller, 13 große Würfel, Bauunterlage, ein zweites Gebäude für die Reflexion, Timer\nJe Paar: 20 Holzwürfel gleicher Größe, Bauunterlage mit 3 mal 3 Feldern (Gitter in Würfelgröße), Sichtschutz, Papier für eigene Baupläne\nJe Kind: Baublatt, Bauplanblatt, Forscherblatt",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Zahl im Kästchen sagt, wie viele Würfel dort übereinander stehen. So wird auch ein verdeckter Würfel sichtbar.\n– Die Kinder bauen selbst, schreiben Pläne für ein anderes Kind und prüfen am Ergebnis.\n– Seitenansichten und Schrägbilder zeichnen gehören in spätere Stunden.\n\nDifferenzierung\n– Basis: kleine Gebäude aus Aufgabe 1, Nachbauen beim Planschreiben, bei Architekt und Baumeister höchstens sechs Würfel.\n– Erweitert: Gebäude mit drei Reihen, eigene Gebäude aus zehn Würfeln, zwei passende Pläne erklären.\n– Sprache: Die Wörter Bauplan, übereinander, hintereinander, verdeckt hängen mit Zeichnung an der Tafel.\n– Partnerkinder mit unterschiedlichem Stand wechseln sich mit Architekt und Baumeister ab.\n\nWenn die Zeit knapp wird\n– Architekt und Baumeister wird nur einmal gespielt. Die Frage mit zwei Bauplänen bleibt.",
   "sachanalyse": "Bauen mit Würfeln\n– Zum Bauen gehören Zusammensetzen, Ordnen, Umordnen und Zählen, manche Kinder arbeiten bald in der Vorstellung [[pkckbau 2]]\n– Die Schwierigkeit hängt von Würfelzahl, Stockwerken, Reihen und verdeckten Würfeln ab [[pkckbau 3]]\n– Vorlagen zum Nachbauen sind Gebäude, Zeichnung, Schrägbild oder Bauplan [[pkckbau 3]]\n– Bauregeln wie „Fläche an Fläche“ und „Kante an Kante“ machen die Gebäude vergleichbar [[pkckbau 2, 8]]\n– Eine Bauunterlage mit Gitter begrenzt die Fläche und hilft, die Regeln einzuhalten [[pkckbau 2, 8]]\nDer Bauplan\n– Bauanleitungen in Worten sind aufwendig und oft mehrdeutig, ein einheitlicher Bauplan ist einfacher [[pkcwg3 2]]\n– Die Quadrate zeigen den Grundriss, die Zahlen die Anzahl der Würfel übereinander [[pkcwg3 2]]\n– Schwierig ist, dass die Zahlen übereinander stehen, die Würfel aber hintereinander liegen [[pkckbau 4]]\nVerdeckte Würfel und Sprache\n– Aus einem Bild kann es mehrere Antworten zur Würfelzahl geben, weil Würfel verdeckt sein können [[pkcgag 37]]\n– Seitenansichten geben je nach Gebäude nicht eindeutig Auskunft über den Aufbau [[pkcksei 6]]\n– „Daneben“ ist in Bauanleitungen zu ungenau, die Stelle muss genau genannt werden [[pkckbes 4]]",
   "lernvoraussetzungen": "Die Kinder haben in der Schuleingangsphase frei und nach Vorbild mit Würfeln gebaut und verwenden oben, unten, vor und hinter. Sie zählen sicher. Der Bauplan ist neu.",
   "lv": {
@@ -308,7 +308,7 @@
    ],
    "kons": [
     {
-     "t": "Gebäude in einer Reihe für die Basis, Gebäude mit drei Reihen für die Erweiterung",
+     "t": "Kleine Gebäude mit höchstens zwei Reihen für die Basis, Gebäude mit drei Reihen für die Erweiterung",
      "art": "diff"
     },
     {

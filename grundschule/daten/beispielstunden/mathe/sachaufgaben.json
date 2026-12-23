@@ -43,7 +43,7 @@
     "diff": {
      "an": true,
      "basis": "mit drei Leitfragen: Wie hoch? Wie weit am Tag? Wie weit in der Nacht?",
-     "erw": "indem er Unwichtiges im Text durchstreicht"
+     "erw": "indem er zusätzlich erklärt, was mit „oben ankommen“ gemeint ist"
     }
    },
    {
@@ -462,7 +462,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Warum kommt sie früher an, als du dachtest?",
+     "anw": "Vergleiche mit deiner Vermutung. Warum ist sie genau an diesem Tag oben?",
      "loesung": "Am letzten Tag rutscht sie nicht zurück. Am Morgen ist sie bei 5 Metern und kriecht 3 Meter hoch.",
      "niveau": 2,
      "z": 2,

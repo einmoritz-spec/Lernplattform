@@ -145,13 +145,13 @@
      1,
      3
     ],
-    "lehrer": "Erklärt zwei Wörter und macht sie vor: Gründeln heißt Kopf und Brust ins Wasser, der Bürzel ragt nach oben. Tauchen heißt ganz unter Wasser.\nZeigt je ein Foto: Stockente (gründelt) und Reiherente (taucht).\nRuft Spielansagen: „Gründeln!“ oder „Tauchen!“ und fragt: „Woran sieht man den Unterschied?“",
+    "lehrer": "Erklärt zwei Wörter und macht sie vor: Gründeln heißt Kopf und Brust ins Wasser, der Bürzel ragt nach oben. Tauchen heißt ganz unter Wasser.\nZeigt Fotos: Stockente (gründelt), Reiherente und Haubentaucher (beide tauchen).\nRuft Spielansagen: „Gründeln!“ oder „Tauchen!“ und fragt: „Woran sieht man den Unterschied?“",
     "kinder": "Sprechen die Wörter nach und zeigen mit: beim Gründeln nur den Oberkörper nach unten beugen, beim Tauchen in die Hocke gehen.\nSpielen paarweise: ein Kind sagt an, eines macht vor.\nAntworten: „Beim Gründeln bleibt der Po oben. Beim Tauchen ist die ganze Ente weg.“",
     "medien": [
      {
       "typ": "thema",
       "ref": "sachunterricht/wasservoegel?abschnitt=bilder",
-      "name": "Fotos von Stockente und Reiherente"
+      "name": "Fotos von Stockente, Reiherente und Haubentaucher"
      },
      {
       "typ": "frei",
@@ -195,7 +195,7 @@
      "Verbinde, lies die Karten und ordne die Vögel ein.",
      "Zuerst allein, dann mit dem Nachbarkind",
      "Wörter auf dem Blatt, Fotos an der Tafel",
-     "Fertig, wenn Bilder, Tabelle und Bild fertig sind.",
+     "Fertig, wenn die Bilder verbunden, die Tabelle ausgefüllt und beide Enten gemalt sind.",
      "Vergleiche mit dem Nachbarkind.",
      "Blatt „Gründeln oder tauchen?“"
     ]
@@ -230,7 +230,7 @@
     "kommentar": "Die Skizze vom Anfang zeigt den Lernzuwachs. Die Regel zum Beobachten verbindet das Wissen mit dem Verhalten draußen."
    }
   ],
-  "material": "Für die Klasse: Tafelskizze der gründelnden Ente, Fotos von Stockente und Reiherente aus den Bildern zum Thema Wasservögel, Wortkarten Gründeln, Tauchen, Bürzel, Satzstreifen zur Teichregel, Timer\nFür das Spiel: freie Fläche, Bildkarten „Po oben“ und „ganz unter“, zwei Bilder zur Teichregel (laufen, leise schauen)\nFür jedes Kind: Blatt „Gründeln oder tauchen?“, Buntstifte",
+  "material": "Für die Klasse: Tafelskizze der gründelnden Ente, Fotos von Stockente, Reiherente und Haubentaucher aus den Bildern zum Thema Wasservögel, Wortkarten Gründeln, Tauchen, Bürzel, Satzstreifen mit „Beim Gründeln …“ und „Beim Tauchen …“, Satzstreifen zur Teichregel, Timer\nFür das Spiel: freie Fläche, Bildkarten „Po oben“ und „ganz unter“, zwei Bilder zur Teichregel (laufen, leise schauen)\nFür jedes Kind: Blatt „Gründeln oder tauchen?“, Buntstifte",
   "notizen": "Didaktischer Schwerpunkt\n– Nur eine Unterscheidung: Beim Gründeln bleibt der Bürzel über Wasser, beim Tauchen verschwindet der ganze Vogel.\n– Andere Techniken wie Stoßtauchen oder Stochern kommen nicht vor, sie passen in eine Folgestunde.\n\nDifferenzierung\n– Basis: drei Vögel, Bildkarten, Satzanfänge, Malen statt langem Schreiben.\n– Erweitert: Blässhuhn als Sonderfall, das Fachwort Bürzel, eigenes Beispiel.\n– Sprache: Die Wörter werden mit Bewegung und Bild eingeführt und bleiben sichtbar.\n\nWenn die Zeit knapp wird\n– Das Malen wird Hausaufgabe, die Tabelle wird zu zweit ausgefüllt.",
   "sachanalyse": "Gründeln\n– Beim Gründeln stecken Kopf und Vorderkörper unter Wasser, der Bürzel (Schwanzansatz) ragt senkrecht nach oben [[tpw 66–71]]\n– So fressen die Gründelenten Stockente, Löffelente, Schnatterente und Krickente, auch die Ringelgans gründelt [[tpw 66–71]]\n– Die Pfeifente weidet dagegen auf Grünflächen am Ufer [[tpw 66–71]]\nTauchen\n– Beim Tauchen verschwindet der Vogel ganz unter Wasser, Tauchenten sind zum Beispiel Tafelente, Reiherente und Eiderente [[tpw 72–77]]\n– Die Eiderente taucht über 20 Meter tief nach Muscheln und Krebsen [[tpw 72–77]]\n– Der Haubentaucher verfolgt seine Beute unter Wasser, der Zwergtaucher bleibt meist nicht länger als 20 Sekunden unten [[tpw 76–81]]\nWeitere Wege zum Futter\n– Das Blässhuhn ist ein Allesfresser und sucht tauchend, gründelnd und grasend [[tpw 88–89]]\n– Die Wasseramsel läuft auch über den Gewässergrund [[tpw 112–113]]\nBeobachten und Schützen\n– Wasservögel nie an ihren Nestern stören, sonst gefährdet man den Bruterfolg [[tpw 48]] [[tpw 51–52]]\n– Brot ist kein artgerechtes Futter für Enten und Schwäne [[berwvf]]\n– Die männliche Stockente hat im Prachtkleid einen grünen Kopf mit weißem Halsring, das Weibchen ist bräunlich [[tpw 68–69]]",
   "lernvoraussetzungen": "Viele Kinder haben schon Enten am Teich gesehen oder gefüttert und kennen das Bild vom Po, der aus dem Wasser schaut. Einfache Sätze lesen und in eine Tabelle schreiben gelingt unterschiedlich sicher.",

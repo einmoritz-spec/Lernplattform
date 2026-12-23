@@ -112,7 +112,7 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit Zahlen bis 1 000 und der Regel auf dem Merkplakat",
+     "basis": "mit Zahlen bis 1 000 und dem Merkbild an der Tafel",
      "erw": "mit Zahlen bis 1 000 000 und selbst erfundenen Zahlen"
     }
    }
@@ -234,8 +234,8 @@
      3,
      4
     ],
-    "lehrer": "Nennt nacheinander 8 130, 6 437 und 9 995: „Durch 2, 5 oder 10? Zeigt eine Faust für nein, sonst mit den Fingern die Teiler.“\nFragt ein Kind: „Warum ist die 9 995 durch 5 teilbar, obwohl sie so groß ist?“\nKommt zur Forscherfrage zurück und lässt in einem Satz antworten.\nDaumenprobe: „Ich kann erklären, warum die letzte Ziffer reicht.“",
-    "kinder": "Zeigen gleichzeitig mit den Fingern die Teiler.\nBegründen: „9 990 besteht aus Zehnern, die gehen auf. Es bleiben 5.“\nAntworten: „Alle Zehner gehen auf, darum entscheiden nur die Einer.“\nSchätzen sich mit dem Daumen ein.",
+    "lehrer": "Nennt nacheinander 8 130, 6 437 und 9 995 und fragt zu jeder Zahl einzeln: „Durch 2? Durch 5? Durch 10? Daumen hoch für ja, Daumen runter für nein.“\nFragt ein Kind: „Warum ist die 9 995 durch 5 teilbar, obwohl sie so groß ist?“\nKommt zur Forscherfrage zurück und lässt in einem Satz antworten.\nDaumenprobe: „Ich kann erklären, warum die letzte Ziffer reicht.“",
+    "kinder": "Zeigen nach jeder Frage gleichzeitig mit dem Daumen ja oder nein.\nBegründen: „9 990 besteht aus Zehnern, die gehen auf. Es bleiben 5.“\nAntworten: „Alle Zehner gehen auf, darum entscheiden nur die Einer.“\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
       "typ": "frei",

@@ -176,7 +176,7 @@
      2,
      4
     ],
-    "lehrer": "Verteilt je Dreiergruppe die Karten zum Ausschneiden.\nGeht herum und fragt: „Womit beginnt dein Programm? Was macht der Roboter als Nächstes?“\nFehlt ein Kind eine Drehung: „Drehen heißt nicht gehen. Du bleibst auf deinem Platz.“\nSchnelle Gruppen bauen eine Falle ein, die die anderen finden.",
+    "lehrer": "Verteilt je Dreiergruppe die Karten zum Ausschneiden.\nGeht herum und fragt: „Womit beginnt dein Programm? Was macht der Roboter als Nächstes?“\nGeht ein Roboter beim Drehen vom Platz: „Drehen heißt nicht gehen. Du bleibst auf deinem Platz.“\nSchnelle Gruppen bauen eine Falle ein, die die anderen finden.",
     "kinder": "Legen ein Programm mit vier bis sechs Karten.\nTesten: Testerin liest, Roboter tanzt. Bei einem falschen Schritt sagen sie „Stopp“, ändern die Karten und testen erneut.\nTauschen die Rollen zweimal.",
     "medien": [
      {
@@ -232,7 +232,7 @@
       "name": "Karte „wiederhole“ groß"
      }
     ],
-    "kommentar": "Wiederholungen werden aus eigenen Karten entdeckt, bevor sie benannt werden. Das Zählen mit den Fingern beugt dem häufigen Fehler vor, einmal zu oft zu wiederholen."
+    "kommentar": "Wiederholungen werden aus eigenen Karten entdeckt, bevor sie benannt werden. Das Zählen mit den Fingern beugt dem Fehler vor, einmal zu oft zu wiederholen."
    },
    {
     "phase": "Reflexion",

@@ -145,7 +145,7 @@
      1,
      2
     ],
-    "lehrer": "Zeigt den Aufbau am Pult: Buch auf die Null, Klotz unter die 10, Finger drückt immer ganz am Ende bei 30. Fragt: „Was bleibt gleich, was verändern wir?“\nBespricht Messen: Vor dem Drücken die Höhe des Lineal-Endes messen.\nGeht herum, lässt die Kinder die Augen beim Drücken schließen und spüren. Fragt: „Wie weit muss dein Finger nach unten?“\nGibt schnellen Paaren die Sternaufgabe.",
+    "lehrer": "Zeigt den Aufbau am Pult: Buch auf die Null, Klotz unter die 10, Finger drückt immer ganz am Ende bei 30. Fragt: „Was bleibt gleich, was verändern wir?“\nBespricht Messen: Vor dem Drücken messen, wie hoch das Lineal-Ende beim Finger über dem Tisch steht.\nGeht herum, lässt die Kinder die Augen beim Drücken schließen und spüren. Fragt: „Wie weit muss dein Finger nach unten?“\nGibt schnellen Paaren die Sternaufgabe.",
     "kinder": "Nennen: Buch, Lineal, Klotz und Druckstelle bleiben gleich, nur der Platz des Klotzes wird verändert.\nBauen die drei Stellungen nacheinander auf. Ein Kind drückt, ein Kind misst, dann wird getauscht.\nKreuzen an, wie schwer es war, tragen die Höhe ein und vervollständigen den Lückentext.",
     "medien": [
      {
@@ -162,7 +162,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Nur der Drehpunkt wird verändert, so ist klar, woran der Unterschied liegt. Das Buch hebt sich jedes Mal etwa gleich hoch, der Finger legt aber verschieden lange Wege zurück. So wird der längere Weg, der beim Hebel schwer zu sehen ist [[moelkg 51]], messbar.",
+    "kommentar": "Nur der Drehpunkt wird verändert, so ist klar, woran der Unterschied liegt. Bei langem Kraftarm muss der Finger weit nach unten, und das Buch hebt sich dabei nur wenig. So wird der längere Weg, der beim Hebel schwer zu sehen ist [[moelkg 51]], messbar.",
     "auftrag": [
      "20 Minuten",
      "Baut drei Hebel auf, fühlt, messt und schreibt auf.",
@@ -189,7 +189,7 @@
      2,
      3
     ],
-    "lehrer": "Trägt zwei Ergebnisse in eine Tafeltabelle ein und fragt: „Bei welchem Aufbau war es am leichtesten? Wie lang war das Stück von deinem Finger bis zum Klotz?“ Führt das Wort Kraftarm ein.\nLegt Latte und Klotz unter die Kiste, erst mit dem Klotz nah an der Hand, dann nah an der Kiste. Sichert die Kiste gegen Rutschen.\nFragt: „Haben wir etwas geschenkt bekommen? Schaut auf die Hand.“\nSchreibt den Merksatz an: Je länger der Kraftarm, desto weniger Kraft brauche ich und desto länger ist der Weg.",
+    "lehrer": "Trägt zwei Ergebnisse in eine Tafeltabelle ein und fragt: „Bei welchem Aufbau war es am leichtesten? Wie lang war das Stück von deinem Finger bis zum Klotz?“ Führt das Wort Kraftarm ein.\nLegt Latte und Klotz unter die Kiste, erst mit dem Klotz nah an der Hand, dann nah an der Kiste. Sichert die Kiste gegen Rutschen.\nFragt: „Haben wir etwas geschenkt bekommen? Schaut, wie weit die Hand nach unten geht und wie hoch die Kiste kommt.“\nSchreibt den Merksatz an: Je länger der Kraftarm, desto weniger Kraft brauche ich und desto länger ist der Weg.",
     "kinder": "Lesen ihre Werte vor: Beim Klotz bei 10 cm ging es am leichtesten, der Kraftarm war 20 cm lang.\nSagen voraus, welche Lage an der Kiste leichter ist, und prüfen es nacheinander.\nZeigen mit den Händen, wie weit sich das Ende der Latte bewegt: weit, wenn es leicht geht.\nSprechen den Merksatz mit und vergleichen ihn mit den Vermutungen vom Anfang.",
     "medien": [
      {
@@ -278,9 +278,9 @@
     "kommentar": "Die Anwendungsfrage zeigt, ob der Zusammenhang verstanden ist oder nur der Merksatz gesagt wird. Der Suchauftrag verbindet das Gelernte mit dem Alltag."
    }
   ],
-  "material": "Für jedes Paar: stabiles Lineal (30 cm), Dreiecksbaustein oder Holzklotz mit Kante (etwa 3 cm hoch), kleines Buch, zweites Lineal, roter und blauer Stift\nFür die Lehrkraft: Kiste mit Büchern, stabile Holzlatte (etwa 1,5 m), Holzklotz, Dokumentenkamera\nStationen: Kneifzange und Holzstäbchen, Wäscheklammern, Locher und Papier, Flaschenöffner und Flasche mit Kronkorken, Türklinke, Lineal als kleine Wippe\nArbeitsblätter b1 und b2 für jedes Kind\nVorher ausprobieren: Das Buch muss sich in allen drei Stellungen mit einem Finger heben lassen und darf nicht zu leicht sein.",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein einziger Zusammenhang: Je länger der Kraftarm, desto weniger Kraft und desto länger der Weg. Rolle, Flaschenzug und schiefe Ebene folgen später.\n– Die Kinder verändern selbst nur eine Sache, den Platz des Drehpunkts.\n– Kraft meint hier das Drücken des Fingers auf das Lineal, nicht eine Eigenschaft eines Kindes.\n\nDifferenzierung\n– Basis: Versuchsbilder, Ankreuzen statt freier Sätze, Lückentext mit Wörtern, Stationen Zange und Wippe.\n– Erweitert: vierte Stellung mit Vorhersage, Je-desto-Satz zum Weg, Öffner und Klinke als Hebel, bei denen Hand und Last auf derselben Seite liegen.\n– Sprache: Die Wörter Hebel, Drehpunkt, Kraftarm und Last hängen mit Zeichnung an der Tafel.\n\nSicherheit\n– Lineal nur mit dem Finger drücken, nicht schlagen; nichts wird wie ein Katapult benutzt.\n– Kiste höchstens wenige Zentimeter anheben, ein Kind sichert sie, keine Finger oder Füße darunter.\n– Zange nur unter Aufsicht und nur an Holzstäbchen.\n\nWenn die Zeit knapp wird\n– An den Stationen reichen Zange und Wippe, Öffner und Klinke werden zum Einstieg der nächsten Stunde.",
-  "sachanalyse": "Hebel, Drehpunkt und Kraft\n– Ein Hebel ist eine starre Stange, die sich um einen Drehpunkt dreht [[leihe]]\n– Je länger der Hebelarm auf der Kraftseite ist, also der Abstand zum Drehpunkt, desto weniger Kraft braucht man, muss dafür aber einen weiteren Weg zurücklegen [[leigr]]\n– Als Formel heißt das Hebelgesetz: Kraft × Kraftarm = Last × Lastarm [[leihe]]\n– Was man an Kraft spart, muss man an Weg zulegen; schon die Brechstange beruht darauf [[moelkg 44]]\n\nZweiseitige und einseitige Hebel\n– Beim zweiseitigen Hebel liegen Kraft- und Lastarm auf verschiedenen Seiten des Drehpunkts, etwa bei Wippe, Balkenwaage, Schere und Zange [[moelkg 44]]\n– Beim einseitigen Hebel, etwa Türklinke, Flaschenöffner oder Schubkarre, liegen beide Arme auf derselben Seite [[leieh]] [[moelkg 44]]\n– Weitere Hebel im Alltag sind Locher, Wäscheklammer sowie Tür- und Fenstergriffe [[moelkg 45]]\n\nWas Kinder mitbringen\n– Die meisten haben Hebel wie Nussknacker oder Flaschenöffner schon benutzt, ohne es zu bemerken [[moelkg 50]]\n– Dass man beim Kraftsparen mit einem längeren Weg bezahlt, wissen nur wenige [[moelkg 50–51]]\n– Kraft halten viele für eine Eigenschaft, die man hat; in der Physik wirkt sie immer zwischen zwei Dingen [[moelkg 49]]\n– Beim einseitigen Hebel suchen Kinder vergeblich den Lastarm; zum Üben reicht es, Drehpunkt und Kraftarm zu bestimmen [[moelkg 50]]",
+  "material": "Für jedes Paar: stabiles Lineal (30 cm), Dreiecksbaustein oder Holzklotz mit Kante (etwa 3 cm hoch), kleines Buch, zweites Lineal, roter und blauer Stift\nFür die Lehrkraft: Kiste mit Büchern, stabile Holzlatte (etwa 1,5 m), Holzklotz, Dokumentenkamera\nStationen: Kneifzange und Holzstäbchen, Wäscheklammern, Locher und Papier, Flaschenöffner und Flasche mit Kronkorken, Türklinke, Lineal als kleine Wippe\nArbeitsblätter b1 und b2 für jedes Kind\nVorher ausprobieren: Das Buch muss sich in allen drei Stellungen mit einem Finger heben lassen und darf nicht zu leicht sein. Mit einem 3 cm hohen Klotz stehen die Finger-Enden etwa 9, 6 und 4 bis 5 cm hoch.",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein einziger Zusammenhang: Je länger der Kraftarm, desto weniger Kraft und desto länger der Weg. Rolle, Flaschenzug und schiefe Ebene folgen später.\n– Die Kinder verändern selbst nur eine Sache, den Platz des Drehpunkts.\n– Kraft meint hier das Drücken des Fingers auf das Lineal, nicht eine Eigenschaft eines Kindes.\n\nDifferenzierung\n– Basis: Versuchsbilder, Ankreuzen statt freier Sätze, Lückentext mit Wörtern, Stationen Zange und Wippe.\n– Erweitert: vierte Stellung mit Vorhersage, Je-desto-Satz zum Weg, Öffner und Klinke als Hebel, bei denen Hand und Last auf derselben Seite liegen.\n– Sprache: Die Wörter Hebel, Drehpunkt, Kraftarm und Last hängen mit Zeichnung an der Tafel.\n\nSicherheit\n– Lineal nur mit dem Finger drücken, nicht schlagen; nichts wird wie ein Katapult benutzt.\n– Kiste höchstens wenige Zentimeter anheben, ein Kind sichert sie, keine Finger oder Füße darunter.\n– Zange nur unter Aufsicht und nur an Holzstäbchen.\n– Den Flaschenöffner nur an einer fest stehenden Flasche ausprobieren, Kronkorken haben scharfe Ränder.\n\nWenn die Zeit knapp wird\n– An den Stationen reichen Zange und Wippe, Öffner und Klinke werden zum Einstieg der nächsten Stunde.",
+  "sachanalyse": "Hebel, Drehpunkt und Kraft\n– Ein Hebel ist eine starre Stange, die sich um einen Drehpunkt dreht [[leihe]]\n– Je länger der Hebelarm auf der Kraftseite ist, also der Abstand zum Drehpunkt, desto weniger Kraft braucht man, muss dafür aber einen weiteren Weg zurücklegen [[leigr]]\n– Als Formel heißt das Hebelgesetz: Kraft × Kraftarm = Last × Lastarm [[leihe]]\n– Was man an Kraft spart, muss man an Weg zulegen; schon die Brechstange beruht darauf [[moelkg 44]]\n\nZweiseitige und einseitige Hebel\n– Beim zweiseitigen Hebel liegen Kraft- und Lastarm auf verschiedenen Seiten des Drehpunkts, etwa bei Wippe, Balkenwaage, Schere und Zange [[moelkg 44]]\n– Beim einseitigen Hebel, etwa Türklinke, Flaschenöffner oder Schubkarre, liegen beide Arme auf derselben Seite [[leieh]] [[moelkg 44]]\n– Weitere Hebel im Alltag sind Locher, Wäscheklammer sowie Tür- und Fenstergriffe [[moelkg 45]]\n\nWas Kinder mitbringen\n– Die meisten haben Hebel wie Nussknacker oder Flaschenöffner schon benutzt, ohne es zu bemerken [[moelkg 50]]\n– Dass man an der Rampe für das Kraftsparen mit einem längeren Weg bezahlt, wissen nur wenige Kinder [[moelkg 50–51]]\n– Beim Hebel ist dieser längere Weg schwer zu sehen [[moelkg 51]]\n– Kraft halten viele für eine Eigenschaft, die man hat; in der Physik wirkt sie immer zwischen zwei Dingen [[moelkg 49]]\n– Beim einseitigen Hebel suchen Kinder vergeblich den Lastarm; zum Üben reicht es, Drehpunkt und Kraftarm zu bestimmen [[moelkg 50]]",
   "lernvoraussetzungen": "Die Kinder kennen Wippe, Zange und Türklinke aus dem Alltag und haben erlebt, dass etwas je nach Anfassen leichter oder schwerer geht. Mit dem Lineal können sie auf ganze Zentimeter messen. Das gezielte Verändern nur einer Bedingung in einem Versuch wird in dieser Stunde angeleitet.",
   "lv": {
    "vw": [
@@ -392,7 +392,7 @@
       [
        "Aufbau",
        "Vom Klotz bis zum Finger",
-       "Höhe am Ende (messen)",
+       "Höhe beim Finger (messen)",
        "Drücken war: leicht, mittel, schwer"
       ],
       [
@@ -513,7 +513,7 @@
     },
     {
      "anw": "Wo liegen Hand und Last auf derselben Seite vom Drehpunkt?",
-     "loesung": "Beim Flaschenöffner (C). Bei der Klinke (D) ist die Last versteckt im Schloss.",
+     "loesung": "Beim Flaschenöffner (C). Und bei der Türklinke (D), dort steckt die Last versteckt im Schloss.",
      "niveau": 3,
      "z": 2,
      "lin": "",

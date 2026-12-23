@@ -169,7 +169,7 @@
      2
     ],
     "lehrer": "Stellt auf jeden Gruppentisch die vier Töpfe und verteilt die Forscherblätter.\nLiest die Aufgaben vor und zeigt an einem Beispiel: erst riechen, dann reiben, dann noch einmal riechen.\nGeht herum, hält Wortkarten hin und fragt: „Riecht es wie etwas, das du kennst?“",
-    "kinder": "Riechen an jeder Pflanze ohne und mit Reiben und kreuzen an, wie stark es riecht.\nSuchen ein Wort für den Duft und schreiben oder kleben es auf.\nVerbinden Bild und Name.\nWer fertig ist, malt auf dem zweiten Blatt seinen Lieblingsduft.",
+    "kinder": "Riechen an jeder Pflanze ohne und mit Reiben und kreuzen an, wie stark es riecht.\nSuchen ein Wort für den Duft und schreiben es in die Tabelle oder zeigen die Wortkarte.\nVerbinden Bild und Name.\nWer fertig ist, malt auf dem zweiten Blatt seinen Lieblingsduft.",
     "medien": [
      {
       "typ": "blatt",
@@ -439,7 +439,7 @@
      }
     },
     {
-     "text": "Wie stark riecht es? Kreuze an.",
+     "text": "Wie stark riecht es? Kreuze an. Schreibe ein Duftwort dazu.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -450,35 +450,40 @@
       [
        "Pflanze",
        "ohne Reiben",
-       "nach dem Reiben"
+       "nach dem Reiben",
+       "Duftwort"
       ],
       [
        "Pfefferminze",
        "○ wenig  ○ stark",
-       "○ wenig  ○ stark"
+       "○ wenig  ○ stark",
+       ""
       ],
       [
        "Basilikum",
        "○ wenig  ○ stark",
-       "○ wenig  ○ stark"
+       "○ wenig  ○ stark",
+       ""
       ],
       [
        "Salbei",
        "○ wenig  ○ stark",
-       "○ wenig  ○ stark"
+       "○ wenig  ○ stark",
+       ""
       ],
       [
        "Thymian",
        "○ wenig  ○ stark",
-       "○ wenig  ○ stark"
+       "○ wenig  ○ stark",
+       ""
       ]
      ],
      "zl": 5,
-     "sp": 3,
+     "sp": 4,
      "kopf": true,
      "zh": 14,
      "align": "mitte",
-     "breiten": "gleich",
+     "breiten": "inhalt",
      "linien": "alle",
      "farbe": "gruen",
      "typ": "tabelle"

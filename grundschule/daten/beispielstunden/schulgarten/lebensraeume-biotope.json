@@ -36,7 +36,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Ankreuzen in der Fundtabelle und einer Zeichnung",
-     "erw": "mit einer Beschreibung in zwei Wörtern, wie sich das Holz verändert hat"
+     "erw": "mit einer Beschreibung in einem Satz, wie das alte Holz aussieht und sich anfühlt"
     }
    },
    {
@@ -460,7 +460,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Warum leben so viele Tiere in diesem Holz? Vermute.",
+     "anw": "Warum können Tiere gut in altem Holz leben? Vermute.",
      "loesung": "Zum Beispiel: Sie finden dort ein Versteck, eine Wohnung oder einen Platz zum Brüten.",
      "niveau": 3,
      "z": 3,

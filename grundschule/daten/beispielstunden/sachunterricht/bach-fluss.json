@@ -218,7 +218,7 @@
      3,
      4
     ],
-    "lehrer": "Gibt das Blatt aus und erklärt die Sterne.\nZeigt auf den Fluss in der Mitte als Hilfe und fragt bei Aufgabe mit drei Sternen nach: „Was braucht die Forelle?“",
+    "lehrer": "Gibt das Blatt aus und erklärt die Sterne.\nZeigt auf den Fluss in der Mitte als Hilfe und fragt bei den Aufgaben mit zwei und drei Sternen nach: „Was braucht die Forelle?“",
     "kinder": "Nummerieren die Abschnitte und kreisen die Gegensätze ein.\nBegründen am Beispiel der Forelle und vergleichen mit dem Nachbarkind.",
     "medien": [
      {

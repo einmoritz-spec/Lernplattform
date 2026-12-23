@@ -218,8 +218,8 @@
      3,
      4
     ],
-    "lehrer": "Lässt zwei Gruppen ihr Beet vorstellen und fragt: „Welcher Monat ist jetzt gedeckt?“\nFragt: „Und was haben wir davon, wenn die Bienen Futter finden?“\nErklärt: Bienen tragen Pollen von Blüte zu Blüte, nur so tragen Apfelbäume Früchte.",
-    "kinder": "Stellen Pflanzen und Monate vor und begründen die Wahl.\nAntworten: „Die Bienen bestäuben, dann gibt es Äpfel.“",
+    "lehrer": "Lässt zwei Gruppen ihr Beet vorstellen und fragt: „Welcher Monat ist jetzt gedeckt?“\nFragt: „Und was haben wir davon, wenn die Bienen Futter finden?“\nErklärt: Bienen tragen Pollen von Blüte zu Blüte, nur so tragen Apfelbäume Früchte.\nZeichnet eine gefüllte und eine ungefüllte Blüte an die Tafel und sagt: „Für Bienen eignen sich nur ungefüllte oder halbgefüllte Blüten.“",
+    "kinder": "Stellen Pflanzen und Monate vor und begründen die Wahl.\nAntworten: „Die Bienen bestäuben, dann gibt es Äpfel.“\nVergleichen die beiden Blüten an der Tafel.",
     "medien": [
      {
       "typ": "frei",
@@ -350,7 +350,7 @@
    },
    "bs": [
     {
-     "text": "**1. Der alte Garten:** Male die Monate an, in denen die Pflanze blüht.",
+     "text": "**Der alte Garten:** Male die Monate an, in denen die Pflanze blüht.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -430,7 +430,7 @@
      "typ": "kasten"
     },
     {
-     "text": "**2. Das neue Beet:** Wählt Pflanzen aus und malt die Blühmonate an.\n★ 2 Pflanzen: Jeden Monat von Juni bis Oktober blüht etwas.\n★★ 4 Pflanzen: Jeden dieser Monate blühen zwei.",
+     "text": "**Das neue Beet:** Wählt Pflanzen aus und malt die Blühmonate an.\n★ 2 Pflanzen: Jeden Monat von Juni bis Oktober blüht etwas.\n★★ 4 Pflanzen: Jeden dieser Monate blühen zwei.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -518,7 +518,7 @@
    "bs": [
     {
      "anw": "Setze ein.",
-     "text": "Die Biene sammelt [Nektar] und Pollen. Dabei bringt sie Pollen von Blüte zu [Blüte]. Nur so tragen Apfelbäume [Früchte]. Deshalb soll im Garten von März bis [Oktober] etwas blühen.",
+     "text": "Die Biene sammelt [Nektar] und Pollen. Dabei bleiben Pollen an ihr hängen und wandern zur nächsten [Blüte]. Nur so tragen Apfelbäume [Früchte]. Deshalb soll im Garten von März bis [Oktober] etwas blühen.",
      "speicher": true,
      "laenge": "gleich",
      "reihe": [

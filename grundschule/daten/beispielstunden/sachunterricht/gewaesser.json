@@ -42,7 +42,7 @@
      "subj": "Der Schüler",
      "bed": "am Modell mit Rinne und Schale",
      "mass": "genau",
-     "inhalt": "das Verhalten von Korken, Kiesel und Pfefferkörnern im stehenden und im fließenden Wasser",
+     "inhalt": "das Verhalten von Korken, Kiesel und getrockneten Kräutern im stehenden und im fließenden Wasser",
      "op": "beschreiben"
     },
     "th": [
@@ -166,8 +166,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Lässt Korken, Kiesel und Pfefferkörner in die Schale legen. Fragt vorher: „Was passiert, wenn das Wasser in der Rinne fließt?“\nLässt drei Kinder nacheinander aus der Kanne gleichmäßig in die Rinne gießen und dieselben Dinge hineinlegen.\nFragt: „Wer bleibt, wer wird fortgetragen?“ und „Stell dir vor, die Dinge wären Tiere.“",
-    "kinder": "Vermuten und tragen ihre Vermutung in den Forscherbogen ein.\nBeobachten: Korken und Körner schwimmen in der Schale, in der Rinne werden sie fortgespült, der Kiesel bleibt liegen.\nHalten die Beobachtungen in der Tabelle fest.",
+    "lehrer": "Lässt Korken, Kiesel und getrocknete Petersilie in die Schale legen. Fragt vorher: „Was passiert, wenn das Wasser in der Rinne fließt?“\nLässt drei Kinder nacheinander aus der Kanne gleichmäßig in die Rinne gießen und dieselben Dinge hineinlegen.\nFragt: „Wer bleibt, wer wird fortgetragen?“ und „Stell dir vor, die Dinge wären Tiere.“",
+    "kinder": "Vermuten und tragen ihre Vermutung in den Forscherbogen ein.\nBeobachten: Korken und Kräuter schwimmen in der Schale, in der Rinne werden sie fortgespült, der Kiesel bleibt liegen.\nHalten die Beobachtungen in der Tabelle fest.",
     "medien": [
      {
       "typ": "blatt",
@@ -180,7 +180,7 @@
      },
      {
       "typ": "frei",
-      "name": "Schale und Rinne mit Wasser, Eimer, je 3 Korkstücke, 3 Kiesel, Pfefferkörner"
+      "name": "Schale und Rinne mit Wasser, Eimer, je 3 Korkstücke, 3 Kiesel, Kräuter"
      },
      {
       "typ": "werkz",
@@ -188,7 +188,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Dinge stehen für Lebewesen: Der Korken für einen Schwimmer an der Oberfläche, die Körner für schwebende Kleinstlebewesen, der Kiesel für ein Tier am Grund. So lässt sich die Strömung beobachten, ohne ein Gewässer aufzusuchen.",
+    "kommentar": "Die Dinge stehen für Lebewesen: Der Korken für einen Schwimmer an der Oberfläche, die Kräuterkrümel für schwebende Kleinstlebewesen, der Kiesel für ein Tier am Grund. So lässt sich die Strömung beobachten, ohne ein Gewässer aufzusuchen.",
     "auftrag": [
      "12 Minuten",
      "Vermute, beobachte und trage ein, was in Schale und Rinne passiert.",
@@ -263,7 +263,7 @@
     "kommentar": "Die Antwort auf die Forscherfrage zeigt den Lernstand. Die Regeln bereiten ein Erkunden vor, bei dem nur an flachen Stellen und nur mit Aufsicht gearbeitet wird [[tpw 46–48]]."
    }
   ],
-  "material": "Für die Lehrkraft: flache Schale, Rinne (etwa 1 Meter), Eimer, Kanne mit Wasser, Lappen, Satzstreifen, Zettel\nFür den Versuch: 3 Korkstücke, 3 flache Kiesel, einige Pfefferkörner\nFür jede Tischgruppe: sechs Gewässerkarten (Teich, See, Tümpel, Weiher, Bach, Fluss), zwei Ringe aus Schnur\nFür die Tafel: Wortkarten stehend, fließend, Strömung, speichern mit Bild\nFür jedes Kind: Forscherbogen „Steht es oder fließt es?“ und Blatt „Leben in stehendem und fließendem Wasser“\nVorher ausprobieren: Gefälle so wählen, dass Korken mitschwimmen und die Kiesel liegen bleiben.",
+  "material": "Für die Lehrkraft: flache Schale, Rinne (etwa 1 Meter), Eimer, Kanne mit Wasser, Lappen, Satzstreifen, Zettel\nFür den Versuch: 3 Korkstücke, 3 flache Kiesel, etwas getrocknete Petersilie\nFür jede Tischgruppe: sechs Gewässerkarten mit Bild (Teich, See, Tümpel, Weiher, Bach, Fluss), zwei Ringe aus Schnur\nFür die Tafel: Wortkarten stehend, fließend, Strömung, speichern mit Bild, Satzanfänge „In der Schale …“ und „In der Rinne …“\nFür jedes Kind: Forscherbogen „Steht es oder fließt es?“ und Blatt „Leben in stehendem und fließendem Wasser“\nVorher ausprobieren: Gefälle so wählen, dass Korken mitschwimmen und die Kiesel liegen bleiben.",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Unterscheidung mit Folge: Fließgewässer transportieren Wasser, stehende speichern es. Daraus folgt, was Tiere dort können müssen.\n– Zonen des Sees, Lebensräume am Bach und Gewässergüte folgen in den Stunden der Unterthemen.\n– Das Modell ist vereinfacht: Gewicht und Form entscheiden, was liegen bleibt. Echte Tiere halten sich auch mit Körperbau und Verhalten.\n\nDifferenzierung\n– Basis: Bildkarten, Satzanfänge, Wortkasten, Partnerarbeit.\n– Erweitert: stärkeres Gefälle vorhersagen, Stausee einordnen, zwei Tiere und ihre Lösung nennen.\n– Sprache: Die Wörter stehend, fließend, Strömung und speichern hängen mit Bild an der Tafel.\n\nSicherheit\n– Wasser auf dem Boden sofort aufwischen.\n– Für spätere Erkundungen: nie allein, ins Wasser nur mit Stiefeln an seichten Stellen ohne starke Strömung [[tpw 46–48]].\n\nWenn die Zeit knapp wird\n– Das Sortieren an der Tafel erledigen und nur die Aufgabe mit einem Stern lösen.",
   "sachanalyse": "Speichern oder transportieren\n– Fließgewässer transportieren Wasser, stehende Gewässer speichern es [[tpw 10]] [[tpw 24]]\n– Im Fließgewässer wird das Wasser ständig durchmischt; Tiere und Pflanzen brauchen Anpassungen gegen die Strömung, sonst werden sie fortgespült [[tpw 10]] [[tpw 24]]\n– Viele wirbellose Kleintiere leben deshalb am Gewässergrund, im freien Wasser kommen nur gute Schwimmer zurecht [[tpw 10]] [[tpw 24]]\n– Ohne Strömung können auch schwebende Kleinstlebewesen, das Plankton, im freien Wasser leben [[tpw 10]] [[tpw 24]]\nArten von Gewässern\n– Ein See ist ein stehendes Gewässer mit einer Tiefen- oder Freiwasserzone; Weiher und Teich sind stehende Gewässer ohne Tiefenzone [[tpw 10]] [[tpw 12]] [[tpw 16]] [[tpw 21]] [[gwf 70]] [[gwf 72]]\n– Weiher sind natürlich entstanden, Teiche vom Menschen angelegt; Tümpel trocknen zeitweise aus, Stauseen sind vom Menschen angelegt [[tpw 10]] [[tpw 12]] [[tpw 16]] [[tpw 21]] [[gwf 70]] [[gwf 72]]\nBedingungen im Wasser\n– Kaltes Wasser enthält mehr Sauerstoff als warmes; ein Gebirgsbach ist kälter und sauerstoffreicher als ein Weiher [[tpw 6]] [[tpw 8]]\n– Bachforellen brauchen viel Sauerstoff und leben nur in kalten Gewässern, Karpfen kommen mit weniger zurecht [[tpw 9]]\n– Wasserläufer und Wasserlinsen werden von der Oberflächenspannung getragen [[tpw 7–8]]\nSicherheit\n– Ins Wasser nur mit Stiefeln oder wasserfesten Sandalen und nur an seichten Stellen ohne starke Strömung; Kinder nie unbeaufsichtigt lassen [[tpw 46–48]]",
   "lernvoraussetzungen": "Die Kinder kennen Gewässer aus ihrer Umgebung und haben Wörter wie Bach, Teich und See schon benutzt, ordnen sie aber nicht sicher nach stehend und fließend. Vermuten, Beobachten und Eintragen in eine Tabelle sind aus früheren Versuchen bekannt.",
@@ -335,7 +335,7 @@
   },
   "ziele": [
    "Der Schüler kann mit den Gewässerkarten richtig Teich, See, Tümpel, Weiher, Bach und Fluss den Gruppen stehend und fließend zuordnen.",
-   "Der Schüler kann am Modell mit Rinne und Schale genau das Verhalten von Korken, Kiesel und Pfefferkörnern im stehenden und im fließenden Wasser beschreiben.",
+   "Der Schüler kann am Modell mit Rinne und Schale genau das Verhalten von Korken, Kiesel und getrockneten Kräutern im stehenden und im fließenden Wasser beschreiben.",
    "Der Schüler kann am Beispiel der Modellbeobachtung mit eigenen Worten begründen, warum Tiere im fließenden Wasser gut schwimmen oder sich am Grund halten müssen."
   ]
  },
@@ -411,7 +411,7 @@
        ""
       ],
       [
-       "Pfefferkörner",
+       "Kräuter",
        "",
        ""
       ]
