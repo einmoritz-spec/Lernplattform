@@ -177,7 +177,7 @@ baustein("bildergeschichte", {
   neu: () => ({ anw: BG_ANW.schreiben, modus: "schreiben", anzahl: 4, sp: 2, zl: 3, ueber: true, bilder: [], wortspeicher: "" }),
   anw: BG_ANW.schreiben,
   f: [{ t: "eigen", k: "bilder", l: "Bilder", html: d => `<div class="ab-bg-bilder">${Array.from({ length: d.anzahl || 4 }, (_, i) => { const b = (d.bilder || [])[i]; return `<div class="ab-bg-slot ${b?.src ? "" : "leer"}">${b?.src ? `<img src="${esc(b.src)}" alt="">` : `<span>${i + 1}</span>`}<div class="ab-bg-wz"><button data-a="bgHoch" data-i="${i}" data-tip="Hochladen">${BG_IC.hoch}</button><button data-a="bgGalerie" data-i="${i}" data-tip="Aus der Galerie">${BG_IC.gal}</button>${b?.src ? `<button data-a="bgWeg" data-i="${i}" data-tip="Entfernen">${BG_IC.weg}</button>` : ""}</div></div>`; }).join("")}</div>` },
-    { t: "wahl", k: "vorlage", l: "Bildfolge", o: [["", "Eigene Bilder"], ...Object.entries(BG_VORLAGEN).map(([k, v]) => [k, v.name])], gen: true },
+    { t: "wahl", k: "vorlage", l: "Bildfolge", o: [["", "Eigene Bilder"], ...Object.entries(BG_VORLAGEN).map(([k, v]) => [k, v.name])], std: "", gen: true },
     { t: "wahl", k: "modus", l: "Aufgabe", o: [["schreiben", "Zu jedem Bild schreiben"], ["stichwoerter", "Stichwörter sammeln"], ["ordnen", "Bilder ordnen"], ["malen", "Felder zum Malen"]], gen: true },
     { t: "zahl", k: "anzahl", l: "Bilder", min: 2, max: 8, gen: true }, { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 4 },
     { t: "zahl", k: "zl", l: "Zeilen je Bild", min: 0, max: 8 },

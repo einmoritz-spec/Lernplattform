@@ -64,20 +64,20 @@ function aufLinie(t, x, y, w, size, fam, farbe = L, anchor) {
 }
 /* Auswahl: Liste aus einem Vorrat, mit Anzahl, Mischen und „Auswahl beim Mischen behalten“ (wie die übrigen Themen-Bausteine) */
 function auswahlGen(d, pool, nStd, waehle, extraSig = []) {
-  const sig = JSON.stringify([d.items, +d.n, !!d.fest, ...extraSig]), nochmal = sig === d._sig;
-  if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.fest = true;
+  const sig = JSON.stringify([d.items, +d.n, AB.behalten(d), ...extraSig]), nochmal = sig === d._sig;
+  if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.wahlFest = true;
   const n = Math.max(1, Math.min(pool.length, +d.n || nStd));
   let l = (d.items || []).filter(x => pool.includes(x));
-  if (d._pool !== JSON.stringify(extraSig)) { if (!d.fest || !l.length) l = []; }
-  if (!l.length || (nochmal && !d.fest)) l = waehle(pool, n);
+  if (d._pool !== JSON.stringify(extraSig)) { if (!AB.behalten(d) || !l.length) l = []; }
+  if (!l.length || (nochmal && !AB.behalten(d))) l = waehle(pool, n);
   else if (nochmal) l = mischen(l);
   else if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
   d.items = l; d.n = l.length; d._items = [...l]; d._n = d.n; d._pool = JSON.stringify(extraSig);
-  d._sig = JSON.stringify([d.items, +d.n, !!d.fest, ...extraSig]);
+  d._sig = JSON.stringify([d.items, +d.n, AB.behalten(d), ...extraSig]);
   d.mix = Array.from({ length: 40 }, () => Math.random());
 }
 /* per Rechtsklick entfernte Elemente: Auswahl fest übernehmen */
-function auswahlRender(d) { if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) { d.fest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; d._sig = JSON.stringify([d.items, +d.n, !!d.fest, ...JSON.parse(d._pool || "[]")]); } }
+function auswahlRender(d) { if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) { d.wahlFest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; d._sig = JSON.stringify([d.items, +d.n, AB.behalten(d), ...JSON.parse(d._pool || "[]")]); } }
 const auswahlFeld = (pool, sp = 2) => ({ t: "eigen", k: "items", l: "Auswahl", html: d => { const an = new Set(d.items || []);
   return `<div class="ab-seg mehr raster" style="--sp:${sp}" data-mehrliste="items">${pool(d).map(([v, n]) => `<button data-v="${String(v).replace(/"/g, "&quot;")}" class="${an.has(v) ? "an" : ""}">${n}</button>`).join("")}</div>`; } });
 /* Reihenfolge mischen, möglichst ohne dass etwas an seinem Platz bleibt */
@@ -203,7 +203,7 @@ baustein("werlebtwo", {
     { t: "an", k: "farbig", l: "Farbig", standard: true },
     { t: "wuerfel", l: "Neu mischen" },
     auswahlFeld(d => wlwPool(d).map(a => [a.id, a.name]).sort((a, b) => a[1].localeCompare(b[1], "de"))),
-    { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true },
+    { t: "an", k: "wahlFest", l: "Auswahl beim Mischen behalten", gen: true },
     LIN_F(d => d.modus === "sortieren" && d.zeige === "wort"), NR_F(d => d.modus === "sortieren" && d.zeige !== "wort"),
     { t: "an", k: "quelle", l: "Quelle angeben" },
   ],
@@ -496,7 +496,7 @@ baustein("pflanzenzonen", {
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 14, gen: true, wenn: d => d.pflanzen },
     { t: "wuerfel", l: "Neu mischen", wenn: d => d.pflanzen },
     { ...auswahlFeld(() => PZ_PFL.map(([id]) => [id, tpw().get(id)?.name || id])), wenn: d => d.pflanzen },
-    { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => d.pflanzen },
+    { t: "an", k: "wahlFest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => d.pflanzen },
     LIN_F(d => d.zonen !== false),
     { t: "an", k: "quelle", l: "Quelle angeben" },
   ],
@@ -613,11 +613,11 @@ baustein("flusslauf", {
     { t: "an", k: "ende", l: "Mit Quelle und Mündung", gen: true, wenn: d => ["ordnen", "nummern", "merkmale"].includes(d.modus) },
     { t: "an", k: "speicher", l: "Wortspeicher", wenn: d => d.modus === "ordnen" },
     { t: "an", k: "farbig", l: "Farbig", standard: true, wenn: d => d.modus === "ordnen" },
-    { t: "wahl", k: "farbe", l: "Farben", o: Object.entries(AB.FARBFAMILIEN || {}).map(([k, v]) => [k, v.name]), wenn: d => d.modus === "ordnen" && d.farbig !== false },
+    { t: "wahl", k: "farbe", l: "Farben", o: Object.entries(AB.FARBFAMILIEN || {}).map(([k, v]) => [k, v.name]), std: "blau", wenn: d => d.modus === "ordnen" && d.farbig !== false },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true, wenn: d => ["merkmale", "gegensatz"].includes(d.modus) },
     { t: "wuerfel", l: "Neu mischen" },
     { ...auswahlFeld(d => d.modus === "gegensatz" ? GEGEN.map(x => [x[0], x[0]]) : flPool(d).map(t => [t, t]), 1), wenn: d => ["merkmale", "gegensatz"].includes(d.modus) },
-    { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => ["merkmale", "gegensatz"].includes(d.modus) },
+    { t: "an", k: "wahlFest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => ["merkmale", "gegensatz"].includes(d.modus) },
     { t: "an", k: "kaulbarsch", l: "Auch den Kaulbarsch", gen: true, wenn: d => ["fische", "fischregion"].includes(d.modus) },
     { t: "wahl", k: "zeige", l: "Fische", o: [["beides", "Foto und Name"], ["bild", "Nur Foto"]], wenn: d => ["fische", "fischregion"].includes(d.modus) },
     LIN_F(d => d.modus === "ordnen"), NR_F(d => ["nummern", "fische"].includes(d.modus)),
@@ -770,7 +770,7 @@ baustein("nager", {
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true },
     { t: "wuerfel", l: "Neu mischen" },
     auswahlFeld(d => nagerPool(d).map(t => [t, t]), 1),
-    { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true },
+    { t: "an", k: "wahlFest", l: "Auswahl beim Mischen behalten", gen: true },
     LIN_F(d => d.modus === "wer"),
     { t: "an", k: "quelle", l: "Quelle angeben" },
   ],

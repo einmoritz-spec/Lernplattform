@@ -850,7 +850,7 @@ baustein("rechtschreibung", {
     { t: "lang", k: "text", l: "Wörter", zeilen: 8, gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 30, gen: true, wenn: d => d.modus !== "wortfamilie" },
     { t: "an", k: "beweis", l: "Mit Beweis (Pfeil, Silbenbögen, Kästchen)", gen: true, wenn: d => d.modus !== "wortfamilie" },
-    { t: "wahl", k: "form", l: "Verlängern bei", o: [["nomen", "Nomen (Mehrzahl)"], ["verb", "Verb (Grundform)"], ["adjektiv", "Adjektiv (Vergleichsstufe)"]], gen: true, wenn: d => d.modus === "verlaengern" && d.beweis },
+    { t: "wahl", k: "form", l: "Verlängern bei", o: [["nomen", "Nomen (Mehrzahl)"], ["verb", "Verb (Grundform)"], ["adjektiv", "Adjektiv (Vergleichsstufe)"]], std: "nomen", gen: true, wenn: d => d.modus === "verlaengern" && d.beweis },
     { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 3, wenn: d => d.modus !== "wortfamilie" && !d.beweis },
     { t: "an", k: "hinweis", l: "Auswahl klein anzeigen (d/t, ä/e …)", wenn: d => d.modus !== "wortfamilie" },
     { t: "zahl", k: "zeilen", l: "Schreibzeilen je Wort", min: 1, max: 8, wenn: d => d.modus === "wortfamilie" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "wortfamilie" }, { t: "wuerfel", l: "Neu mischen" }],

@@ -53,21 +53,21 @@ baustein("gemuese", {
     { t: "wuerfel", l: "Neu mischen", wenn: d => d.modus !== "beetplan" },
     { t: "eigen", k: "items", l: "Pflanzen auswählen", wenn: d => MIT_AUSWAHL.includes(d.modus), html: d => { const an = new Set(d.items || []);
       return `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="items">${poolVon(d).map(p => `<button data-v="${p}" class="${an.has(p) ? "an" : ""}">${p}</button>`).join("")}</div>`; } },
-    { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => MIT_AUSWAHL.includes(d.modus) },
+    { t: "an", k: "wahlFest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => MIT_AUSWAHL.includes(d.modus) },
     { t: "wahl", k: "art", l: "Rechenaufgaben", o: [["gemischt", "Gemischt"], ["giessen", "Gießwasser"], ["regen", "Regenwasser"], ["platz", "Platz im Beet"]], gen: true, wenn: ist("rechnen") },
     { t: "an", k: "vorg", l: "Tabelle ausgefüllt vorgeben", wenn: ist("tabelle") },
     { t: "an", k: "speicher", l: "Wörter vorgeben", wenn: ist("folge") },
   ],
   gen(d) {
     const m = MODUS[d.modus] || MODI[0], pool = poolVon(d);
-    const sig = JSON.stringify([d.items, d.modus, +d.n, !!d.fest, d.mitte, d.art]);
+    const sig = JSON.stringify([d.items, d.modus, +d.n, AB.behalten(d), d.mitte, d.art]);
     const nochmal = sig === d._sig;
-    if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.fest = true;
+    if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.wahlFest = true;
     const n = Math.max(2, Math.min(14, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
       const grenze = d.modus === "paare" ? 14 : 14, nn = d.modus === "paare" ? Math.min(grenze, Math.max(4, l.length)) : n;
-      if (!l.length || l.length < (d.items || []).length || (nochmal && !d.fest)) l = mischen(d.modus === "paare" ? pool.filter(p => SCHUL.includes(p)) : d.modus === "tabelle" ? pool.filter(p => SCHUL.includes(p)) : pool).slice(0, d.modus === "paare" ? 8 : n);
+      if (!l.length || l.length < (d.items || []).length || (nochmal && !AB.behalten(d))) l = mischen(d.modus === "paare" ? pool.filter(p => SCHUL.includes(p)) : d.modus === "tabelle" ? pool.filter(p => SCHUL.includes(p)) : pool).slice(0, d.modus === "paare" ? 8 : n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n && d.modus !== "paare") { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; if (d.modus !== "paare") d.n = l.length; void nn;
@@ -77,11 +77,11 @@ baustein("gemuese", {
     d.kand = d.modus === "beet" ? kandidaten(d) : [];
     if (!d.anw || ANWS.includes(d.anw)) d.anw = m[2];
     if (!d.sym || !d.sym.length || (d.sym.length === 1 && SYMS.includes(d.sym[0]))) d.sym = [m[3]];
-    d._items = [...(d.items || [])]; d._n = d.n; d._sig = JSON.stringify([d.items, d.modus, +d.n, !!d.fest, d.mitte, d.art]);
+    d._items = [...(d.items || [])]; d._n = d.n; d._sig = JSON.stringify([d.items, d.modus, +d.n, AB.behalten(d), d.mitte, d.art]);
   },
   render(d, c) {
     if (!d.mix || (MIT_AUSWAHL.includes(d.modus) && (!d.items || !d.items.length)) || (d.modus === "paare" && !(d.paarListe || []).length) || (d.modus === "beet" && !(d.kand || []).length)) this.gen(d);
-    else if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items) && d.modus !== "paare") { d.fest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; }
+    else if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items) && d.modus !== "paare") { d.wahlFest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; }
     return (R[d.modus] || R.zehrer)(d, c);
   },
 });
