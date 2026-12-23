@@ -27,7 +27,7 @@
 
   /* ---------- Suche ---------- */
   let treffer = null;            // { hefte, beitraege } aus js/zeitschriften-suche.js
-  const gefiltert = () => !!(S.q.trim() || S.kl);
+  const gefiltert = () => { if (S.kl) return true; const z = ZSSuche.zerlegen(S.q); return !!(z.w.length || z.kl); };
   const basis = () => D.filter(h => !S.reihe || h.reihe === S.reihe);
   const suchen = () => { treffer = gefiltert() ? ZSSuche.suchen(basis(), S, themaName, neueste) : null; };
 
@@ -41,7 +41,7 @@
   const bild = (h, gross) => gross ? PFAD + h.id + ".webp" : window.kleinBild(PFAD + h.id + ".webp");
   const cover = (h, { gross = false, spaeter = false } = {}) => `<span class="zc" style="--zs:var(--zs-${h.reihe})">${ersatz(h)}${COVER[h.id]?.b ? `<img ${spaeter ? "data-src" : "src"}="${bild(h, gross)}" alt="" draggable="false" decoding="async" ${gross || spaeter ? "" : 'loading="lazy"'} onerror="this.remove()">` : ""}</span>`;
   const verzeichnis = h => `<div class="zi-kopf"><div><h2>${esc(h.titel)}</h2><p>${esc(h.reihenname)} ${esc(nummer(h))}</p></div>
-      <div class="zi-knoepfe"><a class="zi-knopf leise" href="#/zeitschriften/${h.id}">Details</a>${h.nur ? "" : `<button class="zi-knopf" data-zsheft="${h.id}|1">Heft öffnen</button>`}</div></div>
+      <div class="zi-knoepfe"><a class="zi-knopf leise" href="#/zeitschriften/${h.id}">Details</a>${h.nur || !h.pdf ? "" : `<button class="zi-knopf" data-zsheft="${h.id}|1">Heft öffnen</button>`}</div></div>
     <div class="zi-liste">${ARTEN.map(([art, name]) => [name || art, h.artikel.filter(a => a.art === art)]).filter(g => g[1].length).map(([name, l]) => `<h3>${esc(name)}</h3>${l.map(a => `<button class="zi-a" data-zs="${h.id}|${a.seite}"><span lang="de">${esc(a.titel)}</span>${a.klassen ? `<small>Kl. ${esc(a.klassen.replace(/\s*[–-]\s*/, "–"))}</small>` : ""}${a.os ? "" : `<small>S. ${a.seite}</small>`}</button>`).join("")}`).join("")}</div>`;
   /* Kennung überall gleich: Heftnummer, dann Jahr */
   const nr = h => folge(h) || (/^\d+$/.test(h.nr) ? h.nr : "");
@@ -100,7 +100,7 @@
   /* ---------- Trefferliste ---------- */
   function liste() {
     const feld = $(".zp-feld", wurzel);
-    const neu = () => { feld.innerHTML = treffer.beitraege.length || treffer.hefte.length ? ZSSuche.html(treffer, { q: S.q, offen: S.rubriken }, themaName) : leer(); };
+    const neu = () => { feld.innerHTML = treffer.beitraege.length || treffer.hefte.length || treffer.ohne.length ? ZSSuche.html(treffer, { offen: S.rubriken }, themaName) : leer(); };
     feld.onclick = e => { const k = e.target.closest("[data-rubrik]"); if (k) { S.rubriken.add(k.dataset.rubrik); neu(); } };
     neu();
     return { neu, breite: () => { }, blaettern: () => false };
@@ -117,7 +117,7 @@
     const b = $(".zb-b", feld), w = $(".zb-w", feld), str = $(".zb-s", feld), inf = $(".zb-i", feld), rahmen = $(".zp", wurzel);
     rahmen.insertAdjacentHTML("afterbegin", `<i class="zb-f"></i><i class="zb-f"></i>`);
     const [farbeA, farbeB] = $$(".zb-f", rahmen);
-    let liste = [], karten = [], knoepfe = [], pos = 0, ziel = 0, akt = -1, H = 0, eng = true, bild = 0, fahrt = null, grundA = -1, grundB = -1;
+    let liste = [], karten = [], knoepfe = [], pos = 0, ziel = 0, akt = -1, H = 0, eng = true, lauf = true, weit = 9, bild = 0, fahrt = null, grundA = -1, grundB = -1;
     const DICHT = 27;                       // Abstand der kleinen Cover in der Handy-Leiste
     const klemme = (x, a, z) => Math.max(a, Math.min(z, x));
     /* ab 9 Heften läuft die Bühne im Kreis: nach dem neuesten Heft kommt wieder das älteste */
@@ -148,8 +148,8 @@
       const nah = Math.round(pos), n = stelle(nah);
       if (n !== akt && (!fahrt || Math.abs(ziel - pos) < .5)) inhalt(n);
       inf.style.opacity = n === akt ? klemme(1.15 - Math.abs(pos - nah) * 2.6, 0, 1).toFixed(3) : 0;
-      if (eng) knoepfe.forEach((x, i) => {
-        const d = abstand(i - pos), a = Math.abs(d), da = a < 9; if (!da && !x._da) return; x._da = da; x.style.visibility = da ? "" : "hidden"; if (!da) return;
+      if (lauf) knoepfe.forEach((x, i) => {
+        const d = abstand(i - pos), a = Math.abs(d), da = a < weit; if (!da && !x._da) return; x._da = da; x.style.visibility = da ? "" : "hidden"; if (!da) return;
         const u = 1 - Math.min(a, 1); x.style.transform = `translate3d(${(d * DICHT + Math.sign(d) * (1 - u * u) * 7).toFixed(2)}px,0,0) scale(${(.72 + .28 * u).toFixed(3)})`; x.style.zIndex = 20 - Math.round(a);
       });
     }
@@ -175,7 +175,9 @@
       fahrt = { a, b: (a * tempo < 0 ? klemme(tempo, -grenze, grenze) : klemme(tempo, -3, 3)) + w * a, w, t0: null }; zeichnen();
     }
     const zuHeft = i => { const r = Math.round(pos); zu(r + Math.round(abstand(i - r))); };
-    function messen() { H = w.clientHeight; eng = innerWidth <= 700; const cw = H * .708; karten.forEach(k => { k.el.style.width = cw + "px"; k.el.style.marginLeft = -cw / 2 + "px"; }); knoepfe.forEach(x => { x.style.cssText = ""; x._da = true; }); }
+    function messen() { H = w.clientHeight; eng = innerWidth <= 700;
+      /* zu viele Hefte für eine feste Leiste: sie läuft mit wie am Handy, sonst blieben von den Titelbildern nur Striche */
+      lauf = eng || str.clientWidth / liste.length < 16; weit = Math.ceil(str.clientWidth / 2 / DICHT) + 2; str.classList.toggle("lauf", lauf); const cw = H * .708; karten.forEach(k => { k.el.style.width = cw + "px"; k.el.style.marginLeft = -cw / 2 + "px"; }); knoepfe.forEach(x => { x.style.cssText = ""; x._da = true; }); }
     function neu() {
       cancelAnimationFrame(bild); bild = 0; fahrt = null;
       liste = basis().sort((x, y) => wann(x) - wann(y) || reihen.indexOf(x.reihe) - reihen.indexOf(y.reihe));
@@ -204,24 +206,24 @@
       if (!zug || e.pointerId !== zug.id) return; const z = zug; zug = null; z.zuletzt = e.timeStamp;
       if (!z.faehrt) {
         const k = e.type === "pointerup" && !z.lief ? karten.findIndex(k => k.el === document.elementFromPoint(e.clientX, e.clientY)?.closest(".zc")) : -1;
-        if (k >= 0 && k !== akt) zuHeft(k); else if (k >= 0) $("[data-zsheft]", inf)?.click(); else zu(z.start);
+        if (k >= 0 && k !== akt) zuHeft(k); else if (k >= 0) ($("[data-zsheft]", inf) || $(".zi-knopf", inf))?.click(); else zu(z.start);
         return;
       }
       const v = -tempo(z) / schritt() * 1000, weg = pos - z.p0 + z.rest;   // Hefte je Sekunde, gezogene Hefte (auch wenn noch ein Ausrollen lief)
       const n = Math.abs(weg) > 1.5 ? Math.round(pos) : Math.abs(v) > .9 ? (v * weg < 0 ? z.start : z.start + Math.sign(v)) : z.start + (Math.abs(weg) > .28 ? Math.sign(weg) : 0);
       zu(n, v);
     };
-    /* Leiste: am Handy mitziehen (schnelles Blättern), sonst mit dem Finger über alle Hefte fahren */
+    /* Leiste: läuft sie mit, wird gezogen (schnelles Blättern), sonst mit dem Finger über alle Hefte fahren */
     let leiste = null;
     const daneben = e => { let m = 1e9, n = -1; knoepfe.forEach((k, i) => { const r = k.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - e.clientX); if (d < m) { m = d; n = i; } }); if (n >= 0 && n !== stelle(Math.round(ziel))) zuHeft(n); };
-    str.onpointerdown = e => { if (e.button || leiste || !liste.length) return; leiste = { id: e.pointerId, x0: e.clientX, p0: pos, zieht: false }; if (eng) fahrt = null; else { str.setPointerCapture(e.pointerId); daneben(e); } };
+    str.onpointerdown = e => { if (e.button || leiste || !liste.length) return; leiste = { id: e.pointerId, x0: e.clientX, p0: pos, zieht: false }; if (lauf) fahrt = null; else { str.setPointerCapture(e.pointerId); daneben(e); } };
     str.onpointermove = e => {
-      if (!leiste || e.pointerId !== leiste.id) return; if (!eng) { daneben(e); return; }
+      if (!leiste || e.pointerId !== leiste.id) return; if (!lauf) { daneben(e); return; }
       if (!leiste.zieht) { if (Math.abs(e.clientX - leiste.x0) < 5) return; leiste.zieht = true; leiste.x0 = e.clientX; str.setPointerCapture(e.pointerId); }
       const p = leiste.p0 - (e.clientX - leiste.x0) / DICHT; pos = ring() ? p : klemme(p, 0, liste.length - 1); zeichnen();
     };
     str.onpointerup = str.onpointercancel = e => {
-      if (!leiste || e.pointerId !== leiste.id) return; const l = leiste; leiste = null; if (!eng) return;
+      if (!leiste || e.pointerId !== leiste.id) return; const l = leiste; leiste = null; if (!lauf) return;
       if (l.zieht || e.type !== "pointerup") zu(Math.round(pos)); else { const r = str.getBoundingClientRect(); zu(Math.round(pos + (e.clientX - r.left - r.width / 2) / DICHT)); }
     };
     let rad = 0, radT = 0, sperre = 0;

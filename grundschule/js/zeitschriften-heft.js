@@ -8,7 +8,7 @@
   function noetig(a, dateien) {
     let t = a.material || ""; if (!t) return "";
     if (dateien) { t = (t.match(/zusätzlich (?:benötigt:?\s*)?(.+)$/s) || [])[1] || ""; }
-    return t.replace(/(\s+(M|[a-d]))+$/, "").trim();
+    return t.replace(/^(?:zusätzlich )?benötigt:?\s*/i, "").replace(/(\s+(M|[a-d]))+$/, "").trim();
   }
   let akt = null;
 
