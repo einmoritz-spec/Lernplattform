@@ -55,7 +55,7 @@
     "daw": "konstruieren",
     "diff": {
      "an": true,
-     "basis": "mit den bereitgelegten Blöcken in der Reihenfolge der Blockkarte",
+     "basis": "mit den bereitgelegten Blöcken, geordnet wie in Aufgabe 1 auf dem Blatt",
      "erw": "mit zusätzlichem Knopf B zum Zurücksetzen und einem Signal bei 50"
     }
    },
@@ -142,7 +142,7 @@
      2
     ],
     "lehrer": "Führt ein: „Die Variable ist ein Platz mit dem Namen Schritte.“ Zeigt eine Dose mit Schild und legt je Schritt einen Stein hinein, die Zahl an der Dose wird neu geschrieben.\nZeigt, wo die Blöcke „beim Start“, „wenn geschüttelt“, „wenn Knopf A geklickt“, „setze“, „ändere um“ und „zeige Zahl“ liegen.\nVerteilt das Blatt. Fragt vor dem Übertragen: „Du schüttelst dreimal und drückst A. Was erscheint?“\nFragt bei Problemen: „Was sollte passieren, was passiert wirklich?“",
-    "kinder": "Zählen an der Dose mit und sagen: „In der Dose steht immer nur eine Zahl.“\nKreisen auf dem Blatt ein, was zum Start, zum Schütteln und zum Knopf gehört, und stecken die Blöcke: beim Start setze Schritte auf 0; wenn geschüttelt ändere Schritte um 1; wenn Knopf A geklickt zeige Zahl Schritte.\nSagen voraus: „Eine 3.“ Testen erst im Simulator, übertragen dann und schütteln am echten Gerät.\nErweitert: ergänzen Knopf B (setze auf 0) und bei Schritte = 50 einen Ton.",
+    "kinder": "Zählen an der Dose mit und sagen: „In der Dose steht immer nur eine Zahl.“\nVerbinden auf dem Blatt, was zum Start, zum Schütteln und zum Knopf gehört, und stecken die Blöcke: beim Start setze Schritte auf 0; wenn geschüttelt ändere Schritte um 1; wenn Knopf A geklickt zeige Zahl Schritte.\nSagen voraus: „Eine 3.“ Testen erst im Simulator, übertragen dann und schütteln am echten Gerät.\nErweitert: ergänzen Knopf B (setze auf 0) und bei Schritte = 50 einen Ton.",
     "medien": [
      {
       "typ": "blatt",
@@ -158,7 +158,7 @@
      "20 Minuten",
      "Steckt das Programm, testet es und übertragt es auf das Gerät.",
      "Zu zweit, nach jedem Block Wechsel an der Tastatur",
-     "Blockkarte auf dem Blatt, Vormachen an der Dose",
+     "Aufgabe 1 auf dem Blatt, Vormachen an der Dose",
      "Fertig, wenn dreimal Schütteln und dann A eine Zahl ab 3 zeigt.",
      "Aus- und einschalten, A drücken: Es muss 0 erscheinen.",
      "Programm Schrittzähler"
@@ -267,7 +267,7 @@
    }
   ],
   "material": "Je Paar: Laptop oder Tablet mit dem Editor, 1 Minicomputer (Calliope mini 3), USB-Kabel, Batteriefach mit 2 Batterien, Klemmbrett, Bleistift, Forscherblatt\nLehrkraft: 1 fertiges Gerät, Dose mit Schild „Schritte“, etwa 10 Steine, Kreide für die Laufbahn, Ersatzbatterien und Ersatzkabel, Zielscheibe, Klebepunkte\nBei weniger als 12 Geräten: Vierergruppen, zwei Kinder gehen und zählen, zwei stecken und tragen ein, dann Tausch\nVorher ausprobieren: Editor und Übertragung per USB; das Gerät läuft ohne Kabel an der Batterie; dreimal Schütteln und A zeigt eine Zahl ab 3; nach dem Aus- und Einschalten steht 0; 30 Schritte in der Hand ergeben eine Zahl, die man ablesen kann",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Variable speichert einen Wert, ein Ereignis ändert ihn, und erst der Test am Gerät zeigt, was das Programm wirklich zählt.\n– Abweichungen sind erwünscht. Nicht versprechen, dass der Zähler stimmen wird.\n\nProgramm\n– beim Start: setze Schritte auf 0\n– wenn geschüttelt: ändere Schritte um 1\n– wenn Knopf A geklickt: zeige Zahl Schritte\n– Erweitert, Knopf B: setze Schritte auf 0\n– Erweitert, unter „ändere“: wenn Schritte = 50, dann spiele Ton\n– Die Blöcke heißen je nach Editor etwas anders.\n\nTafelbild\n– Variable Schritte: ein Platz für eine Zahl.\n– Start: 0. Ereignis Schütteln: plus 1. Ereignis Knopf A: zeigen.\n– Messwerte nach Gangart sammeln: gehen, hüpfen, schleichen.\n\nAblauf einer Messrunde\n– Aus- und einschalten, das Gerät ruhig halten.\n– Losgehen, das Partnerkind zählt laut bis 30.\n– Stehen bleiben, ruhig A drücken, ablesen. Zahlen über 9 laufen als Schrift durch, bei Bedarf noch einmal drücken.\n\nDifferenzierung\n– Basis: Blöcke liegen ausgewählt bereit, Gerät in der Hand, bei der Tabelle zusätzlich „mehr“, „gleich“, „weniger“ neben die Zahl schreiben.\n– Erweitert: Knopf B und Signal bei 50 (Test: 50-mal sanft schütteln), Unterschied zu 30 ausrechnen, Sternaufgabe.\n– Alle stecken, gehen, zählen und tragen ein.\n\nSicherheit\n– Gegangen und gehüpft wird nur in der abgesteckten Bahn, mit Abstand zum nächsten Paar.\n– Das Gerät wird nicht geworfen oder fest geschlagen. Batterien setzt die Lehrkraft ein.\n\nWenn die Zeit knapp wird\n– In Messung 1 nur gehen und schleichen.\n– Erweiterung mit Knopf B und Ton weglassen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Variable speichert einen Wert, ein Ereignis ändert ihn, und erst der Test am Gerät zeigt, was das Programm wirklich zählt.\n– Abweichungen sind erwünscht. Nicht versprechen, dass der Zähler stimmen wird.\n– Zeigt das Gerät sehr wenig oder gar nichts, ist auch das ein Ergebnis. Dann die Trageweise ändern, zum Beispiel fest am Hosenbund, und vergleichen.\n\nProgramm\n– beim Start: setze Schritte auf 0\n– wenn geschüttelt: ändere Schritte um 1\n– wenn Knopf A geklickt: zeige Zahl Schritte\n– Erweitert, Knopf B: setze Schritte auf 0\n– Erweitert, unter „ändere“: wenn Schritte = 50, dann spiele Ton\n– Die Blöcke heißen je nach Editor etwas anders.\n\nTafelbild\n– Variable Schritte: ein Platz für eine Zahl.\n– Start: 0. Ereignis Schütteln: plus 1. Ereignis Knopf A: zeigen.\n– Messwerte nach Gangart sammeln: gehen, hüpfen, schleichen.\n\nAblauf einer Messrunde\n– Aus- und einschalten, das Gerät ruhig halten.\n– Losgehen, das Partnerkind zählt laut bis 30.\n– Stehen bleiben, ruhig A drücken, ablesen. Zahlen über 9 laufen als Schrift durch, bei Bedarf noch einmal drücken.\n\nDifferenzierung\n– Basis: Blöcke liegen ausgewählt bereit, Gerät in der Hand, bei der Tabelle zusätzlich „mehr“, „gleich“, „weniger“ neben die Zahl schreiben.\n– Erweitert: Knopf B und Signal bei 50 (Test: 50-mal sanft schütteln), Unterschied zu 30 ausrechnen, Sternaufgabe.\n– Alle stecken, gehen, zählen und tragen ein.\n\nSicherheit\n– Gegangen und gehüpft wird nur in der abgesteckten Bahn, mit Abstand zum nächsten Paar.\n– Das Gerät wird nicht geworfen oder fest geschlagen. Batterien setzt die Lehrkraft ein.\n\nWenn die Zeit knapp wird\n– In Messung 1 nur gehen und schleichen.\n– Erweiterung mit Knopf B und Ton weglassen.",
   "sachanalyse": "Speichern und reagieren\n– Eine Variable ist ein Platz mit Namen, an dem das Programm einen Wert speichert [[calab]]\n– Bei einem Ereignis geschieht etwas, und das Programm reagiert darauf [[bbfb3]]\n– Beim Schrittzähler erhöht jede starke Bewegung die Variable um 1, die Anzeige nennt den Stand [[calsz]]\n– Als Beispiel für ein Ereignis erscheint erst beim Drücken von Knopf A ein Smiley [[calab]]\nDas Gerät\n– Der Calliope mini 3 hat zwei programmierbare Tasten, einen Lautsprecher und Sensoren für Bewegung [[caldoc]]\n– Per USB-Kabel lässt sich jederzeit ein neues Programm aufspielen [[calfaq]]\nTesten und Verbessern\n– Manche Fehler zeigen sich erst auf dem echten Gerät, deshalb werden die Programme übertragen [[hsecal]]\n– Kindern fällt es schwer zu durchschauen, dass sich der Wert einer Sensor-Variable laufend ändert [[hsecal]]\n– Manche stellen sich vor, eine Variable könne mehrere Werte gleichzeitig speichern [[evidokunz]]\n– Debugging endet damit, den Fehler zu beheben und erneut zu testen [[mdiss]]\n– Testen ist im Simulator oder auf dem Gerät möglich [[lpwe26 20]]",
   "lernvoraussetzungen": "Die Kinder können bis über 50 zählen, haben schon einen Minicomputer oder eine Blockumgebung benutzt und tragen Zahlen in eine Tabelle ein. Variablen sind für sie neu.",
   "lv": {
@@ -313,7 +313,7 @@
    ],
    "kons": [
     {
-     "t": "ausgewählte Blöcke und Blockkarte für Kinder mit Unterstützungsbedarf",
+     "t": "ausgewählte Blöcke und Zuordnung in Aufgabe 1 für Kinder mit Unterstützungsbedarf",
      "art": "diff"
     },
     {

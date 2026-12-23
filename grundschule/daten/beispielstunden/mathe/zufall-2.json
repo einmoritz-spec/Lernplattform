@@ -161,7 +161,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Lässt jede Gruppe eine Bestellkarte ziehen (Basisgruppen aus dem Stapel 1 und 2, Erweitert aus 5 und 6).\nZeigt das Blatt: „Erst malt jedes Kind seinen Vorschlag, dann einigt ihr euch.“\nFragt: „Wie viele Felder braucht Rot mindestens? Geht es auch anders?“\nGibt jeder fertigen Gruppe ein leeres Rad für das Gruppenrad.",
+    "lehrer": "Lässt jede Gruppe eine Bestellkarte ziehen (Basisgruppen aus dem Stapel 1 und 2, Erweitert aus 5 und 6, die anderen aus 3 und 4).\nZeigt das Blatt: „Erst malt jedes Kind seinen Vorschlag, dann einigt ihr euch.“\nFragt: „Wie viele Felder braucht Rot mindestens? Geht es auch anders?“\nGibt jeder fertigen Gruppe ein leeres Rad für das Gruppenrad.",
     "kinder": "Lesen die Bestellung vor und klären jedes Wort.\nMalen allein einen Vorschlag auf ihr Blatt.\nVergleichen die vier Räder: Welche passen, welche nicht? Sie finden oft mehrere richtige.\nMalen ein Vorschlagsrad als Gruppenrad aus. Erweitertgruppen erfinden dazu die Punkteregel.",
     "medien": [
      {
@@ -240,7 +240,7 @@
      1,
      3
     ],
-    "lehrer": "Trägt zwei Ergebnisse ein: ein Rad, das passt wie erwartet, und eines mit Überraschung.\nFragt: „Rot hat 6 Felder und kam nicht genau 6-mal so oft wie zwei Felder. Ist das Rad kaputt?“\nFragt: „Kim sagt: Blau war lange nicht dran, jetzt kommt Blau. Stimmt das?“\nSchreibt die zwei Merksätze an.",
+    "lehrer": "Trägt zwei Ergebnisse ein: ein Rad, das passt wie erwartet, und eines mit Überraschung.\nFragt: „Rot hat 6 Felder und Blau 2. Rot kam aber nicht genau dreimal so oft wie Blau. Ist das Rad kaputt?“\nFragt: „Kim sagt: Blau war lange nicht dran, jetzt kommt Blau. Stimmt das?“\nSchreibt die zwei Merksätze an.",
     "kinder": "Lesen Felder und Anzahl vor.\nVermuten: „Das ist Zufall.“ „Bei noch mehr Drehungen sieht man es besser.“\nAntworten: „Nein, die Klammer weiß nicht, was vorher war.“\nFormulieren die Merksätze mit.",
     "medien": [
      {

@@ -160,7 +160,7 @@
      3
     ],
     "lehrer": "Verteilt das Blatt „Klecks-Werkstatt“ und sagt: „Beginnt mit den Aufgaben mit einem Stern. Wer sicher ist, geht zu zwei und drei Sternen.“\nFragt am Tisch: „Mit welcher Stelle hast du angefangen? Warum gerade da?“\nHilft bei C mit: „Welche Zahl wurde hier abgezogen? Wie oft passt die 7?“\nBittet Paare mit Rest, den Rest mit dem Teiler zu vergleichen.",
-    "kinder": "Suchen die Ziffer, die aus den anderen Zeilen folgt, und schreiben sie auf den Klecks.\nErklären dem Partner ihren Beweis, der andere prüft.\nMachen bei D und E die Probe.\nStellen bei F fest, dass mehrere Ziffern passen.",
+    "kinder": "Suchen die Ziffer, die aus den anderen Zeilen folgt, und schreiben sie auf den Klecks.\nErklären dem Partner ihren Beweis, der andere prüft.\nMachen die Probe, wer kann auch bei D und E.\nStellen bei F fest, dass mehrere Ziffern passen.",
     "medien": [
      {
       "typ": "blatt",
@@ -202,7 +202,7 @@
      2
     ],
     "lehrer": "Bildet 6 Vierergruppen aus je zwei Paaren.\nGibt die Reihenfolge an: „Ein Kind erklärt eine Stelle, die anderen fragen: Warum nicht eine andere Ziffer?“\nSammelt kurz: „Welche Stelle habt ihr zuerst gerettet?“ und schreibt an die Tafel: „Teilergebnis = Ziffer im Ergebnis mal Teiler. Rest kleiner als Teiler.“",
-    "kinder": "Erklären reihum eine Ziffer mit den Wörtern Teilergebnis, Vielfaches und Rest.\nPrüfen Gegenvorschläge: „Bei 5 wäre der Rest 8, das ist mehr als 6.“\nErgänzen den Tipp, wo man anfangen kann.",
+    "kinder": "Erklären reihum eine Ziffer mit den Wörtern Teilergebnis, Vielfaches und Rest.\nPrüfen Gegenvorschläge: „Bei einer 4 statt der 5 in D bliebe der Rest 10, das ist mehr als 6.“\nErgänzen den Tipp, wo man anfangen kann.",
     "medien": [
      {
       "typ": "blatt",
@@ -288,7 +288,7 @@
    }
   ],
   "material": "Tafel: ▪68 : 4 = 242 und ▪5 : 5 = 19; Wortkarten Dividend, Divisor, Teilergebnis, Vielfaches, Rest, Probe\nJe Kind: Blatt „Klecks-Werkstatt“ (Basis beginnt bei A bis C mit Vielfachenliste und Stellenwerten, Erweitert bei D, E und F)\nJe Paar: 3 kleine Klebezettel für die eigene Aufgabe; 1 Zettel je Kind für den Abschluss; Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Jeder Schritt lässt sich rückwärts prüfen. Teilergebnis mal Divisor plus Rest ergibt den Teildividenden, und der Rest ist kleiner als der Divisor.\n– Voraussetzung: Das Verfahren ist eingeführt. Kinder, die es noch nicht sicher rechnen, arbeiten zuerst mit A bis C.\n\nLösungen mit Beweis\n– Einstieg: 9, denn 242 · 4 = 968.\n– A: 7, denn die erste abgezogene 5 und der Rest 2 ergeben 7. 735 : 5 = 147.\n– B: 3, denn 12 = 3 · 4. 952 : 4 = 238.\n– C: 4, denn 2 · 7 = 14. 861 : 7 = 123.\n– D: 4, 4 und 5. 947 : 6 = 157 R 5.\n– E: im Dividenden 7, darunter 7, Rest 2 und 2. 2 178 : 8 = 272 R 2.\n– F: 4 bis 9, denn 744 : 6 = 124 ohne Rest, 749 : 6 = 124 R 5. Bei 4 ist der Rest 0.\n– Abschluss: 9, denn 19 · 5 = 95.\n\nDifferenzierung\n– Basis: A bis C mit T H Z E und Vielfachenliste, eigene Aufgabe dreistellig ohne Rest mit einem Klecks.\n– Erweitert: D, E, F und eigene Aufgabe mit zwei Klecksen und Rest.\n– Früher fertig: eine Klecksaufgabe erfinden, bei der zwei Ziffern passen, und erklären, warum.\n\nOrganisation\n– Wenn eine selbst erfundene Aufgabe mehrere Lösungen hat: nicht als Fehler werten, sondern als Entdeckung besprechen.\n\nWenn die Zeit knapp wird\n– Die Anwendungsphase entfällt. Die eigene Klecksaufgabe wird Hausaufgabe oder Teil der nächsten Stunde.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Jeder Schritt lässt sich rückwärts prüfen. Teilergebnis mal Divisor plus Rest ergibt den Teildividenden, und der Rest ist kleiner als der Divisor.\n– Voraussetzung: Das Verfahren ist eingeführt. Kinder, die es noch nicht sicher rechnen, arbeiten zuerst mit A bis C.\n\nLösungen mit Beweis\n– Einstieg: 9, denn 242 · 4 = 968.\n– A: 7, denn die erste abgezogene 5 und der Rest 2 ergeben 7. 735 : 5 = 147.\n– B: 3, denn 12 = 3 · 4. 952 : 4 = 238.\n– C: 4, denn 2 · 7 = 14. 861 : 7 = 123.\n– D: im Dividenden 4, im Ergebnis 5, darunter 4. 947 : 6 = 157 R 5.\n– E: im Dividenden 7, darunter 7, Rest 2 und 2. 2 178 : 8 = 272 R 2.\n– F: 4 bis 9, denn 744 : 6 = 124 ohne Rest, 749 : 6 = 124 R 5. Bei 4 ist der Rest 0.\n– Abschluss: 9, denn 19 · 5 = 95.\n\nDifferenzierung\n– Basis: A bis C mit T H Z E und Vielfachenliste, eigene Aufgabe dreistellig ohne Rest mit einem Klecks.\n– Erweitert: D, E, F und eigene Aufgabe mit zwei Klecksen und Rest.\n– Früher fertig: eine Klecksaufgabe erfinden, bei der zwei Ziffern passen, und erklären, warum.\n\nOrganisation\n– Wenn eine selbst erfundene Aufgabe mehrere Lösungen hat: nicht als Fehler werten, sondern als Entdeckung besprechen.\n\nWenn die Zeit knapp wird\n– Die Anwendungsphase entfällt. Die eigene Klecksaufgabe wird Hausaufgabe oder Teil der nächsten Stunde.",
   "sachanalyse": "Rechnen und prüfen\n– Die Umkehraufgabe, also schriftliches Malnehmen, zeigt, ob eine Division stimmt [[pkemhdiv2 pkemhdiv2:1]]\n– Gerechnet wird vom größten Stellenwert aus, je Stelle mit dem größtmöglichen Vielfachen des Divisors [[pkbsr 6]]\n– Für die Teilrechnungen gilt eine genaue Sprech- und Schreibweise, damit kein Schritt verloren geht [[pkemhdivw]]\nWo es schwierig wird\n– Ziffern werden nicht oder falsch heruntergeholt, sodass mit falschen Ziffern weitergerechnet wird [[pkemhdiv4 1–4]] [[pkemhdivw]]\n– Manchmal wird die Differenz nicht notiert oder falsch berechnet [[pkemhdiv4 pkemhdiv4:1]]\n– Ein Rest, der größer ist als der Divisor, zeigt, dass nicht das größte Vielfache genutzt wurde [[kirsd 7]] [[pkemhdiv4 1–4]]\nZugänge und Hilfen\n– Eine Vielfachenliste hilft beim ersten Zugang, ist aber bei bleibenden Einmaleins-Lücken keine Dauerlösung [[pkemhdiv2 3]]\n– Stellenwerte T H Z E über den Ziffern unterstützen die stellengerechte Notation [[pkemhdiv2 1]]\n– Beim Erklären von Rechnungen helfen Wörter wie herunterholen, subtrahieren und dividieren [[kirsd 1–8]]",
   "lernvoraussetzungen": "Die Kinder kennen das schriftliche Verfahren und können schriftlich mit einer einstelligen Zahl multiplizieren. Das Einmaleins rechnen die meisten sicher oder mit Liste.",
   "lv": {
@@ -441,7 +441,7 @@
      "typ": "aufgabe",
      "anw": "Jetzt sind mehrere Stellen bekleckst. Schreibe die Ziffern auf die Kleckse.",
      "niveau": 2,
-     "loesung": "D: 4, 4 und 5.  E: 7, 7, 2 und 2.",
+     "loesung": "D: im Dividenden 4, im Ergebnis 5, darunter 4. E: im Dividenden 7, darunter 7, beim Rest 2 und 2.",
      "z": 0
     },
     {
@@ -452,9 +452,9 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Mache zu D und E die Probe: Ergebnis mal Teiler, dann den Rest dazu.",
+     "anw": "Mache die Probe zu deinen Rechnungen, auch zu D und E: Ergebnis mal Teiler, dann den Rest dazu.",
      "niveau": 2,
-     "loesung": "157 · 6 = 942, 942 + 5 = 947.  272 · 8 = 2 176, 2 176 + 2 = 2 178",
+     "loesung": "A: 147 · 5 = 735. D: 157 · 6 = 942, 942 + 5 = 947. E: 272 · 8 = 2 176, 2 176 + 2 = 2 178",
      "z": 2
     },
     {

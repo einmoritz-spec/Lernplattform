@@ -107,7 +107,7 @@
     "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
     "diff": {
      "an": true,
-     "basis": "mit den Merkmalkarten „Tiere reden“, „Lehre“, „Ort“, „wirklich geschehen oder genannt“",
+     "basis": "mit den Merkmalkarten „Tiere reden“, „Lehre“, „Ort“, „wahrer Kern“",
      "erw": "mit eigenen Merkmalen und einer selbst erfundenen Sage zu einem Stein oder Baum"
     }
    }
@@ -322,7 +322,7 @@
      4
     ],
     "lehrer": "Erzählt die Fabel „Der Löwe und die Maus“ in vier Sätzen (Notizen).\nBittet, im Blatt Sage und Fabel nebeneinander zu vergleichen.\nGibt den Schnellen die Aufgabe mit zwei Sternen.",
-    "kinder": "Hören die Fabel und nennen Figuren und Lehre.\nOrdnen die Merkmale in die Tabelle ein.\nVergleichen mit dem Nachbarkind.\nErfinden zu einem Stein oder Baum der Umgebung eine eigene Sage mit wahrem Kern.",
+    "kinder": "Hören die Fabel und nennen Figuren und Lehre.\nOrdnen die Merkmale in die Tabelle ein.\nVergleichen mit dem Nachbarkind.\nSchnelle erfinden zu einem Stein oder Baum der Umgebung eine eigene Sage mit wahrem Kern.",
     "medien": [
      {
       "typ": "blatt",
@@ -342,7 +342,7 @@
      "Merkmalkarten, Plakat",
      "Fertig, wenn alle drei Zeilen ausgefüllt sind.",
      "Vergleiche mit dem Nachbarkind.",
-     "Blatt „Sagen-Forscher“, Seite mit der Vergleichstabelle"
+     "Blatt „Sagen-Forscher“, Tabelle „Sage und Fabel“"
     ]
    },
    {
@@ -377,7 +377,7 @@
    }
   ],
   "material": "Foto oder Zeichnung eines bewaldeten Berges, Karte von Thüringen, Text der Sage\nJe Gruppe (6): 2 Reifen oder 2 Schnurkreise, Schilder „wirklich“ und „ausgeschmückt“, 8 Satzstreifen (Notizen)\nJe Gruppe: Faktenkarten F1 bis F5, 1 Bildstreifen (Bart, Raben, Steintisch, Erwachen, Schlaf, Zwerg) mit Satz\nBasis: 4 Bildkarten mit einfachen Zeichnungen (Berg, Kaiser, Bart, Raben), Karten „Ort“ und „Figur“, 4 Merkmalkarten\nErweitert: alle 8 Sätze, alle 5 Faktenkarten, Blatt Aufgabe mit zwei Sternen\nPlakat mit drei Spalten „wirklich“, „ausgeschmückt“, „unklar“; Klebestreifen, Zettel, Timer; je Kind 1 Blatt",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Sage verbindet Wirkliches (Ort, Person) mit Ausgeschmücktem. Beides unterscheiden die Kinder mit Gründen, „unklar“ ist erlaubt.\n– Vorher die Faktenkarten in einem Lexikon prüfen. Besonders F3 bis F5 sind nicht in der Sachinfo belegt.\n\nText zum Vorlesen oder Erzählen\n– Tief im Kyffhäuser, so sagt man, liegt eine große Halle. Dort sitzt Kaiser Barbarossa an einem Tisch aus Stein. Er schläft schon sehr lange. Sein roter Bart ist durch den Tisch gewachsen. Draußen kreisen Raben um den Berg.\n– Ab und zu öffnet der Kaiser die Augen und schickt einen Zwerg hinaus: „Fliegen die Raben noch?“ Der Zwerg schaut nach und nickt. Da seufzt der Kaiser und schläft weitere hundert Jahre.\n– Erst wenn die Raben nicht mehr fliegen, so erzählt man, wacht er auf und bringt eine gute Zeit zurück.\n\nSatzstreifen (erwartete Zuordnung)\n– 1 Der Kyffhäuser ist ein Gebirge in Thüringen. (wirklich)\n– 2 Barbarossa war ein Kaiser. (wirklich)\n– 3 Der Name „Barbarossa“ bedeutet „Rotbart“. (wirklich)\n– 4 Der Kaiser sitzt schlafend im Berg. (ausgeschmückt)\n– 5 Sein Bart ist durch den Steintisch gewachsen. (ausgeschmückt)\n– 6 Um den Berg fliegen Raben. (unklar: Raben gibt es, in der Sage sind sie ein Zeichen)\n– 7 Wenn die Raben nicht mehr fliegen, wacht er auf. (ausgeschmückt)\n– 8 Die Menschen haben die Geschichte lange weitererzählt. (wirklich)\n\nFaktenkarten\n– F1 Der Kyffhäuser liegt im Norden Thüringens. F2 Am Kyffhäuser steht ein großes Denkmal.\n– F3 Kaiser Friedrich I. lebte vor über 800 Jahren. F4 Man nannte ihn Barbarossa, das heißt „Rotbart“.\n– F5 Er starb 1190 auf einem Kreuzzug in einem Fluss, weit weg in der heutigen Türkei.\n\nFabel in vier Sätzen\n– Ein Löwe fängt eine Maus und lässt sie laufen. Später gerät der Löwe in ein Netz. Die Maus nagt die Schnüre durch. Lehre: Auch Kleine können Großen helfen.\n\nDifferenzierung\n– Basis: Bildkarten zu den Sätzen legen, Ort und Figur benennen, zwei Faktenkarten, Merkmalkarten.\n– Erweitert: alle Sätze mit Gründen, offene Frage, zwei Standbilder, eigene Sage zu Stein oder Baum.\n– Sprache: „ausgeschmückt“, „Denkmal“ und „Sage“ an der Tafel erklären.\n\nWenn die Zeit knapp wird\n– Nur 6 Satzstreifen (1, 2, 4, 5, 6, 7) und die Standbilder auf drei Gruppen verteilen.\n\nSicherheit\n– Beim Kreisen auf der Stelle genug Abstand halten.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Sage verbindet Wirkliches (Ort, Person) mit Ausgeschmücktem. Beides unterscheiden die Kinder mit Gründen, „unklar“ ist erlaubt.\n\nText zum Vorlesen oder Erzählen\n– Tief im Kyffhäuser, so sagt man, liegt eine große Halle. Dort sitzt Kaiser Barbarossa an einem Tisch aus Stein. Er schläft schon sehr lange. Sein roter Bart ist durch den Tisch gewachsen. Draußen kreisen Raben um den Berg.\n– Ab und zu öffnet der Kaiser die Augen und schickt einen Zwerg hinaus: „Fliegen die Raben noch?“ Der Zwerg schaut nach und nickt. Da seufzt der Kaiser und schläft weitere hundert Jahre.\n– Erst wenn die Raben nicht mehr fliegen, so erzählt man, wacht er auf und bringt eine gute Zeit zurück.\n\nSatzstreifen (erwartete Zuordnung)\n– 1 Der Kyffhäuser ist ein Gebirge in Thüringen. (wirklich)\n– 2 Barbarossa war ein Kaiser. (wirklich)\n– 3 Der Name „Barbarossa“ bedeutet „Rotbart“. (wirklich)\n– 4 Der Kaiser sitzt schlafend im Berg. (ausgeschmückt)\n– 5 Sein Bart ist durch den Steintisch gewachsen. (ausgeschmückt)\n– 6 Um den Berg fliegen Raben. (unklar: Raben gibt es, in der Sage sind sie ein Zeichen)\n– 7 Wenn die Raben nicht mehr fliegen, wacht er auf. (ausgeschmückt)\n– 8 Die Menschen haben die Geschichte lange weitererzählt. (wirklich)\n\nBildstreifen (je Gruppe einer, mit einfacher Zeichnung)\n– Bart: „Der rote Bart wächst durch den Tisch.“\n– Raben: „Die Raben kreisen um den Berg.“\n– Steintisch: „Der Kaiser sitzt an einem Tisch aus Stein.“\n– Erwachen: „Der Kaiser wacht auf und bringt eine gute Zeit.“\n– Schlaf: „Der Kaiser schläft tief im Berg.“\n– Zwerg: „Der Zwerg schaut nach den Raben.“\n\nMerkmalkarten (Basis)\n– „Tiere reden“, „Lehre“, „Ort“, „wahrer Kern“\n\nFaktenkarten\n– F1 Der Kyffhäuser liegt im Norden Thüringens. F2 Am Kyffhäuser steht ein großes Denkmal.\n– F3 Kaiser Friedrich I. lebte vor über 800 Jahren. F4 Man nannte ihn Barbarossa, das heißt „Rotbart“.\n– F5 Er starb 1190 auf einem Kreuzzug in einem Fluss, weit weg in der heutigen Türkei.\n\nFabel in vier Sätzen\n– Ein Löwe fängt eine Maus und lässt sie laufen. Später gerät der Löwe in ein Netz. Die Maus nagt die Schnüre durch. Lehre: Auch Kleine können Großen helfen.\n\nDifferenzierung\n– Basis: Bildkarten zu den Sätzen legen, Ort und Figur benennen, zwei Faktenkarten, Merkmalkarten.\n– Erweitert: alle Sätze mit Gründen, offene Frage, zwei Standbilder, eigene Sage zu Stein oder Baum.\n– Sprache: „ausgeschmückt“, „Denkmal“ und „Sage“ an der Tafel erklären.\n\nWenn die Zeit knapp wird\n– Nur 6 Satzstreifen (1, 2, 4, 5, 6, 7) und nur drei Gruppen zeigen ihr Standbild.\n\nSicherheit\n– Beim Kreisen auf der Stelle genug Abstand halten.",
   "sachanalyse": "Was eine Sage ausmacht\n– Sagen knüpfen oft an wirkliche Ereignisse an und sind fantasievoll ausgeschmückt, sie haben einen wahren Kern [[khm 66]]\n– Sagen nennen Ort und Zeit [[hlssag]]\n– Manche Sagen erklären eine Erscheinung in der Landschaft, etwa einen Felsen [[khm 65]]\nBekannte Beispiele und Regionen\n– Ein bekanntes Beispiel ist „Der Rattenfänger von Hameln“ [[khm 40]]\n– In Thüringen erzählt man, dass Kaiser Barbarossa im Kyffhäuser schläft [[kydenk]]\n– In Hessen gehört Frau Holle zum Hohen Meißner [[npholle]]\nAbgrenzung\n– In der Fabel reden und handeln Tiere wie Menschen und man kann etwas lernen, die Sage hat einen wahren Kern [[khm 62, 65–66]]\n– Die Fabel ist sehr kurz, die Sage nennt Hinweise auf Zeit und Ort [[khm 62, 65–66]]",
   "lernvoraussetzungen": "Die Kinder können einer Erzählung zuhören und Einzelheiten wiedergeben. Sie kennen Märchen und wahrscheinlich Fabeln, wissen aber noch nicht sicher, woran man eine Sage erkennt. Gruppenarbeit mit verteilten Aufgaben ist ihnen vertraut.",
   "lv": {
@@ -480,7 +480,7 @@
       [
        "unklar",
        "[6]",
-       "[Raben gibt es, aber nicht als Zeichen.]"
+       "[Raben gibt es. In der Sage sind sie ein Zeichen.]"
       ]
      ],
      "zl": 4,

@@ -27,7 +27,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "nach dem Auslegen eines Tisches mit Heften und mit großen Blättern",
+     "bed": "nach dem Auslegen eines Tisches mit Heften oder mit großen Blättern",
      "mass": "in einem Satz",
      "inhalt": "",
      "op": "begründen",
@@ -132,12 +132,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt zwei gleiche Gruppentische vor. Drei Gruppen bekommen DIN-A5-Hefte, drei DIN-A4-Blätter: „Legt euren Tisch aus und zählt.“\nSchreibt die Zahlen an, ohne die Gegenstände zu nennen.\nFragt: „Die Tische sind gleich groß. Wie kann das sein?“\nLegt ein Heft auf ein A4-Blatt. Fragt: „Was brauchen wir, damit alle dasselbe meinen?“",
+    "lehrer": "Zeigt, dass alle sechs Gruppen einen gleich großen Tisch haben. Drei Gruppen bekommen DIN-A5-Hefte, drei DIN-A4-Blätter: „Legt euren Tisch aus und zählt.“\nSchreibt die Zahlen an, ohne die Gegenstände zu nennen.\nFragt: „Die Tische sind gleich groß. Wie kann das sein?“\nLegt ein Heft auf ein A4-Blatt. Fragt: „Was brauchen wir, damit alle dasselbe meinen?“",
     "kinder": "Legen Rand an Rand, ohne Überlappen. Zwei Kinder legen, eines prüft Lücken, eines zählt.\nLesen die verschiedenen Zahlen und wundern sich.\nAntworten: „Die Blätter sind größer als die Hefte, da passen weniger drauf.“\nSchlagen vor: „Alle nehmen dasselbe.“ „Ein großes Quadrat für große Flächen.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe etwa 20 Hefte A5 oder 10 Blätter A4"
+      "name": "je Gruppe etwa 24 Hefte A5 oder 12 Blätter A4"
      },
      {
       "typ": "werkz",
@@ -208,7 +208,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt die abgeklebten Flächen vor: A Leseecke, B Flurstreifen, C Nische. „Wie viele Meterquadrate passen hinein?“\nSchickt je ein Tandem (zwei Gruppen mit zusammen 4 Quadraten) an eine Fläche, Wechsel nach 8 Minuten.\nFragt an B und C: „Ihr habt nur vier Quadrate. Was tut ihr?“ An C: „Was macht ihr mit dem schmalen Rest?“\nAchtet darauf, dass die Gruppe mit Reihe und Spalte zuerst vorhersagt.",
+    "lehrer": "Stellt die abgeklebten Flächen vor: A Fensterecke, B Flurstreifen, C Nische. „Wie viele Meterquadrate passen hinein?“\nSchickt je ein Tandem (zwei Gruppen mit zusammen 4 Quadraten) an eine Fläche, Wechsel nach 8 Minuten.\nFragt an B und C: „Ihr habt nur vier Quadrate. Was tut ihr?“ An C: „Was macht ihr mit dem schmalen Rest?“\nAchtet darauf, dass die Gruppe mit Reihe und Spalte zuerst vorhersagt.",
     "kinder": "Erweitertgruppe legt eine Reihe und eine Spalte, sagt die Gesamtzahl voraus und erklärt sie.\nBasisgruppe legt alles aus: Sie versetzt Quadrate, zieht vorher an den Ecken des belegten Platzes Kreidestriche und malt in jedes belegte Feld einen Strich.\nFalten bei C zwei Quadrate zur Hälfte und legen die Hälften in den Rest: zusammen so viel wie ein ganzes.\nNotieren A, B, C mit Zahl und m² und zeichnen die Fläche in Quadraten auf Karopapier. Wer fertig ist, legt aus vier Quadraten eine andere Form und nennt ihre Größe.",
     "medien": [
      {
@@ -293,7 +293,7 @@
     "kommentar": "Der neue Fall prüft, ob die Kinder auf die Größe der Einheit achten. Die Zettel zeigen der Lehrkraft, wer nur Anzahlen vergleicht."
    }
   ],
-  "material": "Einstieg: 2 bis 6 gleiche Tische (je Gruppe einer), für 3 Gruppen je etwa 20 Hefte DIN A5, für 3 Gruppen je etwa 10 Blätter DIN A4\nJe Paar (12 Paare): 5 Zeitungsdoppelseiten (dazu Reserve, zusammen etwa 70), 1 Schnur mit zwei Knoten im Abstand von genau 1 m, Kreppband, Schere, 1 Buch für die Ecke, 1 Bildkarte „1. kleben 2. mit Schnur und Buchecke anzeichnen 3. ausschneiden“\nVorher abkleben (Kreppband, Innenmaße): A Leseecke 3 m mal 2 m, B Flurstreifen 5 m mal 1 m, C Nische 2 m mal 1 m 50 cm, je mit Schild\nJe Gruppe: Klemmbrett, Karopapier, Bleistift, 1 Stück Kreide (oder Kreppband-Schnipsel als Marken)\nBasis: Schild „Alles auslegen, in jedes Feld einen Strich, einzeln zählen.“ Erweitert: Schild „Nur eine Reihe und eine Spalte legen. Sagt voraus, wie viele es werden.“\nReflexion: 24 Zettel, Meterstab zum Nachprüfen",
+  "material": "Einstieg: 6 gleich große Zweiertische (je Gruppe einer), für 3 Gruppen je etwa 24 Hefte DIN A5, für 3 Gruppen je etwa 12 Blätter DIN A4 (vorher an einem Tisch ausprobieren, ob die Menge reicht)\nJe Paar (12 Paare): 5 Doppelseiten einer großen Tageszeitung, bei kleinerem Format 8 (dazu Reserve), 1 Schnur mit zwei Knoten im Abstand von genau 1 m, Kreppband, Schere, 1 Buch für die Ecke, 1 Bildkarte „1. kleben 2. mit Schnur und Buchecke anzeichnen 3. ausschneiden“\nVorher abkleben (Kreppband, Innenmaße): A Fensterecke 3 m mal 2 m, B Flurstreifen 5 m mal 1 m, C Nische 2 m mal 1 m 50 cm, je mit Schild\nJe Gruppe: Klemmbrett, Karopapier, Bleistift, 1 Stück Kreide (oder Kreppband-Schnipsel als Marken)\nBasis: Schild „Alles auslegen, in jedes Feld einen Strich, einzeln zählen.“ Erweitert: Schild „Nur eine Reihe und eine Spalte legen. Sagt voraus, wie viele es werden.“\nReflexion: 24 Zettel, Meterstab zum Nachprüfen",
   "notizen": "Didaktischer Schwerpunkt\n– Fläche messen heißt: gleich große Quadrate lückenlos und ohne Überlappung legen und zählen.\n– Der Umfang kommt nicht vor. Es wird keine Formel eingeführt.\nErwartete Ergebnisse\n– A: 2 Reihen zu 3, also 6 m². B: 1 Reihe zu 5, also 5 m². C: 1 Reihe zu 2 ganzen und 2 Hälften, zusammen 3 m².\n– Hälfte heißt: Quadrat in der Mitte falten, 1 m lang und 50 cm breit.\n– Tischzahlen hängen von den Tischen ab: vorher einmal selbst auslegen. Die Zahl mit A5 muss deutlich größer sein als mit A4.\nAblauf im Messgang\n– Tandem 1 beginnt bei A, 2 bei B, 3 bei C. In jedem Tandem eine Basisgruppe und eine Erweitertgruppe.\n– Erweitert: 3 Quadrate nebeneinander und 1 darunter zeigen bei A: 2 Reihen mit je 3. Bei B nacheinander versetzen.\n– Basis: Vor dem Versetzen den Platz an den Ecken mit Kreide markieren, sonst entstehen Lücken.\nTafelbild\n– Ein Quadratmeter (1 m²) ist ein Quadrat mit 1 m langen Seiten.\n– A 6 m², B 5 m², C 3 m² mit den drei Zeichnungen\n– Merksatz: Wir vergleichen Flächen, indem wir zählen, wie viele gleich große Quadrate hineinpassen.\nDifferenzierung\n– Basis: Bildkarte beim Bauen, vollständiges Belegen, Strich in jedes Feld.\n– Erweitert: nur Reihe und Spalte, Vorhersage, danach Zusatzfrage: „Wie viele halbe Quadrate passen auf C?“ (6)\n– Alle Kinder legen selbst mit.\nSicherheit\n– Zeitungsquadrate rutschen: nicht darauf laufen, nur langsam betreten und ruhig stehen.\n– Die Flächen dürfen keinen Fluchtweg verstellen. Kreppband nach der Stunde entfernen.\nWenn die Zeit knapp wird\n– Die Zeitungsdoppelseiten vorher zu großen Bahnen zusammenkleben, die Kinder messen und schneiden nur noch. Im Messgang misst jedes Tandem nur zwei Flächen, die dritte berichtet ein anderes.",
   "sachanalyse": "Einheiten wählen und auslegen\n– Zum Auslegen wählt man eine passende Einheitsfläche mit geraden Rändern, die sich gut aneinanderlegen lässt und weder zu groß noch zu klein ist [[lisumpl4 13–14]]\n– Die Flächen dürfen sich nicht überlappen, eine zu große Einheit kann man falten oder zerlegen [[lisumpl4 13–14]]\n– Wer beim Auslegen nur die Anzahl vergleicht und nicht auf die Größe der Plättchen achtet, irrt [[assm24 551–552]]\n– Flächen kann man indirekt vergleichen, indem man sie mit Einheitsquadraten auslegt und nach der Anzahl ordnet [[pkcwfl]]\nDer Quadratmeter\n– Das Meterquadrat hat 1 m lange Seiten, der Quadratmeter ist aus dem Meter abgeleitet [[lisumgm 8]]\n– Eine kleine Klapptafel kann als Stützpunkt für 1 m² dienen [[lisumgm 8–9]]\n– In der Grundschule kann man mit Meterquadraten auslegen und messen, ohne schon aus Seitenlängen zu rechnen [[mskfl 21]]\nSchwierigkeiten\n– Für Flächen gibt es in der Regel kein Messgerät wie Zollstock oder Waage, der Begriff bleibt leicht abstrakt [[mskfl 21]]\n– Eine lange, schmale Fläche wird leicht als nicht groß beurteilt [[mskfl 23]]\n– Ein Rechteck aus Einheitsquadraten besteht aus gleich langen Reihen, deshalb kann man die Zahl je Reihe mit der Zahl der Reihen malnehmen [[lisarf]]",
   "lernvoraussetzungen": "Die Kinder kennen den Meter als Längeneinheit und können Quadrate und Rechtecke benennen. Flächen haben sie verglichen oder ausgelegt, eine genormte Flächeneinheit ist neu.",
@@ -364,7 +364,7 @@
    "erT": ""
   },
   "ziele": [
-   "Der Schüler kann nach dem Auslegen eines Tisches mit Heften und mit großen Blättern in einem Satz begründen, warum die beiden Anzahlen nicht vergleichbar sind.",
+   "Der Schüler kann nach dem Auslegen eines Tisches mit Heften oder mit großen Blättern in einem Satz begründen, warum die beiden Anzahlen nicht vergleichbar sind.",
    "Der Schüler kann mit Zeitungspapier und Meterschnur zu zweit passgenau ein Quadrat mit 1 m Seitenlänge herstellen.",
    "Der Schüler kann auf abgeklebten Bodenflächen durch Auslegen ohne Lücken und Überlappungen die Anzahl der Meterquadrate bestimmen.",
    "Der Schüler kann am Flächenplan an der Tafel mit Zahl und Einheit drei Flächen nach ihrer Größe vergleichen."

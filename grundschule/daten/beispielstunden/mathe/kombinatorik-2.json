@@ -132,7 +132,7 @@
      "Kreisgespräch"
     ],
     "tz": [],
-    "lehrer": "Lässt zwei Kinder den Eis-Streit vorlesen (Text in den Notizen).\nFragt: „Wer hat recht, Mila oder Yusuf?“ Die Klasse stellt sich links zu „eine Sorte Eis“ oder rechts zu „zwei“, wer unsicher ist, bleibt in der Mitte.\nFragt aus jeder Ecke ein Kind: „Warum?“\nHält fest: „Vielleicht kommt es darauf an, worin das Eis ist.“ Zeigt Becher und Waffel und nennt die vier Sorten.",
+    "lehrer": "Lässt zwei Kinder den Eis-Streit vorlesen (Text in den Notizen).\nFragt: „Wer hat recht, Mila oder Yusuf?“ Die Klasse stellt sich links zu „dasselbe Eis“ oder rechts zu „verschiedenes Eis“, wer unsicher ist, bleibt in der Mitte.\nFragt aus jeder Ecke ein Kind: „Warum?“\nHält fest: „Vielleicht kommt es darauf an, worin das Eis ist.“ Zeigt Becher und Waffel und nennt die vier Sorten.",
     "kinder": "Lesen den Streit mit verteilten Rollen oder hören zu.\nStellen sich auf und bleiben bei ihrer Meinung oder wechseln.\nBegründen: „Es sind dieselben Kugeln.“ „In der Waffel ist eine oben, die schmeckst du zuerst.“\nVermuten, wie viele Becher und wie viele Waffeln möglich sind.",
     "medien": [
      {
@@ -254,7 +254,7 @@
      3,
      4
     ],
-    "lehrer": "Lässt die Klasse sich noch einmal zu „eine Sorte“, „zwei“ oder „kommt darauf an“ stellen.\nFragt: „Was hat dich umgestimmt?“\nNennt zwei Fälle zum Daumenzeigen: „Zwei Buchstaben als Kürzel: AB und BA.“ (Daumen hoch: Reihenfolge zählt) „Zwei Stifte aus der Kiste nehmen.“ (Daumen runter)\nSchließt: „Bevor du zählst, frage: Zählt die Reihenfolge?“",
+    "lehrer": "Lässt die Klasse sich noch einmal zu „dasselbe Eis“, „verschiedenes Eis“ oder „kommt darauf an“ stellen.\nFragt: „Was hat dich umgestimmt?“\nNennt zwei Fälle zum Daumenzeigen: „Zwei Buchstaben als Kürzel: AB und BA.“ (Daumen hoch: Reihenfolge zählt) „Zwei Stifte aus der Kiste nehmen.“ (Daumen runter)\nSchließt: „Bevor du zählst, frage: Zählt die Reihenfolge?“",
     "kinder": "Stellen sich neu auf.\nNennen den Zettel oder Satz, der sie überzeugt hat.\nZeigen den Daumen und begründen mit dem Tausch-Test.\nWiederholen die Frage, die vor dem Zählen kommt.",
     "medien": [
      {

@@ -209,7 +209,7 @@
      1,
      2
     ],
-    "lehrer": "Gibt je Gruppe ein A3-Blatt und den Klebestift. Auftrag: „Klebt oder legt die gelösten Teile auf und schreibt die Namen daneben. Unten steht euer Kochbuch-Rat.“\nFragt: „Was wurde beim Herstellen zuerst gemacht, was zuletzt? Nummeriert eure Vermutung.“\nSammelt die Reihenfolge an der Tafel (siehe Notizen) und klärt Streitfälle am Buch: „Kann man den Faden noch durchziehen, wenn der Deckel schon klebt?“",
+    "lehrer": "Gibt je Gruppe ein A3-Blatt und den Klebestift. Auftrag: „Legt Buch F aufgeklappt auf das Blatt und klebt das gelöste Blatt aus Buch K daneben. Zieht zu jedem Teil einen Strich und schreibt den Namen dazu. Unten steht euer Kochbuch-Rat.“\nFragt: „Was wurde beim Herstellen zuerst gemacht, was zuletzt? Nummeriert eure Vermutung.“\nSammelt die Reihenfolge an der Tafel (siehe Notizen) und klärt Streitfälle am Buch: „Kann man den Faden noch durchziehen, wenn der Deckel schon klebt?“",
     "kinder": "Teilen sich die Arbeit: Teile auflegen, beschriften, Nummern schreiben, Rat formulieren.\nVermuten: falten, nähen, leimen, Deckel ankleben.\nBegründen, zum Beispiel „Zuerst nähen, sonst kommt man nicht mehr in die Mitte.“",
     "medien": [
      {
@@ -220,10 +220,10 @@
     "kommentar": "Aus dem zerlegten Buch wird eine Ordnung. Die Reihenfolge ist eine Schlussfolgerung aus dem Befund und wird am Gegenstand geprüft, bevor sie gesichert wird.",
     "auftrag": [
      "9 Minuten, danach gemeinsame Reihenfolge",
-     "Legt die Teile auf, beschriftet sie und nummeriert die Herstellung.",
+     "Legt Buch F auf, klebt das lose Blatt daneben, beschriftet die Teile und nummeriert die Herstellung.",
      "Vierergruppe mit vier Aufgaben: auflegen, beschriften, nummerieren, Rat schreiben",
      "Wortkarten zum Abschreiben, Buch F",
-     "Fertig, wenn jedes Teil einen Namen hat und unten ein Rat steht.",
+     "Fertig, wenn an jedem sichtbaren Teil ein Name und unten ein Rat steht.",
      "Jede Karte wird mit einem Teil am Buch verglichen.",
      "Schaubild „So ist unser Buch gebaut“"
     ]

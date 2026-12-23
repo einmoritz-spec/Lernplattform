@@ -48,7 +48,7 @@
     "diff": {
      "an": true,
      "basis": "in den drei Schritten lesen, streichen und wählen an der Tafel",
-     "erw": "mit der Begründung, warum kleine Wörter wie „und“ oder „dort“ wegfallen"
+     "erw": "mit der Begründung, warum kleine Wörter wie „er“ oder „so“ wegfallen"
     }
    },
    {
@@ -152,7 +152,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Hängt den Maulwurf-Text groß an die Tafel und denkt laut: „Ich lese erst alles. Worum geht es? Um den Maulwurf im Winter.“\n„Dann unterstreiche ich, was ich zum Erzählen brauche. ‚Er‘ und ‚dort‘ streiche ich.“\n„Jetzt habe ich zu viel. Ich kürze auf fünf.“ Schreibt je ein Wort auf eine Karte.\nErzählt nur mit den Karten den Text nach und fragt: „Fehlt etwas Wichtiges?“",
+    "lehrer": "Hängt den Maulwurf-Text groß an die Tafel und denkt laut: „Ich lese erst alles. Worum geht es? Um den Maulwurf im Winter.“\n„Dann unterstreiche ich, was ich zum Erzählen brauche. ‚Er‘ und ‚So‘ streiche ich.“\n„Jetzt habe ich zu viel. Ich kürze auf fünf.“ Schreibt je ein Wort auf eine Karte.\nErzählt nur mit den Karten den Text nach und fragt: „Fehlt etwas Wichtiges?“",
     "kinder": "Verfolgen mit den Augen die Striche.\nSagen bei zwei Wörtern, ob sie bleiben oder gehen, und begründen: „Vorrat muss bleiben, sonst weiß man nicht, wozu die Würmer da sind.“\nPrüfen die Nacherzählung und nennen die drei Schritte: lesen, unterstreichen, auf wenige Wörter kürzen.",
     "medien": [
      {
@@ -257,7 +257,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die Wortkarten der Kinder, je Kind 1 Ersatzkärtchen"
+      "name": "die Wortkarten der Kinder, je Kind 2 Ersatzkärtchen"
      },
      {
       "typ": "werkz",
@@ -337,7 +337,7 @@
      4
     ],
     "lehrer": "Legt das Plakat in die Mitte: „Vier Tiere, zwei Trios je Tier. Was fällt euch auf?“\nFragt: „Wie habt ihr entschieden, welches Wort bleibt?“\nSchreibt den Tipp auf: „Lesen, unterstreichen, kürzen, erzählen, prüfen.“\nLässt mit dem Daumen einschätzen: „Ich finde wichtige Wörter auch in einem neuen Text.“\nFragt: „Wo könnt ihr das morgen nutzen?“",
-    "kinder": "Zeigen auf gleiche und verschiedene Wörter.\nSagen: „Namen und das Wort für den Winter blieben immer.“\nWiederholen die fünf Schritte.\nZeigen die Daumen und nennen Beispiele: Sachunterricht, Rezept, Buch.",
+    "kinder": "Zeigen auf gleiche und verschiedene Wörter.\nSagen: „Das Wort für den Winter, zum Beispiel Winterschlaf, blieb fast immer.“\nWiederholen die fünf Schritte.\nZeigen die Daumen und nennen Beispiele: Sachunterricht, Rezept, Buch.",
     "medien": [
      {
       "typ": "frei",
@@ -348,8 +348,8 @@
     "kommentarAp": "Der Blick auf das gemeinsame Plakat würdigt jeden Beitrag, die Daumenprobe gibt auch Stillen eine Stimme."
    }
   ],
-  "material": "Blatt „Tiertexte kurz“ für 12 Basis-Kinder (3 Kopien, zerschnitten) und „Tiertexte lang“ für 12 Erweitert-Kinder (3 Kopien, zerschnitten): jedes Kind erhält einen Abschnitt\nJe Kind 5 Kärtchen (A7) und 1 Ersatzkärtchen, Bleistift\nPlakat mit dem Maulwurf-Text (große Schrift), 5 leere Karten A5, Magnete\nPlakat „Tiere im Winter“ mit den Spalten Igel, Eichhörnchen, Frosch, Fuchs; Klebestifte\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Strategie wird vertieft: wenige Wörter wählen, mit denen sich ein Abschnitt erklären lässt.\n– Gute Wörter erkennt man daran, dass man damit erzählen kann, nicht an einer Musterliste.\n– Den Lesefluss vorher prüfen: Wer sehr stockend liest, liest im Trio mit.\n\nText zum Vorlesen und für die Tafel (Maulwurf)\n– „Der Maulwurf bleibt im Winter unter der Erde. Er sammelt Regenwürmer in einer Vorratskammer. Mit einem Biss lähmt er sie. So laufen sie nicht weg. Wenn es friert, gräbt er seine Gänge noch tiefer.“\n– Mögliche fünf Wörter: Maulwurf, Regenwürmer, Vorratskammer, Biss, tiefer\n\nWörter zum Klären (nur diese erklären)\n– Vorrat: etwas, das man für später aufhebt. Kobel: Nest des Eichhörnchens. Schlamm: nasser, weicher Boden. Dämmerung: Zeit zwischen Tag und Nacht. wechselwarm: Der Körper wird so warm oder kalt wie die Umgebung.\n\nErwartete Karten (andere sind erlaubt, wenn man damit erzählen kann)\n– Igel: Herbst, Fett, Laub, Kugel, Winterschlaf (lang: Fett, Laub, Winterschlaf)\n– Eichhörnchen: Nüsse, Vorrat, Kobel, Hunger, Winterruhe (lang: Vorrat, Kobel, Winterruhe)\n– Frosch: kalt, Schlamm, Herz, atmet, Winterstarre (lang: kalt, Schlamm, Winterstarre)\n– Fuchs: wach, Winterfell, Dämmerung, Mäuse, Mäusesprung (lang: wach, Winterfell, Mäusesprung)\n\nDifferenzierung\n– Basis: kurzer Text mit Bild, fünf Wörter aus acht angebotenen, Satzanfänge beim Erklären.\n– Erweitert: langer Text, drei eigene Wörter und eine Überschrift, Rückfragen beantworten.\n– Sprache: Die Kinder dürfen ein Wort in der Familiensprache dazumalen. Zu jedem Tiernamen hängt ein Bild.\n– Gruppen: Sind es nicht 24 Kinder, bekommt eine Mischgruppe ein fünftes Kind; zwei Kinder mit gleichem Tier erzählen abwechselnd.\n\nWenn die Zeit knapp wird\n– Zurück zum Text auf 8 Minuten kürzen, das Plakat klebt ein Kind je Trio.\n– In den Mischgruppen je Tier nur 3 Minuten.\n\nTierangaben aus der Mappe „Tiere im Winter“ (Sachunterricht).",
+  "material": "Blatt „Tiertexte kurz“ für 12 Basis-Kinder (3 Kopien, zerschnitten) und „Tiertexte lang“ für 12 Erweitert-Kinder (3 Kopien, zerschnitten): jedes Kind erhält einen Abschnitt\nJe Kind 5 Kärtchen (A7) und 2 Ersatzkärtchen, Bleistift\nPlakat mit dem Maulwurf-Text (große Schrift), 5 leere Karten A5, Magnete\nPlakat „Tiere im Winter“ mit den Spalten Igel, Eichhörnchen, Frosch, Fuchs; Klebestifte\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Strategie wird vertieft: wenige Wörter wählen, mit denen sich ein Abschnitt erklären lässt.\n– Gute Wörter erkennt man daran, dass man damit erzählen kann, nicht an einer Musterliste.\n– Den Lesefluss vorher prüfen: Wer sehr stockend liest, liest im Trio mit.\n\nText zum Vorlesen und für die Tafel (Maulwurf)\n– „Der Maulwurf bleibt im Winter unter der Erde. Er sammelt Regenwürmer in einer Vorratskammer. Mit einem Biss lähmt er sie. So laufen sie nicht weg. Wenn es friert, gräbt er seine Gänge noch tiefer.“\n– Mögliche fünf Wörter: Maulwurf, Regenwürmer, Vorratskammer, Biss, tiefer\n\nWörter zum Klären (nur diese erklären)\n– Vorrat: etwas, das man für später aufhebt. Kobel: Nest des Eichhörnchens. Schlamm: nasser, weicher Boden. Dämmerung: Zeit zwischen Tag und Nacht. wechselwarm: Der Körper wird so warm oder kalt wie die Umgebung.\n\nErwartete Karten (andere sind erlaubt, wenn man damit erzählen kann)\n– Igel: Herbst, Fett, Laub, Kugel, Winterschlaf (lang: Fett, Laub, Winterschlaf)\n– Eichhörnchen: Nüsse, Vorrat, Kobel, Hunger, Winterruhe (lang: Vorrat, Kobel, Winterruhe)\n– Frosch: kalt, Schlamm, Herz, atmet, Winterstarre (lang: kalt, Schlamm, Winterstarre)\n– Fuchs: wach, Winterfell, Dämmerung, Mäuse, Mäusesprung (lang: wach, Winterfell, Mäusesprung)\n\nDifferenzierung\n– Basis: kurzer Text mit Bild, fünf Wörter aus acht angebotenen, Satzanfänge beim Erklären.\n– Erweitert: langer Text, drei eigene Wörter und eine Überschrift, Rückfragen beantworten.\n– Sprache: Die Kinder dürfen ein Wort in der Familiensprache dazumalen. Zu jedem Tiernamen hängt ein Bild.\n– Gruppen: Sind es nicht 24 Kinder, bekommt eine Mischgruppe ein fünftes Kind; zwei Kinder mit gleichem Tier erzählen abwechselnd.\n\nWenn die Zeit knapp wird\n– Zurück zum Text auf 8 Minuten kürzen, das Plakat klebt ein Kind je Trio.\n– In den Mischgruppen je Tier nur 3 Minuten.",
   "sachanalyse": "Schlüsselwörter und Zusammenfassen\n– Während des Lesens markieren oder notieren Kinder Schlüsselbegriffe, klären Stellen und finden Abschnittsüberschriften [[lsb 11]]\n– Beim Zusammenfassen wird Wichtiges von Nebensächlichem getrennt und auf eine Kernaussage verkürzt [[lsb 44, 45]]\n– Eine Kleingruppe bespricht eine Zusammenfassung, bis alle zufrieden sind [[lsb 44, 45]]\n– Unbekannte Wörter und unklare Stellen erklären sich die Kinder gegenseitig, notfalls mit Nachschlagewerken [[lsb 44, 45]]\nWortschatz\n– Wichtige Schlüsselwörter werden vorher gemeinsam erarbeitet und in verschiedenen Zusammenhängen verwendet [[lsb 6]]\n– Fragen wie „Kennst du das Wort oder Teile davon?“ helfen, die Bedeutung zu erschließen [[hellm12 28–29]]\n– Wort-Bild-Karten unterstützen beim Erarbeiten neuer Wörter [[hellm12 28–29]]\n– Geringer Wortschatz erschwert Worterkennung, Leseflüssigkeit und Verstehen [[hellm12 28–29]]\nLesen in der Gruppe\n– Unsichere Leserinnen und Leser brauchen genug Zeit, feste Abläufe sichern die Beteiligung aller [[lsb 44, 45]]\n– Verstehen und Schlussfolgern setzen voraus, dass das Entschlüsseln von Wörtern weitgehend von selbst läuft [[lsb 5]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sachtexte selbstständig, wenn auch unterschiedlich flüssig. Sie haben schon Wörter unterstrichen, wählen aber oft zu viel aus. In kleinen Gruppen zu erzählen ist ihnen vertraut.",
   "lv": {

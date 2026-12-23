@@ -138,7 +138,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt jedem Kind die Kartei aus und gibt die Teamfarbe: drei Teams Grün (Biber, Bisam, Nutria), drei Teams Gold (alle fünf).\nLässt die Tiere im Team aufteilen: Jedes Kind liest eine Zeile und stellt ihr Tier vor.\nErklärt „nicht notiert“: „Das wissen wir aus der Akte nicht. Es heißt nicht, dass es das nicht gibt.“\nZeigt vier Pappschwänze und fragt: „Welcher ist seitlich zusammengedrückt, welcher drehrund?“",
+    "lehrer": "Teilt jedem Kind die Kartei aus und gibt die Teamfarbe: drei Teams Grün (Biber, Bisam, Nutria), drei Teams Gold (alle fünf).\nLässt die Zeilen im Team aufteilen. Grün: Drei Kinder lesen je eine Tierzeile, das vierte den Kasten „Wann sie wach sind“. Gold: Vier Kinder teilen sich die fünf Zeilen, wer zuerst fertig ist, liest die fünfte. Jedes Kind stellt seinen Teil vor.\nErklärt „nicht notiert“: „Das wissen wir aus der Akte nicht. Es heißt nicht, dass es das nicht gibt.“\nZeigt vier Pappschwänze und fragt: „Welcher ist seitlich zusammengedrückt, welcher drehrund?“",
     "kinder": "Lesen ihre Zeile, unterstreichen zwei Merkmale und erzählen sie im Team.\nBefühlen die Pappschwänze und benennen die Formen.\nFragen nach unbekannten Wörtern.",
     "medien": [
      {
@@ -294,8 +294,8 @@
     "kommentar": "Der neue Fall prüft, ob die Kinder Merkmale übertragen, ohne Kartei abzuschreiben. Die Zettel zeigen, wer noch Hilfe braucht."
    }
   ],
-  "material": "1 Telefon (Spielzeug), 5 Bildkarten der Tiere (Biber, Bisam, Nutria, Fischotter, Wasserspitzmaus), 1 große Zeichnung „Mühlteich“ für die Tafel\n4 Pappschwänze (für jedes Vierer-Team reichen sie nacheinander): breit und flach, hoch und schmal (seitlich zusammengedrückt), rund wie eine Rolle, lang und spitz zulaufend\nJe Kind: 1 Verdächtigenkartei (Blatt b1), 1 Ermittlerbogen (Blatt b2), Bleistift, 1 kleiner Zettel\nJe Team (6): 5 Indizienkärtchen (Nummer und ein Stichwort), 1 Schnur, 1 Teamkarte „Grün“ oder „Gold“\n5 Indizienkarten für die Stationen und 1 Karte für den Aktentisch (Wortlaut in den Notizen), Timer\nBasis (Team Grün): untersucht die drei Nagetiere, liest die oberen drei Zeilen der Kartei. Erweitert (Team Gold): alle fünf Tiere, Zusatzfrage nach dem zweiten Tier und dem Indiz ohne Beweiskraft.",
-  "notizen": "Didaktischer Schwerpunkt\n– Tiere werden an Merkmalen und Lebensweise unterschieden. Ein Urteil braucht Belege, und manche Indizien passen zu mehreren Tieren.\n– Die Bauleistung des Bibers war Thema der ersten Stunde und wird nicht wiederholt.\nText zum Vorlesen (Anruf)\n– „Guten Morgen, hier spricht Frau Yildiz vom Mühlteich. In der Dämmerung schwamm hier ein Tier. Im steilen Ufer ist eine Höhle, und am Land liegen Fischreste. Könnt ihr herausfinden, wer hier wohnt?“\nKarten an den Stationen (groß, je mit kleiner Zeichnung)\n– 1: „Zeugin: In der Dämmerung sah ich im Wasser ein Tier. Ich sah den ganzen Rücken.“\n– 2: „Zeugin: Der Schwanz sah aus, als hätte man ihn von beiden Seiten zusammengedrückt.“ Dazu die vier Pappschwänze.\n– 3: Zeichnung: steiles Ufer, Wasserlinie, der Höhleneingang liegt darunter. „Der Eingang liegt unter Wasser.“\n– 4: „An Land liegen die Reste eines großen Fisches. Daneben die Spur eines langen, spitz zulaufenden Schwanzes.“\n– 5: „Am Steg liegen angefressene Schneckenschalen.“\n– Aktentisch: „Vergleicht jeden Eintrag noch einmal mit der Kartei. Wo seid ihr unsicher?“\nLösung\n– 1: Bisam. Biber zeigt nur den Kopf, Nutria auch den Schwanz. 2: Bisam. 3: Biber oder Bisam, nicht Nutria.\n– 4: Fischotter. Für Grün: passt zu keinem der drei. 5: Bisam im Winter oder Wasserspitzmaus. Allein kein Beweis.\n– Höhle: Bisam (Indizien 1, 2, 3). Außerdem am Ufer: Fischotter (Indiz 4).\nDifferenzierung\n– Basis: Team Grün mit drei Tieren. Satzanfang „Es war …, weil …“.\n– Erweitert: Team Gold mit fünf Tieren, Aufgabe mit drei Sternen.\n– Alle ermitteln an denselben Stationen und sprechen in der Gerichtsrunde.\nWenn die Zeit knapp wird\n– An den Stationen 3 statt 4 Minuten. Die Schnur entfällt, die Beweise werden nur im Bogen angekreuzt.",
+  "material": "1 Telefon (Spielzeug), 5 Bildkarten der Tiere (Biber, Bisam, Nutria, Fischotter, Wasserspitzmaus), 1 große Zeichnung „Mühlteich“ für die Tafel\n4 Pappschwänze (für jedes Vierer-Team reichen sie nacheinander): breit und flach, hoch und schmal (seitlich zusammengedrückt), rund wie eine Rolle, lang und spitz zulaufend\nJe Kind: 1 Verdächtigenkartei (Blatt b1), 1 Ermittlerbogen (Blatt b2), Bleistift, 1 kleiner Zettel\nJe Team (6): 5 Indizienkärtchen (Nummer und ein Stichwort), 1 Schnur, 1 Teamkarte „Grün“ oder „Gold“, für die Teams Grün zusätzlich die Wortkarten „Bisam“ und „Wasserspitzmaus“\n5 Indizienkarten für die Stationen und 1 Karte für den Aktentisch (Wortlaut in den Notizen), Timer\nBasis (Team Grün): untersucht die drei Nagetiere, liest die oberen drei Zeilen der Kartei. Erweitert (Team Gold): alle fünf Tiere, Zusatzfrage nach dem zweiten Tier und dem Indiz ohne Beweiskraft.",
+  "notizen": "Didaktischer Schwerpunkt\n– Tiere werden an Merkmalen und Lebensweise unterschieden. Ein Urteil braucht Belege, und manche Indizien passen zu mehreren Tieren.\n– Die Bauleistung des Bibers war Thema der anderen Beispielstunde und wird nicht wiederholt.\nText zum Vorlesen (Anruf)\n– „Guten Morgen, hier spricht Frau Yildiz vom Mühlteich. In der Dämmerung schwamm hier ein Tier. Im steilen Ufer ist eine Höhle, und am Land liegen Fischreste. Könnt ihr herausfinden, wer hier wohnt?“\nKarten an den Stationen (groß, je mit kleiner Zeichnung)\n– 1: „Zeugin: In der Dämmerung sah ich im Wasser ein Tier. Ich sah den ganzen Rücken. Vom Schwanz war nichts zu sehen.“\n– 2: „Zeugin: Der Schwanz sah aus, als hätte man ihn von beiden Seiten zusammengedrückt.“ Dazu die vier Pappschwänze.\n– 3: Zeichnung: steiles Ufer, Wasserlinie, der Höhleneingang liegt darunter. „Der Eingang liegt unter Wasser.“\n– 4: „An Land liegen die Reste eines großen Fisches. Daneben die Spur eines langen, spitz zulaufenden Schwanzes.“\n– 5: „Am Steg liegen angefressene Schneckenschalen.“\n– Aktentisch: „Vergleicht eure Einträge mit der Kartei. Wo seid ihr unsicher? Habt ihr noch keinen Eintrag? Dann sucht bei jedem Tier ein Merkmal, das nur dieses Tier hat.“\nLösung\n– 1: Bisam. Biber zeigt nur den Kopf, Nutria auch den Schwanz. 2: Bisam. 3: Biber oder Bisam, nicht Nutria.\n– 4: Fischotter. Für Grün: passt zu keinem der drei. 5: Bisam im Winter oder Wasserspitzmaus. Allein kein Beweis.\n– Höhle: Bisam (Indizien 1, 2, 3). Außerdem am Ufer: Fischotter (Indiz 4).\nDifferenzierung\n– Basis: Team Grün mit drei Tieren. Satzanfang „Es war …, weil …“.\n– Erweitert: Team Gold mit fünf Tieren, Aufgabe mit drei Sternen.\n– Alle ermitteln an denselben Stationen und sprechen in der Gerichtsrunde.\nWenn die Zeit knapp wird\n– An den Stationen 3 statt 4 Minuten. Die Schnur entfällt, die Beweise werden nur im Bogen angekreuzt.",
   "sachanalyse": "Die drei Nager unterscheiden\n– Beim Schwimmen ist vom Biber nur der Kopf zu sehen, vom Bisam der ganze Rücken, von der Nutria Kopf, Rücken und Schwanz [[tpw 56–57]]\n– Der Schwanz des Bisams ist seitlich zusammengedrückt, der der Nutria drehrund [[tpw 56–57]]\n– Die Eingänge des Bisams liegen unter Wasser, die der Nutria immer über der Wasserlinie [[tpw 56–57]]\n– Der Bisam ist trotz seines Namens Bisamratte eine Wühlmaus [[tpw 56–57]]\n– Bisam und Nutria sind vom Menschen eingeführte Tierarten [[tpw 56–57]]\nWeitere Verdächtige\n– Der Fischotter ist ein kurzbeiniger Marder mit spitz zulaufendem Schwanz, der größere Fische an Land frisst [[gwf 60–61]] [[tpw 60–61]]\n– Er ist sehr selten und gefährdet [[gwf 60–61]] [[tpw 60–61]]\n– Die Wasserspitzmaus ist mit 7 bis 10 cm die größte europäische Spitzmaus [[tpw 58–59]]\n– Angefressene Schneckenschalen und Fischgräten am Ufer sind Spuren der Wasserspitzmaus [[tpw 58–59]]\nSpuren suchen\n– Am Ufer werden Spuren nur angesehen, nichts wird angefasst [[tpw 56–59]]",
   "lernvoraussetzungen": "Biber und vielleicht Otter sind vielen Kindern bekannt, Bisam und Nutria oft nicht. Merkmale von Tieren haben sie schon beschrieben. Eine Tabelle zeilenweise zu lesen und eine Entscheidung zu begründen, wird vorausgesetzt.",
   "lv": {
@@ -474,28 +474,28 @@
       ],
       [
        "1 Schwimmbild",
-       "",
-       ""
+       "[Bisam]",
+       "[Biber: nur der Kopf; Nutria: auch der Schwanz]"
       ],
       [
        "2 Schwanz",
-       "",
-       ""
+       "[Bisam]",
+       "[die Schwänze der anderen sehen anders aus]"
       ],
       [
        "3 Höhleneingang",
-       "",
-       ""
+       "[Biber, Bisam]",
+       "[Nutria: Eingang über Wasser]"
       ],
       [
        "4 Fischreste",
-       "",
-       ""
+       "[Fischotter]",
+       "[Biber, Bisam, Nutria fressen keine Fische]"
       ],
       [
        "5 Schneckenschalen",
-       "",
-       ""
+       "[Bisam, Wasserspitzmaus]",
+       "[Nutria frisst nur Pflanzen]"
       ]
      ],
      "zl": 6,

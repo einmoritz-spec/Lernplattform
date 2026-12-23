@@ -301,7 +301,7 @@
      3,
      4
     ],
-    "lehrer": "Lässt die Rätselblätter an die nächste Gruppe wandern (1 an 2, …, 6 an 1).\nRegel: „Erst alle drei Hinweise lesen, dann beraten, dann umdrehen. War ein Hinweis falsch oder passte auf zwei Tiere, setzt ein kleines Fragezeichen.“\nHolt nach 9 Minuten alle zum Einstiegsbild zurück: „Tragt zu jedem Bild den Namen ein und ob es eine Biene ist.“\nLöst auf: Bienen sind Nummer 2, 4, 5 und 6. Fragt bei 1 und 3: „Woran seht oder hört ihr, dass es keine sind?“",
+    "lehrer": "Lässt die Rätselblätter an die nächste Gruppe wandern (1 an 2, …, 6 an 1).\nRegel: „Erst alle drei Hinweise lesen, dann beraten, dann umdrehen. War ein Hinweis falsch oder passten alle drei zusammen auf zwei Tiere, setzt ein kleines Fragezeichen.“\nHolt nach 9 Minuten alle zum Einstiegsbild zurück: „Tragt zu jedem Bild den Namen ein und ob es eine Biene ist.“\nLöst auf: Bienen sind Nummer 2, 4, 5 und 6. Fragt bei 1 und 3: „Woran seht oder hört ihr, dass es keine sind?“",
     "kinder": "Lesen reihum die fremden Rätsel vor, raten mit der Tabelle und drehen um.\nBesprechen Fragezeichen.\nTragen in der Tabelle zu allen sechs Bildern Name und ja oder nein ein.\nBegründen: „Die Schwebfliege hat nur zwei Flügel“, „Die Wespe jagt Insekten.“",
     "medien": [
      {
@@ -477,7 +477,7 @@
     {
      "typ": "kasten",
      "titel": "Karte B: Graue Sandbiene (★)",
-     "text": "– Ich bin eine Wildbiene.\n– Ich grabe mein Nest in den Boden.\n– Ich wohne allein oder in einer kleinen Gruppe.\n– Sandbienen tragen den Pollen in Haarbürsten an den Hinterbeinen.",
+     "text": "– Ich bin eine Wildbiene.\n– Ich grabe mein Nest in den Boden.\n– Ich wohne allein. Oft liegen viele Nester nah beieinander.\n– Sandbienen tragen den Pollen in Haarbürsten an den Hinterbeinen.",
      "stil": "rahmen",
      "align": "links"
     },

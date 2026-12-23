@@ -249,7 +249,7 @@
      4
     ],
     "lehrer": "Verteilt je Gruppe eine Drehkarte mit vier Szenen (siehe Notizen) und ein Tablet.\nRegel: „Nur Hände und Material kommen ins Bild, keine Gesichter.“\nGibt 7 Minuten zum Absprechen und Proben, dann wird gedreht. Ein dritter, trockener Furnierstreifen ist für den Film.\nGeht herum: „Wo sagt ihr, warum das passiert?“\nRuft 4 Minuten vor Schluss zum Aufräumen.",
-    "kinder": "Verteilen die Szenen: Jedes Kind spricht eine.\nProben einmal mit den Händen.\nFilmen höchstens 90 Sekunden: Rätsel, Versuch, Erklärung, Tipp.\nBasis spricht die Versuchsszene zu den drei Bildkarten, Erweitert die Erklärung mit dem Sperrholzvergleich.\nTrocknen die Plätze ab und legen nasses Material aufs Tablett.",
+    "kinder": "Verteilen die Szenen: Jedes Kind spricht eine.\nProben einmal mit den Händen.\nFilmen höchstens 1 Minute: Rätsel, Versuch, Erklärung, Tipp.\nBasis spricht die Versuchsszene zu den drei Bildkarten, Erweitert die Erklärung mit dem Sperrholzvergleich.\nTrocknen die Plätze ab und legen nasses Material aufs Tablett.",
     "medien": [
      {
       "typ": "frei",
@@ -311,7 +311,7 @@
      2,
      4
     ],
-    "lehrer": "Holt die Vermutungen vom Anfang: „Welche stimmt? Welche streichen wir?“\nFragt: „Tante Aylin stellt die Kiste wieder ins warme Zimmer. Was wird vermutlich passieren?“\nGibt jedem Kind einen Zettel: „Schreibe einen Tipp mit weil.“",
+    "lehrer": "Holt die Vermutungen vom Anfang: „Welche stimmt? Welche streichen wir?“\nFragt: „Tante Aylin stellt die Kiste wieder ins warme Zimmer. Was wird vermutlich passieren?“\nGibt jedem Kind einen Zettel: „Ein neues Regal aus Holz wird gebaut. Schreibe dazu einen Tipp mit weil.“",
     "kinder": "Haken ab und streichen.\nVermuten: „Das Holz trocknet und schwindet, dann geht sie vielleicht wieder leichter.“\nSchreiben zum Beispiel: „Lagere Bretter trocken, weil sie sonst quellen.“",
     "medien": [
      {

@@ -23,7 +23,7 @@
     "teile": {
      "subj": "Der Schüler",
      "bed": "beim Setzen in der Druckerei",
-     "mass": "seitenrichtig",
+     "mass": "in der richtigen Reihenfolge für den Abdruck",
      "inhalt": "eine Zeile aus beweglichen Buchstaben",
      "op": "zusammensetzen"
     },
@@ -157,7 +157,7 @@
      1,
      2
     ],
-    "lehrer": "Startet den Timer: 7 Minuten erste Schicht.\nDruckereien: „Erst setzen, dann ein Probedruck, dann die Auflage.“ Fragt nach dem Probedruck: „Lest laut, was da steht. Was müsst ihr ändern?“ Gibt Gruppen, die nach 4 Minuten noch nicht drucken, die Setzkarte für alle Zeilen.\nSchreibstuben: „Nur fehlerfreie, gut lesbare Zettel zählen.“\nNach 7 Minuten: 2 Minuten Schichtwechsel. Zettel mit S (Schreibstube) oder D (Druckerei) und Gruppennummer zusammenlegen, Bausteine mischen, Hände abwischen.\nStartet die zweite Schicht mit 7 Minuten.",
+    "lehrer": "Startet den Timer: 7 Minuten erste Schicht.\nDruckereien: „Erst setzen, dann ein Probedruck, dann die Auflage.“ Fragt nach dem Probedruck: „Lest laut, was da steht. Was müsst ihr ändern?“ Gibt Gruppen, die nach 4 Minuten noch nicht drucken, die Setzkarte für alle Zeilen.\nSchreibstuben: „Nur fehlerfreie, gut lesbare Zettel zählen.“\nNach 7 Minuten: 2 Minuten Schichtwechsel. Zettel mit S (Schreibstube) oder D (Druckerei) und Gruppennummer zusammenlegen, frisch bedruckte Zettel dabei nur nebeneinander auf Zeitungspapier trocknen lassen, Bausteine mischen, Hände abwischen.\nStartet die zweite Schicht mit 7 Minuten.",
     "kinder": "Schreiben in der Schreibstube Zettel um Zettel ab und legen sie auf den Gruppenstapel.\nSetzen in der Druckerei: Jedes Kind übernimmt eine Zeile, das vierte Kind prüft und richtet die Farbe her.\nMachen einen Probedruck, lesen ihn, tauschen Bausteine.\nDrucken dann mit verteilten Handgriffen.\nTauschen die Werkstatt und beginnen neu.",
     "medien": [
      {
@@ -307,7 +307,7 @@
    "erT": ""
   },
   "ziele": [
-   "Der Schüler kann beim Setzen in der Druckerei seitenrichtig eine Zeile aus beweglichen Buchstaben zusammensetzen.",
+   "Der Schüler kann beim Setzen in der Druckerei in der richtigen Reihenfolge für den Abdruck eine Zeile aus beweglichen Buchstaben zusammensetzen.",
    "Der Schüler kann an den Blättern beider Werkstätten an zwei Merkmalen die gedruckten mit den geschriebenen Zetteln vergleichen.",
    "Der Schüler kann am Beispiel einer vollen Buchseite mit eigenen Worten erklären, wann sich das Setzen lohnt.",
    "Der Schüler kann aus der Sicht eines Menschen von damals mit einem Grund eine Folge des Buchdrucks bewerten."

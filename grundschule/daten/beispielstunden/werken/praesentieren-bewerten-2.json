@@ -136,7 +136,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Spielt mit einem Kind zuerst das magere Interview, dann das gute (Texte in den Notizen) und hält dabei das Boot aus der Geschichte oder ein anderes Werkstück hoch.\nFragt: „Was weißt du nach dem ersten Gespräch? Was nach dem zweiten?“\nFragt: „Welche Frage hat die Panne herausgelockt?“\nNennt das Ziel: „Heute seid ihr Reporter. Pannen sind erwünscht, denn an ihnen sieht man, wie ihr gearbeitet habt.“",
+    "lehrer": "Spielt mit einem Kind zuerst das magere Interview, dann das gute (Texte in den Notizen) und hält dabei ein kleines Holzboot oder ein anderes Werkstück hoch.\nFragt: „Was weißt du nach dem ersten Gespräch? Was nach dem zweiten?“\nFragt: „Welche Frage hat die Panne herausgelockt?“\nNennt das Ziel: „Heute seid ihr Reporter. Pannen sind erwünscht, denn an ihnen sieht man, wie ihr gearbeitet habt.“",
     "kinder": "Hören beide Gespräche.\nVergleichen: „Beim ersten weiß man nur, dass es gut war“, „Beim zweiten erfährt man, was schiefging und wie es gelöst wurde“.\nWiederholen die Frage „Was war schwierig?“.",
     "medien": [
      {
@@ -191,7 +191,7 @@
      4
     ],
     "lehrer": "Verteilt den Reporterblock und erklärt den Sendeplan auf dem Blatt.\nSagt: „Erst 3 Minuten: Schau dein Werkstück an und finde eine Panne. Keine gehabt? Dann nimm eine Stelle, bei der du lange überlegt hast.“\nStellt den Timer für Runde 1 und Runde 2 je 3 Minuten, danach 2 Minuten Generalprobe.\nHört bei stillen Paaren mit und gibt eine Nachfrage vor: „Wo genau sieht man das?“",
-    "kinder": "Suchen am Werkstück ihre Panne und notieren ein Stichwort zur Lösung.\nKind A fragt, Kind B antwortet und zeigt die Stelle, Kind A schreibt Stichworte. Dann wird getauscht.\nWählen aus, welche zwei Fragen in die Sendung kommen, und sprechen ihre Ein-Minuten-Reportage einmal durch.",
+    "kinder": "Suchen am Werkstück ihre Panne und notieren ein Stichwort zur Lösung auf der Rückseite des Blatts.\nKind A fragt, Kind B antwortet und zeigt die Stelle, Kind A schreibt Stichworte. Dann wird getauscht.\nWählen aus, welche zwei Fragen in die Sendung kommen, und sprechen ihre Ein-Minuten-Reportage einmal durch.",
     "medien": [
      {
       "typ": "blatt",

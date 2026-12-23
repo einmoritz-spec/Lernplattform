@@ -197,8 +197,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Erklärt die Grenze: „Der Ranzen soll höchstens 10 % des Körpergewichts wiegen. Wer 30 kg wiegt: 30 durch 10, also 3 kg.“\nSagt: „Niemand wird gewogen. Jedes Team rechnet mit seinem Beispielkind.“\nMacht das Wiegen an der Kofferwaage vor und liest 0,1 kg als 100 g.\nTeilt je zwei Teams eine Waage zu und gibt dem wartenden Team den Auftrag: „Packt aus und sortiert: heute gebraucht oder nicht.“",
-    "kinder": "Rechnen die Grenze ihres Beispielkindes aus oder lesen sie auf der Karte.\nVerteilen: Ranzen hängen, ablesen, eintragen, und wechseln reihum.\nWiegen jeden Ranzen und tragen ihn auf dem eigenen Prüfbogen ein.\nSortieren in zwei Stapel. Privates bleibt im Ranzen.\nErweitert rechnet die Grenze und beginnt, sobald der eigene Ranzen gewogen ist, die Packliste.",
+    "lehrer": "Erklärt die Grenze: „Der Ranzen soll höchstens 10 % des Körpergewichts wiegen. Wer 30 kg wiegt: 30 durch 10, also 3 kg.“\nSagt: „Niemand wird gewogen. Jedes Team rechnet mit seinem Beispielkind.“\nMacht das Wiegen an der Kofferwaage vor und liest 0,1 kg als 100 g.\nTeilt je zwei Teams eine Waage zu und gibt dem wartenden Team den Auftrag: „Schaut in euren Ranzen und schreibt auf, was ihr heute nicht braucht. Nehmt noch nichts heraus.“",
+    "kinder": "Rechnen die Grenze ihres Beispielkindes aus oder lesen sie auf der Karte.\nVerteilen: Ranzen hängen, ablesen, eintragen, und wechseln reihum.\nWiegen jeden Ranzen und tragen ihn auf dem eigenen Prüfbogen ein.\nSchreiben vor oder nach dem Wiegen auf, was heute nicht gebraucht wird. Privates bleibt im Ranzen.\nErweitert rechnet die Grenze und beginnt, sobald der eigene Ranzen gewogen ist, die Packliste.",
     "medien": [
      {
       "typ": "blatt",

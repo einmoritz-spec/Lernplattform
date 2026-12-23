@@ -138,7 +138,7 @@
      2
     ],
     "lehrer": "Gibt jeder Vierergruppe zwei Bücher, je eine Seite ist mit einem Klebezettel markiert.\nErklärt die Rollen: Vorlesen, Zeigen, Legen, Sprechen. Beim zweiten Buch wandern die Rollen.\nSagt: „Seht euch Titelbild, Bilder und die Seite an. Legt erst, wenn ihr eine Stelle gefunden habt.“\nHilft beim Vorlesen und fragt: „Wo genau seht ihr das?“",
-    "kinder": "Betrachten Titelbild und Bilder, lesen die markierte Seite.\nSuchen die Beweisstelle und entscheiden.\nLegen das Buch mit ihrem Gruppenzettel in einen Reifen oder in die Mitte.\nNennen schnelle Gruppen auf der Rückseite des Zettels eine zweite Stelle.",
+    "kinder": "Betrachten Titelbild und Bilder, lesen die markierte Seite.\nSuchen die Beweisstelle und entscheiden.\nLegen das Buch mit ihrem Gruppenzettel in einen Reifen oder in die Mitte.\nSchnelle Gruppen suchen eine zweite Stelle und notieren die Seitenzahl auf der Rückseite des Zettels.",
     "medien": [
      {
       "typ": "frei",

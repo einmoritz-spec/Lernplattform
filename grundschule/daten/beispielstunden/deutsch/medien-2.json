@@ -195,8 +195,8 @@
      1,
      4
     ],
-    "lehrer": "Gibt jeder Vierergruppe eine Szenenkarte verdeckt: „Verratet sie niemandem.“\nVerteilt Ämter: Regie, Geräusch 1, Geräusch 2, Sprecher.\nStellt die Geräuschekiste auf jeden Tisch.\nFragt an den Tischen: „Woran hört man, wo ihr seid? Wo braucht es eine Pause?“",
-    "kinder": "Lesen ihre Szenenkarte zweimal leise.\nProbieren kurz Geräusche aus und tragen jeden Moment in den Plan ein: was passiert, wer spricht was, welches Geräusch, wie laut.\nErfinden eigene Sätze dazu. Jedes Kind bekommt mindestens einen Satz oder Ruf.",
+    "lehrer": "Gibt jeder Vierergruppe eine Szenenkarte verdeckt: „Verratet sie niemandem.“\nVerteilt Ämter: Regie, Geräusch 1, Geräusch 2, Sprecher.\nStellt die Geräuschekiste auf jeden Tisch und legt je Gruppe einen Geräuschplan dazu: „Die Regie schreibt. Die Geräuschemacher zeichnen ihre Zeichen ein.“\nFragt an den Tischen: „Woran hört man, wo ihr seid? Wo braucht es eine Pause?“",
+    "kinder": "Lesen ihre Szenenkarte zweimal leise.\nProbieren kurz Geräusche aus und tragen jeden Moment in den gemeinsamen Plan ein: was passiert, wer spricht was, welches Geräusch, wie laut.\nErfinden eigene Sätze dazu. Jedes Kind bekommt mindestens einen Satz oder Ruf.",
     "medien": [
      {
       "typ": "frei",
@@ -225,7 +225,7 @@
      "Szenenkarte, Geräuschekiste, Beispielzeile an der Tafel",
      "Fertig, wenn alle Momente im Plan stehen.",
      "Regie liest den Plan vor, jeder weiß seinen Einsatz.",
-     "Geräuschplan, ein Blatt je Kind"
+     "Geräuschplan, ein Blatt je Gruppe"
     ]
    },
    {
@@ -395,7 +395,7 @@
     "kommentarAp": "Jede Gruppe hört, dass etwas von ihr im Kopf der anderen geblieben ist."
    }
   ],
-  "material": "Zum Vormachen: Tuch, Backblech, 250 g Reis, 1 Bogen Butterbrotpapier, 2 Holzklötze\n6 Geräuschekisten, je: Becher mit Reis, flacher Karton oder Blech, 2 Holzklötze, 2 leere Joghurtbecher, 1 Bogen Butterbrotpapier, 1 Bogen Zeitungspapier, Löffel und Becher aus Metall\n6 Szenenkarten (Text in den Notizen)\nBlatt „Unser Geräuschplan“ für jedes Kind\nTuch über zwei Stühlen oder Kartenständer, Tafel, Bleistifte\nWahlweise 1 Tablet zum Aufnehmen (nur mit Einverständnis)\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
+  "material": "Zum Vormachen: Tuch, Backblech, 250 g Reis, 1 Bogen Butterbrotpapier, 2 Holzklötze\n6 Geräuschekisten, je: Becher mit Reis, flacher Karton oder Blech, 2 Holzklötze, 2 leere Joghurtbecher, 1 Bogen Butterbrotpapier, 1 Bogen Zeitungspapier, Löffel und Becher aus Metall\n6 Szenenkarten (Text in den Notizen)\nBlatt „Unser Geräuschplan“, 1 je Gruppe (6 Stück)\nTuch über zwei Stühlen oder Kartenständer, Tafel, Bleistifte\nWahlweise 1 Tablet zum Aufnehmen (nur mit Einverständnis)\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Stimme, Geräusch und Pause erzählen das, was man sonst sehen würde.\n– Ein Geräuschplan hält fest, wer wann klingt. Die Zuhörenden sind der Prüfstein.\n\nSzenenkarten (je drei Momente, Sätze erfinden die Kinder selbst dazu)\n– 1 Gewitter am Zeltplatz: Wind kommt auf. Tropfen fallen aufs Zelt. Es donnert, alle kriechen hinein.\n– 2 Nachts im Schulhaus: Eine Uhr tickt. Schritte auf der Treppe. Es ist der Hausmeister mit seinem Pausenbrot.\n– 3 Morgens in der Küche: Ein Wecker klingelt. Etwas brutzelt in der Pfanne. Das Müsli läuft in der Schüssel über.\n– 4 Im Wald: Schritte im Laub. Ein Specht klopft. Plötzlich Regen.\n– 5 Am Lagerfeuer: Das Feuer knistert. Eine Eule ruft. Jemand erschrickt und lacht dann.\n– 6 Auf dem Reiterhof: Ein Pferd trabt heran. Ein Tor quietscht. Das Pferd schnaubt und wird gelobt.\n\nVorher ausprobieren\n– Reis langsam auf das Blech rieseln: Es muss wie Regen klingen. Butterbrotpapier sanft knittern: wie Feuer. Joghurtbecher im Wechsel aufsetzen: wie Hufe. Blech oder Karton schütteln: wie Donner. Klingt etwas nicht, ein anderes Material nehmen.\n\nDifferenzierung\n– Basis: Geräuschemacher, zeichnet Zeichen in die Spalte „Geräusch“ (Tropfen, Fuß, Blitz), ein kurzer Ruf genügt.\n– Erweitert: Regie, legt Lautstärke und Pausen fest und sagt, ob eine Erzählstimme nötig ist.\n– Ämter: Geräusch 1 und 2 sprechen auch je einen Satz oder Ruf, die Regie ebenfalls.\n– Sprache: Sätze in Familiensprachen sind möglich, die Stimme verrät das Gefühl.\n\nWenn die Zeit knapp wird\n– Nur zwei Momente je Szene. Beim Nachbessern entfällt das Vorspielen, die Regie prüft allein.\n\nSicherheit\n– Reis bleibt im Becher oder auf dem Blech und kommt nicht in Mund oder Ohren. Verschütteten Reis sofort aufkehren, Rutschgefahr.\n– Nichts direkt am Ohr anderer Kinder schlagen oder rufen.",
   "sachanalyse": "Hören als Teil des Deutschunterrichts\n– Hörspiele, Hörbücher und Podcasts zählen zu den Texten, mit denen sich der Deutschunterricht befasst [[kmkdp22 18]]\n– Hörspiele gehören zu den Medienerfahrungen, die viele Kinder schon mitbringen [[lpdth26 26]]\n– Kinder vergleichen dieselbe Geschichte in verschiedenen Medien, etwa ein Märchen als Buch und als Film [[kmkdp22 19]]\nGestalten und veröffentlichen\n– Ton gehört neben Bild, Wort und Abbildung zu den Gestaltungsmitteln [[lpdlsa26 30]]\n– Zu den eigenen Produkten der Kinder gehören Podcasts und szenische Lesungen [[lpdlsa26 30]]\n– Wer eigene Produkte veröffentlicht, muss auf Datenschutz achten [[lpdth26 22]]\n– Auch das Urheberrecht ist beim Veröffentlichen zu beachten [[lpdth26 22]]\nNachdenken über Medien\n– Kinder beschreiben ihre Erfahrungen mit digitalen Formaten und setzen sich kritisch damit auseinander [[kmkdp22 19]]",
   "lernvoraussetzungen": "Die Kinder kennen Hörspiele aus ihrem Alltag, lesen kurze Szenenkarten und notieren Stichwörter. Gruppenarbeit mit Ämtern ist ihnen bekannt oder wird an der Tafel erklärt.",

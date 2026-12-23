@@ -130,7 +130,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Geht wortlos quer durch den Raum und schreibt „laufen“ an.\nGeht dann suchend hin und her, dreht sich, zuckt mit den Schultern und schreibt „sich verlaufen“ darunter.\nFragt: „Was war anders? Nur drei Buchstaben sind neu.“\nUmkreist „ver“: „Dieser Baustein vorn heißt Vorsilbe. Was tut er mit dem Wort?“",
+    "lehrer": "Geht wortlos quer durch den Raum und schreibt „laufen“ an.\nGeht dann suchend hin und her, dreht sich, zuckt mit den Schultern und schreibt „sich verlaufen“ darunter.\nFragt: „Was war anders? Vorn am Wort sind nur drei Buchstaben neu.“\nUmkreist „ver“: „Dieser Baustein vorn heißt Vorsilbe. Was tut er mit dem Wort?“",
     "kinder": "Beobachten und rufen „Laufen!“.\nRaten: „Du hast etwas gesucht.“ „Du kommst nicht an.“\nVergleichen: „Beim Verlaufen geht man falsch.“\nNennen weitere Wörter mit „ver“, zum Beispiel „verstecken“ oder „vergessen“.",
     "medien": [
      {
@@ -156,8 +156,8 @@
      1,
      3
     ],
-    "lehrer": "Würfelt groß: „2 und 1“. Zeigt in der Tabelle: zer, laufen.\nFragt: „Gibt es zerlaufen? Wer kann es mit einem Satz beweisen?“\nWürfelt „2 und 3“: zerkommen. „Und jetzt? Wir schlagen nach, sonst: noch nicht.“\nErklärt die vier Rollen und die Zweifelkarte: Wer zweifelt, legt sie hin, dann entscheiden Satz und Wörterbuch.",
-    "kinder": "Lesen die Bausteine ab.\nBeweisen: „Das Eis zerläuft in der Sonne.“\nZweifeln und schlagen nach, „zerkommen“ steht nicht drin.\nWiederholen die Rollen: Würfeln, Satz sagen, Prüfen, Schreiben.",
+    "lehrer": "Würfelt groß: „2 und 1“. Zeigt in der Tabelle von Blatt B: zer, laufen.\nFragt: „Gibt es zerlaufen? Wer kann es mit einem Satz beweisen?“\nWürfelt „2 und 5“: zerkaufen. „Und jetzt? Wir schlagen nach, sonst: noch nicht.“\nErklärt die vier Rollen und die Zweifelkarte: Wer zweifelt, legt sie hin, dann entscheiden Satz und Wörterbuch.",
+    "kinder": "Lesen die Bausteine ab.\nBeweisen: „Das Eis zerläuft in der Sonne.“\nZweifeln und schlagen nach, „zerkaufen“ steht nicht drin.\nWiederholen die Rollen: Würfeln, Satz sagen, Prüfen, Schreiben.",
     "medien": [
      {
       "typ": "frei",
@@ -190,7 +190,7 @@
      1,
      3
     ],
-    "lehrer": "Teilt Blatt A an zwei Basisgruppen, Blatt B an vier Gruppen aus, dazu Würfel, Zweifelkarte, Wörterbuch.\nStellt den Timer. Geht herum und fragt: „Was bedeutet dein Wort? Sag einen Satz.“\nLässt bei Streit beide Sätze sagen, dann nachschlagen; fehlt das Wort, gilt: „noch nicht“.\nRuft nach 10 Minuten: „Sucht euch jetzt ein Wort, das es noch nicht gibt.“",
+    "lehrer": "Teilt Blatt A an zwei Basisgruppen, Blatt B an vier Gruppen aus, dazu Würfel, Zweifelkarte, Wörterbuch.\nStellt den Timer. Geht herum und fragt: „Was bedeutet dein Wort? Sag einen Satz.“\nLässt bei Streit beide Sätze sagen, dann nachschlagen. Kleine Wörterbücher führen nicht jedes Wort: Fehlt es dort, hilft die Lösungsliste in den Notizen.\nRuft nach 10 Minuten: „Sucht euch jetzt ein Wort, das es noch nicht gibt. Habt ihr keins gewürfelt? Dann stellt eine Vorsilbe vor einen eigenen Stamm, zum Beispiel lachen oder schlafen.“",
     "kinder": "Legen die Rollen fest und würfeln.\nBilden das Wort, sagen den Satz oder sagen „noch nicht“.\nZweifeln, prüfen im Wörterbuch, tragen das Wort in die Tabelle ein.\nWechseln nach jeder Runde im Uhrzeigersinn die Rollen. Schnelle Gruppen (B) bauen Nachsilbenwörter.",
     "medien": [
      {
@@ -225,7 +225,7 @@
      "Würfelt, baut das Wort, prüft es und schreibt es mit Satz in die Tabelle.",
      "In der Vierergruppe mit wechselnden Rollen.",
      "Würfeltabelle, Handzeichen, Wörterbuch",
-     "Fertig, wenn eure Tabelle voll ist und ein Wort mit „noch nicht“ dabei ist.",
+     "Fertig, wenn eure Tabelle voll ist. Sucht dann ein Wort mit „noch nicht“.",
      "Zweifelkarte, Beweissatz, Wörterbuch",
      "Würfelt und prüft Wörter."
     ]
@@ -245,8 +245,8 @@
      4,
      2
     ],
-    "lehrer": "Sagt: „Jetzt erfindest du den Sinn. Was bedeutet dein Noch-nicht-Wort?“\nZeigt am Muster „zerkommen“: erklären, Beispielsatz, Zeichnung.\nHilft mit dem Satzanfang „So …, dass …“ und fragt: „Was macht deine Vorsilbe?“\nLässt die letzten 3 Minuten an drei Nachbartischen Lexikonseiten lesen.",
-    "kinder": "Wählen ein „noch nicht“-Wort ihrer Gruppe.\nSchreiben die Erklärung und zeichnen.\nPrüfen: Passt die Erklärung zur Vorsilbe?\nLesen andere Einträge und raten beim Zeichnen das Wort.",
+    "lehrer": "Sagt: „Jetzt erfindest du den Sinn. Was bedeutet dein Noch-nicht-Wort?“\nZeigt am Muster „zerkaufen“ an der Tafel: „So viel kaufen, dass das Geld in Stücke geht. Ich zerkaufe mein Taschengeld.“ Dazu eine kleine Zeichnung.\nHilft mit dem Satzanfang „So …, dass …“ und fragt: „Was macht deine Vorsilbe?“\nLässt die letzten 3 Minuten an drei Nachbartischen Lexikonseiten lesen.",
+    "kinder": "Wählen ein „noch nicht“-Wort ihrer Gruppe.\nSchreiben die Erklärung und zeichnen.\nPrüfen: Passt die Erklärung zur Vorsilbe?\nVerdecken ihr Wort mit der Hand. Andere Kinder lesen Erklärung und Zeichnung und raten das Wort.",
     "medien": [
      {
       "typ": "blatt",
@@ -266,10 +266,10 @@
     "kommentar": "Eine Bedeutung zu erfinden gelingt nur, wenn die Kinder wissen, was die Vorsilbe oft ausdrückt. So wird das Wissen angewendet.",
     "kommentarAp": "Fantasie ist ausdrücklich erwünscht, falsche Erfindungen gibt es nicht. Der Rundgang würdigt jede Seite.",
     "auftrag": [
-     "8 Minuten",
+     "6 Minuten",
      "Schreibt und zeichnet euren Lexikoneintrag.",
      "Allein, Ideen dürfen in der Gruppe kommen.",
-     "Muster „zerkommen“ an der Tafel",
+     "Muster „zerkaufen“ an der Tafel",
      "Fertig, wenn Wort, Erklärung und ein Satz oder Bild da sind.",
      "Ein anderes Kind liest und erklärt das Wort zurück.",
      "Erfindet einen Eintrag."
@@ -306,8 +306,8 @@
     "kommentarAp": "Das Raten der erfundenen Wörter gibt der Stunde einen heiteren Abschluss und beteiligt alle."
    }
   ],
-  "material": "6 Gruppen zu 4: 2 Gruppen Blatt A (Basis), 4 Gruppen Blatt B (Erweitert); je Kind 1 Blatt; die Tabelle führt die Gruppe auf einem Blatt, das mit der Rolle Schreiben wandert, den Lexikoneintrag schreibt jedes Kind auf sein eigenes\nJe Gruppe 2 Würfel in zwei Farben (Würfel 1 Vorsilbe, Würfel 2 Stamm), 1 Zweifelkarte (rote Karte mit „?“), 1 Kinderwörterbuch\n1 Wörterbuch zum Vormachen, Buntstifte, Tafel, Timer und Lautstärke-Anzeige der App",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Vorsilbe verändert die Bedeutung, der Stamm hält die Familie zusammen.\n– „Gibt es“ entscheidet zuerst der Satz, dann das Wörterbuch. Fehlt ein Wort dort, heißt es „noch nicht“.\nLösungen Blatt A (3 mal 3)\n– laufen: verlaufen, zerlaufen, entlaufen. fallen: verfallen, zerfallen, entfallen. kommen: verkommen, entkommen; „zerkommen“ gibt es nicht.\nLösungen Blatt B\n– laufen: verlaufen, zerlaufen, entlaufen, belaufen, erlaufen. fallen: verfallen, zerfallen, entfallen, befallen.\n– kommen: verkommen, entkommen, bekommen. stehen: verstehen, entstehen, bestehen, erstehen.\n– kaufen: verkaufen, erkaufen. ziehen: verziehen, entziehen, beziehen, erziehen.\n– Meist „noch nicht“: erfallen, zerkommen, erkommen, zerstehen, zerkaufen, entkaufen, bekaufen, zerziehen.\n– Seltene Wörter (erlaufen, erstehen, belaufen) gelten mit Satz: „Er erläuft sich den Sieg.“ „Ich erstehe eine Karte.“\nDifferenzierung\n– Basis (Blatt A): drei Vorsilben mit Handzeichen, drei Stämme; Wort erst vorspielen, dann erklären.\n– Erweitert (Blatt B): fünf Vorsilben, sechs Stämme, Würfel 6 = freie Wahl; Nachsilben -ung, -lich, -bar mit Wortart.\n– Sprache: Vorsilbenwörter vorspielen (zerreißen, entkommen); „sich“ als Wort für die eigene Person am Beispiel „ich verlaufe mich“ zeigen.\n– Alle Rollen wechseln, auch wer schwer schreibt, sagt den Satz; Schreiben darf das Partnerkind übernehmen.\nWenn die Zeit knapp wird\n– Spiel nach 10 Minuten beenden; der Lexikoneintrag wird nur mündlich erfunden.",
+  "material": "6 Gruppen zu 4: 2 Gruppen Blatt A (Basis), 4 Gruppen Blatt B (Erweitert); je Kind 1 Blatt; die Tabelle führt die Gruppe auf einem Blatt, das mit der Rolle Schreiben wandert, den Lexikoneintrag schreibt jedes Kind auf sein eigenes\nJe Gruppe 2 Würfel in zwei Farben (Würfel 1 Vorsilbe, Würfel 2 Stamm), 1 Zweifelkarte (rote Karte mit „?“), 1 Kinderwörterbuch\n1 Wörterbuch zum Vormachen, 2 große Würfel (oder Würfelbilder), Dokumentenkamera, 3 Smiley-Karten je Kind (oder Fingerzeichen), Buntstifte, Tafel, Timer und Lautstärke-Anzeige der App",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Vorsilbe verändert die Bedeutung, der Stamm hält die Familie zusammen.\n– „Gibt es“ prüfen zuerst der Satz, dann das Wörterbuch. Findet sich beides nicht, heißt es „noch nicht“. Kleine Wörterbücher führen nicht jedes Wort, dann gilt die Liste unten.\nLösungen Blatt A (3 mal 3)\n– laufen: verlaufen, zerlaufen, entlaufen. fallen: verfallen, zerfallen, entfallen. kommen: verkommen, entkommen; „zerkommen“ gibt es nicht. Gruppen ohne Noch-nicht-Wort stellen eine Vorsilbe vor einen eigenen Stamm, zum Beispiel „entlachen“.\nLösungen Blatt B\n– laufen: verlaufen, zerlaufen, entlaufen, belaufen, erlaufen. fallen: verfallen, zerfallen, entfallen, befallen.\n– kommen: verkommen, entkommen, bekommen. stehen: verstehen, entstehen, bestehen, erstehen.\n– kaufen: verkaufen, erkaufen. ziehen: verziehen, entziehen, beziehen, erziehen.\n– Meist „noch nicht“: erfallen, zerkommen, erkommen, zerstehen, zerkaufen, entkaufen, bekaufen, zerziehen.\n– Seltene Wörter (erlaufen, erstehen, belaufen) gelten mit Satz: „Er erläuft sich den Sieg.“ „Ich erstehe eine Karte.“ „Die Kosten belaufen sich auf fünf Euro.“\nDifferenzierung\n– Basis (Blatt A): drei Vorsilben mit Handzeichen, drei Stämme; Wort erst vorspielen, dann erklären.\n– Erweitert (Blatt B): fünf Vorsilben, sechs Stämme, Würfel 6 = freie Wahl; Nachsilben -ung, -lich, -bar mit Wortart.\n– Sprache: Vorsilbenwörter vorspielen (zerreißen, entkommen); „sich“ als Wort für die eigene Person am Beispiel „ich verlaufe mich“ zeigen.\n– Alle Rollen wechseln, auch wer schwer schreibt, sagt den Satz; Schreiben darf das Partnerkind übernehmen.\nWenn die Zeit knapp wird\n– Spiel nach 10 Minuten beenden; der Lexikoneintrag wird nur mündlich erfunden.",
   "sachanalyse": "Vorsilben an Verben\n– Präfixe bei Verben sind er-, ver-, zer-, ent-, miss-, be- und ge-, zum Beispiel erleben, zerreißen, enttäuschen [[gsg 79]]\n– Präfixe sind vorangestellte Wortbausteine, die nicht alleine stehen können [[gsg 78]]\n– Seine Endung verändert das Verb je nach Konjugation, Endungen sind zum Beispiel -e, -st, -t und -en [[gsg 126–127]]\nWeitere Wege der Ableitung\n– Die Methoden der Wortbildung werden vielfach gemischt, zum Beispiel er-find-er-isch [[gsg 78]]\n– Mit -ung, -er oder -ei werden aus Verben Nomen, zum Beispiel Rechnung und Maler [[gsg 80]]\n– Mit -bar, -lich, -sam oder -isch werden aus Verben Adjektive, zum Beispiel brauchbar und beweglich [[gsg 81]]\n– Manche Ableitungen wechseln nur die Wortart, zum Beispiel rufen und der Ruf [[gsg 82]]\nSpielen mit Wörtern\n– Kinder können nach Vorgaben neue, auch unsinnige Wörter erfinden [[mmg 9]]",
   "lernvoraussetzungen": "Die Kinder kennen Verben in der Grundform und haben Wörter schon in Stamm und Endung zerlegt. Ein Kinderwörterbuch haben sie benutzt, noch nicht immer sicher. Würfelspiele in Gruppen mit wechselnden Rollen sind ihnen vertraut.",
   "lv": {
@@ -523,7 +523,7 @@
     {
      "typ": "kasten",
      "titel": "Weiterbauen mit Nachsilben",
-     "text": "**-ung** macht oft ein Nomen: erfinden, die Erfindung\n**-lich** und **-bar** machen oft ein Adjektiv: zerbrechen, zerbrechlich",
+     "text": "**-ung** macht oft ein Nomen: erfinden, die Erfindung\n**-lich** und **-bar** machen oft ein Adjektiv: zerbrechlich, bezahlbar",
      "stil": "tipp"
     },
     {

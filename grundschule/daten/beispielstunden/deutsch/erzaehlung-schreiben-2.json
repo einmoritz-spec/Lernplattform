@@ -37,7 +37,7 @@
      "subj": "Die Schülerinnen und Schüler",
      "bed": "nach dem Vorlesen der Geschichte",
      "mass": "vollständig",
-     "inhalt": "die drei offenen Fragen der Geschichte",
+     "inhalt": "die drei offenen Fragen",
      "op": "benennen"
     },
     "th": [
@@ -186,7 +186,7 @@
      1,
      3
     ],
-    "lehrer": "Teilt das Blatt aus: „Auf der ersten Seite steht die Geschichte zum Nachlesen. Darunter plant ihr für jeden Faden eine Idee in Stichwörtern.“\nHolt die Basis-Kinder an einen Tisch, gibt jedem drei kurze Fäden: „Erzähl mir deinen Schluss. Bei jeder Antwort machst du einen Knoten.“\nFragt bei den anderen nach: „Welche Spur benutzt du?“",
+    "lehrer": "Teilt das Blatt aus: „Auf der ersten Seite steht die Geschichte zum Nachlesen. Darunter plant ihr für jeden Faden eine Idee in Stichwörtern.“\nHolt die Basis-Kinder an einen Tisch, gibt jedem drei kurze Fäden: „Erzählt euch zu zweit euren Schluss. Bei jeder Antwort macht ihr einen Knoten.“ Hört reihum bei den Paaren zu.\nFragt bei den anderen nach: „Welche Spur benutzt du?“",
     "kinder": "Lesen die Stellen mit den Spuren noch einmal.\nTragen zu jedem Faden Stichwörter ein und ergänzen, wie Amira sich am Ende fühlt.\nBasis: erzählen den Schluss zuerst mit den Fäden in der Hand und knoten.\nTippen zum Schluss ihr Partnerkind an und zeigen auf die drei Zeilen: „Fehlt ein Knoten?“",
     "medien": [
      {
@@ -250,7 +250,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Sagt: „Die Geschichte ist in der Vergangenheit erzählt. Schreib so weiter: Mama kam heim.“\nGibt Basis-Kindern die Satzanfang-Karte, Erweitert den Hinweis-Streifen (Notizen).\nSorgt für Ruhe, liest mit und fragt leise: „Welchen Knoten machst du gerade?“, „Was denkt Amira jetzt?“\nSagt nach 20 Minuten an: „Noch fünf Minuten. Jetzt den gelben Faden prüfen.“",
+    "lehrer": "Sagt: „Die Geschichte ist in der Vergangenheit erzählt. Schreib nach dem Satz ‚Mama kam heim.‘ weiter.“\nGibt Basis-Kindern die Satzanfang-Karte, Erweitert den Hinweis-Streifen (Notizen).\nSorgt für Ruhe, liest mit und fragt leise: „Welchen Knoten machst du gerade?“, „Was denkt Amira jetzt?“\nSagt nach 20 Minuten an: „Noch fünf Minuten. Jetzt den gelben Faden prüfen.“",
     "kinder": "Schreiben ihren Schluss unter Aufgabe 2, mindestens acht Sätze, Basis mindestens vier.\nHaken im Fadenplan ab, was schon erzählt ist.\nErweitert: schreiben auf den Streifen den Hinweis und nach welchem Satz er in die Geschichte gehört.\nSchnelle geben dem Schluss eine Überschrift und lesen ihn sich flüsternd vor.",
     "medien": [
      {
@@ -424,7 +424,7 @@
    "erT": ""
   },
   "ziele": [
-   "Die Schülerinnen und Schüler können nach dem Vorlesen der Geschichte vollständig die drei offenen Fragen der Geschichte benennen.",
+   "Die Schülerinnen und Schüler können nach dem Vorlesen der Geschichte vollständig die drei offenen Fragen benennen.",
    "Die Schülerinnen und Schüler können mit den drei Prüffragen begründet angebotene Schlüsse beurteilen.",
    "Die Schülerinnen und Schüler können mit Hilfe des Fadenplans passend zu allen drei offenen Fragen einen eigenen Schluss im Präteritum schreiben.",
    "Die Schülerinnen und Schüler können in der Schluss-Prüfstelle an mindestens einer Stelle den eigenen Schluss überarbeiten."
@@ -491,8 +491,8 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "**Mein Schluss:** Schreibe weiter. Knote alle drei Fäden fest. Die Geschichte geht so weiter: „Mama kam heim.“",
-     "loesung": "Beispiel: Amira kniete sich zu Milo. „Weißt du, wo Krümel ist?“, fragte sie leise. Milo zeigte auf den Rucksack. Dort knabberte Krümel Haferflocken. Dann erzählte Amira Mama alles. Sie war erleichtert.",
+     "anw": "**Mein Schluss:** Schreibe weiter. Knote alle drei Fäden fest. Beginne nach dem Satz „Mama kam heim.“",
+     "loesung": "Beispiel: Amira kniete sich zu Milo. „Weißt du, wo Krümel ist?“, fragte sie leise. Milo zeigte auf den Rucksack. „Ich wollte mit ihm wandern gehen“, flüsterte er. Dort knabberte Krümel Haferflocken. Dann erzählte Amira Mama alles. Sie war erleichtert.",
      "niveau": 0,
      "z": 26,
      "lin": "4"

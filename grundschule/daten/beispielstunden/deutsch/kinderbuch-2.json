@@ -48,7 +48,7 @@
     "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
     "diff": {
      "an": true,
-     "basis": "zu einem Gegenstand auf blauer Karte: Zeichnung, ein Satz und Seitenzahl",
+     "basis": "zu einem Gegenstand auf blauer Karte: Zeichnung, ein Satz, Seitenzahl und ein Verweis",
      "erw": "zu einem Gefühl oder Streit auf roter Karte: drei Sätze und mindestens drei Verweise"
     }
    },
@@ -167,7 +167,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Fragt: „Wer oder was ist bisher wichtig? Ein Mensch oder Tier, ein Ort, ein Ding, ein Gefühl oder Streit?“\nOrdnet Zurufe an der Tafel in vier Spalten mit den Kartenfarben.\nLässt auf 12 Stichwörter einigen und teilt jedem Paar eines zu: blaue Karten an Basis-Paare, rote an Erweitert-Paare.",
+    "lehrer": "Fragt: „Wer oder was ist bisher wichtig? Ein Mensch oder Tier, ein Ort, ein Ding, ein Gefühl oder Streit?“\nOrdnet Zurufe an der Tafel in vier Spalten mit den Kartenfarben.\nLässt auf 12 Stichwörter einigen (4 Figuren, 3 Orte, 3 Dinge, 2 Gefühle oder Streit) und teilt jedem Paar eines zu: blaue Karten an Basis-Paare, rote an Erweitert-Paare.",
     "kinder": "Sammeln zu zweit drei Stichwörter.\nRufen sie zu und entscheiden, was sich ähnelt oder nur einmal vorkommt.\nNehmen ihre Karte und sagen dem Nachbarpaar, was darauf kommen könnte.",
     "medien": [
      {
@@ -198,7 +198,7 @@
      2
     ],
     "lehrer": "Schreibt das Kartenmuster an: Stichwort, Erklärung, Seite, „Siehe auch“.\nVerlangt: „Sucht zuerst die Stelle, dann schreibt. Höchstens drei Sätze.“\nErst mit Bleistift auf den Schmierzettel, dann auf die Karte.\nFragt beim Herumgehen: „Wo steht das? Gehört das wirklich zu eurem Stichwort?“\nGibt schnellen Paaren eine Fragezeichenkarte: „Was wollt ihr noch wissen?“",
-    "kinder": "Blättern im gelesenen Teil, legen Klebezettel an Belegstellen.\nSchreiben zuerst den Entwurf, dann die Karte: ein Kind schreibt, das andere diktiert und prüft, dann Wechsel.\nBlau: Zeichnung und ein Satz mit Seite. Gelb und grün: bis drei Sätze. Rot: drei Sätze und drei Verweise.\nNotieren auf der Fragezeichenkarte eine offene Frage.",
+    "kinder": "Blättern im gelesenen Teil, legen Klebezettel an Belegstellen.\nSchreiben zuerst den Entwurf, dann die Karte: ein Kind schreibt, das andere diktiert und prüft, dann Wechsel.\nBlau: Zeichnung, ein Satz mit Seite und ein „Siehe auch“. Gelb und grün: bis drei Sätze. Rot: drei Sätze und drei Verweise.\nNotieren auf der Fragezeichenkarte eine offene Frage.",
     "medien": [
      {
       "typ": "frei",
@@ -307,7 +307,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Packpapier, Klebestreifen, Stecknadeln an der Pinnwand"
+      "name": "Packpapier an der Pinnwand, Klebestreifen"
      },
      {
       "typ": "frei",
@@ -349,8 +349,8 @@
     "kommentarAp": "Der Ausblick macht neugierig auf das Weiterlesen und zeigt, dass das Lexikon weiterwächst."
    }
   ],
-  "material": "Die Klassenlektüre für jedes Kind, gemeinsam gelesen bis etwa zur Hälfte\nMustertext (Notizen), zwei Musterkarten, ein Wollfaden\n12 Karteikarten A5: 4 gelbe (Figur), 3 grüne (Ort), 3 blaue (Ding, für Basis), 2 rote (Gefühl oder Streit, für Erweitert)\n6 weiße Fragezeichenkarten, Schmierzettel, Klebezettel, je Kind ein Klebezettel für die Reflexion, Stifte\nEtwa 3 Meter Packpapier, Klebestreifen, 24 Wollfäden zu je etwa 50 cm\nPrüfliste und Kartenmuster an der Tafel; Werkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Figuren, Orte und Dinge hängen zusammen, und das kann man knapp erklären und am Buch belegen.\n– Vorher: Buch bis zur Hälfte lesen, 12 mögliche Stichwörter mit Seiten selbst notieren.\n\nText zum Vorlesen (Mustertext, Seite 1)\n– „Ada findet auf dem Dachboden eine alte Laterne. An ihrem Griff hängt ein kleiner Schlüssel. Opa Milan wird ganz still, als er ihn sieht. ‚Der gehört zu meiner Kiste‘, sagt er leise. ‚Die habe ich seit zehn Jahren nicht geöffnet.‘ Ada möchte wissen, was darin ist.“\n\nKarten\n– Musterkarte LATERNE: „Die Laterne ist alt und steht auf dem Dachboden. Ada findet sie dort. An ihrem Griff hängt ein Schlüssel. Seite 1. Siehe auch: Schlüssel.“\n– Karte SCHLÜSSEL (gemeinsam, Vorschlag): „Der Schlüssel ist klein. Er passt zu Opas Kiste. Ada findet ihn an der Laterne. Seite 1. Siehe auch: Laterne, Opa Milan.“\n\nPrüfliste\n– 1. Steht das auf der angegebenen Seite?\n– 2. Sind es höchstens drei Sätze?\n– 3. Gibt es „Siehe auch“, und passt es?\n– 4. Ist nichts aus Kapiteln dabei, die noch nicht gelesen sind?\n\nDifferenzierung\n– Basis: blaue Karte zu einem Ding, Zeichnung, ein Satz, Seite; die Lehrkraft legt vorab einen Klebezettel an die passende Stelle.\n– Erweitert: rote Karte zu Gefühl oder Streit mit mindestens drei Verweisen und bis zu drei Fäden.\n– Paare mit ähnlichem Lesestand bilden. Bei ungerader Zahl eine Dreiergruppe.\n\nWenn die Zeit knapp wird\n– Bewegungspause kürzen, die Redaktionsrunde nur mit Fragen 1 und 2. Restliche Fäden folgen in der nächsten Lesestunde.",
+  "material": "Die Klassenlektüre für jedes Kind, gemeinsam gelesen bis etwa zur Hälfte\nMustertext (Notizen), zwei Musterkarten, ein Wollfaden\n12 Karteikarten A5: 4 gelbe (Figur), 3 grüne (Ort), 3 blaue (Ding, für Basis), 2 rote (Gefühl oder Streit, für Erweitert)\n6 weiße Fragezeichenkarten, Schmierzettel, Klebezettel, je Kind ein Klebezettel für die Reflexion, Stifte\nEtwa 3 Meter Packpapier, Klebestreifen, 24 Wollfäden zu je etwa 1,5 m\nPrüfliste und Kartenmuster an der Tafel; Werkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Figuren, Orte und Dinge hängen zusammen, und das kann man knapp erklären und am Buch belegen.\n– Vorher: Buch bis zur Hälfte lesen, 12 mögliche Stichwörter mit Seiten selbst notieren.\n\nText zum Vorlesen (Mustertext, Seite 1)\n– „Ada findet auf dem Dachboden eine alte Laterne. An ihrem Griff hängt ein kleiner Schlüssel. Opa Milan wird ganz still, als er ihn sieht. ‚Der gehört zu meiner Kiste‘, sagt er leise. ‚Die habe ich seit zehn Jahren nicht geöffnet.‘ Ada möchte wissen, was darin ist.“\n\nKarten\n– Musterkarte LATERNE: „Die Laterne ist alt und steht auf dem Dachboden. Ada findet sie dort. An ihrem Griff hängt ein Schlüssel. Seite 1. Siehe auch: Schlüssel.“\n– Karte SCHLÜSSEL (gemeinsam, Vorschlag): „Der Schlüssel ist klein. Er passt zu Opas Kiste. Ada findet ihn an der Laterne. Seite 1. Siehe auch: Laterne, Opa Milan.“\n\nPrüfliste\n– 1. Steht das auf der angegebenen Seite?\n– 2. Sind es höchstens drei Sätze?\n– 3. Gibt es „Siehe auch“, und passt es?\n– 4. Ist nichts aus Kapiteln dabei, die noch nicht gelesen sind?\n\nDifferenzierung\n– Basis: blaue Karte zu einem Ding, Zeichnung, ein Satz, Seite, ein „Siehe auch“; die Lehrkraft legt beim Austeilen mit dem Paar einen Klebezettel an die passende Stelle.\n– Erweitert: rote Karte zu Gefühl oder Streit mit mindestens drei Verweisen und bis zu drei Fäden.\n– Paare mit ähnlichem Lesestand bilden. Bei ungerader Zahl eine Dreiergruppe.\n\nWenn die Zeit knapp wird\n– Bewegungspause kürzen, die Redaktionsrunde nur mit Fragen 1 und 2. Restliche Fäden folgen in der nächsten Lesestunde.",
   "sachanalyse": "Ein Lexikon zum Buch\n– Figuren, wichtige Gegenstände und Orte werden auf Karteikarten knapp erklärt und verweisen aufeinander [[spin10 227]]\n– Figurenplakate sammeln während des Lesens alles, was man über eine Figur erfährt [[spin10 227]]\nLiterarisch lernen\n– Untersucht werden Figuren und ihre Beziehungen, Ort, Zeit, Aufbau und Handlungsschritte [[lpdlsa26 30]]\n– Eigene Deutungen werden mit Textstellen belegt und im literarischen Gespräch ausgetauscht [[kmkdp22 19]]\n– Kinder vergleichen Gelesenes mit eigenen Erfahrungen [[lpdth26 25]]\nLesen und Austausch\n– Kinder berichten über Leseerfahrungen und lesen gemeinsam eine Ganzschrift [[kmkdp22 18–19]]\n– Im Lesetagebuch notieren Kinder Eindrücke, Gedanken, Fragen und Meinungen [[spin10 193]]\n– Das Lesebegleitheft mit vorgegebenen Blättern birgt die Gefahr, dass Lesen zum Abarbeiten wird [[spin10 195]]",
   "lernvoraussetzungen": "Die Kinder lesen altersgemäße Kapitel selbstständig oder mit Unterstützung und können Figuren nennen. Sie haben die Lektüre bis zu diesem Punkt gemeinsam gelesen. Nachschlagen auf einer Seite mit Seitenzahl ist ihnen vertraut.",
   "lv": {

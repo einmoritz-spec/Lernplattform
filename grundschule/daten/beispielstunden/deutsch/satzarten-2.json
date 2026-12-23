@@ -56,9 +56,9 @@
      "subj": "Die Schülerinnen und Schüler",
      "bed": "an den sortierten Fragestreifen",
      "mass": "mit eigenen Worten",
-     "inhalt": "das Wort,",
+     "inhalt": "für beide Fragearten",
      "op": "beschreiben",
-     "nach": "das bei beiden Fragearten vorn steht"
+     "nach": ", welches Wort vorn steht"
     },
     "th": [
      "sach",
@@ -156,7 +156,7 @@
      1,
      2
     ],
-    "lehrer": "Legt zwei Reifen mit den Schildern „Ja oder Nein“ und „mehr verraten“.\nLiest jeden Streifen vor: „Flüstert zu zweit: In welchen Reifen?“\nOrdnet nach Ansage der Kinder. Dann: „Lest nur das erste Wort jedes Streifens. Was fällt euch auf?“\nKreist das Wort ein, hängt die Gruppen an die Tafel: „Vorn steht ein Verb.“ / „Vorn steht ein Fragewort.“ und malt mit den Kindern das Fragezeichen dazu.",
+    "lehrer": "Legt zwei Reifen mit den Schildern „Ja oder Nein“ und „mehr verraten“.\nLiest jeden Streifen vor: „Flüstert zu zweit: In welchen Reifen?“ Die Basis-Paare halten die passende Antwortkarte hoch.\nOrdnet nach Ansage der Kinder. Dann: „Lest nur das erste Wort jedes Streifens. Was fällt euch auf?“\nKreist das Wort ein, hängt die Gruppen an die Tafel: „Vorn steht ein Verb.“ / „Vorn steht ein Fragewort.“ und malt mit den Kindern das Fragezeichen dazu.",
     "kinder": "Entscheiden mit dem Partnerkind und zeigen mit den Fingern auf den Reifen.\nProbieren zum Prüfen die Antwort: „Ist es hart? Ja.“\nEntdecken: „Links fangen die Fragen mit ist, kann, hat an, rechts mit wo, wie, wozu.“\nFahren mit dem Finger ein großes Fragezeichen in die Luft und kleben das Zeichen auf.",
     "medien": [
      {
@@ -232,7 +232,7 @@
      2,
      4
     ],
-    "lehrer": "Zeigt das Plakat mit den Fragen beider Arten und liest zwei vor.\nFragt: „Woran seht ihr, dass es eine Frage ist?“ und „Welche hat euch mehr verraten? Warum?“\nVerwandelt mit den Kindern „Ist es aus Metall?“ in „Woraus ist es?“ und vergleicht die Antworten.\nSichert den Satz: „Ja-Nein-Fragen beginnen meist mit dem Verb, W-Fragen mit einem Fragewort.“\nÖffnet den Sack und lässt jedes Kind auf ein Smiley-Blatt zeigen: „Ich finde eine gute Frage.“",
+    "lehrer": "Zeigt das Plakat mit den Fragen beider Arten und liest zwei vor.\nFragt: „Woran seht ihr, dass es eine Frage ist?“ und „Welche hat euch mehr verraten? Warum?“\nVerwandelt mit den Kindern „Ist es aus Metall?“ in „Woraus ist es?“ und vergleicht die Antworten.\nSichert den Satz: „Ja-Nein-Fragen beginnen meist mit dem Verb, W-Fragen mit einem Fragewort.“\nÖffnet den Sack und lässt jedes Kind auf einen der drei Smileys zeigen: „Ich finde eine gute Frage.“",
     "kinder": "Lesen die Fragen mit steigender Stimme.\nNennen: „Am Ende steht das Fragezeichen, vorn steht wo oder ist.“\nBegründen: „Bei ‚Woraus?‘ erfahre ich das Material, bei ‚Ist es aus Metall?‘ nur Ja.“\nSehen den Schneebesen, zeigen auf den Smiley.",
     "medien": [
      {
@@ -244,7 +244,7 @@
     "kommentarAp": "Das gemeinsame Öffnen des Sacks ist ein kleiner Höhepunkt, die Smileys erlauben eine Einschätzung ohne Bloßstellen."
    }
   ],
-  "material": "Für die Klasse: 1 Stoffsack mit Schneebesen (Einstieg), 6 weitere Säcke mit je einem Gegenstand: Schwamm, Löffel, Schlüssel, Zahnbürste, Wäscheklammer, Korken\nZwei Reifen, Schilder „Ja oder Nein“ und „mehr verraten“, 6 Fragezeichen-Karten, 6 Streifen für den Einstieg, dicker Stift\nJe Gruppe (6 Gruppen): 5 Steine, etwa 10 Holzplättchen, 2 Papierstreifen, Stift\nJe Gruppe Verbkarten „ist“, „kann“, „hat“ und Fragewortkarten „wo“, „wozu“, „wie“ (6 Karten, für die Basis-Kinder in die Hand)\nFür Erweitert: je Gruppe 1 Umbau-Karte „Mach aus einer Ja-Nein-Frage eine W-Frage. Welche verrät mehr?“\nPlakat „Unsere Fragen“ mit den Feldern „Ja oder Nein“ und „mehr verraten“, Klebestifte; drei Smileys; Werkzeuge: Timer, Lautstärke-Anzeige",
+  "material": "Für die Klasse: 1 Stoffsack mit Schneebesen (Einstieg), 6 weitere Säcke mit je einem Gegenstand: Schwamm, Löffel, Schlüssel, Zahnbürste, Wäscheklammer, Korken\nZwei Reifen, Schilder „Ja oder Nein“ und „mehr verraten“, 6 Fragezeichen-Karten, 6 Streifen für den Einstieg, dicker Stift\nFür die Basis-Paare: je 2 Antwortkarten „Ja/Nein“ und „mehr“\nJe Gruppe (6 Gruppen): 5 Steine, etwa 10 Holzplättchen, 2 Papierstreifen, Stift\nJe Gruppe Verbkarten „ist“, „kann“, „hat“ und Fragewortkarten „wo“, „wozu“, „wie“ (6 Karten, für die Basis-Kinder in die Hand)\nFür Erweitert: je Gruppe 1 Umbau-Karte „Mach aus einer Ja-Nein-Frage eine W-Frage. Welche verrät mehr?“\nPlakat „Unsere Fragen“ mit den Feldern „Ja oder Nein“ und „mehr verraten“, Klebestifte; drei Smileys; Werkzeuge: Timer, Lautstärke-Anzeige",
   "notizen": "Didaktischer Schwerpunkt\n– Nur Fragen werden untersucht. Ja-Nein-Fragen beginnen meist mit dem Verb, W-Fragen mit einem Fragewort.\n– Die Fachwörter Fragewort und Verb dürfen fallen, wichtiger ist das Hören und Sehen des ersten Wortes.\n\nErsatzfragen für den Einstieg (Streifen, mit Antwort)\n– „Ist es weich?“ (Nein.) „Kann man damit kochen?“ (Ja.) „Hat es Räder?“ (Nein.)\n– „Wo findet man es?“ (In der Küche.) „Wozu braucht man es?“ (Zum Rühren.) „Wie fühlt es sich an?“ (Hart und kühl.)\n\nSpielregeln\n– Höchstens fünf Fragen, dann ein Rateversuch.\n– „Was ist es?“ und „Ist es ein …?“ gelten erst beim Raten.\n– Die Hüterin oder der Hüter sagt nie den Namen. Nicht gewusst: „Das weiß ich nicht.“\n– Extrapunkt: Die Antwort auf eine W-Frage verrät etwas Neues. Der Hüter entscheidet.\n– Vier Runden zu je 3 Minuten, dann wandern die Säcke, alle bleiben sitzen. So ist jedes Kind einmal Hüter.\n– 2 Minuten für die Erklärung, 3 Minuten am Schluss zum Aufschreiben.\n– Leise sprechen, damit die Nachbartische nichts hören.\n\nDifferenzierung\n– Basis: Verb- und Fragewortkarten in der Hand, als Satzstart antippen.\n– Erweitert: ohne Karten, mindestens zwei W-Fragen je Runde, Umbau-Karte: „Ist es aus Holz?“ wird zu „Woraus ist es?“.\n– Sprache: Gegenstände vorher an Bildern benennen, Kinder mit anderer Erstsprache hören die Stimme am Ende steigen und sprechen nach.\n– Schnelle Gruppen lassen den Hüter eine Frage selbst stellen und die anderen antworten.\n\nMögliche Fragen zu den Gegenständen\n– Schwamm: „Wozu braucht man es?“ (Zum Wischen.) Zahnbürste: „Wo ist es zu Hause?“ (Im Bad.) Korken: „Woraus ist es?“ (Aus Kork.)\n\nWenn die Zeit knapp wird\n– Die Proberunde streichen, je Runde 2 Minuten. Die Umbau-Karte entfällt.\n\nSicherheit\n– Nur ungefährliche Gegenstände. Zahnbürste neu und verpackt.",
   "sachanalyse": "Fragen und Antworten\n– Auf Entscheidungsfragen antwortet man mit Ja, Nein oder Nie, wenn man sich nicht festlegt auch mit vielleicht oder mal sehen [[gsg 108]]\n– Bei Entscheidungsfragen steht die gebeugte Verbform meistens an erster Stelle [[gsg 108]]\n– Ergänzungsfragen werden durch Fragewörter eingeleitet [[gsg 109]]\n– Man kann auf sie mit einem Wort, mehreren Wörtern oder einem Satz antworten [[gsg 109]]\n– Die gebeugte Verbform steht dabei meistens direkt hinter dem Fragewort [[gsg 109]]\nDie Fragewörter\n– Wer steht für eine Person, was für eine Sache [[gsg 110]]\n– Fragewörter nach Ort, Zeit, Grund und Art und Weise verändern ihre Form nicht [[gsg 111]]\n– Nach dem Grund oder Zweck fragt man zum Beispiel mit warum, wozu und wodurch [[gsg 111]]\n– Nach der Art und Weise fragt man mit wie, woraus oder womit [[gsg 111]]\nZeichen und Überblick\n– Ein Fragesatz endet mit einem Fragezeichen, etwa „Magst du Milch?“ [[gsg 132–133]]",
   "lernvoraussetzungen": "Die Kinder stellen im Alltag viele Fragen und kennen das Fragezeichen vom Sehen. Sie lesen kurze Sätze. Die Begriffe Verb und Fragewort sind noch wenig gesichert. Spielen in kleinen Gruppen kennen sie.",
@@ -313,7 +313,7 @@
   },
   "ziele": [
    "Die Schülerinnen und Schüler können beim Sortieren der Fragestreifen richtig Fragen, auf die Ja oder Nein genügt, und Fragen, die mehr verraten, unterscheiden.",
-   "Die Schülerinnen und Schüler können an den sortierten Fragestreifen mit eigenen Worten das Wort, beschreiben das bei beiden Fragearten vorn steht.",
+   "Die Schülerinnen und Schüler können an den sortierten Fragestreifen mit eigenen Worten für beide Fragearten beschreiben, welches Wort vorn steht.",
    "Die Schülerinnen und Schüler können im Fühlsack-Spiel verständlich und gezielt höchstens fünf Fragen stellen.",
    "Die Schülerinnen und Schüler können am Beispiel zweier Fragen aus dem Spiel nachvollziehbar begründen, welche Frage mehr verrät."
   ]

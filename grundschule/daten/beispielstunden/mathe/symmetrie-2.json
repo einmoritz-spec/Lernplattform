@@ -29,7 +29,7 @@
      "subj": "Der Schüler",
      "bed": "mit Transparentpapier und Bleistiftspitze im Drehpunkt",
      "mass": "genau",
-     "inhalt": "wie oft eine Figur in einer Runde auf sich passt,",
+     "inhalt": "die Anzahl der Stellungen, in denen eine Figur in einer Runde auf sich passt,",
      "op": "bestimmen"
     },
     "th": [
@@ -135,7 +135,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "12 ausgeschnittene Windradfiguren (Figur A, größer kopiert)"
+      "name": "12 Windradfiguren (Figur A, größer kopiert, als Kreis ausgeschnitten)"
      },
      {
       "typ": "frei",
@@ -185,7 +185,7 @@
      2
     ],
     "lehrer": "Verteilt Prüfbogen, Transparentpapier und je Tisch zwei Spiegel.\nErklärt: „Ein Kind hält die Bleistiftspitze auf den Punkt, eines dreht. Dann Spiegelprobe: Zeigt der Spiegel auf einer Linie die ganze Figur wie vorher?“\nFragt am Tisch: „Wo war dein Start? Hast du die letzte Stelle mitgezählt?“\nFragt bei D: „Die Flügel sind alle gleich. Warum findet der Spiegel trotzdem keine Achse?“\nGibt Schnellen den Auftrag: eine Figur zeichnen, die genau dreimal oder sechsmal passt.",
-    "kinder": "Bereiten eine Ecke Transparentpapier je Figur vor.\nPausen den Umriss, setzen den Startstrich, drehen und zählen, dann stellen sie den Spiegel an.\nZeigen den Startstrich und zählen noch einmal.\nAntworten: „Die Flügel biegen alle zur selben Seite. Im Spiegel biegen sie andersherum.“\nTragen ein, vergleichen zu viert und erfinden Figuren.",
+    "kinder": "Nehmen für jede Figur eine freie Stelle auf dem Transparentpapier.\nPausen den Umriss, setzen den Startstrich, drehen und zählen, dann stellen sie den Spiegel an.\nZeigen den Startstrich und zählen noch einmal.\nAntworten: „Die Flügel biegen alle zur selben Seite. Im Spiegel biegen sie andersherum.“\nTragen ein, vergleichen zu viert und erfinden Figuren.",
     "medien": [
      {
       "typ": "blatt",
@@ -247,8 +247,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt jeden Schritt am großen Modell: ausschneiden, Flügel farbig anmalen, die gestrichelten Linien nur so weit einschneiden, wie sie gehen, Löcher stechen.\nBiegt jede Ecke mit Punkt zur Mitte, ohne zu knicken, und steckt die Musterklammer durch.\nFragt: „Warum nehmen wir immer die Ecke mit dem Punkt?“\nHilft beim Aufstecken auf den Strohhalm: Die Klammer bleibt locker.",
-    "kinder": "Schneiden das Quadrat aus und malen alle vier Flügel gleich an, ein Flügel bekommt zusätzlich ein Zeichen.\nSchneiden ein, stechen auf der Unterlage, biegen die Ecken zur Mitte.\nAntworten: „Dann sehen alle vier Flügel gleich aus.“\nStecken die Klammer durch den Strohhalm und pusten zur Probe. Wer fertig ist, hilft dem Nachbarkind durch Zeigen.",
+    "lehrer": "Zeigt jeden Schritt am großen Modell: Flügel farbig anmalen, ausschneiden, die gestrichelten Linien nur so weit einschneiden, wie sie gehen, Löcher stechen.\nBiegt jede Ecke mit Punkt zur Mitte, ohne zu knicken, und steckt die Musterklammer durch.\nFragt: „Warum nehmen wir immer die Ecke mit dem Punkt?“\nHilft beim Aufstecken auf den Strohhalm: Die Klammer bleibt locker.",
+    "kinder": "Malen alle vier Flügel gleich an und schneiden das Quadrat aus, ein Flügel bekommt zusätzlich ein kleines Bleistiftkreuz, das nur beim Zählen hilft.\nSchneiden ein, stechen auf der Unterlage, biegen die Ecken zur Mitte.\nAntworten: „Dann sehen alle vier Flügel gleich aus.“\nStecken die Klammer durch den Strohhalm und pusten zur Probe. Wer fertig ist, hilft dem Nachbarkind durch Zeigen.",
     "medien": [
      {
       "typ": "blatt",
@@ -256,7 +256,7 @@
      },
      {
       "typ": "frei",
-      "name": "Scheren, Buntstifte, Prickelnadeln mit Unterlage, Musterklammern, vorgelochte Strohhalme"
+      "name": "Scheren, Buntstifte, Prickelnadeln mit Unterlage, Musterklammern, gelochte Papierstrohhalme"
      }
     ],
     "kommentar": "Beim Bauen wird die Drehsymmetrie hergestellt: Viermal derselbe Schritt, jeweils um eine Vierteldrehung weiter. Die Farbe soll diese Regel sichtbar mitmachen."
@@ -317,7 +317,7 @@
     "kommentar": "Das Speichenrad hat beides und verhindert die neue Übergeneralisierung „drehen heißt ohne Achse“. Die Zettel zeigen, wer die Gruppen sicher trennt."
    }
   ],
-  "material": "Lehrkraft: Figuren A bis F groß (A3, aus dem Blatt vergrößert), Schilder „drehen“, „spiegeln“, „beides“, „keins“, Transparentpapier, dicker Stift, 1 fertiges großes Windrad, Bild eines Rads mit 5 geraden Speichen\nJe Paar: 1 ausgeschnittene Windradfigur (Figur A, etwa handgroß)\nJe Tischgruppe: 2 Spiegel aus Kunststoff\nJe Kind: Blatt „Prüfbogen“, 2 Blätter Transparentpapier, Blatt „Mein Windrad“ (auf festeres Papier kopieren), Schere, Buntstifte, Prickelnadel mit Unterlage, 1 Musterklammer, 1 Papierstrohhalm (vorher unten ein Loch gestochen), 1 kleiner Zettel\nFür den Hof: Klemmbretter, markierte Laufbahn",
+  "material": "Lehrkraft: Figuren A bis F groß (A3, aus dem Blatt vergrößert), Schilder „drehen“, „spiegeln“, „beides“, „keins“, Transparentpapier, dicker Stift, 1 fertiges großes Windrad, Bild eines Rads mit 5 geraden Speichen\nJe Paar: 1 Kopie der Windradfigur (Figur A, etwa handgroß, als Kreis um die Figur ausgeschnitten)\nJe Tischgruppe: 2 Spiegel aus Kunststoff\nJe Kind: Blatt „Prüfbogen“, 2 Blätter Transparentpapier, Blatt „Mein Windrad“ (auf festeres Papier kopieren), Schere, Buntstifte, Prickelnadel mit Unterlage, 1 Musterklammer, 1 Papierstrohhalm (vorher nahe einem Ende ein Loch durch beide Wände gestochen), 1 kleiner Zettel\nFür den Hof: Klemmbretter, markierte Laufbahn",
   "notizen": "Didaktischer Schwerpunkt\n– Eine neue Deckabbildung: das Drehen. Verschiebung und Punktspiegelung als Begriff bleiben außen vor.\n– Gezählt wird, wie oft die Figur in einer ganzen Runde passt, die Endstellung eingeschlossen. Einmal heißt: nicht drehsymmetrisch.\n– Grad werden nicht verlangt. „Ein Viertel der Runde“ genügt.\nLösungen\n– A Windrad: 4 mal, keine Achse, drehen\n– B Schmetterling: 1 mal, Achse ja, spiegeln\n– C Schneestern: 6 mal, Achsen ja, beides\n– D Propeller: 3 mal, keine Achse, drehen\n– E Haus: 1 mal, keine Achse, keins\n– F Kleeblatt: 3 mal, Achsen ja, beides\nVorbereitung\n– Ein Windrad selbst bauen: Dreht es sich beim Laufen nicht, die Klammer lockern oder eine Perle zwischen Rad und Halm setzen.\n– Prüfen, ob die Linien durch das Transparentpapier gut zu sehen sind.\nTafelbild\n– Überschrift: Was passt beim Drehen wieder?\n– Vier Spalten: drehen (A, D), spiegeln (B), beides (C, F), keins (E)\n– Merksatz: Drehsymmetrisch heißt nicht automatisch achsensymmetrisch.\nDifferenzierung\n– Basis: Figuren A, B und C prüfen, eine Stelle der abgepausten Figur farbig markieren, Begründung mit Satzanfang.\n– Erweitert: alle sechs Figuren, Teil der Runde angeben, eigene Figuren für dreimal oder sechsmal, mit und ohne Achse.\n– Alle drehen, spiegeln und bauen ein Windrad.\nSicherheit\n– Prickelnadeln nur auf der Unterlage benutzen und sofort zurücklegen.\n– Mit Schere und Nadel wird nicht gelaufen. Auf dem Hof das Windrad am langen Arm halten, der Halm nicht zum Gesicht, Abstand in der Bahn.\nWenn die Zeit knapp wird\n– Am Prüfstand nur A, B, C und D. Das Anmalen entfällt, ein Zeichen auf einem Flügel genügt.",
   "sachanalyse": "Drehsymmetrie\n– Eine Figur ist drehsymmetrisch, wenn sie nach einer Drehung um einen bestimmten Winkel wieder genauso aussieht, gedreht wird um den Drehpunkt [[siemsym1 3–4]]\n– Ein Propeller mit vier Flügeln passt schon nach einer Vierteldrehung wieder auf sich, sein Drehpunkt ist die Nabe [[siemsym1 3–4]]\n– Das vierflügelige Windrad vom Geobrett passt nach jeder Vierteldrehung, hat aber keine Spiegelachse [[siemsym5 2, 6]]\n– Der kleinste Drehwinkel ist ein ganzzahliger Teil der vollen Runde, bei fünf Speichen sind es 72 Grad [[pkcsy2 2]]\nDeckabbildungen\n– Grundtypen der Symmetrieabbildungen sind Spiegelung, Drehung und Verschiebung [[pkcsy2 1]]\n– Bei begrenzten Figuren können nur Spiegelungen und Drehungen die Figur mit sich zur Deckung bringen [[pkcsy2 1]]\nNatur und Alltag\n– Die meisten Schneekristalle sind sechseckig und haben sechs Arme, nicht acht [[srfschnee]]\n– Symmetrie auf dem Schulweg kann Spiegelung, Drehung oder Verschiebung sein, die Kinder erklären, welche Art sie gefunden haben [[siemsym1 5]]\n– Die Untersuchungen sollen sich nicht auf die Achsensymmetrie beschränken [[pkcsy1 2–3]]",
   "lernvoraussetzungen": "Die Kinder können achsensymmetrische Figuren durch Falten oder mit dem Spiegel prüfen und kennen das Wort Spiegelachse. Sie zeichnen Umrisse nach und schneiden sicher. Drehsymmetrie ist noch nicht eingeführt.",
@@ -380,7 +380,7 @@
    "erT": ""
   },
   "ziele": [
-   "Der Schüler kann mit Transparentpapier und Bleistiftspitze im Drehpunkt genau wie oft eine Figur in einer Runde auf sich passt, bestimmen.",
+   "Der Schüler kann mit Transparentpapier und Bleistiftspitze im Drehpunkt genau die Anzahl der Stellungen, in denen eine Figur in einer Runde auf sich passt, bestimmen.",
    "Der Schüler kann nach Drehprobe und Spiegelprobe richtig Figuren in die Gruppen drehen, spiegeln, beides und keins einordnen.",
    "Der Schüler kann am Beispiel des Windrads mit eigenen Worten begründen, warum eine drehsymmetrische Figur keine Spiegelachse haben muss.",
    "Der Schüler kann aus einem Quadrat nach der Vorlage sorgfältig ein drehsymmetrisches Windrad bauen."
@@ -494,8 +494,8 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Mein Windrad hat keine Spiegelachse und ist trotzdem regelmäßig, weil …",
-     "loesung": "… es nach jeder Vierteldrehung wieder genauso aussieht. Beim Falten liegen die Flügel aber nicht aufeinander.",
+     "anw": "Warum ist dein Windrad trotzdem regelmäßig? Beschreibe: Beim Drehen … Beim Falten …",
+     "loesung": "Beim Drehen sieht es nach jeder Vierteldrehung wieder genauso aus. Beim Falten liegen die Flügel aber nicht aufeinander.",
      "z": 3
     },
     {
