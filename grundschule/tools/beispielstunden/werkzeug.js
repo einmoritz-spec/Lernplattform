@@ -28,6 +28,12 @@ async function mappen(ordner, wahl) {
 }
 
 async function pruefen(liste, bilder, fest) {
+  /* viele Stunden auf drei Seiten verteilt */
+  const teile = liste.length > 12 ? [0, 1, 2].map(i => liste.filter((_, j) => j % 3 === i)) : [liste];
+  const schlecht = (await Promise.all(teile.map(l => teil(l, bilder, fest, liste.length < 10)))).reduce((a, b) => a + b, 0);
+  console.log(`${liste.length} geprüft, ${schlecht} mit Fehlern`); process.exitCode = schlecht ? 1 : 0;
+}
+async function teil(liste, bilder, fest, alles) {
   const { br, g, fehler } = await seite(); let schlecht = 0;
   for (const t of liste) {
     let b; fehler.length = 0;
@@ -37,7 +43,7 @@ async function pruefen(liste, bilder, fest) {
     if (z.length && z.every(Boolean) && JSON.stringify(z) !== JSON.stringify(b.plan.ziele)) { b.plan.ziele = z; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
     const r = await g.evaluate(([t, b]) => BSP.pruefe(t, b), [t, b]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
     r.f.push(...fehler.map(x => "Seite: " + x)); if (r.f.length) schlecht++;
-    if (r.f.length || r.w.length || liste.length < 10) console.log(`${r.f.length ? "✗" : "✓"} ${t}${r.f.map(x => "\n   FEHLER " + x).join("")}${r.w.map(x => "\n   Hinweis " + x).join("")}`);
+    if (r.f.length || r.w.length || alles) console.log(`${r.f.length ? "✗" : "✓"} ${t}${r.f.map(x => "\n   FEHLER " + x).join("")}${r.w.map(x => "\n   Hinweis " + x).join("")}`);
     if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
     if (bilder) for (const x of r.svg) {
       const f = path.join(bilder, `${t.replace("/", "-")}-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
@@ -45,7 +51,7 @@ async function pruefen(liste, bilder, fest) {
       await (await g.$("#bspBild")).screenshot({ path: f }); await g.evaluate(() => document.getElementById("bspBild").remove()); console.log("   Bild " + f);
     }
   }
-  await br.close(); console.log(`${liste.length} geprüft, ${schlecht} mit Fehlern`); process.exitCode = schlecht ? 1 : 0;
+  await br.close(); return schlecht;
 }
 
 function index() {
