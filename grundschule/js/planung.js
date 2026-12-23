@@ -68,9 +68,9 @@
 
   /* Lehrplan-, KMK- und Perspektivrahmen-Bezüge eines Themas (Land wie im Portal gewählt) */
   const gilt = r => (!C.planAn || C.planAn(r.land, r.key)) && (r.land === "kmk" || r.land === "pr" || C.Z.land === "alle" || r.land === C.Z.land); // nur, was in den Einstellungen an ist
-  function bezuege(t) {
+  function bezuege(t, p) { // p: auch die Quellen der Hauptziele, falls sie nicht am Thema stehen
     if (!t) return [];
-    return (t.lehrplan || []).map(id => C.Z.knoten[id] && { ...C.Z.knoten[id], id }).filter(Boolean)
+    return [...new Set([...(t.lehrplan || []), p?.grobMeta?.quelle?.id, p?.grobMeta2?.quelle?.id])].filter(Boolean).map(id => C.Z.knoten[id] && { ...C.Z.knoten[id], id }).filter(Boolean)
       .filter(gilt)
       .map(r => ({ id: r.id, kurz: r.land === "kmk" ? "KMK" : r.land === "pr" ? "PR" : (C.LAENDER[r.land]?.[1] || r.land) + (r.plan?.fassung ? " " + r.plan.fassung : ""),
         titel: r.k.titel, info: [r.stufe, r.bereich].filter(Boolean).join(" · ") + (r.k.seite ? ` · S. ${r.k.seite}` : ""), href: `#/lehrplan/${r.key}/${r.land}/${r.k.id}` }));
@@ -189,7 +189,7 @@
     if (zuletzt !== p.id) { zuletzt = p.id; ansicht = "planung"; }
     const t = themaVon(p);
     let td = null; if (t) { try { td = await C.thema(t.fach, t.id); } catch { } }
-    const bzAlle = bezuege(td || t), bz = bzAlle.filter(b => bezugGilt(p, b.id)), bzAus = bzAlle.length - bz.length;
+    const bzAlle = bezuege(td || t, p), bz = bzAlle.filter(b => bezugGilt(p, b.id)), bzAus = bzAlle.length - bz.length;
     const sachHtml = sachinfoVon(td, C.Z.land);
     const ei = einheitVon(p);
     const ZW = window.ZielWerkstatt, LVW = window.LernVoraussetzungen; await Promise.all([ZW.laden(), LVW.laden()]);

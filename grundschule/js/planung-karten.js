@@ -2,7 +2,7 @@
    p.vorher = [{ id, t, tage, ok }]           Vorbereitung mit Vorlauf (0 = am selben Tag); die Woche erinnert rechtzeitig daran
    p.karten = [{ id, name, art, gr, stufe, saetze, liste: [{ v, r, bild, n }], text }]
      art „karten“: Vorderseite v, Rückseite r, n = wie oft diese Karte im Satz liegt (sonst 1);
-     bild = App-Bild („bilder/…“), Bildzeichen („zeichen:schauen“), Punktbild („punkte:7“), leeres Feld zum Malen oder Einkleben („malen“) oder eigenes Bild („data:image/…“); gr = streifen | klein | mittel | gross
+     bild = App-Bild („bilder/…“), Bildzeichen („zeichen:schauen“), Punktbild („punkte:7“), Zeigeruhr („uhr:7“, „uhr:7:30“), leeres Feld zum Malen oder Einkleben („malen“) oder eigenes Bild („data:image/…“); gr = streifen | klein | mittel | gross
      art „text“: Vorlesetext, Reim, Tafelbild …; stufe „“ | basis | erw; saetze = wie oft die Karten gedruckt werden
    Im Verlauf liegen Karten als Material { typ: "karten", ref: id, name }. */
 window.PlanKarten = (() => {
@@ -45,7 +45,14 @@ window.PlanKarten = (() => {
     stein: ["Stein", s(`<path d="M8 50c-2-12 8-28 20-30 14-2 26 12 28 26 0 3-1 4-4 4zM26 30l6 6-3 8"/>`)],
     pflanze: ["Pflanze", s(`<path d="M32 56V26M32 38c-12 0-17-6-18-16 12 0 18 6 18 16zM32 30c0-11 6-17 18-18 0 12-7 18-18 18zM18 56h28"/>`)],
     haus: ["Haus", s(`<path d="M8 32 32 10l24 22M14 28v26h36V28M27 54V40h10v14"/>`)],
+    riechen: ["Riechen", s(`<path d="M34 8c-2 12-14 22-14 32 0 6 5 8 9 6 2 6 12 6 14-1 5-1 6-7 3-11"/><path d="M12 50c3 3 0 6 3 8M50 50c3 3 0 6 3 8"/>`)],
+    schmecken: ["Schmecken", s(`<path d="M8 26c8-8 16-8 24-4 8-4 16-4 24 4-6 12-14 16-24 16S14 38 8 26zM8 26c16 4 32 4 48 0"/><path d="M24 41v6a8 8 0 0 0 16 0v-6M32 42v6"/>`)],
+    plus: ["Kommt dazu", s(`<path d="M32 12v40M12 32h40"/>`)],
+    minus: ["Geht weg", s(`<path d="M12 32h40"/>`)],
     pfeil: ["Pfeil", s(`<path d="M8 32h46M38 16l16 16-16 16"/>`)],
+    links: ["Pfeil nach links", s(`<path d="M56 32H10M26 16 10 32l16 16"/>`)],
+    oben: ["Pfeil nach oben", s(`<path d="M32 56V10M16 26l16-16 16 16"/>`)],
+    unten: ["Pfeil nach unten", s(`<path d="M32 8v46M16 38l16 16 16-16"/>`)],
     ja: ["Ja", s(`<path d="M12 34l14 14 26-32"/>`)],
     nein: ["Nein", s(`<path d="M16 16l32 32M48 16 16 48"/>`)],
   };
@@ -58,7 +65,10 @@ window.PlanKarten = (() => {
   /* Punktbild in Fünfergruppen, je Reihe zehn */
   const punkte = b => { const n = Math.min(100, +(/^punkte:(\d+)$/.exec(b || "")?.[1] || 0)); if (!n) return ""; const sp = n <= 5 ? n : n <= 10 ? 5 : 10, ze = Math.ceil(n / sp);
     return `<svg viewBox="0 0 ${sp * 12 + (sp > 5 ? 6 : 0)} ${ze * 12 + (ze > 5 ? 6 : 0)}" aria-hidden="true"><g fill="currentColor">${Array.from({ length: n }, (_, i) => { const x = i % sp, y = Math.floor(i / sp); return `<circle cx="${x * 12 + 6 + (sp > 5 && x > 4 ? 6 : 0)}" cy="${y * 12 + 6 + (ze > 5 && y > 4 ? 6 : 0)}" r="4.6"/>`; }).join("")}</g></svg>`; };
-  const bildHtml = b => { if (b === "malen") return `<span class="pk-malen"></span>`; if (/^punkte:/.test(b || "")) return punkte(b); const z = zeichen(b); return z ? z[1] : b ? `<img src="${L().esc(b)}" alt="">` : ""; };
+  /* Zeigeruhr */
+  const uhr = b => { const [, h, m] = /^uhr:(\d{1,2})(?::([0-5]\d))?$/.exec(b || "") || []; if (h == null || +h > 24) return ""; const min = +(m || 0), z = (w, r) => `${(32 + r * Math.sin(w * Math.PI / 180)).toFixed(1)} ${(32 - r * Math.cos(w * Math.PI / 180)).toFixed(1)}`;
+    return `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#fff" stroke="#1e2633" stroke-width="2.5"/>${Array.from({ length: 12 }, (_, i) => `<text x="${z((i + 1) * 30, 22.5).split(" ")[0]}" y="${(+z((i + 1) * 30, 22.5).split(" ")[1] + 2.7).toFixed(1)}" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1e2633">${i + 1}</text>`).join("")}<path d="M32 32L${z((+h % 12) * 30 + min / 2, 12)}" stroke="#1e2633" stroke-width="3.6" stroke-linecap="round"/><path d="M32 32L${z(min * 6, 18)}" stroke="#1e2633" stroke-width="2" stroke-linecap="round"/><circle cx="32" cy="32" r="2" fill="#1e2633"/></svg>`; };
+  const bildHtml = b => { if (/^uhr:/.test(b || "")) return uhr(b); if (b === "malen") return `<span class="pk-malen"></span>`; if (/^punkte:/.test(b || "")) return punkte(b); const z = zeichen(b); return z ? z[1] : b ? `<img src="${L().esc(b)}" alt="">` : ""; };
   const hatRueck = k => k.art !== "text" && (k.liste || []).some(x => x.r);
   const imSatz = k => k.liste.reduce((a, x) => a + Math.max(1, +x.n || 1), 0);
   const anzahl = k => k.art === "text" ? "Text" : `${imSatz(k)} ${imSatz(k) === 1 ? "Karte" : "Karten"}${k.saetze > 1 ? ` · ${k.saetze} Sätze` : ""}`;
@@ -69,15 +79,29 @@ window.PlanKarten = (() => {
     : `<span class="pk-vk">${k.liste.slice(0, n).map(x => `<i>${x.bild ? bildHtml(x.bild) : ""}${x.v ? `<em>${esc(x.v)}</em>` : ""}</i>`).join("")}${k.liste.length > n ? `<small>+${k.liste.length - n}</small>` : ""}</span>`; };
   const kachel = k => { const { esc } = L(); return `<button class="pk-kachel" data-karten="${esc(k.id)}"><b>${esc(k.name || "Karten")}</b><small>${esc([anzahl(k), k.stufe ? STUFE[k.stufe] : ""].filter(Boolean).join(" · "))}</small>${vorschau(k)}</button>`; };
 
+  /* Schriftgröße in pt: die größte, mit der alle Karten eines Satzes auf ihre Karte passen; gleich für den ganzen Satz.
+     GF: innere Breite und Höhe in mm, größte und kleinste Schrift. Passt ein Text auch klein nicht, ist passt = false. */
+  const GF = { streifen: [180, 28, 30, 14], klein: [57, 33, 24, 10], mittel: [86, 59, 36, 11], gross: [172, 120, 72, 16] };
+  let stift;
+  function schrift(k, seite) {
+    const gr = GF[k.gr] ? k.gr : "mittel", [W, H, max, min] = GF[gr], c = stift ||= document.createElement("canvas").getContext("2d"), pt = .3528;
+    const l = (k.liste || []).filter(x => x[seite]).map(x => { const bild = seite === "v" && x.bild; return { t: String(x[seite]).split("\n").map(z => z.split(/\s+/)), w: gr === "streifen" && bild ? W - 34 : W, h: bild && gr !== "streifen" ? H * .5 : H }; });
+    const geht = g => l.every(({ t, w, h }) => { c.font = `700 ${g}px Nunito, sans-serif`; const b = x => c.measureText(x).width * pt; let n = 0;
+      for (const z of t) { n++; let akt = ""; for (const wo of z) { if (b(wo) > w) return false; const neu = akt ? akt + " " + wo : wo; if (b(neu) > w) { n++; akt = wo; } else akt = neu; } }
+      return n * g * pt * 1.3 <= h; });
+    for (let g = max; g >= min; g--) if (geht(g)) return { g, passt: true };
+    return { g: min, passt: false };
+  }
+
   /* ---------- Drucken: A4 hoch, Schneidelinien, Rückseiten gespiegelt ---------- */
   function seitenHtml(k) {
     const { esc } = L();
     if (k.art === "text") return `<section class="pk-text"><h1>${esc(k.name)}</h1><div>${esc(k.text || "").replace(/\n/g, "<br>")}</div></section>`;
-    const [, sp, ze] = GR[k.gr] || GR.mittel, je = sp * ze, l = Array.from({ length: Math.max(1, k.saetze || 1) }, () => k.liste.filter(x => x.v || x.bild || x.r).flatMap(x => Array(Math.max(1, +x.n || 1)).fill(x))).flat(), aus = [], ruecken = hatRueck(k);
-    const feld = (x, seite) => `<div class="pk-f ${x && !(seite === "v" && x.bild) && String(x[seite] || "").length <= 14 ? "kurz" : ""}">${x ? (seite === "r" ? `<span>${esc(x.r || "")}</span>` : `${x.bild ? `<figure>${bildHtml(x.bild)}</figure>` : ""}${x.v ? `<span>${esc(x.v)}</span>` : ""}`) : ""}</div>`;
+    const [, sp, ze] = GR[k.gr] || GR.mittel, je = sp * ze, l = Array.from({ length: Math.max(1, k.saetze || 1) }, () => k.liste.filter(x => x.v || x.bild || x.r).flatMap(x => Array(Math.max(1, +x.n || 1)).fill(x))).flat(), aus = [], ruecken = hatRueck(k), fs = { v: schrift(k, "v").g, r: schrift(k, "r").g };
+    const feld = (x, seite) => `<div class="pk-f">${x ? (seite === "r" ? `<span>${esc(x.r || "")}</span>` : `${x.bild ? `<figure>${bildHtml(x.bild)}</figure>` : ""}${x.v ? `<span>${esc(x.v)}</span>` : ""}`) : ""}</div>`;
     for (let i = 0; i < l.length; i += je) {
       const teil = l.slice(i, i + je); while (teil.length % sp) teil.push(null);
-      const blatt = (t, seite) => `<section class="pk-seite pk-${k.gr || "mittel"}">${t.map(x => feld(x, seite)).join("")}</section>`;
+      const blatt = (t, seite) => `<section class="pk-seite pk-${k.gr || "mittel"}" style="--pk-fs:${fs[seite]}pt">${t.map(x => feld(x, seite)).join("")}</section>`;
       aus.push(blatt(teil, "v"));
       if (ruecken) aus.push(blatt(Array.from({ length: teil.length / sp }, (_, z) => teil.slice(z * sp, z * sp + sp).reverse()).flat(), "r")); // beidseitig über die lange Kante
     }
@@ -147,8 +171,9 @@ window.PlanKarten = (() => {
     const { pop, esc, IC } = L();
     pop(knopf, `<div class="pl-pop-titel">Bildzeichen</div><div class="pk-zeichen">${Object.entries(ZEICHEN).map(([k, [n, b]]) => `<button data-z="${k}" class="${x.bild === "zeichen:" + k ? "an" : ""}" aria-label="${esc(n)}" title="${esc(n)}">${b}</button>`).join("")}</div>
       <button class="pl-pop-eintrag" data-bb>${IC.buch}Bild aus der App</button><label class="pl-pop-eintrag" tabindex="0">${IC.plus}Eigenes Bild<input type="file" accept="image/*" hidden></label>
-      <button class="pl-pop-eintrag" data-malen>${IC.karten || ""}Leeres Feld zum Malen</button><div class="pl-pop-eintrag pk-pz">Punkte<input type="number" min="1" max="100" value="${/^punkte:/.test(x.bild || "") ? x.bild.slice(7) : ""}" placeholder="7" aria-label="Anzahl der Punkte"></div>${x.bild ? `<button class="pl-pop-eintrag leise" data-ohne>${IC.weg}Kein Bild</button>` : ""}`, pp => {
+      <button class="pl-pop-eintrag" data-malen>${IC.karten || ""}Leeres Feld zum Malen</button><div class="pl-pop-eintrag pk-pz">Punkte<input type="number" min="1" max="100" value="${/^punkte:/.test(x.bild || "") ? x.bild.slice(7) : ""}" placeholder="7" aria-label="Anzahl der Punkte"></div><div class="pl-pop-eintrag pk-pz">Uhrzeit<input type="time" data-uhr value="${/^uhr:/.test(x.bild || "") ? x.bild.slice(4).split(":").map(y => y.padStart(2, "0")).concat("00").slice(0, 2).join(":") : ""}" aria-label="Uhrzeit"></div>${x.bild ? `<button class="pl-pop-eintrag leise" data-ohne>${IC.weg}Kein Bild</button>` : ""}`, pp => {
       pp.classList.add("pk-pop");
+      const zeit = pp.querySelector("[data-uhr]"); zeit.onchange = () => { if (!zeit.value) return; const [h, m] = zeit.value.split(":"); x.bild = `uhr:${+h}:${m}`; pp.remove(); fertig(); };
       const zahl = pp.querySelector(".pk-pz input"); zahl.onchange = () => { const n = Math.max(1, Math.min(100, +zahl.value || 0)); if (!+zahl.value) return; x.bild = "punkte:" + n; pp.remove(); fertig(); };
       pp.querySelector("input[type=file]").onchange = async e => { const d = e.target.files[0]; if (!d) return; try { x.bild = await verkleinern(d); pp.remove(); fertig(); } catch { window.PlanKlassen?.hinweis("Das Bild ließ sich nicht öffnen"); } };
       pp.onclick = e => {
@@ -203,5 +228,5 @@ window.PlanKarten = (() => {
   /* Kasten „Jetzt vorbereiten“ (Woche, Alle Planungen); neu = Ansicht neu zeichnen */
   const faelligHtml = (P, heute) => { const { esc, themaVon } = L(), l = faellig(P, heute); return l.length ? `<section class="pk-faellig"><h3>Jetzt vorbereiten</h3>${l.map(({ p, x }) => { const d = new Date(p.datum + "T12:00"); return `<div><button class="pk-haken" role="checkbox" aria-checked="false" aria-label="Erledigt" data-vorher="${esc(p.id)}|${esc(x.id)}"></button><span>${esc(x.t)}</span><a href="#/gestalten/planung/${esc(p.id)}">${p.datum === heute ? "heute" : `${WT[d.getDay()]} ${d.getDate()}.${d.getMonth() + 1}.`} · ${esc(p.titel || themaVon(p)?.titel || "Stunde")}</a></div>`; }).join("")}</section>` : ""; };
   const faelligBinden = (el, neu) => el.querySelector(".pk-faellig")?.addEventListener("click", e => { const b = e.target.closest("[data-vorher]"); if (!b) return; const [pid, vid] = b.dataset.vorher.split("|"), p = L().fuer(pid), x = p?.vorher?.find(y => y.id === vid); if (!x) return; x.ok = true; p.geaendert = Date.now(); L().speichern(); neu(); });
-  return { faelligHtml, faelligBinden, ZEICHEN, zeichen, kaesten, binden, bearbeiten, anlegen, oeffnen, drucken, seitenHtml, vorschau, kachel, vorherListe, vorlauf, faellig, fehlt, anzahl };
+  return { faelligHtml, faelligBinden, ZEICHEN, zeichen, kaesten, binden, bearbeiten, anlegen, oeffnen, drucken, seitenHtml, schrift, vorschau, kachel, vorherListe, vorlauf, faellig, fehlt, anzahl };
 })();

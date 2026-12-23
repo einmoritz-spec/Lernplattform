@@ -206,7 +206,7 @@
       if (ei.felder?.artikulation) did.push(...absaetze(ei.felder.artikulation));
     }
     /* Lehrplanbezug: Thüringen (aktuelle Fassung), Perspektivrahmen, KMK – nicht Sachsen-Anhalt/Hessen */
-    const refs = (td?.lehrplan || t?.lehrplan || []).filter(id => L().bezugGilt(p, id)).map(id => C.Z.knoten[id]).filter(r => r && (!C.planAn || C.planAn(r.land, r.key)) && ((r.land === "th" && !String(r.key).includes("~")) || r.land === "pr" || r.land === "kmk"));
+    const refs = [...new Set([...(td?.lehrplan || t?.lehrplan || []), p.grobMeta?.quelle?.id, p.grobMeta2?.quelle?.id])].filter(Boolean).filter(id => L().bezugGilt(p, id)).map(id => C.Z.knoten[id]).filter(r => r && (!C.planAn || C.planAn(r.land, r.key)) && ((r.land === "th" && !String(r.key).includes("~")) || r.land === "pr" || r.land === "kmk"));
     const kompetenzen = (ei?.kompetenzen || []).map(id => C.Z.knoten[id]).filter(Boolean);
     if (refs.length || kompetenzen.length) {
       unter("Lehrplanbezug");

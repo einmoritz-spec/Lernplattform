@@ -46,12 +46,15 @@ async function teil(liste, bilder, fest, alles) {
     r.f.push(...fehler.map(x => "Seite: " + x)); if (r.f.length) schlecht++;
     if (r.f.length || r.w.length || alles) console.log(`${r.f.length ? "✗" : "✓"} ${t}${r.f.map(x => "\n   FEHLER " + x).join("")}${r.w.map(x => "\n   Hinweis " + x).join("")}`);
     if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
-    /* Karten und Texte: je Eintrag ein Bild mit den ersten vier Druckseiten nebeneinander */
+    /* Karten und Texte: ein Satz, je Bild vier Druckseiten nebeneinander; Bilder früherer Läufe vorher weg */
+    if (bilder && fs.existsSync(bilder)) for (const x of fs.readdirSync(bilder)) if (x.startsWith(t.replace("/", "-") + "-") && !/^-[2-9]-/.test(x.slice(t.length)) && x.endsWith(".png")) fs.unlinkSync(path.join(bilder, x));
     if (bilder) for (const x of r.karten || []) {
       const f = path.join(bilder, `${t.replace("/", "-")}-karten-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
       const k = await g.context().newPage(); await k.setViewportSize({ width: 800, height: 600 });
-      await k.goto(new URL("css/planung-karten.css", BASIS).href); await k.setContent(`<base href="${new URL(".", BASIS).href}"><link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung-karten.css"><body class="pk-druck"><style>body{display:flex;gap:6mm;background:#999;zoom:.5;width:max-content}section{background:#fff;flex:none;margin:0!important}.pk-seite{width:190mm;height:276mm}.pk-text{width:210mm;min-height:200mm;box-sizing:border-box}</style>${x.html}`, { waitUntil: "networkidle" });
-      await k.evaluate(() => [...document.querySelectorAll("section")].slice(4).forEach(y => y.remove())); await k.screenshot({ path: f, fullPage: true }); await k.close(); console.log("   Bild " + f);
+      await k.goto(new URL("css/planung-karten.css", BASIS).href); await k.setContent(`<base href="${new URL(".", BASIS).href}"><link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung-karten.css"><body class="pk-druck"><style>body{display:flex;gap:6mm;background:#999;zoom:.5;width:max-content}section{background:#fff;flex:none;margin:0!important}.pk-seite{width:190mm;height:276mm}.pk-text{width:210mm;min-height:200mm;box-sizing:border-box}</style>${x.html}`, { waitUntil: "load", timeout: 60000 }); await k.evaluate(() => document.fonts.ready);
+      const n = await k.evaluate(() => { window.S = [...document.querySelectorAll("section")]; return S.length; });
+      for (let i = 0; i < n; i += 4) { const y = i ? f.replace(/\.png$/, `-${i / 4 + 1}.png`) : f; await k.evaluate(a => S.forEach((q, j) => { q.style.display = j >= a && j < a + 4 ? "" : "none"; }), i); await k.screenshot({ path: y, fullPage: true }); console.log("   Bild " + y); }
+      await k.close();
     }
     if (bilder) for (const x of r.svg) {
       const f = path.join(bilder, `${t.replace("/", "-")}-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
