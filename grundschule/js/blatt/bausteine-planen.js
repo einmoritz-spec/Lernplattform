@@ -391,7 +391,7 @@ baustein("stationskarte", {
   name: "Stationskarte", kat: "material", ic: "M4 5h16v14H4zM8.5 9.5a1.8 1.8 0 1 0 0-.01M12 9h5M7 14h10",
   such: "station stationskarte stationskarten lernzirkel werkstatt auftragskarte laufzettel",
   neu: () => ({ nr: 1, titel: "Messen mit dem Lineal", auftrag: "Miss die Länge von fünf Gegenständen auf deinem Tisch.\nSchreibe die Ergebnisse in dein Heft.", material: "Lineal, Heft", sozial: "allein", zeit: 10, hoehe: "halb" }),
-  f: [{ t: "wahl", k: "quelle", l: "Karten", o: [["", "Eigene"], ["laufzettel", "Vom Laufzettel", "Alle Stationen des Laufzettels auf diesem Blatt"]] },
+  f: [{ t: "wahl", k: "quelle", l: "Karten", o: [["", "Eigene"], ["laufzettel", "Vom Laufzettel", "Alle Stationen des Laufzettels auf diesem Blatt"]], std: "" },
     { t: "eigen", k: "lzInfo", l: "", wenn: d => d.quelle === "laufzettel", html: () => `<div class="ab-zl-knoepfe"><button class="knopf" data-a="zumLaufzettel">Stationen bearbeiten</button></div>` },
     { t: "zahl", k: "nr", l: "Nummer", min: 1, max: 30, step: 1, wenn: d => d.quelle !== "laufzettel" }, { t: "text", k: "titel", l: "Titel", wenn: d => d.quelle !== "laufzettel" },
     { t: "lang", k: "auftrag", l: "Auftrag", zeilen: 5, wenn: d => d.quelle !== "laufzettel" }, { t: "text", k: "material", l: "Material", wenn: d => d.quelle !== "laufzettel" },

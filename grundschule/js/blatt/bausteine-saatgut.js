@@ -101,7 +101,7 @@ baustein("saatgut", {
     { t: "wuerfel", l: "Neu mischen", wenn: d => d.modus !== "tuete" },
     { t: "eigen", k: "items", l: "Auswahl", wenn: d => MIT_AUSWAHL.includes(d.modus), html: d => { const an = new Set(d.items || []);
       return `<div class="ab-seg mehr raster" style="--sp:${d.modus === "art" ? 2 : 1}" data-mehrliste="items">${poolVon(d).map(p => `<button data-v="${p.replace(/"/g, "&quot;")}" class="${an.has(p) ? "an" : ""}">${p}</button>`).join("")}</div>`; } },
-    { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => MIT_AUSWAHL.includes(d.modus) },
+    { t: "an", k: "wahlFest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => MIT_AUSWAHL.includes(d.modus) },
     { t: "an", k: "texte", l: "Beschreibungen zuordnen", gen: true, wenn: ist("okulieren") },
     { t: "an", k: "erste", l: "Schritt 1 vorgeben", wenn: ist("reihe") },
     { t: "an", k: "speicher", l: "Wörter vorgeben", wenn: ist("art") },
@@ -109,13 +109,13 @@ baustein("saatgut", {
   ],
   gen(d) {
     const m = MODUS[d.modus] || MODI[0], pool = poolVon(d);
-    const sig = JSON.stringify([d.items, d.modus, +d.n, !!d.fest, d.was, !!d.texte]);
+    const sig = JSON.stringify([d.items, d.modus, +d.n, AB.behalten(d), d.was, !!d.texte]);
     const nochmal = sig === d._sig;
-    if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.fest = true;
+    if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.wahlFest = true;
     const nmax = NMAX[d.modus] || 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
-      if (!l.length || l.length < (d.items || []).length || (nochmal && !d.fest)) l = waehle(d, pool, n);
+      if (!l.length || l.length < (d.items || []).length || (nochmal && !AB.behalten(d))) l = waehle(d, pool, n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; d.n = l.length;
@@ -127,11 +127,11 @@ baustein("saatgut", {
     d.mix = Array.from({ length: 30 }, () => Math.random());
     if (!d.anw || ANWS.includes(d.anw)) d.anw = m[2];
     if (!d.sym || !d.sym.length || (d.sym.length === 1 && SYMS.includes(d.sym[0]))) d.sym = [m[3]];
-    d._items = [...(d.items || [])]; d._n = d.n; d._sig = JSON.stringify([d.items, d.modus, +d.n, !!d.fest, d.was, !!d.texte]);
+    d._items = [...(d.items || [])]; d._n = d.n; d._sig = JSON.stringify([d.items, d.modus, +d.n, AB.behalten(d), d.was, !!d.texte]);
   },
   render(d, c) {
     if (!d.perm || (MIT_AUSWAHL.includes(d.modus) && (!d.items || !d.items.length))) this.gen(d);
-    else if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items) && MIT_AUSWAHL.includes(d.modus)) { d.fest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; d.perm = mischen([...Array(Math.max(d.items.length, 2)).keys()]); d.perm2 = mischen([...Array(Math.max(d.items.length, 2)).keys()]); }
+    else if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items) && MIT_AUSWAHL.includes(d.modus)) { d.wahlFest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; d.perm = mischen([...Array(Math.max(d.items.length, 2)).keys()]); d.perm2 = mischen([...Array(Math.max(d.items.length, 2)).keys()]); }
     return (R[d.modus] || R.okulieren)(d, c);
   },
 });

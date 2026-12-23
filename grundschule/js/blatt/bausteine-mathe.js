@@ -812,6 +812,7 @@ function tafelGen(d) {
   const n = d.zeilen * d.spalten;
   standards(d, TAFEL_ANW, TAFEL_FRAGE, d.modus || "luecken");
   if (d.modus === "muster") {
+    d.mart ||= "vielfache"; d.reihe ||= 3;
     const out = [];
     for (let i = 0; i < n; i++) { const v = d.start + i, r = Math.floor(i / d.spalten), s = i % d.spalten;
       if ((d.mart === "spalte" && s === (d.reihe || 3) - 1) || (d.mart === "diagonale" && r === s) || (d.mart === "vielfache" && v % (d.reihe || 3) === 0) || (d.mart === "treppe" && (s === r || s === r + 1))) out.push(i); }
@@ -922,9 +923,9 @@ baustein("stellenwert", {
     { t: "zahl", k: "plaettchen", l: "Plättchen", min: 1, max: 9, gen: true, wenn: d => d.modus === "summe" },
     { t: "eigen", k: "spalte", l: "Stelle", html: d => `<div class="ab-seg" data-k="spalte" data-gen>${(STELLEN[d.stellen] || STELLEN.HZE).slice(d.modus === "verschieben" ? 1 : 0).map(x => `<button data-v="${x}" class="${(d.spalte || "E") === x ? "an" : ""}">${x}</button>`).join("")}</div>`, wenn: d => d.modus === "dazu" || d.modus === "verschieben" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 15, gen: true },
-    { t: "wahl", k: "zahlPos", l: "Zahl", o: [["rechts", "Rechts"], ["links", "Links"]] },
-    { t: "wahl", k: "plus", l: "Plus zwischen den Stellen", o: [["aus", "Aus"], ["erste", "Erste Zeile"], ["alle", "Alle Zeilen"]] },
-    { t: "wahl", k: "farben", l: "Farben je Stelle", o: [["aus", "Aus"], ["an", "An"]] },
+    { t: "wahl", k: "zahlPos", l: "Zahl", o: [["rechts", "Rechts"], ["links", "Links"]], std: "rechts" },
+    { t: "wahl", k: "plus", l: "Plus zwischen den Stellen", o: [["aus", "Aus"], ["erste", "Erste Zeile"], ["alle", "Alle Zeilen"]], std: "aus" },
+    { t: "wahl", k: "farben", l: "Farben je Stelle", o: [["aus", "Aus"], ["an", "An"]], std: "aus" },
     { t: "eigen", k: "stwFarben", l: "Farbe je Stelle", wenn: d => d.farben && d.farben !== "aus", html: d => (STELLEN[d.stellen] || STELLEN.HZE).map(x => `<div class="ab-f reihe"><label style="min-width:28px">${x}</label><div class="ab-seg ab-farbseg" data-k="f${x}">${STW_PALETTE.map(([v, n]) => `<button data-v="${v}" data-tip="${n}" class="${stwFarbe(d, x) === v ? "an" : ""}" style="--f:${v}"></button>`).join("")}</div></div>`).join("") },
     { t: "wuerfel" }],
   gen: stwGen,
@@ -1070,7 +1071,7 @@ baustein("uhr", {
     { t: "wahl", k: "sprech", l: "Sprechweise", o: [["", "zwanzig nach"], ["halb", "zehn vor halb"], ["regional", "viertel / dreiviertel"]], std: "", wenn: d => d.text !== "digital" && d.modus !== "spanne" && !["stunde", "halb"].includes(d.genau) },
     { t: "an", k: "satz", l: "Als ganzer Satz („Es ist …“)", standard: true },
     { t: "zahl", k: "groesse", l: "Größe (mm)", min: 20, max: 80, step: 2 },
-    { t: "an", k: "folge", l: "Zeitfolge (gleicher Abstand)", gen: true, wenn: d => d.modus !== "spanne" }, { t: "wahl", k: "abstand", l: "Abstand", o: [["5", "5 min"], ["15", "15 min"], ["30", "30 min"], ["60", "1 h"], ["90", "1½ h"]], gen: true, wenn: d => d.folge && d.modus !== "spanne" },
+    { t: "an", k: "folge", l: "Zeitfolge (gleicher Abstand)", gen: true, wenn: d => d.modus !== "spanne" }, { t: "wahl", k: "abstand", l: "Abstand", o: [["5", "5 min"], ["15", "15 min"], ["30", "30 min"], ["60", "1 h"], ["90", "1½ h"]], std: "15", gen: true, wenn: d => d.folge && d.modus !== "spanne" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
   gen: uhrGen,
   eigen: {

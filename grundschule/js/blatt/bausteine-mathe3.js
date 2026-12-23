@@ -304,7 +304,7 @@ baustein("malplushaus", {
   neu: () => ({ anw: HAUS_ANW.rechnen, aufbau: "rechnen", keller: "9", n: 4, ziel: 24, frage: false, fz: 2 }),
   anw: HAUS_ANW.rechnen,
   f: [{ t: "selbst" }, { t: "katwahl", k: "aufbau", l: "Aufbau", o: [["Rechnen", [["rechnen", "Keller gegeben"], ["luecken", "Lücken finden"]]], ["Entdecken", [["links", "Linke Kellerzahl wächst"], ["rechts", "Rechte Kellerzahl wächst"], ["aussen", "Beide äußeren Kellerzahlen wachsen"], ["gegen", "Links wächst, rechts schrumpft"], ["mitte", "Mittlere Kellerzahl wächst"], ["doppelt", "Mittlere Kellerzahl verdoppelt sich"], ["tausch", "Äußere Kellerzahlen tauschen"], ["gleichemitte", "Gleiche Mittelzahl"]]], ["Forschen", [["ziel", "Dachzahl treffen"], ["mittedach", "Mittel- und Dachzahl gegeben"], ["zehner", "Dachzahl ist eine Zehnerzahl"]]]], gen: true },
-    { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["3", "3"]], gen: true, wenn: d => ["links", "rechts", "aussen", "gegen", "mitte"].includes(d.aufbau) },
+    { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["3", "3"]], std: "1", gen: true, wenn: d => ["links", "rechts", "aussen", "gegen", "mitte"].includes(d.aufbau) },
     { t: "zahl", k: "ziel", l: "Dachzahl", min: 2, max: 1000, gen: true, wenn: d => d.aufbau === "ziel" },
     { t: "wahl", k: "keller", l: "Kellerzahlen bis", o: [["5", "5"], ["9", "9"], ["10", "10"], ["20", "20"]], gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true },

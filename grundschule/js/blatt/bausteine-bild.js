@@ -140,7 +140,7 @@ baustein("bildwort", {
     { t: "wuerfel", l: "Neu mischen" },
     { t: "eigen", k: "items", l: "Bilder auswählen", html: d => { const s = satzVon(d), an = new Set(d.items || []);
       return `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="items">${s.items.filter(passt(d)).map(it => `<button data-v="${it.f}" class="${an.has(it.f) ? "an" : ""}">${it.w}</button>`).join("")}</div>`; } },
-    { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true },
+    { t: "an", k: "wahlFest", l: "Auswahl beim Mischen behalten", gen: true },
     SP,
     { t: "wahl", k: "lage", l: "Schreiblinie", o: [["unter", "Unter dem Bild"], ["neben", "Neben dem Bild"]], wenn: ist("beschriften") },
     { t: "zahl", k: "zeilen", l: "Schreibzeilen", min: 1, max: 6, wenn: ist("beschriften") },
@@ -159,12 +159,12 @@ baustein("bildwort", {
   gen(d) {
     modusPruefen(d);
     const s = satzVon(d), p = pool(d), m = MODUS[d.modus] || MODI[0];
-    const sig = JSON.stringify([d.items, d.modus, d.satz, +d.n, !!d.fest]);
+    const sig = JSON.stringify([d.items, d.modus, d.satz, +d.n, AB.behalten(d)]);
     const nochmal = sig === d._sig;                           // nichts geändert → „Neu mischen“
     let l = (d.items || []).filter(f => p.includes(f));
-    if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.fest = true; // Bilder selbst gewählt
+    if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.wahlFest = true; // Bilder selbst gewählt
     const n = Math.max(1, Math.min(p.length, +d.n || 6));
-    if (!l.length || (nochmal && !d.fest)) l = mischen(p).slice(0, n);
+    if (!l.length || (nochmal && !AB.behalten(d))) l = mischen(p).slice(0, n);
     else {
       if (nochmal) l = mischen(l);
       if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(p.filter(f => !l.includes(f))).slice(0, n - l.length)]; }
@@ -175,7 +175,7 @@ baustein("bildwort", {
     if (!d.anw || ANW.includes(d.anw)) d.anw = m[2];
     if (!d.sym || !d.sym.length || (d.sym.length === 1 && SYMS.includes(d.sym[0]))) d.sym = [m[3]];
     if (!+d.gr || [...Object.values(STD_GR), 24].includes(+d.gr)) d.gr = STD_GR[m[0]];   // 24 = frühere Voreinstellung „Bilder oben“
-    d._items = [...d.items]; d._n = d.n; d._sig = JSON.stringify([d.items, d.modus, d.satz, +d.n, !!d.fest]);
+    d._items = [...d.items]; d._n = d.n; d._sig = JSON.stringify([d.items, d.modus, d.satz, +d.n, AB.behalten(d)]);
   },
   render(d, c) {
     const s = satzVon(d);
@@ -183,7 +183,7 @@ baustein("bildwort", {
     if (!pool(d).length) return { h: 10, svg: txt(0, 6, "Zu diesen Bildern gibt es keine Angabe, wofür man sie braucht.", { fam: c.fam, size: c.size * .85, farbe: FARBE.grau }), br: [] };
     if (!Array.isArray(d.items) || !d.items.length) this.gen(d);
     else if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) { // per Rechtsklick entfernt
-      d.fest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; d._sig = JSON.stringify([d.items, d.modus, d.satz, +d.n, !!d.fest]); }
+      d.wahlFest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; d._sig = JSON.stringify([d.items, d.modus, d.satz, +d.n, AB.behalten(d)]); }
     const l = auswahl(d);
     if (!l.length) { delete d._sig; d.items = []; this.gen(d); return this.render(d, c); }
     ergaenze(d, l);

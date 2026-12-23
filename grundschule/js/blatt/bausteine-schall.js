@@ -81,7 +81,7 @@ const WS_ANWS = WS_MODI.map(m => m[2]), WS_SYMS = WS_MODI.map(m => m[3]);
 const wsPool = d => KLINGT.map(x => x[0]).filter(x => d.rohr || TEIL[x] !== 5);
 /* ausgewogen: reihum aus jeder Gruppe */
 const wsWaehle = (pool, n) => { const nach = mischen(TEILE.map((_, i) => mischen(pool.filter(x => TEIL[x] === i))).filter(a => a.length)), out = []; let k = 0; while (out.length < n && nach.some(a => a.length)) { const a = nach[k++ % nach.length]; if (a.length) out.push(a.shift()); } return mischen(out); };
-const wsSig = d => JSON.stringify([d.items, +d.n, !!d.fest, !!d.rohr]);
+const wsSig = d => JSON.stringify([d.items, +d.n, AB.behalten(d), !!d.rohr]);
 baustein("wasschwingt", {
   name: "Was schwingt?", kat: "sache", versteckt: true, such: "schall schwingung instrumente musik gitarre trommel triangel xylofon flöte saite fell schallquelle",
   ic: "M3 12c1.5-7 3-7 4.5 0s3 7 4.5 0 3-7 4.5 0 3 7 4.5 0",
@@ -92,16 +92,16 @@ baustein("wasschwingt", {
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 15, gen: true },
     { t: "wuerfel", l: "Neu mischen" },
     { t: "eigen", k: "items", l: "Auswahl", html: d => { const an = new Set(d.items || []); return `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="items">${wsPool(d).map(p => `<button data-v="${p}" class="${an.has(p) ? "an" : ""}">${p}</button>`).join("")}</div>`; } },
-    { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true },
+    { t: "an", k: "wahlFest", l: "Auswahl beim Mischen behalten", gen: true },
     { t: "an", k: "rohr", l: "Auch Rohrblatt-Instrumente", gen: true },
     QUELLE_F,
   ],
   gen(d) {
     const pool = wsPool(d), m = WS_MODI.find(x => x[0] === d.modus) || WS_MODI[0];
-    if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.fest = true;
+    if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.wahlFest = true;
     const n = Math.max(2, Math.min(pool.length, +d.n || 5)), nochmal = wsSig(d) === d._sig && d._modus === d.modus;
     let l = (d.items || []).filter(x => pool.includes(x));
-    if (!l.length || (nochmal && !d.fest) || (d._rohr != null && d._rohr !== !!d.rohr && !d.fest)) l = wsWaehle(pool, n);
+    if (!l.length || (nochmal && !AB.behalten(d)) || (d._rohr != null && d._rohr !== !!d.rohr && !AB.behalten(d))) l = wsWaehle(pool, n);
     else if (nochmal) l = mischen(l);
     else if (d._n != null && +d.n !== d._n) l = n < l.length ? l.slice(0, n) : [...l, ...wsWaehle(pool.filter(x => !l.includes(x)), n - l.length)];
     d.items = l; d.n = l.length; d.mix = Array.from({ length: 6 }, () => Math.random());
@@ -110,7 +110,7 @@ baustein("wasschwingt", {
   },
   render(d, c) {
     if (!d.items?.length || !d.mix) this.gen(d);
-    else if (JSON.stringify(d.items) !== JSON.stringify(d._items)) { d.fest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; d._sig = wsSig(d); }
+    else if (JSON.stringify(d.items) !== JSON.stringify(d._items)) { d.wahlFest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; d._sig = wsSig(d); }
     const l = d.items.filter(x => x in TEIL), da = [...new Set(l.map(x => TEIL[x]))].sort((a, b) => a - b);
     if (d.modus === "tabelle") return quelle(d, c, AB.kreuzTabelle(c, l.map(x => [x, da.indexOf(TEIL[x])]), da.map(i => TEILE[i])), "12");
     const o = { fam: c.fam, size: c.size }, lw = Math.max(...l.map(x => txtBreite(x, o))), rw = Math.max(...da.map(i => txtBreite(TEILE[i], o)));

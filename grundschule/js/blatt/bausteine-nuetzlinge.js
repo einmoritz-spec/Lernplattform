@@ -104,7 +104,7 @@ const ist = (...m) => d => m.includes(d.modus);
 const MIT_AUSWAHL = ["hilfe", "geraet", "bild", "geraetbild", "womit", "ernaehrung", "richtig", "begriffe"];
 const STD_N = { hilfe: 5, geraet: 5, bild: 4, geraetbild: 5, womit: 8, ernaehrung: 6, richtig: 8, begriffe: 6 };
 const poolVon = d => d.modus === "hilfe" ? HILFE.map(x => x[0]) : d.modus === "geraet" ? GERAETE.map(x => x[0]) : d.modus === "bild" ? BGRUPPE(d.gruppe || "nisthilfen") : d.modus === "geraetbild" ? GBILD : d.modus === "womit" ? WOMIT.map(x => x[0]) : d.modus === "ernaehrung" ? ERN.map(x => x[0]) : d.modus === "richtig" ? RF.map(x => x[0]) : d.modus === "begriffe" ? BEGRIFFE.map(x => x[0]) : [];
-const sigVon = d => JSON.stringify([d.items, d.modus, +d.n, !!d.fest, d.was, d.gruppe]);
+const sigVon = d => JSON.stringify([d.items, d.modus, +d.n, AB.behalten(d), d.was, d.gruppe]);
 
 baustein("nuetzlinge", {
   name: "Nützlinge und Tiere im Garten", kat: "sache", versteckt: true, such: "nützlinge nützling schädling tiere garten insekten wildbienen nisthilfe insektenhotel ohrwurm florfliege marienkäfer blattlaus kescher barberfalle neozoen ameisenlöwe biotop artenschutz stockrose schulgarten",
@@ -122,7 +122,7 @@ baustein("nuetzlinge", {
     { t: "wuerfel", l: "Neu mischen", wenn: d => d.modus !== "beobachten" },
     { t: "eigen", k: "items", l: "Auswahl", wenn: d => MIT_AUSWAHL.includes(d.modus), html: d => { const an = new Set(d.items || []);
       return `<div class="ab-seg mehr raster" style="--sp:${["bild", "womit"].includes(d.modus) ? 2 : 1}" data-mehrliste="items">${poolVon(d).map(p => `<button data-v="${p.replace(/"/g, "&quot;")}" class="${an.has(p) ? "an" : ""}">${p}</button>`).join("")}</div>`; } },
-    { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => MIT_AUSWAHL.includes(d.modus) },
+    { t: "an", k: "wahlFest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => MIT_AUSWAHL.includes(d.modus) },
     { t: "an", k: "erste", l: "Schritt 1 vorgeben", wenn: ist("reihe") },
     { t: "an", k: "speicher", l: "Wörter vorgeben", wenn: ist("hilfe", "geraet", "bild") },
     { t: "an", k: "korr", l: "Falsche Aussagen berichtigen", wenn: ist("richtig") },
@@ -130,11 +130,11 @@ baustein("nuetzlinge", {
   gen(d) {
     const m = MODUS[d.modus] || MODI[0], pool = poolVon(d);
     const nochmal = sigVon(d) === d._sig;
-    if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.fest = true;
+    if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.wahlFest = true;
     const nmax = MIT_AUSWAHL.includes(d.modus) ? pool.length : 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
-      if (!l.length || l.length < (d.items || []).length || (nochmal && !d.fest)) l = waehle(d, pool, n);
+      if (!l.length || l.length < (d.items || []).length || (nochmal && !AB.behalten(d))) l = waehle(d, pool, n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; d.n = l.length;
@@ -149,7 +149,7 @@ baustein("nuetzlinge", {
   },
   render(d, c) {
     if (!d.perm || (MIT_AUSWAHL.includes(d.modus) && (!d.items || !d.items.length))) this.gen(d);
-    else if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items) && MIT_AUSWAHL.includes(d.modus)) { d.fest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; d.perm = mischen([...Array(Math.max(d.items.length, 2)).keys()]); d.perm2 = mischen([...Array(Math.max(d.items.length, 2)).keys()]); }
+    else if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items) && MIT_AUSWAHL.includes(d.modus)) { d.wahlFest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; d.perm = mischen([...Array(Math.max(d.items.length, 2)).keys()]); d.perm2 = mischen([...Array(Math.max(d.items.length, 2)).keys()]); }
     return (R[d.modus] || R.hilfe)(d, c);
   },
 });
