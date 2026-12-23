@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Lage, Landschaften, Flüsse und Städte, die 16 Bundesländer, Staat und Symbole, Teilung und Einheit.
 lehrplan: th26-s-15, th26-s-17, th15-s-15, th15-s-18, lsa-s34-bundesland, he-s-raum
 bild: sachunterricht/bundesland.svg
-buch: hdk 1–2 | bpbbl 1 | bpbfs 1 | mat hdk:1, hdk:2 | tudgeo 1 | tudland 1 | dsfl 1 | dsbev 1 | bfngl 1 | hlld 1 | dsflu 1 | ubafl 1 | dsberg 1 | sbbber 1 | snhh 1 | itnrwol 1 | btvo 1 | hlvfo 1 | hlbvg 1 | gg22 1 | bregh 1 | einigv2 1 | bpbtd 1 | hlddr 1 | spekthoehe 1 | schubert18 140, 148, 149–153 | daengeli18 260 | adaerde18 215, 223, 224, 225
+buch: hdk 1–2 | bpbbl 1 | bpbfs 1 | mat hdk:1, hdk:2 | tudgeo 1 | tudland 1 | dsfl 1 | dsbev 1 | bfngl 1 | hlld 1 | dsflu 1 | ubafl 1 | dsberg 1 | sbbber 1 | snhh 1 | itnrwol 1 | btvo 1 | hlvfo 1 | hlbvg 1 | gg22 1 | bregh 1 | einigv2 1 | bpbtd 1 | hlddr 1 | spekthoehe 1 | schubert18 140, 148, 149–153 | daengeli18 260 | adaerde18 215, 223, 224, 225 | natgeo 34, 35 | hlklima 15, 23 | lsaklim 20 | ggvoll 1 | bpbbs 1
 schlagworte: Deutschland, Bundesrepublik, Bundesland, Bundesländer, Landeshauptstadt, Hauptstadt, Berlin, Stadtstaat, Freistaat, Föderalismus, Bundesrat, Rhein, Elbe, Donau, Deutschlandkarte
 ---
 ## Sachinfo
@@ -23,6 +23,12 @@ Von der Küste bis zu den Alpen lassen sich fünf Großlandschaften unterscheide
 - **Alpen**
 
 Der Norden ist flach und hat Inseln in Nord- und Ostsee, im Süden liegen mit den Alpen hohe Berge. [[hlld 1]]
+
+### Wie die Landschaften entstanden sind
+Die heutigen **Mittelgebirge** sind die Reste älterer Gebirge, der **Varisziden**. [[natgeo 34]] In Süddeutschland und im Weser- und Leinebergland prägen **Schichtstufen** und Schichtrippen das Bild. [[natgeo 34]] Die Entstehung der **Alpen** begann in der Kreidezeit und dauert bis heute an; der Schutt der aufsteigenden Berge lagerte sich im **Alpenvorland** als **Molasse** ab. [[natgeo 34]] Den Norden haben die Eiszeiten geformt: Das Inlandeis schliff den Untergrund ab und hinterließ beim Rückzug mächtige Ablagerungen. [[natgeo 35]]
+
+### Klima
+Deutschland gehört zur Zone des warm-gemäßigten Regenklimas der mittleren Breiten. Überwiegend westliche Winde bringen das ganze Jahr über feuchte Luft vom Atlantik. [[hlklima 15]] Im Zeitraum 1991 bis 2019 fielen im Mittel 794 mm Niederschlag im Jahr. [[lsaklim 20]] Regional gibt es Unterschiede: In Hessen etwa fallen die meisten Niederschläge in den Mittelgebirgen [[hlklima 23]], und die Gebiete im Regenschatten des Harzes sind besonders trocken. [[lsaklim 20]]
 
 ### Flüsse
 Große Flüsse mit ihrer Länge innerhalb Deutschlands (nach Destatis, Stand 2007): [[dsflu 1]]
@@ -69,7 +75,9 @@ Das Plakat der Bundeszentrale für politische Bildung zeigt die Länder mit ihre
 ### Bund und Länder [[bpbbl 1]] [[bpbfs 1]]
 Deutschland ist ein **Bundesstaat**: 16 Länder, die **Bundesländer**, bilden zusammen die Bundesrepublik. Drei davon sind **Stadtstaaten** – Berlin, Hamburg und Bremen sind Stadt und Land zugleich. Bayern, Sachsen und Thüringen nennen sich **Freistaat**; laut Grundgesetz sind trotzdem alle 16 Länder gleichberechtigt.
 
-Bund und Länder teilen sich die Aufgaben, das Grundgesetz legt fest, wer wofür zuständig ist: Der Bund kümmert sich z. B. um die Außenpolitik, die Länder z. B. um Schulen und die Polizei. Über den **Bundesrat** wirken die Länder an der Politik des Bundes mit. Diese Aufteilung der Macht heißt **Föderalismus** (von lateinisch *foedus* „Bündnis“).
+Nach dem Grundgesetz ist die Bundesrepublik Deutschland ein **demokratischer und sozialer Bundesstaat**; alle Staatsgewalt geht vom Volk aus. [[ggvoll 1]] Begrifflich steht der Bundesstaat zwischen **Staatenbund** und **Einheitsstaat**. [[bpbbs 1]] Das Kaiserreich von 1871 war bereits ein Bundesstaat, die Weimarer Republik demokratisierte ihn, die Nationalsozialisten ersetzten ihn durch einen Einheitsstaat, und 1949 wurde das Bundesstaatsprinzip im Grundgesetz verankert. [[bpbbs 1]] Es ist durch die **Ewigkeitsklausel** besonders geschützt [[bpbbs 1]]: Die Gliederung des Bundes in Länder darf auch durch eine Verfassungsänderung nicht abgeschafft werden. [[ggvoll 1]] Die Ausübung staatlicher Aufgaben ist grundsätzlich Sache der Länder, soweit das Grundgesetz nichts anderes bestimmt [[ggvoll 1]]; wo Bundes- und Landesrecht sich widersprechen, gilt Bundesrecht. [[ggvoll 1]] Die Verwaltung liegt überwiegend bei den Ländern. [[bpbbs 1]]
+
+Bund und Länder teilen sich die Aufgaben, das Grundgesetz legt fest, wer wofür zuständig ist: Der Bund kümmert sich z. B. um die Außenpolitik, die Länder z. B. um Schulen und die Polizei. Über den **Bundesrat** wirken die Länder bei der Gesetzgebung und Verwaltung des Bundes mit. [[ggvoll 1]] Diese Aufteilung der Macht heißt **Föderalismus** (von lateinisch *foedus* „Bündnis“).
 
 ### Hauptstadt und Verfassungsorgane
 **Berlin** ist die Hauptstadt der Bundesrepublik. [[gg22 1]] **Verfassungsorgane** sind die obersten Einrichtungen des Staates, die das Grundgesetz vorsieht. [[hlvfo 1]] Dazu zählen der Bundestag, der Bundesrat, der Bundespräsident, die Bundesregierung, die Bundesversammlung, der Gemeinsame Ausschuss und das Bundesverfassungsgericht. [[btvo 1]]

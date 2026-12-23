@@ -5,10 +5,16 @@ klassen: 1, 2
 kurz: Gräser, Wiesenblumen, Insekten und Kleintiere – die Wiese als Lebensgemeinschaft.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/wiese.svg
-buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | hewies 2–3 | lnvbr 10–11 | laf 30 | blaseio15 82
+buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | hewies 2–3 | lnvbr 10–11 | laf 30 | blaseio15 82 | spwie 1 | spsue 1 | spint 1 | ubagru 1 | spast 1
 schlagworte: Wiese, Gräser, Löwenzahn, Gänseblümchen, Klee, Margerite, Insekten, Heuschrecke, Schmetterling, Regenwurm, Mähen, Blühwiese, Becherlupe
 ---
 ## Sachinfo
+### Was ist eine Wiese?
+Eine **Wiese** ist eine natürliche oder vom Menschen geschaffene Vegetationsform aus meist ausdauernden Gräsern und niedrigen krautigen Pflanzen. Vom Menschen bedingte Wiesen sind **Ersatzgesellschaften**: Sie sind an die Stelle der ursprünglichen Vegetation, vor allem des Waldes, getreten. Daneben gibt es natürliche **Urwiesen**, etwa oberhalb der Waldgrenze in den Alpen. Genutzte Wiesen werden ein- bis viermal im Jahr gemäht, um Heu als Viehfutter zu gewinnen, und mehr oder weniger stark gedüngt. [[spwie 1]] Wiesen gehören zum **Grünland**: Auf der Wiese werden Gräser, Kräuter und Hülsenfrüchte gemäht, auf der **Weide** grasen die Tiere selbst. [[laf 24]] Grünland macht mit 4,7 Millionen Hektar über ein Viertel der landwirtschaftlichen Nutzfläche Deutschlands aus. Es dient vor allem als Futterfläche, bietet vielen Arten Lebensraum, und seine Böden speichern Kohlenstoff. [[laf 25]]
+
+### Pflanzen der Wiese
+Typische Wiesenpflanzen sind Gräser wie Rotschwingel, Deutsches Weidelgras und Wiesenrispe, Hülsenfrüchte wie Rotklee und Luzerne sowie Kräuter wie der Löwenzahn. [[laf 24–25]] Gräser sind **Blütenpflanzen**. Die Süßgräser haben meist zwittrige Blüten, die der Wind bestäubt. Sie stehen in **Ährchen**, und ihr Halm ist rund, meist hohl und an den **Knoten** verdickt. [[spsue 1]] Bei Gräsern streckt sich der Halm auch an der Basis der Abschnitte zwischen den Knoten: Diese Wachstumszonen liegen zwischen bereits ausgewachsenen Bereichen (**interkalares Wachstum**). [[spint 1]]
+
 ### Lebensraum Wiese
 Artenreiche Wiesen entwickeln sich nur auf **nährstoffarmen Böden**; auf mineralstoffreichem Boden dominieren Löwenzahn und Gräser. [[lkb 78]] Ohne Eingriffe des Menschen stünde am Ende der natürlichen Entwicklung (Sukzession) in Mitteleuropa ein Wald. [[lkb 133]] Auf einer artenreichen Wiese wachsen Pflanzen wie Flockenblume, Schafgarbe oder Wilde Möhre; Insekten finden dort fast das ganze Jahr über Nahrung – vorausgesetzt, es wird selten und nicht alles auf einmal gemäht. [[bfp 15]]
 
@@ -20,13 +26,18 @@ Eine Wiese hat **Stockwerke** mit eigenen Bewohnern. Unten ist es relativ feucht
 
 Auf Äckern, Weiden und Wiesen leben auch **Feldhase, Feldmaus und Feldlerche**. [[laf 30]]
 
+### Nahrungsbeziehungen und Stoffkreislauf
+Die Pflanzen sind die **Produzenten**: Sie bauen mit Sonnenenergie Biomasse auf. Von ihr leben die **Konsumenten**: Pflanzenfresser wie Raupen, Schnecken oder Zikaden (Konsumenten 1. Ordnung) und räuberische Tiere wie Spinnen, Laufkäfer oder Singvögel (2. Ordnung), die wiederum von Greifvögeln oder Mardern gefressen werden können (3. Ordnung). **Destruenten** wie Bakterien und Pilze bauen abgestorbene organische Substanz zu Kohlenstoffdioxid, Wasser und Mineralstoffen ab, die den Pflanzen wieder zur Verfügung stehen. [[lkb 133]]
+
 ### Bedeutung und Gefährdung
+**Rückgang des Grünlands:** 1991 wurden in Deutschland noch über 5,3 Millionen Hektar als Dauergrünland bewirtschaftet, 2025 waren es rund 4,7 Millionen Hektar (28,5 % der landwirtschaftlich genutzten Fläche). Der Anteil ging bis 2013 zurück und ist seitdem weitgehend stabil. Ursachen für Verluste sind unter anderem eine intensivere Nutzung und die Konkurrenz um Flächen. Dabei kommen auf Grünlandstandorten über die Hälfte aller in Deutschland beobachteten Tier- und Pflanzenarten vor, und der Humus im Boden speichert Kohlenstoff. [[ubagru 1]]
+
 **Vom Rasen zur Blumenwiese:** Es genügt nicht, das häufige Mähen einzustellen – der Boden muss „ausgemagert“ werden, etwa durch konsequente, zweimal pro Jahr stattfindende Mahd, bei der das Heu entfernt wird. Auch dann kann es mehr als 10 Jahre dauern, bis sich die Artenvielfalt merklich erhöht. [[lkb 78]]
 
 ### Verhaltensregeln
 **Zecken:** Beim Durchstreifen von Wiesen helle, körperbedeckende Kleidung und festes Schuhwerk tragen; die wichtigste Maßnahme danach ist, den ganzen Körper und die Kleidung gründlich nach Zecken abzusuchen. [[nlgazk 1]]
 
-> Ein Löwenzahn ist eigentlich viele kleine Blüten in einem Körbchen.
+> Ein Löwenzahn ist eigentlich viele kleine Blüten in einem Körbchen: Er gehört zu den Korbblütlern, deren Einzelblüten (Zungen- oder Röhrenblüten) zu einem Körbchen vereint sind. Ein Haarkranz, der **Pappus**, kann als Flugapparat der Verbreitung der Früchte dienen. [[spast 1]]
 
 ### Unterrichtsgang auf die Wiese
 - **Nutzen:** Lernen am originalen Objekt; Arten, die man benennen kann, werden bewusster wahrgenommen und mehr wertgeschätzt. [[kill09 98–99]]

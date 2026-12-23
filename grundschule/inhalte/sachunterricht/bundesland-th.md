@@ -6,16 +6,16 @@ kurz: Das grüne Herz Deutschlands: Landkreise, Städte, Flüsse, Thüringer Wal
 laender: th
 lehrplan: th26-s-15, th26-s-17, th15-s-18, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-th.svg
-buch: thheu21 1 | thjb23 1 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1 | thfluss 1 | rpmit 1 | thhnz 1 | thtals 1 | kydenk 1 | thmh26 1 | bpbth22 1 | lhth 1 | bpbbuch 1 | buchwvb 1 | thbrat 1 | mvpth 1 | adaerde18 224–225 | schubert18 150
+buch: thheu21 1 | thjb23 1, 30 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1 | thfluss 1 | rpmit 1, 19 | thhnz 1 | thtals 1 | kydenk 1 | thmh26 1 | bpbth22 1 | lhth 1 | bpbbuch 1 | buchwvb 1 | thbrat 1 | mvpth 1 | adaerde18 224–225 | schubert18 150 | thbev25 1 | thgeol 2, 3 | thverf 1, 17, 18, 19, 24, 27, 28
 schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
 ---
 ## Sachinfo
 ### Thüringen im Überblick
 **Thüringen** liegt in der **Mitte Deutschlands** und wird wegen seiner Lage und seiner vielen Wälder das **„grüne Herz Deutschlands“** genannt. [[bpbth22 1]]
 
-Es hat rund **2,1 Millionen Einwohner**. **Landeshauptstadt** ist **Erfurt**. [[thheu21 1]]
+**Landeshauptstadt** ist **Erfurt**. [[thheu21 1]] Ende 2025 lebten 2 078 946 Menschen in Thüringen, also rund **2,1 Millionen**. [[thbev25 1]] Das waren 1,0 % weniger als im Jahr davor: Es starben 20 125 Menschen mehr, als geboren wurden, und auch die Zuwanderung ging zurück. 8,4 % der Einwohner hatten eine ausländische Staatsangehörigkeit. [[thbev25 1]]
 
-Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenburg. Nachbarn: Niedersachsen und Sachsen-Anhalt im Norden, Sachsen im Osten, Bayern im Süden und Hessen im Westen. [[lhth 1]]
+Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenburg. [[lhth 1]] Die Landesgrenze ist 1 345 km lang: Thüringen grenzt an Bayern (378 km), Sachsen-Anhalt (307 km), Sachsen (279 km), Hessen (269 km) und Niedersachsen (112 km). [[thjb23 30]]
 
 ### Landschaft
 - **Thüringer Wald** mit dem **Rennsteig**, einem 169 km langen Kamm- und Wanderweg [[thkre19 1]]
@@ -24,6 +24,12 @@ Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenbur
 - **Thüringer Becken** in der Mitte und im Nordwesten mit fruchtbaren Böden; an seinem Rand liegen Höhenzüge wie der Hainich [[lhth 1]]
 - **Flüsse:** Saale (längster Fluss, 196 km im Land), Werra, Unstrut [[thfluss 1]], dazu Ilm, Gera [[rpmit 1]] und Weiße Elster [[thhnz 1]]
 - **Stauseen:** Bleiloch und Hohenwarte stauen die Saale; Bleiloch ist die größte Talsperre Deutschlands [[thtals 1]]
+
+### Entstehung der Landschaften
+Der **Thüringer Wald** besteht überwiegend aus Gesteinen des obersten Karbons und des Perms. [[thgeol 2]] Das Thüringer Schiefergebirge ist Teil des **variskischen Gebirges**. [[thgeol 2]] Die Thüringer Mulde, der geologische Bau unter dem Thüringer Becken, besteht weitgehend aus Gesteinen des **Zechsteins** und der **Trias**. [[thgeol 3]] Am Kyffhäuser stehen Sandsteine und Konglomerate aus dem Oberkarbon an. [[thgeol 3]] In den Eiszeiten erreichte das von Norden vordringende Inlandeis Thüringen. [[thgeol 3]]
+
+### Klima
+Große Teile Mittelthüringens sind regenarm: Im Zentrum des Thüringer Beckens fallen im langjährigen Mittel weniger als 480 mm Niederschlag im Jahr. Der Thüringer Wald ist dagegen niederschlagsreich, mit bis zu 1 200 mm im Jahr. [[rpmit 19]]
 
 ### Natur und Kultur
 - **Nationalpark Hainich** (alte Buchenwälder, UNESCO-Weltnaturerbe) [[unmpl 1]] mit Baumkronenpfad [[mvpth 1]]
@@ -41,8 +47,11 @@ Wappen: ein goldgekrönter, rot-silbern gestreifter **Löwe** auf blauem Grund, 
 
 Thüringen hat **17 Landkreise** [[thheu21 1]] und **5 kreisfreie Städte**: Erfurt, Gera, Jena, Suhl und Weimar. [[thstatk 1]] Eisenach gehört seit Juli 2021 wieder zum Wartburgkreis. [[thstatg 1]]
 
+### Verfassung und Staatsorgane
+Die heutige Verfassung vom 25. Oktober 1993 [[thverf 1]] wurde als letzte der ostdeutschen Landesverfassungen verabschiedet. [[bpbth22 1]] Nach ihr ist Thüringen ein Land der Bundesrepublik Deutschland [[thverf 17]], und alle Staatsgewalt geht vom Volk aus. [[thverf 18]] Der **Landtag** ist das vom Volk gewählte oberste Organ der demokratischen Willensbildung [[thverf 18]] und wird auf fünf Jahre gewählt. [[thverf 19]] Die **Landesregierung** ist das oberste Organ der vollziehenden Gewalt [[thverf 24]], der **Verfassungsgerichtshof** ein selbstständiges und unabhängiges Gericht des Landes. [[thverf 27]] Folgt der Landtag einem **Volksbegehren** nicht, kommt es zum **Volksentscheid** über den Gesetzentwurf. [[thverf 28]]
+
 ### Geschichte
-Das Land Thüringen wurde zum ersten Mal **1920** gegründet. In der **DDR** schaffte man die Länder 1952 praktisch ab, an die Stelle Thüringens traten die Bezirke **Erfurt, Gera und Suhl**. Mit der deutschen Einheit **1990** entstand das Land neu. [[bpbth22 1]]
+Das Land Thüringen wurde zum ersten Mal **1920** gegründet, als sich sieben Freistaaten zu einer „kleinthüringischen Lösung“ zusammenschlossen. [[bpbth22 1]] Ende 1946 erhielt es eine eigene Verfassung. [[bpbth22 1]] In der **DDR** schaffte man die Länder 1952 praktisch ab, an die Stelle Thüringens traten die Bezirke **Erfurt, Gera und Suhl**. Mit der deutschen Einheit **1990** entstand das Land neu. [[bpbth22 1]]
 
 ### Erinnern
 Auf dem Ettersberg bei Weimar errichtete die SS 1937 das Konzentrationslager **Buchenwald**. Am 11. April 1945 befreite es die US-Armee. Heute erinnert dort eine Gedenkstätte an die Verbrechen. [[bpbbuch 1]]

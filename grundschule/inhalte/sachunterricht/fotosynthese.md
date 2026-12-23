@@ -5,19 +5,34 @@ klassen: 3, 4
 kurz: Mit Licht, Wasser und Luft stellen grüne Pflanzen Zucker her – und geben dabei Sauerstoff ab.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, th15-s-g2, th15-s-6, he-s-natur
 bild: sachunterricht/fotosynthese-karte.svg
-buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1 | wb 12, 24–25 | wf 82 | schrenk18 96
+buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1 | wb 12, 24–25 | wf 82 | schrenk18 96 | spfot 1 | botol 1 | nabuhf 1
 schlagworte: Fotosynthese, Photosynthese, Blattgrün, Chlorophyll, Sauerstoff, Kohlenstoffdioxid, Zucker, Traubenzucker, Stärke, Licht, Blatt, Spaltöffnungen, Wasserpest, Pflanzenernährung, Erzeuger
 ---
 ## Sachinfo
-Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthese** (auch *Photosynthese*): In den Blättern werden mit Sonnenenergie aus Kohlenstoffdioxid und Wasser Kohlenhydrate. [[wb 12]]
+Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthese** (auch *Photosynthese*): In den Blättern werden mit Sonnenenergie aus Kohlenstoffdioxid und Wasser Kohlenhydrate. [[wb 12]] Allgemein ist Fotosynthese der Aufbau organischer aus anorganischen Verbindungen, bei dem Sonnenenergie gespeichert wird. Außer den Pflanzen betreiben sie auch Algen und Cyanobakterien. [[spfot 1]]
 
-**Wortgleichung:** Wasser + Kohlenstoffdioxid → (mit Licht und Blattgrün) → Zucker + Sauerstoff
+**Wortgleichung:** Wasser + Kohlenstoffdioxid → (mit Licht und Blattgrün) → Zucker + Sauerstoff [[wf 79]]
+
+**Summengleichung** (vereinfachte Gesamtbilanz): 6 CO₂ + 6 H₂O → C₆H₁₂O₆ (Glucose) + 6 O₂ [[botol 1]]
 
 - **Wasser** nehmen die Wurzeln auf; weil über die Blätter Wasser verdunstet, wird es bis in die Baumkrone gesaugt. [[wb 12]]
 - **Kohlenstoffdioxid** kommt aus der Luft. [[wb 12]] Auf der Blattunterseite sitzen tausende winzige **Spaltöffnungen**, die sich öffnen und schließen können. [[wb 24–25]]
 - **Licht** liefert die Energie. Eine zentrale Rolle spielt das **Blattgrün** (Chlorophyll), das die Blätter grün färbt. [[wb 24]]
 - Es entstehen **Zucker** und **Stärke**. Der Zucker wandert dorthin, wo die Pflanze wächst; sie baut daraus Blätter, Wurzeln, Früchte und Holz. [[wb 24]]
 - Dabei entsteht außerdem **Sauerstoff**, den wir zum Atmen brauchen. [[wb 25]]
+
+### Zwei Teilschritte in den Chloroplasten
+Bei Pflanzen läuft die Fotosynthese in den **Chloroplasten** ab, kleinen Bestandteilen der Zelle. Sie besteht aus zwei aufeinander aufbauenden Teilen: [[spfot 1]]
+- **Lichtreaktionen:** An den Membranen im Inneren der Chloroplasten (**Thylakoide**) wird mit Hilfe der Lichtenergie Wasser gespalten und dabei Sauerstoff frei. Es entstehen die energiereichen Stoffe **ATP** und **NADPH**. [[spfot 1]]
+- **Calvin-Zyklus:** Im Grundraum der Chloroplasten (**Stroma**) wird mit ATP und NADPH das Kohlenstoffdioxid zu Kohlenhydraten umgebaut. [[spfot 1]]
+
+Der freigesetzte Sauerstoff stammt also aus dem Wasser und nicht aus dem Kohlenstoffdioxid. [[spfot 1]] [[botol 1]]
+
+### Wovon die Fotosyntheseleistung abhängt
+Bei wenig Licht begrenzt das Licht die Leistung. Bei starker Beleuchtung setzen die Enzyme des Calvin-Zyklus die Grenze, und sehr starkes Licht kann die Fotosynthese sogar hemmen. Auch der Gehalt der Luft an Kohlenstoffdioxid kann begrenzend wirken. Von der einfallenden Sonnenenergie wird nur ein kleiner Teil, etwa 5 %, chemisch gebunden. [[spfot 1]]
+
+### Entdeckungsgeschichte
+Joseph Priestley beobachtete 1771, dass grüne Pflanzen Sauerstoff abgeben und so die Luft „verbessern“. Jan Ingenhousz (1730–1799) erkannte die Bedeutung des Lichts und dass der Kohlenstoff der Pflanzen aus der Luft stammt. Nicolas Théodore de Saussure zeigte 1804, dass die Gewichtszunahme der Pflanzen nicht allein durch die Aufnahme von Kohlenstoff und Mineralstoffen erklärt werden kann. Julius Robert Mayer formulierte 1842, dass Pflanzen die Energie des Lichts in chemische Energie umwandeln. [[botol 1]]
 
 ### Fotosynthese im Schulgarten
 - **Keimling:** Der Nährstoffvorrat im Samen ermöglicht nach der Keimung die Ausbildung von Wurzel, Sprossachse und Blättern, bevor die Pflanze beginnt, sich durch Fotosynthese selbst zu ernähren (**Autotrophie**). → [Pflanzen – Aufbau und Wachstum](#/thema/sachunterricht/pflanzen-wachstum) [[lkb 33]]
@@ -28,6 +43,7 @@ Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthes
 - **Versuchspflanze:** Der Tannenwedel (*Hippuris vulgaris*) mit beblätterten Sprossen unter und über Wasser ist gut geeignet für Photosyntheseversuche. [[lkb 83]]
 
 ### Warum Fotosynthese für alle wichtig ist
+- Fast der gesamte Sauerstoff der Erdatmosphäre stammt aus der Fotosynthese. [[spfot 1]]
 - Pflanzen sind die **Produzenten**: Sie bauen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf. Konsumenten – auch wer Fleisch isst – sind auf die durch Photosynthese erzeugte organische Substanz direkt oder indirekt angewiesen. [[lkb 133]]
 - Bäume **binden Kohlenstoffdioxid** und lagern den Kohlenstoff im Holz ein: Die Wälder in Deutschland binden so jährlich 44 Millionen Tonnen CO₂. [[wf 82]]
 
@@ -37,7 +53,7 @@ Pflanzen **atmen** auch: Sie nehmen Sauerstoff auf und geben Kohlenstoffdioxid a
 ### Ohne Licht keine Fotosynthese
 Pflanzen, die im Dunkeln wachsen, **vergeilen** (Etiolement): Ihre Sprossabschnitte werden stark verlängert, die Blätter bleiben klein, und meist bildet sich kein Blattgrün – die Pflanze ergrünt nicht. So nutzt sie ihre Baustoffe, um möglichst schnell ans Licht zu kommen. Eine Kartoffel treibt im Dauerdunkel einen farblosen, langen Spross. [[spetio 1]]
 
-> Im **Herbst** bauen Laubbäume das Blattgrün ab und holen wertvolle Stoffe zurück in den Baum. Dann werden gelbe und orange Farbstoffe sichtbar, die vorher vom Grün überdeckt waren.
+> Im **Herbst** bauen Laubbäume das Blattgrün ab und holen wertvolle Stoffe zurück in den Baum. [[wb 12]] Die Herbstfarben gehen auf gelbe bis orange **Carotinoide** und Xanthophylle sowie auf rote **Anthocyane** zurück, die das Blatt teilweise erst im Herbst bildet. [[nabuhf 1]]
 
 ### Was Kinder mitbringen
 Manche Kinder ahnen, dass Pflanzen und besonders Bäume mit ihren Blättern das Sonnenlicht auf eine Weise nutzen, die Tieren und Menschen fehlt. Daran lässt sich anknüpfen. Die Vorstellung, dass grüne Pflanzen Lichtenergie in chemische Energie umwandeln, haben Grundschulkinder dagegen nicht. Eine größere Studie (Bertsch 2008) zeigt, dass Grundschulkinder am Pflanzenstoffwechsel mit guten Ergebnissen arbeiten können; die energetische Seite blieb dabei wegen ihrer fachlichen Schwierigkeit außen vor. [[schrenk18 96]]
@@ -96,6 +112,7 @@ Auf eine frische Kartoffelscheibe einen Tropfen **Iod-Kaliumiodid-Lösung** (Apo
 - der Sauerstoff: entsteht bei der Fotosynthese; wir brauchen ihn zum Atmen [[wb 25]]
 - der Zucker: entsteht bei der Fotosynthese; die Pflanze braucht ihn zum Wachsen [[wb 24]]
 - die Stärke
+- der Chloroplast: Bestandteil der Pflanzenzelle, in dem die Fotosynthese abläuft [[spfot 1]]
 - die Wortgleichung
 - die Autotrophie: Pflanzen ernähren sich nach der Keimung durch Fotosynthese selbst [[lkb 33]]
 - die Biomasse: wird von Pflanzen mit Sonnenenergie aus Wasser und Kohlenstoffdioxid aufgebaut [[lkb 133]]

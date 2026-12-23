@@ -5,22 +5,35 @@ klassen: 1, 2, 3, 4
 kurz: Laub- und Nadelbäume erkennen, Blätter und Früchte sammeln, Bäume im Jahreslauf.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-3, th15-s-5, pr-nawi-tb4, pr-nawi-tb5, pr-ls-nawi12
 bild: sachunterricht/baum.svg
-buch: wf 12–43, 31, 80–81, 8 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81, 7–78 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1 | schrenk18 89, 94, 96 | sdwkast 1
+buch: wf 12–43, 31, 80–81, 8 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81, 7–78 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1 | schrenk18 89, 94, 96 | sdwkast 1 | spbaum 1 | spstr 1 | spkam 1 | spwtr 1 | nabuhf 1 | spnack 1
 schlagworte: Laubbaum, Nadelbaum, Strauch, Eiche, Buche, Ahorn, Linde, Kastanie, Fichte, Kiefer, Tanne, Lärche, Blätter, Früchte, Jahreslauf, Herbarium, Baumbestimmung
 ---
 ## Sachinfo
-Haselnuss und Holunder gehören zur Strauchschicht des Waldes. [[wf 8]]
+### Baum und Strauch
+Ein **Baum** ist eine hohe Holzpflanze, die meist über 3 m hoch wird und in der Regel einen aufrechten Stamm entwickelt. Beim **Kronenbaum** ist der Stamm unten astlos und trägt eine Krone aus mehrfach verzweigten Seitentrieben. [[spbaum 1]] Ein **Strauch** ist ein Holzgewächs ohne Hauptstamm: Er besteht aus vielen kräftigen Seitentrieben, die vor allem an der Basis wachsen, während die Hauptachse meist verkümmert. Sträucher unter 50 cm heißen Zwergsträucher. [[spstr 1]] Haselnuss und Holunder gehören zur Strauchschicht des Waldes. [[wf 8]]
+
+### Aufbau: Stamm, Wurzel und Krone
+- **Rinde und Borke:** Außen schützt die **Borke**, die vor allem aus Korkzellen besteht und wasserdicht ist, den Stamm vor Kälte, Hitze, Verletzungen und Krankheitserregern. [[wb 63]]
+- **Kambium:** Unter der Rinde liegt ein dünnes Bildungsgewebe, das abwechselnd nach innen und nach außen neue Zellen abgibt. Von ihm geht das **Dickenwachstum** aus. [[spkam 1]]
+- **Leitungsbahnen:** Das Wasser steigt im **Xylem**, dem Holzteil, nach oben; angetrieben wird es vor allem durch die Verdunstung an den Blättern. [[spwtr 1]] Die in den Blättern erzeugten Zuckerverbindungen werden über die Leitungsbahnen dorthin transportiert, wo der Baum sie zum Wachsen braucht. [[wb 24]]
+- **Wurzeln:** Eine **Pfahlwurzel** reicht tief in den Boden, verankert den Baum gegen Stürme und erschließt tiefe Wasser- und Nährstoffvorräte, etwa bei Kiefer und Weißtanne. [[wb 47, 63]]
+
 
 ### Laub- und Nadelbäume
 - **Laubbäume** haben Blätter, die sie meist im Herbst abwerfen [[wb 12]]: Eiche, Buche, Ahorn, Linde, Birke, Rosskastanie.
 - **Nadelbäume** haben Nadeln und Zapfen [[wb 38]] und sind meist **immergrün**: Fichte, Kiefer, Tanne. Ausnahme: Als einziger heimischer Nadelbaum wirft die **Lärche** im Winter ihre Nadeln ab. [[wf 39]]
 
+Botanisch gehören die Nadelbäume zu den **Nacktsamern**: Ihre Samenanlagen liegen frei auf den Samen tragenden Blattorganen und sind nicht von ihnen eingeschlossen. [[spnack 1]]
+
 ### Bäume im Jahreslauf [[wb 12–13, 38, 51]]
 Frühling: Knospen und Blüten; Sommer: Laub und Früchte; Herbst: Laubfärbung und Laubfall; Winter: Knospen für das nächste Jahr sind schon da.
-- **Warum Laubbäume ihre Blätter abwerfen:** Über die Blätter verdunstet viel Wasser. Ist der Boden gefroren, können die Wurzeln nichts nachliefern – der Baum würde vertrocknen. Vor dem Laubfall holt er Nährstoffe aus den Blättern in Stamm und Wurzeln zurück; das Blattgrün wird abgebaut, die Herbstfärbung erscheint, ein Trenngewebe am Blattstiel schließt die Leitungsbahnen, dann fällt das Blatt.
+- **Warum Laubbäume ihre Blätter abwerfen:** Über die Blätter verdunstet viel Wasser. Ist der Boden gefroren, können die Wurzeln nichts nachliefern – der Baum würde vertrocknen. Vor dem Laubfall holt er Nährstoffe aus den Blättern in Stamm und Wurzeln zurück; das Blattgrün wird abgebaut, die Herbstfärbung erscheint, ein Trenngewebe am Blattstiel schließt die Leitungsbahnen, dann fällt das Blatt. [[wb 12]] Die gelben bis orangen Töne stammen von **Carotinoiden** und Xanthophyllen, die roten von **Anthocyanen**, die das Blatt teilweise erst im Herbst bildet. [[nabuhf 1]]
 - **Warum Nadelbäume grün bleiben:** Ihre Nadeln haben einen dicken Wachsüberzug, eine feste Haut und versenkte Spaltöffnungen und verlieren kaum Wasser. Fichtennadeln bleiben meist vier bis sieben Jahre am Baum, Kiefernnadeln zwei bis drei, Tannennadeln bis zu elf Jahre.
 - **Knospen** werden schon im Spätsommer angelegt; im Frühjahr pumpt der Baum nur noch Wasser hinein.
 - **Frühblüher** wie Buschwindröschen, Scharbockskraut, Lerchensporn und Bärlauch nutzen das Licht im Buchenwald, bevor sich das Laubdach im Mai schließt; danach ziehen sie sich in ihre Speicherorgane zurück. Mehr bei [Frühblüher](#/thema/sachunterricht/fruehblueher).
+
+### Blüten, Bestäubung und Samen
+Auch Bäume blühen. Fichte und Weißtanne sind wie fast alle Nadelbäume **einhäusig**: Männliche und weibliche Blüten sitzen auf demselben Baum. Die männlichen Blüten erzeugen große Mengen Pollen, den der **Wind** zu den weiblichen Blüten trägt. Dadurch ist der Baum nicht auf bestäubende Tiere angewiesen. [[wb 36, 67]] Die Samen reifen in **Zapfen**. Bei der Fichte fällt der Zapfen als Ganzes ab; bei der Tanne lösen sich Samen und Schuppen, und eine Spindel bleibt am Zweig. [[wb 67]] Verbreitet werden Samen zum Beispiel durch den Wind, wie die geflügelten Samen der Kiefer [[wb 47]], oder durch Tiere: Der Eichelhäher versteckt Eicheln als Wintervorrat im Boden, und aus den nicht wiedergefundenen können neue Bäume wachsen. [[wb 32]]
 
 ### Bäume bestimmen
 Zur Bestimmung nutzt man **Blätter, Früchte, Rinde, Knospen und Wuchsform**:
@@ -75,7 +88,7 @@ Ob Fichte, Kiefer, Buche oder Eiche: Dürre und Hitze erschweren die Wasserverso
 
 Die Broschüren nennen noch die Fichte als häufigsten Baum (Bundeswaldinventur 2012). Nach der Bundeswaldinventur 2022 ist es inzwischen die Kiefer (22 % des Holzbodens), vor Fichte (21 %), Buche (17 %) und Eiche (12 %) [[bwi22 6]]; die Fichte hat seit 2012 rund 460.000 Hektar verloren. [[thbwipm 1]]
 
-> Merkhilfe Fichte/Tanne: „Die Fichte sticht, die Tanne nicht.“ Fichtenzapfen hängen, Tannenzapfen stehen.
+> Merkhilfe Fichte/Tanne: „Die Fichte sticht, die Tanne nicht.“ Fichtenzapfen hängen, Tannenzapfen stehen. [[wf 29]] [[wb 67]]
 
 ### Was Kinder mitbringen
 Auffällig ist, dass Kinder Menschliches auf Bäume übertragen. Sie setzen den Stamm mit den Beinen, Harz mit Blut oder Tränen und Blätter mit Haaren gleich und trauen Bäumen Gefühle wie Angst oder Schmerz und eigene Absichten zu. Solche Deutungen können auch dabei helfen, schwierige Vorgänge zu verstehen. [[schrenk18 96]]
@@ -318,10 +331,11 @@ Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum ode
 
 ## Wortschatz
 ### Aufbau und Gruppen
-- der Baum
+- der Baum: hohe Holzpflanze, meist über 3 m, in der Regel mit aufrechtem Stamm [[spbaum 1]]
 - der Stamm
 - die Krone
-- der Strauch
+- der Strauch: Holzgewächs ohne Hauptstamm mit vielen kräftigen Seitentrieben [[spstr 1]]
+- die Borke: äußere, wasserdichte Schutzschicht des Stammes [[wb 63]]
 - der Laubbaum: Baum mit breiten Blättern, die er meist im Herbst abwirft (Eiche, Buche, Ahorn, Linde, Birke, Rosskastanie) [[wf 12–43]]
 - der Nadelbaum: Baum mit schmalen Nadeln, meist immergrün (Fichte, Kiefer, Tanne) [[wf 12–43]]
 - immergrün: ganzjährig grün; die meisten Nadelbäume behalten ihre Nadeln [[wf 12–43]]

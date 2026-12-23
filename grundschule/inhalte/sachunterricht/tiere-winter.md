@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Winterschlaf, Winterruhe, Winterstarre und Winteraktivität – wie Tiere den Winter überstehen.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-4, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb1
 bild: sachunterricht/igel.svg
-buch: hdw 2–21 | wrb 210–211, 217–220, 243, 260, 264–267, 276–279, 283, 286, 289 | gaf 51, 69–70 | dwsmaul 1 | nabuwi 1 | nabueh 1 | nabuigel 1
+buch: hdw 2–21 | wrb 210–211, 217–220, 243, 260, 264–267, 276–279, 283, 286, 289 | gaf 51, 69–70 | dwsmaul 1 | nabuwi 1 | nabueh 1 | nabuigel 1 | nabuente 1 | skwisch 1 | dtblig 306, 307, 308 | spwist 1 | lfuadv 1 | tpw 14
 schlagworte: Winterschlaf, Winterruhe, Winterstarre, winteraktiv, Igel, Siebenschläfer, Haselmaus, Fledermaus, Eichhörnchen, Kobel, Dachs, Fuchs, Feldhase, Weinbergschnecke, Frosch, Eidechse, Zugvögel, Fell, Vorrat
 ---
 ## Sachinfo
@@ -16,6 +16,8 @@ Bei Kälte muss man sich warm anziehen – genau das tun auch viele Tiere. **Vö
 
 Besonders gut isolieren die feinen **Daunenfedern** direkt am Körper der Vögel; darüber liegen festere **Deckfedern**. Bei Tierfellen ist es ähnlich: Nah am Körper ist die **Unterwolle** aus besonders feinen Haaren, darüber das schützende **Deckhaar**. Gute Winterjacken sind genauso aufgebaut: eine feste äußere Schicht gegen Wind und Wasser, darunter eine isolierende Schicht aus leichtem Material, das viel Luft einschließt. [[hdw 4]]
 
+An unbefiederten Körperteilen sparen Wasservögel Wärme durch einen **Gegenstrom-Wärmetauscher**: In den Beinen liegen feine Blutgefäße dicht nebeneinander, sodass das warme Blut auf dem Weg zu den Füßen das kalte Blut erwärmt, das zum Körper zurückfließt. Die Füße sind deshalb mit relativ kaltem Blut durchblutet, verlieren kaum Wärme und bringen das Eis nicht zum Schmelzen. So friert eine Ente nicht fest. [[nabuente 1]]
+
 ### Fünf Überwinterungsstrategien [[hdw 11–12]]
 In der kalten Jahreszeit verändern viele Tiere nicht nur ihr Aussehen, sondern auch ihr **Verhalten**. Es gibt fünf verschiedene Überwinterungsstrategien: [[hdw 5]]
 1. **Winterschlaf:** Der Igel frisst im Herbst besonders viel und bekommt eine Fettschicht, die gut isoliert. Bevor der Winter richtig beginnt, schlüpft er unter einen dicken Laubhaufen und schläft dort, bis es wieder wärmer wird. – *Igel, Fledermaus, Siebenschläfer, Murmeltier, Haselmaus* [[hdw 6]]
@@ -25,6 +27,15 @@ In der kalten Jahreszeit verändern viele Tiere nicht nur ihr Aussehen, sondern 
 5. **Zugvögel:** Wenn zum Winter hin die Nahrung knapp wird, starten sie in den Süden und überwintern in wärmeren Gebieten wie Südeuropa oder Afrika. Manche Arten starten schon im August, andere erst im Oktober oder noch später; zwischen März und Mai kommen sie zurück in ihre Brutgebiete. – *Storch, Schwalbe, Kuckuck, Star, Kranich, Nachtigall, Feldlerche* [[hdw 10]]
 
 Hinweis: Die Quelle zählt auch den **Maulwurf** zur Winterruhe und **Fische** zur Winterstarre; beide sind hier nicht aufgeführt. Der Maulwurf sammelt als Vorbereitung auf den Winter Nahrung in Vorratskammern – Regenwürmer, die er durch einen Biss lähmt – und gräbt seine Gänge bei Frost noch tiefer. [[dwsmaul 1]]
+
+### Was beim Winterschlaf und bei der Winterstarre im Körper geschieht
+Beim **Winterschlaf** sinkt die Körpertemperatur auf eine **Minimaltemperatur**. Die Atemfrequenz nimmt ab, und es treten Atempausen (**Apnoen**) von bis zu einer Stunde auf. Der Energieumsatz pro Tag kann auf ein Fünfzigstel des Sommerwerts fallen. Ausgelöst wird der Winterschlaf nicht allein durch äußere Faktoren wie die Temperatur, sondern auch durch innere Umstellungen des Körpers. [[skwisch 1]]
+
+Beim Igel ist Nahrungsmangel ein wesentlicher Auslöser. [[dtblig 306]] Seine Körpertemperatur nähert sich der Umgebungstemperatur an, das Herz schlägt statt etwa 200-mal nur noch 2- bis 12-mal pro Minute, und die Zahl der Atemzüge sinkt von 50 auf etwa 13 pro Minute. Der Schlaf wird immer wieder kurz unterbrochen. Während der etwa fünf Monate verliert der Igel 25 bis 40 Prozent seines Körpergewichts. [[dtblig 307]] Zum Aufwachen erzeugt er Wärme im **braunen Fettgewebe**, dessen Zellen Fettsäuren oxidieren; der Aufwachvorgang dauert rund 5 bis 6 Stunden. [[dtblig 308]]
+
+Bei der **Winterstarre** dagegen sinkt die Körpertemperatur wechselwarmer Tiere einfach mit der Außentemperatur, und die Körperfunktionen ruhen fast vollständig. [[spwist 1]] Manche Tiere schützen sich zusätzlich chemisch: Der Zitronenfalter senkt mit **Glycerin**, Sorbit und Eiweißen den Gefrierpunkt seiner Körperflüssigkeiten und überwintert an einem Ast oder im Laub. Andere Insekten überstehen den Winter nicht als erwachsenes Tier, sondern als Ei, Larve, Raupe oder Puppe. [[lfuadv 1]]
+
+Fische leben unter dem Eis weiter, weil Wasser bei 4 °C seine größte Dichte hat: Dieses Wasser sinkt ab, und das Tiefenwasser eines Sees behält den Winter über 4 °C, während oben Eis entsteht. Fische sind wechselwarm; die meisten Arten bleiben wach, verhalten sich sehr ruhig und fressen wenig, einige wie die Schleie fallen in Winterstarre. [[tpw 14]]
 
 ### Überwinterungsstrategien am Waldrand [[wrb 267]]
 Der erste Schnee fällt – es ist Winter. Viele Waldtiere schlafen oder ruhen sich aus. Sie halten Winterruhe, Winterschlaf oder sind in Winterstarre. Die winteraktiven Tiere, wie Reh und Fuchs, haben ein dichtes Winterfell bekommen. So schützen sie sich vor der eisigen Kälte. [[wrb 243]]
@@ -63,8 +74,6 @@ Igel sollten nicht aus falsch verstandener Fürsorge aufgenommen werden. Nur ein
 - **Vögel füttern:** Viele heimische Vogelarten überwintern hier und freuen sich über ein zusätzliches Nahrungsangebot. Finken und Spatzen sind ausgesprochene Körnerfresser, Amsel und Rotkehlchen mögen es etwas weicher und freuen sich über Haferflocken und Rosinen. Es muss nicht bei Meisenknödeln bleiben – jede Vogelart hat ihre Eigenheiten und Vorlieben. [[gaf 51]]
 - **Stauden stehen lassen:** Wer abgeblühte Stauden im Herbst stehen lässt, sorgt ganz automatisch für eine Erweiterung des winterlichen Futterangebots. Laub, auf freie Beetstellen oder unter Sträucher verteilt, schützt die Pflanzen im Winter und erhöht die Bodenvitalität. [[gaf 51]]
 - **Wespen:** Wespennester werden nur für ein Jahr „bewohnt“. Sterben die Wespen im Winter ab, kann man die Nester ohne Gefahr selbst entfernen. Vorher ist meist eine friedliche Koexistenz möglich; lässt sich die Entfernung nicht vermeiden, helfen Fachleute bei der Umsiedlung. Wespen sind nützlich: Ein Wespenstaat jagt bis zu einem halben Kilogramm Insekten pro Tag. [[gaf 69]]
-
-> Igel, die im Herbst unter 500 g wiegen, haben es schwer. Hilfe gibt es bei Igelstationen – nicht einfach mit nach Hause nehmen.
 
 ## Typische Fehler
 - Eichhörnchen halten keinen Winterschlaf (sondern Winterruhe). [[wrb 276]]

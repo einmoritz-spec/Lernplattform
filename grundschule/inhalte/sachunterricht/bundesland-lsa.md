@@ -6,7 +6,7 @@ kurz: Landkreise, Städte, Harz, Elbe, Börde und Welterbe in Sachsen-Anhalt.
 laender: lsa
 lehrplan: lsa-s34-bundesland, lsa-s34-region, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-lsa.svg
-buch: lsast 1 | lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | bpbst 1 | lmhim 1 | ltlsaw 1 | lsahoh 1 | ltlsav 1 | lsawein 1 | lsarom 1 | lsawill 2, 5, 20, 22, 24, 28, 30, 32 | lsamal 12–13, 16, 22, 30, 34, 36 | lsakr 1 | lsagesch 1 | lsageb 1 | pwharz 1 | adaerde18 224–225 | schubert18 150
+buch: lsast 1 | lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | bpbst 1 | lmhim 1 | ltlsaw 1 | lsahoh 1 | ltlsav 1 | lsawein 1 | lsarom 1 | lsawill 2, 5, 6, 8, 12, 14, 16, 20, 22, 24, 28, 30, 32, 38 | lsamal 12–13, 16, 22, 30, 34, 36 | lsakr 1 | lsagesch 1 | lsageb 1 | pwharz 1 | adaerde18 224–225 | schubert18 150 | lsaverf 18, 19, 1, 5, 6, 26, 30, 32, 33 | lsanat 1, 21, 11, 14, 19, 18 | lsaklim 20, 15
 schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, Harz, Brocken, Elbe, Saale, Bode, Börde, Altmark, Nationalpark Harz, Biosphärenreservat Mittelelbe, Himmelsscheibe von Nebra, Bauhaus, Landkreise
 ---
 ## Sachinfo
@@ -26,7 +26,16 @@ schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, 
 - **Flüsse:** Elbe (302 km im Land), Saale (179 km), Bode (161 km), dazu Mulde, Unstrut und Havel [[lsageb 1]]
 - **Seen:** Geiseltalsee, der größte See des Landes [[lsageb 1]], künstlich angelegt in einem früheren Braunkohlegebiet [[lsawill 32]]; Goitzsche bei Bitterfeld, der zweitgrößte See [[lsamal 12–13]]; Arendsee im Norden [[lsageb 1]] und Süßer See [[lsakr 1]]
 
+### Entstehung der Landschaften
+Die Landschaften des Landes lassen sich fünf naturräumlichen Großlandschaften zuordnen; Stadt- und Bergbaulandschaften gelten als eigene Landschaftstypen. [[lsanat 1]] Das Tiefland wurde in den Eiszeiten geformt: Die Gletscher der jüngsten, der **Weichselkaltzeit**, erreichten Sachsen-Anhalt nicht mehr, geprägt hat es vor allem die vorletzte, die **Saalekaltzeit**. [[lsanat 21]] Teile des Elbtals, etwa bei Werben, liegen in einem **Urstromtal**. [[lsanat 11]] Die Magdeburger Börde ist eine Ackerebene mit **Schwarzerden**. [[lsanat 14]] Im Harz reichen die Höhenstufen beim Brockenmassiv bis in den hochmontanen und subalpinen Bereich. [[lsanat 19]] An Unstrut und Helme liegt Buntsandstein, an Ilm und Saale liegen Muschelkalkplatten. [[lsanat 18]]
+
+### Klima
+Sachsen-Anhalt ist vergleichsweise trocken. Besonders wenig regnet es in den Gebieten im **Regenschatten** des Harzes, vor allem in der Magdeburger Börde; höhere Jahresniederschläge fallen nur im Harz. [[lsaklim 20]] Im Zeitraum 1991 bis 2019 fielen im Landesmittel 577 mm im Jahr, in ganz Deutschland 794 mm. [[lsaklim 20]] Die Jahresmitteltemperatur lag bei 9,7 °C gegenüber 8,7 °C in den Jahren 1961 bis 1990. [[lsaklim 15]]
+
 ### Natur und Kultur
+- **Harz:** das nördlichste deutsche Mittelgebirge [[lsawill 24]]
+- **Grünes Band** entlang der früheren innerdeutschen Grenze: Nationales Naturmonument und Lebensraum für 1 200 bedrohte Arten [[lsawill 12]]
+- **Mundarten:** vom Plattdeutschen bis zum Obersächsischen [[lsawill 8]]
 - **Nationalpark Harz** mit dem Brocken als höchstem Punkt [[nphar 1]] und **Biosphärenreservat Mittelelbe** [[lsawill 20]]
 - **Biber** in den Wäldern und Auen an der Elbe, z. B. bei Burg [[lsakr 1]]
 - **Luchs:** Im Harz war er seit dem frühen 19. Jahrhundert ausgerottet. Von 2000 bis 2006 wurden im Nationalpark 24 Luchse freigelassen, seitdem vermehren sie sich dort. [[pwharz 1]]
@@ -35,17 +44,30 @@ schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, 
 - Magdeburger Dom und **Straße der Romanik**, eine rund 1200 km lange Route auf den Spuren der ottonischen Kaiser [[lsarom 1]]
 - **Harz:** Rappbode-Talsperre mit langer Hängebrücke [[lsawill 24]]; Hexentanzplatz bei Thale [[lsamal 22]]
 
+### Wirtschaft
+- **Landwirtschaft** spielt eine wichtige Rolle, vor allem wegen der fruchtbaren Böden der Magdeburger Börde. [[lsawill 16]]
+- **Chemische Industrie:** Der Chemiepark Leuna gehört zu den größten und modernsten Chemiestandorten Deutschlands. [[lsawill 6]] Auch die Region Bitterfeld-Wolfen hat eine chemische Industrie; dort wurde der Farbfilm erfunden. [[lsawill 14]]
+- **Strukturwandel:** Wo früher Braunkohle im Tagebau gefördert wurde, decken heute Solarmodule einen großen Teil des Strombedarfs; die alten Schaufelradbagger dienen in **Ferropolis** als Kulisse für Musikfeste. [[lsawill 38]]
+
 ### Wappen und Politik
 Im **Landeswappen** stehen der preußische **Adler** und der **Bär** von Anhalt. [[ltlsaw 1]] Die **Landesflagge** ist gelb-schwarz mit dem Wappen in der Mitte. [[lsahoh 1]]
 
 Sachsen-Anhalt hat **11 Landkreise** und **3 kreisfreie Städte** (Magdeburg, Halle, Dessau-Roßlau). [[lsakk 1]]
 
-Der **Landtag** sitzt in Magdeburg. [[ltlsav 1]]
+Der **Landtag** sitzt in Magdeburg. [[ltlsav 1]] Er ist die gewählte Vertretung des Volkes [[lsaverf 18]] und wird auf fünf Jahre gewählt. [[lsaverf 19]]
+
+Die **Verfassung** vom 16. Juli 1992 [[lsaverf 1]] bezeichnet Sachsen-Anhalt als Land der Bundesrepublik Deutschland [[lsaverf 5]] und als demokratischen, sozialen und dem Schutz der natürlichen Lebensgrundlagen verpflichteten Rechtsstaat. [[lsaverf 6]] Die **Landesregierung** ist das oberste Organ der vollziehenden Gewalt. [[lsaverf 26]] Das **Landesverfassungsgericht** besteht aus seinem Präsidenten und sechs weiteren Mitgliedern. [[lsaverf 30]]
+
+Die Bevölkerung kann auch direkt mitwirken: Eine **Volksinitiative** muss von mindestens 30 000 Wahlberechtigten unterzeichnet sein [[lsaverf 32]], ein **Volksbegehren** von mindestens sieben Prozent der Wahlberechtigten unterstützt werden. [[lsaverf 32]] Beim **Volksentscheid** ist ein Gesetzentwurf angenommen, wenn die Mehrheit zustimmt, mindestens jedoch ein Viertel der Wahlberechtigten. [[lsaverf 33]]
 
 ### Geschichte
-Sachsen-Anhalt gibt es seit **1990** wieder. Zu DDR-Zeiten war es ab 1952 in die Bezirke Magdeburg und Halle geteilt. [[ltlsaw 1]] 
+Die preußische Provinz Sachsen entstand 1815/1816 unter anderem aus dem nördlichen Teil des Königreichs Sachsen. Zwischen 1945 und 1947 wurde die Provinz Sachsen-Anhalt gebildet, die am 21. Juli 1947 in „Land Sachsen-Anhalt“ umbenannt wurde; 1952 löste die DDR das Land im Zuge der Zentralisierung auf. [[lsagesch 1]] An seine Stelle traten die Bezirke Magdeburg und Halle. [[ltlsaw 1]] Sachsen-Anhalt gibt es seit dem 3. Oktober **1990** wieder. [[lsagesch 1]]
 
 **Reformation:** Martin Luther wurde in Eisleben geboren und starb dort. [[lsawill 30]] In Wittenberg veröffentlichte er am 31. Oktober 1517 seine 95 Thesen und gab damit den Anstoß zur Reformation. [[lsagesch 1]] Auch Magdeburg war ein Zentrum der Reformation. [[lsawill 28]]
+
+**Industrie und Technik:** Bei Hettstedt wurde die erste deutsche Dampfmaschine eingesetzt. [[lsawill 30]] In Dessau begann mit Hugo Junkers die Geschichte der zivilen Luftfahrt. [[lsawill 20]]
+
+**Teilung:** In Marienborn lag der größte Grenzübergang an der innerdeutschen Grenze; heute steht dort eine Gedenkstätte. [[lsawill 16]]
 
 **Ottonen:** **Otto I.** ließ sich 962 zum Kaiser krönen und gründete 968 das Erzbistum Magdeburg. Nach seinem Tod 973 wurde er im Magdeburger Dom beigesetzt. [[lsagesch 1]]
 
