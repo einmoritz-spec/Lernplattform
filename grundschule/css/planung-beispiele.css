@@ -1,0 +1,65 @@
+/* Beispielstunden (js/planung-beispiele.js): Karte auf der Themenseite, Übersicht, Ansicht einer Stunde */
+.pb svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pb-ziel svg,.pb-such svg{width:17px;height:17px;flex:none}
+.pb-h{font-size:22px;margin:0 0 0 6px}
+.pb-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.pb-karte{display:flex;flex-direction:column;gap:5px;padding:14px 18px;background:var(--karte);border-radius:14px;border-left:4px solid var(--f);box-shadow:var(--schatten);text-decoration:none;color:var(--tinte)}
+.pb-karte:hover b{color:var(--f)}
+.pb-karte small{font-size:13px;font-weight:700;color:var(--grau)}
+.pb-karte b{font-size:17px;line-height:1.3;text-wrap:balance}
+.pb-kurz{font-size:14.5px;color:var(--grau);line-height:1.4;flex:1}
+.pb-band{display:flex;gap:2px;height:6px;margin:6px 0 2px}
+.pb-band i{border-radius:3px;min-width:3px}
+.pb-fuss{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px;font-weight:700;color:var(--grau)}
+.pb-fuss i{font-style:normal}
+#themaBeispiel .pb-karte{max-width:560px}
+.pb-filter{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 4px;align-items:center}
+.pb-such{display:flex;align-items:center;gap:8px;flex:1 1 240px;height:40px;padding:0 12px;border-radius:11px;background:var(--karte);border:1.5px solid var(--linie);color:var(--grau)}
+.pb-such input{border:0;background:none;outline:0;flex:1;min-width:0;font:600 15px Nunito,sans-serif;color:var(--tinte)}
+.pb-such:focus-within{border-color:var(--akzent)}
+.pb-seg{overflow-x:auto;max-width:100%}
+.pb-seg button{white-space:nowrap}
+.pb .pl-ue-h small{margin-left:8px;color:var(--grau);font-weight:700}
+.pb-ziel{display:inline-flex;align-items:center;gap:9px;margin-top:12px;padding:6px 8px 6px 14px;border-radius:11px;background:color-mix(in srgb,var(--akzent) 9%,var(--karte));font-weight:700;font-size:14.5px}
+.pb-ziel button{border:0;background:none;width:32px;height:32px;display:grid;place-items:center;color:var(--grau);cursor:pointer}
+.pb-kopf{margin:16px 0 14px}
+.pb-kopf>a{font-weight:700;font-size:14.5px;color:var(--f);text-decoration:none}
+.pb-kopf h1{margin:2px 0 4px;font-size:27px;line-height:1.2;text-wrap:balance}
+.pb-kopf p{margin:0 0 8px;color:var(--grau);font-size:16px;max-width:70ch}
+.pb-an .pb-k{margin-bottom:14px;font-size:15.5px;line-height:1.5}
+.pb-k ul,.pb-k ol{margin:4px 0 10px;padding-left:20px}
+.pb-k li{margin:3px 0}
+.pb-k p{margin:0 0 6px}
+.pb-k a{color:inherit}
+.pb-hz{font-weight:700}
+.pb-kz{background:color-mix(in srgb,var(--f) 9%,var(--karte));border-radius:10px;padding:8px 12px}
+.pb-kz small,.pb-tz small{color:var(--grau);font-weight:700;font-size:13px}
+.pb-kz small{display:block}
+.pb-diff{list-style:none;padding:0!important;font-size:14.5px}
+.pb-diff b{color:var(--f);margin-right:4px}
+.pb-lv,.pb-k .pl-zw-h{font-weight:800;margin-top:8px!important}
+.pb-zwei{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px;align-items:start}
+.pb-tab{overflow-x:auto}
+.pb-tab table{border-collapse:collapse;width:100%;min-width:1040px;table-layout:fixed;font-size:14.5px;line-height:1.42}
+.pb-tab th,.pb-tab td{border:1px solid var(--linie);padding:8px 9px;text-align:left;vertical-align:top;overflow-wrap:break-word;hyphens:auto}
+.pb-tab th{background:var(--flaeche);font-size:13.5px}
+.pb-blaetter{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.pb-blatt{border:0;background:none;padding:0;text-align:left;cursor:pointer;font:700 14px Nunito,sans-serif;color:var(--tinte);display:flex;flex-direction:column;gap:8px}
+.pb-seite{display:block;background:#fff;border:1px solid var(--linie);border-radius:6px;overflow:hidden;min-height:120px}
+.pb-seite svg{display:block;width:100%;height:auto;fill:revert;stroke:revert;stroke-width:revert}
+.pb-blatt:hover .pb-seite{border-color:var(--f)}
+.pb-gross{position:fixed;inset:0;z-index:900;background:rgba(20,26,34,.72);overflow:auto;padding:0 12px 24px}
+.pb-gross-k{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding:12px 0;color:#fff}
+.pb-gross-k b{flex:1;font-size:17px}
+.pb-gross-k svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.pb-gross-s{max-width:860px;margin:0 auto;display:grid;gap:14px}
+.pl-bsp{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px;padding:10px 12px 10px 16px;border-radius:13px;background:color-mix(in srgb,var(--f) 9%,var(--karte))}
+.pl-bsp span{flex:1 1 220px;display:flex;flex-direction:column;font-weight:800}
+.pl-bsp small{font-weight:600;color:var(--grau);font-size:13.5px}
+.pl-bsp a{color:var(--tinte);font-weight:700;font-size:14.5px}
+@media(max-width:900px){.pb-zwei{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.pb-kopf h1{font-size:23px}.pb-seg button{min-height:40px}.pb-ziel button{width:40px;height:40px}}
+.pb-auf{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.pb-auf dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 12px;margin:6px 0 0}
+.pb-auf dt{color:var(--leise,#6b7280);font-size:.88em}
+.pb-auf dd{margin:0}

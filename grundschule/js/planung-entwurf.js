@@ -103,11 +103,17 @@
 
     /* Bausteine */
     /* Datenschutz: aller Text ohne Vornamen (Anfangsbuchstabe), nur Literaturtitel bleiben wörtlich (roh) */
-    const AN = s => window.LernVoraussetzungen?.anonym ? window.LernVoraussetzungen.anonym(s) : s;
+    const anonym = s => window.LernVoraussetzungen?.anonym ? window.LernVoraussetzungen.anonym(s) : s;
+    /* Kurzbelege aus Beispielstunden (p.belege): in der gewählten Zitierweise, zählen als verwendet; Autorennamen werden nicht gekürzt */
+    const belegRe = (p.belege || []).length ? new RegExp("(" + [...p.belege].sort((a, b) => b.t.length - a.t.length).map(b => b.t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+")).join("|") + ")") : null;
+    const flach = s => String(s).replace(/\s+/g, " ");
+    const AN = s => { if (!belegRe) return anonym(s);
+      return String(s ?? "").split(belegRe).map((x, i) => i % 2 ? window.Beispielstunden.belegText(Q, p.belege.find(b => flach(b.t) === flach(x)).q) : x && anonym(x)).join(""); };
     const run = (text, o = {}) => new D.TextRun({ text: o.roh ? text : AN(text), bold: o.bold, italics: o.italics, smallCaps: o.kap || undefined, color: o.color });
     const abs = (kinder, o = {}) => new D.Paragraph({ children: typeof kinder === "string" ? [run(kinder, o)] : kinder, alignment: o.links ? D.AlignmentType.LEFT : D.AlignmentType.JUSTIFIED,
       spacing: { line: 360, after: o.after ?? 120 }, indent: o.haengend ? { left: 567, hanging: 567 } : undefined, keepNext: o.keepNext });
-    const absaetze = s => String(s || "").split(/\n{2,}|\n/).map(x => x.trim()).filter(Boolean).map(x => abs(x));
+    /* „– …“ wird ein Listenpunkt, eine kurze Zeile direkt davor dessen Zwischenüberschrift */
+    const absaetze = s => String(s || "").split(/\n+/).map(x => x.trim()).filter(Boolean).map((x, i, l) => /^[–•]\s+/.test(x) ? punkt(x.replace(/^[–•]\s+/, "")) : x.length <= 90 && /^[–•]\s+/.test(l[i + 1] || "") ? abs(x, { bold: true, keepNext: true, after: 60, links: true }) : abs(x));
     const punkt = (li, o = {}) => new D.Paragraph({ children: typeof li === "string" ? [run(li)] : li, bullet: { level: 0 }, alignment: D.AlignmentType.JUSTIFIED, spacing: { line: 360, after: 60 }, ...o });
     const h1 = s => new D.Paragraph({ text: s, heading: D.HeadingLevel.HEADING_1, pageBreakBefore: false });
     const h2 = s => new D.Paragraph({ text: s, heading: D.HeadingLevel.HEADING_2 });
