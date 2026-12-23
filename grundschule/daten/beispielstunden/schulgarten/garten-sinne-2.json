@@ -1,0 +1,403 @@
+{
+ "thema": "schulgarten/garten-sinne",
+ "titel": "Schuhe aus! Wir bauen einen Fühlpfad in Kisten",
+ "kurz": "Die Kinder füllen acht Kisten mit Gartenmaterial, ordnen sie nach Gegensätzen und führen einander barfuß und mit Vertrauen darüber.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Über individuelle und gemeinschaftliche Naturerfahrungen ein persönliches Verhältnis zum Garten entwickeln",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "über individuelle und gemeinschaftliche Naturerfahrungen ein persönliches Verhältnis zum Garten entwickeln"
+   }
+  },
+  "kinderziel": "Heute bauen wir einen Fühlpfad und führen einander darüber.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Füßen oder Händen und ohne hinzusehen",
+     "mass": "mit mindestens zwei Fühlwörtern",
+     "inhalt": "Materialien aus dem Garten",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Gegensatzpaaren weich und hart, glatt und rau auf der Wortkarte",
+     "erw": "mit dem Namen des Materials und eigenen Fühlwörtern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Dreiergruppe",
+     "mass": "sicher für nackte Füße",
+     "inhalt": "eine Fühlkiste",
+     "op": "füllen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Materialkarte und dem Prüfen auf Scherben, Dornen und spitze Teile",
+     "erw": "mit einer Voraussage, wie sich die Kiste anfühlen wird und warum sie sich vom Nachbarfeld unterscheidet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Planung des Pfades",
+     "mass": "mit einem Grund",
+     "inhalt": "die Reihenfolge der Kisten",
+     "op": "festlegen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Regel „neben weich kommt hart“",
+     "erw": "mit einer Begründung, warum die Reihenfolge auch für ein jüngeres Kind passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Führen mit geschlossenen Augen",
+     "mass": "achtsam mit Handfassung, Warnwort und Stopp",
+     "inhalt": "das Partnerkind",
+     "op": "führen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Regelkarte und dem Warnwort „Hoch“",
+     "erw": "mit einer genauen Ansage, was als Nächstes kommt, ohne das Material zu verraten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Gang",
+     "mass": "in einem Satz",
+     "inhalt": "ein eigenes Erlebnis mit dem Gartenmaterial",
+     "op": "schildern"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Am liebsten mochte ich …, weil …“",
+     "erw": "mit einem Vergleich zwischen Sehen und Fühlen"
+    },
+    "quelle": {
+     "id": "th26-sg-8",
+     "t": "über individuelle und gemeinschaftliche Naturerfahrungen ein persönliches Verhältnis zum Garten entwickeln"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die blinde Schale",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schließt selbst die Augen, greift in eine Schale mit einem Tuch darüber und beschreibt nur: „Außen kantig, leicht, mit vielen kleinen Stufen.“ Die Kinder raten (Zapfen).\nGibt vier Schalen reihum: Zapfen, Sand, Rinde, ein weiches Blatt oder Moos. Augen zu, nur fühlen.\nSchreibt die genannten Wörter in zwei Spalten als Gegensätze an: weich und hart, glatt und rau, kühl und warm, spitz und rund.\nFragt: „Wie fühlt sich das wohl unter den Füßen an?“ und nennt das Vorhaben: ein Fühlpfad, über den wir uns gegenseitig führen.",
+    "kinder": "Hören die Beschreibung und raten.\nFühlen und sagen je ein Wort, ohne das Material zu nennen.\nFinden zu jedem Wort das Gegenteil.\nVermuten: „Sand kitzelt“, „Zapfen pieken“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Schalen: Zapfen, Sand, Rinde, Wollziest oder Moos, ein Tuch"
+     }
+    ],
+    "kommentar": "Wer ohne Augen fühlt, braucht Wörter. Die Gegensatzpaare sind später das Werkzeug, um die Kisten zu ordnen."
+   },
+   {
+    "phase": "Kisten füllen und prüfen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 8 Gruppen zu 3 Kindern und gibt jeder eine flache Kiste und eine Materialkarte.\nSagt: „Füllt den Boden ganz, drei Finger hoch. Dann sucht jedes Kind die Kiste mit den Händen ab: keine Scherben, keine Dornen, nichts Spitzes.“\nKontrolliert jede Kiste selbst und hakt sie ab.\nFragt: „Was wird man an deiner Kiste als Erstes merken?“\nSchnelle Gruppen malen ein Kistenschild mit Bild und zwei Fühlwörtern.",
+    "kinder": "Lesen ihre Karte und holen das Material an der Sammelstelle.\nFüllen, verteilen und drücken leicht an.\nTasten Stück für Stück ab und legen Ungeeignetes in den Fundeimer.\nSagen voraus: „Meine Kiste raschelt.“\nGestalten ihr Schild.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 flache, standfeste Kisten oder Wannen, 8 Materialkarten, Fundeimer, Papier und Stifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Dreiergruppe ist für eine Kiste verantwortlich. Das Absuchen mit den Händen macht Sicherheit zur eigenen Aufgabe und ist zugleich Tastübung.",
+    "auftrag": [
+     "20 Minuten",
+     "Füllt eure Kiste, prüft sie und malt ein Schild.",
+     "Zu dritt",
+     "Materialkarte, Probe der Lehrkraft",
+     "Fertig, wenn die Kiste voll, geprüft und beschildert ist.",
+     "Die Lehrkraft fühlt nach und hakt ab.",
+     "Fühlkiste bauen"
+    ]
+   },
+   {
+    "phase": "Den Pfad ordnen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt zwei Seile als Wege aus. Weg 1 bekommt die Kisten 1 bis 4, Weg 2 die Kisten 5 bis 8.\nFragt: „Was passiert, wenn zwei weiche Kisten hintereinander stehen?“\nLässt je Weg die vier Gruppen ihre Reihenfolge ausprobieren und begründen.\nStellt die Kisten dicht aneinander und klebt nichts fest.",
+    "kinder": "Stellen ihre Kisten an den Weg.\nAntworten: „Dann merkt man den Wechsel kaum.“\nSchieben die Schilder, bis Gegensätze aufeinander folgen, zum Beispiel weich, hart, raschelnd, glatt.\nSagen: „Die Zapfen kommen nicht gleich am Anfang, weil man sich erst gewöhnen muss.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Seile, die 8 Kisten mit Schildern"
+     }
+    ],
+    "kommentar": "Die Reihenfolge ist die eigentliche Gestaltungsentscheidung: Deutliche Gegensätze machen das Unterscheiden leichter.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordnet die Kisten und begründet.",
+     "Zwei Halbgruppen mit je zwölf Kindern",
+     "Gegensatzwörter an der Tafel oder auf Plakat",
+     "Fertig, wenn kein Nachbarpaar gleich wirkt.",
+     "Ein Kind der anderen Halbgruppe prüft mit den Händen.",
+     "Pfadplan"
+    ]
+   },
+   {
+    "phase": "Regeln und Schuhe aus",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Führt mit einem Kind vor: Führende Hand unter die Hand des Partnerkindes, vor jeder Kante „Hoch!“, langsam, bei „Stopp“ sofort anhalten.\nSagt: „Augen zu, wenn du magst. Du darfst sie immer öffnen. Wer nicht barfuß gehen will, tastet mit den Händen.“\nLässt alle auf Zehenspitzen und Fersen am Platz laufen, dann Schuhe und Socken ausziehen.",
+    "kinder": "Sehen zu und wiederholen die drei Regeln.\nWählen Füße oder Hände.\nWackeln mit den Zehen, stellen Schuhe in eine Reihe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Matte oder Handtuch für Schuhe und Socken"
+     }
+    ],
+    "kommentar": "Vertrauen braucht klare Regeln und eine echte Wahl. Die kurze Bewegung bereitet die Füße vor."
+   },
+   {
+    "phase": "Geführt über den Fühlpfad",
+    "min": 26,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Partnerinterview"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Teilt 12 Paare in zwei Hälften. Erste Hälfte: je 3 Paare auf Weg 1 und Weg 2. Zweite Hälfte: Tisch mit 6 Fühlsäckchen.\nStartet das nächste Paar, sobald das vorige die zweite Kiste verlassen hat. Nach dem ersten Gang tauschen die beiden die Rollen.\nWechselt nach 12 Minuten die Hälften.\nSteht zwischen beiden Wegen, eine zweite erwachsene Person sitzt am Säckchentisch.\nFragt am Ende eines Weges: „Welche Kiste hast du sofort erkannt?“",
+    "kinder": "Warten in der Reihe am Start oder gehen zum Tisch.\nEin Kind führt, eines beschreibt: „Jetzt ist es kühl und hart, ich glaube Kies.“\nAm Tisch fühlen sie Bucheckern, Eicheln, Kastanien, Zapfen, Kiesel und Rinde, sagen Fühlwörter, raten und schauen nach.\nWaschen und trocknen nach dem Gang die Füße, ziehen Socken und Schuhe an.\nSagen dem Partnerkind, was leicht und was schwer war.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "beide Wege, 6 Fühlsäckchen, 2 Wannen mit Wasser, Handtücher"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind ist einmal geführt und führt einmal. Die Zweiteilung hält die Warteschlange kurz, die Wartenden haben am Tisch eine eigene Tastaufgabe.",
+    "auftrag": [
+     "12 Minuten je Hälfte",
+     "Führt und beschreibt, dann wird getauscht.",
+     "Zu zweit",
+     "Regelkarte und Wortkarten",
+     "Fertig, wenn beide Kinder einmal geführt und einmal gegangen sind.",
+     "Das führende Kind sagt, welches Wort gut passte.",
+     "Fühlpfad und Fühlsäckchen"
+    ]
+   },
+   {
+    "phase": "Pfadplan sichern",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Hefteintrag"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Zeigt ein Beispiel: vier Kästchen für die vier Kisten eines Weges.\nSagt: „Zeichne deinen Weg. Schreibe unter jede Kiste ein Fühlwort und einen Satz zu deiner Lieblingskiste.“",
+    "kinder": "Zeichnen vier Kästchen in ihr Heft.\nBeschriften sie und schreiben ihren Satz. Wer früher fertig ist, plant eine neunte Kiste und begründet ihren Platz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Hefte, Stifte, Wortkarten"
+     }
+    ],
+    "kommentar": "Was die Füße erlebt haben, wird in Wörter und eine Ordnung übertragen und bleibt im Heft.",
+    "auftrag": [
+     "8 Minuten",
+     "Zeichne und beschrifte deinen Weg.",
+     "Allein",
+     "Wortkarten",
+     "Fertig, wenn vier Wörter und ein Satz dastehen.",
+     "Das Nachbarkind vergleicht die Reihenfolge.",
+     "Pfadplan im Heft"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Fragt: „Wie war es, geführt zu werden? Was hat dir Sicherheit gegeben?“\nFragt: „Welche Kiste erzählt am meisten vom Garten?“\nFragt: „Was müsste ein fester Fühlpfad draußen haben, damit er lange hält?“ und erklärt zum Beispiel Rand, Wasser zum Füßewaschen und frisches Material.",
+    "kinder": "Sagen: „Ich habe mich getraut, weil Mila immer Hoch gesagt hat.“\nNennen eine Kiste und den Grund.\nSammeln Ideen: Rand, Handlauf, Laub erneuern, sonniger Platz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Kistenschild als Redeschild"
+     }
+    ],
+    "kommentar": "Die Gefühle beim Geführtwerden werden ausgesprochen, bevor der Blick auf den Garten geht."
+   }
+  ],
+  "material": "8 flache, standfeste Kisten oder Wannen (etwa 40 × 60 cm, niedriger Rand)\nSand, runde Kiesel, trockenes Laub, dünne Holzscheiben, Rindenmulch, Rasenstücke oder Moos, Zapfen, Holzspäne (je eine Kiste voll, etwa drei Finger hoch)\n8 Materialkarten, 12 Regelkarten, Wortkarten (Wortlaut in den Notizen)\n4 Schalen und Tuch (Zapfen, Sand, Rinde, Wollziest oder Moos)\n6 Fühlsäckchen: Bucheckern, Eicheln, Kastanien, Zapfen, Kiesel, Rinde\n2 Seile, Fundeimer, 2 Wannen mit Wasser, Handtücher, Plane, Hefte, Stifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Erfahrung: Füße und Hände unterscheiden Material genau. Ein guter Pfad braucht deutliche Gegensätze und Vertrauen.\nMaterialkarten (Kiste, Aufschrift)\n– 1 „Sand: trocken und fein“ 2 „Runde Kiesel“ 3 „Trockenes Laub“ 4 „Dünne Holzscheiben“\n– 5 „Rindenmulch“ 6 „Rasenstücke oder Moos“ 7 „Zapfen“ 8 „Holzspäne“\nRegelkarte für das Führen (je Paar)\n– Ich halte deine Hand. Vor jeder Kante sage ich „Hoch!“. Bei „Stopp“ halten wir sofort an. Du darfst jederzeit die Augen öffnen.\nWortkarten\n– weich, hart, glatt, rau, kühl, warm, spitz, rund, trocken, raschelnd, kitzelig, fest\nMögliche Reihenfolge (die der Kinder gilt)\n– Weg 1: Sand, Kiesel, Laub, Holzscheiben. Weg 2: Rasen, Zapfen, Holzspäne, Rindenmulch.\nDifferenzierung\n– Basis: Wortkarte mit den Gegensatzpaaren, feste Materialkarte, Regelkarte, Satzanfang „Am liebsten mochte ich …, weil …“.\n– Erweitert: Material ohne Hinsehen bestimmen, Reihenfolge für ein jüngeres Kind begründen, Sehen und Fühlen vergleichen.\n– Kinder, die nicht barfuß gehen: Sie knien neben den Kisten und tasten mit den Händen. Kinder mit Rollstuhl oder Gehhilfe bekommen die Kisten auf den Schoß oder auf einen Tisch und führen als Ansagende.\nSicherheit\n– Vorher alle Materialien durchsehen: keine Scherben, Dornen, Splitter, Tierkot. Keine stacheligen Fruchthüllen, keine Pflanzen mit Dornen.\n– Nur auf ebenem Rasen oder auf einer Plane in der Halle, Kistenränder niedrig, Kisten dürfen nicht kippen oder rutschen.\n– Kinder mit Wunden, Warzen oder Fußpilz tasten mit den Händen. Allergien erfragen.\n– Nur bei warmem Wetter barfuß. Niemand wird gedrängt oder mit Tuch verbunden, geschlossene Augen genügen.\n– Eine zweite erwachsene Person einplanen. Ohne sie wird der Säckchentisch direkt neben Weg 2 gestellt.\nWenn die Zeit knapp wird\n– Säckchentisch verkürzen und den Hefteintrag auf die Zeichnung mit vier Wörtern begrenzen. Beide Wege bleiben, sonst wird die Schlange zu lang.",
+  "sachanalyse": "Tasten am Fühlpfad\n– Mit bloßen Füßen erkundet man, ob der Untergrund spitz, glatt, kalt, weich oder stachelig ist [[lkb 154]]\n– Auf weichem Sand geht man anders als auf stacheligen Zapfen [[lkb 154]]\n– Wer sich mit verbundenen Augen führen lässt, übt Tast- und Gleichgewichtssinn und lernt, dem Partner zu vertrauen [[lkb 154]]\n– Fühlsäckchen mit Naturmaterial wie Bucheckern, Eicheln oder Kastanien erproben den Tastsinn auf einfachste Weise [[lkb 154]]\n– Die samtweichen Blätter des Woll-Ziests lassen sich mit Blättern von Hartlaubgewächsen wie Lorbeer vergleichen [[lkb 154]]\nEinen festen Pfad bauen\n– Ein sonniger Platz abseits von Bäumen und Sträuchern verhindert, dass Wurzeln den Pfad zerstören und Laub die Felder bedeckt [[lkb 154]]\n– Ein Handlauf macht den Weg auch allein mit geschlossenen Augen begehbar [[lkb 154]]\n– Gefüllt wird zum Beispiel mit Sand, Kies, dünnen Holzscheiben, Holzspänen, Rasen, Laub, Rindenmulch oder Zapfen [[lkb 155]]\n– Steine oder Hölzer trennen die Felder, damit sich die Materialien nicht mischen [[lkb 155]]\n– Laub und Späne verrotten schnell und müssen öfter erneuert werden [[lkb 155]]\nLernen mit den Sinnen\n– Mit den Sinnesorganen nehmen wir die Umwelt auf, im Gehirn entstehen daraus Begriffe und Vorstellungen [[lkb 150]]",
+  "lernvoraussetzungen": "Die Kinder kennen Sand, Laub und Zapfen aus Alltag und Garten. Sie können Dinge mit einfachen Wörtern beschreiben. Sich mit geschlossenen Augen führen zu lassen, ist für manche ungewohnt und braucht Vertrauen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Eigenschaften mit Gegensatzwörtern benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit Regeln einhalten und aufeinander achten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "in einer kleinen Gruppe eine Aufgabe aufteilen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was etwas ist, erkennt man vor allem mit den Augen."
+    },
+    {
+     "t": "Barfuß gehen ist überall unangenehm oder gefährlich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortkarten mit Gegensatzpaaren für die Basis, Zusatzaufträge zum Bestimmen für die Erweitert-Gruppe",
+     "art": "diff"
+    },
+    {
+     "t": "Händetasten als gleichwertiger Zugang",
+     "art": "diff"
+    },
+    {
+     "t": "Material vorab sammeln und durchsehen, zweite erwachsene Person absprechen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Füßen oder Händen und ohne hinzusehen mit mindestens zwei Fühlwörtern Materialien aus dem Garten beschreiben.",
+   "Die Schülerinnen und Schüler können in der Dreiergruppe sicher für nackte Füße eine Fühlkiste füllen.",
+   "Die Schülerinnen und Schüler können bei der Planung des Pfades mit einem Grund die Reihenfolge der Kisten festlegen.",
+   "Die Schülerinnen und Schüler können beim Führen mit geschlossenen Augen achtsam mit Handfassung, Warnwort und Stopp das Partnerkind führen.",
+   "Die Schülerinnen und Schüler können nach dem Gang in einem Satz ein eigenes Erlebnis mit dem Gartenmaterial schildern."
+  ]
+ },
+ "blaetter": []
+}

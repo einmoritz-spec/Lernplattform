@@ -1,153 +1,187 @@
 {
  "thema": "sachunterricht/nahrungskette",
- "titel": "Unter dem Laub: die stille Müllabfuhr der Natur",
- "kurz": "Draußen verfolgen die Kinder, wie Laub zerfällt, finden Zersetzer und schließen die Nahrungskette mit Fundstücken zum Kreislauf.",
+ "titel": "Der Luchs will weiter: Wo muss die Brücke hin?",
+ "kurz": "Die Kinder planen mit möglichst wenigen Brücken und Baumstreifen Wege zwischen Wäldern und prüfen, welcher Schutz zu welcher Gefahr passt.",
  "klasse": "4",
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Beziehungen zwischen Lebewesen und abgestorbenem Material erkunden und als Kreislauf darstellen",
+  "grobziel": "Schutzmaßnahmen für Tiere des Waldes ableiten und an einem Plan begründen",
   "grobMeta": {
    "th": [
     "sach",
-    "methode"
+    "selbst"
    ],
    "quelle": {
     "id": "th26-s-3",
-    "t": "Beziehungen zwischen Lebewesen im Ökosystem Wald erkennen und darstellen"
+    "t": "die Bedeutung des Waldes für Tiere, Pflanzen und Menschen erkennen und geeignete Schutzmaßnahmen ableiten (BNE, BO)"
    }
   },
-  "kinderziel": "Heute finden wir heraus, was mit einem Blatt passiert, wenn es niemand mehr frisst, solange es lebt.",
+  "kinderziel": "Heute finden wir heraus, wie Tiere wieder von Wald zu Wald kommen und welcher Schutz wirklich hilft.",
   "zieleMeta": [
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit Fundstücken aus der Laubschicht",
-     "mass": "nachvollziehbar",
-     "inhalt": "Blätter vom frischen Laub bis zu den Krümeln",
-     "op": "ordnen"
+     "bed": "an drei Kartenpaaren",
+     "mass": "richtig",
+     "inhalt": "Hindernissen für Tiere passende Verbindungen",
+     "op": "zuordnen"
     },
     "th": [
-     "methode",
      "sach"
     ],
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit drei Stufen: ganz, angefressen, nur noch Gerippe oder Krümel",
-     "erw": "mit mindestens fünf Stufen und einem Merkmal je Stufe"
+     "basis": "mit den Bildern auf den Verbindungskarten",
+     "erw": "mit der Angabe, welches Tier die Verbindung nutzen kann"
     }
    },
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit Becherlupe, Pinsel und Tierkarten",
-     "mass": "behutsam",
-     "inhalt": "Kleintiere in der Laubschicht",
-     "op": "bestimmen"
+     "bed": "auf einem Plan mit Brücken- und Baumstreifenplättchen",
+     "mass": "nach den Spielregeln",
+     "inhalt": "getrennte Waldstücke",
+     "op": "verbinden"
     },
     "th": [
      "methode",
-     "selbst"
+     "sach"
     ],
-    "ab": "I",
+    "ab": "II",
     "diff": {
      "an": true,
-     "basis": "durch Vergleichen mit dem Bild auf der Tierkarte und Zählen der Beine",
-     "erw": "mit der Angabe, ob das Tier Totes frisst oder andere Tiere jagt"
-    },
-    "quelle": {
-     "id": "th26-s-3",
-     "t": "den Wald als Lebensraum erkunden"
+     "basis": "Westwald und Südwald, mit der Hinweiskarte",
+     "erw": "alle drei Wälder mit möglichst wenigen Plättchen, auch nach dem Bau neuer Häuser"
     }
    },
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "am eigenen Kreislaufbild aus Fundstücken und Karten",
-     "mass": "mit eigenen Worten",
+     "bed": "am eigenen Plan",
+     "mass": "mit den Feldnamen",
      "inhalt": "",
-     "op": "erklären",
-     "nach": "wie aus einem toten Blatt etwas wird, das Pflanzen wieder aufnehmen können"
+     "op": "begründen",
+     "nach": "warum eine Verbindung an einer Stelle nützt und an einer anderen nicht"
     },
     "th": [
      "sach",
      "sozial"
     ],
-    "ab": "II",
+    "ab": "III",
     "diff": {
      "an": true,
-     "basis": "mit den Satzstreifen am Kreis",
-     "erw": "ohne Satzstreifen und mit dem Wort Mineralstoffe"
-    },
-    "quelle": {
-     "id": "th26-s-3",
-     "t": "Beziehungen zwischen Lebewesen im Ökosystem Wald erkennen und darstellen"
+     "basis": "mit dem Satzanfang „Die Brücke auf … nützt nichts, weil …“",
+     "erw": "mit einem Vergleich zweier Wege nach der Zahl der Plättchen"
     }
    },
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "am Vergleich von Nahrungskette und Kreislauf",
-     "mass": "mit einem Beispiel",
-     "inhalt": "",
-     "op": "begründen",
-     "nach": "was ohne Zersetzer geschehen würde"
+     "bed": "am Fall des Dachses",
+     "mass": "mit einem Grund",
+     "inhalt": "einen Schutz, der zur Ursache der Gefahr passt,",
+     "op": "auswählen"
     },
     "th": [
-     "sach"
+     "sach",
+     "selbst"
     ],
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "mit dem Satzanfang „Ohne Zersetzer würde …“",
-     "erw": "mit dem Unterschied zwischen Kette und Kreislauf und den Folgen für die Pflanzen"
+     "basis": "aus drei Schutzkarten mit dem Satzanfang „Das hilft, weil …“",
+     "erw": "mit der Begründung, warum die beiden anderen Karten nicht helfen"
+    },
+    "quelle": {
+     "id": "th26-s-3",
+     "t": "die Bedeutung des Waldes für Tiere, Pflanzen und Menschen erkennen und geeignete Schutzmaßnahmen ableiten (BNE, BO)"
     }
    }
   ],
   "phasen": [
    {
-    "phase": "Einstieg: Die Kette hört auf",
+    "phase": "Einstieg: Er ist wieder da",
     "min": 10,
     "soz": [
      "kl"
     ],
-    "ort": "draußen",
+    "ort": "Sitzkreis",
     "methoden": [
-     "Unterrichtsgespräch",
-     "Vormachen"
+     "Stummer Impuls",
+     "Erzählen",
+     "Unterrichtsgespräch"
     ],
     "tz": [],
-    "lehrer": "Versammelt die Klasse an einer Hecke oder unter Bäumen. Legt mit Karten die Kette Blatt, Raupe, Singvogel auf ein Tuch.\nHält ein ganzes und ein zerfressenes altes Blatt daneben.\nFragt: „Dieses Blatt hat niemand gefressen, solange es grün war. Im Herbst ist es gefallen. Hört die Kette hier auf?“\nFragt: „Wo ist das Laub vom vorletzten Jahr?“\nSammelt Vermutungen und schreibt die Forscherfrage auf eine Tafel: Wer räumt hier auf?",
-    "kinder": "Lesen die Kette mit „wird gefressen von“.\nBetrachten die zwei Blätter.\nVermuten, zum Beispiel „weggeweht“, „verfault“, „Tiere fressen es“, „es wird zu Erde“.\nLesen die Forscherfrage.",
+    "lehrer": "Legt das Bild vom Luchs in die Mitte und wartet.\nErzählt den Text „Der Luchs ist zurück“ (Notizen).\nLegt drei Punktkärtchen „Harz“, „Bayerischer Wald“, „Pfälzerwald“ weit auseinander auf den Boden.\nFragt: „Was liegt wohl dazwischen?“ und legt zu jeder Antwort ein Stück Band als Sperre.\nSchreibt die Frage an: Wie kommt ein Tier von Wald zu Wald?",
+    "kinder": "Nennen den Luchs und erzählen, was sie über ihn wissen.\nHören zu.\nSehen die drei weit entfernten Punkte.\nVermuten: „Städte“, „Autobahnen“, „Bahngleise“, „Felder“, „Flüsse“.\nLesen die Frage und äußern erste Ideen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Kartensatz Blatt, Raupe, Singvogel; 2 Vergleichsblätter; Tuch; kleine Tafel"
+      "name": "Luchsbild (App, Waldtiere), 3 Ortskärtchen, Wollfaden oder Band"
      }
     ],
-    "kommentar": "Die bekannte Nahrungskette stößt an eine Grenze: Was nicht lebend gefressen wird, verschwindet trotzdem. Das macht die Suche nach den Zersetzern zu einer echten Frage."
+    "kommentar": "Eine Rückkehr, die noch nicht zu Ende ist, gibt dem Artenschutz eine Geschichte und eine offene Frage. Die Sperren aus Band machen „zerschnitten“ sichtbar, bevor das Wort fällt."
    },
    {
-    "phase": "Laubschichten erforschen",
-    "min": 18,
+    "phase": "Was trennt, was verbindet?",
+    "min": 10,
     "soz": [
-     "ga"
+     "pa",
+     "kl"
     ],
-    "ort": "draußen",
+    "ort": "Sitzkreis",
     "methoden": [
-     "Erkunden",
-     "Beobachten"
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
     ],
     "tz": [
      1
     ],
-    "lehrer": "Zeigt an einer Stelle, wie man die Schichten mit den Fingern vorsichtig abhebt, und nennt die Grenzen des Forschungsgebiets.\nSagt: „Legt von oben nach unten: Was oben lag, kommt links aufs Tuch.“\nFragt an den Gruppen: „Woran erkennst du, dass dieses Blatt älter ist?“ und „Wohin ist der fehlende Teil gekommen?“",
-    "kinder": "Heben in ihrem Feld Schicht für Schicht ab und legen die Funde in eine Reihe auf das weiße Tuch.\nBeschreiben: „Oben sind die Blätter ganz, unten sind Löcher, ganz unten ist dunkle Erde.“\nLegen Zahlenkärtchen an die Stufen.\nKleine Tiere bleiben zunächst in der Schale.",
+    "lehrer": "Legt drei Hinderniskarten aus und liest sie vor.\nLegt ungeordnet die drei Verbindungskarten dazu und sagt: „Flüstert zu zweit: Was passt wohin, und wem hilft es?“\nRuft drei Paare auf, die je eine Karte legen.\nFragt: „Würde der Krötentunnel auch dem Luchs helfen?“ und lässt vermuten.\nSagt: „So eine Verbindung heißt Wildkorridor.“",
+    "kinder": "Hören die Hindernisse.\nBeraten zu zweit.\nLegen: Autobahn zur begrünten Brücke, Bahnlinie zum Krötentunnel, freie Felder zum Baumkorridor. Sie sagen: „Über die Brücke kann ein Reh oder ein Luchs.“\nVermuten: „Der Tunnel ist für kleine Tiere gebaut, der Luchs ist viel größer.“\nSprechen das Wort nach.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe: weißes Tuch, Schale, Stufenkärtchen 1 bis 5"
+      "name": "3 Hinderniskarten, 3 Verbindungskarten"
+     }
+    ],
+    "kommentar": "Die drei Lösungen werden erst gemeinsam geklärt, damit in der Planungsaufgabe nur noch über den Ort und nicht über die Wörter nachgedacht werden muss. Die Tunnelfrage zeigt, dass Verbindung und Tier zusammenpassen müssen.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordnet jedem Hindernis eine Verbindung zu.",
+     "Zu zweit flüstern, dann im Kreis",
+     "Bilder auf den Verbindungskarten",
+     "Fertig, wenn alle drei Paare liegen.",
+     "Die Klasse zeigt mit dem Daumen, ob das Paar passt.",
+     "Hindernisse und Verbindungen"
+    ]
+   },
+   {
+    "phase": "Planungsbüro: Wege für den Luchs",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 6 Vierergruppen und verteilt Spielplan, Plättchen, Luchsfigur und Blatt.\nLiest die Regeln vor und macht an der Tafel zwei Züge vor: einen erlaubten und einen schrägen, der nicht gilt.\nSagt: „Jede Verbindung kostet viel Arbeit und Geld. Braucht so wenige Plättchen wie möglich.“\nGibt Basisgruppen die Hinweiskarte, starken Gruppen nach Aufgabe 2 den Umschlag „Neue Häuser“ (Aufgabe 3).\nFragt an den Tischen: „Wo steht dein Luchs nach dieser Brücke?“",
+    "kinder": "Verteilen die Rollen Legen, Luchs ziehen, Prüfen, Ansagen und wechseln nach jeder Aufgabe.\nProbieren Stellen aus und ziehen den Luchs Feld für Feld.\nZählen die Plättchen und suchen einen kürzeren Weg.\nJedes Kind trägt die Felder auf seinem Blatt ein. Basis löst Aufgabe 1, die anderen 1 und 2, schnelle Gruppen auch 3. Aufgabe 4 folgt später.\nAntworten: „Auf C1 steht er vor den Häusern und kommt nicht weiter.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Plan auf A3, 2 Brücken- und 4 Baumstreifenplättchen, 1 Spielfigur; Hinweiskarten, Umschläge „Neue Häuser“"
      },
      {
       "typ": "werkz",
@@ -155,140 +189,111 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Reihe von oben nach unten zeigt den Abbau als Vorgang, den ein einzelnes Blatt in einer Stunde nicht zeigen kann. Auf dem weißen Tuch werden auch feine Reste sichtbar.",
+    "kommentar": "Weil jedes Plättchen zählt, reicht bloßes Zupflastern nicht: Die Kinder müssen schauen, was auf beiden Seiten einer Stelle liegt. Die Häuser hinter der Autobahn sind die eingebaute Denkfalle. Verschobene Plättchen machen Fehlversuche folgenlos.",
     "auftrag": [
-     "18 Minuten",
-     "Legt die Funde von frisch bis krümelig.",
-     "In der Vierergruppe: zwei heben ab, zwei legen, dann tauschen",
-     "Stufenkärtchen, Forscherkarte",
-     "Fertig, wenn jede Stufe mindestens ein Fundstück hat.",
-     "Zeigt der Nachbargruppe eure Reihe, sie sagt, ob die Folge passt.",
-     "Laubschichten ordnen"
+     "25 Minuten",
+     "Verbindet die Wälder mit möglichst wenigen Plättchen.",
+     "In der Vierergruppe mit wechselnden Rollen",
+     "Regelkasten auf dem Blatt, Hinweiskarte",
+     "Fertig, wenn der Luchs ohne Sprung ankommt und die Felder notiert sind.",
+     "Ein Kind zieht den Luchs, die anderen prüfen jeden Schritt.",
+     "Planungsbüro, Blatt „Wege für den Luchs“"
     ]
    },
    {
-    "phase": "Wer wohnt im Laub?",
-    "min": 20,
+    "phase": "Bewegungspause: Luchs, Kröte, Baum",
+    "min": 5,
     "soz": [
-     "ga"
+     "kl"
     ],
-    "ort": "draußen",
+    "ort": "am Platz",
     "methoden": [
-     "Erkunden",
-     "Recherche"
+     "Bewegungspause"
     ],
-    "tz": [
-     2
-    ],
-    "lehrer": "Macht vor: Tier mit dem Pinsel in die Becherlupe schieben, nie mit den Fingern greifen, Becher in den Schatten.\nVerteilt je Gruppe die Tierkarten.\nFragt: „Was frisst dieses Tier, laut Karte?“ und „Wer könnte dieses Tier fressen?“\nRegt an: „Legt von einem toten Blatt aus eine neue Kette.“",
-    "kinder": "Suchen in der Schale und in der untersten Schicht, setzen höchstens drei Tiere in Becherlupen.\nVergleichen mit den Tierkarten, zählen Beine.\nLegen eine Kette, zum Beispiel totes Blatt, Assel, Spinne.\nWer kein Tier findet, sucht Spuren: Löcher, Fraßränder, weiße Pilzfäden.",
+    "tz": [],
+    "lehrer": "Ruft im Wechsel „Luchs“, „Kröte“ oder „Baum“, erst langsam, dann schneller.\nBeendet mit „Baum“ und drei ruhigen Atemzügen.",
+    "kinder": "Luchs: leise auf der Stelle schleichen. Kröte: in die Hocke gehen und kurz hüpfen. Baum: still stehen, Arme als Äste.\nAtmen aus und setzen sich.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe: 3 Becherlupen, 2 Pinsel, 1 Satz Tierkarten"
+      "name": "kein Material"
      }
     ],
-    "kommentar": "Die Kinder sehen die Zersetzer selbst und erfahren, dass auch am toten Blatt eine Nahrungskette beginnt. Die Karten liefern, was man in wenigen Minuten nicht beobachten kann, nämlich die Nahrung.",
-    "auftrag": [
-     "20 Minuten",
-     "Fangt behutsam Tiere, bestimmt sie und legt eine Kette.",
-     "In der Gruppe, jedes Kind nimmt einmal den Pinsel",
-     "Tierkarten mit Bild, Beinzahl und Nahrung",
-     "Fertig, wenn mindestens ein Tier oder eine Spur bestimmt ist und eine Kette liegt.",
-     "Lest die Kette mit „wird gefressen von“.",
-     "Bodentiere und neue Kette"
-    ]
+    "kommentar": "Nach langem Sitzen über dem Plan hilft Bewegung, die anschließende Begründungsarbeit konzentriert zu beginnen."
    },
    {
-    "phase": "Tiere zurück, Hände waschen",
-    "min": 7,
-    "soz": [
-     "ga"
-    ],
-    "ort": "draußen",
-    "methoden": [
-     "Aufgaben bearbeiten"
-    ],
-    "tz": [
-     2
-    ],
-    "lehrer": "Sagt an: „Jedes Tier kommt dorthin zurück, wo es war. Die Blätter decken es wieder zu. Zwei Fundstücke behaltet ihr für den Kreis.“\nKontrolliert die Becher und schickt die Gruppen nacheinander zum Händewaschen.",
-    "kinder": "Setzen die Tiere zurück und decken die Stelle zu.\nWählen zwei Fundstücke aus.\nSäubern Becher und Pinsel und waschen die Hände mit Seife.",
-    "medien": [
-     {
-      "typ": "frei",
-      "name": "Wasser, Seife, Handtücher oder der Waschraum"
-     }
-    ],
-    "kommentar": "Das sorgsame Zurücksetzen gehört zum Forschen an Lebewesen. Der Weg zum Waschraum bringt zugleich Bewegung vor der Gesprächsarbeit."
-   },
-   {
-    "phase": "Vom toten Blatt zurück zur Pflanze",
-    "min": 15,
+    "phase": "Hält euer Weg?",
+    "min": 18,
     "soz": [
      "ga",
      "kl"
     ],
-    "ort": "draußen",
+    "ort": "Tischgruppen",
     "methoden": [
-     "Tafelbild entwickeln",
-     "Unterrichtsgespräch"
+     "Partnerkontrolle",
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
     ],
     "tz": [
+     2,
      3
     ],
-    "lehrer": "Zieht mit Kreide einen großen Kreis mit Pfeilen. Legt die Stationskarten ungeordnet daneben.\nErklärt: „Was die Tiere zerkleinert haben, bauen Pilze und Bakterien weiter ab, zu Kohlenstoffdioxid, Wasser und Mineralstoffen. Die kleinsten von ihnen sieht man nicht.“\nFragt: „Wer braucht Wasser und Mineralstoffe?“\nLässt jede Gruppe ein bis zwei Fundstücke an die passende Stelle legen.\nFragt: „Woher kommt die Kraft, die alles antreibt?“ und legt eine Sonne in die Mitte.",
-    "kinder": "Ordnen als Klasse die sechs Stationskarten am Kreis.\nAntworten: „Der Baum braucht sie. Dann wachsen neue Blätter.“\nLegen Fundstücke dazu: frisches Blatt, angefressenes Blatt, Krümel.\nNennen: „die Sonne“.\nStellen die Satzstreifen an die Pfeile.",
+    "lehrer": "Lässt Gruppe 1 und 2, 3 und 4, 5 und 6 die Plätze tauschen: „Zieht den Luchs über den fremden Plan. Legt einen Finger auf jede Stelle, die nicht gilt.“\nZeichnet derweil den Plan an die Tafel.\nMarkiert die genannten Felder. Fragt: „Warum keine Brücke auf C1 oder C2?“ und „Warum ist C4 besser als C5?“\nFragt: „Auf F3 werden Häuser gebaut. Was ändert sich für den Luchs?“\nSchreibt an: Eine Verbindung nützt nur, wenn auf beiden Seiten der Weg weitergeht.",
+    "kinder": "Prüfen den Plan der Nachbargruppe und geben ihn zurück.\nVergleichen mit dem eigenen Plan.\nAntworten: „Hinter C1 und C2 stehen Häuser.“ „Über C4 braucht man 2 Plättchen, über C5 sind es 3.“\nAntworten: „Dann braucht er einen neuen Weg über E3 und E2. Es kostet ein Plättchen mehr.“\nLösen Aufgabe 4 und schreiben den Merksatz dazu.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Kreide, 6 Stationskarten, 4 Satzstreifen, Sonnenkarte, Fundstücke"
+      "name": "Tafelplan 6 mal 5 Felder, farbige Kreide"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
-    "kommentar": "Aus Fundstücken und Karten wird ein Bild, in dem sich die Kette schließt. Pilze und Bakterien kommen als Karte hinzu, weil die Kinder sie nicht wie die Tiere sehen können.",
+    "kommentar": "Das Prüfen am fremden Plan verlangt, die Regeln auf eine andere Lösung anzuwenden. Der Vergleich von C4 und C5 zeigt, dass mehrere Wege gehen und trotzdem einer sparsamer ist.",
     "auftrag": [
-     "15 Minuten",
-     "Legt Karten und Fundstücke zu einem Kreislauf.",
-     "Alle gemeinsam, jede Gruppe legt ihre Funde",
-     "Kreidekreis mit Pfeilen, Satzstreifen",
-     "Fertig, wenn der Kreis keine Lücke hat.",
-     "Ein Kind geht den Kreis ab und liest, die Klasse prüft.",
-     "Kreislaufbild aus Fundstücken"
+     "18 Minuten",
+     "Prüft den fremden Weg und begründet, wo eine Brücke nützt.",
+     "Zwei Gruppen tauschen, dann alle",
+     "Regelkasten, Satzanfang „Die Brücke auf … nützt, weil …“",
+     "Fertig, wenn du zu einer Stelle einen Grund sagen kannst.",
+     "Luchsfigur auf dem fremden Plan, Vergleich an der Tafel",
+     "Prüfen und begründen"
     ]
    },
    {
-    "phase": "Und ohne Zersetzer?",
-    "min": 12,
+    "phase": "Neuer Fall: der Dachs",
+    "min": 14,
     "soz": [
      "pa",
      "kl"
     ],
-    "ort": "draußen",
+    "ort": "am Platz",
     "methoden": [
+     "Vorlesen",
      "Think-Pair-Share",
-     "Rollenspiel"
+     "Unterrichtsgespräch"
     ],
     "tz": [
-     3,
      4
     ],
-    "lehrer": "Gibt jedem Paar 2 Minuten: „Erklärt euch den Kreis, jeder die Hälfte.“\nNimmt dann die Karten „Bodentiere“ und „Pilze und Bakterien“ vom Kreis.\nFragt: „Stellt euch viele Jahre ohne sie vor. Was liegt hier? Was fehlt den Pflanzen?“\nFragt: „Was ist der Unterschied zwischen unserer ersten Kette und diesem Kreis?“",
-    "kinder": "Erklären zu zweit den Kreis.\nVermuten: „Das Laub stapelt sich.“, „Die Mineralstoffe bleiben in den Blättern stecken.“, „Den Pflanzen fehlt Nachschub.“\nVergleichen: „Die Kette hat ein Ende, beim Kreis geht es weiter.“\nSagen den Satz „Ohne Zersetzer würde …“.",
+    "lehrer": "Liest den Text „Der Dachs im Fuchsbau“ (Notizen) vor und klärt „Bau“.\nHängt die drei Schutzkarten an die Tafel: „Eine Grünbrücke bauen.“ „Kein Giftgas mehr in Baue leiten.“ „Dem Dachs Futter hinstellen.“\nSagt: „Wählt zu zweit eine Karte und sagt den Grund.“\nFragt: „Was war beim Luchsplan das Problem, was ist es hier?“\nErgänzt an der Tafel: Erst die Ursache suchen, dann den Schutz wählen.",
+    "kinder": "Hören zu und erklären, warum der Dachs in Gefahr war, obwohl man den Fuchs treffen wollte.\nLesen die Karten.\nWählen: „Kein Giftgas mehr, weil das Gas die Gefahr war.“ Starke Paare sagen auch: „Eine Brücke hält das Gas nicht auf. Wildtiere soll man nicht füttern.“\nAntworten: „Beim Plan war der Weg unterbrochen, beim Dachs war es das Gift.“\nLesen den Satz gemeinsam.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Kreislaufbild am Boden"
+      "name": "3 Schutzkarten, Vorlesetext"
      }
     ],
-    "kommentar": "Das Wegnehmen der Karten macht die Aufgabe der Zersetzer begreifbar. Weil niemand den Versuch durchführen kann, bleiben die Antworten ausdrücklich Vermutungen mit Begründung.",
+    "kommentar": "Ohne diesen zweiten Fall könnte hängen bleiben, dass Artenschutz immer Brückenbauen heißt. Der Dachs zeigt eine andere Ursache und zwingt zum Auswählen.",
     "auftrag": [
-     "12 Minuten",
-     "Erklärt den Kreis und überlegt, was ohne Zersetzer geschähe.",
+     "14 Minuten",
+     "Wählt den Schutz, der dem Dachs hilft, und begründet.",
      "Zu zweit, dann alle",
-     "Kreislaufbild, Satzanfang „Ohne Zersetzer würde …“",
-     "Fertig, wenn du einen Satz mit Begründung sagen kannst.",
-     "Das Partnerkind prüft: Ist ein Grund dabei?",
-     "Erklären und begründen"
+     "Drei Schutzkarten, Satzanfang „Das hilft, weil …“",
+     "Fertig, wenn ihr eine Karte und einen Grund habt.",
+     "Ein anderes Paar sagt, ob der Grund zur Ursache passt.",
+     "Der Fall Dachs"
     ]
    },
    {
@@ -297,104 +302,210 @@
     "soz": [
      "kl"
     ],
-    "ort": "draußen",
+    "ort": "am Platz",
     "methoden": [
      "Blitzlicht",
      "Daumenprobe"
     ],
     "tz": [
+     3,
      4
     ],
-    "lehrer": "Zeigt wieder auf die Tafel mit der Forscherfrage: „Wer räumt hier auf?“\nFragt: „Jemand will jedes Jahr alles Laub unter der Hecke wegfegen. Was sagst du ihm?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum aus der Kette ein Kreis wird.“\nFotografiert das Bild am Boden.",
-    "kinder": "Antworten: „Asseln, Würmer, Pilze und Bakterien.“\nRaten: „Unter der Hecke soll etwas liegen bleiben, sonst fehlt den Tieren Nahrung und dem Boden Nachschub.“\nSchätzen sich ein.\nBetrachten noch einmal das Kreisbild.",
+    "lehrer": "Zeigt auf die Frage vom Anfang und auf die Bandsperren.\nFragt: „Was kann unser Plan nicht zeigen?“\nFragt: „Wo in unserer Gegend könnte ein Tier auf ein Hindernis stoßen?“\nLässt mit dem Daumen einschätzen: „Ich kann begründen, wo eine Verbindung nützt.“",
+    "kinder": "Beantworten die Frage: „Mit Wildkorridoren, zum Beispiel Brücken oder Baumstreifen.“\nNennen Grenzen: „Echte Tiere laufen nicht in Kästchen.“ „Wir wissen nicht, ob sie die Brücke finden.“\nNennen Straßen oder Gleise, die sie kennen.\nSchätzen sich ein.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Forscherfrage, Kamera der Schule"
+      "name": "Frage vom Anfang, Tafelbild"
      }
     ],
-    "kommentar": "Die Laubfrage überträgt das Gelernte auf eine Entscheidung im eigenen Umfeld. Das Foto sichert das Bodenbild für das Heft oder den Klassenraum."
+    "kommentar": "Die Frage nach den Grenzen hält fest, dass der Plan ein Modell ist. Der Blick in die eigene Gegend macht aus dem Spielplan eine Frage an die Umgebung."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 weißes Tuch oder Bettlakenstück, 1 helle Schale, 3 Becherlupen, 2 weiche Pinsel, Stufenkärtchen 1 bis 5 (Basis nur 1 bis 3 mit „ganz“, „angefressen“, „Gerippe oder Krümel“), 1 Forscherkarte, 1 Satz Tierkarten\nTierkarten (mit Foto oder Skizze aus einem Bestimmungsbuch):\n– „Assel: 14 Beine. Frisst abgestorbene Pflanzen.“\n– „Regenwurm: keine Beine. Zieht Blätter in den Boden und frisst sie.“\n– „Tausendfüßer: an den meisten Körperringen 4 Beine. Frisst vor allem abgestorbene Pflanzen.“\n– „Schnecke: keine Beine. Frisst lebende und abgestorbene Pflanzen.“\n– „Spinne: 8 Beine. Jagt andere Tiere.“\n– „Hundertfüßer: an jedem Körperring 2 Beine. Jagt andere Tiere.“\n– „Unbekannt: Zeichne oder beschreibe es.“\nForscherkarte Basis: „Ordnet in 3 Stufen. Sucht das Tier auf der Karte.“ Erweitert: „Ordnet in 5 Stufen und nennt je ein Merkmal. Sagt bei jedem Tier: Frisst es Totes oder jagt es? Überlegt: Was ist in der Kette anders als im Kreis?“\nKreis: Kreide; 6 Stationskarten „Pflanze mit grünen Blättern“, „Blatt fällt ab“, „Bodentiere zerkleinern“, „Pilze und Bakterien bauen ab“, „Kohlenstoffdioxid, Wasser, Mineralstoffe“, „Pflanze nimmt sie auf“; 1 Sonnenkarte\n4 Satzstreifen (Basis): „Das Blatt fällt auf den Boden.“, „Tiere fressen und zerkleinern es.“, „Pilze und Bakterien bauen die Reste ab.“, „Die Pflanze nimmt Wasser und Mineralstoffe wieder auf.“\nAußerdem: Kartensatz „Blatt, Raupe, Singvogel“, 2 Vergleichsblätter, kleine Tafel, Kamera, Seife und Handtücher, Erste-Hilfe-Tasche",
-  "notizen": "Didaktischer Schwerpunkt\n– Nicht wer wen frisst, sondern was mit Abgestorbenem geschieht: Die Kette wird zum Kreislauf.\n– Tiere zerkleinern, Pilze und Bakterien bauen weiter ab. Pflanzen nehmen Wasser und Mineralstoffe auf, sie fressen keine Erde.\n– Schnecken fressen auch lebende Pflanzen. Ein Tier kann also in zwei Ketten vorkommen.\nDifferenzierung\n– Basis: drei Stufen, Tiere über das Bild finden, Satzstreifen am Kreis, Satzanfang.\n– Erweitert: fünf Stufen mit Merkmalen, Fresser und Jäger unterscheiden, Kette und Kreis vergleichen.\n– Alle heben ab, fangen, legen und erklären.\nSicherheit\n– Stelle vorher prüfen: keine Scherben, Spritzen, Hundekot oder Giftpflanzen.\n– Keine Pilze anfassen oder in den Mund nehmen. Hände nicht ins Gesicht, danach gründlich waschen. Kinder mit offenen Wunden tragen Handschuhe.\n– Nach dem Lerngang auf Zecken hinweisen und die Eltern informieren.\n– Tiere nur mit dem Pinsel bewegen, in den Schatten stellen und zurücksetzen.\nVorbereitung\n– Eine Stelle mit altem Laub unter Hecke oder Bäumen suchen und je Gruppe ein Feld abstecken. Selbst nachsehen, ob Schichten und Tiere zu finden sind, am besten nach feuchtem Wetter.\n– Bei Regen oder ohne passende Stelle: je Gruppe einen Eimer Laubstreu in den Raum holen und danach zurückbringen.\n– Falls die Klasse schon Waldboden untersucht hat, den Einstieg kurz halten und die neue Kette am toten Blatt betonen.\nWenn die Zeit knapp wird\n– Nur drei Stufen legen. „Und ohne Zersetzer?“ als Gespräch ohne Partnerphase.",
-  "sachanalyse": "Abbauen\n– Pflanzliche und tierische Abfälle werden von Tieren zerkleinert [[lkb 133]]\n– Bakterien und Pilze bauen sie zu Kohlenstoffdioxid, Wasser und Mineralstoffen ab [[lkb 133]]\n– Destruenten sind abbauende Organismen, die sich von abgestorbener Substanz ernähren [[lkb 133]]\n– Zersetzer verwandeln abgestorbene Substanz wieder in die Ausgangsbestandteile zurück [[sglnk]]\n– Manche Nahrungsketten beginnen nicht bei einer lebenden Pflanze, sondern beim abgestorbenen Bestandsabfall [[sknn]]\n\nDer Kreislauf und sein Antrieb\n– Pflanzen bauen mit Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf [[lkb 133]]\n– Betrieben wird das System durch die Energie der Sonne [[lkb 133]]\n\nBeispiele draußen\n– Die Spanische Wegschnecke trägt als Pflanzenfresserin wesentlich zur Humusbildung bei [[gaf 55]]\n– Spinnen und Laufkäfer ernähren sich räuberisch von anderen Tieren [[lkb 133]]\n– In modrigen Stämmen finden Salamander und Kröte Unterschlupf [[wf 53]]",
-  "lernvoraussetzungen": "Die Kinder können eine Nahrungskette legen und den Pfeil als „wird gefressen von“ lesen. Sie wissen, dass Pflanzen Licht und Wasser brauchen. Regeln für das Arbeiten im Freien sind besprochen.",
+  "material": "Einstieg: Luchsbild, 3 Ortskärtchen „Harz“, „Bayerischer Wald“, „Pfälzerwald“, Wollfaden oder Band\n3 große Hinderniskarten und 3 große Verbindungskarten (Wortlaut in den Notizen)\nJe Kind: Blatt „Wege für den Luchs“\nJe Gruppe (6 Gruppen): Plan auf A3, 2 Plättchen „Brücke“, 4 Plättchen „Baumstreifen“, 1 Spielfigur als Luchs\nBasis: Hinweiskarte (je Basisgruppe 1)\nErweitert: Umschlag „Neue Häuser“ (je Gruppe 1)\n3 Schutzkarten: „Eine Grünbrücke bauen.“, „Kein Giftgas mehr in Baue leiten.“, „Dem Dachs Futter hinstellen.“\nTafelplan mit 6 Spalten A bis F und 5 Zeilen, farbige Kreide, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Schutz muss zur Ursache passen. Eine Verbindung hilft nur dort, wo der Weg auf beiden Seiten weitergeht.\n– Der Plan ist ein Modell. Dass Tiere nur durch Wald gehen, ist eine Spielregel und keine Tatsache.\nText zum Erzählen: Der Luchs ist zurück\n– „Vor mehr als hundert Jahren war der Luchs bei uns verschwunden. Dann haben Menschen ihn wieder angesiedelt. Er ist immer noch selten. Junge Luchse werden in Deutschland nur in drei Gegenden geboren: im Harz, im Bayerischen Wald und im Pfälzerwald.“\nText zum Vorlesen: Der Dachs im Fuchsbau\n– „Früher sollten Füchse getötet werden, weil sie die Tollwut weitergaben, eine gefährliche Krankheit. Dafür leitete man Giftgas in ihre Höhlen, die man Bau nennt. Doch oft wohnt im selben Bau auch ein Dachs. So traf das Gift die Dachse mit. Bald gab es nur noch sehr wenige.“\nKarten\n– Hindernisse: „Autobahn mitten durch den Wald“, „Bahnlinie auf dem Weg der Kröten“, „Felder zwischen zwei kleinen Wäldern“.\n– Verbindungen mit kleiner Zeichnung: „begrünte Brücke“, „Krötentunnel“, „Baumkorridor: ein Streifen aus Bäumen“.\n– Hinweiskarte Basis: „Schaut links und rechts von der Autobahn. Stehen dort Häuser? Dann sucht eine andere Stelle. Ihr braucht 1 Brücke und 1 Baumstreifen.“\n– Umschlag „Neue Häuser“: „Auf F3 werden Häuser gebaut. Löst Aufgabe 3.“\nLösungen zum Plan\n– Aufgabe 1: Brücke auf C4, Baumstreifen auf D4. Über C5 ginge es auch, braucht aber 3 Plättchen (B5, C5, D5).\n– Aufgabe 2: zusätzlich Baumstreifen auf F3, zusammen 3 Plättchen.\n– Aufgabe 3: F3 entfällt, dafür E3 und E2, zusammen 4 Plättchen.\nDifferenzierung\n– Basis: Aufgaben 1 und 4 mit Hinweiskarte, im Dachsfall Satzanfang.\n– Erweitert: Aufgaben 2 und 3, Vergleich zweier Wege, im Dachsfall auch die falschen Karten begründen.\n– Alle legen, ziehen, prüfen und sagen an.\nVorbereitung\n– Das Blatt je Gruppe zusätzlich auf A3 vergrößern, es ist der Spielplan. Plättchen aus Karton, so groß wie ein halbes Feld.\n– Gibt es in der Nähe eine Grünbrücke oder einen Krötentunnel, ein Foto davon für den Einstieg in die Reflexion mitbringen.\n– Die Zahlen zum Luchs gelten für den Stand der Waldfibel und können sich ändern.\nWenn die Zeit knapp wird\n– Aufgabe 3 nur an der Tafel besprechen. Den Plantausch durch eine Vorführung einer Gruppe ersetzen.",
+  "sachanalyse": "Verbindungen für Wildtiere\n– Siedlungen und Verkehrswege zerschneiden die Wälder und behindern Tiere auf ihren Wanderungen [[wf 73]]\n– Wildkorridore sollen Abhilfe schaffen [[wf 73]]\n– Beispiele sind Krötentunnel unter Bahnlinien, begrünte Brücken über Autobahnen und Baumkorridore zwischen einzelnen Wäldern [[wf 73]]\nVerschwinden und zurückkommen\n– Der Luchs galt um 1900 in Mittel- und Westeuropa als ausgerottet, Wiederansiedlungen brachten ihn zurück [[wf 61]]\n– Luchse sind in Deutschland noch selten, Nachwuchs gibt es nur im Harz, im Bayerischen Wald und im Pfälzerwald [[wf 61]]\n– Der Wolf war seit etwa 1850 ausgerottet und ist nach Deutschland zurückgekehrt [[wf 61]]\n– Das Giftgas, das man bis in die 1970er-Jahre gegen den Fuchs als Tollwutüberträger in Fuchsbaue leitete, brachte den Dachs an den Rand des Aussterbens, weil beide sich oft einen Bau teilen [[wf 55]]\nWeiterer Zusammenhang\n– Rehe sind die bevorzugte Beute des Luchses [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]\n– Wildtiere soll man nicht füttern, weil sie dadurch ihre Scheu vor Menschen verlieren [[wf 65]]\n– Die biologische Vielfalt ist weltweit gefährdet [[lkb 117]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Tiere Nahrung und einen Lebensraum brauchen. Sie können in einem Raster ein Feld mit Buchstabe und Zahl benennen oder lernen es beim Vormachen. Arbeit in Vierergruppen mit Rollen ist bekannt.",
   "lv": {
    "vw": [
     {
-     "t": "eine Nahrungskette in der richtigen Leserichtung legen",
+     "t": "Felder in einem Raster benennen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "wissen, dass Tiere zum Leben Raum und Nahrung brauchen",
      "kb": "sach",
      "tz": [
-      3,
+      1,
       4
      ]
     },
     {
-     "t": "Funde nach einem Merkmal ordnen",
-     "kb": "methode",
-     "tz": [
-      1
-     ]
-    },
-    {
-     "t": "mit kleinen Tieren behutsam umgehen",
+     "t": "sich in der Gruppe auf einen Zug einigen",
      "kb": "selbst",
      "tz": [
-      2
-     ]
-    },
-    {
-     "t": "in der Vierergruppe im Freien zusammenarbeiten",
-     "kb": "selbst",
-     "tz": [
-      1,
       2
      ]
     }
    ],
    "vst": [
     {
-     "t": "Das alte Laub wird weggeweht oder verschwindet von allein."
+     "t": "Wenn irgendwo eine Brücke steht, ist den Tieren schon geholfen."
     },
     {
-     "t": "Eine Nahrungskette endet beim letzten Räuber."
+     "t": "Tiere kann man am besten schützen, indem man sie füttert."
     },
     {
-     "t": "Pflanzen fressen Erde."
+     "t": "Räuber sind böse und müssen nicht geschützt werden."
     }
    ],
    "kons": [
     {
-     "t": "Drei oder fünf Stufen beim Ordnen anbieten",
+     "t": "Hinweiskarte für Basisgruppen und Zusatzaufgabe für schnelle Gruppen",
      "art": "diff"
     },
     {
-     "t": "Forscherkarte mit Zusatzfragen für schnelle Gruppen",
+     "t": "Dachsfall mit Satzanfang oder mit Begründung aller drei Karten",
      "art": "diff"
     },
     {
-     "t": "Wörter Zersetzer und Mineralstoffe am Kreis erklären",
+     "t": "Wildkorridor, ausgerottet und Bau mit Beispielen klären",
      "art": "sprache"
     },
     {
-     "t": "Becherlupen, Pinsel und helle Tücher je Gruppe",
+     "t": "Plan vergrößern und Plättchen vorbereiten",
      "art": "material"
     },
     {
-     "t": "Forschungsfelder vorher prüfen und abstecken",
-     "art": "orga"
+     "t": "Zwei Züge an der Tafel vormachen",
+     "art": "methode"
     }
    ],
    "er": [],
    "erT": ""
   },
   "ziele": [
-   "Der Schüler kann mit Fundstücken aus der Laubschicht nachvollziehbar Blätter vom frischen Laub bis zu den Krümeln ordnen.",
-   "Der Schüler kann mit Becherlupe, Pinsel und Tierkarten behutsam Kleintiere in der Laubschicht bestimmen.",
-   "Der Schüler kann am eigenen Kreislaufbild aus Fundstücken und Karten mit eigenen Worten erklären, wie aus einem toten Blatt etwas wird, das Pflanzen wieder aufnehmen können.",
-   "Der Schüler kann am Vergleich von Nahrungskette und Kreislauf mit einem Beispiel begründen, was ohne Zersetzer geschehen würde."
+   "Der Schüler kann an drei Kartenpaaren richtig Hindernissen für Tiere passende Verbindungen zuordnen.",
+   "Der Schüler kann auf einem Plan mit Brücken- und Baumstreifenplättchen nach den Spielregeln getrennte Waldstücke verbinden.",
+   "Der Schüler kann am eigenen Plan mit den Feldnamen begründen, warum eine Verbindung an einer Stelle nützt und an einer anderen nicht.",
+   "Der Schüler kann am Fall des Dachses mit einem Grund einen Schutz, der zur Ursache der Gefahr passt, auswählen."
   ]
  },
- "blaetter": []
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wege für den Luchs",
+   "s": {
+    "titel": "Wege für den Luchs",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Regeln für den Luchs",
+     "stil": "merk",
+     "text": "Er geht nur auf Wald und auf Plättchen, Seite an Seite, nie schräg.\n**Brücke:** nur auf die Autobahn, der Luchs geht gerade hinüber.\n**Baumstreifen:** nur auf ein Feld. Auf Häuser darf nichts."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F"
+      ],
+      [
+       "1",
+       "**Westwald**",
+       "**Westwald**",
+       "Autobahn",
+       "Häuser",
+       "Feld",
+       "**Nordwald**"
+      ],
+      [
+       "2",
+       "**Westwald**",
+       "**Westwald**",
+       "Autobahn",
+       "Häuser",
+       "Feld",
+       "**Nordwald**"
+      ],
+      [
+       "3",
+       "**Westwald**",
+       "Feld",
+       "Autobahn",
+       "Feld",
+       "Feld",
+       "Feld"
+      ],
+      [
+       "4",
+       "**Westwald**",
+       "**Westwald**",
+       "Autobahn",
+       "Feld",
+       "**Südwald**",
+       "**Südwald**"
+      ],
+      [
+       "5",
+       "Feld",
+       "Feld",
+       "Autobahn",
+       "Feld",
+       "**Südwald**",
+       "**Südwald**"
+      ]
+     ],
+     "zl": 6,
+     "sp": 7,
+     "kopf": true,
+     "kopfSp": true,
+     "breiten": "gleich",
+     "align": "mitte",
+     "zh": 14
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Verbinde den Westwald mit dem Südwald. Nimm so wenige Plättchen wie möglich. Auf welche Felder legst du sie?",
+     "loesung": "Brücke auf C4, Baumstreifen auf D4",
+     "niveau": 1,
+     "z": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Jetzt soll der Luchs auch in den Nordwald kommen. Was legst du dazu?",
+     "loesung": "Ein Baumstreifen auf F3",
+     "niveau": 2,
+     "z": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Auf F3 werden Häuser gebaut. Finde einen neuen Weg zum Nordwald.",
+     "loesung": "Baumstreifen auf E3 und E2, zusammen 4 Plättchen",
+     "niveau": 3,
+     "z": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum nützt eine Brücke auf C1 nichts? Schreibe auch den Merksatz von der Tafel auf.",
+     "loesung": "Hinter C1 stehen Häuser. Eine Verbindung nützt nur, wenn auf beiden Seiten der Weg weitergeht.",
+     "niveau": 0,
+     "z": 3
+    }
+   ]
+  }
+ ]
 }

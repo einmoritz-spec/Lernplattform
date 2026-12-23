@@ -1,0 +1,382 @@
+{
+ "thema": "schulgarten/forschen-im-garten",
+ "titel": "Findet ihr meine Pflanze? Schilder, die wirklich helfen",
+ "kurz": "Paare untersuchen eine Gartenpflanze, bauen ihr ein Schild und testen, ob andere die Pflanze nur damit finden.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Pflanzen im Schulgarten erkennen, benennen und mit Merkmalen auf einem Schild beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Pflanzen im Schulgarten erkennen und benennen (Artenkenntnis Kräuter, Gemüse)"
+   }
+  },
+  "kinderziel": "Heute bauen wir ein Schild, mit dem andere unsere Pflanze finden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Lerngang mit Augen, Händen und Nase",
+     "mass": "genau",
+     "inhalt": "ein Merkmal der eigenen Pflanze",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "ein Merkmal am Blatt mit einem Wort von den Merkmalkarten",
+     "erw": "zwei Merkmale, die die eigene Pflanze von ihrer Nachbarpflanze unterscheiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf einer Schildkarte",
+     "mass": "gut lesbar",
+     "inhalt": "ein Pflanzenschild mit Namen, Zeichnung und Erkennungssatz",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Namenskarte zum Abschreiben, einer Blattzeichnung und dem Satzanfang „Meine Blätter sind …“",
+     "erw": "mit eigenem Erkennungssatz, Vergleich zur Nachbarpflanze und einer Besonderheit"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Schild eines anderen Paares",
+     "mass": "selbstständig",
+     "inhalt": "die beschriebene Pflanze",
+     "op": "finden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "unter den markierten Pflanzen mit Blick auf die Zeichnung",
+     "erw": "und dem Paar genau sagen, welches Wort oder welcher Strich geholfen hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Suchprobe",
+     "mass": "an einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Name und ein genaues Merkmal beim Finden helfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "am eigenen Schild: „Ich habe … ergänzt, damit man mich findet.“",
+     "erw": "an zwei Schildern, was zu ungenau war und warum das neue Merkmal nur auf diese Pflanze passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Schulgarten",
+     "mass": "zuverlässig",
+     "inhalt": "die Forscherregeln im Umgang mit Pflanzen",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Blick auf die drei Regelbilder",
+     "erw": "und ein anderes Paar freundlich an eine Regel erinnern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt zwei Pflanzschilder neben einen Topf: Auf dem einen ist nur ein Blatt gemalt, auf dem anderen steht nur „Pflanze“.\nWartet, dann: „Ein neues Kind sucht im Garten den Salbei. Helfen ihm diese Schilder?“\nFragt: „Was müsste darauf stehen?“ und zeichnet ein leeres Schild an die Tafel.\nNennt das Ziel: Jedes Paar baut ein Schild, mit dem andere seine Pflanze finden.",
+    "kinder": "Schauen und vermuten.\nAntworten: „Nein, das sind doch alles Pflanzen.“\nNennen: „Der Name!“, „Ein Bild“, „Wie sie riecht“.\nWiederholen den Auftrag in eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Schilder, ein Topf Salbei oder eine andere bekannte Pflanze"
+     }
+    ],
+    "kommentar": "Zwei nutzlose Schilder zeigen ohne Erklärung, was ein gutes Schild leisten muss. Die Kinder stellen die Bedingungen selbst auf."
+   },
+   {
+    "phase": "Lerngang: Meine Pflanze untersuchen",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Geht mit der Klasse in den Garten und zeigt die drei Regeln: nur Pflanzen mit Klammer, sanft reiben und riechen, nichts in den Mund.\nMacht an einer Pflanze vor: „Ich schaue: Wie sind die Blätter geformt? Ich fühle: weich oder rau? Ich rieche.“\nTeilt jedem Paar eine nummerierte Klammer-Pflanze zu.\nGeht von Paar zu Paar, nennt den Pflanzennamen, lässt ihn zweimal sprechen und gibt die Namenskarte. Fragt: „Was hat nur deine Pflanze?“",
+    "kinder": "Hören die Regeln und wiederholen sie.\nSchauen zu.\nGehen zu ihrer Pflanze und merken sich die Klammernummer.\nBetrachten, befühlen, riechen. Sagen zum Beispiel „Die Blätter sind lang und hohl, sie riechen nach Zwiebel.“\nLegen die Merkmalkarte, die passt, neben die Pflanze.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 nummerierte Wäscheklammern, 12 Namenskarten, 12 Sätze Merkmalkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst genau wahrnehmen, dann schreiben. Die Lehrkraft bestätigt jeden Namen, damit kein falsches Schild entsteht.",
+    "auftrag": [
+     "14 Minuten",
+     "Schaut, fühlt und riecht an eurer Pflanze und sucht ein passendes Merkmalwort.",
+     "Zu zweit",
+     "Merkmalkarten, Vormachen der Lehrkraft",
+     "Fertig, wenn ihr den Namen und ein Merkmal sagen könnt.",
+     "Die Lehrkraft fragt beide nach Name und Merkmal.",
+     "Forschergang an der eigenen Pflanze"
+    ]
+   },
+   {
+    "phase": "Schilderwerkstatt",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt am Tafelschild den Aufbau: oben der Name, in der Mitte die Zeichnung, unten „Daran erkennst du mich“.\nSagt: „Ein Kind zeichnet, ein Kind schreibt. Dann tauscht ihr: Jeder ergänzt beim anderen.“\nGibt Basispaaren die Karte mit dem Satzanfang, Profipaaren die Profikarte.\nErinnert: „Zeichne so, wie dein Blatt wirklich aussieht. Willst du ein Blatt ganz nah ansehen, rufe mich. Ich zupfe es für dich.“",
+    "kinder": "Sehen den Aufbau.\nVerteilen die Aufgaben.\nSchreiben den Namen ab und zeichnen das Blatt, ergänzen den Erkennungssatz. Profipaare schreiben Vergleich und Besonderheit.\nVergleichen die Zeichnung mit dem gezupften Blatt und bessern nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Schildkarten DIN A6, Stifte, Namenskarten, Satzkarten, Blattproben, Unterlagen"
+     }
+    ],
+    "kommentar": "Drei feste Plätze auf dem Schild entlasten beim Schreiben, die Zeichnung am echten Blatt verlangt genaues Hinsehen.",
+    "auftrag": [
+     "20 Minuten",
+     "Gestaltet euer Schild mit Name, Zeichnung und Erkennungssatz.",
+     "Zu zweit",
+     "Namenskarte, Satzkarte, Blatt zum Anschauen",
+     "Fertig, wenn alle drei Teile drauf sind und ihr den Satz laut vorlesen könnt.",
+     "Partnerkind zeigt mit dem Finger auf Name, Bild und Satz.",
+     "Pflanzenschild"
+    ]
+   },
+   {
+    "phase": "Suchprobe",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Partnerinterview"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Sammelt die Schilder ein und gibt jedes einem anderen Paar (1 an 2, …, 12 an 1).\nSagt: „Sucht die Pflanze. Schreibt die Klammernummer auf den Klebezettel hinten. Nicht fragen!“\nHilft Paaren nach 4 Minuten mit dem Satz „Lies noch einmal das Merkmal.“\nLässt Finder und Besitzer zusammenstehen: „War die Nummer richtig? Was hat geholfen, was hat gefehlt?“",
+    "kinder": "Nehmen das fremde Schild.\nGehen zwischen den Klammerpflanzen umher, lesen, vergleichen, riechen.\nKleben die Nummer hinten auf, kommen zum Treffpunkt und gehen, wenn alle da sind, zum Besitzerpaar.\nSagen zum Beispiel „Wir haben dich an den gezackten Blättern erkannt“ oder „Es gab zwei Pflanzen mit kleinen Blättern.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Schilder, 12 Klebezettel"
+     }
+    ],
+    "kommentar": "Die Suche ist der Test, ob das Schild funktioniert. Die Rückmeldung kommt von Kindern, die die Pflanze nicht kannten.",
+    "auftrag": [
+     "10 Minuten",
+     "Findet die Pflanze nur mit dem Schild und sagt dem Besitzerpaar, was geholfen hat.",
+     "Zu zweit, dann zu viert",
+     "Zeichnung und Merkmalsatz",
+     "Fertig, wenn die Nummer geprüft und eine Rückmeldung gesagt ist.",
+     "Besitzerpaar vergleicht die Nummer mit seiner Klammer.",
+     "Schildersuche"
+    ]
+   },
+   {
+    "phase": "Nachbessern und Aufstellen",
+    "min": 19,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Galeriegang"
+    ],
+    "tz": [
+     2,
+     4,
+     5
+    ],
+    "lehrer": "Fragt jedes Paar: „Was macht ihr genauer?“\nLaminiert die fertigen Schilder selbst (Gerät am Lehrertisch, Kinder halten Abstand) und schneidet mit etwa 1 cm Rand.\nGibt wartenden Paaren die Rätselaufgabe: „Beschreibt eine Klammerpflanze mündlich, das Nachbarpaar rät.“\nLässt jedes Paar sein Schild mit Holzstab und Klammer neben die Pflanze stecken, ohne Wurzeln zu treffen, und führt den Schilderrundgang an.",
+    "kinder": "Ergänzen ein Merkmal oder zeichnen die Blattform deutlicher, auch wenn die Suche geklappt hat.\nBringen das Schild zum Laminieren.\nRaten Pflanzen.\nStecken das Schild, gehen leise vorbei und lesen die anderen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Laminiergerät, 12 Folien DIN A5, Schere, 12 Holzstäbe mit angeklebter Wäscheklammer"
+     }
+    ],
+    "kommentar": "Die Überarbeitung hat einen klaren Anlass. Das aufgestellte Schild bleibt als echtes Ergebnis im Garten und wird beim nächsten Besuch wieder gelesen.",
+    "auftrag": [
+     "15 Minuten",
+     "Bessert euer Schild nach, lasst es laminieren und stellt es auf.",
+     "Zu zweit",
+     "Rückmeldung des Suchpaars",
+     "Fertig, wenn das Schild neben eurer Pflanze steckt.",
+     "Beide lesen das Schild noch einmal an der Pflanze vor.",
+     "Schild fertig machen"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Versammelt die Klasse bei den Schildern.\nFragt: „Welches Wort oder Bild hat euch zur Pflanze geführt?“ und schreibt drei Überschriften auf eine kleine Tafel: Name, Zeichnung, Merkmal.\nFragt: „Reicht ‚grün‘ als Merkmal? Warum?“\nDaumenprobe: „Ich finde jetzt eine Pflanze mit einem Schild.“",
+    "kinder": "Stellen sich zum Halbkreis.\nNennen: „Der Name Schnittlauch“, „die hohlen Blätter“.\nAntworten: „Nein, fast alle Blätter sind grün.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kleine Tafel oder Klemmbrett"
+     }
+    ],
+    "kommentar": "Die Frage nach „grün“ prüft, ob die Kinder ein unterscheidendes Merkmal von einem allgemeinen trennen."
+   }
+  ],
+  "material": "12 ungiftige, sicher bestimmte Pflanzen im Garten oder in Töpfen, je mit nummerierter Wäscheklammer (1 bis 12)\n12 Namenskarten passend zu den Pflanzen, 12 Sätze Merkmalkarten (8 Wörter)\n12 Schildkarten DIN A6, weiches Schreibpapier oder Karton, Bleistifte und Buntstifte, Schreibunterlagen\nBasis: 6 Satzkarten „Meine Blätter sind …“; Erweitert: 6 Profikarten mit Vergleich und Besonderheit\n2 Einstiegsschilder, Salbei im Topf, 12 Klebezettel, 12 Holzstäbe mit angeklebter Wäscheklammer\nNur für die Lehrkraft: Laminiergerät, 12 Folien DIN A5, Schere, Liste Klammernummer und Pflanze\nVorher: Pflanzen auswählen, bestimmen und markieren, Gerät anwärmen, Allergien klären",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: eine Pflanze so beschreiben, dass andere sie finden. Name, Zeichnung und ein unterscheidendes Merkmal gehören zusammen.\n– Zeitfenster: Frühling bis Herbst, wenn die Pflanzen Blätter haben. Bei Regen Töpfe im Klassenraum oder unter einem Dach.\n\nPflanzen auswählen (nur, was sicher bestimmt ist; bei Bedarf in Töpfen)\n– Schnittlauch: dünne, hohle Blätter, riecht nach Zwiebel\n– Petersilie: stark geteilte Blätter\n– Salbei: graugrüne, weiche Blätter, riecht stark\n– Thymian: sehr kleine Blätter, duftet\n– Pfefferminze: gezackter Rand, riecht nach Minze\n– Zitronenmelisse: gezackter Rand, riecht nach Zitrone\n– Rosmarin: schmale, harte Blätter wie Nadeln\n– Lavendel: schmale, graugrüne Blätter, duftet\n– Erdbeere: drei Blättchen an einem Stiel, gezackt\n– Radieschen, Salat, Oregano oder was sonst im Beet steht, nach eigener Prüfung\n– Gibt es weniger als 12 Arten, dürfen zwei Paare dieselbe Art haben. Dann zählt bei der Suche jede der beiden Klammern.\n\nKarten\n– Merkmalkarten (je Satz 8): schmal, rund, gezackt, weich, hart, hohl, klein, duftet\n– Satzkarte Basis: „Daran erkennst du mich: Meine Blätter sind …“\n– Profikarte: „Anders als meine Nachbarin … habe ich …“ und „Das ist besonders an mir: …“\n– Einstiegsschilder: eines mit nur einem gemalten Blatt, eines mit dem Wort „Pflanze“\n\nTafelbild: Schild\n– Oben: Name. Mitte: Zeichnung vom Blatt. Unten: Daran erkennst du mich: …\n– Beispiel: Schnittlauch. Bild: lange Röhren. „Meine Blätter sind hohl und riechen nach Zwiebel.“\n\nDifferenzierung\n– Basis: Name von der Namenskarte, eine Blattzeichnung, Satzkarte.\n– Erweitert: zwei unterscheidende Merkmale, Vergleich mit der Nachbarpflanze, Besonderheit (bei der Lehrkraft erfragen).\n– Sprache: Merkmalwörter mit kleiner Skizze an die Tafel. Wer noch nicht schreibt, diktiert den Satz der Lehrkraft.\n– Früher fertig: ein zweites Schild für dieselbe Pflanze, zum Beispiel für die Rückseite mit der Besonderheit.\n– Ungerade Kinderzahl: eine Dreiergruppe mit einer Vorleserin oder einem Vorleser.\n\nSicherheit\n– Vorher alle Giftpflanzen im Arbeitsbereich ausschließen oder absperren. Nur Pflanzen mit Klammer anfassen.\n– Nichts in den Mund, danach Hände waschen. Allergien erfragen.\n– Laminiergerät nur von Erwachsenen bedienen. Holzstäbe beim Gehen nach unten halten.\n\nWenn die Zeit knapp wird\n– Laminieren nach der Stunde, die Schilder werden beim nächsten Gartenbesuch aufgestellt.\n– Nur ein Suchdurchgang ohne Schilderrundgang.",
+  "sachanalyse": "Wozu Schilder da sind\n– Schilder helfen Schülern und Besuchern bei der Orientierung, weisen Bereiche aus, geben Informationen oder zeigen, wem ein Beet gehört [[lkb 142–144]]\n– Gerade bei Schulanfängern fördern Schilder Lesemotivation und Lesekompetenz [[lkb 142–144]]\n– An beschilderten Gehölzen prägt man sich die Namen durch wiederholtes Lesen ein [[lkb 142–144]]\n– Steckschilder helfen, den Überblick über Aussaaten zu behalten, und das Vergleichen der Blattformen schult die Wahrnehmung pflanzlicher Vielfalt [[lkb 142–144]]\n– Auf ein Schild können Name, Familie, Besonderheiten oder ein ganzer Steckbrief stehen [[lkb 142–144]]\nHaltbare Schilder\n– Beim Laminieren muss die Folie das Papier an allen Seiten 0,5 bis 1 cm überragen, damit ein wasserdichter Rand entsteht [[lkbm 4.1]]\n– Löcher gehören nur in diesen Rand, sonst dringt Feuchtigkeit ein [[lkbm 4.1]]\nPflanzen kennen\n– Wer Pflanzen mit Namen kennt, baut leichter eine Beziehung zu ihnen auf und setzt sich eher für ihren Schutz ein [[lkb 141]]\n– Pflanzenkenntnisse müssen regelmäßig wiederholt werden, sonst gehen sie verloren [[lkb 141–142]]\n– Die Erfahrung an vielen Beispielen im Schulgarten ist die Basis für botanisches Wissen [[lkb 142]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Schulgarten und einzelne Pflanzen mit Namen. Kurze Wörter schreiben sie ab und lesen sie; eigene Sätze fallen vielen noch schwer. Zu zweit zu arbeiten ist bekannt, sich beim Zeichnen am echten Gegenstand zu orientieren, muss angeleitet werden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Wörter abschreiben und lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Farben und Formen benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Regeln im Garten einhalten",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle grünen Pflanzen sehen gleich aus."
+    },
+    {
+     "t": "Ein Schild braucht nur ein schönes Bild."
+    },
+    {
+     "t": "Riechen und anfassen darf man nur, wenn es erlaubt ist; manche Kinder halten alle Kräuter für essbar."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzkarte oder Profikarte je nach Schreibstand",
+     "art": "diff"
+    },
+    {
+     "t": "Paare mit einem lesestärkeren Kind bilden",
+     "art": "diff"
+    },
+    {
+     "t": "Merkmalwörter mit Skizzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Klammern, Karten und Laminiergerät vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Lerngang mit Augen, Händen und Nase genau ein Merkmal der eigenen Pflanze beschreiben.",
+   "Die Schülerinnen und Schüler können auf einer Schildkarte gut lesbar ein Pflanzenschild mit Namen, Zeichnung und Erkennungssatz gestalten.",
+   "Die Schülerinnen und Schüler können mit dem Schild eines anderen Paares selbstständig die beschriebene Pflanze finden.",
+   "Die Schülerinnen und Schüler können nach der Suchprobe an einem Beispiel erklären, warum ein Name und ein genaues Merkmal beim Finden helfen.",
+   "Die Schülerinnen und Schüler können im Schulgarten zuverlässig die Forscherregeln im Umgang mit Pflanzen einhalten."
+  ]
+ },
+ "blaetter": []
+}

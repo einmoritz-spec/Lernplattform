@@ -1,0 +1,301 @@
+{
+ "thema": "schulgarten/gartenarten",
+ "titel": "Anpacken, pflegen oder in Ruhe lassen?",
+ "kurz": "Die Kinder erkunden ihr Schulgelände, stecken Farben für „Tu was!“, „Pflege!“ und „Tu nichts!“ und verhandeln strittige Stellen am Plan.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gemeinschaftliche Flächen des Schulgeländes unter ökologischen Gesichtspunkten beurteilen und Gestaltungsmaßnahmen vorschlagen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-sg-2",
+    "t": "gemeinschaftliche Flächen des Schulgeländes (z. B. Vorgarten, Kübelbeete) unter ästhetischen und ökologischen Gesichtspunkten gestalten"
+   }
+  },
+  "kinderziel": "Heute entscheide ich, wo auf unserem Schulgelände etwas getan werden muss und wo nicht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Lerngang über das Schulgelände",
+     "mass": "passend zum Zustand des Ortes",
+     "inhalt": "einer Stelle eine der drei Aufforderungen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Übersicht der drei Farben und ihrer Beispiele auf dem Gruppenzettel",
+     "erw": "auch für eine Stelle, an der zwei Farben in verschiedenen Teilen passen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Verhandeln am Geländeplan",
+     "mass": "mit einem Weil-Satz",
+     "inhalt": "die gewählte Farbe",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Hier …, weil ich … sehe.“",
+     "erw": "mit Antwort auf den Einwand einer anderen Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der wilden Ecke",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum auch Nichtstun eine Entscheidung ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Beispiel, was dort wachsen oder leben darf",
+     "erw": "mit der Unterscheidung, was verboten ist und was bei Gefahr trotzdem sein muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für eine rote Stelle",
+     "mass": "passend und machbar",
+     "inhalt": "eine Maßnahme",
+     "op": "vorschlagen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "aus den Beispielen Pflanzkübel, Wand begrünen oder Regenwasser sammeln ausgewählt",
+     "erw": "mit Angabe, wer die Maßnahme später pflegt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Drei Fotos, drei Antworten",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt nacheinander drei eigene Fotos vom Gelände oder der Umgebung: Pflasterfläche, Gemüse- oder Blumenbeet, verwilderte Ecke.\nFragt zu jedem: „Was würdest du hier tun?“ Erst allein überlegen, dann mit dem Nachbarkind flüstern, dann sagen.\nHängt die drei Karten an: rot „Tu was!“, gelb „Pflege!“, grün „Tu nichts!“ und erklärt sie mit den Beispielen (Notizen).\nLässt die Fotos zuordnen und sagt: „Jetzt prüfen wir unser eigenes Gelände. Ihr braucht zu jeder Farbe einen Grund.“",
+    "kinder": "Beschreiben die Fotos und tauschen sich zu zweit aus.\nMachen Vorschläge: „Blumen hinstellen.“ „Gießen und jäten.“ „Aufräumen.“\nSprechen die drei Aufforderungen nach.\nOrdnen zu und nennen, woran sie es sehen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Fotos (ausgedruckt oder am Beamer), 3 große Farbkarten"
+     }
+    ],
+    "kommentar": "Vertraute Orte als Fotos führen die drei Begriffe an Beispielen ein. Der Vorschlag „Aufräumen“ für die wilde Ecke darf stehen bleiben, er wird später geprüft."
+   },
+   {
+    "phase": "Lerngang mit Farbkarten",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bildet 8 Gruppen zu 3 Kindern und zeigt draußen die Grenzen: „Ihr bleibt so, dass ihr mich sehen könnt.“\nGibt jeder Gruppe Klemmbrett, Gruppenzettel, 6 Farbkarten (je 2 rot, gelb, grün), eine Satzkarte für ein Kind, das Hilfe braucht, und eine Nachfragekarte für ein Kind, das weiterdenken kann.\nSchickt Gruppe 1 zu Stelle 1, Gruppe 2 zu Stelle 2 und so weiter.\nGibt nach 5 Minuten das Zeichen zum Wechsel: „Geht drei Nummern weiter. Nach 8 kommt wieder 1.“\nFragt unterwegs: „Was seht ihr? Wer lebt oder wächst hier? Wer müsste hier etwas tun?“",
+    "kinder": "Verteilen die Aufgaben: Schauleiter, Schreiber, Melder. An der zweiten Stelle wechseln sie.\nSchauen sich ihre Stelle an und einigen sich auf eine Farbe.\nSchreiben auf die Rückseite der Karte die Nummer der Stelle und ein Wort als Grund und behalten die Karte.\nGehen zur zweiten Stelle und entscheiden wieder.\nFrüher fertig: Einen Teil der Stelle suchen, zu dem eine andere Farbe passt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 Nummernschilder, 8 Klemmbretter mit Gruppenzettel, 48 Farbkarten, Stifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Entscheidung fällt am echten Ort. Jede Stelle wird von zwei Gruppen nacheinander besucht, die ihre Karte mitnehmen: So urteilen sie unabhängig, und Unterschiede werden zum Gesprächsanlass.",
+    "auftrag": [
+     "2 mal 5 Minuten, dazu Wege",
+     "Schaut, einigt euch auf eine Farbe, schreibt einen Grund auf.",
+     "In der Dreiergruppe",
+     "Gruppenzettel mit den drei Farben und Beispielen",
+     "Fertig, wenn zwei Karten mit Nummer und Grund beschrieben sind.",
+     "Der Melder liest den Grund vor, die Gruppe nickt oder ändert.",
+     "Zwei Stellen auf dem Gelände beurteilen"
+    ]
+   },
+   {
+    "phase": "Verhandlung am Geländeplan",
+    "min": 14,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Hängt den vorbereiteten Plan mit den 8 Nummern auf. Die Melder kleben ihre Karten an die Nummern.\nBestätigt gleiche Farben kurz. Fragt bei zwei Farben an einer Stelle: „Was habt ihr gesehen? Kann beides stimmen?“\nFragt bei Grün: „Ist nichts tun nicht einfach faul?“\nSagt: „Jede Gruppe sucht eine rote Stelle und schreibt eine Maßnahme auf den Zettel.“ Gibt es zu wenig Rot, dürfen Gruppen dieselbe Stelle wählen.\nLässt drei Gruppen ihren Vorschlag vorstellen, alle Zettel kommen an den Plan.",
+    "kinder": "Kleben die Karten an den Plan.\nBegründen und antworten einander: „Der Rand ist Pflege, die Mitte kann Wildnis bleiben.“\nErklären: „Wir lassen es absichtlich, damit dort alles wachsen kann und Tiere nicht gestört werden.“\nSchreiben die Maßnahme, zum Beispiel „Pflanzkübel an die Pflasterfläche, die Klasse 3 gießt.“\nStellen vor und fragen nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Geländeplan auf Plakat, Klebeband, 8 Zettel, Stifte"
+     }
+    ],
+    "kommentar": "Der Plan macht alle Urteile gleichzeitig sichtbar. Strittige Stellen zeigen, dass man Gründe braucht und dass ein Ort mehrere Bereiche haben kann. Die Maßnahme führt vom Urteil zum Gestalten.",
+    "auftrag": [
+     "4 Minuten für die Maßnahme",
+     "Wählt eine rote Stelle und schreibt eine Maßnahme auf.",
+     "In der Dreiergruppe",
+     "Beispiele auf dem Gruppenzettel",
+     "Fertig, wenn auf dem Zettel Ort, Maßnahme und wer pflegt stehen.",
+     "Der Melder liest vor, die Klasse fragt: Passt das zu diesem Ort?",
+     "Eine Maßnahme für eine „Tu was!“-Stelle"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt: „In der wilden Ecke hängt ein dicker, abgebrochener Ast über dem Weg. Dürfen wir da hin?“\nFragt: „Welche Stelle hat dich heute umgestimmt?“\nLässt mit dem Daumen zeigen: „Ich kann erklären, warum Nichtstun auch eine Entscheidung ist.“\nSagt, dass die Klasse vor dem Anlegen von etwas Neuem die Schulleitung fragt und klein beginnt.",
+    "kinder": "Antworten: „Ein Erwachsener darf die Gefahr beseitigen. Sonst bleibt alles, wie es ist.“\nNennen eine Stelle und den Grund.\nSchätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Geländeplan mit Karten"
+     }
+    ],
+    "kommentar": "Der Ast ist eine neue Lage, an der die Regel geprüft wird. Der Ausblick zeigt, dass Vorschläge ernst genommen und mit Erwachsenen abgesprochen werden."
+   }
+  ],
+  "material": "3 Fotos vom eigenen Gelände: Pflasterfläche, Beet, verwilderte Ecke (vorher aufnehmen)\n3 große Karten rot „Tu was!“, gelb „Pflege!“, grün „Tu nichts!“\n8 Nummernschilder für die Stellen (vorher aufgestellt)\n48 kleine Farbkarten (je Gruppe 2 rot, 2 gelb, 2 grün, mit dem Wort beschriftet)\n8 Klemmbretter mit Gruppenzettel (Text in den Notizen), Stifte\nBasis: Satzkarte „Hier …, weil ich … sehe.“ (8 Stück). Erweitert: Nachfragekarte (8 Stück, Text in den Notizen)\nGeländeplan auf Plakat mit 8 Nummern, 8 Zettel für Maßnahmen, Klebeband, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Auf einem Gelände soll man an manchen Stellen neu gestalten, an manchen regelmäßig pflegen und an manchen bewusst nichts tun.\n– Es gibt selten nur eine richtige Farbe. Gültig ist, was sich am Ort begründen lässt.\n– Gartenarten und ihre Zwecke sind Thema der ersten Stunde.\nVor der Stunde\n– 8 Stellen wählen und auf dem Plan eintragen, zum Beispiel: 1 Pflaster am Eingang, 2 kahle Hauswand, 3 Beet, 4 Rasen, 5 Hecke oder Sträucher, 6 Platz unter dem Fallrohr, 7 Baumscheibe oder Kübel, 8 verwilderte Ecke.\n– Fehlt eine Stelle, eine ähnliche nehmen. Gibt es keine wilde Ecke, ein Stück Rand hinter Büschen wählen und sagen: Hier könnte Wildnis entstehen.\n– Laufplan zweite Runde: Gruppe 1 zu 4, 2 zu 5, 3 zu 6, 4 zu 7, 5 zu 8, 6 zu 1, 7 zu 2, 8 zu 3.\nDie drei Karten (auch auf jedem Gruppenzettel)\n– „Tu was!“: viel Beton, Pflaster, Mauer. Zum Beispiel Boden aufbrechen lassen und pflanzen, Kübel aufstellen, Wand oder Dach begrünen, Regenwasser sammeln, Kompost anlegen.\n– „Pflege!“: Hier wird schon gegärtnert oder genutzt. Zum Beispiel säen, pflanzen, ernten, jäten, mähen, schneiden, Wege erhalten.\n– „Tu nichts!“: Wildnis. Alles darf wachsen, kein Tier wird verjagt, niemand geht hinein, ein Schild sagt Bescheid.\n– Darunter: „Unsere Stellen: ___ und ___. Unsere Maßnahme: Ort, was, wer pflegt.“\nNachfragekarte (Erweitert)\n– „Was passiert hier in einem Jahr, wenn niemand etwas tut?“ „Passt an einem Teil eine andere Farbe?“ „Warum ist Nichtstun auch eine Entscheidung?“ „Was muss man in der Wildnis trotzdem dürfen?“\nErwartungen\n– Pflaster und kahle Wand: eher rot. Beet, Rasen, Hecke: eher gelb. Verwilderte Ecke: grün, wenn die Klasse sie bewusst so lässt. Fallrohr: rot, wenn man Wasser sammeln kann.\n– Antwort zum Ast: Die Wildnis darf nur betreten werden, um erkennbare Gefahren zu beseitigen. Das machen Erwachsene.\nDifferenzierung\n– Basis: eine Stelle mit Satzkarte beurteilen und begründen.\n– Erweitert: Nachfragekarte nutzen, Einwände beantworten, Wildnisregel erklären.\nWenn die Zeit knapp wird\n– Jede Gruppe besucht nur eine Stelle.\n– Maßnahmen nur mündlich sammeln.\nSicherheit\n– Lerngang anmelden und Grenzen festlegen: kein Parkplatz, keine Straße, alle in Sichtweite. Die Stellen vorher auf Scherben und Gefahren prüfen.\n– Unbekannte Pflanzen und Früchte nicht anfassen und nicht in den Mund nehmen. Wegen Zecken lange Hosen tragen und verwilderte Ecken nur von außen ansehen.",
+  "sachanalyse": "Drei Bereiche\n– Im Schulgarten gibt es Bereiche, in denen man je nach menschlichem Einfluss unterschiedlich handeln soll [[lkb 12]]\n– Wo Gebäude und Beton vorherrschen, heißt es „Tu was!“, etwa mit Entsiegelung, Pflanzbehältern, Fassadenbegrünung oder Regenwassersammeln [[lkb 12]]\n– In der Kulturlandschaft heißt es „Pflege!“: säen, pflanzen, ernten, jäten, mähen, Hecken schneiden, Wege erhalten [[lkb 12]]\n– In der Wildnis heißt es „Tu nichts!“: Jeder Aufwuchs wird geduldet, kein Tier verfolgt, Absperrung und Tafeln weisen auf das Betretungsverbot hin [[lkb 12]]\n– Die Wildnis darf nur im Rahmen der Verkehrssicherungspflicht betreten werden, um erkennbare Gefahren zu beseitigen [[lkb 12]]\nGelände und Planung\n– „Schulgarten“ kann auch das ganze naturnah gestaltete Schulgelände meinen, das Schüler mitgestalten [[lkb 11]]\n– Teilbereiche kann man sich selbst überlassen und die Veränderung über die Zeit dokumentieren [[lkb 17]]\n– Vor dem Anlegen von Schulbiotopen stimmt man sich mit dem Grünflächen- oder Gartenbauamt ab [[lkb 17]]\n– Besser klein beginnen, etwa mit einer Pflanzaktion, und das Projekt fünf oder sechs Jahre pflegen [[lkb 18]]",
+  "lernvoraussetzungen": "Die Kinder kennen ihr Schulgelände aus den Pausen, haben es aber meist noch nicht gezielt angeschaut. Sie können in kleinen Gruppen kurze Notizen machen und ihre Meinung äußern. Regeln für Unterricht draußen sind nicht allen vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Orte auf dem Schulgelände finden und beschreiben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Meinung mit weil begründen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "sich in einer Gruppe auf eine Lösung einigen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine verwilderte Ecke muss aufgeräumt werden.",
+     "b": [
+      "lkb",
+      "12–13"
+     ]
+    },
+    {
+     "t": "Gärtnern heißt immer etwas tun."
+    },
+    {
+     "t": "Auf Pflaster kann man nichts verändern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzkarte für die Begründung, Nachfragekarte für Weiterdenkende",
+     "art": "diff"
+    },
+    {
+     "t": "Farbkarten mit Wort und Beispielen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter pflegen, Wildnis, Maßnahme mit Beispielen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Stellen, Fotos und Plan vorbereiten",
+     "art": "orga"
+    },
+    {
+     "t": "Lernen am echten Ort",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Lerngang über das Schulgelände passend zum Zustand des Ortes einer Stelle eine der drei Aufforderungen zuordnen.",
+   "Die Schülerinnen und Schüler können beim Verhandeln am Geländeplan mit einem Weil-Satz die gewählte Farbe begründen.",
+   "Die Schülerinnen und Schüler können am Beispiel der wilden Ecke in eigenen Worten erklären, warum auch Nichtstun eine Entscheidung ist.",
+   "Die Schülerinnen und Schüler können für eine rote Stelle passend und machbar eine Maßnahme vorschlagen."
+  ]
+ },
+ "blaetter": []
+}

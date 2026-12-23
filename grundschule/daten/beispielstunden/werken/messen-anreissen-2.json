@@ -1,0 +1,453 @@
+{
+ "thema": "werken/messen-anreissen",
+ "titel": "Lichtspalt-Alarm: Wie rechtwinklig ist unsere Schule?",
+ "kurz": "Die Kinder prüfen mit dem Anschlagwinkel Ecken im Schulhaus, führen ein Prüfprotokoll und reißen von einer Bezugskante eine Linie an.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Winkligkeit mit dem Anschlagwinkel durch die Lichtspaltmethode prüfen und eine Bezugskante kennzeichnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-8",
+    "t": "der Winkligkeit mittels der Lichtspaltmethode und das Kennzeichnen der Bezugslinie,"
+   }
+  },
+  "kinderziel": "Heute finde ich mit dem Anschlagwinkel heraus, ob eine Ecke wirklich rechtwinklig ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Dingen im Schulhaus",
+     "mass": "mit fest angelegtem dickem Schenkel des Anschlagwinkels",
+     "inhalt": "die Winkligkeit von Ecken",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Pappstücken, deren Schräge deutlich ist, und dem Kasten „So prüfst du“",
+     "erw": "mit knapp abweichenden Pappstücken und der Angabe der schiefen Ecke"
+    },
+    "quelle": {
+     "id": "th26-we-8",
+     "t": "der Winkligkeit mittels der Lichtspaltmethode und das Kennzeichnen der Bezugslinie,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Prüfprotokoll",
+     "mass": "auch bei einem Irrtum ehrlich",
+     "inhalt": "die eigene Schätzung mit dem Prüfergebnis",
+     "op": "vergleichen"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen und Punktekleben mit einem mündlichen Satz",
+     "erw": "mit einer schriftlichen Begründung, warum Schätzen nicht reicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Holzrest nach dem Prüfen der Kanten",
+     "mass": "gut sichtbar",
+     "inhalt": "eine Bezugskante",
+     "op": "kennzeichnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Holzrest, bei dem nur die beiden langen Kanten zur Wahl stehen",
+     "erw": "mit einer Begründung, warum die andere Kante weniger geeignet ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit angelegtem Anschlagwinkel von der Bezugskante aus",
+     "mass": "durchgehend",
+     "inhalt": "eine rechtwinklige Linie",
+     "op": "anreißen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "auf der breiten Seite mit dem Winkel, den das Partnerkind mit festhält",
+     "erw": "über zwei Kanten hinweg, mit der Begründung für den geraden Schnitt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Hält zwei Pappstücke A und B hoch (Maße in den Notizen) und wartet.\nFragt: „Eines hat schiefe Ecken. Welches?“ Lässt mit den Fingern A oder B zeigen und zählt die Stimmen an der Tafel.\nFragt: „Seid ihr sicher? Woran würde ein Tischler das merken?“\nZeigt den Anschlagwinkel und nennt die Frage der Stunde: „Wie rechtwinklig ist unsere Schule?“",
+    "kinder": "Vergleichen die beiden Stücke nur mit den Augen und stimmen ab. Die Meinungen gehen auseinander.\nVermuten: „Man muss messen“, „Etwas Gerades dranhalten“, „Aufeinanderlegen“.\nBenennen am Anschlagwinkel den dicken und den dünnen Teil.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Pappstücke A und B, ein Anschlagwinkel"
+     }
+    ],
+    "kommentar": "Die Abstimmung zeigt, dass die Augen bei kleinen Abweichungen nicht reichen. Damit hat das Werkzeug eine Aufgabe, bevor es erklärt wird."
+   },
+   {
+    "phase": "Vormachen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Steht so, dass alle das Fenster hinter dem Werkstück sehen, und zeigt an A in drei Schritten: dicken Schenkel fest an eine Kante drücken, heranschieben, bis der dünne Schenkel die zweite Kante berührt, gegen das Helle schauen.\nSagt: „Kommt irgendwo Licht durch den Spalt, ist die Ecke nicht rechtwinklig.“\nPrüft B an der rechten unteren Ecke und lässt zwei Kinder durchschauen. Fragt: „Was seht ihr?“\nZeigt eine runde Tischecke: „Ein Lichtpunkt ganz in der Spitze zählt nicht. Wir schauen auf die Kanten.“\nZeigt das Tragen: dünner Schenkel in der Hand, Ecke nach unten, gehen statt laufen.",
+    "kinder": "Schauen zu und sprechen die drei Schritte mit: „Andrücken, heranschieben, gegen das Licht.“\nBerichten beim Durchschauen: „Bei B ist ein heller Keil, bei A nicht.“\nLösen die Abstimmung auf: B hat schiefe Ecken.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Anschlagwinkel, Pappstücke A und B, Fenster oder helle Wand"
+     }
+    ],
+    "kommentar": "Das Anlegen wird an einem Fall gezeigt, dessen Ausgang alle gerade selbst offengelassen haben. Der Hinweis zur runden Ecke verhindert den häufigsten Streitfall im Prüfgang."
+   },
+   {
+    "phase": "Prüfgang",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar einen Anschlagwinkel, einen Umschlag mit zwei Pappstücken, zwei Prüfprotokolle und Klebepunkte.\nErklärt die Reihenfolge bei jedem Ding: erst schätzen und ankreuzen, dann prüfen, dann Punkt aufs Blatt (grün: kein Spalt, rot: Spalt).\nLegt die Grenzen fest: Klassenraum und das Stück Flur, das man von der Tür aus sieht.\nBeobachtet das Anlegen und fragt: „Liegt der dicke Schenkel ganz an?“ „Wo ist bei dir das Helle?“\nFragt Paare mit knappem Ergebnis: „Prüft noch einmal mit getauschten Rollen. Seht ihr dasselbe?“",
+    "kinder": "Arbeiten zu zweit: Ein Kind legt an, das andere schaut durch den Spalt und bestätigt. Beim nächsten Ding wird getauscht.\nPrüfen zuerst die beiden Pappstücke aus dem Umschlag, dann Buch, Tisch, Regalbrett, Fensterbrett oder Tür und ein eigenes Ding.\nKreuzen Schätzung und Ergebnis an und kleben den Punkt ins Protokoll, nicht auf die Möbel.\nBasis: Die Pappstücke haben eine deutlich sichtbare Schräge. Erweitert: Die Abweichung ist knapp, und die Kinder erklären, an welcher Ecke sie den Spalt sehen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Anschlagwinkel, 1 Umschlag mit 2 Pappstücken, Klebepunkte grün und rot"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Schätzen vor dem Prüfen macht jede Überraschung sichtbar. Die Pappstücke mit bekanntem Ergebnis sichern, dass jedes Paar mindestens einen Spalt sieht und sein Anlegen daran prüfen kann.",
+    "auftrag": [
+     "15 Minuten",
+     "Schätze, prüfe mit dem Anschlagwinkel und klebe den Punkt.",
+     "Zu zweit, abwechselnd anlegen und durchschauen",
+     "Kasten „So prüfst du“ auf dem Protokoll",
+     "Fertig, wenn beide Pappstücke und mindestens vier weitere Dinge geprüft sind.",
+     "Partnerkind schaut durch den Spalt und bestätigt.",
+     "Prüfprotokoll"
+    ]
+   },
+   {
+    "phase": "Bezugskante anreißen",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sammelt die Umschläge ein und gibt jedem Kind einen Holzrest.\nZeigt kurz: Holz ansehen (Risse, Astlöcher, verbogen?), den dünnen Schenkel an eine lange Kante halten und gegen das Licht schauen, die gerade Kante mit einem Kringel als Bezugskante kennzeichnen.\nZeigt dann: dicken Schenkel an die Bezugskante setzen, Linie am dünnen Schenkel ziehen.\nFragt: „Warum legen wir den Winkel immer an der Bezugskante an und nicht irgendwo?“",
+    "kinder": "Betrachten ihr Holz und prüfen beide langen Kanten. Die Kante ohne Spalt bekommt den Kringel.\nLegen den dicken Schenkel an die Bezugskante, ziehen mit dem Bleistift eine durchgehende Linie und schreiben ihren Namen dazu.\nPartnerkind legt den Winkel von derselben Kante an die Linie: Passt er ohne Spalt?\nErweitert: ziehen die Linie über die schmale Seite weiter, sodass sie an zwei Kanten angerissen ist.\nAntworten: „Von einer krummen Kante aus wird auch die Linie schief.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Holzrest und Bleistift, je Paar der Anschlagwinkel"
+     }
+    ],
+    "kommentar": "Erst das Prüfen macht eine Kante zur Bezugskante. Die Linie zeigt, wozu der gefundene rechte Winkel beim Arbeiten mit Holz gebraucht wird.",
+    "auftrag": [
+     "9 Minuten",
+     "Kennzeichne die Bezugskante und reiße von dort eine Linie an.",
+     "Allein, Winkel zu zweit, dann Partnerkontrolle",
+     "Vorführstück an der Tafel",
+     "Fertig, wenn Kringel, Linie und Name auf dem Holz sind.",
+     "Partnerkind prüft die Linie mit dem Winkel.",
+     "Angerissener Holzrest"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Wo hattet ihr euch beim Schätzen geirrt?“ und lässt drei Paare erzählen.\nZählt mit der Klasse grüne und rote Punkte und fragt: „Ist unsere Schule rechtwinklig?“\nFragt zu einem roten Punkt: „Kann das auch an uns liegen? Was prüfen wir, bevor wir es glauben?“\nZeigt einen schief angerissenen Holzrest, bei dem der Winkel nicht anlag: „Was ist passiert?“\nDaumenprobe: „Ich kann allein prüfen, ob eine Ecke rechtwinklig ist.“",
+    "kinder": "Berichten: „Beim Pappstück dachte ich gerade, aber da war Licht.“\nUrteilen: „Das meiste ist rechtwinklig, aber nicht alles.“\nNennen: „Ob der dicke Schenkel fest anlag“, „ob die Ecke nur rund ist“.\nErklären den Fehler am Holzrest und zeigen richtiges Anlegen.\nZeigen mit dem Daumen ihre Sicherheit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "ein absichtlich schief angerissener Holzrest, ein Anschlagwinkel"
+     }
+    ],
+    "kommentar": "Die Antwort auf die Stundenfrage kommt aus den eigenen Protokollen. Die Frage nach dem eigenen Fehler macht deutlich, dass ein Prüfergebnis nur so gut ist wie das Anlegen."
+   }
+  ],
+  "material": "Je Paar: 1 Anschlagwinkel (zusammen 12 und 1 für die Lehrkraft), 1 Umschlag mit 2 Pappstücken, für jedes Kind je 7 grüne und rote Klebepunkte\nJe Kind: Prüfprotokoll, Bleistift, 1 gehobelter Holzrest (etwa 15 mal 6 cm, etwa 1 cm dick)\nBasis-Umschlag: Stück 1 (gerade) und Stück 2 (deutlich schief) · Erweitert-Umschlag: Stück 3 (gerade) und Stück 4 (knapp schief), Herstellung in den Notizen\nLehrkraft: Pappstücke A und B, ein absichtlich schief angerissener Holzrest, Timer\nIm Raum: Bücher, Tische, Regalbretter; vom Flur aus sichtbar Fensterbrett oder Tür\nVorher prüfen: Jeden Anschlagwinkel an einer sicher rechtwinkligen Ecke testen. Die Dinge im Raum selbst einmal prüfen und bei den Holzresten darauf achten, dass mindestens eine lange Kante gerade ist.",
+  "notizen": "Didaktischer Schwerpunkt\n– Es geht um das Prüfen: Ob ein Winkel stimmt, entscheidet der angelegte Winkel und nicht das Auge. Längen werden in dieser Stunde nicht gemessen.\n\nPappstücke herstellen (mit Geodreieck auf fester Pappe zeichnen, mit Schneidemaschine oder Messer schneiden)\n– A: Quadrat 20 mal 20 cm, alle Ecken rechtwinklig.\n– B: wie A, aber die obere rechte Ecke 5 mm weiter nach rechts setzen und mit der unteren rechten Ecke verbinden.\n– 1 und 3: Quadrat 15 mal 15 cm, genau.\n– 2 (Basis): wie 1, obere rechte Ecke 15 mm nach rechts.\n– 4 (Erweitert): wie 1, obere rechte Ecke 3 mm nach rechts.\n– Bei B, 2 und 4 sind nur die beiden rechten Ecken schief. Die Nummer groß aufschreiben. Jedes Paar prüft alle vier Ecken; ein Spalt genügt für Rot.\n\nErwartete Ergebnisse\n– Pappstücke 1 und 3 grün, 2 und 4 rot.\n– Bücher und Möbel sind meist grün; die eigenen Vorprüfungen gelten.\n\nDifferenzierung\n– Basis: Umschlag mit deutlicher Schräge, Aufgabe mit einem Stern zum Einkreisen, weitere Antworten mündlich.\n– Erweitert: knappe Schräge, Sternaufgaben mit zwei und drei Sternen, Linie über zwei Kanten.\n– Alle legen selbst an und schauen selbst durch den Spalt.\n– Schnelle Paare: weiteres Ding prüfen und auf die Rückseite schreiben.\n– Sprache: Anschlagwinkel, dicker Schenkel, Spalt, rechtwinklig und Bezugskante mit Gegenstand zeigen.\n\nSicherheit\n– Den Anschlagwinkel tragen, ohne damit zu zeigen oder zu fuchteln, im Raum gehen.\n– Nichts auf Stühle oder Heizkörper klettern, um etwas zu prüfen. Geprüft wird nur, was man bequem erreicht.\n– Holzreste vorher auf Splitter abfühlen und schleifen.\n\nWenn die Zeit knapp wird\n– Im Prüfgang nur vier Dinge prüfen. Beim Holzrest die Partnerkontrolle mit der Reflexion verbinden.",
+  "sachanalyse": "Lichtspaltmethode\n– Zum Prüfen der Winkligkeit hält man den Anschlagwinkel an die Kante und schaut gegen das Licht [[lpwe10 10]]\n– Ein sichtbarer Lichtspalt zeigt: Die Kante ist nicht rechtwinklig [[lpwe10 10]]\n– Die beste Kante wird als Bezugskante gekennzeichnet [[lpwe10 10]]\n– Geprüft wird auch durch Betrachten: Oberfläche, Astlöcher, Risse und Verzug [[lpwe10 10]]\nWerkzeuge\n– Der Anschlagwinkel dient zum Prüfen und Anreißen der Winkel und der Bezugskante [[swk 39, 43]]\n– Zum Prüfen der Winkligkeit gibt es außerdem den Flachwinkel [[swk 39, 43]]\n– Der dicke Schenkel muss fest an der Holzkante sitzen [[lihhwz]]\nMessen und Anreißen im Werkraum\n– Beim Labyrinth der Handreichung werden Platten mit dem Filzstift, Leisten mit dem Bleistift angerissen [[swk 22, 31, 33]]\n– Beim Anreißen für ein Spielfeld nutzt die Handreichung Flachwinkel und Stahlmaßstab und lässt die Maße prüfen [[swk 12]]",
+  "lernvoraussetzungen": "Die Kinder kennen rechte Winkel als Ecken von Heft oder Buch, haben aber Ecken meist noch nicht mit einem Werkzeug geprüft. Zu zweit mit einem gemeinsamen Gerät zu arbeiten und sich im Raum leise zu bewegen, ist eingeübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "rechte Ecken an Gegenständen zeigen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Vermutung ankreuzen und mit dem Ergebnis vergleichen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit Lineal oder Schablone eine durchgehende Linie ziehen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Werkzeug verabredet tragen und ablegen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was rechtwinklig aussieht, ist auch rechtwinklig."
+    },
+    {
+     "t": "Der Winkel muss die Ecke nur ungefähr berühren. Dass der dicke Schenkel fest anliegen muss, wird übersehen."
+    },
+    {
+     "t": "Jede Kante eines Holzstücks ist gleich gut zum Anlegen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Stufen von Pappstücken mit deutlicher und knapper Schräge",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben und Linie über zwei Kanten für geübte Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter am Gegenstand zeigen und mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge und Holzreste vorher herstellen und prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Dingen im Schulhaus mit fest angelegtem dickem Schenkel des Anschlagwinkels die Winkligkeit von Ecken prüfen.",
+   "Die Schülerinnen und Schüler können im Prüfprotokoll auch bei einem Irrtum ehrlich die eigene Schätzung mit dem Prüfergebnis vergleichen.",
+   "Die Schülerinnen und Schüler können an einem Holzrest nach dem Prüfen der Kanten gut sichtbar eine Bezugskante kennzeichnen.",
+   "Die Schülerinnen und Schüler können mit angelegtem Anschlagwinkel von der Bezugskante aus durchgehend eine rechtwinklige Linie anreißen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Prüfprotokoll Lichtspalt",
+   "s": {
+    "titel": "Mein Prüfprotokoll",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "bilder/werken/lichtspalt.svg",
+     "ratio": 0.667,
+     "breite": 34,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "So prüfst du",
+     "text": "1. Dicken Schenkel fest anlegen und heranschieben.\n2. Gegen das Helle schauen. **Grün:** kein Spalt. **Rot:** Spalt.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Ding",
+       "Ich schätze: gerade oder schief?",
+       "Winkel: Spalt ja oder nein?",
+       "Punkt"
+      ],
+      [
+       "Pappstück Nr.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Pappstück Nr.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Buch",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Tischplatte",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Regalbrett",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Fensterbrett oder Tür",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Mein Ding:",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 8,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Licht im Spalt! Kreise ein: Die Ecke ist rechtwinklig / nicht rechtwinklig.",
+     "loesung": "nicht rechtwinklig",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Bei welchem Ding hat dich das Ergebnis überrascht? Warum reicht Schätzen nicht?",
+     "loesung": "Zum Beispiel beim Pappstück: Kleine Abweichungen sieht man mit den Augen nicht.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Brett soll abgesägt werden. Warum zeichnet man die Linie an zwei Kanten an?",
+     "loesung": "Damit man beim Sägen auf zwei Seiten eine Linie sieht und der Schnitt gerade wird.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

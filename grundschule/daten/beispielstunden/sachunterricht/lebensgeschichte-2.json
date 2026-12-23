@@ -1,0 +1,379 @@
+{
+ "thema": "sachunterricht/lebensgeschichte",
+ "titel": "Früher unmöglich, heute zeige ich es dir",
+ "kurz": "Beim Könnens-Markt bringen die Kinder einander etwas bei und fragen: Was hat sich an mir verändert, und was ist gleich geblieben?",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Veränderungen an sich selbst mit den Begriffen Vergangenheit, Gegenwart und Zukunft darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "sich in der Zeit unter Verwendung zutreffender Zeitbegriffe orientieren sowie Gegenwart, Vergangenheit und Zukunft unterscheiden"
+   }
+  },
+  "kinderziel": "Heute zeigen wir, was wir gelernt haben, und finden heraus, was an uns gleich geblieben ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Könnens-Markt",
+     "mass": "Schritt für Schritt",
+     "inhalt": "einem anderen Kind etwas Gelerntes",
+     "op": "vormachen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit etwas, das ohne Worte verständlich ist, und der Zeigekarte",
+     "erw": "mit der schwierigen Stelle langsam und einem gezielten Tipp"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Lernweg-Karten",
+     "mass": "ehrlich",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "wie er etwas gelernt hat"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf eine Lernweg-Karte und einem Satz",
+     "erw": "mit den Lernschritten in drei Bildern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der Ich-Buch-Seite",
+     "mass": "in drei passenden Feldern",
+     "inhalt": "früheres Nicht-Können, heutiges Können und ein Lernziel",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Bild und einem Wort",
+     "erw": "mit dem Lernweg zwischen den Feldern und ganzen Sätzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch",
+     "mass": "an je einem Beispiel",
+     "inhalt": "etwas Verändertes und etwas Gleichgebliebenes an sich",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Jetzt kann ich …“ und „Immer noch …“",
+     "erw": "mit der Begründung, warum man trotz Veränderung dieselbe Person ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Mit Fäustlingen",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Erzählkreis"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zieht dicke Fäustlinge an und versucht, eine Schleife um ein Paket zu binden. Schimpft leise und spielt: „Ich kann das nicht!“\nFragt: „Wer kennt dieses Gefühl? Was konntest du einmal nicht und kannst es jetzt?“\nGibt eine Flüsterminute zu zweit.\nZieht die Fäustlinge aus, bindet die Schleife und fragt: „Bin ich jetzt jemand anderes?“\nNennt den Plan: „Heute seid ihr Lehrerinnen und Lehrer. Jedes Kind bringt anderen etwas bei.“",
+    "kinder": "Schauen zu und geben Tipps.\nErzählen zu zweit, etwa „Fahrrad fahren“, „meinen Namen schreiben“.\nAntworten: „Nein, du bist noch dieselbe, du kannst nur mehr.“\nFreuen sich auf den Könnens-Markt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "dicke Fäustlinge, ein Paket, ein Band"
+     }
+    ],
+    "kommentar": "Die Kinder sehen das Nicht-Können bei einem Erwachsenen, ohne sich selbst bloßzustellen. Die Frage, ob man dadurch jemand anderes wird, öffnet den Kern der Stunde."
+   },
+   {
+    "phase": "Mein Können vorbereiten",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerinterview"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt die Könnenskarten aus. Sagt: „Nimm etwas, das du wirklich schon kannst. Eigene Ideen kommen auf eine leere Karte.“\nHängt vier Lernweg-Karten auf und liest sie vor: „Jemand hat es mir gezeigt. Ich habe zugeschaut. Ich habe oft geübt. Es ging schief und ich habe es nochmal probiert.“\nBittet: „Fragt euch zu zweit: Wie hast du das gelernt?“\nLässt danach einmal am Partnerkind proben und fragt: „Was zeigst du zuerst?“\nVerteilt an jedes Kind eine Sonne oder einen Mond für die Marktrunden.",
+    "kinder": "Wählen eine Karte und holen das Material.\nBefragen sich und zeigen auf die Lernweg-Karten, etwa „Mein Opa hat es mir gezeigt, dann habe ich oft geübt“.\nProben am Partnerkind. Erweitert-Kinder malen vorher ihre drei Schritte.\nMerken sich Sonne oder Mond.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Könnenskarten, 3 leere Karten, 4 Lernweg-Karten, Zeigekarten, Drei-Schritte-Streifen, Material zum Können, 12 Sonnen und 12 Monde"
+     }
+    ],
+    "kommentar": "Wer beibringen will, muss überlegen, wie es selbst gelernt hat. Das Proben am Partnerkind gibt Sicherheit und zeigt, wo die Erklärung noch fehlt.",
+    "auftrag": [
+     "14 Minuten",
+     "Wähle, was du kannst, erzähle, wie du es gelernt hast, und probe das Vormachen.",
+     "Allein wählen, dann mit dem Partnerkind",
+     "Könnenskarten, Lernweg-Karten, Zeigekarte oder Drei-Schritte-Streifen",
+     "Fertig, wenn du einmal ganz vorgemacht hast.",
+     "Dein Partnerkind sagt, was es schon verstanden hat.",
+     "Vorbereitung zum Könnens-Markt"
+    ]
+   },
+   {
+    "phase": "Könnens-Markt",
+    "min": 24,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erklärt: „Die Sonnen lehren an ihrem Platz, die Monde besuchen. Nach 3 Minuten gehen die Monde im Uhrzeigersinn einen Platz weiter.“\nMacht die Regel vor: zuschauen, selbst probieren, freundlich sagen, was klappt.\nStellt den Timer: drei Runden Sonnen lehren, dann 3 Minuten Umräumen, dann drei Runden Monde lehren.\nBeobachtet und fragt Lehrende leise: „Was machst du, wenn es noch nicht klappt?“\nSagt jedem Paar: „‚Noch nicht‘ ist erlaubt.“",
+    "kinder": "Die 12 Sonnen sitzen verteilt, je 2 an einem Tisch, und lehren. Jeder Mond lernt bei drei Kindern.\nLehrende zeigen Schritt für Schritt, Lernende machen nach.\nHelfen mit „Schau nochmal“ oder führen langsam vor.\nBeim Wechsel tauschen die Rollen: Die Monde setzen sich und lehren.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Lehrplätze, Material zum Können"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind lehrt drei Mal und lernt drei Mal. Beim Wiederholen wird die eigene Erklärung genauer. Immer die Hälfte lehrt, so sitzt niemand als Zuschauer herum.",
+    "auftrag": [
+     "24 Minuten",
+     "Bring den Besuchern dein Können bei und probiere bei anderen etwas Neues.",
+     "Ein lehrendes und ein lernendes Kind",
+     "Zeigekarte: Schau zu, jetzt du, gut so",
+     "Fertig, wenn du dreimal gelehrt und dreimal probiert hast.",
+     "Das lernende Kind zeigt am Ende, was es schon kann.",
+     "Könnens-Markt"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Hüpft ohne Seil wie beim allerersten Seilspringen und dann wie nach ganz viel Üben.“",
+    "kinder": "Hüpfen erst wackelig, dann gleichmäßig, jedes in seiner Art. Wer nicht hüpfen mag oder kann, klatscht den Takt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freier Platz"
+     }
+    ],
+    "kommentar": "Die Bewegung löst nach dem Markt und spielt den Weg vom ersten Versuch zum Können nach."
+   },
+   {
+    "phase": "Meine Ich-Buch-Seite",
+    "min": 20,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt A4-Blätter quer, faltet mit den Kindern drei Felder und schreibt die Überschriften an: Das konnte ich nicht. Das kann ich jetzt. Das möchte ich noch lernen.\nSagt: „Male in jedes Feld etwas und schreibe ein Wort oder einen Satz.“\nFragt einzelne: „Was ist zwischen Feld 1 und Feld 2 passiert?“\nBietet Schnellen an, unten den Lernweg in Pfeilbildern oder Wörtern zu ergänzen und ein Feld „Das bin immer noch ich“ zu malen.",
+    "kinder": "Falten und beschriften das Blatt.\nMalen und schreiben, etwa in Feld 1 und 2 „Schleife“, in Feld 3 „schwimmen“.\nErzählen: „Ich habe oft geübt.“\nWer fertig ist, ergänzt Lernweg und viertes Bild.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "A4-Blätter, Stifte, Überschriften an der Tafel, Wortkarten"
+     }
+    ],
+    "kommentar": "Die drei Felder ordnen Vergangenheit, Gegenwart und Zukunft an der eigenen Person. Niemand braucht Fotos oder Auskünfte von zu Hause.",
+    "auftrag": [
+     "20 Minuten",
+     "Male und schreibe: konnte ich nicht, kann ich jetzt, möchte ich noch lernen.",
+     "Allein",
+     "Überschriften und Wortkarten an der Tafel",
+     "Fertig, wenn alle drei Felder ein Bild und ein Wort haben.",
+     "Zeige deinem Nachbarkind die Seite und lies sie vor.",
+     "Seite für das Ich-Buch"
+    ]
+   },
+   {
+    "phase": "Gleich und anders",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt zwei Kreise mit „verändert“ und „gleich geblieben“ an die Tafel.\nFragt: „Was hat sich an euch verändert?“ und ordnet Stichwörter ein.\nFragt: „Woran merkt man, dass du immer noch du bist?“\nFragt: „Kannst du wieder so jung werden wie damals, als du es noch nicht konntest?“ und vergleicht mit dem Geburtstag, der jedes Jahr wiederkommt.",
+    "kinder": "Nennen Veränderungen: „Ich kann lesen“, „Ich bin größer“.\nNennen Gleiches: Name, Lachen, Lieblingstier.\nÜberlegen: „Älter werden geht nur in eine Richtung, der Geburtstag kommt wieder.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit zwei Kreisen, Wortkarten „verändert“, „gleich geblieben“"
+     }
+    ],
+    "kommentar": "Das Sortieren bringt die beiden Seiten zusammen: Die Person bleibt, obwohl sie viel Neues kann. Antworten zu Gleichem dürfen klein und persönlich sein."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt einen glatten Stein herum und bietet den Anfang an: „Gelernt habe ich heute … / Beim Beibringen war schwer …“\nSchließt: „Ich nehme die Seiten für das Ich-Buch. In ein paar Wochen schauen wir, ob sich Feld 3 verändert hat.“",
+    "kinder": "Sagen mit dem Stein einen Satz oder geben weiter.\nLegen ihre Seite in die Mappe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "glatter Stein, Mappe für das Ich-Buch"
+     }
+    ],
+    "kommentar": "Die Kinder benennen, was beim Lehren schwer war, und merken, dass Lernen nicht zu Ende ist."
+   }
+  ],
+  "material": "Einstieg: dicke Fäustlinge, ein Paket oder eine Schachtel, ein Band\n24 Könnenskarten (je 3 von diesen 8): „Schleife binden“, „Papierhut falten“, „eine Klatschfolge“, „auf einem Bein stehen wie ein Storch“, „ein Gruß in einer anderen Sprache“, „eine Katze zeichnen“, „Reißverschluss schließen“, „den Zungenbrecher ‚Fischers Fritz fischt frische Fische‘ sprechen“\n3 leere Karten für eigene Ideen\n4 Lernweg-Karten mit Bild: „Jemand hat es mir gezeigt“, „Ich habe zugeschaut“, „Ich habe oft geübt“, „Es ging schief, ich habe es nochmal probiert“\nMaterial zum Können: 3 Schachteln mit Schnürsenkel, 20 Blätter Zeitungspapier (Hut), 20 Blätter (Katze), 3 Jacken mit Reißverschluss (eigene)\nBasis: Zeigekarte mit drei Bildern (Auge „Schau zu“, Hand „Jetzt du“, Daumen „Gut so“)\nErweitert: Drei-Schritte-Streifen (ein Papierstreifen, drei Felder) und Tippfrage „Wo wird es schwer? Zeig genau diese Stelle langsam.“\n12 Sonnen- und 12 Mond-Kärtchen, Timer\nIch-Buch: je Kind 1 Blatt A4, Stifte, Mappe\nTafel: zwei Kreise, Wortkarten „verändert“, „gleich geblieben“, „früher“, „jetzt“, „später“, ein glatter Stein",
+  "notizen": "Didaktischer Schwerpunkt\n– Ich habe mich verändert, weil ich viel gelernt habe, und bin doch dieselbe Person.\n– Nicht Ereignisse ordnen, sondern das eigene Lernen erklären und weitergeben.\n– Keine Rangliste: Ein Gruß zählt so viel wie eine Schleife.\nOrganisation des Markts\n– 6 Tische, je 2 Lehrplätze. Sonnen sitzen dort, Monde wechseln im Uhrzeigersinn zum nächsten Platz.\n– Nebeneinander sollen verschiedene Könnenskarten liegen, sonst lernt ein Kind zweimal dasselbe.\n– Bei ungerader Kinderzahl lehren zwei Kinder gemeinsam.\n– Zeiten: 3 Runden zu 3 Minuten, 3 Minuten Umräumen, 3 Runden zu 3 Minuten, 3 Minuten Start und Abschluss.\nTafelbild\n– Überschrift: Ich habe mich verändert.\n– Links „verändert“: neue Dinge, die Kinder gelernt haben, und größer geworden.\n– Rechts „gleich geblieben“: zum Beispiel mein Name, mein Lachen, ich bin ich.\n– Satz: Ich kann jetzt mehr und bin immer noch ich.\nRücksicht\n– Niemand muss erzählen, wer ihm etwas beigebracht hat. „Jemand“ genügt.\n– Kinder mit Einschränkungen wählen frei. Ein Gruß, ein Zeichen oder ein Tastenweg am Gerät zählt genauso.\n– Wer meint, nichts zu können: gemeinsam etwas aus dem Alltag finden (Tisch decken, Stift spitzen).\nDifferenzierung\n– Basis: macht etwas vor, das ohne viele Worte verständlich ist, mit Zeigekarte. Im Ich-Buch reichen Bild und ein Wort.\n– Erweitert: malt die drei Lernschritte, zeigt die schwierige Stelle gezielt und hilft. Im Ich-Buch zusätzlich Lernweg und Bild „Das bin immer noch ich“.\n– Alle lehren und lernen.\n– Sprache: früher, jetzt, später als Wortkarten; Grüße in Familiensprachen sind willkommen.\nSicherheit\n– Keine Purzelbäume und keine Kletterübungen. Zum Stehen auf einem Bein Platz um das Kind lassen.\nWenn die Zeit knapp wird\n– Je Hälfte nur zwei Runden, die Bewegungspause verkürzen.",
+  "sachanalyse": "Veränderung und Gleichbleiben\n– Trotz aller Veränderungen bleiben wir dieselbe Person: Was verändert sich an mir und was bleibt gleich? [[taenzer14 107]]\n– Kinder sehen ihre Veränderung auch daran, was sie als Baby noch nicht konnten [[taenzer14 108, 120–121]]\n– Älterwerden geschieht nur einmal und lässt sich nicht rückgängig machen, Tag, Nacht und Jahreszeiten kehren wieder [[taenzer14 109, 122]]\n– Zum gemeinsamen Nachdenken eignet sich die Frage, woran man erkennt, dass man immer noch man selbst ist [[taenzer14 121, 126]]\n– Ebenso die Frage, ob nur der Körper wächst oder auch Gedanken und Gefühle [[taenzer14 121, 126]]\nLernen sichtbar machen\n– Im Lebensbuch halten Kinder fest, was sie jetzt können und vorher nicht konnten, und was sie noch lernen möchten [[taenzer14 121, 126]]\n– Kinder können Vermutungen sammeln, was früher anders war, und überlegen, wie man es herausfindet [[taenzer14 120]]\n– Fragen an zu Hause können vorbereitet werden, etwa nach dem ersten Wort oder dem ersten Zahn [[taenzer14 120]]\n– Kinder vergegenwärtigen sich frühere Ereignisse ihres Lebens und ordnen sie zeitlich [[lpslsa26 20]]",
+  "lernvoraussetzungen": "Die Kinder können vieles, das sie einmal lernen mussten, und kennen die Wörter früher und jetzt. Etwas vormachen und zu zweit arbeiten sind bekannt. Anderen geduldig etwas beizubringen, ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "etwas Gelerntes sicher genug ausführen, um es zu zeigen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd zeigen und nachmachen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "früher und jetzt unterscheiden",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "ein Bild malen und ein Wort dazu schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was ich jetzt kann, konnte ich schon immer."
+    },
+    {
+     "t": "Lernen heißt nur, dass es mir jemand einmal sagt."
+    },
+    {
+     "t": "Wenn ich mich verändere, bin ich nicht mehr dieselbe Person."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigekarte für das Lehren ohne viele Worte",
+     "art": "diff"
+    },
+    {
+     "t": "Drei-Schritte-Streifen und Lernweg für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten früher, jetzt, später sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Lehrplätze und Material vorher bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Könnens-Markt Schritt für Schritt einem anderen Kind etwas Gelerntes vormachen.",
+   "Der Schüler kann mit den Lernweg-Karten ehrlich beschreiben, wie er etwas gelernt hat.",
+   "Der Schüler kann auf der Ich-Buch-Seite in drei passenden Feldern früheres Nicht-Können, heutiges Können und ein Lernziel darstellen.",
+   "Der Schüler kann im Gespräch an je einem Beispiel etwas Verändertes und etwas Gleichgebliebenes an sich benennen."
+  ]
+ },
+ "blaetter": []
+}

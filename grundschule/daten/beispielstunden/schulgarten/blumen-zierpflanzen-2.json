@@ -1,0 +1,371 @@
+{
+ "thema": "schulgarten/blumen-zierpflanzen",
+ "titel": "Der Frühling steckt in der Zwiebel",
+ "kurz": "Die Kinder untersuchen eine Zwiebel, pflanzen sie in einen Becher mit Sichtfenster und legen ihren Jahreslauf im Kreis.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ausgewählte Gartenfrühblüher im Schulgarten erkennen, benennen und über den Begriff Frühblüher reflektieren sowie das Schulgelände mit entsprechenden Pflanzungen gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "ausgewählte Gartenfrühblüher im Schulgarten erkennen, benennen und über den Begriff Frühblüher reflektieren sowie das Schulgelände mit entsprechenden Pflanzungen gestalten"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was in einer Zwiebel steckt, und pflanzen unseren eigenen Frühling.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der längs halbierten Küchenzwiebel",
+     "mass": "mit mindestens drei beschrifteten Teilen",
+     "inhalt": "den Aufbau einer Zwiebel",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten Haut, Schale und Zwiebelboden zum Abschreiben",
+     "erw": "mit selbst geschriebenen Wörtern und dem Trieb der Tulpenzwiebel aus der Vorführung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Schrittkarte",
+     "mass": "mit der Spitze nach oben",
+     "inhalt": "eine Tulpenzwiebel in einen Becher",
+     "op": "pflanzen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Schrittkarte mit Bildern und einem Messstrich am Becher",
+     "erw": "mit der Schrittkarte nur mit Wörtern und als Helferin oder Helfer am Tisch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Bildkarten im Kreis",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Jahreslauf einer Frühblüherzwiebel",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Karten von Herbst bis nach der Blüte",
+     "erw": "mit sechs Karten einschließlich der Brutzwiebeln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlussgespräch",
+     "mass": "mit dem Wort Vorrat",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Tulpe schon im Frühling blühen kann und deshalb im Herbst gesteckt wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Tulpe kann früh blühen, weil …“",
+     "erw": "mit dem Vergleich, warum die Dahlienknolle im Herbst aus der Erde muss, die Tulpenzwiebel aber nicht"
+    },
+    "quelle": {
+     "id": "th26-sg-4",
+     "t": "ausgewählte Gartenfrühblüher im Schulgarten erkennen, benennen und über den Begriff Frühblüher reflektieren sowie das Schulgelände mit entsprechenden Pflanzungen gestalten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Tastrunde mit Fühlsäcken",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt vier verschlossene Stoffbeutel in die Mitte und legt den Finger auf den Mund.\nGibt die Beutel reihum, je sechs Kinder teilen sich einen: „Nur fühlen, nichts verraten.“\nFragt nach der Runde: „Was war drin? Was könnte daraus werden?“\nZeigt nacheinander: Küchenzwiebel, Tulpenzwiebel, Krokusknolle, Dahlienknolle, und nennt die Namen.\nSagt: „Draußen wird es kalt. Trotzdem pflanzen wir heute. Warum wohl?“",
+    "kinder": "Fühlen mit beiden Händen und schweigen.\nVermuten: „eine Zwiebel“, „eine Nuss“, „daraus wird eine Blume“.\nSprechen die Namen nach und sagen, welche Zwiebel sie aus der Küche kennen.\nStellen Vermutungen an, etwa „damit sie Zeit hat“ oder „damit sie früh da ist“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Stoffbeutel mit je einer Zwiebel oder Knolle"
+     }
+    ],
+    "kommentar": "Die Hände erkunden zuerst, ohne dass das Aussehen die Antwort verrät. Die offene Frage nach dem Herbst bleibt bis zur Reflexion stehen."
+   },
+   {
+    "phase": "Wir sehen ins Innere",
+    "min": 18,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Halbiert vorne eine Tulpenzwiebel längs und zeigt sie an jedem Tisch: „Seht ihr den kleinen hellen Trieb in der Mitte?“\nGibt jedem Paar eine halbe Küchenzwiebel auf einem Teller, Schnittfläche nach unten.\nSagt: „Dreht um, schaut, zählt die Schalen. Löst vorsichtig eine ab. Nicht in die Augen fassen.“\nHängt die Wortkarten Haut, Schale, Zwiebelboden an die Tafel und zeichnet die Umrisse groß vor.\nFragt: „Wofür braucht die Pflanze so dicke Schalen?“ und erklärt: „In ihnen liegt der Vorrat für den Start.“",
+    "kinder": "Betrachten die Tulpenzwiebel und beschreiben: „Da ist schon etwas Kleines drin.“\nUntersuchen ihre Zwiebelhälfte mit den Fingern und dem Auge.\nZählen die Schalen, lösen eine ab, fühlen: dick und saftig.\nZeichnen die Hälfte groß ins Heft und beschriften Haut, Schale und Zwiebelboden.\nVermuten den Zweck und wiederholen: „Die Schalen sind eine Vorratskammer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Küchenzwiebeln, 12 Teller, 1 Tulpenzwiebel, Messer nur für die Lehrkraft, Heft, Wortkarten"
+     }
+    ],
+    "kommentar": "Selbst untersuchen macht das Speicherorgan greifbar. Die Küchenzwiebel ist groß und billig, die Tulpenzwiebel wird nur vorgeführt, weil ihr Saft die Haut reizen kann.",
+    "auftrag": [
+     "14 Minuten",
+     "Untersucht die Zwiebelhälfte, zählt die Schalen und zeichnet sie.",
+     "Zu zweit, jedes Kind zeichnet selbst",
+     "Wortkarten und Umriss an der Tafel",
+     "Fertig, wenn die Zeichnung drei beschriftete Teile hat.",
+     "Das Partnerkind zeigt jeden Teil an der echten Zwiebel.",
+     "Zwiebel untersuchen und zeichnen"
+    ]
+   },
+   {
+    "phase": "Pflanzaktion: Mein Zwiebelbecher",
+    "min": 28,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht die fünf Schritte der Schrittkarte einmal ganz vor und zeigt: Spitze nach oben, Zwiebel dicht an die Becherwand.\nVerteilt Handschuhe, dann an jeden Tisch die Kiste mit Bechern, Erde, Löffeln, Zwiebeln.\nGeht herum und fragt: „Wo ist die Spitze? Kannst du die Zwiebel noch sehen?“\nZeigt den Fensterladen: Ein dunkles Papier um den Becher, das man zum Schauen abnimmt.\nLässt die Helferinnen und Helfer am Ende alle Schilder prüfen: Name und Datum.",
+    "kinder": "Schauen zu und wiederholen die Schritte mit eigenen Worten.\nZiehen Handschuhe an und füllen Erde bis zum unteren Strich.\nSetzen die Zwiebel an die Wand, Spitze nach oben, und füllen Erde bis zum oberen Strich.\nGießen, bis unten ein wenig Wasser austritt, wickeln das Papier um den Becher und kleben ein Schild mit Name und Datum auf.\nSagen leise am Tisch: „Ich glaube, zuerst wächst …“, und räumen auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Becher mit Abzugsloch, Erde, Zwiebeln, Schrittkarten, Handschuhe, dunkles Papier, Schilder"
+     }
+    ],
+    "kommentar": "Jedes Kind pflanzt selbst und sieht später durch die Becherwand, was unter der Erde geschieht. Die Striche am Becher entlasten beim Abmessen.",
+    "auftrag": [
+     "25 Minuten",
+     "Pflanzt eure Zwiebel nach den fünf Schritten der Schrittkarte.",
+     "Jedes Kind für sich, Hilfe am Tisch",
+     "Schrittkarte und Striche am Becher",
+     "Fertig, wenn Papierhülle und Schild am Becher sind.",
+     "Ein Kind am Tisch prüft: Spitze oben, Schild mit Name.",
+     "Zwiebelbecher pflanzen"
+    ]
+   },
+   {
+    "phase": "Aufräumen und Zwiebelbewegung",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Lässt Handschuhe ausziehen und alle die Hände waschen.\nLeitet an: „Du bist die Zwiebel im Herbst, ganz klein. Winter: still. Frühling: streck dich, erst ein Blatt, dann die Blüte.“",
+    "kinder": "Waschen die Hände.\nHocken sich klein hin, halten still und wachsen langsam in die Höhe.",
+    "medien": [],
+    "kommentar": "Die Bewegung lockert und nimmt die Reihenfolge des Jahreslaufs vorweg."
+   },
+   {
+    "phase": "Das Zwiebeljahr im Kreis",
+    "min": 14,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jedem Paar die vier Karten A bis D (Wortlaut in den Notizen), gemischt.\nSagt: „Legt die Karten im Kreis, denn ein Jahr fängt immer wieder an.“\nGibt schnellen Paaren die Karten E und F und die Dahlienkarte.\nFragt an den Tischen: „Was passiert unter der Erde, wenn oben nichts zu sehen ist?“\nLässt zwei Paare ihren Kreis beschreiben und heftet die Karten groß an die Tafel.",
+    "kinder": "Lesen die Karten einander vor und suchen die Karte für den Herbst.\nLegen A, B, C, D im Kreis und prüfen mit dem Nachbarpaar.\nFügen die Brutzwiebeln ein und erklären, warum eine Dahlie im Winter nicht draußen bleibt.\nAntworten: „Sie bleibt im Boden und übersteht den Winter.“\nZeigen den Kreis an der Tafel und erzählen: „Im Herbst …, im Winter …, im Frühling …“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Sätze Karten A bis D, 6 Zusatzsätze E, F und Dahlienkarte, große Karten für die Tafel"
+     }
+    ],
+    "kommentar": "Die Kreisform zeigt, dass die Zwiebel Jahr für Jahr wiederkommen kann. Die Zusatzkarten erweitern, ohne die Basis zu verlassen.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt die Karten in die richtige Reihenfolge im Kreis.",
+     "Zu zweit, dann Vergleich mit dem Nachbarpaar",
+     "Die Bilder auf den Karten und die Zwiebelbewegung",
+     "Fertig, wenn ihr den Kreis einmal erzählen könnt.",
+     "Das Nachbarpaar hört zu und zeigt auf die Karten.",
+     "Jahreslauf der Zwiebel"
+    ]
+   },
+   {
+    "phase": "Unser Merksatz und unsere Vermutung",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt an die Tafel: „Die Zwiebel speichert … Darum stecke ich sie im …“\nLässt die fehlenden Wörter sammeln: Vorrat, Herbst.\nSagt: „Schreibe oder male darunter, was du zuerst an deinem Becher erwartest.“",
+    "kinder": "Nennen die fehlenden Wörter.\nSchreiben den Satz unter ihre Zeichnung.\nMalen oder schreiben ihre Vermutung, etwa „eine Wurzel“ oder „eine grüne Spitze“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Heft, Tafel"
+     }
+    ],
+    "kommentar": "Der Satz sichert die Einsicht, die Vermutung gibt jedem Kind einen Grund, später wieder nachzusehen.",
+    "auftrag": [
+     "5 Minuten",
+     "Ergänze den Satz und halte deine Vermutung fest.",
+     "Allein",
+     "Wortkarten Vorrat und Herbst",
+     "Fertig, wenn Satz und Vermutung im Heft stehen.",
+     "Das Partnerkind liest den Satz leise vor.",
+     "Merksatz und Vermutung"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt die Becher in die Mitte und fragt wieder: „Warum pflanzen wir jetzt, obwohl es kalt wird?“\nHält die Dahlienknolle hoch: „Darf sie in einen Becher nach draußen?“\nFragt: „Was hat beim Pflanzen gut geklappt, was war knifflig?“ Smileys zeigen lassen.\nVerabredet: Jede Woche schaut ein Zwiebeldienst unter die Papierhülle und prüft die Erde.",
+    "kinder": "Antworten: „Die Tulpe hat ihren Vorrat in der Zwiebel und ist im Frühling früh da.“\nErklären: „Die Dahlie verträgt den Winter draußen nicht.“\nZeigen ein Smiley und sagen, etwa „Die Spitze nach oben war leicht“.\nMelden sich für den Zwiebeldienst.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zwiebelbecher, Dahlienknolle, Smileykarten"
+     }
+    ],
+    "kommentar": "Die Ausgangsfrage wird beantwortet, die Kinder behalten eine Aufgabe bis zum Frühling."
+   }
+  ],
+  "material": "Für jedes Kind: 1 Tulpenzwiebel, 1 durchsichtiger Becher (0,5 l) mit einem vorgestochenen Loch im Boden und zwei Strichen (4 cm und 12 cm vom Boden), Untersetzer, 1 Paar Handschuhe, 1 Blatt dunkles Papier mit Klebestreifen, Klebeschild, Heft\nAußerdem 3 Ersatzzwiebeln und etwa 12 Liter torffreie Erde, 6 Esslöffel oder kleine Schaufeln, 6 kleine Gießkannen, Unterlagen\nZum Untersuchen: 6 Küchenzwiebeln (von der Lehrkraft längs halbiert), 12 Teller, 1 Tulpenzwiebel zum Vorführen, Küchenmesser (nur Lehrkraft)\nFühlsäcke: 4 Stoffbeutel mit Küchenzwiebel, Tulpenzwiebel, Krokusknolle, Dahlienknolle\nKarten: 12 Sätze A bis D, 6 Zusatzsätze E, F und Dahlienkarte, 1 großer Satz A bis F für die Tafel, 6 Schrittkarten (3 mit Bildern, 3 nur mit Wörtern), Wortkarten Haut, Schale, Zwiebelboden, Vorrat, Herbst, Smileykarten\nZeitpunkt: Oktober oder November; kühler, frostfreier, dunkler Raum für die Becher",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Zwiebel bringt ihren Vorrat mit. Darum kann die Pflanze früh im Jahr blühen und kommt schon im Herbst in die Erde.\n– Vorher ausprobieren: Eine Tulpenzwiebel längs halbieren. In der Mitte sollte ein heller Trieb zu sehen sein, sonst andere Sorte oder größere Zwiebel wählen.\n– Wurzeln an der Becherwand sind erst nach einigen Wochen zu erwarten. Vorher mit zwei eigenen Bechern prüfen, ob man sie sieht. Nichts versprechen.\n\nKarten (je ein kleines Bild dazu malen)\n– A: „Herbst: Die Zwiebel kommt in die Erde.“\n– B: „Winter: Die Zwiebel bleibt im Boden.“\n– C: „Frühling: Blätter und Blüte wachsen aus der Zwiebel.“\n– D: „Nach der Blüte: Die Blätter werden gelb und welk.“\n– E: „In der Erde liegen jetzt große Zwiebeln und kleine Brutzwiebeln.“ (nach D)\n– F: „Aus einer Brutzwiebel wird meist erst nach mehr als 3 Jahren eine blühende Tulpe.“\n– Dahlienkarte: „Die Dahlie übersteht den Winter draußen nicht. Sie wird im Herbst ausgegraben, kühl und ohne Frost aufbewahrt und Anfang Mai gepflanzt.“\n– Lösung Kreis: A, B, C, D und wieder von vorn. E und F zweigen nach D ab.\n\nSchrittkarte\n– 1 Fülle Erde bis zum unteren Strich. 2 Setze die Zwiebel an die Wand, Spitze nach oben. 3 Fülle Erde bis zum oberen Strich. 4 Gieße, bis unten etwas Wasser kommt. 5 Papier herum, Schild mit Name und Datum.\n\nDifferenzierung\n– Basis: Schrittkarte mit Bildern, Karten A bis D, Wortkarten zum Abschreiben, Satzanfang in der Reflexion.\n– Erweitert: Schrittkarte nur mit Wörtern, Helfen am Tisch, Karten E, F und Dahlienkarte, Vergleich Dahlie und Tulpe.\n– Früher fertig: Eine zweite Zeichnung der Tulpenzwiebel aus der Vorführung mit Trieb anfertigen.\n\nSicherheit\n– Blumenzwiebeln werden nicht gegessen und nicht in den Mund genommen. Narzissen gehören wegen ihrer Giftigkeit nicht in die Kinderhände.\n– Nur mit Handschuhen pflanzen, danach Hände waschen. Tulpenzwiebeln können die Haut reizen, Allergien vorher erfragen.\n– Nur die Lehrkraft schneidet. Zwiebelsaft brennt in den Augen: nicht ins Gesicht fassen.\n\nDanach\n– Becher kühl, frostfrei und dunkel stellen, die Erde wöchentlich prüfen und leicht feucht halten. Sobald Spitzen kommen, hell stellen oder ins Beet setzen.\n\nWenn die Zeit knapp wird\n– Die Küchenzwiebel nur anschauen und nicht zeichnen, dafür ein Teil gemeinsam an der Tafel beschriften.\n– Die Karten E und F nur mündlich erzählen.",
+  "sachanalyse": "Zwiebeln und Knollen\n– Manche Pflanzen haben Zwiebeln oder Knollen als Speicherorgane, mit denen sie im Boden überwintern [[lkb 113–114]]\n– Frühblüher werden schon im Herbst gesteckt, damit sie früh blühen und Insekten eine erste Nahrung bieten [[lkb 113–114]]\n– Traubenhyazinthe, Märzenbecher, Frühlings-Krokus, Gelbe Narzisse, Schneeglöckchen und Gesners Tulpe sind winterharte Zwiebelpflanzen mit Pflanzzeit im Herbst [[lkb 115]]\n– Stauden treiben nach dem Winter immer wieder aus einer Zwiebel, einem Wurzelstock oder einem anderen Speicher aus und müssen nicht neu gesät werden [[gaf 32]]\nDie Dahlie als Gegenbeispiel\n– Dahlien überstehen den Winter im Freiland nicht und werden erst Anfang Mai gepflanzt [[lkb 114]]\n– Nach dem Abblühen gräbt man sie im Herbst aus und bewahrt sie kühl, aber frostfrei auf [[lkb 114]]\nFrühblüher vermehren\n– Tulpen, Narzissen und Traubenhyazinthen gräbt man aus, wenn die Blätter nach der Blüte gelb oder welk sind [[lkb 54]]\n– Dann findet man große Ersatzzwiebeln und kleine Brutzwiebeln [[lkb 54]]\n– Aus kleinen Brutzwiebeln werden meist erst nach mehr als drei Jahren wieder blühende Pflanzen [[lkb 54]]",
+  "lernvoraussetzungen": "Die Kinder kennen Küchenzwiebeln aus dem Alltag und haben Frühlingsblumen gesehen. Sie können eine Folge von Handlungsschritten nachmachen, mit Erde umgehen und eine einfache Zeichnung anfertigen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Gegenstand genau ansehen und zeichnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Schrittfolge nachmachen und mit Erde sorgfältig arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die vier Jahreszeiten in ihrer Reihenfolge nennen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Blumen werden nur im Frühling gepflanzt, Tulpen also auch."
+    },
+    {
+     "t": "Aus der Zwiebel wird eine Küchenzwiebel und keine Blume."
+    },
+    {
+     "t": "Alle Knollen und Zwiebeln können im Winter draußen bleiben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schrittkarten in zwei Fassungen und Striche am Becher",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzkarten und Dahlienvergleich für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Vorrat, Schale und Zwiebelboden mit Gegenstand zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Becher vorstechen, Zwiebeln halbieren, Materialkisten je Tisch packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an der längs halbierten Küchenzwiebel mit mindestens drei beschrifteten Teilen den Aufbau einer Zwiebel zeichnen.",
+   "Die Schülerinnen und Schüler können nach der Schrittkarte mit der Spitze nach oben eine Tulpenzwiebel in einen Becher pflanzen.",
+   "Die Schülerinnen und Schüler können mit Bildkarten im Kreis in der richtigen Reihenfolge den Jahreslauf einer Frühblüherzwiebel legen.",
+   "Die Schülerinnen und Schüler können im Abschlussgespräch mit dem Wort Vorrat begründen, warum eine Tulpe schon im Frühling blühen kann und deshalb im Herbst gesteckt wird."
+  ]
+ },
+ "blaetter": []
+}

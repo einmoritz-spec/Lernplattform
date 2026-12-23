@@ -1,0 +1,328 @@
+{
+ "thema": "werken/knoten-flechten",
+ "titel": "Zwei Ohren, ein Knoten: Wir werden Schleifenlehrer",
+ "kurz": "Die Kinder binden am Schleifenbrett Knoten und Schleife, erklären sie einander und schnüren ein Päckchen, das mit einem Zug aufgeht.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Den Überhandknoten und den Schuhbindeknoten sachgerecht ausführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "eines Schuhbindeknotens,"
+   }
+  },
+  "kinderziel": "Heute binde ich eine Schleife, die hält und mit einem Zug aufgeht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Vergleich von Doppelknoten und Schleife",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass sich eine Schleife mit einem Zug lösen lässt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen und dem Satz „Die Schleife geht … auf.“",
+     "erw": "mit dem Grund, dass nur an den freien Enden gezogen werden muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Schleifenbrett und zweifarbiger Schnur",
+     "mass": "fest",
+     "inhalt": "einen Überhandknoten",
+     "op": "binden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit dicker Kordel und der Bildfolge an der Tafel",
+     "erw": "mit geschlossenen Augen"
+    },
+    "quelle": {
+     "id": "th26-we-5",
+     "t": "eines Überhandknotens,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "Schritt für Schritt",
+     "mass": "haltbar und leicht lösbar",
+     "inhalt": "eine Schleife aus zwei Ohren",
+     "op": "binden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit dicker Kordel und einer Wäscheklammer, die den ersten Knoten hält",
+     "erw": "am eigenen Schuh oder an der Schürze hinter dem Rücken"
+    },
+    "quelle": {
+     "id": "th26-we-5",
+     "t": "eines Schuhbindeknotens,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Lehrkind oder beim Üben mit dem Nachbarkind",
+     "mass": "ohne die fremde Schnur anzufassen",
+     "inhalt": "einen Schritt der Schleife",
+     "op": "erklären"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen am eigenen Brett und den Wörtern Kreuz, durch, Ohr",
+     "erw": "mit genauen Sätzen zu allen vier Schritten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält zwei gleiche Schuhe hoch: einer mit Doppelknoten, einer mit Schleife.\nZieht am Schleifenende: auf. Zieht am Doppelknoten: nichts passiert.\nFragt: „Welchen Schuh bekommst du schneller aus? Warum?“\nNennt das Ziel: „Heute lernt ihr den Knoten, der hält und trotzdem mit einem Zug aufgeht. Wer ihn kann, wird Schleifenlehrer.“",
+    "kinder": "Vermuten, welcher Schuh leichter aufgeht.\nBeschreiben: „Bei der Schleife zieht man einfach.“\nErzählen, wer schon eine Schleife kann.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Schuhe mit Schnürsenkeln"
+     }
+    ],
+    "kommentar": "Der Zug am Schuh zeigt in Sekunden, warum sich die Mühe lohnt: Die Schleife ist kein Schmuck allein, sie löst ein Alltagsproblem."
+   },
+   {
+    "phase": "Vormachen in vier Schritten",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Kind ein Schleifenbrett (rotes und blaues Schnurende).\nMacht am großen Brett Schritt 1 und 2 vor und spricht die Verse (siehe Notizen). Alle machen mit und ziehen fest.\nZeigt Schritt 3 und 4 zweimal langsam, mit dem Rücken zu den Kindern, damit rechts und links gleich sind.\nHängt die vier Schrittbilder an die Tafel.",
+    "kinder": "Legen das Brett vor sich, die Löcher quer, Rot links.\nKreuzen, schlüpfen durch und ziehen fest: der Überhandknoten.\nSchauen zu, sprechen die Verse mit und formen zwei Ohren in der Luft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Schleifenbretter, großes Brett, vier Schrittbilder"
+     }
+    ],
+    "kommentar": "Gleiche Farbe, gleiche Blickrichtung und feste Sprechverse entlasten das Gedächtnis. Der erste Knoten gelingt allen und trägt den zweiten."
+   },
+   {
+    "phase": "Übezeit mit Lehrkindern",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Spiel: „Schleifenschule“. Wer eine Schleife gebunden und mit einem Zug geöffnet hat, zeigt sie der Lehrkraft, noch einmal allein, und bekommt eine Lehrkind-Klammer an den Pulli.\nRegel für Lehrkinder: „Hände auf den Rücken. Du sagst und zeigst am eigenen Brett, das andere Kind bindet.“\nSitzt bei den Kindern, die noch kein Ohr halten können, und steckt die Wäscheklammer auf den ersten Knoten.",
+    "kinder": "Üben am eigenen Brett, immer wieder auf und zu.\nMelden sich, wenn die Schleife hält und aufgeht.\nLehrkinder helfen mit Worten einem Kind am Nachbartisch.\nWer sicher ist und niemanden zum Helfen findet, bindet mit geschlossenen Augen oder am Schuh.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schleifenbretter, etwa 12 Wäscheklammern, 24 Lehrkind-Klammern"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder, die es können, vervielfachen die Hilfe. Die Regel mit den Händen auf dem Rücken sorgt dafür, dass das andere Kind selbst bindet und das Lehrkind genau beschreiben muss.",
+    "auftrag": [
+     "14 Minuten",
+     "Bindet die Schleife und zieht sie wieder auf.",
+     "Allein, Lehrkinder helfen",
+     "Schrittbilder, Sprechvers, Wäscheklammer",
+     "Fertig, wenn die Schleife dreimal gelingt.",
+     "Zieht an einem Ende: Geht sie ganz auf?",
+     "Schleife am Brett"
+    ]
+   },
+   {
+    "phase": "Päckchen zu, Päckchen auf",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Kind ein leeres Schächtelchen, eine Kordel (1 m) und eine Papiernuss oder einen Zettel mit gemalter Überraschung.\n„Legt die Kordel unter das Päckchen und bindet oben Knoten und Schleife. Dann tauscht: Das andere Kind darf nur an einem Ende ziehen.“\nFragt: „Ging es mit einem Zug auf? Wenn nicht, woran lag es?“\nGibt jedem Kind den Schleifen-Ausweis und stempelt, was schon klappt.",
+    "kinder": "Legen den Zettel in das Päckchen und binden es zu.\nZiehen beim Partnerkind an einem Ende.\nSagen: „Auf!“ oder „Das Ohr ist durchgerutscht.“ und binden noch einmal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Schächtelchen, Kordel, Zettel, Ausweis, ein Stempel"
+     }
+    ],
+    "kommentar": "Am Päckchen zeigt sich die Schleife unter echten Bedingungen: ohne Brett, um einen Gegenstand, mit sofortiger Probe durch ein anderes Kind.",
+    "auftrag": [
+     "8 Minuten",
+     "Bindet euer Päckchen zu und lasst es öffnen.",
+     "Zu zweit",
+     "Schrittbilder, Lehrkinder",
+     "Fertig, wenn beide Päckchen einmal offen waren.",
+     "Ein Zug am Ende öffnet die Schleife.",
+     "Päckchen"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt drei Bretter: nur Knoten, Schleife, Doppelknoten. „Welches geht mit einem Zug auf?“\nDaumenprobe: „Ich kann den ersten Knoten.“ Dann: „Ich kann die ganze Schleife.“\nFragt die Lehrkinder: „Welcher Satz hat beim Erklären geholfen?“\nSagt: „Wer noch übt, nimmt sein Brett mit an den Übeplatz. Nächste Woche probieren wir es wieder.“",
+    "kinder": "Zeigen auf die Schleife und erklären: „Da muss man nur ziehen.“\nZeigen den Daumen ehrlich: oben, quer oder unten.\nNennen Sätze wie „Rot liegt wieder oben“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei vorbereitete Bretter"
+     }
+    ],
+    "kommentar": "Die Einschätzung getrennt nach Knoten und Schleife macht den Fortschritt auch für die Kinder sichtbar, die noch nicht fertig sind."
+   }
+  ],
+  "material": "Schleifenbretter (24 und ein großes): feste Pappe 15 cm × 20 cm, in der Mitte zwei Löcher im Abstand von 3 cm; je ein rotes und ein blaues Schnürsenkelstück (40 cm), von hinten durchgefädelt und hinten verknotet\nBasis: Brett mit dicker Kordel (etwa 5 mm) in Rot und Blau, dazu eine Wäscheklammer\nErweitert: eigener Schuh mit Schnürsenkeln oder Malschürze; wer keinen Schnürschuh hat, bekommt einen mitgebrachten Schuh\nJe Kind: ein leeres Schächtelchen (etwa 10 cm × 7 cm × 3 cm), 1 m Kordel, ein Zettel, ein Schleifen-Ausweis, eine Lehrkind-Klammer (bunte Wäscheklammer)\nSchleifen-Ausweis (Karte A7): „Schleifen-Ausweis von ______“, darunter drei Kreise zum Stempeln: „Knoten“, „Schleife“, „mit einem Zug auf“\nVier Schrittbilder (A4, von der Lehrkraft gezeichnet, Rot und Blau): 1 die Enden gekreuzt, Rot oben; 2 Rot unten durchgesteckt, festgezogen; 3 zwei Ohren; 4 Ohren gekreuzt, rotes Ohr oben, unten durchgesteckt\nLehrkraft: zwei Schuhe, drei Bretter für die Reflexion (Knoten, Schleife, Doppelknoten), Stempel",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Weg für alle: erst der Überhandknoten, dann derselbe Knoten noch einmal mit zwei Ohren. Wer schon anders eine Schleife bindet, darf dabei bleiben.\n– Geflochten und gedreht wird in anderen Stunden.\nSprechverse (selbst erfunden, beim Vormachen mitsprechen)\n– Schritt 1: „Rot und Blau, die kreuzen sich, Rot liegt oben, sicherlich.“\n– Schritt 2: „Rot schlüpft unten durch das Tor, zieh, dann kommt es oben vor.“\n– Schritt 3: „Rot ein Ohr und Blau ein Ohr, halt sie fest und heb sie vor.“\n– Schritt 4: „Ohren kreuzen, Rot liegt oben, durch und ziehen, gut gebunden.“\nTipp für die Lehrkraft\n– Liegt beide Male Rot oben, sitzt die Schleife gerade. Steht sie quer, war beim zweiten Mal Blau oben: aufziehen und neu binden.\n– Rutscht ein Ohr durch, waren die Ohren zu kurz: daumenlang und dicht am Knoten halten.\nDifferenzierung\n– Basis: dicke Kordel, erst nur Überhandknoten und ein Ohr, dann das zweite. Die Wäscheklammer hält den ersten Knoten, ein Kind oder die Lehrkraft hält beim letzten Zug ein Ohr mit. Das Ziel bleibt die ganze Schleife.\n– Erweitert: Schuh oder Schürze hinter dem Rücken (ein Partnerkind schaut nach), Augen zu, als Lehrkind alle vier Schritte erklären.\n– Linkshänder dürfen spiegeln: Dann liegt beide Male Blau oben.\nSicherheit\n– Schnüre und Kordeln nicht um Hals, Finger oder andere Kinder wickeln. Am Ende werden alle Schnüre eingesammelt und gezählt.\n– Schuhe zum Üben auf den Tisch nur mit einer Unterlage.\nVorher ausprobieren\n– Selbst an einem Brett binden: Die Schnur muss sich mit einem Zug am Ende wieder ganz lösen.\nWenn die Zeit knapp wird\n– Das Päckchen nur am Brett üben lassen oder in die nächste Stunde legen.",
+  "sachanalyse": "Der Überhandknoten\n– Der Überhandknoten ist ein einfacher Knoten und dient zum Anbinden oder Festknoten [[lpwe10 14]]\n– Mit zwei Fäden dient er zur Verlängerung eines Fadens [[lpwe10 14]]\n– Als Endknoten gehört er beim Nähen zum Vorbereiten des Fadens [[lpwe26 13]]\nKnoten im Unterricht\n– In der österreichischen Handreichung gehören Knoten, Schnurdrehen und Wickeln in die 1. Schulstufe, ein Kriterium heißt „wickeln, einen Knoten binden“ [[oot 16, 38]]\n– Arbeit mit Schnüren soll die Kinder ihre Motorik kontrollieren und steuern lassen [[oot 11]]\n– Zum Erkunden von Fäden gehört dort auch, sie zu messen, über Körpermaße zu vergleichen, zu schneiden und zu knoten [[oot 28]]",
+  "lernvoraussetzungen": "Die Kinder können Schnur greifen und festziehen. Viele tragen Schuhe mit Klettverschluss und haben noch keine Schleife gebunden, einige können es schon.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Schnur mit zwei Fingern fassen und festziehen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "oben, unten und durch unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "beim Üben Misslingen aushalten und noch einmal beginnen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je mehr Knoten übereinander, desto besser."
+    },
+    {
+     "t": "Eine Schleife ist nur Schmuck."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Dicke Kordel und Wäscheklammer für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Schuh, Schürze und Lehrkind-Rolle für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Kurze Sprechverse mit festen Wörtern",
+     "art": "sprache"
+    },
+    {
+     "t": "Bretter vorher bauen und Schnüre nach Farben gleich einfädeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Vergleich von Doppelknoten und Schleife in eigenen Worten beschreiben, dass sich eine Schleife mit einem Zug lösen lässt.",
+   "Die Schülerinnen und Schüler können an Schleifenbrett und zweifarbiger Schnur fest einen Überhandknoten binden.",
+   "Die Schülerinnen und Schüler können Schritt für Schritt haltbar und leicht lösbar eine Schleife aus zwei Ohren binden.",
+   "Die Schülerinnen und Schüler können als Lehrkind oder beim Üben mit dem Nachbarkind ohne die fremde Schnur anzufassen einen Schritt der Schleife erklären."
+  ]
+ },
+ "blaetter": []
+}

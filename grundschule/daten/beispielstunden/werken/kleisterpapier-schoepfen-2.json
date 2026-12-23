@@ -1,0 +1,426 @@
+{
+ "thema": "werken/kleisterpapier-schoepfen",
+ "titel": "Zeitung oder Eierkarton: Wer gibt das beste Schöpfpapier?",
+ "kurz": "In sechs Werkstätten schöpfen die Kinder eigene Bogen aus drei Sorten Altpapier und prüfen an getrockneten Mustern, wie die Sorte das Blatt prägt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beim Schöpfen von Papier die Arbeitsschritte in logischer Reihenfolge ausführen und Blätter aus verschiedenem Altpapier vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "die Arbeitsschritte in logischer Reihenfolge sachgerecht ausführen."
+   }
+  },
+  "kinderziel": "Heute mache ich aus altem Papier ein neues Blatt und finde heraus, was das Altpapier damit zu tun hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Schöpfwerkstatt",
+     "mass": "in der richtigen Reihenfolge und ohne das Sieb schräg herauszuheben",
+     "inhalt": "ein eigenes Blatt Papier",
+     "op": "schöpfen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bildkarte der jeweiligen Station",
+     "erw": "mit der Forscherkarte für ein Blatt mit mehr Faserbrei"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "die Arbeitsschritte in logischer Reihenfolge sachgerecht ausführen."
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den getrockneten Mustern",
+     "mass": "nach Farbe, Dicke, Oberfläche und Reißfestigkeit",
+     "inhalt": "Blätter aus Zeitung, Eierkarton und Kopierpapier",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit Fühlen, Hochhalten und dem Legen in eine Rangfolge",
+     "erw": "mit der Prüfung, ob der Vergleich gerecht war, etwa wegen verschiedener Dicke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Tafelbild der Arbeitsschritte",
+     "mass": "mit den Wörtern Fasern, Bütte und Sieb",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie aus dem Brei im Wasser wieder ein Blatt wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Fasern schwimmen … und bleiben …“",
+     "erw": "mit dem ganzen Weg wie in der Papiermühle einschließlich Deckel, Gautschen und Pressen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der eigenen Vermutung und den Ergebnissen",
+     "mass": "mit mindestens einer Beobachtung",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "welches Altpapier für einen bestimmten Zweck taugt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Ich würde … nehmen, weil ich gesehen habe, dass …“",
+     "erw": "mit einer Abwägung für zwei verschiedene Verwendungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Werkstattstation",
+     "mass": "verlässlich",
+     "inhalt": "mit den drei anderen Kindern die Aufgaben nach jeder Runde",
+     "op": "wechseln"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bildkarte, die im Uhrzeigersinn weitergegeben wird",
+     "erw": "mit der Verantwortung für das Zeichen zum Wechsel und den Blick auf die Pfützen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aus alt wird neu",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erzählen",
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hält eine alte Zeitung und ein handgeschöpftes Blatt hoch: „Das hier war einmal so etwas. Wie kann das gehen?“\nVerteilt je Tisch Reste von Zeitung, Eierkarton und Kopierpapier und Lupen.\nSagt: „Reißt langsam und schaut euch den Riss an. Was schaut heraus?“\nBenennt: „Diese feinen Härchen heißen Fasern. Aus Fasern besteht Papier.“\nSagt: „Alt wird wieder neu. Das heißt Recycling.“\nLässt die Schnipsel in einen beschrifteten Eimer für die nächste Klasse legen.",
+    "kinder": "Vermuten: „Man hat es zermatscht.“\nReißen die drei Sorten, halten die Kanten unter die Lupe.\nAntworten: „Da stehen kleine Härchen raus.“\nSprechen „Fasern“ und „Recycling“ nach.\nRäumen die Schnipsel in den Eimer.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein handgeschöpftes Blatt, eine Zeitung"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tisch Reste der drei Sorten und 2 Lupen"
+     },
+     {
+      "typ": "frei",
+      "name": "Eimer für Schnipsel"
+     }
+    ],
+    "kommentar": "Die Risskante macht die Fasern sichtbar. Ohne sie bliebe das Schöpfen ein Kunststück, bei dem aus Matsch zufällig Papier wird."
+   },
+   {
+    "phase": "Wette um das festeste Blatt",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt je Tisch ein Placemat mit vier Feldern und der Mitte.\nFragt: „Aus welchem Altpapier wird das festeste Blatt: Zeitung, Eierkarton oder Kopierpapier? Schreib erst allein, dann einigt euch in der Mitte.“\nZählt die sechs Gruppentipps an der Tafel als Striche. Bewertet nicht.",
+    "kinder": "Schreiben im eigenen Feld Sorte und Grund, zum Beispiel „Eierkarton, weil er dick ist“.\nLesen reihum vor und einigen sich.\nEin Kind jeder Gruppe nennt den Tipp.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Placemats (DIN A3), Stifte"
+     }
+    ],
+    "kommentar": "Ein begründeter Tipp gibt dem späteren Vergleich eine Frage, die die Kinder selbst beantworten wollen."
+   },
+   {
+    "phase": "Vom Brei zum Blatt",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt das über Nacht eingeweichte Papier und püriert eine Sorte selbst, fern von den Wannen.\nSchüttet den Brei in eine Wanne: „Die Papiermacher nannten den Bottich Bütte.“\nMacht ein ganzes Blatt vor: rühren, Form mit Deckel schräg eintauchen, waagerecht heben, abtropfen, Deckel abheben, auf das feuchte Tuch stürzen, mit dem Schwamm drücken, Form abheben.\nSagt: „Das Aufdrücken auf Filz heißt gautschen.“\nMischt 6 Wortkarten an der Tafel und fragt: „Was kommt zuerst?“\nFragt beim Sieb: „Wo ist das Wasser hin? Wo sind die Fasern?“",
+    "kinder": "Halten beim Pürieren Abstand.\nSchauen zu und beschreiben: „Die Fasern schwimmen.“\nOrdnen die Karten: Rühren, Schöpfen, Abtropfen, Deckel abheben, Gautschen, Pressen.\nAntworten: „Das Wasser läuft durch, die Fasern bleiben liegen.“\nMachen die Bewegung beim Herausheben in der Luft nach: gerade und waagerecht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stabmixer und hoher Eimer (nur Lehrkraft)"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Wanne, 1 Form mit Deckel, Tücher, Schwamm"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Wortkarten Arbeitsschritte"
+     }
+    ],
+    "kommentar": "Das Vormachen zeigt die heikle Stelle, das gerade Herausheben. Die gelegten Karten bleiben als Arbeitsplan an der Tafel und entlasten in der Werkstatt."
+   },
+   {
+    "phase": "Schöpfwerkstatt",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Teilt 6 Gruppen zu 4 ein, je 2 Gruppen für Zeitung, Eierkarton und Kopierpapier.\nGibt die 4 Bildkarten aus und erklärt: „Nach jedem Blatt wandern die Karten im Uhrzeigersinn.“\nStellt alle 5 Minuten den Timer und ruft: „Wechsel!“\nHilft am Sieb: „Halte es wie ein Tablett.“\nNach vier Runden: „Jetzt das Forscherblatt. Was passiert mit einer Kelle Brei mehr?“\nGibt nach je zwei Blättern eine Kelle Brei nach.",
+    "kinder": "Stehen an ihrer Wanne: Kind 1 schöpft, Kind 2 gautscht, Kind 3 legt das nächste Tuch auf und presst den Stapel, Kind 4 rührt vor dem Schöpfen und schreibt Namen auf Zettel.\nWechseln viermal, jedes Kind schöpft ein Blatt.\nIm fünften Durchgang sagt das Forscherkind voraus: „Das Blatt wird dicker“, gibt eine Kelle Brei dazu und schöpft; die Gruppe vergleicht mit den ersten Blättern.\nPressen den Stapel zwischen zwei Brettern mit flachen Händen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Wannen mit Faserbrei, 6 Formen mit Deckel"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Bildkarten und 1 Forscherkarte, 6 Tücher, Schwamm, 2 Bretter, Kelle mit Brei, Namenszettel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Vier feste Stationen halten alle beschäftigt: Niemand wartet, und jedes Kind macht jeden Handgriff einmal. Das Forscherblatt ändert nur eine Sache, die Fasermenge.",
+    "auftrag": [
+     "4 Runden zu 5 Minuten und ein Forscherblatt",
+     "Schöpft, gautscht, presst und rührt reihum.",
+     "Zu viert an eurer Wanne",
+     "Bildkarten und Arbeitsplan an der Tafel",
+     "Fertig, wenn jedes Kind ein Blatt mit Namen hat und das Forscherblatt liegt.",
+     "Ist das Blatt überall gleich dick? Haltet die Tücher nebeneinander und schaut.",
+     "Eigenes Schöpfpapier"
+    ]
+   },
+   {
+    "phase": "Werkstatt aufräumen",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Verteilt nach den letzten Kartennummern: „Volle Wannen bleiben stehen. Kind 1 und 2 spülen Form und Schwamm. Kind 3 legt die Tücher mit den Blättern flach auf Zeitung. Kind 4 wischt Tisch und Boden.“\nLeert die Wannen später selbst durch ein Sieb; der Brei kommt nicht in den Abfluss.",
+    "kinder": "Spülen Form und Schwamm.\nLegen die Blätter auf den Trockenplatz.\nWischen Pfützen auf und waschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lappen, Zeitung, Trockenfläche"
+     },
+     {
+      "typ": "frei",
+      "name": "großes Küchensieb"
+     }
+    ],
+    "kommentar": "Nasse Böden sind die größte Gefahr dieser Stunde. Feste Aufgaben je Nummer verhindern Gedränge."
+   },
+   {
+    "phase": "Vergleichsleine",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe die trockenen Muster Z, E, K (vom Vortag) und je 2 Prüfstreifen pro Sorte.\nSagt: „Vergleicht Farbe, Dicke, Oberfläche. Dann reißt: Beide Hände, gleich breiter Streifen, langsam ziehen.“\nSpannt eine Leine mit den Schildern „riss leicht“, „mittel“, „hielt am meisten“.\nBittet jede Gruppe, ihre drei Muster dazu zu klammern.\nFragt: „Sind sich alle Gruppen einig? Warum vielleicht nicht?“",
+    "kinder": "Fühlen und halten die Muster gegen das Fenster.\nZiehen die Streifen, jedes Kind zieht mindestens einen.\nLegen eine Rangfolge fest und klammern die Muster an die Leine.\nVergleichen: „Bei uns hielt das eine am meisten, bei Gruppe 3 ein anderes.“\nVermuten: „Nicht jeder hat gleich fest gezogen“, „Die Blätter waren nicht gleich dick.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 Muster und 6 Prüfstreifen (2 cm breit)"
+     },
+     {
+      "typ": "frei",
+      "name": "Wäscheleine, 18 Klammern, 3 Schilder"
+     }
+    ],
+    "kommentar": "Die Leine zeigt alle Ergebnisse nebeneinander. Unterschiede zwischen den Gruppen führen zur Frage, ob der Test gerecht war, und das ist forschendes Denken.",
+    "auftrag": [
+     "12 Minuten prüfen",
+     "Vergleicht und reißt, dann klammert die Muster an die Leine.",
+     "Zu viert",
+     "Fragekarte an der Tafel: Farbe, Dicke, Oberfläche, Reißen",
+     "Fertig, wenn eure drei Muster hängen.",
+     "Zwei Kinder ziehen dieselbe Sorte: Kommen sie auf das Gleiche?",
+     "Rangfolge an der Leine"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt auf die Placemats: „Stimmte euer Tipp?“\nLässt ein Kind am Tafelbild den Weg vom Brei zum Blatt erklären.\nGibt jedem einen Zettel: „Für eine Glückwunschkarte nehme ich Papier aus …, weil …“\nSagt: „Eure eigenen Blätter trocknen. Nächstes Mal vergleicht ihr sie mit den Mustern.“",
+    "kinder": "Vergleichen Tipp und Leine.\nEin Kind erklärt: „Die Fasern schwimmen im Wasser, das Sieb fängt sie auf, beim Gautschen und Pressen werden sie ein Blatt.“\nSchreiben den Zettel und geben ihn an der Tür ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel für das Exit-Ticket"
+     }
+    ],
+    "kommentar": "Der Zettel verlangt eine Wahl mit Grund und zeigt, wer Beobachtung und Verwendung verbinden kann."
+   }
+  ],
+  "material": "Vorher (Vortag): je Sorte 70 g trockenes Altpapier klein reißen und über Nacht einweichen (Zeitung ohne Glanzseiten, Eierkarton, weißes Kopierpapier), dazu je Sorte 30 g für die Muster\n21 Musterblätter schöpfen und trocknen: je Sorte 7, davon 6 beschriftet Z, E, K und 1 für 12 Prüfstreifen (2 cm breit)\n6 Wannen (etwa 10 l) mit je 5 l Wasser und Brei aus 30 g Papier, dazu Reservebrei; 6 Kellen\n6 Schöpfrahmen mit Sieb (Format A6), je mit Deckelrahmen; 1 weiterer zum Vormachen\n36 Spültücher oder Filze (feucht), 6 Schwämme, 12 Bretter, Zeitung, Lappen, Malkittel\nJe Gruppe 4 Bildkarten: 1 Schöpfen, 2 Gautschen, 3 Tuch und Pressen, 4 Rühren und Namen\nJe Gruppe 1 Forscherkarte: „Wir geben 1 Kelle Brei dazu. Ich vermute: Das Blatt wird … Danach sehe ich: …“\nBasis hat die Bildkarten, Erweitert zusätzlich die Forscherkarte.\nStabmixer, Eimer, Küchensieb, 6 Placemats, Lupen, Wortkarten, Wäscheleine, 18 Klammern, 3 Schilder, Zettel",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Fasern, die im Wasser schwimmen, legen sich auf dem Sieb zu einem neuen Blatt zusammen. Woraus sie stammen, sieht und spürt man.\n– Mustern mit Kleister kommt hier nicht vor.\n\nVorher ausprobieren\n– Mit 30 g Papier auf 5 l Wasser muss ein Blatt das Sieb ganz bedecken und sich nach dem Stürzen als Ganzes vom Sieb lösen. Sonst Brei zugeben oder das Tuch stärker anfeuchten.\n– Alle drei Sorten einmal schöpfen, trocknen und reißen. So kennt man die Unterschiede, ohne sie den Kindern vorzusagen.\n\nWortkarten für die Tafel\n– Rühren. Mit Deckel schöpfen. Abtropfen lassen. Deckel abheben. Gautschen. Pressen.\n\nBildkarten (Zeichnung und Wort)\n– 1 Schöpfen: Deckel auf die Form, schräg eintauchen, gerade und waagerecht herausheben, abtropfen.\n– 2 Gautschen: Deckel abheben, Form auf das Tuch stürzen, mit dem Schwamm drücken, Form langsam abheben.\n– 3 Tuch und Pressen: neues feuchtes Tuch auflegen, Stapel zwischen die Bretter, mit flachen Händen drücken.\n– 4 Rühren und Namen: vor jedem Schöpfen umrühren, Namenszettel an das Tuch.\n\nDifferenzierung\n– Basis: Bildkarten, Satzanfang „Die Fasern schwimmen … und bleiben …“. Alle schöpfen, niemand schaut nur zu.\n– Erweitert: führt das Forscherblatt durch, ruft den Wechsel aus, prüft beim Vergleich, ob gerecht getestet wurde.\n– Früher fertig: Muster auf dem Tuch mit dem Nachbartisch vergleichen und Unterschiede auf den Placemat-Rand schreiben.\n– Weniger als 24 Kinder: In Dreiergruppen rührt das schöpfende Kind selbst und schreibt auch den Namenszettel.\n\nSicherheit\n– Den Stabmixer bedient nur die Lehrkraft, an einem trockenen Tisch, nie über den Wannen.\n– Pfützen sofort wischen. Wannen stehen mitten auf dem Tisch und werden nicht von Kindern getragen.\n– Brei und Wasser werden nicht getrunken; nach der Arbeit Hände waschen. Kinder mit wunden Händen tragen Handschuhe.\n\nWenn die Zeit knapp wird\n– Das Forscherblatt nur an zwei Wannen.\n– Das Exit-Ticket mündlich im Blitzlicht.",
+  "sachanalyse": "Recycling\n– Papierschöpfen ist ein Beispiel für Recycling [[lpwe26 10]]\n\nSo arbeiteten die Papiermacher\n– In einem Bottich, der Bütte, schwimmen die Fasern in viel Wasser [[dmpapier]]\n– Mit der Form, einem Holzrahmen mit Metallsieb, werden Fasern und Wasser herausgeschöpft [[dmpapier]]\n– Ein aufgelegter Rahmen, der Deckel, hält den Brei am Rand fest [[dmpapier]]\n– Das Wasser läuft durch das Sieb ab, die Fasern bleiben als Blatt liegen [[dmpapier]]\n– Beim Gautschen wird das Blatt auf einen feuchten Filz gedrückt [[dmpapier]]\n– Zum Schluss wird das Blatt im Stapel gepresst [[dmpapier]]",
+  "lernvoraussetzungen": "Die Kinder kennen Altpapier aus dem Alltag und wissen, dass es gesammelt wird. Sie können in einer Vierergruppe Aufgaben abwechselnd übernehmen und eine Vermutung mit einem Grund aufschreiben. Das Schöpfen ist für die meisten neu und wird vorgemacht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Vermutungen mit „weil“ begründen",
+     "tz": [
+      4
+     ],
+     "kb": "sach"
+    },
+    {
+     "t": "Arbeitsschritte in eine Reihenfolge bringen",
+     "tz": [
+      1
+     ],
+     "kb": "methode"
+    },
+    {
+     "t": "sich in einer Gruppe an eine feste Rolle halten",
+     "tz": [
+      5
+     ],
+     "kb": "selbst"
+    },
+    {
+     "t": "Eigenschaften wie glatt, rau, dick und dünn benennen",
+     "tz": [
+      2
+     ],
+     "kb": "sach"
+    }
+   ],
+   "vst": [
+    {
+     "t": "Neues Papier kann man nur aus Holz machen, nicht aus altem Papier."
+    },
+    {
+     "t": "Wenn man das Sieb schräg heraushebt, macht das nichts."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten für alle Stationen, Forscherkarte für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Arbeitsplan aus Wortkarten sichtbar lassen",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Bütte, Form, Deckel und Gautschen am Gegenstand benennen",
+     "art": "sprache"
+    },
+    {
+     "t": "Papier einweichen, Muster vom Vortag trocknen, Tücher anfeuchten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in der Schöpfwerkstatt in der richtigen Reihenfolge und ohne das Sieb schräg herauszuheben ein eigenes Blatt Papier schöpfen.",
+   "Die Schülerinnen und Schüler können an den getrockneten Mustern nach Farbe, Dicke, Oberfläche und Reißfestigkeit Blätter aus Zeitung, Eierkarton und Kopierpapier vergleichen.",
+   "Die Schülerinnen und Schüler können am Tafelbild der Arbeitsschritte mit den Wörtern Fasern, Bütte und Sieb erklären, wie aus dem Brei im Wasser wieder ein Blatt wird.",
+   "Die Schülerinnen und Schüler können mit der eigenen Vermutung und den Ergebnissen mit mindestens einer Beobachtung begründen, welches Altpapier für einen bestimmten Zweck taugt.",
+   "Die Schülerinnen und Schüler können an der Werkstattstation verlässlich mit den drei anderen Kindern die Aufgaben nach jeder Runde wechseln."
+  ]
+ },
+ "blaetter": []
+}

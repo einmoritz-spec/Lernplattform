@@ -1,0 +1,481 @@
+{
+ "thema": "schulgarten/gartenjahr-klima",
+ "titel": "Ein Regenguss, ein Dach: Wie viele Gießkannen sind das?",
+ "kurz": "Die Kinder rechnen Regen auf Dachflächen in Liter und Gießkannen um und beraten, wie der Schulgarten Wasser sammelt und spart.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Bedeutung des Wassers für nachhaltiges Gärtnern erklären und Maßnahmen zum Sammeln und Sparen ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "die Bedeutung des Wassers und des gesunden Bodens für das erfolgreiche und nachhaltige Gärtnern erklären (insbesondere im Klimawandel)"
+   }
+  },
+  "kinderziel": "Heute rechnen wir aus, wie viel Gießwasser ein Dach auffängt, und machen einen Wasserplan für den Garten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am abgeklebten Quadratmeter",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Bedeutung von 1 Millimeter Regen",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „1 mm Regen ist 1 Liter auf 1 Quadratmeter“ und dem Finger auf dem Feld",
+     "erw": "und begründen, warum dieselbe Regenhöhe auf einem größeren Dach mehr Wasser bringt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für ein Dach und eine Regenhöhe",
+     "mass": "richtig",
+     "inhalt": "die Wassermenge in Litern und Gießkannen",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Meterkärtchen, die gelegt und zu Zehnerstapeln gebündelt werden",
+     "erw": "als Malaufgabe im Kopf und zusätzlich für einen ganzen Monat mit Regentonne"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Mathekonferenz",
+     "mass": "nachvollziehbar",
+     "inhalt": "den Rechenweg der Gruppe",
+     "op": "vorstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an den gelegten Kärtchen",
+     "erw": "und erklären, warum verschiedene Dächer und Regen gleich viele Liter ergeben können"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Wasserplan der Gruppe",
+     "mass": "mit einem Weil-Satz",
+     "inhalt": "eine Maßnahme zum Sparen und eine zum Sammeln",
+     "op": "vorschlagen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Auswählen aus den Ideenkarten und Abschreiben",
+     "erw": "mit eigener Begründung und Abwägung, welche Maßnahme zuerst kommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch",
+     "mass": "an einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum gesammeltes Regenwasser und Mulch im Klimawandel wichtiger werden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Im heißen Sommer brauchen wir …, weil …“",
+     "erw": "mit dem Blick auf heiße, trockene und sehr nasse Sommer"
+    },
+    "quelle": {
+     "id": "th26-sg-8",
+     "t": "die Bedeutung des Wassers und des gesunden Bodens für das erfolgreiche und nachhaltige Gärtnern erklären (insbesondere im Klimawandel)"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt aus dem Fenster auf ein Dach: „Es regnet darauf. Wohin geht das Wasser?“\nGießt 1 Liter aus dem Messbecher in die flache Wanne. Ein Kind misst mit dem Lineal die Höhe.\nKlebt 1 Quadratmeter auf den Boden: „Ich gieße denselben Liter hier gleichmäßig aus. In Gedanken! Wie hoch steht er?“\nLässt Vermutungen an die Tafel schreiben (cm oder mm) und stellt die Forscherfrage: Wie viele Gießkannen fängt ein Dach?",
+    "kinder": "Antworten: „Ins Fallrohr“, „auf den Boden“.\nLesen die Höhe in der Wanne ab.\nVergleichen Wanne und Feld: „Das Feld ist viel größer.“\nVermuten, zum Beispiel „1 cm“ oder „ganz dünn“, und heben die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Messbecher 1 l, flache rechteckige Wanne, Lineal, Kreppband, Meterstab"
+     }
+    ],
+    "kommentar": "Der sichtbare Liter in der Wanne macht die abstrakte Regenhöhe greifbar. Die Vermutung vor der Regel weckt Spannung."
+   },
+   {
+    "phase": "Die Regel: 1 mm",
+    "min": 13,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Löst auf: „Auf 1 Quadratmeter steht 1 Liter nur 1 Millimeter hoch.“ Zeigt 1 mm am Lineal.\nSagt: „So messen Wetterleute Regen.“ Schreibt an: 1 mm Regen = 1 l auf 1 m².\nLegt vier Meterkärtchen (jedes steht für 1 m²) nebeneinander: „2 mm Regen. Wie viele Liter?“ Legt auf jedes Kärtchen zwei Literstreifen.\nFragt weiter: „Und bei 10 mm auf 3 m²?“ und wartet auf den Malweg. Erklärt: 10 Liter füllen eine Gießkanne.",
+    "kinder": "Schätzen mit zwei Fingern den Millimeter.\nSprechen die Regel zweimal mit.\nZählen: „8 Liter, weil 4 mal 2.“\nRechnen: „3 mal 10 gleich 30 Liter, das sind 3 Kannen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lineal, 6 Meterkärtchen, Literstreifen, eine Gießkanne 10 l"
+     }
+    ],
+    "kommentar": "Die Regel wird an wenigen Feldern handelnd aufgebaut, bevor gerechnet wird. So ist Liter mal Fläche mehr als ein Rezept."
+   },
+   {
+    "phase": "Rechnen am Dach",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt „Dachwasser“ und je Gruppe den Beutel mit 30 Meterkärtchen und Literstreifen.\nSagt: „Alle rechnen die ersten Dächer. Legt, wenn ihr unsicher seid. Wer fertig ist, nimmt die Profiaufgabe.“\nGeht herum und fragt: „Was bedeutet deine 60? Liter oder Kannen?“\nNennt jeder Gruppe nach 18 Minuten die Zeile, die sie in der Konferenz vorstellt.",
+    "kinder": "Teilen die Rollen: Leger, Rechner, Schreiber, Prüfer.\nLegen Dächer, rechnen Liter, bündeln zehn Liter zu einer Kanne.\nErklären: „60 Liter, das sind 6 Kannen.“\nÜben den Rechenweg für die eigene Zeile.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Beutel mit je 30 Meterkärtchen und 100 Literstreifen"
+     }
+    ],
+    "kommentar": "Zwei Zugänge auf derselben Aufgabe: Wer legt, sieht die Fläche, wer rechnet, sieht die Malaufgabe. Beide kommen zur selben Zahl und prüfen sich gegenseitig.",
+    "auftrag": [
+     "18 Minuten",
+     "Füllt die Tabelle aus und rechnet Liter und Kannen.",
+     "Zu viert mit Rollen",
+     "Meterkärtchen, Regel an der Tafel",
+     "Fertig, wenn alle fünf Zeilen stimmen und die Frage darunter beantwortet ist.",
+     "Der Prüfer rechnet jede Zeile ein zweites Mal.",
+     "Blatt „Dachwasser“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Regen auf dem Dach",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Spricht: „Nieseln“ (leise mit zwei Fingern klopfen), „Regen“ (mit den Händen), „Guss“ (mit den Füßen), „Sonne“ (alle strecken).\nEndet leise mit „Nieseln“.",
+    "kinder": "Klopfen mit und werden lauter.\nStrecken sich und setzen sich.",
+    "medien": [],
+    "kommentar": "Kurze Bewegung nach dem Rechnen, die beim Thema Regen bleibt."
+   },
+   {
+    "phase": "Mathekonferenz",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Mathekonferenz"
+    ],
+    "tz": [
+     3,
+     1
+    ],
+    "lehrer": "Lässt je Gruppe eine Zeile vorstellen und schreibt Rechnung und Liter an.\nFragt: „Drei Zeilen ergeben 6 Kannen. Wie kann das sein?“\nZeigt an Kärtchen: 6 m² mit 10 mm und 12 m² mit 5 mm, doppelt so groß, halb so hoch.\nFragt nach dem Profi-Ergebnis: „Passt alles in die Tonne?“ und lässt die Profis erklären.",
+    "kinder": "Stellen Kärtchen, Rechnung und Antwort vor.\nVergleichen: „Das Dach ist doppelt so groß, der Regen nur halb so hoch.“\nSehen die Felder und nicken oder widersprechen.\nProfis: „240 Liter kommen an, die Tonne fasst 200. 40 Liter laufen über.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Meterkärtchen"
+     }
+    ],
+    "kommentar": "Der Vergleich gleicher Ergebnisse vertieft die Beziehung zwischen Fläche und Regenhöhe, die über das reine Ausrechnen hinausgeht."
+   },
+   {
+    "phase": "Unser Wasserplan",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Erzählt: „Der Sommer wird heiß und trocken. Die Tonne ist leer, bevor es wieder regnet. Was tun?“\nGibt jeder Gruppe sechs Ideenkarten und ein Placemat mit den Feldern Sammeln, Gießen, Boden, Sicherheit.\nFragt an den Tischen: „Warum spart das Wasser?“\nSammelt je Gruppe eine Maßnahme und klebt die Karten an den Klassenplan.",
+    "kinder": "Hören zu und nennen Beobachtungen aus dem Garten.\nOrdnen die Karten den Feldern zu, jede und jeder schreibt in ein Feld mit Weil-Satz.\nErklären: „Morgens gießen, weil nicht so viel verdunstet.“\nStellen eine Maßnahme vor und die Klasse wählt, was sie diese Woche beginnt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Sätze Ideenkarten, 6 Placemats DIN A3, Klebestreifen"
+     }
+    ],
+    "kommentar": "Die Rechnung wird zur Entscheidung im Garten. Die Sicherheitskarte erinnert daran, dass eine offene Tonne gefährlich ist.",
+    "auftrag": [
+     "12 Minuten",
+     "Ordnet die Ideenkarten zu und schreibt zu einer Maßnahme einen Weil-Satz.",
+     "Zu viert, jedes Kind ein Feld",
+     "Ideenkarten, Satzanfang „Das spart Wasser, weil …“",
+     "Fertig, wenn alle vier Felder belegt sind und jedes Kind einen Satz hat.",
+     "Reihum liest jedes Kind sein Feld vor, die anderen fragen nach.",
+     "Wasserplan auf dem Placemat"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Fragt: „Wer lag mit der Vermutung zum Liter nah dran?“\nGibt Zettel: „Auf 5 m² fallen 4 mm Regen. Wie viele Liter? Warum ist das Wasser im heißen Sommer wertvoll?“\nSammelt die Zettel und lässt drei Kinder antworten.",
+    "kinder": "Vergleichen die Vermutung an der Tafel.\nSchreiben „20 Liter, weil 5 mal 4“ und einen Satz.\nAntworten: „Weil es lange nicht regnet und die Pflanzen trotzdem Wasser brauchen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     }
+    ],
+    "kommentar": "Die kleine Aufgabe zeigt, wer die Regel allein anwenden kann, und gibt Stoff für die nächste Stunde."
+   }
+  ],
+  "material": "Messbecher 1 l mit Wasser, flache rechteckige Wanne (Boden vorher ausmessen), Lineal, Meterstab, Kreppband, eine 10-l-Gießkanne, Handtuch\n6 Meterkärtchen für die Tafel; je Gruppe 30 Meterkärtchen (6 cm × 6 cm, Aufschrift „1 m²“) und 100 Literstreifen (kleine Papierstreifen „1 l“)\n24 mal das Blatt „Dachwasser“\n6 Sätze Ideenkarten (6 Stück, Wortlaut in den Notizen), 6 Placemats DIN A3, 24 Zettel\nBasis: Meterkärtchen und Literstreifen zum Legen; Erweitert: Profiaufgaben mit Monatsregen und Tonne",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Auch wenig Millimeter auf einer großen Fläche geben viel Wasser. 1 mm bedeutet 1 Liter auf 1 Quadratmeter.\n– Die Fläche ist die Grundfläche des Daches, die Schräge zählt nicht. Verluste lassen wir in der Rechnung weg und sagen das den Kindern.\n– Dachflächen und Regenwerte sind Rechenbeispiele. Wenn möglich, das eigene Schuppendach messen (Erwachsene, vom Boden aus).\n\nVersuch in der Wanne\n– Vorher ausprobieren: Grundfläche ausmessen. Bei 40 cm mal 30 cm steht 1 Liter gut 8 mm hoch. Wichtig ist nur: Die Höhe ist gut zu sehen, und 1 m² ist viel größer als die Wanne.\n\nLegen mit Kärtchen\n– Ein Meterkärtchen ist 1 m². Auf jedes kommen so viele Literstreifen, wie es Millimeter geregnet hat. Zehn Streifen werden zu einer Kanne gestapelt.\n– Reichen die Kärtchen nicht (15 und 25 m²), legen die Kinder eine Reihe und rechnen die gleichen Reihen mal.\n\nTafelbild\n– 1 mm Regen = 1 l auf 1 m²\n– Liter = Quadratmeter mal Millimeter\n– 10 l = 1 Gießkanne\n– Wasserplan: Sammeln, Gießen, Boden, Sicherheit\n\nIdeenkarten (je Satz)\n– „Dachrinne und Regentonne am Schuppen“\n– „Am Morgen gießen, nicht in der prallen Sonne“\n– „Den Boden hacken“\n– „Beete mit Rasenschnitt mulchen“\n– „Tropfbewässerung statt Sprenger“\n– „Tonne mit festem Deckel verschließen“\n\nLösung des Blatts\n– 60 l und 6 Kannen, 40 l und 4, 60 l und 6, 60 l und 6, 200 l und 20\n– Profi: 240 l, 40 l laufen über; 180 l werden gebraucht, 20 l bleiben\n\nDifferenzierung\n– Basis: Kärtchen legen, Streifen bündeln, Ideenkarte abschreiben. Zeilen 1 bis 3 genügen.\n– Erweitert: alle Zeilen, gleiche Ergebnisse begründen, Profiaufgaben.\n– Sprache: Niederschlag, Regenhöhe, Quadratmeter, verdunsten, mulchen mit Beispielsatz an die Tafel.\n– Früher fertig: eigenes Dach und eigene Regenhöhe erfinden und mit dem Nachbarkind tauschen.\n\nSicherheit\n– Regentonnen nur mit festem, kindersicherem Deckel. Kein Kind beugt sich hinein. Erwachsene prüfen.\n– Regenwasser ist kein Trinkwasser.\n– Verschüttetes Wasser sofort aufwischen.\n\nWenn die Zeit knapp wird\n– Profiaufgabe 2 nur mündlich.\n– Im Wasserplan nur die Felder Sammeln und Gießen.",
+  "sachanalyse": "Regen messen\n– Niederschlag wird als Höhe in Millimetern angegeben, 1 mm entspricht 1 Liter Wasser je Quadratmeter Boden [[lanuvns]] [[lkb 147]]\nWasser im Garten\n– Wasser verdunstet über offenen Flächen und feuchten Böden, auch Pflanzen geben Feuchtigkeit ab [[lkb 161]]\n– Aus feuchter Luft, die abkühlt, bilden sich Wolken und Niederschläge [[lkb 161]]\n– Verdunstung sinkt durch Tropfbewässerung statt Sprenger, durch Gießen am Morgen statt in praller Sonne sowie durch Hacken und Mulchen [[lkb 161]]\n– Mulch aus Rasenschnitt hält das Wasser länger im Boden [[gaf 48]]\nRegenwasser nutzen\n– Regenwasser lässt sich an einer Gartenhütte mit Dachrinne und Tonne sammeln, Sicherheitshinweise sind zu beachten [[lkb 162]]\n– Weniger versiegelte Flächen, etwa Versickerungsflächen, helfen dem Wasserkreislauf [[lkb 162]]\nKlimawandel\n– Der Klimawandel zeigt sich im Garten durch heiße und trockene oder sehr nasse Sommer, milde Winter und Stürme [[nabkg]]\n– Humus, Mulch und gesammeltes Regenwasser helfen [[nabkg]]",
+  "lernvoraussetzungen": "Die Kinder multiplizieren kleine Zahlen und Zehnerzahlen sicher und kennen Liter und Zentimeter. Mit dem Quadratmeter haben sie noch wenig Erfahrung. Den Garten und das Gießen kennen sie, Regenwerte aus dem Wetterbericht haben sie meist nur gehört.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Malaufgaben mit 10 und mit kleinen Zahlen rechnen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Liter als Maß für Flüssigkeit kennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen übernehmen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "1 mm Regen ist so wenig, dass kaum Wasser zusammenkommt."
+    },
+    {
+     "t": "Regen wird in Litern pro Dach gemessen."
+    },
+    {
+     "t": "Am besten gießt man mittags, wenn die Pflanzen Durst haben.",
+     "b": [
+      "lkb",
+      "161"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kärtchen und Streifen für alle, die noch legen möchten",
+     "art": "diff"
+    },
+    {
+     "t": "Profiaufgaben mit mehreren Schritten",
+     "art": "diff"
+    },
+    {
+     "t": "Quadratmeter am Boden abkleben und begehen",
+     "art": "material"
+    },
+    {
+     "t": "Regel und Rechenweg sichtbar an der Tafel",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am abgeklebten Quadratmeter mit eigenen Worten die Bedeutung von 1 Millimeter Regen erklären.",
+   "Die Schülerinnen und Schüler können für ein Dach und eine Regenhöhe richtig die Wassermenge in Litern und Gießkannen berechnen.",
+   "Die Schülerinnen und Schüler können in der Mathekonferenz nachvollziehbar den Rechenweg der Gruppe vorstellen.",
+   "Die Schülerinnen und Schüler können im Wasserplan der Gruppe mit einem Weil-Satz eine Maßnahme zum Sparen und eine zum Sammeln vorschlagen.",
+   "Die Schülerinnen und Schüler können im Gespräch an einem Beispiel erklären, warum gesammeltes Regenwasser und Mulch im Klimawandel wichtiger werden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Dachwasser",
+   "s": {
+    "titel": "Dachwasser für den Garten",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Merke",
+     "text": "1 mm Regen = 1 Liter Wasser auf 1 m².\n10 Liter sind eine Gießkanne. Wir rechnen so, als käme alles Wasser vom Dach in der Tonne an.",
+     "stil": "merk",
+     "align": "links"
+    },
+    {
+     "typ": "text",
+     "text": "**Rechne die Dächer.**"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Dach (Fläche)",
+       "Regen",
+       "Liter",
+       "Kannen (10 l)"
+      ],
+      [
+       "6 m²",
+       "10 mm",
+       "[60]",
+       "[6]"
+      ],
+      [
+       "8 m²",
+       "5 mm",
+       "[40]",
+       "[4]"
+      ],
+      [
+       "12 m²",
+       "5 mm",
+       "[60]",
+       "[6]"
+      ],
+      [
+       "15 m²",
+       "4 mm",
+       "[60]",
+       "[6]"
+      ],
+      [
+       "25 m²",
+       "8 mm",
+       "[200]",
+       "[20]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "breiten": "gleich",
+     "linien": "alle"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Drei Dächer bringen gleich viel Wasser. Welche sind es, und warum?",
+     "loesung": "6 m² mit 10 mm, 12 m² mit 5 mm und 15 m² mit 4 mm bringen je 60 Liter. Je größer das Dach, desto weniger Regen braucht es für gleich viele Liter.",
+     "niveau": 2,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Profi: Unser Dach hat 8 m². Die Tonne ist leer und fasst 200 Liter. Im Monat fallen nacheinander 5 mm, 12 mm, 3 mm und 10 mm Regen, niemand gießt. Passt alles in die Tonne?",
+     "loesung": "5 + 12 + 3 + 10 = 30 mm. 30 mal 8 = 240 Liter. Nein, 40 Liter laufen über.",
+     "niveau": 3,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Profi: Danach ist die Tonne voll. Wir gießen 6 Mal je 3 Kannen. Reicht das Wasser ohne neuen Regen?",
+     "loesung": "6 mal 3 = 18 Kannen = 180 Liter. Ja, 20 Liter bleiben übrig.",
+     "niveau": 3,
+     "z": 2,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

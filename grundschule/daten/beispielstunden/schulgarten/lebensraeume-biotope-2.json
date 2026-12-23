@@ -1,0 +1,546 @@
+{
+ "thema": "schulgarten/lebensraeume-biotope",
+ "titel": "Ein Quadratmeter Rasen gegen ein Quadratmeter Wildnis",
+ "kurz": "Die Kinder zählen Pflanzen und Tiere in gemähtem Rasen und ungemähter Ecke und entwickeln einen begründeten Mähvorschlag.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Über das Mähen als Eingriff im Garten nachdenken und zwei unterschiedlich gepflegte Flächen beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "über menschliche Eingriffe im Kulturökosystem Garten, insbesondere zur Förderung der Nützlinge, Schädlingsbekämpfung und Nutztierhaltung (z. B. Honigbiene) reflektieren"
+   }
+  },
+  "kinderziel": "Heute zählen wir, was auf Rasen und Wildnis lebt, und überlegen, wo wir seltener mähen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Schnur-Quadrat auf zwei Flächen",
+     "mass": "nach festen Regeln",
+     "inhalt": "die verschiedenen Pflanzensorten",
+     "op": "zählen",
+     "indem": "je Sorte ein Blatt sammeln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Blättern, die vorher nach Formen sortiert werden",
+     "erw": "mit Sorten auch nach Feinheiten wie Rand und Behaarung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Säulen aller Teams",
+     "mass": "mit Zahlen",
+     "inhalt": "Rasen und ungemähte Ecke",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Auf der Fläche … sind mehr Sorten als auf der Fläche …“",
+     "erw": "mit dem Vergleich über alle Teams und einer Erklärung für Ausreißer"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Wissen über den Boden",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum „nicht mehr mähen“ allein noch keine Blumenwiese macht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „Mähen“, „Heu wegräumen“ und „viele Jahre“",
+     "erw": "mit dem Text zum Abmagern und einer Begründung für das Wegräumen des Schnittguts"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für den Schulgarten",
+     "mass": "begründet",
+     "inhalt": "einen Mähvorschlag",
+     "op": "entwickeln"
+    },
+    "th": [
+     "sach",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Bereichen: oft mähen oder selten mähen",
+     "erw": "mit Abwägen zwischen Spielen, Wegen und Lebensraum"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Vermuten",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Führt an die Stelle, an der kurzer Rasen neben einer ungemähten Ecke liegt, und legt schweigend ein Schnur-Quadrat in jede Fläche. Wartet.\nFragt: „Ein Quadratmeter hier, ein Quadratmeter dort. Wie viele verschiedene Pflanzensorten wachsen darin?“\nLässt jedes Kind zwei Zahlen auf das Blatt schreiben.\nSchreibt die niedrigste und höchste Vermutung auf ein Plakat.",
+    "kinder": "Schauen beide Flächen an.\nSchätzen und notieren zwei Zahlen, zum Beispiel „Rasen 3, Ecke 10“.\nBegründen: „Im Rasen ist nur Gras.“, „Die Ecke ist wilder.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Schnur-Quadrate, Plakat, Schreibunterlagen"
+     }
+    ],
+    "kommentar": "Die Schätzung legt eine Erwartung fest, die das Zählen bestätigen oder umwerfen kann. Gerade der Rasen überrascht oft, wenn man genau hinsieht."
+   },
+   {
+    "phase": "Regeln zum Zählen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt: Quadrat auslegen, Ecken mit Stäben festhalten, ins Quadrat greift man nur von außen.\nZeigt die Regel: Je Sorte ein einziges kleines Blatt auf das weiße Papier. Alle Gräser zählen zusammen als eine Sorte.\nSagt: „Namen sind nicht nötig. Nur gleich oder verschieden.“\nZeigt, welche Pflanzen niemand anfasst, und verteilt die Aufgaben.",
+    "kinder": "Wiederholen die Regeln.\nIn jeder Vierergruppe nimmt Paar A den Rasen und Paar B die Ecke.\nIn jedem Paar sammelt ein Kind, das andere legt und vergleicht, danach wird getauscht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Quadrat, weißes Papier, Stäbe"
+     }
+    ],
+    "kommentar": "Gleiche Regeln für beide Flächen machen die Zahlen vergleichbar. Gräser als eine Sorte vermeidet Streit über Merkmale, die Kinder nicht sicher unterscheiden."
+   },
+   {
+    "phase": "Pflanzen sammeln",
+    "min": 18,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Weist die Plätze zu und gibt den Start.\nFragt an den Quadraten: „Sind diese zwei Blätter wirklich gleich? Schau den Rand an.“\nErinnert: „Nur ein Blatt, die Pflanze bleibt stehen.“\nHilft Basis-Paaren beim Sortieren nach rund, schmal und gezackt.\nLässt nach 15 Minuten die Anzahl auf das Blatt eintragen.",
+    "kinder": "Legen das Quadrat, sammeln je Sorte ein Blatt und legen es auf das Papier.\nVergleichen Form, Rand und Oberfläche.\nZählen die Blätter und tragen die Zahl in die Tabelle ein.\nDie zwei Paare eines Teams zeigen sich ihre Blätter und prüfen, ob eine Sorte doppelt liegt.\nWer fertig ist, zeichnet das auffälligste Blatt in den Kasten auf dem Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Schnur, 4 Stäbe, 1 weißes Blatt A3, Lupe"
+     }
+    ],
+    "kommentar": "Sammeln macht aus „wild“ eine Zahl. Beim Vergleichen zweier Blätter lernen die Kinder genau hinzusehen, ohne Namen kennen zu müssen.",
+    "auftrag": [
+     "18 Minuten",
+     "Sammelt je Pflanzensorte ein Blatt und zählt.",
+     "Zu zweit, danach Vergleich im Team",
+     "Blattformen-Aufgabe auf dem Blatt",
+     "Fertig, wenn alle Sorten einmal auf dem Papier liegen und die Zahl eingetragen ist.",
+     "Das andere Paar sucht nach doppelten Sorten.",
+     "Blattsammlung und Zahl"
+    ]
+   },
+   {
+    "phase": "Tiere beobachten",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt 5 Minuten ein und sagt: „Sitzt still neben euer Quadrat. Nur schauen, nichts anfassen.“\nMacht vor, wie man für jedes gesehene Tier einen Strich setzt.\nSammelt nach der Zeit kurz: „Wo habt ihr etwas gesehen, das ihr nicht erwartet habt?“",
+    "kinder": "Beobachten fünf Minuten lang das eigene Quadrat.\nSetzen Striche bei Ameisen, Käfern, Spinnen, Fliegen, Bienen oder anderen.\nRufen nicht, zeigen leise und zählen die Striche zusammen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Auch wenn wenige Tiere auftauchen, ergänzen die Striche das Bild vom Lebensraum. Das ruhige Sitzen schützt die Tiere und schult Geduld.",
+    "auftrag": [
+     "5 Minuten",
+     "Beobachtet Tiere im Quadrat und macht Striche.",
+     "Zu zweit",
+     "Strichliste auf dem Blatt",
+     "Fertig, wenn die Zeit abgelaufen ist und die Striche gezählt sind.",
+     "Beide Kinder zählen die Striche nach.",
+     "Tierstrichliste"
+    ]
+   },
+   {
+    "phase": "Ergebnisse als Säulen",
+    "min": 14,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeichnet an der Tafel ein Säulenfeld mit sechs Teams, je eine Säule für Rasen und Ecke, ein Kästchen für eine Sorte.\nLässt jedes Team seine zwei Zahlen ausmalen.\nFragt: „Bei wie vielen Teams hat die Ecke mehr Sorten?“\nFragt: „Ein Team hat im Rasen mehr. Woran kann das liegen?“\nZählt zum Vergleich die Tierstriche beider Flächen zusammen.",
+    "kinder": "Malen ihre Säulen aus und beschriften sie.\nLesen ab: „Bei fünf von sechs Teams hat die Ecke mehr.“\nÜberlegen: „Vielleicht lag ihr Quadrat bei lauter Gras.“\nSchreiben einen Vergleichssatz unter die Tabelle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Säulenfeld an der Tafel oder auf Plakatpapier mit Kästchen, 2 Farbstifte"
+     }
+    ],
+    "kommentar": "Zwölf Säulen machen die Streuung sichtbar: Nicht jedes Quadrat sagt dasselbe, erst die vielen zusammen zeigen ein Muster. Diese Einsicht schützt vor vorschnellen Schlüssen."
+   },
+   {
+    "phase": "Beraten und Mähvorschlag",
+    "min": 26,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Sollen wir jetzt überall aufhören zu mähen?“\nSammelt Gründe dafür und dagegen (Spielen, Wege, Bienen).\nZeigt den Lageplan der Rasenfläche, gibt den Auftrag: „Wo wird oft, wo selten gemäht? Und was passiert mit dem Heu?“\nLässt die erweiterten Kinder den Kasten auf dem Blatt lesen und ihrem Team erklären.\nLässt zwei Teams vorstellen, die anderen nennen, was sie ändern würden.",
+    "kinder": "Sagen: „Auf dem Bolzplatz muss es kurz bleiben.“, „Die Ecke am Zaun kann wachsen.“\nLesen: Im Boden sind noch viele Mineralstoffe, dann wachsen vor allem Löwenzahn und Gräser.\nErklären: „Man mäht zweimal im Jahr und räumt das Heu weg, damit der Boden magerer wird. Das dauert viele Jahre.“\nZeichnen ihre Bereiche in den Lageplan, jedes Kind übernimmt ihn als Skizze auf sein Blatt, und schreiben den Vorschlag auf das Blatt.\nStellen vor und überarbeiten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Team 1 Lageplan auf A3, Wortkarten"
+     }
+    ],
+    "kommentar": "Die Kinder wenden ihre Zahlen auf eine echte Entscheidung an und wägen Nutzung und Lebensraum ab. Der Text korrigiert die verbreitete Idee, Nichtstun genüge.",
+    "auftrag": [
+     "14 Minuten",
+     "Entwerft einen Mähvorschlag mit Begründung.",
+     "In der Vierergruppe",
+     "Wortkarten oder Kasten auf dem Blatt",
+     "Fertig, wenn der Plan zwei Bereiche und einen Satz mit weil hat.",
+     "Ein anderes Team prüft: Ist das Heu erklärt?",
+     "Lageplan und Mähvorschlag"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt Vermutungsplakat und Säulen: „Was ist anders, als du gedacht hast?“\nFragt: „Jemand sagt: Wir mähen ab morgen nicht mehr, nächstes Jahr blüht alles bunt. Was antwortest du?“\nZeichnet eine Zielscheibe: „Ich habe genau verglichen.“ Jedes Kind setzt einen Punkt.",
+    "kinder": "Sagen: „Im Rasen waren mehr Sorten, als ich dachte.“\nWidersprechen: „Das geht nicht so schnell. Erst muss der Boden magerer werden, das kann mehr als zehn Jahre dauern.“\nKleben ihren Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vermutungsplakat, Säulenfeld, Zielscheibe, Klebepunkte"
+     }
+    ],
+    "kommentar": "Der falsche Satz prüft die zentrale Einsicht auf neuem Weg. Die Zielscheibe lässt jedes Kind das eigene Arbeiten einschätzen."
+   }
+  ],
+  "material": "Für jedes Paar (12): 1 Schnur von 4 m mit Knoten nach jedem Meter, 4 Stäbe, 1 weißes Blatt A3, 1 Lupe\nFür jedes Kind: Blatt „Rasen gegen Wildnis“, Schreibunterlage, Bleistift\nFür jedes Team (6): 1 Lageplan der Rasenfläche auf A3 (selbst gezeichnet), Wortkarten „Mähen“, „Heu wegräumen“, „viele Jahre“\nFür die Klasse: Plakat mit Kästchen, 2 Farbstifte, Zielscheibe und Klebepunkte, Timer\nVorher: Rasenfläche und ungemähte Ecke (mindestens 6 m²) festlegen",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Häufig gemähter Rasen bietet weniger Arten Platz als eine selten gemähte Fläche, und eine artenreiche Wiese entsteht erst auf magerem Boden über Jahre.\n– Die Zahl zählt Sorten von Pflanzen, nicht Einzelpflanzen. Namen sind nicht Thema.\n– Gebaut wird heute nichts, die Stunde beurteilt die Pflege zweier Flächen.\nVorher unbedingt ausprobieren (Mai oder Juni)\n– Selbst in beiden Flächen je ein Quadrat zählen. Die Ecke muss deutlich mehr Sorten haben.\n– Ist die Ecke fast nur Gras und Löwenzahn, eine andere Stelle suchen. Oder das Ergebnis nutzen: Auf nährstoffreichem Boden bringt Nichtmähen wenig [[lkb 78]].\n– Giftige Pflanzen, Brennnesseln, Hundekot, Scherben und Zeckengebiete ausschließen.\nSäulenfeld\n– Überschrift: Wie viele Sorten auf einem Quadratmeter?\n– Zwölf Säulen: Team 1 bis 6, jeweils Rasen (eine Farbe) und Ecke (andere Farbe).\n– Darunter die Summe der Tierstriche je Fläche.\nErwartete Antworten\n– Warum nicht reicht: Im Boden sind noch viele Mineralstoffe, zuerst herrschen Löwenzahn und Gräser vor.\n– Was hilft: zweimal im Jahr mähen und das Heu entfernen, dann wird der Boden magerer. Es kann mehr als zehn Jahre dauern.\n– Mähvorschlag: kurz an Spielflächen und Wegen, selten in einer Randecke, mit Grund.\nDifferenzierung\n– Basis: Blätter erst nach Formen sortieren, auf dem Blatt die Aufgabe mit einem Stern, Vergleichssatz als Muster, Wortkarten beim Vorschlag.\n– Erweitert: feinere Unterschiede beim Sammeln, Kasten zum Abmagern lesen und erklären, Aufgabe mit drei Sternen.\n– Alle sammeln, zählen, beobachten und schlagen etwas vor.\nSicherheit\n– Nach dem Gras Zecken an Beinen und Armen absuchen, lange Hosen empfehlen, Eltern informieren.\n– Allergien gegen Bienen und Wespen erfragen, Insekten nicht anfassen.\n– Nichts in den Mund nehmen, Hände waschen. Nur Blätter pflücken, die die Lehrkraft freigibt.\nWenn die Zeit knapp wird\n– Nur zwei Tiergruppen zählen (Ameisen und alle anderen).\n– Die Vorstellung der Teams auf einen Galerieblick beschränken.",
+  "sachanalyse": "Vom Rasen zur Blumenwiese\n– Nur das häufige Mähen einzustellen genügt nicht [[lkb 78]]\n– Im Boden sind noch so viele Mineralstoffe, dass zuerst Löwenzahn und Gräser vorherrschen [[lkb 78]]\n– Artenreiche Wiesen entstehen nur auf nährstoffarmen Böden [[lkb 78]]\n– Abgemagert wird durch zweimaliges Mähen im Jahr, bei dem das Heu entfernt wird [[lkb 78]]\n– Bis die Artenvielfalt merklich steigt, können mehr als zehn Jahre vergehen [[lkb 78]]\n– Alternativ wird der mineralstoffreiche Oberboden entfernt und eine passende Wildwiesenmischung gesät [[lkb 78]]\nLebensräume im Schulgarten\n– Artenreiche Heuwiesen gehören zu den Biotopen, die man im Schulgarten anlegen kann [[lkb 78]]\n– Anlage und Pflege sind ein langfristiger Prozess, der Geduld und Ausdauer braucht [[lkb 78]]",
+  "lernvoraussetzungen": "Die Kinder kennen Rasen und Wiese aus dem Alltag und haben vielleicht schon beim Mähen zugesehen. Gezählt und dargestellt haben sie Daten im Mathematikunterricht. Verschiedene Pflanzensorten genau unterschieden haben viele noch nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen ordnen und ein Säulenbild ablesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Blätter nach Form und Rand beschreiben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in Zweierteams Aufgaben teilen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Für eine Blumenwiese muss man nur aufhören zu mähen.",
+     "b": [
+      "lkb",
+      "78"
+     ]
+    },
+    {
+     "t": "Im Rasen wächst nur Gras."
+    },
+    {
+     "t": "Eine ungemähte Fläche ist nur unordentlich und hat keinen Wert."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Blattformen-Aufgabe und Wortkarten für Kinder, die Hilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Kasten zum Abmagern für Kinder, die weiterdenken",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Sorte, mager und Mineralstoffe erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Flächen vorher selbst auszählen",
+     "art": "orga"
+    },
+    {
+     "t": "Quadratschnüre und Lagepläne vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit dem Schnur-Quadrat auf zwei Flächen nach festen Regeln die verschiedenen Pflanzensorten zählen, indem sie je Sorte ein Blatt sammeln.",
+   "Die Schülerinnen und Schüler können anhand der Säulen aller Teams mit Zahlen Rasen und ungemähte Ecke vergleichen.",
+   "Die Schülerinnen und Schüler können mit dem Wissen über den Boden in eigenen Worten erklären, warum „nicht mehr mähen“ allein noch keine Blumenwiese macht.",
+   "Die Schülerinnen und Schüler können für den Schulgarten begründet einen Mähvorschlag entwickeln."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Rasen gegen Wildnis",
+   "s": {
+    "titel": "Rasen gegen Wildnis",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Vermutung: So viele Pflanzensorten wachsen auf 1 Quadratmeter. Im Rasen: … In der ungemähten Ecke: …",
+     "loesung": "Beispiel: Im Rasen 3, in der Ecke 10.",
+     "z": 1
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Unser Quadrat",
+       "Rasen",
+       "Ungemähte Ecke"
+      ],
+      [
+       "Pflanzensorten",
+       "",
+       ""
+      ],
+      [
+       "Ameisen",
+       "",
+       ""
+      ],
+      [
+       "Käfer",
+       "",
+       ""
+      ],
+      [
+       "Spinnen",
+       "",
+       ""
+      ],
+      [
+       "Fliegen und Mücken",
+       "",
+       ""
+      ],
+      [
+       "Bienen und Schmetterlinge",
+       "",
+       ""
+      ],
+      [
+       "andere Tiere",
+       "",
+       ""
+      ]
+     ],
+     "zl": 8,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "breiten": "inhalt",
+     "zh": 10
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Lege deine Blätter in Häufchen: rund, schmal, gezackt. Wie viele sind es jeweils?",
+     "loesung": "Je nach Sammlung, zum Beispiel: rund 2, schmal 1, gezackt 3.",
+     "niveau": 1,
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vergleiche: Auf welcher Fläche sind mehr Sorten? Schreibe einen Satz.",
+     "loesung": "Beispiel: In der ungemähten Ecke sind mehr Sorten als im Rasen.",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schon fertig? Zeichne dein auffälligstes Blatt genau.",
+     "loesung": "Eigene Zeichnung mit Form und Rand.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 38
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "kasten",
+     "titel": "So wird aus Rasen eine Blumenwiese",
+     "text": "Nicht mehr zu mähen reicht nicht. Im Boden sind noch viele Mineralstoffe. Dann wachsen vor allem Löwenzahn und Gräser. Viele verschiedene Blumen wachsen nur auf magerem Boden. Deshalb mäht man zweimal im Jahr und räumt das Heu weg. Es kann mehr als 10 Jahre dauern.",
+     "stil": "info"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum muss das Heu weg? Erkläre mit dem Kasten.",
+     "loesung": "Mit dem Heu werden Mineralstoffe weggenommen. Der Boden wird magerer, und darauf können mehr Sorten wachsen.",
+     "niveau": 3,
+     "z": 4
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Mähvorschlag: Wo mähen wir oft, wo selten? Begründe mit weil.",
+     "loesung": "Beispiel: Auf der Spielfläche mähen wir oft, weil wir dort laufen. Am Zaun mähen wir zweimal im Jahr und räumen das Heu weg, weil dort mehr Arten leben sollen.",
+     "z": 5
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne euren Plan. Male oft gemähte und selten gemähte Flächen verschieden an.",
+     "loesung": "Zum Beispiel: Spielfläche und Weg oft, die Ecke am Zaun selten.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 38
+    }
+   ]
+  }
+ ]
+}

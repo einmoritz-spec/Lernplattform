@@ -1,0 +1,342 @@
+{
+ "thema": "schulgarten/kraeuter-wildpflanzen",
+ "titel": "Gibt es Unkraut wirklich?",
+ "kurz": "Ein Gänseblümchen im Topf und eines im Salatbeet: Die Kinder beziehen Position, prüfen sie an Steckbriefen und finden eine Jäteregel.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Verantwortung des Menschen für Wildpflanzen an Beispielen aus dem Garten ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "pr-nawi-tb5",
+    "t": "die Verantwortung des Menschen für den Schutz der natürlichen Lebensbedingungen der Wildpflanzen und -tiere sowie eine artgerechte Pflanzung/ Pflege der Pflanzen bzw. Haltung der Tiere ableiten"
+   }
+  },
+  "kinderziel": "Heute denke ich darüber nach, ob eine Pflanze wirklich ein Unkraut sein kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach einer stillen Denkzeit",
+     "mass": "mit einem Weil-Satz",
+     "inhalt": "die eigene Meinung zur Frage nach dem Unkraut",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich meine …, weil …“ und der Bildkarte in der Hand",
+     "erw": "mit einem Beispiel aus dem Alltag oder Garten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gesprächskreis mit Redestein",
+     "mass": "bezogen auf das Gesagte",
+     "inhalt": "auf den Beitrag eines anderen Kindes",
+     "op": "antworten"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit „Ich sehe das auch so.“ oder „Ich sehe das anders.“ und einem Grund",
+     "erw": "mit einem Gegenbeispiel zur Meinung eines anderen Kindes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Steckbriefkarten",
+     "mass": "sachlich richtig",
+     "inhalt": "an einer Wildpflanze eine Eigenschaft",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "eine Eigenschaft der eigenen Karte",
+     "erw": "eine Eigenschaft, die für das Stehenlassen, und eine, die für das Jäten spricht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Ende des Gesprächs",
+     "mass": "an einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum es vom Ort und vom Menschen abhängt, ob er eine Pflanze Unkraut nennt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "am Gänseblümchen im Topf und im Salatbeet",
+     "erw": "mit dem Unterschied zwischen dem, was die Pflanze ist, und dem, wie Menschen sie nennen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Zweimal dasselbe?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt zwei Gefäße in die Mitte: ein Gänseblümchen allein im Blumentopf und eines zwischen kleinen Salatpflanzen. Wartet.\nFragt: „Ist das beide Male dasselbe?“ Jedes Kind, das mag, antwortet in einem Satz.\nErzählt: „Frau Yilmaz freut sich über den Topf. Im Salatbeet zupft sie das Gänseblümchen heraus und sagt: Schon wieder Unkraut!“\nSchreibt die Frage an: „Gibt es Unkraut wirklich?“ und verrät keine Antwort.",
+    "kinder": "Schauen und vergleichen.\nSagen: „Es ist dieselbe Blume.“ „Aber im Beet stört sie.“\nHören zu.\nLesen die Frage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gänseblümchen im Topf, Gänseblümchen in einer Salatschale"
+     }
+    ],
+    "kommentar": "Dieselbe Pflanze an zwei Orten macht den Widerspruch anschaulich, aus dem die ganze Frage entsteht."
+   },
+   {
+    "phase": "Position beziehen",
+    "min": 6,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bittet um eine stille Minute: „Wann nennst du etwas Unkraut?“\nZeigt die drei Schilder in drei Raumecken: „Unkraut gibt es“, „Unkraut gibt es nicht“, „Es kommt darauf an“.\nLässt jedes Kind sich stellen und dort mit einem Nachbarn über den Grund sprechen.\nGibt jedem einen roten Klebepunkt für die erste Spalte des Denkplakats.",
+    "kinder": "Denken allein nach.\nGehen in eine Ecke.\nSagen dem Nachbarkind: „Ich meine …, weil …“\nKleben den Punkt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Schilder, Denkplakat, 24 rote Klebepunkte"
+     }
+    ],
+    "kommentar": "Erst allein, dann zu zweit: Jedes Kind hat eine eigene Position, bevor die lautesten sprechen. Die Punkte halten den Anfang fest."
+   },
+   {
+    "phase": "Gesprächskreis",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt die Regeln fest: Nur wer den Stein hat, spricht. Er gibt ihn an ein Kind, das sich meldet.\nBittet zuerst je ein Kind aus jeder Ecke.\nStellt nur Fragen: „Wer sagt, was Unkraut ist?“ „Gibt es eine Pflanze, die überall stört?“ „Stört sie auch die Biene?“\nFasst am Ende zwei Meinungen zusammen, ohne zu werten.",
+    "kinder": "Begründen und hören einander zu.\nAntworten: „Du meinst, … Ich sehe das anders, weil …“\nVermuten, zum Beispiel: „Unkraut ist, was der Gärtner nicht haben will.“\nPrüfen, ob ihre Meinung noch passt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Redestein, Satzanfänge an der Tafel"
+     }
+    ],
+    "kommentar": "Im philosophischen Gespräch zählt die Begründung, nicht die richtige Seite. Die Lehrkraft hält sich zurück, damit die Kinder sich aufeinander beziehen.",
+    "auftrag": [
+     "9 Minuten",
+     "Sprich mit dem Stein und antworte auf das Kind vor dir.",
+     "Im Kreis mit allen",
+     "Satzanfänge an der Tafel",
+     "Fertig, wenn jede Ecke zu Wort kam.",
+     "Jedes Kind sagt zuerst kurz, worauf es antwortet.",
+     "Gespräch: Gibt es Unkraut wirklich?"
+    ]
+   },
+   {
+    "phase": "Steckbriefe als Prüfsteine",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet 6 Vierergruppen, jedes Kind bekommt eine andere Steckbriefkarte.\nSagt: „Lies, erzähle deine Pflanze und legt sie dann in die Mitte: Darf sie im Salatbeet bleiben?“\nLegt nach 6 Minuten jeder Gruppe zwei Zusatzkarten dazu (Gärtnerkarte und Insektenkarte).\nFragt: „Welche Karte passt nicht zu deiner ersten Meinung?“",
+    "kinder": "Lesen still.\nErzählen reihum: „Meine Pflanze heißt … Sie …“\nOrdnen die Karten nach bleibt, muss weg, kommt darauf an und nennen den Grund.\nLesen die Zusatzkarten und verschieben, wenn nötig.\nFrüher fertig: Für das Greiskraut einen Warnschild-Satz überlegen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Steckbriefkarten, 6 Gärtnerkarten, 6 Insektenkarten"
+     }
+    ],
+    "kommentar": "Die Meinungen treffen nun auf Wissen: essbar, giftig, Zeiger für den Boden, Nahrung für Insekten. Wer umsortiert, lernt, dass gute Gründe eine Meinung ändern dürfen.",
+    "auftrag": [
+     "9 Minuten",
+     "Lest, erzählt und ordnet eure vier Pflanzen.",
+     "In der Vierergruppe",
+     "Wortkarten bleibt, muss weg, kommt darauf an",
+     "Fertig, wenn alle vier Karten liegen und jede einen Grund hat.",
+     "Ein Kind zeigt auf eine Karte, ein anderes nennt den Grund.",
+     "Vier Wildpflanzen prüfen"
+    ]
+   },
+   {
+    "phase": "Unsere Jäteregel",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt zwei Satzanfänge an: „Wir jäten eine Pflanze, wenn …“ und „Wir lassen sie stehen, wenn …“\nSammelt Vorschläge und lässt die Klasse abstimmen.\nFragt: „Was tun wir, wenn wir eine Pflanze nicht kennen?“",
+    "kinder": "Ergänzen die Sätze, zum Beispiel „… sie dem Salat Licht und Wasser nimmt.“\nStimmen ab.\nAntworten: „Nicht essen, einen Erwachsenen fragen, abwarten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Denkplakat"
+     }
+    ],
+    "kommentar": "Aus dem Denken wird eine Handlungsregel für das Schulbeet. Sie verbindet Pflege der Nutzpflanzen mit Rücksicht auf Wildpflanzen und mit Sicherheit."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Stellt die beiden Gefäße wieder hin: „Ist das Gänseblümchen im Beet ein Unkraut?“\nGibt blaue Punkte: „Wo stehst du jetzt?“\nFragt: „Wer hat die Ecke gewechselt oder neu nachgedacht? Was hat dich dazu gebracht?“",
+    "kinder": "Antworten: „Die Pflanze ist gleich. Unkraut nennt man sie nur, wo man sie nicht will.“ Andere Antworten mit Grund sind erlaubt.\nKleben den blauen Punkt.\nNennen ein Argument oder eine Karte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Denkplakat, 24 blaue Klebepunkte"
+     }
+    ],
+    "kommentar": "Rote und blaue Punkte zeigen, ob sich Positionen verschoben haben. Bleiben ist ebenso erlaubt wie Wechseln, wenn ein Grund genannt wird."
+   }
+  ],
+  "material": "1 Gänseblümchen im Blumentopf, 1 Gänseblümchen in einer Schale mit kleinen Salatpflanzen (ohne Pflanzen: beide an die Tafel zeichnen)\n3 Schilder für die Raumecken, Denkplakat (Text in den Notizen), Redestein\n24 rote und 24 blaue Klebepunkte\n24 Steckbriefkarten: je 6 Giersch, Vogelmiere, Gänseblümchen, Gewöhnliches Greiskraut (Text in den Notizen)\n6 Gärtnerkarten, 6 Insektenkarten, 6 Sätze Wortkarten „bleibt“, „muss weg“, „kommt darauf an“\nBasis: Steckbriefkarte mit Bild zum Zeigen und Satzanfang „Ich meine …, weil …“. Erweitert: Karte „Finde ein Gegenbeispiel“",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: „Unkraut“ ist ein Urteil von Menschen über eine Wildpflanze, die sie an einem Ort nicht wollen. Dieselbe Pflanze kann essbar sein, etwas anzeigen, Insekten nützen oder giftig sein.\n– Die Frage bleibt offen, wenn Kinder mit guten Gründen bei verschiedenen Ecken bleiben. Die Lehrkraft gibt die eigene Meinung nicht vor.\n– Auch „Die Pflanze ist giftig“ ist eine Eigenschaft, das Wort „Unkraut“ dagegen eine Bewertung.\nDenkplakat\n– Überschrift „Gibt es Unkraut wirklich?“, Spalten „Unkraut gibt es“, „gibt es nicht“, „kommt darauf an“, Zeilen „am Anfang“ und „am Ende“, darunter „Unsere Jäteregel“.\nSteckbriefkarten\n– „Ich bin der Giersch. Wo ich wachse, ist viel Stickstoff im Boden. Das ist ein Nährstoff. Unter der Erde bilde ich Ausläufer und breite mich stark aus. Meine jungen Blätter sind essbar.“\n– „Ich bin die Vogelmiere. Wo ich wachse, ist viel Stickstoff im Boden, oft wurde zu viel gedüngt. Man kann mich als Wildgemüse essen.“\n– „Ich bin das Gänseblümchen. Ich blühe fast das ganze Jahr. Meine Blätter liegen wie ein Kranz am Boden. Junge Blätter und Blüten sind essbar.“\n– „Ich bin das Gewöhnliche Greiskraut. Wo ich wachse, gibt es Stickstoff und lockeren, guten Boden. Ich bin stark giftig.“\nZusatzkarten\n– Gärtnerkarte: „Wildpflanzen nehmen den Nutzpflanzen Wasser, Nährstoffe und Licht weg. Darum wird im Beet gejätet.“\n– Insektenkarte: „Heimische Wildpflanzen geben vielen Insekten Nahrung, zum Beispiel Wildbienen.“\n– Gegenbeispiel-Karte: „Finde eine Pflanze oder einen Ort, für den die Meinung des anderen Kindes nicht passt.“\nDifferenzierung\n– Basis: eine Karte erzählen, auf das Bild oder Gefäß zeigen, Satzanfang nutzen. Für Lesehilfe liest das Nachbarkind mit.\n– Erweitert: Gegenbeispiel finden, Für und Wider einer Pflanze nennen, Ort und Bewertung unterscheiden.\n– Bild: Für Giersch das Foto aus den Steckbriefen der App, die anderen Pflanzen als einfache Zeichnung oder aus einem Bestimmungsbuch.\nWenn die Zeit knapp wird\n– Gärtnerkarte und Insektenkarte mündlich vorlesen.\n– Jäteregel nur mit dem ersten Satz.\nSicherheit\n– In dieser Stunde wird nichts gegessen. Essbar heißt nicht: selbst pflücken und probieren. Nur schauen, nicht kauen!\n– Kein Greiskraut in den Raum holen. Nach dem Berühren von Pflanzen und Erde Hände waschen.",
+  "sachanalyse": "Unkraut oder Wildpflanze\n– Spontan wachsende Wildpflanzen werden als „Unkraut“ bekämpft, in der Natur gibt es aber kein Unkraut [[lkb 117–118]]\n– Man jätet, weil Wildpflanzen mit Nutzpflanzen um Wasser, Mineralstoffe und Licht konkurrieren [[lkb 117–118]]\n– Viele Wildpflanzen sind Zeigerpflanzen und geben Hinweise auf Standort und Wachstumsbedingungen [[lkb 117–118]]\n– Wer unsicher ist, wartet, bis die Pflanzen groß genug sind, und jätet dann gezielt um die Nutzpflanzen herum [[lkb 117–118]]\n– Nur was man kennt, kann man schützen, das Grundschulalter ist dafür besonders geeignet [[lkb 117–118]]\nVier Prüfsteine\n– Giersch zeigt Stickstoff an, breitet sich mit unterirdischen Ausläufern stark aus, junge Blätter sind essbar [[lkb 118]]\n– Vogelmiere zeigt Stickstoff und Überdüngung an und ist ein Wildgemüse [[lkb 118]]\n– Das Gänseblümchen blüht fast das ganze Jahr, junge Blätter und Blüten sind essbar [[lkb 118]]\n– Das Gewöhnliche Greiskraut zeigt Stickstoff und Bodengare an und ist stark giftig [[lkb 118]]\nWert und Vorsicht\n– Einheimische Wildpflanzen bieten zahlreichen Insektenarten Nahrung, zum Beispiel Wildbienen [[lkb 119]]\n– Man isst nur, was man sicher kennt, sonst gilt: Nur schauen, nicht kauen [[lkb 115–116]]",
+  "lernvoraussetzungen": "Die Kinder haben Pflanzen schon beim Gärtnern oder zu Hause herausgezupft und das Wort Unkraut gehört. Sie können kurze Texte lesen und in eigenen Worten wiedergeben. Ein längeres Gespräch mit Bezug aufeinander ist für viele noch anspruchsvoll.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Steckbrief lesen und wiedergeben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "die eigene Meinung mit weil äußern",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "zuhören und andere Meinungen aushalten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Unkraut ist eine bestimmte Pflanzenart, die nutzlos ist.",
+     "b": [
+      "lkb",
+      "118–119"
+     ]
+    },
+    {
+     "t": "Giftige Pflanzen und Unkraut sind dasselbe."
+    },
+    {
+     "t": "Was klein und niedlich blüht, kann kein Unkraut sein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge für Begründen und Widersprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gegenbeispiel-Karte für Weiterdenkende",
+     "art": "diff"
+    },
+    {
+     "t": "Lesehilfe durch das Nachbarkind",
+     "art": "diff"
+    },
+    {
+     "t": "Gesprächsregeln mit Redestein",
+     "art": "methode"
+    },
+    {
+     "t": "Gefäße, Karten und Plakat vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach einer stillen Denkzeit mit einem Weil-Satz die eigene Meinung zur Frage nach dem Unkraut begründen.",
+   "Die Schülerinnen und Schüler können im Gesprächskreis mit Redestein bezogen auf das Gesagte auf den Beitrag eines anderen Kindes antworten.",
+   "Die Schülerinnen und Schüler können mit den Steckbriefkarten sachlich richtig an einer Wildpflanze eine Eigenschaft nennen.",
+   "Die Schülerinnen und Schüler können am Ende des Gesprächs an einem Beispiel erklären, warum es vom Ort und vom Menschen abhängt, ob er eine Pflanze Unkraut nennt."
+  ]
+ },
+ "blaetter": []
+}

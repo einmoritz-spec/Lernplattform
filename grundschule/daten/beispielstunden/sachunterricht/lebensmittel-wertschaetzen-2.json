@@ -1,0 +1,314 @@
+{
+ "thema": "sachunterricht/lebensmittel-wertschaetzen",
+ "titel": "Umzug in den Karton-Kühlschrank: Wo bleibt was länger gut?",
+ "kurz": "Die Kinder räumen Lebensmittelkarten in Karton-Kühlschrank, Regal und Obstkorb, begründen Plätze und kontrollieren eine andere Gruppe.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Als Maßnahme gegen Lebensmittelabfall Lebensmittel an einem passenden Platz lagern und die Wahl benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th15-s-12",
+    "t": "Maßnahmen der Müllvermeidung benennen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wo Lebensmittel wohnen sollen, damit sie länger gut bleiben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Karton-Kühlschrank mit den Temperaturschildern",
+     "mass": "richtig",
+     "inhalt": "den kältesten und den wärmsten Platz",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe der Farben an den Schildern",
+     "erw": "mit dem Ablesen und Vergleichen der Zahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Lebensmittelkarten in der Gruppe",
+     "mass": "passend",
+     "inhalt": "Lebensmittel in Kühlschrank, Regal, Brotkasten und Obstplätze",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten, die auf der Rückseite einen Farbpunkt haben",
+     "erw": "mit den Sonderkarten ohne Farbpunkt und der Tippkarte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem Sonderfall wie Tomate oder Banane",
+     "mass": "in einem Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum er nicht einfach in irgendein Fach gehört"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das kommt hierhin, weil dort …“ und dem Schild",
+     "erw": "mit dem Grund, warum Tomaten und Äpfel allein liegen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Kontrollgang am Kühlschrank einer anderen Gruppe",
+     "mass": "sorgfältig",
+     "inhalt": "zwei falsch eingeräumte Karten",
+     "op": "finden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lösungsplan mit Bildern als Vergleich",
+     "erw": "zuerst ohne Plan und mit einem Grund zu jeder Korrektur"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Alles falsch ausgeräumt",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Räumt wortlos einen Einkaufskorb in den großen Karton-Kühlschrank und daneben: Banane ins unterste Fach, leere Milchpackung auf die Fensterbank, Fischkarte in die Tür, Brotkarte in das Gemüsefach, Butterkarte ins Regal.\nFragt: „Was kommt euch komisch vor?“\nSagt: „Was falsch liegt, verdirbt schneller und landet im Müll.“ Schreibt an: Wo bleibt was länger gut?",
+    "kinder": "Schauen zu und zeigen auf, sobald sie etwas stutzig macht.\nNennen Fehler, etwa: „Milch wird sonst schlecht.“ „Der Fisch muss kalt sein.“\nLesen die Frage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großer Karton-Kühlschrank, Einkaufskorb mit Karten und leeren Packungen"
+     }
+    ],
+    "kommentar": "Der offensichtliche Unsinn holt das Alltagswissen der Kinder hervor. Unterschiedliche Meinungen bleiben offen und werden gleich geprüft."
+   },
+   {
+    "phase": "Die Plätze kennenlernen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt am großen Karton die Plätze und hängt die Schilder mit Farbe und Zahl an.\nFragt: „Im Kühlschrank ist es nicht überall gleich kalt. Wo steht die kleinste Zahl?“ Dann: „Und wo die größte?“\nZeigt draußen neben dem Karton: Vorratsregal, Brotkasten, Obstschale am Fenster, Kühlplatz allein.\nStellt klar: „Die Zahlen sind Richtwerte. Jeder Kühlschrank ist ein bisschen anders.“",
+    "kinder": "Sprechen die Namen der Plätze nach.\nZeigen: „Unten ist es am kältesten.“ „In der Tür oben ist es am wärmsten.“\nBenennen die Plätze draußen.\nHören zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großer Karton-Kühlschrank mit Schildern, Regal, Brotkasten, zwei Schalen"
+     }
+    ],
+    "kommentar": "Ohne ein Bild von den Temperaturen wäre das Einräumen reines Raten. Vier Zahlenbereiche reichen für Klasse 2, die Farben stützen sie."
+   },
+   {
+    "phase": "Umzug: Gruppen räumen ein",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Karton-Kühlschrank, die 16 Karten und die Schilder. Die Sonderkarten liegen in einem Umschlag.\nErklärt: „Jedes Kind zieht reihum eine Karte, sagt den Platz und legt sie. Die anderen nicken oder widersprechen.“\nFragt beim Rundgang: „Warum liegt das dort?“ und „Was passiert mit den Nachbarn, wenn der Apfel bei ihnen liegt?“\nLässt nach 12 Minuten jede Gruppe mit dem Plan vergleichen und Fehler verbessern.",
+    "kinder": "Legen reihum Karten, drehen zum Prüfen den Punkt um.\nDie Sonderkarten liest ein Erweitert-Kind mit der Tippkarte vor und begründet, die Gruppe entscheidet.\nAntworten etwa: „Tomaten liegen allein, sonst wird das andere schneller reif.“\nVergleichen mit dem Plan. Wer früher fertig ist, malt eine eigene Karte mit einem Lebensmittel von zu Hause und legt sie dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Karton-Kühlschrank, 16 Karten, Schilder, Tippkarte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Vier Kinder und reihum eine Karte: Jeder legt viermal. Die Sonderfälle zeigen, dass nicht alles in den Kühlschrank gehört, was eine verbreitete Fehlvorstellung ist.",
+    "auftrag": [
+     "15 Minuten",
+     "Räumt alle Karten an ihren Platz.",
+     "In der Vierergruppe, reihum",
+     "Farbpunkte, Tippkarte, Schilder",
+     "Fertig, wenn alle 16 Karten liegen.",
+     "Vergleicht am Ende mit dem Plan.",
+     "Karton-Kühlschrank der Gruppe"
+    ]
+   },
+   {
+    "phase": "Kühlschrank-Kontrolle",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Vertauscht in eurem Kühlschrank heimlich zwei Karten aus verschiedenen Plätzen.“ Gibt dafür 1 Minute.\nSchickt Gruppe 1 zu 2, 3 zu 4, 5 zu 6 und umgekehrt: „Findet die zwei Fehler.“\nFragt nach 4 Minuten: „Wie habt ihr den Fehler bemerkt?“\nLässt zurückräumen und sammelt an der Tafel die schwierigste Karte jeder Gruppe.",
+    "kinder": "Tauschen zwei Karten und merken sich, welche.\nGehen zum Nachbarkühlschrank, suchen und erklären den Fehler der Gruppe, die ihn versteckt hat.\nSagen: „Die Butter war im Regal, sie braucht Kühlung.“\nRäumen zurück und nennen eine Karte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die sechs Kühlschränke, Lösungsplan"
+     }
+    ],
+    "kommentar": "Fehler suchen verlangt das Urteil bei jeder Karte noch einmal und ist mit dem Gespräch zwischen zwei Gruppen verbunden. Der Tausch nur zwischen verschiedenen Plätzen macht die Fehler eindeutig.",
+    "auftrag": [
+     "9 Minuten",
+     "Versteckt zwei Fehler und sucht die der Partnergruppe.",
+     "Gruppe mit Gruppe",
+     "Lösungsplan für Basis",
+     "Fertig, wenn beide Fehler gefunden und erklärt sind.",
+     "Die Gruppe, die versteckt hat, bestätigt.",
+     "Kontrollgang"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 6,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Welche Karte hat dich überrascht?“\nGibt jedem Kind einen Zettel: „Male ein Lebensmittel und seinen Platz. Das ist dein Tipp für zu Hause.“\nLässt zu zweit sagen: „Bei uns kommt … in …, weil er dort länger gut bleibt.“\nFotografiert die großen Kartons für ein Klassenplakat.",
+    "kinder": "Nennen eine Karte, etwa „die Banane“.\nMalen Lebensmittel und Platz.\nSagen ihrem Partner den Tipp.\nZeigen ihren Zettel und nehmen ihn mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel, Stifte, Kamera"
+     }
+    ],
+    "kommentar": "Ein einziger Tipp je Kind ist klein genug, um ihn zu Hause auszuprobieren. Was dort weggeworfen wird, wird nicht besprochen."
+   }
+  ],
+  "material": "Großer Karton-Kühlschrank (Umzugskarton, Öffnung vorn): 2 Fächer (oben/Mitte, unten), Schublade als Gemüsefach, Klappe als Tür mit 2 Fächern\nJe Gruppe (6): 1 flacher Karton (A3), darauf gezeichnet: die 5 Kühlschrankplätze, daneben Regal, Brotkasten, Obstkorb (hell, Zimmer) und kühler Platz allein\nSchilder je Gruppe (Farbe, Text):\n– „Kühlschrank unten: 0 bis 4 Grad“ (dunkelblau)\n– „oben und Mitte: 5 bis 7 Grad“ (hellblau)\n– „Gemüsefach: 6 bis 10 Grad“ (grün)\n– „Tür oben: 10 bis 12 Grad“ (gelb)\n– „Tür unten: schnell verbrauchen“ (lila)\n– „Vorratsregal: trocken und dunkel“ (braun), „Brotkasten“ (orange), „hell, Zimmer“ (rot), „kühl und allein“ (schwarz)\n16 Karten je Gruppe mit Bild und Wort, Basis mit Farbpunkt hinten:\n– Joghurt, Quark, Käse, Wurst: hellblau. Fisch: dunkelblau. Butter, Eier: gelb. Milch: lila. Möhren, Salat: grün. Müsli: braun\n5 Sonderkarten ohne Punkt (Umschlag): Tomate, Apfel, Banane, Brot, Kartoffeln\nTippkarte (Erweitert), Text:\n– „Bananen mögen es hell bei Zimmertemperatur. Tomaten und Äpfel liegen kühl und allein: Sie lassen anderes Obst und Gemüse schneller reifen. Brot gehört in den Brotkasten. Kartoffeln liegen trocken und dunkel im Vorrat.“\nLösungsplan: ein Foto oder Ausdruck des fertig eingeräumten Kühlschranks (nach den Schildern und der Tippkarte)\nLeere, ausgespülte Packungen und ein Einkaufskorb für den Einstieg, 24 Zettel, Stifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Vorbeugen statt prüfen: Der passende Platz hält Lebensmittel länger gut. Die Sinnesprobe gehört in eine andere Stunde.\n– Die Temperaturen sind Richtwerte aus dem Heft. Wer mag, misst vorher am Schulkühlschrank und nennt die eigenen Werte dazu.\nVorbereitung\n– Karten auf Karton kleben, Bilder selbst zeichnen oder aus Prospekten ausschneiden.\n– Für 6 Gruppen: 96 Karten, davon 30 Sonderkarten.\n– Plan mit allen Antworten liegt verdeckt bereit.\nLösungen\n– unten: Fisch. Oben und Mitte: Joghurt, Quark, Käse, Wurst (Mitte). Tür oben: Butter, Eier. Tür unten: Milch. Gemüsefach: Möhren, Salat.\n– Vorratsregal: Müsli, Kartoffeln. Brotkasten: Brot. Hell, Zimmer: Banane. Kühl und allein: Tomate, Apfel.\n– Streit um Eier: In der Stunde gilt der Plan. Zu Hause liegen sie oft anders, das ist eine gute Beobachtungsfrage.\nTafelbild\n– Überschrift: Wo bleibt was länger gut?\n– Skizze Kühlschrank mit „unten am kältesten“, „Tür oben am wärmsten“\n– Satz: Am passenden Platz bleibt Essen länger gut. Dann werfen wir weniger weg.\nDifferenzierung\n– Basis: Karten mit Farbpunkt, Lösungsplan beim Kontrollgang, Satzanfang beim Begründen.\n– Erweitert: Sonderkarten mit Tippkarte vorlesen und begründen, Kontrollgang zuerst ohne Plan.\n– Alle legen Karten und suchen Fehler mit.\nSicherheit\n– Nur leere, saubere Packungen und Karten, kein echtes Essen, keine Eierschachteln mit Resten.\n– Kartons vorher selbst zuschneiden, keine Messer für Kinder.\nWenn die Zeit knapp wird\n– Kontrollgang auf einen Fehler verkürzen. Zettel mündlich statt gemalt.",
+  "sachanalyse": "Plätze im Kühlschrank\n– Unten ist es am kältesten (0 bis 4 Grad), dorthin gehören Fleisch und Fisch, gut verpackt [[zgt 9]]\n– Oben und in der Mitte (5 bis 7 Grad) stehen Quark, Joghurt, Käse und Selbstgekochtes, Wurst liegt in der Mitte [[zgt 9]]\n– In die Tür oben (10 bis 12 Grad) gehören Eier, Butter und angebrochene Marmelade, in die Tür unten Milch und offene Säfte, die schnell verbraucht werden [[zgt 9]]\n– Ins Gemüsefach (6 bis 10 Grad) kommen Obst und Gemüse; Sorten, die Reifegas abgeben, liegen getrennt [[zgt 9]]\nAußerhalb des Kühlschranks\n– In den Vorratsschrank gehören etwa Müsli und geschlossene Konserven, Kartoffeln, Zwiebeln und Öl trocken und dunkel [[zgt 9]]\n– Brot kommt in den Brotkasten, Ananas und Bananen liegen hell bei Zimmertemperatur [[zgt 9]]\n– Tomaten und Äpfel liegen kühl und allein, weil sie anderes Obst und Gemüse schneller reifen lassen [[zgt 9]]\nWarum das Lagern zählt\n– Falsch gelagerte Lebensmittel können Schimmel bekommen [[lef 45]]\n– Hauptgrund für Lebensmittelabfälle zu Hause ist der Verderb frischer und zubereiteter Lebensmittel [[laf 23]]\n– Das Mindesthaltbarkeitsdatum gilt für ungeöffnete und richtig gelagerte Ware [[zgt 8]]",
+  "lernvoraussetzungen": "Die Kinder kennen Kühlschrank und Vorräte aus dem Alltag und viele Lebensmittel beim Namen. Zahlen bis 20 können sie vergleichen. Arbeiten in Vierergruppen und Reihum-Regeln sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "gängige Lebensmittel benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Zahlen bis 20 nach Größe vergleichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe reihum arbeiten und widersprechen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was man essen kann, gehört in den Kühlschrank."
+    },
+    {
+     "t": "Im Kühlschrank ist es überall gleich kalt."
+    },
+    {
+     "t": "Lebensmittel werden schlecht, egal wo sie liegen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Farbpunkte auf den Grundkarten",
+     "art": "diff"
+    },
+    {
+     "t": "Sonderkarten mit Tippkarte für sichere Leserinnen und Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Bild und Wort auf jeder Karte",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartons und Kartensätze vorher zusammenstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Karton-Kühlschrank mit den Temperaturschildern richtig den kältesten und den wärmsten Platz zeigen.",
+   "Der Schüler kann mit den Lebensmittelkarten in der Gruppe passend Lebensmittel in Kühlschrank, Regal, Brotkasten und Obstplätze einordnen.",
+   "Der Schüler kann an einem Sonderfall wie Tomate oder Banane in einem Satz begründen, warum er nicht einfach in irgendein Fach gehört.",
+   "Der Schüler kann beim Kontrollgang am Kühlschrank einer anderen Gruppe sorgfältig zwei falsch eingeräumte Karten finden."
+  ]
+ },
+ "blaetter": []
+}

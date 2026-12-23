@@ -1,0 +1,429 @@
+{
+ "thema": "werken/praesentieren-bewerten",
+ "titel": "Pannen erwünscht! Reporter fragen nach unserem Arbeitsweg",
+ "kurz": "In Zweierteams interviewen sich die Kinder zu ihren Werkstücken, zeigen eine Panne samt Lösung und leiten daraus einen Vorsatz ab.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Wiederholung",
+ "plan": {
+  "grobziel": "Werkergebnisse und Arbeitsweg beim Präsentieren vergleichend betrachten",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "ihre Werkergebnisse präsentieren und diese vergleichend betrachten"
+   }
+  },
+  "kinderziel": "Heute erzähle ich, wie ich gearbeitet habe, und finde durch gute Fragen heraus, wie andere es gemacht haben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für ein Interview",
+     "mass": "offen und verständlich",
+     "inhalt": "Fragen zu Arbeitsweg und Ergebnis",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Fragekarten mit einem Stern",
+     "erw": "mit eigenen Nachfragen, die sich aus der Antwort ergeben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Tafel",
+     "mass": "richtig",
+     "inhalt": "Reporterfragen den Spalten „Wie gearbeitet?“ und „Wie geworden?“",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragen vom Reporterblock",
+     "erw": "mit je einem vereinbarten Merkmal zu jeder Spalte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am fertigen Werkstück",
+     "mass": "anschaulich",
+     "inhalt": "eine Panne und ihre Lösung",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Schwierig war …“ und „Dann habe ich …“",
+     "erw": "mit einer zweiten möglichen Lösung und einem Grund für die eigene"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "das gefertigte Werkprodukt und den Arbeitsprozess reflektieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuhören",
+     "mass": "kurz und sachlich",
+     "inhalt": "Panne und Lösung aus einem Interview",
+     "op": "wiedergeben"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Stichworten im Reporterblock und dem Satz „Die Panne war …“",
+     "erw": "mit einer Zusammenfassung, die nennt, welches Merkmal erfüllt ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für das nächste Werkstück",
+     "mass": "mit einem Grund",
+     "inhalt": "einen eigenen Vorsatz",
+     "op": "ableiten"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Beim nächsten Mal … ich …, weil …“",
+     "erw": "mit der Angabe, woran man beim nächsten Werkstück sieht, dass er gelungen ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Interviews",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt mit einem Kind zuerst das magere Interview, dann das gute (Texte in den Notizen) und hält dabei das Boot aus der Geschichte oder ein anderes Werkstück hoch.\nFragt: „Was weißt du nach dem ersten Gespräch? Was nach dem zweiten?“\nFragt: „Welche Frage hat die Panne herausgelockt?“\nNennt das Ziel: „Heute seid ihr Reporter. Pannen sind erwünscht, denn an ihnen sieht man, wie ihr gearbeitet habt.“",
+    "kinder": "Hören beide Gespräche.\nVergleichen: „Beim ersten weiß man nur, dass es gut war“, „Beim zweiten erfährt man, was schiefging und wie es gelöst wurde“.\nWiederholen die Frage „Was war schwierig?“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Werkstück als Beispiel"
+     },
+     {
+      "typ": "frei",
+      "name": "Papprolle als Mikrofon"
+     }
+    ],
+    "kommentar": "Der hörbare Unterschied zeigt, warum der Arbeitsweg zur Auswertung gehört. Weil eine erwachsene Person von der Panne spricht, wird sie zu etwas Normalem."
+   },
+   {
+    "phase": "Fragen sammeln und ordnen",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeichnet zwei Spalten: „Wie hast du gearbeitet?“ und „Wie ist es geworden?“\nAuftrag: „Denkt zu zweit zwei Reporterfragen aus. Man darf nicht nur mit Ja oder Nein antworten können.“\nLässt jedes Paar eine Frage ansagen und die Spalte bestimmen.\nErgänzt die Merkmale, die vor dem Bauen vereinbart wurden, und klärt: genau, vollständig, Reihenfolge, Ordnung, sicher.",
+    "kinder": "Erfinden zu zweit Fragen, zum Beispiel „Womit hast du angefangen?“, „Welches Werkzeug war richtig dafür?“, „Passt alles zusammen?“.\nOrdnen ihre Frage einer Spalte zu und begründen kurz.\nMachen aus Ja-Nein-Fragen offene Fragen: „War es schwer?“ wird zu „Was war schwer?“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit zwei Spalten"
+     }
+    ],
+    "kommentar": "Die beiden Spalten entsprechen den prozess- und produktbezogenen Kriterien. Offene Fragen bereiten ein Gespräch vor, in dem wirklich etwas erzählt wird."
+   },
+   {
+    "phase": "Interviews proben",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerinterview"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Verteilt den Reporterblock und erklärt den Sendeplan auf dem Blatt.\nSagt: „Erst 3 Minuten: Schau dein Werkstück an und finde eine Panne. Keine gehabt? Dann nimm eine Stelle, bei der du lange überlegt hast.“\nStellt den Timer für Runde 1 und Runde 2 je 3 Minuten, danach 2 Minuten Generalprobe.\nHört bei stillen Paaren mit und gibt eine Nachfrage vor: „Wo genau sieht man das?“",
+    "kinder": "Suchen am Werkstück ihre Panne und notieren ein Stichwort zur Lösung.\nKind A fragt, Kind B antwortet und zeigt die Stelle, Kind A schreibt Stichworte. Dann wird getauscht.\nWählen aus, welche zwei Fragen in die Sendung kommen, und sprechen ihre Ein-Minuten-Reportage einmal durch.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind sein fertiges Werkstück"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar eine Papprolle als Mikrofon"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind ist einmal Reporter und einmal befragt. Die Probe mit Zeigen am Gegenstand gibt auch Kindern Halt, die ungern frei sprechen.",
+    "auftrag": [
+     "12 Minuten",
+     "Befragt euch gegenseitig und zeigt eine Panne und ihre Lösung am Werkstück.",
+     "Zu zweit, Rollen tauschen",
+     "Sendeplan und Fragekarten auf dem Reporterblock",
+     "Fertig, wenn jedes Kind beide Rollen hatte und zwei Fragen für die Sendung ausgesucht sind.",
+     "Passt alles in eine Minute? Probiert es mit dem Timer.",
+     "Ein-Minuten-Reportage"
+    ]
+   },
+   {
+    "phase": "Auf Sendung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Kündigt an: „Sendung läuft. Publikum, merkt euch eine Panne und ihre Lösung.“\nLässt drei Paare je eine Minute senden.\nFragt nach jeder Sendung ein Kind: „Welche Panne? Welche Lösung?“\nFragt nach der dritten: „Wer hatte eine ähnliche Panne und hat sie anders gelöst?“",
+    "kinder": "Drei Paare interviewen vor der Klasse, das befragte Kind zeigt die Stelle.\nPublikum hört zu und nennt Panne und Lösung.\nVergleichen: „Bei mir wackelte es auch, ich habe aber nachgeschraubt statt geklebt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Papprolle als Mikrofon"
+     },
+     {
+      "typ": "frei",
+      "name": "auf Wunsch Aufnahmegerät der Schule"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wenige, freiwillige Sendungen halten die Aufmerksamkeit. Der Vergleich der Lösungswege würdigt verschiedene Wege, ohne eine Rangfolge zu bilden."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Blitzlicht"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Sagt: „Schreib auf deinen Block: Was mache ich beim nächsten Werkstück anders oder wieder so? Warum?“\nLässt einige Vorsätze vorlesen und fragt: „Welche Frage hat dich beim Nachdenken am meisten weitergebracht?“\nFragt: „Wie war es, von einer Panne zu erzählen?“\nSammelt die Blöcke ein und gibt sie zu Beginn des nächsten Werkstücks zurück.",
+    "kinder": "Schreiben den Vorsatz mit Grund.\nLesen vor, zum Beispiel „Ich messe zweimal, weil mein Brett zu kurz war“.\nNennen die hilfreichste Frage und wie sich das Erzählen angefühlt hat.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Vorsatz verbindet den Rückblick mit der nächsten Arbeit. Weil der Block dann wieder auf dem Tisch liegt, bleibt er nicht folgenlos.",
+    "auftrag": [
+     "5 Minuten",
+     "Schreibe deinen Vorsatz für das nächste Werkstück mit einem Grund auf.",
+     "Allein",
+     "Satzanfang „Beim nächsten Mal … ich …, weil …“",
+     "Fertig, wenn ein Satz mit Grund dasteht.",
+     "Lies den Satz leise: Weißt du genau, was du tun wirst?",
+     "Vorsatz auf dem Reporterblock"
+    ]
+   }
+  ],
+  "material": "Je Kind: ein fertiges Werkstück aus einer früheren Werkstunde, Blatt „Reporterblock“, Bleistift\nJe Paar: eine Papprolle als Mikrofon\nFür die Lehrkraft: ein Werkstück zum Vormachen (am besten ein kleines Holzboot), Tafel mit zwei Spalten, Timer\nBasis: die drei Fragekarten mit einem Stern auf dem Blatt. Erweitert: der Chefreporter-Auftrag mit drei Sternen\nWenn gewünscht: ein Aufnahmegerät der Schule",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Auch der Weg zählt. Wer eine Panne erklärt, zeigt, was er beim Arbeiten gelernt hat.\n– Es werden keine Noten oder Punkte für das Werkstück vergeben.\n\nText zum Vorspielen: mageres Interview\n– „Wie war es?“ „Gut.“ „Und dein Boot?“ „Auch gut.“ „Danke.“\n\nText zum Vorspielen: gutes Interview\n– „Was war schwierig bei deinem Boot?“\n– „Der Mast fiel immer um. Das Loch war zu groß.“\n– „Was hast du dann gemacht?“\n– „Ich habe ein Stückchen Holz mit Leim danebengesteckt. Schau, hier. Jetzt steht er.“\n– „Was ist gut gelungen?“\n– „Die Spitze ist auf beiden Seiten gleich, weil ich vorher angezeichnet habe.“\n\nTafelbild\n– Wie hast du gearbeitet? Reihenfolge, Werkzeug, sicher, Ordnung\n– Wie ist es geworden? genau, vollständig, eigene Idee\n\nRegeln für die Sendung\n– Niemand lacht über eine Panne.\n– Jedes Kind darf die Sendung ablehnen und nur zu zweit am Platz bleiben.\n\nDifferenzierung\n– Basis: Fragekarten mit Satzanfängen, Zeigen statt langer Erklärung, Stichwort oder kleine Zeichnung.\n– Erweitert: spontan nachfragen und zusammenfassen, welches Merkmal erfüllt ist.\n– Bei ungerader Zahl: ein Dreierteam mit Reporter, Befragtem und Tontechnik mit Timer, dreimal wechseln.\n– Ohne Werkstück: ein Foto davon oder das Werkstück des Partnerkindes als Reporter befragen und in der nächsten Stunde nachholen.\n– Früher fertig: die Rollen mit einer neuen Frage noch einmal tauschen.\n\nAufnahmen\n– Nur freiwillig, nur mit Einwilligung der Eltern nach den Regeln der Schule, nur auf einem Schulgerät. Danach löschen, wie vereinbart.\n\nSicherheit\n– Werkstücke nur mit Erlaubnis anfassen, spitze oder wacklige Teile bleiben auf dem Tisch.\n\nVorher\n– Merkmale vereinbaren, bevor gebaut wird. Ist das nicht geschehen, die Spalten nur zum Ordnen der Fragen nutzen und nichts danach beurteilen.\n\nWenn die Zeit knapp wird\n– Nur zwei Sendungen.",
+  "sachanalyse": "Prozess und Produkt\n– Eine Handreichung aus Oberösterreich stellt im Fach Technik und Design Prozess und Produkt gleichermaßen in den Mittelpunkt [[oot 7]]\n– Reflektieren heißt dort vor allem, Ergebnisse zu prüfen und zu beschreiben, eigene Arbeiten zu präsentieren und die Fachsprache richtig zu verwenden [[oot 7]]\n– Das fertige Werkstück tritt beim Herstellen zurück, behält aber seine Bedeutung [[oot 17, 19]]\n– Prozessbezogene Kriterien fragen, wie gearbeitet wurde, produktbezogene, wie das Ergebnis ist [[lpwe26 21–22]]\nAuswertung\n– Zur Auswertung gehören die Fragen, wo Schwierigkeiten lagen und wie sie gelöst wurden [[swk 7, 11, 15, 20, 27]]\n– In Klasse 4 werden eigener Arbeitsprozess und Endprodukt auf Grundlage vereinbarter Kriterien beurteilt [[swk 7, 11, 15, 20, 27]]\n– Kriterien für Arbeitsprozess und Ergebnis werden schon vorab festgelegt, damit die Kinder erste Wertungen ihrer Tätigkeit und ihres Verhaltens vornehmen [[swk 15]]\n– In der 4. Schulstufe sollen Erkenntnisse auf neue Aufgaben und den Alltag übertragen werden [[oot 23]]",
+  "lernvoraussetzungen": "Die Kinder haben ein eigenes Werkstück fertiggestellt und erinnern sich an den Arbeitsablauf. Sie können zu zweit ein Gespräch führen und Stichworte notieren. Vor der Klasse zu sprechen, fällt nicht allen leicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zu zweit abwechselnd fragen und antworten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Stichworte mitschreiben",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Arbeitsschritte des eigenen Werkstücks nennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur das fertige Werkstück zählt.",
+     "b": [
+      "swk",
+      "7, 11, 15, 20, 27"
+     ]
+    },
+    {
+     "t": "Wer eine Panne hatte, hat schlecht gearbeitet."
+    },
+    {
+     "t": "Ein Interview ist fertig, wenn das andere Kind „gut“ gesagt hat."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fragekarten mit Satzanfängen für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Chefreporter-Auftrag mit Nachfrage und Zusammenfassung",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter wie Panne, Lösung, genau an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Werkstücke vor der Stunde bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können für ein Interview offen und verständlich Fragen zu Arbeitsweg und Ergebnis formulieren.",
+   "Die Schülerinnen und Schüler können an der Tafel richtig Reporterfragen den Spalten „Wie gearbeitet?“ und „Wie geworden?“ zuordnen.",
+   "Die Schülerinnen und Schüler können am fertigen Werkstück anschaulich eine Panne und ihre Lösung erklären.",
+   "Die Schülerinnen und Schüler können beim Zuhören kurz und sachlich Panne und Lösung aus einem Interview wiedergeben.",
+   "Die Schülerinnen und Schüler können für das nächste Werkstück mit einem Grund einen eigenen Vorsatz ableiten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Reporterblock",
+   "s": {
+    "titel": "Reporterblock",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Sendeplan (1 Minute)",
+     "text": "1. „Hier ist …, ich spreche mit …“\n2. Eine Frage zur Arbeit\n3. Die Panne und die Lösung zeigen\n4. Eine Frage zum Ergebnis\n5. „Danke für das Gespräch!“",
+     "stil": "info"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Fragekarten",
+     "text": "★ Wie hast du angefangen? Antwort: „Zuerst habe ich …“\n★ Was war schwierig? Antwort: „Schwierig war …“\n★ Was ist gut gelungen? Antwort: „Gut gelungen ist …, weil …“\n★★★ Für Chefreporter: Hake nach („Wie genau?“) und fasse zusammen: „Du hast also … Erfüllt ist: …“",
+     "stil": "tipp"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Meine Frage",
+       "Stichworte aus der Antwort"
+      ],
+      [
+       "Arbeit:",
+       ""
+      ],
+      [
+       "Panne:",
+       ""
+      ],
+      [
+       "Lösung:",
+       ""
+      ],
+      [
+       "Ergebnis:",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "kopfSp": true,
+     "breiten": "inhalt",
+     "zh": 17
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mein Vorsatz für das nächste Werkstück, mit Grund:",
+     "loesung": "Beispiel: Beim nächsten Mal lege ich zuerst alles bereit, weil ich lange den Leim gesucht habe.",
+     "z": 3
+    }
+   ]
+  }
+ ]
+}

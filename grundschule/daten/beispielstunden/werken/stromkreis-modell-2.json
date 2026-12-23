@@ -1,0 +1,339 @@
+{
+ "thema": "werken/stromkreis-modell",
+ "titel": "Ruhige Hand! Wir bauen den Heißen Draht",
+ "kurz": "Die Kinder prüfen, was leitet, bauen ein Geschicklichkeitsspiel mit Lämpchen und erklären, wann der Stromkreis geschlossen ist.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Schaltung eines einfachen Stromkreises je nach Verwendungszweck mit Lampe in einem Spiel aufbauen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th10-we-26",
+    "t": "die Schaltung eines einfachen Stromkreises mit Schalter und je nach Verwendungszweck mit Lampe, Summer oder Motor aufbauen"
+   }
+  },
+  "kinderziel": "Heute baue ich ein Spiel, bei dem die Lampe leuchtet, wenn ich den Draht berühre.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Prüfkreis",
+     "mass": "richtig",
+     "inhalt": "acht Alltagsdinge in Leiter und Nichtleiter",
+     "op": "einteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Sortierfeldern und den Bildern „leuchtet“ und „bleibt dunkel“",
+     "erw": "mit einer Vermutung vorab und einer Regel zum Material"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit nach dem Anschlussbild",
+     "mass": "funktionstüchtig",
+     "inhalt": "ein Geschicklichkeitsspiel aus Draht, Schlaufe, Batterie und Lämpchen",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit vorbereiteten Kabeln mit Krokodilklemmen und dem Anschlussbild",
+     "erw": "mit selbst gezeichnetem Schaltplan und eingebautem Hauptschalter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Finger am eigenen Spiel",
+     "mass": "in der Reihenfolge des Stromwegs",
+     "inhalt": "den geschlossenen Stromkreis beim Berühren",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten Batterie, Lampe, Schlaufe, Draht",
+     "erw": "mit der Aussage, warum Draht und Schlaufe wie ein Schalter wirken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Testen der Spiele anderer Paare",
+     "mass": "an zwei Merkmalen",
+     "inhalt": "die Funktion und die Ruhefelder",
+     "op": "beurteilen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Fragen der Prüfkarte zum Ankreuzen",
+     "erw": "mit einem Verbesserungsvorschlag an das Bauteam"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Das Mustergerät",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt das fertige Mustergerät auf und lässt drei Kinder nacheinander die Schlaufe vom Start zum Ziel führen.\nFragt: „Wann leuchtet die Lampe? Wann nicht, obwohl die Batterie da ist?“\nFragt: „Warum bleibt sie am Start dunkel?“ Sammelt Vermutungen.\nNennt das Ziel: „Jedes Paar baut heute sein eigenes Spiel und erklärt, wie es funktioniert.“",
+    "kinder": "Spielen und beobachten leise, um die Spielenden nicht zu stören.\nAntworten: „Wenn die Schlaufe den Draht berührt.“\nVermuten, etwa „Am Start ist etwas darum herum“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Mustergerät (heißer Draht) mit Flachbatterie und Lämpchen"
+     }
+    ],
+    "kommentar": "Das Spiel weckt die Frage nach der Ursache. Weil am Start und bei Berührung derselbe Aufbau verschieden wirkt, rücken Berührung und Isolierung in den Blick."
+   },
+   {
+    "phase": "Was darf an die Schlaufe? Leiter prüfen",
+    "min": 15,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt klar: „Strom nur aus der Flachbatterie, nie aus der Steckdose.“ Zeigt den Prüfkreis mit zwei offenen Klemmen.\nVerteilt je Paar den Prüfkreis, die Prüfdinge und die zwei Sortierfelder: „Erst vermuten, dann zwischen die Klemmen halten.“\nFragt: „Was haben alle gemeinsam, bei denen die Lampe leuchtet?“ und „Aus welchem Material ist die Hülle am Kabel?“\nSammelt an der Tafel in zwei Spalten.",
+    "kinder": "Legen jedes Ding erst auf die Vermutung, klemmen dann an und legen es auf „leitet“ oder „leitet nicht“.\nWechseln sich beim Klemmen ab.\nAntworten: „Es sind Metalle“, „Die Hülle ist aus Kunststoff und schützt“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar Prüfkreis, 8 Prüfdinge, zwei Sortierfelder"
+     }
+    ],
+    "kommentar": "Die Einteilung liefert die Regel für den Bau: Schlaufe und Draht müssen aus Metall sein, die Ruhefelder dürfen nicht leiten.",
+    "auftrag": [
+     "10 Minuten für das Prüfen",
+     "Vermutet, prüft und sortiert alle acht Dinge.",
+     "Zu zweit, abwechselnd klemmen",
+     "Vorgemachter Prüfkreis, Bildschild „leuchtet“ und „dunkel“",
+     "Fertig, wenn alle acht Dinge in einem Feld liegen.",
+     "Bei Zweifel noch einmal mit festem Kontakt prüfen.",
+     "Leiter und Nichtleiter"
+    ]
+   },
+   {
+    "phase": "Bauplan und Aufbau",
+    "min": 37,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt das Anschlussbild (Notizen) und baut am Muster nach: Pluspol an Lampe, Lampe an Schlaufe, Minuspol an Draht.\nFragt: „Wo ist der Kreis unterbrochen, wenn niemand berührt?“\nVerteilt die Baukisten; gibt Draht und Schlaufe vorgeschnitten aus.\nFragt an den Tischen: „Fahr mit dem Finger vom Pluspol bis zum Minuspol.“\nHilft bei Wackelkontakten: Klemme am blanken Metall?",
+    "kinder": "Zeigen die Unterbrechung zwischen Schlaufe und Draht.\nBiegen die Strecke, stecken die Enden durch die Pappe und kleben sie unten fest, schieben die Schlaufe auf, bevor das zweite Ende befestigt wird.\nSchließen Batterie, Lampe, Schlaufe und Draht an und prüfen: Berührung, leuchtet.\nUmkleben die beiden unteren Drahtstücke mit Isolierband als Start- und Ruhefeld.\nSichere Paare zeichnen den Schaltplan und setzen den Hauptschalter ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar Baukiste, Anschlussbild an der Tafel, Mustergerät"
+     }
+    ],
+    "kommentar": "Beim Bauen wird jedes Bauteil in den Kreis eingefügt. Die Fingerprobe am fertigen Gerät hält die Erklärung wach, und die Fehlersuche folgt dem Stromweg.",
+    "auftrag": [
+     "30 Minuten nach dem Vormachen",
+     "Baut euer Spiel und prüft es.",
+     "Zu zweit, ein Kind biegt, eines schließt an, dann Tausch",
+     "Anschlussbild, Muster, Karte „So suchst du den Fehler“",
+     "Fertig, wenn die Lampe nur bei Berührung leuchtet und am Start dunkel bleibt.",
+     "Funktionsprobe: dreimal berühren, dreimal ruhen lassen.",
+     "Heißer Draht"
+    ]
+   },
+   {
+    "phase": "Spielmesse",
+    "min": 20,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt jedes Paar in Kind A und Kind B. Zuerst bleiben alle A am Spiel und erklären, alle B spielen an zwei fremden Stationen, dann Tausch (je 9 Minuten).\nGibt je Kind die Prüfkarte.\nFragt beim Rundgang: „Wo ist der Kreis gerade offen?“",
+    "kinder": "A erklärt den Stromweg mit dem Finger am eigenen Spiel.\nB spielt, kreuzt auf der Prüfkarte an und sagt ein Lob und, wenn nötig, einen Hinweis.\nTauschen die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 12 Spiele, je Kind eine Prüfkarte, Stoppuhr freiwillig"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind erklärt und jedes spielt. Die zwei Merkmale der Prüfkarte lenken den Blick auf die Funktion, nicht auf die Geschwindigkeit.",
+    "auftrag": [
+     "2 mal 9 Minuten, dazu Wechsel",
+     "Erklärt euer Spiel oder testet zwei fremde Spiele.",
+     "Kind A und Kind B im Tausch",
+     "Wortkarten, Prüfkarte",
+     "Fertig, wenn zwei Spiele getestet und die Kreuze gemacht sind.",
+     "Die Prüfkarte geht an das Bauteam.",
+     "Spielmesse"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt zuerst alle Batterien abklemmen und einsammeln.\nFragt: „Was würde passieren, wenn die Schlaufe ganz mit Isolierband umwickelt wäre?“\nFragt: „Wo steckt an Geräten zu Hause ein Schalter, der den Kreis schließt?“\nExit-Zettel: „Die Lampe leuchtet, wenn …, weil …“",
+    "kinder": "Klemmen ab.\nErklären: „Dann berührt kein Metall, der Kreis bleibt offen.“\nNennen Lichtschalter, Taschenlampe, Klingel.\nSchreiben oder zeichnen den Zettel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Exit-Zettel, Bleistift"
+     }
+    ],
+    "kommentar": "Die Gedankenfrage verbindet Isolierung und geschlossenen Kreis. Der Zettel zeigt, wer den Grund noch nicht nennt."
+   }
+  ],
+  "material": "Je Paar (12): Flachbatterie 4,5 V, Glühlampe (3,5 bis 4,5 V) mit Fassung, 3 Kabel mit Krokodilklemmen, blanker Draht ohne Lackschicht (etwa 50 cm, 1,5 mm dick) für die Strecke, 15 cm davon für die Schlaufe, Wellpappe doppelt oder Holzbrett (30 × 20 cm), Isolierband, Klebeband\nJe Paar zum Prüfen: 8 Dinge (Münze, Büroklammer, Alufolie, Schlüssel ohne Lackierung, Holzstäbchen, Kunststofflöffel, Radiergummi, Papierstreifen), 2 Sortierfelder „leitet“ und „leitet nicht“\nErweitert: 1 Schalter, 1 Kabel mehr, Zettel für den Schaltplan, Schaltzeichen-Karte\nPrüfkarte (A6): „Lampe leuchtet beim Berühren: ja / nein. Start und Ziel bleiben dunkel: ja / nein. Mein Tipp: …“\nFehlerkarte „So suchst du den Fehler“: „1 Klemmen am blanken Metall? 2 Lampe festgedreht? 3 Batterie frisch? 4 Draht wirklich unlackiert?“\nLehrkraft: Mustergerät, Seitenschneider, Ersatzlampen, Ersatzbatterien, Exit-Zettel\nVorher: ein Gerät genau so bauen; die Lampe muss bei Berührung hell leuchten und am Isolierband dunkel bleiben; alle acht Prüfdinge testen (bei lackiertem Schlüssel oder Draht bleibt die Lampe dunkel); Drahtstücke zuschneiden und die Enden zu kleinen Ösen biegen",
+  "notizen": "Didaktischer Schwerpunkt\n– Berührt die Metallschlaufe den blanken Draht, schließt sie den Stromkreis wie ein Schalter. Die Isolierung an Start und Ziel hält ihn offen.\n– Gebaut und erklärt wird, nicht nach Geschick bewertet.\n\nAnschlussbild (an die Tafel)\n– Kabel 1: Batteriepol kurz an die Fassung.\n– Kabel 2: zweiter Anschluss der Fassung an die Schlaufe.\n– Kabel 3: Batteriepol lang an ein Ende des Drahtes.\n– Mit Hauptschalter: Schalter zwischen Batterie und Fassung, dafür das vierte Kabel.\n– Die Schlaufe liegt ringsum um den Draht.\n\nErwartete Ergebnisse Prüfkreis\n– Leiten: Münze, Büroklammer, Alufolie, Schlüssel.\n– Leiten nicht: Holz, Kunststoff, Radiergummi, Papier.\n\nAufbau der Strecke\n– Ein Ende durch die Pappe stecken und unten festkleben, Schlaufe auffädeln, dann das zweite Ende befestigen.\n– Ein Stück Draht unten bleibt frei für die Klemme.\n– Start und Ziel: 3 cm Isolierband um den Draht. Dort liegt die Schlaufe zur Ruhe.\n\nDifferenzierung\n– Basis: Kabel mit Klemmen liegen bereit, Anschlussbild, Wortkarten, Prüfkarte zum Ankreuzen.\n– Erweitert: Schaltplan zeichnen, Hauptschalter einbauen, Verbesserungsvorschlag.\n– Alle biegen, klemmen und erklären.\n\nSicherheit\n– Nur die Flachbatterie, niemals Steckdose.\n– Pole nicht direkt verbinden: Kabel und Batterie werden heiß. Die Lampe immer im Kreis lassen; nach dem Spielen eine Klemme lösen.\n– Drahtenden zu Ösen biegen, beim Biegen Abstand zum Nachbarkind. Nur die Lehrkraft schneidet Draht.\n\nWenn die Zeit knapp wird\n– Die Drahtstrecken vorbiegen lassen oder nur eine Biegung verlangen.\n– Beim Prüfen auf sechs Dinge kürzen.",
+  "sachanalyse": "Spiel und Stromkreis\n– Der Heiße Draht ist ein Geschicklichkeitsspiel, mit dem der Stromkreis ein Werkstück lebendig macht [[lpwe10 26]]\n– Ein Schalter unterbricht den Stromfluss, nur im geschlossenen Kreis funktioniert die Schaltung [[bfstrom]]\nLeiter und Nichtleiter\n– Metalle leiten meist, Kunststoff und Holz verhindern den Stromfluss [[bfstrom]] [[swk 23]]\n– Büroklammer, Münze, Alufolie und Schlüssel sind Beispiele für Leiter aus Metall [[scilu 4]]\n– Getestet wird mit Leitungsdrähten, Glühlampe, Fassung und Flachbatterie [[swk 23]]\n– Aus den Ergebnissen folgen Schlüsse, etwa zu Kunststoffhüllen bei Kabeln und Werkzeugen [[swk 20, 23–24, 40, 43]]\nSchaltplan und Differenzieren\n– Mit Schaltzeichen lassen sich Schaltungen übersichtlich zeichnen [[suprasy]]\n– Sichere Kinder wählen Bauteile selbst und entwickeln einen Schaltplan, unsichere nutzen Baukastenteile [[swk 24]]\nSicherheit\n– Verbindet ein Draht die Batteriepole ohne Verbraucher, können Kabel heiß werden [[nawiein]] [[scilu 1]]\n– Beschädigte Kabel und Geräte werden nicht benutzt [[dshweb]]",
+  "lernvoraussetzungen": "Die Kinder haben schon eine Lampe mit einer Batterie zum Leuchten gebracht und kennen die Wörter Batterie, Lampe und Kabel. Sie arbeiten zu zweit.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Lampe an beiden Kontakten anschließen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vermuten und dann prüfen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "nach einem Anschlussbild arbeiten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit Aufgaben wechseln und Rückmeldung geben",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Lampe und Batterie brauchen nur eine Leitung.",
+     "b": [
+      "moeller18",
+      "165"
+     ]
+    },
+    {
+     "t": "Alles, was glänzt oder hart ist, leitet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Anschlussbild, Klemmkabel und Wortkarten für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Schaltplan und Hauptschalter für sichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Leiter, Nichtleiter, offen und geschlossen am Gerät zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Baukisten je Paar vorbereiten und ein Gerät vorher bauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit dem Prüfkreis richtig acht Alltagsdinge in Leiter und Nichtleiter einteilen.",
+   "Die Schülerinnen und Schüler können zu zweit nach dem Anschlussbild funktionstüchtig ein Geschicklichkeitsspiel aus Draht, Schlaufe, Batterie und Lämpchen bauen.",
+   "Die Schülerinnen und Schüler können mit dem Finger am eigenen Spiel in der Reihenfolge des Stromwegs den geschlossenen Stromkreis beim Berühren erklären.",
+   "Die Schülerinnen und Schüler können beim Testen der Spiele anderer Paare an zwei Merkmalen die Funktion und die Ruhefelder beurteilen."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,447 @@
+{
+ "thema": "schulgarten/saatgut-vermehrung",
+ "titel": "Aus der Tomate in die Tüte: unsere Saatgutbörse",
+ "kurz": "An Stationen holen die Kinder Samen aus Früchten, falten Tüten und entscheiden im Börsengericht, was getauscht werden darf.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Feinkörniges Saatgut gewinnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "feinkörniges Saatgut gewinnen"
+   }
+  },
+  "kinderziel": "Heute holen wir Samen aus Früchten, verpacken sie richtig und prüfen, welche Tüte auf die Saatgutbörse darf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Stationen",
+     "mass": "sorgfältig und ohne Fruchtreste",
+     "inhalt": "Samen aus einer reifen Tomate und aus trockenen Hülsen und Köpfen",
+     "op": "gewinnen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "nach der Bildfolge an der Station",
+     "erw": "mit Sortieren nach Größe und Anzahl zählen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für die eigene Samentüte",
+     "mass": "vollständig",
+     "inhalt": "Art, Sorte und Erntejahr",
+     "op": "notieren"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern von der Vorlage",
+     "erw": "zusätzlich mit einem Hinweis zur Aufbewahrung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Börsengericht",
+     "mass": "mit einem Grund",
+     "inhalt": "Samentüten als geeignet oder ungeeignet",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an vier Tüten mit Ankreuzen",
+     "erw": "an sechs Tüten mit ganzen Sätzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel einer F1-Tomate",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man aus ihren Samen nicht dieselbe Sorte bekommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Aus F1-Samen wachsen …“",
+     "erw": "auch, warum man von jeder Art nur eine Sorte anbaut"
+    },
+    "quelle": {
+     "id": "th26-sg-4",
+     "t": "feinkörniges Saatgut gewinnen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Die Tüte aus dem Laden",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt eine gekaufte Samentüte, eine reife Tomate und eine trockene Bohnenhülse auf ein Tuch.\nWartet und fragt dann: „Woher kommen die Samen in der Tüte?“\nSammelt Vermutungen: Fabrik, Laden, Pflanze.\nSagt: „Gärtner gewinnen Samen selbst und tauschen sie. Heute machen wir eine Börse.“",
+    "kinder": "Schauen auf die drei Dinge.\nVermuten: „Aus einer Fabrik“, „aus Blumen“, „aus Tomaten“.\nSchneiden in Gedanken die Tomate auf und beschreiben die Kerne.\nSagen, was eine Börse ist: „Man tauscht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "gekaufte Samentüte, reife Tomate, trockene Bohnenhülse, Tuch"
+     }
+    ],
+    "kommentar": "Die Frage nach der Tüte greift eine häufige Vorstellung auf, Samen kämen nur aus dem Laden. Die Börse gibt dem Arbeiten ein Ziel."
+   },
+   {
+    "phase": "Stationen: Samen holen und Tüten falten",
+    "min": 42,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht an jeder Station kurz vor: Tomate halbieren und auslöffeln (Lehrkraft schneidet), Hülse aufbrechen, Tüte falten.\nTeilt 6 Gruppen ein: Je 2 Gruppen starten an Nass, Trocken, Tüte. Nach 13 Minuten Wechsel.\nErinnert an Nass: „Samen auf Küchensieb reiben, bis der Schleim weg ist, dann auf den Teller.“\nFragt an Trocken: „Was ist reif und trocken? Woran merkst du das?“\nAn der Tütenstation: „Erst beschriften, dann füllen.“",
+    "kinder": "Sehen das Vormachen und gehen in ihre Gruppe.\nNass: Kratzen die Samen ins Sieb, waschen, reiben, streichen sie auf einen beschrifteten Teller.\nTrocken: Brechen Hülsen auf, lösen Samen aus Sonnenblumen- und Tagetesköpfen und sortieren sie in Schälchen.\nTüte: Falten nach Bild, schreiben Art, Sorte, Erntejahr, füllen getrocknete Samen aus der Vorbereitung ein.\nWechseln im Uhrzeigersinn, helfen beim Aufräumen der Station.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Stationen Nass, Trocken, Tüte je zweimal"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Nasse und trockene Gewinnung sind verschiedene Handgriffe und werden nacheinander geübt. Die Tüte entsteht vor dem Füllen, weil sich eine leere Tüte besser beschriften lässt.",
+    "auftrag": [
+     "13 Minuten je Station",
+     "Arbeitet an der Station nach den Schritten auf dem Blatt.",
+     "Gruppe zu viert, jedes Kind arbeitet selbst",
+     "Bildfolge auf dem Stationsschild, Vormachen",
+     "Fertig, wenn eure Samen beschriftet liegen und die Tüte Art, Sorte und Jahr trägt.",
+     "Ein Partnerkind liest das Schild oder die Tüte und prüft alle drei Angaben.",
+     "Saatgut gewinnen und Tüte herstellen"
+    ]
+   },
+   {
+    "phase": "Aufräumen und Samenwind",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Lässt Teller an einen warmen, luftigen Ort stellen und alle die Hände waschen.\nRuft: „Ihr seid Samen: Fliegt mit dem Wind, hängt euch an, werdet weggeschleudert.“",
+    "kinder": "Räumen auf und waschen die Hände.\nBewegen sich wie fliegende, haftende und geschleuderte Samen und setzen sich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Teller mit beschrifteten Samen, Waschbecken"
+     }
+    ],
+    "kommentar": "Bewegung nach dem Stehen an den Stationen, ein Bild für die Verbreitung der Samen."
+   },
+   {
+    "phase": "Börsengericht: Darf die Tüte auf den Tisch?",
+    "min": 24,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest die Börsenregeln vor: „Nur samenfeste Sorten, ganz trocken, mit Sorte und Erntejahr.“\nLegt je Gruppe die sechs Prüftüten hin (Wortlaut in den Notizen).\nGibt Rollen: Vorleser, Anwalt für „Ja“, Anwalt für „Nein“, Richterin, die entscheidet.\nErklärt F1: „Das ist eine Kreuzung zweier Elternsorten. Ihre Kinder sehen oft ganz anders aus.“\nSammelt Urteile an der Tafel und fragt bei Tüte 2: „Könnte sie doch noch auf den Tisch?“",
+    "kinder": "Hören die Regeln.\nLesen die Tüten, streiten kurz mit Gründen und entscheiden.\nKreuzen auf dem Blatt an und schreiben den Grund.\nÜberlegen, was mit F1-Kernen passiert: „Die neue Pflanze hat andere Eigenschaften.“\nErgänzen: „Wenn die Samen erst trocken sind, darf sie.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Sätze Prüftüten A bis F, Tafel"
+     }
+    ],
+    "kommentar": "Jede Tüte verletzt höchstens eine Regel, so üben die Kinder das Prüfen an klaren Fällen. F1 wird erst hier erklärt, wo es eine Entscheidung braucht.",
+    "auftrag": [
+     "18 Minuten",
+     "Prüft jede Tüte nach den Börsenregeln und begründet euer Urteil.",
+     "Gruppe zu viert mit Rollen",
+     "Börsenregeln an der Tafel",
+     "Fertig, wenn jede Tüte ein Ja oder Nein mit Grund hat.",
+     "Die Gruppen vergleichen an der Tafel, die Richterin begründet.",
+     "Börsengericht auf dem Blatt"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hält eine eigene Samentüte hoch: „Darf sie auf die Börse? Warum?“\nFragt: „Warum lohnt sich das Sammeln bei F1 nicht?“\nFragt: „Was passiert mit unseren Tomatensamen in den nächsten Tagen?“\nLässt mit dem Daumen zeigen: „Ich weiß, was auf eine Tüte gehört.“",
+    "kinder": "Prüfen die Tüte: Art, Sorte, Jahr, trocken.\nAntworten: „Die Pflanzen werden anders als die Mutterpflanze.“\nSagen: „Sie müssen trocknen, erst dann in die Tüte.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fertige Samentüten"
+     }
+    ],
+    "kommentar": "Die Kinder wenden die Börsenregeln auf ihr eigenes Produkt an und planen den nächsten Schritt."
+   }
+  ],
+  "material": "Nass (2 Stationen, je 4 Kinder): je 2 reife Tomaten einer samenfesten Sorte (Lehrkraft halbiert), 4 Teelöffel, 2 Teesiebe, 2 Schüsseln Wasser, 4 Teller, Klebeschilder, Stifte\nTrocken (2 Stationen): je 12 trockene Bohnenhülsen, 2 trockene Sonnenblumenköpfe, 6 trockene Tagetesköpfe, 4 Schälchen, Tablett\nTüte (2 Stationen): 4 Quadrate Papier 15 cm (plus Ersatz), Klebestreifen, je ein Schälchen getrocknete Samen mit Schild (Art, Sorte, Jahr) aus der Vorbereitung\nFür jedes Kind: Blatt. Je Gruppe: Prüftüten A bis F (beschriftete Umschläge)\nVorher: etwa eine Woche vorher Tomatensamen waschen und trocknen, Hülsen und Köpfe ausreifen und trocknen lassen; nur eine Sorte je Art verwenden",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: Samen aus reifen Früchten gewinnen und so verpacken, dass man weiß, was drin ist.\n– Frisch ausgewaschene Samen werden nicht eingetütet. Eingefüllt werden die vorbereiteten trockenen Samen.\n\nPrüftüten (Aufschrift auf dem Umschlag, Ergebnis)\n– A: „Tomate, ‚Rote Kugel‘, F1, Erntejahr: dieses Jahr“: Nein, F1.\n– B: „Gartenbohne ‚Saxa‘, Samen noch feucht, dieses Jahr“: Nein, nicht trocken.\n– C: „Kürbis ‚Hokkaido‘, dieses Jahr, trocken“: Ja.\n– D: unbeschrifteter Umschlag: Nein, ohne Angaben.\n– E: „Sonnenblume, ‚Teddybär‘, ohne Jahr“: Nein, Erntejahr fehlt.\n– F: „Erbse ‚Kleine Rheinländerin‘, dieses Jahr, trocken“: Ja.\n– Basis prüft A, C, D, F. Erweitert auch B und E.\n\nTüte falten (Quadrat)\n– 1 Ecke auf Ecke zum Dreieck falten, lange Seite unten.\n– 2 Rechte untere Ecke auf die Mitte der linken Kante legen.\n– 3 Linke untere Ecke auf die Mitte der rechten Kante legen.\n– 4 Oben stehen zwei Spitzen. Vordere nach vorn in die Tasche stecken. Samen einfüllen, hintere darüber falten und mit Klebestreifen schließen.\n\nDifferenzierung\n– Basis: Bildfolge, Wörter zum Abschreiben, vier Prüftüten.\n– Erweitert: Samen zählen und sortieren, Aufbewahrungshinweis, sechs Prüftüten, Sorten-Frage auf dem Blatt.\n– Früher fertig: Zweite Tüte falten oder Sonnenblumenkerne zu Zehnern legen.\n\nSicherheit\n– Nur die Lehrkraft schneidet. Sonnenblumenköpfe können kratzen. Samen nicht probieren.\n– Keine giftigen Samenstände wie Akelei oder Rittersporn verwenden. Nach der Arbeit Hände waschen.\n\nAufbewahren\n– Trockene Tüten kühl, trocken und sicher vor Tieren lagern.\n\nWenn die Zeit knapp wird\n– Station Trocken auf eine Pflanzenart begrenzen, im Gericht nur vier Tüten prüfen.",
+  "sachanalyse": "Selbst Saatgut gewinnen\n– Aus saftigen Früchten wie Tomate oder Gurke wäscht man die Samen im Sieb und trocknet sie [[lkb 52]]\n– Fast trockene Schoten, Hülsen und Fruchtstände werden luftig auf einer flachen Schale ausgebreitet [[lkb 52]]\n– Trockene Samen kommen in Tüten, mindestens mit Erntejahr und Sorte beschriftet, und werden kühl, trocken und tiersicher aufbewahrt [[lkb 52]]\n– Erbsen, Gartenbohnen, Hokkaido-Kürbis, Sonnenblume und Tagetes haben sich bewährt [[lkb 52]]\nSorte und F1\n– Vermehrt man eine samenfeste Sorte untereinander, entstehen wieder Pflanzen mit den Sorteneigenschaften [[lkb 51–52]]\n– Von jeder Art baut man nur eine Sorte an, sonst entstehen nicht definierte Kreuzungen [[lkb 52]]\n– F1-Sorten sind Kreuzungen zweier Elternsorten, aus ihren Früchten lässt sich kein brauchbares Saatgut gewinnen [[lkb 52]]\n– Verpacken in selbst gemachte Tüten fördert Sorgfalt und schließt den Kreis der Pflanzenentwicklung im Kopf [[lkb 52]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass viele Pflanzen Früchte mit Samen haben, können nach Bildern eine Anleitung ausführen, kurze Wörter schreiben und in Gruppen Aufgaben teilen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Früchte und Samen an Beispielen unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "nach einer Bildanleitung arbeiten und den Platz sauber halten",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung vertreten und andere ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Samen kommen aus der Samentüte im Laden.",
+     "b": [
+      "lkb",
+      "50"
+     ]
+    },
+    {
+     "t": "Aus jedem Tomatenkern wächst dieselbe Tomate wie die Mutterfrucht."
+    },
+    {
+     "t": "Samen kann man gleich feucht in die Tüte stecken."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vier oder sechs Prüftüten je nach Lesesicherheit",
+     "art": "diff"
+    },
+    {
+     "t": "Zählen und Sortieren für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Art, Sorte, Erntejahr mit Beispiel an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Trockene Samen eine Woche vorher vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den Stationen sorgfältig und ohne Fruchtreste Samen aus einer reifen Tomate und aus trockenen Hülsen und Köpfen gewinnen.",
+   "Die Schülerinnen und Schüler können für die eigene Samentüte vollständig Art, Sorte und Erntejahr notieren.",
+   "Die Schülerinnen und Schüler können beim Börsengericht mit einem Grund Samentüten als geeignet oder ungeeignet beurteilen.",
+   "Die Schülerinnen und Schüler können am Beispiel einer F1-Tomate mit eigenen Worten erklären, warum man aus ihren Samen nicht dieselbe Sorte bekommt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Werkstattblatt: Samen und Börsengericht",
+   "s": {
+    "titel": "Unsere Saatgutbörse",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Station Nass: Tomate",
+     "text": "1. Samen mit dem Löffel ins Sieb holen.\n2. Unter Wasser reiben, bis der Schleim weg ist.\n3. Auf den Teller streichen, Schild dazu.",
+     "stil": "info"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Station Trocken: Bohne, Sonnenblume, Tagetes",
+     "text": "1. Hülse aufbrechen oder Kopf zerreiben.\n2. Samen von Resten trennen.\n3. Jede Art in ein eigenes Schälchen.",
+     "stil": "info"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Station Tüte: Falten",
+     "text": "1. Quadrat Ecke auf Ecke zum Dreieck falten.\n2. Rechte und linke untere Ecke zur anderen Seite falten.\n3. Vordere Spitze oben in die Tasche stecken.\n4. Erst beschriften, dann füllen und zukleben.",
+     "stil": "info"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Auf die Tüte gehört",
+     "text": "Art · Sorte · Erntejahr",
+     "stil": "merk"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe auf, was auf deine Tüte kommt: Art, Sorte und Erntejahr.",
+     "loesung": "Beispiel: Gartenbohne, Saxa, dieses Jahr",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne einen Samen, den du gewonnen hast, und schreibe den Namen der Pflanze dazu.",
+     "loesung": "Zum Beispiel ein Bohnensamen mit dem Wort Bohne",
+     "z": 4
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Tüte",
+       "Ja oder Nein?",
+       "Weil …"
+      ],
+      [
+       "A",
+       "[Nein]",
+       "[F1]"
+      ],
+      [
+       "B",
+       "[Nein]",
+       "[noch feucht]"
+      ],
+      [
+       "C",
+       "[Ja]",
+       "[trocken, Angaben da]"
+      ],
+      [
+       "D",
+       "[Nein]",
+       "[keine Angaben]"
+      ],
+      [
+       "E",
+       "[Nein]",
+       "[Jahr fehlt]"
+      ],
+      [
+       "F",
+       "[Ja]",
+       "[trocken, Angaben da]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 12,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum lohnt es sich nicht, Samen aus einer F1-Tomate zu sammeln?",
+     "loesung": "Die neuen Pflanzen haben andere Eigenschaften als die Mutterpflanze.",
+     "z": 3,
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum baut man im Saatgutbeet von jeder Art nur eine Sorte an?",
+     "loesung": "Sonst entstehen Kreuzungen zwischen den Sorten.",
+     "z": 3,
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie bewahrst du deine Tüte auf?",
+     "loesung": "kühl, trocken und vor Tieren sicher",
+     "z": 2,
+     "niveau": 2
+    }
+   ]
+  }
+ ]
+}

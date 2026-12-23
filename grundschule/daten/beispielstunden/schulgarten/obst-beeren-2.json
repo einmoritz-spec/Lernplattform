@@ -1,0 +1,723 @@
+{
+ "thema": "schulgarten/obst-beeren",
+ "titel": "Baumschule Klasse 4: Welcher Apfelbaum passt auf unseren Hof?",
+ "kurz": "In Beratungsgesprächen wählen die Kinder Baumform, Apfelsorte und Befruchtersorte passend zu Platz, Wartezeit und Ferien.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Bestäubung als Voraussetzung der Frucht beschreiben und Obstbäume begründet für einen Standort auswählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "komplexere Kreisläufe im Garten, wie die Entwicklung vom Samen, über Keimung, Wachstum, Blütenbildung, Bestäubung zur Frucht/zum Samen beschreiben"
+   }
+  },
+  "kinderziel": "Heute beraten wir wie in einer Baumschule, welcher Apfelbaum zu welchem Wunsch passt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Blütenspiel",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Apfelbaum ohne zweite Sorte in der Nähe keine Äpfel trägt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "am Bild aus zwei Farben: „Der Apfel braucht Pollen von einer anderen Sorte.“",
+     "erw": "und dabei Biene, Pollen und Befruchtersorte in eine richtige Reihenfolge bringen"
+    },
+    "quelle": {
+     "id": "th26-sg-4",
+     "t": "komplexere Kreisläufe im Garten, wie die Entwicklung vom Samen, über Keimung, Wachstum, Blütenbildung, Bestäubung zur Frucht/zum Samen beschreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem abgesteckten Platz",
+     "mass": "anschaulich",
+     "inhalt": "den Platzbedarf von Spindel und Hochstamm",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Hineinstellen der Gruppe in das kleine und das große Feld",
+     "erw": "und abschätzen, wie viele Spindeln auf die Fläche eines Hochstamms passen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Beratungsteam mit dem Katalog",
+     "mass": "passend zum Auftrag",
+     "inhalt": "eine Baumform, eine Sorte und ihre Befruchtersorte",
+     "op": "empfehlen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zu einer einfachen Auftragskarte mit den Zeichen im Katalog",
+     "erw": "zu einer Auftragskarte mit mehreren Bedingungen, mit zwei möglichen Lösungen zum Abwägen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Kundin oder Kunde",
+     "mass": "genau",
+     "inhalt": "eine Empfehlung am eigenen Auftrag",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Feldern Platz, Wartezeit, Erntezeit und Befruchter",
+     "erw": "und eine begründete Rückfrage stellen, wenn ein Punkt nicht passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Urteil für die eigene Schule",
+     "mass": "mit zwei Gründen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man heute Spindel oder Hochstamm pflanzen sollte"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich wähle …, weil …“",
+     "erw": "mit Abwägung: was nützt uns bald und was nützt den Kindern in vielen Jahren"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Apfelrätsel",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt die Geschichte „Der einsame Apfelbaum“ (Wortlaut in den Notizen) und zeichnet ihn an die Tafel.\nFragt: „Er blüht wie verrückt und trägt nichts. Warum?“\nSammelt die Vermutungen ungeprüft an der Tafel und stellt die Frage der Stunde: Welchen Apfelbaum sollen wir empfehlen?",
+    "kinder": "Hören zu.\nVermuten zu zweit: „Er hat zu wenig Wasser“, „Ihm fehlen die Bienen.“\nNennen ihre Vermutung und hören die anderen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelzeichnung Apfelbaum"
+     }
+    ],
+    "kommentar": "Ein Baum, der blüht und doch nichts trägt, widerspricht der Erwartung. Die Vermutungen werden später im Spiel geprüft."
+   },
+   {
+    "phase": "Blütenspiel: Der Weg des Pollens",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt an 16 Kinder Papierblüten mit je zwei Pollenpunkten, an 8 Kinder die Rolle Biene.\nRunde 1: Alle Blüten rot. Regel: „Die Biene nimmt einen Punkt und bringt ihn zu einer anderen Blüte. Einen Apfel (Karte) gibt es nur, wenn der Punkt eine andere Farbe hat.“\nFragt nach 1 Minute: „Wie viele Äpfel?“\nRunde 2: 8 Blüten werden gelb, mit neuen Punkten. Erklärt danach das Wort Befruchtersorte.",
+    "kinder": "Stellen sich als Baum auf oder sind Bienen.\nBienen tragen Punkte von Blüte zu Blüte. Keine Blüte hebt die Apfelkarte.\nAntworten: „Kein einziger, alle sind gleich.“\nSpielen noch einmal, viele Blüten heben die Apfelkarte, und sagen: „Jetzt kommt Pollen von der anderen Sorte.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "16 Blütenkarten, rote und gelbe Klebepunkte, 16 Apfelkarten"
+     }
+    ],
+    "kommentar": "Die Regel macht die Fremdbestäubung als Bedingung erlebbar. Runde 1 und 2 unterscheiden sich nur in einer Sache, daraus folgt die Erklärung."
+   },
+   {
+    "phase": "Abschreiten: 4 und 50 Quadratmeter",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Steckt mit vier Stöcken und Seil ein Quadrat von 2 m mal 2 m und eines von 7 m mal 7 m ab.\nSagt: „So viel Platz braucht eine Spindel, so viel ein Hochstamm. Stellt euch hinein.“\nFragt: „Wie viele kleine Felder passen ungefähr in das große?“ und lässt vier Kinder mit Schritten prüfen.\nZeigt an der Hauswand oder einem Fenster, wie hoch 3 m sind.",
+    "kinder": "Messen die Seiten mit dem Maßband mit.\nStehen erst zu viert im kleinen, dann alle im großen Feld.\nSchätzen und zählen: „Ungefähr 12.“\nSchauen an der Wand hoch und vergleichen mit über 10 m: „So hoch wie ein Haus.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Maßbänder, 8 Stöcke, 2 Seile (8 m und 28 m)"
+     }
+    ],
+    "kommentar": "Die Zahlen 4 m² und 50 m² bekommen eine Körpererfahrung. Das Gehen nach draußen ersetzt eine eigene Bewegungspause.",
+    "auftrag": [
+     "10 Minuten",
+     "Stellt euch in beide Felder und schätzt, wie oft das kleine ins große passt.",
+     "Ganze Klasse, in Vierergruppen",
+     "Maßband, Stöcke",
+     "Fertig, wenn jede Gruppe eine Schätzung mit Grund gesagt hat.",
+     "Vier Kinder legen das kleine Seil Feld für Feld ins große.",
+     "Platzvergleich"
+    ]
+   },
+   {
+    "phase": "Katalog und Rollen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet 12 Paare. 6 Paare sind zuerst Baumschule, 6 Paare Kundschaft.\nGibt allen den Katalog und erklärt die Zeichen: ☀ Ernte in den Sommerferien, ✔ wenig krank.\nFragt am Beispiel: „Ich will im Oktober ernten. Welche Sorte? Wen braucht sie daneben?“",
+    "kinder": "Setzen sich als Team gegenüber.\nSuchen im Katalog die Zeichen.\nAntworten: „Pinova, sie braucht Pilot.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der gemeinsame Probelauf entlastet die Beratung und klärt die Befruchtersorte an einem Fall."
+   },
+   {
+    "phase": "Beratung, Runde 1",
+    "min": 18,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Kundschaft eine Auftragskarte 1, 2 oder 3 (jede Nummer zweimal) und jeder Baumschule den Bestellzettel.\nSagt: „Die Kundschaft liest ihren Wunsch, die Baumschule fragt nach. Dann wird bestellt und geprüft.“\nHört zu und fragt: „Welche Zeile im Katalog sagt das?“\nLenkt Schnelle zur Profi-Frage auf dem Zettel.",
+    "kinder": "Kundschaft spielt ihren Auftrag vor, Baumschule stellt Rückfragen: „Wie viel Platz?“\nBaumschule wählt Baumform, Sorte, Befruchtersorte und schreibt den Grund.\nKundschaft hakt Platz, Wartezeit, Erntezeit und Befruchter ab oder fragt nach.\nÄndern den Zettel, bis alles passt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kundschaft hat ein echtes Prüfkriterium, deshalb wird die Empfehlung begründet und nicht geraten.",
+    "auftrag": [
+     "15 Minuten",
+     "Beratet eure Kundschaft und füllt den Bestellzettel aus.",
+     "Zwei Paare: Baumschule und Kundschaft",
+     "Katalog, Zeichen, Lehrkraft fragen",
+     "Fertig, wenn die Kundschaft alle vier Haken gesetzt hat.",
+     "Kundschaft prüft gegen ihre Karte.",
+     "Bestellzettel"
+    ]
+   },
+   {
+    "phase": "Beratung, Runde 2: Rollentausch",
+    "min": 16,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Tauscht die Rollen und gibt Karte 4, 5 oder 6. Wer beraten hat, ist jetzt Kundschaft.\nSagt: „Diesmal darf die Kundschaft eine schwierige Rückfrage stellen.“\nFragt Paare mit Karte 5: „Darf hier eine Ferienernte sein?“",
+    "kinder": "Wechseln die Plätze und lesen den neuen Auftrag.\nBeraten selbstständiger und nutzen die eigenen Erfahrungen aus Runde 1.\nStellen Rückfragen wie „Wird der Baum in 10 Jahren noch wachsen?“\nHaken ab und unterschreiben mit ihren Namen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Im zweiten Durchgang kennen die Kinder den Katalog und können sicherer begründen. Die Aufgaben 4 bis 6 sind neu, Abschreiben hilft nicht.",
+    "auftrag": [
+     "14 Minuten",
+     "Beratet den neuen Auftrag und prüft ihn.",
+     "Zwei Paare mit getauschten Rollen",
+     "Katalog und die Erfahrung aus Runde 1",
+     "Fertig, wenn alle vier Haken gesetzt sind.",
+     "Kundschaft prüft, bei Zweifel die Lehrkraft.",
+     "Zweiter Bestellzettel"
+    ]
+   },
+   {
+    "phase": "Baumschulrat",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Lässt zwei Paare mit derselben Auftragsnummer ihre Bestellung vorstellen.\nFragt: „Zwei Lösungen für denselben Auftrag. Geht das?“",
+    "kinder": "Stellen Sorte, Baumform und Grund vor.\nAntworten: „Ja, wenn alle vier Punkte passen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bestellzettel der Gruppen"
+     }
+    ],
+    "kommentar": "Gleiche Aufträge mit verschiedenen Lösungen zeigen, dass mehrere Wahlen richtig sein können, solange sie begründet sind."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Kommt zum einsamen Baum zurück: „Was würdet ihr seinem Besitzer raten?“\nFragt: „Spindel oder Hochstamm für unsere Schule? Schreibt einen Satz mit zwei Gründen.“\nLässt Punkte kleben: „Ich kann eine Sorte mit Grund empfehlen.“",
+    "kinder": "Antworten: „Er braucht eine andere Apfelsorte in der Nähe.“\nSchreiben den Satz auf einen kleinen Zettel, zum Beispiel „Hochstamm, weil er über 80 Jahre alt wird und die nächsten Kinder ernten.“\nKleben einen Punkt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe, 24 Klebepunkte, 24 Zettel"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Rätsel schließt den Bogen. Die Schulfrage verlangt, Zeit und Platz gegeneinander abzuwägen."
+   }
+  ],
+  "material": "Je Kind: Katalog; je Beratungspaar ein Bestellzettel (pro Runde 6, zusammen 12, plus 2 Ersatz); Blatt Auftragskarten 2 mal, zerschnitten: Karten 1 bis 3 für Runde 1, Karten 4 bis 6 für Runde 2, je zweimal\nBlütenspiel: 16 Blütenkarten (rot, auf der Rückseite gelb), je 40 rote und gelbe Klebepunkte, 16 Apfelkarten\nDraußen: 2 Maßbänder, 8 Stöcke, Seil 8 m und Seil 28 m\nTafel, Zielscheibe, 24 Klebepunkte, 24 kleine Zettel, Timer\nBasis: Aufträge mit ★ und die Zeichen im Katalog; Erweitert: Aufträge mit ★★ und die Profi-Frage",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: eine Pflanzentscheidung mit vier Prüfpunkten begründen: Platz, Wartezeit, Erntezeit, Befruchtersorte.\n– Die Sortentabelle ist eine Auswahl für Schulgärten. Ob die Sorten am Standort passen, sagen Baumschule oder Obst- und Gartenbauverein.\n– Der Katalog nennt für jede Sorte eine Befruchtersorte. Im Spiel und Rollenspiel gilt nur diese Angabe.\n\nText zum Vorlesen: Der einsame Apfelbaum\n– „Am Ende des Feldwegs steht ein Apfelbaum. Er ist gesund. Im Frühling ist er weiß vor Blüten, die Bienen summen. Sonst wächst weit und breit kein Apfelbaum. Im Herbst kommt Tarek mit dem Korb. Er sucht und sucht. Kein einziger Apfel hängt am Baum.“\n\nBlütenspiel\n– 16 Blüten stehen im Kreis, 8 Bienen dazwischen. Jede Blüte hat zwei Punkte in ihrer Farbe.\n– Biene: nimmt einen Punkt, klebt ihn auf die Hand oder die Blütenkarte einer anderen Blüte.\n– Blüte: hebt die Apfelkarte, sobald ein Punkt anderer Farbe auf ihr klebt.\n– Runde 1 alle rot: kein Apfel. Runde 2 acht rot, acht gelb im Wechsel: Äpfel.\n– Das Spiel vereinfacht: In echt ist der Pollen unsichtbar, und die Biene sammelt Futter, sie bestäubt nebenbei.\n\nLösungen der Aufträge (Beispiele, andere passende Wahlen gelten)\n– 1: Spindel, Topaz mit Rubinola (auch Rubinola mit Pinova)\n– 2: Spindel, Pinova mit Pilot\n– 3: Hochstamm, Topaz mit Rubinola oder Pinova mit Pilot\n– 4: Spindel, Topaz mit Rubinola, Rubinola mit Pinova oder Pinova mit Pilot\n– 5: Spindel, Klarapfel mit James Grieve\n– 6: Hochstamm, Pinova mit Pilot\n\nDifferenzierung\n– Basis: Karten mit ★ (in jeder Runde bekommen stärkere Paare die ★★-Karten), nach Zeichen suchen, Satzanfang „Wir empfehlen …, weil …“.\n– Erweitert: Karten mit ★★, mehrere passende Lösungen, Profi-Frage.\n– Sprache: Spindel, Hochstamm, Sorte, Pollen und Befruchtersorte mit Skizze an die Tafel.\n– Früher fertig: einen eigenen Auftrag erfinden und mit der Kundschaft durchspielen.\n– Ungerade Zahl: ein Dreierteam mit einem Kind als Prüferin oder Prüfer.\n\nSicherheit\n– Draußen nur im sichtbaren Bereich. Seile flach legen, Stöcke nicht in Gesichtshöhe tragen.\n– Die Klebepunkte gehören auf Karte oder Handrücken, nicht ins Gesicht.\n\nWenn die Zeit knapp wird\n– Nur eine Runde Blütenspiel mit zwei Farben.\n– Runde 2 mit den Karten 4 und 5 und ohne Baumschulrat.",
+  "sachanalyse": "Bestäubung und Sortenwahl\n– Äpfel sind auf Fremdbestäubung angewiesen, sonst entwickeln sie keine Früchte [[lkb 99]]\n– Meist stehen im Umkreis von 300 m weitere Apfelbäume, sonst braucht man mehrere Sorten, die sich gegenseitig Pollen spenden [[lkb 99]]\n– Für Gärten ohne Pflanzenschutzmittel eignen sich wenig pilzanfällige Sorten [[lkb 99]]\n– Fällt die Haupternte in die Sommerferien, kann an der Schule niemand ernten [[lkb 97–98]]\nBaumformen\n– Spindelbüsche werden bis 3 m hoch, tragen nach 2 bis 3 Jahren und spielen im kleinen Hausgarten die wichtigste Rolle [[lkb 98]]\n– Hochstämme auf stark wachsenden Unterlagen bringen die erste bescheidene Ernte frühestens nach 10 Jahren [[lkb 97–98]]\n– Eine Spindel braucht etwa 4 m² Platz und wird rund 25 Jahre alt, ein stark wachsender Baum braucht etwa 50 m² und wird über 80 Jahre alt [[lkb 99]]\n– Die Spindel braucht immer einen Pfahl, der stark wachsende Baum steht nach 5 Jahren fest [[lkb 99]]\nObstbäume in der Schule\n– Abschlussklassen setzen oft einen Jahrgangsbaum, meist einen Obstbaum [[lkb 97–98]]\n– Pflanzzeit ist in der Regel der Herbst [[lkbm 4.16]] [[lkb 99]]",
+  "lernvoraussetzungen": "Die Kinder kennen Äpfel und wissen, dass Bienen Blüten besuchen. Tabellen lesen sie mit etwas Übung. Mit dem Quadratmeter haben sie noch wenig anschauliche Erfahrung. Gespräche in Rollen zu führen, ist für einige ungewohnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Angaben in einer Tabelle finden",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "wissen, dass aus Blüten Früchte werden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Meinung mit weil begründen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Längen in Metern schätzen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein einzelner Apfelbaum trägt allein Früchte.",
+     "b": [
+      "lkb",
+      "98–99"
+     ]
+    },
+    {
+     "t": "Obstbäume pflanzt man am besten im Frühling nach dem Austrieb.",
+     "b": [
+      "lkb",
+      "99"
+     ]
+    },
+    {
+     "t": "Ein großer Baum ist immer die bessere Wahl."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Aufträge nach Schwierigkeit mit ★ und ★★ verteilen",
+     "art": "diff"
+    },
+    {
+     "t": "Zeichen für Ferienernte und wenig krank im Katalog",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Skizze an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Felder und Spielkarten vorher vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Blütenspiel mit eigenen Worten erklären, warum ein Apfelbaum ohne zweite Sorte in der Nähe keine Äpfel trägt.",
+   "Die Schülerinnen und Schüler können auf dem abgesteckten Platz anschaulich den Platzbedarf von Spindel und Hochstamm vergleichen.",
+   "Die Schülerinnen und Schüler können als Beratungsteam mit dem Katalog passend zum Auftrag eine Baumform, eine Sorte und ihre Befruchtersorte empfehlen.",
+   "Die Schülerinnen und Schüler können als Kundin oder Kunde genau eine Empfehlung am eigenen Auftrag prüfen.",
+   "Die Schülerinnen und Schüler können im Urteil für die eigene Schule mit zwei Gründen begründen, warum man heute Spindel oder Hochstamm pflanzen sollte."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Baumschul-Katalog",
+   "s": {
+    "titel": "Baumschul-Katalog",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Zwei Baumformen**"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "Spindel",
+       "Hochstamm"
+      ],
+      [
+       "Höhe",
+       "bis 3 m",
+       "über 10 m"
+      ],
+      [
+       "Platz",
+       "4 m²",
+       "ca. 50 m²"
+      ],
+      [
+       "erste Äpfel nach",
+       "2 bis 3 Jahren",
+       "10 Jahren"
+      ],
+      [
+       "wird alt",
+       "ca. 25 Jahre",
+       "über 80 Jahre"
+      ],
+      [
+       "Pflege",
+       "regelmäßig schneiden",
+       "etwa alle 5 Jahre verjüngen"
+      ],
+      [
+       "Pfahl",
+       "braucht immer einen",
+       "nach 5 Jahren standfest"
+      ],
+      [
+       "Ernte",
+       "vom Boden aus",
+       "Apfelpflücker oder Leiter"
+      ],
+      [
+       "gut für",
+       "Essen frisch",
+       "Saft und Mus"
+      ]
+     ],
+     "zl": 9,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "breiten": "inhalt",
+     "linien": "alle"
+    },
+    {
+     "typ": "text",
+     "text": "**Fünf Sorten**   ☀ Ernte in den Sommerferien   ✔ wenig krank"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Sorte",
+       "Ernte",
+       "Zeichen",
+       "schmeckt bis",
+       "braucht Pollen von"
+      ],
+      [
+       "Klarapfel",
+       "Juli",
+       "☀",
+       "Juli",
+       "James Grieve"
+      ],
+      [
+       "James Grieve",
+       "August",
+       "☀",
+       "September",
+       "Klarapfel"
+      ],
+      [
+       "Topaz",
+       "September",
+       "✔",
+       "Januar",
+       "Rubinola"
+      ],
+      [
+       "Rubinola",
+       "September",
+       "✔",
+       "Januar",
+       "Pinova"
+      ],
+      [
+       "Pinova",
+       "Oktober",
+       "✔",
+       "Januar",
+       "Pilot"
+      ]
+     ],
+     "zl": 6,
+     "sp": 5,
+     "kopf": true,
+     "zh": 10,
+     "breiten": "gleich",
+     "linien": "alle"
+    },
+    {
+     "typ": "text",
+     "text": "Pilot ist eine weitere Apfelsorte. Wir tun so, als stünde kein anderer Apfelbaum in der Nähe."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Bestellzettel",
+   "s": {
+    "titel": "Unser Bestellzettel",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Auftrag Nummer:** ........   **Kundschaft:** ..............................................."
+    },
+    {
+     "typ": "text",
+     "text": "**Unsere Empfehlung**"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Baumform",
+       ""
+      ],
+      [
+       "Sorte",
+       ""
+      ],
+      [
+       "Befruchtersorte",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11,
+     "breiten": "gleich",
+     "linien": "alle"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wir empfehlen das, weil …",
+     "loesung": "Beispiel zu Auftrag 1: Die Spindel braucht wenig Platz und trägt bald. Topaz wird im September reif und ist wenig krank. Rubinola spendet den Pollen.",
+     "niveau": 0,
+     "z": 4,
+     "lin": ""
+    },
+    {
+     "typ": "text",
+     "text": "**Die Kundschaft prüft und hakt ab:**"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Platz",
+       "Wartezeit",
+       "Erntezeit",
+       "Befruchter"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 12,
+     "breiten": "gleich",
+     "linien": "alle"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Profi: Ihr pflanzt heute. Was bringt euch in 10 Jahren die Spindel, was der Hochstamm?",
+     "loesung": "Die Spindel trägt dann schon viele Jahre und wird etwa 25 Jahre alt. Der Hochstamm beginnt erst zu tragen, wird aber über 80 Jahre alt.",
+     "niveau": 3,
+     "z": 4,
+     "lin": ""
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Auftragskarten",
+   "s": {
+    "titel": "Auftragskarten (zum Zerschneiden)",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "1 Familie Yildiz (★)",
+     "text": "Wir haben wenig Platz: nur zwei kleine Felder. Wir wollen bald ernten, und zwar im September. Wir wollen nicht spritzen.",
+     "stil": "rahmen",
+     "align": "links"
+    },
+    {
+     "typ": "kasten",
+     "titel": "2 Hort Sonnenschein (★)",
+     "text": "Unser Platz ist klein. Wir ernten im Oktober und wollen die Äpfel noch im Januar essen.",
+     "stil": "rahmen",
+     "align": "links"
+    },
+    {
+     "typ": "kasten",
+     "titel": "3 Herr Nowak (★★)",
+     "text": "Ich habe eine große Wiese. Meine Enkelin soll noch als Oma Äpfel von diesem Baum essen. Ich will Saft pressen und warte gern. Ernte nicht in den Sommerferien.",
+     "stil": "rahmen",
+     "align": "links"
+    },
+    {
+     "typ": "kasten",
+     "titel": "4 Schule am Park (★★)",
+     "text": "Die Kinder sollen vom Boden aus pflücken und bald ernten. Niemand ist in den Sommerferien da. Die Äpfel sollen bis Januar schmecken.",
+     "stil": "rahmen",
+     "align": "links"
+    },
+    {
+     "typ": "kasten",
+     "titel": "5 Frau Schmidt (★)",
+     "text": "Ich bin den ganzen Sommer zu Hause und möchte schon im Juli Äpfel essen. Mein Platz ist klein.",
+     "stil": "rahmen",
+     "align": "links"
+    },
+    {
+     "typ": "kasten",
+     "titel": "6 Dorfverein (★★)",
+     "text": "Wir pflanzen einen Jahrgangsbaum auf unsere große Wiese. Er soll über 80 Jahre stehen. Geerntet wird beim Fest im Oktober.",
+     "stil": "rahmen",
+     "align": "links"
+    }
+   ]
+  }
+ ]
+}

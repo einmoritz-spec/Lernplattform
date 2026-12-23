@@ -1,0 +1,336 @@
+{
+ "thema": "werken/planen-orientierungshilfen",
+ "titel": "Bauen ohne ein Wort: Die Reihe der halbfertigen Raschelboxen",
+ "kurz": "Die Kinder ordnen halbfertige Boxen, erfinden Bildzeichen dazu und bauen eine Raschelbox, indem sie selbst an der Reihe nachschauen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Original, Methodische Reihe und Piktogramme bei der Arbeitsausführung nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "Orientierungshilfen (Original, Methodische Reihe – auch digital, Piktogramme, technische Skizze) bei der Arbeitsausführung nutzen."
+   }
+  },
+  "kinderziel": "Heute baue ich eine Raschelbox und schaue selbst nach, wie es weitergeht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den sechs Zwischenstufen der Raschelbox",
+     "mass": "gemeinsam",
+     "inhalt": "die Arbeitsstufen in die richtige Reihenfolge",
+     "op": "bringen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit Start und Original an ihren festen Plätzen",
+     "erw": "mit der Begründung, warum eine Stufe nicht früher kommen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an jeder Zwischenstufe",
+     "mass": "passend",
+     "inhalt": "ein selbst gezeichnetes Bildzeichen für den Arbeitsschritt",
+     "op": "zuordnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Auswahl aus gezeigten Gesten: malen, knicken, kleben, füllen",
+     "erw": "mit einem eigenen Zeichenstreifen aller Zeichen in der richtigen Folge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Methodischen Reihe",
+     "mass": "Schritt für Schritt",
+     "inhalt": "eine Raschelbox",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit der eigenen Box, die nach jedem Schritt neben die passende Stufe gehalten wird",
+     "erw": "nur nach dem eigenen Zeichenstreifen und mit dem Vergleich am Original erst am Ende"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "Orientierungshilfen (Original, Methodische Reihe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "durch den Vergleich mit Zwischenstufe oder Original",
+     "mass": "an einem Merkmal",
+     "inhalt": "die eigene Box",
+     "op": "prüfen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragen „Sieht es gleich aus? Was fehlt?“",
+     "erw": "mit der Nennung der Stufe, an der ein Unterschied entstanden ist"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "ausgeführte Arbeitsschritte kontrollieren und Fehler korrigieren"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Geheimnisbox",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Schüttelt die fertige Box hinter dem Rücken: „Was hört ihr?“\nGibt sie herum. Jedes Kind darf kurz schütteln.\nFragt: „Wie ist diese Box entstanden? Was hat jemand zuerst gemacht?“\nNennt das Ziel: „Heute baut jeder eine Raschelbox. Die Anleitung dafür hat keine Wörter. Sie steht in Stücken im Raum.“",
+    "kinder": "Hören und raten: „Steine!“, „Perlen!“\nBefühlen die Box und vermuten: „Sie ist gefaltet“, „Da klebt etwas“.\nSehen die unfertigen Boxen auf den Tischen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine fertige Raschelbox (Original)"
+     }
+    ],
+    "kommentar": "Das Rascheln weckt die Frage nach dem Innenleben und damit nach der Reihenfolge: Die Perlen müssen hinein, bevor alles zu ist."
+   },
+   {
+    "phase": "Museumsgang an der Reihe",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stummer Impuls",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hat zwei Tischreihen mit je sechs Zwischenstufen aufgebaut, durcheinander.\nRegel: „Geht im Kreis, schaut genau, fasst nichts an, sprecht nicht.“ Die eine Hälfte geht zu Reihe A, die andere zu Reihe B (3 Minuten).\nGibt im Halbkreis sechs Kindern je eine Stufe aus Reihe A: „Stellt euch so auf, wie die Box wächst.“ Die anderen zeigen mit dem Daumen, ob sie einverstanden sind.\nFragt: „Kann das Füllen auch nach dem Zumachen kommen?“ Lässt sechs andere Kinder Reihe B ordnen.",
+    "kinder": "Betrachten die Stufen still.\nSechs Kinder stellen sich in eine Reihe, die anderen begründen: „Erst malen, weil die Pappe noch flach ist.“\nAntworten: „Nein, dann kommen die Perlen nicht mehr rein.“\nOrdnen Reihe B ohne Hilfe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Zwischenstufen (2 Reihen)"
+     }
+    ],
+    "kommentar": "Echte Stücke zum Vergleichen sind anschaulicher als Bilder. Weil die Kinder selbst ordnen, denken sie den Bauweg durch, bevor sie bauen.",
+    "auftrag": [
+     "3 Minuten gehen, 7 Minuten ordnen",
+     "Schaut die Stufen still an und ordnet sie dann.",
+     "Allein gehen, gemeinsam ordnen",
+     "Original und Start",
+     "Fertig, wenn beide Reihen in Ordnung stehen.",
+     "Jede Stufe hat etwas mehr als die davor.",
+     "Zwei geordnete Reihen"
+    ]
+   },
+   {
+    "phase": "Zeichen erfinden",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder der sechs Gruppen eine Stufennummer und zwei Karten (eine je Reihe).\n„Malt ein Zeichen, das zeigt, was hier getan wird. Keine Buchstaben.“\nFragt: „Versteht das Nachbarkind dein Zeichen?“ Lässt die Karten zur Stufe legen.\nGibt den Erweitert-Kindern den Zeichenstreifen mit sechs Feldern.",
+    "kinder": "Einigen sich auf ein Zeichen, zum Beispiel Perlen für „füllen“.\nJe zwei Kinder malen eine Karte.\nLegen die Karte vor ihre Stufe in beiden Reihen.\nErweitert-Kinder malen die sechs Zeichen klein in ihren Streifen ab, sobald die Karten liegen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Zeichenkarten A6, Stifte, Zeichenstreifen"
+     }
+    ],
+    "kommentar": "Ein eigenes Zeichen zwingt, den Schritt auf das Wesentliche zu bringen. Die Kinder verstehen Piktogramme besser, die sie selbst gefunden haben.",
+    "auftrag": [
+     "5 Minuten",
+     "Malt das Zeichen für eure Stufe.",
+     "Vierergruppe, je zwei Kinder eine Karte",
+     "Die Stufe selbst und die Stufe davor",
+     "Fertig, wenn an beiden Reihen die Karte liegt.",
+     "Das Nachbarkind sagt, was das Zeichen bedeutet.",
+     "Bildzeichen"
+    ]
+   },
+   {
+    "phase": "Boxen bauen",
+    "min": 15,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Kind einen Zuschnitt, Stifte und Klebestift. Die 8 Perlen holt sich jedes Kind erst an Stufe 5.\nRegel: „Nach jedem Schritt vergleichst du.“ Basis hält die Box neben die Stufe in der Reihe; Erweitert arbeitet mit dem Zeichenstreifen am Platz.\nAchtet auf das Schmücken: nach 4 Minuten ist Schluss.\nHilft beim Kleben: „Drück und zähl langsam bis 20.“",
+    "kinder": "Schmücken den flachen Zuschnitt.\nKnicken alle Rillen nach innen vor, erst die geraden, dann die Bögen.\nKleben die Lasche, klappen ein Ende zu, füllen 8 Perlen ein.\nKlappen das zweite Ende zu und setzen auf jedes Ende einen Klebepunkt.\nWer fertig ist, hilft einem Kind mit Worten beim Finden der nächsten Stufe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Zuschnitt, Klebestift, Stifte, 8 Perlen, 2 Klebepunkte"
+     },
+     {
+      "typ": "frei",
+      "name": "Reihe A und B"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Reihe steht die ganze Zeit als Lehrerin im Raum. Wer unsicher ist, geht hin und schaut, statt auf Hilfe zu warten.",
+    "auftrag": [
+     "15 Minuten",
+     "Baue deine Raschelbox und vergleiche nach jedem Schritt.",
+     "Allein",
+     "Methodische Reihe, Zeichen, Original",
+     "Fertig, wenn die Box raschelt und nichts herausfällt.",
+     "Halte sie neben Stufe 6: gleich?",
+     "Raschelbox"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "„Alle schütteln einmal. Still!“\nFragt: „An welcher Stufe hast du etwas gemerkt oder verbessert?“\nLegt die Reihe mit den Zeichen in die Mitte und vertauscht Stufe 5 und 6: „Was stimmt nicht?“\nJedes Kind zeigt auf eines von drei Gesichtern: „Die Reihe hat mir geholfen.“ Sammelt Boxen mit Namen ein oder gibt sie mit.",
+    "kinder": "Schütteln ihre Box und horchen auf das Signal zum Stillsein.\nErzählen: „Bei mir war die Lasche noch offen.“\nStellen die Reihenfolge richtig und begründen: „Erst füllen, dann zu.“\nZeigen auf ein Gesicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Reihe mit Zeichenkarten, drei Gesichterkarten"
+     }
+    ],
+    "kommentar": "Der vertauschte Schritt prüft, ob die Reihenfolge verstanden ist. Die Gesichter fragen nach dem Nutzen der Hilfe, nicht nach Schönheit."
+   }
+  ],
+  "material": "Zuschnitte für die Kissenschachtel aus Fotokarton oder Kraftkarton (250 bis 300 g/m²), vorgerillt: 24 für die Kinder, 13 für Reihen und Original, 5 Ersatz, zusammen 42 (Maße in den Notizen)\nJe Kind: Klebestift, Buntstifte, 8 Holzperlen (etwa 1 cm), 2 Klebepunkte; Perlen an zwei Stellen in Schalen neben den Reihen\nZwei Reihen mit je 6 Stufen: 1 flacher Zuschnitt, 2 Zuschnitt geschmückt, 3 alle Rillen geknickt und wieder geöffnet, 4 Lasche geklebt, 5 ein Ende zu und 8 Perlen darin, 6 beide Enden zu mit Klebepunkten\nOriginal: eine fertige Box für den Anfang\nBildzeichen: 12 Karten A6, für Erweitert je ein Zeichenstreifen (Papierstreifen 30 cm × 6 cm mit sechs Feldern)\nReflexion: drei Gesichterkarten (lacht, gerade, traurig)",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder lernen, sich an Zwischenstufen und Zeichen selbst zu orientieren. Die Box ist der Anlass.\n– Keine gesprochene Schrittanleitung geben. Auf die Frage „Was jetzt?“ antworten: „Schau bei der Reihe.“\nZuschnitt (vorher ausschneiden)\n– Rechteck 17,5 cm breit, 12 cm hoch. Senkrechte Rillen bei 8 cm und bei 16 cm, rechts bleibt die Klebelasche von 1,5 cm.\n– Oben und unten über jedem 8-cm-Feld zwei Bögen von Ecke zu Ecke, je 1,5 cm hoch: einer nach außen (ausschneiden), einer nach innen (rillen). Eine CD (12 cm) passt als Schablone.\n– Rillen mit leerem Kugelschreiber oder Falzbein kräftig nachziehen.\nBauen und Stufen\n– Klebstoff nur auf die schmale Lasche. Erst schmücken, dann kleben.\n– Zum Zumachen nacheinander beide Bögen eines Endes nach innen drücken.\nDifferenzierung\n– Basis: geht nach jedem Schritt zur Reihe und hält die eigene Box daneben; Zuschnitt mit farbig nachgezogenen Rillen.\n– Erweitert: nimmt den Zeichenstreifen an den Platz und darf erst am Ende mit dem Original vergleichen. Bei Unsicherheit ist die Reihe trotzdem erlaubt.\nSicherheit\n– Perlen bleiben in der Schale und in der Box, nicht in Mund, Nase oder Ohr. Heruntergefallene Perlen gleich aufheben, sonst rutscht man.\nVorher ausprobieren\n– Eine Box aus dem gewählten Karton bauen: Die Enden müssen halten, die Perlen dürfen beim Schütteln nicht herausfallen.\nWenn die Zeit knapp wird\n– Nur eine Reihe ordnen lassen und die zweite fertig hinstellen; Schmücken auf zwei Minuten kürzen.",
+  "sachanalyse": "Planen in Klasse 1/2\n– In Klasse 1/2 werden die Handlungsschritte sichtbar gemacht und die Arbeitsschritte mit passenden Bildsymbolen geplant [[swk 7, 11]]\n– Zur Organisation gehört, den Arbeitsplatz einzurichten, Werkzeuge bereitzulegen und den Arbeitsschutz zu beachten [[swk 7, 11]]\nOrientierungshilfen\n– Original, Methodische Reihe, Piktogramme und technische Skizze sind Hilfen, die Kinder der Schuleingangsphase bei der Arbeit nutzen [[lpwe26 11]]\n– Später dienen Methodische Reihen auch zur Selbstkontrolle [[lpwe26 14]]\nFertigen\n– Eine Fertigungsaufgabe endet damit, das Objekt zu testen und nach vorgegebenen Kriterien zu reflektieren [[swk 37]]\n– Beim Fertigen sollen feinmotorische Fertigkeiten und Fähigkeiten wachsen [[swk 37]]\n– Am Anfang stehen ein lebensweltlicher Bezug und das Benennen des Objekts, dann wird die Aufgabe besprochen [[swk 37]]\n– Zum Fertigen gehört, sorgfältig und genau nach Plan zu arbeiten [[swk 37]]",
+  "lernvoraussetzungen": "Die Kinder können mit dem Klebestift kleben und an einer vorbereiteten Linie knicken. Bildzeichen kennen sie aus dem Schulalltag. Eine Arbeit ohne gesprochene Schritte ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dinge nach dem, was schon fertig ist, vergleichen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "an einer Rille knicken und mit Klebestift kleben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "warten, bis ein Kind an der Reihe fertig geschaut hat",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ich fange einfach an zu bauen.",
+     "b": [
+      "swk",
+      22
+     ]
+    },
+    {
+     "t": "Die Reihenfolge ist egal, Hauptsache, am Ende ist alles dran."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Farbig nachgezogene Rillen und Vergleich nach jedem Schritt",
+     "art": "diff"
+    },
+    {
+     "t": "Zeichenstreifen und Vergleich erst am Ende",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter knicken, kleben, füllen, zumachen mit Geste zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zuschnitte rillen und zwei Reihen vorher bauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den sechs Zwischenstufen der Raschelbox gemeinsam die Arbeitsstufen in die richtige Reihenfolge bringen.",
+   "Die Schülerinnen und Schüler können an jeder Zwischenstufe passend ein selbst gezeichnetes Bildzeichen für den Arbeitsschritt zuordnen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Methodischen Reihe Schritt für Schritt eine Raschelbox herstellen.",
+   "Die Schülerinnen und Schüler können durch den Vergleich mit Zwischenstufe oder Original an einem Merkmal die eigene Box prüfen."
+  ]
+ },
+ "blaetter": []
+}

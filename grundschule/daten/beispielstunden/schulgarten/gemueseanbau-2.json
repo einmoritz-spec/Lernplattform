@@ -1,0 +1,304 @@
+{
+ "thema": "schulgarten/gemueseanbau",
+ "titel": "Die Beetreise: Wer darf nach den Tomaten ins Beet?",
+ "kurz": "Die Kinder sortieren Gemüse nach seinem Hunger und würfeln sich in einem Spiel durch ein Jahr mit Vor-, Haupt- und Nachkultur.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Anbauplanung unter Beachtung der Fruchtfolge erstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "eine Anbauplanung unter Beachtung von Mischkultur und Fruchtfolge erstellen"
+   }
+  },
+  "kinderziel": "Heute planen wir, was in einem Beet nacheinander wachsen kann, vom Frühling bis zum Herbst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Gemüsekarten und ihren Hungerpunkten",
+     "mass": "richtig",
+     "inhalt": "Gemüsearten nach ihrem Mineralstoffbedarf",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "indem die Punkte gezählt und Steine daraufgelegt werden",
+     "erw": "mit einer Begründung, warum Bohnen nur einen Punkt haben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Spiel Beetreise",
+     "mass": "nach der Hungerregel",
+     "inhalt": "für ein Beet eine Folge aus Vor-, Haupt- und Nachkultur",
+     "op": "zusammenstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "als Hungerprüfer mit den Punkten auf den Karten",
+     "erw": "als Familienprüfer zusätzlich mit der Kohlregel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der eigenen Beetfolge",
+     "mass": "mit einem Weil-Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum auf einem Beet nicht immer dasselbe nacheinander wachsen soll"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Nach den Tomaten pflanzen wir …, weil …“",
+     "erw": "mit Bodenmüdigkeit und Schädlingen der Kohl-Familie"
+    },
+    "quelle": {
+     "id": "th26-sg-4",
+     "t": "eine Anbauplanung unter Beachtung von Mischkultur und Fruchtfolge erstellen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Das leere Beet im September",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Erzählt: „Im Schulgarten von Frau Yilmaz sind im September die Tomaten geerntet. Im Beet bleiben nur braune Stängel.“\nFragt: „Bleibt das Beet jetzt leer bis zum nächsten Frühling?“\nHängt drei Karten an: März Radieschen, Mitte Mai Tomaten, September Feldsalat.\nNennt die Wörter Vorkultur, Hauptkultur, Nachkultur und fragt: „Was ist auf diesem Beet passiert?“",
+    "kinder": "Hören zu.\nVermuten: „Da kann noch etwas wachsen.“\nLesen die drei Karten in der Reihenfolge vor.\nErklären: „Erst Radieschen, dann Tomaten, dann Feldsalat. Alles auf einem Beet.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 große Karten: März Radieschen, Mitte Mai Tomaten, September Feldsalat"
+     }
+    ],
+    "kommentar": "Ein konkretes Beet zeigt sofort, dass ein Jahr mehr als eine Ernte erlaubt. Die drei Fachwörter bekommen sofort ein Beispiel."
+   },
+   {
+    "phase": "Gemüsehunger und Spielregel",
+    "min": 9,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erklärt: „Pflanzen holen Mineralstoffe aus dem Boden. Manche brauchen viel, manche wenig. Wir sagen: großer, mittlerer, kleiner Hunger.“\nLegt zu drei, zwei und einem Punkt je ebenso viele Steinchen vor.\nGibt jeder Gruppe 12 Karten: „Legt drei Haufen und auf jeden so viele Steine wie Punkte.“\nSchreibt die Regel an: „Nacheinander nie gleich viele Punkte.“ und fragt: „Darf nach Tomaten Blumenkohl kommen?“\nFragt die Erweiterten: „Warum braucht die Bohne wenig?“ und hilft: Sie holt Stickstoff aus der Luft.",
+    "kinder": "Hören zu und zeigen mit den Fingern 1, 2 oder 3.\nSortieren die Karten in drei Haufen und legen Steine darauf.\nNennen je ein Beispiel: „Kürbis hat großen Hunger.“\nAntworten: „Nein, beide haben drei Punkte.“\nGeben eine Vermutung zur Bohne: „Sie macht sich selbst Futter.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Sätze mit je 12 Gemüsekarten, je Gruppe 6 Steinchen"
+     }
+    ],
+    "kommentar": "Steine machen den unsichtbaren Bedarf zählbar. Die Regel wird an einem Gegenbeispiel geprüft, bevor gespielt wird.",
+    "auftrag": [
+     "6 Minuten",
+     "Ordnet die Karten nach dem Hunger und legt Steine darauf.",
+     "Gruppe zu viert",
+     "Punkte auf den Karten, Regel an der Tafel",
+     "Fertig, wenn alle 12 Karten in drei Haufen liegen.",
+     "Die Nachbargruppe zählt je Haufen nach: 3, 4 und 5 Karten (schwach 3, mittel 5, stark 4).",
+     "Gemüse nach Hunger ordnen"
+    ]
+   },
+   {
+    "phase": "Spiel Beetreise",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt mit einer Gruppe eine Runde vor: Karten je Jahreszeit in einer Reihe, zweimal würfeln, eine der beiden Karten wählen, Regel prüfen.\nVerteilt Rollen: Würfelkind reihum, Hungerprüfer, Familienprüfer, Ereignisleser.\nGeht herum, fragt: „Passt das? Zeig mir die Punkte.“\nGibt fertigen Gruppen den Auftrag: „Legt ohne Würfeln die beste Folge für ein drittes Jahr.“",
+    "kinder": "Sehen die Proberunde.\nWürfeln für Frühling, Sommer, Herbst und legen die Karten auf das Beet.\nPrüfen nach jeder Karte Punkte, die Familienprüfer auch die Kohl-Familie.\nLesen nach Sommer und Herbst eine Ereigniskarte, beraten und ändern das Beet.\nSpielen ein zweites Jahr mit den übrigen Karten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Beetkreise für 2 Jahre, 12 Karten, Würfel, 4 Ereigniskarten, Regelzettel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Spiel verlangt bei jeder Karte dieselbe Prüfung, so wird die Regel zur Gewohnheit. Die Ereignisse zwingen zum Umplanen, wie es im Garten geschieht.",
+    "auftrag": [
+     "17 Minuten",
+     "Spielt zwei Beetjahre und haltet die Regel ein.",
+     "Gruppe zu viert, mit Rollen",
+     "Regelzettel, Punkte auf den Karten",
+     "Fertig, wenn zwei Jahre mit je drei Karten liegen.",
+     "Jede Karte wird von beiden Prüfern mit Daumen bestätigt.",
+     "Spiel Beetreise"
+    ]
+   },
+   {
+    "phase": "Unsere beste Beetfolge",
+    "min": 5,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bittet zwei Gruppen, ihre Folge an der Tafel nachzulegen.\nFragt: „Warum passt diese Karte nach jener?“\nSchreibt die Merkregel: „Nacheinander wechseln wir den Hunger. So wird der Boden nicht müde.“",
+    "kinder": "Legen drei Karten an die Tafel und lesen die Folge.\nBegründen: „Nach den Tomaten pflanzen wir Feldsalat, weil er wenig Hunger hat.“\nSprechen die Merkregel mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Magnete, großer Kartensatz"
+     }
+    ],
+    "kommentar": "Die Begründung löst sich vom Spiel und wird zur Regel für den echten Garten.",
+    "auftrag": [
+     "4 Minuten",
+     "Stellt eure beste Folge vor und begründet sie.",
+     "Gruppe vor der Klasse",
+     "Satzanfang an der Tafel",
+     "Fertig, wenn ein Weil-Satz gesagt ist.",
+     "Die Klasse prüft die Punkte mit den Fingern.",
+     "Beetfolge vorstellen"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Nach welcher Regel habt ihr eure Karten gewählt?“\nFragt: „Was war bei den Ereignissen schwierig?“\nZeigt wieder das Septemberbeet: „Was legt ihr jetzt hinein, und warum?“\nLässt an der Zielscheibe punkten: „Ich kann eine Folge begründen.“",
+    "kinder": "Nennen die Regel mit eigenen Worten.\nErzählen, etwa „Als die Schnecken kamen, mussten wir tauschen“.\nAntworten: „Feldsalat oder Spinat, weil der Hunger wechselt.“\nKleben oder zeigen ihren Punkt auf der Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die Ausgangsfrage wird mit dem Gelernten beantwortet. Die Zielscheibe zeigt, wer noch eine Übung braucht."
+   }
+  ],
+  "material": "6 Sätze mit je 12 Gemüsekarten (Wortlaut in den Notizen), Punkte farbig: 1 gelb, 2 orange, 3 rot; Jahreszeit als farbiger Rand\nJe Gruppe: 2 Blätter A3 mit je einem Kreis in drei Feldern (Frühling März bis Mai, Sommer Mai bis September, Herbst ab September), 6 Steinchen, 1 Würfel, 4 Ereigniskarten, 1 Regelzettel\nFür die Tafel: 3 Startkarten (März Radieschen, Mitte Mai Tomaten, September Feldsalat), großer Kartensatz, Magnete, Zielscheibe\nBasis: Hungerprüfer und Punkteregel. Erweitert: Familienprüfer mit Kohlregel.\nVorher: Karten auf festes Papier schreiben und ausschneiden",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein Beet kann nacheinander dreimal genutzt werden, und dabei wechselt man den Hunger.\n– Die Spielregel vereinfacht den Wechsel. Gärtner kennen auch andere Folgen, die Fachbücher weichen ab. Das wird den Kindern gesagt.\n\nKarten (je Satz 12, Punkte = Hunger, K = Kohl-Familie)\n– Frühling: Radieschen ●● K · Kohlrabi ●● K · Kopfsalat ●● · Kresse ● K\n– Sommer: Tomaten ●●● · Kartoffeln ●●● · Kürbis ●●● · Buschbohnen ●\n– Herbst: Feldsalat ● · Spinat ●● · Winterzwiebel ●● · Blumenkohl ●●● K\n\nRegelzettel\n– „Legt die Karten jeder Jahreszeit in eine Reihe: Platz 1 bis 4.“\n– „Würfle zweimal: 1 bis 4 gibt den Platz, 5 und 6 dürft ihr frei wählen. Ist ein Platz leer, wählt frei.“\n– „Nehmt von beiden die passende Karte. Passt keine, wählt selbst eine passende.“\n– „Nacheinander nie gleich viele Punkte.“\n– „Familienprüfer: In einem Jahr nicht zweimal Kohl-Familie.“\n– Nach dem Sommer und nach dem Herbst eine Ereigniskarte ziehen.\n\nEreigniskarten\n– „Sommerferien! Niemand ist da. Nennt eine Lösung fürs Gießen.“ (Gießdienst oder Tropfbewässerung)\n– „Schnecken haben euer Frühlingsgemüse gefressen. Legt eine andere Frühlingskarte. Passt die Folge noch?“\n– „Die Kohlsamen sind aus. Tauscht in diesem Jahr jede K-Karte gegen eine ohne K.“ Geht das nicht oder liegt keine K-Karte: Erklärt eure Folge.\n– „Euer Boden ist müde. Erklärt, warum ihr nicht immer dasselbe pflanzt.“ (Die gleiche Art entnimmt immer dieselben Stoffe.)\n\nTafelbild\n– Überschrift: Nacheinander im Beet. Darunter: Vorkultur, Hauptkultur, Nachkultur mit März, Mitte Mai, September.\n– Merkregel: „Nacheinander wechseln wir den Hunger. So wird der Boden nicht müde.“\n\nDifferenzierung\n– Basis: Hungerprüfer zählt nur die Punkte, Satzanfang „Nach den … pflanzen wir …, weil …“.\n– Erweitert: Familienprüfer achtet auf K und erklärt, dass Schädlinge dann keine Nahrung mehr finden.\n– Früher fertig: Ein drittes Jahr ohne Würfel legen.\n\nSicherheit\n– Keine Gartenarbeit in dieser Stunde. Bei Steinchen: nicht in den Mund nehmen.\n\nWenn die Zeit knapp wird\n– Nur ein Beetjahr spielen und Ereignisse mündlich besprechen.",
+  "sachanalyse": "Verschiedener Hunger\n– Nutzpflanzen werden grob nach Mineralstoffbedarf in Stark-, Mittel- und Schwachzehrer eingeteilt, die Übergänge sind fließend [[lkb 39]]\n– Tomaten, Kartoffeln, Kürbis und Kohl sind Starkzehrer, Salat, Radieschen, Kohlrabi, Spinat und Zwiebeln Mittelzehrer [[lkb 39]]\n– Bohnen, Feldsalat und Kresse sind Schwachzehrer [[lkb 39]]\n– Bohnen binden mit Knöllchenbakterien Stickstoff aus der Luft und brauchen keinen Stickstoffdünger [[lkb 39]]\nFruchtfolge\n– Die gleiche Art entzieht dem Boden immer dieselben Stoffe, Fruchtwechsel beugt Bodenmüdigkeit vor [[lkb 39–40]]\n– In intensiv genutzten Gärten folgen in einem Jahr Vorkultur, Hauptkultur und Nachkultur [[lkb 39–40]]\n– Beispiel: Radieschen im März, Mitte Mai vorgezogene Tomaten, im September Feldsalat [[lkb 39–40]]\n– Wechselnde Pflanzenfamilien nehmen Schädlingen die Nahrungsgrundlage [[lkb 39–40]]\n– Im Schulgarten ist die Fruchtfolge schon innerhalb eines Jahres schwierig, weil die Ferien die Kulturen takten [[lkb 39–40]]",
+  "lernvoraussetzungen": "Die Kinder kennen viele Gemüsearten aus dem Alltag, können bis drei zählen und vergleichen und haben in Gruppen schon Spiele nach Regeln gespielt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gemüsearten am Namen oder Bild erkennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Spielregel lesen, befolgen und gegenseitig prüfen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung mit weil begründen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nach der Ernte bleibt ein Beet bis zum nächsten Frühling leer."
+    },
+    {
+     "t": "Alle Pflanzen brauchen gleich viel aus dem Boden."
+    },
+    {
+     "t": "Was im Beet gut wächst, pflanzt man jedes Jahr wieder dorthin."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rollen nach Anforderung: Hungerprüfer oder Familienprüfer",
+     "art": "diff"
+    },
+    {
+     "t": "Drittes Beetjahr ohne Würfel für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Vor-, Haupt- und Nachkultur mit Beispielkarten zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze je Gruppe in Umschlägen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Gemüsekarten und ihren Hungerpunkten richtig Gemüsearten nach ihrem Mineralstoffbedarf ordnen.",
+   "Die Schülerinnen und Schüler können beim Spiel Beetreise nach der Hungerregel für ein Beet eine Folge aus Vor-, Haupt- und Nachkultur zusammenstellen.",
+   "Die Schülerinnen und Schüler können an der eigenen Beetfolge mit einem Weil-Satz begründen, warum auf einem Beet nicht immer dasselbe nacheinander wachsen soll."
+  ]
+ },
+ "blaetter": []
+}

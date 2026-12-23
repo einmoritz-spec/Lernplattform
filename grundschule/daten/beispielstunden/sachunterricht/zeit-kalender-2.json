@@ -1,0 +1,313 @@
+{
+ "thema": "sachunterricht/zeit-kalender",
+ "titel": "Wer hat nach mir Geburtstag? Die Klasse wird zum Jahreskreis",
+ "kurz": "Die Kinder legen die zwölf Monate zum Kreis, stellen sich an ihren Geburtstagsmonat und kleben einen runden Geburtstagskalender.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die Reihenfolge der zwölf Monate als wiederkehrenden Jahreskreis nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "Instrumente zur Einteilung von Zeit für die individuelle und gemeinschaftliche Planung nutzen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wann im Jahr unser Geburtstag ist und was nach dem Dezember kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den zwölf Monatsschildern",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Monate zu einem Kreis",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Monatsreim und dem Bild auf jedem Schild",
+     "erw": "mit dem Legen ab dem eigenen Geburtstagsmonat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Geburtstagskarte",
+     "mass": "richtig",
+     "inhalt": "den eigenen Platz im Jahreskreis",
+     "op": "zeigen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe der Jahreszeitenfarbe auf der Karte",
+     "erw": "mit der Angabe der Jahreszeit und des Nachbarmonats"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Wandern der Sonne",
+     "mass": "mit dem Monatsnamen",
+     "inhalt": "das Kind mit dem nächsten Geburtstag",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die nächsten Kinder im Kreis",
+     "erw": "mit dem Abzählen der Monate vom heutigen Monat bis zum eigenen Geburtstag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Geburtstagskalender",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass nach dem Dezember wieder der Januar kommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen und dem Satz „Nach Dezember kommt …“",
+     "erw": "mit dem Grund, warum der Kalender rund ist"
+    },
+    "quelle": {
+     "id": "th26-s-12",
+     "t": "Instrumente zur Einteilung von Zeit für die individuelle und gemeinschaftliche Planung nutzen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Monate durcheinander",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die zwölf Monatsschilder durcheinander in die Mitte und dazu eine große Geburtstagskarte mit Fragezeichen. Wartet.\nSagt: „Pia fragt: Wann habe ich nach euch Geburtstag? Mit diesem Haufen finde ich das nicht heraus.“\nLässt Kinder Schilder nennen, die sie kennen, und liest die übrigen vor.\nNennt das Ziel: Wir bauen einen Jahreskreis und finden unseren Platz.",
+    "kinder": "Betrachten die Schilder und erzählen, zum Beispiel „Ich habe im Mai Geburtstag!“\nNennen Monate, die sie kennen.\nVermuten, wie man Ordnung schafft: „In eine Reihe legen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Monatsschilder, große Karte mit Fragezeichen"
+     }
+    ],
+    "kommentar": "Das Durcheinander macht den Zweck der Ordnung spürbar. Die Kinder dürfen mit dem eigenen Monat beginnen, den viele schon kennen."
+   },
+   {
+    "phase": "Der Jahreskreis",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt den Monatsreim (Notizen) zweimal langsam vor, die Kinder klopfen mit.\nVerteilt je ein Schild an 12 Kinder: „Legt euch so in den Kreis, dass der Reim stimmt. Start ist Januar.“\nDie anderen sprechen mit und prüfen.\nFragt am Ende: „Wir sind beim Dezember. Was kommt jetzt?“",
+    "kinder": "Sprechen den Reim mit.\n12 Kinder legen ihre Schilder nacheinander im Uhrzeigersinn.\nDie anderen rufen leise „stimmt“ oder „tauschen“.\nAntworten: „Wieder Januar!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Monatsschilder mit Bild"
+     }
+    ],
+    "kommentar": "Sprechen, Legen und Prüfen verbinden die Reihenfolge. Der Schritt vom Dezember zum Januar wird nicht gesagt, sondern gefunden."
+   },
+   {
+    "phase": "Ich stehe an meinem Monat",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Kind seine vorbereitete Geburtstagskarte.\nSagt: „Stellt euch hinter euren Monat. Wer mehrere sind, stellt euch nach dem Tag auf: die kleine Zahl zuerst.“ Hilft dabei.\nGibt die Sonne (gelbe Scheibe) an ein Januarkind und spielt die Runde: „Wer hat nach dir Geburtstag?“\nFragt beim letzten Kind im Dezember: „Und wer ist jetzt dran?“\nZeigt für Schnelle: an den Fingern zählen, wie viele Monate es von jetzt bis zu meinem sind.",
+    "kinder": "Stellen sich hinter ihr Schild, die Karte in der Hand.\nReichen die Sonne weiter und sagen: „Nach mir hat … im … Geburtstag.“\nDas Dezemberkind gibt die Sonne an das erste Januarkind: Der Kreis ist zu.\nWer wartet, zählt leise die Monate bis zum eigenen Geburtstag oder spricht den Reim.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Geburtstagskarten, gelbe Sonne"
+     }
+    ],
+    "kommentar": "Jedes Kind hat eine Stelle im Jahr und handelt selbst. Die wandernde Sonne gibt der Reihenfolge eine Richtung.",
+    "auftrag": [
+     "13 Minuten",
+     "Stellt euch an euren Monat und gebt die Sonne weiter.",
+     "Alle im Kreis",
+     "Monatsschilder, Nachbarkinder",
+     "Fertig, wenn die Sonne einmal ganz herum ist.",
+     "Die Klasse sagt: Stimmt der Monat?",
+     "Sonnenrunde"
+    ]
+   },
+   {
+    "phase": "Kalenderscheibe kleben",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt die große Kreisscheibe mit zwölf beschrifteten Feldern in die Mitte.\nRuft immer drei Monate zum Kleben auf. Gibt dazu die Festkarten aus.\nLegt 4 Tücher für die Jahreszeiten an den Rand.\nSagt: „Bei manchen Festen ändert sich der Monat. Ihre Karte trägt einen Pfeil.“",
+    "kinder": "Kleben ihre Karte in das Feld ihres Monats, zu zweit hilft eins dem anderen.\nDie anderen legen Festkarten zu den Monaten und Tücher zu den Jahreszeiten oder malen auf ihre Ersatzkarte ein Bild ihrer Jahreszeit.\nWer möchte, sagt, welches Fest zu Hause gefeiert wird.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tapetenscheibe (etwa 1 m), Kleber, 8 Festkarten, 4 Tücher"
+     }
+    ],
+    "kommentar": "Die Scheibe bleibt im Raum und wird im Jahr weiterbenutzt. Feste verschiedener Familien stehen gleichberechtigt nebeneinander, Erzählen ist freiwillig.",
+    "auftrag": [
+     "9 Minuten",
+     "Klebt eure Karte in euren Monat und legt Feste und Jahreszeiten dazu.",
+     "Zu zweit",
+     "Farben der Jahreszeiten",
+     "Fertig, wenn alle Karten kleben.",
+     "Die Klasse prüft: Steht jede Karte im richtigen Feld?",
+     "Geburtstagskalender"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hält die Sonne über das Dezemberfeld und fragt: „Wohin geht die Sonne jetzt? Warum?“\nDreht die Sonne im Kreis und fragt: „Warum haben wir keinen geraden Streifen geklebt?“\nLässt den Reim einmal sprechen und mit dem Daumen zeigen: „Ich finde meinen Monat.“",
+    "kinder": "Antworten: „Wieder zum Januar, das Jahr fängt neu an.“\nSagen, zum Beispiel „Weil es immer weitergeht“.\nSprechen den Reim und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kalenderscheibe, Sonne"
+     }
+    ],
+    "kommentar": "Die runde Form wird zuletzt begründet: Der Kalender ist rund, weil sich das Jahr wiederholt."
+   }
+  ],
+  "material": "12 Monatsschilder (A5) mit Wort und Bild: Januar Schneeflocke, Februar Handschuh, März Knospe, April Regenschirm, Mai Blume, Juni Sonne, Juli Badesee, August Eis, September Apfel, Oktober Blatt, November Laterne, Dezember Kerze; Rand in der Farbe der Jahreszeit (Winter blau, Frühling grün, Sommer gelb, Herbst orange)\n1 große Karte mit Fragezeichen, 1 gelbe Sonne aus Pappe\nJe Kind eine Geburtstagskarte (A7) mit Name, Monat, Tag und Platz für ein Gesicht, Rand in der Jahreszeitenfarbe; 3 Ersatzkarten\n1 Kreis aus Tapete (etwa 1 m Durchmesser) mit 12 Feldern, Januar oben, im Uhrzeigersinn beschriftet\n8 Festkarten (Wortlaut in den Notizen), Kleber, 4 Tücher in den Jahreszeitenfarben\nVorher: Geburtstage aus der Klassenliste übertragen und die Festmonate dieses Jahres nachschlagen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Monate folgen immer gleich und beginnen nach dem Dezember neu. Uhr und Datumsschreibweise kommen nicht vor.\n– Jahreszeiten werden hier nach ganzen Monaten eingeteilt: Dezember bis Februar Winter, März bis Mai Frühling, Juni bis August Sommer, September bis November Herbst.\nMonatsreim\n– „Januar, Februar, März, April,\n– die Monate stehen niemals still.\n– Mai, Juni, Juli, August,\n– zum Draußensein haben wir Lust.\n– September, Oktober, November, Dezember,\n– dann klopft schon wieder der Januar.“\nFestkarten (Bild dazu malen)\n– „Neujahr“ (Januar), „Ostern“ mit Pfeil (März oder April)\n– „Ramadanfest“ mit Pfeil (Monat dieses Jahres nachschlagen, er wandert durch das Jahr)\n– „Chanukka“ (meist Dezember), „Weihnachten“ (Dezember)\n– 3 leere Karten für Feste aus den Familien der Klasse\nSonnenrunde\n– Ein Kind ohne Karte bekommt eine selbst gewählte Stelle. Wer Geburtstag nicht feiert, ordnet den Geburtstag trotzdem ein, ohne ein Fest nennen zu müssen.\n– Haben zwei Kinder am selben Tag, stehen sie nebeneinander und geben die Sonne gemeinsam weiter.\n– Ein leerer Monat bleibt stehen: „Niemand hat im … Geburtstag, die Sonne geht weiter.“\nFür Schnelle\n– Vom heutigen Monat bis zum Geburtstagsmonat an den Fingern zählen. Monatslängen an den Knöcheln prüfen: Knöchel 31 Tage, Lücke 30, Februar 28 oder 29.\nDifferenzierung\n– Basis: Schild mit Bild und Farbe, eigene Karte, Reim mitsprechen, Nachbarkinder als Hilfe.\n– Erweitert: eigene Schilder ab dem Geburtstagsmonat legen, Monate zählen, Knöcheltrick, Grund für die runde Form.\nWenn die Zeit knapp wird\n– Tücher und Festkarten erst am nächsten Tag dazulegen, die Geburtstagskarten aber kleben.",
+  "sachanalyse": "Ordnung im Jahr\n– Kalender, Jahreskreis und Geburtstagskalender sind Werkzeuge, um Zeit zu ordnen [[lpslsa26 20]]\n– In den Kalender kommen wiederkehrende Ereignisse wie Geburtstage, Ferien und Feiertage verschiedener Religionen [[taenzer14 149]]\n– Festtage wie Neujahr, Ostern, Ramadanfest, Chanukka und Weihnachten geben im Kalender Orientierung [[nrwik26]] [[lpsth15 18]]\n– Die Jahreszeiten sind Frühling, Sommer, Herbst und Winter [[taenzer14 146]]\n– Ein Jahr hängt damit zusammen, dass die Erde die Sonne umrundet [[taenzer14 165]]\n– An den Knöcheln der Faust lässt sich die Monatslänge abzählen [[webkal]]\nWas Kinder mitbringen\n– Mit 5 Jahren können viele Kinder Bilder eines Tagesablaufs ordnen, mit 7 Jahren auch Wochentage und Monate [[taenzer14 33]]\n– In einer Befragung dachten Kinder in Klasse 1 vor allem an den heutigen Tag, in Klasse 2 schon bis zu einem Jahr voraus [[taenzer14 34]]\n– Für die Zeit brauchen wir Hilfen wie Linie, Kreis, Zeichen und Symbole [[taenzer14 11]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass sie einmal im Jahr Geburtstag haben, und viele kennen einzelne Monatsnamen. Sie können im Kreis warten, etwas weitergeben und eine Karte aufkleben. Zahlen am Datum werden mit Hilfe gelesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "den eigenen Geburtstag als Tag im Jahr nennen oder von der Karte vorlesen lassen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen kurzen Reim mitsprechen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "warten, bis die Sonne ankommt",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nach dem Dezember ist das Jahr zu Ende und nichts kommt mehr."
+    },
+    {
+     "t": "Monate und Wochentage sind dasselbe."
+    },
+    {
+     "t": "Wer älter ist, hat im Kalender früher Geburtstag."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schilder mit Bild und Jahreszeitenfarbe für alle",
+     "art": "diff"
+    },
+    {
+     "t": "Zählauftrag und Knöcheltrick für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Nach mir hat … im … Geburtstag“ vormachen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten und Kreisscheibe vorher vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den zwölf Monatsschildern in der richtigen Reihenfolge die Monate zu einem Kreis ordnen.",
+   "Der Schüler kann mit der Geburtstagskarte richtig den eigenen Platz im Jahreskreis zeigen.",
+   "Der Schüler kann beim Wandern der Sonne mit dem Monatsnamen das Kind mit dem nächsten Geburtstag benennen.",
+   "Der Schüler kann am fertigen Geburtstagskalender mit eigenen Worten erklären, dass nach dem Dezember wieder der Januar kommt."
+  ]
+ },
+ "blaetter": []
+}

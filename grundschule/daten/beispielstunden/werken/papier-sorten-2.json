@@ -1,0 +1,380 @@
+{
+ "thema": "werken/papier-sorten",
+ "titel": "Der Fall der welligen Karte: Wohin laufen die Fasern?",
+ "kurz": "Als Detektive finden die Kinder mit Reißprobe und Nassprobe die Laufrichtung im Papier und klären, warum eine von zwei Klappkarten wellig wurde.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Reißprobe und Nassprobe die Laufrichtung von Papier feststellen und beim Kleben berücksichtigen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th10-we-2",
+    "t": "mit Hilfe der Reiß- und/oder Fingernagelprobe sowie der Falz- und/oder Biegeprobe die herstellungsbedingte Eigenschaft „Laufrichtung“ der Papierwerkstoffe Papier, Karton und Pappe feststellen und beschreiben."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was sich im Papier versteckt und warum eine Karte wellig geworden ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Reißprobe",
+     "mass": "durch den Vergleich beider Risskanten",
+     "inhalt": "die Laufrichtung eines Papierbogens",
+     "op": "bestimmen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Farbstiften zum Nachfahren der Risskanten",
+     "erw": "mit Bestätigung durch die Nassprobe und eine Biegeprobe am Karton"
+    },
+    "quelle": {
+     "id": "th10-we-2",
+     "t": "mit Hilfe der Reiß- und/oder Fingernagelprobe sowie der Falz- und/oder Biegeprobe die herstellungsbedingte Eigenschaft „Laufrichtung“ der Papierwerkstoffe Papier, Karton und Pappe feststellen und beschreiben."
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Nassprobe",
+     "mass": "genau",
+     "inhalt": "das Einrollen eines befeuchteten Quadrats",
+     "op": "beschreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "gemeinsam am Probentisch mit dem Satzanfang „Das Quadrat rollt sich …“",
+     "erw": "selbstständig mit einer Zeichnung der Rolle und ihrer Richtung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Ermittlungsbericht",
+     "mass": "mit dem Wort Laufrichtung",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum eine der beiden Karten wellig geworden ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgegebenen Satzanfang und Zeigen an beiden Karten",
+     "erw": "mit einem eigenen Plan, wie die Teile einer Karte zugeschnitten werden müssen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Der Tatort",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt zwei gefaltete Karten auf ein Tuch mit Absperrband: eine glatt, eine wellig. Wartet.\nSagt: „Zwei Karten, gleicher Karton, gleiches Papier, gleicher Kleister. Eine hat sich verzogen. Wir ermitteln. Wer ist verdächtig?“\nSammelt Verdächtigungen an der Tafel unter „Verdächtig“.\nHakt nach: „Wenn beide gleich viel Kleister bekamen, kann es dann der Kleister allein sein?“\nSagt: „Vielleicht versteckt sich im Papier selbst etwas.“",
+    "kinder": "Betrachten die Karten, ohne sie anzufassen.\nVerdächtigen: „Zu viel Kleister“, „Sie lag an der Heizung“, „Jemand hat sie geknickt“.\nAntworten: „Dann muss es noch etwas anderes sein.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 vorbereitete Klappkarten (glatt und wellig)"
+     },
+     {
+      "typ": "frei",
+      "name": "Tuch und Absperrband"
+     }
+    ],
+    "kommentar": "Der Fall macht eine unsichtbare Eigenschaft spannend. Weil Kleister und Material gleich sind, bleibt als Verdächtiger nur das Papier selbst."
+   },
+   {
+    "phase": "Spur 1: Reißprobe",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Versuch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar zwei gleiche Bögen mit rotem Punkt oben und die Ermittlungsberichte.\nMacht nur das Festhalten vor: beide Hände dicht am Anriss, langsam ziehen.\nSagt: „Kind A reißt vom Punkt nach unten, Kind B quer dazu. Dann legt ihr beide Kanten nebeneinander.“\nFragt: „Welcher Riss ging leicht und gerade?“\nErklärt danach: „Gerade reißt das Papier in der Laufrichtung. So heißt die Richtung, in die die Fasern in der Maschine meistens gelegt wurden.“\nLässt auf den Bogenresten einen Pfeil in diese Richtung zeichnen.",
+    "kinder": "Reißen nacheinander, jedes Kind einen Riss.\nVergleichen: „Der eine ist fast gerade, der andere zackig.“\nBasis-Paare fahren beide Kanten mit zwei Farben nach, dann sehen sie den Unterschied deutlicher.\nKreuzen auf dem Bericht an und zeichnen den Pfeil.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Bögen Kopierpapier A5 mit Punkt oben, 1,5 cm angeschnitten; 2 Farbstifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beide Richtungen werden am selben Papier gerissen. Erst der Vergleich zeigt, dass nicht die Hand, sondern das Papier den Unterschied macht.",
+    "auftrag": [
+     "8 Minuten",
+     "Reißt beide Richtungen und vergleicht die Kanten.",
+     "Zu zweit, jedes Kind reißt einmal",
+     "Vormachen: Hände dicht am Anriss; Farbstifte",
+     "Fertig, wenn der Pfeil auf dem Bogen ist.",
+     "Vergleicht euren Pfeil mit dem Nachbarpaar: Zeigt er vom Punkt aus gleich?",
+     "Spur 1 im Ermittlungsbericht"
+    ]
+   },
+   {
+    "phase": "Spur 2: Nassprobe",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar ein Quadrat mit Punkt, aus demselben Papier geschnitten, und einen nassen Schwammtuchteller.\nSagt: „Erst vermuten: Wird es flach bleiben? Dann legt es vorsichtig mit einer Seite auf das nasse Tuch und schaut sofort hin.“\nSetzt sich mit den Basis-Paaren an einen Tisch.\nFragt: „Die Rolle liegt wie ein Stift. Wohin zeigt der Stift?“\nLöst auf: „Nass dehnt sich Papier vor allem quer zur Laufrichtung. Darum biegt es sich, und die Rolle liegt in Laufrichtung.“\nSchnellen Paaren gibt sie zwei Kartonstreifen A und B zum Biegen.",
+    "kinder": "Vermuten und legen das Quadrat auf.\nBeobachten: Es wölbt sich und rollt sich ein.\nHalten einen Bleistift in Richtung der Rolle und vergleichen mit dem Pfeil: „Er passt.“\nSchnelle Paare biegen die Streifen und merken: Einer lässt sich leichter biegen als der andere.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Quadrat 5 cm mit Punkt, 1 Teller mit nassem Schwammtuch"
+     },
+     {
+      "typ": "frei",
+      "name": "je schnellem Paar 2 Kartonstreifen (A längs, B quer geschnitten)"
+     }
+    ],
+    "kommentar": "Die zweite Probe prüft das Ergebnis der ersten. Passen Pfeil und Rolle zusammen, wird aus der Vermutung ein Befund.",
+    "auftrag": [
+     "6 Minuten",
+     "Macht die Nassprobe und vergleicht mit eurem Pfeil.",
+     "Zu zweit, Basis-Paare am Lehrertisch",
+     "Bleistift an die Rolle halten",
+     "Fertig, wenn Spur 2 ausgefüllt ist.",
+     "Passt die Rolle zum Pfeil? Sonst noch einmal mit neuem Quadrat.",
+     "Spur 2 im Ermittlungsbericht"
+    ]
+   },
+   {
+    "phase": "Den Fall lösen",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Schreibt euren Schluss: Warum ist die eine Karte wellig?“\nZeigt nach 5 Minuten die Rückseiten der Karten, auf denen die Pfeile von Karton und Papier eingezeichnet sind, noch verdeckt.\nLässt zwei Paare ihre Lösung vorlesen, deckt dann auf: „Glatt: beide Pfeile gleich. Wellig: Pfeile über Kreuz.“\nLässt Erweitert-Paare ihren Kartenplan zeigen.",
+    "kinder": "Schreiben den Schlusssatz.\nVermuten, wie die Pfeile auf den Karten liegen.\nLesen vor: „Das Papier wurde quer zur Laufrichtung vom Karton aufgeklebt.“\nVergleichen mit den aufgedeckten Pfeilen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "die beiden Karten mit verdeckten Pfeilen"
+     }
+    ],
+    "kommentar": "Die Auflösung kommt aus den Kindern, die Pfeile auf den Karten liefern nur die Bestätigung. So wird das Wissen auf einen neuen Gegenstand angewendet.",
+    "auftrag": [
+     "5 Minuten",
+     "Schreibe den Schluss zum Fall.",
+     "Zu zweit besprechen, jedes Kind schreibt",
+     "Satzanfang im Bericht",
+     "Fertig, wenn das Wort Laufrichtung im Satz steht.",
+     "Lest euch die Sätze gegenseitig vor.",
+     "Ermittlungsbericht"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Zeigt ein Buch und klappt es auf: „Ein Buchbinder klebt. Worauf muss er achten?“\nFragt: „Welche Spur hat euch mehr überzeugt, Reißen oder Nässen? Warum?“\nDaumenprobe: „Ich kann an einem Blatt die Laufrichtung finden.“\nSchließt: „Fall gelöst. Schaut zu Hause eine Zeitung an: In welche Richtung reißt sie gerade?“",
+    "kinder": "Antworten: „Die Laufrichtung muss so wie der Buchrücken liegen.“\nBegründen ihre Wahl.\nZeigen mit dem Daumen.\nMerken sich den Auftrag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein gebundenes Buch"
+     }
+    ],
+    "kommentar": "Das Buch zeigt, dass die Entdeckung im Handwerk gebraucht wird. Die Daumenprobe zeigt, wer die Probe noch einmal üben sollte."
+   }
+  ],
+  "material": "Je Paar: 2 Bögen Kopierpapier A5 (alle in gleicher Richtung geschnitten, roter Punkt oben, ein Bogen oben in der Mitte, der andere links in der Mitte 1,5 cm angeschnitten), 1 Quadrat 5 cm × 5 cm aus demselben Papier mit Punkt, 2 Farbstifte, 1 Teller mit nassem Schwammtuch; Ersatzquadrate\nJe Kind: Ermittlungsbericht\nFür schnelle Paare (Erweitert): 2 Kartonstreifen 3 cm × 15 cm, A in Laufrichtung und B quer dazu geschnitten\nBasis hat die Farbstifte und macht die Nassprobe mit der Lehrkraft, Erweitert arbeitet allein und bekommt die Kartonstreifen.\nTatort: 2 Klappkarten A5 aus dünnem Karton, je ein Blatt Papier vollflächig mit dünnem Kleister aufgeklebt (bei einer gleiche, bei der anderen gekreuzte Laufrichtung), Pfeile auf der Rückseite mit Klebezettel verdeckt; Tuch, Absperrband, ein gebundenes Buch",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Papier hat eine Laufrichtung. Man findet sie mit Proben und beachtet sie beim Falten und Kleben.\n– Sorten und Gewicht sind nicht Thema.\n\nVorher ausprobieren\n– Eine Woche vorher die zwei Karten kleben und ohne Gewicht trocknen lassen. Die gekreuzte muss sich sichtbar wellen oder wölben. Sonst mehr Kleister oder dünneren Karton nehmen.\n– Mit dem gewählten Papier: Ein Riss muss deutlich gerader sein als der andere, und das Quadrat muss sich auf dem nassen Tuch zu einer Rolle biegen, die zum geraden Riss passt.\n– Auch die Kartonstreifen einmal biegen: Ein Unterschied muss zu spüren sein.\n– Laufrichtung der A4-Bögen vorher bestimmen, dann alle Bögen und Quadrate gleich schneiden.\n\nTafelbild\n– Verdächtig: Ideen der Kinder.\n– Spur 1: Gerader Riss zeigt die Laufrichtung.\n– Spur 2: Nass rollt sich Papier, die Rolle liegt in Laufrichtung.\n– Lösung: Beim Kleben müssen die Pfeile gleich liegen.\n\nDifferenzierung\n– Basis: Farbstifte an den Risskanten, Nassprobe am Lehrertisch, Satzanfang „Die Karte ist wellig, weil …“\n– Erweitert: Kartonstreifen biegen. Der steifere Streifen ist meist der in Laufrichtung geschnittene. Danach Aufgabe 3 im Bericht.\n– Früher fertig: ein zweites Quadrat mit der anderen Seite auflegen und vergleichen.\n\nSicherheit\n– Teller mit nassem Tuch in die Tischmitte, Pfützen sofort wischen.\n\nWenn die Zeit knapp wird\n– Kartonstreifen weglassen.\n– Nur ein Paar liest den Schluss vor.",
+  "sachanalyse": "Laufrichtung\n– Auf den schnell laufenden Sieben der Papiermaschine richten sich die Fasern mehr oder weniger stark in Laufrichtung aus [[guvpap]]\n– Maschinenpapier dehnt sich und hält in Laufrichtung anders als quer dazu [[guvpap]]\n– Wird ein Stück Papier auf einer Seite befeuchtet, dehnt es sich stark quer zur Laufrichtung [[guvpap]]\n\nKleben und Verarbeiten\n– Bei Büchern muss die Laufrichtung parallel zum Buchrücken liegen [[guvpap]]\n– Sonst wird der Buchblock durch die Feuchte des Leims wellig [[guvpap]]\n– Wird die Laufrichtung beim Kleben nicht beachtet, entstehen Wellen [[guvpap]]\n– Karton materialgerecht verarbeiten, etwa schneiden, kleben, falten und kaschieren, ist in Österreich für die 3. Schulstufe beschrieben [[oot 20, 42]]",
+  "lernvoraussetzungen": "Die Kinder kennen Papier und Karton und haben schon gefaltet und geklebt. Wellige Blätter nach dem Kleben haben sie wahrscheinlich schon erlebt. Sie können zu zweit nach einer mündlichen Anleitung arbeiten und eine Beobachtung in einem Satz aufschreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Papier und Karton unterscheiden",
+     "tz": [
+      1
+     ],
+     "kb": "sach"
+    },
+    {
+     "t": "die Wörter gerade, zackig und quer verstehen",
+     "tz": [
+      1,
+      2
+     ],
+     "kb": "sach"
+    },
+    {
+     "t": "vermuten, prüfen und das Ergebnis vergleichen",
+     "tz": [
+      2,
+      3
+     ],
+     "kb": "methode"
+    },
+    {
+     "t": "vorsichtig mit Wasser am Platz arbeiten",
+     "tz": [
+      2
+     ],
+     "kb": "selbst"
+    }
+   ],
+   "vst": [
+    {
+     "t": "Papier ist in alle Richtungen gleich."
+    },
+    {
+     "t": "Wellen beim Kleben kommen nur von zu viel Klebstoff."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Farbstifte und Lehrertisch für Basis-Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Kartonstreifen und Planungsaufgabe für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Laufrichtung mit Handbewegung und Pfeil verbinden",
+     "art": "sprache"
+    },
+    {
+     "t": "Bögen und Quadrate vorher gleich gerichtet schneiden und markieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit der Reißprobe durch den Vergleich beider Risskanten die Laufrichtung eines Papierbogens bestimmen.",
+   "Die Schülerinnen und Schüler können bei der Nassprobe genau das Einrollen eines befeuchteten Quadrats beschreiben.",
+   "Die Schülerinnen und Schüler können im Ermittlungsbericht mit dem Wort Laufrichtung erklären, warum eine der beiden Karten wellig geworden ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Ermittlungsbericht",
+   "s": {
+    "titel": "Ermittlungsbericht: Die wellige Karte",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Der Fall",
+     "text": "Zwei Karten, gleicher Karton, gleiches Papier, gleicher Kleister. Eine ist glatt, eine ist **wellig**. Was versteckt sich im Papier?",
+     "stil": "info"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Spur 1, Reißprobe: Reißt einen Bogen vom roten Punkt nach unten und einen quer. Wie sehen die beiden Risse aus?",
+     "loesung": "Beispiel: Ein Riss ist fast gerade, der andere ist zackig. Der gerade Riss zeigt die Laufrichtung.",
+     "z": 3
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Spur 2, Nassprobe: Legt das Quadrat auf das nasse Tuch. Was passiert? Zeigt die Rolle in die gleiche Richtung wie der gerade Riss?",
+     "loesung": "Das Quadrat rollt sich ein. Die Rolle liegt in der gleichen Richtung wie der gerade Riss, also in Laufrichtung.",
+     "z": 3
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Fall gelöst! Die Karte ist wellig, weil … (Benutze das Wort Laufrichtung.)",
+     "loesung": "Die Karte ist wellig, weil Papier und Karton mit gekreuzter Laufrichtung aufeinandergeklebt wurden. Das nasse Papier wollte sich quer zur Laufrichtung dehnen.",
+     "z": 3
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Experten: Du klebst Papier auf eine neue Klappkarte. Wie legst du die Laufrichtung von Karton und Papier? Zeichne eine Karte mit Falz und Pfeilen und schreibe einen Satz.",
+     "loesung": "Beide Pfeile zeigen in die gleiche Richtung, und zwar entlang der Falzlinie, so wie beim Buch parallel zum Rücken.",
+     "niveau": 3,
+     "z": 4
+    }
+   ]
+  }
+ ]
+}

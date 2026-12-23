@@ -1,0 +1,356 @@
+{
+ "thema": "werken/naehen-sticken",
+ "titel": "Knopf ab! Unsere Reparaturwerkstatt nimmt Aufträge an",
+ "kurz": "Die Kinder nähen als Schneiderei einen Knopf an, sichern den Faden und lassen ihre Reparatur von der Kundschaft prüfen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen Knopf annähen und den Faden sachgemäß sichern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "einen Knopf annähen"
+   }
+  },
+  "kinderziel": "Heute nähe ich einen Knopf so an, dass er hält.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vormachen am Pappknopf",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Bildkarten mit den Handgriffen",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Karten (Knoten, hoch, runter, vernähen)",
+     "erw": "mit allen sechs Karten und dem Grund, warum der Knoten hinten sitzt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Nadel und doppeltem Faden",
+     "mass": "haltbar und mit vernähtem Faden",
+     "inhalt": "einen Knopf auf das Kundenstück",
+     "op": "nähen"
+    },
+    "th": [
+     "methode",
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit großem Zweilochknopf, festem Filz und Einfädelhilfe",
+     "erw": "mit Vierlochknopf im Kreuzmuster und einem selbst geschnittenen Knopfschlitz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Zug- und der Knöpfprobe",
+     "mass": "nach beiden Prüfpunkten",
+     "inhalt": "die Reparatur eines Werkstattkindes",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Bildern auf dem Abholschein zum Ankreuzen",
+     "erw": "mit einem Verbesserungstipp, auch wenn der Knopf hält"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Kundenstück",
+     "mass": "mit den Wörtern Knoten, Löcher und vernähen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der Knopf hält"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Mein Knopf hält, weil …“ und Zeigen an der Rückseite",
+     "erw": "mit dem Vergleich, was ohne Knoten oder ohne Vernähen geschieht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Auftragsannahme",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Spielt eine Kundin, hält eine Jacke mit fehlendem Knopf und klagt: „Die ist wohl Müll. Sie geht nicht mehr zu.“\nFragt: „Was meint ihr? Muss die Jacke weg?“\nEröffnet die Werkstatt: „Heute sind wir Schneiderei. Jede und jeder bekommt ein Kundenstück und repariert es so, dass der Knopf hält.“\nSchreibt an: Wann ist die Reparatur gut? und sammelt Antworten.",
+    "kinder": "Schlagen vor, die Jacke zu reparieren, und erzählen von eigenen Sachen.\nNennen Merkmale, zum Beispiel „Der Knopf darf nicht abfallen“, „Er muss durchs Loch passen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Jacke oder Hemd mit fehlendem Knopf, der Knopf in der Hand"
+     }
+    ],
+    "kommentar": "Ein echter Schaden und eine Kundschaft geben der Näharbeit einen Zweck. Die Merkmale aus der Klasse werden später die Prüfkriterien."
+   },
+   {
+    "phase": "Meisterin zeigt, Lehrlinge ordnen",
+    "min": 14,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Näht den Pappknopf mit Kordel auf eine Pappe mit zwei Löchern und spricht mit: Knoten, hinten hoch, durch Loch 1, durch Loch 2 nach hinten, mehrmals, hinten vernähen, abschneiden.\nZeigt den Kniff: Ein Zahnstocher zwischen Knopf und Stoff lässt dem Knopf etwas Platz zum Knöpfen. Vor dem Vernähen wird er herausgezogen.\nVerteilt je Paar die sechs Bildkarten gemischt: „Legt sie in der richtigen Reihenfolge.“\nFragt: „Wo sitzt der Knoten, und warum hinten?“ Lässt ein Paar die Reihenfolge an der Tafel legen.\nMacht Einfädeln, doppelt legen und Knoten noch einmal dicht vor den Augen.",
+    "kinder": "Schauen genau zu und sagen „hoch“ oder „runter“ mit.\nLegen erst allein, dann zu zweit die Karten.\nAntworten: „Damit man ihn nicht sieht und der Faden nicht durchrutscht.“\nErklären die Reihenfolge an der Tafel und prüfen mit den anderen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pappknopf (Scheibe, etwa 20 cm) mit zwei Löchern, Kordel, Pappe mit Löchern, Bildkarten"
+     }
+    ],
+    "kommentar": "Am Großmodell sieht jedes Kind den Fadenweg durch beide Seiten. Das Ordnen verlangt, ihn sich selbst vorzustellen, bevor die kleine Nadel die Aufmerksamkeit beansprucht.",
+    "auftrag": [
+     "4 Minuten zum Ordnen",
+     "Legt die sechs Karten in die richtige Reihenfolge.",
+     "Erst allein, dann zu zweit",
+     "Vormachen und Pappmodell",
+     "Fertig, wenn alle Karten liegen und ihr den Weg erzählen könnt.",
+     "Vergleicht mit der Tafel.",
+     "Bildkarten Handgriffe"
+    ]
+   },
+   {
+    "phase": "Werkstatt: Knöpfe annähen",
+    "min": 38,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zählt je Tisch die Nadeln aus und gibt jedem Kind sein Kundenstück.\nSteht beim Einfädeln bereit: „Faden doppelt legen, die Enden zusammen knoten.“\nFragt während des Nähens: „Von wo kommt die Nadel? Wo muss sie jetzt hin?“ und „Wie oft warst du schon durch?“\nHilft beim Vernähen und erinnert an das Nadelkissen.\nSagt nach 20 und 30 Minuten die Zeit an.",
+    "kinder": "Schneiden 60 cm Faden ab, fädeln ein, legen ihn doppelt und knoten.\nStechen von hinten durch den Stoff und Loch 1, durch Loch 2 wieder nach hinten, fünfmal, mit dem Zahnstocher unter dem Knopf.\nZählen laut leise mit und antworten: „Dreimal, noch zweimal.“\nZiehen den Zahnstocher heraus, vernähen hinten mit zwei kleinen Stichen durch den Stoff und durch die Schlaufe, schneiden kurz ab.\nSichere Kinder nähen den Vierlochknopf im Kreuz und schneiden den Knopfschlitz. Wer früher fertig ist, zeigt am Tisch das Einfädeln, ohne selbst zu nähen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Kundenstück, Knopf, Faden, Nadel; je Tisch Stoffschere, Nadelkissen, Einfädler; Bildkarten an der Tafel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Lange, ungeteilte Zeit lässt auch langsame Kinder fertig werden. Die Fragen nach dem Fadenweg halten beim Üben die Einsicht wach, und jedes Kind hat ein eigenes Ergebnis.",
+    "auftrag": [
+     "38 Minuten",
+     "Näht den Knopf an und vernäht den Faden hinten.",
+     "Jedes Kind sein Stück, Nachbarkind hält beim Knoten",
+     "Bildkarten, Pappmodell, Einfädler",
+     "Fertig, wenn der Faden vernäht und abgeschnitten ist und die Nadel im Kissen steckt.",
+     "Rückseite ansehen: Knoten und Endstiche zeigen.",
+     "Kundenstück mit Knopf"
+    ]
+   },
+   {
+    "phase": "Abnahme durch die Kundschaft",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sammelt zuerst alle Nadeln ein und zählt.\nVerteilt Abholscheine und je Tisch eine Prüflasche.\nMacht die Proben vor: am Knopf sanft ziehen; Knopf durch den Schlitz der Lasche schieben.\nFragt die Kundschaft: „Woran liegt es, wenn der Faden nachrutscht?“",
+    "kinder": "Tauschen die Stücke mit einem Kind vom Nachbarplatz, das jetzt Kundschaft ist.\nZiehen, knöpfen und kreuzen auf dem Schein „angenommen“ oder „bitte nachbessern“ an.\nBegründen freundlich, etwa „Der Faden rutscht, hinten ist er nicht vernäht“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind ein Abholschein, je Tisch eine Prüflasche, Bleistift"
+     }
+    ],
+    "kommentar": "Die Prüfung durch ein anderes Kind an zwei festen Merkmalen macht Qualität sichtbar. Eine Reklamation mit Grund ist eine Hilfe zum Nachbessern, kein Urteil über das Kind.",
+    "auftrag": [
+     "8 Minuten für die Proben",
+     "Macht Zug- und Knöpfprobe und füllt den Abholschein aus.",
+     "Werkstattkind und Kundschaft, dann Tausch der Rollen",
+     "Prüflasche, Bilder auf dem Schein",
+     "Fertig, wenn beide Scheine ausgefüllt und zurückgegeben sind.",
+     "Kundschaft zeigt, wie sie geprüft hat.",
+     "Abholschein"
+    ]
+   },
+   {
+    "phase": "Nachbesserung und Abgabe",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt Nadeln nur an Kinder mit „nachbessern“ und zählt sie wieder ein.\nHilft bei lockeren Knöpfen: neuen Faden nehmen, noch dreimal durch die Löcher, neu vernähen.\nLässt Angenommenes mit dem Namen in den Abholkorb legen.",
+    "kinder": "Bessern nach oder verzieren den Abholschein und räumen Fäden und Reste in die Restekiste.\nLegen ihr Stück mit Schein in den Korb.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Abholkorb, Restekiste"
+     }
+    ],
+    "kommentar": "Wer nachbessert, erlebt, dass ein Fehler behebbar ist. Die Restekiste macht den sparsamen Umgang zur Gewohnheit."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Jacke vom Anfang: „Was müsste unsere Schneiderei tun, damit sie wieder zugeht?“\nFragt: „Was hält den Knopf? Zeig es an deiner Rückseite.“\nFragt: „Welche Sache zu Hause könntet ihr mit einem Erwachsenen retten?“\nLässt auf drei Smileys zeigen: „Ich traue mich, wieder einen Knopf anzunähen.“",
+    "kinder": "Erklären: „Faden durch die Löcher, hinten Knoten und vernähen.“\nZeigen Knoten und Endstiche.\nNennen Sachen, zum Beispiel Hemd oder Tasche.\nZeigen auf einen Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Jacke vom Anfang, drei Smiley-Karten"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die Jacke schließt den Auftrag. Die Kinder übertragen das Gelernte auf eigene Sachen und erleben Reparieren als Alternative zum Wegwerfen."
+   }
+  ],
+  "material": "Je Kind: 1 Kundenstück (fester Filz oder fester Stoff, 12 × 12 cm, mit zwei Bleistiftpunkten in der Mitte), 1 Zweilochknopf (etwa 2,5 cm), 60 cm Stickgarn, 1 Zahnstocher, 1 Nadel mit großem Öhr, die durch die Knopflöcher passt, 1 Abholschein\nJe Tisch: 2 Stoffscheren, 1 Nadelkissen, Einfädler, 1 Prüflasche (dünner Filzstreifen, 10 × 5 cm, mit Schlitz in Knopfbreite plus 2 mm, hier 27 mm)\nErweitert: Vierlochknopf (etwa 2,5 cm), zweiter Filzstreifen (12 × 5 cm), Lineal\nBildkarten je Paar (6, gezeichnet und beschriftet): „Faden einfädeln“, „Knoten machen“, „von hinten hoch durch Loch 1“, „durch Loch 2 nach hinten“, „fünfmal wiederholen“, „hinten vernähen und abschneiden“\nAbholschein (A6): „Auftrag: Knopf annähen. Werkstattkind: … Kundschaft: … Zugprobe: hält / Faden rutscht nach. Knöpfprobe: passt / passt nicht. Angenommen / bitte nachbessern, weil …“, neben jeder Probe ein kleines Bild\nLehrkraft: Jacke oder Hemd mit fehlendem Knopf, Pappknopf mit zwei Löchern (etwa 20 cm), Pappe mit zwei Löchern, Kordel, 3 Smiley-Karten, Abholkorb, Restekiste\nVorher: Nadel durch alle Knöpfe ziehen, die Prüflasche mit den Knöpfen ausprobieren, für jedes Kind ein Stück vorbereiten",
+  "notizen": "Didaktischer Schwerpunkt\n– Der Knopf hält durch drei Dinge: Knoten, mehrmals durch die Löcher, Vernähen auf der Rückseite.\n– Repariert wird für eine Kundschaft. Die Jacke selbst wird nicht in der Stunde genäht.\n\nSchritte für die Bildkarten\n– 1 Faden einfädeln, doppelt legen.\n– 2 Enden zusammen zu einem dicken Knoten binden.\n– 3 Von hinten durch Stoff und Loch 1 stechen.\n– 4 Durch Loch 2 und Stoff nach hinten.\n– 5 Fünfmal wiederholen, nicht zu lose.\n– 6 Hinten zwei kleine Stiche, durch die Schlaufe ziehen, abschneiden.\n\nKnopfschlitz (Erweitert)\n– Filzstreifen in der Mitte quer falten, vom Falz aus den halben Schlitz einschneiden (Knopfbreite plus 2 mm, halbiert), aufklappen. Bei 2,5 cm Knopfbreite sind das etwa 14 mm vom Falz.\n– Geht der Knopf nicht durch, den Schlitz 1 mm länger schneiden.\n\nVierlochknopf\n– Zwei gegenüberliegende Löcher dreimal, dann die anderen zwei dreimal: So entsteht ein Kreuz.\n\nDifferenzierung\n– Basis: Zweilochknopf, fester Filz, Einfädelhilfe, vier statt sechs Bildkarten (Knoten, hoch, runter, vernähen), Abholschein mit Kreuzen.\n– Erweitert: Vierlochknopf mit Kreuz, eigener Knopfschlitz, schriftlicher Grund.\n– Alle nähen selbst einen Knopf an und prüfen als Kundschaft.\n\nSicherheit\n– Nadeln ausgezählt ausgeben und zurückzählen, außerhalb des Nähens stecken sie im Nadelkissen.\n– Am Tisch bleiben, solange die Nadel in der Hand ist. Faden nach oben ziehen, nicht zum Gesicht des Nachbarkindes.\n– Scheren geschlossen weitergeben.\n\nWenn die Zeit knapp wird\n– Fäden vorher zuschneiden und Knoten bei Bedarf vorbereiten.\n– Die Nachbesserung in eine spätere Freiarbeit legen.",
+  "sachanalyse": "Reparieren mit Nadel und Faden\n– Zu den Näharbeiten gehört das Annähen eines Knopfes [[lpwe26 13]]\n– Fadenanfang und Fadenende werden sachgemäß vernäht oder verstochen [[lpwe26 13]]\nWerkzeug\n– Zur Ausstattung gehören je fünf Näh-, Stick- und Stopfnadeln je Kind in verschiedenen Stärken [[oot 48]]\n– Zur Ausstattung gehören Scheren für Stoff, dazu eine Schere für Stoff und Papier je Kind [[oot 48]]\nKönnen, das dabei wächst\n– Die österreichische Handreichung nennt für die 2. Schulstufe das Handnähen mit passenden Materialien [[oot 18, 19]]\n– Dort üben die Kinder unter Anleitung den Umgang mit Nadel und Faden und das Hantieren mit der Schere auf Stoff [[oot 18, 19]]\n– Beim Fädeln, Einfädeln und Sticken wird die Kleinmotorik kontrolliert und gesteuert [[oot 12]]\n– Beispiele für Bewertungskriterien der 3. und 4. Schulstufe nennen Sticken und Nähen [[oot 42, 44]]",
+  "lernvoraussetzungen": "Die Kinder schneiden sicher mit der Schere und haben schon einen Knoten gebunden. Mit Nadel und Faden haben sie unterschiedlich viel Erfahrung.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen einfachen Knoten binden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Schere sicher führen und weitergeben",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Reihenfolge von Handgriffen nachvollziehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Rückmeldung freundlich sagen und annehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Knopf hält schon, wenn der Faden einmal durch die Löcher geht."
+    },
+    {
+     "t": "Ist etwas kaputt, muss man es wegwerfen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "großer Knopf, Einfädler und vier Bildkarten für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Vierlochknopf und Knopfschlitz für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Knoten, vernähen und Schlitz beim Zeigen benennen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kundenstücke, Knöpfe und Prüflaschen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Vormachen am Pappknopf in der richtigen Reihenfolge die Bildkarten mit den Handgriffen ordnen.",
+   "Die Schülerinnen und Schüler können mit Nadel und doppeltem Faden haltbar und mit vernähtem Faden einen Knopf auf das Kundenstück nähen.",
+   "Die Schülerinnen und Schüler können mit der Zug- und der Knöpfprobe nach beiden Prüfpunkten die Reparatur eines Werkstattkindes prüfen.",
+   "Die Schülerinnen und Schüler können am eigenen Kundenstück mit den Wörtern Knoten, Löcher und vernähen begründen, warum der Knopf hält."
+  ]
+ },
+ "blaetter": []
+}

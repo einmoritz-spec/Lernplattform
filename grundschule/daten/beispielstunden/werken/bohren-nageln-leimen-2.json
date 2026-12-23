@@ -1,0 +1,388 @@
+{
+ "thema": "werken/bohren-nageln-leimen",
+ "titel": "Erst bohren, dann schrauben: Unser Schlüsselbrett bleibt ganz",
+ "kurz": "Die Kinder vergleichen Schrauben mit und ohne Vorbohren und bauen danach ein Schlüsselbrett mit Haken, das nicht reißt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Schraubverbindungen in Weichholz nach dem Vorbohren sachgerecht und sicher herstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-8",
+    "t": "das Nageln und/oder Schrauben"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum man vorbohrt, und schraube Haken in mein Schlüsselbrett, ohne dass das Holz reißt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Probeholz mit vier Schrauben",
+     "mass": "genau",
+     "inhalt": "das Eindrehen mit und ohne Vorbohren",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit der Prüftabelle an der Tafel, je Feld ein Kreuz oder ein Strich",
+     "erw": "mit einer Begründung, warum am Rand etwas anderes geschieht als in der Mitte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der gerissenen Leiste",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein vorgebohrtes Loch beim Schrauben hilft"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „Platz“, „Führung“, „Riss“ und dem Satzanfang „Wir bohren vor, weil …“",
+     "erw": "mit einem Satz zum Rand und einem Satz zum geraden Sitz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an vorgegebenen oder selbst eingeteilten Punkten",
+     "mass": "sachgerecht und sicher",
+     "inhalt": "Schraubhaken in das Schlüsselbrett",
+     "op": "eindrehen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei vorgezeichneten Punkten, Vorstecher und Nagelbohrer mit Tiefenmarke",
+     "erw": "mit drei Haken in selbst gemessenen gleichen Abständen und einer angeschraubten Aufhängelasche"
+    },
+    "quelle": {
+     "id": "th26-we-8",
+     "t": "das Nageln und/oder Schrauben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit drei Prüffragen",
+     "mass": "ehrlich",
+     "inhalt": "das eigene Schlüsselbrett",
+     "op": "beurteilen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Daumen hoch oder quer zu jeder Prüffrage",
+     "erw": "mit einem Grund für jede Antwort und einem Tipp an das Partnerkind"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das kaputte Fundstück",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt eine Leiste in die Mitte, die am Ende gerissen ist und in deren Riss noch die Schraube steckt. Wartet.\nSagt: „Das sollte ein Schlüsselbrett werden. Was ist hier passiert?“\nSchreibt die Vermutungen an die Tafel, ohne zu werten.\nZeigt das fertige Muster mit Schlüsselbund und nennt das Ziel: „Jedes Kind baut heute eins, und kein Brett soll reißen.“",
+    "kinder": "Betrachten das Fundstück, ohne es herumzureichen.\nVermuten, zum Beispiel „Die Schraube war zu dick“, „Sie war zu nah am Ende“, „Er hat zu fest gedreht“.\nSehen sich das Muster an.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "gerissene Leiste mit Schraube"
+     },
+     {
+      "typ": "frei",
+      "name": "fertiges Muster-Schlüsselbrett mit Schlüsselbund"
+     }
+    ],
+    "kommentar": "Ein echter Schaden wirft die Frage der Stunde von selbst auf. Die Vermutungen bleiben stehen und werden gleich am Holz geprüft."
+   },
+   {
+    "phase": "Werkzeug-Einweisung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Spannt ein Probeholz mit Unterlage mit der Schraubzwinge fest.\nZeigt den Vorstecher: flach ansetzen, aufstellen, drücken. „Nie mit dem Hammer daraufschlagen.“\nZeigt den Nagelbohrer: anfangs drücken und rechtsherum drehen, dann nur drehen, linksherum heraus. „Die zweite Hand liegt nie hinter dem Werkstück.“\nZeigt den Schraubendreher: passend zur Schraube, beim Ansetzen drücken und drehen, beim Weiterdrehen nicht zusätzlich drücken.\nLässt drei Kinder je eine Regel wiederholen.",
+    "kinder": "Schauen aus der Nähe zu, ohne Werkzeug in der Hand.\nSprechen die Drehrichtungen mit und machen sie in der Luft nach.\nWiederholen: Vorstecher ohne Hammer, Haltehand aus dem Weg, passender Schraubendreher.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Probeholz, Unterlage, Schraubzwinge, Vorstecher, Nagelbohrer, Schraube, Schraubendreher"
+     }
+    ],
+    "kommentar": "Vorstecher und Nagelbohrer sind spitz. Erst wenn jedes Kind die Regeln gehört und gesehen hat, werden sie ausgeteilt."
+   },
+   {
+    "phase": "Schraubprobe",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt je Paar ein Probeholz mit den angezeichneten Feldern A, B, C, D aus und zeichnet die Tabelle an die Tafel.\nSagt: „A und C ohne Loch, B und D erst vorstechen und vorbohren. A und B liegen in der Mitte, C und D am Ende. Vorher vermutet ihr.“\nGeht herum, prüft die Zwinge und fragt: „Wie leicht ging es? Steht die Schraube gerade? Seht ihr einen Riss?“\nHilft beim Ansetzen ohne Loch: Die Schraube wird in einem eingeschnittenen Pappstreifen gehalten.",
+    "kinder": "Spannen das Probeholz fest und vermuten, in welchem Feld es reißt.\nKind 1 dreht in A und C, Kind 2 sticht vor, bohrt und schraubt in B und D. Das andere Kind schaut von der Seite, ob die Schraube senkrecht steht.\nSchreiben neben jedes Feld „leicht“ oder „schwer“, „gerade“ oder „schief“, „Riss“ oder „ganz“.\nBrechen ab, wenn eine Schraube sich nicht mehr drehen lässt, und notieren „schwer“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: Probeholz, Unterlage, Schraubzwinge, vier Schrauben, Vorstecher, Nagelbohrer, Schraubendreher, Pappstreifen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die vier Felder ändern nur zwei Dinge: Loch und Lage. So lässt sich sehen, was das Vorbohren bewirkt und wo es besonders wichtig ist.",
+    "auftrag": [
+     "16 Minuten",
+     "Dreht vier Schrauben ein und vergleicht: leicht oder schwer, gerade oder schief, Riss oder ganz.",
+     "Zu zweit, ein Kind schraubt, eines beobachtet, dann Tausch.",
+     "Tabelle an der Tafel, Pappstreifen als Halter",
+     "Fertig, wenn neben allen vier Feldern notiert ist.",
+     "Zeigt eurem Nachbarpaar die Felder C und D.",
+     "Schraubprobe A bis D"
+    ]
+   },
+   {
+    "phase": "Werkstattregel",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bittet je zwei Paare, ihre Probehölzer nebeneinanderzulegen.\nFragt: „Wo ging es leicht? Wo ist etwas gerissen oder schief? Was war dort anders?“\nFragt: „Was macht das Loch für die Schraube?“ und gibt die Wörter Platz und Führung.\nSammelt die Regel an der Tafel und streicht bei den Vermutungen vom Anfang, was nicht passt.",
+    "kinder": "Vergleichen die vier Felder mit dem Nachbarpaar und lassen sich ihre Regel am Holz bestätigen.\nBerichten ihre Beobachtungen.\nErklären: „Die Schraube braucht Platz. Ohne Loch drängt sie das Holz auseinander. Das Loch führt sie.“\nFormulieren zum Beispiel: „Erst vorbohren, dann schrauben, besonders nah am Ende.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die beschrifteten Probehölzer"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Regel entsteht aus den eigenen Hölzern. Weicht ein Ergebnis ab, wird es nicht übergangen, sondern nach Holz, Abstand und Druck gefragt.",
+    "auftrag": [
+     "8 Minuten",
+     "Vergleicht eure Probehölzer und sagt eine Regel.",
+     "In der Vierergruppe aus zwei Paaren",
+     "Wortkarten „Platz“, „Führung“, „Riss“",
+     "Fertig, wenn jedes Kind die Regel mit „weil“ sagen kann.",
+     "Ein anderes Kind der Gruppe wiederholt die Regel.",
+     "Unsere Werkstattregel"
+    ]
+   },
+   {
+    "phase": "Schlüsselbrett bauen",
+    "min": 36,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt Brettchen aus und zeigt die Punkte: auf der Mittellinie, 3 cm von der Kante.\nBasis: zwei Punkte sind vorgezeichnet. Erweitert: „Teile selbst so ein, dass alle Abstände gleich sind.“\nPrüft bei jedem Kind den ersten Punkt und die Tiefenmarke am Nagelbohrer: Klebestreifen 1 cm über der Spitze.\nZeigt das Eindrehen des Hakens: mit den Fingern beginnen, dann einen dicken Nagel durch den Haken stecken und als Hebel drehen.\nKündigt nach 28 Minuten das Aufräumen an und lässt Werkzeug zählen.",
+    "kinder": "Messen und markieren die Punkte, das Partnerkind misst nach.\nStechen vor und bohren bis zur Tiefenmarke, das Brett eingespannt auf der Unterlage.\nDrehen die Haken ein, bis das Gewinde verschwunden ist, und richten sie nach oben.\nWechseln sich ab: Ein Kind arbeitet, eines hält Abstand und prüft von der Seite, ob der Bohrer senkrecht steht.\nSchnelle schleifen die Kanten. Erweitert schraubt die Aufhängelasche an.\nRäumen auf und zählen die Werkzeuge.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind: Brettchen und zwei oder drei Schraubhaken"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Lineal, Bleistift, Vorstecher, Nagelbohrer mit Klebestreifen, Zwinge, Unterlage, dicker Nagel"
+     },
+     {
+      "typ": "frei",
+      "name": "für Erweitert: Lasche, zwei Senkkopfschrauben, Handversenker, Nagelbohrer 3 mm"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Regel wird sofort gebraucht. Die Tiefenmarke verhindert, dass durchgebohrt wird, und der Werkzeugwechsel im Paar gibt jedem Kind Pausen zum Zuschauen und Prüfen.",
+    "auftrag": [
+     "36 Minuten mit Aufräumen",
+     "Markiere, stich vor, bohre und drehe die Haken ein.",
+     "Jedes Kind sein Brett, mit dem Partnerkind abwechselnd",
+     "Muster, Werkstattregel an der Tafel, Schrittfolge an der Tafel",
+     "Fertig, wenn alle Haken fest sitzen und nach oben zeigen.",
+     "Das Partnerkind prüft: gerade, ganz, fest.",
+     "Schlüsselbrett"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt jedes Paar die Bretter vor sich legen, hängt an zwei Bretter den Schlüsselbund.\nFragt nacheinander: „Ist dein Holz ganz? Sitzen die Haken gerade? Halten sie fest?“\nZeigt das Fundstück vom Anfang: „Welchen Rat gibst du dem, der das gebaut hat?“\nSammelt die Bretter mit Namen ein.",
+    "kinder": "Beantworten jede Prüffrage mit dem Daumen.\nSagen, was gut ging und was schief wurde, und woran es lag.\nGeben Rat: „Zuerst ein kleines Loch bohren, dann schrauben, und nicht zu nah ans Ende.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "gerissene Leiste"
+     },
+     {
+      "typ": "frei",
+      "name": "Schlüsselbund"
+     },
+     {
+      "typ": "frei",
+      "name": "fertige Bretter"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Fundstück zeigt, ob die Kinder die Ursache erklären und als Rat weitergeben können."
+   }
+  ],
+  "material": "Je Kind: 1 Brettchen Fichte oder Kiefer 30 cm × 6 cm × 2 cm, astfrei an den Hakenstellen; Schraubhaken etwa 3 cm lang (Basis 2, Erweitert 3)\nJe Paar: 1 Probeholz Kiefer 25 cm × 4 cm × 2 cm mit Feldern: A und B in der Mitte (10 cm und 15 cm vom linken Ende), C 1 cm vom linken Ende, D 1 cm vom rechten Ende\nJe Paar: 4 Holzschrauben 3,5 × 30 mm mit Kreuzschlitz, passender Schraubendreher, Vorstecher, Nagelbohrer 2 mm, Schraubzwinge, Unterlage, Lineal, Bleistift, Klebestreifen, eingeschnittener Pappstreifen, dicker Nagel als Drehhilfe\nErweitert, je Kind: 1 Aufhängelasche aus 8 mm starkem Holz, 10 cm × 3 cm, mit einem vorgebohrten Nagelloch 1 cm unter dem oberen Rand und zwei Schraubenpunkten im unteren Streifen (1,5 cm hoch); 2 Senkkopfschrauben 3 × 16 mm; dazu 2 Handversenker und 2 Nagelbohrer 3 mm für alle\nLehrkraft: gerissene Leiste mit Schraube, Muster mit Schlüsselbund, Schleifpapier 120\nVorher ausprobieren: Mit genau diesem Holz muss die Schraube in C ohne Loch reißen oder deutlich schwerer gehen als in D. Sonst näher ans Ende setzen oder eine 4-mm-Schraube nehmen. Die Haken dürfen nicht hinten herauskommen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Das vorgebohrte Loch gibt der Schraube Platz und Führung. Darum reißt das Holz seltener und die Schraube sitzt gerade.\n– Nageln und Leimen kommen heute nicht vor.\n\nTafelbild\n– Überschrift: Erst bohren, dann schrauben\n– Tabelle mit den Zeilen A (Mitte, ohne Loch), B (Mitte, mit Loch), C (Ende, ohne Loch), D (Ende, mit Loch) und den Spalten „leicht oder schwer“, „gerade oder schief“, „Riss oder ganz“\n– Schrittfolge: messen, markieren, vorstechen, vorbohren, eindrehen\n– Regel: Erst vorbohren, dann schrauben. Das Loch gibt Platz und Führung.\n\nMaße am Brettchen\n– Alle Punkte liegen 3 cm von der langen Kante.\n– Basis: 10 cm und 20 cm vom linken Ende, das sind dreimal 10 cm.\n– Erweitert: 7,5 cm, 15 cm und 22,5 cm, das sind viermal 7,5 cm.\n\nAufhängelasche (Erweitert)\n– Die Lasche liegt mittig hinten am oberen Rand, 1,5 cm auf dem Brett, 1,5 cm darüber mit dem Nagelloch.\n– Durch die Lasche 3 mm bohren, ansenken, im Brett mit 2 mm etwa 8 mm tief vorbohren, dann verschrauben. So schaut vorn nichts heraus.\n\nDifferenzierung\n– Basis: vorgezeichnete Punkte, zwei Haken, Vorstecher und Nagelbohrer mit Tiefenmarke, Ankreuzen an der Tafel.\n– Erweitert: Abstände selbst berechnen und messen, drei Haken, Aufhängelasche mit Senkkopfschrauben.\n– Sprache: Vorstecher, Nagelbohrer, Schraube, Gewinde, Riss und Unterlage am Gegenstand zeigen.\n\nSicherheit\n– Vorstecher und Nagelbohrer nur nach der Einweisung und unter Aufsicht, sie liegen zwischen den Schritten flach auf dem Tisch.\n– Das Werkstück ist immer eingespannt und wird nicht in der Hand gebohrt.\n– Lange Haare zusammenbinden, Schrauben in einer Schale, nichts in den Mund.\n\nWenn die Zeit knapp wird\n– Jedes Kind dreht nur zwei Haken ein. Die Aufhängelasche und das Schleifen folgen in der nächsten Stunde.",
+  "sachanalyse": "Ein Loch vorbereiten\n– Ein Universal-Spiralbohrer mit flacher Schneide braucht ein vorgestochenes Loch, ein Holzbohrer mit Zentrierspitze nicht [[lihhwz]]\n– Den Nagelbohrer dreht man im Uhrzeigersinn, anfangs mit Druck, danach ohne, heraus geht es gegen den Uhrzeigersinn [[lihhwz]]\n– Der gehärtete Nagelbohrer stellt Löcher mit geringem Durchmesser in dünnem Material her [[swk 39–43]]\n– Der Vorstecher wird zuerst flach angesetzt, damit der Punkt genau getroffen wird [[lihhwz]]\nSchrauben\n– Kreuzschlitzschrauben gibt es in zwei Formen, Pozidriv und Phillips, der Schraubendreher muss dazu passen [[lihhwz]]\n– Schlitz- und Kreuzschraubendreher dienen zum Festdrehen und Lösen von Schraubverbindungen [[swk 39–43]]\n– Mit dem Handversenker werden Bohrlöcher versäubert, geglättet und angesenkt [[swk 39–43]]\nSpannen und sicher arbeiten\n– Die Schraubzwinge spannt einzelne Werkstückteile fest [[swk 39–43]]\n– Das Werkstück liegt beim Bohren auf einer Unterlage und wird nie mit der anderen Hand gehalten [[lihhwz]]\n– Im Schraubstock hält man Werkstücke mit Schutzbacken fest [[swk 39–43]]",
+  "lernvoraussetzungen": "Die Kinder können mit dem Lineal in Zentimetern messen und kennen die Werkraumregeln. Eine Schraube haben viele schon gesehen, selbst gebohrt haben wenige.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen mit dem Lineal in Zentimetern abmessen und markieren",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Werkzeug nach Ansage benutzen und wieder flach ablegen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Beobachtungen am Werkstück in kurzen Sätzen nennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Holz reißt nur, wenn man zu fest dreht."
+    },
+    {
+     "t": "Ein Loch macht die Schraube locker, weil Material fehlt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Punkte für die Basis vorzeichnen und Tiefenmarken vorbereiten",
+     "art": "diff"
+    },
+    {
+     "t": "Aufhängelasche als Zusatz für schnelle Kinder bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Werkzeugnamen am Gegenstand klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Schraubprobe mit dem vorhandenen Holz selbst testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Probeholz mit vier Schrauben genau das Eindrehen mit und ohne Vorbohren vergleichen.",
+   "Die Schülerinnen und Schüler können am Beispiel der gerissenen Leiste mit eigenen Worten begründen, warum ein vorgebohrtes Loch beim Schrauben hilft.",
+   "Die Schülerinnen und Schüler können an vorgegebenen oder selbst eingeteilten Punkten sachgerecht und sicher Schraubhaken in das Schlüsselbrett eindrehen.",
+   "Die Schülerinnen und Schüler können mit drei Prüffragen ehrlich das eigene Schlüsselbrett beurteilen."
+  ]
+ },
+ "blaetter": []
+}
