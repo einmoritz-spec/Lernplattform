@@ -55,20 +55,16 @@ Das Unterrichtsmaterial der Gedenkstätte zu Kindern und Jugendlichen im Lager i
 - Kinder kennen einzelne Orte, etwa von Verwandten oder Ausflügen, aber nicht, wie sie zueinander liegen. [[adaerde18 224]] Lage und Entfernung werden sicherer, wenn solche Aufgaben mehrmals gelöst werden. [[adaerde18 224–225]]
 - Manche Kinder glauben, Flüsse fließen vom Meer ins Land. [[schubert18 150]] An der Saale lässt sich der Weg von der Quelle zur Mündung mit dem Finger verfolgen.
 - Ältere Karten zeigen Eisenach als kreisfreie Stadt. Seit Juli 2021 gehört es wieder zum Wartburgkreis. [[thstatg 1]]
-- Landeshauptstadt (Erfurt) und Hauptstadt (Berlin) werden verwechselt. [[ohne Beleg]]
 
 ## Bilder
 ![Thüringen mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-th.svg)
 
 ## Unterrichtsideen
 - **Meine Orte in Thüringen:** Jedes Kind markiert auf einer Umrisskarte Orte, die es kennt. Gemeinsam sucht die Klasse, was dazwischenliegt, und wiederholt die Aufgabe nach einigen Wochen. So wachsen die einzelnen Ortsinseln zusammen. [[adaerde18 224–225]]
-- **Stumme Karte von Thüringen** (Kl. 4): Mit dem Atlas Erfurt, Weimar, Jena und zwei Städte nach Wahl, drei Flüsse, zwei Stauseen, zwei Berge und den Hainich eintragen und eine Legende anlegen. Bei der Auswertung beschreiben die Kinder die Lage mit Himmelsrichtungen, ohne den Namen zu nennen, und die anderen raten. [[ohne Beleg]]
 - **Thüringenpuzzle:** Die 17 Landkreise [[thheu21 1]] und 5 kreisfreien Städte [[thstatk 1]] ausschneiden, zusammenlegen und den eigenen Kreis farbig hervorheben.
 - **Der Saale nach:** Den längsten Fluss des Landes [[thfluss 1]] auf der physischen Karte verfolgen und Städte und Stauseen am Weg eintragen.
 - **Wappen lesen:** Die acht Sterne zählen, vermuten, wofür sie stehen, und dann den achten Stern klären. [[thwap 1]] Danach entwirft jedes Kind ein Wappen für die Klasse.
 - **Sagenwanderung:** Eine Sage aus der Region oder die von Kaiser Barbarossa im Kyffhäuser [[kydenk 1]] erzählen und den Ort auf der Karte suchen.
-- **Ausflug mit Forscherauftrag:** Wartburg, Weimar, Baumkronenpfad im Hainich oder Landtag in Erfurt. Vorher sammelt die Klasse Fragen, danach entsteht ein Steckbrief des Ortes. [[ohne Beleg]]
-- **Thüringer Klöße:** Kartoffeln reiben, kochen, formen und das Rezept als Vorgangsbeschreibung aufschreiben. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Thüringen-Memory.**

@@ -70,17 +70,15 @@ Für den Unterricht helfen die drei Grundsätze des **Beutelsbacher Konsenses** 
 - **Was macht dir Sorgen, was macht dir Hoffnung?** Zum Einstieg im Kreis offen fragen, wie es mit der Welt weitergehen soll: Sorgen, Ideen und Fragen. Alles kommt auf eine Wandzeitung und bestimmt, womit es weitergeht. [[wulfzi20 43]]
 - **Die Ziele entdecken:** Die Symbole der 17 Ziele liegen im Sitzkreis. Die Kinder vermuten, worum es geht und welches Problem dahintersteckt. Die Lehrkraft knüpft an Fragen von der Wandzeitung an, etwa zu sauberem Wasser. [[wulfzi20 44–45]]
 - **Unser Ziel:** Die Klasse stimmt über ein Ziel ab, oder Gruppen arbeiten zu verschiedenen Zielen. Sie recherchieren auf ausgewählten Seiten und mit Kindersuchmaschinen. [[wulfzi20 45]]
-- **Drei Fragen an jedes Ding:** Was bedeutet das für die Wirtschaft, für die Umwelt und für die Menschen? [[wulfzi20 46]] Die Fragen passen zu einem T-Shirt ebenso wie zu einer Banane oder einem Handy. [[ohne Beleg]]
+- **Drei Fragen an jedes Ding:** Was bedeutet das für die Wirtschaft, für die Umwelt und für die Menschen? [[wulfzi20 46]]
 - **Lernlandkarte:** Jedes Kind oder jede Gruppe hält auf einem Plakat fest, was sie herausgefunden hat, und ergänzt es nach der Vorstellung um Ideen der anderen. So wird sichtbar, wie die Ziele zusammenhängen. [[wulfzi20 46]]
 
 ### Weitere Ideen
-- **Ein Netz knüpfen:** Jedes Kind steht für ein Ziel. Ein Wollknäuel wandert, und wer es wirft, nennt einen Zusammenhang: „Ohne sauberes Wasser werden Menschen krank.“ [[ohne Beleg]]
-- **Unsere Schule prüfen:** Wo passt unsere Schule schon zu einem Ziel, wo noch nicht? Die Klasse wählt etwas, das sie wirklich ändern kann. [[ohne Beleg]] Wer selbst etwas bewirkt, traut sich mehr zu. [[wulfgr20 26]]
 - **Bausteine aus anderen Themen:** [Energiedetektive](#/thema/sachunterricht/energie), [die Reise einer Jeans](#/thema/sachunterricht/konsum-werbung), [Upcycling](#/thema/sachunterricht/muell), [die Tomate unter der Lupe](#/thema/sachunterricht/saison-region) und [Rettet die Bienen](#/thema/sachunterricht/insekten-bienen).
 
 ## Differenzierung
-- **Leichter:** Karten der Ziele mit Bild und ohne Schrift [[wulfzi20 45]]; mit nur drei oder vier Zielen arbeiten. [[ohne Beleg]]
-- **Schwerer:** Die Lernlandkarte um ein Interview, einen Buchtipp oder weitere Quellen ergänzen [[wulfzi20 46]]; zwei Ziele suchen, die sich im Weg stehen können. [[ohne Beleg]]
+- **Leichter:** Karten der Ziele mit Bild und ohne Schrift [[wulfzi20 45]]
+- **Schwerer:** Die Lernlandkarte um ein Interview, einen Buchtipp oder weitere Quellen ergänzen [[wulfzi20 46]]
 
 ## Wortschatz
 ### Nachhaltig leben

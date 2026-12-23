@@ -82,7 +82,7 @@ Einen Zollstock zum Rechteck biegen und eindrücken: Es verschiebt sich. Mit ein
 - **Baustellen-Beobachtung** aus sicherer Entfernung: Welche Fördermittel arbeiten dort?
 - **Partnerarbeit:** Seilwinde oder Bauaufzug mit Sperrvorrichtung bauen, dann Kran mit Ausleger und Gegengewicht.
 - **Mache den Kran stabil:** Als Knobelaufgabe überlegen die Kinder, wo das Gegengewicht sitzen muss. Vorher haben sie an Mobile und Wippe das Gleichgewicht erkundet. [[moelkg 49]]
-- **Handzeichen für den Kran:** Ein Kind weist mit vereinbarten Handzeichen ein, ein anderes bedient das Modell. [[ohne Beleg]] Echte Handzeichen und ihre Bedeutung zeigt das Kindermagazin des VDI. [[vdikran 19]]
+- **Handzeichen für den Kran:** Echte Handzeichen und ihre Bedeutung zeigt das Kindermagazin des VDI. [[vdikran 19]]
 - **Seilbahn im Klassenraum** zwischen zwei Stühlen mit einer Gondel aus Karton.
 - **Kranführer-Interview** oder Video eines Turmdrehkrans (BO, MB).
 

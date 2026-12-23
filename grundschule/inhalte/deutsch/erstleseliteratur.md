@@ -84,12 +84,10 @@ Fertige Unterrichtsbeispiele zu Erstlesebüchern, Sacherstlesebüchern und Erstl
 
 ### Weitere Ideen
 - **Texte der Klasse als Lesestoff:** Diktierte oder selbst geschriebene Geschichten der Kinder in Sinnzeilen und mit 14 bis 16 Punkt abtippen und als kleines Buch in die Leseecke stellen. Das Schriftbild folgt Conrady. [[conrady98 9–11]]
-- **Buch-Sprechstunde:** Kinder prüfen neue Erstlesebücher für die Leseecke: Worum geht es? Passt das Bild zum Text? Wo bin ich hängen geblieben? Wem würde ich es empfehlen? [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Bücher nach Phase und Textmodell anbieten statt nach Klasse; beim Vignettentext und Mischtext zu zweit oder mit Erwachsenen lesen. [[nefzer15 24–26]]
 - **Fördern:** Texte in Sinnzeilen umbrechen, schwierige Zusammensetzungen und lange Zusätze ersetzen. [[conrady98 8–11]]
-- **Fordern:** längere Geschichten und Reihen für Phase 4; Kinder schreiben selbst einen Text für die Jüngeren und achten auf Wörter, Sätze und Zeilen. [[ohne Beleg]]
 
 ## Wortschatz
 ### Textmodelle und Phasen
@@ -119,4 +117,3 @@ Fertige Unterrichtsbeispiele zu Erstlesebüchern, Sacherstlesebüchern und Erstl
 - die Vignette: Bildchen, das ein Wort ersetzt; sie soll eindeutig sein (Pfeile helfen bei Details) [[nefzer15 29–30]]
 - die Wörterliste: gehört ans Buchende, muss vollständig sein und die Wortform aus dem Text zeigen; alphabetisch geordnet stehen Einzahl und Mehrzahl beieinander [[nefzer15 29–30]]
 - das implizite literarische Lernen: Wer vorliest, fördert es, etwa durch Tempo und Pausen, die Vorstellungen entstehen lassen [[spin06ll 7, 16]]
-
