@@ -1,0 +1,412 @@
+{
+ "thema": "sachunterricht/magnetismus",
+ "titel": "Pino läuft von selbst: Wir bauen ein Magnettheater",
+ "kurz": "Die Kinder prüfen, durch welche Böden und wie weit ein Magnet eine Papierfigur bewegt, und bauen damit ein eigenes kleines Theater.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wirkungen des Magnetismus durch verschiedene Stoffe mit Hilfe von Versuchen erforschen und beim Bau eines Magnettheaters anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wodurch ein Magnet wirkt, und bauen damit ein Theater.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Stationen mit Hilfe der Prüfkarte",
+     "mass": "genau",
+     "inhalt": "die Vermutungen der Gruppe mit den Beobachtungen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Zeigekarten „folgt“ und „bleibt stehen“",
+     "erw": "mit der Profikarte und einem Grund zu jeder Überraschung"
+    },
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Bierdeckelturms",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass der Magnet mit wachsendem Abstand schwächer wirkt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Je mehr Deckel dazwischen liegen, desto …“",
+     "erw": "mit einer Beschreibung, wie sich die Bewegung schon vor dem Stehenbleiben ändert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich von dickem Buch und dünnem Backblech",
+     "mass": "in je einem Satz mit „weil“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Figur stehen bleibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Wortkarten „zu weit weg“ und „Eisen“",
+     "erw": "mit eigenen Sätzen zu beiden Gründen und dem Vergleich mit dem dünnen Heft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Karton, Papierfiguren und Magneten in der Gruppe",
+     "mass": "funktionstüchtig",
+     "inhalt": "eine Theaterbühne für eine kurze Szene",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Szenenkarte aus drei Schritten",
+     "erw": "mit eigener Szene und einer selbst gebauten Zauberstelle, an der die Figur stehen bleibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Sitzt hinter der vorbereiteten Bühne, eine Hand mit dem Magneten ist unter dem Boden versteckt. Erzählt „Pino sucht den Käse“ (Text in den Notizen) und lässt die Maus dabei laufen.\nFragt: „Ich berühre Pino nicht. Wer bewegt die Maus?“ Sammelt Vermutungen.\nZeigt die versteckte Hand und fragt: „Zwischen Magnet und Maus ist Pappe. Geht das durch alles hindurch?“\nSchreibt die Forscherfrage an: Wodurch wirkt ein Magnet? Nennt das Ziel: Jede Gruppe spielt heute ihr eigenes Magnettheater.",
+    "kinder": "Hören zu und beobachten die Maus.\nVermuten, zum Beispiel „Da ist ein Faden“, „Unten ist ein Magnet“.\nSagen, was sie erwarten, zum Beispiel „Durch Holz geht das nicht“.\nLesen die Forscherfrage laut.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vorführbühne mit Tuch davor, Figur „Maus Pino“ mit Büroklammer, Käse aus Papier, ein großer Magnet"
+     }
+    ],
+    "kommentar": "Die Maus bewegt sich, ohne berührt zu werden. Das stellt die Vorstellung in Frage, ein Magnet wirke nur bei Berührung, und gibt dem Forschen einen Zweck: Wer das Theater bauen will, muss wissen, wodurch der Magnet wirkt."
+   },
+   {
+    "phase": "Vermutungen",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt nacheinander auf die aufgebauten Stationen und benennt Pappe, Schreibheft, dickes Buch, Holzbrett, Wasserschale, Backblech und Bierdeckel. Sagt: „Das Backblech ist aus Eisen.“\nVerteilt je Gruppe eine Prüfkarte und liest die erste Zeile vor: „Folgt Pino durch die Pappe?“\nLässt die Spalte „Wir vermuten“ ausfüllen, beim Bierdeckelturm mit einer Zahl.\nErklärt die vier Aufgaben an den Stationen und das Wechselzeichen.",
+    "kinder": "Benennen die Dinge mit.\nLegen die Prüfkarte in die Mitte.\nEinigen sich und kreuzen an. Bei Streit gilt die Mehrheit, bei Gleichstand ein Fragezeichen.\nVerteilen die Aufgaben: Magnet, Figur, Ansagen, Ankreuzen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die aufgebauten Stationen, je Gruppe eine Prüfkarte"
+     }
+    ],
+    "kommentar": "Die Vermutung wird vor dem Versuch schriftlich festgelegt. So bleibt sichtbar, wo die Beobachtung überrascht, und niemand kann seine Meinung unbemerkt anpassen."
+   },
+   {
+    "phase": "Forschen an Stationen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Schickt jede Gruppe mit Magnet, Testfigur und Prüfkarte an eine Station und stellt den Timer auf 3 Minuten.\nGibt das Wechselzeichen: Gruppen rücken eine Station weiter, die Aufgaben wandern im Kreis.\nFragt an Station 2: „Heft und Buch sind beide aus Papier. Was ist anders?“\nFragt an Station 5: „Das Blech ist dünn. Was macht der Magnet damit?“\nFragt an Station 6: „Wie läuft Pino, kurz bevor er stehen bleibt?“\nLässt nach der letzten Runde jede Gruppe das Prüfding ihres Tisches mitbringen und den Tisch abwischen.",
+    "kinder": "Lesen die Stationskarte und setzen Pino auf den Boden.\nFühren den Magneten unter dem Boden entlang, sagen „folgt“ oder „bleibt stehen“ und kreuzen in „Wir sehen“ an.\nAntworten etwa: „Das Buch ist viel dicker.“\nBeobachten: „Der Magnet klebt am Blech.“\nZählen die Deckel und beschreiben: „Sie wackelt nur noch.“\nSetzen die Station auf Anfang zurück, bevor sie wechseln. Nach der letzten Runde bringen sie das Prüfding in den Halbkreis.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "sechs Stationen mit Stationskarten (Aufbau in den Notizen), Zeigekarten, Profikarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jeder Boden steht nur einmal im Raum, das spart Material. Sechs Gruppen an sechs Stationen heißt: Niemand wartet, und durch den Aufgabenwechsel führt jedes Kind den Magneten selbst. Heft und Buch trennen Material und Dicke, das Blech zeigt die Ausnahme.",
+    "auftrag": [
+     "6 mal 3 Minuten",
+     "Prüft an jeder Station, ob Pino folgt, und kreuzt an.",
+     "In der Vierergruppe, die Aufgaben wechseln an jeder Station",
+     "Stationskarte mit Aufbauskizze, Zeigekarten",
+     "Fertig, wenn alle sieben Zeilen in „Wir sehen“ ausgefüllt sind.",
+     "Vergleicht an jeder Station Vermutung und Beobachtung.",
+     "Prüfkarte"
+    ]
+   },
+   {
+    "phase": "Forscherrunde und Sicherung",
+    "min": 13,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln",
+     "Hefteintrag"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Legt Wortkarten „folgt“ und „bleibt stehen“ aus. Jede Gruppe ordnet ein Prüfding zu (Gruppe 1 Pappe, 2 Heft und Buch, 3 Holz, 4 Wasser, 5 Blech, 6 Deckel). Bei Widerspruch wird nachgeprüft.\nFragt: „Heft folgt, Buch nicht. Liegt das am Papier?“ Stellt den Deckelturm daneben.\nFragt: „Das Blech ist dünner als das Buch. Warum bleibt Pino trotzdem stehen?“\nEntwickelt das Tafelbild (siehe Notizen) mit den drei Merksätzen.\nLässt den Hefteintrag schreiben und hilft beim Zeichnen.",
+    "kinder": "Legen ihr Ding zur passenden Karte und nennen Vermutung und Ergebnis.\nErklären: „Nein, der Magnet ist beim Buch zu weit weg.“\nErklären: „Das Blech ist aus Eisen. Der Magnet hängt am Blech und kommt nicht durch.“\nFormulieren die Merksätze mit.\nZeichnen Figur, Boden und Magnet und schreiben die Sätze ins Heft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Prüfdinge, Wortkarten, Tafel, Hefte"
+     }
+    ],
+    "kommentar": "Zwei Gründe für dasselbe Ergebnis müssen auseinandergehalten werden: Beim dicken Buch liegt es am Abstand, beim Blech am Eisen. Erst dieser Vergleich verhindert den Fehlschluss, Papier halte den Magneten auf.",
+    "auftrag": [
+     "6 Minuten für den Hefteintrag",
+     "Zeichne Pino, den Boden und den Magneten und schreibe die Merksätze dazu.",
+     "Allein",
+     "Tafelbild, Wortkarten",
+     "Fertig, wenn Zeichnung und Sätze im Heft stehen.",
+     "Zeige dem Nachbarkind in deiner Zeichnung, wo der Magnet ist.",
+     "Hefteintrag „Wodurch wirkt ein Magnet?“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 3,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Eine Hand ist der Magnet, das Partnerkind ist Pino und folgt ihr. Ist die Hand nah, geht Pino flott. Ist sie weit weg, wird Pino langsam und bleibt stehen.“ Lässt nach der Hälfte tauschen.",
+    "kinder": "Führen und folgen zu zweit auf der Stelle, ohne sich zu berühren, und tauschen dann.",
+    "medien": [],
+    "kommentar": "Die Kinder lockern sich und spielen dabei den Zusammenhang von Abstand und Wirkung nach, den sie gleich beim Bauen brauchen."
+   },
+   {
+    "phase": "Bauen und Proben",
+    "min": 23,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt, wie eine Figur entsteht (Fuß knicken, Klammer aufschieben), und nennt den Auftrag.\nVerteilt Baumaterial, zwei Magnete je Gruppe, Szenenkarten und Zauberkarten.\nFragt: „Welchen Boden nehmt ihr und warum?“\nHilft, wenn Figuren kippen: kleiner schneiden oder zweite Klammer.\nKündigt 8 Minuten vor Schluss die Probe an.",
+    "kinder": "Schauen zu.\nJedes Kind zeichnet und baut eine Figur (etwa 8 Minuten). Danach baut die Gruppe die Bühne und malt ein Bühnenbild.\nBegründen etwa: „Pappe, weil sie dünn ist und nicht aus Eisen.“\nTesten jede Figur auf der Bühne.\nProben die Szene: zwei Kinder führen die Magnete, zwei erzählen, dann wird getauscht. Wer früher fertig ist, malt ein Theaterschild.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Bühnenpappe, zwei Stützen, Kärtchen, Büroklammern, zwei große Magnete, Stifte, Schere, Klebeband, Szenenkarte, Zauberkarte, Bierdeckel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Bauen wird das Gelernte gebraucht: Der Boden muss dünn und frei von Eisen sein, und die Zauberstelle nutzt den Abstand. Eine eigene Figur je Kind sorgt dafür, dass alle etwas in der Hand haben.",
+    "auftrag": [
+     "23 Minuten",
+     "Baut eine Bühne mit Figuren und probt eine kurze Szene.",
+     "In der Vierergruppe, jedes Kind baut eine Figur",
+     "Vorführbühne zum Abschauen, Szenenkarte, Tafelbild",
+     "Fertig, wenn alle Figuren laufen und die Szene einmal ganz gespielt ist.",
+     "Spielt die Szene einmal und prüft: Berührt niemand die Figuren?",
+     "Magnettheater"
+    ]
+   },
+   {
+    "phase": "Aufführung",
+    "min": 9,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bildet drei Gruppenpaare. Erst spielt die eine Gruppe, die andere schaut von vorn zu, dann umgekehrt (je 3 Minuten).\nGibt dem Publikum die Fragen: „Wo ist der Magnet? Warum folgt die Figur? Gibt es eine Zauberstelle?“\nLässt zum Schluss eine freiwillige Gruppe für alle spielen (3 Minuten).",
+    "kinder": "Spielen ihre Szene und schauen der Partnergruppe zu.\nErklären den Trick, zum Beispiel „Unter der Zauberstelle ist der Magnet zu weit weg“. Die spielende Gruppe bestätigt oder verbessert.\nSehen die Szene der freiwilligen Gruppe an und klatschen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die sechs Bühnen"
+     }
+    ],
+    "kommentar": "Immer drei Gruppen spielen gleichzeitig. So kommt jede Gruppe dran, ohne dass 20 Kinder lange warten, und das Publikum hat mit dem Trick einen Beobachtungsauftrag."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt drei Rätsel: „Folgt Pino auf einem Zeichenkarton? Auf einem Stapel aus drei dicken Büchern? Auf dem Deckel einer Keksdose aus Eisen?“ Daumen hoch oder runter, dann ein Grund.\nHeftet ein Bild mit einem Magneten an die Tafel und fragt: „Wodurch wirkt er hier? Was passiert mit vielen Blättern?“ Probiert es aus.\nLässt reihum einen Satz sagen: „Überrascht hat mich …“\nZählt die Magnete gemeinsam mit den Kindern und sammelt sie ein.",
+    "kinder": "Zeigen: hoch, runter, runter. Begründen: „dünn“, „zu weit weg“, „Eisen“.\nErklären: „Durch das Papier. Bei zu vielen Blättern rutscht alles ab.“\nSagen ihren Satz oder geben weiter.\nGeben die Magnete zurück und zählen mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Magnettafel, ein Bild, ein Stapel Papier, ein Magnet"
+     }
+    ],
+    "kommentar": "Die Rätsel übertragen beide Gründe auf neue Fälle und zeigen, wer sie noch verwechselt. Der Tafelmagnet macht deutlich, dass die Kinder diese Wirkung durch Stoffe jeden Tag nutzen."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 2 große Magnete (Stab oder Ring, dazu 1 für die Lehrkraft und 2 Ersatz, zusammen 15), 1 Testfigur, 1 Prüfkarte, 2 Zeigekarten, 1 Profikarte, 1 Szenenkarte, 1 Zauberkarte, 1 Bühnenpappe (etwa 30 mal 20 cm), 2 gleich hohe Stützen (Bauklötze oder Bücher, etwa 10 cm), 2 Wortkarten „zu weit weg“ und „Eisen“, 6 Kärtchen (6 mal 8 cm), Büroklammern, Bierdeckel für die Zauberstelle (so viele wie beim Vortest an Station 6 und 5 dazu), Stifte, Schere, Klebeband\nStationen: je 2 Stützen; dünne Pappe (1); Schreibheft und ein mindestens 5 cm dickes Buch (2); Holzbrettchen, etwa 1 cm dick (3); flache Kunststoffschale mit 2 cm Wasser, 1 Büroklammer, Handtuch (4); Backblech aus Eisen, an dem der Magnet haftet (5); dünne Pappe und 30 Bierdeckel (6); 6 Stationskarten\nLehrkraft: Vorführbühne mit Tuch davor, Figur „Maus Pino“, Käse aus Papier, Timer, Wortkarten „folgt“, „bleibt stehen“, „zu weit weg“, „Eisen“ groß für die Tafel\nReflexion: Magnettafel, ein Bild, etwa 30 Blätter Papier, ein Keksdosendeckel aus Eisenblech zum Zeigen\nPrüfkarte (A5 quer), Spalten „Wir vermuten“ und „Wir sehen“, zum Ankreuzen „folgt“ oder „bleibt“: Pappe, Heft, dickes Buch, Holzbrett, Wasser, Backblech. Letzte Zeile: „Bierdeckel: Pino folgt bis ___ Deckel.“\nZeigekarten (Basis): „folgt“ mit laufender Figur, „bleibt stehen“ mit stehender Figur, auf der Rückseite „Je mehr Deckel dazwischen liegen, desto …“\nProfikarte (Erweitert): „Überrascht euch ein Ergebnis? Sagt, warum es so ist: zu weit weg oder Eisen? Station 6: Wie läuft Pino kurz vor dem Stehenbleiben?“\nSzenenkarte (Basis): „1. Eure Figur kommt auf die Bühne. 2. Sie sucht etwas und findet es. 3. Sie sagt Tschüs und geht heim.“\nZauberkarte (Erweitert): „Erfindet eine eigene Szene. Klebt Bierdeckel unter die Bühne, bis eure Figur dort stehen bleibt. Der Magnet fährt unten am Turm entlang.“\nVorher alles mit den eigenen Magneten ausprobieren: Pappe, Heft, Brett und Wasser müssen klappen, Buch und Blech nicht. Deckelzahl merken. Folgt Pino auch bei 30 Deckeln, an Station 6 dickere Pappstücke nehmen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Nicht, was angezogen wird, sondern wodurch und wie weit der Magnet wirkt. Pole und Kompass bleiben außen vor.\n– Die Figur bleibt aus zwei verschiedenen Gründen stehen: zu weit weg (dickes Buch, Deckelturm) oder Eisen dazwischen (Backblech). Diese Trennung ist das Ziel der Forscherrunde.\n– Nicht sagen „Buch und Holz bremsen den Magneten“. Bei diesen Stoffen kommt es auf die Dicke an.\n– Bleibt Pino im Deckelturm stehen, wirkt der Magnet noch schwach, seine Kraft reicht nur nicht mehr zum Ziehen.\nText zum Vorlesen (am besten frei erzählen)\n– „Das ist die Maus Pino. Pino wacht auf und riecht Käse. Sie schnuppert und läuft nach links. Nichts. Sie läuft nach rechts. Wieder nichts. Sie dreht eine Runde. Da liegt er ja! Pino knabbert, ist satt und läuft zufrieden nach Hause.“\nFiguren bauen\n– Kärtchen hochkant, Figur zeichnen (höchstens 6 cm), die unteren 2 cm nach hinten knicken, eine Büroklammer flach auf diesen Fuß schieben.\n– Testfiguren und Pino genauso bauen. Kippt eine Figur, hilft eine zweite Klammer oder ein breiterer Fuß.\nAufbau der Stationen\n– Je eine Station auf jedem der sechs Gruppentische, vor der Stunde aufgebaut. Die Magnete gibt es erst beim Start.\n– Immer gleich: Der Boden liegt auf zwei Stützen, Figur oben, Magnet unten.\nStationskarten\n– 1 Pappe: „Führt den Magneten unter der Pappe. Folgt Pino?“\n– 2 Heft und Buch: „Prüft zuerst mit dem Heft, dann mit dem dicken Buch.“\n– 3 Holzbrett: „Folgt Pino durch das Holz?“\n– 4 Wasser: „Pino bleibt hier trocken: Legt nur die Büroklammer ins Wasser und führt den Magneten unter der Schale. Folgt sie?“\n– 5 Backblech: „Dieses Blech ist aus Eisen. Folgt Pino? Achtet auch auf den Magneten.“\n– 6 Deckelturm: „Legt Deckel für Deckel auf die Pappe und setzt Pino obendrauf. Zählt, bis Pino nicht mehr folgt. Dann räumt alle Deckel ab.“\nErwartete Ergebnisse (nach dem eigenen Vortest)\n– folgt: Pappe, Heft, Holzbrett, Wasser. Bleibt stehen: dickes Buch, Backblech. Die Deckelzahl hängt vom Magneten ab.\n– Folgt Pino trotz Blech, zwei Bleche übereinander oder ein dickeres nehmen.\nTafelbild\n– Überschrift: Wodurch wirkt ein Magnet?\n– Skizze von der Seite: oben die Figur mit Klammer, in der Mitte der Boden, unten der Magnet.\n– Ein Magnet wirkt durch Pappe, Holz und Wasser. Er muss die Figur nicht berühren.\n– Je weiter er weg ist, desto schwächer wirkt er.\n– Ein Eisenblech schirmt ihn ab.\nDifferenzierung\n– Basis: Zeigekarten an den Stationen, Wortkarten „zu weit weg“ und „Eisen“ zum Erklären, Szenenkarte beim Bauen. Im Heft reicht die beschriftete Zeichnung mit einem Satz.\n– Erweitert: Profikarte an den Stationen, Zauberkarte mit Bierdeckeln beim Bauen. Im Heft zwei Zeichnungen: Buch und Blech, je mit einem Satz mit „weil“, dazu ein Vergleich mit dem dünnen Heft.\n– Alle führen den Magneten, prüfen an allen Stationen und spielen mit. Karten bekommt, wer sie braucht.\nSicherheit\n– Nur große Magnete, keine kleinen Kugel- oder Scheibenmagnete: Verschluckt können sie schwer verletzen [[bauaa]]. Bei Verschlucken Notruf 112 [[kisiv]].\n– Magnete nicht auf Handys, Uhren und Karten legen und nicht an einen Herzschrittmacher halten [[herzs]].\n– Am Backblech schnappt der Magnet an: Finger nicht dazwischen. Blech ohne scharfe Kanten nehmen.\n– Wasser sofort aufwischen. Magnete vor und nach der Stunde zählen.\nWenn die Zeit knapp wird\n– An den Stationen nach 2,5 Minuten wechseln, beim Bauen das Bühnenbild weglassen.\n– Aufführen nur in den Gruppenpaaren, die freiwillige Gruppe spielt in einer anderen Stunde.",
+  "sachanalyse": "Wirkung durch Stoffe und über Abstand\n– Ein Magnet muss einen Gegenstand nicht berühren, er wirkt schon aus der Entfernung [[moelmg 18]]\n– Stoffe, die sich nicht magnetisieren lassen, halten die Wirkung kaum auf, sie geht fast ungehindert hindurch [[moelmg 18]]\n– Je größer der Abstand, desto schwächer ist die Wirkung [[moelmg 31]]\n– Die Wirkung endet nicht an einer bestimmten Stelle plötzlich [[moelmg 31]]\n– Eine Platte aus Eisen schirmt die Wirkung ab [[leiin]]\n– Die abschirmende Eisenplatte wird dabei selbst angezogen [[leiin]]\nWas mit dem Magneten zusammenspielt\n– Angezogen werden Eisen, Nickel, Kobalt und Dinge, in denen diese Stoffe stecken, etwa solche aus Stahl [[leiin]]\n– An seinen Polen wirkt ein Magnet am stärksten [[hart13 11–12]]\nMagnete im Alltag und sicherer Umgang\n– Aus dem Alltag kennen Kinder Magnete an Kühlschrank und Tafel, in Spielzeug und in Verschlüssen [[moelmg 15]]\n– Starke Stöße und falsche Lagerung schwächen Magnete [[moelmg 57]]\n– Kleine, starke Magnete sind gefährlich: Zwei verschluckte Magnete können sich im Körper anziehen und lebensgefährlich verletzen [[bauaa]]\n– Starke Magnete gehören nicht direkt auf einen Herzschrittmacher [[herzs]]",
+  "lernvoraussetzungen": "Die Kinder wissen aus dem Alltag oder aus dem Unterricht, dass Magnete Dinge aus Eisen anziehen. Dass die Wirkung auch ohne Berührung und durch andere Stoffe hindurch besteht, haben viele noch nicht gezielt untersucht. Arbeiten in Vierergruppen, Ankreuzen auf einer Karte und der Wechsel an Stationen sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, dass eine Büroklammer vom Magneten angezogen wird",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine Vermutung festlegen und mit der Beobachtung vergleichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Wörter dick, dünn, nah und weit sicher verwenden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Vierergruppe Aufgaben abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Magnetkraft wirkt nur, wenn der Magnet den Gegenstand berührt."
+    },
+    {
+     "t": "Durch feste Dinge wie Holz oder Pappe geht der Magnet nicht hindurch."
+    },
+    {
+     "t": "Das dicke Buch hält den Magneten auf, weil es aus Papier ist. Die Dicke wird nicht als Abstand gesehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigekarten und zwei Wortkarten zu den Gründen bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Profikarte und Zauberkarte für Kinder, die schneller begründen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter folgt, bleibt stehen, zu weit weg und Eisen sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen vor der Stunde aufbauen und jeden Versuch selbst testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an den Stationen mit Hilfe der Prüfkarte genau die Vermutungen der Gruppe mit den Beobachtungen vergleichen.",
+   "Der Schüler kann am Beispiel des Bierdeckelturms mit eigenen Worten beschreiben, dass der Magnet mit wachsendem Abstand schwächer wirkt.",
+   "Der Schüler kann am Vergleich von dickem Buch und dünnem Backblech in je einem Satz mit „weil“ begründen, warum die Figur stehen bleibt.",
+   "Der Schüler kann mit Karton, Papierfiguren und Magneten in der Gruppe funktionstüchtig eine Theaterbühne für eine kurze Szene bauen."
+  ]
+ },
+ "blaetter": []
+}
